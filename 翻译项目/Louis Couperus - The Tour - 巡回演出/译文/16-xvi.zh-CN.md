@@ -22,11 +22,12 @@ The farmer and his wife, glad at the visit that brought them in money, spread aw
 “We don’t altogether know,” replied Thrasyllus. “Some of the pyramids were sepulchres of kings and sacred animals. Those are the pyramids of Cheops, or Khufu, of Chephren and of Mencheres; and we shall see the kings’ chambers inside them. They were built twenty, perhaps thirty centuries ago. Herodotus says that the pyramid of Cheops, which is the biggest, took thirty years to build with a hundred thousand slaves, who were changed every three months. The name is derived from πῦρ fire, because, like a flame, the pyramid ends in a point. Many were used as storehouses in the long years of famine; others were dykes against the sands of the desert, which blew towards Memphis and threatened to bury the city, in a succession of ages. Many pyramids have already been swallowed up in the sands.”
 
 ===Chinese===
-「底座是方的，」特拉叙卢斯说，「顶也是方的，只是看上去像尖的。」
 
-「在我看来，它们像是宏大之物的奇异而神秘的化身，」卢基乌斯说。「它们到底是什么？」
+“底座是方的，”特拉叙卢斯说，“顶也是方的，只是看上去像尖的。”
 
-「我们不很清楚，」特拉叙卢斯答道。「有些金字塔是国王和神圣动物的陵墓。那边是基奥普斯（Cheops）——或称胡夫（Khufu）——齐夫伦（Chephren）和门凯雷斯（Mencheres）的金字塔；我们会看到里面的国王墓室。它们建于二十个、也许三十个世纪之前。希罗多德（Herodotus）说，最大的基奥普斯金字塔动用了十万个奴隶、耗时三十年建成，奴隶每三个月换一批。金字塔之名源于 πῦρ（火），因为金字塔像火焰一样，收于一点。许多金字塔在漫长的饥年用作粮仓；另一些则充当阻挡沙漠之沙的堤堰——那些沙一代又一代地吹向孟斐斯，威胁着要把城埋掉。许多金字塔已经被黄沙吞没了。」
+“在我看来，它们像是宏大之物的奇异而神秘的化身，”卢基乌斯说。“它们到底是什么？”
+
+“我们不很清楚，”特拉叙卢斯答道。“有些金字塔是国王和神圣动物的陵墓。那边是基奥普斯（Cheops）——或称胡夫（Khufu）——齐夫伦（Chephren）和门凯雷斯（Mencheres）的金字塔；我们会看到里面的国王墓室。它们建于二十个、也许三十个世纪之前。希罗多德（Herodotus）说，最大的基奥普斯金字塔动用了十万个奴隶、耗时三十年建成，奴隶每三个月换一批。金字塔之名源于 πῦρ（火），因为金字塔像火焰一样，收于一点。许多金字塔在漫长的饥年用作粮仓；另一些则充当阻挡沙漠之沙的堤堰——那些沙一代又一代地吹向孟斐斯，威胁着要把城埋掉。许多金字塔已经被黄沙吞没了。”
 
 ===Original===
 “What are those ruined palaces over there?” asked Lucius, pointing to crumbled rows of pylons and pillars, surmounted by cracked architraves, impressive ruins which stood on a hill at the outskirts of the town and seemed to be tumbling into the Nile.
@@ -36,9 +37,10 @@ The farmer and his wife, glad at the visit that brought them in money, spread aw
 And Thrasyllus, glad to see that Lucius’ attention was attracted, handed him the scrolls. Lucius began reading:
 
 ===Chinese===
-「那边那些倾颓的宫殿是什么？」卢基乌斯指着成行坍塌的塔门和石柱问道，柱顶架着迸裂的大梁，那片慑人的废墟立在城郊的山丘上，仿佛正要倾倒进尼罗河。
 
-「法老们的旧宫殿，」特拉叙卢斯说。「共有十座。犹太解梦人约瑟曾在其中一位治下做过权倾一时的总督；摩西——他结识过三重伟大的赫尔墨斯，从他那里学得隐秘的智慧、一切可知的智慧——还是婴孩时，被一位法老的女儿救起，他姐姐把他放进纸莎草编的篮子，弃在公主惯常沐浴的地方；她是阿蒙诺菲斯三世（Amenophis III）的女儿——那法老亲眼见他的百姓被十场瘟疫击打，那是犹太人的神雅赫维（Jahve）降在全埃及的，因为法老不肯放他们出境。这位法老溺死在红海，正是塞索斯特里斯的父亲。……凡是比较有趣的事，我都写在这些纸卷上了。」
+“那边那些倾颓的宫殿是什么？”卢基乌斯指着成行坍塌的塔门和石柱问道，柱顶架着迸裂的大梁，那片慑人的废墟立在城郊的山丘上，仿佛正要倾倒进尼罗河。
+
+“法老们的旧宫殿，”特拉叙卢斯说。“共有十座。犹太解梦人约瑟曾在其中一位治下做过权倾一时的总督；摩西——他结识过三重伟大的赫尔墨斯，从他那里学得隐秘的智慧、一切可知的智慧——还是婴孩时，被一位法老的女儿救起，他姐姐把他放进纸莎草编的篮子，弃在公主惯常沐浴的地方；她是阿蒙诺菲斯三世（Amenophis III）的女儿——那法老亲眼见他的百姓被十场瘟疫击打，那是犹太人的神雅赫维（Jahve）降在全埃及的，因为法老不肯放他们出境。这位法老溺死在红海，正是塞索斯特里斯的父亲。……凡是比较有趣的事，我都写在这些纸卷上了。”
 
 特拉叙卢斯见卢基乌斯被引动了兴味，很是欢喜，把纸卷递给他。卢基乌斯读了起来：
 
@@ -50,8 +52,9 @@ And Thrasyllus, glad to see that Lucius’ attention was attracted, handed him t
 Lucius made no further reply, absorbed in what he was reading about Joseph and Moses, about Jahve and Pharaoh Amenophis, who was the father of Sesostris.﻿ ﻿…
 
 ===Chinese===
-「这些全都发生在这里！」他说，又惊又迷。「这全是……往昔！亘古的往昔，它逝去了，被黄沙吞没了……在几千年前！……当我们望向往昔，我们多么渺小……当我们凝视那些世纪，那些把自己埋得这样深的世纪！」
 
-「我的孩子，」老导师说，「你的心灵又能领受这些印象了，我是多么感激。因为往昔之美是对未来的慰藉；病着的灵魂在那美里得着医治，当它明白自己的悲伤不过是流沙蔽物的沙漠中的一粒沙。」
+“这些全都发生在这里！”他说，又惊又迷。“这全是……往昔！亘古的往昔，它逝去了，被黄沙吞没了……在几千年前！……当我们望向往昔，我们多么渺小……当我们凝视那些世纪，那些把自己埋得这样深的世纪！”
+
+“我的孩子，”老导师说，“你的心灵又能领受这些印象了，我是多么感激。因为往昔之美是对未来的慰藉；病着的灵魂在那美里得着医治，当它明白自己的悲伤不过是流沙蔽物的沙漠中的一粒沙。”
 
 卢基乌斯没有再回答，全神读着约瑟与摩西、雅赫维与塞索斯特里斯之父法老阿蒙诺菲斯的故事。……

@@ -4,7 +4,8 @@
 It was well into the following afternoon when the trained nurse came quietly down the stairs, and announced to Lord Ravenspur that her task was finished. Silva had died in his sleep. The troubled spirit was at rest, the tardy confession had been made, and Lord Ravenspur had no longer any occasion to fear the vengeance that had followed him so long. There would have to be an inquest, of course﻿—as there was. But there was nothing much here to arouse public curiosity. A servant at the house on the common had been severely mauled by a savage dog prowling about, and he had succumbed to the shock. The newspapers had a few paragraphs, but in a day or two the incident was forgotten, nor was there any occasion to worry the owner of the house, seeing that the place had been taken by Silva in the proper name of his mistress. The servants had seen nothing either, so that scandal was entirely checked. It would, perhaps, be a difficult matter later on to explain the unexpected reappearance of Vera’s mother, but it seemed to Ravenspur that he could see a way to solve that problem. And after the lapse of eighteen years, nobody would identify the Countess Flavio with the Italian scandal that had been a sensation in Europe back in the ’eighties. Ravenspur and the Countess were good enough friends now, and Mrs. Delahay was beginning to recover her health and strength again. Already the Fitzjohn Square murder had ceased to occupy public attention now that the tragedy had been solved, and there was no chance of the culprit being brought before an earthly tribunal. As to Cooney, he got off quite as lightly as he deserved. And there are always new sensations to follow the old.
 
 ===Chinese===
-到第二天下午过了大半的时候，那位受过专业训练的护士才悄然走下楼来，向拉文斯珀勋爵禀报：她的任务完成了。西尔瓦在睡梦中死去。那颗烦乱不安的灵魂得到了安息，迟来的忏悔也已经做完，拉文斯珀勋爵再也不必惧怕那场尾随了他如此之久的复仇了。验尸庭自然是免不了要开的——事实上也开了。不过这桩事里头，实在没有什么能激起公众好奇的东西。公地上那座宅子里的一名仆人，被一条四处游荡的恶狗咬得遍体鳞伤，终因伤重不治。报纸上登了寥寥几段文字，可不过一两天，这桩事故便被人忘了个干净；房主那边也全然不必去惊动，因为那宅子本是西尔瓦以他女主人本人的真实姓名正经租下的。宅里的仆人们也什么都没有见着，流言蜚语就这样被彻底堵死了。往后要想解释薇拉的母亲为何出人意料地重现于世，或许会是桩难事，不过在拉文斯珀看来，他已能看出一条解决这个难题的路子。况且事隔十八年，再没有人会把弗拉维奥伯爵夫人，同那桩在八十年代曾轰动整个欧洲的意大利丑闻联系到一处了。拉文斯珀和伯爵夫人如今已是要好的朋友，德拉海夫人的身体和气力也开始渐渐恢复了。菲茨约翰广场谋杀案既已真相大白，便不再占据公众的心思，凶手也断无可能再被押上人间的法庭受审。至于库尼（Cooney），他得到的发落甚轻，倒也恰如其分。反正旧的轰动过后，总还有新的轰动接踵而来。
+
+到第二天下午过了大半的时候，那位受过专业训练的护士才悄然走下楼来，向拉文斯珀勋爵禀报：她的任务完成了。西尔瓦在睡梦中死去。那颗烦乱不安的灵魂得到了安息，迟来的忏悔也已经做完，拉文斯珀勋爵再也不必惧怕那场尾随了他如此之久的复仇了。验尸庭自然是免不了要开的——事实上也开了。不过这桩事里头，实在没有什么能激起公众好奇的东西。公地上那座宅子里的一名仆人，被一条四处游荡的恶狗咬得遍体鳞伤，终因伤重不治。报纸上登了寥寥几段文字，可不过一两天，这桩事故便被人忘了个干净；房主那边也全然不必去惊动，因为那宅子本是西尔瓦以他女主人本人的真实姓名正经租下的。宅里的仆人们也什么都没有见着，流言蜚语就这样被彻底堵死了。往后要想解释薇拉的母亲为何出人意料地重现于世，或许会是桩难事，不过在拉文斯珀看来，他已能看出一条解决这个难题的路子。况且事隔十八年，再没有人会把弗拉维奥伯爵夫人，同那桩在八十年代曾轰动整个欧洲的意大利丑闻联系到一处了。拉文斯珀和伯爵夫人如今已是要好的朋友，德拉海夫人的身体和气力也开始渐渐恢复了。菲茨约翰广场谋杀案既已真相大白，便不再占据公众的心思，凶手也断无可能再被押上人间的法庭受审。至于库尼，他得到的发落甚轻，倒也恰如其分。反正旧的轰动过后，总还有新的轰动接踵而来。
 
 ===Original===
 “I think, on the whole, you had better remain here for the present,” Ravenspur suggested. “You have the house on your hands for two months, and, really, it is a very pleasant place. Everybody is out of town for the present, and very few of my friends will be back in London again before the autumn. This will give us time to invent some plausible story to account for your reappearance. I don’t like that kind of thing as a rule, but is is quite essential in this case.”
@@ -118,9 +119,8 @@ Walter kissed the sweet, serious lips.
 “It shall be as you say, sweetheart. And now let us go back, and tell the others all about it.”
 
 ===Chinese===
-“一切就依你，亲爱的。现在咱们回去吧，把这一切原原本本讲给大家听。”
 
----
+“一切就依你，亲爱的。现在咱们回去吧，把这一切原原本本讲给大家听。”
 
 ===Original===
 “There is only one thing that remains,” Walter said, as he and Lord Ravenspur walked up and down after dinner, with their cigars. “That photo, uncle. The one that you were so worried about, in the studio on the night when Sir James was attacked by Silva in mistake for you. Where did it come from, and why did it agitate you so?”

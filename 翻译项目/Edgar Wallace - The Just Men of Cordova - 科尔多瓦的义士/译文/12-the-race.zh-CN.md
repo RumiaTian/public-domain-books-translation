@@ -26,7 +26,8 @@ In the crowded paddock the horses engaged in the first race were walking round, 
 
 “They can’t all win,” replied the young man, laughing. “They’re not all intended to win, either. You see, a trainer may not be satisfied his horse is top-hole. He sends him out to have a feeler, so to speak, at the opposition. The fittest horse will probably win this race. The trainer who is running against him with no hope of success will discover how near to fitness his own beast is!”
 ===Chinese===
-「一群粗坯。」格雷沙姆打量着它们说。多数马还披着冬毛；多数马肥得离谱，根本不是赛马的架势。他在赛马卡上一匹匹勾着，有几匹当场就被他划掉，视同无物。他发现玛丽小姐正独自在围场里转悠。她招呼他的那副样子，就像落难的水手望见了一片帆。
+
+「一群粗坯。」格雷沙姆打量着它们说。多数马还披着冬毛；多数马肥得离谱，根本不是赛马的架势。他在赛马卡上一匹匹勾着，有几匹当场就被他划掉，视同无物。他发现玛丽女勋爵正独自在围场里转悠。她招呼他的那副样子，就像落难的水手望见了一片帆。
 
 「你来了我真高兴。」她说，「赛马的事我一窍不通。」她环顾围场。「给我讲讲吧。这些马真的都状态合格吗？」
 
@@ -35,6 +36,7 @@ In the crowded paddock the horses engaged in the first race were walking round, 
 「可状态不合格总不能取胜吧。」她讶然道。
 
 「它们本来就不可能都赢。」年轻人笑着答道，「何况也并非都打算赢。你瞧，练马师也许拿不准自己的马是不是顶呱呱，就放它出来，可以说是探一探对手的虚实。这一场多半是状态最好的马赢。那位明知无望取胜也来参赛的练马师，则可以摸清自己那头牲口离合格状态还差多远！」
+
 ===Original===
 “I want to find Timbolino,” she said, looking at her card. “That’s Sir Isaac’s, isn’t it?”
 
@@ -308,13 +310,15 @@ He elbowed his way along the top of the stand to where the white osprey on Lady 
 
 He shook his head. “No,” he replied, with unusual curtness.
 ===Chinese===
+
 霍勒斯领头登上郡看台的楼梯。说他对老人这个离奇的请求心绪不宁，还是客气的说法。他知道伯爵是个怪人；也听惯了江湖上说他是个恶人，虽然拿不出什么凭据。可哪怕在他最胡思乱想、最不厚道的时刻，他也从未想到这个老滑头——他心里就是这么叫他的——竟会要他把马收着跑。这简直匪夷所思。他记得弗隆德勋爵还当着一两场大赛的监察，而且是世上最威严的赛马俱乐部之一的会员。
 
-他在看台顶层一路挤过去，挤到玛丽小姐帽上那支白鹭羽饰露出的地方。
+他在看台顶层一路挤过去，挤到玛丽女勋爵帽上那支白鹭羽饰露出的地方。
 
 「你像是有心事。」他走到她身边时她说，「是叔叔搅扰你了？」
 
 他摇了摇头。「没有。」他答道，简短得异乎寻常。
+
 ===Original===
 “Has your horse developed a headache?” she asked banteringly.
 

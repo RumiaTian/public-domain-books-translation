@@ -18,7 +18,8 @@ Fra Jose hung over the illegible fragments of that whereon nature had once writt
 
 As the wretched Isidora was dragged away by those who surrounded her, she felt the first throes of maternal suffering, and exclaimed, “Oh! there will be a living witness﻿—if you permit it to live!” Her words were soon realized; she was conveyed to her apartment, and in a few hours after, scarcely assisted and wholly unpitied by her attendants, gave birth to a daughter.
 ===Chinese===
-「我已经成婚了！」这名牺牲品从兄长尸身旁挣扎着站起身答道。「我已经成婚了！」她瞥了一眼自己身上那袭华美嫁衣，狂笑着将衣裙抖开给众人看。恰在此时，花园大门外响起一阵急促的敲门声。「我*确实*已经成婚了！」伊西多拉尖声喊道，「瞧，我婚礼的证人这就来了！」
+
+「我已经成婚了！」这名牺牲品从兄长尸身旁挣扎着站起身答道。「我已经成婚了！」她瞥了一眼自己身上那袭华美嫁衣，狂笑着将衣裙抖开给众人看。恰在此时，花园大门外响起一阵急促的敲门声。「我确实已经成婚了！」伊西多拉尖声喊道，「瞧，我婚礼的证人这就来了！」
 
 她话音未落，几个附近的农夫在唐·阿利亚加家仆役的帮衬下抬进一具尸体；那尸身经受了凡人躯壳腐朽的可怖蜕变，面目全非得连至亲骨肉也绝难辨认。可伊西多拉一眼便认出，这正是自己那个惊魂新婚之夜神秘失踪的老仆人的遗骸。那具尸体恰是当天傍晚被农夫们寻获的；身上遍布宛如从峭壁跌落摔出的裂伤，早已面目毁损、腐烂不堪，再无半分人形。唯独靠阿利亚加家的仆役号衣才认得出身份——那号衣虽已污损不堪，衣襟上几处特有的样式却仍可辨认，足以证明这堆破烂衣衫底下裹着的正是那名老仆人的残骸。「看哪！」伊西多拉在谵妄中迸发出惊人气力喊道，「——那就是我那场致命婚礼的证人！」
 
@@ -69,6 +70,7 @@ Isidora was silent, but her silence was not that of sullen apathy, or of conscie
 
 “Wretched victim!” groaned the priest, without raising his head, “you know not what you utter﻿—that holy man is known to have died the very night preceding that of your dreadful union.”
 ===Chinese===
+
 恰在受审的前一夜（她自己毫不知情），伊西多拉看见牢门打开，门口出现一道身影；在周遭凄凉的幽暗中，她一眼便认出了来人——正是何塞神父。两人相对惊骇良久之后，她默默跪下来领受他的祝福，他动容而庄严地为她祝福；随后这位心地善良的修士——他平生嗜好虽有几分「属地属肉欲」，却绝非「属魔鬼」之辈——徒劳地拉起兜帽遮住脸想掩住抽泣，终于放声「痛哭起来」。
 
 伊西多拉沉默不语，可她的沉默既非赌气麻木，亦非良心麻痹后的顽抗不悔。终于，何塞神父在稻草床尾坐了下来，离坐着的囚犯隔着一段距离；伊西多拉也正坐着，将脸颊俯向怀里的婴儿，一滴冰凉的眼泪缓缓顺着脸颊滑落。「女儿，」修士定下心神说道，「多亏圣裁判所宽宏大量，我才获准前来探望你。」
@@ -91,7 +93,7 @@ Isidora was silent, but her silence was not that of sullen apathy, or of conscie
 
 「神父，」伊西多拉终于开口道，「您认得住在咱们家附近那座荒废修道院废墟里的隐士——他也是位神父——他是位圣洁的好人，正是他为我们证婚的！」她的嗓音微微发颤。
 
-「可怜的牺牲品啊！」神父连头也没抬地呻吟道，「你根本不知道自己在说些什么——人尽皆知，那位圣洁老人恰恰就在你那场可怕婚礼的前一夜便已圆寂了。」
+「可怜的牺牲品啊！」神父连头也没抬地呻吟道，「你根本不知道自己在说些什么——人尽皆知，那位圣洁老人恰恰就在你那场可怕婚礼的前一夜便已辞世了。」
 
 ===Original===
 Another pause of mute horror followed, which the priest at length broke.﻿—“Unhappy daughter,” said he in a composed and solemn voice, “I am indulged with permission to give you the benefit of the sacrament of confession, previous to your examination. I adjure you to unburden your soul to me﻿—will you?”
@@ -147,13 +149,14 @@ Fra Jose melted at the appeal, and he was about to bestow many a kiss and many a
 
 “God protect me,” said Isidora, clasping her infant to her bosom. The bell sounded again, and Isidora knew that the hour of her trial approached.
 ===Chinese===
+
 就在此时，这座庞大建筑的远处传来一声钟响。「那钟声，」神父说道，「是在宣告你受审的时辰快到了——保重吧，愿诸位圣徒与你同在。」
 
 「留步，神父——留步片刻——就片刻！」伊西多拉狂乱地冲上前，拦在他与牢门之间。何塞神父停下脚步。伊西多拉瘫跪在他面前，用双手捂住脸，用被痛苦哽住的嗓音喊道：「神父，您觉着——我是不是已经——永劫不复了？」
 
 「女儿，」神父用沉重的语调、怀着忐忑犹疑的心境说道，「女儿——我所能给你的宽慰都已给你了——莫再往下逼问，免得连我（经过一番激烈良心挣扎才）给你的这一点宽慰也不得不收回。兴许你眼下所处的境地，我根本无从评判，也无从宣判。愿上帝怜悯你，亦愿圣裁判所垂怜审断你。」
 
-「还请留步，神父——就再留片刻——就问最后一个问题。」说着，她从稻草铺上抱起自己那脸色苍白、天真无邪的小伴侣，高高举到神父面前。「神父，告诉我，这孩子*怎么可能*是魔鬼的骨肉？——怎么可能呢？您瞧这小生灵对我微笑——在您心里正酝酿着对它的诅咒时，它还对着您微笑呢！——啊，您亲手将圣水洒在了它身上！——神父，您曾对着它念诵过神圣的祷词。神父，任凭他们用铁钳撕扯我，任凭他们用烈火炙烤我，可我的孩子总能逃过这一劫吧——我那对着您微笑的无辜孩子总能活下来吧？——圣父啊，慈爱的神父，回头看看我的孩子吧！」她双膝跪地跟在他身后爬行，双臂高高托起那个可怜的婴儿；那孩子微弱的啼哭与消瘦的身躯，正无声控诉着自己一出生便注定要承受的这番地牢生涯。
+「还请留步，神父——就再留片刻——就问最后一个问题。」说着，她从稻草铺上抱起自己那脸色苍白、天真无邪的小伴侣，高高举到神父面前。「神父，告诉我，这孩子怎么可能是魔鬼的骨肉？——怎么可能呢？您瞧这小生灵对我微笑——在您心里正酝酿着对它的诅咒时，它还对着您微笑呢！——啊，您亲手将圣水洒在了它身上！——神父，您曾对着它念诵过神圣的祷词。神父，任凭他们用铁钳撕扯我，任凭他们用烈火炙烤我，可我的孩子总能逃过这一劫吧——我那对着您微笑的无辜孩子总能活下来吧？——圣父啊，慈爱的神父，回头看看我的孩子吧！」她双膝跪地跟在他身后爬行，双臂高高托起那个可怜的婴儿；那孩子微弱的啼哭与消瘦的身躯，正无声控诉着自己一出生便注定要承受的这番地牢生涯。
 
 何塞神父的心被这番哀求融化了，正欲俯身多亲吻几口、多替这苦命婴孩祈祷几句，钟声恰巧又一次响起；他只得匆匆离去，临出门时仅来得及高喊一声：「我的女儿，愿上帝庇佑你！」
 

@@ -66,7 +66,7 @@ And the king’s son, having had his joyance of her, saw that she was better tha
 
 「好的，亲爱的主人；就照你的心意办吧。」
 
-王子从她身上得了欢愉，看出她比原先显得的还要好，看出她那双黑眼睛——虽说映不出思想，也不知怎么仿佛总是一个模样——却自有一种迷人心魄的魔力。从此，他们在河岸上、竹丛里的相会频繁起来；而且，只要王子吩咐乔达弥到他那里去，她总是去，从不违拗；他们身子间亲密了，她的温顺与可爱并不因之改变；他们的话语简短时，她和悦的态度也不因之改变。待到注定的日子期满，她觉出自己怀了身孕。
+王子从她身上得了欢愉，看出她比原先看上去还要好，看出她那双黑眼睛——虽说映不出思想，也不知怎么仿佛总是一个模样——却自有一种迷人心魄的魔力。从此，他们在河岸上、竹丛里的相会频繁起来；而且，只要王子吩咐乔达弥到他那里去，她总是去，从不违拗；他们身子间亲密了，她的温顺与可爱并不因之改变；他们的话语简短时，她和悦的态度也不因之改变。待到注定的日子期满，她觉出自己怀了身孕。
 
 ===Original===
 Thereupon did the king’s son take her as one of his concubines, transferring her with her poor little kit, wherein she kept her modest belongings, the sorry savings of a maiden who works, into his opulent palace, and she lived in the palace until her time was come.

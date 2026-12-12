@@ -16,13 +16,13 @@ Oy Dieus! oy Dieus! de l’alba tan tost we!"
 The second novel.﻿—Ellinor of Castile, being enamored of a handsome person, is in her flight from marital obligations assisted by her husband, and is in the end by him convinced of the rationality of all attendant circumstances.
 
 ===Chinese===
-第二则故事。——卡斯蒂利亚的埃莉诺（Ellinor）爱上了英俊的人，她在逃避婚姻义务时得到了丈夫的帮助，最终被他说服，相信所有附带情形都是合理的。
+第二篇传奇。——卡斯蒂利亚的埃莉诺（Ellinor）爱上了英俊的人，她在逃避婚姻义务时得到了丈夫的帮助，最终被他说服，相信所有附带情形都是合理的。
 
 ===Original===
 In the year of grace 1265 (Nicolas begins), about the festival of Saint Peter *ad Vincula*, the Prince de Gâtinais came to Burgos. Before this he had lodged for three months in the district of Ponthieu; and the object of his southern journey was to assure the tenth Alphonso, then ruling in Castile, that the latter’s sister Ellinor, now resident at Entréchat, was beyond any reasonable doubt the transcendent lady whose existence old romancers had anticipated, however cloudily, when they fabled in remote time concerning Queen Heleine of Sparta.
 
 ===Chinese===
-公元1265年（尼古拉（Nicolas）纪年开始），大约在圣彼得锁链节（Saint Peter *ad Vincula*）前后，加蒂内亲王（Prince de Gâtinais）来到了布尔戈斯（Burgos）。此前他已在蓬蒂厄（Ponthieu）地区寄宿了三个月；他南下的目的是向当时统治卡斯蒂利亚的第十代阿方索（Alphonso）保证，后者现居昂特雷沙（Entréchat）的妹妹埃莉诺，毋庸置疑就是古代传奇作家在遥远年代编织斯巴达王后海伦（Heleine of Sparta）故事时，尽管朦胧却已预见的那位非凡女性。
+公元1265年（尼古拉开篇），大约在圣彼得锁链节（Saint Peter *ad Vincula*）前后，加蒂内亲王（Prince de Gâtinais）来到了布尔戈斯（Burgos）。此前他已在蓬蒂厄（Ponthieu）地区寄宿了三个月；他南下的目的是向当时统治卡斯蒂利亚的第十代阿方索（Alphonso）保证，后者现居昂特雷沙（Entréchat）的妹妹埃莉诺，毋庸置疑就是古代传奇作家在遥远年代编织斯巴达王后海伦（Heleine of Sparta）故事时，尽管朦胧却已预见的那位非凡女性。
 
 ===Original===
 There was a postscript to this news. The world knew that the King of Leon and Castile desired to be King of Germany as well, and that at present a single vote in the Diet would decide between his claims and those of his competitor, Earl Richard of Cornwall. De Gâtinais chaffered fairly; he had a vote, Alphonso had a sister. So that, in effect﻿—ohé, in effect, he made no question that his Majesty understood!
@@ -46,7 +46,7 @@ Here the Prince was accoutred cap-à-pie, and hauled out a paper. Dating from Vi
 So in a month it was settled. Alphonso would give his sister to de Gâtinais, and in exchange get the latter’s vote to make Alphonso King of Germany; and Gui Foulques of Sabionetta﻿—now Clement, fourth Pope to assume that name﻿—would annul the previous marriage, and in exchange get an armament to serve him against Manfred, the late and troublesome tyrant of Sicily and Apulia. The scheme promised to each one of them that which he in particular desired, and messengers were presently sent into Ponthieu.
 
 ===Chinese===
-于是一个月内事情就定了下来。阿方索将把妹妹嫁给德·加蒂内，作为交换，德·加蒂内将投票支持阿方索成为德意志国王；而萨比奥内塔（Sabionetta）的居伊·富尔克（Gui Foulques）——如今是克莱门特，第四位采用此名的教皇——将宣布之前的婚姻无效，作为交换，他将获得一支军队用来对抗曼弗雷德（Manfred），那个已故的、制造麻烦的西西里（Sicily）和阿普利亚（Apulia）暴君。这个计划向每个人承诺了他们各自特别渴望的东西，信使很快就被派往蓬蒂厄。
+于是一个月内事情就定了下来。阿方索将把妹妹嫁给德·加蒂内，作为交换，德·加蒂内将投票支持阿方索成为德意志国王；而萨比奥内塔（Sabionetta）的居伊·富尔克（Gui Foulques）——如今是克莱门特，第四位采用此名的教皇——将宣布之前的婚姻无效，作为交换，他将获得一支军队用来对抗曼弗雷德（Manfred），那个当时盘踞西西里（Sicily）和阿普利亚（Apulia）、屡生事端的暴君。这个计划向每个人承诺了他们各自特别渴望的东西，信使很快就被派往蓬蒂厄。
 
 ===Original===
 It is now time we put aside these Castilian matters and speak of other things. In England, Prince Edward had fought, and won, a shrewd battle at Evesham. People said, of course, that such behavior was less in the manner of his nominal father, King Henry, than reminiscent of Count Manuel of Poictesme, whose portraits certainly the Prince resembled to an embarrassing extent. Either way, the barons’ power was demolished, there would be no more internecine war; and spurred by the unaccustomed idleness, Prince Edward began to think of the foreign girl he had not seen since the day he wedded her. She would be a woman by this, and it was befitting that he claim his wife. He rode with Hawise Bulmer and her baby to Ambresbury, and at the gate of the nunnery they parted, with what agonies are immaterial to this history’s progression; the tale merely tells that, having thus decorously rid himself of his mistress, the Prince went into Lower Picardy alone, riding at adventure as he loved to do, and thus came to Entréchat, where his wife resided with her mother, the Countess Johane.
@@ -88,7 +88,7 @@ But midway in his tale the boy had dismounted with a gasp, and he was now inspec
 Prince Edward said, "You appear, lad, to be somewhat overheels in the confidence of my wife."
 
 ===Chinese===
-爱德华王子说：“小伙子，看来你对我妻子的信任有些过分了。”
+爱德华王子说：“小伙子，你倒深得我妻子的信任。”
 
 ===Original===
 Now the boy arose and defiantly flung back his head in shrill laughter. "Your wife! Oh, God have mercy! Your wife, and for ten years left to her own devices! Why, look you, today you and your wife would not know each other were you two brought face to face."
@@ -106,7 +106,7 @@ Prince Edward said, "That is very near the truth." But, indeed, it was the absol
 "Sire Edward," the boy then said, "your wife has wearied of this long waiting till you chose to whistle for her. Last summer the young Prince de Gâtinais came a-wooing﻿—and he is a handsome man." The page made known all which de Gâtinais and King Alphonso planned, the words jostling as they came in torrents, but so that one might understand. "I am her page, my lord. I was to follow her. These fellows were to be my escort, were to ward off possible pursuit. Cry haro, beau sire! Cry haro, and shout it lustily, for your wife in company with six other knaves is at large between here and Burgos﻿—that unreasonable wife who grew dissatisfied after a mere ten years of neglect."
 
 ===Chinese===
-“爱德华陛下，”男孩接着说，“您的妻子已经厌倦了漫长的等待，等着您选择召唤她。去年夏天，年轻的加蒂内亲王来求婚——他是个英俊的人。”侍童将德·加蒂内和阿方索国王的所有计划和盘托出，话语如洪水般涌来，但还能让人听明白。“我是她的侍童，大人。我本该跟随她。这些家伙本该做我的护卫，阻挡可能的追捕。快喊吧，漂亮的老爷！大声喊吧，因为您的妻子正和另外六个恶棍一起，在从这里到布尔戈斯之间的某个地方逍遥法外——那个仅仅被忽视了十年就变得不讲理的妻子。”
+“爱德华殿下，”男孩接着说，“您的妻子已经厌倦了漫长的等待，等着您选择召唤她。去年夏天，年轻的加蒂内亲王来求婚——他是个英俊的人。”侍童将德·加蒂内和阿方索国王的所有计划和盘托出，话语如洪水般涌来，但还能让人听明白。“我是她的侍童，大人。我本该跟随她。这些家伙本该做我的护卫，阻挡可能的追捕。快喊吧，尊贵的殿下！大声喊吧，因为您的妻子正和另外六个恶棍一起，在从这里到布尔戈斯之间的某个地方逍遥法外——那个仅仅被忽视了十年就变得不讲理的妻子。”
 
 ===Original===
 "I have been remiss," the Prince said, and one huge hand strained at his chin; "yes, perhaps I have been remiss. Yet it had appeared to me﻿—But as it is, I bid you mount, my lad!"
@@ -142,7 +142,7 @@ For it appeared to the intriguing little woman a diverting jest that in this fas
 This troubled the Princess somewhat; and often, riding by her stolid husband’s side, the girl’s heart raged at memory of the decade so newly overpast which had kept her always dependent on the charity of this or that ungracious patron﻿—on anyone who would take charge of her while the truant丈夫 fought out his endless squabbles in England. Slights enough she had borne during the period, and squalor, and physical hunger also she had known, who was the child of a king and a saint.2 But now she rode toward the dear southland; and presently she would be rid of this big man, when he had served her purpose; and afterward she meant to wheedle Alphonso, just as she had always wheedled him, and later still, she and Etienne would be very happy: in fine, tomorrow was to be a new day.
 
 ===Chinese===
-这让公主有些烦恼；常常，骑在她那冷漠丈夫身旁，女孩的心因回忆起刚刚过去的十年而愤怒，这十年让她总是依赖这个或那个不友善的庇护者的施舍——依赖任何愿意在她那逃亡的丈夫在英格兰打着他那无休止的争吵时照顾她的人。在那段时期她受够了轻蔑，也经历过肮脏和肉体饥饿，她本是一个国王和圣徒的孩子。但现在她正骑马前往可爱的南方；不久当这个大个子男人为她达到目的后，她就将摆脱他；之后她打算像以往那样哄骗阿方索，再后来，她和艾蒂安（Etienne）会非常幸福：总之，明天将是新的一天。
+这让公主有些烦恼；常常，骑在她那冷漠丈夫身旁，女孩的心因回忆起刚刚过去的十年而愤怒，这十年让她总是依赖这个或那个不友善的庇护者的施舍——依赖任何愿意在她那玩忽职守的丈夫在英格兰打着他那无休止的争吵时照顾她的人。在那段时期她受够了轻蔑，也经历过肮脏和肉体饥饿，她本是一个国王和圣徒的孩子。2但现在她正骑马前往可爱的南方；不久当这个大个子男人为她达到目的后，她就将摆脱他；之后她打算像以往那样哄骗阿方索，再后来，她和艾蒂安（Etienne）会非常幸福：总之，明天将是新的一天。
 
 ===Original===
 So these two rode southward, and always Prince Edward found this new page of his﻿—this Miguel de Rueda﻿—a jolly lad, who whistled and sang inapposite snatches of balladry, without any formal ending or beginning, descanting always with the delicate irrelevancy of a bird-trill.
@@ -220,7 +220,7 @@ The Prince continued his unriddling of the scheme hatched in Castile. "When Manf
 "That is undeniable, if she loves this thrifty Prince, as indeed I do not question my wife does. Yet our happiness here is a trivial matter, whereas war is a great disaster. You have not seen﻿—as I, my little Miguel, have often seen﻿—a man viewing his death-wound with a face of stupid wonder, a bewildered wretch in point to die in his lord’s quarrel and understanding never a word of it. Or a woman, say﻿—a woman’s twisted and naked body, the breasts yet horribly heaving, in the red ashes of some village, or the already dripping hoofs which will presently crush this body. Well, it is to prevent many such ugly spectacles hereabout that I ride southward."
 
 ===Chinese===
-“这是不可否认的，如果她爱这位精打细算的王子，正如我确实不怀疑我的妻子所做的一样。然而，我们在这里的幸福是小事，而战争是巨大的灾难。你没有见过——而我，我的小米格尔，经常见过——一个男人看着自己的致命伤时脸上露出愚蠢的惊奇，一个困惑的可怜虫正要死在他主人的争执中却一句话也不懂。或者说，一个女人——一个女人扭曲赤裸的身体，乳房还在可怕地起伏，在某个村庄的红色灰烬中，或者那已经滴水的马蹄即将践踏这具尸体。听着，我南下正是为了防止附近发生许多这样丑陋的景象。”
+“这是不可否认的，如果她爱这位精打细算的王子，正如我确实不怀疑我的妻子所做的一样。然而，我们在这里的幸福是小事，而战争是巨大的灾难。你没有见过——而我，我的小米格尔，经常见过——一个男人看着自己的致命伤时脸上露出愚蠢的惊奇，一个困惑的可怜虫正要死在他主人的争执中却一句话也不懂。或者说，一个女人——一个女人扭曲赤裸的身体，乳房还在可怕地起伏，在某个村庄的红色灰烬中，或者那已经滴血的马蹄即将践踏这具尸体。听着，我南下正是为了防止附近发生许多这样丑陋的景象。”
 
 ===Original===
 Miguel de Rueda shuddered. But, "She has her right to happiness," the page stubbornly said.
@@ -308,9 +308,9 @@ Sang Miguel:
 ===Chinese===
 米格尔唱道：
 
-“不久之后，乞丐伊鲁斯（Irus）和伟大的国王门涅普塔（Menephtah）悲哀地统一了，桂妮薇儿（Guenevere）成了一个骷髅。我们成群结队地走向遗忘，就像蚂蚁匆忙奔向糖，很快时间带着他的扫帚来了。我们成群结队地走在尘土飞扬的遗忘之路上；但那边阳光照耀着一片草地，将它变成了翡翠；而我厌倦了这踏出的小径。
+“不久之后，乞丐伊鲁斯（Irus）和伟大的国王门涅普塔（Menephtah）可悲地同归沉寂，桂妮薇儿（Guenevere）成了一个骷髅。我们成群结队地走向遗忘，就像蚂蚁匆忙奔向糖，很快时间带着他的扫帚来了。我们成群结队地走在尘土飞扬的遗忘之路上；但那边阳光照耀着一片草地，将它变成了翡翠；而我厌倦了这踏出的小径。
 
-“那边守护着草地的美丽危险头顶着藤蔓王冠，她的乳房裸露。‘虚空的虚空！’我心爱的人说。但我爱的人今晚似乎非常遥远，虽然如果我愿意，我可以和她在一起。而她现在无法帮助我，因为即使爱也不是全能的。她是我所创造的女人中最珍贵的，非常智慧，但她可能永远不明白，人随时都可能厌倦这踏出的小径。
+“那边守护着草地的美丽危险头顶着藤蔓王冠，她的乳房裸露。‘虚空的虚空！’我心爱的人说。但我爱的人今晚似乎非常遥远，虽然如果我愿意，我可以和她在一起。而她现在无法帮助我，因为即使爱也不是全能的。她是世间造物女子中最珍贵的，非常智慧，但她可能永远不明白，人随时都可能厌倦这踏出的小径。
 
 “看见我心爱的人，爱就像洪水一样淹没我的心。为了我心爱的人，我已竭尽所能，尽我微薄之力。天哪，我不是率领军队的普里阿摩斯（Priam）！一会儿我就会忏悔；今晚我不得不记住，有些女人的嘴唇色彩更鲜艳，生命充其量短暂，葡萄酒在我心中唤起对自己的一些欣赏，而我厌倦了这踏出的小径。
 
@@ -439,7 +439,7 @@ Nor win to, nor forget."
 我最初的爱，心灵的渴望。
 
 “我不能听到人们谈论她
-而无动于脉，流浪的脉搏悸动
+而无动于衷，游移的脉搏悸动
 去迎接她走过，
 而我，在她所有的崇拜者中
 必须侍奉她直到死亡。
@@ -538,7 +538,7 @@ Prince Edward said, "I am not here to talk."
 On a sudden he strode forward, his sword now shifted to his left hand and his right hand outstretched. "One and all, we are weaklings in the net of circumstance. Shall one herring, then, blame his fellow if his fellow jostle him? We walk as in a mist of error, and Belial is fertile in allurements; yet always it is granted us to behold that sin is sin. I have perhaps sinned through anger, Messire de Gâtinais, more deeply than you have planned to sin through luxury and through ambition. Let us then cry quits, Messire de Gâtinais, and afterward part in peace, and in common repentance."
 
 ===Chinese===
-突然他大步向前，剑已换到左手，右手伸了出来。“所有人，我们都是环境之网中的弱者。那么，一条鲱鱼会责怪它的同伴如果同伴撞到它吗？我们如同在错误的迷雾中行走，别西卜（Belial）擅长诱惑；然而总是允许我们看到罪恶就是罪恶。我也许因愤怒而犯罪，德·加蒂内阁下，比您计划因奢华和野心而犯的罪更深重。那么我们就算扯平吧，德·加蒂内阁下，然后和平分手，共同忏悔。”
+突然他大步向前，剑已换到左手，右手伸了出来。“所有人，我们都是环境之网中的弱者。那么，一条鲱鱼会责怪它的同伴如果同伴撞到它吗？我们如同在错误的迷雾中行走，彼列（Belial）擅长诱惑；然而总是允许我们看到罪恶就是罪恶。我也许因愤怒而犯罪，德·加蒂内阁下，比您计划因奢华和野心而犯的罪更深重。那么我们就算扯平吧，德·加蒂内阁下，然后和平分手，共同忏悔。”
 
 ===Original===
 "And yield you Ellinor?" de Gâtinais said. "Oh no, messire, I reply to you with Arnaud de Marveil, that marvellous singer of eld, 'They may bear her from my presence, but they can never untie the knot which unites my heart to her; for that heart, so tender and so constant, God alone divides with my lady, and the portion which God possesses He holds but as a part of her domain, and as her vassal.'"
@@ -592,7 +592,7 @@ De Gâtinais sneered. "So that is the tale you will deliver to the world?"
 But de Gâtinais flung back both arms in a great gesture, so that he knocked a flask of claret from the table at his rear. "I am candid, my Prince. I would not see any brave gentleman slain in a cause so foolish. In consequence I kiss and tell. In effect, I was eloquent, I was magnificent, so that in the end her reserve was shattered like the wooden flask yonder at our feet. Is it worth while, think you, that our blood flow like this flagon’s contents?"
 
 ===Chinese===
-但德·加蒂内双臂向后猛地一挥，碰倒了身后桌子上的一瓶红酒。“我很坦率，我的王子。我不希望任何勇敢的绅士为了如此愚蠢的原因被杀。因此我亲吻并讲述。实际上，我口才很好，我非常精彩，以至于最终她的矜持像我们脚边那个木瓶一样破碎了。您认为，值得让我们的血像这酒壶里的东西一样流淌吗？”
+但德·加蒂内双臂向后猛地一挥，碰倒了身后桌子上的一瓶红酒。“我很坦率，我的王子。我不希望任何勇敢的绅士为了如此愚蠢的原因被杀。因此我只好把私情抖搂出来。实际上，我口才很好，我非常精彩，以至于最终她的矜持像我们脚边那个木瓶一样破碎了。您认为，值得让我们的血像这酒壶里的东西一样流淌吗？”
 
 ===Original===
 "Liar!" Prince Edward said, very softly. "O hideous liar! Already your eyes shift!" He drew near and struck the Frenchman. "Talk and talk and talk! and lying talk! I am ashamed while I share the world with a thing as base as you."

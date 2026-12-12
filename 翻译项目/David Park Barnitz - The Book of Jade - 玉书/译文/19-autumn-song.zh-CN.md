@@ -12,7 +12,8 @@ Weep, far autumnal skies,
  Earth.
 
 ===Chinese===
-哭泣吧，遥远的天空，
+
+哭泣吧，遥远的秋空，
 
  笼罩在雾气之中；
 

@@ -212,11 +212,12 @@ He did not answer, but there was a sparkle in his eyes which told me I was under
 
 “Why, what more do you want? Do you hanker after a cruise aboard a stinking beche-de-mer boat inside the Barrier Reef, or a run with the sandalwood cutters or tortoiseshell gatherers to New Guinea; or do you want to go ashore again and try an overlanding trip half across the continent, riding behind your cattle all day long, and standing your watch at night under dripping boughs, your teeth chattering in your head, waiting for the bulls to break, while every moment you expect to hear the Bunyip calling in that lonely water-hole beyond the fringe of Mulga scrub?”
 ===Chinese===
+
 “要是您还想要点别的营生，那儿还有星期四岛——我的老家——有它那群非同寻常的人物。咱们不妨设想，黄昏时分沿着滨海正街（the Front）漫步，走过卡纳卡人（Kanaka）的台球厅和华人铺子，比方说，一头跨进万国旅馆（Hotel of All Nations）。那个漂亮、黝黑、神秘兮兮的家伙是谁，叼着香烟，正有一下没一下地逗着漂亮的酒吧姑娘？您不认得他，我可认得！这里头真有一段故事呢。您大概没留意，上半天早些时候开进湾里抛锚的那艘外形轻狂的纵帆船——多标致的船型！喏，那就是他的船。有风声说，明天它就要开拔，到荷兰人禁采的海域里去碰珍珠。您难道想象不出它贴着群岛潜行的样子？盯住巡逻炮舰的动向，只等它一过，便立刻溜进海湾，把湾里的贝壳刮捞个干净，再重新出海。有时它们会被追捕——然后呢？”
 
 “然后呢？”
 
-“嘿，要么撒开腿跑个干净，要么同官府纠缠不清，弄不好还得先在荷兰人的监狱里蹲上一年，才轮到提审！再不，您想不想换一种刺激少些、却更本分的法子采珠？到一艘 rugger（采珠小帆船）上入伙，同五位好伙伴一道，沿新几内亚海岸一路巡游南下，白日整日苦干，夜里躺在甲板上，抽着烟，听海水拍打船尾的啪嗒啪嗒，或者讲些天南海北的闲话？”
+“嘿，要么撒开腿跑个干净，要么同官府纠缠不清，弄不好还得先在荷兰人的监狱里蹲上一年，才轮到提审！再不，您想不想换一种刺激少些、却更本分的法子采珠？到一艘采珠小帆船（rugger）上入伙，同五位好伙伴一道，沿新几内亚海岸一路巡游南下，白日整日苦干，夜里躺在甲板上，抽着烟，听海水拍打船尾的啪嗒啪嗒，或者讲些天南海北的闲话？”
 
 “还有呢？”
 
@@ -409,9 +410,10 @@ Taking a form from a table near where I sat, I wrote the following:
 
 Blotting it carefully, I gave it into his hands, at the same time asking him to read it, lest my writing should not be decipherable and any question might be asked concerning it. As he read I watched his face intently. Never shall I forget the expression that swept over it. I had scored a complete victory. The shaft went home. But only for an instant. With wonderful alacrity he recovered himself and, shaking me feebly by the hand, bade me goodbye, promising to see that my message was properly delivered.
 ===Chinese===
+
 > 约翰·尼科尔森（John Nicholson），兰厄姆旅馆（Langham Hotel），伦敦。
 
- 引线已经铺好，但一个新的危险已经出现。哈特拉斯。
+引线已经铺好，但一个新的危险已经出现。哈特拉斯。
 
 我仔细吸干墨迹，把它交到他手里，同时请他过目一遍，免得我的字迹认不出来，日后生出什么疑问。他读的时候，我目不转睛地盯着他的脸。那一刻他脸上掠过的表情，我到死也忘不了。我赢了个彻彻底底。这一箭正中靶心。可惜只有一瞬。他以惊人的敏捷回过神来，有气无力地同我握了握手，道了再见，还一口答应说，我的电文必定妥为送到。
 

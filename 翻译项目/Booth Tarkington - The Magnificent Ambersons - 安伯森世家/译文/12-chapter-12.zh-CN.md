@@ -62,11 +62,12 @@ Isabel’s uneasiness about her husband’s health—sometimes reflected in her 
 At this his mother laughed, not astonished. “It was only my feeble joke about ‘tomorrow,’ Georgie! I was pretty sure you couldn’t wait that long. Did Lucy write you about the factory?”
 
 ===Chinese===
+
 “是吗？”伊莎贝尔诧异地问。“反正他们的房子招人喜欢。在安伯森大道尽头再往外老远的地方；离一年上下以前有人在那一带盖起的那座灰绿色屋顶的大白房子很近。那一头正有数不清的房子往上起；如今电车线已经通到隔壁那条街，离他们不出一个街区，电车公司的人还在再往外铺三英里多的轨道。想必你明天会驾车出城去看露西吧。”
 
 “我想——”乔治迟疑了一下。“我想也许今天晚饭以后就去。”
 
-听了这话，他母亲笑了，并不惊讶。“『明天』云云，不过是我不高明的玩笑罢了，小乔治（Georgie）！我早拿得准，你等不到那么久。露西写信同你提过工厂没有？”
+听了这话，他母亲笑了，并不惊讶。“‘明天’云云，不过是我不高明的玩笑罢了，小乔治（Georgie）！我早拿得准，你等不到那么久。露西写信同你提过工厂没有？”
 
 ===Original===
 “No. What factory?”
@@ -76,11 +77,12 @@ At this his mother laughed, not astonished. “It was only my feeble joke about 
 “What do his old sewing-machines look like? Like that first one he had when they came here?”
 
 ===Chinese===
+
 “没有。什么工厂？”
 
 “汽车厂的厂房。开头恐怕相当艰难，尤金·摩根（Eugene Morgan）有几回试验也砸了，可今年春天他们造成了八辆汽车，全部售出，还有十二辆也快造好了，而且早就卖定了！尤金乐得跟什么似的！”
 
-“他那老『缝纫机』如今都什么模样？还像他们头一回来这儿时他开的那辆？”
+“他那老‘缝纫机’如今都什么模样？还像他们头一回来这儿时他开的那辆？”
 
 ===Original===
 “No, indeed! These have rubber tires blown up with air—pneumatic! And they aren’t so high; they’re very easy to get into, and the engine’s in front—Eugene thinks that’s a great improvement. They’re very interesting to look at; behind the driver’s seat there’s a sort of box where four people can sit, with a step and a little door in the rear, and—”
@@ -172,7 +174,8 @@ Undeniably, this bit of mischief was entirely successful, for there was a clatte
 Miss Fanny looked up innocently. “About the report of Lucy Morgan’s engagement to Fred Kinney.”
 
 ===Chinese===
-范妮垂下眼皮，火星掩住了，下唇却一动，透出几分组不成笑的笑意，她答道：“近来闲话不多，只有一条，说露西·摩根和弗雷德·金尼（Fred Kinney）订了婚——这话到这会儿早成旧闻了。”
+
+范妮垂下眼皮，火星掩住了，下唇却一动，透出几分忍俊不禁的笑意，她答道：“近来闲话不多，只有一条，说露西·摩根和弗雷德·金尼（Fred Kinney）订了婚——这话到这会儿早成旧闻了。”
 
 无可否认，这一记促狭大获全胜，只听当啷一声，刀叉磕上了乔治的盘子。“什么——你说、你说的是什么话？”他倒抽一口气。
 
@@ -206,11 +209,12 @@ George turned pale.
 “When? When did you hear it!”
 
 ===Chinese===
+
 “换了我就不会叫它倒了胃口，”他父亲干巴巴地插了一句。“世界上的姑娘有的是！”
 
 乔治脸色刷地白了。
 
-“把饭吃完，小乔治，”姑妈甜甜地说。“吃了对你有好处。我没说我这传闻当真，我只说我听人说起过。”
+“把饭吃完，小乔治，”姑妈甜甜地说。“吃了对你有好处。我没说我知道这传闻当真，我只说我听人说起过。”
 
 “什么时候？你什么时候听说的！”
 
@@ -224,11 +228,12 @@ George breathed tumultuously. “I don’t care anything about ‘ages’! What�
 “What do you want?” his father asked crossly. “Why don’t you say it? Don’t make such a fuss.”
 
 ===Chinese===
+
 “嗐，好几个月以前啦！”范妮再要把笑推迟下去，是万万办不到了。
 
 “范妮，你这个人真狠心，”伊莎贝尔温声说。“你*实在*狠心。别理她，乔治。弗雷德·金尼不过是他叔叔五金行里的一个小店员：他多少年也娶不上亲——就算有人肯要他！”
 
-乔治呼吸乱作一团。“『多少年』我才不管！这跟事情有什么相干？”他说，思路像是有些接不上气。“『多少年』两个字什么意思也没有！我只想知道——我想知道——我想——”他停住了。
+乔治呼吸乱作一团。“‘多少年’我才不管！这跟事情有什么相干？”他说，思路像是有些接不上气。“‘多少年’两个字什么意思也没有！我只想知道——我想知道——我想——”他停住了。
 
 “你想要怎么样？”他父亲没好气地问。“有话为什么不直说？别这么大惊小怪。”
 
@@ -304,11 +309,12 @@ Eugene’s perplexity was little decreased, and a tinkle of the doorbell afforde
 “What do you mean: ‘What’s wrong’?”
 
 ===Chinese===
+
 尤金的疑团没消掉多少，门铃丁零一响，他分明松了口气。“是我的工头，”他看着表说。“我领他到院子里去谈。这屋子可不是工头待的地方。”说着便走了出去，把“起居室”留给露西和乔治。那是一间雅致的屋子，白色的护壁板，蓝色的窗帘——的确不是工头待的地方，诚如尤金所言。屋里有一架三角钢琴；露西后背靠着琴身站着，目不转睛地望着乔治，手指却在身后漫不经心地拨出一两个和弦。她的衣裳也正配这间屋子，同样是蓝白两色；她双颊上那两团高涨的红晕，同满屋的和谐非但毫不相妨——乔治懊丧地看出，她比从前更漂亮了；而他自然也就无从领受那份宽慰——倘使他猜得到，露西那一头，也正觉得他比从前更俊俏，他原可以宽慰些的。因为，乔治的骄傲尽管气派罕有，其中却不包括对容貌的虚荣；他从来不曾想过自己长什么样。
 
 “你怎么了，乔治？”她轻声问。
 
-“你说『怎么了』，这是什么意思？”
+“你说‘怎么了’，这是什么意思？”
 
 ===Original===
 “You’re awfully upset about something. Didn’t you get though your examination all right?”
@@ -320,13 +326,14 @@ Eugene’s perplexity was little decreased, and a tinkle of the doorbell afforde
 “ ‘Confused’! I said I didn’t care to smoke. What in the world is confused about that?”
 
 ===Chinese===
+
 “你准是为什么事心烦意乱。考试不是都顺顺当当过来了吗？”
 
-“我当然过来了。你凭什么觉得我『怎么了』？”
+“我当然过来了。你凭什么觉得我‘怎么了’？”
 
 “你的气色是真苍白，爸爸也这么说；而且我觉得你说话的腔调听着——嗯，有点语无伦次。”
 
-“『语无伦次』！我说了我不想抽烟。这算哪门子语无伦次？”
+“‘语无伦次’！我说了我不想抽烟。这算哪门子语无伦次？”
 
 ===Original===
 “Nothing. But—”
@@ -392,13 +399,14 @@ Lucy shook her head despairingly. “You are the queerest person! You say you’
 “ ‘Excited’!” he stormed. “Do you dare to stand there and call me ‘excited’? I tell you, I never have been more calm or calmer in my life! I don’t know that a person needs to be called ‘excited’ because he demands explanations that are his simple due!”
 
 ===Chinese===
+
 “什么解释？”
 
 “他是不是叫人当玩意儿耍了！”乔治几乎嚷起来。“我*就*想知道这个！”
 
 露西无可奈何地摇头。“你可真是天下头一号怪人！你说你如今是男人了，说起话来却比孩子还孩子。你*到底*为什么这么激动？”
 
-“『激动』！”他勃然大怒。“你敢站在那儿说我『激动』？我告诉你，我平生从没有比这更冷静的时候，再冷静也没有了！一个人讨还本就归他的解释，难道就该落个『激动』的名声吗？”
+“‘激动’！”他勃然大怒。“你敢站在那儿说我‘激动’？我告诉你，我平生从没有比这更冷静的时候，再冷静也没有了！一个人讨还本就归他的解释，难道就该落个‘激动’的名声吗？”
 
 ===Original===
 “What in the world do you want me to explain?”
@@ -522,9 +530,10 @@ At that he caught one of her hands, and she turned to him: there were tears in h
 But George had become altogether jubilant, and he laughed triumphantly. “Good gracious, *that* isn’t solemn!”
 
 ===Chinese===
+
 “不，不！”她说着推开他，抽回了手。“乔治，咱们别谈庄严的事。”
 
-“『庄严的事』！比如什么？”
+“‘庄严的事’！比如什么？”
 
 “比如——订婚。”
 
@@ -540,13 +549,14 @@ But George had become altogether jubilant, and he laughed triumphantly. “Good 
 “I will if you’ll call me ‘dear’ again.”
 
 ===Chinese===
+
 “就庄严！”她抹着眼睛说。“对咱们俩，它庄严得过了头。”
 
 “不，一点儿也不！我——”
 
 “咱们坐下来，说点明白话吧，亲爱的，”她说。“你坐那边——”
 
-“你肯再叫我一声『亲爱的』，我就坐。”
+“你肯再叫我一声‘亲爱的’，我就坐。”
 
 ===Original===
 “No,” she said. “I’ll only call you that once again this summer—the night before you go away.”
@@ -558,13 +568,14 @@ But George had become altogether jubilant, and he laughed triumphantly. “Good 
 “I won’t promise that,” said the happy George. “I’ll only promise not to speak of it till the next time you call me ‘dear’; and you’ve promised to call me that the night before I leave for my senior year.”
 
 ===Chinese===
+
 “不行，”她说。“今年夏天我只再叫你一回——你动身的前一晚。”
 
 “那也只好将就，”他笑道，“只要我知道咱们订了婚就行。”
 
 “可咱们没有！”她抗声说。“你要不答应再不提这件事，直到——直到我让你提为止，咱们就永远不会订婚！”
 
-“这个我不答应，”喜气洋洋的乔治说。“我只答应，到你下回叫我『亲爱的』之前不提它；而你已经答应过，我动身去念四年级的前一晚叫我一回。”
+“这个我不答应，”喜气洋洋的乔治说。“我只答应，到你下回叫我‘亲爱的’之前不提它；而你已经答应过，我动身去念四年级的前一晚叫我一回。”
 
 ===Original===
 “Oh, but I didn’t!” she said earnestly, then hesitated. “Did I?”

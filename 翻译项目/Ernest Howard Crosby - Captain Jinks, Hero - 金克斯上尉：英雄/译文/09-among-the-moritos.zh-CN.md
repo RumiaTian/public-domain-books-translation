@@ -4,7 +4,7 @@
 On the following day headquarters were moved into San Diego. Sam was lodged in the town hall with the general, and Cleary got rooms close by. There were rumors of renewed activity on the part of the Cubapinos, but it was thought that their resistance for the future would be of a guerrilla nature. There was, however, one savage tribe to the north which had terrorized a large district of country, and the general decided that it must be subdued. Sam heard of this plan, but did not know whether he would be sent on the expedition or not, and urged Cleary to use his influence so that he might be one of the party.
 
 ===Chinese===
-第二天，司令部移驻圣迭戈（San Diego）。萨姆同将军一起被安置在镇公所里下榻，克利里（Cleary）则在近旁弄到了住处。有传言说古巴平诺人（Cubapinos）又要蠢蠢欲动，但大家都认为，他们今后的抵抗将带有游击的性质。不过，北边有一个野蛮部落，把一大片乡野搅得人心惶惶，将军决定非把它降服不可。萨姆听说了这个计划，却不知道自己会不会被派上这次远征，便催克利里去使动他的影响力，好让自己也跻身随队之列。
+第二天，司令部移驻圣迭戈（San Diego）。萨姆同将军一起被安置在镇公所里下榻，克利里（Cleary）则在近旁弄到了住处。有传言说古巴平人（Cubapinos）又要蠢蠢欲动，但大家都认为，他们今后的抵抗将带有游击的性质。不过，北边有一个野蛮部落，把一大片乡野搅得人心惶惶，将军决定非把它降服不可。萨姆听说了这个计划，却不知道自己会不会被派上这次远征，便催克利里去使动他的影响力，好让自己也跻身随队之列。
 
 ===Original===
 “I’ll manage it for you, old man,” said Cleary, two or three days after the battle. “I’ve got the general in a tight place, and all I’ve got to do is to let him know it and he’ll do whatever I want.”
@@ -34,7 +34,7 @@ On the following day headquarters were moved into San Diego. Sam was lodged in t
 
 “竟有这种事？”萨姆叫了起来，“这就说得通了——为什么第三旅那边看不懂命令，为什么我花了一整天才找到圣迭戈。不知道是真是假。那戈马尔多（Gomaldo）怎么反倒没打赢呢？想必就差一口气。”
 
-“他为什么没打赢，再明白不过了。”克利里说，“加西亚（Garcia）那家伙是他的间谍，还是个精明的间谍。他能从你我嘴里掏的都掏走了，不过也没多少油水。后来他又花钱买通了将军的土著仆人。战斗前夜你一走，他也溜之大吉，还从那土著仆人嘴里套出了一份口供，将军打算干什么，全在里头。半夜之前，他就把消息送到了戈马尔多手上；太阳还没出来，古巴平诺军队已经准备停当，专等我们的各路纵队开进——每一路都给设下了埋伏。倘若那些命令发得顺顺当当，我们早叫人家包了饺子，这是我的看法。可你瞧，命令全发岔了，各纵队走的全是岔路，可怜的戈马尔多的全盘计划都泡了汤。我看他准是把加西亚绞死了，谁叫他骗了他。开战之后，你就一直没见着将军的那个仆人，对吧？”
+“他为什么没打赢，再明白不过了。”克利里说，“加西亚（Garcia）那家伙是他的间谍，还是个精明的间谍。他能从你我嘴里掏的都掏走了，不过也没多少油水。后来他又花钱买通了将军的土著仆人。战斗前夜你一走，他也溜之大吉，还从那土著仆人嘴里套出了一份口供，将军打算干什么，全在里头。半夜之前，他就把消息送到了戈马尔多手上；太阳还没出来，古巴平军队已经准备停当，专等我们的各路纵队开进——每一路都给设下了埋伏。倘若那些命令发得顺顺当当，我们早叫人家包了饺子，这是我的看法。可你瞧，命令全发岔了，各纵队走的全是岔路，可怜的戈马尔多的全盘计划都泡了汤。我看他准是把加西亚绞死了，谁叫他骗了他。开战之后，你就一直没见着将军的那个仆人，对吧？”
 
 ===Original===
 “Now that you speak of it, I don’t think I have,” said Sam. “But he’s a great general all the same, don’t you think so?”
@@ -70,7 +70,7 @@ Sam sighed and made no other reply.
 
 “打赢那一仗，到底有没有我多少功劳？”
 
-“说老实话，萨姆——就咱俩私底下讲——我不知道有没有。可《里拉报》（The Lyre，谐音「说谎者」）会说有，历史便就此定案了。”
+“说老实话，萨姆——就咱俩私底下讲——我不知道有没有。可《里拉报》（The Lyre，谐音“说谎者”）会说有，历史便就此定案了。”
 
 萨姆叹了口气，再没有别的回答。
 
@@ -656,7 +656,7 @@ Carlos looked at it in ecstasy.
 
 “萨姆，脱衣服。”克利里低声道。萨姆一把扯掉外衣和衬衫，露出那位手艺高明的水手长留下的杰作。围拢来的野蛮人齐声发出一阵赞叹。卡洛斯猛冲上前，搂住他的脖子，用自己的鼻子在他鼻子上狠狠地蹭。
 
-“看在老天的份上，救救我，克利里！”萨姆喊道，“我这鼻子要变得比桑德斯（Saunder）的还惨了，玛丽安（Marian）对破鼻子是有偏见的。”
+“看在老天的份上，救救我，克利里！”萨姆喊道，“我这鼻子要变得比桑德斯的还惨了，玛丽安（Marian）对破鼻子是有偏见的。”
 
 克利里觉得还是不去干预为好，好在那首领终于蹭累了。克利里亮出自己胳膊上不起眼的刺花，詹姆斯上校也给他看自己胳膊上同样无关紧要的图案——他年轻时也刺过花——卡洛斯却几乎看都不看。他的心思全叫萨姆的红头发和他那斑驳多彩的皮肤占满了。
 

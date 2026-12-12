@@ -108,7 +108,7 @@ He shook his head in slow Dutch opposition.
 ===Original===
 In the end she had her way, partly because Pervus was too occupied with his own endless work to oppose her; and partly because he was, in his undemonstrative way, still in love with his vivacious, nimble-witted, high-spirited wife, though to her frantic goadings and proddings he was as phlegmatically oblivious as an elephant to a pin prick. Year in, year out, he maintained his slow-plodding gait, content to do as his father had done before him; content to let the rest of High Prairie pass him on the road. He rarely showed temper. Selina often wished he would. Sometimes, in a sort of hysteria of hopelessness, she would rush at him, ruffle up his thick coarse hair, now beginning to be threaded with gray; shake his great impassive shoulders.
 ===Chinese===
-到头来她还是遂了愿，一半因为珀维斯自家没完没了的活计缠身，腾不出手来拦她；一半因为以他不露声色的方式，他仍旧爱着他这个活泼鲜灵、脑子伶俐、意气飞扬的妻子——虽说她连催带戳、急得发疯，他却浑然不觉，淡定得像大象挨了根针扎。年复一年，他保持着他那迟缓沉拖的步子，满足于照他父亲的老法子行事；满足于让高草原其余的人在路上一个个超过去。他难得动怒。塞莉娜倒常常巴望他动怒。有时，在一种绝望之极的癔症里，她会朝他扑过去，揉乱他一头浓密的粗发——那头发已开始夹起白丝了；摇撼他副宽阔而无动于衷的肩膀。
+到头来她还是遂了愿，一半因为珀维斯自家没完没了的活计缠身，腾不出手来拦她；一半因为以他不露声色的方式，他仍旧爱着他这个活泼鲜灵、脑子伶俐、意气飞扬的妻子——虽说她连催带戳、急得发疯，他却浑然不觉，淡定得像大象挨了根针扎。年复一年，他保持着他那迟缓沉拖的步子，满足于照他父亲的老法子行事；满足于让高草原其余的人在路上一个个超过去。他难得动怒。塞莉娜倒常常巴望他动怒。有时，在一种绝望之极的癔症里，她会朝他扑过去，揉乱他一头浓密的粗发——那头发已开始夹起白丝了；摇撼他那副宽阔而无动于衷的肩膀。
 
 ===Original===
 “Pervus! Pervus! if you’d only get mad﻿—real mad! Fly into a rage. Break things! Beat me! Sell the farm! Run away!” She didn’t mean it, of course. It was the vital and constructive force in her resenting his apathy, his acceptance of things as they were.
@@ -228,7 +228,7 @@ Selina’s heart was an engine pumping terror, hate, agony through her veins. Ha
 ===Original===
 “Oh, I did. It is. It could be. It﻿—Oh, what’s the use of talking like that now! Look at him! Don’t, Sobig! Don’t, baby. How hot his head is! Listen! Is that Jan with the doctor? No. No, it isn’t. Mustard plasters. Are you sure that’s the right thing?”
 ===Chinese===
-「哦，我是说过。它是。它本可以是的。它——哦，这会儿说这些还有什么用！看看他！别这样，「这么大」！别这样，宝贝。他脑袋多烫啊！听！是扬带着大夫回来了吗？不。不，不是。芥末膏。你敢肯定那东西对症吗？」
+「哦，我是说过。它是。它本可以是的。它——哦，这会儿说这些还有什么用！看看他！别这样，『这么大』！别这样，宝贝。他脑袋多烫啊！听！是扬带着大夫回来了吗？不。不，不是。芥末膏。你敢肯定那东西对症吗？」
 
 ===Original===
 It was before the day of the omnipresent farmhouse telephone and the farmhouse Ford. Jan’s trip to High Prairie village for the doctor and back to the farm meant a delay of hours. But within two days the boy was again about, rather pale, but otherwise seeming none the worse for his experience.

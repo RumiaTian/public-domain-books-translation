@@ -82,6 +82,7 @@ Philammon misinterpreted the intense interest of her tone, and if he did not shr
 "Not while the first man I ever met in the world stays in it," answered Pelagia, as she skipped into the palanquin, taking care to show the most lovely white heel and ankle, and, like the Parthian, send a random arrow as she retreated. But the dart was lost on Philammon, who had been already hustled away by the bevy of laughing attendants, amid baskets, dressing-cases, and birdcages, and was fain to make his escape into the Babel round, and inquire his way to the patriarch's house.
 
 ===Chinese===
+
 菲拉蒙呢，既得了放行的许可，自然又舍不得走了——无论如何，他总得回去向东道主道一声谢。他老大不情愿地转身回去，尽量快当些，正撞见佩拉吉娅和她那位巨人般的情人就要钻进一顶步辇。他垂着眼走近那条美艳的毒蛇，结结巴巴地说了几句客套话；她却满面春风，立时转过脸来。
 
 「临别之前，再多跟我们讲讲你自己的事罢。你说得一口漂亮的希腊语——地道的雅典腔。能再听见自己家乡的口音，真叫人开心。你到过雅典么？」
@@ -104,7 +105,7 @@ Philammon misinterpreted the intense interest of her tone, and if he did not shr
 
 「丢下那野人，来罢。」步辇里传来阿玛尔闷声闷气的吼声，「你总不至于打算当修女去罢，我希望？」
 
-「只要我在这世上遇见的头一个男人还活着，我就当不了修女。」佩拉吉娅答道，一面轻巧地跳进步辇，特意亮出她那雪白可爱的脚后跟和脚踝，像帕提亚人（the Parthian）一样，一边退一边射出一支冷箭。可这一箭在菲拉蒙身上却全白费了——他早被那一群嘻嘻哈哈的侍女推推搡搡地裹走了，在篮子、妆奁、鸟笼之间好容易脱身，钻进周围那一片巴别塔（Babel）似的喧嚷里，打听起往宗主教宅邸的路来。
+「只要我在这世上遇见的头一个男人还活着，我就当不了修女。」佩拉吉娅答道，一面轻巧地跳进步辇，特意亮出她那雪白可爱的脚后跟和脚踝，像帕提亚人（the Parthian）一样，一边退一边射出一支冷箭。可这一箭在菲拉蒙身上却全白费了——他早被那一群嘻嘻哈哈的侍女推推搡搡地裹走了，在篮子、妆奁、鸟笼之间好容易脱身，钻进周围那一片巴别城（Babel）似的喧嚷里，打听起往宗主教宅邸的路来。
 
 ===Original===
 "Patriarch's house?" answered the man whom he first addressed, a little lean, swarthy fellow, with merry black eyes, who, with a basket of fruit at his feet, was sunning himself on a baulk of timber, meditatively chewing the papyrus-cane, and examining the strangers with a look of absurd sagacity. "I know it; without a doubt I know it; all Alexandria has good reason to know it. Are you a monk?"
@@ -122,6 +123,7 @@ Philammon misinterpreted the intense interest of her tone, and if he did not shr
 "The fountain of classic wisdom, Hypatia herself. As the ancient sage﻿—the name is unimportant to a monk﻿—pumped water nightly that he might study by day, so I, the guardian of cloaks and parasols, at the sacred doors of her lecture-room, imbibe celestial knowledge. From my youth I felt in me a soul above the matter-entangled herd. She revealed to me the glorious fact, that I am a spark of Divinity itself. A fallen star, I am, sir!" continued he, pensively, stroking his lean stomach﻿—"a fallen star!﻿—fallen, if the dignity of philosophy will allow of the simile, among the hogs of the lower world﻿—indeed, even into the hog-bucket itself. Well, after all, I will show you the way to the Archbishop's. There is a philosophic pleasure in opening one's treasures to the modest young. Perhaps you will assist me by carrying this basket of fruit?" And the little man jumped up, put his basket on Philammon's head, and trotted off up a neighbouring street.
 
 ===Chinese===
+
 「宗主教宅邸？」被他头一个问到的那人答道。那是个又瘦又黑的小个子，一双黑眼珠透着促狭，脚边搁着一篮果子，正坐在一根木料上晒太阳，若有所思地嚼着纸莎草秆，以一种滑稽的精明神气打量着这群陌生人。「我知道；我当然知道；全亚历山大城的人都有十足的理由知道那地方。你是修士？」
 
 「是。」
@@ -134,7 +136,7 @@ Philammon misinterpreted the intense interest of her tone, and if he did not shr
 
 「那么请问，」菲拉蒙半是好笑地问，「您的哲学老师又是哪一位呢？」
 
-「古典智慧之泉，希帕蒂娅（Hypatia）她本人。古时那位圣贤——名字对修士来说无关紧要——夜里汲水，好白天读书；我也一样，我在她讲坛那神圣的门口替人看管外衣和阳伞，借此啜饮属天的学问。我自幼便觉着自己有一颗灵魂，高出那一群落入尘网、纠缠于物质中的芸芸众生。她向我揭示了一桩荣耀的事实：我乃是神性本身的一粒火星。我是一颗坠落的星辰啊，先生！」他若有所思地说着，抚摸着自己干瘪的肚子——「一颗坠落的星辰！——坠落，倘若哲学的尊严容许这样的比喻的话，落到了下界那群猪猡中间——说实在的，简直是落进了猪食桶里头。也罢，罢了，我还是领你去大主教宅邸罢。把自己这一肚子宝货向谦逊的少年倾倒出来，原是哲学家的乐趣。也许你肯帮我提一提这篮果子？」小个子说罢跳起身来，把果篮往菲拉蒙头上一扣，便撒开腿顺着旁边一条街小跑而去。
+「古典智慧之泉，希帕蒂娅（Hypatia）她本人。古时那位圣贤——名字对修士来说无关紧要——夜里汲水，好白天读书；我也一样，我在她讲坛那神圣的门口替人看管外衣和阳伞，借此啜饮属天的学问。我自幼便觉着自己有一颗灵魂，高出那一群落入尘网、纠缠于物质中的芸芸众生。她向我揭示了一桩荣耀的事实：我乃是神性本身的一粒火星。我是一颗坠落的星辰啊，先生！」他若有所思地说着，抚摸着自己干瘪的肚子——「一颗坠落的星辰！——坠落，倘若哲学的尊严容许这样的比喻的话，落到了下界那群猪猡中间——说实在的，简直是落进了猪食桶里头。也罢，罢了，我还是领你去宗主教宅邸罢。把自己这一肚子宝货向谦逊的少年倾倒出来，原是哲学家的乐趣。也许你肯帮我提一提这篮果子？」小个子说罢跳起身来，把果篮往菲拉蒙头上一扣，便撒开腿顺着旁边一条街小跑而去。
 
 ===Original===
 Philammon followed, half contemptuous, half wondering at what this philosophy might be, which could feed the self-conceit of anything so abject as his ragged little apish guide; but the novel roar and whirl of the street, the perpetual stream of busy faces, the line of curricles, palanquins, laden asses, camels, elephants, which met and passed him, and squeezed him up steps and into doorways, as they threaded their way through the great Moon-gate into the ample street beyond, drove everything from his mind but wondering curiosity, and a vague, helpless dread of that great living wilderness, more terrible than any dead wilderness of sand which he had left behind. Already he longed for the repose, the silence of the Laura﻿—for faces which knew him and smiled upon him; but it was too late to turn back now. His guide held on for more than a mile up the great main street, crossed in the centre of the city, at right angles, by one equally magnificent, at each end of which, miles away, appeared, dim and distant over the heads of the living stream of passengers, the yellow sand-hills of the desert; while at the end of the vista in front of them gleamed the blue harbour, through a network of countless masts.
@@ -144,11 +146,12 @@ At last they reached the quay at the opposite end of the street; and there burst
 "There!﻿—Behold our works! Us Greeks!﻿—us benighted heathens! Look at it and feel yourself what you are, a very small, conceited, ignorant young person, who fancies that your new religion gives you a right to despise everyone else. Did Christians make all this? Did Christians build that Pharos there on the left horn﻿—wonder of the world? Did Christians raise that mile-long mole which runs towards the land, with its two drawbridges, connecting the two ports? Did Christians build this esplanade, or this gate of the Sun above our heads? Or that Caesareum on our right here? Look at those obelisks before it!" And he pointed upwards to those two world-famous ones, one of which still lies on its ancient site, as Cleopatra's Needle. "Look up! look up, I say, and feel small﻿—very small indeed! Did Christians raise them, or engrave them from base to point with the wisdom of the ancients? Did Christians build that Museum next to it, or design its statues and its frescoes﻿—now, alas! reechoing no more to the hummings of the Attic bee? Did they pile up out of the waves that palace beyond it, or that Exchange? or fill that Temple of Neptune with breathing brass and blushing marble? Did they build that Timonium on the point, where Antony, worsted at Actium, forgot his shame in Cleopatra's arms? Did they quarry out that island of Antirrhodus into a nest of docks, or cover those waters with the sails of every nation under heaven? Speak! Thou son of bats and moles﻿—thou six feet of sand﻿—thou mummy out of the cliff caverns! Can monks do works like these?"
 
 ===Chinese===
+
 菲拉蒙跟在后头，一半是轻蔑，一半又是好奇：这般哲学究竟是什么玩意儿，竟能喂养出他那衣衫褴褛、猴里猴气的小向导如此卑琐之人的自命不凡；可街上那闻所未闻的喧嚣与流转，那川流不息的忙碌面孔，那迎面而来又擦身而过的一长列双轮车、步辇、驮货的毛驴、骆驼、大象，把他挤上了台阶、又挤进了门洞——他们就这样穿过那座巍峨的月亮门，钻进门后宽敞的大街——这一切把他心里别的念头都赶得精光，只剩下好奇的惊异，以及对眼前这片活生生的荒原一种朦胧而无助的恐惧，这荒原比他身后那片死寂的沙漠还要可怕。他已开始怀念劳拉（the Laura）的安宁、劳拉的静默——怀念那些认得他、对他含笑的脸了；可如今回头已经太迟。他的向导沿着那条宽阔的大街一径走了足有一英里多，这条街在城市正中，被另一条同样宏伟的大街成直角地交叉穿过；那两条街的两端、几英里开外，在川流不息的行人头顶上，远远地、朦朦胧胧地现出沙漠的黄沙丘；而他们这一头，长街尽头的远景里，透过无数桅杆织成的罗网，闪着碧蓝的港湾。
 
 终于他们走到了长街那一头的码头；于是一片浩大的半圆形碧海，环以宫殿与塔楼，赫然扑入菲拉蒙惊愕的眼帘。……他不由自主地站住了；他那小向导也站住了，斜着眼瞟这年轻修士，要看这一幅壮阔的全景在他身上会产生怎样的效果。
 
-「瞧罢！——看看我们的手笔！我们希腊人的！——我们这群蒙昧的异教徒的！看看它，也看看你自己是个什么东西罢——一个又渺小、又自负、又无知的小青年，还自以为信了新宗教便有了藐视一切人的资格。这一切是基督徒造的么？左边那一角上的法罗斯（the Pharos）灯塔——天下的奇观——是基督徒造的么？那条一英里长、直通陆地、带着两道吊桥、连起两座港口的防波堤，是基督徒造的么？这片滨海大道，还有我们头顶上这座太阳门，是基督徒造的么？又或我们右边这座凯撒里乌姆（the Caesareum）？瞧瞧它前面那两根方尖碑！」他仰头指着那两根举世闻名的石柱——其中一根至今仍卧在原处，即所谓「克娄巴特拉之针（Cleopatra's Needle）」。「抬头看！抬头看呀，我说，然后觉着自己的渺小罢——实实在在的渺小！方尖碑是基督徒竖起来的么？从底到尖刻满古人智慧铭文的，是基督徒么？它旁边那座博物院（the Museum）是基督徒造的么？那些雕像、那些壁画是基督徒设计的么——可惜啊，那博物院如今再听不到阿提卡蜜蜂（Attic bee，喻典雅希腊语的吟哦）的嗡嗡声了！它那一头那座从波涛里堆起来的宫殿，或者那座交易所，是基督徒造的么？那座海神庙（Neptune）里栩栩如生的铜像和含羞带红的雕像，是基督徒填进去的么？那座岬角上的提蒙宅（Timonium）——安东尼（Antony）在亚克兴（Actium）战败后，便是在那里、投进克娄巴特拉（Cleopatra）怀中忘却耻辱的——是基督徒造的么？他们把安提罗得斯岛（Antirrhodus）开凿成一窝船坞的么？他们用普天之下各国的帆篷覆盖了这片水域的么？说话呀！你这蝙蝠和鼹鼠的儿子——你这六英尺长的沙土——你这崖洞里爬出来的木乃伊！修士能造出这样的工程么？」
+「瞧罢！——看看我们的手笔！我们希腊人的！——我们这群蒙昧的异教徒的！看看它，也看看你自己是个什么东西罢——一个又渺小、又自负、又无知的小青年，还自以为信了新宗教便有了藐视一切人的资格。这一切是基督徒造的么？左边那一角上的法罗斯（the Pharos）灯塔——天下的奇观——是基督徒造的么？那条一英里长、直通陆地、带着两道吊桥、连起两座港口的防波堤，是基督徒造的么？这片滨海大道，还有我们头顶上这座日城门，是基督徒造的么？又或我们右边这座凯撒里乌姆（the Caesareum）？瞧瞧它前面那两根方尖碑！」他仰头指着那两根举世闻名的石柱——其中一根至今仍卧在原处，即所谓「克娄巴特拉之针（Cleopatra's Needle）」。「抬头看！抬头看呀，我说，然后觉着自己的渺小罢——实实在在的渺小！方尖碑是基督徒竖起来的么？从底到尖刻满古人智慧铭文的，是基督徒么？它旁边那座博物院（the Museum）是基督徒造的么？那些雕像、那些壁画是基督徒设计的么——可惜啊，那博物院如今再听不到阿提卡蜜蜂（Attic bee，喻典雅希腊语的吟哦）的嗡嗡声了！它那一头那座从波涛里堆起来的宫殿，或者那座交易所，是基督徒造的么？那座海神庙（Neptune）里栩栩如生的铜像和含羞带红的雕像，是基督徒填进去的么？那座岬角上的提蒙宅（Timonium）——安东尼（Antony）在亚克兴（Actium）战败后，便是在那里、投进克娄巴特拉（Cleopatra）怀中忘却耻辱的——是基督徒造的么？他们把安提罗得斯岛（Antirrhodus）开凿成一窝船坞的么？他们用普天之下各国的帆篷覆盖了这片水域的么？说话呀！你这蝙蝠和鼹鼠的儿子——你这六英尺长的沙土——你这崖洞里爬出来的木乃伊！修士能造出这样的工程么？」
 
 ===Original===
 "Other men have laboured, and we have entered into their labours," answered Philammon, trying to seem as unconcerned as he could. He was, indeed, too utterly astonished to be angry at anything. The overwhelming vastness, multiplicity, and magnificence of the whole scene; the range of buildings, such as mother earth never, perhaps, carried on her lap before or since, the extraordinary variety of form﻿—the pure Doric and Ionic of the earlier Ptolemies, the barbaric and confused gorgeousness of the later Roman, and here and there an imitation of the grand elephantine style of old Egypt, its gaudy colours relieving, while they deepened, the effect of its massive and simple outlines; the eternal repose of that great belt of stone contrasting with the restless ripple of the glittering harbour, and the busy sails which crowded out into the sea beyond, like white doves taking their flight into boundless space?﻿—all dazzled, overpowered, saddened him.﻿ …This was the world.﻿ …Was it not beautiful?﻿ …Must not the men who made all this have been﻿—if not great﻿ …yet﻿ …he knew not what? Surely they had great souls and noble thoughts in them! Surely there was something godlike in being able to create such things! Not for themselves alone, too; but for a nation﻿—for generations yet unborn.﻿ …And there was the sea﻿…and beyond it, nations of men innumerable.﻿ …His imagination was dizzy with thinking of them. Were they all doomed﻿—lost?﻿ …Had God no love for them?
@@ -176,9 +179,10 @@ Philammon's eye fell on some new masonry in the pediment, ornamented with Christ
 "Exactly so; you will know your way back, having already traversed it."
 
 ===Chinese===
+
 「别人劳苦，我们享受他们的劳苦所得罢了。」菲拉蒙答道，竭力装出一副若无其事的样子。他委实是惊得呆了，对什么也生不起气来。整个场面那压倒一切的恢弘、繁复与壮丽；那一长列的建筑——大地母亲从前不曾、日后也再不曾把这样的建筑揽在膝上——形态上那非凡的纷繁多样：早期托勒密诸王（Ptolemies）那纯粹的多立克式（Doric）和爱奥尼亚式（Ionic），晚期罗马式那蛮荒而杂乱的华艳，还有这里那里对古埃及那种雄浑如象的风格的模仿，它那艳丽的色彩，在加深那些厚重而简练的轮廓的效果之余，又恰好把它们衬了出来；那条石头的大腰带永恒的静谧，与闪闪发光的港湾上永不休止的涟漪、以及蜂拥着驶向海外的那一片忙碌的帆影——白鸽似地飞入无边无际的空间——两相对照？——这一切炫目地、铺天盖地地、又带着几分悲凉地向他压来。……这便是那世界了。……它难道不美么？……造出这一切的人，纵算不得伟大……也总……他说不上来是什么？他们里头必有伟大的灵魂和高贵的思想！能够创造出这样的东西来，其中必有几分神圣！何况也不只为自己；乃是为一个民族——为尚未出世的世世代代。……那边是海……海的那边，是数不胜数的人的国族。……他一想到他们，想象便直发晕。他们全都注定灭亡了么——全沉沦了？……上帝对他们便没有爱么？
 
-末了他好不容易定下神来，想起了自己的差事，便又问起大主教宅邸的路。
+末了他好不容易定下神来，想起了自己的差事，便又问起宗主教宅邸的路。
 
 「这边走，年轻的无名小卒！」小个子答道，领着他从方尖碑脚下绕过凯撒里乌姆的正面前行。
 
@@ -188,7 +192,7 @@ Philammon's eye fell on some new masonry in the pediment, ornamented with Christ
 
 「这是凯撒里乌姆。它如今暂时成了一座教堂。不朽的众神，眼下算是屈尊让出了他们的权利；可它终归还是凯撒里乌姆。这边走；沿这条街往右拐。那儿，」他指了指博物院侧壁上的一道门，「是缪斯诸神（Muses）最后的栖所——希帕蒂娅的讲坛，也就是鄙人就读的所在。而这儿，」他在街对面一座华宅门前停下，「便是那位蒙雅典娜（Athene）眷爱的有福之人——埃及的蛮子们把这位女神叫作奈特（Neith），我们马其顿人（Macedonia）则沿用希腊古老的称呼——的府邸。……你可以放下篮子了。」他敲了敲门，把果子交给一个黑皮肤的门房，朝菲拉蒙彬彬有礼地一躬身，似是要告辞了。
 
-「可大主教宅邸在哪儿？」
+「可宗主教宅邸在哪儿？」
 
 「就在塞拉匹斯神庙（the Serapeium）近旁。你不会找不到的：高地上立着四百根大理石柱，如今已被基督教的迫害者们糟蹋得不成样子——」
 
@@ -304,9 +308,10 @@ But before Philammon could refuse, an uproar arose within, a rush outward of the
 The rest of the sentence disappeared with the speaker, as a sudden opening of the mob let him drop, and buried him under innumerable legs.
 
 ===Chinese===
+
 「这就是宗主教宅邸？」
 
-「宗主教的口味要平民得多。据说他只住着两间又脏又小的屋子——倒也颇知分寸。宗主教宅邸？正好是它的反面呢，我的小朋友——或者说，倘若此物在宇宙中当真存在的话；至于这一点，希帕蒂娅是有保留的。这里是艺术与美的殿堂；是诗神灵感的德尔斐（Delphi）宝鼎；是劳苦众生喘口气儿的慰藉；一句话，是剧院；你们的宗主教，倘若办得到，恨不得明日便把它改作一处——可哲学家不该出言不逊。啊！我瞧见总督的衙役在门口。他这是在「安排节目」，我们这儿是这么叫的；布置安排；简而言之，便是顺应公众的口味，敲定今日的菜单。每逢此日，便有一位滑稽哑剧伶人在此登台——颇得一些人欣赏，尤其是犹太人。在更高雅的趣味看来，他的许多身段——尤其是那往后一缩——都欠缺真正的古风严整——整个儿说起来，或者可以称作不雅。可疲倦的香客总得找点乐子。我们进去听听罢。」
+「宗主教的口味要平民得多。据说他只住着两间又脏又小的屋子——倒也颇知分寸。宗主教宅邸？正好是它的反面呢，我的小朋友——或者说，倘若此物在宇宙中当真存在的话；至于这一点，希帕蒂娅是有保留的。这里是艺术与美的殿堂；是诗神灵感的德尔斐（Delphi）宝鼎；是劳苦众生喘口气儿的慰藉；一句话，是剧院；你们的宗主教，倘若办得到，恨不得明日便把它改作一处——可哲学家不该出言不逊。啊！我瞧见总督的衙役在门口。他这是在『安排节目』，我们这儿是这么叫的；布置安排；简而言之，便是顺应公众的口味，敲定今日的菜单。每逢此日，便有一位滑稽哑剧伶人在此登台——颇得一些人欣赏，尤其是犹太人。在更高雅的趣味看来，他的许多身段——尤其是那往后一缩——都欠缺真正的古风严整——整个儿说起来，或者可以称作不雅。可疲倦的香客总得找点乐子。我们进去听听罢。」
 
 菲拉蒙还没来得及拒绝，里头已闹腾起来——人群往外涌，总督的衙役往里冲。
 
@@ -342,11 +347,12 @@ In vain Philammon and the monks around him knocked and beat at the gates; they w
 A tumultuous hour, or more, was passed in the street before he could gain entrance; and then he was swept, along with the mob in which he had been fast wedged, through a dark low passage, and landed breathless in a quadrangle of mean and new buildings, overhung by the four hundred stately columns of the ruined Serapeium. The grass was already growing on the ruined capitals and architraves.﻿ …Little did even its destroyers dream then, that the day would come when one only of that four hundred would be left, as "Pompey's Pillar," to show what the men of old could think and do.
 
 ===Chinese===
+
 菲拉蒙一听见「逼迫」二字，便按捺不住心头的怒火，又被周围那一声声呼喊激得发了狂，只觉自己凶猛地从人群里挤将过去，直挤到最前排：那里一道镂空的高大铁门挡住了去路，却将门内正演着的惨剧尽收眼底——那可怜无辜的人被吊在绞刑架上，每挨一下行刑者的皮鞭，便扭曲着、惨叫一声。
 
 菲拉蒙和周围的修士们捶门打门，全是徒劳；门里的衙役只以哄笑和讥讽作答，咒骂亚历山大城这群刁民，连同他们的宗主教、教士、圣徒和教堂，并向外头每一个人许诺：轮到他们，也为期不远；而那惨绝的尖叫声越来越弱、越来越弱，末了，一阵痉挛般的战栗之后，那具被糟蹋得血肉模糊的身躯里，一切动作与痛苦便永远地止息了。
 
-「他们杀了他！害他殉道了！回大主教那儿去！到宗主教宅邸去：他会替我们报仇！」随着这骇人的噩耗、以及随之而来的口号一层层向外传开，众人如同一人似的掉过头去，穿过一条街又一条街，涌向区利罗（Cyril）的宅邸；菲拉蒙怀着恐惧、愤怒与怜悯，几乎不能自持，跟着众人一路狂奔。
+「他们杀了他！害他殉道了！回宗主教那儿去！到宗主教宅邸去：他会替我们报仇！」随着这骇人的噩耗、以及随之而来的口号一层层向外传开，众人如同一人似的掉过头去，穿过一条街又一条街，涌向区利罗（Cyril）的宅邸；菲拉蒙怀着恐惧、愤怒与怜悯，几乎不能自持，跟着众人一路狂奔。
 
 在街上挤了足有一个多时辰的乱哄哄的工夫，他才得以进门；随即他便被那群死死裹住他的人流，连同自己一起，卷过一条又低又暗的过道，气喘吁吁地落在一个四方院子里——院子里是些寒碜的新屋，头顶上却被破败的塞拉匹斯神庙那四百根巍峨的石柱俯压着。残破的柱头和额枋上，已经长出了青草。……就连它的毁坏者当时也做梦不曾想到，终有一日，这四百根里头只会剩下一根，被人唤作「庞培柱（Pompey's Pillar）」，独自向人证明古人能想什么、能做什么。
 
@@ -370,6 +376,7 @@ A curtain hung across the door of the inner chamber, through which Philammon cou
 "Who spoke of the prefect? Whosoever is a tyrant, and a murderer, and an oppressor of the poor, and a favourer of the philosophy which despises and enslaves the poor, should not he perish, though he be seven times a prefect?"
 
 ===Chinese===
+
 菲拉蒙好容易从人堆里挣脱出来，把贴身带着的那封信，交到一位正混在人群里的教士手中；那教士招手引他穿过一道走廊，上一段楼梯，进了一间又大又低又寒碜的屋子——就这样，凭着基督教有史以来头一次在地上建立的那四海一家的同袍之谊，不出五分钟，菲拉蒙便在等候地中海以南最有权势之人的传唤了。
 
 一道帘子挂在里间门口，菲拉蒙隔着帘子，清清楚楚听得见有人在里头急切而凶狠地来回踱步。
@@ -382,7 +389,7 @@ A curtain hung across the door of the inner chamber, through which Philammon cou
 
 「这样一场审判，无论怎样公义，我怕只怕会开罪大人。」
 
-「大人！他那位暴君！俄瑞斯忒斯（Orestes）为何对那些受割礼的人卑躬屈膝，还不是因为他们借钱给他和他的爪牙？只要他们肯为他出力，他便是在亚历山大城里养一窝恶鬼也情愿！却又拿他们来对付我和我的人，拿挑动暴民互斗来叫宗教蒙羞，末了还闹出这样的暴行！谋反？他们还不够谋反的由头么？我越早除掉他们一个诱因越好：叫那另一个诱诱因的人也小心些罢，免得他的报应转眼就到！」
+「大人！他那位暴君！俄瑞斯忒斯（Orestes）为何对那些受割礼的人卑躬屈膝，还不是因为他们借钱给他和他的爪牙？只要他们肯为他出力，他便是在亚历山大城里养一窝恶鬼也情愿！却又拿他们来对付我和我的人，拿挑动暴民互斗来叫宗教蒙羞，末了还闹出这样的暴行！谋反？他们还不够谋反的由头么？我越早除掉他们一个诱因越好：叫那另一个诱因的人也小心些罢，免得他的报应转眼就到！」
 
 「总督大人，圣座？」那声音狡猾地探问。
 
@@ -452,9 +459,10 @@ At this moment a deacon entered.﻿ …"Your holiness, the rabbis of the accurse
 Cyril shook his head laughingly.﻿ …"Go into the next room, my son.﻿ …No, Peter, put him under some fiery saint, some true Boanerges, who will talk him down, and work him to death, and show him the best and worst of everything. Cleitophon will be the man. Now then, let me see my engagements; five minutes for these Jews﻿—Orestes did not choose to frighten them: let us see whether Cyril cannot; then an hour to look over the hospital accounts; an hour for the schools; a half-hour for the reserved cases of distress; and another half-hour for myself; and then divine service. See that the boy is there. Do bring in every one in their turn, Peter mine. So much time goes in hunting for this man and that man﻿…and life is too short for all that. Where are these Jews?" and Cyril plunged into the latter half of his day's work with that untiring energy, self-sacrifice, and method, which commanded for him, in spite of all suspicions of his violence, ambition, and intrigue, the loving awe and implicit obedience of several hundred thousand human beings.
 
 ===Chinese===
+
 正此时，一个执事进来。……「圣座，那可咒诅之族的拉比们已在楼下，奉命而来。我们是从后门领他们进来的，怕的是——」
 
-「对，对。他们若出个意外，便要坏了我们的事。我不会忘记你的功劳。领他们上来。彼得，把这少年带走，引他去见parabolani（教会的抚慰弟兄会）。……谁做他的上手最合适？」
+「对，对。他们若出个意外，便要坏了我们的事。我不会忘记你的功劳。领他们上来。彼得，把这少年带走，引他去见教会的抚慰弟兄会（parabolani）。……谁做他的上手最合适？」
 
 「提奥庞普斯（Theopompus）弟兄格外清醒、温和。」
 
@@ -468,7 +476,8 @@ He was just weltering about in a dreary dream-jumble of Goths dancing with distr
 Whereat he sat up in his truckle-bed, tried to recollect where he was, and having with some trouble succeeded, threw on his sheepskin, and jumped up to ask the news from the deacons and monks who were hurrying along the corridor outside.﻿ …"Yes, Alexander's church was on fire;" and down the stairs they poured, across the courtyard, and out into the street, Peter's tall figure serving as a standard and a rallying point.
 
 ===Chinese===
-于是菲拉蒙便随那群parabolani——一种有组织的教区探访队——出去了。……那天下午，在他们带领下，他看见了这世界的阴暗面——与码头上那一幅明丽的全景恰恰相反的一面。在那肮脏悲惨、污秽、放荡、愚昧、凶狠、心怀不满之中，肉体、居所、灵魂都无人过问，民政官府唯独在毫无目的、血腥的暴动里才显出他们的存在——旧日希腊裔的黎民百姓，便如此一堆一堆地挨饿、腐烂，紧挨着天下最大的粮食外运港。在这一群人中间，那些教区探访员或许带着几分酷烈、几分狂热，却毕竟在他们中间、为他们而日夜劳苦。菲拉蒙也便跟着他们一同一头扎进活计里：送饭送衣，搀病人进医院，抬死人去下葬；清扫那一间间染了病的屋子——那些地段的热病几乎全年不断——又用从上头来的赦罪之音安慰临终的人；直到大多数人都得回去做晚祷。他却被上司留下，在一个病榻前守着，直到夜深才回到住处，被人禀报读经员彼得，说他行事为人「像个上帝的人」；这话倒也千真万确，因为他本是个修士，做这一切并无半点自以为高尚或舍己的念头。于是他往一张滚轮小床上一倒——那床是长廊上一排许多小屋中的一间——转眼便睡熟了。
+
+于是菲拉蒙便随那群抚慰弟兄会（parabolani）——一种有组织的教区探访队——出去了。……那天下午，在他们带领下，他看见了这世界的阴暗面——与码头上那一幅明丽的全景恰恰相反的一面。在那肮脏悲惨、污秽、放荡、愚昧、凶狠、心怀不满之中，肉体、居所、灵魂都无人过问，民政官府唯独在毫无目的、血腥的暴动里才显出他们的存在——旧日希腊裔的黎民百姓，便如此一堆一堆地挨饿、腐烂，紧挨着天下最大的粮食外运港。在这一群人中间，那些教区探访员或许带着几分酷烈、几分狂热，却毕竟在他们中间、为他们而日夜劳苦。菲拉蒙也便跟着他们一同一头扎进活计里：送饭送衣，搀病人进医院，抬死人去下葬；清扫那一间间染了病的屋子——那些地段的热病几乎全年不断——又用从上头来的赦罪之音安慰临终的人；直到大多数人都得回去做晚祷。他却被上司留下，在一个病榻前守着，直到夜深才回到住处，被人禀报读经员彼得，说他行事为人「像个上帝的人」；这话倒也千真万确，因为他本是个修士，做这一切并无半点自以为高尚或舍己的念头。于是他往一张滚轮小床上一倒——那床是长廊上一排许多小屋中的一间——转眼便睡熟了。
 
 他正淹没在一团乱糟糟的梦里：哥特人与教区探访员们一同跳舞；佩拉吉娅化作天使、长着孔雀翅膀；希帕蒂娅长着角和分趾蹄、同时骑着三头河马在剧院里绕圈；区利罗站在一扇敞开的窗前，骇人地咒骂着，拿花盆砸他——诸如此类，都是他白日印象的自生自长的尾茬；忽然，他被外头街上匆忙的脚步声和喊叫声惊醒——那些声音随着他渐渐清醒，一点一点地成形为：「亚历山大教堂失火啦！好基督徒们，救命啊！火！救命啊！」
 
@@ -492,6 +501,7 @@ Peter turned at once, and fled as quickly as he had pursued; while Philammon, co
 "Assassins!" "Jews!" "A conspiracy!" Up rose a Babel of doubtful voices. The foe appeared in sight, advancing stealthily, and the whole party took to flight, led once more by Peter, who seemed determined to make free use, in behalf of his own safety, of the long legs which nature had given him.
 
 ===Chinese===
+
 众人冲出门洞时，菲拉蒙从里头的黑暗一下子转到外头泻满大街、墙垣和闪闪屋顶的月色与星光里，被晃得眼花，不由得迟疑了一瞬。这一迟疑大约便救了他的命；因为转眼间他便瞧见一个黑影从暗处扑出，一柄长刀在他眼前一闪，他身旁的一个祭司便呻吟一声倒在石板地上；那刺客顺着街飞奔而去，修士和抚慰弟兄们紧紧追赶。
 
 菲拉蒙跑起来像沙漠里的鸵鸟一般，转眼间除彼得之外谁都落在了他后头；此时又有几个黑影从门洞和角落里蹿出，加入了——或者像是加入了——追击的队伍。然而跑了一百来码之后，他们忽然在一条小巷口对面收住了脚；那刺客也停了下来。彼得疑心有诈，放慢步子，一把抓住菲拉蒙的胳膊。
@@ -506,7 +516,7 @@ Peter turned at once, and fled as quickly as he had pursued; while Philammon, co
 
 「街那一头有一帮武装的人。」
 
-「刺客！」「犹太人！」「阴谋！」一片将信将疑的嗓音乱作一团，仿佛巴别塔。敌人已现身，蹑手蹑脚地逼将过来；整队人马再度拔脚逃命，领头的又是彼得——他似乎打定主意，要为自身安全，充分调用上天赐予他的那两条长腿。
+「刺客！」「犹太人！」「阴谋！」一片将信将疑的嗓音乱作一团，仿佛巴别城。敌人已现身，蹑手蹑脚地逼将过来；整队人马再度拔脚逃命，领头的又是彼得——他似乎打定主意，要为自身安全，充分调用上天赐予他的那两条长腿。
 
 ===Original===
 Philammon followed, sulkily and unwillingly, at a foot's pace; but he had not gone a dozen yards when a pitiable voice at his feet called to him﻿
@@ -604,9 +614,10 @@ Philammon hurried on too with them, not without a strange feeling of disappointm
 And he felt smaller still, being young and alive to ridicule, when, at some sudden ebb or flow, wave or wavelet of the Babel sea, which weltered up and down every street, a shrill female voice informed them from an upper window, that Alexander's church was not on fire at all; that she had gone to the top of the house, as they might have gone, if they had not been fools, etc. etc.; and that it "looked as safe and as ugly as ever"; wherewith a brickbat or two having been sent up in answer, she shut the blinds, leaving them to halt, inquire, discover gradually and piecemeal, after the method of mobs, they had been following the nature of mobs; that no one had seen the church on fire, or seen anyone else who had seen the same, or even seen any light in the sky in any quarter, or knew who raised the cry; or﻿—or﻿—in short, Alexander's church was two miles off; if it was on fire, it was either burnt down or saved by this time; if not, the night-air was, to say the least, chilly: and, whether it was or not, there were ambuscades of Jews﻿—Satan only knew how strong﻿—in every street between them and it.﻿ …Might it not be better to secure their two prisoners, and then ask for further orders from the archbishop? Wherewith, after the manner of mobs, they melted off the way they came, by twos and threes, till those of a contrary opinion began to find themselves left alone, and having a strong dislike to Jewish daggers, were fain to follow the stream.
 
 ===Chinese===
-菲拉蒙也跟着他们匆匆前行，心里不免有一种奇异的失望。「不过是一场骚乱！」彼得正得意洋洋地向弟兄们夸耀他们的机灵——「把两个俘虏夹在当中，堵住那两个混蛋的嘴，直到过了卫兵门。」菲拉蒙心想：「在那些立王废王、废立凯撒的人面前，这算什么可夸口的！」「不过是一场骚乱！」他，还有那一队教区探访员——他原以为这是世上最威严的团体——还有亚历山大教堂，犹太人所杀的基督徒，天主教信仰所受的逼迫，等等等等，原来统统不值那四十号人的一顾——那四十人孤零零地、凭着纪律与力量的自信、置身于成千上万人之中。……他恨他们，那些兵。是不是因为他近来凭着一己参孙（Samson）式的神力、打退了犹太迫害者，便自以为是这伟大事业中一个不大不小的人物，而那些兵却对此事业无动于衷？至少，他听从了那小搬运工的忠告，「实实在在觉着自己的渺小」了。
 
-待到那一片巴别塔的海水在每条街上翻来涌去、忽涨忽落之际，一个尖锐的女声从楼上窗口告诉他们：亚历山大教堂根本就没有失火；她已亲自爬到屋顶上看过了——他们若不是蠢货，原也可以同样爬上去的，云云；那教堂「看上去跟从前一样稳当、一样丑」。此话招来一两块砖头回敬，她便关上了百叶窗；留下众人停在半路，依照暴民的法子，一点一点、零零碎碎地打听、发现：原来他们一路所遵循的，正是暴民的天性——谁也不曾亲眼看见教堂失火，也没人见过见过的人，甚至连哪个方向的天空有火光也没人瞧见，更不知是谁最先喊了那一嗓子；或者——或者——总而言之，亚历山大教堂离此两英里；若当真失了火，这会儿不是烧光便是救熄了；若没有失火，那么夜风至少可以说是凉的；而无论失不失火，从这儿到教堂之间，条条街上都埋伏着犹太人——其数几何，只有撒但才晓得。……何不先把这两个俘虏押解稳妥，再去向大主教请示下一步的方略呢？于是，依照暴民的做派，众人三三两两地、照来路散去，直到持相反意见的人发觉自己被撇下了；他们既对犹太人的短刀深恶痛绝，也只好随大溜儿去了。菲拉蒙正值年少，怕人笑话，这一来，便觉得自己越发渺小了。
+菲拉蒙也跟着他们匆匆前行，心里不免有一种奇异的失望。「不过是一场骚乱！」彼得正得意洋洋地向弟兄们夸耀他们的机灵——「把两个俘虏夹在当中，堵住那两个混蛋的嘴，直到过了卫兵门。」菲拉蒙心想：「在那些立王废王、废立凯撒的人面前，这算什么可夸口的！」「不过是一场骚乱！」他，还有那一队教区探访员——他原以为这是世上最威严的团体——还有亚历山大教堂，犹太人所杀的基督徒，大公教会信仰所受的逼迫，等等等等，原来统统不值那四十号人的一顾——那四十人孤零零地、凭着纪律与力量的自信、置身于成千上万人之中。……他恨他们，那些兵。是不是因为他近来凭着一己参孙（Samson）式的神力、打退了犹太迫害者，便自以为是这伟大事业中一个不大不小的人物，而那些兵却对此事业无动于衷？至少，他听从了那小搬运工的忠告，「实实在在觉着自己的渺小」了。
+
+待到那一片巴别城的海水在每条街上翻来涌去、忽涨忽落之际，一个尖锐的女声从楼上窗口告诉他们：亚历山大教堂根本就没有失火；她已亲自爬到屋顶上看过了——他们若不是蠢货，原也可以同样爬上去的，云云；那教堂「看上去跟从前一样稳当、一样丑」。此话招来一两块砖头回敬，她便关上了百叶窗；留下众人停在半路，依照暴民的法子，一点一点、零零碎碎地打听、发现：原来他们一路所遵循的，正是暴民的天性——谁也不曾亲眼看见教堂失火，也没人见过见过的人，甚至连哪个方向的天空有火光也没人瞧见，更不知是谁最先喊了那一嗓子；或者——或者——总而言之，亚历山大教堂离此两英里；若当真失了火，这会儿不是烧光便是救熄了；若没有失火，那么夜风至少可以说是凉的；而无论失不失火，从这儿到教堂之间，条条街上都埋伏着犹太人——其数几何，只有撒但才晓得。……何不先把这两个俘虏押解稳妥，再去向宗主教请示下一步的方略呢？于是，依照暴民的做派，众人三三两两地、照来路散去，直到持相反意见的人发觉自己被撇下了；他们既对犹太人的短刀深恶痛绝，也只好随大溜儿去了。菲拉蒙正值年少，怕人笑话，这一来，便觉得自己越发渺小了。
 
 ===Original===
 With a panic or two, a cry of "The Jews are on us!" and a general rush in every direction (in which one or two, seeking shelter from the awful nothing in neighbouring houses, were handed over to the watch as burglars, and sent to the quarries accordingly), they reached the Serapeium, and there found, of course, a counter-mob collected to inform them that they had been taken in﻿—that Alexander's church had never been on fire at all﻿—that the Jews had murdered a thousand Christians at least, though three dead bodies, including the poor priest who lay in the house within, were all of the thousand who had yet been seen﻿—and that the whole Jews' quarter was marching upon them. At which news it was considered advisable to retreat into the archbishop's house as quickly as possible, barricade the doors, and prepare for a siege﻿—a work at which Philammon performed prodigies, tearing woodwork from the rooms, and stones from the parapets, before it struck some of the more sober-minded that it was as well to wait for some more decided demonstration of attack, before incurring so heavy a carpenter's bill of repairs.
@@ -622,7 +633,8 @@ All danger was now past; and the cackling rose jubilant, louder than ever, and m
 "Every man sleep where he can. I shall want you at daybreak. The superiors of the parabolani are to come up to me with the two prisoners, and the men who took them."
 
 ===Chinese===
-又闹了一两场虚惊，叫了一嗓子「犹太人来了！」，众人便四散奔逃（其中一两个人想从这可怖的「无」里躲进沿途人家，却被巡夜的当作小偷扭送官府，发配到采石场去了），他们总算到了塞拉匹斯神庙；在那里，照例遇见另一拨人凑拢来告诉他们：他们上了当——亚历山大教堂压根儿就没失过火——犹太人至少杀了一千个基督徒，虽说那一千个里头，至今只现出了三具尸首，连先前躺在屋里的那个可怜祭司算在内——还有，整个犹太人区正整队朝他们杀来。一听这话，众人便以为上策莫如火速退回大主教宅邸，闩上大门，准备守城——菲拉蒙在这活计上大展身手，把屋子里的木作拆下来，把女儿墙上的石头撬下来——直到几个较稳重的人想到：在招致如此一笔不菲的木匠修缮账之前，还是先等一等、看敌人当真进攻不迟。
+
+又闹了一两场虚惊，叫了一嗓子「犹太人来了！」，众人便四散奔逃（其中一两个人想从这可怖的「无」里躲进沿途人家，却被巡夜的当作小偷扭送官府，发配到采石场去了），他们总算到了塞拉匹斯神庙；在那里，照例遇见另一拨人凑拢来告诉他们：他们上了当——亚历山大教堂压根儿就没失过火——犹太人至少杀了一千个基督徒，虽说那一千个里头，至今只现出了三具尸首，连先前躺在屋里的那个可怜祭司算在内——还有，整个犹太人区正整队朝他们杀来。一听这话，众人便以为上策莫如火速退回宗主教宅邸，闩上大门，准备守城——菲拉蒙在这活计上大展身手，把屋子里的木作拆下来，把女儿墙上的石头撬下来——直到几个较稳重的人想到：在招致如此一笔不菲的木匠修缮账之前，还是先等一等、看敌人当真进攻不迟。
 
 末了，沉重的脚步声从街上远处传来，每一扇窗子霎时挤满了急切探望的脑袋；彼得飞奔下楼去烧那几口大铜锅——他对沸水的守城奇效颇有几分经验。明月照在一长列头盔和胸甲上。谢天谢地！是兵。
 
@@ -662,7 +674,8 @@ Philammon blushed scarlet, but he dared not lie. "There was a﻿—a poor black 
 "Ah! the wife of the porter who stands at the lecture-room door, which God confound! A devout woman, full of good works, and sorely ill-treated by her heathen husband. Peter, thou shalt go to her tomorrow with the physician, and see if she is in need of anything. Boy, thou hast done well. Cyril never forgets. Now bring up those Jews. Their Rabbis were with me two hours ago promising peace: and this is the way they have kept their promise. So be it. The wicked is snared in his own wickedness."
 
 ===Chinese===
-不几分钟，菲拉蒙便与另外二十来人一同站到了这位大人物面前：他正坐在案前，安安静静地在些纸条上写着短简。
+
+不几分钟，菲拉蒙便与另外二十来人一同站到了这位大人物面前：他正坐在案前，安安静静地在一些纸条上写着短简。
 
 「这就是帮我追那凶手的少年，」彼得说，「他跑得比我快，便被那两个俘虏给围上了。至于我，感谢主，我这双手可没沾血！」
 
@@ -712,6 +725,7 @@ And the two worthies were led out.
 And the staff of orderlies filed out, thanking Heaven that they had a leader so prompt and valiant, and spent the next hour over the hall fire, eating millet cakes, drinking bad beer, likening Cyril to Barak, Gideon, Samson, Jephtha, Judas Maccabeus, and all the worthies of the Old Testament, and then started on their pacific errand.
 
 ===Chinese===
+
 犹太人被带了上来，却顽固地一言不发。
 
 「圣座明鉴，」有人说道，「他们每人的右手上，都戴着一只青棕榈皮编的环。」
@@ -726,7 +740,7 @@ And the staff of orderlies filed out, thanking Heaven that they had a leader so 
 
 这两个好汉便被押了出去。
 
-「如今，我的弟兄们，这是你们的差事。你们把这些纸条分一分，散发给你们各教区里靠得住的、敬虔的天主教徒。等候一个时辰，待城里安静下来；然后分头出发，发动教会。日出之前，我必须见到三万人。」
+「如今，我的弟兄们，这是你们的差事。你们把这些纸条分一分，散发给你们各教区里靠得住的、敬虔的大公教会信徒。等候一个时辰，待城里安静下来；然后分头出发，发动教会。日出之前，我必须见到三万人。」
 
 「做什么，圣座？」十几条嗓子问。
 
@@ -752,6 +766,7 @@ Philammon threw himself on the floor in a corner, and slumbered like a child, ti
 And so ended Philammon's first day in Alexandria.
 
 ===Chinese===
+
 菲拉蒙正要随他们一同出去，区利罗却叫住了他。
 
 「留下，我的孩子；你年轻气盛，又不知城中深浅。就躺在这里、前厅里睡一觉罢。三个时辰之后太阳升起，我们便要出去与主的仇敌争战。」
@@ -760,7 +775,7 @@ And so ended Philammon's first day in Alexandria.
 
 「起来，孩子！瞧瞧我们能干出什么名堂。区利罗这便下去——比亚比挪庵（Abinoam）的儿子巴拉还要威风，不是带着一万，而是带着三万人马在他脚下！」
 
-「是啊，我的弟兄们！」区利罗说——他身穿全套大祭司礼服，在一大队华服灿然的祭司和执事簇拥之下，骄傲地步出——「天主教会有她的组织、她的合一、她的共同事业、她的口令——这一切，地上的暴君们在他们的软弱与分裂之中，或可艳羡、或可战栗，却学不来。俄瑞斯忒斯能在三个时辰之内，召集三万人为他效死么？」
+「是啊，我的弟兄们！」区利罗说——他身穿全套大祭司礼服，在一大队华服灿然的祭司和执事簇拥之下，骄傲地步出——「大公教会有她的组织、她的合一、她的共同事业、她的口令——这一切，地上的暴君们在他们的软弱与分裂之中，或可艳羡、或可战栗，却学不来。俄瑞斯忒斯能在三个时辰之内，召集三万人为他效死么？」
 
 「我们为您效死！」许多嗓子喊道。
 

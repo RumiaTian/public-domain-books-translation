@@ -9,7 +9,8 @@ In order to appease the wrath of these soldiers and prevent some of them being k
 Messrs. James Ryason and Gabriel Shot, both honorable and highly respected Christian gentlemen, are the only survivors of that company now residing in this county.
 
 ===Chinese===
-在取道黄岸——奥夸卡（Oquawka）——开赴「战争之海」的数以百计的部队当中，S·S·菲尔普斯少校（Major S. S. Phelps）对他们良好的军纪与绅士的行止总称许有加，唯有一例除外：麦克多诺县（McDonough county）某连队里的几个人，偏偏在老酋长塔马（Tama）和他的妻子——她素以亲善白人而闻名——过河来为他那一小队人领取口粮的时候来到这里。这些士兵中有几个人把水壶里的酒传得太勤，一见印第安人便起了杀心，不但威胁那印第安人，还威胁收容他的菲少校（Major P.），斥他包庇窝藏。军官们似乎全然管束不住这些人——正当他们叫嚣得最凶、扬言三分钟一到便要动手之际，菲少校和他的一名文书约瑟夫·斯马特先生（Mr. Joseph Smart）端着扳开枪机的步枪站在那里，准备抢先开火；忽听得楼外一名较为安分的士兵喊道：「又开进来一个连队——彼得·巴特勒上尉（Capt. Peter Butler）的，从蒙茅斯（Monmouth）来的」——这些自诩的勇士顿时缩了回去。
+
+在取道黄岸——奥夸卡（Oquawka）——开赴战地〔原文作 sea of war，疑为 seat of war 之讹〕的数以百计的部队当中，S·S·菲尔普斯少校（Major S. S. Phelps）对他们良好的军纪与绅士的行止总称许有加，唯有一例除外：麦克多诺县（McDonough county）某连队里的几个人，偏偏在老酋长塔马（Tama）和他的妻子——她素以亲善白人而闻名——过河来为他那一小队人领取口粮的时候来到这里。这些士兵中有几个人把水壶里的酒传得太勤，一见印第安人便起了杀心，不但威胁那印第安人，还威胁收容他的菲少校（Major P.），斥他包庇窝藏。军官们似乎全然管束不住这些人——正当他们叫嚣得最凶、扬言三分钟一到便要动手之际，菲少校和他的一名文书约瑟夫·斯马特先生（Mr. Joseph Smart）端着扳开枪机的步枪站在那里，准备抢先开火；忽听得楼外一名较为安分的士兵喊道：「又开进来一个连队——彼得·巴特勒上尉（Capt. Peter Butler）的，从蒙茅斯（Monmouth）来的」——这些自诩的勇士顿时缩了回去。
 
 巴上尉（Capt. B.）连队里的一位詹姆斯·赖森先生（Mr. James Ryason）向我们保证，上述情节千真万确；他还说，菲少校和斯马特先生后来正是在这同一批士兵的威胁声中，护送塔马夫妇到河岸边乘独木舟渡河，并端着枪站在那里，随时准备保护这两位印第安人，直到他们走出枪弹射程——斯马特一路放话，谁敢开枪，他就先叫一颗子弹穿过谁的身子。
 
@@ -43,9 +44,10 @@ These Indians soon afterwards made their escape, and before the time fixed for t
 > Indictment was returned against the real murderers, Shash-quo-washi, Muck-que-che-qua, Muck-qua-pal-ashah, and Was-a-wau-a-quot, who, “not having the fear of God before their eyes, but being moved and seduced by the instigations of the devil,” killed Wm. Martin. The indictment was drawn by Thomas Ford, States Attorney, and recites that William Martin was shot a little below the shoulder blade. Among the witnesses named were Keokuk and Stabbing Chief. The guilty parties were never arrested, and a *nolle prosequi* was entered at the October term at court, 1835.
 
 ===Chinese===
+
 > 威廉·马丁于 1832 年 8 月 9 日在沃伦县小约克附近被两名印第安人枪杀并剥去头皮。在沃伦县巡回法院十月庭期的报告中，大陪审团陈称：
 
-> 「有六七名印第安人，属基奥卡克所辖索克-福克斯族部众，并未随黑鹰及索克-福克斯族其他酋长踏上征伐之路；他们从密西西比河西岸渡河，进入本州沃伦县有人居住的地带，以最野蛮的方式非法而蓄意地杀害了上述威廉·马丁。上述印第安人的姓名，大陪审团无从知晓。上述印第安人中有两名此前已由其酋长交出，曾在罗克岛的堡垒中被关押一时，但已逃脱，如今逍遥于其本族境内。因上述印第安人姓名不为本陪审团所知，大陪审团现无从提起公诉。但大陪审团建议：应将本报告副本送达本州州长，并请其提请合众国总统，向上述索克-福克斯族索交参与上述谋杀的全部印第安人，使其得依本州法律之权限，以谋杀罪被起诉、惩办。」
+> 「有六七名印第安人，属基奥卡克所辖索克与福克斯族部众，并未随黑鹰及索克与福克斯族其他酋长踏上征伐之路；他们从密西西比河西岸渡河，进入本州沃伦县有人居住的地带，以最野蛮的方式非法而蓄意地杀害了上述威廉·马丁。上述印第安人的姓名，大陪审团无从知晓。上述印第安人中有两名此前已由其酋长交出，曾在罗克岛的堡垒中被关押一时，但已逃脱，如今逍遥于其本族境内。因上述印第安人姓名不为本陪审团所知，大陪审团现无从提起公诉。但大陪审团建议：应将本报告副本送达本州州长，并请其提请合众国总统，向上述索克与福克斯族索交参与上述谋杀的全部印第安人，使其得依本州法律之权限，以谋杀罪被起诉、惩办。」
 
 > 遵照总统的要求，酋长们交出了四名印第安人，其名字连同各自的释义如下：
 
@@ -155,9 +157,10 @@ are widely known as the leading manufacturing cities of the great west, with rai
 Rock Island, at that time, was excluded from settlement by the orders of Government, as it had been reserved, on the recommendation of Hon. Lewis Cass, whilst he was in the Senate and Cabinet, as a site for a United States Arsenal and Armory. Fort Armstrong was situated on the lower end of the Island, and was then in command of Col. William Davenport. The Sac and Fox agency (Maj. Davenport, agent,) stood on the bank of the river about half a mile above the Fort; next came the residence and office of Antoine Le Clair, United States Interpreter for the Sam and Foxes, and a little higher up, the residence, storehouse and out buildings of Col. George Davenport, who had by an act of Congress, preempted a claim of two hundred acres of land running across the Island from bank to bank of the river. The Island is about two miles long, and being at the foot of the rapids has the best water power on the river, capable of running a much greater amount of machinery than is at present in operation. The entire Island is now owned and occupied by the Government, (the heirs of Col. Davenport having sold and deeded their interest), and is now used as an
 
 ===Chinese===
+
 作为大西部首屈一指的工业城市广为人知，铁路自此伸展开去，通达两洋；密西西比河虽把它们隔作两岸，一座宏丽的大桥又将它们连为一体，彼此往来之便，更胜于行走于铺石的街道。
 
-罗克岛当年奉政府之命禁止定居——它已依刘易斯·卡斯先生（Hon. Lewis Cass）——他在参议院和内阁任职期间——的举荐，被保留作合众国军械库与兵工厂的所在。阿姆斯特朗堡位于岛的下游一端，当时由威廉·达文波特上校（Col. William Davenport）统辖。索克-福克斯族事务代办处（代办为达文波特少校）设在河岸上、堡垒上游约半英里处；再往上是合众国驻索克-福克斯族译员安托万·勒克莱尔的宅邸与办公处；更往上一点，是乔治·达文波特上校（Col. George Davenport）的住宅、货栈和附属屋舍——他已依国会的一项法令，取得了一片横贯全岛、从河的一岸到另一岸共 200 英亩土地的优先购买权。此岛约两英里长，地处急流滩下端，拥有全河最好的水力，足以带动比现下运转中的机器多得多的机器。全岛如今为政府所有并占用（达文波特上校的继承人已将其权益出售并立契让渡），现用作——
+罗克岛当年奉政府之命禁止定居——它已依刘易斯·卡斯先生（Hon. Lewis Cass）——他在参议院和内阁任职期间——的举荐，被保留作合众国军械库与兵工厂的所在。阿姆斯特朗堡位于岛的下游一端，当时由威廉·达文波特上校（Col. William Davenport）统辖。索克与福克斯族事务代办处（代办为达文波特少校）设在河岸上、堡垒上游约半英里处；再往上是合众国驻索克与福克斯族译员安托万·勒克莱尔的宅邸与办公处；更往上一点，是乔治·达文波特上校（Col. George Davenport）的住宅、货栈和附属屋舍——他已依国会的一项法令，取得了一片横贯全岛、从河的一岸到另一岸共 200 英亩土地的优先购买权。此岛约两英里长，地处急流滩下端，拥有全河最好的水力，足以带动比现下运转中的机器多得多的机器。全岛如今为政府所有并占用（达文波特上校的继承人已将其权益出售并立契让渡），现用作——
 
 ### Armory and Arsenal, / 兵工厂与军械库，
 
@@ -181,7 +184,8 @@ At that day the old chief, Keokuk, boasted of having the handsomest site for a b
 A fine canal, running the entire length of the Rapids, from Montrose to Keokuk, has been built by the United States, through which steamboats can now pass at any stage of water﻿—but designed more particularly for low water﻿—so that there is no longer any detention to lighten steamboats over the Rapids.
 
 ===Chinese===
-位于下急流滩的末端，距罗克岛 139 英里，以索克族与福克斯族那位杰出酋长之名为名。1832 年我们初访此地时，河边只有一长排单层的房子，是美国皮毛公司代理人法纳姆上校（Col. Farnham）用作商行和货栈的——那是与索克族和福克斯族贸易的主要集散地；当时两族还是这片土地唯一的主人，也是当地主要的居民，只有少数几个人获准搭起棚屋，在枯水季节栖身——他们受雇为往来河上的汽船引航领水，因为满载的汽船无法越过急流滩。
+
+位于下急流滩的末端，距罗克岛 139 英里，以索克族与福克斯族那位杰出酋长之名为名。1832 年我们初访此地时，河边只有一长排单层的房子，是美国皮毛公司代理人法纳姆上校（Col. Farnham）用作商行和货栈的——那是与索克族和福克斯族贸易的主要集散地；当时两族还是这片土地唯一的主人，也是当地主要的居民，只有少数几个人获准搭起棚屋，在枯水季节栖身——他们受雇为往来河上的汽船卸驳减载，因为满载的汽船无法越过急流滩。
 
 当年，老酋长基奥卡克曾夸口说，他拥有全河所能寻见的最漂亮的大村址；自那时以来，这里已长成一座宏大而雅致的城市，街道宽阔，公共建筑精美，教堂、校舍漂亮，宅邸考究，大型商号、批零店铺与工厂林立，还有一所建筑雅致、蒸蒸日上的医科大学，已成功经营 20 多年。合众国南艾奥瓦联邦地区法院也设在此地。城中好旅馆充足：以帕特森旅馆（Patterson House）为首——那是一座五层高的巨大建筑，历来位列一流——另有若干规模较小但打理得当的旅馆，足以为时常云集此地的成千上万旅客提供充裕的住宿。各专业行当皆有才俊执业，其中不乏名重一方之士。这里有两家日报——*《风城报》（The Gale City）*与*《宪法报》（The Constitution）*，都办得有声有色。
 
@@ -206,11 +210,12 @@ It was well known that the Indians had been in the habit, for many years, of vis
 After the departure of our messenger we took a private room to talk over the programme for the meeting, when we suggested that, on assembling, the Major should make a little speech explanatory of his visit, in which he should express sorrow for the hardships it would be to leave their claims, with the hope that the time was not distant when all might lawfully return, etc. The Major said he was not a speechmaker, or a very good talker, but would read the orders sent to him to dispossess them, and see that they crossed the river.
 
 ===Chinese===
+
 战争结束、志愿军遣散之后不久，笔者与二十来名一同打完全场战事的人组建了一家公司，为的是规划兴建迪比克（Dubuque）镇。其中一人——詹姆斯·克雷格上尉（Capt. James Craig）——是测量员出身，便被推举去测设线路、规划镇址。1832 年 9 月中旬，他带着测链员、打桩工等人从加利纳出发（木桩已事先在对岸一座岛上锯好劈好，一应齐备，随取随用），如期完成了测量。临河的街区往后数三四条街的地段均测设完毕，每一块宅地都钉上了界桩；更靠后的地段则只按街区钉桩，未再细分。少数原始业主当即建房入住。其中有朗沃西兄弟几位先生（the Messrs. Langworthy），是有胆识、有干劲的年轻人，先做起了小本杂货生意，向矿工供货。他们坚信拓荒者必将闻风而来，此镇腾飞之日不远，不出几年便会成为人烟稠密之城。矿工和探矿者不久便占据了紧邻一带的地盘，竟有一处圈得的地界内打出了矿脉，就在我们测量的界线之内。
 
 尽人皆知，印第安人多年来习惯到他们国土上的这一地带采取铅产；因此，长期从事铅矿勘探的矿工们便猜想，河的这一侧、迪比克左近也会有铅矿。于是成百上千的人涌向这片新矿区，指望少费力、少花钱便发上横财。然而人人都明白：按照斯科特将军与雷诺兹州长刚刚同索克族和福克斯族缔结的条约，他们无权进入这些土地，因而天天提心吊胆，唯恐被合众国军队驱离。但人数仍在不断增加。终于，那道悬盼已久的命令下来了。罗克岛的印第安事务官达文波特少校（Major Davenport）奉命前往，随行一个步兵连，分乘两条麦基诺舟（Mackinaw boats），由比奇中尉（Lieut. Beach）统领，于 10 月 1 日前后在费弗河（Fever river，即加利纳）口附近登岸。少校带着乔治·达文波特上校写给笔者的一封信来到加利纳，请笔者协助他完成这项棘手的差事。我让人传话给比奇中尉，叫他次日午后之前不要溯河而上，因为矿工们一见到军队，恐怕就难以驾驭了；否则，我向少校保证，他不会遇到任何麻烦。我们随即前往迪比克对岸的一处地方，在渡口船夫那里寻得一个舒适的落脚点；此人颇有影响力，我便向他建议：不妨到对岸迪比克去，派人分赴各处矿营，请全体矿工于次日上午九点与事务官会面，听他陈说事由；同时向他们保证，此行专为和平了结而来，并申明任何人都不应显露违抗政府命令之意。
 
-信使出发后，我们寻了一间静室，商议会议的程序。我们提议：开会时，少校应作一篇简短的致辞，说明来意，其中对众人不得不离开各自地盘的苦处表达惋惜，并期望合法归来之日为期不远，云云。少校说自己不是擅于演说之人，也算不上能言善道，但他会把令他前来收回土地的命令当众宣读，并监督众人渡河西归。
+信使出发后，我们寻了一间静室，商议会议的程序。我们提议：开会时，少校应作一篇简短的致辞，说明来意，其中对众人不得不离开各自地盘的苦处表达惋惜，并期望合法归来之日为期不远，云云。少校说自己不是擅于演说之人，也算不上能言善道，但他会把令他前来收回土地的命令当众宣读，并监督众人渡河东归。
 
 ===Original===
 After some discussion, the writer, at his request, wrote out a short address for the Major, and on going over the next morning, we met some four or five hundred miners at the grocery store, who had assembled to listen to the orders sent for their removal. There being no boards or boxes into which to improvise a stand for the speaker, a whisky-barrel was introduced, from the head of which, after apologizing to the miners for the disagreeable duty that had been placed upon the Major, and in consequence of his suffering from a bad cold, we had taken the stand to read to them his short address, and as most of them had spent the summer in the service of the Government as soldiers in the field, and had been honorably discharged, the Major felt satisfied that there would be no objection manifested by anyone in the large crowd before us to disobey an order from the Government. After the close of the Major’s address, the question was put to vote by raising of hands. There was a general upraising of hands, which was declared to be unanimous for immediate removal. Owing to the good treatment received by the Major, he proposed to treat the entire party, and, to facilitate the matter, buckets of whisky with tin cups were passed around, and after all had partaken they shook hands with the Major and commenced crossing over in flatboats.

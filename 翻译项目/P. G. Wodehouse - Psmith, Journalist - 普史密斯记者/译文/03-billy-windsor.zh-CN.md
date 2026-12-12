@@ -167,11 +167,12 @@ Billy had noticed earlier in the proceedings that a narrow leather collar encirc
 “Sure,” said Master Maloney.
 
 ===Chinese===
+
 「那好，你告诉他，猫在我这儿，他要想要回去，最好上我住的地方来一趟。你知道我住哪儿吧？」
 
 「知道。」
 
-「真没想到你竟是巴特的表哥，普格西。怎么从来不对我们说？你打算将来哪一天也入那个黑帮吗？」
+「真没想到你竟是巴特的表弟，普格西。怎么从来不对我们说？你打算将来哪一天也入那个黑帮吗？」
 
 「不。没门儿。俺要当牛仔。」
 

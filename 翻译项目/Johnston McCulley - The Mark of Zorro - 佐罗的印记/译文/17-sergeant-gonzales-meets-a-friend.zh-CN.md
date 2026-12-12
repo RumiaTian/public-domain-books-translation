@@ -56,7 +56,7 @@ Presently light showed through the windows, and after a time the door was thrown
 
 「讲实话是我的天性，当兵的！」
 
-「照这样讲下去，我这穿法袍的方济各会修士，迟早要同当权的结下梁子。」
+「照这样讲下去，你这穿法袍的方济各会修士，迟早要同当权的结下梁子。」
 
 ===Original===
 “I fear no politician, soldier!”

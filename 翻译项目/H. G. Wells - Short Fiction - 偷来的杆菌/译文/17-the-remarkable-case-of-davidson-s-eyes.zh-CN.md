@@ -70,7 +70,7 @@ He laughed. “I can’t even see it’s myself. Where the devil are we?”
 
 "难道你看不见是我吗？"
 
-他笑了。"我连看不见的是我自己都看不见。咱们到底在哪儿？"
+他笑了。"我连我自己都看不见。咱们到底在哪儿？"
 
 "这儿，"我说，"在实验室里。"
 

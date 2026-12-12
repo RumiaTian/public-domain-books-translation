@@ -52,13 +52,14 @@ He watched her in amazement. All his sentimental melodramatic instincts rose up 
 She sat down and leaning her chin on her hand watched him with a friendly amusement.
 
 ===Chinese===
+
 他惊愕地望着她。他一身感伤的、情节剧式的本能全都涌了上来，要抓住这个机会大做文章。哦，天赐的解脱啊，他想，踉跄着扑上前去，跪倒在她的脚边，哭，说“我累垮了。一个被追捕的人，被比死亡更可怕的东西追捕着。”他能听见自己的嗓音在这句台词上碎裂。可就在他正要听命于那些本能的时候，另一个冷硬的、爱挑剔的自我却开了口，清晰得出乎意料。“你这傻瓜，那一套她一眼就看穿。你就没有一点感激，肯说句实话？”可那样一来，他分辩道，我就再没有指望得到安慰了。然而他一望她，批评者便赢了。他站在原地，两手背在身后，头微微低着，一双眼睛却紧张地、怒冲冲地盯住她，等头一丝轻蔑的迹象。
 
 “句句是真，”他说。
 
 “讲吧，”她又说一遍。
 
-“我的故事引不起你的兴趣，”他推托着，枉想借此躲开更多的羞辱。
+“我的故事引不起你的兴趣，”他推托着，妄想借此躲开更多的羞辱。
 
 她坐下来，下巴支在手上，带着友善的兴味望着他。
 
@@ -200,13 +201,14 @@ Andrews looked round at her. “Do you mean that?” he asked.
 “No, but the spirit?” he burst out, wilfully misunderstanding her words, seeing her body as a fragile and beautiful casing, which just succeeded in enclosing her lightly poised spirit that spoke in turn with mockery, friendship, sorrow, laughter and always with a pervading undertone of peace.
 
 ===Chinese===
+
 他站在那儿可耻地犹豫着，决心的力气已在他那句话里用尽了。“你不必走，”她说。“你并没有害着我。”见她这句不起劲的话没能打动他，她又勉强添了一句：“我不想让你走。”
 
 安德鲁斯回头望着她。“这话是当真的？”他问。
 
 “哦，可不是为你这迷人的本人，”她说，温和地打趣。“不过是一个人待腻了。如今连那具身子也不在我这儿了。”
 
-“那么，灵魂呢？”他冲口而出，一厢情愿地曲解了她的话：他把她的身体看作一只脆弱而美丽的外壳，勉强罩得住她那轻轻悬着的灵魂——那灵魂时而揶揄，时而亲善，时而悲哀，时而欢笑，而始终有一缕安宁漫在底下，作它的底音。
+“不——可灵魂呢？”他冲口而出，一厢情愿地曲解了她的话：他把她的身体看作一只脆弱而美丽的外壳，勉强罩得住她那轻轻悬着的灵魂——那灵魂时而揶揄，时而亲善，时而悲哀，时而欢笑，而始终有一缕安宁漫在底下，作它的底音。
 
 ===Original===
 She did not understand. “I don’t know where that is,” she said. “It will keep me safe anyway. I’ve said he was jealous, didn’t I? If you were drunk and full of lust,” she added with an outspokenness which startled Andrews, “I should be safe.”
@@ -242,6 +244,7 @@ He leant forward towards her, watching her face intently as though he were unwil
 She smiled. “You are very interested in him,” she said. “He was one of my mother’s lodgers. He worked at Shoreham with the Customs, a clerk in the office. That didn’t make him popular in this neighbourhood, where, as you must know, everyone has a cellar and everyone is at the beck and call of the Gentlemen. He was an outcast, the more so as he lived out here away from his own kind in the town. That puzzled me for a long time. He never knew anyone, partly from choice, partly from necessity. The strange thing was that he was able suddenly to retire with enough money to live on for the rest of his life.
 
 ===Chinese===
+
 “我的故事没什么意思，”伊丽莎白说。“我一直住在这儿。到过最远的地方，也不过是去肖勒姆上学。”
 
 “那个人——死了的那个呢？”安德鲁斯问，心头又掠过那阵没来由的嫉妒刺痛。
@@ -250,7 +253,7 @@ She smiled. “You are very interested in him,” she said. “He was one of my 
 
 “那个人呢？”安德鲁斯又追问一遍，带着一种孩子气的执拗专注。
 
-她微微一笑。“你对他倒很感兴趣，”她说。“他是我母亲的房客之一。他在肖勒姆的缉私局做事，是局里的一个文书。在这一带，这可不叫他讨人喜欢——你总知道，这儿家家都有一口地窖，人人都听凭『绅士』（the Gentlemen）们的召唤差遣。他是个孤立于人群之外的人，又住在这野外，同镇上他那一类人隔得远远的，就愈发如此。这叫我纳闷了好久。他什么人也不结识，一半出于自愿，一半出于无奈。怪就怪在，他忽然就能退了职，攒下的钱尽够他下半辈子吃喝。
+她微微一笑。“你对他倒很感兴趣，”她说。“他是我母亲的房客之一。他在肖勒姆的缉私局做事，是局里的一个文书。在这一带，这可不叫他讨人喜欢——你总知道，这儿家家都有一口地窖，人人都听凭‘绅士’（the Gentlemen）们的召唤差遣。他是个孤立于人群之外的人，又住在这野外，同镇上他那一类人隔得远远的，就愈发如此。这叫我纳闷了好久。他什么人也不结识，一半出于自愿，一半出于无奈。怪就怪在，他忽然就能退了职，攒下的钱尽够他下半辈子吃喝。
 
 ===Original===
 “I remember the day. I was about ten years old. We lived a very close life, you know, in this cottage. This was our only living room. Above here are two rooms,” and she pointed to a small door on the left of the fireplace. “My mother and I slept in one, and Mr. Jennings—that was the name we knew him by—in another. He would be in to breakfast and supper and we ate with him down here. But after supper, because he was a quiet, brooding man who did not seem to care for company, we would take any work we had to do upstairs to our bedroom. I don’t know what he did all by himself but think and perhaps sleep in a chair by the fire, but sometimes I would wake in the very middle of the night and hear him going to his room. Perhaps he was one of those poor people who find it hard to sleep. You saw his face. Don’t you think there was something sleepless about it?”
@@ -338,7 +341,8 @@ Andrews knelt up on the floor with clenched fists. He was filled with a childish
 “He told me then, sure in the Lord’s approval, how he had earned the money on which he had retired. All the time that he was a clerk in the Customs he was in receipt of an income from certain seamen, who had not the courage to become regular smugglers. They would declare about three quarters of the amount of spirit they carried, and Mr. Jennings would check their cargo and turn a blind eye on what they had not declared. Can’t you imagine him,” she said with a laugh, “picking his way delicately among the cases of spirit, noting carefully a certain proportion? But unlike the unjust steward for a hundred barrels he would write seventy-five, and if that particular captain’s payments to him were in arrears, he would even put down the full hundred as a warning. Then he would go home and open the Bible at random and read perhaps some terrifying prophecy of hell fire and be in a panic for hours. But after he had heard the parable of the unjust steward, he never asked me to read the Bible to him again and I never saw him open the Book. He was comforted and perhaps he feared to find a contradictory passage. He was cunning, I suppose, and wicked in his way, but he had a childish heart.”
 
 ===Chinese===
-“后来我才知道，”伊丽莎白平静地说，声音低落下来，像凉凉的指尖按上一只滚烫作痛的额头。“他瞒骗了他的东家，如此而已。有一天，我照例随手翻开圣经念起来，念到的是不义管家的比喻。我虽然眼睛看着书页，没看他，却觉出他听得异乎寻常地专注。念到管家把欠他主人债的一个个叫来，问头一个说：你欠我主人多少；那人说：一百桶油；管家说：拿你的账，快坐下写五十——念到那里，詹宁斯先生——我从没叫过他别的——像是诧异，倒抽了一口气。我抬起头。他直瞪着我，又是怕又是疑。‘书上那里就是这样写的，’他问，‘还是你编造的？’‘我怎么能编造？’我说。‘人们闲话多着呢，’他答道，‘念下去。’他在椅子里微微前倾，竖起耳朵听。待我念到‘主人就夸奖这不义的管家，因为他做事聪明’，他又打断了我。‘听见没有？’他说，舒出一口气，又满足，又宽慰。他眯起眼盯了我一会儿。‘我一直在愁，’他终于说，‘这下愁到头了。主已经夸奖我了。
+
+“后来我才知道，”伊丽莎白平静地说，声音低落下来，像凉凉的指尖按上一只滚烫作痛的额头。“他瞒骗了他的东家，如此而已。有一天，我照例随手翻开圣经念起来，念到的是不义管家的比喻。我虽然眼睛看着书页，没看他，却觉出他听得异乎寻常地专注。念到管家把欠他主人债的一个个叫来，问头一个说：你欠我主人多少；那人说：一百桶油；管家说：拿你的账，快坐下写五十——念到那里，詹宁斯先生——我从没叫过他别的——像是诧异，倒抽了一口气。我抬起头。他直瞪着我，又是怕又是疑。‘书上那里就是这样写的，’他问，‘还是你编造的？’‘我怎么能编造？’我说。‘人们闲话多着呢，’他答道，‘念下去。’他在椅子里微微前倾，竖起耳朵听。待我念到‘主人就夸奖这不义的管家，因为他做事聪明’，他又打断了我。‘听见没有？’他说，舒出一口气，又满足，又宽慰。他眯起眼盯了我一会儿。‘我一直在愁，’他终于说，‘这下愁到头了。主已经夸奖我了。’
 
 “我说，‘可你又不是那个不义的管家。’又带着一点自命不凡补了一句，‘再说这不过是个比喻。’
 

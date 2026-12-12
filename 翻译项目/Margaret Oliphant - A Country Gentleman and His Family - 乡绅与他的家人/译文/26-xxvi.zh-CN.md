@@ -6,8 +6,9 @@ The entire house knew what was coming. Two or three maids were peeping at the wi
 Lady Markland sat at her table, pondering a letter from Mr. Longstaffe. She had it spread out before her, but she could only half see the words, and only half understand what they meant.
 
 ===Chinese===
-
-在那个命定的日子，马克兰一如往常，光秃秃、白亮亮地对着太阳。小树长高了些，立在那里晒着太阳，几乎不再发抖，孱弱的幼年头颅在阳光里彼此偎依，只是还成不了什么气候；一切都裹在夏日清晨的温暖与寂静里。老管家立在大门的台阶上，白发黑衣，在四围明亮、完整、静止的画面里点出一个记号。宅子里，马克兰夫人在晨室里守着她的账册文书，事却做不进多少；杰夫在另一间，独自守着*他的*书，也做不进多少；两个心里想的，都是那位此刻正怀着白热得叫人屏息的激动、向宅门驰来的客人。整座宅子都知道要来的是什么。楼上两三个女仆正扒着窗偷看，颤声说着“他来了”，怀着感同身受的激动。管家大人之所以亲自立在台阶上候着，为的也是这个。这些幕后的看客们，早已观望了许久；一阵同时的战栗传遍了全家——没有谁自觉是它的源头，它出于本能，不容置疑。不在昨天，就在今天；今天若横生枝节，就在明天。事情已到了这一步，再没有更远的可去。马克兰上上下下对此都拿得准。激动与自制都升到高处时，有一样东西会钻进空气，向四下全世界通报一件事的临近。“空中的飞鸟传扬了这事。”万国的言语里都有这一句。可它比空中的鸟更迅疾，更飞扬，直钻进花香的芯子里。沃伦德最不曾想到的，是自己胸中的火与情，竟已这样公之于众。他日夜琢磨*她*知不知道，她有没有起疑，她可曾往这上头想过；至于女仆们扒窗张望、老管家守在门口迎候情人——这超出了他想象力所及的最远边界；幸好如此——这样一个念头，早把他淹没在狂怒与羞耻里了。马克兰夫人坐在桌前，琢磨着朗斯塔夫先生的一封来信。信摊在她面前，可那些字她只能看清一半，意思也只能明白一半。
+在那个命定的日子，马克兰一如往常，光秃秃、白亮亮地对着太阳。小树长高了些，立在那里晒着太阳，几乎不再发抖，孱弱的幼年头颅在阳光里彼此偎依，只是还成不了什么气候；一切都裹在夏日清晨的温暖与寂静里。老管家立在大门的台阶上，白发黑衣，在四围明亮、完整、静止的画面里点出一个记号。宅子里，马克兰夫人在晨室里守着她的账册文书，事却做不进多少；杰夫在另一间，独自守着*他的*书，也做不进多少；两个心里想的，都是那位此刻正怀着白热得叫人屏息的激动、向宅门驰来的客人。
+整座宅子都知道要来的是什么。楼上两三个女仆正扒着窗偷看，颤声说着“他来了”，怀着感同身受的激动。管家大人之所以亲自立在台阶上候着，为的也是这个。这些幕后的看客们，早已观望了许久；一阵同时的战栗传遍了全家——没有谁自觉是它的源头，它出于本能，不容置疑。不在昨天，就在今天；今天若横生枝节，就在明天。事情已到了这一步，再没有更远的可去。马克兰上上下下对此都拿得准。激动与自制都升到高处时，有一样东西会钻进空气，向四下全世界通报一件事的临近。“空中的飞鸟传扬了这事。”万国的言语里都有这一句。可它比空中的鸟更迅疾，更飞扬，直钻进花香的芯子里。沃伦德最不曾想到的，是自己胸中的火与情，竟已这样公之于众。他日夜琢磨*她*知不知道，她有没有起疑，她可曾往这上头想过；至于女仆们扒窗张望、老管家守在门口迎候情人——这超出了他想象力所及的最远边界；幸好如此——这样一个念头，早把他淹没在狂怒与羞耻里了。
+马克兰夫人坐在桌前，琢磨着朗斯塔夫先生的一封来信。信摊在她面前，可那些字她只能看清一半，意思也只能明白一半。
 
 ===Original===
 
@@ -15,7 +16,7 @@ She had read in Theo’s eyes upon the previous day﻿—all. Had he but known h
 
 ===Chinese===
 
-头一天，她已从西奥的眼睛里读到了——一切。他若知道就好了：他没有什么可以向她披露的，没有什么她不能事先替他说出的！她觉出了他青春激情的风暴就要炸开，于是对那几位使它炸不成的客人蕦然到来，喜出望外。她欢喜了，可也许还有点失望；对将要来临之事的预期与确信，在她心里也升到了白热，一见了生人便落进安静与松弛里——却仍存着一点被吊着的急切，像一只正要沾唇的酒杯被人端走了，而这杯，迟早总得喝干。她心里对自己说的就是这样，伴着一阵颤抖与激动——以她所预想的场面，这激动全然事出有因。她对自己说，这一关总得过去；她不会设法拦他，倒要给他机会，可怜的孩子！是的！他理当得着他的机会，这场大关也理当尽力度过去，这才公道。她折起朗斯塔夫先生的信收好的时候，手在抖；她对自己承认，她的心思办不了事了。可怜的孩子，可怜的傻孩子！同她自己一比，他不就是个孩子吗——一个不但年岁长、阅历更长的女人；一个做过妻子、正做着母亲的女人；一个头一撜心思早已许给了别的牵挂的女人，照他对那个字的讲法，爱于她已不复存在？她要居高临下地看他，她想，从那冷静而遥远的往昔的山顶上俯望。只是，曾容得下那些念头的空气，如今已不存在了。她一句话就能叫他安定；她会待他非常好、非常温柔，可怜的孩子！她会责怪自己，无意之间、不知不觉之间，把他引到了这场大不幸的路上。她会对他这样说：“我怎么会想得到，我这样年长的女人、早已过了这一套的女人——*我*竟会害了你？可这不是爱，是怜惜，是因为你为我难过！它会过去的，你会学着把我当作你的朋友。”哦，她将做他多么好的一个朋友！而当某个比她年轻、比她俊俏、比她快活的人走进他的路——这必定会发生！——想到那个前景，马克兰夫人不由得觉出一点寒意。
+头一天，她已从西奥的眼睛里读到了——一切。他若知道就好了：他没有什么可以向她披露的，没有什么她不能事先替他说出的！她觉出了他青春激情的风暴就要炸开，于是对那几位使它炸不成的客人蓦然到来，喜出望外。她欢喜了，可也许还有点失望；对将要来临之事的预期与确信，在她心里也升到了白热，一见了生人便落进安静与松弛里——却仍存着一点被吊着的急切，像一只正要沾唇的酒杯被人端走了，而这杯，迟早总得喝干。她心里对自己说的就是这样，伴着一阵颤抖与激动——以她所预想的场面，这激动全然事出有因。她对自己说，这一关总得过去；她不会设法拦他，倒要给他机会，可怜的孩子！是的！他理当得着他的机会，这场大关也理当尽力度过去，这才公道。她折起朗斯塔夫先生的信收好的时候，手在抖；她对自己承认，她的心思办不了事了。可怜的孩子，可怜的傻孩子！同她自己一比，他不就是个孩子吗——一个不但年岁长、阅历更长的女人；一个做过妻子、正做着母亲的女人；一个头一桩心思早已许给了别的牵挂的女人，照他对那个字的讲法，爱于她已不复存在？她要居高临下地看他，她想，从那冷静而遥远的往昔的山顶上俯望。只是，曾容得下那些念头的空气，如今已不存在了。她一句话就能叫他安定；她会待他非常好、非常温柔，可怜的孩子！她会责怪自己，无意之间、不知不觉之间，把他引到了这场大不幸的路上。她会对他这样说：“我怎么会想得到，我这样年长的女人、早已过了这一套的女人——*我*竟会害了你？可这不是爱，是怜惜，是因为你为我难过！它会过去的，你会学着把我当作你的朋友。”哦，她将做他多么好的一个朋友！而当某个比她年轻、比她俊俏、比她快活的人走进他的路——这必定会发生！——想到那个前景，马克兰夫人不由得觉出一点寒意。
 
 ===Original===
 
@@ -23,8 +24,8 @@ The warmth of a young man’s devotion has a great effect upon a woman. It makes
 Seven-and-twenty! ah, but that was not all! a wife already, to whom it was shame so much as to think of any other man. A second marriage appeared to her, as to many women, a sort of atheism; a giving up of the religion of the immortal. If marriage is a tie that endures forever, as it is every happy woman’s creed it is, how could she die, how dare ever to look in the face a man whom because he was dead﻿—no, more than that, because a change had happened to him which was no doing of his﻿—she had abandoned for another man? This argument made it once and forever impossible to contemplate such an act. Therefore it was to another man’s wife that this poor boy, this generous enthusiast, was giving his all. But a woman cannot have such a gift laid down at her feet without a sensation of gratitude, without a certain pleasure even amid the pain in that vindication of herself and her womanhood which he makes to her, raising her in her own esteem. Therefore she could not be hard, could not be angry. Poor boy! to think of what it was he was throwing away; and of the beating heart full of foolish passion with which he was coming to say words which her imagination snatched at, then retired from, trying not to anticipate them, not to be curious, not to be moved in advance by what he must say. But then she paused to ask herself whether she could not prevent him, whether she could not spare him these fruitless words. Would not it be wrong to let him say them when it was so certain what her response must be? She might stop him, perhaps, in the utterance; tell him﻿—with what sympathy, with what tenderness! that it must not be; that not for her were such expressions possible; that he was mistaking himself, and his own heart, in which pity was moving, not love. Could she do this? She felt a quick pang of disappointment in the thought of thus not hearing what he had to say: but it would be kinder to him﻿—perhaps: would it be kinder?
 
 ===Chinese===
-
-一个年轻男子的赤忱之暖，对女人有很大效力。它使许多女人做出傻事——出于感激，出于发觉自己仍可爱、仍被爱着的那种飞扬——尤其是那些年华已过、被爱已无可能的女人，比如马克兰夫人；如今二十七岁的她，早已给自己下了这样的断语。二十七岁！啊，还不止呢！还是一位妻子——对一位妻子，哪怕只是想到另一个男人，也是羞耻。再嫁，在她——同许多女人一样——看来近于一种无神论；是把永生不朽的宗教放弃了。倘若婚姻是一条永远不散的纽带——这是每一个幸福女人的信条——那她怎么死？她怎么还敢面对那个男人：她曾因为他死了——不，不止如此，因为他遭了一场非他之过的变故——就把他抛给了另一个男人？这条论证使这样的事一想也不能想，一劳永逸。所以，这个可怜的孩子、这个慷慨的痴心人倾其所有献给的那一位，原是另一个男人的妻子。可这样一份大礼摆到脚下，女人不可能不生感激，不可能没有几分欢喜——哪怕在痛楚中间，因为他向她完成了对她本人、对她女人身份的一场昭雪，把她在她自己的敬重里托高了一层。所以她硬不起来，也恼不起来。可怜的孩子！想想他抛掉的是什么；再想想他正带着那颗跳动的、盛满痴情的心前来吐出的话——她的想象扑上去，又缩回来，竭力不去预支它们，不好奇，不预先为他必说的话动心。可她随即又停下来问自己：能不能拦住他？能不能免了他这些无用的话？她的答复既已这样注定，再容他说出口，岂不是错？她也许可以拦住他，就在开口之际；告诉他——怀着怎样的体恤、怎样的温存！——这事断不可；这样的话对她说不出口；他认错了自己，认错了自己的心，心里动的是怜惜，不是爱。她做得到吗？一想到就此听不见他要说的那些话，她掠过一阵短促的失望之痛：可这于他更仁慈——也许：真的更仁慈吗？
+一个年轻男子的赤忱之暖，对女人有很大效力。它使许多女人做出傻事——出于感激，出于发觉自己仍可爱、仍被爱着的那种飞扬——尤其是那些年华已过、被爱已无可能的女人，比如马克兰夫人；如今二十七岁的她，早已给自己下了这样的断语。
+二十七岁！啊，还不止呢！还是一位妻子——对一位妻子，哪怕只是想到另一个男人，也是羞耻。再嫁，在她——同许多女人一样——看来近于一种无神论；是把永生不朽的宗教放弃了。倘若婚姻是一条永远不散的纽带——这是每一个幸福女人的信条——那她怎么死？她怎么还敢面对那个男人：她曾因为他死了——不，不止如此，因为他遭了一场非他之过的变故——就把他抛给了另一个男人？这条论证使这样的事一想也不能想，一劳永逸。所以，这个可怜的孩子、这个慷慨的痴心人倾其所有献给的那一位，原是另一个男人的妻子。可这样一份大礼摆到脚下，女人不可能不生感激，不可能没有几分欢喜——哪怕在痛楚中间，因为他向她完成了对她本人、对她女人身份的一场昭雪，把她在她自己的敬重里托高了一层。所以她硬不起来，也恼不起来。可怜的孩子！想想他抛掉的是什么；再想想他正带着那颗跳动的、盛满痴情的心前来吐出的话——她的想象扑上去，又缩回来，竭力不去预支它们，不好奇，不预先为他必说的话动心。可她随即又停下来问自己：能不能拦住他？能不能免了他这些无用的话？她的答复既已这样注定，再容他说出口，岂不是错？她也许可以拦住他，就在开口之际；告诉他——怀着怎样的体恤、怎样的温存！——这事断不可；这样的话对她说不出口；他认错了自己，认错了自己的心，心里动的是怜惜，不是爱。她做得到吗？一想到就此听不见他要说的那些话，她掠过一阵短促的失望之痛：可这于他更仁慈——也许：真的更仁慈吗？
 
 ===Original===
 
@@ -32,8 +33,8 @@ Seven-and-twenty! ah, but that was not all! a wife already, to whom it was shame
 Geoff was all this time in the room where he had his lessons, waiting for his tutor. He was biting his nails to the quick, and twisting his little face into every kind of contortion. Geoff was now ten, and he had grown a great deal during the year﻿—if not so very much in stature, yet a great deal in experience. A little, a very little, and yet enough to swear by, of the wholesome discipline of neglect had fallen to Geoff’s share. Business and lessons had parted his day from his mother’s in a way which was very surprising when it was realised; and Geoff realised it, perhaps, better than Lady Markland did. In the evenings she was, as before, his alone; though sometimes even then a little preoccupied and with other things in her mind, as she allowed, which she could scarcely speak to him about. But in the long day these two saw comparatively little of each other. At luncheon, Warrender was always there talking to Lady Markland of subjects which Geoff was not familiar with. The boy thought, sometimes, that Theo chose them on purpose to keep him “out of it.” Certainly he was very often out of it, and had to sit and stare and listen, which was very good for him but did not make him more affectionate towards Theo.
 
 ===Chinese===
-
-——拦住他唇上那些话；那些话，只该说给听得进的女子；说给某个早晚他仍会爱上的、幸福的年轻生命。马克兰夫人坐在写字台前文书中间，心里翻的就是这样一团乱麻；她用紧张的手把纸翻来翻去，把那些无心细读的信拆了又折上——一个冷静的旁观者也许会说，那些信桩桩件件，都比一个傻小子的爱情重大得多。与此同时，女仆们扒着窗，老管家顺着林荫道望过去：沃伦德那匹黑马已遥遥在望，浑身汗沫，像是一路疾赶；可如今宅子在望了，它反倒走得慢慢悠悠。单论沃伦德这一头要出什么事，仆人们毫无疑虑——可结局如何，他们半点把握也没有，这就更使整件事像一部叫人心悬的故事了。论到马克兰夫人，众说纷绘；整桩事实在秘不可测，连最该有数的人——老索姆斯（Soames）算一个，她自己的贴身女仆算一个——也说不出个所以然。这工夫，杰夫一直在他上课的那间屋里等他的老师。他把指甲啮到了肉根，小脸拧出各式各样的花样。杰夫如今十岁了，这一年长了许多——个子长得不算太多，见识却长了许多。那种有益健康的“被疏忽”的磨砺，杰夫也分到了一点——很少很少的一点，可也足够作数。事务与功课把他同母亲的白昼分了开来，这份分开，细想之下着实惊人；而细想到它的，杰夫兴许比马克兰夫人还深。晚间，她照旧完全属于他；虽说有时连那时也心不在焉，心里存着别的事——她自己也承认——几乎没法同他讲。可漫漫长日里，母子俩彼此见得很少。午饭桌上，沃伦德总在，同马克兰夫人谈些杰夫不熟悉的题目。这孩子有时想，西奥是故意拣这些题目，好把他“撇在外头”。他确实常常被撇在外头，只好干坐着瞪眼听。这于他大有益处，只是叫他更不亲西奥。
+——拦住他唇上那些话；那些话，只该说给听得进的女子；说给某个早晚他仍会爱上的、幸福的年轻生命。马克兰夫人坐在写字台前文书中间，心里翻的就是这样一团乱麻；她用紧张的手把纸翻来翻去，把那些无心细读的信拆了又折上——一个冷静的旁观者也许会说，那些信桩桩件件，都比一个傻小子的爱情重大得多。与此同时，女仆们扒着窗，老管家顺着林荫道望过去：沃伦德那匹黑马已遥遥在望，浑身汗沫，像是一路疾赶；可如今宅子在望了，它反倒走得慢慢悠悠。单论沃伦德这一头要出什么事，仆人们毫无疑虑——可结局如何，他们半点把握也没有，这就更使整件事像一部叫人心悬的故事了。论到马克兰夫人，众说纷纭；整桩事实在秘不可测，连最该有数的人——老索姆斯（Soames）算一个，她自己的贴身女仆算一个——也说不出个所以然。
+这工夫，杰夫一直在他上课的那间屋里等他的老师。他把指甲啮到了肉根，小脸拧出各式各样的花样。杰夫如今十岁了，这一年长了许多——个子长得不算太多，见识却长了许多。那种有益健康的“被疏忽”的磨砺，杰夫也分到了一点——很少很少的一点，可也足够作数。事务与功课把他同母亲的白昼分了开来，这份分开，细想之下着实惊人；而细想到它的，杰夫兴许比马克兰夫人还深。晚间，她照旧完全属于他；虽说有时连那时也心不在焉，心里存着别的事——她自己也承认——几乎没法同他讲。可漫漫长日里，母子俩彼此见得很少。午饭桌上，沃伦德总在，同马克兰夫人谈些杰夫不熟悉的题目。这孩子有时想，西奥是故意拣这些题目，好把他“撇在外头”。他确实常常被撇在外头，只好干坐着瞪眼听。这于他大有益处，只是叫他更不亲西奥。
 
 ===Original===
 
@@ -41,7 +42,7 @@ To feel “out of it” is not a comfortable, but it is a very maturing experien
 
 ===Chinese===
 
-被“撇在外头”的滋味不好受，却极长人。杰夫坐在一旁想：西奥懂得真多；妈妈懂得真多；大人占多大的便宜；而他们使这便宜的时候，对旁人的心思又是多不经意。午饭后，西奥常常留下，同马克兰夫人商议点什么，给她看些什么，不时帮她办些她自觉办不动的事；这些时刻，杰夫照理该去“玩儿”。他干的，通常是钻进马厩，找车夫和布莱克说话——他们的话头于小孩子未必相宜，教他的是赛马和那一类的学问。西奥走时，马克兰夫人便唤杰夫陪她沿林荫道送老师到门口。握过手、送走人之后，才是杰夫一天里最好的时辰。天气好时，母亲同他一道在园子里漫游一个钟头，多少回到从前那种彼此信托、不分大小的交谊；一对朋友——虽说他们是母子，虽说杰夫才十岁，而她二十七。那一刻是旧时光回来了，唤回在杰夫心里已是黄金时代的东西——什么事都还没发生的那个时代。他不肯说“爸爸死之前”，因为他童年的记性够尖，记得那时候种种往往离快活很远。可他记得最初服丧那些太平安稳的日子；记得全然的平静；母亲的脸一点点松开；她的笑靥回来了，笑声也回来了。他记得，只有那阵子他才叫她“漂亮妈妈”！她的脸变得那样鲜，那样软，那样圆。可近来那张脸又拉长了一点；那双眼睛有时会跑到几里外去，叫他不安。“您的眼睛干嘛跑那么远？看见什么了吗？”他有时问；她便一惊回到他身上，也许蕦地红一阵，有时笑一笑，把这事岔过去。杰夫可没心思拿它取笑。见她这样，他心里就一阵恼；每逢这种时刻，他对西奥的无名火，比对西奥坐在饭桌上大谈他听不懂的事时还旺。西奥同那种远远的眼神有什么相干？
+被“撇在外头”的滋味不好受，却极长人。杰夫坐在一旁想：西奥懂得真多；妈妈懂得真多；大人占多大的便宜；而他们使这便宜的时候，对旁人的心思又是多不经意。午饭后，西奥常常留下，同马克兰夫人商议点什么，给她看些什么，不时帮她办些她自觉办不动的事；这些时刻，杰夫照理该去“玩儿”。他干的，通常是钻进马厩，找车夫和布莱克说话——他们的话头于小孩子未必相宜，教他的是赛马和那一类的学问。西奥走时，马克兰夫人便唤杰夫陪她沿林荫道送老师到门口。握过手、送走人之后，才是杰夫一天里最好的时辰。天气好时，母亲同他一道在园子里漫游一个钟头，多少回到从前那种彼此信托、不分大小的交谊；一对朋友——虽说他们是母子，虽说杰夫才十岁，而她二十七。那一刻是旧时光回来了，唤回在杰夫心里已是黄金时代的东西——什么事都还没发生的那个时代。他不肯说“爸爸死之前”，因为他童年的记性够尖，记得那时候种种往往离快活很远。可他记得最初服丧那些太平安稳的日子；记得全然的平静；母亲的脸一点点松开；她的笑靥回来了，笑声也回来了。他记得，只有那阵子他才叫她“漂亮妈妈”！她的脸变得那样鲜，那样软，那样圆。可近来那张脸又拉长了一点；那双眼睛有时会跑到几里外去，叫他不安。“您的眼睛干嘛跑那么远？看见什么了吗？”他有时问；她便一惊回到他身上，也许蓦地红一阵，有时笑一笑，把这事岔过去。杰夫可没心思拿它取笑。见她这样，他心里就一阵恼；每逢这种时刻，他对西奥的无名火，比对西奥坐在饭桌上大谈他听不懂的事时还旺。西奥同那种远远的眼神有什么相干？
 
 ===Original===
 
@@ -50,8 +51,9 @@ And now, he sat waiting for Theo to come: waiting, but not wishing for him. Geof
 He roused himself from these uncomfortable thoughts, and began to pull his books about, and put his exercise upon the desk which Theo used, when he heard the sound of Theo’s arrival; the heavy hoofs of the big black horse; the voice of Soames in the hall; the quick steady step coming in. The time had been when Geoff had thrown all his books on the table, and rushed out to witness the arrival, with an eager “Oh, Theo, you’re five minutes late!” or “Oh, Theo, I haven’t done yet!” For some time, however, he had left off doing this.
 
 ===Chinese===
-
-能有什么相干？杰夫说不上来；他知道自己的火没有道理，可火还是照样烧。而此刻，他坐着等西奥来：等着，却不盼着。杰夫不及女仆们和老索姆斯精明；他不知道自己怕的是什么。他从不曾给自己立出一条确切的危险；至于那条路的种种迷人——沃伦德正是无意之间被引上那条路的，无意打破杰夫的安宁，也无意打破自己的——他自然更一无所知。杰夫全然不知自己怕什么。他觉得正有一桩事在进行，是冲着他来的；他也有一种知觉，同众人一样——今天它就要到顶了。可它是什么，又有什么危险悬在他头顶，他不知道。也许西奥打算待得更久；干脆整个搬来马克兰；像占掉他的早晨那样，把他的晚上也占掉。再不然——可每当他问自己到底怕什么，那些念头便全逃散成模模糊糊的惊恐，比之现实小得不成比例——现实太大、太可怕，他的脑子根本抓不住。妈妈也怕它——今天早晨他这样想。她的脸色，就像疾云飞渡、风紧雨欲来时的天：有时满脸阴透，随后那双眼睛便现出一副落雨的样子（虽说她并没有泪），随后又放晴。她也怕。那是西奥要提的什么事：他要办的什么变动：连妈妈也怕它。这一层一面叫人宽心，一面更叫人惊心：因为连她也怕，那事情必定实在非同小可。他从这些不痛快的念头里挣出来，开始翻动书本，把练习摆上西奥惯用的那张书桌——正在这时，他听见了西奥到的声响：大黑马沉重的蹄声；索姆斯在厅堂里的声音；那急促而沉稳、正进来的脚步。从前——曾有那么一段时候——杰夫会把书哗啦全摞在桌上，冲出去迎接，急切地喊“哦，西奥，你迟了五分钟！”或者“哦，西奥，我还没做完呢！”不过近来，他早不这样了。
+能有什么相干？杰夫说不上来；他知道自己的火没有道理，可火还是照样烧。
+而此刻，他坐着等西奥来：等着，却不盼着。杰夫不及女仆们和老索姆斯精明；他不知道自己怕的是什么。他从不曾给自己立出一条确切的危险；至于那条路的种种迷人——沃伦德正是无意之间被引上那条路的，无意打破杰夫的安宁，也无意打破自己的——他自然更一无所知。杰夫全然不知自己怕什么。他觉得正有一桩事在进行，是冲着他来的；他也有一种知觉，同众人一样——今天它就要到顶了。可它是什么，又有什么危险悬在他头顶，他不知道。也许西奥打算待得更久；干脆整个搬来马克兰；像占掉他的早晨那样，把他的晚上也占掉。再不然——可每当他问自己到底怕什么，那些念头便全逃散成模模糊糊的惊恐，比之现实小得不成比例——现实太大、太可怕，他的脑子根本抓不住。妈妈也怕它——今天早晨他这样想。她的脸色，就像疾云飞渡、风紧雨欲来时的天：有时满脸阴透，随后那双眼睛便现出一副落雨的样子（虽说她并没有泪），随后又放晴。她也怕。那是西奥要提的什么事：他要办的什么变动：连妈妈也怕它。这一层一面叫人宽心，一面更叫人惊心：因为连她也怕，那事情必定实在非同小可。
+他从这些不痛快的念头里挣出来，开始翻动书本，把练习摆上西奥惯用的那张书桌——正在这时，他听见了西奥到的声响：大黑马沉重的蹄声；索姆斯在厅堂里的声音；那急促而沉稳、正进来的脚步。从前——曾有那么一段时候——杰夫会把书哗啦全摞在桌上，冲出去迎接，急切地喊“哦，西奥，你迟了五分钟！”或者“哦，西奥，我还没做完呢！”不过近来，他早不这样了。
 
 ===Original===
 
@@ -61,8 +63,10 @@ Things were too serious for such vanities; he lifted his head and held his breat
 “You had better teach me, then, Geoff, for I don’t know all: no, nor half what I want to know. Oh, is this your exercise?” Warrender said, sitting down. He looked it over and corrected it with his pencil, hanging over it, seeming to forget the boy’s presence. When that was done he opened the book carelessly, anywhere, not at the place, as Geoff, who watched with keen eyes everything the young man was doing, perceived instantly. “Where did you leave off last time? Go on,” he said. Geoff began; but he was far too intent on watching Theo to know what he was doing; and as he construed with his eyes only, and not all of them, for he had to keep his companion’s movements in sight all the time, it is needless to say that Geoff made sad work of his *Caesar*. And his little faculties were more and more sharpened with alarm, and more and more blunted in Latin, when he found that, stumble as he liked, Theo did not correct him nor say a word. He sat with his head propped on his hands, and when Geoff paused said, “Go on.” Either this meant something very awful in the shape of faultfinding when the culprit had come to the end of the lesson, the exemption now meaning dire retribution then, or else﻿—there was something very wrong with Theo. Geoff’s little sharp eyes seemed to leap out of their sockets with excitement and suspense.
 
 ===Chinese===
-
-事情太重了，顾不得这些花样；他抬起头，屏住气，听那逼近的脚步。一阵担忧攏住他，怕它根本不是奔这里来，而是径直去马克兰夫人的房间——他一时白了脸。那可就太糟了——口口声声是为杰夫来的，转头却奔妈妈去！这正像西奥干得出的事；所幸事情还没有糟到那步。脚步径直朝杰夫的门来了。沃伦德进来了，那神色——孩子说不上来——脸涨着，眼倦着：有点像他记得的父亲熬了夜第二天早上的样子。激动会摹拟出许多回忆；跳进杰夫小小脑子的头一个念头就是这个——带着他那一点点惨痛的经验。“我说，西奥！”孩子喊了一声；随即瞪着眼，再没作声。“怎么！你要说什么？我望你今天备好了，别像上回。”“上回！我上回备得好好的！是您忘了。功课我全会。”“那你来教我得了，杰夫，因为我并不全会：不，连我想知道的一半也没有。哦，这是你的练习？”沃伦德说着坐下。他俯身用铅笔批改，那样子仿佛忘了孩子还在跟前。改完了，他随手翻开书——翻哪儿算哪儿，不在原处——这一切杰夫都睁着锐利的眼睛盯着，立刻看了出来。“上回讲到哪儿了？接着来。”他说。杰夫开了头；可他的心思全在盯西奥，自己念了什么全不知觉；他只用眼睛翻译，且不是全副的眼睛——还得时时瞟着那人的一举一动——不必说，杰夫把他的*恺撒*念了个一塌糊涂。而当他发觉，随他怎么磕磕绊绊，西奥既不纠他，也不吱一声，他那小小的机灵越惊越尖，那拉丁文却越惊越钝。他双手支着头坐着，杰夫一停，便说：“接着来。”这要么意味着，等罪人念完这一课，会有一场疾风骤雨的数落——眼下的一概豁免，正预支着那时的严惩——再不然……西奥出了很大的事。杰夫那双尖利的小眼睛，激动加悬心，几乎要从眼窝里蹦出来。
+事情太重了，顾不得这些花样；他抬起头，屏住气，听那逼近的脚步。一阵担忧攫住他，怕它根本不是奔这里来，而是径直去马克兰夫人的房间——他一时白了脸。那可就太糟了——口口声声是为杰夫来的，转头却奔妈妈去！这正像西奥干得出的事；所幸事情还没有糟到那步。脚步径直朝杰夫的门来了。沃伦德进来了，那神色——孩子说不上来——脸涨着，眼倦着：有点像他记得的父亲熬了夜第二天早上的样子。激动会摹拟出许多回忆；跳进杰夫小小脑子的头一个念头就是这个——带着他那一点点惨痛的经验。“我说，西奥！”孩子喊了一声；随即瞪着眼，再没作声。
+“怎么！你要说什么？我望你今天备好了，别像上回。”
+“上回！我上回备得好好的！是您忘了。功课我全会。”
+“那你来教我得了，杰夫，因为我并不全会：不，连我想知道的一半也没有。哦，这是你的练习？”沃伦德说着坐下。他俯身用铅笔批改，那样子仿佛忘了孩子还在跟前。改完了，他随手翻开书——翻哪儿算哪儿，不在原处——这一切杰夫都睁着锐利的眼睛盯着，立刻看了出来。“上回讲到哪儿了？接着来。”他说。杰夫开了头；可他的心思全在盯西奥，自己念了什么全不知觉；他只用眼睛翻译，且不是全副的眼睛——还得时时瞟着那人的一举一动——不必说，杰夫把他的*恺撒*念了个一塌糊涂。而当他发觉，随他怎么磕磕绊绊，西奥既不纠他，也不吱一声，他那小小的机灵越惊越尖，那拉丁文却越惊越钝。他双手支着头坐着，杰夫一停，便说：“接着来。”这要么意味着，等罪人念完这一课，会有一场疾风骤雨的数落——眼下的一概豁免，正预支着那时的严惩——再不然……西奥出了很大的事。杰夫那双尖利的小眼睛，激动加悬心，几乎要从眼窝里蹦出来。
 
 ===Original===
 
@@ -78,5 +82,13 @@ Warrender looked at Geoff with a blank but angry gaze. “I told you to run out 
 Geoff’s eyes opened wide with amazement and horror. Was Theo going mad? was that what it meant after all?
 
 ===Chinese===
-
-终于，杰夫被那堵字句的墙围得团团转，晕头转向地四处摸主语，把一个句子弄得惨不忍睹——沃伦德蕦地一跃而起。“听好，”他说，“我看今天给你放个假。”杰夫大吃一惊，把书合在手背上。“我昨天刚放过假。”“哦是，可不是嘛！那有什么相干？今天的书你收起来吧。至于备课嘛，我的孩子，若不是我脑袋这样疼——”“您头疼吗，西奥？”杰夫装出一副假惺惺的关切，好把注意力从自己的罪过上引开。“我看它要裂成两半了。”沃伦德说着，双手按住太阳穴——那里血管根根怒胀，真像随时要迸开。一分钟后他又说：“你可以出去跑跑，透口气；还有——”说到这儿他停住；孩子也停了，抬起眼——知道也怕着那要来的话。“还有，”沃伦德重复道，一阵深红涌上那张原本惨白的脸，“我要——去向马克兰夫人说明。”“哦，您要是急着走，不必介意，西奥！我会告诉妈妈的。”沃伦德木然却含怒地瞪着杰夫。“我叫你出去玩。”他说，嗓音又哑又怪。“外头天很好。对你有好处。”“还有，西奥！明天我念什么？”“明天！”西奥看他那一眼，把孩子真吓着了：红晕蕦地褪尽，眼里一片空茫。随即他把手一直机械攦着的那本书摔了下来。“让明天见鬼去！”他说。杰夫的眼睛惊骇地睁得溜圆。西奥要疯了吗？到头来，是这么回事吗？
+终于，杰夫被那堵字句的墙围得团团转，晕头转向地四处摸主语，把一个句子弄得惨不忍睹——沃伦德蓦地一跃而起。“听好，”他说，“我看今天给你放个假。”
+杰夫大吃一惊，把书合在手背上。“我昨天刚放过假。”
+“哦是，可不是嘛！那有什么相干？今天的书你收起来吧。至于备课嘛，我的孩子，若不是我脑袋这样疼——”
+“您头疼吗，西奥？”杰夫装出一副假惺惺的关切，好把注意力从自己的罪过上引开。
+“我看它要裂成两半了。”沃伦德说着，双手按住太阳穴——那里血管根根怒胀，真像随时要迸开。一分钟后他又说：“你可以出去跑跑，透口气；还有——”说到这儿他停住；孩子也停了，抬起眼——知道也怕着那要来的话。“还有，”沃伦德重复道，一阵深红涌上那张原本惨白的脸，“我要——去向马克兰夫人说明。”
+“哦，您要是急着走，不必介意，西奥！我会告诉妈妈的。”
+沃伦德木然却含怒地瞪着杰夫。“我叫你出去玩。”他说，嗓音又哑又怪。“外头天很好。对你有好处。”
+“还有，西奥！明天我念什么？”
+“明天！”西奥看他那一眼，把孩子真吓着了：红晕蓦地褪尽，眼里一片空茫。随即他把手一直机械攥着的那本书摔了下来。“让明天见鬼去！”他说。
+杰夫的眼睛惊骇地睁得溜圆。西奥要疯了吗？到头来，是这么回事吗？

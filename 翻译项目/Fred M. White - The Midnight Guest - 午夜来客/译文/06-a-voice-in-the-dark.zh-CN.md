@@ -41,6 +41,7 @@ Ravenspur was alone with his own troubled thoughts. For a long time he paced up 
 
 ===Chinese===
 “真是不可思议！”拉文斯珀喃喃自语，“全然无法解释！我明明可以起誓，那张照片还一直锁得好好的。我什么时候把它从保险柜里取出来的？又为什么取出来？毫无疑问，昨天它还不在桌上。这不过是巧合呢，还是那桩旧祸事发出的威胁与警告？二十年来，它日日夜夜缠着我不曾放过。而这一切又是怎样环环相扣啊！先是可怜的德拉海被人杀死在自己的画室里，如今几乎同样的事又发生在我的一位客人身上——那人无疑是在黑暗中被错当成了我。这还不够，那两个年轻的傻瓜偏又异想天开，自以为彼此堕入了情网。只有老天知道我该怎样从这团可怕的乱麻中脱身，哪怕我侥幸躲过自己一时糊涂种下的后果！伦敦最有福气的人！最受人欢迎、最为人追捧的人！这对真相是何等辛辣的嘲弄！他们要是知道就好了！倘若有什么力量能把伦敦家家户户的屋顶掀开，会暴露出多少惨剧来！到那时，我还能剩下几个朋友？”
+
 ===Original===
 Time was going on. A dozen clocks in different parts of the house struck twelve. As Ravenspur stood by the table, his moody eyes still bent upon the photographs, there was a sudden click and snap, and the whole place was plunged in darkness. The thing was so quick and unexpected that something like a cry of alarm broke from Ravenspur’s lips. It all came to him in a flash that the tragedy of Fitzjohn Square was going to be repeated with himself in the role of the victim. This is just what had happened the previous evening, only there had been nothing to try his nerves then as they were being strained to breaking point now. Shaking and agitated in every limb he made his way across to where the switches were, but there was nothing wrong with them. He could hear no commotion in the house, such as would naturally follow the extinguishing of the light. Indeed, underneath the doorway he could see by the slit of light that the electrics in the corridor were still working.
 
@@ -63,9 +64,8 @@ The full horror of it was almost more than he could bear. A wild desire for ligh
 In a sudden frenzy of rage and anger and fear, Ravenspur stretched out his arm and encountered that of the mysterious stranger, whose dramatic entrance had so startled him. But, strong man as he was, and in the pink of good condition, Ravenspur could make nothing of his assailant. The man appeared to be not more than half his size, but his arms and body were tough and elastic as the finest whipcord. Gradually Ravenspur was borne backward. He dropped on his knees with a grip about his throat that caused him to gasp for breath, and brought a million stars dancing before his eyes. He wanted help more earnestly than he had ever required it in his life before, but his pride was stubborn still, and he tried to choke down the cry which rose to his lips. He must fight for himself to the end.
 
 ===Chinese===
-在一阵愤怒、狂躁与恐惧交织的癫狂中，拉文斯珀猛地伸出胳膊，正撞上那个神秘来客的手臂——此人的戏剧性登场方才吓了他一大跳。可是，拉文斯珀尽管是个强壮的汉子，又正当状态极佳之时，却对这个袭击他的人无计可施。那人看上去顶多只有他一半的块头，可胳膊和躯体却坚韧而有弹性，赛过上好的鞭绳。拉文斯珀被一步步逼得直往后退，终于被扼住咽喉、双膝跪倒，勒得他喘不上气来，眼前金星乱舞。他生平从未像此刻这样迫切地需要援手，可他的傲气依然倔强，他竭力把涌到喉头的呼救咽了回去。他必须独自奋战到底。
 
----
+在一阵愤怒、狂躁与恐惧交织的癫狂中，拉文斯珀猛地伸出胳膊，正撞上那个神秘来客的手臂——此人的戏剧性登场方才吓了他一大跳。可是，拉文斯珀尽管是个强壮的汉子，又正当状态极佳之时，却对这个袭击他的人无计可施。那人看上去顶多只有他一半的块头，可胳膊和躯体却坚韧而有弹性，赛过上好的鞭绳。拉文斯珀被一步步逼得直往后退，终于被扼住咽喉、双膝跪倒，勒得他喘不上气来，眼前金星乱舞。他生平从未像此刻这样迫切地需要援手，可他的傲气依然倔强，他竭力把涌到喉头的呼救咽了回去。他必须独自奋战到底。
 
 ===Original===
 “So that is to be the end of it?” Vera asked. “It breaks my heart to speak like this, but after what Lord Ravenspur has said, there must be an end to the matter.”
@@ -78,6 +78,7 @@ In a sudden frenzy of rage and anger and fear, Ravenspur stretched out his arm a
 
 ===Chinese===
 “可是，我最亲爱的姑娘，这事实在荒唐，”沃尔特嚷道，“我们做了什么，要受这样的对待？我们的处境还不够清白吗？就为着某个连解释都给不出的荒唐怪念头，我们就要被生生拆散。我不打算就此罢休。在弄明白缘由之前，我拒绝服从。无论如何，谁也阻拦不了我们彼此相爱。至于我，我完全愿意把这件事当成我们两人之间的秘密。但今晚睡觉之前，我一定要同叔父把话讲个明白。我不是个孩子，容不得被人这样多愁善感地对待。只要我知道你的心意不曾改变——”
+
 ===Original===
 “What is that?” Vera cried. “Didn’t you hear anything﻿—a kind of horrible muffled scream? There it is again.”
 

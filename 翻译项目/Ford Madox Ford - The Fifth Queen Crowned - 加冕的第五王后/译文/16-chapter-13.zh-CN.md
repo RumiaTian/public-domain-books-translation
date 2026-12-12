@@ -1,4 +1,4 @@
-### V
+### V / 第五章
 
 ===Original===
 Coming very late to her bedroom the Queen found awaiting her her tiring-maid, Mary Trelyon, whom she had advanced into the post that Margot Poins had held, and the old Lady Rochford.
@@ -14,9 +14,10 @@ Standing before her mirror, where there burned in silver dishes four tall candle
 “I would not have you to think,” she said, “that I am always thus late and a gadabout. But this day”—the Queen’s eyes sparkled, and her cheeks were red with exaltation—“this day and this night are one that shall be marked with red stones in the calendar of England, and late have I travailed so to make them be.”
 
 ===Chinese===
+
 王后回到卧房时已是很晚，只见她的梳妆侍女玛丽·特雷利昂——她已把这位姑娘擢升到玛戈·普因斯曾居的职位上——和老罗奇福德夫人正候着她。
 
-「哟，」她对待女说，「替我解了裙带，你便去吧，不然，我这门拖你到这样晚的差事，你该要爱不起来了。」
+「哟，」她对侍女说，「替我解了裙带，你便去吧，不然，我这门拖你到这样晚的差事，你该要爱不起来了。」
 
 玛丽·特雷利昂垂下眼睛，说侍奉女主人是极大的乐事，这拆帽卸髻、解散头发以及其余种种，她实不甘心就此撒手——亲手摆弄这些珍贵物件、华贵衣裙，是她渴望已久的事了。
 
@@ -266,6 +267,7 @@ The Queen never moved, but stood up full and fair; one strand of her hair, loose
 “Get you gone!” she said. “Give me your dagger.” She uttered each word roundly and fully as if she were pondering the next move over a chequer-board.
 
 ===Chinese===
+
 「俺找王后，」他说，可他的眼睛没有光彩；目光落在凯瑟琳脸上，仿佛认不得，或者看不见。她把身子转向老罗奇福德夫人，从胯部弯过去，两脚不动。她把手指竖在自己唇上。
 
 「俺找——俺找——」他说，人却一步步向她逼近。他的眼睛盯着她的脸，眼皮翕动着。
@@ -274,7 +276,7 @@ The Queen never moved, but stood up full and fair; one strand of her hair, loose
 
 王后一动不动，只把身子挺得端端正正；一绺松开的头发低垂在左耳上。等他逼得那样近、前凸的胯骨碰上她的裙子时，她把手悄悄绕到他身侧，慢慢合拢，握住了他持刀的手腕。他的嘴张开，眼睛瞪圆。
 
-「俺找——」他说，接着——「凯特！」仿佛告诉他他是谁的，不是看见她，而是她清凉而坚定的手指的触感，传进他那受创的知觉里。
+「俺找——」他说，接着——「凯特！」仿佛告诉他她是谁的，不是看见她，而是她清凉而坚定的手指的触感，传进他那受创的知觉里。
 
 「你去吧！」她说。「把匕首给我。」她每个字都说得圆全而沉着，仿佛在棋盘上斟酌着下一步。
 
@@ -426,11 +428,12 @@ Her brain throbbed with the pulsing blood. She was set to get him gone before th
 “Aye, I would not have thee shamed,” he said. He spoke upwards, slowly and luxuriously, his head so softly pillowed, his eyes gazing at the ceiling. He had never been so easy in two years past. “I remember that was the occasion of our pact. I did wooe thee in an apple orchard to the grunting of hogs.”
 
 ===Chinese===
+
 他咕哝道：「俺在苹果园里求过你的爱。我们回林肯郡去吧。」
 
 「哟，这事我们明早再谈，」她说，「太晚了。」
 
-她的脑子随搏动的血一涨一涨地跳。她打定主意，要赶在小普因斯叫人到她门前之前让他走掉。说来叫人发疯地奇怪：到这时竟还没有人来。也许卡尔佩珀一刀把他捅死了，也许他躺在那儿，不止是昏晕而已。这个漆黑的哑谜，逼她快、又逼她不敢显出快，塞满了那间幽暗房间的重重暗影。
+她的脑子随搏动的血一涨一涨地跳。她打定主意，要赶在小普因斯叫人到她门前之前让他走掉。说来叫人发疯地奇怪：到这时竟还没有人来。也许卡尔佩珀一刀把他捅死了，也许他正晕倒在门外。这个漆黑的哑谜，逼她快、又逼她不敢显出快，塞满了那间幽暗房间的重重暗影。
 
 「很晚了，」她说，「你必须走了。我们立过的约：你总是要早早走掉的。」
 

@@ -15,9 +15,6 @@ Lady Fanny turned the page.
 “……查理国王驾崩的凶讯传来，仆震恸无以复加，此心已为我至敬的主人泣血。敢请夫人代致爱意，并转告仆感念之深。爵爷此刻悲怀何似，仆不敢深想。仆何等愿此刻随侍其侧！唉，终不能够，惟殷殷盼望来日重执其手的那一天。仆深愿不日赴英格兰小住。仆何等渴念与您重见，实无以言表。感谢上苍，让仆来至荷兰，在此觅得了安宁，亦可谓觅得了几分幸福。然一别这许多年，仆整个身心都在呼唤，渴欲重见您，与我至敬的爵爷。仆活着，只为再闻他可亲的声音的那一刻……”
 
 “但愿他这就能来，”弗朗西丝（Frances）叹道。“真的，罗克斯海斯实在需要他。”
-
----
-
 ===Original===
 
 Mr. Trenchard held counsel with Mr. Wildmay.
@@ -45,9 +42,6 @@ Mr. Trenchard held counsel with Mr. Wildmay.
 “他知道些什么？”
 
 “知道阿盖尔（Argyle）即将举事，知道桑德兰还在摇摆。”
-
----
-
 ===Original===
 
 “Gad, Trenchard! If he splits﻿—!”
@@ -75,9 +69,6 @@ Wildmay was dismayed.
 维尔德梅大为惶惑。
 
 “那么，该怎么办呢？”
-
----
-
 ===Original===
 
 Trenchard drew his chair a little closer.
@@ -85,9 +76,6 @@ Trenchard drew his chair a little closer.
 ===Chinese===
 
 特伦查德把椅子朝前挪近了少许。
-
----
-
 ===Original===
 
 Across the ballroom Lady Frances espied her cousin. She beckoned him.
@@ -115,9 +103,6 @@ Across the ballroom Lady Frances espied her cousin. She beckoned him.
 “克里斯捎来的？……他说什么？”
 
 “是啊，克里斯捎的。你怎么猜到？”
-
----
-
 ===Original===
 
 “I suppose I was thinking of him. How is he?”
@@ -141,9 +126,6 @@ Roxhythe shook his head.
 “迟了，”他说。
 
 “是啊。不过他盼着不久便来英格兰，还要我告诉你——嗐，我索性学他的原话——他说他活着，就为着能再听到你那可亲的声音的那一刻。”
-
----
-
 ===Original===
 
 Roxhythe’s eyes softened.
@@ -171,9 +153,6 @@ Roxhythe’s eyes softened.
 “亲爱的克里斯！是啊，他忠心。他把整颗心都留在了你那里。”
 
 “我还当他早把它讨回去了呢——为了那个小鹰钩鼻。”
-
----
-
 ===Original===
 
 “He writes admiringly of William, but I think he does not love him.”
@@ -201,9 +180,6 @@ Fanny drew him closer.
 “芬妮，你越发变得大逆不道了。看来确有可能。但他只会看准时机出手。奥兰治那头，可没有半点莽撞气。”
 
 “是啊。我不喜欢詹姆斯。我看要有乱子。”
-
----
-
 ===Original===
 
 “You are really most unwise, my dear. You will find yourself clapped up in the Tower if you speak these shocking sentiments aloud,” said Roxhythe.
@@ -227,9 +203,6 @@ Frances started.
 “贾斯珀改行做起阴谋家来，那可有得好瞧了。不过告诉他，离蒙茅斯（Monmouth）远着些。”
 
 弗朗西丝吓了一跳。
-
----
-
 ===Original===
 
 “Heavens! Is Monmouth to rise?”
@@ -257,9 +230,6 @@ Frances started.
 “贾斯珀也决不会拥他。”
 
 “那就天下太平。”罗克斯海斯朝屋里扫视一圈。“芬妮，我劝你留意一下查利斯夫人（Mrs. Challis）。就是那位笑得狡黠的美人儿。对了，正同伯奇伍德（Birchwood）在一处的那位。”
-
----
-
 ===Original===
 
 Lady Frances looked, obediently.
@@ -283,9 +253,6 @@ Lady Frances looked, obediently.
 “难道要我相信，你又坠入情网了？”
 
 “哦，不！她不过暂时替我解解闷罢了。”
-
----
-
 ===Original===
 
 Frances tapped his arm with her fan.
@@ -309,9 +276,6 @@ Frances tapped his arm with her fan.
 “兴许是吧。你打算去博詹姆斯的欢心？”
 
 “亲爱的，你若是个男子，我定要把我的蜜饯盒奉赠给你。”
-
----
-
 ===Original===
 
 She stared.
@@ -339,9 +303,6 @@ She stared.
 “啧啧！我看你是恨不得我加入奥兰治那边吧？”
 
 “咦！……有什么不行？”
-
----
-
 ===Original===
 
 “*Cordieu*, I could name an hundred reasons! Have you ever spoken with him?”
@@ -365,9 +326,6 @@ Fanny laughed.
 芬妮笑了。
 
 “我看只会叫我意气消沉！我可从来不清教徒气，大卫！”
-
----
-
 ===Original===
 
 “No,” he said. “Certainly not that. Do you remember the little Vicomte, I wonder?”
@@ -395,9 +353,6 @@ She chuckled behind her fan.
 她在扇子后面吃吃地笑。
 
 “幸亏那阵子你在巴黎。我真是谢天谢地！”
-
----
-
 ===Original===
 
 “So was not the Vicomte.”
@@ -421,9 +376,6 @@ Roxhythe nodded.
 “是啊。如今我老了，依旧糊涂。不过，倒是十分的贞静贤良。”
 
 罗克斯海斯点点头。
-
----
-
 ===Original===
 
 “Strange.﻿ ﻿…” he pondered. “I never thought Jasper would have held any fascination for you.”
@@ -451,9 +403,6 @@ Roxhythe nodded.
 “不如说，咱们两个谁也不曾糊涂到那个地步。”
 
 “你这人最招人嫌，”她笑靥一漾，朝恰巧走过的塞德利（Sedley）招了招手。
-
----
-
 ===Original===
 
 My lord descended the steps of Lady Mitcham’s house, drawing on his gloves. As was always his custom, he was leaving the ball early. His coach awaited him.
@@ -469,9 +418,6 @@ It was a fine moonlight night, very still and beautiful. My lord stood for a mom
 夜色极好，月明如洗，静谧而秀美。爵爷在台阶上伫立片刻，环顾四周。身后的门阖上了。他走向马车停处，到得车前又停住，望向墙根的暗影。一丝近于得意的浅笑，弯上他的唇角。他回过头去。
 
 “开枪吧，我的朋友。”
-
----
-
 ===Original===
 
 The footman stared at him in amazement. My lord stood still.
@@ -487,9 +433,6 @@ The Most Noble the Marquis of Roxhythe fell back into the footman’s arms.
 暗影里有什么东西动了一动。火光一闪，轰然巨响，继而是烟。
 
 尊贵无比的罗克斯海斯侯爵仰面向后倒去，跌进脚夫的臂弯。
-
----
-
 ===Original===
 
 “Touché!” he gasped. “No! Let him﻿—go!”

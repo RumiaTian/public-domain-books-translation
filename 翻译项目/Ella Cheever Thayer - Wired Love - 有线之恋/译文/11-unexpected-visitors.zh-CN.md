@@ -1,4 +1,4 @@
-## IX Unexpected Visitors / 不速之客
+## IX Unexpected Visitors / 第九章 不速之客
 
 ===Original===
 “It must be Miss Kling, overpowered by curiosity!” murmured Nattie.
@@ -446,13 +446,14 @@ With a strangely puzzled look, Mr. Stanwood glanced from one to the other, obser
 “I am as much of a victim as you, for I was intensely interested in the unknown,” laughed Cyn; then turning to Mr. Stanwood, she went on. “It appears telegraph operators have a way of talking together over the wire, knowing little about each other, and nothing at all of their mutual personal appearance. In this manner, Nat became acquainted with a young man whom she knew as C, and grew, to speak mildly, interested in him﻿—Now, Nat, you know you did﻿—and so, as I remarked previously, did I﻿—we were introduced over the wire. In fact, he seemed everything that was nice and agreeable, and if we did not actually fall in love with him﻿—you see, I am sharing your glory all I can, Nat﻿—it is a wonder.”
 
 ===Chinese===
+
 斯坦伍德先生带着大惑不解的神情，把目光从一个人身上移到另一个人身上；辛看在眼里，便说——
 
 「你自然是听不懂了。可以讲给他听吗，纳蒂？」
 
 「啊！好吧——讲吧！」纳蒂答道，一副又恼又认命的架势。「看来我索性横下心，为那个故事被笑上个千秋万代得了。」
 
-「我和你一样是受害者，因为我对那位无名氏也兴致浓烈得很。」辛笑道；随即转向斯坦伍德先生，继续讲下去。「原来电报员之间有这么一种交往法：在电线上交谈，彼此知之甚少，对对方的模样更是一无所知。就这样，纳蒂结识了一位年轻人，她只知道他叫「C」，而且——说得含蓄些——对他起了兴致——行了，纳蒂，你自己清楚确有其事——而如我先前所说，我也一样——我们是在电线上被引见的。说实话，他显得又可爱又讨人喜欢，如果我们竟没有真的爱上他——你瞧，纳蒂，你的荣光我能分多少是多少——那倒真是件奇事了。」
+「我和你一样是受害者，因为我对那位无名氏也兴致浓烈得很。」辛笑道；随即转向斯坦伍德先生，继续讲下去。「原来电报员之间有这么一种交往法：在电线上交谈，彼此知之甚少，对对方的模样更是一无所知。就这样，纳蒂结识了一位年轻人，她只知道他叫『C』，而且——说得含蓄些——对他起了兴致——行了，纳蒂，你自己清楚确有其事——而如我先前所说，我也一样——我们是在电线上被引见的。说实话，他显得又可爱又讨人喜欢，如果我们竟没有真的爱上他——你瞧，纳蒂，你的荣光我能分多少是多少——那倒真是件奇事了。」
 
 ===Original===
 “If this C knew the impression he made on two young ladies, he would certainly feel complimented,” Mr. Stanwood, who was playing with his knife and fork, here interrupted.
@@ -464,9 +465,10 @@ Mr. Stanwood started and looked quickly up at Nattie, who, without observing his
 “Odious creature!”
 
 ===Chinese===
-「这位「C」若是知道自己在两位年轻小姐心里留下的印象，想必会觉得深受恭维。」摆弄着刀叉的斯坦伍德先生在此处插话道。
 
-「所幸他从来没有真正知道。」辛答道；纳蒂则颇为阴郁地望着自己那杯高脚杯里的咖啡，追悼着那段崩塌的罗曼史。「接着讲这个『太真实』的故事吧！——到此为止，一切还都神秘、醉人、罗曼蒂克。可现在，黑暗的续章来了。有一天，「C」登门拜访了——以血肉之躯。」
+「这位『C』若是知道自己在两位年轻小姐心里留下的印象，想必会觉得深受恭维。」摆弄着刀叉的斯坦伍德先生在此处插话道。
+
+「所幸他从来没有真正知道。」辛答道；纳蒂则颇为阴郁地望着自己那杯高脚杯里的咖啡，追悼着那段崩塌的罗曼史。「接着讲这个『太真实』的故事吧！——到此为止，一切还都神秘、醉人、罗曼蒂克。可现在，黑暗的续章来了。有一天，『C』登门拜访了——以血肉之躯。」
 
 斯坦伍德先生一惊，迅速抬眼望向纳蒂；她没有察觉他的目光，正轻蔑地咕哝——
 
@@ -506,7 +508,8 @@ Mr. Stanwood looked at her, at Nattie, mused a moment, and then burst into a lau
 “It does interest me,” he said, as soon as he could speak; “very much, indeed. It is really the best joke﻿—considered from one point﻿—I ever heard. And, of course, after that day, C was cut?”
 
 ===Chinese===
-「你是要告诉我，」斯坦伍德先生问，恳切地望着她，语气极为用力，「一个如你所描述的那般模样的人，登门拜访了你，还自称是「C」？」
+
+「你是要告诉我，」斯坦伍德先生问，恳切地望着她，语气极为用力，「一个如你所描述的那般模样的人，登门拜访了你，还自称是『C』？」
 
 「正是。」纳蒂答道，「他先告诉我，他要外出替一天班，然后就带着他那一身可恶登了门。」
 
@@ -514,7 +517,7 @@ Mr. Stanwood looked at her, at Nattie, mused a moment, and then burst into a lau
 
 斯坦伍德先生看看她，又看看纳蒂，沉吟片刻，随即爆出一阵大笑，其猛烈程度不亚于昆比引发的那一场。
 
-「它确实让我感兴趣。」等能开口说话了，他说道，「非常感兴趣。说真的，从一个角度看，这是我这辈子听过的最妙的笑话。那么，在那一天之后，「C」自然就被弃如敝屣了？」
+「它确实让我感兴趣。」等能开口说话了，他说道，「非常感兴趣。说真的，从一个角度看，这是我这辈子听过的最妙的笑话。那么，在那一天之后，『C』自然就被弃如敝屣了？」
 
 ===Original===
 “Indeed he was,” Nattie replied, scornfully.
@@ -528,13 +531,14 @@ Mr. Stanwood looked at her, at Nattie, mused a moment, and then burst into a lau
 “I wish we might have such a feast every day!” said Jo, regretfully.
 
 ===Chinese===
+
 「可不。」纳蒂轻蔑地答道。
 
 「那以后，电路就断了！」乔用行话补了一句。
 
 「一出罗曼史也演到第一幕就砸了。」辛又添一句，从这场已然消失的盛宴中站起身来。
 
-「可怜的「C」！」斯坦伍德先生说着，也站了起来。「说真的，阿彻小姐，这顿饭我吃得比平生哪一顿都香，而结尾的高潮更是妙到巅毫！」
+「可怜的『C』！」斯坦伍德先生说着，也站了起来。「说真的，阿彻小姐，这顿饭我吃得比平生哪一顿都香，而结尾的高潮更是妙到巅毫！」
 
 「但愿咱们天天都能有这么一场盛宴！」乔遗憾地说。
 

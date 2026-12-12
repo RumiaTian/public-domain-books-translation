@@ -1,4 +1,4 @@
-## XLIII / XLIII / 第四十三章
+## XLIII / 第四十三章
 ===Original===
 
 Lizzie had a tiresome argument with her grandmother that night, who could not understand why she should be so bent on going into Highcombe by the first train. To see Miss Chatty married, that was reasonable enough; but Miss Chatty would not be married till eleven at the earliest, perhaps later. Mrs. Bagley knew that gentlefolks ran it almost too late, as late as was possible, which was the fashion, or else because they didn’t like to get up so early as poor folks﻿—and why should Lizzie start by the seven o’clock train? But Lizzie was determined and got her way, declaring that she would stay up all night and do her work before she started sooner than not go. It would not have mattered much had she done so, for there was no sleep for Lizzie that night. She had not any certainty of being right to support her in what she was going to do. She thought of disturbing all the wedding preparations, stopping the bride with her veil on and the orange blossoms in her hair, and all the guests assembled﻿—for what? because of﻿—one who made no claim, who would never make any claim, who had not been heard of for more than six years. That was the flaw which disturbed Lizzie. It was not quite out seven years. Had that mystic period been accomplished she felt that she could have left Chatty to the protection of God. But at the outside it was only six and a half, and he *had* heard of her through Lizzie herself﻿—though she inwardly resolved that no inducement on earth would make her appear before judge and jury to tell that. No! she would rather fly than tell it. And then her mind came back to the picture of the bride in her glistening white silk or satin, with the veil over her head, and the orange blossoms﻿—to stop all that, to turn away the carriages from the door, and set herself up as knowing better than a gentleman like Mr. Cavendish, and perhaps making a fool of herself, and not being believed or listened to after all!
@@ -6,7 +6,7 @@ These thoughts tormented Lizzie all through the night: she got up very early, wh
 
 ===Chinese===
 
-当夜莉齐同祖母费了一场口舌，老太太怎么也不明白，她为什么非得坐头班火车上海库姆去。去看查蒂小姐出嫁，这说得过去；可查蒂小姐最早也要到十一点才行礼，兴许更晚。巴格利太太知道，上等人办事总拖到不能再晚——那是时髦，再不就是他们不肯像穷人家那样早起——莉齐为什么要搭七点钟的车走？可莉齐心意已决，终于如愿，扬言不叫她去，她宁可整夜不睡，先把活计赶出来。其实她真这样做倒也无甚要紧，因为那一夜莉齐本就无眠。她要做的事，并没有什么把握给她撑腰。她想到要搅乱婚礼的全部筹备，拦住戴了头纱、发间簪着香橙花的新娘，和济济一堂的宾客——为了什么呢？为了——一个不主张权利、永远不会主张权利、六七年杳无音信的人。这正是搅扰莉齐的那个破绽。七年还未满。倘若那段神秘的期限已经圆满，她觉得自己原可以把查蒂托付给上帝保佑。可满打满算只有六年半，况且他*确曾*通过她莉齐本人得到过她的音信——虽然她心里打定主意，天大的好处也不能让她站到法官和陪审团面前去说这个。不！她宁可逃走也不说。随后她的心思又回到那幅新娘的图景上：亮闪闪的白绸或白缎，头上罩着面纱，簪着香橙花——去阻止这一切，叫马车从门口退回去，自命比卡文迪什先生那样的绅士还高明，说不定到头来出尽洋相，人家根本不信她、根本不理她！
+当夜莉齐同祖母费了一场口舌，老太太怎么也不明白，她为什么非得坐头班火车上海科姆去。去看查蒂小姐出嫁，这说得过去；可查蒂小姐最早也要到十一点才行礼，兴许更晚。巴格利太太知道，上等人办事总拖到不能再晚——那是时髦，再不就是他们不肯像穷人家那样早起——莉齐为什么要搭七点钟的车走？可莉齐心意已决，终于如愿，扬言不叫她去，她宁可整夜不睡，先把活计赶出来。其实她真这样做倒也无甚要紧，因为那一夜莉齐本就无眠。她要做的事，并没有什么把握给她撑腰。她想到要搅乱婚礼的全部筹备，拦住戴了头纱、发间簪着香橙花的新娘，和济济一堂的宾客——为了什么呢？为了——一个不主张权利、永远不会主张权利、六七年杳无音信的人。这正是搅扰莉齐的那个破绽。七年还未满。倘若那段神秘的期限已经圆满，她觉得自己原可以把查蒂托付给上帝保佑。可满打满算只有六年半，况且他*确曾*通过她莉齐本人得到过她的音信——虽然她心里打定主意，天大的好处也不能让她站到法官和陪审团面前去说这个。不！她宁可逃走也不说。随后她的心思又回到那幅新娘的图景上：亮闪闪的白绸或白缎，头上罩着面纱，簪着香橙花——去阻止这一切，叫马车从门口退回去，自命比卡文迪什先生那样的绅士还高明，说不定到头来出尽洋相，人家根本不信她、根本不理她！
 这些念头折磨了莉齐一整夜：天还黑着她就起了床，生上火，替祖母把一切归置停当，又给自己沏了一杯茶——她那激荡的神经正很需要它来定一定。巴格利老太太听见有人走动，也起来了，被吵醒得这样早，少不了嘟囔几句。莉齐临走前去吻了她。“哦，奶奶，说一声上帝保佑你！”
 
 ===Original===
@@ -16,7 +16,7 @@ She got to London just at the hour when the wedding party were to leave for chur
 
 ===Chinese===
 
-她叫道；“因为我浑身发抖、直打颤，不知道今天会有什么落到我头上。”“主保佑这孩子！”巴格利太太说，“会有什么落到她头上？人家还当今天要出嫁的是你呢；不过『上帝保佑你』说着容易，是打心眼里说出来的，永远不会落空；也求上帝保佑查蒂小姐，那亲爱的人儿，赐她一场欢喜婚礼、一辈子欢喜日子。”莉齐觉得自己说不出“阿门”来。她试着要说出那个字，却像被哽住了，因为倘若她干出她要去干的事，可怜的查蒂小姐就没什么幸福可言了。她匆匆赶往车站，在清晨的新鲜空气里走了长长一程，只觉寒气凛冽扎人。到车站路途遥远，铁路又绕个弯子，腿脚利落的人径直走去海库姆，功夫也相差无几；莉齐终于站到沃伦德太太家门前时，已是八点到九点之间了。她心想，逢着婚礼的早晨，这宅子竟出奇地安静，客厅窗上的百叶窗还关着。可是等她听到这份安宁的缘故，她的懊丧便不是言语所能描摹的了。不在这儿办，在伦敦！您不知道吗？那女仆说——她是个安德伍德来的姑娘。她原以为人人都知道了。莉齐心里泛起一阵叫人发呕的自知：当初若多问上一句，她自己本可打听出来，省去这一场奔波。那好心相待的女仆把她让进屋去，请她再喝一杯茶——早点就更不必说——听她絮絮讲那些筹备和衣裳：这些东西贝特西虽因错过了婚礼的盛况而大为懊丧，却是亲眼见过，能一样样描摹的。而开往伦敦的火车将近十点才有一班。她在懊丧中自问，那时还值不值得去，拦住她的会不会正是天意；可随即一股回头的执拗又起，她打定主意不认输，无论什么作梗，也休想把她拦住。
+她叫道；“因为我浑身发抖、直打颤，不知道今天会有什么落到我头上。”“主保佑这孩子！”巴格利太太说，“会有什么落到她头上？人家还当今天要出嫁的是你呢；不过‘上帝保佑你’说着容易，是打心眼里说出来的，永远不会落空；也求上帝保佑查蒂小姐，那亲爱的人儿，赐她一场欢喜婚礼、一辈子欢喜日子。”莉齐觉得自己说不出“阿门”来。她试着要说出那个字，却像被哽住了，因为倘若她干出她要去干的事，可怜的查蒂小姐就没什么幸福可言了。她匆匆赶往车站，在清晨的新鲜空气里走了长长一程，只觉寒气凛冽扎人。到车站路途遥远，铁路又绕个弯子，腿脚利落的人径直走去海科姆，功夫也相差无几；莉齐终于站到沃伦德太太家门前时，已是八点到九点之间了。她心想，逢着婚礼的早晨，这宅子竟出奇地安静，客厅窗上的百叶窗还关着。可是等她听到这份安宁的缘故，她的懊丧便不是言语所能描摹的了。不在这儿办，在伦敦！您不知道吗？那女仆说——她是个安德伍德来的姑娘。她原以为人人都知道了。莉齐心里泛起一阵叫人发呕的自知：当初若多问上一句，她自己本可打听出来，省去这一场奔波。那好心相待的女仆把她让进屋去，请她再喝一杯茶——早点就更不必说——听她絮絮讲那些筹备和衣裳：这些东西贝特西虽因错过了婚礼的盛况而大为懊丧，却是亲眼见过，能一样样描摹的。而开往伦敦的火车将近十点才有一班。她在懊丧中自问，那时还值不值得去，拦住她的会不会正是天意；可随即一股回头的执拗又起，她打定主意不认输，无论什么作梗，也休想把她拦住。
 她到达伦敦时，正当迎亲一行人要动身去教堂的时辰；赶到宅子，人已经走了。按莉齐素日的做派，是从不坐出租马车的。她从车站一路徒步挪来，又热又乏。
 
 ===Original===

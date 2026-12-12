@@ -1,4 +1,4 @@
-## VI Buried Treasure / 六 埋藏的宝藏
+## VI Buried Treasure / 第六章 埋藏的宝藏
 
 ===Original===
 And then, as he stood there in the sunshine, he suddenly knew.
@@ -104,11 +104,11 @@ He fetched out from the shed the ribs of the little galleon that he and Dickie h
 And now the beautiful spacious life opened once more for Dickie, and he learned many things and found the days all good and happy and all the nights white and peaceful, in the big house and the beautiful garden on the slopes above Deptford. And the nights had no dreams in them, and in the days Dickie lived gaily and worthily, the life of the son of a great and noble house, and now he had no prickings of conscience about Beale, left alone in the little house in Deptford. Because one day he said to his nurse﻿—
 
 ===Chinese===
-「我该这么想吗？」塞巴斯蒂安反问；「我可是跟德雷克船长、雷利船长出过海的，亲眼见过绅士冒险家样样船上的活儿都得拿得起来。你要是学得欢喜，赛过塞巴斯蒂安教得欢喜，那他教起来就会同你学起来一样快。来，干活吧！」
+「我该这么想吗？」塞巴斯蒂安反问；「我可是跟德雷克船长、罗利船长出过海的，亲眼见过绅士冒险家样样船上的活儿都得拿得起来。你要是学得欢喜，赛过塞巴斯蒂安教得欢喜，那他教起来就会同你学起来一样快。来，干活吧！」
 
 他从棚子里搬出他和迪基已经动手拼装的那只小大帆船的肋骨，两人一齐干了起来。这是快活的一天。这一天一切别的快乐，同其中一样快乐相比，就像小星星衬着太阳——那一样快乐，就是自己又做回了一个用不着拄拐杖的小男孩。
 
-如今，这宽广美好的生活重新向迪基敞开了。他学着许多东西，只觉得日子天天又好又快乐，夜夜又洁白又安宁，住的是德普特福德上方山坡上的大宅和美丽的花园。夜里没有梦；白天，迪基过得又快活又堂堂正正，过的是伟大而高贵的世家的儿子该过的日子。而且他再不为比良心不安了——比尔孤零零地留在德普特福德那座小屋里。因为有一天，他对保姆说——
+如今，这宽广美好的生活重新向迪基敞开了。他学着许多东西，只觉得日子天天又好又快乐，夜夜又洁白又安宁，住的是德普特福德上方山坡上的大宅和美丽的花园。夜里没有梦；白天，迪基过得又快活又堂堂正正，过的是伟大而高贵的世家的儿子该过的日子。而且他再不为比尔良心不安了——比尔孤零零地留在德普特福德那座小屋里。因为有一天，他对保姆说——
 
 ===Original===
 “How long did it take me to dream that dream about making the boxes and earning the money in the ugly place I told you of?”
@@ -368,7 +368,7 @@ They found the lady-mother and her babe by a little fire in a wide hearth.
 “Our son comes to claim the guerdon of learning,” the father said. And the lady stood up with the babe in her arms.
 
 ===Chinese===
-「这个我敢担保——你是真没办法。来，这会儿找你母亲去。我的小儿啊！锡利伯爵（the Earl of Scilly）今年夏天还责备我心软，舍不得动戒尺，惯坏了孩子。可我在样样事情上的长进，都证明我当时答他的话不假。我说：『我那位大人，咱们家这一门的男孩儿自有这份志气：人家多少伯爵家的少爷得用戒尺赶着才肯学的东西，他们自家情愿就学了去。』他认了这话。他自己的儿子跟傻子也差不离，依我看，除了戒尺也怪不得别的。」
+「这个我敢担保——你是真没办法。来，这会儿找你母亲去。我的小儿啊！锡利伯爵（the Earl of Scilly）今年夏天还责备我心软，舍不得动戒尺，惯坏了孩子。可你在样样事情上的长进，都证明我当时答他的话不假。我说：『我那位大人，咱们家这一门的男孩儿自有这份志气：人家多少伯爵家的少爷得用戒尺赶着才肯学的东西，他们自家情愿就学了去。』他认了这话。他自己的儿子跟傻子也差不离，依我看，除了戒尺也怪不得别的。」
 
 他们找到夫人和她的小娃娃，就在宽大的壁炉边一小堆火旁。
 
@@ -438,7 +438,7 @@ It was the happiest moment of his life to Dickie. The little horse﻿—the gold
 ===Chinese===
 「我不会乱花的，」迪基说。「母亲，你可以放心，我不乱花。」
 
-对迪基来说，这是他一生最快活的时刻。小马——金币……不错，可更要紧的，是父亲、母亲和小弟弟忽然带来的那种安安稳稳的好感觉；是有了一个属于自己的地方，在那里他爱人，也被人爱。而且是同与他平等的人在一起。因为他觉得，就一个孩子所能同大人平等的程度而言，他同这些人正是平等的。而比尔却算不上同他平等——论身子的灵巧不算，论心思和心灵里头的宝藏也不算。在此以前，他爱过的只有比尔；爱过他的，就他所记得的，也只有比尔，还有那位影影绰绰的父亲，他的「爹地」——死在医院里，临死把那只摇铃留给了他，那便是他的叮铃（Tinkler），那便是哈丁的好运气。就在这最快活的时刻的心尖上，比尔这个念头像匕首尖一样刺了进来。有这二十五枚索维林金币，能为比尔做成多少好事啊！因为迪基把它们只当作索维林金币来想——而它们也的确是索维林。
+对迪基来说，这是他一生最快活的时刻。小马——金币……不错，可更要紧的，是父亲、母亲和小弟弟忽然带来的那种安安稳稳的好感觉；是有了一个属于自己的地方，在那里他爱人，也被人爱。而且是同与他平等的人在一起。因为他觉得，就一个孩子所能同大人平等的程度而言，他同这些人正是平等的。而比尔却算不上同他平等——论身子的灵巧不算，论心思和心灵里头的宝藏也不算。在此以前，他爱过的只有比尔；爱过他的，就他所记得的，也只有比尔，还有那位影影绰绰的父亲，他的「爹爹」——死在医院里，临死把那只摇铃留给了他，那便是他的叮铃（Tinkler），那便是哈丁的好运气。就在这最快活的时刻的心尖上，比尔这个念头像匕首尖一样刺了进来。有这二十五枚索维林金币，能为比尔做成多少好事啊！因为迪基把它们只当作索维林金币来想——而它们也的确是索维林。
 
 ===Original===
 And as these people who loved him, who were his own, drew nearer and nearer to his heart﻿—his heart, quickened by love of them, felt itself drawn more and more to Mr. Beale. Mr. Beale, the tramp, who had been kind to him when no one else was. Mr. Beale, the tramp and housebreaker.
@@ -480,7 +480,7 @@ He stared at her.
 “You *do* know things,” he said; “but I want to take things there and leave them there.”
 
 ===Chinese===
-「可以是可以，可你再来的时候，得把带去的带回来。从那边你也可以带东西过来。有几样东西：你的摇铃，你的月籽，你的图章。」
+「可以是可以，可你再来的时候，得把带去的带回来。从那边你也可以带东西过来。有几样东西：你的摇铃，你的月籽，你的印章。」
 
 他直瞪瞪地望着她。
 
@@ -564,7 +564,7 @@ Now she lifted the jar into the hole, and together they filled the hole with ear
 
 「我知道？」
 
-「照老样子摆好摇铃、图章和月籽，听那些声音。」
+「照老样子摆好摇铃、印章和月籽，听那些声音。」
 
 ===Original===
 And then Dickie lay down in the cloth cloak, and the nurse sat by him and held his hand till he fell asleep. It was June now, and the scent of the roses was very sweet, and the nightingales kept him awake awhile. But the sky overhead was an old friend of his, and as he lay he could see the shining of the dew among the grass blades of the lawn. It was pleasant to lie again in the bed with the green curtains.
@@ -575,8 +575,6 @@ When he awoke there was his old friend the starry sky, and for a moment he wonde
 于是迪基裹着布斗篷躺下，保姆坐在旁边，握着他的手，直到他睡着。这时候是六月，玫瑰的香气甜得很，夜莺叫他有一阵子睡不着。可头顶的天空是他的一位老朋友；他躺着，能望见草坪叶子上露水的闪光。很快又能躺回那张挂着绿帐幔的床上了，多好。
 
 他醒来，头顶上还是那位老朋友——满天星斗。一时间他有些发怔。随后他想起来了。他撑起一只胳膊肘。四下里全是房子——一些小房子，有几扇窗里亮着灯。一截破栅栏就在他跟前。近处没有草，只有踩得板结的粗土；四下里闻到的不是玫瑰，是垃圾桶的气味；夜莺也没有了——可是远远地，他听得见那永不停歇的轰鸣，那是伦敦的声音；近处，是一个从「猫与哨子」（Cat and Whistle）酒馆回家的人，胡乱哼着歌，深一脚浅一脚地走。他用一块碎瓷片在硬地上划了个十字，标明地方，爬起身，手脚并用地爬到房子跟前，翻了进去，找到比尔躺着睡觉的房间。
-
----
 
 ===Original===
 “Father,” said Dickie, next morning, as Mr. Beale stretched and grunted and rubbed sleepy eyes with his unwashed fists in the cold daylight that filled the front room of 15, Lavender Terrace, Rosemary Lane. “You got to take this house﻿—that’s what you got to do; you remember.”
@@ -630,9 +628,9 @@ Beale had not foreseen this difficulty, and had no story ready. So he tried the 
 ===Chinese===
 「你是他父亲？」房东尖刻地问。比尔又一次灵感来了——这一回是实实在在的一大篇实话。
 
-「不是，」他小心地说，「倒想是呢。是这样的，那孩子的姑妈不是什么正经人家。我碰见他四处流浪。我又没有自己的孩子，就等于是把他收养了。」
+「不是，」他小心地说，「倒想是呢。是这样的，那孩子的婶婶不是什么正经人家。我碰见他四处流浪。我又没有自己的孩子，就等于是把他收养了。」
 
-「跟戏园子里那出《流浪野兔》似的，」房东说。迪基的姑妈早对他讲过，那「忘恩负义的小畜生」跑掉了。「我明白了。」
+「跟戏园子里那出《流浪野兔》似的，」房东说。迪基的婶婶早对他讲过，那「忘恩负义的小畜生」跑掉了。「我明白了。」
 
 ===Original===
 “And ’e’s a jolly little chap,” said Beale, warming to his subject and forgetting his caution, “as knowing as a dog-ferret; and his patter﻿—enough to make a cat laugh, ’e is sometimes. And I’ll pay a week down if you like, mister﻿—and we’ll get our bits of sticks in today.”
@@ -774,7 +772,7 @@ After dark they carried the blankets and things in. Then one of the blankets was
 ===Chinese===
 「不会的。因为我有个朋友，他会替我兑换，往后咱们就有新衣裳，再添些家具，还有地毯，还有洗手洗脸用的瓷盆，不用那个旧锡盆了。还要有个澡盆。你再买几条小狗。我也要置几把像样的雕刀。咱们的日子就发达了。看见没？」
 
-「你这孩子，」比尔慢吞吞地、满心疼爱地说，「我一辈子干过的事里头，顶好的一件就是收留了你。你是正经人，你是——顶好里头的顶好。换了多少孩子，早一跑心了，把亮闪闪的金币也卷走了。可你跟着老比尔没跑，老比尔也一定跟着你。」
+「你这孩子，」比尔慢吞吞地、满心疼爱地说，「我一辈子干过的事里头，顶好的一件就是收留了你。你是正经人，你是——顶好里头的顶好。换了多少孩子，早一溜烟跑了，把亮闪闪的金币也卷走了。可你跟着老比尔没跑，老比尔也一定跟着你。」
 
 ===Original===
 “That’s all right,” said Dickie, beginning to put the bright coins back into the bag.
@@ -824,8 +822,6 @@ Mr. Beale dreamed that he was trying to drown Dickie in a pond full of stewed e
 
 比尔先生梦见自己要把迪基按进一个满是炖鳗鱼的池塘里淹死。迪基压根儿没做梦。
 
----
-
 ===Original===
 You may wonder why, since going to the beautiful other world took no time and was so easy, Dickie did not do it every night, or even at odd times during the day.
 
@@ -834,7 +830,7 @@ Well, the fact was he dared not. He loved the other life so much that he feared 
 ===Chinese===
 你也许要问，既然到那个美丽世界去不费时间、又那么容易，迪基为什么不夜夜都去，或者白天没事的时候也去。
 
-事实是，他不敢。他太爱那种生活了，怕的是一旦回去了，就鼓不起勇气再回到比尔先生身边、回到德普特福德、回到脏衣服的触感和垃圾桶的气味里来。从那边回到这边，可不是件轻省事。于是他下了个决心：在比尔先生有了正当营生、过上能让他快活的日子之前，他绝不再摆出叮铃、图章和月籽来行法。对一个孩子来说，这担子不轻吧？是的。可迪基本就不是个寻常孩子，不然这些奇遇也就一桩都不会落在他头上了。
+事实是，他不敢。他太爱那种生活了，怕的是一旦回去了，就鼓不起勇气再回到比尔先生身边、回到德普特福德、回到脏衣服的触感和垃圾桶的气味里来。从那边回到这边，可不是件轻省事。于是他下了个决心：在比尔先生有了正当营生、过上能让他快活的日子之前，他绝不再摆出叮铃、印章和月籽来行法。对一个孩子来说，这担子不轻吧？是的。可迪基本就不是个寻常孩子，不然这些奇遇也就一桩都不会落在他头上了。
 
 ===Original===
 The pawnbroker, always a good friend to Dickie, had the wit to see that the child was not lying when he said that the box and the bag and the gold pieces had been given to him.
@@ -868,7 +864,7 @@ I do not pretend that the idea did not occur to Dickie, “Now that Beale is fai
 ===Chinese===
 「可我一次只待一个月，」他对自己说，「这边一个月，那边一个月，两下才匀得平。因为要是那边待得比这边久，我在这边就不会长得像在那边那么快。样样都会错乱。要是我在那个世界里已经是个大人，回来却得当小孩，那多可笑！」
 
-我不敢说迪基心里没闪过这个念头：「比尔既然已经站稳了脚跟，没有我他也照样过。」可迪基心里明白得更。他把这念头打发了。再说，比尔待他好，他也爱比尔。
+我不敢说迪基心里没闪过这个念头：「比尔既然已经站稳了脚跟，没有我他也照样过。」可迪基心里明白得多。他把这念头打发了。再说，比尔待他好，他也爱比尔。
 
 ===Original===
 The white curtains had now no sordid secrets to keep﻿—and when the landlord called for the rent Mr. Beale was able to ask him to step in﻿—into a comfortable room with a horsehair sofa and a big, worn easy-chair, a carpet, four old mahogany chairs, and a table with a clean blue-and-red checked cloth on it. There was a bright clock on the mantelpiece, and vases with chrysanthemums in them, and there were red woollen curtains as well as the white lace ones.
@@ -902,7 +898,7 @@ He succeeded in selling the landlord a pup for ten shillings and came back to Di
 ===Chinese===
 「我愿意，」迪基说，「可狗怎么办？」
 
-「嗨！阿米莉亚会把它们伺候得好好的，只有范和弗莱得跟着咱们走。我也说不上来，」他说，「是什么叫我这么惦记上路。打小时候起我就这样。上学？逮不住我，他们逮不住——我老是掏鸟窝、追兔子什么的。不过话说回来，我长大的那地方，我也住得满自在。我跟你说过的吧，咱们睡在金雀花丛里那回，就从咱们老家旁边很近的地方过去了？我想我爹如今不在人世了。可他是个硬气的老家伙——他要是还撑着，我也不奇怪。」
+「嗨！阿米莉亚会把它们伺候得好好的，只有范和弗莱得跟着咱们走。我也说不上来，」他说，「是什么叫我这么惦记上路。打小时候起我就这样。上学？逮不住我，他们逮不住——我老是掏鸟窝、追兔子什么的。不过话说回来，我长大的那地方，我也住得满自在。我没跟你说过吧，咱们睡在荆豆丛里那回，就从咱们老家旁边很近的地方过去了？我想我爹如今不在人世了。可他是个硬气的老家伙——他要是还撑着，我也不奇怪。」
 
 ===Original===
 “Let’s go and see him some day,” said Dickie.

@@ -13,7 +13,7 @@ As Miriam sat having tea with the children in the dining-room the brougham drove
 
 “Jeno*ash*。”西比尔应道，两个人都醉汉似的笑起来。
 
-“*我*在想的是，”男孩说，把一茶匙果酱放进自己的茶杯，结结巴巴、颇为吃力地说着，清瘦的小脸上绷出深深的纹路；“叫我不放心的是，茶一喝完，罗洛（Rollo）就要归她了，不归我们了。……我就是这么想的。
+“*我*在想的是，”男孩说，把一茶匙果酱放进自己的茶杯，结结巴巴、颇为吃力地说着，清瘦的小脸上绷出深深的纹路；“叫我不放心的是，茶一喝完，罗洛（Rollo）就要归她了，不归我们了。……我就是这么想的。”
 
 ===Original===
 “D’you like bays?” said Sybil, throwing a fleeting glance in the direction of Miriam.
@@ -57,8 +57,6 @@ The children sat facing each other, each with clasped hands, and eyes lit with d
 
 “我们的矮种马就是骝毛的。”西比尔飞快地说，涨红了脸。“Boy一匹，我一匹；轿式马车和四轮敞篷马车（victoria）的马是栗骝毛。我们还有两条狗，一条惠比特母狗，这会儿在马厩里，还有一条大丹犬；我过生日要得一只威洛比（Willoughby）种的巴哥小狗。”
 
----
-
 ===Original===
 Mrs. Corrie was standing in the hall when the little tea-party came out of the dining-room. She raised her head and stood shaped in the well-cut lines of her long brown and fawn check coat and skirt against the bead curtain that led to the drawing-room, looking across at them. The boy tottered blindly across the hall with arms outstretched. “Oh, Rollo, Rollo,” he said brokenly, as he reached her, pressing his hands up against her grey suède waistcoat and his face into her skirt, “are we going to *h‑ave* you?”
 Mrs. Corrie began singing in a thin laughing voice, taking the boy by the wrists.
@@ -70,8 +68,6 @@ Mrs. Corrie began singing in a thin laughing voice, taking the boy by the wrist
 科里太太握住男孩的两只手腕，用细细的、笑吟吟的嗓音唱了起来。
 
 “不，不，”他急急地说，“让我抱你一会儿嘛。”可科里太太跳起舞来，他紧贴着她，脚步被她带着走。他们在门厅里上上下下地蹦跶，西比尔围着两人腾跃，一边旋着裙子一边拍手。米丽亚姆一屁股陷进长靠椅。三月清冷的阳光透过薄薄的窗帘涌进来，把那些急急攒动的人影淡淡地描在她对面的墙上。
-
----
 
 ===Original===
 When the dancers were breathless the little party strayed into the drawing-room. Presently they were gathered at the piano. Mrs. Corrie sat on a striped ottoman and peering closely picked out the airs of songs that made Miriam stare in amazement. They all sang. Slowly and stumblingly with many gasps of annoyance from Mrs. Corrie and the children violently assaulting each other whenever either of them got ahead of the halting accompaniment, they sang through all the songs in an album with a brightly decorated paper cover. But in their performance there was no tune, no rhythm, and the words spoken out slowly and separately were intolerable to her. One song they sang three times. Its chorus
@@ -105,8 +101,6 @@ which Sybil could sing without the piano with an extraordinary flourishing rapid
 
 这段副歌，西比尔不用钢琴就能唱出来，快得出奇、花腔翻飞，边唱边打旋；他们一遍又一遍地向它进攻，慢慢地、摇摇晃晃地，把一个个音节一个音符一个音符地嵌进谱上印着的那一行互不相连、符尾乱颤的八分音符里。……他们以为这就是音乐。这场走走停停的演唱的那股热忱，终于把米丽亚姆也鼓动起来，她发觉自己已经坐到了钢琴前，向那份乐谱发起进攻。他们从头把那些歌又过了一遍，三个细细的、如醉如痴、摇摇曳曳、颤颤巍巍的声音，带着一种小心翼翼、完美无缺的单调重音，任凭米丽亚姆往伴奏里掺进多少重音和抑扬的变化，都撼他们不动分毫。唱到结尾她环顾四周，看见一张张烧红的、出神的脸，一双双快活的眼睛在四合的暮色里闪亮。他们一边唱一边朝她微笑。唱完了，他们点上钢琴的烛灯，又把“Stiboo”唱了一遍。
 
----
-
 ===Original===
 “Sti‑boo, stibee, sti‑ibbety‑oo, sti‑ibbety boo, stibee,” sang Miriam, getting into the large square bodice of her silkette evening dress. Its great oblong boxlike elbow sleeves more than filled the mirror as she stood. They were stiffened with stout muslin, and stood squarely out from shoulder to elbow, so that the little band of silk edged with a piping of salmon pink velveteen which held them round the arm just above the elbow could only be seen when she raised her arms. The piping was repeated round the square neck of her bodice, cutting in front across the bust just below the collar bone and at the back just above her shoulder blades. She sang the little refrain at intervals until her toilet was completed by the pinning of a small salmon pink velvet bow against the left side of the hard mass of her coiled hair and went humming downstairs into the hall. The soles of her new patent leather shoes felt pleasantly smooth against the thick carpet. She went across the hall to prop a foot against the fender and take one more reassuring look at the little disc of steel beads adorning her toe. “Stiboo﻿—”
 “Won’t you come in here?” said a soft staccato bass voice, a woman’s voice, but deep and rounded like the voice of a deep-chested watchdog barking single soft notes after a furious outbreak.
@@ -124,8 +118,6 @@ Sinking into the second armchair she crossed her knees and beamed into the fire.
 “是的，我昨天到的。”米丽亚姆安然地说。
 
 她陷进第二只扶手椅，架起腿，笑眯眯地望着炉火。多么完完全全的安稳。……她在心里转向科里先生——那位素未谋面、神秘地待在伦敦什么地方的先生——谢谢他把她安顿在这里，安顿在他书房椅子的深处，同整个世界隔开——一切烦恼、喧嚣和忙忙叨叨的人都关在了外面。要是他突然进来，她反倒不会道谢，可他会懂的。他会坐在另一只扶手椅里，她就会说：“这一切一切，你是怎么想的？”倒不那么多是为了听他怎么想，而是因为他的某些想法就会是她的想法。思想，在凡是真正思想着的人身上都是一回事。她可以往后一靠，歇着，听一个善解人意的声音。他也许笨重而肥胖。可一位御用大律师（Q.C.）总该有思想……况且他也有过瘦的时候……还有那些书……他还会看报纸；兴许报纸看得太多。他差不多立刻就会知道，她嫌他报纸看得太多。她得把这层掩住，好让那声音一直说下去，不来搅扰她。
-
----
 
 ===Original===
 Of course people like this wore evening dress every day. You could only rest and think and talk and be happy without collars and sleeves﻿—with the cool beaded leather against one’s neck and arms in the firelight.﻿ ﻿…

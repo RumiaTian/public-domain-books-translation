@@ -26,7 +26,8 @@ Clowes was reading the paper.
 Trevor sprang at the paper, and tore it away from him. After which he sat on the fragments.
 
 ===Chinese===
-特雷弗（Trevor）的第一个念头是，这封信是有人开玩笑寄来的——首选嫌疑人是克劳斯（Clowes）。
+
+特雷弗的第一个念头是，这封信是有人开玩笑寄来的——首选嫌疑人是克劳斯。
 
 早饭后他就此试探了他一番。
 
@@ -34,7 +35,7 @@ Trevor sprang at the paper, and tore it away from him. After which he sat on the
 
 「什么信？明天的出场名单你送到体育用品店去了吗？不知道镇队这次会拉来一支什么货色。」
 
-「就是那封说别给巴里（Barry）发橄榄球队色的？」
+「就是那封说别给巴里发橄榄球队色的？」
 
 克劳斯正在看报。
 
@@ -124,13 +125,14 @@ Trevor felt in his pocket for the note, and flung it at him. Clowes picked it up
 “I should,” said Clowes, encouragingly. “Keep moving.”
 
 ===Chinese===
+
 「我要是知道，早就告诉米尔，赚他一声祝福了。倒也不是稀罕那个。」
 
 「这么说，」特雷弗嗤了一声，「你的高见是，凭着这封信，我最好把巴里从名单里划掉？」
 
 「括号里注明：此话系讽刺。」克劳斯评点道。
 
-「你也犯不着冲*我*来，」他补充道，「我什么也没干。我的全部建议不过是，你最好多多少少留点神。这个联盟要是跟从前那个有几分相像，你就会发现他们整治不喜欢的人，花样多得很。我可不想哪天早上下楼去洗澡，发现你已经捷足先登，被人捆成罗宾逊（Robinson）那样。当年人们找到罗宾逊的时候，他的脸色和话语都发青了。他说话已经不利索，可勉强听得清的那些，字字值钱。我奉劝你睡觉时枕头底下压一把上了膛的左轮枪。」
+「你也犯不着冲*我*来，」他补充道，「我什么也没干。我的全部建议不过是，你最好多多少少留点神。这个联盟要是跟从前那个有几分相像，你就会发现他们整治不喜欢的人，花样多得很。我可不想哪天早上下楼去洗澡，发现你已经捷足先登，被人捆成罗宾逊那样。当年人们找到罗宾逊的时候，他的脸色和话语都发青了。他说话已经不利索，可勉强听得清的那些，字字值钱。我奉劝你睡觉时枕头底下压一把上了膛的左轮枪。」
 
 「我要办的头一件事，就是查出这封信是谁写的。」
 
@@ -140,7 +142,8 @@ Trevor felt in his pocket for the note, and flung it at him. Clowes picked it up
 In Seymour’s house the Mill’s study incident formed the only theme of conversation that morning. Previously the sudden elevation to the first fifteen of Barry, who was popular in the house, at the expense of Rand-Brown, who was unpopular, had given Seymour’s something to talk about. But the ragging of the study put this topic entirely in the shade. The study was still on view in almost its original condition of disorder, and all day comparative strangers flocked to see Mill in his den, in order to inspect things. Mill was a youth with few friends, and it is probable that more of his fellow-Seymourites crossed the threshold of his study on the day after the occurrence than had visited him in the entire course of his school career. Brown would come in to borrow a knife, would sweep the room with one comprehensive glance, and depart, to be followed at brief intervals by Smith, Robinson, and Jones, who came respectively to learn the right time, to borrow a book, and to ask him if he had seen a pencil anywhere. Towards the end of the day, Mill would seem to have wearied somewhat of the proceedings, as was proved when Master Thomas Renford, aged fourteen (who fagged for Milton, the head of the house), burst in on the thin pretence that he had mistaken the study for that of his rightful master, and gave vent to a prolonged whistle of surprise and satisfaction at the sight of the ruins. On that occasion, the incensed owner of the dismantled study, taking a mean advantage of the fact that he was a prefect, and so entitled to wield the rod, produced a handy swagger-stick from an adjacent corner, and, inviting Master Renford to bend over, gave him six of the best to remember him by. Which ceremony being concluded, he kicked him out into the passage, and Renford went down to the junior day-room to tell his friend Harvey about it.
 
 ===Chinese===
-在西摩宿舍（Seymour’s），米尔书房事件成了那天早上唯一的话题。此前，人缘好的巴里顶替了不得人心的兰德-布朗（Rand-Brown）骤然升入一队十五人，已经够西摩宿舍议论一阵的了。可书房被捣一事一出，这话题顿时黯然失色。书房还几乎保持着最初那副狼藉原状对外开放，一整天里，八竿子打不着的陌路人也蜂拥着到米尔的巢穴里来参观。米尔是个朋友寥寥的少年，事发第二天跨进他书房门槛的西摩同窗，多半比他整个学生生涯里来访过的加起来还多。布朗进来借把小刀，目光把屋子一扫无余，转身就走；随后不多时，史密斯、罗宾逊和琼斯接踵而至，分别是来对表、借书、问他有没有在哪儿见过一支铅笔的。临近傍晚，米尔对这套把戏似乎有些腻了，这一点得到证明：十四岁的托马斯·伦福德少爷（他给舍长弥尔顿（Milton）跑腿）闯了进来，借口稀薄得很——说是走错了书房，认错了正主儿——一见废墟便吹起一声悠长的口哨，又惊又喜。这一次，这位被捣了书房的愤懑主人，卑劣地利用了自己身为级长、有权动用戒尺的便宜，从近旁墙角抄起一根顺手的短杖，请伦福德少爷弯下腰去，结结实实赏了他六下好叫他长记性。这套仪式完结，他又把他一脚踢出门外，伦福德便下楼到低年级活动室，把这事讲给他的朋友哈维（Harvey）听。
+
+在西摩宿舍（Seymour』s），米尔书房事件成了那天早上唯一的话题。此前，人缘好的巴里顶替了不得人心的兰德-布朗骤然升入一队十五人，已经够西摩宿舍议论一阵的了。可书房被捣一事一出，这话题顿时黯然失色。书房还几乎保持着最初那副狼藉原状对外开放，一整天里，八竿子打不着的陌路人也蜂拥着到米尔的巢穴里来参观。米尔是个朋友寥寥的少年，事发第二天跨进他书房门槛的西摩同窗，多半比他整个学生生涯里来访过的加起来还多。布朗进来借把小刀，目光把屋子一扫无余，转身就走；随后不多时，史密斯、罗宾逊和琼斯接踵而至，分别是来对表、借书、问他有没有在哪儿见过一支铅笔的。临近傍晚，米尔对这套把戏似乎有些腻了，这一点得到证明：十四岁的托马斯·伦福德少爷（他给舍长弥尔顿（Milton）跑腿）闯了进来，借口稀薄得很——说是走错了书房，认错了正主儿——一见废墟便吹起一声悠长的口哨，又惊又喜。这一次，这位被捣了书房的愤懑主人，卑劣地利用了自己身为级长、有权动用戒尺的便宜，从近旁墙角抄起一根顺手的短杖，请伦福德少爷弯下腰去，结结实实赏了他六下好叫他长记性。这套仪式完结，他又把他一脚踢出门外，伦福德便下楼到低年级活动室，把这事讲给他的朋友哈维（Harvey）听。
 
 ===Original===
 “Gave me six, the cad,” said he, “just because I had a look at his beastly study. Why shouldn’t I look at his study if I like? I’ve a jolly good mind to go up and have another squint.”
@@ -216,11 +219,12 @@ Barry’s friend Drummond was one of those who had visited the scene of the disa
 Bertie grinned politely. He always grinned when he was not quite equal to the intellectual pressure of the conversation. As a consequence of which, he was generally, like Mrs. Fezziwig, one vast, substantial smile.
 
 ===Chinese===
+
 巴里的朋友德拉蒙德（Drummond）属于赶早探访过灾难现场的一批人——那时米尔那只勤快的手尚未修复损失——因此他的叙述颇有些供不应求。
 
 「那地方真是乱得天翻地覆，」他说，「除了桌子，样样都砸了；墨水泼得满处都是。干这事的不管是哪位，准是恨他恨得不轻，不然才犯不着下这么细的功夫。把东西搅了个稀巴烂，是不是，伯蒂（Bertie）？」
 
-「伯蒂」是全校给德·贝尔蒂尼这个名字指定的上桌形式。拉乌尔·德·贝尔蒂尼（Raoul de Bertini）是个法国男孩，上学期来到里金（Wrykyn）。德拉蒙德的父亲在巴黎结识了他父亲，照顾伯蒂的差事便算在了德拉蒙德头上。两人合用一间书房。伯蒂说不了几句英语，而他说出口的那几句，也跟米尔的家具一样，破损得厉害。
+「伯蒂」是全校给德·贝尔蒂尼这个名字指定的上桌形式。拉乌尔·德·贝尔蒂尼（Raoul de Bertini）是个法国男孩，上学期来到里金。德拉蒙德的父亲在巴黎结识了他父亲，照顾伯蒂的差事便算在了德拉蒙德头上。两人合用一间书房。伯蒂说不了几句英语，而他说出口的那几句，也跟米尔的家具一样，破损得厉害。
 
 「请再说一遍？」他说。
 
@@ -242,9 +246,10 @@ McTodd said they had not.
 Nobody present liked Rand-Brown, and they looked at him rather inquiringly, as if to ask what he had come for. A friend may drop in for a chat. An acquaintance must justify his intrusion.
 
 ===Chinese===
+
 「我一向不大喜欢米尔，」巴里说，「可这事实在是够他倒霉的。」
 
-「有一回，」麦克托德（McTodd）郑重宣布，「他踢过我——就因为我在走廊里吵闹。」显然这段旧恨至今刺痛着他。
+「有一回，」麦克托德郑重宣布，「他踢过我——就因为我在走廊里吵闹。」显然这段旧恨至今刺痛着他。
 
 巴里多半正要指出，米尔那一脚踢得何等英明、何等值得称颂，这时兰德-布朗进来了。
 

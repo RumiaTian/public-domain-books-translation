@@ -56,9 +56,10 @@ The person addressed, a fat little Muslim gentleman, looked at me curiously.
 I replied that he had. "If the whole thing is not a trumped-up story, there is doubtless some trickery afoot," said I, "and I warn you that the trickster will not come off unharmed. I have a loaded revolver, and shall not hesitate to use it if I meet any disembodied spirits."
 
 ===Chinese===
+
 一小时之后，尼科尔森对优素福·阿里·博拉说道：“我这位朋友，想在您那闹鬼的平房里宿上一夜。”
 
-被称作的那人，是个矮胖的穆斯林绅士，正带着好奇之色打量着我。
+听他这话的那人，是个矮胖的穆斯林绅士，正带着好奇之色打量着我。
 
 “这宅子，萨希布（Sahib）尽管随意使用，”他说道，“我想，尼科尔森萨希布总该把先前那些租客的遭遇，都告诉过您了吧？”
 
@@ -218,7 +219,8 @@ Next were several sheets in a different hand and signed "Mallek Khan." Mallek Kh
 The communication related to certain counterfeiting schemes, and the names of a number of men implicated appeared. This, plainly, was the proof alluded to by Mohammed Din, and which he had threatened his cousin to turn over to the police.
 
 ===Chinese===
-“这就解开了阿里·巴格那封信，”尼科尔森说道，“穆罕默德·丁竟自负到写信给他，告诉他自已知悉其罪状，且要将其揭发出来。”
+
+“这就解开了阿里·巴格那封信，”尼科尔森说道，“穆罕默德·丁竟自负到写信给他，告诉他自己知悉其罪状，且要将其揭发出来。”
 
 接下来是数张字迹迥异的纸页，署名“马利克·汗（Mallek Khan）”。看来这马利克·汗乃是阿里·巴格的一个朋友，那几张纸形同一封信函；然其上并无折痕，显见未曾付邮。
 

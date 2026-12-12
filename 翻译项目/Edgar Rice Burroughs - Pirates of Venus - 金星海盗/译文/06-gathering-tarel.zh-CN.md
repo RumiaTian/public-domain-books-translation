@@ -78,7 +78,8 @@ I bowed to the *jong*, who greeted me quite pleasantly enough, and smiled and no
 “Exposure to light on the veranda has darkened it,” I replied. I could not say sunlight, because they have no word for sun, of the existence of which they do not dream. However, such was the case, the ultra violet rays of sunlight having penetrated the cloud envelopes surrounding the planet and tanned my body quite as effectively as would exposure to the direct rays of the sun have done.
 
 ===Chinese===
-我向「君」一鞠躬，他相当和气地回礼，又对我在金星头一夜下榻的那家的三个月含笑点头。明特普默默打量了我一兩眼；上一次他见我时，我穿的是地球的衣裳，此刻我已穿戴（或未穿戴）得像个韦帕贾人了。
+
+我向「君」一鞠躬，他相当和气地回礼，又对我在金星头一夜下榻的那家的三个男人含笑点头。明特普默默打量了我一两眼；上一次他见我时，我穿的是地球的衣裳，此刻我已穿戴（或未穿戴）得像个韦帕贾人了。
 「你的肤色没有我以为的那么浅。」他评论道。
 「在回廊上晒……被光晒着，便晒黑了些。」我答。我没法说「阳光」，因为他们没有「太阳」一词，做梦也想不到太阳的存在。然而事实确乎如此——阳光中的紫外线穿透了环绕行星的云幕，把我晒得与直晒阳光几乎一般黑。
 
@@ -108,7 +109,8 @@ I inclined my head in acknowledgment of the compliment. I had not expected that 
 “I have told only the truth,” I replied; “I have nothing to add other than to suggest that you carefully consider the fact that the cloud masses surrounding Amtor completely obscure your view and therefore your knowledge of what lies beyond.”
 
 ===Chinese===
-「有几件事我想告诉你，也有几个问题想问你，」他接着说，「我们仍受敌人围困，他们仍不时派袭击队来犯，又曾多次设法把他们的密探混入我们中间。他们若不想灭绝，便有三样东西是必须向我们索取的：科学知识，以及运用这些知识的头脑与经验。因此他们不择手段地掳掠我们的男子，意欲将他们奴役，迫使他们运用那些他们自己不具备的知识。他们还掳掠我们的女子，指望 thereby 培育出比他们如今所生的孩子智力更高的后代。
+
+「有几件事我想告诉你，也有几个问题想问你，」他接着说，「我们仍受敌人围困，他们仍不时派袭击队来犯，又曾多次设法把他们的密探混入我们中间。他们若不想灭绝，便有三样东西是必须向我们索取的：科学知识，以及运用这些知识的头脑与经验。因此他们不择手段地掳掠我们的男子，意欲将他们奴役，迫使他们运用那些他们自己不具备的知识。他们还掳掠我们的女子，指望借此培育出比他们如今所生的孩子智力更高的后代。
 「你讲的那个从另一个世界跨越数百万英里太空而来的故事，当然荒诞不经，自然激起我们的疑心。我们把你视为又一个巧妙伪装的索尔党密探。正因如此，多日来你一直在达努斯仔细而得法的观察之下。他报告说，你来我们中间时，对阿姆托语一窍不通，这一点毫无疑问；而既然这是世界上一切已知种族所操的唯一语言，我们便得出结论：你的故事可能部分属实。你的肤色、发色、眼色与任何已知种族都不同，这一事实进一步印证了这一结论。因此，我们愿意承认你不是索尔党人。可问题仍在：你是谁？从何而来？」
 「我只说了实话，」我答，「此外无可奉陈，只建议你仔细想想这样一个事实：环绕阿姆托的云层完全遮蔽了你们的视线，因而也遮蔽了你们对云层之外事物的认识。」
 
@@ -119,7 +121,8 @@ He shook his head. “Let us not discuss it; it is useless to attempt to overthr
 “We will take him into our house and train him,” spoke up Duran, “if he cares to help us collect tarel and hunt.”
 
 ===Chinese===
-他摇了摇头。「此事不必再论；妄图推翻数千年积累的科学研究与知识，徒劳无益。我们愿意承认你属于另一种族——也许正如你抵达时所穿衣裳所提示的那样，来自苦寒荒凉的卡博尔。你来自由来去。你若留下，便须遵守韦帕贾的法律与风俗，并须自食其力。你会做什么？」
+
+他摇了摇头。「此事不必再论；妄图推翻数千年积累的科学研究与知识，徒劳无益。我们愿意承认你属于另一种族——也许正如你抵达时所穿衣裳所提示的那样，来自苦寒荒凉的卡博尔。你可以自由来去。你若留下，便须遵守韦帕贾的法律与风俗，并须自食其力。你会做什么？」
 「在韦帕贾人本行的手艺或行当里，我恐怕与他们争不过，」我承认，「可只要给我时间，我能学。」
 「也许我们能找到愿意承担你训练的人，」「君」说，「在此期间，你可以留在我的府上，给达努斯打打下手。」
 「我们愿把他接到我们家里来训练，」杜兰插话道，「只要他愿意帮我们采集塔雷尔（tarel）和打猎。」

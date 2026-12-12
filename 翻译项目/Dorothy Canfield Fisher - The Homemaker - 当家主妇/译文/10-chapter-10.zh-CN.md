@@ -52,8 +52,6 @@ He had sent her away, as he had intended, well satisfied with life, and as she w
 
 他把她送走了；如他所愿，她走时对生活心满意足。而她一路走向自己的工作，心里也正翻检着这份满足的几条缘由。孩子们长进得出奇地好，她想，深情地记起今早吻别时他们那副可爱模样：海伦还穿着衬裙在梳头，刚洗过的红扑扑的小脸仰向她这位高个子母亲；亨利一边蹬他那条小裤子，一边高声念那本可笑的谜语书——莱斯特从玛蒂那儿给他借来的；斯蒂芬从莱斯特的被褥底下探出脑袋，活像一只小鸡把绒毛冠顶从老母鸡翅膀底下钻出来！斯蒂芬睡在楼下，挨着父亲的床，一张小折叠床，白天正好塞进莱斯特的床底下。早晨他总要爬到莱斯特床上去缠磨。她在楼上穿衣裳，常听见爷儿俩有说有笑。莱斯特自然有的是闲工夫享受这类亲热，反正不必赶早给谁张罗早饭。斯蒂芬呢，似乎跨过了人生中某一道坎，比先前省心多了。玛蒂·法纳姆一向就说，斯蒂芬那些淘气劲儿，兴许长着长着自己就熬过去了！她说孩子五六岁之间往往如此。
 
----
-
 ===Original===
 As always she was the first of the selling force in at the doors of the Emporium and the first in her department. She loved this tranquil taking possession of the day’s work. It was one of the reasons why she breakfasted at the cafeteria. She liked to check up on all the necessary, before-opening-time activities, and be sure they were all finished in good shape by the time the first customer came in. This was not really her business of course, but as she always willingly lent a hand, the stock-girls and cleaning women did not object. This morning she found that the stock-girls had not finished taking off the covers, and at once began to help, reminding the stock-boy over her shoulder about the thorough morning airing which Mr. Willing thought so important.
 
@@ -106,8 +104,6 @@ Mrs. Knapp’s day had begun.
 
 纳普太太的一天开始了。
 
----
-
 ===Original===
 That evening after supper they had the comfortable game of whist which had come to be one of the family institutions of late. Lester had taught Helen and Henry how to play and after Stephen was in bed in his little cot, sociably close to them, they usually moved into the next room for a rubber. Evangeline thought that she thought it rather a foolish waste of time; but she did not demur, because she did not like to refuse poor Lester anything that would lighten his dreary life. She had liked to play cards in her youth and found that she had still quite a taste for the game. She played well, too, and usually held good hands. Henry had, it now appeared, inherited from her considerable “card sense” and with her as a partner, they more than held their end up. Lester and Helen, notoriously absentminded, often made fearful mistakes, which set them all into gales of laughter and advanced the cause of their opponents notably. One of the family jokes was the time when Lester, holding only one trump, had triumphantly led it out as a sneak lead!
 
@@ -117,8 +113,6 @@ That evening after supper they had the comfortable game of whist which had come 
 那天晚上吃过晚饭，一家人打了几局舒舒服服的惠斯特牌——近来这已成了这个家的一项老规矩。莱斯特教会了海伦和亨利打法，等斯蒂芬在那张小床上睡下——那床亲亲热热地挨在他们近旁——他们照例挪进隔壁房间去打一轮。伊万杰琳自认为她是觉得这未免愚蠢地虚掷光阴；可她并不反对，因为凡是能给可怜的莱斯特那暗淡日子添点亮色的事，她都不忍回绝。她年轻时爱打牌，如今发觉自己对这个玩法仍颇有兴致。她打得也好，手里的牌通常不坏。如今才看出来，亨利从她这儿继承了相当可观的“牌感”，同她搭档，两人把自家那一头撑得绰绰有余。莱斯特和海伦是出了名的心不在焉，常犯可怕的错，惹得全家笑成一阵风，还大大推进了对手的“大业”。一家人的笑谈之一，就是那一回莱斯特手里只剩一张主牌，竟把它当作“偷袭的一攻”，得意洋洋地率先打了出去！
 
 “只要莱斯特和孩子们乐在其中，也就……”伊万杰琳一面想，一面麻利地发牌，自己也玩得畅快——她同亨利这会儿已经连胜三局了。
-
----
 
 ===Original===
 She did not know that they were all frightfully uneasy that evening. Stephen had been coming in and out of the house all day, and just the instant before Mother was expected, they discovered that on one occasion he must have climbed up on the sofa with his muddy rubbers! There were lumps of crumbling, drying mud all up and down it. They were wildly brushing it off when they heard Mother’s quick strong step on the porch and had scurried to cover. There were lots of lumps left yet. Suppose Mother should see them.
@@ -137,8 +131,6 @@ And never said a word. Never noticed a thing! Just sat there for a moment, think
 九点钟敲响时，海伦和亨利起身要去睡了。而母亲……哎呀！……她恍恍惚惚地踱了一会儿，竟走过去在沙发上坐下了！
 
 却一个字也没说。一点儿也没察觉！只在那里坐了一会儿，想事，接着跳起身来，在她的店务记事本里——她每个念头都条理分明地记在本子上——记了一笔！孩子们吻过父母道晚安、上楼去时，一双双亮晶晶的眼睛无声地互相传话：这运气，还了得吗！
-
----
 
 ===Original===
 It had come to her, right out of nowhere, as one’s best thoughts always come, that the thing to do with that black, fur-trimmed velours-de-laine cloak was to sell it to Mrs. Prouty in place of the fur coat which she coveted so and couldn’t possibly afford. It would actually, honestly, look better on Mrs. Prouty’s too-rounded dumpy figure than the fur coat. Her conviction was instantly warm! The earnest words came rushing to her lips. She heard herself saying fervently, “You see, Mrs. Prouty, a fur coat has no *line*. The only people who look well in one are the flat, long, bean-pole variety. But a well-cut, well-tailored coat like this﻿ ﻿… just see how that flat, strap trimming carries the eye up and down and doesn’t add to the bulk. And those great fur cuffs and collar give all the *richness* of the fur coat without the.﻿ ﻿…” Oh, she knew she could do it! She could just see Mrs. Prouty’s wistful eyes brightening, her anxious face softening into satisfaction and content.

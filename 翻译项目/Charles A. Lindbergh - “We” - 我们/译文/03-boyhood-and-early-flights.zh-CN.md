@@ -4,7 +4,8 @@
 I was born in Detroit, Michigan, on February 4, 1902. My father was practicing law in Little Falls, Minnesota, at the time. When I was less than two months old my parents took me to their farm, on the western banks of the Mississippi River two miles south of Little Falls.
 
 ===Chinese===
-我于1902年2月4日出生在密歇根州底特律。当时我父亲在明尼苏达州利特尔福尔斯执业律师。我还不到两个月大时，父母便把我带到了他们的农场——位于密西西比河西岸、利特尔福尔斯以南两英里处。
+
+我于1902年2月4日出生在密歇根州底特律。当时我父亲在明尼苏达州利特尔福尔斯执律师业。我还不到两个月大时，父母便把我带到了他们的农场——位于密西西比河西岸、利特尔福尔斯以南两英里处。
 
 ===Original===
 My father, Charles A. Lindbergh, was born in Stockholm, Sweden, January 20, 1860, the son of Ola and Louisa Manson. His father (who changed his name to Lindbergh after reaching America) was a member of the Swedish Parliament and had at one time been Secretary to the King.
@@ -52,7 +53,8 @@ My mother was born in Detroit, Michigan, daughter of Charles and Evangeline Land
 My grandfather was constantly experimenting in his laboratory. He held a number of patents on incandescent grates and furnaces, in addition to several on gold and enamel inlays and other dental processes. He was one of the first to foresee the possibilities of porcelain in dentistry, and later became known as "the father of porcelain dental art."
 
 ===Chinese===
-我的外祖父不断在他的实验室里做试验。他拥有多项白炽炉栅与炉具的专利，此外还有几项关于黄金与珐琅嵌体及其他牙科工艺的专利。他是最早预见到陶瓷在牙科领域前景的人之一，后来被誉为"瓷牙工艺之父"。
+
+我的外祖父不断在他的实验室里做试验。他拥有多项白炽炉栅与炉具的专利，此外还有几项关于黄金与珐琅嵌体及其他牙科工艺的专利。他是最早预见到陶瓷在牙科领域前景的人之一，后来被誉为“瓷牙工艺之父”。
 
 ===Original===
 During the first four years of my life, I lived in our Minnesota home with the exception of a few trips to Detroit. Then my father was elected to Congress and thereafter I seldom spent more than a few months in the same place. Our winters were passed in Washington, and our summers in Minnesota, with intermediate visits to Detroit.
@@ -94,7 +96,8 @@ The long hours of study at college were very trying for me. I had spent most of 
 At Wisconsin my chief recreation consisted of shooting-matches with the rifle and pistol teams of rival Universities, and in running around on my motorcycle which I had ridden down from Minnesota when I entered the University.
 
 ===Chinese===
-在威斯康星，我主要的消遣是与各大学对手校的步枪队和手枪队进行射击比赛，以及骑着我的摩托车四处兜风——入学时我就是骑着它从明尼苏达一路下来的。
+
+在威斯康星，我主要的消遣是与对手大学的步枪队和手枪队进行射击比赛，以及骑着我的摩托车四处兜风——入学时我就是骑着它从明尼苏达一路下来的。
 
 ===Original===
 I had been raised with a gun on our Minnesota home, and found a place on the R.O.T.C. teams at the beginning of my freshman year at Wisconsin. From then on I spent every minute I could steal from my studies in the shooting gallery and on the range.
@@ -124,19 +127,22 @@ I remained at the University of Wisconsin long enough to finish the first half o
 The roads in Wisconsin in March, 1922, were not all surfaced and when, after leaving the well-paved highway, I had progressed only about four miles in as many hours, I put my motorcycle on the first farm wagon that passed and shipped it to Lincoln by rail at the next town.
 
 ===Chinese===
-1922年3月，威斯康星的道路并非全都铺了路面。在驶离铺设良好的公路之后，同样的小时数里我只前进了区区四英里左右，于是我把摩托车抬上迎面驶来的第一辆农用马车，在下一个镇子把它交由铁路运往林肯市。
+
+1922年3月，威斯康星的道路并非全都铺了路面。在驶离铺设良好的公路之后，四个小时里我只前进了区区四英里左右，于是我把摩托车抬上迎面驶来的第一辆农用马车，在下一个镇子把它交由铁路运往林肯市。
 
 ===Original===
 I arrived at Lincoln on the first of April. On April 9, 1922, I had my first flight as a passenger in a Lincoln Standard with Otto Timm, piloting.1
 
 ===Chinese===
-我于4月1日抵达林肯市。1922年4月9日，我以乘客身份登上一架"林肯·标准式"（Lincoln Standard）飞机，由奥托·蒂姆（Otto Timm）驾驶，完成了我的首次飞行。1
+
+我于4月1日抵达林肯市。1922年4月9日，我以乘客身份登上一架“林肯·标准式”（Lincoln Standard）飞机，由奥托·蒂姆（Otto Timm）驾驶，完成了我的首次飞行。1
 
 ===Original===
 I received my first instruction in the same plane a few days later under I. O. Biffle, who was known at the Nebraska Aircraft Corporation as the most "hard boiled" instructor the army ever had during the war.
 
 ===Chinese===
-几天后，我在这同一架飞机上接受启蒙训练，教官是I·O·比弗尔（I. O. Biffle）——在内布拉斯加飞机公司，人们都说他是大战期间军队里出过的最"铁面"的教官。
+
+几天后，我在这同一架飞机上接受启蒙训练，教官是I·O·比弗尔（I. O. Biffle）——在内布拉斯加飞机公司，人们都说他是大战期间军队里出过的最“铁面”的教官。
 
 ===Original===
 The next two months were spent in obtaining, in one way or another, my flying instruction, and in learning what I could around the factory, as there was no ground school in connection with the flying course at that time.
@@ -154,7 +160,8 @@ We did most of our flying in the early morning or late evening on account of the
 I believe that I got more than my share of rough weather flying, however, because my instructor, or "Biff" as we used to call him, had certain very definite views on life, one of which was that early morning was not made as a time for instructors to arise. So as I was the only student and Biff my only instructor, I did very little early morning flying.
 
 ===Chinese===
-不过我相信，我在恶劣天气里飞的时间要多于应占的份额，因为我的教官——我们常叫他"比夫"（Biff）——对人生有一些非常明确的见解，其中之一便是：清晨天生就不是教官起床的时间。由于我是唯一的学员，比夫又是唯一的教官，我清晨的飞行寥寥无几。
+
+不过我相信，我在恶劣天气里飞的时间要多于应占的份额，因为我的教官——我们常叫他“比夫”（Biff）——对人生有一些非常明确的见解，其中之一便是：清晨天生就不是教官起床的时间。由于我是唯一的学员，比夫又是唯一的教官，我清晨的飞行寥寥无几。
 
 ===Original===
 By the end of May I had received about eight hours of instruction which (in addition to the $500 cost of my flying course) had required about $150 for train fare and personal expenses.
@@ -178,13 +185,15 @@ Before I had entirely completed my flying course, the instruction plane was sold
 "Barnstorming" is the aviator's term for flying about from one town to another and taking anyone who is sufficiently "airminded" for a short flight over the country. In 1922 the fare usually charged was five dollars for a ride of from five to ten minutes.
 
 ===Chinese===
-"特技巡飞"是飞行员的行话，指从一个镇子飞到另一个镇子，载任何"航空意识"足够强的人上天兜一小圈。1922年，这种空中兜风的通常收费是五美元，飞行时间为五到十分钟。
+
+“特技巡飞”是飞行员的行话，指从一个镇子飞到另一个镇子，载任何“航空意识”足够强的人上天兜一小圈。1922年，这种空中兜风的通常收费是五美元，飞行时间为五到十分钟。
 
 ===Original===
 It was while I was flying with Bahl that I began to do a little "wing-walking." We would often attract a crowd to the pasture or stubble field from which we were operating, by flying low over town while I was standing on one of the wing tips.
 
 ===Chinese===
-正是在与巴尔同飞的那段日子，我开始做一些"机翼行走"（wing-walking）表演。我们常常低空掠过镇子上空，我则站在一侧翼尖上，以此把人群吸引到我们作业的那片牧场或收割后的茬地上来。
+
+正是在与巴尔同飞的那段日子，我开始做一些“机翼行走”（wing-walking）表演。我们常常低空掠过镇子上空，我则站在一侧翼尖上，以此把人群吸引到我们作业的那片牧场或收割后的茬地上来。
 
 ===Original===
 In June I returned to Lincoln and received a little more instruction, making a total of about eight hours.
@@ -226,7 +235,8 @@ My first chute opened quickly, and after floating down for a few seconds I cut i
 I remained in Lincoln for two weeks working in the Lincoln Standard factory for fifteen dollars a week. Then I received a wire from H. J. Lynch, who had purchased a Standard a few weeks before and taken it on a barnstorming trip into western Kansas. He was in need of a parachute jumper to fulfill a number of exhibition contracts in Kansas and Colorado, and wanted me to go with him in that capacity at a small fraction of its cost. Page offered me a new Harden Chute instead of my remaining flying instruction, and I took a train for Bird City, Kansas.
 
 ===Chinese===
-我在林肯市逗留了两周，在"林肯·标准式"工厂做工，周薪十五美元。随后我收到H·J·林奇（H. J. Lynch）发来的电报。他几周前买下一架"标准式"，带它去堪萨斯西部做特技巡飞了。他急需一名跳伞员去履行堪萨斯和科罗拉多的多场表演合同，想让我以这个身份随他同行，费用只收一个零头。佩奇提出送我一具新的哈登降落伞，以抵掉我尚未上完的飞行训练，于是我乘火车前往堪萨斯的伯德城（Bird City）。
+
+我在林肯市逗留了两周，在“林肯·标准式”工厂做工，周薪十五美元。随后我收到H·J·林奇（H. J. Lynch）发来的电报。他几周前买下一架“标准式”，带它去堪萨斯西部做特技巡飞了。他急需一名跳伞员去履行堪萨斯和科罗拉多的多场表演合同，想让我以这个身份随他同行，费用只收一个零头。佩奇提出送我一具新的哈登降落伞，以抵掉我尚未上完的飞行训练，于是我乘火车前往堪萨斯的伯德城（Bird City）。
 
 ===Original===
 Lynch and myself barnstormed over western Kansas and eastern Colorado giving a number of exhibitions from time to time, in which I usually made a jump and did a little wing-walking.
@@ -238,13 +248,15 @@ Lynch and myself barnstormed over western Kansas and eastern Colorado giving a n
 In the fall, together with "Banty" Rogers, a wheat rancher who owned the plane, we set out for Montana. Our course took us through a corner of Nebraska and then up through Wyoming along the Big Horn Mountains and over Custer's Battle Field. At one time in Wyoming we were forced to land, due to motor trouble, near a herd of buffalo, and while Lynch was working on the motor I started over towards the animals to get a picture. I had not considered that they might object to being photographed, and was within a hundred yards of them when an old bull looked up and stamped his foot. In a moment they were all in line facing me with lowered heads. I snapped a picture but lost no time in returning to the plane. Meanwhile Lynch had located our trouble and we took off.
 
 ===Chinese===
-秋天，我们与"班蒂"·罗杰斯（"Banty" Rogers）——拥有那架飞机的麦田农场主——一道启程前往蒙大拿。我们的航线穿过内布拉斯加的一角，继而沿大角山脉（Big Horn Mountains）北上穿越怀俄明，飞越卡斯特战场（Custer's Battle Field）。在怀俄明境内，一次发动机故障迫使我们降落在一群野牛附近。趁林奇检修发动机，我朝那群牲口走去，想拍张照片。我没料到它们会不愿意被拍照，走到离它们不到一百码时，一头老公牛抬起头，跺了跺蹄子。转眼间它们已排成一列，低着头面向我。我抢拍了一张，便毫不耽搁地返回飞机。此时林奇已找到了故障所在，我们随即起飞。
+
+秋天，我们与“班蒂”·罗杰斯（“Banty” Rogers）——拥有那架飞机的麦田农场主——一道启程前往蒙大拿。我们的航线穿过内布拉斯加的一角，继而沿大角山脉（Big Horn Mountains）北上穿越怀俄明，飞越卡斯特战场（Custer's Battle Field）。在怀俄明境内，一次发动机故障迫使我们降落在一群野牛附近。趁林奇检修发动机，我朝那群牲口走去，想拍张照片。我没料到它们会不愿意被拍照，走到离它们不到一百码时，一头老公牛抬起头，跺了跺蹄子。转眼间它们已排成一列，低着头面向我。我抢拍了一张，便毫不耽搁地返回飞机。此时林奇已找到了故障所在，我们随即起飞。
 
 ===Original===
 After we had been in Billings, Montana, about a week, Lynch traded ships with a pilot named Reese, who was flying a Standard belonging to Lloyd Lamb of Billings. Lynch and I stayed in Montana while Reese returned to Kansas with Rogers.
 
 ===Chinese===
-我们在蒙大拿的比林斯待了约一周后，林奇与一位名叫里斯（Reese）的飞行员互换了飞机——里斯驾驶的那架"标准式"属于比林斯的劳埃德·拉姆（Lloyd Lamb）。林奇和我留在蒙大拿，里斯则与罗杰斯返回堪萨斯。
+
+我们在蒙大拿的比林斯待了约一周后，林奇与一位名叫里斯（Reese）的飞行员互换了飞机——里斯驾驶的那架“标准式”属于比林斯的劳埃德·拉姆（Lloyd Lamb）。林奇和我留在蒙大拿，里斯则与罗杰斯返回堪萨斯。
 
 ===Original===
 We barnstormed Montana and northern Wyoming until mid-October including exhibitions at the Billings and Lewistown fairs.

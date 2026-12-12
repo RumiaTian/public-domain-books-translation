@@ -1,21 +1,3 @@
-===Original===
-To 
-
- Harrow School, 
-
- as I remember it, when I had the 
-
- honour to wear “The Harrow Hat.”
-
-===Chinese===
-谨以此书
-
-献给哈罗公学（Harrow School）——
-
-我记忆中的它，那时我曾有幸
-
-佩戴「哈罗帽」（The Harrow Hat）。
-
 ## I First Blood / 一 初战
 
 ===Original===
@@ -486,7 +468,7 @@ I could only stare, and Mansel gave a short laugh.
 
 我只能干瞪眼，曼塞尔短促地笑了一声。
 
-「我也照直说了吧，」他说。*他拿走的那些信，是阿黛尔写给我的。*
+「我也照直说了吧，」他说。「*他拿走的那些信，是阿黛尔写给我的。*」
 
 ===Original===
 “Oh, my God,” said Hanbury.
@@ -780,7 +762,7 @@ The eastern sky was pale, but it was yet very dark.
 
 「好吧，」我说。
 
-这时卸托运行李正卸得火热，码头上满是要脚夫，在灯光里跑来跑去，动静大而出活少：行李又正从我们头顶上荡来荡去，我便赶紧拧上油箱盖，在车里坐定。
+这时卸托运行李正卸得火热，码头上满是脚夫，在灯光里跑来跑去，动静大而出活少：行李又正从我们头顶上荡来荡去，我便赶紧拧上油箱盖，在车里坐定。
 
 汉伯里提起提篮，跟着上了车。
 

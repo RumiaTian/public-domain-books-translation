@@ -78,9 +78,10 @@ Trisystem & Interstellar Spacelines was chartered; the lawyers reported having 
 “That is precisely Jake Vyckhoven’s idea,” his father replied. “I told you he was afraid of Merlin. He’s getting more afraid of it every day.”
 
 ===Chinese===
+
 他们找到一具三百英尺长的球形骨架，多半是一艘大型超空间飞船的核心构件，便断定它够大，正合所需。全殖民地的人手一齐扑了上去。雅克蒙带着几名制图员把图纸规格赶制出来，晒印件雪片般涌出。炼钢厂一头吞矿石，一头吐钢材。一大群反重力大型机械，有的自动操纵、有的有人驾驶，密密匝匝围住那具骨架船壳，活像筑巢的黄蜂。
 
-三星系统-星际航天公司（Trisystem & Interstellar Spacelines）领到了特许状；律师们回报说，这回从政府那里碰到的阻力比平常又多了一点点。而那项把默林收归国有的法案，本已在委员会里死掉，如今被人救活，正在议会的会场上激辩。政府当局眼下也出面支持。
+三星系统-星际航天公司领到了特许状；律师们回报说，这回从政府那里碰到的阻力比平常又多了一点点。而那项把默林收归国有的法案，本已在委员会里死掉，如今被人救活，正在议会的会场上激辩。政府当局眼下也出面支持。
 
 “他们是全疯了吗？”听到这消息，康恩很想知道个究竟。“这法案一通过，就再没人肯去找默林了——谁都知道，一找到政府就会一把抢走。”
 
@@ -120,7 +121,8 @@ Jerry Rivas had found a contragravity craft which seemed to have been used by so
 Conn loaded his whole computer-theory class onto a freight-scow and took them there. By the time he landed, his father was screening him from Storisende.
 
 ===Chinese===
-头脑清醒的人——倘若他们还算清醒的话——正忙得脚不点地。他们在装配一套阿博特升推引擎（Abbott lift-and-drive engines）；康恩的计算机课在估算完工船只的质量，以及克服引力、让它从科什切伊到普瓦特斯姆一路恒定加速所需的能量。他们正连试带错——错占大头——学着怎么造一套拟重力引擎（pseudograv engines）。此外还有数不清的别样物事，他们一样样拼装；这一切都是绝好的练手，好等到动工建造乌洛波洛斯二号（Ouroboros II）的那一天。
+
+头脑清醒的人——倘若他们还算清醒的话——正忙得脚不点地。他们在装配一套阿博特升推引擎（Abbott lift-and-drive engines）；康恩的计算机课在估算完工船只的质量，以及克服引力、让它从科什切伊到普瓦特斯姆一路恒定加速所需的能量。他们正连试带错——错占大头——学着怎么造一套拟重力引擎（pseudograv engines）。此外还有数不清的别样物事，他们一样样拼装；这一切都是绝好的练手，好等到动工建造乌洛波洛斯二号的那一天。
 
 杰里·里瓦斯找到了一条反重力载具，看着像哪位大人物出门公干、下视察用的座驾；他凑起一班子在卡彭特港不算急缺的非专才，动身环航这颗行星。结果与预想恰好倒了过来。他找到一座大铀矿，带一座同位素分离厂（isotope-separation plant）和一整排钚增殖堆（plutonium-breeders）；这意味着穆罕默德·松井和另外六名核动力方面的人手只得再登上一条船，火速追过去，看他究竟找着了什么。他们脚跟还没站稳，里瓦斯又起飞了，这回发现的是一座铜矿，外加一大片冶炼和加工厂群。这又从卡彭特港抽走了好几位专家——或多少说得过去的替角。跟着，他找到了一整座城市，那里除了计算机、机器人控制装置和诸如此类的物件，什么都不出产。
 

@@ -10,9 +10,10 @@ Barry was engaged in making various attempts at standing on the injured leg. The
 “If you’d help me over to the house, I could manage all right. What a beastly nuisance! It wasn’t your fault a bit. Only you tackled me when I was just trying to swerve, and my ankle was all twisted.”
 
 ===Chinese===
-「哎呀，」克劳斯（Clowes）扶他起来，说，「真是对不住。是我弄的吗？怎么弄的？」
 
-巴里（Barry）正一次次试着用那条伤腿站立。这过程看上去颇为痛苦。
+「哎呀，」克劳斯扶他起来，说，「真是对不住。是我弄的吗？怎么弄的？」
+
+巴里正一次次试着用那条伤腿站立。这过程看上去颇为痛苦。
 
 「要不要我去弄副担架什么的？你还能走吗？」
 
@@ -28,13 +29,14 @@ Drummond came up, carrying Barry’s blazer and sweater.
 Clowes asked a Donaldson’s junior, who was lurking near at hand, to fetch his blazer and carry it over to the house, and then made his way with Drummond and the disabled Barry to Seymour’s. Having arrived at the senior day-room, they deposited the injured three-quarter in a chair, and sent McTodd, who came in at the moment, to fetch the doctor.
 
 ===Chinese===
-德拉蒙德（Drummond）抱着巴里的运动夹克和毛衣走了过来。
+
+德拉蒙德抱着巴里的运动夹克和毛衣走了过来。
 
 「喂，巴里，」他说，「怎么了？没摔坏吧？」
 
 「脚踝出了点毛病。那是我的夹克吗？谢谢。要回宿舍去吗？克劳斯正要扶我过去呢。」
 
-克劳斯叫一个正好在附近晃悠的唐纳森宿舍（Donaldson’s）低年级生去把他的夹克取来送到宿舍，然后同德拉蒙德一起，扶着伤残的巴里往西摩宿舍（Seymour’s）去。到了高年级活动室，他们把这位受伤的三分卫安置在椅子上，又打发恰好进来的麦克托德（McTodd）去请医生。
+克劳斯叫一个正好在附近晃悠的唐纳森宿舍（Donaldson』s）低年级生去把他的夹克取来送到宿舍，然后同德拉蒙德一起，扶着伤残的巴里往西摩宿舍（Seymour』s）去。到了高年级活动室，他们把这位受伤的三分卫安置在椅子上，又打发恰好进来的麦克托德去请医生。
 
 ===Original===
 Dr. Oakes was a big man with a breezy manner, the sort of doctor who hits you with the force of a sledgehammer in the small ribs, and asks you if you felt anything *then*. It was on this principle that he acted with regard to Barry’s ankle. He seized it in both hands and gave it a wrench.
@@ -94,7 +96,8 @@ It was not altogether his fault that he treated the matter with such brutal levi
 Barry said nothing. He was too sore for words.
 
 ===Chinese===
-他把这事说得这么没心没肺，倒也不能全怪他。他离校多年，实在体会不到打不了里普顿（Ripton）那场比赛对巴里意味着什么。至于巴里，他觉得自己这辈子从没有像此刻这样，把一个人恨得如此彻骨——这个人就是奥克斯医生。
+
+他把这事说得这么没心没肺，倒也不能全怪他。他离校多年，实在体会不到打不了里普顿那场比赛对巴里意味着什么。至于巴里，他觉得自己这辈子从没有像此刻这样，把一个人恨得如此彻骨——这个人就是奥克斯医生。
 
 「我看不出这有什么好笑的，」医生走后，克劳斯说，「这人我看不顺眼。」
 
@@ -108,9 +111,10 @@ What Dr. Oakes said to his wife that evening was: “Over at the school, my dear
 “I’m sure you did, dear,” said Mrs. Oakes. Which shows how differently the same thing may strike different people. Barry certainly did not look as if he had been cheered up when Clowes left the study and went over to tell Trevor that he would have to find a substitute for his right wing three-quarter against Ripton.
 
 ===Chinese===
+
 那天晚上，奥克斯医生对太太是这么说的：「今天下午在学校，亲爱的。今天下午。一个脚踝扭了的男孩。不错的年轻人。我告诉他两个星期不能打橄榄球，他懊丧得很。可我跟他打了打趣，一转眼就把他逗高兴了。一转眼就把他逗高兴了，亲爱的。」
 
-「你准是的，亲爱的。」奥克斯太太说。这说明同一件事落在不同人眼里，观感可以相差多远。克劳斯离开书房，过去告诉特雷弗（Trevor），对里普顿一战得另找一名右翼三分卫的时候，巴里可一点儿也不像被人逗高兴了的样子。
+「你准是的，亲爱的。」奥克斯太太说。这说明同一件事落在不同人眼里，观感可以相差多远。克劳斯离开书房，过去告诉特雷弗，对里普顿一战得另找一名右翼三分卫的时候，巴里可一点儿也不像被人逗高兴了的样子。
 
 ===Original===
 Trevor had left the field without noticing Barry’s accident, and he was tremendously pleased at the result of the game.
@@ -128,6 +132,7 @@ Trevor had left the field without noticing Barry’s accident, and he was tremen
 “Why not move Strachan up to the wing, and put somebody else back instead of him? Strachan is a good wing.”
 
 ===Chinese===
+
 特雷弗离场时没注意到巴里受伤，对比赛结果则是心花怒放。
 
 「好样的，」克劳斯进来时他说，「这场比赛是你保住的。」
@@ -140,7 +145,7 @@ Trevor had left the field without noticing Barry’s accident, and he was tremen
 
 「天哪！」特雷弗茫然道，「这可怎么办？」
 
-「何不把斯特拉坎（Strachan）顶到翼锋，再找别人补他的最后卫？斯特拉坎是个好翼锋。」
+「何不把斯特拉坎顶到翼锋，再找别人补他的最后卫？斯特拉坎是个好翼锋。」
 
 ===Original===
 Trevor shook his head.
@@ -158,17 +163,18 @@ Trevor shook his head.
 “I shouldn’t go to Milton today,” said Clowes. “I fancy he’ll want a night’s rest before he’s fit to talk to. He must be a bit sick about this match. I know he expected Seymour’s to win.”
 
 ===Chinese===
+
 特雷弗摇了摇头。
 
 「不行。能为一队打最后卫的人一个都没有。咱们冒不起这个险。」
 
-「那就只好用兰德-布朗（Rand-Brown）了？」
+「那就只好用兰德-布朗了？」
 
 「恐怕是。」
 
 「他也许会比咱们想的打得好。他今天那场就打得不赖。他达阵的那一下相当不坏。」
 
-「他要是不怯场就没事。不过对里普顿他兴许不会怯。那样的比赛，谁都会拼的。我去问问弥尔顿（Milton）和阿拉代斯（Allardyce）。」
+「他要是不怯场就没事。不过对里普顿他兴许不会怯。那样的比赛，谁都会拼的。我去问问弥尔顿和阿拉代斯。」
 
 「今天可别去找弥尔顿，」克劳斯说，「我看他得歇上一晚，才有精神跟人说话。这场比赛他准有点窝火。我知道他原本指望西摩宿舍赢的。」
 
@@ -186,9 +192,10 @@ Next day, having given him time to get over the bitterness of defeat in accordan
 “I suppose so,” said Milton. “He’d better play, I suppose. There’s no one else.”
 
 ===Chinese===
+
 他出了门，可几乎立刻又折了回来。
 
-「我说，」他说，「我刚想起一件事。这下联盟（the League）该高兴了。我是说，巴里这脚踝的事。」
+「我说，」他说，「我刚想起一件事。这下联盟该高兴了。我是说，巴里这脚踝的事。」
 
 特雷弗也想到了这一层。这确实是个喘息之机。但他心里还是惋惜。他要的是打败里普顿，而巴里缺阵会削弱全队。不过就其本身而言也算好事，一时之间让空气清朗了些。巴里还挂在病号名单上的时候，联盟多半不会动手兑现他们的威胁。
 
@@ -296,7 +303,8 @@ Milton told him the story of Shoeblossom, as Barry had told it to him. The only 
 “Ten.”
 
 ===Chinese===
-弥尔顿把休布洛瑟姆（Shoeblossom）的事讲给他听，正像巴里当初讲给自己听的那样。唯一的不同是，特雷弗听着，全无弥尔顿当初听说时的那种怀疑。他渐渐兴奋起来。这一切扣得太严丝合缝了。要是世上真有什么旁证能落到一个人头上，如今就落在兰德-布朗头上了。看这两桩案子吧。弥尔顿跟他吵过架。弥尔顿的书房被捣了，「联盟敬赠」。特雷弗把他从一队十五人里刷了下去。特雷弗的书房被捣了，「联盟敬赠」。正如克劳斯指出的，最不愿让巴里代表学校出赛的人当中，动机最明显的就是兰德-布朗。看来罪名成立。
+
+弥尔顿把休布洛瑟姆的事讲给他听，正像巴里当初讲给自己听的那样。唯一的不同是，特雷弗听着，全无弥尔顿当初听说时的那种怀疑。他渐渐兴奋起来。这一切扣得太严丝合缝了。要是世上真有什么旁证能落到一个人头上，如今就落在兰德-布朗头上了。看这两桩案子吧。弥尔顿跟他吵过架。弥尔顿的书房被捣了，「联盟敬赠」。特雷弗把他从一队十五人里刷了下去。特雷弗的书房被捣了，「联盟敬赠」。正如克劳斯指出的，最不愿让巴里代表学校出赛的人当中，动机最明显的就是兰德-布朗。看来罪名成立。
 
 「你要是说对了，我一点不奇怪，」他说，「不过眼下当然还不能动手。还需要多得多的证据。不管怎样，对里普顿还得让他上场，我看。他的书房是哪间？我现在就去告诉他。」
 

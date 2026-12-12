@@ -4,7 +4,8 @@
 It was in the third spring after the Ruin of Man that Ada’s time was accomplished and she bore a son to her husband; on a day in late April or early May there was going and coming round the shelter that was Theodore’s home. The elder women of the tribe, by right of their experience, took possession, and from early morning till long after nightfall they busied themselves with the torment and mystery of birth; and with the aid of nothing but their rough and unskilled kindliness Ada suffered and brought forth a squalling red mannikin﻿—the heir of the ages and their outcast. The child lived and, despite its mother’s fecklessness, was lusty; as a boy, ran shoeless, and, in summer, naked as Adam; and grew to his primitive manhood without letters, knowing of the world that was past and gone only legends derived from his elders.
 
 ===Chinese===
-这是人类毁灭后的第三个春天，艾达（Ada）的孕期结束了，她为丈夫生下了一个儿子；在四月末或五月初的一天里，西奥多（Theodore）的住所周围人来人往。部落里的年长妇女们凭借经验接管了这事，从清晨直到深夜许久之后，她们都忙于分娩的痛苦和神秘；仅仅凭借粗糙而不熟练的善意，艾达忍受着痛苦，生下一个啼哭的红皮肤小人儿——时代的继承者，也是时代的弃儿。这孩子活了下来，尽管母亲疏忽大意，他却很健壮；作为男孩，他光脚奔跑，夏天里像亚当一样赤身裸体；他在原始的成年状态中长大，没有文字知识，对那个早已逝去的世界，只从长辈那里听来一些传说。
+
+这是人类毁灭后的第三个春天，艾达的孕期结束了，她为丈夫生下了一个儿子；在四月末或五月初的一天里，西奥多的住所周围人来人往。部落里的年长妇女们凭借经验接管了这事，从清晨直到深夜许久之后，她们都忙于分娩的痛苦和神秘；仅仅凭借粗糙而不熟练的善意，艾达忍受着痛苦，生下一个啼哭的红皮肤小人儿——时代的继承者，也是时代的弃儿。这孩子活了下来，尽管母亲疏忽大意，他却很健壮；作为男孩，他光脚奔跑，夏天里像亚当一样赤身裸体；他在原始的成年状态中长大，没有文字知识，对那个早已逝去的世界，只从长辈那里听来一些传说。
 
 ===Original===
 His coming, to Theodore, meant more than paternity; the birth of his son made him one with the life of the tribe. By the child’s wants and helplessness﻿—still more when other children followed﻿—his father was tied to an existence which offered the necessary measure of security; to the stretch of land where he had the right to hunt unmolested, the patch he had the right to sow and reap, and the company of those who would aid him in protecting his children. He had given his hostages to fortune and the limits set to his secret expeditions in search of a lost world were the limits set by the needs of those dependent on him, by his fear of leaving them too long unprotected, unprovided for.
@@ -38,11 +39,12 @@ Theodore thought of Ada and the countless millions like her, leaned his chin on 
 "I know," the child assented, puzzled by his father’s smile. "The good ones didn’t want to﻿—the good ones like you and Mummy. But the others﻿—all the wicked ones﻿—why did they? It was stupid of them."
 
 ===Chinese===
+
 有一次，他八岁的儿子稳稳地站在他面前，要求他直白地解释一下父亲那代人的愚行。
-"为什么，"他皱着眉头问，"人们想要发现上帝的秘密？"
+“为什么，”他皱着眉头问，“人们想要发现上帝的秘密？”
 西奥多想到艾达和无数像她一样的人，手托着下巴，苦笑着。
-"我们有些人没有，"他回答。"我们有些人——许多人——对上帝的秘密没有兴趣。当别人发现时，我们利用了它们，但我们自己完全满足于无知。在所有事情上都无知。"
-"我知道，"孩子表示同意，被父亲的笑容弄糊涂了。"好人不想——像你和妈妈这样的好人。但是其他人——所有那些坏人——他们为什么要呢？他们真愚蠢。"
+“我们有些人没有，”他回答。“我们有些人——许多人——对上帝的秘密没有兴趣。当别人发现时，我们利用了它们，但我们自己完全满足于无知。在所有事情上都无知。”
+“我知道，”孩子表示同意，被父亲的笑容弄糊涂了。“好人不想——像你和妈妈这样的好人。但是其他人——所有那些坏人——他们为什么要呢？他们真愚蠢。”
 
 ===Original===
 "They wanted to find out," said Theodore, "and there have always been people like that. From the beginning, the very beginning of things﻿—ever since there were men on the earth. The desire to know burned them like a fire. There is an old story of a woman who brought great trouble into the world because she wanted to know. She was given a box and told never to open it; but she disobeyed because she was filled with a great curiosity to know what had been put inside it. Her longing tormented her night and day and she could think of nothing else; till at last she opened the box and horrible creatures flew out."
@@ -50,9 +52,10 @@ The boy, interested, demanded more of Pandora and the horrible creatures. "Is it
 "Yes," Theodore told him, "I believe it is a true story. It was so long ago that we cannot tell exactly how it happened: I may not have told it you quite rightly, but on the whole it is a true story.﻿ ﻿… And the wicked people﻿—our wicked people who brought ruin on the world﻿—were much like Pandora and her box. It was the same thing over again; they wanted to know so strongly that they forgot everything else; they had only the longing to find out and it seemed as if nothing else mattered."
 
 ===Chinese===
-"他们想要发现，"西奥多说，"而且一直都有这样的人。从一开始，从最开始——自从地球上有了人。求知欲像火一样燃烧着他们。有一个关于一个女人的故事，她因为想知道而给世界带来了巨大的麻烦。她得到一个盒子，被告知永远不要打开它；但她违背了，因为她充满了强烈的好奇心，想知道里面放了什么。她的渴望日夜折磨着她，她无法思考别的事情；直到最后她打开了盒子，可怕的生物飞了出来。"
-男孩很感兴趣，要求更多关于潘多拉和那些可怕生物的故事。"这是一个真实的故事吗？"当父亲给出了他所能记起和编造的更多细节后，他问道。
-"是的，"西奥多告诉他，"我相信这是一个真实的故事。那发生在很久以前，我们无法确切知道它是如何发生的：我可能没有完全正确地告诉你，但总的来说，这是一个真实的故事。……而那些坏人——我们那些给世界带来毁灭的坏人——就像潘多拉和她的盒子。这是同样的事情再次发生；他们太想知道了，以至于忘记了一切；他们只想发现，仿佛其他事情都不重要了。"
+
+“他们想要发现，”西奥多说，“而且一直都有这样的人。从一开始，从最开始——自从地球上有了人。求知欲像火一样燃烧着他们。有一个关于一个女人的故事，她因为想知道而给世界带来了巨大的麻烦。她得到一个盒子，被告知永远不要打开它；但她违背了，因为她充满了强烈的好奇心，想知道里面放了什么。她的渴望日夜折磨着她，她无法思考别的事情；直到最后她打开了盒子，可怕的生物飞了出来。”
+男孩很感兴趣，要求更多关于潘多拉和那些可怕生物的故事。“这是一个真实的故事吗？”当父亲给出了他所能记起和编造的更多细节后，他问道。
+“是的，”西奥多告诉他，“我相信这是一个真实的故事。那发生在很久以前，我们无法确切知道它是如何发生的：我可能没有完全正确地告诉你，但总的来说，这是一个真实的故事。……而那些坏人——我们那些给世界带来毁灭的坏人——就像潘多拉和她的盒子。这是同样的事情再次发生；他们太想知道了，以至于忘记了一切；他们只想发现，仿佛其他事情都不重要了。”
 
 ===Original===
 "Weren’t they afraid?" the boy asked doubtfully, still puzzled by his father’s odd smile. "Afraid of what would happen to them?"
@@ -61,10 +64,11 @@ The boy, interested, demanded more of Pandora and the horrible creatures. "Is it
 "Yes," Theodore assented﻿—with the orthodox truth, more deceptive than a lie, that meant one thing to him and another to the world barbarian. "Yes, God told them so; but though He said it very plainly not many of them understood.﻿ ﻿…" They were talking, he knew, across more than the gulf between the mind of a child and a man; between them lay the centuries, the barrier of many generations. To his son, now and always, dead and gone chemists and mathematicians must appear in the likeness of present evildoers﻿—raiders of the territory and robbers of the property of God; to his son, now and always, inventors and spectacled professors in mortarboards would be greedy, foolish chieftains who planned war against Heaven as a tribe plans assault upon its rivals. These were and must always be his "wicked," his destroyers of the Golden Age; his life and outlook being what it was, how should he picture the war against Heaven as pure-hearted, instinctive and unconscious?
 
 ===Chinese===
-"他们不害怕吗？"男孩怀疑地问，仍然被父亲奇怪的笑容弄糊涂了。"不害怕会发生什么吗？"
-"不，"西奥多回答。"直到为时已晚，他们看到自己做了什么，我想很多人都不害怕。在末日来临前，到处都有一些人开始害怕，但大多数人没有看到他们要去哪里。"
-"但他们一定知道，"他的儿子坚持说，皱着眉头。"上帝告诉他们，如果他们试图学习他的秘密，他会惩罚他们。"
-"是的，"西奥多表示同意——带着那种比谎言更具欺骗性的正统真理，对他意味着一件事，对野蛮世界意味着另一件事。"是的，上帝是这么告诉他们的；但尽管他说得很明白，却没多少人理解。……"他知道，他们之间的对话，跨越的不仅仅是孩子与成人之间心智的鸿沟；横亘在他们之间的是几个世纪，是许多代人的屏障。对他的儿子来说，现在和将来，那些死去的化学家和数学家必定会以当代作恶者的形象出现——是上帝领地的掠夺者和财产的窃贼；对他的儿子来说，现在和将来，发明家和戴着眼镜、戴着学位帽的教授们将是贪婪、愚蠢的酋长，他们策划对天堂发动战争，就像一个部落策划进攻其对手一样。这些人过去是、将来也必定是他眼中的"恶人"，是黄金时代的毁灭者；他的人生和世界观既然如此，他又怎能将对天堂的战争描绘成纯粹出于本能、无意识的呢？
+
+“他们不害怕吗？”男孩怀疑地问，仍然被父亲奇怪的笑容弄糊涂了。“不害怕会发生什么吗？”
+“不，”西奥多回答。“直到为时已晚，他们看到自己做了什么，我想很多人都不害怕。在末日来临前，到处都有一些人开始害怕，但大多数人没有看到他们要去哪里。”
+“但他们一定知道，”他的儿子坚持说，皱着眉头。“上帝告诉他们，如果他们试图学习他的秘密，他会惩罚他们。”
+“是的，”西奥多表示同意——带着那种比谎言更具欺骗性的正统真理，对他意味着一件事，对野蛮世界意味着另一件事。“是的，上帝是这么告诉他们的；但尽管他说得很明白，却没多少人理解。……”他知道，他们之间的对话，跨越的不仅仅是孩子与成人之间心智的鸿沟；横亘在他们之间的是几个世纪，是许多代人的屏障。对他的儿子来说，现在和将来，那些死去的化学家和数学家必定会以当代作恶者的形象出现——是上帝领地的掠夺者和财产的窃贼；对他的儿子来说，现在和将来，发明家和戴着眼镜、戴着学位帽的教授们将是贪婪、愚蠢的酋长，他们策划对天堂发动战争，就像一个部落策划进攻其对手一样。这些人过去是、将来也必定是他眼中的“恶人”，是黄金时代的毁灭者；他的人生和世界观既然如此，他又怎能将对天堂的战争描绘成纯粹出于本能、无意识的呢？
 
 ===Original===
 "Why not?" the child persisted, repeating the question when his father stroked his head absently.
@@ -77,13 +81,16 @@ The boy, interested, demanded more of Pandora and the horrible creatures. "Is it
 "No," Theodore told him, "you wouldn’t have killed them.﻿ ﻿… One of them said the same thing to me﻿—one of the wicked ones. He said we should have stamped out the race of them. Afterwards I knew he was right, but at the time I didn’t understand. I couldn’t. I heard what he said, but the words had no real meaning for me."
 
 ===Chinese===
-"为什么不能？"孩子坚持问，当父亲心不在焉地抚摸他的头时，他又重复了这个问题。
-"因为……他们不了解自己。如果他们了解自己和自己的激情，他们就会明白为什么知识被禁止了。"
-"是的，"孩子含糊地说——然后转到了他感兴趣的事情上。
-"为什么其他人没有让他们理解？你和其他好人？"
-"因为，"西奥多说，"我们自己也不理解。那是我们其余人的错误——罪过。我们不寻求知识，但我们接受了他人知识的果实并吃掉了。"（他无意中使用了熟悉的遗传比喻。）
-"我会杀了他们，"他的儿子坚定地宣称。"每一个。我会告诉他们停止，如果他们不停，我就杀了他们。把他们扔进河里——或者用石头砸他们直到他们死。那就是我会做的。"
-"不，"西奥多告诉他，"你不会杀他们。……他们中的一个人也对我说过同样的话——一个坏人。他说我们应该消灭他们那个种族。后来我知道他是对的，但当时我不理解。我无法理解。我听到了他说的话，但那些话对我来说没有真正的意义。"
+
+“为什么不能？”孩子坚持问，当父亲心不在焉地抚摸他的头时，他又重复了这个问题。
+“因为……他们不了解自己。如果他们了解自己和自己的激情，他们就会明白为什么知识被禁止了。”
+“是的，”孩子含糊地说——然后转到了他感兴趣的事情上。
+“为什么其他人没有让他们理解？你和其他好人？”
+“因为，”西奥多说，“我们自己也不理解。那是我们其余人的错误——罪过。我们不寻求知识，但我们接受了他人知识的果实并吃掉了。”
+
+（他无意中使用了熟悉的遗传比喻。）
+“我会杀了他们，”他的儿子坚定地宣称。“每一个。我会告诉他们停止，如果他们不停，我就杀了他们。把他们扔进河里——或者用石头砸他们直到他们死。那就是我会做的。”
+“不，”西奥多告诉他，“你不会杀他们。……他们中的一个人也对我说过同样的话——一个坏人。他说我们应该消灭他们那个种族。后来我知道他是对的，但当时我不理解。我无法理解。我听到了他说的话，但那些话对我来说没有真正的意义。”
 
 ===Original===
 He saw something that was almost contempt in his son’s eyes and took the grubby face between his hands.
@@ -92,10 +99,11 @@ He stroked the grubby face as he released it.
 "That’s the Law, son; and all that matters you’ll learn that way. That way and no other﻿—just as we did."
 
 ===Chinese===
+
 他在儿子眼中看到了几乎是轻蔑的神情，把那张脏兮兮的脸捧在手里。
-"那个坏人——也是个非常聪明的人——告诉了我一些对你我同样真实的话；他说我们除了通过自己的经历，永远无法真正了解任何事情。我可以告诉你太阳是温暖的，水是冰冷的，但如果你从未感受过太阳的温暖或水的冰冷，你就不会明白我的意思。我们的情况就是这样；总是有少数人明白，知识是一团火焰，最终会灼伤我们——但我们其余人，直到被灼伤之后，才能尝试拯救自己。"
+“那个坏人——也是个非常聪明的人——告诉了我一些对你我同样真实的话；他说我们除了通过自己的经历，永远无法真正了解任何事情。我可以告诉你太阳是温暖的，水是冰冷的，但如果你从未感受过太阳的温暖或水的冰冷，你就不会明白我的意思。我们的情况就是这样；总是有少数人明白，知识是一团火焰，最终会灼伤我们——但我们其余人，直到被灼伤之后，才能尝试拯救自己。”
 他抚摸着那张脏兮兮的脸，然后松开了手。
-"这就是法则，儿子；所有重要的事情，你都会通过这种方式学会。只有这种方式，别无其他——就像我们曾经那样。"
+“这就是法则，儿子；所有重要的事情，你都会通过这种方式学会。只有这种方式，别无其他——就像我们曾经那样。”
 
 ===Original===
 ---
@@ -115,7 +123,8 @@ The process, the odd transformation, would be simple as it was inevitable. It wa
 Given time and black ignorance of mechanics and science, and the engineer would be promoted to a giant or demigod; who, by virtue of a strength that was more than human, dammed rivers, drained bogs and pierced mountains. "As it was in the beginning, is now and ever shall be"﻿—and always in the past there had been giants. Titans﻿—and Hercules, removing mighty obstacles and cleansing the stables of Augeas. He came to understand that all wonders were facts misinterpreted and that (given time and ignorance) a post-office underling, tapping out his Morse code, might be seen as a genie or an Oberon﻿—the absolute master of obedient sprites who could lay their girdles round the earth; and he pictured a college-bred, sober-suited Hercules planning his Labours in the office of a limited company﻿—jotting down figures, estimating costs and scanning the reports of geologists. Figures and reports, like his tunnels and dams, would pass into the limbo of science forgotten and forbidden, but the memory of his labours, his defiance of brute nature, would live on as the story of a demigod; and the childhood that was barbarism would explain his achievements by a giant strength that could tear down trees and move mountains.
 
 ===Chinese===
-只要有时间，加上对机械和科学的完全无知，工程师就会被提升为巨人或半神；凭借超越人类的力量，他们堵塞河流、排干沼泽、穿透山脉。"太初如何，今亦如何，永世不渝"——而在过去，总有巨人存在。泰坦——还有赫拉克勒斯，移除巨大的障碍，清洗奥吉亚斯的牛圈。他逐渐明白，所有奇迹都是被误解的事实，而（只要有时间和无知）一个邮局的小职员，敲击着他的摩尔斯电码，可能会被视为精灵或奥伯龙——服从的精灵们的绝对主宰，他们能将腰带绕地球一周；他想象一个受过大学教育、穿着朴素西装的赫拉克勒斯在一家有限公司的办公室里策划他的功业——记下数字，估算成本，阅读地质学家的报告。数字和报告，就像他的隧道和水坝一样，将被遗忘和禁止，进入科学的虚无领域，但他功业的记忆，他对自然暴力的反抗，将以半神的故事流传下去；而那个处于野蛮时代的童年，将用能拔起树木、移动山岳的巨大力量来解释他的成就。
+
+只要有时间，加上对机械和科学的完全无知，工程师就会被提升为巨人或半神；凭借超越人类的力量，他们堵塞河流、排干沼泽、穿透山脉。“太初如何，今亦如何，永世不渝”——而在过去，总有巨人存在。泰坦——还有赫拉克勒斯，移除巨大的障碍，清洗奥吉亚斯的牛圈。他逐渐明白，所有奇迹都是被误解的事实，而（只要有时间和无知）一个邮局的小职员，敲击着他的摩尔斯电码，可能会被视为精灵或奥伯龙——服从的精灵们的绝对主宰，他们能将腰带绕地球一周；他想象一个受过大学教育、穿着朴素西装的赫拉克勒斯在一家有限公司的办公室里策划他的功业——记下数字，估算成本，阅读地质学家的报告。数字和报告，就像他的隧道和水坝一样，将被遗忘和禁止，进入科学的虚无领域，但他功业的记忆，他对蛮荒自然的抗争，将以半神的故事流传下去；而那个处于野蛮时代的童年，将用能拔起树木、移动山岳的巨大力量来解释他的成就。
 
 ===Original===
 The idea took fast root and grew in him﻿—the idea of a world that, time and again, had returned to the helplessness of childhood. He saw science as the burden that, time and again, the race found intolerable; as Dead-Sea fruit that turned to ashes in the mouth, as riches that humanity strove for, attained and renounced﻿—renounced because it dared not keep them. In his hours of dreaming he made fairies and demigods out of dapper little sedentary persons, the senders of forgotten telegrams, with forgotten engines﻿—motorcars and aeroplanes﻿—at their insignificant command; and once, in the night, when Ada snored beside him, he asked himself if Lucifer, Son of the Morning﻿—Lucifer who strove with his God and was worsted﻿—were more, in his beginnings, than a scientist intent on his work? A chemist, a spectacled professor, resplendent only in degrees and learning? An Archfiend of Knowledge who had sinned against God in the secret places of a laboratory and not upon the shining plains of Heaven? And whom ignorance and time had glorified into the Tempter, the Evil One﻿—setting him magnificently in the flaming Hell which he and his like, by their skill and patience, had created and let loose upon man?﻿ ﻿… This, at least, was certain; that in years to come and under other names, his children’s children would retell the story of Lucifer, Son of the Morning; the Enemy of Man who was flung out of Heaven because, in his overweening vanity, he encroached on the power of a God.
@@ -128,5 +137,6 @@ It was the new world that taught him that man invents nothing, is incapable of p
 So, at least, his children taught him to believe.
 
 ===Chinese===
-正是这个新世界教会了他，人类不会发明任何东西，不具备纯粹的创造力；那些看起来最狂野、最奇特的想象，不过是无效而扭曲的尝试，试图记录下一段半遗忘的经历。那些曾经看似预言的东西，他现在看是记忆；世界末日，当天堂燃烧，人们呼唤岩石来遮盖自己时，在它属于未来之前，它首先属于过去。只有那些曾将这些恐怖视为现实的民族，才可能预见到它的恐怖；一个因对征服天空和从天而降的灾难的模糊种族记忆而困扰的民族。……
+
+正是这个新世界教会了他，人类不会发明任何东西，不具备纯粹的创造力；那些看起来最狂野、最奇特的想象，不过是无效而扭曲的尝试，试图记录下一段半遗忘的经历。那些曾经看似预言的东西，他现在看作是记忆；世界末日，当天穹燃烧，人们呼唤岩石来遮盖自己时，在它属于未来之前，它首先属于过去。只有那些曾将这些恐怖视为现实的民族，才可能预见到它的恐怖；一个因对征服天空和从天而降的灾难的模糊种族记忆而困扰的民族。……
 至少，他的孩子们是这样教他相信的。

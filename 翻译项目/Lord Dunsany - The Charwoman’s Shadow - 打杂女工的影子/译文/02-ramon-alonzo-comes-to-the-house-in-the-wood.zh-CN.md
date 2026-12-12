@@ -132,7 +132,7 @@ And he spoke swiftly past his mention of Ramon Alonzo’s grandfather, lest his 
 “I also have followed the pursuit of happiness, studying all those methods that are most in use amongst men, as well as some that are hidden from them; and most of these methods are vain, leaving few that are worthy of the investigation of one holding the rank that I now hold amongst wizards. Of these few that have stood the test of my most laborious analysis is this one that I owe to the researches of your grandfather, and which, seeing how few are the ways of attaining happiness, is certainly among the four great branches of learning. Who knows these four great studies hath four different ways of approach to the goal of mankind, and hath that might that is to be got by complete wisdom alone. For this cause I give great honour to your grandfather, and extol his name, and bless it by means of spells, and in my estimation place it high amongst the names of those whose learning has lightened the world. Alas that his studies gave him no time for that last erudition which could have ensured his survival to these days and beyond them.”
 
 ===Chinese===
-“只怕我的祖父，”年轻人自谦地说，“本不大配得上与一位哲人交谈，正如我常听人说起的，他不曾有足够的闲暇用于治学。
+“只怕我的祖父，”年轻人自谦地说，“本不大配得上与一位哲人交谈，正如我常听人说起的，他不曾有足够的闲暇用于治学。”
 
 “你的祖父，”大师答道，“是一位极伟大的哲人。他不但寻得了通往幸福之路，而且是那条路上最孜孜不倦的探行人，直教谁也不能怀疑他熟识路上的每一处转折；因为他能从野猪拱食的田里一路追踪它们直到森林，知道它们会去哪几块田、会在哪个时辰离开；他能在猎犬围猎之际给它们助威鼓劲，哪怕一道穿过水洼泽地；嗅迹断了、犬们的机变施展尽了，他仍有法子领着它们前行；他就这样把它们带到一头又一头野猪跟前，用操演娴熟的长矛突刺结果了猎物，取下那獠牙森然的头颅——那便是他的幸福；他于此道钻研得如此精深，几乎从不曾失手。
 

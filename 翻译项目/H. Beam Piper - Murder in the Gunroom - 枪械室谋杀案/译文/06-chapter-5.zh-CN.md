@@ -76,7 +76,7 @@ As Rand went toward the rear, a young man rose from one of the chairs, laid asid
 There was a whole table devoted to Colts. No spurious Whitneyville Walkers; after all, a dealer can sell just so many of such top-drawer rarities before the finger of suspicion begins leveling itself in his direction, and Arnold Rivers had long ago passed that point. There were several of the commoner percussion models, however, with lovely, perfect bluing that was considerably darker than that applied at the Colt factory during the ’fifties and ’sixties of the last century. The silver plating on backstraps and trigger-guards was perfect, too, but the naval-battle and stagecoach-holdup engravings on the cylinders were far from clear﻿—in one case, completely obliterated. The cylinder of one 1851 Navy bore serial numbers that looked as though they had been altered to conform to the numbers on other parts of the weapon. Many of the Colts, however, were entirely correct, and all were in reasonably good condition.
 
 ===Chinese===
-有一整张桌子专门陈列柯尔特。没有假冒的惠特尼维尔沃克（Whitneyville Walker）；毕竟，这种顶级行情的稀罕货，一个商人卖出那么几件，怀疑的手指就该开始指到他身上了，而阿诺德·里弗斯早在多年前就越过了那道坎。不过，桌上倒有几支较常见的火帽击发型，一身漂亮完好的烤蓝，比上世纪五六十年代柯尔特工厂所上的原蓝深了不少。握把背板和扳机护圈上的镀银也毫无瑕疵，只是转轮上那些海战和劫驿车的雕纹远算不得清晰——有一支干脆磨蚀殆尽。一支 1851 型海军转轮枪的转轮上，编号瞧着像是被动过，改得与枪身其他部件的编号对上了榫。话虽如此，这批柯尔特多数件件原装真确，且品相都还过得去。
+有一整张桌子专门陈列柯尔特。没有假冒的惠特尼维尔·沃克（Whitneyville Walker）；毕竟，这种顶级行情的稀罕货，一个商人卖出那么几件，怀疑的手指就该开始指到他身上了，而阿诺德·里弗斯早在多年前就越过了那道坎。不过，桌上倒有几支较常见的火帽击发型，一身漂亮完好的烤蓝，比上世纪五六十年代柯尔特工厂所上的原蓝深了不少。握把背板和扳机护圈上的镀银也毫无瑕疵，只是转轮上那些海战和劫驿车的雕纹远算不得清晰——有一支干脆磨蚀殆尽。一支 1851 型海军转轮枪的转轮上，编号瞧着像是被动过，改得与枪身其他部件的编号对上了榫。话虽如此，这批柯尔特多数件件原装真确，且品相都还过得去。
 
 ===Original===
 Rand saw something that interested him, and picked it up.

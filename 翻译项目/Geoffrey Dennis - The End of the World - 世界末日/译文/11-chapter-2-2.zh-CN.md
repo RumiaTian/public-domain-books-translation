@@ -66,15 +66,14 @@ A Castilla y á Leon
 though that new world turned out to be only America, he had discovered it in mistake for Paradise; which he thought lay eastward of India, for which he set sail ere it should be too late. Martin Luther hurried also, to finish his Bible in time. For a while again every comet, every least change in the constellations, was taken for a sign of the approaching day. Though with dwindling force, and dwindling effects on life and conduct, the belief, like its dated variant, persisted as a wide and serious one through two or three centuries more. As late as the last it enabled Juliana﻿—the von Krüdener﻿—to bedevil Tsar Alexander as he sobbed in her arms, and to inspire his Unholy Alliance.
 
 ===Chinese===
+
 我们的宗教就是在这样的日子里发端的。弥赛亚之灾，一个音节也不曾缺少。对大地迅疾审判的期待，从摇篮时代起就充满了基督教。
 
 那种期待的一种特殊形式是千禧年式的；当日历戳穿了它，对终结早临的更普遍的预想也随之委顿。到中世纪末叶，这些预想——始终与数字预言并肩——又稍见复兴。当
 
-A Castilla y á Leon
+A Castilla y á Leon（致卡斯蒂利亚与莱昂，）
 
-　　　　Nuevo mondo dió **Colon**，
-（卡斯蒂利亚和莱昂，
-　　　　**科隆**奉上新世界。）
+　　　　Nuevo mondo dió **Colon**，（**科隆**奉上新世界，）
 
 ——尽管那个新世界后来查明只是美洲，哥伦布发现它，原是错把它当作了乐园；他以为乐园位于印度以东，为赶在为时太晚之前，扬帆寻它而去。马丁·路德也加紧赶工，为的是及时译完他的圣经。有一阵子，每一颗彗星、星座里最细微的一点变动，又都被当作那日子临近的记号。这信念虽然声势日衰，对生活与行为的效力日减，却像它那标了日期的孪生变种一样，又作为一股广泛而严肃的信念，多延续了三两个世纪。迟至上一个世纪，它还使得朱莉安娜——那位冯·克吕德纳（von Krüdener）——在沙皇亚历山大伏在她怀中啜泣时蛊惑了他，并启迪出他那「不神圣同盟」。
 

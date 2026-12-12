@@ -51,4 +51,4 @@ Ere thy lovely kingdom bring the day!
 我们才不再呻吟、劬劳、昏厥、祷告，
 你可爱的国度才迎来那日！
 
-一八四二年。
+1842.

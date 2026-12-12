@@ -172,8 +172,6 @@ Harkaman depressed a button in front of him. “What I said; dictatorship, with 
 
 「企业国家（Corporate State），古地球前原子纪元第一世纪的老玩意儿。驼鹿本尼（Benny the Moose）那一套，」哈卡曼说。「咱们全体下去，同他们当面谈谈。」
 
----
-
 ===Original===
 
 When they were sure that the public had been warned to make no resistance, the *Nemesis* went down to two miles, bulking over the center of the city. The buildings were low by the standards of a contragravity-using people, the highest barely a thousand feet and few over five hundred, and they were more closely set than Sword-Worlders were accustomed to, with broad roadways between. In several places there were queer arrangements of crossed roadways, apparently leading nowhere. Harkaman laughed when he saw them.
@@ -270,8 +268,6 @@ Harkaman snorted impolitely. Evidently he’d seen economic systems like that be
 
 「是吗？这个嘛，你们有两艘大型飞船、六艘小型艇。你们有核武器，这颗行星上谁都没有的东西。你们有反重力，在这里它几乎只是个传说。而另一方面，我们有一百五十万地面部队、喷气式飞机、装甲车辆和化学武器。只要你们肯承担进攻斯托尔戈兰之举，我们就把这支武力全部交由你们调遣；达格罗将军将依你们的指令统率他们。我们唯一的请求是：等你们把斯托尔戈兰的藏金装上舰船之后，让我们的部队留在那里，占有那个国家。」
 
----
-
 ===Original===
 
 That was all there was to that meeting. There was a second one; only Trask, Harkaman and Sir Paytrik Morland represented the Space Vikings, and the Eglonsby government was represented by President Pedrosan and General Dagró. They met more intimately, in a smaller and more luxurious room in the same building.
@@ -332,8 +328,6 @@ That was all there was to that meeting. There was a second one; only Trask, Hark
 
 「我们还会宣布，贡金中一大部分将以军事装备抵充，」达格罗补充道。「这样就能解释，我们的大炮和坦克为什么正在装上贵方的反重力车辆。」
 
----
-
 ===Original===
 
 When the Stolgonian embassy was seized by the Space Vikings, the ambassador asked to be taken at once to their leader. He had a proposition: If the Space Vikings would completely disable the army of Eglonsby and admit Stolgonian troops when they were ready to leave, the invaders would bring with them ten thousand kilos of gold. Trask affected to be very hospitable to the offer.
@@ -357,8 +351,6 @@ The four seaports from whence the Stolgonian invasion of Eglonsby was to have be
 对斯托尔戈兰的进攻，在他们抵达埃格隆斯比上空后的第五天清晨打响。破晓之前，六艘舰载艇出击，绕着行星的弧面兜了一个大圈，从北面突入，三处藏金库每处两艘。雷达终究还是发现了它们，但为时已晚，来不及组织任何有效的抵抗。三处金库中有两处甚至一枪未发便告易手；到上午过半，三处都已炸开，金条和铸币正被往外搬运。
 
 斯托尔戈兰原定用来发起入侵埃格隆斯比的那四座海港，被核轰炸「清除」了。「清除」是个体面的字眼，特拉斯克想；这个词里听不到爆心四周那些尚存一息者——断肢的、烧灼的、失明的——的惨叫的半点回声。*「复仇女神号」*与*「太空天罚号」*以登陆艇和两舰本阵，把埃格隆斯比的部队送上了斯托尔戈诺波利斯（Stolgonopolis）。当那些人伴随惯常的种种暴行洗劫该城时，太空维京人正把黄金和其余一切价值超乎寻常的物件装上飞船。
-
----
 
 ===Original===
 

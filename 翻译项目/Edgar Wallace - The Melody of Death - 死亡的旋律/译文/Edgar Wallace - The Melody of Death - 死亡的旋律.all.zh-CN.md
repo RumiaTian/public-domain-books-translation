@@ -232,7 +232,7 @@ George Wallis picked up the blowpipe and addressed himself again to the safe doo
 
 「既然，」他说，「我是住手还是接着干，结果毫无分别——您若是法律与秩序的代表，我不妨接着干；您若不是那两样可敬、可贵又不可或缺之品质的代表，我说不定还能跟您合伙保下一半赃物。」
 
-「全数奉送。」那人厉声道，「我不打算分你们盗窃的赃款，我只想知道你们是怎么干的——仅此而已。」
+「你们尽可全数留下。」那人厉声道，「我不打算分你们盗窃的赃款，我只想知道你们是怎么干的——仅此而已。」
 
 「包您学到手，」窃贼中声名最著的乔治·沃利斯说，「而且是在行家手里学——这一点请您相信。」
 
@@ -392,7 +392,7 @@ Yet as he looked around it was not the murky clouds banking up over Banstead tha
 
 「是吗？」他问着，抹了抹额头。
 
-可他环顾四周时，抓住他眼睛的并不是班斯特德上空越积越厚的阴云，而是这挤挤挨挨的一大群男男女女，是那些高声颂扬「老字号」信誉与招牌的鲜艳广告牌，是山坡上的一排排棚摊，是为某家威士忌做广告而竖起的一长列帆布围屏，是赛道对面那些看似单薄薄弱的看台——这浩浩荡荡、数不清的人潮里那股喧嚣、鼎沸与生气，让六月里的雷雨这类小事显得无足轻重。
+可他环顾四周时，抓住他眼睛的并不是班斯特德上空越积越厚的阴云，而是这挤挤挨挨的一大群男男女女，是那些高声颂扬「老字号」信誉与招牌的鲜艳广告牌，是山坡上的一排排棚摊，是为某家威士忌做广告而竖起的一长列帆布围屏，是赛道对面那些看似单薄的看台——这浩浩荡荡、数不清的人潮里那股喧嚣、鼎沸与生气，让六月里的雷雨这类小事显得无足轻重。
 
 ===Original===
 "If you only knew how the low brows are pitying you," said Leslie Frankfort, with good-natured annoyance, "you would not be posing for a picture of 'The Ruined Gambler.' My dear chap, you look for all the world, sitting up here with your long, ugly mug adroop, like a model for the coloured plate to be issued with the Christmas Number of the *Anti-Gambling Gazette*. I suppose they have a gazette."
@@ -1454,7 +1454,7 @@ There was much that Mrs. Cathcart could have said, but with a belated wisdom she
 
 卡思卡特夫人本有许多话可说，但她总算来了点迟到的明智，忍着直到门在女儿身后关上。随后，尽管夜深，她还是叫来厨子，铁青着脸预备享受半个钟头的快意——那道法式酥盒实在做得糟透了。
 
-## IV The “Melody in F” / IV 《F大调旋律》
+## IV The “Melody in F” / 四　《F大调旋律》
 
 ===Original===
 Gilbert Standerton was dressing slowly before his glass when Leslie was announced. That individual was radiant and beautiful to behold as became the best man at the wedding of an old friend.
@@ -1466,7 +1466,7 @@ He came into the room, deposited his silk hat carefully upon a chair, and sat on
 ===Chinese===
 仆人通报莱斯利到了时，吉尔伯特·斯坦德顿正对着穿衣镜慢条斯理地着装。这位仁兄容光焕发、仪表堂堂，正是老朋友婚礼上的伴郎该有的模样。
 
-莱斯利·弗兰克福特属于那种幸运儿：既有合意的营生，又坐享私人进项。他是伦敦城里一家大证券经纪行的初级合伙人，这家商行只做金融界的金边市场。他与吉尔伯特同好古典音乐，正是这条纽带最早把两人拉到了一起。
+莱斯利·弗兰克福特属于那种幸运儿：既有合意的营生，又坐享私人进项。他是伦敦金融城里一家大证券经纪行的初级合伙人，这家商行只做金融界的金边市场。他与吉尔伯特同好古典音乐，正是这条纽带最早把两人拉到了一起。
 
 他走进房间，把大礼帽小心地搁在椅子上，坐到床沿上，对准新郎官评头论足地提起建议来。
 
@@ -1484,17 +1484,18 @@ The other nodded.
 “Very,” said Gilbert absently.
 
 ===Chinese===
-“对了，”他突然说，“昨天我看见你那位老头儿了。”
+
+「对了，」他突然说，「昨天我看见你那位老头儿了。」
 
 吉尔伯特回过头来。
 
-“你是说斯普林斯（Springs），那位乐师？”
+「你是说斯普林斯（Springs），那位乐师？」
 
 对方点了点头。
 
-“他在剧院门口给排队的人拉琴取乐——位挺好的老先生。”
+「他在剧院门口给排队的人拉琴取乐——一位挺好的老先生。」
 
-“是挺好。”吉尔伯特心不在焉地说。
+「是挺好。」吉尔伯特心不在焉地说。
 
 ===Original===
 He paused in his dressing, took up a letter from the table, and handed it to the other.
@@ -1510,17 +1511,18 @@ The young man opened the envelope and extracted the pink slip. He looked at the 
 “One hundred pounds,” he said. “Good Lord! That won’t pay the upkeep of your car for a quarter. I suppose you told Mrs. Cathcart?”
 
 ===Chinese===
+
 他停下穿衣的手，从桌上拿起一封信，递给对方。
 
-“要我读吗？”莱斯利问。
+「要我读吗？」莱斯利问。
 
 吉尔伯特点了点头。
 
-“其实没什么可读的，”他说，“这是我叔叔的结婚礼物。”
+「其实没什么可读的，」他说，「这是我叔叔的结婚礼物。」
 
 年轻人拆开信封，抽出那张粉色单据。他看了看数额，打了个呼哨。
 
-“一百镑。”他说，“老天爷！这都不够你那辆车一个季度的开销。想必你告诉过卡思卡特夫人（Mrs. Cathcart）了吧？”
+「一百镑。」他说，「老天爷！这都不够你那辆车一个季度的开销。想必你告诉过卡思卡特夫人（Mrs. Cathcart）了吧？」
 
 ===Original===
 Gilbert shook his head.
@@ -1534,15 +1536,16 @@ Gilbert shook his head.
 “You’ll never bring your tastes below a couple of thousand, you’ll never raise your income above six hundred—plus your Foreign Office job, that’s only another six hundred.”
 
 ===Chinese===
+
 吉尔伯特摇了摇头。
 
-“没有，”他简短地说，“本打算告诉她，可还没告诉。莱斯利，我心里完全相信，我们是冤枉她了。她一直把金钱的事说得那样斩钉截铁。再说，我到底不是个叫花子。”他微笑着说。
+「没有，」他简短地说，「本打算告诉她，可还没告诉。莱斯利，我心里完全相信，我们是冤枉她了。她一直把金钱的事说得那样斩钉截铁。再说，我到底不是个叫花子。」他微笑着说。
 
-“你比叫花子还惨。”莱斯利一本正经地说，“年入六百镑的人，是我所知道的最惨的一种叫花子。”
+「你比叫花子还惨。」莱斯利一本正经地说，「年入六百镑的人，是我所知道的最惨的一种叫花子。」
 
-“此话怎讲？”
+「此话怎讲？」
 
-“你的品位永远降不到两千镑以下，你的进项却永远涨不到六百镑以上——加上外交部（Foreign Office）那份差事，也不过再添六百。”
+「你的品位永远降不到两千镑以下，你的进项却永远涨不到六百镑以上——加上外交部（Foreign Office）那份差事，也不过再添六百。」
 
 ===Original===
 “Work,” said the other.
@@ -1556,15 +1559,16 @@ Leslie shook his head vigorously.
 “I’ve never made a penny in my life,” he confessed with some enjoyment. “No, I have got some very stout, unimaginative senior partners who do all the moneymaking. I merely take dividends at various periods of the year. But then I was in luck. What is your money, by the way?”
 
 ===Chinese===
-“还可以工作嘛。”对方说。
 
-“工作！”对方嗤之以鼻，“钱不是靠工作挣来的。钱靠的是算计，是压过别人一头。你心肠太软，挣不了钱，我的儿。”
+「还可以工作嘛。」对方说。
 
-“你好像就挣到了钱。”吉尔伯特微微一笑。
+「工作！」对方嗤之以鼻，「钱不是靠工作挣来的。钱靠的是算计，是压过别人一头。你心肠太软，挣不了钱，我的孩子。」
+
+「你好像就挣到了钱。」吉尔伯特微微一笑。
 
 莱斯利使劲摇头。
 
-“我这辈子一个子儿都没挣过。”他坦白得还挺享受，“不，我有几位非常结实、毫无想象力的资深合伙人，赚钱的活儿全归他们。我不过一年里分几回红利罢了。可我这叫走运。对了，你那笔钱是怎么回事？”
+「我这辈子一个子儿都没挣过。」他坦白得还挺享受，「不，我有几位非常结实、毫无想象力的资深合伙人，赚钱的活儿全归他们。我不过一年里分几回红利罢了。可我这叫走运。对了，你那笔钱是怎么回事？」
 
 ===Original===
 Gilbert was in the act of tying his cravat. He looked up with a little frown.
@@ -1582,19 +1586,20 @@ Leslie whistled.
 “Well, I hope, old son, that you’re well insured.”
 
 ===Chinese===
+
 吉尔伯特正打着领结。他微微皱眉，抬起头来。
 
-“你指什么？”他问。
+「你指什么？」他问。
 
-“我是说，它是证券形式的吗——你死后还继续有吗？”
+「我是说，它是证券形式的吗——你死后还继续有吗？」
 
 那缕愁云仍锁在吉尔伯特的眉间。
 
-“不，”他简短地说，“我死后，那份产业每年带来的还不足一百五十镑。我享有的只是这份产业的终身受益权。”
+「不，」他简短地说，「我死后，那份产业每年带来的还不足一百五十镑。我享有的只是这份产业的终身受益权。」
 
 莱斯利打了个呼哨。
 
-“那么，老伙计，我只希望你保险买得足足的。”
+「那么，老伙计，我只希望你保险买得足足的。」
 
 ===Original===
 The other man made no attempt to interrupt as Leslie, arguing with great fluency and skill on the duties and responsibilities of heads of families, delivered himself of his views on insurance and upon the uninsured.
@@ -1608,15 +1613,16 @@ He stopped suddenly. He had caught a reflection of Gilbert’s face in the glass
 “Oh, it’s nothing—nothing, Leslie,” said Gilbert.
 
 ===Chinese===
+
 莱斯利就一家之长的义务与责任滔滔雄辩、头头是道，把他对保险以及对不买保险之人的见解倾囊倒出，对方一次也没有打断他。
 
-“有些家伙就是这么不顾将来，”他说，“我认识一个人——”
+「有些家伙就是这么不顾将来，」他说，「我认识一个人——」
 
 他突然住了口。他从镜子里瞥见了吉尔伯特的脸。那张脸枯槁扭曲，像是一个承受着死亡剧痛的人。莱斯利腾地站了起来。
 
-“你到底怎么了，亲爱的？”他喊道，走到对方面前，把手搭上他的肩头。
+「你到底怎么了，亲爱的？」他喊道，走到对方面前，把手搭上他的肩头。
 
-“哦，没什么——没什么，莱斯利。”吉尔伯特说。
+「哦，没什么——没什么，莱斯利。」吉尔伯特说。
 
 ===Original===
 He passed his hand before his eyes as though to wipe away some ugly vision.
@@ -1634,17 +1640,18 @@ He stood looking thoughtfully at the other, his hands thrust into his pockets.
 Leslie laughed.
 
 ===Chinese===
+
 他抬手在眼前抹了一把，仿佛要拂去某个狰狞的幻象。
 
-“恐怕我这个人一直太不知检点了。你也知道，我把叔叔的钱指望得太狠了。我早该买保险的。”
+「恐怕我这个人一直太不知检点了。你也知道，我把叔叔的钱指望得太狠了。我早该买保险的。」
 
-“你该不会在为这个发愁吧？”对方愕然问。
+「你该不会在为这个发愁吧？」对方愕然问。
 
-“是有几分愁。”吉尔伯特郁郁地说，“谁知道呢，你说是不是——”
+「是有几分愁。」吉尔伯特郁郁地说，「谁知道呢，你说是不是——」
 
 他站在那儿，双手插兜，若有所思地望着对方。
 
-“这婚礼要是推迟了才好！”
+「这婚礼要是推迟了才好！」
 
 莱斯利笑了。
 
@@ -1660,15 +1667,16 @@ He saw the soft look that came into Gilbert’s eyes, and felt satisfied with hi
 “Yes, there is that,” said Gilbert Standerton softly. “I forgot all my blessings. God bless her!” he said under his breath.
 
 ===Chinese===
-“你也早该结婚了。”他说，“瞧你这副神经兮兮的蠢样。”
+
+「你也早该结婚了。」他说，「瞧你这副神经兮兮的蠢样。」
 
 他看了看表。
 
-“你最好抓紧点，不然新娘子可要跑了。再说，今天可不是愁眉苦脸的日子；这是一生中千载难逢的日子，我的朋友。”
+「你最好抓紧点，不然新娘子可要跑了。再说，今天可不是愁眉苦脸的日子；这是一生中千载难逢的日子，我的朋友。」
 
 他看见吉尔伯特眼里浮起一抹温柔，对自己的工作成果颇感满意。
 
-“是啊，倒也是。”吉尔伯特·斯坦德顿柔声说，“我把自己的福气全忘了。上帝保佑她！”他低声说。
+「是啊，倒也是。」吉尔伯特·斯坦德顿柔声说，「我把自己的福气全忘了。上帝保佑她！」他低声说。
 
 ===Original===
 As they were leaving the house, Gilbert asked—
@@ -1686,17 +1694,18 @@ As they were leaving the house, Gilbert asked—
 Leslie realised that he had asked an embarrassing question and changed the subject.
 
 ===Chinese===
+
 两人正要出门时，吉尔伯特问——
 
-“出席宾客的名单，你手头有吧？”
+「出席宾客的名单，你手头有吧？」
 
-“有，”对方说，“卡思卡特夫人办事最是尽心。”
+「有，」对方说，「卡思卡特夫人办事最是尽心。」
 
-“巴克利-西摩医生（Dr. Barclay-Seymour）会去吗？”对方随口问。
+「巴克利-西摩医生（Dr. Barclay-Seymour）会去吗？」对方随口问。
 
-“巴克利-西摩——不，他去不了。”莱斯利答道，“就是利兹那位老兄，对吧？他昨晚就从伦敦北上了。对了，外头传你前天夜里离家出走，是怎么回事？”
+「巴克利-西摩——不，他去不了。」莱斯利答道，「就是利兹那位老兄，对吧？他昨晚就从伦敦北上了。对了，外头传你前天晚上半途溜走，是怎么回事？」
 
-“有个要紧的约会。”吉尔伯特急忙说，“我得见一个人；实在不便推掉——”
+「有个要紧的约会。」吉尔伯特急忙说，「我得见一个人；实在不便推掉——」
 
 莱斯利意识到自己问了个让人难堪的问题，便转了话头。
 
@@ -1708,9 +1717,10 @@ Leslie realised that he had asked an embarrassing question and changed the subje
 On the way to the church he reviewed all the troubles that were besetting him and faced them squarely. Perhaps it would not be as bad as he thought. He was ever prone to take an exaggerated and a worrying view of troubles. He had anticipated dangers, and time and time again his fears had been groundless. He had lived too long alone. A man ought to be married before he was thirty-two. That was his age. He had become cranky. He found consolation in uncomplimentary analysis till the church was reached.
 
 ===Chinese===
-“对了，”他说，“钱的事，我看你们小两口安顿下来之前，先别跟卡思卡特夫人提。”
 
-“我不会提的。”吉尔伯特沉着脸说。
+「对了，」他说，「钱的事，我看你们小两口安顿下来之前，先别跟卡思卡特夫人提。」
+
+「我不会提的。」吉尔伯特沉着脸说。
 
 去教堂的路上，他把缠身的种种烦恼一一过了一遍，正面直视它们。也许事情没有他想的那样糟。他就是有这么个毛病，总把烦恼往大处看、往坏处想。他预想过种种凶险，而他的恐惧一次次都落了空。他独身太久了。男人三十二岁前就该成家。三十二，正是他现在的年纪。他都变得古怪了。他一路靠这种不留情面的自我剖析聊以自慰，直到教堂在望。
 
@@ -1738,17 +1748,18 @@ They were in the drawing-room after the breakfast.
 “Am I?” said Gilbert.
 
 ===Chinese===
+
 他又回到了宅子里，坐在摆满鲜花的婚宴桌前，恍恍惚惚地听着一场场致辞，听着每位发言者说到妙处时爆出的哄堂大笑：转眼他自己站了起来，谈笑自若，毫不费力，可他说了些什么，人们为什么鼓掌，为什么微笑，他一概说不上来。
 
 宴席间，他曾低头看身边那张清秀的脸，迎上她那双庄重的眼睛——今天看来，比他以往见过的任何时候都少了几分惊惧。他摸索到她的手，把它握在自己手里，那只手凉凉的，毫无回应。……
 
-“一段好致辞。”莱斯利说。
+「一段好致辞。」莱斯利说。
 
 婚宴之后，他们都在客厅里。
 
-“你活脱脱一位演说家。”
+「你活脱脱一位演说家。」
 
-“是吗？”吉尔伯特说。
+「是吗？」吉尔伯特说。
 
 ===Original===
 He was beginning to wake again. The drawing-room was real, these people were real, the jokes, the badinage, and the wit which flew from tongue to tongue—all these things were of a life he knew.
@@ -1756,11 +1767,10 @@ He was beginning to wake again. The drawing-room was real, these people were rea
 “Whew!” He wiped his forehead and breathed a deep sigh. He felt like a man who had regained consciousness after an anaesthetic that did not quite take effect. A painless and a beautiful experience, but of another world, and it was not he, so he told himself, who had knelt at the altar rail.
 
 ===Chinese===
+
 他开始重新醒过来。客厅是真的，这些人是真的，那些玩笑、打趣、唇枪舌剑间飞来飞去的妙语——这一切都属于他所熟悉的那个生活。
 
-“嚯！”他抹了把额头，长长吐出一口气。他觉得自己像刚从一场没完全见效的麻醉中苏醒过来的人。一场无痛而美妙的经历，却恍如隔世，而且他对自己说，跪在祭坛栏杆前的，并不是他。
-
----
+「嚯！」他抹了把额头，长长吐出一口气。他觉得自己像刚从一场没完全见效的麻醉中苏醒过来的人。一场无痛而美妙的经历，却恍如隔世，而且他对自己说，跪在祭坛栏杆前的，并不是他。
 
 ===Original===
 Officially the honeymoon was to be spent at Harrogate, actually it was to be spent in London. They preserved the pretence of catching a train, and drove to King’s Cross.
@@ -1770,11 +1780,12 @@ No word was spoken throughout that journey. Gilbert felt the restriction, and di
 The carriage was dismissed at King’s Cross. A taxicab was engaged, and they drove to the house in St. John’s Wood. It was empty, the servants had been sent away on a holiday, but it was a perfectly fitted little mansion. There were electric cookers, and every laboursaving appliance the mind of man could devise, or a young man with great expectations and no particular idea of the value of money could acquire.
 
 ===Chinese===
-名义上，蜜月要在哈罗盖特（Harrogate）度过；实际上，将在伦敦度过。两人做足赶火车的样子，驱车到了国王十字车站（King’s Cross）。
+
+名义上，蜜月要在哈罗盖特（Harrogate）度过；实际上，将在伦敦度过。两人做足赶火车的样子，驱车到了国王十字车站（King's Cross）。
 
 一路上两人一言未发。吉尔伯特感到了这份拘束，却没有去打破它，也没有设法化解。姑娘天生沉默。她有那么多话，要在合适的地点、合适的时候说。他看见旧日的惊惧又回到她眼中；当他的手碰到她的手，她无意识的、不由自主的一缩，让他暗暗受伤。
 
-马车在国王十字被打发走了。两人雇了辆出租车，驶向圣约翰林的那座宅子。宅子空着，仆人都被打发去休假了，但这是一座设施齐全的小公馆。屋里有电灶，有人类心智所能发明、或者说一个前程远大、又对钱的价值没什么概念的年轻人所能购置的每一件省力家什。
+马车在国王十字车站被打发走了。两人雇了辆出租车，驶向圣约翰林的那座宅子。宅子空着，仆人都被打发去休假了，但这是一座设施齐全的小公馆。屋里有电灶，有人类心智所能发明、或者说一个前程远大、又对钱的价值没什么概念的年轻人所能购置的每一件省力家什。
 
 ===Original===
 This was to be one of the joys of the honeymoon, so Gilbert had told himself. She had willingly dispensed with her maid; he was ready to be man-of-all-work, to cook and to serve, leaving the rough work for the two new day servants he had employed to come in in the morning.
@@ -1816,15 +1827,16 @@ He had woven a little romance for this moment, a dream scene which was never to 
 “I won’t sit down,” she said, “I want all my strength to tell you what I have to tell you. If I hadn’t been an arrant coward I should have told you last night. I meant to tell you,” she said, “but you did not come.”
 
 ===Chinese===
+
 过了好一会儿，她才找到想说的话，这开场实在太难了。
 
-“吉尔伯特，”她终于开口，“我要做一件懦弱的事。它之所以懦弱，只因为我没有早告诉你。”
+「吉尔伯特，」她终于开口，「我要做一件懦弱的事。它之所以懦弱，只因为我没有早告诉你。」
 
 他示意她到长沙发上坐。
 
 他曾为这一刻编织过一个小小的罗曼史，一场永远上演不了的梦境。此刻，梦碎了。
 
-“我不坐。”她说，“我需要用尽全部力气，把该告诉你的事告诉你。昨晚我要不是个彻头彻尾的懦夫，就该告诉你了。我本打算告诉你的，”她说，“可你没有来。”
+「我不坐。」她说，「我需要用尽全部力气，把该告诉你的事告诉你。昨晚我要不是个彻头彻尾的懦夫，就该告诉你了。我本打算告诉你的，」她说，「可你没有来。」
 
 ===Original===
 He nodded.
@@ -1842,17 +1854,18 @@ He nodded again.
 She wanted to tell him why, but a sense of loyalty to her mother kept her silent. She would take all the blame, for was she not blameworthy? For she, at least, was mistress of her own soul: had she wished, she could have taken a line of greater resistance than that which she had followed.
 
 ===Chinese===
+
 他点了点头。
 
-“我知道。”他说，语气近乎不耐烦，“我来不了。我不愿——我来不了。”他又说了一遍。
+「我知道。」他说，语气近乎不耐烦，「我来不了。我不愿——我来不了。」他又说了一遍。
 
-“你知道我要告诉你什么吗？”她的眼睛直直地望着他。“吉尔伯特，我不爱你。”
+「你知道我要告诉你什么吗？」她的眼睛直直地望着他。「吉尔伯特，我不爱你。」
 
 他又点了点头。
 
-“我现在知道了。”他说。
+「我现在知道了。」他说。
 
-“我从来就没有爱过你。”她的声音里满是绝望，“从来没有哪个时候，我把你看得比一位亲爱的朋友更多。可是——”
+「我从来就没有爱过你。」她的声音里满是绝望，「从来没有哪个时候，我把你看得比一位亲爱的朋友更多。可是——」
 
 她想告诉他原委，可对母亲的一份忠心让她住了口。她甘愿领下全部罪责，难道她不正有可责之处吗？因为她至少是自己灵魂的主人：倘若她愿意，她本可以采取一条比这更有抵抗的姿态。
 
@@ -1872,19 +1885,20 @@ The confession came in little gasps; she had to frame every sentence before she 
 “I see,” he said calmly.
 
 ===Chinese===
-“我嫁给你，”她缓缓接着说，“因为——因为你——富有——因为你将会富有。”
+
+「我嫁给你，」她缓缓接着说，「因为——因为你——富有——因为你将会富有。」
 
 说到最后一个词，她的声音低哑了下去。她心里正进行着一场苦斗。她想说出真相，却又不愿他把她想得那样坏。
 
-“为了我的钱！”他诧异地重复道。
+「为了我的钱！」他诧异地重复道。
 
-“是的，我——我想嫁个有钱人。我们过了——很长一段苦日子。”
+「是的，我——我想嫁个有钱人。我们过了——很长一段苦日子。」
 
 这番坦白是一口一口喘着气吐出来的；每说一句话，她都得先在心里打好腹稿。
 
-“你别怪母亲，我同样有罪；我早就该告诉你——我也想告诉你的。”
+「你别怪母亲，我同样有罪；我早就该告诉你——我也想告诉你的。」
 
-“我明白了。”他平静地说。
+「我明白了。」他平静地说。
 
 ===Original===
 It is wonderful what reserves of strength come at a man’s bidding. In this terrible crisis, in this moment when the whole of his life’s happiness was shattered, when the fabric of his dream was crumbling like a house of paper, he could be judicial, almost phlegmatic.
@@ -1902,19 +1916,20 @@ It was not without its amusing side, this situation.
 “By Heaven, what a comedy—what a comedy!” He laughed again. “My poor child,” he said, with unaccustomed irony, “I am sorry for you, for you have secured neither husband nor money!”
 
 ===Chinese===
+
 人的意志一召唤，竟能唤来何等惊人的力量储备，真是奇妙。在这可怕的关口，在他毕生幸福毁于一旦的时刻，在他梦的大厦如纸屋般崩塌的时刻，他竟能像法官一样冷静，近乎无动于衷。
 
 他看见她身形一晃，纵身抢到她身边扶住了她。
 
-“坐下。”他轻声说。
+「坐下。」他轻声说。
 
 她顺从地坐下了，没有异议。他把她安置在长沙发的一角，几乎带点狠劲地把一只靠垫塞到她背后，然后走回壁炉前。
 
-“这么说，你是为了我的钱才嫁给我的。”他说着，笑了。
+「这么说，你是为了我的钱才嫁给我的。」他说着，笑了。
 
 这局面倒也不是没有滑稽的一面。
 
-“老天，多好的一出喜剧——多好的喜剧！”他又笑了一声。“我可怜的孩子，”他以一种平日少有的讥诮说，“我为你难过，因为你丈夫和钱，一样都没捞着！”
+「老天，多好的一出喜剧——多好的喜剧！」他又笑了一声。「我可怜的孩子，」他以一种平日少有的讥诮说，「我为你难过，因为你丈夫和钱，一样都没捞着！」
 
 ===Original===
 She looked up at him quickly.
@@ -1928,15 +1943,16 @@ There was only interest that he saw in her eyes. There was no hint of disappoint
 “And worse than that”—with two rapid strides he was at the desk which separated them, and bent across it, leaning heavily—“not only have you no husband, and not only is there no money, but—”
 
 ===Chinese===
+
 她飞快地抬头看他。
 
-“钱也没捞着。”她重复道。
+「钱也没捞着。」她重复道。
 
 他在她眼里看到的只有兴味，没有半点失望的影子。他知道真相，比她说的更多：渴望那笔财产的不是她，而是她这位母亲，这个专横、世俗的女人。
 
-“没有丈夫，也没有钱。”他狠狠地又说了一遍，尽管他心里几乎渴念着想放过她。
+「没有丈夫，也没有钱。」他狠狠地又说了一遍，尽管他心里几乎渴念着想放过她。
 
-“比这还糟——”他两大步跨到隔开两人的书桌前，重重撑着桌沿俯下身去，“你不但没有丈夫，不但没有钱，而且——”
+「比这还糟——」他两大步跨到隔开两人的书桌前，重重撑着桌沿俯下身去，「你不但没有丈夫，不但没有钱，而且——」
 
 ===Original===
 He stopped as if he had been shot.
@@ -1950,13 +1966,14 @@ The girl, looking at him, saw his face go drawn and grey, saw the eyes staring w
 His voice was cracked; it was the voice of a man in terror. She half bent her head, listening. From somewhere beneath the window arose the soft, melancholy strains of a violin. The music rose and fell, sobbing and pulsating with passion beneath the magic of the player’s fingers. She stepped to a window and looked out. On the edge of the pavement a girl was playing, a girl whose poverty of dress did not hide her singular beauty.
 
 ===Chinese===
+
 他猛地顿住，像中了枪一样。
 
 姑娘望着他，看见他的脸扭曲发灰，眼睛狂乱地瞪着她身后，嘴大张着，满是悲剧性的惊惶。她迅速站起来。
 
-“怎么了？怎么了？”她惊慌地低声问。
+「怎么了？怎么了？」她惊慌地低声问。
 
-“我的上帝！”
+「我的上帝！」
 
 他的嗓音劈了；那是一个人在恐怖中的声音。她微微俯首，侧耳去听。窗下什么地方，响起小提琴轻柔而忧郁的旋律。乐声起伏着，如泣如诉，在演奏者魔指之下随激情搏动。她走到窗前向外望去。人行道边上，一个姑娘正在拉琴，寒素的衣衫掩不住她出众的美。
 
@@ -1968,13 +1985,14 @@ Edith looked at her husband. He was shaking like a man with fever.
 “The ‘Melody in F,’ ” he whispered. “My God! The ‘Melody in F’—and on my wedding day!”
 
 ===Chinese===
+
 街灯的光落在她苍白的脸上，她的眼睛死死盯着吉尔伯特站立的那扇窗。
 
 伊迪丝看看丈夫。他抖得像个发高烧的人。
 
-“《F大调旋律》，”他喃喃道，“我的上帝！《F大调旋律》——偏偏在我结婚的日子！”
+「《F大调旋律》，」他喃喃道，「我的上帝！《F大调旋律》——偏偏在我结婚的日子！」
 
-## V The Man Who Desired Wealth / V 渴求财富的人
+## V The Man Who Desired Wealth / 五　渴求财富的人
 
 ===Original===
 Leslie Frankfort was one of a group of three who stood in the inner office of Messrs. Warrell & Bird before a huge safe. There was plenty to attract and hold their attention, for the floor was littered with tools of every shape and description.
@@ -1996,13 +2014,14 @@ The eldest of the men shook his head.
 “I expect the night watchman may have alarmed them,” he said. “What do you think, Frankfort?”
 
 ===Chinese===
-“这是用氧氢吹管干的。”其中一人说。
 
-他指了指混在其余什物中间、躺在地上的几根铁管。“他们干得真彻底。不知道是什么惊动了他们。”
+「这是用氧氢吹管干的。」其中一人说。
+
+他指了指混在其余什物中间、躺在地上的几根铁管。「他们干得真彻底。不知道是什么惊动了他们。」
 
 三人中年纪最长的那位摇了摇头。
 
-“我看多半是守夜人惊动了他们，”他说，“你怎么看，弗兰克福特？”
+「我看多半是守夜人惊动了他们，」他说，「你怎么看，弗兰克福特？」
 
 ===Original===
 “I haven’t got over my admiration for their thoroughness yet,” said Leslie. “Why, the beggars must have used about a couple of hundred pounds’ worth of tools.”
@@ -2014,11 +2033,12 @@ He pointed to the kit on the ground. The detective’s gaze followed his extende
 Mr. Warrell shook his head.
 
 ===Chinese===
-“我对他们那份彻底劲儿还是佩服得不行。”莱斯利说，“瞧，这帮家伙用的工具，怎么也值个两百来镑。”
+
+「我对他们那份彻底劲儿还是佩服得不行。」莱斯利说，「瞧，这帮家伙用的工具，怎么也值个两百来镑。」
 
 他指了指地上的那套家伙。侦探的目光顺着他伸出的手指看去，笑了。
 
-“是啊，”他不动声色地说，“这伙人确实够彻底的。你是说，你们什么都没丢？”
+「是啊，」他不动声色地说，「这伙人确实够彻底的。你是说，你们什么都没丢？」
 
 沃雷尔先生摇了摇头。
 
@@ -2032,11 +2052,12 @@ The detective looked at him wonderingly.
 Mr. Warrell smiled.
 
 ===Chinese===
-“也可以说丢了，也可以说没丢。”他字斟句酌地说，“有位客户上星期寄存了一条钻石项链——那条项链不见了。眼下我最希望的是，这笔损失先别声张出去。”
+
+「也可以说丢了，也可以说没丢。」他字斟句酌地说，「有位客户上星期寄存了一条钻石项链——那条项链不见了。眼下我最希望的是，这笔损失先别声张出去。」
 
 侦探诧异地看着他。
 
-“这个要求可有点奇怪，”他微笑着说，“再说，证券经纪行的办公室里，通常可不大见得到钻石项链——请恕我冒昧说这么一句挑剔的话。”
+「这个要求可有点奇怪，」他微笑着说，「再说，证券经纪行的办公室里，通常可不大见得到钻石项链——请恕我冒昧说这么一句挑剔的话。」
 
 沃雷尔先生笑了。
 
@@ -2046,7 +2067,8 @@ Mr. Warrell smiled.
 Mr. Warrell said this carelessly. He did not explain to the detective that they were held as security against the very large difference which the client had incurred; nor did he think it necessary to explain that he had kept the jewels in the office in the hope that the embarrassed lady might be able to redeem them.
 
 ===Chinese===
-“确实不常有，”他说，“可有位客户上星期要出国，开车前二十分钟才赶到我们这儿，托我们照管她的首饰盒。”
+
+「确实不常有，」他说，「可有位客户上星期要出国，开车前二十分钟才赶到我们这儿，托我们照管她的首饰盒。」
 
 沃雷尔先生说得很随意。他没有向侦探解释，这些首饰是押品，抵着那位客户欠下的一大笔亏空；他也不觉得有必要解释：他把首饰留在办公室里，是指望这位窘迫的夫人日后还能赎回去。
 
@@ -2060,11 +2082,12 @@ Warrell shook his head.
 Leslie hesitated.
 
 ===Chinese===
-“除了您本人和您的合伙人，还有谁知道首饰在这儿吗？”
+
+「除了您本人和您的合伙人，还有谁知道首饰在这儿吗？」
 
 沃雷尔摇了摇头。
 
-“我想没有。我从没对任何人提起过。你呢，莱斯利？”
+「我想没有。我从没对任何人提起过。你呢，莱斯利？」
 
 莱斯利迟疑了。
 
@@ -2076,11 +2099,12 @@ Leslie hesitated.
 “To Gilbert Standerton. I certainly mentioned the matter when we were discussing safe robberies.”
 
 ===Chinese===
-“这个嘛，我不得不承认，我说过，”他坦白道，“不过是对一个不会往外传的人。”
 
-“是谁？”沃雷尔问。
+「这个嘛，我不得不承认，我说过，」他坦白道，「不过是对一个不会往外传的人。」
 
-“吉尔伯特·斯坦德顿。我们那天讨论保险柜劫案的时候，我确实提到过这事。”
+「是谁？」沃雷尔问。
+
+「吉尔伯特·斯坦德顿。我们那天讨论保险柜劫案的时候，我确实提到过这事。」
 
 ===Original===
 The elder man nodded.
@@ -2090,9 +2114,10 @@ The elder man nodded.
 He smiled.
 
 ===Chinese===
+
 年长的那位点了点头。
 
-“我很难认为他是那种会撬保险柜的人。”
+「我很难认为他是那种会撬保险柜的人。」
 
 他笑了笑。
 
@@ -2104,11 +2129,12 @@ Chief Inspector Goldberg nodded his head.
 “No doubt whatever, sir,” he said. “There is only one gang in England which could do this, and I could lay my hands on them today, but it would be a million pounds to one against my being able to secure at the same time evidence to convict them.”
 
 ===Chinese===
-“说来也真是巧得蹊跷，”莱斯利若有所思地说，“就在他结婚前两三天，我们俩还谈起过正是这伙人。我猜，”他突然问侦探，“这案子是您那位国际朋友干的，这该没有疑问吧？”
+
+「说来也真是巧得蹊跷，」莱斯利若有所思地说，「就在他结婚前两三天，我们俩还谈起过正是这伙人。我猜，」他突然问侦探，「这案子是您那位国际朋友干的，这该没有疑问吧？」
 
 戈德堡总探长（Chief Inspector Goldberg）点了点头。
 
-“毫无疑问，先生。”他说，“全英格兰能干成这一手的只有一伙人，我今天就能把手按在他们头上，可要同时拿到能给他们定罪的证据，赔率是一百万镑对一，赌我办不到。”
+「毫无疑问，先生。」他说，「全英格兰能干成这一手的只有一伙人，我今天就能把手按在他们头上，可要同时拿到能给他们定罪的证据，赔率是一百万镑对一，赌我办不到。」
 
 ===Original===
 Leslie nodded brightly.
@@ -2122,15 +2148,16 @@ Inspector Goldberg was not amused, but he permitted himself to smile politely.
 “Yes, this is really a burglary,” said Mr. Warrell. “In the last case there was nothing so elaborate in their preparations, though they were much more successful, in so far as they were able to open the safe.”
 
 ===Chinese===
+
 莱斯利轻快地点点头。
 
-“我正是这么跟吉尔伯特说的。”他转向合伙人，“都到二十世纪了，居然还有这种事，岂不咄咄怪事？三四个人，姓名都是明摆着的——上次案发之后，探长，您还把他们的名字告诉了我——可警察偏偏无力把罪责钉在他们身上。这确实古怪，是不是？”
+「我正是这么跟吉尔伯特说的。」他转向合伙人，「都到二十世纪了，居然还有这种事，岂不咄咄怪事？三四个人，姓名都是明摆着的——上次案发之后，探长，您还把他们的名字告诉了我——可警察偏偏无力把罪责钉在他们身上。这确实古怪，是不是？」
 
 戈德堡探长并不觉得好笑，但还是客气地笑了笑。
 
-“可你也得记住，要对付这种大规模作案的砸银行好手，收集证据有多难。我不明白的是，”他说，“你们的保险柜到底哪点吸引他们。这第二次下手，比上回气势凶猛得多了。”
+「可你也得记住，要对付这种大规模作案的砸银行好手，收集证据有多难。我不明白的是，」他说，「你们的保险柜到底哪点吸引他们。这第二次下手，比上回气势凶猛得多了。」
 
-“是啊，这回才算得上真正的盗窃。”沃雷尔先生说，“上回他们的准备远没有这么周密，倒是更成功，至少保险柜被他们打开了。”
+「是啊，这回才算得上真正的盗窃。」沃雷尔先生说，「上回他们的准备远没有这么周密，倒是更成功，至少保险柜被他们打开了。」
 
 ===Original===
 “I suppose you don’t want more of this to get in the papers than you can help,” said the Inspector.
@@ -2142,13 +2169,14 @@ Mr. Warrell shook his head.
 “Very good,” said the detective. “For the moment I do not think it is necessary to make any statement at all. If the reporters get hold of it, you had better tell them as much of the truth as you want to tell them, but the chances are that they won’t even get to hear of it as you communicated directly to the Yard.”
 
 ===Chinese===
-“我想，能不上报的，你们就尽量别让这事见报。”探长说。
+
+「我想，能不上报的，你们就尽量别让这事见报。」探长说。
 
 沃雷尔先生摇了摇头。
 
-“在见到我的客户之前，我不想让报纸透露半个字，”他说，“不过我全听您的，必要与否，您看着安排就是。”
+「在见到我的客户之前，我不想让报纸透露半个字，」他说，「不过我全听您的，必要与否，您看着安排就是。」
 
-“很好。”侦探说，“眼下我认为完全没有必要发表任何声明。要是记者嗅到了风声，实话实说多少，随您的便；不过既然你们是直接报的苏格兰场，多半他们连听都听不到。”
+「很好。」侦探说，「眼下我认为完全没有必要发表任何声明。要是记者嗅到了风声，实话实说多少，随您的便；不过既然你们是直接报的苏格兰场，多半他们连听都听不到。」
 
 ===Original===
 The police officer spent half an hour collecting and making notes of such data as he was able to secure. At the end of that time the old Jewry sent a contingent of plainclothes policemen to remove the tools.
@@ -2160,7 +2188,7 @@ The men had shown extraordinary knowledge of the safe’s contents, and it was t
 ===Chinese===
 这位警官花了半个钟头，把能搜集到的资料一一记录在案。到头来，老朱瑞（Old Jewry，伦敦市警察厅所在地）方面派来一队便衣警察，把工具运走了。
 
-窃贼显然是前一天晚上下班之后进的办公室，干了小半夜，说不定一直干到深夜，成功地割开了保险柜的锁。工具还留在现场，可见他们的活儿被打断了。这并不是他们在伦敦城里的第一次作案。此前六个月里，接二连三的大胆劫案令全城为之震动，其中大多数都得手了。
+窃贼显然是前一天晚上下班之后进的办公室，干了小半夜，说不定一直干到深夜，成功地割开了保险柜的锁。工具还留在现场，可见他们的活儿被打断了。这并不是他们在伦敦金融城的第一次作案。此前六个月里，接二连三的大胆劫案令全城为之震动，其中大多数都得手了。
 
 这伙人对保险柜里的东西显示出非同寻常的了解，正是这一点，促使警方把排查圈子缩小到一家场外经纪行的三名表面上清白无辜的成员身上。可是任凭他们怎么查，就是拿不到能把这三人跟案子哪怕沾上一丝边的证据。
 
@@ -2172,11 +2200,12 @@ Leslie remembered now that he had laughingly challenged Gilbert Standerton to qu
 “Or a thief,” Gilbert had answered moodily. It had been one of his bad days, a day on which his altered prospects had preyed upon him.
 
 ===Chinese===
+
 莱斯利这时想起来，他曾笑着撺掇吉尔伯特·斯坦德顿去挣那笔巨额赏金——至少有两家商行悬赏追回失窃货物。
 
-“说到底，”他说，“凭你的品味和天才，你当个抓贼的能手再合适不过了。”
+「说到底，」他说，「凭你的品味和天才，你当个抓贼的能手再合适不过了。」
 
-“或者是当个贼。”吉尔伯特当时闷闷地答道。那是他情绪低落的日子之一，命运陡转的阴云整天压在他心头。
+「或者是当个贼。」吉尔伯特当时闷闷地答道。那是他情绪低落的日子之一，命运陡转的阴云整天压在他心头。
 
 ===Original===
 A telegram was waiting for Leslie when he entered the narrow portals of the City Proscenium Club. He took it down and opened it leisurely, and read its contents. A puzzled frown gathered on his forehead. It ran:﻿
@@ -2184,9 +2213,10 @@ A telegram was waiting for Leslie when he entered the narrow portals of the City
 > “I must see you this afternoon. Meet me at Charing Cross Station four o’clock.—Gilbert.”
 
 ===Chinese===
+
 莱斯利走进普罗西尼恩俱乐部（City Proscenium Club）狭窄的大门时，一份电报正等着他。他取下电报，不紧不慢地拆开，读了内容，眉头困惑地皱了起来。电文是：——
 
-> “今天下午我必须见你。四点在查令十字车站（Charing Cross Station）等我。——吉尔伯特”
+> 「今天下午我必须见你。四点在查令十字车站（Charing Cross Station）等我。——吉尔伯特」
 
 ===Original===
 Punctually to the minute Leslie reached the terminus. He found Gilbert pacing to and fro beneath the clock, and was shocked at his appearance.
@@ -2198,13 +2228,14 @@ Punctually to the minute Leslie reached the terminus. He found Gilbert pacing to
 “Are you in trouble?” asked Leslie anxiously.
 
 ===Chinese===
+
 莱斯利分秒不差地到了车站。他看见吉尔伯特在大钟底下来回踱步，被他那副样子吓了一跳。
 
-“你到底怎么了？”他问。
+「你到底怎么了？」他问。
 
-“我怎么了？”对方生硬地反问，“你倒说说，我怎么了？”
+「我怎么了？」对方生硬地反问，「你倒说说，我怎么了？」
 
-“你遇到麻烦了？”莱斯利焦急地问。
+「你遇到麻烦了？」莱斯利焦急地问。
 
 ===Original===
 He was genuinely fond of this friend of his.
@@ -2212,9 +2243,10 @@ He was genuinely fond of this friend of his.
 “Trouble?” Gilbert laughed bitterly. “My dear good chap, I am always in trouble. Haven’t I been in trouble since the first day I met you? I want you to do something for me,” he went on briskly. “You were talking the other day about money. I have recognised the tragedy of my own dependence. I have got to get money, and get it quick.”
 
 ===Chinese===
+
 他是真心疼爱这位朋友。
 
-“麻烦？”吉尔伯特苦笑一声，“我亲爱的好人儿，我永远都在麻烦里。从认识你头一天起，我不就在麻烦里吗？我要你替我做点事。”他随即干脆利落地说下去，“前两天你还谈到钱。我已经认清了自己仰人鼻息的悲剧。我必须弄到钱，而且要快。”
+「麻烦？」吉尔伯特苦笑一声，「我亲爱的好人儿，我永远都在麻烦里。从认识你头一天起，我不就在麻烦里吗？我要你替我做点事。」他随即干脆利落地说下去，「前两天你还谈到钱。我已经认清了自己仰人鼻息的悲剧。我必须弄到钱，而且要快。」
 
 ===Original===
 He spoke briskly, and in a matter-of-fact tone, but Leslie heard a determination which had never formed part of his friend’s equipment.
@@ -2226,13 +2258,14 @@ He spoke briskly, and in a matter-of-fact tone, but Leslie heard a determination
 “Oh, she’s at the house,” said the other shortly. He did not feel inclined to discuss her, and Leslie, in his amazement, had sufficient tact to pass over the subject.
 
 ===Chinese===
+
 他说得干脆，语气平平常常，可莱斯利听出了一种他这位朋友的禀性里从不曾有过的决绝。
 
-“我想了解股票证券这一类事情。”吉尔伯特接着说，“你得给我当先生。我想你自己也懂不了多少——”他笑了笑，又恢复了往日的好脾气——“可你懂的那一点点，也必须倾囊相授。”
+「我想了解股票证券这一类事情。」吉尔伯特接着说，「你得给我当先生。我想你自己也懂不了多少——」他笑了笑，又恢复了往日的好脾气——「可你懂的那一点点，也必须倾囊相授。」
 
-“我亲爱的好人儿，”对方抗议道，“你蜜月还没过完，鬼迷心窍操这种闲心干什么？对了，你太太呢？”
+「我亲爱的好人儿，」对方抗议道，「你蜜月还没过完，鬼迷心窍操这种闲心干什么？对了，你太太呢？」
 
-“哦，她在家里。”对方简短地说。他不想谈她，而莱斯利尽管满心惊讶，也还算识趣，把这个话头岔了过去。
+「哦，她在家里。」对方简短地说。他不想谈她，而莱斯利尽管满心惊讶，也还算识趣，把这个话头岔了过去。
 
 ===Original===
 “I can tell you all I know now, if you want a tip,” he said.
@@ -2244,13 +2277,14 @@ Leslie stopped and looked at the other.
 “Are you quite—?” he began.
 
 ===Chinese===
-“你要是想听个门道，我现在就可以把我知道的全告诉你。”他说。
 
-“我要的不是门道，是比门道大的东西——我要投资。我要你告诉我一些能带来每年一万二千镑左右收益的东西。”
+「你要是想听个门道，我现在就可以把我知道的全告诉你。」他说。
+
+「我要的不是门道，是比门道大的东西——我要投资。我要你告诉我一些能带来每年一万二千镑左右收益的东西。」
 
 莱斯利停下脚步，看着对方。
 
-“你脑子还——？”他开口道。
+「你脑子还——？」他开口道。
 
 ===Original===
 Gilbert smiled, a crooked little smile.
@@ -2262,11 +2296,12 @@ Gilbert smiled, a crooked little smile.
 Gilbert nodded.
 
 ===Chinese===
+
 吉尔伯特笑了，笑得有点歪。
 
-“还清醒吗，是不是？”他替他说完，“哦，放心，我清醒得很。”
+「还清醒吗，是不是？」他替他说完，「哦，放心，我清醒得很。」
 
-“可你算过没有，”对方说，“要有那份收益，你得拿出一笔二十五万还多的本钱。”
+「可你算过没有，」对方说，「要有那份收益，你得拿出一笔二十五万还多的本钱。」
 
 吉尔伯特点了点头。
 
@@ -2282,15 +2317,16 @@ But something in Gilbert’s face checked his humour.
 “Seriously, I mean it.”
 
 ===Chinese===
-“我原就估摸着差不多得这个数。我要你在今晚到明天之间，给我开出一张可投资证券的清单，必须是金边证券，必须——我再重复一遍——稳稳保住我方才说的那笔进项，或者保给我继承人。”
 
-“这么说，”莱斯利气不打一处来，“你把我叫到这个鬼地方，在六月个大热天的下午，就为了拿你的白日梦投资寻我开心？”
+「我原就估摸着差不多得这个数。我要你在今晚到明天之间，给我开出一张可投资证券的清单，必须是金边证券，必须——我再重复一遍——稳稳保住我方才说的那笔进项，或者保给我继承人。」
+
+「这么说，」莱斯利气不打一处来，「你把我叫到这个鬼地方，在六月一个大热天的下午，就为了拿你的白日梦投资寻我开心？」
 
 可吉尔伯特脸上有什么东西，让他的玩笑话咽了回去。
 
-“说正经的，你是当真的？”他问。
+「说正经的，你是当真的？」他问。
 
-“当真，我是认真的。”
+「当真，我是认真的。」
 
 ===Original===
 “Well, then, I’ll give you the list like a shot. What has happened—has uncle relented?”
@@ -2300,11 +2336,12 @@ Gilbert shook his head.
 “He is not likely to relent,” he said. “As a matter of fact, I had a note today from his secretary to tell me that he is pretty ill. I’m awfully sorry.” There was a genuine note of regret in his tone. “He is a decent old chap.”
 
 ===Chinese===
-“那好，这清单我立马给你开。出什么事了——叔叔回心转意了？”
+
+「那好，这清单我立马给你开。出什么事了——叔叔回心转意了？」
 
 吉尔伯特摇了摇头。
 
-“他不可能回心转意了。”他说，“实际情况是，今天我收到他秘书的字条，说他病得不轻。我难过得很。”他的语气里有真诚的惋惜，“他是位不错的老先生。”
+「他不可能回心转意了。」他说，「实际情况是，今天我收到他秘书的字条，说他病得不轻。我难过得很。」他的语气里有真诚的惋惜，「他是位不错的老先生。」
 
 ===Original===
 “There’s no reason why he should hand over his wealth to the ‘demnition bow-wows,’ ” quoted Leslie indignantly. “But why did you meet me here, my son? Your club is round the corner.”
@@ -2316,11 +2353,12 @@ Gilbert shook his head.
 Gilbert nodded.
 
 ===Chinese===
-“确实没道理让他把万贯家财交给‘那帮天杀的狗东西’。”莱斯利愤愤地引了一句书上的话，“可你干吗约在这儿见我，我的儿？你的俱乐部就在拐角上。”
 
-“我知道，”吉尔伯特说，“可俱乐部它——这样吧，跟你说实话，”他说，“我正打算退了俱乐部。”
+「确实没道理让他把万贯家财交给『那帮天杀的狗东西』。」莱斯利愤愤地引了一句书上的话，「可你干吗约在这儿见我，我的孩子？你的俱乐部就在拐角上。」
 
-“退俱乐部？”他端端正正站在这位高个子面前，“那你倒给我说说，”他一字一顿地问，“这一切究竟是怎么回事？你要退俱乐部，下一步怕是要辞外交部（Foreign Office）的差事了吧，我的大财神！”
+「我知道，」吉尔伯特说，「可俱乐部它——这样吧，跟你说实话，」他说，「我正打算退了俱乐部。」
+
+「退俱乐部？」他端端正正站在这位高个子面前，「那你倒给我说说，」他一字一顿地问，「这一切究竟是怎么回事？你要退俱乐部，下一步怕是要辞外交部（Foreign Office）的差事了吧，我的大财神！」
 
 吉尔伯特点了点头。
 
@@ -2330,9 +2368,10 @@ Gilbert nodded.
 “Which means that I am not to poke my nose in your business unless I have a special invitation card all printed and decorated. Very good,” laughed Leslie. “Now come along to my club. I suppose as a result of your brief married life you haven’t conceived a dislike to all clubs?”
 
 ===Chinese===
-“外交部的工作，我已经辞了。”他平静地说，“我需要能腾出来的全部时间。”他接着飞快地说，“我一天的每分每秒，都要用在我自己的计划和打算上。这一切究竟为了什么，你不知道，我亲爱的好人儿——”他把手亲热地搭在对方肩上——“你只管相信，我急需你能给的一切指教，而且我只想要我问到的那部分。”
 
-“也就是说，除非收到一张烫金印花、专程印好的请柬，我休想掺和你的事。行。”莱斯利笑道，“走，去我的俱乐部。想必短短几天婚姻生活，还不至于让你恨屋及乌，连一切俱乐部都厌恶了吧？”
+「外交部的工作，我已经辞了。」他平静地说，「我需要能腾出来的全部时间。」他接着飞快地说，「我一天的每分每秒，都要用在我自己的计划和打算上。这一切究竟为了什么，你不知道，我亲爱的好人儿——」他把手亲热地搭在对方肩上——「你只管相信，我急需你能给的一切指教，而且我只想要我问到的那部分。」
+
+「也就是说，除非收到一张烫金印花、专程印好的请柬，我休想掺和你的事。行。」莱斯利笑道，「走，去我的俱乐部。想必短短几天婚姻生活，还不至于让你恨屋及乌，连一切俱乐部都厌恶了吧？」
 
 ===Original===
 Gilbert made no answer, nor did they return again to the subject until they were ensconced in the spacious smoking-room of the Junior Terriers.
@@ -2344,11 +2383,12 @@ For two hours the men sat there, Gilbert questioning eagerly, pointedly, jotting
 Gilbert smiled faintly as he slipped the sheet of paper into his pocket.
 
 ===Chinese===
+
 吉尔伯特没有作声。直到两人在小猎犬俱乐部（Junior Terriers）宽敞的吸烟室里落了座，他们才又回到这个话题。
 
 两人在那里坐了两个钟头，吉尔伯特提问提得又急又刁，在一张纸上飞快地记着。另一位则常常费着劲，招架朋友连珠炮似的发问。
 
-“我都不知道自己知道得这么少。”等吉尔伯特把最后一问的答案记完，年轻人懊丧地坦白道，“你这提问的可真是百科全书式的考官；吉尔伯特，你天生是块当主考的料。”
+「我都不知道自己知道得这么少。」等吉尔伯特把最后一问的答案记完，年轻人懊丧地坦白道，「你这提问的可真是百科全书式的考官；吉尔伯特，你天生是块当主考的料。」
 
 吉尔伯特把那张纸塞进口袋，淡淡一笑。
 
@@ -2360,11 +2400,12 @@ Leslie pushed his hat back with a groan.
 “You’re the most cheerless bird I’ve met for quite a long time,” he said in exasperation. “You were married yesterday, you’re wandering round today with a face as long as an undertaker’s tout—I understand such interesting and picturesque individuals exist in the East End of London—you’ve chucked up the billet that’s bringing you in quite a lot of money, you’ve discussed investments, and you’ve made your will. You’re a most depressing devil!”
 
 ===Chinese===
-“对了，”临出俱乐部时他说，“今天早上我立了遗嘱，我想请你做我的遗嘱执行人。”
+
+「对了，」临出俱乐部时他说，「今天早上我立了遗嘱，我想请你做我的遗嘱执行人。」
 
 莱斯利把帽子往后一推，呻吟了一声。
 
-“你可真是我许久以来见过的最没喜兴的鸟人。”他气恼地说，“昨天刚结的婚，今天就拉着一张殡葬掮客似的长脸满街晃——据说伦敦东区真有这类有趣而生动的角色——把一份数目可观的差事给辞了，张口闭口谈投资，还立了遗嘱。你这个家伙，丧气透了！”
+「你可真是我许久以来见过的最没喜兴的鸟人。」他气恼地说，「昨天刚结的婚，今天就拉着一张殡葬掮客似的长脸满街晃——据说伦敦东区真有这类有趣而生动的角色——把一份数目可观的差事给辞了，张口闭口谈投资，还立了遗嘱。你这个家伙，丧气透了！」
 
 ===Original===
 Again Gilbert smiled: he was grimly amused. He shook hands with the young man before the club and called a taxicab to him.
@@ -2374,11 +2415,12 @@ Again Gilbert smiled: he was grimly amused. He shook hands with the young man be
 “I am relieved to hear that you are going to St. John’s Wood,” said the other with mock politeness. “I feared you were going to the nearest crematorium.”
 
 ===Chinese===
+
 吉尔伯特又笑了：他给逗得想笑，笑里却带着冷。他在俱乐部门前同年轻人握手，替他叫了一辆出租车。
 
-“我去圣约翰林（St. John’s Wood）。你不顺路吧？”
+「我去圣约翰林（St. John's Wood）。你不顺路吧？」
 
-“听说你是去圣约翰林，我就放心了。”对方假装客气地说，“我还当你要去最近的火葬场呢。”
+「听说你是去圣约翰林，我就放心了。」对方假装客气地说，「我还当你要去最近的火葬场呢。」
 
 ===Original===
 Gilbert found his wife in the study on his return. She was sitting on the big settee reading. The stress of the previous night had left no mark upon her beautiful face. She favoured him with a smile. Instinctively they had both adopted the attitude which best met the circumstances. Her respect for him had increased, even in that short space of time; he had so well mastered himself in that moment of terror—terror which in an indefinable way had communicated itself to her. He had met her the next morning at breakfast cheerfully; but she did not doubt that he had spent a sleepless night, for his eyes were heavy and tired, and in spite of his geniality his voice was sharp, as are the voices of men who have cheated Nature.
@@ -2398,15 +2440,16 @@ He looked up with a start.
 “Your post!” she repeated.
 
 ===Chinese===
+
 这会儿他径直走向书桌。
 
-“你想一个人待着吗？”她问。
+「你想一个人待着吗？」她问。
 
 他一惊，抬起头来。
 
-“不，不，”他赶紧说，“我不想一个人待着。我有点事要办，你不会打扰我的。你该知道了，”他装出满不在乎的样子说，“我要辞去公职了。”
+「不，不，」他赶紧说，「我不想一个人待着。我有点事要办，你不会打扰我的。你该知道了，」他装出满不在乎的样子说，「我要辞去公职了。」
 
-“你的公职！”她重复道。
+「你的公职！」她重复道。
 
 ===Original===
 “Yes; I find I have so much to do, and the Foreign Office takes up so much of my time that I really can’t spare, that it came to a question of giving up that or something else.”
@@ -2414,9 +2457,10 @@ He looked up with a start.
 He did not enlighten her as to what that “something else” was, nor could she guess. Already he was an enigma to her; she found, strange though it seemed to her, a new interest in him. That there was some tragedy in his life, a tragedy unsuspected by her, she did not doubt. He had told her calmly and categorically the story of his disinheritance; at his request, she had put the whole of that story into a letter which she had addressed to her mother. She felt no qualms, no inward quaking, at the prospect of the inevitable encounter, though Mrs. Cathcart would be enraged beyond reason.
 
 ===Chinese===
-“是的；我发现要办的事太多，外交部占去我太多时间，实在匀不出来，于是就只剩一个问题：要么舍那个，要么舍别的。”
 
-至于那“别的”是什么，他没有点破，她也猜不着。他在她眼里已是一团谜；她发觉——尽管自己都觉得奇怪——自己对他生出了新的兴味。她毫不怀疑，他的生活里藏着某桩悲剧，一桩她无从窥见的悲剧。他把被剥夺继承权的原委平静而条理分明地告诉了她；应他的要求，她把整个经过写成一封信，寄给了她的母亲。一想到那场免不了的交锋，她心里既无愧疚，也不发怵，尽管卡思卡特夫人（Mrs. Cathcart）准会气得失去理智。
+「是的；我发现要办的事太多，外交部占去我太多时间，实在匀不出来，于是就只剩一个问题：要么舍那个，要么舍别的。」
+
+至于那「别的」是什么，他没有点破，她也猜不着。他在她眼里已是一团谜；她发觉——尽管自己都觉得奇怪——自己对他生出了新的兴味。她毫不怀疑，他的生活里藏着某桩悲剧，一桩她无从窥见的悲剧。他把被剥夺继承权的原委平静而条理分明地告诉了她；应他的要求，她把整个经过写成一封信，寄给了她的母亲。一想到那场免不了的交锋，她心里既无愧疚，也不发怵，尽管卡思卡特夫人（Mrs. Cathcart）准会气得失去理智。
 
 ===Original===
 Edith smiled a little to herself as she had stuck down the flap of the envelope. This was poetic justice, though she herself might be a lifelong sufferer by reason of her worldly parent’s schemings. She had hoped that as a result of that letter, posted early in the morning, her mother would have called and the interview would have been finished before her husband returned. But Gilbert had been in the house half an hour when the blow fell. The tinkle of the hall bell brought the girl to her feet: she had been waiting, her ears strained, for that aggressive ring.
@@ -2438,15 +2482,16 @@ Mrs. Cathcart entered without a word, and as the girl closed the door behind her
 Edith saw the glare in the woman’s eyes, saw, too, the pinched and haggard cheek. For one brief moment she pitied this woman, who had seen all her dreams shattered at a moment when she had hoped that their realisation was inevitable.
 
 ===Chinese===
+
 她亲自飞奔下楼去开门。
 
 卡思卡特夫人一言不发地进了门，等姑娘在她身后关上门，她转过身来。
 
-“你那位金贵的丈夫在哪儿？”她声音哽咽地问。
+「你那位金贵的丈夫在哪儿？」她声音哽咽地问。
 
-“我丈夫在书房里。”姑娘平静地说，“您要见他吗，母亲？”
+「我丈夫在书房里。」姑娘平静地说，「您要见他吗，母亲？」
 
-“我要见他？”她声音哽咽地又问了一遍。
+「我要见他？」她声音哽咽地又问了一遍。
 
 伊迪丝看见这女人眼里喷着火，也看见那枯瘦憔悴的面颊。有一瞬，她可怜起这个女人来——就在她以为美梦成真已是板上钉钉的时刻，所有的梦都碎了。
 
@@ -2464,15 +2509,16 @@ Edith saw the glare in the woman’s eyes, saw, too, the pinched and haggard che
 The girl smiled.
 
 ===Chinese===
-“他知道我要来吗？”
 
-“我想他正等着您呢。”姑娘冷冷地说。
+「他知道我要来吗？」
 
-“我一个人去见他。”卡思卡特夫人说着，在楼梯半腰转过身。
+「我想他正等着您呢。」姑娘冷冷地说。
 
-“您要么跟我一起见他，母亲，要么干脆别见。”姑娘说。
+「我一个人去见他。」卡思卡特夫人说着，在楼梯半腰转过身。
 
-“你给我听命行事，伊迪丝。”女人勃然大怒。
+「您要么跟我一起见他，母亲，要么干脆别见。」姑娘说。
+
+「你给我听命行事，伊迪丝。」女人勃然大怒。
 
 姑娘笑了。
 
@@ -2482,7 +2528,8 @@ The girl smiled.
 It was not a good preparation for the interview that was to follow. Edith recognised this even as she opened the door and ushered her mother in.
 
 ===Chinese===
-“母亲，”她温柔地说，“您已经无权再支配我了。您把我交给了另一位监护人，他的权利比您的大。”
+
+「母亲，」她温柔地说，「您已经无权再支配我了。您把我交给了另一位监护人，他的权利比您的大。」
 
 这对接下来那场会面可不是什么好的铺垫。开门引母亲进去的时候，伊迪丝就明白这一点。
 
@@ -2494,11 +2541,12 @@ When Gilbert saw who his visitor was he rose with a little bow. He did not offer
 “I’ll stand for what I have to say,” she snapped. “Now, what is the meaning of this?” She threw down the letter which the girl had written, and which she had read and reread until every word was engraven on her mind. “Is it true,” she asked fiercely, “that you are a poor man? That you have deceived us? That you have lied your way into a marriage—”
 
 ===Chinese===
+
 吉尔伯特看清来客是谁，起身微微一躬。他没有伸出手去。这女人的心情，他多少能体会。
 
-“您不坐吗，卡思卡特夫人？”他说。
+「您不坐吗，卡思卡特夫人？」他说。
 
-“我要说的话，站着说。”她厉声道，“我问你，这是什么意思？”她把那封信摔了下来——正是姑娘写的那封，她读了又读，每个字都已刻进脑子。“是不是真的，”她凶狠地质问，“你是个穷光蛋？你骗了我们？你是靠撒谎骗进这门婚事的——”
+「我要说的话，站着说。」她厉声道，「我问你，这是什么意思？」她把那封信摔了下来——正是姑娘写的那封，她读了又读，每个字都已刻进脑子。「是不是真的，」她凶狠地质问，「你是个穷光蛋？你骗了我们？你是靠撒谎骗进这门婚事的——」
 
 ===Original===
 He held up his hand.
@@ -2508,11 +2556,12 @@ He held up his hand.
 “Worldly!” she sneered. “What do you mean by worldly, Mr. Standerton? Are you not in the world? Do you not live in a house and eat bread and butter that costs money? Do you not use motorcars that require money for their upkeep? Whilst I am living in the world and you are living in the world worldly considerations will always count. I thought you were a rich man; you’re a beggar.”
 
 ===Chinese===
+
 他举起一只手。
 
-“您似乎忘了，卡思卡特夫人，”他庄重地说，“我的境况问题，你我早已谈过，而且您曾经再三向我强调：任何世俗的考量都左右不了您。”
+「您似乎忘了，卡思卡特夫人，」他庄重地说，「我的境况问题，你我早已谈过，而且您曾经再三向我强调：任何世俗的考量都左右不了您。」
 
-“世俗！”她冷笑，“你说的世俗是什么意思，斯坦德顿先生？你不活在世上吗？你不住房子、不吃要花钱买的黄油面包吗？你不用要花钱养的汽车吗？只要我还活在世上、你也活在世上，世俗的考量就永远作数。我以为你是个有钱人，你是个叫花子。”
+「世俗！」她冷笑，「你说的世俗是什么意思，斯坦德顿先生？你不活在世上吗？你不住房子、不吃要花钱买的黄油面包吗？你不用要花钱养的汽车吗？只要我还活在世上、你也活在世上，世俗的考量就永远作数。我以为你是个有钱人，你是个叫花子。」
 
 ===Original===
 He smiled a little contemptuously.
@@ -2522,9 +2571,10 @@ He smiled a little contemptuously.
 He bowed.
 
 ===Chinese===
+
 他微露讥色地笑了笑。
 
-“你可把事情弄得一团糟。”她刻薄地说，“你娶了个不爱你的女人——这个我料你是知道的吧？”
+「你可把事情弄得一团糟。」她刻薄地说，「你娶了个不爱你的女人——这个我料你是知道的吧？」
 
 他躬了躬身。
 
@@ -2536,11 +2586,12 @@ He was looking at her with a curious something which the woman could not quite u
 “I wanted you to postpone this wedding,” he went on softly. “I had an especial reason, a reason I will not give you, but which will interest you in a few months’ time. But you were fearful of losing your rich son-in-law. I didn’t realise then that that was your fear. I have satisfied myself—it really doesn’t matter how,” he said steadily, “that you are more responsible than I for this good match.”
 
 ===Chinese===
-“这些我全知道，卡思卡特夫人。”他说，“知道这一点时，最坏的我都明白了。您当年那样明显地筹谋这门婚事，是因为把我当成了约翰·斯坦德顿爵士的继承人，这一事实伤不着我，因为我见过的您这样的女人太多了。只是——”他耸了耸肩——“我必须承认，我原以为您跟其余那些世俗的母亲们有点不同——恕我又用了这个词。可您并不比她们强——说不定还更糟些。”他说着，若有所思的目光停在她脸上。
+
+「这些我全知道，卡思卡特夫人。」他说，「知道这一点时，最坏的我都明白了。您当年那样明显地筹谋这门婚事，是因为把我当成了约翰·斯坦德顿爵士的继承人，这一事实伤不着我，因为我见过的您这样的女人太多了。只是——」他耸了耸肩——「我必须承认，我原以为您跟其余那些世俗的母亲们有点不同——恕我又用了这个词。可您并不比她们强——说不定还更糟些。」他说着，若有所思的目光停在她脸上。
 
 他望着她，眼里有一种这女人捉摸不透的东西。她在哪儿见过这种眼神，不由自主地打了个寒噤。怒气在恐惧中熄灭了。
 
-“我原是要你推迟这门婚事的。”他柔声接着说，“我有一个特别的理由，一个我不会告诉你的理由，不过几个月之后，它自会引起你的兴味。可你当时生怕丢了这位阔女婿。我那时还没意识到你怕的是这个。如今我已经弄清楚了——用什么法子弄清楚的无关紧要，”他语气平稳地说，“这门‘好亲事’，你比我的责任更大。”
+「我原是要你推迟这门婚事的。」他柔声接着说，「我有一个特别的理由，一个我不会告诉你的理由，不过几个月之后，它自会引起你的兴味。可你当时生怕丢了这位阔女婿。我那时还没意识到你怕的是这个。如今我已经弄清楚了——用什么法子弄清楚的无关紧要，」他语气平稳地说，「这门『好亲事』，你比我的责任更大。」
 
 ===Original===
 He was a changed man. Mrs. Cathcart in her gusty rage could recognise this: there was a new soul, a new spirit, a new determination, and—that was it!—a new and terrible ferocity which shone from his eyes and for the moment hardened his face till it was almost terrible to look upon.
@@ -2548,9 +2599,10 @@ He was a changed man. Mrs. Cathcart in her gusty rage could recognise this: ther
 “Your daughter married me under a misapprehension. She told you all that I had to tell—almost all,” he corrected himself, “and I anticipated this visit. Had you not come I should have sent for you. Your daughter is as free as the air as far as I am concerned. I suppose your worldliness extends to a knowledge of the law? She can sue for a divorce tomorrow, and attain it without any difficulty and with little publicity.”
 
 ===Chinese===
+
 他已换了一个人。卡思卡特夫人纵然怒火翻腾，也看得出这一点：一个新的灵魂、一种新的精神、一股新的决绝，还有——对了，就是这个！——一种新的、骇人的凶悍，从他眼里透出来，一时间绷紧了他的脸，绷得几乎令人生畏。
 
-“你女儿是在误会之下嫁给我的。她已把我该说的一切都告诉了你——几乎是一切。”他更正道，“这次来访我也料到了。你今天不来，我也要打发人去请你。就我而言，你女儿自由得像空气一样。想必你的世故也包含一点法律常识？她明天就可以起诉离婚，不费吹灰之力就能判下来，还不至于闹得满城风雨。”
+「你女儿是在误会之下嫁给我的。她已把我该说的一切都告诉了你——几乎是一切。」他更正道，「这次来访我也料到了。你今天不来，我也要打发人去请你。就我而言，你女儿自由得像空气一样。想必你的世故也包含一点法律常识？她明天就可以起诉离婚，不费吹灰之力就能判下来，还不至于闹得满城风雨。」
 
 ===Original===
 A gleam of hope came to the woman’s face.
@@ -2564,13 +2616,14 @@ Edith did not stir. She stood the other side of the table, half facing her husba
 Edith still did not move.
 
 ===Chinese===
+
 这女人脸上掠过一线希望。
 
-“这个我倒没想到。”她半是自语地说，随即飞快转向女儿，她本是个说干就干的女人，“收拾你的东西，跟我走。”
+「这个我倒没想到。」她半是自语地说，随即飞快转向女儿，她本是个说干就干的女人，「收拾你的东西，跟我走。」
 
 伊迪丝纹丝不动。她站在桌子另一侧，半侧着身子对丈夫，正面对着母亲。
 
-“你听见斯坦德顿先生的话了。”卡思卡特夫人焦躁地说，“他给你开了一条脱身的路。他说的不假。离婚不费事就能办成。跟我走吧，你的衣裳我打发人来取。”
+「你听见斯坦德顿先生的话了。」卡思卡特夫人焦躁地说，「他给你开了一条脱身的路。他说的不假。离婚不费事就能办成。跟我走吧，你的衣裳我打发人来取。」
 
 伊迪丝依然不动。
 
@@ -2584,13 +2637,14 @@ Mrs. Cathcart, watching her, saw her features soften one by one, saw the lips pa
 “There’s a lot of truth and no end of decency in melodrama, Mrs. Cathcart,” said Gilbert.
 
 ===Chinese===
+
 卡思卡特夫人盯着她，只见她的五官一处一处舒展开来，只见她唇角绽出笑意，头向后一仰，一阵阵清亮的笑声在屋里回荡。
 
-“哦，母亲！”话音里那无尽的轻蔑，像鞭子一样抽在这女人身上，“你不了解我！跟你回去？跟他离婚？你疯了！他若真是富人，我说不定会的；可眼下，虽然我不爱他，虽然他若不爱我，我无权怪他、也确实不怪他，我的命已同他系在一起，我的位置在这里。”
+「哦，母亲！」话音里那无尽的轻蔑，像鞭子一样抽在这女人身上，「你不了解我！跟你回去？跟他离婚？你疯了！他若真是富人，我说不定会的；可眼下，虽然我不爱他，虽然他若不爱我，我无权怪他、也确实不怪他，我的命已同他系在一起，我的位置在这里。」
 
-“真是戏文！”年长的女人怒道。
+「真是戏文！」年长的女人怒道。
 
-“戏文里也大有真话，更不缺体面，卡思卡特夫人。”吉尔伯特说。
+「戏文里也大有真话，更不缺体面，卡思卡特夫人。」吉尔伯特说。
 
 ===Original===
 His mother-in-law stood livid with rage, then turning, flung out of the room, and they heard the front door slam behind her.
@@ -2604,17 +2658,18 @@ The girl dropped her eyes.
 “You have nothing to thank me for,” she said listlessly. “I have done you too much wrong for one little act to wipe out all the effects of my selfishness.”
 
 ===Chinese===
+
 他的岳母气得面色铁青，站了片刻，猛地转身冲出房间，接着他们听见前门在她身后砰地关上。
 
 这对结得离奇的夫妻彼此对望了几秒钟，然后吉尔伯特伸出了手。
 
-“谢谢你。”他说。
+「谢谢你。」他说。
 
 姑娘垂下了眼睛。
 
-“你没有什么可谢我的。”她无精打采地说，“我欠你的太多，区区一个小举动，抹不掉我自私自利的一切后果。”
+「你没有什么可谢我的。」她无精打采地说，「我欠你的太多，区区一个小举动，抹不掉我自私自利的一切后果。」
 
-## VI The Safe Agency / VI 保险柜商行
+## VI The Safe Agency / 六　保险柜商行
 
 ===Original===
 The City of London is filled, as all the world knows, with flourishing and well-established businesses.
@@ -2646,11 +2701,12 @@ The real tragedy and sorrow is to be found in the hundred and one little busines
 Some firms endeavour to establish themselves with violence, with a flourish of their largest trumpets. Some drift into business noiselessly, and in some mysterious way make good. Generally, one may suppose, they came with the invaluable asset of a “connection,” shifting up from the suburbs to a more impressive address.
 
 ===Chinese===
+
 在世人心目中，这座城市如画的愁苦，体现在天黑后横陈于河滨大道（the Embankment）的落魄残躯，或垂着眼睛、拖着脚步蹭过人行道边缘、捡寻弃置雪茄烟头的那些人身上。这已经够悲惨了，尽管我们怜悯的那些不幸者，对自己的命运其实比大多数人想象的要满足得多。
 
 真正的悲剧与哀愁，在于那形形色色欢天喜地开张的小生意，一口吞掉两三个乐观者多年的积蓄。从油漆清漆气味刺鼻的崭新办公室里发出的精美笺头，威风凛凛陈列在新书架上的空白账簿，每日大批寄出的函件，小册子和宣传单，说明表格，以及没有经验的广告主的全套行头，还有涓滴般流回来的回音——它们都是这场悲伤游戏的组成部分。
 
-有的商号力求以雷霆万钧之势立足，把最大的号角吹得震天响。有的悄无声息地漂进商界，又以某种神秘的方式站稳了脚跟。一般可以推测，后者带来了一份无价的资产——“人脉”，从郊区搬到了更显赫的地址。
+有的商号力求以雷霆万钧之势立足，把最大的号角吹得震天响。有的悄无声息地漂进商界，又以某种神秘的方式站稳了脚跟。一般可以推测，后者带来了一份无价的资产——「人脉」，从郊区搬到了更显赫的地址。
 
 ===Original===
 One of the businesses which came into existence in London in the year 1924 was a firm which was defined in the telephone book and in the directory as “The St. Bride’s Safe Company.” It dealt in new and secondhand safes, strong rooms and all the cunning machinery of protection.
@@ -2662,7 +2718,8 @@ The principal of the business was apparently a Midland gentleman, who engaged a 
 He found more supplies from time to time in addition to the floating stock-in-trade, and though orders came very infrequently, the proprietor of the concern cheerfully continued to pay the large rent and the fairly generous salaries of the staff.
 
 ===Chinese===
-1924年在伦敦开张的商号中，有一家在电话簿和工商名录里登记为“圣布莱德保险柜公司”（The St. Bride’s Safe Company）。它经营新旧保险柜、保险库房，以及一切精巧的防护器械。
+
+1924年在伦敦开张的商号中，有一家在电话簿和工商名录里登记为「圣布莱德保险柜公司」（The St. Bride's Safe Company）。它经营新旧保险柜、保险库房，以及一切精巧的防护器械。
 
 它仅有的一间陈列室里摆满了各牌各代的保险柜，新旧俱全，还有铁栅、防盗警铃、大大小小的现金柜——铁与钢所能做到的一切抵抗职业窃贼光顾的例证，这里应有尽有。
 
@@ -2702,7 +2759,7 @@ The door was locked when he tried it, and with a cheery smile the new proprietor
 ===Chinese===
 正是在前一章所载那桩惊人事变的次日，吉尔伯特·斯坦德顿（Gilbert Standerton）决定办几件事，其中一件便是买一只保险柜。
 
-他家里需要一只，至于为何非有这件家具不可，个中缘由不必细表。他从前从不觉得需要保险柜。一旦觉得需要，就想立刻弄到手。可惜——或者说幸好，视情形而定——他下这个决心的时候太晚，经营这种稀罕商品的店家大多已经打烊。他赶到金融城时已过六点。
+他家里需要一只，至于为何非有这件家具不可，个中缘由不必细表。他从前从不觉得需要保险柜。一旦觉得需要，就想立刻弄到手。可惜——或者说幸好，视情形而定——他下这个决心的时候太晚，经营这种稀罕商品的店家大多已经打烊。他赶到伦敦金融城时已过六点。
 
 那晚蒂明斯先生早早走了，但他留下了一位再称职不过的代理。
 
@@ -2726,19 +2783,20 @@ Gilbert entered, and the door was bolted behind him.
 “I want a small one,” said the other. “I would like a secondhand Chubb if you have one.”
 
 ===Chinese===
-“我们打烊了，”他说，“恐怕我的经理已经回家了。我能为您效劳吗？”
+
+「我们打烊了，」他说，「恐怕我的经理已经回家了。我能为您效劳吗？」
 
 吉尔伯特看着他。
 
-“是的，”他缓缓地说，“我想买一只保险柜。”
+「是的，」他缓缓地说，「我想买一只保险柜。」
 
-“那我也许能帮上忙，”这位先生和颜悦色地说，“请进来好吗？”
+「那我也许能帮上忙，」这位先生和颜悦色地说，「请进来好吗？」
 
 吉尔伯特走进去，门在他身后重新上了闩。
 
-“您要什么样的保险柜？”那人问。
+「您要什么样的保险柜？」那人问。
 
-“我要一只小的，”这一位说，“要是有的话，我想要一只二手的查布（Chubb）。”
+「我要一只小的，」这一位说，「要是有的话，我想要一只二手的查布（Chubb）。」
 
 ===Original===
 “I think I have got the very thing. I suppose you want it for your office?”
@@ -2754,11 +2812,12 @@ He was on his way out, when he saw the great safe which stood at the end of the 
 It was rather out of the ordinary, being about eight feet in height and about that width. It looked for all the world like a great steel wardrobe. Three sets of locks guarded the interior, and there was in addition a small combination lock.
 
 ===Chinese===
-“我想我这里正好有一只。您是要放在办公室用吧？”
+
+「我想我这里正好有一只。您是要放在办公室用吧？」
 
 吉尔伯特摇头。
 
-“不，是家里用，”他简短地说，“而且我希望能马上送到。”
+「不，是家里用，」他简短地说，「而且我希望能马上送到。」
 
 他把各式藏放贵重物品的容器检视了一遍，终于选定了一只。
 
@@ -2786,23 +2845,24 @@ The man smiled at him and stroked his upturned moustache thoughtfully.
 “It is quite usual,” said the other briefly. He tapped the sides with his knuckles in a reflective mood. “It is rather an expensive piece of property.”
 
 ===Chinese===
-“那是一只非常气派的保险柜。”吉尔伯特说。
 
-“可不是吗？”对方漫不经心地说。
+「那是一只非常气派的保险柜。」吉尔伯特说。
 
-“那一只什么价？”
+「可不是吗？」对方漫不经心地说。
 
-“已经卖掉了。”东家有点粗声粗气地说。
+「那一只什么价？」
 
-“卖掉了？我想看看内部。”吉尔伯特说。
+「已经卖掉了。」东家有点粗声粗气地说。
+
+「卖掉了？我想看看内部。」吉尔伯特说。
 
 那人朝他笑了笑，若有所思地捻着上翘的胡髭。
 
-“很抱歉不能从命，”他说，“实情是，新买主付清货款时把钥匙一并带走了。”
+「很抱歉不能从命，」他说，「实情是，新买主付清货款时把钥匙一并带走了。」
 
-“那太遗憾了，”吉尔伯特说，“因为这是我所见过的最有趣的保险柜之一。”
+「那太遗憾了，」吉尔伯特说，「因为这是我所见过的最有趣的保险柜之一。」
 
-“这很常见。”对方简短地说。他用指节若有所思地叩着箱壁。“这件家什可相当值钱。”
+「这很常见。」对方简短地说。他用指节若有所思地叩着箱壁。「这件家什可相当值钱。」
 
 ===Original===
 “It looks as if you had it here permanently.”
@@ -2820,9 +2880,10 @@ With a pleasant good night he was ushered out of the shop, and the door was clos
 Though he was a very clever man in more ways than one, it is a curious fact that he never placed his customer until many months afterwards.
 
 ===Chinese===
-“瞧这架势，倒像是要在这里安家落户了。”
 
-“可不是吗？”对方心不在焉地说，“我总得让它住得舒舒服服的。”
+「瞧这架势，倒像是要在这里安家落户了。」
+
+「可不是吗？」对方心不在焉地说，「我总得让它住得舒舒服服的。」
 
 他一笑，随即领路走向铺子的另一头。
 
@@ -2830,7 +2891,7 @@ Though he was a very clever man in more ways than one, it is a curious fact that
 
 在愉快的道别声中，他被送出店门，门在他身后关上了。
 
-“我从前在哪儿见过你这张脸来着？”东家自言自语道。
+「我从前在哪儿见过你这张脸来着？」东家自言自语道。
 
 此人虽然在方方面面都精明过人，但说来奇怪，直到好几个月之后，他才认出这位顾客是谁。
 
@@ -2842,7 +2903,7 @@ Three men sat in the inner room of a City office. The outer door was locked, the
 The men sat at a table, discussing a frugal lunch which had been brought in from a restaurant nearby, and talking together in low tones.
 
 ===Chinese===
-三个人坐在伦敦城一间写字间的里屋。外门上了锁，连通外间办公室与这间内室的门却敞开着。
+三个人坐在伦敦金融城一间写字间的里屋。外门上了锁，连通外间办公室与这间内室的门却敞开着。
 
 三人围桌而坐，一边吃着附近餐馆送来的一顿简便午餐，一边低声交谈。
 
@@ -3200,7 +3261,7 @@ His home was the upper part of a house over a tobacconist's in a small street of
 ===Chinese===
 探长朝旁边一摆头；沃利斯先生补完刚才被打断的那一躬，走出门去，上了大街。
 
-他的每一举动都处于何等严密的监视之下，这他比谁都清楚。就在踏出警局的那一刻，他知道街角那个貌似游手好闲的闲汉已经咬上了他，会一路跟到底，直到把他移交给下一位盯梢的便衣。一段巡区接一段巡区，从伦敦城这头到那头，那些警觉的眼睛绝不离开他；他睡下的时候，寓所的前门后门都会有人把守。他动一动，整个伦敦——凡是他看得上眼的那个伦敦——就知道这一动的全部底细。
+他的每一举动都处于何等严密的监视之下，这他比谁都清楚。就在踏出警局的那一刻，他知道街角那个貌似游手好闲的闲汉已经咬上了他，会一路跟到底，直到把他移交给下一位盯梢的便衣。一段巡区接一段巡区，从伦敦金融城这头到那头，那些警觉的眼睛绝不离开他；他睡下的时候，寓所的前门后门都会有人把守。他动一动，整个伦敦——凡是他看得上眼的那个伦敦——就知道这一动的全部底细。
 
 他的家在查令十字路旁一条小巷里，一家烟店楼上的部分。他悠哉游哉地朝他那套复式小公寓走去，并不因为知道街这边一个无辜的行商、街那边一个背着广告牌貌似回家去的挂牌广告人在监视他，就加快半分脚步。他在查令十字路停下买了些雪茄，在阿罕布拉剧院附近过了街，十分钟后便打开了店铺旁边那条窄过道的门——由那儿，他可以径自上楼，进他楼上的那套房间。
 
@@ -3302,7 +3363,7 @@ The first detective was considerably interested.
 
 「我料他去不了什么值得跟的地方，不过车我已经备在拐角了。」
 
-「我倒要车他一程。」第二个人恨恨地说，「他昨晚跟伦敦市警察的惠特林探长说我什么，你听说了吗？」
+「我非收拾他不可。」第二个人恨恨地说，「他昨晚跟伦敦市警察的惠特林探长说我什么，你听说了吗？」
 
 头一个侦探顿时来了兴致。
 
@@ -3374,7 +3435,7 @@ There was a little silence.
 "That's true, sir," said the second man. "The sergeant and I have not left this place since Wallis went in."
 
 ===Chinese===
-「还没出去？」探长倒抽一口气，「半小时前，有人看见一个同他相貌相符的男子，走出金匠公会的伦敦城分行。保险柜被撬了，价值两万英镑的珠宝被劫走。」
+「还没出去？」探长倒抽一口气，「半小时前，有人看见一个同他相貌相符的男子，走出金匠公会的伦敦金融城分行。保险柜被撬了，价值两万英镑的珠宝被劫走。」
 
 一时无人说话。
 
@@ -3400,7 +3461,7 @@ His underlings wisely offered no solution.
 
 他的部下们很识相，没有提出任何解释。
 
-## VIII The Wife Who Did Not Love / VIII 不爱丈夫的妻子
+## VIII The Wife Who Did Not Love / 八　不爱丈夫的妻子
 
 ===Original===
 Mr. Warrell, of the firm of Warrell & Bird, prided himself upon being a man of the world, and was wont to admit, in a mild spirit of boastfulness, in which even middle-aged and respectable gentlemen occasionally indulge, that he had been in some very awkward situations. He had inferred that he had escaped from those situations with some credit to himself.
@@ -3418,6 +3479,7 @@ A few minutes later Mrs. Cathcart sailed into the drawing-room, a little harder 
 “Well, Warrell,” she said briskly, “what machination of the devil has brought you here? Sit down, won’t you?”
 
 ===Chinese===
+
 沃雷尔-伯德律师事务所（Warrell & Bird）的沃雷尔先生（Mr. Warrell）自诩老于世故，惯于带着一种温和的自夸口气——连体面的中年绅士偶尔也难免沾染——承认自己经历过一些非常棘手的场面。他的言外之意是，他从那些场面里脱身时，还颇给自己挣了几分光彩。
 
 凡是生意兴隆、门庭广开的股票经纪人，迟早都要面对一桩微妙的差事：向某个鲁莽轻率的投机客讲明白，他的钱投得何等鲁莽、冒了多大的风险。
@@ -3426,11 +3488,11 @@ A few minutes later Mrs. Cathcart sailed into the drawing-room, a little harder 
 
 不动声色的科尔（Cole）放他进门，科尔的脸色随即沉了下来，因为他知道这类来访的分量——仆人们自有那种神秘的法子，能探知主人太太们内心的秘密——沃雷尔先生的到来，通常紧跟着一段紧缩开支、厉行节俭的时期。
 
-“夫人马上见您。”他回来传话道。
+「夫人马上见您。」他回来传话道。
 
 几分钟后，卡思卡特夫人仪态万方地走进客厅，脸色比平日更硬了几分，沃雷尔先生暗想，并纳闷缘故。
 
-“哎呀，沃雷尔，”她干干脆脆地说，“是哪路鬼机灵把你引来的？坐吧？”
+「哎呀，沃雷尔，」她干干脆脆地说，「是哪路鬼机灵把你引来的？坐吧？」
 
 ===Original===
 He seated himself deliberately. He placed his hat upon the floor, and peeling his gloves, deposited them with unnecessary care in the satin-lined interior.
@@ -3446,15 +3508,16 @@ He knew that Mrs. Cathcart would ordinarily desire nothing better than a tribute
 She nodded.
 
 ===Chinese===
+
 他不慌不忙地落了座。他把帽子搁在地板上，褪下手套，又以那种多余的细致把它们收进帽子里衬着缎子的内膛。
 
-“什么事？”卡思卡特夫人不耐烦地问，“加拿大太平洋铁路股（Canadian Pacifics）又跌了？”
+「什么事？」卡思卡特夫人不耐烦地问，「加拿大太平洋铁路股（Canadian Pacifics）又跌了？」
 
-“还微涨了一点，”沃雷尔先生说，脸上挂着既想安抚又想恭维的笑，“我认为您对加拿大太平洋铁路股的看法十分在理。”
+「还微涨了一点，」沃雷尔先生说，脸上挂着既想安抚又想恭维的笑，「我认为您对加拿大太平洋铁路股的看法十分在理。」
 
 他知道，换作平常，卡思卡特夫人最乐意不过听人称许她的判断力，可这回她把恭维撇在了一边，因为她明白，他绝非大老远从斯罗格莫顿街（Throgmorton Street）赶来，专为说几句夸她眼力的好话。
 
-“我把心里的话全说出来吧，”沃雷尔先生继续道，字斟句酌，并力图摆出一副苦相，好把他的坦白变成看得见摸得着的东西，“您欠我们大约七百镑，卡思卡特夫人。”
+「我把心里的话全说出来吧，」沃雷尔先生继续道，字斟句酌，并力图摆出一副苦相，好把他的坦白变成看得见摸得着的东西，「您欠我们大约七百镑，卡思卡特夫人。」
 
 她点点头。
 
@@ -3474,17 +3537,18 @@ She nodded.
 He had launched his bombshell.
 
 ===Chinese===
-“你们手里有充足的抵押品嘛。”她说。
 
-“这我明白，”他应道，眼睛望着天花板，“问题在于，您是否准备用实实在在的现金，把我们应收的差额补足。”
+「你们手里有充足的抵押品嘛。」她说。
 
-“这根本不成问题，”她粗声粗气地说，“就我这头而言，我连七百先令也拿不出来。”
+「这我明白，」他应道，眼睛望着天花板，「问题在于，您是否准备用实实在在的现金，把我们应收的差额补足。」
 
-“假如，”沃雷尔先生提议道，目光仍旧上望，“假如我能找到一位买主，愿意出一千镑买下您那条项链——我记得那是您押在我们这里的物件——您意下如何？”
+「这根本不成问题，」她粗声粗气地说，「就我这头而言，我连七百先令也拿不出来。」
 
-“它的价值远不止这个数。”卡思卡特夫人尖刻地说。
+「假如，」沃雷尔先生提议道，目光仍旧上望，「假如我能找到一位买主，愿意出一千镑买下您那条项链——我记得那是您押在我们这里的物件——您意下如何？」
 
-“或许，”对方说，“可我急着别让这事见报。”
+「它的价值远不止这个数。」卡思卡特夫人尖刻地说。
+
+「或许，」对方说，「可我急着别让这事见报。」
 
 他把炸弹投下去了。
 
@@ -3502,15 +3566,16 @@ She went white.
 He might have added, this good business man, that his insurance policy would not have covered such a loss, for when premiums are adjusted to cover the risk of a stockbroker’s office, they do not as a rule foreshadow the possibility of a jewel robbery.
 
 ===Chinese===
-“你到底是什么意思？”她诘问道，霍然起身，居高临下地怒视着他。
 
-“请别误会，”他赶忙说，“我一句话就能讲清。您的钻石项链被人从我的保险柜里偷走了。”
+「你到底是什么意思？」她诘问道，霍然起身，居高临下地怒视着他。
 
-“偷走了！”
+「请别误会，」他赶忙说，「我一句话就能讲清。您的钻石项链被人从我的保险柜里偷走了。」
+
+「偷走了！」
 
 她的脸刷地白了。
 
-“偷走了，”沃雷尔先生说，“是一伙窃贼干的，过去十二个月里，他们一直在伦敦金融城活动。您瞧，亲爱的卡思卡特夫人，”他继续道，“这对咱们双方都是个尴尬透顶的局面。我不愿让我的客户知道，我收受女士的珠宝作差额抵押；而您呢，”他竟无礼地伸手指了指，以加重语气，“我想，也不愿让您的朋友们知道，您竟然到了要押上那些珠宝的地步。”他耸了耸肩。“当然，我本可以把这事报告警方，发出去一份项链的描述，说不定还能从保险公司把损失追回来，但我不愿那么做。”
+「偷走了，」沃雷尔先生说，「是一伙窃贼干的，过去十二个月里，他们一直在伦敦金融城活动。您瞧，亲爱的卡思卡特夫人，」他继续道，「这对咱们双方都是个尴尬透顶的局面。我不愿让我的客户知道，我收受女士的珠宝作差额抵押；而您呢，」他竟无礼地伸手指了指，以加重语气，「我想，也不愿让您的朋友们知道，您竟然到了要押上那些珠宝的地步。」他耸了耸肩。「当然，我本可以把这事报告警方，发出去一份项链的描述，说不定还能从保险公司把损失追回来，但我不愿那么做。」
 
 这位精明的生意人本可以再补一句：他的保险单根本保不了这种损失，因为保险费既是照股票经纪行所冒的风险核定的，照例不会预见遭珠宝劫案的可能。
 
@@ -3530,7 +3595,8 @@ She turned upon him with a hard smile.
 “My new son-in-law!” she scoffed. “Good Lord!”
 
 ===Chinese===
-“我情愿自己承担这笔损失，”他继续说，“也就是说，我情愿自己掏腰包，补上一笔合理的数目，既为您，也为我。反过来说，您若不答应我的提议，我便别无选择，只能把这事原原本本、不，*原原本本*，”他加重语气重复道，“报告警方和报馆。您看如何？”
+
+「我情愿自己承担这笔损失，」他继续说，「也就是说，我情愿自己掏腰包，补上一笔合理的数目，既为您，也为我。反过来说，您若不答应我的提议，我便别无选择，只能把这事原原本本、不，*原原本本*，」他加重语气重复道，「报告警方和报馆。您看如何？」
 
 卡思卡特夫人若说实话，本可以承认自己全然没了主意。
 
@@ -3538,11 +3604,11 @@ She turned upon him with a hard smile.
 
 沃雷尔先生显然想到了它的情感价值，因为他接着说——
 
-“若不是这类珠宝自有情缘在内，我倒可以提议，您那位新姑爷说不定肯补上您的损失。”
+「若不是这类珠宝自有情缘在内，我倒可以提议，您那位新姑爷说不定肯补上您的损失。」
 
 她带着冷硬的笑转向他。
 
-“我那位新姑爷！”她嗤笑道，“老天爷！”
+「我那位新姑爷！」她嗤笑道，「老天爷！」
 
 ===Original===
 Warrell knew Standerton, and regarded him as one of Fortune’s favourites, and was in no doubt as to his financial stability.
@@ -3562,21 +3628,22 @@ He rose with her, picked up his hat, and exhumed his buried gloves.
 “I am too busy pitying myself,” she said shortly.
 
 ===Chinese===
+
 沃雷尔认得斯坦德顿，把他看作命运的宠儿，对他的财力稳固没有半点怀疑。
 
-这女人话音里的轻蔑叫他大为震动——只有金融城的人听到有人低声质疑绩优股的信用，才会那样震动。
+这女人话音里的轻蔑叫他大为震动——只有伦敦金融城的人听到有人低声质疑绩优股的信用，才会那样震动。
 
 一时间他竟忘了此行的目的。
 
 他本想讨一句解释，但又觉得，卡思卡特夫人的经纪人无权过问她的家务事。
 
-“你可把我害进了一个天大的烂摊子，沃雷尔。”她说着站起身。
+「你可把我害进了一个天大的烂摊子，沃雷尔。」她说着站起身。
 
-他随她起身，拾起帽子，把埋在帽子里的一双又手套了出来。
+他随她起身，拾起帽子，把埋在帽子里的一双手套又掏了出来。
 
-“这实在棘手，”他说，“对您棘手至极，对我自己也棘手至极，亲爱的卡思卡特夫人。我处于这般窘境，您一定会怜悯我的。”
+「这实在棘手，」他说，「对您棘手至极，对我自己也棘手至极，亲爱的卡思卡特夫人。我处于这般窘境，您一定会怜悯我的。」
 
-“我自己还顾不上怜悯自己呢。”她简短地说。
+「我自己还顾不上怜悯自己呢。」她简短地说。
 
 ===Original===
 She sat in the drawing-room alone after the broker’s departure.
@@ -3592,13 +3659,14 @@ Mrs. Cathcart had referred to it herself in these terms, and an uncomfortable fe
 Mrs. Cathcart shrugged her shoulders. There was nothing to be done; she must trust to luck. She could not imagine that Edith would ever feel the need of the jewel; yet if her husband was poor, and she was obsessed with this absurd sense of loyalty to the man who had deceived her, there might be a remote possibility that from a sheer quixotic desire to help her husband, she would make inquiries as to the whereabouts of the necklace.
 
 ===Chinese===
+
 经纪人走后，她独自坐在客厅里。
 
 她该怎么办？因为沃雷尔不知道的是：那条项链并不是她的。那是老上校当年为女儿重新镶配的一条，并且按父亲遗嘱留给了姑娘。
 
 一个只有母女二人的家庭圈子，对财产行使着公有权利，这在人丁更旺的人家看来也许颇为新奇。伊迪丝虽明知那件首饰是自己的，母亲佩戴它时她却毫无异议，甚至从未暗示过，她宁愿把它归入她自己那点寒酸的首饰收藏。
 
-然而它一直被叫作“伊迪丝的项链”。
+然而它一直被叫作「伊迪丝的项链」。
 
 卡思卡特夫人自己也这么称呼它；而母女失和以来一桩叫人难堪的事，便是这条项链、以及它押在经纪人手里的问题。
 
@@ -3615,16 +3683,16 @@ She stopped halfway up to allow the maid to overtake her with the letters which 
 The letter dropped from Mrs. Cathcart’s hand. She stood on the stairs transfixed.
 
 ===Chinese===
+
 伊迪丝不是那种人，卡思卡特夫人想。这个念头令人宽慰，她想着上了楼，回自己房间去。
 
 走到半途，她停下来，让端着刚送到的一叠信件的女仆先过去。她微微一怔，认出头一封信上正是女儿的笔迹，便撕开了信封。信很短：——
 
 > 信上写道：
-> “亲爱的妈妈：可否请您安排，把父亲留给我的项链交还给我。如今我觉得，哪怕只为我丈夫的体面着想，我也得摆出些排场来。”
+> 「亲爱的妈妈：可否请您安排，把父亲留给我的项链交还给我。如今我觉得，哪怕只为我丈夫的体面着想，我也得摆出些排场来。」
 
 信从卡思卡特夫人手里飘落。她僵立在楼梯上。
 
----
 ===Original===
 Edith Standerton was superintending the arrangement of the lunch table when her husband came in. Life had become curiously systematised in the St. John’s Wood house.
 
@@ -3637,7 +3705,8 @@ They were strangers, and every day taught each something about the other. Gilber
 She, for her part, had found a force she had not reckoned on, a vitality and a doggedness of purpose which she had never seen before their marriage. He could be entertaining, too, in the rare intervals when they were alone together. He was a traveller, had visited Persia, Arabia, and the less known countries of Eastern Asia.
 
 ===Chinese===
-丈夫进门时，伊迪丝·斯坦德顿正照管着午餐桌的摆设。圣约翰林（St. John’s Wood）这座宅子里的日子，已经变得井井有条得离奇。
+
+丈夫进门时，伊迪丝·斯坦德顿正照管着午餐桌的摆设。圣约翰林（St. John's Wood）这座宅子里的日子，已经变得井井有条得离奇。
 
 这两个年轻人从前谁也不曾想到，竟能像如今这样共同生活：和和美美，彼此体恤，却显然没有一丝爱的迹象，双方都不露半点柔情。
 
@@ -3659,11 +3728,12 @@ It piqued her too, after a while, that he should have any secrets from her—a s
 Though they had not achieved the friendly and peculiar relationship of man and wife, there had grown up between them a friendship which the girl told herself (and did her best to believe) was of a more enduring character than that which marriage qua marriage could produce. It was a comradeship in which much was taken for granted; she took for granted that he loved her, and entered into the marriage with no other object. That was a comforting basis for friendship with any woman.
 
 ===Chinese===
+
 她从未再提起那个可怕的婚礼之夜发生的事。这一点上，她的判断或许出了岔子。她见过一张美得出奇的琴手的脸，而她对这个细枝末节也许过分留意了。丈夫心底某处藏着一个秘密，那秘密是什么，她只能猜。她猜它多少与某个女人有牵连——这话说出来的，是她身上女人的那一面。
 
 无论对丈夫，还是对那个在新婚之夜借小提琴颤动的琴弦传递消息的无名氏，她都不怀怨怼。
 
-只是，她对自己说，这事“蹊跷”。她想知道究竟。她有着年轻人健康的好奇。真相也许会让她震惊，也许会让她对那个她冠着其姓的男人怀起不灭的鄙夷，可她还是想知道。
+只是，她对自己说，这事「蹊跷」。她想知道究竟。她有着年轻人健康的好奇。真相也许会让她震惊，也许会让她对那个她冠着其姓的男人怀起不灭的鄙夷，可她还是想知道。
 
 过了一阵，连他竟对她保有秘密这一点也激恼了她——想想两人之间那层异乎寻常的关系，这心态未免古怪，却也全然可以理解。
 
@@ -3679,13 +3749,14 @@ There is no man or woman in the world who does not think that the chance in a mi
 Plato may have stopped dead in his conduct of other friendships, his philosophies may have frizzled hopelessly and helplessly, and have been evaporated to thin vapour before the fire of natural love. A thousand witnesses may rise to testify to the futility of friendship in two people of opposite sex, but there always is the “you” and the “me” in the world, who defies experience, and comes with sublime faith to show how different will be the result to that which has attended all previous experiments.
 
 ===Chinese===
+
 他这一边则想当然地认为，她的灵魂不屑于欺骗，她为人坦荡，尽管她的坦荡几乎把他伤到死。他在其中察觉出一种对自己异乎寻常的敬重，虽说在他更讲逻辑的时刻，他会争辩说她对任何男人都会同样磊落。
 
 她自己则往这份友谊里织进了一种奇特的、无性的罗曼司——说它无性，是因为她自以为在其中看见了一个大功告成的理想，古往今来的青年都曾向它攀登，却无一人功成名就。
 
 世上无论男女，没有一个不觉得那百万分之一的机缘可能落在自己头上；没有一个人生性自卑到不肯相信，冥冥中为自己造出了那万般铁律之外的例外。
 
-柏拉图（Plato）主持别的友谊时说不定也栽过跟头，他的哲学也许曾在天性的爱火面前无可奈何地烤得噼啪作响、蒸腾成薄雾。一千名证人可以起立作证，异性二人之间的友谊终归徒劳，可世上永远有那么一个“你”、一个“我”，蔑视一切前车之鉴，怀着崇高的信心前来证明：落到自己头上的结局，将与以往一切实验的结局截然不同。
+柏拉图（Plato）主持别的友谊时说不定也栽过跟头，他的哲学也许曾在天性的爱火面前无可奈何地烤得噼啪作响、蒸腾成薄雾。一千名证人可以起立作证，异性二人之间的友谊终归徒劳，可世上永远有那么一个「你」、一个「我」，蔑视一切前车之鉴，怀着崇高的信心前来证明：落到自己头上的结局，将与以往一切实验的结局截然不同。
 
 ===Original===
 As she told herself, if there had been the slightest spark of love in her bosom for this young man who had come into her life with some suddenness, and had gone out in a sense so violently, only to return in another guise, if there had been the veriest smouldering ember of the thing called love in her heart, she would have been jealous, just a little jealous, of the interests which drew him away from her every night, and often brought him home when the grey dawn was staining the blue of the East.
@@ -3755,19 +3826,20 @@ He looked up with a start.
 “Any friends you have,” she said, “that rather nice man Mr. Frankfort, and—Who else?” she asked.
 
 ===Chinese===
-吉尔伯特一上午都在外面，从金融城回来时面有倦色。
 
-彼此交换一个微笑——一方略牵强、略冷硬，另一方略怅惘、略感伤——已成为两人例行的寒暄；那句“昨晚睡得好吗”也是一样，谁先想起这句别开生面的问话，它便归谁所有。
+吉尔伯特一上午都在外面，从伦敦金融城回来时面有倦色。
+
+彼此交换一个微笑——一方略牵强、略冷硬，另一方略怅惘、略感伤——已成为两人例行的寒暄；那句「昨晚睡得好吗」也是一样，谁先想起这句别开生面的问话，它便归谁所有。
 
 正吃着午饭，她忽然问——
 
-“你想让我办个晚宴吗？”
+「你想让我办个晚宴吗？」
 
 他一怔，抬起头来。
 
-“办晚宴！”他不肯相信似的说，随即看见她的脸沉了下去，多少意识到她此举也许是一种牺牲，便又添了一句：“我看这主意好极了。你想请谁？”
+「办晚宴！」他不肯相信似的说，随即看见她的脸沉了下去，多少意识到她此举也许是一种牺牲，便又添了一句：「我看这主意好极了。你想请谁？」
 
-“你有什么朋友就请谁，”她说，“那位挺不错的弗兰克福特先生（Mr. Frankfort），还有——还有谁？”她问。
+「你有什么朋友就请谁，」她说，「那位挺不错的弗兰克福特先生（Mr. Frankfort），还有——还有谁？」她问。
 
 ===Original===
 He smiled a little grimly.
@@ -3787,21 +3859,22 @@ He looked at her curiously.
 “Why did you say that so queerly?”
 
 ===Chinese===
+
 他笑得有几分冷。
 
-“我看，那位挺不错的弗兰克福特先生差不多就耗尽了我朋友的全部存货，”他轻笑着说，“咱们还可以请沃雷尔。”
+「我看，那位挺不错的弗兰克福特先生差不多就耗尽了我朋友的全部存货，」他轻笑着说，「咱们还可以请沃雷尔。」
 
-“沃雷尔是谁？哦，我知道了，”她赶忙说，“他是母亲的经纪人。”
+「沃雷尔是谁？哦，我知道了，」她赶忙说，「他是母亲的经纪人。」
 
 他好奇地看着她。
 
-“你母亲的经纪人，”他缓缓重复了一遍，“真是他？”
+「你母亲的经纪人，」他缓缓重复了一遍，「真是他？」
 
-“怎么了？”她问。
+「怎么了？」她问。
 
-“什么怎么了？”他避而不答。
+「什么怎么了？」他避而不答。
 
-“你说这话怎么那么怪？”
+「你说这话怎么那么怪？」
 
 ===Original===
 “I did not know that I did,” he said carelessly, “only somehow one doesn’t associate your mother with a broker. Yet I suppose she finds an agent necessary in these days. You see, he is my broker too.”
@@ -3819,19 +3892,20 @@ She looked up, her eyes filled with tears.
 “Please do not be horrid,” she said. “You know that is impossible.”
 
 ===Chinese===
-“我不知道我说得怪，”他漫不经心地说，“只是不知怎么，人们想不到你母亲会跟经纪人打交道。不过我想，如今她也少不了要有个代理。你要知道，他也是我的经纪人。”
 
-“还有谁？”她问。
+「我不知道我说得怪，」他漫不经心地说，「只是不知怎么，人们想不到你母亲会跟经纪人打交道。不过我想，如今她也少不了要有个代理。你要知道，他也是我的经纪人。」
 
-“我娘家这一头嘛，”他佯装郑重地说，“我想不出一个人。你母亲怎么样？”
+「还有谁？」她问。
 
-“我可以请一两位好人选。”她没接这个话茬，继续说。
+「我家亲戚这一头嘛，」他佯装郑重地说，「我想不出一个人。你母亲怎么样？」
 
-“你母亲怎么样？”他又说了一遍。
+「我可以请一两位好人选。」她没接这个话茬，继续说。
+
+「你母亲怎么样？」他又说了一遍。
 
 她抬起头，眼里噙满了泪。
 
-“请别这么刻薄，”她说，“你知道那是不可能的。”
+「请别这么刻薄，」她说，「你知道那是不可能的。」
 
 ===Original===
 “Not at all,” he answered cheerfully. “I made the suggestion in all good faith; I think it is a good one. After all, there is no reason why this absurd quarrel should go on. I admit I felt very sore with her; but then I even felt sore with you!”
@@ -3849,19 +3923,20 @@ He spoke half to himself, though he looked at the girl. It seemed to her that he
 “None,” he said. His tone was a little louder than usual, it was almost defiant. “I am speaking hypothetically.
 
 ===Chinese===
-“一点也不刻薄，”他轻快地答道，“我这提议是一片诚意；我看这是个好主意。说到底，这场荒唐的龃龉没有理由拖下去。我承认我曾对她深怀怨气；可那时候我连你都有怨气呢！”
+
+「一点也不刻薄，」他轻快地答道，「我这提议是一片诚意；我看这是个好主意。说到底，这场荒唐的龃龉没有理由拖下去。我承认我曾对她深怀怨气；可那时候我连你都有怨气呢！」
 
 他望着她，目光并不苛刻。
 
-“那怨气正在慢慢消散。”他说。
+「那怨气正在慢慢消散。」他说。
 
 这话半是对自己说的，虽然他望着姑娘。在她听来，他是在力图说服自己去相信一件他自己也不全信的事。
 
-“真不可思议，”他说，“一旦真正的大难临头，那些小事、小烦忧、招人不痛快的小由头，便统统不见了。”
+「真不可思议，」他说，「一旦真正的大难临头，那些小事、小烦忧、招人不痛快的小由头，便统统不见了。」
 
-“你的大难是什么？”她问，敏捷地抓住他在那一失防的瞬间送上门的破绽。
+「你的大难是什么？」她问，敏捷地抓住他在那一失防的瞬间送上门的破绽。
 
-“没有什么。”他说。嗓门比平时高了些，几乎带着挑衅。“我是打比方。
+「没有什么。」他说。嗓门比平时高了些，几乎带着挑衅。「我是打比方。
 
 ===Original===
 “I have no trouble save the very obvious troubles of life,” he went on. “You were a trouble to me for quite a little time, but you are not any more.”
@@ -3875,15 +3950,16 @@ He shook his head.
 “I do not think you have,” he said, “not the hash that you imagine. Other circumstances have conspired to disfigure what was a pleasant outlook. It is unfortunate that our marriage has not proved to be all that I dreamt it would be, but then dreams are very unstable foundations to the fabric of life. You would not think that I was a dreamer, would you?” he said quickly with that ready smile of his, those eyes that creased into little lines at the corners. “You would not imagine me as a romancist, though I am afraid I was.”
 
 ===Chinese===
-“我除了人生在世明摆着的那些烦难，别无烦恼，”他继续道，“你曾叫我烦心了好一阵子，如今可不了。”
 
-“你说这话我很高兴，”她轻声说，“我想和你做真正的好朋友，吉尔伯特——我想做你真正的好朋友。恐怕我把你的生活搞得一团糟了。”
+「我除了人生在世明摆着的那些烦难，别无烦恼，」他继续道，「你曾叫我烦心了好一阵子，如今可不了。」
+
+「你说这话我很高兴，」她轻声说，「我想和你做真正的好朋友，吉尔伯特——我想做你真正的好朋友。恐怕我把你的生活搞得一团糟了。」
 
 她已从桌边起身，站着俯视他。
 
 他摇了摇头。
 
-“我不这么认为，”他说，“不是你想象的那种糟。是别的境遇串通起来，把本来不错的景致毁了。我们的婚姻结果不是我梦寐的那样，这固然不幸，可梦想本来就是生活大厦极不牢靠的地基。你看不出我是个爱做梦的人吧？”他飞快地说了一句，脸上挂着那副现成的笑，眼角漾起细纹。“你也想不到我是个好空想的人吧，可惜我从前正是。”
+「我不这么认为，」他说，「不是你想象的那种糟。是别的境遇串通起来，把本来不错的景致毁了。我们的婚姻结果不是我梦寐的那样，这固然不幸，可梦想本来就是生活大厦极不牢靠的地基。你看不出我是个爱做梦的人吧？」他飞快地说了一句，脸上挂着那副现成的笑，眼角漾起细纹。「你也想不到我是个好空想的人吧，可惜我从前正是。」
 
 ===Original===
 “You are, you mean,” she corrected.
@@ -3905,21 +3981,22 @@ She pressed her lips together, and for one moment felt a wave of unreasoning ang
 He waited until he heard the door close in her room above, and then he went out with a little smile in which there were tears almost, but in which there was no merriment.
 
 ===Chinese===
-“你是说‘如今还是’。”她纠正道。
+
+「你是说『如今还是』。」她纠正道。
 
 他对此未作回答。
 
 晚宴的事是后来又提起的，那时他正准备出门。
 
-“你大概不愿留下来商量商量吧。”她怯怯地提议。
+「你大概不愿留下来商量商量吧。」她怯怯地提议。
 
 他犹豫了一下。
 
-“再没有比这更合我心意的了，”他说，“只是”——他看了看表。
+「再没有比这更合我心意的了，」他说，「只是」——他看了看表。
 
 她抿紧嘴唇，有一瞬间感到一阵无名火掠过全身。这当然荒唐，他每到这个时辰总要出门，实在没有理由让他留下。
 
-“咱们改天再商量吧。”她冷冷地说，撂下他便走，再没多说一个字。
+「咱们改天再商量吧。」她冷冷地说，撂下他便走，再没多说一个字。
 
 他等到听见楼上她房门关上，才出门去，唇边挂着一丝笑，那笑里几乎含着泪，却没有半分欢意。
 
@@ -3933,13 +4010,14 @@ Edith heard of her mother’s arrival without surprise. She supposed that Mrs. C
 Mrs. Cathcart was coolness itself. You might have thought that never a scene had occurred between these two women which could be remembered with unkindliness. No reference was made to the past, and Edith was glad.
 
 ===Chinese===
+
 他离开宅子的时机再巧不过；再多耽搁五分钟，他就会撞上他的岳母。
 
-卡思卡特夫人已打定主意图个“坦白”，亲自登门来招认。她想，把吉尔伯特调开的是一番仁慈的天意；进了宅子不到四分钟，她便查明他出了门——用的法子再简单不过：径直问吉尔伯特的仆人，主人可在家里。
+卡思卡特夫人已打定主意图个「坦白」，亲自登门来招认。她想，把吉尔伯特调开的是一番仁慈的天意；进了宅子不到四分钟，她便查明他出了门——用的法子再简单不过：径直问吉尔伯特的仆人，主人可在家里。
 
 伊迪丝听说母亲到了，并不惊讶。她猜想卡思卡特夫人是来把项链交还合法物主的。下楼迎母亲时，她良心上有些刺刺然：她的索求岂不是太唐突了！她是个心地柔软的人，对长辈自有一份合宜的天性之爱。唯恐伤了母亲的感情、而这伤痕又会在会面时流露出来，推开客厅门时，她心里微微发紧。
 
-卡思卡特夫人淡定了极处。你简直会以为，这两个女人之间从不曾发生过任何可以记恨的龃龉。往事一概不提，伊迪丝乐得如此。
+卡思卡特夫人淡定到了极处。你简直会以为，这两个女人之间从不曾发生过任何可以记恨的龃龉。往事一概不提，伊迪丝乐得如此。
 
 ===Original===
 It was not her desire that she should live on bad terms with her mother. She understood her too well, which was unfortunate for both, and it would be all the happier for them if they could maintain some pretence of friendship.
@@ -3955,15 +4033,16 @@ Mrs. Cathcart came straight to the point.
 Edith made no reply. It was useless to argue with her mother. Mrs. Cathcart had a quality which is by no means rare in the total of human possessions, the quality of putting other people in the wrong.
 
 ===Chinese===
+
 她并不愿同母亲势不两立地过日子。她太了解母亲了——这对双方都是不幸——倘若两人能维持几分友谊的表面，彼此都好过得多。
 
 卡思卡特夫人开门见山。
 
-“我想你知道我为什么来。”寒暄过后，她说。
+「我想你知道我为什么来。」寒暄过后，她说。
 
-“我猜您把项链带来了。”姑娘微笑着说。“您别以为我要项链是刻薄，可我觉得，我总得为吉尔伯特做点什么。”
+「我猜您把项链带来了。」姑娘微笑着说。「您别以为我要项链是刻薄，可我觉得，我总得为吉尔伯特做点什么。」
 
-“我看你写头一封信，本可以挑个别的话题，”年长的女人冷冷地说，“不过也罢——”
+「我看你写头一封信，本可以挑个别的话题，」年长的女人冷冷地说，「不过也罢——」
 
 伊迪丝没有作声。同母亲争辩是无用的。卡思卡特夫人具有一种品质——在人类的全部家当里绝不罕见——把别人置于理亏之地的品质。
 
@@ -3983,19 +4062,20 @@ Mrs. Cathcart carefully avoided her eyes.
 “I made a loss of seven hundred pounds with a firm of stockbrokers,” Mrs. Cathcart continued, “and I deposited your necklace with the firm as security.” The girl gasped. “I intended, of course, redeeming it, but an unfortunate thing happened—the safe was burgled and the necklace was stolen.”
 
 ===Chinese===
-“我尤其抱歉的是，”卡思卡特夫人继续道，“我眼下没法把项链还给你。”
+
+「我尤其抱歉的是，」卡思卡特夫人继续道，「我眼下没法把项链还给你。」
 
 姑娘惊愕地瞪着母亲。
 
-“哎呀！您这话究竟是什么意思，妈妈？”她问。
+「哎呀！您这话究竟是什么意思，妈妈？」她问。
 
 卡思卡特夫人小心地避开她的目光。
 
-“我在证券交易所赔了钱，”她说，“你想必知道，你父亲留给我们的钱刚够饿不死，你享用过的种种奢华、种种舒适，全是我一人操持出来的？加拿大太平洋铁路股上，我赔了一大笔。”她直截了当地说。
+「我在证券交易所赔了钱，」她说，「你想必知道，你父亲留给我们的钱刚够饿不死，你享用过的种种奢华、种种舒适，全是我一人操持出来的？加拿大太平洋铁路股上，我赔了一大笔。」她直截了当地说。
 
-“然后呢？”姑娘问，不知道下文是什么，又怕是最坏的。
+「然后呢？」姑娘问，不知道下文是什么，又怕是最坏的。
 
-“我在一家股票经纪行赔了七百镑，”卡思卡特夫人继续道，“便把你那条项链押给了那家商行作担保。”姑娘倒抽一口气。“我当然本想赎回来的，不料出了岔子——保险柜遭了贼，项链被偷走了。”
+「我在一家股票经纪行赔了七百镑，」卡思卡特夫人继续道，「便把你那条项链押给了那家商行作担保。」姑娘倒抽一口气。「我当然本想赎回来的，不料出了岔子——保险柜遭了贼，项链被偷走了。」
 
 ===Original===
 Edith Standerton stared at the other.
@@ -4009,11 +4089,12 @@ She did not criticise her mother or offer any opinion upon the impropriety of of
 Such criticism would have been wasted, and the effort would have been entirely superfluous.
 
 ===Chinese===
+
 伊迪丝·斯坦德顿盯着对方。
 
 项链的事并不太让她烦心，可她如今才明白，自己原先对它的指望比想象的大。那是防备坏日子的一点储备，倘若吉尔伯特说的是实话，坏日子随时可能来。
 
-“没法的事。”她说。
+「没法的事。」她说。
 
 她没有责难母亲，也没有对拿别人的财物作押品抵债这桩不体面事发表任何意见。
 
@@ -4033,11 +4114,12 @@ Mrs. Cathcart shot a swift glance at her.
 Had that infernal Warrell been communicating with her? She knew that Warrell was a friend of Edith’s husband. It would be iniquitous of him if he had.
 
 ===Chinese===
-“那么，”卡思卡特夫人问，“你有什么话说？”
+
+「那么，」卡思卡特夫人问，「你有什么话说？」
 
 姑娘耸了耸肩。
 
-“我能说什么呢，妈妈？东西丢了，就此了结。那家商行提出赔偿没有？”
+「我能说什么呢，妈妈？东西丢了，就此了结。那家商行提出赔偿没有？」
 
 她这问题问得无心：一个念头偶然飘过，也许还能从残局里挽回点什么。
 
@@ -4061,19 +4143,20 @@ The girl was startled, she had no idea the necklace was of that value.
 “That means, of course,” Mrs. Cathcart hastened to explain, “seven hundred pounds out of my pocket and three hundred pounds from the broker.”
 
 ===Chinese===
-“赔偿倒是提了些，”她漫不经心地答道，“少得可怜；事情还没了结，有了进展我再告诉你。”
 
-“他们提出多少赔偿？”伊迪丝问。
+「赔偿倒是提了些，」她漫不经心地答道，「少得可怜；事情还没了结，有了进展我再告诉你。」
+
+「他们提出多少赔偿？」伊迪丝问。
 
 卡思卡特夫人迟疑了一下。
 
-“一千镑。”她勉勉强强地说。
+「一千镑。」她勉勉强强地说。
 
-“一千镑！”
+「一千镑！」
 
 姑娘吃了一惊，她全然不知项链值这个价。
 
-“这当然意味着，”卡思卡特夫人赶忙解释，“七百镑出自我的腰包，三百镑出经纪人的腰包。”
+「这当然意味着，」卡思卡特夫人赶忙解释，「七百镑出自我的腰包，三百镑出自经纪人的腰包。」
 
 ===Original===
 The girl smiled inwardly. “Seven hundred pounds from my pocket” meant, “if you ask for the full value you will rob me.”
@@ -4089,15 +4172,16 @@ The girl shook her head.
 Here was the new Edith with a vengeance. Mrs. Cathcart stared at her.
 
 ===Chinese===
-姑娘心里暗笑。“七百镑出自我腰包”，意思是“你若按全价索偿，便是敲我的竹杠”。
 
-“那三百镑是应得的。我看那笔钱最好归我。”
+姑娘心里暗笑。「七百镑出自我腰包」，意思是「你若按全价索偿，便是敲我的竹杠」。
 
-“等一等再说，”卡思卡特夫人说，“他们也许能把项链追回来；反正他们要我对项链作一番描述。你看呢？”
+「那三百镑是应得的。我看那笔钱最好归我。」
+
+「等一等再说，」卡思卡特夫人说，「他们也许能把项链追回来；反正他们要我对项链作一番描述。你看呢？」
 
 姑娘摇头。
 
-“我不希望那样。”她平静地说。“到时候免不了盘问，我不愿让人知道项链是我的，也不愿让人知道我母亲拿它抵了债。”
+「我不希望那样。」她平静地说。「到时候免不了盘问，我不愿让人知道项链是我的，也不愿让人知道我母亲拿它抵了债。」
 
 好一个脱胎换骨的伊迪丝。卡思卡特夫人瞪视着她。
 
@@ -4113,15 +4197,16 @@ Here was the new Edith with a vengeance. Mrs. Cathcart stared at her.
 “You must have very pleasant evenings,” said the elder woman dryly. She rose to go, looking at her watch. “I am sorry I cannot stay,” she said, “but I am dining with some people. I suppose you would not like to come along? It is quite an informal affair; as a matter of fact, the invitation included you.”
 
 ===Chinese===
-“伊迪丝，”她正色道，“这话听着有点放肆。”
 
-“也许是的，妈妈，”姑娘说，“可我有什么办法？我有什么可说？你我心里都有数：项链被偷了，也许永远追不回来，我可不打算为了一线渺茫的指望——夺回一件这会儿多半已经进了熔炉、宝石四散的首饰——就把我自己的损失、或是您的短处张扬出去。”
+「伊迪丝，」她正色道，「这话听着有点放肆。」
 
-“你对珠宝和珠宝窃贼倒懂得不少，”母亲微微讥讽道，“是吉尔伯特给你长了见识？”
+「也许是的，妈妈，」姑娘说，「可我有什么办法？我有什么可说？你我心里都有数：项链被偷了，也许永远追不回来，我可不打算为了一线渺茫的指望——夺回一件这会儿多半已经进了熔炉、宝石四散的首饰——就把我自己的损失、或是您的短处张扬出去。」
 
-“说来也怪，正是他，”女儿平静地说，“我们谈许多稀奇的事。”
+「你对珠宝和珠宝窃贼倒懂得不少，」母亲微微讥讽道，「是吉尔伯特给你长了见识？」
 
-“你们的晚上一定过得很快活。”年长的女人干巴巴地说。她看看表，起身告辞。“很抱歉不能久留，”她说，“我在人家家里吃晚饭。你大概不愿同去？很随便的场合；说实在的，请帖上也写着你。”
+「说来也怪，正是他，」女儿平静地说，「我们谈许多稀奇的事。」
+
+「你们的晚上一定过得很快活。」年长的女人干巴巴地说。她看看表，起身告辞。「很抱歉不能久留，」她说，「我在人家家里吃晚饭。你大概不愿同去？很随便的场合；说实在的，请帖上也写着你。」
 
 ===Original===
 “And Gilbert?” asked the girl.
@@ -4139,19 +4224,20 @@ The girl drew herself up stiffly, and the elder woman saw a storm gathering in h
 “You have no right to speak,” said the girl angrily, “it is disgraceful of you. You have made your mistake, and you must abide by the consequence. I also have made a mistake, and I cheerfully accept my lot. If it hurts you that I am married to a man who despises me, how much more do you think it hurts me?”
 
 ===Chinese===
-“那吉尔伯特呢？”姑娘问。
+
+「那吉尔伯特呢？」姑娘问。
 
 妇人微微一笑。
 
-“不，请帖上恰恰没有吉尔伯特，”她说，“我已经讲得相当明白：只要有你丈夫在座的场合，请我就不必了。”
+「不，请帖上恰恰没有吉尔伯特，」她说，「我已经讲得相当明白：只要有你丈夫在座的场合，请我就不必了。」
 
 姑娘僵硬地挺直了身子，年长的妇人看见她眼中风暴聚拢。
 
-“我不太明白您的意思。您是说，您在伦敦到处讲我丈夫的坏话？”
+「我不太明白您的意思。您是说，您在伦敦到处讲我丈夫的坏话？」
 
-“当然讲过，”卡思卡特夫人一副凛然的样子，“在不在伦敦到处讲我不知道，但对我的至交们讲过，他们自然关心我的事。”
+「当然讲过，」卡思卡特夫人一副凛然的样子，「在不在伦敦到处讲我不知道，但对我的至交们讲过，他们自然关心我的事。」
 
-“您没有权利这样说，”姑娘怒道，“您这样做太不体面了。您铸成了您的错，就得承担后果。我也铸成了我的错，我心甘情愿领受我的命。倘若我嫁给一个鄙视我的男人伤了您的心，您想这伤我有多深？”
+「您没有权利这样说，」姑娘怒道，「您这样做太不体面了。您铸成了您的错，就得承担后果。我也铸成了我的错，我心甘情愿领受我的命。倘若我嫁给一个鄙视我的男人伤了您的心，您想这伤我有多深？」
 
 ===Original===
 Mrs. Cathcart laughed.
@@ -4163,15 +4249,14 @@ Mrs. Cathcart laughed.
 It needed only this to hasten Mrs. Cathcart’s departure, and Edith was left alone.
 
 ===Chinese===
+
 卡思卡特夫人笑了。
 
-“我向你担保，”她微笑道，“夜里搅扰我的念头虽多，‘你丈夫不怎么爱你’这一条可不在其列；真正叫我带着一身恶感惊醒的，是明知他根本不是我料想的那位阔人，而实际上身无分文。是什么疯症诱使他丢下外交部差事的？”
+「我向你担保，」她微笑道，「夜里搅扰我的念头虽多，『你丈夫不怎么爱你』这一条可不在其列；真正叫我带着一身恶感惊醒的，是明知他根本不是我料想的那位阔人，而实际上身无分文。是什么疯症诱使他丢下外交部差事的？」
 
-“您最好去问他，”姑娘恶狠狠地说，“他过一会儿就回来了。”
+「您最好去问他，」姑娘恶狠狠地说，「他过一会儿就回来了。」
 
 只这一句，便催得卡思卡特夫人赶紧告辞，伊迪丝独自留了下来。
-
----
 
 ===Original===
 Edith dined alone that night.
@@ -4211,11 +4296,12 @@ Outside the window Edith could hear the sound of music, a gentle, soft cadence o
 She rose from the table, walked across to the window and pulled aside the blinds. Outside a girl was playing a violin. In the light which a street lamp afforded Edith recognised the player of the “Melody in F.”
 
 ===Chinese===
+
 她手边的桌上摊着一本书，却一页也不曾翻动。女仆正撤下热盘，伊迪丝·斯坦德顿猛然抬头。
 
-“什么事？”她说。
+「什么事？」她说。
 
-“什么，夫人？”女仆问。
+「什么，夫人？」女仆问。
 
 窗外，伊迪丝听得见乐声，一缕轻柔婉转的音调，一声细小的、如歌的悲鸣。
 
@@ -4871,7 +4957,7 @@ It was, curiously enough, the very restaurant where Gilbert Standerton invariabl
 
 说来也巧，那恰恰是吉尔伯特·斯坦德顿向来独自用晚餐的那家餐馆。
 
-## X The Necklace / X 项链
+## X The Necklace / 十　项链
 
 ===Original===
 Mrs. Cathcart was considerably surprised to receive an invitation to the dinner. She had that morning sent her daughter a cheque for three hundred pounds which she had received from her broker, but as their letters had crossed, one event had no connection with the other.
@@ -4927,17 +5013,18 @@ Gilbert Standerton laughed, but stopped in the middle of it.
 “Jewels?” he said.
 
 ===Chinese===
+
 席间闲谈也如所有晚宴一样漫无目的地飘着，绕着英格兰千百张餐桌上人们正谈着的话题打转；顺着自然的走势，话题落到了近来伦敦一连串骇人的入室盗窃案上。而话题之所以拐向这里，恐怕还因为卡思卡特夫人相当大胆地借着沃雷尔事务所那桩失窃案，把话头引了过来。
 
-“没有，实在没有。”沃雷尔先生摇着头说，“遗憾的是我们毫无线索。警方在经办此案，可我恐怕，干下这桩罪案的无论一人还是几人，我们永远抓不着了。”
+「没有，实在没有。」沃雷尔先生摇着头说，「遗憾的是我们毫无线索。警方在经办此案，可我恐怕，干下这桩罪案的无论一人还是几人，我们永远抓不着了。」
 
-“就算抓着了，我估摸着对你们也没多大用处。”吉尔伯特不动声色地说。
+「就算抓着了，我估摸着对你们也没多大用处。」吉尔伯特不动声色地说。
 
-“那可说不准。”对方不以为然，“没准还能把珠宝追回来呢。”
+「那可说不准。」对方不以为然，「没准还能把珠宝追回来呢。」
 
 吉尔伯特·斯坦德顿笑出声来，却笑到一半煞住了。
 
-“珠宝？”他说。
+「珠宝？」他说。
 
 ===Original===
 “Don’t you remember, Gilbert?” Leslie broke in. “I told you that we had a necklace in the safe, the property of a client, one of those gambling ladies who patronise us.”
@@ -4955,19 +5042,20 @@ Gilbert did not smile at his friend’s embarrassment.
 “Mine,” repeated Mrs. Cathcart. “I placed it with Warrell’s for security. Precious fine security it proved,” she added.
 
 ===Chinese===
-“你不记得了吗，吉尔伯特？”莱斯利插话，“我告诉过你，我们保险柜里有一条项链，是一位客户的财产，光顾我们的那种好赌的太太之一。”
+
+「你不记得了吗，吉尔伯特？」莱斯利插话，「我告诉过你，我们保险柜里有一条项链，是一位客户的财产，光顾我们的那种好赌的太太之一。」
 
 合伙人一道警示的眼色止住了他。那位好赌的太太本人脸红得厉害，朝这个口无遮拦的年轻人恶狠狠地剜了一眼。
 
-“那条项链是我的。”她尖酸地说。
+「那条项链是我的。」她尖酸地说。
 
-“哦！”莱斯利应了一声，顿觉这话题索然无味。
+「哦！」莱斯利应了一声，顿觉这话题索然无味。
 
 朋友这般难堪，吉尔伯特却没有笑。
 
-“一条项链，”他重复道，“真奇怪——是您的？”
+「一条项链，」他重复道，「真奇怪——是您的？」
 
-“是我的。”卡思卡特夫人重复道，“我押在沃雷尔那儿作担保。结果这担保可真‘牢靠’。”她又补了一句。
+「是我的。」卡思卡特夫人重复道，「我押在沃雷尔那儿作担保。结果这担保可真『牢靠』。」她又补了一句。
 
 ===Original===
 Warrell was all apologies. He was embarrassed for more reasons than one. He was very annoyed indeed with the indiscreet youth who owed his preponderant interest in the firm the more by reason of his dead father’s shares in the business than to any extent to his intelligence or his usefulness.
@@ -4979,13 +5067,14 @@ Warrell was all apologies. He was embarrassed for more reasons than one. He was 
 “We wished to keep the matter quiet, so that it should not get into the papers.”
 
 ===Chinese===
+
 沃雷尔连声致歉。他尴尬的缘由不止一桩。他也着实恼火这个口无遮拦的年轻人——这小子在事务所里占着那么大的份子，靠的是他亡父留下的股份，而不是他本人的才智或用处。
 
-“那究竟是条什么样的项链？”吉尔伯特追问，“我没见过相关描述。”
+「那究竟是条什么样的项链？」吉尔伯特追问，「我没见过相关描述。」
 
-“没有登过描述。”沃雷尔先生说，赶来给客户解围——他从种种不会走眼的迹象看出，她眼看就要发作了。
+「没有登过描述。」沃雷尔先生说，赶来给客户解围——他从种种不会走眼的迹象看出，她眼看就要发作了。
 
-“我们想把事情压住，免得见报。”
+「我们想把事情压住，免得见报。」
 
 ===Original===
 Edith tactfully turned the conversation, and in a few minutes they were deep in the discussion of a question which has never failed to excite great interest—the abstract problem of the church.
@@ -5019,15 +5108,16 @@ It was nearly ten o’clock, and he had already warned his wife of an engagement
 Edith had not followed the party upstairs. Just before dinner Gilbert had asked her, with some hesitation, to make him up a packet of sandwiches.
 
 ===Chinese===
-“恐怕我得失陪了。”吉尔伯特说。
+
+「恐怕我得失陪了。」吉尔伯特说。
 
 将近十点，他早跟妻子打过招呼，稍晚还有个约会。
 
-“我看老吉尔伯特如今是当记者了。”莱斯利说，“前几天夜里我在舰队街（Fleet Street）瞧见你了，没瞧错吧？”
+「我看老吉尔伯特如今是当记者了。」莱斯利说，「前几天夜里我在舰队街（Fleet Street）瞧见你了，没瞧错吧？」
 
-“没有。”吉尔伯特简短地答。
+「没有。」吉尔伯特简短地答。
 
-“那准是撞见你的替身了。”对方说。
+「那准是撞见你的替身了。」对方说。
 
 伊迪丝没有跟众人上楼。晚餐前，吉尔伯特带着几分迟疑，请她给自己包一份三明治。
 
@@ -5045,13 +5135,14 @@ She might have thought it was an unusual hour to meet people, but she made no co
 As her little party had gone upstairs she had remembered the sandwiches, and went down into the kitchen to see if cook had cut and laid them ready.
 
 ===Chinese===
-“我大半夜可能都在外面。”他说，“有人要我开车去布莱顿（Brighton）接一个人。”
 
-“要出去一整夜吗？”她当时问，有点惊慌。
+「我大半夜可能都在外面。」他说，「有人要我开车去布莱顿（Brighton）接一个人。」
+
+「要出去一整夜吗？」她当时问，有点惊慌。
 
 他摇了摇头。
 
-“不，四点前就回来。”他说。
+「不，四点前就回来。」他说。
 
 她本可以想想，这个钟点接人未免离奇，可她什么也没说。
 
@@ -5127,15 +5218,16 @@ He turned, peering down at her.
 “What is wrong?” he asked.
 
 ===Chinese===
+
 她听见楼梯上的脚步声，一把将项链塞进衣襟里。
 
 是吉尔伯特。他没有留意她的脸色，于是——
 
-“吉尔伯特。”她开口，嗓音里有种东西让他警觉起来。
+「吉尔伯特。」她开口，嗓音里有种东西让他警觉起来。
 
 他转过身，低头端详她。
 
-“出什么事了？”他问。
+「出什么事了？」他问。
 
 ===Original===
 “Will you come into the dining-room for a moment?” she said.
@@ -5149,7 +5241,8 @@ He opened the door of the dining-room and walked in. The table was spread with t
 He closed the door behind him.
 
 ===Chinese===
-“你能到餐厅来一下吗？”她说。
+
+「你能到餐厅来一下吗？」她说。
 
 在她自己听来，这声音像是从很远的地方来的。
 
@@ -5171,15 +5264,16 @@ He looked at it. Not a muscle of his face moved.
 “My necklace!”
 
 ===Chinese===
-“什么事？”他问。
 
-“这个。”她平静地答，从衣襟里取出项链。
+「什么事？」他问。
+
+「这个。」她平静地答，从衣襟里取出项链。
 
 他看了看。脸上没有一块肌肉动弹。
 
-“这个？”他说，“怎么，这是什么？”
+「这个？」他说，「怎么，这是什么？」
 
-“我的项链！”
+「我的项链！」
 
 ===Original===
 “Your necklace,” he repeated dully. “Is that the necklace that your mother lost?”
@@ -5193,15 +5287,16 @@ He reached out his hand and took it from her and examined the diamond pendant.
 “And that is your necklace,” he said. “Well, that is a remarkable coincidence.”
 
 ===Chinese===
-“你的项链。”他木然重复，“这就是你母亲丢的那条项链？”
+
+「你的项链。」他木然重复，「这就是你母亲丢的那条项链？」
 
 她点了点头，不敢开口说话。
 
-“真是稀奇。”
+「真是稀奇。」
 
 他伸出手，从她那里接过来，端详着那枚钻石坠饰。
 
-“这就是你的项链，”他说，“嘿，这可真是个了不得的巧合。”
+「这就是你的项链，」他说，「嘿，这可真是个了不得的巧合。」
 
 ===Original===
 “Where did you get it?” she asked.
@@ -5213,13 +5308,14 @@ He did not make any reply. He was looking at her with a stony stare in which the
 “I found it in your pocket,” she said breathlessly. “Oh, Gilbert, there is no use denying that you had it there or you knew it was there. Where did you get it?”
 
 ===Chinese===
-“你从哪儿弄来的？”她问。
+
+「你从哪儿弄来的？」她问。
 
 他没有回答。他望着她，目光如石，既无表情，也无意让人揣测。
 
-“我从哪儿弄来的？”他平静地重复，“谁告诉你我拿了它？”
+「我从哪儿弄来的？」他平静地重复，「谁告诉你我拿了它？」
 
-“我在你口袋里找到的。”她急促地说，“哦，吉尔伯特，它就在你口袋里，这抵赖不掉，你也知道它在哪儿。你到底从哪儿弄来的？”
+「我在你口袋里找到的。」她急促地说，「哦，吉尔伯特，它就在你口袋里，这抵赖不掉，你也知道它在哪儿。你到底从哪儿弄来的？」
 
 ===Original===
 Another pause, then came the answer—
@@ -5235,15 +5331,16 @@ She repeated the question.
 He smiled, but the lips that curved in laughter were hard.
 
 ===Chinese===
+
 又是一阵沉默，然后有了回答——
 
-“我捡到的。”
+「我捡到的。」
 
 这话苍白无力，难以服人，他自己也知道。
 
 她把问题又问了一遍。
 
-“我不打算告诉你。”他平静地说，“我猜，你认为是我偷的？你八成在想，我就是个窃贼？”
+「我不打算告诉你。」他平静地说，「我猜，你认为是我偷的？你八成在想，我就是个窃贼？」
 
 他笑了，可那含笑弯起的嘴唇是冷的。
 
@@ -5255,11 +5352,12 @@ He laughed aloud.
 “Well, I have,” he said. “It is not exactly burglary. I assure you,” he went on with mock solemnity, “that I have never burgled a safe in my life. I give you my word of honour that I have never stolen a single article of any—” He stopped himself—he might say too much.
 
 ===Chinese===
-“这我从你眼里看得出来。”他接着说，“你用我改行干了一门更挣钱的营生，来解释我夜夜晚归，解释我退出外交部（Foreign Office）。”
+
+「这我从你眼里看得出来。」他接着说，「你用我改行干了一门更挣钱的营生，来解释我夜夜晚归，解释我退出外交部（Foreign Office）。」
 
 他放声笑了。
 
-“嘿，还真让你说着了。”他说，“不过不完全是盗窃。我向你保证，”他装出一本正经的样子接着说，“我平生从没撬过一只保险柜。我以名誉向你担保，我从没偷过任何一件——”他刹住了——再多说就要说漏了。
+「嘿，还真让你说着了。」他说，「不过不完全是盗窃。我向你保证，」他装出一本正经的样子接着说，「我平生从没撬过一只保险柜。我以名誉向你担保，我从没偷过任何一件——」他刹住了——再多说就要说漏了。
 
 ===Original===
 But Edith grasped at the straw he offered her.
@@ -5271,13 +5369,14 @@ But Edith grasped at the straw he offered her.
 “Won’t you tell me how it came into your possession?” she pleaded.
 
 ===Chinese===
+
 可伊迪丝一把抓住了他递来的这根救命稻草。
 
-“哦，你是当真的，是不是？”她急切地说，把两只手贴上他的胸口，“你真的是这个意思？我知道是我蠢，又糊涂又不忠得吓人——庸俗，随你怎么说都行，居然疑心你干这种可怕的事，可它看上去确实——确实像，是不是？”
+「哦，你是当真的，是不是？」她急切地说，把两只手贴上他的胸口，「你真的是这个意思？我知道是我蠢，又糊涂又不忠得吓人——庸俗，随你怎么说都行，居然疑心你干这种可怕的事，可它看上去确实——确实像，是不是？」
 
-“是像。”他郑重地承认。
+「是像。」他郑重地承认。
 
-“你就不能告诉我，它怎么落到你手里的？”她恳求道。
+「你就不能告诉我，它怎么落到你手里的？」她恳求道。
 
 ===Original===
 “I tell you I found it—that is true. I had no intention—” He stopped again. “It was—I picked it up in the road, in a country lane.”
@@ -5289,13 +5388,14 @@ He shook his head.
 “No,” he said, “I was not surprised, and I did not tell the police. I intended restoring it, because, after all, jewels are of no value to me, are they?”
 
 ===Chinese===
-“我告诉你，是我捡的——这是实话。我本来无意——”他又停住了，“事情是——我在路上捡的，在一条乡间小道上。”
 
-“可你捡到它，不觉得离奇透顶吗？你没报告警察？”
+「我告诉你，是我捡的——这是实话。我本来无意——」他又停住了，「事情是——我在路上捡的，在一条乡间小道上。」
+
+「可你捡到它，不觉得离奇透顶吗？你没报告警察？」
 
 他摇了摇头。
 
-“没有，”他说，“我不觉得离奇，也没有报告警察。我本打算物归原主，因为说到底，珠宝对我毫无用处，不是吗？”
+「没有，」他说，「我不觉得离奇，也没有报告警察。我本打算物归原主，因为说到底，珠宝对我毫无用处，不是吗？」
 
 ===Original===
 “I don’t understand you, Gilbert.” She shook her head, a little bewildered. “Nothing is of any use except what belongs to you, is it?”
@@ -5305,9 +5405,10 @@ He shook his head.
 They stood looking at one another, he weighing the necklace on the palm of his hand, tossing it up and down mechanically.
 
 ===Chinese===
-“我不明白你，吉尔伯特。”她摇了摇头，有些茫然，“除了属于你的东西，别的对你都毫无用处，是吗？”
 
-“那得看情况。”他平静地说，“不过就这桩事而言，我向你保证，今晚我把它带回家，本打算装进一只小盒子，写上警察总监（Chief Commissioner of Police）收。信不信由你。所以晚餐时你们谈起话来，你母亲丢了一条项链、而我恰好捡到一条，我才觉得那么离奇。”
+「我不明白你，吉尔伯特。」她摇了摇头，有些茫然，「除了属于你的东西，别的对你都毫无用处，是吗？」
+
+「那得看情况。」他平静地说，「不过就这桩事而言，我向你保证，今晚我把它带回家，本打算装进一只小盒子，写上警察总监（Chief Commissioner of Police）收。信不信由你。所以晚餐时你们谈起话来，你母亲丢了一条项链、而我恰好捡到一条，我才觉得那么离奇。」
 
 两人站着对望，他把项链托在掌心掂着，机械地抛上抛下。
 
@@ -5323,15 +5424,16 @@ He looked at the jewel.
 “It’s worth more than three hundred pounds.”
 
 ===Chinese===
-“现在我们拿它怎么办？”她问。她左右为难，“我简直不知道该怎么出主意。”她迟疑着，“要不就照你原先的打算，把它寄给警察。”
 
-“哦！”她想起一件事，不安地动了动，“那三百镑，我等于是偷来的。”
+「现在我们拿它怎么办？」她问。她左右为难，「我简直不知道该怎么出主意。」她迟疑着，「要不就照你原先的打算，把它寄给警察。」
 
-“三百镑！”
+「哦！」她想起一件事，不安地动了动，「那三百镑，我等于是偷来的。」
+
+「三百镑！」
 
 他看了看那件首饰。
 
-“它可不止值三百镑。”
+「它可不止值三百镑。」
 
 ===Original===
 In a few words she explained how the jewel came to be lost, and how it came to be deposited in the hands of Warrell’s.
@@ -5351,21 +5453,22 @@ In a few words she explained how the jewel came to be lost, and how it came to b
 “I am trying to make money for you,” he said brusquely.
 
 ===Chinese===
+
 她三言两语讲了这条项链怎么会丢，又怎么会押到沃雷尔事务所手里。
 
-“听说是你母亲干的，我就放心了。我还怕是你去赌了呢。”
+「听说是你母亲干的，我就放心了。我还怕是你去赌了呢。」
 
-“那会让你担心吗？”她飞快地问。
+「那会让你担心吗？」她飞快地问。
 
-“有一点，”他说，“一家人里有一个好赌，就够了。”
+「有一点，」他说，「一家人里有一个好赌，就够了。」
 
-“你赌得很凶吗，吉尔伯特？”她正色问。
+「你赌得很凶吗，吉尔伯特？」她正色问。
 
-“有一点。”他说。
+「有一点。」他说。
 
-“何止一点。”她纠正道，“证券交易所的买卖就是赌博。”
+「何止一点。」她纠正道，「证券交易所的买卖就是赌博。」
 
-“我是想替你挣钱。”他生硬地说。
+「我是想替你挣钱。」他生硬地说。
 
 ===Original===
 It was the most brutal thing he had said to her in her short period of married life, and he saw he had hurt her.
@@ -5377,13 +5480,14 @@ It was the most brutal thing he had said to her in her short period of married l
 “I think not,” he replied with a little smile. “I have no desire to incur the anger of this particular gang. I am satisfied in my mind that it is one of the most powerful and one of the most unscrupulous in existence. It is nearly half-past ten,” he said; “I must fly.”
 
 ===Chinese===
+
 这是短短婚期内他对她说过的最狠的一句话，他看得出自己伤了她。
 
-“对不起。”他温和下来，“我知道我是个粗人，可我没想伤你。我不过是在心里抗议世事不公。这东西你拿着，还是我拿着？”
+「对不起。」他温和下来，「我知道我是个粗人，可我没想伤你。我不过是在心里抗议世事不公。这东西你拿着，还是我拿着？」
 
-“我拿着。”她说，“可你不愿告诉警察你在哪儿捡的吗？说不定他们能在附近找到其他劫案的赃物。”
+「我拿着。」她说，「可你不愿告诉警察你在哪儿捡的吗？说不定他们能在附近找到其他劫案的赃物。」
 
-“我看不必。”他微微笑道，“我可不想招这伙人的恨。我心里有数，这是现存最厉害、也最不择手段的一伙。快十点半了，”他说，“我得赶紧走了。”
+「我看不必。」他微微笑道，「我可不想招这伙人的恨。我心里有数，这是现存最厉害、也最不择手段的一伙。快十点半了，」他说，「我得赶紧走了。」
 
 ===Original===
 He held out his hand, and she took it. She held it for a moment longer than was her wont.
@@ -5395,11 +5499,12 @@ He held out his hand, and she took it. She held it for a moment longer than was 
 She went slowly back to her guests. It did not make the position any easier to understand. She believed her husband, and yet there was a certain reservation in what he had told her, a reservation which said as plainly as his guarded words could tell that there was much more he could have said had he been inclined.
 
 ===Chinese===
+
 他伸出手，她握住了。她握的时间，比平素长了一刻。
 
-“再见。”她说，“无论你干的是什么，祝你好运。”
+「再见。」她说，「无论你干的是什么，祝你好运。」
 
-“谢谢。”他说。
+「谢谢。」他说。
 
 她慢慢回到客人那里去。眼下的处境并没有变得好懂一点。她相信丈夫，可他的话里留着某种保留，那保留说得几乎同他字斟句酌的话一样明白：他还有许多可说的，只是不愿意说罢了。
 
@@ -5413,13 +5518,14 @@ He knocked at her door as he passed.
 “Good night,” she replied.
 
 ===Chinese===
+
 他说他从不曾偷过——他这话原是要说到谁头上的呢？她并不怀疑他的话。她比先前更下定决心要解开这个谜。客人走后，她忙着写了几封信。那晚她刚上床，就听见他的脚步上了楼梯，便侧耳听着。
 
 他经过时敲了敲她的门。
 
-“晚安。”他说。
+「晚安。」他说。
 
-“晚安。”她答。
+「晚安。」她答。
 
 ===Original===
 She heard his door close gently, and she waited for half an hour until she heard the click of his electric switch which told her that he was in bed, and that his light was extinguished.
@@ -5453,17 +5559,18 @@ He answered instantly.
 “I am rather tired,” he said.
 
 ===Chinese===
+
 她又奔下楼，拧亮门厅的灯。
 
 是的，就在他袖子上。楼梯地毯上有一滴滴小小的血点。靠这些，她能一路追他上楼。她径直走到他房门前，敲了敲门。
 
 他立刻应声。
 
-“谁？”
+「谁？」
 
-“是我。我要见你。”
+「是我。我要见你。」
 
-“我有点累了。”他说。
+「我有点累了。」他说。
 
 ===Original===
 “Please let me in. I want to see you.”
@@ -5477,13 +5584,14 @@ He was almost fully dressed, she observed.
 It was carefully bandaged.
 
 ===Chinese===
-“请让我进去。我要见你。”
+
+「请让我进去。我要见你。」
 
 她拧了拧门，锁着。接着她听见床响，他起身了。片刻之后门闩一滑，灯光从门楣窗里透了出来。
 
 她注意到，他差不多衣装齐全。
 
-“你的胳膊怎么了？”她问。
+「你的胳膊怎么了？」她问。
 
 胳膊上仔细缠着绷带。
 
@@ -5497,9 +5605,10 @@ She was nearing the end of her resources. She wanted him to say that it had happ
 She asked to see the wound. He was unwilling, but she insisted. At last he unwrapped the bandage, and showed an ugly little gash on the forearm. It was too rough to be the clean-cut wound of a knife or of broken glass.
 
 ===Chinese===
-“弄伤了。没什么大碍。”
 
-“怎么弄伤的？”她不耐烦地问。
+「弄伤了。没什么大碍。」
+
+「怎么弄伤的？」她不耐烦地问。
 
 她的耐性快要耗尽了。她只盼他说一句，是出租车出了事，或是城里人难免碰上的哪种街头意外，可他不解释。
 
@@ -5517,9 +5626,10 @@ She procured warm water from the bathroom and bathed it, found a cool emollient 
 She did not again refer to the circumstances under which the injury had been sustained. This was not the time nor the place to discuss that.
 
 ===Chinese===
+
 靠近肘部还有第二个伤口，约莫一枚六便士硬币大小。
 
-“那看着像枪伤。”她指着说，“子弹擦着你的手臂掠过去，又在你肘弯附近咬了一口。”
+「那看着像枪伤。」她指着说，「子弹擦着你的手臂掠过去，又在你肘弯附近咬了一口。」
 
 他没有说话。
 
@@ -5535,11 +5645,12 @@ She did not again refer to the circumstances under which the injury had been sus
 “Please get that out of your head altogether,” he said almost roughly. “A man is what he makes himself: you know the tag—the evil you do by two and two you answer for one by one; and even if you had any part in the influencing of my life for evil, I am firstly and lastly responsible.”
 
 ===Chinese===
-“你身上埋没了一位顶好的护士。”她包扎完，他说。
 
-“我怕你身上埋没的是一位顶好的男人。”她低声答道，“而且我倒倾向于认为，这埋没是我干下的。”
+「你身上埋没了一位顶好的护士。」她包扎完，他说。
 
-“这种念头，你趁早彻底打消。”他说得近乎粗暴，“一个人变成什么样，是他自己一手造成的。你知道那句老话——作恶两两而行，偿罪一一而领。哪怕你真对我的生活产生过什么坏影响，第一位的、最后的责任，都在我。”
+「我怕你身上埋没的是一位顶好的男人。」她低声答道，「而且我倒倾向于认为，这埋没是我干下的。」
+
+「这种念头，你趁早彻底打消。」他说得近乎粗暴，「一个人变成什么样，是他自己一手造成的。你知道那句老话——作恶两两而行，偿罪一一而领。哪怕你真对我的生活产生过什么坏影响，第一位的、最后的责任，都在我。」
 
 ===Original===
 “I am not so sure of that,” said she.
@@ -5549,11 +5660,12 @@ She had made him a little sling in which to rest his arm.
 “You married me because you loved me, because you gave to me all that a right-thinking woman would hold precious and sacred and because you expected me to give something in return. I have given you nothing. I humiliated you at the very outset by telling you why I had married you. You have the dubious satisfaction of knowing that I bear your name. You have, perhaps, half a suspicion that you live with one who is everlastingly critical of your actions and your intentions. Have I no responsibilities?”
 
 ===Chinese===
-“这话我可不敢说。”她说。
+
+「这话我可不敢说。」她说。
 
 她给他做了个小吊带，好让胳膊歇着。
 
-“你娶我，是因为你爱我，是因为你把一个正直女人视为珍贵与神圣的一切都给了我，是因为你指望我也回报一些什么。可我什么也没给你。一开始我就告诉了你我为什么嫁给你，羞辱了你。你得到的那份满足是说不清的：知道我顶着你的姓。你或许还有几分疑心，疑心跟你同住的这个人，永远在挑剔你的言行和打算。难道我就没有责任吗？”
+「你娶我，是因为你爱我，是因为你把一个正直女人视为珍贵与神圣的一切都给了我，是因为你指望我也回报一些什么。可我什么也没给你。一开始我就告诉了你我为什么嫁给你，羞辱了你。你得到的那份满足是说不清的：知道我顶着你的姓。你或许还有几分疑心，疑心跟你同住的这个人，永远在挑剔你的言行和打算。难道我就没有责任吗？」
 
 ===Original===
 There was a long silence, then she said—
@@ -5567,11 +5679,12 @@ His voice was of the same hard, metallic tone which she had noted before.
 She flushed a little. It had been an effort for her to say what she had, and he had rebuffed her. He was within his rights, she thought.
 
 ===Chinese===
+
 长久的沉默，然后她说——
 
-“无论你要我做什么，我都会去做。”
+「无论你要我做什么，我都会去做。」
 
-“我要你快乐，仅此而已。”他答道。
+「我要你快乐，仅此而已。」他答道。
 
 他的嗓音还是她先前注意到的那种冷硬的金属腔调。
 
@@ -5593,17 +5706,18 @@ She left him, and did not see him till the morning when they met at breakfast. T
 He nodded.
 
 ===Chinese===
+
 她离开了他，直到第二天早晨吃早餐才再见到他。两人寒暄了几句，便都埋头看报。伊迪丝默默读着，把那一个对她意义重大的专栏从头到尾读了两遍，然后放下了报纸。
 
-“我看到了，”她说，“昨晚我们的窃贼洗劫了北方诸省银行（Bank of the Northern Provinces）。”
+「我看到了，」她说，「昨晚我们的窃贼洗劫了北方诸省银行（Bank of the Northern Provinces）。」
 
-“我也读到了。”他说，眼睛没离开报纸。
+「我也读到了。」他说，眼睛没离开报纸。
 
-“其中一个还被银行的武装守卫打中了。”
+「其中一个还被银行的武装守卫打中了。」
 
-“这个我也看到了。”她丈夫说。
+「这个我也看到了。」她丈夫说。
 
-“打中了。”她重复道，目光落在他缠着绷带的胳膊上。
+「打中了。」她重复道，目光落在他缠着绷带的胳膊上。
 
 他点了点头。
 
@@ -5615,13 +5729,14 @@ He nodded.
 “He did this,” said Gilbert Standerton, and pointed to his arm with a grim smile.
 
 ===Chinese===
-“我想我的报纸比你那版晚些。”他温和地说，“中枪的那个人死了。人们在一辆出租车里发现了他的尸体。报上没登名字，不过我碰巧知道，那是位和气红润的绅士，名叫佩什（Persh）。可怜的人，”他若有所思，“这真是因果报应。”
 
-“为什么？”她问。
+「我想我的报纸比你那版晚些。」他温和地说，「中枪的那个人死了。人们在一辆出租车里发现了他的尸体。报上没登名字，不过我碰巧知道，那是位和气红润的绅士，名叫佩什（Persh）。可怜的人，」他若有所思，「这真是因果报应。」
 
-“这是他干的。”吉尔伯特·斯坦德顿说着，指了指自己的胳膊，脸上带着一丝冷笑。
+「为什么？」她问。
 
-## XI The Fourth Man / XI 第四个人
+「这是他干的。」吉尔伯特·斯坦德顿说着，指了指自己的胳膊，脸上带着一丝冷笑。
+
+## XI The Fourth Man / 十一　第四个人
 
 ===Original===
 On the night of Gilbert Standerton’s little dinner party the black-bearded taxi driver, who had called at the house off Charing Cross Road for instructions, came to the door of No. 43, and was duly observed by the detective on duty. He went into the house, was absent five minutes, and came out again, driving off without a fare.
@@ -5649,15 +5764,16 @@ He looked at his prisoner.
 “You bet your life I have,” said the driver cheerfully, and produced it.
 
 ===Chinese===
-“很简单，”戈德堡探长（Inspector Goldberg）说，“司机上了门，乔治·沃利斯正在屋里等着，装扮得跟他一模一样。司机一进门把门关上，沃利斯就开了门，跨上车把车开走。你们在外面盯梢的还以为是同一个司机回来了呢。”
+
+「很简单，」戈德堡探长（Inspector Goldberg）说，「司机上了门，乔治·沃利斯正在屋里等着，装扮得跟他一模一样。司机一进门把门关上，沃利斯就开了门，跨上车把车开走。你们在外面盯梢的还以为是同一个司机回来了呢。」
 
 他打量着被扣下的那个人。
 
-“怎么样，你们打算怎么处置？”黑胡子问。
+「怎么样，你们打算怎么处置？」黑胡子问。
 
-“恐怕拿你没办法。”戈德堡不无遗憾地说，“你有驾照吗？”
+「恐怕拿你没办法。」戈德堡不无遗憾地说，「你有驾照吗？」
 
-“这还用问，当然有。”司机痛快地应着，掏出了驾照。
+「这还用问，当然有。」司机痛快地应着，掏出了驾照。
 
 ===Original===
 “I can take you for consorting with criminals.”
@@ -5673,17 +5789,18 @@ The man shook his head.
 “The devil he has,” said the baffled inspector.
 
 ===Chinese===
-“我可以以结交罪犯的罪名抓你。”
 
-“这个罪名不好证实，”黑胡子说，“要定罪更难，而且说不定会彻底坏了你们最后抓住乔治的机会。”
+「我可以以结交罪犯的罪名抓你。」
 
-“这倒是实话。”戈德堡说，“不管怎样，我要去找你那辆车。至少我可以以无证驾驶的罪名逮捕乔治。”
+「这个罪名不好证实，」黑胡子说，「要定罪更难，而且说不定会彻底坏了你们最后抓住乔治的机会。」
+
+「这倒是实话。」戈德堡说，「不管怎样，我要去找你那辆车。至少我可以以无证驾驶的罪名逮捕乔治。」
 
 那人摇了摇头。
 
-“很抱歉让你失望，”他假装遗憾地说，“不过乔治也有驾照。”
+「很抱歉让你失望，」他假装遗憾地说，「不过乔治也有驾照。」
 
-“见鬼，他竟然有。”被难住的探长说。
+「见鬼，他竟然有。」被难住的探长说。
 
 ===Original===
 “Funny, isn’t it,” said the bearded man. “George is awfully thorough.”
@@ -5699,17 +5816,18 @@ Goldberg gave him up for a bad job. He knew that Wallis had chosen his associate
 “Do,” said the driver earnestly. “You will find him standing on the Haymarket rank at about half-past ten tonight.”
 
 ===Chinese===
-“有意思，是不是？”黑胡子说，“乔治办事可周到得很。”
 
-“行了，史密斯（Smith），”探长和气地说，“到底在搞什么名堂？你陷得有多深？”
+「有意思，是不是？」黑胡子说，「乔治办事可周到得很。」
 
-“陷在什么里？”那人一头雾水。
+「行了，史密斯（Smith），」探长和气地说，「到底在搞什么名堂？你陷得有多深？」
+
+「陷在什么里？」那人一头雾水。
 
 戈德堡认定这家伙榨不出东西来，就此作罢。他知道沃利斯挑选同伙是相当谨慎的。
 
-“不管怎么说，我要去追乔治，”他说，“驾照的事你多半是在唬我。一旦把他弄进局子，许多小事情我或许就能查出来了。”
+「不管怎么说，我要去追乔治，」他说，「驾照的事你多半是在唬我。一旦把他弄进局子，许多小事情我或许就能查出来了。」
 
-“请便。”司机诚恳地说，“今晚十点半左右，你会在海马克（Haymarket）的出租车候客处找到他。”
+「请便。」司机诚恳地说，「今晚十点半左右，你会在海马克（Haymarket）的出租车候客处找到他。」
 
 ===Original===
 “Yes, I know,” said the detective sardonically.
@@ -5719,7 +5837,8 @@ He had no charge and no warrant, save the search warrant which gave him the righ
 Smith, the driver, was sent about his business, and a detective put on to shadow him.
 
 ===Chinese===
-“是，我知道。”探长讥诮地说。
+
+「是，我知道。」探长讥诮地说。
 
 他手里没有指控、没有逮捕令，只有一张赋予他入宅权利的搜查令。
 
@@ -5739,17 +5858,18 @@ The inspector opened it and read.
 “I am Smith,” said the driver calmly.
 
 ===Chinese===
+
 这次盯梢成效如何，从下面的事实可见一斑：当晚十点半，戈德堡探长找到了他要找的那辆车，而且令他惊愕的是，车正停在史密斯所说的地方。黑胡子司机就坐在那里，一副从容自若的神气，活像一个规规矩矩干完了一天活、报酬丰厚、正要收工的人。
 
-“好了，乔治，”探长打趣道，“从那个高座上下来，让我瞧瞧你的驾照；要是不在你的名下，我就要抓你了。”
+「好了，乔治，」探长打趣道，「从那个高座上下来，让我瞧瞧你的驾照；要是不在你的名下，我就要抓你了。」
 
 那人没有下来，只把手伸进口袋，掏出一个小皮夹。
 
 探长打开来念了念。
 
-“啊哈！”他得意地说，“果然不出我所料，这驾照开的是史密斯的名字。”
+「啊哈！」他得意地说，「果然不出我所料，这驾照开的是史密斯的名字。」
 
-“我就是史密斯。”司机平静地说。
+「我就是史密斯。」司机平静地说。
 
 ===Original===
 “Get down,” said the inspector.
@@ -5759,11 +5879,12 @@ The man obeyed. There was no question as to his identity.
 “You see,” he explained, “when you put your flat-footed splits on to follow me I had no intention of bothering George. He is big enough to look after himself, and, by the way, his licence is made out in his own name, so you need not trouble about that.
 
 ===Chinese===
-“下来。”探长说。
+
+「下来。」探长说。
 
 那人依言下了车。他的身份毫无问题。
 
-“你瞧，”他解释道，“你们派那两个扁平脚探子来盯我的时候，我本不想去麻烦乔治。他自己完全照顾得了自己。顺便说一句，他的驾照开的是他自己的名字，你不必在那上头费心了。
+「你瞧，」他解释道，「你们派那两个扁平脚探子来盯我的时候，我本不想去麻烦乔治。他自己完全照顾得了自己。顺便说一句，他的驾照开的是他自己的名字，你不必在那上头费心了。
 
 ===Original===
 “But as soon as I saw you did not trust me,” he said reproachfully, “why, I sort of got on my metal. I slipped your busy fellow in Oxford Street, and came on and took my cab from the desperate criminal you are chasing.”
@@ -5773,11 +5894,12 @@ The man obeyed. There was no question as to his identity.
 “In his flat, and in bed I trust at this hour,” said the bearded man virtuously.
 
 ===Chinese===
-“可我一看出你们信不过我，”他责怪地说，“嘿，我就来了劲。我在牛津街（Oxford Street）甩掉了你们那位忙人，接着赶过来，从你们追捕的那个凶险罪犯手里接回了我的车。”
 
-“他现在在哪儿？”戈德堡问。
+「可我一看出你们信不过我，」他责怪地说，「嘿，我就来了劲。我在牛津街（Oxford Street）甩掉了你们那位忙人，接着赶过来，从你们追捕的那个凶险罪犯手里接回了我的车。」
 
-“在他的公寓里，我想这个钟点已经上床了。”黑胡子一本正经地说。
+「他现在在哪儿？」戈德堡问。
+
+「在他的公寓里，我想这个钟点已经上床了。」黑胡子一本正经地说。
 
 ===Original===
 With this the inspector had to be content. To make absolutely sure, he went back to the house off Charing Cross Road, and found, as he feared, Mr. George Wallis, if not in bed, at least in his dressing-gown, and the end of his silk pyjamas flapped over his great woollen slippers.
@@ -5789,13 +5911,14 @@ With this the inspector had to be content. To make absolutely sure, he went back
 “I have been to a picture palace,” said the calm man, “observing with sympathetic interest the struggles of a poor but honest bank clerk to secure the daughter of his rich and evil boss. I have been watching cowboys shooting off their revolvers and sheriffs galloping madly across plains. I have, in fact, run through the whole gamut of emotions which the healthy picture palace excites.”
 
 ===Chinese===
+
 探长只好就此满足。为了绝对保险，他回到查令十字路旁那座宅子，发现——正如他所担心的——乔治·沃利斯先生就算没上床，至少也穿上了晨衣，真丝睡衣的裤脚耷拉在那双大号毛料拖鞋上。
 
-“我亲爱的好人儿，”他倦意十足地抗议道，“就不能让人清静清静吗？我纵然已经悔过，纵然正努力过着国家要求公民过的那种与世无争的生活，我背上那段不幸的记录就非得一辈子缠着我不放吗？”
+「我亲爱的好人儿，」他倦意十足地抗议道，「就不能让人清静清静吗？我纵然已经悔过，纵然正努力过着国家要求公民过的那种与世无争的生活，我背上那段不幸的记录就非得一辈子缠着我不放吗？」
 
-“别唱高调了，乔治。”戈德堡嘟囔道，“为了看住你，我忙了一整夜。你到底去哪儿了？”
+「别唱高调了，乔治。」戈德堡嘟囔道，「为了看住你，我忙了一整夜。你到底去哪儿了？」
 
-“我去电影院了。”这位心平气和的人说，“怀着同情的兴味，看一个贫穷但诚实的银行小职员如何历尽艰辛，赢得他那位富有而邪恶的老板的女儿。我看了牛仔们砰砰放枪，看了警长们疯也似的策马驰过平原。实际上，我把这座有益身心的影院所能激发的全部情感都经历了一遍。”
+「我去电影院了。」这位心平气和的人说，「怀着同情的兴味，看一个贫穷但诚实的银行小职员如何历尽艰辛，赢得他那位富有而邪恶的老板的女儿。我看了牛仔们砰砰放枪，看了警长们疯也似的策马驰过平原。实际上，我把这座有益身心的影院所能激发的全部情感都经历了一遍。」
 
 ===Original===
 “You talk too much,” said the inspector.
@@ -5803,7 +5926,8 @@ With this the inspector had to be content. To make absolutely sure, he went back
 He did not waste any further time, and left Mr. Wallis stifling a sleepy yawn; but the door had hardly closed behind the detective when Wallis’s dressing-gown was thrown aside, his pyjamas and woollen slippers discarded, and in a few seconds the man was fully dressed. From the front window he saw the little knot of detectives discussing the matter, and watched them as they moved slowly to the end of the street. There would be a further discussion there, and then one of them would come back to his vigil; but before they had reached the end of the street he was out of the house and walking rapidly in the opposite direction to that which they had taken.
 
 ===Chinese===
-“你的话太多了。”探长说。
+
+「你的话太多了。」探长说。
 
 他不再多耽搁，丢下强忍睡意、呵欠连天的沃利斯先生走了。可是侦探前脚刚出门，沃利斯后脚就甩掉晨衣，褪下睡衣和毛料拖鞋，几秒钟工夫便穿戴整齐。从前窗望出去，他看见那一小群侦探正在商议，又看着他们缓缓朝街尾走去。他们还会在那里再商量一阵，然后其中一个会回来继续守夜；可不等他们走到街尾，他已经出了宅子，朝着他们去向的相反方向快步走去。
 
@@ -5827,9 +5951,10 @@ At midnight the guard in the Bank of the Northern Provinces was making his round
 “This is going to be a stiff job,” said Wallis, and he put his electric lamp over the steel grating which led to the entrance to the strong room.
 
 ===Chinese===
+
 午夜时分，北方诸省银行（Bank of the Northern Provinces）的守夜人正在巡查，沿着从地下金库上来的石阶往上走，三条人影猛地扑到他身上，以不可思议的迅捷堵住他的嘴、捆住他的手脚。他们无意伤害他，而是以行家式的周密把他摆布到一个全然无法反抗、也无法呼救的姿势，随后把他锁进银行经理助理平时使用的一个小房间里，便下楼干他们的活去了。
 
-“这可是块硬骨头。”沃利斯说着，把电筒照向通往保险库入口的钢栅。
+「这可是块硬骨头。」沃利斯说着，把电筒照向通往保险库入口的钢栅。
 
 ===Original===
 Persh, the stout man who was with him, nodded.
@@ -5843,15 +5968,16 @@ The little Italian was an expert in the matter of alarms, and he examined the do
 “There is nothing here,” he said definitely.
 
 ===Chinese===
+
 同他在一起的壮胖男子佩什（Persh）点了点头。
 
-“这栅栏不算什么，”他说，“我能弄开。”
+「这栅栏不算什么，」他说，「我能弄开。」
 
-“查查有没有警铃，卡利迪诺（Callidino）。”沃利斯说。
+「查查有没有警铃，卡利迪诺（Callidino）。」沃利斯说。
 
 那个矮小的意大利人是报警装置方面的行家，他有条不紊地检查了那扇门。
 
-“这儿没有。”他言之凿凿地说。
+「这儿没有。」他言之凿凿地说。
 
 ===Original===
 Persh, who was the best lock man in the world, set to work, and in a quarter of an hour the gate swung open. Beyond this, at the end of the passage, was a plain green door, offering no purchase whatever to any of the instruments they had brought. Moreover, the lock was a remarkable one, since it was not in the surface of the door itself, but in a small steel cabinet in the room overhead. But the blowpipe was got to work expeditiously. Wallis had the plan of the door carefully drawn to scale, and he knew exactly where the vital spot in the massive steel covering was to be found. For an hour and a half they worked, then Persh stopped suddenly.
@@ -5861,9 +5987,10 @@ Persh, who was the best lock man in the world, set to work, and in a quarter of 
 Without another word the three men raced back along the passage, up the stairs to the big office on the ground floor, Persh leading.
 
 ===Chinese===
+
 佩什是天下第一的开锁好手。他动手干了起来，一刻钟后，铁门洞开。门后是走廊尽头一扇素面的绿门，他们带来的任何工具在它上面都无处着力。而且那把锁非同寻常——锁芯不在门面上，而在楼上房间里的一个小钢柜里。于是他们麻利地动用了喷焰管。沃利斯手里有按比例精心绘制的这扇门的图纸，对厚钢板上的要害位置了如指掌。他们干了一个半钟头，佩什突然停了下来。
 
-“那是什么声音？”他说。
+「那是什么声音？」他说。
 
 三人一言不发，飞奔回走廊，冲上楼梯直奔底楼的大办公室，佩什冲在最前。
 
@@ -5877,13 +6004,14 @@ Again a shot was fired, and this time there was no doubt as to who was the assai
 “Out of this, quick!” he cried.
 
 ===Chinese===
+
 他刚从楼梯口露面，就有一声枪响，他踉跄了一下。他仿佛看见墙影里有个人影在动，便朝那里开了一枪。
 
-“蠢货！”沃利斯说，“你会招来一大帮人把这儿团团围住的。”
+「蠢货！」沃利斯说，「你会招来一大帮人把这儿团团围住的。」
 
 又是一声枪响，这回开枪的是谁已毫无疑问。沃利斯把强有力的灯光扫向办公室方向。只见门边蹲着那个他们自以为捆得结结实实的守夜人，一只手已挣脱出来，另一只手握着左轮枪。那人再次开枪时，沃利斯赶紧熄了灯。
 
-“快撤！”他喊道。
+「快撤！」他喊道。
 
 ===Original===
 Through the back way they sped, up the little ladder then through the skylight where they had entered, across the narrow ledge, and through the hosier’s establishment which had been the means of entrance. Persh was mortally wounded, though he made the supreme and final effort of his life. They saw people running in the direction of the Bank, and heard a police whistle blow; but they came out of the hosier’s shop together, quietly and without fuss, three respectable gentlemen, one apparently a little the worse for drink.
@@ -5895,13 +6023,14 @@ Wallis hailed a taxicab, and gave elaborate directions. He made no attempt to hu
 “I am done for, George, I think,” whispered the man.
 
 ===Chinese===
+
 他们从后路飞奔而出，爬上小梯，钻进当初进来的那扇天窗，跨过窄窄的窗沿，穿过了作为进路的那家内衣袜店。佩什受了致命伤，却仍拼出了平生最后一把力气。他们看见人们朝银行方向跑去，听见警笛声起；可他们三人一起从容走出内衣袜店，不慌不忙，三位体面绅士，其中一位看样子还微带醉意。
 
 沃利斯招呼了一辆出租车，细细交代了路线。卡利迪诺搀那位大块头上车时，他也丝毫没有露出匆忙的样子，随后车子从容开动。车一上路，佩什便瘫倒在角落里。
 
-“你中枪了？”沃利斯焦急地问。
+「你中枪了？」沃利斯焦急地问。
 
-“我完了，乔治，我看是。”那人低声说。
+「我完了，乔治，我看是。」那人低声说。
 
 ===Original===
 George made a careful examination with his lamp and gasped. He was leaning his head out of the window.
@@ -5915,13 +6044,14 @@ George made a careful examination with his lamp and gasped. He was leaning his h
 He said no other word, every muscle in his frame seemed at that moment to relax, and he slid in a loose heap to the floor.
 
 ===Chinese===
+
 乔治用灯仔细照了照，倒抽一口冷气。他把头探出车窗外。
 
-“你在干什么？”佩什虚弱地问。
+「你在干什么？」佩什虚弱地问。
 
-“我要送你去医院。”沃利斯说。
+「我要送你去医院。」沃利斯说。
 
-“千万别那样做。”那人声音嘶哑地说，“看在上帝份上，别为我一个人连累大伙儿。我告诉你，我不行了。我可以——”
+「千万别那样做。」那人声音嘶哑地说，「看在上帝份上，别为我一个人连累大伙儿。我告诉你，我不行了。我可以——」
 
 他再没说出第二句话。那一刻，他浑身的肌肉仿佛都松弛了下来，整个人软软地瘫滑到车底板上。
 
@@ -5933,13 +6063,12 @@ They lifted him up.
 And dead, indeed, was Persh, that amiable and florid man.
 
 ===Chinese===
+
 他们把他扶了起来。
 
-“天哪！”沃利斯说，“他死了。”
+「天哪！」沃利斯说，「他死了。」
 
 佩什，那个和气红润的汉子，确实死了。
-
----
 
 ===Original===
 “The burglary at the Northern Provinces Bank continues to excite a great deal of comment in city circles,” wrote the representative of the *Daily Monitor*.
@@ -5947,9 +6076,10 @@ And dead, indeed, was Persh, that amiable and florid man.
 “The police have made a number of interesting discoveries. There can be no doubt whatever that the miscreants escaped by way of” (here followed a fairly accurate description of the method of departure). “What interests the police, however, is the evidence they are able to secure as to the presence of another man in the bank who is as yet unaccounted for. The fourth man seems to have taken no part in the robbery, and to have been present without the knowledge or without the goodwill of the burglars. The bank guard who was interviewed this morning by our representative, was naturally reticent in the interest of his employers, but he confirmed the rumour that the fourth man, whoever he was, was not antagonistic so far as he (the guard) was concerned. It now transpires that the guard had been hastily bound and gagged by the burglars, who probably, without any intention, had left their victim in some serious danger, as the gag had been fixed in such a manner that the unfortunate man nearly died.
 
 ===Chinese===
-“北方诸省银行失窃案继续在金融圈里引起众多议论。”《每日监察报》（Daily Monitor）的记者写道。
 
-“警方已有一系列有趣的发现。歹徒们确凿无疑是经由以下途径逃脱的”（此处是一段相当准确的逃跑方式描述）。“不过警方真正关心的，是他们掌握的证据所显示的另一件事：银行里还有第四个人，至今下落不明。这第四个人似乎并未参与劫案，他的在场也显然不为窃贼所知，或未得窃贼的善意。本报记者今晨采访了银行守夜人，他出于顾全东家的立场自然讳莫如深，但他证实了那个传闻：无论这第四个人是谁，就他（守夜人）而言，对方并无敌意。现在得知，守夜人曾被窃贼仓促捆缚、堵口，而窃贼很可能在无意之间把受害者置于极危险的境地——口中的堵物塞得那样死，这位不幸的人险些丧命。
+「北方诸省银行失窃案继续在金融圈里引起众多议论。」《每日监察报》（Daily Monitor）的记者写道。
+
+「警方已有一系列有趣的发现。歹徒们确凿无疑是经由以下途径逃脱的」（此处是一段相当准确的逃跑方式描述）。「不过警方真正关心的，是他们掌握的证据所显示的另一件事：银行里还有第四个人，至今下落不明。这第四个人似乎并未参与劫案，他的在场也显然不为窃贼所知，或未得窃贼的善意。本报记者今晨采访了银行守夜人，他出于顾全东家的立场自然讳莫如深，但他证实了那个传闻：无论这第四个人是谁，就他（守夜人）而言，对方并无敌意。现在得知，守夜人曾被窃贼仓促捆缚、堵口，而窃贼很可能在无意之间把受害者置于极危险的境地——口中的堵物塞得那样死，这位不幸的人险些丧命。
 
 ===Original===
 “Then when he was almost *in extremis* there had appeared on the scene the fourth individual, who had loosened the gag, and made him more comfortable. It was obvious that he was not a member of the original burglar gang.
@@ -5957,11 +6087,10 @@ And dead, indeed, was Persh, that amiable and florid man.
 “The theory is offered that on the night in question two separate and independent sets of burglars were operating against the bank. Whether that is so or not, a tribute must be paid to the humanity of number four.”
 
 ===Chinese===
-“而就在他几乎不省人事、命悬一线之际，第四个人出现了，替他松开了堵物，让他好受了一些。显然，此人并非窃贼一伙。
 
-“有一种说法认为，案发当夜，有两伙互不相干的窃贼同时盯上了这家银行。无论真相如何，第四位先生的仁义之举，都值得致以敬意。”
+「而就在他几乎不省人事、命悬一线之际，第四个人出现了，替他松开了堵物，让他好受了一些。显然，此人并非窃贼一伙。
 
----
+「有一种说法认为，案发当夜，有两伙互不相干的窃贼同时盯上了这家银行。无论真相如何，第四位先生的仁义之举，都值得致以敬意。」
 
 ===Original===
 “So that was it.” Wallis read the account in his paper that morning without resentment. Though the evening had ended disastrously for him, he had cause for satisfaction. “I should never have forgiven myself if we had killed that guard,” he said to his companion.
@@ -5971,11 +6100,12 @@ His eyes were tired, and his face was unusually pale. He had spent a strenuous e
 “I suppose poor old Persh will catch us,” he said.
 
 ===Chinese===
-“原来如此。”那天早晨，沃利斯读着报纸上的这篇报道，心无怨怼。尽管那晚的结局对他来说是场灾难，他仍有感到满意的地方。“要是咱们把那守夜人弄死了，我一辈子都不会原谅自己。”他对同伴说。
+
+「原来如此。」那天早晨，沃利斯读着报纸上的这篇报道，心无怨怼。尽管那晚的结局对他来说是场灾难，他仍有感到满意的地方。「要是咱们把那守夜人弄死了，我一辈子都不会原谅自己。」他对同伴说。
 
 他两眼疲惫，脸色白得反常。他度过了一个劳碌的夜晚。此刻他坐在自己那间投机商号办公室里，唯一的同伴是卡利迪诺。
 
-“我猜可怜的老佩什会把我们给连累出来。”他说。
+「我猜可怜的老佩什会把我们给连累出来。」他说。
 
 ===Original===
 “Why Persh?” asked the other.
@@ -5987,13 +6117,14 @@ His eyes were tired, and his face was unusually pale. He had spent a strenuous e
 “I have,” said Wallis, “I went there the first thing﻿—in fact, the moment I had an excuse﻿—to identify Persh. There is no sense in pretending we did not know him. The only thing to do is to prove the necessary alibis. As for me, I was in bed and asleep.”
 
 ===Chinese===
-“这跟佩什有什么关系？”对方问。
 
-“那个出租车司机能指认我们当晚曾同他在一起。奇怪他们怎么还没上门来。逃跑没有用。你可知道，”他突然发问，“一个出了名的人，从来逃不出英国警察的手心。坐等事态发展反倒省去许多麻烦。”
+「这跟佩什有什么关系？」对方问。
 
-“我还以为你去过警察局了。”卡利迪诺愕然道。
+「那个出租车司机能指认我们当晚曾同他在一起。奇怪他们怎么还没上门来。逃跑没有用。你可知道，」他突然发问，「一个出了名的人，从来逃不出英国警察的手心。坐等事态发展反倒省去许多麻烦。」
 
-“我去过了。”沃利斯说，“头一件事就是去认尸——一找到借口就去了，认的是佩什。装作不认识他毫无意义。眼下唯一要紧的是把必要的不在场证明做好。至于我，我当时正躺在床上睡觉。”
+「我还以为你去过警察局了。」卡利迪诺愕然道。
+
+「我去过了。」沃利斯说，「头一件事就是去认尸——一找到借口就去了，认的是佩什。装作不认识他毫无意义。眼下唯一要紧的是把必要的不在场证明做好。至于我，我当时正躺在床上睡觉。」
 
 ===Original===
 “Did anybody see you get back?” asked Callidino.
@@ -6005,11 +6136,12 @@ Wallis shook his head.
 Shadowing is a most tiring business, and what very few realise is the physical strain of remaining in one position, having one object in view. Even the trained police may be caught napping in the most simple manner, and as Wallis said, he had found no difficulty in making his way back to the house without observation. The only danger had been that during his absence somebody had called.
 
 ===Chinese===
-“有人看见你回去了吗？”卡利迪诺问。
+
+「有人看见你回去了吗？」卡利迪诺问。
 
 沃利斯摇了摇头。
 
-“没有，”他说，“他们留了一个人盯我，那人干了件再自然不过的事——在街上来回踱步。我只需趁他背过身去，跟在他身后走，想什么时候溜进屋，就什么时候溜进屋，再容易不过了。”
+「没有，」他说，「他们留了一个人盯我，那人干了件再自然不过的事——在街上来回踱步。我只需趁他背过身去，跟在他身后走，想什么时候溜进屋，就什么时候溜进屋，再容易不过了。」
 
 盯梢是件极其累人的差事，而极少有人体会到，长时间保持一个姿势、盯死一个目标，对身体是多大的煎熬。即便是训练有素的警察，也可能以最简单的方式被人钻了空子。正如沃利斯所说，他不费吹灰之力就回了家，没被任何人瞧见。唯一的风险，是他不在的时候有人登门。
 
@@ -6027,15 +6159,16 @@ Callidino smiled.
 The contempt in his tone amused Wallis.
 
 ===Chinese===
-“那你呢？”
+
+「那你呢？」
 
 卡利迪诺笑了。
 
-“我的不在场证明更复杂，”他说，“却又更简单。我那些好同乡会替我发誓作证。这些那不勒斯人撒起谎来毫不费力。”
+「我的不在场证明更复杂，」他说，「却又更简单。我那些好同乡会替我发誓作证。这些那不勒斯人撒起谎来毫不费力。」
 
-“你不就是那不勒斯人吗？”
+「你不就是那不勒斯人吗？」
 
-“西西里人。”对方微笑着，“那不勒斯人！”
+「西西里人。」对方微笑着，「那不勒斯人！」
 
 他话音里的轻蔑把沃利斯逗乐了。
 
@@ -6049,11 +6182,12 @@ The contempt in his tone amused Wallis.
 Callidino nodded.
 
 ===Chinese===
-“第四个人到底是谁？”卡利迪诺突然问。
 
-“准是我们那位神秘的陌生客，这一点我确信无疑。”乔治·沃利斯郁郁地说，“可他究竟是哪个魔鬼？我这辈子到现在还没杀过人，不过要解开这份好奇，我恐怕得采取点非常手段了。
+「第四个人到底是谁？」卡利迪诺突然问。
 
-“赃物得分一分了。”过了一会儿他说，“今天我就去办。佩什在世上总有亲人，一个女儿或是一个姐妹，她那一份必须给她。萨瑟克（Southwark）有个冒牌律师可以替我们办这事。我们得编造一位去世的叔叔。”
+「准是我们那位神秘的陌生客，这一点我确信无疑。」乔治·沃利斯郁郁地说，「可他究竟是哪个魔鬼？我这辈子到现在还没杀过人，不过要解开这份好奇，我恐怕得采取点非常手段了。
+
+「赃物得分一分了。」过了一会儿他说，「今天我就去办。佩什在世上总有亲人，一个女儿或是一个姐妹，她那一份必须给她。萨瑟克（Southwark）有个冒牌律师可以替我们办这事。我们得编造一位去世的叔叔。」
 
 卡利迪诺点点头。
 
@@ -6063,9 +6197,10 @@ Callidino nodded.
 “A perfectly ghastly idea!” said Wallis.
 
 ===Chinese===
-“至于我嘛，”他站起身，伸展了一下腰背，“南方的葡萄园已经在召唤我了。我要在蒙特卡蒂尼（Montecatini）给自己盖一座别墅，品那里的美酒，再在马焦雷湖（Lake Maggiore）畔盖一座，泡那里的湖水。下半辈子，我除了吃吃喝喝、泡澡游泳，什么都不干。”
 
-“这主意糟透了！”沃利斯说。
+「至于我嘛，」他站起身，伸展了一下腰背，「南方的葡萄园已经在召唤我了。我要在蒙特卡蒂尼（Montecatini）给自己盖一座别墅，品那里的美酒，再在马焦雷湖（Lake Maggiore）畔盖一座，泡那里的湖水。下半辈子，我除了吃吃喝喝、泡澡游泳，什么都不干。」
+
+「这主意糟透了！」沃利斯说。
 
 ===Original===
 The question of the fourth man troubled him more than he confessed. It was shaking his nerves. The police he understood, and was prepared for, could even combat, but here was the fourth man as cunning as they, who knew their plans, who followed them, who kept them under observation. Why? What object had he? He did not doubt that the fourth man was he who had watched them in Hatton Garden.
@@ -6079,17 +6214,18 @@ If it was a hobby it was a most extraordinary hobby, and the man must be mad. If
 A sharp retort rose to the other’s lips, but he checked it. After all, there was something in that. One could do many things through the columns of the daily press.
 
 ===Chinese===
+
 第四个人的问题比他嘴上承认的更让他心烦。这正在动摇他的神经。警察那一套他懂，他有防备，甚至能周旋；可这第四个人跟警察一样狡猾，知道他们的计划，跟踪他们，监视他们。为什么？他图的是什么？他毫不怀疑，第四个人就是那个在哈顿花园（Hatton Garden）盯过他们梢的人。
 
 如果这只是个癖好，那也是天下少有的怪癖，这人准是疯了。如果他别有所图，为何不站到光天化日之下来承认呢？
 
-“怎么才能抓到他呢？”他半自言自语地说。
+「怎么才能抓到他呢？」他半自言自语地说。
 
-“登报找他呀。”卡利迪诺说。
+「登报找他呀。」卡利迪诺说。
 
 一句尖刻的反驳已到嘴边，又被他咽了回去。毕竟，这话不无道理。借着日报的版面，人能做成许多事。
 
-## XII The Place Where the Loot Was Stored / XII 赃物藏匿之处
+## XII The Place Where the Loot Was Stored / 十二　赃物藏匿之处
 
 ===Original===
 > “Will the Hatton Garden intruder communicate with the man who lay on the floor, and arrange a meeting. The man on the floor has a proposition to make, and promises no harm to intruder.”
@@ -6103,15 +6239,16 @@ Edith saw the smile.
 “A thought,” he said. “I think these advertisements are so funny.”
 
 ===Chinese===
-> “请哈顿花园（Hatton Garden）的那位不速之客与躺在地板上的先生取得联系，并安排会面。躺在地板上的先生有一项提议，并保证不伤害不速之客。”
+
+> 「请哈顿花园（Hatton Garden）的那位不速之客与躺在地板上的先生取得联系，并安排会面。躺在地板上的先生有一项提议，并保证不伤害不速之客。」
 
 吉尔伯特·斯坦德顿（Gilbert Standerton）用早餐时读到了这则广告，嘴角浮起一丝笑意。
 
 伊迪丝（Edith）看见了这笑容。
 
-“有什么好笑的，吉尔伯特？”她问。
+「有什么好笑的，吉尔伯特？」她问。
 
-“一个念头，”他说，“我觉得这些广告真有意思。”
+「一个念头，」他说，「我觉得这些广告真有意思。」
 
 ===Original===
 She had seen the direction of his eyes, carefully noted the page of the paper, and waited for an opportunity to examine for herself the cause of his amusement.
@@ -6125,15 +6262,16 @@ He nodded.
 “Yes, I have been rather fortunate on the Stock Exchange lately—I made twelve thousand pounds out of American rails.”
 
 ===Chinese===
+
 她早留意到他目光的落点，暗暗记下了报纸的版面，只等机会亲自查明他发笑的缘由。
 
-“对了，”他漫不经心地说，“我今天要在银行给你名下存一笔钱。”
+「对了，」他漫不经心地说，「我今天要在银行给你名下存一笔钱。」
 
-“我的户头？”她问。
+「我的户头？」她问。
 
 他点点头。
 
-“是的，我近来在证券交易所（Stock Exchange）上颇为走运——炒美国铁路股赚了一万二千镑。”
+「是的，我近来在证券交易所（Stock Exchange）上颇为走运——炒美国铁路股赚了一万二千镑。」
 
 ===Original===
 She looked at him steadily.
@@ -6147,13 +6285,14 @@ She looked at him steadily.
 She made no response to this. She knew who the fourth man had been. Why had he gone there? What had been his object?
 
 ===Chinese===
+
 她定定地看着他。
 
-“你说的是真的？”她问。
+「你说的是真的？」她问。
 
-“不然还能是什么意思？”他反问，“你是知道的，美国铁路股近来上蹿下跳，我也一样。”他又笑了，“低位时跳进去，高位时跳出来。这是经纪行的对账单。”他从口袋里掏出来，隔着桌子递给她。
+「不然还能是什么意思？」他反问，「你是知道的，美国铁路股近来上蹿下跳，我也一样。」他又笑了，「低位时跳进去，高位时跳出来。这是经纪行的对账单。」他从口袋里掏出来，隔着桌子递给她。
 
-“我觉得，”他故作诙谐地说，“你应该知道，我并不是全靠那门不光彩的行当挣饭吃的。”
+「我觉得，」他故作诙谐地说，「你应该知道，我并不是全靠那门不光彩的行当挣饭吃的。」
 
 她对此没有作答。她已经知道那第四个人是谁了。他去那里做什么？目的何在？
 
@@ -6169,6 +6308,7 @@ The broker’s statement was clear enough. Here were the amounts, all columns ru
 “You will observe that I have not put it all to your credit,” he bantered, “some of it has gone to mine.”
 
 ===Chinese===
+
 倘若他是个侦探，或是受雇于政府的人，他早就坦白了。可她读到报上抛出的那个有趣的理论时，心却沉了下去。
 
 他就是第二名窃贼。
@@ -6177,7 +6317,7 @@ The broker’s statement was clear enough. Here were the amounts, all columns ru
 
 对账单清清楚楚。金额俱在，各栏划线齐整，结转分明。
 
-“你会注意到，我并没有把它全存到你名下，”他打趣道，“有一部分进了我的户头。”
+「你会注意到，我并没有把它全存到你名下，」他打趣道，「有一部分进了我的户头。」
 
 ===Original===
 “Gilbert,” she asked, “why do you keep things from me?”
@@ -6195,19 +6335,20 @@ He did not answer immediately.
 “Making my fortune,” he said solemnly.
 
 ===Chinese===
-“吉尔伯特，”她问，“你为什么什么事都瞒着我？”
 
-“我瞒你什么了？”他问。
+「吉尔伯特，」她问，「你为什么什么事都瞒着我？」
 
-“前天夜里那场可怕的惨剧发生时，你就在银行里——这个事实你为什么瞒着我？”
+「我瞒你什么了？」他问。
+
+「前天夜里那场可怕的惨剧发生时，你就在银行里——这个事实你为什么瞒着我？」
 
 他没有立即作答。
 
-“我没有瞒你，”他说，“实际上我等于已经承认了——我承认，那是一时失言，但我确实承认了。”
+「我没有瞒你，」他说，「实际上我等于已经承认了——我承认，那是一时失言，但我确实承认了。」
 
-“你去那里做什么？”她追问。
+「你去那里做什么？」她追问。
 
-“发家致富啊。”他一本正经地说。
+「发家致富啊。」他一本正经地说。
 
 ===Original===
 But she was not to be put off by his flippancy.
@@ -6217,11 +6358,12 @@ But she was not to be put off by his flippancy.
 “I was watching three interesting burglars at work,” he said, “as I have watched them not once but many times. You see, I am specially gifted in one respect. Nature intended me to be a burglar, but education and breed and a certain lawfulness of character prohibited that course. I am a dilettante: I do not commit crime, but I am monstrously interested in it. I seek,” he said slowly, “to discover what fascination crime has over the normal mind; also I have an especial reason for checking the amount these men collect.”
 
 ===Chinese===
+
 可她不会被他的轻浮敷衍过去。
 
-“你到底去那里做什么？”她又问了一遍。
+「你到底去那里做什么？」她又问了一遍。
 
-“我在观赏三个有意思的窃贼干活，”他说，“这样的场面我看过不止一次，而是许多次。你是知道的，我在某方面天赋异禀。造化本意要我做窃贼，可教养、出身，加上骨子里某种守法的天性，禁止我走这条路。我是个业余玩家：我不犯罪，却对犯罪有着天大的兴趣。”他缓缓说道，“我想探明犯罪对正常人的心智究竟有何魔力；另外，我还有一个特别的理由，要查清这些人进账的数目。”
+「我在观赏三个有意思的窃贼干活，」他说，「这样的场面我看过不止一次，而是许多次。你是知道的，我在某方面天赋异禀。造化本意要我做窃贼，可教养、出身，加上骨子里某种守法的天性，禁止我走这条路。我是个业余玩家：我不犯罪，却对犯罪有着天大的兴趣。」他缓缓说道，「我想探明犯罪对正常人的心智究竟有何魔力；另外，我还有一个特别的理由，要查清这些人进账的数目。」
 
 ===Original===
 Her puzzled frown hurt him; he did not want to bother her, but she knew so much now that he must tell her more.
@@ -6235,15 +6377,16 @@ He had thought it would have been possible to have hidden everything from her, b
 “I cannot understand why you suddenly dropped all your normal pleasures, why you left the Foreign Office, why you gave up music, and why, above all things, that this change in your life should have come about immediately after the playing of the ‘Melody in F.’”
 
 ===Chinese===
+
 她困惑的蹙眉刺痛了他；他本不想烦扰她，可她如今知道得太多，他不得不告诉她更多。
 
 他原以为可以把一切都瞒住她，但同住一个屋檐下、又彼此留意对方的来去行踪，人总会有些珍视的秘密败露出来。
 
-“我没法明白的是——”她缓缓开口，却不知如何引入这个微妙的话题。
+「我没法明白的是——」她缓缓开口，却不知如何引入这个微妙的话题。
 
-“你不明白什么？”他问。
+「你不明白什么？」他问。
 
-“我不明白你为什么突然抛下了所有寻常的消遣，为什么离开外交部（Foreign Office），为什么舍弃了音乐，尤其是，为什么你人生中的这场巨变，偏偏发生在那曲《F大调旋律》（‘Melody in F’）奏响之后。”
+「我不明白你为什么突然抛下了所有寻常的消遣，为什么离开外交部（Foreign Office），为什么舍弃了音乐，尤其是，为什么你人生中的这场巨变，偏偏发生在那曲《F大调旋律》（『Melody in F』）奏响之后。」
 
 ===Original===
 He was silent for a moment, and when he spoke his voice was low and troubled.
@@ -6261,13 +6404,14 @@ Then he was the Hatton Garden intruder, and what he had said was true. He had ob
 With a whirling brain she sat down to piece together the threads of mystery. She was no nearer a solution when she had finished, from sheer exhaustion, than when she had begun.
 
 ===Chinese===
+
 他沉默了片刻，再开口时，声音低沉而烦乱。
 
-“你说得并不全对，”他说，“在那支曲子奏响之前，我就已经开始观察犯罪这门行当的门道了。”他顿了顿，“我承认，我心里确实有些怕，怕《F大调旋律》迟早有一天会在我窗下奏响，于是我不情不愿地做着防备，以待那个日子到来。我能告诉你的就是这些。”他说。
+「你说得并不全对，」他说，「在那支曲子奏响之前，我就已经开始观察犯罪这门行当的门道了。」他顿了顿，「我承认，我心里确实有些怕，怕《F大调旋律》迟早有一天会在我窗下奏响，于是我不情不愿地做着防备，以待那个日子到来。我能告诉你的就是这些。」他说。
 
-“告诉我一件事，”他起身时她问道，“倘若我爱过你，倘若我符合你的一切期望，你还会走上这条路吗？”
+「告诉我一件事，」他起身时她问道，「倘若我爱过你，倘若我符合你的一切期望，你还会走上这条路吗？」
 
-他想了一会儿。“我没法告诉你，”他终于说道，“也许会，也许不会。是啊，”他点点头，“我还是会做我现在做的事，只不过，倘若你爱过我，做起来会更难一些。如今嘛——”他耸了耸肩。
+他想了一会儿。「我没法告诉你，」他终于说道，「也许会，也许不会。是啊，」他点点头，「我还是会做我现在做的事，只不过，倘若你爱过我，做起来会更难一些。如今嘛——」他耸了耸肩。
 
 不久他便出了门，她找出他读过的那份报纸，毫不费力地发现了那则广告。
 
@@ -6275,7 +6419,6 @@ With a whirling brain she sat down to piece together the threads of mystery. She
 
 她头脑昏乱地坐下来，试图把谜团的千头万绪拼拢起来。等到纯粹因为心力交瘁而停下来时，她离谜底仍不比开始时更近一步。
 
----
 ===Original===
 Gilbert had not intended spending the night away from his house. He realised that his wife would worry, and that she would have a genuine grievance; apart from which he was, in a sense, domesticated, and if the life he was living was an unusual one, it had its charm and its attraction.
 
@@ -6310,15 +6453,16 @@ It was not customary for people to call upon him here. He expected to see a wand
 “I want to see you, Mr. Standerton,” said Wallis, and made no attempt to seat himself. “Would you care to come to my office?”
 
 ===Chinese===
+
 他刚一落笔，门上便响起了敲门声。
 
-“请进。”吉尔伯特有些诧异地说。
+「请进。」吉尔伯特有些诧异地说。
 
 这里向来无人来访。他以为进来的会是个四处兜揽生意的行商，可进来的人绝非这般俗流。吉尔伯特认得他，是位沃利斯先生（Mr. Wallis），一个和蔼可亲的人物。
 
-“请坐，好吗？”他说，脸上没有一丝异样。
+「请坐，好吗？」他说，脸上没有一丝异样。
 
-“我想见你，斯坦德顿先生，”沃利斯说着，并无落座的意思，“你愿意到我的办公室来一趟吗？”
+「我想见你，斯坦德顿先生，」沃利斯说着，并无落座的意思，「你愿意到我的办公室来一趟吗？」
 
 ===Original===
 “I can see you here, I think,” said Gilbert calmly.
@@ -6332,11 +6476,12 @@ He looked at the other man strangely and Wallis nodded.
 The two men left the office together, and Gilbert wondered exactly what proposition the other would put to him.
 
 ===Chinese===
-“我想就在这儿见你也未尝不可。”吉尔伯特平静地说。
 
-“我更愿意在我的办公室里见你，”那人说，“那里不容易被人打扰。你总不至于不敢来吧？”他说时带着一丝笑意。
+「我想就在这儿见你也未尝不可。」吉尔伯特平静地说。
 
-“至少，激将法是激不动我的，”吉尔伯特含笑道，“不过这间办公室确实不够宽敞，也不利于展开宏大的思路，我就跟你走一趟吧。我猜，你是打算向我交个底？”
+「我更愿意在我的办公室里见你，」那人说，「那里不容易被人打扰。你总不至于不敢来吧？」他说时带着一丝笑意。
+
+「至少，激将法是激不动我的，」吉尔伯特含笑道，「不过这间办公室确实不够宽敞，也不利于展开宏大的思路，我就跟你走一趟吧。我猜，你是打算向我交个底？」
 
 他神色异样地看着对方，沃利斯点了点头。
 
@@ -6354,15 +6499,16 @@ He closed the door behind them.
 “Now exactly what do you want?” asked Gilbert.
 
 ===Chinese===
+
 十分钟后，两人到了圣布莱德街（St. Bride Street）的那家铺面，正是那间生意显然蒸蒸日上的出色保险柜商行（Safe Agency）。
 
 吉尔伯特·斯坦德顿环顾四周。经理在场，一副体面人家的典范做派。他向沃利斯恭敬地鞠了一躬，见到他或许还颇为诧异，因为圣布莱德保险柜商行的老板可是位稀客。
 
-“到我的办公室谈吧？”沃利斯提议道。
+「到我的办公室谈吧？」沃利斯提议道。
 
 他随手关上了他们身后的门。
 
-“那么，你到底想要什么？”吉尔伯特问。
+「那么，你到底想要什么？」吉尔伯特问。
 
 ===Original===
 “Will you have a cigar?” Mr. Wallis pushed the box towards him.
@@ -6376,15 +6522,16 @@ Gilbert smiled.
 “Lie number one,” replied Wallis cheerfully. “This is a promising beginning to an exchange of confidences. Now, Mr. Standerton, we are going to be very frank with one another, at least I am going to be very frank with you. I hope you will reciprocate, because I think I deserve something. You know so much about me, and I know so little about you, that it would be fair if we evened matters up.”
 
 ===Chinese===
-“来支雪茄？”沃利斯先生把烟盒朝他推过去。
+
+「来支雪茄？」沃利斯先生把烟盒朝他推过去。
 
 吉尔伯特笑了。
 
-“你用不着怕它们，”沃利斯眼中闪着狡黠说道，“这些烟里没什么迷药之类的名堂，是我自己特供的牌子。”
+「你用不着怕它们，」沃利斯眼中闪着狡黠说道，「这些烟里没什么迷药之类的名堂，是我自己特供的牌子。」
 
-“我不抽雪茄。”吉尔伯特说。
+「我不抽雪茄。」吉尔伯特说。
 
-“谎话第一号，”沃利斯愉快地回敬，“这可是一场交心的良好开端。好了，斯坦德顿先生，咱们要彼此坦诚相待，至少我要对你坦诚相待。我希望你也礼尚往来，因为我觉得自己理应得到一点回报。你对我的底细知道得那么多，我对你的情况知道得这么少，把账扯平了才算公平。”
+「谎话第一号，」沃利斯愉快地回敬，「这可是一场交心的良好开端。好了，斯坦德顿先生，咱们要彼此坦诚相待，至少我要对你坦诚相待。我希望你也礼尚往来，因为我觉得自己理应得到一点回报。你对我的底细知道得那么多，我对你的情况知道得这么少，把账扯平了才算公平。」
 
 ===Original===
 “I take you,” said Gilbert, “and if I can see any advantage in doing so you may be sure I shall act on your suggestion.”
@@ -6396,13 +6543,14 @@ Gilbert nodded.
 “In the midst of that work we were interrupted by a gentleman, who for a reason best known to himself modestly hid his features behind a mask.” He shrugged his shoulders. “I deplore the melodrama, but I applaud the discretion. Since then,” he went on, “the efforts of my friends in their scientific pursuit of wealth have been hampered and hindered by that same gentleman. Sometimes we have seen him, and sometimes we have only discovered his presence after we have retired from the scene of our labour. Now, Mr. Standerton, this young man may have excellent reasons for all he is doing, but he is considerably jeopardising our safety.”
 
 ===Chinese===
-“我明白你的意思，”吉尔伯特说，“只要我能在其中看到任何好处，你大可放心，我会照你的建议行事。”
 
-“几个月前，”沃利斯先生缓缓喷着雪茄，以专注的目光端详着天花板，“我和我的一位朋友正从事一项科学工作。”
+「我明白你的意思，」吉尔伯特说，「只要我能在其中看到任何好处，你大可放心，我会照你的建议行事。」
+
+「几个月前，」沃利斯先生缓缓喷着雪茄，以专注的目光端详着天花板，「我和我的一位朋友正从事一项科学工作。」
 
 吉尔伯特点了点头。
 
-“工作正进行到一半，我们被一位先生打断了，那位先生出于只有他自己最清楚的理由，谦逊地把面孔藏在了面具后面。”他耸耸肩，“这种闹剧做派我深恶痛绝，这份谨慎我却击节赞赏。自那以后，”他继续道，“我的朋友们在以科学手段追求财富的路上，屡屡被同一位先生阻挠掣肘。有时我们能见到他，有时直到我们从劳动现场撤走之后，才发现他来过的痕迹。好了，斯坦德顿先生，这位年轻人的所作所为也许桩桩都有十足的理由，可他严重地危及了我们的安全。”
+「工作正进行到一半，我们被一位先生打断了，那位先生出于只有他自己最清楚的理由，谦逊地把面孔藏在了面具后面。」他耸耸肩，「这种闹剧做派我深恶痛绝，这份谨慎我却击节赞赏。自那以后，」他继续道，「我的朋友们在以科学手段追求财富的路上，屡屡被同一位先生阻挠掣肘。有时我们能见到他，有时直到我们从劳动现场撤走之后，才发现他来过的痕迹。好了，斯坦德顿先生，这位年轻人的所作所为也许桩桩都有十足的理由，可他严重地危及了我们的安全。」
 
 ===Original===
 “Who is the young man?” asked Gilbert Standerton.
@@ -6414,13 +6562,14 @@ Gilbert nodded.
 “I know,” said the other with a smile, “and there is an end to it. I can prove it curiously enough without having actually spotted your face.” He pulled an inkpad from the end of the desk. “Will you make a little fingermark upon that sheet of paper?” he asked, and offered a sheet of paper.
 
 ===Chinese===
-“这位年轻人是谁？”吉尔伯特·斯坦德顿问。
 
-“这位年轻人，”沃利斯先生说着，目光始终不离天花板，“就是阁下。”
+「这位年轻人是谁？」吉尔伯特·斯坦德顿问。
 
-“你怎么知道？”吉尔伯特平静地问。
+「这位年轻人，」沃利斯先生说着，目光始终不离天花板，「就是阁下。」
 
-“我知道，”对方微笑着说，“此事就此了结。说来奇妙，我不曾亲眼看清你的脸，却也能拿出证据来。”他从书桌一端拉过一个印泥盒。“请在这张纸上按一个小小的指印吧？”他递过一张纸，问道。
+「你怎么知道？」吉尔伯特平静地问。
+
+「我知道，」对方微笑着说，「此事就此了结。说来奇妙，我不曾亲眼看清你的脸，却也能拿出证据来。」他从书桌一端拉过一个印泥盒。「请在这张纸上按一个小小的指印吧？」他递过一张纸，问道。
 
 ===Original===
 Gilbert shook his head with a smile.
@@ -6438,19 +6587,20 @@ Gilbert nodded.
 “I must confess,” he said with a smile, “that I did not suspect you of having so complete a knowledge of my doings or of my many secrets. I remembered my folly at eleven o’clock that night, and came back for what I had left behind. I found them exactly where I had left them, but somebody else had found them, too, and that somebody else had taken a wax impression of them. Moreover,” he leant forward towards Gilbert, lowering his voice, “that somebody else has since formed the habit of coming to this place nightly for reasons of his own. Do you know what those reasons are, Mr. Standerton?”
 
 ===Chinese===
+
 吉尔伯特含笑摇头。
 
-“我看没有理由这么做。”他冷冷地说。
+「我看没有理由这么做。」他冷冷地说。
 
-“正是。你要是按了，我们便能拿到一枚非常有趣的指印来作比对。在这间办公室里，”沃利斯先生继续说，“我们有一只大型保险柜，搁在我们手上已有几个月了。”
+「正是。你要是按了，我们便能拿到一枚非常有趣的指印来作比对。在这间办公室里，」沃利斯先生继续说，「我们有一只大型保险柜，搁在我们手上已有几个月了。」
 
 吉尔伯特点了点头。
 
-“箱主是一位握着钥匙的客户。”他说。
+「箱主是一位握着钥匙的客户。」他说。
 
-“正是，”沃利斯说，“你还记得我在这上头撒过的谎。那只保险柜有三套钥匙和一个转字密码。我说三套——”他小心翼翼地更正自己——“其实有四套。三个星期前，由于我一时极度粗心，我把保险柜的钥匙留在了口袋里，就撂在这间办公室里。
+「正是，」沃利斯说，「你还记得我在这上头撒过的谎。那只保险柜有三套钥匙和一个转字密码。我说三套——」他小心翼翼地更正自己——「其实有四套。三个星期前，由于我一时极度粗心，我把保险柜的钥匙留在了口袋里，就撂在这间办公室里。
 
-“我必须承认，”他微笑着说，“我没有料到，你对我的行踪、对我的诸多秘密竟了如指掌。那天夜里十一点钟，我想起了自己的荒唐，回来取落下的东西。我发现它们原封不动地搁在我离开时的老地方，但另一个人也发现了它们，而且那另一个人用蜡取了模。不但如此，”他朝吉尔伯特俯过身来，压低嗓音，“打那以后，那位先生养成了每夜来此的习惯，自有他的缘故。你可知道那些缘故是什么，斯坦德顿先生？”
+「我必须承认，」他微笑着说，「我没有料到，你对我的行踪、对我的诸多秘密竟了如指掌。那天夜里十一点钟，我想起了自己的荒唐，回来取落下的东西。我发现它们原封不动地搁在我离开时的老地方，但另一个人也发现了它们，而且那另一个人用蜡取了模。不但如此，」他朝吉尔伯特俯过身来，压低嗓音，「打那以后，那位先生养成了每夜来此的习惯，自有他的缘故。你可知道那些缘故是什么，斯坦德顿先生？」
 
 ===Original===
 “To choose a safe?” suggested Gilbert ironically.
@@ -6468,19 +6618,20 @@ He smiled as he said the words because he had a sense of humour.
 “Borrowed by somebody who is desperately in need of money; somebody who understands the Stock Exchange much better than many of the men who make a special study of it; somebody with such knowledge as would enable him to gamble heavily with a minimum chance of loss, and yet, despite this, fearing to injure some unfortunate broker by the accident of failure.”
 
 ===Chinese===
-“来挑一只保险柜？”吉尔伯特讥讽地猜道。
 
-“他是来劫夺我们劳动果实的。”沃利斯说。
+「来挑一只保险柜？」吉尔伯特讥讽地猜道。
+
+「他是来劫夺我们劳动果实的。」沃利斯说。
 
 他说这话时面带微笑，因为他颇有幽默感。
 
-“某位怀着良心、或者说怀有正直感、因而不肯正式落草为窃的人物，正从事着一桩迷人的营生——劫窃贼的贼。换句话说，大约两万镑的硬通货现钞，已经从我的保险柜里不翼而飞。”
+「某位怀着良心、或者说怀有正直感、因而不肯正式落草为窃的人物，正从事着一桩迷人的营生——劫窃贼的贼。换句话说，大约两万镑的硬通货现钞，已经从我的保险柜里不翼而飞。」
 
-“是‘借’走的吧，我毫不怀疑。”吉尔伯特·斯坦德顿说着，靠回椅背，双手插进口袋，脸上是一副冷硬的神色。
+「是『借』走的吧，我毫不怀疑。」吉尔伯特·斯坦德顿说着，靠回椅背，双手插进口袋，脸上是一副冷硬的神色。
 
-“你说‘借’是什么意思？”沃利斯愕然问。
+「你说『借』是什么意思？」沃利斯愕然问。
 
-“被一个急等钱用的人‘借’走了；一个比许多专门研究证券交易的人更精通此道的人；一个凭这份本事尽可放手豪赌、几乎稳赚不赔，却仍然唯恐万一失手殃及某个倒霉经纪商的人。”
+「被一个急等钱用的人『借』走了；一个比许多专门研究证券交易所的人更精通此道的人；一个凭这份本事尽可放手豪赌、几乎稳赚不赔，却仍然唯恐万一失手殃及某个倒霉经纪商的人。」
 
 ===Original===
 He leant towards Wallis, his elbow upon the desk, his face half averted from the other. He had heard the outer door close with a bang, and knew they were alone now, and that Wallis had designed it so.
@@ -6496,17 +6647,18 @@ He was curious, he desired information for his own immediate use, he desired it,
 “Had the ‘Melody in F’ anything to do with it?” asked the other dryly.
 
 ===Chinese===
+
 他朝沃利斯俯过身去，手肘支在桌上，脸偏向一边。他听见外间的门砰地关上，知道此刻他们已孑然独处，而这正是沃利斯精心安排的。
 
-“我当时急需钱，”他说，“我本可以轻而易举地偷到手。我也确实存心要偷。我监视了你整整一个月。我监视罪犯已有多年。这一行的门道，我懂得不比你少。别忘了，我曾在外交部供职，就在那个主要对付外国骗子的部门，我实际上就是个警官，只不过没有执法的权限罢了。”
+「我当时急需钱，」他说，「我本可以轻而易举地偷到手。我也确实存心要偷。我监视了你整整一个月。我监视罪犯已有多年。这一行的门道，我懂得不比你少。别忘了，我曾在外交部供职，就在那个主要对付外国骗子的部门，我实际上就是个警官，只不过没有执法的权限罢了。」
 
-“这些我全知道。”沃利斯说。
+「这些我全知道。」沃利斯说。
 
 他好奇，他想获取情报供自己当下之用，也想借此扩充自己对人类的认知总量。
 
-“实际上，我就是个贼。原因与你无关。”
+「实际上，我就是个贼。原因与你无关。」
 
-“这事和《F大调旋律》有关系吗？”对方冷冷地问。
+「这事和《F大调旋律》有关系吗？」对方冷冷地问。
 
 ===Original===
 Gilbert Standerton sprang to his feet.
@@ -6520,15 +6672,16 @@ Gilbert Standerton sprang to his feet.
 “We have sources of information—” he began magniloquently.
 
 ===Chinese===
+
 吉尔伯特·斯坦德顿霍地站起身来。
 
-“你这话什么意思？”他问。
+「你这话什么意思？」他问。
 
-“就是我说的话，”对方目光锐利地注视着他说，“我了解到，你曾有过一个古怪的愿望，想听那支旋律被奏响。为什么？我必须承认，我很好奇。”
+「就是我说的话，」对方目光锐利地注视着他说，「我了解到，你曾有过一个古怪的愿望，想听那支旋律被奏响。为什么？我必须承认，我很好奇。」
 
-“把你的好奇心留给与你有关的事吧。”这一位粗声粗气地说。“你是从哪儿听来的？”他又追了一句，沃利斯笑了。
+「把你的好奇心留给与你有关的事吧。」这一位粗声粗气地说。「你是从哪儿听来的？」他又追了一句，沃利斯笑了。
 
-“我们有消息来源——”他夸夸其谈地开了腔。
+「我们有消息来源——」他夸夸其谈地开了腔。
 
 ===Original===
 “Oh, yes,” Gilbert nodded, “of course, your friend Smith lodges with the Wings. I had forgotten that.”
@@ -6546,19 +6699,20 @@ Wallis nodded.
 “You are a fortunate man,” said George Wallis approvingly. “But will you please tell me what part you are playing, and how you justify your action in removing from time to time large sums of money from our possession to some secret depository of your own?”
 
 ===Chinese===
-“哦，是啊，”吉尔伯特点头，“当然，你的朋友史密斯（Smith）寄宿在温家嘛。我都忘了这一茬了。”
 
-“我的朋友史密斯——你是指我的司机吧？”
+「哦，是啊，」吉尔伯特点头，「当然，你的朋友史密斯（Smith）寄宿在温家嘛。我都忘了这一茬了。」
 
-“我是指你的同伙，你们那个团伙的第四名成员，那个从不在你们任何一桩买卖里露面、却以各种伪装为将来的劫案打地基的家伙。哦，这地方的情形我一清二楚，”他说着，朝店堂四面挥了挥手。“保险柜商行这套把戏我明白；构思巧妙，却非首创。我记得几年前意大利就有人这么干过。你们把保险柜四处推销到乡间宅邸，以低得可笑的价钱出手，余下的事就简单了。钥匙在你们手里，任何时候你们都可以登门造访任何一户买下这种保险柜的人家，而且笃定地知道，全部值钱物件、全部便于搬动的财物都汇集在一处，任凭取用。”
+「我的朋友史密斯——你是指我的司机吧？」
+
+「我是指你的同伙，你们那个团伙的第四名成员，那个从不在你们任何一桩买卖里露面、却以各种伪装为将来的劫案打地基的家伙。哦，这地方的情形我一清二楚，」他说着，朝店堂四面挥了挥手。「保险柜商行这套把戏我明白；构思巧妙，却非首创。我记得几年前意大利就有人这么干过。你们把保险柜四处推销到乡间宅邸，以低得可笑的价钱出手，余下的事就简单了。钥匙在你们手里，任何时候你们都可以登门造访任何一户买下这种保险柜的人家，而且笃定地知道，全部值钱物件、全部便于搬动的财物都汇集在一处，任凭取用。」
 
 沃利斯点了点头。
 
-“完全正确，朋友，”他说，“我自己的事无须你来介绍。可否请你确切说明，你扮演的是什么角色？你莫非还自以为名列清白人之中？”
+「完全正确，朋友，」他说，「我自己的事无须你来介绍。可否请你确切说明，你扮演的是什么角色？你莫非还自以为名列清白人之中？」
 
-“我不这么想。”这一位简短地答道。“我这些行为的道德问题，与眼下这事毫无干系。我不抱幻想。”
+「我不这么想。」这一位简短地答道。「我这些行为的道德问题，与眼下这事毫无干系。我不抱幻想。」
 
-“你是个有福之人，”乔治·沃利斯（George Wallis）赞许地说，“不过可否请你告诉我，你扮演的究竟是什么角色？你时不时地从我们手里把大笔大笔的钱挪到你自己某个秘密的藏所去，这行为你又如何自圆其说？”
+「你是个有福之人，」乔治·沃利斯（George Wallis）赞许地说，「不过可否请你告诉我，你扮演的究竟是什么角色？你时不时地从我们手里把大笔大笔的钱挪到你自己某个秘密的藏所去，这行为你又如何自圆其说？」
 
 ===Original===
 “I do not justify it,” said Gilbert.
@@ -6572,15 +6726,16 @@ He turned to the other.
 “Do you know that there is not a robbery you have committed of which I do not know the absolute effect? There is not a piece of jewellery you have taken of which I do not know the owner and the exact value? Yes,” he nodded, “I am aware that you have not ‘fenced’—that is the term, isn’t it?—a single article, and that in your safe place you have them all stored. I hope by good fortune not only to compensate you for what I have taken from you, but to return every penny that you have stolen.”
 
 ===Chinese===
-“我不为自己辩护。”吉尔伯特说。
+
+「我不为自己辩护。」吉尔伯特说。
 
 他站起身，在这间小办公室里踱来踱去，对方目光灼灼地盯着他。
 
-“我告诉你，我知道自己就意图而言是个贼，但我是在按一个计划行事。”
+「我告诉你，我知道自己就意图而言是个贼，但我是在按一个计划行事。」
 
 他转向对方。
 
-“你可知道，你们干下的每一桩劫案，其确切的后果我没有一样不知道？你们拿走的每一件首饰，其物主与确切价值，我没有一样不清楚？是的，”他点头，“我知道你们连一件货都还没‘销’过——那一行的术语是这么说的吧？——它们全都存放在你那安全的处所里。我希望凭着好运气，不但补偿我从你那里拿走的东西，还要把你们偷来的每一文钱都物归原主。”
+「你可知道，你们干下的每一桩劫案，其确切的后果我没有一样不知道？你们拿走的每一件首饰，其物主与确切价值，我没有一样不清楚？是的，」他点头，「我知道你们连一件货都还没『销』过——那一行的术语是这么说的吧？——它们全都存放在你那安全的处所里。我希望凭着好运气，不但补偿我从你那里拿走的东西，还要把你们偷来的每一文钱都物归原主。」
 
 ===Original===
 Wallis started.
@@ -6590,11 +6745,12 @@ Wallis started.
 “To its rightful owner,” continued Gilbert calmly. “I have striven to be in a position to say to you: ‘Here is a necklace belonging to Lady Dynshird, it is worth four thousand pounds, I will give you a fair price for it, let us say a thousand—it is rather more than you could sell it for—and we will restore it to its owner.’ I want to say to you: ‘I have taken ten thousand sovereigns in bullion and in French banknotes from your store, here is that amount for yourself, here is a similar amount which is to be restored to the people from whom it was taken.’ I have kept a careful count of every penny you have taken since I joined your gang as an unofficial member.”
 
 ===Chinese===
+
 沃利斯一怔。
 
-“你这是什么意思？”他问。
+「你这是什么意思？」他问。
 
-“归还给合法的物主。”吉尔伯特平静地继续道，“我一直努力使自己有资格对你说：‘这里有一条丁舍德夫人（Lady Dynshird）的项链，值四千镑，我出个公道价买下，就算一千镑吧——比你销赃能得的还略多些——然后咱们把它归还原主。’我想对你说：‘我从你的库房里拿走了折合一万金镑的金条和法国钞票，这里是给你本人的那一份，这里是同等数目的另一份，要归还给被劫的人们。’自打我以编外成员的身份加入你们团伙以来，你们拿走的每一文钱，我都一笔一笔仔细记着账。”
+「归还给合法的物主。」吉尔伯特平静地继续道，「我一直努力使自己有资格对你说：『这里有一条丁舍德夫人（Lady Dynshird）的项链，值四千镑，我出个公道价买下，就算一千镑吧——比你销赃能得的还略多些——然后咱们把它归还原主。』我想对你说：『我从你的库房里拿走了折合一万金镑的金条和法国钞票，这里是给你本人的那一份，这里是同等数目的另一份，要归还给被劫的人们。』自打我以编外成员的身份加入你们团伙以来，你们拿走的每一文钱，我都一笔一笔仔细记着账。」
 
 ===Original===
 He smiled grimly.
@@ -6610,17 +6766,18 @@ Gilbert Standerton shook his head.
 “That I cannot explain,” said Gilbert, and his tone was uncompromising.
 
 ===Chinese===
+
 他冷峻地笑了笑。
 
-“我亲爱的堂吉诃德，”乔治·沃利斯拖长了声音抗议道，“你这是给自己派了一桩不可能完成的任务。”
+「我亲爱的堂吉诃德，」乔治·沃利斯拖长了声音抗议道，「你这是给自己派了一桩不可能完成的任务。」
 
 吉尔伯特·斯坦德顿摇了摇头。
 
-“绝非如此，”他说，“我在证券交易所赚到的钱，远超我此生自以为能拥有的数目。”
+「绝非如此，」他说，「我在证券交易所赚到的钱，远超我此生自以为能拥有的数目。」
 
-“能告诉我一件事吗？”对方问，“你这突如其来的发财欲望，究竟作何解释——据我猜，它是突如其来的吧？”
+「能告诉我一件事吗？」对方问，「你这突如其来的发财欲望，究竟作何解释——据我猜，它是突如其来的吧？」
 
-“这个我无法解释。”吉尔伯特说，语气毫不妥协。
+「这个我无法解释。」吉尔伯特说，语气毫不妥协。
 
 ===Original===
 There was a little pause, then George Wallis rose.
@@ -6642,23 +6799,24 @@ Gilbert looked at him.
 “I suppose that is so,” said the other moodily.
 
 ===Chinese===
+
 略停了片刻，乔治·沃利斯站起身来。
 
-“我想，咱们最好现在就把话说明白，”他说，“你从我们这里拿走了将近两万镑——两万镑我们的钱，就这么从人世间一扫而空。”
+「我想，咱们最好现在就把话说明白，」他说，「你从我们这里拿走了将近两万镑——两万镑我们的钱，就这么从人世间一扫而空。」
 
 吉尔伯特摇头。
 
-“不，一文都没有花掉。告诉你，我是把它当作备用金，以备不时之需。事实上，我现在已经用不着它了，”他微笑道，“我今晚就能还给你。”
+「不，一文都没有花掉。告诉你，我是把它当作备用金，以备不时之需。事实上，我现在已经用不着它了，」他微笑道，「我今晚就能还给你。」
 
-“你要是这么办，就帮了我大忙了。”对方说。
+「你要是这么办，就帮了我大忙了。」对方说。
 
 吉尔伯特看着他。
 
-“我挺喜欢你的，沃利斯，”他说，“你身上有种可敬的东西，虽说你是个恶棍。”
+「我挺喜欢你的，沃利斯，」他说，「你身上有种可敬的东西，虽说你是个恶棍。」
 
-“是‘咱们都是恶棍’。”沃利斯更正道，“你这个不抱幻想的人，眼下也别制造出一个来。”
+「是『咱们都是恶棍』。」沃利斯更正道，「你这个不抱幻想的人，眼下也别制造出一个来。」
 
-“大概是这样。”这一位郁郁地说。
+「大概是这样。」这一位郁郁地说。
 
 ===Original===
 “How is this going to end?” asked Wallis. “Where do we share out, and are you prepared to carry on this high-soul arrangement as long as my firm is in existence?”
@@ -6678,21 +6836,22 @@ Standerton shook his head.
 “I will tell you another time,” said Wallis.
 
 ===Chinese===
-“这事将如何收场？”沃利斯问，“咱们在哪儿分账？莫非只要我的商号还开着，你打算把这套高尚的安排永远进行下去？”
+
+「这事将如何收场？」沃利斯问，「咱们在哪儿分账？莫非只要我的商号还开着，你打算把这套高尚的安排永远进行下去？」
 
 斯坦德顿摇头。
 
-“不，”他说，“你的买卖今晚就收摊。”
+「不，」他说，「你的买卖今晚就收摊。」
 
-“我的买卖？”沃利斯愕然问。
+「我的买卖？」沃利斯愕然问。
 
-“你的买卖，”这一位说，“你赚的钱已足够退休。收山吧。我挣的钱也足够按估价盘下你的全部存货——他又笑了——并且把你偷来的每一文钱都归还回去。过几天我正要带着这项提议来见你。”
+「你的买卖，」这一位说，「你赚的钱已足够退休。收山吧。我挣的钱也足够按估价盘下你的全部存货，」他又笑了，「并且把你偷来的每一文钱都归还回去。过几天我正要带着这项提议来见你。」
 
-“这么说，咱们今晚就散伙，是吗？”沃利斯若有所思，“我亲爱的好人，”他兴致勃勃地说，“今晚——嘿，我还要出去干一票全部买卖里最妙的大活呢！你要是知道我看中的目标是谁，准会笑出来。”
+「这么说，咱们今晚就散伙，是吗？」沃利斯若有所思，「我亲爱的好人，」他兴致勃勃地说，「今晚——嘿，我还要出去干一票全部买卖里最妙的大活呢！你要是知道我看中的目标是谁，准会笑出来。」
 
-“我近来可不容易发笑了，”吉尔伯特说，“是谁？”
+「我近来可不容易发笑了，」吉尔伯特说，「是谁？」
 
-“改天再告诉你。”沃利斯说。
+「改天再告诉你。」沃利斯说。
 
 ===Original===
 He walked to the office door, his hands in his pockets. He stood for a moment admiring a huge safe and whistling a little tune.
@@ -6708,15 +6867,16 @@ He walked to the office door, his hands in his pockets. He stood for a moment ad
 He raised his hand.
 
 ===Chinese===
+
 他双手插兜，走向办公室的门。他伫立片刻，欣赏着一只巨大的保险柜，嘴里吹着一支小曲。
 
-“你不觉得这是我的一个绝妙主意吗，”他以郊区住户炫耀新黄瓜棚架的那种随意口吻问道，“这保险柜？”
+「你不觉得这是我的一个绝妙主意吗，」他以郊区住户炫耀新黄瓜棚架的那种随意口吻问道，「这保险柜？」
 
-“我觉得妙极了。”
+「我觉得妙极了。」
 
-“生意不错，”沃利斯惋惜地说，“费了这么大劲再撒手，实在可惜。你是知道的，一年里咱们未必能卖给对路的人家半打保险柜，可只要卖出一台——嗐，开销就全有了着落！就这么简单。”他说。
+「生意不错，」沃利斯惋惜地说，「费了这么大劲再撒手，实在可惜。你是知道的，一年里咱们未必能卖给对路的人家半打保险柜，可只要卖出一台——嗐，开销就全有了着落！就这么简单。」他说。
 
-“对了，你可曾发觉少了某条项链，就是那条已经交还警方的物件？不必道歉！”
+「对了，你可曾发觉少了某条项链，就是那条已经交还警方的物件？不必道歉！」
 
 他抬起了手。
 
@@ -6736,19 +6896,20 @@ He took a key from his pocket, switched round the combination lock, and opened t
 “Only half—what do you mean?”
 
 ===Chinese===
-“我明白，这是桩家事。很抱歉给你添了不便。”
+
+「我明白，这是桩家事。很抱歉给你添了不便。」
 
 他那含讥带讽的客套倒把对方逗乐了。
 
-“这不是什么家事，”他说，“我根本不知道那项链是谁的，只是有人太粗心了——我在保险柜外面发现了它。显见得是有人匆忙藏匿财物时，它跌落了下来。”
+「这不是什么家事，」他说，「我根本不知道那项链是谁的，只是有人太粗心了——我在保险柜外面发现了它。显见得是有人匆忙藏匿财物时，它跌落了下来。」
 
-“真是多谢你了，”沃利斯说，“你替老实的蒂明斯先生（Mr. Timmings）除去了一个没准是莫大的诱惑。”
+「真是多谢你了，」沃利斯说，「你替老实的蒂明斯先生（Mr. Timmings）除去了一个没准是莫大的诱惑。」
 
 他从口袋里掏出钥匙，拨转密码锁，打开了保险柜。乍看之下，绝想不到这里是伦敦最赫赫有名的窃贼的藏宝库。里面的每一件物品都经过最细心的包裹与码放。他又把箱门关上了。
 
-“这只是宝藏的一半。”他说。
+「这只是宝藏的一半。」他说。
 
-“只是一半——什么意思？”
+「只是一半——什么意思？」
 
 ===Original===
 Gilbert was genuinely surprised, and a little mocking smile played about the mouth of the other.
@@ -6764,17 +6925,18 @@ He unlocked the tiny steel gate and stepped through, and Gilbert stepped after h
 “How did you get it in?” asked Gilbert curiously.
 
 ===Chinese===
+
 吉尔伯特当真吃了一惊，对方嘴角则浮起一丝嘲弄的笑意。
 
-“我料到这会让你心绪不宁，”他说，“那只是半份。我带你看样东西。既然你知道得这么多，何不让你知道个全貌？”
+「我料到这会让你心绪不宁，」他说，「那只是半份。我带你看样东西。既然你知道得这么多，何不让你知道个全貌？」
 
 他走回办公室。一道门通向另一个房间。他开了锁，推门而入，吉尔伯特跟在后面。里面是一间靠天窗采光的小屋。屋子正中盘踞着一个状似巨笼的东西。那其实是一具钢栅笼，法国商行有时出售这种围护保险柜的设施。
 
-“好一只漂亮的笼子。”沃利斯先生赞赏地说。
+「好一只漂亮的笼子。」沃利斯先生赞赏地说。
 
 他打开那扇小小的钢门走了进去，吉尔伯特也跟了进去。
 
-“你们是怎么把它弄进来的？”吉尔伯特好奇地问。
+「你们是怎么把它弄进来的？」吉尔伯特好奇地问。
 
 ===Original===
 “It was brought in in pieces, and has just been set up in order to show a customer. It is very easily taken apart, and two or three mechanics can clear it away in a day.”
@@ -6794,21 +6956,22 @@ Gilbert was halfway to the corner, when the transparency of the trick struck him
 “Is it not poetic justice,” he asked as he backed his way out, still covering his prisoner with his revolver, “to rob *you* just a little? Possibly,” he went on, with grim humour, “I also may have a conscience, and may attempt to restore to you the property which tonight I shall steal.”
 
 ===Chinese===
-“它是拆散了运进来的，刚装好，准备给一位顾客开开眼。拆起来也容易，两三个技工一天工夫就能搬走。”
 
-“这就是你们的另一个部门？”吉尔伯特干巴巴地问。
+「它是拆散了运进来的，刚装好，准备给一位顾客开开眼。拆起来也容易，两三个技工一天工夫就能搬走。」
 
-“某种意义上是，”沃利斯说，“我这就让你看看为什么。你走到角落，把第一根栏杆拉下来，就会见到一样你也许从未见过的东西。”
+「这就是你们的另一个部门？」吉尔伯特干巴巴地问。
+
+「某种意义上是，」沃利斯说，「我这就让你看看为什么。你走到角落，把第一根栏杆拉下来，就会见到一样你也许从未见过的东西。」
 
 吉尔伯特刚走到半路，猛然识破了这个把戏的浅露。他迅速转身，可一支左轮手枪已正对着他的心口。
 
-“举起手来，吉尔伯特·斯坦德顿先生，”乔治说，“你打算分账散伙，也许完全出于真心，可我在想，还是先把今晚这票活儿干完，再歇业不迟。你瞧，这称得上诗意的正义。你叔父——”
+「举起手来，吉尔伯特·斯坦德顿先生，」乔治说，「你打算分账散伙，也许完全出于真心，可我在想，还是先把今晚这票活儿干完，再歇业不迟。你瞧，这称得上诗意的正义。你叔父——」
 
-“我叔父！”吉尔伯特说。
+「我叔父！」吉尔伯特说。
 
-“正是你叔父，”对方欠了欠身，“一位可敬却脾气火爆的老先生，他把价值近二十五万镑的首饰存进了我们最好的一只保险柜，就是那批著名的斯坦德顿钻石，我想有朝一日会由你来继承。”
+「正是你叔父，」对方欠了欠身，「一位可敬却脾气火爆的老先生，他把价值近二十五万镑的首饰存进了我们最好的一只保险柜，就是那批著名的斯坦德顿钻石，我想有朝一日会由你来继承。」
 
-“抢一抢‘你’，只抢那么一小笔，难道不正是诗意的正义吗？”他一边倒退着出去，一边仍用手枪指着他这位俘虏，问道。“况且，”他带着冷酷的幽默继续说，“我说不定也有一副良心，说不定也会设法把今晚我要偷的财物归还给你呢。”
+「抢一抢『你』，只抢那么一小笔，难道不正是诗意的正义吗？」他一边倒退着出去，一边仍用手枪指着他这位俘虏，问道。「况且，」他带着冷酷的幽默继续说，「我说不定也有一副良心，说不定也会设法把今晚我要偷的财物归还给你呢。」
 
 ===Original===
 He clanged the gate to, doubly locked it, and walked to the door which led to the office.
@@ -6828,21 +6991,22 @@ He went back to the office and carried out two heavy overcoats and thrust them t
 “Not at all,” said the polite Mr. Wallis.
 
 ===Chinese===
+
 他哐当一声拉上栅门，上了双重锁，走向通往办公室的那道门。
 
-“你要在这里待上四十八小时，”他说，“时满之后自会放你——我说话算话。这或许让你不便，但人这一生必须忍受的不便之事多着呢。我把你托付给上天照拂了。”
+「你要在这里待上四十八小时，」他说，「时满之后自会放你——我说话算话。这或许让你不便，但人这一生必须忍受的不便之事多着呢。我把你托付给上天照拂了。」
 
 他出去了，一去就是一刻钟。
 
 吉尔伯特以为他已经走了，谁知他捧着一大壶咖啡、两只崭新的一夸脱保温瓶和两包后来证明是三明治的东西回来了。
 
-“我不能饿着你，”他说，“咖啡你最好装进瓶里保温。你要等上很久，怕你受冷，我把它带来了。”
+「我不能饿着你，」他说，「咖啡你最好装进瓶里保温。你要等上很久，怕你受冷，我把它带来了。」
 
 他回办公室取了两件厚大衣，从栅栏间塞了进去。
 
-“你真是厚道。”吉尔伯特说。
+「你真是厚道。」吉尔伯特说。
 
-“哪里的话。”彬彬有礼的沃利斯先生说。
+「哪里的话。」彬彬有礼的沃利斯先生说。
 
 ===Original===
 Gilbert was unarmed, and had he possessed a weapon it would have been of no service to him.
@@ -6866,11 +7030,12 @@ Wallis shook his head.
 So he left Gilbert alone and with much to think about.
 
 ===Chinese===
+
 吉尔伯特身上没有武器，纵然有，对他也毫无用处。
 
 手枪始终没有离开沃利斯的手，就连隔着栅栏递食物的时候，那支柯尔特自动手枪的枪柄依然攥在他的掌心。
 
-“祝您晚安。你若想给尊夫人捎一张绝不走漏半点口风的便条，就说你公务太忙赶不回来，我很乐意叫人送去。”
+「祝您晚安。你若想给尊夫人捎一张绝不走漏半点口风的便条，就说你公务太忙赶不回来，我很乐意叫人送去。」
 
 他从栅栏间递进一张纸和一支针管笔。这想得很是周到，吉尔伯特领这份情。
 
@@ -6878,15 +7043,15 @@ So he left Gilbert alone and with much to think about.
 
 他草草写了张致歉的便条，把信纸折好装进信封，封上了口，这才意识到擒获他的人是要过目的。
 
-“真抱歉，”他说，“你可以拆开，胶水还没干。”
+「真抱歉，」他说，「你可以拆开，胶水还没干。」
 
 沃利斯摇头。
 
-“只要你告诉我，里面除了我请你写的、或我料到你会写的之外，再无别的内容，那就足够了。”他说。
+「只要你告诉我，里面除了我请你写的、或我料到你会写的之外，再无别的内容，那就足够了。」他说。
 
 于是他撇下吉尔伯特独自一人，留下他满怀心事。
 
-## XIII The Maker of Wills / XIII 遗嘱制造者
+## XIII The Maker of Wills / 十三　遗嘱制造者
 
 ===Original===
 General Sir John Standerton was a man of hateful and irascible temper. The excuse was urged for him that he had spent the greater portion of his life in India, a country calculated to undermine the sweetest disposition. He was a bachelor and lived alone, save for a small army of servants. He had renamed the country mansion he had purchased twenty years before: it was now known from one end of the country to the other as The Residency, and here he maintained an almost feudal state.
@@ -6912,15 +7077,16 @@ Leslie Frankfort was breakfasting with his brother one morning in his little May
 Jack Frankfort smiled.
 
 ===Chinese===
+
 一天早晨，莱斯利·弗兰克福特（Leslie Frankfort）在他梅费尔（Mayfair）的小宅子里同兄弟一起用早餐。杰克·弗兰克福特（Jack Frankfort）是一位前程看好的年轻律师，正供职于眼下替约翰·斯坦德顿爵士办事的那家事务所。
 
-“对了，”杰克·弗兰克福特说，“今天下午我要去见你的一位老朋友。”
+「对了，」杰克·弗兰克福特说，「今天下午我要去见你的一位老朋友。」
 
-“我哪来的老朋友？”
+「我哪来的老朋友？」
 
-“老斯坦德顿。”
+「老斯坦德顿。」
 
-“吉尔伯特？”
+「吉尔伯特？」
 
 杰克·弗兰克福特笑了。
 
@@ -6938,17 +7104,18 @@ Jack Frankfort smiled.
 “Why, he was his uncle’s heir for about ten minutes.”
 
 ===Chinese===
-“不是，是吉尔伯特那位可怕的叔叔，眼下我们正替他办事。”
 
-“去见他做什么？”
+「不是，是吉尔伯特那位可怕的叔叔，眼下我们正替他办事。」
 
-“立遗嘱哪，老兄，我们要去立一份遗嘱。”
+「去见他做什么？」
 
-“真不知道这老头儿立过多少份遗嘱了？”莱斯利若有所思，“可怜的吉尔伯特！”
+「立遗嘱哪，老兄，我们要去立一份遗嘱。」
 
-“吉尔伯特有什么可怜的？”对方一边问，一边给自己抹橘子酱。
+「真不知道这老头儿立过多少份遗嘱了？」莱斯利若有所思，「可怜的吉尔伯特！」
 
-“嘿，他当他叔叔的继承人，统共当过十来分钟。”
+「吉尔伯特有什么可怜的？」对方一边问，一边给自己抹橘子酱。
+
+「嘿，他当他叔叔的继承人，统共当过十来分钟。」
 
 ===Original===
 Jack grinned.
@@ -6964,17 +7131,18 @@ The other growled.
 “There is not a chance of putting in a good word for anybody. Old Tomlins, who acted for him last, said that the greater difficulty in making a will for the old beggar is to finish one before the old man has thought out another. Anyway, he is keen on a will just now, and I am going down to see him. Come along?”
 
 ===Chinese===
+
 杰克咧嘴一笑。
 
-“谁当老斯坦德顿的继承人，都是十分钟的份儿。”他说。
+「谁当老斯坦德顿的继承人，都是十分钟的份儿。」他说。
 
-“老实说，过去二十年间，他把世上听说过的每一家医院、每一座流浪狗之家、每一个稀奇古怪的机构统统捐遍了，而今天他又要再立一份遗嘱。”
+「老实说，过去二十年间，他把世上听说过的每一家医院、每一座流浪狗之家、每一座猫舍、每一个稀奇古怪的机构统统捐遍了，而今天他又要再立一份遗嘱。」
 
-“替吉尔伯特说说好话。”莱斯利微笑道。
+「替吉尔伯特说说好话。」莱斯利微笑道。
 
 对方咕哝了一声。
 
-“给谁说好话都没门儿。上回替他办事的老汤林斯（Tomlins）说过，给这老家伙立遗嘱，最大的难处就是得赶在他想出下一份之前，把这一份立完。总之，他现在正惦记着遗嘱的事，我这就下乡去见他。一起去吗？”
+「给谁说好话都没门儿。上回替他办事的老汤林斯（Tomlins）说过，给这老家伙立遗嘱，最大的难处就是得赶在他想出下一份之前，把这一份立完。总之，他现在正惦记着遗嘱的事，我这就下乡去见他。一起去吗？」
 
 ===Original===
 “You know the old gentleman?”
@@ -6986,13 +7154,14 @@ The other growled.
 “You are an offensive devil,” said the other admiringly. “But I suppose you have to be, being a solicitor.”
 
 ===Chinese===
-“你认识那位老先生？”
 
-“可别这么说。”对方急忙道，“我千真万确认识他，他也认得我！他知道我是吉尔伯特的朋友。我在他府上住过一回，住了两天光景。看在主的份上，千万别承认你是我兄弟，不然他立马就会另换一家事务所。”
+「你认识那位老先生？」
 
-“我向来不拿跟你的关系吹嘘。”杰克说。
+「可别这么说。」对方急忙道，「我千真万确认识他，他也认得我！他知道我是吉尔伯特的朋友。我在他府上住过一回，住了两天光景。看在主的份上，千万别承认你是我兄弟，不然他立马就会另换一家事务所。」
 
-“你这张嘴真够损的。”对方佩服地说，“不过干律师这行的，大概也非得这样不可。”
+「我向来不拿跟你的关系吹嘘。」杰克说。
+
+「你这张嘴真够损的。」对方佩服地说，「不过干律师这行的，大概也非得这样不可。」
 
 ===Original===
 Jack Frankfort journeyed down to Huntingdon that afternoon in the company of a pleasant man, with whom he found himself in conversation without any of that awkwardness of introductions which makes the average English passenger so impossible.
@@ -7012,11 +7181,12 @@ The fellow-passengers found themselves placed in adjoining rooms.
 Jack Frankfort had hoped to conclude his business before the evening and return to London by a late train, but he knew that it would be unwise to depend upon the old man’s expedition.
 
 ===Chinese===
+
 这位先生显然走遍天下，认识许多杰克也认识的人。他就着世上的奇域异乡娓娓谈了一个钟头，等火车停在小站、弗兰克福特先生该下车的时候，他也跟着下了车。
 
-“真是巧极了。”陌生人热情地说，“我也在这儿下。这小城挺古怪，是不是？”
+「真是巧极了。」陌生人热情地说，「我也在这儿下。这小城挺古怪，是不是？」
 
-说它“古怪”倒也罢了，不过这地方十分宜人，城里还有全英格兰最舒适的旅店之一。
+说它「古怪」倒也罢了，不过这地方十分宜人，城里还有全英格兰最舒适的旅店之一。
 
 这对旅伴发现自己被安排在相邻的两个房间。
 
@@ -7030,9 +7200,10 @@ As a matter of fact, he had hardly been in the hotel a quarter of an hour before
 He met his fellow-passenger at dinner.
 
 ===Chinese===
+
 果不其然，他进旅馆还不到一刻钟，就接到「官邸」传来的话：约翰爵士十点之前不见客。
 
-“回伦敦的念想算是断了。”杰克绝望地说。
+「回伦敦的念想算是断了。」杰克绝望地说。
 
 晚餐时他又遇到了那位旅伴。
 
@@ -7050,17 +7221,18 @@ The man nodded.
 “It seems a queer business, but it is a fairly extensive one,” he said. “We deal principally in safes and strong rooms, secondhand or new. We have a pretty large establishment in London; but I am not going to overstep the bounds of politeness”﻿—he smiled﻿—“and try to sell you some of my stock.”
 
 ===Chinese===
+
 他虽然对约翰爵士的习性谈不上特别熟悉，却知道此人的怪癖之一是晚餐吃得极晚；他可不想饿一晚上肚子，便把小旅馆通常的开饭时间提前了半个钟头。
 
 他为此向坐在对面那位安逸富态的先生连声致歉，两人一面享用一只烤得恰到好处的阉鸡。
 
-“这正合我意，”对方说，“我在这附近有不少活儿要干。是这样的，”他解释道，“我是保险柜商行（Safe Agency）的老板。”
+「这正合我意，」对方说，「我在这附近有不少活儿要干。是这样的，」他解释道，「我是保险柜商行（Safe Agency）的老板。」
 
-“保险柜商行。”对方惊奇地重复了一遍。
+「保险柜商行。」对方惊奇地重复了一遍。
 
 那人点了点头。
 
-“这行当看着古怪，生意却做得相当大，”他说，“我们主要买卖保险柜和保险库，新货二手都做。我们在伦敦有一家挺大的铺面；不过我可不打算失了礼数——”他笑了笑——“硬向你推销我的存货。”
+「这行当看着古怪，生意却做得相当大，」他说，「我们主要买卖保险柜和保险库，新货二手都做。我们在伦敦有一家挺大的铺面；不过我可不打算失了礼数——」他笑了笑——「硬向你推销我的存货。」
 
 ===Original===
 Frankfort was amused.
@@ -7080,21 +7252,22 @@ Jack Frankfort laughed.
 “You are paying yourself a compliment,” said the other.
 
 ===Chinese===
+
 弗兰克福特觉得有趣。
 
-“保险柜商行，”他说，“谁也想不到这种买卖里居然有银子可赚。”
+「保险柜商行，」他说，「谁也想不到这种买卖里居然有银子可赚。」
 
-“哪一行里有银子可赚，谁也想不明白。”对方说，“真正叫人心动的赚钱买卖，是那种眼看着脑瓜子变成真金白银的行当。”
+「哪一行里有银子可赚，谁也想不明白。」对方说，「真正叫人心动的赚钱买卖，是那种眼看着脑瓜子变成真金白银的行当。」
 
-“比如说——？”
+「比如说——？」
 
-“比如说律师这一行。”对方微笑道，“哦，对了，我知道你是律师，一看就是这路人物。就算没瞧见你的公文包，随后再一听你的大名，我也能猜出你的行当。”
+「比如说律师这一行。」对方微笑道，「哦，对了，我知道你是律师，一看就是这路人物。就算没瞧见你的公文包，随后再一听你的大名，我也能猜出你的行当。」
 
 杰克·弗兰克福特笑了起来。
 
-“你这份精明，自己当律师都够了。”他揶揄道。
+「你这份精明，自己当律师都够了。」他揶揄道。
 
-“你这是在夸你自己呢。”对方说。
+「你这是在夸你自己呢。」对方说。
 
 ===Original===
 Later, in the High Street, when he was calling a fly to drive him to The Residency, Jack noticed a big covered motor lorry, bearing only the simple inscription on its side: “The St. Bride’s Safe Company.”
@@ -7104,7 +7277,8 @@ He saw also his pleasant companion speaking earnestly with the black-bearded cha
 A little later the lorry moved on through the narrow streets of the town and took the London Road.
 
 ===Chinese===
-后来，在大街上，杰克正叫一辆单马马车送他去「官邸」时，注意到一辆带篷的大卡车，车身只有一行简单的字：「圣布莱德保险柜公司」（The St. Bride’s Safe Company）。
+
+后来，在大街上，杰克正叫一辆单马马车送他去「官邸」时，注意到一辆带篷的大卡车，车身只有一行简单的字：「圣布莱德保险柜公司」（The St. Bride's Safe Company）。
 
 他还看见他那位和气的旅伴，正跟那个黑胡子司机热切地交谈。
 
@@ -7132,9 +7306,10 @@ He was used to lawyers. He had had every variety, and had divided them into two 
 This was his invariable formula. It was intended to convey the impression that he had arrived at this present state of mind after very long and careful consideration, and that the making of wills was a serious and an important business to be undertaken, perhaps, once or twice in a man’s lifetime.
 
 ===Chinese===
+
 律师他见得多了。各色各样都打过交道，被他分作截然的两类——不是恶棍就是蠢货。在老头儿这里没有中间地带，而且他毫不动摇地认定，杰克·弗兰克福特这个看上去精明的年轻人属于前一类。他连吼带喝地把年轻人按进了椅子。
 
-“我找你是为了遗嘱的事。”他说，“近来我认真考虑重新安排财产的分配。”
+「我找你是为了遗嘱的事。」他说，「近来我认真考虑重新安排财产的分配。」
 
 这是他雷打不动的开场白，意在给人这样一种印象：他是经过长期深思熟虑才达到眼下这个心境的，而立遗嘱乃是一桩严肃的大事，一个人一辈子兴许才郑重其事地做上一两回。
 
@@ -7150,15 +7325,16 @@ He threw it across to his solicitor.
 “I do not know whether you have seen this?”
 
 ===Chinese===
+
 杰克点了点头。
 
-“很好，将军。”他说，“您有草稿吗？”
+「很好，将军。」他说，「您有草稿吗？」
 
-“我没什么草稿。”对方厉声道，“我有一份已经拟好的遗嘱，这儿是抄件。”
+「我没什么草稿。」对方厉声道，「我有一份已经拟好的遗嘱，这儿是抄件。」
 
 他把它丢给自己的律师。
 
-“不知道你见过这份没有？”
+「不知道你见过这份没有？」
 
 ===Original===
 “I think I have one in my bag,” said Jack.
@@ -7172,15 +7348,16 @@ The General stared.
 “Do not be impertinent, young man,” he said ominously.
 
 ===Chinese===
-“我想我包里就有一份。”杰克说。
 
-“你把我这份遗嘱装在包里到处跑，到底是什么意思？”对方咆哮道。
+「我想我包里就有一份。」杰克说。
 
-“我只想到这么个地方。”年轻人不慌不忙地说，“总不见得您愿意我把它揣在裤兜里到处走吧？”
+「你把我这份遗嘱装在包里到处跑，到底是什么意思？」对方咆哮道。
+
+「我只想到这么个地方。」年轻人不慌不忙地说，「总不见得您愿意我把它揣在裤兜里到处走吧？」
 
 将军瞪着他。
 
-“放规矩点，年轻人。”他不祥地警告道。
+「放规矩点，年轻人。」他不祥地警告道。
 
 ===Original===
 It was not a good beginning, but Jack knew that every method had been tried, from the sycophantic to the pompous, but none had succeeded, and the end of all endeavours, so far as the solicitors were concerned, had been the closing of their association with the General’s estate.
@@ -7192,11 +7369,12 @@ He was rather a valuable client if he could only be retained. No human solicitor
 Jack, with a sheet of paper and a pencil, nodded and noted the fact.
 
 ===Chinese===
+
 开局不妙，但杰克知道，从阿谀奉承到装腔作势，什么法子都有人试过了，无一成功，而就历届律师而言，一切努力的下场，都是与将军的产业一拍两散。
 
 这位主顾要是留得住，油水着实可观。只可惜还没有哪位人类律师找到过留住他的法子。
 
-“好吧。”将军终于开口，“现在请把我的意愿一字不差地记下来，照着拟成遗嘱。第一，我撤销此前所有遗嘱。”
+「好吧。」将军终于开口，「现在请把我的意愿一字不差地记下来，照着拟成遗嘱。第一，我撤销此前所有遗嘱。」
 
 杰克拿过一张纸、一支铅笔，点点头，记下了这一条。
 
@@ -7210,11 +7388,12 @@ The old sinner declaimed this with relish.
 Jack might have asked in what way the old man expected to get even with the offending Government by denying support to all institutions designed to help the poor, but wisely kept the question in the background.
 
 ===Chinese===
-“第二，你要给我保证，我一分钱也不许落到桑德尔博士（Dr. Sundle）的流浪狗之家。那家伙对我无礼，再说我本来就讨厌狗。我的钱一个子儿也不许捐给任何医院或任何慈善机构。”
+
+「第二，你要给我保证，我一分钱也不许落到桑德尔博士（Dr. Sundle）的流浪狗之家。那家伙对我无礼，再说我本来就讨厌狗。我的钱一个子儿也不许捐给任何医院或任何慈善机构。」
 
 老家伙咂着滋味，慷慨陈词。
 
-“我本来打算给一家医院基金留下一大笔钱，”他解释道，“可这该死的政府干了那些事之后——”
+「我本来打算给一家医院基金留下一大笔钱，」他解释道，「可这该死的政府干了那些事之后——」
 
 杰克本可以问一句：断了对一切济贫机构的捐助，老头儿打算怎样跟那得罪他的政府算账？但他明智地把这个问题咽了回去。
 
@@ -7226,11 +7405,12 @@ The old man spoke slowly, emphatically, thumping the table with every other word
 “A hundred pounds to the Army Temperance Association, though I think it is a jackass of an institution. A hundred pounds to the Soldiers’ Home at Aldershot, and a thousand pounds if they make it nonsectarian.” He grinned and added: “It will be Church of England to everlasting doomsday, so that money’s safe! And,” he added, “no money to the Cottage Hospital here﻿—do not let that bequest creep in. That stupid maniac of a doctor﻿—I forget his beastly name﻿—led the agitation for opening a right-o’-way across my estate. I will ‘right-o’-way’ him!” he said viciously.
 
 ===Chinese===
-“任何慈善机构都不给。”
+
+「任何慈善机构都不给。」
 
 老头儿说得又慢又重，说一个词便拍一下桌子。
 
-“给陆军禁酒协会一百镑——不过依我看那是个蠢驴机构。给奥尔德肖特（Aldershot）的军人之家一百镑，要是他们肯改成不限教派，就给一千镑。”他咧嘴一笑，补充道：“他们到世界末日也改不掉英国国教的牌子，所以那一千镑稳当着呢！还有，”他接着说，“本地这所乡村医院一个子儿也不给——别让那份遗赠混进来。那个蠢货疯子医生——我忘了他那鬼名字——带头鼓噪，要在我庄园里开一条通行路。我倒要‘通行’他一下！”他狠狠地说。
+「给陆军禁酒协会一百镑——不过依我看那是个蠢驴机构。给奥尔德肖特（Aldershot）的军人之家一百镑，要是他们肯改成不限教派，就给一千镑。」他咧嘴一笑，补充道：「他们到世界末日也改不掉英国国教的牌子，所以那一千镑稳当着呢！还有，」他接着说，「本地这所乡村医院一个子儿也不给——别让那份遗赠混进来。那个蠢货疯子医生——我忘了他那鬼名字——带头鼓噪，要在我庄园里开一条通行路。我倒要『通行』他一下！」他狠狠地说。
 
 ===Original===
 He spent half an hour specifying the people who were not to benefit by his will, and the total amount of his reluctant bequests during that period did not exceed a thousand pounds.
@@ -7242,13 +7422,14 @@ When he had finished he stared hopelessly at the young lawyer, and a momentary g
 “I know a friend of your nephew.”
 
 ===Chinese===
+
 他花了半个钟头，把不得从遗嘱中受益的人一一数了个遍，这期间他勉强施舍的遗赠加起来，总共没超过一千镑。
 
 数完了，他绝望地瞪着年轻律师，那双苍老而冷酷的蓝眼睛里闪过一丝转瞬即逝的笑意。
 
-“我想咱们已经把所有人都打发掉了，”他说，“却什么也没打发掉。你认识我侄子吗？”他突然问。
+「我想咱们已经把所有人都打发掉了，」他说，「却什么也没打发掉。你认识我侄子吗？」他突然问。
 
-“我认识您侄子的一个朋友。”
+「我认识您侄子的一个朋友。」
 
 ===Original===
 “Are you related to that grinning idiot Leslie Frankfort?” roared the old man.
@@ -7262,15 +7443,16 @@ When he had finished he stared hopelessly at the young lawyer, and a momentary g
 “I have never met people to say ‘how do you do?’ and that sort of thing,” protested the old man with a snort. “What sort of fellow do you think he is?” he asked after a pause.
 
 ===Chinese===
-“你跟那个咧嘴傻笑的蠢货莱斯利·弗兰克福特沾亲带故吗？”老头儿吼道。
 
-“他是我兄弟。”对方平静地说。
+「你跟那个咧嘴傻笑的蠢货莱斯利·弗兰克福特沾亲带故吗？」老头儿吼道。
 
-“哼。”将军说，“我就说我认得这张脸。你见过吉尔伯特·斯坦德顿吗？”他突然问。
+「他是我兄弟。」对方平静地说。
 
-“见过一两面。”杰克·弗兰克福特漫不经心地说，“就像人们相互认识那样，无非说声‘您好’之类。”
+「哼。」将军说，「我就说我认得这张脸。你见过吉尔伯特·斯坦德顿吗？」他突然问。
 
-“我见人从来不为说声‘您好’之类。”老头儿哼了一声，抗议道。顿了顿，他又问：“你觉得他是个什么样的人？”
+「见过一两面。」杰克·弗兰克福特漫不经心地说，「就像人们相互认识那样，无非说声『您好』之类。」
+
+「我见人从来不为说声『您好』之类。」老头儿哼了一声，抗议道。顿了顿，他又问：「你觉得他是个什么样的人？」
 
 ===Original===
 The injunction of Leslie to “say a good word for Gilbert” came to the young man’s mind.
@@ -7284,15 +7466,16 @@ The old man glowered at him.
 “That I can well believe,” thought Jack, but did not give utterance to his thought.
 
 ===Chinese===
-年轻人想起莱斯利“替吉尔伯特说句好话”的嘱托。
 
-“我觉得他是个相当正派的人，”他说，“只是有些内敛，还有点冷淡矜持。”
+年轻人想起莱斯利「替吉尔伯特说句好话」的嘱托。
+
+「我觉得他是个相当正派的人，」他说，「只是有些内敛，还有点冷淡矜持。」
 
 老头儿狠狠瞪了他一眼。
 
-“我侄子冷淡矜持？”他厉声道，“他当然矜持。你以为斯坦德顿家的人，是谁想沾就能沾的光吗？先生，我们家族里可没有张三气、李四气、王二麻子气。我们全家个个矜持，感谢上帝！我是你这辈子见过的最矜持的人。”
+「我侄子冷淡矜持？」他厉声道，「他当然矜持。你以为斯坦德顿家的人，是谁想沾就能沾的光吗？先生，我们家族里可没有张三气、李四气、王二麻子气。我们全家个个矜持，感谢上帝！我是你这辈子见过的最矜持的人。」
 
-“这个我完全信。”杰克心想，却没有说出口。
+「这个我完全信。」杰克心想，却没有说出口。
 
 ===Original===
 Instead he pursued the subject in his own cunning way.
@@ -7306,21 +7489,23 @@ Jack shrugged his shoulders.
 “Well, he makes no great show, does not attempt to keep any particular place in London Society. In fact, he treats Society as though he were superior to it.”
 
 ===Chinese===
+
 他转而用自己的狡黠办法，继续深挖这个话题。
 
-“他是那种人，”他一脸无辜地说，“依我看，钱花在他身上多少有些白费。”
+「他是那种人，」他一脸无辜地说，「依我看，钱花在他身上多少有些白费。」
 
-“为什么？”将军的火气直往上撞。
+「为什么？」将军的火气直往上撞。
 
 杰克耸了耸肩。
 
-“这个嘛，他从不讲排场，也不想在伦敦社交界里占什么地位。实际上，他对社交界的态度，仿佛他比它还高一等。”
+「这个嘛，他从不讲排场，也不想在伦敦社交界里占什么地位。实际上，他对社交界的态度，仿佛他比它还高一等。」
 
 ===Original===
 “And so he is,” growled the General, “we are all superior to Society. Do you think, sir, that I care a damn about any of the people in this county? Do you think I am impressed by my Lord of High Towers and my Lady of the Grange, and the various upstart parvenu aristocrats that swarm over this country like﻿—like﻿—field mice? No sir! And I trust my nephew is in the same mind. Society as it is at present constituted is not worth that!” He snapped his fingers in Jack’s impassive face. “That settles it,” said the General with decision. He pointed his finger at the notes which the other was taking. “The residue of my property I leave to Gilbert Standerton. Make a note of that.”
 
 ===Chinese===
-“他本来就更高等。”将军低吼道，“我们个个都比社交界高等。先生，你以为我会在乎本郡的任何人吗？你以为我那位高塔勋爵、那位庄园夫人，还有那些像——像——像田鼠一样满国乱窜的暴发户新贵族，能唬得住我吗？不，先生！我相信我侄子也是一样的想法。如今这副模样的社交界，值不了这个！”他在杰克毫无表情的脸前打了个响指。“就这么定了。”将军斩钉截铁地说。他指着对方正在记的笔记。“我的财产余数遗赠给吉尔伯特·斯坦德顿。记下来。”
+
+「他本来就更高等。」将军低吼道，「我们个个都比社交界高等。先生，你以为我会在乎本郡的任何人吗？你以为我那位高塔勋爵、那位庄园夫人，还有那些像——像——像田鼠一样满国乱窜的暴发户新贵族，能唬得住我吗？不，先生！我相信我侄子也是一样的想法。如今这副模样的社交界，值不了这个！」他在杰克毫无表情的脸前打了个响指。「就这么定了。」将军斩钉截铁地说。他指着对方正在记的笔记。「我的财产余数遗赠给吉尔伯特·斯坦德顿。记下来。」
 
 ===Original===
 Twice had he uttered the same words in his lifetime, and twice had he changed his mind. It might well be that he would change his mind again. If the reputation he bore was justified, the morning would find him in another frame of mind.
@@ -7338,19 +7523,20 @@ Twice had he uttered the same words in his lifetime, and twice had he changed hi
 “At twenty to one,” said Jack sweetly, and was pleased with himself all the way back to the hotel.
 
 ===Chinese===
+
 这话他这辈子已经说过两回，也改过两回主意。他完全可能再改主意。倘若他素有的名声名不虚传，到了明早，他的心思又会是另一副样子。
 
-“明天别走。”临别时他说，“吃早饭的时候把草稿给我带来。”
+「明天别走。」临别时他说，「吃早饭的时候把草稿给我带来。」
 
-“几点？”杰克客气地问。
+「几点？」杰克客气地问。
 
-“吃早饭的时候。”老头儿吼道。
+「吃早饭的时候。」老头儿吼道。
 
-“那您吃早饭是几点？”
+「那您吃早饭是几点？」
 
-“跟所有文明人一样的钟点。”将军厉声说，“一点差二十五分。看在老天的份上，你几点吃早饭？”
+「跟所有文明人一样的钟点。」将军厉声说，「一点差二十五分。看在老天的份上，你几点吃早饭？」
 
-“一点差二十分。”杰克甜甜地答道，回旅馆的一路上心里美滋滋的。
+「一点差二十分。」杰克甜甜地答道，回旅馆的一路上心里美滋滋的。
 
 ===Original===
 He did not see his train companion that night, but met him at breakfast the next morning at the Christian hour of half-past eight.
@@ -7374,11 +7560,12 @@ Returning to The Residency, Jack Frankfort found with surprise that the old man 
 It was all to Gilbert’s advantage that the lawyer persisted in demanding the restoration of the dispensary bequest. In the end the General cut out every bequest in the will, and in the shortest document which he had ever signed bequeathed the whole of his property, movable and immovable, to “my dear nephew” absolutely.
 
 ===Chinese===
+
 回到「官邸」，杰克·弗兰克福特惊讶地发现，老头儿一夜之间竟没有改主意。他还是原先那套想法，而且似乎更加坚决了。的确，杰克费了九牛二虎之力，才拦住他没把捐给北方一家施诊所的那可怜的一百镑遗赠划掉。
 
-“钱就该一个子儿不落地留在家里。”将军简短地说，“像这样一百一百地零散撒出去，成何体统，这是给人拖后腿。我看他也不见得这几年就经手这笔钱，可是‘未雨绸缪’，先生，这是我们家族的座右铭。”
+「钱就该一个子儿不落地留在家里。」将军简短地说，「像这样一百一百地零散撒出去，成何体统，这是给人拖后腿。我看他也不见得这几年就经手这笔钱，可是『未雨绸缪』，先生，这是我们家族的座右铭。」
 
-律师执意要求恢复施诊所那笔遗赠，结果反倒全便宜了吉尔伯特。将军最后索性把遗嘱里的遗赠一笔一笔全删了，在他此生签过的最短的一份文件里，把全部动产不动产一概无条件遗赠给“我亲爱的侄子”。
+律师执意要求恢复施诊所那笔遗赠，结果反倒全便宜了吉尔伯特。将军最后索性把遗嘱里的遗赠一笔一笔全删了，在他此生签过的最短的一份文件里，把全部动产不动产一概无条件遗赠给「我亲爱的侄子」。
 
 ===Original===
 “He is married isn’t he?” he asked.
@@ -7394,17 +7581,18 @@ It was all to Gilbert’s advantage that the lawyer persisted in demanding the r
 “I believe she is.”
 
 ===Chinese===
-“他结了婚的，是吧？”他问。
 
-“我想是结了。”杰克·弗兰克福特说。
+「他结了婚的，是吧？」他问。
 
-“你想！你想有什么用？”老头儿抗议道，“你是我的律师，你的本分就是把什么都打听清楚。去查清他结没结婚，太太是谁，什么出身，然后请他们上来吃晚饭。”
+「我想是结了。」杰克·弗兰克福特说。
 
-“什么时候？”律师吓了一跳。
+「你想！你想有什么用？」老头儿抗议道，「你是我的律师，你的本分就是把什么都打听清楚。去查清他结没结婚，太太是谁，什么出身，然后请他们上来吃晚饭。」
 
-“今晚。”老头儿说，“有个人要从约克郡（Yorkshire）下来看我，我的医生；咱们凑一桌热闹热闹。她漂亮吗？”
+「什么时候？」律师吓了一跳。
 
-“我想是漂亮的。”
+「今晚。」老头儿说，「有个人要从约克郡（Yorkshire）下来看我，我的医生；咱们凑一桌热闹热闹。她漂亮吗？」
+
+「我想是漂亮的。」
 
 ===Original===
 Jack hesitated, for he was honestly in doubt. He knew very little about Gilbert Standerton or his affairs.
@@ -7420,9 +7608,10 @@ Gilbert’s remained on the hall table, for he had not been home the previous ni
 The tear-reddened eyes of the girl offered eloquent testimony to the interest she displayed in his movements.
 
 ===Chinese===
+
 杰克迟疑了，他是真心没底。他对吉尔伯特·斯坦德顿其人其事都知之甚少。
 
-“要是她漂亮，又是个大家闺秀，”老将军慢条斯理地说，“我就另行给她置一份产业。”
+「要是她漂亮，又是个大家闺秀，」老将军慢条斯理地说，「我就另行给她置一份产业。」
 
 杰克的心往下一沉。这岂不意味着又要立一份遗嘱？不管吉凶如何，电报已经拍出去了。
 
@@ -7432,7 +7621,7 @@ The tear-reddened eyes of the girl offered eloquent testimony to the interest sh
 
 姑娘那双哭得通红的眼睛，雄辩地证明了她对他的行踪何等挂心。
 
-## XIV The Standerton Diamonds / XIV 斯坦德顿钻石
+## XIV The Standerton Diamonds / 十四　斯坦德顿钻石
 
 ===Original===
 Edith Standerton made a quick preparation for her journey. She would take her maid into Huntingdon, and go without Gilbert. It was embarrassing that she must go alone, but she had set herself a task, and if she could help her husband by appearing at the dinner of his irritable relative she would do so.
@@ -7446,15 +7635,16 @@ The old man did her the exceptional honour of meeting her at the station.
 “He has been called out of town unexpectedly,” she said. “He will be awfully upset when he knows.”
 
 ===Chinese===
+
 伊迪丝·斯坦德顿（Edith Standerton）为出行匆匆做了准备。她打算带上女仆去亨廷登（Huntingdon），不带吉尔伯特。必须独自前往，这未免尴尬，可她已给自己定下了任务，倘若出席他那位坏脾气亲戚的晚宴能帮上丈夫的忙，她便愿意去。
 
 她收拾好晚装行李，赶上了开往廷利镇（Tinley）的四点钟火车。
 
 老人破例亲临车站迎接她，给了她莫大的礼遇。
 
-“吉尔伯特呢？”两人相互见礼之后，他问道。
+「吉尔伯特呢？」两人相互见礼之后，他问道。
 
-“他临时有事被叫出城了，”她说，“他知道了准会懊恼极了。”
+「他临时有事被叫出城了，」她说，「他知道了准会懊恼极了。」
 
 ===Original===
 “I think not,” said the old General grimly. “It takes a great deal to upset Gilbert—certainly more than an opportunity of being reconciled to a grouchy old man. As a matter of fact,” he went on, “there is no reconciliation necessary; but I always look upon anybody whom I have to cut out of my will as one who regards me as a mortal enemy.”
@@ -7470,13 +7660,14 @@ She made a little face at that.
 He was delighted with her, and found her a charming companion. Edith Standerton exerted herself to please him. She had a style of treating people older than herself in such a way as to suggest that she was as young as they. I do not know any other phrase which would more exactly convey my meaning than that. She had a charm which appealed to this wayward old man.
 
 ===Chinese===
-“我看未必，”老将军冷冷地说，“要搅得吉尔伯特心神不安可不容易——总得比一个同乖戾老头和解的机会更了不得的事才行。其实呢，”他接着说，“根本用不着和解；不过，凡是不得不从我遗嘱里除名的人，我一律当作把我视作死敌的家伙。”
 
-“请您千万别把我写进遗嘱。”
+「我看未必，」老将军冷冷地说，「要搅得吉尔伯特心神不安可不容易——总得比一个同乖戾老头和解的机会更了不得的事才行。其实呢，」他接着说，「根本用不着和解；不过，凡是不得不从我遗嘱里除名的人，我一律当作把我视作死敌的家伙。」
+
+「请您千万别把我写进遗嘱。」
 
 她微笑道。
 
-“这我可不答应，”他说，又献殷勤般补了一句，“不过我想，造化赋予你的禀赋已经足够，大可不必再要金钱这种俗物！”
+「这我可不答应，」他说，又献殷勤般补了一句，「不过我想，造化赋予你的禀赋已经足够，大可不必再要金钱这种俗物！」
 
 她闻言做了个小鬼脸。
 
@@ -7494,13 +7685,14 @@ Fortunately she was saved the embarrassment of an answer, for the General jumped
 She had no desire to see the Standerton diamonds, had, indeed, no knowledge that such an heirloom existed; but he was delighted at the prospect of showing her, and she, being a woman, was not averse to a view of these precious jewels, even though she were not destined to wear them.
 
 ===Chinese===
+
 伊迪丝并不知道丈夫境遇变迁的缘由。说实在的，她对丈夫的事务知之甚少；只知道他不知为了什么缘故被剥夺了继承权，而这并非他自身的过错。她甚至不知道，这正是这位老人一时心血来潮的结果。
 
-“你们务必再来，把吉尔伯特也带来，”将军在大家散开去换晚装前说道，“我很乐意留你们两位小住。”
+「你们务必再来，把吉尔伯特也带来，」将军在大家散开去换晚装前说道，「我很乐意留你们两位小住。」
 
 幸好她得以免去作答的尴尬，因为将军猛地跳了起来。
 
-“我知道你想看什么，”他说，“你想看看斯坦德顿钻石，这就让你看个够！”
+「我知道你想看什么，」他说，「你想看看斯坦德顿钻石，这就让你看个够！」
 
 她本无意看什么斯坦德顿钻石，实际上压根不知道还有这样一件传家宝；可他一想到能让她开开眼便喜不自胜，而她身为女子，也不排斥一睹这些珍宝的风采，纵然命里注定轮不到她来佩戴。
 
@@ -7522,21 +7714,22 @@ He took a bunch of keys from his pocket and opened the door of the safe, pulled 
 “There they are!” he said with pride, and indeed he might well be proud of such a beautiful collection.
 
 ===Chinese===
+
 他在前头引路上书房去，杰克·弗兰克福特（Jack Frankfort）跟在后头。
 
-“喏，就在那儿，”老人自豪地说，手指着墙角那只大保险柜——一只气派华美的大保险柜。
+「喏，就在那儿，」老人自豪地说，手指着墙角那只大保险柜——一只气派华美的大保险柜。
 
-“这可是件新玩意儿，”他得意地说，“我是从一个家伙手里买的，他开口要六十几尼——一个伤天害理、招摇撞骗的跑江湖骗子！我三十几尼就拿下了。你说这保险柜买得怎么样？”
+「这可是件新玩意儿，」他得意地说，「我是从一个家伙手里买的，他开口要六十几尼——一个伤天害理、招摇撞骗的跑江湖骗子！我三十几尼就拿下了。你说这保险柜买得怎么样？」
 
-“我看很漂亮。”杰克说。他想不出更得体的话了。
+「我看很漂亮。」杰克说。他想不出更得体的话了。
 
 老人瞪了他一眼。
 
-“漂亮！”他咆哮道，“你以为我要‘漂亮’玩意儿放书房里做什么？”
+「漂亮！」他咆哮道，「你以为我要『漂亮』玩意儿放书房里做什么？」
 
 他从口袋里掏出一串钥匙，打开箱门，拉开一只抽屉，取出一个摩洛哥山羊皮大匣子。
 
-“都在这儿呢！”他骄傲地说，这样一套美妙的收藏，确实足以令他自豪。
+「都在这儿呢！」他骄傲地说，这样一套美妙的收藏，确实足以令他自豪。
 
 ===Original===
 With all a girl’s love for pretty things Edith handled the gorgeous jewels eagerly. The setting was old-fashioned, but it was the old fashion which was at that moment being copied. The stones sparkled and glittered as though every facet carried a tiny electric lamp to send forth the green, blue and roseate gleam of its fire.
@@ -7554,19 +7747,20 @@ The old man turned on him.
 “In a sixty-guinea safe,” he corrected violently. “Didn’t I tell you I beat the devil down? I beg your pardon, my dear.” He chuckled at the thought, replaced the jewels, and locked the safe again. “Sixty guineas he wanted. Came here with all his fine City of London manner, frock-coat, top-hat, and patent boots, my dear. The way these people get up is scandalous. He might have been a gentleman by the airs he gave himself.”
 
 ===Chinese===
+
 伊迪丝怀着姑娘家对漂亮东西的天然喜爱，急切地摩挲着这些华光璀璨的珠宝。镶嵌的式样虽是老派，可眼下时髦人物摹仿的恰恰正是这种老派。宝石熠熠生辉，仿佛每一个切面上都装着一盏小小的电灯，吐放出绿、蓝与玫红的光焰。
 
 就连杰克·弗兰克福特这个对首饰谈不上痴迷的人，也被眼前的景象迷住了。
 
-“哎呀，爵士，”他说，“那里头差不多有十万镑的宝石呢。”
+「哎呀，爵士，」他说，「那里头差不多有十万镑的宝石呢。」
 
-“不止，”老人说，“我这儿还有一串珍珠项链，”他拉开另一只抽屉，“你瞧。那只保险柜里装着将近二十万镑的首饰。”
+「不止，」老人说，「我这儿还有一串珍珠项链，」他拉开另一只抽屉，「你瞧。那只保险柜里装着将近二十万镑的首饰。」
 
-“装在一只三十几尼的保险柜里。”杰克多嘴道。
+「装在一只三十几尼的保险柜里。」杰克多嘴道。
 
 老人霍地转向他。
 
-“是装在一只六十几尼的保险柜里，”他声色俱厉地更正，“我不是告诉过你，我把那魔鬼的价杀下来了？请原谅，亲爱的。”他想到这里不由轻笑，把珠宝放回原处，重新锁上保险柜。“他要六十几尼。亲爱的，他到这儿来的时候，摆足了伦敦金融城那套漂亮做派，长礼服、大礼帽、漆皮靴。这路人马的行头简直不成体统。瞧他那副派头，倒真像位上等人。”
+「是装在一只六十几尼的保险柜里，」他声色俱厉地更正，「我不是告诉过你，我把那魔鬼的价杀下来了？请原谅，亲爱的。」他想到这里不由轻笑，把珠宝放回原处，重新锁上保险柜。「他要六十几尼。亲爱的，他到这儿来的时候，摆足了伦敦金融城那套漂亮做派，长礼服、大礼帽、漆皮靴。这路人马的行头简直不成体统。瞧他那副派头，倒真像位上等人。」
 
 ===Original===
 Jack looked at the safe. He had some ideas of commercial values.
@@ -7582,17 +7776,18 @@ Jack nodded.
 “I have one at my office, now that I come to think of it,” he said. “It cost two hundred and twenty pounds, and it is the same make.”
 
 ===Chinese===
+
 杰克端详着那只保险柜。他对商品行情还有些概念。
 
-“我不明白他怎么会卖掉它，”他说，“这保险柜值二百镑。”
+「我不明白他怎么会卖掉它，」他说，「这保险柜值二百镑。」
 
-“什么？”
+「什么？」
 
 老将军愕然转向他的律师。
 
 杰克点头。
 
-“说来也巧，我办公室里就有一只，”他说，“花了我二百二十镑，还是同一个牌子。”
+「说来也巧，我办公室里就有一只，」他说，「花了我二百二十镑，还是同一个牌子。」
 
 ===Original===
 “He only asked me sixty guineas.”
@@ -7610,19 +7805,20 @@ Jack did not know him, but the girl broke in—
 “Oh, yes, he is quite an old friend of mine.”
 
 ===Chinese===
-“他只要了我六十几尼。”
 
-“那就怪了。能再开一次吗？我想看看门闩。”
+「他只要了我六十几尼。」
+
+「那就怪了。能再开一次吗？我想看看门闩。」
 
 将军正乐得再炫耀一回，转动了钥匙，拉开那扇厚重的柜门。杰克察看着方形钢闩——它们崭新锃亮。
 
-“我不明白他怎么会只开六十。您三十几尼买下，实在捡了大便宜，爵士。”他说。
+「我不明白他怎么会只开六十。您三十几尼买下，实在捡了大便宜，爵士。」他说。
 
-“我也这么想。”将军怡然自得地说。“对了，今晚我有位客人来吃饭，”他一面引路回客厅，一面继续道，“约克郡（Yorkshire）来的一位医生——巴克利-西摩（Barclay-Seymour）。你认识吗？”
+「我也这么想。」将军怡然自得地说。「对了，今晚我有位客人来吃饭，」他一面引路回客厅，一面继续道，「约克郡（Yorkshire）来的一位医生——巴克利-西摩（Barclay-Seymour）。你认识吗？」
 
 杰克不认识，那姑娘却插嘴道——
 
-“哦，认识，他是我的老朋友了。”
+「哦，认识，他是我的老朋友了。」
 
 ===Original===
 “He’s rather a fool,” said the General, adopting his simple method of classification.
@@ -7640,19 +7836,20 @@ The old man wrinkled his brows. He looked at the beautiful young face in his hig
 “They are,” he averred. “Look at me. If women weren’t fools shouldn’t I have had a wife? If any brilliant, ingenious lady, possessed of the necessary determination had pursued me and had cultivated me, I should not be a bachelor, leaving my money to people who don’t care two—pins,” he hastily substituted a milder phrase for the one he had intended, “whether I’m alive or dead. Does your husband know the Doctor, by the way?”
 
 ===Chinese===
-“他是个不折不扣的傻子，”将军说，祭出了他那套简单的分类法。
+
+「他是个不折不扣的傻子，」将军说，祭出了他那套简单的分类法。
 
 伊迪丝微微一笑。
 
-“您昨天告诉我，世上的人只分两类，将军——恶棍和傻子。我正琢磨着，”她端庄地说，“您把我归进哪一类。”
+「您昨天告诉我，世上的人只分两类，将军——恶棍和傻子。我正琢磨着，」她端庄地说，「您把我归进哪一类。」
 
 老人皱起眉头。他兴致高昂地端详着那张年轻美丽的脸。
 
-“我得为你单设一类，”他说，“不，你自成一类。不过，既然大多数女人都是傻子——”
+「我得为你单设一类，」他说，「不，你自成一类。不过，既然大多数女人都是傻子——」
 
-“哎，瞧您说的！”她笑着抗议。
+「哎，瞧您说的！」她笑着抗议。
 
-“本来就是，”他一口咬定，“拿我自己来说。女人若不是傻子，我岂会没有太太？倘若哪位聪明伶俐、又具备必要决断的女士当年追过我、栽培过我，我就不至于打光棍，把钱财留给那些对我的死活连两个——铜板都不肯费心的家伙，”他慌忙用温和些的说法替换了原本想用的字眼，“对了，你丈夫认识那位博士吗？”
+「本来就是，」他一口咬定，「拿我自己来说。女人若不是傻子，我岂会没有太太？倘若哪位聪明伶俐、又具备必要决断的女士当年追过我、栽培过我，我就不至于打光棍，把钱财留给那些对我的死活连两个——铜板都不肯费心的家伙，」他慌忙用温和些的说法替换了原本想用的字眼，「对了，你丈夫认识那位医生吗？」
 
 ===Original===
 The girl shook her head.
@@ -7666,15 +7863,16 @@ The girl shook her head.
 “Ungrateful devil!” growled the old General inconsequently.
 
 ===Chinese===
-姑娘摇头。
-
-“我想不认识，”她说，“有天晚上吃晚饭差点遇上，可吉尔伯特另有约在先。”
-
-“可吉尔伯特认得他，”老人固执地说，“我常跟他念叨巴克利-西摩，说起来，这人也许不像大多数医生那样傻。我从前对他比近来热心得多，”他承认道，“恐怕我把老巴克利-西摩往可怜的吉尔伯特喉咙里灌得太狠了，超出了他的才干天资所能挣来的分量。他从来没提起过这人？”
 
 姑娘摇头。
 
-“忘恩负义的东西！”老将军没头没脑地咆哮道。
+「我想不认识，」她说，「有天晚上吃晚饭差点遇上，可吉尔伯特另有约在先。」
+
+「可吉尔伯特认得他，」老人固执地说，「我常跟他念叨巴克利-西摩，说起来，这人也许不像大多数医生那样傻。我从前对他比近来热心得多，」他承认道，「恐怕我把老巴克利-西摩往可怜的吉尔伯特喉咙里灌得太狠了，超出了他的才干天资所能挣来的分量。他从来没提起过这人？」
+
+姑娘摇头。
+
+「忘恩负义的东西！」老将军没头没脑地咆哮道。
 
 ===Original===
 One of his many footmen came into the drawing-room at that moment with a telegram on a salver.
@@ -7694,21 +7892,22 @@ One of his many footmen came into the drawing-room at that moment with a telegra
 “Why didn’t you say so at first?” snapped Sir John Standerton in a tone of relief. And Edith had all she could do to prevent herself from bursting into a fit of laughter at the little scene.
 
 ===Chinese===
+
 正说着，他那许多男仆中的一个托着银盘走进客厅，盘上放着一封电报。
 
-“咦，咦？”约翰·斯坦德顿爵士（Sir John Standerton）喝问道，把眼镜架到鼻尖上，怒冲冲地仰视着仆人，“这是什么东西？”
+「咦，咦？」约翰·斯坦德顿爵士（Sir John Standerton）喝问道，把眼镜架到鼻尖上，怒冲冲地仰视着仆人，「这是什么东西？」
 
-“一封电报，约翰爵士。”男仆答道。
+「一封电报，约翰爵士。」男仆答道。
 
-“我看得出是电报，你这蠢驴！什么时候到的？”
+「我看得出是电报，你这蠢驴！什么时候到的？」
 
-“几分钟以前，老爷。”
+「几分钟以前，老爷。」
 
-“谁送来的？”
+「谁送来的？」
 
-“一位电报投递员，约翰爵士。”那位不动声色的仆人答道。
+「一位电报投递员，约翰爵士。」那位不动声色的仆人答道。
 
-“那你起先怎么不说？”约翰·斯坦德顿爵士如释重负地厉声说道。这一幕小小的场面，害得伊迪丝费了好大的劲才没让自己笑出声来。
+「那你起先怎么不说？」约翰·斯坦德顿爵士如释重负地厉声说道。这一幕小小的场面，害得伊迪丝费了好大的劲才没让自己笑出声来。
 
 ===Original===
 The old man opened the telegram, spread it out, read it slowly and frowned. He read it again.
@@ -7722,17 +7921,18 @@ She read—
 It was signed “Gilbert Standerton.”
 
 ===Chinese===
+
 老人拆开电报，展平了，缓缓读过，皱起眉头。他又读了一遍。
 
-“这到底葫芦里卖的什么药？”他问着，把电报递给姑娘。
+「这到底葫芦里卖的什么药？」他问着，把电报递给姑娘。
 
 她读道——
 
-> “将斯坦德顿珠宝从您的保险柜中取出，务必于今夜存入您的银行。如来不及送往银行，请置于武装卫兵看守之下。”
+> 「将斯坦德顿珠宝从您的保险柜中取出，务必于今夜存入您的银行。如来不及送往银行，请置于武装卫兵看守之下。」
 
-落款是“吉尔伯特·斯坦德顿”。
+落款是「吉尔伯特·斯坦德顿」。
 
-## XV The Tale the Doctor Told / XV 医生讲的故事
+## XV The Tale the Doctor Told / 十五　医生讲的故事
 
 ===Original===
 The General read the telegram again. He was, despite his erratic temperament, a shrewd and intelligent man.
@@ -7746,9 +7946,10 @@ The General’s hour for dining was consonant with his breakfast hour, and it wa
 She was worried; she could not understand the reference to the jewels. What had made Gilbert send this message? Had she known more of the circumstances of what had happened on the previous afternoon she would have wondered rather how he was able to send the message.
 
 ===Chinese===
+
 将军又把电报读了一遍。他尽管性情古怪，却是个精明睿智的人。
 
-“这是什么意思？”他以他而言算得上平静地问道，“吉尔伯特在哪儿？电报又是从哪儿发的？”
+「这是什么意思？」他以他而言算得上平静地问道，「吉尔伯特在哪儿？电报又是从哪儿发的？」
 
 他拿起电报仔细察看。电报是下午6点35分在伦敦邮政总局（General Post Office）交发的。
 
@@ -7768,15 +7969,16 @@ Edith came down to find that another guest had arrived, a guest who greeted her 
 “I remember you perfectly,” said Dr. Barclay-Seymour.
 
 ===Chinese===
-将军把这道警告当了真，却还没有当真到准备把珠宝挪进别的容器里去的地步。说实在的，当初之所以非买那只保险柜不可，是因为除了管家那间保险库——它只有词源学意义上算得上“保险”——任何值钱财物都无处安放。
+
+将军把这道警告当了真，却还没有当真到准备把珠宝挪进别的容器里去的地步。说实在的，当初之所以非买那只保险柜不可，是因为除了管家那间保险库——它只有词源学意义上算得上「保险」——任何值钱财物都无处安放。
 
 他把保险柜里的珠宝检视了一遍，重新锁好箱门，又留了一个仆人在书房里，严令他不奉主人之命不得离开。
 
 伊迪丝下楼时发现又到了一位客人，那客人满面熟稔亲切的笑意向她问好。
 
-“您好，医生。”她说，“我在母亲家见过您，还没过去多久呢。您记得我吗？”
+「您好，医生。」她说，「我在母亲家见过您，还没过去多久呢。您记得我吗？」
 
-“记得清清楚楚。”巴克利-西摩医生（Dr. Barclay-Seymour）说。
+「记得清清楚楚。」巴克利-西摩医生（Dr. Barclay-Seymour）说。
 
 ===Original===
 He was a tall, thin man with a straggling iron-grey beard and a high forehead.
@@ -7788,11 +7990,12 @@ A little absent in his manner, he conveyed the impression, never a very flatteri
 Edith was seized with an almost overwhelming temptation to ask why. It would have been unpardonable of her had she done so, but never did a word so tremble upon a human being’s lips as that upon hers.
 
 ===Chinese===
+
 他是个瘦高个儿，蓄着一部稀疏的铁灰色胡须，天庭饱满。
 
 他举止有几分心不在焉，给人一种——从来算不得恭维——手里的事比眼下的谈话更值得思量的印象。他或许是外省医生中最负盛名的一位。他从自己的壳里探出头来的程度，恰好够认出她、记起她的母亲。卡思卡特夫人（Mrs. Cathcart）是巴克利的老朋友。两人是从小一起长大的。
 
-“你母亲是位非常了不起的女士，”巴克利-西摩医生领着姑娘入席时说，“一位不同寻常的女士。”
+「你母亲是位非常了不起的女士，」巴克利-西摩医生领着姑娘入席时说，「一位不同寻常的女士。」
 
 伊迪丝心头涌起一股几乎按捺不住的冲动，想问一句为什么。她倘若真问出口便不可原谅了，但从来没有一个字像那个字一样，在凡人唇边颤动得如此厉害。
 
@@ -7806,13 +8009,14 @@ He turned to Edith with a genial scowl.
 “Has he developed any kittenish ways of late?”
 
 ===Chinese===
-一顿晚饭吃得有些不自在，因为约翰·斯坦德顿爵士将军分明心神不定。席间他两次派出三名侍餐男仆中的一个，去查看他所谓的“前哨”。两次都没有异常。
 
-“这批珠宝怎么办，我没了主意。但愿吉尔伯特不是在胡闹。”他说。
+一顿晚饭吃得有些不自在，因为约翰·斯坦德顿爵士将军分明心神不定。席间他两次派出三名侍餐男仆中的一个，去查看他所谓的「前哨」。两次都没有异常。
+
+「这批珠宝怎么办，我没了主意。但愿吉尔伯特不是在胡闹。」他说。
 
 他朝伊迪丝转过一张和颜悦色的怒脸。
 
-“他近来有没有沾染什么猫儿似的娇态？”
+「他近来有没有沾染什么猫儿似的娇态？」
 
 ===Original===
 She smiled.
@@ -7826,11 +8030,12 @@ He brightened up at the thought.
 He had reached the stage in life when sleeping in any other room than that to which he was accustomed represented a form of heroism. After the dinner was through they made their way to the drawing-room.
 
 ===Chinese===
+
 她微微一笑。
 
-“要说有哪个词最不像吉尔伯特，那就是‘娇气’了。”她说。
+「要说有哪个词最不像吉尔伯特，那就是『娇气』了。」她说。
 
-“他发来这么一封电报，岂不蹊跷？”将军烦躁地继续道，“我简直不知如何是好。我可以叫个警察来守着，可这里的警察是天底下最吓人的傻瓜。我很想把我的床搬进书房，亲自睡在那儿。”
+「他发来这么一封电报，岂不蹊跷？」将军烦躁地继续道，「我简直不知如何是好。我可以叫个警察来守着，可这里的警察是天底下最吓人的傻瓜。我很想把我的床搬进书房，亲自睡在那儿。」
 
 他想到这里，精神为之一振。
 
@@ -7850,15 +8055,16 @@ He glanced hurriedly round.
 Later he found the complement of the joke, and discoursed loudly upon old women of all professions, a discourse which was arrested by the arrival of the Doctor and Jack Frankfort.
 
 ===Chinese===
+
 将军坐立不安；伊迪丝虽不动声色地弹唱了一支法国小情歌，心里却和将军一样紧张。
 
-“我说，咱们这么办，”约翰爵士忽然开口，“干脆都挪到书房去。只要你们不嫌我们抽烟，那屋子妙得很。”
+「我说，咱们这么办，」约翰爵士忽然开口，「干脆都挪到书房去。只要你们不嫌我们抽烟，那屋子妙得很。」
 
 这提议再好不过，她欣然接受。她是席间唯一的女士，上楼时便同约翰爵士提了一句。
 
 他慌忙四下里扫了一眼。
 
-“我一向认为，医生是配得上任何女士的合格女伴。”他呵呵一笑——这话把他自己逗乐了。
+「我一向认为，医生是配得上任何女士的合格女伴。」他呵呵一笑——这话把他自己逗乐了。
 
 随后他又想出了这话的下半截笑料，便高声大发议论，数说起各行各业的老太婆来；这场宏论因医生和杰克·弗兰克福特的到来而中断。
 
@@ -7876,17 +8082,18 @@ He went across to the safe and opened it again. He inspected the case. Nothing h
 “Ah,” he breathed—It was a sigh of infinite relief.
 
 ===Chinese===
-书房是间大屋子，最堪玩味的一点是，屋里能证明约翰爵士文学趣味的，不过几卷《不列颠百科全书》（*Encyclopaedia Britannica*）和一书架的《拉夫赛马指南》（*Ruff’s Guide to the Turf*）。不过这屋子着实宜人，镶着老橡木壁板，直棂窗嵌在深深的窗龛里。约翰爵士解释说，这些窗开向一座露台——这足以为他的忧惧提供绝好的理由。
 
-“拉上帘子，威廉，”约翰爵士对侍立一旁的男仆说，“然后你就可以走了。叫人把咖啡送到这儿来。”
+书房是间大屋子，最堪玩味的一点是，屋里能证明约翰爵士文学趣味的，不过几卷《不列颠百科全书》（*Encyclopaedia Britannica*）和一书架的《拉夫赛马指南》（*Ruff's Guide to the Turf*）。不过这屋子着实宜人，镶着老橡木壁板，直棂窗嵌在深深的窗龛里。约翰爵士解释说，这些窗开向一座露台——这足以为他的忧惧提供绝好的理由。
+
+「拉上帘子，威廉，」约翰爵士对侍立一旁的男仆说，「然后你就可以走了。叫人把咖啡送到这儿来。」
 
 那人把厚重的丝绒帷幔拉过巨大的窗龛，为姑娘安好一张椅子，退了出去。
 
-“失陪一下。”约翰爵士说。
+「失陪一下。」约翰爵士说。
 
 他走到保险柜前，又把它打开。他察看那只皮匣。什么都没有动过。
 
-“啊，”他长出一口气——那是一声如释重负的叹息。
+「啊，」他长出一口气——那是一声如释重负的叹息。
 
 ===Original===
 “This wire of Gilbert’s is getting on my nerves,” he excused himself irritably. “What the devil did he wire for? Is he the sort of man that sends telegrams to save himself the bother of licking down an envelope?”
@@ -7902,17 +8109,18 @@ The girl flushed a little.
 “I get on very well,” she said, and strove to turn the conversation. But it was a known fact that no human soul had ever turned Sir John from his set inquisational course.
 
 ===Chinese===
-“吉尔伯特这封电报搅得我心神不宁，”他烦躁地自我辩解道，“他到底为什么发电报？他是那种为了省舔信封的麻烦就打电报的人吗？”
+
+「吉尔伯特这封电报搅得我心神不宁，」他烦躁地自我辩解道，「他到底为什么发电报？他是那种为了省舔信封的麻烦就打电报的人吗？」
 
 伊迪丝摇头。
 
-“我和你一样蒙在鼓里，”她说，“可我向你保证，吉尔伯特不是个危言耸听的人。”
+「我和你一样蒙在鼓里，」她说，「可我向你保证，吉尔伯特不是个危言耸听的人。」
 
-“你和他处得怎么样？”他问她。
+「你和他处得怎么样？」他问她。
 
 姑娘的脸微微一红。
 
-“处得很好。”她说，并努力岔开话题。但众所周知，天下还没有人能把约翰爵士从他那套审讯既定的路数上扳开过。
+「处得很好。」她说，并努力岔开话题。但众所周知，天下还没有人能把约翰爵士从他那套审讯既定的路数上扳开过。
 
 ===Original===
 “Happy, and that sort of thing?” he asked.
@@ -7930,19 +8138,20 @@ She laughed.
 “It is a fact,” he said seriously. “You know I do not get on with women. They do not realise that though I am an irritable old chap there is really no harm in me, and I *am* an irritable old chap,” he confessed. “It is not that they are impertinent or rude, but it is their long-suffering meekness that I cannot stand. If a lady tells me to go to the devil I know where I am. I want the plain, blunt truth without gaff. I prefer my medicine without sugar.”
 
 ===Chinese===
-“幸福吗，之类之类的？”他问。
+
+「幸福吗，之类之类的？」他问。
 
 伊迪丝点点头，眼睛盯着将军脑后的墙面。
 
-“我想你爱他——嗯？”
+「我想你爱他——嗯？」
 
 伊迪丝很是窘迫，两个男人也不轻松；不过，以为医生不懂体面、律师不知分寸的，天下也不止约翰爵士一人。咖啡的送到使他们免去了进一步的盘问，姑娘暗自感激。
 
-“我要把你留在这儿，直到吉尔伯特上来接你，”老人忽然说，“我想你是知道的，多半也不知道：你是头一个被我容留在这座房子里的女性。”
+「我要把你留在这儿，直到吉尔伯特上来接你，」老人忽然说，「我想你是知道的，多半也不知道：你是头一个被我容留在这座房子里的女性。」
 
 她笑出声来。
 
-“这是实话，”他郑重地说，“你知道我跟女人处不来。她们不明白，我这老头子脾气虽坏，骨子里实在没有半点害处，我这脾气*就是*坏，”他招认道，“倒不是她们无礼或粗鲁，我受不了的是她们那副逆来顺受的温驯。哪位女士要是叫我见鬼去，我心里反倒有底。我要的是不加掩饰的直话直说。我吃药不要搁糖。”
+「这是实话，」他郑重地说，「你知道我跟女人处不来。她们不明白，我这老头子脾气虽坏，骨子里实在没有半点害处，我这脾气*就是*坏，」他招认道，「倒不是她们无礼或粗鲁，我受不了的是她们那副逆来顺受的温驯。哪位女士要是叫我见鬼去，我心里反倒有底。我要的是不加掩饰的直话直说。我吃药不要搁糖。」
 
 ===Original===
 The Doctor laughed.
@@ -7960,19 +8169,20 @@ The Doctor laughed.
 “I thought it was a window,” growled the General, rather ashamed that he should have been detected in his jump.
 
 ===Chinese===
+
 医生笑了。
 
-“您与大多数人不同，约翰爵士。我认识一些人，对赤裸裸的真相当真敏感。”
+「您与大多数人不同，约翰爵士。我认识一些人，对赤裸裸的真相当真敏感。」
 
-“那更是傻瓜。”约翰爵士说。
+「那更是傻瓜。」约翰爵士说。
 
-“那倒未必，”医生若有所思地说，“谁不愿意让事实的全部苦味化作半块诚实的砖头砸到自己脑门上，我倒体谅这样的人。虽说有时知道真相也有好处，能省去许多无谓的不快，”他略带伤感地补充道。他似乎勾起了一段不愉快的思绪。“我给你们讲一桩非同寻常的实例吧。”他一如往常，不慌不忙地继续道。
+「那倒未必，」医生若有所思地说，「有人不愿让事实的全部苦楚化作半块实打实的砖头砸到自己脑门上，我倒体谅这样的人。虽说有时知道真相也有好处，能省去许多无谓的不快，」他略带伤感地补充道。他似乎勾起了一段不愉快的思绪。「我给你们讲一桩非同寻常的实例吧。」他一如往常，不慌不忙地继续道。
 
-“什么实例？”将军猛然问。
+「什么声音？」将军猛然问。
 
-“我想刚才门厅里有响动。”伊迪丝说。
+「我想刚才门厅里有响动。」伊迪丝说。
 
-“我还当是窗户。”将军咆哮道，因自己那一惊被人察觉而颇有几分赧然。
+「我还当是窗户。」将军咆哮道，因自己那一惊被人察觉而颇有几分赧然。
 
 ===Original===
 “Go on with your story, Doctor.”
@@ -7980,9 +8190,10 @@ The Doctor laughed.
 “A few months ago,” Dr. Seymour recalled, “a young man came to me. He was a gentleman, and evidently not a townsman of Leeds, at any rate I did not know him. I found afterwards that he had come from London to consult me. He had some little tooth trouble, a jagged molar, a very commonplace thing, and he had made a slight incision in the inside of his mouth. Apparently it worried him, the more so when he discovered that the tiny scratch would not heal. Like most of us, he had a terrible dread of cancer.” He lowered his voice as a doctor often will when he speaks of this most dreadful malady. “He did not want to go to his own doctor; as a matter of fact, I do not think he had one. He came to me, and I examined him. I had my doubt as to there being anything wrong with him, but I cut a minute section of the membrane for microscopic examination.”
 
 ===Chinese===
-“接着讲您的故事吧，医生。”
 
-“几个月前，”西摩医生回忆道，“有个年轻人来找我。他是位上等人，显然不是利兹（Leeds）本地人，至少我不认识他。我后来才知道，他是专程从伦敦来求诊的。他牙齿有点小毛病，一颗磨牙缺了个豁口，再平常不过的小事，却在他口腔内侧划了一道细细的口子。显然这让他忧心，尤其当他发现那处小小的划伤迟迟不愈时。和我们大多数人一样，他对癌症怕得要命。”说到这种最可怕的恶疾，医生压低了嗓音，医者谈及此病时往往如此。“他不愿去找自己的医生；说实在的，我看他压根没有固定的医生。他来找我，我给他作了检查。我怀疑他根本没病，但还是切下一小片黏膜，送去作显微镜检查。”
+「接着讲您的故事吧，医生。」
+
+「几个月前，」西摩医生回忆道，「有个年轻人来找我。他是位上等人，显然不是利兹（Leeds）本地人，至少我不认识他。我后来才知道，他是专程从伦敦来求诊的。他牙齿有点小毛病，一颗磨牙缺了个豁口，再平常不过的小事，却在他口腔内侧划了一道细细的口子。显然这让他忧心，尤其当他发现那处小小的划伤迟迟不愈时。和我们大多数人一样，他对癌症怕得要命。」说到这种最可怕的恶疾，医生压低了嗓音，医者谈及此病时往往如此。「他不愿去找自己的医生；说实在的，我看他压根没有固定的医生。他来找我，我给他作了检查。我怀疑他根本没病，但还是切下一小片黏膜，送去作显微镜检查。」
 
 ===Original===
 The girl shivered.
@@ -7996,15 +8207,16 @@ The Doctor drew a long breath.
 “It seems,” he said, “that he was something of a musician”—Edith sat upright, clasping her hands, her face set, her eyes fixed upon the Doctor—“he was something of a musician, that is to say, he was very keen on music, and the method he had of breaking the news to himself was unique, I have never heard anything quite like it before in my life. He gave me two cards and an addressed envelope, addressed to an old musician in London whom he patronised.”
 
 ===Chinese===
+
 姑娘打了个寒噤。
 
-“抱歉，”医生赶忙说，“故事里可怕的部分到此为止了，除非你们想到——不过，”他继续道，“我答应把检查结果寄给他，便向他要地址。这一点他却拒绝了。他非常非常紧张。‘我知道我是个精神上的懦夫，’他说，‘可不知怎么，我不愿听人用干巴巴的话把赤裸裸的真相告诉我；倘若事情真如我所怕的那样，我希望这消息以对我刺激最小的方式传达给我。’”
+「抱歉，」医生赶忙说，「故事里可怕的部分到此为止了，除非你们想到——不过，」他继续道，「我答应把检查结果寄给他，便向他要地址。这一点他却拒绝了。他非常非常紧张。『我知道我是个精神上的懦夫，』他说，『可不知怎么，我不愿听人用干巴巴的话把赤裸裸的真相告诉我；倘若事情真如我所怕的那样，我希望这消息以对我刺激最小的方式传达给我。』」
 
-“那是哪种方式？”约翰爵士问，不由自主地来了兴致。
+「那是哪种方式？」约翰爵士问，不由自主地来了兴致。
 
 医生深深吸了一口气。
 
-“看来，”他说，“他算得上半个音乐家”——伊迪丝坐直了身子，双手紧握，脸色僵住，眼睛直盯着医生——“他算得上半个音乐家，也就是说，他酷爱音乐，而他把消息传达给自己的法子独一无二，我这辈子从未听说过那样的做法。他交给我两张卡片和一个写好地址的信封，收信人是伦敦一位他素有资助的老乐师。”
+「看来，」他说，「他算得上半个音乐家」——伊迪丝坐直了身子，双手紧握，脸色僵住，眼睛直盯着医生——「他算得上半个音乐家，也就是说，他酷爱音乐，而他把消息传达给自己的法子独一无二，我这辈子从未听说过那样的做法。他交给我两张卡片和一个写好地址的信封，收信人是伦敦一位他素有资助的老乐师。」
 
 ===Original===
 Edith saw the room go swaying round and round, but held herself in with an effort. Her face was white, her hands that held the chair were clenched so tightly that the bones shone white through them.
@@ -8018,15 +8230,16 @@ There was a long silence, which only the quick breathing of the girl broke.
 “And”—the Doctor looked at her with his faraway eyes—“I sent the wrong card,” he said. “I sent it and destroyed the other before I remembered my error.”
 
 ===Chinese===
+
 伊迪丝只觉得房间团团打转，但还是强撑住了。她脸色煞白，攥着椅子的双手紧得指节泛白。
 
-“如我所说，卡片是寄给他一位老朋友的，两张措辞一模一样，只有一处不同。其中一张大意是说：你到某某地方去，演奏《F大调旋律》；另一张也是同样的指示，只是改了一处：改奏《春之歌》（‘Spring Song’）。而悲剧就在这里。”他竖起一根手指。“他指定用《F大调旋律》向他示意：他得了癌症。”
+「如我所说，卡片是寄给他一位老朋友的，两张措辞一模一样，只有一处不同。其中一张大意是说：你到某某地方去，演奏《F大调旋律》；另一张也是同样的指示，只是改了一处：改奏《春之歌》（『Spring Song』）。而悲剧就在这里。」他竖起一根手指。「他指定用《F大调旋律》向他示意：他得了癌症。」
 
 接下来是长久的沉默，只有姑娘急促的呼吸声将它划破。
 
-“那么，那么——？”伊迪丝低声问。
+「那么，那么——？」伊迪丝低声问。
 
-“那么——”医生用他那双恍惚悠远的眼睛望着她——“我寄错了卡片，”他说，“等我记起自己的差错时，卡片已经寄出，另一张也销毁了。”
+「那么——」医生用他那双恍惚悠远的眼睛望着她——「我寄错了卡片，」他说，「等我记起自己的差错时，卡片已经寄出，另一张也销毁了。」
 
 ===Original===
 “Then he has not cancer?” whispered the girl.
@@ -8044,19 +8257,20 @@ This time there was no doubt. Jack Frankfort sprang to the curtain that covered 
 “The wrong card!” he said. “My God!”
 
 ===Chinese===
-“那么他没有得癌症？”姑娘喃喃地问。
 
-“没有，可我不知道他的地址，也没法找到他。”巴克利-西摩说，“这事在许多方面都是悲剧。我想他当时正要结婚，因为他对我说过这么一句话：‘倘若这是真的，而我结了婚，我会把妻子丢成一贫如洗。’他还问了我一个古怪的问题，”医生补充道，“他说：‘一个被判处死刑的人，为了保全他撇在身后的亲人，无论采取什么行动、犯下什么罪行，都是正当的——难道您不这样认为吗？’”
+「那么他没有得癌症？」姑娘喃喃地问。
 
-“我明白了。”伊迪丝说。
+「没有，可我不知道他的地址，也没法找到他。」巴克利-西摩说，「这事在许多方面都是悲剧。我想他当时正要结婚，因为他对我说过这么一句话：『倘若这是真的，而我结了婚，我会让妻子沦为一贫如洗。』他还问了我一个古怪的问题，」医生补充道，「他说：『一个被判处死刑的人，为了保全他撇在身后的亲人，无论采取什么行动、犯下什么罪行，都是正当的——难道您不这样认为吗？』」
+
+「我明白了。」伊迪丝说。
 
 她的嗓音空洞，听在自己耳中遥远得很。
 
-“那是什么声音？”将军说着，霍地跳了起来。
+「那是什么声音？」将军说着，霍地跳了起来。
 
 这一次错不了了。杰克·弗兰克福特扑向罩着窗龛的帷幔，一把拉开。吉尔伯特·斯坦德顿站在那里，面白如鬼，双眼直勾勾望着虚空，抵在嘴边的手抖个不停。
 
-“寄错的卡片！”他说，“我的天哪！”
+「寄错的卡片！」他说，「我的天哪！」
 
 ## XVI Bradshaw / 十六　布拉德肖
 
@@ -8102,7 +8316,7 @@ He greeted the tall man who rose to meet him with a cheery smile.
 "It was providential that it was found before the fire reached the Safe Company's premises," said Gilbert. "Fortunately the firemen saw me through the skylight. That made things rather easy, but it was some time before they got me out, as you probably know."
 
 ===Chinese===
-「我还没向您道贺呢，斯坦德顿先生，」银行经理说，「恭喜您为这座城市立下的那桩奇功。他们说，大名鼎鼎的沃利斯（Wallis）匪帮偷走的每一个便士，都是靠您才追了回来。」
+「我还没向您道贺呢，斯坦德顿先生，」银行经理说，「恭喜您为这座城市立下的那桩奇功。他们说，大名鼎鼎的沃利斯匪帮偷走的每一个便士，都是靠您才追了回来。」
 
 「我想这话说得八九不离十。」吉尔伯特淡淡地说。
 

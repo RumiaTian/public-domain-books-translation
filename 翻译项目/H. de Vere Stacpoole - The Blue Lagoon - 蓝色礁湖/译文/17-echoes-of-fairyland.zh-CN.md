@@ -14,7 +14,7 @@ They had been questioning him about the “never-wake-up” berries.
 ===Chinese===
 「巴顿先生，」那天夜里，他们坐在他搭的棚子近旁的沙上时，埃米琳说，「巴顿先生——猫是要睡觉的。」
 
-他们刚问过他「永不苏醒」浆果的事。
+他们刚问过他「永不苏醒浆果」的事。
 
 「谁说它们不睡了？」巴顿先生问。
 

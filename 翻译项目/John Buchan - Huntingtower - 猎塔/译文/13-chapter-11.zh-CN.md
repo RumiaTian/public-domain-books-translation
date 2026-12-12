@@ -244,11 +244,8 @@ The meditations of the matchmaking Dickson came to an abrupt end. He had been ri
 “It doesna maitter,” said the one called Ecky. “He’ll be deid onyway long afore the morn.”
 
 ===Chinese===
+
 “重不重没啥打紧，”那个叫埃基的说。“横竖到不了明天早晨，他就死定了。”
-
----
-
-			
 
 ===Original===
 Mrs. Morran all forenoon was in a state of un-Sabbatical disquiet. After she had seen Saskia and Dickson start she finished her housewifely duties, took Cousin Eugénie her breakfast, and made preparation for the midday dinner. The invalid in the bed in the parlour was not a repaying subject. Cousin Eugénie belonged to that type of elderly women who, having been spoiled in youth, find the rest of life fall far short of their expectations. Her voice had acquired a perpetual wail, and the corners of what had once been a pretty mouth drooped in an eternal peevishness. She found herself in a morass of misery and shabby discomfort, but had her days continued in an even tenor she would still have lamented. “A dingy body,” was Mrs. Morran’s comment, but she laboured in kindness. Unhappily they had no common language, and it was only by signs that the hostess could discover her wants and show her goodwill. She fed her and bathed her face, saw to the fire and left her to sleep. “I’m boilin’ a hen to mak’ broth for your denner, Mem. Try and get a bit sleep now.” The purport of the advice was clear, and Cousin Eugénie turned obediently on her pillow.

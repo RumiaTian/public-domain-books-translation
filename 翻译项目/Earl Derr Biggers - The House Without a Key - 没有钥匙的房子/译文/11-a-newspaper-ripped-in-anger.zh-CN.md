@@ -478,7 +478,7 @@ Chan shrugged his shoulders. “Does not matter. Fingerprints and other mechanic
 Chan grinned broadly. “You are educated, maybe you know,” he said. “Chinese most psychic people in the world. Sensitives, like film in camera. A look, a laugh, a gesture perhaps. Something go click.”
 
 ===Chinese===
-「大体如此。」陈查理断言道，「同我一起数一数必须考虑的线索。一本缺失一页的旅客登记簿。一枚手套纽扣。电报上的一个信息。伊根的陈述，只讲了一半。科西嘉烟蒂一截。这张报纸，也许是怒中所撕。一只戴于活人手腕的表，数字2模糊难辨。」
+「大体如此。」陈查理断言道，「同我一起数一数必须考虑的线索。一本缺失一页的宾客留名簿。一枚手套纽扣。电报上的一个信息。伊根的陈述，只讲了一半。科西嘉烟蒂一截。这张报纸，也许是怒中所撕。一只戴于活人手腕的表，数字2模糊难辨。」
 
 「小小一批收藏呢。」约翰·昆西评论道。
 
@@ -486,7 +486,7 @@ Chan grinned broadly. “You are educated, maybe you know,” he said. “Chines
 
 「最紧要的线索。」约翰·昆西重复道。
 
-「是啊。」陈查理朝伙计皱眉，因为他那块较为卫生的部分迟迟未见踪影。「此处下断语，为时尚早。但我对那本缺页的登记簿心怀偏爱。手表也攫住了我的注意。怪哉，今晨我们列举线索时，竟将手表略了过去。愚蠢。非常好看的一条线索。只欠一大缺——它不在我们手中。然而，我的双眼锐利，随时预备将其捉拿。」
+「是啊。」陈查理朝伙计皱眉，因为他那块较为卫生的部分迟迟未见踪影。「此处下断语，为时尚早。但我对那本缺页的留名簿心怀偏爱。手表也攫住了我的注意。怪哉，今晨我们列举线索时，竟将手表略了过去。愚蠢。非常好看的一条线索。只欠一大缺——它不在我们手中。然而，我的双眼锐利，随时预备将其捉拿。」
 
 「我听说，」约翰·昆西说，「你当侦探是相当有成就的。」
 

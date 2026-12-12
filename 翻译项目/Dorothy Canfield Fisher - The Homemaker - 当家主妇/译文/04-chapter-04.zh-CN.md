@@ -8,11 +8,11 @@ As he woke up, Lester Knapp heard the words in the air as he so often heard poet
 > “… and awake wearier!”
 
 ===Chinese===
-> 「睡梦里昏沉晕去、醒来却更疲惫的人。」
+> “睡梦里昏沉晕去、醒来却更疲惫的人。”
 
 醒来的一刻，莱斯特·纳普（Lester Knapp）听见那几个字悬浮在空气里——他听诗的时候，常常就是这样听见的，
 
-> 「……醒来更疲惫！」
+> “……醒来更疲惫！”
 
 ===Original===
 He was tired to the bone. He would have given anything in the world to turn over, bury his face in the pillow and swoon to sleep again.
@@ -48,11 +48,11 @@ Well, anyhow, in the few minutes before breakfast, while his stomach was empty, 
 He strained his lean arms to throw the coal from his shovel well back into the firebox, and leveled it evenly with the long poker. Evangeline always found time to go down to see if he had done it right before he got away after breakfast.
 
 ===Chinese===
-唉，炉子还等着生呢。他把脚捅进拖鞋，睡衣外头套上晨衣，趿趷着下了楼，身后听见伊万杰琳那坚定而规律的脚步声，正从浴室走回卧室。下楼这一路，他总算清醒到能想起那天早晨生活为什么显得格外难熬：杰罗姆·威灵（Jerome Willing）回来了，而他自己在新改组的商店里显然没能做出成绩。这件事的分量，连同它预示的一切，在冷清空荡的厨房那灰白的黎明微光里，比以往任何时候都更刺眼地凸现出来。哦，见鬼！
+唉，炉子还等着生呢。他把脚捅进拖鞋，睡衣外头套上晨衣，趿拉着下了楼，身后听见伊万杰琳那坚定而规律的脚步声，正从浴室走回卧室。下楼这一路，他总算清醒到能想起那天早晨生活为什么显得格外难熬：杰罗姆·威灵（Jerome Willing）回来了，而他自己在新改组的商店里显然没能做出成绩。这件事的分量，连同它预示的一切，在冷清空荡的厨房那灰白的黎明微光里，比以往任何时候都更刺眼地凸现出来。哦，见鬼！
 
 他推开地下室的门，跑下楼去，想甩开那个念头。可它正在那儿等着他呢——在煤箱里黑沉沉地等着，在炉膛里血红了眼等着。
 
-「这地方对我来讲，多半已经是绝路崖了，」他阴郁地摇着锅炉灰器哗啦作响，心想；「只是我跳不下去。往哪儿跳呢？」
+“这地方对我来讲，多半已经是绝路崖了，”他阴郁地摇着锅炉灰器哗啦作响，心想；“只是我跳不下去。往哪儿跳呢？”
 
 唉，不管怎么说，早饭前这几分钟，趁胃里还空着，他能暂时摆脱那团沉甸甸、铅块似的苦楚——它隔一阵就在他体内翻一个个儿，是他每个清醒时辰惯常的伴奏。这一点总还*算是件*值得感恩的事。
 
@@ -78,7 +78,7 @@ Then he stood for a moment, struck as he often was, by the leaping many-tongued 
 ===Chinese===
 随后他站了片刻，像往常一样，被那一簇簇尖头的淡蓝色小火苗摄住了——火苗狂乱跳动，千条火舌，满腔怒火。他望着它们，看它们凶邪而贪婪地扑向那些被扔进炼狱、无计可施的煤块，看得入了迷。
 
-> 「那是荒凉之境，全然无光，
+> “那是荒凉之境，全然无光，
 
 > 唯有青灰色的火焰闪烁微芒，
 
@@ -86,7 +86,7 @@ Then he stood for a moment, struck as he often was, by the leaping many-tongued 
 
 > 没有光，倒不如说是可见的黑暗，
 
-> 只足以照见种种惨象。」
+> 只足以照见种种惨象。”
 
 ===Original===
 He heard the words crackle in the flames. He said to himself gravely: “Sights of woe it surely is.”
@@ -96,9 +96,9 @@ He heard Evangeline begin to rattle the shaker of the kitchen stove and started 
 In the midst of this last operation he heard lagging, soft little footsteps come into the bathroom behind him, and beyond his own lathered face in the glass he saw Stephen enter. Unconscious of observation, the little boy was gazing absently out of the window at the snow-covered branches of the maple tree. His father was so much surprised by the expression of that round baby face and so much interested in it that he stopped shaving, his razor in the air, peering at his little son through the glass darkly. Stephen was looking *wistful*! Yes, he was! Wistful and appealing! Wasn’t his lower lip quivering a little as though.﻿ ﻿…
 
 ===Chinese===
-他听见那些诗句在火焰里噼啪作响。他郑重其事地对自己说：「确乎是种种惨象。」
+他听见那些诗句在火焰里噼啪作响。他郑重其事地对自己说：“确乎是种种惨象。”
 
-他听见伊万杰琳开始摇响厨房炉子的摇灰器，这才从对火焰出神的凝视里惊醒。再不想迟到的话，就得赶紧撤回楼上去。他多么憎恶自己这辈子给时钟当的奴——那无处不在、贴身缠随的否定者，跟每一股自发的冲动作对。「正是时钟在对生命说『不』。」他一边爬地下室的楼梯一边想。他匆匆上楼，穿好衣裳，开始刮脸。
+他听见伊万杰琳开始摇响厨房炉子的摇灰器，这才从对火焰出神的凝视里惊醒。再不想迟到的话，就得赶紧撤回楼上去。他多么憎恶自己这辈子给时钟当的奴——那无处不在、贴身缠随的否定者，跟每一股自发的冲动作对。“正是时钟在对生命说‘不’。”他一边爬地下室的楼梯一边想。他匆匆上楼，穿好衣裳，开始刮脸。
 
 这道最后的工序进行到一半，他听见身后进来一双慢吞吞、软乎乎的小脚步，越过镜子里自己那张涂满皂沫的脸，他看见斯蒂芬进来了。小男孩没察觉有人在看，正心不在焉地望着窗外积雪的枫树枝。那张圆乎乎的娃娃脸上的神情，让他父亲又是大吃一惊，又是大感兴趣，索性停下了刮脸，剃刀悬在半空，隔着那面镜子影影绰绰地端详小儿子。斯蒂芬一脸*渴盼*！没错，真是渴盼！又渴盼又恳求！他的下嘴唇不是正微微发颤，仿佛要……
 
@@ -118,15 +118,15 @@ The tone was reasonable. The logic unanswerable. But unlike Henry, Stephen did n
 ===Chinese===
 斯蒂芬逮个正着——父亲的目光正落在他身上，他吓了一跳：竟被一个背对着自己的人看见了。
 
-「嘿，斯蒂维（Stevie），」父亲用招引的语气说，「老头子我今天怎么样啊？」
+“嘿，斯蒂维（Stevie），”父亲用招引的语气说，“老伙计今天怎么样啊？”
 
-没错，斯蒂芬的下嘴唇*就是*在发颤！这会儿他凑近前来，站定，仰起头恳切地端详父亲那张涂满皂沫的脸。「爸爸，跟你说，」他开了口，「你认得我的泰迪熊（Teddy-bear）吧——你知道它是怎么……」
+没错，斯蒂芬的下嘴唇*就是*在发颤！这会儿他凑近前来，站定，仰起头恳切地端详父亲那张涂满皂沫的脸。“爸爸，跟你说，”他开了口，“你认得我的泰迪熊（Teddy-bear）吧——你知道它是怎么……”
 
-楼下传来一个清晰而克制的声音，不动声色地通报：「莱斯特，再过十二分钟就该出门了。」接着又训斥道：「斯蒂芬，早上爸爸赶成那样，你*不许*去烦他。要么这就回床上去待着保暖，要么立刻穿衣服。穿着睡衣晃来晃去要着凉的。」
+楼下传来一个清晰而克制的声音，不动声色地通报：“莱斯特，再过十二分钟就该出门了。”接着又训斥道：“斯蒂芬，早上爸爸赶成那样，你*不许*去烦他。要么这就回床上去待着保暖，要么立刻穿衣服。穿着睡衣晃来晃去要着凉的。”
 
-这语气是有道理的。这逻辑无可辩驳。可斯蒂芬不像亨利（Henry），并没有在这道理和逻辑底下缩成一小团。母亲的声音刚一响，他平日那张方下巴、好斗的小面具已经罩上脸来。「等我自个儿准备好了喽，我就会穿衣裳的啦！」他大声宣布，一副好战的腔调——一夜酣睡让他养足了精神，随时准备挑起争端，大干一仗。
+这语气是有道理的。这逻辑无可辩驳。可斯蒂芬不像亨利（Henry），并没有在这道理和逻辑底下缩成一小团。母亲的声音刚一响，他平日那张方下巴、好斗的小面具已经罩上脸来。“等我自个儿准备好了喽，我就会穿衣裳的啦！”他大声宣布，一副好战的腔调——一夜酣睡让他养足了精神，随时准备挑起争端，大干一仗。
 
-「*斯蒂芬!*」楼下传来一声不祥的断喝。斯蒂芬故意慢条斯理地踱回卧室去，脸上阴沉沉、怒冲冲。妈妈夜里又把泰迪从他身边偷走了。
+“*斯蒂芬！*”楼下传来一声不祥的断喝。斯蒂芬故意慢条斯理地踱回卧室去，脸上阴沉沉、怒冲冲。妈妈夜里又把泰迪从他身边偷走了。
 
 ===Original===
 Lester finished shaving in three or four swipes of his razor, put on his collar at top speed and tied his necktie as he ran downstairs, cursing the clock and all its works under his breath. Stephen had been on the point of *saying* something to him, something human, Stephen who never asked a question or made an advance towards anyone, Stephen who lived in a state of moral siege, making sorties from his stronghold only to harry the enemy. And the accursed matter of punctuality had once more frozen out a human relationship. He never had *time* to know his children, to stalk and catch that exquisitely elusive bird-of-paradise, their confidence. Lester had long ago given up any hope of having time enough to do other things that seemed worth while, to read the books he liked, to meditate, to try to understand anything. But it did seem that in the matter of his own children.﻿ ﻿…
@@ -138,9 +138,9 @@ Lester finished shaving in three or four swipes of his razor, put on his collar 
 ===Chinese===
 莱斯特三四个来回就刮完了脸，飞快扣上领子，一边往楼下跑一边系领带，嘴里低声咒骂着时钟和它的一切作为。斯蒂芬刚才差一点就要对他*开口*了，说一句人话——这个从不向任何人发问、从不向任何人主动示好的斯蒂芬，这个活在道德围城里的斯蒂芬，只从他的堡垒里出兵，为的是袭扰敌人。而这该死的守时问题，又活活冻死了一段人的情谊。他从来*没有时间*了解他的孩子们，去潜近、去捕捉那只妙不可言、无影无踪的极乐鸟——他们的信任。至于腾出足够的时间去做别的似乎值得做的事——读他喜欢的书，冥想，试着弄懂点什么——莱斯特早就断了这个念想。可是在自己孩子这件事上，他总觉得……
 
-「我寻思你今早用不着套鞋，莱斯特，就没拿出来。不过你要是觉得还是穿上好……」
+“我寻思你今早用不着套鞋，莱斯特，就没拿出来。不过你要是觉得还是穿上好……”
 
-「哦，不用，不用，亲爱的，我不穿。反正我讨厌那玩意儿。」
+“哦，不用，不用，亲爱的，我不穿。反正我讨厌那玩意儿。”
 
 ===Original===
 His breakfast, perfectly cooked and served, steamed on the white tablecloth. What a wonder of competence Eva was! Only it was a pity she let the children get on her nerves so. Lester never doubted that his wife loved her children with all the passion of her fiery heart, but there were times when it occurred to him that she did not like them very well﻿—not for long at a time, anyhow. But, like everything else, that was probably his fault, because she had all the drudgery of the care of them, because she never had a rest from them, because he had not been able to make money enough. Everything came back to that.
@@ -166,11 +166,11 @@ He snatched his watch, relentless inquisitor, from the table beside his plate, t
 Gee! it wasn’t likely he would forget them, with that hideous demon of dull discomfort getting to work the instant he swallowed food.
 
 ===Chinese===
-「你的手套在这儿。」妻子说着，把手套递给他，「指头上有个洞。我刚补好了。」
+“你的手套在这儿。”妻子说着，把手套递给他，“指头上有个洞。我刚补好了。”
 
-「哦，真是太好了，伊薇（Evie）。」莱斯特说着吻了吻她的脸颊，随即感到又一吨永远偿不清的亏欠压上了他的双肩。他觉出双肩在重压下软软地弯下去，像一间过热屋子里的蜡烛。
+“哦，真是太好了，伊薇（Evie）。”莱斯特说着吻了吻她的脸颊，随即感到又一吨永远偿不清的亏欠压上了他的双肩。他觉出双肩在重压下软软地弯下去，像一间过热屋子里的蜡烛。
 
-「别忘拿你的苏打薄荷片。」伊万杰琳说。
+“别忘拿你的苏打薄荷片。”伊万杰琳说。
 
 嗐！他才不会忘呢——那头钝痛不适的可怕恶魔，只要他一咽下食物就立刻开工。
 
@@ -184,7 +184,7 @@ He saw Eva start up the stairs and, knowing that she was going to have it out wi
 ===Chinese===
 亨利和海伦（Helen）衣裳穿了一半，匆匆跑下楼来，赶在他出门一整天之前见他一面。他心里对这两个孩子涌起无限爱怜——爱怜他们敏感娇嫩的脸、罩着阴翳的眼睛、瘦小身躯瑟瑟缩缩的姿态。
 
-「再见，爸爸。」他们说，仰起甜甜的小嘴凑过来亲他。可怜的孩子们！他有什么权利把存在的诅咒传给别的人——传给这些太敏感、太孱弱、除了劫数便体味不出人生别样滋味的人。他吻他们的时候想说一句「再见了，小家伙们」，可这句话就是过不了他喉咙里那个结。
+“再见，爸爸。”他们说，仰起甜甜的小嘴凑过来亲他。可怜的孩子们！他有什么权利把存在的诅咒传给别的人——传给这些太敏感、太孱弱、除了劫数便体味不出人生别样滋味的人。他吻他们的时候想说一句“再见了，小家伙们”，可这句话就是过不了他喉咙里那个结。
 
 他看见伊娃上楼去了，知道她要去跟斯蒂芬算总账，便把帽子往头上一扣，撒腿跑了。可还是不够快。他逃下门廊台阶时，听见一声好斗的怒吼。海伦和亨利这下能伴着一段热闹的曲子吃早饭了！紧接着又是一声尖叫，调门更高，火气更大。该死，活见鬼！那孩子受的待遇里一定有什么不对头，才把他的日子弄成一场永不停歇的战争。可他父亲想插手也插不上，就跟被五花大绑、堵上了嘴一样。
 
@@ -208,9 +208,9 @@ He had hated the slow regime of the sick, small-minded old man, but he hated sti
 Lester did not so much mind the way this subtly injected poison ate into the fibers of childless women. They might, for all he cared, let their insane hankering for a cloak with the “new sleeves” force them to put blood-money into buying it, and allow their drugged desire for such imbecile things to wall them in from the bright world of impersonal lasting satisfactions. They hurt nobody but themselves. If the Jerome Willings of the world were smart enough to make fools of them, so much the worse for them. Although the spectacle was hardly an enlivening one for a dyspeptic man forced to pass his life in contact with it.
 
 ===Chinese===
-他恨过那个病歪歪、心眼儿小的老头儿的迟缓统治，但他更恨这个丝毫也不迟缓的新统治。杰罗姆·威灵正以充沛的干劲和魄力实现他的理想，莱斯特恨的恰恰就是这股干劲和魄力，因为他恨那些理想。莱斯特自觉看得透那些理想是什么，看得透那些对雇员的『打气』训话背后藏着什么。在杰罗姆·威灵看来，当个好商人，就是像猎人潜近毫无防备的猎物那样，潜近本地区的女人们，摸清怎样打她们个措手不及，怎样为自己的目的去利用她们身上那个早已被夸张得可悲的弱点——爱买东西。在莱斯特看来，杰罗姆·威灵的商业理想，是揪住人类一种低等的本能——对物质占有的欲望——喂养它，煽动它，刺激它，直到它膨胀成一场举世同染的偏执狂。一座城市塞满了女人，她们的日常营生就是买东西，买东西，买更多的东西（不用说，买的是杰罗姆·威灵要卖的东西）：这就是杰罗姆·威灵心目中的好买卖。为了实现这幅图景，他兴高采烈、劲头十足地使出他那发达人格的全部可观力量。莱斯特·纳普，这个勉被容留的小职员，正谦卑地疾走在街上，赶去干他那点苦差事——他望着那种人生目标，就像半小时前望着煤火那惨烈不祥的能量一样。
+他恨过那个病歪歪、心眼儿小的老头儿的迟缓统治，但他更恨这个丝毫也不迟缓的新统治。杰罗姆·威灵正以充沛的干劲和魄力实现他的理想，莱斯特恨的恰恰就是这股干劲和魄力，因为他恨那些理想。莱斯特自觉看得透那些理想是什么，看得透那些对雇员的‘打气’训话背后藏着什么。在杰罗姆·威灵看来，当个好商人，就是像猎人潜近毫无防备的猎物那样，潜近本地区的女人们，摸清怎样打她们个措手不及，怎样为自己的目的去利用她们身上那个早已被夸张得可悲的弱点——爱买东西。在莱斯特看来，杰罗姆·威灵的商业理想，是揪住人类一种低等的本能——对物质占有的欲望——喂养它，煽动它，刺激它，直到它膨胀成一场举世同染的偏执狂。一座城市塞满了女人，她们的日常营生就是买东西，买东西，买更多的东西（不用说，买的是杰罗姆·威灵要卖的东西）：这就是杰罗姆·威灵心目中的好买卖。为了实现这幅图景，他兴高采烈、劲头十足地使出他那发达人格的全部可观力量。莱斯特·纳普，这个勉被容留的小职员，正谦卑地疾走在街上，赶去干他那点苦差事——他望着那种人生目标，就像半小时前望着煤火那惨烈不祥的能量一样。
 
-这毒汁暗中注入，啃噬着无儿无女的女人们的心，莱斯特倒不怎么在意这个。随她们的便——为了一件『新式袖子』的外套，由着疯狂的馋劲儿驱使，把血本填进去买它；由着被下了麻药的欲望，拿这类蠢货把自己圈起来，隔绝了那个光明的、无关私己而能持久满足的世界——他半点也不在乎。她们伤不到别人，只伤自己。世界上的杰罗姆·威灵们既然精明得能拿她们当傻子耍，那就更怨不得别人。只是这景象，落在一个被迫终日与之打交道的消化不良患者眼里，实在算不上提神。
+这毒汁暗中注入，啃噬着无儿无女的女人们的心，莱斯特倒不怎么在意这个。随她们的便——为了一件‘新式袖子’的外套，由着疯狂的馋劲儿驱使，把血本填进去买它；由着被下了麻药的欲望，拿这类蠢货把自己圈起来，隔绝了那个光明的、无关私己而能持久满足的世界——他半点也不在乎。她们伤不到别人，只伤自己。世界上的杰罗姆·威灵们既然精明得能拿她们当傻子耍，那就更怨不得别人。只是这景象，落在一个被迫终日与之打交道的消化不良患者眼里，实在算不上提神。
 
 ===Original===
 But what sickened Lester was the unscrupulous exploitation of the homemaking necessity, the adroit perversion of the homemaking instinct. Jerome Willing wanted to make it appear, hammering in the idea with all the ingenious variations of his advertising copy, that homemaking had its beginning and end in good furniture, fine table linen, expensive rugs.﻿ ﻿… God! how about keeping alive some intellectual or spiritual passion in the home? How about the children? Did anybody suggest to women that they give to understanding their children a tenth part of the time and real intelligence and real purposefulness they put into getting the right clothes for them? A tenth? A hundredth! The living, miraculous, infinitely fragile fabric of the little human souls they lived with﻿—did they treat that with the care and deft-handed patience they gave to their filet-ornamented table linen? No, they wrung it out hard and hung it up to dry as they did their dishcloths.
@@ -220,7 +220,7 @@ And of course what Jerome Willing wanted of every employee was to join with all 
 ===Chinese===
 真正让莱斯特作呕的，是对持家之需的肆无忌惮的盘剥，是对持家本能的巧妙的歪曲。杰罗姆·威灵要用尽广告文案的百般巧变，把这个观念敲进人脑子里：持家之道，从起头到收尾，全在好家具、细桌布、贵地毯……天哪！那家里头总该养活点儿智识的或心灵的热情吧？孩子呢？可有人向女人们提过一句，请她们把给孩子们挑对衣裳所下的那份工夫、那份真聪明、那份真用心，分出十分之一来，用在了解孩子们身上？十分之一？百分之一也没有！那活的、神迹般的、无限纤弱的织物——她们朝夕共处的那些小小的人的灵魂——她们可曾拿对待镂花桌布的那份细致、那双巧手的耐心来对待它？没有，她们只把它狠狠拧干，像拧洗碗布一样挂起来晾着。
 
-当然，杰罗姆·威灵对每个雇员的要求，就是全心全意加入这场大阴谋，把女人们逼得更加身不由己地沦为物件的奴隶。谁要是能哄得一个可怜的女人，多买下一件她做梦也没想到要买的东西，谁就是新政权里的英雄！杰罗姆·威灵嘴上讲的「做出成绩」，就是这个意思。做出什么成绩？总不是做出好人来！那是谁也最不该多想的事。至于设法从孩子们身上，引出那或许藏在稚嫩之下的灵魂的伟大……
+当然，杰罗姆·威灵对每个雇员的要求，就是全心全意加入这场大阴谋，把女人们逼得更加身不由己地沦为物件的奴隶。谁要是能哄得一个可怜的女人，多买下一件她做梦也没想到要买的东西，谁就是新政权里的英雄！杰罗姆·威灵嘴上讲的“做出成绩”，就是这个意思。做出什么成绩？总不是做出好人来！那是谁也最不该多想的事。至于设法从孩子们身上，引出那或许藏在稚嫩之下的灵魂的伟大……
 
 ===Original===
 “You’re late again, Mr. Knapp,” said Harvey Bronson’s voice, rejoicing in the accusation.
@@ -236,13 +236,13 @@ And even the bitter way he phrased his surrender﻿—yes, he knew that everybod
 He bent his long, lean, sallow face over the desk, looking disdainful and bad-tempered as he always did when he was especially wretched and unhappy.
 
 ===Chinese===
-「你又迟到了，纳普先生。」哈维·布朗森（Harvey Bronson）的声音说着，话音里透着幸灾乐祸。
+“你又迟到了，纳普先生。”哈维·布朗森（Harvey Bronson）的声音说着，话音里透着幸灾乐祸。
 
 莱斯特·纳普先用一个吃惊的神经质抽搐，再用一个疲惫的点头，认领了他那三分钟的罪。他那一整套鼓胀起来的思绪整个塌了下去，湿塌塌堆作一团，照例一钱不值。他挂好大衣和帽子，在那张老高凳上坐下。他是个没用的东西；毛病就出在这儿——全部的毛病就出在这儿。他压根儿一无是处——干什么都不成。随便哪个人都比他强，他还有什么权利批评任何人！他是个在买卖场上混不出名堂的男人，一个连按时上班都做不到的男人。他方才准是呆立在门外人行道上，不知道自己身在何处，沉浸在那份滚烫的、对童年的同情里。可是九点钟不是对任何东西动同情心的时辰。九点钟是神圣的，理应奉献给顾客账单卡片目录的整理。
 
 他体内那只带尖刺的球又是一阵翻搅，撕扯着他的五脏六腑。老天，这消化不良能叫人对生活腻烦到什么地步！它把你的心气儿整个掏空，让你像拉肢刑架上的人，控诉你的人说什么你都肯认。他就这样认下了众人心照不宣的指控：毛病全在他，在他的软弱，在他虚弱的元气，在他对自己置身其间的世界秩序那无用的厌恶，在他不像个男子汉、没能掐住别人的喉咙、逼出他一家人所需的一切。
 
-对童年的同情，呸！他要对亲生儿女有半点真同情，就该千方百计多弄点钱给他们。做父亲的若不为这个，还为的什么？他要是『男人中的男人』，就会照别的男子汉那样做：动脑子逼着别的孩子的母亲们在物质占有上花不该花的钱，好让自己手里攥上那笔钱，给自己的孩子添置更多的物质占有。
+对童年的同情，呸！他要对亲生儿女有半点真同情，就该千方百计多弄点钱给他们。做父亲的若不为这个，还为的什么？他要是‘男人中的男人’，就会照别的男子汉那样做：动脑子逼着别的孩子的母亲们在物质占有上花不该花的钱，好让自己手里攥上那笔钱，给自己的孩子添置更多的物质占有。
 
 就连他这番把投降说得咬牙切齿的腔调——是啊，他知道人人都会说，这是一个软弱的男人吃不到葡萄说葡萄酸，骂他自己没本事弄到手的东西。他们说得对。就是这么回事。
 
@@ -256,7 +256,7 @@ Presently, as often happened to Lester, a lovely thing bloomed there, silent, un
 And then there glowed before him the glory of the words, the breathtaking upward lift of the first one, the sonorous cadences of the lines that followed, the majestic march of the end.
 
 ===Chinese===
-哈维·布朗森瞟了他一眼，心想：「身边搁着这么个酸柠檬！他瞅一眼，牛奶都得瞅酸了！」
+哈维·布朗森瞟了他一眼，心想：“身边搁着这么个酸柠檬！他瞅一眼，牛奶都得瞅酸了！”
 
 不多时，一桩常落在莱斯特身上的美事发生了：一件美的东西在那里开了花，无声无息，无人看见。穿过办公室里打字机疯疯癫癫、全无节律的嗒嗒声，穿过没完没了的账单上没完没了的条目，他听见它来了，仿佛来自极远的地方，踏着发光的脚步。起初只是节律，神性的、井然有序的节律，把他周遭那片愚蠢的混乱驱得四散奔逃。
 
@@ -281,7 +281,7 @@ And then there glowed before him the glory of the words, the breathtaking upward
  The army of unalterable law.”
 
 ===Chinese===
-> 「他翱翔过更辽阔的天域，天域刺痛他的伤疤，
+> “他翱翔过更辽阔的天域，天域刺痛他的伤疤，
 
 > 令他记起昔年对敬畏的反叛，
 
@@ -291,7 +291,7 @@ And then there glowed before him the glory of the words, the breathtaking upward
 
 > 沿着亘古的轨道，一列接一列行军，
 
-> 那是不可更改之律的大军。」
+> 那是不可更易之法则的大军。”
 
 ===Original===
 Lester Knapp’s heart swelled, shone bright, escaped out of its misery, felt itself one with the greatness of the whole.
@@ -303,7 +303,7 @@ The weighty, iron clang of the one-syllabled word at the end gave him a sensatio
 ===Chinese===
 莱斯特·纳普的心鼓胀起来，亮堂起来，逃出了它的苦楚，只觉自己与整体的伟大融为一体。
 
-那些诗句在他耳边自顾自地唱个不停……「……他凝望，而后沉落。」「……一列接一列行军。」「不可更改之律的大军。」
+那些诗句在他耳边自顾自地唱个不停……“……他凝望，而后沉落。”“……一列接一列行军。”“不可更易之法则的大军。”
 
 结尾那个词沉甸甸、铁一般的铿锵一响——只一个音节——给了他一种感觉：冥冥之中某处，有一股终极的力量。他倚着那股力量，长长地、畅快地吸了一口气。
 
@@ -317,10 +317,8 @@ But in spite of himself, his lips were curved in a sweet, happy smile.
 
 可是不由自主地，他的嘴唇还是弯出一抹甜甜的、幸福的微笑。
 
----
-
 ===Original===
 Harvey Bronson glanced at him and felt irritated and aggrieved by his expression. “What call has a dead loss like Lester Knapp got to be looking so doggone satisfied with himself!” he thought.
 
 ===Chinese===
-哈维·布朗森又瞟了他一眼，他脸上的神情让布朗森又来气又憋屈。「莱斯特·纳普这么个不折不扣的废物，凭什么摆出这么一副心满意足的德行！」他想。
+哈维·布朗森又瞟了他一眼，他脸上的神情让布朗森又来气又憋屈。“莱斯特·纳普这么个不折不扣的废物，凭什么摆出这么一副心满意足的德行！”他想。

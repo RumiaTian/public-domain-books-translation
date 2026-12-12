@@ -1,4 +1,4 @@
-## XI The Happy Paterfamilias / 十一 幸福的家长
+## XI The Happy Paterfamilias / XI 幸福的家长
 
 ===Original===
 Some fifteen minutes later he sent once more for Sergeant Ormsby.
@@ -278,9 +278,9 @@ French was more than ever worried as he returned to the Yard. Almost in despair 
 
 「那么，先生，」弗伦奇微笑着说，「您什么也不知道，这事情不就了结了吗？」随后他说出了自己真正的来意。「不过，有一样毫不碍事的消息，您或许可以告诉我。就是韦兰先生在会员中有哪些特别的朋友，或者说，他都固定跟谁打球。这算不得泄露什么，因为您想必看得出，我单靠观察自己也能查出来。」
 
-阿伦答话时明显松了口气。他很乐意帮探长的忙，可是并没有这样的人。韦兰先生的牌友不拘一格，谁有空他便跟谁打，并不专跟哪一位。
+阿伦答话时明显松了口气。他很乐意帮探长的忙，可是并没有这样的人。韦兰先生的球友不拘一格，谁有空他便跟谁打，并不专跟哪一位。
 
-回苏格兰场的路上，弗伦奇比先前更加发愁了。他近乎绝望地加倍卖力：派了几个人盯住韦兰的住宅，又另派了几个人趁他打球和其他闲暇时跟踪他，却全都毫无结果。日子一天天过去，他查明没有一个人去过那间修车行或那间事务所，韦兰除那四个售票姑娘之外，同任何人都毫无定期的接触，他急得几乎生起病来。平日那份乐天的劲头、那份和气圆滑、那份对下属的和颜悦色，都不见了踪影。「肥皂乔」又肥皂不起来了。
+回苏格兰场的路上，弗伦奇比先前更加发愁了。他近乎绝望地加倍卖力：派了几个人盯住韦兰的住宅，又另派了几个人趁他打球和其他闲暇时跟踪他，却全都毫无结果。日子一天天过去，他查明没有一个人去过那间汽车房或那间事务所，韦兰除那四个售票姑娘之外，同任何人都毫无定期的接触，他急得几乎生起病来。平日那份乐天的劲头、那份和气圆滑、那份对下属的和颜悦色，都不见了踪影。「肥皂乔」又肥皂不起来了。
 
 ===Original===
 And then quite suddenly, as he lay one night racking his brains over the problem, an explanation of the whole business shot into his mind. Tremulously he considered the idea, and the more he thought over it the more certain he grew that he was right.

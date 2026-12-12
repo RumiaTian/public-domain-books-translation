@@ -10,8 +10,6 @@
 > 「你们当然也查过 D——的文件，翻过藏书室的书？」
 > 「当然；每个包裹我们都拆了；不仅每本书都打开，而且每一卷的每一页都翻过。……」（译注：爱伦·坡《失窃的信》。）
 
----
-
 ===Original===
 Three hours later, Sid and I plumped down on the couch nearest the kitchen, though too tired to want to eat for a while yet. A tighter search than I could ever have cooked up had shown that the Maintainer was not in the Place.
 
@@ -34,15 +32,13 @@ Anyway, I said to myself, “Greta, if this is Introversion, I want no part of i
 
 它不靠电线、无线电或任何那类复杂玩意儿工作。它就是挂进本地的时空里。
 
-听人讲过，它内部的工作部分由坚韧无比、坚硬无比的巨型分子构成，每一个本身 practically 就是一座马甲口袋里的宇宙。外面看，它像一台手提收音机，多几个旋钮，带些指示灯、开关、耳机插孔，还有一堆别的感觉性小零碎。
+听人讲过，它内部的工作部分由坚韧无比、坚硬无比的巨型分子构成，每一个本身几乎就是一座马甲口袋里的宇宙。外面看，它像一台手提收音机，多几个旋钮，带些指示灯、开关、耳机插孔，还有一堆别的感觉性小零碎。
 
 可维持器没了，虚空却还没合围上来。到这会儿，我已经累瘫了，合不上合不上都懒得计较。
 
 有一件事板上钉钉：维持器是在被偷走之前就被拨到了内闭档，要么就是它的消失自动造成了内闭，随你挑哪样，因为我们确确实实被内闭了——现实攥住我的念头，像顶顶讨厌的严师铁腕，我不用试也知道，酒泡不软它；一丝变更之风都没有，闷得人窒息；虚空的灰又那么深地钻进我脑袋里，以至于我想我隐约摸到了科学小子们给我讲解时的意思：场所是物质与心灵的一种交织——有位管它叫「巨型单子」（Giant Monad）的。
 
 总之，我对自己说：「格蕾塔，如果这就是内闭，我可不领教。被从宇宙上砍断漂走，还心知肚明，这滋味不好受。论孤独，太平洋正中的一条救生艇、星系之间的一艘星舰，都还排不上号。」
-
----
 
 ===Original===
 I asked myself why the Spiders had ever equipped Maintainers with Introversion switches anyway, when we couldn’t drill with them and weren’t supposed to use them except in an emergency so tight that it was either Introvert or surrender to the Snakes, and for the first time the obvious explanation came to me:
@@ -85,8 +81,6 @@ I edged a little closer to Sid and sort of squunched under his shoulder and rubb
 「哎呀，我为什么要送洗？」他茫然地问，我想他不是逗我。时间旅行者最后才弄明白的事，就是自己身上有没有味儿。随后他的脸阴下来，样子像是想缩到我肩膀底下来了。「不过说真的，小甜心，你这片林子，比舍伍德森林还多出好几棵树呢。」
 
 「可不是嘛。」我附和着，心里琢磨他那个眼神。他现在不该对我的姑娘气感兴趣。我知道自己一副狼狈相，可搜查当中他一直跟我贴得挺近，这种事说不准。随后我想起来，布鲁斯挨个问立场时，他是另一个没表态的人，这多半硌了他的男性自尊。我倒不——我还感激维持器把我从那一关里捞了出来呢，不管它把我们全体拖进了什么别的境地。那已经是上辈子的事了。
-
----
 
 ===Original===
 We’d all jumped to the conclusion that the two Ghostgirls had run away with the Maintainer, I don’t know where or why, but it looked so much that way. Maud had started yipping about how she’d never trusted Ghosts and always known that some day they’d start doing things on their own, and Kaby had got it firmly fixed in her head, right between the horns, that Phryne, being a Greek, was the ringleader and was going to wreak havoc on us all.
@@ -138,8 +132,6 @@ We figured that Phryne and the Countess had faded at the same time as the other 
 
 「然也，且待须臾。」我用同款古腔接了他一句。
 
----
-
 ===Original===
 Somebody must have got a door and walked out with the thing. It certainly wasn’t in the Place. The hunt had been a lulu. Something the size of a portable typewriter is not easy to hide and we had been inside everything from Beau’s piano to the renewer link of the Refresher.
 
@@ -171,8 +163,6 @@ Except for some trick hiding places, that left the Void, and things don’t vani
 其余全查完之后，马克坚持要攻坚地板。博和西德都试着向他解释：这场所是单面的，地板底下什么都没有，绝对什么都没有；只要你往下钻进四分之一英寸，它就变得比罩在外面的钻石硬得多——那正是虚空的固态等价物。可马克是个死脑筋（跟所有罗马人一样，西德私下跟我说的），折断了四根加强钻石钻头才罢休。
 
 除掉几处机关藏点，剩下的就只有虚空了，而朝虚空扔东西它们不会消失——只会半熔半冻地钉在那儿，除非你捞得回来。盥洗区背后、约莫齐眼的高度，嵌着三颗金星椰子，是一位赫梯大力士在一场大型混战里扔的。我尽量不看它们，因为它们太像巫婆头，看得我发毛。场所紧贴虚空的那些部分有着古怪的空间属性，手术区有件装置就利用了它，利用的方式让我起更大的鸡皮疙瘩，不过这跑题了。
-
----
 
 ===Original===
 During the hunt, Kaby and Erich had used their Callers as direction finders to point out the Maintainer, just as they’re used in the cosmos to locate the Door—and sometimes in the Big Places, people tell me. But the Callers only went wild—like a compass needle whirling around without stopping—and nobody knew what that meant.

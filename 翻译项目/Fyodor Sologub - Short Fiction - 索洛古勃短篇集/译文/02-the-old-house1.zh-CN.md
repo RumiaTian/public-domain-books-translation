@@ -5,13 +5,7 @@
 
 ===Chinese===
 
-（老屋）
-
 ### I / 一
-
-### I /
-
-### I / 
 ===Original===
 
 It was an old, large, one-storied house, with a mezzanine. It stood in a village, eleven versts from a railway station, and about fifty versts from the district town. The garden which surrounded the house seemed lost in drowsiness, while beyond it stretched vistas and vistas of inexpressibly dull, infinitely depressing fields.
@@ -557,7 +551,7 @@ She receives no answer, for there is no one to reply. Out of doors all is desert
 
 格拉莎走了。她赶到游廊的楼梯口。
 
-这里有一只拴在廊柱上的陶罐洗手器，她匆匆把脸和手浸进隔夜剩的水里，又洗了一回。她把水远远泼出去，泼在绿草上，泼在灰紫色的木板梯上，泼在自己脚上——那双脚让清晨的凉意和菜园里湿草的温柔一触，浸得通红。她为自己快活地笑——因为她是个年轻健康的姑娘；因为清晨的凉爽用一阵阵清凉的抚拍，爱抚着她那矫健灵快的身子；还因为不远处，村里有一个活泼俊俏的小伙子，同她一路人，殷勤她，她也满心欢喜他。诚然，她娘为这事骂她，因为那小伙子穷。可格拉莎在乎什么？老话说得好：
+这里有一只拴在廊柱上的陶罐洗手器，她匆匆把脸和手浸进隔夜剩的水里，又洗了一回。她把水远远泼出去，泼在绿草上，泼在灰紫色的木板梯上，泼在自己脚上——那双脚让清晨的凉意和菜园里湿草的温柔一触，浸得通红。她为自己快活地笑——因为她是个年轻健康的姑娘；因为清晨的凉爽用一阵阵清凉的抚拍，爱抚着她那矫健灵快的身子；还因为不远处，村里有一个活泼俊俏的小伙子，同她一路人，对她殷勤，她也满心欢喜他。诚然，她娘为这事骂她，因为那小伙子穷。可格拉莎在乎什么？老话说得好：
 
 > 「没有面包愁煞人，
 
@@ -697,7 +691,7 @@ Stepanida, without moving, answers languidly and indifferently:
 
 「早晨好，*好太太*。今儿早上可真好。托上帝的福，多暖和呀！您也起得早，*好太太*！」
 
-她的话真如搀了蜜，上头清甜的空气里，一只毛茸茸的早起的蜜蜂悬着，嗡嗡地响，在初日温柔的、流水似的清光里，颤巍巍地金光闪闪。斯捷潘尼达又不作声了，低头去弄茶炊；那只着了魔醒了的蜜蜂飞走了，嗡嗡声隔着栅栏越去越远，越听越轻。
+她的话真如搀了蜜，上头清甜的空气里，一只毛茸茸的早起的蜜蜂悬着，嗡嗡地响，在初日温柔的、流水似的清光里，颤巍巍地金光闪闪。斯捷潘尼达又不作声了，低头去弄茶炊；那只扫了兴的蜜蜂飞走了，嗡嗡声隔着栅栏越去越远，越听越轻。
 
 呛人的焦油味熏得埃列娜·基里洛夫娜皱眉。她说：
 
@@ -946,7 +940,7 @@ Her pale face still seems to be young and handsome. She is slender, like her mot
 
 她不耐烦地看着格拉莎放下手里的东西。
 
-每天的这套仪式很快走完。索菲娅·亚历山德罗夫娜自己穿衣，格拉莎只替她拔靴子，在背后替她扣好裙子的搭钩。
+每天的这套仪式很快走完。索菲娅·亚历山德罗夫娜自己穿衣，格拉莎只替她穿靴子，在背后替她扣好裙子的搭钩。
 
 不多时，索菲娅·亚历山德罗夫娜便收拾停当。她朝镜子里投去短促而茫然的一瞥。
 
@@ -1210,20 +1204,13 @@ Sofia Alexandrovna’s eyes are widely dilated; dull, there is terror in them, a
 
 「主啊，安息你的众仆人的灵魂！赐他们永生吧！」
 
-随后索菲娅·亚历山德罗夫娜绝望地噰出来：
+随后索菲娅·亚历山德罗夫娜绝望地喊出来：
 
 「哦鲍里亚，鲍里亚，我的鲍里亚！」
 
 她的脸白得像那暗浊而富弹性的皮肤底下，一滴血也不剩了。
 
 她抽搐地绞着双手，惊恐地看看埃列娜·基里洛夫娜，又看看女儿。埃列娜·基里洛夫娜把脸偏开，望着老保姆，责备地摇头，眼里浮起几颗稀疏的泪，像傍晚初凝的露珠。
-
-===Original===
-
-She resumes her place, looks out of her sad eyes at the white Aphrodite and the red roses at the goddess’s feet, and is silent. Her face is white and rigid, her lips are red and tightly set; there is a suggestion of latent madness in the still lustre of her eyes.
-Before the image of eternal beauty, before the fragrance of the short-lived, exultant roses, she is hardening as it were into an image of the eternal grief of a disconsolate mother.
-
-===Chinese===
 
 娜塔莎定定地看着母亲，苍白发颤的嘴唇说：
 
@@ -1240,6 +1227,13 @@ Before the image of eternal beauty, before the fragrance of the short-lived, exu
 索菲娅·亚历山德罗夫娜的眼睛睁得大大的；目光发直，里面是恐怖，深深的瞳仁在幽暗里烧着一种无知无觉的光。她望着娜塔莎的眼睛，几乎无声地重复：
 
 「绞死了！」
+
+===Original===
+
+She resumes her place, looks out of her sad eyes at the white Aphrodite and the red roses at the goddess’s feet, and is silent. Her face is white and rigid, her lips are red and tightly set; there is a suggestion of latent madness in the still lustre of her eyes.
+Before the image of eternal beauty, before the fragrance of the short-lived, exultant roses, she is hardening as it were into an image of the eternal grief of a disconsolate mother.
+
+===Chinese===
 
 她回到座位上，用那双悲愁的眼睛望望白色的阿佛罗狄忒、望望女神脚下的红玫瑰，不出声了。她的脸又白又硬，嘴唇红红地紧抿；她眼睛那静止的光泽里，透着一丝潜藏的疯。
 
@@ -1302,17 +1296,17 @@ The moon, very slowly, almost stealthily, is rising higher in the pale blue dome
 
 树林中了月咒，立着期待，缥缈，无言。它那缓慢而确实的阅历，它那锻造欲望的秘密，人不懂，也够不着。
 
-===Original===
-
-The thin particles of dew scattered over the cold grasses vanish﻿—the white nocturnal haze drinks them greedily. The air is oppressively sweet. On the edge of the glade a number of slender, erect, white-limbed birches emerge out of the mist; they are still asleep, and as innocent as their girl companions who rest beneath them in their green-white dresses.
-
-===Chinese===
-
 人们把反抗、把青春的言语和笑声带进这月光的寂静里；可叫月光之谜降服了，他们忽然都静下来，沉思起来。
 
 林中那片空地，中了月亮清冷绿光的咒，显得很白。空地边上卧着树影；影影绰绰，神秘地不动。
 
 月亮很慢很慢地、几乎是偷偷地，在淡蓝的穹顶里升高。圆圆的，冷冷的，半浸在乳白的雾里，像隔一层薄纱，她以漠然的目光拨开沉睡树木缥缈沉默的树梢，用她白色眼睛那不动、探询的一瞥，俯视着空地。
+
+===Original===
+
+The thin particles of dew scattered over the cold grasses vanish﻿—the white nocturnal haze drinks them greedily. The air is oppressively sweet. On the edge of the glade a number of slender, erect, white-limbed birches emerge out of the mist; they are still asleep, and as innocent as their girl companions who rest beneath them in their green-white dresses.
+
+===Chinese===
 
 散在冷草上的细小露珠隐去了——白色的夜霭贪婪地饮尽它们。空气甜得叫人窒息。空地边缘，几株纤秀挺直、白肢的桦树从雾里显出来；它们还睡着，同它们脚边绿白裙子里安眠的女伴一样无邪。
 
@@ -1345,16 +1339,6 @@ And they have gathered round him, how closely they have nestled round him, these
 
 在发光的、勾魂的雾里，一切都显得白、显得透亮，像童话一样摄人。仿佛空地上的桦树和天上的月亮，都在等着什么。
 
-===Original===
-
-The bold melody grows, gains in volume. Like an exultant prophecy ring the eloquent words:
-
-> In the International
-
-As brothers all men shall meet.
-
-===Chinese===
-
 这里是娜塔莎。这里也有娜塔莎的朋友，一位莫斯科来的女大学生，皮肤白皙，五官锋利，像一头健康的小野兽。还有鲍里亚和他的朋友，都穿着亚麻夹克，都清瘦，脸色苍白，深色的眼睛烧着火。
 
 还有另一个——一个高大壮实的身影，穿深色罩衫。他一副笃定的气派，仿佛是在场众人里最见识多、最老练、最能干的一个。
@@ -1383,7 +1367,19 @@ As brothers all men shall meet.
 
 米哈伊尔·利沃维奇唱着。他眼睛盯着地上，盯着清冷的草——在满月清朗的媚光里泛白的草。很难说清，他是不敢、还是不能直视这些姑娘小子的眼睛——这些信赖的、干净的眼睛。
 
-他们围拢了他，围得那样紧，这些心地纯净的少女；小伙子们跪在草里，追随他嘴唇的每一开合，小声跟着唱。大胆的旋律生长着，壮大着。那雄辩的词句像一则欢腾的预言般回响：
+他们围拢了他，围得那样紧，这些心地纯净的少女；小伙子们跪在草里，追随他嘴唇的每一开合，小声跟着唱。
+
+===Original===
+
+The bold melody grows, gains in volume. Like an exultant prophecy ring the eloquent words:
+
+> In the International
+
+As brothers all men shall meet.
+
+===Chinese===
+
+大胆的旋律生长着，壮大着。那雄辩的词句像一则欢腾的预言般回响：
 
 > 在国际歌里，
 
@@ -1472,6 +1468,28 @@ As brothers all men shall meet.
 
 姑娘两手交抱着膝。那姿势好看极了。她脸上忽然换了一副郑重其事的神气，透着炽热的恳求和火一样的决断。她热烈地喊：
 
+「咱们大家来唱副歌吧！米哈伊尔·利沃维奇会教咱们的。您会教我们的，米哈伊尔·利沃维奇，对不对？」
+
+「好吧。」米哈伊尔·利沃维奇以他惯有的严肃架子答。
+
+他把沉滞凝重的目光扫过那一圈挤挤挨挨、欢欣雀跃的年轻面庞。唯独他背对着空地和魔魅的月亮而坐。他那张此刻藏在阴影里的脸，显得愈发意味深长。他整副气度庄严而迫人。
+
+年轻人们的脸在月光下泛白。他们的衣裳亮得发辉。他们的嗓音清亮夺目。在他们单纯的信赖里，有一种誓言的意味。
+
+「好，咱们开始吧！」那纤细的姑娘喊道，略有些激动。
+
+米哈伊尔·利沃维奇庄严地举起一只手，开了头：
+
+「起来，被诅咒烙印的人们！」
+
+孩子们放开嗓子唱起来，把他们高亢清亮的声音，汇进米哈伊尔·利沃维奇低沉浑厚的嗓音里。他们年轻的声音燃着自由与反抗的炽烈火焰。越升越高，越过白雾，越过黑森森的树林，朝着银云和静静闪烁的星辰，朝着那神色分明的月亮，祈祷般的歌声升腾而起。
+
+白干的桦树，天穹中一动不动的乳白月亮，被孩子们膝头压倒的银白青草——一切都静着，一切都沉默着，一切都在敏锐地侧耳倾听。周围万物以一种深沉、凄恻而庄严的专注，倾听着这些发光的孩子的歌声：他们沐浴在清冷月光的澄明银辉里，双膝跪在草上，仰起的脸上双目燃烧，忠实地复诵着那个高大自持的年轻人唱出的词句——而他阴沉的脸正凝着目光，郁郁地盯着地面。他们跟着他复诵：
+
+> 在国际歌里，
+
+> 人类皆成兄弟。
+
 ===Original===
 
 The strange foreign word, un-Russian in its ring, suggests to them the lofty, holy designation of a promised land, a new land under new skies, a land in which they have faith.
@@ -1479,9 +1497,9 @@ After the hymn there is silence, a holy silence, solemn and palpable, reaching f
 
 ===Chinese===
 
-「咱们大家来学副歌吧！米哈伊尔·利沃维奇会教咱们的。您会教我们的，米哈伊尔·利沃维奇，对不对？」
+这个陌生的外来词，听起来全无俄国腔调，在他们心头唤起的却是一片应许之地的崇高圣名——新天之下的新地，一片他们深信不疑的土地。
 
-「好吧。」米哈伊尔·利沃维奇以他惯有的严肃架子答。
+颂歌过后是一片寂静，神圣的寂静，庄严而触手可及，从大地直抵苍穹。他们仿佛置身于某种尚未为人所知的新宗教的神殿里，正处在一场献祭仪式的神秘时刻。
 
 ### XXXVI / 三十六
 
@@ -1651,13 +1669,13 @@ They cross the road and again walk calmly along a narrow path. Her dress is whit
 
 「对，对。」鲍里斯说，他那双夜一样黑的眼睛里，燃着远处风暴的怒火。「咱们不该吝惜性命，要挥霍，挥霍到底——只有这样才到得了目标！」
 
+他们过了大路，又安安静静地走上窄径。她的白裙在金色波涛中间。娜塔莎伸出纤细的手，麦穗干干地沙沙作响，成熟黑麦饱满的籽粒落进她掌心。无情的苍龙把鲜活的光镞从头顶射下。
+
 ===Original===
 
 The children are walking on, conscious of their vow. They go trustingly, and they do not know that he who sends them is a traitor, and that their sacrifice is vain.
 
 ===Chinese===
-
-他们过了大路，又安安静静地走上窄径。她的白裙在金色波涛中间。娜塔莎伸出纤细的手，麦穗干干地沙沙作响，成熟黑麦饱满的籽粒落进她掌心。无情的苍龙把鲜活的光镞从头顶射下。
 
 孩子们往前走，记着自己的誓言。他们信赖地走去，却不知道派他们的人是个叛徒，不知道他们的牺牲原是枉然。
 
@@ -1732,7 +1750,7 @@ No. The beloved memories do not break the continuity of the circle, the resurrec
 
 「*真的复活了！*」
 
-可亲爱们死了，一动不动。
+可亲爱的人死了，一动不动。
 
 不。心爱的记忆打不断这个圆环，打不断其余那些记忆的复活——那些可怕的、惨痛的记忆。幻象不由自主地引向最后那几个可怕的时刻。
 
@@ -1757,7 +1775,7 @@ At last, however, page after page of running lines of print tired Natasha. She d
 
 娜塔莎疑心。可他不肯对她说真话。
 
-「真的没什么，」她对她的所有问题都这样答。「没人派我去。我自己要去。去看柳芭姑姑。」
+「真的没什么，」他对她的所有问题都这样答。「没人派我去。我自己要去。去看柳芭姑姑。」
 
 娜塔莎便没有追问。
 
@@ -1852,13 +1870,13 @@ At last she is connected. She can hear sounds of music and the hum of voices.
 
 ===Chinese===
 
-娜塔莎又把电报读了一遍。一阵突然的恐怖——古怪地近乎羞耻——霎时攃住她的心。她听得见太阳穴里沉重的血搏。她仿佛被人四面扼住，几乎喘不过气；墙壁仿佛合拢来，四面压她；那些急促的、苍白的铅笔字，也仿佛在灰纸上挤作了一团。
+娜塔莎又把电报读了一遍。一阵突然的恐怖——古怪地近乎羞耻——霎时攫住她的心。她听得见太阳穴里沉重的血搏。她仿佛被人四面扼住，几乎喘不过气；墙壁仿佛合拢来，四面压她；那些急促的、苍白的铅笔字，也仿佛在灰纸上挤作了一团。
 
 一个个念头，前前后后，慢慢挤进娜塔莎昏沉的意识——压抑的、凶恶的、无情的念头。
 
 她呆呆地想，怎么告诉母亲。她看见自己的手在抖。她想起拉列耶夫家的电话号码——母亲必定在那儿。
 
-随后恐怖又攃住她；她像打摆子一样，从头到脚剧烈地抖。她的脑子乱成一团。
+随后恐怖又攫住她；她像打摆子一样，从头到脚剧烈地抖。她的脑子乱成一团。
 
 「不，是弄错了！不可能。是个残忍的、荒唐的误会！是谁的愚蠢而恶毒的玩笑。」
 
@@ -1879,6 +1897,10 @@ At last she is connected. She can hear sounds of music and the hum of voices.
 必须说。必须快。一刻也不能耽搁。也许还救得了鲍里斯——赶去，去请愿。
 
 那她还坐着做什么？必须立刻行动。
+
+娜塔莎抓起电话。接线员多久才应啊。
+
+总算接通了。她听见音乐声和人声的嗡嗡。
 
 ===Original===
 
@@ -1904,10 +1926,6 @@ Natasha trembles with fright. Good God, what shall she tell her mother! She inqu
 “Yes, yes. Your mother is here now.”
 
 ===Chinese===
-
-娜塔莎抓起电话。接线员多久才应啊。
-
-总算接通了。她听见音乐声和人声的嗡嗡。
 
 一个快活的、熟悉的声音问：
 
@@ -2156,9 +2174,23 @@ Natasha, helpless, tries to quiet her.
 
 「娜塔申卡，鲍留什卡今天在家么？他的大衣在衣架上挂着呢。还是他病了？」
 
-「*嬷嬷*！」娜塔莎噰道。
+「*嬷嬷*！」娜塔莎喊道。
 
 她惊惶地看看母亲。
+
+老保姆猛然想起来了。她哭了。灰白的头在黑头巾里发抖。老太太嚎：
+
+「我进去一看，瞧见什么了？鲍里亚的大衣。我心里想，鲍里亚上学去了，他的大衣怎么在家？又不是节日。哦，我的鲍留什卡没了！」
+
+她越嚎越响。随后老太太瘫倒在地，拿头磕起地板来。
+
+「鲍列奇卡，我的亲鲍列奇卡！主若是收了我这老婆子、留下他就好了。我这条命还有什么用？我拖着活，自己不快活，也给别人带不来快活。」
+
+娜塔莎束手无策，试着安抚她。
+
+「嬷嬷，好嬷嬷，您歇一歇。」
+
+「要歇只有主来叫我歇了！我这心早觉着要出事。我净做些不好的梦。
 
 ===Original===
 
@@ -2173,19 +2205,7 @@ Like a pale shadow the mother wanders along the walks of the garden, choosing to
 
 ===Chinese===
 
-老保姆猛然想起来了。她哭了。灰白的头在黑头巾里发抖。老太太嚎：
-
-「我进去一看，瞧见什么了？鲍里亚的大衣。我心里想，鲍里亚上学去了，他的大衣怎么在家？又不是节日。哦，我的鲍留什卡没了！」
-
-她越嚎越响。随后老太太瘫倒在地，拿头磕起地板来。
-
-「鲍列奇卡，我的亲鲍列奇卡！主要是收了我这老婆子、留下他就好了。我这条命还有什么用？我拖着活，自己不快活，也给别人带不来快活。」
-
-娜塔莎束手无策，试着安抚她。
-
-「嬷嬷，好嬷嬷，您歇一歇。」
-
-「要歇只有主来叫我歇了！我这心早觉着要出事。我净做些不好的梦。这些黑梦全应验了！哦，鲍列奇卡，我的亲的！」
+这些黑梦全应验了！哦，鲍列奇卡，我的亲的！」
 
 老太太继续磕头嚎哭。娜塔莎恳求母亲：
 
@@ -2223,7 +2243,7 @@ Then again they remember that Borya has been hanged, and they meet at the green-
 
 在几条远处的小径上，紫罗兰吐着诱人的香。落日里的玫瑰显得更红，也更甜。永恒的阿佛罗狄忒——她骄傲身躯的裸大理石染上一层玫瑰色——又微笑了，又同往日一样迷人地垂落衣褶。
 
-而一切又都指向那些 cherished 的、不讲理的希望。叫白天的热、叫明亮一天的悲伤弄乏了的、受磨难的灵魂，痛苦已倾尽了它的量数，便从悲伤的铁抱里，跌回那心爱的、过去的暗色大地——那重新洒满梦一般清凉的露水的大地。
+而一切又都指向那些珍爱的、不讲理的希望。叫白天的热、叫明亮一天的悲伤弄乏了的、受磨难的灵魂，痛苦已倾尽了它的量数，便从悲伤的铁抱里，跌回那心爱的、过去的暗色大地——那重新洒满梦一般清凉的露水的大地。
 
 又同黎明时一样，老宅里的三个女人等着鲍里斯，或者短短一段幸福的疯。
 
@@ -2289,7 +2309,7 @@ Her voice is clouded, and it is fraught with despair. And all three remain silen
 
 索菲娅·亚历山德罗夫娜不理会这打断，接着说：
 
-「我凭什么真要勇敢决绝地去赴死？不全是一样么？我要死在院子里，死在黑夜里。我是勇敢地死，还是像懦夫一样哭，还是乞求饶命，还是抗拒刽子手——不全是一样么？没有人会知道我是怎样死的。我要独自面对死。那我凭什么真要受这份狂乱的苦痛？我要放声嚎哭，我要用绝望的喊叫摇撼整座监狱，喊醒这座城，这座所谓的自由城——它不过是一座更大的监狱——好叫我不独自受苦，叫别人也分担我最后的 agonies、我最后的恐惧。可是不，我不那样做。我命定独自去死。」
+「我凭什么真要勇敢决绝地去赴死？不全是一样么？我要死在院子里，死在黑夜里。我是勇敢地死，还是像懦夫一样哭，还是乞求饶命，还是抗拒刽子手——不全是一样么？没有人会知道我是怎样死的。我要独自面对死。那我凭什么真要受这份狂乱的苦痛？我要放声嚎哭，我要用绝望的喊叫摇撼整座监狱，喊醒这座城，这座所谓的自由城——它不过是一座更大的监狱——好叫我不独自受苦，叫别人也分担我最后的煎熬、我最后的恐惧。可是不，我不那样做。我命定独自去死。」
 
 娜塔莎站起来，发着抖，把母亲冰冷的手攥在自己手里，说：
 

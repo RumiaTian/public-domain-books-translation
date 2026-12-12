@@ -33,7 +33,7 @@ R. S.
 
 ===Chinese===
 形而上学与神学，连同一切关于所以然与何以然的玄思——乐观主义、悲观主义、自由、必然、因果等等——不仅大抵是虚耗光阴，而且往往祸患无穷。若说这些问题会不请自来，说每一个问题我们都必须给出或试图给出答案，那算不得答辩。事情虽然奇怪，却是真的：世上有无数灼手的问题，我们必须竭力置之不理，竭力忘掉它们的存在；而归根结底，这并不比我们这段奇妙、神秘而处处有缺陷的存在中的其他许多事实更为奇怪。人生有四分之一可以理喻，其余四分之三则是不可理喻的黑暗；而我们最早的本分，便是养成一种习惯：不向墙角后面张望。
-“你只管去欢欢喜喜吃你的饭，心中快乐喝你的酒，因为神已经悦纳你的作为。你的衣服当时常洁白，你头上也不要缺少膏油。在你一生虚空的年日，就是他在日光之下赐你的虚空年日，当同你所爱的妻快活度日，因为那是你在一生中所得的分。”
+“你只管去欢欢喜喜吃你的饭，心中快乐喝你的酒，因为神已经悦纳你的作为。你的衣服当时常洁白，你头上也不要缺少膏油。在你一生虚空的年日，就是祂在日光之下赐你的虚空年日，当同你所爱的妻快活度日，因为那是你在一生中所得的分。”
 R. S.
 
 ## Epigraph / 题诗
@@ -304,7 +304,7 @@ In the next place, I have observed that the mere knowing that other people have 
 
 然而我已决定让这部手稿留存下来。我不会毁掉它，尽管我也不愿承担将它付印的责任。或许有人会觉得它值得保存；即便再无别的理由，也有两条理由会让人这样想。其一，它多少有一点史料价值，因为我日益感觉到，我所隶属的那一族人正在迅速消逝，如今的不奉国教派（Dissenting）牧师，与四十年前的不奉国教派牧师已是截然不同的人。
 
-其二，我注意到，仅仅知道别人也曾经受我们所受的磨炼，对我们就是一种安慰；而确信自己的苦难并非独独属于自己的特殊遭遇，而是与许多人共有的，也让我们如释重负。死亡于我向来是恐怖之事，宗教与哲学往往——不，通常是——全然无助于减轻这种恐怖分毫。但想到无论死亡是什么，它都是全人类共同的遗产；想到我并非被单独拣出，不过要走一走连最弱者在我之前都已走过的路，我便得了安慰。在那些最糟糕的疾病里——至少于我是最糟，即疑病症（hypochondriacal）一类——一位朋友来访，只消说一句「这一切我都经历过」，其疗愈之效最为显著。因此，少数经历与我相似的人，或许能借我的例子，从那种令他们深感压抑的孤独之感中解脱出来，这并非没有可能。
+其二，我注意到，仅仅知道别人也曾经受我们所受的磨炼，对我们就是一种安慰；而确信自己的苦难并非独独属于自己的特殊遭遇，而是与许多人共有的，也让我们如释重负。死亡于我向来是恐怖之事，宗教与哲学往往——不，通常是——全然无助于减轻这种恐怖分毫。但想到无论死亡是什么，它都是全人类共同的遗产；想到我并非被单独拣出，不过要走一走连最弱者在我之前都已走过的路，我便得了安慰。在那些最糟糕的疾病里——至少于我是最糟，即疑病症（hypochondriacal）一类——一位朋友来访，只消说一句“这一切我都经历过”，其疗愈之效最为显著。因此，少数经历与我相似的人，或许能借我的例子，从那种令他们深感压抑的孤独之感中解脱出来，这并非没有可能。
 
 ===Original===
 I was born, just before the Liverpool and Manchester Railway was opened, in a small country town in one of the Midland shires. It is now semi-manufacturing, at the junction of three or four lines of railway, with hardly a trace left of what it was fifty years ago. It then consisted of one long main street, with a few other streets branching from it at right-angles. Through this street the mail-coach rattled at night, and the huge wagon rolled through it, drawn by four horses, which twice a week travelled to and from London and brought us what we wanted from the great and unknown city.
@@ -346,11 +346,11 @@ There were three services every Sunday, besides intermitting prayer-meetings, bu
 The first, or long prayer, as it was called, was a horrible hypocrisy, and it was a sore tax on the preacher to get through it. Anything more totally unlike the model recommended to us in the New Testament cannot well be imagined. It generally began with a confession that we were all sinners, but no individual sins were ever confessed, and then ensued a kind of dialogue with God, very much resembling the speeches which in later years I have heard in the House of Commons from the movers and seconders of addresses to the Crown at the opening of Parliament.
 
 ===Chinese===
-家庭晨祷和早饭之后，一天的正事从九点钟的主日学校（Sunday-school）开始。我们在那里学《教义问答》（Catechism）和《圣经》，一直学到十点一刻，然后列队穿过马路进入教堂。那是一座老式的大建筑，建于查理二世（Charles II）时代。堂内地面布满高高的长椅席位。屋顶由三四根从地面直抵天花板的高大木柱支撑，楼廊则由较短的柱子撑着。一侧靠墙立着一座巨大的橡木讲坛，讲坛下方、正对牧师的地方是「唱诗席」，歌手和乐师们坐在那里——乐师们吹奏单簧管、长笛，拉小提琴和大提琴。正前方是一道长长的围栏席位，称作圣餐席，通常坐着一群会众中较贫穷的成员。
+家庭晨祷和早饭之后，一天的正事从九点钟的主日学校（Sunday-school）开始。我们在那里学《教义问答》（Catechism）和《圣经》，一直学到十点一刻，然后列队穿过马路进入教堂。那是一座老式的大建筑，建于查理二世（Charles II）时代。堂内地面布满高高的长椅席位。屋顶由三四根从地面直抵天花板的高大木柱支撑，楼廊则由较短的柱子撑着。一侧靠墙立着一座巨大的橡木讲坛，讲坛下方、正对牧师的地方是“唱诗席”，歌手和乐师们坐在那里——乐师们吹奏单簧管、长笛，拉小提琴和大提琴。正前方是一道长长的围栏席位，称作圣餐席，通常坐着一群会众中较贫穷的成员。
 
 每个星期日有三场礼拜，此外还有间歇举行的祷告会，不过那些我当时还不参加。每场礼拜的程序是：一首圣诗，诵读《圣经》，又一首圣诗，一段祷告，讲道，第三首圣诗，最后一段简短的祷告。《圣经》的诵读不带任何评注或讲解，我也不记得有哪一次听到过对误译之处的更正。
 
-头一场祷告，即所谓「长祷告」，是一场可怕的虚礼，讲道人要把它熬完，实在是一桩苦差。再也想不出什么东西，能比它更全然不像《新约》里教导我们的那个典范了。它通常以承认我们众人皆是罪人开场，却从不承认任何一件具体的罪，接着便是与上帝的一番对话，同我多年后在下议院（House of Commons）听到的极为相似——每逢议会开幕，动议和附议致君主答词的议员们发表的演说，便是那种腔调。
+头一场祷告，即所谓“长祷告”，是一场可怕的虚礼，讲道人要把它熬完，实在是一桩苦差。再也想不出什么东西，能比它更全然不像《新约》里教导我们的那个典范了。它通常以承认我们众人皆是罪人开场，却从不承认任何一件具体的罪，接着便是与上帝的一番对话，同我多年后在下议院（House of Commons）听到的极为相似——每逢议会开幕，动议和附议致君主答词的议员们发表的演说，便是那种腔调。
 
 ===Original===
 In all the religion of that day nothing was falser than the long prayer. Direct appeal to God can only be justified when it is passionate. To come maundering into His presence when we have nothing particular to say is an insult, upon which we should never presume if we had a petition to offer to any earthly personage. We should not venture to take up His time with commonplaces or platitudes; but our minister seemed to consider that the Almighty, who had the universe to govern, had more leisure at His command that the idlest lounger at a club. Nobody ever listened to this performance. I was a good child on the whole, but I am sure I did not; and if the chapel were now in existence, there might be traced on the flap of the pew in which we sat many curious designs due to these dreary performances.
@@ -362,7 +362,7 @@ The evening service was the most trying to me of all these. I never could keep a
 ===Chinese===
 在那时的一切宗教仪节里，没有比长祷告更虚假的了。直接向上帝呼求，唯有出于炽热的情感时才站得住脚。若无甚可说却到祂面前絮絮不休，是一种冒犯；这种冒犯，我们即便向世上任何一位权贵递呈请愿，也决不敢造次。我们不该拿陈词滥调去占用祂的时间；可我们的牧师似乎认为，这位统辖宇宙的全能者，手头的闲暇竟比俱乐部里最闲散的懒汉还多。这种表演从来无人聆听。我大体上算个乖孩子，但我敢肯定自己没有听；倘若那座教堂至今还在，我们家座位的那块翻板上，也许还能找到许多奇奇怪怪的花样图样，都是这些沉闷表演的产物。
 
-讲道也好不了多少。它通常由一节经文起头，那不过是挂一篇讲章的钉子，而讲章从一月到十二月几乎千篇一律。牧师总是从人的堕落讲起，铺陈救赎的方案，末了在上午描绘圣徒的福乐，在晚上描绘沉沦者的下场。按老传统，上午应当讲「经历」——就是说，给蒙拣选的人以安慰——晚上则留给他们那些不那么幸运的弟兄。
+讲道也好不了多少。它通常由一节经文起头，那不过是挂一篇讲章的钉子，而讲章从一月到十二月几乎千篇一律。牧师总是从人的堕落讲起，铺陈救赎的方案，末了在上午描绘圣徒的福乐，在晚上描绘沉沦者的下场。按老传统，上午应当讲“经历”——就是说，给蒙拣选的人以安慰——晚上则留给他们那些不那么幸运的弟兄。
 
 晚礼拜是我最难熬的一场。我总也撑不住瞌睡，而又知道在福音布道之下睡着是一桩罪。冬天，教堂里点着巨大的枝形吊灯，四周一圈圈全是蜡烛。蜡烛需要不停地剪芯，我至今还能看见那老人在礼拜进行到一半时提着一把硕大的剪芯剪绕着吊灯走动，剪刀开合，咔哒作响。我多么羡慕他啊——他有这半属俗务的差事，可以挡住那可怕的睡意！我又多么羡慕引座员，他获准站在法衣室门口，时不时可以溜进法衣室去，倘若听见不敬的男孩在墓地里玩耍，甚至还能溜进墓园！炎热夜晚教堂里的空气污浊不堪，更添我的难受。冬天里，门窗紧闭之时，我常看见玻璃窗内侧淌着水汽，妇人们被抬出去时已昏厥过去。
 
@@ -404,7 +404,7 @@ However, the end of it was, that I was proposed for acceptance, and two deacons 
 ===Chinese===
 可以想见，在保罗（Paul）的布道之下，人可能骤然痛悟一生蹉跎，同时又对那位直到那时还被人轻看的加利利人（Galilean）骤然生出依恋。未被发现的力量可能随即释放出来，同样地，种种卑下的软弱与倾向也可能随即被永远禁锢；其结果真正是脱去旧人、穿上新人。爱向来有大能造成这样的转变；使徒们所理解的那种皈依，其确切的对应之物，每当一个男人因挚爱某个他敬慕的女子而从恶行中得救赎，或一个女孩因做了母亲而从懒散虚荣中回转时，都能见到。
 
-但皈依这件事，按我当年的理解、也按如今通行的理解，是全然没有意义的。我知道自己必须成为「上帝的儿女」，过了一些时候也自称是了；可我想不起自己成了什么与从前不同的东西，顶多不过比先前更虚伪了些——不是对别人宣称我自己明知不信的东西，而是对我自己这样宣称。我不得不声明自己确知有罪；确知救赎之功有效；确知我已蒙赦免；确知圣灵已浇灌在我心里；还得确知一大堆别的、纯粹空话的事情。
+但皈依这件事，按我当年的理解、也按如今通行的理解，是全然没有意义的。我知道自己必须成为“上帝的儿女”，过了一些时候也自称是了；可我想不起自己成了什么与从前不同的东西，顶多不过比先前更虚伪了些——不是对别人宣称我自己明知不信的东西，而是对我自己这样宣称。我不得不声明自己确知有罪；确知救赎之功有效；确知我已蒙赦免；确知圣灵已浇灌在我心里；还得确知一大堆别的、纯粹空话的事情。
 
 不过，事情的结果是：有人提名接纳我为教会成员，照惯例派了两位执事来见我，考察我是否合乎教友的资格。他们说了什么、我说了什么，如今已忘得一干二净；但我清清楚楚记得被接纳的那一天。按惯例，每位申请人都要陈述一番自己的经历。我没有什么经历可讲；但人们豁免了我，理由是我生在虔诚的父母之家，因此不曾经历那些不像我这样蒙福的人在蒙召之时所必经的那场激变。
 
@@ -428,7 +428,7 @@ Accordingly, after some months of preparation, I was taken to a Dissenting Colle
 About the Greek and Latin and the secular part of the college discipline I will say nothing, except that it was generally inefficient. The theological and Biblical teaching was a sham. We had come to the college in the first place to learn the Bible. Our whole existence was in future to be based upon that book; our lives were to be passed in preaching it. I will venture to say that there was no book less understood either by students or professors. The President had a course of lectures, delivered year after year to successive generations of his pupils, upon its authenticity and inspiration. They were altogether remote from the subject; and afterwards, when I came to know what the difficulties of belief really were, I found that these essays, which were supposed to be a triumphant confutation of the sceptic, were a mere sword of lath. They never touched the question, and if any doubts suggested themselves to the audience, nobody dared to give them tongue, lest the expression of them should beget a suspicion of heresy.
 
 ===Chinese===
-总得替我找一个营生；再三斟酌之后，事情定下来了：我该「投身传道事工」。我已经加入了教会，也当众「参与祷告」过；虽说我不曾以格外虔诚自居，人们却认为，比起大多数自称负有革新人类之使命的青年来，我并不逊色。
+总得替我找一个营生；再三斟酌之后，事情定下来了：我该“投身传道事工”。我已经加入了教会，也当众“参与祷告”过；虽说我不曾以格外虔诚自居，人们却认为，比起大多数自称负有革新人类之使命的青年来，我并不逊色。
 
 于是，经过几个月的准备，我被送到离我们家不远的一所不奉国教派学院（Dissenting College）。那是一座老式的大宅子，旁边接出一幢较新的楼，四周环绕着花园和草场。每个学生有一间单人房，众人在公共饭厅里一起用膳。我们总共约四十人。院里有一位院长，是一位持有美国神学博士学位的年长绅士，讲授神学的各个分支。协助他的有三位教授，把希腊文、拉丁文和数学传授给我们——传授到人们认为我们应当知道的程度为止。看哪，我便这样开始了一门训练课程，它要装备我去迎战十九世纪的种种怀疑；去做世人的向导；在他们困顿之时为他们出谋；压制他们狂暴的情欲；把他们从小小的忧烦中超拔出来，领他们向着天国！
 
@@ -442,9 +442,9 @@ About a dozen of these tracts settled the infidel and the whole mass of unbelief
 Systematic theology was the next science to which the President directed us. We used a sort of Calvinistic manual which began by setting forth that mankind was absolutely in God’s power. He was our maker, and we had no legal claim whatever to any consideration from Him. The author then mechanically built up the Calvinistic creed, step by step, like a house of cards. Systematic theology was the great business of our academical life. We had to read sermons to the President in class, and no sermon was considered complete and proper unless it unfolded what was called the scheme of redemption from beginning to end.
 
 ===Chinese===
-我还记得几讲关于上帝存在的证明、关于目的论论证的课；待我的心智一旦觉醒，这些全都像麻雀的聒噪一样文不对题。我连这位上帝是谁、是什么都不知道，连凭一点内心的诚实念出这个名字都做不到，「钟表论证」于我又有何用？院长把他宗教的这一切入门难处，都轻轻一笔带过。我如今还看得见他：一位浅色头发的绅士，嗓音极甜润，态度极牧师气，给我们诵读他一册册古板的宣道小册，矛头指向那个「浅薄的不信者」；此人否定的结论似乎如此不言自明，以至于我们断定他不可能是真诚的；我们这些从未见过不信者的人，若猜想此人必定一贯地、恶意地瞎着眼，也大可得到原谅。
+我还记得几讲关于上帝存在的证明、关于目的论论证的课；待我的心智一旦觉醒，这些全都像麻雀的聒噪一样文不对题。我连这位上帝是谁、是什么都不知道，连凭一点内心的诚实念出这个名字都做不到，“钟表论证”于我又有何用？院长把他宗教的这一切入门难处，都轻轻一笔带过。我如今还看得见他：一位浅色头发的绅士，嗓音极甜润，态度极牧师气，给我们诵读他一册册古板的宣道小册，矛头指向那个“浅薄的不信者”；此人否定的结论似乎如此不言自明，以至于我们断定他不可能是真诚的；我们这些从未见过不信者的人，若猜想此人必定一贯地、恶意地瞎着眼，也大可得到原谅。
 
-这一类小册子，大约一打上下，就把那不信者、连同自塞尔苏斯（Celsus）以来整堆整堆的不信仰统统打发掉了。院长的差事还格外省力，因为他对德国文学一无所知；而且事实上，「德国的」这个词在当时是个骂人的字眼，意味着某种非常可怕的东西——虽然谁也说不准那到底是什么。
+这一类小册子，大约一打上下，就把那不信者、连同自塞尔苏斯（Celsus）以来整堆整堆的不信仰统统打发掉了。院长的差事还格外省力，因为他对德国文学一无所知；而且事实上，“德国的”这个词在当时是个骂人的字眼，意味着某种非常可怕的东西——虽然谁也说不准那到底是什么。
 
 院长引导我们攻读的下一门学问是系统神学。我们用一种加尔文主义的手册，开篇便申明：人类绝对处于上帝的权柄之下。祂是我们的造物主，我们在法理上无论如何都无权向祂要求任何体恤。作者随即一步一步、机械地把加尔文派信条搭起来，像搭一座纸牌屋。系统神学是我们学院生活的头等大事。我们要在班上把讲章读给院长听，而一篇讲章，若不把那所谓的救赎方案从头至尾铺陈一遍，便不算完整得体。
 
@@ -456,11 +456,11 @@ It is remarkable that the scheme was never of the slightest service to me in rep
 There were several small chapels scattered in the villages near the college, and these chapels were “supplied,” as the phrase is, by the students. Those who were near the end of their course were also employed as substitutes for regular ministers when they were temporarily absent. Sometimes a senior was even sent up to London to take the place, on a sudden emergency, of a great London minister, and when he came back he was an object almost of adoration. The congregation, on the other hand, consisting in some part of country people spending a Sunday in town and anxious to hear a celebrated preacher, were not at all disposed to adore, when, instead of the great man, they saw “only a student.”
 
 ===Chinese===
-于是，如我已说过的，对于《圣经》，我们身处黑暗之中。它是一仓库的经文；凡贡献不出经文、或入不了那套方案的部分，一概受到冷落。更糟的是，从来没有人对我们讲过一句话，教我们如何强固理性、如何制服感官、如何对付人灵魂的种种疾病——而这灵魂，正是我们立志要去拯救的。灵魂的一切毛病，比肉体的毛病复杂千万倍，却被统统归作一类，名曰「罪」；对付它们，只有一副万灵丹。病人若不爱这药，或服了无益，错处全在他自己。
+于是，如我已说过的，对于《圣经》，我们身处黑暗之中。它是一仓库的经文；凡贡献不出经文、或入不了那套方案的部分，一概受到冷落。更糟的是，从来没有人对我们讲过一句话，教我们如何强固理性、如何制服感官、如何对付人灵魂的种种疾病——而这灵魂，正是我们立志要去拯救的。灵魂的一切毛病，比肉体的毛病复杂千万倍，却被统统归作一类，名曰“罪”；对付它们，只有一副万灵丹。病人若不爱这药，或服了无益，错处全在他自己。
 
 说也奇怪，这套方案在压制哪怕一个邪僻念头上，也从未给过我丝毫用处；在任何一点上，它都不曾与我接触。当时学会它，看来是理所应当的，我对它的功效也深信不疑；可当试探的重压临到身上时，我从不曾想起它；等我做了牧师，也不见它有力到能修正最微小的过失。多年以后——那已是在我远远离开院长和他的信条之后——《圣经》才真正向我敞开，成了它如今之于我的样子：最珍贵的一本书。
 
-学院附近的村子里散布着几座小教堂，照当时的说法，这些教堂由学生「供应」。临近毕业的学生还被雇来顶替临时缺席的正任牧师。有时甚至会有一个高年级学生被急急派往伦敦，去代一位伦敦名牧讲道；等他回来，几乎成了众人崇拜的对象。反过来，会众中有一部分是进城过星期日、一心想听名布道家讲道的乡人，当他们看到的不是那位大人物，而「不过是个学生」时，可一点儿也不想崇拜。
+学院附近的村子里散布着几座小教堂，照当时的说法，这些教堂由学生“供应”。临近毕业的学生还被雇来顶替临时缺席的正任牧师。有时甚至会有一个高年级学生被急急派往伦敦，去代一位伦敦名牧讲道；等他回来，几乎成了众人崇拜的对象。反过来，会众中有一部分是进城过星期日、一心想听名布道家讲道的乡人，当他们看到的不是那位大人物，而“不过是个学生”时，可一点儿也不想崇拜。
 
 ===Original===
 By the time I was nineteen I took my turn in “supplying” the villages, and set forth with the utmost confidence what appeared to me to be the indubitable gospel. No shadow of a suspicion of its truth ever crossed my mind, and yet I had not spent an hour in comprehending, much less in answering, one objection to it. The objections, in fact, had never met me; they were over my horizon altogether. It is wonderful to think how I could take so much for granted; and not merely take it to myself and for myself, but proclaim it as a message to other people. It would be a mistake, however, to suppose that theological youths are the only class who are guilty of such presumption. Our gregarious instinct is so strong that it is the most difficult thing for us to be satisfied with suspended judgment. Men must join a party, and have a cry, and they generally take up their party and their cry from the most indifferent motives.
@@ -470,11 +470,11 @@ For my own part I cannot be enthusiastic about politics, except on rare occasion
 The more incapable we are of thorough investigations, the wider and deeper are the subjects upon which we busy ourselves, and still more strange, the more bigoted do we become in our conclusions about them; and yet it is not strange, for he who by painful processes has found yes and no alternate for so long that he is not sure which is final, is the last man in the world, if he for the present is resting in yes, to crucify another who can get no further than no. The bigot is he to whom no such painful processes have ever been permitted.
 
 ===Chinese===
-到我十九岁，也轮到我「供应」那些村子了；我满怀极度的自信，宣讲着在我看来无可置疑的福音。对其真实性，我心中从未掠过一丝怀疑的影子；然而，为理解一条对它的反驳——更不必说回应了——我连一个钟头也不曾花过。那些反驳其实从未与我相遇；它们全然在我的地平线之外。想想我竟能把这么多东西视为理所当然——而且不只是自己领受、为自己领受，还把它当作信息传给他人——实在令人称奇。不过，若以为只有学神学的青年才犯这种狂妄之罪，那就错了。我们的合群本能如此强烈，要满足于悬置判断，对我们是最难不过的事。人总要加入一党，总要有一句口号，而他们择党择口号，通常出于最无关紧要的动机。
+到我十九岁，也轮到我“供应”那些村子了；我满怀极度的自信，宣讲着在我看来无可置疑的福音。对其真实性，我心中从未掠过一丝怀疑的影子；然而，为理解一条对它的反驳——更不必说回应了——我连一个钟头也不曾花过。那些反驳其实从未与我相遇；它们全然在我的地平线之外。想想我竟能把这么多东西视为理所当然——而且不只是自己领受、为自己领受，还把它当作信息传给他人——实在令人称奇。不过，若以为只有学神学的青年才犯这种狂妄之罪，那就错了。我们的合群本能如此强烈，要满足于悬置判断，对我们是最难不过的事。人总要加入一党，总要有一句口号，而他们择党择口号，通常出于最无关紧要的动机。
 
-就我自己而论，我无法对政治热心，除非在罕见的场合——争端极窄、一目了然之时。有太多东西需要深刻的检视；一想到要登上讲台，同满腔热忱的激进派或保守派争辩，而他们对历史、政治经济学或政治哲学的ABC都一无所知，我就生厌。没有这些学问而对所谓政治持有意见，就好比没学过欧几里得而对天文问题发表意见一样荒唐。
+就我自己而论，我无法对政治热心，除非在罕见的场合——争端极窄、一目了然之时。有太多东西需要深刻的检视；一想到要登上讲台，同满腔热忱的激进派或保守派争辩，而他们对历史、政治经济学或政治哲学的入门常识都一无所知，我就生厌。没有这些学问而对所谓政治持有意见，就好比没学过欧几里得而对天文问题发表意见一样荒唐。
 
-我们越是无力做透彻的研究，所忙碌的题目便越宽越深；更奇怪的是，我们对这些题目所下的结论也越发武断。然而这并不奇怪：一个人若经过痛苦的过程，长年累月地发现「是」与「否」交替出现，久到自己都不确定哪个是最终的；那么，只要他此刻安歇在「是」里，他便是世上最不可能去把另一个只能走到「否」的人钉上十字架的人。偏执徒，则是从未被允许经历这种痛苦过程的人。
+我们越是无力做透彻的研究，所忙碌的题目便越宽越深；更奇怪的是，我们对这些题目所下的结论也越发武断。然而这并不奇怪：一个人若经过痛苦的过程，长年累月地发现“是”与“否”交替出现，久到自己都不确定哪个是最终的；那么，只要他此刻安歇在“是”里，他便是世上最不可能去把另一个只能走到“否”的人钉上十字架的人。偏执徒，则是从未被允许经历这种痛苦过程的人。
 
 ===Original===
 The society amongst the students was very poor. Not a single friendship formed then has remained with me. They were mostly young men of no education, who had been taken from the counter, and their spiritual life was not very deep. In many of them it did not even exist, and their whole attention was absorbed upon their chances of getting wealthy congregations or of making desirable matches. It was a time in which the world outside was seething with the ferment which had been cast into it by Germany and by those in England whom Germany had influenced, but not a fragment of it had dropped within our walls. I cannot call to mind a single conversation upon any but the most trivial topics, nor did our talk ever turn even upon our religion, so far as it was a thing affecting the soul, but upon it as something subsidiary to chapels, “causes,” deacons, and the like.
@@ -486,11 +486,11 @@ With all his weakness he was close and mean in money matters, and when he left c
 During the first two years at college my life was entirely external. My heart was altogether untouched by anything I heard, read, or did, although I myself supposed that I took an interest in them. But one day in my third year, a day I remember as well as Paul must have remembered afterwards the day on which he went to Damascus, I happened to find amongst a parcel of books a volume of poems in paper boards. It was called *Lyrical Ballads*, and I read first one and then the whole book. It conveyed to me no new doctrine, and yet the change it wrought in me could only be compared with that which is said to have been wrought on Paul himself by the Divine apparition.
 
 ===Chinese===
-学生之间的交游十分贫乏。那时结下的一份友谊也没有留到今天。他们多半是没有受过教育的青年，是从柜台后面抽出来的，属灵的生命不深；在许多人身上，这生命甚至根本不存在，全部心思都放在谋一个有钱的教会、或攀一门好亲事的机会上。那正是外面的世界因德国、以及英国受德国影响之人所投入的酵而沸腾翻滚的时代；可这酵的一星半点也没有落进我们的院墙之内。我记不起有过一次超出最琐碎话题的谈话；我们的话题也从不涉及我们的宗教——就宗教作为关乎灵魂之事而言——只把它当作附属于教堂、「圣工」、执事等等的东西来谈。
+学生之间的交游十分贫乏。那时结下的一份友谊也没有留到今天。他们多半是没有受过教育的青年，是从柜台后面抽出来的，属灵的生命不深；在许多人身上，这生命甚至根本不存在，全部心思都放在谋一个有钱的教会、或攀一门好亲事的机会上。那正是外面的世界因德国、以及英国受德国影响之人所投入的酵而沸腾翻滚的时代；可这酵的一星半点也没有落进我们的院墙之内。我记不起有过一次超出最琐碎话题的谈话；我们的话题也从不涉及我们的宗教——就宗教作为关乎灵魂之事而言——只把它当作附属于教堂、“圣工”、执事等等的东西来谈。
 
 我一些同窗的空虚，连同他们的俗气，几乎令人难以置信。有一个尤其蠢。他是个金发青年，灰眼睛，嘴总闭不严，脸上挂着一副永恒的痴笑。他脑袋里从来没有一个念头，除宗派报纸和几本人所共知的讲章范文之外什么都不读。凡茶会、周年庆典、联欢聚会，他都是个大人物。他擅长当众讲话，最爱大谈天国的喜乐，以及我们到那边能否彼此相认之类的题目。我听他用一种稀汤寡水的辞藻，足足花二十分钟描绘灵魂如何穿过死亡抵达至福，如何在来世与先行者相会。
 
-尽管有这许多不济，他在钱财上却小气而吝啬；离开学院后，他做的头一件事便是娶一位带着财产的寡妇。不久，他就在一座病人常去疗养的城镇当上了最受欢迎的牧师之一，格外讨病人喜欢。我不喜欢他——尤其不喜欢他对女人那副叫人不舒服的做派。我若是个女人，定会把他一脚踢开，因为他那没完没了的空泛恭维是一种不休的侮辱。他总在「女性」屁股后面打转——这是他的甜言蜜语之一——然而他并不热烈。真正的情欲不这样打转、不这样恭维，也不像这家伙这样龌龊。情欲可以烧得像吞灭一切的火焰，顷刻间像火焰一样把一座神庙夷为尘土灰烬；但它如火焰般恳切，而且本质纯洁。
+尽管有这许多不济，他在钱财上却小气而吝啬；离开学院后，他做的头一件事便是娶一位带着财产的寡妇。不久，他就在一座病人常去疗养的城镇当上了最受欢迎的牧师之一，格外讨病人喜欢。我不喜欢他——尤其不喜欢他对女人那副叫人不舒服的做派。我若是个女人，定会把他一脚踢开，因为他那没完没了的空泛恭维是一种不休的侮辱。他总在“女性”屁股后面打转——这是他的甜言蜜语之一——然而他并不热烈。真正的情欲不这样打转、不这样恭维，也不像这家伙这样龌龊。情欲可以烧得像吞灭一切的火焰，顷刻间像火焰一样把一座神庙夷为尘土灰烬；但它如火焰般恳切，而且本质纯洁。
 
 在学院的头两年，我的生活全然是外在的。我所听闻、阅读、做的一切，都丝毫没有触动我的心，尽管我自己还以为对它们有兴趣。可是第三年里的某一天——这一天我记得之清楚，一如保罗后来必定记得他往大马士革去的那一天——我在一包书里偶然翻到一册纸面装帧的诗集。它叫《抒情歌谣集》（*Lyrical Ballads*），我先读了一首，随即读完了全书。它没有传给我任何新教义，然而它在我身上造成的变化，唯有说是在保罗本人身上由属天的异象所造成的那种变化，才可比拟。
 
@@ -534,11 +534,11 @@ I remember, for example, discoursing about the death of Christ. There was not a 
 Now, all this was really intended as a defence of the atonement; but the President heard me that Sunday, and on the Monday he called me into his room. He said that my sermon was marked by considerable ability, but he should have been better satisfied if I had confined myself to setting forth as plainly as I could the “way of salvation” as revealed in Christ Jesus. What I had urged might perhaps have possessed some interest for cultivated people; in fact, he had himself urged pretty much the same thing many years ago, when he was a young man, in a sermon he had preached at the Union meeting; but I must recollect that in all probability my sphere of usefulness would lie amongst humble hearers, perhaps in an agricultural village or a small town, and that he did not think people of this sort would understand me if I talked over their heads as I had done the day before. What they wanted on a Sunday, after all the cares of the week, was not anything to perplex and disturb them; not anything which demanded any exercise of thought; but a repetition of the “old story of which, Mr. Rutherford, you know, we never ought to get weary; an exhibition of our exceeding sinfulness; of our safety in the Rock of Ages, and there only; of the joys of the saints and the sufferings of those who do not believe.”
 
 ===Chinese===
-当我对自己说：只把课堂上教的赎罪论照本宣科一遍，对我是不可能的；我必须回到保罗和他的世纪，站到他的位置上，借着赎罪把它同我所感受的某种东西连结起来——异端便从此开始，而且事实上已然全然在场了。我于是继续使用着迄今用过的所有术语；但教授们心里对我的不安之感开始滋生，因为我不安歇在福音的「单纯」里。在我听来，「单纯」的意思就是不可解。
+当我对自己说：只把课堂上教的赎罪论照本宣科一遍，对我是不可能的；我必须回到保罗和他的世纪，站到他的位置上，借着赎罪把它同我所感受的某种东西连结起来——异端便从此开始，而且事实上已然全然在场了。我于是继续使用着迄今用过的所有术语；但教授们心里对我的不安之感开始滋生，因为我不安歇在福音的“单纯”里。在我听来，“单纯”的意思就是不可解。
 
 譬如我记得有一次讲基督之死。讲坛上惯用的字眼我一个不落——罪的补赎、刑罚、救赎的宝血，全都在——但我开头便说：在这个世上，人非流血便无救赎；而且，无辜者无时无地不在为有罪者受苦。有人反对说，一位全然是爱的存在者竟要求这样的牺牲，这与我们的观念相悖；可悖也罢不悖也罢，在这世上，即便撇开耶稣不谈，美德确实每天都在受难，无闻而无慰，好叫恶人无论如何能得救。这是世界方案的一部分；我们喜欢也罢不喜欢也罢，摆脱不掉。再者，我的罪的后果之所以变得不那么可怕，靠的是不属于我的美德。我实实在在免除了刑罚，因为有别人替我付了代价。因此，赎罪及其为人类成就的，可说是一次崇高的总括——崇高的人为他们的族类所必须做之事的总括；是自然本身的一个例证——而非驳斥——自然，一如我们在自身经验中所认识的那样。
 
-然而这一切，本意实在是护卫赎罪论；可那个星期日院长听了我讲道，星期一便把我叫进他的房间。他说我的讲章颇见才具，但我若只满足于尽量明白地陈明那在基督耶稣里显明的「得救之道」，他就会更满意些。我所讲的，或许对有教养的人有些兴味；事实上，多年前他自己年轻时在联会聚会上讲的一篇道里，也讲过大同小样的东西；但我必须记着，我的效用之所，多半在卑微的听众当中，也许在某个农业村落或小镇，而他并不认为，我若像前一天那样高谈阔论越过他们的头顶，这等人能听得懂。他们劳碌了一个星期，星期日所要的，不是什么让他们困惑不安的东西，不是什么要动脑筋的东西，而是把那「古老的故事再讲一遍——拉瑟福德先生，您知道，我们对它永远不该厌倦；陈列一下我们深重的罪性；我们在万古磐石中、且唯在其中的安稳；圣徒的喜乐与不信者的苦楚」。
+然而这一切，本意实在是护卫赎罪论；可那个星期日院长听了我讲道，星期一便把我叫进他的房间。他说我的讲章颇见才具，但我若只满足于尽量明白地陈明那在基督耶稣里显明的“得救之道”，他就会更满意些。我所讲的，或许对有教养的人有些兴味；事实上，多年前他自己年轻时在联会聚会上讲的一篇道里，也讲过大同小异的东西；但我必须记着，我的效用之所，多半在卑微的听众当中，也许在某个农业村落或小镇，而他并不认为，我若像前一天那样高谈阔论越过他们的头顶，这等人能听得懂。他们劳碌了一个星期，星期日所要的，不是什么让他们困惑不安的东西，不是什么要动脑筋的东西，而是把那“古老的故事再讲一遍——拉瑟福德先生，您知道，我们对它永远不该厌倦；陈列一下我们深重的罪性；我们在万古磐石中、且唯在其中的安稳；圣徒的喜乐与不信者的苦楚”。
 
 ===Original===
 His words fell on me like the hand of a corpse, and I went away much depressed. My sermon had excited me, and the man who of all men ought to have welcomed me, had not a word of warmth or encouragement for me, nothing but the coldest indifference, and even repulse.
@@ -580,13 +580,13 @@ The Dissenters were further split up into two or three different sects, but the 
 My predecessor had died in harness at the age of seventy-five. I never knew him, but from all I could hear he must have been a man of some power. As he got older, however, he became feeble; and after a course of three sermons on a Sunday for fifty years, what he had to say was so entirely anticipated by his congregation, that although they all maintained that the gospel, or, in other words, the doctrine of the fall, the atonement, and so forth, should continually be presented, and their minister also believed and acted implicitly upon the same theory, they fell away﻿—some to the Baptists, some to the neighbouring Independents about two miles off, and some to the Church, while a few “went nowhere.”
 
 ===Chinese===
-这时我在学院的第四个年头已近尾声，该离校了。我被派到东部诸郡一个失去了牧师的教会，在那里「试用」（on probation）了一个月。我天生擅长讲道，又因「圣工」颇为不振，我在那里的那个月，教堂的出席人数见涨。执事们以为复兴有望，末了我几乎获全票邀请，迟疑了一阵之后，我接受了。执事中有一位斯内尔先生（Mr. Snale）反对我；他认为我「不够纯正」；但他被多数压了下去。此人后文还会提到。短假过后，我便走马上任了。
+这时我在学院的第四个年头已近尾声，该离校了。我被派到东部诸郡一个失去了牧师的教会，在那里“试用”（on probation）了一个月。我天生擅长讲道，又因“圣工”颇为不振，我在那里的那个月，教堂的出席人数见涨。执事们以为复兴有望，末了我几乎获全票邀请，迟疑了一阵之后，我接受了。执事中有一位斯内尔先生（Mr. Snale）反对我；他认为我“不够纯正”；但他被多数压了下去。此人后文还会提到。短假过后，我便走马上任了。
 
 这座镇子是那一带并不少见的类型，人口约七八千，是四乡农业地区的一个浓缩。有一条大街，两旁多是相当体面、像样的铺子。大抵每一行当都有两家：一家由国教会与托利党人光顾，另一家归不奉国教派与辉格党人光顾。居民分成壁垒分明的两个营垒——国教与托利这一营，另一营对之一无所知。反过来，不奉国教营垒里每个人对其他一切成员的底细，却是了如指掌。
 
-不奉国教派内部又分成两三个宗派，但主流是公理会。事实上，它凌驾于其他各派之上。浸礼会有一小群信徒，卫斯理宗在镇郊有一座新的红砖教堂；但不知怎的，公理会才是此地不奉国教派的正宗；而且，如前所述，在「圣工」衰微之前，每逢星期日，所有稍有头脸的不奉国教派人士都会出现在水巷（Water Lane）他们的会堂里。
+不奉国教派内部又分成两三个宗派，但主流是公理会。事实上，它凌驾于其他各派之上。浸礼会有一小群信徒，卫斯理宗在镇郊有一座新的红砖教堂；但不知怎的，公理会才是此地不奉国教派的正宗；而且，如前所述，在“圣工”衰微之前，每逢星期日，所有稍有头脸的不奉国教派人士都会出现在水巷（Water Lane）他们的会堂里。
 
-我的前任在职去世，享年七十五。我从未见过他，但据我所闻，他想必颇有几分才具。然而年事渐高，人也衰弱了；每星期日三篇讲道讲了五十年，他要说的东西，会众早已料得一清二楚。于是，尽管他们都坚称福音——也就是堕落、赎罪等等那套教义——应当不断宣讲，他们的牧师也信奉并一律照此行事，他们还是渐渐散去了——有的去了浸礼会，有的去了两英里外邻镇的公理会，有的投了国教会，还有几个「哪儿也不去」。
+我的前任在职去世，享年七十五。我从未见过他，但据我所闻，他想必颇有几分才具。然而年事渐高，人也衰弱了；每星期日三篇讲道讲了五十年，他要说的东西，会众早已料得一清二楚。于是，尽管他们都坚称福音——也就是堕落、赎罪等等那套教义——应当不断宣讲，他们的牧师也信奉并一律照此行事，他们还是渐渐散去了——有的去了浸礼会，有的去了两英里外邻镇的公理会，有的投了国教会，还有几个“哪儿也不去”。
 
 ===Original===
 When I came I found that the deacons still remained true. They were the skeleton; but the flesh was so woefully emaciated, that on my first Sunday there were not above fifty persons in a building which would hold seven hundred. These deacons were four in number. One was an old farmer who lived in a village three miles distant. Ever since he was a boy he had driven over to Water Lane on Sunday. He and his family brought their dinner with them, and ate it in the vestry; but they never stopped till the evening, because of the difficulty of getting home on dark nights, and because they all went to bed in wintertime at eight o’clock.
@@ -599,13 +599,13 @@ The third deacon was Mr. Snale, the draper. When I first knew him he was about 
 
 
 ===Chinese===
-我到任时，发现执事们依然坚守。他们是骨架；只是皮肉瘦得可怜，以致我头一个星期日讲道时，一座能容七百人的建筑里不足五十人。执事共四位。一位是住在三英里外村子里的老农。从少年时代起，他每星期日就赶车来水巷。他和家人自带午饭，在法衣室里吃；但他们从不在中途回家，一直待到晚上——因为黑夜里赶路回家不易，也因为入冬后他们全家八点就上床睡觉。
+我到任时，发现执事们依然坚守。他们是骨架；只是皮肉瘦得可怜，以致我头一个星期日讲道时，一座能容七百人的建筑里不足五十人。执事共四位。一位是住在三英里外村子里的老农。从少年时代起，他每星期日就赶车来水巷。他和家人自带午饭，在法衣室里吃；但他们从不逗留到晚上——因为黑夜里赶路回家不易，也因为入冬后他们全家八点就上床睡觉。
 
 上午和下午的圣诗都由卡特菲尔德先生（Mr. Catfield）——这是他的名字——宣报。他是个质朴诚实的人，心地很善良，学问极浅陋，除《圣经》外从不读别的书，报纸也几乎只看一份《贝尔每周信使报》（*Bell’s Weekly Messenger*）。就连《圣经》，他除几章心爱的经文之外也所知无几；我必须说，就我的阅历而言，小说里常常描写的那种不奉国教教会中埋头苦研《圣经》的人物，实属罕见。与此同时，卡特菲尔德先生自以为十分正统，也自有他的一片虔诚。我绝不能说他伪善。他尽其所能地真诚，然而他的一切宗教言辞，从没有一句比得上人随口表达最微不足道的欢愉或疼痛时那般真诚。
 
 第二位执事威利先生（Mr. Weeley），照他自己的说法，是个营造商兼殡仪商；更准确地说，是殡仪商兼木匠。他是个瘦高个子，有一副男高音嗓子，领唱定调的是他。他身上没有一丝一毫的活力，总像被一个他应付不来的世界压得喘不过气。他的生意素来多赖教堂里的人情；教堂的出席人数一落，他的买卖随之冷落，以致不得不与债权人订立减偿的和解。他不过是一道影子，一个说不出好坏、无可评说的人。
 
-第三位执事就是布商斯内尔先生。我初识他时，他三十五岁上下。他身量瘦小，脸也小，胡子剃得精光，只留一对卷曲的小连鬓胡，浑身上下整洁极了。他嗓音也细，带着点吱吱声；最显著的特点是，无论说什么话——哪怕再不顺耳——他那两片薄薄的小嘴唇也总要咧一咧，仿佛在笑。他开着镇上最大的布店，连国教会的人也上他那儿花钱，因为比起另一位布商——一个红光满面的大块头，爱把货色挂出橱窗之外——他实在文雅得多。斯内尔先生已婚，有孩子，行事规行矩步、无可挑剔。可是他同女人讲话、谈论女人的那副做派，比浪荡子还叫人恶心。他一概称她们为「淑女们」，或者更准确地说，「淑——女——们」（leedies）；他同哪位「淑女」说话，几乎无不挂着假笑，还要勉强来上一句打趣。
+第三位执事就是布商斯内尔先生。我初识他时，他三十五岁上下。他身量瘦小，脸也小，胡子剃得精光，只留一对卷曲的小连鬓胡，浑身上下整洁极了。他嗓音也细，带着点吱吱声；最显著的特点是，无论说什么话——哪怕再不顺耳——他那两片薄薄的小嘴唇也总要咧一咧，仿佛在笑。他开着镇上最大的布店，连国教会的人也上他那儿花钱，因为比起另一位布商——一个红光满面的大块头，爱把货色挂出橱窗之外——他实在文雅得多。斯内尔先生已婚，有孩子，行事规行矩步、无可挑剔。可是他同女人讲话、谈论女人的那副做派，比浪荡子还叫人恶心。他一概称她们为“淑女们”，或者更准确地说，“淑——女——们”（leedies）；他同哪位“淑女”说话，几乎无不挂着假笑，还要勉强来上一句打趣。
 
 
 ===Original===
@@ -618,13 +618,13 @@ Four pictures decorated the walls. One hung over the mantelpiece. It was a portr
 The first time I went to Mrs. Snale’s Dorcas gathering Mr. Snale was reader, on the ground that I was a novice; and I was very glad to resign the task to him. As the business in hand was weekday and secular, it was not considered necessary that the selected subjects should be religious; but as it was distinctly connected with the chapel, it was also considered that they should have a religious flavour. Consequently the Bible was excluded, and so were books on topics altogether worldly. Dorcas meetings were generally, therefore, shut up to the denominational journal and to magazines. Towards the end of the evening Mr. Snale read the births, deaths, and marriages in this journal. It would not have been thought right to read them from any other newspaper, but it was agreed, with a fineness of tact which was very remarkable, that it was quite right to read them in one which was “serious.” During the whole time that the reading was going on conversation was not arrested, but was conducted in a kind of half whisper; and this was another reason why I exceedingly disliked to read, for I could never endure to speak if people did not listen.
 
 ===Chinese===
-教堂的惯例之一，是所谓「多加会」（Dorcas meetings）。每月一次，太太小姐们聚在一处喝茶；名义上，这个晚上是专为穷人缝制衣裳的。当月做东的那位女士的丈夫须侍候众人，牧师则要在众人做活时为她们朗读。
+教堂的惯例之一，是所谓“多加会”（Dorcas meetings）。每月一次，太太小姐们聚在一处喝茶；名义上，这个晚上是专为穷人缝制衣裳的。当月做东的那位女士的丈夫须侍候众人，牧师则要在众人做活时为她们朗读。
 
 轮到斯内尔太太做多加会东道的那两三次，我恰好都在斯内尔先生府上做客。聚会在店铺楼上的客厅里举行，窗外正对着镇集广场。客厅当中摆一张圆桌，斯内尔太太坐在桌旁沏茶。热黄油吐司和松饼备得足足的，由斯内尔先生和一名女仆分送给众人。
 
 墙上挂着四幅画装点门面。一幅悬在壁炉架上方，是斯内尔先生的油画肖像；与它相对的另一侧墙上，挂着斯内尔太太的肖像。两幅都是拙劣的涂鸦，却古怪地忠实，把两位真人性情中最惹人厌恶之处都画了出来：斯内尔先生那副痴痴的假笑得以保全；斯内尔太太眼中那种格外冷硬滞重的肉欲也分毫未失。斯内尔太太生得高大，一张宽脸，同斯内尔先生一样循规蹈矩，是教会的教友；这个女人，我从未见她动过一丝慷慨之心；她的残忍不是猛虎式的凶残，而是车轮式的麻木——轧过人的脖颈，同轧过一块燧石一样无动于衷。第三幅画画的是圣灵降临：一间屋子里坐着许多人，每人头顶一簇烛火。第四幅画的是末日：上帝之子端坐云端环绕的宝座上，身旁一个飞着的人物吹着一支长长的邮车号角。死者正从坟墓里上来：有的半身出土，有的已出来四分之三——画面整个下半幅挤满了从地里钻出来的身体，少数几个神情快活，大多数凄惨万状；而且个个赤身露体。
 
-我头一回去斯内尔太太的多加会，斯内尔先生以我是新人为由，亲自担任朗读，我也乐得把差事让给他。因为手头的活计是平日的世俗之事，选的篇目倒不必是宗教的；但因为聚会明明与教堂相关，又认定篇目须带点宗教气味。于是《圣经》被排除在外，纯属世俗题目的书也同样被排除。多加会于是大抵只剩本宗派的报和几本杂志可读。晚会将尽时，斯内尔先生便读那报上的出生、死亡与婚讯。若换作任何别的报纸，读这些便被认为不妥；但众人一致认定——那分体察入微的分寸感实在令人叹服——读一份「严肃的」报上的，则完全妥当。朗读进行的全部时间里，谈话并不停止，只是压成一种半低语；这也是我极不喜欢朗读的另一原因，因为若无人听，我是断然开不了口的。
+我头一回去斯内尔太太的多加会，斯内尔先生以我是新人为由，亲自担任朗读，我也乐得把差事让给他。因为手头的活计是平日的世俗之事，选的篇目倒不必是宗教的；但因为聚会明明与教堂相关，又认定篇目须带点宗教气味。于是《圣经》被排除在外，纯属世俗题目的书也同样被排除。多加会于是大抵只剩本宗派的报和几本杂志可读。晚会将尽时，斯内尔先生便读那报上的出生、死亡与婚讯。若换作任何别的报纸，读这些便被认为不妥；但众人一致认定——那分体察入微的分寸感实在令人叹服——读一份“严肃的”报上的，则完全妥当。朗读进行的全部时间里，谈话并不停止，只是压成一种半低语；这也是我极不喜欢朗读的另一原因，因为若无人听，我是断然开不了口的。
 
 ===Original===
 At half-past eight the work was put away, and Mrs. Snale went to the piano and played a hymn tune, the minister having first of all selected the hymn. Singing over, he offered a short prayer, and the company separated. Supper was not served, as it was found to be too great an expense. The husbands of the ladies generally came to escort them home, but did not come upstairs. Some of the gentlemen waited below in the dining-room, but most of them preferred the shop, for, although it was shut, the gas was burning to enable the assistants to put away the goods which had been got out during the day.
@@ -639,9 +639,9 @@ The rest of the small congregation was of no particular note. As I have said bef
 ===Chinese===
 八点半，活计收拾起来，斯内尔太太走到钢琴前弹起一首圣诗的调子——圣诗是由牧师先选定的。唱罢，牧师做一段简短祷告，众人便散了。晚饭是不供应的，因为大家发现那花费太大。女士们的丈夫多半来接她们回家，却不上楼来。有几位先生在楼下饭厅里等候，大多数却宁愿待在店铺里——铺子虽已打烊，煤气灯还亮着，好让伙计们把白天摆出来的货色收好。
 
-头一回轮到我朗读时，我提议读《威克菲尔德的牧师》（*Vicar of Wakefield*）；当时虽无人反对，可等我念完一两章，斯内尔先生便寻了个机会告诉我，他想还是不读为好。「因为，您知道，拉瑟福德先生（Mr. Rutherford），」他带着假笑说，「在座的人杂；有年轻的淑——女——们在场，或许，拉瑟福德先生，换一本调门更端正些的书，在这种场合更合适些。」他是什么意思，我不明白；上哪儿去找一本调门更端正的书，我也不明白。
+头一回轮到我朗读时，我提议读《威克菲尔德的牧师》（*Vicar of Wakefield*）；当时虽无人反对，可等我念完一两章，斯内尔先生便寻了个机会告诉我，他想还是不读为好。“因为，您知道，拉瑟福德先生（Mr. Rutherford），”他带着假笑说，“在座的人杂；有年轻的淑——女——们在场，或许，拉瑟福德先生，换一本调门更端正些的书，在这种场合更合适些。”他是什么意思，我不明白；上哪儿去找一本调门更端正的书，我也不明白。
 
-然而下一次，我一时糊涂，又试了乔治·福克斯（George Fox）《日记》（*Journal*）的选段。斯内尔先生对此也反对。照他想来，它「简直不适合社交场合」；而且，「福克斯先生虽说也许是个很好的人，是个皈依过的人，可他毕竟，您知道，拉瑟福德先生，不属于我们这一派」。于是我沦落到那一类文字上——那是我最最厌恶的一类，在我看也向来最为亵渎：宗教的与宗派的闲话，专为把宗教装点得可爱而写的宗教小说，以及诸如此类的其他浅薄货色。我实在受不了，多加会的晚上常常闹起病来。
+然而下一次，我一时糊涂，又试了乔治·福克斯（George Fox）《日记》（*Journal*）的选段。斯内尔先生对此也反对。照他想来，它“简直不适合社交场合”；而且，“福克斯先生虽说也许是个很好的人，是个皈依过的人，可他毕竟，您知道，拉瑟福德先生，不属于我们这一派”。于是我沦落到那一类文字上——那是我最最厌恶的一类，在我看也向来最为亵渎：宗教的与宗派的闲话，专为把宗教装点得可爱而写的宗教小说，以及诸如此类的其他浅薄货色。我实在受不了，多加会的晚上常常闹起病来。
 
 小小会众的其余部分则无可称述。如前所说，人数早已大减，留下来的人都多半出于积习而依附着教堂，别无他故。唯一的例外是一位老小姐和她的妹妹，住在镇外约一英里的一座小屋里。她们的虔诚是这个词最纯粹意义上的虔诚：长年为病痛所苦，却毫无怨言，脸上始终带着一种经过调和的开朗，恰似白色的天空下，太阳蒙着轻云高翳时的那份明朗。她们是一位马车制造者的女儿，父亲给她们留下一笔小小的年金。
 
@@ -660,7 +660,7 @@ The country near me was rather level, but towards the west it rose into soft swe
 
 记得有一天下午我在那里，斯内尔家的孩子们进来了。他们粗野无礼，把满是泥的脚印踩得地毯上到处都是，两位小姐立刻便注意到了。但这丝毫不影响她们款待孩子：孩子们得了蛋糕和黑加仑子酒，欢欢喜喜地被打发走了。他们前脚一走，我的朋友中年长的那位便问我能否容她失陪一下；她要在泥污被踩得四处都是之前收拾干净。于是她取来簸箕和扫帚（小女仆出去了），耐心地把地板扫净。她们就是这样的。无论什么祸事落在她们自己或相识的人头上，她们从不责备任何人，只立即无声地动手补救，带着大自然那种不抗辩伤口、下一瞬便开始防护与愈合之工的沉默的敏捷。
 
-阿伯姐妹（Misses Arbour）——这是她们的姓氏——很少与镇上的社交界往来。她们向我解释说，健康不允许。她们也读书——读几本——但那些书我知之甚少，而且全然属于早于我的一个时代。那些曾经感动过我的名字，那个时代一切涌动的思想，她们一无所闻。她们极推崇考珀（Cowper），这位诗人当时并不怎么吸引我。
+阿伯姊妹（Misses Arbour）——这是她们的姓氏——很少与镇上的社交界往来。她们向我解释说，健康不允许。她们也读书——读几本——但那些书我知之甚少，而且全然属于早于我的一个时代。那些曾经感动过我的名字，那个时代一切涌动的思想，她们一无所闻。她们极推崇考珀（Cowper），这位诗人当时并不怎么吸引我。
 
 我四近的乡野颇为平坦，向西却隆起一座座绵软的丘陵，丘间夹着宜人的小径。朝东约十英里便是海。一条小河在石桥下穿过大街；往下约两英里，河身因水磨之故设了闸；两英里尽处，河受潮汐，在又深又泥泞的两岸之间穿过沼泽注入大海。我的散步路线几乎全是沿河岸走到那些沼泽，再尽量往前，直到望见开阔的水面。倒不是我不喜欢内陆风光：没有人会比我更喜欢，只是海是对我四周狭小天地的一种矫正。海上的船扬帆驶向地球的另一端，它仿佛把我同我那个教区气十足的社会之外的广大世界连结了起来。
 
@@ -677,9 +677,9 @@ I said that Christianity was essentially the religion of the unknown and of the 
 ===Chinese===
 C——镇便是如此，我置身其间的人们便是如此。试用期结束后，安排我即刻上任，我便落了脚——住在一位裁缝店铺楼上的两个房间里；这位裁缝兼任教堂看门人、引座员和司事。教堂有一笔小小的捐助基金，每年五十镑，我收入的其余部分来自座位租金，我接手时，这部分还超不过七十镑。
 
-蒙接纳后我讲道的头一个星期日，是十一月里一个阴沉的日子，我心里却毫无阴沉。过去四个星期会众增加了很多，眼前新生活的前景令我振奋。这似乎是个合适的时机，可以就基督教及其特殊之处总论一番。我开宗明义地指出：世上兴起的每一种哲学与宗教，都是对当时一个恳切提出的问题的回答；是为应对某种极端重压而提出的疗方。宗教与哲学并非闲人坐着想出来的——「让我们来建一套关于宇宙的信仰体系吧；关于不朽、关于罪，我们该怎么说？」云云。若无先行的迫需，便不会有宗教；生死大问题，也唯有在那迫需的重压之下方能解决。斯多噶派的道德产生于罗马的时势：那时学者与虔诚者无事可为，只能锻炼自己的膝盖与脊背，去扛起一副无可逃卸的重担。他不得不为贫穷与迫害的苦痛找一副平衡的砝码，他找到了，那就是否认它们有触及自己的力量。基督教亦然。
+蒙接纳后我讲道的头一个星期日，是十一月里一个阴沉的日子，我心里却毫无阴沉。过去四个星期会众增加了很多，眼前新生活的前景令我振奋。这似乎是个合适的时机，可以就基督教及其特殊之处总论一番。我开宗明义地指出：世上兴起的每一种哲学与宗教，都是对当时一个恳切提出的问题的回答；是为应对某种极端重压而提出的疗方。宗教与哲学并非闲人坐着想出来的——“让我们来建一套关于宇宙的信仰体系吧；关于不朽、关于罪，我们该怎么说？”云云。若无先行的迫需，便不会有宗教；生死大问题，也唯有在那迫需的重压之下方能解决。斯多噶派的道德产生于罗马的时势：那时学者与虔诚者无事可为，只能锻炼自己的膝盖与脊背，去扛起一副无可逃卸的重担。他不得不为贫穷与迫害的苦痛找一副平衡的砝码，他找到了，那就是否认它们有触及自己的力量。基督教亦然。
 
-耶稣（Jesus）是一个贫穷而孤独的思想者，面前对峙着两个庞大得令人生畏的组织——犹太教祭司体系与罗马国家。祂宣讲天国的道理；祂训练自己去信奉灵魂的绝对王权，祂自己灵魂的绝对王权；祂告诉我们，每个人都当学会在自己的思想里、自己的幻象里寻得平安。这是极难做到的事；最难的是相信：我至高的幸福，就在于我对一切美的事物的领会。倘若我独自一人看日出，看晚间的星星出来，或者感受到男人或女人的爱——我本该对自己说：「此外别无他物。」可是人们不肯止步于此；他们不知足，永远追逐着一个在面前飞逃的影子，一个永远兑现不了承诺的身外之物。
+耶稣（Jesus）是一个贫穷而孤独的思想者，面前对峙着两个庞大得令人生畏的组织——犹太教祭司体系与罗马国家。祂宣讲天国的道理；祂训练自己去信奉灵魂的绝对王权，祂自己灵魂的绝对王权；祂告诉我们，每个人都当学会在自己的思想里、自己的幻象里寻得平安。这是极难做到的事；最难的是相信：我至高的幸福，就在于我对一切美的事物的领会。倘若我独自一人看日出，看晚间的星星出来，或者感受到男人或女人的爱——我本该对自己说：“此外别无他物。”可是人们不肯止步于此；他们不知足，永远追逐着一个在面前飞逃的影子，一个永远兑现不了承诺的身外之物。
 
 我说，基督教本质上是无名者与孤独者的宗教，是那些不成功者的宗教。它是这样一种人的宗教：一生思虑甚多，交游甚少，而其思想也一无所成。同一主题我还讲了许多，如今都忘了。
 
@@ -695,7 +695,7 @@ In June next year my holiday came, and I went away home to my father’s house. 
 
 
 ===Chinese===
-礼拜结束后，我走进楼下的法衣室。除房东、那位看门人外，无人走近我；他说了句「下雨了」，便即刻走去熄灯锁门。我没有带伞，只好冒雨走出去。到家时，我的晚饭——面包、干酪，外加一品脱啤酒——已摆在桌上，但显然，谁都觉得夜到那般时辰没有必要再生火了。我身心俱疲，歇斯底里地在屋里来回踱了几个钟头。一旦与事实本身面面相对，我讲道的全部内容似乎都成了十足的虚妄；我痛责自己，自己的信条竟经不起一个钟头实际试炼的重压。
+礼拜结束后，我走进楼下的法衣室。除房东、那位看门人外，无人走近我；他说了句“下雨了”，便即刻走去熄灯锁门。我没有带伞，只好冒雨走出去。到家时，我的晚饭——面包、干酪，外加一品脱啤酒——已摆在桌上，但显然，谁都觉得夜到那般时辰没有必要再生火了。我身心俱疲，歇斯底里地在屋里来回踱了几个钟头。一旦与事实本身面面相对，我讲道的全部内容似乎都成了十足的虚妄；我痛责自己，自己的信条竟经不起一个钟头实际试炼的重压。
 
 挨到天快亮我才上床，却睡不着；星期一晦暗的日光到来时，一切支撑都已消散，我仿佛正沉入一口无底的深渊。我一周坏似一周，忧郁定下了一个固定的形状。我脑子里生出一个念头：我的脑子正在坏掉。这是我头一次结识疑病症（hypochondria）这最可怕的疾病。我如今知道——尽管实际上只信一半——当时并不知道：这种固定形状正是此病常见的症候；整体的虚弱会显形为某种明确的恐怖，随着健康的恢复而逐渐消退。
 
@@ -742,9 +742,9 @@ This story greatly impressed me, and I date from it a distinct disinclination to
 
 ===Chinese===
 
-用不从国教派的说法，我“安顿”下来至今已有将近十八个月了。患病期间我对工作无心无力，所讲的道甚是贫乏，倒也没有引起什么特别的猜疑。但随着精力渐渐恢复，我读书的爱好复苏了，那些一度沉睡的问题又一一浮现。有一段时期，我依旧像当年在学院里对付赎罪论那样来对付它们。我说耶稣是真正的逾越节羔羊，因为借着祂的死，世人得蒙拯救，脱离罪恶及其后果；我说信基督，也就是爱基督，比遵行律法更能救赎世人。这一切也许都是真的，但真理须放在关系中看。当我明知自己赋予这些话何种理解，却把它们讲给那些自称信奉《威斯敏斯特信条》的人听时，它们就不是真的了。传讲这套话的讲道人所用的词汇，自有其确定的含义，且数百年来一贯如此。这些词一上他的口，他不可能停下来逐一加上自己的解释，于是听众便处在一种虚妄的境地，把他想象得远比他实际的情形正统得多。
+用不奉国教派的说法，我“安顿”下来至今已有将近十八个月了。患病期间我对工作无心无力，所讲的道甚是贫乏，倒也没有引起什么特别的猜疑。但随着精力渐渐恢复，我读书的爱好复苏了，那些一度沉睡的问题又一一浮现。有一段时期，我依旧像当年在学院里对付赎罪论那样来对付它们。我说耶稣是真正的逾越节羔羊，因为借着祂的死，世人得蒙拯救，脱离罪恶及其后果；我说信基督，也就是爱基督，比遵行律法更能救赎世人。这一切也许都是真的，但真理须放在关系中看。当我明知自己赋予这些话何种理解，却把它们讲给那些自称信奉《威斯敏斯特信条》的人听时，它们就不是真的了。传讲这套话的讲道人所用的词汇，自有其确定的含义，且数百年来一贯如此。这些词一上他的口，他不可能停下来逐一加上自己的解释，于是听众便处在一种虚妄的境地，把他想象得远比他实际的情形正统得多。
 
-有一段时期我便落进了这个圈套，直到有一天，我碰巧读到巴兰（Balaam）的故事。巴兰尽管一心想为巴勒（Balak）说些顺耳的吉言，神却把当说的话放在了他口中。他到了巴勒那里，咒诅不来，只得祝福。巴勒大为不满，心想换个地方或许能改一改巴兰的性子，便领他离开巴力的高处，到琐菲的田野，上了毗斯迦山顶。可就是在毗斯迦山上，巴兰依然说不出更好的话来。连折中妥协也不可能，第二回的祝福比头一回更加斩钉截铁。先知被自己所传的信息逼得紧了，喊道：“神非人，必不致说谎；也非人子，必不致后悔。他说话岂不照着行呢？他发言岂不要成就呢？我奉命祝福，神也曾赐福，此事我不能翻转。”
+有一段时期我便落进了这个圈套，直到有一天，我碰巧读到巴兰（Balaam）的故事。巴兰尽管一心想为巴勒（Balak）说些顺耳的吉言，神却把当说的话放在了他口中。他到了巴勒那里，咒诅不来，只得祝福。巴勒大为不满，心想换个地方或许能改一改巴兰的性子，便领他离开巴力的高处，到琐菲的田野，上了毗斯迦山顶。可就是在毗斯迦山上，巴兰依然说不出更好的话来。连折中妥协也不可能，第二回的祝福比头一回更加斩钉截铁。先知被自己所传的信息逼得紧了，喊道：“神非人，必不致说谎；也非人子，必不致后悔。祂说话岂不照着行呢？祂发言岂不要成就呢？我奉命祝福，神也曾赐福，此事我不能翻转。”
 
 这样的结果自然令人大为不满，于是巴兰受到请求：倘若不能咒诅，至少也当免了祝福。回答依旧是那一套。“我岂不是告诉你说，凡耶和华所说的，我必须遵行吗？”于是又试了第三次换地方，巴兰上了毗珥山顶。这一回比先前更糟。耶和华的灵临到他身上，他迸出凯旋的预言，预示以色列日后的荣耀。巴勒勃然大怒提出抗议，巴兰却全然不为所动。“巴勒若将他满屋的金银给我，我行大事小事也不得越过耶和华的口；耶和华说什么，我就说什么。”
 
@@ -769,9 +769,9 @@ It was my custom on Saturdays to go out for the whole of the day by the river, s
 > 那才更合乎他作为门徒的职分，因为他所跟从的那一位，除了耶稣基督并他钉十字架，并不知道别的。先生，我并不想把宗教这类题目上的争议话头引进贵报的版面——那本是拨作他用的——但我必须获准指出：一位牧师若挑动这一阶级敌视那一阶级，我看不出他的功用如何能得其激励。他应当像古时苦难中的寡妇那样，保守自己纯洁无玷，不染世俗。我们当中许多人，怎能在一个平日像旁人一样为污水坑争辩、因而沾染污点的人手里，于安息日领受那荣耀的福音呢？再者，先生，关于一位福音牧师竟帮着把难当的重担——就是说，捐税——捆到众人肩上，我就更不必多说了。诚然，先生，一位传讲上帝羔羊之宝血——那血为使罪得赦而流——的牧师，理应*反对*重担。——先生，我是您顺命的仆人，
 > “一位基督徒商人。”
 
-这封妙信出自谁的手笔，我毫不怀疑。斯内尔（Snale）先生的笔迹字字可辨。他喜好作宗教诗，有一回我们还不得不听主日学校的孩子们唱他写的一首赞美诗。信中那两行诗毫无疑问是他的手笔。再者，他虽一辈子常去礼拜堂，引用圣经却总是张冠李戴。经文于他并无确定的含义，因此也就没有什么能拦住他把这节经文的结尾接到那节经文的开头上去。斯内尔先生还动辄“看不出”。这说法他从哪里学来我不知道，只是他很喜欢，总挂在嘴上。不过，我并没有外在的证据证明与我为敌的正是他，便隐忍不发。在那次公众大会上，有一位从大厅后排起身发言的人支持过我，那人我从未见过。他讲得极为出色，显然受过教育，我对他颇有些好奇。
+这封妙信出自谁的手笔，我毫不怀疑。斯内尔先生的笔迹字字可辨。他喜好作宗教诗，有一回我们还不得不听主日学校的孩子们唱他写的一首赞美诗。信中那两行诗毫无疑问是他的手笔。再者，他虽一辈子常去礼拜堂，引用圣经却总是张冠李戴。经文于他并无确定的含义，因此也就没有什么能拦住他把这节经文的结尾接到那节经文的开头上去。斯内尔先生还动辄“看不出”。这说法他从哪里学来我不知道，只是他很喜欢，总挂在嘴上。不过，我并没有外在的证据证明与我为敌的正是他，便隐忍不发。在那次公众大会上，有一位从大厅后排起身发言的人支持过我，那人我从未见过。他讲得极为出色，显然受过教育，我对他颇有些好奇。
 
-星期六整天到河边、朝着海的方向出游，为星期日做准备，这是我的习惯。那天我带着一身疲乏往回走，在一道栅栏踏凳旁迎面遇见的正是这个人。他向我道了声晚上好，接着便为我的发言向我道谢，说了许多恭维话。我问他，同我说话的这位有幸是谁，他告诉我说，他叫爱德华·吉本·马登（Edward Gibbon Mardon）。“原先叫爱德华·吉布森·马登（Edward Gibson Mardon），先生，”他含笑说道。“吉布森是一位有钱的老姑母的名字，家里指望她能给我些好处，可我厌恶她，从不上她的门。我不明白凭什么要让我挂她的标签；再说，爱德华·吉布森同爱德华·吉本——《*罗马帝国衰亡史*》那位不朽的作者——又实在太相像，我便去掉那个‘*s*’，添进去一个‘*b*’。我不过是《哨兵报》上的一个排字工，星期六下午报纸一出便是我的假日，除非有采访报道的活儿——那种事我偶尔也得分心去管。”
+星期六整天到河边、朝着海的方向出游，为星期日做准备，这是我的习惯。那天我带着一身疲乏往回走，在一道栅栏踏凳旁迎面遇见的正是这个人。他向我道了声晚上好，接着便为我的发言向我道谢，说了许多恭维话。我问他，同我说话的这位有幸是谁，他告诉我说，他叫爱德华·吉本·马登（Edward Gibbon Mardon）。“原先叫爱德华·吉布森·马登（Edward Gibson Mardon），先生，”他含笑说道。“吉布森是一位有钱的老姑母的名字，家里指望她能给我些好处，可我厌恶她，从不上她的门。我不明白凭什么要让我挂她的标签；再说，爱德华·吉布森同爱德华·吉本——《罗马帝国衰亡史》那位不朽的作者——又实在太相像，我便去掉那个‘*s*’，添进去一个‘*b*’。我不过是《哨兵报》上的一个排字工，星期六下午报纸一出便是我的假日，除非有采访报道的活儿——那种事我偶尔也得分心去管。”
 
 ===Original===
 
@@ -903,9 +903,9 @@ It took but a very few hours to excite me to distraction. I had gone on for year
 
 ===Chinese===
 
-多年以前，我上大学之前，还在主日学校做教师的时候，我爱上了我的一位同事，我们订了婚。她是其中一位执事的女儿。她有一张含笑的、俊俏的、活泼的脸；在学校联欢、郊游和礼拜堂的事务上，不知怎么总冲在前头；她还有一种泼辣的风致，对许多男人来说，这比美貌更能罗致人心。她什么书也不读；她太好动、太喜欢外表的热闹，顾不上读书，正统或异端的问题也从来没有搅扰过她的头脑。我就任牧师之后，我们照常通信；我知道，她的亲友正等着我择定婚期。然而，尽管我们彼此通信仍旧一如既往地情意绵绵，一场革命却已经发生。我全然没有察觉，因为我们订婚太久，我从未考虑过有任何破裂的可能。
+多年以前，我上学院之前，还在主日学校做教师的时候，我爱上了我的一位同事，我们订了婚。她是其中一位执事的女儿。她有一张含笑的、俊俏的、活泼的脸；在学校联欢、郊游和礼拜堂的事务上，不知怎么总冲在前头；她还有一种泼辣的风致，对许多男人来说，这比美貌更能罗致人心。她什么书也不读；她太好动、太喜欢外表的热闹，顾不上读书，正统或异端的问题也从来没有搅扰过她的头脑。我就任牧师之后，我们照常通信；我知道，她的亲友正等着我择定婚期。然而，尽管我们彼此通信仍旧一如既往地情意绵绵，一场革命却已经发生。我全然没有察觉，因为我们订婚太久，我从未考虑过有任何破裂的可能。
 
-然而，一个星期一的早晨，我收到她一封信。她不常在星期日写信，因为她对在那一天写信怀着宗教上的忌讳。不过这封信事出紧急：她告诉我，住她父亲家的一位姑母刚刚去世，她叔叔想让她去住些日子，照看留下的几个小孩子。她说，亲爱的姑母死得很美，一心仰赖救赎主的功德。她还极婉转地补了一句：她本可以立刻就去叔叔家，只是她听说我们不久就要成婚，不愿意离家太久。她显然巴望我告诉她该怎么办。
+然而，一个星期一的早晨，我收到她一封信。她不常在星期日写信，因为她对在那一天写信怀着宗教上的忌讳。不过这封信事出紧急：她告诉我，住她父亲家的一位姑母刚刚去世，她姑父想让她去住些日子，照看留下的几个小孩子。她说，亲爱的姑母死得很美，一心仰赖救赎主的功德。她还极婉转地补了一句：她本可以立刻就去姑父家，只是她听说我们不久就要成婚，不愿意离家太久。她显然巴望我告诉她该怎么办。
 
 这封信，如我所说，星期一到我手里，那时我刚熬过一个比往常更荒凉的星期日，疲惫不堪。我立刻意识到，我对她的感情——倘若曾经真有过——已经消逝了。我看见眼前横着漫长岁月的婚姻生活，没有一丝同情；一想到拿这样一位妻子怎么办，我便不寒而栗。我怎么带她去见马登？又怎么请马登来见我？说来奇怪，最受熬煎的竟是我的自尊。我相信，只要娶的是一个我能够引见给朋友们、而朋友们也会赞赏的女人，便连家中的龃龉我也忍受得了。我从来不曾有女人那种无私；然而我一向更在意人们尊重我的妻子，胜过尊重我本人，随时随地，只要她能被带进光里，我自己退到阴凉地里也甘愿。这谈不上高尚。它多半是自我中心的一种晦暗形式；但无论如何，我一向如此。
 
@@ -936,7 +936,7 @@ As I proceeded with my tale, the change that came over her was most remarkable. 
 
 ===Chinese===
 
-终于，走得筋疲力尽，我转身回家，偏离了直路，不知不觉走过阿伯姊妹（the Misses Arbour）住的那所房子。我头昏乏力，一股善意的灵感促使我登门。我进去了，发觉两姊妹中年幼的那位不在家。一阵突然的歇斯底里袭上我来，我要了一杯水。阿伯小姐把水给我之后，在壁炉边坐下，正对着我坐的那一侧，有好一会儿无声。我说了句无关痛痒的闲话，她却不回答，只静静地说：“拉瑟福德先生，您受了惊；但愿没遇到什么意外。”
+终于，走得筋疲力尽，我转身回家，偏离了直路，不知不觉走过阿伯姊妹住的那所房子。我头昏乏力，一股善意的灵感促使我登门。我进去了，发觉两姊妹中年幼的那位不在家。一阵突然的歇斯底里袭上我来，我要了一杯水。阿伯小姐把水给我之后，在壁炉边坐下，正对着我坐的那一侧，有好一会儿无声。我说了句无关痛痒的闲话，她却不回答，只静静地说：“拉瑟福德先生，您受了惊；但愿没遇到什么意外。”
 
 怎么开始的我说不清，只觉得满腹的事一齐涌到唇边，我声音发颤，把它们全告诉了她。我想象不出是什么迷住了我，竟让她做了我的心腹。我本来羞怯、拘谨、自负，若在平常的心境，宁可死也不肯吐露秘密的半个字；可她那张温柔甜美的脸把我完全降服了。
 
@@ -975,7 +975,7 @@ Miss Arbour continued: “Mr. Hexton after a while gave me to understand that h
 
 “就这样我结了婚，去一座烟熏火燎的工厂镇上住，远离了我所有的朋友。我的不幸是渐渐醒来的，醒得却仍很快。我叫人把我的书运了下来。当着赫克斯顿先生的面开箱取书，一想到把我心爱的老友排上起居室的书架，我便眉飞色舞。我把书摆上几层空书架时，他看在眼里；第二天他却说，他想在那里摆一只标本狗，还说我的书——尤其它们都已破旧——最好搬到楼上去。
 
-“婚后不久，我们免不了要请几回客。牧师偕夫人同几位朋友来用茶，谈话转到了聚会，转到了若不预备消遣、冬夜何其无聊。我力陈有理性的人不该倚赖幼稚的游戏，理应能靠谈话自遣自娱。我说，谈话——不是闲话，是谈话——比下棋比罚物游戏更合我的意；接着我想起了考珀（Cowper）的几行诗——
+“婚后不久，我们免不了要请几回客。牧师偕夫人同几位朋友来用茶，谈话转到了聚会，转到了若不预备消遣、冬夜何其无聊。我力陈有理性的人不该倚赖幼稚的游戏，理应能靠谈话自遣自娱。我说，谈话——不是闲话，是谈话——比下棋比罚物游戏更合我的意；接着我想起了考珀的几行诗——
 
 ===Original===
 
@@ -1021,7 +1021,7 @@ I ventured to repeat this verse, and when I had finished, there was a pause for 
 
 ===Chinese===
 
-“我知道实情是怎样的。他也许日子过得略微超出了收入；至于学校，他的品味本较高雅，渴望教给孩子们一点超出所谓“算术”和簿记的东西——那类本领，他们若进他这种身份的人通常送儿子去的那种学校，学的便只有这些；至于海边，他的妻子病着，他知道一点新鲜空气、换一换环境便能使她复原，便不忍看她在这烟熏的街上受苦。
+“我知道实情是怎样的。他也许日子过得略微超出了收入；至于学校，他的品味本较高雅，渴望教给孩子们一点超出所谓‘算术’和簿记的东西——那类本领，他们若进他这种身份的人通常送儿子去的那种学校，学的便只有这些；至于海边，他的妻子病着，他知道一点新鲜空气、换一换环境便能使她复原，便不忍看她在这烟熏的街上受苦。
 
 “于是我说，听见这个可怜人挨骂，我心里难受；他做得不对，这无疑问，可当年被带到耶稣面前的那个女人又何尝不是；又说在我看，爱心，或者说宽大的心肠，能遮掩许多的罪。我还补了一句：人人永远像商量好了似的一齐抛下倒霉的人，这里面有一种可怕的东西。我有点激动，不巧打翻了一只茶杯。本没造成什么损失；坐在我旁边的丈夫若肯装作没看见，本可以毫无风波。可他大惊小怪起来，嚷道：‘哦，亲爱的，千万当心！快拉铃，不然全要透过桌布淌下去了。’我慌忙起身照办，偏偏带动了摊在我膝上的桌布；一只盘子摔下去碎了；一切都乱了套；我又羞又辱。
 
@@ -1121,7 +1121,7 @@ I came home thoroughly beaten with fatigue, and went to bed. Fortunately I sank 
 
 ===Chinese===
 
-“我的好先生，你正在同那灵魂的大敌讨价还价。哦！你若知道——你*能*知道就好了——你躲避他时定会斩钉截铁，如同脚下突然裂开地狱时那样毫不迟疑。别管将来。你唯一要做的，是那件离你最近、神为你安排的事。《诗篇》119 篇怎么说？——‘你的话是我脚前的灯。’应许给我们的光，并不能照亮百里之外的路，却照亮下一步的脚；走了这一步，再一步的光也随之而来。全能者的默示临到我，也不能把我传给你的信息说得更明白了。恕我直言——我知道你是牧师，或许我不该这样同你说话，可我是个老太婆了。倘若不是想到这故事能救你脱离那比死更糟的东西，你永远不会从我口中听到我的历史。”
+“我的好先生，你正在同那灵魂的大敌讨价还价。哦！你若知道——你*能*知道就好了——你躲避他时定会斩钉截铁，如同脚下突然裂开地狱时那样毫不迟疑。别管将来。你唯一要做的，是那件离你最近、神为你安排的事。《诗篇》119 篇怎么说？——‘你的话是我脚前的灯。’应许给我们的光，并不能照亮百英里之外的路，却照亮迈出的下一步；走了这一步，再一步的光也随之而来。全能者的默示临到我，也不能把我传给你的信息说得更明白了。恕我直言——我知道你是牧师，或许我不该这样同你说话，可我是个老太婆了。倘若不是想到这故事能救你脱离那比死更糟的东西，你永远不会从我口中听到我的历史。”
 
 这时有人敲门，阿伯小姐的妹妹走了进来。寒暄几句之后，我便告辞步行回家。我整个人都懵了。谁能想见，那张安详的脸背后竟藏着这样悲剧的深渊，她那井然的刻板，竟像火山土上的青草鲜花，底下蛰伏着维苏威的烈火？我算是全然看错了人；而我由此受了一课——此后又一再再受的一课——在男男女女的身上，覆盖着平常外表的，是阳光从未照入的无名深渊，唯有极难得的机缘才使它显露。
 
@@ -1192,7 +1192,7 @@ But the greatest difficulty was the inability to believe that the Almighty inten
 
 ===Chinese===
 
-第二天早晨，我收到她父亲的信，说不管我是不是一位论派，我对埃伦的行为已足以表明，我就是一位论派也不为过。总之，他禁止她再与我往来。等我重新在我的孤独里安顿下来，回想所发生的一切时，我有一种罪人的自责，却又指不出自己犯了什么罪。我同意阿伯小姐（Miss Arbour）的看法：一个年轻人发现自己铸成了大错而不去纠正，无论纠正起来多么痛苦，都是糊涂透顶。但埃伦是个受害者，这一点我不否认。然而，倘若真有什么罪加在她身上，那罪在我们分手之前许久就已经犯下了。那罪十分之九是过失，十分之一是更可憎的东西；而最糟的是，人生在世，再没有比选择一个与之共同生活的女人更要紧的事，却也再没有一件事，人比在这件事上更容易自欺。
+第二天早晨，我收到她父亲的信，说不管我是不是一位论派，我对埃伦的行为已足以表明，我就是一位论派也不为过。总之，他禁止她再与我往来。等我重新在我的孤独里安顿下来，回想所发生的一切时，我有一种罪人的自责，却又指不出自己犯了什么罪。我同意阿伯小姐的看法：一个年轻人发现自己铸成了大错而不去纠正，无论纠正起来多么痛苦，都是糊涂透顶。但埃伦是个受害者，这一点我不否认。然而，倘若真有什么罪加在她身上，那罪在我们分手之前许久就已经犯下了。那罪十分之九是过失，十分之一是更可憎的东西；而最糟的是，人生在世，再没有比选择一个与之共同生活的女人更要紧的事，却也再没有一件事，人比在这件事上更容易自欺。
 
 我回来后听说马登病了，恐怕会死。我不在的期间，郡里举行了一场竞争激烈的选举，我们镇是投票点之一。下层民众狂热地拥护托利党。竞选白热之际，暴民在马登上工的路上袭击了他，骂他是共和党徒、无神论者。为了证明他们的有神论，他们用千百句咒骂诅咒他，把他毒打得如此厉害，那一惊一痛几乎致命。我立即去探望他，见他痛苦很深，自知好转无望，却极其安宁。
 
@@ -1230,7 +1230,7 @@ Notwithstanding the transparent artifice of the last paragraph, there was no dou
 马登竟好了起来，人人都感意外。他节制的习惯这时帮了他，叫那些更放纵的邻居啧啧称奇——他们惯于热腾腾的夜宵，外加餐后的威士忌兑水。与此同时，我在教职上陷入了前所未有的困境。如今想来，奇怪的是竟没有人更早拦住我。我全然不合正统，纯然因为信不下去；可以说我真正还信的信条，目录短得很。礼拜堂里历来传讲的那些教义，我一概讲不下去了，便竭力避免正面冲突，取圣经人物做题目，就着圣经里的线索加以铺陈，略去超自然的部分不谈。我得以拖这么久，主要因为小镇的偏僻和听众的无知。马登和他女儿常来听我讲道，我相信，这比讲坛上讲出的任何教义，终究更惹起了疑心。一个星期六的早晨，《哨兵报》上登出了下面这封信：
 
 
-> “**先生**——上星期日傍晚，我碰巧走进了一座离水巷（Water Lane）不满一百英里的礼拜堂。先生，那是个明媚的傍晚，而
+> “**先生**——上星期日傍晚，我碰巧走进了一座离水巷不满一百英里的礼拜堂。先生，那是个明媚的傍晚，而
 > 正循着各自的轨道环行，与月亮一道，不由得令我想起那为使罪得赦而流的宝血。先生，怀着这样调试好的心境，我走进了礼拜堂。我指望听到些关于那《万古磐石》的话——正如诗人所歌咏的，我们日后必愿藏身其中。可是，先生，占据那讲坛的是个年轻人，一看便知是个年轻人，令我痛心的是，我发现人类哲学那股污浊的洪流已经漫过本镇，正在把那在基督耶稣里的真理摧折枯萎。多年以前，那座讲坛发出的声音毫不含糊，那里传扬的是荣耀的福音——可不是什么*德国式福音*，先生——传扬我们的败坏，传扬我们借基督耶稣得救。先生，我很想知道，那些捐资建堂、如今在主里安睡于那墓园中的亲爱的先人，倘若从坟墓里起来，再坐进那些座位，听见我所听见的——一篇简直像平日演讲的道——会作何感想。先生，我既路经此镇，若不把上述事实奉告于你，若不发出一声谦卑的警示，出自——
 > 先生，你的忠实的，
 > “一位基督徒旅人。”
@@ -1450,7 +1450,7 @@ Presently she ceased. There was silence for a moment. I looked round, and saw th
 
 “我相信，你还从来没有听过玛丽唱歌呢。”
 
-玛丽推辞，说家里没有钢琴，拉瑟福德先生不会爱听她那没有伴奏的微弱歌喉。可我也再三申明我愿意听，她便取出了《弥赛亚》（Messiah）。她父亲从口袋里摸出一支音叉，敲响之后，玛丽站起来，唱起了“他被藐视”。她的声音并不洪亮，却纯正清亮；她唱得那般完美得体，这完美唯独出自一种愿荣耀救主的心愿。这支歌于我一直有一种深透的魅力。一部分是由于联想。那些词句与音调，既曾被我们所爱的人用来寄托他们的情感，等我们自己用来寄托自己的情感时，便加倍地富于表现力。这支歌之有力量，也因为它以音乐上极致的温柔与刚强，揭示了耶稣的故事那种感染力的秘密。没有人胆敢喊出，*那也是我的光景*；然而最贫穷、最卑微的灵魂，也有权利从“耶稣是个多受痛苦、常经忧患的人”这句话里得到安慰。
+玛丽推辞，说家里没有钢琴，拉瑟福德先生不会爱听她那没有伴奏的微弱歌喉。可我也再三申明我愿意听，她便取出了《弥赛亚》（Messiah）。她父亲从口袋里摸出一支音叉，敲响之后，玛丽站起来，唱起了“祂被藐视”。她的声音并不洪亮，却纯正清亮；她唱得那般完美得体，这完美唯独出自一种愿荣耀救主的心愿。这支歌于我一直有一种深透的魅力。一部分是由于联想。那些词句与音调，既曾被我们所爱的人用来寄托他们的情感，等我们自己用来寄托自己的情感时，便加倍地富于表现力。这支歌之有力量，也因为它以音乐上极致的温柔与刚强，揭示了耶稣的故事那种感染力的秘密。没有人胆敢喊出，*那也是我的光景*；然而最贫穷、最卑微的灵魂，也有权利从“耶稣是个多受痛苦、常经忧患的人”这句话里得到安慰。
 
 不知为了什么缘故，或者为了许多缘故，玛丽的歌声缠进了我存在的最中心。我仿佛在倾听一切人类价值与天才的悲剧。一团东西涌上我的喉咙，泪水涨到我的眼眶，我只得硬生生把它压下去。
 
@@ -1466,7 +1466,7 @@ I waited in silence for about twenty minutes, and my friend the dealer then came
 I was somewhat taken aback at finding in the Bible a discourse which had been left by one of my predecessors. It was a funeral-sermon, neatly written, and had evidently done duty on several occasions, although the allusions in it might be considered personal. The piety and good works of the departed were praised with emphasis, but the masculine pronouns originally used were altered above the lines all throughout to feminine pronouns, and the word “brother” to “sister,” so that no difficulty might arise in reading it for either sex. I was faint, benumbed, and with no heart for anything. I talked for about half-an-hour about what I considered to be the real meaning of the death of Christ, thinking that this was a subject which might prove as attractive as any other.
 
 ===Chinese===
-全国各地旧长老会礼拜堂，有许多已改宗一位论（Unitarian）；偶尔，甚至在一座农业村落里，也会见到一座体面的红砖建筑，是安妮女王（Queen Anne）时代的遗物，其中少数十八世纪异端的子孙，至今仍在作证，反对三位一体与耶稣基督的神性。大体说来，这些礼拜堂的会众寥寥无几，但它们往往拥有捐赠产业，因此得以维持门户开放。
+全国各地旧长老会礼拜堂，有许多已改宗一位论；偶尔，甚至在一座农业村落里，也会见到一座体面的红砖建筑，是安妮女王（Queen Anne）时代的遗物，其中少数十八世纪异端的子孙，至今仍在作证，反对三位一体与耶稣基督的神性。大体说来，这些礼拜堂的会众寥寥无几，但它们往往拥有捐赠产业，因此得以维持门户开放。
 在离我约十英里的地方，有一处散漫铺开、半村半镇的大地方，名叫 D——，那里便有这样一座礼拜堂，其时讲席虚位。圣俸约每年 100 镑。当地头面人物是个小杂货商，在村街正中开着一间铺子；我与他略有往来，因为我曾应承给他儿子补几课，好让他考取一所寄宿学校。我口袋里的钱已所剩无几；我想他们不至要我做什么不诚实的事，前景虽不鼓舞人心，我还是表示愿意被列为候选人。
 于是一两周内，我便受邀前来讲道。我已窘迫到如此地步，主日早晨只得徒步走完全程；又因无人邀我到家中做客，我便径直去了礼拜堂，在墓园里徘徊，直到一个女人来打开了后门。我说明来意身份，便在法衣室里一张温莎椅上坐下，靠着一张小厨房桌。天气很冷，却没有生火，也没有备下生火的迹象。壁炉架上有一瓶水和一只玻璃杯，但那水显然已经放了些时日，不怎么诱人。
 我默默等了约二十分钟，我那位杂货商朋友才进来，握过手，说了句天气真冷，便向我要赞美诗的篇目。我把篇目给了他，随即登上讲坛。我发觉自己置身于一座相貌平平的建筑里，设计容量约二百人。我对面有一座楼座，堂中摆满高高的深棕色厢式长椅，紧挨我左右的一两张围着褪色的绿帷。我数了数听众，不多不少正好十七位，包括坐在门边长凳上的两位老佃工。楼座空空如也，只有一架小风琴——我想它叫塞拉菲娜琴（seraphine）——由一位年轻女子弹奏。杂货商报出赞美诗，用男低音唱着曲调，为琴伴奏。其余会众中或可听出一丝微弱的吟哦，但也仅此而已。
@@ -1539,7 +1539,7 @@ I often wondered that Mr. Lane retained his business, and, indeed, he would hav
 我在村中期间，出了一桩引起轩然大波的事。她的儿子在铺子里帮佣，家中当时还有个模样周正、爱干净的小女仆。莱恩太太（Mrs. Lane）——我的这位朋友便姓莱恩——原已动过辞退她的念头，因为以她素来的敏锐，她觉得自己在儿子对这姑娘的态度里看出了一点异样。可是有一天早晨，儿子和姑娘双双不见了，桌上留着一封信，说他们已在约二十英里外的一座镇子上成了亲。
 这一下打击非同小可，七嘴八舌，议论纷纭，把主意搅得愈发混乱。莱恩太太话不多说，却片刻也不曾动摇。她把丈夫撇下去“斟酌该怎么办”，自己套出双轮单马车，亲自赶到儿子的住处，出现在惊愕不已的儿媳面前；儿媳双膝跪倒，哀求怜悯。“亲爱的，”莱恩太太说，“立刻起来；你就是我的女儿。别再多说一句。我是来看看你们缺什么的。”说着亲切地吻了她。这姑娘本质原是个好姑娘。经此一举，她对旧日的主母、新生的母亲感念至深，心灵的最深处豁然敞开，从此以近乎虔敬的热忱爱着莱恩太太。她又稍受调教，程度追上了丈夫；这样美满的婚姻，我再未见过第二桩。莱恩太太把她做的事告诉了我，却对之并无一套理论。她只说，她知道这样做是对的。
 她极喜欢清早起身出门，在这样一座村子里，这癖好近乎癫狂。清晨五点，她常在自己的花园里流连。她极爱家中的井然秩序，把家务治理得井井有条；但我想，我从不曾撞见她忙到那种地步——忙到不能轻而易举、且看不出半点牺牲地丢下手头的事，过来同我说话。
-正如我说过的，我所栖身的书本世界于她几乎全然封闭，然而全村之中，唯有她一人的谈吐能超脱琐屑与私人，升入普遍的境域。我如此絮絮地描画她——只怕终究画不出她的影象——因为她于我有无可估量的益处。我因缺乏生气而恹恹，而她本人一在场，那充沛蓬勃的活力便如山间的空气。况且，她并不大受我那些哲学困厄的搅扰；那些困厄不曾行经她的路。她的世界是男女世人的世界——尤其是她相识的那些人——而那正是一个于我大有益处的栖身之所。她于我愈发紧要，还因为在我们那个小圈子之外，别无任何社交可言。国教会和其他非国教宗派，都视我们为非基督徒。
+正如我说过的，我所栖身的书本世界于她几乎全然封闭，然而全村之中，唯有她一人的谈吐能超脱琐屑与私人，升入普遍的境域。我如此絮絮地描画她——只怕终究画不出她的影象——因为她于我有无可估量的益处。我因缺乏生气而恹恹，而她本人一在场，那充沛蓬勃的活力便如山间的空气。况且，她并不大受我那些哲学困厄的搅扰；那些困厄不曾行经她的路。她的世界是男女世人的世界——尤其是她相识的那些人——而那正是一个于我大有益处的栖身之所。她于我愈发紧要，还因为在我们那个小圈子之外，别无任何社交可言。国教会和其他不奉国教宗派，都视我们为非基督徒。
 我常纳罕莱恩先生的生意何以维持得下去；说实话，若不是他建立起诚实无欺的名声，招徕了顾客，他本会丢了生意——那些顾客不顾教区牧师的痛斥，宁愿买一位论派卖的还有些茶味的茶，也不愿买那位信仰三位一体的杂货商卖的淡而无味、带着木头气的东西。
 
 ## VIII Progress in Emancipation / 第八章 解脱的进展
@@ -1552,7 +1552,7 @@ One day I was walking along under the south side of a hill, which was a great pl
 He told me that he had come seven miles that morning to that spot because he knew that it was haunted by one particular species of butterfly which he wished to get; and as it was a still, bright day, he hoped to find a specimen. He had been unsuccessful for some years. Presupposing that I knew all about his science, he began to discourse upon it with great freedom, and he ended by saying that he would be happy to show me his collection, which was one of the finest in the country.
 
 ===Chinese===
-我在一位论派（Unitarian）的教会待了约莫一年。那段时日，除了与莱恩太太（Mrs. Lane）以及稍后将提到的另一位朋友的交往之外，我的生活一如既往地没有阳光、没有欢乐。试想我孤身一人过活，在田野间游荡，心思多半陷在那些无从解决的问题里——我在这些问题上从未有过寸进，它们反倒把我从本可以享受到的那一点点人生乐趣中越拖越远。
+我在一位论派的教会待了约莫一年。那段时日，除了与莱恩太太以及稍后将提到的另一位朋友的交往之外，我的生活一如既往地没有阳光、没有欢乐。试想我孤身一人过活，在田野间游荡，心思多半陷在那些无从解决的问题里——我在这些问题上从未有过寸进，它们反倒把我从本可以享受到的那一点点人生乐趣中越拖越远。
 
 有一天，我正沿着一座小山的南麓走——那是个出产蝴蝶的好地方——看见一个约莫五十岁的男人提着捕蝶网走来。他没有看见我，只顾四下找一块合适的草皮，随即坐下，取出一个三明治盒，从里面拿出午饭。他的营生并没有特别吸引我；但在那些日子里，只要遇到一个不令人反感的新面孔，我总是急切地想结识他，仿佛他兴许能为我解开一个我焦灼地渴望知道答案的秘密似的。我失望过太多次，发现谁也没有多少东西可告诉我，好奇心已稍稍减退；可即便如今，一听说任何有聪明之名的人到了我附近，我仍会坐立不安，非见不可。于是我向这位捕蝶人打了个招呼，他和善地回了礼，我们便交谈起来。
 
@@ -1569,13 +1569,13 @@ He told me that he had come seven miles that morning to that spot because he kne
 “No, not particularly. I cannot say I ever saw much pleasure in the mere classification of insects.”
 
 ===Chinese===
-「可我忘了，」他说，「逢到这种情形我总是忘——您也许对蝴蝶并无兴趣吧。」
+“可我忘了，”他说，“逢到这种情形我总是忘——您也许对蝴蝶并无兴趣吧。”
 
-「我很有兴趣。它们色彩的美丽，我极为叹赏。」
+“我很有兴趣。它们色彩的美丽，我极为叹赏。”
 
-「啊，是这样，可您不是从科学上关心它们，也不收藏它们。」
+“啊，是这样，可您不是从科学上关心它们，也不收藏它们。”
 
-「不算特别有兴趣。光是把昆虫分类，我从未觉得其中有多大乐趣。」
+“不算特别有兴趣。光是把昆虫分类，我从未觉得其中有多大乐趣。”
 
 ===Original===
 “Perhaps you are devoted to some other science?”
@@ -1585,11 +1585,11 @@ He told me that he had come seven miles that morning to that spot because he kne
 “Well, I daresay it looks absurd for a man at my years to be running after a moth. I used to think it was absurd, but I am wiser now. However, I cannot stop to talk; I shall lose the sunshine. The first time you are anywhere near me, come and have a look. You will alter your opinion.”
 
 ===Chinese===
-「那么您也许潜心于别的什么学问？」
+“那么您也许潜心于别的什么学问？”
 
-「不，没有。」
+“不，没有。”
 
-「好吧，一个我这把年纪的人还追着蛾子跑，想必显得可笑。我从前也觉得可笑，如今我可明白多了。不过，我不能停下来说话了；再耽搁就要错过阳光了。日后您几时到了我附近，请来亲眼看一看。您会改变看法的。」
+“好吧，一个我这把年纪的人还追着蛾子跑，想必显得可笑。我从前也觉得可笑，如今我可明白多了。不过，我不能停下来说话了；再耽搁就要错过阳光了。日后您几时到了我附近，请来亲眼看一看。您会改变看法的。”
 
 
 ===Original===
@@ -1602,9 +1602,9 @@ Some weeks afterwards I happened to be in the neighbourhood of the butterfly-cat
 ===Chinese===
 几个星期后，我恰巧到了捕蝶人住处附近，便登门拜访。他在家，热忱地欢迎我。他做的头一件事便是领我看他的小博物馆。那真是一场奇观：看着这些生灵一排排陈列着，注意到单一类型那令人惊叹的种种变化，我心中充满诧异。系统地观看排列成行的蝴蝶，与东一只西一只地偶见蝴蝶，完全是两回事，会催生出全然崭新的思想。我的朋友对他的题目从头到尾无一不知，我羡慕他这份精通。我常常渴求精通某一门领域，哪怕再小也好。我对许许多多的东西都懂一半或四分之一，却没有一样贯通，而且偏偏在最想有把握的时候没有把握。我们攀谈起来，他留我吃饭。我应允了，发现我这位朋友的家眷只有他孤身一人。饭后，彼此的话多了些，我便问他何时、又如何迷上了这门营生。
 
-「到下个圣诞节，就是二十六年前了，」他说，「我遭了一场大难。请原谅我提起它，因为我无从保证这看上去已经愈合的伤口不会重新溃裂。只消说一句：有十年之久，我的心思几乎全被死亡和我们死后的境况占据。这些题目对许多人有一种奇怪的魔力，因为它们容许人大做其梦，却几乎不容人思考：事实上，就这个词的正当意义而言，真正的思考在这些问题上是不可能的。从一步严谨地推进到另一步——这本是思考之所以配称思考的全部所在——在这里并不存在。谁都能就死亡和未来想入非非、说些云山雾罩的话，并且觉得自己至少在这里，同他所知道的那颗最能干的头脑平起平坐。
+“到下个圣诞节，就是二十六年前了，”他说，“我遭了一场大难。请原谅我提起它，因为我无从保证这看上去已经愈合的伤口不会重新溃裂。只消说一句：有十年之久，我的心思几乎全被死亡和我们死后的境况占据。这些题目对许多人有一种奇怪的魔力，因为它们容许人大做其梦，却几乎不容人思考：事实上，就这个词的正当意义而言，真正的思考在这些问题上是不可能的。从一步严谨地推进到另一步——这本是思考之所以配称思考的全部所在——在这里并不存在。谁都能就死亡和未来想入非非、说些云山雾罩的话，并且觉得自己至少在这里，同他所知道的那颗最能干的头脑平起平坐。
 
-「我一路阴郁地凝视着黑暗的空虚，直到整个生命对我成了虚无。我不想活了，因为并无来世存在的保证。经过最不可思议的过程，我荒废了人世，只因我在世上的时日如此短促。如今回想那些日子，回想我像活人一样躺在铅棺里的光景，我只感到十足的恐怖。一切激情、一切追求，都被那无时不在的死之感化作虚空。这样的心境持续了多年，我几乎被拖到尘土里去。
+“我一路阴郁地凝视着黑暗的空虚，直到整个生命对我成了虚无。我不想活了，因为并无来世存在的保证。经过最不可思议的过程，我荒废了人世，只因我在世上的时日如此短促。如今回想那些日子，回想我像活人一样躺在铅棺里的光景，我只感到十足的恐怖。一切激情、一切追求，都被那无时不在的死之感化作虚空。这样的心境持续了多年，我几乎被拖到尘土里去。
 
 ===Original===
 “At last, by the greatest piece of good fortune, I was obliged to go abroad. The change, and the obligation to occupy myself about many affairs, was an incalculable blessing to me. While travelling I was struck with the remarkable and tropical beauty of the insects, and especially of the butterflies. I captured a few, and brought them home. On showing them to a friend, learned in such matters, I discovered that they were rare, and I had a little cabinet made for them. I looked into the books, found what it was which I had got, and what I had not got.
@@ -1614,11 +1614,11 @@ Some weeks afterwards I happened to be in the neighbourhood of the butterfly-cat
 “However, I am not going to philosophise; I do not like it. All I can say is, that I shun all those metaphysical speculations of former years as I would a path which leads to madness. Other people may be able to occupy themselves with them and be happy; I cannot. I find quite enough in my butterflies to exercise my wonder, and yet, on the other hand, my study is not a mere vacant, profitless stare. When you saw me that morning, I was trying to obtain an example which I have long wanted to fill up a gap. I have looked for it for years, but have missed it. But I know it has been seen lately where we met, and I shall triumph at last.”
 
 ===Chinese===
-「最后，托了天大的好运，我不得不出国一趟。环境一换，又有诸务缠身，这于我是无可估量的恩惠。旅途中，那些昆虫——尤其是蝴蝶——的热带之美令我惊叹。我捕了几只，带回家来。拿给一位精于此道的朋友一看，才发现它们竟是珍稀之物；我便定做了一只小橱柜盛放它们。我翻检书籍，弄清了自己已经到手的是什么，还没有到手的又是什么。
+“最后，托了天大的好运，我不得不出国一趟。环境一换，又有诸务缠身，这于我是无可估量的恩惠。旅途中，那些昆虫——尤其是蝴蝶——的热带之美令我惊叹。我捕了几只，带回家来。拿给一位精于此道的朋友一看，才发现它们竟是珍稀之物；我便定做了一只小橱柜盛放它们。我翻检书籍，弄清了自己已经到手的是什么，还没有到手的又是什么。
 
-「第二年我又有公务出国，这一去竟带着几分近乎快乐的心情，因为我想给收藏添些新品。我着实添了不少，归国之时，我的收藏已如任何私人收藏者所能期望的那样可观。我这份满足，或许有一大半无从解释，也讲不出什么道理。可是，大自然用来拯救人脱离自我的任何法子——无论是钱币、古书、古玩、蝴蝶还是化石——人们都不必过分好奇地去剖析它、贬责它。话虽如此，我新染上的这份痴好也并非全然不可解。我拥有别人不曾拥有的东西，而且不久，在我自己这方有限的疆域之内，我便是至尊。再者，谁若把某一门科学钻研透彻，便不可能不超越它；以为治学者拘守一门便必然变得狭隘，那是大错特错。
+“第二年我又有公务出国，这一去竟带着几分近乎快乐的心情，因为我想给收藏添些新品。我着实添了不少，归国之时，我的收藏已如任何私人收藏者所能期望的那样可观。我这份满足，或许有一大半无从解释，也讲不出什么道理。可是，大自然用来拯救人脱离自我的任何法子——无论是钱币、古书、古玩、蝴蝶还是化石——人们都不必过分好奇地去剖析它、贬责它。话虽如此，我新染上的这份痴好也并非全然不可解。我拥有别人不曾拥有的东西，而且不久，在我自己这方有限的疆域之内，我便是至尊。再者，谁若把某一门科学钻研透彻，便不可能不超越它；以为治学者拘守一门便必然变得狭隘，那是大错特错。
 
-「不过，我不打算谈哲理；我不喜欢谈哲理。我只消说一句：我躲避早年那一切形而上学的玄思，如同躲避一条通往疯狂的路。别人也许能与此类东西为伴并且快活；我不能。我在蝴蝶中觅得的，尽够激发我的惊奇；而另一方面，我的研究又不是徒然的、无益的呆望。您那天早晨见到我时，我正想猎取一个我盼望已久的标本，好填补一个空缺。我寻它已有多年，却屡屡错过。但我知道，近来在我们相遇的地方有人见过它，我终将得胜。」
+“不过，我不打算谈哲理；我不喜欢谈哲理。我只消说一句：我躲避早年那一切形而上学的玄思，如同躲避一条通往疯狂的路。别人也许能与此类东西为伴并且快活；我不能。我在蝴蝶中觅得的，尽够激发我的惊奇；而另一方面，我的研究又不是徒然的、无益的呆望。您那天早晨见到我时，我正想猎取一个我盼望已久的标本，好填补一个空缺。我寻它已有多年，却屡屡错过。但我知道，近来在我们相遇的地方有人见过它，我终将得胜。”
 
 
 ===Original===
@@ -1672,7 +1672,7 @@ I ascended and found a little chamber, duly furnished with a chest of drawers, b
 Reflecting on what I suffered, then, I cannot find any solid ground for it, and yet there are not half-a-dozen days or nights of my life which remain with me like that one. I was beside myself with a kind of terror, which I cannot further explain. It is possible for another person to understand grief for the death of a friend, bodily suffering, or any emotion which has a distinct cause, but how shall he understand the worst of all calamities, the nameless dread, the efflux of all vitality, the ghostly, haunting horror which is so nearly akin to madness?
 
 ===Chinese===
-十点钟，来了一个男人，看样子像是管磨刀擦靴的杂役，说要领我去睡觉的地方。我们穿过教室，进到一个小院似的地方，那里靠着一扇活板门立着一架梯子。他告诉我，我的卧室就在上面；还说早晨起床后，梯子是留在下面，还是随手收上来，悉听尊便。
+十点钟，来了一个男人，看样子像是管磨刀擦靴的杂役，说要领我去睡觉的地方。我们穿过教室，进到一个小院似的地方，那里靠着一扇活板门立着一架梯子。他告诉我，我的卧室就在上面；还说我上去之后，梯子是留在下面，还是随手收上来，悉听尊便。
 
 我爬了上去，发现一间小屋，像样地备着五斗柜、床和洗脸架。屋里还算干净体面；可我当时的心情，谁能描摹！我走到窗前望出去。四下里散布着点点灯火，标出一条条道路；可它们互相交叉，又不时在建筑止步的地方戛然而止，给人的感觉是一片无从索解的迷乱。更远处，是伦敦那片巨大的光，像一场不自然的黎明，又像一场看不见火头的火灾映出的红光。我被一种最可怕的孤独之感压倒了。我想，这正是激情——取这个词的本义——的本质：理智对它讲不出任何缘由。
 
@@ -1726,7 +1726,7 @@ This, I know, was not pure love for her; it was a selfish passion for relief. Bu
 ===Chinese===
 直到真正动身，我还不大知道自己要去哪里，但终于拿定主意，去投鲁本·沙普科特（Reuben Shapcott）——他是我昔日的另一位同学，当时寄住在卡姆登镇（Camden Town）与哈弗斯托克山（Haverstock Hill）之间的空地上新辟的一条街上；那一带的街道，彼时正开始向乔克农场（Chalk Farm）收费站关卡附近的闲置地皮蔓延。我寻到他的住处，他却不在家。他同我一样，做牧师不曾得意，为两家外省报纸撰写伦敦通信，又在乡间各小型一位论礼拜堂偶或讲道，凑成每年约 100 至 120 镑的收入。我等到他回来，把自己的经历讲给他听。他劝我在他寄宿的那家人家赁一张床位，再慢慢商量如何是好。
 起初我想去找马登商量，却怎么也迈不开步子走近他。在玛丽面前，我该拿出怎样的举止呢？过去几个月里，她无时无刻不浮现在我眼前，要我装出无动于衷来对待她，是绝对办不到的。我不敢信自己真去尝试。夜里独自清醒地躺着时，我想过窗外那无穷无尽的山峦与谷地，一英里又一英里，把我同唯一能给我安宁的那座房子隔开；有几回，我几乎按捺不住要起身去搭邮车，径直去敲马登家的门，把一切后果置之度外。然而晨光一到，心思总会冷静下来，只剩一种沉沉的、不可能之感。
-我知道，这并非对她纯粹的爱，而是一种渴求解脱的自私的激情。可是话又说回来，我从来不曾领会过所谓全然纯粹的爱究竟何所指。当日基督徒（Christian）行在死荫幽谷之中，被带到地狱门口，被迫收剑入鞘，别无他法，唯有呼求：主啊，求你救我的灵魂——这时他听见有声音在他前头行，说：我虽然行过死荫的幽谷，也不怕遭害，因为你与我同在。不多时，天就破了晓。“于是，”基督徒说，“他已使死荫化为清晨。”基督徒便唱道——
+我知道，这并非对她纯粹的爱，而是一种渴求解脱的自私的激情。可是话又说回来，我从来不曾领会过所谓全然纯粹的爱究竟何所指。当日基督徒（Christian）行在死荫幽谷之中，被带到地狱门口，被迫收剑入鞘，别无他法，唯有呼求：主啊，求你救我的灵魂——这时他听见有声音在他前头行，说：我虽然行过死荫的幽谷，也不怕遭害，因为你与我同在。不多时，天就破了晓。“于是，”基督徒说，“祂已使死荫化为清晨。”基督徒便唱道——
 
 > “哦，奇迹的世界！（我只能如此说）
  
@@ -1746,7 +1746,7 @@ While I was waiting his pleasure he came out and spoke to one or two of his mise
 As I left him, it occurred to me that I might be more successful perhaps with a publisher of whom I had heard, who published and sold books of a sceptical turn. To him I accordingly went, and although I had no introductions or recommendatory letters, I was received, if not with a cordiality, at least with an interest which surprised me. He took me into a little back shop, and after hearing patiently what I wanted, he asked me somewhat abruptly what I thought of the miracles in the Bible. This was a curious question if he wished to understand my character; but his mind so constantly revolved in one circle, and existed so completely by hostility to the prevailing orthodoxy, that belief or disbelief in it was the standard by which he judged men. It was a very absurd standard doubtless, but no more absurd than many others, and not so absurd then as it would be now, when heresy is becoming more fashionable.
 
 ===Chinese===
-这便是基督徒对上帝的爱，对作为救助者的上帝的爱。这难道是全然纯粹的吗？不过这是题外话了。我决意按自己的办法自救，想去出版商那里碰碰运气。一天早晨，我从卡姆登镇步行到帕特诺斯特街（Paternoster Row）。径直走进两三家铺子，问他们要不要人。出版商助手份内的寻常活计我都愿意干，也不敢有更高的想望。我接连遭到回绝，有几处还不算客气；那种沿街奔走、乞求职位的屈辱——我确实深深感到它是屈辱——狠狠剜着我的心。我特别记得一个人，他同我说话时那种机械的粗暴，想必正是他每周回覆二十来桩同类求职的口气。他坐在一间狭长的、煤气灯照明的暗屋尽头的一只小玻璃匣里。那屋子冷得刺骨，没有任何取暖的设备，唯有他那只匣子里，专为他自己烧着一炉火。他一刻不停地监视着全体职员，哪个倒霉鬼被撞见偷闲，便有苦头吃。他同他的奴隶们令我想起一架打谷机：马匹绕着圈行走带动机器，赶马人高踞在正中的高凳上，手中握一条长鞭。
+这便是基督徒对上帝的爱，对作为救助者的上帝的爱。这难道是全然纯粹的吗？不过这是题外话了。我决意按自己的办法自救，想去出版商那里碰碰运气。一天早晨，我从卡姆登镇步行到帕特诺斯特街（Paternoster Row）。径直走进两三家铺子，问他们要不要人。出版商助手份内的寻常活计我都愿意干，也不敢有更高的想望。我接连遭到回绝，有几处还不算客气；那种沿街奔走、乞求职位的屈辱——我确实深深感到它是屈辱——狠狠剜着我的心。我特别记得一个人，他同我说话时那种机械的粗暴，想必正是他每周回复二十来桩同类求职的口气。他坐在一间狭长的、煤气灯照明的暗屋尽头的一只小玻璃匣里。那屋子冷得刺骨，没有任何取暖的设备，唯有他那只匣子里，专为他自己烧着一炉火。他一刻不停地监视着全体职员，哪个倒霉鬼被撞见偷闲，便有苦头吃。他同他的奴隶们令我想起一架打谷机：马匹绕着圈行走带动机器，赶马人高踞在正中的高凳上，手中握一条长鞭。
 我候他发落时，他走了出来，对一两个可怜的下属说出最直截、最尖刻的训斥，不动声色，绝无半分失态，却也绝无半分减轻其锋芒之意。我对这个人沉思良久。我若不得不训斥什么人，说起来总是带着歉意——除非恰好在盛怒之中——而这习惯并非出于体谅受斥者的什么可敬动机，一半因为我胆怯，一半因为我不忍给人痛苦。这人满不在乎地说出的那些话，除非我被激到白热的地步，是万万说不出口的。尽管我厌恶他，我却羡慕他：羡慕他那份全然的笃定；因为他的言语虽然苛酷之至，他对自己的立场却永远有把握，鞭子落到谁头上，那受刑的人也说不出自己全然没有招罚的理由，说不出这整件事纯属误会。我也羡慕他那种把人得罪了却浑不当回事的本事；羡慕他独行其道的力量，和不惜一切代价也要成功的心志。
 离开他之后，我忽然想起或许可以去投一位久有耳闻的出版商，此人出版并发售带怀疑论倾向的书籍。我便去找了他；尽管无人引荐，也没有荐书，我受到的接待即便算不上热忱，至少那份关注也使我暗暗称奇。他把我领进后进的一间小铺面，耐心听完我的来意之后，颇为突兀地问我如何看待《圣经》里的那些神迹。他若想了解我的品性，这实在是个古怪的问题；但他的心智永远只在一个圆圈里打转，全然倚仗对盛行正统的敌意而活，信或不信那正统，便成了他衡量人的标尺。这标尺无疑荒唐，却也未见得比别的许多标尺更荒唐；而且在当年，还不像如今这样荒唐——如今异端已渐成时髦了。
 
@@ -1786,7 +1786,7 @@ One day he began to speak about a novel which everybody was reading then, and I 
 我不认为沃拉斯顿对我个人有多深的关切。他是个古怪的混合体：唯物，却又容易冲动，永远被某种新事物吸引；依我看，他对谁都谈不上特别的爱，然而他那普遍的善意与博爱，又远胜许多好恶之心强烈得多的人。他里面没有至圣所，没有一处可以偶尔接纳一两位选民进来、令人感到上帝临在的地方。他不是一座殿堂，而更像一栋舒适好客的宅邸，向所有朋友敞开，书籍与藏画陈设齐备，从阁楼到地窖，客人随意通行。关于两性关系，他抱持“开明的”见解。倒不是说他是个浪荡子，而是他不信婚姻，除非夫妻彼此仍是对方之必需。倘若一方觉得另一方乏味了，或觉得别人更有意味，他便认为理应分开。
 这一切我不久便从他那里领教了，因为他谈吐全无保留。他对待侄女的方式很特别。他惯于当着她谈论各式各样的话题，因为他有一种理论：她应当受同男人一模一样的社交陶冶，男人知道什么，她也该知道什么。他言语从不粗鄙，但另一方面，他又当着我的面对她说出一些叫我脸上发烫的话。这样做的恶果会如何，我一时预见不到；但一个明显的好处是：在他家中，绝无那种可憎的、对女人降格以谈的做派；有女子在场，谈吐的层面绝不降低。
 有一天，他谈起一部当时人人捧读的小说，我碰巧说，但愿写小说的人别再那样下笔，仿佛爱情就是人生存在的正中心和总和似的。一个男人的一生，除爱情之外还有那么多的内容；小说家们却百讲不厌，同一个故事翻来覆去，用一百种不同的形式讲个没完。
-“我不同意你的话，”特蕾莎说，“我全然不同意。愚蠢空洞的感伤主义令我厌恶——叫我恶心；但我首先确信：一个男人，若不曾被——我本想说被吞噬——对某个女人的伟大挚恋所吞噬，便断然成不了任何气候。你们那些伟人的生平，一半是他们所崇敬的女人的历史，同他们本人的历史分毫不差地各占一半。但丁（Dante）、拜伦（Byron）、雪莱（Shelley），他们个个如此，这毫无差错；这是人生的重大事实。没有它，莎士比亚还算什么？而莎士比亚就是人生本身。一个配得上称之为人的人，直到步入老境，会发现爱情的事实永远迎面而来；倘若他不曾为世俗或放荡所毁，那么他五十岁时为之烦扰的程度，同二十五岁时一般无二。这是一切题目中的题目。人们咒骂爱情，把它当作世间一半祸患的根由。可它恰恰是使这世界保持端正的那唯一之物；若不是有那压倒一切的本能，人性便会分崩离析，沦入不可思议的自私与罪恶，最终落得普遍的自戕。我本不打算高谈雄辩：我憎恶高谈雄辩。可你刚才说的并不是你的真心；那话不过出自头脑，或者不过是唇齿之间说说而已。”
+“我不同意你的话，”特蕾莎说，“我全然不同意。愚蠢空洞的感伤主义令我厌恶——叫我恶心；但我首先确信：一个男人，若不曾被——我本想说被吞噬——对某个女人的伟大挚恋所吞噬，便断然成不了任何气候。你们那些伟人的生平，一半是他们所崇敬的女人的历史，同他们本人的历史分毫不差地各占一半。但丁（Dante）、拜伦、雪莱（Shelley），他们个个如此，这毫无差错；这是人生的重大事实。没有它，莎士比亚还算什么？而莎士比亚就是人生本身。一个配得上称之为人的人，直到步入老境，会发现爱情的事实永远迎面而来；倘若他不曾为世俗或放荡所毁，那么他五十岁时为之烦扰的程度，同二十五岁时一般无二。这是一切题目中的题目。人们咒骂爱情，把它当作世间一半祸患的根由。可它恰恰是使这世界保持端正的那唯一之物；若不是有那压倒一切的本能，人性便会分崩离析，沦入不可思议的自私与罪恶，最终落得普遍的自戕。我本不打算高谈雄辩：我憎恶高谈雄辩。可你刚才说的并不是你的真心；那话不过出自头脑，或者不过是唇齿之间说说而已。”
 
 ===Original===
 Theresa’s little speech was delivered not with any heat of the blood. There was no excitement in her grey eyes, nor did her cheek burn. Her brain seemed to rule everything. This was an idea she had, and she kindled over it because it was an idea. It was impossible, of course, that she should say what she did without some movement of the organ in her breast, but how much share this organ had in her utterances I never could make out. How much was due to the interest which she as a looker-on felt in men and women, and how much was due to herself as a woman, was always a mystery to me.
@@ -1797,7 +1797,7 @@ Both Theresa and her uncle were kind and human, and I endeavoured to my utmost t
 
 ===Chinese===
 特蕾莎这一席话，说时并无半分血气之热。她灰色的眼睛里没有激动的神色，脸颊也不曾发烧。仿佛她的大脑统辖着一切。这是她怀抱的一个观念，她为它燃起，正因为它是一个观念。当然，她说了这些话，胸中那件器官不可能毫无悸动；但这器官在她的言辞里究竟占几分，我却始终摸不清。几分出自她作为旁观者对男女世人的兴味，几分出自她本人作为一个女人，这于我永远是个谜。
-她喜爱音乐，我偶尔请她为我弹奏几曲。她极鄙视笨拙的手艺；她又不是职业琴师，凡未能烂熟于胸的曲子，绝不肯当着我的面试弹。她特别喜欢弹莫扎特（Mozart）；有一回我请她弹一支贝多芬（Beethoven），她猛地转过身来对我说：“您最喜欢的就是贝多芬。我早知道会这样。他纵容人穷奢极欲地沉醉于那不可理解、不可名状的崇高。他于您无益。”
+她喜爱音乐，我偶尔请她为我弹奏几曲。她极鄙视笨拙的手艺；她又不是职业琴师，凡未能烂熟于胸的曲子，绝不肯当着我的面试弹。她特别喜欢弹莫扎特（Mozart）；有一回我请她弹一支贝多芬，她猛地转过身来对我说：“您最喜欢的就是贝多芬。我早知道会这样。他纵容人穷奢极欲地沉醉于那不可理解、不可名状的崇高。他于您无益。”
 我的活计如此繁重，工时又如此之长，以致我几乎没有读书的工夫，也没有思考的工夫——除非是沃拉斯顿和特蕾莎引我思考的那些。沃拉斯顿本人相当亲近科学，尽管算不上有科学头脑，还着实搬弄了一阵他所谓的“心理学”。他不很深刻，却拾得了几个词——这词若太刺耳，便说几个观念——都是从几位鄙薄形而上学的作者那里拾来的关于形而上事项的见解；有这些，他便心满意足了。陌生人听他谈吐，起初会当他博览群书，但很快便会醒悟，发现这些见解得来已久；他从不曾追溯到它们背后或底层，它们也从不曾在他心里开花结果，倒像几块硬石头，装在口袋里铿锵作响。他同马登毫无相似之处。马登虽会赞同沃拉斯顿的许多结论，达成结论的路径却同他全然两样；在心里把这两个人比较一番，常使我重新听见那被反复告诫过的话：我们所信的是什么，远不如我们循着怎样的路径抵达它来得要紧。
 特蕾莎也像她伯父一样避形而上学而不谈；但她是个女人，女人的直觉冲动在她身上补足了那些更深追问的缺欠，有时还正是它们引出了追问。她远比他更有独创之才，也耐不得他所活动的那圈子的狭仄。譬如她对音乐的热爱，在他便是全然不可解的东西；我不记得他曾真正坐着听过一刻钟。她弹琴时，他总在看报，或者干别的什么。她从不计较他的心不在焉，除非他弄出声响；那时她也不加一句责备，只是中断琴曲，径自走开。这种处置方式出自她的一个理论。她对惩罚一概不信，除非它有望带来益处——无论于受罚者还是于旁人。“许多惩罚，”她常说，“纯粹是无用的痛苦。”
 特蕾莎和她伯父都和善而有人情味，我也拼尽全力、以最勤勉的工作报答他们。我那寥寥几小时的闲暇是甜美的，若是同沃拉斯顿和特蕾莎一同度过，便还有趣味。我常自问，为何我觉得这种生活方式，比我此前享受过的任何一种都更可忍受。不错，清晨我确有一两个小时难以言喻的安宁；但如我所说，九点一到劳作便开始了，除去用餐的短短间歇，一直持续到七点。七点之后我已疲惫不堪，独自什么也做不成，除非恰好在人群中，才能勉强不睡去。
@@ -1886,7 +1886,7 @@ It so happened that that same day he gave me some business correspondence which 
 这最后一节，其高贵堪与英语语言中任何民谣的任何篇章相媲美；我注意到特蕾莎诵到一半时，声音抖得厉害。她近旁立着一只插花的玻璃杯，恰在她诵完的一刻，她的手臂一动，杯子霎时跌落在地，摔成了二十来片。我恰好在注视她，完全确信她手臂的动作绝非偶然，她的用意是借这表面的意外，掩住一种正在高涨、即将失态的情绪。无论如何，倘若这确是她的目的，那真是圆满达成：朗诵戛然而止，众人对碎瓶纷纷表示惋惜，等碎片拾起、秩序恢复，散会的时候也就差不多到了。
 我的两大痼疾，一是健忘，二是探究时不求甚解。一件事，我先向自己交代得不够透彻，随后一经呈给别人，又被当即指出疏漏错谬——这中间我受过的苦，何可胜数！及至发现人家交代得明明白白的指示，竟被我忽略或只领会了一半——这中间我受过的苦，又何可胜数！
 尤其有一回，我得带一部沃拉斯顿刚出版的书去四处“征订”——也就是说，把样书送到各家大书店，看他们肯进多少。有些书按“十二进十三”发售，即进十二册者加送一册；有些按“二十四进二十五”发售。按沃拉斯顿的吩咐，这部书该按“二十四进二十五”发售。我却按“十二进十三”征订了。我看得出沃拉斯顿很懊恼，因为我不得不把全部工作重来一遍；但依照他的固定原则，他并没有动气。
-偏偏同一天，他交给我一批商务信函，要我通读一遍；读罢，再按他指示的意思回覆末一封信。我读了信函，替他拟好回信待签。他一看之下便向我指出：事实我只掌握了一半，信写得全然不对。这使我大为不安，不仅因为我惹恼了他、辜负了他，更因为这是我软弱无能在眼前又添的新证。我想，倘若连这样一桩浅薄至极的纠葛，我都无力穷其底蕴，那么我对更艰深题目的种种思考，还有什么价值可言？于是我沦为自我鄙夷与怀疑主义的猎物。旁人的轻蔑已难忍受，但那个轻蔑自己的可怜虫，愿上帝救他。
+偏偏同一天，他交给我一批商务信函，要我通读一遍；读罢，再按他指示的意思回复末一封信。我读了信函，替他拟好回信待签。他一看之下便向我指出：事实我只掌握了一半，信写得全然不对。这使我大为不安，不仅因为我惹恼了他、辜负了他，更因为这是我软弱无能在眼前又添的新证。我想，倘若连这样一桩浅薄至极的纠葛，我都无力穷其底蕴，那么我对更艰深题目的种种思考，还有什么价值可言？于是我沦为自我鄙夷与怀疑主义的猎物。旁人的轻蔑已难忍受，但那个轻蔑自己的可怜虫，愿上帝救他。
 
 ===Original===
 How well I recollect the early walk on the following morning in Kensington Gardens, the feeling of my own utter worthlessness, and the longing for death as the cancellation of the blunder of my existence! I went home, and after breakfast some proofs came from the printer of a pamphlet which Wollaston had in hand. Without unfastening them, he gave them to me, and said that as he had no time to read them himself, I must go upstairs to Theresa’s study and read them off with her. Accordingly I went and began to read. She took the manuscript and I took the proof. She read about a page, and then she suddenly stopped. “Oh, Mr. Rutherford,” she said, it, “what have you done? I heard my uncle distinctly tell you to mark on the manuscript when it went to the printer, that it was to be printed in demy octavo, and you have marked it twelvemo.”
@@ -1898,7 +1898,7 @@ I went out mechanically, and I anticipate my story so far as to say that, two da
 ===Chinese===
 次日清晨在肯辛顿花园里散步的情形，我记得多么清楚：那种自觉一无是处的感觉，那种渴望一死、好注销我此生这场大错的心情！我回到家里，早饭后，印刷所送来了沃拉斯顿手头一部小册子的几页校样。他解也没有解，就把校样交给我，说自己无暇过目，我必须上楼到特蕾莎的书房，同她一起把校样读一遍。我便上去，开始诵读。她执原稿，我执校样。她念了约莫一页，突然停住了。“哦，拉瑟福德先生，”她说，“您这是干了什么呀？我清清楚楚听见伯父吩咐过您，稿件付印时要在稿面上注明按中等八开本印，您却标成了十二开本。”
 头天夜里我本就没睡多少，清晨的散步又使我筋疲力尽；忽然间，房间仿佛从我眼前淡去，我晕了过去。等我苏醒过来，发觉特蕾莎并没有去喊人帮忙；该做的一切，她都已做了。她解开了我的衣领，用冷水为我擦了脸。当我渐渐恢复知觉，最先看见的，是她俯身立在我身旁、静静注视我的那双眼睛；我还觉出她的手正放在我头上。等她确信我已回转过来，便退开身子，坐回自己的椅子上。
-我有些歇斯底里，那一阵过去之后，我便再也把持不住。伴着一场泪雨，我把心底的一切倾倒出来。我告诉她，我一向所尝试的事没有一件成了功；我甚至始终未能达到那种对自己、对自己的结论的满足——没有它，人是活不下去的；如今我又发现自己百无一用，即便对平生所遇最好的朋友也是如此，伦敦城里最低微的书记员，都比我更合他们的用。我忘乎所以，扑跪在地，把脸埋进特蕾莎的膝头，抽抽噎噎地恸哭起来。她没有推开我，只把手指轻轻插进我的头发。哦，那一触带来的狂喜！仿佛清水浇上了灼伤的手掌，仿佛某位行奇迹的弥赛亚（Messiah）抚慰了热病者的谵妄，将他的种种苦刑幻象，换作了乐园的梦境。
+我有些歇斯底里，那一阵过去之后，我便再也把持不住。伴着一场泪雨，我把心底的一切倾倒出来。我告诉她，我一向所尝试的事没有一件成了功；我甚至始终未能达到那种对自己、对自己的结论的满足——没有它，人是活不下去的；如今我又发现自己百无一用，即便对平生所遇最好的朋友也是如此，伦敦城里最低微的书记员，都比我更合他们的用。我忘乎所以，扑跪在地，把脸埋进特蕾莎的膝头，抽抽噎噎地恸哭起来。她没有推开我，只把手指轻轻插进我的头发。哦，那一触带来的狂喜！仿佛清水浇上了灼伤的手掌，仿佛某位行奇迹的弥赛亚抚慰了热病者的谵妄，将他的种种苦刑幻象，换作了乐园的梦境。
 她轻轻把我扶起来；起身时，我看见她的眼睛也湿润了。“我可怜的朋友，”她说，“现在我不能同你细谈。你的力气撑不住，说起来，我也撑不住。但容我对你说一句：你对自己全然误会了。城里最低微的书记员，也顶替不了你在这儿的位子。”我觉出“这儿”两个字上恰好带着一点轻微的重音。“好了，”她说，“您最好去吧。小册子的事有我呢。”
 我木然走了出去；这里且把故事往前提一提：两天之后，另一份规格无误的校样送来了。我去印刷所，提出由我付重排的费用，却被告知沃拉斯顿小姐已经来过，自己掏钱付清了改正错误的费用，还特别叮嘱，万万不可让她伯父知晓此事。我很愿在福音书那诸般福辞之外再添上一条，说：医治我们自轻之病的人有福了。在一切可为人类效劳的事里，我不知道还有比这更珍贵的。
 
@@ -1960,6 +1960,6 @@ I find it very difficult to describe exactly what the change was, because it was
 But I would rather not go into any further details, because I still cherish the hope that some day or the other I may recover the contents of the diary. I am afraid that up to this point he has misrepresented himself, and that those who read his story will think him nothing but a mere egoist, selfish and self-absorbed. Morbid he may have been, but selfish he was not. A more perfect friend I never knew, nor one more capable of complete abandonment to a person for whom he had any real regard, and I can only hope that it may be my good fortune to find the materials which will enable me to represent him autobiographically in a somewhat different light to that in which he appears now.
 
 ===Chinese===
-他偶然重逢了那位捕蝶人——那人不得不离开乡下，来到伦敦。他却并未丢掉旧日的癖好；夏季里每个礼拜天，两位朋友总要出城走上一程，在萨里郡（Surrey）的丘原和青葱的巷陌间消磨整整一天。两人在周中都得苦干。拉瑟福德年轻时学过速记，在一家报馆谋得职位，最终在众议院（House of Commons）记者席上赢得了一个席位。他从不曾像他同伴那样迷上采集昆虫，也实在不曾迷上任何科学消遣，但他确乎变了。
+他偶然重逢了那位捕蝶人——那人不得不离开乡下，来到伦敦。他却并未丢掉旧日的癖好；夏季里每个礼拜天，两位朋友总要出城走上一程，在萨里郡（Surrey）的丘原和青葱的巷陌间消磨整整一天。两人在周中都得苦干。拉瑟福德年轻时学过速记，在一家报馆谋得职位，最终在下议院记者席上赢得了一个席位。他从不曾像他同伴那样迷上采集昆虫，也实在不曾迷上任何科学消遣，但他确乎变了。
 要确切说出这变化究竟为何，我觉得很难，因为它并非变成任何确定的东西；不曾变成任何宗派、党派，或特殊的门径。譬如说，他并不曾转入绝对的否定。我记得他对我说过，压制玄思乃是对我们天性的一种强暴，其不自然，一如禁止自己仰望夜间星辰之间那蓝色的深处；一如断定天性在此一端需要修正，断定我们理当被造得只能看见大地和地上之物，此外一概不见。然而，这些事毕竟在一定程度上不再搅扰他了；那场漫长的争斗渐渐消歇，化为一种并非正式缔结、亦无具体条款、却终究明确无疑的和平。他安于休息，安于等待。较健的身体，加上时间——时间替我们做的事何其多——促成了这一切。岁月的推移，松开了他对生命的焦灼，从而也松开了他对死亡的焦虑，却不曾松开他对生命的热爱。
 但其余细节我不愿再往下写了，因为我仍怀着希望：有朝一日，或许还能把日记的其余内容寻回。我担心行文至此，他把自己描摹走了样，读他故事的人会当他不过是个自我主义者，自私而已，顾影自怜而已。他或许病态，却绝不自私。更完美的朋友，我平生未遇；也再没有谁，能像他那样，对任何一个他真心看重的人倾付自己的全部。我只能指望自己有此幸运，寻得那些材料，好让他以自传的面目，显出与现在这副形象略有不同的另一种光景。

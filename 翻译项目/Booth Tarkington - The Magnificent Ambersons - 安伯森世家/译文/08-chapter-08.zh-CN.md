@@ -114,11 +114,12 @@ Amberson joined him lustily, and sang on when Morgan stopped. The twilight sky c
 His nephew, behind, was gloomy. He had overheard his mother’s conversation with the inventor: it seemed curious to him that this Morgan, of whom he had never heard until last night, should be using the name “Isabel” so easily; and George felt that it was not just the thing for his mother to call Morgan “Eugene;” the resentment of the previous night came upon George again. Meanwhile, his mother and Morgan continued their talk; but he could no longer hear what they said; the noise of the car and his uncle’s songful mood prevented. He marked how animated Isabel seemed; it was not strange to see his mother so gay, but it was strange that a man not of the family should be the cause of her gaiety. And George sat frowning.
 
 ===Chinese===
+
 “事故？”摩根在轰鸣里扯着嗓子喊。“不！它呼吸了，它动了；沿着龙骨，它仿佛感到一阵生命的震颤！”说罢便唱起《星条旗》来。
 
 安伯森起劲地跟着唱；摩根停了，他还唱个不住。暮空放晴，露出一轮早已升起的圆月；这位酷爱音乐的国会议员，便用《多瑙河》的全篇歌词和曲调，向这位皎皎的贵客致意。
 
-坐在后排的侄子，满腹阴郁。他偷听到了母亲同那位发明家的谈话：这个摩根，昨晚以前他听都没听说过，竟然就这么随随便便地叫起了“伊莎贝尔”；小乔治觉得，母亲开口摩根、闭口“尤金”，也不成个体统；前一夜的怨气，重又涌上小乔治心头。这当口，母亲和摩根还在谈着，可他已经听不见他们说什么了——车辆的轰响和舅舅的歌兴，一齐作梗。他留意到伊莎贝尔的神情多么鲜活；母亲这样欢天喜地，原不足怪；可怪就怪在，一个外人，一个非亲非故的男人，竟是她欢畅的来由。于是小乔治皱着眉头坐在那里。
+坐在后排的外甥，满腹阴郁。他偷听到了母亲同那位发明家的谈话：这个摩根，昨晚以前他听都没听说过，竟然就这么随随便便地叫起了“伊莎贝尔”；小乔治觉得，母亲开口摩根、闭口“尤金”，也不成个体统；前一夜的怨气，重又涌上小乔治心头。这当口，母亲和摩根还在谈着，可他已经听不见他们说什么了——车辆的轰响和舅舅的歌兴，一齐作梗。他留意到伊莎贝尔的神情多么鲜活；母亲这样欢天喜地，原不足怪；可怪就怪在，一个外人，一个非亲非故的男人，竟是她欢畅的来由。于是小乔治皱着眉头坐在那里。
 
 ===Original===
 Fanny Minafer had begun to talk to Lucy. “Your father wanted to prove that his horseless carriage would run, even in the snow,” she said. “It really does, too.”

@@ -52,6 +52,7 @@ God’s body’s got a soul,
 
  Come, brother, roll, roll!
 ===Chinese===
+
 来吧，兄弟，来吧。咱们抬起它；
  
 
@@ -81,7 +82,7 @@ God’s body’s got a soul,
  轻轻地，轻轻地，走向上帝的宝座，
  
 
- “咱们等不到审判日哪！
+ 「咱们不等到审判日哪！
 不哩，老爷；不哩，
  
 
@@ -91,7 +92,7 @@ God’s body’s got a soul,
  哦吼，哦吼，推呀滚呀！
  
 
- 咱们等不到审判日哪！”
+ 咱们不等到审判日哪！」
 上帝的身体里有个灵魂，
  
 

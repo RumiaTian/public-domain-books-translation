@@ -23,7 +23,7 @@ And the Honourable Frank Fortescue, reading the postscript half-an-hour later, s
 
 ===Chinese===
 
-安多弗公爵休·特雷西·克莱尔·贝尔马努瓦（Hugh Tracy Clare Belmanoir, Duke of Andover）照例一身黑银二色，乌黑的头发不敷粉，梳理得一丝不苟，指上和领巾上闪着钻石，正坐在城里宅邸藏书室的写字台前写信。
+安多弗公爵休·特雷西·克莱尔·贝尔曼努瓦（Hugh Tracy Clare Belmanoir, Duke of Andover）照例一身黑银二色，乌黑的头发不敷粉，梳理得一丝不苟，指上和领巾上闪着钻石，正坐在城里宅邸藏书室的写字台前写信。
 
 他脸上不施胭脂，那近乎不自然的苍白，仿佛特意靠右眼下贴的一枚美人斑衬得更白。眉毛和睫毛皆黑，眉毛两端微微上挑；可那双狭长的、眼皮沉沉的眼睛却是绿的，锐利得骇人。一只死白的手在纸上往来游走，薄薄的嘴唇微微撇起，带着讥诮。
 

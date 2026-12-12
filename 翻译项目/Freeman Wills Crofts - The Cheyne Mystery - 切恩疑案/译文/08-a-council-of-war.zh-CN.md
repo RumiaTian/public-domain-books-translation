@@ -33,7 +33,7 @@ In the afternoon Cheyne once more climbed the ten flights of stairs in No. 17 H
 ===Original===
 Cheyne produced the expected plop, then stood with his back to the fire, watching his hostess’s preparations for tea. The removal of the overall had revealed a light green knitted jumper of what he believed was artificial silk, with a skirt of a darker shade of the same color. A simple dress, he thought, but tremendously effective. How splendidly it set off the red gold of her hair, and how charmingly it revealed the graceful lines of her slender figure! With her comely, pleasant face and her clear, direct eyes she looked one who would make a good pal.
 ===Chinese===
-切恩随即投下便士，让煤气表发出那声意料之中的轻响，然后背对壁炉站着，看女主人张罗茶点。脱去罩衫，露出一件浅绿色针织套衫——他估摸是人造丝的——配一条颜色深些的同色裙子。好一身素净的衣裳，他想，可效果惊人。它把她那头红金色的头发衬托得多么明艳，又把她纤细身段的优美线条勾勒得多么动人！配上她那张娟秀可亲的脸庞和那双清澈直率的眼睛，她看上去正是那种能做好伙伴的人。
+切恩随即点上火，弄出了那声预料之中的“噗”响，然后背对壁炉站着，看女主人张罗茶点。脱去罩衫，露出一件浅绿色针织套衫——他估摸是人造丝的——配一条颜色深些的同色裙子。好一身素净的衣裳，他想，可效果惊人。它把她那头红金色的头发衬托得多么明艳，又把她纤细身段的优美线条勾勒得多么动人！配上她那张娟秀可亲的脸庞和那双清澈直率的眼睛，她看上去正是那种能做好伙伴的人。
 
 ===Original===
 “Well now, and what’s the program?” she said briskly when tea had been disposed of.
@@ -383,7 +383,7 @@ Miss Merrill looked at him quizzically.
 ===Original===
 She glided away before Cheyne could reply, and for some minutes he sat alone in the half-built porch wondering what she was doing and wishing he could smoke. It was cold sitting still in the current of chilly air which poured through the gaping brickwork. He felt tired and despondent, and realized against his will that he had been severely shaken by his experiences and was by no means as yet completely recovered. If it was not for this splendid girl he would have been strongly tempted to throw up the sponge, and he thought with longing of the deep armchairs in the smoking room at the hotel, or better still, in Miss Merrill’s studio.
 ===Chinese===
-不等切恩答话，她已翩然离去。有几分钟，他独自坐在那半成门廊里，猜想她在于什么，又巴不得能抽口烟。砖墙的豁口里寒气灌进来，人静坐着不动，实在冷得很。他觉出疲惫和沮丧，不由自主地认识到：那番遭遇着实把他伤得不轻，至今远没有完全复原。若不是有这位出色的姑娘，他真会忍不住撂下摊子认输。他满怀向往地想着旅馆吸烟室里那些深陷的扶手椅——或者更好的，梅里尔小姐画室里的那一把。
+不等切恩答话，她已翩然离去。有几分钟，他独自坐在那半成门廊里，猜想她在干什么，又巴不得能抽口烟。砖墙的豁口里寒气灌进来，人静坐着不动，实在冷得很。他觉出疲惫和沮丧，不由自主地认识到：那番遭遇着实把他伤得不轻，至今远没有完全复原。若不是有这位出色的姑娘，他真会忍不住撂下摊子认输。他满怀向往地想着旅馆吸烟室里那些深陷的扶手椅——或者更好的，梅里尔小姐画室里的那一把。
 
 ===Original===
 Presently he saw her. She was crossing the street in front of Laurel Lodge. She was directly in the light of a lamp and he could not but admire her graceful carriage and the dainty way in which she tripped along.

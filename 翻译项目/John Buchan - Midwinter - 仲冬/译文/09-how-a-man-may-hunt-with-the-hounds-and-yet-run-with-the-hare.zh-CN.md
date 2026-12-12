@@ -204,7 +204,7 @@ It was now almost broad day, about eight in the morning, and Alastair reckoned t
 The gypsy seemed to be at fault. He stopped and considered for a matter of five minutes with his ear cocked. Then he plunged into a copse and emerged in a rushy bottom between high woods. Here the sound of the horn was heard again, apparently from the slopes at the end of the bottom.
 
 ===Chinese===
-「幸会啊，我亲爱的好先生。不过昨天您我的差使可不同，那时节我的职责逼着我走的，是滚烫灰烬上的路。小人凭着一副穷人的本分行事，您可别见怪，好心的先生？」
+「幸会啊，我亲爱的好先生。不过昨天您我的差使可不同，那时节我的职责逼着我使出泼滚烫炭灰的法子。小人凭着一副穷人的本分行事，您可别见怪，好心的先生？」
 
 「不见怪。」阿拉斯泰尔说。他这才明白那吉普赛人昨天何以混在新兵中间。原来他受着雅各布党的雇金，专事搅散奥格尔索普征募的兵员，借以削弱韦德的麾下。尽管如此，他仍旧不喜欢这个人——那软绵绵带着讥诮的嗓音，还有那双他从昨天起就记得的、溜转不定的眼睛。
 

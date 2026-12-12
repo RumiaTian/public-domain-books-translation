@@ -299,7 +299,7 @@ The detective’s face was evidence of his relief.
 ===Chinese===
 「哦！」
 
-「是，先生，总监收到美国来的一封长电。自从那两桩命案之后，平克顿（Pinkerton）手下的一名探员一直在收集材料。多年来他把弄到手的零星证据一点点拼起来，这就是他发来的电文。」侦探从口袋里抽出一张纸，摊在桌上，念道：
+「是，先生，总监收到美国来的一封长电。自从那两桩命案之后，平克顿侦探社（Pinkerton）手下的一名探员一直在收集材料。多年来他把弄到手的零星证据一点点拼起来，这就是他发来的电文。」侦探从口袋里抽出一张纸，摊在桌上，念道：
 
 ===Original===
 > Warn Ramon that the Four do not go outside their promise. If they have threatened to kill in a certain manner at a certain time they will be punctual. We have proof of this characteristic. After Anderson’s death small memorandum book was discovered outside window of room evidently dropped. Book was empty save for three pages, which were filled with neatly written memoranda headed “Six methods of execution.” It was initialed C. (third letter in alphabet). Warn Ramon against following: drinking coffee in any form, opening letters or parcels, using soap that has not been manufactured under eye of trustworthy agent, sitting in any room other than that occupied day and night by police officer. Examine his bedroom; see if there is any method by which heavy gases can be introduced. We are sending two men by *Lucania* to watch.

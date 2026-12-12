@@ -207,7 +207,7 @@ August Hempel laughed good humouredly. “That can be, Selina. That can be.” H
 ===Original===
 “You want to drain and tile. Plant high-grade stuff. You got to have a man on the place that knows what’s what, not this Rip Van Winkle we saw in the cabbage field. New horses. A wagon.” His eyes narrowed speculatively. Shrewd wrinkles radiated from their corners. “I betcha we’ll see the day when you truck farmers will run into town with your stuff in big automobile wagons that will get you there in under an hour. It’s bound to come. The horse is doomed, that’s chust what.” Then, abruptly, “I will get you the horses, a bargain, at the yards.” He took out a long flat check book. He began writing in it with a pen that he took from his pocket﻿—some sort of marvellous pen that seemed already filled with ink and that you unscrewed at the top and then screwed at the bottom. He squinted through his cigar smoke, the check book propped on his knee. He tore off the check with a clean rip. “For a starter,” he said. He held it out to Selina.
 ===Chinese===
-「你要排水，要铺瓦管。种上等货色。庄上得有个懂行的把式，不是咱们在卷心菜地里见着的那位瑞普·凡·温克尔。要添新马。要一辆车。」他的眼睛盘算着眯细了，眼角绽开一圈圈精明的皱纹。「我敢保，早晚有那一天，你们这些种菜的开着大汽车车，满载着货进城，不出一个钟头就到了。这一天躲不掉。马是命里注定了要完的，就是这么回事（chust，just 的德裔念法）。」跟着，话锋一转：「马我去替你置办，捡个便宜，场子里就有。」他掏出一本窄长的支票簿，又从口袋里摸出一支笔，就着簿子写起来——一种了不得的笔，仿佛肚里早灌好了墨水，顶上一拧便开、底下一拧便紧的那种。他眯缝着眼，隔着雪茄的烟雾看人，支票簿支在膝头。嚓的一声脆响，他把支票撕了下来。「先拿去起个头，」他说。说着递给塞莉娜。
+「你要排水，要铺瓦管。种上等货色。庄上得有个懂行的把式，不是咱们在卷心菜地里见着的那位瑞普·凡·温克尔。要添新马。要一辆车。」他的眼睛盘算着眯细了，眼角绽开一圈圈精明的皱纹。「我敢保，早晚有那一天，你们这些种菜的开着大汽车，满载着货进城，不出一个钟头就到了。这一天躲不掉。马是命里注定了要完的，就是这么回事（chust，just 的德裔念法）。」跟着，话锋一转：「马我去替你置办，捡个便宜，场子里就有。」他掏出一本窄长的支票簿，又从口袋里摸出一支笔，就着簿子写起来——一种了不得的笔，仿佛肚里早灌好了墨水，顶上一拧便开、底下一拧便紧的那种。他眯缝着眼，隔着雪茄的烟雾看人，支票簿支在膝头。嚓的一声脆响，他把支票撕了下来。「先拿去起个头，」他说。说着递给塞莉娜。
 ===Original===
 “There now!” exclaimed Julie, in triumphant satisfaction. That was more like it. Doing something.
 ===Chinese===
@@ -247,7 +247,7 @@ But﻿—“No,” Selina insisted. “Interest.”
 ===Original===
 Ten years later he was actually the controlling power in the Yards & Rangers’ Bank. And Selina had that original I.O.U. with its “Paid In Full. Aug Hempel,” carefully tucked away in the carved oak chest together with other keepsakes that she foolishly treasured﻿—ridiculous scraps that no one but she would have understood or valued﻿—a small school slate such as little children use (the one on which she had taught Pervus to figure and parse); a dried bunch of trilliums; a bustled and panniered wine-red cashmere dress, absurdly old-fashioned; a letter telling about the Infanta Eulalie of Spain, and signed Julie Hempel Arnold; a pair of men’s old side-boots with mud caked on them; a crude sketch, almost obliterated now, done on a torn scrap of brown paper and showing the Haymarket with the wagons vegetable-laden and the men gathered beneath the street-flares, and the patient farm horses﻿—Roelf’s childish sketch.
 ===Chinese===
-十年之后，他当真成了场栏与牧人银行（Yards & Rangers’ Bank）说一不二的掌权人。而塞莉娜把那张原始借据——上面添着「全数收讫。奥格·亨佩尔」——仔细收在雕花橡木箱里，同其他一些她痴心珍藏的念物放在一处——除她之外，谁也不懂、谁也不当玩意儿的一些可笑零碎——一块小孩子写字用的石板（她当年就在上面教珀维斯演算、析句）；一束干透了的延龄草；一条垫腰撑臀、酒红色的开司米裙，式样老得近乎可笑；一封信，讲西班牙欧拉利娅公主的事，落款朱莉·亨佩尔·阿诺德；一双男人的旧偏扣靴，泥块还硬结在上头；一幅粗拙的素描，如今几乎磨得看不清了，画在一片撕破的牛皮纸上——海马克特，满载菜蔬的马车，聚在街灯焰火底下的汉子们，还有那些任劳任怨的农家马——罗尔夫幼年时的手笔。
+十年之后，他当真成了场栏与牧人银行（Yards & Rangers’ Bank）说一不二的掌权人。而塞莉娜把那张原始借据——上面添着「全数收讫。奥格·亨佩尔」——仔细收在雕花橡木箱里，同其他一些她痴心珍藏的念物放在一处——除她之外，谁也不懂、谁也不当玩意儿的一些可笑零碎——一块小孩子写字用的石板（她当年就在上面教珀维斯演算、析句）；一束干透了的延龄草；一条垫腰撑臀、酒红色的开司米裙，式样老得近乎可笑；一封信，讲西班牙欧拉利娅公主的事，落款朱莉·亨佩尔·阿诺德；一双男人的旧偏扣靴，泥块还硬结在上头；一幅粗拙的素描，如今几乎磨得看不清了，画在一片撕破的牛皮纸上——海马克特，满载菜蔬的马车，聚在街灯焰火底下的汉子们，还有那些任劳任怨的农家马——鲁尔夫幼年时的手笔。
 ===Original===
 Among this rubbish she rummaged periodically in the years that followed. Indeed, twenty years later Dirk, coming upon her smoothing out the wrinkled yellow creases of the I.O.U. or shaking the camphor-laden folds of the wine-red cashmere, would say, “At it again! What a sentimental generation yours was, Mother. Pressed flowers! They went out with the attic, didn’t they? If the house caught fire you’d probably run for the junk in that chest. It isn’t worth two cents, the lot of it.”
 ===Chinese===
@@ -263,7 +263,7 @@ Among this rubbish she rummaged periodically in the years that followed. Indeed,
 ===Original===
 “No, but here’s one by Pool﻿—Roelf Pool﻿—signed. At a sale in New York last week one of his sketches﻿—not a finished thing at all﻿—just a rough drawing that he’d made of some figures in a group that went into the Doughboy statue﻿—brought one thous﻿—”
 ===Chinese===
-「没有，可这儿有一幅普尔的——罗尔夫·普尔——署了名的。上礼拜纽约一场拍卖，他的一幅素描——压根算不得完成之作——不过是给一座群像里几个人物起的稿子，后来那座群像做进了步兵雕像（Doughboy）——拍出了一千——」
+「没有，可这儿有一幅普尔的——鲁尔夫·普尔——署了名的。上礼拜纽约一场拍卖，他的一幅素描——压根算不得完成之作——不过是给一座群像里几个人物起的稿子，后来那座群像做进了步兵雕像（Doughboy）——拍出了一千——」
 ===Original===
 “Oh, well, that﻿—yes. But the rest of the stuff you’ve got there﻿—funny how people will treasure old stuff like that. Useless stuff. It isn’t even beautiful.”
 ===Chinese===

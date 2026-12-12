@@ -6,9 +6,10 @@ Shoeblossom sat disconsolately on the table in the senior day-room. He was not h
 He felt very lonely and dismal. He was not a man with many friends. In fact, Barry and the other three were almost the only members of the house with whom he was on speaking-terms. And of these four he saw very little. Drummond and Barry were always out of doors or over at the gymnasium, and as for McTodd and De Bertini, it was not worth while talking to the one, and impossible to talk to the other. No wonder Shoeblossom felt dull. Once Barry and Drummond had taken him over to the gymnasium with them, but this had bored him worse than ever. They had been hard at it all the time﻿—for, unlike a good many of the school, they went to the gymnasium for business, not to lounge﻿—and he had had to sit about watching them. And watching gymnastics was one of the things he most loathed. Since then he had refused to go.
 
 ===Chinese===
-休布洛瑟姆（Shoeblossom）郁郁寡欢地坐在高年级活动室的桌子上。流放的日子不好过。在高年级活动室里烧茶，纯属一场庸俗的混战，全无书房里那种种教化人心的妙处。你得为一个炉边位置搏杀，抢到手了还未必守得住；没有半点清静可言；那帮家伙永远在扭打混战，你想安安静静连读十分钟书都不可能，保准有哪个蠢驴朝你扔坐垫，或者把煤气灯拧灭。总之，休布洛瑟姆渴念着自己书房里的安宁，衷心盼着西摩先生（Mr. Seymour）收回那道放逐令。他最反对的首先是没法读书。五号、六号、七号书房的原主人们如今改换了门庭，烧茶改成去学校小卖部。这更费钱，也远不如从前舒坦——书房茶会自有一股别处再也寻不着的诗意——但也凑合用了，而他抱怨最多的倒还不在这上头。他恨的是不得不活在一座斗熊场里。因为休布洛瑟姆是个情绪起落的人。给他两三个投缘的伙伴撑腰，他也能以布尔蒂丘德先生（Mr. Bultitude）（变回原形之后）那般的*放纵*统领狂欢。可他喜欢自己挑选同伙，而高年级活动室里那些活宝对他没有吸引力。他们的智力不够格。在他神志清明的间歇里，他习惯摆出近乎过分的庄重体面。不策划什么伤天害理的胡闹时，休布洛瑟姆俨然一位好学的老绅士。他喜欢窝在一张舒服的椅子里读书。正是在高年级活动室里做不成这件事，才引得他动脑筋另觅一处可以安身的港湾。若是夏天，他会带上一本书上板球场或丘原，就着一袋樱桃，稳稳当当读上一阵。可寒暑表正低，那可行不通。
 
-他感到说不出的孤单凄凉。他这人朋友不多。事实上，巴里（Barry）和另外三个几乎是他在这宿舍里仅有的说得上话的人。而这四位他又难得见到。德拉蒙德（Drummond）和巴里总在户外，或者泡在体育馆那边；至于麦克托德（McTodd）和德·贝尔蒂尼，一个不值得跟他说话，一个没法跟他说话。也难怪休布洛瑟姆觉得无聊。巴里和德拉蒙德有一回带他去过体育馆，可那次把他闷得更凶。两人从头到尾练得热火朝天——他们跟学校里不少人不一样，去体育馆是办公事，不是去闲逛的——他只得干坐在一旁看。而观看体操恰恰是他最痛恨的事情之一。打那以后他就不肯去了。
+休布洛瑟姆郁郁寡欢地坐在高年级活动室的桌子上。流放的日子不好过。在高年级活动室里烧茶，纯属一场庸俗的混战，全无书房里那种种教化人心的妙处。你得为一个炉边位置搏杀，抢到手了还未必守得住；没有半点清静可言；那帮家伙永远在扭打混战，你想安安静静连读十分钟书都不可能，保准有哪个蠢驴朝你扔坐垫，或者把煤气灯拧灭。总之，休布洛瑟姆渴念着自己书房里的安宁，衷心盼着西摩先生收回那道放逐令。他最反对的首先是没法读书。五号、六号、七号书房的原主人们如今改换了门庭，烧茶改成去学校小卖部。这更费钱，也远不如从前舒坦——书房茶会自有一股别处再也寻不着的诗意——但也凑合用了，而他抱怨最多的倒还不在这上头。他恨的是不得不活在一座斗熊场里。因为休布洛瑟姆是个情绪起落的人。给他两三个投缘的伙伴撑腰，他也能以布尔蒂丘德先生（Mr. Bultitude）（变回原形之后）那般的*放纵*统领狂欢。可他喜欢自己挑选同伙，而高年级活动室里那些活宝对他没有吸引力。他们的智力不够格。在他神志清明的间歇里，他习惯摆出近乎过分的庄重体面。不策划什么伤天害理的胡闹时，休布洛瑟姆俨然一位好学的老绅士。他喜欢窝在一张舒服的椅子里读书。正是在高年级活动室里做不成这件事，才引得他动脑筋另觅一处可以安身的港湾。若是夏天，他会带上一本书上板球场或丘原，就着一袋樱桃，稳稳当当读上一阵。可寒暑表正低，那可行不通。
+
+他感到说不出的孤单凄凉。他这人朋友不多。事实上，巴里和另外三个几乎是他在这宿舍里仅有的说得上话的人。而这四位他又难得见到。德拉蒙德和巴里总在户外，或者泡在体育馆那边；至于麦克托德和德·贝尔蒂尼，一个不值得跟他说话，一个没法跟他说话。也难怪休布洛瑟姆觉得无聊。巴里和德拉蒙德有一回带他去过体育馆，可那次把他闷得更凶。两人从头到尾练得热火朝天——他们跟学校里不少人不一样，去体育馆是办公事，不是去闲逛的——他只得干坐在一旁看。而观看体操恰恰是他最痛恨的事情之一。打那以后他就不肯去了。
 
 ===Original===
 That night matters came to a head. Just as he had settled down to read, somebody, in flinging a cushion across the room, brought down the gas apparatus with a run, and before light was once more restored it was teatime. After that there was preparation, which lasted for two hours, and by the time he had to go to bed he had not been able to read a single page of the enthralling work with which he was at present occupied.
@@ -26,9 +27,10 @@ Then he was struck with another brilliant idea. It is a curious thing about idea
 He had brought his book up with him on coming to bed, on the chance that he might have time to read a page or two if he woke up early. (He had always been doubtful about that man Jasper. For one thing, he had been seen pawning the old gentleman’s watch on the afternoon of the murder, which was a suspicious circumstance, and then he was not a nice character at all, and just the sort of man who would be likely to murder old gentlemen in woods.) He waited till Mr. Seymour had paid his nightly visit﻿—he went the round of the dormitories at about eleven﻿—and then he chuckled gently. If Mill, the dormitory prefect, was awake, the chuckle would make him speak, for Mill was of a suspicious nature, and believed that it was only his unintermitted vigilance which prevented the dormitory ragging all night.
 
 ===Chinese===
+
 紧接着他又被第二个妙主意砸中了。主意这东西真是奇妙。一个多月也逮不着一个，然后忽啦一大群涌来，个个精彩。他想，干吗不打上一盏遮光提灯，到自己书房里去读？他有遮光提灯。那是假期最后一天在家里四处乱放着的东西里捡的，顺手带来了学校。每逢假期将尽，他照例要在家里转上一圈，顺手收些无主的小物件，日后未必用得着，也未必用不着。这学期他带回来一只古怪的金属花瓶（看着像印度货，多半是前年在伯明翰造的）、两枚旧钱币（对世上任何人——包括他自己——都毫无用处），还有这盏遮光提灯。它此刻正安卧在他书房里最靠窗的那口柜子里。
 
-上床时他把书随身带了上来，碰运气想着万一醒得早，兴许能读上一两页。（他对贾斯珀这个人一直疑心重重。一来，案发当天下午有人瞧见他典当了老绅士的表，这情形可疑得很；二来，这人也压根不是个好角色，正是那种会在林子里谋害老绅士的料。）他等西摩先生查完夜——他十一点光景挨个儿巡视寝室——然后轻轻咯咯笑了一声。要是寝室级长米尔（Mill）醒着，这一声笑准会叫他出声，因为米尔生性多疑，坚信全靠自己时刻不懈的警惕，才镇得这间寝室没闹个通宵。
+上床时他把书随身带了上来，碰运气想着万一醒得早，兴许能读上一两页。（他对贾斯珀这个人一直疑心重重。一来，案发当天下午有人瞧见他典当了老绅士的表，这情形可疑得很；二来，这人也压根不是个好角色，正是那种会在林子里谋害老绅士的料。）他等西摩先生查完夜——他十一点光景挨个儿巡视寝室——然后轻轻咯咯笑了一声。要是寝室级长米尔醒着，这一声笑准会叫他出声，因为米尔生性多疑，坚信全靠自己时刻不懈的警惕，才镇得这间寝室没闹个通宵。
 
 ===Original===
 Mill *was* awake.
@@ -86,13 +88,12 @@ The figure passed quite close to him as he stood glued against the wall, and he 
 He jumped into bed and lay down, having first plunged the lantern bodily into his jug to extinguish it. Its indignant hiss had scarcely died away when Mr. Seymour appeared at the door. It had occurred to Mr. Seymour that he had smelt something very much out of the ordinary in Shoeblossom’s study, a smell uncommonly like that of hot tin. And a suspicion dawned on him that Shoeblossom had been in there with a dark lantern. He had come to the dormitory to confirm his suspicions. But a glance showed him how unjust they had been. There was Shoeblossom fast asleep. Mr. Seymour therefore followed the excellent example of my Lord Tomnoddy on a celebrated occasion, and went off to bed.
 
 ===Chinese===
-路过弥尔顿（Milton）的书房时，一条白影从里面滑了出来。休布洛瑟姆那吓僵的脑子里，霎时涌进了平生读过听过的一切鬼怪传说。他巴望自己安稳躺在床上。他巴望自己从没下过床。他巴望自己这一辈子活得更端正更高尚。他巴望自己压根没生下来过。
+
+路过弥尔顿的书房时，一条白影从里面滑了出来。休布洛瑟姆那吓僵的脑子里，霎时涌进了平生读过听过的一切鬼怪传说。他巴望自己安稳躺在床上。他巴望自己从没下过床。他巴望自己这一辈子活得更端正更高尚。他巴望自己压根没生下来过。
 
 他贴墙钉在那儿，那白影擦身而过，他眼看着它隐没进对面那间寝室——里格比（Rigby）是那间的级长。想到自己方才那副惊惶，他脸上发烧。不过是有人跟他玩着同一套把戏罢了。
 
 他先把提灯整个按进水罐里灭掉，然后跳上床躺下。铁皮发出的愤怒嘶声还没完全消停，西摩先生已出现在门口。西摩先生忽然想起，休布洛瑟姆书房里有股很不寻常的气味，一股酷似烧热的铁皮的味儿。他心头升起一丝怀疑：休布洛瑟姆一直待在里头，就着遮光提灯。他是来寝室验证疑心的。可一眼望去，疑心显得多么不公道。休布洛瑟姆正酣睡着呢。西摩先生于是效法汤诺迪勋爵（my Lord Tomnoddy）在著名一幕中的光辉榜样，径自睡觉去了。
-
----
 
 ===Original===
 It was the custom for the captain of football at Wrykyn to select and publish the team for the Ripton match a week before the day on which it was to be played. On the evening after the Nomads’ match, Trevor was sitting in his study writing out the names, when there came a knock at the door, and his fag entered with a letter.
@@ -108,13 +109,14 @@ It was.
 He read it, and gasped. The worst had happened. The gold bat was in the hands of the enemy.
 
 ===Chinese===
-里金（Wrykyn）的惯例是：橄榄球队长要在里普顿（Ripton）比赛开打前一个星期选定并公布出场名单。游牧人队（the Nomads）一战的那个晚上，特雷弗（Trevor）正坐在书房里誊写名单，忽听有人敲门，他的跑腿生拿着一封信进来了。
+
+里金的惯例是：橄榄球队长要在里普顿比赛开打前一个星期选定并公布出场名单。游牧人队（the Nomads）一战的那个晚上，特雷弗正坐在书房里誊写名单，忽听有人敲门，他的跑腿生拿着一封信进来了。
 
 「刚到的，特雷弗。」他说。
 
 「好。搁下吧。」
 
-跑腿生出了屋。特雷弗拾起信。这手迹他眼生。字是印出来的。他猛然想起，从前他也收到过一封这样写的信——联盟（the League）寄来的关于巴里的那封。这封，莫非也出自同一处？他拆开了。
+跑腿生出了屋。特雷弗拾起信。这手迹他眼生。字是印出来的。他猛然想起，从前他也收到过一封这样写的信——联盟寄来的关于巴里的那封。这封，莫非也出自同一处？他拆开了。
 
 果然。
 

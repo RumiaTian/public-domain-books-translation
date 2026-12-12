@@ -96,7 +96,8 @@ Her greyish face flushed slowly. Her eyes glittered behind her rimless pince-nez
 He thought she was probably right. Not a bad sort of woman: she would naturally be irritated at his not answering her. It was proper enough.
 
 ===Chinese===
-「这**不是**不同您说话的理由！就不是嘛！」
+
+「这**不是**不同我说话的理由！就不是嘛！」
 
 她灰扑扑的脸慢慢涨红了。无框夹鼻眼镜后面，一双眼睛闪着光。她嚷道：
 
@@ -162,7 +163,8 @@ A boy’s voice said:
 Mrs. de Bray Pape was saying that, yes, it was good for the tenants’ children. The Rev. Dr. Slocombe, the distinguished educationalist, said that these touching old rites should be preserved in the interests of the young. He said that to see the Prince of Wales at the Coronation kneeling before his father and swearing fealty had been most touching. And she had seen pictures of the Maintenon having it done when she walked out. *She* was now the Maintenon, therefore it must be right. But for Marie Antoinette﻿ ﻿…
 
 ===Chinese===
-德布雷·佩普夫人显然赞成用扑粉的男仆，赞成她乘他父亲的六驾马车出门时让佃户的孩子们跪下——因为她打算坐着这辆六驾马车主过荒原去雷德卡或斯卡伯勒。西尔维娅告诉过德布雷·佩普夫人，他父亲当年就是这排场。也的确不假。他父亲那个老怪物，去坐堂问案或赴巡回法庭时，总要把那件庞然大物请出来。那是为了撑他的体面。他不明白德布雷·佩普夫人若想撑她自己的体面，为什么不可以。只是他想不出佃户的孩子们朝这位夫人下跪的场面！想想老斯卡特家的孩子们跪在那儿，或者「谷地长汤姆」（Long Tom o’ th’ Clough）家的！……当然，如今该是他们的孙儿辈了。他们管他父亲叫「蒂金斯」——有几个还当面叫他「老马克！」。他们向来管他自己叫「小马克」。多半现在还是。这些事是不会变的，就像荒原上的石楠不会变。他琢磨佃户们会管她叫什么。她有得好受的。他们不是她的佃户；是他的，他们心里雪亮。这些连家具租下宅子城堡的家伙，自以为把整户人家都雇下了。战前有过一个美因河畔法兰克福来的家伙，租了林迪斯法恩（Lindisfarne）还是圣岛还是诸如此类的什么地方，雇了个风笛手，在他们吃饭时绕着餐桌吹。那家伙还闭着眼睛听他吹里尔舞曲。仿佛那是什么神圣的时刻。……西尔维娅在政府里的朋友的朋友。说句公道话，她倒不肯在犹太人家里留宿。这是她那串尾巴似的随从里唯一的光彩！
+
+德布雷·佩普夫人显然赞成用扑粉的男仆，赞成她乘他父亲的六驾马车出门时让佃户的孩子们跪下——因为她打算坐着这辆六驾马车驶过荒原去雷德卡或斯卡伯勒。西尔维娅告诉过德布雷·佩普夫人，他父亲当年就是这排场。也的确不假。他父亲那个老怪物，去坐堂问案或赴巡回法庭时，总要把那件庞然大物请出来。那是为了撑他的体面。他不明白德布雷·佩普夫人若想撑她自己的体面，为什么不可以。只是他想不出佃户的孩子们朝这位夫人下跪的场面！想想老斯卡特家的孩子们跪在那儿，或者「谷地长汤姆」（Long Tom o’ th’ Clough）家的！……当然，如今该是他们的孙儿辈了。他们管他父亲叫「蒂金斯」——有几个还当面叫他「老马克！」。他们向来管他自己叫「小马克」。多半现在还是。这些事是不会变的，就像荒原上的石楠不会变。他琢磨佃户们会管她叫什么。她有得好受的。他们不是她的佃户；是他的，他们心里雪亮。这些连家具租下宅子城堡的家伙，自以为把整户人家都雇下了。战前有过一个美因河畔法兰克福来的家伙，租了林迪斯法恩（Lindisfarne）还是圣岛还是诸如此类的什么地方，雇了个风笛手，在他们吃饭时绕着餐桌吹。那家伙还闭着眼睛听他吹里尔舞曲。仿佛那是什么神圣的时刻。……西尔维娅在政府里的朋友的朋友。说句公道话，她倒不肯在犹太人家里留宿。这是她那串尾巴似的随从里唯一的光彩！
 
 德布雷·佩普夫人正告诉他：您经过时让佃户的孩子们跪下，这并不违反民主。
 
@@ -360,7 +362,8 @@ His bright eyes became a little humid. He said that he was not in effect questio
 Mark wondered if this boy was aware that his mother habitually informed everyone whom she met that his father lived on women. On the immoral earnings of women, she would infer when she thought it safe.﻿ ﻿…
 
 ===Chinese===
-果然，少年正说着：他母亲自然是个了不起的人，但他，小马克，觉得她的行事在许多方面不无可疑之处。不过，谁也不能指望一个女人——一个受了伤害的女人……这少年眼睛晶亮、双颊绯红，一副恳求马克承认他母亲至少是个受害者的模样。……那么，谁也不能指望一个受害的女人同……同年轻的剑桥看法一致！因为他赶紧向马克保证，他们那个圈子——首相的公子小多布尔、波特，连他自己在内——一致认为，一个男人愿意同谁同居，就该被容许同谁同居。因此他并非在质疑父亲的行为；而就他自己而言，倘有机缘，他非常乐意同他父亲的……伴侣……握一握手。
+
+果然，少年正说着：他母亲自然是个了不起的人，但他，小马克，觉得她的行事在许多方面不无可疑之处。不过，谁也不能指望一个女人——一个受了伤害的女人……这少年眼睛晶亮、双颊绯红，一副恳求马克承认他母亲至少是个受害者的模样。……那么，谁也不能指望一个受害的女人同……同年轻的剑桥看法一致！因为他赶紧向马克保证，他们那个圈子——首相的公子、小多布尔、波特，连他自己在内——一致认为，一个男人愿意同谁同居，就该被容许同谁同居。因此他并非在质疑父亲的行为；而就他自己而言，倘有机缘，他非常乐意同他父亲的……伴侣……握一握手。
 
 他晶亮的眼睛有点湿润了。他说，实际上他什么也没有质疑，只是觉得，父亲的影响若能多得几分，他自己会受益更多。他认为自己受母亲的影响太深了。这一点他们都察觉了，连剑桥都察觉了！而这，实际上正是解除既成婚姻时真正的症结。从科学上考虑。性……性吸引的问题，尽管科学家们百般努力，仍相当神秘。看待它最好的方式……最稳妥的方式，是认为性吸引通常发生在气质与体格相反的两者之间，因为大自然想要矫正极端。事实上，没有谁比他的父母更不相同了——一位那样优雅矫健，噢，迷人。另一位那样……噢，这么说吧，彻头彻尾地光明磊落，可是……噢，无法无天。因为，当然啦，人可以破坏某些法律，而仍不失为荣誉的化身。
 

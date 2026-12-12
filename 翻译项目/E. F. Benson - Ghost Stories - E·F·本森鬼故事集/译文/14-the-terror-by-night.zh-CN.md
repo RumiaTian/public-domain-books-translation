@@ -160,8 +160,6 @@ Then the message, which for these three days, had been twittering in our minds, 
 
 这时，那道三日来一直在我们这些接收器——我们的心里——啁啾着，只叫它们微微颤动、咯咯作响的讯息，通了过来。
 
----
-
 ===Original===
 I found Jack already dressed, since it was within a minute or two of seven when I got in, and sitting in the drawing-room. The day had been warm and muggy, but when I looked in on the way up to my room, it seemed to me to have grown suddenly and bitterly cold, not with the dampness of English frost, but with the clear and stinging exhilaration of such days as we had recently spent in Switzerland. Fire was laid in the grate but not lit, and I went down on my knees on the hearthrug to light it.
 

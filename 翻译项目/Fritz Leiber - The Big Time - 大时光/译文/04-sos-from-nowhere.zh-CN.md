@@ -12,9 +12,7 @@
 ===Chinese===
 > 德·贝拉什、弗蕾斯卡、卡梅尔太太，被卷出
 > 颤抖的大熊星环之外，
-> 裂成碎原子。（译注：出自 T. S. 艾略特《荒原》删改残稿。）
-
----
+> 裂成碎原子。（译注：出自 T. S. 艾略特《格隆肖》（Gerontion）。）
 
 ===Original===
 I realized the piano had deserted Erich and I cranked my head up and saw Beau, Maud and Sid streaking for the control divan. The Major Maintainer was blinking emergency-green and fast, but the code was plain enough for even me to recognize the Spider distress call and for a second I felt just sick. Then Erich blew out his reserve breath in the middle of “Door” and I gave myself another of those helpful mental boots at the base of the spine and we hurried after them toward the center of the Place along with Mark.
@@ -72,8 +70,6 @@ Erich’s grin showed his teeth. “Make it first through the Door next operatio
 
 埃里希龇牙一笑。「加一条：下次行动谁第一个冲进门——赌约成立。」
 
----
-
 ===Original===
 It didn’t take that to tell me things were serious, or the thought that there’s always a first time for bumping into something from really outside the cosmos. The Snakes have broken our code more than once. Maud was quietly serving out weapons and Doc was helping her. Only Bruce and Lili stood off. But they were watching.
 
@@ -111,8 +107,6 @@ They reached the control divan and Illy dumped his load and the others let down 
 
 ===Chinese===
 他们到了控制躺椅跟前，伊尔利撂下他那一摞，其他人放下青铜箱，卡比晃了晃，却在两个 E.T. 上来搀扶时甩开了他们；西德想故技重施，也被她怒目相向——虽说她正是他跟布鲁斯提过的那位「甜蜜的凯夫特朋友」。
-
----
 
 ===Original===
 She leaned straight-armed on the divan and took two gasping breaths so deep that the ridges of her spine showed through her brown-skinned waist, and then she threw up her head and commanded, “Wine!”
@@ -153,8 +147,6 @@ Sid thought to ask Illy if he wanted Moon-normal gravity in one sector, but my b
 西德碰了碰副维持器，我们全体轻飘飘起来，我胃里翻了个个儿，半人羊把伊尔利先前抱着的衣甲兵器摞到箱子上，颠着蹄子驮着这一担走开，仔仔细细卸在了吧台尽头。我断定，这位半人羊的英文老师也准是个妙人。真想见见他——她——它。
 
 西德想起问伊尔利，要不要单独给他一区月球标准重力，可我这位就爱混着来，再说体重那么轻，地球标准重力也难不倒他。用他跟我说过的话说：「木星重力会为难一只甲虫吗，格蕾塔姑娘？」
-
----
 
 ===Original===
 I asked Illy about the satyr and he squeaked that his name was Sevensee and that he’d never met him before this operation. I knew the satyrs were from a billion years in the future, just as the Loonies were from a billion in the past, and I thought—Kreesed us!—but it must have been a real big or emergency-like operation to have the Spiders using those two for it, with two billion years between them—a time-difference that gives you a feeling of awe for a second, you know.

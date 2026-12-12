@@ -14,7 +14,8 @@ From the standpoint of us, who live within the law, going about our business in 
 It does not greatly affect the issue that, for want of a better word, we call them criminals. Such would be mankind’s unanimous designation, but I think—indeed, I know—that they were indifferent to the opinions of the human race. I doubt very much whether they expected posterity to honour them.
 
 ===Chinese===
-曼弗雷德（Manfred）其人其行，轮不到你我评说。我说“曼弗雷德”，其实说“冈萨雷斯（Gonsalez）”，或者干脆说“普瓦卡（Poiccart）”也无不可——因为单看他们的作为，你尽可以说他们同样有罪，也尽可以说他们同样伟大。我们当中最无法无天的人，怕也未必敢替他们辩护；而胸怀更广大的人道主义者，却也未必忍心谴责他们。
+
+曼弗雷德（Manfred）其人其行，轮不到你我评说。我说「曼弗雷德」，其实说「冈萨雷斯（Gonsalez）」，或者干脆说「普瓦卡（Poiccart）」也无不可——因为单看他们的作为，你尽可以说他们同样有罪，也尽可以说他们同样伟大。我们当中最无法无天的人，怕也未必敢替他们辩护；而胸怀更广大的人道主义者，却也未必忍心谴责他们。
 
 站在我们这些守法之人的立场上——我们循规蹈矩地营生度日，警察叫靠左便靠左、叫靠右便靠右——他们的一套手段可怖、无可辩白、令人发指。
 
@@ -28,13 +29,12 @@ Frankly I say of the three men who killed Sir Philip Ramon, and who slew ruthles
 And not long after the death of Sir Philip and while England still rang with that exploit, they performed an act or a series of acts that won not alone from the Government of Great Britain, but from the Governments of Europe, a sort of unofficial approval and Falmouth had his wish. For here they waged war against great world-criminals; they pitted their strength, their cunning, and their wonderful intellects against the most powerful organization of the underworld; against past masters of villainous arts, and brains equally agile.
 
 ===Chinese===
+
 他们对那位内阁大臣的举动，说白了就是谋杀。然而，念及其中牵涉的重大人道问题，又有谁忍心称之为十恶不赦呢？
 
-坦白说，对于那三个杀了菲利普·拉蒙爵士（Sir Philip Ramon）、假正义之名冷酷行凶的人，我的同情在他们一边。世上有种种罪行，刑罚不足以惩治；有种种罪愆，成文法的机器无从抹除。四义人（The Four Just Men）的存在理由正在于此——他们后来自称“正义议会”（the Council of Justice）——一个由伟大心智组成、不为激情所动的议会。
+坦白说，对于那三个杀了菲利普·拉蒙爵士（Sir Philip Ramon）、假正义之名冷酷行凶的人，我的同情在他们一边。世上有种种罪行，刑罚不足以惩治；有种种罪愆，成文法的机器无从抹除。四义人（The Four Just Men）的存在理由正在于此——他们后来自称「正义议会」（the Council of Justice）——一个由伟大心智组成、不为激情所动的议会。
 
 菲利普爵士死后不久，英格兰（England）仍为那桩壮举沸沸扬扬之际，他们又干下了一桩——或者说一连串——事迹，不仅从不列颠政府那里，而且从欧洲各国政府那里，赢得了一种心照不宣的默许，法尔茅斯（Falmouth）也如愿以偿。因为这一回，他们向危害世界的大罪犯开战了；他们以自己的力量、狡黠与超凡的智谋，对抗黑社会最强大的组织，对抗罪恶行当里炉火纯青的老手，对抗同样机敏的头脑。
-
----
 
 ===Original===
 It was the day of days for the Red Hundred. The wonderful international congress was meeting in London, the first great congress of recognised Anarchism. This was no hole-and-corner gathering of hurried men speaking furtively, but one open and unafraid with three policemen specially retained for duty outside the hall, a commissionaire to take tickets at the outer lobby, and a shorthand writer with a knowledge of French and Yiddish to make notes of remarkable utterances.
@@ -44,11 +44,12 @@ The wonderful congress was a fact. When it had been broached there were people w
 “You can always deceive the police,” said little Peter enthusiastically; “call a meeting with a philanthropic object and—voilà!”
 
 ===Chinese===
+
 对红色百人团（the Red Hundred）来说，这是千载难逢的大日子。了不起的国际大会正在伦敦（London）召开——这是获得公认的无政府主义的第一次盛会。这可不是那种鬼鬼祟祟、仓促聚首、交头接耳的地下集会，而是一场光明正大、毫无惧色的聚会：厅外专雇了三名警察值守，外厅有门警收票，还配了一名通晓法语和意第绪语的速记员，专门记录精彩的言论。
 
-这场了不起的大会当真开成了。当初这构想刚一提出，便有人嗤之以鼻；维捷布斯克（Vitebsk）的尼洛夫（Niloff）便是其中之一，因为他不信事情能办得这般公开。可是小彼得（他那个不伦不类的名字叫科诺普利尼科娃〔Konoplanikova〕，是愚蠢的《俄国旗帜报》〔*Russkoye Znamźa*〕手下的一名记者）——正是这个小彼得想出了整套方案，是他出的主意把红色百人团的大会拉到伦敦来开，是他租下了会场、印发了告示（左上角印着百人团的倒三角标记），请伦敦那些关心兴建俄国水手之家（Russian Sailors’ Home）的俄国人前来领票，也是他觅到了一处不容搅扰的会堂——此刻他乐开了花。是啊，小兄弟们，这对彼得来说可是个大日子。
+这场了不起的大会当真开成了。当初这构想刚一提出，便有人嗤之以鼻；维捷布斯克（Vitebsk）的尼洛夫（Niloff）便是其中之一，因为他不信事情能办得这般公开。可是小彼得（他那个不伦不类的名字叫科诺普利尼科娃〔Konoplanikova〕，是愚蠢的《俄国旗帜报》〔*Russkoye Znamźa*〕手下的一名记者）——正是这个小彼得想出了整套方案，是他出的主意把红色百人团的大会拉到伦敦来开，是他租下了会场、印发了告示（左上角印着百人团的倒三角标记），请伦敦那些关心兴建俄国水手之家（Russian Sailors』 Home）的俄国人前来领票，也是他觅到了一处不容搅扰的会堂——此刻他乐开了花。是啊，小兄弟们，这对彼得来说可是个大日子。
 
-“警察嘛，永远骗得过，”小彼得兴冲冲地说，“打个慈善的名目开会——瞧，这不就成了！”
+「警察嘛，永远骗得过，」小彼得兴冲冲地说，「打个慈善的名目开会——瞧，这不就成了！」
 
 ===Original===
 Wrote Inspector Falmouth to the assistant-commissioner of police:—
@@ -58,11 +59,12 @@ Wrote Inspector Falmouth to the assistant-commissioner of police:—
 “I enclose a list of men already arrived in London, and have the honour to request that you will send me portraits of undermentioned men.”
 
 ===Chinese===
+
 法尔茅斯督察在呈警务副总监的公文中写道：
 
-“尊函敬悉。今晚将于米德尔塞克斯街（E.）菲尼克斯厅召开、以筹建俄国水手之家为宗旨的集会，自是红色百人团的第一届国际大会。本人无法派人潜入会场，但窃以为无碍大局，因为会上众人只顾彼此捧场喝彩，正经事务须俟核心委员会开会方才开始。
+「尊函敬悉。今晚将于米德尔塞克斯街（E.）菲尼克斯厅召开、以筹建俄国水手之家为宗旨的集会，自是红色百人团的第一届国际大会。本人无法派人潜入会场，但窃以为无碍大局，因为会上众人只顾彼此捧场喝彩，正经事务须俟核心委员会开会方才开始。
 
-“兹随函附上已抵达伦敦人员名单一份，并谨请台端将下列人员的肖像寄送本人。”
+『兹随函附上已抵达伦敦人员名单一份，并谨请台端将下列人员的肖像寄送本人。」
 
 ===Original===
 There were three delegates from Baden, Herr Schmidt from Frieburg, Herr Bleaumeau from Karlsruhe, and Herr Von Dunop from Mannheim. They were not considerable persons, even in the eyes of the world of Anarchism; they called for no particular notice, and therefore the strange thing that happened to them on the night of the congress is all the more remarkable.
@@ -112,41 +114,42 @@ The Anarchist turned to the man who had arrested him.
 “Get in!” interrupted the tall man tersely.
 
 ===Chinese===
+
 他霍地转身，手往后裤袋摸去。身后站着两个人，若不是他们，他正穿行的这个广场便空无一人。
 
 他还没摸到那把勃朗宁手枪，另一条胳膊已被攥住；两人中身材较高的那个开了口。
 
-“你是奥古斯塔斯·施密特（Augustus Schmidt）？”他问。
+「你是奥古斯塔斯·施密特（Augustus Schmidt）？」他问。
 
-“正是本人。”
+「正是本人。」
 
-“你是无政府主义者？”
+「你是无政府主义者？」
 
-“这是我的私事。”
+「这是我的私事。」
 
-“你现在正要去参加红色百人团的集会？”
+「你现在正要去参加红色百人团的集会？」
 
 施密特先生睁大了眼睛，当真是愕然。
 
-“你怎么知道的？”他问。
+「你怎么知道的？」他问。
 
-“我是苏格兰场（Scotland Yard）的辛普森探员（Detective Simpson），要拘捕你。”回答得不紧不慢。
+「我是苏格兰场（Scotland Yard）的辛普森探员（Detective Simpson），要拘捕你。」回答得不紧不慢。
 
-“凭什么罪名？”德国人质问。
+「凭什么罪名？」德国人质问。
 
-“这个嘛，回头再告诉你。”
+「这个嘛，回头再告诉你。」
 
 这位巴登来客耸了耸肩。
 
-“我还头一回听说，在英国持有见解也算罪名。”
+「我还头一回听说，在英国持有见解也算罪名。」
 
 一辆封闭式汽车驶入广场，两人中较矮的那个打了个呼哨，司机便把车停在这一小群人近旁。
 
 无政府主义者转向逮捕他的人。
 
-“我警告你，这事你是要负责的，”他怒气冲冲地说，“我有个要紧的约会，全叫你这场胡闹给搅了，还有——”
+「我警告你，这事你是要负责的，」他怒气冲冲地说，「我有个要紧的约会，全叫你这场胡闹给搅了，还有——」
 
-“上车！”高个子言简意赅地打断了他。
+「上车！」高个子言简意赅地打断了他。
 
 ===Original===
 Schmidt stepped into the car and the door snapped behind him.
@@ -158,11 +161,12 @@ He was alone and in darkness. The car moved on and then Schmidt discovered that 
 He did not know London; he had not the slightest idea where he was going. For ten minutes the car moved along. He was puzzled. These policemen had taken nothing from him, he still retained his pistol. They had not even attempted to search him for compromising documents. Not that he had any except the pass for the conference and—the Inner Code!
 
 ===Chinese===
+
 施密特上了车，车门在他身后咔哒一声关上了。
 
 他独自一人，置身黑暗之中。汽车往前驶去，施密特这才发觉这辆车竟没有车窗。他脑中闪过一个狂乱的念头：说不定能逃出去。他推了推车门，纹丝不动；又小心翼翼地敲了敲——车门内侧衬着薄钢板。
 
-“真是装了轮子的牢房，”他咒骂着咕哝一声，颓然缩回车厢角落。
+「真是装了轮子的牢房，」他咒骂着咕哝一声，颓然缩回车厢角落。
 
 他不认得伦敦的路，根本不知道自己正被载往何处。车走了十分钟。他满腹狐疑：这些警察没拿走他任何东西，手枪还在身上，他们甚至没想搜查他有没有足以定罪的文件。倒不是他真带了什么，只有大会的入场证，还有——内部密典（the Inner Code）！
 
@@ -176,13 +180,14 @@ Once there was a brother of the Red Hundred who sold a password to the Secret Po
 The memory of this episode came back to the Anarchist as the car stopped—perhaps this was the thing the police had discovered? Out of the dark corners of his mind came the scene again, and the voice of the man. … “Don’t! don’t! O Christ! don’t!” and Schmidt sweated. …
 
 ===Chinese===
+
 天哪！必须销毁它才好。他把手插进外衣内袋——空的。那只薄薄的皮夹子不见了！他的脸顿时发灰：红色百人团可不是什么想入非非的秘密结社，而是一个心狠手辣的组织，对付坏了事的自家弟兄，比对不共戴天的死敌还要不留情面。车厢里一片浓黑，他神经质的手指把全身口袋摸了个遍——毫无疑问，文件已经没了。
 
 正摸着，车停了。他把那把扁平的手枪从口袋里掏了出来。他的处境凶险万分，可他不是那种见险就躲的人。
 
-从前有个红色百人团的弟兄，把一句口令卖给了秘密警察。那弟兄后来逃出了俄国。这里面牵扯到一个女人，说来是桩卑鄙的小勾当，不值一提。只是那一男一女逃了出来，到了巴登，施密特凭总部寄来的相片认出了他们，于是一天夜里……你们明白，那桩事干得既不高明也不利落。英国的报纸大概会称之为“骇人听闻的凶案”，因为罪案的细节相当骇人。而在社团的账册上，记在施密特名下的功劳是：凶手始终无人察觉。
+从前有个红色百人团的弟兄，把一句口令卖给了秘密警察。那弟兄后来逃出了俄国。这里面牵扯到一个女人，说来是桩卑鄙的小勾当，不值一提。只是那一男一女逃了出来，到了巴登，施密特凭总部寄来的相片认出了他们，于是一天夜里……你们明白，那桩事干得既不高明也不利落。英国的报纸大概会称之为「骇人听闻的凶案」，因为罪案的细节相当骇人。而在社团的账册上，记在施密特名下的功劳是：凶手始终无人察觉。
 
-汽车停下时，这段往事又浮上这位无政府主义者的心头——莫非警察查出的是这桩事？那幕场景又从他心底幽暗的角落里钻了出来，还有那个男人的声音……“别！别！噢，基督啊！别！”施密特冒汗了……
+汽车停下时，这段往事又浮上这位无政府主义者的心头——莫非警察查出的是这桩事？那幕场景又从他心底幽暗的角落里钻了出来，还有那个男人的声音……「别！别！噢，基督啊！别！」施密特冒汗了……
 
 ===Original===
 The door of the car opened and he slipped back the cover of his pistol.
@@ -202,19 +207,20 @@ Two men stumbled into the car, one dumbfounded and silent—save for the wheezin
 The door shut and the car moved on.
 
 ===Chinese===
+
 车门开了，他悄悄把枪收了回去。
 
-“别开枪，”车外幽暗处一个平静的声音说道，“这儿有你几位朋友。”
+「别开枪，」车外幽暗处一个平静的声音说道，「这儿有你几位朋友。」
 
 他放低了手枪——他那对灵敏的耳朵听出了一阵呼哧呼哧的咳嗽。
 
-“冯·杜诺普！”他惊呼道。
+「冯·杜诺普！」他惊呼道。
 
-“还有布洛莫先生，”还是那个声音，“你们俩上车吧。”
+「还有布洛莫先生，」还是那个声音，「你们俩上车吧。」
 
 两个人跌跌撞撞地钻进车厢：一个目瞪口呆、一言不发——只除了那阵呼哧呼哧的咳嗽——另一个骂天骂地、喋喋不休。
 
-“等着瞧，我的朋友！”布洛莫那一身肥肉气得直嚷，“等着瞧！我要叫你们后悔的……”
+「等着瞧，我的朋友！」布洛莫那一身肥肉气得直嚷，「等着瞧！我要叫你们后悔的……」
 
 车门关上，汽车继续前行。
 
@@ -238,23 +244,24 @@ The tall man lifted his walking-stick and a sauntering taxi pulled up at the cur
 “Aldgate,” he said, and the two men took their seats.
 
 ===Chinese===
+
 车外那两个人望着这辆载着倒霉乘客的车消失在街角，然后缓步走开了。
 
-“了不起的人物，”高个子说。
+「了不起的人物，」高个子说。
 
-“确实非凡，”另一人应道，接着又问，“冯·杜诺普——他不就是——？”
+「确实非凡，」另一人应道，接着又问，「冯·杜诺普——他不就是——？」
 
-“朝瑞士总统扔炸弹的那个——正是。”
+「朝瑞士总统扔炸弹的那个——正是。」
 
 矮个子在黑暗中笑了。
 
-“他若还有良心，此刻正在受煎熬呢，”他说。
+「他若还有良心，此刻正在受煎熬呢，」他说。
 
 两人默默前行，教堂的钟敲响八点时，拐进了牛津街（Oxford Street）。
 
 高个子扬了扬手杖，一辆慢悠悠兜揽生意的出租车在路缘停了下来。
 
-“去奥德门（Aldgate），”他说。两人上了车。
+「去奥德门（Aldgate），」他说。两人上了车。
 
 ===Original===
 Not until the taxi was spinning along Newgate Street did either of the men speak, and then the shorter asked:
@@ -270,15 +277,16 @@ The other nodded and his companion relapsed into silence; then he spoke again:
 They dismissed the taxi at Aldgate Station and turned into Middlesex Street.
 
 ===Chinese===
+
 直到出租车沿着纽盖特街（Newgate Street）一路疾驰，两人才有一人开口，矮个子问道：
 
-“你在想那个女人？”
+「你在想那个女人？」
 
 另一人点了点头，同伴重又陷入沉默；过了一会儿，他再度开口：
 
-“从某种意义上说，她是个难题，也是个麻烦——可她又是那伙人里最危险的一个。奇怪就奇怪在，倘若她不年轻、不美貌，她根本算不上什么难题。我们都脱不了是凡人啊，乔治（George）。上帝造人就造得不讲逻辑，好让生活里的琐碎小事不至于干扰了那桩宏图大计。而这宏图大计便是：血肉之躯的男人，就该挑血肉之躯的女人做孩子的母亲。”
+「从某种意义上说，她是个难题，也是个麻烦——可她又是那伙人里最危险的一个。奇怪就奇怪在，倘若她不年轻、不美貌，她根本算不上什么难题。我们都脱不了是凡人啊，乔治（George）。上帝造人就造得不讲逻辑，好让生活里的琐碎小事不至于干扰了那桩宏图大计。而这宏图大计便是：血肉之躯的男人，就该挑血肉之躯的女人做孩子的母亲。」
 
-“*Venenum in auro bibitur*（毒药盛于金杯而饮），”另一人引了一句拉丁文——由此可见他是个非同寻常的侦探——“至于我嘛，一个不负责任的杀人者，是美貌女子还是畸形黑人，在我看来无关紧要。”
+「*Venenum in auro bibitur*（毒药盛于金杯而饮），」另一人引了一句拉丁文——由此可见他是个非同寻常的侦探——「至于我嘛，一个不负责任的杀人者，是美貌女子还是畸形黑人，在我看来无关紧要。」
 
 两人在奥德门车站（Aldgate Station）付车下了车，拐进米德尔塞克斯街。
 
@@ -314,17 +322,18 @@ The face of the guardian flushed with pleasure at the familiar tongue.
 “Pass, brother; it is very good to hear that language.”
 
 ===Chinese===
+
 这位门警是个衣着整洁体面的制服绅士，胸前佩着驰援吉德拉尔（Chitral）和苏丹战役（Sudan Campaigns）的纪念章。两人把打了孔的半张票券递给他，穿过外厅走进一间小屋。屋子另一头的一扇门旁站着一个瘦子，胡子稀稀拉拉。他眼圈发红，眼神乏力，脚上蹬着窄长的系扣长靴，还有个习惯：脑袋像只好奇的老母鸡似的，一探一探地朝前朝侧啄着。
 
-“口令，弟兄们？”他问，说的德语像是个久不惯用这门语言的人。
+「口令，弟兄们？」他问，说的德语像是个久不惯用这门语言的人。
 
 两个生人里身材较高的那个朝哨兵飞快地扫了一眼，把这位发问者从头到脚收进眼里——从他那开裂的漆皮靴，到他那条招摇的表链。然后他用意大利语答道：
 
-“没有！”
+「没有！」
 
 听到这熟悉的乡音，守门人的脸上喜形于色。
 
-“过去吧，弟兄；能再听到这语言，真好。”
+「过去吧，弟兄；能再听到这语言，真好。」
 
 ===Original===
 The air of the crowded hall struck the two men in the face like the blast from a destructor. It was unclean; unhealthy—the scent of an early-morning dosshouse.
@@ -338,15 +347,16 @@ The two intruders pushed their way through a group that were gathered at the doo
 A brother was speaking. He was a good and zealous worker but a bad orator. He spoke in German and enunciated commonplace with hoarse emphasis. He said all the things that other men had said and forgotten. “This is the time to strike” was his most notable sentence, and notable only because it evoked a faint buzz of applause.
 
 ===Chinese===
+
 拥挤的大堂里那股空气劈头盖脸涌向两人，像垃圾焚化炉里喷出来的一阵热风。它不洁、不健康——一股清晨廉价宿栈的气味。
 
 大厅里挤得水泄不通，窗子全都关严、挂上了帘，小彼得为防万一起见，还在通风口前堵了厚毯子。
 
-大厅一头有座平台，台上摆着半圈椅子，正中是一张蒙着红布的桌子。椅子后方的墙上——椅子没有一把空着——挂着一面巨大的红旗，旗子正中是个白色的大写的*C*。旗子本是钉在墙上的，但有一角脱落了下来，露出布道会留下的漆字残迹：“……温柔的人有福了，因为他们必承受地土。”
+大厅一头有座平台，台上摆着半圈椅子，正中是一张蒙着红布的桌子。椅子后方的墙上——椅子没有一把空着——挂着一面巨大的红旗，旗子正中是个白色的大写的*C*。旗子本是钉在墙上的，但有一角脱落了下来，露出布道会留下的漆字残迹：「……温柔的人有福了，因为他们必承受地土。」
 
 两个闯入者从聚在门口的一群人中间挤了过去。会场纵深共有三条通道，他们顺着中间那条走到台前，在平台近旁寻到了座位。
 
-台上一位弟兄正在发言。他是个勤勉热诚的好干事，却是个蹩脚的演说家。他用德语演讲，扯着嘶哑的嗓子去强调那些陈词滥调。他把别人说过又忘掉的话统统又说了一遍。“现在就是动手的时候”是他最出彩的警句——出彩也仅仅因为博得了一阵稀稀拉拉的掌声。
+台上一位弟兄正在发言。他是个勤勉热诚的好干事，却是个蹩脚的演说家。他用德语演讲，扯着嘶哑的嗓子去强调那些陈词滥调。他把别人说过又忘掉的话统统又说了一遍。「现在就是动手的时候」是他最出彩的警句——出彩也仅仅因为博得了一阵稀稀拉拉的掌声。
 
 ===Original===
 The audience stirred impatiently. The good Bentvitch had spoken beyond his allotted time; and there were other people to speak—and prosy at that. And it would be ten o’clock before the Woman of Gratz would rise.
@@ -362,17 +372,18 @@ The babble was greatest in the corner of the hall, where little Peter, all eyes 
 “Oh, Peter, the fool!”
 
 ===Chinese===
+
 听众不耐烦地骚动起来。好心的本特维奇（Bentvitch）已讲过了他的时限，后面还有的是要发言的——而且个个冗长乏味。要等格拉茨女人（the Woman of Gratz）登台，只怕要到十点钟了。
 
 大厅的角落里嘈杂声最响，小彼得正在那里对着自己的一圈听众侃侃而谈，瞪圆了眼睛，眉毛都竖了起来。
 
-“不可能，荒唐，愚不可及！”他尖细的嗓门几乎升成了尖叫，“我本该一笑置之——我们都该一笑置之，可格拉茨女人把这事当了真，她害怕了！”
+「不可能，荒唐，愚不可及！」他尖细的嗓门几乎升成了尖叫，「我本该一笑置之——我们都该一笑置之，可格拉茨女人把这事当了真，她害怕了！」
 
-“害怕了！”
+「害怕了！」
 
-“胡说！”
+「胡说！」
 
-“噢，彼得这个傻瓜！”
+「噢，彼得这个傻瓜！」
 
 ===Original===
 There were other things said because everybody in the vicinity expressed an opinion. Peter was distressed, but not by the epithets. He was crushed, humiliated, beaten by his tremendous tidings. He was nearly crying at the horrible thought. The Woman of Gratz was afraid! The Woman of Gratz who. … It was unthinkable.
@@ -388,11 +399,12 @@ And that was bad enough.
 For this woman—she was a girl really, a slip of a child who should have been finishing her education somewhere in Germany—this same woman had once risen and electrified the world.
 
 ===Chinese===
+
 四下里还有种种议论，因为附近人人都发了一通见解。彼得很痛苦，倒不是那些骂名伤了他。他是被自己那惊人的消息压垮了、羞辱了、击溃了。那个可怕的念头让他几乎哭出来。格拉茨女人竟害怕了！格拉茨女人，她可是……简直不可思议。
 
 他把目光投向平台，可她不在那里。
 
-“给我们讲讲吧，彼得，”十几个声音恳求道；可这个小个子男人，浅色的睫毛上闪着泪光，只是摆手不许他们再问。
+「给我们讲讲吧，彼得，」十几个声音恳求道；可这个小个子男人，浅色的睫毛上闪着泪光，只是摆手不许他们再问。
 
 从他那语无伦次的发作里，人们只听明白了一件事——格拉茨女人害怕了。
 
@@ -452,15 +464,16 @@ It was the fury of the applause that disconcerted her; the taller of the two men
 “… and now, with all our perfect organization, with the world almost within our grasp—there comes somebody who says ‘Stop!’—and we who by our acts have terrorized kings and dominated the councils of empires, are ourselves threatened!”
 
 ===Chinese===
+
 此刻，在等候的代表们雷鸣般的掌声中，她登上平台，在红布桌旁接替了上一位演讲者的位置。
 
 她举起手，整座大厅霎时彻底地静了下来，鸦雀无声，以至她开头的几句话显得又尖又利——她原本是把嗓音调准了那片喧腾的。她找回了调门，把声音放低到交谈的音量。
 
-她从容地站着，双手交叠在身后，不做任何手势。她胸中的激越，全凭那副奇妙的嗓音传达出来。的确，这篇演讲的力量与其说在内容，不如说在讲法，因为她难得偏离无政府主义那部不成文的经文：被压迫者推翻压迫者的权利；暴力的神性；为启蒙事业而牺牲与殉道的神圣。唯有一个警句跳出了她演说的平庸之窠。她讲到那些主张改良、谴责暴力的理论家，“这些让旁人代赴各各他的基督们”，她带着高雅的轻蔑如此称呼他们，满堂哄然叫好这个妙喻。
+她从容地站着，双手交叠在身后，不做任何手势。她胸中的激越，全凭那副奇妙的嗓音传达出来。的确，这篇演讲的力量与其说在内容，不如说在讲法，因为她难得偏离无政府主义那部不成文的经文：被压迫者推翻压迫者的权利；暴力的神性；为启蒙事业而牺牲与殉道的神圣。唯有一个警句跳出了她演说的平庸之窠。她讲到那些主张改良、谴责暴力的理论家，「这些让旁人代赴各各他的基督们」，她带着高雅的轻蔑如此称呼他们，满堂哄然叫好这个妙喻。
 
 令她方寸大乱的，正是那狂风暴雨般的喝彩——坐在一起注视她的两人中，高个子看明白了这一点。因为喝彩声平息之后她努力续讲，却结结巴巴、语不成句，随即哑然。接着她蓦地重新开口，激越得出人意料。但她已调转了演说的方向，此刻讲的是另一个题目。一个当时对她来说比什么都切近的题目，因为讲着讲着，她苍白的双颊泛起了红晕，眼里燃起狂热的光。
 
-“……而如今，凭着我们完美无缺的组织，眼看世界几乎就要落入掌中——偏偏有人出来说一声‘住手！’——我们这些人，凭我们的作为，曾令国王们胆寒、左右过帝国的庙堂决策，如今竟轮到我们自己受到威胁！”
+「……而如今，凭着我们完美无缺的组织，眼看世界几乎就要落入掌中——偏偏有人出来说一声『住手！』——我们这些人，凭我们的作为，曾令国王们胆寒、左右过帝国的庙堂决策，如今竟轮到我们自己受到威胁！」
 
 ===Original===
 The audience grew deadly silent. They were silent before, but now the silence was painful.
@@ -474,13 +487,14 @@ The girl continued speaking rapidly.
 There was a murmuring in the audience and men looked at one another in amazement. For terror unmistakable and undisguised was written on her pale face and shone from those wondrous eyes of hers.
 
 ===Chinese===
+
 听众变得死一般寂静。先前他们也在静听，可此刻这寂静令人难堪。
 
 注视着她的那两个人微微不安地动了动，仿佛她话里有什么东西硌着了他们。的确，她标榜红色百人团的权势时那股自吹自擂的味道，敲出了一记刺耳的音符。
 
 姑娘继续飞快地讲下去。
 
-“我们听说了——你们听说了——我们知道这些给我们写信的人。他们说”——她的嗓音扬了起来——“不许我们再做我们在做的事。他们威胁我们——威胁我——说我们必须改弦更张，否则他们就要像——像我们——惩办人那样惩办我们；像我们杀人那样杀人——”
+「我们听说了——你们听说了——我们知道这些给我们写信的人。他们说」——她的嗓音扬了起来——「不许我们再做我们在做的事。他们威胁我们——威胁我——说我们必须改弦更张，否则他们就要像——像我们——惩办人那样惩办我们；像我们杀人那样杀人——」
 
 人群里起了一阵低语，男人们面面相觑，惊诧不已。因为她苍白的脸上明明白白写着不加掩饰的恐惧，还从她那双奇妙的眼睛里灼灼地透出来。
 
@@ -496,15 +510,16 @@ A hundred stealthy hands reached for cunning pockets, but somebody leapt upon a 
 “Gentlemen, there is no occasion for alarm—I am Detective-Superintendent Falmouth from Scotland Yard, and I have no quarrel with the Red Hundred.”
 
 ===Chinese===
-“可我们要抗争——”
+
+「可我们要抗争——」
 
 小前室里响起的喧哗和厮打声打断了她，一声示警的呼喊使全场霍然起立。
 
-“警察！”
+「警察！」
 
 上百只手鬼鬼祟祟地伸向机关暗藏的口袋，但入口近旁有人跳上了长凳，举起一只威严的手。
 
-“诸位，无须惊慌——我是苏格兰场的法尔茅斯警司，我与红色百人团无冤无仇。”
+「诸位，无须惊慌——我是苏格兰场的法尔茅斯警司，我与红色百人团无冤无仇。」
 
 ===Original===
 Little Peter, transfixed for the moment, pushed his way towards the detective.
@@ -520,17 +535,18 @@ The detective stood with his back to the door and answered.
 “I know—I know!” she cried breathlessly; “the men who threatened us—who threatened me—The Four Just Men!”
 
 ===Chinese===
+
 小彼得一时呆若木鸡，随即挤到这位侦探跟前。
 
-“你要找谁——你要干什么？”他问。
+「你要找谁——你要干什么？」他问。
 
 侦探背朝着门站着，答道：
 
-“我要找两个被人看见走进这座大厅的人：他们属于红色百人团以外的一个组织。他们——”
+「我要找两个被人看见走进这座大厅的人：他们属于红色百人团以外的一个组织。他们——」
 
-“哈！”仍站在平台上的那个女人身体前倾，双眼灼灼放光。
+「哈！」仍站在平台上的那个女人身体前倾，双眼灼灼放光。
 
-“我知道——我知道！”她上气不接下气地喊道，“就是威胁我们的那些人——威胁我的那些人——四义人！”
+「我知道——我知道！」她上气不接下气地喊道，「就是威胁我们的那些人——威胁我的那些人——四义人！」
 
 ## II / 二
 
@@ -566,13 +582,14 @@ The rays of a dozen bull’s-eye lamps waved over the struggling throng.
 Then a bright young officer remembered that he had seen gas-brackets in the room, and struggled through the howling mob till he came to the wall and found the gas-fitting with his lantern. He struck a match and lit the gas, and the panic subsided as suddenly as it had begun.
 
 ===Chinese===
+
 霎时间，整个会场乱成了一锅粥。
 
-“肃静！”法尔茅斯在一片喧闹中吼道，“肃静！都给我安静，你们这群可怜的胆小鬼——这边打个亮，布朗，柯蒂斯——督察，你手下人的提灯呢！”
+「肃静！」法尔茅斯在一片喧闹中吼道，「肃静！都给我安静，你们这群可怜的胆小鬼——这边打个亮，布朗，柯蒂斯——督察，你手下人的提灯呢！」
 
 十几盏牛眼提灯的光柱在推搡挣扎的人群头上晃来晃去。
 
-“把提灯都打开”——又冲着鼎沸的人群喝道，“肃静！”
+「把提灯都打开」——又冲着鼎沸的人群喝道，「肃静！」
 
 这时，一个机灵的年轻警员想起屋里见过煤气灯托，便挤过嚎叫的人群走到墙边，借着提灯找到了煤气嘴。他划了根火柴点上煤气，恐慌便像它兴起时一样骤然平息了。
 
@@ -588,11 +605,12 @@ All the time he was speaking his eyes searched the faces before him. He knew tha
 The faces he sought he could not discern. To be exact, he hoped that his scrutiny would induce two men, of whose identity he was ignorant, to betray themselves.
 
 ===Chinese===
+
 法尔茅斯怒火填膺，目光扫视全场。
 
-“守住大门，”他言简意赅地说，“大厅已被包围，他们插翅难逃。”他大步流星地顺着中央通道走去，身后跟着两名部下，又灵巧地一纵身跃上平台，面向听众。格拉茨女人脸色煞白、绷得紧紧的，一动不动地站着，一只手扶着小桌，另一只手抵着喉咙。法尔茅斯抬手示意肃静，这帮犯法之徒依言照办。
+「守住大门，」他言简意赅地说，「大厅已被包围，他们插翅难逃。」他大步流星地顺着中央通道走去，身后跟着两名部下，又灵巧地一纵身跃上平台，面向听众。格拉茨女人脸色煞白、绷得紧紧的，一动不动地站着，一只手扶着小桌，另一只手抵着喉咙。法尔茅斯抬手示意肃静，这帮犯法之徒依言照办。
 
-“我与红色百人团无冤无仇，”他说，“按本国的法律，持有见解、传播学说都在允许之列，无论其如何可憎——我是来逮捕两个触犯了本国法律的人。两个属于号称四义人的组织的人。”
+「我与红色百人团无冤无仇，」他说，「按本国的法律，持有见解、传播学说都在允许之列，无论其如何可憎——我是来逮捕两个触犯了本国法律的人。两个属于号称四义人的组织的人。」
 
 他讲话时，眼睛一直在面前的诸张面孔上搜索。他知道听众中有一半人听不懂他的话，他一讲完便响起的嘁嘁喳喳，正是他的讲话在被翻译成各种语言。
 
@@ -610,7 +628,8 @@ Two or three of the leaders of the Red Hundred had singled themselves out and dr
 “We are not aware,” said François, the Frenchman, speaking for his companions in faultless English, “we are not aware of the identity of the men you seek, but on the understanding that they are not brethren of our Society, and moreover”—he was at a loss for words to put the fantastic situation—“and moreover since they have threatened us—threatened us,” he repeated in bewilderment, “we will afford you every assistance.”
 
 ===Chinese===
-世上有些小事，本身无足轻重，偶尔却引出天大的后果。一辆打滑的公共汽车在皮卡迪利（Piccadilly）撞上了一辆私家车，竟由此发现翻倒的车厢里关着三位大呼小叫的外国绅士；又进一步发现，司机已在撞车的混乱中不知去向。黑暗中，这三个被抓的人彼此对了对情况，得出一个结论——也就是说，他们的被劫持，与各自收到的一封神秘来信有关，信上的签名是“四义人”。
+
+世上有些小事，本身无足轻重，偶尔却引出天大的后果。一辆打滑的公共汽车在皮卡迪利（Piccadilly）撞上了一辆私家车，竟由此发现翻倒的车厢里关着三位大呼小叫的外国绅士；又进一步发现，司机已在撞车的混乱中不知去向。黑暗中，这三个被抓的人彼此对了对情况，得出一个结论——也就是说，他们的被劫持，与各自收到的一封神秘来信有关，信上的签名是「四义人」。
 
 于是，在事故引起的一团慌乱里，他们一时口不择言，指名道姓地咒骂四义人；而四义人正是警方的一块心病，他们遂被进一步盘问，结果是法尔茅斯警司火速驱车向东，一支特别召集的警察预备队在米德尔塞克斯街迎候他。
 
@@ -618,7 +637,7 @@ Two or three of the leaders of the Red Hundred had singled themselves out and dr
 
 红色百人团的两三名头面人物主动出列，向平台聚拢过来。
 
-“我们并不知晓，”法国人弗朗索瓦（François）代表同伴们用无懈可击的英语说道，“我们并不知晓您要找的那些人的身份，但只要他们不是本会的弟兄，而且”——他一时找不到措辞来形容这个离奇的局面——“而且既然他们威胁了我们——威胁了我们，”他困惑地重复道，“我们愿全力协助您。”
+「我们并不知晓，」法国人弗朗索瓦（François）代表同伴们用无懈可击的英语说道，「我们并不知晓您要找的那些人的身份，但只要他们不是本会的弟兄，而且」——他一时找不到措辞来形容这个离奇的局面——「而且既然他们威胁了我们——威胁了我们，」他困惑地重复道，「我们愿全力协助您。」
 
 ===Original===
 The detective jumped at the opportunity.
@@ -632,13 +651,14 @@ The two men could not have escaped from the hall. There was a little door near t
 The arrangements were made with lightning-like rapidity. From the platform in French, German and Yiddish, the leaders of the Red Hundred explained the plan. Then the police formed a line, and one by one the people came forward, and shyly, suspiciously or self-consciously, according to their several natures, they passed the police line.
 
 ===Chinese===
+
 侦探立刻抓住了这个机会。
 
-“好！”他说，随即拟出一个速成方案。
+「好！」他说，随即拟出一个速成方案。
 
-那两个人不可能已经逃出大厅。平台近旁有一扇小门，他看见了——他要找的那两个人也看见了。从那里出去似乎可行；他们也是这么想的。但法尔茅斯知道，从小前厅通往外头的那扇门外有警员把守。这也是他要找的那两个人摸清的全部情况。他急促地对弗朗索瓦交代下去。
+那两个人不可能已经逃出大厅。平台近旁有一扇小门，他看见了——他要找的那两个人也看见了。从那里出去似乎可行；他们也是这么想的。但法尔茅斯知道，从小前厅通往外头的那扇门外有两名警员把守。这也是他要找的那两个人摸清的全部情况。他急促地对弗朗索瓦交代下去。
 
-“我要在场的每一个人都有人担保，”他利落地说，“每个人必须有人指认，而指认者本人也必须有人指认。”
+「我要在场的每一个人都有人担保，」他利落地说，「每个人必须有人指认，而指认者本人也必须有人指认。」
 
 安排以闪电般的速度就绪。红色百人团的头目们用法语、德语和意第绪语在台上讲明了方案。然后警察排成一线，人们一个接一个走上前来，或羞怯、或狐疑、或忸怩，各随其本性，一一通过警察的警戒线。
 
@@ -652,13 +672,14 @@ The arrangements were made with lightning-like rapidity. From the platform in Fr
 “Pass.”
 
 ===Chinese===
-“这是布达佩斯（Budapest）的西蒙·切克（Simon Czech）。”
 
-“谁替他担保？”
+「这是布达佩斯（Budapest）的西蒙·切克（Simon Czech）。」
 
-“我，”——十几个声音同声道。
+「谁替他担保？」
 
-“通过。”
+「我，」——十几个声音同声道。
+
+「通过。」
 
 ===Original===
 “This is Michael Ranekov of Odessa.”
@@ -672,13 +693,14 @@ The arrangements were made with lightning-like rapidity. From the platform in Fr
 There was a little titter, for Michael is the best-known man in the Order. Some there were who, having passed the line, waited to identify their kinsfolk and fellow-countrymen.
 
 ===Chinese===
-“这是敖德萨（Odessa）的米哈伊尔·拉内科夫（Michael Ranekov）。”
 
-“谁替他担保？”
+「这是敖德萨（Odessa）的米哈伊尔·拉内科夫（Michael Ranekov）。」
 
-“我，”一个魁梧的汉子用德语说。
+「谁替他担保？」
 
-“那你呢？”
+「我，」一个魁梧的汉子用德语说。
+
+「那你呢？」
 
 人群里响起一阵轻笑，因为米哈伊尔是本团里最有名的人物。有些人自己过了线，还留下来等着指认自己的亲戚和同乡。
 
@@ -696,17 +718,18 @@ The tall man shook his head decisively.
 “Their eyes were on the police—and besides I am too quick a shot. Nobody saw me unless—”
 
 ===Chinese===
-“这比我所能想象的简单多了。”
+
+「这比我所能想象的简单多了。」
 
 说话的是那个蓄着修剪整齐的胡须的高个子，嗓音带着喉音，既非德语也非意第绪语。他正饶有兴味地旁观这场查验。
 
-“这可真是不折不扣地分辨绵羊和山羊了，”他淡然一笑，他那寡言的同伴点了点头。接着他问——
+「这可真是不折不扣地分辨绵羊和山羊了，」他淡然一笑，他那寡言的同伴点了点头。接着他问——
 
-“你觉得这些人里会有人认出你就是开枪的人吗？”
+「你觉得这些人里会有人认出你就是开枪的人吗？」
 
 高个子断然摇了摇头。
 
-“他们的眼睛都盯着警察看——再说我的枪法有那么快。没有人看见我，除非——”
+「他们的眼睛都盯着警察看——再说我的枪法有那么快。没有人看见我，除非——」
 
 ===Original===
 “The Woman of Gratz?” asked the other, without showing the slightest concern.
@@ -720,13 +743,14 @@ They formed part of a struggling line that moved slowly toward the police barrie
 They were speaking all the time in the language of the harsh gutturals, and those who were in their vicinity looked at them in some perplexity, for it is a tongue unlike any that is heard in the Revolutionary Belt.
 
 ===Chinese===
-“除非格拉茨女人？”另一人问，丝毫不露担心的神色。
 
-“格拉茨女人，”乔治·曼弗雷德（George Manfred）说道。
+「除非格拉茨女人？」另一人问，丝毫不露担心的神色。
+
+「格拉茨女人，」乔治·曼弗雷德（George Manfred）说道。
 
 他们排在一条缓慢挪向警察关卡的长队里。
 
-“恐怕，”曼弗雷德说，“我们这回不得不以一种再露骨不过的方式脱身了——公牛撞门这一套，我从原则上就反对，也从来没有被迫用过。”
+「恐怕，」曼弗雷德说，「我们这回不得不以一种再露骨不过的方式脱身了——公牛撞门这一套，我从原则上就反对，也从来没有被迫用过。」
 
 他们一路都用那种喉音浓重的语言交谈，附近的人无不困惑地打量他们俩，因为这语言跟革命地带通行的任何一种都不一样。
 
@@ -740,13 +764,14 @@ Closer and closer they grew to the inflexible inquisitor at the end of the polic
 “I do.”
 
 ===Chinese===
+
 离警戒线尽头那位铁面无私的问官越来越近了。他们前头是个青年，不时回过头来，像在身后寻找什么朋友。这张脸让两人中较矮的那位着了迷——他向来是研究面孔的人。那是一张死一般苍白的脸，乌黑的短发和浓黑的眉毛更衬得苍白刺目。轮廓秀雅，线条清俊，是一张梦想家的脸，而那双躁动不安、郁郁寡欢的眼睛里，藏着一点狂热分子的影子。他到了关卡，十几个热切的人抢上前来，以担保为荣。他过去了，曼弗雷德从容地步上前去。
 
-“拉兹（Raz）的海因里希·罗森堡（Heinrich Rossenburg），”他报出的这个名字，属于特兰西瓦尼亚（Transylvanian）一个无名小村。
+「拉兹（Raz）的海因里希·罗森堡（Heinrich Rossenburg），」他报出的这个名字，属于特兰西瓦尼亚（Transylvanian）一个无名小村。
 
-“谁替这个人担保？”法尔茅斯腔调平板地问。曼弗雷德屏住呼吸，蓄势待发。
+「谁替这个人担保？」法尔茅斯腔调平板地问。曼弗雷德屏住呼吸，蓄势待发。
 
-“我。”
+「我。」
 
 ===Original===
 It was the spirituel who had gone before him; the dreamer with the face of a priest.
@@ -758,13 +783,14 @@ Manfred, calm and smiling, sauntered through the police with a familiar nod to h
 “Rolf Woolfund,” he heard Poiccart’s clear, untroubled voice.
 
 ===Chinese===
+
 正是走在他前头的那位灵性之人；那个长着祭司面孔的梦想家。
 
-“通过。”
+「通过。」
 
 曼弗雷德从容含笑，闲闲地穿过警察的行列，朝他的救命恩人熟稔地点了点头。随后他听到了他的同伴受到的盘问。
 
-“罗尔夫·伍尔丰德（Rolf Woolfund），”他听到普瓦卡清亮从容的声音。
+「罗尔夫·伍尔丰德（Rolf Woolfund），」他听到普瓦卡清亮从容的声音。
 
 ===Original===
 “Who identifies this man?”
@@ -780,17 +806,18 @@ Out of the corner of his eye Manfred saw the man who had vouched for him saunter
 “If you would care to meet me at Reggiori’s at King’s Cross I shall be there in an hour,” he said, and Manfred noticed without emotion that this young man also spoke in Arabic.
 
 ===Chinese===
-“谁替这个人担保？”
+
+「谁替这个人担保？」
 
 他又紧张地等了一等。
 
-“我，”还是那个青年的声音。
+「我，」还是那个青年的声音。
 
 于是普瓦卡与他会合，两人稍稍等候。
 
 曼弗雷德用眼角余光看见那个替他担保的人朝他们踱了过来。那人走到与他们并排处，开口道：
 
-“两位若愿意到国王十字（King’s Cross）的雷乔里餐馆（Reggiori’s）会我，一个钟头后我在那儿。”他说的是阿拉伯语，曼弗雷德不动声色地注意到了这一点。
+「两位若愿意到国王十字（King』s Cross）的雷乔里餐馆（Reggiori』s）会我，一个钟头后我在那儿。」他说的是阿拉伯语，曼弗雷德不动声色地注意到了这一点。
 
 ===Original===
 They passed through the crowd that had gathered about the hall—for the news of the police raid had spread like wildfire through the East End—and gained Aldgate Station before they spoke.
@@ -804,13 +831,14 @@ Poiccart examined his well-manicured fingernails as though the problem centred t
 The hour brought the man who had befriended them so strangely. It brought also a little in advance of him a fourth man who limped slightly but greeted the two with a rueful smile.
 
 ===Chinese===
+
 他们穿过聚在会场四周的人群——警方突袭的消息已如野火般传遍东区——走到奥德门车站才开口说话。
 
-“对我们的事业来说，这是个离奇的开端，”曼弗雷德说。他看上去既不高兴也不遗憾。“我一向认为，阿拉伯语是天底下谈论机密最保险的语言——人随着年龄增长，长的是智慧，”他哲人似的补了一句。
+「对我们的事业来说，这是个离奇的开端，」曼弗雷德说。他看上去既不高兴也不遗憾。「我一向认为，阿拉伯语是天底下谈论机密最保险的语言——人随着年龄增长，长的是智慧，」他哲人似的补了一句。
 
-普瓦卡端详着自己修剪得整整齐齐的指甲，仿佛难题全集中在那上头。“没有先例可循，”他自言自语道。
+普瓦卡端详着自己修剪得整整齐齐的指甲，仿佛难题全集中在那上头。「没有先例可循，」他自言自语道。
 
-“他也可能是个累赘，”乔治补充道；随即又说，“且看这一个钟头带来什么吧。”
+「他也可能是个累赘，」乔治补充道；随即又说，「且看这一个钟头带来什么吧。」
 
 这一个钟头带来了那位以怪异方式向他们施以援手的人。还先他一步带来了第四个人，那人微微跛着脚，却朝两人绽出一个苦笑。
 
@@ -824,13 +852,14 @@ Briefly Manfred sketched the events of the night, and the other listened gravely
 “It’s a curious situation,” he began, when a warning glance from Poiccart arrested him. The subject of their conversation had arrived.
 
 ===Chinese===
-“受伤了？”曼弗雷德问。
 
-“不值一提，”对方满不在乎地说，“现在说说，你们那通神秘的电话留言是怎么回事？”
+「受伤了？」曼弗雷德问。
+
+「不值一提，」对方满不在乎地说，「现在说说，你们那通神秘的电话留言是怎么回事？」
 
 曼弗雷德把当晚的事简略讲了一遍，对方神色凝重地听着。
 
-“局面很离奇，”他刚一开口，普瓦卡警示的一瞥止住了他。他们谈论的对象到了。
+「局面很离奇，」他刚一开口，普瓦卡警示的一瞥止住了他。他们谈论的对象到了。
 
 ===Original===
 He sat down at the table, and dismissed the fluttering waiter that hung about him.
@@ -846,17 +875,18 @@ They did not reply.
 “Meaning,” interposed Poiccart calmly, “you resolved to risk—our killing you?”
 
 ===Chinese===
+
 他在桌边坐下，挥手打发走围着他打转、殷勤得团团转的侍者。
 
 四个人默默坐了一会儿，新来者先开了口。
 
-“我自称伯纳德·考特兰德（Bernard Courtlander），”他平平地说，“你们就是那个号称四义人的组织。”
+「我自称伯纳德·考特兰德（Bernard Courtlander），」他平平地说，「你们就是那个号称四义人的组织。」
 
 他们没有作答。
 
-“我看见你开枪了，”他不动声色地继续道，“因为从你们进大厅那一刻起，我就一直在注视你们。等警方采用查验身份的办法时，我打定主意冒死为你们作保。”
+「我看见你开枪了，」他不动声色地继续道，「因为从你们进大厅那一刻起，我就一直在注视你们。等警方采用查验身份的办法时，我打定主意冒死为你们作保。」
 
-“也就是说，”普瓦卡冷静地插话，“你打定主意冒的是——被我们杀掉的险？”
+「也就是说，」普瓦卡冷静地插话，「你打定主意冒的是——被我们杀掉的险？」
 
 ===Original===
 “Exactly,” said the young man, nodding, “a purely outside view would be that such a course would be a fiendish act of ingratitude, but I have a closer perception of principles, and I recognize that such a sequel to my interference is perfectly logical.” He singled out Manfred leaning back on the red plush cushions. “You have so often shown that human life is the least considerable factor in your plan, and have given such evidence of your singleness of purpose, that I am fully satisfied that if my life—or the life of any one of you—stood before the fulfilment of your objects, that life would go—so!” He snapped his fingers.
@@ -868,11 +898,12 @@ They did not reply.
 He took from his pocket a leather case, and from that he extracted a newspaper cutting. Neither of the three men evinced the slightest interest in the paper he unfolded on the white cloth. Their eyes were on his face.
 
 ===Chinese===
-“正是，”青年点头道，“纯从局外人的眼光看，这样做是恩将仇报、罪不容诛；可我对原则有更贴近的认识，我明白，我这一干预若引来这样的下场，完全合乎逻辑。”他单独看向仰靠在红色长毛绒坐垫上的曼弗雷德。“你们已屡屡表明，人命在你们的计划里是最不足道的因素，也屡屡证明了你们目标之专一。因此我完全确信：倘若我的性命——或你们中任何一人的性命——挡在你们目标实现之前，那条命就会没了——就这样！”他打了个响指。
 
-“哦？”曼弗雷德说。
+「正是，」青年点头道，「纯从局外人的眼光看，这样做是恩将仇报、罪不容诛；可我对原则有更贴近的认识，我明白，我这一干预若引来这样的下场，完全合乎逻辑。」他单独看向仰靠在红色长毛绒坐垫上的曼弗雷德。「你们已屡屡表明，人命在你们的计划里是最不足道的因素，也屡屡证明了你们目标之专一。因此我完全确信：倘若我的性命——或你们中任何一人的性命——挡在你们目标实现之前，那条命就会没了——就这样！」他打了个响指。
 
-“你们的事迹我知道得一清二楚，”这个古怪的青年继续道，“又有谁不知道呢？”
+「哦？」曼弗雷德说。
+
+「你们的事迹我知道得一清二楚，」这个古怪的青年继续道，「又有谁不知道呢？」
 
 他从口袋里取出一只皮夹，又从皮夹里抽出一张剪报。他把剪报在白桌布上摊开，三个人谁也没有露出一丝兴趣。他们的眼睛都盯着他的脸。
 
@@ -892,19 +923,20 @@ This Leon Gonsalez was a famous reader of faces—that much the young man knew�
 “Enthusiast, dreamer, and intellectual, of course,” said Gonsalez slowly; “there is reliability which is good, and balance which is better—but—”
 
 ===Chinese===
-“这里是一份被杀者的名单——为了正义之故，”考特兰德说，抚平一张《扩音器报》（*Megaphone*）剪报上的折痕，“这些人，本国的法律放过了他们：血汗盘剥者、荒淫之徒、侵吞公款者、戕害青年者——一群把‘正义’当作你我从面包房买面包那样买下来的人。”他又把报纸折了起来。“我曾祈求上帝，让我有朝一日见到你们。”
 
-“哦？”又是曼弗雷德的声音。
+「这里是一份被杀者的名单——为了正义之故，」考特兰德说，抚平一张《扩音器报》（*Megaphone*）剪报上的折痕，「这些人，本国的法律放过了他们：血汗盘剥者、荒淫之徒、侵吞公款者、戕害青年者——一群把『正义』当作你我从面包房买面包那样买下来的人。」他又把报纸折了起来。「我曾祈求上帝，让我有朝一日见到你们。」
 
-“我要与你们在一起，成为你们中的一员，参加你们的行动，还有，还有——”他迟疑了一下，随即平静地补上一句，“如果必要，也分担等待着你们的死亡。”
+「哦？」又是曼弗雷德的声音。
+
+「我要与你们在一起，成为你们中的一员，参加你们的行动，还有，还有——」他迟疑了一下，随即平静地补上一句，「如果必要，也分担等待着你们的死亡。」
 
 曼弗雷德缓缓点头，然后朝那个瘸腿的人看去。
 
-“你说呢，冈萨雷斯？”他问。
+「你说呢，冈萨雷斯？」他问。
 
 这位莱昂·冈萨雷斯（Leon Gonsalez）是著名的相面大师——这一点青年是知道的——他迎着这场考试，与对方那双品评审视的眼睛对视。
 
-“热心家、梦想家，当然，还是个知识分子，”冈萨雷斯缓缓说道；“有可靠性，这是好的；有分寸感，这更好——不过——”
+「热心家、梦想家，当然，还是个知识分子，」冈萨雷斯缓缓说道；「有可靠性，这是好的；有分寸感，这更好——不过——」
 
 ===Original===
 “But—?” asked Courtlander steadily.
@@ -920,17 +952,18 @@ This Leon Gonsalez was a famous reader of faces—that much the young man knew�
 “In the direction?”
 
 ===Chinese===
-“不过——？”考特兰德不动声色地问。
 
-“有激情，这可不好。”这就是判词。
+「不过——？」考特兰德不动声色地问。
 
-“那是历练的问题，”对方平静地答道，“我命中注定混迹于一群狂热地思考、疯狂地行动的人中间；凡是想用不分青红皂白的罪行来伸张冤屈的组织，都有这个毛病——他们的感官只剩下感官，把情操贬成了滥情，把国王和王权搅作一团。”
+「有激情，这可不好。」这就是判词。
 
-“你是红色百人团的人？”曼弗雷德问。
+「那是历练的问题，」对方平静地答道，「我命中注定混迹于一群狂热地思考、疯狂地行动的人中间；凡是想用不分青红皂白的罪行来伸张冤屈的组织，都有这个毛病——他们的理智沦为了感官，把情操贬成了滥情，把国王和王权搅作一团。」
 
-“是的，”对方说，“因为红色百人团能载着我朝我要走的路送上一程。”
+「你是红色百人团的人？」曼弗雷德问。
 
-“朝哪个方向？”
+「是的，」对方说，「因为红色百人团能载着我朝我要走的路送上一程。」
+
+「朝哪个方向？」
 
 ===Original===
 “Who knows?” replied the other. “There are no straight roads, and you cannot judge where lies your destination by the direction the first line of path takes.”
@@ -946,17 +979,18 @@ For the first time the young man smiled.
 “I did not doubt but that you knew me,” he said; “as to my estates I will sell them without hesitation.”
 
 ===Chinese===
-“谁知道呢？”对方答道，“世上没有笔直的路，你无法凭小径起头那一段的走向，判断终点在何方。”
 
-“我不跟你讲你此举担着多大的风险，”曼弗雷德说，“也不跟你强调你要求承担的责任有多重。你是个有钱人？”
+「谁知道呢？」对方答道，「世上没有笔直的路，你无法凭小径起头那一段的走向，判断终点在何方。」
 
-“是的，”考特兰德说，“论财富也算得上；我在匈牙利有大宗田产。”
+「我不跟你讲你此举担着多大的风险，」曼弗雷德说，「也不跟你强调你要求承担的责任有多重。你是个有钱人？」
 
-“我问这话并非无的放矢，不过你就是个穷人也不碍事，”曼弗雷德说，“你愿意卖掉你的田产——我记得叫布达-格拉茨（Buda-Gratz）——殿下？”
+「是的，」考特兰德说，「论财富也算得上；我在匈牙利有大宗田产。」
+
+「我问这话并非无的放矢，不过你就是个穷人也不碍事，」曼弗雷德说，「你愿意卖掉你的田产——我记得叫布达-格拉茨（Buda-Gratz）——殿下？」
 
 青年第一次笑了。
 
-“我毫不怀疑你们认出了我，”他说，“至于田产，我会毫不犹豫地卖掉。”
+「我毫不怀疑你们认出了我，」他说，「至于田产，我会毫不犹豫地卖掉。」
 
 ===Original===
 “And place the money at my disposal?”
@@ -968,13 +1002,14 @@ For the first time the young man smiled.
 “Without reservation.”
 
 ===Chinese===
-“并把变卖之资交由我全权支配？”
 
-“愿意，”他应声答道。
+「并把变卖之资交由我全权支配？」
 
-“毫无保留？”
+「愿意，」他应声答道。
 
-“毫无保留。”
+「毫无保留？」
+
+「毫无保留。」
 
 ===Original===
 “And,” said Manfred, slowly, “if we felt disposed to employ this money for what might seem our own personal benefit, would you take exception?”
@@ -986,13 +1021,14 @@ For the first time the young man smiled.
 “The word of a Hap—”
 
 ===Chinese===
-“还有，”曼弗雷德缓缓地说，“倘若我们有意把这笔钱用于看似我们一己私利的地方，你会介意吗？”
 
-“不会，”青年平静地说。
+「还有，」曼弗雷德缓缓地说，「倘若我们有意把这笔钱用于看似我们一己私利的地方，你会介意吗？」
 
-“拿什么作证呢？”普瓦卡微微前倾着问。
+「不会，」青年平静地说。
 
-“以一位哈布——”
+「拿什么作证呢？」普瓦卡微微前倾着问。
+
+「以一位哈布——」
 
 ===Original===
 “Enough,” said Manfred; “we do not want your money—yet money is the supreme test.” He pondered awhile before he spoke again.
@@ -1006,15 +1042,16 @@ He had answered the final test did he but know it.
 A too willing compliance, an over-eagerness to agree with the supreme sentence of the “Four,” any one thing that might have betrayed the lack of that exact balance of mind, which their word demanded, would have irretrievably condemned him.
 
 ===Chinese===
-“够了，”曼弗雷德说，“我们不要你的钱——然而钱是至高的试金石。”他沉吟片刻，才又开口。
 
-“还有格拉茨女人的事，”他突兀地说，“最不济，她也得死。”
+「够了，」曼弗雷德说，「我们不要你的钱——然而钱是至高的试金石。」他沉吟片刻，才又开口。
 
-“可惜了，”考特兰德略带伤感地说。
+「还有格拉茨女人的事，」他突兀地说，「最不济，她也得死。」
+
+「可惜了，」考特兰德略带伤感地说。
 
 殊不知，他已经通过了最后的测验。
 
-太急切的顺从，对“四义人”最高裁决过分热忱的附和，任何一点足以暴露他缺乏他们的信条所要求的那种恰如其分的心理平衡的东西，都会让他万劫不复。
+太急切的顺从，对「四义人」最高裁决过分热忱的附和，任何一点足以暴露他缺乏他们的信条所要求的那种恰如其分的心理平衡的东西，都会让他万劫不复。
 
 ===Original===
 “Let us drink an arrogant toast,” said Manfred, beckoning a waiter.
@@ -1026,15 +1063,14 @@ The wine was opened and the glasses filled, and Manfred muttered the toast.
 Once upon a time there was a fourth who fell riddled with bullets in a Bordeaux café, and him they pledged.
 
 ===Chinese===
-“让我们干一杯狂妄的酒，”曼弗雷德说着，唤来一名侍者。
+
+「让我们干一杯狂妄的酒，」曼弗雷德说着，唤来一名侍者。
 
 酒开了，杯斟满了，曼弗雷德低声念出祝酒词。
 
-“曾是三人的四位，敬那逝去的第四位，也敬新生的第四位。”
+「曾是三人的四位，敬那逝去的第四位，也敬新生的第四位。」
 
 从前曾有过第四个人，在波尔多（Bordeaux）一家咖啡馆里身中数弹而死，他们敬的就是他。
-
----
 
 ===Original===
 In Middlesex Street, in the almost emptied hall, Falmouth stood at bay before an army of reporters.
@@ -1048,15 +1084,16 @@ In Middlesex Street, in the almost emptied hall, Falmouth stood at bay before an
 Every second brought a fresh batch of newspaper men, taxi after taxi came into the dingy street, and the string of vehicles lined up outside the hall was suggestive of a fashionable gathering. The Telephone Tragedy was still fresh in the public mind, and it needed no more than the utterance of the magical words “Four Just Men” to fan the spark of interest to flame again. The delegates of the Red Hundred formed a privileged throng in the little wilderness of a forecourt, and through these the journalists circulated industriously.
 
 ===Chinese===
+
 在米德尔塞克斯街，几乎空了的大厅里，法尔茅斯被一支记者大军团团围住，作困兽斗。
 
-“他们就是四义人吗，法尔茅斯先生？”
+「他们就是四义人吗，法尔茅斯先生？」
 
-“您看见他们了吗？”
+「您看见他们了吗？」
 
-“有什么线索没有？”
+「有什么线索没有？」
 
-每一分钟都涌来新一批报人，一辆接一辆出租车开进这条灰暗的街道，会场外排开的一长串车辆，倒像是什么时髦盛会的排场。电话惨案在公众记忆里余温未退，只消吐出“四义人”这几个有魔力的字眼，便足以把兴趣的火星重新扇成烈焰。红色百人团的代表们聚在前院那片小小的荒地里，成了享有特权的圈子，记者们在他们中间勤奋地穿梭。
+每一分钟都涌来新一批报人，一辆接一辆出租车开进这条灰暗的街道，会场外排开的一长串车辆，倒像是什么时髦盛会的排场。电话惨案在公众记忆里余温未退，只消吐出「四义人」这几个有魔力的字眼，便足以把兴趣的火星重新扇成烈焰。红色百人团的代表们聚在前院那片小小的荒地里，成了享有特权的圈子，记者们在他们中间勤奋地穿梭。
 
 ===Original===
 Smith of the *Megaphone* and his youthful assistant, Maynard, slipped through the crowd and found their taxi.
@@ -1072,17 +1109,18 @@ At that moment, another question was being put to Falmouth by a leader of the Re
 “You may have your meetings,” he said with some asperity, “so long as you do not utter anything calculated to bring about a breach of the peace, you may talk sedition and anarchy till you’re blue in the face. Your English friends will tell you how far you can go—and I might say you can go pretty far—you can advocate the assassination of kings, so long as you don’t specify which king; you can plot against governments and denounce armies and grand dukes; in fact, you can do as you please—because that’s the law.”
 
 ===Chinese===
+
 《扩音器报》的史密斯（Smith）和他年轻的助手梅纳德（Maynard）挤出人群，找到了自己的出租车。
 
 史密斯朝司机喊了个去处，便仰回座位里，疲惫地吹了声口哨。
 
-“听见那帮家伙谈警察保护了吗？”他说，“全世界无法无天的家伙全到齐了——说起话来倒像妇女茶话会！听那口气，你会以为他们是世上所见过的最体面的社会栋梁。咱们的文明真是妙不可言，”他莫测高深地补了一句。
+「听见那帮家伙谈警察保护了吗？」他说，「全世界无法无天的家伙全到齐了——说起话来倒像妇女茶话会！听那口气，你会以为他们是世上所见过的最体面的社会栋梁。咱们的文明真是妙不可言，」他莫测高深地补了一句。
 
-“有一个人，”梅纳德说，“用法语烂得可以的话问我，四义人的行为可不可以起诉！”
+「有一个人，」梅纳德说，「用法语烂得可以的话问我，四义人的行为可不可以起诉！」
 
 这时候，红色百人团的一位头领正向法尔茅斯提出另一个问题，法尔茅斯心头有些火气，仍竭力拿出他召聚得起的全部客气来回答。
 
-“你们开会尽可以开，”他不无尖刻地说，“只要不说任何足以造成破坏治安的话，你们尽可以把煽动和无政府主义讲到脸发青。你们的英国朋友会告诉你们尺度在哪里——我也可以说，尺度宽得很——你们可以鼓吹弑君，只要不点名是哪位君王；可以密谋反对政府、抨击军队和大公们；总而言之，你们爱怎么着就怎么着——因为法律就是如此。”
+「你们开会尽可以开，」他不无尖刻地说，「只要不说任何足以造成破坏治安的话，你们尽可以把煽动和无政府主义讲到脸发青。你们的英国朋友会告诉你们尺度在哪里——我也可以说，尺度宽得很——你们可以鼓吹弑君，只要不点名是哪位君王；可以密谋反对政府、抨击军队和大公们；总而言之，你们爱怎么着就怎么着——因为法律就是如此。」
 
 ===Original===
 “What is—a breach of the peace?” asked his interrogator, repeating the words with difficulty.
@@ -1096,7 +1134,8 @@ This Starque was a big man, strongly built, with a fleshy face and little pouche
 “So it would appear,” he said, “that we may say ‘Let the kings be slain,’ but not ‘Let the king be slain’; also that we may preach the downfall of governments, but if we say ‘Let us go into this café’—how do you call it?—‘public-house, and be rude to the *propritaire*’ we commit a—er—breach of the peace—*ne c’est pas?*”
 
 ===Chinese===
-“什么叫——破坏治安？”发问的人艰难地重复着这几个字。
+
+「什么叫——破坏治安？」发问的人艰难地重复着这几个字。
 
 另一位侦探作了解释。
 
@@ -1104,7 +1143,7 @@ This Starque was a big man, strongly built, with a fleshy face and little pouche
 
 这个斯塔克身材魁伟，体格结实，脸上肉乎乎的，眼睛底下有小小的眼袋。据说他手头宽裕，而且对付女人很有一套。
 
-“如此说来，”他道，“我们可以说‘让国王们死’，却不能说‘让国王死’；也可以宣讲推翻政府，可要是说‘咱们进这家咖啡馆’——你们管那叫什么来着？——‘酒馆’，去对老板（*propritaire*）无礼，那我们就犯了——呃——破坏治安——是不是（*ne c’est pas?*）？”
+「如此说来，」他道，「我们可以说『让国王们死』，却不能说『让国王死』；也可以宣讲推翻政府，可要是说『咱们进这家咖啡馆』——你们管那叫什么来着？——『酒馆』，去对老板（*propritaire*）无礼，那我们就犯了——呃——破坏治安——是不是（*ne c』est pas?*）？」
 
 ===Original===
 “It is so,” said François, “that is the English way.”
@@ -1118,9 +1157,10 @@ François bade her a curt good night and walked a little distance.
 It had come to be regarded as Starque’s privilege to stand nearest the girl. Now he took her slim hands in his and looked down at her.
 
 ===Chinese===
-“正是这样，”弗朗索瓦说，“这是英国人的规矩。”
 
-“真是疯狂的规矩，”另一人说。
+「正是这样，」弗朗索瓦说，「这是英国人的规矩。」
+
+「真是疯狂的规矩，」另一人说。
 
 他们走到了姑娘寄宿公寓的门前。一路上她话极少，人家问什么，她只用一两个字作答。今晚的种种，够她反复思量的了。
 
@@ -1138,13 +1178,14 @@ She looked at him steadfastly.
 “That will never be,” she replied, without a tremor.
 
 ===Chinese===
+
 有人说，东方自布加勒斯特（Bukarest）始；其实每个匈牙利人身上都带一点东方气，他们对待女性的整个态度里有一种粗粝，足以震动西方人较为娇嫩的敏感。
 
-“晚安，小玛丽亚（Maria），”他低声说，“总有一天你会温柔些，不会把我晾在门口。”
+「晚安，小玛丽亚（Maria），」他低声说，「总有一天你会温柔些，不会把我晾在门口。」
 
 她定定地望着他。
 
-“那一天永远不会来，”她答道，声色不动。
+「那一天永远不会来，」她答道，声色不动。
 
 ## III / 三
 
@@ -1162,15 +1203,16 @@ The editor looked at him reflectively.
 “A smart man might get into touch with them.”
 
 ===Chinese===
-伦敦各家大报日报的头版，又一次被四义人的新闻涂得漆黑。
 
-“我倒想要一样东西，”《扩音器报》主编一脸神往地说，“四义人的一种官方宣传——一篇天启式的宣言，好让我们铺成六栏。”
+伦敦各大日报的头版，又一次被四义人的新闻涂得漆黑。
 
-查尔斯·加勒特（Charles Garret），《扩音器报》的“明星”记者，帽子扣在后脑勺上，貌似心不在焉的一双眼睛盯着枝形吊灯，嗤了一声。
+「我倒想要一样东西，」《扩音器报》主编一脸神往地说，「四义人的一种官方宣传——一篇天启式的宣言，好让我们铺成六栏。」
+
+查尔斯·加勒特（Charles Garret），《扩音器报》的「明星」记者，帽子扣在后脑勺上，貌似心不在焉的一双眼睛盯着枝形吊灯，嗤了一声。
 
 主编若有所思地看着他。
 
-“一个机灵人，说不定能跟他们搭上线。”
+「一个机灵人，说不定能跟他们搭上线。」
 
 ===Original===
 Charles said, “Yes,” but without enthusiasm.
@@ -1186,17 +1228,18 @@ Presently, he found himself in Fleet Street, and, standing at the edge of the cu
 “Do,” said Charles with animation, “do, and put me down ten shillings toward the wreath.”
 
 ===Chinese===
-查尔斯应了声“是啊”，全无热情。
 
-“要不是因为我了解你，”主编沉吟道，“我就要说你是害怕了。”
+查尔斯应了声「是啊」，全无热情。
 
-“我就是害怕，”查尔斯恬不知耻地说。
+「要不是因为我了解你，」主编沉吟道，「我就要说你是害怕了。」
 
-“我不想派个年轻些的记者去接这桩差事，”主编怏怏地说，“那会让你脸上难看；可是恐怕非如此不可。”
+「我就是害怕，」查尔斯恬不知耻地说。
+
+「我不想派个年轻些的记者去接这桩差事，」主编怏怏地说，「那会让你脸上难看；可是恐怕非如此不可。」
 
 不多时，他发觉自己已到了舰队街（Fleet Street），站在路缘石边，朝出租车司机那探询的目光点了点头。
 
-“派吧，”查尔斯来了精神，“派吧，花圈份子里替我记上十先令。”
+「派吧，」查尔斯来了精神，「派吧，花圈份子里替我记上十先令。」
 
 ===Original===
 He left the office a few minutes later with the ghost of a smile at the corners of his mouth, and one fixed determination in the deepest and most secret recesses of his heart. It was rather like Charles that, having by an uncompromising firmness established his right to refuse work of a dangerous character, he should of his own will undertake the task against which he had officially set his face. Perhaps his chief knew him as well as he knew himself, for as Charles, with a last defiant snort, stalked from the office, the smile that came to his lips was reflected on the editor’s face.
@@ -1230,9 +1273,10 @@ Crossing Waterloo Bridge it occurred to him that the taxi might attract attentio
 Charles knocked at 37 Presley Street, and after a little wait a firm step echoed in the passage, and the door was half opened. The passage was dark, but he could see dimly the thickset figure of the man who stood waiting silently.
 
 ===Chinese===
-“去哪儿，先生？”司机问。
 
-“普雷斯利街（Presley Street）37号，沃尔沃思（Walworth）——绕蓝鲍勃（Blue Bob）走，第二个路口朝左拐。”
+「去哪儿，先生？」司机问。
+
+「普雷斯利街（Presley Street）37号，沃尔沃思（Walworth）——绕蓝鲍勃（Blue Bob）走，第二个路口朝左拐。」
 
 走过滑铁卢桥（Waterloo Bridge）时，他忽然想到出租车也许惹眼，便在滑铁卢路（Waterloo Road）走到一半时改了吩咐，打发走车，剩下的路步行前往。
 
@@ -1252,15 +1296,16 @@ Charles laughed, and the man seemed to recognize the voice and opened the door a
 His host stopped to fasten the door, and Charles heard the snap of the well-oiled lock and the scraping of a chain. Then with an apology the man pushed past him and, opening the door, ushered him into a well-lighted room, motioned Charles to a deep-seated chair, seated himself near a small table, turned down the page of the book from which he had evidently been reading, and looked inquiringly at his visitor.
 
 ===Chinese===
-“是朗先生（Mr. Long）吗？”他问。
 
-“是，”那人简短地答。
+「是朗先生（Mr. Long）吗？」他问。
+
+「是，」那人简短地答。
 
 查尔斯笑了，那人似乎听出了他的嗓音，把门又开大了些。
 
-“这不是加勒特先生吗？”他惊讶地问。
+「这不是加勒特先生吗？」他惊讶地问。
 
-“正是本人，”查尔斯说着，走进屋内。
+「正是本人，」查尔斯说着，走进屋内。
 
 主人停下来闩门，查尔斯听到上足了油的门锁咔哒一响，又听到链条的刮擦声。随后那人抱歉地从他身边挤过去，打开房门，把他让进一间灯光明亮的屋子，示意查尔斯坐进一张高背深椅，自己在小桌旁落座，把显然正在读的那本书折了页角，然后询问似的望着来客。
 
@@ -1276,15 +1321,16 @@ His language was the language of a man who addresses an equal, but there was som
 “You spoke to me about Milton,” he went on, “but I find I can’t read him. I think it is because he is not sufficiently material.” He paused a little. “The only poetry I can read is the poetry of the Bible, and that is because materialism and mysticism are so ingeniously blended—”
 
 ===Chinese===
-“我是来找您请教的，”查尔斯说。
+
+「我是来找您请教的，」查尔斯说。
 
 换个不如朗先生的人物，也许会轻薄地打趣一句，可这位年轻人——他三十五岁，看上去更显老——却不屑于降到那个份上。
 
-“我正想找您请教，”他答道。
+「我正想找您请教，」他答道。
 
 他说话用的是同平等之人交谈的口气，可他的举止里又带着几分恭敬的意味。
 
-“您跟我谈起过弥尔顿（Milton），”他继续道，“可我发现自己读不进去。我想，是因为他不够唯物。”他略停了停。“我唯一读得进去的诗，是《圣经》里的诗，那是因为唯物与神秘在其中调配得太过精巧——”
+「您跟我谈起过弥尔顿（Milton），」他继续道，「可我发现自己读不进去。我想，是因为他不够唯物。」他略停了停。「我唯一读得进去的诗，是《圣经》里的诗，那是因为唯物与神秘在其中调配得太过精巧——」
 
 ===Original===
 He may have seen the shadow on the journalist’s face, but he stopped abruptly.
@@ -1298,13 +1344,14 @@ Charles did not make the conventional disclaimer, but accepted the other’s int
 The other nodded gravely.
 
 ===Chinese===
+
 他也许看见了记者脸上掠过的阴影，反正他蓦地住了口。
 
-“书的事，改天再谈吧，”他说。
+「书的事，改天再谈吧，」他说。
 
 查尔斯没有按俗套虚辞否认，而是坦然接受了对方对来意紧迫性的这一解释。
 
-“您什么人都认识，”查尔斯说，“筐里所有的怪鱼，其中总有相当一批早晚也会认识您。”
+「您什么人都认识，」查尔斯说，「筐里所有的怪鱼，其中总有相当一批早晚也会认识您。」
 
 对方郑重地点了点头。
 
@@ -1322,17 +1369,18 @@ The other accepted the praise without comment.
 “Now,” Charles went on, “I want to tell you what I started out to tell: I’m following a big story. It’s the Four Just Men story; you know all about it? I see that you do; well, I’ve got to get into touch with them somehow. I do not for one moment imagine that you can help me, nor do I expect that these chaps have any accomplices amongst the people you know.”
 
 ===Chinese===
-“凡是别的消息来源都不灵的时候，”记者继续道，“我从不犹豫来找您——杰森（Jessen）。”
 
-不难注意到：“朗先生”到了这幢房子的门槛之内，在内室的亲密氛围里，就变成了“杰森先生”。
+「凡是别的消息来源都不灵的时候，」记者继续道，「我从不犹豫来找您——杰森（Jessen）。」
 
-“我欠您的，永远比您欠我的多，”他诚恳地说，“是您把我引上了这条路，”他朝屋子四下摆了摆手，仿佛这屋子的雅致正是他所说的那条路的象征。“您还记得那个早晨吗？——您忘了，我可没忘——我告诉您，要想忘掉——我就得喝个烂醉？当时您说——”
+不难注意到：「朗先生」到了这幢房子的门槛之内，在内室的亲密氛围里，就变成了「杰森先生」。
 
-“我没有忘，杰森，”这位记者平静地说，“你能够成就如今这一切，这本身就证明你身上有好料。”
+「我欠您的，永远比您欠我的多，」他诚恳地说，「是您把我引上了这条路，」他朝屋子四下摆了摆手，仿佛这屋子的雅致正是他所说的那条路的象征。「您还记得那个早晨吗？——您忘了，我可没忘——我告诉您，要想忘掉——我就得喝个烂醉？当时您说——」
+
+「我没有忘，杰森，」这位记者平静地说，「你能够成就如今这一切，这本身就证明你身上有好料。」
 
 对方接受了这番夸奖，没有多说什么。
 
-“好了，”查尔斯接着说，“我要把动身来此要讲的话讲出来了：我在追一条大新闻，就是四义人这条；来龙去脉您都知道吧？我看您知道；喏，我无论如何得跟他们搭上线。我一刻也不指望您能帮上忙，也不指望这些家伙在您认识的人里有什么同伙。”
+「好了，」查尔斯接着说，「我要把动身来此要讲的话讲出来了：我在追一条大新闻，就是四义人这条；来龙去脉您都知道吧？我看您知道；喏，我无论如何得跟他们搭上线。我一刻也不指望您能帮上忙，也不指望这些家伙在您认识的人里有什么同伙。」
 
 ===Original===
 “They have not,” said Jessen; “I haven’t thought it worth while inquiring. Would you like to go to the Guild?”
@@ -1346,15 +1394,16 @@ Charles pursed his lips in thought.
 “Tonight let it be,” said Charles.
 
 ===Chinese===
-“他们没有同伙，”杰森说，“我连打听都觉得不值当。你想不想去一趟公会（the Guild）？”
+
+「他们没有同伙，」杰森说，「我连打听都觉得不值当。你想不想去一趟公会（the Guild）？」
 
 查尔斯若有所思地抿了抿嘴。
 
-“是啊，”他缓缓地说，“这是个主意；好，什么时候？”
+「是啊，」他缓缓地说，「这是个主意；好，什么时候？」
 
-“今晚——要是你愿意的话。”
+「今晚——要是你愿意的话。」
 
-“那就今晚，”查尔斯说。
+「那就今晚，」查尔斯说。
 
 ===Original===
 His host rose and left the room.
@@ -1366,11 +1415,12 @@ He reappeared presently, wearing a dark overcoat and about his throat a black si
 He turned the magazine carefully, and Charles smiled.
 
 ===Chinese===
+
 主人起身出了屋。
 
 不多时他回来了，穿一件深色大衣，脖子上围一条黑丝巾，衬得他那张方正有力的脸愈发苍白。
 
-“稍等，”他说着，打开一只抽屉，取出一把左轮手枪。
+「稍等，」他说着，打开一只抽屉，取出一把左轮手枪。
 
 他仔细转了转弹匣，查尔斯笑了。
 
@@ -1388,17 +1438,18 @@ Jessen nodded.
 “It’s the only folly left—this fear. It’s the fly in the ointment.”
 
 ===Chinese===
-“用得着这个吗？”他问。
+
+「用得着这个吗？」他问。
 
 杰森摇了摇头。
 
-“用不着，”他略带窘意地说，“不过——我那些荒唐念想都戒干净了，就剩这一条戒不掉。”
+「用不着，」他略带窘意地说，「不过——我那些荒唐念想都戒干净了，就剩这一条戒不掉。」
 
-“怕暴露？”
+「怕暴露？」
 
 杰森点了点头。
 
-“就剩这一桩糊涂事了——这份怕。它就是香膏里的那只苍蝇。”
+「就剩这一桩糊涂事了——这份怕。它就是香膏里的那只苍蝇。」
 
 ===Original===
 He led the way through the narrow passage, first having extinguished the lamp.
@@ -1412,11 +1463,12 @@ They walked on in silence, then turning into East Street, they threaded a way be
 Both men seemed sure of their ground, for they walked quickly and unhesitatingly, and striking off through a tiny court that connected one malodorous thoroughfare with the other, they stopped simultaneously before the door of what appeared to be a disused factory.
 
 ===Chinese===
+
 他先行引路穿过狭窄的门厅，先灭了灯。
 
 两人一同站在漆黑的街上，杰森把房门的紧固件一一查验妥当。
 
-“走吧，”他说。几分钟后，他们已置身沃尔沃思路集市之夜的喧嚣鼎沸之中。
+「走吧，」他说。几分钟后，他们已置身沃尔沃思路集市之夜的喧嚣鼎沸之中。
 
 两人默默前行，拐进东街（East Street）后，在闲逛的顾客中间穿行，躲过头顶悬着嘶嘶作响的石脑油灯的货摊，猛地拐进一条窄街。
 
@@ -1434,11 +1486,12 @@ The floor was covered with sawdust, and about the fire that crackled and blazed 
 Two youths at one end of the crescent shared a quart pewter pot; the flashy man whose voice dominated the conversation held a glass of whisky in one beringed hand, and the white-haired man with the scarred face who sat with bowed head listening had a spirit glass half filled with some colourless fluid.
 
 ===Chinese===
+
 一个面色青白的青年坐在门边充当门房，见他们进来，手往前一伸，认出是他们，又一言不发地缩了回去。
 
 他们拾级而上，爬上眼前那段灯光昏暗的楼梯，推开楼梯口的一扇门，杰森把朋友让进一座宽阔的厅堂。
 
-映入记者眼帘的是一幕奇景。他虽早就熟知“公会”之名，也知道其人员构成何等离奇，却从未踏进过它的大门。他原是凭着对工人俱乐部和感化堕落青年的慈善机构的了解来想象的，结果既没见到少不了的台球桌，也没见到摊满过月报刊的长桌，最要紧的是，没闻到免费咖啡的气味。
+映入记者眼帘的是一幕奇景。他虽早就熟知「公会」之名，也知道其人员构成何等离奇，却从未踏进过它的大门。他原是凭着对工人俱乐部和感化堕落青年的慈善机构的了解来想象的，结果既没见到少不了的台球桌，也没见到摊满过月报刊的长桌，最要紧的是，没闻到免费咖啡的气味。
 
 地板上铺着锯末，屋子一头的炉火噼啪作响、烧得正旺，火边围成半圈椅子，坐着年纪各异的男人。未老先衰的青年和老当益壮的老者，衣衫褴褛的，穿着体面的，还有浑身俗艳、衣着花哨、劣质首饰闪闪发光的。而且他们都在喝酒。
 
@@ -1456,15 +1509,16 @@ The flashy man nodded genially, and one of the circle pushed his chair back to g
 “I was just a-sayin’ to these lads,” continued the flashy one, “that takin’ one thing with the other, there’s worse places than ‘stir.’ ”
 
 ===Chinese===
+
 没有人起身迎接来客。
 
 花哨男人亲热地点了点头，坐圈里有一人把椅子往后挪了挪，给杰森让位。
 
-“我刚正说着——”花哨男人开了腔，随即望向查尔斯。
+「我刚正说着——」花哨男人开了腔，随即望向查尔斯。
 
-“没关系的，”杰森示意道。
+「没关系的，」杰森示意道。
 
-“我刚正跟这帮小子说，”花哨男人接着讲，“横竖合计下来，比‘班房’惨的去处有的是。”
+「我刚正跟这帮小子说，」花哨男人接着讲，「横竖合计下来，比『班房』惨的去处有的是。」
 
 ===Original===
 Jessen made no reply to this piece of dogmatism, and he of the rings went on.
@@ -1478,13 +1532,14 @@ There was a murmur of assent.
 Jessen looked at him with mild curiosity.
 
 ===Chinese===
+
 对这番武断的高论杰森未置一词，那位满手戒指的又说了下去。
 
-“再说，一个男人想改邪归正顶个屁用。警察照样逮你：不报告变更住址啦，意图不轨地游荡啦；你只要犯过一回事，干什么都一样，横竖还得再进去。”
+「再说，一个男人想改邪归正顶个屁用。警察照样逮你：不报告变更住址啦，意图不轨地游荡啦；你只要犯过一回事，干什么都一样，横竖还得再进去。」
 
 人群里响起一阵附和的低语。
 
-“瞧瞧我，”说话的人颇为得意，“我就从没试过走正道——进去过两回，上一回逮我出了六个警察，还动了‘警棍’。”
+「瞧瞧我，」说话的人颇为得意，「我就从没试过走正道——进去过两回，上一回逮我出了六个警察，还动了『警棍』。」
 
 杰森带着淡淡的好奇打量他。
 
@@ -1500,13 +1555,14 @@ Under the veneer of tawdry foppery, Charles detected the animal strength of the 
 Jessen’s hand shot out and caught him by the forearm.
 
 ===Chinese===
-“这能说明什么？无非说明那几个警察太面了。”
 
-“才不呢！”那人站起身来。
+「这能说明什么？无非说明那几个警察太面了。」
+
+「才不呢！」那人站起身来。
 
 在那层俗艳浮华的虚饰底下，查尔斯察觉到罪犯那野兽般的力气。
 
-“嘿，等我养足了精神——就像眼下这样，”那人继续道，“别说两个警察，四个也撂不倒我。”
+「嘿，等我养足了精神——就像眼下这样，」那人继续道，「别说两个警察，四个也撂不倒我。」
 
 杰森的手倏地探出，攥住了他的小臂。
 
@@ -1522,15 +1578,16 @@ The amused smiles of the men did not embarrass the prisoner.
 “The guv’nor’s different,” he explained easily; “he’s got a knack of his own that the police haven’t got.”
 
 ===Chinese===
-“走开，”他建议道；那人闪电般抡身反扑，可杰森已用铁钳似的手扣住了他另一条胳膊。
 
-“走开，”他又说了一遍；那人动弹不得，自己也心知肚明，僵了片刻，杰森松开了手。
+「挣脱看看，」他建议道；那人闪电般抡身反扑，可杰森已用铁钳似的手扣住了他另一条胳膊。
 
-“刚才那一下怎么样？”他问。
+「挣脱看看，」他又说了一遍；那人动弹不得，自己也心知肚明，僵了片刻，杰森松开了手。
+
+「刚才那一下怎么样？」他问。
 
 众人有趣的哄笑并没有让这位手下败将难堪。
 
-“东家不一样，”他满不在乎地解释，“他有他自己的一股巧劲儿，警察可比不了。”
+「东家不一样，」他满不在乎地解释，「他有他自己的一股巧劲儿，警察可比不了。」
 
 ===Original===
 Jessen drew up a chair, and whatever there was in the action that had significance, it was sufficient to procure an immediate silence.
@@ -1544,13 +1601,14 @@ Jessen began to speak slowly, and Charles saw that what he said was in the natur
 He checked the impatient motion that Falk made.
 
 ===Chinese===
+
 杰森拖过一把椅子，这动作里不管含着什么深意，足令四下顿时鸦雀无声。
 
 他环顾一张张转向他的专注面孔。查尔斯这个兴致盎然的看客，眼见一张张热切的脸朝着他朋友的方向俯仰，不由得对自己播下的种子的繁殖力惊叹不已。
 
 杰森缓缓开了口，查尔斯听得出，他说的相当于一篇训词。这些训词显然不是什么新鲜事，也显然大受欢迎，从听众听讲的那份专注劲便可看出。
 
-“福尔克（Falk）刚才跟你们讲的，”杰森指着那个戴戒指的人说，“是实情——就其本身而言。比‘班房’惨的去处有的是，警察也确实不给惯犯机会，可那是因为惯犯不肯改行。惯犯不肯改行，是因为他不知道还有哪一行来钱这么快。沃利（Wally）”——他朝一个瘦骨伶仃的青年扬了扬头——“沃利那回蹲牢是为什么？为了一批从销赃人手里换三十英镑的赃物。三十英镑，换十二个月苦役！折算下来一礼拜约莫十先令六便士。这里头还得掏五英镑，付他的律师和代言人。加思老头（Old man Garth）”——他指了指那个喝杜松子酒的白发老人——“挣得比这还少，也蹲了五年，如今凭一纸假释在外。他的工钱折算下来，一礼拜大约一先令。”
+「福尔克（Falk）刚才跟你们讲的，」杰森指着那个戴戒指的人说，「是实情——就其本身而言。比『班房』惨的去处有的是，警察也确实不给惯犯机会，可那是因为惯犯不肯改行。惯犯不肯改行，是因为他不知道还有哪一行来钱这么快。沃利（Wally）」——他朝一个瘦骨伶仃的青年扬了扬头——「沃利那回蹲牢是为什么？为了一批从销赃人手里换三十英镑的赃物。三十英镑，换十二个月苦役！折算下来一礼拜约莫十先令六便士。这里头还得掏五英镑，付他的律师和代言人。加思老头（Old man Garth）」——他指了指那个喝杜松子酒的白发老人——「挣得比这还少，也蹲了五年，如今凭一纸假释在外。他的工钱折算下来，一礼拜大约一先令。」
 
 他止住了福尔克那不耐烦的动作。
 
@@ -1564,13 +1622,14 @@ He checked the impatient motion that Falk made.
 “It’s the same with all branches,” Jessen went on, “only you chaps don’t know it. Take tale-pitching—”
 
 ===Chinese===
-“我知道福尔克会说，”他从容不迫地接着讲，“我讲的这些超出了当初的约定；我张罗公会的时候是发过誓的：绝无牧师那套说教，也不唱《信徒齐来》那一套的圣歌。人人都知道，吃诈骗这碗饭是傻瓜的营生，我不想喋喋不休地敲打这一点。我一向说的、一向做的，是朝着让你们弟兄在各自的本行里挣更大的钱那个方向走。
 
-“有位写军队文章的先生，一直想劝士兵们学门手艺，他入手就很对路：先让大兵们对自己那行心怀不满；这正是我在做的。对年轻的艾萨克斯（Isaacs）我是怎么做的？我没对他布道，也没为他祈祷。艾克（Ike）是伦敦最出色的假币匠之一。他用锡镴酒壶造出的半克朗，连行家也验不出来。敲起来声音真，拗也拗不弯。艾克判了三年，出狱后我给他找了份工。我有没有设法叫他改行去伐木，或者去当救世军的犁田小子？没有。那样的话，不出一礼拜他就重操旧业了。我找了伯明翰（Birmingham）一家制章行当收他，等艾克发现自己置身于石膏模子和电镀槽之间，发现自己可以老老实实靠本行吃饭，他就安下心来了。”
+「我知道福尔克会说，」他从容不迫地接着讲，「我讲的这些超出了当初的约定；我张罗公会的时候是发过誓的：绝无牧师那套说教，也不唱《信徒齐来》那一套的圣歌。人人都知道，吃诈骗这碗饭是傻瓜的营生，我不想喋喋不休地敲打这一点。我一向说的、一向做的，是朝着让你们弟兄在各自的本行里挣更大的钱那个方向走。
 
-“我们又不是造假币的，”福尔克不满地嘟囔。
+『有位写军队文章的先生，一直想劝士兵们学门手艺，他入手就很对路：先让大兵们对自己那行心怀不满；这正是我在做的。对年轻的艾萨克斯（Isaacs）我是怎么做的？我没对他布道，也没为他祈祷。艾克（Ike）是伦敦最出色的假币匠之一。他用锡镴酒壶造出的半克朗，连行家也验不出来。敲起来声音真，拗也拗不弯。艾克判了三年，出狱后我给他找了份工。我有没有设法叫他改行去伐木，或者去当救世军的犁田小子？没有。那样的话，不出一礼拜他就重操旧业了。我找了伯明翰（Birmingham）一家制章行当收他，等艾克发现自己置身于石膏模子和电镀槽之间，发现自己可以老老实实靠本行吃饭，他就安下心来了。」
 
-“各行都是一码事，”杰森接着说，“只是你们这帮小子不明白。就拿编故事行骗来说——”
+「我们又不是造假币的，」福尔克不满地嘟囔。
+
+「各行都是一码事，」杰森接着说，「只是你们这帮小子不明白。就拿编故事行骗来说——」
 
 ===Original===
 It would not be fair to follow Jessen through the elaborate disquisition by which he proved to the satisfaction of his audience that the “confidence” man was a born commercial traveller. Many of his arguments were as unsound as they could well be; he ignored first principles, and glossed over what seemed to such a clearheaded hearer as Charles to be insuperable obstacles in the scheme of regeneration. But his audience was convinced. The fringe of men round the fire was reinforced as he continued. Men came into the room singly, and in twos and threes, and added themselves to the group at the fire. The news had spread that Jessen was talking—they called him “Mr. Long,” by the way—and some of the newcomers arrived breathlessly, as though they had run in order that no part of the address should be missed.
@@ -1582,13 +1641,14 @@ Interesting as it all was, Charles Garrett had not lost sight of the object of h
 Immediately on entering the room he had grasped the exact relationship in which Jessen stood to his pupils. Jessen he knew could put no direct question as to their knowledge of the Four Just Men without raising a feeling of suspicion which would have been fatal to the success of the mission, and indeed would have imperilled the very existence of the “Guild.”
 
 ===Chinese===
-杰森接下来有一大篇头头是道的高论，论证“骗信任”的骗子（confidence man）是天生的旅行推销员，把听众说得心服口服；跟着他一路听下去未免有失厚道。他的许多论点其实再站不住脚不过；他无视基本原则，对在查尔斯这样头脑清楚的人看来是改造方案中无可逾越的障碍的东西，也含糊带过。可他的听众被说服了。他讲下去时，围火而坐的那一圈人不断加厚。男人们独个儿的、三三两两地进屋来，加进火边的圈子。杰森开讲的消息传开了——顺便说一句，他们都管他叫“朗先生”——有些后来者气喘吁吁地赶到，像是跑着来的，唯恐漏掉训词的哪一段。
+
+杰森接下来有一大篇头头是道的高论，论证「骗信任」的骗子（confidence man）是天生的旅行推销员，把听众说得心服口服；跟着他一路听下去未免有失厚道。他的许多论点其实再站不住脚不过；他无视基本原则，对在查尔斯这样头脑清楚的人看来是改造方案中无可逾越的障碍的东西，也含糊带过。可他的听众被说服了。他讲下去时，围火而坐的那一圈人不断加厚。男人们独个儿的、三三两两地进屋来，加进火边的圈子。杰森开讲的消息传开了——顺便说一句，他们都管他叫「朗先生」——有些后来者气喘吁吁地赶到，像是跑着来的，唯恐漏掉训词的哪一段。
 
 这位鼓吹不满的倡导者，已成功地把那份躁动与不满——他视之为新道德准则的基础——灌进了听众的脑子，这一点是确定无疑的。因为每一张脸上都打着内省的疑虑的烙印。
 
 这一切尽管有趣，查尔斯·加勒特却没有忘记此行的目的，演讲者滔滔不绝，他有些坐立不安。
 
-一进屋他便看准了杰森与门徒之间的确切关系。他知道，杰森绝不能直截了当地问他们知不知道四义人，那会激起一种疑忌，足以断送此行使命，甚至会危及“公会”本身的存亡。
+一进屋他便看准了杰森与门徒之间的确切关系。他知道，杰森绝不能直截了当地问他们知不知道四义人，那会激起一种疑忌，足以断送此行使命，甚至会危及「公会」本身的存亡。
 
 ===Original===
 It was when Jessen had finished speaking, and had answered a dozen questions fired simultaneously from a dozen quarters, and had answered the questions that had arisen out of these queries, that an opening came from an unexpected quarter.
@@ -1604,15 +1664,16 @@ The journalist’s eyes met the reformer’s for one second, and through the min
 It was the old man sipping his gin in silence who spoke for the first time.
 
 ===Chinese===
+
 直到杰森讲完，答完了从四面八方同时劈来的十几个问题，又答完了这些问题引出的种种疑问，一个开口的机会才从意想不到的角落冒了出来。
 
 因为会议的正事一了，问题便不可避免地转到了插科打诨的路子上。
 
-“四义人这号人，您会给安排什么行当？”福尔克轻佻地问，人群里响起一阵低低的哄笑。
+「四义人这号人，您会给安排什么行当？」福尔克轻佻地问，人群里响起一阵低低的哄笑。
 
 记者的目光与这位改良者的目光相接了一秒钟，两个人的脑中同时闪过同一个答案。杰森的嘴角微微一抽，他那双闲不住的手越发躁动，他缓缓答道：
 
-“要是有人能确切告诉我四义人——他们的具体行当到底是什么，我就能回答这个问题。”
+「要是有人能确切告诉我四义人——他们的具体行当到底是什么，我就能回答这个问题。」
 
 一直默默啜着杜松子酒的老人第一次开了口。
 
@@ -1630,17 +1691,18 @@ Now he turned to Jessen and spoke to the point.
 “Don’t get any idea in your head that the likes of us will ever have anything to do with the Four,” he said. “Why, Mr. Long,” he went on, “the Four Just Men are as likely to come to you as to us; bein’ as you are a government official, it’s very likely indeed.”
 
 ===Chinese===
-“还记得比利·马克斯（Billy Marks）吗？”他问。
+
+「还记得比利·马克斯（Billy Marks）吗？」他问。
 
 他的嗓音沙哑，正如那种极少开口说话的人的嗓音。
 
-“比利·马克斯死了，”他继续道，“死得透透的了。他认识四义人；摸走过其中一个的怀表和记事本，差点连人也一块儿摸了去。”
+「比利·马克斯死了，」他继续道，「死得透透的了。他认识四义人；摸走过其中一个的怀表和记事本，差点连人也一块儿摸了去。」
 
 坐在福尔克旁边的一个人，一直在偷偷打量查尔斯。
 
 这时他转向杰森，说话直奔要害。
 
-“别在心里转什么念头，以为我们这号人将来会跟‘四义人’沾上什么关系，”他说，“嘿，朗先生，”他接着说，“四义人来找您的可能，跟来找我们的一样大；您既然是位政府官员，那可真是大有可能。”
+「别在心里转什么念头，以为我们这号人将来会跟『四义人』沾上什么关系，」他说，「嘿，朗先生，」他接着说，「四义人来找您的可能，跟来找我们的一样大；您既然是位政府官员，那可真是大有可能。」
 
 ===Original===
 Again Jessen and Charles exchanged a swift glance, and in the eyes of the journalist was a strange light.
@@ -1674,15 +1736,16 @@ Jessen shook his head.
 They walked the rest of the way in silence.
 
 ===Chinese===
+
 查尔斯在心里翻来覆去掂量种种可能，站在那里陷入沉思；杰森还在说话，一个手下帮他穿上了大衣。
 
 随后两人一同离开厅堂，经过楼梯脚下这地方的看门人时，记者转向同伴。
 
-“万一他们来找您——？”
+「万一他们来找您——？」
 
 杰森摇了摇头。
 
-“那不太可能，”他说，“他们几乎用不着外人帮忙。”
+「那不太可能，」他说，「他们几乎用不着外人帮忙。」
 
 剩下的路，两人默默走完。
 
@@ -1698,17 +1761,16 @@ Jessen laughed.
 Then he entered his house, and Charles heard again the snap of the lock as the strange man closed the door behind him.
 
 ===Chinese===
+
 在杰森家门口，查尔斯握手作别。
 
-“万一他们真的来了——”他说。
+「万一他们真的来了——」他说。
 
 杰森笑了。
 
-“我会通知你的，”他的话里带着一点揶揄。
+「我会通知你的，」他的话里带着一点揶揄。
 
 然后他进了家门，这个古怪的人在身后关上门，查尔斯又一次听见门锁咔哒一响。
-
----
 
 ===Original===
 Within twenty-four hours the newspapers recorded the mysterious disappearance of a Mr. J. Long, of Presley Street. Such a disappearance would have been without interest, but for a note that was found on his table. It ran:
@@ -1720,13 +1782,14 @@ Within twenty-four hours the newspapers recorded the mysterious disappearance of
 That the affair had connection with the Four was sufficient to give it an extraordinary news value. That the press was confounded goes without saying. For Mr. Long was a fairly unimportant man with some self-education and a craze for reforming the criminal classes. But the Home Office, which knew Mr. Long as “Mr. Jessen,” was greatly perturbed, and the genius of Scotland Yard was employed to discover his whereabouts.
 
 ===Chinese===
+
 不出二十四小时，各报便刊载了普雷斯利街一位J.朗（J. Long）先生神秘失踪的消息。这桩失踪本不会引人注意，多亏他桌上发现的一张字条。字条上写着：
 
-“朗先生为吾等之事所必需，已由吾等带走。
+「朗先生为吾等之事所必需，已由吾等带走。
 
-“四义人。”
+『四义人。」
 
-此事与“四义人”有关，仅此一点便足以赋予它非凡的新闻价值。报界为之惊慌失措，自不待言。因为朗先生本是个无足轻重的人物，受过一些自学教育，有一股改造罪犯阶层的痴劲。可是内政部（Home Office）——它知道朗先生就是“杰森先生”——却大为不安，苏格兰场的天才们被请出来查明他的下落。
+此事与「四义人」有关，仅此一点便足以赋予它非凡的新闻价值。报界为之惊慌失措，自不待言。因为朗先生本是个无足轻重的人物，受过一些自学教育，有一股改造罪犯阶层的痴劲。可是内政部（Home Office）——它知道朗先生就是「杰森先生」——却大为不安，苏格兰场的天才们被请出来查明他的下落。
 
 ## IV / 四
 
@@ -1742,9 +1805,10 @@ There were other chapters which made good reading, for he figured in a divorce c
 That he should figure on the Inner Council of the Red Hundred is remarkable only in so far as it demonstrates how much out of touch with British sentiments and conditions is the average continental politician. For Bartholomew’s secret application to be enrolled a member of the Red Hundred had been received with acclamation, and his promotion to the Inner Council had been rapid. Was he not an English officer—an aristocrat? A member of the most exclusive circle of English society? Thus argued the Red Hundred, to whom a subaltern in a scallywag corps did not differ perceptibly from a Commander of the Household Cavalry.
 
 ===Chinese===
+
 核心委员会向红色百人团主事诸人发出紧急召集。
 
-斯塔克来了，法国人弗朗索瓦来了，意大利人霍洛姆（Hollom）、保罗·米蒂斯基（Paul Mirtisky）、美国人乔治·格拉贝（George Grabe），还有非正规骑兵的前上尉劳德·巴塞洛缪（Lauder Bartholomew）也来了。围坐在希腊街（Greek Street）那张绿呢桌旁的人里，巴塞洛缪穿得最体面，因为他曾持有国王的委任状，这本身就是一堂着装教育课。见过他的人依稀记得他的名字，不由皱起眉头。他们模糊地觉得这人“有点劣迹”，但说不准究竟是什么。那桩事同南非战争和一次投降有关——不是寻常的投降，而是同敌人做的一笔现款交易，外加军需物资的移交。有过一场军法审判，一次革职，随后巴塞洛缪来到英格兰，先用一沓打印的申诉状轰炸陆军部，再轰炸报界。再往后他干起了戏剧这一行，在杂耍剧场的小品里以“劳德·巴塞洛缪上尉——多普方丹英雄（the Hero of Dopfontein）”的名号登台。
+斯塔克来了，法国人弗朗索瓦来了，意大利人霍洛姆（Hollom）、保罗·米蒂斯基（Paul Mirtisky）、美国人乔治·格拉贝（George Grabe），还有非正规骑兵的前上尉劳德·巴塞洛缪（Lauder Bartholomew）也来了。围坐在希腊街（Greek Street）那张绿呢桌旁的人里，巴塞洛缪穿得最体面，因为他曾持有国王的委任状，这本身就是一堂着装教育课。见过他的人依稀记得他的名字，不由皱起眉头。他们模糊地觉得这人「有点劣迹」，但说不准究竟是什么。那桩事同南非战争和一次投降有关——不是寻常的投降，而是同敌人做的一笔现款交易，外加军需物资的移交。有过一场军法审判，一次革职，随后巴塞洛缪来到英格兰，先用一沓打印的申诉状轰炸陆军部，再轰炸报界。再往后他干起了戏剧这一行，在杂耍剧场的小品里以「劳德·巴塞洛缪上尉——多普方丹英雄（the Hero of Dopfontein）」的名号登台。
 
 还有别的一些章节读来也颇有趣：他在一桩离婚案里露过脸，办过一张社交报纸，养过几匹贩卖用的劣马，还曾在《赛马年鉴》（*Racing Calendar*）上赢得一段庄重而官方的短文——郑重禁止他现身纽马基特荒原（Newmarket Heath）。
 
@@ -1760,11 +1824,12 @@ The Red Hundred was a paying speculation; membership of the Inner Council was ha
 He was one of the seven that gathered in the dingy drawing-room of a Greek Street boardinghouse, and it was worthy of note that five of his fellows greeted him with a deference amounting to humility. The exception was Starque, who, arriving late, found an admiring circle hanging upon the words of this young man with the shifty eyes, and he frowned his displeasure.
 
 ===Chinese===
+
 巴塞洛缪靠着谎话挤进了这个圈子，因为他发现——其实他早就疑心——恐怖主义有一根实实在在的生意杠杆。秘密活动有津贴可领，凭着他那丰富的想象力，隔三差五找个由头去接近红色百人团的财务主管，并不是难事。
 
-他自称与王室人物过从甚密。他不仅把“深受他们信任”说成事实，还暗示出一些血缘瓜葛，全然不顾这些瓜葛对他的先人实在谈不上体面。
+他自称与王室人物过从甚密。他不仅把「深受他们信任」说成事实，还暗示出一些血缘瓜葛，全然不顾这些瓜葛对他的先人实在谈不上体面。
 
-红色百人团是一桩稳赚的投机；核心委员会的席位更是利润丰厚。当年他走投无路之下乱碰了一箭——字面意义上的走投无路：一位死缠烂打的房东申请了扣押令——他给一位革命者写了一封信，毛遂自荐充当一个组织的伦敦代理，那组织当时名为“人民之友（The Friends of the People）”，后来并入了红色百人团这个法人团体。此人的前史有必要交代周详，因为在《正义议会》所记载的诸事件中，他所扮演的角色产生的后果之深远，远非巴塞洛缪这个无政府主义的雇佣兵在最狂乱的梦里所能想象。
+红色百人团是一桩稳赚的投机；核心委员会的席位更是利润丰厚。当年他走投无路之下乱碰了一箭——字面意义上的走投无路：一位死缠烂打的房东申请了扣押令——他给一位革命者写了一封信，毛遂自荐充当一个组织的伦敦代理，那组织当时名为「人民之友（The Friends of the People）」，后来并入了红色百人团这个法人团体。此人的前史有必要交代周详，因为在《正义议会》所记载的诸事件中，他所扮演的角色产生的后果之深远，远非巴塞洛缪这个无政府主义的雇佣兵在最狂乱的梦里所能想象。
 
 聚在希腊街一家寄宿公寓昏暗客厅里的共有七人，他位列其中；值得注意的是，五个同伴迎接他时带着近乎谦卑的恭敬。唯一的例外是斯塔克，他来得迟，进门只见一圈人正围着这个眼神游移的年轻人听得出神，他眉头一皱，面露不快。
 
@@ -1802,13 +1867,14 @@ Bartholomew shrugged his shoulders with an assumption of carelessness.
 The vote was passed, and with its passing came a grim element into the council.
 
 ===Chinese===
-“这已是两个月内第四次表决了，同志，”斯塔克没好气地说，“上一回是为了你那个外交部的情报，到头来根本不准。”
+
+「这已是两个月内第四次表决了，同志，」斯塔克没好气地说，「上一回是为了你那个外交部的情报，到头来根本不准。」
 
 巴塞洛缪耸了耸肩，装出一副满不在乎的样子。
 
-“要是你们怀疑拨款是否明智，那就算了，”他说，“我的人飞得高——我可不是在收买警察或者外交界的*sous-officiers*（低级官员）。”
+「要是你们怀疑拨款是否明智，那就算了，」他说，「我的人飞得高——我可不是在收买警察或者外交界的*sous-officiers*（低级官员）。」
 
-“这不是钱的问题，”斯塔克沉着脸说，“是成效的问题。钱我们有的是，可我们光荣壮举的成败，系于情报的可靠。”
+「这不是钱的问题，」斯塔克沉着脸说，「是成效的问题。钱我们有的是，可我们光荣壮举的成败，系于情报的可靠。」
 
 表决通过了；随着通过，会议里渗进了一股肃杀之气。
 
@@ -1824,15 +1890,16 @@ He looked round the board and smiled.
 “A man of some initiative, comrades—he foiled our attempt on his master with some cunning—do I interpret your desire when I say—death?”
 
 ===Chinese===
+
 斯塔克俯身向前，压低了嗓音。
 
-“有些事需要你们立即注意，”他说。他从口袋里取出一张纸，在面前抚平展开。“我们蛰伏得太久，久得那些听见红色百人团之名便胆战心惊的暴君们，已自以为安然无虞。然而，”他的声音沉得更低，“然而我们正处在平生最大功业的前夜，届时人民的所有压迫者将一举廓清！我们要给王权一次打击，叫它永载世界史册——是啊，等到恺撒与亚历山大的胜利都被遗忘，等到我们行事的舞台被千年的尘埃与瓦砾掩埋，那一击仍被铭记。可那个伟大的日子还没有到——我们必须先除掉次要的人物，最后一击才落得稳；先仆人，后主人。”他用一根粗壮的食指戳着面前的名单。
+「有些事需要你们立即注意，」他说。他从口袋里取出一张纸，在面前抚平展开。「我们蛰伏得太久，久得那些听见红色百人团之名便胆战心惊的暴君们，已自以为安然无虞。然而，」他的声音沉得更低，「然而我们正处在平生最大功业的前夜，届时人民的所有压迫者将一举廓清！我们要给王权一次打击，叫它永载世界史册——是啊，等到恺撒与亚历山大的胜利都被遗忘，等到我们行事的舞台被千年的尘埃与瓦砾掩埋，那一击仍被铭记。可那个伟大的日子还没有到——我们必须先除掉次要的人物，最后一击才落得稳；先仆人，后主人。」他用一根粗壮的食指戳着面前的名单。
 
-“弗里茨·冯·赫德利茨（Fritz von Hedlitz），”他念道，“汉堡-阿尔托纳公国（Duchy of Hamburg-Altoona）的首相。”
+「弗里茨·冯·赫德利茨（Fritz von Hedlitz），」他念道，「汉堡-阿尔托纳公国（Duchy of Hamburg-Altoona）的首相。」
 
 他环视一圈与会者，微微一笑。
 
-“一个颇有手段的人，同志们——他用几分狡计挫败了我们对他的主子的行动——我若说——死刑，是否道出了你们的心愿？”
+「一个颇有手段的人，同志们——他用几分狡计挫败了我们对他的主子的行动——我若说——死刑，是否道出了你们的心愿？」
 
 ===Original===
 “Death!”
@@ -1848,15 +1915,16 @@ Bartholomew, renegade and adventurer, said it mechanically. It was nothing to hi
 One by one, Starque read the names, stopping now and again to emphasize some enormity of the man under review.
 
 ===Chinese===
-“死刑！”
+
+「死刑！」
 
 这是低低的齐声咕哝。
 
 巴塞洛缪，这个叛徒兼冒险家，机械地跟着念了。一位勇敢的绅士，只因尽忠职守效命主上便要去死，于他无关痛痒。
 
-“圣托-斯特拉托侯爵（Marquis de Santo-Strato），埃斯科里亚尔亲王（Prince of the Escorial）的私人秘书，”斯塔克念道。
+「圣托-斯特拉托侯爵（Marquis de Santo-Strato），埃斯科里亚尔亲王（Prince of the Escorial）的私人秘书，」斯塔克念道。
 
-“死刑！”又是低低的判决。
+「死刑！」又是低低的判决。
 
 斯塔克一个接一个念下去，不时停下来，把受审之人的某桩罪行渲染一番。
 
@@ -1872,13 +1940,14 @@ The list took half an hour to dispose of.
 The council moved uneasily, for that other matter was uppermost in every mind.
 
 ===Chinese===
-“这位是亨德里克·豪斯曼（Hendrik Houssmann），”他敲着纸面说，“柏林秘密警察的：一个好生事的人，也是个危险的人。他已经害我们一位同志被捕受惩。”
 
-“死刑，”委员会机械地低声道。
+「这位是亨德里克·豪斯曼（Hendrik Houssmann），」他敲着纸面说，「柏林秘密警察的：一个好生事的人，也是个危险的人。他已经害我们一位同志被捕受惩。」
+
+「死刑，」委员会机械地低声道。
 
 这份名单花了半个钟头才处理完。
 
-“还有一件事，”斯塔克说。
+「还有一件事，」斯塔克说。
 
 众人不安地骚动起来，因为那另一件事正压在每人心头。
 
@@ -1896,17 +1965,18 @@ He was soon enlightened as to the cause of the silence.
 “I also have received a letter,” said François quietly.
 
 ===Chinese===
-“不知怎么，我们被出卖了，”主席继续说，他的声音失了先前讲话里的那份笃定；“有一个组织——一个反动的组织——存心跟我们作对。那个组织已经查明了我们的身份。”他略停了停。
 
-“今天早上我收到一封信，信上称我为核心委员会主席，还威胁我。”他又迟疑了一下。
+「不知怎么，我们被出卖了，」主席继续说，他的声音失了先前讲话里的那份笃定；「有一个组织——一个反动的组织——存心跟我们作对。那个组织已经查明了我们的身份。」他略停了停。
 
-“信的落款是‘四义人’。”
+「今天早上我收到一封信，信上称我为核心委员会主席，还威胁我。」他又迟疑了一下。
+
+「信的落款是『四义人』。」
 
 他的话在死一般的沉默里被接住了——这沉默叫他纳闷，因为他原本指望，这消息激起的轰动足以抵偿他自己受到的惊吓。
 
 他很快就明白了沉默的缘由。
 
-“我也收到了一封信，”弗朗索瓦平静地说。
+「我也收到了一封信，」弗朗索瓦平静地说。
 
 ===Original===
 “And I.”
@@ -1918,11 +1988,12 @@ He was soon enlightened as to the cause of the silence.
 Only Bartholomew did not speak, and he felt the unspoken accusation of the others.
 
 ===Chinese===
-“我也是。”
 
-“我也是。”
+「我也是。」
 
-“我也是。”
+「我也是。」
+
+「我也是。」
 
 只有巴塞洛缪没作声，他感觉到了众人无言的指摘。
 
@@ -1940,17 +2011,18 @@ Bartholomew yawned.
 “So far as I know, they are beyond explanation,” he said carelessly; “neither red nor black beans have played any conspicuous part in my life, so far as I—”
 
 ===Chinese===
-“我没收到什么信，”他从容地一笑——“只收到了这个。”他在马甲口袋里摸索了一阵，掏出两粒豆子。这两粒豆子本无奇特之处，只不过一粒天生是黑的，另一粒染成了红的。
 
-“这是什么意思？”斯塔克疑心地追问。
+「我没收到什么信，」他从容地一笑——「只收到了这个。」他在马甲口袋里摸索了一阵，掏出两粒豆子。这两粒豆子本无奇特之处，只不过一粒天生是黑的，另一粒染成了红的。
 
-“我毫无头绪，”巴塞洛缪带着轻蔑的笑说；“它们是装在一只小盒子里寄来的，就是装首饰的那种盒子，既没有附信，也没有任何类似的东西。这类神秘的传讯吓不着我多少。”
+「这是什么意思？」斯塔克疑心地追问。
 
-“可它是什么意思？”斯塔克追问不休，人人都伸长了脖子盯着那两粒种子；“总得有个讲究——想想看。”
+「我毫无头绪，」巴塞洛缪带着轻蔑的笑说；「它们是装在一只小盒子里寄来的，就是装首饰的那种盒子，既没有附信，也没有任何类似的东西。这类神秘的传讯吓不着我多少。」
+
+「可它是什么意思？」斯塔克追问不休，人人都伸长了脖子盯着那两粒种子；「总得有个讲究——想想看。」
 
 巴塞洛缪打了个哈欠。
 
-“据我所知，它们无从解释，”他漫不经心地说；“红的也罢黑的也罢，豆子在我这辈子从没扮演过什么显眼的角色，只要我——”
+「据我所知，它们无从解释，」他漫不经心地说；「红的也罢黑的也罢，豆子在我这辈子从没扮演过什么显眼的角色，只要我——」
 
 ===Original===
 He stopped short and they saw a wave of colour rush to his face, then die away, leaving it deadly pale.
@@ -1962,11 +2034,12 @@ He stopped short and they saw a wave of colour rush to his face, then die away, 
 He turned it over and over in his hand, calling up his reserve of strength.
 
 ===Chinese===
+
 他蓦地住了口，众人看见一股血色涌上他的脸，随即褪去，留下一片死白。
 
-“怎么？”斯塔克逼问，话里带着威胁。
+「怎么？」斯塔克逼问，话里带着威胁。
 
-“让我想想，”巴塞洛缪结结巴巴地说，捏起那粒红豆的手直发抖。
+「让我想想，」巴塞洛缪结结巴巴地说，捏起那粒红豆的手直发抖。
 
 他把豆子在手里翻来覆去，调动起他储备的镇定。
 
@@ -1980,13 +2053,14 @@ He had to invent a story that would pass muster.
 “Years ago,” he began, holding his voice steady, “I was a member of such an organization as this: and—and there was a traitor.” The story was plain to him now, and he recovered his balance. “The traitor was discovered and we balloted for his life. There was an equal number for death and immunity, and I as president had to give the casting vote. A red bean was for life and a black for death—and I cast my vote for the man’s death.”
 
 ===Chinese===
+
 他解释不得，这一点他心里明白。
 
 倘若早一点悟出他收到的那份传讯的用意，解释或许还来得及；可此刻六双疑忌的眼睛盯住他，他的慌乱又已被尽收眼底，再迟疑就于他不利了。
 
 他必须编一个能蒙混过关的故事。
 
-“多年以前，”他开口了，强稳住嗓音，“我参加过这样一个组织：而且——而且出了个叛徒。”故事此刻在他脑子里已豁然成形，他找回了平衡。“叛徒被识破了，我们投票决定他的生死。赞成死刑和免死的票数相当，我作为主席只得投决定票。红豆代表生，黑豆代表死——我投了那人一票死刑。”
+「多年以前，」他开口了，强稳住嗓音，「我参加过这样一个组织：而且——而且出了个叛徒。」故事此刻在他脑子里已豁然成形，他找回了平衡。「叛徒被识破了，我们投票决定他的生死。赞成死刑和免死的票数相当，我作为主席只得投决定票。红豆代表生，黑豆代表死——我投了那人一票死刑。」
 
 ===Original===
 He saw the impression his invention had created and elaborated the story. Starque, holding the red bean in his hand, examined it carefully.
@@ -2002,15 +2076,16 @@ Nobody saw Bartholomew bite his lip, because his hand was caressing his soft bla
 The murmur of approbation relieved him of any fear as to the result of his explanation.
 
 ===Chinese===
+
 他看出了自己这番编造产生的效果，便把故事添枝加叶说下去。斯塔克捏着那粒红豆，仔细端详。
 
-“我有理由相信，我此举树敌不少，多半是其中哪一个寄来了这个提醒。”眼见疑云从四周的脸上散去，他心里暗暗松了口气。这时——
+「我有理由相信，我此举树敌不少，多半是其中哪一个寄来了这个提醒。」眼见疑云从四周的脸上散去，他心里暗暗松了口气。这时——
 
-“那么那‘£1,000’呢？”斯塔克平静地问。
+「那么那『£1,000』呢？」斯塔克平静地问。
 
 谁也没看见巴塞洛缪咬嘴唇，因为他的手正爱抚着他那撇乌黑的软胡须。众人看见的，是他眉毛一挑时那副模拟得惟妙惟肖的惊讶。
 
-“什么一千英镑？”他一副困惑的样子，随即笑了。“哦，我明白了，你们也听说过那桩事——我们发现那叛徒收了那笔钱出卖我们——这笔钱我们没收充公，归了社团——而且理应如此，”他愤愤然补了一句。
+「什么一千英镑？」他一副困惑的样子，随即笑了。「哦，我明白了，你们也听说过那桩事——我们发现那叛徒收了那笔钱出卖我们——这笔钱我们没收充公，归了社团——而且理应如此，」他愤愤然补了一句。
 
 一阵赞许的低语，解除了他对解释后果的担忧。
 
@@ -2028,17 +2103,18 @@ Somebody spoke in German, and the voice carried so that every man knew the speak
 “The Woman of Gratz,” said Bartholomew, and in his eagerness he rose to his feet.
 
 ===Chinese===
+
 连斯塔克也笑了。
 
-“我原本不知道这桩事，”他说，“可我分明看见红豆一侧刻着‘£1,000’的字样；但这并未使我们离谜底更近一步。是谁把我们出卖给了四义人？”
+「我原本不知道这桩事，」他说，「可我分明看见红豆一侧刻着『£1,000』的字样；但这并未使我们离谜底更近一步。是谁把我们出卖给了四义人？」
 
 正说话间，房门上响起轻轻的叩门声。坐在主席右手边的弗朗索瓦悄然起身，踮着脚走到门边。
 
-“是谁？”他低声问。
+「是谁？」他低声问。
 
 有人用德语答话，嗓音传得很清楚，人人都听出了说话的是谁。
 
-“格拉茨女人，”巴塞洛缪说，情急之下他站了起来。
+「格拉茨女人，」巴塞洛缪说，情急之下他站了起来。
 
 ===Original===
 If one sought for the cause of friction between Starque and the ex-captain of Irregular Cavalry, here was the end of the search. The flame that came to the eyes of these two men as she entered the room told the story.
@@ -2054,11 +2130,12 @@ She held a gloved hand toward Bartholomew and smiled.
 Bartholomew, like his rival, had a way with women; but it was a gentle way, overladened with Western conventions and hedged about with set proprieties. That he was a contemptible villain according to our conceptions is true, but he had received a rudimentary training in the world of gentlemen. He had moved amongst men who took their hats off to their women-kind, and who controlled their actions by a nebulous code. Yet he behaved with greater extravagance than did Starque, for he held her hand in his, looking into her eyes, whilst Starque fidgeted impatiently.
 
 ===Chinese===
+
 若要找斯塔克与这位前非正规骑兵上尉之间龃龉的根源，寻到这儿便是尽头。她一进屋，两个男人眼里腾起的那团火，把故事讲尽了。
 
 斯塔克身躯笨重，是个从头到脚彻头彻尾的肉欲动物，起身迎她，满面红光。
 
-“我的圣母，”他喃喃道，吻了她的手。
+「我的圣母，」他喃喃道，吻了她的手。
 
 她衣饰颇为讲究，一件紧裹着婀娜身段的华贵紫貂皮大衣，美丽的头上戴一顶毛皮小帽。
 
@@ -2078,15 +2155,16 @@ Starque brought his fist with a crash down on the table.
 “You—you! They have dared threaten you? By Heaven—”
 
 ===Chinese===
-“同志，”他终于按捺不住，“咱们同小玛丽亚的谈心，改日再叙吧。让她觉得她耽误了我们的正事可不好——况且还有那‘四义人’——”
+
+「同志，」他终于按捺不住，「咱们同小玛丽亚的谈心，改日再叙吧。让她觉得她耽误了我们的正事可不好——况且还有那『四义人』——」
 
 他看见她打了个寒噤。
 
-“四义人？”她重复道。“这么说，他们也给你们写了信？”
+「四义人？」她重复道。「这么说，他们也给你们写了信？」
 
 斯塔克一拳砸在桌上，震得山响。
 
-“你——你！他们竟敢威胁你？老天——”
+「你——你！他们竟敢威胁你？老天——」
 
 ===Original===
 “Yes,” she went on, and it seemed that her rich sweet voice grew a little husky; “they have threatened—me.”
@@ -2102,17 +2180,18 @@ Bartholomew, superficial and untouched by the tragic mystery of her voice, broke
 “With such men as we about, why need you notice the theatrical play of these Four Just Men?” he asked, with a laugh; then he remembered the two little beans and became suddenly silent with the rest.
 
 ===Chinese===
-“是的，”她继续说，那甜美圆润的嗓音似乎带上了一丝沙哑；“他们威胁了——我。”
+
+「是的，」她继续说，那甜美圆润的嗓音似乎带上了一丝沙哑；「他们威胁了——我。」
 
 她松开喉咙处的皮草，仿佛屋子里骤然热了起来，空气闷得叫人喘不过气。
 
 滚到斯塔克嘴边的千言万语，被她脸上的神情堵了回去。
 
-“我怕的不是死，”她缓缓地说；“说实话，我简直不知道自己怕的是什么。”
+「我怕的不是死，」她缓缓地说；「说实话，我简直不知道自己怕的是什么。」
 
 巴塞洛缪浮浅得很，她嗓音里那悲怆的谜触动不了他，他打断了他们的沉默。因为姑娘的哀伤确实令他们哑然。
 
-“有我们这样的男子汉在左右，你又何须把四义人这出戏文放在心上？”他笑着问；随即想起了那两粒小豆子，蓦地同众人一道哑了声。
+「有我们这样的男子汉在左右，你又何须把四义人这出戏文放在心上？」他笑着问；随即想起了那两粒小豆子，蓦地同众人一道哑了声。
 
 ===Original===
 So complete and inexplicable was the chill that had come to them with the pronouncement of the name of their enemy, and so absolutely did the spectacle of the Woman of Gratz on the verge of tears move them, that they heard then what none had heard before—the ticking of the clock.
@@ -2126,6 +2205,7 @@ It was Starque who gathered the girl’s trembling hands between his plump palms
 “Maria, Maria,” he chided softly, “this is folly. What! the Woman of Gratz who defied all Russia—who stood before Mirtowsky and bade him defiance—what is it?”
 
 ===Chinese===
+
 仇人之名一出，寒意便这样彻底而莫测地攫住了他们；格拉茨女人泫然欲泣的模样，又这样彻底地撼动了他们，以至于他们听见了从前谁也没听见过的东西——时钟的滴答。
 
 是多年的积习把巴塞洛缪的手引向口袋，他机械地掏出怀表，又下意识地朝屋里四下张望，找那座对时用的时钟。
@@ -2134,7 +2214,7 @@ It was Starque who gathered the girl’s trembling hands between his plump palms
 
 是斯塔克把姑娘颤抖的双手拢进自己肥厚的掌心。
 
-“玛丽亚，玛丽亚，”他柔声呵责，“这是犯傻。什么呀！抵抗过整个俄国的格拉茨女人——曾立在米尔托夫斯基（Mirtowsky）面前公然叫板的格拉茨女人——这是怎么了？”
+「玛丽亚，玛丽亚，」他柔声呵责，「这是犯傻。什么呀！抵抗过整个俄国的格拉茨女人——曾立在米尔托夫斯基（Mirtowsky）面前公然叫板的格拉茨女人——这是怎么了？」
 
 ===Original===
 The last words were sharp and angry and were directed to Bartholomew.
@@ -2150,17 +2230,18 @@ His staring eyes wandered helplessly from side to side.
 “Listen,” he whispered, and they held their breath.
 
 ===Chinese===
+
 末几个字说得又急又怒，是冲着巴塞洛缪去的。
 
 当晚这是第二回，这英国人的脸白了：他站在那里，两眼发直，死死抓住桌沿，下巴都耷拉了下来。
 
-“老天，伙计！”斯塔克一把抓住他的胳膊喊道，“怎么了——说话呀——你吓着她了！”
+「老天，伙计！」斯塔克一把抓住他的胳膊喊道，「怎么了——说话呀——你吓着她了！」
 
-“时钟！”巴塞洛缪声音空洞地喘道，“哪里——时钟在哪里？”
+「时钟！」巴塞洛缪声音空洞地喘道，「哪里——时钟在哪里？」
 
 他瞪着的眼睛无助地左右逡巡。
 
-“听，”他耳语道，众人屏住了呼吸。
+「听，」他耳语道，众人屏住了呼吸。
 
 ===Original===
 Very plainly indeed did they hear the “tick—tick—tick.”
@@ -2176,13 +2257,14 @@ It was locked and from the outside.
 Again and again he flung his huge bulk against the door, but the men who pressed round him, whimpering and slobbering in their pitiable fright, crowded about him and gave him no room.
 
 ===Chinese===
-他们真真切切地听见了“滴——答——滴——答”。
 
-“在桌子底下，”弗朗索瓦咕哝道。
+他们真真切切地听见了「滴——答——滴——答」。
+
+「在桌子底下，」弗朗索瓦咕哝道。
 
 斯塔克一把掀起桌布。底下阴影里，他看见了那只黑盒子，听见了发条装置那不祥的嗡鸣。
 
-“出去！”他吼着向房门扑去。
+「出去！」他吼着向房门扑去。
 
 门锁着，而且是从外头锁上的。
 
@@ -2202,13 +2284,14 @@ A taxi was passing and he called it, and lifting the girl inside, he shouted dir
 As the taxi whirled away, the bewildered Council looked from one to the other.
 
 ===Chinese===
+
 他用有力的双臂把他们左右摔开；随即扑向房门，把全部的体重和力气都压上去，门轰然洞开。
 
 一行人中，唯独格拉茨女人保持着镇定。她站在桌旁，脚几乎碰着那台可诅咒的机器，感觉得到它运转的微微震颤。随后斯塔克把她一把抱起，穿过狭窄的甬道，半搀半抱，直到两人平安到达街上。
 
 过路的行人看见这形容狼藉的一群，嗅出出了乱子，围拢过来。
 
-“刚才是什么？是什么？”弗朗索瓦悄声问，斯塔克一声咆哮把他推开。
+「刚才是什么？是什么？」弗朗索瓦悄声问，斯塔克一声咆哮把他推开。
 
 一辆出租车正经过，他喊住了它，把姑娘塞进车里，冲司机喊出去处，跟着跳了上去。
 
@@ -2228,17 +2311,18 @@ The records were such as could not be left lying about with impunity. For all he
 “Where are they?” he demanded.
 
 ===Chinese===
+
 他们把那幢房子的门敞在了身后，门厅里一簇煤气火苗疯狂地打着旋。
 
-“离开这儿，”巴塞洛缪压着嗓子说。
+「离开这儿，」巴塞洛缪压着嗓子说。
 
-“可那些文件——那些记录，”另一人绞着手说。
+「可那些文件——那些记录，」另一人绞着手说。
 
 巴塞洛缪飞快地盘算起来。
 
 这些记录可不是能随手丢着不管的东西。天知道这帮疯子的毒笔下有没有把他牵连进去。他并非没有胆量，可要重新走进那间屋子——一只黑盒子里的小机器还在那里神秘地滴答作响——却需要他拿出全部的胆量。
 
-“在哪里？”他问。
+「在哪里？」他问。
 
 ===Original===
 “On the table,” almost whispered the other. “*Mon Dieu!* what disaster!” The Englishman made up his mind.
@@ -2252,15 +2336,16 @@ François stood waiting, the rest of the men had disappeared.
 “Gone!” replied Bartholomew between his teeth.
 
 ===Chinese===
-“在桌上，”另一人几乎是用气声说。“*Mon Dieu!*（我的天）真是大祸！”英国人拿定了主意。
 
-他三步并作两步蹿上台阶进了门厅。两步跨到房门口，再一步到桌前。他听见机器的“滴答”，朝桌上扫了一眼，又朝地板扫了一眼，不等喘上两口气，人已回到街上。
+「在桌上，」另一人几乎是用气声说。「*Mon Dieu!*（我的天）真是大祸！」英国人拿定了主意。
+
+他三步并作两步蹿上台阶进了门厅。两步跨到房门口，再一步到桌前。他听见机器的「滴答」，朝桌上扫了一眼，又朝地板扫了一眼，不等喘上两口气，人已回到街上。
 
 弗朗索瓦站在原地等候，其余的人早已四散无踪。
 
-“文件！文件！”法国人喊道。
+「文件！文件！」法国人喊道。
 
-“没了！”巴塞洛缪从牙缝里挤出两个字。
+「没了！」巴塞洛缪从牙缝里挤出两个字。
 
 ===Original===
 Less than a hundred yards away another conference was being held.
@@ -2276,17 +2361,18 @@ Poiccart nodded.
 “I think so,” said Manfred quietly; “I am not so sure that the cheap alarm-clock we put in the biscuit box will be a sufficient warning to the Inner Council—here is Leon.”
 
 ===Chinese===
+
 不出一百码，另一场会议正在召开。
 
-“曼弗雷德，”普瓦卡突然开口——方才谈话正有一段冷场——“咱们会用到那位朋友吗？”
+「曼弗雷德，」普瓦卡突然开口——方才谈话正有一段冷场——「咱们会用到那位朋友吗？」
 
 曼弗雷德笑了。
 
-“是说那位令人钦佩的杰森先生？”
+「是说那位令人钦佩的杰森先生？」
 
 普瓦卡点了点头。
 
-“我想会的，”曼弗雷德平静地说；“我没有把握，我们放进饼干盒里的那只廉价闹钟，是否足以叫核心委员会引以为戒——莱昂来了。”
+「我想会的，」曼弗雷德平静地说；「我没有把握，我们放进饼干盒里的那只廉价闹钟，是否足以叫核心委员会引以为戒——莱昂来了。」
 
 ===Original===
 Gonsalez walked into the room and removed his overcoat deliberately.
@@ -2302,17 +2388,18 @@ Then they saw that the sleeve of his dress coat was torn, and Manfred remarked t
 “What of Bartholomew?”
 
 ===Chinese===
+
 冈萨雷斯走进屋来，不慌不忙地脱下大衣。
 
 这时他们才看见他燕尾服的袖子撕破了，曼弗雷德还注意到他一只手上松松缠着的手帕沾了血迹。
 
-“玻璃划的，”冈萨雷斯言简意赅地解释。“我不得不翻一堵墙。”
+「玻璃划的，」冈萨雷斯言简意赅地解释。「我不得不翻一堵墙。」
 
-“怎么样？”曼弗雷德问。
+「怎么样？」曼弗雷德问。
 
-“很顺利，”对方答道；“他们像羊群一样炸了窝，我只需走进去，把他们那份极其有趣的判罪记录拿走就是。”
+「很顺利，」对方答道；「他们像羊群一样炸了窝，我只需走进去，把他们那份极其有趣的判罪记录拿走就是。」
 
-“巴塞洛缪呢？”
+「巴塞洛缪呢？」
 
 ===Original===
 Gonsalez was mildly amused.
@@ -2326,15 +2413,16 @@ Gonsalez was mildly amused.
 “It will simplify matters,” said Manfred gravely.
 
 ===Chinese===
+
 冈萨雷斯微觉好笑。
 
-“他比别人镇定些——他回去找过文件。”
+「他比别人镇定些——他回去找过文件。」
 
-“他会——？”
+「他会——？」
 
-“我想会的，”莱昂说。“我注意到他逃命时把黑豆落下了——我料想咱们快要见到那粒红的了。”
+「我想会的，」莱昂说。「我注意到他逃命时把黑豆落下了——我料想咱们快要见到那粒红的了。」
 
-“那样事情就简单了，”曼弗雷德正色道。
+「那样事情就简单了，」曼弗雷德正色道。
 
 ## V / 五
 
@@ -2348,7 +2436,8 @@ On the whole he thought this course would be wise.
 To tell the truth, the Red Hundred was becoming too much of a serious business; he had a feeling that he was suspect, and was more certain that the end of his unlimited financing was in sight. That much he had long since recognized, and had made his plans accordingly. As to the Four Just Men, they would come in with Menshikoff; it would mean only a duplication of treachery. Turning the pages of a Bradshaw, he mentally reviewed his position. He had in hand some seven hundred pounds, and his liabilities were of no account because the necessity for discharging them never occurred to him. Seven hundred pounds—and the red bean, and Menshikoff.
 
 ===Chinese===
-劳德·巴塞洛缪认得一个在乌干达（Uganda）经营农场的人。他会突然记起这位朋友的存在，想起三年前发出的、请他去非洲那片地方过冬的邀请，这没什么可怪的。巴塞洛缪有一家俱乐部。在所有一流的行名录里，它被委婉地冠以“社交、文学与戏剧”的名目，可城里懂行的知情人给它起了个更简短的名号。在他们嘴里，那是一家“夜总会”。文学会员们的待遇虽然寒酸，倒也有几份周刊、一份《泰晤士报》（*Times*），还有一摞索取即赠的赠阅时刻表；巴塞洛缪一番查找，寻到了开船的详情。他可以明晨离开伦敦，经布林迪西（Brindisi）与苏伊士（Suez），追上那艘一两个星期内把他送到乌干达的德国轮船。
+
+劳德·巴塞洛缪认得一个在乌干达（Uganda）经营农场的人。他会突然记起这位朋友的存在，想起三年前发出的、请他去非洲那片地方过冬的邀请，这没什么可怪的。巴塞洛缪有一家俱乐部。在所有一流的行名录里，它被委婉地冠以「社交、文学与戏剧」的名目，可城里懂行的知情人给它起了个更简短的名号。在他们嘴里，那是一家「夜总会」。文学会员们的待遇虽然寒酸，倒也有几份周刊、一份《泰晤士报》（*Times*），还有一摞索取即赠的赠阅时刻表；巴塞洛缪一番查找，寻到了开船的详情。他可以明晨离开伦敦，经布林迪西（Brindisi）与苏伊士（Suez），追上那艘一两个星期内把他送到乌干达的德国轮船。
 
 总的来说，他觉得这条路子是明智的。
 
@@ -2364,9 +2453,10 @@ Nor was it expedient to make in the agony columns of the London press even the m
 A man in evening dress asked him if he had finished with the Bradshaw. He resigned it ungraciously, and calling a club waiter, ordered a whisky and soda and flung himself into a chair to think out a solution.
 
 ===Chinese===
-“他们要是动真格的，”他自言自语，“我就能指望三千。”
 
-明摆着的难处，是怎样同四义人搭上线。时间就是一切，总不能在报上登广告：“四义人若与L——B——联系，将闻悉于其有利之事。”
+「他们要是动真格的，」他自言自语，「我就能指望三千。」
+
+明摆着的难处，是怎样同四义人搭上线。时间就是一切，总不能在报上登广告：「四义人若与L——B——联系，将闻悉于其有利之事。」
 
 况且在委员会会议出了那桩事之后，连在伦敦各报的启事栏里对红豆作最隐晦的暗示，也不合算了。大使馆那头的事倒简单。他压低嗓子咒骂四义人办事没有生意头脑。他们哪怕提到、哪怕暗示一个接头的地点，事情也好办了。
 
@@ -2386,17 +2476,18 @@ The stranger shrugged his shoulders.
 “One is always meeting and forgetting,” he smiled. “I thought I knew you, but I cannot quite place you.”
 
 ===Chinese===
+
 那人客客气气地道了歉，把《布拉德肖》还了回来。
 
-“抱歉打断了您，我临时奉派出国，”他说。
+「抱歉打断了您，我临时奉派出国，」他说。
 
 巴塞洛缪愠怒地抬眼。这年轻人的脸似曾相识。
 
-“咱们在哪儿见过吧？”他问。
+「咱们在哪儿见过吧？」他问。
 
 陌生人耸了耸肩。
 
-“人生总是见了就忘，”他微笑道。“我原以为认识您，可一时想不起在哪儿了。”
+「人生总是见了就忘，」他微笑道。「我原以为认识您，可一时想不起在哪儿了。」
 
 ===Original===
 Not only the face but the voice was strangely familiar.
@@ -2412,15 +2503,16 @@ As the hands of the clock pointed to midnight, the stranger yawned and got up fr
 Bartholomew had no definite plans for spending the next hour, so he assented and the two men left the club together. They strolled across Piccadilly Circus and into Piccadilly, chatting pleasantly.
 
 ===Chinese===
+
 不光是脸，连嗓音也透着说不出的熟。
 
-“不是英国人，”巴塞洛缪心里分析道，“兴许是法国人，更像是斯拉夫人——这究竟会是谁呢？”
+「不是英国人，」巴塞洛缪心里分析道，「兴许是法国人，更像是斯拉夫人——这究竟会是谁呢？」
 
 从某种意义上说，他乐得有这么个岔子，不知不觉同对方津津有味地聊起飞蝇钓来。
 
 时针指向午夜，陌生人打着哈欠离座起身。
 
-“往西走？”他和悦地问。
+「往西走？」他和悦地问。
 
 巴塞洛缪接下来的一个钟头并无定规，便应承了，两人一同离开俱乐部。他们缓步穿过皮卡迪利圆场（Piccadilly Circus）走进皮卡迪利街，一路闲谈，颇为融洽。
 
@@ -2438,17 +2530,18 @@ Halfway down Half Moon Street was a motorcar, and as he came abreast, a man who 
 “Captain Bartholomew?” he asked respectfully.
 
 ===Chinese===
+
 两人信步穿过半月街（Half Moon Street），走进冷冷清清、寂无声息的伯克利广场（Berkeley Square），陌生人停住了脚。
 
-“恐怕让您绕远了，”他说。
+「恐怕让您绕远了，」他说。
 
-“哪儿的话，”巴塞洛缪答道，照例客客气气。
+「哪儿的话，」巴塞洛缪答道，照例客客气气。
 
 两人就此分手，前上尉循原路折返，重新捡起晚上前半截占满他脑筋的那个难题的线头。
 
 半月街走到一半停着一辆汽车，待他走到并排处，一个立在路缘的人——他原以为是候客的司机——拦住了去路。
 
-“是巴塞洛缪上尉吗？”那人恭恭敬敬地问。
+「是巴塞洛缪上尉吗？」那人恭恭敬敬地问。
 
 ===Original===
 “That is my name,” said the other in surprise.
@@ -2464,17 +2557,18 @@ Halfway down Half Moon Street was a motorcar, and as he came abreast, a man who 
 “Under the circumstances,” said the man without emotion, “my master is of opinion that for his greater safety, he must take steps to ensure your neutrality.”
 
 ===Chinese===
-“正是本人，”对方惊讶地说。
 
-“我家主人想知道，您决定了没有。”
+「正是本人，」对方惊讶地说。
 
-“什么——？”
+「我家主人想知道，您决定了没有。」
 
-“假如，”这位不动声色的考官继续道，“假如您选定的是红——车在这儿，请您上车。”
+「什么——？」
 
-“要是我选定的是黑呢？”他略一迟疑，问。
+「假如，」这位不动声色的考官继续道，「假如您选定的是红——车在这儿，请您上车。」
 
-“那样的话，”那人不动感情地说，“我家主人认为，为自身更大的安全计，必须设法确保您保持中立。”
+「要是我选定的是黑呢？」他略一迟疑，问。
+
+「那样的话，」那人不动感情地说，「我家主人认为，为自身更大的安全计，必须设法确保您保持中立。」
 
 ===Original===
 There was no menace in the tone, but an icy matter-of-fact confidence that shocked this hardened adventurer.
@@ -2486,15 +2580,14 @@ In the dim light he saw something in the man’s hand—a thin bright something 
 The man bowed and opened the door of the car.
 
 ===Chinese===
+
 这话音里没有威胁，只有一种冷冰冰的、就事论事的笃定，惊得这位老练的冒险家心头一凛。
 
 昏暗里，他看见那人手里握着一样东西——一件细而亮的、闪着光的什么东西。
 
-“红的就红的吧！”他嗓音发哑地说。
+「红的就红的吧！」他嗓音发哑地说。
 
 那人一躬身，拉开了车门。
-
----
 
 ===Original===
 Bartholomew had regained a little of his self-assurance by the time he stood before the men.
@@ -2508,11 +2601,12 @@ The room was evidently a drawing-room, very much like a hundred other drawing-ro
 The four men who sat at equal distance before him were sufficiently ordinary an appearance save for their masks. He thought one of them wore a beard, but he was not sure. This man did most of the speaking.
 
 ===Chinese===
+
 立到这些人面前时，巴塞洛缪已找回几分镇定。
 
 蒙面的法庭他不是没领教过。自他升入核心委员会以来，就见识过一回。
 
-可这四个人穿的是晚礼服，红色百人团“正义法庭”那套舞台气派的排场一概没有。没有灯光的诡异调度，没有钟声的悠悠敲响，没有深色帷幔的缓缓分开。核心委员会那套廉价戏法，一概没有。
+可这四个人穿的是晚礼服，红色百人团「正义法庭」那套舞台气派的排场一概没有。没有灯光的诡异调度，没有钟声的悠悠敲响，没有深色帷幔的缓缓分开。核心委员会那套廉价戏法，一概没有。
 
 这屋子分明是间客厅，同他见过的成百间客厅没有两样。
 
@@ -2532,17 +2626,18 @@ The masked man’s eyes shone steadily through the holes in the mask.
 “Years ago,” he said quietly, “there was an officer who betrayed his country and his comrades.”
 
 ===Chinese===
-“我明白了，”他从容不迫地说，“您选了红豆。”
 
-“我的私事，您倒知道得不少，”巴塞洛缪回敬道。
+「我明白了，」他从容不迫地说，「您选了红豆。」
 
-“您选了红豆——又一次？”那人说。
+「我的私事，您倒知道得不少，」巴塞洛缪回敬道。
 
-“为什么——说又一次？”受审的人追问。
+「您选了红豆——又一次？」那人说。
+
+「为什么——说又一次？」受审的人追问。
 
 蒙面人的眼睛从面具的眼孔里沉稳地闪着光。
 
-“多年以前，”他平静地说，“有一位军官出卖了他的国家和他的战友。”
+「多年以前，」他平静地说，「有一位军官出卖了他的国家和他的战友。」
 
 ===Original===
 “That is an old lie.”
@@ -2558,17 +2653,18 @@ The masked man’s eyes shone steadily through the holes in the mask.
 “No correspondence passed,” Manfred went on; “our officer was too cunning for that, but it was arranged that the officer’s answer should be conveyed thus.”
 
 ===Chinese===
-“那是陈年的谎言。”
 
-“他驻守的哨所囤着大宗粮秣弹药，”面具继续道。“敌方有位指挥官想要这批囤货，却凑不齐足以强攻守军的兵。”
+「那是陈年的谎言。」
 
-“陈年的谎言，”巴塞洛缪沉着脸重复道。
+「他驻守的哨所囤着大宗粮秣弹药，」面具继续道。「敌方有位指挥官想要这批囤货，却凑不齐足以强攻守军的兵。」
 
-“于是那位指挥官想出了一条妙计：行贿。这是步险棋，一千回里九百九十九回都要落空。说真的，我敢说我这还是往少里说——可那位老奸巨猾的指挥官，把他的对象摸得透透的。”
+「陈年的谎言，」巴塞洛缪沉着脸重复道。
 
-“没有必要再讲下去了，”巴塞洛缪说。
+「于是那位指挥官想出了一条妙计：行贿。这是步险棋，一千回里九百九十九回都要落空。说真的，我敢说我这还是往少里说——可那位老奸巨猾的指挥官，把他的对象摸得透透的。」
 
-“没有信件往来，”曼弗雷德继续道；“我们的军官太狡猾，不落这种把柄，只是约定，军官的答复如此传达。”
+「没有必要再讲下去了，」巴塞洛缪说。
+
+「没有信件往来，」曼弗雷德继续道；「我们的军官太狡猾，不落这种把柄，只是约定，军官的答复如此传达。」
 
 ===Original===
 He opened his hand and Bartholomew saw two beans, one red and the other black, reposing in the palm.
@@ -2584,17 +2680,18 @@ Bartholomew made no answer.
 “You will not refuse,” replied the mask calmly; “you need the money, and you have even now under consideration a plan for cutting yourself adrift from your friends.”
 
 ===Chinese===
+
 他摊开手掌，巴塞洛缪看见两粒豆子躺在掌心里，一红一黑。
 
-“黑豆代表拒绝，红豆代表接受，条件用针刻在红豆侧面——议定的数目是‘£1,000’。”
+「黑豆代表拒绝，红豆代表接受，条件用针刻在红豆侧面——议定的数目是『£1,000』。」
 
 巴塞洛缪没有作声。
 
-“我们付给您的正是这个数目，请您不时向我们提供红色百人团动向中我们所需的情报。”
+「我们付给您的正是这个数目，请您不时向我们提供红色百人团动向中我们所需的情报。」
 
-“要是我不干呢？”
+「要是我不干呢？」
 
-“您不会不干的，”面具平静地答道；“您缺钱，而且此刻就在盘算怎样同您那伙朋友一刀两断。”
+「您不会不干的，」面具平静地答道；「您缺钱，而且此刻就在盘算怎样同您那伙朋友一刀两断。」
 
 ===Original===
 “You know so much—” began the other with a shrug.
@@ -2610,15 +2707,16 @@ Manfred saw his bewilderment and smiled.
 Bartholomew bit his lips. This scheme did not completely fall in with his plans. He affected a sudden geniality.
 
 ===Chinese===
-“您知道得这么多——”对方耸耸肩开了腔。
 
-“我知道的很多。比如，我知道您打算即刻出逃——对了，您可知道‘卢库斯·沃尔曼号’（*Lucus Woerhmann*）正泡在那不勒斯（Naples）的船坞里，锅炉漏了？”
+「您知道得这么多——」对方耸耸肩开了腔。
 
-巴塞洛缪猛然一惊，也难怪他惊，因为除了他自己，谁也不知道“卢库斯·沃尔曼号”正是他指望在苏伊士赶上的那艘船。
+「我知道的很多。比如，我知道您打算即刻出逃——对了，您可知道『卢库斯·沃尔曼号』（*Lucus Woerhmann*）正泡在那不勒斯（Naples）的船坞里，锅炉漏了？」
+
+巴塞洛缪猛然一惊，也难怪他惊，因为除了他自己，谁也不知道「卢库斯·沃尔曼号」正是他指望在苏伊士赶上的那艘船。
 
 曼弗雷德看出了他的惶惑，微微一笑。
 
-“我不把这份功劳归于什么超自然的神通，”他说；“老实讲，这纯属瞎猜；不过您这趟必须放弃。为了我们更大的成功，您必须留下。”
+「我不把这份功劳归于什么超自然的神通，」他说；「老实讲，这纯属瞎猜；不过您这趟必须放弃。为了我们更大的成功，您必须留下。」
 
 巴塞洛缪咬了咬嘴唇。这个安排同他的计划不甚合辙。他装出一副突然热络的样子。
 
@@ -2636,15 +2734,16 @@ He recognized the contempt in Manfred’s laugh.
 Instantly the room was plunged into darkness.
 
 ===Chinese===
-“好吧，非留下不可，那就留下，”他爽朗地说，“既然我应承了，可否请问，我有幸效劳的是哪几位？再者，我如今既是诸位的心腹代理，可否让我见一见我雇主的尊容？”
+
+「好吧，非留下不可，那就留下，」他爽朗地说，「既然我应承了，可否请问，我有幸效劳的是哪几位？再者，我如今既是诸位的心腹代理，可否让我见一见我雇主的尊容？」
 
 他听出了曼弗雷德笑声里的轻蔑。
 
-“您用不着我们引见，”曼弗雷德冷冷地说，“您也会明白，我们不打算让您探我们的底。我们的约定是我们分享您的秘密，不是您分享我们的。”
+「您用不着我们引见，」曼弗雷德冷冷地说，「您也会明白，我们不打算让您探我们的底。我们的约定是我们分享您的秘密，不是您分享我们的。」
 
-“我总得知道些门道，”巴塞洛缪固执地说。“我该做什么？往哪儿递报告？报酬怎么付？”
+「我总得知道些门道，」巴塞洛缪固执地说。「我该做什么？往哪儿递报告？报酬怎么付？」
 
-“活儿干完了自然付账。”曼弗雷德朝手边一张小桌伸出手去。
+「活儿干完了自然付账。」曼弗雷德朝手边一张小桌伸出手去。
 
 刹那间，屋里陷入一片漆黑。
 
@@ -2658,15 +2757,14 @@ The traitor sprang back, fearing he knew not what.
 He felt the floor beneath him yield and tried to spring backwards, but already he had lost his balance, and with a scream of terror he felt himself falling, falling. …
 
 ===Chinese===
+
 叛徒往后一跃，也不知怕的是什么。
 
-“来——别怕，”一个声音说。
+「来——别怕，」一个声音说。
 
-“这是什么意思？”巴塞洛缪喊道，向前跨了一步。
+「这是什么意思？」巴塞洛缪喊道，向前跨了一步。
 
 他觉得脚下的地板往下一陷，想往后跳，可重心已经失了，他恐怖地尖叫一声，只觉得自己往下坠、往下坠……
-
----
 
 ===Original===
 “Here, wake up!”
@@ -2682,7 +2780,8 @@ First of all he saw an iron camel with a load on its back; then he realized diml
 He staggered to his feet unsteadily. He was wearing a fur coat that was not his.
 
 ===Chinese===
-“喂，醒醒！”
+
+「喂，醒醒！」
 
 有人在摇他的胳膊，他觉出一股刺骨的寒意，一阵湿冷的狂风扑面刮来。
 
@@ -2690,7 +2789,7 @@ He staggered to his feet unsteadily. He was wearing a fur coat that was not his.
 
 他先看见一头驮着货的铁骆驼；随即模糊地认出，那是花园座椅的装饰底座；接着又看见一道灰蒙蒙的、积满污垢的石栏。他正坐在泰晤士河堤（Thames Embankment）的一张座椅上，一名警察在摇他，动作并不粗暴，只为叫醒他。
 
-“走吧，先生——这样可不行，您知道。”
+「走吧，先生——这样可不行，您知道。」
 
 他摇摇晃晃地站起身。他身上穿着一件不属于他的皮大衣。
 
@@ -2708,15 +2807,16 @@ Bartholomew put his hand in his pocket and found some money.
 He left the policeman perfectly satisfied with the result of his morning’s work and drove home to his lodgings. By what extraordinary means had he reached the Embankment? He remembered the Four, he remembered the suddenly darkened room, he remembered falling—Perhaps he lost consciousness, yet he could not have been injured by his fall. He had a faint recollection of somebody telling him to breathe and of inhaling a sweet sickly vapour—and that was all.
 
 ===Chinese===
-“我怎么到这儿来的？”他声音发木地问。
+
+「我怎么到这儿来的？」他声音发木地问。
 
 警察好脾气地笑了。
 
-“嗐，这我可说不上——十分钟前您还不在这儿呢，这个我可以打包票。”
+「嗐，这我可说不上——十分钟前您还不在这儿呢，这个我可以打包票。」
 
 巴塞洛缪把手插进口袋，摸到了几个钱。
 
-“给我叫辆出租车，”他颤声说，车很快叫到了。
+「给我叫辆出租车，」他颤声说，车很快叫到了。
 
 他把警察留在那里，那人对早晨这趟差事的结果心满意足；他坐车回了寓所。他是凭什么匪夷所思的法子到的河堤？他记得那四个人，记得骤然黑下来的房间，记得往下坠——多半是失去了知觉，可那一坠不至于叫人受伤。他恍惚记得有谁叫他吸气，吸进一股甜腻发闷的气味——此后便一无所知。
 
@@ -2734,11 +2834,12 @@ He was ignorant of the locality in which the interview had taken place. On his w
 By what method the Four would convey their instructions he had no idea. He was quite satisfied that they would find a way.
 
 ===Chinese===
+
 那件大衣不是他的。他把双手插进两只口袋，摸到一封信。他还不知道，正是这种独特的质地，让四义人的灰绿色信纸驰名全欧。
 
 信很简短，直截了当：
 
-“忠心效力，必有厚报；若行背叛，坠下时再无罗网为您承身。”
+「忠心效力，必有厚报；若行背叛，坠下时再无罗网为您承身。」
 
 他又打了个寒颤。随即，这份无能、这份任人摆布，激怒了他，他软弱地低声咒骂起来。
 
@@ -2756,13 +2857,14 @@ François, patient, smiling, and as deferential as ever, awaited him. “The cou
 “There is at Gravesend”—he pronounced it “Gwayvse-end”—“a battleship that has put in for stores. It is the *Grondovitch*. It will be fresh in your mind that the captain is the nobleman Svardo—we have no reason to love him.”
 
 ===Chinese===
+
 他回到寓所，脑袋里还打着他们给他下的药的那个旋，衣服也没脱便倒在床上睡了。他一觉睡到下午老深，起身时浑身发僵、脾气烦躁。洗个澡、换身衣裳才缓过劲来，他出门去赴一个先前约好的会面。
 
 半路上他不耐烦地想起，五点钟核心委员会有召。这叫他想起从前排戏的日子。随即他又记起，委员会的会还没定下地点。他会在莱斯特广场（Leicester Square）找到那位安静的弗朗索瓦，于是朝那个方向走去。
 
-弗朗索瓦耐着性子，满脸堆笑，一如既往地恭敬，正在等他。“委员会两点钟开过了，”他说，“我受命转告您，我们已定下两项计划。”他煞有介事地左顾右盼。
+弗朗索瓦耐着性子，满脸堆笑，一如既往地恭敬，正在等他。「委员会两点钟开过了，」他说，「我受命转告您，我们已定下两项计划。」他煞有介事地左顾右盼。
 
-“格雷夫森德（Gravesend）”——他把它念成“格雷韦森德”——“停着一艘来补充给养的战列舰，就是‘格龙多维奇号’（*Grondovitch*）。舰长是那位贵族斯瓦尔多（Svardo），这一点您记忆犹新——我们没理由爱戴他。”
+「格雷夫森德（Gravesend）」——他把它念成「格雷韦森德」——「停着一艘来补充给养的战列舰，就是『格龙多维奇号』（*Grondovitch*）。舰长是那位贵族斯瓦尔多（Svardo），这一点您记忆犹新——我们没理由爱戴他。」
 
 ===Original===
 “And the second?” asked Bartholomew.
@@ -2778,15 +2880,16 @@ Bartholomew was aghast.
 François shrugged his shoulders tolerantly.
 
 ===Chinese===
-“第二件呢？”巴塞洛缪问。
+
+「第二件呢？」巴塞洛缪问。
 
 弗朗索瓦又做了一遍那套先前惹恼过同伴的哑剧手势。
 
-“不是别的，正是银行，”他得意洋洋地说。
+「不是别的，正是银行，」他得意洋洋地说。
 
 巴塞洛缪为之骇然。
 
-“银行——英格兰银行（Bank of England）！嗐，你们疯了——你们脑子出毛病了！”
+「银行——英格兰银行（Bank of England）！嗐，你们疯了——你们脑子出毛病了！」
 
 弗朗索瓦宽容地耸了耸肩。
 
@@ -2804,7 +2907,8 @@ He found a table and ordered a drink.
 The waiter was unusually talkative.
 
 ===Chinese===
-“这是命令，”他说；随即突兀地来了句“Au revoir（回见）”，配着他那夸张的小鞠躬，人已经走了。
+
+「这是命令，」他说；随即突兀地来了句「Au revoir（回见）」，配着他那夸张的小鞠躬，人已经走了。
 
 倘若说巴塞洛缪先前就有同红色百人团一刀两断的需要，此刻这必要更是翻了千倍。他或许还残存的一丝踌躇，他对自己所扮角色或许还有过的一点良心刺痛，此刻都烟消云散了。
 
@@ -2830,17 +2934,18 @@ The waiter nodded and flicked some cigarette ash from the table with his napkin.
 “And the Woman of Gratz?” he asked.
 
 ===Chinese===
+
 他站在巴塞洛缪独坐的那张桌旁，愉快而恭敬地攀谈。店里的其他客人不经意地注意到了这一幕，纳闷这两人共同的营生究竟是赛马还是房产。
 
 侍者开了腔。
 
-“……‘格龙多维奇号’的说法我不大相信，不过大使馆和司令部自会知晓——您何时动身？”
+「……『格龙多维奇号』的说法我不大相信，不过大使馆和司令部自会知晓——您何时动身？」
 
-“越快越好，”巴塞洛缪说。
+「越快越好，」巴塞洛缪说。
 
 侍者点了点头，用餐巾拂去桌上的烟灰。
 
-“那么格拉茨女人呢？”他问。
+「那么格拉茨女人呢？」他问。
 
 ===Original===
 Bartholomew made a gesture of doubt.
@@ -2854,13 +2959,14 @@ There had been the germ of such a thought in Bartholomew’s mind, but he had ne
 M. Menshikoff was by no means vindictive, but there was obvious sincerity in his voice when he pronounced the last two words. M. Menshikoff had been right-hand man of the Grand Master of the Secret Police for too many years to feel any qualms at the project of removing an enemy to the system.
 
 ===Chinese===
+
 巴塞洛缪做了一个存疑的手势。
 
-“何不，”侍者若有所思地望着窗外说，“何不把她带上一起走？”
+「何不，」侍者若有所思地望着窗外说，「何不把她带上一起走？」
 
 巴塞洛缪脑子里原就有过这念头的胚芽，只是从未让它成形——连对自己也没有。
 
-“她那么美，而且我忽然想到，她对您的魅力并非全然无动于衷——那种女人偏爱您这一类型，而且老实说，我们乐见她离开——或者死掉。”
+「她那么美，而且我忽然想到，她对您的魅力并非全然无动于衷——那种女人偏爱您这一类型，而且老实说，我们乐见她离开——或者死掉。」
 
 缅希科夫先生（M. Menshikoff）绝非睚眦必报之人，可他吐出末两个字时，声音里的诚恳是明摆着的。缅希科夫先生给秘密警察大总监当了太多年左右手，除掉一个制度的敌人这样的计划，在他心里激不起半点不安。
 
@@ -2876,15 +2982,16 @@ Bartholomew paid for his drink, and ostentatiously tipped the obsequious man bef
 “*Au revoir, m’sieur, et bon voyage*,” said the waiter.
 
 ===Chinese===
-“我原以为我们抓住过她一回，”他若有所思地说；“他们本要在圣彼得保罗要塞（fortress of St. Peter and Paul）里鞭打她，是我拦下的。她当时很感激，我想，几乎像了个常人……可那阵子过去了。”
+
+「我原以为我们抓住过她一回，」他若有所思地说；「他们本要在圣彼得保罗要塞（fortress of St. Peter and Paul）里鞭打她，是我拦下的。她当时很感激，我想，几乎像了个常人……可那阵子过去了。」
 
 巴塞洛缪付了酒钱，还张扬地赏了面前这个奉承者。赏的时候他想起，据说缅希科夫是位百万富翁。
 
-“找您的零钱，先生，”缅希科夫一板一眼地说，递回几枚叮当作响的铜板和两张叠得紧紧的一百英镑钞票。他是“现钱现付”原则的信徒。巴塞洛缪漫不经心地把钱揣进兜里。
+「找您的零钱，先生，」缅希科夫一板一眼地说，递回几枚叮当作响的铜板和两张叠得紧紧的一百英镑钞票。他是「现钱现付」原则的信徒。巴塞洛缪漫不经心地把钱揣进兜里。
 
-“日安，”他朗声道。
+「日安，」他朗声道。
 
-“*Au revoir, m’sieur, et bon voyage*（回见，先生，一路顺风），”侍者说。
+「*Au revoir, m』sieur, et bon voyage*（回见，先生，一路顺风），」侍者说。
 
 ## VI / 六
 
@@ -2904,9 +3011,10 @@ Eden in sight—he pleaded for an Eve.
 The very thought of the freedom ahead overcame the depression her coldness laid upon him.
 
 ===Chinese===
+
 格拉茨女人是非常有人性的。可在巴塞洛缪眼里，她却像一件冰做的东西，无情无欲，不过是一个美丽女人，僵直地坐在一把直背椅里，用平静而质询的眼睛打量他。这是他同缅希科夫会面的次日晚上，两人都在她布卢姆斯伯里的寓所里。她的冷淡寒气袭人，扼杀了他言语的全部激情，他说出来的话磕磕绊绊，听上去既蹩脚又没有说服力。
 
-“可是为什么？”她问的只有这一句。他三次恳求似的停住口，指望得到鼓励，可她的回答始终是这一句。
+「可是为什么？」她问的只有这一句。他三次恳求似的停住口，指望得到鼓励，可她的回答始终是这一句。
 
 他语无伦次，说得狂乱。一边怕四义人，一边怕赤色分子，两头的恐惧都煎熬着他的神经。
 
@@ -2928,13 +3036,14 @@ He started up and flung away her hand. For a moment he stood over her, glowering
 He did not hear the door open softly, nor the footfall of the two men who entered.
 
 ===Chinese===
-“玛丽亚——你不明白吗？你把一生浪费在替这个男人卖命上——替这个刺客卖命上。你生来是为了爱，为了我！”他抓住她的手，她没有抽回，可他紧握的掌心毫无回应，那双好奇的、审视的眼睛也没有离开他的脸。
 
-“可是为什么？”她又问了一遍。“又怎么走法？我不爱你，我永远不会爱任何男人——你有你的工作，我有我的工作。有事业在，有你的誓言在。你的同志们——”
+「玛丽亚——你不明白吗？你把一生浪费在替这个男人卖命上——替这个刺客卖命上。你生来是为了爱，为了我！」他抓住她的手，她没有抽回，可他紧握的掌心毫无回应，那双好奇的、审视的眼睛也没有离开他的脸。
+
+「可是为什么？」她又问了一遍。「又怎么走法？我不爱你，我永远不会爱任何男人——你有你的工作，我有我的工作。有事业在，有你的誓言在。你的同志们——」
 
 他霍地跳起来，甩开她的手。一时间他俯身立在她面前，怒目逼视着她仰起的脸。
 
-“工作！——同志！”他磨着牙笑道，“你以为我还打算再拿我这条金贵的老命去冒险？”
+「工作！——同志！」他磨着牙笑道，「你以为我还打算再拿我这条金贵的老命去冒险？」
 
 他没听见门被轻轻推开，也没听见进来的那两个人的脚步。
 
@@ -2952,17 +3061,18 @@ He waved his hand carelessly, admitting and dismissing the possibility.
 “And for you,” he said savagely; he snatched up her hand again. “You’ve got to come—do you hear—you beautiful snow woman—you’ve got to come with me!”
 
 ===Chinese===
-“你疯了不算，还瞎了吗？”他残忍地说下去。“你没看见这一套完蛋了吗？四义人把我们所有人都攥在掌心里！他们就是这样拿捏我们的！”他轻蔑地打了个响指。“他们什么都知道——连要对埃斯科里亚尔亲王下手的事都知道！哈！这吓着你了吧——可这是真的，我说的每个字都是真的——他们知道。”
 
-“若是真的，”她缓缓地说，“那就是出了叛徒。”
+「你疯了不算，还瞎了吗？」他残忍地说下去。「你没看见这一套完蛋了吗？四义人把我们所有人都攥在掌心里！他们就是这样拿捏我们的！」他轻蔑地打了个响指。「他们什么都知道——连要对埃斯科里亚尔亲王下手的事都知道！哈！这吓着你了吧——可这是真的，我说的每个字都是真的——他们知道。」
+
+「若是真的，」她缓缓地说，「那就是出了叛徒。」
 
 他漫不经心地摆了摆手，既承认又撇开这种可能。
 
-“叛徒什么时候都有——只要出卖的报酬够好，”他从容地说；“不过有没有叛徒，伦敦对你我来说都热得待不住了。”
+「叛徒什么时候都有——只要出卖的报酬够好，」他从容地说；「不过有没有叛徒，伦敦对你我来说都热得待不住了。」
 
-“对你，”姑娘纠正道。
+「对你，」姑娘纠正道。
 
-“也对你，”他凶狠地说；他又一把攥住她的手。“你必须跟我走——听见没有——你这美丽的雪做的女人——你必须跟我一起走！”
+「也对你，」他凶狠地说；他又一把攥住她的手。「你必须跟我走——听见没有——你这美丽的雪做的女人——你必须跟我一起走！」
 
 ===Original===
 He drew her to him, but a hand grasped his arm, and he turned to meet the face of Starque, livid and puckered, and creased with silent anger.
@@ -2978,15 +3088,16 @@ He recovered himself quickly, and motioned to François, who turned and locked t
 Starque, breathing quickly, wiped the blood from his face with the back of his hand.
 
 ===Chinese===
+
 他把她往怀里拉，可一只手攥住了他的胳膊，他一回头，正对上斯塔克那张脸：铁青、抽搐，刻满无声的怒火。
 
 斯塔克防备着刀子，防备着手枪，却没防备那一记正中面门的拳头，打得他踉跄着撞到墙上。
 
 他很快稳住身子，朝弗朗索瓦示意，后者转身锁上了门。
 
-“离那扇门远点！”
+「离那扇门远点！」
 
-“且慢！”
+「且慢！」
 
 斯塔克喘着粗气，用手背抹去脸上的血。
 
@@ -3004,17 +3115,18 @@ Bartholomew had very little time to decide upon his course of action. He was una
 “You have betrayed us to the Four Just Men—but that we might never have known, for the Four have no servants to talk. But you sold us to the Embassy—and that was your undoing.”
 
 ===Chinese===
-“且慢，”他喉音浓重地说；“你走之前，有件事要了结。”
 
-“随时奉陪，地点任选，”英国人说。
+「且慢，」他喉音浓重地说；「你走之前，有件事要了结。」
 
-“不是为了那一拳，”斯塔克喘着说，“那不算什么；是核心委员会的事——叛徒！”
+「随时奉陪，地点任选，」英国人说。
+
+「不是为了那一拳，」斯塔克喘着说，「那不算什么；是核心委员会的事——叛徒！」
 
 他嘶出末一个字时，下巴猛地朝前一探。
 
 巴塞洛缪只有很短的时间决定行动方针。他手无寸铁；可他本能地知道不会开枪。他怕的是刀，于是一把抓住椅背。只要能同他们拉开距离，他也许能抢到门口，安然脱身。他咒骂自己愚蠢，竟迟迟没有发动那漂亮的一击——那一击本可干脆利索地把斯塔克送进官府。
 
-“你把我们出卖给了四义人——那件事我们本可能永远不知道，因为四义人没有多嘴的仆从。可你把我们卖给了大使馆——这就是你的败露。”
+「你把我们出卖给了四义人——那件事我们本可能永远不知道，因为四义人没有多嘴的仆从。可你把我们卖给了大使馆——这就是你的败露。」
 
 ===Original===
 He had recovered his calm.
@@ -3030,17 +3142,18 @@ The Englishman’s mouth went dry.
 “And the Council said with one voice. …” Starque paused to look at the Woman of Gratz. Imperturbable she stood with folded hands, neither approving nor dissenting. Momentarily Bartholomew’s eyes too sought her face—but he saw neither pity nor condemnation. It was the face of Fate, inexorable, unreasoning, inevitable.
 
 ===Chinese===
+
 他已恢复了镇定。
 
-“我们给你送去一个消息，告知我们要炸毁英格兰银行的意图。银行接到了警报——四义人报的。我们把刺杀‘格龙多维奇号’的打算告诉了你——舰长接到了大使馆的警报——你被两重定罪了。那样的企图从来就没打算实行过。它们是专为你一个人编出来的，而你就掉进了陷阱。”
+「我们给你送去一个消息，告知我们要炸毁英格兰银行的意图。银行接到了警报——四义人报的。我们把袭击『格龙多维奇号』的打算告诉了你——舰长接到了大使馆的警报——你被两重定罪了。那样的企图从来就没打算实行过。它们是专为你一个人编出来的，而你就掉进了陷阱。」
 
 巴塞洛缪把椅背攥得更紧。他模糊地意识到自己正与死亡照面，有一秒钟，一阵疯狂的恐慌攫住了他。
 
-“昨夜，”斯塔克不紧不慢地说，“委员会秘密开了会，你的名字从名单上念了过去。”
+「昨夜，」斯塔克不紧不慢地说，「委员会秘密开了会，你的名字从名单上念了过去。」
 
 英国人的嘴里发干。
 
-“委员会异口同声地说……”斯塔克顿住，看了看格拉茨女人。她不动声色地站着，双手交叠，既不赞成，也不反对。有一瞬，巴塞洛缪的眼睛也去寻她的脸——可他看到的既非怜悯，也非谴责。那是命运的脸，无情，无理，无可逃避。
+「委员会异口同声地说……」斯塔克顿住，看了看格拉茨女人。她不动声色地站着，双手交叠，既不赞成，也不反对。有一瞬，巴塞洛缪的眼睛也去寻她的脸——可他看到的既非怜悯，也非谴责。那是命运的脸，无情，无理，无可逃避。
 
 ===Original===
 “Death was the sentence,” said Starque in so soft a voice that the man facing him could scarcely hear him. “Death. …”
@@ -3054,15 +3167,16 @@ Again Starque looked at the woman.
 “It is the law,” he stammered, but she made no reply.
 
 ===Chinese===
-“判决是死刑，”斯塔克说，声音轻得对面的人几乎听不见。“死刑……”
+
+「判决是死刑，」斯塔克说，声音轻得对面的人几乎听不见。「死刑……」
 
 他手一扬，电光石火般掷出了刀子……
 
-“该死的……”受创的人呜咽着，无力的双手在胸口胡乱摸索……随即他双膝一软跪了下去，弗朗索瓦精准地补上一击……
+「该死的……」受创的人呜咽着，无力的双手在胸口胡乱摸索……随即他双膝一软跪了下去，弗朗索瓦精准地补上一击……
 
 斯塔克又看向那女人。
 
-“这是法律，”他讷讷地说，可她没有作答。
+「这是法律，」他讷讷地说，可她没有作答。
 
 ===Original===
 Only her eyes sought the huddled figure on the floor and her lips twitched.
@@ -3078,17 +3192,18 @@ He had peeped through the door.
 “A student—a chemist,” she replied in her calm, level tone.
 
 ===Chinese===
+
 只有她的眼睛寻向地上蜷缩的人影，她的嘴唇抽动了一下。
 
-“我们必须离开这儿，”斯塔克悄声道。
+「我们必须离开这儿，」斯塔克悄声道。
 
 他有些发抖，因为这于他是桩新营生。嫉妒的冲动和对自己人身安全的恐惧，促使他亲自担当了这桩在别的场合他会留给小角色去办的差事。
 
-“对面公寓住的是谁？”
+「对面公寓住的是谁？」
 
 他从门缝里窥探过。
 
-“一个学生——化学家，”她用平静匀净的语声答道。
+「一个学生——化学家，」她用平静匀净的语声答道。
 
 ===Original===
 Starque flushed, for her voice sounded almost strident coming after the whispered conference between his companion and himself.
@@ -3102,9 +3217,10 @@ That this was so he discovered, for the door suddenly jerked open, sending him s
 With the drawn blind, the room was in semidarkness, and the intruder, standing motionless in the doorway, could see nothing but the shadowy figures of the inmates.
 
 ===Chinese===
+
 斯塔克脸上一红，因为紧接在他与同伴的耳语之后，她的嗓音听上去几乎有些刺耳。
 
-“轻点，轻点，”他低声道。
+「轻点，轻点，」他低声道。
 
 他蹑手蹑脚地退回尸体躺着的地方，绕着它兜了一圈，拉下了百叶帘。他自己也说不清是什么本能让他这么做。随后他回到门边，轻轻转动把手，招呼其他人。他仿佛觉得把手自己在转，又仿佛另一边也有人在同时转动。
 
@@ -3124,15 +3240,16 @@ Starque found his voice.
 “I want Bartholomew, who came into this room half an hour ago,” replied the intruder.
 
 ===Chinese===
+
 他等候时又来了三个人，他急促地说了一种斯塔克听不懂的语言——斯塔克自己也算得上语言好手。他的一个同伴打开学生的房门，取出一样东西，交到门槛上望风的那人手里。
 
 随后那人独自走进屋来，随手掩上房门，却没有关严，因为他身后拖着一根像粗绳似的东西，门关不拢了。
 
 斯塔克找回了自己的声音。
 
-“你要什么？”他平静地问。
+「你要什么？」他平静地问。
 
-“我要巴塞洛缪，半小时前进了这个房间的那个人，”闯入者答道。
+「我要巴塞洛缪，半小时前进了这个房间的那个人，」闯入者答道。
 
 ===Original===
 “He has left,” said Starque, and in the darkness he felt at his feet for the dead man—he needed the knife.
@@ -3146,15 +3263,16 @@ Starque found his voice.
 The exquisite agony of the shock that met them paralysed them for the moment. The sprayed threads of the “live” wire the man held before him like a shield jerked the knife from Starque’s hands, and he heard François groan as he fell.
 
 ===Chinese===
-“他走了，”斯塔克说，同时在黑暗中朝脚边摸索死人——他需要那把刀。
 
-“那是谎话，”陌生人冷冷地说；“他没有走，你鲁道夫·斯塔克（Rudolph Starque）没有走，格拉茨女人没有走，凶手弗朗索瓦也没有走。”
+「他走了，」斯塔克说，同时在黑暗中朝脚边摸索死人——他需要那把刀。
 
-“先生知道得太多了，”斯塔克不动声色地说，猛地前扑，抡刀便砍。
+「那是谎话，」陌生人冷冷地说；「他没有走，你鲁道夫·斯塔克（Rudolph Starque）没有走，格拉茨女人没有走，凶手弗朗索瓦也没有走。」
 
-“别过来，”陌生人警告道；说时迟那时快，斯塔克和一声不吭的弗朗索瓦双双扑上，出手……
+「先生知道得太多了，」斯塔克不动声色地说，猛地前扑，抡刀便砍。
 
-电流回击的那阵妙极的剧痛，霎时把他们麻痹在地。那人像举盾牌一样举在身前的那束喷着火花的“火线”，把刀从斯塔克手里震飞了，他又听见弗朗索瓦倒地时的呻吟。
+「别过来，」陌生人警告道；说时迟那时快，斯塔克和一声不吭的弗朗索瓦双双扑上，出手……
+
+电流回击的那阵妙极的剧痛，霎时把他们麻痹在地。那人像举盾牌一样举在身前的那束喷着火花的「火线」，把刀从斯塔克手里震飞了，他又听见弗朗索瓦倒地时的呻吟。
 
 ===Original===
 “You are foolish,” said the voice again, “and you, madame, do not move, I beg—tell me what has become of Bartholomew.”
@@ -3172,19 +3290,20 @@ He made no reply, and she heard the soft rustle of his fingers on the wall.
 “You are seeking the light—as we all seek it,” she said, unmoved, and she switched on the light.
 
 ===Chinese===
-“你们真蠢，”那声音又响起来，“还有您，夫人，请千万别动——告诉我，巴塞洛缪怎么样了。”
+
+「你们真蠢，」那声音又响起来，「还有您，夫人，请千万别动——告诉我，巴塞洛缪怎么样了。」
 
 一阵沉默，然后：
 
-“他死了，”格拉茨女人说。
+「他死了，」格拉茨女人说。
 
 她听见那人移动。
 
-“他是个叛徒——所以我们杀了他，”她相当平静地继续道。“你要怎么样——你，一个自封的法官？”
+「他是个叛徒——所以我们杀了他，」她相当平静地继续道。「你要怎么样——你，一个自封的法官？」
 
 他没有作答，她听见他的手指在墙上轻轻擦过的窸窣声。
 
-“你在寻找光——我们都在寻找光，”她说，不为所动，随即打开了灯。
+「你在寻找光——我们都在寻找光，」她说，不为所动，随即打开了灯。
 
 ===Original===
 He saw her standing near the body of the man she had lured to his death, scornful, defiant, and strangely aloof from the sordidness of the tragedy she had all but instigated.
@@ -3196,13 +3315,14 @@ She stared at him insolently, uncaring, but before the mastery of his eyes, she 
 It seemed the other actors in the drama were so inconsiderate as to be unworthy of notice. The dead man in his grotesque posture, the unconscious murderer at his feet, and Starque, dazed and stunned, crouching by the wall.
 
 ===Chinese===
+
 他看见她站在她诱来送死的那个男人的尸体旁，轻蔑，倔强，又奇异地超然于这幕她几乎一手促成的卑污悲剧之外。
 
 她看见一个三十五岁、皮肤晒成古铜色的男人，眼睛深邃凝重，额头宽阔，蓄一撮修剪齐整的尖须。一个伟岸的男人，挺拔的身躯每一根线条里都是力量，脸上每一处轮廓里都是力量。
 
 她无礼地、满不在乎地瞪着他，可在他目光的威压之下，她垂下了眼帘。
 
-这出戏里的其他角色仿佛都简慢得不值一顾：怪诞地蜷曲着的死人，他脚边昏死的凶手，还有瘫在墙根、神志昏沉的斯塔克。
+这出戏里的其他角色仿佛都微不足道得不值一顾：怪诞地蜷曲着的死人，他脚边昏死的凶手，还有瘫在墙根、神志昏沉的斯塔克。
 
 ===Original===
 “Here is the light you want,” she went on, “not so easily do we of the Red Hundred illuminate the gloom of despair and oppression—”
@@ -3216,15 +3336,16 @@ He chose his words nicely.
 “Yet men—such men as these,” he indicated Starque, “think only of the Princess Beautiful—not the lady of the Inspiring Platitudes; not the frail, heroic Patriot of the Flaming Words, but the warm flesh and blood woman, lovable and adorable.”
 
 ===Chinese===
-“这就是你要的光，”她继续说，“我们红色百人团照亮绝望与压迫的黑暗，可没有那么容易——”
 
-“省下你的演讲吧，”曼弗雷德冷冷地说，他话音里的轻蔑像鞭子一样抽在她身上。她的脸上头一次泛起颜色，眼睛里燃起怒火。
+「这就是你要的光，」她继续说，「我们红色百人团照亮绝望与压迫的黑暗，可没有那么容易——」
 
-“你的谋士们很糟，”曼弗雷德继续说，“你，开口闭口暴君、腐朽王权的人——你算什么？不过是一个靠奉承过活的傀儡。被人看作一个阴谋家——一个科黛（Corday），是你的痴念。人家欢呼你是革命公主（Princess Revolutionary）时，你的虚荣心得到了满足——比人家赞你是美丽公主（Princess Beautiful）还要满足。”
+「省下你的演讲吧，」曼弗雷德冷冷地说，他话音里的轻蔑像鞭子一样抽在她身上。她的脸上头一次泛起颜色，眼睛里燃起怒火。
+
+「你的谋士们很糟，」曼弗雷德继续说，「你，开口闭口暴君、腐朽王权的人——你算什么？不过是一个靠奉承过活的傀儡。被人看作一个阴谋家——一个科黛（Corday），是你的痴念。人家欢呼你是革命公主（Princess Revolutionary）时，你的虚荣心得到了满足——比人家赞你是美丽公主（Princess Beautiful）还要满足。」
 
 他遣词极见分寸。
 
-“然而男人们——比如这样的男人，”他指了指斯塔克，“心里想的只有美丽公主——不是那位高谈阔论的夫人；不是那位言辞火热的脆弱的爱国志士，而是那个有血有肉、温暖的女人，可爱的、讨人疼的女人。”
+「然而男人们——比如这样的男人，」他指了指斯塔克，「心里想的只有美丽公主——不是那位高谈阔论的夫人；不是那位言辞火热的脆弱的爱国志士，而是那个有血有肉、温暖的女人，可爱的、讨人疼的女人。」
 
 ===Original===
 He spoke in German, and there were finer shades of meaning in his speech than can be exactly or literally translated. He spoke of a purpose, evenly and without emotion. He intended to wound, and wound deeply, and he knew he had succeeded.
@@ -3238,15 +3359,16 @@ He bowed.
 “That is as it may be,” he said calmly; “for the moment you are powerless, if I willed it you would be powerless forever—for the moment it is my wish that you should go.”
 
 ===Chinese===
-他用德语讲，话里那些精微的分寸，不是逐字对译所能传达的。他讲一个目的，语调匀净，不动感情。他存心伤人，往深里伤，而他知道他已经做到了。
+
+他用德语讲，话里那些精微的分寸，不是逐字对译所能传达的。他是有意这样说的，语调匀净，不动感情。他存心伤人，往深里伤，而他知道他已经做到了。
 
 他看见她胸口急促地起伏，竭力想恢复自持；也看见她唇上的血——被尖锐的白牙咬出来的。
 
-“我会再认出你的，”她说，激情之烈使她的声音发颤。“我会找你，也会找到你；无论是革命公主还是美丽公主来给你降下惩罚，请相信，我会下手极重。”
+「我会再认出你的，」她说，激情之烈使她的声音发颤。「我会找你，也会找到你；无论是革命公主还是美丽公主来给你降下惩罚，请相信，我会下手极重。」
 
 他鞠了一躬。
 
-“那要看将来了，”他平静地说；“此刻你无能为力；我若愿意，你可以永远无能为力——眼下我的意愿是：你走吧。”
+「那要看将来了，」他平静地说；「此刻你无能为力；我若愿意，你可以永远无能为力——眼下我的意愿是：你走吧。」
 
 ===Original===
 He stepped aside and opened the door.
@@ -3264,19 +3386,20 @@ White with passion, she turned on him.
 “You!—threaten me! a brave man indeed to threaten a woman!”
 
 ===Chinese===
+
 他侧身让开，拉开门。
 
 他眼睛里的磁力引着她往前走。
 
-“那是你的路，”她迟疑时他说。她身不由己；这份屈辱令人发狂。
+「那是你的路，」她迟疑时他说。她身不由己；这份屈辱令人发狂。
 
-“我的朋友们——”她立在门槛上迟疑时开了口。
+「我的朋友们——」她立在门槛上迟疑时开了口。
 
-“你的朋友们会迎来终有一天等着你的命运，”他平静地说。
+「你的朋友们会迎来终有一天等着你的命运，」他平静地说。
 
 她气得脸色煞白，猛地冲他转过身。
 
-“你！——威胁我！威胁一个女人，好一位勇士！”
+「你！——威胁我！威胁一个女人，好一位勇士！」
 
 ===Original===
 She could have bitten her tongue at the slip she made. She as a woman had appealed to him as a man! This was the greatest humiliation of all.
@@ -3290,13 +3413,14 @@ She was scarcely a foot from him, and she turned and faced him, her lips parted 
 Then she turned quickly and disappeared through the door, and Manfred waited until her footsteps had died away before he stooped to the half-conscious Starque and jerked him to his feet.
 
 ===Chinese===
+
 话一出口她恨不得咬掉自己的舌头。她作为女人，竟向他作为男人发出了呼吁！这是所有屈辱里最大的一份。
 
-“那是你的路，”他又说了一遍，客气而不容分说。
+「那是你的路，」他又说了一遍，客气而不容分说。
 
-她离他不到一尺，她转过身来面对他，双唇微启，眼睛里燃着黑色的仇恨魔鬼。
+她离他不到一尺，她转过身来面对他，双唇微启，眼底燃着漆黑的仇恨魔火。
 
-“总有一天——总有一天，”她喘着气说，“我要还给你！”
+「总有一天——总有一天，」她喘着气说，「我要还给你！」
 
 随后她迅速转身，消失在门外。曼弗雷德直等到她的脚步声远去，才俯身抓起半昏迷的斯塔克，把他猛地拽了起来。
 
@@ -3376,17 +3500,18 @@ Thus, the *Times*—
 “One unusual feature of the case is understood to be contained in a letter found in the room accepting, on behalf of an organization known as the Four Just Men, full responsibility for the killing of the two foreigners, and another, writes a correspondent, is the extraordinary structural damage to the room itself. The tenant, the Countess Slienvitch, had not, up to a late hour last night, been traced.”
 
 ===Chinese===
-“昨日下午一时刚过，根据获得的线报，刑事侦缉部的法尔茅斯警司在侦缉警士博伊尔与劳利的陪同下，进入卡尔比公寓69号——宅中住户为斯利恩维奇伯爵夫人，一位经济独立的俄国年轻女士。地板上躺着三具男尸，其后经查明身份为——
 
-“劳德·巴塞洛缪，三十三岁，曾在库恩多普骑步枪队服役；
+「昨日下午一时刚过，根据获得的线报，刑事侦缉部的法尔茅斯警司在侦缉警士博伊尔与劳利的陪同下，进入卡尔比公寓69号——宅中住户为斯利恩维奇伯爵夫人，一位经济独立的俄国年轻女士。地板上躺着三具男尸，其后经查明身份为——
 
-“鲁道夫·斯塔克，四十岁，据信为奥地利人，知名革命宣传家；
+『劳德·巴塞洛缪，三十三岁，曾在库恩多普骑步枪队服役；
 
-“亨利·德莱耶·弗朗索瓦，三十六岁，法国人，据信亦从事宣传活动。
+『鲁道夫·斯塔克，四十岁，据信为奥地利人，知名革命宣传家；
 
-“巴塞洛缪一案的死因似乎显而易见，但另外两人尚存疑问。警方态度严守缄默，将等验尸之后再作任何声明。
+『亨利·德莱耶·弗朗索瓦，三十六岁，法国人，据信亦从事宣传活动。
 
-“据悉，本案一处不寻常之点，是在房中发现的一封信，信中代表一个名为『四义人』的组织，对杀害两名外国人之事承担全部责任；另据一位记者来讯，本案还有一桩异象，即房间本身遭受了非同寻常的结构性损毁。住户斯利恩维奇伯爵夫人直至昨夜深夜仍未寻获行踪。”
+『巴塞洛缪一案的死因似乎显而易见，但另外两人尚存疑问。警方态度严守缄默，将等验尸之后再作任何声明。
+
+『据悉，本案一处不寻常之点，是在房中发现的一封信，信中代表一个名为『四义人』的组织，对杀害两名外国人之事承担全部责任；另据一位记者来讯，本案还有一桩异象，即房间本身遭受了非同寻常的结构性损毁。住户斯利恩维奇伯爵夫人直至昨夜深夜仍未寻获行踪。」
 
 ===Original===
 Superintendent Falmouth, standing in the centre of the room, from which most traces of the tragedy had been removed, was mainly concerned with the “structural damage” that the *Times* so lightly passed over.
@@ -3550,6 +3675,7 @@ He looked up at the detective in perplexity, then a light broke upon him and he 
 “The Government,” said Falmouth in his best official manner, smoothing the nap of his hat the while—“the Government regard the circumstances as unusual, but they have accepted the situation with great philosophy.”
 
 ===Chinese===
+
 「我要是你，」法尔茅斯平静地说，「就不会去纠缠杰森；你知道他是什么人，也知道他以什么身份为政府效力。跟我来吧。」
 
 对查尔斯一路上提出的种种问题，他一概不答，直到两人穿过卡尔比公寓那气派的门廊，一部电梯把他们送到那套公寓门前。
@@ -3565,8 +3691,6 @@ He looked up at the detective in perplexity, then a light broke upon him and he 
 「好家伙，我——」他说，接着又轻声补了一句——「可是政府对此怎么说？」
 
 「政府嘛，」法尔茅斯以他最地道的官腔说道，一边捋平帽子的绒面——「政府认为事出非常，但已以极豁达的态度接受了这一局面。」
-
----
 
 ===Original===
 That night Mr. Long (or Jessen) reappeared at the Guild as though nothing whatever had happened, and addressed his audience for half an hour on the subject of “Do burglars make good caretakers?”
@@ -3794,6 +3918,7 @@ It was M. Menshikoff, who had come in with the commissioner, who answered.
 “Antonio Selleni, an anarchist of Milan,” he reported.
 
 ===Chinese===
+
 侦探倒抽一口气。
 
 「那看在老天爷份上，这一位又是谁？」
@@ -3801,8 +3926,6 @@ It was M. Menshikoff, who had come in with the commissioner, who answered.
 答话的是随总监一同进来的缅希科夫先生。
 
 「安东尼奥·塞莱尼，米兰的无政府主义者，」他报告道。
-
----
 
 ===Original===
 Carlos Ferdinand Bourbon, Prince of the Escorial, Duke of Buda-Gratz, and heir to three thrones, was married, and his many august cousins scattered throughout Europe had a sense of heartfelt relief.
@@ -3844,7 +3967,8 @@ The chancellor had heard—indeed, he had heard three or four times—but he was
 “Three, so far as I can gather,” corrected the imperial storyteller. “Well, it would appear that this leader, in quite a logical calm, matter-of-fact way, suggested that the prince should leave quietly; that his motorcar was at the stage door, that a saloon had been reserved at Charing Cross, a cabin at Dover, and a special train at Calais.”
 
 ===Chinese===
-「……照殿下自己的说法，他正安安静静坐在包厢里，那意大利人走了进来。他看见对方手里的刀，半站起来要同闯入者搏斗。忽然间，不知从哪儿具体冒出来三个人，转眼便把刺客按倒在地，捆住堵嘴。你以为咱们这位卡洛斯·费迪南德会大喊大叫吧？才不呢！他坐得纹丝不动，一份心思分作三处：看戏，看那个被按倒的人，再看这支神秘救援队领头的那位。」
+
+「……照殿下自己的说法，他正安安静静坐在包厢里，那意大利人走了进来。他看见对方手里的刀，半站起来要同闯入者搏斗。忽然间，不知从哪儿凭空冒出来三个人，转眼便把刺客按倒在地，捆住堵嘴。你以为咱们这位卡洛斯·费迪南德会大喊大叫吧？才不呢！他坐得纹丝不动，一份心思分作三处：看戏，看那个被按倒的人，再看这支神秘救援队领头的那位。」
 
 「四义人！」宰相插话道。
 
@@ -4386,6 +4510,7 @@ He looked at it, nodded, and slipped it into his pocket.
 And the man Jessen, sometime headsman to the Supreme Council, and latterly public executioner of England, walked out, no man barring his exit.
 
 ===Chinese===
+
 他看了看，点点头，把它揣进口袋。
 
 「别了。」他说着转身走向敞开的大门。
@@ -4393,8 +4518,6 @@ And the man Jessen, sometime headsman to the Supreme Council, and latterly publi
 「看在上帝份上！」格拉茨女人颤声道，「平静地去吧，小神父。」
 
 于是杰森——这位昔日的最高议会刽子手、如今的英格兰公共行刑人——扬长而出，无人敢拦他的去路。
-
----
 
 ===Original===
 The power of the Red Hundred was broken. This much Falmouth knew. He kept an ever-vigilant band of men on duty at the great termini of London, and to these were attached the members of a dozen secret police forces of Europe. Day by day, there was the same report to make. Such and such a man, whose very presence in London had been unsuspected, had left via Harwich. So-and-so, surprisingly sprung from nowhere, had gone by the eleven o’clock train from Victoria; by the Hull and Stockholm route twenty had gone in one day, and there were others who made Liverpool, Glasgow, and Newcastle their port of embarkation.
@@ -4568,13 +4691,14 @@ Gonsalez had left that morning for Paris, Poiccart went by the afternoon train, 
 The strain of the fight had told on them, all three. Financially, the cost of the war had been heavy, but that strain they could stand better than any other, for had they not the fortune of—Courlander; in case of need they knew their man.
 
 ===Chinese===
+
 曼弗雷德
 
 曼弗雷德独自坐在刘易舍姆的宅子里——替他看宅的老太太只当他是「一位搞音乐的外国绅士」——罩灯的光线幽暗柔和，他一脸倦容。手边的桌上摊着一本书，他身旁的矮凳上摆着一套银质咖啡具和一只空咖啡杯。他感到一阵战后的虚脱。这个奇特的人给自己派定了一件永无止境的任务。摧毁红色百人团的力量，只是一场战斗的终结，而这终结又为下一场战斗扫清了场地——只是他的肉体已经疲惫了。
 
-冈萨雷斯那天早晨已动身去巴黎，普瓦卡尔乘午后的火车走了，明天他也将与他们会合。
+冈萨雷斯那天早晨已动身去巴黎，普瓦卡乘午后的火车走了，明天他也将与他们会合。
 
-战斗的紧张在三个人身上都留下了印痕。财政上，这场战争的耗费颇为沉重，但这种压力他们比谁都扛得住，因为他们不是握有——库尔兰的家财么；真到急需之时，他们知道该找谁。
+战斗的紧张在三个人身上都留下了印痕。财政上，这场战争的耗费颇为沉重，但这种压力他们比谁都扛得住，因为他们不是握有——考特兰德的家财么；真到急需之时，他们知道该找谁。
 
 ===Original===
 All the world had been searched before they—the first Four—had come together—Manfred, Gonsalez, Poiccart, and the man who slept eternally in the flower-grown grave at Bordeaux. As men taking the oaths of priesthood they lived down the passions and frets of life. Each man was an open book to the other, speaking his most secret thought in the faith of sympathy, one dominating thought controlling them all.
@@ -4584,7 +4708,8 @@ They had made the name of the Four Just Men famous or infamous (according to you
 There was no gradation of punishment: a warning, a second warning—then death.
 
 ===Chinese===
-他们——最初的四人——走到一起之前，找遍了整个世界：曼弗雷德、冈萨雷斯、普瓦卡尔，还有那位长眠在波尔多花冢之中的人。他们如同立下神职誓愿的僧侣，磨平了生命中的种种欲念与烦忧。彼此之间人人都是一本摊开的书，凭着心心相印的信任道出最隐秘的念头，而一个共同的信念统摄着他们所有人。
+
+他们——最初的四人——走到一起之前，找遍了整个世界：曼弗雷德、冈萨雷斯、普瓦卡，还有那位长眠在波尔多花冢之中的人。他们如同立下神职誓愿的僧侣，磨平了生命中的种种欲念与烦忧。彼此之间人人都是一本摊开的书，凭着心心相印的信任道出最隐秘的念头，而一个共同的信念统摄着他们所有人。
 
 他们使「四义人」之名响彻整个文明世界——是流芳还是遗臭，全看你从哪个立场衡量。他们作为一股新力量进入了公众生活与私人生活。有那么一些人，逍遥于法律之外，坑害自己的同类；有人形的恶鬼，靠啃食无辜无助者的血肉与灵魂养肥自己；有大亨巨擘，时而在需要时搬出法律助威，时而又视情势把法律一脚踢开。这些人都得听命于一种新的法律、一座新的法庭。世上已经长出了无法矫正的体制、无从惩处的公司；有人受到精心起草的法律条文的庇护，也有人把世人的容忍限度拿捏得分毫不差。以正义之名，这几个人出手迅疾、冷静、无情。大骗子、皮条客、教唆伪证者、贿赂陪审团者——一律处死。
 
@@ -5074,9 +5199,10 @@ It was the *Megaphone* that shone splendidly amidst its journalistic fellows, wi
 It was the *Megaphone* that fed the fires of public interest, and was mainly responsible for the huge crowds that gathered outside Greenwich Police Court, and overflowed in dense masses to the foot of Blackheath Hill, whilst Manfred underwent his preliminary inquiries.
 
 ===Chinese===
+
 没有忙乱，没有奔突；那情形活脱是现代战舰上「各就战斗岗位」号令响过之后的一幕。离发稿还有两个钟头，时间绰绰有余，用不着扬鞭催赶。
 
-随后，随着时钟的指针无情地向前赶，一辆接一辆出租车飞驰到报社大楼前，卸下一个机警的年轻人，个个简直是跳着进楼的。再后来，排字工紧张地守在莱诺铸排机的键盘前，查尔斯·加勒特也到了，捏着一截铅笔头和一令薄薄的稿纸，干得有声有色。
+随后，随着时钟的指针无情地向前赶，一辆接一辆出租车飞驰到报社大楼前，卸下一个个机警的年轻人，个个简直是跳着进楼的。再后来，排字工紧张地守在莱诺铸排机的键盘前，查尔斯·加勒特也到了，捏着一截铅笔头和一令薄薄的稿纸，干得有声有色。
 
 在同行当中大放异彩的，正是《扩音器报》——它的版面「喧闹扎眼，赛过赌注登记人马甲上的格子绸」，这话我引自《墨丘利报》新闻主编那句淬了毒的评语。
 
@@ -5390,7 +5516,8 @@ The warders in personal attendance on him were changed daily, he never had the s
 “So I might have,” said the thoughtful Manfred.
 
 ===Chinese===
-贴身看守他的狱卒每天一换，同一人从未看守过他两回——直到典狱长看出此法的破绽：它会让一个他仅仅面熟、操守未知的狱卒，与囚犯朝夕贴近。这重危险尤其来自新调来旺兹沃思充实力的那些警官；典狱长索性走向另一极端，选了两名在狱政上熬到白发、深可信任的人，充任常驻的看护。
+
+贴身看守他的狱卒每天一换，同一人从未看守过他两回——直到典狱长看出此法的破绽：它会让一个他仅仅面熟、操守未知的狱卒，与囚犯朝夕贴近。这重危险尤其来自新调来旺兹沃思充实警力的那些警官；典狱长索性走向另一极端，选了两名在狱政上熬到白发、深可信任的人，充任常驻的看护。
 
 「报纸您往后看不成啦。」一天早晨典狱长说。「上头来了命令——这一两天《扩音器报》的『私事栏』里有几条启事，看着形迹可疑。」
 
@@ -5536,11 +5663,12 @@ The governor seemed vexed.
 “When the newspapers start the ‘mad’ theory again,” said the exasperated prison official, “I shall feel most inclined to break the regulations and write a letter in support of the speculation.”
 
 ===Chinese===
+
 「我无辩可护，」曼弗雷德说，「所以也无辩可备。」
 
 典狱长似乎动了气。
 
-「性命对你还不够甜美——甜美得不值得你费把力气保住它吗？」他粗声粗气地问，「还是你打算束手就把他交出去？」
+「性命对你还不够甜美——甜美得不值得你费把力气保住它吗？」他粗声粗气地问，「还是你打算束手就把它交出去？」
 
 「我会脱身，」曼弗雷德又说了一遍；「我把不设法自救的道理翻来覆去讲给你听，你还没听腻吗？」
 
@@ -5552,9 +5680,10 @@ The governor seemed vexed.
 The next day the books arrived. The mysteries of the Ituri Forest remained mysteries, but *Three Months in Morocco* (big print, wide margins, 12s. 6d.) he read with avidity from cover to cover, notwithstanding the fact that the reviewers to a man condemned it as being the dullest book of the season. Which was an unkindly reflection upon the literary merits of its author, Leon Gonsalez, who had worked early and late to prepare the book for the press, writing far into the night, whilst Poiccart, sitting at the other side of the table, corrected the damp proofs as they came from the printer.
 
 ===Chinese===
+
 「写吧，」曼弗雷德欣然说，「再告诉他们，我手脚并用绕着囚室爬，见着探监的就咬人家的腿。」
 
-第二天，书送到了。《穿越伊图里森林》的种种谜团依旧成谜，可那本《摩洛哥三月记》（大号字，宽天头地脚，定价十二先令六便士）他却从头到尾读得津津有味——尽管书评家众口一词，都骂它是本季度最乏味的一本书。这对该书作者莱昂·冈萨雷斯的文学造诣实在是刻薄的贬损——为赶这本书付印，他起早贪黑，一直写到深夜；普瓦卡尔则坐在桌子另一头，把印刷厂送来的湿校样一份一份校对出来。
+第二天，书送到了。《穿越伊图里森林》的种种谜团依旧成谜，可那本《摩洛哥三月记》（大号字，宽天头地脚，定价十二先令六便士）他却从头到尾读得津津有味——尽管书评家众口一词，都骂它是本季度最乏味的一本书。这对该书作者莱昂·冈萨雷斯的文学造诣实在是刻薄的贬损——为赶这本书付印，他起早贪黑，一直写到深夜；普瓦卡则坐在桌子另一头，把印刷厂送来的湿校样一份一份校对出来。
 
 ## XIII / 十三
 
@@ -6404,13 +6533,14 @@ He flung out his hand toward the judge.
 He sat down.
 
 ===Chinese===
+
 这一番话，他自始至终是对着法官说的。
 
 「指望一个文明国家倒退回那种隔罪一死的蛮荒时代，无异于痴人说梦；我也断不至于侮辱诸位的智慧，否认自己曾倡议过重回那些坏日子。可是世间滋生出了一种伪善的人道主义，其鼓吹者看来是失了分寸感，把对痛苦的恐惧供奉成了宗教；他们忘了理性时代尚未到来，忘了那些除了人形之外浑身兽性的人，同牲畜一样听管教戒惩的号令，也一样盲目怕死——凡威胁到其安逸或性命的手段，他们俱都受教。」
 
 他朝法官猛地一挥手。
 
-「您，法官大人，」他朗声道，「您下令鞭笞一个把同胞打得半死的畜生，能不惹来一班善男信女咩咩叫的怒火么？他们把什么都置于肉体痛苦之先——荣誉、爱国、公义！您为一桩酷虐的谋杀判下死刑，能没有一千个我们这个时代尖叫的产物像蚂蚁般奔来窜去、竭力营救么？能没有一片怜悯的合唱么——对遭他凶性蹂躏得血肉模糊的受害者，这怜悯可曾激动过半分！『杀人，蓄意的、豺狼也似的杀人，』他们骨子里的意思是，『出自上帝之手；而依法处死，却是谋杀。』正因如此，我不指望四义人所行的手段得到什么同情。我们代表了一种法律——我们雷厉风行地执行。说我们行凶杀人，悉听尊便。依英格兰法律的精神与条文，我们确是谋杀了。我承认对我的定罪是公正的。我无意文饰我罪行的情状。然而，这桩我在诸位面前无从自辩之举，我自能向自己交代。」
+「您，法官大人，」他朗声道，「您下令鞭笞一个把同胞打得半死的畜生，能不惹来一班善男信女咩咩叫的怒火么？他们为了免受皮肉之苦，可以把什么都抛在脑后——荣誉、爱国、公义！您为一桩酷虐的谋杀判下死刑，能没有一千个我们这个时代尖叫的产物像蚂蚁般奔来窜去、竭力营救么？能没有一片怜悯的合唱么——对遭他凶性蹂躏得血肉模糊的受害者，这怜悯可曾激动过半分！『杀人，蓄意的、豺狼也似的杀人，』他们骨子里的意思是，『出自上帝之手；而依法处死，却是谋杀。』正因如此，我不指望四义人所行的手段得到什么同情。我们代表了一种法律——我们雷厉风行地执行。说我们行凶杀人，悉听尊便。依英格兰法律的精神与条文，我们确是谋杀了。我承认对我的定罪是公正的。我无意文饰我罪行的情状。然而，这桩我在诸位面前无从自辩之举，我自能向自己交代。」
 
 他坐下了。
 
@@ -6531,7 +6661,8 @@ He sat thinking.
 “No, no, no,” said Manfred hastily, “there must be no interview﻿—at any rate here.”
 
 ===Chinese===
-「那位夫人？」曼弗雷德这回是真地愕然了。
+
+「那位夫人？」曼弗雷德这回是真的愕然了。
 
 「是啊，就是日日守在这监狱外头的那个女人；一身黑衣，我的看守长告诉我，她美得出奇。」
 
@@ -6655,9 +6786,8 @@ Manfred nodded, and as he stepped into the train he said:
 He woke with the chief warder’s hand on his arm and stepped out on to the platform as the day was breaking. His quick eye searched the advertisement boards on the station. He would have done this ordinarily, because they would tell him where he was, supposing for some reason the authorities had wished to keep his destination a secret from him. But he had a particular interest in advertising just then. The station was smothered with the bills of a travelling cheap jack﻿—an unusual class of advertisement for the austere notice boards of a railway station. Huge flaming posters that said “Everything is Right,” and in smaller type underneath “Up to-date.” Little bills that said, “Write to your cousin in London﻿ ﻿… and tell her that Gipsy Jack’s bargain,” etc. “Go by the book!” said another. Marching down the stairs he observed opposite the station yet further evidence of this extravagant cheap jack’s caprice, for there were big illuminated signs in evidence, all to the same effect. In the shuttered darkness of the cab, Manfred smiled broadly. There was really no limit to the ingenuity of Leon Gonsalez. Next morning when the governor of Chelmsford Gaol visited him, Manfred expressed his intention of writing a letter to his cousin﻿—in London.
 
 ===Chinese===
-天破晓时，看守长一双手搭上他的胳膊，把他唤醒，他走下车来，站上站台。他那双锐利的眼睛在车站的广告牌上逡巡。换了平常他也会这么做，因为万一当局出于某种缘故想对他保密目的地，广告牌自会告诉他身在何处。可这会儿他对广告自有一番特别的兴味。整个车站叫一个流动杂货郎的招贴糊了个满满当当——铁路车站那素来严肃的告示牌上，出现这类广告可不同寻常。巨大的火红招贴上写着「一切皆好」，底下小一号的字是「最新式样」。小招贴写着：「写信给您在伦敦的表妹……告诉她吉卜赛杰克的便宜货色」，云云。另一张写着「照书本行事！」走下台阶时，他看见车站正对面还有这位铺张的杂货郎任性而为的进一步证据：一排大号的电灯招牌，说的全是同一套话。马车的窗帘遮得严严实实，车厢里一片昏暗，曼弗雷德咧开嘴笑了。莱昂·冈萨雷斯的花样，当真没有穷尽。第二天早晨，切姆斯福德监狱的典狱长前来探视，曼弗雷德表示要写一封信——给他伦敦的一位表妹。
 
----
+天破晓时，看守长一双手搭上他的胳膊，把他唤醒，他走下车来，站上站台。他那双锐利的眼睛在车站的广告牌上逡巡。换了平常他也会这么做，因为万一当局出于某种缘故想对他保密目的地，广告牌自会告诉他身在何处。可这会儿他对广告自有一番特别的兴味。整个车站叫一个流动杂货郎的招贴糊了个满满当当——铁路车站那素来严肃的告示牌上，出现这类广告可不同寻常。巨大的火红招贴上写着「一切皆好」，底下小一号的字是「最新式样」。小招贴写着：「写信给您在伦敦的表妹……告诉她吉卜赛杰克的便宜货色」，云云。另一张写着「照书本行事！」走下台阶时，他看见车站正对面还有这位铺张的杂货郎任性而为的进一步证据：一排大号的电灯招牌，说的全是同一套话。马车的窗帘遮得严严实实，车厢里一片昏暗，曼弗雷德咧开嘴笑了。莱昂·冈萨雷斯的花样，当真没有穷尽。第二天早晨，切姆斯福德监狱的典狱长前来探视，曼弗雷德表示要写一封信——给他伦敦的一位表妹。
 
 ===Original===
 “Did you see him?” asked Poiccart.
@@ -6739,6 +6869,7 @@ The detached house facing the prison was fortunately for sale, and the agent who
 “ ‘Go to the devil!’ he says; they were his exact words, ‘Go to the devil.’ I was that upset that I walked straight away from the door﻿—he didn’t even ask me in﻿—an’ just as I got to the bottom of the front garden, he shouts, ‘What do you want him reprieved for﻿—hasn’t he left you a pot of money’?”
 
 ===Chinese===
+
 「那两家赫克福德，早晚得砸锅。」彼得·斯威尼先生在自家人中间发表见解。他住着科尔切斯特路上那栋装点花哨的别墅「信仰之家」。顺带说一句，在他孕育出「理性信仰会」这一伟业之前，这宅子原有个更气派的名号，叫「宫殿庐」。
 
 「他们半点做生意的本事没有，还有点贪恋杯中之物。」身为一个新教门的大祭司，彼得的谈吐既不纯洁也不雅驯。「而且连猪都懂的起码礼数都没有。」他没头没尾地补了一句。「今天我把请愿书送到那儿去，」彼得越说越有气，「开门的那个家伙！哎哟，瞧那副德行！一看就是熬了个通宵，眼睛通红，脸色煞白，抖得跟筛糠似的。」
@@ -6749,7 +6880,7 @@ The detached house facing the prison was fortunately for sale, and the agent who
 
 「『为那个可怜人请愿的书啊，他这会儿正躺在切姆斯福德，』我说，『判了死刑——这可是合法的谋杀，』我说。
 
-「『见鬼去吧！』他说；一字不差，就是『见鬼去吧』。我气得掉头就走——连门都没让我进——刚走到前花园尽头，他又喊：『你给他请什么缓刑——他不是给你留了一大票钱吗？』
+「『见鬼去吧！』他说；一字不差，就是『见鬼去吧』。我气得掉头就走——连门都没让我进——刚走到前花园尽头，他又喊：『你给他请什么缓刑——他不是给你留了一大票钱吗？』」
 
 ===Original===
 Mr. Peter Sweeney was very much agitated as he repeated this callous piece of cynicism.
@@ -6879,13 +7010,14 @@ Leon nodded.
 “That she would betray no more﻿—I believe that, and George asked us to be good to her, that is a command.”
 
 ===Chinese===
+
 冈萨雷斯驾着他那辆吵闹的汽车试车回来，有一桩令人不安的事要报告。
 
 「她来了。」他一边洗去手上的油污一边说。
 
 普瓦卡从手头的活计上抬起眼来——他正就着一台电炉在坩埚里加热什么东西。
 
-「格拉茨的那个女人？」他问。
+「格拉茨女人？」他问。
 
 莱昂点了点头。
 
@@ -6911,9 +7043,10 @@ Leon nodded.
 “I thought of that. I think George would wish it.”
 
 ===Chinese===
+
 （曼弗雷德写给他「伦敦表妹」的那封信里，藏在典狱长眼皮底下的名堂还多着呢。）
 
-「她是个不幸的女人，」冈萨雷斯正色道，「在旺兹沃思见她那样子着实可怜——她日复一日站在那儿，那双悲剧情的眼睛死死盯着监狱那扇丑陋的大门；到了这儿，自己一手酿成的结果就在眼前，她心里必定正受着地狱般的煎熬。」
+「她是个不幸的女人，」冈萨雷斯正色道，「在旺兹沃思见她那样子着实可怜——她日复一日站在那儿，那双悲怆的眼睛死死盯着监狱那扇丑陋的大门；到了这儿，自己一手酿成的结果就在眼前，她心里必定正受着地狱般的煎熬。」
 
 「那就告诉她，」普瓦卡说。
 
@@ -6967,11 +7100,12 @@ Poiccart hummed as he worked.
 “I am,” said the other, and looked at his watch.
 
 ===Chinese===
+
 「她吃不准我是谁——可我给她打了红色百人团的手势。大街上我没法同她说话。法尔茅斯的人十有八九日夜盯着她。你知道用戴手套的老法子约定会面时辰的：慢慢把手套戴上，停下欣赏一根、两根或三根手指合不合手……我就这样示意她三个钟头后同我碰头。」
 
 「在哪儿？」
 
-「在威文霍——这个也简单得很……想象一下我把身子探出车外，向那些热心肠的旁观者打听，到威文霍要多久——最后两个字喊得响响的——三个钟头到得了到不了？趁他们七嘴八舌给我出主意，我瞧见了她表示同意的暗号。」
+「在威文霍——这个也简单得很……想象一下我把身子探出车外，向那些热心肠的旁观者打听，到威文霍要多久——最后三个字喊得响响的——三个钟头到得了到不了？趁他们七嘴八舌给我出主意，我瞧见了她表示同意的暗号。」
 
 普瓦卡一边干一边哼着曲子。
 
@@ -7252,11 +7386,12 @@ He spent much of his time chatting with the two warders. Strict sense of duty fo
 “When I am at liberty,” he said, “I will make you some recompense for your exemplary patience.”
 
 ===Chinese===
+
 行刑日前三天，典狱长通知曼弗雷德：请愿书虽已呈上，内政大臣却看不出有什么理由建议减刑。
 
 「我从没指望过缓刑。」他无动于衷地答道。
 
-他的许多时光都用来同两名看守闲谈。严格的职责感迫使他们只用单字作答，但他讲的那些天下奇域却听得他们津津有味。他们也在力所能及的范围内帮他消磨时光，他也很领受这份克刻的好意。
+他的许多时光都用来同两名看守闲谈。严格的职责感迫使他们只用单字作答，但他讲的那些天下奇域却听得他们津津有味。他们也在力所能及的范围内帮他消磨时光，他也很领受这份克制的好意。
 
 「你叫珀金斯。」一天他说。
 
@@ -7490,6 +7625,7 @@ He had a grim sense of humour, this fierce silent old man, and he turned on the 
 “I know,” said the minister simply, “and knowing, I am grateful.”
 
 ===Chinese===
+
 「回监狱去。」看守长厉声下令。管它雷不雷，他本想继续往前，可他看得出，这扇门几乎固若金汤。
 
 他回到亮处，浑身泥污，汗下如雨。
@@ -7503,8 +7639,6 @@ He had a grim sense of humour, this fierce silent old man, and he turned on the 
 「我想，您现在该明白他为什么不要礼拜了吧？」
 
 「我明白了。」教士简简单单地说，「明白了，我心存感激。」
-
----
 
 ===Original===
 Manfred felt himself caught in a net, deft hands loosened the straps at his wrists and lifted him to his feet. The place was filled with the pungent fumes of smoke.
@@ -7622,6 +7756,7 @@ As he sprang into his seat he turned to the dazed rustic.
 The car turned now in the direction of Walton, and after a short run, turned sharply toward the sea.
 
 ===Chinese===
+
 莱昂已经下了车，快步走向路当中那辆笨重的破车。
 
 他俯下身，飞快查看了一遍，把一样东西塞进那大车底下。他划着一根火柴，护住火苗，一面往后跑，一面拽住那个慢吞吞的乡巴佬，拖着他一起跑。
@@ -7635,8 +7770,6 @@ The car turned now in the direction of Walton, and after a short run, turned sha
 「告诉你的东家，我冒昧炸了他的车。」他说；随后，那人伸手像要抓他的胳膊，莱昂一把将他推了个趔趄，汽车碾着马车的残骸颠簸而过。
 
 汽车这时转向沃尔顿方向，跑了一小段，猛地一拐，朝大海而去。
-
----
 
 ===Original===
 Twenty minutes later two cars thundered along the same road, stopping here and there for the chief warder to ask the question of the chance-met pedestrian.
@@ -7712,4 +7845,5 @@ The chief warder groaned.
 Literally, “Head off.” ↩︎
 
 ===Chinese===
-直译为「掉头走开」。↩︎
+
+直译为「砍头」（人头落地）。↩︎

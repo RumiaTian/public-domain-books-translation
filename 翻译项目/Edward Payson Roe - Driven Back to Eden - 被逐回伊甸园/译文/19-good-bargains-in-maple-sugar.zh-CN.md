@@ -10,11 +10,11 @@ By eleven o’clock we had all the basement cleaned except the one cow stall tha
 I smiled.
 
 ===Chinese===
-到十一点钟，整个地下室都已收拾干净，只剩那一格牛栏还没弄——栏里的褥草一直堆到天花板；温妮（Winnie）把窗户也都擦洗干净了。这时，约翰·琼斯（John Jones）那瘦长的身影堵住了门口，他大声嚷道：“喂，邻居，你们这是要干啥呀？”
+到十一点钟，整个地下室都已收拾干净，只剩那一格牛栏还没弄——栏里的褥草一直堆到天花板；温妮把窗户也都擦洗干净了。这时，约翰·琼斯那瘦长的身影堵住了门口，他大声嚷道：“喂，邻居，你们这是要干啥呀？”
 
 “你四下里瞧瞧，瞧明白了，再告诉我们上哪儿能弄到一大群鸡。”
 
-“嗐，真是的！你们把这儿拾掇得这样利索！不是连这泥地也要刷洗吧？嗯，嗯，这架势看着是正经要办起来了——养鸡再合适不过。怪的是贾米森老头（old man Jamison）先前怎么没在这儿养；原来他不喜欢家禽。对了，我想起来了，下礼拜初头有一场拍卖会（vandoo），告示上还印着有一批鸡要出手呢。”
+“嗐，真是的！你们把这儿拾掇得这样利索！不是连这泥地也要刷洗吧？嗯，嗯，这架势看着是正经要办起来了——养鸡再合适不过。怪的是贾米森老头先前怎么没在这儿养；原来他不喜欢家禽。对了，我想起来了，下礼拜初头有一场拍卖会（vandoo），告示上还印着有一批鸡要出手呢。”
 
 我微微一笑。
 
@@ -30,7 +30,7 @@ I smiled.
 ===Chinese===
 “噢，我不是说告示上印着鸡本身，是说上面登明有一批鸡要拍卖。只要是一批好鸡，我就替你把它们拍进手里。你一个城里人去出价，随便哪个托价的家伙都会跟你抬上去。它们值几个钱，我心里有数，到场的人也都知道我有数，谁也别想跟我耍把戏。”
 
-“那再合我的意不过了，琼斯先生（Mr. Jones）。‘把戏’鸡我可不想要。”
+“那再合我的意不过了，琼斯先生。‘把戏’鸡我可不想要。”
 
 “哈哈！我听出你这话里的俏皮劲儿了。菜窖（root cellar）你进去看过没有？”
 
@@ -52,7 +52,7 @@ I smiled.
 
 “我要了，”我一口应承。
 
-“这一照，胡萝卜简直让这儿像座金矿了，”默顿（Merton）嚷道。
+“这一照，胡萝卜简直让这儿像座金矿了，”默顿嚷道。
 
 ===Original===
 “Well, you’re wise,” resumed Mr. Jones. “You’ll have to get a cow and a horse, and here’s fodder for ’em handy. Perhaps I can pick ’em out for you, too, at the vandoo. You can go along, and if anything strikes your fancy I’ll bid on it.”
@@ -106,7 +106,7 @@ They were already shouting over the idea, but I said dubiously, “How about the
 
 听了这个主意，孩子们已经欢呼成一片；我却有些迟疑，问道：“接树液的桶上哪儿找呢？”
 
-“这个嘛，”琼斯先生说，“我也早想过了。我们有一批闲着不用的挤奶桶和盆子。小琼斯（Junior）懂这一行；眼下我们又不大忙，他可以来帮你，工钱就用糖抵。”
+“这个嘛，”琼斯先生说，“我也早想过了。我们有一批闲着不用的挤奶桶和盆子。小琼斯懂这一行；眼下我们又不大忙，他可以来帮你，工钱就用糖抵。”
 
 ===Original===
 The subject of poultry was forgotten; and the children scampered off to the house to tell of this new project.

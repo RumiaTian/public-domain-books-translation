@@ -202,7 +202,7 @@ While the investigator was speaking to the sergeant, one of the alert-looking yo
 
 侦探同警长说话的当口，其中一个神情机灵的年轻人走了过来。
 
-“对不起，”他说。“不过，有什么话您愿意对《明星报》（*Star*）讲吗？”
+“对不起，”他说。“不过，有什么话您愿意对《星报》（*Star*）讲吗？”
 
 “没有，”阿什顿·柯克答道。
 

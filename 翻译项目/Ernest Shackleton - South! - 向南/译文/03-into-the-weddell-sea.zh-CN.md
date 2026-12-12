@@ -154,7 +154,7 @@ Monday, December 21, was beautifully fine, with a gentle west-northwesterly bree
 
 ===Chinese===
 
-这些神情肃穆的小鸟似乎颇欣赏《去蒂珀雷里的路漫长遥远》（It's a Long Way to Tipperary），可当赫西给它们来了一点从苏格兰传来的那种乐曲时，它们吓得四散奔逃。船上哄笑的声音更添了它们的慌乱，它们迈开小短腿能跑多快跑多快地溜了。傍晚6时15分，浮冰稍稍裂开，我们在水道中穿行了三个小时，最后不得不系留在一块浮冰上过夜。这一天我们朝一头蓝鲸射出了一枚编号171的Hjort型标记鱼叉。12月19日，情况没有好转。一阵渐强至强烈的北风带来薄雾和降雪，走了两小时后，坚忍号再度被厚重的浮冰拦住。风力强劲，浮冰不停移动，水道开合之快险象环生，根本无法在冰中操纵船只。正午观测显示，此前二十四小时我们只向东南推进了六英里。全天全员都在给土豆抹芽——发现它们发芽发得正欢。第二天我们仍系泊在一块浮冰上，风没有缓和；下午反倒增强成大风，职员与船员便趁这间隙，在船旁浮冰的平面上踢了一场难分难解的足球。此时视野里有十二座冰山。正午位置为南纬62°42′、西经17°54′，表明我们已向东北漂移了约六英里。
+这些神情肃穆的小鸟似乎颇欣赏《去蒂珀雷里的路漫长遥远》（It's a Long Way to Tipperary），可当赫西给它们来了一点从苏格兰传来的那种乐曲时，它们吓得四散奔逃。船上哄笑的声音更添了它们的慌乱，它们迈开小短腿能跑多快跑多快地溜了。傍晚6时15分，浮冰稍稍裂开，我们在水道中穿行了三个小时，最后不得不系留在一块浮冰上过夜。这一天我们朝一头蓝鲸射出了一枚编号171的约特（Hjort）型标记鱼叉。12月19日，情况没有好转。一阵渐强至强烈的北风带来薄雾和降雪，走了两小时后，坚忍号再度被厚重的浮冰拦住。风力强劲，浮冰不停移动，水道开合之快险象环生，根本无法在冰中操纵船只。正午观测显示，此前二十四小时我们只向东南推进了六英里。全天全员都在给土豆抹芽——发现它们发芽发得正欢。第二天我们仍系泊在一块浮冰上，风没有缓和；下午反倒增强成大风，职员与船员便趁这间隙，在船旁浮冰的平面上踢了一场难分难解的足球。此时视野里有十二座冰山。正午位置为南纬62°42′、西经17°54′，表明我们已向东北漂移了约六英里。
 
 12月21日，星期一，天气好极了，西西北微风。凌晨3时我们启程，循西南向穿过浮冰群。正午时我们几乎正东前进了七英里——船明明在向南走，浮冰群的北漂却一直在继续。几种海燕、企鹅和海豹很多，我们还看见四头小蓝鲸。正午我们驶入一条通向南方的长水道，在九座雄伟的冰山之间绕行穿梭。其中一座巨冰形似直布罗陀巨岩，只是崖壁更陡；另一座有一个天然的船坞，足以容纳阿奎塔尼亚号（Aquitania）。一道冰的飞刺封住了那泓巨蓝冰池的入口。
 
@@ -212,12 +212,12 @@ During the weeks we spent manoeuvring to the south through the tortuous mazes of
 
 "正午以来，浮冰群的性情有所改善，"沃斯利这一天写道，"水道虽短，浮冰却酥烂，只要凭眼力和判断选好地方，不难破冰而过。好些地方我们遇到大片新冰，船一连割上一两英里。我一直从桅斗里操船领航，发现那里最称手：从上面能望见前方，预先定好航线，还能照看舵和螺旋桨——船在冰中最脆弱的部位。午夜，我正坐在那'澡盆'里，听见甲板上一片喧闹，铃铛乱响，方悟到新年到了。"沃斯利从他高高的座位上下来，在舰桥上遇上怀尔德、哈德森和我，我们握手互祝新年快乐、诸事顺遂。自12月11日进入浮冰群以来，我们已穿过松散与密积的浮冰走了480英里。我们推着、顶着这条小船杀出一条路，它经受了考验，表现出色——虽然螺旋桨在坚冰上挨过几次狠击，船身也被顶上浮冰，甚至整个爬上冰面又滚落回来，左右剧烈摇晃。摇晃更多是因为碾裂较厚的新冰时，裂缝弯弯曲曲，船要循缝而行，忽而一侧船底触冰，忽而另一侧触冰，于是摇上六七度。我们穿行浮冰群的方向是南偏东10°，我估算蒸汽航行的总里程已超过700英里。最初100英里是松散浮冰，最大的阻碍是三场中等强度的西南大风，两场各持续三天，一场四天半。最后250英里穿的是密积浮冰，间以漂亮的长水道和开阔的水面。
 
+在我们花数周时间向南穿行浮冰群曲折迷阵的期间，常常需要把船撞向浮冰将其劈裂。这种攻击方式对厚至三英尺的冰都有效，其过程颇为有趣，值得简略描述。
+
 ===Original===
 
 When the way was barred by a floe of moderate thickness we would drive the ship at half speed against it, stopping the engines just before the impact. At the first blow the *Endurance* would cut a V-shaped nick in the face of the floe, the slope of her cutwater often causing her bows to rise till nearly clear of the water, when she would slide backwards, rolling slightly. Watching carefully that loose lumps of ice did not damage the propeller, we would reverse the engines and back the ship off 200 to 300 yds. She would then be driven full speed into the V, taking care to hit the centre accurately. The operation would be repeated until a short dock was cut, into which the ship, acting as a large wedge, was driven. At about the fourth attempt, if it was to succeed at all, the floe would yield. A black, sinuous line, as though pen-drawn on white paper, would appear ahead, broadening as the eye traced it back to the ship. Presently it would be broad enough to receive her, and we would forge ahead. Under the bows and alongside, great slabs of ice were being turned over and slid back on the floe, or driven down and under the ice or ship. In thus way the *Endurance* would split a 2 ft. to 3 ft. floe a square mile in extent. Occasionally the floe, although cracked across, would be so held by other floes that it would refuse to open wide, and so gradually would bring the ship to a standstill. We would then go astern for some distance and again drive her full speed into the crack, till finally the floe would yield to the repeated onslaughts.
 
 ===Chinese===
-
-在我们花数周时间向南穿行浮冰群曲折迷阵的期间，常常需要把船撞向浮冰将其劈裂。这种攻击方式对厚至三英尺的冰都有效，其过程颇为有趣，值得简略描述。
 
 当去路被一块中等厚度的浮冰拦住时，我们便以半速向它冲去，在相撞前一刻停车。第一撞，坚忍号会在浮冰的冰面上切出一个V形豁口，破水的船首斜度常使船头翘起，几乎离水，随即向后滑落，微微摇晃。我们小心提防松散的冰块伤及螺旋桨，倒车把船退出二三百码，然后全速冲进那个V形豁口，务必精确命中正中。如此反复，直到豁口辟成一道短促的船坞，船便充作一枚巨大的楔子楔进去。大约到第四次尝试——如果终究成功的话——浮冰会屈服。一条乌黑蜿蜒的细线，仿佛白纸上钢笔画出的墨线，在前方显现，视线顺之回溯到船下，它渐行渐宽。转眼它已宽得容得下船身，我们便加速突进。船首之下、两舷之侧，巨大的冰板被翻起，或滑落到浮冰面上，或被压入冰下、船底。就这样，坚忍号能劈开一块方圆一平方英里、厚二三英尺的浮冰。偶尔浮冰虽已裂透，却被四周别的浮冰咬住，死活不肯敞开，于是渐渐把船逼停。我们便倒退一段距离，再一次全速冲进裂缝，直到浮冰终于在反复冲撞之下让路。

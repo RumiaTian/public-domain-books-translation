@@ -248,13 +248,14 @@ Suddenly an inspiration came to Carthoris.
 The suggestion seemed to hearten the Lotharian, and in another moment the three stood behind solid ranks of huge bowmen who hurled taunts and menaces at the advancing company emerging from the walled city.
 
 ===Chinese===
+
 贾夫脸色发白，抖了起来。到了这紧要关头，他似乎丢掉了信念给予他的勇气。巨大的班斯回身朝着逼近的弓手低吼。卡托里斯挡在图维亚与敌人之间，面对他们，静候冲锋的结果。
 
 灵光一闪，卡托里斯有了主意。
 
 「用你的弓手去迎击塔里奥的弓手！」他向贾夫喊道，「让咱们看看两股心智之间实体化的大战！」
 
-这提议似乎给洛萨人壮了胆。转瞬间，三人身后已立起一排排结实的巨汉弓手，朝着从城里涌出的那队人马叫骂威吓。
+这提议似乎给洛萨人壮了胆。转瞬间，三人身前已立起一排排结实的巨汉弓手，朝着从城里涌出的那队人马叫骂威吓。
 
 ===Original===
 Jav was a new man the moment his battalions stood between him and Tario. One could almost have sworn the man believed these creatures of his strange hypnotic power to be real flesh and blood.
@@ -266,11 +267,12 @@ Carthoris and Thuvia had difficulty in reconciling the reality of it all with th
 They saw Jav’s forces grow correspondingly until all about them rolled a sea of fighting, cursing warriors, and the dead lay in heaps about the field.
 
 ===Chinese===
+
 自己的营队一挡在他与塔里奥之间，贾夫顿时像换了个人。几乎可以起誓说，这人当真相信他这催眠异术造出的造物是血肉之躯。
 
 呐喊着嘶哑的战号，他们冲向塔里奥的弓手。带倒钩的箭矢又急又密地飞掠。人中箭倒下，地面被血染红。
 
-卡托里斯和图维亚很难把眼前这一切的「真实」同他们知道的真相调和起来。他们看见一队又一队乌坦（utan，连队）步伐齐整地开出城门，去增援塔里奥最先派出来捉拿他们的那支寡不敌众的队伍。
+卡托里斯和图维亚很难把眼前这一切的「真实」同他们知道的真相调和起来。他们看见一队又一队乌坦（utan，百人队）步伐齐整地开出城门，去增援塔里奥最先派出来捉拿他们的那支寡不敌众的队伍。
 
 他们也看见贾夫的兵力相应膨胀，直到四周翻滚着一片厮杀叫骂的战士之海，死尸在战场上堆积成丘。
 

@@ -35,7 +35,9 @@ The editor laughed.
 “We shall see,” said the super-chief, and went home.
 
 ===Chinese===
-大总编想了一想，随即飞快地问：「*你*怎么看？」
+大总编想了一想，随即飞快地问：
+
+「*你*怎么看？」
 
 主编笑了。
 
@@ -91,7 +93,7 @@ Then it was that the editor discovered the letter﻿—the greenish-grey letter 
 > (Signed) The Four Just Men
 
 ===Chinese===
-> **敬启者**（信上写道）：今晚您开灯的一瞬，多半以为自己遭遇了您惯常挂在嘴边的那些「暴行」中的一次。若有搅扰，谨此致歉。您的灯泡被取下，换上一枚「插头」，接通了一小撮镁粉，这便是您方才狼狈的缘故。务请相信：换上一管硝化甘油，叫您亲手充当自己的行刑人，也一样的容易。我们布置这一切，是要向您证明：关于《外侨引渡法案》，我们兑现承诺的决心不可动摇。普天之下没有任何力量能救菲利普·拉蒙爵士免于毁灭。我们恳请您，作为一家大报的掌舵人，把您的分量压上正义的天平，吁请贵国政府撤回一项不义的法案——这保全的不只是贵国收留的众多无辜者的性命，还有一位王国大臣的性命；在我们眼中，他唯一的过错，不过是在一桩不义之业上过分热心。
+> **敬启者**（信上写道）：今晚您开灯的一瞬，多半以为自己遭遇了您惯常挂在嘴边的那些「暴行」中的一次。若有搅扰，谨此致歉。您的灯泡被取下，换上一枚「插头」，接通了一小撮镁粉，这便是您方才狼狈的缘故。务请相信：换上一管硝化甘油，叫您亲手充当自己的行刑人，也一样的容易。我们布置这一切，是要向您证明：关于《外侨引渡（政治罪）法案》，我们兑现承诺的决心不可动摇。普天之下没有任何力量能救菲利普·拉蒙爵士免于毁灭。我们恳请您，作为一家大报的掌舵人，把您的分量压上正义的天平，吁请贵国政府撤回一项不义的法案——这保全的不只是贵国收留的众多无辜者的性命，还有一位王国大臣的性命；在我们眼中，他唯一的过错，不过是在一桩不义之业上过分热心。
 
 > （签名）四义士
 
@@ -325,7 +327,6 @@ Welby took a step towards him and scrutinized him *closely*.
 
 「赫雷斯的米格尔·特里（Miguel Thery）。」那人答道。
 
----
 ===Original===
 It was half-past ten when, returning from a concert, the cab that bore Poiccart and Manfred westward passed through Hanover Square and turned off to Oxford Street.
 
@@ -576,7 +577,6 @@ The tone of Leon’s question suggested the answer.
 
 「你的汽车用得上了。」曼弗雷德说，三人离开了吧台。
 
----
 ===Original===
 In the editor’s room Thery faced the two journalists.
 

@@ -424,7 +424,7 @@ Beale, without more words, made room for him in the crowded perambulator, and th
 
 「还过得去，」那汉子说。
 
-「因为我想把那只好盒子送给一个我认得的人，他借给我上格雷夫森德来找你的火车钱。」
+「因为我想把那只小盒子送给一个我认得的人，他借给我上格雷夫森德来找你的火车钱。」
 
 「等咱们手头更宽绰些，改日再还他。」
 
@@ -700,7 +700,7 @@ Beale, on all fours, retrieved the boxes.
 “And she just touched me ’and and walks across me coat. And the people laughed and clapped﻿—silly apes! And the gent ’e tipped me a thick ’un, and I spotted the pups a month ago, and I knew I could have ’em for five bob, so I got ’em. And I’ll sell em for thribble the money, you see if I don’t. An’ I thought you’d be as pleased as pleased﻿—me actin’ so silly, like as if I was one of them yarns o’ yourn an’ all. And then first minute I gets ’ere, you sets on to me. But that’s always the way.”
 
 ===Chinese===
-「不是讨来的。这回我一句花言巧语也没使。是个办喜事的，我站住看了一眼，一辆洒水车也停住看了一眼，留下一汪茶盘那么大的水，整条小路都湿了。那位穿白裙子的太太看看小路，那位先生就看着她的白靴子——我就像你给我讲过的那位雷利绅士（Rally）似的，唰地脱下外套，啪地铺在那汪水当中，正铺在那位小姐脚前。她冲我一笑，笑得跟天使似的，伸出手来——还戴着白手套呢——你知道我这双手是什么模样，伙计。」
+「不是讨来的。这回我一句花言巧语也没使。是个办喜事的，我站住看了一眼，一辆洒水车也停住看了一眼，留下一汪茶盘那么大的水，整条小路都湿了。那位穿白裙子的太太看看小路，那位先生就看着她的白靴子——我就像你给我讲过的那位罗利绅士（Rally）似的，唰地脱下外套，啪地铺在那汪水当中，正铺在那位小姐脚前。她冲我一笑，笑得跟天使似的，伸出手来——还戴着白手套呢——你知道我这双手是什么模样，伙计。」
 
 「知道，」迪基说，「往下讲。」
 
@@ -732,7 +732,7 @@ It was the beginning of a new life. Dickie wrote out their accounts on a large f
 
 「一条卖给了一位坐马车的太太。我要了她两个金镑，面不改色，真真的。价钱她压根儿不在乎，老天保佑。说它是个顶可爱的小乖乖，她就要它。那位先生说，好的他还能给她弄到。不——她就要这一条。她还真把它买走了。我说呀，傻瓜跟他的钱，转眼就分家。另一条我贱卖了，十四先令，卖给一个黑人牧师——黑得跟你的帽子似的，是外国来的。这么着，咱们如今成了呱呱叫的阔佬，就在今儿这个呱呱叫的夜里，我就能置上一身现成衣裳。还有你先前说的那间屋子，如今要多少钱？」
 
-新的生活开始了。迪基拿了人家送的一小截擦球杆的粉，在『棋盘』（the "Chequers"）酒馆旁饮马槽边的一块大石板上，把他们的账目写了出来。
+新的生活开始了。迪基拿了人家送的一小截擦球杆的粉，在「棋盘」（the Chequers）酒馆旁饮马槽边的一块大石板上，把他们的账目写了出来。
 
 ===Original===
 It was like this:﻿—
@@ -952,7 +952,7 @@ They had supper at a coffee-shop in the Broadway.
 Dickie’s mug paused in air halfway to his mouth, which remained open.
 
 ===Chinese===
-他们在布罗德韦（the Broadway）的一家咖啡小吃店里吃了晚饭。
+他们在百老汇街（the Broadway）的一家咖啡小吃店里吃了晚饭。
 
 「两杯茶，四个台球，再来半打门台阶儿」，这是比尔先生的点法。换上你或我，说得会更客气些，只是没那么有声有色：「来两杯茶，四个鸡蛋，再来点儿厚厚的黄油面包。」这顿饭吃得挺痛快。只是到了末尾，事情忽然全变了样。那店是老式的，用隔板隔成一格一格，跟马厩里的格子间一样；就在隔板上头，忽然探出一个脑袋来。
 

@@ -168,7 +168,8 @@ He took no notice of what she said. “I’ll tell you,” he said, “a reason 
 He turned his back on her. “I’m not making love to you. It wasn’t you. It was just the place. I slept here and I hadn’t slept before for three days.” He waited with shoulders a little hunched for her laughter.
 
 ===Chinese===
-他绝望地摆了摆手，她当作是回绝。“我们对自己那一类人也会厌倦，”他说，“那粗鲁，那多毛——你不懂。有时候我付钱给街上的女人，只为跟她们说说话，可她们跟你见过的其余女人没什么两样。她们不明白，我不要她们的身体。”
+
+他绝望地摆了摆手，她当作是回绝。“我们对自己那一类人也会厌倦，”他说，“那粗鲁，那多毛——你不懂。有时候我付钱给街上的女人，只为跟她们说说话，可她们跟你们其余的女人没什么两样。她们不明白，我不要她们的身体。”
 
 “我们该怎么想，还不是你们教出来的，”她打断他，一丝淡淡的苦涩打破了她心境的平和。
 
@@ -548,6 +549,7 @@ He looked at her again with that impression of amazement slowly welling up from 
 “One of the Gentlemen,” she said, and waited.
 
 ===Chinese===
+
 “你冷了，”伊丽莎白说。“到火边来。”他看了她片刻，仿佛惊异于她的友善，随后走到火前，任热气与火光把他的手染成赤金色。“你们为什么不能放过他？”她问。“他值得这些周折和风险吗？”
 
 卡莱昂的眼睛从深深的眼窝里谨慎地窥视，仿佛在掂量，能让这位安详的陌生人明白到什么地步。“我跟他很熟，”他迟疑地说。“我们原是朋友。他也一定很熟我。如今我恨他。我拿得准，这是恨。”
@@ -556,7 +558,7 @@ He looked at her again with that impression of amazement slowly welling up from 
 
 他再度望着她，那份惊异又从一处幽暗深藏的源头里慢慢涌上来。“你的声音很美，”他说。“简直像你随时预备给随便哪个陌生人奏乐。你知道我是谁吗？”他问。
 
-“那班『绅士』（the Gentlemen）里的一位，”她说，等着下文。
+“那班‘绅士’（the Gentlemen）里的一位，”她说，等着下文。
 
 ===Original===
 “So was the man who was here last night. We were friends. I told him things I would not tell anyone now—what things I loved and why. And after three years with us he betrayed us to the law.”
@@ -566,7 +568,8 @@ He looked at her again with that impression of amazement slowly welling up from 
 “Someone must have done,” he said. “Six men are in gaol on a charge of murder. There was a fight and a gauger was shot, poor devil. Four of us escaped; the two men who are with me, and Andrews, who has done his best to avoid us. And when did he escape? Before we were surprised. I’m certain of that. Why is he afraid of meeting me? I know he is.” His eyes, having taken a sad, suspicious gaze at the world, seemed to hide themselves yet deeper in his skull. “You will not understand,” he said, “how he has spoilt everything. It was a rough life, but there seemed something fine in it—adventure, courage, high stakes. Now we are a lot of gaol-birds, murderers. Doesn’t it seem mean to you,” he cried suddenly, “that a man should be shot dead over a case of spirits? What a dull, dirty game it makes it all appear.”
 
 ===Chinese===
-“昨夜来的那个人也是。我们原是朋友。我告诉过他一些如今我对谁也不会讲的事——我爱些什么，为什么爱。跟我们混了三年，他把我出卖给了法律。”
+
+“昨夜来的那个人也是。我们原是朋友。我告诉过他一些如今我对谁也不会讲的事——我爱些什么，为什么爱。跟我们混了三年，他把我们出卖给了法律。”
 
 “你拿得准是这个缘故？”
 

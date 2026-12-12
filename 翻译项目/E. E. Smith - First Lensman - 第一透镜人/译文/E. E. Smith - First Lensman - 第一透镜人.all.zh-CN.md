@@ -65,7 +65,8 @@ In an attempt to create a diversion, Gharlane released the zone of compulsion wh
 “It is true that your operations as Lo Sung of Uighar were not constrained. As Mithridates of Pontus﻿—as Sulla, Marius, and Nero of Rome﻿—as Hannibal of Carthage﻿—as those self-effacing wights Alcixerxes of Greece and Menocoptes of Egypt﻿—as Genghis Khan and Attila and the Kaiser and Mussolini and Hitler and the Tyrant of Asia﻿—you were allowed to do as you pleased. Similar activities upon Rigel Four, Velantia, Palain Seven, and elsewhere were also allowed to proceed without effective opposition. With the appearance of Virgil Samms, however, the time arrived to put an end to your customary pernicious, obstructive, and destructive activities. I therefore interposed a barrier between you and those who would otherwise be completely defenseless against you.”
 
 ===Chinese===
-「诚然，你顶着回鹘的罗松（Lo Sung of Uighar）之名行事时，未受丝毫钳制。顶着本都的米特拉达梯（Mithridates of Pontus）之名——顶着罗马的苏拉、马略与尼禄之名——顶着迦太基的汉尼拔之名——顶着希腊的阿尔西克塞斯（Alcixerxes）与埃及的梅诺科普特斯（Menocoptes）那两位不事声张的隐士之名——顶着成吉思汗、阿提拉、德皇、墨索里尼、希特勒与亚洲暴君之名——你都获准为所欲为。你在参宿七四号星（Rigel Four）、维兰提亚（Velantia）、帕兰七号星（Palain Seven）以及其他各处的类似作为，也同样未遭有效的阻击。然而，随着维吉尔·萨姆斯（Virgil Samms）的登场，终结你那习以为常的毒害、梗阻与破坏行径的时辰到了。于是，我在你与那些否则全无御敌之力的对象之间，筑起了一道屏障。」
+
+「诚然，你顶着回鹘的罗松（Lo Sung of Uighar）之名行事时，未受丝毫钳制。顶着本都的米特拉达梯（Mithridates of Pontus）之名——顶着罗马的苏拉、马略与尼禄之名——顶着迦太基的汉尼拔之名——顶着希腊的阿尔西克塞斯（Alcixerxes）与埃及的梅诺科普特斯（Menocoptes）那两位不事声张的隐士之名——顶着成吉思汗、阿提拉、德皇、墨索里尼、希特勒与亚洲的僭主（Tyrant of Asia）之名——你都获准为所欲为。你在参宿七四号星（Rigel Four）、维兰提亚（Velantia）、帕兰七号星（Palain Seven）以及其他各处的类似作为，也同样未遭有效的阻击。然而，随着维吉尔·萨姆斯（Virgil Samms）的登场，终结你那习以为常的毒害、梗阻与破坏行径的时辰到了。于是，我在你与那些否则全无御敌之力的对象之间，筑起了一道屏障。」
 
 ===Original===
 “But why now? Why not thousands of cycles ago? And why Virgil Samms?”
@@ -167,9 +168,8 @@ Then silence; and waiting. Minutes? Or days? Or weeks? Who can tell? What does t
 Then Drounli arrived; arrived in the instant of his leaving the Hill﻿—what matters even intergalactic distance to the speed of thought? He fused his mind with those of the three other Molders of Civilization. The massed and united mind of Arisia, poised and ready, awaiting only his coming, launched itself through space. That tremendous, that theretofore unknown concentration of mental force arrived at Eddore’s outer screen in practically the same instant as did the entity that was Gharlane. The Eddorian, however, went through without opposition; the Arisians did not.
 
 ===Chinese===
-随后德劳恩利到了；离开「山丘」的同一瞬便已抵达——对思维的速度而言，星系际的距离又算得了什么？他与其他三位文明塑造者（Molders of Civilization）的心智融合为一。阿里西亚集结如一的群体心智，早已屏息待命，只候他驾临，随即穿越太空进击。那股磅礴的、前所未见的心智伟力凝聚体，与加兰恩这个存在体几乎同抵埃德沃尔的外层力屏。只不过，那埃德沃尔人畅行无阻地穿了过去；阿里西亚人却没有。
 
----
+随后德劳恩利到了；离开「山丘」的同一瞬便已抵达——对思维的速度而言，星系际的距离又算得了什么？他与其他三位文明塑造者（Molders of Civilization）的心智融合为一。阿里西亚集结如一的群体心智，早已屏息待命，只候他驾临，随即穿越太空进击。那股磅礴的、前所未见的心智伟力凝聚体，与加兰恩这个存在体几乎同抵埃德沃尔的外层力屏。只不过，那埃德沃尔人畅行无阻地穿了过去；阿里西亚人却没有。
 
 ===Original===
 Some two thousand million years ago, when the Coalescence occurred﻿—the event which was to make each of the two interpassing galaxies teem with planets﻿—the Arisians were already an ancient race; so ancient that they were even then independent of the chance formation of planets. The Eddorians, it is believed, were older still. The Arisians were native to this, our normal space-time continuum; the Eddorians were not.
@@ -283,9 +283,8 @@ While that stage was still in the future Virgil Samms appeared, and all Arisia k
 Gharlane, as has been intimated, constructed a supposedly irresistible weapon and attacked his Arisian blocker, with results already told. At that failure Gharlane knew that there was something terribly amiss; that it had been amiss for over two thousand million Tellurian years. Really alarmed for the first time in his long life, he flashed back to Eddore; to warn his fellows and to take counsel with them as to what should be done. And the massed and integrated force of all Arisia was only an instant behind him.
 
 ===Chinese===
-正如前文所暗示，加兰恩造了一件号称无可抗拒的兵器，向他那位阿里西亚封堵者发起攻击，结果已如前述。那一败，令加兰恩明白出了天大的蹊跷；这蹊跷已经出了二十多亿特勒西亚年。他在漫长生涯中头一次真正惊慌起来，电射般返回埃德沃尔，去警醒同伙、共商对策。而全阿里西亚集结整合的大军，只落后他一瞬。
 
----
+正如前文所暗示，加兰恩造了一件号称无可抗拒的兵器，向他那位阿里西亚封堵者发起攻击，结果已如前述。那一败，令加兰恩明白出了天大的蹊跷；这蹊跷已经出了二十多亿特勒西亚年。他在漫长生涯中头一次真正惊慌起来，电射般返回埃德沃尔，去警醒同伙、共商对策。而全阿里西亚集结整合的大军，只落后他一瞬。
 
 ===Original===
 Arisia struck Eddore’s outermost screen, and in the instant of impact that screen went down. And then, instantaneously and all unperceived by the planet’s defenders, the Arisian forces split. The Elders, including all the Molders, seized the Eddorian who had been handling that screen﻿—threw around him an impenetrable net of force﻿—yanked him out into intergalactic space.
@@ -545,9 +544,8 @@ In a short time Miss Samms appeared; dressed somewhat less revealingly than befo
 “Could be, and I’m glad.” The man’s face cleared. “And I’m a charge of the opposite sign. Let’s go!”
 
 ===Chinese===
-「有可能，我很高兴。」男人脸色豁然开朗。「而我正是相反符号的电荷。走吧！」
 
----
+「有可能，我很高兴。」男人脸色豁然开朗。「而我正是相反符号的电荷。走吧！」
 
 ===Original===
 And in Virgil Samms’ deeply-buried office, Civilization’s two strongest men were deep in conversation.
@@ -891,7 +889,8 @@ The superdreadnought *Chicago*, as she approached the imaginary but nevertheless
 Practically dazed by the shock of their first experience with telepathy, not one of the *Chicago*’s crew perceived anything unusual in the phraseology of that utterly precise, diamond-clear thought. Samms and Kinnison, however, precisionists themselves, did. But, warned although they were and keyed up although they were to detect any sign of hypnotism or of mental suggestion, neither of them had the faintest suspicion, then or ever, that Virgil Samms did not as a matter of fact leave the *Chicago* at all.
 
 ===Chinese===
-初次体验心灵感应，震撼得几乎发懵，*「芝加哥」号*的官兵竟无一人察觉，那段无比精确、金刚石般澄澈的思维在措辞上有何异样。然而萨姆斯与金尼森——两位本就是一丝不苟的精确主义者——察觉到了。可是，尽管他们早有戒备，尽管他们绷紧了每一根神经提防催眠或精神暗示的任何迹象，两人却连最微弱的一丝怀疑也不曾有过——当时不曾，日后也从不曾——怀疑维吉尔·萨姆斯实际上根本没有离开过*「芝加哥」号。
+
+初次体验心灵感应，震撼得几乎发懵，*「芝加哥」号*的官兵竟无一人察觉，那段无比精确、金刚石般澄澈的思维在措辞上有何异样。然而萨姆斯与金尼森——两位本就是一丝不苟的精确主义者——察觉到了。可是，尽管他们早有戒备，尽管他们绷紧了每一根神经提防催眠或精神暗示的任何迹象，两人却连最微弱的一丝怀疑也不曾有过——当时不曾，日后也从不曾——怀疑维吉尔·萨姆斯实际上根本没有离开过*「芝加哥」号*。
 
 ===Original===
 Samms *knew* that he boarded a lifeboat and drove it toward the shimmering haze beyond which Arisia was. Commissioner Kinnison *knew*, as surely as did every other man aboard, that Samms did those things, because he and the other officers and most of the crew watched Samms do them. They watched the lifeboat dwindle in size with distance; watched it disappear within the peculiarly iridescent veil of force which their most penetrant ultra-beam spy-rays could not pierce.
@@ -2057,7 +2056,8 @@ No sooner had he turned his Dillingham over to a smiling attendant, however, tha
 “Or you could, Rod.”
 
 ===Chinese===
-「或者说，奉送的就是你罗德。」
+
+「或者换作你也能办到，罗德。」
 
 ===Original===
 “Could be.﻿ ﻿…” The big Lensman ruminated. “But *what* a hookup! Perfectly legitimate, and with plenty of precedents﻿—and arguments, of a sort﻿—in its favor. The outer planets. Then Alpha Centauri and Sirius and Procyon and so on. Monopoly﻿—all the traffic will bear.﻿ ﻿…”
@@ -2111,7 +2111,8 @@ No sooner had he turned his Dillingham over to a smiling attendant, however, tha
 The line at the receptionist’s desk was fairly short, but even so, Samms was not allowed to wait. That highly decorative, but far-from-dumb blonde, breaking off in mid-sentence her business of the moment, turned on her charm as though it had been a battery of floodlights, pressed a stud on her desk, and spoke to the man before her and to the Lensman:
 
 ===Chinese===
-接待员台前排的队伍不算长，可即便如此，也没让萨姆斯等。那位艳光可鉴却绝非遗傻的金发美人，把手头正办的事说到一半便收了话头，把她的魅力整个儿拧亮，仿佛那是一整排泛光灯；她按了一下台面上的按钮，对眼前的男士和这位透镜人说道：
+
+接待员台前排的队伍不算长，可即便如此，也没让萨姆斯等。那位艳光可鉴却绝非愚钝的金发美人，把手头正办的事说到一半便收了话头，把她的魅力整个儿拧亮，仿佛那是一整排泛光灯；她按了一下台面上的按钮，对眼前的男士和这位透镜人说道：
 
 ===Original===
 “Excuse me a moment, please. First Lensman Samms, sir﻿ ﻿… ?”
@@ -2317,7 +2318,8 @@ Samms stared into his plate; first at the incredibly tiny apparent size of that 
 The *Chicago* slowed gently to a halt; perched motionless upon softly hissing jets. Samms directed his visibeam downward and sent along it an exploring, questing thought. Since he had never met a Rigellian in person, he could not form the mental image or pattern necessary to become en rapport with any one individual of the race. He did know, however, the type of mind which must be possessed by the entity with whom he wished to talk, and he combed the Rigellian city until he found one. The rapport was so incomplete and imperfect as to amount almost to no contact at all, but he could, perhaps, make himself understood.
 
 ===Chinese===
-『芝加哥』号轻轻减速停住；一动不动地栖在轻声嘶响的喷流上。萨姆斯把显像光束（visibeam）指向下方，沿束送出一道探察寻索的意念。他从未亲自见过任何参宿七人，无法构成与这个种族任何一个个体达成相契所需的心象或模式。不过，他要找的那位谈话语该具备何种心智，他是清楚的；于是他把那座参宿七人的城市细细梳篦了一遍，直到找出一个来。这相契粗糙残缺得几乎等于没有接触，但或许，他还能让对方明白自己的意思。
+
+「芝加哥」号轻轻减速停住；一动不动地栖在轻声嘶响的喷流上。萨姆斯把显像光束（visibeam）指向下方，沿束送出一道探察寻索的意念。他从未亲自见过任何参宿七人，无法构成与这个种族任何一个个体达成相契所需的心象或模式。不过，他要找的那位谈话对象该具备何种心智，他是清楚的；于是他把那座参宿七人的城市细细梳篦了一遍，直到找出一个来。这相契粗糙残缺得几乎等于没有接触，但或许，他还能让对方明白自己的意思。
 
 ===Original===
 “If you will excuse this possibly unpleasant and certainly unwarranted intrusion,” he thought, carefully and slowly, “I would like very much to discuss with you a matter which should become of paramount importance to all the intelligent peoples of all the planets in space.”
@@ -2341,7 +2343,8 @@ And *what* a mind! The transcendent poise; the staggeringly tremendous range and
 “Dismiss all thought of intrusion, First Lensman Samms﻿ ﻿… I have heard of you human beings, of course, but have never considered seriously the possibility of meeting one of you mind to mind. Indeed, it was reported that none of our minds could make any except the barest and most unsatisfactory contact with any of yours they chanced to encounter. It is, I now perceive, the Lens which makes this full accord possible, and it is basically about the Lens that you are here?”
 
 ===Chinese===
-「请把一切被打扰的念头抛开吧，萨姆斯首位透镜人……我当然听说过你们人类，却从未认真考虑过与你们当中一位心智对心智相会的可能性。事实上，据报告，我们的心智无论偶然遇上你们哪一位，都至多只能建立最浅薄、最不能令人满意的接触。我如今明白了：是透镜使这全然的谐和成为可能。而你到这儿来，归根结底是为着透镜的事，对不对？」
+
+「请把一切被打扰的念头抛开吧，首位透镜人萨姆斯……我当然听说过你们人类，却从未认真考虑过与你们当中一位心智对心智相会的可能性。事实上，据报告，我们的心智无论偶然遇上你们哪一位，都至多只能建立最浅薄、最不能令人满意的接触。我如今明白了：是透镜使这全然的谐和成为可能。而你到这儿来，归根结底是为着透镜的事，对不对？」
 
 ===Original===
 “It is,” and Samms went on to cover in flashing thoughts his conception of what the Galactic Patrol should be and should become. That was easy enough; but when he tried to describe in detail the qualifications necessary for Lensmanship, he began to bog down. “Force, drive, scope, of course﻿ ﻿… range﻿ ﻿… power﻿ ﻿… but above all, an absolute integrity﻿ ﻿… an ultimate incorruptibility.﻿ ﻿…” He could recognize such a mind after meeting it and studying it, but as to finding it.﻿ ﻿… It might not be in any place of power or authority. His own, and Rod Kinnison’s, happened to be; but Costigan’s was not﻿ ﻿… and both Knobos and DalNalten had made inconspicuousness a fine art.﻿ ﻿…
@@ -2461,7 +2464,8 @@ Samms was shaken by the calm finality with which the Rigellian dismissed all pos
 The telepathic line snapped and Samms turned a white and sweating face to the *Chicago*’s captain.
 
 ===Chinese===
-心灵感应线路啪地断开，萨姆斯转向『芝加哥』号的船长，面色煞白，汗涔涔而下。
+
+心灵感应线路啪地断开，萨姆斯转向「芝加哥」号的船长，面色煞白，汗涔涔而下。
 
 ===Original===
 “God, what a strain! Don’t ever try telepathy unless you positively have to﻿—especially not with such an outlandishly *different* race as these Rigellians are!”
@@ -2485,7 +2489,8 @@ Samms marked the location of Rigelston upon the vessel’s chart, then donned ea
 The airport, an extremely busy one well outside the city proper, was located easily enough, as was the spot upon which the Tellurian ship was to land. Lightly, slowly, she settled downward, her jets raving out against a gravity fully twice that of her native Earth. Those blasts, however, added little or nothing to the destruction already accomplished by the craft then lying there﻿—a torpedo-shaped cruiser having perhaps one-twentieth of the *Chicago*’s mass and bulk.
 
 ===Chinese===
-那座机场远在市区之外，繁忙至极，却毫不费事就找到了；特勒西亚飞船预定降落的那个地点也一样。她轻盈而缓慢地沉降，喷流全力咆哮，顶住足足两倍于母星地球的重力。然而那阵阵喷焰，对停在那儿的飞船已造成的破坏几乎没添什么账——那是一艘鱼雷形巡洋舰，质量和体积大约只有『芝加哥』号的二十分之一。
+
+那座机场远在市区之外，繁忙至极，却毫不费事就找到了；特勒西亚飞船预定降落的那个地点也一样。她轻盈而缓慢地沉降，喷流全力咆哮，顶住足足两倍于母星地球的重力。然而那阵阵喷焰，对停在那儿的飞船已造成的破坏几乎没添什么账——那是一艘鱼雷形巡洋舰，质量和体积大约只有「芝加哥」号的二十分之一。
 
 ===Original===
 The superdreadnaught landed, sinking into the hard, dry ground to a depth of some ten or fifteen feet before she stopped. Samms, en rapport with the entity who was to be his escort, made a flashing survey of the mind so intimately in contact with his own. No use. This one was not and never could become Lensman material. He climbed heavily down the ladder. This double-normal gravity made the going a bit difficult, but he could stand that a lot better than some of the other things he was going to have to take. The Rigellian equivalent of an automobile was there, waiting for him, its door invitingly open.
@@ -2527,7 +2532,8 @@ The Lensman climbed, not easily or joyously, into that grimly forbidding black i
 And it was. The darkness vanished; through the unexplainable perceptive sense of the Rigellian he could “see” everything﻿—he had a practically perfect three-dimensional view of the entire circumambient sphere. He could see both the inside and the outside of the ground car he was in and of the immense spaceship in which he had come to Rigel IV. He could see the bearings and the wrist-pins of the internal-combustion engine of the car, the interior structure of the welds that held the steel plates together, the busy airport outside, and even deep into the ground. He could see and study in detail the deepest-buried, most heavily shielded parts of the atomic engines of the *Chicago*.
 
 ===Chinese===
-也确实好得不能再好。黑暗消失了；借着参宿七人那无从解释的感知觉，他能『看见』一切——他对周遭整个球域握有一幅近乎完美的三维图景。他乘坐的这辆地面车，以及载他来参宿七四号星的那艘巨舰，里里外外都看得分明。他能看见车内燃机的轴承和活塞销，看见把钢板连成一体的焊缝的内部构造，看见外面繁忙的机场，甚至看进地层深处。『芝加哥』号原子引擎埋藏最深、屏蔽最严的各个部件，他也能一一细察。
+
+也确实好得不能再好。黑暗消失了；借着参宿七人那无从解释的感知觉，他能「看见」一切——他对周遭整个球域握有一幅近乎完美的三维图景。他乘坐的这辆地面车，以及载他来参宿七四号星的那艘巨舰，里里外外都看得分明。他能看见车内燃机的轴承和活塞销，看见把钢板连成一体的焊缝的内部构造，看见外面繁忙的机场，甚至看进地层深处。「芝加哥」号原子引擎埋藏最深、屏蔽最严的各个部件，他也能一一细察。
 
 ===Original===
 But he was wasting time. He could also plainly see a deeply-cushioned chair, designed to fit a human body, welded to a stanchion and equipped with half a dozen padded restraining straps. He sat down quickly; strapped himself in.
@@ -2569,7 +2575,8 @@ The door banged shut with a clangor which burst through spacesuit and earplugs w
 “The vibrations in the atmosphere, from sixteen cycles per second up to about nine or ten thousand.” He explained what a second was. “My nervous system is very sensitive to those vibrations. But I expected them and shielded myself against them as adequately as I could. Nothing can be done about them. Go ahead.”
 
 ===Chinese===
-「就是大气中的振动，从每秒十六周直到大约九千或一万周。」他解释了『秒』是什么。「我的神经系统对那些振动极其敏感。不过我早有预料，也尽了最大可能给自己做了防护。那是没法子的事。只管照常开你的。」
+
+「就是大气中的振动，从每秒十六周直到大约九千或一万周。」他解释了「秒」是什么。「我的神经系统对那些振动极其敏感。不过我早有预料，也尽了最大可能给自己做了防护。那是没法子的事。只管照常开你的。」
 
 ===Original===
 “Atmospheric vibrations? *Atmospheric* vibrations? Atmospheric *vibrations*?” The driver marveled, and concentrated upon this entirely new concept while he﻿—
@@ -2621,7 +2628,8 @@ The door banged shut with a clangor which burst through spacesuit and earplugs w
 One of the nearby mounds lost its opacity. It was filled with swirling, gyrating bands and streamers of energy so vivid and so solid as to resemble fabric; with wildly hurtling objects of indescribable shapes and contours; with brilliantly flashing symbols which Samms found, greatly to his surprise, made sense﻿—not through the Rigellian’s mind, but through his own Lens:
 
 ===Chinese===
-近旁一座『土丘』褪去了不透明。它里面满是回旋飞卷的能带与能流，鲜明而质实得宛如织物；满是狂乱飞掠、形状轮廓难以名状的物象；满是灿然闪烁的符号——令萨姆斯大吃一惊的是，这些符号竟然看得懂——不是经由参宿七人的心智，而是经由他自己的透镜：
+
+近旁一座「土丘」褪去了不透明。它里面满是回旋飞卷的能带与能流，鲜明而质实得宛如织物；满是狂乱飞掠、形状轮廓难以名状的物象；满是灿然闪烁的符号——令萨姆斯大吃一惊的是，这些符号竟然看得懂——不是经由参宿七人的心智，而是经由他自己的透镜：
 
 ===Original===
 “**Eat Teegmee’s Food!**”
@@ -2663,7 +2671,8 @@ And then﻿—it chanced to be daylight at the time﻿—Samms saw a tangle of f
 He realized then that through his guide’s sense of perception he had been “seeing” only in shades of gray, that to these people “visible” light differed only in wavelength from any other band of the complete electromagnetic spectrum of vibration.
 
 ===Chinese===
-他这才明白：方才经由向导的感知觉，他一直『看见』的只是浓淡不一的灰影；而对这些人来说，『可见』光同整个电磁振动频谱上其他任何波段的差别，只在波长而已。
+
+他这才明白：方才经由向导的感知觉，他一直「看见」的只是浓淡不一的灰影；而对这些人来说，「可见」光同整个电磁振动频谱上其他任何波段的差别，只在波长而已。
 
 ===Original===
 Strained and tense, the Lensman followed his escort along a narrow catwalk, through a wall upon which riveters and welders were busily at work, into a room practically without walls and ceiled only by story after story of huge I-beams. Yet *this* was the meeting-place; almost a hundred Rigellians were assembled there!
@@ -2741,13 +2750,15 @@ Samms closed his eyes to the riot of clashing colors, deafened himself by main s
 The meeting was dismissed. The same entity who had been Samms’ chauffeur on the inbound trip drove him back to the *Chicago*, driving as “slowly” and as “carefully” as before. Nor, this time, did the punishment take such toll, even though Samms knew that each terrific lunge and lurch was adding one more bruise to the already much-too-large collection discoloring almost every square foot of his tough hide. He had succeeded, and the thrill of success had its usual analgesic effect.
 
 ===Chinese===
-集会散了。来程中给萨姆斯当过司机的那位存在，又载着他折回『芝加哥』号，开得同来时一样『慢』、一样『小心』。而这一回，这份罪也不那么折磨人了——尽管萨姆斯知道，每一次骇人的猛冲猛拐，都在给那批早已多得离谱、几乎把他硬皮上每一平方英尺都染了色的乌青再添一枚新丁。他成功了，而成功的兴奋自有它一贯的止痛功效。
+
+集会散了。来程中给萨姆斯当过司机的那位存在，又载着他折回「芝加哥」号，开得同来时一样「慢」、一样「小心」。而这一回，这份罪也不那么折磨人了——尽管萨姆斯知道，每一次骇人的猛冲猛拐，都在给那批早已多得离谱、几乎把他硬皮上每一平方英尺都染了色的乌青再添一枚新丁。他成功了，而成功的兴奋自有它一贯的止痛功效。
 
 ===Original===
 The *Chicago*’s captain met him in the airlock and helped him remove his suit.
 
 ===Chinese===
-『芝加哥』号的船长在气闸里迎上他，帮他把航天服卸了下来。
+
+「芝加哥」号的船长在气闸里迎上他，帮他把航天服卸了下来。
 
 ===Original===
 “Are you *sure* you’re all right, Samms?” Winfield was no longer the formal captain, but a friend. “Even though you didn’t call, we were beginning to wonder﻿ ﻿… you look as though you’d been to a Valerian clambake, and I sure as hell don’t like the way you’re favoring those ribs and that left leg. I’ll tell the boys you got back in A-prime shape, but I’ll have the doctors look you over, just to make sure.”
@@ -2845,7 +2856,8 @@ Herkimer Third, although no little of a Don Juan, was a highly polished, smoothl
 There were some things, however, that Herkimer Herkimer Third did not know. That Virgilia Samms was the most accomplished muscle-reader of her times. That she was so close to him, not because of his manly charm, but because only in that position could she do her prodigious best. That she could work with her eyes alone, but in emergencies, when fullest possible results were imperative, she had to use her exquisitely sensitive fingers and her exquisitely tactile skin. That she had studied intensively, and had tabulated the reactions of, each of the entities on her list. That she was now, with his help, fitting those reactions into a pattern. And finally, that that pattern was beginning to assume the grim shape of **murder**!
 
 ===Chinese===
-然而，有几件事，是赫基默·赫基默三世不知道的。不知道维吉莉亚·萨姆斯是她那个时代造诣最深的肌读大师（muscle-reader）。不知道她贴他这么近，并非贪图他的须眉魅力，而是唯有贴到这个位置，她才能施展她的浑身绝解。不知道她单凭一双眼睛也能行事，但遇上紧急关头、非要榨出最完全的结果不可时，还须动用那双敏锐至极的手指，和那身触感至敏的肌肤。不知道她早已对单子上每一位人物下过苦功，将各人的反应一一制成表格。不知道她此刻正借着他这条臂膀，把那些反应一一拼进一幅图样。而最后一件他不知道的是：那幅图样，正开始显出**谋杀**的狰狞轮廓！
+
+然而，有几件事，是赫基默·赫基默三世不知道的。不知道维吉莉亚·萨姆斯是她那个时代造诣最深的肌读大师（muscle-reader）。不知道她贴他这么近，并非贪图他的须眉魅力，而是唯有贴到这个位置，她才能施展她的浑身解数。不知道她单凭一双眼睛也能行事，但遇上紧急关头、非要榨出最完全的结果不可时，还须动用那双敏锐至极的手指，和那身触感至敏的肌肤。不知道她早已对单子上每一位人物下过苦功，将各人的反应一一制成表格。不知道她此刻正借着他这条臂膀，把那些反应一一拼进一幅图样。而最后一件他不知道的是：那幅图样，正开始显出**谋杀**的狰狞轮廓！
 
 ===Original===
 And Virgilia Samms, working now for something far more urgent and vastly more important than a figmental Galactic Patrol, hoped desperately that this Herkimer was not a muscle-reader too; for she knew that she was revealing her secrets even more completely than was he. In fact, if things got much worse, he could not help but feel the pounding of her heart﻿ ﻿… but she could explain that easily enough, by a few appropriate wiggles﻿ ﻿… No, he wasn’t a reader, definitely not. He wasn’t watching the right places; he was looking where that gown had been designed to make him look, and nowhere else﻿ ﻿… and no telltale muscles lay beneath any part of either of his hands.
@@ -3589,7 +3601,8 @@ There was a pause, broken by the Martian, but not by a thought directed at any o
 “One more question, Miss Samms?” DalNalten asked. “Have you detected any indications that there may be some connection between either Ossmen or Morgan and any officer or executive of Interstellar Spaceways?”
 
 ===Chinese===
-「再问一问，萨姆斯小姐？」达尔纳尔滕问。「您可曾测得任何迹象，显示奥斯门或摩根两人中无论哪一位，同星际航线公司的任何军官或主管之间，可能有什么瓜葛？」
+
+「再问一问，萨姆斯小姐？」达尔纳尔滕问。「您可曾测得任何迹象，显示奥斯门或摩根两人中无论哪一位，同星际航线公司的任何高管或主管之间，可能有什么瓜葛？」
 
 ===Original===
 “*Spaceways!* Isaacson?” Jill caught her breath. “Why﻿ ﻿… nobody even thought of such a thing﻿—at least, nobody ever mentioned it to me﻿—I never thought of making any such tests.”
@@ -3861,9 +3874,8 @@ Herkimer refrained tactfully from answering the savage question. Morgan drummed 
 “That’s a nice hunk of understatement, boss. But notice one beautiful thing about this story?” Herkimer grinned maliciously. “It lets us pass the buck to Big Jim Towne. We can be﻿—and will be﻿—sore as hell because he picks such weak-sister characters to do his killings!”
 
 ===Chinese===
-「好一记轻描淡写，老板。不过注意到这套说辞里的一桩妙处没有？」赫基默不怀好意地咧嘴一笑。「它让咱们把皮球踢给大吉姆·汤恩（Big Jim Towne）。咱们可以——而且一定会——火冒三丈，怪他挑了这么些怂包软蛋，来干他杀人的营生！」
 
----
+「好一记轻描淡写，老板。不过注意到这套说辞里的一桩妙处没有？」赫基默不怀好意地咧嘴一笑。「它让咱们把皮球踢给大吉姆·汤恩（Big Jim Towne）。咱们可以——而且一定会——火冒三丈，怪他挑了这么些怂包软蛋，来干他杀人的营生！」
 
 ===Original===
 In the heavily armored improvised ambulance, Virgil Samms sat up and directed a thought at his friend Kinnison, finding his mind a turmoil of confusion.
@@ -4103,7 +4115,8 @@ The thought was never finished, for Samms had already gone ahead. Simultaneously
 “The Galactic Council is now assembled. Do you, Roderick K. Kinnison, promise to uphold, in as much as you conscientiously can and with all that in you lies, the authority of this Council throughout all space?”
 
 ===Chinese===
-「银河委员会现已集会。罗德里克·金·金尼森，你可愿承诺——凭良知竭尽所能、倾你全部所有——在全太空之内维护本委员会的权威？」
+
+「银河委员会现已集会。罗德里克·K·金尼森，你可愿承诺——凭良知竭尽所能、倾你全部所有——在全太空之内维护本委员会的权威？」
 
 ===Original===
 “I promise.”
@@ -4511,9 +4524,8 @@ And as he stared, chilled and shaken, at that indescribably terrific spectacle, 
 “I was afraid so, from that shape. Rodebush was about the only one who saw it coming﻿ ﻿… well, we’ll have to redesign and rebuild﻿ ﻿…”
 
 ===Chinese===
-「我一瞧那外形，就有这份担心。当初看出这一手来的，差不多只有罗德布什一个……好吧，咱们只好重新设计、重新建造……」
 
----
+「我一瞧那外形，就有这份担心。当初看出这一手来的，差不多只有罗德布什一个……好吧，咱们只好重新设计、重新建造……」
 
 ===Original===
 Port Admiral Kinnison, shortly after directing the foregoing thought, leaned back in his chair and smiled. The battle was practically over. The Hill had come through. The Rodebush-Bergenholm fields had held her together through the most God-awful session of saturation atomic bombing that any world had ever seen or that the mind of man had ever conceived. And the counter-forces had kept the interior rock from flowing like water. So far, so good.
@@ -4683,9 +4695,8 @@ The Lensman demonstrated and the reporter went on:
 “If I did have, do you think I’d be standing here talking to you?”
 
 ===Chinese===
-「倘若有的话，你以为我还会站在这儿跟你闲磕牙？」
 
----
+「倘若有的话，你以为我还会站在这儿跟你闲磕牙？」
 
 ===Original===
 First Lensman Samms sat in his private quarters and thought.
@@ -5695,9 +5706,8 @@ Samms’ mind raced. From two entirely different angles of approach, Jill and he
 “I’ve got a dozen more things to check with you,” he went on, almost without a pause, “but since this leadership matter is the only one in which my experience would affect your judgment, I had better tell you about what happened today.﻿ ﻿…”
 
 ===Chinese===
-「我还有一打别的事要跟你核对，」他几乎未歇一口气地接着说，「不过既然这个首领问题，是唯一一桩我的亲身经历会影响你判断的事，我还是先把今天发生的事讲给你听吧。……」
 
----
+「我还有一打别的事要跟你核对，」他几乎未歇一口气地接着说，「不过既然这个首领问题，是唯一一桩我的亲身经历会影响你判断的事，我还是先把今天发生的事讲给你听吧。……」
 
 ===Original===
 Tuesday came, and hour fourteen hundred; and Samms strode into an office. There was a big, clean desk; a wiry, intense, gray-haired man.
@@ -5985,7 +5995,8 @@ Slower and slower he crept downward, his tension mounting infinitely faster than
 Nine hundred﻿ ﻿… nine hundred forty. The boat “hit the drink” with a crashing, splashing impact. Its pace was slow enough, however, and the liquid was deep enough, so that no damage was done. Samms applied a little driving power and swung his craft’s sharp nose into the line toward the sun. The little ship plowed slowly forward, as nearly just awash as Samms could keep her; grounded as gently as a river steamboat upon a mud-flat. The starkly incredible downpour slackened; the Lensman knew that the second critical moment was at hand.
 
 ===Chinese===
-九百……九百四。小艇「砸进酒里」，轰然巨响、飞溅如瀑。好在速度足够慢，液体也足够深，艇身毫发无伤。萨姆斯略施驱动力，把艇首的利刃转上朝向太阳的航线。小船缓缓犁行，艇身让萨姆斯把持得几乎恰好没入水面；像内河汽船搁上泥滩一般轻轻坐底。那赤裸裸难以置信的倾盆大雨渐趋收敛；透镜人知道，第二个生死关头到了。
+
+九百……九百四。小艇「一头扎进海里」，轰然巨响、飞溅如瀑。好在速度足够慢，液体也足够深，艇身毫发无伤。萨姆斯略施驱动力，把艇首的利刃转上朝向太阳的航线。小船缓缓犁行，艇身让萨姆斯把持得几乎恰好没入水面；像内河汽船搁上泥滩一般轻轻坐底。那赤裸裸难以置信的倾盆大雨渐趋收敛；透镜人知道，第二个生死关头到了。
 
 ===Original===
 “Strap down, men, until we see what this wind is going to do to us.”
@@ -6823,13 +6834,15 @@ A small, black scout-ship, commanded jointly by Master Pilot John K. Kinnison an
 “Huh? Beauties? Plural? Next time I see a party whose pictures are cluttering up this whole ship I’ll tell her about your polygamous ideas. I’ll ignore that crack about my mustache, though, since you can’t raise one of your own. I’m ignoring you, too﻿—like this, see?” Ostentatiously turning his back upon the lounging Kinnison, Northrop stepped carefully over three or four breadboard hookups and stared into the plate over the watch officer’s shoulder. He then studied the chart. “*Was ist los*, Stu? I don’t see a thing.”
 
 ===Chinese===
-「啊？美？还复数？下回我见到那位照片贴满全舰的姑娘，我要把你这套一夫多妻的念头讲给她听。不过你损我小胡子那一句，我就不计较了，反正你自己连一根都蓄不起来。我也不理你了——就这样，瞧见没？」诺斯罗普大张旗鼓地把背转向懒洋洋躺坐着的金尼森，小心翼翼迈过三四组试验电路板，从值班军官的肩头上方盯进显像板里。接着他又研究起星图来。「*Was ist los*（出什么事了），斯图（Stu）？我什么也没瞧见。」
+
+「啊？美人？还复数？下回我见到那位照片贴满全舰的姑娘，我要把你这套一夫多妻的念头讲给她听。不过你损我小胡子那一句，我就不计较了，反正你自己连一根都蓄不起来。我也不理你了——就这样，瞧见没？」诺斯罗普大张旗鼓地把背转向懒洋洋躺坐着的金尼森，小心翼翼迈过三四组试验电路板，从值班军官的肩头上方盯进显像板里。接着他又研究起星图来。「*Was ist los*（出什么事了），斯图（Stu）？我什么也没瞧见。」
 
 ===Original===
 “More Jack’s line than yours, Mase. This system we’re headed for is a triple, and the chart says it’s a double. Natural enough, of course. This whole region is unexplored, so the charts are astronomicals, not surveys. But that makes us Prime Discoverers, and our Commanding Officer﻿—and the book says ‘Officer,’ not ‘Officers’﻿—has got to.﻿ ﻿…”
 
 ===Chinese===
-「这更该是杰克的差事，不是你的，梅斯。我们正驶向的这个星系是三合星，星图上却标着双星。这当然不足为怪。整个这一带都未经勘察，所以星图是天测图，不是测绘图。但这样一来我们就是首席发现者（Prime Discoverers）了，而我们的指挥官——条令上写的是单数『Officer』，不是复数『Officers』——就必须……」
+
+「这更该是杰克的差事，不是你的，梅斯。我们正驶向的这个星系是三合星，星图上却标着双星。这当然不足为怪。整个这一带都未经勘察，所以星图是天测图，不是测绘图。但这样一来我们就是首席发现者（Prime Discoverers）了，而我们的指挥官——条令上写的是单数『军官』（Officer），不是复数『军官们』（Officers）——就必须……」
 
 ===Original===
 “That’s me, now,” Jack announced, striding grandly toward the plate. “Amscray, oobsbay. *I* will name the baby. *I* will report. *I* will go down in history.﻿ ﻿…”
@@ -7159,7 +7172,8 @@ It struck the barrier and stopped. That is, its forward motion stopped, but its 
 The creature, now in the shadow of the ’Troncist’s helmet, slowed down abruptly﻿—went limp﻿—collapsed.
 
 ===Chinese===
-那小东西这时处在『小诺电子师』头盔的阴影里，骤然慢了下来——瘫软——瘫倒。
+
+那小东西这时处在「小诺电子师」头盔的阴影里，骤然慢了下来——瘫软——瘫倒。
 
 ===Original===
 “Get out of his light!” Jack snapped, and pushed his friend violently away; and as the vicious sunlight struck it, the native revived and began to revolve as vigorously as before. “I’ve got a hunch. Sounds screwy﻿—never heard of such a thing﻿—but it acts like an energy-converter. Eats energy, raw and straight. No storage capacity﻿—on this world he wouldn’t need it﻿—a few more seconds in the shade would probably have killed him, but there’s no shade here. Therefore, he can’t be dangerous.”
@@ -7285,7 +7299,8 @@ Jack liberated his captive and aimed it to pass within a few feet of one of the 
 Samms explained rapidly, concluding: “So I would like to have you throw a globe of scouts around this whole Zabriskan system. One detet1 out and one detet apart, so as to be able to slap a tracer onto any ship laying a beam to this planet, from any direction whatever. It would not take too many scouts, would it?”
 
 ===Chinese===
-萨姆斯迅速说明，末了道：「所以我想请你围着这整个扎布里斯卡星系撒一圈侦察舰。在外一 detet1 处、彼此相隔一 detet，这样无论哪个方向，只要有飞船朝这颗行星架设波束，都能给它贴上一具示踪器。这用不了太多侦察舰，对吧？」
+
+萨姆斯迅速说明，末了道：「所以我想请你围着这整个扎布里斯卡星系撒一圈侦察舰。在外一 detet（自造距离单位，指一艘飞船能探测到另一艘的距离，详见尾注）处、彼此相隔一 detet，这样无论哪个方向，只要有飞船朝这颗行星架设波束，都能给它贴上一具示踪器。这用不了太多侦察舰，对吧？」
 
 ===Original===
 “No; but it wouldn’t be worth while.”
@@ -7375,7 +7390,8 @@ Then Jill. “I can’t prove it, any more than I could before, but I’m pretty
 “The fact seems to be that Morgan has always had all the left-wingers of the Nationalists under his thumb. Now he and his man Friday, Representative Flierce, are wooing all the radicals and so-called liberals on our side of both Senate and House﻿—a new technique for him﻿—and they’re offering plenty of the right kind of bait. He has the commentators guessing, but there’s no doubt whatever in my mind that he is aiming at next Election Day and our Galactic Council.”
 
 ===Chinese===
-「事实似乎是，摩根向来把国家派的整个左翼攥在手心里。如今他带着他的贴身跟班、众议员弗利尔斯（Representative Flierce），正向我们这一边参众两院的激进派和所谓自由派大献殷勤——这对他是个新招数——而且他们抛出的诱饵相当对路。评论员们被他弄得满腹狐疑，但我心里毫无疑问：他瞄准的是下一个大选日和我们的银河委员会。」
+
+「事实似乎是，摩根向来把国家派的整个左翼攥在手心里。如今他带着他的贴身跟班、弗利尔斯众议员（Representative Flierce），正向我们这一边参众两院的激进派和所谓自由派大献殷勤——这对他是个新招数——而且他们抛出的诱饵相当对路。评论员们被他弄得满腹狐疑，但我心里毫无疑问：他瞄准的是下一个大选日和我们的银河委员会。」
 
 ===Original===
 “And you and Dronvire are sitting idly by, doing nothing, of course?”
@@ -7611,7 +7627,8 @@ Samms thought for minutes. “No﻿ ﻿… not yet, at least. We don’t know 
 “Little enough,” Samms agreed. “Of the three main divisions, only the political aspect is at all clear. In the drug division, we know where thionite comes from and where it is processed, and Eridan may be﻿—probably is﻿—another link. On the other end, we know a lot of peddlers and a few middlemen﻿—nobody higher. We have no actual knowledge whatever as to who the higher-ups are or how they work; and it’s the bosses we want. Concerning the pirates, we know even less. ‘Murgatroyd’ may be no more a man’s name than ‘zwilnik’ is.﻿ ﻿…”
 
 ===Chinese===
-「是够少的，」萨姆斯承认。「三大板块里，只有政治这一块总算清楚。毒品这一块，我们知道塞奥尼特从哪里来、在哪里加工，而厄里丹可能——多半就是——又一环。在另一头，我们认识一大堆贩子和几个中间人——再往上就没有了。那些高层是谁、怎么运作，我们没有任何实际了解；可我们要的正是那帮头子。至于海盗，我们知道得更少。「默加特罗伊德」未必真是一个人名，正如「兹维尔尼克」也未必一样。……」
+
+「是够少的，」萨姆斯承认。「三大板块里，只有政治这一块总算清楚。毒品这一块，我们知道塞奥尼特从哪里来、在哪里加工，而厄里丹可能——多半就是——又一环。在另一头，我们认识一大堆贩子和几个中间人——再往上就没有了。那些高层是谁、怎么运作，我们没有任何实际了解；可我们要的正是那帮头子。至于海盗，我们知道得更少。『默加特罗伊德』未必真是一个人名，正如『兹维尔尼克』也未必一样。……」
 
 ===Original===
 “Before you get too far away from the subject, what are you going to do about Eridan?”
@@ -7629,7 +7646,8 @@ Samms thought for minutes. “No﻿ ﻿… not yet, at least. We don’t know 
 “Check. Particularly since it explains so beautifully the merry-go-round they have been on so long﻿—chasing the same packages of dope backwards and forwards so many times that the corners of the boxes got worn round. We’ve got to get the top men, and they’re smart. Which reminds me﻿—Morgan as Big Boss does not square up with the Morgan that you and Fairchild smacked down so easily when he tried to investigate the Hill. A loud-mouthed, chiseling politician might have a lockbox full of documentary evidence about party bosses and power deals and chorus girls and Martian tekkyl coats, but the man we’re after very definitely would not.”
 
 ===Chinese===
-「同意。尤其它还把他们哥俩这么久以来坐的这趟旋转木马解释得明明白白——同一批毒品包裹来回追了多少趟，连箱子的棱角都磨圆了。咱们必须抓到顶上的那些人，而他们精得很。这倒提醒我了——摩根当大老板，跟你和费尔柴尔德在他想调查「山丘」基地时轻轻松松就摁下去的那个摩根，对不上号。一个大嗓门、揩油水的政客，保险箱里也许塞满了关于党魁、权钱交易、歌舞队女郎和火星特基尔皮大衣的白纸黑字；可咱们要找的那个人，是绝对不会有的。」
+
+「同意。尤其它还把他们哥俩这么久以来坐的这趟旋转木马解释得明明白白——同一批毒品包裹来回追了多少趟，连箱子的棱角都磨圆了。咱们必须抓到顶上的那些人，而他们精得很。这倒提醒我了——摩根当大老板，跟你和费尔柴尔德在他想调查『山丘』基地时轻轻松松就摁下去的那个摩根，对不上号。一个大嗓门、揩油水的政客，保险箱里也许塞满了关于党魁、权钱交易、歌舞队女郎和火星特基尔皮大衣的白纸黑字；可咱们要找的那个人，是绝对不会有的。」
 
 ===Original===
 “You’re telling me?” This point was such a sore one that Samms relapsed into idiom. “The boys should have cracked that box a week ago, but they struck a knot. I’ll see if they know anything yet. Tune in, Rod. Ray!” He Lensed a thought at his cousin.
@@ -7671,9 +7689,8 @@ Samms thought for minutes. “No﻿ ﻿… not yet, at least. We don’t know 
 “Just that we have very little to go on, except for the kind of stuff they seem to like best, and the fact that even armed escorts have not been able to protect certain types of shipments of late. The escorts, too, have disappeared. But with these facts as bases, it seems to me that we could arrange something, perhaps like this.﻿ ﻿…”
 
 ===Chinese===
-「只是这么回事：我们手头的依据极少，只知道他们似乎最垂涎哪一类货物，还有近来连武装护航都保不住某些特定货运这一事实。连护航舰本身也失踪了。不过，以这些事实为基础，依我看我们完全可以布置一个局，也许像这样。……」
 
----
+「只是这么回事：我们手头的依据极少，只知道他们似乎最垂涎哪一类货物，还有近来连武装护航都保不住某些特定货运这一事实。连护航舰本身也失踪了。不过，以这些事实为基础，依我看我们完全可以布置一个局，也许像这样。……」
 
 ===Original===
 A fast, sleek freighter and a heavy battle-cruiser bored steadily through the interstellar void. The merchantman carried a fabulously valuable cargo: not bullion or jewels or plate of price, but things literally above price﻿—machine tools of highest precision, delicate optical and electrical instruments, fine watches and chronometers. She also carried First Lensman Virgil Samms.
@@ -7841,7 +7858,8 @@ He threw away two of his axes. The two empty arms reached out, each curling arou
 Dronvire tuned his mind to that of the pirate and probed. Although dying, the pirate captain offered fierce resistance, but the Rigellian was not alone. Attuned to his mind, working smoothly with it, giving it strengths and qualities which no Rigellian ever had had or ever would have, were the two strongest minds of Earth: that of Rod the Rock Kinnison, with the driving force, the indomitable will, the transcendent urge of all human heredity; and that of Virgil Samms, with all that had made him First Lensman.
 
 ===Chinese===
-德龙维尔把心智调谐到那海盗的频率，探了进去。海盗船长虽已垂死，抵抗却凶猛异常；但参宿七人并非孤军。与他心智相谐、运转如一、赋予他任何参宿七人从未拥有也永不会拥有的力量与特质的，是地球上两颗最强大的心智：一颗属于『磐石』罗德·金尼森，带着全部人类血统的驱动力、不屈意志与超拔冲劲；一颗属于维吉尔·萨姆斯，带着成就他首位透镜人的一切。
+
+德龙维尔把心智调谐到那海盗的频率，探了进去。海盗船长虽已垂死，抵抗却凶猛异常；但参宿七人并非孤军。与他心智相谐、运转如一、赋予他任何参宿七人从未拥有也永不会拥有的力量与特质的，是地球上两颗最强大的心智：一颗属于「磐石罗德」金尼森，带着全部人类血统的驱动力、不屈意志与超拔冲劲；一颗属于维吉尔·萨姆斯，带着成就他首位透镜人的一切。
 
 ===Original===
 “**Tell!**” that terrific triple mind demanded, with a force which simply could not be denied. “**Where are you from?** Resistance is useless; yours or that of those whom you serve. Your bases and powers are smaller and weaker than ours, since Spaceways is only a corporation and we are the Galactic Patrol. **Tell! Who are your bosses? Tell﻿—tell!**”
@@ -8077,7 +8095,8 @@ Kinnison swung around, fingered a book out of a matched set, and riffled its lea
 “You talk as though the situations were comparable. They aren’t. Instead of giving up an insignificant fraction of their national sovereignty, all nations will have to give up practically all of it. They will have to change their thinking from a National to a Galactic viewpoint; will have to become units in a Galactic Civilization, just as counties used to be units of states, and states are units of the continents. The Galactic Patrol will not be able to stop at being the supreme and only authority in inter-systemic affairs. It is bound to become intra-systemic, intra-planetary, and intra-continental. Eventually, it must and it shall be the *sole* authority, except for such purely local organizations as city police.”
 
 ===Chinese===
-「你说得好像两种局面可以相提并论。并非如此。各国要放弃的不是国家主权里无足轻重的一小角，而是几乎全部。它们必须把思维从国家本位转到银河本位；必须成为银河文明的组成单元，就像县从前是州的单元、州又是大陆的单元一样。银河巡逻队不可能止步于做跨恒星系事务中至高且唯一的权威。它注定要深入恒星系内、行星内、大陆内部。最终，它必须、也必将成为*唯一*的权威，只把城市管理之类纯地方性组织除外。」
+
+「你说得好像两种局面可以相提并论。并非如此。各国要放弃的不是国家主权里无足轻重的一小角，而是几乎全部。它们必须把思维从国家本位转到银河本位；必须成为银河文明的组成单元，就像县从前是州的单元、州又是大陆的单元一样。银河巡逻队不可能止步于做跨恒星系事务中至高且唯一的权威。它注定要深入恒星系内、行星内、大陆内部。最终，它必须、也必将成为*唯一*的权威，只把城市警察之类纯地方性组织除外。」
 
 ===Original===
 “*What* a program!” Kinnison thought silently for minutes. “But I’m still betting that you can bring it off.”
@@ -8389,7 +8408,8 @@ Kinnison mimicked savagely the demagogue’s round and purple tones as he went o
 “Perhaps﻿—slightly﻿—but we’re not afraid of that. And finally, you said you’d like to kick Morgan from here to Andromeda. How would you like to kick him from Panama City to the North Pole?”
 
 ===Chinese===
-「也许——有一点——但我们不怕这个。最后，你说过想摩根从这里一路踹到仙女座。那么，把他从巴拿马城踹到北极去，你觉得如何？」
+
+「也许——有一点——但我们不怕这个。最后，你说过想把摩根从这里一路踹到仙女座。那么，把他从巴拿马城踹到北极去，你觉得如何？」
 
 ===Original===
 “I said it, and I wasn’t just warming up my jets, either. I’d like it.” The big Lensman’s nostrils flared, his lips thinned. “By God, Virge, I will!”
@@ -8809,9 +8829,8 @@ They were to laugh, later, at the incongruity of that threat, but it did produce
 She gulped twice before she could speak. “It comes from﻿—ulp!﻿—Arisia. I haven’t got one myself, so I don’t know very much﻿—ulp!﻿—about it at first hand, but from what the boys tell me it must be.﻿ ﻿…”
 
 ===Chinese===
-她干咽了两下才开得了口。「它是从——呃！——阿里西亚来的。我自己没有透镜，所以第一手的情况——呃！——我知道得不多，不过听小伙子们说，它想必是……」
 
----
+她干咽了两下才开得了口。「它是从——呃！——阿里西亚来的。我自己没有透镜，所以第一手的情况——呃！——我知道得不多，不过听小伙子们说，它想必是……」
 
 ===Original===
 Outside the building three black forms arrowed downward. Northrop and young Kinnison stopped at the sixth level; Costigan went on down to take care of the guards.
@@ -8829,7 +8848,8 @@ Outside the building three black forms arrowed downward. Northrop and young Kinn
 Neither made any reply; they were both too busy. The two thugs standing behind the steel chair, being armed openly, went first; then Jack put a bullet through Herkimer’s head. But Northrop was not content with that. He slid the pin to “full automatic” and ten more heavy slugs tore into the falling body before it struck the floor.
 
 ===Chinese===
-两人谁也没答话——都忙得顾不上。站在钢椅后面的那两名打手明着带了枪，最先被撂倒；接着杰克一枪打穿了赫基默的脑袋。可诺斯罗普犹嫌不足。他把快慢机拨到『全自动』，在那具躯体砸到地板之前，又有十发重型弹头撕裂了它。
+
+两人谁也没答话——都忙得顾不上。站在钢椅后面的那两名打手明着带了枪，最先被撂倒；接着杰克一枪打穿了赫基默的脑袋。可诺斯罗普犹嫌不足。他把快慢机拨到「全自动」，在那具躯体砸到地板之前，又有十发重型弹头撕裂了它。
 
 ===Original===
 Three quick slashes and the girl was free.
@@ -8922,21 +8942,36 @@ And that night, in an obscure boardinghouse, Mr. George Washington Jones, after
 ===Chinese===
 
 即便在大使舞会上发生的那般暴力场面中，他也设法做到了不引人瞩目。他的透镜从未示人。除了透镜人——以及克莉奥与吉尔——没人知晓他拥有透镜；而透镜人——以及克莉奥与吉尔——向来守口如瓶。尽管他冷静地确信眼前的伯肯菲尔德并非寻常面试官，但他同样坚信，铀业公司的调查员所查到的，恰恰分毫不差就是巡逻队想要他们查到的全部。
+
 「所以呢？」琼斯的神色发生了微妙的变化，倒并非受那道敏锐目光所迫。「这正是我想要的——一个机会。我可以从最底层干起，你想让我下沉到多低都行。」
+
 「我们的广告里说厄里丹的机会无限，这句句是实情。」伯肯菲尔德字斟句酌。「就你而言，机会要么绝对无限，要么为零，完全取决于你自己。」
+
 「我明白。」这位虚构的乔治·琼斯先生履历里可没写着愚钝。「用不着你把蓝图画得那么明白。」
+
 「我看你行。」面试官首肯般地点了点头。「尽管如此，我必须把我们的立场交代清楚。如果那桩失足——咱们就说是意外？——当真只是意外，你跟着我们大有可为。如果你胆敢玩弄花招，你活不了多久，也没人会在意你的死活。」
+
 「很公道。」
+
 「你愿意从基层做起的态度值得赞赏，事实上，从一线一步步爬上来的人往往是最优秀的管理层；至少在我们这行是如此。你到底愿意从多底层起步？」
+
 「你们能有多底层？」
+
 「我看扒矿工就够低了；而且凭你的体格和肉眼可见的力气，这也是最合乎逻辑的差事。」
+
 「扒矿工？」
-「就是在矿坑里用铲车扒矿的人。在入职培训与转运流程上，我们对你也绝不会破例。」
+
+「就是在矿坑里用铲矿机扒矿的人。在入职培训与转运流程上，我们对你也绝不会破例。」
+
 「理当如此。」
+
 「拿这张条子去 6217 室找考尔金斯先生。他会带你过一套标准流程。」
+
 当天夜里，在一间不起眼的寄宿公寓里，乔治·华盛顿·琼斯先生在用特勤特制仪器向四面八方进行了一番细致的探测后，将一只粗大且略带污垢的手伸进破旧手提箱里的防窥屏蔽盒中，轻触了一下透镜。
+
 「克莉奥？」他们那群可爱孩子的俏丽母亲浮现在他脑海中。「成功过关了，宝贝，没起一丝疑心。短时间内我不能再动用透镜了——但愿不会太久——所以……再会了，克莉奥。」
-「放平心态，斯帕德亲爱的，*务必小心*！」
+
+「放平心态，斯帕德亲爱的，*务必小心*。」她的语气虽轻快，却掩饰不住背后赤裸裸的恐惧。
 
 ===Original===
 
@@ -8949,13 +8984,17 @@ He walked four hundred yards, yelled “Nothing Down!” and inched his way up a
 
 ===Chinese===
 
-「真希望能跟你们一块儿去！」
-「我也巴不得你能来呢，图蒂。」相连的心灵不由闪回到两人当年在内维亚那红蒙蒙的混沌雾气中、在内维亚庞大的水之星球上并肩作战的过往——但这等念头可要不得。「不过弟兄们会同我保持联络，随时向你通报进展。一定要做个好姑娘，克莉奥——代我吻吻孩子们——」
-琼斯切断了连接，锁上屏蔽盒，宽衣就寝。
-次日早晨，考尔金斯先生带着一种毫不掩饰的恶意，将琼斯连同另外二十二名新招募的人员押送上了一辆闷罐巴士，直奔太空港而去。琼斯对此浑不在意。他早已习惯了形形色色的人间冷暖。在前往厄里丹的一万四千名粗鄙汉子之中，琼斯不过是一滴微不足道的水珠。当被分流到三号矿区十号矿井时，他也仅仅是深达一英里的垂直矿井底下的一个代号。
-起初，琼斯对于矿工这一行当可谓一窍不通，但强健的体魄、敏捷的身手以及敏锐的大脑弥补了这一短板。他以惊人的速度摸清了门道。他懂得了如何让铲斗深深咬进矿堆，如何在不拉伤背肌的情况下将两百磅重的一满铲矿石甩进装料槽；懂得了如何避开坍塌滚落的岩石；懂得了如何倾听顶板上隐约的嘎吱抗议声，以此判断岩层是在轻轻呻吟还是在发出致命的崩裂预警。
-因此，一个月下来，琼斯已算得上一名合格的扒矿工了；两个月后，他不仅成了这一行当的行家里手，而且还干得毫不费力。他开始腾出心思去观察周围的世界。
-这里的工人算不上奴隶，但正如伯肯菲尔德所言，彼此相差无几。他们被囚禁在一颗蛮荒恶劣的星球上，远离人类文明数个秒差距之遥；身处一座被执法官约翰·劳的冷酷大棒与私人武装警卫牢牢把控的边陲矿业小镇里。想要返乡？门儿都没有——除非你能攒够路费，而公司那套巧立名目的剥削机制，早已确保护矿工们永远负债累累。逃跑？往哪里逃？矿镇之外除了肆虐的蛮荒野兽、致命的毒瘴与永恒的酷寒，别无他物。
+「哦，我*真希望*我也能一块儿去！」
+
+「我也巴不得你能来呢，图蒂。」相连的心灵不由闪回到两人当年在内维亚那红蒙蒙的混沌雾气中、在内维亚庞大的水之星球上并肩作战的过往——但这等念头可要不得。「不过弟兄们会同我保持联络，随时向你通报进展。再说了，你知道请个保姆有多难！」
+
+---
+
+说来奇怪，开采金属矿脉的基本作业方式千百年来几乎没怎么变过。还是说并不奇怪？矿石随行星地壳而生，唯有历经地质年代的变迁才会有显著改变。古代矿井当然挖不了多深，也顺着矿脉走不了多远；水太多，空气太少。蒸汽机帮了忙——哪怕是在程度而非本质上——靠抽水、送风改善了局面。工具一路进化：从简单的金属撬棍到镐、铲与蜡烛，再到钻杆、铁锤、低威炸药与乙炔灯，再到沙利文冲击钻、高爆炸药与电力，再到铲矿机（skoufer）、旋切掘进机（rotary）、侍钻机（burley）与无源冷光，直至今日繁复精巧的各色机具——可从根本上讲，又有什么分别？人依旧像蛇一样爬进金属所在之处。人依旧靠一身蛮力，把宝贵的矿石硬扛出来，送到我们引以为傲的自动化设备够得着的地方。而人依旧在矿井里死去——以骇人而无人知晓的方式、以冷漠登记在册的数字——正是这些矿井，供养着我们引以为傲的文明所赖以立足的原料。
+
+言归正传，乔治·华盛顿·琼斯以一名普通劳工——扒矿工的身份去了厄里丹。他随着罐笼——矿井里把升降机叫作「罐笼」（skip）——飘降了大约四千八百英尺。他坐着矿车水平行进了约莫八英里，抵达灯火通明的大洞室——第十二也是最深水平段的联络站。他领到了往后十五个夜晚要睡的铺位：「井下十五天，井上三天」，这是标准的井下合同。
+
+他步行了四百码，大喊一声「下面没人吧！」，便顺着一条天井——许多地方窄得勉强容下他的双肩——一寸寸往上爬，抵达上方三百英尺处的采场。他向直属上司——那位矿工——报了到，便弯下腰操作起铲矿机；这玩意儿虽同铁铲相去甚远，干起来却依然是重体力活。
 
 ===Original===
 
@@ -8972,18 +9011,25 @@ The bouncers were fast, but Costigan was faster. A hard knee took one in the sol
 
 ===Chinese===
 
-他已经摸透了矿石的秉性——沥青铀矿那光亮、微带金属光泽的沥青黑；钙铀云母与钒钾铀矿那鲜明扎眼的黄色；铜铀云母那变幻莫测、教人眼花缭乱的翠绿。在琼斯的铲斗下，绝无半点值钱矿石会被当成废料倒进重木支撑、钢架加固的采场废石仓；从他采掘的掌子面里，也极少有贫瘠的围岩被混充高品位矿石运往地表。
-工友们渐渐对他刮目相看。他力大无穷却从不恃强凌弱；他沉静寡言却对掌子面上的安全隐患了如指掌；在工头面前，他既不卑躬屈膝，也不惹是生非。
-接着，在第四个月头上，灾难毫无预警地降临了。
-那是一个寻常的早班。十号矿井下第十四水平段的采场里，空气一如既往地混浊闷热，凿岩机的咆哮震耳欲聋。琼斯正挥动铲斗将一堆新崩落的富矿铲入溜槽，冷不丁，脚下的岩层猛地战栗了一下。
-那不是放炮的震动。放炮是有节奏的沉闷轰鸣；而这却是一阵深邃、绵长、令人头皮发麻的低吼，伴随着水流在岩隙间高速奔涌挤压的怪啸。
-「停钻！」琼斯扔下铁铲，声如洪钟地咆哮道，嗓音瞬间穿透了嘈杂的机响。
-钻工们愣了愣，关掉了风门。死寂瞬间笼罩了采场——然而，仅仅持续了一秒钟。
-紧接着，从平巷尽头的盲井方向，传来了一声撕心裂肺的呼喊：
-「水！透水了！老空区的水冲垮隔离墙了！」
-几乎就在呼喊声传来的同时，平巷深处翻卷出一道浑浊的巨浪。那是积蓄了数百年、富含放射性重金属与腐蚀性酸液的地下毒水，以摧枯拉朽之势奔腾而下，将巷道里的矿车、轨道和设备如同火柴棍般冲得七零八落。
-「往主通风井跑！」有人尖叫。
-「不行！」琼斯一把揪住那名吓破了胆的年轻工友。「主井在下方，水正朝那儿灌！往上，爬上导坑，去上部采区！」
+他已经摸透了矿石的秉性——沥青铀矿那光亮、微带金属光泽的沥青黑；钙铀云母与钒钾铀矿那鲜明扎眼的黄色；铜铀云母那变幻莫测、教人眼花缭乱的翠绿。在琼斯的铲矿机下，绝无半点值钱矿石会被倒进重木支撑、钢架加固的采场废石仓；也很少有贫瘠的围岩顺着天井滚下去。
+
+他渐渐习惯了这份活计，也习惯了呼吸那种毫无生气、干燥而带着油味的压缩空气。几天之后，当他洪亮的一声「下面没人吧！」换来一句「没什么，就一点碎渣！」外加一把砂砾碎石时，他知道自己已被接纳进那个无定义、不成文、非官方、却又无比真实的硬岩矿工兄弟会里了。他成了自己人。
+
+他知道必须放弃一贯的隐身策略；思量了几天之后，他定下了做法。于是，在「井上」休假期的头一天，他跟着工友们一头扎进了达诺波利斯最粗野、最喧闹的下等酒馆之一。男人们当然立刻被一群咯咯娇笑、尖声大叫、浓妆艳抹、香气刺鼻的姑娘围了上来——而就在这里，年轻的琼斯做出了极不寻常的举动。
+
+「请我喝一杯呗，先生？再跳支舞，好不好？」
+
+「一边去，姑娘。」他把缠人的丫头拨到一旁。「我在井下活动得够多了，你身上也没哪样是我想要的。」
+
+这位反常的扒矿工似乎浑然不觉那姑娘正同两个标牌大字似的写着「**保镖**」的壮汉交换眼色，大步流星走到又长又气派的吧台前。
+
+「来一瓶菠萝汽水，」他粗声粗气地点单，「再来一包特勒西亚香烟——阳光牌。」
+
+「菠、菠萝……？」惊愕的酒保连词都没说完。
+
+保镖出手够快，可科斯蒂根更快。一记硬膝正顶中一个人的心窝；一记硬肘狠狠扫在另一个人的下巴底下，险些拧断他的脖子。一名酒保刚要抡起敲桶槌，便发现自己腾空飞向了一张桌子。人、桌子和酒杯轰然砸落在地。
+
+「我跟谁作伴我自己挑，我爱喝什么就他妈喝什么，」琼斯咬着牙宣布。「那几个大块头算不上受了什么伤……」他冷硬的目光恶狠狠扫过全场，「不过我这会儿脾气可不好，下几个敢上来招惹我的家伙，准得进修理厂，弄不好直接进太平间。听明白没有？」
 
 ===Original===
 
@@ -8997,16 +9043,19 @@ It took a couple of seconds for the shift-boss to break out and hook up his emer
 
 ===Chinese===
 
-然而退路早已被截断。十四水平段与上方联络的溜矿井由于围岩松动，在巨大的水压冲击下轰然坍塌，巨石与稀泥将通道堵得严严实实。
-水位以惊人的速度上涨，转眼间便漫过了膝盖。刺骨的毒水腐蚀着工人们的胶皮靴和工装，发出轻微的滋滋声，伴随着令人作呕的硫化物恶臭。
-十四名矿工被死死困在了这处盲端采场里。
-「完了……我们全完了……」工头赖特瘫坐在矿堆上，面色惨白如纸。「水压会把这里的空气压碎，要不了二十分钟，水就会灌满整个穹顶。」
-「闭嘴，赖特！」琼斯厉声喝止。在这生死攸关的关头，乔治·华盛顿·琼斯身上的颓唐与邋遢一扫而空，属于高级透镜人康韦·科斯蒂根那钢铁般的意志与绝对权威如雷霆般爆发出来。「谁都不许死。拿上工具，跟我来！」
-他的目光如鹰隼般扫视着采场的顶板。凭借着精深的工程地质学素养，他的脑海中迅速勾勒出整个矿脉的三维剖面图。
-在他们头顶上方约四十英尺处，应当是十三水平段的一条废弃探矿平巷。两层之间隔着一层极其坚硬但厚度有限的辉绿岩侵入体，以及一段松散的含矿破碎带。
-「如果能自下而上打通一条逃生导坑，」琼斯指着岩层构造交错的断裂面，「我们就能在水位没顶前钻进十三段。」
-「垂直向上凿岩？四十英尺？」一名老矿工绝望地摇头。「我们只有轻型手持凿岩机，风压在下降，钻杆根本够不着；唯一的重型顶升冲击钻（burley）还陷在泥水里！」
-「那就把它拖出来！」琼斯斩钉截铁地说。
+这自然太过分了；十几个好斗的粗汉一拥而上，要好好收拾这个竟敢冒犯全厄里丹男子气概的不知天高地厚之徒。紧接着，六七名酒保发疯般吹响警哨的同时，场中爆发出一阵快得肉眼无法分辨先后次序的混战。康韦·科斯蒂根——巡逻队有史以来拳脚最快的汉子之一——拼命要保住自己的性命；他成功了。
+
+「这儿他妈的出什么事了？」一片沙哑威严的喝问声炸响，十六名警察——在这一带，执法官约翰·劳从不单打独斗，总是整排行动——抡着警棍和短棍，好不容易把乔治·华盛顿·琼斯从人堆最底下拖了出来。他身上添了些擦伤，也有不少淤青，却没断一根骨头，皮肉也几乎完好无损。
+
+由于他对事件的说辞不仅语焉不详，而且在几个关键细节上与好几位旁观证人的说法大相径庭，他余下的假期便在牢房里度过；对这一进展，他相当满意。
+
+干活——时光——继续向前。他接连升迁，很快当上了扒矿工头、矿工助手（在井下行话里，那个粗俗简短的盎格鲁-撒克逊词不过就是「帮手」的意思）、矿工、首席矿工，接着——沿梯子迈出一大步！——当上了值班工头。
+
+然后，灾难降临了；一如矿难向来那样，突如其来，令人麻木。扩音器短促地轰鸣了一阵——「爆炸！塌方！透水！起火！毒气！辐射！瓦斯！」——随即哑了火。线路短路了；无从判断那些可怕的警报里究竟哪几条是真的，又或者全都是假的。
+
+电力断了，灯光熄了。阀门嘶嘶的泄气声平日因恒久不变、无处不在而早已听而不闻，此刻却因音量与音调骤降而格外刺耳。几秒钟后，一阵令人颤栗的剧烈轰鸣既可感又可闻，夹杂着折断坑木的脆响，以及撕裂、崩断的钢铁那更尖锐、永生难忘的凄厉哀鸣。而人们——正如身处此境的人向来会做的那样——发了狂；在伸手不见五指的漆黑中叫喊着、咒骂着，朝各自以为天井所在的方向猛扑过去。
+
+这位值班工头花了两秒钟掏出并接上应急蓄电池灯；又花了三四秒钟，靠着拳头、大脚和一截两英尺长的风管，才勉强恢复了几分秩序。
 
 ===Original===
 
@@ -9022,19 +9071,23 @@ The Station itself, so buttressed and pillared with alloy steel as to be little 
 
 ===Chinese===
 
-四名壮汉跳进齐腰深的水中，合力将那台数百磅重的液压顶升凿岩机抬上了干燥的高处矿台。那是矿山里最野蛮的机械之一，动力强劲，却也凶暴得犹如脱缰野马，平日里至少需要三人用机械锁死在钢轨上协同操作，否则其剧烈的反冲震动足以震碎成年人的内脏。
-更要命的是，固定底座的锚栓在刚才的冲击中断裂了。
-「没有地脚支架，」赖特擦着脸上的冷汗与泥水，「谁也按不住它。只要一开风门，它就会像陀螺一样乱甩，把操作员的骨头全打折！」
-「我来扛。」琼斯沉声道。
-众人用看疯子一般的眼神盯着他。
-「琼斯，你疯了？那是高压液压冲击钻！人类的肩膀根本承受不住那种冲击力！」
-「别废话了，接风管，上旋切钻头！」琼斯喝令道。「水已经漫到大腿了。想活命的，按我说的做！」
-矿工们被他身上散发出的摄人气魄所震慑，不由自主地行动起来。粗重的耐压胶管被迅速接驳，两根重型方木被用钢丝牢牢捆绑在机身两侧，制成了一副简易的人力承托吊架。
-琼斯深吸一口气，弯下身，将宽阔厚实的肩膀垫在木架下方。
-「开慢风，校准钻心！」
-气阀开启，高压风混合着液压油雾喷薄而出。凿岩机发出了一声令人牙酸的尖啸，合金钻头狠狠顶上了顶板岩石。
-轰！
-狂暴的反冲力瞬间顺着机身狠狠砸向琼斯的骨骼。哪怕是以他那经过极其严酷肉体锻造的强悍体魄，也不由得闷哼一声，双膝微微一屈。
+死了四个人；但考虑到眼下的情况，这已经不算太糟。
+
+「都上那儿去！顶板悬壁底下！」他厉声下令。「*那儿*不会塌——除非整座山滑坡。现在，你们这帮家伙有几个随身带着应急包？十二个——二十六个人里只有十二个——好一副脑子！戴上面罩。没带面罩的待在这儿——暂时还安全——但愿如此。」
+
+过了片刻：「好了，眼下算消停了，我猜。」他把灯光朝下照去。粗大的钢梁不再扭曲，被压碎碾折的坑木也静了下来。
+
+「那条天井兴许还通着，它穿的是整岩，不是废石。我去看看。赖特，你浑身还囫囵着吧？」
+
+「我想是——囫囵着。」
+
+「你管好上面。我下平巷去。要是天井还通着，我给你打灯光信号。让戴面罩的一个接一个下来。拿根撬棍，谁要是再发疯惊慌，直接敲碎他的脑袋。」
+
+琼斯并不像听起来那样无所畏惧：矿难带来的恐惧有着一种独特而锥心的凛冽。但他还是顺着天井下去了，确认通道畅通，发了信号。随后，简短吩咐几句，他便领着人沿黑暗死寂的平巷朝联络站行去；嘴里一路咒骂，纳闷联络站值班的人守着那么多随时可用的应急装备，怎么竟然毫无作为。一行人遇上几处塌方，但没有一处是挖不过去的。
+
+联络站同样死寂一片、漆黑无光。琼斯把头灯照向应急控制板，砸碎玻璃，掰开面板门，接连按下按钮。灯光豁然亮起。警报灯闪烁，警笛轰鸣，警铃大作。旋转式空气泵重新发出平日里低沉平稳的嗡嗡声。可那台水泵！它剧烈震颤、哐当作响、连连呻吟，仿佛下一秒就要彻底罢工——可眼下琼斯对此毫无办法——还毫无办法。
+
+联络站本身用合金钢加固立柱，抗压能力几乎不亚于同等体积的整块岩石，因此安然无恙；可里面已无活物。四名男子和一名女子——那位护士——僵硬地一动不动死在各自岗位上；显然通往联络站的线路被炸毁得毫无征兆，连半点警报都没来得及发出。而浓烟正从主巷道滚滚涌入，一分钟比一分钟更浓。
 
 ===Original===
 
@@ -9052,17 +9105,27 @@ As his now orderly and purposeful men disappeared, Jones picked up his microphon
 
 ===Chinese===
 
-「加大风门！」琼斯从牙缝中挤出这几个字，脖颈上的青筋如盘根错节的钢丝般暴起。「全力向上顶！」
-钻头狂暴地旋转着、捶打着坚硬的岩石，崩裂的碎石如弹雨般砸落在他的安全帽和防护肩甲上。琼斯咬紧牙关，双脚如生根般死死钉在岩台边缘，以一人之躯充当了重型液压机底座！
-每一次冲击都犹如一记铁锤重重砸在胸口，每一秒钟的坚持都在撕裂肌肉纤维。换作常人，早在头三秒内就会因脊椎错位而瘫倒，但这位秘密的透镜人调动起周身每一寸神经与肌肉的潜能，硬生生顶住了这台钢铁猛兽的野蛮震颤。
-两名矿工踩在垫高的矿箱上，拼命摇动推进摇柄，将粗长的钻杆寸寸压入岩层深处。
-碎石与粉尘雨点般倾泻而下，混合着顶板渗出的泥水，将琼斯浇成了一个泥人。他看不见东西，呼吸困难，耳膜在封闭空间的狂暴轰鸣声中近乎破裂。
-「进尺五英尺！穿透第一层页岩了！」上面的工友扯着嗓子大喊。
-「换长钻杆！快！」琼斯吼道，喉头涌起一股腥甜。
-底下的水位仍在无情地上涨。浑浊的毒水已经漫上了矿台边缘，冰冷地浸泡着琼斯的双脚。剩余的矿工们拼命用脸盆、安全帽将水往外舀，虽然明知这不过是杯水车薪，但谁也不甘心坐以待毙。
-「十英尺！触到硬岩层了！」
-那是硬度极高的石英闪长岩。凿岩机发出了前所未有的刺耳哀鸣，机身剧烈跳动，合金钻头发出了耀眼的火星，反震力陡然倍增！
-琼斯脚下的岩石发出了崩裂的脆响。他的右脚踝在巨大的侧向扭力下几乎错位，但他硬是一声不吭，肌肉痉挛着，用纯粹的意志力将机身再次死死压向正上方！
+琼斯又按下一个按钮；一道一英尺厚、由石棉、钨和玻璃化耐火材料制成的防火门平顺地滑过巷道口，严严实实封住了通道。他短暂而怜悯地想了想可能还留在门外的人，却毫无出去探查的念头。若还有活口，防火门另一侧同样装有按钮。
+
+翻卷的浓烟散去了，闪烁的警灯熄灭了，气笛与警铃重归沉寂。这位值班工头——此刻显然已成了整个第十二水平段的总管——摘下面罩，找到联络站的步话机，拨开开关。他喊了话，听了听，又喊了一遍，接着挨个点了一串名字——无一应答。
+
+「赖特，还有你们五个，」他挑出几个靠得住、遇事不乱的矿工，「拿上这些枪。非开枪不可就开枪，能不开就不开。叫扒矿工把平巷清出一条勉强能走人的路。六十号采场里有个值班工头带着十九个弟兄。他们的天井堵死了。现在灯和电都恢复了，空气也好，他们正在自己挖，可从上面往下疏通天井慢得要命。赖特，你带人从底下给他们打通。其余的人，顺着平巷往回走，一直查到最后一个漏斗井。确认所有天井都畅通——检查所有采场和漏斗井——凡是找到活人，一律叫他们到这儿向我报到。……」
+
+「唉，有什么用！」一个人尖声大叫。「反正咱们都死定了——我要*水*，还要……」
+
+「闭嘴，蠢货！」一声拳肉相交的闷响，尖叫戛然而止。「水有的是——水箱里装得满满的。」一位头发花白的老矿工转向这位自任的总管，朝那台苦苦挣扎的水泵偏了偏头。「水来得太他妈多、太他妈快了，对吧？」
+
+「我也正犯嘀咕——不过快干活去！」
+
+手下们如今井然有序、目标明确地散去了，琼斯拿起麦克风，调换了旋钮档位。
+
+「上面有人吗，」他干脆利落地呼叫。「上面……」
+
+「天哪，十二层底下到底还有活人！」一个姑娘的声音在他耳边尖叫起来。「克兰西先生！爱德华兹先生！」
+
+「去他妈的克兰西，爱德华兹也一样，」琼斯吼道。「把总工程师和总测量师给我叫来，动作*快*。」
+
+「我是克兰西，十二号联络站。」工厂经理克兰西想必听见了那句冲撞，却充耳不闻。「斯坦利和埃默森马上就到。趁这工夫，呼叫的是谁？
 
 ===Original===
 
@@ -9099,19 +9162,65 @@ A miner came running up and Jones covered his mouthpiece. “How about the glory
 
 ===Chinese===
 
-「加长钻杆！第三节！」
-时间在一分一秒地流逝，每一秒都漫长得犹如一个世纪。
-十五英尺……二十英尺……二十五英尺！
-水已经没过了工人们的腰部，漂浮的木料和工具在水面上撞击。采场里的空气越来越稀薄，气压因为水位的压缩而陡增，工人们开始感到耳膜刺痛、呼吸急促。
-「琼斯！歇一下换人吧！」赖特带着哭腔大喊。「你撑不住了，你会死的！」
-「没人能接替我！」琼斯咆哮道。他说的乃是实情——除了受过超人级身体机能训练的透镜人，在场没有任何两名普通矿工合力能在这无支架的情况下稳住这台机器半分钟。「别管我，拼命摇钻！水快封顶了！」
-三十英尺！
-钻杆深深没入了岩体，旋切钻头正在疯狂撕扯着最后的隔离层。
-就在这时，矿壁里传来了一声沉闷的断裂声。上方的含水断层在剧烈的震动下发生了局部坍塌，大量稀泥和碎石顺着钻孔喷涌而出，死死卡住了钻头！
-驱动电机发出了绝望的焦糊味，钻杆骤然锁死，反向扭矩猛地将整台机器甩动起来！
-「抓紧！」琼斯狂吼一声，双臂如铁箍般死死锁住横梁，将全身的重量与力量压上。机器疯狂地挣扎着，将他的肩膀撞击得鲜血淋漓，但他寸步不让，任凭骨骼在重压下发出不堪重负的呻吟。
-「反转退钻！清孔！」
-工人们发了疯似地扳动阀门。钻杆猛地退出一截，伴随着一股黑色的淤泥喷发，钻头再次呼啸着旋转起来！
+我听不出你的声音，而且隔了这么久。……」
+
+「琼斯。五十九号采场值班工头。赶到联络站费了点周折。」
+
+「什么？彭诺耶呢？赖利呢？还有……？」
+
+「死了。全死了。毒气或者瓦斯。毫无预警。」
+
+「连*任何*一样设备都来不及打开——连净化器也没开？」
+
+「一样没开。」
+
+「你当时在哪儿？」
+
+「在上面采场里。」
+
+「老天爷！」对克兰西而言，这消息已经足够说明一切。
+
+「不过这些废话都见鬼去吧。到底出了什么事，在哪儿出的？」
+
+「一罐笼高爆炸药，接着引爆了一座炸药库，就在七号联络站——你知道，就在主井边上。」琼斯其实不知道，因为他从未去过矿井那一带，但整幅画面他已了然于胸。「主井塌得填到了七层以上，两条应急竖井也都堵死了。一号堵在六层，二号堵在七层——多半遇上了断层——总工程师斯坦利来了。」工厂经理倒也乐得把麦克风让了出去。
+
+一名矿工跑了过来，琼斯捂住话筒。「漏斗井怎么样？」
+
+「堵得死死的，四个全堵了——震波震的，一直堵到十一层。」
+
+「谢了。」随即斯坦利的声音一接进来，琼斯便道：
+
+「我想知道的是，这台该死的水泵为什么超载？管路是怎么接的？」
+
+「你肯定是……对，你抽水的扬程太高了。你上面五个水平段全瘫了，你知道，所以……」
+
+「瘫了？一个人都联系不上吗？」
+
+「目前还联系不上。所以你现在是顶着十一层、十层一路往上的死增压泵硬抽，等你的超载泄压阀一打开……」
+
+「*泄压*阀！」琼斯几乎尖叫起来，「我能把那该死的玩意儿卡死吗？」
+
+「不能，是内置的。」
+
+「见鬼，这是什么破设计——我吞一把铁屑*吐*出来的应急水泵都比这强！」
+
+「它一打开，」斯坦利木然地接下去，「水就会顺着旁通管流回集水坑。所以你最好疏通一个漏斗井，然后……」
+
+「清醒点吧，蠢脑袋！」琼斯怒火中烧。「我们哪儿来的时间？滚下线去——叫埃默森来！」
+
+「埃默森讲话。」
+
+「图纸在手边吗？」
+
+「在。」
+
+「我们得往上打一条斜井通到十一层——要快——不然全得淹死。你能给我算出最短距离吗？」
+
+「没问题。」总测量师干脆利落地发号施令。「一分钟内给你算出来。感谢上帝，底下总算有个带脑子的。」
+
+「按几个按钮用不着超人智慧。」
+
+「那可说不定。
 
 ===Original===
 
@@ -9141,21 +9250,51 @@ The shift-boss elbowed his way through the throng of men and, dragging the radio
 
 ===Chinese===
 
-三十五英尺！
-三十八英尺！
-「还有最后两英尺！」负责观测钻杆进尺的矿工声嘶力竭地喊道，眼泪混着泥浆在脸上纵横。「钻杆快到底了！」
-采场里的积水已经漫上了矿工们的胸膛。绝望的矿工们不得不把头仰得高高的，紧贴着凹凸不平的岩壁穹顶呼吸那仅存的一点污浊空气。
-琼斯的意识已经开始模糊。眼前的景象被一层血红色的薄雾笼罩，耳朵里只剩下心脏狂跳的擂鼓声与机器那永无休止的尖啸。他甚至不再感觉到疼痛——肉体早已超越了痛苦的极限，唯有一道烙印在灵魂深处的执念在支配着这具钢铁躯体：
-顶上去。绝不能松手。
-一寸。又一寸。
-咔嚓——！
-一声清脆的穿透声穿透了震耳欲聋的机鸣。
-钻头猛地一轻，整根长达四十英尺的钻杆霍然向上贯通，呼啸着钻入了空旷的空间！
-紧接着，从那口碗口粗细的钻孔里，倾泻而下的不再是泥水，而是一股强劲、清凉、带着十三水平段干燥岩石气息的穿堂风！
-「通了！打通了——！！」
-矿工们爆发出了一阵狂喜的哭喊。原本被困在密闭穹顶中、即将窒息的矿工们争先恐后地将脸贴在钻孔下方，贪婪地大口吞咽着从上方涌入的新鲜空气。
-然而危机并未解除。碗口粗的钻孔只能提供氧气，绝无法容纳一个成年人攀爬逃生。
-「换大口径扩孔钻头！」琼斯粗喘着，声音嘶哑得宛如砂纸摩擦。「这是导向孔……现在把大号旋切扩孔器装上去！」
+你关于漏斗井的判断非常到位——水泵一停，你们剩的时间就不多了。水一漫到联络站……」
+
+「就完蛋了。而且它这会儿已经停摆了——空转得欢快得很——水全在里头打转。数据快点！」
+
+「这就来了。从五十九号采场最高点起掘。复诵。」
+
+「五十九号采场。」琼斯一边高喊一边猛挥手臂，挤在一处的矿工们转身狂奔。值班工头拎着步话机紧随其后，路过那台正欢快嗡鸣的水泵时，满腔郁闷地狠踹了它一脚。
+
+「偏离垂直方向三十二度——三十度到三十五度之间都行。」
+
+「偏离垂直三十到三十五度。」
+
+「方位——有罗盘吗？」
+
+「有。」
+
+「蓝针归零。航向二百七十五度。」
+
+「蓝针归零。航向二七五。」
+
+「距离六十九点二零英尺。这会把你们直接送进十一层的分类场——大得很，绝不会打偏。」
+
+「距离六十九点二英尺——就*这么点*？太好了！没准咱们到底还能活下来。上面当然在往下凿竖井吧。从哪儿开凿？」
+
+「六层往里约四英里处。得花点时间。」
+
+「只要我们能上到十一层，时间就有的是——淹满十二层的采场得花上一个多星期。不过这条斜井可真他妈是千钧一发。对了，按水泵排量和集水坑容积，你能不能给我估一个最准的剩余时间？我至少想要一个小时，可恐怕没那么多。」
+
+「行，算好我回叫你。」
+
+值班工头挤过人群，拖着无线电台，一路扭身飘游着爬上天井。
+
+「赖特！」他大吼，回声在狭窄的管井里上下震荡，震耳欲聋。「你在我前头到了吗？」
+
+「到了！」那位好汉大吼着回应。
+
+「活下来的人比我想的多——有多少——一半？」
+
+「差不多。」
+
+「好。把上面的人按工种分好类。」等他钻出天井，进入此刻已灯火通明的采场，又问：「运木帮手都在哪儿？」
+
+「在那边。」
+
+「去弄坑木。不管在哪儿找得着什么，一把抓过来搬到这儿。再找些十二英寸的钢材，六英尺长的。支护木工，把掌子面那堆料抓过来，就在这儿搭脚手架。扒矿工，架两台铲矿机往底座堆渣，把基座埋实，方木井字垛一直码到悬壁顶板。
 
 ===Original===
 
@@ -9177,20 +9316,35 @@ And for a time﻿—two minutes, to be exact, during which the rotary chewed up 
 
 ===Chinese===
 
-在通气孔建立后，气压平衡了，但下方的积水仍在以肉眼可见的速度持续上升。
-矿工们展现出了绝境逢生时的惊人效率。两名经验丰富的老师傅摸索着潜入冰冷的水下，捞出了沉重的大号滚刀扩孔钻具。
-「琼斯兄弟，你下去缓口气，我们几个用肩膀叠罗汉来扛！」几名矿工眼眶泛红地拦在他身前。
-「你们的骨头扛不住十秒钟。」琼斯一把将他们推开，再次将伤痕累累的双肩垫入了木架。「少废话。扩孔反冲力更大，所有人帮我稳住下盘！推风门！」
-机器再度轰鸣！
-这一次，大号滚刀在岩石上开凿出了一条足有两英尺宽的垂直逃生天井。坚硬的岩石在合金滚刀的碾压下化作无数碎石碎屑崩落，打在琼斯的背上、肩上，皮开肉绽。
-琼斯就像一座巍峨的雕像，双脚深深陷在碎石堆里，用血肉之躯在狂暴的震荡中支撑起这道通往生路的钢铁天梯。
-一英尺。五英尺。十英尺。
-采场里的水已经淹到了脖子。工人们踩在矿车顶部，轮流换气。
-二十英尺！
-三十英尺！
-就在上部扩孔即将彻底洞穿十三段底板的最后关头，平巷下方传来了一声震天动地的轰响——十四段的供电枢纽彻底被洪水吞没，动力电缆短路爆炸！
-整个采场刹那间陷入了一片绝对的死寂与黑暗。
-机械停转了。水泵停转了。灯光熄灭了。唯有滚滚水声在黑暗中无情地回荡。
+往那边废石仓里推一条排渣槽，免得咱们自己把自己堵死。手脚麻利点，弟兄们，但一定要搭*结实*——你们知道它要扛多大荷载，也知道它要是塌了会出什么事。」
+
+他们知道。他们知道自己必须干什么，便拼命干了起来——快如疾风，却又细致精准。
+
+「总管，你打算开多宽的斜井？」领班木工问道。「到顶板的井字木垛，总得八英尺吧？」
+
+「对。一分钟后我给你准信。」
+
+测量师回话了。「四十一分钟，这是我能估出的最准数字。」
+
+「从什么时候算起？」
+
+「从水泵失效那一刻算。」
+
+「那是四分钟前——快五分钟了。开切之前还得再花五分钟。四十一减十剩三十一。六十九点二除以三十一……」
+
+「我的计算尺显示是每分钟二点二三英尺。」
+
+「谢了。赖特，在这种岩石里，按每分钟二又四分之一英尺的速度，咱们能切出多宽的斜井？」
+
+「呣……呣……呣。」老矿工挠了挠胡子拉碴的下巴。「这可难了，头儿。光切削，每英尺就得算差不多一百磅气压——那就是二百二十五磅。可要没有侍钻机在旁伺候着，旋切机吃不下这么大的风压——切不到一英尺就会把自己堵死停转。而要是把侍钻机的机架也支进去，它差不多得切双倍宽——内径七英尺——所以不管你怎么算，每分钟两英尺是切不出来的。」
+
+「我本指望你别核对我的账，可你偏核对了。那就切五英尺。照这个尺寸锯坑木。那台侍钻机，咱们用手扛着。」
+
+赖特将信将疑地摇摇头。「我们跟你一样不想死在这底下，头儿，所以我们会拼尽老命——可你到底他妈怎么指望用手把它按在工作面上？」
+
+「扎一副轭架。拆一副担架取帆布和衬垫。它会砸得人够呛，但只要轮班够短，人在不扛就得死的关头，几乎什么苦头都扛得住。」
+
+而在一段时间内——确切地说，是两分钟，其间旋切机硬生生啃碎并吐出了一截五英尺多厚的岩塞——一切进展得竟然非常顺利。
 
 ===Original===
 
@@ -9203,21 +9357,17 @@ As the sag lengthened and the checkerwork grew higher, the work began to slow do
 
 ===Chinese===
 
-「停电了……」有人在黑暗中发出了绝望的抽泣。「天哪，连备用电源也跳闸了……」
-黑暗与冰冷的水流足以击垮任何凡人的神经。
-「慌什么！」琼斯那沉稳有力的声音在黑暗中骤然响起，如同一记定海神针砸在每个人心头。「手动蓄压风包还有余压！所有人听着：赖特，摸过去打开应急气动阀；老张，把备用蓄电池应急灯点亮！」
-片刻之后，一盏昏暗的防爆蓄电池灯亮起，照亮了一张张布满污泥与恐惧的脸庞。
-借助管道残存的高压气体，机器再度发出了一阵沉闷的转动声。
-「最后三英尺了！」琼斯暴吼一声。「推！」
-他双臂合抱住钻机立柱，青筋暴起的身躯迸发出惊人的蛮力，竟借助自身残存的力量，配合着风压的最后一击，将整台扩孔钻机狠狠向上顶撞！
-轰隆！
-十三水平段的岩石底板终于彻底分崩离析。一个宽敞平整的逃生竖井轰然洞开，上方的光芒与清凉的空气如瀑布般倾泻而下！
-「通了！全通了！」
-「绳梯！上面有巡回检修的矿道绳梯！」
-上方十三段闻讯赶来的救援人员已经在天井口垂下了重型钢丝绳梯。
-「伤员先上！」琼斯厉声喝道，一把将身边呛水最厉害的小伙子托举上绳梯。「快！一个接一个，别挤！」
-矿工们含着热泪，一个接一个顺着绳梯迅速攀爬上去。每一名经过琼斯身边的矿工，都忍不住伸出满是泥污的手，狠狠拍一拍这位宛如天神下凡般的汉子。
-当第十三名矿工被拉上十三段安全平原时，采场的水位已经彻底漫过了琼斯的下巴。
+通常需要三人操作的旋切机，两个人也能驾驭；也就是说，他们能照应好那套复杂的气动步进千斤顶——它不仅能让这头切削恶魔沿几何轨迹往复摆动，还能以稳定而巨大的压力将它死死抵在岩面上，哪怕它正顶着超过两万磅的重负几乎垂直向上攀爬。
+
+一只戴着护甲的手挥出信号——嗓音早已全无用处——起！阀门一拨，一只宽大扁平的钢脚抬起；一根坑木滑入到位，在那只大钢脚轰然压下时发出嘎吱呻吟。起——再来！起——第三次！十八秒——不到三分之一分钟——进尺十英寸！
+
+而尽管绝不轻松，两个人确实也能按住那台侍钻机——以一分钟一轮换的节奏。正如前文所暗示，这台机器专门「伺候」旋切机。它贴身服侍，以唯有机器人般的专注才做得到的专一，照料旋切机的每一项需求：给旋切机剔牙、松开卡滞的连杆、清理堵塞的喷口、清除溢流道里板结的碎渣，它甚至——对不了解新碳合金之硬度与特种钢之抗拉强度的人而言，这简直是绝难置信的壮举——甚至能在全速运转中给旋切机更换金刚石刃头的切齿。
+
+侍钻机与旋切机都效率惊人，却谁也谈不上安静或温柔。即便在最消停的当口，它们也尖啸、呻吟、咆哮，制造出的声浪大到除了炮声什么也听不见。而每当更换旋切机切齿、侍钻机的「手指」狠狠扎进并穿透整块岩石——对两台机器而言不过是家常便饭——随之爆发出的恐怖声响，更是连想象都无从想象，遑论形容。
+
+而且两台机器始终如瀑布般喷吐着碎岩，小到细不可察的岩粉，大到拳头大小的石块。
+
+随着斜井越掘越长、井字木垛越码越高，进度开始慢了下来。他们开始把先前抢出来的时间一点点赔回去。人手并不缺，可那狭窄的井筒里根本容不下足够多的人施展。即便在漫天尘暴与横飞乱石之中，支护木工也能把垫木递上去，却来不及码放整齐——挡路的人太多了。必须撤出去一个。
 
 ===Original===
 
@@ -9238,16 +9388,32 @@ And in the stope so far below, a new and highly authoritative voice blared from 
 
 ===Chinese===
 
-「琼斯！抓住绳子！快上来！」上面的工友焦急万分地大喊，将两根吊索甩到了水面上。
-然而，就在此时，采场的壁话扬声器里突然传来了一道极其威严而暴怒的咆哮声：
-「琼斯！他妈的琼斯，给我回话！要是琼斯不在，随便来个什么人回话——*随便哪个喘气的*！」
-赖特正站在绳梯上，本不敢应答这通专横的呼叫，但更不敢不答。
-「是……是长官吗？」
-「琼斯呢？我是克兰西。」
-「报告长官，不是琼斯。我是赖特——首席采掘工。」
-「琼斯人呢？」
-「在塌陷天井底下，长官。他……他一个人在底下用肩膀顶着重型凿岩机扛了半个多钟头！」
-「*一个人？！*见他妈的鬼！叫他——旋切机上配了多少人？」
+既然一个人*绝无可能*操作旋切机，那就只好由一个人来扛住侍钻机。
+
+他们一个接一个上去试。没戏。机器把他们全砸趴下了。在二百三十磅风压的狂猛推力下，旋切机每一颗齿、每一条槽、每一个孔都塞得满满当当，只能空自打滑啃磨。木工们现在倒是有地方了——却无事可做。而琼斯——他已经咬着小胡子、好几分钟没理会疯狂叫嚣的步话机——冷峻地盯着手表和卷尺。还剩三分钟，还有八英尺多要掘。
+
+「把护甲给我！」他哑着嗓子喝道，爬上木垛。「风门开到最大——给它全套二百五十磅！下去吧，麦克——剩下的路我来扛！」
+
+他把双肩抵进简易轭架，双脚蹬实，奋力向上一顶。侍钻机尖啸着、咆哮着、喧嚣着，欢天喜地地干起活来——双向发力——老天，真是要命的酷刑！旋切机一得清畅，啃咬岩石比先前更加凶狠。一只护甲手拍打他的小腿。抬脚！他抬起那只脚，踩到高出两英寸的位置。另一只脚。四英寸。六英寸。一英尺。两英尺。三英尺。上古诸神啊！这一整辈子般的剧痛，难道才过去一分钟？还是说他根本没按住它——这该死的玩意儿停切了？不，它还在切——碎石依然密如雨点、狠狠砸在他的头盔上再弹开；他与其说是感觉到，不如说是隐约察觉到，一班接一班的木工正疯狂劳作，让那些步步登高的千斤顶一刻不停地运转。
+
+不，确实才过去一分钟。还有两倍那么长的时间要熬。老天！世上*不可能*有这么残酷的折磨——连公象都受不了——但凭太空诸神与地狱群魔起誓，他非扛到斜井打通不可。于是，狠着心、咬着牙，到最后十分之九已失去意识，透镜人康韦·科斯蒂根硬是扛了下来。
+
+而在下方遥远的采场里，一个全新且极富权威的嗓音从扬声器里炸响。
+
+「琼斯！他妈的琼斯，给我回话！要是琼斯不在，随便什么人给我回话——*随便哪个人*！」
+
+「在，长官？」赖特怕接这通专横的呼叫，可更怕不接。
+
+「琼斯吗？我是克兰西。」
+
+「不是，长官。不是琼斯。我是赖特，长官——首席矿工。」
+
+「琼斯在哪儿？」
+
+「在上面斜井里，长官。他正扛着侍钻机——一个人。」
+
+「*一个人！*见他妈的紫火地狱！叫他——旋切机上配了多少人？」
+
 「两个人，长官。地方太窄，就只容得下俩人。」
 
 ===Original===
@@ -9264,13 +9430,20 @@ There is no need to enlarge upon the rest of that grim and grisly affair. Level 
 ===Chinese===
 
 「叫他给老子停手——换人上去扛——老子绝不能让他死在那儿，混账！」
-「只有他才有一身蛮力能按得住那台机器，长官，不过我这就传话下去。」消息通过手势和口令传了下去，又很快传了回来。「恕小人冒犯，长官，但他让我转告您：叫您见鬼去吧，长官。他说在把这个该死的塌陷天井打穿或者动力彻底断掉之前，他没空陪您闲聊扯淡，长官。」
-扬声器里猛地爆发出一阵极为狂暴凶猛的咒骂，吓得魂飞魄散的赖特手一抖，直接把步话机扔进了废石溜槽里；而几乎就在同一瞬间，上方的旋切钻头轰然穿透了最后一层岩壳。
-浑身虚脱、摇摇欲坠、几乎在剧烈的透支中失去意识的琼斯，透过防护面罩上厚重坚固的钢网目镜，呆滞地望向上方。此时支护工们迅速架设起了几组支撑木架，旋转钻机连同紧贴其上的钻具被整个拉出了天井孔口。琼斯僵硬地挪动身躯爬出了水面，当他凝视着从天井上方倾泻而下的耀眼光柱时，心头不由得泛起一股荒诞的愠怒。
-「那个该死的测量员……到底为什么要跟咱们撒谎？」他含糊不清地嘟囔着。「咱们明明还有大把大把的时间……用不着这么拼命折腾……那该死的水到现在还没漫过顶……到底搞什么鬼……」他虚弱地晃了晃，刚迈出短短一步，所有的灯光便在刹那间全部熄灭。测量员的估算在奇迹般的巧合下竟精准得教人头皮发麻。他们确实挤出了一点点宽裕的时间，但那点富余，仅仅只能以秒来计算。
-而琼斯，即便神智已经混乱，却依旧以一种近乎荒诞的严密逻辑在黑暗中摇晃着思索：如果一个人睁大着双眼却什么也看不见，那他要么是瞎了，要么就是昏过去了。既然自己没瞎，那肯定是昏过去了却还不自知。他疲惫而释然地长叹了一口气，终于轰然瘫倒在地。
-蓄电池应急灯很快重新接通，所有人都知道他们成功打穿了生路。恐慌不复存在。甚至在当班工头还没完全恢复意识之前，他便已被众人护送着沿平巷走向了第十一联络站。
-后续那桩严峻惨烈的事态已无需赘述。一个又一个作业水平段被重新激活；加之在矿井内部自下而上作业要远远快于自上而下开掘，两支救援队伍在第八水平段胜利会师。本该葬身井下的矿工有一半得以幸免于难，而且——从铀业公司的视角来看更为至关重要的是——
+
+「只有他力气大得按得住，长官，不过我这就传话上去。」消息通过手势传了上去，又传了下来。「恕小人冒犯，长官，但他让我转告您：叫您见鬼去吧，长官。他说在把这个该死的斜井打穿或者断电之前，他没空陪您闲聊扯淡，长官。」
+
+扬声器里猛地爆发出一阵极为狂暴凶猛的咒骂，吓得魂飞魄散的赖特直接把步话机扔进了废石溜槽；而就在同一瞬间，旋切机轰然冲破了岩层。
+
+浑身虚脱、摇摇欲坠、因拼尽全力而几乎失去意识的琼斯，透过头盔上厚重坚固的钢框目镜呆滞地张望着；此时支护木工们又码上几层坑木，旋切机带着紧贴其上的侍钻机自己一步步走出了井口。他僵硬地爬了出来，当他凝视着从斜井向上喷涌而出的光柱时，一股无名火油然而生。
+
+「那个该死的测量员干嘛这么跟咱们撒谎？」他含糊不清地嘟囔着。「咱们明明还有大把大把的时间——根本用不着这么拼命——那该死的水到现在都*还没*漫上来——到底搞什么鬼……」他虚弱地晃了晃，迈出短短一步，所有灯光便骤然熄灭。测量师的估算在不可思议的巧合下准得吓人。他们确实多出了一点时间；但那点富余，轻而易举就能以秒来计。
+
+而琼斯直到最后一刻仍以一种古怪糊涂的方式讲着逻辑，在几乎触手可及的黑暗里摇晃着思索：如果一个人睁大眼睛却什么也看不见，那他要么瞎了，要么昏过去了。他没瞎，所以他准是昏过去了却还不自知。他疲惫而释然地叹了口气，瘫倒在地。
+
+蓄电池灯很快重新接通，所有人都知道他们打穿了生路。恐慌不复存在。甚至在当班工头还没完全恢复意识之前，他便已沿着平巷走向了第十一联络站。
+
+那场严峻惨烈事件的其余经过已无需赘述。一个又一个水平段被重新激活；加之在矿井中自下而上作业远比自上而下快得多，两支队伍在第八水平段会师。本该死去的人有一半得以生还，而且——从铀业公司的视角来看更为至关重要的是——
 
 ===Original===
 
@@ -9286,12 +9459,19 @@ Clancy, who had opened his mouth to continue his protests, shut it wordlessly. H
 ===Chinese===
 
 ——这座当世规模最大、品位最富的铀矿中更深更富饶的下半部分，非但没有被迫停产一年以上，反倒能在短短数周内全线恢复满负荷运转。
-而乔治·华盛顿·琼斯先生，虽然经历了这场严酷试炼后身体尚有一丝虚弱，却已被直接传唤进了高层总办公室。但在他迈进大门之前：
-「我打算提拔他担任工程副总管，」克兰西宣布道。
+
+而乔治·华盛顿·琼斯，虽经历了这场严酷试炼后尚有一丝虚弱，却已被传唤进了高层总办公室。但在他抵达之前：
+
+「我打算提拔他担任副厂长，」克兰西宣布道。
+
 「我看行不通。」
+
 「您听我说，艾萨克森先生——*拜托了*！要是我每发掘一个得力干将，您就从我手底下抢走一个，您叫我怎么带队伍？」
+
 「人不是你发掘的。是伯肯菲尔德发掘的。他放在这里不过是走个测试。他要去的是Q部。」
+
 克兰西本来张大了嘴巴打算继续抗议，闻言却乖乖闭上了嘴，一言不发。他深知所谓的Q部究竟是何方神圣——
+
 **Q部。**
 
 ## XV / XV
@@ -9342,7 +9522,8 @@ They knew.
 “I knew, of course, that I was on probation. I would have to get promoted, and fast, or stay sunk forever. To get promoted fast, a man can either be enough of a bootlicker to be pulled up from on high, or he can be shoved up by the men he is working with. The best way to get a crowd of hard-rock men to like you is to lick a few of ’em﻿—off hours, of course, and according to Hoyle﻿—and the more of ’em you can lick at once, the better. I’m pretty good at rough-and-tumble brawling, so I gambled that the cops would step in before I got banged up too much. I won.”
 
 ===Chinese===
-「我当然知道自己还在考察期。我必须得到提拔，而且要快，否则就永世沉底。想升得快，一个人要么把自己舔成一个够分量的马屁精，让人从上面拽他上去；要么就让一起干活的弟兄们把他往上推。要让一帮硬岩矿工喜欢你，最好的法子就是撂倒他们几个——当然是在下班时间，而且规规矩矩按章来——我打架的本事相当过硬，所以我赌的是，不等我挨得太惨，警察就会插手。我赌赢了。」
+
+「我当然知道自己还在考察期。我必须得到提拔，而且要快，否则就永世沉底。想升得快，一个人要么把自己舔成一个够分量的马屁精，让人从上面拽他上去；要么就让一起干活的弟兄们把他往上推。要让一帮硬岩矿工喜欢你，最好的法子就是撂倒他们几个——当然是在下班时间，而且规规矩矩按章来——而且一次撂倒得越多越好。我打架的本事相当过硬，所以我赌的是，不等我挨得太惨，警察就会插手。我赌赢了。」
 
 ===Original===
 “I see,” Isaacson said again, in an entirely different tone. He did see, now. “The first technique is so universally used that the possibility of the second did not occur to me. Nice work﻿—*very* nice.” He turned to the other members of the Board. “This, I believe, concludes the business of the meeting?”
@@ -9498,9 +9679,8 @@ Jones had noticed it; and, although he did not say so, he had been wondering abo
 “I’m sure you will. And now, to go into greater detail.﻿ ﻿…”
 
 ===Chinese===
-「我相信你摸得清。那么现在，来谈得更细一些。……」
 
----
+「我相信你摸得清。那么现在，来谈得更细一些。……」
 
 ===Original===
 Virgil Samms had to be sure of his facts. More than that, he had to be able to prove them; not merely to the satisfaction of a law-enforcement officer, but beyond any reasonable doubt of the hardest-headed member of a cynical and skeptical jury. Wherefore Jack Kinnison and Mase Northrop took up the thionite trail at the exact point where, each trip, George Olmstead had had to abandon it; in the atmosphere of Cavenda. And fortunately, not too much preparation was required.
@@ -9596,7 +9776,8 @@ And Jack Kinnison, lounging idly and elegantly in the concourse of Danopolis Spa
 “Hm﻿ ﻿… m﻿ ﻿… m. I don’t know her, either,” Costigan reported, “but both of them are wearing four-inch spy-ray blocks and are probably wired up like Christmas trees. By inference, P-gun proof. I can’t penetrate, of course, but maybe I can get a viewpoint.﻿ ﻿… You’re right, Jack. Nostrils plugged. Anti-thionite, anti-Vee-Two, anti-everything. In fact, antisocial. I’ll spread their pictures around and see if anybody knows either of them.”
 
 ===Chinese===
-「唔……唔……唔。她我也不认识，」科斯蒂根汇报道，「不过她们俩都戴着四英寸的侦察波屏蔽器，而且八成浑身布线，跟圣诞树似的。由此推断，防麻痹枪（P-gun）的配置。我当然穿不透，不过也许能钻个空子看上一眼。……你说对了，杰克。鼻孔堵着呢。抗塞奥尼特，抗维二号（Vee-Two），抗一切。说白了，反社会。我把她们的照片撒出去，看看有没有人认识她们俩中的哪一个。」
+
+「唔……唔……唔。她我也不认识，」科斯蒂根汇报道，「不过她们俩都戴着四英寸的侦察波屏蔽器，而且八成浑身布线，跟圣诞树似的。由此推断，防 P 式手枪的配置。我当然穿不透，不过也许能钻个空子看上一眼。……你说对了，杰克。鼻孔堵着呢。抗塞奥尼特，抗维二号（Vee-Two），抗一切。说白了，反社会。我把她们的照片撒出去，看看有没有人认识她们俩中的哪一个。」
 
 ===Original===
 He did so, and over a hundred of the Patrol’s shrewdest operatives﻿—upon this occasion North America had invaded Eridan in force﻿—studied and thought. No one knew the tall brunette, but﻿—
@@ -9800,7 +9981,8 @@ Nothing did. The laughing, chattering four came abreast of the portal. The door 
 They did not like to strong-arm women, but speed was their first consideration, with safety a close second; and it is impossible for a man to make speed while carrying a conscious, lithe, strong, heavily-armed woman in such a position that she cannot use fists, feet, teeth, gun or knife. An unconscious woman, on the other hand, can be carried easily and safely enough. Therefore Jack spun his partner around, forced both of her hands into one of his. The free hand flashed upward toward the neck; a hard finger pressed unerringly against a nerve; the girl went limp. The two victims were hustled aboard and the spaceship, surrounded now by full-coverage screen, took off.
 
 ===Chinese===
-他们不喜欢对女人动粗，但速度是第一考量，安全紧随其后；而一个男人若要扛着一个清醒的、矫健的、强壮的、浑身武装的女人，还得把她钳制得拳脚牙齿枪刀一样都使不出来，是无论如何快不起来的。反过来说，一个不省人事的女人，搬运起来倒是够轻松、够安全。于是杰克把他的舞伴一把旋过来，把她的双手并进自己的一只手里。空出的那只手闪电般探向颈侧；一根硬手指分毫不差地压上一条神经；姑娘瘫软了下去。两名受害者被架进飞船，飞船随即张起全覆盖力屏，腾空而起。
+
+他们不喜欢对女人动粗，但速度是第一考量，安全紧随其后；而一个男人若要扛着一个清醒的、矫健的、强壮的、浑身武装的女人，还得把她钳制得拳脚牙齿枪刀一样都使不出来，是无论如何快不起来的。反过来说，一个不省人事的女人，搬运起来倒是够轻松、够安全。于是杰克把他的女伴一把旋过来，把她的双手并进自己的一只手里。空出的那只手闪电般探向颈侧；一根硬手指分毫不差地压上一条神经；姑娘瘫软了下去。两名受害者被架进飞船，飞船随即张起全覆盖力屏，腾空而起。
 
 ===Original===
 Kinnison paid no attention to ship or course; orders had been given long since and would be carried out. Instead, he lowered his burden to the floor, spread her out flat, and sought out and removed item after item of wiring, apparatus, and offensive and defensive armament. He did not undress her﻿—quite﻿—but he made completely certain that the only weapons left to the young lady were those with which Nature had endowed her. And, Northrop having taken care of his alleged cousin with equal thoroughness, the small-arms were sent out and both doors of the room were securely locked.
@@ -9944,7 +10126,8 @@ Samms was called, and considered the matter for approximately one minute. “You
 “And it ain’t, bub,” Northrop grinned back. “Moderately so, maybe, if they had got us, but not at all so now they can’t. The Lensmen have landed and the situation is well in hand. It is written. Selah.”
 
 ===Chinese===
-「本来就不重要嘛，老兄。」诺斯罗普咧嘴回敬。「要是她们真得了手，或许还算有点重要；可如今她们没戏了，就一点也不重要了。透镜人已然登陆，局势尽在掌控。天命早经写明。西拉。」
+
+「本来就不重要嘛，老兄。」诺斯罗普咧嘴回敬。「要是她们真得了手，或许还算有点重要；可如今她们没戏了，就一点也不重要了。透镜人已然登陆，局势尽在掌控。天命早经写明。细拉。」
 
 ===Original===
 “Check. Let’s wrap it up.” Jack turned to the blonde. “Come on, Hazel. Out. Number Four lifeboat. Do you want to come peaceably or shall I work on your neck again?”
@@ -10330,7 +10513,8 @@ And in the office of the president of Interstellar Spaceways, Isaacson got up an
 “Nor is it necessary. Our thought is to make you a key man in a new and increasingly important branch of the business, known as Department Q. It is concerned neither with production nor with uranium.”
 
 ===Chinese===
-「也没这个必要。我们的想法，是让你充当一个新兴且日益重要的业务分支的枢纽人物，该分支名为 Q 部门。它既不管生产，也不管铀。」
+
+「也没这个必要。我们的想法，是让你充当一个新兴且日益重要的业务分支的枢纽人物，该分支名为Q部。它既不管生产，也不管铀。」
 
 ===Original===
 “Q as in ‘quiet,’ eh? I’m listening with both ears. What duties would be connected with this﻿ ﻿… er﻿ ﻿… position? What would I really do?”
@@ -10486,7 +10670,8 @@ The conversation went on, but the rest of it is of little importance here. The p
 It was clear from the first that the Research Department was not going to be an easy one to manage. The top men were defiant, the middle ranks were sullen, the smaller fry were apprehensive as well as sullen. The secretary flaunted chips on both shapely shoulders. Men and women alike expected the application of the old wheeze “a new broom sweeps clean” for the third time in scarcely twice that many months, and they were defying him to do his worst. Wherefore they were very much surprised when the new boss did nothing whatever for two solid weeks except read reports and get acquainted with his department.
 
 ===Chinese===
-从一开始就一目了然：研究部不会是个好管的部门。头面人物公然叫板，中间层阴沉含怒，小喽啰们则既惶惶不安又满面不忿。那位秘书则在两条漂亮的肩膀上公然各顶着一块「来碰碰看」的牌子。无论男女，都在等着「新官上任三把火」这句老话在两个月不到的时间里第三次应验，公然放马让他尽管使出最狠的手段。于是，当新老板整整两个星期什么事也不做、只看报告、只跟自己这个部门混个脸熟时，众人大为错愕。
+
+从一开始就一目了然：研究部不会是个好管的部门。头面人物公然叫板，中间层阴沉含怒，小喽啰们则既惶惶不安又满面不忿。那位秘书则在两条漂亮的肩膀上公然各顶着一块「来碰碰看」的牌子。无论男女，都在等着「新官上任三把火」这句老话在短短不到六个月的时间里第三次应验，公然放马让他尽管使出最狠的手段。于是，当新老板整整两个星期什么事也不做、只看报告、只跟自己这个部门混个脸熟时，众人大为错愕。
 
 ===Original===
 “How d’ya like your new boss, May?” another secretary asked, during a break.
@@ -10618,19 +10803,22 @@ Olmstead led the Big Boss into his private office and flipped the switch which s
 “Good work, George. So *damned* good that I’m going to have to take you out of Department Q entirely and make you Works Manager of our new plant on Vegia. Have you got a man you can break in to take your place here?”
 
 ===Chinese===
-「干得好，乔治。好得*要命*，好得我不得不把你整个儿调出 Q 部门，让你去当我们维吉亚新工厂的工厂经理。你有没有能带出来接你班的人？」
+
+「干得好，乔治。好得*要命*，好得我不得不把你整个儿调出Q部，让你去当我们维吉亚新工厂的工厂经理。你有没有能带出来接你班的人？」
 
 ===Original===
 “Including Department Q? No.” Although Olmstead did not show it, he was disappointed at hearing the word “Vegia.” He had been aiming much higher than that﻿—at the secret planet of the Boskonian Armed Forces, no less﻿—but there might still be enough time to win a transfer there.
 
 ===Chinese===
-「连 Q 部门一起算吗？没有。」奥姆斯特德虽然没露在脸上，听见「维吉亚」一词时心里是失望的。他瞄准的靶子比这高得多——直指着博斯康武装部队的秘密行星，不折不扣——不过，要赢得一纸调往彼处的调令，时间或许还来得及。
+
+「连Q部一起算吗？没有。」奥姆斯特德虽然没露在脸上，听见「维吉亚」一词时心里是失望的。他瞄准的靶子比这高得多——直指着博斯康武装部队的秘密行星，不折不扣——不过，要赢得一纸调往彼处的调令，时间或许还来得及。
 
 ===Original===
 “Excluding. I’ve got another good man here now for that. Jones. Not heavy enough, though, for Vegia.”
 
 ===Chinese===
-「不算 Q 部门。那方面我现在已经另有一位好人选。琼斯。不过他的分量还不够，撑不起维吉亚。」
+
+「不算Q部。那方面我现在已经另有一位好人选。琼斯。不过他的分量还不够，撑不起维吉亚。」
 
 ===Original===
 “In that case, yes. Dr. Whitworth, one of the boys who worked out the new process. It’ll take a little time, though. Three weeks minimum.”
@@ -10702,7 +10890,8 @@ Olmstead led the Big Boss into his private office and flipped the switch which s
 Lunch-box in hand and encumbered with tackle, Olmstead walked blithely along the corridor to the office of Assistant Works Manager Jones. While he had not known just what to expect, he was not surprised to see a lunch-box exactly like his own upon the side-table. He placed his box beside it.
 
 ===Chinese===
-手里拎着午餐盒、身上挂满钓具的奥姆斯特德，脚步轻快地沿走廊走向助理工厂经理琼斯的办公室。他虽然没料到会确切见到什么，可当看见边桌上放着一只与他那只一模一样的午餐盒时，他并不意外。他把自己的盒子放在它旁边。
+
+手里拎着午餐盒、身上挂满钓具的奥姆斯特德，脚步轻快地沿走廊走向副厂长琼斯的办公室。他虽然没料到会确切见到什么，可当看见边桌上放着一只与他那只一模一样的午餐盒时，他并不意外。他把自己的盒子放在它旁边。
 
 ===Original===
 “Hi, Olmstead.” By no slightest flicker of expression did either Lensman step out of character. “Shoving off early?”
@@ -11166,9 +11355,8 @@ Kinnison *fils* cursed and damned fulminantly the edict which had forbidden arms
 He got.
 
 ===Chinese===
-他滚了。
 
----
+他滚了。
 
 ===Original===
 “That buttons thionite up, don’t you think?” Rod Kinnison asked. “And the lawyers will have plenty of time to get the case licked into shape and lined up for trial.”
@@ -11438,7 +11626,8 @@ Bennett had been informed of the First Lensman’s arrival, and Kinnison had bee
 “Not only that, but the enthusiasm will carry through. We’ll be piping hot and ready to go. But about this stumping﻿—you said I’d better start as soon as we get back?”
 
 ===Chinese===
-「还不止如此，这股热忱会一路保持下去。到时候我们热气腾腾、随时能战。不过，说回巡回拉票演说——你是说我最好一回咱们就动身？」
+
+「还不止如此，这股热忱会一路保持下去。到时候我们热气腾腾、随时能战。不过，说回巡回拉票演说——你是说咱们一回去我最好就动身？」
 
 ===Original===
 “Within a few days, I’d say.”
@@ -11524,7 +11713,8 @@ For Roderick Kinnison’s campaign, which had started out rough and not too clea
 And the “boys and girls” of the Patrol worked like badgers, digging up an item here and a fact there and a bit of information somewhere else, all for the day of reckoning which was to come. They used ultra-wave scanners, spy-rays, long eyes, stool-pigeons﻿—everything they could think of to use﻿—and they could not *always* be blocked out or evaded.
 
 ===Chinese===
-巡逻队的「小伙子小姑娘」们则像獾一样埋头苦挖，这儿刨出一条线索，那儿掘出一个事实，别处又抠出一点情报——全是为了那即将到来的清算之日。超波扫描器、侦察波、远程望远镜、坐探眼线——凡能想得到的家伙什儿一概用上——而他们并不能*总是*被屏蔽得住、躲得开的。
+
+巡逻队的「小伙子小姑娘」们则像獾一样埋头苦挖，这儿刨出一条线索，那儿掘出一个事实，别处又抠出一点情报——全是为了那即将到来的清算之日。超波扫描器、侦察波、「长眼」、坐探眼线——凡能想得到的家伙什儿一概用上——而他们并不能*总是*被屏蔽得住、躲得开的。
 
 ===Original===
 “We’ve *got* it, boss﻿—now let’s *use* it!”
@@ -11560,7 +11750,8 @@ Kinnison stumped the Continent. He visited every state, all of the big cities, m
 “But it is in no sense hypnotism, as Morgan is so foolishly trying to make you believe. Morgan knows as well as the rest of us do that even the most accomplished hypnotist, with all his apparatus, **can not affect a strong and definitely opposed will**. He is therefore saying that each and every one of you now receiving this thought is such a spineless weakling that﻿—but you may draw your own conclusions.
 
 ===Chinese===
-「但这绝不是催眠术，尽管摩根正蠢不可及地竭力让你们相信是。摩根跟我们在场诸位一样清楚：即便是造诣最深的催眠师，动用他的全套器械，也**无法动摇一个坚强而坚决反对的意志**。他等于是在大说，此刻接收这则思想的你们每一个人，全都是没脊梁的软脚虾，软到——不过，结论还是留给诸位自己去下吧。」
+
+「但这绝不是催眠术，尽管摩根正蠢不可及地竭力让你们相信是。摩根跟我们在场诸位一样清楚：即便是造诣最深的催眠师，动用他的全套器械，也**无法动摇一个坚强而坚决反对的意志**。他等于是在说，此刻接收这则思想的你们每一个人，全都是没脊梁的软脚虾，软到——不过，结论还是留给诸位自己去下吧。」
 
 ===Original===
 “In closing, remember﻿—nail this fact down so solidly that you will never forget it﻿—a sound and healthy mind **can not lie**. The mouth can, and does. So does the typewriter. But the mind﻿—**never!** I can hide my thoughts from you, even while we are en rapport, like this﻿ ﻿… but **I can not lie to you**. That is why, some day, all of your highest executives will have to be Lensmen, and not politicians, diplomats, crooks and boodlers. I thank you.”
@@ -11776,11 +11967,8 @@ Rularion cut off and Jack scowled blackly. “The Grand Rally is going to be hel
 “Oh﻿ ﻿… I guess so.﻿ ﻿… Yes. Go ahead.”
 
 ===Chinese===
+
 「哦……我想是吧。……明白了。打吧。」
-
----
-
----
 
 ===Original===
 Outwardly, New York Spaceport did not change appreciably. At any given moment of day or night there were so many hundreds of persons strolling aimlessly or walking purposefully about that an extra hundred or so made no perceptible difference. And the spaceport was only the endpoint. The Patrol’s activities began hundreds or thousands or millions or billions of miles away from Earth’s metropolis.
@@ -12178,7 +12366,8 @@ Even Rularion of Jove did not come up with a definite solution. Nor did Bergenho
 “Twelve detets﻿—three globes of diesels. If we sit here and do nothing the boys will get edgy and go stale, so if you and Virge agree we’ll give ’em some practice. Lord knows they need it, and it’ll keep ’em on their toes. But about the Blacks﻿—they may be figuring on delaying any action until we’ve had time to crack from boredom. What’s your idea on that?”
 
 ===Chinese===
-「十二个 Detet（一艘飞船能探测到另一艘的距离单位，见尾注）——三团无人艇（diesels）。要是咱们干坐在这儿无所事事，小伙子们会烦躁发蔫，所以只要你和维吉点头，就让他们练上一练。天知道他们多需要练，这也能让他们绷紧神经。不过说到黑方——他们打的算盘，也许是拖到咱们闷出毛病来再动手。你有什么看法？」
+
+「十二个 detet——三层柴油探测舰包拢阵。要是咱们干坐在这儿无所事事，小伙子们会烦躁发蔫，所以只要你和维吉点头，就让他们练上一练。天知道他们多需要练，这也能让他们绷紧神经。不过说到黑方——他们打的算盘，也许是拖到咱们闷出毛病来再动手。你有什么看法？」
 
 ===Original===
 “I’ve been worried about the same thing. Practice will help, but whether enough or not I don’t know. What do you think, Virge? Will they hold it up deliberately or strike fast?”
@@ -12214,7 +12403,8 @@ The preliminary formation was a cone, not a cylinder. It was not a conventional 
 Kinnison grinned to himself as his mind, en rapport with Clayton’s, watched the enemy’s Cone of Battle enlarge upon the Admiral’s conning plate. It was big, and powerful; the Galactic Patrol’s publicly-known forces would have stood exactly the chance of the proverbial snowball in the nether regions. It was not, however, the Port Admiral thought, big enough to form an efficient cylinder, or to handle the Patrol’s real force in any fashion﻿—and unless they shifted within the next second or two it would be too late for the enemy to do anything at all.
 
 ===Chinese===
-金尼森与克莱顿心智相契相通，隔着元帅的显像板看着敌人的战斗锥逐渐放大，不由暗自咧嘴。它又大又强；拿银河巡逻队公开已知的兵力去碰，机会恰如那句俗话里扔进炼狱的雪球。然而——舰队元帅心想——它还不够大，既不足以组成一支高效的圆柱，也无论如何看待不了巡逻队的真实实力；而且，除非黑方在这一两秒内变阵，否则他们就太迟了，连半点作为都做不成。
+
+金尼森与克莱顿心智相契相通，隔着元帅的显像板看着敌人的战斗锥逐渐放大，不由暗自咧嘴。它又大又强；拿银河巡逻队公开已知的兵力去碰，机会恰如那句俗话里扔进炼狱的雪球。然而——舰队元帅心想——它还不够大，既不足以组成一支高效的圆柱，也无论如何应付不了巡逻队的真实实力；而且，除非黑方在这一两秒内变阵，否则他们就太迟了，连半点作为都做不成。
 
 ===Original===
 As though by magic about ninety-five percent of the Patrol’s tremendous cone changed into a tightly-packed double cylinder. This maneuver was much simpler than the previous one, and had been practiced to perfection. The mouth of the cone closed in and lengthened; the closed end opened out and shortened. Tractors and pressors leaped from ship to ship, binding the whole myriad of hitherto discrete units into a single structure as solid, even comparatively as to size, as a cantilever bridge. And instead of remaining quiescent, waiting to be attacked, the cylinder flashed forward, inertialess, at maximum blast.
@@ -12436,7 +12626,8 @@ The *Boise*, of course, inerted first; followed by the *Chicago* and nine of the
 Soon the two little sub-fleets were motionless in respect to each other. Eleven Black gigs were launched. Eleven Black vice-admirals came aboard, to the accompaniment of the full military honors customarily granted to visiting admirals of friendly powers. Each was armed with what seemed to be an exact duplicate of the Patrol’s own current blaster; Lewiston, Mark Seventeen. In the lead strode the tall, heavy, gray-haired man with whom Samms had been dealing; still defiant, still sullen, still concealing sternly his sheer desperation. His block was still on, full strength.
 
 ===Chinese===
-很快，两支小小的分舰队便彼此相对静止。十一艘黑色交通艇放了出去。十一位黑方中将在惯常授予友邦来访将领的全套军礼之中登舰。每人佩着一支看似与巡逻队现役制式手枪——刘易斯顿十七型——分毫不差的武器。走在最前头的，是那位高大魁伟、头发花白、一直与萨姆斯打交道的军人；依旧倔傲，依旧阴沉，依旧死死掖着那份彻底的绝望。他的屏蔽仍然开着，而且是全功率。
+
+很快，两支小小的分舰队便彼此相对静止。十一艘黑色交通艇放了出去。十一位黑方中将在惯常授予友邦来访将领的全套军礼之中登舰。每人佩着一支看似与巡逻队现役制式爆能枪——刘易斯顿十七型——分毫不差的武器。走在最前头的，是那位高大魁伟、头发花白、一直与萨姆斯打交道的军人；依旧倔傲，依旧阴沉，依旧死死掖着那份彻底的绝望。他的屏蔽仍然开着，而且是全功率。
 
 ===Original===
 The man next in line was much younger than the leader, much less wrought up, much more intent. Samms felt for this man’s ego, tuned to it, and got the shock of his life. This Black vice-admiral’s mind was not at all what he had expected to encounter﻿—it was, in every respect, of Lensman grade!
@@ -12803,7 +12994,8 @@ And why, the reader asks, were not at least some of those named persons arrested
 But couldn’t the voters tell easily enough which side was on the offensive and which on the defensive? Which pressed for action and which insisted on postponement and delay? They could have, easily enough, if they had cared enough about the basic issues involved to make the necessary mental effort, but almost everyone was too busy doing something else. And it was so much easier to take somebody else’s word for it. And finally, *thinking* is an exercise to which all too few brains are accustomed.
 
 ===Chinese===
-可选民们难道不容易看出哪一方在进攻、哪一方在防守吗？哪一方催着开庭、哪一方面死守着延期与拖延？本来看出来并不难——只要他们足够在乎其中的根本症结、肯费那份必要的脑力；可几乎人人都忙着别的事。而听信旁人之言，又何其省事。更何况，*思考*这门功课，惯于修习的头脑实在寥寥无几。
+
+可选民们难道不容易看出哪一方在进攻、哪一方在防守吗？哪一方催着开庭、哪一方死守着延期与拖延？本来看出来并不难——只要他们足够在乎其中的根本症结、肯费那份必要的脑力；可几乎人人都忙着别的事。而听信旁人之言，又何其省事。更何况，*思考*这门功课，惯于修习的头脑实在寥寥无几。
 
 ===Original===
 But Morgan neither ranted nor raved nor blustered when he sat in conference with his faintly-blue superior, who had come storming in as soon as he had learned of the crushing defeat of the Black fleet. The Kalonian was very highly concerned; so much so that the undertone of his peculiar complexion was turning slowly to a delicate shade of green.
@@ -13019,7 +13211,8 @@ The two events came practically together: Witherspoon conceded a couple of minut
 “Yes, Rod. Fully. At last.” No more than his friend did he dare to use his Lens; to plumb the depths he knew so well were there. “Now it will roll﻿—under its own power﻿—no one man now is or ever will be indispensable to the Galactic Patrol﻿—*nothing* can stop it now!”
 
 ===Chinese===
-「是的，罗德。彻底满意。终于等到了。」他同他的朋友一样，不敢启用透镜，去探勘那他深知就在那里的心底深处。「现在它会滚滚向前了——凭自身的力量——如今没有任何一个人，对银河巡逻队来说是、也永远是不可或缺的——如今*没有什么*能再拦住它了！」
+
+「是的，罗德。彻底满意。终于等到了。」他同他的朋友一样，不敢启用透镜，去探勘那他深知就在那里的心底深处。「现在它会滚滚向前了——凭自身的力量——如今没有任何一个人，现在不是、将来也永远不会对银河巡逻队不可或缺——如今*没有什么*能再拦住它了！」
 
 ## Epilogue / 尾声
 
@@ -13147,7 +13340,8 @@ Samms made no reply to this sally, for something was happening. The fact that th
 Hastily brushing the kitten aside, and beginning profuse apologies both for his awkwardness and for the presence of the cat﻿—he had never done such a thing before and he would drown him forthwith﻿—the barber applied a styptic pencil and recollection hit Samms a pile-driver blow.
 
 ===Chinese===
-理发师慌忙把小猫拂到一边，滔滔不绝地道歉起来——既为自己的失手，也为店里竟有一只猫——他从来没出过这种事，他马上就把这猫淹死——接着他敷上收涩药，而记忆如打桩机一般，重重击在萨姆斯心头。
+
+理发师慌忙把小猫拂到一边，滔滔不绝地道歉起来——既为自己的失手，也为店里竟有一只猫——他从来没出过这种事，他马上就把这猫淹死——接着他涂上止血笔，而记忆如打桩机一般，重重击在萨姆斯心头。
 
 ===Original===
 “Well, I’m a﻿ ﻿… !” He voiced three highly un-Samms-like, highly specific expletives which, as Mentor had foretold so long before, were both self-derogatory and profane. Then, as full realization dawned, he bit a word squarely in two.

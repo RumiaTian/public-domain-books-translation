@@ -56,6 +56,7 @@ I could see the man with my naked eyes as he stood on the topmost point against 
 “I don’t care what the Big Seven do, I want you to go home with me.”
 
 ===Chinese===
+
 我用肉眼也望得见那个人，他站在最高处，衬着湛蓝明净的天空。
 
 “拿望远镜看看他，”布拉什接着说，像是有意岔开我的问题。
@@ -66,7 +67,7 @@ I could see the man with my naked eyes as he stood on the topmost point against 
 
 “没——问过，从来没有，兴许哪天会问，我不知道。”
 
-“我看会问的，所以我要告诉你我是谁，这样他们就知道了，”布拉什正色道。顿了顿，他又说下去：“我父亲母亲在我很小的时候就死了，不过我记得我祖父。他是个很老很老的老人。他常去你父亲家；也许你见过他，可我估摸你记不得了。他是一位酋长，名叫 Tae-son’。有一回我们去奥马哈城（Omaha）买好多东西，回家时就在城这边一点的地方扎营；他就在那儿去世了。他是我最后一个亲人。如今我没有母亲，没有父亲，没有姐妹，什么都没有——没有家。”说最后一个词时他说得很慢，像在思索。“这就是大七人（Big Seven）……那个人不见了，你拿望远镜找找他。”
+“我看会问的，所以我要告诉你我是谁，这样他们就知道了，”布拉什正色道。顿了顿，他又说下去：“我父亲母亲在我很小的时候就死了，不过我记得我祖父。他是个很老很老的老人。他常去你父亲家；也许你见过他，可我估摸你记不得了。他是一位酋长，名叫 Tae-son’。有一回我们去奥马哈城（Omaha）买好多东西，回家时就在城这边一点的地方扎营；他就在那儿去世了。他是我最后一个亲人。如今我没有母亲，没有父亲，没有姐妹，什么都没有——没有家。”说最后一个词时他说得很慢，像在思索。“这就是为什么大七人——那个人不见了，你拿望远镜找找他。”
 
 “既然你没有家，干吗不跟我回家呢？”我一面用望远镜瞭望，一面问。“我知道我父亲母亲会像我一样喜欢你。”
 
@@ -244,6 +245,7 @@ We did as we were told, and while the superintendent was busy fitting the boys, 
 Brush and I soon became much attached to Lester and Warren, as the newcomers were named, and we lost no time in helping them along in their English. By our assistance and persistent use of the language with them, the two boys made rapid progress, and it was not long before they were chattering in broken English, like the rest of us.
 
 ===Chinese===
+
 “别哭，妈妈，”大一点的男孩说；“我们会好好的。我们常回家看您。”
 
 我们目送那位母亲牵着马和马驹下坡而去，直到她在谷底平川的一个拐弯处消失。
@@ -252,7 +254,7 @@ Brush and I soon became much attached to Lester and Warren, as the newcomers wer
 
 我们照吩咐办了；校监忙着给男孩们试衣裳时，布拉什和我进了一个大房间，给他们挑了一张床架。我们把它拼在我们床旁边，开始给床绷绳。
 
-“布拉什，奥马哈人干吗管传教士叫‘白胸’？”我一面从床脚往床头压绳绷紧，一面问。
+“布拉什，奥马哈人干吗管传教士叫‘白胸人’？”我一面从床脚往床头压绳绷紧，一面问。
 
 “因为那些男人穿硬挺的白衬衫，胸口露着一白片，就这么叫起来的呗，”他一面把褥子扔到床上，一面答道。
 

@@ -52,13 +52,15 @@ The well-trained servant forgot his manners for the moment.
 The footman collected his scattered wits, and stammered out some kind of apology. There were other newsboys racing down the Lane now. It seemed as if London was ringing with the name of Louis Delahay. Then the great double doors of the big house closed sullenly and shut out the horrid sound. At any other time the veiled woman might have been free to admire the luxury and extravagant good taste of her surroundings. There were many people who regarded Lord Ravenspur as the most fortunate and talented man in London. Not only had he been born to the possession of a fine old title, but he had almost unlimited wealth as well. As if this were not sufficient, Nature had endowed him with a handsome presence and an intellect far beyond the common. Apparently there was nothing that Ravenspur could not do. He was a fine sportsman, and a large number of his forty odd years had been spent big game shooting abroad. What time he passed in England was devoted almost exclusively to artistic pursuits. As a portrait painter Ravenspur stood on a level with the great masters of his time. More than one striking example of sculpture had come from his chisel. He had as much honour in the Salons of Vienna and Paris as he had within the walls of Burlington House. In fine, Ravenspur was a great personage, a popular figure in society, and well known everywhere. His lavish hospitality was always in the best of good taste, and the entrée to 799, Park Lane was accounted a rare privilege by all his friends.
 
 ===Chinese===
-男仆定下散乱的方寸，结结巴巴地道了个歉。这时又有别的报童沿着帕克巷一路叫喊着跑来。整个伦敦，仿佛都被路易斯·德拉海的名字震响了。随后，那幢大宅厚重的双扇大门沉沉合拢，把那可憎的声音关在了门外。若在平日，这位蒙纱的妇人尽可以从容玩赏四周的奢华陈设，和那不惜工本却分毫不失雅致的趣味。多少人把拉文斯珀勋爵看作伦敦最幸运、最有才华的人物。他不但生来承袭了显赫的古老爵位，还坐拥几乎取之不尽的财富。仿佛这犹有未足，造物主义另赐他一表人材，和一副远迈常人的头脑。看样子，世上就没有拉文斯珀不会的事。他是出色的运动家，四十开外的年岁里，许多个年头都是在国外猎狩猛兽中度过的。而他在英国逗留的日子，则几乎尽数奉献给了艺术。作为肖像画家，拉文斯珀与他那个时代的大师们并驾齐驱；出自他凿下的雕塑杰作，也不止一件。他在维也纳和巴黎的沙龙（Salon）里享有的声誉，同在伯灵顿宫（Burlington House）高墙之内的一般无二。总而言之，拉文斯珀是个了不得的大人物，是社交界人人乐见的名流，走到哪里都无人不晓。他丰盛好客的款待向来格调最为高雅，因此，能自由出入帕克巷 799 号，在他的朋友们看来，向来被视为一份难得的殊荣。
+
+男仆定下散乱的方寸，结结巴巴地道了个歉。这时又有别的报童沿着帕克巷一路叫喊着跑来。整个伦敦，仿佛都被路易斯·德拉海的名字震响了。随后，那幢大宅厚重的双扇大门沉沉合拢，把那可憎的声音关在了门外。若在平日，这位蒙纱的妇人尽可以从容玩赏四周的奢华陈设，和那不惜工本却分毫不失雅致的趣味。多少人把拉文斯珀勋爵看作伦敦最幸运、最有才华的人物。他不但生来承袭了显赫的古老爵位，还坐拥几乎取之不尽的财富。仿佛这犹有未足，造物主亦另赐他一表人材，和一副远迈常人的头脑。看样子，世上就没有拉文斯珀不会的事。他是出色的运动家，四十开外的年岁里，许多个年头都是在国外猎狩猛兽中度过的。而他在英国逗留的日子，则几乎尽数奉献给了艺术。作为肖像画家，拉文斯珀与他那个时代的大师们并驾齐驱；出自他凿下的雕塑杰作，也不止一件。他在维也纳和巴黎的沙龙（Salon）里享有的声誉，同在伯灵顿宫（Burlington House）高墙之内的一般无二。总而言之，拉文斯珀是个了不得的大人物，是社交界人人乐见的名流，走到哪里都无人不晓。他丰盛好客的款待向来格调最为高雅，因此，能自由出入帕克巷 799 号，在他的朋友们看来，向来被视为一份难得的殊荣。
 
 ===Original===
 But the woman in black was thinking nothing of this, as she followed the footman along marble corridors to a sunny morning-room at the back of the house. The footman indicated a chair, but the visitor waved him aside with a gesture of impatience.
 
 ===Chinese===
-可是这位黑衣妇人对此全无所觉，只是跟着男仆沿大理石走廊走去，来到宅子后部一间洒满晨光的起居室。男仆指了指一张椅子，来客却不耐烦地一挥手，把他挥开了。
+
+可是这位黑衣妇人对此全无所觉，只是跟着男仆沿大理石走廊走去，来到宅子后部一间洒满阳光的晨室。男仆指了指一张椅子，来客却不耐烦地一挥手，把他挥开了。
 
 ===Original===
 “Go and fetch your master at once,” she said.
@@ -156,7 +158,7 @@ The speaker repeated the last three words over and over again as if she were try
 ===Chinese===
 “我想有，”拉文斯珀平静地说，“我这就送您回饭店，路上顺便去请一位医生。您不能再这样撑下去了。任凭谁的心神也承受不住这个。”
 
-## No. 1 Fitzjohn Square / 菲茨约翰广场一号
+## No. 1 Fitzjohn Square / 第二章 菲茨约翰广场一号
 
 ===Original===
 A few moments later and Ravenspur’s brougham was being rapidly driven in the direction of the Grand Hotel. No words were spoken on the journey, but Ravenspur did not fail to notice how his companion shook and quivered as the shouts of the newsboys reached her ears. It seemed as if all London had given itself over to this last sensational tragedy. It was as if thousands of strange rough hands were pressing upon the still bleeding wound. To an intensely sympathetic nature like Ravenspur’s, the relief of the destination was great. At his suggestion of food his companion shuddered. The mere idea of it turned her physically sick. Utterly worn out and exhausted she dropped into a chair. There was a light now of something like madness in her eyes. The doctor bustled in presently with something in his hand. Mrs. Delahay drank the medicine in a mechanical way, scarcely knowing what she was doing. Then, gradually, her rigid limbs relaxed, and the staring dark eyes were closed.
@@ -168,13 +170,15 @@ A few moments later and Ravenspur’s brougham was being rapidly driven in the d
 “She’ll do now for some time,” the doctor whispered. “I have telephoned for a nurse who may be here now at any moment. Don’t let me detain you. I have got my motor outside, and in any case I must remain till the nurse arrives.”
 
 ===Chinese===
-"她这会儿可以支撑一阵子了，"医生低声说，"我已经打电话请了一位护士，随时都可能到。别让我耽搁了您。我的汽车就在外面，反正护士到之前，我必须留在这儿。"
+
+“她这会儿可以支撑一阵子了，”医生低声说，“我已经打电话请了一位护士，随时都可能到。别让我耽搁了您。我的汽车就在外面，反正护士到之前，我必须留在这儿。”
 
 ===Original===
 “That is very good of you,” Ravenspur murmured. “As far as I am concerned I should like to make some inquiries. I have known Delahay now for the last five years; indeed, it was I who persuaded him to take up his quarters in London. It seems a terrible thing that so promising a career should be cut short like this. That man would have come to the top of his profession, and, so far as I know, he hadn’t a single enemy in the world. Perhaps, by this time, the Scotland Yard people may have found a clue.”
 
 ===Chinese===
-"您真是太好了，"拉文斯珀喃喃道，"至于我，我想去查探一番。我认识德拉海（Delahay）至今已有五年了；说实话，当初正是我劝他把住处安在伦敦的。这样一桩大有可为的事业竟就此戛然中断，实在是可怕。他那个人本可以在他那一行里爬到顶点，而且据我所知，他在这个世上连一个仇人都没有。也许到这个时候，苏格兰场（Scotland Yard）的人已经找到线索了。"
+
+“您真是太好了，”拉文斯珀喃喃道，“至于我，我想去查探一番。我认识德拉海（Delahay）至今已有五年了；说实话，当初正是我劝他把住处安在伦敦的。这样一桩大有可为的事业竟就此戛然中断，实在是可怕。他那个人本可以在他那一行里爬到顶点，而且据我所知，他在这个世上连一个仇人都没有。也许到这个时候，苏格兰场（Scotland Yard）的人已经找到线索了。”
 
 ===Original===
 Ravenspur drove straight away to Fitzjohn Square, and made his way through the crowd of morbid folks who had gathered outside. As he expected, he found the house in the hands of the police. Inspector Dallas came forward and greeted him respectfully.
@@ -186,43 +190,50 @@ Ravenspur drove straight away to Fitzjohn Square, and made his way through the c
 “This is a terrible affair, my lord,” he said.
 
 ===Chinese===
-"这是桩可怕的案子，大人。"他说。
+
+“这是桩可怕的案子，大人。”他说。
 
 ===Original===
 “Ghastly,” Ravenspur exclaimed. “It was a great shock when Mrs. Delahay came round to me this morning. And the strange part of the whole business is that I was in this very house myself, quite alone, till half-past one. Perhaps I had better explain the circumstances to you, as the knowledge might prove useful.﻿ ﻿… And now you know all about it. Mind you, I saw nothing; I did not hear a sound. Indeed, I am quite convinced that there was no one on the premises when I left.”
 
 ===Chinese===
-"骇人听闻，"拉文斯珀感叹道，"今天早晨德拉海夫人跑到我那里去的时候，我真是大吃一惊。而整件事里最蹊跷的是，我自己昨晚就在这幢房子里，孤零零一个人，一直待到一点半。或许我还是把当时的情况对您说明一遍为好，这些情况也许会派上用场。……好了，现在您全都知道了。请您注意，我什么也没有看见；我一点声息也没有听见。的确，我深信不疑：我离开的时候，宅子里一个人也没有。"
+
+“骇人听闻，”拉文斯珀感叹道，“今天早晨德拉海夫人跑到我那里去的时候，我真是大吃一惊。而整件事里最蹊跷的是，我自己昨晚就在这幢房子里，孤零零一个人，一直待到一点半。或许我还是把当时的情况对您说明一遍为好，这些情况也许会派上用场。……好了，现在您全都知道了。请您注意，我什么也没有看见；我一点声息也没有听见。的确，我深信不疑：我离开的时候，宅子里一个人也没有。”
 
 ===Original===
 “But you had no means of making sure,” the inspector protested. “The miscreants might have been here all the time. They might have been hiding in a room upstairs waiting for you to go.”
 
 ===Chinese===
-"可您当时没法子确认哪，"探长反驳道，"那些歹徒兴许从头到尾都待在这儿。他们可能一直躲在楼上的一个房间里，专等您离开。"
+
+“可您当时没法子确认哪，”探长反驳道，“那些歹徒兴许从头到尾都待在这儿。他们可能一直躲在楼上的一个房间里，专等您离开。”
 
 ===Original===
 “They might have attacked me as far as that goes,” Ravenspur replied. “My word, the mere suggestion of it turns one cold.”
 
 ===Chinese===
-"照这么一说，他们连我也可能下手啊，"拉文斯珀答道，"我的天，光是这么一想，就叫人遍体生寒。"
+
+“照这么一说，他们连我也可能下手啊，”拉文斯珀答道，“我的天，光是这么一想，就叫人遍体生寒。”
 
 ===Original===
 “At any rate, they were not after your lordship,” the inspector said, thoughtfully. “Of course, I am assuming for the sake of argument that the murderer, or murderers, were actually here when you arrived last night. If so, the whole thing was carefully premeditated. These people had no quarrel with you, and, therefore, they did not molest you. All the same, they wanted to get rid of you, or they would not have cut off the light.”
 
 ===Chinese===
-"不管怎么说，他们图的可不是大人您，"探长若有所思地说，"当然，我这样假设只是为了便于推论：昨晚您到达的时候，凶手——不管是一个还是几个——确实就在这幢房子里。倘若如此，整件事情就是经过精心预谋的。这些人同您无冤无仇，因此没有惊动您。尽管如此，他们还是想打发您离开，否则就不会把电灯弄灭了。"
+
+“不管怎么说，他们图的可不是大人您，”探长若有所思地说，“当然，我这样假设只是为了便于推论：昨晚您到达的时候，凶手——不管是一个还是几个——确实就在这幢房子里。倘若如此，整件事情就是经过精心预谋的。这些人同您无冤无仇，因此没有惊动您。尽管如此，他们还是想打发您离开，否则就不会把电灯弄灭了。”
 
 ===Original===
 “But did they cut off the light?” Ravenspur asked.
 
 ===Chinese===
-"可那电灯当真是他们弄灭的吗？"拉文斯珀问道。
+
+“可那电灯当真是他们弄灭的吗？”拉文斯珀问道。
 
 ===Original===
 “That we can prove in a moment. I am going on the theory that these people wanted to get you out of the way, so they short-circuited the current and left you in darkness. That was a very useful expedient, and had the desired effect. I am very glad you told me this because it may be the means of putting us on the track of important evidence. But let us go down to the basement, and examine the electric meter.”
 
 ===Chinese===
-"这一点我们马上就能证实。我目前依据的推断是：这些人想让您走开，于是把电流弄成短路，把您撂在黑暗里。这一手着实管用，也收到了预期的效果。您把这件事告诉我，我很高兴，因为这或许能使我们循迹追查到重要的证据。走，我们下地下室去，检查一下电表。"
+
+“这一点我们马上就能证实。我目前依据的推断是：这些人想让您走开，于是把电流弄成短路，把您撂在黑暗里。这一手着实管用，也收到了预期的效果。您把这件事告诉我，我很高兴，因为这或许能使我们循迹追查到重要的证据。走，我们下地下室去，检查一下电表。”
 
 ===Original===
 Ravenspur followed his companion down the dark steps leading to the basement, and Inspector Dallas struck a light. Then, with a grim smile, he pointed to a cable which led from the meter to the different rooms on the upper floors. The cable had been clean cut with some sharp instrument, a fracture which must have been recently made, for the main wire to the cable gleamed like gold.
@@ -234,37 +245,43 @@ Ravenspur followed his companion down the dark steps leading to the basement, an
 “So far, so good,” Dallas said. “We have proved by yonder demonstration that these people were here last night whilst you were actually at work in the studio.”
 
 ===Chinese===
-"到目前为止，一切都说得通，"达拉斯说，"方才那一验已经证明：昨晚您还在画室里工作的时候，这些人就已经在这幢房子里了。"
+
+“到目前为止，一切都说得通，”达拉斯说，“方才那一验已经证明：昨晚您还在画室里工作的时候，这些人就已经在这幢房子里了。”
 
 ===Original===
 “That puzzles me more than ever,” Ravenspur replied. “Why did they not get rid of me an hour before, which they could have done equally as well, by the same simple expedient?”
 
 ===Chinese===
-"这倒叫我比先前更加摸不着头脑了，"拉文斯珀答道，"他们为什么不在一个钟头之前就打发我走呢？用同样简便的法子，他们照样办得到啊。"
+
+“这倒叫我比先前更加摸不着头脑了，”拉文斯珀答道，“他们为什么不在一个钟头之前就打发我走呢？用同样简便的法子，他们照样办得到啊。”
 
 ===Original===
 “Simply because they could afford to wait till half-past one. You may depend upon it that Mr. Delahay’s movements were absolutely known to them. They were perfectly well aware of the fact that he was not expected here till some time past half-past one. It is not a nice insinuation to make, but when Mr. Delahay left his hotel at midnight, he had not the slightest intention of coming straight here. Doubtless he had important business which was likely to last him an hour and a half, and for some reason or other he did not want his wife to know what it was. Speaking as one man of the world to another, Mr. Delahay’s excuse for getting out strikes me as being rather a shallow one. Surely a married man, more or less on his honeymoon, does not want to visit an empty house after midnight. Surely he could have waited till daylight.”
 
 ===Chinese===
-"只因为他们等得起，尽可以等到一点半。您尽管相信，德拉海先生的一举一动，他们全都了如指掌。他们十分清楚，一点半过后好一阵子，他都不会到这儿来。这话听起来有些诛心，可德拉海先生午夜离开旅馆的时候，压根儿就没打算直接回这里来。毫无疑问，他有一桩要紧事要办，多半得耗上一个半钟头，而出于这样那样的缘故，他不想让妻子知道那是什么事。作为一个见过世面的人对另一个见过世面的人，说句直话——德拉海先生那个出门的借口，在我看来未免有些站不住脚。一个成了家的男人，怎么说还在蜜月里，总不至于半夜三更跑来看一幢空房子吧。他总归可以等到天亮的。"
+
+“只因为他们等得起，尽可以等到一点半。您尽管相信，德拉海先生的一举一动，他们全都了如指掌。他们十分清楚，一点半过后好一阵子，他都不会到这儿来。这话听起来有些诛心，可德拉海先生午夜离开旅馆的时候，压根儿就没打算直接回这里来。毫无疑问，他有一桩要紧事要办，多半得耗上一个半钟头，而出于这样那样的缘故，他不想让妻子知道那是什么事。作为一个见过世面的人对另一个见过世面的人，说句直话——德拉海先生那个出门的借口，在我看来未免有些站不住脚。一个成了家的男人，怎么说还在蜜月里，总不至于半夜三更跑来看一幢空房子吧。他总归可以等到天亮的。”
 
 ===Original===
 “Then you think he went out to keep an appointment?”
 
 ===Chinese===
-"那么您是认为，他出门是去赴约了？"
+
+“那么您是认为，他出门是去赴约了？”
 
 ===Original===
 “I feel quite convinced of it, your lordship. And, moreover, the appointment was a secret one of which Mrs. Delahay was to know nothing. I will go still further, and say that Mr. Delahay came here after you had gone this morning to keep an appointment. It is just possible that he might have been in the house during your presence here. It is just possible that he cut the cable himself.”
 
 ===Chinese===
-"这一点我深信不疑，大人。不但如此，那还是一场秘密约会，德拉海夫人本来丝毫不该知道。我还要更进一步说：德拉海先生今天早晨就是在您走了之后，来这里赴约的。就在您待在这儿的当口，他完全可能已经在这幢房子里了。那根电缆，也完全有可能是他自己割断的。"
+
+“这一点我深信不疑，大人。不但如此，那还是一场秘密约会，德拉海夫人本来丝毫不该知道。我还要更进一步说：德拉海先生今天早晨就是在您走了之后，来这里赴约的。就在您待在这儿的当口，他完全可能已经在这幢房子里了。那根电缆，也完全有可能是他自己割断的。”
 
 ===Original===
 “Ah, but that won’t quite do,” Ravenspur protested. “When I came out of the house this morning I saw that the front door was carefully fastened, and I am prepared to swear that the latchkey which Mrs. Delahay found this morning was not in the lock then. No, no; I am quite sure that poor Delahay must have come here after I left. I am not prepared to contest your theory that my unfortunate friend came here to keep an appointment. Indeed, the presence of the latchkey in the door proves that he was in a hurry, and perhaps a little upset, or he would not have committed the mistake of leaving the key behind him. But after all, said and done, this is merely conjecture on our part. Have you found anything yourself that is likely to give you a clue?”
 
 ===Chinese===
-"啊，这可说不通，"拉文斯珀提出异议，"今天早晨我从房子里出来时，亲眼看见前门关得严严实实；而且我可以起誓，德拉海夫人今早发现的那把弹簧锁钥匙，当时并不在锁眼里。不，不；我敢肯定，可怜的德拉海一定是在我走了之后才来的。您推测我这位不幸的朋友是来赴约，我不打算争辩。的确，门上插着钥匙这一点，恰恰证明他来去匆匆，也许还有点心慌意乱，否则就不会犯下把钥匙落在身后的错误了。可归根结底，这些都不过是我们俩的臆测。您自己可曾发现什么，有可能给你们提供线索的东西？"
+
+“啊，这可说不通，”拉文斯珀提出异议，“今天早晨我从房子里出来时，亲眼看见前门关得严严实实；而且我可以起誓，德拉海夫人今早发现的那把弹簧锁钥匙，当时并不在锁眼里。不，不；我敢肯定，可怜的德拉海一定是在我走了之后才来的。您推测我这位不幸的朋友是来赴约，我不打算争辩。的确，门上插着钥匙这一点，恰恰证明他来去匆匆，也许还有点心慌意乱，否则就不会犯下把钥匙落在身后的错误了。可归根结底，这些都不过是我们俩的臆测。您自己可曾发现什么，有可能给你们提供线索的东西？”
 
 ===Original===
 Inspector Dallas hesitated just for a moment.
@@ -276,37 +293,43 @@ Inspector Dallas hesitated just for a moment.
 “Perhaps I ought not to mention it,” he said, “but I am sure I can rely upon your lordship’s discretion. When I was called this morning I found Mr. Delahay lying on the floor of the studio quite dead. So far as we could see there were no marks of violence on the body except a small puncture over the heart, which appears to have been made with some very fine instrument. But, of course, we can’t speak definitely on that point till we have had the inquest. As far as we can judge, something like a struggle must have taken place, because the loose carpets on the floor were in great disorder, and one or two articles of furniture had been overturned. You may say that this proves nothing, except that violence was used. But in the hand of the dead man we found something that might be useful to us. Perhaps you would like to see it.”
 
 ===Chinese===
-"这个我或许本不该说的，"他说道，"不过我确信大人您口风紧，靠得住。今早我被叫来的时候，发现德拉海先生已经死透了，直挺挺躺在画室的地板上。就我们所能看到的，尸体上没有任何暴力痕迹，只有心口上方一个小小的孔，看上去是用某种极细的利器刺成的。当然，验尸之前，这一点我们还无法断言。依我们判断，当时想必发生过一番类似搏斗的动静，因为地板上平铺的地毯乱成一团，还有一两件家具翻倒了。您尽可以说，这什么也证明不了，只能说明动用过暴力。可是在死者的手里，我们发现了也许对我们有用的东西。您或许愿意看一看。"
+
+“这个我或许本不该说的，”他说道，“不过我确信大人您口风紧，靠得住。今早我被叫来的时候，发现德拉海先生已经死透了，直挺挺躺在画室的地板上。就我们所能看到的，尸体上没有任何暴力痕迹，只有心口上方一个小小的孔，看上去是用某种极细的利器刺成的。当然，验尸之前，这一点我们还无法断言。依我们判断，当时想必发生过一番类似搏斗的动静，因为地板上平铺的地毯乱成一团，还有一两件家具翻倒了。您尽可以说，这什么也证明不了，只能说明动用过暴力。可是在死者的手里，我们发现了也许对我们有用的东西。您或许愿意看一看。”
 
 ===Original===
 Lord Ravenspur intimated that he should. From a pocketbook Dallas produced a photograph, carte de visite size, which had been torn into half a dozen pieces. The photograph was considerably faded, and in the tearing the actual face itself had been ripped out of all recognition. Still, judging from the small fragments, it was possible to make out that the picture had been that of a woman. One scrap of card bore the words “and Co., Melbourne.” The rest of the lettering had apparently vanished.
 
 ===Chinese===
-拉文斯珀勋爵表示愿意。达拉斯从随身记事本里取出一张照片，名片大小，已被撕成了五六片。照片褪色得厉害，撕扯之下，人脸本身已被抠挖得无从辨认。不过，从那些细小的碎片仍能看出，照片上拍的曾是一个女人。其中一小片卡纸上留着"and Co., Melbourne"（"……公司，墨尔本"）的字样，其余的字样显然已经不知去向。
+
+拉文斯珀勋爵表示愿意。达拉斯从随身记事本里取出一张照片，名片大小，已被撕成了五六片。照片褪色得厉害，撕扯之下，人脸本身已被抠挖得无从辨认。不过，从那些细小的碎片仍能看出，照片上拍的曾是一个女人。其中一小片卡纸上留着“……公司，墨尔本”（and Co., Melbourne）的字样，其余的字样显然已经不知去向。
 
 ===Original===
 “This must have been taken a long time ago,” Ravenspur said. “It is so terribly faded.”
 
 ===Chinese===
-"这张照片一定是很久以前拍的了，"拉文斯珀说，"褪色褪得这样厉害。"
+
+“这张照片一定是很久以前拍的了，”拉文斯珀说，“褪色褪得这样厉害。”
 
 ===Original===
 “Not necessarily, my lord,” Dallas said. “We know very little about that photograph as yet except that it was taken in Australia. Of course, it is fair to assume that the picture is an old one judging from the colouring, but your lordship must not forget that foreign photographs are always much fainter than those taken in this country, because the light is so much stronger and more brilliant. At any rate, the fact remains that we found those fragments tightly clenched in Mr. Delahay’s left hand, all of which points to some intrigue, with a woman at the bottom of it. Of course, I know nothing whatever about Mr. Delahay’s moral character﻿—”
 
 ===Chinese===
-"那倒未必，大人，"达拉斯说，"那张照片的情况，我们眼下还知道得很少，只知道它是在澳大利亚（Australia）拍的。当然，从色调来看，推断这是一张旧照片不无道理；但大人您不可忘记，国外拍的照片总比在我们国内拍的浅淡得多，因为那边的光线要强烈明亮得多。无论如何，事实仍旧是：我们发现那些碎片紧紧攥在德拉海先生的左手里，而这一切都指向某桩私情纠葛——根子上是个女人。当然，关于德拉海先生的人品操行，我是一无所知——"
+
+“那倒未必，大人，”达拉斯说，“那张照片的情况，我们眼下还知道得很少，只知道它是在澳大利亚（Australia）拍的。当然，从色调来看，推断这是一张旧照片不无道理；但大人您不可忘记，国外拍的照片总比在我们国内拍的浅淡得多，因为那边的光线要强烈明亮得多。无论如何，事实仍旧是：我们发现那些碎片紧紧攥在德拉海先生的左手里，而这一切都指向某桩私情纠葛——根子上是个女人。当然，关于德拉海先生的人品操行，我是一无所知——”
 
 ===Original===
 “Then I’ll tell you,” Ravenspur said sharply. “My late friend was the soul of honour. He was a very quick, passionate man, and he inherited his temper from his Italian mother. But the man was incapable of anything mean or dishonourable. He was genuinely in love with his wife, and cared nothing for any other woman. How that photograph came into his possession I don’t know. Probably we never shall know. But you can at once dismiss from your mind the suspicion that Delahay was mixed up in that vulgar kind of business. Now, is there anything more you can tell me?”
 
 ===Chinese===
-"那就让我来告诉您，"拉文斯珀厉声说道，"我这位亡友是信义的化身。他是个性子很急、火气很大的人，那脾气是从他意大利裔的母亲那里继承来的。可这个人决做不出任何卑鄙或不名誉的事。他真心实意地爱着自己的妻子，对任何别的女人都不屑一顾。那张照片怎么到他手里的，我不知道；恐怕我们永远不会知道。但您可以立刻把这层疑心从脑子里打发掉——怀疑德拉海卷进了那类下流的勾当。好了，您还有什么别的可以告诉我吗？"
+
+“那就让我来告诉您，”拉文斯珀厉声说道，“我这位亡友是信义的化身。他是个性子很急、火气很大的人，那脾气是从他意大利裔的母亲那里继承来的。可这个人决做不出任何卑鄙或不名誉的事。他真心实意地爱着自己的妻子，对任何别的女人都不屑一顾。那张照片怎么到他手里的，我不知道；恐怕我们永远不会知道。但您可以立刻把这层疑心从脑子里打发掉——怀疑德拉海卷进了那类下流的勾当。好了，您还有什么别的可以告诉我吗？”
 
 ===Original===
 “Well, no,” Dallas said, after a short pause. “There is nothing that strikes me, no suggestions that seem to need a doctor’s opinion. We shall find that the cause of death is the small puncture over the heart that I spoke of. To hazard an opinion, it might be caused by one of those glass stilettos﻿—the Corsican type of weapon where the blade is snapped off in the wound. It leaves the smallest mark, and no blood follows﻿—a difficult thing to trace without great care. Of course, the postmortem﻿—”
 
 ===Chinese===
-"嗯，没有了，"达拉斯略停片刻，说道，"没有什么能引起我注意的东西，也没有什么疑点看起来需要医生的意见。我们会查明，死因就是我方才说的心口上那个细小的孔。斗胆揣测一句，那可能是那种玻璃匕首干的——科西嘉（Corsican）式的凶器，刃子一刺进伤口便折断在里面。它留下的痕迹极小，又不淌血——不格外细心，是很难追查出来的。当然，验尸结果——"
+
+“嗯，没有了，”达拉斯略停片刻，说道，“没有什么能引起我注意的东西，也没有什么疑点看起来需要医生的意见。我们会查明，死因就是我方才说的心口上那个细小的孔。斗胆揣测一句，那可能是那种玻璃匕首干的——科西嘉（Corsican）式的凶器，刃子一刺进伤口便折断在里面。它留下的痕迹极小，又不淌血——不格外细心，是很难追查出来的。当然，验尸结果——”
 
 ## III The Mark of the Beast / 第三章 兽之印记
 
@@ -368,7 +391,8 @@ The neat, clean-shaven secretary came forward.
 With this admonition Ravenspur passed up to his own private rooms, and carefully locked the door behind him. He took a cigar from his case, and lighted it, only to fling it away a moment later in disgust. He stood just for a moment with his hand on a decanter of brandy, and then with a smile for his own weakness poured out a glassful, which he drank without delay.
 
 ===Chinese===
-交代过这一句，拉文斯珀便上楼进了自己的私人房间，随手细心地锁上了门。他从烟盒里取出一支雪茄点上，转眼又厌烦地把它扔掉了。他的手在白兰地酒瓶上停了片刻，随即对自己的软弱哑然一笑，斟出一杯，当即一饮而尽。
+
+交代过这一句，拉文斯珀便上楼进了自己的私人房间，随手细心地锁上了门。他从烟盒里取出一支雪茄点上，转眼又厌烦地把它扔掉了。他的手在白兰地玻璃酒樽上停了片刻，随即对自己的软弱哑然一笑，斟出一杯，当即一饮而尽。
 
 ===Original===
 “I am a fool and a coward,” he muttered. “What can there be to be afraid of after all these years? Why do I hesitate in this way when boldness and decision would avert the danger?”
@@ -867,6 +891,7 @@ Ravenspur was alone with his own troubled thoughts. For a long time he paced up 
 
 ===Chinese===
 “真是不可思议！”拉文斯珀喃喃自语，“全然无法解释！我明明可以起誓，那张照片还一直锁得好好的。我什么时候把它从保险柜里取出来的？又为什么取出来？毫无疑问，昨天它还不在桌上。这不过是巧合呢，还是那桩旧祸事发出的威胁与警告？二十年来，它日日夜夜缠着我不曾放过。而这一切又是怎样环环相扣啊！先是可怜的德拉海被人杀死在自己的画室里，如今几乎同样的事又发生在我的一位客人身上——那人无疑是在黑暗中被错当成了我。这还不够，那两个年轻的傻瓜偏又异想天开，自以为彼此堕入了情网。只有老天知道我该怎样从这团可怕的乱麻中脱身，哪怕我侥幸躲过自己一时糊涂种下的后果！伦敦最有福气的人！最受人欢迎、最为人追捧的人！这对真相是何等辛辣的嘲弄！他们要是知道就好了！倘若有什么力量能把伦敦家家户户的屋顶掀开，会暴露出多少惨剧来！到那时，我还能剩下几个朋友？”
+
 ===Original===
 Time was going on. A dozen clocks in different parts of the house struck twelve. As Ravenspur stood by the table, his moody eyes still bent upon the photographs, there was a sudden click and snap, and the whole place was plunged in darkness. The thing was so quick and unexpected that something like a cry of alarm broke from Ravenspur’s lips. It all came to him in a flash that the tragedy of Fitzjohn Square was going to be repeated with himself in the role of the victim. This is just what had happened the previous evening, only there had been nothing to try his nerves then as they were being strained to breaking point now. Shaking and agitated in every limb he made his way across to where the switches were, but there was nothing wrong with them. He could hear no commotion in the house, such as would naturally follow the extinguishing of the light. Indeed, underneath the doorway he could see by the slit of light that the electrics in the corridor were still working.
 
@@ -889,9 +914,8 @@ The full horror of it was almost more than he could bear. A wild desire for ligh
 In a sudden frenzy of rage and anger and fear, Ravenspur stretched out his arm and encountered that of the mysterious stranger, whose dramatic entrance had so startled him. But, strong man as he was, and in the pink of good condition, Ravenspur could make nothing of his assailant. The man appeared to be not more than half his size, but his arms and body were tough and elastic as the finest whipcord. Gradually Ravenspur was borne backward. He dropped on his knees with a grip about his throat that caused him to gasp for breath, and brought a million stars dancing before his eyes. He wanted help more earnestly than he had ever required it in his life before, but his pride was stubborn still, and he tried to choke down the cry which rose to his lips. He must fight for himself to the end.
 
 ===Chinese===
-在一阵愤怒、狂躁与恐惧交织的癫狂中，拉文斯珀猛地伸出胳膊，正撞上那个神秘来客的手臂——此人的戏剧性登场方才吓了他一大跳。可是，拉文斯珀尽管是个强壮的汉子，又正当状态极佳之时，却对这个袭击他的人无计可施。那人看上去顶多只有他一半的块头，可胳膊和躯体却坚韧而有弹性，赛过上好的鞭绳。拉文斯珀被一步步逼得直往后退，终于被扼住咽喉、双膝跪倒，勒得他喘不上气来，眼前金星乱舞。他生平从未像此刻这样迫切地需要援手，可他的傲气依然倔强，他竭力把涌到喉头的呼救咽了回去。他必须独自奋战到底。
 
----
+在一阵愤怒、狂躁与恐惧交织的癫狂中，拉文斯珀猛地伸出胳膊，正撞上那个神秘来客的手臂——此人的戏剧性登场方才吓了他一大跳。可是，拉文斯珀尽管是个强壮的汉子，又正当状态极佳之时，却对这个袭击他的人无计可施。那人看上去顶多只有他一半的块头，可胳膊和躯体却坚韧而有弹性，赛过上好的鞭绳。拉文斯珀被一步步逼得直往后退，终于被扼住咽喉、双膝跪倒，勒得他喘不上气来，眼前金星乱舞。他生平从未像此刻这样迫切地需要援手，可他的傲气依然倔强，他竭力把涌到喉头的呼救咽了回去。他必须独自奋战到底。
 
 ===Original===
 “So that is to be the end of it?” Vera asked. “It breaks my heart to speak like this, but after what Lord Ravenspur has said, there must be an end to the matter.”
@@ -904,6 +928,7 @@ In a sudden frenzy of rage and anger and fear, Ravenspur stretched out his arm a
 
 ===Chinese===
 “可是，我最亲爱的姑娘，这事实在荒唐，”沃尔特嚷道，“我们做了什么，要受这样的对待？我们的处境还不够清白吗？就为着某个连解释都给不出的荒唐怪念头，我们就要被生生拆散。我不打算就此罢休。在弄明白缘由之前，我拒绝服从。无论如何，谁也阻拦不了我们彼此相爱。至于我，我完全愿意把这件事当成我们两人之间的秘密。但今晚睡觉之前，我一定要同叔父把话讲个明白。我不是个孩子，容不得被人这样多愁善感地对待。只要我知道你的心意不曾改变——”
+
 ===Original===
 “What is that?” Vera cried. “Didn’t you hear anything﻿—a kind of horrible muffled scream? There it is again.”
 
@@ -1000,7 +1025,8 @@ To Walter’s great relief, Vera asked no further questions. She turned away obe
 “Do you think I have not already done so?”
 
 ===Chinese===
-“您以为我方才说的不是真话吗？”
+
+“你以为我方才说的不是真话吗？”
 
 ===Original===
 “My dear uncle, I am sure of it. I know it is possible for people to make the most hideous noises when they are suffering from nightmare, but this is quite another matter. You called aloud for help. You were in imminent danger of losing your life. Before I broke the door down I distinctly heard somebody give a low chuckle. Of course, you can make light of this in the morning. You can induce people to laugh at your absurd situation, but you cannot deceive me. I know there was someone in the room when I forced the door.”
@@ -1120,7 +1146,8 @@ It seemed almost cruel to pursue the subject further, and Walter refrained from 
 He returned to the studio once more and made a thoroughly searching examination of the place. Was there some secret door which Lord Ravenspur used, and of which nobody knew anything? It had never occurred to Walter till that moment that his uncle might have turned-down pages in his life, but that conclusion was inevitable now. Still, though Walter spent the best part of an hour in his search, he had nothing to show for his pains. He was about to give up the thing in despair when a piece of yellow paper, lying by the side of the Persian rug where Lord Ravenspur had fallen, attracted his attention. It was a small, shabby sheet of paper, folded in four and printed from worn-out type, in fact, just the class of bill which is circulated amongst travelling circuses and shows of that kind. It was the last thing in the world that anyone would have looked for in the studio of so fastidious a man as Lord Ravenspur. Slowly and thoughtfully Walter unfolded and read the handbill. It was an advertisement of the nightly programme of the Imperial Palace Theatre. The name of the place sounded imposing enough, but the locality of Vauxhall Bridge Road somewhat detracted from the importance of it. So far as Walter could judge, the Imperial Palace Theatre was no more than a shady music hall giving two shows a night, and most of the names on the bill were absolutely unknown to fame. The star turn appeared to be one Valdo, who was announced as the flying man who had made such a sensation throughout the leading halls in Europe.
 
 ===Chinese===
-他又回到画室，把那地方彻头彻尾搜检了一遍。莫非有什么只有拉文斯珀勋爵自己使用、旁人一概不知的暗门？直到此刻，沃尔特才头一回想到，叔父的一生兴许也有几页折起不示人的篇章，而这个结论如今已无可回避。然而，尽管沃尔特花了将近一个钟头搜寻，却毫无所获。他正要绝望地撒手作罢，一张黄色的纸片吸引住了他的目光——它就躺在拉文斯珀勋爵倒下的那块波斯地毯旁边。那是一小张寒酸的纸，折叠成四折，用磨损的活字印成，正是流动马戏班和那一类巡回演出四处散发的传单路数。在拉文斯珀勋爵这么一位事事讲究的人的画室里，这是天下最料想不到会看见的东西。沃尔特慢慢悠悠、若有所思地把戏单展开来读。那是帝国宫剧院每晚节目的广告。这地方的名号听着足够气派，可惜坐落在沃克斯豪尔桥路这么个地段，多少折损了它的分量。据沃尔特判断，帝国宫剧院不过是一家不上台面的杂耍戏院，每晚演两场，戏单上的名字多半名不见经传。头牌节目似乎出自一个名叫瓦尔多的艺人，戏单上宣称他是轰动过欧洲各大一流戏院的‘飞人’。
+
+他又回到画室，把那地方彻头彻尾搜检了一遍。莫非有什么只有拉文斯珀勋爵自己使用、旁人一概不知的暗门？直到此刻，沃尔特才头一回想到，叔父的一生兴许也有几页折起不示人的篇章，而这个结论如今已无可回避。然而，尽管沃尔特花了将近一个钟头搜寻，却毫无所获。他正要绝望地撒手作罢，一张黄色的纸片吸引住了他的目光——它就躺在拉文斯珀勋爵倒下的那块波斯地毯旁边。那是一小张寒酸的纸，折叠成四折，用磨损的活字印成，正是流动马戏班和那一类巡回演出四处散发的传单路数。在拉文斯珀勋爵这么一位事事讲究的人的画室里，这是天下最料想不到会看见的东西。沃尔特慢慢悠悠、若有所思地把戏单展开来读。那是帝国宫剧院每晚节目的广告。这地方的名号听着足够气派，可惜坐落在沃克斯豪尔桥路这么个地段，多少折损了它的分量。据沃尔特判断，帝国宫剧院不过是一家不上台面的杂耍戏院，每晚演两场，戏单上的名字多半名不见经传。头牌节目似乎出自一个名叫瓦尔多的艺人，戏单上宣称他是轰动过欧洲各大一流戏院的“飞人”。
 
 ===Original===
 “I wonder if this is a clue,” Walter murmured to himself. “At any rate, I should like to see this Valdo. I’ll go down to the Imperial Palace tomorrow night and enquire for myself.”
@@ -1341,6 +1368,7 @@ After all, he had little to tell. He described his late visit to Fitzjohn Square
 
 ===Chinese===
 “天底下最不像会结仇的人了，”证人斩钉截铁地说，“我的朋友为人既正直又坦率。说实在的，我把他看作一个绝做不出卑劣行径的人。”
+
 ===Original===
 One or two desultory questions followed, and then Lord Ravenspur sat down. To a certain extent his evidence had been dramatic enough, but, at the same time, he had not said a single word likely to throw any light on the mystery. The audience thrilled and bent forward eagerly as Mrs. Delahay stood up to give her evidence. She was just as deadly pale, just as calm and set, as she had been when she called upon Ravenspur in Park Lane with the dreadful news. She gave her evidence slowly and distinctly, speaking more like an automaton than a creature of flesh and blood. She told how she had become alarmed at her husband’s prolonged absence, how she had gone down to Fitzjohn Square to see if anything had happened, how she found the dead body there, and how the police had come to her assistance. But more than that she could not say, more than that she did not know. So far as she knew her husband had always been a cheerful man. She had never heard him say an evil word of anyone. She had not been married long, in fact she was still a bride. Altogether she had known her husband for a little over three years. She was older than her husband, she proceeded to say. The coroner asked her age.
 
@@ -1381,7 +1409,8 @@ One or two desultory questions followed, and then Lord Ravenspur sat down. To a 
 With something which might have been a sigh of relief Mrs. Delahay resumed her seat close to the table. Then Inspector Dallas put forward a witness who gave the name of John Stevens. He looked like a broken-down professional man in his greasy, shabby frock-coat and dingy linen. His watery eye glanced nervously over the court. The red tinge on his cheeks spoke quite plainly of the cause of his downfall. He proceeded to give his evidence so incoherently that the coroner had to reprimand him sharply once or twice.
 
 ===Chinese===
-德拉海夫人发出一声近似如释重负的叹息，在近旁的桌边重新落了座。接着，达拉斯探长提请传唤一名证人，此人报的姓名是约翰·史蒂文斯（John Stevens）。他身穿油腻寒酸的长礼服，衬着暗沉发乌的衬衣，看上去像个败落潦倒的专业人士。他那双水汪汪的眼睛惶惶不安地扫视着法庭。两颊上那片红星，清清楚楚地道出了他败落的根由。他的证词陈述得颠三倒四，验尸官不得不一两回厉声训斥他。
+
+德拉海夫人发出一声近似如释重负的叹息，在近旁的桌边重新落了座。接着，达拉斯探长提请传唤一名证人，此人报的姓名是约翰·史蒂文斯（John Stevens）。他身穿油腻寒酸的长礼服，衬着暗沉发乌的衬衣，看上去像个败落潦倒的专业人士。他那双水汪汪的眼睛惶惶不安地扫视着法庭。两颊上那片潮红，清清楚楚地道出了他败落的根由。他的证词陈述得颠三倒四，验尸官不得不一两回厉声训斥他。
 
 ===Original===
 “I can’t hear half you say,” that official said irritably. “I think you said your name was John Stevens. What can you tell us about this case? Did you know Mr. Delahay?”
@@ -1412,6 +1441,7 @@ With something which might have been a sigh of relief Mrs. Delahay resumed her 
 
 ===Chinese===
 “这么说，你是个职业密探了？”验尸官问。
+
 ===Original===
 “Well, sir, if you like to put it like that,” the witness said humbly. “On the night of the murder about a quarter past one, I was in the Square gardens watching through the railings at the corner of John Street. I could see perfectly well what was going on because there is a large electric arc light where John Street and the Square adjoin. As I said, it was just about a quarter past one, because I looked at my watch to see what the time was. It was nearly time for me to leave, as my instructions﻿—”
 
@@ -1550,7 +1580,8 @@ The coroner turned sharply to Mrs. Delahay and asked her to be good enough to s
 “Just as I told you before,” the witness went on. “I saw that lady with Mr. Delahay at a quarter past one on the morning of the murder. I saw her enter the house in Fitzjohn Square.”
 
 ===Chinese===
-“还是我先前告诉过你的那句话，”证人继续道。“凶案发生的那天凌晨一点一刻，我看见那位夫人同德拉海先生在一起。我看见她走进了菲茨约翰广场的那座房子。”
+
+“还是我先前告诉过您的那句话，”证人继续道。“凶案发生的那天凌晨一点一刻，我看见那位夫人同德拉海先生在一起。我看见她走进了菲茨约翰广场的那座房子。”
 
 ===Original===
 “Extraordinary!” the coroner exclaimed. “Mrs. Delahay has already sworn to the fact that she retired to bed at twelve o’clock, and that she did not miss her husband till late the next morning; and now you say that you saw her with the murdered man. In the face of Mrs. Delahay’s evidence, are you prepared to repeat your first statement?”
@@ -1926,19 +1957,22 @@ It was some little time before Lord Ravenspur replied. For a moment or two he se
 “It sounds almost incredible,” he managed to stammer at length. “You are absolutely certain you are not mistaken?”
 
 ===Chinese===
-"这听起来简直叫人难以置信，"他终于结结巴巴地挤出话来。"你敢绝对肯定，自己没有弄错？"
+
+“这听起来简直叫人难以置信，”他终于结结巴巴地挤出话来。“你敢绝对肯定，自己没有弄错？”
 
 ===Original===
 “No, I am not mistaken. Mrs. Delahay’s face is far too striking a one to be taken for that of anybody else. Of course, I am not asking you to give me any information. I am not seeking to pry into your secrets; but this mystery maddens me. The most extraordinary part of the whole affair is this﻿—for three years on and off I have known Mrs. Delahay intimately. I saw a great deal of her in Florence, also in Paris last year. And she has always given me the impression of being absolutely straightforward and single minded. And now, for some reason or another, she has taken it into her head to tell deliberate lies which appear to have no point or meaning. If she had only said that she went to call upon a friend after her husband had gone out, no further question would have been asked. Of course, I had not forgotten the evidence of the man Stevens. I must confess I should like to see him and ask him a few pointed questions. But apart from all that, you must see the necessity of getting Mrs. Delahay to tell the truth. It is just possible that she is shielding somebody. It is just possible that the whole thing is capable of explanation. But of that you are the best judge.”
 
 ===Chinese===
-"不，我没有弄错。德拉海夫人的那张脸太惹眼了，绝不会被错认成别人的脸。当然，我并不是要你向我提供任何消息。我并不想刺探你的秘密；可这团迷雾简直要把我逼疯了。整桩事情里最不可思议的一点是——三年来断断续续，我一直同德拉海夫人交往密切。在佛罗伦萨（Florence）我时常与她相见，去年在巴黎也是如此。她一向给我的印象是：为人绝对直率坦诚，毫无心机。可如今，不知出于什么缘故，她却执意编起蓄意的谎话来，而且这些谎话看上去毫无目的、毫无意义。她当初只要说一句，丈夫出门之后她去拜访了一位朋友，那就再没有人会多问半句。当然，那个叫史蒂文斯（Stevens）的家伙所作的证词，我并没有忘记。我必须承认，我很想见见他，问他几个一针见血的问题。不过撇开这一切不谈，你必须看到，让德拉海夫人说出实话已是刻不容缓。说不定她是在包庇什么人；说不定整件事情都解释得通。但究竟如何，你最有发言权。"
+
+“不，我没有弄错。德拉海夫人的那张脸太惹眼了，绝不会被错认成别人的脸。当然，我并不是要您向我提供任何消息。我并不想刺探您的秘密；可这团迷雾简直要把我逼疯了。整桩事情里最不可思议的一点是——三年来断断续续，我一直同德拉海夫人交往密切。在佛罗伦萨（Florence）我时常与她相见，去年在巴黎也是如此。她一向给我的印象是：为人绝对直率坦诚，毫无心机。可如今，不知出于什么缘故，她却执意编起蓄意的谎话来，而且这些谎话看上去毫无目的、毫无意义。她当初只要说一句，丈夫出门之后她去拜访了一位朋友，那就再没有人会多问半句。当然，那个叫史蒂文斯（Stevens）的家伙所作的证词，我并没有忘记。我必须承认，我很想见见他，问他几个一针见血的问题。不过撇开这一切不谈，您必须看到，让德拉海夫人说出实话已是刻不容缓。说不定她是在包庇什么人；说不定整件事情都解释得通。但究竟如何，您最有发言权。”
 
 ===Original===
 “It is a miserable business altogether,” Ravenspur groaned. “I am obliged to you for the straightforward way in which you have told me everything, and I will do my best with Maria Delahay. She refused to see me this morning, but I will go round after dinner and make another attempt to get an interview.”
 
 ===Chinese===
-"这整桩事真是糟心透了，"拉文斯珀呻吟道。"你把一切原原本本、直截了当地告诉了我，我很感激；对玛丽亚·德拉海，我会尽力而为。今天上午她拒绝见我，但晚饭后我会再登门，另想办法见她一面。"
+
+“这整桩事真是糟心透了，”拉文斯珀呻吟道。“你把一切原原本本、直截了当地告诉了我，我很感激；对玛丽亚·德拉海，我会尽力而为。今天上午她拒绝见我，但晚饭后我会再登门，另想办法见她一面。”
 
 ===Original===
 It was somewhat later in the evening that Walter looked up his friend Venables again. As he expected, he found the journalist to be greatly interested in the Delahay case. Walter had debated the matter over in his mind. He could see no harm in telling Venables what he had discovered.
@@ -1950,36 +1984,42 @@ It was somewhat later in the evening that Walter looked up his friend Venables a
 “It is certainly a curious case,” the latter remarked. “And professional interests apart, I should like to get to the bottom of this mystery. But I see you have some suggestion to make in connection with it. What is your idea?”
 
 ===Chinese===
-"这案子确实离奇，"后者说道。"而且撇开职业上的兴趣不谈，我也想把这件疑案查个水落石出。不过我看得出来，你对此已有某种建议要提。你有什么想法？"
+
+“这案子确实离奇，”后者说道。“而且撇开职业上的兴趣不谈，我也想把这件疑案查个水落石出。不过我看得出来，你对此已有某种建议要提。你有什么想法？”
 
 ===Original===
 “Well, I have been thinking it out as I came along,” Walter explained; “and it seems to me that we might get a good deal out of the witness John Stevens. He is the sort of man who would do anything for money, and a sovereign or two ought to loosen his tongue. I don’t want to say anything unkind about Louis Delahay, because he was a great friend of ours; and, so far as I know, his past is a clean and honourable one. But then you never can tell. What is a man like that doing to make an enemy, who is prepared to run the risk of being hanged for killing him? And why does he want to go round to his studio at such an hour in the morning?”
 
 ===Chinese===
-"是这样，我一路走来时把这件事细细想了一遍，"沃尔特解释道，"依我看，我们可以从证人约翰·史蒂文斯身上掏出不少东西。他是那种为了钱什么都肯干的人，一两个金镑就该能撬开他的嘴。我不想说路易斯·德拉海（Louis Delahay）的坏话，因为他是我们的一位挚友；而且据我所知，他的过去清白而体面。不过话又说回来，这种事谁也说不准。像他那样的人，究竟做了什么事，才结下这样一个仇家——一个甘愿冒着上绞架的风险也要杀他的仇家？还有，他为什么要在清晨那么个时辰绕到自己的画室去？"
+
+“是这样，我一路走来时把这件事细细想了一遍，”沃尔特解释道，“依我看，我们可以从证人约翰·史蒂文斯身上掏出不少东西。他是那种为了钱什么都肯干的人，一两个金镑就该能撬开他的嘴。我不想说路易斯·德拉海（Louis Delahay）的坏话，因为他是我们的一位挚友；而且据我所知，他的过去清白而体面。不过话又说回来，这种事谁也说不准。像他那样的人，究竟做了什么事，才结下这样一个仇家——一个甘愿冒着上绞架的风险也要杀他的仇家？还有，他为什么要在清晨那么个时辰绕到自己的画室去？”
 
 ===Original===
 “I thought of all that,” Venables said grimly. “Depend upon it, your unfortunate friend had some secret chapters in his life of which the world will probably never know anything. But what has all this got to do with that fellow Stevens?”
 
 ===Chinese===
-"这些我都想到了，"维纳布斯冷冷地说。"你那位不幸的朋友，一生中准有些隐秘的篇章，世人恐怕永远无从知晓。可这一切跟史蒂文斯那个家伙又有什么相干？"
+
+“这些我都想到了，”维纳布斯冷冷地说。“你那位不幸的朋友，一生中准有些隐秘的篇章，世人恐怕永远无从知晓。可这一切跟史蒂文斯那个家伙又有什么相干？”
 
 ===Original===
 “I was just coming to that point. If I had been the coroner I should have asked Stevens a great many more questions this morning. As it was, the authorities seemed content to let him go after he had given evidence to the effect that he had seen Mrs. Delahay with her husband. He told the court that he had been prowling and spying about Fitzjohn Square for some months, and he gave a pretty plain hint to the effect that he could tell a story or two about some of the inhabitants there. Now, for six months or more before Delahay went to Florence to be married, he lived a bachelor life at this house; and all this time Stevens was prowling about the neighbourhood after dark. It is not a very pleasant thing to have to do, but I should like to talk the matter over with Stevens and see if he can give us any information as regards Delahay. If you will telephone to Scotland Yard and get them to give you Stevens’ address, we will go round to his rooms and interview him at once.”
 
 ===Chinese===
-"我正要说到这一点。今天上午若是换了我是验尸官，我还会多问史蒂文斯许许多多问题。而实际情况是，他作证说见过德拉海夫人同她丈夫在一起，当局似乎便心满意足，放他走了。他告诉法庭，几个月来他一直在菲茨约翰广场一带转悠窥探，还相当露骨地暗示：那一带某些居民的几段故事，他是能讲上一讲的。你要知道，德拉海去佛罗伦萨结婚之前，有六个月或者更长的时间，一直在这幢房子里过着单身生活；而这段时间里，史蒂文斯天黑之后总在附近一带游荡窥伺。这种事做起来不大痛快，但我愿意同史蒂文斯把这件事谈一谈，看看他能不能给我们提供一些关于德拉海的消息。你若肯打电话给苏格兰场，请他们把史蒂文斯的地址告诉你，我们就立刻到他寓所去见他。"
+
+“我正要说到这一点。今天上午若是换了我是验尸官，我还会多问史蒂文斯许许多多问题。而实际情况是，他作证说见过德拉海夫人同她丈夫在一起，当局似乎便心满意足，放他走了。他告诉法庭，几个月来他一直在菲茨约翰广场一带转悠窥探，还相当露骨地暗示：那一带某些居民的几段故事，他是能讲上一讲的。你要知道，德拉海去佛罗伦萨结婚之前，有六个月或者更长的时间，一直在这幢房子里过着单身生活；而这段时间里，史蒂文斯天黑之后总在附近一带游荡窥伺。这种事做起来不大痛快，但我愿意同史蒂文斯把这件事谈一谈，看看他能不能给我们提供一些关于德拉海的消息。你若肯打电话给苏格兰场，请他们把史蒂文斯的地址告诉你，我们就立刻到他寓所去见他。”
 
 ===Original===
 It was no difficult matter to get the address in question, and presently the two friends reached the shabby house in the dingy street where Stevens lived. An exceedingly dirty child informed the visitors that Mr. Stevens was out at present, but that he always left his whereabouts behind him in case he might be required professionally. At the present moment, the precocious child informed the strangers, Mr. Stevens could be found at the Imperial Palace Theatre in Vauxhall Bridge Road.
 
 ===Chinese===
 要到这个地址并不费事，不多一会儿，两位朋友便来到了那条晦暗的街道，走进史蒂文斯所住的破房子。一个脏得出奇的孩子告诉来客：史蒂文斯先生眼下外出了，不过他总会留下话说明自己的去向，以防有人因事务需要找他。这位少年老成的孩子又告诉两位陌生人，此时此刻，要找史蒂文斯先生，可以到沃克斯豪尔桥路（Vauxhall Bridge Road）的帝国宫剧院（Imperial Palace Theatre）去。
+
 ===Original===
 “That is a bit of a coincidence,” Venables remarked. “However, we can’t do better than go down to the theatre.”
 
 ===Chinese===
-"这倒有点巧，"维纳布斯说。"不过，我们不妨就到那家剧院去。"
+
+“这倒有点巧，”维纳布斯说。“不过，我们不妨就到那家剧院去。”
 
 ===Original===
 There was some little trouble in finding Stevens, and the performance was nearly at an end before he was pointed out to Walter by one of the attendants. He appeared to be none too sober, judging by his flushed face and somewhat unsteady gait; though, since the morning, his wardrobe had undergone a decided change for the better. The greasy, seedy frock-coat had vanished. Also the dilapidated silk hat. In fact the man looked quite prosperous.
@@ -1991,7 +2031,8 @@ There was some little trouble in finding Stevens, and the performance was nearly
 “I would suggest that we don’t speak to him in here,” Venables said. “Let us follow him out into the road.”
 
 ===Chinese===
-"我建议我们别在这儿同他讲话，"维纳布斯说。"让我们跟着他到外面街上去。"
+
+“我建议我们别在这儿同他讲话，”维纳布斯说。“让我们跟着他到外面街上去。”
 
 ===Original===
 Walter fell in at once with the idea. In the road Stevens paused as if waiting for somebody, and presently from the stage door there appeared the slim, graceful figure of Valdo. For some moments the two men stood in earnest conversation together, and from their attitude it was plainly evident that they were in hot dispute upon some point. The discussion lasted some little time. Then with a shrug of his shoulders, Valdo put his hand in his pocket and passed a coin or two over to his companion. Stevens was understood to say something to the effect that that would suffice for the present. Then he lounged off down the road and paused presently before a public-house which glittered invitingly opposite.
@@ -2003,7 +2044,8 @@ Walter fell in at once with the idea. In the road Stevens paused as if waiting f
 “Catch him before he goes in there,” Venables whispered hurriedly. “If the fellow has any more to drink he will be perfectly useless to us for the rest of the evening.”
 
 ===Chinese===
-"趁他还没进去，赶紧拦住他，"维纳布斯急忙低声道。"这家伙要是再多喝一口，今晚剩下的工夫对我们就算全完了。"
+
+“趁他还没进去，赶紧拦住他，”维纳布斯急忙低声道。“这家伙要是再多喝一口，今晚剩下的工夫对我们就算全完了。”
 
 ===Original===
 Stevens turned suspiciously as Walter spoke to him.
@@ -2015,25 +2057,30 @@ Stevens turned suspiciously as Walter spoke to him.
 “I think your name is Stevens,” the latter said. “My friend here is a journalist and is greatly interested in the Fitzjohn Square mystery. We have been reading your evidence of this morning, and have come to the conclusion that you may be able to afford us some useful information. If you will answer a few questions we will make it worth your while.”
 
 ===Chinese===
-"我想你叫史蒂文斯，"后者说道。"我这位朋友是记者，对菲茨约翰广场之谜极感兴趣。我们读了你今天上午的证词，得出的结论是：你也许能给我们提供一些有用的消息。你若肯回答几个问题，我们必不叫你白费功夫。"
+
+“我想你叫史蒂文斯，”后者说道。“我这位朋友是记者，对菲茨约翰广场之谜极感兴趣。我们读了你今天上午的证词，得出的结论是：你也许能给我们提供一些有用的消息。你若肯回答几个问题，我们必不叫你白费功夫。”
 
 ===Original===
 “To the extent of a couple of sovereigns,” Venables put in.
 
 ===Chinese===
-"两个金镑的价码，"维纳布斯插话道。
+
+“两个金镑的价码，”维纳布斯插话道。
 
 ===Original===
 “Then I am your man,” Stevens exclaimed with alacrity. “Perhaps you wouldn’t mind coming round as far as my rooms. I have got a pretty poor memory for things, so I always jot everything down in my diary. I put everything down pretty well, because you never know what information is likely to be useful. I once made fifty pounds out of the simple fact that I saw a footman reading some postcards he was posting. Since then I have neglected no trifles.”
 
 ===Chinese===
-"那我就是你们要的人，"史蒂文斯爽快地叫道。"也许二位不介意绕到我的寓所去一趟。我的记性差得很，所以总是把什么都记在日记里。我差不多样样都记，因为你永远说不准哪条消息会派上用场。有一回，就凭我看见一个男仆偷读他要寄出的明信片这么件小事，我就挣了五十镑。打那以后，任何细枝末节我都不肯放过了。"
+
+“那我就是你们要的人，”史蒂文斯爽快地叫道。“也许二位不介意绕到我的寓所去一趟。我的记性差得很，所以总是把什么都记在日记里。我差不多样样都记，因为你永远说不准哪条消息会派上用场。有一回，就凭我看见一个男仆偷读他要寄出的明信片这么件小事，我就挣了五十镑。打那以后，任何细枝末节我都不肯放过了。”
 
 ===Original===
 “What we want,” Walter explained, “is all you can tell us about Mr. Louis Delahay. You know him very well by sight, and you must be acquainted with some of his habits.”
 
 ===Chinese===
-"我们要的，"沃尔特解释道，"是你所能讲出的关于路易斯·德拉海先生的一切。你同他见面熟得很，他的某些习惯，你也必定知晓一二。"
+
+“我们要的，”沃尔特解释道，“是你所能讲出的关于路易斯·德拉海先生的一切。你同他见面熟得很，他的某些习惯，你也必定知晓一二。”
+
 ===Original===
 Stevens laughed knowingly, and nodded his head.
 
@@ -2044,7 +2091,8 @@ Stevens laughed knowingly, and nodded his head.
 “I could open your eyes about a few of them in that neighbourhood,” he said. “I haven’t been loafing about Fitzjohn Square all these months for nothing. If I were a blackmailer, which I am not, I could live on the fat of the land. That is too dangerous a game to play, and I prefer to get along as I am.”
 
 ===Chinese===
-"那一带居民的几桩事，我随便就能让二位开开眼，"他说。"这好几个月我在菲茨约翰广场闲逛，可不是白逛的。我要是个敲诈勒索的——我可不是——我早就可以过锦衣玉食的日子了。那种把戏玩起来太危险，我还是宁愿像现在这样混下去。"
+
+“那一带居民的几桩事，我随便就能让二位开开眼，”他说。“这好几个月我在菲茨约翰广场闲逛，可不是白逛的。我要是个敲诈勒索的——我可不是——我早就可以过锦衣玉食的日子了。那种把戏玩起来太危险，我还是宁愿像现在这样混下去。”
 
 ===Original===
 The man was evidently in a condition when he was past concealing anything. He chattered away glibly until his rooms were reached. Then with a flourish he opened the door and invited his visitors to enter. He apologised for the fact that he had nothing whereon to entertain the strangers, which apology was duly accepted. It was, perhaps, on the whole, a fortunate thing that Stevens’ cellar was empty. He ushered his companions into a grimy room, stuffy from want of air, and reeking with the odour of stale tobacco smoke.
@@ -2056,13 +2104,15 @@ The man was evidently in a condition when he was past concealing anything. He ch
 “You will excuse me for a moment,” he said politely. “I will go into my bedroom and get my diary. I suppose pretty well all you want to know has happened quite lately.”
 
 ===Chinese===
-"请恕我失陪片刻，"他客气地说。"我去卧室把日记本取来。我想，你们想知道的事，差不多都是最近才发生的。"
+
+“请恕我失陪片刻，”他客气地说。“我去卧室把日记本取来。我想，你们想知道的事，差不多都是最近才发生的。”
 
 ===Original===
 “It is the last six months with which we are chiefly concerned,” Walter explained. “Before that does not matter.”
 
 ===Chinese===
-"我们主要关心的正是最近这六个月，"沃尔特解释道。"再往前的就不打紧了。"
+
+“我们主要关心的正是最近这六个月，”沃尔特解释道。“再往前的就不打紧了。”
 
 ===Original===
 Stevens turned away and closed the door behind him. He was gone some little time, so that his visitors had ample opportunity to take stock of their surroundings. There was nothing in the place of any value except a small circular picture in a handsome frame, depicting a beautiful face, which was evidently the work of some artist of repute. The painting was so glaringly out of place that it immediately attracted Venables’ attention.
@@ -2074,25 +2124,29 @@ Stevens turned away and closed the door behind him. He was gone some little time
 “How did that get here?” he asked.
 
 ===Chinese===
-"它是怎么跑到这里来的？"他问道。
+
+“它是怎么跑到这里来的？”他问道。
 
 ===Original===
 “My word, you may well ask that,” Walter cried in surprise. “Here is another amazing discovery! You remember my uncle being robbed of some pictures a few years ago, one of which he declared was the best thing he had ever done?”
 
 ===Chinese===
-"我的天，你问得可真是地方，"沃尔特惊呼道。"这又是一个惊人的发现！你还记得几年前我叔叔被人偷走过几幅画吗？他曾宣称，其中一幅是他平生最得意的作品。"
+
+“我的天，你问得可真是地方，”沃尔特惊呼道。“这又是一个惊人的发现！你还记得几年前我叔父被人偷走过几幅画吗？他曾宣称，其中一幅是他平生最得意的作品。”
 
 ===Original===
 “You don’t mean to say,” Venables exclaimed, “that, that﻿—”
 
 ===Chinese===
-"你该不会是说，"维纳布斯失声喊道，"那幅、那幅——"
+
+“你该不会是说，”维纳布斯失声喊道，“那幅、那幅——”
 
 ===Original===
 “Indeed, I do,” Walter said under his breath. “I declare to you that the painting hanging up there is the one which my uncle always considered his masterpiece.”
 
 ===Chinese===
-"我正是要说这个，"沃尔特低声道。"我向你担保，挂在上面的那幅画，就是我叔叔一向视为自己毕生杰作的那一幅。"
+
+“我正是要说这个，”沃尔特低声道。“我向你担保，挂在上面的那幅画，就是我叔父一向视为自己毕生杰作的那一幅。”
 
 ## XIII A Striking Likness / 第十三章 惊人的相像
 
@@ -2112,7 +2166,8 @@ Venables regarded the painting with deep interest. All his journalistic instinct
 “I tell you there is no mistake here,” Walter Lance said definitely. “I am prepared to swear that that portrait was painted by my uncle. Of course, you remember the sensation there was at the time when the pictures were stolen. They vanished from the studio in the most mysterious fashion. Two of them were of comparative unimportance, but yonder work my uncle reckons to be the best thing he has ever done. And I quite agree with him.”
 
 ===Chinese===
-“我告诉你，这里头绝没有差错，”沃尔特·兰斯（Walter Lance）斩钉截铁地说，“我敢起誓，那幅肖像出自我叔叔的手笔。当然，当年那几幅画失窃时引起的轰动，你总还记得吧。它们以极其神秘的方式从画室里消失了。其中两幅无足轻重，可那边那一幅，我叔叔认为那是他平生最得意的杰作。这一点我完全赞同。”
+
+“我告诉你，这里头绝没有差错，”沃尔特·兰斯（Walter Lance）斩钉截铁地说，“我敢起誓，那幅肖像出自我叔父的手笔。当然，当年那几幅画失窃时引起的轰动，你总还记得吧。它们以极其神秘的方式从画室里消失了。其中两幅无足轻重，可那边那一幅，我叔父认为那是他平生最得意的杰作。这一点我完全赞同。”
 
 ===Original===
 “A portrait, I suppose?” Venables asked.
@@ -2124,13 +2179,15 @@ Venables regarded the painting with deep interest. All his journalistic instinct
 “Well, my uncle always denies it. He says the face is more or less a fancy one. And while he is prepared to admit that it is coloured by recollection, he says it is not intended for anybody in particular. But I can see a likeness there.”
 
 ===Chinese===
-“呃，我叔叔向来不承认。他说那张脸多多少少出自想象。虽然他愿意承认画作带着追忆的底色，却又说那并非有意画某一个人。可我看得出来那里面的相像。”
+
+“呃，我叔父向来不承认。他说那张脸多多少少出自想象。虽然他愿意承认画作带着追忆的底色，却又说那并非有意画某一个人。可我看得出来那里面的相像。”
 
 ===Original===
 “Of course you can, and a very strong one, too,” Venables exclaimed. “Do you mean to tell me that your uncle cannot see that that picture is Miss Vera Rayne?”
 
 ===Chinese===
-“你当然看得出来，而且像得厉害，”维纳布斯大声说，“难道你是想告诉我，你叔叔看不出那幅画上画的是薇拉·雷恩（Vera Rayne）小姐？”
+
+“你当然看得出来，而且像得厉害，”维纳布斯大声说，“难道你是想告诉我，你叔父看不出那幅画上画的是薇拉·雷恩（Vera Rayne）小姐？”
 
 ===Original===
 “That is the point I have put to him more than once. He says he can’t see it at all. And there are others who share the same opinion. On the other hand, there are certain friends of ours who take the same view of it as I do myself.”
@@ -2148,7 +2205,8 @@ Venables regarded the painting with deep interest. All his journalistic instinct
 “Ah, that I can’t tell you,” Walter replied. “Strange as it may seem, my uncle has always refused to say anything about Miss Rayne’s antecedents. All I know is that she is well bred, exceedingly beautiful, and perfect in every way.”
 
 ===Chinese===
-“啊，这个我可说不上来，”沃尔特答道，“说来奇怪，关于雷恩小姐的出身来历，我叔叔向来闭口不谈。我只知道她教养极佳，美貌非凡，无论哪一方面都完美无瑕。”
+
+“啊，这个我可说不上来，”沃尔特答道，“说来奇怪，关于雷恩小姐的出身来历，我叔父向来闭口不谈。我只知道她教养极佳，美貌非凡，无论哪一方面都完美无瑕。”
 
 ===Original===
 “Oh, of course,” Venables said hastily. “But here is Stevens back again. It wouldn’t be a bad plan to ask him point blank where that picture comes from.”
@@ -2310,19 +2368,22 @@ Stevens grinned and nodded as he tucked the five-pound note into his waistcoat p
 Venables listened carefully enough to Walter’s extraordinary story of the strange photograph, and of the mysterious attack on Lord Ravenspur in his studio, and the subsequent discovery of the yellow handbill. In the light of these disclosures everything was perfectly plain to a mind so astute as that of Venables. He shook his head gravely.
 
 ===Chinese===
-沃尔特讲起那张古怪照片的离奇来历，讲起拉文斯珀勋爵在画室里遭到的神秘袭击，以及后来发现那张黄色传单的经过，维纳布斯听得十分仔细。以维纳布斯那样敏锐的头脑，拿这些内情一对照，一切都昭然若揭。他神色凝重地摇了摇头。
+
+沃尔特讲起那张古怪照片的离奇来历，讲起拉文斯珀勋爵在画室里遭到的神秘袭击，以及后来发现那张黄色戏单的经过，维纳布斯听得十分仔细。以维纳布斯那样敏锐的头脑，拿这些内情一对照，一切都昭然若揭。他神色凝重地摇了摇头。
 
 ===Original===
 “This looks like a vendetta,” he said. “You may depend upon it that Miss Vera Rayne is the unconscious cause of all the mischief. Of course, I am treading on delicate ground now, but I suppose it is just possible that Miss Rayne may be Lord Ravenspur’s daughter. We know that Ravenspur used to spend a great part of his time in Corsica, and everybody is aware of the fact that lovemaking out there is a dangerous business. It looks very much to me as if this man Valdo was working out a plan of revenge, either on his own behalf, or on behalf of some noble family, hailing from that picturesque corner of Europe. My theory is further strengthened by the mysterious way in which these things have come about. See how anxious your uncle is to keep everything out of the hands of the police. I feel quite sure now that the death of Louis Delahay is all part of the same drama. It wouldn’t be a bad plan to mention Luigi Silva’s name to your uncle, and ask him if he has ever heard of the man before.”
 
 ===Chinese===
-“这看上去像一场族间仇杀（vendetta），”他说，“你只管相信，薇拉·雷恩小姐正是这一切祸端的浑然不觉的根由。当然，我这会儿是踩在微妙的地界上了，不过我想，雷恩小姐也未必没有可能，正是拉文斯珀勋爵的女儿。我们知道，拉文斯珀从前大半光阴都消磨在科西嘉，而人人都清楚，在那地方谈情说爱是桩危险的营生。依我看，这个瓦尔多八成是在执行一项复仇计划，不是替他自己，便是替欧洲那个风光如画的角落里出来的某个贵族世家。这些事情发生得如此神秘莫测，更进一步坐实了我的推断。你瞧，你叔叔多么急着要把一切瞒过警方。如今我深信，路易斯·德拉海（Louis Delahay）之死也是同一出戏里的一幕。你不妨向令叔提一提路易吉·西尔瓦（Luigi Silva）这个名字，问问他从前可曾听说过这个人。”
+
+“这看上去像一场族间仇杀（vendetta），”他说，“你只管相信，薇拉·雷恩小姐正是这一切祸端的浑然不觉的根由。当然，我这会儿是踩在微妙的地界上了，不过我想，雷恩小姐也未必没有可能，正是拉文斯珀勋爵的女儿。我们知道，拉文斯珀从前大半光阴都消磨在科西嘉，而人人都清楚，在那地方谈情说爱是桩危险的营生。依我看，这个瓦尔多八成是在执行一项复仇计划，不是替他自己，便是替欧洲那个风光如画的角落里出来的某个贵族世家。这些事情发生得如此神秘莫测，更进一步坐实了我的推断。你瞧，你叔父多么急着要把一切瞒过警方。如今我深信，路易斯·德拉海（Louis Delahay）之死也是同一出戏里的一幕。你不妨向令叔提一提路易吉·西尔瓦（Luigi Silva）这个名字，问问他从前可曾听说过这个人。”
 
 ===Original===
 “That is a good idea,” Walter exclaimed. “I’ll ask my uncle the question before I go to bed tonight.”
 
 ===Chinese===
-“这主意不错，”沃尔特大声说，“今晚睡觉之前，我就去问叔叔这个问题。”
+
+“这主意不错，”沃尔特大声说，“今晚睡觉之前，我就去问叔父这个问题。”
 
 ## XIV Retrospection / 第十四章 追忆
 
@@ -2384,7 +2445,8 @@ Walter took a cigarette from the silver box on a little table, nor did he fail t
 “In this very studio; you painted it here, sir. It is one of the three pictures which were stolen from you some time ago. Oh, you need not shake your head, uncle. I assure you that I have not made the slightest mistake. I leave you to guess which of the three pictures it was that I saw in that dreary bed-sitting room.”
 
 ===Chinese===
-“就在这间画室里；还是您亲手在这儿画的呢，先生。那是前些时候从您这里被偷走的三幅画之一。哦，您不必摇头，叔父。我向您保证，我丝毫也没有弄错。那间阴凄凄的卧室兼起居单间里挂的是三幅画中的哪一幅，我就留给您自己猜了。”
+
+“就在这间画室里；还是您亲手在这儿画的呢，先生。那是前些时候从您这里被偷走的三幅画之一。哦，您不必摇头，叔父。我向您保证，我丝毫也没有弄错。那间阴凄凄的卧室兼起居两用单间里挂的是三幅画中的哪一幅，我就留给您自己猜了。”
 
 ===Original===
 “I think I can tell you,” Ravenspur groaned. “It was the fancy portrait. Some instinct tells me so.”
@@ -2426,7 +2488,8 @@ Lord Ravenspur rose from his chair, and walked agitatedly up and down the studio
 “That, of course, we got from Stevens,” Walter explained. “Silva is in England ostensibly as a music hall artist; in other words, he is Valdo, the flying man that I told you about a little time ago. But don’t you think we are getting rather from the point, uncle? I want to know the history of this man.”
 
 ===Chinese===
-“那个嘛，当然是打史蒂文斯那里得来的，”沃尔特解释道。“西尔瓦来英国，表面上是当杂耍戏院的艺人；换句话说，他就是我不久前跟您提起过的那个‘飞人’瓦尔多。可是叔父，您不觉得咱们有些离题了吗？我想知道的是这个人的来历。”
+
+“那个嘛，当然是打史蒂文斯那里得来的，”沃尔特解释道。“西尔瓦来英国，表面上是当杂耍戏院艺人；换句话说，他就是我不久前跟您提起过的那个‘飞人’瓦尔多。可是叔父，您不觉得咱们有些离题了吗？我想知道的是这个人的来历。”
 
 ===Original===
 Once more Ravenspur commenced his walk up and down the room. He seemed to be hovering between two minds.
@@ -2476,25 +2539,29 @@ Once more Ravenspur commenced his walk up and down the room. He seemed to be hov
 “The danger would certainly lie there,” Walter said thoughtfully.
 
 ===Chinese===
-"危险肯定就出在这里，"沃尔特（Walter）若有所思地说。
+
+“危险肯定就出在这里，”沃尔特（Walter）若有所思地说。
 
 ===Original===
 “My dear boy, that is just where the danger comes in,” Ravenspur replied. “I haven’t the remotest idea whether Vera is like or unlike her mother, but I fear that she must be, otherwise that man Silva would never have got on my track, as I have felt quite sure lately that he has done. Doubtless in some of his wanderings he has seen the girl, he has recognised the likeness, and made up his mind that he has found the object of his search at last. You see, he has only to make a few inquiries amongst the servants, who would tell him that Vera is my ward, and that, as to the rest, she is more or less of a beautiful mystery. One can understand now why he should come to my studio and steal that portrait.”
 
 ===Chinese===
-"我亲爱的孩子，危险恰恰就是打这儿来的，"拉文斯珀（Ravenspur）答道。"薇拉（Vera）像不像她母亲，我毫无所知；可我怕她必定像，否则西尔瓦（Silva）那家伙绝计摸不到我的行踪——近来我已相当确信，他确实盯上我了。毫无疑问，他在某次游荡中见过这姑娘，认出了这副相貌，于是打定主意：自己苦苦寻觅的目标，总算找到了。你想，他只需到仆人中间稍加打听，仆人们便会告诉他，薇拉是我的受监护人；至于其余的底细，她多少算得上一个美丽的谜。如今总算明白，他为什么要上我的画室去偷那幅画像了。"
+
+“我亲爱的孩子，危险恰恰就是打这儿来的，”拉文斯珀（Ravenspur）答道。“薇拉（Vera）像不像她母亲，我毫无所知；可我怕她必定像，否则西尔瓦（Silva）那家伙绝计摸不到我的行踪——近来我已相当确信，他确实盯上我了。毫无疑问，他在某次游荡中见过这姑娘，认出了这副相貌，于是打定主意：自己苦苦寻觅的目标，总算找到了。你想，他只需到仆人中间稍加打听，仆人们便会告诉他，薇拉是我的被监护人；至于其余的底细，她多少算得上一个美丽的谜。如今总算明白，他为什么要上我的画室去偷那幅画像了。”
 
 ===Original===
 “I think I can see a better theory than that,” Walter said. “Wasn’t the portrait exhibited before it came back to the studio again? I seem to remember something of the kind.”
 
 ===Chinese===
-"我看还能想出一层更说得通的道理，"沃尔特说。"那幅画像送回画室之前，不是先拿出去展览过吗？我好像记得有这么回事。"
+
+“我看还能想出一层更说得通的道理，”沃尔特说。“那幅画像送回画室之前，不是先拿出去展览过吗？我好像记得有这么回事。”
 
 ===Original===
 “Of course it was,” Ravenspur exclaimed. “I had quite forgotten that. Silva must have got his inspiration from the picture. I suppose that is why he made that murderous attack upon Sir James Seton the other night, taking him, of course, for me. But that is not the first warning I have had of the impending danger, and I am afraid it won’t be the last.”
 
 ===Chinese===
-"当然是展览过的，"拉文斯珀失声道。"这一点我竟忘了个干净。西尔瓦必定是从那幅画上得了线头。我想，前些天夜里他之所以对詹姆斯·西顿爵士（Sir James Seton）下那毒手，缘故正在于此——他自然是把那位爵士错当成了我。不过，这已不是大祸临头的第一个警兆，恐怕也绝不会是最后一个。"
+
+“当然是展览过的，”拉文斯珀失声道。“这一点我竟忘了个干净。西尔瓦必定是从那幅画上得了线头。我想，前些天夜里他之所以对詹姆斯·西顿爵士（Sir James Seton）下那毒手，缘故正在于此——他自然是把那位爵士错当成了我。不过，这已不是大祸临头的第一个警兆，恐怕也绝不会是最后一个。”
 
 ===Original===
 Walter listened to this desponding view with impatience.
@@ -2506,49 +2573,57 @@ Walter listened to this desponding view with impatience.
 “But, surely, you are not going to take it like this, sir?” he expostulated. “By greatest good fortune we have discovered who your mysterious foe is. I think it has been a wonderful slice of luck, and we ought to take advantage of it. Surely you couldn’t do any less than place the matter in the hands of the police, telling them all that has happened. At any rate, you can do nothing else. They can drive this man Silva out of the country. If I may be allowed a suggestion, you will let Inspector Dallas know without delay. If you don’t care to tell him yourself, let me broach the matter. Indeed, it seems my imperative duty to do so. If you fell by the hand of this man now I should feel morally responsible for your death. And, besides, if anything happens to you, what are we going to do about Vera? She is not yet of age. She might at any moment be claimed by her mother, who you say is a perfect fiend. And, besides, though this is a minor matter, I am deeply attached to Vera myself﻿—”
 
 ===Chinese===
-"可是，先生，您总不能就这样认栽吧？"他劝道。"托天大的鸿福，我们已经查明您那个神秘的仇家是谁。我看这真是难得的好运气，就该趁势加以利用。您至少总可以把事情交到警察手里，把前前后后的经过统统告诉他们吧——再少也少不到这个地步。不管怎么说，您别无他法。他们能把西尔瓦这家伙驱逐出境。若容我进一言，您该毫不迟延地知会达拉斯探长（Inspector Dallas）。您若不愿亲自去讲，就由我来开口。说实话，我看这是义不容辞的事。倘若您现在死在这人手里，我在道义上便等于对您的死负有责任。再说，万一您有个三长两短，薇拉怎么办？她尚未成年。她的母亲随时可能来认领她——而照您的说法，那是个十足的恶魔。还有，虽说这只是小事一桩，我自己对薇拉也是一往情深——"
+
+“可是，先生，您总不能就这样认栽吧？”他劝道。“托天大的鸿福，我们已经查明您那个神秘的仇家是谁。我看这真是难得的好运气，就该趁势加以利用。您至少总可以把事情交到警察手里，把前前后后的经过统统告诉他们吧——再少也少不到这个地步。不管怎么说，您别无他法。他们能把西尔瓦这家伙驱逐出境。若容我进一言，您该毫不迟延地知会达拉斯探长（Inspector Dallas）。您若不愿亲自去讲，就由我来开口。说实话，我看这是义不容辞的事。倘若您现在死在这人手里，我在道义上便等于对您的死负有责任。再说，万一您有个三长两短，薇拉怎么办？她尚未成年。她的母亲随时可能来认领她——而照您的说法，那是个十足的恶魔。还有，虽说这只是小事一桩，我自己对薇拉也是一往情深——”
 
 ===Original===
 “Oh, I know, I know,” Ravenspur groaned. “The thing is hedged round with troubles and difficulties. You know why I was against your marriage with Vera, and how greatly distressed I was when I found everything out. If there had been nothing in the way, nobody would have been more delighted at a match like that than myself. But you see the danger, though you little know how deep and far-reaching those Corsican vengeances are. How do I know that if you marry Vera you would not be marked down for the same fate as myself?”
 
 ===Chinese===
-"哦，我知道，我知道，"拉文斯珀呻吟道。"这件事四面八方全是烦恼和难关。你清楚我为什么反对你同薇拉的亲事，也清楚我把一切查明之后，心里何等懊丧。倘若没有这些阻碍，这样一门亲事，再没有谁会比我更欢喜了。可是你只见着危险，却全然不知那些科西嘉（Corsica）式的族间仇杀何等根深蒂固、蔓草难除。我怎么知道，你若娶了薇拉，不会也被记下名字，落得和我一样的下场？"
+
+“哦，我知道，我知道，”拉文斯珀呻吟道。“这件事四面八方全是烦恼和难关。你清楚我为什么反对你同薇拉的亲事，也清楚我把一切查明之后，心里何等懊丧。倘若没有这些阻碍，这样一门亲事，再没有谁会比我更欢喜了。可是你只见着危险，却全然不知那些科西嘉（Corsica）式的族间仇杀何等根深蒂固、蔓草难除。我怎么知道，你若娶了薇拉，不会也被记下名字，落得和我一样的下场？”
 
 ===Original===
 “I am prepared to risk that,” Walter said grimly. “Still, at the present moment, we have far more important things to talk about. And Vera must know nothing of this.”
 
 ===Chinese===
-"这个险我准备冒，"沃尔特咬着牙说。"不过眼下，我们还有要紧得多的事情要谈。而且这事绝不能让薇拉知道分毫。"
+
+“这个险我准备冒，”沃尔特咬着牙说。“不过眼下，我们还有要紧得多的事情要谈。而且这事绝不能让薇拉知道分毫。”
 
 ===Original===
 “My dear boy, of course not. I should never dream of telling her. But sooner or later she must discover everything for herself, I am afraid. I have been thinking over what you said just now, and perhaps it would be as well to let the police know.”
 
 ===Chinese===
-"我亲爱的孩子，那当然不能。我做梦也不会讲给她听。只是恐怕迟早她会亲手把这一切查出来。你方才说的话我想过了，也许还是让警察知道为好。"
+
+“我亲爱的孩子，那当然不能。我做梦也不会讲给她听。只是恐怕迟早她会亲手把这一切查出来。你方才说的话我想过了，也许还是让警察知道为好。”
 
 ===Original===
 “You will do it at once?” asked Walter eagerly.
 
 ===Chinese===
-"您这就去办？"沃尔特急切地问。
+
+“您这就去办？”沃尔特急切地问。
 
 ===Original===
 “Well, no, I don’t propose to do it at all. You have been so clever and cool-headed in this matter that I have decided to leave everything to you. The whole problem is so complicated that I am utterly unable to grasp it. I can see no connection between the two, but I am perfectly certain that the death of poor Delahay is all part of the coil.”
 
 ===Chinese===
-"呃，不，这事我压根儿不打算亲自去办。在这件事上，你既机敏又冷静，我已决意把一切交给你去办。整个谜团错综复杂，我全然理不出个头绪。这两件事之间有什么关联，我看不出来；但我完全确信，可怜的德拉海（Delahay）之死，正是这团乱麻的一部分。"
+
+“呃，不，这事我压根儿不打算亲自去办。在这件事上，你既机敏又冷静，我已决意把一切交给你去办。整个谜团错综复杂，我全然理不出个头绪。这两件事之间有什么关联，我看不出来；但我完全确信，可怜的德拉海（Delahay）之死，正是这团乱麻的一部分。”
 
 ===Original===
 “I feel that, too,” Walter said. “But we need not concern ourselves about that at present. By the way, have you seen anything of Mrs. Delahay today?”
 
 ===Chinese===
-"我也有这种感觉，"沃尔特说。"不过眼下我们不必为那件事操心。对了，您今天见到德拉海夫人（Mrs. Delahay）了吗？"
+
+“我也有这种感觉，”沃尔特说。“不过眼下我们不必为那件事操心。对了，您今天见到德拉海夫人（Mrs. Delahay）了吗？”
 
 ===Original===
 “She won’t see me,” Ravenspur replied. “She obstinately refuses to see anybody. She remains wilfully blind to the fact that she is in a serious position. You see, she declared in her evidence in chief that she had not been outside the hotel on the night of the murder, and yet on the testimony of three independent witnesses we have it that she was away upwards of three hours. Of course, that man Stevens is a very suspicious character, but he could have nothing to gain by swearing that he saw Mrs. Delahay with her husband very early in the morning in Fitzjohn Square. Moreover, the man’s evidence was not in the least shaken. What to make of it I don’t know. I wish you would try and see her. You know her far better than I do, because you were a deal in Italy before Delahay’s marriage, and I think she likes you. Of course, she might have some strong reasons for leaving the hotel and for keeping the thing a secret, and she may be utterly and entirely innocent. But, really she ought to tell her best friends what is the meaning of this mystery.”
 
 ===Chinese===
-"她不肯见我，"拉文斯珀答道。"她执拗地拒绝见任何人。她自己的处境危殆，她却存心闭眼不看。你想想，她在主要证词里声称，凶案发生那晚她不曾迈出饭店一步；可三位各自独立的证人都作证说，她离开了足足三个多钟头。当然，史蒂文斯（Stevens）那个人十分可疑，可他赌咒发誓说，那天一大清早在菲茨约翰广场（Fitzjohn Square）看见德拉海夫人同她丈夫在一起，这对他自己没有半点好处可得。何况他的证词丝毫没有被动摇。这究竟该作何解，我也说不上来。但愿你去见见她。你远比我熟识她，因为德拉海结婚之前，你曾在意大利住过许久，我想她也喜欢你。当然，她离开饭店、又把这件事瞒住，也许有她非如此不可的重大理由；她也可能完完全全、彻头彻尾地清白无辜。可是说实在的，她总该把这道谜的原委，讲给她最好的朋友们听听。"
+
+“她不肯见我，”拉文斯珀答道。“她执拗地拒绝见任何人。她自己的处境危殆，她却存心闭眼不看。你想想，她在主要证词里声称，凶案发生那晚她不曾迈出饭店一步；可三位各自独立的证人都作证说，她离开了足足三个多钟头。当然，史蒂文斯（Stevens）那个人十分可疑，可他赌咒发誓说，那天一大清早在菲茨约翰广场（Fitzjohn Square）看见德拉海夫人同她丈夫在一起，这对他自己没有半点好处可得。何况他的证词丝毫没有被动摇。这究竟该作何解，我也说不上来。但愿你去见见她。你远比我熟识她，因为德拉海结婚之前，你曾在意大利住过许久，我想她也喜欢你。当然，她离开饭店、又把这件事瞒住，也许有她非如此不可的重大理由；她也可能完完全全、彻头彻尾地清白无辜。可是说实在的，她总该把这道谜的原委，讲给她最好的朋友们听听。”
 
 ===Original===
 Walter glanced at his watch. It still wanted some minutes to eleven o’clock, and it was no far cry to the Grand Hotel. A hansom took him there in ten minutes. Mrs. Delahay had not yet retired for the night, and Walter sent up his card, with a few urgent words pencilled on it. A maid came down presently with the information that Mrs. Delahay would see him for a moment.
@@ -2560,19 +2635,22 @@ Walter glanced at his watch. It still wanted some minutes to eleven o’clock, a
 She came into her sitting-room perfectly calm and self-possessed, though the deadly whiteness of her face and the scintillating of her eyes told of the torture that was going on within.
 
 ===Chinese===
-她走进客厅，神色十分平静自持，只是那死人似的苍白面色和灼灼闪烁的双眼，泄露了她内心正受着怎样的煎熬。
+
+她走进起居室，神色十分平静自持，只是那死人似的苍白面色和灼灼闪烁的双眼，泄露了她内心正受着怎样的煎熬。
 
 ===Original===
 “I wish you would let me help you,” Walter said as they shook hands. “I wish you would be advised by me. My uncle tells me that you refused to see him altogether.”
 
 ===Chinese===
-"但愿您肯让我帮您一把，"沃尔特握着她的手说。"但愿您肯听我一句劝。叔父告诉我，您干脆拒绝见他。"
+
+“但愿您肯让我帮您一把，”沃尔特握着她的手说。“但愿您肯听我一句劝。叔父告诉我，您干脆拒绝见他。”
 
 ===Original===
 “I was bound to,” Mrs. Delahay said in a low voice. “Oh, I know exactly what you want. I am the victim of a set of extraordinary circumstances. My innocent lie may get me into serious trouble. I am not blind to that knowledge, but at the same time I cannot speak. I must allow people to think the worst. But I swear to you if it is the last word I ever utter, that I was not with my husband. I was not the woman the witness identified as the person he had seen with Louis Delahay in Fitzjohn Square that terrible morning.”
 
 ===Chinese===
-"我不得不如此，"德拉海夫人低声说。"哦，您想说什么，我一清二楚。我是一连串离奇境遇的受害者。我那句并无恶意的谎言，也许会给我招来大祸。这一点我心里并不糊涂；可与此同时，我又不能开口。我只得听凭旁人往最坏处想。但我向您起誓——哪怕这是我此生说出的最后一个字——我并没有同我丈夫在一起。在那个可怕的早晨，证人指认在菲茨约翰广场同路易斯·德拉海（Louis Delahay）在一起的那个女人，并不是我。"
+
+“我不得不如此，”德拉海夫人低声说。“哦，您想说什么，我一清二楚。我是一连串离奇境遇的受害者。我那句并无恶意的谎言，也许会给我招来大祸。这一点我心里并不糊涂；可与此同时，我又不能开口。我只得听凭旁人往最坏处想。但我向您起誓——哪怕这是我此生说出的最后一个字——我并没有同我丈夫在一起。在那个可怕的早晨，证人指认在菲茨约翰广场同路易斯·德拉海（Louis Delahay）在一起的那个女人，并不是我。”
 
 ===Original===
 The words were quietly, almost coldly, uttered, but Walter believed them as he would perhaps have refused to believe a passionate outburst on the speaker’s part.
@@ -2584,13 +2662,15 @@ The words were quietly, almost coldly, uttered, but Walter believed them as he w
 “But surely,” he argued, “you can give some account of your movements. You can say why you went out and what for?”
 
 ===Chinese===
-"可是，"他争辩道，"您总归能交代一下自己的行踪吧。您总可以说说，您为什么出去，又是为了什么？"
+
+“可是，”他争辩道，“您总归能交代一下自己的行踪吧。您总可以说说，您为什么出去，又是为了什么？”
 
 ===Original===
 “I cannot,” Maria Delahay went on in the same even tones. “There are the most pressing reasons why I should keep silent. My dear Mr. Lance, I am grateful from the bottom of my heart for all your sympathy and kindness, but nothing can move me from my determination. After all said and done, the police can prove nothing against me. For the rest of my life I shall be a person to be shunned and avoided, but I shall know how to bear my punishment uncomplainingly. And in conclusion, I am quite convinced of this﻿—if I told you everything, you would say that I was perfectly justified in the course I am taking. Further argument is useless.”
 
 ===Chinese===
-"我不能，"玛丽亚·德拉海（Maria Delahay）依旧用那种匀净的语调说下去。"我有万分紧迫的理由保持沉默。亲爱的兰斯先生，您的一切同情与好意，我打心底里感激；可是什么都动摇不了我的决心。说到底，警察拿不出任何对我不利的证据。我的后半生，将成为一个人人回避躲闪的人，可我会懂得怎样毫无怨言地承受我的惩罚。末了我还说一句——这一点我深信不疑——倘若我把一切都告诉了您，您准会说，我走的这条路是完全站得住的。再争下去也是枉然。"
+
+“我不能，”玛丽亚·德拉海（Maria Delahay）依旧用那种匀净的语调说下去。“我有万分紧迫的理由保持沉默。亲爱的兰斯先生，您的一切同情与好意，我打心底里感激；可是什么都动摇不了我的决心。说到底，警察拿不出任何对我不利的证据。我的后半生，将成为一个人人回避躲闪的人，可我会懂得怎样毫无怨言地承受我的惩罚。末了我还说一句——这一点我深信不疑——倘若我把一切都告诉了您，您准会说，我走的这条路是完全站得住的。再争下去也是枉然。”
 
 ===Original===
 Walter saw the futility of it, too. He saw in the woman’s averted head and outstretched hand, the sign that he was no longer needed, and that the interview was at an end. By no means satisfied he made his way down to the vestibule intent upon seeing Inspector Dallas without further delay. He was not surprised to find the object of his search engaged in discussion with the clerk.
@@ -2602,19 +2682,22 @@ Walter saw the futility of it, too. He saw in the woman’s averted head and out
 “You are the very man I want to see,” he said. “If you have ten minutes to spare, I think I can give you some useful information. I have just been having a long conversation with Lord Ravenspur, and he has asked me to lay certain facts before you.”
 
 ===Chinese===
-"您正是我要找的人，"他说。"您若能腾出十分钟，我想我能向您提供一些有用的消息。我方才同拉文斯珀勋爵长谈了一场，是他托我把某些事实向您陈明。"
+
+“您正是我要找的人，”他说。“您若能腾出十分钟，我想我能向您提供一些有用的消息。我方才同拉文斯珀勋爵长谈了一场，是他托我把某些事实向您陈明。”
 
 ===Original===
 “I can come with you now,” Dallas said. “We can talk as we go along the road. Now, sir.”
 
 ===Chinese===
-"我这就随您去，"达拉斯说。"咱们可以一路走一路谈。请讲吧，先生。"
+
+“我这就随您去，”达拉斯说。“咱们可以一路走一路谈。请讲吧，先生。”
 
 ===Original===
 “It is rather a long story,” Walter said. “I suppose you Scotland Yard people keep yourselves au fait with most of the sensational crimes which take place on the Continent? I suppose, for instance, you remember the death by poisoning of Count Boris Flavio, and how his wife was charged no fewer than five times with the crime?”
 
 ===Chinese===
-"说来话长，"沃尔特说。"我想，苏格兰场（Scotland Yard）诸位对欧洲大陆上发生的大多数骇人罪案，都了如指掌吧？比如说，鲍里斯·弗拉维奥伯爵（Count Boris Flavio）被毒身亡一案，他的夫人先后不下五次被控那桩罪名——您总还记得吧？"
+
+“说来话长，”沃尔特说。“我想，苏格兰场（Scotland Yard）诸位对欧洲大陆上发生的大多数骇人罪案，都了如指掌吧？比如说，鲍里斯·弗拉维奥伯爵（Count Boris Flavio）被毒身亡一案，他的夫人先后不下五次被控那桩罪名——您总还记得吧？”
 
 ===Original===
 Dallas fairly started.
@@ -2626,7 +2709,8 @@ Dallas fairly started.
 “That is a most extraordinary thing,” he said. “I don’t mind telling you that within the last day or two, or rather within the last few hours, we have blundered upon a startling light on that crime. It so happens that an Italian detective, who has come here to take a prisoner back to Rome, has interested himself in the Fitzjohn business, more or less because Mrs. Delahay is Italian herself. This detective Berti was not in court during the inquest, but he came round here an hour or two ago and expressed a casual wish to see Mrs. Delahay. He managed to do so for a moment, and then he made a statement that fairly took my breath away. But come with me as far as Scotland Yard and you shall hear him tell the story himself. I won’t spoil it for him.”
 
 ===Chinese===
-"这真是天大的巧事，"他说。"不瞒您说，就在这一两天之内——不如说就在这几个钟头之内——我们无意之间撞出了一道照亮那桩罪案的惊人亮光。事情恰好是这样：有一位意大利侦探，来此地押解一名人犯回罗马（Rome），他偏偏对菲茨约翰这桩案子上了心，多少也是因为德拉海夫人本人就是意大利人。这位贝尔蒂（Berti）侦探在验尸庭研讯期间并不在庭，可一两个钟头之前，他绕到这儿来，随口表示想见一见德拉海夫人。他设法见了她片刻，随后说出的一番话，简直叫我屏住了呼吸。跟我一道去苏格兰场吧，您将亲耳听他自己讲这段故事。我可不想抢了他的戏。"
+
+“这真是天大的巧事，”他说。“不瞒您说，就在这一两天之内——不如说就在这几个钟头之内——我们无意之间撞出了一道照亮那桩罪案的惊人亮光。事情恰好是这样：有一位意大利侦探，来此地押解一名人犯回罗马（Rome），他偏偏对菲茨约翰这桩案子上了心，多少也是因为德拉海夫人本人就是意大利人。这位贝尔蒂（Berti）侦探在验尸庭研讯期间并不在庭，可一两个钟头之前，他绕到这儿来，随口表示想见一见德拉海夫人。他设法见了她片刻，随后说出的一番话，简直叫我屏住了呼吸。跟我一道去苏格兰场吧，您将亲耳听他自己讲这段故事。我可不想抢了他的戏。”
 
 ===Original===
 A little while later Walter found himself in the presence of a slim, diminutive man, with a fierce moustache and an exceedingly mild, insinuating manner.
@@ -2638,13 +2722,15 @@ A little while later Walter found himself in the presence of a slim, diminutive 
 “This is my friend Berti,” Dallas explained. “And this, Berti, is Mr. Walter Lance, nephew of Lord Ravenspur. He mentioned the Flavio case to me just now with a view to getting a little information. I told him that you had had the whole business in hand, and you had better let him know that you are in a position to place your finger upon the Countess Flavio at any moment.”
 
 ===Chinese===
-"这位是我的朋友贝尔蒂，"达拉斯介绍道。"贝尔蒂，这位是沃尔特·兰斯先生，拉文斯珀勋爵的侄子。他方才向我提起弗拉维奥一案，想打听一点消息。我告诉他，这桩案子从头到尾都在你手里。你不妨让他知道：弗拉维奥伯爵夫人（Countess Flavio）的下落，你随时都指得出来。"
+
+“这位是我的朋友贝尔蒂，”达拉斯介绍道。“贝尔蒂，这位是沃尔特·兰斯先生，拉文斯珀勋爵的侄子。他方才向我提起弗拉维奥一案，想打听一点消息。我告诉他，这桩案子从头到尾都在你手里。你不妨让他知道：弗拉维奥伯爵夫人（Countess Flavio）的下落，你随时都指得出来。”
 
 ===Original===
 “Oh, that is an easy matter,” Berti said. “I had the privilege of seeing the Countess this evening; but she does not call herself countess now. She is Mrs. Louis Delahay.”
 
 ===Chinese===
-"哦，那是再容易不过的事，"贝尔蒂说。"今晚我便有幸见到了伯爵夫人；不过她如今已不再自称伯爵夫人了。她就是路易斯·德拉海夫人。"
+
+“哦，那是再容易不过的事，”贝尔蒂说。“今晚我便有幸见到了伯爵夫人；不过她如今已不再自称伯爵夫人了。她就是路易斯·德拉海夫人。”
 
 ## XVI Strong Measures / 第十六章 强硬手段
 
@@ -3032,7 +3118,8 @@ She could see it now quite clearly in her mind. The pleasant-mannered chambermai
 Mrs. Delahay started. With difficulty she restrained her feelings, for the chambermaid’s innocent words had let a flood of light in a dark place. In the happy old days people were constantly mistaking her for her sister. Was it possible that her sister was still alive? Was it possible that she had been deceived all this time? A little dissimulation might be the means of getting the truth from the voluble chambermaid.
 
 ===Chinese===
-德拉海夫人猛然一惊。她好不容易才按捺住自己的情绪，因为客房女侍这几句无心之言，已在幽暗的地方照进了一大亮光。在从前那些幸福的日子里，人们就常把她错认成她的姐姐。莫非她的姐姐可能还活着？莫非这些年她一直受着欺骗？稍稍周旋一番，也许就能从这喋喋不休的客房女侍嘴里套出真相来。
+
+德拉海夫人猛然一惊。她好不容易才按捺住自己的情绪，因为客房女侍这几句无心之言，已在幽暗的地方照进了一大片亮光。在从前那些幸福的日子里，人们就常把她错认成她的姐姐。莫非她的姐姐可能还活着？莫非这些年她一直受着欺骗？稍稍周旋一番，也许就能从这喋喋不休的客房女侍嘴里套出真相来。
 
 ===Original===
 “You have sharp eyes,” she said, “and, no doubt, a good memory. How long did I stay here, and where did I go afterwards?”
@@ -3118,7 +3205,8 @@ It seemed to Maria that this was a proper precaution on her part. Though her exp
 “That is all right, madam,” the servant said. “I can see that you are my mistress’s sister by the likeness. Will you please come this way.”
 
 ===Chinese===
-“没关系的，夫人，”仆人说。“看这相貌，我就知道您是我们太太的姐姐。请您这边来。”
+
+“没关系的，夫人，”仆人说。“看这相貌，我就知道您是我们太太的妹妹。请您这边来。”
 
 ===Original===
 The next five minutes seemed like an hour to Maria. Then the door opened, and a tall, dark woman came in. The two looked at one another for quite a minute in absolute silence. It was so strange to meet after all these years, so sad for both to see how the other had altered. Then Maria Delahay moved forward, and the two women kissed each other almost coldly.
@@ -3202,7 +3290,8 @@ Maria Delahay threw up her hands with an impatient gesture. There was a steady g
 “I was not there,” she said, “because I was somewhere else. That James Stevens saw someone with my husband on that morning is absolutely certain. It is absolutely certain, too, that he did not see me. Then who did he see whose likeness to me is so great as to deceive a pair of keen eyes under a brilliant electric light? It was you, *you*, Carlotta, who were walking with my husband at that hour in the morning. Now tell me what it all means.”
 
 ===Chinese===
-“我并不在场，”她说，“因为我当时在别处。那个清晨，詹姆斯·史蒂文斯确曾看见有人同我丈夫在一起，这一点毋庸置疑。同样毋庸置疑的是，他看见的不是我。那么，他看见的究竟是谁？那人同我如此相像，竟在明亮的电灯光下骗过了一双锐利的眼睛？那就是你，*你*，卡洛塔——清晨那个时辰同我丈夫走在一起的，就是你。现在告诉我，这一切究竟是怎么回事。
+
+“我并不在场，”她说，“因为我当时在别处。那个清晨，詹姆斯·史蒂文斯确曾看见有人同我丈夫在一起，这一点毋庸置疑。同样毋庸置疑的是，他看见的不是我。那么，他看见的究竟是谁？那人同我如此相像，竟在明亮的电灯光下骗过了一双锐利的眼睛？那就是你，*你*，卡洛塔——清晨那个时辰同我丈夫走在一起的，就是你。现在告诉我，这一切究竟是怎么回事。”
 
 ## XIX Carlotta’s Story / 第十九章 卡洛塔的故事
 
@@ -3241,6 +3330,7 @@ Maria Delahay threw up her hands with an impatient gesture. There was a steady g
 
 ===Chinese===
 “这话听着简直不可能，”玛丽亚喃喃道。
+
 ===Original===
 “Oh, I know it does, but it is true all the same; and to make my story plain I shall have to go back nearly eighteen years. The events which led to my making Louis Delahay’s acquaintance took place near Florence at the time I mentioned.”
 
@@ -3276,6 +3366,7 @@ Maria Delahay threw up her hands with an impatient gesture. There was a steady g
 
 ===Chinese===
 “在我听来却不然，”德拉海夫人凄然说。“对一个经历过我所经历的种种的女人来说，再没有什么事情称得上难以置信了。不过你接着讲吧。你把首饰托付给一个素不相识、连面孔都没见过的人，然后又回家去了。”
+
 ===Original===
 “Indeed, I did. And we should never have known one another even if we had met. I went back to the villa, and afterwards we returned to our estate. But it was not for long. A month or two later my husband was found dead in bed, and it was proved beyond question that he had been poisoned. Then began a time for me﻿—a time of terror and anxiety so great that I sometimes marvelled that I retained my reason. For four years the torture lasted, and then, at length, I was free. I was in so strange and morbid a condition that the sight of a human face was hateful to me. I wanted to go off and live on some distant island until I recovered my nerve and strength again. I succeeded at length in finding the place I needed, and for twelve or thirteen years I led a life of absolute seclusion in a little cottage high up the Italian Alps. I had taken a certain amount of money with me, but I woke up to the fact one day that my means were exhausted. You must know that I fled straight away, as soon as the last trial was finished, and that all those years I never saw a single face that was familiar to me. But by the end of that period I was quite myself again. I felt a strange longing to go into the world and see what life was like once more. Besides, there was my child to consider.”
 
@@ -3506,7 +3597,8 @@ Silva paused for a moment, and wiped his heated face.
 “But are you quite sure?” the countess asked eagerly. “Have you seen Vera? Does she live with Lord Ravenspur?”
 
 ===Chinese===
-“可您有十分的把握吗？”伯爵夫人急切地问，“您见到薇拉了？她如今是住在拉文斯珀勋爵家里吗？”
+
+“可你有十分的把握吗？”伯爵夫人急切地问，“你见到薇拉了？她如今是住在拉文斯珀勋爵家里吗？”
 
 ===Original===
 “That I don’t quite know,” Silva said. “I have hung about the house; I was determined to find out things for myself without raising suspicions in the minds of the servants. I gradually discovered what the household consisted of. On and off for the last two years I have watched and waited, but I saw no sign of anybody resembling the girl of whom I was in search. And gradually I began to think that I had made a mistake. Business took me away to the North for some months, and when I came back again I put in a day or two more in Park Lane in the faint hope that I might be rewarded at last. And I was. At length I saw her. And now you know where your daughter is to be found if you want to see her again. I am perhaps wrong to tell you this﻿—”
@@ -3536,7 +3628,8 @@ Silva appeared as if he would have said more. But he checked himself, and his wo
 “You will do nothing rash?” she said.
 
 ===Chinese===
-“您不会鲁莽行事吧？”她说。
+
+“你不会鲁莽行事吧？”她说。
 
 ===Original===
 A queer smile flickered about the corners of Silva’s lips. His eyes were glittering like stars.
@@ -3566,7 +3659,8 @@ Silva turned on his heel, and walked slowly and thoughtfully away. The Countess 
 “I think not,” Mrs. Delahay said. “It is getting very late, and I must be returning to my hotel. But, if you like, I will come and see you again, only it must be stealthily and in the dark. You will quite see the advisability of our not being much together till this cruel mystery has been cleared up.”
 
 ===Chinese===
-“我想就不去了，”德拉海夫人说，“时候已经很晚，我得回下榻的饭店去。不过您若愿意，我可以再来看您，只是必须悄没声儿、摸着黑来。您一定看得出，这桩残忍的疑案水落石出之前，我们俩不宜常常见面，这样才是稳妥之计。”
+
+“我想就不去了，”德拉海夫人说，“时候已经很晚，我得回下榻的饭店去。不过你若愿意，我可以再来看你，只是必须悄没声儿、摸着黑来。你一定看得出，这桩残忍的疑案水落石出之前，我们俩不宜常常见面，这样才是稳妥之计。”
 
 ===Original===
 They parted at the corner of the street, and Mrs. Delahay continued her way slowly, always keeping the figure of Silva in sight. An impulse to follow him had suddenly seized her, though she had said nothing of this to her sister. She recollected vividly enough now the words that had passed between Silva and Stevens as to Lord Ravenspur, and the things that were going to happen tonight. For all she knew to the contrary, she might be the means of preventing another tragedy. She felt almost sure of this presently as Silva turned into Park Lane, and pulled up before Lord Ravenspur’s house.
@@ -3604,7 +3698,7 @@ She pressed the button of the bell. She could hear the ripple right through the 
 ===Chinese===
 “半刻也耽搁不得，”她喘着气说，“快到画室去，马上。”
 
-## XXI The Worth of a Name / 第二十一章 名字的价值
+## XXI The Worth of a Name / 第二十二章 名字的价值
 
 ===Original===
 The great house in Park Lane was brilliantly lighted up, and passersby asked themselves what distinguished company Lord Ravenspur was entertaining tonight. Inside the house the master of it all was counting the moments till he should be alone. He was only giving an informal dinner, but the guests numbered upwards of thirty all the same. And now they were disported all over the house. Ravenspur sat in the great hall, with its mosaic floor and wonderful marble pillars. It was one of the show places of London, the envy of many whose means were greater than Ravenspur’s. The veiled lights shone through palm and fern. The sultry evening seemed to be rendered cooler by the murmur of the fountains. It was possible to sit there and see the fish darting hither and thither, so that the effect of being somewhat far away in the seclusion of the woods was complete. A tall, fair woman, marvellously attired, was languidly singing the praises of the place to her host.
@@ -3665,6 +3759,7 @@ Vera did not appear to be listening. Her beautiful face had a grave look upon it
 
 ===Chinese===
 “瞧你这副郑重其事的模样，”拉文斯珀含笑道，“要是你愿意，我们就到书房去，我还可以抽支雪茄，听听你的高论。来吧。”
+
 ===Original===
 It was cosy enough in the library, and much more inviting of confidences than the stately splendour of the pillared hall. Ravenspur threw himself back in an armchair and lighted a cigar. Then he signified to Vera to proceed. Her lips were trembling now. Something bright and diamond-like twinkled under her lashes.
 
@@ -3724,6 +3819,7 @@ It was cosy enough in the library, and much more inviting of confidences than th
 
 ===Chinese===
 “哦，您真是叫我太为难了，”薇拉喊道，“可我的路已经清清楚楚。哪怕冒惹您不快的风险，我也不能再留在这里了。现在我就言归正传。临走之前，我要您告诉我，我是谁，我的父母又是谁。”
+
 ===Original===
 “Yes; I think you have a right to know that,” Ravenspur said thoughtfully; “but, if you don’t mind, we will not go into that tonight. It is too late, and the story is too long. Believe me, you will be the happier for asking no questions. There is a dark tragedy behind your young life which is now forgotten, and I am perfectly sure you would bitterly regret it if you stirred the scandal up again. ‘Let sleeping dogs lie,’ Vera. Be content to know that you are of good family, and leave the rest alone.”
 
@@ -3746,7 +3842,8 @@ The girl’s face grew a shade paler. Her eyes had a suggestion of pain in them 
 Ravenspur was silent for a moment. He had forgotten the little scene which he had witnessed some time ago between Vera and Walter Lance. So that was why she was going. She had given her heart to Walter, and only too late she had discovered that a marriage between them was out of the question.
 
 ===Chinese===
-拉文斯珀一时默然。他这才想起前些日子自己撞见的那一幕——薇拉与沃尔特·兰斯之间那小小的场景。原来她要走，是为了这个缘故。她已把一颗心交给了沃尔特，只是发现得太晚，他们两人之间的婚事根本无从谈起。
+
+拉文斯珀一时默然。他方才倒忘了前些日子自己撞见的那一幕——薇拉与沃尔特·兰斯之间那小小的场景。原来她要走，是为了这个缘故。她已把一颗心交给了沃尔特，只是发现得太晚，他们两人之间的婚事根本无从谈起。
 
 ===Original===
 The same subject was uppermost in Vera’s mind. They were both looking at the same thing from a different point of view; and it seemed to Vera that if Ravenspur’s words meant anything, it meant that she was not even entitled to the name she bore. Every drop of blood appeared to have left her heart. She stood there, white and breathless. Yet, amidst all her storm of thoughts, one dominant idea possessed her. The time had come to strike now. There must be no further delay. She must leave the house. She must go out into the world to get her own living. She would stay here no longer under these shameful conditions.
@@ -4232,7 +4329,8 @@ Still, the miscreant must be near at hand. He might even be watching the solitar
 This being done, Walter crept back again and took up a position at the foot of an acacia. If Valdo entered the studio at all he was bound to come that way. Doubtless he had made his way over the roof, and presently it would be an easy matter to flutter from the dome on to the top of the acacia. Such a plan as this would present no difficulties to the flying man. Therefore, Walter braced himself for the effort which would be required of him presently.
 
 ===Chinese===
-做完这一切，沃尔特又悄悄摸了回去，在一株洋槐脚下站定。瓦尔多若要进画室，就非打这条路经过不可。无疑他是打屋顶上过来的，待会儿从穹顶飘落到洋槐树顶上，也是一桩轻而易举的事。这样的路数，对‘飞人’来说毫无难处。于是沃尔特振作精神，准备迎接转眼便要落到他头上的那场搏斗。
+
+做完这一切，沃尔特又悄悄摸了回去，在一株洋槐脚下站定。瓦尔多若要进画室，就非打这条路经过不可。无疑他是打屋顶上过来的，待会儿从穹顶飘落到洋槐树顶上，也是一桩轻而易举的事。这样的路数，对“飞人”来说毫无难处。于是沃尔特振作精神，准备迎接转眼便要落到他头上的那场搏斗。
 
 ===Original===
 He had not much doubt as to the issue. From the point of physical strength he was a match and more than a match for the Italian. There was just the chance that the latter might make use of his knife, but that had to be risked. A quarter of an hour passed slowly, and Walter was beginning to get impatient. What he most feared now was that Lord Ravenspur might return and demand to know why the studio was in darkness. This would probably have the effect of scaring Valdo away, and Walter would have all his trouble for his pains.
@@ -4304,7 +4402,8 @@ With a defiant air the Italian took and lighted a cigarette. He did not appear i
 “Why play with me?” Walter asked contemptuously. “It is some days since you were here last. To refresh your memory, I am alluding to the night when you came here by way of the ventilator in the dome, and made a murderous attack upon my uncle, who owes his life to the fact that I was not very far away. It is no use your denying this, because I am in a position to prove it. I dare say you congratulated yourself upon the fact that you got clear away. You would chuckle to think how mystified we all were. Here is a murderous onslaught made upon a public man in his own studio, from which there is no exit but the door; and on the night of the strange affair the door was locked. No one but a bird could have escaped through the ventilator. You can picture to yourself what a sensation the business would have caused if the police had been called in and the affair made known to the Press. Now I dare say you wonder why the police were not called in at once?”
 
 ===Chinese===
-“何必拿我耍着玩呢？”沃尔特轻蔑地问，“你上一回来此地，还不过是几天前的事。帮你把记忆提一提：我说的是那一夜，你从穹顶的通风口钻进来，对我叔父下了凶手的毒手，他老人家能保住性命，全亏我当时离得不算远。你抵赖这个也无用，因为我有本事证实它。我料想你曾暗自庆幸，居然脱身得干干净净。你想到我们大家如何一头雾水，准会偷着乐。瞧吧：一位社会名流，在自己那间除了房门再无出口的画室里，遭了凶杀式的猛袭；而那桩怪事发生的当晚，房门偏偏是锁着的。除了鸟儿，谁也别想从通风口里逃出去。你不妨自己设想一下，倘若当时叫来警察、把事情捅给报界，这桩案子会掀起多大的风波。这下我料想你又要问了：为什么当时没有立刻叫警察？”
+
+“何必拿我耍着玩呢？”沃尔特轻蔑地问，“你上一回来此地，还不过是几天前的事。帮你把记忆提一提：我说的是那一夜，你从穹顶的通风口钻进来，对我叔父下了毒手，他老人家能保住性命，全亏我当时离得不算远。你抵赖这个也无用，因为我有本事证实它。我料想你曾暗自庆幸，居然脱身得干干净净。你想到我们大家如何一头雾水，准会偷着乐。瞧吧：一位社会名流，在自己那间除了房门再无出口的画室里，遭了凶杀式的猛袭；而那桩怪事发生的当晚，房门偏偏是锁着的。除了鸟儿，谁也别想从通风口里逃出去。你不妨自己设想一下，倘若当时叫来警察、把事情捅给报界，这桩案子会掀起多大的风波。这下我料想你又要问了：为什么当时没有立刻叫警察？”
 
 ===Original===
 Silva pulled at his cigarette savagely, but made no reply.
@@ -4596,7 +4695,8 @@ It was a long time before Lord Ravenspur replied. He paced up and down the studi
 “I begin to see my way,” he said. “It is not for my sake, but that of the child. I hope you will believe me when I say I am no coward. If it were six months hence I could laugh at the danger, because, whatever happened to me, I should have succeeded in my purpose. In six months’ time Vera will be of age. At the expiration of that period she can become a naturalized British subject. Then the Crown will look after her interests, and see that the estates which she will some day inherit are properly administered. Six months hence Vera will be her own mistress. She has already been informed what her mother is like, and she will know how to behave towards that woman. It will be a satisfaction for me to know that we have baffled those bloodthirsty wretches after all.”
 
 ===Chinese===
-“我开始看出门道来了，”他说。“这不是为了我自己，而是为了这孩子。我希望你们相信我这句话：我绝不是个懦夫。倘若是在六个月之后，我尽可以把危险付诸一笑，因为到那时，无论我自身遭遇到什么，我的目的都已达成。再过六个月，薇拉就成年了。期满之后，她便可以归化入英国籍。到那时，王室自会照看她的利益，确保她有朝一日继承的产业得到妥善管理。六个月后，薇拉就能自己做主了。她母亲是怎样一个人，她已经得知，她也知道该如何对待那个女人。倘若到头来我们终究挫败了那些嗜血的恶徒，于我便是一件快慰之事。”
+
+“我开始看出门道来了，”他说。“这不是为了我自己，而是为了这孩子。我希望你相信我这句话：我绝不是个懦夫。倘若是在六个月之后，我尽可以把危险付诸一笑，因为到那时，无论我自身遭遇到什么，我的目的都已达成。再过六个月，薇拉就成年了。期满之后，她便可以归化入英国籍。到那时，王室自会照看她的利益，确保她有朝一日继承的产业得到妥善管理。六个月后，薇拉就能自己做主了。她母亲是怎样一个人，她已经得知，她也知道该如何对待那个女人。倘若到头来我们终究挫败了那些嗜血的恶徒，于我便是一件快慰之事。”
 
 ===Original===
 “And in the meantime?” Walter asked. “Don’t you think we should have Silva arrested, so that at any rate we should be safe as far as he is concerned? We could easily find him.”
@@ -4639,6 +4739,7 @@ Walter murmured something in reply. As a matter of fact, he was not in the least
 
 ===Chinese===
 沃尔特含含糊糊地应了一句。事实上，他对这个计划毫无热心，只是拉文斯珀勋爵显得那样急切、那样快活，他不忍心给这套安排泼冷水。以他较为年轻的眼光看来，出逃未免近于怯懦。换了他，就会把这件事交到警察手里，哪怕闹得满城风雨、尽人皆知，也在所不惜。可是，薇拉终究不能不顾虑。这姑娘的前途才是头等大事。
+
 ===Original===
 “Very well,” he said, “I will give up my time tomorrow to getting ready. I suppose now that you won’t want me to telegraph to the Hampshire place for the dogs?”
 
@@ -4698,6 +4799,7 @@ Vera asked no further questions. She was perhaps just a little hurt that Walter 
 
 ===Chinese===
 “我以前没在这儿见过您，”她和气地说。
+
 ===Original===
 The man murmured something to the effect that this was his first day with the organ. He seemed uneasy and undecided in his manner, and, naturally enough, Vera put this down to the strangeness of his surroundings. Then she hastened on to the park, and the little incident passed from her mind. She had tea subsequently with a friend in Grosvenor Square, and when she came back, barely in time to dress for dinner, she saw that the blind man was still in the Lane, grinding industriously at his melancholy airs.
 
@@ -4720,7 +4822,8 @@ The man murmured something to the effect that this was his first day with the or
 “Indeed, it is absolutely necessary,” Ravenspur said gravely. “It is as necessary for your happiness as it is for mine. I have done my best to safeguard your welfare﻿—”
 
 ===Chinese===
-“确有必要，非这样不可，”拉文斯珀正色道。“这事既是为了我的幸福，也是为了你的幸福。为保全你的福祉，我已竭尽所能——
+
+“确有必要，非这样不可，”拉文斯珀正色道。“这事既是为了我的幸福，也是为了你的幸福。为保全你的福祉，我已竭尽所能——”
 
 ===Original===
 “Oh, yes, yes,” Vera cried contritely. “I am a most ungrateful girl to speak in that way. After all, I am looking forward to the trip. It is probably the last happy time we shall have together. Yes; I have quite made up my mind to get my own living. But we won’t discuss that tonight.”
@@ -4800,7 +4903,8 @@ Vera smiled somewhat faintly. She had every respect for Sir James. He was kindly
 “Quite right,” Sir James agreed; “just the same with me. Why people box themselves up in London during the most beautiful months in the year I can’t imagine. They talk about England being a decadent country! A man wants a real stamina to struggle through the three months which we call the season. Some of these men are a perfect marvel to me. Take Ravenspur, for example. That man works as hard as any man in England. He is here, there, and everywhere, and yet he finds plenty of time for this sort of thing, too. If there is anybody I envy, it is Ravenspur.”
 
 ===Chinese===
-“一点儿不错，”詹姆斯爵士附和道，“我也完全是这样。人们为什么偏要在一年中最美的几个月里把自己关在伦敦城里，我实在想不明白。他们还说什么英格兰是个衰败的国家！要撑过我们称作『社交季』的这三个月，人得有真正过硬的底子。这班人物里有些简直叫我叹为观止。就拿拉文斯珀来说吧。那个人干起事来，跟英格兰随便哪一个人一样拼命。他无处不在，哪里都少不了他，可居然还匀得出大把工夫来应付这一类消遣。要说世上有什么人叫我羡慕，那就是拉文斯珀。”
+
+“一点儿不错，”詹姆斯爵士附和道，“我也完全是这样。人们为什么偏要在一年中最美的几个月里把自己关在伦敦城里，我实在想不明白。他们还说什么英格兰是个衰败的国家！要撑过我们称作‘社交季’的这三个月，人得有真正过硬的底子。这班人物里有些简直叫我叹为观止。就拿拉文斯珀来说吧。那个人干起事来，跟英格兰随便哪一个人一样拼命。他无处不在，哪里都少不了他，可居然还匀得出大把工夫来应付这一类消遣。要说世上有什么人叫我羡慕，那就是拉文斯珀。”
 
 ===Original===
 “I am sure you have no need to envy anybody,” Vera laughed. “Besides, in many ways you are very like him. Most people see a strong resemblance between you two.”
@@ -4848,7 +4952,8 @@ Sir James chuckled as if well pleased with the compliment.
 “It must have been,” Vera said thoughtfully. “But, my dear Sir James, I don’t quite understand what this adventure has to do with your likeness to Lord Ravenspur.”
 
 ===Chinese===
-“那必定很不好受，”薇拉若有所思地说，“可是，亲爱的詹姆斯爵士，我不大明白，这场历险同您相像拉文斯珀勋爵这件事有什么相干。”
+
+“那必定很不好受，”薇拉若有所思地说，“可是，亲爱的詹姆斯爵士，我不大明白，这场历险同拉文斯珀勋爵相像这件事有什么相干。”
 
 ===Original===
 “Oh, well, I had almost forgotten that. You see, when the fellow rushed at me, he addressed me as Ravenspur, just as the hero of the melodrama addresses the villain when he is caught in the last act. There is not the slightest doubt that I was mistaken for your guardian. Indeed, as soon as the man realised his mistake, he drew off at once. I am rather surprised they did not tell you.”
@@ -5012,13 +5117,14 @@ The footman’s manner was perfectly respectful. He discreetly said nothing of t
 > “**Carlotta Flavio**.”
 
 ===Chinese===
+
 > “我亲爱的孩子（信上这样写道），
 > “我要你独自一人读这封信。我要你答应我，这封信绝不给任何人看。我敢说，你会奇怪隔了这么多年，我为何还要这样给你写信，可我只能恳求你体谅：要怪的只是境遇，唯独不是我。我要你相信，直到不久之前，我还几乎不知道你的存在。这一切，等我们见面时我都能解释清楚。你自然会自问：我是谁，又为什么胆敢这样给你写信。你很快就会明白。
 > “这十八年来，你一直住在拉文斯珀勋爵的屋檐下，以他被监护人的身份为人所知；据我了解，他把你照顾得无微不至。这一点，功劳记在他名下。可他起初的所作所为无异于恶棍，这一点我随时可以证明。若不是因为他，我们母女不至分离这么多年，你也会有更好的机会，认识你这最不幸的母亲。
 > “好了，我总算把真相和盘托出了，如今你知道这样给你写信的是谁了。等我们见面，我自能解释这些年我为何无所作为——不过我这是在浪费时间。我知道你今夜要走。我知道你或许要离开伦敦好几个月。眼下，境况不容我主张自己的权利，也不容我打乱你的计划。今天晚上你只管照常动身，就像什么事都没有发生过；可在你走之前，我务必见你一面，哪怕只有半个钟头。这封信我已托一位可靠的朋友送给你，他绝不会误我的事。你若从后面穿过灌木丛，往林格马夫人的宅子去，会找到一条两旁栽着榛树的小径，尽头是一扇绿门，通到宅子后面的小巷。那里另有一位朋友候着你，他会毫不耽搁地把你带到我这里。我向你担保，绝不留你超过半个钟头。然后你就可以回到朋友们身边，就像什么事都没发生过一样，他们绝不会察觉半分。不但如此，我还要恳请你，这封信对他们只字也不要提。
 > “我不打算预想你会回绝，因为我知道你一定会来，尤其是当我署上
 > “你那不幸的母亲，
-> “**卡洛塔·弗拉维奥**。”
+> “卡洛塔·弗拉维奥。”
 
 ===Original===
 In a state of mind bordering on absolute bewilderment, Vera read the letter again and again. It filled her with a pain which was closely akin to shame. So far as she could see, there was no mistaking the relationship which at one time had existed between the writer of the letter and Lord Ravenspur. A natural craving and desire to see her mother came over Vera. She knew there was yet time to get away from Lady Ringmar’s house and back again before the hour fixed for their departure. Vera slipped the letter inside her dress, and with a firm, determined step strode off in the direction of the shrubbery. She came presently to the spot indicated in the letter. She looked eagerly around to see if anybody awaited her. There was the faint suggestion of cigarette smoke lingering in the air, and then, from a turn in the path, the figure of a man emerged. Vera could see that he was exceedingly well turned out in evening dress. The dust coat he was wearing only partially concealed a slim built, athletic figure. For the rest, the man was good looking enough, and Vera judged from his dark eyes and black moustache that he was a foreigner, doubtless some relation of her mother. He lifted his hat with great courtesy, and waited for the girl to speak.
@@ -5254,7 +5360,8 @@ The man’s face testified to the fact that Walter’s shot had hit the mark, bu
 “It is just as you feared,” Walter said, when he reached Ravenspur’s side. “A respectably-dressed man came here half an hour ago and left a letter for Vera, which was to be delivered to her when she was alone. The thing was done, and that is how the mischief began. I feel quite sure that I am right, and that that letter came, or purported to come, from Vera’s mother. The poor child would naturally go off, thinking no evil. You may depend upon it that that scoundrel Silva is at the bottom of it all. He cannot strike you in one way, so he has made up his mind to deal the blow in another direction. There is no time to be lost.”
 
 ===Chinese===
-“事情正像你担心的那样，”沃尔回到拉文斯珀身边时说道，“半个钟头前，来了个衣冠体面的男人，留下一封给薇拉的信，指明要等她独处时交到她手上。事情就这么办成了，祸根也就由此种下。我敢说我的判断错不了：那封信出自薇拉的母亲，或者至少是假托她母亲之名。可怜的孩子自然想不到其中有诈，就这么走掉了。你尽管相信，这一切的根子都在那个恶棍西尔瓦身上。他从一条路上伤不着你，便打定主意从另一条路下手。片刻也耽搁不得了。”
+
+“事情正像你担心的那样，”沃尔特回到拉文斯珀身边时说道，“半个钟头前，来了个衣冠体面的男人，留下一封给薇拉的信，指明要等她独处时交到她手上。事情就这么办成了，祸根也就由此种下。我敢说我的判断错不了：那封信出自薇拉的母亲，或者至少是假托她母亲之名。可怜的孩子自然想不到其中有诈，就这么走掉了。你尽管相信，这一切的根子都在那个恶棍西尔瓦身上。他从一条路上伤不着你，便打定主意从另一条路下手。片刻也耽搁不得了。”
 
 ===Original===
 “But how on earth did they find out our plans?” Ravenspur groaned. “All the servants are to be trusted.”
@@ -5474,7 +5581,7 @@ They came at length to Perks’ house, a rather dilapidated looking place, with 
 ===Chinese===
 “珀克斯这家伙，滑头得很，”维纳布斯解释道，“单靠贩狗，他其实捞不了几个钱。可你瞧瞧这些畜生多么有用。无论白天黑夜，警察想突击搜查这个地方，不等靠近，珀克斯就早有充分的风声了。好了，跟我来，让你们亲眼见见这个人。哦，你们不必为化装的事操心。珀克斯丝毫不会起疑，也不会问长问短。他只会把你们当成跟我一样的两个业余侦探罢了。”
 
-## XXXI What Does It Mean? / 第三十一章 这意味着什么？
+## XXXI What Does It Mean? / 第三十二章 这意味着什么？
 
 ===Original===
 Roused by the angry uproar of the dogs, a tall, round-shouldered individual appeared in the doorway. He had a melancholy cast of face which was intensified by the lank black hair which hung upon his shoulders. Indeed, the man looked more like some street preacher than a suspect with a record of crime behind him. But the eyes were shrewd enough, and so was the smile with which Perks greeted Venables when the latter disclosed his identity.
@@ -5516,7 +5623,8 @@ Perks bowed to the inevitable. He cursed himself slightly under his breath for h
 “This is a bit of a curio in its way,” he said. “Intrinsically it is worth very little, only a few shillings at the outside. If you like to take a sovereign for it﻿—”
 
 ===Chinese===
-“这东西也算件别致的小古玩，”他说，“论本身的价值，它值不了几个钱，往多里说也就几先令。您要是愿意，就收一枚金镑，把它让给我—”
+
+“这东西也算件别致的小古玩，”他说，“论本身的价值，它值不了几个钱，往多里说也就几先令。您要是愿意，就收一枚金镑，把它让给我——”
 
 ===Original===
 Perks fell in with the suggestion eagerly enough. There was no reason to stay any longer, and the trio set out for the hotel, feeling now that it was possible to move without the slightest fear of alarming the inhabitants of the cottage on the common.
@@ -5642,7 +5750,8 @@ The whole thing was so coolly and naturally done that Silva was taken aback for 
 “That will be very inconvenient,” he said, in quite another voice. “I hope you will be able to manage without that if you can. However, if you will give me an hour’s notice, I daresay﻿—”
 
 ===Chinese===
-“那就太不方便了，”他说，口吻已全然换了另一副，“但愿你们能设法免了这一着。不过，倘若肯提前一个钟头知会我，我想不妨—”
+
+“那就太不方便了，”他说，口吻已全然换了另一副，“但愿你们能设法免了这一着。不过，倘若肯提前一个钟头知会我，我想不妨——”
 
 ===Original===
 But Walter was no longer listening. He was standing up regarding the house with a professional eye. His gaze vaguely took in a dormer window immediately under the roof. There were bars to the window, pointing to the fact that at some time or another the room had been used as a nursery. The window was blank for a moment, then a face appeared and looked out.
@@ -5656,7 +5765,7 @@ That instant was enough for Walter. There was no mistaking those features. They 
 ===Chinese===
 这一瞬，对沃尔特来说已经足够。那张面孔绝无认错之理——正是薇拉·雷恩的容颜。
 
-## XXXII The Midnight Message / 第三十二章 午夜消息
+## XXXII The Midnight Message / 第三十三章 午夜消息
 
 ===Original===
 It was with the greatest difficulty that Walter restrained himself. He dared not look round again until Silva’s back was turned and the Italian returned to the house. Even then it would have been impolitic to make a sign, for there might be prying, suspicious eyes looking from other windows who would understand, and then the whole of Venables’ ingenious scheme would be wasted. Turning sideways, Walter glanced up again. It seemed to him that he could still catch the outline of Vera’s figure. Then a desperate idea occurred to him. He stooped down and went through all the motions of patting and caressing some favourite animal. There was just the outside chance that Vera might take this as an allusion to Bruno, and the knowledge that the dog had put her friends on her track. The girl was sharp and quick enough, and she might easily, in the light of events, guess the identity of the trio on the lawn. Before Walter could speak, Venables glanced in his direction and smiled.
@@ -5943,6 +6052,7 @@ Vera had nothing to reply. Just for the moment she was incapable of speech. She 
 
 ===Chinese===
 薇拉无言以对，一时之间竟说不出话来。她心里嘀咕，莫非过一会儿自己就会醒来，发现这一切不过是一场梦。客厅里灯火通明。壁炉旁立着一位肤色黝黑的高个子女人。她那端正的五官看上去镇定自若；可薇拉尽管心绪激荡，还是没有漏看那双手局促不安的小动作。两人对视了片刻，随后，弗拉维奥伯爵夫人脸上掠过一丝近乎微笑的神情。
+
 ===Original===
 “So you are my daughter,” she said. “I am afraid I should not have recognised you. Come closer, so that I can look at your face. Thank Heaven, you are not in the least like your father. I cannot be sufficiently thankful for that.”
 
@@ -5990,6 +6100,7 @@ The Countess paused and bit her lips. A horrible suspicion flashed into Vera’s
 
 ===Chinese===
 “拉文斯珀勋爵是个恶棍，”伯爵夫人嚷道，“不错，等我把话说完，我自会向你证明这一点。哼，你可以一脸不信，可我是个深受伤害的女人，我受的种种折磨，全是那男人一手造成。”
+
 ===Original===
 A crimson wave stained Vera’s cheeks. Here was the old suspicion back again with redoubled force. She would have asked the direct question which was trembling on her lips, but the door opened, and Silva came in hurriedly.
 
@@ -6069,6 +6180,7 @@ She could not hear a sound in the house. Doubtless Silva had retired long ago. P
 
 ===Chinese===
 屋子里听不到一丝声息。想必西尔瓦早就歇下了，这时多半已经睡熟。至于仆人们，恐怕要到清晨极早的时辰才会回来。薇拉估量，这宅子离伦敦足够远，看完戏当天再赶回来是断断不可能的。她决意冒一次险。倘若西尔瓦撞见她企图逃跑，大不了再回自己房里去便是。她迅速换好了衣服，把一盒火柴和一盏夜灯——那是她在梳妆台上找到的——放进裙子口袋。钻出活板门不过是一眨眼的工夫。借着一根火柴的光，她摸到了铁梯的顶端，顺梯而下，终于如她所料，来到了仆人楼梯的顶端。整座宅子死一般寂静，沉在一片黑暗之中。薇拉大气也不敢出，好容易才下到底层的门厅。这一路提心吊胆，姑娘从头到脚都在发抖。她简直不敢去碰那些门闩，只得一丝一丝地把它们退开。接着她又滑下门链；链环相击，咔哒一声脆响，在姑娘耳中不啻一声枪响。她急忙拧动门把。再有一瞬，她就要踏进花园了。
+
 ===Original===
 The disappointment was swift and cruel. The door was locked, and the key was not there. Evidently this was no way of escape. After the first feeling of despair Vera shot the bolts back, and put up the chain once more. It was no use trying the back door, for that would probably be locked, and the key gone. The only possible exit was by way of one of the windows on the ground floor. But here again Vera was doomed to disappointment, for every door was fastened and every key had vanished.
 
@@ -6104,6 +6216,7 @@ With this thought uppermost in her mind Vera turned back to the room again. A su
 
 ===Chinese===
 “你放心，我自有法子盯着你办到，”西尔瓦接着说，“我看那几个蠢货还当今儿早上把我蒙骗过去了。幸亏我跟上了他们。好哇，他们要是乐意上这儿来，管保有一场热热闹闹的欢迎。现在我就送你出去，再把你身后的门锁好。坐在这儿守着，看他们一步步到了头顶上，那才有意思呢——到那时，我就能把他们收进一口绝妙的陷阱。我正怀着十二分的高兴盼着那一刻。明天你最好到伦敦来见我，我把答应你的钱付给你。啊，我好心的史蒂文斯，这是你这辈子干得最出色的一桩活计。再干上几票这样的买卖，你就可以从你那体面的行当里告老退休了。”
+
 ===Original===
 The man addressed as Stevens smiled sourly. Vera made a note of the name; she also made a note of the man’s features. Then, as the two of them went down into the hall, she slipped back to her own room again by means of the iron ladder. Her breath was coming thick and fast, but her courage had returned, and she felt braced up and ready to meet any emergency.
 
@@ -6146,7 +6259,8 @@ A minute or two later and she fancied she could hear footsteps in the hall. But 
 Outside in the garden, under cover of the darkness, Ravenspur and his companion waited anxiously for a sign from Walter. The minutes crept slowly on. Still there was nothing to break the silence. A quarter of an hour passed, and at length Ravenspur began to feel decidedly anxious.
 
 ===Chinese===
-屋外园子里，借着夜色的掩护，拉文斯珀（Ravenspur）和同伴焦灼地等候着沃尔特（Walter）发出的信号。时间一分钟一分钟地缓缓爬过，四下依旧没有任何动静打破这片沉寂。一刻钟过去了，拉文斯珀终于开始觉得心里着实不安起来。
+
+屋外园子里，借着夜色的掩护，拉文斯珀和同伴焦灼地等候着沃尔特发出的信号。时间一分钟一分钟地缓缓爬过，四下依旧没有任何动静打破这片沉寂。一刻钟过去了，拉文斯珀终于开始觉得心里着实不安起来。
 
 ===Original===
 “I don’t like it,” he murmured; “I don’t like it a bit. We have an exceedingly cunning scoundrel to deal with, and a bloodthirsty one into the bargain. That man would not stick at anything. I can’t understand how it is that Walter doesn’t open the door.”
@@ -6158,19 +6272,22 @@ Outside in the garden, under cover of the darkness, Ravenspur and his companion 
 Venables made no reply. As a matter of fact, he was not a whit less anxious than Ravenspur. Still the minutes crept on, and still there was no sign from the interior of the house. Then at last came a faint, dull report, which might either have been the closing of a door, or the muffled echo of a pistol shot. Before Venables could reply he felt something damp and cold against his hand. His nerves were now at high tension. He jumped quickly back, and looked down. A great hound stood there waving his long tail from side to side and looking up into Ravenspur’s face as if not altogether sure as to his presence being welcome.
 
 ===Chinese===
-维纳布斯（Venables）没有作声。说实话，他的焦灼也不比拉文斯珀轻一分。时间依旧一分钟一分钟地爬过去，屋子里面依旧毫无动静。终于传来一声轻微而低沉的闷响——那也许是关门的声音，也许是手枪击发后被闷住的回声。维纳布斯还没来得及答话，便觉出有什么潮湿冰凉的东西碰上了自己的手。此刻他的神经已绷到了极点，猛地向后一跳，低头看去。一条巨大的猎犬立在那儿，长尾巴左右摇摆，仰头望着拉文斯珀的脸，仿佛拿不准自己在这里受不受欢迎。
+
+维纳布斯没有作声。说实话，他的焦灼也不比拉文斯珀轻一分。时间依旧一分钟一分钟地爬过去，屋子里面依旧毫无动静。终于传来一声轻微而低沉的闷响——那也许是关门的声音，也许是手枪击发后被闷住的回声。维纳布斯还没来得及答话，便觉出有什么潮湿冰凉的东西碰上了自己的手。此刻他的神经已绷到了极点，猛地向后一跳，低头看去。一条巨大的猎犬立在那儿，长尾巴左右摇摆，仰头望着拉文斯珀的脸，仿佛拿不准自己在这里受不受欢迎。
 
 ===Original===
 “Call him off,” Venables said excitedly. “The brute is dangerous. By Jove, what a fool I am! I thought at first that this was one of our friend Valdo’s bodyguard, but I see now that it is your dog, Lord Ravenspur. I suppose he has managed to get away again.”
 
 ===Chinese===
-“快把它叫开，”维纳布斯激动地说，“这畜生危险得很。天哪，我真是个傻瓜！我起初还以为这是咱们那位朋友瓦尔多（Valdo）的保镖之一呢，现在才看清，这是您的狗，拉文斯珀勋爵。我猜它准是又自己设法跑出来了。”
+
+“快把它叫开，”维纳布斯激动地说，“这畜生危险得很。天哪，我真是个傻瓜！我起初还以为这是咱们那位朋友瓦尔多的保镖之一呢，现在才看清，这是您的狗，拉文斯珀勋爵。我猜它准是又自己设法跑出来了。”
 
 ===Original===
 “Oh, it’s Bruno right enough,” Ravenspur said. “Probably Perks fastened him up insecurely. But he must not be allowed to roam about here. Do you happen to have a dog collar and chain in your pocket, Perks? If so, I’ll go and chain him up to one of those trees by the side of the lane.”
 
 ===Chinese===
-“哦，是布鲁诺（Bruno）没错，”拉文斯珀说，“多半是珀克斯（Perks）没把它拴牢。可决不能让它在这么个地方到处乱逛。你身上碰巧带着狗项圈和锁链吗，珀克斯？要是带着，我就去把它拴到小巷边上那几棵树的一棵上去。”
+
+“哦，是布鲁诺没错，”拉文斯珀说，“多半是珀克斯没把它拴牢。可决不能让它在这么个地方到处乱逛。你身上碰巧带着狗项圈和锁链吗，珀克斯？要是带着，我就去把它拴到小巷边上那几棵树的一棵上去。”
 
 ===Original===
 Perks grinned, and produced the necessary collar and lead. In the course of his business he rarely travelled without one of these, though he looked dubiously at the leather strap, and opined that is was not much good for so great a beast as Bruno.
@@ -6200,7 +6317,8 @@ The great beast trotted along, more or less dejectedly, by his master’s side, 
 “I don’t think so,” Venables interrupted. “After all, the man we are looking for is no fool, and he would most assuredly avoid violence if possible. My dear Lord Ravenspur, you surely did not expect to find Miss Rayne by simply opening the door and going through the house? For my part, I regard this business as only just beginning, and I shall be very much surprised if Miss Rayne is in the house at all. Besides, this man Valdo is certain to be prepared for emergencies of this kind. Suppose he found Walter, and asked him what he was doing there? Suppose he insisted upon showing him all over the house? We will assume that he has proved to Lance that Miss Rayne is not there. He would enjoy that immensely. It would give him far more pleasure than any personal violence. And besides, Walter is quite capable of taking care of himself. Really, we must risk it a little longer. Any undue haste now would ruin our plans.”
 
 ===Chinese===
-“我看不必，”维纳布斯插话道，“说到底，我们要找的这个人可不是傻瓜，只要办得到，他必定极力避免动武。亲爱的拉文斯珀勋爵，您总不至于指望，单是把门打开、把屋子走上一遍，就能找到雷恩小姐（Miss Rayne）吧？依我看，这桩事情才刚刚开了个头；要是雷恩小姐压根儿就不在这座房子里，我也丝毫不会惊讶。再说，瓦尔多这号人，对这类突发状况肯定早有防备。假使他撞见了沃尔特，问他在这里做什么，那会怎样？假使他执意领着沃尔特把整座房子看个遍呢？我们不妨假定，他已经向兰斯证明了雷恩小姐不在那里。那他可要乐坏了。这比任何动粗施暴都更让他快意。况且，沃尔特完全有本事照看好自己。说真的，我们还得再担一阵子风险。眼下若有半点操之过急，就会毁掉我们整个计划。”
+
+“我看不必，”维纳布斯插话道，“说到底，我们要找的这个人可不是傻瓜，只要办得到，他必定极力避免动武。亲爱的拉文斯珀勋爵，您总不至于指望，单是把门打开、把屋子走上一遍，就能找到雷恩小姐吧？依我看，这桩事情才刚刚开了个头；要是雷恩小姐压根儿就不在这座房子里，我也丝毫不会惊讶。再说，瓦尔多这号人，对这类突发状况肯定早有防备。假使他撞见了沃尔特，问他在这里做什么，那会怎样？假使他执意领着沃尔特把整座房子看个遍呢？我们不妨假定，他已经向兰斯证明了雷恩小姐不在那里。那他可要乐坏了。这比任何动粗施暴都更让他快意。况且，沃尔特完全有本事照看好自己。说真的，我们还得再担一阵子风险。眼下若有半点操之过急，就会毁掉我们整个计划。”
 
 ===Original===
 Sorely against his convictions Ravenspur allowed the point to pass. A quarter of an hour had elapsed now, and there was no sign of Walter. Ravenspur was about to speak again when suddenly from the lane came something in the way of a diversion. A man’s voice was raised in terror, a frightened scream for help rent the air. As the cry died away, a deep growl of the dog was heard. Without a moment’s hesitation Ravenspur rushed away down the garden and in the direction of the lane.
@@ -6260,7 +6378,8 @@ It turned out to be exactly as Lord Ravenspur had prophesied. When Perks came up
 “No; but I can tell you,” Venables put in. “This, Lord Ravenspur, is the man John Stevens who gave evidence at the inquest on Louis Delahay. He was the man who saw Mrs. Delahay with her husband in Fitzjohn Square that morning. He knows Valdo exceedingly well, and no doubt he is down here on the latter’s business. If you ask him, he will hardly venture to deny it.”
 
 ===Chinese===
-“这不必问他；我可以告诉您，”维纳布斯插话道，“拉文斯珀勋爵，这位就是约翰·史蒂文斯（John Stevens），在路易斯·德拉海（Louis Delahay）一案的验尸庭上作过证的人。那天早晨在菲茨约翰广场看见德拉海夫人（Mrs. Delahay）和她丈夫在一起的，正是他。他对瓦尔多熟得很，此刻到这儿来，八成是替后者办事。您要是问他，他多半不敢否认。”
+
+“这不必问他；我可以告诉您，”维纳布斯插话道，“拉文斯珀勋爵，这位就是约翰·史蒂文斯，在路易斯·德拉海一案的验尸庭上作过证的人。那天早晨在菲茨约翰广场看见德拉海夫人和她丈夫在一起的，正是他。他对瓦尔多熟得很，此刻到这儿来，八成是替后者办事。您要是问他，他多半不敢否认。”
 
 ===Original===
 “I don’t know what you are talking about,” Stevens stammered.
@@ -6674,13 +6793,15 @@ It was Lord Ravenspur’s turn to shudder now, but he kept bravely on. He opened
 The hoarse yell for assistance rose yet again, this time more feeble than before. It was horrible to stand there in the darkness, looking helplessly around and trying to locate the direction from which the call came. It was horrible, too, to listen to the mumbling and snarling of the dog, just as if he were worrying a bone. Vera clung terrified to Lord Ravenspur. It was in vain that the latter whistled and called to the dog.
 
 ===Chinese===
-那声嘶哑的呼救又响了起来，这一次比先前更加微弱。站在黑暗里，无助地四下张望，想要辨明呼救传来的方向，实在叫人胆寒。听着那狗呜呜低吼、狺狺撕咬的动静，活像它正啃着一根骨头，也同样叫人心惊。薇拉（Vera）吓得紧紧攀住拉文斯珀勋爵（Lord Ravenspur）。后者打着唿哨、呼唤那狗，却全然无济于事。
+
+那声嘶哑的呼救又响了起来，这一次比先前更加微弱。站在黑暗里，无助地四下张望，想要辨明呼救传来的方向，实在叫人胆寒。听着那狗呜呜低吼、狺狺撕咬的动静，活像它正啃着一根骨头，也同样叫人心惊。薇拉吓得紧紧攀住拉文斯珀勋爵。后者打着唿哨、呼唤那狗，却全然无济于事。
 
 ===Original===
 “We must have a light here,” he said hoarsely. “There is no other way of discovering where the trouble lies. Fool that I was not to think of it before. That man, Perks, has a lantern.”
 
 ===Chinese===
-“这儿得有亮光才行，”他哑着嗓子说，“要弄清祸事出在哪里，再没有别的法子了。我真是个傻瓜，先前竟没想到这一层。那个人——珀克斯（Perks）——他有一盏提灯。”
+
+“这儿得有亮光才行，”他哑着嗓子说，“要弄清祸事出在哪里，再没有别的法子了。我真是个傻瓜，先前竟没想到这一层。那个人——珀克斯——他有一盏提灯。”
 
 ===Original===
 Ravenspur strode back to the house again, and yelled aloud for Perks and his lantern.
@@ -6692,13 +6813,15 @@ Ravenspur strode back to the house again, and yelled aloud for Perks and his lan
 “What is wrong?” Venables demanded.
 
 ===Chinese===
-“出了什么事？”维纳布斯（Venables）问。
+
+“出了什么事？”维纳布斯问。
 
 ===Original===
 “Oh, you’ll see soon enough,” Ravenspur said grimly. “For heaven’s sake, bring Perks here with the lantern. Unless I am greatly mistaken, our troubles are over as far as the Italian is concerned. Bruno has got hold of him.”
 
 ===Chinese===
-“哦，你很快就明白了，”拉文斯珀冷冷地说，“看在老天的份上，快把珀克斯连提灯一起带来。要是我没大看错，就那个意大利人而言，我们的麻烦算是到头了。布鲁诺（Bruno）已经咬住他了。”
+
+“哦，你很快就明白了，”拉文斯珀冷冷地说，“看在老天的份上，快把珀克斯连提灯一起带来。要是我没大看错，就那个意大利人而言，我们的麻烦算是到头了。布鲁诺已经咬住他了。”
 
 ===Original===
 They all raced together down the garden path in the direction of the gate. There was no mistaking where the trouble lay, for that mumbling snarl was close at hand now. It seemed to proceed from the foot of a tree. Even Perks, hardened as he was, shuddered and turned pale as the shining disc of the lantern showed a picture so horrible and revolting that Perks staggered back.
@@ -6716,7 +6839,8 @@ They all raced together down the garden path in the direction of the gate. There
 One glance at the prostrate body, and Venables turned away without further question. Obviously Perks was right, and assuredly it was no place for Vera. Silva lay there on the broad of his back, his arms thrown out, and crouched upon his body was the enormous weight of the dog. The pressure in itself was enough to cause suffocation. But the mischief lay in the terrible gash in the throat where the hound’s teeth had met. Bruno crouched there now with evil, bloodshot eyes; a long, deep terrifying growl came steadily and persistently. Perks drew cautiously near.
 
 ===Chinese===
-朝那具直挺挺躺着的人体望了一眼，维纳布斯便不再多问，转身走开。珀克斯显然说得不错，这里实在不是薇拉该待的地方。西尔瓦（Silva）仰面朝天躺在那里，双臂摊开，那狗庞大的身躯蹲伏在他身上，光这一份分量就足以把人压得窒息。但致命的祸根，是喉咙上那道可怕的豁口——猎犬的双牙正是在那里咬合的。布鲁诺这会儿蹲在原处，一双眼睛狠毒而充血，喉间不住地、执拗地发出低沉悠长、慑人心魄的咆哮。珀克斯小心翼翼地凑上前去。
+
+朝那具直挺挺躺着的人体望了一眼，维纳布斯便不再多问，转身走开。珀克斯显然说得不错，这里实在不是薇拉该待的地方。西尔瓦仰面朝天躺在那里，双臂摊开，那狗庞大的身躯蹲伏在他身上，光这一份分量就足以把人压得窒息。但致命的祸根，是喉咙上那道可怕的豁口——猎犬的双牙正是在那里咬合的。布鲁诺这会儿蹲在原处，一双眼睛狠毒而充血，喉间不住地、执拗地发出低沉悠长、慑人心魄的咆哮。珀克斯小心翼翼地凑上前去。
 
 ===Original===
 “Well, if this doesn’t beat everything,” he said. “Why, there are two bodies. One of them is Mr. Lance.”
@@ -6746,7 +6870,8 @@ As he spoke, Ravenspur stepped forward, and gave Bruno a tremendous blow with a 
 They conveyed the unconscious body of Silva upstairs, and laid him on a bed. Once Walter had been brought under cover also, there was only one thing to be done, and that was to send for a doctor without delay. It was obvious enough to Ravenspur and his companions that Silva’s wounds were exceedingly critical. The throat seemed to be almost bitten away. The man had lost a deal of blood. He lay there absolutely unconscious. His swarthy features were deadly pale. It was impossible to say whether he breathed or not.
 
 ===Chinese===
-他们把西尔瓦不省人事的身子抬上楼，安放在一张床上。等沃尔特（Walter）也被抬进屋里之后，就只剩一件事要办，那就是毫不耽搁地去请医生。拉文斯珀和同伴们都看得分明，西尔瓦的伤势凶险至极。喉咙几乎被咬烂了，这人已流掉大量的血，直挺挺躺在那里，全无知觉，黝黑的面孔死一般惨白，连他还有没有气都说不准了。
+
+他们把西尔瓦不省人事的身子抬上楼，安放在一张床上。等沃尔特也被抬进屋里之后，就只剩一件事要办，那就是毫不耽搁地去请医生。拉文斯珀和同伴们都看得分明，西尔瓦的伤势凶险至极。喉咙几乎被咬烂了，这人已流掉大量的血，直挺挺躺在那里，全无知觉，黝黑的面孔死一般惨白，连他还有没有气都说不准了。
 
 ===Original===
 “You leave the doctor to me,” Perks said. “I know the neighbourhood. I can be back here well within the hour.”
@@ -6818,7 +6943,8 @@ The maid seemed to anticipate such a request, for she led the way up the stairs 
 “I am glad to see you looking none the worse for your adventure,” Ravenspur said. “I have managed to convince the servants that our appearance here is quite natural. One had to tell a few falsehoods, but in the circumstances it was necessary. Still, servants are suspicious creatures, and I don’t want their curiosity to go too far. Already they are wondering where the mistress of the house is, so that there is no help for it, and we must have your mother here without delay. Do you happen to know her London address?”
 
 ===Chinese===
-“很高兴见你经过这一场惊险，气色竟没什么两样，”拉文斯珀说，“我总算把仆人们说通了，让他们相信我们在这儿出现是再自然不过的事。免不了撒了几句谎，可处在眼下这情形，也是势出必然。不过仆人到底是多疑的族类，我不想让他们的好奇心走得太远。他们已经在嘀咕这宅子的女主人在哪儿了，所以毫无办法，我们必须立刻请您母亲到这儿来。你可知道她伦敦的地址？”
+
+“很高兴见你经过这一场惊险，气色竟没什么两样，”拉文斯珀说，“我总算把仆人们说通了，让他们相信我们在这儿出现是再自然不过的事。免不了撒了几句谎，可处在眼下这情形，也是势出必然。不过仆人到底是多疑的族类，我不想让他们的好奇心走得太远。他们已经在嘀咕这宅子的女主人在哪儿了，所以毫无办法，我们必须立刻请你母亲到这儿来。你可知道她伦敦的地址？”
 
 ===Original===
 “No; I don’t,” Vera replied. “I saw her for an hour last night.”
@@ -6848,13 +6974,15 @@ Walter murmured something in reply. Then his face brightened.
 “You are quite right, uncle,” he said. “It is absolutely necessary that the Countess Flavio should be here at once. We can get her address from Mrs. Delahay. If you like I will go up myself.”
 
 ===Chinese===
-“您说得完全对，叔父，”他说，“弗拉维奥伯爵夫人（Countess Flavio）务必立刻到这儿来，这是断不可少的。我们可以从德拉海夫人（Mrs. Delahay）那里问到她的地址。您若愿意，我这就亲自上伦敦去一趟。”
+
+“您说得完全对，叔父，”他说，“弗拉维奥伯爵夫人务必立刻到这儿来，这是断不可少的。我们可以从德拉海夫人那里问到她的地址。您若愿意，我这就亲自上伦敦去一趟。”
 
 ===Original===
 “Do you feel equal to it?” Vera asked anxiously.
 
 ===Chinese===
-“您撑得住吗？”薇拉焦急地问。
+
+“你撑得住吗？”薇拉焦急地问。
 
 ===Original===
 “Oh, I’m all right now,” Walter said, “with the exception of a certain shakiness and a splitting headache. It must have been a pretty severe dose that our interesting friend gave me last night. But I don’t think there is any occasion to worry about me.”
@@ -6866,7 +6994,8 @@ Walter murmured something in reply. Then his face brightened.
 “Then we will have some breakfast, and get up to London at once,” Venables said, in his quick, decisive fashion. “We can leave Lord Ravenspur and Miss Rayne here till we come back. I don’t think that Lord Ravenspur has anything to fear from his enemy now.”
 
 ===Chinese===
-“那么我们先吃点早饭，立刻上伦敦去，”维纳布斯以他干脆果断的做派说道，“拉文斯珀勋爵和雷恩小姐（Miss Rayne）留在这儿，等我们回来。我想拉文斯珀勋爵如今不必再怕他的仇敌了。”
+
+“那么我们先吃点早饭，立刻上伦敦去，”维纳布斯以他干脆果断的做派说道，“拉文斯珀勋爵和雷恩小姐留在这儿，等我们回来。我想拉文斯珀勋爵如今不必再怕他的仇敌了。”
 
 ===Original===
 Breakfast was despatched without delay, and immediately Venables and Walter left for London. The house was now quiet and still, for as yet practically nothing was known as to the cause of Silva’s action, and public curiosity still slept.
@@ -6892,25 +7021,29 @@ It was some time after luncheon before Vera had a chance of speaking to the nurs
 It was no difficult matter to find Mrs. Delahay, who, when the late startling developments were laid before her, made no demur in giving her sister’s address. Maria Delahay was looking just as pale and haggard as usual. It seemed impossible to rouse her from the state of apathy into which she had fallen. When the two friends were standing on the steps of the hotel they ran against Inspector Dallas.
 
 ===Chinese===
-找到德拉海夫人并不难。有人把近来这桩桩骇人的变故摆到她面前，她毫不推拒，说出了妹妹的住址。玛丽亚·德拉海（Maria Delahay）看上去还是一如既往地苍白憔悴，似乎怎么也没法把她从那消沉麻木的状态里唤醒过来。两位朋友正站在饭店门前的台阶上，迎面撞见了达拉斯探长（Inspector Dallas）。
+
+找到德拉海夫人并不难。有人把近来这桩桩骇人的变故摆到她面前，她毫不推拒，说出了姐姐的住址。玛丽亚·德拉海看上去还是一如既往地苍白憔悴，似乎怎么也没法把她从那消沉麻木的状态里唤醒过来。两位朋友正站在饭店门前的台阶上，迎面撞见了达拉斯探长。
 
 ===Original===
 “Any fresh news?” Walter asked.
 
 ===Chinese===
-“有什么新的消息吗？”沃尔特（Walter）问。
+
+“有什么新的消息吗？”沃尔特问。
 
 ===Original===
 “Well, no,” Dallas admitted. “I am simply waiting on events at present. If you could only get Mrs. Delahay to be more candid with me it might save her a deal of unpleasantness in the long run.”
 
 ===Chinese===
-“呃，没有，”达拉斯坦然承认，“眼下我只是静观其变。要是你们能让德拉海夫人（Mrs. Delahay）对我坦白一些，从长远看，说不定能替她省去许多不快。”
+
+“呃，没有，”达拉斯坦然承认，“眼下我只是静观其变。要是你们能让德拉海夫人对我坦白一些，从长远看，说不定能替她省去许多不快。”
 
 ===Original===
 “Do you mean that she is in danger?” Venables asked.
 
 ===Chinese===
-“你是说她处境危险？”维纳布斯（Venables）问。
+
+“你是说她处境危险？”维纳布斯问。
 
 ===Original===
 “I think you can see that for yourself, sir,” Dallas replied. “Naturally, I am hesitating as long as possible﻿—”
@@ -6922,13 +7055,15 @@ It was no difficult matter to find Mrs. Delahay, who, when the late startling d
 “Then hesitate a little longer,” Walter said. “Quite by accident Lord Ravenspur has stumbled upon a clue which I think will astonish you when you come to know his story. We are going off now to a place called Cannon Green. We shall probably be back by the last train tonight, and I want you to meet us at Waterloo Station. I think you will be well rewarded for your trouble.”
 
 ===Chinese===
-“那就再拖延一阵吧，”沃尔特说，“拉文斯珀勋爵（Lord Ravenspur）纯属偶然撞见了一条线索，等你听完他的经过，我想你会大吃一惊的。我们现在就去一个叫卡农格林（Cannon Green）的地方，今晚多半乘末班车回来，请你到滑铁卢车站（Waterloo Station）接我们一趟。我想，你这番周折不会白费。”
+
+“那就再拖延一阵吧，”沃尔特说，“拉文斯珀勋爵纯属偶然撞见了一条线索，等你听完他的经过，我想你会大吃一惊的。我们现在就去一个叫卡农格林的地方，今晚多半乘末班车回来，请你到滑铁卢车站接我们一趟。我想，你这番周折不会白费。”
 
 ===Original===
 Dallas promised, and, like the wise man he was, asked no questions. The two companions proceeded in a cab to Isleworth Road, where they asked to see the mistress of the house. The maid who answered the door was somewhat reticent, but she admitted that her mistress was at home, whereupon Walter and his companion entered without further ceremony. Perhaps their manner impressed the maid, for she came back a moment later saying that her mistress would see the visitors. The Countess entered the drawing-room and glanced with cold displeasure at the intruders.
 
 ===Chinese===
-达拉斯应承下来，并且不愧是个明白人，一句也不多问。两个同伴乘上马车，前往艾尔沃思路（Isleworth Road），到了那里便求见宅子的女主人。应门的女仆言语有些支吾，但承认女主人确实在家，于是沃尔特和同伴也不再多礼，径直走了进去。多半是他们的气派镇住了女仆，片刻之后她回来说，女主人愿意见客。伯爵夫人走进客厅，冷冷地、满含不悦地扫了这两个不速之客一眼。
+
+达拉斯应承下来，并且不愧是个明白人，一句也不多问。两个同伴乘上马车，前往艾尔沃思路，到了那里便求见宅子的女主人。应门的女仆言语有些支吾，但承认女主人确实在家，于是沃尔特和同伴也不再多礼，径直走了进去。多半是他们的气派镇住了女仆，片刻之后她回来说，女主人愿意见客。伯爵夫人走进客厅，冷冷地、满含不悦地扫了这两个不速之客一眼。
 
 ===Original===
 “What can you possibly want with me?” she demanded.
@@ -6940,7 +7075,8 @@ Dallas promised, and, like the wise man he was, asked no questions. The two comp
 “Perhaps I had better explain,” Walter began. “My name is Lance, and I am a nephew of Lord Ravenspur. Lord Ravenspur has a ward who is called Miss Vera Rayne. In other words, I understand that Miss Rayne is really your daughter.”
 
 ===Chinese===
-“还是由我先说明一下吧，”沃尔特开口道，“我姓兰斯（Lance），是拉文斯珀勋爵的侄子。拉文斯珀勋爵有位受监护人，名叫薇拉·雷恩（Vera Rayne）小姐。换句话说，据我所知，这位雷恩小姐其实是您的女儿。”
+
+“还是由我先说明一下吧，”沃尔特开口道，“我姓兰斯，是拉文斯珀勋爵的侄子。拉文斯珀勋爵有位被监护人，名叫薇拉·雷恩小姐。换句话说，据我所知，这位雷恩小姐其实是您的女儿。”
 
 ===Original===
 The Countess’s cold face flushed slightly.
@@ -6958,7 +7094,9 @@ The Countess’s cold face flushed slightly.
 “My dear madam,” Walter said, “this is no time for diplomacy. Rightly or wrongly, my uncle came to Italy eighteen years ago and kidnapped your daughter. You see, I am quite candid, and I hope you will be good enough to be as candid in your replies. My uncle will himself explain why he took this bold step, but I understand that your late husband did not consider you a desirable parent for a child, and he made my uncle promise to remove the child from your influence. Into the morality of that question I am not disposed to go. For nearly eighteen years nothing happened, and my uncle began to regard Vera quite as his own child. Then the truth came out, and some emissary of yours came to England, prepared to go to any length to regain possession of your daughter. I need not say I am alluding to the man called Silva, also known to many people as Valdo, the flying man. This servant of yours made no fewer than three attacks on my uncle’s life, none of which, fortunately, was successful. And then, I understand, you came on the scene. I believe you were instrumental in luring your daughter from Lady Ringmar’s the night before last, and getting her imprisoned at a place called Cannon Green. One moment, please. I would not deny it, if I were you﻿—”
 
 ===Chinese===
-“亲爱的夫人，”沃尔特说，“现在可不是耍外交辞令的时候。十八年前，我叔父去到意大利，不管是非对错，把您的女儿劫走了。您瞧，我相当坦白，还望您赏个脸，回答得同样坦白。他为何迈出这一大胆的步骤，我叔父自会亲自解释；不过据我所知，您已故的丈夫认为您不是个宜于抚养孩子的人，于是要我叔父答应把孩子从您身边带走。这件事的是非曲直，我不打算深究。此后将近十八年，风平浪静，我叔父渐渐把薇拉（Vera）当成了自己的亲生女儿。后来真相败露，您派出的密使来到英国，为了重新夺回您的女儿，什么都干得出来。不必说，我指的就是那个名叫西尔瓦（Silva）的人，也就是许多人熟知的‘飞人’瓦尔多（Valdo）。您这位仆人对我叔父的性命下毒手足有三次，所幸一次也没有得逞。再后来，据我了解，您亲自出场了。我相信，前天夜里把您女儿从林格马夫人（Lady Ringmar）家里诱出、把她囚在一个叫卡农格林的地方，您是出了大力的。请稍等。换了我，就不会否认——”
+
+“亲爱的夫人，”沃尔特说，“现在可不是耍外交辞令的时候。十八年前，我叔父去到意大利，不管是非对错，把您的女儿劫走了。您瞧，我相当坦白，还望您赏个脸，回答得同样坦白。他为何迈出这一大胆的步骤，我叔父自会亲自解释；不过据我所知，您已故的丈夫认为您不是个宜于抚养孩子的人，于是要我叔父答应把孩子从您身边带走。这件事的是非曲直，我不打算深究。此后将近十八年，风平浪静，我叔父渐渐把薇拉当成了自己的亲生女儿。后来真相败露，您派出的密使来到英国，为了重新夺回您的女儿，什么都干得出来。不必说，我指的就是那个名叫西尔瓦的人，也就是许多人熟知的‘飞人’瓦尔多。您这位仆人对我叔父的性命下毒手足有三次，所幸一次也没有得逞。再后来，据我了解，您亲自出场了。我相信，前天夜里把您女儿从林格马夫人家里诱出、把她囚在一个叫卡农格林的地方，您是出了大力的。请稍等。换了我，就不会否认——”
+
 ===Original===
 “I am not going to deny it,” the Countess said in a hard, dry voice. “There is no occasion to.”
 
@@ -6969,7 +7107,8 @@ The Countess’s cold face flushed slightly.
 “Ah, well, that being so, we shall get on all the better. Directly we discovered what had happened we set off in pursuit, fortunately aided by a bloodhound of my uncle’s, who had followed us to Lady Ringmar’s from Park Lane. To make a long story short, we broke into the house, and Miss Rayne is once more under the protection of Lord Ravenspur. But your man, Silva, does not lack resource, and he managed to drug me and drag me out into the garden. Unfortunately for him, the dog was prowling about, and, knowing me and recognising my peril, he made a furious attack upon Silva, with the result that your friend lies in a critical condition and is not expected to live. After what I have told you, I think you will see the necessity of coming down to Cannon Green with us without delay.”
 
 ===Chinese===
-“啊，好，既然这样，事情就好办多了。我们一发现出了事，立刻动身追赶，幸亏有我叔父养的一条寻血猎犬相助——它是跟我们从帕克巷（Park Lane）一路到林格马夫人家的。长话短说，我们闯进了那座宅子，雷恩小姐重新回到了拉文斯珀勋爵的护佑之下。可是您那位西尔瓦并非省油的灯，他设法把我麻醉了，把我拖到花园里。对他来说倒霉的是，那条狗正在附近逡巡；它认得我，也看出我处境危急，便朝西尔瓦猛扑过去，结果您这位朋友如今性命垂危，眼看是活不成了。听了我这番话，我想您会明白，有必要立即随我们一道去一趟卡农格林。”
+
+“啊，好，既然这样，事情就好办多了。我们一发现出了事，立刻动身追赶，幸亏有我叔父养的一条寻血猎犬相助——它是跟我们从帕克巷一路到林格马夫人家的。长话短说，我们闯进了那座宅子，雷恩小姐重新回到了拉文斯珀勋爵的护佑之下。可是您那位西尔瓦并非省油的灯，他设法把我麻醉了，把我拖到花园里。对他来说倒霉的是，那条狗正在附近逡巡；它认得我，也看出我处境危急，便朝西尔瓦猛扑过去，结果您这位朋友如今性命垂危，眼看是活不成了。听了我这番话，我想您会明白，有必要立即随我们一道去一趟卡农格林。”
 
 ===Original===
 During this recital the Countess made no sign. She listened with a calmness and unconcern which moved Walter to anger. After all, whatever Silva’s faults might have been, his devotion to his mistress left nothing to be desired. The Countess sat thoughtfully for a few moments before she replied.
@@ -7024,11 +7163,13 @@ Silva’s face lighted up as his eyes fell upon his mistress. He pointed to the 
 
 ===Chinese===
 “出了什么事，我一清二楚，”伯爵夫人说，“不，请千万别焦心。你可不能试探气力。若强行劳神，你永远好不了。”
+
 ===Original===
 A melancholy smile came over Silva’s face. The expression of his eyes told as plainly as possible that he had no delusions on the score of his recovery. Then he went through the motion of writing with an imaginary pencil upon an invisible paper. Countess Flavio turned impulsively to the nurse.
 
 ===Chinese===
-一丝凄凉的笑意掠过西尔瓦的脸。他的眼神再明白不过地表明，对于自己能否痊愈，他不抱任何幻想。随后，他做出写字的动作，仿佛用一支想象的铅笔，写在一张看不见的纸上。弗拉维奥伯爵夫人（Countess Flavio）情不自禁地转向护士。
+
+一丝凄凉的笑意掠过西尔瓦的脸。他的眼神再明白不过地表明，对于自己能否痊愈，他不抱任何幻想。随后，他做出写字的动作，仿佛用一支想象的铅笔，写在一张看不见的纸上。弗拉维奥伯爵夫人情不自禁地转向护士。
 
 ===Original===
 “Is it quite safe?” she asked. “I don’t think the poor fellow will rest till he makes me understand; and you see, being Italian myself, anything he may write﻿—”
@@ -7064,7 +7205,8 @@ Silva nodded feebly. Evidently he was fast lapsing into unconsciousness again. B
 “The diary is locked up in a little desk in your bedroom,” the Countess went on. “I am to find it and give it to Mr. Walter Lance to read. My good Silva, this is most extraordinary! What possible interest could Mr. Lance take in that diary? Are you quite sure that I have not made a mistake?”
 
 ===Chinese===
-“那本日记锁在你卧室里的一只小书桌里，”伯爵夫人接着说，“要我找到它，交给沃尔特·兰斯（Walter Lance）先生过目。我的好西尔瓦，这可太不寻常了！兰斯先生对那本日记能有什么相干？你敢肯定我没有弄错？”
+
+“那本日记锁在你卧室里的一只小书桌里，”伯爵夫人接着说，“要我找到它，交给沃尔特·兰斯先生过目。我的好西尔瓦，这可太不寻常了！兰斯先生对那本日记能有什么相干？你敢肯定我没有弄错？”
 
 ===Original===
 Again Silva opened his eyes and nodded almost vigorously.
@@ -7150,13 +7292,15 @@ Vera rose as if to go, but Ravenspur stretched out a hand and detained her. Ther
 “Yes, where the man is concerned,” the Countess said coldly. “Let us hope in this case the same remark will apply to the woman﻿—that is, if you are prepared to admit that I *am* a woman.”
 
 ===Chinese===
-“是啊，轮到男人的时候总有两面，”伯爵夫人冷冷地说，“但愿这件事上，这话对女人也同样适用——也就是说，只要您肯承认我*确实*是个女人。”
+
+“是啊，轮到男人的时候总有两面，”伯爵夫人冷冷地说，“但愿这件事上，这话对女人也同样适用——也就是说，只要您肯承认我确实是个女人。”
 
 ===Original===
 Ravenspur murmured something in reply. It seemed to him only right that mother and daughter should be alone. And, besides, he wanted to think the situation over. He had formed his own opinion of the Countess. He had implicitly believed all that his late friend Flavio had told him about his wife. He had anticipated something quite different to this. The woman was cold and self-contained and haughty, and yet Ravenspur could see nothing in her face to which he could take exception. Flavio had spoken of her as a fiend, a creature who had no title to the name of woman. His pictures had been glowing and full of colour. And now, before a word had been spoken, Ravenspur began to have his doubts. And how like the Countess was to Mrs. Delahay. As Ravenspur paced up and down the lawn, he began to see a little light in dark places. He was still turning the matter over in his mind when Walter and Venables came out of the house.
 
 ===Chinese===
-拉文斯珀低声含糊地应了一句。在他看来，母女俩正该单独待在一起。再说，他也想把这局面好好掂量掂量。他对伯爵夫人自有自己的一套看法。他已故的朋友弗拉维奥生前对他讲过自己妻子的种种，他向来是深信不疑的。他原本料想的完全是另一副光景。这女人冷漠、矜持、傲慢，然而拉文斯珀在她脸上竟找不出一丝可供指摘之处。弗拉维奥说起她来，简直是个恶魔，一个压根儿不配冠以「女人」之名的东西。他的那番描绘浓墨重彩、有声有色。而如今，还没等对方开口说上一句话，拉文斯珀心里已开始犯起嘀咕。再者，这位伯爵夫人同德拉海夫人长得多像啊。拉文斯珀在草坪上来回踱着步子，开始从一片黑暗中窥见些许微光。他还在心里翻来覆去琢磨这件事，沃尔特和维纳布斯就从屋里走了出来。
+
+拉文斯珀低声含糊地应了一句。在他看来，母女俩正该单独待在一起。再说，他也想把这局面好好掂量掂量。他对伯爵夫人自有自己的一套看法。他已故的朋友弗拉维奥生前对他讲过自己妻子的种种，他向来是深信不疑的。他原本料想的完全是另一副光景。这女人冷漠、矜持、傲慢，然而拉文斯珀在她脸上竟找不出一丝可供指摘之处。弗拉维奥说起她来，简直是个恶魔，一个压根儿不配冠以“女人”之名的东西。他的那番描绘浓墨重彩、有声有色。而如今，还没等对方开口说上一句话，拉文斯珀心里已开始犯起嘀咕。再者，这位伯爵夫人同德拉海夫人长得多像啊。拉文斯珀在草坪上来回踱着步子，开始从一片黑暗中窥见些许微光。他还在心里翻来覆去琢磨这件事，沃尔特和维纳布斯就从屋里走了出来。
 
 ===Original===
 “Where are you going now?” Ravenspur asked. “What is that thing that you have in your hand?”
@@ -7392,7 +7536,8 @@ The newcomer growled something incoherent. Then there was a chink of money steal
 “The game isn’t worth playing,” he muttered. “Fancy, twenty quid for a job like that, and the chance of hanging into the bargain. I wish I had never gone there, John. I wish I had never met you that night, when you told me all about the house in Fitzjohn Square. I wake up in the night in a bath of cold sweat when I think of it. Fancy going into what you take to be an empty house, and finding a dead body staring up in your face from the floor! Yes, I *took* his watch and chain all right, but I don’t know where I got the pluck from. Took the risk of being strung up for it, bli’me! And me ready to get married, and the date fixed and all! Lord, if I could only see my way to get clear of it all! Twenty quid against a man’s life! You go and try it yourself, and see what it’s like, my ancient pal. When I recollect as it was you as told me of the broken catch on the studio window, I could bash your face in, I could. I can’t forget it. I have tried drink, but that is no use. You can stave it off for an hour or two, and then it comes back worse than ever. And all for the sake of twenty quid!”
 
 ===Chinese===
-“这买卖根本犯不上做，”他咕哝道，“想想吧，那样一桩活计才二十镑，还外带搭上绞架的风险。我真巴望自己压根儿没去过那儿，约翰。真巴望那天晚上压根儿没碰上你，没听你把菲茨约翰广场那宅子的事说了个底儿掉。如今夜里一想起来，我就惊醒，出了一身透骨的冷汗。想想吧——走进一处你只当是空宅子的地方，却见地板上一具死尸瞪着眼直望你的脸！不错，他的怀表和表链我*确实*拿了，可我不知道自己哪来的这份胆量。冒的是给吊死的险哪，老天爷！而我呢，眼看就要成亲，日子都定下了！主啊，要是能看得清一条把这桩事整个甩脱的路该多好！二十镑抵一条人命！你自己去干一遭试试，看看是什么滋味，我的老伙计。一想起当初就是你说起画室窗户上那只坏了的插销，我恨不得把你的脸捣个稀烂，真的能下得去手。我忘不掉啊。我试过拿酒去浇，可那不顶事。能顶得一两个钟头，过后它卷土重来，比先前更凶。而这一切，就为了二十镑！”
+
+“这买卖根本犯不上做，”他咕哝道，“想想吧，那样一桩活计才二十镑，还外带搭上绞架的风险。我真巴望自己压根儿没去过那儿，约翰。真巴望那天晚上压根儿没碰上你，没听你把菲茨约翰广场那宅子的事说了个底儿掉。如今夜里一想起来，我就惊醒，出了一身透骨的冷汗。想想吧——走进一处你只当是空宅子的地方，却见地板上一具死尸瞪着眼直望你的脸！不错，他的怀表和表链我确实拿了，可我不知道自己哪来的这份胆量。冒的是给吊死的险哪，老天爷！而我呢，眼看就要成亲，日子都定下了！主啊，要是能看得清一条把这桩事整个甩脱的路该多好！二十镑抵一条人命！你自己去干一遭试试，看看是什么滋味，我的老伙计。一想起当初就是你说起画室窗户上那只坏了的插销，我恨不得把你的脸捣个稀烂，真的能下得去手。我忘不掉啊。我试过拿酒去浇，可那不顶事。能顶得一两个钟头，过后它卷土重来，比先前更凶。而这一切，就为了二十镑！”
 
 ===Original===
 Stevens made no reply. He sat there quivering from head to foot, sick with suspense and anxiety, wondering in his mind when Dallas was going to strike. At any other time the ghastly colour of his face would have attracted the attention of his companion, but the other man was occupied with his own thoughts. He was staring moodily into the fireplace.
@@ -7496,7 +7641,8 @@ The assurance seemed to be sufficient, for Cooney asked no further questions. No
 Dallas shrugged his shoulders indifferently. Truth to tell he was both annoyed and disappointed. He had looked forward with every assurance to laying his hand on the actual culprit in the person of Cooney. As it was now, the whole thing looked like beginning all over again. A suspicion of the real truth was dawning on his mind. “It was like this,” Cooney said, in a harsh, strained voice. “I have been pretty short of a job for some time, and I promised to pay for a lot of furniture I bought for my house by a given time. I had the stuff on the hire-purchase system, and I knew precious well what would happen if I did not keep the instalments up. I had only a day or two to spare, and I was getting pretty anxious. That same evening I met Stevens in a public house. I hadn’t seen him for some time, and, naturally enough, I asked him what he had been doing. Then he told me that on behalf of a party, whose name he didn’t mention, he had been shadowing a certain house in Fitzjohn Square. I wasn’t particularly interested until he let out that he could tell me a good deal about the houses there, and how some of them would be easy work for the likes of a chap such as me, for instance. Then I asks a few questions, and hears all about Mr. Delahay’s studio. Thinks I to myself, here’s a bit of luck for you, Jim Cooney. I had all the information I wanted. The next night I goes round and has a look at the studio. The thing was as easy as eating your dinner. I waited till it got pretty late, and then I got into the house from the back. When I did get there, I was rather alarmed to see a light in the studio. I crept along to the door, and looked in. You can imagine my surprise when I saw a gentleman painting there. When I looked at him again I had no difficulty in recognising Lord Ravenspur.
 
 ===Chinese===
-达拉斯漠然地耸了耸肩。说实在的，他又是恼火又是失望。他原本满有把握地指望，能在库尼（Cooney）这个正主儿身上把真凶捉拿归案。可如今这情形，整桩案子看样子又得从头再来一遍。一点关于真相底细的猜疑，正在他心头渐渐亮起来。“事情是这样的，”库尼开口说，嗓音沙哑发紧，“我这阵子一直挺缺活儿干，我给我那屋子置办了一大批家具，还答应限期把钱付清。那批货我是走的分期付款赊购路子，要是分期的钱续不上，会有什么下场，我心里门儿清。我满打满算只剩一两天的工夫，正急得不行。就在当天晚上，我在一家酒馆里碰上了史蒂文斯。我有些日子没见着他了，自然免不了问问他近来干的什么营生。他这才告诉我，他替一位没提姓名的主顾，一直在菲茨约翰广场盯一幢房子的梢。我起初不甚在意，直到他漏了口风，说那一带的宅子他能告诉我不少门道，还说其中几处，比方说，对我这号人是现成的轻省活儿。于是我多问了几句，就把德拉海先生那间画室的底细听了个遍。我心里暗想：吉姆·库尼，这回可是你的好运道。我要的情报全有了。第二天夜里，我便绕过去把那画室瞧了个遍。这事儿容易得跟吃顿饭似的。我一直等到夜深，才从后头进了宅子。到了那儿，一见画室里亮着灯，我还真有点发毛。我蹑手蹑脚挨到门边，朝里张望。你们想也想得到，我瞧见一位先生正在里头作画，那份吃惊劲儿就别提了。再定睛一看，我毫不费事就认出了拉文斯珀勋爵。
+
+达拉斯漠然地耸了耸肩。说实在的，他又是恼火又是失望。他原本满有把握地指望，能在库尼这个正主儿身上把真凶捉拿归案。可如今这情形，整桩案子看样子又得从头再来一遍。一点关于真相底细的猜疑，正在他心头渐渐亮起来。“事情是这样的，”库尼开口说，嗓音沙哑发紧，“我这阵子一直挺缺活儿干，我给我那屋子置办了一大批家具，还答应限期把钱付清。那批货我是走的分期付款赊购路子，要是分期的钱续不上，会有什么下场，我心里门儿清。我满打满算只剩一两天的工夫，正急得不行。就在当天晚上，我在一家酒馆里碰上了史蒂文斯。我有些日子没见着他了，自然免不了问问他近来干的什么营生。他这才告诉我，他替一位没提姓名的主顾，一直在菲茨约翰广场盯一幢房子的梢。我起初不甚在意，直到他漏了口风，说那一带的宅子他能告诉我不少门道，还说其中几处，比方说，对我这号人是现成的轻省活儿。于是我多问了几句，就把德拉海先生那间画室的底细听了个遍。我心里暗想：吉姆·库尼，这回可是你的好运道。我要的情报全有了。第二天夜里，我便绕过去把那画室瞧了个遍。这事儿容易得跟吃顿饭似的。我一直等到夜深，才从后头进了宅子。到了那儿，一见画室里亮着灯，我还真有点发毛。我蹑手蹑脚挨到门边，朝里张望。你们想也想得到，我瞧见一位先生正在里头作画，那份吃惊劲儿就别提了。再定睛一看，我毫不费事就认出了拉文斯珀勋爵。
 
 ===Original===
 “What he was doing there, I don’t know. But seeing it wasn’t his own house, I reckoned he wasn’t likely to stay long, so I just sat down to wait patiently for such a time as I could have the place to myself. It wasn’t more than an hour before I heard the door open, and two other people came in. They were a lady and a gentleman, but who the lady was I don’t know from Adam. The gentleman, as you will guess, was Mr. Delahay himself. I suppose the lady was really Mrs. Delahay, too; I mean, the woman who is suspected of the murder. But I am getting a bit away from the point. I had hardly time to hide myself behind a recess with a curtain in front of it before the newcomers came into the hall and began to talk. They were conversing more or less in whispers, so that I could not follow very well, but I could see that they were annoyed to find Lord Ravenspur there, and they were casting about for some means of getting rid of him. Presently the lady said something about the light and the cable, and the gentleman seemed to fall in with her suggestion. Anyway, I saw him take a knife from his pocket, and go down into the basement. A moment later the whole place was plunged in darkness﻿—”
@@ -7533,6 +7679,7 @@ A cab was called, and Dallas drove off in the direction of Bow Street with his p
 
 ===Chinese===
 马车叫来了，达拉斯带着在押的人犯，朝弓街（Bow Street）方向驶去。临行前他只停了片刻，同兰斯和维纳布斯交谈了几句。
+
 ===Original===
 “There is no reason why Mrs. Delahay should not know this just yet?” Walter asked. “You may be sure that she feels her position keenly. Would there be any objection to getting her to accompany us as far as Cannon Green tonight? You will understand why.”
 
@@ -7555,7 +7702,8 @@ Mrs. Delahay received her visitors in a dull, apathetic way, which had never le
 “I believe those tears saved my reason,” she said. “I have not been able to cry. I have not been able to feel the last few days. The death of my husband was bad enough. The knowledge that I was suspected of his murder was worse, but the feeling that my own sister possibly had a hand in the tragedy was worse than all the rest. There are one or two matters to be explained yet, but the great truth is growing plain, and I feel like a living being once more. Oh, yes; I will come down to Cannon Green with you; I am looking forward to it with something like pleasure. I know that when I have seen my sister everything will be cleared up.”
 
 ===Chinese===
-“我相信，正是那些眼泪救了我的神志，”她说，“我一直哭不出来。这几天来，我连感觉都丧失了。丈夫的死已经够惨。知道自己被疑心是杀害他的凶手，更糟；可一想到我亲妹妹说不定也插手了这场惨剧，那比其余一切都更难熬。还有一两桩事有待解释，可大的真相正日渐分明，我又觉得自己是个活人了。哦，是的；我跟你们去卡农格林；我甚至带着几分欢喜盼着这一趟。我知道，等见过妹妹，一切都会水落石出。”
+
+“我相信，正是那些眼泪救了我的神志，”她说，“我一直哭不出来。这几天来，我连感觉都丧失了。丈夫的死已经够惨。知道自己被疑心是杀害他的凶手，更糟；可一想到我亲姐姐说不定也插手了这场惨剧，那比其余一切都更难熬。还有一两桩事有待解释，可大的真相正日渐分明，我又觉得自己是个活人了。哦，是的；我跟你们去卡农格林；我甚至带着几分欢喜盼着这一趟。我知道，等见过姐姐，一切都会水落石出。”
 
 ===Original===
 It was a different woman who came down from her room half an hour later, ready for the journey. She looked sad and pathetic enough in her deep mourning. The trouble still brooded in her eyes, but the look of stony despair was no longer there. They came at length to the house on the common. The windows were lighted up, the hall looked comfortable and cheery.
@@ -7573,7 +7721,8 @@ In the drawing-room were the Countess Flavio and Vera. They rose as Mrs. Delaha
 “I have brought your sister,” Walter explained briefly. “She has much to say to you. Perhaps I had better leave you alone.”
 
 ===Chinese===
-“我把您妹妹带来了，”沃尔特简短地说明道，“她有许多话要对您说。或许我最好还是让你们单独待着。
+
+“我把您妹妹带来了，”沃尔特简短地说明道，“她有许多话要对您说。或许我最好还是让你们单独待着。”
 
 ## XLV Count Flavio’s Diary / 第四十五章 弗拉维奥伯爵日记
 
@@ -7605,7 +7754,8 @@ Lord Ravenspur turned over the leaves of the manuscript, more or less languidly.
 “I am not going to contest the point,” he said. “Beyond question, this is my unfortunate friend’s handwriting; though the letters are quite plain, the writing could not be easily forged. Indeed, to forge such an amount as that would be the work of half a lifetime. But what do you want me to do?”
 
 ===Chinese===
-“这一点我不打算争辩，”他说。“毫无疑问，这是我那位不幸的朋友的笔迹；虽说那些字母写得一清二楚，这手笔迹却不是轻易伪造得来的。说真的，要伪造出这么一大本，非得搭上半辈子的工夫不可。不过，您要我做什么呢？”
+
+“这一点我不打算争辩，”他说。“毫无疑问，这是我那位不幸的朋友的笔迹；虽说那些字母写得一清二楚，这手笔迹却不是轻易伪造得来的。说真的，要伪造出这么一大本，非得搭上半辈子的工夫不可。不过，你要我做什么呢？”
 
 ===Original===
 Walter signified that he would like his uncle to read the whole of the volume, but Lord Ravenspur shook his head.
@@ -7617,7 +7767,8 @@ Walter signified that he would like his uncle to read the whole of the volume, b
 “I am afraid I cannot,” he said. “I can speak Italian fairly enough, as you know, but that is merely colloquial, and I had never time really to master the language. But, seeing that you spent three years of your life there, don’t you think that you had better read it out to me. I suppose it is interesting?”
 
 ===Chinese===
-“恐怕我读不了，”他说。“您知道，我的意大利语讲得还算可以，但那只是口头上的话，我一直抽不出工夫真正精通这门语言。不过，您既然在意大利生活过三年，不觉得还是由您念给我听更好吗？我想，这东西一定很有意思吧？”
+
+“恐怕我读不了，”他说。“你知道，我的意大利语讲得还算可以，但那只是口头上的话，我一直抽不出工夫真正精通这门语言。不过，你既然在意大利生活过三年，不觉得还是由你念给我听更好吗？我想，这东西一定很有意思吧？”
 
 ===Original===
 “I never read anything that fascinated me more,” Walter said. “Mind you, this is the secret diary of Count Flavio. He had no idea that anybody would ever read it. I have gone through the volume from start to finish, and I am forced to the conclusion that your friend was the poisonous scoundrel that Silva declares him to be. I tell you, if this book was published, it would cause a great sensation from one end of Europe to the other. It is the work of a brilliant man with a fine style and an imaginative mind﻿—the history of an attempt to deprive a woman of her will, and of her reason. For the three years during which the Count and Countess Flavio lived together the woman’s life was one long, incessant torture. Mind you, there was no actual violence, but the tortures were exquisite and cruel all the same. And here we have them in the Count’s own words. It is absolutely necessary that you should listen to some extracts from this amazing work.”
@@ -7683,7 +7834,8 @@ Walter stopped for a moment, his voice was full of loathing and disgust. An hone
 “No, no,” Ravenspur cried, as he rose to his feet. “I have heard enough and more than enough. Flavio must have been a madman; and yet I regarded him as one of the best and noblest of men. I never dreamt he had an enemy. I never knew anybody say a word against him. And to think that a man of the world like myself should be deceived in this way! Everything is now growing wonderfully clear before my eyes, Walter. I can even understand why the Countess left her daughter behind her. Fancy suffering all that trouble and humiliation to find, later on, that the child you had done so much for was likely to turn out as her father had done! In the last ten minutes you have proved that I was wrong, and the Countess was right; and yet it seemed to me that I was justified in my actions. I don’t know what I am going to do. I don’t know what steps I can take to convince that unhappy woman that I acted for the best. At any rate, I must make a beginning before I go to bed tonight.”
 
 ===Chinese===
-“不必了，不必了，”拉文斯珀起身喊道。“我听得够多，多得不能再多了。弗拉维奥准是个疯子；可我竟把他看作最善良、最高贵的人之一。我做梦也不曾想到他会有仇家。我从未听人讲过他一句坏话。想想吧，像我这样久历世事的人，竟会被骗到这个地步！如今一切都在我眼前豁然清朗起来，沃尔特。我甚至能明白，伯爵夫人当年为什么把女儿留在身后了。想想吧，她受了那么多苦、那么多屈辱，到头来却发现，自己倾尽心血疼爱的孩子，眼看竟要走上她父亲那条老路！方才十分钟里，您已证明是我错了，伯爵夫人对了；可我当初还只道自己行事理直气壮呢。我不知道该怎么办。我不知道还能用什么法子，让那位不幸的夫人相信，我当年那样做全是出于好意。无论如何，今夜上床之前，我总得先开个头。”
+
+“不必了，不必了，”拉文斯珀起身喊道。“我听得够多，多得不能再多了。弗拉维奥准是个疯子；可我竟把他看作最善良、最高贵的人之一。我做梦也不曾想到他会有仇家。我从未听人讲过他一句坏话。想想吧，像我这样久历世事的人，竟会被骗到这个地步！如今一切都在我眼前豁然清朗起来，沃尔特。我甚至能明白，伯爵夫人当年为什么把女儿留在身后了。想想吧，她受了那么多苦、那么多屈辱，到头来却发现，自己倾尽心血疼爱的孩子，眼看竟要走上她父亲那条老路！方才十分钟里，你已证明是我错了，伯爵夫人对了；可我当初还只道自己行事理直气壮呢。我不知道该怎么办。我不知道还能用什么法子，让那位不幸的夫人相信，我当年那样做全是出于好意。无论如何，今夜上床之前，我总得先开个头。”
 
 ===Original===
 Ravenspur took up the volume and went down the stairs. In the drawing-room, the Countess, Mrs. Delahay, and Vera were still seated, talking earnestly together. Ravenspur crossed the room to the Countess’s side and held out the book.
@@ -7779,7 +7931,8 @@ Silva nodded quite coolly. There was an upward heave of his shoulders that was v
 “I understand,” the Countess resumed. “It was a misunderstanding. You had traced Lord Ravenspur to the studio. You were going to kill him there. Only Mr. Delahay and myself interrupted you. You were probably hiding somewhere outside, waiting for your opportunity, when we arrived. You did not see us, you were not aware of anything till the lights were out. I may make errors in details, but in the main I am quite correct. No, don’t try and talk﻿—a nod is sufficient. When Mr. Delahay returned to the studio, after Lord Ravenspur was driven away, and after I had gone, you were in the studio. You mistook Mr. Delahay for Lord Ravenspur, and killed him with a glass Corsican dagger. You did not know till you saw the papers the next day that you had made a mistake?”
 
 ===Chinese===
-“我明白了，”伯爵夫人接着说。“那是一场误会。您把拉文斯珀勋爵一路追到了那间画室。您本打算就在那里结果他的性命。偏偏德拉海先生和我搅了您的事。我们到的时候，您多半正藏在外头什么地方，静候您的时机。您没有看见我们，直到灯火熄灭，您才察觉出一点动静。细节上我或许有出入，但大体上我是不差的。不，别勉强开口——点一点头就够了。拉文斯珀勋爵被赶走、我也走了之后，德拉海先生回到画室里来，那时您正在画室之中。您把德拉海先生错认成了拉文斯珀勋爵，用一把科西嘉玻璃匕首结果了他。直到第二天看见报纸，您才知道自己弄错了人？”
+
+“我明白了，”伯爵夫人接着说。“那是一场误会。你把拉文斯珀勋爵一路追到了那间画室。你本打算就在那里结果他的性命。偏偏德拉海先生和我搅了你的事。我们到的时候，你多半正藏在外头什么地方，静候你的时机。你没有看见我们，直到灯火熄灭，你才察觉出一点动静。细节上我或许有出入，但大体上我是不差的。不，别勉强开口——点一点头就够了。拉文斯珀勋爵被赶走、我也走了之后，德拉海先生回到画室里来，那时你正在画室之中。你把德拉海先生错认成了拉文斯珀勋爵，用一把科西嘉玻璃匕首结果了他。直到第二天看见报纸，你才知道自己弄错了人？”
 
 ===Original===
 Silva nodded again. He did not appear to feel the least remorse, but his hungry eyes testified how he regretted that he had so signally failed. The old wild spirit was still there, even the approach of death could not quench it. Ravenspur turned away, filled with disgust and sadness.
@@ -7811,7 +7964,8 @@ Silva affixed a straggling signature to the confession. Then he turned over on h
 The hard, cold face had softened slightly. It seemed to Ravenspur that there was something akin to a smile in Countess Flavio’s eyes when once more they were alone in the drawing-room together.
 
 ===Chinese===
-那张冷硬的面孔微微柔和了下来。客厅里又只剩他们两人独处时，拉文斯珀（Ravenspur）觉得，弗拉维奥伯爵夫人（Countess Flavio）的眼中隐隐透出几分近乎微笑的神情。
+
+那张冷硬的面孔微微柔和了下来。客厅里又只剩他们两人独处时，拉文斯珀觉得，弗拉维奥伯爵夫人的眼中隐隐透出几分近乎微笑的神情。
 
 ===Original===
 “Let us try and forget that dreadful scene,” she said, “as I will try and forget what a hard, misunderstood life mine has been.”
@@ -7823,13 +7977,15 @@ The hard, cold face had softened slightly. It seemed to Ravenspur that there was
 “It must have been terrible,” Ravenspur exclaimed; “and yet there was not a man in Europe for whom I had a higher regard than I had for your husband. To me he was the soul of honour. I always found him generous and liberal-minded. I have seen him do the most spontaneous acts of kindness to strangers. It seemed hard to think that he was wholly bad.”
 
 ===Chinese===
-“那一定可怕极了，”拉文斯珀感叹道，“可是在整个欧洲，再没有一个人，比我更敬重您的丈夫。在我眼里，他就是信义的化身。我一向觉得他慷慨大度、胸怀开阔。我曾亲眼见他向素不相识的人随口行善。要说这个人坏到了骨子里，实在叫人难以相信。”
+
+“那一定可怕极了，”拉文斯珀感叹道，“可是在整个欧洲，再没有一个人，比我更敬重您的丈夫。在我眼里，他就是信义的化身。我一向觉得他慷慨大度、胸怀开阔。我曾亲眼见他向素不相识的人发自内心地行善。要说这个人坏到了骨子里，实在叫人难以相信。”
 
 ===Original===
 “He was an enigma,” the Countess replied. “In his brain lay a curious vein of madness, which vented itself upon me. No one else suffered, and, indeed, no one knew that I suffered, with the solitary exception of that poor lost soul who is lying at death’s door upstairs. When I fled from my father’s house, knowing that I had cut myself off entirely from my own flesh and blood, Silva followed me. From the first he began to see how I was suffering. From the first he began to entertain a malignant hatred of my husband.”
 
 ===Chinese===
-“他是个谜，”伯爵夫人答道，“他的脑子里潜着一条古怪的疯癫之脉，全数发泄到了我的身上。旁人谁也没有受苦，事实上，谁也不知道我在受苦——唯一的例外，就是那个躺在楼上、命悬一线的可怜的迷途之人。当年我逃出父亲的宅子，明知自己已同骨肉至亲彻底断绝，是西尔瓦（Silva）跟了我去。从一开始，他就看出我在怎样受苦；从一开始，他就对我的丈夫怀上了一种恶毒的仇恨。”
+
+“他是个谜，”伯爵夫人答道，“他的脑子里潜着一条古怪的疯癫之脉，全数发泄到了我的身上。旁人谁也没有受苦，事实上，谁也不知道我在受苦——唯一的例外，就是那个躺在楼上、命悬一线的可怜的迷途之人。当年我逃出父亲的宅子，明知自己已同骨肉至亲彻底断绝，是西尔瓦跟了我去。从一开始，他就看出我在怎样受苦；从一开始，他就对我的丈夫怀上了一种恶毒的仇恨。”
 
 ===Original===
 “And finally poisoned him,” Ravenspur suggested.
@@ -7841,30 +7997,36 @@ The hard, cold face had softened slightly. It seemed to Ravenspur that there was
 “Ah, there you are wrong,” the Countess exclaimed. “With all the earnestness in my power I want to impress upon you that my husband poisoned himself. As you have been informed, for generations there had been a feud between the Descartis and my husband’s family. After my marriage it would have been an easy matter for my father to summon some of his retainers, and command them to avenge the honour and dignity of the family. My father chose not to do it. He was satisfied with the solemn assurance that only one child of his remained. The summons was sent out by Silva. He did not tell me. I did not know in the least what he was doing till afterwards. But the sign went forth, and my husband received his warning. There was no escape for him, and he knew it. That is why he took his own life. No doubt in doing so he was actuated by some extraordinary motive, for, with all his faults, he was no coward; but even from beyond the grave he persecuted me. His body was found in circumstances that pointed to me as the murderess. Oh, you may start and shrink, but what I tell you is absolutely true. The whole thing was planned, with diabolical ingenuity, by the Count on the night of his death. Had it not been for Silva I should have gone down to my grave execrated by all who knew me.”
 
 ===Chinese===
-“啊，这一点您可想错了，”伯爵夫人叫道，“我要竭尽全部的诚恳，让您牢牢记住：我的丈夫是自尽的。您已经听说过了，德斯卡蒂家族（Descarti）同我丈夫的家族之间，仇怨已经结了好几代人。我婚后，我父亲本可以轻而易举地召来几名仆从，命他们为家族的荣誉与尊严复仇。我父亲却不愿这么做。他得了那个郑重的保证——他名下的孩子只剩一个——便心满意足了。那封索命的信，是西尔瓦发出去的。他没有告诉我。他在做什么，我事前丝毫不知，直到事后才明白。可那记号发了出去，我丈夫接到了他的警告。他无路可逃，这一点他自己也清楚。所以他才结束了自己的性命。他这样做，无疑是受了某种异乎寻常的动机驱使，因为尽管有种种毛病，他绝不是个懦夫；可他即便进了坟墓，也还不肯放过我。他的尸体被发现时，种种情形都指向我，把我指成了杀人的凶手。哦，您尽可以惊跳退缩，可我告诉您的句句属实。这整个圈套，是伯爵在他丧命的那天夜里，以魔鬼般的奸巧布置好的。若不是西尔瓦，我只怕要背着所有熟识之人的咒骂，含冤下葬了。”
+
+“啊，这一点您可想错了，”伯爵夫人叫道，“我要竭尽全部的诚恳，让您牢牢记住：我的丈夫是自尽的。您已经听说过了，德斯卡蒂家族同我丈夫的家族之间，仇怨已经结了好几代人。我婚后，我父亲本可以轻而易举地召来几名仆从，命他们为家族的荣誉与尊严复仇。我父亲却不愿这么做。他得了那个郑重的保证——他名下的孩子只剩一个——便心满意足了。那封索命的信，是西尔瓦发出去的。他没有告诉我。他在做什么，我事前丝毫不知，直到事后才明白。可那记号发了出去，我丈夫接到了他的警告。他无路可逃，这一点他自己也清楚。所以他才结束了自己的性命。他这样做，无疑是受了某种异乎寻常的动机驱使，因为尽管有种种毛病，他绝不是个懦夫；可他即便进了坟墓，也还不肯放过我。他的尸体被发现时，种种情形都指向我，把我指成了杀人的凶手。哦，您尽可以惊跳退缩，可我告诉您的句句属实。这整个圈套，是伯爵在他丧命的那天夜里，以魔鬼般的奸巧布置好的。若不是西尔瓦，我只怕要背着所有熟识之人的咒骂，含冤下葬了。”
 
 ===Original===
 “But you were not there,” Ravenspur expostulated. “It was proved that you were in Florence at the time.”
 
 ===Chinese===
-“可您当时并不在场，”拉文斯珀抗辩道，“已经证明，出事的时候您人在佛罗伦萨（Florence）。”
+
+“可您当时并不在场，”拉文斯珀抗辩道，“已经证明，出事的时候您人在佛罗伦萨。”
 
 ===Original===
 “That was where Silva’s cunning and ingenuity came in. During the few hours that preceded and followed that tragic event I saw nobody. I was utterly worn out and prostrated. I could not drag myself from my bed. But nobody saw me, for I had given strict orders that I was not to be disturbed. I did not know then that my sister was alive. In fact, I had got into such a state that I had no interest in anything. At that time my sister Maria was taking a holiday in Florence, and Silva was aware of the fact. When I ask you to notice the extraordinary likeness between us, you will have no trouble in guessing what happened. Silva was in a position to bring over scores of people from Florence, who swore that I was in that town at the time of the tragedy. It was a bold thing to do, and nobody guessed, nobody doubted the sincerity of the witnesses, and thus my life was saved.”
 
 ===Chinese===
-“这正是西尔瓦的狡黠与机敏派上用场的地方。那桩惨事发生前后那几个小时里，我没有见过任何人。我精疲力竭，整个人都垮了，连床都爬不起来。但也没有人见到过我，因为我早已严令不许任何人打扰。那时我还不知道我妹妹尚在人世。事实上，我当时已经心力交瘁，对什么事都提不起兴致。那时候，我妹妹玛丽亚（Maria）正在佛罗伦萨度假，西尔瓦知道这件事。我请您留意我们姊妹俩那惊人的相像，您就不难猜出后来发生了什么。西尔瓦有本事从佛罗伦萨找来几十号人，让他们起誓作证，说惨案发生的时候，我就在那座城里。这实在是一步大胆的棋，没有一个人猜破，没有一个人怀疑证人们的诚意，就这样，我这条命保住了。”
+
+“这正是西尔瓦的狡黠与机敏派上用场的地方。那桩惨事发生前后那几个小时里，我没有见过任何人。我精疲力竭，整个人都垮了，连床都爬不起来。但也没有人见到过我，因为我早已严令不许任何人打扰。那时我还不知道我妹妹尚在人世。事实上，我当时已经心力交瘁，对什么事都提不起兴致。那时候，我妹妹玛丽亚正在佛罗伦萨度假，西尔瓦知道这件事。我请您留意我们姊妹俩那惊人的相像，您就不难猜出后来发生了什么。西尔瓦有本事从佛罗伦萨找来几十号人，让他们起誓作证，说惨案发生的时候，我就在那座城里。这实在是一步大胆的棋，没有一个人猜破，没有一个人怀疑证人们的诚意，就这样，我这条命保住了。”
+
 ===Original===
 “It is a most extraordinary story,” Ravenspur murmured. “But, really, there is no reason for you to justify yourself any further. We know that you are absolutely innocent of any sort of crime. I know now what kind of a life Flavio led you. Had I been aware at the time I should never have interfered. And yet Flavio managed to convey to me the impression that you were the last woman in the world who ought to have the custody of a child. I committed an illegal act at the earnest request of my old friend. I ran a great risk, but it seemed to me that I was justified in what I did.”
 
 ===Chinese===
-“这真是个离奇至极的故事，”拉文斯珀喃喃道，“不过，说实在的，您不必再为自己辩白了。我们知道，任何一样罪名您都绝对没有沾过。我如今才知道，弗拉维奥（Flavio）让您过的是怎样一种日子。当初我若知情，断然不会插手干预。可是弗拉维奥偏偏让我认定，天底下的女人里，最不该抚养孩子的就是您。我应老友的恳切请求，做下了一桩违法的事。我冒了极大的风险，可我当时觉得，自己这样做是理直气壮的。”
+
+“这真是个离奇至极的故事，”拉文斯珀喃喃道，“不过，说实在的，您不必再为自己辩白了。我们知道，任何一样罪名您都绝对没有沾过。我如今才知道，弗拉维奥让您过的是怎样一种日子。当初我若知情，断然不会插手干预。可是弗拉维奥偏偏让我认定，天底下的女人里，最不该抚养孩子的就是您。我应老友的恳切请求，做下了一桩违法的事。我冒了极大的风险，可我当时觉得，自己这样做是理直气壮的。”
 
 ===Original===
 “I see you are now,” the Countess said thoughtfully. “For many, many years no doubt you have rejoiced in the fact that you saved Vera from a life of misery and unhappiness. You never expected to see or hear from me again. You looked upon the child as your own. And now, to a certain extent, I must justify myself. I stand in your eyes as a deeply wronged and injured woman, and yet you might say to yourself that as a mother I have been lacking in my duties. I tell you for a long time after the death of my husband my mind trembled on the borderline between reason and insanity. I was afraid to see my child. I was fearful lest I should find in her some trace of her father; and, if I had done so, I believe that I should have taken her life. But, gradually, as the years went on and I grew older, a longing to see my child came over me that amounted almost to a passion. I left my retreat in the mountains, and came into the world again. It was at this time that I met Silva once more, and for three years he was looking for my child. I need not tell you, Lord Ravenspur, how he got on the track.”
 
 ===Chinese===
-“看来您如今是明白了，”伯爵夫人若有所思地说，“毫无疑问，这么许多年来，您一直引以为慰，想着自己把薇拉（Vera）从苦难不幸的生活里救了出来。您从未指望再见到我，或再得到我的音信。您把这孩子当成自己的一般看待。而如今，轮到我在某种程度上为自己辩白了。在您眼里，我是一个蒙受奇冤、深受伤害的女人，可您心里也许会想，身为母亲，我却不曾尽到母亲的本分。我告诉您，我丈夫死后很长一段时间里，我的心智一直在理智与疯狂的边缘上颤抖。我不敢见我的孩子。我生怕在她身上看出她父亲的痕迹；倘若真看出来了，我相信，我会亲手要了她的命。可是，随着岁月一年年过去，我年纪渐长，想见孩子的渴望渐渐涌上心头，几乎成了一种炽烈的痴念。我离开了山中的隐居之地，重新回到了人世。正是在那个时候，我再次遇见了西尔瓦，此后三年，他一直在寻访我的孩子。他是怎样寻到线索的，拉文斯珀勋爵，就不必我多说了。”
+
+“看来您如今是明白了，”伯爵夫人若有所思地说，“毫无疑问，这么许多年来，您一直引以为慰，想着自己把薇拉从苦难不幸的生活里救了出来。您从未指望再见到我，或再得到我的音信。您把这孩子当成自己的一般看待。而如今，轮到我在某种程度上为自己辩白了。在您眼里，我是一个蒙受奇冤、深受伤害的女人，可您心里也许会想，身为母亲，我却不曾尽到母亲的本分。我告诉您，我丈夫死后很长一段时间里，我的心智一直在理智与疯狂的边缘上颤抖。我不敢见我的孩子。我生怕在她身上看出她父亲的痕迹；倘若真看出来了，我相信，我会亲手要了她的命。可是，随着岁月一年年过去，我年纪渐长，想见孩子的渴望渐渐涌上心头，几乎成了一种炽烈的痴念。我离开了山中的隐居之地，重新回到了人世。正是在那个时候，我再次遇见了西尔瓦，此后三年，他一直在寻访我的孩子。他是怎样寻到线索的，拉文斯珀勋爵，就不必我多说了。”
 
 ===Original===
 Lord Ravenspur shivered and nodded in reply.
@@ -7876,7 +8038,8 @@ Lord Ravenspur shivered and nodded in reply.
 “I would have prevented that if I could,” the Countess went on quickly. “I wanted no violence. But I knew that Silva would go his own way. I knew that nobody could check his fanaticism. In his eyes you were marked down for slaughter. You had violated the dignity and honour of the family, and therefore you must be removed. Let me be quite candid﻿—I think I hated you almost as much as Silva did. You had robbed me of my child at the instigation of my cruel husband. Not unnaturally, I regarded you as being little or no better than Count Flavio. All the same, as I said before, I wanted no violence. That was one of the reasons why I did not come to your house and claim my child. I felt sure that you would defy me, and place Vera somewhere beyond my reach.”
 
 ===Chinese===
-“这事若由我做主，我原是要阻止的，”伯爵夫人急忙接着说，“我不想要流血。可我知道，西尔瓦自有他的一套做法。我知道，谁也遏止不住他的狂热。在他眼里，您早已被记名在册，是注定要杀的人。您亵渎了家族的尊严与荣誉，所以就必须除掉。容我把话说得坦白些——我想，我对您的恨，几乎不下于西尔瓦。您是在我那狠毒丈夫的唆使之下，夺走了我的孩子。顺理成章地，我把您看得同弗拉维奥伯爵（Count Flavio）几乎是一路货。话虽如此，正如我方才所说，我不想要流血。这也是我始终没有登您的门去认领孩子的缘故之一。我料定您会拒不从我，还会把薇拉藏到我够不着的地方去。”
+
+“这事若由我做主，我原是要阻止的，”伯爵夫人急忙接着说，“我不想要流血。可我知道，西尔瓦自有他的一套做法。我知道，谁也遏止不住他的狂热。在他眼里，您早已被记名在册，是注定要杀的人。您亵渎了家族的尊严与荣誉，所以就必须除掉。容我把话说得坦白些——我想，我对您的恨，几乎不下于西尔瓦。您是在我那狠毒丈夫的唆使之下，夺走了我的孩子。顺理成章地，我把您看得同弗拉维奥伯爵几乎是一路货。话虽如此，正如我方才所说，我不想要流血。这也是我始终没有登您的门去认领孩子的缘故之一。我料定您会拒不从我，还会把薇拉藏到我够不着的地方去。”
 
 ===Original===
 “Most undoubtedly I should,” Ravenspur said candidly. “You see, I did not know then that you were capable﻿—”
@@ -7894,18 +8057,22 @@ Lord Ravenspur shivered and nodded in reply.
 “One moment,” Vera cried eagerly. “Was your servant, Silva, in Park Lane disguised as a blind organ-grinder?”
 
 ===Chinese===
-“等一等，”薇拉急切地喊道，“您那位仆人西尔瓦，是不是化装成一个盲眼的手摇风琴师，在帕克巷（Park Lane）待过？”
+
+“等一等，”薇拉急切地喊道，“您那位仆人西尔瓦，是不是化装成一个盲眼的手摇风琴师，在帕克巷待过？”
+
 ===Original===
 “I understand so,” the Countess went on. “At any rate, Silva managed things, in his usual able manner. He contrived to get Vera away from Lady Ringmar’s party, and bring here down her. I daresay you will think that this was all very melodramatic and unnecessary, but, as I pointed out to you before, I wanted no violence. I thought when Silva’s plan was successful that I should be able to persuade him to forego the rest of his vengeance. I thought that once I had my daughter back in my own hands, I could take her out of the country and get Silva to accompany me. Then you, Lord Ravenspur, would have been safe. But in certain matters Silva is quite as insane as my husband was. It was in vain that I appealed to him. He had made his vow, and he was going to carry it out. It is only fitting that he should have brought so just a punishment upon his own shoulders.”
 
 ===Chinese===
-“我是这么听说的，”伯爵夫人接着说，“总之，西尔瓦以他一贯的干练手腕，把事情料理妥了。他设法把薇拉从林格马夫人（Lady Ringmar）的聚会上带走，把她带到了这里。我敢说，您会觉得这一切未免太像情节剧、全无必要，可正如我先前对您说过的，我不想要流血。我原以为，等西尔瓦的计划成功之后，我就能劝他放弃余下的复仇。我原以为，一旦我的女儿重新回到我自己手中，我便可以带她离开这个国家，并让西尔瓦随行陪伴。那样一来，拉文斯珀勋爵，您就平安无事了。可是在某些事情上，西尔瓦的疯狂丝毫不亚于我的丈夫。我怎样恳求都是徒劳。他已立下誓言，就一定要履行到底。如今他把这样一场罪有应得的惩罚扛到了自己肩上，也算是恰得其所。”
+
+“我是这么听说的，”伯爵夫人接着说，“总之，西尔瓦以他一贯的干练手腕，把事情料理妥了。他设法把薇拉从林格马夫人的聚会上带走，把她带到了这里。我敢说，您会觉得这一切未免太像情节剧、全无必要，可正如我先前对您说过的，我不想要流血。我原以为，等西尔瓦的计划成功之后，我就能劝他放弃余下的复仇。我原以为，一旦我的女儿重新回到我自己手中，我便可以带她离开这个国家，并让西尔瓦随行陪伴。那样一来，拉文斯珀勋爵，您就平安无事了。可是在某些事情上，西尔瓦的疯狂丝毫不亚于我的丈夫。我怎样恳求都是徒劳。他已立下誓言，就一定要履行到底。如今他把这样一场罪有应得的惩罚扛到了自己肩上，也算是恰得其所。”
 
 ===Original===
 “And yet there is something magnificent in a vengeance like his,” Ravenspur said, thoughtfully. “Now that everything is cleared up, how simple it seems. There is only one thing that puzzles me, and that is your connection with my unfortunate friend Louis Delahay. It seems a remarkable thing that both you sisters should have known Delahay. How did it come about?”
 
 ===Chinese===
-“然而，像他这样的复仇，自有一种壮烈的气概，”拉文斯珀若有所思地说，“如今一切都水落石出，事情看上去又是多么简单。只有一件事还让我困惑，那就是您同我不幸的朋友路易斯·德拉海（Louis Delahay）的渊源。你们姊妹俩竟然都认识德拉海，这实在是桩奇事。这是怎么一回事呢？”
+
+“然而，像他这样的复仇，自有一种壮烈的气概，”拉文斯珀若有所思地说，“如今一切都水落石出，事情看上去又是多么简单。只有一件事还让我困惑，那就是您同我不幸的朋友路易斯·德拉海的渊源。你们姊妹俩竟然都认识德拉海，这实在是桩奇事。这是怎么一回事呢？”
 
 ===Original===
 “That I have just been explaining at some length,” the Countess said. “But for your benefit I will go over the ground again.”
@@ -7917,19 +8084,22 @@ Lord Ravenspur shivered and nodded in reply.
 Ravenspur listened with the greatest interest to the story which the Countess had to tell. She told him vividly enough of the eventful night when she had made up her mind to leave her husband’s roof, and how her life had been saved at a critical moment by a total stranger, who turned out to be Louis Delahay﻿—the same Delahay who, years afterwards, met Maria Descarti and made her his wife. She told the story of the jewels, and how the time had come when she needed them, to turn into money to aid her in her search for Vera. Then she went on to speak of her meeting with Delahay.
 
 ===Chinese===
-拉文斯珀怀着莫大的兴致，听伯爵夫人讲述这段往事。她绘声绘色地讲起那个多事的夜晚——她打定主意要离开丈夫的家门，又在危急关头被一个素昧平生的陌生人救了性命，而那人后来证明正是路易斯·德拉海——也正是这位德拉海，多年之后遇见玛丽亚·德斯卡蒂（Maria Descarti），娶她为妻。她讲了那些珠宝的故事，讲到后来时候到了，她需要把它们变卖成钱，好资助她寻访薇拉。接着，她又说起自己同德拉海的会面。
+
+拉文斯珀怀着莫大的兴致，听伯爵夫人讲述这段往事。她绘声绘色地讲起那个多事的夜晚——她打定主意要离开丈夫的家门，又在危急关头被一个素昧平生的陌生人救了性命，而那人后来证明正是路易斯·德拉海——也正是这位德拉海，多年之后遇见玛丽亚·德斯卡蒂，娶她为妻。她讲了那些珠宝的故事，讲到后来时候到了，她需要把它们变卖成钱，好资助她寻访薇拉。接着，她又说起自己同德拉海的会面。
 
 ===Original===
 “One moment,” Ravenspur said. “When Louis married you, Mrs. Delahay, did he not notice your extraordinary likeness to the Countess, whom he had befriended so many years ago?”
 
 ===Chinese===
-“且慢，”拉文斯珀说，“路易斯娶您的时候，德拉海夫人（Mrs. Delahay），他难道没有注意到，您同他许多年前曾倾力相助的那位伯爵夫人，竟有这般惊人的相像吗？”
+
+“且慢，”拉文斯珀说，“路易斯娶您的时候，德拉海夫人，他难道没有注意到，您同他许多年前曾倾力相助的那位伯爵夫人，竟有这般惊人的相像吗？”
 
 ===Original===
 “He couldn’t,” the Countess exclaimed. “Not only was our interview in the dark, but I was wearing a veil. Oh, you may say it was an extraordinary thing to trust my valuables to a perfect stranger, but more amazing things happen every day, and I was beside myself with grief and terror and despair at the time. At any rate, I did it, and I got my jewels back again. I can tell you, if you like, the story of that strange interview. I can describe how I went down to the studio with Mr. Delahay, and how we saw you there. But we are wasting time and it is getting late. There is only one thing to regret now, and that is the death of my sister’s husband; but it has always been useless for a Descarti to expect anything like happiness in this world. Never was one of our family yet, who was not born to misery and despair. Still, one can now look forward to a more pleasant time. I am quite sure, after what has happened, that you will not try to stand between Vera and myself any longer, Lord Ravenspur. I can only thank you from the bottom of my heart for what you have done.”
 
 ===Chinese===
-“他不可能注意到，”伯爵夫人叫道，“我们那一次会面不仅是在黑暗里，我脸上还蒙着面纱。哦，您尽可以说，把我的贵重物件托付给一个全然陌生的人，实在是桩离奇事，可天下每天还有更惊人的事情发生呢，何况我那时已经被悲伤、恐惧和绝望逼得神志失常了。不管怎么说，我那样做了，也把我的珠宝拿了回来。您若愿意，我可以把那次奇特会面的经过讲给您听。我可以细讲，我是怎样同德拉海先生（Mr. Delahay）一道下楼到画室去的，我们又是怎样在那里看见您的。可是咱们在白白耽误工夫，天也越来越晚了。如今只有一件事可悲，那就是我妹夫的死；不过，德斯卡蒂家的人在这世上原就指望不到什么幸福。我们家的人，没有一个不是生来就注定受苦绝望的。话虽如此，往后的日子总算可以盼着好过一些了。经过这番变故，我深信您再不会横在薇拉和我中间了，拉文斯珀勋爵。对于您所做的一切，我只能打心底里感谢您。”
+
+“他不可能注意到，”伯爵夫人叫道，“我们那一次会面不仅是在黑暗里，我脸上还蒙着面纱。哦，您尽可以说，把我的贵重物件托付给一个全然陌生的人，实在是桩离奇事，可天下每天还有更惊人的事情发生呢，何况我那时已经被悲伤、恐惧和绝望逼得神志失常了。不管怎么说，我那样做了，也把我的珠宝拿了回来。您若愿意，我可以把那次奇特会面的经过讲给您听。我可以细讲，我是怎样同德拉海先生一道下楼到画室去的，我们又是怎样在那里看见您的。可是咱们在白白耽误工夫，天也越来越晚了。如今只有一件事可悲，那就是我妹夫的死；不过，德斯卡蒂家的人在这世上原就指望不到什么幸福。我们家的人，没有一个不是生来就注定受苦绝望的。话虽如此，往后的日子总算可以盼着好过一些了。经过这番变故，我深信您再不会横在薇拉和我中间了，拉文斯珀勋爵。对于您所做的一切，我只能打心底里感谢您。”
 
 ===Original===
 “Vera has been very dear to me,” Lord Ravenspur said, with some emotion. “I daresay we shall be able to explain matters satisfactorily, so that people will not be in a position to talk. And now, as it is getting so very late﻿—”
@@ -7943,7 +8113,8 @@ Ravenspur listened with the greatest interest to the story which the Countess ha
 It was well into the following afternoon when the trained nurse came quietly down the stairs, and announced to Lord Ravenspur that her task was finished. Silva had died in his sleep. The troubled spirit was at rest, the tardy confession had been made, and Lord Ravenspur had no longer any occasion to fear the vengeance that had followed him so long. There would have to be an inquest, of course﻿—as there was. But there was nothing much here to arouse public curiosity. A servant at the house on the common had been severely mauled by a savage dog prowling about, and he had succumbed to the shock. The newspapers had a few paragraphs, but in a day or two the incident was forgotten, nor was there any occasion to worry the owner of the house, seeing that the place had been taken by Silva in the proper name of his mistress. The servants had seen nothing either, so that scandal was entirely checked. It would, perhaps, be a difficult matter later on to explain the unexpected reappearance of Vera’s mother, but it seemed to Ravenspur that he could see a way to solve that problem. And after the lapse of eighteen years, nobody would identify the Countess Flavio with the Italian scandal that had been a sensation in Europe back in the ’eighties. Ravenspur and the Countess were good enough friends now, and Mrs. Delahay was beginning to recover her health and strength again. Already the Fitzjohn Square murder had ceased to occupy public attention now that the tragedy had been solved, and there was no chance of the culprit being brought before an earthly tribunal. As to Cooney, he got off quite as lightly as he deserved. And there are always new sensations to follow the old.
 
 ===Chinese===
-到第二天下午过了大半的时候，那位受过专业训练的护士才悄然走下楼来，向拉文斯珀勋爵禀报：她的任务完成了。西尔瓦在睡梦中死去。那颗烦乱不安的灵魂得到了安息，迟来的忏悔也已经做完，拉文斯珀勋爵再也不必惧怕那场尾随了他如此之久的复仇了。验尸庭自然是免不了要开的——事实上也开了。不过这桩事里头，实在没有什么能激起公众好奇的东西。公地上那座宅子里的一名仆人，被一条四处游荡的恶狗咬得遍体鳞伤，终因伤重不治。报纸上登了寥寥几段文字，可不过一两天，这桩事故便被人忘了个干净；房主那边也全然不必去惊动，因为那宅子本是西尔瓦以他女主人本人的真实姓名正经租下的。宅里的仆人们也什么都没有见着，流言蜚语就这样被彻底堵死了。往后要想解释薇拉的母亲为何出人意料地重现于世，或许会是桩难事，不过在拉文斯珀看来，他已能看出一条解决这个难题的路子。况且事隔十八年，再没有人会把弗拉维奥伯爵夫人，同那桩在八十年代曾轰动整个欧洲的意大利丑闻联系到一处了。拉文斯珀和伯爵夫人如今已是要好的朋友，德拉海夫人的身体和气力也开始渐渐恢复了。菲茨约翰广场谋杀案既已真相大白，便不再占据公众的心思，凶手也断无可能再被押上人间的法庭受审。至于库尼（Cooney），他得到的发落甚轻，倒也恰如其分。反正旧的轰动过后，总还有新的轰动接踵而来。
+
+到第二天下午过了大半的时候，那位受过专业训练的护士才悄然走下楼来，向拉文斯珀勋爵禀报：她的任务完成了。西尔瓦在睡梦中死去。那颗烦乱不安的灵魂得到了安息，迟来的忏悔也已经做完，拉文斯珀勋爵再也不必惧怕那场尾随了他如此之久的复仇了。验尸庭自然是免不了要开的——事实上也开了。不过这桩事里头，实在没有什么能激起公众好奇的东西。公地上那座宅子里的一名仆人，被一条四处游荡的恶狗咬得遍体鳞伤，终因伤重不治。报纸上登了寥寥几段文字，可不过一两天，这桩事故便被人忘了个干净；房主那边也全然不必去惊动，因为那宅子本是西尔瓦以他女主人本人的真实姓名正经租下的。宅里的仆人们也什么都没有见着，流言蜚语就这样被彻底堵死了。往后要想解释薇拉的母亲为何出人意料地重现于世，或许会是桩难事，不过在拉文斯珀看来，他已能看出一条解决这个难题的路子。况且事隔十八年，再没有人会把弗拉维奥伯爵夫人，同那桩在八十年代曾轰动整个欧洲的意大利丑闻联系到一处了。拉文斯珀和伯爵夫人如今已是要好的朋友，德拉海夫人的身体和气力也开始渐渐恢复了。菲茨约翰广场谋杀案既已真相大白，便不再占据公众的心思，凶手也断无可能再被押上人间的法庭受审。至于库尼，他得到的发落甚轻，倒也恰如其分。反正旧的轰动过后，总还有新的轰动接踵而来。
 
 ===Original===
 “I think, on the whole, you had better remain here for the present,” Ravenspur suggested. “You have the house on your hands for two months, and, really, it is a very pleasant place. Everybody is out of town for the present, and very few of my friends will be back in London again before the autumn. This will give us time to invent some plausible story to account for your reappearance. I don’t like that kind of thing as a rule, but is is quite essential in this case.”
@@ -8057,9 +8228,8 @@ Walter kissed the sweet, serious lips.
 “It shall be as you say, sweetheart. And now let us go back, and tell the others all about it.”
 
 ===Chinese===
-“一切就依你，亲爱的。现在咱们回去吧，把这一切原原本本讲给大家听。”
 
----
+“一切就依你，亲爱的。现在咱们回去吧，把这一切原原本本讲给大家听。”
 
 ===Original===
 “There is only one thing that remains,” Walter said, as he and Lord Ravenspur walked up and down after dinner, with their cigars. “That photo, uncle. The one that you were so worried about, in the studio on the night when Sir James was attacked by Silva in mistake for you. Where did it come from, and why did it agitate you so?”

@@ -178,7 +178,7 @@ Foss’s face showed that he was at last coming to a matter of real difficulty.
 
 She indicated the shattered showcase and the litter of glass on the floor.
 ===Chinese===
-“‘*所谓*的盗窃案，’琼失声道。‘这种事都只算所谓的，那在您看来，什么样才算真正的盗窃？’”
+“*所谓*的盗窃案，”琼失声道。“这种事都只算所谓的，那在您看来，什么样才算真正的盗窃？”
 
 她指了指砸碎的展柜和满地狼藉的玻璃碴。
 
@@ -242,7 +242,7 @@ Foss was obviously relieved by the Chief Constable’s comprehension.
 ===Chinese===
 “我前思后想，”他继续说道，话音里自我辩解的意味淡了些，“依我看，最稳妥的路子便是莫惹睡狗——至少由它睡下去，等它自己醒了、咬了人再说。我拿定主意，这事只字不提，除非当真出了什么事。”
 
-“极有分寸，”克林顿爵士表赞同。
+“极有分寸，”克林顿爵士表示赞同。
 
 ===Original===
 “Then came tonight,” Foss resumed. “Their plan went through. I don’t know what success they had﻿—the house is full of all sorts of rumours. But I heard that the Chief Constable was on the spot and was taking up the case himself; and as soon as I heard that, I felt I ought to tell what I knew. So I hunted you out, so as to avoid your taking any steps before you knew just how the land lay. It’s only a practical joke and not a crime at all. I don’t know anything about your English laws, and I was afraid you might be taking some steps, doing something or other that would make it impossible to stop short of the whole affair coming out in public. I’m sure the family wouldn’t like that.”
@@ -662,7 +662,7 @@ Foxy flushed at the word “thief” but a glance at the face of the Chief Const
 ===Chinese===
 “还有，你把手伸进柜子之后，只摸到了三枚徽章？”
 
-“就那些。我是照着上排六枚去摸的；一摸统共只有三枚，自然吃了一惊。这一点我确凿无疑。”
+“就那些。我是照着六枚中的上排去摸的；一摸统共只有三枚，自然吃了一惊。这一点我确凿无疑。”
 
 “这么说，今晚在柜前，你显然是第二个贼了？”克林顿爵士下了断语。
 

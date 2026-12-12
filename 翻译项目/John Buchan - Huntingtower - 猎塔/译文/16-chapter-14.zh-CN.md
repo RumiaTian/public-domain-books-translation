@@ -3,7 +3,8 @@
 The military historian must often make shift to write of battles with slender data, but he can pad out his deficiencies by learned parallels. If his were the talented pen describing this, the latest action fought on British soil against a foreign foe, he would no doubt be crippled by the absence of written orders and war diaries. But how eloquently he would discant on the resemblance between Dougal and Gouraud﻿—how the plan of leaving the enemy to waste his strength upon a deserted position was that which on the 15th of July, 1918, the French general had used with decisive effect in Champagne! But Dougal had never heard of Gouraud, and I cannot claim that, like the Happy Warrior, he
 
 ===Chinese===
-军事史家常常不得不凭着单薄的史料去写战事，好在还能搬出渊博的战例类比，把自家的窘处填塞起来。倘若执笔记述这一战——英伦本土上对外国来犯之敌打响的最近一战——的是他那支生花妙笔，他势必因缺少成文的命令和战地日志而缚手缚脚。但他定会何等雄辩地铺陈杜加尔与古罗（Gouraud）的相似之处——任凭敌人把力气虚耗在一座空阵地上，此一方略，正是那位法国将军在香巴尼（Champagne）以决定性之效施展过的——1918，7月15日！可惜杜加尔从未听说过古罗，而我也不能夸口说，他像那快乐的战士（the Happy Warrior）一样
+
+军事史家常常不得不凭着单薄的史料去写战事，好在还能搬出渊博的战例类比，把自家的窘处填塞起来。倘若执笔记述这一战——英伦本土上对外国来犯之敌打响的最近一战——的是他那支生花妙笔，他势必因缺少成文的命令和战地日志而缚手缚脚。但他定会何等雄辩地铺陈杜加尔与古罗（Gouraud）的相似之处——任凭敌人把力气虚耗在一座空阵地上，此一方略，正是那位法国将军在香巴尼（Champagne）以决定性之效施展过的——1918年7月15日！可惜杜加尔从未听说过古罗，而我也不能夸口说，他像那快乐的战士（the Happy Warrior）一样
 
 ===Original===
 “through the heat of conflict kept the law
@@ -142,7 +143,8 @@ Arrived at the foot of the verandah wall there remained the problem of the escal
 Saskia ascended first, and had no difficulty in pulling herself over the parapet. Then came the guns and ammunition, and then the one-armed Sime, who turned out to be an athlete. But it was no easy matter getting up the last three. Sir Archie anathematised his frailties. “Nice old crock to go tiger-shootin’ with,” he told the Princess. “But set me to something where my confounded leg don’t get in the way, and I’m still pretty useful!” Dougal, mopping his brow with the rag he called his handkerchief, observed sourly that he objected to going scouting with a herd of elephants.
 
 ===Chinese===
-萨斯基亚第一个上，翻过墙垛毫不费力。接着吊上枪支弹药，然后是独臂的西姆——此人居然是员运动健将。可最后那三位上来得就费了劲了。阿奇爵士把自己这副不中用的躯壳痛骂了一通。“带上这么个老病号去猎老虎，真是没得挑了，”他对公主说。“可只要派我干点那该死的腿不碍事的差事，我还是相当顶用的！”杜加尔用那块被他唤作手帕的破布抹着脑门，没好气地说，他反对领着一象群出去侦察。
+
+萨斯基亚第一个上，翻过墙垛毫不费力。接着吊上枪支弹药，然后是独臂的西姆——此人居然是员运动健将。可最后那三位上来得就费了劲了。阿奇爵士把自己这副不中用的躯壳痛骂了一通。“带上这么个老病号去猎老虎，真是没得挑了，”他对公主说。“可只要派我干点那该死的腿不碍事的差事，我还是相当顶用的！”杜加尔用那块被他唤作手帕的破布抹着脑门，没好气地说，他反对领着一群大象出去侦察。
 
 ===Original===
 Once indoors his spirits rose. The party from the Mains had brought several electric torches and the one lamp was presently found and lit. “We can’t count on the polis,” Dougal announced, “and when the foreigners is finished wi’ the Tower they’ll come on here. If no’, we must make them. What is it the sodgers call it? Forcin’ a battle? Now see here! There’s the two roads into this place, the back door and the verandy, leavin’ out the front door which is chained and lockit. They’ll try those two roads first and we must get them well barricaded in time. But mind, if there’s a good few o’ them, it’ll be an easy job to batter in the front door or the windies, so we maun be ready for that.”
@@ -850,7 +852,8 @@ So intent was the gaze of the others on him, that they did not see a second figu
 When Mr. John Heritage raised his eyes he saw the Princess with a very pale face in the arms of a tall man whom he had never seen before. If he was surprised at the sight, he did not show it. “Nasty little bomb that. Time fuse. I remember we struck the brand first in July ’18.”
 
 ===Chinese===
-约翰·赫里蒂奇先生抬起眼来，看见公主脸色惨白，偎在一个他从未见过的高个子男人怀里。这一幕纵然令他诧异，他也没有露出来。“那颗小炸弹够损的。定时引信。记得咱们头一回撞上这牌子货，还在’18——7月里。”
+
+约翰·赫里蒂奇先生抬起眼来，看见公主脸色惨白，偎在一个他从未见过的高个子男人怀里。这一幕纵然令他诧异，他也没有露出来。“那颗小炸弹够损的。定时引信。记得咱们头一回撞上这牌子货，还在1918年7月里。”
 
 ===Original===
 “Are they rounded up?” Sir Archie asked.

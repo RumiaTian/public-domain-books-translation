@@ -8,11 +8,12 @@ But he did not know what train Roger might be taking, and he was determined not 
 The bookseller and his pursuer both boarded the eight o'clock train at the Pennsylvania Station, but in very different moods. To Roger, this expedition was a frolic, pure and simple. He had been tied down to the bookshop so long that a day's excursion seemed too good to be true. He bought two cigars—an unusual luxury—and let the morning paper lie unheeded in his lap as the train drummed over the Hackensack marshes. He felt a good deal of pride in having been summoned to appraise the Oldham library. Mr. Oldham was a very distinguished collector, a wealthy Philadelphia merchant whose choice Johnson, Lamb, Keats, and Blake items were the envy of connoisseurs all over the world. Roger knew very well that there were many better-known dealers who would have jumped at the chance to examine the collection and pocket the appraiser's fee. The word that Roger had had by long distance telephone was that Mr. Oldham had decided to sell his collection, and before putting it to auction desired the advices of an expert as to the prices his items should command in the present state of the market. And as Roger was not particularly conversant with current events in the world of rare books and manuscripts, he spent most of the trip in turning over some annotated catalogues of recent sales which Mr. Chapman had lent him. "This invitation," he said to himself, "confirms what I have always said, that the artist, in any line of work, will eventually be recognized above the mere tradesman. Somehow or other Mr. Oldham has heard that I am not only a seller of old books but a lover of them. He prefers to have me go over his treasures with him, rather than one of those who peddle these things like so much tallow."
 
 ===Chinese===
-一个年轻男子，若非对迷人的少女怀有无比真挚的敬意，断不会以纯粹的意志力和潜意识里时钟的滴答声，强迫自己在第二天早晨六点钟醒来。因为这个年轻人对待睡眠是极其认真的，带着一种原始的热情。睡眠对他而言几乎是一种宗教仪式。正如一位小诗人所说，他"把睡觉当成了事业"。
 
-但他不知道罗杰（Roger Mifflin）会坐哪趟车，他决心不把他跟丢了。六点一刻，他已经在密尔沃基小饭馆（Milwaukee Lunch）坐下了——这家店永远不打烊，招牌上写着"从现在到审判日全天营业。女士专座"——面前放着一杯咖啡和一份咸牛肉土豆泥。因为不习惯早起而弥漫着的那种温柔的忧郁中，他深情地想着蒂塔尼亚（Titania Chapman），那么近又那么远。他有充裕的时间纵情遐想，因为直到七点十分罗杰才出现，匆匆赶往地铁。奥布里（Aubrey Gilbert）在后面不近不远地跟着，小心翼翼不被发现。
+一个年轻男子，若非对迷人的少女怀有无比真挚的敬意，断不会以纯粹的意志力和潜意识里时钟的滴答声，强迫自己在第二天早晨六点钟醒来。因为这个年轻人对待睡眠是极其认真的，带着一种原始的热情。睡眠对他而言几乎是一种宗教仪式。正如一位小诗人所说，他“把睡觉当成了事业”。
 
-书商和他的跟踪者都在宾夕法尼亚车站（Pennsylvania Station）登上了八点钟的火车，但两人的心情截然不同。对罗杰来说，这趟出行纯粹就是一次愉快的郊游。他被书店拴得太久了，一天的远游简直好得不像真的。他买了两支雪茄——这可是难得的奢侈——火车在哈肯萨克（Hackensack）沼泽地上轰隆隆地行驶时，晨报搁在腿上，他看都懒得看。受邀去估价奥尔德姆（Oldham）的藏书，他感到相当自豪。奥尔德姆先生是一位非常杰出的收藏家，费城富商，他收藏的约翰逊（Johnson）、兰姆（Lamb）、济慈（Keats）和布莱克（Blake）精品让全世界的鉴赏家都艳羡不已。罗杰很清楚，许多更有名气的书商巴不得有机会检视这批藏书、把估价酬劳收入囊中。罗杰从长途电话里得知，奥尔德姆先生决定出售藏书，在送拍之前想请一位专家就当前市场行情估价。罗杰对珍稀书籍和手稿领域的时事并不特别在行，大半个旅途都在翻阅查普曼先生（Mr. Chapman）借给他的几本近期拍卖注释目录。"这次邀请，"他自言自语，"证实了我一直说的话——无论哪一行，真正的艺术家最终总会得到认可，胜过那些纯粹的商贩。奥尔德姆先生不知怎的听说我不光是个卖旧书的，还是个爱书人。他宁愿让我帮他鉴赏珍藏，也不找那些把书籍当猪油一样兜售的家伙。"
+但他不知道罗杰（Roger Mifflin）会坐哪趟车，他决心不把他跟丢了。六点一刻，他已经在密尔沃基小饭馆（Milwaukee Lunch）坐下了——这家店永远不打烊，招牌上写着“从现在到审判日全天营业。女士专座”——面前放着一杯咖啡和一份咸牛肉土豆泥。因为不习惯早起而弥漫着的那种温柔的忧郁中，他深情地想着蒂塔尼亚（Titania Chapman），那么近又那么远。他有充裕的时间纵情遐想，因为直到七点十分罗杰才出现，匆匆赶往地铁。奥布里（Aubrey Gilbert）在后面不近不远地跟着，小心翼翼不被发现。
+
+书商和他的跟踪者都在宾夕法尼亚车站（Pennsylvania Station）登上了八点钟的火车，但两人的心情截然不同。对罗杰来说，这趟出行纯粹就是一次愉快的郊游。他被书店拴得太久了，一天的远游简直好得不像真的。他买了两支雪茄——这可是难得的奢侈——火车在哈肯萨克（Hackensack）沼泽地上轰隆隆地行驶时，晨报搁在腿上，他看都懒得看。受邀去估价奥尔德姆（Oldham）的藏书，他感到相当自豪。奥尔德姆先生是一位非常杰出的收藏家，费城富商，他收藏的约翰逊（Johnson）、兰姆（Lamb）、济慈（Keats）和布莱克（Blake）精品让全世界的鉴赏家都艳羡不已。罗杰很清楚，许多更有名气的书商巴不得有机会检视这批藏书、把估价酬劳收入囊中。罗杰从长途电话里得知，奥尔德姆先生决定出售藏书，在送拍之前想请一位专家就当前市场行情估价。罗杰对珍稀书籍和手稿领域的时事并不特别在行，大半个旅途都在翻阅查普曼先生（Mr. Chapman）借给他的几本近期拍卖注释目录。“这次邀请，”他自言自语，“证实了我一直说的话——无论哪一行，真正的艺术家最终总会得到认可，胜过那些纯粹的商贩。奥尔德姆先生不知怎的听说我不光是个卖旧书的，还是个爱书人。他宁愿让我帮他鉴赏珍藏，也不找那些把书籍当猪油一样兜售的家伙。”
 
 ===Original===
 Aubrey's humour was far removed from that of the happy bookseller. In the first place, Roger was sitting in the smoker, and as Aubrey feared to enter the same car for fear of being observed, he had to do without his pipe. He took the foremost seat in the second coach, and peering occasionally through the glass doors he could see the bald poll of his quarry wreathed with exhalements of cheap havana. Secondly, he had hoped to see Weintraub on the same train, but though he had tarried at the train-gate until the last moment, the German had not appeared. He had concluded from Weintraub's words the night before that druggist and bookseller were bound on a joint errand. Apparently he was mistaken. He bit his nails, glowered at the flying landscape, and revolved many grievous fancies in his prickling bosom. Among other discontents was the knowledge that he did not have enough money with him to pay his fare back to New York, and he would either have to borrow from someone in Philadelphia or wire to his office for funds. He had not anticipated, when setting out upon this series of adventures, that it would prove so costly.
@@ -48,23 +49,24 @@ The young lady returned from the private office looking a little perplexed.
 "Did you have an appointment with Mr. Oldham?" she said. "He doesn't seem to recall it."
 
 ===Chinese===
+
 与此同时，罗杰怀着贵客驾临般的愉悦心情，走进了奥尔德姆先生豪华的办公室套间。一位年轻女郎——衬衫式上衣薄得有点过于透明，不过长相倒还秀丽——问他有什么事。
 
-"我要见奥尔德姆先生。"
+“我要见奥尔德姆先生。”
 
-"请问贵姓？"
+“请问贵姓？”
 
-"米夫林——布鲁克林的米夫林先生。"
+“米夫林——布鲁克林的米夫林先生。”
 
-"您有预约吗？"
+“您有预约吗？”
 
-"有。"
+“有。”
 
-罗杰带着愉快的期待坐了下来。他注意到办公室里红木家具的光泽、饮水罐碧绿闪亮的玻璃，以及年轻女士们安静而高效的工作状态。"费城姑娘真漂亮，"他自言自语，"不过她们谁也比不上蒂塔尼亚小姐。"
+罗杰带着愉快的期待坐了下来。他注意到办公室里红木家具的光泽、饮水罐碧绿闪亮的玻璃，以及年轻女士们安静而高效的工作状态。“费城姑娘真漂亮，”他自言自语，“不过她们谁也比不上蒂塔尼亚小姐。”
 
 那位年轻女士从私人办公室出来，神情有些困惑。
 
-"您和奥尔德姆先生有预约吗？"她说，"他好像不记得了。"
+“您和奥尔德姆先生有预约吗？”她说，“他好像不记得了。”
 
 ===Original===
 "Why, certainly," said Roger. "It was arranged by telephone on Saturday afternoon. Mr. Oldham's secretary called me up."
@@ -98,35 +100,36 @@ Roger was aghast.
 "Why," he exclaimed, "your secretary called me up on Saturday and said you particularly wanted me to come over this morning, to examine your books with you. I've made the trip from Brooklyn for that purpose."
 
 ===Chinese===
-"哎呀，当然有，"罗杰说，"是周六下午电话里安排的。奥尔德姆先生的秘书打给我的。"
 
-"您的名字我拼对了吗？"她问道，给他看一张纸条，上面写着*米夫林先生*。
+“哎呀，当然有，”罗杰说，“是周六下午电话里安排的。奥尔德姆先生的秘书打给我的。”
 
-"两个f，"罗杰说，"罗杰·米夫林（Roger Mifflin），书商。"
+“您的名字我拼对了吗？”她问道，给他看一张纸条，上面写着*米夫林先生*。
+
+“两个f，”罗杰说，“罗杰·米夫林（Roger Mifflin），书商。”
 
 姑娘退了出去，过了一会儿又回来了。
 
-"奥尔德姆先生很忙，"她说，"但他可以见您一会儿。"
+“奥尔德姆先生很忙，”她说，“但他可以见您一会儿。”
 
 罗杰被领进了私人办公室，那是一间宽敞通风的房间，四面墙上都是书架。奥尔德姆先生是个瘦高个子，灰白短发，一双黑眼睛炯炯有神，从书桌后面彬彬有礼地站了起来。
 
-"您好，先生，"他说，"抱歉，我忘了我们的预约。"
+“您好，先生，”他说，“抱歉，我忘了我们的预约。”
 
-"他一定非常健忘，"罗杰心想，"约好卖掉价值五十万的收藏，结果全忘了。"
+“他一定非常健忘，”罗杰心想，“约好卖掉价值五十万的收藏，结果全忘了。”
 
-"我是应您的邀请来的，"他说，"关于出售藏书的事。"
+“我是应您的邀请来的，”他说，“关于出售藏书的事。”
 
 奥尔德姆先生看着他，罗杰觉得那目光相当专注。
 
-"您想买吗？"他说。
+“您想买吗？”他说。
 
-"买？"罗杰有点不耐烦地说，"不，不是的。我是来帮您估价的。您的秘书周六给我打的电话。"
+“买？”罗杰有点不耐烦地说，“不，不是的。我是来帮您估价的。您的秘书周六给我打的电话。”
 
-"亲爱的先生，"对方回答，"一定是搞错了。我没有出售藏书的打算。我从未给您发过任何消息。"
+“亲爱的先生，”对方回答，“一定是搞错了。我没有出售藏书的打算。我从未给您发过任何消息。”
 
 罗杰大吃一惊。
 
-"怎么搞的，"他叫道，"您的秘书周六打电话给我，说您特别希望我今天早上过来，和您一起鉴赏您的藏书。我就是为了这个专门从布鲁克林赶来的。"
+“怎么搞的，”他叫道，“您的秘书周六打电话给我，说您特别希望我今天早上过来，和您一起鉴赏您的藏书。我就是为了这个专门从布鲁克林赶来的。”
 
 ===Original===
 Mr. Oldham touched a buzzer, and a middle-aged woman came into the office. "Miss Patterson," he said, "did you telephone to Mr. Mifflin of Brooklyn on Saturday, asking him—"
@@ -154,29 +157,30 @@ Even Aubrey, picking up the trail again, could see that Roger was angry.
 "Something's got his goat," he reflected. "I wonder what he's peeved about?"
 
 ===Chinese===
-奥尔德姆先生按了一下蜂鸣器，一位中年妇女走进了办公室。"帕特森（Patterson）小姐，"他说，"您周六有没有给布鲁克林的米夫林先生打电话，请他——"
 
-"打电话的是个男的，"罗杰说。
+奥尔德姆先生按了一下蜂鸣器，一位中年妇女走进了办公室。“帕特森（Patterson）小姐，”他说，“您周六有没有给布鲁克林的米夫林先生打电话，请他——”
 
-"我非常抱歉，米夫林先生，"奥尔德姆先生说，"万分抱歉——恐怕有人跟您开了个玩笑。正如我刚才说的，帕特森小姐也可以作证，我没有出售藏书的打算，也从未授权任何人提过这种事。"
+“打电话的是个男的，”罗杰说。
+
+“我非常抱歉，米夫林先生，”奥尔德姆先生说，“万分抱歉——恐怕有人跟您开了个玩笑。正如我刚才说的，帕特森小姐也可以作证，我没有出售藏书的打算，也从未授权任何人提过这种事。”
 
 罗杰又羞又怒。他心想，这一定是玉米芯烟斗俱乐部（Corn Cob Club）里哪个家伙搞的恶作剧。想起自己此前那份天真的欣喜，他窘得满脸通红。
 
-"请别不好意思，"奥尔德姆先生看到这个小个子男人的窘态说道，"别把这趟当白跑了。今晚何不跟我到乡下去吃顿饭，看看我的藏品？"
+“请别不好意思，”奥尔德姆先生看到这个小个子男人的窘态说道，“别把这趟当白跑了。今晚何不跟我到乡下去吃顿饭，看看我的藏品？”
 
 但罗杰太骄傲了，不肯接受这份虽则彬彬有礼却已是事后弥补的好意。
 
-"抱歉，"他说，"恐怕不行。家里挺忙的，要不是以为这事紧急，我也不会来。"
+“抱歉，”他说，“恐怕不行。家里挺忙的，要不是以为这事紧急，我也不会来。”
 
-"那就改天吧，"奥尔德姆先生说，"对了，您是书商？我好像不知道您的店。给我一张名片吧，下次我去纽约，想去您那儿逛逛。"
+“那就改天吧，”奥尔德姆先生说，“对了，您是书商？我好像不知道您的店。给我一张名片吧，下次我去纽约，想去您那儿逛逛。”
 
 罗杰以对方的礼貌所能容忍的最快速度离开了。他对自己的尴尬处境恼怒不已。直到重新走到街上，他才松了一口气。
 
-"我敢打赌是杰里·格拉德菲斯特（Jerry Gladfist）搞的鬼，"他嘀咕道，"以范妮·凯利（Fanny Kelly）的骸骨起誓，我要让他吃不了兜着走。"
+“我敢打赌是杰里·格拉迪斯特（Jerry Gladfist）搞的鬼，”他嘀咕道，“以范妮·凯利（Fanny Kelly）的骸骨起誓，我要让他吃不了兜着走。”
 
 就连重新接上踪迹的奥布里也看得出罗杰在生气。
 
-"有什么事惹毛他了，"他想，"他到底在恼什么？"
+“有什么事惹毛他了，”他想，“他到底在恼什么？”
 
 ===Original===
 They crossed Broad Street and Roger started off down Chestnut. Aubrey saw the bookseller halt in a doorway to light his pipe, and stopped some yards behind him to look up at the statue of William Penn on the City Hall. It was a blustery day, and at that moment a gust of wind whipped off his hat and sent it spinning down Broad Street. He ran half a block before he recaptured it. When he got back to Chestnut, Roger had disappeared. He hurried down Chestnut Street, bumping pedestrians in his eagerness, but at Thirteenth he halted in dismay. Nowhere could he see a sign of the little bookseller. He appealed to the policeman at that corner, but learned nothing. Vainly he scoured the block and up and down Juniper Street. It was eleven o'clock, and the streets were thronged.
@@ -196,6 +200,7 @@ Aubrey grinned at the use of his old college nickname.
 "On Monday?" cried the other. "Tuesday being the day of stipend in these quarters? Nay, say not so!"
 
 ===Chinese===
+
 他们穿过宽街，罗杰沿着栗树街（Chestnut Street）走去。奥布里看到书商在一处门廊里停下来点烟斗，便在身后几码远的地方停住脚步，抬头仰望市政厅顶上威廉·佩恩（William Penn）的雕像。那天风很大，一阵狂风忽然掀走了他的帽子，帽子在宽街上滴溜溜地旋转着飞出去。他追了半个街区才把它捡回来。等他回到栗树街时，罗杰已经不见了。他急忙沿栗树街往前赶，急切中撞了好几个行人，但到了第十三街就沮丧地停了下来。小书商的影子哪儿都看不到。他向那个街角的警察打听，也一无所获。他徒劳地搜遍了整个街区，又沿杜松街（Juniper Street）上下跑了一遍。已经十一点了，街上人头攒动。
 
 他诅咒着东西两半球的书业，诅咒自己，诅咒费城。然后他走进一家烟草店，买了一包香烟。
@@ -204,13 +209,13 @@ Aubrey grinned at the use of his old college nickname.
 
 他在一间狭小脏乱的格子间里找到了朋友，四周纸张堆积如山，朋友叼着烟斗，双脚搁在桌子上。两人兴高采烈地打了招呼。
 
-"哎呀，看看谁来了！"那位爱打趣的记者叫道，"伟大的帖木儿（Tamburlaine the Great），不是别人！什么风把你吹到这偏远前哨来了？"
+“哎呀，看看谁来了！”那位爱打趣的记者叫道，“伟大的帖木儿（Tamburlaine the Great），不是别人！什么风把你吹到这偏远前哨来了？”
 
 奥布里听到这个大学时代的绰号，咧嘴笑了。
 
-"我是来跟你一起吃午饭，再借点钱回家的。"
+“我是来跟你一起吃午饭，再借点钱回家的。”
 
-"周一就借？"对方叫道，"这地方可是周二才发薪啊！别，可别这么说！"
+“周一就借？”对方叫道，“这地方可是周二才发薪啊！别，可别这么说！”
 
 ===Original===
 They lunched together at a quiet Italian restaurant, and Aubrey narrated tersely the adventures of the past few days. The newspaper man smoked pensively when the story was concluded.
@@ -236,23 +241,24 @@ Aubrey had no idea what Leary's was, and rather expected it to be a tavern of so
 He entered eagerly, and looked about. The shop was comfortably busy, with a number of people browsing. They seemed normal enough from behind, but in their eyes he detected the wild, peering glitter of the bibliomaniac. Here and there stood members of the staff. Upon their features Aubrey discerned the placid and philosophic tranquillity which he associated with secondhand booksellers—all save Mifflin.
 
 ===Chinese===
+
 他们在一家安静的意大利餐馆吃了午饭，奥布里简短地讲述了过去几天的冒险经历。听完之后，那位报人若有所思地抽着烟。
 
-"我倒想见见那姑娘，"他说，"塔姆博（Tambo），你这故事听起来是真的。充满了喧嚣与骚动，但确实有几分意义。你说你追的那个人是个二手书商？"
+“我倒想见见那姑娘，”他说，“塔姆博（Tambo），你这故事听起来是真的。充满了喧嚣与骚动，但确实有几分意义。你说你追的那个人是个二手书商？”
 
-"对。"
+“对。”
 
-"那我知道在哪儿能找到他。"
+“那我知道在哪儿能找到他。”
 
-"胡说！"
+“胡说！”
 
-"值得一试。去利里书店（Leary's），南九街9号。就在这条街上。我指给你看。"
+“值得一试。去利里书店（Leary's），南九街9号。就在这条街上。我指给你看。”
 
-"走，"奥布里立刻说。
+“走，”奥布里立刻说。
 
-"不仅如此，"对方说，"我还要把我最后一张五块钱借给你。不是为了你，是为了那姑娘。替我向她提一提我的名字，好吗？
+“不仅如此，”对方说，“我还要把我最后一张五块钱借给你。不是为了你，是为了那姑娘。替我向她提一提我的名字，好吗？
 
-"就在前面那个街区，"走到栗树街时他指着说，"不，我就不陪你去了，威尔逊（Wilson）今天在国会有演讲，电报线上有大消息。再见，老兄。婚礼记得请我！"
+“就在前面那个街区，”走到栗树街时他指着说，“不，我就不陪你去了，威尔逊（Wilson）今天在国会有演讲，电报线上有大消息。再见，老兄。婚礼记得请我！”
 
 奥布里不知道利里书店是什么地方，还以为大概是某种酒馆。但到了那里之后，他明白了朋友为什么推荐它作为罗杰最可能出没之处。对任何一个爱书人来说，要经过这家著名的二手书店而不进去逛逛，就像一个女人路过婚礼而不探头看看新娘一样不可能。尽管天色阴沉，寒风凛冽，人行道上的书架旁还是挤满了翻弄杂乱书堆的人。店内，一排排白色书架延伸向远处，五颜六色的书脊如同挂毯般一直铺展到店铺深处。
 
@@ -290,35 +296,36 @@ The bookseller, douce man, had seen too many eccentric customers to be shocked b
 The tall man—and I don't see why I should scruple to name him, for it was Philip Warner—explained that Ludlow Street was the narrow alley that runs along one side of Leary's and elbows at right angles behind the shop. Down the flank of the store, along this narrow little street, run shelves of books under a penthouse. It is here that Leary's displays its stock of ragamuffin ten-centers—queer dingy volumes that call to the hearts of gentle questers. Along these historic shelves many troubled spirits have come as near happiness as they are like to get… for after all, happiness (as the mathematicians might say) lies on a curve, and we approach it only by asymptote… The frequenters of this alley call themselves whimsically The Ludlow Street Business Men's Association, and Charles Lamb or Eugene Field would have been proud to preside at their annual dinners, at which the members recount their happiest book-finds of the year.
 
 ===Chinese===
+
 他沿着狭窄的过道来回踱步，审视着那群幸福的淘书者。他下到地下室的教科书区，上到楼上的医学书区，甚至跑到后面高起的船尾甲板区的戏剧和宾夕法尼亚历史区。哪儿都没有罗杰的影子。
 
 楼梯下的一张桌子旁，他看到一个精瘦、好学、面容和善的藏书家，正埋头翻阅一本巨大的目录。一个念头闪过他的脑海。
 
-"你们有卡莱尔（Carlyle）编的《克伦威尔书信演讲集》（*Letters and Speeches of Oliver Cromwell*）吗？"他问。
+“你们有卡莱尔（Carlyle）编的《克伦威尔书信演讲集》（*Letters and Speeches of Oliver Cromwell*）吗？”他问。
 
 对方抬起头来。
 
-"恐怕没有，"他说，"刚才也有位先生来问过这本书。"
+“恐怕没有，”他说，“刚才也有位先生来问过这本书。”
 
-"天哪！"奥布里叫道，"他买到了吗？"
+“天哪！”奥布里叫道，“他买到了吗？”
 
 这种急切的语气并没有让书商感到惊讶，他已经见惯了版本猎人的种种怪癖。
 
-"没有，"他说，"我们没有。我们很久没见过这书了。"
+“没有，”他说，“我们没有。我们很久没见过这书了。”
 
-"他是不是一个秃顶的小个子，红胡子，蓝眼睛？"奥布里嘶哑着嗓子问。
+“他是不是一个秃顶的小个子，红胡子，蓝眼睛？”奥布里嘶哑着嗓子问。
 
-"是的——布鲁克林的米夫林先生。您认识他？"
+“是的——布鲁克林的米夫林先生。您认识他？”
 
-"岂止认识！"奥布里叫道，"他去哪儿了？我满城找了他半天，这混蛋！"
+“岂止认识！”奥布里叫道，“他去哪儿了？我满城找了他半天，这混蛋！”
 
 这位和气的书商见过太多古怪的顾客，对他提问者的激烈态度并不为奇。
 
-"他刚才还在这儿，"他温和地说，用一种淡然的兴趣打量着这个激动的年轻广告人，"我猜您出去到卢德洛街（Ludlow Street）就能找到他。"
+“他刚才还在这儿，”他温和地说，用一种淡然的兴趣打量着这个激动的年轻广告人，“我猜您出去到卢德洛街（Ludlow Street）就能找到他。”
 
-"在哪儿？"
+“在哪儿？”
 
-这位高个子男人——我觉得没有必要隐瞒他的名字，他就是菲利普·华纳（Philip Warner）——解释说，卢德洛街是利里书店一侧延伸过去的一条窄巷，在店铺后面直角拐弯。沿着店铺侧面，这条窄窄的小街上方搭着雨棚，棚下是一排排书架。利里书店在这里陈列着它那批破旧的一角钱廉价书——古怪灰暗的小册子，呼唤着温和的求索者的心灵。沿着这些传奇的书架，许多焦虑的灵魂找到了他们最接近幸福的时刻……因为毕竟，幸福（正如数学家可能说的）存在于一条曲线上，我们只能以渐近线的方式逼近它……常来这条巷子的人自封为"卢德洛街商业人士协会"，查尔斯·兰姆（Charles Lamb）或尤金·菲尔德（Eugene Field）若在世，一定会很乐意主持他们的年度晚宴——会员们在宴会上讲述一年中最得意的淘书收获。
+这位高个子男人——我觉得没有必要隐瞒他的名字，他就是菲利普·华纳（Philip Warner）——解释说，卢德洛街是利里书店一侧延伸过去的一条窄巷，在店铺后面直角拐弯。沿着店铺侧面，这条窄窄的小街上方搭着雨棚，棚下是一排排书架。利里书店在这里陈列着它那批破旧的一角钱廉价书——古怪灰暗的小册子，呼唤着温和的求索者的心灵。沿着这些传奇的书架，许多焦虑的灵魂找到了他们最接近幸福的时刻……因为毕竟，幸福（正如数学家可能说的）存在于一条曲线上，我们只能以渐近线的方式逼近它……常来这条巷子的人自封为“卢德洛街商业人士协会”，查尔斯·兰姆（Charles Lamb）或尤金·菲尔德（Eugene Field）若在世，一定会很乐意主持他们的年度晚宴——会员们在宴会上讲述一年中最得意的淘书收获。
 
 ===Original===
 Aubrey rushed out of the shop and looked down the alley. Half a dozen Ludlow Street Business Men were groping among the shelves. Then, down at the far end, his small face poked into an open volume, he saw Roger. He approached with a rapid stride.
@@ -358,39 +365,40 @@ He led the way round the corner of the alley. In this narrow channel, between bl
 That instant he received a smart blow on the chin, which would have been much harder but that Roger misgauged his footing on the uneven cobbles, and hardly reached the face of his opponent, who topped him by many inches.
 
 ===Chinese===
+
 奥布里冲出店门，朝巷子里望去。六七个卢德洛街商业人士正在书架间翻找。然后，在巷子尽头，他看到了罗杰——小脸埋在一本摊开的书里。他大步流星地走了过去。
 
-"好啊，"他怒气冲冲地说，"你在这儿呢！"
+“好啊，”他怒气冲冲地说，“你在这儿呢！”
 
 罗杰好脾气地从书上抬起头来。显然，沉醉于他最心爱的消遣中，他忘了自己身在何处。
 
-"嘿！"他说，"你怎么在布鲁克林？快看，这儿有一本图克的《万神殿》（Tooke's *Pantheon*）——"
+“嘿！”他说，“你怎么在布鲁克林？快看，这儿有一本图克的《万神殿》（Tooke's *Pantheon*）——”
 
-"你这是什么意思？"奥布里厉声叫道，"你在耍我吗？你和温特劳布在费城搞什么名堂？"
+“你这是什么意思？”奥布里厉声叫道，“你在耍我吗？你和温特劳布在费城搞什么名堂？”
 
 罗杰的思绪被拉回了卢德洛街。他有些惊讶地看着这个满脸通红的年轻人，把书放回书架上的原位，暗暗记住了位置。上午的懊恼又涌了上来，带着几分恼怒。
 
-"你在说什么？"他说，"关你什么事？"
+“你在说什么？”他说，“关你什么事？”
 
-"我就要管，"奥布里说，在书商面前晃了晃拳头，"我一直在跟踪你，你这恶棍，我要知道你在玩什么把戏。"
+“我就要管，”奥布里说，在书商面前晃了晃拳头，“我一直在跟踪你，你这恶棍，我要知道你在玩什么把戏。”
 
 罗杰的颧骨上泛起一片红晕。尽管他表面上看起来很温和，骨子里却有一股好斗的劲头和一双利落的拳头。
 
-"以查尔斯·兰姆的骸骨起誓！"他说，"年轻人，你的教养该修修了。你要找广告展示，我给你两眼各来一个。"
+“以查尔斯·兰姆的骸骨起誓！”他说，“年轻人，你的教养该修修了。你要找广告展示，我给你两眼各来一个。”
 
 奥布里本以为会遇到一个畏缩的罪犯，这番顶嘴让他怒不可遏。
 
-"你这该死的小布尔什维克，"他说，"你要是跟我一般高，我非把你揍一顿不可。你告诉我你和你那些亲德同伙在搞什么鬼，不然我就叫警察来！"
+“你这该死的小布尔什维克，”他说，“你要是跟我一般高，我非把你揍一顿不可。你告诉我你和你那些亲德同伙在搞什么鬼，不然我就叫警察来！”
 
 罗杰挺直了身子。他的胡子竖了起来，蓝眼睛里闪烁着光芒。
 
-"你这无礼的狗，"他平静地说，"你跟我到那边拐角去，那些人看不见的地方，我来给你上一堂私人辅导课。"
+“你这无礼的狗，”他平静地说，“你跟我到那边拐角去，那些人看不见的地方，我来给你上一堂私人辅导课。”
 
 他带头拐过巷子的弯角。在这条两侧是光秃秃墙壁的窄巷里，两人面对面站定。
 
-"以谷登堡（Gutenberg）之名，"罗杰呼唤着他的守护圣人，"你给我解释清楚，不然我就揍你。"
+“以谷登堡（Gutenberg）之名，”罗杰呼唤着他的守护圣人，“你给我解释清楚，不然我就揍你。”
 
-"他是谁？"奥布里讥讽道，"你手下的又一个德国佬？"
+“他是谁？”奥布里讥讽道，“你手下的又一个德国佬？”
 
 话音未落，他下巴上就挨了结结实实的一拳。要不是罗杰在高低不平的鹅卵石上站不稳，这一拳会更重，而且也很难打到对方的脸——奥布里比他高了好几英寸。
 
@@ -414,21 +422,22 @@ They ran back around the corner, and found Aubrey walking rather shakily toward 
 Aubrey glared whitely at him, but was too stunned to speak. He grunted, and the others took him one on each side and supported him. Leary's man ran inside the store and opened the little door of the freight elevator at the back of the shop. In this way, avoiding notice save by a few book-prowlers, Aubrey was carted into the shop as though he had been a parcel of secondhand books.
 
 ===Chinese===
+
 奥布里忘了自己不打比自己矮的人的誓言，也呼唤着他的守护圣人——世界广告俱乐部联盟（Associated Advertising Clubs of the World）——猛力一拳打在书商胸口上，把他震得踉跄着横穿了半条巷子。
 
 两个人都怒火万丈——奥布里积压了好几天焦虑和猜疑的苦涩，罗杰则是一个脾气火爆的人遭受无端冒犯时那种瞬间爆发的愤慨。在身高、体重和二十多岁的年轻优势上，奥布里占尽上风，但运气站在了书商这边。奥布里那势大力沉的一拳把罗杰打得踉跄着穿过巷子撞到了对面路缘上。奥布里紧追不舍冲了上去，打算再来一记重击把对方彻底打趴。但罗杰保持着冷静，现在占据了有利位置。站在路缘上，他的身高占了点优势。当奥布里面带狰狞的仇恨朝他扑来时，罗杰迎面给了他下巴一记凶猛的掌击。奥布里的脚撞上了路缘，仰面摔倒在石板地上。他的脑袋重重地磕在鹅卵石上，头皮上那道旧伤又裂开了。他头晕目眩，一时之间再也无力再战。
 
-"你这嚣张的小子，"罗杰喘着粗气说，"还想再来吗？"这时他发现奥布里真的受伤了。他惊恐地看到一缕鲜血顺着年轻人的脸颊淌了下来。
+“你这嚣张的小子，”罗杰喘着粗气说，“还想再来吗？”这时他发现奥布里真的受伤了。他惊恐地看到一缕鲜血顺着年轻人的脸颊淌了下来。
 
-"天哪，"他说，"我可能打死他了！"
+“天哪，”他说，“我可能打死他了！”
 
 他慌忙跑到拐角去叫利里书店的门外店员——那人在店铺前方角落的一个小岗亭里卖室外陈列的书。
 
-"快，"他说，"后面有个人伤得很重。"
+“快，”他说，“后面有个人伤得很重。”
 
 他们跑回拐角，发现奥布里正摇摇晃晃地朝他们走来。罗杰的脑子里顿时涌起巨大的宽慰。
 
-"听着，"他说，"我非常抱歉——你受伤了吗？"
+“听着，”他说，“我非常抱歉——你受伤了吗？”
 
 奥布里面色苍白地瞪着他，惊魂未定，说不出话。他哼了一声，另外两人一边一个架住他。利里书店的店员跑进店里，打开了店铺后面货运电梯的小门。就这样，除了几个淘书客之外没引起注意，奥布里被搬进了店里，活像一包二手书。
 
@@ -444,12 +453,13 @@ They led Aubrey into the little private office at the rear. Here they made him s
 "Not on your life," said Aubrey, pulling himself together. "See here, Mr. Mifflin, don't flatter yourself you gave me this cut on the skull. I got that the other evening on Brooklyn Bridge, going home from your damned bookshop. Now if you and I can be alone for a few minutes, we've got to have a talk."
 
 ===Chinese===
+
 华纳先生（Mr. Warner）在店铺后面迎接他们，有点惊讶，但一如既往地温和。
 
-"出什么事了？"他说。
+“出什么事了？”他说。
 
-"哦，我们为了一本图克的《万神殿》打了一架，"罗杰说。
+“哦，我们为了一本图克的《万神殿》打了一架，”罗杰说。
 
 他们把奥布里领进后面的小办公室，让他在椅子上坐下，用冷水冲洗他流血的头。菲利普·华纳一向有办法，拿出了一些橡皮膏。罗杰想打电话叫医生。
 
-"千万别，"奥布里打起精神说，"听着，米夫林先生，你可别自以为这脑袋上的口子是你打的。那是前天晚上从你那该死的书店出来回家的路上，在布鲁克林大桥上弄的。现在，你和我单独待几分钟，我们得好好谈谈。"
+“千万别，”奥布里打起精神说，“听着，米夫林先生，你可别自以为这脑袋上的口子是你打的。那是前天晚上从你那该死的书店出来回家的路上，在布鲁克林大桥上弄的。现在，你和我单独待几分钟，我们得好好谈谈。”

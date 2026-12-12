@@ -20,7 +20,7 @@ Above stairs, a medieval maze of corridors long and short, complicated by many u
 
 这扇门矮而宽，把住一条宽敞石砌通道的口子。在两扇厚实橡木门扇的一扇上，又为特鲁瓦旅馆客人的方便开了扇小门，循此可达天井——半有顶棚、荫翳沉沉的去处，最热的天里也自清凉。从天井有道楼梯，一副不知通向何方的懒散做派，慢吞吞爬上二层，倒也不辱没它那份谦抑的矜持：须知特鲁瓦旅馆上面两层的设计图样，简直像出自哪位被噩梦魇住的建筑师之手——在看完帕拉丁皇家剧院（Palais Royal）早年一出闹剧之后。
 
-楼上是一片中世纪式的迷魂阵，长廊短廊七拐八绕，又添上许许多多出其不意的台阶、楼梯、拐角和来路不明的门，横七竖八四处乱窜，十之八九把人送错房间，总共串起约莫四十来间卧房。没有客厅，没有会客室，绝没有浴室，甚至没有自来水——每层楼只在过道里装一对龙头。尊贵的主顾与讲究的主顾点着油灯就寝：旁人将就烛台：煤气只在走廊和餐馆里燃点——那一只只气喘吁吁的喷嘴，在肥胖、半透光、发黄的玻璃球罩里溅着蓝火苗，同第二帝国（Second Empire）风格的陈设装演正相得益彰；岁月又给这一切镀上层醇厚中透着几分放浪的旧暗，因为这里从不翻修任何东西。
+楼上是一片中世纪式的迷魂阵，长廊短廊七拐八绕，又添上许许多多出其不意的台阶、楼梯、拐角和来路不明的门，横七竖八四处乱窜，十之八九把人送错房间，总共串起约莫四十来间卧房。没有客厅，没有会客室，绝没有浴室，甚至没有自来水——每层楼只在过道里装一对龙头。尊贵的主顾与讲究的主顾点着油灯就寝：旁人将就烛台：煤气只在走廊和餐馆里燃点——那一只只气喘吁吁的喷嘴，在肥胖、半透光、发黄的玻璃球罩里溅着蓝火苗，同第二帝国（Second Empire）风格的陈设装潢正相得益彰；岁月又给这一切镀上层醇厚中透着几分放浪的旧暗，因为这里从不翻修任何东西。
 
 ===Original===
 With such accommodations the guests of Troyon’s were well content. They were not many, to begin with, and they were almost all middle-aged bourgeois, a caste that resents innovations. They took Troyon’s as they found it: the rooms suited them admirably, and the tariff was modest. Why do anything to disturb the perennial peace of so discreet and confidential an establishment? One did much as one pleased there, providing one’s bill was paid with tolerable regularity and the hand kept supple that operated the cordon in the small hours of the night. Papa Troyon came from a tribe of innkeepers and was liberal-minded; while as for Madame his wife, she cared for nothing but pieces of gold.﻿ ﻿…
@@ -62,7 +62,7 @@ The little boy soon learned to know himself as Marcel, which wasn’t his name, 
 A few days after his arrival the warm, bright bedchamber was exchanged for a cold dark closet opening off Madame’s boudoir, a cupboard furnished with a rickety cot and a broken chair, lacking any provision for heat or light, and ventilated solely by a transom over the door; and inasmuch as Madame shared the French horror of draughts and so kept her boudoir hermetically sealed nine months of the year, the transom didn’t mend matters much. But that closet formed the boy’s sole refuge, if a precarious one, through several years; there alone was he ever safe from kicks and cuffs and scoldings for faults beyond his comprehension; but he was never permitted a candle, and the darkness and loneliness made the place one of haunted terror to the sensitive and imaginative nature of a growing child.
 
 ===Chinese===
-当那陌生的男人哭着喊着把他从马车上拖下来，穿过一处又冷又潮、阴影沉沉的地方，上楼送进一间温暖明亮的卧室时，接手照管他的正是老板娘。这位老板娘，好一尊威严的躯壳：眼睛冰冷，多毛的痣星星点点；她替小男孩脱衣裳、那男人侍立一旁时，喉咙里发出种种怪声——那声音本想显得慈悲而富于母性，但至少在孩子听来，恰恰是无可救药的相反。
+当那陌生的男人把他哭着喊着从马车上拖下来，穿过一处又冷又潮、阴影沉沉的地方，上楼送进一间温暖明亮的卧室时，接手照管他的正是老板娘。这位老板娘，好一尊威严的躯壳：眼睛冰冷，多毛的痣星星点点；她替小男孩脱衣裳、那男人侍立一旁时，喉咙里发出种种怪声——那声音本想显得慈悲而富于母性，但至少在孩子听来，恰恰是无可救药的相反。
 
 随后，睡意悄悄袭来，漫过泪水濡湿的枕头……遗忘。……
 
@@ -72,7 +72,7 @@ A few days after his arrival the warm, bright bedchamber was exchanged for a col
 
 小男孩很快便学会应「马塞尔」这个名字——这本不是他的名字——没多久，他已浑然不觉自己曾有过另一个。年岁渐长，他便顶着马塞尔·特鲁瓦（Marcel Troyon）的名头行走；只是到那时，他已忘了怎么说英语。
 
-来后没几天，那间温暖明亮的卧房便换成一间又冷又黑的小间，门开在老板娘的闺房侧翼——一个柜橱似的斗室，陈设一张摇摇欲坠的小床和一把破椅，取暖照明一概欠奉，通风全凭门楣上一扇气窗；而老板娘与全体法国人同仇敌忾地痛恨穿堂风，一年倒有九个月把闺房封得密不透风，那扇气窗也就于事无补甚微。但那斗室毕竟是孩子好几年间唯一的避难所——尽管凶多吉少；唯独在那里，他才能幸免于为他全然莫解的过错而挨的踢、揍与呵斥；但他从不获准点一支蜡烛，黑暗与孤寂使那地方，对一颗日渐长大的、敏感而耽于幻想的童心而言，成了鬼魅横行的恐怖之乡。
+来后没几天，那间温暖明亮的卧房便换成一间又冷又黑的小间，门开在老板娘的闺房侧翼——一个柜橱似的斗室，陈设一张摇摇欲坠的小床和一把破椅，取暖照明一概欠奉，通风全凭门楣上一扇气窗；而老板娘与全体法国人同仇敌忾地痛恨穿堂风，一年倒有九个月把闺房封得密不透风，那扇气窗也就补益甚微。但那斗室毕竟是孩子好几年间唯一的避难所——尽管凶多吉少；唯独在那里，他才能幸免于为他全然莫解的过错而挨的踢、揍与呵斥；但他从不获准点一支蜡烛，黑暗与孤寂使那地方，对一颗日渐长大的、敏感而耽于幻想的童心而言，成了鬼魅横行的恐怖之乡。
 
 ===Original===
 He was, however, never insufficiently fed; and the luxury of forgetting misery in sleep could not well be denied him.
@@ -90,7 +90,7 @@ His reading, however, was not long confined to works in the French language. Now
 ===Chinese===
 不过，他吃倒从来不曾亏欠过；至于借睡眠忘却苦难这份奢侈，也总不好不赏给他。
 
-白天，在到了上学年纪之前，他在过道里提心吊胆地玩耍，玩具是将就凑合的：一副愁苦委顿的小身板，每一记突如其来的脚步声都叫他心提到嗓子眼，还处处碍手碍脚，专挡那些 *femmes-de-chambre*（旅馆女仆）的道——这路女仆，同小说里那些热心肠、急性子、心慈面软的侍女没有半点相通。她们到老板娘跟前告他的状，老板娘便应声前来赏他耳光。他很快便练出一种近乎邪门的狡黠，专攻隐没自身的艺术：她一逼近，他便僵得如死了一般，行动起来悄没声息，恍若一缕幽魂。她打旁边经过，他蜷在暗角里一动不动，倒也时常瞒过她的眼睛。可每逢她自以为孑然一身、一抬眼，蓦地撞上那孩子钉在原地、瞪圆双眼的惊惶凝视，总不免怒不可遏。……
+白天，在到了上学年纪之前，他在过道里提心吊胆地玩耍，玩具是将就凑合的：一副愁苦委顿的小身板，每一记突如其来的脚步声都叫他心提到嗓子眼，还处处碍手碍脚，专挡那些旅馆女仆（*femmes-de-chambre*）的道——这路女仆，同小说里那些热心肠、急性子、心慈面软的侍女没有半点相通。她们到老板娘跟前告他的状，老板娘便应声前来赏他耳光。他很快便练出一种近乎邪门的狡黠，专攻隐没自身的艺术：她一逼近，他便僵得如死了一般，行动起来悄没声息，恍若一缕幽魂。她打旁边经过，他蜷在暗角里一动不动，倒也时常瞒过她的眼睛。可每逢她自以为孑然一身、一抬眼，蓦地撞上那孩子钉在原地、瞪圆双眼的惊惶凝视，总不免怒不可遏。……
 
 他竟能叨光上学，全亏老板娘心头盘踞着一大恐惧——生怕做下什么，招来官府的兴味。照她那套标准，她是个正经女人、正经妻子，开着一家正经店铺；只是她怕宪兵，胜过怕天谴。而奉政府的敕令，若干教育乃是强制。于是马塞尔学会了识字等诸般本领，从而朝着救赎，迈出了自己懵然无知的第一步。
 
@@ -120,7 +120,7 @@ His duties were by day those of valet-de-chambre on the third floor; by night he
 
 也许，他活着而不识友谊，倒是件幸事。他对「女性」这一概念的化身，就是特鲁瓦老板娘；于是他对旅馆里一切女眷一概敬而远之。男仆们容得下时，他便默默忍受；可他的天性同他们全部阅历里的任何东西都彻底绝缘，以致他们憋着怨气记恨他：这处境叫他挨过一阵子捉弄，同乡下呆子落在庄稼汉手里受的作弄相去无几——直到马塞尔学会用一条能把土话炼出硝镪水的舌头自卫，外加拳打脚踢。此后众人便把他冷冷地撂在一边，他也求之不得：这恰好多给了他光阴去读书，去对着读过的书做梦。
 
-十五岁上，他已出落成一条瘦长笨拙的少年汉子：一张脸白得出奇，一张阴郁的嘴，一双滚烫的黑眼睛，一头鬃毛似的黑发——因为难得修剪。他看上去远比实际年龄苍老，身量的单薄也颇能惑人，掩着一副筋腱虬结的膂力。不止如此，真闹将起来，他照料自己绰有余裕：*la savate*（法式踢打术）对他毫无秘密可言，从阿帕奇（Apaches，巴黎流氓）那里学来的招数，也同柔术教程里的任何一招一样灵验。巴黎，他熟得如你我之于自己的掌纹；这座城通行的几种古怪切口，他说起来个个地道，如假包换的土生土长。
+十五岁上，他已出落成一条瘦长笨拙的少年汉子：一张脸白得出奇，一张阴郁的嘴，一双滚烫的黑眼睛，一头鬃毛似的黑发——因为难得修剪。他看上去远比实际年龄苍老，身量的单薄也颇能惑人，掩着一副筋腱虬结的膂力。不止如此，真闹将起来，他照料自己绰有余裕：法式踢打术（*la savate*）对他毫无秘密可言，从阿帕奇（Apaches，巴黎流氓）那里学来的招数，也同柔术教程里的任何一招一样灵验。巴黎，他熟得如你我之于自己的掌纹；这座城通行的几种古怪切口，他说起来个个地道，如假包换的土生土长。
 
 在这些本事之外，他又添上一门：一个千锤百炼的小偷小摸。
 
@@ -175,9 +175,9 @@ Now inasmuch as Bourke was never wide-awake at that hour, and always after ackno
 
 他的日常起居，特鲁瓦旅馆渐渐摸熟了，变动甚微：他在床上用早饭，约摸十点半；天气坏，便整日懒在他房里或咖啡馆；天气好，便去卢森堡公园悠悠然散步；晚饭吃得早而丰盛，却永远独个儿；饭后不久便乘马车赴右岸某家知名酒吧；此后——据推测——再转往别的销金之所，因为旅馆夜里正式落闩之时他从不在店，他归房的时辰，始终是他与门房间守着的秘密。
 
-就寝之前，伯克总要把口袋倾倒在梳妆台上；次日清晨，小马塞尔端着伯克的 *petit déjeuner*（早餐）上楼，便会看见台上摊陈着一堆金银铜币，乱得诱人，外加一沓钞票，以及他惯常携带的那几件私人「五金」。
+就寝之前，伯克总要把口袋倾倒在梳妆台上；次日清晨，小马塞尔端着伯克的早餐（*petit déjeuner*）上楼，便会看见台上摊陈着一堆金银铜币，乱得诱人，外加一沓钞票，以及他惯常携带的那几件私人「五金」。
 
-而在那个钟点，伯克从来不曾清醒过；应过马塞尔一声「bon jour」（您好）之后，他总要翻个身，为荣耀与诸圣徒打起呼噜——要抗拒那张梳妆台的魅惑，实非人性所能。马塞尔离开时，鲜有不捎带一两枚硬币的时候。
+而在那个钟点，伯克从来不曾清醒过；应过马塞尔一声「您好」（*bon jour*）之后，他总要翻个身，为荣耀与诸圣徒打起呼噜——要抗拒那张梳妆台的魅惑，实非人性所能。马塞尔离开时，鲜有不捎带一两枚硬币的时候。
 
 ===Original===
 He had yet to learn that Bourke’s habits were those of an Englishman, who never goes to bed without leaving all his pocket-money in plain sight and﻿—carefully catalogued in his memory.﻿ ﻿…
@@ -226,7 +226,7 @@ Marcel added, while Bourke gasped for breath, that the gentleman in question had
 
 孩子的态度把伯克弄糊涂了；他抓挠得头发乱动，朗声纳罕：马塞尔的东家若得知他那些手脚，他猜马塞尔将作何感想。
 
-马塞尔面有愠色，指出伯克果真出此一策，显然有失公道；两人之间唯一真正的区别，他解释道，不过在于他摸一个路易的地方，伯克摸的是成千上万；倘若伯克执意要将他交由特鲁瓦老板和老板娘发落——他们必定会唤来一名 *sergent de ville*（巡警）——那么他马塞尔便完全有正当理由还手：把他所知有关伯克的一切，尽数说给警察总局（*Préfecture de Police*）听。
+马塞尔面有愠色，指出伯克果真出此一策，显然有失公道；两人之间唯一真正的区别，他解释道，不过在于他摸一个路易的地方，伯克摸的是成千上万；倘若伯克执意要将他交由特鲁瓦老板和老板娘发落——他们必定会唤来一名巡警（*sergent de ville*）——那么他马塞尔便完全有正当理由还手：把他所知有关伯克的一切，尽数说给警察总局（*Préfecture de Police*）听。
 
 这一枪绝非碰巧，正打在爱尔兰人的水线腰眼上；他着了慌，咆哮起来，质问那孩子这该死的放肆是何用意；马塞尔便心平气和地开导他：知道的事，终归是知道的：人若在咖啡馆里读英文报纸——马塞尔就读——便不难留意到：每逢伦敦出了桩了不得的盗窃案，「先生」（monsieur）总要随后驾临巴黎；人若不辞辛苦，夜里尾随先生一程——马塞尔就尾随过——便一目了然：先生在巴黎的头几处拜会，回回落在三兄弟街（rue des Trois Frères）一位大名鼎鼎的销赃人铺面；末了，当生客在餐馆里——姑且以前夜为例——盘问起一个人的底细，那生客浑身披挂着英格兰警探的种种印记，所问之人的相貌恰是伯克的写照，还许下一张一百法郎的票子，悬赏此人的习性与去向，只要有人得见——到这一步，人自然得出人的结论。
 

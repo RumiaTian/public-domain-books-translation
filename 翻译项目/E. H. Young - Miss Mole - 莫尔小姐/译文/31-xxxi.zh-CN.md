@@ -178,7 +178,7 @@ Ruth made no reply to that; there was none to make and she did not refer to past
 
 ===Chinese===
 
-“你总可以给我一点暗示吧，你们干吗打碎那扇窗户？事情出在拉德斯托吗？”
+“你总可以给我一点暗示吧，你干吗打碎那扇窗户？事情出在拉德斯托吗？”
 
 “半个暗示也不给，”汉娜说。“你怎么不给自己编些故事？我就非编不可。”
 

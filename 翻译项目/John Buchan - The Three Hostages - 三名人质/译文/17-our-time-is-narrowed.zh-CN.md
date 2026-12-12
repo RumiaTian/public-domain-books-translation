@@ -274,7 +274,7 @@ The only course was the bold one, though I pursued it with a quaking heart.
 “Hullo,” I cried, “here’s a cable from a pal of mine in Norway. Did I tell you I had been trying to get a beat on the Leardal for July? I had almost forgotten about the thing. I started inquiring in March, and here’s my first news.”
 
 ===Chinese===
-“嘿，”我叫道，“我这儿有封电报，我一个挪威哥们儿拍来的。我跟你说没说过，我一直想租勒达尔河7月里的一段钓场？这事我自己都差点忘了。3月里我开始打听，这是头一回升信儿。”
+“嘿，”我叫道，“我这儿有封电报，我一个挪威哥们儿拍来的。我跟你说没说过，我一直想租勒达尔河7月里的一段钓场？这事我自己都差点忘了。3月里我开始打听，这是头一回有信儿。”
 
 ===Original===
 I handed him the two sheets and he glanced at the place of dispatch.
@@ -316,7 +316,7 @@ But all the time I was scribbling this nonsense, I was reading the code correctl
 > “Our friend has quarrelled with keeper and beaten him soundly. I have taken charge at farm and frightened latter into docility. He will remain prisoner in charge of ally of mine till I give the word to release. Meantime, think it safer to bring friend to England and start on Monday. Will wire address in Scotland and wait your instructions. No danger of keeper sending message. Do not be anxious, all is well.”
 
 ===Chinese===
-> “我们那位朋友同看守闹翻了，把他着实揍了一顿。我已接管农庄，把后者吓服了帖。在我发话放人之前，将由我的一名盟友看押着他。同时，我想先把朋友带回英国更稳妥，星期一动身。届时电告在苏格兰的地址，听候你的指示。看守绝无送出消息之虞。勿虑，诸事平安。”
+> “我们那位朋友同看守闹翻了，把他着实揍了一顿。我已接管农庄，把后者吓得服服帖帖。在我发话放人之前，将由我的一名盟友看押着他。同时，我想先把朋友带回英国更稳妥，星期一动身。届时电告在苏格兰的地址，听候你的指示。看守绝无送出消息之虞。勿虑，诸事平安。”
 
 ===Original===
 Having got that clear in my head, I tore the cable into small pieces and flung them into the wastepaper basket.

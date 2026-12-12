@@ -1,4 +1,4 @@
-## X
+## X / 第十章
 
 ===Original===
 On the morning of the 20th there was a stiff breeze blowing and the vessels kept at some distance from each other; but as the wind had moderated soon after noon the admiral signalled that the ships were to form in five lines—the van, centre, and rear, and two lines of reserve. I was enchanted with watching the docile monsters, obediently taking their places; for, although the conditions of naval maneuvers did not admit of great rapidity nor of perfect uniformity in the line, it was impossible to see them without admiration. The wind was from the southwest, according to Marcial, and the fleet, catching the breeze on the starboard quarter, ran towards the straits. During the night a few lights were seen and by dawn on the 21st we saw twenty-seven ships to windward, among which Marcial pointed out three as three-deckers. By eight o’clock the thirty-three vessels of the enemy’s fleet were in sight, forming two columns. Our fleet displayed a wide front, and to all appearance Nelson’s two columns, advancing in a wedge, were coming down upon us so as to cut our lines through the centre and rear.
@@ -28,7 +28,8 @@ The sun had now nearly reached the meridian and the enemy was coming down upon u
 But he did not dare to express his views publicly and these discussions were confined to a small circle into which I, with my eternal and insatiable curiosity, had squeezed myself. I do not know why, but it seemed to me that there was an expression of dissatisfaction on every face. The officers on the quarterdeck, and the sailors and noncommissioned officers at the bows, stood watching the ships to leeward, quite out of the line of battle, four of which ought to have been in the centre.
 
 ===Chinese===
-这时的信号是「重整战线」；然而，一条好船尽管应舵驯顺得出奇，驾驭起来却终究不如一匹马那样听使唤。马西亚尔站在那里，望着离我们最近的几条军舰的动静，发表议论道：“这道战线比银河还宽。*小老爷*要是从中间凿进来，老天爷保佑！咱们就再也排不出半点阵形了；他们一开炮，会把咱们的脑袋剃个精光。他们要从中路给咱们灌上一剂药，*圣胡安号*和*巴哈马号*（Bahama）怎么从后头赶上来接应？——还有排在前头的*内普图诺号*（Neptuno）和*拉约号*（Rayo），又怎么办？”（四下响起一片低低的喝彩。）“再说了，咱们占着下风，大氅佬们尽可以挑肥拣瘦，爱从哪儿进攻就从哪儿进攻；咱们能做的，只有尽力自卫。我只想说一句：上帝保佑咱们平平安安脱了这场灾，叫我们永远永远摆脱法国人，阿门。”
+
+这时的信号是“重整战线”；然而，一条好船尽管应舵驯顺得出奇，驾驭起来却终究不如一匹马那样听使唤。马西亚尔站在那里，望着离我们最近的几条军舰的动静，发表议论道：“这道战线比银河还宽。*小老爷*要是从中间凿进来，老天爷保佑！咱们就再也排不出半点阵形了；他们一开炮，会把咱们的脑袋剃个精光。他们要从中路给咱们灌上一剂药，*圣胡安号*和*巴哈马号*（Bahama）怎么从后头赶上来接应？——还有排在前头的*内普图诺号*（Neptuno）和*拉约号*（Rayo），又怎么办？”（四下响起一片低低的喝彩。）“再说了，咱们占着下风，大氅佬们尽可以挑肥拣瘦，爱从哪儿进攻就从哪儿进攻；咱们能做的，只有尽力自卫。我只想说一句：上帝保佑咱们平平安安脱了这场灾，叫我们永远永远摆脱法国人，阿门。”
 
 太阳这时差不多升到了中天，敌人正朝我们压过来。
 

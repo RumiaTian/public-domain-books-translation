@@ -5,8 +5,8 @@ It may now be necessary to indicate the outline, at least, of an incident which 
 The thing which deprived the family of Minnie’s care at the approaching crisis was what cannot be otherwise described than as a happy event. In the early summer, before Mr. Warrender died, a new curate had come to Underwood. This, however, is not an entirely just way of stating the case. A curate, in the ordinary sense of the word, was not wanted at Underwood. The parish was small. Such a thing as a daily service had not begun to be thought of, and the rector, who was full of energy, would have thought it wasteful extravagance to give a hundred pounds a year to another clergyman, in order that he might have the lessons read for him and the responses led by an educated voice. Ideas about educated voices, as well as about vestments and lights on the altar, have all developed since that time. People in general were quite satisfied with the clerk in those days, or, if they were not satisfied, at least accepted him as a necessary evil, at which one was free to laugh, but against which there was nothing to be said. The morning service on Sunday was the only one that was of much importance, to which the whole parish came. That in the afternoon was attended only by the village people, and did not count for much.
 
 ===Chinese===
-
-如今恐怕有必要交代一件事的梗概，至少是梗概：正是因为它，在弟弟妹妹两人的事最吃紧的关头，明妮那监督统辖的照应落了空。倘若她当时得以自由旁观、引导事态，后来发生的一切是否就不会发生——这是她真诚的信念；可这话是真是假，本书的记述者和任何人间的旁观者都无从置喙。我们人人都倾向于相信：某些可能性倘若真能实现，整个历史的面貌就会改写；倘若某某人不曾生病、不曾远行、甚至不曾那样失策地在某个节骨眼上死去，人生就会全然是另一回事。沃伦德小姐对此深信不疑；可读者也许会觉得，任凭她说什么、做什么，一切照旧会大体这样走下去。这个难题永远无解，讨论一万年也一样。在大难临头之前夺走这个家庭明妮之照应的那件事，只能用“喜事”来形容。初夏、老沃伦德先生去世之前，安德伍德新来了一位副牧师。不过这样说并不完全公道。照寻常字面的意思，安德伍德并不需要副牧师。堂区小。每日礼拜那类事，还无人起过念头；而那位精力充沛的教区牧师也一定觉得，为叫人替他诵经文、用一副受过教育的嗓音领应答，便一年花一百镑另养一位教士，纯属靡费。关于“受过教育的嗓音”的种种讲究，同法衣、圣坛烛灯的讲究一样，都是后来才兴起来的。那些年月，人们对领拜人一般还算满意；即便不满意，至少也把他当作一桩免不了的坏事——笑话他尽管笑话，反对却无从反对起。星期日上午的礼拜是唯一要紧的一场，全堂区都来。下午那场只有村里人来，算不得什么。
+如今恐怕有必要交代一件事的梗概，至少是梗概：正是因为它，在弟弟妹妹两人的事最吃紧的关头，明妮那监督统辖的照应落了空。倘若她当时得以自由旁观、引导事态，后来发生的一切是否就不会发生——这是她真诚的信念；可这话是真是假，本书的记述者和任何人间的旁观者都无从置喙。我们人人都倾向于相信：某些可能性倘若真能实现，整个历史的面貌就会改写；倘若某某人不曾生病、不曾远行、甚至不曾那样失策地在某个节骨眼上死去，人生就会全然是另一回事。沃伦德小姐对此深信不疑；可读者也许会觉得，任凭她说什么、做什么，一切照旧会大体这样走下去。这个难题永远无解，讨论一万年也一样。
+在大难临头之前夺走这个家庭明妮之照应的那件事，只能用“喜事”来形容。初夏、老沃伦德先生去世之前，安德伍德新来了一位副牧师。不过这样说并不完全公道。照寻常字面的意思，安德伍德并不需要副牧师。堂区小。每日礼拜那类事，还无人起过念头；而那位精力充沛的教区牧师也一定觉得，为叫人替他诵经文、用一副受过教育的嗓音领应答，便一年花一百镑另养一位教士，纯属靡费。关于“受过教育的嗓音”的种种讲究，同法衣、圣坛烛灯的讲究一样，都是后来才兴起来的。那些年月，人们对领拜人一般还算满意；即便不满意，至少也把他当作一桩免不了的坏事——笑话他尽管笑话，反对却无从反对起。星期日上午的礼拜是唯一要紧的一场，全堂区都来。下午那场只有村里人来，算不得什么。
 
 ===Original===
 
@@ -14,8 +14,8 @@ The rector would not have said in so many words, like a French curé, that vespe
 Thus there was evidently no need of a curate at Underwood proper. But the parish was now a double one. Once “St. Mary’s Underwood,” it was now “Underwood-cum-Pierrepoint;” and the condition of drawing the revenues of the latter district was, that the rector should always provide for the duty in the little church at Pierrepoint, which was considered a fine specimen of early architecture, though not much adapted to modern needs. It had been usually some shabby old parson, some poor gentleman who had been a failure in life, one of those wonderful curates who are rich in nothing but children, and to whom the old, rambling, out-at-elbows parsonage house at Pierrepoint was of itself an attraction, who had taken this appointment. And it had been a great surprise to the neighbourhood when it was known that the Honourable and Reverend Eustace Thynne (to say the Reverend the Honourable, which is now the highest fashion in such matters, postponing, as is meet, secular rank to that of the Church, was unknown in those pre-Ritualistic days), a young man, an earl’s son, an entirely unexceptionable and indeed every way laudable individual, had accepted this post. A greater surprise it would be impossible to imagine. The Warrenders had been as much interested as anybody before the death in the family had made such sentiments for a time inappropriate. But Mr. Thynne had turned out a very sympathetic young clergyman. He had left his card and kind inquiries at once. He had helped to officiate at the funeral, and afterwards Minnie had been heard to say that no one had given her so true an idea of how grief ought to be borne. He had been a frequent visitor through the summer. If Theo saw little of him, that was entirely Theo’s fault. It was Mr.
 
 ===Chinese===
-
-教区牧师虽不会像法国的本堂神父那样明说晚祷“*并非义务*”（pas obligatoire），心里的想法却一样。他同妻子对来的人都很亲切，仿佛那是给他们本人赏脸。不必说，教会的种种规矩自那以后变了又变，这份通融如今早已无存。可见单就安德伍德而论，显然用不着副牧师。可这堂区如今是一份双份的。从前叫“安德伍德圣马利亚堂”，如今叫“安德伍德兼皮埃尔庞特（Underwood-cum-Pierrepoint）”；抽受后一区俸金的条件，是教区牧师须永远负责皮埃尔庞特那座小教堂的教务——那教堂被看作早期建筑的一件佳作，只是不大合现代的用途。接这份差事的，向来是某种寒碜的老牧师，某种人生失意的穷绅士，某种除了孩子一无所富的了不起的副牧师——皮埃尔庞特那座歪歪斜斜、肘部露线的老牧师宅，于他们本身就是个吸引。所以，当消息传来，说 Honourable（Honourable）·尤斯塔斯·桑恩牧师——一个年轻人，一位伯爵之子，一个毫无瑕疵、实则样样可嘉的人物——接受了这个职位时，左近一带无不诧异。（至于说“桑恩牧师· Honourable”——如今这类称呼的最高时髦，把俗世的品第照理让位于教会的圣职——在那礼仪运动未兴的年代还没人懂得。）再大的意外也无法想象了。沃伦德一家也曾同谁一样起劲地关注过，只是后来家中遭丧，这份兴头一时不合时宜了。可桑恩先生显出的是一位极体恤人心的年轻教士。他立刻留下了名帖和慰问。丧礼他也襄助主持；事后曾听明妮说，哀戚当如何承担，没有谁给过她比这更真切的示范。整个夏天他都是常客。西奥若同他见面不多，那全然是西奥自己的缘故。是桑恩
+教区牧师虽不会像法国的本堂神父那样明说晚祷“*并非义务*”（pas obligatoire），心里的想法却一样。他同妻子对来的人都很亲切，仿佛那是给他们本人赏脸。不必说，教会的种种规矩自那以后变了又变，这份通融如今早已无存。
+可见单就安德伍德而论，显然用不着副牧师。可这堂区如今是一份双份的。从前叫“安德伍德圣马利亚堂”，如今叫“安德伍德兼皮埃尔波因特（Underwood-cum-Pierrepoint）”；抽受后一区俸金的条件，是教区牧师须永远负责皮埃尔波因特那座小教堂的教务——那教堂被看作早期建筑的一件佳作，只是不大合现代的用途。接这份差事的，向来是某种寒碜的老牧师，某种人生失意的穷绅士，某种除了孩子一无所富的了不起的副牧师——皮埃尔波因特那座歪歪斜斜、肘部露线的老牧师宅，于他们本身就是个吸引。所以，当消息传来，说 尊贵的尤斯塔斯·桑恩牧师（the Honourable and Reverend Eustace Thynne）——一个年轻人，一位伯爵之子，一个毫无瑕疵、实则样样可嘉的人物——接受了这个职位时，左近一带无不诧异。（至于说“牧师·尊贵的桑恩”——如今这类称呼的最高时髦，把俗世的品第照理让位于教会的圣职——在那礼仪运动未兴的年代还没人懂得。）再大的意外也无法想象了。沃伦德一家也曾同谁一样起劲地关注过，只是后来家中遭丧，这份兴头一时不合时宜了。可桑恩先生显出的是一位极体恤人心的年轻教士。他立刻留下了名帖和慰问。丧礼他也襄助主持；事后曾听明妮说，哀戚当如何承担，没有谁给过她比这更真切的示范。整个夏天他都是常客。西奥若同他见面不多，那全然是西奥自己的缘故。是桑恩
 
 ===Original===
 
@@ -23,8 +23,8 @@ Thynne who persuaded the girls that to resume their duties in the Sunday school 
 From all this it may be divined that Minnie was in the way of following the example set her by her mother and grandmother, and the majority of women generally. She had not thought herself very likely to marry for some time back; for the county had wonderfully few young men in it, and she had no desire ever to leave home. But when Providence sent Eustace Thynne in her way, there was no reason why she should shut her eyes to that divine and benevolent intention.
 
 ===Chinese===
-
-先生劝动了两位姑娘，使她们相信重掌主日学的职分不但正当，于她们还是顶好的事——抚慰又宽心；西奥长年在外的那阵子，他常来沃伦，许多事上都替姑娘们出了力，正像西奥替马克兰夫人出力那样。当然，他待她们并没有那种不分青红皂白的献身。也犯不着那样。沃伦德太太自己完全照管得了一切，明妮的精力对她们的处境来说几乎都嫌过剩；他要过分地听候她们差遣，既无必要，也不相宜。可一个男人、一位教士所能做的使自身有用、令人愉快的一切，尤斯塔斯·桑恩都做到了。她们私下谈起他时，自然而然叫他尤斯塔斯·桑恩，尽管当面仍旧称桑恩先生。她们同他见面极多。皮埃尔庞特没什么教务，他又爱步行，她们出门时常撞见他。他的见解又极纯正，凡事不趋极端；不是福音派，更不偏向教会里那一派——那一派当时正以“皮由兹派”（Puseyists）之名开始闻于世。尤斯塔斯·桑恩没有任何过头的念头；没有一样事情上怪僻。《三十九条信纲》穿在他身上，同他那件做工极好的外衣一样妥帖；他从不忘记自己是教士，连灰格子领结都不系——教区牧师有时倒系——永远系一条白领结，打得整整齐齐，头上一顶大礼帽：在那年月，这被认为是教士的正当装束，连在乡下也是。他的政见偏于保守党；而沃伦德家，照明妮一贯的说法，是自由党；可他保守得极有分寸，这分歧几不可辨。由此可以料到，明妮正循着她母亲、她外祖母、以及天下大多数女人踏出的路走。前一阵她并不觉得自己多可能出嫁；县里的年轻男人少得出奇，她也从无意离开家。可上天既把尤斯塔斯·桑恩送到她面前，这个神圣仁慈的安排，她没有理由闭眼不看。
+先生劝动了两位姑娘，使她们相信重掌主日学的职分不但正当，于她们还是顶好的事——抚慰又宽心；西奥长年在外的那阵子，他常来沃伦，许多事上都替姑娘们出了力，正像西奥替马克兰夫人出力那样。当然，他待她们并没有那种不分青红皂白的献身。也犯不着那样。沃伦德太太自己完全照管得了一切，明妮的精力对她们的处境来说几乎都嫌过剩；他要过分地听候她们差遣，既无必要，也不相宜。可一个男人、一位教士所能做的使自身有用、令人愉快的一切，尤斯塔斯·桑恩都做到了。她们私下谈起他时，自然而然叫他尤斯塔斯·桑恩，尽管当面仍旧称桑恩先生。她们同他见面极多。皮埃尔波因特没什么教务，他又爱步行，她们出门时常撞见他。他的见解又极纯正，凡事不趋极端；不是福音派，更不偏向教会里那一派——那一派当时正以“皮由兹派”（Puseyists）之名开始闻于世。尤斯塔斯·桑恩没有任何过头的念头；没有一样事情上怪僻。《三十九条信纲》穿在他身上，同他那件做工极好的外衣一样妥帖；他从不忘记自己是教士，连灰格子领结都不系——教区牧师有时倒系——永远系一条白领结，打得整整齐齐，头上一顶大礼帽：在那年月，这被认为是教士的正当装束，连在乡下也是。他的政见偏于保守党；而沃伦德家，照明妮一贯的说法，是自由党；可他保守得极有分寸，这分歧几不可辨。
+由此可以料到，明妮正循着她母亲、她外祖母、以及天下大多数女人踏出的路走。前一阵她并不觉得自己多可能出嫁；县里的年轻男人少得出奇，她也从无意离开家。可上天既把尤斯塔斯·桑恩送到她面前，这个神圣仁慈的安排，她没有理由闭眼不看。
 
 ===Original===
 
@@ -32,8 +32,8 @@ She softened in some ways, but hardened in others, during the course of the year
 As usually happens in the forming of new bonds, the old ones were a little strained while the process was going on. Chatty, who had been very deeply interested at first, when she saw in her elder sister symptoms of a state about which she herself had entertained only the vaguest dreams, became sometimes a little tired of it, when she found one of the results to be a growing inclination to get rid of herself. When they went out together to visit a pensioner, if they met Mr. Thynne (as they often did) on the road, Minnie would stop at the end of the lane. “Will you just run in and see how old Sarah is?” she would say to Chatty. “Two of us in such a little place is too much for the poor old dear;” and Mr. Thynne would remark, in a low voice, that Miss Warrender was so considerate (if everybody would be as considerate!), and linger and talk, while Chatty went and informed herself about all old Sarah’s ills. This, however, the younger sister could have borne; but when she found, on rejoining the pair, that they had been discussing Theo, and that Minnie had been asking Mr. Thynne’s advice, and that he entirely agreed with her, and thought she was quite right about Lady Markland, Chatty’s spirit rose. “I would not talk about Theo to anyone,” she said, indignantly. “Who do you call anyone? Mr. Thynne takes a great interest in all of us, and he is a clergyman, and of whom should one ask advice if not of a clergyman?” Minnie replied, with triumphant logic. “If he was a bishop, I would not talk over Theo; not with him, nor anyone,” Chatty replied. She had always been inclined to take Theo’s part, and she became his partisan in these new circumstances, standing up for him through thick and thin.
 
 ===Chinese===
-
-这一年里，她有的地方软了，有的地方反倒硬了。凡尤斯塔斯·桑恩同她一致的题目——那正是她社交信条的主要条款——她比从前更坚决，背后有他的道义撑腰：连一点怀疑的可能都不容。这使她对西奥更加严厉，因为在一切体统问题上，桑恩先生都同她一条心，全心全意。新结一经缔结，旧结在过程中总要绷紧一点，这也是常理。查蒂起先极感兴趣——她在姐姐身上看出的那种状态的征候，她自己连最朦胧的梦都不曾做过——后来却时有厌倦，因为她发现其后果之一，是姐姐越来越想把她打发开。两人一同出去看望领抚恤的老人，路上若撞见桑恩先生（常撞见），明妮便在巷子口站住。“你跑进去看看老萨拉好不好？”她对查蒂说。“咱们俩一块儿挤进那么个小屋，可怜的老太太吃不消。”桑恩先生便低声感叹，说沃伦德小姐真是体贴（人人都这么体贴就好了！），流连着攀谈，查蒂则进去把老萨拉的一身毛病问个周详。这个，做妹妹的倒还受得住；可待她回到那两人跟前，发觉他们方才议论的是西奥，明妮讨了桑恩先生的指教，而他完全赞成她、认为她在马克兰夫人的事上一点不错——查蒂的血性起来了。“我不愿同任何人谈论西奥。”她愤愤地说。“你叫谁‘任何人’？桑恩先生对咱们全家都极关切，他又是位牧师，不同牧师讨教，同谁讨教？”明妮答道，逻辑上大获全胜。“他就是主教，我也不议西奥；不同他，也不同任何人。”查蒂答道。她一向倾向于护着西奥；在这新的局面里，她更成了他的党羽，死心塌地替他撑腰。
+这一年里，她有的地方软了，有的地方反倒硬了。凡尤斯塔斯·桑恩同她一致的题目——那正是她社交信条的主要条款——她比从前更坚决，背后有他的道义撑腰：连一点怀疑的可能都不容。这使她对西奥更加严厉，因为在一切体统问题上，桑恩先生都同她一条心，全心全意。
+新结一经缔结，旧结在过程中总要绷紧一点，这也是常理。查蒂起先极感兴趣——她在姐姐身上看出的那种状态的征候，她自己连最朦胧的梦都不曾做过——后来却时有厌倦，因为她发现其后果之一，是姐姐越来越想把她打发开。两人一同出去看望领抚恤的老人，路上若撞见桑恩先生（常撞见），明妮便在巷子口站住。“你跑进去看看老萨拉好不好？”她对查蒂说。“咱们俩一块儿挤进那么个小屋，可怜的老太太吃不消。”桑恩先生便低声感叹，说沃伦德小姐真是体贴（人人都这么体贴就好了！），流连着攀谈，查蒂则进去把老萨拉的一身毛病问个周详。这个，做妹妹的倒还受得住；可待她回到那两人跟前，发觉他们方才议论的是西奥，明妮讨了桑恩先生的指教，而他完全赞成她、认为她在马克兰夫人的事上一点不错——查蒂的血性起来了。“我不愿同任何人谈论西奥。”她愤愤地说。“你叫谁‘任何人’？桑恩先生对咱们全家都极关切，他又是位牧师，不同牧师讨教，同谁讨教？”明妮答道，逻辑上大获全胜。“他就是主教，我也不议西奥；不同他，也不同任何人。”查蒂答道。她一向倾向于护着西奥；在这新的局面里，她更成了他的党羽，死心塌地替他撑腰。
 
 ===Original===
 
@@ -44,8 +44,11 @@ Mr. Thynne was not ineligible, like most curates. It was not for poverty, or be
 “There could be no doubt about Mr.
 
 ===Chinese===
-
-在巷子里来来回回探望老萨拉的那些小差事中——明妮同她的教士爱人缓缓漫步的当口——查蒂开始有了自己的小小主见，开始一点一点挣脱姐姐那笼罩一切的影响，那影响先前塑造了她的全部生活。一缕怅惘开始飘过查蒂温柔的心，一阵阵好奇的微颤开始掠过它。她眼下的处境，大有可想。明妮——她对那种痴态从无半点耐性，对女仆们和她们的小伙子向来严厉——正同桑恩先生在前头并肩缓行；西奥——向来那样专横——心思全交给了马克兰夫人，在家待的那点工夫里，寻常话头根本同他说不得！这两个人日日在眼前，很难设想查蒂不曾时时自问：于她，是不是也有那么一个人，那人一出现，一切就会改观？于是，在冬日的幽暗里，她头一回对沃伦起了不耐，也同母亲一样，盼起换换环境来。桑恩先生不像多数副牧师那样条件寒碜。他接下皮埃尔庞特的这份副牧师职，不是为穷，也不是因为无路可去。有一份家族圣俸正等着他，相当优厚的一份；另有一位伯父留了他一些钱；而且他既是牧师，又是 Honourable。如前所见，论到门第，明妮自有主张。她不把贵族太放在眼里。她认为乡绅才是英格兰的支柱与救星。不过，一位平平常常的太太或小姐，在不认识的人眼里可能是任何人——奶牛场主的女儿也好，最古老世家的苗裔也好——姓名前那个 Honourable 却立刻把你认作身居某个位置。“论这一层，”她说，“这可是个好东西；那是一种成色的戳记，你知道。”“有时它也盖在很假的成色上，明妮。”“哦，那倒不见得，”明妮涨红了脸，愤然说，“不比别的名分更容易出错。贵族堕落，不见得比旁人多，兴许还少些：可它确实给一种身价。有了它，人家就知道你系出谁家，知道你们多少总是好人家的。我喜欢它这个。”“桑恩先生本人的成色，那是无可置疑的，亲
+在巷子里来来回回探望老萨拉的那些小差事中——明妮同她的教士爱人缓缓漫步的当口——查蒂开始有了自己的小小主见，开始一点一点挣脱姐姐那笼罩一切的影响，那影响先前塑造了她的全部生活。一缕怅惘开始飘过查蒂温柔的心，一阵阵好奇的微颤开始掠过它。她眼下的处境，大有可想。明妮——她对那种痴态从无半点耐性，对女仆们和她们的小伙子向来严厉——正同桑恩先生在前头并肩缓行；西奥——向来那样专横——心思全交给了马克兰夫人，在家待的那点工夫里，寻常话头根本同他说不得！这两个人日日在眼前，很难设想查蒂不曾时时自问：于她，是不是也有那么一个人，那人一出现，一切就会改观？于是，在冬日的幽暗里，她头一回对沃伦起了不耐，也同母亲一样，盼起换换环境来。
+桑恩先生不像多数副牧师那样条件寒碜。他接下皮埃尔波因特的这份副牧师职，不是为穷，也不是因为无路可去。有一份家族圣俸正等着他，相当优厚的一份；另有一位伯父留了他一些钱；而且他既是牧师，又冠着“尊贵的”荣衔。如前所见，论到门第，明妮自有主张。她不把贵族太放在眼里。她认为乡绅才是英格兰的支柱与救星。不过，一位平平常常的太太或小姐，在不认识的人眼里可能是任何人——奶牛场主的女儿也好，最古老世家的苗裔也好——姓名前那个“尊贵的”荣衔却立刻把你认作身居某个位置。“论这一层，”她说，“这可是个好东西；那是一种成色的戳记，你知道。”
+“有时它也盖在很假的成色上，明妮。”
+“哦，那倒不见得，”明妮涨红了脸，愤然说，“不比别的名分更容易出错。贵族堕落，不见得比旁人多，兴许还少些：可它确实给一种身价。有了它，人家就知道你系出谁家，知道你们多少总是好人家的。我喜欢它这个。”
+“桑恩先生本人的成色，那是无可置疑的，亲
 
 ===Original===
 
@@ -54,8 +57,9 @@ Thynne, anyway, my dear.”
 Mr. Thynne declared himself in summer, after the year of mourning was over, and when even Miss Warrender felt that it was permitted to be lively, and wear white dresses, though with black ribbons, of course; and as the family living fell vacant immediately, the wedding took place almost at once. It made a great sensation in the parish, it need not be said; and while the few people in Pierrepoint gave the curate a teapot, in Underwood there was a great agitation in the Sunday school and much collecting to buy a fine big Bible, with a great deal of gilding outside, for Miss Warrender, which was given to her at a tea in the schoolroom, with a speech from the rector, who was chary of public speaking, and had to be egged up to it by many little moral pricks from his wife. It was considered a very suitable present for a young lady who was going to marry a clergyman, just as the teapot was most suitable for a young clergyman about to be married. In those days there was not the rain of marriage presents from everybody within reach which are the painful fashion now.
 
 ===Chinese===
-
-爱的的。”“我几时说我想的是桑恩先生了。”明妮说着，满脸通红，把话截住，匆匆走开了。而且说真的，她想的原不是桑恩先生，倒是一位未来的桑恩太太，想她比那些没有那个漂亮而无害的前缀的太太们，能占多少便宜。她断定：这无疑是一桩优势。出了本县，很可能谁也不知道你是谁：可 Honourable 是绝不会认错的。这一发现之后，她对贵族总的看法也渐渐变了，认准了家里有个头衔，样样都好。这一点再无可疑。它白纸黑字印在《德布雷特贵族年鉴》（Debrett）里，人人都能核实它的真伪与古老，都能指认这一门的子嗣与亲眷。这也有不便处，尤其是在年岁上头；可终究是优势；再说，对于嫁进贵族门第的人，连那点不便也不存在。服丧一年期满之后，到了夏天，桑恩先生表白了；那时连沃伦德小姐也觉得，欢快一点是准许的了，白裙子也穿得了——自然缀着黑缎带；家族圣俸恰在此时出缺，婚礼几乎是随即就办了。不必说，这在堂区轰动一时；皮埃尔庞特为数不多的教民送给副牧师一把茶壶，安德伍德的主日学里则掀起一场大骚动，众人凑款，给沃伦德小姐买了一部精美的大圣经，外皮烫金累累；在教室的茶会上颁赠，教区牧师还致了辞——他素来惜于当众开口，是被妻子用许多小小的道义针刺一步步逼上去的。这被看作送给一位将嫁牧师的小姐的极合宜的礼物，正如那把茶壶于一位将娶亲的年轻牧师再合适不过。那些年月，还没有如今这派叫人为难的时兴——方圆百里人人倾泻结婚贺礼。
+爱的。”
+“我几时说我想的是桑恩先生了。”明妮说着，满脸通红，把话截住，匆匆走开了。而且说真的，她想的原不是桑恩先生，倒是一位未来的桑恩太太，想她比那些没有那个漂亮而无害的前缀的太太们，能占多少便宜。她断定：这无疑是一桩优势。出了本县，很可能谁也不知道你是谁：可冠着“尊贵的”荣衔的人是绝不会认错的。这一发现之后，她对贵族总的看法也渐渐变了，认准了家里有个头衔，样样都好。这一点再无可疑。它白纸黑字印在《德布雷特贵族年鉴》（Debrett）里，人人都能核实它的真伪与古老，都能指认这一门的子嗣与亲眷。这也有不便处，尤其是在年岁上头；可终究是优势；再说，对于嫁进贵族门第的人，连那点不便也不存在。
+服丧一年期满之后，到了夏天，桑恩先生表白了；那时连沃伦德小姐也觉得，欢快一点是准许的了，白裙子也穿得了——自然缀着黑缎带；家族圣俸恰在此时出缺，婚礼几乎是随即就办了。不必说，这在堂区轰动一时；皮埃尔波因特为数不多的教民送给副牧师一把茶壶，安德伍德的主日学里则掀起一场大骚动，众人凑款，给沃伦德小姐买了一部精美的大圣经，外皮烫金累累；在教室的茶会上颁赠，教区牧师还致了辞——他素来惜于当众开口，是被妻子用许多小小的道义针刺一步步逼上去的。这被看作送给一位将嫁牧师的小姐的极合宜的礼物，正如那把茶壶于一位将娶亲的年轻牧师再合适不过。那些年月，还没有如今这派叫人为难的时兴——方圆百里人人倾泻结婚贺礼。
 
 ===Original===
 
@@ -64,8 +68,9 @@ This withdrew Minnie’s thoughts in great measure from the other events which w
 After the wedding guests had departed Warrender ordered his horse to be brought round, as usual. He had, of course, been occupied all the morning with his own family, and with the marriage and the entertainment afterwards. Geoff had got a holiday, which he prized very much. (Lady Markland and the boy had been asked, of course, to the wedding, but it was perhaps a relief to all that they declined to come.) And if there ever was a moment in which Mrs. Warrender wanted her son it was that day. She was tired out, and in the nervous state to which the best of us are liable at agitating moments.
 
 ===Chinese===
-
-不过明妮的嫁妆极其出色、扎实，不出所料，尽是实惠的衣裳；绸衣很讲究，晚宴服虽肃穆——她认为正合牧师太太的身份——却也体面得*哪儿都穿得出*。倘若依了她，她离家度蜜月的那身行头会是淡紫配黑花边——十足的第二期丧服。可不但母亲和妹妹，连威尔伯福斯太太、甚至桑恩先生本人——他不待见穿孝的新娘——都极力反对，她只好让步。“对逝去的亲人，我主张处处敬重；但凡事有度。”新郎说。威尔伯福斯太太则声称，她自己虽是保守党、是往昔的坚定卫道士，却也觉得亲爱的明妮有时稍稍过了头——尽管沃伦德家是自由党。所有亲人这般立场坚定，结果是：明妮离开沃伦时，穿了一身赤褐色，很衬她——比新娘裙和头纱的那一身白衬得多。这一来，明妮的心思便从那些正在酝酿的事变上大大移开了；最后，在诸多巨变的前夜——那些巨变把沃伦德家的生活翻了个底朝天——她干脆整个人离开了。她自然忙坏了：丈夫，新环境，在新堂区新家安顿下来的那桩甜蜜的忙乱。她离她们又远，半天的路程，频频走动便不可能了。前面说过，倘若明妮没有出嫁，沃伦德家的日子会不会全然两样——这一点，我们不敢妄下己见。贺客散尽后，沃伦德照例吩咐备马。一上午他自然都在忙自家的事：婚礼，随后的喜宴。杰夫得了一天假，宝贝得很。（马克兰夫人和孩子自然也在被邀之列，可他们谢绝了——于各方，这多半都是一种解脱。）倘若说什么时候沃伦德太太最需要儿子，那就是这一天。她累散了架，正处在再好的人激动之余也难免的那种神经过敏里。
+不过明妮的嫁妆极其出色、扎实，不出所料，尽是实惠的衣裳；绸衣很讲究，晚宴服虽肃穆——她认为正合牧师太太的身份——却也体面得*哪儿都穿得出*。倘若依了她，她离家度蜜月的那身行头会是淡紫配黑花边——十足的第二期丧服。可不但母亲和妹妹，连威尔伯福斯太太、甚至桑恩先生本人——他不待见穿孝的新娘——都极力反对，她只好让步。“对逝去的亲人，我主张处处敬重；但凡事有度。”新郎说。威尔伯福斯太太则声称，她自己虽是保守党、是往昔的坚定卫道士，却也觉得亲爱的明妮有时稍稍过了头——尽管沃伦德家是自由党。所有亲人这般立场坚定，结果是：明妮离开沃伦时，穿了一身赤褐色，很衬她——比新娘裙和头纱的那一身白衬得多。
+这一来，明妮的心思便从那些正在酝酿的事变上大大移开了；最后，在诸多巨变的前夜——那些巨变把沃伦德家的生活翻了个底朝天——她干脆整个人离开了。她自然忙坏了：丈夫，新环境，在新堂区新家安顿下来的那桩甜蜜的忙乱。她离她们又远，半天的路程，频频走动便不可能了。前面说过，倘若明妮没有出嫁，沃伦德家的日子会不会全然两样——这一点，我们不敢妄下己见。
+贺客散尽后，沃伦德照例吩咐备马。一上午他自然都在忙自家的事：婚礼，随后的喜宴。杰夫得了一天假，宝贝得很。（马克兰夫人和孩子自然也在被邀之列，可他们谢绝了——于各方，这多半都是一种解脱。）倘若说什么时候沃伦德太太最需要儿子，那就是这一天。她累散了架，正处在再好的人激动之余也难免的那种神经过敏里。
 
 ===Original===
 
@@ -82,8 +87,17 @@ She thought that he wavered for an instant, but if so it was only for an instant
 He gave her another look, and the red became crimson.
 
 ===Chinese===
-
-明妮同母亲也许算不上完全贴心；可沃伦德太太想象力极丰，一半被每桩家庭大事唤起的旧忆牵动，一半被对将来不可避免的悬想牵动，格外需要温存与儿女的孝养。看见那匹黑马被牵到门前，她心里一酸。她穿着为明妮婚礼备的那身灰裙走到门口，迎着走进厅堂的儿子。“哦，西奥，今天你还要离开我们？我以为你今天总会陪陪我们的。”她说，那嗓音落在苛刻的听者耳里，难免要说是幽怨。实际上那是疲惫，是乏极，是渴望儿子的爱怜与宽慰；可另一种解释也不是全无来由。“今天凭什么就要留，比别的日子多凭什么？”他说。“这还用我说吗，西奥。天晚了；*那边*总不至于今天非你不可吧。”这话沃伦德太太说得失策；可再伤己，女人也不可能时时明智。他闻言即愠，看了她一眼。“倘若我偏不这么想呢？”他说，“又倘若我去——照你说——*那边*，是图我自己的乐意呢？”“我没有恶意。”沃伦德太太说。“我没有拦过你。我常常盼你多在家待待：可我一个字没说过，西奥——你知道我从没说过一个字。”“我实在想不出，母亲，有什么可说的。”她好不容易才忍住，可终究忍住了。“有几件事，”她说，“我望你放在心上——我禁不住觉得有好几件；可今天，亲爱的西奥，查蒂和我都蔫蔫的。下午陪陪我们吧。于我们会大有好处。”她以为他动摇了一瞬；若有，也只是一瞬。“我才不信。”他说。“留着只会吵架；勉强来的东西有什么用？再说，一年三百六十天，偏偏今天，是我最想去的一天。这是我最好的机会”——说到这里他停住，望着她，红晕爬上脸来。“我还当杰夫要出门度假去呢。”他又看了她一眼，那红变成了深红。
+明妮同母亲也许算不上完全贴心；可沃伦德太太想象力极丰，一半被每桩家庭大事唤起的旧忆牵动，一半被对将来不可避免的悬想牵动，格外需要温存与儿女的孝养。看见那匹黑马被牵到门前，她心里一酸。她穿着为明妮婚礼备的那身灰裙走到门口，迎着走进厅堂的儿子。“哦，西奥，今天你还要离开我们？我以为你今天总会陪陪我们的。”她说，那嗓音落在苛刻的听者耳里，难免要说是幽怨。实际上那是疲惫，是乏极，是渴望儿子的爱怜与宽慰；可另一种解释也不是全无来由。
+“今天凭什么就要留，比别的日子多凭什么？”他说。
+“这还用我说吗，西奥。天晚了；*那边*总不至于今天非你不可吧。”
+这话沃伦德太太说得失策；可再伤己，女人也不可能时时明智。他闻言即愠，看了她一眼。
+“倘若我偏不这么想呢？”他说，“又倘若我去——照你说——*那边*，是图我自己的乐意呢？”
+“我没有恶意。”沃伦德太太说。“我没有拦过你。我常常盼你多在家待待：可我一个字没说过，西奥——你知道我从没说过一个字。”
+“我实在想不出，母亲，有什么可说的。”
+她好不容易才忍住，可终究忍住了。“有几件事，”她说，“我望你放在心上——我禁不住觉得有好几件；可今天，亲爱的西奥，查蒂和我都蔫蔫的。下午陪陪我们吧。于我们会大有好处。”
+她以为他动摇了一瞬；若有，也只是一瞬。“我才不信。”他说。“留着只会吵架；勉强来的东西有什么用？再说，一年三百六十天，偏偏今天，是我最想去的一天。这是我最好的机会”——说到这里他停住，望着她，红晕爬上脸来。
+“我还当杰夫要出门度假去呢。”
+他又看了她一眼，那红变成了深红。
 
 ===Original===
 
@@ -97,5 +111,11 @@ But the house looked very dreary as they went back to it, with all the confusion
 But Theo! What was he doing? Where was he carrying the heart that beat so high, that would be silent no longer? Was he going to lay it at the feet of a woman who would spurn it? When would he come back, and how? Already they began to listen, though he had scarcely set out, for the sound of his return﻿—in joy or in despair, who could say?
 
 ===Chinese===
-
-“那正是缘故。”他高深莫测地说，朝她微微一挥手，出门去了。“回来吃晚饭吗，西奥？”他临上马回头，居高临下望着她。“也许我很快就回来。”他说——“多半会；可别管我，怎么都别管。我只求一样：让我独自待着，劳驾。”查蒂也出来了；母女俩仙立门前，望他纵马远去，消失在树影里。“我看他这一趟，怕是去——闯他的运命了。”母亲忍着哽咽说。“哦，妈妈！”单纯的查蒂说，“我想去为他祷告，可不知道求什么。”“我也不知道。”沃伦德太太说。“上帝保佑他——人能说的只有这一句。”可回到宅子里，满目萧然：喜宴的杯盘狼藉，宾客散尽的痕迹。几个钟头前还那样喜气洋洋的这团热闹，如今看着好不凄凉，她们几乎不知道该往哪儿坐。可西奥呢！他在做什么？他正把那颗跳得这样高、再不肯沉默的心，捧往何处？他要把它放到一双会践踏它的脚下吗？他几时回来？怎么回来？他人刚上路，她们已开始侧耳听他归来的蹄声——是载着欢喜，还是载着绝望，谁说得准？
+“那正是缘故。”他高深莫测地说，朝她微微一挥手，出门去了。
+“回来吃晚饭吗，西奥？”
+他临上马回头，居高临下望着她。“也许我很快就回来。”他说——“多半会；可别管我，怎么都别管。我只求一样：让我独自待着，劳驾。”
+查蒂也出来了；母女俩伫立门前，望他纵马远去，消失在树影里。“我看他这一趟，怕是去——闯他的运命了。”母亲忍着哽咽说。
+“哦，妈妈！”单纯的查蒂说，“我想去为他祷告，可不知道求什么。”
+“我也不知道。”沃伦德太太说。“上帝保佑他——人能说的只有这一句。”
+可回到宅子里，满目萧然：喜宴的杯盘狼藉，宾客散尽的痕迹。几个钟头前还那样喜气洋洋的这团热闹，如今看着好不凄凉，她们几乎不知道该往哪儿坐。
+可西奥呢！他在做什么？他正把那颗跳得这样高、再不肯沉默的心，捧往何处？他要把它放到一双会践踏它的脚下吗？他几时回来？怎么回来？他人刚上路，她们已开始侧耳听他归来的蹄声——是载着欢喜，还是载着绝望，谁说得准？

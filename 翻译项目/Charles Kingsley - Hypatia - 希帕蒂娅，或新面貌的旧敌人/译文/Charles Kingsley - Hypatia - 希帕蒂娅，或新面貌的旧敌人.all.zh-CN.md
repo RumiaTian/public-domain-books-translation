@@ -46,9 +46,10 @@ It was the temptation of a fiend! He had entered the unhallowed precincts, where
 Filled with such fearful questionings, half-inarticulate and vague, like the thoughts of a child, the untutored youth went wandering on, till he reached the edge of the cliff below which lay his home. It lay pleasantly enough, that lonely Laura, or lane of rude cyclopean cells, under the perpetual shadow of the southern wall of crags, amid its grove of ancient date-trees. A branching cavern in the cliff supplied the purposes of a chapel, a storehouse, and a hospital; while on the sunny slope across the glen lay the common gardens of the brotherhood, green with millet, maize, and beans, among which a tiny streamlet, husbanded and guided with the most thrifty care, wandered down from the cliff foot, and spread perpetual verdure over the little plot which voluntary and fraternal labour had painfully redeemed from the inroads of the all-devouring sand. For that garden, like everything else in the Laura, except each brother's seven feet of stone sleeping-hut, was the common property, and therefore the common care and joy of all. For the common good, as well as for his own, each man had toiled up the glen with his palm-leaf basket of black mud from the river Nile, over whose broad sheet of silver the glen's mouth yawned abrupt. For the common good, each man had swept the ledges clear of sand, and sown in the scanty artificial soil, the harvest of which all were to share alike. To buy clothes, books, and chapel furniture for the common necessities, education, and worship, each man sat, day after day, week after week, his mind full of high and heavenly thoughts, weaving the leaves of their little palm-copse into baskets, which an aged monk exchanged for goods with the more prosperous and frequented monasteries of the opposite bank. Thither Philammon rowed the old man over, week by week, in a light canoe of papyrus, and fished, as he sat waiting for him, for the common meal. A simple, happy, gentle life was that of the Laura, all portioned out by rules and methods, which were held hardly less sacred than those of the Scriptures, on which they were supposed (and not so wrongly either) to have been framed. Each man had food and raiment, shelter on earth, friends and counsellors, living trust in the continual care of Almighty God; and, blazing before his eyes, by day and night, the hope of everlasting glory beyond all poets' dreams.﻿… And what more would man have had in those days? Thither they had fled out of cities, compared with which Paris is earnest and Gomorrha chaste﻿—out of a rotten, infernal, dying world of tyrants and slaves, hypocrites and wantons﻿—to ponder undisturbed on duty and on judgment, on death and eternity, heaven and hell; to find a common creed, a common interest, a common hope, common duties, pleasures, and sorrows.﻿… True, they had many of them fled from the post where God had placed them, when they fled from man into the Thebaid waste.﻿… What sort of post and what sort of an age they were, from which those old monks fled, we shall see, perhaps, before this tale is told out.
 
 ===Chinese===
+
 这是恶鬼的试探！他已踏入了那不洁的禁地，那里群魔仍在他们古老的圣龛旁徘徊；他任自己的双眼吞咽了异教徒的种种可憎之物，从而给魔鬼留了地步。他要奔回家去，把这一切都向父亲忏悔。他会按他所应得的责罚他，为他祈祷，宽恕他。然而他能向他全盘托出吗？他能不能、敢不敢向他忏悔全部的真相——那对学问奥秘无法餍足的渴求——那要去看那伟大喧腾的人世间的渴望，这渴望在他心中一月一月地慢慢滋长，直到此刻才显出这可怖的模样？他再也无法在这沙漠里待下去了。这个把一切灵魂送下地狱的世界——果真如修士们所说的那样坏么？必然是的，否则怎会结出这样的果子？但这念头太可怖了，不能只凭人言轻信。不；他必须亲自去看一看。
 
-胸中满怀着这些可怖的疑问——半是含混难明、半是朦胧恍惚，正如孩童的心绪一般——这个未受教化的少年一路信步而行，直走到一道崖沿，他的家便在崖下。那座孤零零的劳拉，或者说那条由粗陋巨石小屋连成的巷道，坐落在巉崖南壁永远不散的阴影里，掩映在一片古老的枣椰林中，倒也颇为宜人。崖壁上一处分叉的窟穴，兼作礼拜堂、仓库与医院之用；而在幽谷对岸向阳的坡上，是弟兄们共有的园子，绿油油地长着粟米、玉米与豆子；一条涓涓细流被极其俭省地节蓄、引导，从崖脚蜿蜒而下，在那块由自愿的手足之劳辛辛苦苦从吞噬一切的流沙口中夺回的小小地块上，铺开一片长青的绿意。因为那园子，正如劳拉里的一切别的事物——除了每位弟兄那七英尺长的石造卧铺——都是众人共有的产业，因而也是众人共同的操劳与喜乐。为了公益，也为自己，每个人都曾挎着棕榈叶编的篮子，装着尼罗河里的黑泥，吃力地爬上那道幽谷；那幽谷的谷口陡然张开，正对着江面浩荡如银的尼罗河。为了公益，每个人都曾把岩架上的沙扫净，在那点贫瘠的人工土壤里下种，到收获时人人有份、不分彼此。为了购置衣物、书籍和礼拜堂的陈设，以满足共同的日用、教育与敬拜之需，每个人日复一日、周复一周地坐着，心中满怀崇高属天的意念，把他们那小片棕榈林的叶子编成篮子，再由一位年长的修士拿到对岸那些更繁盛、香火更旺的修院去换取货物。每周，菲拉蒙便划着一只轻巧的纸莎草独木舟，把那老人送过江去；自己坐在那里等他时，便为公共的饭食而捕鱼。劳拉里的生活便是如此简单、快乐、温厚，一切都被规章与法度划分得井井有条，而这些规章法度被看得几乎与《圣经》（Scriptures）同等神圣——人们还以为（也不算太错）它们正是依据《圣经》制定的。人人都有衣食、有地上的栖身之所、有朋友与谋士，有活的信心信靠全能上帝恒常的看顾；更有那在他眼前日夜灼灼放光的、超越一切诗人所梦的永世荣耀的盼望。……在那个年月，人还能奢求什么呢？他们逃离的那些城，相形之下连巴黎（Paris）都算得上端庄、所多玛与蛾摩拉（Gomorrha）都算得上贞洁了——他们从一个由暴君与奴隶、伪君子与荡妇所组成的腐烂、地狱般、垂死的世界里逃出来——好不受打扰地深思本分与审判、死亡与永恒、天堂与地狱；好寻得一个共同的信条、共同的利益、共同的盼望、共同的责任、欢乐与哀愁。……诚然，他们当中有许多人，从人群逃入底比斯（Thebaid）荒漠时，其实是逃离了上帝所安置他们的本位。……那些老修士所逃离的，究竟是怎样的本位、怎样的时代——待这部故事讲完之前，我们也许便能见分晓。
+胸中满怀着这些可怖的疑问——半是含混难明、半是朦胧恍惚，正如孩童的心绪一般——这个未受教化的少年一路信步而行，直走到一道崖沿，他的家便在崖下。那座孤零零的劳拉，或者说那条由粗陋巨石小屋连成的巷道，坐落在巉崖南壁永远不散的阴影里，掩映在一片古老的枣椰林中，倒也颇为宜人。崖壁上一处分叉的窟穴，兼作礼拜堂、仓库与医院之用；而在幽谷对岸向阳的坡上，是弟兄们共有的园子，绿油油地长着粟米、玉米与豆子；一条涓涓细流被极其俭省地节蓄、引导，从崖脚蜿蜒而下，在那块由自愿的手足之劳辛辛苦苦从吞噬一切的流沙口中夺回的小小地块上，铺开一片长青的绿意。因为那园子，正如劳拉里的一切别的事物——除了每位弟兄那七英尺长的石造卧铺——都是众人共有的产业，因而也是众人共同的操劳与喜乐。为了公益，也为自己，每个人都曾挎着棕榈叶编的篮子，装着尼罗河里的黑泥，吃力地爬上那道幽谷；那幽谷的谷口陡然张开，正对着江面浩荡如银的尼罗河。为了公益，每个人都曾把岩架上的沙扫净，在那点贫瘠的人工土壤里下种，到收获时人人有份、不分彼此。为了购置衣物、书籍和礼拜堂的陈设，以满足共同的日用、教育与敬拜之需，每个人日复一日、周复一周地坐着，心中满怀崇高属天的意念，把他们那小片棕榈林的叶子编成篮子，再由一位年长的修士拿到对岸那些更繁盛、香火更旺的修院去换取货物。每周，菲拉蒙便划着一只轻巧的纸莎草独木舟，把那老人送过江去；自己坐在那里等他时，便为公共的饭食而捕鱼。劳拉里的生活便是如此简单、快乐、温厚，一切都被规章与法度划分得井井有条，而这些规章法度被看得几乎与《圣经》（Scriptures）同等神圣——人们还以为（也不算太错）它们正是依据《圣经》制定的。人人都有衣食、有地上的栖身之所、有朋友与谋士，有活的信心信靠全能上帝恒常的看顾；更有那在他眼前日夜灼灼放光的、超越一切诗人所梦的永世荣耀的盼望。……在那个年月，人还能奢求什么呢？他们逃离的那些城，相形之下连巴黎（Paris）都算得上端庄、蛾摩拉（Gomorrha）都算得上贞洁了——他们从一个由暴君与奴隶、伪君子与荡妇所组成的腐烂、地狱般、垂死的世界里逃出来——好不受打扰地深思本分与审判、死亡与永恒、天堂与地狱；好寻得一个共同的信条、共同的利益、共同的盼望、共同的责任、欢乐与哀愁。……诚然，他们当中有许多人，从人群逃入底比斯（Thebaid）荒漠时，其实是逃离了上帝所安置他们的本位。……那些老修士所逃离的，究竟是怎样的本位、怎样的时代——待这部故事讲完之前，我们也许便能见分晓。
 
 ===Original===
 "Thou art late, son," said the abbot, steadfastly working away at his palm-basket, as Philammon approached.
@@ -224,9 +225,10 @@ Silently they paced together down the glen to the lonely beach of the great stre
 A few minutes more, and the youth and his canoe were lessening down the rapid stream in the golden summer twilight. Again a minute, and the swift southern night had fallen, and all was dark but the cold glare of the moon on the river, and on the rock-faces, and on the two old men, as they knelt upon the beach, and with their heads upon each other's shoulders, like two children, sobbed and prayed together for the lost darling of their age.
 
 ===Chinese===
+
 菲拉蒙满眼是惊奇、是欣喜、是悲伤、几乎也是恐惧的泪，迟迟不肯上前。
 
-「别——来吧。何必因一重重道别，伤了你弟兄们和我们这些人的心呢！到仓库去，取一周干枣与粟米的口粮。纸莎草船泊在渡口；你便乘它顺流而下。等我们需要时，主自会再给我们补上一只。在河上，除了上帝的修士，不可与任何人交谈。下行五日路程之后，打听亚历山大城运河的入口。一进城，随便哪位修士都能把你领到大主教那里。托某个圣洁之口，把你平安的消息传回来。来吧。」
+「别——来吧。何必因一重重道别，伤了你弟兄们和我们这些人的心呢！到仓库去，取一周干枣与粟米的口粮。纸莎草船泊在渡口；你便乘它顺流而下。等我们需要时，主自会再给我们补上一只。在河上，除了上帝的修士，不可与任何人交谈。下行五日路程之后，打听亚历山大城运河的入口。一进城，随便哪位修士都能把你领到宗主教那里。托某个圣洁之口，把你平安的消息传回来。来吧。」
 
 他们三人一同默默地沿幽谷而下，走到那条大河孤寂的岸滩。庞波已在彼处，他一头白发在初升的月色里闪着光，正用那双迟缓而无力的手臂，把那只轻巧的独木舟推下水。菲拉蒙扑倒在两位老人脚下，泪如雨下，恳求他们的饶恕与祝福。
 
@@ -258,7 +260,8 @@ She has lifted her eyes off her manuscript; she is looking out with kindling cou
 “Ay. To believe in the old creeds, while everyone else is dropping away from them.﻿ ﻿… To believe in spite of disappointments.﻿ ﻿… To hope against hope.﻿ ﻿… To show oneself superior to the herd, by seeing boundless depths of living glory in myths which have become dark and dead to them.﻿ ﻿… To struggle to the last against the new and vulgar superstitions of a rotting age, for the faith of my forefathers, for the old gods, the old heroes, the old sages who gauged the mysteries of heaven and earth﻿—and perhaps to conquer﻿—at least to have my reward! To be welcomed into the celestial ranks of the heroic﻿—to rise to the immortal gods, to the ineffable powers, onward, upward ever, through ages and through eternities, till I find my home at last, and vanish in the glory of the Nameless and the Absolute One!﻿ ﻿…”
 
 ===Chinese===
-她已从手稿上抬起眼；她容光焕发，望着博物院那些花园；她那成熟的、卷曲的希腊式的唇——那种嘴唇如今我们再也见不到了，哪怕在她自家的妻妹之中也见不到——微微张开。她在对自己说话。听！
+
+她已从手稿上抬起眼；她容光焕发，望着博物院那些花园；她那成熟的、卷曲的希腊式的唇——那种嘴唇如今我们再也见不到了，哪怕在她自家的女眷之中也见不到——微微张开。她在对自己说话。听！
 
 「是的。那里的雕像已经残破了。那些图书馆已被劫掠了。那些凉亭已沉默了。那些神谕已喑哑了。然而——谁说英雄与贤哲的古老信仰已经死了？美是永远不会死的。众神若已弃绝他们的神谕，却并未弃绝那些向往他们的灵魂。他们若已不再引导万邦，却并未停止对他们自己的选民说话。他们若已抛弃了庸众，却并未抛弃希帕蒂娅（Hypatia）。
 
@@ -300,9 +303,10 @@ She sighed. “How do you know that they have not come to you, as Critias and Al
 And her voice took a tone which made it somewhat uncertain whether, in spite of all the lofty impassibility which she felt bound to possess, she did not hate Pelagia with a most human and mundane hatred.
 
 ===Chinese===
+
 「奴隶的食物！」他答道，「也罢，我吃，且为吃而惭愧。慢着，我告诉过你没有？今早数学馆里新来了六个学生。它在长！在蔓延！我们终会得胜！」
 
-她叹了口气。「你怎么知道他们不是像克里提亚斯（Critias）和阿尔基比亚德斯（Alcibiades）去找苏格拉底（Socrates）那样，来找你学的不过是世俗的、政治的德行罢了？奇怪！人竟甘愿匍匐着、做人，而他们本可以升登到神的品级！唉，我的父亲！那才是我最痛心的事！眼见那些上午在讲堂里装作把我每一句话当作神谕来敬奉的人，下午就围在佩拉吉娅（Pelagia）的步辇四周厮混；到了夜里——因为我知道他们这样做的——又是骰子，又是酒，还有更糟的。帕拉斯（Pallas）竟日日被维纳斯·潘德莫斯（Venus Pandemos）打败！佩拉吉娅的权势竟比我大！倒不是说这样一个人会搅扰我：我希望没有受造之物能动摇我的平静；可我若肯俯身去恨——我便会恨她——恨她。」
+她叹了口气。「你怎么知道他们不是像克里提亚斯（Critias）和亚西比德（Alcibiades）去找苏格拉底（Socrates）那样，来找你学的不过是世俗的、政治的德行罢了？奇怪！人竟甘愿匍匐着、做人，而他们本可以升登到神的品级！唉，我的父亲！那才是我最痛心的事！眼见那些上午在讲堂里装作把我每一句话当作神谕来敬奉的人，下午就围在佩拉吉娅（Pelagia）的步辇四周厮混；到了夜里——因为我知道他们这样做的——又是骰子，又是酒，还有更糟的。帕拉斯（Pallas）竟日日被维纳斯·潘德莫斯（Venus Pandemos）打败！佩拉吉娅的权势竟比我大！倒不是说这样一个人会搅扰我：我希望没有受造之物能动摇我的平静；可我若肯俯身去恨——我便会恨她——恨她。」
 
 她的声音里带上了一种调子，使人不能十分确定：尽管她自觉必须拥有那一切崇高的不动心，她到底是不是怀着一种极人性、极世俗的仇恨，恨着佩拉吉娅。
 
@@ -356,9 +360,10 @@ Hypatia shook her head sadly.
 “Whom do you mean?” asked Hypatia, in a tone most unphilosophically eager.
 
 ===Chinese===
+
 希帕蒂娅悲伤地摇头。
 
-「啊，男孩子终归是男孩子。……这点我也自认有份。*Video meliora proboque, deteriora sequor.*（我见善而赞之，却从恶而行之。）你不可对我们太苛刻。……无论私下里我们听不听你的话，公开场合我们是听的；你既已被我们拥为亚历山大城的女王，总得容你的廷臣与扈从沾几分支那廷臣的放浪。如今别叹气，否则我要伤心欲绝了。无论如何，你最厉害的那个情敌已投荒野去了，跑到大瀑布（the cataracts）之上，去找天上众神的城池了。」
+「啊，男孩子终归是男孩子。……这点我也自认有份。*Video meliora proboque, deteriora sequor.*（我见善而赞之，却从恶而行之。）你不可对我们太苛刻。……无论私下里我们听不听你的话，公开场合我们是听的；你既已被我们拥为亚历山大城的女王，总得容你的廷臣与扈从沾几分宫廷的放浪。如今别叹气，否则我要伤心欲绝了。无论如何，你最厉害的那个情敌已投荒野去了，跑到大瀑布（the cataracts）之上，去找天上众神的城池了。」
 
 「你指谁？」希帕蒂娅问道，语气热切得毫无哲学家的风度。
 
@@ -386,9 +391,10 @@ Hypatia shook her head sadly.
 “Cyril.”
 
 ===Chinese===
+
 「什么！」希帕蒂娅问，「阁下竟纡尊降贵，与那样的野人交谈？」
 
-「说实话，他身边有四十来个壮健的同乡，对一个为难的总督本会是个麻烦；况且与这些哥特人（Goths）保持和好，向来是上策。说真的，自罗马（Rome）被攻陷、雅典（Athens）像蜂巢被群蜂清光之后，事态渐见严峻。至于那头大畜生本人，在他那一路倒也颇有身分——自夸是某个食人神祇的后裔——当真几乎不肯屈尊与一个区区罗马总督交谈，直到他那位忠贞而倾慕的新娘替我说情。不过，那家伙倒懂得讲究吃喝，于是我们以豪饮来庆贺我们的新盟约——可这事我不该跟你说。总之，我把他们打发走了；我把所听过的那些地理谎言，还有更多新编的，都引了一通；大大激起了他们那趟傻瓜差使的热忱，便又打发他们上路。如此，金星已落，帕拉斯之星升起。所以告诉我——我该拿那位圣火爆（Saint Firebrand）怎么办？」
+「说实话，他身边有四十来个壮健的同乡，对一个为难的总督本会是个麻烦；况且与这些哥特人（Goths）保持和好，向来是上策。说真的，自罗马（Rome）被攻陷、雅典（Athens）像蜂巢被群蜂清光之后，事态渐见严峻。至于那头大畜生本人，在他那一路倒也颇有身分——自夸是某个食人神祇的后裔——当真几乎不肯屈尊与一个区区罗马总督交谈，直到他那位忠贞而倾慕的新娘替我说情。不过，那家伙倒懂得讲究吃喝，于是我们以豪饮来庆贺我们的新盟约——可这事我不该跟你说。总之，我把他们打发走了；我把所听过的那些地理谎言，还有更多新编的，都引了一通；大大激起了他们那趟傻瓜差使的热忱，便又打发他们上路。如此，金星已落，帕拉斯之星升起。所以告诉我——我该拿那位圣火棒（Saint Firebrand）怎么办？」
 
 「区利罗（Cyril）？」
 
@@ -440,9 +446,10 @@ Hypatia sighed. “Ah, that your excellency but saw the great duel which depends
 “That it never will be, as long as Hypatia lives to illuminate the earth; and, as far as I am concerned, I promise you a clear stage and﻿—a great deal of favour; as is proved by my visiting you publicly at this moment, before I have given audience to one of the four hundred bores, great and small, who are waiting in the tribunal to torment me. Do help me and advise me. What am I to do?”
 
 ===Chinese===
-「有何不可？在这个皇帝和执政官们爬到一个帐篷匠和一个渔夫的坟前去、亲吻那些最卑贱奴隶的霉骨的时代——如人常说、说得好的那样——有何不可？在一个所奉之神乃是被钉十字架的木匠之子的民族中间，有何不可？学问、威权、古风、门第、品级，那藉着世代累积的智慧而日渐长成的帝国体制——我说，这一切，为什么该能在片刻之间，护住你的性命，使你免于任何一个乞丐的暴怒？那乞丐相信神的儿子为他死，正如为你死一样，又相信在他那位出身寒微、目不识丁的神祇眼中，他纵不凌驾于你之上，也与你平等！1」
 
-「我最雄辩的哲人，这些也许——也或许是——全都千真万确。我完全承认，这种新——我是说天主教信仰——之中，确有这等极大的实际不便；可这世间本就处处不便。智者并不因其信条难堪便与之龃龉，一如他不会因指头痛便怨怼手指：他无可奈何，只好向坏局作最好的安排。只告诉我如何维持太平就是。」
+「有何不可？在这个皇帝和执政官们爬到一个帐篷匠和一个渔夫的坟前去、亲吻那些最卑贱奴隶的霉骨的时代——如人常说、说得好的那样——有何不可？在一个所奉之神乃是被钉十字架的木匠之子的民族中间，有何不可？学问、威权、古风、门第、品级，那藉着世代累积的智慧而日渐长成的帝国体制——我说，这一切，为什么该能在片刻之间，护住你的性命，使你免于任何一个乞丐的暴怒？那乞丐相信神的儿子为他死，正如为你死一样，又相信在他那位出身寒微、目不识丁的神祇眼中，他纵不凌驾于你之上，也与你平等！」
+
+「我最雄辩的哲人，这些也许——也或许是——全都千真万确。我完全承认，这种新——我是说大公教会信仰——之中，确有这等极大的实际不便；可这世间本就处处不便。智者并不因其信条难堪便与之龃龉，一如他不会因指头痛便怨怼手指：他无可奈何，只好向坏局作最好的安排。只告诉我如何维持太平就是。」
 
 「任由哲学毁灭吗？」
 
@@ -512,9 +519,10 @@ Hypatia sighed. “Ah, that your excellency but saw the great duel which depends
 So the prefect departed; and passing through the outer hall, which was already crowded with Hypatia’s aristocratic pupils and visitors, bowed his way out past them and regained his chariot, chuckling over the rebuff which he intended to administer to Cyril, and comforting himself with the only text of Scripture of the inspiration of which he was thoroughly convinced﻿—“Sufficient for the day is the evil thereof.”
 
 ===Chinese===
+
 「那么告诉他——而且只以口头——既然他送来的情报来自他的私人见闻，与作为主教的他是无关的，而与作为法官的你才是有关的，那么只有当他以私人身份、在你的法庭上正式呈报之时，你方能加以考量。」
 
-「妙极！外交家之女王，兼哲学家之女王！我去遵命。啊！你为何不是普尔凯丽娅（Pulcheria）？不，否则亚历山大城就黯淡了，而俄瑞斯忒斯（Orestes）便错过了亲吻那只手的无上之乐——那只手，帕拉斯造你之时，必是从阿芙洛狄忒（Aphrodite）的工坊里借来的。」
+「妙极！外交家之女王，兼哲学家之女王！我去遵命。啊！你为何不是普尔凯丽娅（Pulcheria）？不，否则亚历山大城就黯淡了，而俄瑞斯忒斯（Orestes）便错过了亲吻那只手的无上之乐——那只手，帕拉斯造你之时，必是从阿佛洛狄忒（Aphrodite）的工坊里借来的。」
 
 「记着，你是一个基督徒，」希帕蒂娅半带笑意地答道。
 
@@ -600,11 +608,12 @@ The man addressed came slowly forward with an ostentatiously low salutation, whi
 “Laziest of men!﻿—and I must answer Cyril this very day.”
 
 ===Chinese===
+
 「怎么——为什么不呢？我衷心巴望这是真的，并且总的看来，很可能正是如此。」
 
 「凭那不朽的——圣人们！老兄，你不是当真的吧？」
 
-「四大天使保佑！这不干我的事。我所说的只是：我族人和世上其余的人一样，都是大傻瓜；据我所知所关切的，他们确有这样的打算。他们当然不会成功；这便是你唯一要操心的事。可你若以为值得费这番周折——我倒不以为然——我不日要为别的事去会堂一趟，那时我会问问几位拉比。」
+「四位天使绝不许！这不干我的事。我所说的只是：我族人和世上其余的人一样，都是大傻瓜；据我所知所关切的，他们确有这样的打算。他们当然不会成功；这便是你唯一要操心的事。可你若以为值得费这番周折——我倒不以为然——我不日要为别的事去会堂一趟，那时我会问问几位拉比。」
 
 「最懒的人！——而我今日之内就要答复区利罗。」
 
@@ -678,13 +687,14 @@ Cyril made no answer; and Peter went on﻿—“Where it ought to be, my father�
 “They might come to us for want of better amusement﻿ ﻿… devil and all. Well﻿—if I could get a fair hold of the two first, I would take the third into the bargain, and see what could be done with him. But never, while these lecture-rooms last﻿—these Egyptian chambers of imagery﻿—these theatres of Satan, where the devil transforms himself into an angel of light, and apes Christian virtue, and bedizens his ministers like ministers of righteousness, as long as that lecture-room stands and the great and the powerful flock to it, to learn excuses for their own tyrannies and atheisms, so long will the kingdom of God be trampled under foot in Alexandria; so long will the princes of this world, with their gladiators, and parasites, and moneylenders, be masters here, and not the bishops and priests of the living God.”
 
 ===Chinese===
+
 区利罗没有回答；彼得便接着说——「该聚的地方，我的父——就在你那塞拉匹斯神庙（Serapeium）门前的台阶上？」
 
 「世界、肉体、魔鬼都认得自己人，彼得：只要他们有自己的地方可去，我们便不能指望他们到我们这里来。」
 
 「可要是把他们自己的地方拿掉呢？」
 
-「他们或许会因没有更好的消遣而到我们这里来……连魔鬼也一并来。也罢——我若能稳稳抓住那前两样，第三样我也就一并收下，看看能把它怎样对付。可断断不能——只要这些讲堂还在——这些埃及的偶像之室——这些撒旦的戏台，魔鬼在那里化作光明的天使，仿效基督徒的德行，把他的仆从打扮得像公义的使徒——只要那座讲堂还在，只要那些权贵豪强还蜂拥而至，去学怎样为他们自己的暴虐与无神寻借口，那么神的国在亚历山大城就一日被践踏于脚下；这世上的君王，连同他们的剑客、食客、放贷者，便一日在此作主，而不是永生神的主教和祭司。」
+「他们或许会因没有更好的消遣而到我们这里来……连魔鬼也一并来。也罢——我若能稳稳抓住那前两样，第三样我也就一并收下，看看能把它怎样对付。可断断不能——只要这些讲堂还在——这些埃及的偶像之室——这些撒但的戏台，魔鬼在那里化作光明的天使，仿效基督徒的德行，把他的仆从打扮得像公义的使徒——只要那座讲堂还在，只要那些权贵豪强还蜂拥而至，去学怎样为他们自己的暴虐与无神寻借口，那么神的国在亚历山大城就一日被践踏于脚下；这世上的君王，连同他们的剑客、食客、放贷者，便一日在此作主，而不是永生神的主教和祭司。」
 
 ===Original===
 It was now Peter’s turn to be silent; and as the two, with their little knot of district-visitors behind them, walk moodily along the great esplanade which overlooked the harbour, and then vanish suddenly up some dingy alley into the crowded misery of the sailors’ quarter, we will leave them to go about their errand of mercy, and, like fashionable people, keep to the grand parade, and listen again to our two fashionable friends in the carved and gilded curricle with four white blood-horses.
@@ -774,9 +784,10 @@ Orestes, after looking vainly round the room for a place to escape, had quietly 
 “Oh, you Jews!” quoth he, trying to laugh off matters. “The same incarnate fiends that Titus found you!”
 
 ===Chinese===
+
 「我们走着瞧！」俄瑞斯忒斯叫道，「来人，奴才！」他大声鼓掌。
 
-「阁下请息怒，」拉斐尔起身道，「门已锁了；窗上有纱帘；这柄匕首是淬了毒的。我若有个三长两短，你便得罪了所有的犹太放贷人，不出三日便要在极大的痛苦中死去，错过了与老米利暗的约会，失去了你最称意的伴侣，还使你本人的财务和总督府的财务，都陷入相当可观的窘境。何不坐下来，像一个真正的希帕蒂娅门生那样，以哲人的心境，听我把话讲完，又何必强人所难，要一个把实情真不知道的人说出来呢。」
+「阁下请息怒，」拉斐尔起身道，「门已锁了；窗上有纱帘；这柄匕首是淬了毒的。我若有个三长两短，你便得罪了所有的犹太放贷人，不出三日便要在极大的痛苦中死去，错过了与老米利暗的约会，失去了你最称意的伴侣，还使你本人的财务和总督府的财务，都陷入相当可观的窘境。何不坐下来，像一个真正的希帕蒂娅门生那样，以哲人的心境，听我把话讲完，又何必强人所难，要一个真不知道实情的人说出来呢。」
 
 俄瑞斯忒斯徒然四下张望，想找个脱身之处，已悄然又缩回到他的椅子里；待奴才们敲门时，他已恢复了相当的哲学风度，所要的不是拷问手，而是一名侍童和酒。
 
@@ -828,9 +839,10 @@ Orestes sat buried in deep thought.
 “What, is it not enough to be Count of Africa?”
 
 ===Chinese===
+
 「我当然是。如今，这样探得真相的法子，难道不比派两个脏兮兮的黑人去又捏又拽我、逼得我以不说一句真话为荣，要容易得多、惬意得多么？伽倪墨得斯（Ganymede）拿酒来了，正好给你压压神经，又灌你一肚子预言的神气。……祝那位善谋的女神康健，大人。这是何等的美酒！」
 
-「地道的叙利亚酒——火与蜜；到下个酿酒节就满十四年了，我的拉斐尔。出去，希波克里丝玛（Hypocorisma）！看看他没在偷听。这无赖的小子！两年前我被人诓了，花了两千金币买下他，只因他生得俊俏——他们说他才刚过十三岁——从此他便是我这一生的祸害，如今已开始要找剃头匠了。说罢，那位伯爵在做什么梦？」
+「地道的叙利亚酒——火与蜜；到下个酿酒节就满十四年了，我的拉斐尔。出去，许珀科里斯玛（Hypocorisma）！看看他没在偷听。这无赖的小子！两年前我被人诓了，花了两千金币买下他，只因他生得俊俏——他们说他才刚过十三岁——从此他便是我这一生的祸害，如今已开始要找剃头匠了。说罢，那位伯爵在做什么梦？」
 
 「梦见他杀死斯提里科（Stilicho）的赏钱。」
 
@@ -1006,6 +1018,7 @@ It turned to the east for a hundred days’ journey more, all round Arabia and I
 —To the mountains of the Hyperboreans, where there was eternal night, and the air was full of feathers.﻿ ﻿… That is, one-third of it came from thence, and another third came from the Southern ocean, over the Moon mountains, where no one had ever been, and the remaining third from the country where the phoenix lived, and nobody knew where that was. And then there were the cataracts, and the inundations﻿—and﻿—and﻿—and above the cataracts, nothing but sand-hills and ruins, as full of devils as they could hold﻿ ﻿… and as for Asgard, no one had ever heard of it﻿ ﻿… till every face grew longer and longer, as Pelagia went on interpreting and misinterpreting; and at last the giant smote his hand upon his knee, and swore a great oath that Asgard might rot till the twilight of the gods before he went a step farther up the Nile.
 
 ===Chinese===
+
 佩拉吉娅遵命而去……于是一场乱上加乱便接踵而来：这一头，是菲拉蒙自幼与那些老修士散步时、把那一脑门子的神话仙境的种种荒诞奇闻胡乱塞进肚里；那一头，是哥特人（Goth）在亚历山大城东拼西凑来的、同样靠不住的种种传闻。那条河无所不能。它发源于高加索（Caucasus）。高加索在哪儿？他不知道。在乐园里——在印度人的埃塞俄比亚（Aethiopia）——在埃塞俄比亚人的印度。那又在哪儿？他不知道。谁也不知道。它在沙漠里一流就是一百五十日的路程；那沙漠里只住着会飞的蛇和萨提尔，连狮子的鬃毛都被热气烤焦了。……
 
 「无论怎样，那里的那些龙，倒是可以好好猎上一猎。」队伍里的兵器匠斯密德·特罗尔之子（Smid the son of Troll）说道。
@@ -1018,7 +1031,7 @@ It turned to the east for a hundred days’ journey more, all round Arabia and I
 
 「那里的鲜肉便宜，沃尔夫亲王，是不是？」斯密德道，「我得把箭镞拾掇拾掇了。」
 
-——再往上去，便是极北族人（Hyperboreans）的群山了，那里长夜漫漫，空中飘满了羽毛。……也就是说，这条河，三分之一的水从那里来；又有三分之一，从南海而来，越过那从来无人到过的月亮山脉；剩下的三分之一，从不死鸟所居的国度而来——可谁也不知道那国度在哪儿。再者便是那些大瀑布，那些泛滥……还有……还有……还有那大瀑布之上，除了沙丘与废墟，便一无所有，里面塞满了群魔，塞得满满当当……至于阿斯加德，从来没有人听说过这么个地方……听着听着，每张脸都越拉越长——佩拉吉娅一路译着，又一路口译着；末了，那巨人一掌拍在膝上，发下一个毒誓：阿斯加德大可烂在那里，等到众神的黄昏再說，他绝不再沿尼罗河往上走一步。
+——再往上去，便是极北族人（Hyperboreans）的群山了，那里长夜漫漫，空中飘满了羽毛。……也就是说，这条河，三分之一的水从那里来；又有三分之一，从南海而来，越过那从来无人到过的月亮山脉；剩下的三分之一，从不死鸟所居的国度而来——可谁也不知道那国度在哪儿。再者便是那些大瀑布，那些泛滥……还有……还有……还有那大瀑布之上，除了沙丘与废墟，便一无所有，里面塞满了群魔，塞得满满当当……至于阿斯加德，从来没有人听说过这么个地方……听着听着，每张脸都越拉越长——佩拉吉娅一路半译半讹地转述着；末了，那巨人一掌拍在膝上，发下一个毒誓：阿斯加德大可烂在那里，等到众神的黄昏再说，他绝不再沿尼罗河往上走一步。
 
 ===Original===
 “Curse the monk!” growled Wulf. “How should such a poor beast know anything about the matter?”
@@ -1038,13 +1051,14 @@ It turned to the east for a hundred days’ journey more, all round Arabia and I
 “Don’t look so cross at me, Prince Wulf; I’m sure it’s not my fault; I could only say what the monk told me,” whispered poor Pelagia.
 
 ===Chinese===
+
 「该死的修士！」沃尔夫嘟囔道，「这么个可怜虫似的畜生，哪能知道这档子事？」
 
-「他凭什么就不能知道？跟那只罗马总督派来的猴子，难道不一样？」斯密德反问。
+「他凭什么就不如那位猿猴般的罗马总督知情？」斯密德反问。
 
 「哎哟，修士们可是无所不知的，」佩拉吉娅道，「他们沿河逆流而上几百几千里的，又穿过沙漠，一路都是妖魔怪兽——换了别人，早被吃了，要不就发疯啦。」
 
-「啊，亲爱的圣人们！这全靠那有福的十字架的圣号！」姑娘们一齐喊起来，虔诚地画着十字；其中两三个最热心激动的，几乎想走上前去，跪求菲拉吉娅的祝福；可终究犹豫了——她们的哥特情人在这等事上头，异教徒似的又蠢又矫情。
+「啊，亲爱的圣人们！这全靠那有福的十字架的圣号！」姑娘们一齐喊起来，虔诚地画着十字；其中两三个最热心激动的，几乎想走上前去，跪求菲拉蒙的祝福；可终究犹豫了——她们的哥特情人在这等事上头，异教徒似的又蠢又矫情。
 
 「他凭什么不能跟总督一样知情？说得在理，斯密德！我看那总督手下那摇笔杆子的，说阿斯加德只在向上行十日水路之处，准是在蒙咱们。」
 
@@ -1088,6 +1102,7 @@ Old Wulf sprang up fiercely enough.
 “Sing it yourself, if you choose. Pelagia sings quite well enough for me.”
 
 ===Chinese===
+
 「当她们不是娼妓的时候。」沃尔夫自言自语地嘟囔。
 
 「我愿随你到天涯海角，我的王！」佩拉吉娅叹道，「不过亚历山大城可比这儿惬意得多，这是真的。」
@@ -1098,7 +1113,7 @@ Old Wulf sprang up fiercely enough.
 
 「从来没有人见过沃尔夫·奥维达之子失信于友、或失信于敌。」
 
-「那么他的朋友为何要失信于他？他的朋友为何要失信于自己？野牛之王若躺倒打滚，牛群还能跟谁去？狼王若失了嗅迹，狼群还能撑得住么？英格林（Yngling）王裔若忘了那阿斯加德之歌，又有谁来向众英雄歌唱它？」
+「那么他的朋友为何要失信于他？他的朋友为何要失信于自己？野牛之王若躺倒打滚，牛群还能跟谁去？狼王若失了嗅迹，狼群还能撑得住么？英陵（Yngling，英格林王裔）若忘了那阿斯加德之歌，又有谁来向众英雄歌唱它？」
 
 「你自己唱罢，你愿意唱就唱。佩拉吉娅唱得，对我来说已经够好的了。」
 
@@ -1255,6 +1270,7 @@ Philammon, not understanding the language in which he was addressed, could only 
 “Well,” answered his new protector, “he can as well row us as he rowed by us; and if we are to go back to a cow’s death and the pool of Hela, the quicker we go the better.”
 
 ===Chinese===
+
 说时迟那时快，她已扯下身上的丝巾，把它罩在了菲拉蒙身上；她这一站，那条缀着亮片的薄纱裙下，秀美肢体的每一道轮廓都显露无遗——
 
 「谁敢动他一动手，就是在这条丝巾底下！——哪怕它是一条番红色的！」
@@ -1279,7 +1295,7 @@ Philammon, not understanding the language in which he was addressed, could only 
 
 「你们还在拿弹弓打青蛙的时候，我已杀过国王了。」斯密德喊道，「听我说，孩子们！懦夫起手时抓得紧，过一会儿手就松了，因为他的血来得快，凉得也快。好汉却是越攥得久，攥得越紧，因为奥丁的神气降临到了他身上。方才我威胁那小子时，盯着他的手瞧；他抓得越来越紧——他会成为一个汉子；我也要叫他成为一个汉子。不过，我们不妨立刻就叫他派上点用场；给他一支桨罢。」
 
-「好罢，」他这位新保护人答道，「他自己划船经过我们，原也好好的；让他替我们划，也划得。我们既是要回去受一种母牛般的死法、回到海拉（Hela，死神之女）的水池里去，那么越快回去越好。」
+「好罢，」他这位新保护人答道，「他自己划船经过我们，原也好好的；让他替我们划，也划得。我们既是要回去受一种母牛般的死法、回到海拉（Hela，冥界女神）的水池里去，那么越快回去越好。」
 
 ===Original===
 And as the men settled themselves again to their oars, one was put into Philammon’s hand, which he managed with such strength and skill that his late tormentors, who, in spite of an occasional inclination to robbery and murder, were thoroughly good-natured, honest fellows, clapped him on the back, and praised him as heartily as they had just now heartily intended to torture him to death, and then went forward, as many of them as were not rowing, to examine the strange beast which they had just slaughtered, pawing him over from tusks to tail, putting their heads into his mouth, trying their knives on his hide, comparing him to all beasts, like and unlike, which they had ever seen, and laughing and shoving each other about with the fun and childish wonder of a party of schoolboys; till Smid, who was the wit of the party, settled the comparative anatomy of the subject for them﻿—“Valhalla! I’ve found out what he’s most like!﻿—One of those big blue plums, which gave us all the stomachache when we were encamped in the orchards above Ravenna!”
@@ -1309,9 +1325,10 @@ Miriam came in, and advancing to the proud beauty, who remained seated, made an 
 Her countenance was haggard and bony, with broad sharp-cut lips, stamped with a strangely mingled expression of strength and sensuality. Put the feature about her which instantly fixed Hypatia’s attention, and from which she could not in spite of herself withdraw it, was the dry, glittering, coal-black eye which glared out from underneath the gray fringe of her swarthy brows, between black locks covered with gold coins. Hypatia could look at nothing but those eyes; and she reddened, and grew all but unphilosophically angry, as she saw that the old woman intended her to look at them, and feel the strange power which she evidently wished them to exercise.
 
 ===Chinese===
+
 同一周里的一天早晨，希帕蒂娅（Hypatia）最得意的侍女走进她的卧房，脸上带着几分惊惶。
 
-「那个犹太老婆子，夫人——就是近来老在对面的墙根底下窥伺的那个。昨儿傍晚她探头探脑地往里张望，把我们个个吓得魂飞魄散。我们都说，若世上真有什么人不长着恶眼，便是她了——」
+「那个犹太老婆子，夫人——就是近来老在对面的墙根底下窥伺的那个。昨儿傍晚她探头探脑地往里张望，把我们个个吓得魂飞魄散。我们都说，若世上真有什么人长着恶眼，便是她了——」
 
 「嗯，她怎么了？」
 
@@ -1469,13 +1486,14 @@ And she began to write her answer.
 And she clapped her hands again for the maidservant, gave her the letter silently, shut the doors of her chamber, and tried to resume her Commentary on Plotinus. Alas! what were all the wire-drawn dreams of metaphysics to her in that real and human struggle of the heart? What availed it to define the process by which individual souls emanated from the universal one, while her own soul had, singly and on its own responsibility, to decide so terrible an act of will? or to write fine words with pen and ink about the immutability of the supreme Reason, while her own reason was left there to struggle for its life amid a roaring shoreless waste of doubts and darkness? Oh, how grand, and clear, and logical it had all looked half an hour ago! And how irrefragably she had been deducing from it all, syllogism after syllogism, the nonexistence of evil!—how it was but a lower form of good, one of the countless products of the one great all-pervading mind which could not err or change, only so strange and recondite in its form as to excite antipathy in all minds but that of the philosopher, who learnt to see the stem which connected the apparently bitter fruit with the perfect root from whence it sprang. Could she see the stem there?—the connection between the pure and supreme Reason, and the hideous caresses of the debauched and cowardly Orestes? was not that evil pure, unadulterate with any vein of good, past, present, or future?…
 
 ===Chinese===
+
 「我答应了他——是有条件地答应。至于他有没有胆子去履行那条件——就不要问我是什么条件了。区利罗（Cyril）如今既是那班基督徒暴民的领袖，那么您——我的父亲——若能全然否认对我的回信知情，于您或许更安全。您便知足罢。我所能说的只是——他若肯照我所愿的去做，我便照您所愿的去做。」
 
 「你不是太莽撞了么？你向他开的，岂不是那样一个条件——碍于舆论，他不敢公然应允，可一旦——一旦如何，他或可容你自己去做？」
 
 「我便是。我若要做祭品，那行祭的祭司至少得是个男人，不可是个懦夫与骑墙之徒。他若信这基督的道，便叫他来向我辩一辩罢；因为不是这道亡、便是我亡。他若不信——他确实不信——便叫他别再活在一个谎言里，别再口里说着那亵渎众神的话，而他的心与理智却对那些话厌恶至极！」
 
-她又拍了拍手唤来侍女，默默地把信交给她，关上卧房的门，试着接着写她那部《波菲利（Plotinus）注疏》。可叹！在这般真实而属乎人心的交战之中，那些形而上学的玄想梦呓，于她又算得了什么？去界定个别灵魂如何从那太一之中流溢而出，于她又有什么用处——当她自己的灵魂，正独自一人、独自担起全责，要去定夺这样一桩可怕的意志之举？或是用笔墨去写那些关于『至高理性之不变』的漂亮字眼，于她又有什么用——当她自己的理性正被抛在那儿、在一片咆哮的无涯的疑虑与黑暗之海里为求活命而苦挣？唉，半个时辰之前，这一切显得何等恢宏、何等澄明、何等合乎逻辑！而她又何等坚不可摧地从这一切之中，一个三段论接一个三段论地，推出『恶之不存在』的结论！——推出恶不过是善的较低形式，是那一个伟大、无所不在、不能出错也不能改变的心智所生出的无数产物之一，只不过其形式太过古怪、太过深奥，故而除哲学家之外、一切心智见之皆生反感；而那哲学家却学着去看那根茎——它把那看来苦涩的果子，连到它所由生的那完美的根上。这一回她能看见那根茎么？——能看见那纯粹至高的理性，与那荒淫懦弱的俄瑞斯忒斯那可憎的爱抚之间，有什么相连之处？那岂不是纯粹的恶——不掺一丝善的脉络，过去、现在、将来都不掺？……
+她又拍了拍手唤来侍女，默默地把信交给她，关上卧房的门，试着接着写她那部《普罗提诺（Plotinus）注疏》。可叹！在这般真实而属乎人心的交战之中，那些形而上学的玄想梦呓，于她又算得了什么？去界定个别灵魂如何从那太一之中流溢而出，于她又有什么用处——当她自己的灵魂，正独自一人、独自担起全责，要去定夺这样一桩可怕的意志之举？或是用笔墨去写那些关于『至高理性之不变』的漂亮字眼，于她又有什么用——当她自己的理性正被抛在那儿、在一片咆哮的无涯的疑虑与黑暗之海里为求活命而苦挣？唉，半个时辰之前，这一切显得何等恢宏、何等澄明、何等合乎逻辑！而她又何等坚不可摧地从这一切之中，一个三段论接一个三段论地，推出『恶之不存在』的结论！——推出恶不过是善的较低形式，是那一个伟大、无所不在、不能出错也不能改变的心智所生出的无数产物之一，只不过其形式太过古怪、太过深奥，故而除哲学家之外、一切心智见之皆生反感；而那哲学家却学着去看那根茎——它把那看来苦涩的果子，连到它所由生的那完美的根上。这一回她能看见那根茎么？——能看见那纯粹至高的理性，与那荒淫懦弱的俄瑞斯忒斯那可憎的爱抚之间，有什么相连之处？那岂不是纯粹的恶——不掺一丝善的脉络，过去、现在、将来都不掺？……
 
 ===Original===
 True;—she might keep her spirit pure amid it all; she might sacrifice the base body, and ennoble the soul by the self-sacrifice.… And yet, would not that increase the horror, the agony, the evil of it—to her, at least, most real evil, not to be explained away—and yet the gods required it? Were they just, merciful in that? Was it like them, to torture her, their last unshaken votary? Did they require it? Was it not required of them by some higher power, of whom they were only the emanations, the tools, the puppets?—and required of that higher power by some still higher one—some nameless, absolute destiny of which Orestes and she, and all heaven and earth, were but the victims, dragged along in an inevitable vortex, helpless, hopeless, toward that for which each was meant?—And she was meant for this! The thought was unbearable; it turned her giddy. No! she would not! She would rebel! Like Prometheus, she would dare destiny, and brave its worst! And she sprang up to recall the letter.… Miriam was gone; and she threw herself on the floor, and wept bitterly.
@@ -1785,6 +1803,7 @@ The old hag chuckled to herself a while; and then suddenly turning to Raphael—
 And the old woman vanished down a by-lane, leaving Raphael utterly bewildered.
 
 ===Chinese===
+
 老婆子独自咯咯笑了好一会儿；然后忽然转向拉斐尔——「看这儿！我有一件礼物送你；」她掏出一枚极华丽的戒指。
 
 「怎么啦，母亲，您总在送我东西。不过一个月前您才送了我那把毒匕首。」
@@ -1801,7 +1820,7 @@ And the old woman vanished down a by-lane, leaving Raphael utterly bewildered.
 
 「上天不容！」拉斐尔笑道。
 
-「别笑。昨夜我替你算了星命，我知道你没有可笑的缘由。一桩大险正悬在你头上，还有一桩深重的诱惑。你若能熬过这一场风暴，你便可做内侍长、首相、皇帝，随你所欲。而你也必将成为——凭四大天使起誓，你必将成为！」
+「别笑。昨夜我替你算了星命，我知道你没有可笑的缘由。一桩大险正悬在你头上，还有一桩深重的诱惑。你若能熬过这一场风暴，你便可做内侍长、首相、皇帝，随你所欲。而你也必将成为——凭四位天使起誓，你必将成为！」
 
 老婆子说着便消失在一条小巷里，撇下拉斐尔一头雾水。
 
@@ -1895,6 +1914,7 @@ Philammon misinterpreted the intense interest of her tone, and if he did not shr
 "Not while the first man I ever met in the world stays in it," answered Pelagia, as she skipped into the palanquin, taking care to show the most lovely white heel and ankle, and, like the Parthian, send a random arrow as she retreated. But the dart was lost on Philammon, who had been already hustled away by the bevy of laughing attendants, amid baskets, dressing-cases, and birdcages, and was fain to make his escape into the Babel round, and inquire his way to the patriarch's house.
 
 ===Chinese===
+
 菲拉蒙呢，既得了放行的许可，自然又舍不得走了——无论如何，他总得回去向东道主道一声谢。他老大不情愿地转身回去，尽量快当些，正撞见佩拉吉娅和她那位巨人般的情人就要钻进一顶步辇。他垂着眼走近那条美艳的毒蛇，结结巴巴地说了几句客套话；她却满面春风，立时转过脸来。
 
 「临别之前，再多跟我们讲讲你自己的事罢。你说得一口漂亮的希腊语——地道的雅典腔。能再听见自己家乡的口音，真叫人开心。你到过雅典么？」
@@ -1917,7 +1937,7 @@ Philammon misinterpreted the intense interest of her tone, and if he did not shr
 
 「丢下那野人，来罢。」步辇里传来阿玛尔闷声闷气的吼声，「你总不至于打算当修女去罢，我希望？」
 
-「只要我在这世上遇见的头一个男人还活着，我就当不了修女。」佩拉吉娅答道，一面轻巧地跳进步辇，特意亮出她那雪白可爱的脚后跟和脚踝，像帕提亚人（the Parthian）一样，一边退一边射出一支冷箭。可这一箭在菲拉蒙身上却全白费了——他早被那一群嘻嘻哈哈的侍女推推搡搡地裹走了，在篮子、妆奁、鸟笼之间好容易脱身，钻进周围那一片巴别塔（Babel）似的喧嚷里，打听起往宗主教宅邸的路来。
+「只要我在这世上遇见的头一个男人还活着，我就当不了修女。」佩拉吉娅答道，一面轻巧地跳进步辇，特意亮出她那雪白可爱的脚后跟和脚踝，像帕提亚人（the Parthian）一样，一边退一边射出一支冷箭。可这一箭在菲拉蒙身上却全白费了——他早被那一群嘻嘻哈哈的侍女推推搡搡地裹走了，在篮子、妆奁、鸟笼之间好容易脱身，钻进周围那一片巴别城（Babel）似的喧嚷里，打听起往宗主教宅邸的路来。
 
 ===Original===
 "Patriarch's house?" answered the man whom he first addressed, a little lean, swarthy fellow, with merry black eyes, who, with a basket of fruit at his feet, was sunning himself on a baulk of timber, meditatively chewing the papyrus-cane, and examining the strangers with a look of absurd sagacity. "I know it; without a doubt I know it; all Alexandria has good reason to know it. Are you a monk?"
@@ -1935,6 +1955,7 @@ Philammon misinterpreted the intense interest of her tone, and if he did not shr
 "The fountain of classic wisdom, Hypatia herself. As the ancient sage﻿—the name is unimportant to a monk﻿—pumped water nightly that he might study by day, so I, the guardian of cloaks and parasols, at the sacred doors of her lecture-room, imbibe celestial knowledge. From my youth I felt in me a soul above the matter-entangled herd. She revealed to me the glorious fact, that I am a spark of Divinity itself. A fallen star, I am, sir!" continued he, pensively, stroking his lean stomach﻿—"a fallen star!﻿—fallen, if the dignity of philosophy will allow of the simile, among the hogs of the lower world﻿—indeed, even into the hog-bucket itself. Well, after all, I will show you the way to the Archbishop's. There is a philosophic pleasure in opening one's treasures to the modest young. Perhaps you will assist me by carrying this basket of fruit?" And the little man jumped up, put his basket on Philammon's head, and trotted off up a neighbouring street.
 
 ===Chinese===
+
 「宗主教宅邸？」被他头一个问到的那人答道。那是个又瘦又黑的小个子，一双黑眼珠透着促狭，脚边搁着一篮果子，正坐在一根木料上晒太阳，若有所思地嚼着纸莎草秆，以一种滑稽的精明神气打量着这群陌生人。「我知道；我当然知道；全亚历山大城的人都有十足的理由知道那地方。你是修士？」
 
 「是。」
@@ -1947,7 +1968,7 @@ Philammon misinterpreted the intense interest of her tone, and if he did not shr
 
 「那么请问，」菲拉蒙半是好笑地问，「您的哲学老师又是哪一位呢？」
 
-「古典智慧之泉，希帕蒂娅（Hypatia）她本人。古时那位圣贤——名字对修士来说无关紧要——夜里汲水，好白天读书；我也一样，我在她讲坛那神圣的门口替人看管外衣和阳伞，借此啜饮属天的学问。我自幼便觉着自己有一颗灵魂，高出那一群落入尘网、纠缠于物质中的芸芸众生。她向我揭示了一桩荣耀的事实：我乃是神性本身的一粒火星。我是一颗坠落的星辰啊，先生！」他若有所思地说着，抚摸着自己干瘪的肚子——「一颗坠落的星辰！——坠落，倘若哲学的尊严容许这样的比喻的话，落到了下界那群猪猡中间——说实在的，简直是落进了猪食桶里头。也罢，罢了，我还是领你去大主教宅邸罢。把自己这一肚子宝货向谦逊的少年倾倒出来，原是哲学家的乐趣。也许你肯帮我提一提这篮果子？」小个子说罢跳起身来，把果篮往菲拉蒙头上一扣，便撒开腿顺着旁边一条街小跑而去。
+「古典智慧之泉，希帕蒂娅（Hypatia）她本人。古时那位圣贤——名字对修士来说无关紧要——夜里汲水，好白天读书；我也一样，我在她讲坛那神圣的门口替人看管外衣和阳伞，借此啜饮属天的学问。我自幼便觉着自己有一颗灵魂，高出那一群落入尘网、纠缠于物质中的芸芸众生。她向我揭示了一桩荣耀的事实：我乃是神性本身的一粒火星。我是一颗坠落的星辰啊，先生！」他若有所思地说着，抚摸着自己干瘪的肚子——「一颗坠落的星辰！——坠落，倘若哲学的尊严容许这样的比喻的话，落到了下界那群猪猡中间——说实在的，简直是落进了猪食桶里头。也罢，罢了，我还是领你去宗主教宅邸罢。把自己这一肚子宝货向谦逊的少年倾倒出来，原是哲学家的乐趣。也许你肯帮我提一提这篮果子？」小个子说罢跳起身来，把果篮往菲拉蒙头上一扣，便撒开腿顺着旁边一条街小跑而去。
 
 ===Original===
 Philammon followed, half contemptuous, half wondering at what this philosophy might be, which could feed the self-conceit of anything so abject as his ragged little apish guide; but the novel roar and whirl of the street, the perpetual stream of busy faces, the line of curricles, palanquins, laden asses, camels, elephants, which met and passed him, and squeezed him up steps and into doorways, as they threaded their way through the great Moon-gate into the ample street beyond, drove everything from his mind but wondering curiosity, and a vague, helpless dread of that great living wilderness, more terrible than any dead wilderness of sand which he had left behind. Already he longed for the repose, the silence of the Laura﻿—for faces which knew him and smiled upon him; but it was too late to turn back now. His guide held on for more than a mile up the great main street, crossed in the centre of the city, at right angles, by one equally magnificent, at each end of which, miles away, appeared, dim and distant over the heads of the living stream of passengers, the yellow sand-hills of the desert; while at the end of the vista in front of them gleamed the blue harbour, through a network of countless masts.
@@ -1957,11 +1978,12 @@ At last they reached the quay at the opposite end of the street; and there burst
 "There!﻿—Behold our works! Us Greeks!﻿—us benighted heathens! Look at it and feel yourself what you are, a very small, conceited, ignorant young person, who fancies that your new religion gives you a right to despise everyone else. Did Christians make all this? Did Christians build that Pharos there on the left horn﻿—wonder of the world? Did Christians raise that mile-long mole which runs towards the land, with its two drawbridges, connecting the two ports? Did Christians build this esplanade, or this gate of the Sun above our heads? Or that Caesareum on our right here? Look at those obelisks before it!" And he pointed upwards to those two world-famous ones, one of which still lies on its ancient site, as Cleopatra's Needle. "Look up! look up, I say, and feel small﻿—very small indeed! Did Christians raise them, or engrave them from base to point with the wisdom of the ancients? Did Christians build that Museum next to it, or design its statues and its frescoes﻿—now, alas! reechoing no more to the hummings of the Attic bee? Did they pile up out of the waves that palace beyond it, or that Exchange? or fill that Temple of Neptune with breathing brass and blushing marble? Did they build that Timonium on the point, where Antony, worsted at Actium, forgot his shame in Cleopatra's arms? Did they quarry out that island of Antirrhodus into a nest of docks, or cover those waters with the sails of every nation under heaven? Speak! Thou son of bats and moles﻿—thou six feet of sand﻿—thou mummy out of the cliff caverns! Can monks do works like these?"
 
 ===Chinese===
+
 菲拉蒙跟在后头，一半是轻蔑，一半又是好奇：这般哲学究竟是什么玩意儿，竟能喂养出他那衣衫褴褛、猴里猴气的小向导如此卑琐之人的自命不凡；可街上那闻所未闻的喧嚣与流转，那川流不息的忙碌面孔，那迎面而来又擦身而过的一长列双轮车、步辇、驮货的毛驴、骆驼、大象，把他挤上了台阶、又挤进了门洞——他们就这样穿过那座巍峨的月亮门，钻进门后宽敞的大街——这一切把他心里别的念头都赶得精光，只剩下好奇的惊异，以及对眼前这片活生生的荒原一种朦胧而无助的恐惧，这荒原比他身后那片死寂的沙漠还要可怕。他已开始怀念劳拉（the Laura）的安宁、劳拉的静默——怀念那些认得他、对他含笑的脸了；可如今回头已经太迟。他的向导沿着那条宽阔的大街一径走了足有一英里多，这条街在城市正中，被另一条同样宏伟的大街成直角地交叉穿过；那两条街的两端、几英里开外，在川流不息的行人头顶上，远远地、朦朦胧胧地现出沙漠的黄沙丘；而他们这一头，长街尽头的远景里，透过无数桅杆织成的罗网，闪着碧蓝的港湾。
 
 终于他们走到了长街那一头的码头；于是一片浩大的半圆形碧海，环以宫殿与塔楼，赫然扑入菲拉蒙惊愕的眼帘。……他不由自主地站住了；他那小向导也站住了，斜着眼瞟这年轻修士，要看这一幅壮阔的全景在他身上会产生怎样的效果。
 
-「瞧罢！——看看我们的手笔！我们希腊人的！——我们这群蒙昧的异教徒的！看看它，也看看你自己是个什么东西罢——一个又渺小、又自负、又无知的小青年，还自以为信了新宗教便有了藐视一切人的资格。这一切是基督徒造的么？左边那一角上的法罗斯（the Pharos）灯塔——天下的奇观——是基督徒造的么？那条一英里长、直通陆地、带着两道吊桥、连起两座港口的防波堤，是基督徒造的么？这片滨海大道，还有我们头顶上这座太阳门，是基督徒造的么？又或我们右边这座凯撒里乌姆（the Caesareum）？瞧瞧它前面那两根方尖碑！」他仰头指着那两根举世闻名的石柱——其中一根至今仍卧在原处，即所谓「克娄巴特拉之针（Cleopatra's Needle）」。「抬头看！抬头看呀，我说，然后觉着自己的渺小罢——实实在在的渺小！方尖碑是基督徒竖起来的么？从底到尖刻满古人智慧铭文的，是基督徒么？它旁边那座博物院（the Museum）是基督徒造的么？那些雕像、那些壁画是基督徒设计的么——可惜啊，那博物院如今再听不到阿提卡蜜蜂（Attic bee，喻典雅希腊语的吟哦）的嗡嗡声了！它那一头那座从波涛里堆起来的宫殿，或者那座交易所，是基督徒造的么？那座海神庙（Neptune）里栩栩如生的铜像和含羞带红的雕像，是基督徒填进去的么？那座岬角上的提蒙宅（Timonium）——安东尼（Antony）在亚克兴（Actium）战败后，便是在那里、投进克娄巴特拉（Cleopatra）怀中忘却耻辱的——是基督徒造的么？他们把安提罗得斯岛（Antirrhodus）开凿成一窝船坞的么？他们用普天之下各国的帆篷覆盖了这片水域的么？说话呀！你这蝙蝠和鼹鼠的儿子——你这六英尺长的沙土——你这崖洞里爬出来的木乃伊！修士能造出这样的工程么？」
+「瞧罢！——看看我们的手笔！我们希腊人的！——我们这群蒙昧的异教徒的！看看它，也看看你自己是个什么东西罢——一个又渺小、又自负、又无知的小青年，还自以为信了新宗教便有了藐视一切人的资格。这一切是基督徒造的么？左边那一角上的法罗斯（the Pharos）灯塔——天下的奇观——是基督徒造的么？那条一英里长、直通陆地、带着两道吊桥、连起两座港口的防波堤，是基督徒造的么？这片滨海大道，还有我们头顶上这座日城门，是基督徒造的么？又或我们右边这座凯撒里乌姆（the Caesareum）？瞧瞧它前面那两根方尖碑！」他仰头指着那两根举世闻名的石柱——其中一根至今仍卧在原处，即所谓「克娄巴特拉之针（Cleopatra's Needle）」。「抬头看！抬头看呀，我说，然后觉着自己的渺小罢——实实在在的渺小！方尖碑是基督徒竖起来的么？从底到尖刻满古人智慧铭文的，是基督徒么？它旁边那座博物院（the Museum）是基督徒造的么？那些雕像、那些壁画是基督徒设计的么——可惜啊，那博物院如今再听不到阿提卡蜜蜂（Attic bee，喻典雅希腊语的吟哦）的嗡嗡声了！它那一头那座从波涛里堆起来的宫殿，或者那座交易所，是基督徒造的么？那座海神庙（Neptune）里栩栩如生的铜像和含羞带红的雕像，是基督徒填进去的么？那座岬角上的提蒙宅（Timonium）——安东尼（Antony）在亚克兴（Actium）战败后，便是在那里、投进克娄巴特拉（Cleopatra）怀中忘却耻辱的——是基督徒造的么？他们把安提罗得斯岛（Antirrhodus）开凿成一窝船坞的么？他们用普天之下各国的帆篷覆盖了这片水域的么？说话呀！你这蝙蝠和鼹鼠的儿子——你这六英尺长的沙土——你这崖洞里爬出来的木乃伊！修士能造出这样的工程么？」
 
 ===Original===
 "Other men have laboured, and we have entered into their labours," answered Philammon, trying to seem as unconcerned as he could. He was, indeed, too utterly astonished to be angry at anything. The overwhelming vastness, multiplicity, and magnificence of the whole scene; the range of buildings, such as mother earth never, perhaps, carried on her lap before or since, the extraordinary variety of form﻿—the pure Doric and Ionic of the earlier Ptolemies, the barbaric and confused gorgeousness of the later Roman, and here and there an imitation of the grand elephantine style of old Egypt, its gaudy colours relieving, while they deepened, the effect of its massive and simple outlines; the eternal repose of that great belt of stone contrasting with the restless ripple of the glittering harbour, and the busy sails which crowded out into the sea beyond, like white doves taking their flight into boundless space?﻿—all dazzled, overpowered, saddened him.﻿ …This was the world.﻿ …Was it not beautiful?﻿ …Must not the men who made all this have been﻿—if not great﻿ …yet﻿ …he knew not what? Surely they had great souls and noble thoughts in them! Surely there was something godlike in being able to create such things! Not for themselves alone, too; but for a nation﻿—for generations yet unborn.﻿ …And there was the sea﻿…and beyond it, nations of men innumerable.﻿ …His imagination was dizzy with thinking of them. Were they all doomed﻿—lost?﻿ …Had God no love for them?
@@ -1989,9 +2011,10 @@ Philammon's eye fell on some new masonry in the pediment, ornamented with Christ
 "Exactly so; you will know your way back, having already traversed it."
 
 ===Chinese===
+
 「别人劳苦，我们享受他们的劳苦所得罢了。」菲拉蒙答道，竭力装出一副若无其事的样子。他委实是惊得呆了，对什么也生不起气来。整个场面那压倒一切的恢弘、繁复与壮丽；那一长列的建筑——大地母亲从前不曾、日后也再不曾把这样的建筑揽在膝上——形态上那非凡的纷繁多样：早期托勒密诸王（Ptolemies）那纯粹的多立克式（Doric）和爱奥尼亚式（Ionic），晚期罗马式那蛮荒而杂乱的华艳，还有这里那里对古埃及那种雄浑如象的风格的模仿，它那艳丽的色彩，在加深那些厚重而简练的轮廓的效果之余，又恰好把它们衬了出来；那条石头的大腰带永恒的静谧，与闪闪发光的港湾上永不休止的涟漪、以及蜂拥着驶向海外的那一片忙碌的帆影——白鸽似地飞入无边无际的空间——两相对照？——这一切炫目地、铺天盖地地、又带着几分悲凉地向他压来。……这便是那世界了。……它难道不美么？……造出这一切的人，纵算不得伟大……也总……他说不上来是什么？他们里头必有伟大的灵魂和高贵的思想！能够创造出这样的东西来，其中必有几分神圣！何况也不只为自己；乃是为一个民族——为尚未出世的世世代代。……那边是海……海的那边，是数不胜数的人的国族。……他一想到他们，想象便直发晕。他们全都注定灭亡了么——全沉沦了？……上帝对他们便没有爱么？
 
-末了他好不容易定下神来，想起了自己的差事，便又问起大主教宅邸的路。
+末了他好不容易定下神来，想起了自己的差事，便又问起宗主教宅邸的路。
 
 「这边走，年轻的无名小卒！」小个子答道，领着他从方尖碑脚下绕过凯撒里乌姆的正面前行。
 
@@ -2001,7 +2024,7 @@ Philammon's eye fell on some new masonry in the pediment, ornamented with Christ
 
 「这是凯撒里乌姆。它如今暂时成了一座教堂。不朽的众神，眼下算是屈尊让出了他们的权利；可它终归还是凯撒里乌姆。这边走；沿这条街往右拐。那儿，」他指了指博物院侧壁上的一道门，「是缪斯诸神（Muses）最后的栖所——希帕蒂娅的讲坛，也就是鄙人就读的所在。而这儿，」他在街对面一座华宅门前停下，「便是那位蒙雅典娜（Athene）眷爱的有福之人——埃及的蛮子们把这位女神叫作奈特（Neith），我们马其顿人（Macedonia）则沿用希腊古老的称呼——的府邸。……你可以放下篮子了。」他敲了敲门，把果子交给一个黑皮肤的门房，朝菲拉蒙彬彬有礼地一躬身，似是要告辞了。
 
-「可大主教宅邸在哪儿？」
+「可宗主教宅邸在哪儿？」
 
 「就在塞拉匹斯神庙（the Serapeium）近旁。你不会找不到的：高地上立着四百根大理石柱，如今已被基督教的迫害者们糟蹋得不成样子——」
 
@@ -2117,9 +2140,10 @@ But before Philammon could refuse, an uproar arose within, a rush outward of the
 The rest of the sentence disappeared with the speaker, as a sudden opening of the mob let him drop, and buried him under innumerable legs.
 
 ===Chinese===
+
 「这就是宗主教宅邸？」
 
-「宗主教的口味要平民得多。据说他只住着两间又脏又小的屋子——倒也颇知分寸。宗主教宅邸？正好是它的反面呢，我的小朋友——或者说，倘若此物在宇宙中当真存在的话；至于这一点，希帕蒂娅是有保留的。这里是艺术与美的殿堂；是诗神灵感的德尔斐（Delphi）宝鼎；是劳苦众生喘口气儿的慰藉；一句话，是剧院；你们的宗主教，倘若办得到，恨不得明日便把它改作一处——可哲学家不该出言不逊。啊！我瞧见总督的衙役在门口。他这是在「安排节目」，我们这儿是这么叫的；布置安排；简而言之，便是顺应公众的口味，敲定今日的菜单。每逢此日，便有一位滑稽哑剧伶人在此登台——颇得一些人欣赏，尤其是犹太人。在更高雅的趣味看来，他的许多身段——尤其是那往后一缩——都欠缺真正的古风严整——整个儿说起来，或者可以称作不雅。可疲倦的香客总得找点乐子。我们进去听听罢。」
+「宗主教的口味要平民得多。据说他只住着两间又脏又小的屋子——倒也颇知分寸。宗主教宅邸？正好是它的反面呢，我的小朋友——或者说，倘若此物在宇宙中当真存在的话；至于这一点，希帕蒂娅是有保留的。这里是艺术与美的殿堂；是诗神灵感的德尔斐（Delphi）宝鼎；是劳苦众生喘口气儿的慰藉；一句话，是剧院；你们的宗主教，倘若办得到，恨不得明日便把它改作一处——可哲学家不该出言不逊。啊！我瞧见总督的衙役在门口。他这是在『安排节目』，我们这儿是这么叫的；布置安排；简而言之，便是顺应公众的口味，敲定今日的菜单。每逢此日，便有一位滑稽哑剧伶人在此登台——颇得一些人欣赏，尤其是犹太人。在更高雅的趣味看来，他的许多身段——尤其是那往后一缩——都欠缺真正的古风严整——整个儿说起来，或者可以称作不雅。可疲倦的香客总得找点乐子。我们进去听听罢。」
 
 菲拉蒙还没来得及拒绝，里头已闹腾起来——人群往外涌，总督的衙役往里冲。
 
@@ -2155,11 +2179,12 @@ In vain Philammon and the monks around him knocked and beat at the gates; they w
 A tumultuous hour, or more, was passed in the street before he could gain entrance; and then he was swept, along with the mob in which he had been fast wedged, through a dark low passage, and landed breathless in a quadrangle of mean and new buildings, overhung by the four hundred stately columns of the ruined Serapeium. The grass was already growing on the ruined capitals and architraves.﻿ …Little did even its destroyers dream then, that the day would come when one only of that four hundred would be left, as "Pompey's Pillar," to show what the men of old could think and do.
 
 ===Chinese===
+
 菲拉蒙一听见「逼迫」二字，便按捺不住心头的怒火，又被周围那一声声呼喊激得发了狂，只觉自己凶猛地从人群里挤将过去，直挤到最前排：那里一道镂空的高大铁门挡住了去路，却将门内正演着的惨剧尽收眼底——那可怜无辜的人被吊在绞刑架上，每挨一下行刑者的皮鞭，便扭曲着、惨叫一声。
 
 菲拉蒙和周围的修士们捶门打门，全是徒劳；门里的衙役只以哄笑和讥讽作答，咒骂亚历山大城这群刁民，连同他们的宗主教、教士、圣徒和教堂，并向外头每一个人许诺：轮到他们，也为期不远；而那惨绝的尖叫声越来越弱、越来越弱，末了，一阵痉挛般的战栗之后，那具被糟蹋得血肉模糊的身躯里，一切动作与痛苦便永远地止息了。
 
-「他们杀了他！害他殉道了！回大主教那儿去！到宗主教宅邸去：他会替我们报仇！」随着这骇人的噩耗、以及随之而来的口号一层层向外传开，众人如同一人似的掉过头去，穿过一条街又一条街，涌向区利罗（Cyril）的宅邸；菲拉蒙怀着恐惧、愤怒与怜悯，几乎不能自持，跟着众人一路狂奔。
+「他们杀了他！害他殉道了！回宗主教那儿去！到宗主教宅邸去：他会替我们报仇！」随着这骇人的噩耗、以及随之而来的口号一层层向外传开，众人如同一人似的掉过头去，穿过一条街又一条街，涌向区利罗（Cyril）的宅邸；菲拉蒙怀着恐惧、愤怒与怜悯，几乎不能自持，跟着众人一路狂奔。
 
 在街上挤了足有一个多时辰的乱哄哄的工夫，他才得以进门；随即他便被那群死死裹住他的人流，连同自己一起，卷过一条又低又暗的过道，气喘吁吁地落在一个四方院子里——院子里是些寒碜的新屋，头顶上却被破败的塞拉匹斯神庙那四百根巍峨的石柱俯压着。残破的柱头和额枋上，已经长出了青草。……就连它的毁坏者当时也做梦不曾想到，终有一日，这四百根里头只会剩下一根，被人唤作「庞培柱（Pompey's Pillar）」，独自向人证明古人能想什么、能做什么。
 
@@ -2183,6 +2208,7 @@ A curtain hung across the door of the inner chamber, through which Philammon cou
 "Who spoke of the prefect? Whosoever is a tyrant, and a murderer, and an oppressor of the poor, and a favourer of the philosophy which despises and enslaves the poor, should not he perish, though he be seven times a prefect?"
 
 ===Chinese===
+
 菲拉蒙好容易从人堆里挣脱出来，把贴身带着的那封信，交到一位正混在人群里的教士手中；那教士招手引他穿过一道走廊，上一段楼梯，进了一间又大又低又寒碜的屋子——就这样，凭着基督教有史以来头一次在地上建立的那四海一家的同袍之谊，不出五分钟，菲拉蒙便在等候地中海以南最有权势之人的传唤了。
 
 一道帘子挂在里间门口，菲拉蒙隔着帘子，清清楚楚听得见有人在里头急切而凶狠地来回踱步。
@@ -2195,7 +2221,7 @@ A curtain hung across the door of the inner chamber, through which Philammon cou
 
 「这样一场审判，无论怎样公义，我怕只怕会开罪大人。」
 
-「大人！他那位暴君！俄瑞斯忒斯（Orestes）为何对那些受割礼的人卑躬屈膝，还不是因为他们借钱给他和他的爪牙？只要他们肯为他出力，他便是在亚历山大城里养一窝恶鬼也情愿！却又拿他们来对付我和我的人，拿挑动暴民互斗来叫宗教蒙羞，末了还闹出这样的暴行！谋反？他们还不够谋反的由头么？我越早除掉他们一个诱因越好：叫那另一个诱诱因的人也小心些罢，免得他的报应转眼就到！」
+「大人！他那位暴君！俄瑞斯忒斯（Orestes）为何对那些受割礼的人卑躬屈膝，还不是因为他们借钱给他和他的爪牙？只要他们肯为他出力，他便是在亚历山大城里养一窝恶鬼也情愿！却又拿他们来对付我和我的人，拿挑动暴民互斗来叫宗教蒙羞，末了还闹出这样的暴行！谋反？他们还不够谋反的由头么？我越早除掉他们一个诱因越好：叫那另一个诱因的人也小心些罢，免得他的报应转眼就到！」
 
 「总督大人，圣座？」那声音狡猾地探问。
 
@@ -2265,9 +2291,10 @@ At this moment a deacon entered.﻿ …"Your holiness, the rabbis of the accurse
 Cyril shook his head laughingly.﻿ …"Go into the next room, my son.﻿ …No, Peter, put him under some fiery saint, some true Boanerges, who will talk him down, and work him to death, and show him the best and worst of everything. Cleitophon will be the man. Now then, let me see my engagements; five minutes for these Jews﻿—Orestes did not choose to frighten them: let us see whether Cyril cannot; then an hour to look over the hospital accounts; an hour for the schools; a half-hour for the reserved cases of distress; and another half-hour for myself; and then divine service. See that the boy is there. Do bring in every one in their turn, Peter mine. So much time goes in hunting for this man and that man﻿…and life is too short for all that. Where are these Jews?" and Cyril plunged into the latter half of his day's work with that untiring energy, self-sacrifice, and method, which commanded for him, in spite of all suspicions of his violence, ambition, and intrigue, the loving awe and implicit obedience of several hundred thousand human beings.
 
 ===Chinese===
+
 正此时，一个执事进来。……「圣座，那可咒诅之族的拉比们已在楼下，奉命而来。我们是从后门领他们进来的，怕的是——」
 
-「对，对。他们若出个意外，便要坏了我们的事。我不会忘记你的功劳。领他们上来。彼得，把这少年带走，引他去见parabolani（教会的抚慰弟兄会）。……谁做他的上手最合适？」
+「对，对。他们若出个意外，便要坏了我们的事。我不会忘记你的功劳。领他们上来。彼得，把这少年带走，引他去见教会的抚慰弟兄会（parabolani）。……谁做他的上手最合适？」
 
 「提奥庞普斯（Theopompus）弟兄格外清醒、温和。」
 
@@ -2281,7 +2308,8 @@ He was just weltering about in a dreary dream-jumble of Goths dancing with distr
 Whereat he sat up in his truckle-bed, tried to recollect where he was, and having with some trouble succeeded, threw on his sheepskin, and jumped up to ask the news from the deacons and monks who were hurrying along the corridor outside.﻿ …"Yes, Alexander's church was on fire;" and down the stairs they poured, across the courtyard, and out into the street, Peter's tall figure serving as a standard and a rallying point.
 
 ===Chinese===
-于是菲拉蒙便随那群parabolani——一种有组织的教区探访队——出去了。……那天下午，在他们带领下，他看见了这世界的阴暗面——与码头上那一幅明丽的全景恰恰相反的一面。在那肮脏悲惨、污秽、放荡、愚昧、凶狠、心怀不满之中，肉体、居所、灵魂都无人过问，民政官府唯独在毫无目的、血腥的暴动里才显出他们的存在——旧日希腊裔的黎民百姓，便如此一堆一堆地挨饿、腐烂，紧挨着天下最大的粮食外运港。在这一群人中间，那些教区探访员或许带着几分酷烈、几分狂热，却毕竟在他们中间、为他们而日夜劳苦。菲拉蒙也便跟着他们一同一头扎进活计里：送饭送衣，搀病人进医院，抬死人去下葬；清扫那一间间染了病的屋子——那些地段的热病几乎全年不断——又用从上头来的赦罪之音安慰临终的人；直到大多数人都得回去做晚祷。他却被上司留下，在一个病榻前守着，直到夜深才回到住处，被人禀报读经员彼得，说他行事为人「像个上帝的人」；这话倒也千真万确，因为他本是个修士，做这一切并无半点自以为高尚或舍己的念头。于是他往一张滚轮小床上一倒——那床是长廊上一排许多小屋中的一间——转眼便睡熟了。
+
+于是菲拉蒙便随那群抚慰弟兄会（parabolani）——一种有组织的教区探访队——出去了。……那天下午，在他们带领下，他看见了这世界的阴暗面——与码头上那一幅明丽的全景恰恰相反的一面。在那肮脏悲惨、污秽、放荡、愚昧、凶狠、心怀不满之中，肉体、居所、灵魂都无人过问，民政官府唯独在毫无目的、血腥的暴动里才显出他们的存在——旧日希腊裔的黎民百姓，便如此一堆一堆地挨饿、腐烂，紧挨着天下最大的粮食外运港。在这一群人中间，那些教区探访员或许带着几分酷烈、几分狂热，却毕竟在他们中间、为他们而日夜劳苦。菲拉蒙也便跟着他们一同一头扎进活计里：送饭送衣，搀病人进医院，抬死人去下葬；清扫那一间间染了病的屋子——那些地段的热病几乎全年不断——又用从上头来的赦罪之音安慰临终的人；直到大多数人都得回去做晚祷。他却被上司留下，在一个病榻前守着，直到夜深才回到住处，被人禀报读经员彼得，说他行事为人「像个上帝的人」；这话倒也千真万确，因为他本是个修士，做这一切并无半点自以为高尚或舍己的念头。于是他往一张滚轮小床上一倒——那床是长廊上一排许多小屋中的一间——转眼便睡熟了。
 
 他正淹没在一团乱糟糟的梦里：哥特人与教区探访员们一同跳舞；佩拉吉娅化作天使、长着孔雀翅膀；希帕蒂娅长着角和分趾蹄、同时骑着三头河马在剧院里绕圈；区利罗站在一扇敞开的窗前，骇人地咒骂着，拿花盆砸他——诸如此类，都是他白日印象的自生自长的尾茬；忽然，他被外头街上匆忙的脚步声和喊叫声惊醒——那些声音随着他渐渐清醒，一点一点地成形为：「亚历山大教堂失火啦！好基督徒们，救命啊！火！救命啊！」
 
@@ -2305,6 +2333,7 @@ Peter turned at once, and fled as quickly as he had pursued; while Philammon, co
 "Assassins!" "Jews!" "A conspiracy!" Up rose a Babel of doubtful voices. The foe appeared in sight, advancing stealthily, and the whole party took to flight, led once more by Peter, who seemed determined to make free use, in behalf of his own safety, of the long legs which nature had given him.
 
 ===Chinese===
+
 众人冲出门洞时，菲拉蒙从里头的黑暗一下子转到外头泻满大街、墙垣和闪闪屋顶的月色与星光里，被晃得眼花，不由得迟疑了一瞬。这一迟疑大约便救了他的命；因为转眼间他便瞧见一个黑影从暗处扑出，一柄长刀在他眼前一闪，他身旁的一个祭司便呻吟一声倒在石板地上；那刺客顺着街飞奔而去，修士和抚慰弟兄们紧紧追赶。
 
 菲拉蒙跑起来像沙漠里的鸵鸟一般，转眼间除彼得之外谁都落在了他后头；此时又有几个黑影从门洞和角落里蹿出，加入了——或者像是加入了——追击的队伍。然而跑了一百来码之后，他们忽然在一条小巷口对面收住了脚；那刺客也停了下来。彼得疑心有诈，放慢步子，一把抓住菲拉蒙的胳膊。
@@ -2319,7 +2348,7 @@ Peter turned at once, and fled as quickly as he had pursued; while Philammon, co
 
 「街那一头有一帮武装的人。」
 
-「刺客！」「犹太人！」「阴谋！」一片将信将疑的嗓音乱作一团，仿佛巴别塔。敌人已现身，蹑手蹑脚地逼将过来；整队人马再度拔脚逃命，领头的又是彼得——他似乎打定主意，要为自身安全，充分调用上天赐予他的那两条长腿。
+「刺客！」「犹太人！」「阴谋！」一片将信将疑的嗓音乱作一团，仿佛巴别城。敌人已现身，蹑手蹑脚地逼将过来；整队人马再度拔脚逃命，领头的又是彼得——他似乎打定主意，要为自身安全，充分调用上天赐予他的那两条长腿。
 
 ===Original===
 Philammon followed, sulkily and unwillingly, at a foot's pace; but he had not gone a dozen yards when a pitiable voice at his feet called to him﻿
@@ -2417,9 +2446,10 @@ Philammon hurried on too with them, not without a strange feeling of disappointm
 And he felt smaller still, being young and alive to ridicule, when, at some sudden ebb or flow, wave or wavelet of the Babel sea, which weltered up and down every street, a shrill female voice informed them from an upper window, that Alexander's church was not on fire at all; that she had gone to the top of the house, as they might have gone, if they had not been fools, etc. etc.; and that it "looked as safe and as ugly as ever"; wherewith a brickbat or two having been sent up in answer, she shut the blinds, leaving them to halt, inquire, discover gradually and piecemeal, after the method of mobs, they had been following the nature of mobs; that no one had seen the church on fire, or seen anyone else who had seen the same, or even seen any light in the sky in any quarter, or knew who raised the cry; or﻿—or﻿—in short, Alexander's church was two miles off; if it was on fire, it was either burnt down or saved by this time; if not, the night-air was, to say the least, chilly: and, whether it was or not, there were ambuscades of Jews﻿—Satan only knew how strong﻿—in every street between them and it.﻿ …Might it not be better to secure their two prisoners, and then ask for further orders from the archbishop? Wherewith, after the manner of mobs, they melted off the way they came, by twos and threes, till those of a contrary opinion began to find themselves left alone, and having a strong dislike to Jewish daggers, were fain to follow the stream.
 
 ===Chinese===
-菲拉蒙也跟着他们匆匆前行，心里不免有一种奇异的失望。「不过是一场骚乱！」彼得正得意洋洋地向弟兄们夸耀他们的机灵——「把两个俘虏夹在当中，堵住那两个混蛋的嘴，直到过了卫兵门。」菲拉蒙心想：「在那些立王废王、废立凯撒的人面前，这算什么可夸口的！」「不过是一场骚乱！」他，还有那一队教区探访员——他原以为这是世上最威严的团体——还有亚历山大教堂，犹太人所杀的基督徒，天主教信仰所受的逼迫，等等等等，原来统统不值那四十号人的一顾——那四十人孤零零地、凭着纪律与力量的自信、置身于成千上万人之中。……他恨他们，那些兵。是不是因为他近来凭着一己参孙（Samson）式的神力、打退了犹太迫害者，便自以为是这伟大事业中一个不大不小的人物，而那些兵却对此事业无动于衷？至少，他听从了那小搬运工的忠告，「实实在在觉着自己的渺小」了。
 
-待到那一片巴别塔的海水在每条街上翻来涌去、忽涨忽落之际，一个尖锐的女声从楼上窗口告诉他们：亚历山大教堂根本就没有失火；她已亲自爬到屋顶上看过了——他们若不是蠢货，原也可以同样爬上去的，云云；那教堂「看上去跟从前一样稳当、一样丑」。此话招来一两块砖头回敬，她便关上了百叶窗；留下众人停在半路，依照暴民的法子，一点一点、零零碎碎地打听、发现：原来他们一路所遵循的，正是暴民的天性——谁也不曾亲眼看见教堂失火，也没人见过见过的人，甚至连哪个方向的天空有火光也没人瞧见，更不知是谁最先喊了那一嗓子；或者——或者——总而言之，亚历山大教堂离此两英里；若当真失了火，这会儿不是烧光便是救熄了；若没有失火，那么夜风至少可以说是凉的；而无论失不失火，从这儿到教堂之间，条条街上都埋伏着犹太人——其数几何，只有撒但才晓得。……何不先把这两个俘虏押解稳妥，再去向大主教请示下一步的方略呢？于是，依照暴民的做派，众人三三两两地、照来路散去，直到持相反意见的人发觉自己被撇下了；他们既对犹太人的短刀深恶痛绝，也只好随大溜儿去了。菲拉蒙正值年少，怕人笑话，这一来，便觉得自己越发渺小了。
+菲拉蒙也跟着他们匆匆前行，心里不免有一种奇异的失望。「不过是一场骚乱！」彼得正得意洋洋地向弟兄们夸耀他们的机灵——「把两个俘虏夹在当中，堵住那两个混蛋的嘴，直到过了卫兵门。」菲拉蒙心想：「在那些立王废王、废立凯撒的人面前，这算什么可夸口的！」「不过是一场骚乱！」他，还有那一队教区探访员——他原以为这是世上最威严的团体——还有亚历山大教堂，犹太人所杀的基督徒，大公教会信仰所受的逼迫，等等等等，原来统统不值那四十号人的一顾——那四十人孤零零地、凭着纪律与力量的自信、置身于成千上万人之中。……他恨他们，那些兵。是不是因为他近来凭着一己参孙（Samson）式的神力、打退了犹太迫害者，便自以为是这伟大事业中一个不大不小的人物，而那些兵却对此事业无动于衷？至少，他听从了那小搬运工的忠告，「实实在在觉着自己的渺小」了。
+
+待到那一片巴别城的海水在每条街上翻来涌去、忽涨忽落之际，一个尖锐的女声从楼上窗口告诉他们：亚历山大教堂根本就没有失火；她已亲自爬到屋顶上看过了——他们若不是蠢货，原也可以同样爬上去的，云云；那教堂「看上去跟从前一样稳当、一样丑」。此话招来一两块砖头回敬，她便关上了百叶窗；留下众人停在半路，依照暴民的法子，一点一点、零零碎碎地打听、发现：原来他们一路所遵循的，正是暴民的天性——谁也不曾亲眼看见教堂失火，也没人见过见过的人，甚至连哪个方向的天空有火光也没人瞧见，更不知是谁最先喊了那一嗓子；或者——或者——总而言之，亚历山大教堂离此两英里；若当真失了火，这会儿不是烧光便是救熄了；若没有失火，那么夜风至少可以说是凉的；而无论失不失火，从这儿到教堂之间，条条街上都埋伏着犹太人——其数几何，只有撒但才晓得。……何不先把这两个俘虏押解稳妥，再去向宗主教请示下一步的方略呢？于是，依照暴民的做派，众人三三两两地、照来路散去，直到持相反意见的人发觉自己被撇下了；他们既对犹太人的短刀深恶痛绝，也只好随大溜儿去了。菲拉蒙正值年少，怕人笑话，这一来，便觉得自己越发渺小了。
 
 ===Original===
 With a panic or two, a cry of "The Jews are on us!" and a general rush in every direction (in which one or two, seeking shelter from the awful nothing in neighbouring houses, were handed over to the watch as burglars, and sent to the quarries accordingly), they reached the Serapeium, and there found, of course, a counter-mob collected to inform them that they had been taken in﻿—that Alexander's church had never been on fire at all﻿—that the Jews had murdered a thousand Christians at least, though three dead bodies, including the poor priest who lay in the house within, were all of the thousand who had yet been seen﻿—and that the whole Jews' quarter was marching upon them. At which news it was considered advisable to retreat into the archbishop's house as quickly as possible, barricade the doors, and prepare for a siege﻿—a work at which Philammon performed prodigies, tearing woodwork from the rooms, and stones from the parapets, before it struck some of the more sober-minded that it was as well to wait for some more decided demonstration of attack, before incurring so heavy a carpenter's bill of repairs.
@@ -2435,7 +2465,8 @@ All danger was now past; and the cackling rose jubilant, louder than ever, and m
 "Every man sleep where he can. I shall want you at daybreak. The superiors of the parabolani are to come up to me with the two prisoners, and the men who took them."
 
 ===Chinese===
-又闹了一两场虚惊，叫了一嗓子「犹太人来了！」，众人便四散奔逃（其中一两个人想从这可怖的「无」里躲进沿途人家，却被巡夜的当作小偷扭送官府，发配到采石场去了），他们总算到了塞拉匹斯神庙；在那里，照例遇见另一拨人凑拢来告诉他们：他们上了当——亚历山大教堂压根儿就没失过火——犹太人至少杀了一千个基督徒，虽说那一千个里头，至今只现出了三具尸首，连先前躺在屋里的那个可怜祭司算在内——还有，整个犹太人区正整队朝他们杀来。一听这话，众人便以为上策莫如火速退回大主教宅邸，闩上大门，准备守城——菲拉蒙在这活计上大展身手，把屋子里的木作拆下来，把女儿墙上的石头撬下来——直到几个较稳重的人想到：在招致如此一笔不菲的木匠修缮账之前，还是先等一等、看敌人当真进攻不迟。
+
+又闹了一两场虚惊，叫了一嗓子「犹太人来了！」，众人便四散奔逃（其中一两个人想从这可怖的「无」里躲进沿途人家，却被巡夜的当作小偷扭送官府，发配到采石场去了），他们总算到了塞拉匹斯神庙；在那里，照例遇见另一拨人凑拢来告诉他们：他们上了当——亚历山大教堂压根儿就没失过火——犹太人至少杀了一千个基督徒，虽说那一千个里头，至今只现出了三具尸首，连先前躺在屋里的那个可怜祭司算在内——还有，整个犹太人区正整队朝他们杀来。一听这话，众人便以为上策莫如火速退回宗主教宅邸，闩上大门，准备守城——菲拉蒙在这活计上大展身手，把屋子里的木作拆下来，把女儿墙上的石头撬下来——直到几个较稳重的人想到：在招致如此一笔不菲的木匠修缮账之前，还是先等一等、看敌人当真进攻不迟。
 
 末了，沉重的脚步声从街上远处传来，每一扇窗子霎时挤满了急切探望的脑袋；彼得飞奔下楼去烧那几口大铜锅——他对沸水的守城奇效颇有几分经验。明月照在一长列头盔和胸甲上。谢天谢地！是兵。
 
@@ -2475,7 +2506,8 @@ Philammon blushed scarlet, but he dared not lie. "There was a﻿—a poor black 
 "Ah! the wife of the porter who stands at the lecture-room door, which God confound! A devout woman, full of good works, and sorely ill-treated by her heathen husband. Peter, thou shalt go to her tomorrow with the physician, and see if she is in need of anything. Boy, thou hast done well. Cyril never forgets. Now bring up those Jews. Their Rabbis were with me two hours ago promising peace: and this is the way they have kept their promise. So be it. The wicked is snared in his own wickedness."
 
 ===Chinese===
-不几分钟，菲拉蒙便与另外二十来人一同站到了这位大人物面前：他正坐在案前，安安静静地在些纸条上写着短简。
+
+不几分钟，菲拉蒙便与另外二十来人一同站到了这位大人物面前：他正坐在案前，安安静静地在一些纸条上写着短简。
 
 「这就是帮我追那凶手的少年，」彼得说，「他跑得比我快，便被那两个俘虏给围上了。至于我，感谢主，我这双手可没沾血！」
 
@@ -2525,6 +2557,7 @@ And the two worthies were led out.
 And the staff of orderlies filed out, thanking Heaven that they had a leader so prompt and valiant, and spent the next hour over the hall fire, eating millet cakes, drinking bad beer, likening Cyril to Barak, Gideon, Samson, Jephtha, Judas Maccabeus, and all the worthies of the Old Testament, and then started on their pacific errand.
 
 ===Chinese===
+
 犹太人被带了上来，却顽固地一言不发。
 
 「圣座明鉴，」有人说道，「他们每人的右手上，都戴着一只青棕榈皮编的环。」
@@ -2539,7 +2572,7 @@ And the staff of orderlies filed out, thanking Heaven that they had a leader so 
 
 这两个好汉便被押了出去。
 
-「如今，我的弟兄们，这是你们的差事。你们把这些纸条分一分，散发给你们各教区里靠得住的、敬虔的天主教徒。等候一个时辰，待城里安静下来；然后分头出发，发动教会。日出之前，我必须见到三万人。」
+「如今，我的弟兄们，这是你们的差事。你们把这些纸条分一分，散发给你们各教区里靠得住的、敬虔的大公教会信徒。等候一个时辰，待城里安静下来；然后分头出发，发动教会。日出之前，我必须见到三万人。」
 
 「做什么，圣座？」十几条嗓子问。
 
@@ -2565,6 +2598,7 @@ Philammon threw himself on the floor in a corner, and slumbered like a child, ti
 And so ended Philammon's first day in Alexandria.
 
 ===Chinese===
+
 菲拉蒙正要随他们一同出去，区利罗却叫住了他。
 
 「留下，我的孩子；你年轻气盛，又不知城中深浅。就躺在这里、前厅里睡一觉罢。三个时辰之后太阳升起，我们便要出去与主的仇敌争战。」
@@ -2573,7 +2607,7 @@ And so ended Philammon's first day in Alexandria.
 
 「起来，孩子！瞧瞧我们能干出什么名堂。区利罗这便下去——比亚比挪庵（Abinoam）的儿子巴拉还要威风，不是带着一万，而是带着三万人马在他脚下！」
 
-「是啊，我的弟兄们！」区利罗说——他身穿全套大祭司礼服，在一大队华服灿然的祭司和执事簇拥之下，骄傲地步出——「天主教会有她的组织、她的合一、她的共同事业、她的口令——这一切，地上的暴君们在他们的软弱与分裂之中，或可艳羡、或可战栗，却学不来。俄瑞斯忒斯能在三个时辰之内，召集三万人为他效死么？」
+「是啊，我的弟兄们！」区利罗说——他身穿全套大祭司礼服，在一大队华服灿然的祭司和执事簇拥之下，骄傲地步出——「大公教会有她的组织、她的合一、她的共同事业、她的口令——这一切，地上的暴君们在他们的软弱与分裂之中，或可艳羡、或可战栗，却学不来。俄瑞斯忒斯能在三个时辰之内，召集三万人为他效死么？」
 
 「我们为您效死！」许多嗓子喊道。
 
@@ -2591,9 +2625,10 @@ About five o'clock the next morning, Raphael Aben-Ezra was lying in bed, alterna
 "Alas! poor me! Here I am, back again—just at the point from which I started!﻿ … How am I to get free from that heathen Siren? Plagues on her! I shall end by falling in love with her.﻿ … I don't know that I have not got a barb of the blind boy in me already. I felt absurdly glad the other day when that fool told me he dare not accept her modest offer. Ha! ha! A delicious joke it would have been to have seen Orestes bowing down to stocks and stones, and Hypatia installed in the ruins of the Serapeium, as High Priestess of the Abomination of Desolation!﻿ … And now﻿ … Well I call all heaven and earth to witness, that I have fought valiantly. I have faced naughty little Eros like a man, rod in hand. What could a poor human being do more than try to marry her to someone else, in hopes of sickening himself of the whole matter? Well, every moth has its candle, and every man his destiny. But the daring of the little fool! What huge imaginations she has! She might be another Zenobia, now, with Orestes as Odenatus, and Raphael Aben-Ezra to play the part of Longinus, and receive Longinus's salary of axe or poison. She don't care for me; she would sacrifice me, or a thousand of me, the cold-blooded fanatical archangel that she is, to water with our blood the foundation of some new temple of cast rags and broken dolls.﻿ … Oh, Raphael Aben-Ezra, what a fool you are!﻿ … You know you are going off as usual to her lecture, this very morning!"
 
 ===Chinese===
+
 次日清晨约莫五点钟，拉斐尔·阿本-以斯拉（Raphael Aben-Ezra）还躺在床上，一会儿对着一部犹太人斐洛（Philo Judaeus）的手稿打呵欠，一会儿揪着他那只英国大獒犬的耳朵，一会儿望着庭院外喷泉溅起的水光，心里嘀咕那懒小子到底什么时候才来禀报浴水已热，一边半出声地自思自忖。……
 
-「唉！可怜的我呀！我又回来了——恰恰回到我动身的那一点上！……我怎样才能摆脱那个异教的海妖呢？该死的她！我终归要爱上她的。……我不敢说那瞎眼小儿的箭簇还没有射进我心里。前些日子那个蠢货告诉我，他不敢接受她那番谦逊的提议，我竟荒唐地高兴起来。哈！哈！倘若能亲眼看见俄瑞斯忒斯（Orestes）向木石叩首，亲眼看见希帕蒂娅（Hypatia）端坐在塞拉匹斯神庙（Serapeium）的废墟上、作那「可憎之物」的大祭司，那该是何等绝妙的一桩笑谈！……可如今呢……好吧，我请天上地下一切作证：我已经奋勇地抗争过了。我手执戒尺，像条汉子似的直面那顽劣的小爱神厄洛斯（Eros）。一个可怜的凡人除了设法把她嫁给旁人、好教自己厌弃这桩心事之外，还能再做什么呢？也罢，飞蛾各有其烛，人各有其命。可是那小傻瓜的胆量！她胸怀何等宏大的想象！她如今简直可以做个帕尔米拉的芝诺比娅（Zenobia），让俄瑞斯忒斯当她的奥登纳图斯（Odenatus），再由拉斐尔·阿本-以斯拉来扮演朗基努斯（Longinus）那一角——领取朗基努斯那份斧钺或鸩毒的酬劳。她并不在乎我；她肯牺牲我，或牺牲一千个我——那个冷酷狂热的天使长——拿我们的血去浇灌某座由破布烂偶搭成的新庙宇的地基。……噢，拉斐尔·阿本-以斯拉，你是何等的一个傻瓜！……你心里明白，今早你又照例要赴她的讲席去了！」
+「唉！可怜的我呀！我又回来了——恰恰回到我动身的那一点上！……我怎样才能摆脱那个异教的海妖呢？该死的她！我终归要爱上她的。……我不敢说那瞎眼小儿的箭簇还没有射进我心里。前些日子那个蠢货告诉我，他不敢接受她那番谦逊的提议，我竟荒唐地高兴起来。哈！哈！倘若能亲眼看见俄瑞斯忒斯（Orestes）向木石叩首，亲眼看见希帕蒂娅（Hypatia）端坐在塞拉匹斯神庙（Serapeium）的废墟上、作那『可憎之物』的大祭司，那该是何等绝妙的一桩笑谈！……可如今呢……好吧，我请天上地下一切作证：我已经奋勇地抗争过了。我手执戒尺，像条汉子似的直面那顽劣的小爱神厄洛斯（Eros）。一个可怜的凡人除了设法把她嫁给旁人、好教自己厌弃这桩心事之外，还能再做什么呢？也罢，飞蛾各有其烛，人各有其命。可是那小傻瓜的胆量！她胸怀何等宏大的想象！她如今简直可以做个帕尔米拉的芝诺比娅（Zenobia），让俄瑞斯忒斯当她的奥登纳图斯（Odenatus），再由拉斐尔·阿本-以斯拉来扮演朗基努斯（Longinus）那一角——领取朗基努斯那份斧钺或鸩毒的酬劳。她并不在乎我；她肯牺牲我，或牺牲一千个我——那个冷酷狂热的天使长——拿我们的血去浇灌某座由破布烂偶搭成的新庙宇的地基。……噢，拉斐尔·阿本-以斯拉，你是何等的一个傻瓜！……你心里明白，今早你又照例要赴她的讲席去了！」
 
 ===Original===
 At this crisis of his confessions the page entered, and announced, not the bath, but Miriam.
@@ -2645,13 +2680,14 @@ The old woman, unable to restrain her impatience, literally ran at him, gnashing
 "Do you suppose that I would not have gone if I could? Do you fancy me a sluggard like yourself? At the risk of my life I have got hither in time, if there be time to save you."
 
 ===Chinese===
+
 老妇人按捺不住性子，竟直冲他奔来，咬牙切齿，趁他不防，硬把他从床上拖到地板上；他温顺地站在那里，纳闷接下来还会发生什么。
 
 「多谢您，妈妈，替我省去了人生每日唯一的一场酷刑——靠自己力气爬下床。」
 
 「拉斐尔·阿本-以斯拉！你已经被你的哲学、你的异教、你的懒惰、你对神对人的轻蔑糊住了心窍，竟要眼睁睁看着你的同胞任人宰割、看着你的财物被异教恶狗劫掠么？我告诉你，区利罗（Cyril）已经起誓，愿上帝如此待他、并且更甚——倘若明日此时亚历山大城还剩下一个犹太人。」
 
-「那对犹太人倒是大好事，只要他们有一半像我这样厌倦了这个喧闹的魔窟。可我有什么办法？难道我是王后以斯帖（Esther），能到总督府里去见那位亚哈随鲁（Ahasuerus），求他把金杖伸向我么？」
+「那对犹太人倒是大好事，只要他们有一半像我这样厌倦了这个喧闹的群魔之窟。可我有什么办法？难道我是王后以斯帖（Esther），能到总督府里去见那位亚哈随鲁（Ahasuerus），求他把金杖伸向我么？」
 
 「蠢材！你昨夜若读了那短信，便可以赶去救我们大家，你的名字也会世世代代传颂下去，被当作第二个末底改（Mordecai）。」
 
@@ -2767,6 +2803,7 @@ Raphael relapsed into silence for a few minutes, and watched the tumult below.
 "Why not? Don't argue. These scoundrels will make me one, whether I like or not; so forth I go. There will be few leave-takings. This brute of a dog is the only friend I have on earth; and I love her, because she has the true old, dogged, spiteful, cunning, obstinate Maccabee spirit in her﻿—of which if we had a spark left in us just now, there would be no little Exodus; eh, Bran, my beauty?"
 
 ===Chinese===
+
 拉斐尔又沉默了几分钟，望着楼下的骚乱。
 
 「那些基督教的教士约束部下，约束得真好！天命是不可违抗的。他们毕竟是这时代的强者，这场小小的出埃及也势必要走完它的全程。米利暗，约拿单（Jonathan）的女儿——」
@@ -2781,7 +2818,7 @@ Raphael relapsed into silence for a few minutes, and watched the tumult below.
 
 「叫花子？」
 
-「有何不可？别争了。这帮恶棍无论我情愿与否，都要把我变成叫花子；所以我这就走。告别的场面不会多。这只畜生般的狗是我在世上唯一的朋友；我爱她，因为她身上有那种真正的、古旧的、倔强、阴毒、狡黠、顽固的马加比（Maccabee）精神——我们此刻若还剩一星半点那种精神，这场小小的出埃及也就不会有了；对不对，布兰（Bran），我的美人？」
+「有何不可？别争了。这帮恶棍无论我情愿与否，都要把我变成叫花子；所以我这就走。告别的场面不会多。这只畜生般的狗是我在世上唯一的朋友；我爱她，因为她身上有那种真正的、古旧的、倔强、阴毒、狡黠、顽固的马加比（Maccabee）精神——我们此刻若还剩一星半点那种精神，这场小小的出埃及也就不会有了；对不对，布朗（Bran），我的美人？」
 
 ===Original===
 "You can escape with me to the prefect's, and save the mass of your wealth."
@@ -2803,6 +2840,7 @@ Miriam greedily tore out of the closet diamonds and pearls, rubies and emeralds,
 "The same, the same. He will give me your letter, and I swear to you, I will cross the mountains of Kaf, to deliver you!﻿—I will pay you all back. By Abraham, Isaac, and Jacob I swear! May my tongue cleave to the roof of my mouth, if I do not account to you for the last penny!"
 
 ===Chinese===
+
 「你可以随我逃到总督府去，保住你的大半家财。」
 
 「那恰恰是我不愿做的。我恨那总督，一如我恨一匹死骆驼，或恨那啄食它的秃鹫。而且说句实话，我越来越迷恋那边那位异教女子了——」
@@ -2815,7 +2853,7 @@ Miriam greedily tore out of the closet diamonds and pearls, rubies and emeralds,
 
 「好哇，藏起来吧，正如大地母亲把万物藏进她那无所不容的怀抱。等我们再见面时，你多半已经把它们翻倍了。再会，妈妈！」
 
-「可别说是永别，拉斐尔！别说是永别！以四大天使长之名，你答应我，你若身陷困境或危难，一定要写信给我，送到欧代蒙（Eudaimon）家里。」
+「可别说是永别，拉斐尔！别说是永别！以四位天使之名，你答应我，你若身陷困境或危难，一定要写信给我，送到欧代蒙（Eudaimon）家里。」
 
 「就是那个在希帕蒂娅讲学堂门口转悠的小个子看门人哲学家？」
 
@@ -2843,6 +2881,7 @@ Miriam clapped her hands together wildly. "Lost! lost! lost! Not I will have it,
 Miriam looked at him, her large black eyes widening and kindling. For an instant she felt for her poniard﻿—and then burst into an agony of tears, hid her face in her withered hands, and rushed from the room, as a crash and shout below announced the bursting of the door.
 
 ===Chinese===
+
 「我亲爱的夫人，别轻易许下冒失的诺言。我若穷得无聊，大可以向某个拉比借几个金币，挑担子做小贩去。我其实并不信您会还我钱，所以您就是不还，我也不会失望。我又何失望之有呢？」
 
 「因为——因为——噢，上帝！不——别问了！你会全部拿回去的。以利亚（Elias）的灵啊！那块黑玛瑙在哪儿？怎么不在这些里头？——那半截断了的黑玛瑙护符！」
@@ -2851,7 +2890,7 @@ Miriam looked at him, her large black eyes widening and kindling. For an instant
 
 「我怎么知道？我怎么不知道？」她叫道，一把攥住他的胳膊。「它在哪儿？一切都系于它一身！蠢材！」她又道，一阵骤起的疑心刺痛了她，便一臂之长地把他推开——「你莫非把它给了那异教女子？」
 
-「那么，凭我列祖的灵魂起誓，您这无所不知的神秘老巫婆，我恰恰就是把给了她。」
+「那么，凭我列祖的灵魂起誓，您这无所不知的神秘老巫婆，我恰恰就是把它给了她。」
 
 米利暗狂乱地拍着手。「丢了！丢了！丢了！我非要不可，便是从她心里撕也要撕出来！我要向她复仇——那用言语谄媚人的外女，愚蒙人转入她家，却不知亡魂在那里，她的客旅已在阴间的深处！愿上帝如此待我，并且更甚——若她与她的巫术十二个月后还在世上！」
 
@@ -2875,7 +2914,8 @@ Philammon, who was the person addressed, tried to push by him contemptuously.
 "Allow me, sir. I lead the way. This dagger is poisoned﻿—a scratch and you are dead. This dog is of the true British breed; if she seizes you, red-hot iron will not loose her, till she hears the bone crack. If anyone will change clothes with me, all I have is at your service. If not, the first that stirs is a dead man."
 
 ===Chinese===
-「她带着我的珠宝走了。而我的客人们也到了，那位年轻修士领着头。——一个升起来，另一个便落下去。真是一对体面的狄俄斯库里（Dioscuri）！来吧，布兰！……小子们！奴才们！你们在哪儿？你们各人顺手的都拿上，从后门逃命去吧。」
+
+「她带着我的珠宝走了。而我的客人们也到了，那位年轻修士领着头。——一个升起来，另一个便落下去。真是一对体面的狄俄斯库里（Dioscuri）！来吧，布朗！……小子们！奴才们！你们在哪儿？你们各人顺手的都拿上，从后门逃命去吧。」
 
 奴仆们早已照办了。他含笑下楼，穿过一片死寂，在前厅迎面撞见了那群修士、小贩、码头工人、鱼婆和乞丐，他们正蜂拥着挤上那条狭窄的过道，左一间右一间地撞开门闯进去；领头的，哎呀！正是方才把金项链踩进泥里的那个年轻修士……其实不是别人，正是菲拉蒙（Philammon）。
 
@@ -2895,11 +2935,12 @@ There was no mistaking the quiet, high-bred determination of the speaker. Had he
 Philammon, who had had from the first no mind to plunder, stood watching Raphael with dumb wonder; and a shudder of regret, he knew not why, passed through him, as he saw the mob tearing down pictures, and dashing statues to the ground. Heathen they were, doubtless; but still, the Nymphs and Venuses looked too lovely to be so brutally destroyed﻿ … There was something almost humanly pitiful in their poor broken arms and legs, as they lay about upon the pavement.﻿ … He laughed at himself for the notion; but he could not laugh it away.
 
 ===Chinese===
+
 说话人那从容、教养良好的决心是错不了的。他若暴跳如雷、大呼小叫，菲拉蒙大可在他自己的地盘上与他较量：可他那种从容自若的轻蔑，却叫这年轻修士窘迫万分，也窘住了他身后那一整群无赖。
 
 「我跟你换，你这犹太狗！」人群里一个脏兮兮的家伙吼道。
 
-「我做你永远的债主了。我们到这间偏房里去。诸位朋友，请上楼。当心啊，先生！——那件瓷器，囫囵着值三千金币；打碎了，三个铜板都不值。该怎样待它，我交由诸位的好见识去定夺。这就来吧，我的朋友！」于是，在劫掠者们咆哮的漩涡正中——他们抓得起的一切都抢走，抓不起的一切都砸碎——他从容地脱下身上华美的衣裳，换上那家伙递过来的一件破棉布短衣、一顶瘪了的草帽。
+「我是你永远的负债者。我们到这间偏房里去。诸位朋友，请上楼。当心啊，先生！——那件瓷器，囫囵着值三千金币；打碎了，三个铜板都不值。该怎样待它，我交由诸位的好见识去定夺。这就来吧，我的朋友！」于是，在劫掠者们咆哮的漩涡正中——他们抓得起的一切都抢走，抓不起的一切都砸碎——他从容地脱下身上华美的衣裳，换上那家伙递过来的一件破棉布短衣、一顶瘪了的草帽。
 
 菲拉蒙打一开始便无意劫掠，此刻默然站着，哑然称奇地看着拉斐尔；他看见暴民撕扯画像、把雕像摔到地上，一阵不知其故的懊憾颤栗掠过全身。这些诚然是异教的；可是那些山林水泽的仙女、那些维纳斯（Venuses）看起来太美了，不该这样被粗暴地毁掉……她们那可怜的断臂残肢，散落在路面上，带着一种近乎人性的可怜。……他为自己的念头发笑；却笑不去这念头。
 
@@ -2922,11 +2963,13 @@ Raphael seemed to think that he ought not to laugh it away; for he pointed to th
 And he disappeared among the crowd, who made way respectfully enough for his dagger and his brindled companion.
 
 ===Chinese===
+
 拉斐尔似乎也觉得这念头不该笑去；因为他指着那些碎片，朝年轻修士古怪地看了一眼——
 
 「我们的奶娘常对我们说，
 
-「『你既不会造它，便不该毁它。』」
+「『你既不会造它，
+便不该毁它。』」
 
 「我没有奶娘，」菲拉蒙说。
 
@@ -2972,19 +3015,20 @@ Peter seemed not to receive the proposition favourably, and whispered something 
 “The farther together the better for the boy’s sake,” grumbled Peter, loud enough for Philammon﻿—perhaps for the old priest﻿—to overhear him.
 
 ===Chinese===
-他坐在台阶上，垫着自己的羊皮，像沙漠真正的孩子那样，浴在一团炽烈阳光里晒着——那阳光把黑色石材晒得烫手，赤手不敢触摸——一面望着燕子穿梭在塞拉匹斯神庙（Serapeium）的列柱间，一面想着自己从前多爱看它们在塞提斯（Scetis）那亲切的老幽谷里翻转盘旋、像鹰隼般上下捕食的空中之舞。一群带着官司、上诉、请愿书的市民，正从宗主教的接见室里出出进进。彼得（Peter）和会吏总在不远处的阴凉里等候抚慰弟兄会（parabolani）集结，一面低声恳切地谈着早晨的活计，谈话里时而可闻希帕蒂娅（Hypatia）和俄瑞斯忒斯（Orestes）的名字。
 
-一位老司铎走上前来，朝会吏总恭恭敬敬地鞠了一躬，请求派一名抚慰弟兄会成员相助。他那儿有一户水手人家，全家都染了热病，得立刻送进医院。
+他坐在台阶上，垫着自己的羊皮，像沙漠真正的孩子那样，浴在一团炽烈阳光里晒着——那阳光把黑色石材晒得烫手，赤手不敢触摸——一面望着燕子穿梭在塞拉匹斯神庙（Serapeium）的列柱间，一面想着自己从前多爱看它们在塞提斯（Scetis）那亲切的老幽谷里翻转盘旋、像鹰隼般上下捕食的空中之舞。一群带着官司、上诉、请愿书的市民，正从宗主教的接见室里出出进进。彼得（Peter）和会吏长在不远处的阴凉里等候抚慰弟兄会（parabolani）集结，一面低声恳切地谈着早晨的活计，谈话里时而可闻希帕蒂娅（Hypatia）和俄瑞斯忒斯（Orestes）的名字。
 
-会吏总瞟了他一眼，随口应了句「很好」，便又继续他们的话头。
+一位老司铎走上前来，朝会吏长恭恭敬敬地鞠了一躬，请求派一名抚慰弟兄会成员相助。他那儿有一户水手人家，全家都染了热病，得立刻送进医院。
+
+会吏长瞟了他一眼，随口应了句「很好」，便又继续他们的话头。
 
 司铎把腰弯得更低，陈说眼下急需救助。
 
 「真是奇了，」彼得对着塞拉匹斯神庙里的那些燕子说，「有些人竟在自己本堂区里拉不到足够的人脉，连最简单的善工都办不成，非得来麻烦宗主教大人。」
 
-老司铎含含糊糊地赔了几句不是，会吏总也不再屈尊看他第二眼，只说——「给他找个人，彼得弟兄。随便谁都成。那边那个小子——菲拉蒙——在那儿做什么？让他跟希拉克斯（Hieracas）师父去吧。」
+老司铎含含糊糊地赔了几句不是，会吏长也不再屈尊看他第二眼，只说——「给他找个人，彼得弟兄。随便谁都成。那边那个小子——菲拉蒙——在那儿做什么？让他跟希拉卡斯（Hieracas）师父去吧。」
 
-彼得似乎对这安排并不乐意，低声向会吏总嘀咕了几句……
+彼得似乎对这安排并不乐意，低声向会吏长嘀咕了几句……
 
 「不行。别人我都少不了。烦人的人，自有烦人的活该被伺候。来吧——弟兄们都到齐了；我们一同去。」
 
@@ -3084,17 +3128,18 @@ No answer.
 “Ah, there are a great many among them who have not much business where they are. Don’t say I said so. But many a rich man puts his name on the list of the guild just to get his exemption from taxes, and leaves the work to poor men like you. Rotten, rotten! my son, and you will find it out. The preachers, now﻿—people used to say﻿—I know Abbot Isidore did﻿—that I had as good a gift for expounding as any man in Pelusium; but since I came here, eleven years since, if you will believe it, I have never been asked to preach in my own parish church.”
 
 ===Chinese===
+
 菲拉蒙够机敏，看得出单凭断言并不等于有了凭证。可彼得那套「理当如此，故而如此」的论证，倒能省下不少麻烦……况且，他的消息来源想必也极可靠。于是菲拉蒙一路走下去，心头阴郁，自己也不知其故——他如今对希帕蒂娅已形成了新的看法：她是个可怕的女巫——一个梅莎琳娜（Messalina），她那窝巢里充斥着妖法邪仪与被毁的男人灵魂。可若她所能教的不过如此，她的门人拉斐尔那股刚毅，又是从何习得？倘若哲学真如他们所说的那样早已绝嗣，那么拉斐尔又算什么呢？
 
-正说着，彼得和其余的人拐进一条小巷，留下菲拉蒙与希拉克斯结伴同去办他们共同的差事。他们默默走了一段路，上了一条街又下一条街，直到菲拉蒙一时无话可说，便问他们要往哪儿去。
+正说着，彼得和其余的人拐进一条小巷，留下菲拉蒙与希拉卡斯结伴同去办他们共同的差事。他们默默走了一段路，上了一条街又下一条街，直到菲拉蒙一时无话可说，便问他们要往哪儿去。
 
-「无论如何，是往我所要去的地方。不成的，年轻人！我一个司铎，既已受了会吏总和读经员的气，便不要再受你的气了。」
+「无论如何，是往我所要去的地方。不成的，年轻人！我一个司铎，既已受了会吏长和读经员的气，便不要再受你的气了。」
 
 「我实在并无恶意。」
 
 「自然没有；你们这套都学得一样精，年纪小的从年纪大的那儿一学就会。嘴上比奶油还滑，其实是一把把利剑。」
 
-「你不是在抱怨会吏总和他那几位同伴吧？」菲拉蒙说——他对所属的这团体当然满怀着好斗的敬意。
+「你不是在抱怨会吏长和他那几位同伴吧？」菲拉蒙说——他对所属的这团体当然满怀着好斗的敬意。
 
 没有回答。
 
@@ -3128,9 +3173,10 @@ No answer.
 “Sent him a letter to say that if he dared to do such a thing again he should really be forced to expose him! So the fellow, taking courage, brought his money himself the next time; and all the world says that Cyril would have made him a bishop after all, if Abbot Isidore had not written to remonstrate.”
 
 ===Chinese===
+
 「您老说笑罢！」
 
-「我是个受过洗的人，这话千真万确。我知道为什么——我知道为什么：他们这儿怕伊西多的人。……也许是怕他们染上了那位圣者直言无忌的脾气——亚历山大城里的耳朵可娇贵呢。再说这一带也有些人，永远不肯饶恕他当年插手管的那桩事——马克（Marc）、佐西穆斯（Zosimus）、马丁尼安（Martinian）那三个恶棍，以及由此而来的一封信；还有另一封信，我们都知道的，论的是把强盗和放高利贷者的不义之财拿来充作教会的施舍之用。『区利罗从不忘记。』他对每一个帮过他忙的人都这么说。……他对每一个他以为害过他的人，也同样如此。所以如今我在此地当个卑微的司铎苦熬着，像彼得读经员这种家伙，却俯视我，把我看作他们的奴仆。可世道从来如此。从没有哪位主教——除了蒙福的奥古斯丁（Augustine）——但愿我当年听了院长的话，去希坡（Hippo）找他！——没有哪位主教，身边没有一批阿谀者和搬弄是非的人；而且通常那会吏总便是他们的头目，专候着主教一死，就跨过那些勤勤恳恳的本堂司铎的头顶，跳上主教的位子。可世道便是如此。最圆滑、最油嘴、最聒噪的那一个；能给慈善事业拉来最多钱的那一个，也不问钱的来路和手段；最能替主教分忧代劳、凡事逢迎、靠刺探偷听替主教省下亲眼看的眼力——这才是在亚历山大、在君士坦丁堡（Constantinople），便是在罗马（Rome）本地，能得意的人。你瞧；这一座大城，连同它全体司铎，统共只有七位执事；他们和会吏总便是这城、和我们的主子。他们和那彼得替区利罗打理一切，等区利罗把会吏总升作主教，他便会把彼得升作会吏总。……他们得了他们的赏，他们得了他们的赏；区利罗呢，要说起来，也得了他的。」
+「我是个受过洗的人，这话千真万确。我知道为什么——我知道为什么：他们这儿怕伊西多的人。……也许是怕他们染上了那位圣者直言无忌的脾气——亚历山大城里的耳朵可娇贵呢。再说这一带也有些人，永远不肯饶恕他当年插手管的那桩事——马克（Marc）、佐西穆斯（Zosimus）、马丁尼安（Martinian）那三个恶棍，以及由此而来的一封信；还有另一封信，我们都知道的，论的是把强盗和放高利贷者的不义之财拿来充作教会的施舍之用。『区利罗从不忘记。』他对每一个帮过他忙的人都这么说。……他对每一个他以为害过他的人，也同样如此。所以如今我在此地当个卑微的司铎苦熬着，像彼得读经员这种家伙，却俯视我，把我看作他们的奴仆。可世道从来如此。从没有哪位主教——除了蒙福的奥古斯丁（Augustine）——但愿我当年听了院长的话，去希波（Hippo）找他！——没有哪位主教，身边没有一批阿谀者和搬弄是非的人；而且通常那会吏长便是他们的头目，专候着主教一死，就跨过那些勤勤恳恳的本堂司铎的头顶，跳上主教的位子。可世道便是如此。最圆滑、最油嘴、最聒噪的那一个；能给慈善事业拉来最多钱的那一个，也不问钱的来路和手段；最能替主教分忧代劳、凡事逢迎、靠刺探偷听替主教省下亲眼看的眼力——这才是在亚历山大、在君士坦丁堡（Constantinople），便是在罗马（Rome）本地，能得意的人。你瞧；这一座大城，连同它全体司铎，统共只有七位执事；他们和会吏长便是这城、和我们的主子。他们和那彼得替区利罗打理一切，等区利罗把会吏长升作主教，他便会把彼得升作会吏长。……他们得了他们的赏，他们得了他们的赏；区利罗呢，要说起来，也得了他的。」
 
 「怎么说？」
 
@@ -3176,6 +3222,7 @@ The old man laughed bitterly.
 “Why, Valens sent his chief cook to stop Basil of Caesarea from opposing the Court doctrine.… I tell you, the great battle in these cases is to get votes from courts, or to get to court yourself. When I was young, the Council of Antioch had to make a law to keep bishops from running off to Constantinople to intrigue, under pretence of pleading the cause of the orphan and widow. But what’s the use of that, when every noisy and ambitious man shifts and shifts, from one see to another, till he settles himself close to Rome or Byzantium, and gets the emperor’s ear, and plays into the hands of his courtiers?”
 
 ===Chinese===
+
 「他必是不知那人的品性，」可怜的菲拉蒙说，竭力替他找托词。
 
 「整个三角洲都为此事传得沸沸扬扬。伊西多给他去信去了一封又一封。」
@@ -3204,7 +3251,7 @@ The old man laughed bitterly.
 
 「厨子？」
 
-「嘿，瓦伦斯（Valens）当年就派他的主厨去阻止凯撒利亚的巴西略（Basil of Caesarea）反对宫廷的教义。……我告诉你，这种场合最大的争斗，就是从宫廷拉选票，或是自己钻进宫廷去。我年轻那会儿，安提阿公会议（Council of Antioch）还不得不立一条规矩，禁止主教们借口为孤儿寡妇伸冤，跑到君士坦丁堡去营私舞弊。可那有什么用？那些聒噪而野心勃勃的人，从一个教区挪到另一个教区，直到挨近罗马或拜占庭（Byzantium），得了皇帝的耳朵，又与他的廷臣们沈瀣一气——这又有什么用？」
+「嘿，瓦伦斯（Valens）当年就派他的主厨去阻止凯撒利亚的巴西略（Basil of Caesarea）反对宫廷的教义。……我告诉你，这种场合最大的争斗，就是从宫廷拉选票，或是自己钻进宫廷去。我年轻那会儿，安提阿公会议（Council of Antioch）还不得不立一条规矩，禁止主教们借口为孤儿寡妇伸冤，跑到君士坦丁堡去营私舞弊。可那有什么用？那些聒噪而野心勃勃的人，从一个教区挪到另一个教区，直到挨近罗马或拜占庭（Byzantium），得了皇帝的耳朵，又与他的廷臣们沆瀣一气——这又有什么用？」
 
 ===Original===
 “Is it not written, ‘Speak not evil of dignities’?” said Philammon, in his most sanctimonious tone.
@@ -3346,6 +3393,7 @@ On that point, indeed, he obtained nothing but fresh invective; but when his com
 “Do so,” said Philammon, who, possessed with a new idea, wished for nothing more. And there the matter dropped for the time.
 
 ===Chinese===
+
 菲拉蒙默默走在老司铎身边，又是震惊又是作呕。……「我出来要看的，就是这个么——风中摇动的芦苇，穿细软衣服的人，那种只配待在王宫里的人！」为了这个，他竟离开了那亲爱的老劳拉，离开了童年那些单纯的欢乐与友谊，把自己投进了一个劳苦与试探的咆哮漩涡！这便是那大公教会和谐的力量与合一么——他自幼受教，那里面只有一主、一信、一灵。这便是那不可分的身体，「毫无玷污皱纹，全身都靠联络百节、各按各职、照着各体的功用彼此相助，便叫身体渐渐增长，在爱中建立自己」！这些耳熟能详的话从记忆中掠过，似乎在嘲弄眼前这卑劣而混乱的现实，他不禁战栗。他对那老人搅碎了他的美梦恼怒起来；他巴不得相信，他的抱怨不过是一个愤世嫉俗的老人的牢骚、一种出于自私的失意而添油加醋；然而，阿尔塞尼乌斯岂不曾警告过他？岂不曾一字一句地预言了，这少年将要遇见甚么——也正是他所已经遇见的？那么，圣保罗那伟大的理想，难道只是一个空洞而无法实现的梦？不！上帝的话决不落空；教会决不会错。错处决不在她身上，必在她的仇敌身上；并不如那老人所说，是在她过于兴旺，而是在她受奴役。于是，他与区利罗第一次会面时、从区利罗口中听见的那番话，便在他心里浮现出来，成了真正的解释。教会既被这世界的掌权者所压制、所捆绑，又怎能自由而健康地做工？而这些掌权者既受异教哲学和种种虚妄的人间智慧体系的威胁与蛊惑，又怎能不当他们所是的那些暴君和敌基督呢？俄瑞斯忒斯若是亚历山大教会之祸，那么希帕蒂娅便是俄瑞斯忒斯之祸。真正的罪咎落在她头上。她便是那祸根。谁去拔除它？……
 
 他为何不去？这事也许凶险；然而不论成与不成，必是光辉的。基督的道正缺伟大的榜样。他能不能——他年轻的心想到这里便剧烈地跳动——他能不能凭着一桩大胆、舍己、凭着信心的属天癫狂的伟大之举——如古时大卫出去迎那巨人一般——把自私而奢靡的灵魂唤醒，激发他们来一番高尚的效法；让那些殉道者——埃及的骄傲、荣耀、传家之宝——重新回到他们的心头，或许回到他们的生命里？于是一个又一个的形象在他想象中浮现：平凡的男子、柔弱的女子，他们胜过了试探与羞辱、酷刑与死亡，得以永远活在世人的口上，在天庭的贵族中坐席，额上殉道者的冠冕在一切永世里闪闪发光——他的心越跳越急，只盼有一个机会去冒险、去死。
@@ -3365,8 +3413,6 @@ On that point, indeed, he obtained nothing but fresh invective; but when his com
 「我定要把你的放肆禀明宗主教大人。」
 
 「请便，」菲拉蒙说——他被一个新念头攫住，正求之不得。这事便暂且搁下了。
-
----
 
 ===Original===
 “The presumption of the young in this generation is growing insufferable,” said Peter to his master that evening.
@@ -3556,6 +3602,7 @@ Hypatia leant forward, and speaking in Syriac, whispered hurriedly—
 "Oh, stay, sir, I beseech you: You are the wisest of my pupils—perhaps my only true pupil.… My father will find some concealment for you from these wretches; and if you need money, remember, he is your debtor. We have never repaid you the gold which—"
 
 ===Chinese===
+
 「阁下，这场化装戏是什么意思？」希帕蒂娅和身旁十几个声音齐声问道。
 
 「去问区利罗（Cyril）吧。我正要前往意大利（Italy），扮作新第欧根尼（Diogenes），像他一样去寻找一个真正的人。待我找到之后，再回来把这惊人的消息奉告诸位，那将是我的荣幸。再会！我本想再来看一眼某张脸，虽然，如您所见，我已成了犬儒派（Cynic）；今后除了我这只狗，我不打算再拜任何老师——所幸它不会收束脩；倘若它要收，我便只好无师自通了，因为昨日清晨，我祖传的家财已长出翅膀飞走了。诸位想必都已知道那道针对犹太人的平民法令吧？是在某位神圣的人民保民官主持下付诸实施的。」
@@ -3564,7 +3611,7 @@ Hypatia leant forward, and speaking in Syriac, whispered hurriedly—
 
 「而且危险呢，我亲爱的夫人。胜利最能壮人胆色……而提昂（Theon）的宅子，和犹太人区一样容易遭劫。……当心。」
 
-「得了，得了，阿本-以斯拉，」小伙子们嚷道，「你这般好同伴，我们怎能为了那个无赖宗主子的心血来潮就把你丢了。我们凑份子供养你，好不好？你就在我们各家轮着住，一月一换。没有你，我们简直要忘记怎样说笑话了。」
+「得了，得了，阿本-以斯拉，」小伙子们嚷道，「你这般好同伴，我们怎能为了那个无赖宗主教的心血来潮就把你丢了。我们凑份子供养你，好不好？你就在我们各家轮着住，一月一换。没有你，我们简直要忘记怎样说笑话了。」
 
 「多谢诸位先生。可诸位做我的笑料已经够久了，我怎敢妄想也来做诸位的笑料。夫人，临行之前，私下说一句话。」
 
@@ -3584,7 +3631,8 @@ Hypatia leant forward, and speaking in Syriac, whispered hurriedly—
 "The hospitable hurricane! Shelter, yes; but rest, none. As soon pitch my tent in the crater of Aetna. Why, he will be trying day and night to convert me to that eclectic farrago of his, which he calls philosophic Christianity. Well, if you will not have the ring, it is soon disposed of. We Easterns know how to be magnificent, and vanish as the lords of the world ought."
 
 ===Chinese===
-「最美的缪斯啊，那不过是我登上帕纳索斯山（Parnassus）的入门束脩。欠债的是我；我也把欠款带来了，便是这枚欧泊（opal）戒指。至于在您近处藏身，」他压低声音，也像她一样用叙利亚语说下去，「外邦人希帕蒂娅美艳太过，拉斐尔这个犹太人的心境难以安宁。」说着他从指上褪下米利暗（Miriam）的戒指，奉了上来。
+
+「最美的缪斯啊，那不过是我登上帕纳索斯山（Parnassus）的入门束脩。欠债的是我；我也把欠款带来了，便是这枚蛋白石（opal）戒指。至于在您近处藏身，」他压低声音，也像她一样用叙利亚语说下去，「外邦人希帕蒂娅美艳太过，拉斐尔这个犹太人的心境难以安宁。」说着他从指上褪下米利暗（Miriam）的戒指，奉了上来。
 
 「断断不可！」希帕蒂娅涨红了脸说，「我不能收。」
 
@@ -3606,9 +3654,10 @@ Bran sprang at the old woman's throat in an instant; but recoiled again before t
 "It is all right, my luckless friends. You must raise money for yourselves, after all; which, since the departure of my nation, will be a somewhat more difficult matter than ever. The overruling destinies, whom, as you all know so well when you are getting tipsy, not even philosophers can resist, have restored the Rainbow of Solomon to its original possessor. Farewell, Queen of Philosophy! When I find the man, you shall hear of it. Mother, I am coming with you for a friendly word before we part, though," he went on, laughing, as the two walked away together, "it was a scurvy trick of you to balk one of The Nation of the exquisite pleasure of seeing those heathen dogs scrambling in the gutter for his bounty."
 
 ===Chinese===
+
 他转向那群哲人。
 
-「来吧，亚历山大城的先生们！可有哪位风流少年想把他欠的债一次还清？——请看所罗门的彩虹（Rainbow of Solomon），一颗亚历山大城前所未见的欧泊，它的价值足以在世上任何一个奴隶市场上，把你们当中的随便哪一位——连同他那马其顿（Macedonian）式的爹、马其顿式的娘、马其顿式的姊妹，以及马其顿式的骏马、鹦鹉与孔雀——通通买下两遍。哪位先生若想拥有这样一颗价值万金的珠宝，只须从我把它抛进去的阴沟里捡起便是。抢吧，你们这些年轻的法埃德里亚（Phaedria）与潘菲卢（Pamphili）们！世间的拉伊丝（Laides）与泰伊丝（Thaides）尽多，自会帮你们把钱花个精光。」
+「来吧，亚历山大城的先生们！可有哪位风流少年想把他欠的债一次还清？——请看所罗门的彩虹（Rainbow of Solomon），一颗亚历山大城前所未见的蛋白石，它的价值足以在世上任何一个奴隶市场上，把你们当中的随便哪一位——连同他那马其顿（Macedonian）式的爹、马其顿式的娘、马其顿式的姊妹，以及马其顿式的骏马、鹦鹉与孔雀——通通买下两遍。哪位先生若想拥有这样一颗价值万金的珠宝，只须从我把它抛进去的阴沟里捡起便是。抢吧，你们这些年轻的法埃德里亚（Phaedria）与潘菲卢（Pamphili）们！世间的拉伊斯（Laides）与泰伊斯（Thaides）尽多，自会帮你们把钱花个精光。」
 
 他高举宝石，正要抛向街心，手臂却被人从背后一把抓住，戒指也被夺了去。他猛地回头，看见身后的米利暗老妪，眼中闪着怒火与轻蔑。
 
@@ -3620,7 +3669,8 @@ Bran sprang at the old woman's throat in an instant; but recoiled again before t
 Hypatia went on to the Museum, utterly bewildered by this strange meeting, and its still stranger end. She took care, nevertheless, to betray no sign of her deep interest till she found herself alone in her little waiting-room adjoining the lecture-hall; and there, throwing herself into a chair, she sat and thought, till she found, to her surprise and anger, the tears trickling down her cheeks. Not that her bosom held one spark of affection for Raphael. If there had ever been any danger of that the wily Jew had himself taken care to ward it off, by the sneering and frivolous tone with which he quashed every approach to deep feeling, either in himself or in others. As for his compliments to her beauty, she was far too much accustomed to such, to be either pleased or displeased by them. But she felt, as she said, that she had lost perhaps her only true pupil; and more—perhaps her only true master. For she saw clearly enough, that under that Silenus' mask was hidden a nature capable of—perhaps more than she dare think of. She had always felt him her superior in practical cunning; and that morning had proved to her what she had long suspected, that he was possibly also her superior in that moral earnestness and strength of will for which she looked in vain among the enervated Greeks who surrounded her. And even in those matters in which he professed himself her pupil, she had long been alternately delighted by finding that he alone, of all her school, seemed thoroughly and instinctively to comprehend her every word, and chilled by the disagreeable suspicion that he was only playing with her, and her mathematics and geometry, and metaphysic and dialectic, like a fencer practising with foils, while he reserved his real strength for some object more worthy of him. More than once some paradox or question of his had shaken her neatest systems into a thousand cracks, and opened up ugly depths of doubt, even on the most seemingly-palpable certainties; or some half-jesting allusion to those Hebrew Scriptures, the quantity and quality of his faith in which he would never confess, made her indignant at the notion that he considered himself in possession of a reserved ground of knowledge, deeper and surer than her own, in which he did not deign to allow her to share.
 
 ===Chinese===
-希帕蒂娅一路走向博物院（Museum），这场离奇的相遇、尤其那更为离奇的收场，令她满心迷惘。然而她小心翼翼，不露一丝深感兴趣的形迹，直到独自进了紧邻讲堂的那间小候见室；在那里，她一屁股坐进椅中，坐着出神，直坐到她发觉——又惊又恼地发觉——泪水正从她双颊淌下。这倒不是说她的芳心里对拉斐尔怀有半点情意。若说这种危险曾有过什么苗头，那狡狯的犹太人也早已亲手将它消弭——他总是用那讥诮、轻佻的口吻，将一切或在自己、或在他人心中萌生的深情苗头，一概压下去。至于他对她容貌的赞美，她早已习以为常，既不会为之欣喜，也不会为之不快。但她觉得——正如她自言自语的那样——自己或许失去了唯一真正的门徒；而且不止于此——或许失去了唯一真正的大师。因为她看得够分明：在那张西勒诺斯（Silenus）式的面具之下，藏着一颗能够——她不敢深想——的性灵。在实际的狡黠上，她一向自觉不如他；而那天早晨更向她证实了她久已怀疑的一点：在那令她在周围这些萎靡的希腊人身上徒然寻觅的道德上的诚恳与意志的坚定上，他或许也胜过她。即便在那些他自称是她门徒的学问上，她也早已时而欣喜、时而心寒：欣喜的是，她发现门下唯有他一人，仿佛彻彻底底、凭本能地领悟她所说的每一句话；心寒的，则是那叫人不快的那猜疑——他不过是在同她和她的数学、几何，以及形而上学和辩证法玩耍罢了，好似剑客舞着钝头花剑演习，而把真正的气力留着对付更值得他施展的目标。他不止一次抛出某个悖论或某个问题，便把她最严密的体系震出千百道裂纹，甚至在那些最显而易见的定论上，也揭出难看的怀疑的深渊；又或，他对那些希伯来《圣经》（Scriptures）——他对自己信它几分、信它几何，从不肯明说——做上几句半带戏谑的影射，令她愤愤不平，因为那言下之意分明是：他自认为掌握着一片比她那套更深、更可靠的知识禁地，而不屑于让她分享。
+
+希帕蒂娅一路走向博物院（Museum），这场离奇的相遇、尤其那更为离奇的收场，令她满心迷惘。然而她小心翼翼，不露一丝深感兴趣的形迹，直到独自进了紧邻讲堂的那间小候见室；在那里，她一屁股坐进椅中，坐着出神，直坐到她发觉——又惊又恼地发觉——泪水正从她双颊淌下。这倒不是说她的芳心里对拉斐尔怀有半点情意。若说这种危险曾有过什么苗头，那狡狯的犹太人也早已亲手将它消弭——他总是用那讥诮、轻佻的口吻，将一切或在自己、或在他人心中萌生的深情苗头，一概压下去。至于他对她容貌的赞美，她早已习以为常，既不会为之欣喜，也不会为之不快。但她觉得——正如她自言自语的那样——自己或许失去了唯一真正的门徒；而且不止于此——或许失去了唯一真正的大师。因为她看得够分明：在那张西勒诺斯（Silenus）式的面具之下，藏着一颗能够——她不敢深想——的性灵。在实际的狡黠上，她一向自觉不如他；而那天早晨更向她证实了她久已怀疑的一点：在那令她在周围这些萎靡的希腊人身上徒然寻觅的道德上的诚恳与意志的坚定上，他或许也胜过她。即便在那些他自称是她门徒的学问上，她也早已时而欣喜、时而心寒：欣喜的是，她发现门下唯有他一人，仿佛彻彻底底、凭本能地领悟她所说的每一句话；心寒的，则是那叫人不快的猜疑——他不过是在同她和她的数学、几何，以及形而上学和辩证法玩耍罢了，好似剑客舞着钝头花剑演习，而把真正的气力留着对付更值得他施展的目标。他不止一次抛出某个悖论或某个问题，便把她最严密的体系震出千百道裂纹，甚至在那些最显而易见的定论上，也揭出难看的怀疑的深渊；又或，他对那些希伯来《圣经》（Scriptures）——他对自己信它几分、信它几何，从不肯明说——做上几句半带戏谑的影射，令她愤愤不平，因为那言下之意分明是：他自认为掌握着一片比她那套更深、更可靠的知识禁地，而不屑于让她分享。
 
 ===Original===
 And yet she was irresistibly attracted to him. That deliberate and consistent luxury of his, from which she shrank, he had always boasted that he was able to put on and take off at will like a garment: and now he seemed to have proved his words; to be a worthy rival of the great Stoics of old time. Could Zeno himself have asked more from frail humanity? Moreover, Raphael had been of infinite practical use to her. He worked out, unasked, her mathematical problems; he looked out authorities, kept her pupils in order by his bitter tongue, and drew fresh students to her lectures by the attractions of his wit, his arguments, and last, but not least, his unrivalled cook and cellar. Above all he acted the part of a fierce and valiant watchdog on her behalf, against the knots of clownish and often brutal sophists, the wrecks of the old Cynic, Stoic, and Academic schools, who, with venom increasing, after the wont of parties, with their decrepitude, assailed the beautifully bespangled card-castle of Neo-Platonism, as an empty medley of all Greek philosophies with all Eastern superstitions. All such Philistines had as yet dreaded the pen and tongue of Raphael, even more than those of the chivalrous Bishop of Cyrene, though he certainly, to judge from certain of his letters, hated them as much as he could hate any human being; which was after all not very bitterly.
@@ -3634,9 +3684,10 @@ But the visits of Synesius were few and far between; the distance between Cartha
 Ho! The odds were fearful enough already; she would be glad of any help, however earthly and carnal. But was not the work hopeless? What she wanted was men who could act while she thought. And those were just the men whom she would find nowhere but—she knew it too well—in the hated Christian priesthood. And then that fearful Iphigenia sacrifice loomed in the distance as inevitable. The only hope of philosophy was in her despair!
 
 ===Chinese===
+
 但叙内西乌斯的造访本就稀少而间隔悠长；迦太基与亚历山大城之间的迢迢路途，他教区的繁重事务，更有甚者——他与这位美丽的业师之间宗旨上日益加深的分歧——使他的庇护几乎形同虚设。而如今阿本-以斯拉也走了，随他一同消逝的，还有千般谋划与希望。她本想终能将他感化，使他皈依对古老诸神的哲学式信仰！本想使他成为自己手中逆转人类迷误之洪流的利器！……这梦在她心头掠过多少回了！如今，谁来顶替他？阿塔纳修（Athanasius）？叙内西乌斯好心肠，或许肯赐他以「弟兄」之名，但在她眼中，他不过是个无力的书呆子，命中注定要一事无成地死去，在地上未曾成就任何拯救——后来事实也确乎如此。雅典（Athens）的普卢塔克（Plutarch）？早已老朽过时。叙利亚努（Syrianus）？不过是个逻辑学家，把亚里士多德（Aristotle）扭曲成她心知肚明、他也理应心知肚明、亚里士多德本人断不曾有过的意思。她的父亲？一个埋首于三角形与圆锥曲线的人。在这位深不可测的犹太人旁边，他们一个个显得何其渺小！——尽是些织结可爱蛛网的巧匠。……可苍蝇肯俯就、钻进那网里去么？尽是些盖漂亮屋子的工匠。……但愿有人肯搬进去住才好！尽是些宣讲高超道德的说教者……而他们那些仰慕的门徒，做梦也不曾想过身体力行。她深知，离了她，哲学必在亚历山大城断绝。而维系它一脉不绝的，究竟是她的智慧——还是她别的、更属尘世的魅力？这念头令人作呕！唉，她但愿自己生得丑陋，好试一试她那套学说的力量！
 
-嗬！敌对的 odds 已经够可怕了；她巴不得任何助力，不论它如何属乎尘世与肉欲。但这事业岂非毫无指望？她所要的，是能在她运思之际挺身行事的人。而那种人，她明知除了——她再清楚不过——在她所痛恨的基督教教职人员当中，便无处可觅。况且那可怖的伊菲革涅亚（Iphigenia）式的献祭，已在远处隐隐然逼近，势所难免。哲学唯一的希望，竟寄于她的绝望之中！
+嗬！胜负之势已经够悬殊可怕了；她巴不得任何助力，不论它如何属乎尘世与肉欲。但这事业岂非毫无指望？她所要的，是能在她运思之际挺身行事的人。而那种人，她明知除了——她再清楚不过——在她所痛恨的基督教教职人员当中，便无处可觅。况且那可怖的伊菲革涅亚（Iphigenia）式的献祭，已在远处隐隐然逼近，势所难免。哲学唯一的希望，竟寄于她的绝望之中！
 
 ===Original===
 She dashed away the tears, and proudly entered the lecture-hall, and ascended the tribune like a goddess, amid the shouts of her audience.… What did she care for them? Would they do what she told them? She was half through her lecture before she could recollect herself, and banish from her mind the thought of Raphael. And at that point we will take the lecture up.
@@ -3650,7 +3701,8 @@ She dashed away the tears, and proudly entered the lecture-hall, and ascended th
 "It is false! blasphemous! The Scriptures cannot lie!" cried a voice from the farther end of the room.
 
 ===Chinese===
-「真理？除了灵魂自身之中，真理又何在？事实、外物，不过是物质织就的幻影——这尘世之夜的鬼魅；灵魂睡在此间物质的泥淖与黏土之中，因它们而战栗，并把自己那模糊的颤动，命名为感觉与知觉。然而，恰如我们夜间的梦境，会在我们心中唤起一种疑心，疑心那不受时空羁绊的、神秘的、非物质的存在之存在；我们这些所谓的视觉与听觉的清醒之梦，亦复如是。它们是神圣的使者——宙斯（Zeus）怜悯他的儿女，即便当他将他们囚入这血肉的牢狱之时，也派遣它们来唤醒他们对那个灵魂之真世界的隐约记忆，那是他们所从来的本乡。一旦向它们觉醒，透过感官与事实的面纱，看见它们不过是其偶然外衣所遮蔽、却又使其彰明的那一层属灵真理，哲人便可以重教义而轻事实，重内核而轻外壳，重灵魂而轻肉体——后者不过是前者的象征与载体。那么，对于哲人，赫克托耳（Hector）或普里阿摩斯（Priam），海伦（Helen）或阿喀琉斯（Achilles）这些名字，是否曾以血肉之躯的幻影显现在世人眼前，又有什么要紧？他们是否如希俄斯（Scios）的那位所言的那般言与思，又有什么要紧？甚至他本人是否曾有过尘世的生命，又有什么要紧？书在这里——即世人称作他的那部书。书中的思想最初是谁的，由它去吧；如今它们是我的。我把它们据为己有，独自将它们思量，使它们成为我自己灵魂的一部分。不仅如此，它们过去是、将来也永远是属于我的一部分；因为它们，正如那位诗人一样，正如我一样，不过是那普世灵魂的一部分而已。那么，围绕着古代先知那些伟大的思想，长出了什么样的神话，又有什么要紧？让别人去设法调和史诗组诗（Cyclic）的残篇吧，让别人去替「船名录」（Catalogue of ships）辩护吧。纵使前者被证明自相矛盾，后者被证明羼入伪作，哲人又损失了什么？思想在那里，是我们的。让我们敞开心怀、满怀爱意地去领受它们，不论它们来自何方。正如看人看其灵魂，读书亦读其灵魂，我们的灵魂所当与之交往的，唯有那灵魂而已；而书之灵魂，便是我们能在其中寻得的一切美、真与高贵之处。那位诗人是否完全意识到我们能在其中读出的种种含义，与我们无关。不论他是否意识到，那些含义必然在那里；因为倘若它们不在那里、不为人所见，我们又怎能看见它们？未入秘传的凡夫俗子当中——也有披着哲学外衣、而其心仍属未入秘传之人——有人斥责这种诠释不过是诡辩、是幻想的任性游戏。那么，倘若我们的属灵诠释荒谬可笑，就请他们来指教荷马（Homer）究竟何意；倘若我们推崇荷马所凭借的那一切、在他身上根本不存在，就请他们来告诉世人荷马究竟可取在何处。难道他们要说，他千百年来所享的尊荣，竟源自于那看起来最表层的字面含义？更进一步，他们竟敢把那种字面含义归之于他么？他们能设想荷马那神圣的灵魂，竟会自贬身价去写什么实在的、肉体的筵席、婚礼与舞蹈，写什么夜里实打实地盗马，写什么狗与猪倌的实打实的忠诚，写什么神与人的实打实的联姻么？他们能设想，正是这一层表面的鄙俗，才为他赢得了历代最智者授予的「诗歌之父」之衔么？堕落的念头！只配那粗鄙的、为感官所缚的一族去想——他们除了感官与目力所及的粗浅之物，便不能欣赏任何东西！这样看来，倒不如去信那基督教的《圣经》算了——它告诉我们有一位有手有脚、有眼有耳的神祇，居然纡尊降贵地去吩咐家具与厨具的样式，又借着降生——恶心的念头！——做一个乡村少女之子、而得以完全，还以最低贱的奴隶的匮乏与忧患来玷污自己！」
+
+「真理？除了灵魂自身之中，真理又何在？事实、外物，不过是物质织就的幻影——这尘世之夜的鬼魅；灵魂睡在此间物质的泥淖与黏土之中，因它们而战栗，并把自己那模糊的颤动，命名为感觉与知觉。然而，恰如我们夜间的梦境，会在我们心中唤起一种疑心，疑心那不受时空羁绊的、神秘的、非物质的存在之存在；我们这些所谓的视觉与听觉的清醒之梦，亦复如是。它们是神圣的使者——宙斯（Zeus）怜悯他的儿女，即便当他将他们囚入这血肉的牢狱之时，也派遣它们来唤醒他们对那个灵魂之真世界的隐约记忆，那是他们所从来的本乡。一旦向它们觉醒，透过感官与事实的面纱，看见它们不过是其偶然外衣所遮蔽、却又使其彰明的那一层属灵真理，哲人便可以重教义而轻事实，重内核而轻外壳，重灵魂而轻肉体——后者不过是前者的象征与载体。那么，对于哲人，赫克托耳（Hector）或普里阿摩斯（Priam），海伦（Helen）或阿喀琉斯（Achilles）这些名字，是否曾以血肉之躯的幻影显现在世人眼前，又有什么要紧？他们是否如希俄斯（Scios）的那位所言的那般言与思，又有什么要紧？甚至他本人是否曾有过尘世的生命，又有什么要紧？书在这里——即世人称作他的那部书。书中的思想最初是谁的，由它去吧；如今它们是我的。我把它们据为己有，独自将它们思量，使它们成为我自己灵魂的一部分。不仅如此，它们过去是、将来也永远是属于我的一部分；因为它们，正如那位诗人一样，正如我一样，不过是那普世灵魂的一部分而已。那么，围绕着古代先知那些伟大的思想，长出了什么样的神话，又有什么要紧？让别人去设法调和史诗组诗（Cyclic）的残篇吧，让别人去替『船名录』（Catalogue of ships）辩护吧。纵使前者被证明自相矛盾，后者被证明羼入伪作，哲人又损失了什么？思想在那里，是我们的。让我们敞开心怀、满怀爱意地去领受它们，不论它们来自何方。正如看人看其灵魂，读书亦读其灵魂，我们的灵魂所当与之交往的，唯有那灵魂而已；而书之灵魂，便是我们能在其中寻得的一切美、真与高贵之处。那位诗人是否完全意识到我们能在其中读出的种种含义，与我们无关。不论他是否意识到，那些含义必然在那里；因为倘若它们不在那里、不为人所见，我们又怎能看见它们？未入秘传的凡夫俗子当中——也有披着哲学外衣、而其心仍属未入秘传之人——有人斥责这种诠释不过是诡辩、是幻想的任性游戏。那么，倘若我们的属灵诠释荒谬可笑，就请他们来指教荷马（Homer）究竟何意；倘若我们推崇荷马所凭借的那一切、在他身上根本不存在，就请他们来告诉世人荷马究竟可取在何处。难道他们要说，他千百年来所享的尊荣，竟源自于那看起来最表层的字面含义？更进一步，他们竟敢把那种字面含义归之于他么？他们能设想荷马那神圣的灵魂，竟会自贬身价去写什么实在的、肉体的筵席、婚礼与舞蹈，写什么夜里实打实地盗马，写什么狗与猪倌的实打实的忠诚，写什么神与人的实打实的联姻么？他们能设想，正是这一层表面的鄙俗，才为他赢得了历代最智者授予的『诗歌之父』之衔么？堕落的念头！只配那粗鄙的、为感官所缚的一族去想——他们除了感官与目力所及的粗浅之物，便不能欣赏任何东西！这样看来，倒不如去信那基督教的《圣经》算了——它告诉我们有一位有手有脚、有眼有耳的神祇，居然纡尊降贵地去吩咐家具与厨具的样式，又借着降生——恶心的念头！——做一个乡村少女之子、而得以完全，还以最低贱的奴隶的匮乏与忧患来玷污自己！」
 
 「这是胡言！是亵渎！《圣经》不会说谎！」一个声音从讲堂的远端传来。
 
@@ -3790,6 +3842,7 @@ He laid the child; and she received him back
 In fragrant bosom, smiling through her tears.
 
 ===Chinese===
+
 于是，荷马那雄浑如雷的诗句，第一次落进了菲拉蒙的耳中——
 
 女管家如此说罢；赫克托耳却已
@@ -3807,8 +3860,7 @@ In fragrant bosom, smiling through her tears.
 尚是襁褓中的婴儿，好比一颗明星，
 是赫克托耳家中独一的、钟爱的孩子，
 父亲给他取名斯卡曼德里奥斯，
-旁人却唤他阿斯提阿那克斯，
-因为他的父亲一人，
+旁人却唤他阿斯提阿那克斯，因为他的父亲一人，
 独自撑持着神圣的伊利昂的福祉。
 他默然微笑，看着自己的孩子；
 她却贴近他身旁，泪流不止；
@@ -3821,7 +3873,7 @@ In fragrant bosom, smiling through her tears.
 既已失去你，便死去；从此再无欢慰
 临到我，若是你命归黄泉；
 唯有哀愁：我既无母亲，也无父亲。
-因为我那神圣的父亲，阿喀琉斯所杀，
+因为我父亲是被神圣的阿喀琉斯所杀，
 又将基利基亚人在高墙的忒拜
 那些宜人的家宅，尽数夷为平地，
 更用剑杀了厄厄提翁！却又不肯
@@ -3868,8 +3920,7 @@ In fragrant bosom, smiling through her tears.
 乃至赫卡柏、乃至普里阿摩斯王，
 乃至我的兄弟们——他们将在敌军的
 击打之下，众多而英武地滚倒在尘埃里——
-这些都还不曾如此牵动我的心，如你将去的
-那日那般：你将
+这些都还不曾如此牵动我的心，如你将去的那日那般：
 哭泣着被人领走，被某个披铜甲的希腊人掳走，
 被夺去你那白昼般的自由，
 去阿尔戈斯在别人的织机前织布，
@@ -3964,6 +4015,7 @@ But the finishing stroke yet remained which was to complete the utter confusion 
 "Her father, ignorant! He commands thee to be at her house—here—opposite—tomorrow at the third hour. Hear and obey! There they are coming out of the Museum, and all the parasols will get wrong! Oh, miserable me!" And the poor little fellow rushed back again, while Philammon, at his wits' end between dread and longing, started off, and ran the whole way home to the Serapeium, regardless of carriages, elephants, and foot-passengers; and having been knocked down by a surly porter, and left a piece of his sheepskin between the teeth of a spiteful camel—neither of which insults he had time to resent-arrived at the archbishop's house, found Peter the Reader, and tremblingly begged an audience from Cyril.
 
 ===Chinese===
+
 然而，那使他心智彻底混乱的最后一击，尚在后面。因为他在街上还没走满五十步，他那位提果篮的小朋友——自从上次在剧院门口的人潮脚下消失之后，他便再没见过这孩子——便一把抓住他的胳膊，气喘吁吁地、跑得上气不接下气地嚷道——
 
 「众——神——将恩宠——堆在那些——最不配的人身上！你这莽撞放肆的乡巴佬！这便是你那番癫狂的报酬了！」
@@ -3978,7 +4030,7 @@ But the finishing stroke yet remained which was to complete the utter confusion 
 
 「提昂是谁？」
 
-「她的父亲，你这无知的人！他命你明日第三时辰到她府上——就在这里——对面——。听命遵行吧！他们正从博物院里出来呢，所有的阳伞都要乱了套了！唉，我真命苦！」那可怜的小家伙奔回去了；而菲拉蒙，在恐惧与渴望之间走投无路，便撒腿飞奔，一口气跑回塞拉匹斯神庙（the Serapeium），什么马车、大象、行人一概不顾；中途被一个凶神恶煞的脚夫撞翻在地，又被一头恶脾气的骆驼扯下了一块羊皮——这两桩侮辱他都无暇计较——终于跑到大主教的府邸，找到了读经员彼得（Peter the Reader），战战兢兢地求见区利罗。
+「她的父亲，你这无知的人！他命你明日第三时辰到她府上——就在这里——对面——。听命遵行吧！他们正从博物院里出来呢，所有的阳伞都要乱了套了！唉，我真命苦！」那可怜的小家伙奔回去了；而菲拉蒙，在恐惧与渴望之间走投无路，便撒腿飞奔，一口气跑回塞拉匹斯神庙（the Serapeium），什么马车、大象、行人一概不顾；中途被一个凶神恶煞的脚夫撞翻在地，又被一头恶脾气的骆驼扯下了一块羊皮——这两桩侮辱他都无暇计较——终于跑到宗主教的府邸，找到了读经员彼得（Peter the Reader），战战兢兢地求见区利罗。
 
 ## IX / IX
 
@@ -4014,9 +4066,10 @@ Weary with labour, and still wearier with thought, he returned that evening, lon
 The archbishop's lodgings, when he entered them, were in a state of ferment even greater than usual. Groups of monks, priests, parabolani, and citizens rich and poor, were banging about the courtyard, talking earnestly and angrily. A large party of monks fresh from Nitria, with ragged hair and beards, and the peculiar expression of countenance which fanatics of all creeds acquire, fierce and yet abject, self-conscious and yet ungoverned, silly and yet sly, with features coarsened and degraded by continual fasting and self-torture, prudishly shrouded from head to heel in their long ragged gowns, were gesticulating wildly and loudly, and calling on their more peaceable companions, in no measured terms, to revenge some insult offered to the Church.
 
 ===Chinese===
+
 他那天傍晚回来时，身因劳作而倦，心因思虑而更倦，既盼望、又害怕获准与希帕蒂娅一谈。他时而甚至巴望区利罗会嫌他太过软弱、不堪此任；可下一刻，他全部的骄傲与胆气——更不用说他的信心与盼望——又策马般催他向前。但愿他能直面那可怕的妖姬，当面斥责她！可她又显得那样美、那样高贵！他对她说话，岂能不用温柔的告诫、怜悯、劝导与恳求的口吻？他难道不能归化她——拯救她？光荣的念头啊！竟能赢得这样一颗灵魂归入真理的事业！竟能拿出异教世界的头号护法，作为他使命的初熟果子！单为这一桩，便值得活这一场；既做成了，便死也甘心。
 
-他踏进大主教的寓所时，那里正处于比平日更加鼎沸的骚动之中。一群群的修士、神父、抚慰弟兄会（parabolani）的成员，以及贫富各色的市民，在院子里挤来挤去，谈得又恳切又激愤。一大群刚从尼特拉下来的修士，须发蓬乱，带着一切教派的狂热者所共有的那种独特的面相——既凶狠又卑微，既自知又失控，既愚昧又狡黠——因长年禁食与自虐而粗糙、堕落了的五官，拘谨地从头顶到脚跟裹在他们长长的破袍子里，正狂乱地、大声地比划着、叫嚷着，用极不客气的言辞，呼喊他们较为平和的同伴去为教会所受的某桩侮辱复仇。
+他踏进宗主教的寓所时，那里正处于比平日更加鼎沸的骚动之中。一群群的修士、神父、抚慰弟兄会（parabolani）的成员，以及贫富各色的市民，在院子里挤来挤去，谈得又恳切又激愤。一大群刚从尼特拉下来的修士，须发蓬乱，带着一切教派的狂热者所共有的那种独特的面相——既凶狠又卑微，既自知又失控，既愚昧又狡黠——因长年禁食与自虐而粗糙、堕落了的五官，拘谨地从头顶到脚跟裹在他们长长的破袍子里，正狂乱地、大声地比划着、叫嚷着，用极不客气的言辞，呼喊他们较为平和的同伴去为教会所受的某桩侮辱复仇。
 
 ===Original===
 "What is the matter?" asked Philammon of a quiet portly citizen, who stood looking up, with a most perplexed visage, at the windows of the patriarch's apartments.
@@ -4096,9 +4149,10 @@ A groan of pious horror rose. Philammon set his back against the wall.
 His blood was thoroughly up. The respectable part of the crowd, as usual in such cases, prudently retreated, and left him to the mercy of the monks, with an eye to their own reputation for orthodoxy, not to mention their personal safety; and he had to help himself as he could. He looked round for a weapon. There was none. The ring of monks were baying at him like hounds round a bear: and though he might have been a match for any one of them singly, yet their sinewy limbs and determined faces warned him that against such odds the struggle would be desperate.
 
 ===Chinese===
+
 彼得爬起来时，已有十来只精瘦棕黑的手扼住了菲拉蒙的喉咙。「抓住他！按住他！」他半哭半嚷。「叛徒！异端！他跟异教徒有来往！」
 
-「揍他！」「把他扔出去！押到大主教那里去！」菲拉蒙奋力挣脱，彼得又再扑上前来。
+「揍他！」「把他扔出去！押到宗主教那里去！」菲拉蒙奋力挣脱，彼得又再扑上前来。
 
 「我请一切善良的公教信徒作证！他竟在主殿的院子里殴打了一位教职人员——耶路撒冷啊，就在你当中！而且他今早还在希帕蒂娅的讲学堂里！」
 
@@ -4236,6 +4290,7 @@ Up jumped the little man with a yell, brandishing a knife in one hand and a leek
 “It is the monk! the young man I told you of, who saved me from the Jews the other night! What good angel sent him here that I might thank him?” cried the poor creature, while the tears ran down her black shining face.
 
 ===Chinese===
+
 「犹滴！犹滴！你磨蹭到哪儿去了？彭忒利科斯（Pentelicus）的大理石！暗酒色大海的浪花！马里奥蒂斯湖（Mareotic lake）的百合！你这该死的黑皮肤的安德洛墨达（Andromeda），要你这会儿不把早饭端来，我把你劈成两半！」
 
 里头的门开了，一个高挑柔软的黑女人哆哆嗦嗦地闯了进来，两手满满捧着菜碟；她打扮得是地道的黑人模样：雪白的棉布罩衫，猩红的棉布裙子，头上一条亮黄色的同色头巾，在这暗屋里亮得几乎一里开外都能当路标。她放下碟子，小门房庄重地挥手请菲拉蒙坐到一张小凳上；她则退到一旁，谦恭地站着侍候她的主子老爷——老爷并不屑于把他这整座后宫里唯一的黑美人介绍给客人。……其实这般客气也大可不必；因为可怜的菲拉蒙嘴里那第一口鱼还没来得及咽稳，这位黑女人便猛扑过来，一把捧住他的头，狂喜地在他脸上亲了又亲。
@@ -4244,7 +4299,7 @@ Up jumped the little man with a yell, brandishing a knife in one hand and a leek
 
 「这是什么？当着我的面！起来，你这无耻的贱货，不然就叫你死！」小门房把她拽得跪了起来。
 
-「这就是那个修士！就是那一夜我把你从犹太人手里救出来的那个年轻人！是什么好天使送他到这里来，好叫我向他道谢？」可怜的女人哭喊着，眼泪从她乌黑发亮的脸上直淌下来。
+「这就是那个修士！就是我跟你提过的、那一夜从犹太人手里救了我的那个年轻人！是什么好天使送他到这里来，好叫我向他道谢？」可怜的女人哭喊着，眼泪从她乌黑发亮的脸上直淌下来。
 
 ===Original===
 “I am that good angel,” said the porter, with a look of intense self-satisfaction. “Rise, daughter of Erebus; thou art pardoned, being but a female. What says the poet?—
@@ -4552,9 +4607,10 @@ Pambo laid his hand again tenderly on the weeper's shoulder.
 "Why then am I tormented by these nightly visions?"
 
 ===Chinese===
+
 「我两样都没有，庞波。」
 
-「这你可别太肯定。你之所以追悔过去，岂不正是因为你仍然倚仗着自己——那过去向你显明，你并不是你所乐于引以自矝的那个样子么？」
+「这你可别太肯定。你之所以追悔过去，岂不正是因为你仍然倚仗着自己——那过去向你显明，你并不是你所乐于引以自矜的那个样子么？」
 
 「庞波，我的朋友，」阿尔塞尼乌斯（Arsenius）肃然说道，「我愿把一切都告诉你。我的罪还没有过去；因为我的学生霍诺留（Honorius）还活着，罗马的软弱与苦难也便活在他里面。我的罪已经过去？若已经过去，为何我夜复一夜地看见那一队控诉的鬼魂在我眼前升起——阵亡者的亡灵、寡妇与孤儿、落在蛮族手中惨叫的献身于主的童女——他们站在我床边呼喊：『你若尽了你的本分，我们何至于此！上帝交托给你的那皇家的重任，如今安在？』……」老人把脸埋进双手之间，痛哭失声。
 
@@ -4616,6 +4672,7 @@ Arsenius looked up at him inquiringly. Pambo smiled.
 As he spoke, a long arrow of level light flashed down the gorge from crag to crag, awakening every crack and slab to vividness and life. The great crimson sun rose swiftly through the dim night-mist of the desert, and as he poured his glory down the glen, the haze rose in threads and plumes, and vanished, leaving the stream to sparkle round the rocks, like the living, twinkling eye of the whole scene. Swallows flashed by hundreds out of the cliffs, and began their air-dance for the day; the jerboa hopped stealthily homeward on his stilts from his stolen meal in the monastery garden; the brown sand-lizards underneath the stones opened one eyelid each, and having satisfied themselves that it was day, dragged their bloated bodies and whip-like tails out into the most burning patch of gravel which they could find, and nestling together as a further protection against cold, fell fast asleep again; the buzzard, who considered himself lord of the valley, awoke with a long querulous bark, and rising aloft in two or three vast rings, to stretch himself after his night's sleep, hung motionless, watching every lark which chirruped on the cliffs; while from the far-off Nile below, the awakening croak of pelicans, the clang of geese, the whistle of the godwit and curlew, came ringing up the windings of the glen; and last of all the voices of the monks rose chanting a morning hymn to some wild Eastern air; and a new day had begun in Seetis, like those which went before, and those which were to follow after, week after week, year after year, of toil and prayer as quiet as its sleep.
 
 ===Chinese===
+
 「你又是怎么看出那人落到这步田地的呢？」
 
 「我看他成了一个越来越有学问的神学家，对正统的字句越来越热心；却越来越少爱心、少怜悯——越来越少信靠上帝，对自己对弟兄也少有盼望的念头——直到他似乎已用那只能滋生纷争的争辩，把自己整个灵魂都搅得晦暗了，全然忘记了那一本书里所写的信息，而蒙福的圣安东尼只消有那一本书便已心满意足。」
@@ -4624,7 +4681,7 @@ As he spoke, a long arrow of level light flashed down the gorge from crag to cra
 
 「看哪，」老院长伸手指着东方的沙漠说，「你自己像智者一样判断罢！」
 
-正说着，一道长长的、平射的光箭从崖到崖闪过峡谷，把每一道裂缝、每一块石板都唤醒得鲜亮生动起来。那一轮硕大的殷红太阳，迅速穿透沙漠上朦胧的夜雾升起；当它把荣耀倾泻进峡谷时，薄霭化作一丝一缕、如羽如缕地升起、消散，留下溪水在岩石间闪烁，像整个景象那只活生生、亮晶晶的眼睛。成百上千只燕子从崖壁间闪射而出，开始它们一日里的空中舞蹈；跳鼠踩着高跷般的长腿，从修院园子里偷吃饱了，蹑手蹑脚地往家跳；石头底下褐色的沙蜥各睁开一只眼皮，确信了果真是白天，便拖着它们鼓胀的身子与鞭子似的长尾，爬出来找一块最烫的碎石地，再挤作一团进一步御寒，复又沉沉睡去；自命为这山谷之主的鹞子，发出一声长长的、抱怨似的叫声醒来，在空中绕着两三个硕大的圆圈升上去，把睡了一夜的筋骨伸一伸，便悬在那里一动不动，监视着崖上每一只啁啾的云雀；而下方远处尼罗河（Nile）上，鹈鹕初醒的嘎嘎声、雁群的鸣叫、塍鹬与杓鹬的啭啼，顺着峡谷的蜿蜒一路响上来；末了是修士们的声音，和着某支粗犷的东方调子，唱起晨歌升了上来；塞提斯（Seetis）新的一日便这样开始了，一如它之前的日子，一如它之后还将继续的日子，一周接一周，一年接一年，劳作与祈祷都和它的睡眠一般安静。
+正说着，一道长长的、平射的光箭从崖到崖闪过峡谷，把每一道裂缝、每一块石板都唤醒得鲜亮生动起来。那一轮硕大的殷红太阳，迅速穿透沙漠上朦胧的夜雾升起；当它把荣耀倾泻进峡谷时，薄霭化作一丝一缕、如羽如缕地升起、消散，留下溪水在岩石间闪烁，像整个景象那只活生生、亮晶晶的眼睛。成百上千只燕子从崖壁间闪射而出，开始它们一日里的空中舞蹈；跳鼠踩着高跷般的长腿，从修院园子里偷吃饱了，蹑手蹑脚地往家跳；石头底下褐色的沙蜥各睁开一只眼皮，确信了果真是白天，便拖着它们鼓胀的身子与鞭子似的长尾，爬出来找一块最烫的碎石地，再挤作一团进一步御寒，复又沉沉睡去；自命为这山谷之主的鹞子，发出一声长长的、抱怨似的叫声醒来，在空中绕着两三个硕大的圆圈升上去，把睡了一夜的筋骨伸一伸，便悬在那里一动不动，监视着崖上每一只啁啾的云雀；而下方远处尼罗河（Nile）上，鹈鹕初醒的嘎嘎声、雁群的鸣叫、塍鹬与杓鹬的啭啼，顺着峡谷的蜿蜒一路响上来；末了是修士们的声音，和着某支粗犷的东方调子，唱起晨歌升了上来；塞提斯（Scetis）新的一日便这样开始了，一如它之前的日子，一如它之后还将继续的日子，一周接一周，一年接一年，劳作与祈祷都和它的睡眠一般安静。
 
 ===Original===
 "What does that teach thee, Aufugus, my friend?"
@@ -4646,7 +4703,8 @@ Arsenius was silent.
 "I may speak as a philosopher, or as a heathen, for aught I know: yet it seems to me that, as they say, the half loaf is better than none; that the wise man will make the best of what he has, and throw away no lesson because the book is somewhat torn and soiled. The earth teaches me thus far already. Shall I shut my eyes to those invisible things of God which are clearly manifested by the things which are made, because some day they will be more clearly manifested than now? But as for more abstraction, are we so worldly here in Scetis?"
 
 ===Chinese===
-「你说这话，倒更像一个哲学家，而不像一个悔罪的天主教徒。至于我，我觉得自己反倒要更多地、而不是更少地向内看。比我在此地所能达到的更深一层的自省、更彻底的与世隔绝，才是我所渴慕的。我渴求——宽恕我，我的朋友——我一日比一日更渴求那独居的生活。这地已因人的罪受了咒诅：在我看来，我们越少看见它越好。」
+
+「你说这话，倒更像一个哲学家，而不像一个悔罪的大公教会信徒。至于我，我觉得自己反倒要更多地、而不是更少地向内看。比我在此地所能达到的更深一层的自省、更彻底的与世隔绝，才是我所渴慕的。我渴求——宽恕我，我的朋友——我一日比一日更渴求那独居的生活。这地已因人的罪受了咒诅：在我看来，我们越少看见它越好。」
 
 「我也许像个哲学家，或者像个异教徒（heathen）说话，也未可知：可在我看来，正如俗话所说，半块面包总比没有强；智者总能把自己所有的加以善用，不会因为书页有些破损污渍，就把一整本书的教益都抛弃。这地到目前为止，已给了我这样的教益。难道因为那些上帝无形之事，有朝一日要比现在显明得更清楚，我就要闭上眼，不去看那些由受造之物已经清楚显明了的么？至于更要与世隔绝——我们在塞提斯此地，果真那么沾染世俗么？」
 
@@ -4862,6 +4920,7 @@ The two old men looked at each other with blank and horror-stricken faces.
 "Oh, my friends, my friends," cried Arsenius, "why revile each other without cause? I, I only am to blame. I advised you, Pambo!—I sent him—I ought to have known—what was I doing, old worldling that I am, to thrust the poor innocent forth into the temptations of Babylon? This comes of all my schemings and my plottings! And now his blood will be on my head—as if I had not sins enough to bear already, I must go and add this over and above all, to sell my own Joseph, the son of my old age, to the Midianites! Here, I will go with you—now—at once—I will not rest till I find hint, clasp his knees till he pities my gray hairs! Let Heraclian and Orestes go their way for aught I care—I will find him, I say. O Absalom, my son! would to God I had died for thee, my son! my son!"
 
 ===Chinese===
+
 「你说的是哪一位？」
 
 「菲拉蒙（Philammon），我们那属灵的儿子啊，三个月前我们把他送到你那里去的，」庞波说。「到这时候，想必已飞黄腾达了罢？」
@@ -4880,7 +4939,7 @@ The two old men looked at each other with blank and horror-stricken faces.
 
 「是了，」彼得霍地起身，怒冲冲地说，「这便是世俗的公道了！怪我，怪宗主教，怪这个怪那个，独独不怪那罪人。仿佛一颗滚烫的脑袋、一颗更滚烫的心，还不足以解释这一切似的！仿佛从前从来不曾有过年轻傻瓜被一张姣好的面孔所蛊惑似的！」
 
-「噢，我的朋友们，我的朋友们，」阿尔塞尼乌斯喊道，「何必平白无故地彼此相骂呢？我，只有我才是该受责备的。是我给你出主意的，庞波！——是我送他去的——我早该如何道——我这个老于世故的人，到底在做什么，竟把那可怜的清白少年，推进巴比伦（Babylon）的种种试探里去？这便是我一切筹谋、一切算计的下场！如今他的血要归到我头上了——仿佛我本来要担的罪还不够多似的，我又非得在这之上再加一桩，亲手把我自己的约瑟——我老来所得的儿子——卖给米甸人（Midianites）不可！来，我这就随你们去——此刻——马上——找不到他我绝不歇息，我要抱住他的膝盖，直到他可怜我这一头白发！赫拉克利安也好，俄瑞斯忒斯也好，随他们去罢，我全不在乎——我说，我要找到他。噢，押沙龙（Absalom），我的儿啊！恨不得我替你死了，我的儿啊！我的儿啊！」
+「噢，我的朋友们，我的朋友们，」阿尔塞尼乌斯喊道，「何必平白无故地彼此相骂呢？我，只有我才是该受责备的。是我给你出主意的，庞波！——是我送他去的——我早该知道——我这个老于世故的人，到底在做什么，竟把那可怜的清白少年，推进巴比伦（Babylon）的种种试探里去？这便是我一切筹谋、一切算计的下场！如今他的血要归到我头上了——仿佛我本来要担的罪还不够多似的，我又非得在这之上再加一桩，亲手把我自己的约瑟——我老来所得的儿子——卖给米甸人（Midianites）不可！来，我这就随你们去——此刻——马上——找不到他我绝不歇息，我要抱住他的膝盖，直到他可怜我这一头白发！赫拉克利安也好，俄瑞斯忒斯也好，随他们去罢，我全不在乎——我说，我要找到他。噢，押沙龙（Absalom），我的儿啊！恨不得我替你死了，我的儿啊！我的儿啊！」
 
 ## XII / XII
 
@@ -4914,7 +4973,8 @@ On the opposite brink of the basin, tended each by a dark-eyed Hebe, who filled 
 A few yards off lay old Wulf upon his back, his knees in the air, his hands crossed behind his head, keeping up, even in his sleep, a half-conscious comment of growls on the following intellectual conversation:﻿—
 
 ===Chinese===
-在水池对岸，各有一位黑眼睛的赫柏（Hebe）——青春的侍女——侍候着，为她们斟满酒杯，时不时还帮着把酒喝干——那里躺着阿玛尔的心腹挚友与并肩作战的伙伴：戈德里克·厄门里克之子（Goderic the son of Ermenric）与阿吉蒙德·克尼瓦之子（Agilmund the son of Cniva），此二人也和阿玛尔一样，自夸是神祇的苗裔；还有最后却绝非最不重要的一位——那位举足轻重、几乎可说是神圣的人物，斯密德·特罗尔之子，他因那超乎凡人的狡黠智慧而受人敬畏；因为此人不光能造能修一切物事，从浮桥到金镯子无一不通，能给马钉掌、给马治病，能用咒术把人与牲畜的百病统统驱走，能刻卢恩文字（runes），能解战争的凶吉之兆，能观天候，能呼风雨，末了还能在蜜酒角杯的拼酒大战里战败群雄——唯有沃尔夫·奥维达之子能胜过他；更有甚者，他在半开化的麦索哥特人（Maesogoths）中间盘桓过一段时日，居然还学得了一口尚算过得去的拉丁语和希腊语，以及粗浅的读书识字之能。
+
+在水池对岸，各有一位黑眼睛的赫柏（Hebe）——青春的侍女——侍候着，为他们斟满酒杯，时不时还帮着把酒喝干——那里躺着阿玛尔的心腹挚友与并肩作战的伙伴：戈德里克·厄门里克之子（Goderic the son of Ermenric）与阿吉蒙德·克尼瓦之子（Agilmund the son of Cniva），此二人也和阿玛尔一样，自夸是神祇的苗裔；还有最后却绝非最不重要的一位——那位举足轻重、几乎可说是神圣的人物，斯密德·特罗尔之子，他因那超乎凡人的狡黠智慧而受人敬畏；因为此人不光能造能修一切物事，从浮桥到金镯子无一不通，能给马钉掌、给马治病，能用咒术把人与牲畜的百病统统驱走，能刻卢恩文字（runes），能解战争的凶吉之兆，能观天候，能呼风雨，末了还能在蜜酒角杯的拼酒大战里战败群雄——唯有沃尔夫·奥维达之子能胜过他；更有甚者，他在半开化的麦索哥特人（Maesogoths）中间盘桓过一段时日，居然还学得了一口尚算过得去的拉丁语和希腊语，以及粗浅的读书识字之能。
 
 几步开外，老沃尔夫仰面躺着，双膝翘起，双手交叠在脑后，即便在睡梦中，也仍在断断续续地咕哝着，对下面这场「博学」的谈话，半睡半醒地发表着评点——
 
@@ -4968,6 +5028,7 @@ A few yards off lay old Wulf upon his back, his knees in the air, his hands cros
 “The what? I have not seen a man since I came here, except a dockworker or two﻿—priests and fine gentlemen they are all﻿—and you don’t call them men, surely?”
 
 ===Chinese===
+
 「人不必非闲着不可，除非自己愿意，」戈德里克说。「前几日早上，沃尔夫和我在那片沙丘上跑了一回猎，够得上国王的排场。此前我整整一周没有胃口，从那以后便饿得多瑙河里的狗鱼一般。」
 
 「跑猎？什么，用那种长腿、毛尾巴的畜生，活像踩着高跷的狐狸？那可是总督诓你们买下的。」
@@ -4978,7 +5039,7 @@ A few yards off lay old Wulf upon his back, his knees in the air, his hands cros
 
 「就是它——那群狗扑上去，便如隼扑一群鸭子。沃尔夫和我在那些该死的沙堆上驰了又驰，驰到马都陷住不动了；等马喘过气来，我们发现每对狗中间都按倒了一头鹿——若不能打仗，人还想奢求什么呢？你们也吃它们的肉，所以用不着撇嘴。」
 
-「哼，那么这条亚历山大城，唯一值得一提的产出，便只有狗了。」
+「哼，那么这座亚历山大城，唯一值得一提的产出，便只有狗了。」
 
 「除了美貌的女子！」一个姑娘插嘴道。
 
@@ -5752,6 +5813,7 @@ Royally laughed he then;
 					No need of me!”3
 
 ===Chinese===
+
 弗蕾雅甜美地笑了——
 
 					「你给了他们一个名字——
@@ -5802,7 +5864,7 @@ Royally laughed he then;
 
 					胜利属于她们；
 
-					无须我费心！」3
+					无须我费心！」
 
 ===Original===
 “There!” said Wulf, when the song was ended; “is that cool enough for you?”
@@ -5954,7 +6016,8 @@ The three younger men burst into a roar of laughter, while Wulf looked with grim
 "Here am I, at last!" said Raphael Aben-Ezra to himself. "Fairly and safely landed at the very bottom of the bottomless; disporting myself on the firm floor of the primeval nothing, and finding my new element, like boys when they begin to swim, not so impracticable after all. No man, angel, or demon, can this day cast it in my teeth that I am weak enough to believe or disbelieve any phenomenon or theory in or concerning heaven or earth; or even that any such heaven, earth, phenomena, or theories exist—or otherwise.… I trust that is a sufficiently exhaustive statement of my opinions?… I am certainly not dogmatic enough to deny—or to assert either—that there are sensations… far too numerous for comfort… but as for proceeding any further, by induction, deduction, analysis, or synthesis, I utterly decline the office of Arachne, and will spin no more cobwebs out of my own inside—if I have any. Sensations? What are they, but parts of oneself—if one has a self! What put this child's fancy into one's head, that there is anything outside of one which produces them? You have exactly similar feelings in your dreams, and you know that there is no reality corresponding to them—No, you don't! How dare you be dogmatic enough to affirm that? Why should not your dreams be as real as your waking thoughts? Why should not your dreams be the reality, and your waking thoughts the dream? What matter which?"
 
 ===Chinese===
-「我总算到了这里！」拉斐尔·阿本-以斯拉（Raphael Aben-Ezra）自言自语道。「稳稳当当、平平安安地降落到了无底深渊的最底处；在太初虚无那坚实的地板上嬉戏自如，发觉这新天地——就像孩子们刚学游泳时一样——到底也并非那样难以驾驭。今日无论何人——人也好，天使也好，魔鬼也好——都不能指责我软弱到竟然相信或是不信天上地下任何现象或理论；甚至不能指责我断言这类天地、现象、理论的存在——或是不存在。……我想，这总算是一份相当穷尽的我之意见书了吧？……我当然不至于武断到去否认——也不至于去断言——确有种种感觉存在……多得令人不安……可要再往前推进一步，无论归纳、演绎、分析还是综合，我一概谢绝阿拉克涅（Arachne）那份差事，绝不再从自己肚子里——如果我真有肚子的话——吐丝结什么蛛网。感觉？它们算什么，不过是自己的一部分——如果真有一个自己的话！是谁把这种孩子气的念头塞进人脑子里，以为身外还有什么东西产生了它们？你在梦中所感受的与这毫无二致，而你却知道并无与之相应的实在——不，你并不知道！你怎么敢如此武断地断言？凭什么你的梦就不该和你的醒思一样真实？凭什么你的梦就不该是实在，而你的醒思反倒是梦？是梦是醒，又有什么要紧？」
+
+「我总算到了这里！」拉斐尔·阿本-以斯拉（Raphael Aben-Ezra）自言自语道。「稳稳当当、平平安安地降落到了无底深渊的最底处；在太初虚无那坚实的地板上嬉戏自如，发觉这新天地——就像孩子们刚学游泳时一样——到底也并非那样难以驾驭。今日无论何人——人也好，天使也好，魔鬼也好——都不能指责我软弱到竟然相信或是不信天上地下任何现象或理论；甚至不能指责我断言这类天地、现象、理论的存在——或是不存在。……我想，这总算是一份相当穷尽的我之意见书了吧？……我当然不至于武断到去否认——也不至于去断言——确有种种感觉存在……多得令人不安……可要再往前推进一步，无论归纳、演绎、分析还是综合，我一概谢绝阿剌克涅（Arachne）那份差事，绝不再从自己肚子里——如果我真有肚子的话——吐丝结什么蛛网。感觉？它们算什么，不过是自己的一部分——如果真有一个自己的话！是谁把这种孩子气的念头塞进人脑子里，以为身外还有什么东西产生了它们？你在梦中所感受的与这毫无二致，而你却知道并无与之相应的实在——不，你并不知道！你怎么敢如此武断地断言？凭什么你的梦就不该和你的醒思一样真实？凭什么你的梦就不该是实在，而你的醒思反倒是梦？是梦是醒，又有什么要紧？」
 
 ===Original===
 "What matter indeed? Here have I been staring for years—unless that, too, is a dream, which it very probably is—at every mountebank 'ism' which ever tumbled and capered on the philosophic tightrope; and they are every one of them dead dolls, wooden, worked with wires, which are *petitiones principii*.… Each philosopher begs the question in hand, and then marches forward, as brave as a triumph, and prides himself—on proving it all afterwards. No wonder that his theory fits the universe, when he has first clipped the universe to fit his theory. Have I not tried my hand at many a one—starting, too, no one can deny, with the very minimum of clipping,… for I suppose one cannot begin lower than at simple 'I am I'… unless—which is equally demonstrable—at 'I am not I.' I recollect—or dream—that I offered that sweet dream, Hypatia, to deduce all things in heaven and earth, from the Astronomics of Hipparchus to the number of plumes in an archangel's wing, from that one simple proposition, if she would but write me out a demonstration of it first, as some sort of *ποῦ στῶ* for the apex of my inverted pyramid. But she disdained.… People are apt to disdain what they know they cannot do.… 'It was an axiom,' it was, 'like one and one making two.'… How cross the sweet dream was, at my telling her that I did not consider that any axiom either, and that one thing and one thing seeming to us to be two things, was no more proof that they really were two, and not three hundred and sixty-five, than a man seeming to be an honest man, proved him not to be a rogue; and at my asking her, moreover, when she appealed to universal experience, how she proved that the combined folly of all fools resulted in wisdom!"
@@ -5997,9 +6060,8 @@ As he spoke, a column of troops came marching across the field, straight towards
 
 
 ===Chinese===
-「话虽如此，我并不打算否认它。……我不是武断的人。那些幻影分明是直奔我这塔楼来的！罢了，碰碰运气，逃走也许稳当些。至于丧失感觉，」他一面说，一面站起身来，往褡裢里塞了几块发霉的面包皮，「那和别的事一样，是无法证明的。为什么——若此时此地，我还有几分借口可以自命为一处一物，我已为我种种感觉的繁多而发狂；那么待我被吃掉、化为尘土、在许多地方无可争辩地成为许多东西时，又将如何？……种种感觉岂不要按——不堪设想！我恨不得咒骂一声，只要我有什么可以指以为誓！被转变成四十只不同的肮脏食腐乌鸦的感觉中枢，外加两三只狐狸、一只大黑甲虫的！我要逃了，就像别人那样逃……假如真有别人的话。来吧，布朗（Bran）！」
 
----
+「话虽如此，我并不打算否认它。……我不是武断的人。那些幻影分明是直奔我这塔楼来的！罢了，碰碰运气，逃走也许稳当些。至于丧失感觉，」他一面说，一面站起身来，往褡裢里塞了几块发霉的面包皮，「那和别的事一样，是无法证明的。为什么——若此时此地，我还有几分借口可以自命为一处一物，我已为我种种感觉的繁多而发狂；那么待我被吃掉、化为尘土、在许多地方无可争辩地成为许多东西时，又将如何？……种种感觉岂不要按——不堪设想！我恨不得咒骂一声，只要我有什么可以指以为誓！被转变成四十只不同的肮脏食腐乌鸦的感觉中枢，外加两三只狐狸、一只大黑甲虫的！我要逃了，就像别人那样逃……假如真有别人的话。来吧，布朗（Bran）！」
 
 ===Original===
 
@@ -6211,11 +6273,10 @@ Raphael rose with a shrug, and joined in the work.
 
 
 ===Chinese===
+
 布朗坐下，也看着。那可怜姑娘娇嫩的手被石头磨出血来；她金色的长发披散下来遮住眼睛，缠在她焦躁的指间；可她仍旧发疯似的刨着。布朗似乎忽然明白了这是怎么回事，冲上去帮忙，也使出全力刨了起来。
 
 拉斐尔耸耸肩站起身，加入了这工作。
-
----
 
 ===Original===
 
@@ -6351,6 +6412,7 @@ He caught the mule, lifted the wounded man into the saddle, and the cavalcade se
 "If we arrive there before sundown, we are saved," said he.
 
 ===Chinese===
+
 「上帝鉴察——断断不是！我岂不也是赫拉克利安（Heraclian）军中之人？」
 
 「不错；这位姑娘方才为你急成了那般大傻瓜，竟连这条狗都受了她的传染。」
@@ -6361,7 +6423,7 @@ He caught the mule, lifted the wounded man into the saddle, and the cavalcade se
 
 「我来抱它们，」姑娘说；布朗瞧着这交接，面带几分犹疑，随后似乎打定了主意，一切都妥当，便心满意足地把头伸到姑娘手底下。
 
-「咦？你信得过她，布朗？」拉斐尔低声道。「你若也要我同样地单纯，我可真得从你的指教里解放出来了。且住！那边 wandering 有一头没人骑的骡子；不妨也征用它入役。」
+「咦？你信得过她，布朗？」拉斐尔低声道。「你若也要我同样地单纯，我可真得从你的指教里解放出来了。且住！那边有一头没人骑的骡子在游荡；不妨也征用它入役。」
 
 他捉住那骡子，把伤者扶上鞍，一行人便出发了；他们离开大路，拐进一条小径——那军官似乎对这一带烂熟于胸，保证这条路能经由一条僻径把他们带到奥斯提亚。
 
@@ -6535,6 +6597,7 @@ The officer looked down on with a stately, loving sorrow. Raphael caught his eye
 But, for some reason or other, Raphael sneered no more for a full half-hour.
 
 ===Chinese===
+
 「哼！那位大辩证家若是把他那套说服的本事用在赫拉克利安本人身上，于天下苍生或更为有益。」
 
 「他这样做了，却徒然。」
@@ -6547,7 +6610,7 @@ But, for some reason or other, Raphael sneered no more for a full half-hour.
 
 「那我替你的眼力惋惜，先生，」那总督严厉地说，「若你所见的那副堂皇气派仅止于此。」
 
-「我亲爱的先生，我并不怀疑他的卓绝——乃至他的灵感。他当年选准了最恰当的时机，给他那位老袍泽斯提里科（Stilicho）一刀，何其精当！不过，说实在话，咱们两个历世之人，到此总该如何道：人各有其价。」
+「我亲爱的先生，我并不怀疑他的卓绝——乃至他的灵感。他当年选准了最恰当的时机，给他那位老袍泽斯提里科（Stilicho）一刀，何其精当！不过，说实在话，咱们两个历世之人，到此总该知道：人各有其价。」
 
 「哦，嘘！嘘！」姑娘低声道，「你猜不到你叫他多难受。他是崇拜伯爵的。带他到这里来的，并非他所假装的野心，而只是对伯爵的忠诚——他是违心而来的。」
 
@@ -6756,9 +6819,10 @@ She saw him at first but seldom﻿—more seldom than she would have wished; but
 “He must begin at the beginning,” thought she to herself. “Mathematics and the Parmenides are enough for him as yet. Without a training in the liberal sciences he cannot gain a faith worthy of those gods to whom some day I shall present him; and I should find his Christian ignorance and fanaticism transferred, whole and rude, to the service of those gods whose shrine is unapproachable save to the spiritual man, who has passed through the successive vestibules of science and philosophy.”
 
 ===Chinese===
+
 起初她见他的次数并不频繁——比她自己所愿见的还少；可她惧怕流言蜚语，异教徒的、基督徒的都不例外，于是只好每日向父亲打听这少年的进益。偶尔她踏入他伏案抄写的图书室片刻，或是在去博物院（the Museum）的路上从他身旁经过，两人便交换一个眼色：她那一边是极其恩慈的嘉许，他这一边是崇拜的感激——这一瞥于双方都已足够。她的法术正在稳稳地奏效；她对自己的事业、对自己的力量都太过自信，反倒不愿催促那她如此殷切期盼的改变早日到来。
 
-「他必须从头学起，」她暗自思忖，「眼下数学和《巴门尼德斯》（Parmenides）对他已足够。不经 liberal sciences 自由学问的熏陶，他无从为那些有朝一日我要引他皈依的神明赢得一种相称的信仰；他的基督教式的无知与狂热，若原封不动地、粗鄙地搬到那些神明的座前效力，只怕我也要失望——那些神明的圣龛，唯有那已依次穿过科学与哲学一重重前厅的属灵之人，方能企及。」
+「他必须从头学起，」她暗自思忖，「眼下数学和《巴门尼德斯》（Parmenides）对他已足够。不经自由学问（liberal sciences）的熏陶，他无从为那些有朝一日我要引他皈依的神明赢得一种相称的信仰；他的基督教式的无知与狂热，若原封不动地、粗鄙地搬到那些神明的座前效力，只怕我也要失望——那些神明的圣龛，唯有那已依次穿过科学与哲学一重重前厅的属灵之人，方能企及。」
 
 ===Original===
 But soon, attracted herself, as much as wishing to attract him, she employed him in copying manuscripts for her own use. She sent back his themes and declamations, corrected with her own hand; and Philammon laid them by in his little garret at Eudaimon’s house as precious badges of honour, after exhibiting them to the reverential and envious gaze of the little porter. So he toiled on, early and late, counting himself well paid for a week’s intense exertion by a single smile or word of approbation, and went home to pour out his soul to his host on the one inexhaustible theme which they had in common﻿—Hypatia and her perfections. He would have raved often enough on the same subject to his fellow-pupils, but he shrank not only from their artificial city manners, but also from their morality, for suspecting which he saw but too good cause. He longed to go out into the streets, to proclaim to the whole world the treasure which he had found, and call on all to come and share it with him. For there was no jealousy in that pure love of his. Could he have seen her lavishing on thousands far greater favours than she had conferred on him, he would have rejoiced in the thought that there were so many more blest beings upon earth, and have loved them all and everyone as brothers, for having deserved her notice. Her very beauty, when his first flush of wonder was past, he ceased to mention﻿—ceased even to think of it. Of course she must be beautiful. It was her right; the natural complement of her other graces but it was to him only what the mother’s smile is to the infant, the sunlight to the skylark, the mountain-breeze to the hunter﻿—an inspiring element, on which he fed unconsciously. Only when he doubted for a moment some especially startling or fanciful assertion, did he become really aware of the great loveliness of her who made it; and then his heart silenced his judgment with the thought﻿—Could any but true words come out of those perfect lips?﻿—any but royal thoughts take shape within that queenly head?﻿ ﻿… Poor fool! Yet was it not natural enough?
@@ -6982,11 +7046,12 @@ Philammon gently suggested that the passage in question was worded somewhat diff
 “Well argued. But yet they would not live in Him, but in themselves. To live in Him they must be pervaded by His life. Do you think it possible﻿—do you think it even reverent to affirm that there can be anything within the infinite glory of Deity which has the power of excluding from the space which it occupies that very being from which it draws its worth, and which must have originally pervaded that thing, in order to bestow on it its organisation and its life? Does He retire after creating, from the spaces which He occupied during creation, reduced to the base necessity of making room for His own universe, and endure the suffering﻿—for the analogy of all material nature tells us that it is suffering﻿—of a foreign body, like a thorn within the flesh, subsisting within His own substance? Rather believe that His wisdom and splendour, like a subtle and piercing fire, insinuates itself eternally with resistless force through every organised atom, and that were it withdrawn but for an instant from the petal of the meanest flower, gross matter, and the dead chaos from which it was formed, would be all which would remain of its loveliness.﻿﻿ …
 
 ===Chinese===
+
 「不错，父亲：只是眼下，我愿菲拉蒙借我所提示的这些思想，升到那更高、更属灵的对自然的洞见，那洞见向我们揭示：自然通体——至少她一切美好而崇高的形态——都贯穿着神性自身；我要让他感到：仅如基督徒那样说上帝造了世界，是不够的，倘若我们把这话当作借口，借以相信祂的同在自此便从世界中退去。」
 
 「我想，基督徒不会那样说的，」菲拉蒙说。
 
-「不会照字面说。可事实上，他们把神性看作一部死机器的制造者，那机器一经造好，此后便会自行运转；而无论灵知派（Gnostic）还是柏拉图派（Platonist），凡是不能满足于对那荣耀的万有如此死寂、荒芜、鄙陋的构想、而愿意借着承认神性无所不在来尊崇神性、并诚心相信他们自己《圣经》上那句「祂在宇宙之中生活、动作、存在」的哲思之人，他们一概斥为异端。」
+「不会照字面说。可事实上，他们把神性看作一部死机器的制造者，那机器一经造好，此后便会自行运转；而无论灵知派（Gnostic）还是柏拉图派（Platonist），凡是不能满足于对那荣耀的万有如此死寂、荒芜、鄙陋的构想、而愿意借着承认神性无所不在来尊崇神性、并诚心相信他们自己《圣经》上那句『祂在宇宙之中生活、动作、存在』的哲思之人，他们一概斥为异端。」
 
 菲拉蒙委婉地指出，那段经文在《圣经》里的措辞，与此略有不同。
 
@@ -7032,11 +7097,12 @@ Why Hypatia should have felt this question a sore one, puzzled Philammon; but sh
 “If Cyril had asked me that question, I should have disdained to answer. To you I will tell, that before I can answer your question you must learn what those whom you call heathen gods are. The vulgar, or rather those who find it their interest to calumniate the vulgar for the sake of confounding philosophers with them, may fancy them mere human beings, subject like man to the sufferings of pain and love, to the limitations of personality. We, on the other hand, have been taught by the primeval philosophers of Greece, by the priests of ancient Egypt, and the sages of Babylon, to recognise in them the universal powers of nature, those children of the all-quickening spirit, which are but various emanations of the one primeval unity﻿—say rather, various phases of that unity, as it has been variously conceived, according to the differences of climate and race, by the wise of different nations. And thus, in our eyes, he who reverences the many, worships by that very act, with the highest and fullest adoration, the one of whose perfection they are the partial antitypes; perfect each in themselves, but each the image of only one of its perfections.”
 
 ===Chinese===
+
 「那么，」菲拉蒙声音发颤地问道，却又按捺不住好奇，「那么，您确是敬奉那些异教之神的了？」
 
 希帕蒂娅为何会把这问题视作一处痛处，菲拉蒙百思不得其解；但她显然确有此感，因为她的回答颇带几分倨傲——
 
-「若是区利罗（Cyril）问我这话，我必不屑作答。对你，我倒可以说：在我能回答你的问题之前，你必须先弄清楚，你所称的异教之神，究竟是什么。庸人——或者更确切地说，那些为了把哲人和庸人搅作一谈、而觉得诽谤庸人于己有利的人——也许会以为那些神不过是些凡人，和人一样受苦痛与情欲的折磨，受人格之局限的束缚。而我们这一派，则由希腊最早的哲人、古埃及的祭司、与巴比伦的智者所教导，在他们之中认出那普遍的自然之力，认出那位使万物复苏之灵的众子，他们不过是那一个太初之太一的种种流溢——不如说，是那太一在不同的气候与种族之下、被列国智者以不同方式所构想出来的种种相态。如此，在我们眼中，凡敬奉那「多」的，便正是借着这一敬奉之举，以最高、最圆满的崇拜，敬奉了那「一」——那「多」不过是其一端一端的局部原型；每一原型本身各尽其美，却各自只映出那「一」的一种完美。」
+「若是区利罗（Cyril）问我这话，我必不屑作答。对你，我倒可以说：在我能回答你的问题之前，你必须先弄清楚，你所称的异教之神，究竟是什么。庸人——或者更确切地说，那些为了把哲人和庸人搅作一谈、而觉得诽谤庸人于己有利的人——也许会以为那些神不过是些凡人，和人一样受苦痛与情欲的折磨，受人格之局限的束缚。而我们这一派，则由希腊最早的哲人、古埃及的祭司、与巴比伦的智者所教导，在他们之中认出那普遍的自然之力，认出那位使万物复苏之灵的众子，他们不过是那一个太初之太一的种种流溢——不如说，是那太一在不同的气候与种族之下、被列国智者以不同方式所构想出来的种种相态。如此，在我们眼中，凡敬奉那『多』的，便正是借着这一敬奉之举，以最高、最圆满的崇拜，敬奉了那『一』——那『多』不过是其一端一端的局部原型；每一原型本身各尽其美，却各自只映出那『一』的一种完美。」
 
 ===Original===
 “Why, then,” said Philammon, much relieved by this explanation, “do you so dislike Christianity? may it not be one of the many methods﻿—”
@@ -7112,13 +7178,14 @@ All this was uttered rapidly, and in a wheedling undertone, with a continual sna
 “Ah, that it will﻿—pay them all,” answered the old woman, who seemed to have mysteriously overheard him.
 
 ===Chinese===
+
 「你什么意思？这戒指与我何干？」希帕蒂娅半带惊惶地问。
 
-「曾拥有它的人，如今把它献给您了。您总还记得一颗小小的黑玛瑙——一件不值钱的东西……您若还没有把它丢了——十之八九是丢了吧——他愿以这枚欧泊来赎它……这样一颗宝石，自然更配这样一只手。」
+「曾拥有它的人，如今把它献给您了。您总还记得一颗小小的黑玛瑙——一件不值钱的东西……您若还没有把它丢了——十之八九是丢了吧——他愿以这枚蛋白石来赎它……这样一颗宝石，自然更配这样一只手。」
 
 「那玛瑙是他送我的，我自当留下。」
 
-「可这枚欧泊——价值，噢，值一万金笔呢——换您那不值一文、破破烂烂的小玩意儿？」
+「可这枚蛋白石——价值，噢，值一万金币呢——换您那不值一文、破破烂烂的小玩意儿？」
 
 「我不是买卖人，不像您，还没学会按价钱来估量东西。那颗玛瑙若值钱，我当初根本不会收下。」
 
@@ -7136,9 +7203,10 @@ Hypatia took the tempting bait, and examined it with more curiosity than she wou
 “But the wise lady knows how to use the black agate, of course? Aben-Ezra told her that, did he not?”
 
 ===Chinese===
+
 「什么！——父亲！连您也劝我这般见钱眼开么？好女人，」她转向米利暗，接着说，「我也不能指望您明白我拒绝的缘由。您和我，衡量事物的尺度本就不同。可单为那颗玛瑙上所刻的符箓，即便别无他故，我也不能把它放弃。」
 
-「啊！为了那符箓！这才叫明智！这才叫高尚！不愧是个哲人！噢，我一个字也不再说了。让美丽的女先知留下那颗玛瑙，也收下这枚欧泊吧；因为您瞧，它上面也有一道符咒！就是所罗门（Solomon）用以驱使众魔听命的那个名字。您看！您若是懂得怎样用它，还有什么做不成的呢！只要您一呼唤，便有荣耀的大天使，各个生着六只翅膀，俯伏在您脚前，说：『我在这里，主母；差遣我吧。』您只管看一看！」
+「啊！为了那符箓！这才叫明智！这才叫高尚！不愧是个哲人！噢，我一个字也不再说了。让美丽的女先知留下那颗玛瑙，也收下这枚蛋白石吧；因为您瞧，它上面也有一道符咒！就是所罗门（Solomon）用以驱使众魔听命的那个名字。您看！您若是懂得怎样用它，还有什么做不成的呢！只要您一呼唤，便有荣耀的大天使，各个生着六只翅膀，俯伏在您脚前，说：『我在这里，主母；差遣我吧。』您只管看一看！」
 
 希帕蒂娅吞下了这诱人的饵，以一种她自己也不愿承认的好奇打量起它来；老妇则在一旁接着说——
 
@@ -7184,7 +7252,8 @@ There was no escape for Hypatia; pride forbade her to follow her own maidenly in
 "May Athene befriend you this day, Hypatia!" said Pelagia with her sweetest smile. "I have brought my guards to hear somewhat of your wisdom this afternoon. I am anxious to know whether you can teach them anything more worth listening to than the foolish little songs which Aphrodite taught me, when she raised me from the sea-foam, as she rose herself, and named me Pelagia."
 
 ===Chinese===
-那天午后，希帕蒂娅正穿过院落往讲学堂去，半道上便被一队人马拦住了去路——约莫二十来个哥特男女，为首的正是佩拉吉娅本人，浑身上下珠光宝气，肩披丽纱，骑着一头雪白的骡子，好不风光；她身旁骑着的是阿玛尔，他那两条长腿，活像北欧人「群·罗尔夫」（Gang-Rolf）一样，几乎要蹭着地面，把他那一身沉甸甸的分量压在一匹娇小的柏柏尔马上——这已是亚历山大城里所能寻觅到的、最差强人意的坐骑，聊以替代他故土那些高大的黑色战马。
+
+那天午后，希帕蒂娅正穿过院落往讲学堂去，半道上便被一队人马拦住了去路——约莫二十来个哥特男女，为首的正是佩拉吉娅本人，浑身上下珠光宝气，肩披丽纱，骑着一头雪白的骡子，好不风光；她身旁骑着的是阿玛尔，他那两条长腿，活像北欧人「步行者罗尔夫」（Gang-Rolf）一样，几乎要蹭着地面，把他那一身沉甸甸的分量压在一匹娇小的柏柏尔马上——这已是亚历山大城里所能寻觅到的、最差强人意的坐骑，聊以替代他故土那些高大的黑色战马。
 
 一行人径直而来，身后跟着一群又惊又羡的闲汉，一直簇拥到博物院门前，方才停步下马，由随行的奴仆牵过骡马去照管。
 
@@ -7250,13 +7319,14 @@ In an instant every Goth had followed his example: more than one following it up
 "If I take in gold I pay in iron," answered Wulf, drawing half out of its sheath the huge broad blade, at the ominous brown stains of which the studentry recoiled; and the whole party swept into the empty lecture-room, and seated themselves at their ease in the front ranks.
 
 ===Chinese===
+
 转眼之间，每个哥特人都依样而为：不止一人顺手又把手镯、项链摔到某个倒霉的「假哲学家」脸上。
 
 「我没有夫人，年轻的朋友们，」老沃尔夫用一口颇为不错的希腊语说道，「也不欠你们什么：所以我的钱我自己留着，正如你们本也可以留着你们的钱一样；你也是一样啊，老斯密德，你要是跟我一样精明，也该如此。」
 
 「别小气呀，亲王，为了哥特人的体面嘛，」斯密德笑道。
 
-「我要收金子，就用铁来偿还，」沃尔夫答道，一面把那柄宽阔的大刀从鞘里抽出半截——刀上那 ominous 的褐色斑痕令学子们纷纷倒退；于是这一行人便长驱直入空荡荡的讲堂，大模大样地在最前排落了座。
+「我要收金子，就用铁来偿还，」沃尔夫答道，一面把那柄宽阔的大刀从鞘里抽出半截——刀上那不祥的褐色斑痕令学子们纷纷倒退；于是这一行人便长驱直入空荡荡的讲堂，大模大样地在最前排落了座。
 
 ===Original===
 Poor Hypatia! At first she determined not to lecture—then to send for Orestes—then to call on her students to defend the sanctity of the Museum; but pride, as well as prudence, advised her better; to retreat would be to confess herself conquered—to disgrace philosophy—to lose her hold on the minds of all waverers. No! she would go on and brave everything, insults, even violence; and with trembling limbs and a pale cheek, she mounted the tribune and began.
@@ -7416,6 +7486,7 @@ Philammon, after the fashion of young men in fear, rushed desperately into the s
 "No. So we may as well change the subject for the present,"—and he began overwhelming the old man with inquiries about himself, Pambo, and each and all of the inhabitants of the Laura to which Arsenius, to the boy's infinite relief, answered cordially and minutely, and even vouchsafed a smile at some jest of Philammon's on the contrast between the monks of Nitria and those of Scetis.
 
 ===Chinese===
+
 菲拉蒙依照那些心中有惧的少年的脾气，自己孤注一掷地闯到这话题上去，正因为他怕阿尔塞尼乌斯不慌不忙地先提起它。
 
 「是的，那异教女子的讲学堂。您来此之前，自然已经见过区利罗了？」
@@ -7426,7 +7497,7 @@ Philammon, after the fashion of young men in fear, rushed desperately into the s
 
 「我可曾说过，我信了我可能听来的那些话？」
 
-「没有——那么，既然那些话全是些单纯的、彻头彻尾的谎话，这话题也就不必再提了。这并不是说，我 dearest 的父亲，您若有任何问题要问我，我不会乐意回答——」
+「没有——那么，既然那些话全是些单纯的、彻头彻尾的谎话，这话题也就不必再提了。这并不是说，我最亲爱的父亲，您若有任何问题要问我，我不会乐意回答——」
 
 「我可曾问过一句么，我的孩子？」
 
@@ -7548,13 +7619,14 @@ The little porter turned very red, and Philammon did so likewise; but he remembe
 Both stood silent.
 
 ===Chinese===
+
 「是了，是了。……唉！」老人自言自语道，「这世上的掌权者，何曾知道自己手中的权力！他们漫不经心地动一动指头，便忘了那指头可能碾死几百个他们从未听过名字的人——而他们每一个人的灵魂，在上帝眼中都与区利罗本人一般宝贵。」
 
 「怎么了，父亲？」菲拉蒙问道。「您似乎为这女子动了很深的情。……」
 
 「她是米利暗的奴婢？」
 
-「这四年以来，是她的 freedwoman，已获释放的释奴，」看门人说。「那位好夫人——自有她一番绝妙的道理，虽然这些道理在哲学的头脑看来不甚明了——认为把她放到亚历山大这个共和国里去自谋生路，倒也不错。」
+「这四年以来，是她已获释的释奴（freedwoman），」看门人说。「那位好夫人——自有她一番绝妙的道理，虽然这些道理在哲学的头脑看来不甚明了——认为把她放到亚历山大这个共和国里去自谋生路，倒也不错。」
 
 「上帝可怜她！那么你们确信米利暗已不在亚历山大城了？」
 
@@ -7922,9 +7994,10 @@ In vain the hapless shepherd of the people attempted to drive on. The apparitors
 "Do you fancy we have forgotten Hieracas?" cried a voice from the rear; and at that name, yell upon yell arose, till the mob, gaining courage from its own noise, burst out into open threats. "Revenge for the blessed martyr Hieracas!" "Revenge for the wrongs of the Church!" "Down with the friend of Heathens, Jews, and Barbarians!" "Down with the favourite of Hypatia!" "Tyrant!" "Butcher!" And the last epithet so smote the delicate fancy of the crowd, that a general cry arose of "Kill the butcher!" and one furious monk attempted to clamber into the chariot. An apparitor tore him down, and was dragged to the ground in his turn. The monks closed in. The guards, finding the enemy number ten to their one, threw down their weapons in a panic, and vanished; and in another minute the hopes of Hypatia and the gods would have been lost forever, and Alexandria robbed of the blessing of being ruled by the most finished gentleman south of the Mediterranean, had it not been for unexpected succour; of which it will be time enough, considering who and what is in danger, to speak in a future chapter.
 
 ===Chinese===
+
 「你们若不许我前行，众位圣洁的弟兄，」俄瑞斯忒斯强作镇定地说道，「那么，我掉头回去，大约也不算有违教会的法规吧。别揪着马头不放。究竟，看在上帝份上，你们要怎样？」
 
-「你以为我们忘了希拉克斯么？」后面有人喊了一声；一提起这名字，叫骂之声便此起彼伏地响了起来，直至暴民们从自己的喧嚣里壮起了胆，公然发出了威胁。「为蒙福的殉道者希拉克斯报仇！」「为教会所受的冤屈报仇！」「打倒异教徒、犹太人和蛮子的朋友！」「打倒希帕蒂娅的宠臣！」「暴君！」「屠夫！」这最后一个称呼如此切中了人群的妙想，以至于众人齐声高呼「杀了那屠夫！」一个狂怒的修士竟试图爬上车主。一个扈卫把他扯了下来，自己却也跟着被拖倒在地。修士们围拢上来。扈卫们见敌人十倍于己，惊慌失措地抛下兵器，四散逃命；若不是意外之援及时赶到，再过一分钟，希帕蒂娅和众神的指望便要永永远远地断送，亚历山大城也要失去那项福分——受地中海以南最风雅的君子所治理——然而鉴于此刻身陷险境的是何等人物、何等大事，这桩救援之事，留待下一章再表，也为时不迟。
+「你以为我们忘了希拉克斯么？」后面有人喊了一声；一提起这名字，叫骂之声便此起彼伏地响了起来，直至暴民们从自己的喧嚣里壮起了胆，公然发出了威胁。「为蒙福的殉道者希拉克斯报仇！」「为教会所受的冤屈报仇！」「打倒异教徒、犹太人和蛮子的朋友！」「打倒希帕蒂娅的宠臣！」「暴君！」「屠夫！」这最后一个称呼如此切中了人群的妙想，以至于众人齐声高呼「杀了那屠夫！」一个狂怒的修士竟试图爬上车驾。一个扈卫把他扯了下来，自己却也跟着被拖倒在地。修士们围拢上来。扈卫们见敌人十倍于己，惊慌失措地抛下兵器，四散逃命；若不是意外之援及时赶到，再过一分钟，希帕蒂娅和众神的指望便要永永远远地断送，亚历山大城也要失去那项福分——受地中海以南最风雅的君子所治理——然而鉴于此刻身陷险境的是何等人物、何等大事，这桩救援之事，留待下一章再表，也为时不迟。
 
 ## XVII / XVII
 
@@ -7934,7 +8007,8 @@ In vain the hapless shepherd of the people attempted to drive on. The apparitors
 The last blue headland of Sardinia was fading fast on the northwest horizon, and a steady breeze bore before it innumerable ships, the wrecks of Heraclian’s armament, plunging and tossing impatiently in their desperate homeward race toward the coast of Africa. Far and wide, under a sky of cloudless blue, the white sails glittered on the glittering sea, as gaily now, above their loads of shame and disappointment, terror and pain, as when, but one short month before, they bore with them only wild hopes and gallant daring. Who can calculate the sum of misery in that hapless flight?﻿… And yet it was but one, and that one of the least known and most trivial, of the tragedies of that age of woe; one petty death-spasm among the unnumbered throes which were shaking to dissolution the Babylon of the West. Her time had come. Even as Saint John beheld her in his vision, by agony after agony, she was rotting to her well-earned doom. Tyrannising it luxuriously over all nations, she had sat upon the mystic beast﻿—building her power on the brute animal appetites of her dupes and slaves: but she had duped herself even more than them. She was finding out by bitter lessons that it was “to the beast,” and not to her, that her vassal kings of the earth had been giving their power and strength; and the ferocity and lust which she had pampered so cunningly in them, had become her curse and her destruction.﻿… Drunk with the blood of the saints; blinded by her own conceit and jealousy to the fact that she had been crushing and extirpating out of her empire for centuries past all which was noble, purifying, regenerative, divine, she sat impotent and doting, the prey of every fresh adventurer, the slave of her own slaves.﻿… “And the kings of the earth, who had sinned with her, hated the harlot, and made her desolate and naked, and devoured her flesh, and burned her with fire. For God had put into their hearts to fulfil His will, and to agree, and to give their kingdom to the beast, until the words of God should be fulfilled.﻿…” Everywhere sensuality, division, hatred, treachery, cruelty, uncertainty, terror; the vials of God’s wrath poured out. “Where was to be the end of it all?” asked every man of his neighbour, generation after generation; and received for answer only, “It is better to die than to live.”
 
 ===Chinese===
-撒丁岛（Sardinia）最后一抹青蓝的海岬正在西北天际飞快地淡去，一阵稳定的信风驱赶着面前无数的船只——那是赫拉克利安（Heraclian）舰队的残骸——向着非洲海岸，绝望地争先恐后、劈波斩浪地夺路归乡。万里海面之上，碧空如洗，白帆在粼粼的海上闪着光，此刻仍是那样轻快——纵然船舱里装满了羞耻与失意、恐惧与痛苦——正如短短一个月之前，它们所载的还不过是狂放的希望与豪勇的胆气。谁能算得出那不幸的奔逃中积聚了多少苦难呢？……然而那不过是那个多灾多难的时代里、一出最鲜为人知、最微不足道的悲剧而已；不过是那无数将西方的巴比伦（Babylon）撼向崩解的阵痛中，一次小小的临终痉挛罢了。她的时辰到了。正如圣约翰（St. John）在异象中所见的那样，她正一苦再苦地、腐烂到她那罪有应得的下场。她曾穷奢极欲地辖制万国，曾骑在那头奥秘的兽之上——把自己的权势建立在她那些受骗者和奴隶的兽性嗜欲之上：可她骗自己，比骗他们骗得更厉害。她正从惨痛的教训中逐渐明白：世上那些藩王所献出的大能与 strength，原是献给「那兽」的，而不是献给她的；她那般精明地纵养在他们身上的凶残与淫欲，如今已成了她的咒诅与毁灭。……她喝醉了圣徒的血；被自己的自负与嫉妒蒙蔽了双眼，看不见几个世纪以来她一直在把自己帝国里一切崇高、洁净、重生、属神之物碾杀殆尽；她瘫坐如痴，成了每一个新冒出来的冒险家口中之食，成了自己奴隶的奴隶。……「地上的君王，向来与她一同犯罪，如今却恨那淫妇，使她冷落赤身，又要吃她的肉，用火将她烧尽。因为神把祂的旨意放在他们心里，叫他们同心合意，把自己的国归给那兽，直到神的话都应验了。」……到处是淫欲、分裂、仇恨、背叛、残忍、动荡、恐怖；神愤怒的七碗倾泻而下。「这一切何时才是个头呢？」一代又一代，人人都这样问邻人；所得的回答不过是：「活着不如死了。」
+
+撒丁岛（Sardinia）最后一抹青蓝的海岬正在西北天际飞快地淡去，一阵稳定的信风驱赶着面前无数的船只——那是赫拉克利安（Heraclian）舰队的残骸——向着非洲海岸，绝望地争先恐后、劈波斩浪地夺路归乡。万里海面之上，碧空如洗，白帆在粼粼的海上闪着光，此刻仍是那样轻快——纵然船舱里装满了羞耻与失意、恐惧与痛苦——正如短短一个月之前，它们所载的还不过是狂放的希望与豪勇的胆气。谁能算得出那不幸的奔逃中积聚了多少苦难呢？……然而那不过是那个多灾多难的时代里、一出最鲜为人知、最微不足道的悲剧而已；不过是那无数将西方的巴比伦（Babylon）撼向崩解的阵痛中，一次小小的临终痉挛罢了。她的时辰到了。正如圣约翰（St. John）在异象中所见的那样，她正一苦再苦地、腐烂到她那罪有应得的下场。她曾穷奢极欲地辖制万国，曾骑在那头奥秘的兽之上——把自己的权势建立在她那些受骗者和奴隶的兽性嗜欲之上：可她骗自己，比骗他们骗得更厉害。她正从惨痛的教训中逐渐明白：世上那些藩王所献出的大能与力量，原是献给「那兽」的，而不是献给她的；她那般精明地纵养在他们身上的凶残与淫欲，如今已成了她的咒诅与毁灭。……她喝醉了圣徒的血；被自己的自负与嫉妒蒙蔽了双眼，看不见几个世纪以来她一直在把自己帝国里一切崇高、洁净、重生、属神之物碾杀殆尽；她瘫坐如痴，成了每一个新冒出来的冒险家口中之食，成了自己奴隶的奴隶。……「地上的君王，向来与她一同犯罪，如今却恨那淫妇，使她冷落赤身，又要吃她的肉，用火将她烧尽。因为神把祂的旨意放在他们心里，叫他们同心合意，把自己的国归给那兽，直到神的话都应验了。」……到处是淫欲、分裂、仇恨、背叛、残忍、动荡、恐怖；神愤怒的七碗倾泻而下。「这一切何时才是个头呢？」一代又一代，人人都这样问邻人；所得的回答不过是：「活着不如死了。」
 
 ===Original===
 And yet in one ship out of that sad fleet, there was peace; peace amid shame and terror; amid the groans of the wounded, and the sighs of the starving; amid all but blank despair. The great triremes and quinqueremes rushed onward past the lagging transports, careless, in the mad race for safety, that they were leaving the greater number of their comrades defenceless in the rear of the flight; but from one little fishing-craft alone no base entreaties, no bitter execrations greeted the passing flash and roll of their mighty oars. One after another, day by day, they came rushing up out of the northern offing, each like a huge hundred-footed dragon, panting and quivering, as if with terror, at every loud pulse of its oars, hurling the wild water right and left with the mighty share of its beak, while from the bows some gorgon or chimaera, elephant or boar, stared out with brazen eyes toward the coast of Africa, as if it, too, like the human beings which it carried, was dead to every care but that of dastard flight. Past they rushed, one after another; and off the poop some shouting voice chilled all hearts for a moment, with the fearful news that the Emperor’s Neapolitan fleet was in full chase.﻿… And the soldiers on board that little vessel looked silently and steadfastly into the silent steadfast face of the old Prefect, and Victoria saw him shudder, and turn his eyes away﻿—and stood up among the rough fighting men, like a goddess, and cried aloud that “the Lord would protect His own”; and they believed her, and were still; till many days and many ships were passed, and the little fishing-craft, outstripped even by the transports and merchantmen, as it strained and crawled along before its single square-sail, was left alone upon the sea.
@@ -7978,6 +8052,7 @@ A hand was laid on his shoulder, and a voice asked, “And what may this so hope
 “Honestly﻿—if you will neither betray me to your son and daughter, nor consider me as having in anywise committed myself﻿—it was Paul of Tarsus’s notion of the history and destinies of our stiff-necked nation. See what your daughter has persuaded me into reading!” And he held up a manuscript of the Epistle to the Hebrews.
 
 ===Chinese===
+
 一只手搭在他肩上，一个声音问道：「这一番如此令人鼓舞的看法，究竟是什么？」
 
 「啊！亲爱的将军！」拉斐尔抬起头来说，「今早我手头的菜单可怜得很，没多少东西可供我施展厨艺。若不是昨夜那条鲨鱼那么幸运地被骗了过来，我便只好去炖我那位胖十户长朋友的大皮靴了。」
@@ -7988,7 +8063,7 @@ A hand was laid on his shoulder, and a voice asked, “And what may this so hope
 
 「先告诉我，我方才听见你自言自语，说什么颇有盼望的看法，究竟讲的是什么？」
 
-「老实说吧——只要你不去向你那儿子女儿告发我，也不算我在任何意义上许下了什么承诺——那不过是保罗（Paul of Tarsus）对我们这硬着颈项之民族的历史与前途的看法。你瞧，这都是你那女儿劝我读的！」说着，他举起一卷《希伯来书》（Epistle to the Hebrews）的手稿。
+「老实说吧——只要你不去向你那儿子女儿告发我，也不算我在任何意义上许下了什么承诺——那不过是大数的保罗（Paul of Tarsus）对我们这硬着颈项之民族的历史与前途的看法。你瞧，这都是你那女儿劝我读的！」说着，他举起一卷《希伯来书》（Epistle to the Hebrews）的手稿。
 
 ===Original===
 “It is execrable Greek. But it is sound philosophy, I cannot deny. He knows Plato better than all the ladies and gentlemen in Alexandria put together, if my opinion on the point be worth having.”
@@ -8140,11 +8215,12 @@ Victoria sighed. “I will not believe you. Why always pretend to be worse than 
 Victoria sighed again, and retired into the tent to nurse the sick.
 
 ===Chinese===
+
 「最可敬的先生，」拉斐尔说，「叙内西乌斯和彭塔波利斯那班地主——多亏那些摩尔人（Moors）所赐，他们如今连自己的性命都几乎算不得自己的了——眼下一定会十分乐意地供养他们、给他们发饷的；何况凡是手里有兵器的好汉，他们都肯收留。至于我的朋友维克托里乌斯，在这里，我毫不怀疑，去打一场野战、剿一剿那些打劫的黑摩尔人，定会令他十分过瘾。」
 
 老人默默一躬身。这一仗赢了。
 
-那年轻的护民官，一直以最焦灼的心情注视着父亲的脸色，一见这手势便心领神会，急忙奔到前头去向众兵丁宣布改变计划。众人闻言齐声欢呼；不到五分钟，帆已转过来，舵已扳过去，船乘着一阵稳定的西北风，向 Sicily（西西里）的西端驶去。
+那年轻的护民官，一直以最焦灼的心情注视着父亲的脸色，一见这手势便心领神会，急忙奔到前头去向众兵丁宣布改变计划。众人闻言齐声欢呼；不到五分钟，帆已转过来，舵已扳过去，船乘着一阵稳定的西北风，向西西里（Sicily）的西端驶去。
 
 「啊！」维多利亚欣喜地叫道，「这下你能见到奥古斯丁了！你可得答应我去和他谈谈！」
 
@@ -8210,7 +8286,8 @@ And while the Prefect stood petrified with astonishment, he retired to the furth
 And mixing with the soldiers, he exchanged no word with the Prefect and his children, till they reached the port of Berenice; and then putting the necklace into Victoria’s hands, vanished among the crowds upon the quay, no one knew whither.
 
 ===Chinese===
-「我最亲爱的先生，」犹太人平静地答道，「也让我同样求你饶恕吧；请相信我，看在我们往日愉快的交往份上，我关于那笔抵押的承诺，是不会忘的。……可是——我们就在此分别了。跟你说实话吧，半个时辰之前，我已可怖地接近于——不多不少——正要变成一个基督徒了。我竟真的骗了自己，胡思乱想起来：以为那加利利人（Galileans）的神，说不定到头来正是我们希伯来（Hebrew）列祖之神——亚当（Adam）和夏娃（Eve）之神、亚伯拉罕（Abraham）和大卫（David）之神，也是其余那些信「儿女与腹中的果子，都是耶和华所赐的产业与恩赐」之人的神；而且保罗竟是对的——当真是对的——他那个教会是我们古老民族政体之发展与成全的理论。……我得谢谢你，揭开了我的眼目，让我看清这一桩错误——其实只要我那会儿不是一时糊涂，每一个修士与修女仅凭他们存在的这一事实，便足以反驳此说了——而把初萌的信心，留给一位不以见其受造之物自相践踏其本然律法为乐的神。再会！」
+
+「我最亲爱的先生，」犹太人平静地答道，「也让我同样求你饶恕吧；请相信我，看在我们往日愉快的交往份上，我关于那笔抵押的承诺，是不会忘的。……可是——我们就在此分别了。跟你说实话吧，半个时辰之前，我已可怖地接近于——不多不少——正要变成一个基督徒了。我竟真的骗了自己，胡思乱想起来：以为那加利利人（Galileans）的神，说不定到头来正是我们希伯来（Hebrew）列祖之神——亚当（Adam）和夏娃（Eve）之神、亚伯拉罕（Abraham）和大卫（David）之神，也是其余那些信『儿女与腹中的果子，都是耶和华所赐的产业与恩赐』之人的神；而且保罗竟是对的——当真是对的——他那个教会是我们古老民族政体之发展与成全的理论。……我得谢谢你，揭开了我的眼目，让我看清这一桩错误——其实只要我那会儿不是一时糊涂，每一个修士与修女仅凭他们存在的这一事实，便足以反驳此说了——而把初萌的信心，留给一位不以见其受造之物自相践踏其本然律法为乐的神。再会！」
 
 总督愕然怔立之际，他已退到甲板的另一头，独自嘟哝着——
 
@@ -8236,7 +8313,8 @@ Suddenly the train of his thoughts was changed perforce:—
 “The princes won’t let me knock any of these donkey-riders on the head, and seeing other people do it only makes me envious. Give me the wine-jug—curse the girl! she has run upstairs!”
 
 ===Chinese===
-我们看不见菲拉蒙的时候，他的命运又把他抛回到他那班哥特老朋友中间，他正在寻觅人生慰藉中两样要紧之物——自由，与一个妹妹。前者他当下便寻得了：在一间大堂里，几个哥特人正歪歪斜斜地或倚或卧、开怀痛饮；他缩进最挨近的一个角落，站在那里，方才的恐惧与怒火一齐忘得干干净净——满心只剩下这一个崭新的、教他魂不守舍的念头——他妹妹也许就在这座宅子里！……他抵挡不住这等甜美的痴想，便暗自揣测起来：那群花枝招展的姑娘里，究竟哪一个是她呢？只这一瞬之间，她便比天上地下一切旁物都更亲、更伟大了。是那个金发圆脸的意大利女郎？那个眉眼凌厉、甜腻腻、长着鹰钩鼻的犹太女子？那个纤巧、黝黑、眼波斜瞟的科普特女子？都不是。她和自己是雅典人。那么，是那个高高个子、懒懒散散的希腊姑娘？她那一双惺忪的眼皮底下，一点钟里总要迸出一回闪电，泄露出她那连主人自己也未尝耕耘、甚至未尝觉察的思想与感情的深渊。是她么？还是那个貌似她姐姐的？抑或是再下一个？……再不然——莫非就是佩拉吉娅本人，那其中最美、也最有罪的一个？可怕的念头！他光是这么一想，脸便涨得通红：可为什么在他心底里，这一桩偏偏又是最最情愿的假设？他猛地想起船上一个姑娘的话——说他生得与佩拉吉娅相像。怪了，从前怎么竟从未记起！必是如此了！可这一个「必」字，又悬在怎样一根纤细的线上，全由东鳞西爪的暗示与揣度编成！他要清醒些！他要等一等；他要有耐心。一个妹妹尚未寻着，说不定正在吃苦，还谈什么耐心？不可能！
+
+我们看不见菲拉蒙的时候，他的命运又把他抛回到他那班哥特老朋友中间，他正在寻觅人生慰藉中两样要紧之物——自由，与一个姐姐。前者他当下便寻得了：在一间大堂里，几个哥特人正歪歪斜斜地或倚或卧、开怀痛饮；他缩进最挨近的一个角落，站在那里，方才的恐惧与怒火一齐忘得干干净净——满心只剩下这一个崭新的、教他魂不守舍的念头——他姐姐也许就在这座宅子里！……他抵挡不住这等甜美的痴想，便暗自揣测起来：那群花枝招展的姑娘里，究竟哪一个是她呢？只这一瞬之间，她便比天上地下一切旁物都更亲、更伟大了。是那个金发圆脸的意大利女郎？那个眉眼凌厉、甜腻腻、长着鹰钩鼻的犹太女子？那个纤巧、黝黑、眼波斜瞟的科普特女子？都不是。她和自己是雅典人。那么，是那个高高个子、懒懒散散的希腊姑娘？她那一双惺忪的眼皮底下，一点钟里总要迸出一回闪电，泄露出她那连主人自己也未尝耕耘、甚至未尝觉察的思想与感情的深渊。是她么？还是那个貌似她姐姐的？抑或是再下一个？……再不然——莫非就是佩拉吉娅本人，那其中最美、也最有罪的一个？可怕的念头！他光是这么一想，脸便涨得通红：可为什么在他心底里，这一桩偏偏又是最最情愿的假设？他猛地想起船上一个姑娘的话——说他生得与佩拉吉娅相像。怪了，从前怎么竟从未记起！必是如此了！可这一个「必」字，又悬在怎样一根纤细的线上，全由东鳞西爪的暗示与揣度编成！他要清醒些！他要等一等；他要有耐心。一个姐姐尚未寻着，说不定正在吃苦，还谈什么耐心？不可能！
 
 忽然间，他那一串心思被硬生生打断了——
 
@@ -8306,9 +8384,10 @@ They were but just in time. The four white blood-horses were plunging and rollin
 “The craven hound!” said the Amal, stopping short. “I won’t help him!” But in an instant Wulf rushed forward, and struck right and left; the monks recoiled, and Philammon, burning to prevent so shameful a scandal to the faith to which he still clung convulsively, sprang into the chariot and caught Orestes in his arms.
 
 ===Chinese===
+
 「带上鞭子。不必拔剑。那帮无赖不配。」阿玛尔一面吆喝，一面挥舞着手中那条足有十英尺长的沉重皮鞭沿过道冲去，一把推开大门；下一刹那便被涌进来的一拥稠密的人潮撞得倒退几步——又随即，随着这哥特人借着自己体重与臂膀合力劈开一条直路，人潮又如涌进来时一般迅速退去，他每一鞭下去便撂倒一个倒霉鬼，身后紧跟着那几位可怖的伙伴。
 
-他们来得正是时候。那四匹雪白的追血骏马正跌撞翻滚、彼此践踏；俄瑞斯忒斯在战车里东倒西歪，一道鲜血顺着脸往下淌，二十双野修士的手正朝他抓来。「又是修士！」菲拉蒙心想；他认出人群里有不止一张可憎的脸，正是那个要命的夜里在区利罗院子里见过的，一股凶悍的复仇之火顿时贯遍全身。
+他们来得正是时候。那四匹雪白的纯种骏马正跌撞翻滚、彼此践踏；俄瑞斯忒斯在战车里东倒西歪，一道鲜血顺着脸往下淌，二十双野修士的手正朝他抓来。「又是修士！」菲拉蒙心想；他认出人群里有不止一张可憎的脸，正是那个要命的夜里在区利罗院子里见过的，一股凶悍的复仇之火顿时贯遍全身。
 
 「饶命啊！」那可怜的总督惨叫——「我是基督徒！我起誓我是基督徒！是阿提库主教在君士坦丁堡为我施的洗！」
 
@@ -8536,7 +8615,8 @@ Philammon was silent—“Why not, indeed!”
 A long silence.
 
 ===Chinese===
-两人对坐在那里约莫半个时辰，彼此偷偷打量，也许各自在心里——多半也是徒然——揣度着对方脑中在想些什么。菲拉蒙虽满心装着妹妹，却也不禁留意到这位老战士那张刀疤累累、饱经风霜的脸上笼罩着深沉的悲凉。他们初见时他所察觉的那股冷峻，如今似乎已化为一缕化不开的忧悒。他嘴角与眼角的皱纹更深了、更刀刻一般了。紧锁的双眉与突出的上唇之间，仿佛有什么隐忍不发的愠怒在暗暗地焖烧。他默然枯坐了半个时辰，下巴支在双手上，双手又支在斧柄的头上，似在深思，又似在听里头杯盘相碰的叮当声，唇角挂着一丝无声的冷笑。
+
+两人对坐在那里约莫半个时辰，彼此偷偷打量，也许各自在心里——多半也是徒然——揣度着对方脑中在想些什么。菲拉蒙虽满心装着姐姐，却也不禁留意到这位老战士那张刀疤累累、饱经风霜的脸上笼罩着深沉的悲凉。他们初见时他所察觉的那股冷峻，如今似乎已化为一缕化不开的忧悒。他嘴角与眼角的皱纹更深了、更刀刻一般了。紧锁的双眉与突出的上唇之间，仿佛有什么隐忍不发的愠怒在暗暗地焖烧。他默然枯坐了半个时辰，下巴支在双手上，双手又支在斧柄的头上，似在深思，又似在听里头杯盘相碰的叮当声，唇角挂着一丝无声的冷笑。
 
 菲拉蒙敬他年高，又敬他这份庄严的悲郁，不便先开口。终于，里头一阵比平日更响的哄笑把他惊了一跳。
 
@@ -8554,7 +8634,7 @@ A long silence.
 
 「那么她怎么不能把里头那位罗马理发师治好呢？」
 
-菲拉默然——「是啊，为什么不能呢！」
+菲拉蒙默然——「是啊，为什么不能呢！」
 
 「你以为她能把谁治好这毛病么？」
 
@@ -8594,6 +8674,7 @@ Wulf sat silent for a few minutes, while Philammon’s thoughts reverted at once
 “And what if Pelagia herself were your sister?”
 
 ===Chinese===
+
 「她是一位了不起的女子。我从没见过这样的女子，我见过的也算多了。从前有一位女预言家，住在威悉河中一个岛上——人只要看见她，哪怕她一字未吐，便恨不得四肢着地爬到她脚前，说：『来，踩着我吧；我连给你擦脚都不配。』许多武士都当真这么做了。……也许我自己从前也做过。……而这一位竟与她奇异地相像。她倒可以做一位王子的妻子呢。」
 
 菲拉蒙一怔。是什么新的情绪，竟使他对这一念头满心愤懑？
@@ -8610,9 +8691,9 @@ Wulf sat silent for a few minutes, while Philammon’s thoughts reverted at once
 
 「无瑕如——」菲拉蒙本要说「蒙福童贞女」——却咽了回去。这话里头有伤心的回忆。
 
-沃尔夫默坐了几分钟，菲拉蒙的心思则早已一溜烟回到了那桩如今唯一令他觉得此生可恋的新志向上去。……去找他妹妹！这一个念头在短短几个时辰里便把少年催熟成了汉子。此前他不过是风中一叶，每一个新印象的傀儡；可如今，那个多月来用这样温柔缰绳牵着他走的「境遇」，已成了他不共戴天的仇敌；他全部的精力与心计，他那一点对人、对世道的认识，都倔强而精明地奋起，为这桩新事业而战。沃尔夫于他不再是令人称奇的现象，而是一件可用的利器。方才老人口中所漏出的对佩拉吉娅在此的不满，给了少年一线突如其来的希望，他便小心翼翼地暗示：有那么一些人，是很乐意把她弄走的。沃尔夫闻弦歌而知雅意，以一连串刨根问底的话作答；菲拉蒙见坦白比狡饰更见灵验，便把今早的始末、以及阿尔塞尼乌斯半吐半露的那桩秘密，一股脑儿对他说了。随后，沃尔夫沉吟着把这事翻来覆去想了足足五分钟，才开口答道——菲拉蒙听了，又是欢喜，又是惊骇，不由得一阵战栗——
+沃尔夫默坐了几分钟，菲拉蒙的心思则早已一溜烟回到了那桩如今唯一令他觉得此生可恋的新志向上去。……去找他姐姐！这一个念头在短短几个时辰里便把少年催熟成了汉子。此前他不过是风中一叶，每一个新印象的傀儡；可如今，那个多月来用这样温柔缰绳牵着他走的「境遇」，已成了他不共戴天的仇敌；他全部的精力与心计，他那一点对人、对世道的认识，都倔强而精明地奋起，为这桩新事业而战。沃尔夫于他不再是令人称奇的现象，而是一件可用的利器。方才老人口中所漏出的对佩拉吉娅在此的不满，给了少年一线突如其来的希望，他便小心翼翼地暗示：有那么一些人，是很乐意把她弄走的。沃尔夫闻弦歌而知雅意，以一连串刨根问底的话作答；菲拉蒙见坦白比狡饰更见灵验，便把今早的始末、以及阿尔塞尼乌斯半吐半露的那桩秘密，一股脑儿对他说了。随后，沃尔夫沉吟着把这事翻来覆去想了足足五分钟，才开口答道——菲拉蒙听了，又是欢喜，又是惊骇，不由得一阵战栗——
 
-「要是佩拉吉娅本人就是你妹妹，又当如何？」
+「要是佩拉吉娅本人就是你姐姐，又当如何？」
 
 ===Original===
 Philammon was bursting forth in some passionate answer, when the old man stopped him and went on slowly, looking him through and through—
@@ -8716,6 +8797,7 @@ Philammon said nothing, but sat utterly aghast at an outbreak so unlike Wulf’s
 There was a kindly tone in the voice, a kindly light in the eye, which made Philammon promise to obey. He glanced one look back through the gateway as he fled, and just saw a wild whirl of Goths and girls, spinning madly round the court in the world-old Teutonic waltz; while, high above their heads, in the uplifted arms of the mighty Amal, was tossing the beautiful figure of Pelagia, tearing the garland from her floating hair to pelt the dancers with its roses. And that might be his sister! He hid his face and fled, and the gate shut out the revellers from his eyes; and it is high time that it should shut them out from ours also.
 
 ===Chinese===
+
 随即他陡然扬起声，整张脸也燃烧起狂烈的兴奋——
 
 弓弦格格响，羽箭脱手，
@@ -8742,7 +8824,7 @@ There was a kindly tone in the voice, a kindly light in the eye, which made Phil
 
 「再来瞧我啊，孩子！——只瞧我一个。这老战士不会害你的！」
 
-声音里有一种慈蔼，眼里有一缕柔光，叫菲拉蒙答应了要听他的话。他逃出门洞时回头一望，恰恰瞥见哥特人与姑娘们一阵狂乱的旋涡，在院中跳着那支与天地同寿的条顿华尔兹，团团飞转；而在众人头顶之上，在力大无穷的阿玛尔高举的双臂之间，佩拉吉娅那美丽的身段正被抛上抛下；她一面把飘发上的花冠扯下来，用上面的玫瑰掷打那些舞着的人。而那，也许就是他的妹妹！他捂着脸逃了出去，大门把那群狂欢之徒挡在了他的视线之外；而我们也该把这扇门关上，把他们一并挡在我们的视线之外了。
+声音里有一种慈蔼，眼里有一缕柔光，叫菲拉蒙答应了要听他的话。他逃出门洞时回头一望，恰恰瞥见哥特人与姑娘们一阵狂乱的旋涡，在院中跳着那支与天地同寿的条顿华尔兹，团团飞转；而在众人头顶之上，在力大无穷的阿玛尔高举的双臂之间，佩拉吉娅那美丽的身段正被抛上抛下；她一面把飘发上的花冠扯下来，用上面的玫瑰掷打那些舞着的人。而那，也许就是他的姐姐！他捂着脸逃了出去，大门把那群狂欢之徒挡在了他的视线之外；而我们也该把这扇门关上，把他们一并挡在我们的视线之外了。
 
 ===Original===
 Some four hours more had passed. The revellers were sleeping off their wine, and the moon shining bright and cold across the court, when Wulf came out, carrying a heavy jar of wine, followed by Smid, a goblet in each hand.
@@ -8882,15 +8964,16 @@ Some four hours more had passed. The revellers were sleeping off their wine, and
 “The guards might join us. I will go down to the barracks and try them, if you choose, tomorrow. I am a boon-companion with a good many of them already. But after all, Prince Wulf—of course you are always right; we all know that—but what’s the use of marrying this Hypatia to the Amal?”
 
 ===Chinese===
+
 「噢，他心眼儿不坏；你不必替他担心。可那是什么诺言？」
 
 「在它被人讨还之前，我不说。我不能做那丢我本族、辱众神之血的人。可那醉醺醺的总督若还记得——那就让他记得去吧。更有甚者，今夜在此的那个修士小子——」
 
 「啊，那小子生得多结实，可惜白白糟蹋了！」
 
-「不止是疑心——倘若他所说属实，我也疑心更甚——佩拉吉娅便是他的妹妹。」
+「不止是疑心——倘若他所说属实，我也疑心更甚——佩拉吉娅便是他的姐姐。」
 
-「他妹妹！那又怎样？」
+「他姐姐！那又怎样？」
 
 「他自然想把她抢走，让她去做修女。」
 
@@ -8966,6 +9049,7 @@ So Philammon waited in a dark, dingy anteroom, luxuriously furnished with faded 
 In the meanwhile, Miriam, within, was listening, with a smile of grim delight, to a swarthy and weather-beaten young Jew.
 
 ===Chinese===
+
 那个小个子看门人把阿尔塞尼乌斯（Arsenius）的口信送到米利暗（Miriam）处之后，又跑回来寻菲拉蒙（Philammon）和他的养父；找不着二人，他一整晚在街上来回狂奔，弄得这一带的人都大大怀疑他是不是失了心疯。最后饥饿把他赶回家吃晚饭；席间他想借自己最爱干的勾当——打老婆——来宣泄那一腔激动的情绪。米利暗那两个叙利亚（Syrian）女奴听见她的尖叫赶来相救，劈头盖脸泼了他一桶水，把他赶出门外。他倒全不在乎，笑嘻嘻地把自己比作被赞提佩（Xantippe）降服的苏格拉底（Socrates）；又随遇而安地顺从了境遇，像只驯养的喜鹊似的，在巷口蹦来跳去足有两个时辰，对过路人滔滔不绝地抛出一连串轻佻的打趣——好几次险些叫人揍他一顿；直到最后，气喘吁吁赶回家的菲拉蒙一头撞进了他怀里。
 
 「嘘！跟我来！你的星运正旺。她在唤你。」
@@ -8974,7 +9058,7 @@ In the meanwhile, Miriam, within, was listening, with a smile of grim delight, t
 
 「米利暗本人。要守口如瓶。她要见你，要同你说话。至于阿尔塞尼乌斯的口信，她用一番话回了过去——那话不必由哲人之口再来转述。来吧；不过对她要好言相待——一位能叫群星在轨道上停住、能差遣第三层天之灵的术士娘娘，理当如此相待才是。」
 
-菲拉蒙跟着欧代蒙（Eudaimon）急步回家。希帕蒂娅（Hypatia）对他提防米利暗的告诫，他此刻哪还放在心上。……他岂不是正在寻觅一位胞妹么？
+菲拉蒙跟着欧代蒙（Eudaimon）急步回家。希帕蒂娅（Hypatia）对他提防米利暗的告诫，他此刻哪还放在心上。……他岂不是正在寻觅一位胞姐么？
 
 「好哇，你这坏东西，又回来了！」他们敲米利暗住处外门时，其中一个女奴嚷道。「这么晚了带年轻男人来此，你是什么意思？」
 
@@ -9020,6 +9104,7 @@ Miriam clapped her hands.
 And the Jew turned and went out, perhaps, in his simple fanaticism, the happiest man in Egypt at that moment.
 
 ===Chinese===
+
 「以色列的母啊，我知道万事全看我的脚程；我便日夜兼程，从奥斯提亚（Ostia）赶向塔兰托（Tarentum）：可那未受割礼之人的信使骑的马比我强；我便买通了一个奴隶，叫他弄瘸了那人的马，第二日便整整超出他一个驿站。谁知到了夜里，那非利士人（Philistine）竟又追了上来——有恶天使助他——我心里的怒火便翻腾不止。」
 
 「后来怎样呢，约拿达·巴尔-泽布达（Jonadab Bar-Zebudah）？」
@@ -9042,7 +9127,7 @@ And the Jew turned and went out, perhaps, in his simple fanaticism, the happiest
 
 「不撞我怎能到此。他们被交在我们手里，我们拦腰一撞，直撞个正着，他们便如法老（Pharaoh）和他的全军一样沉了下去。」
 
-「愿国的众仇敌都如此灭亡！」米利暗呼道。「那么你是说，十日之内，新的消息不可能再传到这里来了？」
+「愿我国的众仇敌都如此灭亡！」米利暗呼道。「那么你是说，十日之内，新的消息不可能再传到这里来了？」
 
 「不可能，」那人答道，「船长向我担保，因风已起，又有南来风暴的征兆。」
 
@@ -9070,11 +9155,12 @@ Philammon’s tale was soon told. The old woman listened, watching him intently 
 “You were a pretty boy,” went on the hag, apparently not hearing him. “If I had thought you were going to grow up as beautiful and as clever as you are, I would have bought you myself. The Goths were just marching, and Arsenius gave only eighteen gold pieces for you﻿—or twenty﻿—I am growing old, and forget everything, I think. But there would have been the expense of your education, and your sister cost me in training﻿—oh what sums? Not that she was not worth the money﻿—no, no, the darling!”
 
 ===Chinese===
+
 他穿过前厅出去，斜着眼瞟那两个女奴，又对菲拉蒙怒目而视；随即这少年被领到米利暗跟前。
 
 她像一条蛇似的盘踞在软榻上，膝上搁着一块蜡板，正忙着书写；身侧的软垫上闪闪发亮的是一堆华美的珠宝，她方才正像孩童摆弄玩具一般地抚摸把玩着它们。她有好几分钟没抬头；菲拉蒙虽心急如焚，却忍不住打量这间小屋，把它那肮脏的奢华、那混合着酒、食物与香料的浓浊气味，与希腊人家中明朗的雅致和洁净两相对照。墙边立着一座座橱柜和箱子，上面雕满了奇异的东方式花纹；角落里堆着一卷卷彩绘的羊皮卷；天花板上挂着一盏奇形怪状的灯，昏暗而惨厉的光落在一件物事上，叫那少年的血凉了一瞬——墙上挑出一个托架，托架上是一只金盘，盘上刻满神秘的符纹，正中立着一具婴孩头颅的木乃伊；这正是那些家神像（teraphim）之一——菲拉蒙知道，东方的术士们自称能从其中召出神谕般的回应。
 
-她终于抬起头来，用一种尖锐、嘶哑的嗓音说道：「噢，我漂亮的孩子，你找这可怜的、被通缉的老犹太妇人做什么？你可看上了她那些精巧的小玩意儿？是她有本事叫她那些奴仆鬼卒——那些鬼奴——从基督徒强盗手里替她保下来的。」
+她终于抬起头来，用一种尖锐、嘶哑的嗓音说道：「噢，我漂亮的孩子，你找这可怜的、被通缉的老犹太妇人做什么？你可看上了她那些精巧的小玩意儿？是她有本事叫她那些奴仆鬼卒从基督徒强盗手里替她保下来的。」
 
 菲拉蒙三言两语便把自己的来历说了。老妇人听着，一双灼灼的眼目不转睛地盯着他；随后慢吞吞地答道——
 
@@ -9254,11 +9340,12 @@ But little did Miriam think that at the same moment a brawny, clownish monk was 
 “So I, finding that the Jews had chartered this pirate-ship, went to the master thereof, and finding favour in his eyes, hired myself to row therein, being sure, from what I had overheard from the Jews, that she was destined to bring the news to Alexandria as quickly as possible. Therefore, fulfilling the work which his Holiness had entrusted to my incapacity, I embarked, and rowed continually among the rest; and being unskilled in such labour, received many curses and stripes in the cause of the Church﻿—the which I trust are laid to my account hereafter. Moreover, Satan entered into me, desiring to slay me, and almost tore me asunder, so that I vomited much, and loathed all manner of meat. Nevertheless, I rowed on valiantly, being such as I am, vomiting continually, till the heathens were moved with wonder, and forbore to beat me, giving me strong liquors in pity; wherefore I rowed all the more valiantly day and night, trusting that by my unworthiness the cause of the Catholic Church might be in some slight wise assisted.”
 
 ===Chinese===
+
 她这番话的收尾是不是落了俗套？也许并非如此；因为她说出最后一个字时，便从怀里掏出一枚挂在链子上、悬于颈间的残破护符——与她所觊觎的那枚一模一样——久久地、深情地凝视着它——亲吻它——为它落泪——对它说话——像母亲抱孩子似的把它搂在怀里轻摇——对着它哼起一支支摇篮曲的断片；于是她那张冷酷、枯槁的面容，渐渐变得柔和、纯洁、庄严起来；一时之间，升华到它久已失落的「本可成为」之境，升华到每一个灵魂降生此世时所带来的那个人格理想——那理想在每一个安睡的婴孩脸上，朦胧而潜在地闪耀着，尚未在漫长的人生悲剧中被划伤、被扭曲、被层层结痂掩盖。她是个术士、是淫媒、是贩奴的、是浸透了谎言、凶残与贪婪的人；然而那块一文不值的石头，却唤起了她心中某种真实的、属灵的、无形的、不可买卖的意念——在它面前，她一切财宝、一切野心，在她自己眼中、在上帝的众天使眼中，都一文不值。
 
 可米利暗做梦也想不到，就在此时此刻，一个五大三粗、蠢头蠢脑的修士正站在区利罗（Cyril）的私室里，蒙受在宗主教本尊面前饮一杯好酒的特殊恩荣，正向他和阿尔塞尼乌斯讲述下面这一段经历——
 
-「于是我发现犹太人包下了这艘海盗船，便去找那船长，蒙他青眼相看，应承下来在船上做桨手；因我从犹太人那里偷听来的话里断定，这船注定要以最快速度把消息带到亚历山大城。于是，我秉承圣座所托付给我这无能之辈的使命，上了船，与众桨手一同不停地划；我本不惯此等苦活，在教会的圣工上挨了许多咒骂和鞭子——但愿这些日后都记在我的账上、算作我的功德。再者，撒但（Satan）进入了我里面，想要杀我，几乎把我撕成两半，叫我大吐特吐，厌恶一切食物。然而我仍奋勇地划着，照我这副样子，一路吐个不停，直吐到那些异教徒都看傻了眼，不再打我，反动了恻隐之心，给我烈酒喝；于是我越发日夜奋勇地划，盼望借着我不配的辛劳，天主教会的圣业多少能得一点助力。」
+「于是我发现犹太人包下了这艘海盗船，便去找那船长，蒙他青眼相看，应承下来在船上做桨手；因我从犹太人那里偷听来的话里断定，这船注定要以最快速度把消息带到亚历山大城。于是，我秉承圣座所托付给我这无能之辈的使命，上了船，与众桨手一同不停地划；我本不惯此等苦活，在教会的圣工上挨了许多咒骂和鞭子——但愿这些日后都记在我的账上、算作我的功德。再者，撒但（Satan）进入了我里面，想要杀我，几乎把我撕成两半，叫我大吐特吐，厌恶一切食物。然而我仍奋勇地划着，照我这副样子，一路吐个不停，直吐到那些异教徒都看傻了眼，不再打我，反动了恻隐之心，给我烈酒喝；于是我越发日夜奋勇地划，盼望借着我不配的辛劳，大公教会的圣业多少能得一点助力。」
 
 ===Original===
 “And so it is,” quoth Cyril. “Why do you not sit down, man?”
@@ -9296,6 +9383,7 @@ Arsenius shook his head.
 “Good. After all, the existence of the Catholic Church in Alexandria depends on this struggle, and it is well to be wary. Be it so. It is well for me that I have you for an adviser.”
 
 ===Chinese===
+
 「果然如此，」区利罗说。「你为何不坐下？」
 
 「恕罪，」那修士说，作了一个可怜相；「坐下，正如一切属肉体的享乐一样，到末了总要生出厌足来的。」
@@ -9328,7 +9416,7 @@ Arsenius shook his head.
 
 「纵然知道，他也会对百姓隐瞒；而我们忽然煽动民众的机会，几乎仍是一样的。」
 
-「好。毕竟亚历山大城天主教会的存亡，全系于这一场争斗，不可不慎。就这样吧。我有你做谋主，实是大幸。」
+「好。毕竟亚历山大城大公教会的存亡，全系于这一场争斗，不可不慎。就这样吧。我有你做谋主，实是大幸。」
 
 ===Original===
 And thus Cyril, usually the most impatient and intractable of plotters, gave in, as wise men should, to a wiser man than himself, and made up his mind to keep the secret, and to command the monk to keep it also.
@@ -9390,6 +9478,7 @@ But Philammon’s whole soul was fixed on those words. “His bride elect!”.�
 Philammon’s blood rushed to his heart, and then back again to his brow, as he reeled with horror and shame.
 
 ===Chinese===
+
 「啊哈！姿态倒优美，只是不大合于礼数。你很快就会教会他的，是不是，秘书大人？如今说正事。把要我签字用印的条子递过来。给守备兵团（the Stationaries）长官的——」
 
 「在此，大人。」
@@ -9418,7 +9507,7 @@ Philammon’s blood rushed to his heart, and then back again to his brow, as he 
 
 「大人恐怕会得罪那哥特人。」
 
-「那哥特人见鬼去吧！亚历山大城的美女任他挑，他若喜欢，封他做彭塔波利斯（Pentapolis）伯爵都成。可我非要一场盛会不可；除了佩拉吉娅，没人能跳『出水维纳斯』（Venus Anadyomene）。」
+「那哥特人见鬼去吧！亚历山大城的美女任他挑，他若喜欢，封他做彭塔波利斯（Pentapolis）伯爵都成。可我非要一场盛会不可；除了佩拉吉娅，没人能跳『维纳斯·阿娜狄俄墨涅』（Venus Anadyomene，升海之维纳斯）。」
 
 菲拉蒙的血猛地涌上心头，又猛地倒涌回额角，他在恐惧与羞耻中几乎站立不住。
 
@@ -9444,13 +9533,14 @@ The door opened, and the guard appeared.
 And, without further ado, the hapless youth was collared, and led down a vaulted passage into the guardroom, amid the jeers of the guard, who seemed only to owe him a grudge for his yesterday’s prowess, and showed great alacrity in fitting him with a heavy set of irons; which done, he was thrust head foremost into a cell of the prison, locked in and left to his meditations.
 
 ===Chinese===
+
 「百姓见她重登舞台，定要欢喜得发狂的。那群畜生哪里想得到，我即便醉得像西勒诺斯（Silenus）一般，也仍在为他们筹谋取乐的法子。」
 
 「大人只为奴仆们的福祉而活。」
 
 「来，小子！这么一位佳人，须得一位俊俏的信使。你即刻到我手下当差，把这一封信送给佩拉吉娅。怎么？——你为何不来接？」
 
-「送给佩拉吉娅？」那少年喘着气。「送到戏院里？当众？跳『出水维纳斯』？」
+「送给佩拉吉娅？」那少年喘着气。「送到戏院里？当众？跳『维纳斯·阿娜狄俄墨涅』？」
 
 「对，蠢货！难道你昨夜到头来也喝醉了不成？」
 
@@ -9652,6 +9742,7 @@ Hypatia was silent.
 "They were right."
 
 ===Chinese===
+
 希帕蒂娅又咬了咬嘴唇。「这话我再也听不下去了，大人。你忘了你对一个女子说话。」
 
 「至高无上的智慧，」俄瑞斯忒斯以最和婉的声口答道，「你总不至于以为我存心要刺痛你的耳朵。可请容我道出一条通则：人若要成一事，便不能不用其相应之手段；而总的说来，经过四百年考验的手段总归最稳妥。我此乃以一个务实政客之言而发——不过你的哲想大约不至于反对吧？」
@@ -9670,7 +9761,7 @@ Hypatia was silent.
 
 「这不，刚刚从沙漠里捉进来五六十个利比亚（Libyan）囚犯。何不叫他们与同等数目的兵丁厮杀一场？他们都是帝国的叛逆，乃战时所擒。」
 
-「啊，那么，」希帕蒂娅忙抓住这根自我辩解的稻草，「他们的命横竖是已经 forfeit 了。」
+「啊，那么，」希帕蒂娅忙抓住这根自我辩解的稻草，「他们的命横竖是已经保不住了。」
 
 「自然。所以基督徒也不能因此埋怨我们。那位最最基督化的皇帝君士坦丁（Constantine），岂不曾在特里尔（Treves）的竞技场上叫三百个日耳曼俘虏自相屠戮？」
 
@@ -10004,6 +10095,7 @@ And he began sketching rapidly group after group.
 "Fairest devotee, recollect that, after all, I may fairly borrow Dionusos's altar in this my extreme need; for I saved its very existence for him, by preventing the magistrates from filling up the whole orchestra with benches for the patricians, after the barbarous Roman fashion. And besides, what possible sort of representation, or misrepresentation, has not been exhibited in every theatre of the empire for the last four hundred years? Have we not had tumblers, conjurers, allegories, martyrdoms, marriages, elephants on the tightrope, learned horses, and learned asses too, if we may trust Apuleius of Madaura; with a good many other spectacles of which we must not speak in the presence of a vestal? It is an age of execrable taste, and we must act accordingly."
 
 ===Chinese===
+
 「啊，最甜蜜的皇后！你有时倒忘了，我虽是条世间的虫子，到底是个希腊人，爱美之心与你一般炽烈。莫以为凡有乖于雅趣之处，折磨你不像折磨我一般厉害。有朝一日，我盼你能怜悯、能宽宥那『应当如是』与『能如是』之间可悲的妥协——我们这些倒霉的政客便在这妥协之中半瘸半跛地撑着，又尽被人曲解——啊，罢了！如今你且看，台上灌木丛中这些羊人（fauns）与树精（dryads），闻得宣告女神出庙的第一声乐音，惊而驻足的那副模样。」
 
 「庙？你要在哪里演出？」
@@ -10020,7 +10112,7 @@ And he began sketching rapidly group after group.
 
 「啊，何止如此！想想看，用流血来玷污他的祭坛，对这位神是何等的不敬？」
 
-「最美的虔信者，请记取，到头来，我这般急难之中借狄俄倪索斯的祭坛一用，原也公道；因为是我保全了他这祭坛的性命——我曾拦下官吏们，不许他们照那野蛮的罗马（Roman）样式，把整个乐池都安上贵族的座席。再者，这四百年来，帝国之中哪一座剧场里不曾演过各色各样、或正或误的把戏？翻筋斗的、变戏法的、寓言、殉道、婚仪、走绳子的象、识字识字的马——乃至识字的驴，若我们信得过马达乌拉的阿普列尤斯（Apuleius of Madaura）——还有许多别的、在一位维斯塔贞女面前不便明说的场面？这便是个趣味败坏的时代，我们也只好将就着办。」
+「最美的虔信者，请记取，到头来，我这般急难之中借狄俄倪索斯的祭坛一用，原也公道；因为是我保全了他这祭坛的性命——我曾拦下官吏们，不许他们照那野蛮的罗马（Roman）样式，把整个乐池都安上贵族的座席。再者，这四百年来，帝国之中哪一座剧场里不曾演过各色各样、或正或误的把戏？翻筋斗的、变戏法的、寓言、殉道、婚仪、走绳子的象、识字的马——乃至识字的驴，若我们信得过马达乌拉的阿普列尤斯（Apuleius of Madaura）——还有许多别的、在一位维斯塔贞女面前不便明说的场面？这便是个趣味败坏的时代，我们也只好将就着办。」
 
 ===Original===
 "Ah!" answered Hypatia; "the first step in the downward career of the drama began when the successors of Alexander dared to profane theatres which had reechoed the choruses of Sophocles and Euripides by degrading the altar of Dionusos into a stage for pantomimes!"
@@ -10162,6 +10254,7 @@ And Orestes stole meekly such a glance of adoration, that Hypatia blushed, and t
 "But I cannot—I cannot allow it even to her. After all, Orestes, she is a woman. And can I, philosopher as I am, help to degrade her even one step lower than she lies already?"
 
 ===Chinese===
+
 「啊！最亲爱的、最高贵的希帕蒂娅！我做了什么？我这不长脑筋的痴人！本意是要替你省些劳——本望借我这计划之妥帖，向你表明我那务实的政客之术并非配不上你那更高明的智慧——我这可怜虫，竟冒犯了你；而且毁了那些神的大业，而我起誓，为那些神，我与你所曾甘愿的一样，随时舍得牺牲自己！」
 
 末了一句果然生了它所愿生的效力。
@@ -10186,7 +10279,7 @@ And Orestes stole meekly such a glance of adoration, that Hypatia blushed, and t
 
 「讨我欢喜？」
 
-「复仇若真如人言那般甘甜，那么除掉一个曾——的人来取这般精微的快意，怕也再难寻了——」
+「复仇若真如人言那般甘甜，那么比贬抑一位曾——的人，怕也再难寻更精微的快意了——」
 
 「复仇，大人？你做梦也以为我能有这般卑下的激情么？」
 
@@ -10210,11 +10303,12 @@ Poor Hypatia! The bait was too delicate, the tempter too wily; and yet she was a
 "And I," said Orestes, with a profusion of thanks, "will retire to rack my faculties over the 'dispositions.' On this day week we exhibit—and conquer! Farewell, queen of wisdom! Your philosophy never shows to better advantage than when you thus wisely and gracefully subordinate that which is beautiful in itself to that which is beautiful relatively and practically."
 
 ===Chinese===
-希帕蒂娅几乎要说出『一个与我一样的女子』来：可新柏拉图主义（Neo-Platonic philosophy）教她明白些；她忙按住这脱口而出的话——这两般南北极的人之间，竟有什么共同的性别、共同的人性可言。
+
+希帕蒂娅几乎要说出「一个与我一样的女子」来：可新柏拉图主义（Neo-Platonic philosophy）教她明白些；她忙按住这脱口而出的话——这两般南北极的人之间，竟有什么共同的性别、共同的人性可言。
 
 「啊，」俄瑞斯忒斯接道，「那个不吉利的『贬』字！我这没心没肺的，竟用出这字来，忘了她便是再听一回那些『亲爱的马其顿人（Macedonians）』的喝彩——她多年来便是靠他们的口风过活的——在她自己眼里或在旁人眼里，也并不比一只孔雀开屏时更为之贬损。无边的虚荣与自命不凡，对身受之人而言，到底算不得什么难堪的激情。说到底，她是她那样的人，她如此，并非你的过错。噢，必得如此！实在必得如此！」
 
-可怜的希帕蒂娅！那饵太精巧，那下饵的人太狡黠；可她又羞于把那条哲学教条朗声说出口——那条教条倒在她心里闪过一缕安慰与顺天之光的，它提醒她：让下等天性任其在造化所指派的、唯有在其中方能尽其天性之律的那个方向自由地发展，作为这 manifold 整体宇宙中必不可少的变相，原也无害。于是她把这番会面草草收场——
+可怜的希帕蒂娅！那饵太精巧，那下饵的人太狡黠；可她又羞于把那条哲学教条朗声说出口——那条教条倒在她心里闪过一缕安慰与顺天之光的，它提醒她：让下等天性任其在造化所指派的、唯有在其中方能尽其天性之律的那个方向自由地发展，作为这森罗万象的整体宇宙中必不可少的变相，原也无害。于是她把这番会面草草收场——
 
 「那么，便由它去。……我如今告退，去写那颂歌。只是，我拒绝与那个——我连她的名字提一提都觉羞耻——有任何往来。颂歌写就我自送来给你，她那舞步，尽她所能地去凑便了。我断不随她的——不如说她的那点子意趣——摆布。」
 
@@ -10224,7 +10318,8 @@ Poor Hypatia! The bait was too delicate, the tempter too wily; and yet she was a
 He departed; and Hypatia, half dreading her own thoughts, sat down at once to labour at the ode. Certainly it was a magnificent subject. What etymologies, cosmogonies, allegories, myths, symbolisms, between all heaven and earth, might she not introduce—if she could but banish that figure of Pelagia dancing to it all, which would not be banished, but hovered, like a spectre, in the background of all her imaginations. She became quite angry, first with Pelagia, then with herself, for being weak enough to think of her. Was it not positive defilement of her mind to be haunted by the image of so defiled a being? She would purify her thoughts by prayer and meditation. But to whom of all the gods should she address herself? To her chosen favourite, Athene? She who had promised to be present at that spectacle? Oh, how weak she had been to yield! And yet she had been snared into it. Snared—there was no doubt of it—by the very man whom she had fancied that she could guide and mould to her own purposes. He had guided and moulded her now against her self-respect, her compassion, her innate sense of right. Already she was his tool. True, she had submitted to be so for a great purpose. But suppose she had to submit again hereafter—always henceforth? And what made the thought more poignant was, her knowledge that he was right; that he knew what to do, and how to do it. She could not help admiring him for his address, his quickness, his clear practical insight: and yet she despised, mistrusted, all but hated him. But what if his were the very qualities which were destined to succeed? What if her purer and loftier aims, her resolutions—now, alas! broken—never to act but on the deepest and holiest principles and by the most sacred means, were destined never to exert themselves in practice, except conjointly with miserable stratagems and cajoleries such as these? What if statecrafts and not philosophy and religion, were the appointed rulers of mankind? Hideous thought! And yet—she who had all her life tried to be self-dependent, originative, to face and crush the hostile mob of circumstance and custom, and do battle single-handed with Christianity and a fallen age—how was it that in her first important and critical opportunity of action she had been dumb, irresolute, passive, the victim, at last, of the very corruption which she was to exterminate? She did not know yet that those who have no other means for regenerating a corrupted time than dogmatic pedantries concerning the dead and unreturning past, must end, in practice, by borrowing insincerely, and using clumsily, the very weapons of that novel age which they deprecate, and "sewing new cloth into old garments," till the rent become patent and incurable. But in the meanwhile, such meditations as these drove from her mind for that day both Athene, and the ode, and philosophy, and all things but—Pelagia the wanton.
 
 ===Chinese===
-他去了；希帕蒂娅半怕自己的念头，便立即坐下动笔写那颂歌。这题材诚然是堂皇的。天上人间之间，有多少词源、宇宙开辟之说、寓言、神话、象征，她不能引入其中——只要她能驱走佩拉吉娅随之起舞的那个身影。可那身影驱之不去，只如鬼魅一般，在她一切想象的背景里徘徊。她先是恼了佩拉吉娅，继而恼起自己来，恼自己竟软弱到去想她。被一个这般污浊之物的形象所缠，岂不是把她心智都玷污了？她要以祈祷与默念来洁净她的心思。可众神之中，她该向哪一位祷告？向她所选的宠神雅典娜么？那位答应要去出席那场盛会的雅典娜？噢，她当初竟让步，何等懦弱！然而她原是被诱入彀的。被诱入彀的——这是无疑的——被的正是她自以为能引能塑、为己所用的那个男人。如今他倒引了她、塑了她，逆着她的自尊、她的怜悯、她那与生俱来的是非之心。她已是他的工具。是，她曾为着一桩大业而甘作工具。可假如日后她还得再屈从——永远地、从此地屈从下去呢？更教她痛的是：她明知他是对的；他懂得做什么、怎样做。她由不得不赞许他的机敏、他的迅捷、他那清晰务实的眼光：可她又鄙视他、疑他、几乎恨他。可假如他所具备的，正是注定要成功的那一类品质呢？假如她那更纯更高的志向，她那——唉，如今破了！——立志只依最深最圣的原则、只借最神圣的手段而行的决心，注定唯有与这种可悲的诡计与哄骗相捆绑，方能在实务中施展呢？假如注定要治人的，是权术，而不是哲学与宗教呢？可怖的念头！然而——她这一生向来力求自立、独创，要迎面击碎处境与习俗那一群敌手，要独力与基督教、与一个堕落的时代作战——怎的到了她头一个紧要关头，她竟哑了、犹豫了、被动了，竟终于作了她原要根除的那同一种腐化的牺牲？她尚不知：那些除了关于已死而不返的过去的武断迂论之外、别无重整腐败时世之法的人，在实务上必终于虚伪地借取、笨拙地使用他们所诟病的新时代之利器，『把新布缝在旧衣裳上』，直到那破绽再也遮掩不住、再也无法收拾。可眼下，这一类思绪把雅典娜、把颂歌、把哲学、把一切，都从她心里赶了出去，只剩下——那荡妇佩拉吉娅。
+
+他去了；希帕蒂娅半怕自己的念头，便立即坐下动笔写那颂歌。这题材诚然是堂皇的。天上人间之间，有多少词源、宇宙开辟之说、寓言、神话、象征，她不能引入其中——只要她能驱走佩拉吉娅随之起舞的那个身影。可那身影驱之不去，只如鬼魅一般，在她一切想象的背景里徘徊。她先是恼了佩拉吉娅，继而恼起自己来，恼自己竟软弱到去想她。被一个这般污浊之物的形象所缠，岂不是把她心智都玷污了？她要以祈祷与默念来洁净她的心思。可众神之中，她该向哪一位祷告？向她所选的宠神雅典娜么？那位答应要去出席那场盛会的雅典娜？噢，她当初竟让步，何等懦弱！然而她原是被诱入彀的。被诱入彀的——这是无疑的——被的正是她自以为能引能塑、为己所用的那个男人。如今他倒引了她、塑了她，逆着她的自尊、她的怜悯、她那与生俱来的是非之心。她已是他的工具。是，她曾为着一桩大业而甘作工具。可假如日后她还得再屈从——永远地、从此地屈从下去呢？更教她痛的是：她明知他是对的；他懂得做什么、怎样做。她由不得不赞许他的机敏、他的迅捷、他那清晰务实的眼光：可她又鄙视他、疑他、几乎恨他。可假如他所具备的，正是注定要成功的那一类品质呢？假如她那更纯更高的志向，她那——唉，如今破了！——立志只依最深最圣的原则、只借最神圣的手段而行的决心，注定唯有与这种可悲的诡计与哄骗相捆绑，方能在实务中施展呢？假如注定要治人的，是权术，而不是哲学与宗教呢？可怖的念头！然而——她这一生向来力求自立、独创，要迎面击碎处境与习俗那一群敌手，要独力与基督教、与一个堕落的时代作战——怎的到了她头一个紧要关头，她竟哑了、犹豫了、被动了，竟终于作了她原要根除的那同一种腐化的牺牲？她尚不知：那些除了关于已死而不返的过去的武断迂论之外、别无重整腐败时世之法的人，在实务上必终于虚伪地借取、笨拙地使用他们所诟病的新时代之利器，「把新布缝在旧衣裳上」，直到那破绽再也遮掩不住、再也无法收拾。可眼下，这一类思绪把雅典娜、把颂歌、把哲学、把一切，都从她心里赶了出去，只剩下——那荡妇佩拉吉娅。
 
 ===Original===
 In the meanwhile, Alexandrian politics flowed onward in their usual pure and quiet course. The public buildings were placarded with the news of Heraclian's victory; and groups of loungers expressed, loudly enough, their utter indifference as to who might rule at Rome—or even at Byzantium. Let Heraclian or Honorius be emperor, the capitals must be fed; and while the Alexandrian wheat-trade was uninjured, what matter who received the tribute? Certainly, as some friends of Orestes found means to suggest, it might not be a bad thing for Egypt, if she could keep the tribute in her own treasury, instead of sending it to Rome without any adequate return, save the presence of an expensive army.… Alexandria had been once the metropolis of an independent empire.… Why not again? Then came enormous largesses of corn, proving, more satisfactorily to the mob than to the shipowners, that Egyptian wheat was better employed at home than abroad. Nay, there were even rumours of a general amnesty for all prisoners; and as, of course, every evildoer had a kind of friend, who considered him an injured martyr, all parties were well content, on their own accounts at least, with such a move.
@@ -10250,7 +10345,8 @@ Under the very palace windows, from which Orestes found it expedient to retire f
 Here was a storm! To order a cohort to enter the church and bring away the body was easy enough: to make them do it, in the face of certain death, not so easy. Besides, it was too early yet for so desperate a move as would be involved in the violation of a church.… So Orestes added this fresh item to the long column of accounts which he intended to settle with the patriarch; cursed for half an hour in the name of all divinities, saints, and martyrs, Christian and Pagan; and wrote off a lamentable history of his wrongs and sufferings to the very Byzantine court against which he was about to rebel, in the comfortable assurance that Cyril had sent, by the same post, a counter-statement, contradicting it in every particular.… Never mind.… In case he failed in rebelling, it was as well to be able to prove his allegiance up to the latest possible date; and the more completely the two statements contradicted each other, the longer it would take to sift the truth out of them; and thus so much time was gained, and so much the more chance, meantime, of a new leaf being turned over in that Sibylline oracle of politicians—the Chapter of Accidents. And for the time being, he would make a pathetic appeal to respectability and moderation in general, of which Alexandria, wherein some hundred thousand tradesmen and merchants had property to lose, possessed a goodly share.
 
 ===Chinese===
-这才真是一场风暴！下令一队兵丁进教堂把尸首抬走，原也不难：可在必死无疑之前叫他们当真动手，便不那么容易。再者，亵渎教堂这样孤注一掷的举动，眼下还嫌太早。……于是俄瑞斯忒斯把这一笔新账加进他打算要与这位宗主教了结的那一长串账目里；以一切神祇、圣徒、殉道者之名——基督徒也好、异教徒也好——咒骂了半个时辰；又匆匆写了一封自己如何蒙冤受苦的可悲陈情，寄给他正要反叛的那座拜占庭朝廷——他颇可安心，因为区利罗必也由同一班邮递送上一份相反的说辞，处处与他针锋相对。……不要紧。……万一反叛不成，能证明自己效忠至最迟之一日也好；两份说辞越是互相矛盾，要从中筛出真情便越费时；如此，便又争得了时日，也多了几分指望，等着政客们那部西比尔神谕（Sibylline oracle）——『意外之卷』——翻出新的一页。至于眼下，他要向体面与中庸之道作一番动情的呼吁，这两样东西，亚历山大城——城里有十万商贾掌柜，身家有可失之处——倒也颇有几分。
+
+这才真是一场风暴！下令一队兵丁进教堂把尸首抬走，原也不难：可在必死无疑之前叫他们当真动手，便不那么容易。再者，亵渎教堂这样孤注一掷的举动，眼下还嫌太早。……于是俄瑞斯忒斯把这一笔新账加进他打算要与这位宗主教了结的那一长串账目里；以一切神祇、圣徒、殉道者之名——基督徒也好、异教徒也好——咒骂了半个时辰；又匆匆写了一封自己如何蒙冤受苦的可悲陈情，寄给他正要反叛的那座拜占庭朝廷——他颇可安心，因为区利罗必也由同一班邮递送上一份相反的说辞，处处与他针锋相对。……不要紧。……万一反叛不成，能证明自己效忠至最迟之一日也好；两份说辞越是互相矛盾，要从中筛出真情便越费时；如此，便又争得了时日，也多了几分指望，等着政客们那部西比尔神谕（Sibylline oracle）——「意外之卷」——翻出新的一页。至于眼下，他要向体面与中庸之道作一番动情的呼吁，这两样东西，亚历山大城——城里有十万商贾掌柜，身家有可失之处——倒也颇有几分。
 
 ===Original===
 Respectability responded promptly to the appeal; and loyal addresses and deputations of condolence flowed in from every quarter, expressing the extreme sorrow with which the citizens had beheld the late disturbances of civil order, and the contempt which had been so unfortunately evinced for the constituted authorities: but taking, nevertheless, the liberty to remark, that while the extreme danger to property which might ensue from the further exasperation of certain classes, prevented their taking those active steps on the side of tranquillity to which their feelings inclined them, the known piety and wisdom of their esteemed patriarch made it presumptuous in them to offer any opinion on his present conduct, beyond the expression of their firm belief that he had been unfortunately misinformed as to those sentiments of affection and respect which his excellency the Prefect was well known to entertain towards him. They ventured, therefore, to express a humble hope that, by some mutual compromise, to define which would be an unwarrantable intrusion on their part, a happy reconciliation would be effected, and the stability of law, property, and the Catholic Faith ensured. All which Orestes heard with blandest smiles, while his heart was black with curses; and Cyril answered by a very violent though a very true and practical harangue on the text, "How hardly shall they that have riches enter into the kingdom of heaven."
@@ -10258,7 +10354,8 @@ Respectability responded promptly to the appeal; and loyal addresses and deputat
 So respectability and moderation met with their usual hapless fate, and, soundly cursed by both parties, in the vain attempt to please both, wisely left the upper powers to settle their own affairs, and went home to their desks and counters, and did a very brisk business all that week on the strength of the approaching festival. One hapless innkeeper only tried to carry out in practice the principles which the deputation from his guild had so eloquently advocated; and being convicted of giving away bread in the morning to the Nitrian monks, and wine in the evening to the Prefect's guards, had his tavern gutted, and his head broken by a joint plebiscitum of both the parties whom he had conciliated, who afterwards fought a little together, and then, luckily for the general peace, mutually ran away from each other.
 
 ===Chinese===
-体面之道应声而动；自四面八方涌来了忠顺的表文与慰问的代表团，陈说市民们目睹近日扰乱治安之举所感到的极度痛心，以及对既定当局所不幸表露的轻蔑之意：然而仍冒昧进言——由于某些阶层若再受激怒，恐将危及身家产业，他们不便倾其感情、主动出面维护安宁；而他们所敬重的宗主教既以虔敬睿智见称，他们也不敢妄议其目下行事，只能笃信一点：宗主教大人对总督阁下一向怀有的敬爱之意，不幸被谎报所误。于是他们冒昧抱一线希望：双方各让一步——至于如何让法，由他们来界定便是越分的擅入了——则一场圆满的和解可成，法律、产业与大公信仰（Catholic Faith）之稳定亦可保。这一切，俄瑞斯忒斯满面春风地听着，心里却黑压压满是咒诅；而区利罗的回答，则是就『有钱财的人进神的国，是何等的难哪』这一句经文，发了一篇虽激烈、却极真切、极务实的讲论。
+
+体面之道应声而动；自四面八方涌来了忠顺的表文与慰问的代表团，陈说市民们目睹近日扰乱治安之举所感到的极度痛心，以及对既定当局所不幸表露的轻蔑之意：然而仍冒昧进言——由于某些阶层若再受激怒，恐将危及身家产业，他们不便倾其感情、主动出面维护安宁；而他们所敬重的宗主教既以虔敬睿智见称，他们也不敢妄议其目下行事，只能笃信一点：宗主教大人对总督阁下一向怀有的敬爱之意，不幸被谎报所误。于是他们冒昧抱一线希望：双方各让一步——至于如何让法，由他们来界定便是越分的擅入了——则一场圆满的和解可成，法律、产业与大公信仰（Catholic Faith）之稳定亦可保。这一切，俄瑞斯忒斯满面春风地听着，心里却黑压压满是咒诅；而区利罗的回答，则是就「有钱财的人进神的国，是何等的难哪」这一句经文，发了一篇虽激烈、却极真切、极务实的讲论。
 
 于是体面之道与中庸之道便得了它们素来的不幸下场——被双方齐声痛骂，徒然地想两面讨好，便明智地撇开上面那些大人物自去料理自家的事，各自回家、回到账房柜台上去，借着将近的节庆，那一周倒把生意做得十分红火。只有一个倒霉的客栈主人，当真想把他那一行代表团所雄辩鼓吹的原则付诸实行；他被拿住：早上白送面包给尼特拉的修士，晚上又白送酒给总督的卫兵；结果他那小店被砸了个精光，脑袋也开了瓢——这是他所讨好的两方一致表决作出的处置，随后两方彼此又小打了一场，幸而为全局的太平起见，彼此都拔腿逃散了。
 
@@ -10270,11 +10367,12 @@ In vain did the good Arsenius represent to him not only the scandal but the unri
 And poor Arsenius submitted with a sigh, as he saw Cyril making a fresh step in that alluring path of evildoing that good might come, which led him in after years into many a fearful sin, and left his name disgraced, perhaps forever, in the judgment of generations, who know as little of the pandemonium against which he fought, as they do of the intense belief which sustained him in his warfare; and who have therefore neither understanding nor pardon for the occasional outrages and errors of a man no worse, even if no better, than themselves.
 
 ===Chinese===
-与此同时，区利罗虽在做一桩蠢事，做得倒也算得法。俄瑞斯忒斯尽可咒骂，体面之道尽可哀叹，那些夜夜震动凯撒里乌姆巍峨拱廊的讲道，他们却答不上来。区利罗是对的，也知道自己是对的。俄瑞斯忒斯是个恶棍，为神所恶，也为神之敌所恶。中产者是些不冷不热、贪财怕事的懦夫：整个政府之体制乃是一场骗局、一桩不义；万人之心皆狂呼：『主啊，这要到几时呢？』这位暴烈的主教只消引了又引、从新旧约每一卷中搬出经文来，便能将众人的常情与正念——以及他们的偏执与凶悍——尽数为己所用。
 
-善良的阿尔塞尼乌斯（Arsenius）向他进言，说这一番新封圣既是大丑闻，又是不义。却是徒然。『我总得有柴薪，我的好神父，』他答道，『好叫那热心之火不灭。我既要对赫拉克利安的兵败缄口不言，便总得给他们另下一味刺激，待到他们得知那兵败之时，正好叫他们预备好了去循此而动。他们恨俄瑞斯忒斯，他难道不该恨？便算他在此一桩上不似他们所想的那般错尽错绝，他岂不另有过千般的罪，更该招他们痛恨？无论如何，他总得宣告帝国——这原是你自家说的——不然我们便没有把柄可抓。他若知我们已晓得实情，便断不敢宣告了。而我们既要留着实情作底牌，便总得先有别的什么暂且拿来作替身。」
+与此同时，区利罗虽在做一桩蠢事，做得倒也算得法。俄瑞斯忒斯尽可咒骂，体面之道尽可哀叹，那些夜夜震动凯撒里乌姆巍峨拱廊的讲道，他们却答不上来。区利罗是对的，也知道自己是对的。俄瑞斯忒斯是个恶棍，为神所恶，也为神之敌所恶。中产者是些不冷不热、贪财怕事的懦夫：整个政府之体制乃是一场骗局、一桩不义；万人之心皆狂呼：「主啊，这要到几时呢？」这位暴烈的主教只消引了又引、从新旧约每一卷中搬出经文来，便能将众人的常情与正念——以及他们的偏执与凶悍——尽数为己所用。
 
-可怜的阿尔塞尼乌斯叹息一声，依了他——他眼见区利罗在那条『为求善而作恶』的诱人歧路上又迈出新的一步，这条歧路日后引他犯下许多可怕的罪，使他的名字在后世的判断里蒙羞——也许是永蒙羞；那些后世之人对与他交锋的那座群魔之窟（pandemonium）所知之少，一如他们对那支撑他作战的炽烈信仰所知之少；故此，他们对于这一个并不比他们更坏——哪怕也不比他们更好——之人偶有的暴行与过失，既无了解，也无宽恕。
+善良的阿尔塞尼乌斯（Arsenius）向他进言，说这一番新封圣既是大丑闻，又是不义。却是徒然。「我总得有柴薪，我的好神父，」他答道，「好叫那热心之火不灭。我既要对赫拉克利安的兵败缄口不言，便总得给他们另下一味刺激，待到他们得知那兵败之时，正好叫他们预备好了去循此而动。他们恨俄瑞斯忒斯，他难道不该恨？便算他在此一桩上不似他们所想的那般错尽错绝，他岂不另有过千般的罪，更该招他们痛恨？无论如何，他总得宣告帝国——这原是你自家说的——不然我们便没有把柄可抓。他若知我们已晓得实情，便断不敢宣告了。而我们既要留着实情作底牌，便总得先有别的什么暂且拿来作替身。」
+
+可怜的阿尔塞尼乌斯叹息一声，依了他——他眼见区利罗在那条「为求善而作恶」的诱人歧路上又迈出新的一步，这条歧路日后引他犯下许多可怕的罪，使他的名字在后世的判断里蒙羞——也许是永蒙羞；那些后世之人对与他交锋的那座群魔之窟（pandemonium）所知之少，一如他们对那支撑他作战的炽烈信仰所知之少；故此，他们对于这一个并不比他们更坏——哪怕也不比他们更好——之人偶有的暴行与过失，既无了解，也无宽恕。
 
 ## XXI / XXI
 
@@ -10324,7 +10422,8 @@ Synesius rose, with a gesture of surprise, and hurried towards the door. "No, as
 And the good bishop, calling his servant, set to work to show his guest such hospitality as the invaders had left in his power.
 
 ===Chinese===
-「瘟疫。——我们呼吸着染了尸臭的空气，头顶着被食腐鸟遮暗的天空，还能指望什么别的下场呢？可这些我都能忍，只要我还能做事，还能出力。然而却坐在这里，被囚在这几座可憎的塔楼之间已足数月；夜复一夜地看着天空被燃烧的农庄映得通红；日复一日地耳中灌满垂死者和俘虏的惨叫——因为他们如今已开始把每一个男性，连吃奶的婴孩也算在内，一律杀光——而我自己却全然被捆住手脚，无能为力，像个瘫痪的白痴一样坐在这里等死！我恨不得冲出去，握剑在手，战死沙场：可我是他们最后的、唯一的指望。那些总督对我们的哀求不闻不问。我已用我 misery 未曾扼杀殆尽的那一点口才，向根纳丢（Gennadius）和英诺森（Innocent）上书，却终是徒劳。这片土地上已毫无决断、毫无同心可言。士兵们零散地分驻在各个小戍所里，专一地保护着军官们的私产。奥苏里亚人（Ausurians）把他们各个击破，又用缴获的武器装备起来，竟已开始围攻设防的城镇；如今我们别无他法，只能祷告，求上苍让我们像尤利西斯（Ulysses）一样，被放到最后一个吞食。我在做什么？我竟自私地倾吐着自己的悲痛，却不去听听你的。」
+
+「瘟疫。——我们呼吸着染了尸臭的空气，头顶着被食腐鸟遮暗的天空，还能指望什么别的下场呢？可这些我都能忍，只要我还能做事，还能出力。然而却坐在这里，被囚在这几座可憎的塔楼之间已足数月；夜复一夜地看着天空被燃烧的农庄映得通红；日复一日地耳中灌满垂死者和俘虏的惨叫——因为他们如今已开始把每一个男性，连吃奶的婴孩也算在内，一律杀光——而我自己却全然被捆住手脚，无能为力，像个瘫痪的白痴一样坐在这里等死！我恨不得冲出去，握剑在手，战死沙场：可我是他们最后的、唯一的指望。那些总督对我们的哀求不闻不问。我已用我苦难未曾扼杀殆尽的那一点口才，向根纳丢（Gennadius）和英诺森（Innocent）上书，却终是徒劳。这片土地上已毫无决断、毫无同心可言。士兵们零散地分驻在各个小戍所里，专一地保护着军官们的私产。奥苏里亚人（Ausurians）把他们各个击破，又用缴获的武器装备起来，竟已开始围攻设防的城镇；如今我们别无他法，只能祷告，求上苍让我们像尤利西斯（Ulysses）一样，被放到最后一个吞食。我在做什么？我竟自私地倾吐着自己的悲痛，却不去听听你的。」
 
 「哪里，朋友，你说的是你国家的苦难，不是你一人的。至于我，我没有什么悲痛——只有一种绝望：这绝望既无药可救，尽可慢等。可你——哦，你万万不能留在此地。何不逃到亚历山大城去？」
 
@@ -10362,7 +10461,8 @@ Not that his confession was extracted without much trouble to the good old man, 
 Raphael smiled.
 
 ===Chinese===
-拉斐尔在他那六神无主的窘境中，几乎是凭着本能径直来找叙内西乌斯，可见他平日的识人眼光并未弃他而去。从叙内西乌斯所留下的那些动人的私人书信来看，这位昔兰尼加的主教正是那样一种多才多艺、性情浮躁、坐立不安的人物：他们之尝味悲欢，虽不深刻、不持久，却来得浓烈而奔放。他活着——正如拉斐尔对俄瑞斯忒斯所说——便活在一阵善行的旋风之中，只因爱做事而插手、而操劳；一旦无事可做（这在他直到近来都还是少有的事），便为往日的兴奋付出代价，陷入一阵阵的忧郁。他的文风雄辩而辞藻华丽，也不无几分自命不凡；然而骨子里却洋溢着古道热肠、辛辣的风趣，以及身心两方面的不屈之勇；他的实际才干极为清明，思辨才干却极为浑浊——自然，他也和世人一样，特别以自己最弱的一面对为傲，口口声声说自己最爱哲学冥想；而毁谤他的人则不无道理地暗示：他在行军打仗和驯狗方面，可比在那不可见世界的奥秘上要精明得多了。
+
+拉斐尔在他那六神无主的窘境中，几乎是凭着本能径直来找叙内西乌斯，可见他平日的识人眼光并未弃他而去。从叙内西乌斯所留下的那些动人的私人书信来看，这位昔兰尼加的主教正是那样一种多才多艺、性情浮躁、坐立不安的人物：他们之尝味悲欢，虽不深刻、不持久，却来得浓烈而奔放。他活着——正如拉斐尔对俄瑞斯忒斯所说——便活在一阵善行的旋风之中，只因爱做事而插手、而操劳；一旦无事可做（这在他直到近来都还是少有的事），便为往日的兴奋付出代价，陷入一阵阵的忧郁。他的文风雄辩而辞藻华丽，也不无几分自命不凡；然而骨子里却洋溢着古道热肠、辛辣的风趣，以及身心两方面的不屈之勇；他的实际才干极为清明，思辨才干却极为浑浊——自然，他也和世人一样，特别以自己最弱的一面为傲，口口声声说自己最爱哲学冥想；而毁谤他的人则不无道理地暗示：他在行军打仗和驯狗方面，可比在那不可见世界的奥秘上要精明得多了。
 
 拉斐尔投奔到他这里来，自己也几乎说不出所以然来；当然不是为求哲学的慰藉；也许是因为——拉斐尔常说——叙内西乌斯是他所听过由衷大笑的唯一一个基督徒；也许是因为他心中还怀着一种自己也未曾承认的任性念头：盼着在叙内西乌斯的宅子里，正好遇见他刚刚逃离的那些人。他自己，正如晚饭后向主人所承认的，正像一只飞蛾，绕着维多利亚那崭新而奇异的光辉扑翅盘旋；而他此番来到此地，便是图个再烫焦一次翅膀的机会。
 
@@ -10376,7 +10476,7 @@ Raphael smiled.
 
 「为这个，值得冒着一路上随时丧命的危险，走上一周的路么？」
 
-「说到丧命的危险，对于一个视死如归的人，原算不得什么。至于一周的路程，我在路上有一夜做了一个梦，那梦叫我怀疑：我拿些仅仅关乎我这样可怜的、要婚嫁嫁娶的凡人的念头或问题，来搅扰一位基督徒主教，到底是不是明智。」
+「说到丧命的危险，对于一个视死如归的人，原算不得什么。至于一周的路程，我在路上有一夜做了一个梦，那梦叫我怀疑：我拿些仅仅关乎我这样可怜的、要嫁娶的凡人的念头或问题，来搅扰一位基督徒主教，到底是不是明智。」
 
 「朋友，你忘了你是在跟谁说话——一个也曾婚娶、也曾相爱——也曾失去的人。」
 
@@ -10406,11 +10506,12 @@ Synesius remained a while in deep thought, and at last—"And yet you came to me
 "I did, because you have loved and married; because you have stood out manfully against this strange modern insanity, and refused to give up, when you were made a bishop, the wife whom God had given you. You, I thought, could solve the riddle for me, if any man could."
 
 ===Chinese===
-「那么好吧。……就算我做了这样一个梦。一个哲学家、一个学园派、一个什么都不信、什么人都不信的人，在贝勒尼切（Berenice）遇见了犹太的几位拉比，听他们诵读并讲解所罗门（Solomon）的某一卷书——《雅歌》（Song of Songs）。你是个有学问的人，该知道他们会把它扭成怎样一堆无聊的寓意：新娘的眼睛，要代表满腹智慧的文士，如同希实本（Heshbon）的水池满蓄着水；她那如棕榈树般挺拔的身量，要代表祝福百姓时张开双手的祭司；那应在她头下的左手，要代表这些老学究们戴在左腕上的经文匣（Tephilim）；那应怀抱她的右手，要代表他们钉在门框右侧、用以驱邪的 mezuzah（Mezuzah）；如此等等，不一而足。」
+
+「那么好吧。……就算我做了这样一个梦。一个哲学家、一个学园派、一个什么都不信、什么人都不信的人，在贝勒尼切（Berenice）遇见了犹太的几位拉比，听他们诵读并讲解所罗门（Solomon）的某一卷书——《雅歌》（Song of Songs）。你是个有学问的人，该知道他们会把它扭成怎样一堆无聊的寓意：新娘的眼睛，要代表满腹智慧的文士，如同希实本（Heshbon）的水池满蓄着水；她那如棕榈树般挺拔的身量，要代表祝福百姓时张开双手的祭司；那应在她头下的左手，要代表这些老学究们戴在左腕上的经文匣（Tephilim）；那应怀抱她的右手，要代表他们钉在门框右侧、用以驱邪的门框经文匣（mezuzah）；如此等等，不一而足。」
 
 「这类荒唐的卡巴拉（Cabbala）把戏，我倒确实听见过。」
 
-「你听见过？那么再假设我接着梦见：这同一个学园派、这同一个不信者——他自己又是个希伯来人中的希伯来人——竟一把从拉比们手中夺过那卷经书，对他们说，他们这帮人简直是蠢货一伙：还没弄明白这本书究竟是什么意思，就想标榜它可能是什么意思；而要弄明白它究竟是什么意思，唯有诚实地去看那些明白如话的字句，看所罗门用它们到底要说什么。然后再假设，这同一个叛教的犹太人、这个撒但会堂的一份子，在他那属乎肉体、无法无天的胡思乱想里，竟以魔鬼般的口才大发宏论，对他们说：在有心人看来，这本书所昭示的，正是伟大的所罗门王——他有六十王后、八十妃嫔、无数童女——如何在他那唯一之、无玷之爱里，忘却了他整座后宫、整副奢豪；如何当他开了眼，看见上帝原是为一男造一女、为一女造一男，正如伊甸园（Eden）中之初，他的全心与全念便随之洁净、温柔、纯一；鸟之歌、葡萄之香、带着香料的南风，以及黎巴嫩（Lebanon）幽谷间一切淳朴的乡间之乐——他与自家的葡萄园丁和奴仆共享的这些——在他眼中竟比他所有的宫殿和矫饰的排场都要珍贵；这人便感到，他有生以来头一遭，与上帝的宇宙和谐了，与四时运行的奥秘和谐了；在他身内，一如在他身外，冬天过去了，雨水止息过去了；地上百花开放，斑鸠的声音在这境内也听见了。……再假设我在梦中看见：那些拉比听见这等大逆不道之言，便齐心地捂住耳朵，扑向那比列之子（son of Belial），把他赶了出去，因为他竟以属肉体的解说亵渎了他们的圣典。再假设——我只是说假设——我又在梦中看见，那可怜的人在心里说：『我要到基督徒那里去；他们承认这本书也是圣典；他们说他们的上帝曾教训他们：「起初上帝造人，是造男造女。」也许他们会告诉我，这卷《雅歌》——在我看来正是如此——岂不是昭示了由兽性的多妻制上行到他们所郑重命令的一夫一妻制之路？他们岂不会赞同我：正因为这歌所宣讲的乃是此事，它才有资格在圣卷中占一席之地？』你身为基督徒主教，当知道这样的人会得到怎样的回答。……你沉默了？那么我便告诉你，他在我梦里似乎得到了怎样的回答。『你这亵渎而属肉体的人哪，竟把《圣经》曲解为你那放纵的遮羞布，仿佛它讲的是人卑污肉欲的情爱，你当知道，这卷书要从灵意上解作灵魂与其创造者的婚配；而天主教会的圣洁童贞与独身生活之荣美，最有力之论据，正是从这卷书里得来的。』」
+「你听见过？那么再假设我接着梦见：这同一个学园派、这同一个不信者——他自己又是个希伯来人中的希伯来人——竟一把从拉比们手中夺过那卷经书，对他们说，他们这帮人简直是蠢货一伙：还没弄明白这本书究竟是什么意思，就想标榜它可能是什么意思；而要弄明白它究竟是什么意思，唯有诚实地去看那些明白如话的字句，看所罗门用它们到底要说什么。然后再假设，这同一个叛教的犹太人、这个撒但会堂的一份子，在他那属乎肉体、无法无天的胡思乱想里，竟以魔鬼般的口才大发宏论，对他们说：在有心人看来，这本书所昭示的，正是伟大的所罗门王——他有六十王后、八十妃嫔、无数童女——如何在他那唯一之、无玷之爱里，忘却了他整座后宫、整副奢豪；如何当他开了眼，看见上帝原是为一男造一女、为一女造一男，正如伊甸园（Eden）中之初，他的全心与全念便随之洁净、温柔、纯一；鸟之歌、葡萄之香、带着香料的南风，以及黎巴嫩（Lebanon）幽谷间一切淳朴的乡间之乐——他与自家的葡萄园丁和奴仆共享的这些——在他眼中竟比他所有的宫殿和矫饰的排场都要珍贵；这人便感到，他有生以来头一遭，与上帝的宇宙和谐了，与四时运行的奥秘和谐了；在他身内，一如在他身外，冬天过去了，雨水止息过去了；地上百花开放，斑鸠的声音在这境内也听见了。……再假设我在梦中看见：那些拉比听见这等大逆不道之言，便齐心地捂住耳朵，扑向那比列之子（son of Belial），把他赶了出去，因为他竟以属肉体的解说亵渎了他们的圣典。再假设——我只是说假设——我又在梦中看见，那可怜的人在心里说：『我要到基督徒那里去；他们承认这本书也是圣典；他们说他们的上帝曾教训他们：「起初上帝造人，是造男造女。」也许他们会告诉我，这卷《雅歌》——在我看来正是如此——岂不是昭示了由兽性的多妻制上行到他们所郑重命令的一夫一妻制之路？他们岂不会赞同我：正因为这歌所宣讲的乃是此事，它才有资格在圣卷中占一席之地？』你身为基督徒主教，当知道这样的人会得到怎样的回答。……你沉默了？那么我便告诉你，他在我梦里似乎得到了怎样的回答。『你这亵渎而属肉体的人哪，竟把《圣经》曲解为你那放纵的遮羞布，仿佛它讲的是人卑污肉欲的情爱，你当知道，这卷书要从灵意上解作灵魂与其创造者的婚配；而大公教会的圣洁童贞与独身生活之荣美，最有力之论据，正是从这卷书里得来的。』」
 
 叙内西乌斯仍是沉默。
 
@@ -10643,6 +10744,7 @@ And with a dexterous sweep of his long whip, the worthy bishop entangled the jer
 And stopping short, Synesius began pricking slowly up the hillside.
 
 ===Chinese===
+
 「这里，」叙内西乌斯叫道，「便是我们的猎场了。现在来享受一个钟头的忘却，享受这项高贵技艺的乐趣吧。老荷马（Homer）当年把那些使英雄增光、使人显赫的消遣一一列举，偏偏忘了把狩猎算进去，却又用一模一样的话来赞美广场——他到底在想什么呢？」
 
 「广场？」拉斐尔说，「我只见它把人一个个都造就成无赖。」
@@ -10661,7 +10763,7 @@ And stopping short, Synesius began pricking slowly up the hillside.
 
 「不是，朋友；也不是怀疑她的美貌、她的智慧；我只是怀疑她使我成为更好的人的力量。你一定要说，这是自私的标准。就算如此罢。……你那匹马多神骏！」
 
-「它曾经——它曾经神骏过；可如今已磨耗殆尽了，正如它的主人、主人的运势一样。……
+「它曾经——它曾经神骏过；可如今已磨耗殆尽了，正如它的主人、主人的运势一样。……」
 
 「至于你赏脸让我骑的这匹小驹，那自然不同了。」
 
@@ -10673,7 +10775,7 @@ And stopping short, Synesius began pricking slowly up the hillside.
 
 「杂交得不错；不过它身上还是带了一点你那些阿非利加马的牛头和灵缇的胯。」
 
-「这样更好，朋友。在这崎岖的丘陵地带，我要的是骨气——骨气与耐力。你那些娇贵的倪萨骏马，在埃及那片平沙上跑上几分钟倒也罢了：可是在这里，你需要的是一匹能在崎岖坦荡之间日行四十英里、夜里还能感恩地以蓟草为食的马。啊哈，可怜的小家伙！」——一只跳鼠（jerboa）从他是脚下一丛灌木里蹦出来——「我看这些苦日子里，你只好委屈一下，进我们的汤锅了。」
+「这样更好，朋友。在这崎岖的丘陵地带，我要的是骨气——骨气与耐力。你那些娇贵的倪萨骏马，在埃及那片平沙上跑上几分钟倒也罢了：可是在这里，你需要的是一匹能在崎岖坦荡之间日行四十英里、夜里还能感恩地以蓟草为食的马。啊哈，可怜的小家伙！」——一只跳鼠（jerboa）从他脚下一丛灌木里蹦出来——「我看这些苦日子里，你只好委屈一下，进我们的汤锅了。」
 
 这位可敬的主教手起鞭扬，灵巧地把那跳鼠的长腿一缠，甩到自己的鞍桥上，交给了马夫和猎袋。
 
@@ -10771,7 +10873,8 @@ No one could see. Fighting they certainly were: but their victims were beyond th
 And chuckling at the prospect of action, the gallant bishop wheeled his little troop and in five minutes more dashed out of the copse with a shout and a flight of arrows, and rushed into the thickest of the fight.
 
 ===Chinese===
-「退后！」他终于低声道，「悄悄地，不出声。像我这样伏在马脖子上，否则那帮长脖子坏蛋会看见你们。它们准在山垭口那边，离我们不远。那一片好草坡我是老相识了。从那座小山底下绕过去，否则它们会闻到我们的气味，那就只好眼睁睁跟它们拜拜了！」
+
+「退后！」他终于低声道，「悄悄地，不出声。像我这样伏在马脖子上，否则那帮长脖子坏蛋会看见你们。它们准在山垭口那边，离我们不远。那一片好草坡我是老相识了。从那座小山底下绕过去，否则它们会闻到我们的气味，那就只好眼睁睁与它们作别了！」
 
 叙内西乌斯和他的马夫各自用一手一脚攀住马脖子，小跑着前进；拉斐尔想学着他们的样子，却怎么也学不来。
 
@@ -10843,8 +10946,6 @@ And chuckling at the prospect of action, the gallant bishop wheeled his little t
 
 这位英武的主教想到即将交手，便笑出声来，带着他这一小队人马一个回旋；不出五分钟，便呐喊着、箭如雨下，从矮林里冲杀出来，直扑战团最稠密之处。
 
----
-
 ===Original===
 One cavalry skirmish must be very like another. A crash of horses, a flashing of sword-blades, five minutes of blind confusion, and then those who have not been knocked out of their saddles by their neighbours' knees, and have not cut off their own horses' heads instead of their enemies', find themselves, they know not how, either running away or being run away from—not one blow in ten having taken effect on either side. And even so Raphael, having made vain attempts to cut down several Moors, found himself standing on his head in an altogether undignified posture, among innumerable horses' legs, in all possible frantic motions. To avoid one was to get in the way of another; so he philosophically sat still, speculating on the sensation of having his brains kicked out, till the cloud of legs vanished, and he found himself kneeling abjectly opposite the nose of a mule, on whose back sat, utterly unmoved, a tall and reverend man, in episcopal costume. The stranger, instead of bursting out laughing, as Raphael did, solemnly lifted his hand, and gave him his blessing. The Jew sprang to his feet, heedless of all such courtesies, and, looking round, saw the Ausurians galloping off up the hill in scattered groups, and Synesius standing close by him, wiping a bloody sword.
 
@@ -10907,6 +11008,7 @@ Raphael was in his secret heart not sorry to find that his old friends bore him 
 The blunt soldier little guessed the meaning of his own words. But Raphael, as he heard, felt a pang shoot through his heart, too keen for him to discern whether it sprang from joy or from despair.
 
 ===Chinese===
+
 奥古斯丁！拉斐尔定睛打量此人——一个高个子、五官清秀的人物，额头高而窄，和他的两颊一样，布满了重重疑虑与忧患刻下的深沟。他薄而紧抿的双唇、他那清明沉静的眼睛，透出一种温和却不可屈挠的决断；然而他那伟岸面容上的平静，却是一座疲惫不堪的火山的平静——须经几个世纪，那地震撕裂的裂罅才能被和煦的土壤填平，那火山灰的斜坡才能再度披上碧草鲜花的明媚之色。不过，这犹太人的心思很快就被马约里库斯父子真挚的拥抱引到另一条路上去了。
 
 「我们又逮住你了，你这个开小差的！」年轻的护民官（Tribune）说，「你瞧，到头来你还是没能逃出我们的手心。」
@@ -10919,7 +11021,7 @@ The blunt soldier little guessed the meaning of his own words. But Raphael, as h
 
 「一点都不违背情理，我的朋友。我们在贝勒尼切（Berenice）见到了奥古斯丁，他正要动身来找叙内西乌斯：我们——应当说我们当中有一个人——断定你必和他在一起；于是我们决定充任奥古斯丁的护卫，因为那些怯懦的守军没有一个敢走出城门。」
 
-『我们当中有一个人，』拉斐尔心想——『是哪一个人呢？』他克服了自尊，尽量装得漫不经心地问起维多利亚。
+「我们当中有一个人，」拉斐尔心想——「是哪一个人呢？」他克服了自尊，尽量装得漫不经心地问起维多利亚。
 
 「她就在那乘步辇里，可怜的孩子！」她父亲神色凝重地说。
 
@@ -11059,9 +11161,10 @@ No. … Gradually, as Augustine's hints became more practical and orated, Raphae
 "What wonder?" said Raphael to himself, "what wonder, after all? He has been speaking to these wild beasts as to sages and saints; he has been telling them that God is as much with them as with prophets and psalmists. … I wonder if Hypatia, with all her beauty, could have touched their hearts as he has done?"
 
 ===Chinese===
+
 尽管他的嗓音、仪态、措辞都精美绝伦，每一句都锋利洗练如箴言，他的开场却似乎颇为乏力。他在那诗篇的题注上花了好几分钟——把它寓言化——叫它表示一种作者心中从未有过的意思，而且——拉斐尔再清楚不过——永也不可能有的意思，因为他的解法所依据的，根本是一处误译。他在拉丁文译本上玩弄文字游戏——从拉丁词源去推求希伯来词的含义。……待他讲到诗篇的本身，大卫（David）那素朴的常识似乎都在神秘主义里蒸发净尽了。最荒诞不经、牵强附会的比方，取材于最寻常之物，与神秘的通神教义交替出现。他那赫赫有名的学问哪里去了？他所自称的对古希伯来经典的那份敬意哪里去了？他对待大卫，与希帕蒂娅昔日之对待荷马一样糟——甚至比老斐洛（Philo）还过分：在古时族长的家庭生活里，在摩西（Moses）和约书亚（Joshua）的丰功伟业里，斐洛除了找出一些属灵的寓言，用以餍足那位闭门幽居的通神者的一己体验之外，便一无所见。拉斐尔颇有几分想起身离去，更想微笑着脱口而出：「人都是说谎的。……」
 
-然而，方才那个比方是何等精辟的一例！并非凭空臆想，而是对物质宇宙之运行——作为属灵的、不可见之宇宙的象征——所作的一次真切深刻的洞见。而且不像希帕蒂娅那样，只从某种崇高或骇人的现象里取材，而是从一只狗、一只水壶、一个卖鱼的婆娘身上，以一种堪与老苏格拉底（Socrates）相比的家常眼光取材。他的话又变得多么切近人身！……没有长篇大论的铺陈，而是戏剧性的问答与诘问、旁敲侧击，对某个兵丁最寻常的过失出其不意地一击。……然而每一句切中要害的责备，又都套上了一种普遍的、包罗的形式，叫拉斐尔自己也为之退缩——他想，那种形式只怕能让任何男人，或任何女人，也同样退缩。好吧，奥古斯丁是不是懂得一切人的真理，姑且不论；他至少懂得一切人的罪，懂得他自己，正如懂得他的听众一样。这一点无可否认。他是个真实的人，无论对错。他所责备于人的，他都曾亲身感受过，并且与之搏斗到死地，正如他那张疲惫脸上闪动的痛楚所宣告的那样。……可是话又说回来，为什么以土买人（Edomites）要因一个完全错误的谐音，代表这一种罪，亚扪人（Ammonites）代表那一种，亚玛力人（Amalekites）又代表另一种？这与那首古老的诗篇何干？与眼前的听众又何干？这岂不正是那种虚妄、曲折、神秘的卖弄学问——那种他在希帕蒂娅讲学堂里早已厌弃、终于逃到那条狗布朗那里去寻求诚实的、切实的现实的——最狂妄、最下乘的形式么？
+然而，方才那个比方是何等精辟的一例！并非凭空臆想，而是对物质宇宙之运行——作为属灵的、不可见之宇宙的象征——所作的一次真切深刻的洞见。而且不像希帕蒂娅那样，只从某种崇高或骇人的现象里取材，而是从一只狗、一只水壶、一个卖鱼的婆娘身上，以一种堪与老苏格拉底（Socrates）相比的家常眼光取材。他的话又变得多么切近人身！……没有长篇大论的铺陈，而是戏剧性的问答与诘问、旁敲侧击，对某个兵丁最寻常的过失出其不意地一击。……然而每一句切中要害的责备，又都套上了一种普遍的、包罗的形式，叫拉斐尔自己也为之退缩——他想，那种形式只怕能让任何男人，或任何女人，也同样退缩。好吧，奥古斯丁是不是懂得一切人的真理，姑且不论；他至少懂得一切人的罪，懂得他自己，正如懂得他的听众一样。这一点无可否认。他是个真实的人，无论对错。他所责备于人的，他都曾亲身感受过，并且与之搏斗到死地，正如他那张疲惫脸上闪动的痛楚所宣告的那样。……可是话又说回来，为什么以东人（Edomites）要因一个完全错误的谐音，代表这一种罪，亚扪人（Ammonites）代表那一种，亚玛力人（Amalekites）又代表另一种？这与那首古老的诗篇何干？与眼前的听众又何干？这岂不正是那种虚妄、曲折、神秘的卖弄学问——那种他在希帕蒂娅讲学堂里早已厌弃、终于逃到那条狗布朗那里去寻求诚实的、切实的现实的——最狂妄、最下乘的形式么？
 
 不。……渐渐地，随着奥古斯丁的暗示越来越切实、越来越像演说一般展开，拉斐尔看出：在他心中，初看似乎是武断寓言的东西，其实有着最真切、最有机的内在联系，无论真假。亚玛力人、个人的罪、奥苏里亚的强盗淫贼，在他看来不过是同一个恶的几种不同面目而已。谁去帮助其中任何一个，便是与公义之上帝为敌；谁与他们为敌，便是为那位上帝而战；但他若想征服外面的亚玛力人，就必须先征服内里的亚玛力人。军团能长久压下他们周围的贪欲与淫欲么，若他们自己的心在内里反作了贪欲与淫欲的奴仆？他们一面以刀剑假装去剿灭它，一面却以身作则去助长它，岂不是么？这岂不是一种嘲弄，一种伪善？上帝的祝福能临到这样的事上么？他们自己内里既无合一、又无平安，能给国家恢复合一与平安么？百姓的束手无策、军队的颟顸无能，除了内里的束手无策、内里的软弱之外，还有什么别的成因？他们抵敌不过摩尔人，是因为他们抵敌不过比摩尔人更致命的敌人。他们怎能在外面为上帝而战，却在他里面与他为敌？他不与他们的大军同去。他怎能与他们同去，他既不在他们的大军之中？他是灵，必须住在他们的灵里。……到那时，王的呐喊便要在他们中间，他们一人便能追赶千人。……若不然——若百姓和士兵仍需进一步的惩戒与降卑——那又何妨，只要他们真受了惩戒、真被降卑？他们的面目若被羞辱，又何妨，只要他们因此被驱去寻求他的名——唯独他是真理、是光、是生命？他们若被杀又如何？只要他们已征服了内里的敌人，外面的敌人若似暂且得势，于他们又有何妨？到义人复活之日、死亡被得胜吞灭之时，他们必得报答。那时便可见出，在公义之上帝眼中，到底是谁真得了胜——是他们，上帝的仆人，和平与公义的捍卫者，还是奥苏里亚人，和平与公义的仇敌。……然后，借着一个最古灵精怪的转折，他竟为那些野蛮的摩尔强盗也带入了一语怜悯与盼望。他们眼下这般得手，或许于他们也是好的；他们或许能从他们那些因苦难而炼净了的基督徒俘虏身上，学到这些俘虏在顺境中所遗忘的真理。再者，叫他们——以及叫基督徒们——被挫败、被吹散如风前的糠秕，或许于他们也是好的，好叫他们也学得他的名。……如此这般，穿越种种奇思、寓言、牵强的解说，并且不顾这些，奥古斯丁一路从诗篇里、从过去、从将来，推演出这一断言：一位又活又真的、临在的上帝，他是纷争、不公与邪恶的永恒之敌，是凡在灵魂或肉身受此奴役、受此压榨之人的永恒帮助者与拯救者。……这一切对拉斐尔而言，都无比新奇。……新奇在它与他平生所听过的任何教诲——无论是柏拉图派（Platonist）的，还是希伯来的——都截然不同；而更其新奇的是它与这些教诲的吻合之处；在于它似乎凭某一观念的法宝，本能而从容地将这一切教诲统一起来、为之正名——那观念是什么，他的犹太人的偏见挡不住他看见，却又不许他承认。然而，无论他怎样因希伯来的自尊而涨红了脸；无论他怎样巴不得说服自己，奥古斯丁是在一个纯粹的谎言之基上，竖起一座切实而正当的大厦；他仍禁不住地、起先怀着妒意、随后怀着由衷的喜悦，去注视那些粗鲁士兵的脸——看他们渐渐亮起来，凝成专注，凝成快活而庄严的决断。
 
@@ -11093,11 +11196,12 @@ For the first day or two of his imprisonment he had raved like some wild beast e
 Alas! as Augustine said once, bitterly enough, of his own Manichaean teachers, Hypatia had taken away the living God, and given him instead the four Elements.﻿ ﻿… And in utter bewilderment and hopeless terror he implored the pity of every guard and gaoler who passed along the corridor, and conjured them, as brothers, fathers, men, to help him. Moved at once by his agony and by his exceeding beauty, the rough Thracians, who knew enough of their employer’s character to have little difficulty in believing his victim to be innocent, listened to him and questioned him. But when they offered the very help which he implored, and asked him to tell his story, the poor boy’s tongue clove to the roof of his mouth. How could he publish his sister’s shame? And yet she was about to publish it herself!﻿ ﻿… And instead of words, he met their condolences with fresh agonies, till they gave him up as mad; and, tired by his violence, compelled him, with blows and curses, to remain quiet; and so the week wore out, in dull and stupefied despair, which trembled on the very edge of idiocy. Night and day were alike to him. The food which was thrust in through his grate remained untasted; hour after hour, day after day, he sat upon the ground, his head buried in his hands, half-dozing from mere exhaustion of body and mind. Why should he care to stir, to eat, to live? He had but one purpose in heaven and earth: and that one purpose was impossible.
 
 ===Chinese===
+
 可是这一周菲拉蒙究竟到哪里去了？
 
 被囚禁的头一两天，他像一头落了陷阱的野兽一般狂吼乱挣。他那新近觉醒的目的与力量，骤然被堵截、被遏住，便化作癫狂的怒火沸腾而起。他撕扯囚笼的铁栏；他在地上翻滚号叫。他徒然地呼求希帕蒂娅、呼求佩拉吉娅、呼求阿尔塞尼乌斯——唯独不呼求上帝。他不能祷告，也不敢；因为他能向谁祷告呢？向群星？——向那些深渊与永古？……
 
-可叹哪！正如奥古斯丁（Augustine）昔日极其苦涩地论及他自己那些摩尼教（Manichaean）师傅时所说的那样，希帕蒂娅夺去了那位又活又真的上帝，而把他原先拥有的四大元素给了他。……他在全然的迷惘与无望的恐惧中，向那条走廊上经过的每一个狱卒、每一个看守乞求怜悯，以兄弟之情、以父亲之心、以人之所以为人的名义，恳求他们帮帮他。那些粗鲁的色雷斯人（Thracians）被他这份苦楚、又被他那出众的美貌所动，又素知他们主子的为人，所以毫不费力便信了这少年受害者是无辜的，便肯听他说话、盘问他。然而待他们真要把他所央求的援助给他，请他道出原委时，这可怜少年的舌头却贴在上颚，吐不出半个字来。他怎能将妹妹的羞耻公之于众？可她偏偏又要亲自当众张扬出来！……于是他非但说不出话来，反以新一轮的痛楚回报他们的慰问；他们便当他疯癫了；待被他的撒泼闹得厌烦，便用拳打脚踢和咒骂逼他安静下来；这一周便这样磨损过去，在一种近乎痴呆的、麻木而绝望的麻木之中度过。对他而言，昼与夜并无分别。从铁栅格里塞进来的食物原封不动；他一小时接一小时、一天接一天地坐在地上，把头埋在两手之间，因身心俱疲而半昏半睡。他何苦还要动弹、还要进食、还要活呢？他在天地之间只剩下一个目的：而那目的是不可能的了。
+可叹哪！正如奥古斯丁（Augustine）昔日极其苦涩地论及他自己那些摩尼教（Manichaean）师傅时所说的那样，希帕蒂娅夺去了那位又活又真的上帝，而代之以四大元素给了他。……他在全然的迷惘与无望的恐惧中，向那条走廊上经过的每一个狱卒、每一个看守乞求怜悯，以兄弟之情、以父亲之心、以人之所以为人的名义，恳求他们帮帮他。那些粗鲁的色雷斯人（Thracians）被他这份苦楚、又被他那出众的美貌所动，又素知他们主子的为人，所以毫不费力便信了这少年受害者是无辜的，便肯听他说话、盘问他。然而待他们真要把他所央求的援助给他，请他道出原委时，这可怜少年的舌头却贴在上颚，吐不出半个字来。他怎能将姐姐的羞耻公之于众？可她偏偏又要亲自当众张扬出来！……于是他非但说不出话来，反以新一轮的痛楚回报他们的慰问；他们便当他疯癫了；待被他的撒泼闹得厌烦，便用拳打脚踢和咒骂逼他安静下来；这一周便这样磨损过去，在一种近乎痴呆的、麻木而绝望的麻木之中度过。对他而言，昼与夜并无分别。从铁栅格里塞进来的食物原封不动；他一小时接一小时、一天接一天地坐在地上，把头埋在两手之间，因身心俱疲而半昏半睡。他何苦还要动弹、还要进食、还要活呢？他在天地之间只剩下一个目的：而那目的是不可能的了。
 
 ===Original===
 At last his cell-door grated on its hinges.
@@ -11117,6 +11221,7 @@ Philammon looked up in the gaoler’s face with a dim half-comprehension of his 
 “Heaven only knows what she has not danced in her time! But they say she dances today once more. Quick! out, or I shall not be ready in time for the sports. They begin an hour hence. Free admission into the theatre today for all﻿—rogues and honest men, Christians and heathens﻿—Curse the boy! he’s as mad as ever.”
 
 ===Chinese===
+
 终于，他囚室的门在铰链上吱呀一响。
 
 「起来，你这发疯的少年！」一个粗嗓门喊道。「起来，去谢众神的恩典，去谢我们那位贵人——咳咳！——总督的恩赏。今日他开恩，释放全体囚犯。我想，像你这般俊俏的小哥，大可与那些丑陋的恶棍一道，各自走各自的路了！」
@@ -11129,7 +11234,7 @@ Philammon looked up in the gaoler’s face with a dim half-comprehension of his 
 
 「她！谁？」
 
-「我妹妹！佩拉吉娅！」
+「我姐姐！佩拉吉娅！」
 
 「天才知道她这半辈子还有什么舞不曾跳过！不过听说她今日又要再跳一回。快！出去，否则我便赶不上看热闹了。一个时辰后开场。今日剧院向所有人大开门庭——骗子和老实人、基督徒和异教徒，一视同仁——该死的疯小子！还是疯成这般模样。」
 
@@ -11177,11 +11282,12 @@ The Libyans fought like tigers; yet from the first, Hypatia, and Philammon also,
 And then burst forth the sleeping devil in the hearts of that great brutalised multitude. Yell upon yell of savage triumph, and still more savage disappointment, rang from every tier of that vast ring of seats, at each blow and parry, onslaught and repulse; and Philammon saw with horror and surprise that luxury, refinement, philosophic culture itself, were no safeguards against the infection of bloodthirstiness. Gay and delicate ladies, whom he had seen three days before simpering delight at Hypatia’s heavenward aspirations, and some, too, whom he seemed to recollect in Christian churches, sprang from their seats, waved their hands and handkerchiefs, and clapped and shouted to the gladiators. For, alas! there was no doubt as to which side the favour of the spectators inclined. With taunts, jeers, applause, entreaties, the hired ruffians were urged on to their work of blood. The poor wretches heard no voice raised in their favour: nothing but contempt, hatred, eager lust of blood, glared from those thousands of pitiless eyes; and, brokenhearted, despairing, they flagged and drew back one by one. A shout of triumph greeted the gladiators as they climbed over the battlement, and gained a footing on the stage. The wretched blacks broke up, and fled wildly from corner to corner, looking vainly for an outlet.﻿ ﻿…
 
 ===Chinese===
+
 然而他们的欢喜是短暂的。号角吹响了进攻的信号：一队与那些野蛮人数量相等的角斗士（gladiators），从两条大侧道之一里开出，向鼓掌的观众躬身行礼，便将攻城梯搭上台口，攀援而上，发起攻势。
 
 利比亚人拼死如虎；然而从一开始，希帕蒂娅——还有菲拉蒙——便看得出他们所许诺的求生之机，不过是一个嘲弄。他们轻飘飘的标枪和赤裸的肢体，怎敌得过那些残暴进攻者的重剑和全身甲胄；那些人头戴带面甲的头盔，任凭拳打脚踢如雨点落在头脸上也满不在乎：然而利比亚人之勇猛如此炽烈，以致那些进攻者竟也两度退却，两度攻城梯被掀翻下来，不止一个角斗士在台下翻滚着作垂死的挣扎。
 
-于是那沉沉睡在那一大群被驯化了的大众心中的魔鬼，猛然迸发出来。一声接一声的野蛮狂吼——胜利时的与更失望时的——从那一圈圈庞大的座位上层层响起，应着每一记劈刺、每一记格挡、每一次冲杀、每一次反扑；菲拉蒙惊骇而诧异地看见，奢华、文雅、乃至哲学的修养本身，都挡不住这嗜血之疫的传染。那些娇贵艳丽的贵妇——三天之前他还在希帕蒂娅那超凡入圣的玄思面前见过她们故作娇痴的欢喜——还有一些他似乎在基督教教堂里见过的面孔——都从座位上一跃而起，挥着手、挥着手帕，向角斗士们鼓掌呐喊。因为，唉！看客们究竟偏袒哪一方，那是毫无疑问的。在奚落、嘲骂、喝彩、恳求之中，那一群拿钱卖命的恶棍被怂恿着去干他们那嗜血的勾当。那些可怜人听不见一声替他们说情的言语：那成千上万双无情的眼睛里，只流露出蔑视、仇恨和急切的嗜血之欲；他们心碎了，绝望了，一个个萎顿下来，节节后退。角斗士们攀过胸墙、登上舞台时，迎接他们的是一阵胜利的欢呼。那些可怜的黑人四散奔逃，从一个角落疯窜到另一个角落，徒然地寻一条出路。……
+于是那沉沉睡在那一大群已然兽化的大众心中的魔鬼，猛然迸发出来。一声接一声的野蛮狂吼——胜利时的与更失望时的——从那一圈圈庞大的座位上层层响起，应着每一记劈刺、每一记格挡、每一次冲杀、每一次反扑；菲拉蒙惊骇而诧异地看见，奢华、文雅、乃至哲学的修养本身，都挡不住这嗜血之疫的传染。那些娇贵艳丽的贵妇——三天之前他还在希帕蒂娅那超凡入圣的玄思面前见过她们故作娇痴的欢喜——还有一些他似乎在基督教教堂里见过的面孔——都从座位上一跃而起，挥着手、挥着手帕，向角斗士们鼓掌呐喊。因为，唉！看客们究竟偏袒哪一方，那是毫无疑问的。在奚落、嘲骂、喝彩、恳求之中，那一群拿钱卖命的恶棍被怂恿着去干他们那嗜血的勾当。那些可怜人听不见一声替他们说情的言语：那成千上万双无情的眼睛里，只流露出蔑视、仇恨和急切的嗜血之欲；他们心碎了，绝望了，一个个萎顿下来，节节后退。角斗士们攀过胸墙、登上舞台时，迎接他们的是一阵胜利的欢呼。那些可怜的黑人四散奔逃，从一个角落疯窜到另一个角落，徒然地寻一条出路。……
 
 ===Original===
 And then began a butchery.﻿ ﻿… Some fifty men, women, and children were cooped together in that narrow space.﻿ ﻿… And yet Hypatia’s countenance did not falter. Why should it? What were their numbers, beside the thousands who had perished year by year for centuries, by that and far worse deaths, in the amphitheatres of that empire, for that faith which she was vowed to reestablish. It was part of the great system; and she must endure it.
@@ -11321,7 +11427,8 @@ For the first minute the crowd was too breathless with pleasure to think of appl
 And then began a miracle of art, such as was only possible among a people of the free and exquisite physical training, and the delicate aesthetic perception of those old Greeks, even in their most fallen days. A dance, in which every motion was a word, and rest as eloquent as motion; in which every attitude was a fresh motive for a sculptor of the purest school, and the highest physical activity was manifested, not as in the coarser comic pantomimes, in fantastic bounds and unnatural distortions, but in perpetual delicate modulations of a stately and self-restraining grace. The artist was for the moment transformed into the goddess. The theatre, and Alexandria, and the gorgeous pageant beyond, had vanished from her imagination, and therefore from the imagination of the spectators, under the constraining inspiration of her art, and they and she alike saw nothing but the lonely sea around Cytherea, and the goddess hovering above its emerald mirror, saying forth on sea, and air, and shore, beauty, and joy, and love.﻿ ﻿…
 
 ===Chinese===
-待到第一段颂歌余音将尽，那贝壳的两瓣重新开启，只见阿佛洛狄忒正以一膝跪在里边。她抬起头来，环顾那一圈庞大的座位。她面带一种温和的惊讶，这惊讶迅即化作甜美的惊奇，化作羞涩与新生的喜悦和新生的力量感彼此相争。她俯首看了一看自己；嫣然一笑，惊异于自己的美貌；继而仰望苍穹；仿佛怀着一种可畏的欢喜，便要纵身跃入那无垠的虚空。她整个身姿舒展开来；她仿佛从她周围那大千世界中每一个所见之物上汲取了力量；慢慢地，从那些贝壳与海草之间，她长身而起，立直了她整个高度，那条神秘的塞斯图斯（cestus）在她腰间熠熠生辉，以绿宝石与珍珠作成深深的垂坠；她踏上前去，立于那大理石的海底之上，拧着从发丝间滴落的香膏，一如阿佛洛狄忒古时初升之时。
+
+待到第一段颂歌余音将尽，那贝壳的两瓣重新开启，只见阿佛洛狄忒正以一膝跪在里边。她抬起头来，环顾那一圈庞大的座位。她面带一种温和的惊讶，这惊讶迅即化作甜美的惊奇，化作羞涩与新生的喜悦和新生的力量感彼此相争。她俯首看了一看自己；嫣然一笑，惊异于自己的美貌；继而仰望苍穹；仿佛怀着一种可畏的欢喜，便要纵身跃入那无垠的虚空。她整个身姿舒展开来；她仿佛从她周围那大千世界中每一个所见之物上汲取了力量；慢慢地，从那些贝壳与海草之间，她长身而起，立直了她整个高度，那条神秘的爱神腰带（cestus）在她腰间熠熠生辉，以绿宝石与珍珠作成深深的垂坠；她踏上前去，立于那大理石的海底之上，拧着从发丝间滴落的香膏，一如阿佛洛狄忒古时初升之时。
 
 头一分钟，众人因喜悦而屏息，竟来不及喝彩。但女神似在要求应得的敬拜；当她双臂交叉在胸前、一动不动地伫立片刻，仿佛要求全宇宙的崇拜时，所有舌头都松开了，一声惊雷似的「阿佛洛狄忒！」响彻亚历山大城千家万户的屋顶，惊动了远在塞拉匹斯神庙（Serapeium）密室中的区利罗（Cyril），惊动了远处沙丘上疲惫的赶骡人，也惊动了远在海上的打盹的水手。
 
@@ -11337,7 +11444,8 @@ The little feet, clinging half fearfully together, had just risen from the marbl
 The foot was red with blood﻿—the young boy’s blood﻿—which was soaking and bubbling up through the fresh sand where the elephant had trodden, in a round, dark, purple spot.﻿ ﻿…
 
 ===Chinese===
-菲拉蒙的双眼因羞耻与惊骇而几乎要从眼眶里迸出来：然而他无法恨她；甚至连轻视她也不能。倘若她脸上还有一丝一毫人之情感的痕迹，足以证明她心中尚存一星半点的道德感，他倒会恨她、轻视她了：可是她进剧院时那一丝淡淡的红晕和低垂的眼，如今也都消失了；她脸上唯一的神情，是全然沉醉于自己的灵动与技艺之中那种酣畅，是那种被宠坏了的孩童似的心满意足的虚荣。……她还有可责之处么？还是一颗能分辨善恶的理智之灵么？他但愿没有。……他宁愿相信没有。……然而佩拉吉娅仍一路舞下去；整整一个痛苦的时代里，无论在天上、在地上，他都看不见别的，只看见那一双白色的纤足所舞出的令人目眩的迷阵，它们在大理石如镜的平面上在自己白色倒影之上一闪一闪地掠过。……终于结束了。她的四肢突然一松，软软地垂着，带着一种温柔而自满的慵懒伫立，等候那一阵爆发的喝彩；那喝彩声在菲拉蒙耳中轰然作响，仿佛以一声宏大的号角，向天地宣告了他妹妹的羞耻。
+
+菲拉蒙的双眼因羞耻与惊骇而几乎要从眼眶里迸出来：然而他无法恨她；甚至连轻视她也不能。倘若她脸上还有一丝一毫人之情感的痕迹，足以证明她心中尚存一星半点的道德感，他倒会恨她、轻视她了：可是她进剧院时那一丝淡淡的红晕和低垂的眼，如今也都消失了；她脸上唯一的神情，是全然沉醉于自己的灵动与技艺之中那种酣畅，是那种被宠坏了的孩童似的心满意足的虚荣。……她还有可责之处么？还是一颗能分辨善恶的理智之灵么？他但愿没有。……他宁愿相信没有。……然而佩拉吉娅仍一路舞下去；整整一个痛苦的时代里，无论在天上、在地上，他都看不见别的，只看见那一双白色的纤足所舞出的令人目眩的迷阵，它们在大理石如镜的平面上在自己白色倒影之上一闪一闪地掠过。……终于结束了。她的四肢突然一松，软软地垂着，带着一种温柔而自满的慵懒伫立，等候那一阵爆发的喝彩；那喝彩声在菲拉蒙耳中轰然作响，仿佛以一声宏大的号角，向天地宣告了他姐姐的羞耻。
 
 大象立起身来，走到石板边上。它背上铺着猩红的软垫，阿佛洛狄忒似乎要弃去贝壳、改由这软垫返回。她双臂交叉在胸前，含笑而立；大象轻轻地用长鼻绕住她的腰，慢慢地把她从石板上举起，正要把她放到自己背上……
 
@@ -11369,13 +11477,14 @@ Philammon turned upon them like a lion at bay; and clear and loud his voice rose
 And the huge brute, goaded on by the attendants, rushed on the youth, while Eros leaped from his neck, and fled weeping up the slope.
 
 ===Chinese===
+
 菲拉蒙再也忍不住了。再过一刻他便已纵身冲下，穿过那密密匝匝的看客，凭着癫狂蛮力一级一级地跳过座位，越过栏杆跳进下方的乐池，又冲过那片空地，奔到平台脚下。
 
-「佩拉吉娅！妹妹！我的妹妹！可怜可怜我吧！可怜可怜你自己吧！我会把你藏起来！救你出去！我们要一同逃出这个地狱！这个群魔横行的世界！我是你的哥哥！来！」
+「佩拉吉娅！姐姐！我的姐姐！可怜可怜我吧！可怜可怜你自己吧！我会把你藏起来！救你出去！我们要一同逃出这个地狱！这个群魔横行的世界！我是你的弟弟！来！」
 
 她睁着一双又大又狂乱的眼，对他望了片刻——那真相在她心头一闪——
 
-「哥哥！」
+「弟弟！」
 
 她便从平台上一跃，跳进他的怀里。……眼前闪现一幕景象：雅典一扇高窗，窗外是远处的橄榄园和花圃，是比雷埃夫斯（Piraeus）那明亮的屋顶与船坞，是那一片湛蓝的大海，海的那一边便是埃吉纳（Aegina）那紫色的群峰。……一个黑眼睛的男孩，一手搂着她的脖子，笑着指向远处港内闪烁的桅杆，唤她作姐姐。……那颗已死的灵魂在她体内苏醒过来；她狂叫一声，在羞耻的剧痛中从他面前退缩，双手掩面，颓然倒在染血的沙土之间。
 
@@ -11385,7 +11494,7 @@ And the huge brute, goaded on by the attendants, rushed on the youth, while Eros
 
 菲拉蒙如同一头被围困的狮子般返身相向；他清亮而高亢的声音穿过众人的怒吼直冲而上。
 
-「好啊！像罗马人谋害提勒马库斯（Saint Telemachus）圣徒那样谋害我吧！你们这些奴隶，与你们那醉生梦死、可咒可诅的暴君一样醉生梦死、可咒可诅！比你们雇来充当屠夫的那些畜生还不如！谋杀与淫欲本是天造地设的一对，我妹妹这羞耻的宝座，正该以无辜者的血来筑成！就让我的死来终结这场魔鬼的祭典，来填满你们罪孽的杯吧！」
+「好啊！像罗马人谋害提勒马库斯（Saint Telemachus）圣徒那样谋害我吧！你们这些奴隶，与你们那醉生梦死、可咒可诅的暴君一样醉生梦死、可咒可诅！比你们雇来充当屠夫的那些畜生还不如！谋杀与淫欲本是天造地设的一对，我姐姐这羞耻的宝座，正该以无辜者的血来筑成！就让我的死来终结这场魔鬼的祭典，来填满你们罪孽的杯吧！」
 
 「喂野兽！」「叫那大象把他踩成齑粉！」
 
@@ -11403,9 +11512,10 @@ The men wavered. The brute did not. Quietly he lowered his trunk, and set down P
 But Pelagia kept her face still hidden in her hands, and rising, walked slowly back, crushed by the weight of some tremendous awe, across the orchestra, and up the slope; and vanished among the palms and oleanders, regardless of the applause and entreaties, and jeers, and threats, and curses, of that great multitude of sinful slaves.
 
 ===Chinese===
+
 它用长鼻卷住菲拉蒙，把他高高举到空中。一时之间，那鼎沸如海的万千人头旋转了又旋转。他勉力想祷告一句，便闭上了眼——佩拉吉娅的声音甜畅清亮，即便在极度的剧痛之中也如此尖锐地响起来——
 
-「饶了他吧！他是我的哥哥！原谅他吧，马其顿人啊！看在佩拉吉娅的份上——你们的佩拉吉娅！这一件事——只求这一件！」
+「饶了他吧！他是我的弟弟！原谅他吧，马其顿人啊！看在佩拉吉娅的份上——你们的佩拉吉娅！这一件事——只求这一件！」
 
 她朝众人哀求地伸出双臂，继而抱住大象那粗大的双膝，疯狂地向它呼唤，言辞里满是恳求与亲昵。
 
@@ -11441,13 +11551,14 @@ And bursting desperately through the women who surrounded him, the monk vanished
 An awful silence fell on all who heard. For a minute every man looked in his neighbour’s face as if he longed to cut his throat, and get rid of one witness, at least, of his treason. And then arose a tumult, which Orestes in vain attempted to subdue. Whether the populace believed the monk’s words or not, they were panic-stricken at the mere possibility of their truth. Hoarse with denying, protesting, appealing, the would-be emperor had at last to summon his guards around him and Hypatia, and make his way out of the theatre as best he could; while the multitude melted away like snow before the rain, and poured out into the streets in eddying and roaring streams, to find every church placarded by Cyril with the particulars of Heraclian’s ruin.
 
 ===Chinese===
+
 「那是假的！」一个声音从最高几排——专供下等妇人坐的地方——喊了出来，叫众人都不知所措地回过头去。
 
 「假的！假的！你们上当了！他上当了！赫拉克利安在奥斯提亚（Ostia）一败涂地，已逃往迦太基（Carthage），皇帝的舰队正在后面追击。」
 
 「她胡说！把这畜生拖下来！」俄瑞斯忒斯喊道，被这突如其来的当头一棒打得完全失去了镇定。
 
-「她？他是他！我，一个修士，亲带来的消息！区利罗早已知晓——三角洲（the Delta）里每一个犹太人一周前就已知晓！愿耶和华的一切仇敌都如此灭亡，自投网罗！」
+「她？是『他』！我，一个修士，亲带来的消息！区利罗早已知晓——三角洲（the Delta）里每一个犹太人一周前就已知晓！愿耶和华的一切仇敌都如此灭亡，自投网罗！」
 
 那修士拼命地从围着他的妇人们中间挤出去，便不见了。
 
@@ -11467,7 +11578,8 @@ What could he do? He was committed—Cyril only knew how deeply. What might not 
 "Keep in monks? as well keep in rats! No; we must send off a counter-report, instantly."
 
 ===Chinese===
-那天傍晚，俄瑞斯忒斯（Orestes）的总督府里是一片可怖的景象。他那失望、狂怒与惊恐交加的煎熬，既如此可耻，又如此骇人，以致他的奴仆没有一个敢走近他；直到夜深，他那心腹秘书——那个迦勒底人（the Chaldean eunuch）太监——被激怒的天主教徒吓得没了法子，才斗胆闯进这虎穴，向他陈述必须立即行事的紧要。
+
+那天傍晚，俄瑞斯忒斯（Orestes）的总督府里是一片可怖的景象。他那失望、狂怒与惊恐交加的煎熬，既如此可耻，又如此骇人，以致他的奴仆没有一个敢走近他；直到夜深，他那心腹秘书——那个迦勒底太监——被激怒的大公教会信徒吓得没了法子，才斗胆闯进这虎穴，向他陈述必须立即行事的紧要。
 
 他能做什么呢？他已经陷进去了——只有区利罗（Cyril）知道陷得有多深。那位狡黠的宗主教可能已发现了多少秘密？他又可能假装发现了多少？他岂不能当场就向拜占庭朝廷递上一纸怎样的控告？
 
@@ -11521,15 +11633,16 @@ The secretary purred delighted approval, and scribbled away now with right good 
 "We, therefore, as civil magistrates, felt bound to confine ourselves to those means which were already allowed by law and custom to our jurisdiction; and accordingly made use of those largesses, spectacles, and public execution of rebels, which have unhappily appeared to his holiness the patriarch (too ready, perhaps, to find a cause of complaint against faithful adherents of the Byzantine See) to partake of the nature of those gladiatorial exhibitions, which are equally abhorrent to the spirit of the Catholic Church, and to the charity of the sainted emperors by whose pious edicts they have been long since abolished."
 
 ===Chinese===
+
 「我们自当竭尽所能，使亚历山大城的百姓心满意足；又按本分所当为，在此等危急之时，以一切合法之法，激发他们对凯撒宝座（管它上面坐的是谁）的忠忱。」
 
 「此等危急之时。……」
 
-「然我等既为忠信之天主教徒，即便在万分不得已之际，亦深恶乌撒（Uzzah）之罪，断不敢以平俗未圣别之手，擅触教会那已分别为圣之约柜，纵为保全其安亦所不欲。……」
+「然我等既为忠信之大公教会信徒，即便在万分不得已之际，亦深恶乌撒（Uzzah）之罪，断不敢以平俗未圣别之手，擅触教会那已分别为圣之约柜，纵为保全其安亦所不欲。……」
 
 「保全其安，阁下。……」
 
-「故此，我等身为世俗之官长，唯有自限于律法与惯例所已归于我等权限之内的种种手段；相应地，便用上了那些赏赐、那些表演、以及处决叛逆示众之于民等措施——这些措施，不幸地，在宗主教圣座看来（他老人家或许太乐于在拜占庭宗座忠信之附庸身上找出攻讦之由了），似乎带上了几分角斗表演的性质；而角斗一事实为天主教会之精神、亦为那几位曾以虔敬诏令将其久远废除之受封圣的皇帝之仁心，所同样深恶痛绝。」
+「故此，我等身为世俗之官长，唯有自限于律法与惯例所已归于我等权限之内的种种手段；相应地，便用上了那些赏赐、那些表演、以及处决叛逆示众之于民等措施——这些措施，不幸地，在宗主教圣座看来（他老人家或许太乐于在拜占庭宗座忠信之附庸身上找出攻讦之由了），似乎带上了几分角斗表演的性质；而角斗一事实为大公教会之精神、亦为那几位曾以虔敬诏令将其久远废除之受封圣的皇帝之仁心，所同样深恶痛绝。」
 
 ===Original===
 "Your Excellency is indeed great … but—pardon your slave's remark—my simplicity is of opinion that it may be asked why you did not inform the Augusta Pulcheria of Cyril's conspiracy?"
@@ -11765,9 +11878,10 @@ The veil fell from her beautiful forehead. She gazed into his eyes one moment wi
 Many a minute passed in silent joy.﻿… Philammon dare not speak; he dare not ask her what brought her thither﻿—dare not wake her to recollect the frightful present by questions of the past, of his long forgotten parents, their home, her history.﻿… And, after all, was it not enough for him that he held her at last?﻿—her, there by her own will﻿—the lost lamb returned to him?﻿—and their tears mingled as their cheeks were pressed together.
 
 ===Chinese===
+
 「你是谁？这里不是你该来的地方！」停了一刻，他喊道。她只是浑身一颤，抽泣了一声作答。……他在面纱的褶裥下瞥见了一方太熟悉不过的橘黄色披肩，便如狮子扑向羔羊一般扑上前去，把姐姐紧紧搂进怀里。
 
-面纱从她美丽的额头上滑落。她凝视他的眼睛，目光里是惊恐的探问，只看了一瞬，便看见其中唯有爱。……兄妹二人紧紧相拥，心贴着心，交换着圣洁的亲吻，越抱越紧，仿佛要以此打消彼此心头最后一丝犹疑，确证彼此的血亲。
+面纱从她美丽的额头上滑落。她凝视他的眼睛，目光里是惊恐的探问，只看了一瞬，便看见其中唯有爱。……姐弟二人紧紧相拥，心贴着心，交换着圣洁的亲吻，越抱越紧，仿佛要以此打消彼此心头最后一丝犹疑，确证彼此的血亲。
 
 许多分钟在无言的喜悦中过去。……菲拉蒙不敢开口；他不敢问她是什么使她来到这里——不敢用关于往昔的发问——关于他那早已被遗忘的父母、他们的家、她的身世——把她唤醒、令她回想起方才那可怖的一幕而毁掉眼前这一刻。……再说，他终于抱住了她，这岂不就够了么？——是她在她自己意愿的驱使下来到这里——那只迷失的羔羊回到了他身边？——他们的脸颊紧紧相贴，泪水也交融在一起。
 
@@ -11787,9 +11901,10 @@ Philammon had not the heart to answer her; but he made an involuntary gesture of
 “Struck you? The curse of God be on him!”
 
 ===Chinese===
+
 终于，她开口了。
 
-「我本该认出你的——我想，从第一天起我就认出你了！当他们说起你与我长得相像，我的心在胸中猛地一跳；有一个声音在耳畔低语……可我不肯听！我羞愧——羞愧认自己的哥哥，我寻他、盼他，寻了这么多年……一想到自己还有个哥哥，便觉得羞愧。……啊，上帝！我怎能不羞愧呢？」
+「我本该认出你的——我想，从第一天起我就认出你了！当他们说起你与我长得相像，我的心在胸中猛地一跳；有一个声音在耳畔低语……可我不肯听！我羞愧——羞愧认自己的弟弟，我寻他、盼他，寻了这么多年……一想到自己还有个弟弟，便觉得羞愧。……啊，上帝！我怎能不羞愧呢？」
 
 她又从他怀里挣脱出来，扑倒在地上。
 
@@ -11811,11 +11926,12 @@ Philammon had not the heart to answer her; but he made an involuntary gesture of
 “He was right,” sobbed Philammon.
 
 ===Chinese===
+
 「啊，别咒他！——别咒他！那不算打，真的！——不过是推一下——碰一下——那都是我的错——全是我不好。我惹恼了他——我数落他；——我发了疯。……唉，他为什么要骗我？为什么让我去跳那舞？——还命令我去跳？」
 
 「命令你？」
 
-「他说我们不能说话不算话。我对他说，我们大可抵赖说根本没应承过，他却不听。我说席间酒醉时许下的诺言本来就不必当真。谁听说过这种应承还得算数的？何况俄瑞斯忒斯当时也醉了。可他说，他倒可以教一个哥特人做我乐意的任何一种人，唯独不能做说谎的人。……这话不是很怪么？……而沃尔夫也怂恿他硬起心肠，还为他祝福。」
+「他说我们不能说话不算话。我对他说，我们大可抵赖说根本没应承过，他却不听。我说席间酒醉时许下的诺言本来就不必当真。谁听说过这种应承还得算数的？何况俄瑞斯忒斯当时也醉了。可他说，我可以教一个哥特人做我乐意的任何一种人，唯独不能教他做说谎的人。……这话不是很怪么？……而沃尔夫也怂恿他硬起心肠，还为他祝福。」
 
 「他做得对，」菲拉蒙抽泣着说。
 
@@ -11827,9 +11943,10 @@ Philammon sobbed again, as the poor civilised savage artlessly opened to him all
 “Then you did hate the﻿—the﻿—” said he, at last, catching at some gleam of light.
 
 ===Chinese===
+
 「我那时想，他既叫我顺从他，便会因此爱我，虽然我心里厌烦透了！——噢，上帝，我是多么厌烦啊！……可我怎么会以为他不喜欢我那样做呢？谁听说过有人甘心情愿去做自己不喜欢的事呢？」
 
-菲拉蒙又抽泣起来，这个可怜的、半开化的文明人，天真地向他把内心的道德黑暗和盘托出。他能说什么呢？……他其实知道该说什么。这病征已是如此昭然，区利罗主日学里任何一个孩童都能开出救药。可这话怎么说出口？——怎样首先告诉她——他多么想这么做——她要嫁给阿玛尔已毫无指望，因此，她非离开他便无安宁可言。
+菲拉蒙又抽泣起来，这个可怜的、半开化的文明人，天真地向他把内心的道德黑暗和盘托出。他能说什么呢？……他其实知道该说什么。这病征已是如此昭然，区利罗学堂里任何一个孩童都能开出救药。可这话怎么说出口？——怎样首先告诉她——他多么想这么做——她要嫁给阿玛尔已毫无指望，因此，她非离开他便无安宁可言。
 
 「那么，你确实是厌恶那——那——」终于，他抓住一线光亮，说道。
 
@@ -11841,7 +11958,8 @@ Philammon sobbed again, as the poor civilised savage artlessly opened to him all
 Pelagia looked up, with something of a tender smile. “Poor darling! Little do you know of love!”
 
 ===Chinese===
-「厌恶？我岂不是身心都属他——只属他一个人么？……然而。……噢，我得把什么都告诉你！当我和那些姑娘开始排练时，往日的一切心情都回来了——那种被人艳羡、被人喝彩、被人欢呼的滋味；而跳舞又是那么美妙！——那种感到自己把一件美好的事做得尽善尽美、做得比谁都好的滋味，多么美妙！……他看出了我喜欢，便因此瞧不起我。……而我呢，他这糊涂人！他哪里猜得到，我下的那些功夫里有多少是为讨他欢心，为在他跟前尽我所能，为赢得艳羡，好让我把这一切带回家、尽数抛在他那双亲爱的脚下，让世人再说一遍：『全亚历山大城的人都来拜倒在她脚下，她却只把那一个哥特人看得比——更重』——可他却骗了我，这个一本正经的人！他要享受我的笑靥到最后一刻，再等我一旦给了他借口便把我一脚踢开。……他没有胆量当面斥责我，便由我自毁，省得他亲自动手来毁我。唉，男人，男人！全都一个样！他们为着自私而爱我们，我们却为爱本身而爱他们。我们靠爱而活，为爱而死，可到头来却总寻不着爱，寻着的不过是戴着爱之面具的私心。……于是我们这些可怜的、痴心的、自欺欺人的生灵便认了命！——纵然四围尽是中了毒的心，我们还是劝自己说：我们最新孵化的那一枚蝮蛇之卵，总该能孵出一只鸽子来；纵然天下的男人都薄情，我们自己那个暴君却永远不会变，因为他不是凡人！」
+
+「厌恶？我岂不是身心都属他——只属他一个人么？……然而。……噢，我得把什么都告诉你！当我和那些姑娘开始排练时，往日的一切心情都回来了——那种被人艳羡、被人喝彩、被人欢呼的滋味；而跳舞又是那么美妙！——那种感到自己把一件美好的事做得尽善尽美、做得比谁都好的滋味，多么美妙！……他看出了我喜欢，便因此瞧不起我。……而这虚伪的人！他哪里猜得到，我下的那些功夫里有多少是为讨他欢心，为在他跟前尽我所能，为赢得艳羡，好让我把这一切带回家、尽数抛在他那双亲爱的脚下，让世人再说一遍：『全亚历山大城的人都来拜倒在她脚下，她却只把那一个哥特人看得比——更重』——可他却骗了我，这个一本正经的人！他要享受我的笑靥到最后一刻，再等我一旦给了他借口便把我一脚踢开。……他没有胆量当面斥责我，便由我自毁，省得他亲自动手来毁我。唉，男人，男人！全都一个样！他们为着自私而爱我们，我们却为爱本身而爱他们。我们靠爱而活，为爱而死，可到头来却总寻不着爱，寻着的不过是戴着爱之面具的私心。……于是我们这些可怜的、痴心的、自欺欺人的生灵便认了命！——纵然四围尽是中了毒的心，我们还是劝自己说：我们最新孵化的那一枚蝮蛇之卵，总该能孵出一只鸽子来；纵然天下的男人都薄情，我们自己那个暴君却永远不会变，因为他不是凡人！」
 
 「可他骗了你！你已看清了自己的错。那就离开他，让他罪有应得！」
 
@@ -11887,6 +12005,7 @@ There was but one thing to be done.
 “Yes. But you must be quick! If he finds out that I am away, he may fancy.… Ah, heaven! let him kill me, but never let him be jealous of me! Go now! this moment! Take this as an earnest﻿—the cestus which I wore there. Horrid thing! I hate the sight of it! But I brought it with me on purpose, or I would have thrown it into the canal. There; say it is an earnest﻿—only an earnest﻿—of what I will give her!”
 
 ===Chinese===
+
 菲拉蒙犹豫了。他心里有什么在警告他——正如昔日那个精灵常用以警告苏格拉底那般——他这趟差必是徒劳。他想起剧院里那抿得紧紧的、坚定的嘴唇；他对那个自己近来奉若神明的偶像满心愤恨，竟忘了与那嘴唇相伴的，还有那一双因苦痛而深陷的眼睛。
 
 「噢，去吧！去吧！我告诉你，那都是违背她意愿的。她是同情我的——我看得出来——噢，上帝！那时我自己尚未对自己生出同情！而我恨她，因为在我那愚蠢的得意之时，她仿佛瞧不起我！可如今我落到这般田地，她总不能再瞧不起我了。……去吧！去吧！否则你就要逼得我亲自去承受那番苦楚了。」
@@ -11895,7 +12014,7 @@ There was but one thing to be done.
 
 「那么，你在这里等着我？你不会再离开我？」
 
-「好。可你得快点！要是他发觉我不在，他可能会以为……啊，老天！让他杀了我都行，可千万别让他对我起疑！现在就去！此刻就去！把这个当作定金——我方才戴在身上的那条爱神腰带（cestus）。可憎的东西！我看都不忍看它一眼！可我故意把它带来了，否则我早就把它扔进运河里了。拿去；就说这是定金——不过是定金——我还要给她的，远不止于此！」
+「好。可你得快点！要是他发觉我不在，他可能会以为……啊，老天！让他杀了我都行，可千万别让他对我吃醋！现在就去！此刻就去！把这个当作定金——我方才戴在身上的那条爱神腰带（cestus）。可憎的东西！我看都不忍看它一眼！可我故意把它带来了，否则我早就把它扔进运河里了。拿去；就说这是定金——不过是定金——我还要给她的，远不止于此！」
 
 ===Original===
 In ten minutes more Philammon was in Hypatia’s hall. The household seemed full of terror and disturbance; the hall was full of soldiers. At last Hypatia’s favourite maid passed, and knew him. Her mistress could not speak with anyone. Where was Theon, then? He, too, had shut himself up. Never mind. Philammon must, would speak with him. And he pleaded so passionately and so sweetly, that the softhearted damsel, unable to resist so handsome a suppliant, undertook his errand, and led him up to the library, where Theon, pale as death, was pacing to and fro, apparently half beside himself with terror.
@@ -11953,9 +12072,10 @@ The old man halted in his walk. The emeralds and pearls shone like the galaxy. H
 The old man had not heard the latter part of Philammon’s speech. He had seized his bait as greedily as a crocodile, and hurried off with it into Hypatia’s chamber, while Philammon stood expectant; possessed with a new and fearful doubt. “Degrade herself!” “Contaminate her purity!” If that notion were to be the fruit of all her philosophy? If selfishness, pride, Pharisaism, were all its outcome? Why﻿—had they not been its outcome already? When had he seen her helping, even pitying, the poor, the outcast? When had he heard from her one word of real sympathy for the sorrowing; for the sinful?﻿… He was still lost in thought when Theon reentered, bringing a letter.
 
 ===Chinese===
+
 「倘若我女儿——我有理由这么指望——竟拒绝了呢？——」
 
-「这些珠宝就归她。它们的主人，感谢上帝，已经学会鄙夷它们、憎恶它们了！让她留着那些珠宝——还有我的咒诅吧！上帝若这样待我、并且加重地待我，若我再见她的面！」
+「这些珠宝就归她。它们的主人，感谢上帝，已经学会鄙夷它们、憎恶它们了！让她留着那些珠宝——还有我的咒诅吧！我若再见她的面，愿上帝重重降罚于我！」
 
 老人并未听见菲拉蒙后半截的话。他像鳄鱼一般贪馋地一口吞下了那诱饵，急急忙忙捧着它钻进了希帕蒂娅的房间；菲拉蒙在外面等候，心中却兴起一种新的、可怖的疑虑。「堕落到这般地步！」「玷污她的贞洁！」倘若她的全部哲学，所结的果子就是这一套呢？倘若自私、骄傲、法利赛人的自义，便是它全部的结局呢？咦——这结局岂不是早已显出来了么？他何曾见她去帮扶、乃至怜悯过那些穷人、那些沦落之人？他何曾听她为受苦的、为有罪的人说过一句真心同情的话？……他正出神想着，提昂又走进来，拿着一封信。
 
@@ -12017,6 +12137,7 @@ Pelagia sprang towards her brother.
 “Yes, but not here.﻿… We must escape﻿—Nay, hear me, one moment! dearest sister, hear me! Are you so happy here that you can conceive of no better place? And﻿—and, oh, God! that it may not be true after all!﻿—but is there not a hell hereafter?”
 
 ===Chinese===
+
 「她还在里面么？」
 
 「在又怎样？」
@@ -12027,7 +12148,7 @@ Pelagia sprang towards her brother.
 
 可菲拉蒙凶狠地把她推开，老太太只好让路，阴恻恻地笑着，跟他走进了房间。
 
-佩拉吉娅朝哥哥扑了过来。
+佩拉吉娅朝弟弟扑了过来。
 
 「她肯么？——她肯见我么？」
 
@@ -12115,7 +12236,8 @@ Philammon recoiled with a groan.
 “Better end them here, at once!” said Pelagia, with a gesture of despair, and dashed herself down on the floor.
 
 ===Chinese===
-「可我不知道啊！我并没求着要受洗！残忍、残忍的父母，把我领去做这事！还有上帝！噢，祂为什么要那么早饶恕我？还要进到沙漠里去！我不敢！我不能！你看看我，我是这般娇嫩柔弱！我会冻死饿死的！我会在恐惧与孤独里发疯的！噢！哥哥、哥哥，这难道就是基督徒的福音么？我来找你，是要你教我怎样变得有智慧、善良、受人敬重，可你告诉我的，竟是我所能做的，不过是在此地过这种可怕的苦日子，指望也许能逃避永远的刑罚罢了！可我怎知道自己逃得掉呢？我怎知道自己会不会把自己折磨得够惨呢？我怎知道祂到头来会不会饶恕我呢？米利暗，这是真的么？告诉我，不然我要发疯了！」
+
+「可我不知道啊！我并没求着要受洗！残忍、残忍的父母，把我领去做这事！还有上帝！噢，祂为什么要那么早饶恕我？还要进到沙漠里去！我不敢！我不能！你看看我，我是这般娇嫩柔弱！我会冻死饿死的！我会在恐惧与孤独里发疯的！噢！弟弟、弟弟，这难道就是基督徒的福音么？我来找你，是要你教我怎样变得有智慧、善良、受人敬重，可你告诉我的，竟是我所能做的，不过是在此地过这种可怕的苦日子，指望也许能逃避永远的刑罚罢了！可我怎知道自己逃得掉呢？我怎知道自己会不会把自己折磨得够惨呢？我怎知道祂到头来会不会饶恕我呢？米利暗，这是真的么？告诉我，不然我要发疯了！」
 
 「是真的，」米利暗带着平静的冷笑说道，「这便是拿撒勒人一派的教义里，所谓得救的福音与佳音。」
 
@@ -12135,6 +12257,7 @@ Philammon was about to lift her up, when Miriam caught him by the arm, and in a 
 “So much the better for her, if the recollection of it is to make her no happier than it does already. Better to wake unexpectedly in Gehenna when you die, than to endure over and above the dread of it here. And as for leaving her untaught, on your own showing she has been taught too much already. Wiser it would be in you to curse your parents for having had her baptized, than me for giving her ten years’ pleasure before she goes to the pit of Tophet. Come now, don’t be angry with me. The old Jewess is your friend, revile her as you will. She shall marry this Goth.”
 
 ===Chinese===
+
 菲拉蒙正要扶她起来，米利暗一把抓住他的胳膊，急匆匆地低声说道——「你疯了？你要毁掉你自己的事？你为什么告诉她这些？你为什么不等等——给她希望——给她时间定一定神——给她时间慢慢从情人那里回过味来，而非要像你方才那样，一开头就把她吓坏、惹她厌恶？你胸膛里可有颗男子汉的心么？对那可怜的人儿，没有一句安慰的话，只有地狱、地狱、地狱——先看看你自己下地狱的机会吧！那比你想象的要大得多！」
 
 「再大也不会比我想象的更大！」
@@ -12143,7 +12266,7 @@ Philammon was about to lift her up, when Miriam caught him by the arm, and in a 
 
 「她为什么没人教导？你这恶人。是你教养她的！你把她带大在罪与耻辱之中！你把她受洗时所领的信仰，从她记忆里赶尽杀绝了！」
 
-「倘若那记忆只会使她比方才更不快乐，那对她倒更好些。死时毫无防备地在欣嫩子谷里醒来，总好过在世上还要额外担惊受怕。至于说她没人教导，照你自己所说，她所学到的已经太多了。你倒不如咒你父母不该给她施洗，倒不该咒我给了她十年快活日子，再送她下陀斐特的坑。来吧，别生我的气。这老犹太女人是你的朋友，随你怎么骂她。她会让这桩哥特人的婚事成。」
+「倘若那记忆只会使她比方才更不快乐，那对她倒更好些。死时毫无防备地在欣嫩子谷里醒来，总好过在世上还要额外担惊受怕。至于说她没人教导，照你自己所说，她所学到的已经太多了。你倒不如咒你父母不该给她施洗，倒不该咒我给了她十年快活日子，再送她下陀斐特的坑。来吧，别生我的气。这老犹太女人是你的朋友，随你怎么骂她。她会嫁给这个哥特人。」
 
 ===Original===
 “An Arian heretic!”
@@ -12159,9 +12282,10 @@ Philammon was about to lift her up, when Miriam caught him by the arm, and in a 
 “One as mad as the other!” cried Miriam, in utter perplexity. “Hist! what is that tramp upon the stairs?”
 
 ===Chinese===
+
 「一个阿里乌派的异端！」
 
-「她可以感化他，叫他做个天主教徒，只要你愿意。无论如何，你要赢得她，就得照我的法子来赢。你的机会你已经糟蹋掉了。让我来试我的。佩拉吉娅，宝贝！起来，做个有骨气的女人！我们到楼下去找一剂媚药，给那负心汉灌下去，不出一日，便要叫他为你疯得比你为他疯得还厉害。」
+「她可以感化他，叫他做个大公教会信徒，只要你愿意。无论如何，你要赢得她，就得照我的法子来赢。你的机会你已经糟蹋掉了。让我来试我的。佩拉吉娅，宝贝！起来，做个有骨气的女人！我们到楼下去找一剂媚药，给那负心汉灌下去，不出一日，便要叫他为你疯得比你为他疯得还厉害。」
 
 「不！」佩拉吉娅抬起头来说，「不要春药！不要毒药！」
 
@@ -12285,6 +12409,7 @@ Philammon hesitated one moment.
 “Be there, with a dozen stout monks, tomorrow, an hour after sundown, and take what we give you. After that, the concern is yours, not ours.”
 
 ===Chinese===
+
 「你那些哲学家的疑虑，你自己去理清吧。我已开了口。我想，一个神志清醒的人只能有一个答话，更别说一个疯修士了。」
 
 「王爷，您忘了钱的事，」斯密德笑着说。
@@ -12303,7 +12428,7 @@ Philammon hesitated one moment.
 
 「认得。」
 
-「明日日落之后一个时辰，你带一打壮健的修士到那里去，把我们交给你的接走。此后，这事便是你的，与我们无关了。」
+「明日日落之后一个钟头，你带一打壮健的修士到那里去，把我们交给你的接走。此后，这事便是你的，与我们无关了。」
 
 ===Original===
 “Monks?” said Philammon. “I am at open feud with the whole order.”
@@ -12589,9 +12714,10 @@ So they jested and laughed below, while old Theon, having brought out the very b
 She felt, she hardly knew why, but she felt as clearly as if a god had proclaimed it to her bodily ears, that the crisis of her life was come: that her political and active career was over, and that she must now be content to be for herself, and in herself alone, all that she was, or might become. The world might be regenerated: but not in her day;﻿—the gods restored; but not by her. It was a fearful discovery, and yet hardly a discovery. Her heart had told her for years that she was hoping against hope﻿—that she was struggling against a stream too mighty for her. And now the moment had come when she must either be swept helpless down the current, or, by one desperate effort, win firm land, and let the tide roll on its own way henceforth.﻿ ﻿… Its own way?﻿ ﻿… Not the way of the gods, at least; for it was sweeping their names from off the earth. What if they did not care to be known? What if they were weary of worship and reverence from mortal men, and, self-sufficing in their own perfect bliss, recked nothing for the weal or woe of earth? Must it not be so? Had she not proof of it in everything which she beheld? What did Isis care for her Alexandria? What did Athens care for her Athens?﻿ ﻿… And yet Homer and Hesiod, and those old Orphic singers, were of another mind.﻿ ﻿… Whence got they that strange fancy of gods counselling, warring, intermarrying, with mankind, as with some kindred tribe?
 
 ===Chinese===
-于是他们在楼下谈笑作乐，而老提翁则搬出了最上等的陈年好酒，竟亲自提议——为补救一二——举杯祝「非洲皇帝」圣躬康泰，随即把自己关进书斋，拿一道困扰了他整整一天、连在剧院里都缠着他的一道棘手的天文难题来安抚他那烦乱的心。可希帕蒂娅却独自坐在自己房中，脸埋在双手里，满心万般思绪；满眼是泪。她用笑颜驱走了父亲的忧惧；却无法用笑颜驱走自己的。
 
-她感到——她几乎不知为何——却分明感到，仿佛有位神明已亲口在她耳畔宣告：她一生的转折关头已经到了；她的政治生涯、她的入世功业已经完结，从此她只得甘心为自己而活，单凭自己、在自己之内，做她所是、或所能成的一切。这世界也许会重获新生：但不是在她的日子；——众神也许会复兴：但不是借她之手。这是一个可怖的发现，却又几乎算不得发现。多年来她的心一直告诉她，她是在无望中存指望——是在与一股她抵挡不住的潮流相搏。而此刻到了：她要么无可奈何地被这股洪流卷走，要么拼死一搏，争得一片坚土，从此任那潮流自行其道。……它自行其道？……至少不是众神的道；因为这潮流正在把众神的名号从地上扫除。倘若他们本不愿被人所知呢？倘若他们已厌倦了凡人的敬拜与尊崇，于自身完全的福祉中自满自足，对世间的祸福全不在意呢？必然如此吧？她目之所见，哪一桩不是明证？伊西斯何曾顾念过她的亚历山大城？雅典何曾顾念过她的雅典？……然而荷马与赫西俄德，还有那些古老的俄耳甫斯歌手们，却是另一种心思。……他们那众神与人谋议、交战、互通婚嫁、视人如亲族的奇想，又是从何而来的呢？
+于是他们在楼下谈笑作乐，而老提昂则搬出了最上等的陈年好酒，竟亲自提议——为补救一二——举杯祝「非洲皇帝」圣躬康泰，随即把自己关进书斋，拿一道困扰了他整整一天、连在剧院里都缠着他的一道棘手的天文难题来安抚他那烦乱的心。可希帕蒂娅却独自坐在自己房中，脸埋在双手里，满心万般思绪；满眼是泪。她用笑颜驱走了父亲的忧惧；却无法用笑颜驱走自己的。
+
+她感到——她几乎不知为何——却分明感到，仿佛有位神明已亲口在她耳畔宣告：她一生的转折关头已经到了；她的政治生涯、她的入世功业已经完结，从此她只得甘心为自己而活，单凭自己、在自己之内，做她所是、或所能成的一切。这世界也许会重获新生：但不是在她的日子；——众神也许会复兴：但不是借她之手。这是一个可怖的发现，却又几乎算不得发现。多年来她的心一直告诉她，她是在无望中存指望——是在与一股她抵挡不住的潮流相搏。而此刻到了：她要么无可奈何地被这股洪流卷走，要么拼死一搏，争得一片坚土，从此任那潮流自行其道。……它自行其道？……至少不是众神的道；因为这潮流正在把众神的名号从地上扫除。倘若他们本不愿被人所知呢？倘若他们已厌倦了凡人的敬拜与尊崇，于自身完全的福祉中自满自足，对世间的祸福全不在意呢？必然如此吧？她目之所见，哪一桩不是明证？伊西斯何曾顾念过她的亚历山大城？雅典娜何曾顾念过她的雅典？……然而荷马与赫西俄德，还有那些古老的俄耳甫斯歌手们，却是另一种心思。……他们那众神与人谋议、交战、互通婚嫁、视人如亲族的奇想，又是从何而来的呢？
 
 ===Original===
 "Zeus, father of gods and men.﻿ ﻿…" Those were words of hope and comfort.﻿ ﻿… But were they true? Father of men? Impossible!﻿—not father of Pelagia, surely. Not father of the base, the foul, the ignorant.﻿ ﻿… Father of heroic souls, only, the poets must have meant.﻿ ﻿… But where were the heroic souls now? Was she one? If so, why was she deserted by the upper powers in her utter need? Was the heroic race indeed extinct? Was she merely assuming, in her self-conceit, an honour to which she had no claim? Or was it all a dream of these old singers? Had they, as some bold philosophers had said, invented gods in their own likeness, and palmed off on the awe and admiration of men their own fair phantoms?﻿ ﻿… It must be so. If there were gods, to know them was the highest bliss of man. Then would they not teach men of themselves, unveil their own loveliness to a chosen few, even for the sake of their own honour, if not, as she had dreamed once, from love to those who bore a kindred flame to theirs?﻿ ﻿… What if there were no gods? What if the stream of fate, which was sweeping away their names; were the only real power? What if that old Pyrrhonic notion were the true solution of the problem of the Universe? What if there were no centre, no order, no rest, no goal﻿—but only a perpetual flux, a down-rushing change? And before her dizzying brain and heart arose that awful vision of Lucretius, of the homeless Universe falling, falling, falling, forever from nowhence toward nowhither through the unending ages, by causeless and unceasing gravitation, while the changes and efforts of all mortal things were but the jostling of the dust-atoms amid the everlasting storm.﻿ ﻿…
@@ -12607,7 +12733,8 @@ It could not be! There was a truth, a virtue, a beauty, a nobleness, which could
 There were those once who could tell. Did not Plotinus speak of a direct mystic intuition of the Deity, an enthusiasm without passion, a still intoxication of the soul, in which she rose above life, thought, reason, herself, to that which she contemplated, the absolute and first One, and united herself with that One, or, rather, became aware of that union which had existed from the first moment in which she emanated from the One? Six times in a life of sixty years had Plotinus risen to that height of mystic union, and known himself to be a part of God. Once had Porphyry attained the same glory. Hypatia, though often attempting, had never yet succeeded in attaining to any distinct vision of a being external to herself; though practice, a firm will, and a powerful imagination, had long since made her an adept in producing, almost at will, that mysterious trance, which was the preliminary step to supernatural vision. But her delight in the brilliant, and, as she held, divine imaginations, in which at such times she revelled, had been always checked and chilled by the knowledge that, in such matters, hundreds inferior to her in intellect and in learning﻿—ay, saddest of all, Christian monks and nuns, boasted themselves her equals﻿—indeed, if their own account of their visions was to be believed, her superiors﻿—by the same methods which she employed. For by celibacy, rigorous fasts, perfect bodily quiescence, and intense contemplation of one thought, they, too, pretended to be able to rise above the body into the heavenly regions, and to behold things unspeakable, which nevertheless, like most other unspeakable things, contrived to be most carefully detailed and noised abroad.﻿ ﻿… And it was with a half feeling of shame that she prepared herself that afternoon for one more, perhaps one last attempt, to scale the heavens, as she recollected how many an illiterate monk and nun, from Constantinople to the Thebaid, was probably employed at that moment exactly as she was. Still, the attempt must be made. In that terrible abyss of doubt, she must have something palpable, real; something beyond her own thoughts, and hopes, and speculations, whereon to rest her weary faith, her weary heart.﻿ ﻿… Perhaps this time, at least, in her extremest need, a god might vouchsafe some glimpse of his own beauty.﻿ ﻿… Athene might pity at last.﻿ ﻿… Or, if not Athene, some archetype, angel, demon.﻿ ﻿… And then she shuddered at the thought of those evil and deceiving spirits, whose delight it was to delude and tempt the votaries of the gods, in the forms of angels of light. But even in the face of that danger, she must make the trial once again. Was she not pure and spotless as Athene's self? Would not her innate purity enable her to discern, by an instinctive antipathy, those foul beings beneath the fairest mask? At least, she must make the trial.﻿ ﻿…
 
 ===Chinese===
-从前却有过能分辨之人。波菲利（普罗提诺）岂不曾说过，对神性有一种直接的神秘直觉，一种无激情的灵热，一种灵魂静谧的陶醉——在其中，灵魂超脱了生命、思想、理性，超脱了自己，升到她所默观的对象、那绝对而原始的「太一」面前，与那「一」联合；或者更确切地说，是觉悟到那从她由「一」流溢而出的第一刻起便已存在的联合么？在六十年的生涯里，波菲利曾有六次升到那样神秘联合的高处，自知是上帝的一部分。波菲利（此指其门徒）也曾一度达到同样的荣耀。希帕蒂娅虽然屡屡尝试，却从未能成功地看见任何在她自身以外的存在之清楚异象；尽管修习、坚毅的意志、丰富的想象力，早已使她成为能手，几乎能随心所欲地进入那作为超自然异象之预备步骤的神秘出神状态。可是每逢这种时刻，她沉醉其中、并自视为属神的那些灿烂想象所带给她的欢愉，总被一个念头所抑遏、所冷却：在这一类事上，数以百计在智识与学问上远不如她的人——更有甚者，也是最可悲的，那些基督教的修士与修女——竟敢自称与她不相上下；更有甚者，倘若他们对自己异象的叙述可信的话，竟敢自称胜过了她——所用的，却正是她所用的同一法子。因为借由独身、严苛的禁食、身体完全的静止、对某一意念的凝神默观，他们也曾自称能超脱肉体，升入天界，看见那不可言说之事——然而那些事，正像大多数别的不可言说之事一样，总能被人仔仔细细地分述出来、四处张扬。……那天下午，她预备再做一次——也许是最后一次——攀登诸天的尝试时，想到从君士坦丁堡到底比斯荒漠，不知有多少不识字的修士和修女，此刻大概正和她做着同样的事，她不禁半含羞惭。然而这尝试非做不可。在那可怕的可疑深渊里，她必须抓住某种可触的、真实的东西；某种超越她自己的思想、希望和推测之外的东西，好让她那疲惫的信心、那疲惫的心有所安顿。……也许这一回，至少在她极度的急难中，有哪位神明肯赐她一瞥他自己的荣美。……雅典娜也许终于动了怜悯。……或者，若不是雅典娜，便是某种原型、天使、精灵。……随即她又为此刻想起那些邪恶欺骗的灵而战栗——这些灵以光明天使的形状为乐，专好诱惑迷惑众神的信众。可即便面对这危险，她也必须再试一次。她岂不像雅典娜本身一样贞洁无瑕么？她天赋的纯洁，岂不能凭着一种本能的憎恶，看穿那最美面具之下那些污秽之物么？无论如何，她总得试一试。……
+
+从前却有过能分辨之人。普罗提诺（Plotinus）岂不曾说过，对神性有一种直接的神秘直觉，一种无激情的灵热，一种灵魂静谧的陶醉——在其中，灵魂超脱了生命、思想、理性，超脱了自己，升到她所默观的对象、那绝对而原始的「太一」面前，与那「一」联合；或者更确切地说，是觉悟到那从她由「一」流溢而出的第一刻起便已存在的联合么？在六十年的生涯里，普罗提诺曾有六次升到那样神秘联合的高处，自知是上帝的一部分。波菲利（Porphyry）也曾一度达到同样的荣耀。希帕蒂娅虽然屡屡尝试，却从未能成功地看见任何在她自身以外的存在之清楚异象；尽管修习、坚毅的意志、丰富的想象力，早已使她成为能手，几乎能随心所欲地进入那作为超自然异象之预备步骤的神秘出神状态。可是每逢这种时刻，她沉醉其中、并自视为属神的那些灿烂想象所带给她的欢愉，总被一个念头所抑遏、所冷却：在这一类事上，数以百计在智识与学问上远不如她的人——更有甚者，也是最可悲的，那些基督教的修士与修女——竟敢自称与她不相上下；更有甚者，倘若他们对自己异象的叙述可信的话，竟敢自称胜过了她——所用的，却正是她所用的同一法子。因为借由独身、严苛的禁食、身体完全的静止、对某一意念的凝神默观，他们也曾自称能超脱肉体，升入天界，看见那不可言说之事——然而那些事，正像大多数别的不可言说之事一样，总能被人仔仔细细地分述出来、四处张扬。……那天下午，她预备再做一次——也许是最后一次——攀登诸天的尝试时，想到从君士坦丁堡到底比斯荒漠，不知有多少不识字的修士和修女，此刻大概正和她做着同样的事，她不禁半含羞惭。然而这尝试非做不可。在那可怕的可疑深渊里，她必须抓住某种可触的、真实的东西；某种超越她自己的思想、希望和推测之外的东西，好让她那疲惫的信心、那疲惫的心有所安顿。……也许这一回，至少在她极度的急难中，有哪位神明肯赐她一瞥他自己的荣美。……雅典娜也许终于动了怜悯。……或者，若不是雅典娜，便是某种原型、天使、精灵。……随即她又为此刻想起那些邪恶欺骗的灵而战栗——这些灵以光明天使的形状为乐，专好诱惑迷惑众神的信众。可即便面对这危险，她也必须再试一次。她岂不像雅典娜本身一样贞洁无瑕么？她天赋的纯洁，岂不能凭着一种本能的憎恶，看穿那最美面具之下那些污秽之物么？无论如何，她总得试一试。……
 
 ===Original===
 And so, with a look of intense humility, she began to lay aside her jewels and her upper robes. Then, baring her bosom and her feet, and shaking her golden tresses loose, she laid herself down upon the conch, crossed her hands upon her breast, and, with upturned ecstatic eyes, waited for that which might befall.
@@ -12619,9 +12746,10 @@ She dared not reflect, she dared not hope, she dared not rejoice, lest she shoul
 ---
 
 ===Chinese===
+
 于是，她带着极其谦卑的神情，开始卸下珠宝，脱去外袍。然后，袒露胸膛与双足，抖散一头金发，她在那贝壳形的卧榻上躺下，双手交叠胸前，翻起一对出神的眼，等着那将要临到的事。
 
-她就这样一躺便是几个时辰，眼里渐渐燃起光，胸口起伏，呼吸急促起来：可那一动不动的僵直四肢、那无力的手与足，却全无生命的迹象，正如皮格马利翁的象牙新娘尚未化作血肉之躯之前一般。太阳向其归处沉下；城中的喧声在外面越来越响；兵丁们在楼下饮酒作乐、放声大笑：可一切声响都从她那无意识的耳中穿过，了无痕迹。信心、希望，连理智本身，都押在了这一番登临至高之天的胆大尝试的结局上。而凭着修习有素的意志那持续不断的一股努力——这意志，如神秘派所言，在其自身的「自杀」之中达到至高的德用——她把感官从一切声色之中拘管住，甚至连心念也从一切思绪之中拘管住，毫无保留地自舍、自空地躺着，直到时间与空间的意识都消散了，她似乎觉得自己独自在这深渊之中。
+她就这样一躺便是好几个钟头，眼里渐渐燃起光，胸口起伏，呼吸急促起来：可那一动不动的僵直四肢、那无力的手与足，却全无生命的迹象，正如皮格马利翁的象牙新娘尚未化作血肉之躯之前一般。太阳向其归处沉下；城中的喧声在外面越来越响；兵丁们在楼下饮酒作乐、放声大笑：可一切声响都从她那无意识的耳中穿过，了无痕迹。信心、希望，连理智本身，都押在了这一番登临至高之天的胆大尝试的结局上。而凭着修习有素的意志那持续不断的一股努力——这意志，如神秘派所言，在其自身的「自杀」之中达到至高的德用——她把感官从一切声色之中拘管住，甚至连心念也从一切思绪之中拘管住，毫无保留地自舍、自空地躺着，直到时间与空间的意识都消散了，她似乎觉得自己独自在这深渊之中。
 
 她不敢思量，不敢存望，不敢欢喜，唯恐破了那法术。……她已一次又一次地正是在这一点上破了法术——因着忽然向自己的欢喜或敬畏汹涌地降服；可这一回她的意志稳住了。……她觉不到自己的四肢，听不见自己的呼吸。……一片淡淡的光雾，一张无穷无尽、闪闪发光的薄膜之网，聚拢、散开、联合、消解，在她之上、在她四周。……她是在身内，还是在身外？……
 
@@ -12705,9 +12833,10 @@ On a sudden she was startled by a rustling near; and, looking round, saw close b
 These last words were spoken with so marked a significance, that Hypatia, in spite of her disgust, found herself asking the hag what she meant. She made no answer for a few seconds, but remained looking steadily into her eyes with a glance of fire, before which even the proud Hypatia, as she had done once before, quailed utterly, so deep was the understanding, so dogged the purpose, so fearless the power, which burned within those withered and shrunken sockets.
 
 ===Chinese===
+
 忽然，她被身旁一阵窸窣声惊动；回头一看，只见那犹太老妇就近立在她身后。
 
-「大声喊哪！」那老妪咬牙切齿地嘶声说，语调里满是苦涩的讥诮；「大声喊哪，因为她是一位女神啊。她不是在说话，便是在游荡，要么就是出门去了；再不然，便是她——正如你我有一天都要如此——已经老了，又乖戾又懒得动弹，就像我们大家总有一天都会老成那样。我这漂亮的小姐。怎么！她的淘气娃娃不肯跟她说话，是么？连眼也不肯睁开，因为牵线锈了？好罢，只要她愿意，我们替她另找个新娃娃便是。」
+「大声喊哪！」那老妪咬牙切齿地嘶声说，语调里满是苦涩的讥诮；「大声喊哪，因为她是一位女神啊。她不是在说话，便是在游荡，要么就是出门去了；再不然，便是她已经老了——正如我们大家总有一天都会老那样，我这漂亮的小姐——又乖戾又懒得动弹。怎么！她的淘气娃娃不肯跟她说话，是么？连眼也不肯睁开，因为牵线锈了？好罢，只要她愿意，我们替她另找个新娃娃便是。」
 
 「滚开，老婆子！你闯到这里来是什么意思？」希帕蒂娅跳起来说；可那老妇却若无其事地继续说道——
 
@@ -12737,11 +12866,12 @@ The Jewess saw her advantage in a moment, and ran on, without giving her time to
 "What sort shall it be, then? By glass and water, or by the moonlight on the wall, or by the sieve, or by the meal? By the cymbals, or by the stars? By the table of the twenty-four elements, by which the Empire was promised to Theodosius the Great, or by the sacred counters of the Assyrians, or by the sapphire of the Hecatic sphere? Shall I threaten, as the Egyptian priests used to do, to tear Osiris again in pieces, or to divulge the mysteries of Isis? I could do so, if I chose; for I know them all and more. Or shall I use the ineffable name on Solomon's seal, which we alone, of all the nations of the earth, know? No; it would be a pity to waste that upon a heathen. It shall be by the sacred wafer. Look here!﻿—here they are, the wonder-working atomies! Eat no food this day, except one of these every three hours, and come to me tonight at the house of your porter, Eudaimon, bringing with you the black agate; and then﻿—why then, what you have the heart to see, you shall see!"
 
 ===Chinese===
+
 希帕蒂娅被慑住了；因为有一桩是无可怀疑的——这妇人对自己所说的话信得彻底；而这样一种心境，她见得实在太少了，无怪它以那种压倒一切的同情之力作用于她——这种心境，通常、也许理当，就是以这种力作用于人心的。况且，她这一学派向来是向东方古老民族去寻灵感之初源、去寻那些早已消逝的更强种族的神秘学识的。说不定她如今真已寻到了？
 
 那犹太老妇一眼看出自己占了上风，便不给她留答话的工夫，滔滔地说下去——
 
-「那么要哪一样呢？用玻璃与水，还是用墙上的月光，还是用筛子，还是用麦粉？用铙钹，还是用星辰？用那曾预言帝国将归于伟大的狄奥多西的二十四元素表，还是用亚述人的神圣筹码，还是用赫卡忒法球的蓝宝石？要不要我学埃及祭司从前的样子，威胁说要把奥西里斯再碎尸一次，或是要泄露伊西斯的奥秘？只要我愿意，这些我都做得到；因为我全都知道，还知道更多。或者，要不要我用所罗门之印上那不可言说之名——这名字在天下万族之中唯我们独知？不；把这浪费在一个异教徒身上，未免可惜。就用这圣饼吧。瞧！——在这里，这行奇事的小粒子！今日除了每三个时辰吃一粒之外，什么也不要吃；今夜到你那看门人欧代蒙家里来见我，把那块黑玛瑙带来；到那时——到那时，你心有多大胆，便叫你看见什么！」
+「那么要哪一样呢？用玻璃与水，还是用墙上的月光，还是用筛子，还是用麦粉？用铙钹，还是用星辰？用那曾预言帝国将归于伟大的狄奥多西的二十四元素表，还是用亚述人的神圣筹码，还是用赫卡忒法球的蓝宝石？要不要我学埃及祭司从前的样子，威胁说要把奥西里斯再碎尸一次，或是要泄露伊西斯的奥秘？只要我愿意，这些我都做得到；因为我全都知道，还知道更多。或者，要不要我用所罗门之印上那不可言说之名——这名字在天下万族之中唯我们独知？不；把这浪费在一个异教徒身上，未免可惜。就用这圣饼吧。瞧！——在这里，这行奇事的小粒子！今日除了每三个钟头吃一粒之外，什么也不要吃；今夜到你那看门人欧代蒙家里来见我，把那块黑玛瑙带来；到那时——到那时，你心有多大胆，便叫你看见什么！」
 
 ===Original===
 Hypatia took the wafers, hesitating﻿—
@@ -13101,9 +13231,10 @@ And then, drawing from her bosom the other half of the talisman, she fitted the 
 And she departed to her incantations; while Hypatia threw herself upon her bed at home, and filled the chamber with a long, low wailing, as of a child in pain, until the dreary dawn broke on her shame and her despair. And then she rose, and rousing herself for one great effort, calmly prepared a last oration, in which she intended to bid farewell forever to Alexandria and to the schools.
 
 ===Chinese===
+
 他看见了。在那象征无限舍己的圣记号之下，有怎样的念头如闪电般掠过他心头，我不说；让知其味的人自己去判断吧。可下一刻，他已把那可怜的、受迷惑的少女推开——他一眼便看出，她那拜偶像般的狂喜并非冲着他本人来的——便不顾一切地冲过屋子，寻一条出路。
 
-他在黑暗中摸到一道门——一间屋子——一扇窗——下一刻，他已从二十英尺高处跃入街中，翻了一个滚，摔得青肿流血，却又像安泰俄斯（Antaeus）一样重新站起，焕发出新的气力，朝大主教宅邸飞奔而去。
+他在黑暗中摸到一道门——一间屋子——一扇窗——下一刻，他已从二十英尺高处跃入街中，翻了一个滚，摔得青肿流血，却又像安泰俄斯（Antaeus）一样重新站起，焕发出新的气力，朝宗主教宅邸飞奔而去。
 
 而可怜的希帕蒂娅半昏迷地躺在地上，那犹太女人在一旁看着她流淌的苦泪——那不仅是失望之泪，更是彻底的羞耻之泪。因为菲拉蒙逃跑之际，她认出了那张熟悉的面容；幔子在她眼前揭开了，提昂（Theon）之女的盼望与自尊，从此一去不返。
 
@@ -13113,7 +13244,7 @@ And she departed to her incantations; while Hypatia threw herself upon her bed a
 
 「不知她会不会发现少了一块！说不定，如今她既已明白把它一磨，会出现多么触手可及的大天使，便再也不愿与它作伴了呢。不过，她若是当真想把它夺回去……那么——就让她来与我的气力比一比吧——或者不如说，与一群基督徒暴民比一比。」
 
-说罢，她从怀中取出那符箓的另一半，把两块拼了又拼，反复抚摸，泪眼盈盈地端详，直到确信那道断口仍严丝合缝为止；她不时喃喃自语——「噢，但愿他此刻就在这里！噢，但愿他现在就回来——现在就回来！到明天也许就太迟了！等一等——我去问问那家神像（teraph），它也许知道他在哪儿。……
+说罢，她从怀中取出那符箓的另一半，把两块拼了又拼，反复抚摸，泪眼盈盈地端详，直到确信那道断口仍严丝合缝为止；她不时喃喃自语——「噢，但愿他此刻就在这里！噢，但愿他现在就回来——现在就回来！到明天也许就太迟了！等一等——我去问问那家神像（teraph），它也许知道他在哪儿。……」
 
 于是她去行她的咒术了；而希帕蒂娅则在家中扑倒在床上，发出一阵又长又低的哀号，像一个疼痛的孩子，直到阴郁的晨光破晓，照在她的羞耻与绝望之上。然后她起身，强打起精神作最后一番努力，平静地着手草拟一篇最后的演说——她打算以此向亚历山大城和一切学堂永远告别。
 
@@ -13185,19 +13316,19 @@ In the meanwhile, there had passed up the steps of the Temple a gorgeous line of
 After the monks, the laity began to enter but even then so vast was the crowd, and so dense the crush upon the steps, that before he could force his way into the church, Cyril’s sermon had begun.
 
 ===Chinese===
+
 而他们这差使办得着实不错。尚未动一拳、未交一句恶言，他们便已冲到暴民的前排，以逐出教门相胁，严令双方不但要安宁，而且在即将举行的圣礼完成之前，绝对不许出声；他们又像哨兵一样在敌对的双方之间来回巡视，整整熬了令人疲惫的两个钟头，以此执行他们的命令——到后来连那些兵丁都忍不住啧啧称赏；那位本不大想打、却也不大不想打的护民官（tribune），也对他们这维护公共秩序的可嘉努力说了一番高调的恭维话，却得到一个颇费思量的回答——「他们争战的兵器，本不是属血气的；他们所摔跤的对手，也不是属血气属肉体的，而是那些执政的、掌权的」……这一句回答，那位此时已颇有几分睡意的护民官，觉得还是不去深究为妙。
 
 与此同时，一列华服盛装的教士已登上神庙的台阶，其中最为耀眼的，便是那位大教长庄严的身影。紧随他们之后的，是成千上万的修士，不仅来自亚历山大城和尼特拉（Nitria），也来自附近各城各修院。菲拉蒙在半个多钟头里仍挤不进教堂，望着这股望不到尽头的人流，他完全相信他在亚历山大城常听人夸口的那句话了——埃及当时有一半人口，都进了「修道团体」。
 
 修士之后，平信徒也开始入内；可即便到那时，人群仍旧那么浩大，台阶上仍旧挤得那么密不透风，以至他还未挤进教堂，区利罗的讲道已经开始了。
 
----
-
 ===Original===
 —“What went ye out for to see? A man clothed in soft raiment? Nay, such are in kings’ palaces, and in the palaces of prefects who would needs be emperors, and cast away the Lord’s bonds from them—of whom it is written, that He that sitteth in the heavens laugheth them to scorn, and taketh the wicked in their own snare, and maketh the devices of princes of none effect. Ay, in king’s palaces, and in theatres too, where the rich of this world, poor in faith, deny their covenant, and defile their baptismal robes that they may do honour to the devourers of the earth. Woe to them who think that they may partake of the cup of the Lord and the cup of devils. Woe to them who will praise with the same mouth Aphrodite the fiend, and her of whom it is written that He was born of a pure Virgin. Let such be excommunicate from the cup of the Lord, and from the congregation of the Lord, till they have purged away their sins by penance and by almsgiving. But for you, ye poor of this world, rich in faith, you whom the rich despise, hale before the judgment seats, and blaspheme that holy name whereby ye are called—what went ye out into the wilderness to see? A prophet?—Ay, and more than a prophet—a martyr! More than a prophet, more than a king, more than a prefect whose theatre was the sands of the desert, whose throne was the cross, whose crown was bestowed, not by heathen philosophers and daughters of Satan, deceiving men with the works of their fathers, but by angels and archangels; a crown of glory, the victor’s laurel, which grows forever in the paradise of the highest heaven. Call him no more Ammonius, call him Thaumasius, wonderful! Wonderful in his poverty, wonderful in his zeal, wonderful in his faith, wonderful in his fortitude, wonderful in his death, most wonderful in the manner of that death. Oh thrice blessed, who has merited the honour of the cross itself! What can follow, but that one so honoured in the flesh should also be honoured in the life which he now lives, and that from the virtue of these thrice-holy limbs the leper should be cleansed, the dumb should speak, the very dead be raised? Yes; it were impiety to doubt it. Consecrated by the cross, this flesh shall not only rest in hope but work in power. Approach, and be healed! Approach, and see the glory of the saints, the glory of the poor. Approach, and learn that that which man despises, God hath highly esteemed; that that which man rejects, God accepts; that that which man punishes, God rewards. Approach, and see how God hath chosen the foolish things of this world to confound the wise, and the weak things of this world to confound the strong. Man abhors the cross: The Son of God condescended to endure it! Man tramples on the poor: The Son of God hath not where to lay His head. Man passes by the sick as useless: The Son of God chooses them to be partakers of His sufferings, that the glory of God may be made manifest in them. Man curses the publican, while he employs him to fill his coffers with the plunder of the poor: The Son of God calls him from the receipt of custom to be an apostle, higher than the kings of the earth. Man casts away the harlot like a faded flower, when he has tempted her to become the slave of sin for a season; and the Son of God calls her, the defiled, the despised, the forsaken, to Himself, accepts her tears, blesses her offering, and declares that her sins are forgiven, for she hath loved much; while to whom little is forgiven the same loveth little. …”
 
 ===Chinese===
-——「你们出去，是要看什么？是要看一个穿细软衣服的人么？不，穿细软衣服的人，是在王宫里，在那些一心想做皇帝、将主的捆绑都抛诸脑后的总督的宫里——论到这样的人，经上记着说：那坐在天上的必发笑，主必嗤笑他们；祂要叫恶人陷在自己所设的网罗里，使君王的谋算归于无有。不错，是在王宫里，也在戏园子里——在这世上富足、信心却贫穷的人，在那里背弃自己所立的约，玷污自己受洗的白袍，好去巴结那些吞噬地上之物的 devourers。那些以为可以又喝主的杯、又喝鬼魔之杯的人有祸了。那些愿意用同一张口去称赞鬼魔阿佛洛狄忒（Aphrodite），又称赞那经上记着由童贞女所生之主的人，有祸了。这样的人，当从主的杯中、从主的会众中被分别出来，直到他们以苦修与赒济，把自己的罪涤净为止。至于你们——你们这世上的穷人，却在信上富足；你们这被富足人藐视、被拉到审判台前、被人亵渎那你们所奉之圣名的人——你们出到旷野，是要看什么？是要看先知么？——是的，而且比先知更大——是一位殉道者！比先知更大、比君王更大、比总督更大的一位！他的戏台是沙漠的沙，他的宝座是十字架，他的冠冕不是异教的哲学家和撒但的女儿们所戴的——她们以其祖宗的作为迷惑人——而是众天使与天使长所戴上的；那是一顶荣耀之冠，是得胜者的桂冠，永远长在至高天堂的乐园之中。不要再叫他阿摩尼乌斯，要叫他塔乌马修（Thaumasius）——奇异的！他在贫困上奇异，在热心上奇异，在信心上奇异，在坚忍上奇异，在他的死上奇异，在他死的方式上最为奇异。哦，三倍有福的人，他竟配得十字架本身的尊荣！既如此，接下来岂不自然是：肉身如此蒙尊的人，在他如今所活的那个生命中也必蒙尊；这三倍圣洁的肢体，其大能必使长大麻风的得洁净、哑巴能开口、连死人也要复活？是的；若怀疑此事，便是不敬。既经十字架分别为圣，这肉身便不仅要在盼望中安息，更要在权能中行事。近前来，得医治吧！近前来，看圣徒的荣耀、看穷人的荣耀吧。近前来，学一学：人所藐视的，上帝已看重了；人所弃绝的，上帝收纳了；人所刑罚的，上帝奖赏了。近前来，看看上帝怎样拣选了世上愚拙的，叫有智慧的羞愧；又拣选了世上软弱的，叫那强壮的羞愧。人厌恶十字架：上帝的儿子却屈尊去忍受它！人践踏穷人：上帝的儿子却没有枕头的地方。人把病人当作无用之物从身旁走过：上帝的儿子却拣选他们，与他们一同受苦，好叫上帝的荣耀在他们身上显明出来。人一边咒诅税吏，一边又用他去搜刮穷人的脂膏，装满自己的钱柜：上帝的儿子却把他从税关上呼召出来，立为使徒，高过地上的君王。人把妓女像一朵凋谢的花那样丢掉——当他一时引诱她作了罪的奴仆之后；上帝的儿子却呼召她——那被玷污的、被藐视的、被弃绝的——到祂自己跟前来，悦纳她的眼泪，祝福她所献的，并宣告她的罪已赦免了，因为她爱的多；而那少得赦免的，爱的也少。……」
+
+——「你们出去，是要看什么？是要看一个穿细软衣服的人么？不，穿细软衣服的人，是在王宫里，在那些一心想做皇帝、将主的捆绑都抛诸脑后的总督的宫里——论到这样的人，经上记着说：那坐在天上的必发笑，主必嗤笑他们；祂要叫恶人陷在自己所设的网罗里，使君王的谋算归于无有。不错，是在王宫里，也在戏园子里——在这世上富足、信心却贫穷的人，在那里背弃自己所立的约，玷污自己受洗的白袍，好去巴结那些吞噬大地的饕餮之徒。那些以为可以又喝主的杯、又喝鬼魔之杯的人有祸了。那些愿意用同一张口去称赞鬼魔阿佛洛狄忒（Aphrodite），又称赞那经上记着由童贞女所生之主的人，有祸了。这样的人，当从主的杯中、从主的会众中被分别出来，直到他们以苦修与赒济，把自己的罪涤净为止。至于你们——你们这世上的穷人，却在信上富足；你们这被富足人藐视、被拉到审判台前、被人亵渎那你们所奉之圣名的人——你们出到旷野，是要看什么？是要看先知么？——是的，而且比先知更大——是一位殉道者！比先知更大、比君王更大、比总督更大的一位！他的戏台是沙漠的沙，他的宝座是十字架，他的冠冕不是异教的哲学家和撒但的女儿们所戴的——她们以其祖宗的作为迷惑人——而是众天使与天使长所戴上的；那是一顶荣耀之冠，是得胜者的桂冠，永远长在至高天堂的乐园之中。不要再叫他阿摩尼乌斯，要叫他塔乌马修（Thaumasius）——奇异的！他在贫困上奇异，在热心上奇异，在信心上奇异，在坚忍上奇异，在他的死上奇异，在他死的方式上最为奇异。哦，三倍有福的人，他竟配得十字架本身的尊荣！既如此，接下来岂不自然是：肉身如此蒙尊的人，在他如今所活的那个生命中也必蒙尊；这三倍圣洁的肢体，其大能必使长大麻风的得洁净、哑巴能开口、连死人也要复活？是的；若怀疑此事，便是不敬。既经十字架分别为圣，这肉身便不仅要在盼望中安息，更要在权能中行事。近前来，得医治吧！近前来，看圣徒的荣耀、看穷人的荣耀吧。近前来，学一学：人所藐视的，上帝已看重了；人所弃绝的，上帝收纳了；人所刑罚的，上帝奖赏了。近前来，看看上帝怎样拣选了世上愚拙的，叫有智慧的羞愧；又拣选了世上软弱的，叫那强壮的羞愧。人厌恶十字架：上帝的儿子却屈尊去忍受它！人践踏穷人：上帝的儿子却没有枕头的地方。人把病人当作无用之物从身旁走过：上帝的儿子却拣选他们，与他们一同受苦，好叫上帝的荣耀在他们身上显明出来。人一边咒诅税吏，一边又用他去搜刮穷人的脂膏，装满自己的钱柜：上帝的儿子却把他从税关上呼召出来，立为使徒，高过地上的君王。人把妓女像一朵凋谢的花那样丢掉——当他一时引诱她作了罪的奴仆之后；上帝的儿子却呼召她——那被玷污的、被藐视的、被弃绝的——到祂自己跟前来，悦纳她的眼泪，祝福她所献的，并宣告她的罪已赦免了，因为她爱的多；而那少得赦免的，爱的也少。……」
 
 ===Original===
 Philammon heard no more. With the passionate and impulsive nature of a Greek fanatic, he burst forward through the crowd, towards the steps which led to the choir, and above which, in front of the altar, stood the corpse of Ammonius, enclosed in a coffin of glass, beneath a gorgeous canopy; and never stopping till he found himself in front of Cyril’s pulpit, he threw himself upon his face upon the pavement, spread out his arms in the form of a cross, and lay silent and motionless before the feet of the multitude.
@@ -13305,6 +13436,7 @@ Hypatia trembled from head to foot at the unexpected apparition.… Well; at lea
 "As for Nicaeus and Philolaus, two noble youths, and kinsmen of my own, let it be the business of all who honour you, both private men and magistrates, to see that they return possessors of their just rights."5
 
 ===Chinese===
+
 「叙内西乌斯致哲学家：
 
 「纵使命运不能从我这里夺去一切，可她能夺去的，她必夺去。然而有两样东西，她至少休想从我这里抢走——一是择善而好之，二是扶助受屈之人。但愿上天不容她把我的判断力也连同我其余的一切一并压倒！因此我痛恨不义；这是我能做到的：我也立意要阻止它；可是阻止它的力量，却也在她所夺走的事物之中——而且是在她夺走我的孩子们之前，便已夺走了。……」
@@ -13313,7 +13445,7 @@ Hypatia trembled from head to foot at the unexpected apparition.… Well; at lea
 
 「也曾有一个时候，我尚是朋友们的安慰，你常说我是除我自己之外人人的福分，因为我在贵人面前所得的恩宠，都被我挥霍出去为他人谋益处了。……那双手，那时还是我的。……可如今我已被剥夺得一无所剩：除非你还有什么力量。因为你和美德，我都算作那些谁也不能从我夺走的善物。而你向来是有力量的，此刻也定然有——只要你仍像往日那样高洁地运用它。
 
-「至于尼开乌斯（Nicaeus）和斐洛劳斯（Philolaus），两位高贵的少年，我的亲戚，让凡敬重你的人——无论平民还是官长——都把这视作自己的本分：务必使他们回到祖产、复得他们应得之权。」⁵
+「至于尼开乌斯（Nicaeus）和斐洛劳斯（Philolaus），两位高贵的少年，我的亲戚，让凡敬重你的人——无论平民还是官长——都把这视作自己的本分：务必使他们回到祖产、复得他们应得之权。」
 
 ===Original===
 "Of all who honour me!" said she, with a bitter sigh: and then looked up quickly at Raphael, as if fearful of having betrayed herself. She turned deadly pale. In his eyes was a look of solemn pity, which told her that he knew—not all?—surely not all?
@@ -13531,11 +13663,12 @@ Hypatia was silent.
 "Which I did not tell you! And this, then, caused your air of reserve, and of sly superiority over the woman whom you mocked by calling her your pupil! I little suspected you of so truly Jewish a jealousy! Why, oh why, did you not tell me this?"
 
 ===Chinese===
+
 「我曾对你说，我像第欧根尼（Diogenes）那样出去寻找一个人。我不是答应过你，等我寻着了，你必是第一个听见他的人么？而我已寻着了一个人。」
 
 希帕蒂娅挥了挥她那双美丽的手。「我知道你要说的是谁……那位被钉十字架的。便算如此。我要的不是一个人，而是一位神。」
 
-「怎样的一位神，希帕蒂娅？一位由我们自己理智的种种概念——或者不如说，由对那些概念的种种否定——拼凑而成的神？由无限、永恒、不可见、无感情所拼凑——为何不再加上一条不能不死呢，希帕蒂娅？因为我记得我们向来一致认为，若把德性这种纯属人性的东西归给那位至高者，便是对他的肉欲化的亵渎。」
+「怎样的一位神，希帕蒂娅？一位由我们自己理智的种种概念——或者不如说，由对那些概念的种种否定——拼凑而成的神？由无限、永恒、不可见、无感情所拼凑——为何不再加上一条不死呢，希帕蒂娅？因为我记得我们向来一致认为，若把德性这种纯属人性的东西归给那位至高者，便是对他的肉欲化的亵渎。」
 
 希帕蒂娅沉默不语。
 
@@ -13771,6 +13904,7 @@ Hypatia looked at him with her eyes full of tears.
 And so they both were silent for a while. And Raphael thought solemn thoughts about Victoria, and about ancient signs of Isaiah's, which were to him none the less prophecies concerning The Man whom he had found, because he prayed and trusted that the same signs might be repeated to himself, and a child given to him also, as a token that, in spite of all his baseness, "God was with him."
 
 ===Chinese===
+
 「那又如何？」希帕蒂娅说，把她那双光辉的眼睛直直地盯在他脸上，痛苦地疑惑着，然而——如拉斐尔至死都坚称的那样——也怀着希望与喜乐。
 
 「那么，希帕蒂娅，儿子岂不必与其父同属一种？『雄鹰，』诗人说，『不会生出鸽子来。』除非儿子与父亲完全相像、分毫不差，否则『儿子』这个词岂不只是一个空洞而虚假的比喻？」
@@ -13779,7 +13913,7 @@ And so they both were silent for a while. And Raphael thought solemn thoughts ab
 
 「我们此刻说的不是现在这样的人——荷马的宙斯称他们为田间一切走兽中最可怜的；我们说的——是不是？——是一位完全而原型的儿子，和一位完全而原型的父亲，在一个完全而永恒的世界里，其中既无生长，也无衰败，亦无变迁；我们说的是一种完全而原型的生——这种生，唯一的定义只能是：同类生出其完全的同类？……你沉默了。希帕蒂娅，便沉默罢。……我们攀得太高，已深入那些深渊了。……」
 
-于是两人都沉默了一会儿。拉斐尔肃然想着维多利亚（Victoria），想着以赛亚（Isaiah）古时的预兆——这些预兆对他而言，丝毫不减其为关于他所寻见那『人』的预言，因为他正祈祷并信赖着：同样的预兆也许会再现于他自己，也赐他一个孩子，作为那「上帝与他同在」的凭据——尽管他如此卑劣。
+于是两人都沉默了一会儿。拉斐尔肃然想着维多利亚（Victoria），想着以赛亚（Isaiah）古时的预兆——这些预兆对他而言，丝毫不减其为关于他所寻见那「人」的预言，因为他正祈祷并信赖着：同样的预兆也许会再现于他自己，也赐他一个孩子，作为那「上帝与他同在」的凭据——尽管他如此卑劣。
 
 ===Original===
 But he was a Jew, and a man: Hypatia was a Greek, and a woman—and for that matter, so were the men of her school. To her, the relations and duties of common humanity shone with none of the awful and divine meaning which they did in the eyes of the converted Jew, awakened for the first time in his life to know the meaning of his own scriptures, and become an Israelite indeed. And Raphael's dialectic, too, though it might silence her, could not convince her. Her creed, like those of her fellow-philosophers, was one of the fancy and the religious sentiment, rather than of the reason and the moral sense. All the brilliant cloud-world in which she had revelled for years—cosmogonies, emanations, affinities, symbolisms, hierarchies, abysses, eternities, and the rest of it—though she could not rest in them, not even believe in, them—though they had vanished into thin air at her most utter need—yet—they were too pretty to be lost sight of forever; and, struggling against the growing conviction of her reason, she answered at last—
@@ -13853,6 +13987,7 @@ Hypatia once more shuddered at last night's recollections.
 Raphael stood looking sadly at her, as her whole face sank into utter prostration.
 
 ===Chinese===
+
 「且慢！」她一跃而起：「你要去哪里？」
 
 「趁我未死之前做一点善事，我已作了不少恶。去耕种、栽植、建造，用波斯人的话说，从阿赫里曼（Ahriman）的辖制之下，夺回奥尔穆兹德（Ormuzd）大地的一隅。去与奥苏里亚人（Ausurian）的强盗作战，养活色雷斯人（Thracian）的雇佣兵，从饥饿中救出几个寡妇，从奴役中救出几个孤儿。……也许还要留下一个大卫后裔的儿子，他将比他父亲做更好的犹太人——因为他做更好的基督徒。……奥古斯丁告诉我们，我们在肉体上是要受苦的。……可是，如我回答他的那样，我至今所受的苦实在少之又少，所以我那一份很可能是相当有用的教育，而非别的。再会！」
@@ -13864,8 +13999,6 @@ Raphael stood looking sadly at her, as her whole face sank into utter prostratio
 「啊！她也许本可以教我一些东西——教我，这位哲学家！你本不必怕我。……我如今已无心去劝人改宗了。……噢，拉斐尔·阿本-以斯拉，何必压伤那已折伤的芦苇呢？我的计划已随风飘散，我的学生不值一提，我的美名已经蒙尘，我的良心因想到自己的残忍而沉重不堪。……你若不全知，也很快便会知道得太清楚。……我最后的希望——叙内西乌斯——竟为他自己乞求那本是我要从他得着的希望。……更何况，这一切之外。……还有你！……*你也有份，布鲁图（Brute）！*我何不像从前的尤利乌斯（Julius）那样，把斗篷往脸上一蒙，死去算了！」
 
 拉斐尔悲伤地站在那里看着她，只见她整张脸沉入了彻底的颓丧。
-
----
 
 ===Original===
 
@@ -14071,13 +14204,14 @@ Miriam made interrogative signs, which Pelagia understood as asking her whether 
 "I have watched here all day! They refused me admittance below. Beware of Wulf, of everyone. Do not stir from your chamber. There is a plot to carry you off tonight, and give you up to your brother the monk; you are betrayed; be brave!"
 
 ===Chinese===
+
 终于，一声低低的口哨把她从梦中惊醒。她抬起头。隔着那条窄巷，从对面宅子女儿墙的一个雉堞后面，有明亮的眼睛正向她窥视。她恼怒地挪动身子，想躲开那目光。
 
 口哨声又响了一次，一颗脑袋小心翼翼地从墙头探了出来。……是米利暗（Miriam）。佩拉吉娅四下里仔细望了望，便走上前去。这老妖婆找她做什么？
 
 米利暗做出询问的手势，佩拉吉娅明白那是问她是否独自一人；她才一示意说自己并非独处，米利暗便探出身来，朝她脚边抛过一封系着小石子的信，随即又隐没了。
 
-「我在这里守了一整天！楼下那些人不许我进去。当心沃尔夫·奥维达之子（Wulf），当心每一个人。千万别踏出你的寝居半步。今夜有人设下计谋，要把你劫走，交给你的修士哥哥；你已被人出卖了；要勇敢！」
+「我在这里守了一整天！楼下那些人不许我进去。当心沃尔夫·奥维达之子（Wulf），当心每一个人。千万别踏出你的寝居半步。今夜有人设下计谋，要把你劫走，交给你的修士弟弟；你已被人出卖了；要勇敢！」
 
 ===Original===
 Pelagia read it with blanching cheek and staring eyes; and took, at least, the last part of Miriam's advice. For walking down the stair, she passed proudly through her own rooms, and commanding back the girls who would have stayed her, with a voice and gesture at which they quailed, went straight down, the letter in her hand, to the apartment where the Amal usually spent his midday hours.
@@ -14129,9 +14263,10 @@ As she approached the door, she heard loud voices within. … His!—yes; but Wu
 "A very good thought!" said Wulf, and came out instantly for the purpose of putting it in practice.
 
 ===Chinese===
+
 「奥丁（Odin）啊！我恨不得此刻就在他们中间！」
 
-「且等全城起事。今日若无一場暴乱过去，我便什么都不懂了。财宝都已装上船了，是不是？」
+「且等全城起事。今日若无一场暴乱便过去了，我便什么都不懂了。财宝都已装上船了，是不是？」
 
 「是的，桨船也都齐备了。我整整一上午像马一样在那上面卖力，因为你也不许我干别的。而你说戈德里克·厄门里克之子（Goderic）要到天黑才能从宫里回来！」
 
@@ -14187,6 +14322,7 @@ She could not utter the dreaded name.
 Wulf could not trust himself to speak; but he bowed his head in acquiescence.
 
 ===Chinese===
+
 佩拉吉娅睁大双眼仰望他，仿佛她的心正缓缓领受某个浩大的新念头，那念头之沉重已叫她心智摇摇欲坠。随后她缓缓站起身来。
 
 「他本可以做非洲的皇帝。」
@@ -14198,8 +14334,6 @@ Wulf could not trust himself to speak; but he bowed his head in acquiescence.
 她说不出那个叫她心惊的名字。
 
 沃尔夫不敢信口开河；只得点了点头，表示应承。
-
----
 
 ===Original===
 "Yes—I will go—up into the desert—with Philammon—and you shall never hear of me again. And I will be a nun, and pray for him, that he may be a great king, and conquer all the world. You will tell him why I went away, will you not? Yes, I will go—now, at once—"
@@ -14255,7 +14389,8 @@ She went slowly, firmly, proudly, into the well-known chamber. … She threw her
 "Yes! … Let it be with this, if it must be. And it must be. I cannot bear it! Anything but shame! To have fancied all my life—vain fool that I was!—that everyone loved and admired me, and to find that they were despising me, hating me, all along! Those students at the lecture-room door told me I was despised. The old monk told me so—Fool that I was! I forgot it next day!—For he—he loved me still!—All—how could I believe them, till his own lips had said it? … Intolerable! … And yet women as bad as I am have been honoured—when they were dead. What was that song which I used to sing about Epicharis, who hung herself in the litter, and Leaina, who bit out her tongue, lest the torture should drive them to betray their lovers? There used to be a statue of Leaina, they say, at Athens—a lioness without a tongue. … And whenever I sang the song, the theatre used to rise, and shout, and call them noble and blessed. … I never could tell why then; but I know now!—I know now! Perhaps they may call me noble, after all. At least, they may say 'She was a—a—but she dare die for the man she loved!'.… Ay, but God despises me too, and elates me. He will send me to eternal fire. Philammon said so—though he was my brother. The old monk said so—though he wept as he said it. … The flames of hell forever! Oh, not forever! Great, dreadful God! Not forever! Indeed, I did not know! No one taught me about right and wrong, and I never knew that I had been baptized—Indeed, I never knew! And it was so pleasant—so pleasant to be happy, and praised, and loved, and to see happy faces round me. How could I help it? The birds there who are singing in the darling, beloved court—they do what they like, and Thou art not angry with them for being happy! And Thou wilt not be more cruel to me than to them, great God—for what did I know more than they? Thou hast made the beautiful sunshine, and the pleasant, pleasant world, and the flowers, and the birds—Thou wilt not send me to burn forever and ever? Will not a hundred years be punishment enough—or a thousand? Oh God! is not this punishment enough already—to have to leave him, just as just as I am beginning to long to be good, and to be worthy of him? … Oh, have mercy—mercy—mercy—and let me go after I have been punished enough! Why may I not turn into a bird, or even a worm, and come back again out of that horrible place, to see the sun shine, and the flowers grow once more? Oh, am I not punishing myself already? Will not this help to atone? … Yes—I will die!—and perhaps so God may pity me!"
 
 ===Chinese===
-「好罢！……便用这把剑罢，倘若必须如此。而这是必须的。我受不了啦！什么都能受，唯独耻辱不能！我一生都自以为——我这虚荣的痴人！——人人都爱我、赞赏我，到头来才发现他们一直在轻蔑我、憎恨我！讲学堂门口那些学子曾说我为人所轻。那老修士也曾这样对我说——我这痴人！第二天我便把它忘了！——因为他——他仍然爱我！——是啊——在他们亲口说出之前，我怎能信他们？……不堪忍受！……然而和我一样坏的女人，也曾受过人敬重——当她们死了之后。我从前常唱的那支歌，唱的不是埃皮卡里斯（Epicharis）在肩舆里自缢、莱阿伊娜（Leaina）咬掉了自己的舌头，唯恐酷刑逼她们出卖所爱之人么？据说雅典（Athens）曾有一尊莱阿伊娜的像——一头没有舌头的母狮。……每逢我唱那支歌，满剧院的人都要起立、欢呼，称她们高贵、称她们有福。……那时我总不明白是为了什么；可如今我明白了！——如今我明白了！或许，他们到底也会称我高贵。至少，他们也许会说：『她是个——是个——可是她敢为所爱之人去死！』。……哎呀，可是上帝也鄙弃我、厌弃我。祂要把我送进永火里去。菲拉蒙这样说过——虽则他是我的哥哥。那老修士也这样说过——虽则他说时流了泪。……地狱的烈火，永远、永远！噢，不要永远！伟大而可畏的上帝啊！不要永远！实在的，我原本不知道！没有人教过我何为善恶，我也从不知道自己曾受过洗——实在的，我从来不知道！而那日子多么快活——多么快活啊，做快乐的人、受称赞、受宠爱，看见周围都是快活的面庞。我怎能由得自己呢？那边那个叫我心疼、叫我钟爱的小院里唱歌的鸟儿——它们爱做什么便做什么，它们因快乐，祢并不向它们发怒！伟大的上帝啊，祢对我总不至于比对它们更残酷罢——因为我所知的，哪里比它们多呢？祢造了那美丽的阳光，造了这快活、快活的世界，造了那些花草、那些飞鸟——祢总不至于叫我永永远远地燃烧罢？难道一百年还不够抵罪——或者一千年？噢，上帝啊！眼下这刑罚难道还不够——正当我刚起意要行善、要配得上他，却不得不离开他？……噢，开恩罢——开恩罢——开恩罢——等我受够了刑，便放我走罢！为什么我不能变作一只鸟，甚至一条虫，从那可怖之处再回到世上来，再看一看阳光、再看一看花开？噢，我不是已经在惩罚自己了么？这难道不能稍稍抵罪？……是——我愿意死！——或许上帝见我如此，便会怜悯我！」
+
+「好罢！……便用这把剑罢，倘若必须如此。而这是必须的。我受不了啦！什么都能受，唯独耻辱不能！我一生都自以为——我这虚荣的痴人！——人人都爱我、赞赏我，到头来才发现他们一直在轻蔑我、憎恨我！讲学堂门口那些学子曾说我为人所轻。那老修士也曾这样对我说——我这痴人！第二天我便把它忘了！——因为他——他仍然爱我！——是啊——在他们亲口说出之前，我怎能信他们？……不堪忍受！……然而和我一样坏的女人，也曾受过人敬重——当她们死了之后。我从前常唱的那支歌，唱的不是埃皮卡里斯（Epicharis）在肩舆里自缢、莱阿伊娜（Leaina）咬掉了自己的舌头，唯恐酷刑逼她们出卖所爱之人么？据说雅典（Athens）曾有一尊莱阿伊娜的像——一头没有舌头的母狮。……每逢我唱那支歌，满剧院的人都要起立、欢呼，称她们高贵、称她们有福。……那时我总不明白是为了什么；可如今我明白了！——如今我明白了！或许，他们到底也会称我高贵。至少，他们也许会说：『她是个——是个——可是她敢为所爱之人去死！』。……哎呀，可是上帝也鄙弃我、厌弃我。祂要把我送进永火里去。菲拉蒙这样说过——虽则他是我的弟弟。那老修士也这样说过——虽则他说时流了泪。……地狱的烈火，永远、永远！噢，不要永远！伟大而可畏的上帝啊！不要永远！实在的，我原本不知道！没有人教过我何为善恶，我也从不知道自己曾受过洗——实在的，我从来不知道！而那日子多么快活——多么快活啊，做快乐的人、受称赞、受宠爱，看见周围都是快活的面庞。我怎能由得自己呢？那边那个叫我心疼、叫我钟爱的小院里唱歌的鸟儿——它们爱做什么便做什么，它们因快乐，祢并不向它们发怒！伟大的上帝啊，祢对我总不至于比对它们更残酷罢——因为我所知的，哪里比它们多呢？祢造了那美丽的阳光，造了这快活、快活的世界，造了那些花草、那些飞鸟——祢总不至于叫我永永远远地燃烧罢？难道一百年还不够抵罪——或者一千年？噢，上帝啊！眼下这刑罚难道还不够——正当我刚起意要行善、要配得上他，却不得不离开他？……噢，开恩罢——开恩罢——开恩罢——等我受够了刑，便放我走罢！为什么我不能变作一只鸟，甚至一条虫，从那可怖之处再回到世上来，再看一看阳光、再看一看花开？噢，我不是已经在惩罚自己了么？这难道不能稍稍抵罪？……是——我愿意死！——或许上帝见我如此，便会怜悯我！」
 
 ===Original===
 And with trembling hands she drew the sword from its sheath and covered the blade with kisses.
@@ -14367,11 +14502,12 @@ Philammon saw Raphael rush across the street into the Museum gardens. His last w
 There Philammon awaited a full half-hour. It seemed to him hours, days, years. And yet Raphael did not return: and yet no guards appeared. Was the strange Jew a traitor? Impossible!—his face had shown a desperate earnestness of terror as intense as Philammon’s own.… Yet why did he not return?
 
 ===Chinese===
+
 这么说，阿玛尔（the Amal）带来的消息竟是真的？
 
 菲拉蒙（Philammon）眼看着拉斐尔·阿本-以斯拉（Raphael Aben-Ezra）冲过街心，奔进博物院（Museum）的园林。他临走时留下的话，是命菲拉蒙原地等候；少年听从了他。放拉斐尔出门的黑皮肤看门人带着几分倨傲告诉他：自家女主人谁也不见，任何口信也不收。可菲拉蒙心意已决：他抱怨日头毒辣，悄悄躲到一道扶壁背后，蜷身坐在石板地上，蓄势待发，只待最后一拼。那奴隶瞠目看着他：可他早已见惯了哲学家们种种古怪的行径；便谢过众神，庆幸自己不曾投生到这一种身份里，退回他那看门的小屋，把整件事忘到脑后。
 
-菲拉蒙就在那里足足候了一个半钟头。在他心目中，那仿佛是几个时辰、几日、几年。可拉斐尔仍不回来：也没有卫兵出现。那个奇怪的犹太人莫非是个奸细？绝不可能！——他脸上那一副拼命般的、极其恳切的恐惧之色，与菲拉蒙自己心头之惧同样深切。……可他为何还不回来？
+菲拉蒙就在那里足足候了半个钟头。在他心目中，那仿佛是几个钟头、几日、几年。可拉斐尔仍不回来：也没有卫兵出现。那个奇怪的犹太人莫非是个奸细？绝不可能！——他脸上那一副拼命般的、极其恳切的恐惧之色，与菲拉蒙自己心头之惧同样深切。……可他为何还不回来？
 
 ===Original===
 Perhaps he had found out that the streets were clear; their mutual fears groundless.… What meant that black knot of men some two hundred yards off, hanging about the mouth of the side street, just opposite the door which led to her lecture-room? He moved to watch them: they had vanished. He lay down again and waited.… There they were again. It was a suspicious post. That street ran along the back of the Caesareum, a favourite haunt of monks, communicating by innumerable entries and back buildings with the great Church itself.… And yet, why should there not be a knot of monks there? What more common in every street of Alexandria? He tried to laugh away his own fears. And yet they ripened, by the very intensity of thinking on them, into certainty. He knew that something terrible was at hand. More than once he looked out from his hiding-place—the knot of men were still there;… it seemed to have increased, to draw nearer. If they found him, what would they not suspect? What did he care? He would die for her, if it came to that—not that it could come to that: but still he must speak to her—he must warn her. Passenger after passenger, carriage after carriage passed along the street: student after student entered the lecture-room; but he never saw them, not though they passed him close. The sun rose higher and higher, and turned his whole blaze upon the corner where Philammon crouched, till the pavement scorched like hot iron, and his eyes were dazzled by the blinding glare: but he never heeded it. His whole heart, and sense, and sight, were riveted upon that well-known door, expecting it to open.…
@@ -14437,7 +14573,8 @@ And he struggled in vain to pierce the dense mass of Parabolani and monks, who, 
 Yes. On into the church itself! Into the cool dim shadow, with its fretted pillars, and lowering domes, and candles, and incense, and blazing altar, and great pictures looking from the walls athwart the gorgeous gloom. And right in front, above the altar, the colossal Christ watching unmoved from off the wall, His right hand raised to give a blessing—or a curse?
 
 ===Chinese===
-他拼命想挤进那抚慰弟兄会（parabolani）的修士与修士所结成的人墙——他们与鱼妇和码头工人混作一处，围着他们的猎物又跳又喊：可徒劳无功。然而他所做不到的，另一个比他更弱小的人却做到了——正是那小个子看门人。他不知从何处、不知怎样，竟如从地底钻出一般，狂暴地跃起在人丛最稠密处，操着刀子、牙齿和指甲，像一只狠毒的野猫，朝他心目中的偶像一路撕扑过去。唉！他自己反倒被掀翻在地，从台阶上滚了下去，半死不活地躺在那里痛苦地哭泣；而菲拉蒙已趁势从他身边跃起，冲进了教堂。
+
+他拼命想挤进那抚慰弟兄会（Parabolani）与修士所结成的人墙——他们与鱼妇和码头工人混作一处，围着他们的猎物又跳又喊：可徒劳无功。然而他所做不到的，另一个比他更弱小的人却做到了——正是那小个子看门人。他不知从何处、不知怎样，竟如从地底钻出一般，狂暴地跃起在人丛最稠密处，操着刀子、牙齿和指甲，像一只狠毒的野猫，朝他心目中的偶像一路撕扑过去。唉！他自己反倒被掀翻在地，从台阶上滚了下去，半死不活地躺在那里痛苦地哭泣；而菲拉蒙已趁势从他身边跃起，冲进了教堂。
 
 是的。一直冲进教堂里头去！冲进那清凉昏暗的阴影里，那里有雕花的支柱、低垂的穹顶、摇曳的烛光、袅袅的香烟、烈焰熊熊的祭坛，还有从墙上透过那富丽的昏暗俯视下来的巨幅圣像。而在正前方、祭坛上方，那尊巨大的基督像从墙上冷然俯视，一动不动，祂的右手举起，正要降福——还是降祸？
 
@@ -14459,9 +14596,10 @@ It was over. The shrieks had died away into moans; the moans to silence. How lon
 “To the Cinaron! Burn the bones to ashes! Scatter them into the sea!” And the mob poured past him again.…
 
 ===Chinese===
+
 他被挤在一根柱子上，在那稠密的人丛中动弹不得，只能用双手紧捂双耳。可他捂不住那一声声惨叫！它们何时才会了结？发慈悲的上帝啊，他们究竟在干什么？把她撕成碎片么？是的，而且比那更甚。然而惨叫仍在继续，那尊伟大的基督也仍以那双沉静、令人难以忍受的眼睛俯视着菲拉蒙，不肯转脸而去。在祂的头顶，那道虹彩里写着：「我昨日、今日、直到永远，都是一样的！」菲拉蒙啊，与祂昔日在那犹太地（Judea）时一样么？那么，这些人又是谁，他们又在谁的圣殿里？他双手掩面，恨不得死去。
 
-结束了。惨叫已衰弱为呻吟；呻吟归于寂静。他在那里已经多久？一个时辰，还是一个永恒？谢天谢地，这事总算过去了！为她着想是解脱了——可他们呢？可他们无暇及此，因为穹顶之下又升起了一阵新的呼喊。
+结束了。惨叫已衰弱为呻吟；呻吟归于寂静。他在那里已经多久？一个钟头，还是一个永恒？谢天谢地，这事总算过去了！为她着想是解脱了——可他们呢？可他们无暇及此，因为穹顶之下又升起了一阵新的呼喊。
 
 「到西纳隆（Cinaron）去！把骨头烧成灰！撒到海里去！」那群暴民又从他身边涌过。……
 
@@ -14523,7 +14661,8 @@ Philammon looked up, but could not speak.
 “Then arise, and flee for your life into the farthest corner of the desert, ere the doom of Sodom and Gomorrha fall upon this accursed city. Have you father, mother, brother, sister—ay, cat, dog, or bird for which you care, within its walls?”
 
 ===Chinese===
-有时，痛苦的极其深重反倒是一种恩赐，它仁慈地将我们击晕过去，使我们再不能用思虑来折磨自己。菲拉蒙此刻正是如此。他坐在那里，自己也坐了多久也不知道。
+
+有时，痛苦的极其深重反倒是一种恩赐，它仁慈地将我们击晕过去，使我们再不能用思虑来折磨自己。菲拉蒙此刻正是如此。他坐在那里，自己也不知坐了多久。
 
 「她与众神同在了。」欧代蒙终于说道。
 
@@ -14565,7 +14704,8 @@ He sprang from the steps of the Caesareum, and turned up the street of the Museu
 Alas again! the whole of the dock-quarter was up and out. Every street poured its tide of furious fanatics into the main river; and ere he could reach Pelagia’s house the sun was set, and close behind him, echoed by ten thousand voices, was the cry of “Down with all heathens! Root out all Arian Goths! Down with idolatrous wantons! Down with Pelagia Aphrodite!”
 
 ===Chinese===
-他从凯撒里乌姆的台阶上一跃而起，转入了博物院那条街。唉！那已是一片人头攒动、怒吼如海的汪洋！他们正在劫掠提昂的宅子——那装满了多少记忆的宅子！那可怜的老人或许也已遭了毒手！可是——他的妹妹！他必须救她同逃。他便转进一条横街，想设法挤向前去。
+
+他从凯撒里乌姆的台阶上一跃而起，转入了博物院那条街。唉！那已是一片人头攒动、怒吼如海的汪洋！他们正在劫掠提昂的宅子——那装满了多少记忆的宅子！那可怜的老人或许也已遭了毒手！可是——他的姐姐！他必须救她同逃。他便转进一条横街，想设法挤向前去。
 
 再一声唉！整个码头区的人都倾巢而出。每一条街都把自己那一股狂怒的狂热之徒倾入那主流之中；未等他赶到佩拉吉娅的宅子，日头已经落山，紧贴在他身后，由一万个声音齐声呼应的，是那呼喊：「打倒一切异教徒！铲除一切阿里乌派（Arian）的哥特人（Goth）！打倒拜偶像的淫妇！打倒佩拉吉娅·阿佛洛狄忒（Pelagia Aphrodite）！」
 
@@ -14623,6 +14763,7 @@ But Pelagia only recoiled.
 “I have thought of them this day: and I do not believe you! No—I do not! God is not so cruel as you say! And if He were:—to lose my love, that is hell! Let me burn hereafter, if I do but keep him now!”
 
 ===Chinese===
+
 他追上去：可那老妖婆激切之情把她推拥向前，竟有年轻迈纳德斯（Maenad）一般的力气和脚力。菲拉蒙有一度几乎要从她身边越过。可他记起自己不识路径，便只紧紧跟在后面，让这逃亡者给他领路。
 
 一阶又一阶，他向上追，直到她忽然闪进一扇房门。菲拉蒙顿住。在他头顶几步之上，楼梯口露出了一片露天的夜空。那么他们已经接近屋顶了！又过片刻，那妖婆又从房里蹿出，转身仍要往上逃。菲拉蒙一把抓住她的胳膊，把她摔回那间空房，把她关在门里；便纵身几跃上了屋顶，与佩拉吉娅迎面相遇。
@@ -14633,7 +14774,7 @@ But Pelagia only recoiled.
 
 「不，不，」她低声答道，「我不能，我不能——他已经全原谅我了，全都原谅了！我是永远属于他的了！此刻他正身陷险境，他也许会受伤——啊，天哪！难道你要我做下这等下贱的事，在他危难之际抛弃他么？」
 
-「佩拉吉娅，佩拉吉娅，亲爱的妹妹！」菲拉蒙以哀痛欲绝的声音喊道，「想想罪的刑罚！想想地狱的痛苦！」
+「佩拉吉娅，佩拉吉娅，亲爱的姐姐！」菲拉蒙以哀痛欲绝的声音喊道，「想想罪的刑罚！想想地狱的痛苦！」
 
 「今天我想过这些了：而我不信你那一套！不——我不信！上帝并不像你说的那样残忍！纵然祂果真如此：——失去我所爱，那才是地狱！日后的火烧由它去罢，只要我此刻还能留住他！」
 
@@ -14657,23 +14798,24 @@ Pelagia was silent.
 Pelagia sprang towards her lover: Philammon caught her by the arm for one last despairing appeal: and in a moment, neither knew how, the Goth and the Greek were locked in deadly struggle, while Pelagia stood in silent horror, knowing that a call for help would bring instant death to her brother.
 
 ===Chinese===
+
 菲拉蒙呆立着，浑身发抖。他早年一切疑虑如一道电光闪过心头——那是在神庙洞穴之中，他曾看见那些浓妆艳抹的妇人在那里纵酒作乐，他为之战栗，问自己：她们要这样永远永远地燃烧下去么？
 
 「来！」他再一次喘着气说；他扑倒在她膝前，狂乱地恳求着，把一连串的吻落在她手上：全是徒然。
 
 「这是干什么？」一个声音如雷般喝道；不是米利暗的，而是阿玛尔的。他手无寸铁，却径直朝菲拉蒙扑来。
 
-「不要伤他！」佩拉吉娅尖叫道，「他是我哥哥——我曾跟你说起的那个哥哥！」
+「不要伤他！」佩拉吉娅尖叫道，「他是我弟弟——我曾跟你说起的那个弟弟！」
 
 「他来这里干什么？」阿玛尔喝道，他当即猜中了真相。
 
 佩拉吉娅默然不语。
 
-「我要把我这位信基督的妹妹，从一个阿里乌派异端的罪污拥抱中救出来；我非救她不可，否则便死！」
+「我要把我这位信基督的姐姐，从一个阿里乌派异端的罪污拥抱中救出来；我非救她不可，否则便死！」
 
 「阿里乌派？」阿玛尔笑道，「你不如干脆说异教徒，把实话讲出来罢，年轻的傻瓜！佩拉吉娅，你愿意跟他走么，到那沙堆里去做修女？」
 
-佩拉吉娅朝她的情人扑过去：菲拉蒙抓住她的胳膊，作最后一次绝望的央求：刹那之间，谁也说不清是怎么回事，那哥特人和那希腊人已扭作一团，拼起命来；佩拉吉娅默默惊恐地站着——她知道，只要她一喊救命，便要立刻断送她哥哥的性命。
+佩拉吉娅朝她的情人扑过去：菲拉蒙抓住她的胳膊，作最后一次绝望的央求：刹那之间，谁也说不清是怎么回事，那哥特人和那希腊人已扭作一团，拼起命来；佩拉吉娅默默惊恐地站着——她知道，只要她一喊救命，便要立刻断送她弟弟的性命。
 
 ===Original===
 It was over in a few seconds. The Goth lifted Philammon like a baby in his arms, and bearing him to the parapet, attempted to hurl him into the canal below. But the active Greek had wound himself like a snake around him, and held him by the throat with the strength of despair. Twice they rolled and tottered on the parapet; and twice recoiled. A third fearful lunge—the earthen wall gave way; and down to the dark depths, locked in each other’s arms, fell Goth and Greek.
@@ -14705,9 +14847,10 @@ He alone suspected that Philammon had been there; and shuddering at the thought 
 But all knew that Pelagia had been on the tower; all had seen the Amal go up thither. Where were they now? And why was the little postern gate found open, and shut only just in time to prevent the entrance of the mob?
 
 ===Chinese===
+
 五分钟之后，菲拉蒙浑身湿透、青肿、淌着血，正沿着小巷尽头的水边石阶爬上来。一个妇人从那扇小角门里冲出，站在河岸的边上，双手紧握，向运河里凝望。明月正照在她脸上。那是佩拉吉娅。她看见了他，认出了他，便向后退。
 
-「妹妹！——我的妹妹！原谅我！」
+「姐姐！——我的姐姐！原谅我！」
 
 「杀人凶手！」她尖叫一声，把他伸出的双手一掌打开，发狂般顺着过道奔了上去。
 
@@ -14883,9 +15026,10 @@ The mob had weltered and howled ineffectually around the house for some half-hou
 And then began a murder grim and great. From three different doors issued a line of Goths, whose helmets and mail-shirts made them invulnerable to the clumsy weapons of the mob, and began hewing their way right through the living mass, helpless from their close-packed array. True, they were but as one to ten; but what are ten curs before one lion?… And the moon rose higher and higher, staring down ghastly and unmoved upon that doomed court of the furies, and still the bills and swords hewed on and on, and the Goths drew the corpses, as they found room, towards a dark pile in the midst, where old Wulf sat upon a heap of slain, singing the praises of the Amal and the glories of Valhalla, while the shrieks of his lute rose shrill above the shrieks of the flying and the wounded, and its wild waltz-time danced and rollicked on swifter and swifter as the old singer maddened, in awful mockery of the terror and agony around.
 
 ===Chinese===
+
 那群暴民围着这座宅子徒劳地咆哮鼓噪了约莫半个钟头。可那高耸的院墙——临街的一面只在高层开着几扇窄窗——使这宅子成了一座攻不破的堡垒。忽然，那两扇铁门朝里拉开，向最前排的人显出了那座庭院：在月光下空荡荡、死寂、白惨惨地泛着光。他们一时倒退了几步，怀着一种朦胧的恐怖，唯恐有诈：可后面的人潮仍把他们向前挤压，于是那些杀害希帕蒂娅的凶手便一涌而入，直到院子里挤满了一群窒息的可怜虫，徒然地、狂怒地朝墙和柱子挤压。这时，从两侧拱廊之下，各冲出一队高大甲胄之士，把后续挤入者顶了回去；铁门顺着滑轨再度合拢——亚历山大城的那群野兽，到底落入了陷阱。
 
-于是开始了一场森严浩大的屠杀。从三道不同的门里，鱼贯走出一列列哥特人，他们的头盔和锁子甲使暴民手中笨拙的器械伤不得他们分毫，他们便在这挤作一团、无从施展的人肉之中一路砍杀过去。他们人数诚然不过一以当十；可十只癞皮狗在一头雄狮面前又算得了什么？……月轮愈升愈高，惨白而冷漠地俯视着那座厄运临头的复仇者之庭，阔剑与长刀仍在一路一路砍将下去；哥特人一有空隙便把尸首拖向中央那堆黑黝黝的尸山——老沃尔夫就坐在那一堆被杀之人上头，高唱着阿玛尔的功绩和瓦尔哈拉的荣光；他的琴声其声高亢，盖过了奔逃者和受伤者的惨叫，那狂野的圆舞曲节拍愈跳愈急，那老歌手自己也渐唱渐狂，以一种可怖的戏谑，嘲笑着四围的恐怖与苦痛。
+于是开始了一场森严浩大的屠杀。从三道不同的门里，鱼贯走出一列列哥特人，他们的头盔和锁子甲使暴民手中笨拙的器械伤不得他们分毫，他们便在这挤作一团、无从施展的人肉之中一路砍杀过去。他们人数诚然不过一以当十；可十只癞皮狗在一头雄狮面前又算得了什么？……月轮愈升愈高，惨白而冷漠地俯视着那座厄运临头的复仇者之庭，阔剑与长刀仍在一路一路砍将下去；哥特人一有空隙便把尸首拖向中央那堆黑黝黝的尸山——老沃尔夫就坐在那一堆被杀之人上头，高唱着阿玛尔的功绩和瓦尔哈拉的荣光；他的琴声高亢刺耳，盖过了奔逃者和受伤者的惨叫，那狂野的圆舞曲节拍愈跳愈急，那老歌手自己也渐唱渐狂，以一种可怖的戏谑，嘲笑着四围的恐怖与苦痛。
 
 ===Original===
 And so, by men and purposes which recked not of her, as is the wont of Providence, was the blood of Hypatia avenged in part that night. In part only. For Peter the Reader, and his especial associates, were safe in sanctuary at the Caesareum, clinging to the altar. Terrified at the storm which they had raised, and fearing the consequences of an attack upon the palace, they had left the mob to run riot at its will; and escaped the swords of the Goths to be reserved for the more awful punishment of impunity.
@@ -14901,7 +15045,8 @@ And so, by men and purposes which recked not of her, as is the wont of Providenc
 It was near midnight. Raphael had been sitting some three hours in Miriam's inner chamber, waiting in vain for her return. To recover, if possible, his ancestral wealth; to convey it, without a day's delay, to Cyrene; and, if possible, to persuade the poor old Jewess to accompany him, and there to soothe, to guide, perhaps to convert her, was his next purpose:—at all events, with or without his wealth, to flee from that accursed city. And he counted impatiently the slow hours and minutes which detained him in an atmosphere which seemed reeking with innocent blood, black with the lowering curse of an avenging God. More than once, unable to bear the thought, he rose to depart, and leave his wealth behind: but he was checked again by the thought of his own past life. How had he added his own sin to the great heap of Alexandrian wickedness! How had he tempted others, pampered others in evil! Good God! how had he not only done evil with all his might, but had pleasure in those who did the same! And now, now he was reaping the fruit of his own devices. For years past, merely to please his lust of power, his misanthropic scorn, he had been making that wicked Orestes wickeder than he was even by his own base will and nature; and his puppet had avenged itself upon him! He, he had prompted him to ask Hypatia's hand. … He had laid, half in sport, half in envy of her excellence, that foul plot against the only human being whom he loved… and he had destroyed her! He, and not Peter, was the murderer of Hypatia! True, he had never meant her death. … No; but had he not meant for her worse than death? He had never foreseen. … No; but only because he did not choose to foresee. He had chosen to be a god; to kill and to make alive by his own will and law; and behold, he had become a devil by that very act. Who can—and who dare, even if he could—withdraw the sacred veil from those bitter agonies of inward shame and self-reproach, made all the more intense by his clear and undoubting knowledge that he was forgiven? What dread of punishment, what blank despair, could have pierced that great heart so deeply as did the thought that the God whom he had hated and defied had returned him good for evil, and rewarded him not according to his iniquities? That discovery, as Ezekiel of old had warned his forefathers, filled up the cup of his self-loathing. … To have found at last the hated and dreaded name of God: and found that it was Love! … To possess Victoria, a living, human likeness, however imperfect, of that God; and to possess in her a home, a duty, a purpose, a fresh clear life of righteous labour, perhaps of final victory. … That was his punishment; that was the brand of Cain upon his forehead; and he felt it greater than he could bear.
 
 ===Chinese===
-将近子夜。拉斐尔在米利暗的内室里已坐了约莫三个钟头，徒然等候她归来。他接下来的打算，是要尽可能地取回祖传的家财，毫不耽搁地运往昔兰尼加（Cyrene），并且尽可能地劝说那可怜的犹太老妪随他同行，到那里去安抚她、引导她，或许还能使她归正：无论如何，无论带着钱财与否，都要逃出这座受咒诅的城。他焦躁地数着那把他羁留于此的迟缓的时与分——这里的空气仿佛散发着无辜者鲜血的腥气，弥漫着一位复仇之神那阴沉可怖的咒诅。他不止一次想到这里便忍受不住，起身要走，把钱财丢下不管：可一念及自己往昔的生平，他便又被拦住了。他怎能把自己那份罪，也加到亚历山大城那座巨大的恶堆之上！他怎样引诱过别人、怎样纵容别人作恶！天哪！他岂止是竭尽全力去作恶，他还以那些同样作恶之人为乐！而如今，如今他正在收割自己筹谋的果子。这些年来，只为满足他那权力的贪欲、他那愤世嫉俗的嘲弄，他一直使那个本已邪恶的俄瑞斯忒斯，比他凭着自身卑下的意志与天性所作所为更坏；而他所操纵的傀儡，竟转过来向他报了仇！是他，是他撺掇他去求娶希帕蒂娅的。……是他，一半出于戏谑、一半出于对她美德的嫉恨，对那唯一他所爱着的人设下了那桩肮脏的圈套……于是他毁了她！是希帕蒂娅的凶手，是他，而不是彼得！诚然，他从未想要她的命。……不错；可他岂不是为她筹谋了比死更甚的事么？他从未预见。……不错；那不过是因为他不愿去预见罢了。他拣选了作一个神，凭自己的意志和律法杀人也使人活；看哪，正因这一桩作为，他竟成了一个魔鬼。谁能——谁又敢，纵使他能——揭开那层神圣的幔子，去窥看那因内心的羞愧与自责而生出的痛苦煎熬呢？何况那煎熬还因他清清楚楚、毫无疑义地知道「自己已被赦免」而愈发酷烈。无论是怎样对刑罚的恐惧，怎样一片死寂的绝望，能像这一个念头那样深深刺透那颗伟大的心——那位他一向恨恶、公然顶撞的上帝，竟以善报恶，没有照他的罪孽报应他？这一发现，正如古时以西结警告他列祖的那样，注满了他那自厌自弃的苦杯。……到头来竟寻见了上帝那令人恨恶、令人恐惧的圣名：而发觉那名竟是「爱」！……竟拥有维多利亚（Victoria），那位上帝的一个活的、属人的形像，纵然并不完全；又在她里面拥有了一个家、一份本分、一个志向、一种由义人之劳作所构成的清新的生命，或许还有最终的胜利。……这就是他的刑罚；这就是他额上该隐的印记；他只觉其重，重得他担当不起。
+
+将近子夜。拉斐尔在米利暗的内室里已坐了约莫三个钟头，徒然等候她归来。他接下来的打算，是要尽可能地取回祖传的家财，毫不耽搁地运往昔兰尼加（Cyrene），并且尽可能地劝说那可怜的犹太老妪随他同行，到那里去安抚她、引导她，或许还能使她归正：无论如何，无论带着钱财与否，都要逃出这座受咒诅的城。他焦躁地数着那把他羁留于此的迟缓的时与分——这里的空气仿佛散发着无辜者鲜血的腥气，弥漫着一位复仇之神那阴沉可怖的咒诅。他不止一次想到这里便忍受不住，起身要走，把钱财丢下不管：可一念及自己往昔的生平，他便又被拦住了。他怎能把自己那份罪，也加到亚历山大城那座巨大的恶堆之上！他怎样引诱过别人、怎样纵容别人作恶！天哪！他岂止是竭尽全力去作恶，他还以那些同样作恶之人为乐！而如今，如今他正在收割自己筹谋的果子。这些年来，只为满足他那权力的贪欲、他那愤世嫉俗的嘲弄，他一直使那个本已邪恶的俄瑞斯忒斯，比他凭着自身卑下的意志与天性所作所为更坏；而他所操纵的傀儡，竟转过来向他报了仇！是他，是他撺掇他去求娶希帕蒂娅的。……是他，一半出于戏谑、一半出于对她美德的嫉恨，对那唯一他所爱着的人设下了那桩肮脏的圈套……于是他毁了她！希帕蒂娅的凶手是他，而不是彼得！诚然，他从未想要她的命。……不错；可他岂不是为她筹谋了比死更甚的事么？他从未预见。……不错；那不过是因为他不愿去预见罢了。他拣选了作一个神，凭自己的意志和律法杀人也使人活；看哪，正因这一桩作为，他竟成了一个魔鬼。谁能——谁又敢，纵使他能——揭开那层神圣的幔子，去窥看那因内心的羞愧与自责而生出的痛苦煎熬呢？何况那煎熬还因他清清楚楚、毫无疑义地知道「自己已被赦免」而愈发酷烈。无论是怎样对刑罚的恐惧，怎样一片死寂的绝望，能像这一个念头那样深深刺透那颗伟大的心——那位他一向恨恶、公然顶撞的上帝，竟以善报恶，没有照他的罪孽报应他？这一发现，正如古时以西结警告他列祖的那样，注满了他那自厌自弃的苦杯。……到头来竟寻见了上帝那令人恨恶、令人恐惧的圣名：而发觉那名竟是「爱」！……竟拥有维多利亚（Victoria），那位上帝的一个活的、属人的形像，纵然并不完全；又在她里面拥有了一个家、一份本分、一个志向、一种由义人之劳作所构成的清新的生命，或许还有最终的胜利。……这就是他的刑罚；这就是他额上该隐的印记；他只觉其重，重得他担当不起。
 
 ===Original===
 But at least there was one thing to be done. Where he had sinned, there he must make amends; not as a propitiation, not even as a restitution; but simply as a confession of the truth which he had found. And as his purpose shaped itself, he longed and prayed that Miriam might return, and make it possible.
@@ -14943,9 +15088,10 @@ And springing to him, she clasped him in her arms.
 "His wife and I. He craved for a child, the old miser, and we gave him one—a better one than ever came of his family. But he loved you, accepted you, though he did know all. He was afraid of being laughed at after he was dead—afraid of having it known that he was childless, the old dotard! No—he was right—true Jew in that, after all!"
 
 ===Chinese===
+
 「你的儿子？」
 
-「是的，我的儿子！到底平安了！到底归我了！如今我可证明了！是我腹中生的儿子，虽则不是我誓愿所生的儿子！」她歇斯底里地笑起来。「我的孩子，我的继承人，我为你辛劳聚敛了整整三十三年！快！这是我的钥匙。那只柜里是我全部的契据——我一切所有的，都是你的。你的珠宝安然无恙——同我的一起埋着。那个黑皮肤的妇人，欧代蒙（Eudaimon）的妻子，知道下落。我叫她对着她那小小的木头发过誓保密，她虽是基督徒，倒也信实。你供养她一世富足罢。她藏匿了你可怜的老母亲，保她平安，好亲眼看见她的儿子回家。可别给她那矮小的丈夫一个子儿：那是个坏人，常打她。——去，快去！拿了你的财物，就走罢！……不；再留一刻，就留这小小的一刻——好叫这可怜的老东西，在临死以前，再用她这双眼睛把她的心肝饱看一回！」
+「是的，我的儿子！到底平安了！到底归我了！如今我可证明了！是我腹中生的儿子，虽则不是我誓愿所生的儿子！」她歇斯底里地笑起来。「我的孩子，我的继承人，我为你辛劳聚敛了整整三十三年！快！这是我的钥匙。那只柜里是我全部的契据——我一切所有的，都是你的。你的珠宝安然无恙——同我的一起埋着。那个黑皮肤的妇人，欧代蒙（Eudaimon）的妻子，知道下落。我叫她对着她那小小的木头偶像发过誓保密，她虽是基督徒，倒也信实。你供养她一世富足罢。她藏匿了你可怜的老母亲，保她平安，好亲眼看见她的儿子回家。可别给她那矮小的丈夫一个子儿：那是个坏人，常打她。——去，快去！拿了你的财物，就走罢！……不；再留一刻，就留这小小的一刻——好叫这可怜的老东西，在临死以前，再用她这双眼睛把她的心肝饱看一回！」
 
 「在临死以前？你的儿子？我列祖的上帝啊，米利暗，这一切究竟是什么意思？今早我还是安提阿商人以斯拉的儿子呢！」
 
@@ -15009,11 +15155,12 @@ And he sat down. … "What if this incarnation of all wickedness were really my 
 "Now, let me die! I vowed never to tell this secret but to you: never to tell it to you, until the night I died. Farewell, my son! Kiss me but once—once, my child, my joy! Oh, this makes up for all! Makes up even for that day, the last on which I ever dreamed myself the bride of the Nazarene!"
 
 ===Chinese===
+
 「住口！」拉斐尔说，「我非说不可！母亲！我非说不可！你既爱我，既盼我也爱你，你就回答我！她的死，你有没有份？你说！」
 
 「我不是告诉过你，我早已不是基督徒了么？我若仍是——谁知道我会做出什么事来？我身为犹太人，所敢做的，不过是——我真蠢！我这半天竟忘了那证据——那证据——」
 
-「我不要证据，母亲。你的话已经够了。」拉斐尔说着，便把她的手夹在自己两掌之间，紧紧按在自己发烫的额上。可那老妇人却急急接下去说：「你看！你看你那疯颠时给她的那块黑玛瑙！」
+「我不要证据，母亲。你的话已经够了。」拉斐尔说着，便把她的手夹在自己两掌之间，紧紧按在自己发烫的额上。可那老妇人却急急接下去说：「你看！你看你那疯癫时给她的那块黑玛瑙！」
 
 「你是怎么得来的？」
 
@@ -15033,6 +15180,7 @@ But to his astonishment, instead of the burst of bigoted indignation which he ha
 Why did her head drop heavily upon his shoulder? He turned—a dark stream of blood was flowing from her lips! He sprang to his feet. The girls rushed in. They tore open her shawl, and saw the ghastly wound, which she had hidden with such iron resolution to the last. But it was too late. Miriam the daughter of Solomon was gone to her own place.
 
 ===Chinese===
+
 拉斐尔觉得此时不说，便再无机会了。纵使要因此失尽家财、招来母亲的咒诅，他也非说不可。他不敢抬头看她，只轻声说——
 
 「人们把祂谎报给你听，母亲：可祂自己向你说过谎么？祂没有对我说谎——祂打发我出去到世上寻找一个人，又把我带回到你这里，带来那好消息：那人已经生到世上了。」
@@ -15042,8 +15190,6 @@ Why did her head drop heavily upon his shoulder? He turned—a dark stream of bl
 「是祂遣你来此的么？嗯——这倒更像我从前的那个祂了。……这到底是个壮丽的念头——一个犹太人作天地之王！……好罢——我不久便要知道了。……我曾爱过祂，……也许……也许。……」
 
 她的头为何沉甸甸地倒在他肩头？他一转身——一道暗红的血正从她唇间涌出！他霍地站起。女奴们冲了进来。她们扯开她的披肩，看见了那可怖的伤口——她以那样钢铁般的决心一直隐瞒到末了。可已经太迟了。所罗门的女儿米利暗，已归到她自己的地方去了。
-
----
 
 ===Original===
 
@@ -15143,7 +15289,8 @@ Cyril burst out instantly—
 "Simply that God's kingdom, if it exist at all, must be a sort of kingdom, considering Who is The King of it, which would have established itself without your help some time since; probably, indeed, if the Scriptures of my Jewish forefathers are to be believed, before the foundation of the world; and that your business was to believe that God was King of Alexandria, and had put the Roman law there to crucify all murderers, ecclesiastics included, and that crucified they must be accordingly, as high as Haman himself."
 
 ===Chinese===
-「那么，就让上帝借着他上帝之仆的手来审判他罢。」
+
+「那么，就把他交给上帝之仆，让上帝借此审判他罢。」
 
 「上帝之仆？那个异教徒、叛教的总督？等他补赎了叛教之罪，公开回到教会的怀中，那时再听他未迟：在那以前，他只是魔鬼之仆，不是别的。绝无一个教士要在不信之人的法庭上受罚。《圣经》禁止我们在不义之人面前告状。——任凭世人怎么说罢。我蔑视它和它的统治者。我所要做的，是在这座城里建立上帝的国，我也必作成这事——因为知道除了那已经立好的根基以外，没有人能立别的根基，那根基就是基督。」
 
@@ -15183,13 +15330,12 @@ And without waiting for an answer, Raphael bowed himself out of the august prese
 And now we will leave Alexandria also, and taking a forward leap of some twenty years, see how all other persons mentioned in this history went, likewise, each to his own place.
 
 ===Chinese===
+
 「我说这话时，实在是诚心祝阁下安好。倘若我的想法在您看来稍嫌世俗，您的想法——恕我直言——倒似乎颇有几分无神论的气味；我且诚诚实实地劝您，当心您忙着要建立上帝之国时，却因闭上眼睛不看那些已经立定了的律法，反倒忘了那国度本是什么模样。我并不怀疑，以阁下的大才，您必能建立起来一个什么东西。我所唯独畏惧的，是等到它建成之时，您将惊恐地发现，那竟是魔鬼之国，而不是上帝之国。」
 
 拉斐尔不待回答，便向那位威严之人鞠躬告退，当日即携欧代蒙及其黑人妻子扬帆前往贝勒尼切（Berenice），归到他自己的地方去了；此后的许多年里，他便在那里劳作、扶危济困——一个忧伤而严峻、却又满怀慈爱、且深受众人爱戴的人。
 
 如今，我们也要离开亚历山大城了，向前跨越大约二十年的光阴，看一看本史所记的其余诸人，又怎样一一各归其所。
-
----
 
 ===Original===
 
@@ -15233,7 +15379,8 @@ And so found, in due time, the philosophers as well as the ecclesiastics of Alex
 Twenty years after Hypatia's death, philosophy was flickering down to the very socket. Hypatia's murder was its deathblow. In language tremendous and unmistakable, philosophers had been informed that mankind had done with them; that they had been weighed in the balances, and found wanting; that if they had no better Gospel than that to preach, they must make way for those who had. And they did make way. We hear little or nothing of them or their wisdom henceforth, except at Athens, where Proclus, Marinus, Isidore, and others kept up "the golden chain of the Platonic succession," and descended deeper and deeper, one after the other, into the realms of confusion—confusion of the material with the spiritual, of the subject with the object, the moral with the intellectual; self-consistent in one thing only—namely, in their exclusive Pharisaism utterly unable to proclaim any good news for man as man, or even to conceive of the possibility of such, and gradually looking with more and more complacency on all superstitious which did not involve that one idea, which alone they stated—namely, the Incarnation; craving after signs and wonders, dabbling in magic, astrology, and barbarian fetishisms; bemoaning the fallen age, and barking querulously at every form of human thought except their own; writing pompous biographies, full of bad Greek, worse taste, and still worse miracles. …
 
 ===Chinese===
-希帕蒂娅死后二十年，哲学已奄奄一息，将尽到灯芯的尽头。希帕蒂娅之死，便是它的致命一击。哲学家们已被人用惊天动地、了无疑义的语言告知：人类已与他们了结清账；他们已被放在天平上称过，显出亏欠；倘若他们要传的福音不过如此，便该给有更好福音的人让路。他们确也让了路。此后我们几乎听不见他们和他们那智慧的什么消息了，唯独在雅典，普罗克洛、马里努、伊西多等辈还维系着「柏拉图道统的金链」，一个接一个地往那纷乱之域里越陷越深——把物质与灵性、主体与客体、道德与理智，都搅作一团；他们只在一点上自相一致——就是那种排他的法利赛气，全然无法为「人之所以为人」宣告任何好消息，甚至连构想一下这种可能性也办不到；于是渐渐以越来越自得的眼光，看待一切不涉及那唯一理念——也就是他们唯一宣讲的「道成肉身」——的迷信；他们渴慕神迹奇事，玩弄法术、占星与蛮族的偶像崇拜；他们哀叹衰世，对自家以外一切人类思想的形式都噪噪不休地狂吠；他们写下浮夸的传记，里面满是蹩脚的希腊文、更糟的品味，以及还要糟糕的神迹。……
+
+希帕蒂娅死后二十年，哲学已奄奄一息，将尽到灯芯的尽头。希帕蒂娅之死，便是它的致命一击。哲学家们已被人用惊天动地、了无疑义的语言告知：人类已与他们了结清账；他们已被放在天平上称过，显出亏欠；倘若他们要传的福音不过如此，便该给有更好福音的人让路。他们确也让了路。此后我们几乎听不见他们和他们那智慧的什么消息了，唯独在雅典，普罗克洛、马里努、伊西多等辈还维系着「柏拉图道统的金链」，一个接一个地往那纷乱之域里越陷越深——把物质与灵性、主体与客体、道德与理智，都搅作一团；他们只在一点上自相一致——就是那种排他的法利赛气，全然无法为「人之所以为人」宣告任何好消息，甚至连构想一下这种可能性也办不到；于是渐渐以越来越自得的眼光，看待一切不涉及那唯一理念——也就是他们唯独排斥的「道成肉身」——的迷信；他们渴慕神迹奇事，玩弄法术、占星与蛮族的偶像崇拜；他们哀叹衰世，对自家以外一切人类思想的形式都噪噪不休地狂吠；他们写下浮夸的传记，里面满是蹩脚的希腊文、更糟的品味，以及还要糟糕的神迹。……
 
 ===Original===
 —That last drear mood
@@ -15254,6 +15401,7 @@ Twenty years after Hypatia's death, philosophy was flickering down to the very s
 The last scene of their tragedy was not without a touch of pathos. … In the year 629, Justinian finally closed, by imperial edict, the schools of Athens. They had nothing more to tell the world, but what the world had yawned over a thousand times before: why should they break the blessed silence by any more such noises? The philosophers felt so themselves. They had no mind to be martyrs, for they had nothing for which to testify. They had no message for mankind, and mankind no interest for them. All that was left for them was to take care of their own souls; and fancying that they saw something like Plato's ideal republic in the pure monotheism of the Guebres, their philosophic emperor the Khozroo, and his holy caste of magi, seven of them set off to Persia, to forget the hateful existence of Christianity in that realised ideal. Alas for the facts! The purest monotheism, they discovered, was perfectly compatible with bigotry and ferocity, luxury and tyranny, serails and bowstrings, incestuous marriages and corpses exposed to the beasts of the field and the fowls of the air; and in reasonable fear for their own necks, the last seven Sages of Greece returned home weary-hearted, into the Christian Empire from which they had fled, fully contented with the permission, which the Khozroo had obtained for them from Justinian, to hold their peace, and die among decent people. So among decent people they died, leaving behind them, as their last legacy to mankind, Simplicius's Commentaries on Epictetus's "Enchiridion," an essay on the art of egotism, by obeying which, whosoever list may become as perfect a Pharisee as ever darkened the earth of God. Peace be to their ashes! … They are gone to their own place.
 
 ===Chinese===
+
 ——那最后的阴沉心境，
 
 						嫉妒的怠惰，骄傲的老朽；
@@ -15270,9 +15418,7 @@ The last scene of their tragedy was not without a touch of pathos. … In the ye
 
 						那些没牙的体系，便瑟瑟战栗着进了坟墓。
 
-他们那出悲剧的最后一幕，倒也不是没有一丝动人之处。……公元 629 年，查士丁尼以一道帝国诏书，终于把雅典的各学派尽数关闭。他们再也没有什么可以告诉世人了，所能说的，不过是世人已打着呵欠听过一千遍的那一套：他们又何必再用这种种声响去打破那可称颂的寂静呢？哲学家们自己也有同感。他们无心作殉道者，因为他们压根儿没有可为之作见证的东西。他们对人类没有信息可传，人类对他们也无兴趣可言。他们所剩下的，只是顾全自己的灵魂罢了；于是他们幻想，在迦巴尔人的纯粹一神论里、在他们那位哲学家的皇帝库斯鲁身上、以及他那圣洁的祭司阶层之中，看见了某种像柏拉图的理想国的东西；他们七人便动身前往波斯，要在那已实现的理想之中，忘却基督教那可憎的存在。可惜事实无情！他们发觉，最纯粹的一神论，竟完全可以与偏执和凶残、奢华与专制、深宫与绞索、乱伦的婚姻，以及任凭尸首抛给田野的走兽和天空的飞鸟之事，并行不悖；于是这希腊最后的七位贤人，为了自家脖子的安危起见——这理由也颇为充分——满怀疲惫地回到了他们当初逃出的那个基督教帝国，对库斯鲁替他们从查士丁尼那里求得的那项允诺——闭口不言、在体面的人中间了此残年——已心满意足。他们便这样在体面的人中间死去了，给人类留下的最后遗产，是辛普利西乌斯对爱比克泰德《手册》的注释，一篇论自大之术的文章，凡是唯愿遵循的人，都可借此成为世上最完全的法利赛人，与古来黑暗上帝大地者并无二致。愿他们的骨灰平安！……他们已归到自己的地方去了。
-
----
+他们那出悲剧的最后一幕，倒也不是没有一丝动人之处。……公元 629 年，查士丁尼以一道帝国诏书，终于把雅典的各学派尽数关闭。他们再也没有什么可以告诉世人了，所能说的，不过是世人已打着呵欠听过一千遍的那一套：他们又何必再用这种种声响去打破那可称颂的寂静呢？哲学家们自己也有同感。他们无心作殉道者，因为他们压根儿没有可为之作见证的东西。他们对人类没有信息可传，人类对他们也无兴趣可言。他们所剩下的，只是顾全自己的灵魂罢了；于是他们幻想，在迦巴尔人的纯粹一神论里、在他们那位哲学家的皇帝科斯罗埃斯（库斯鲁）身上、以及他那圣洁的祭司阶层之中，看见了某种像柏拉图的理想国的东西；他们七人便动身前往波斯，要在那已实现的理想之中，忘却基督教那可憎的存在。可惜事实无情！他们发觉，最纯粹的一神论，竟完全可以与偏执和凶残、奢华与专制、深宫与绞索、乱伦的婚姻，以及任凭尸首抛给田野的走兽和天空的飞鸟之事，并行不悖；于是这希腊最后的七位贤人，为了自家脖子的安危起见——这理由也颇为充分——满怀疲惫地回到了他们当初逃出的那个基督教帝国，对科斯罗埃斯替他们从查士丁尼那里求得的那项允诺——闭口不言、在体面的人中间了此残年——已心满意足。他们便这样在体面的人中间死去了，给人类留下的最后遗产，是辛普利西乌斯对爱比克泰德《手册》的注释，一篇论自大之术的文章，凡是唯愿遵循的人，都可借此成为世上最完全的法利赛人，与古来黑暗上帝大地者并无二致。愿他们的骨灰平安！……他们已归到自己的地方去了。
 
 ===Original===
 
@@ -15282,15 +15428,14 @@ Wulf, too, had gone to his own place, wheresoever that may be. He died in Spain,
 
 ===Chinese===
 
-			
-
-沃尔夫·奥维达之子（Wulf the son of Ovida）也归到他自己的地方去了，无论那地方在哪里。他死于西班牙，是年高德劭、享尽尊荣而死，死在阿道夫（Adolf）与普拉西迪娅（Placidia）的宫廷之中。他已将自己的统治权交回他合法的首领之手；并且活到了足以看见戈德里克·厄门里克之子（Goderic the son of Ermenic）和他那些年轻的战友，带着亚历山大城的新妇，在被他们驱逐了汪达尔人和苏维汇人的向阳山坡上安顿下来——成为日后「血统最高贵」的卡斯蒂利亚贵族的祖先。沃尔夫至死是个异教徒，正如他平生那样。普拉西迪娅素来爱他，像她爱一切正直高尚的灵魂那样，曾劝动过他一次接受洗礼。阿道夫亲作他的代父之一；那位老战士正要踏进洗礼池，忽然转过头问主教：他那些异教徒列祖的灵魂如今在哪里？「在地狱里，」那位可敬的主教答道。沃尔夫从洗礼池边退了回来，把熊皮斗篷往身上一裹。……「如果阿道夫不反对，他宁可到他自己的人那里去。」⁶ 于是他未受洗而死，归到他自己的地方去了。
+沃尔夫·奥维达之子（Wulf the son of Ovida）也归到他自己的地方去了，无论那地方在哪里。他死于西班牙，是年高德劭、享尽尊荣而死，死在阿道夫（Adolf）与普拉西迪娅（Placidia）的宫廷之中。他已将自己的统治权交回他合法的首领之手；并且活到了足以看见戈德里克·厄门里克之子（Goderic the son of Ermenic）和他那些年轻的战友，带着亚历山大城的新妇，在被他们驱逐了汪达尔人和苏维汇人的向阳山坡上安顿下来——成为日后「血统最高贵」的卡斯蒂利亚贵族的祖先。沃尔夫至死是个异教徒，正如他平生那样。普拉西迪娅素来爱他，像她爱一切正直高尚的灵魂那样，曾劝动过他一次接受洗礼。阿道夫亲作他的代父之一；那位老战士正要踏进洗礼池，忽然转过头问主教：他那些异教徒列祖的灵魂如今在哪里？「在地狱里，」那位可敬的主教答道。沃尔夫从洗礼池边退了回来，把熊皮斗篷往身上一裹。……「如果阿道夫不反对，他宁可到他自己的人那里去。」 于是他未受洗而死，归到他自己的地方去了。
 
 ===Original===
 Victoria was still alive and busy: but Augustine's warning had come true—she had found trouble in the flesh. The day of the Lord had come, and Vandal tyrants were now the masters of the fair corn-lands of Africa. Her father and brother were lying by the side of Raphael Aben-Ezra, beneath the ruined walls of Hippo, slain, long years before, in the vain attempt to deliver their country from the invading swarms. But they had died the death of heroes: and Victoria was content. And it was whispered, among the downtrodden Catholics, who clung to her as an angel of mercy, that she, too, had endured strange misery and disgrace; that her delicate limbs bore the scars of fearful tortures; that a room in her house, into which none ever entered but herself, contained a young boy's grave; and that she passed long nights of prayer upon the spot, where lay her only child, martyred by the hands of Arian persecutors. Nay, some of the few who, having dared to face that fearful storm, had survived its fury, asserted that she herself, amid her own shame and agony, had cheered the shrinking boy on to his glorious death. But though she had found trouble in the flesh, her spirit knew none. Clear-eyed and joyful as when she walked by her father's side on the field of Ostia, she went to and fro among the victims of Vandal rapine and persecution, spending upon the maimed, the sick, the ruined, the small remnants of her former wealth, and winning, by her purity and her piety, the reverence and favour even of the barbarian conquerors. She had her work to do, and she did it, and was content; and, in good time, she also went to her own place.
 
 ===Chinese===
-维多利亚尚在人世，仍然忙碌不息：可是奥古斯丁（Augustine）的警告已应验了——她在肉身上遇上了患难。主的日子到了，汪达尔的暴君如今是非洲那片美丽麦田之地的主人了。她的父亲和兄弟，多年以前，便已躺在希波（Hippo）倾颓的城垣之下，在拉斐尔·阿本-以斯拉的身旁——他们为试图把祖国从入侵的蜂拥蛮族中拯救出来，徒然捐躯。但他们死得像英雄一样：维多利亚心满意足。在那些受压迫的天主教徒之间，他们视她为仁慈的天使，紧紧依附着她，私下传述说，她也受过奇异的苦难和屈辱；说她纤细的肢体上带着酷刑留下的可怖疤痕；说她家中有一间屋子，除了她自己之外谁也不得而入，里面有一座男孩的坟墓；说她在那地方度过一个个长夜的祷告——她的独生子就葬在那里，是死在阿里乌派逼迫者手中的殉道者。不止如此，在少数敢迎着那场可怖风暴而幸存于其狂怒之下的人里，还有人说，她自己在自身的羞辱与苦痛之中，曾鼓励那退缩的孩子去迎他那荣耀的死。纵然她在肉身上遇上了患难，她的灵却一无所苦。她目光清明，心怀喜乐，一如当年在奥斯提亚（Ostia）的田野上走在父亲身侧之时，她在汪达尔人劫掠与逼迫的受难者中间往来奔走，把往日残存的那一点钱财，花在残废的、患病的、倾家荡产的人身上，并以她的纯洁和敬虔，赢得了连蛮族的征服者也对她敬重青睐。她有她当作的工，她作了，便心满意足；到了时候，她也归到她自己的地方去了。
+
+维多利亚尚在人世，仍然忙碌不息：可是奥古斯丁（Augustine）的警告已应验了——她在肉身上遇上了患难。主的日子到了，汪达尔的暴君如今是非洲那片美丽麦田之地的主人了。她的父亲和兄弟，多年以前，便已躺在希波（Hippo）倾颓的城垣之下，在拉斐尔·阿本-以斯拉的身旁——他们为试图把祖国从入侵的蜂拥蛮族中拯救出来，徒然捐躯。但他们死得像英雄一样：维多利亚心满意足。在那些受压迫的大公教会信徒之间，他们视她为仁慈的天使，紧紧依附着她，私下传述说，她也受过奇异的苦难和屈辱；说她纤细的肢体上带着酷刑留下的可怖疤痕；说她家中有一间屋子，除了她自己之外谁也不得而入，里面有一座男孩的坟墓；说她在那地方度过一个个长夜的祷告——她的独生子就葬在那里，是死在阿里乌派逼迫者手中的殉道者。不止如此，在少数敢迎着那场可怖风暴而幸存于其狂怒之下的人里，还有人说，她自己在自身的羞辱与苦痛之中，曾鼓励那退缩的孩子去迎他那荣耀的死。纵然她在肉身上遇上了患难，她的灵却一无所苦。她目光清明，心怀喜乐，一如当年在奥斯提亚（Ostia）的田野上走在父亲身侧之时，她在汪达尔人劫掠与逼迫的受难者中间往来奔走，把往日残存的那一点钱财，花在残废的、患病的、倾家荡产的人身上，并以她的纯洁和敬虔，赢得了连蛮族的征服者也对她敬重青睐。她有她当作的工，她作了，便心满意足；到了时候，她也归到她自己的地方去了。
 
 ===Original===
 Abbot Pambo, as well as Arsenius, had been dead several years; the abbot's place was filled, by his own dying command, by a hermit from the neighbouring deserts, who had made himself famous for many miles round, by his extraordinary austerities, his ceaseless prayers, his loving wisdom, and, it was rumoured, by various cures which could only be attributed to miraculous powers. While still in the prime of his manhood, he was dragged, against his own entreaties, from a lofty cranny of the cliffs to reside over the Laura of Scetis, and ordained a deacon at the advice of Pambo, by the bishop of the diocese, who, three years afterwards, took on himself to command him to enter the priesthood. The elder monks considered it an indignity to be ruled by so young a man: but the monastery throve and grew rapidly under his government. His sweetness, patience, and humility, and above all, his marvellous understanding of the doubts and temptations of his own generation, soon drew around him all whose sensitiveness or waywardness had made them unmanageable in the neighbouring monasteries. As to David in the mountains, so to him, everyone who was discontented, and everyone who was oppressed, gathered themselves. The neighbouring abbots were at first inclined to shrink from him, as one who ate and drank with publicans and sinners: but they held their peace, when they saw those whom they had driven out as reprobates labouring peacefully and cheerfully under Philammon.
@@ -15302,7 +15447,8 @@ Abbot Pambo, as well as Arsenius, had been dead several years; the abbot's place
 Never was the young abbot heard to speak harshly of any human being. "When thou halt tried in vain for seven years," he used to say, "to convert a sinner, then only wilt thou have a right to suspect him of being a worse man than thyself." That there is a seed of good in all men, a Divine Word and Spirit striving with all men, a gospel and good news which would turn the hearts of all men, if abbots and priests could but preach it aright, was his favourite doctrine, and one which he used to defend, when, at rare intervals, he allowed himself to discuss any subject from the writings of his favourite theologian, Clement of Alexandria. Above all, he stopped, by stern rebuke, any attempt to revile either heretics or heathens. "On the Catholic Church alone," he used to say, "lies the blame of all heresy and unbelief: for if she were but for one day that which she ought to be, the world would be converted before nightfall." To one class of sins, indeed, he was inexorable—all but ferocious; to the sins, namely, of religious persons. In proportion to any man's reputation for orthodoxy and sanctity, Philammon's judgment of him was stern and pitiless. More than once events proved him to have been unjust: when he saw himself to be so, none could confess his mistake more frankly, or humiliate himself for it more bitterly: but from his rule he never swerved; and the Pharisees of the Nile dreaded and avoided him, as much as the publicans and sinners loved and followed him.
 
 ===Chinese===
-这位年轻的院长，从未有人听见他严辞论断过任何人。「你若白白花了七年工夫去感化一个罪人，」他常说，「到那时候，你才有权利疑心他比你更坏。」在一切人里面都有一粒善种，有一位属上帝的道与灵与一切人同在奋争，有一部福音、一条好消息能翻转一切人的心——只要院长和祭司们能传得正确——这是他最钟爱的教义，每逢他难得地允许自己借着最爱读的神学家、亚历山大的克莱门特（Clement）的著作来讨论某一题目时，他便用这话来为它辩护。尤有甚者，凡有人试图咒骂异端或异教徒，他都以严厉的斥责加以阻止。「一切的异端与不信，其咎只在唯独大公教会一身，」他常说，「因为教会只要有一日成为她所当成为的样子，不到天黑世界便都归正了。」唯独对一类罪，他是不留情的——简直是近乎凶猛的；那就是宗教人士所犯的罪。一个人在正统和圣洁上的名声越大，菲拉蒙对他的判断便越严厉、越无情。不止一次，后来的事证明了他判断不公：一旦他发觉自己错了，没有人能比他更坦白地认错，也没有人能比他更为此痛自贬抑：可他的规矩，他从不稍变；尼罗河畔那些法利赛人，惧怕他、回避他，正如税吏和罪人爱他、跟随他一样。
+
+这位年轻的院长，从未有人听见他严辞论断过任何人。「你若白白花了七年工夫去感化一个罪人，」他常说，「到那时候，你才有权利疑心他比你更坏。」在一切人里面都有一粒善种，有一位属上帝的道与灵与一切人同在奋争，有一部福音、一条好消息能翻转一切人的心——只要院长和祭司们能传得正确——这是他最钟爱的教义，每逢他难得地允许自己借着最爱读的神学家、亚历山大的克莱门特（Clement）的著作来讨论某一题目时，他便用这话来为它辩护。尤有甚者，凡有人试图咒骂异端或异教徒，他都以严厉的斥责加以阻止。「一切的异端与不信，其咎唯在大公教会一身，」他常说，「因为教会只要有一日成为她所当成为的样子，不到天黑世界便都归正了。」唯独对一类罪，他是不留情的——简直是近乎凶猛的；那就是宗教人士所犯的罪。一个人在正统和圣洁上的名声越大，菲拉蒙对他的判断便越严厉、越无情。不止一次，后来的事证明了他判断不公：一旦他发觉自己错了，没有人能比他更坦白地认错，也没有人能比他更为此痛自贬抑：可他的规矩，他从不稍变；尼罗河畔那些法利赛人，惧怕他、回避他，正如税吏和罪人爱他、跟随他一样。
 
 ===Original===
 One thing only in his conduct gave some handle for scandal, among the just persons who needed no repentance. It was well known that in his most solemn devotions, on those long nights of unceasing prayer and self-discipline, which won him a reputation for superhuman sanctity, there mingled always with his prayers the names of two women. And, when some worthy elder, taking courage from his years, dared to hint kindly to him that such conduct caused some scandal to the weaker brethren, "It is true," answered he; "tell my brethren that I pray nightly for two women both of them young; both of them beautiful; both of them beloved by me more than I love my own soul; and tell them, moreover, that one of the two was a harlot, and the other a heathen." The old monk laid his hand on his mouth, and retired.
@@ -15338,11 +15484,12 @@ The remainder of his history it seems better to extract from an unpublished frag
 "For in the open grave lay the body of Philammon the abbot: and by his side, wrapped in his cloak, the corpse of a woman of exceeding beauty, such as the Moors had described. Whom embracing straitly, as a brother a sister, and joining his lips to hers, he had rendered up his soul to God; not without bestowing on her, as it seemed, the most holy sacrament; for by the grave-side stood the paten and the chalice emptied of their divine contents.
 
 ===Chinese===
+
 「两位弟兄听了这话，疑心了一会儿：但末了决意前行，到了日落时分，便抵达了上述那座山的山顶。
 
 「在那里，看哪，一大奇事。原来在一个在沙地里新挖的、敞开的坟上，盘旋着一群秃鹫和污秽之鸟，有两只狮子凶猛搏斗，用爪把它们驱开，仿佛在守护坟中所供奉的某一圣物。两位弟兄画了圣十字为印记，壮着胆子上去。于是那两只狮子，仿佛守卫之责已尽，便退去了；给两位弟兄留下了一个他们目瞪口呆、且不禁流泪所看见的景象。
 
-「因为那敞开的坟里，躺着菲拉蒙院长的身体：在他身侧，裹着他的斗篷，是一位美貌非凡的女子的遗体，正如摩尔人所形容的那样。他紧紧搂着她，如兄搂妹，将自己的唇贴在她的唇上，便将灵魂交托与上帝；他似乎还给她分了至圣的圣餐；因为坟旁立着那只圣盘和那只圣杯，里面所盛的圣物都已空了。
+「因为那敞开的坟里，躺着菲拉蒙院长的身体：在他身侧，裹着他的斗篷，是一位美貌非凡的女子的遗体，正如摩尔人所形容的那样。他紧紧搂着她，如弟搂姐，将自己的唇贴在她的唇上，便将灵魂交托与上帝；他似乎还给她分了至圣的圣餐；因为坟旁立着那只圣盘和那只圣杯，里面所盛的圣物都已空了。
 
 ===Original===
 "Having beheld which things awhile in silence, they considered that the right understanding of such matters pertained to the judgment seat above, and was unnecessary to be comprehended by men consecrated to God. Whereon, filling in the grave with all haste, they returned weeping to the Laura, and declared to them the strange things which they had beheld, and whereof I the writer, having collected these facts from sacrosanct and most trustworthy mouths, can only say that wisdom is justified of all her children.
@@ -15354,15 +15501,14 @@ The remainder of his history it seems better to extract from an unpublished frag
 Wherein whether they spoke truth or not, yet their sacrilege did not remain unpunished; for attempting to return homeward toward the sea by way of the Nile, they were set upon while weighed down with wine and sleep, by the country people, and to a man miserably destroyed. But the pious folk, restoring the holy gold to its pristine sanctuary, were not unrewarded: for since that day it grows glorious with ever fresh miracles—as of blind restored to sight, paralytics to strength, demoniacs to sanity—to the honour of the orthodox Catholic Church, and of its ever-blessed saints."
 
 ===Chinese===
+
 「默然观看这事一会儿之后，他们以为，对此类事情的正当理解，乃属天上审判之台所管，并非献身于上帝之人所必须洞悉。于是他们赶紧把坟填上，哭泣着回到劳拉，把所看见的奇事告诉了众人；这些奇事，我作此书的，既是从至圣至可信的口中搜集而来，便只能说：智慧是从她一切儿女得称为义的。
 
-「还有，他们回去之前，有一位弟兄搜索那位圣妇所住的洞穴，发现其中既无食物、亦无家具、又无别物；唯有一只金镯，形制甚大而工艺奇特，上面刻着无人能辨识的异邦文字。这只金镯被带回塞提斯的劳拉，在小礼拜堂中奉献给圣阿妈以作纪念，它所显的功效所行的神迹，便无可置疑地证明了它旧主之圣洁；这名声传遍了整个底比斯荒漠，引来无数求恩的人群到那件圣物之前。可是后来，汪达尔王胡内里克与根塞里克蹂躏非洲，以无数殉道者丰富了天主教会之后，又有些汪达尔种族的流浪蛮族，染有阿里乌派的邪僻，因得势而骄纵，从毛里塔尼亚之地涌入了底比斯地区。他们劫掠焚烧一切修院，凌辱献身的童贞女，末了竟到了塞提斯的修院；在那里他们不仅照例亵渎了祭坛、劫走了圣器，还夺去了那件至圣之物、劳拉首屈一指的荣耀——也就是圣阿妈的金镯——亵渎地声称它原属他们部落中一位战士所有，并把其上所刻的文字作这样的解释——
+「还有，他们回去之前，有一位弟兄搜索那位圣妇所住的洞穴，发现其中既无食物、亦无家具、又无别物；唯有一只金镯，形制甚大而工艺奇特，上面刻着无人能辨识的异邦文字。这只金镯被带回塞提斯的劳拉，在小礼拜堂中奉献给圣阿妈以作纪念，它所显的功效所行的神迹，便无可置疑地证明了它旧主之圣洁；这名声传遍了整个底比斯荒漠，引来无数求恩的人群到那件圣物之前。可是后来，汪达尔王胡内里克与根塞里克蹂躏非洲，以无数殉道者丰富了大公教会之后，又有些汪达尔种族的流浪蛮族，染有阿里乌派的邪僻，因得势而骄纵，从毛里塔尼亚之地涌入了底比斯地区。他们劫掠焚烧一切修院，凌辱献身的童贞女，末了竟到了塞提斯的修院；在那里他们不仅照例亵渎了祭坛、劫走了圣器，还夺去了那件至圣之物、劳拉首屈一指的荣耀——也就是圣阿妈的金镯——亵渎地声称它原属他们部落中一位战士所有，并把其上所刻的文字作这样的解释——
 
-『乃阿玛尔里克·阿玛尔之子、斯密德·特罗尔之子，造我。』
+『为阿玛尔之子阿玛尔里克，特罗尔之子斯密德造我。』
 
 他们这话是真是假，姑且不论；可他们的亵渎并未逃脱惩罚：他们试图由尼罗河取道回乡到海边去，途中因酒醉沉睡而身重不支，被乡民袭杀，无一幸免，死状甚惨。而那些敬虔之人将圣金归还于其原初的圣所，也未不得报：因为自那日以来，它便以日新又新的神迹大放荣光——瞎子复明、瘫子有力、疯人复常——以归荣耀于正统的大公教会，及其中永远蒙福的众圣徒。」
-
----
 
 ===Original===
 So be it. Pelagia and Philammon, like the rest, went to their own place; to the only place where such in such days could find rest; to the desert and the hermit's cell, and then forward into that fairy land of legend and miracle, wherein all saintly lives were destined to be enveloped for many a century thenceforth.

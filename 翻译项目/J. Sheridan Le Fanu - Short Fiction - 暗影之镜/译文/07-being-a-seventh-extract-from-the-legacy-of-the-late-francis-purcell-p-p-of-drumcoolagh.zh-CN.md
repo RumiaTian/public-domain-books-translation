@@ -104,7 +104,7 @@ The room was so obscure that nothing further of the appearance of the figure cou
 There was an air of gravity and importance about the garb of this person, and something indescribably odd, I might say awful, in the perfect, stone-like movelessness of the figure, that effectually checked the testy comment which had at once risen to the lips of the irritated artist. He therefore, as soon as he had sufficiently recovered the surprise, asked the stranger, civilly, to be seated, and desired to know if he had any message to leave for his master.
 
 ===Chinese===
-一声短促而突兀的笑，就在他耳畔惊雷般地近处响起，立刻答了这一句咒诅。
+一声短促而突兀的笑，就在他耳畔近得惊人之处响起，立刻答了这一句咒诅。
 
 画家猛地转过身，这才头一回发觉，自己的劳作竟一直被一个陌生人注视着。
 
@@ -510,7 +510,7 @@ Months passed away, and, contrary to his expectation, and, indeed, to the direct
 Mynher Vanderhausen’s direction in Rotterdam he was fully possessed of. After some irresolution he finally determined to journey thither﻿—a trifling undertaking, and easily accomplished﻿—and thus to satisfy himself of the safety and comfort of his ward, for whom he entertained an honest and strong affection.
 
 ===Chinese===
-次日一清早，便从城中各处送来给罗丝的厚礼——丝绸、丝绒、珠宝之类；另有一只寄给杰拉德·道的包裹，拆开一看，乃是一纸正式誊就的婚书：立婚书人，鹿特丹布姆码头（Boom-quay）之威尔肯·范德豪森，与莱顿之罗丝·费尔德考斯特——杰拉德·道之甥女，杰拉德·道为画艺一道的师父，亦系同城之人；婚书之中，范德豪森承诺给新娘置办的财产，远比他先前令其监护人所以为的可能数目更为阔绰，并且将以最无可挑剔的方式，将这笔财产划归新娘名下——这笔银钱，便交到杰拉德·道本人手里保管。
+次日一清早，便从城中各处送来给罗丝的厚礼——丝绸、丝绒、珠宝之类；另有一只寄给杰拉德·道的包裹，拆开一看，乃是一纸正式誊就的婚书：立婚书人，鹿特丹布姆码头（Boom-quay）之威尔肯·范德豪森，与莱顿之罗丝·费尔德考斯特——杰拉德·道之甥女，杰拉德·道为画师，亦系同城之人；婚书之中，范德豪森承诺给新娘置办的财产，远比他先前令其监护人所以为的可能数目更为阔绰，并且将以最无可挑剔的方式，将这笔财产划归新娘名下——这笔银钱，便交到杰拉德·道本人手里保管。
 
 我并无什么缠绵悱恻的场面可写，没有监护人的冷酷，没有被监护人的慷慨大义，也没有情人的肝肠寸断。我所要记录的，不过是一桩琐屑、轻浮、见利忘义的勾当。在我们方才所述的初次会面之后不出一周，那纸婚约便已践约成礼，而沙尔肯眼睁睁地瞧着那个他纵冒一切风险也势在必得的奖品，被他那可怕的对手得意洋洋地夺走了。
 
@@ -674,7 +674,7 @@ One *last* shriek, so long and piercing and agonised as to be scarcely human, sw
 
 “上帝啊，不要去，亲爱的叔父！”那不幸的姑娘尖叫道；同时她从床上一跃而起，追了上去，想一把抓住他，把他留住。
 
-然而这一句警告来得太迟了，因为他前脚刚刚迈出门槛，他的甥女刚刚来不及地把那句惊叫叫出口，那扇隔开两屋的门，便在他身后猛烈地合上了，像是被一阵强风砰然吹拢。
+然而这一句警告来得太迟了，因为他前脚刚刚迈出门槛，他的甥女还未来得及发出那声惊呼，那扇隔开两屋的门，便在他身后猛烈地合上了，像是被一阵强风砰然吹拢。
 
 沙尔肯和他一齐冲到那门前，可他们两个合力拼了命，也撼不动那门分毫。
 
@@ -728,7 +728,7 @@ Abundance of costly antique furniture was disposed about the room, and in one co
 
 一种敬畏，一种无法抵挡的深切关注，促使他追随那个幽灵——倘若那真是个幽灵的话。她下了石阶——他跟着；向左一拐，穿过一段狭窄的甬道，她领着他——令他万分惊讶地——走进了一间屋子，那屋子看上去竟是一间老式的荷兰内室，正如杰拉德·道的画作所使之不朽的那一类屋子。
 
-屋里四下摆满了大量的贵重古式家具，一个角落里立着一张四柱床，床围子围着厚厚的黑布帷幔；那身影屡屡转过身来，朝他挂着那一抹同样的促狭笑意；待她走到床边，便拉开帷幔，把手中所擎的灯朝床里一照，便给那位惊骇万状的画家，照出了端端正正坐在床上的、范德豪森那一身青灰色的、恶魔般的身形。沙尔肯刚一瞧见，便昏倒在地上，直躺到次日清晨，才被奉命来封闭通往墓穴甬道的人发现。他躺在相当宽敞的一间耳房里，那间耳房已久无人搅扰，他倒在一口大棺材旁边，那棺材用几根小石柱支起来，以保不受虫豸侵蚀。
+屋里四下摆满了大量的贵重古式家具，一个角落里立着一张四柱床，床围子围着厚厚的黑布帷幔；那身影屡屡转过身来，朝他挂着那一抹同样的促狭笑意；待她走到床边，便拉开帷幔，把手中所擎的灯朝床里一照，便给那位惊骇万状的画家，照出了端端正正坐在床上的、范德豪森那一身青灰色的、恶魔般的身形。沙尔肯刚一瞧见，便昏倒在地上，直躺到次日清晨，才被奉命来封闭通往墓穴甬道的人发现。他躺在墓穴中一间相当宽敞的墓室侧间里，那侧间已久无人搅扰，他倒在一口大棺材旁边，那棺材用几根小石柱支起来，以保不受虫豸侵蚀。
 
 ===Original===
 To his dying day Schalken was satisfied of the reality of the vision which he had witnessed, and he has left behind him a curious evidence of the impression which it wrought upon his fancy, in a painting executed shortly after the event we have narrated, and which is valuable as exhibiting not only the peculiarities which have made Schalken’s pictures sought after, but even more so as presenting a portrait, as close and faithful as one taken from memory can be, of his early love, Rose Velderkaust, whose mysterious fate must ever remain matter of speculation.

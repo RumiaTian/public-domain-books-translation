@@ -308,7 +308,7 @@ The footsteps grew louder, and Roger came racing round the bend to his master’
 
 脚步声愈来愈响，罗杰转过弯道飞奔而来救主。他看清眼前的光景，蓦地顿住，怔怔地望着西蒙。
 
-“去把我鞍袋里的绳索取来，”西蒙镇定地吩咐，“快去，对谁也不许吐露半个字。”
+“去把你鞍袋里的绳索取来，”西蒙镇定地吩咐，“快去，对谁也不许吐露半个字。”
 
 ===Original===
 With another astonished glance at the weeping girl, Roger turned and ran back through the wood. When he reappeared it was with a coil of stout rope which was one of the things that Simon always carried with him in case he should come upon robbers on the road. He went with it to Simon, and between them they trussed the swearing, groaning man, deftly and securely.
@@ -336,7 +336,7 @@ Without the faintest hesitation Simon slit open one and spread out the crackling
 ===Chinese===
 西蒙全不理会，从囊中取出三四个纸包。每一包都封着火漆，他端详那印玺，双眼眯成两道细缝，朝脚下那人投去洞穿的一瞥。因为那印玺分明是已故国王理查二世（Richard the Second）的玺印——格伦道尔（Glyndourdy）正是为他而战，霍茨波也为之殒命。头一个纸包写给一位男爵，此人住在离蒙利斯不足十英里处，西蒙与他相熟。其余几包皆写给居于诺福克（Norfolk）或剑桥（Cambridge）一带的贵族。
 
-西蒙毫不犹豫，裁开其中一封，抖开簌簌作响的信笺。信写得体面堂皇，向克劳堡男爵（Baron of Crowburg）大人——蒙上帝恩宠的理查王的忠贞臣工——郑重担保：尽管篡位者亨利·博林布鲁克（Henry Bolingbroke），即所谓英格兰的亨利四世，散布国王薨逝的谎言，理查王实则尚在人间，新近遁入苏格兰（Scotland），不日即将现身，届时召天下忠义之士齐聚麾下，废黜恶魔博林布鲁克及其子蒙茅斯的亨利。凡此种种，写信人皆可作证，因他亲眼见过那位蒙福的国王，并与之亲口交谈——论知遇圣颜，谁又胜得过他？先王御宇之时，他正是寝宫侍臣（gentleman of the bedchamber）。大人若对这一真相仍存疑虑，只消细察这羊皮纸上的玺印，定能认出那正是理查国王的御玺。此类言语尚有许多，信末署名“塞尔”（Serle），落款日期在一个月前。署名之下另有一行涂鸦，西蒙细看，认出写的是“Richard R.”。
+西蒙毫不犹豫，裁开其中一封，抖开簌簌作响的信笺。信写得体面堂皇，向克劳堡男爵（Baron of Crowburg）大人——蒙上帝恩宠的理查王的忠贞臣工——郑重担保：尽管篡位者亨利·博林布鲁克（Henry Bolingbroke），即所谓英格兰的亨利四世，散布国王薨逝的谎言，理查王实则尚在人间，新近遁入苏格兰（Scotland），不日即将现身，届时召天下忠义之士齐聚麾下，废黜恶魔博林布鲁克及其子蒙茅斯的亨利。凡此种种，写信人皆可作证，因他亲眼见过那位蒙福的国王，并与之亲口交谈——论知遇圣颜，谁又胜得过他？先王御宇之时，他正是寝宫侍臣（gentleman of the bedchamber）。大人若对这一真相仍存疑虑，只消细察这羊皮纸上的玺印，定能认出那正是理查国王的御玺。此类言语尚有许多，信末署名“塞尔”（Serle），落款日期在一个月前。署名之下另有一行涂鸦，西蒙细看，认出写的是“理查王”（Richard R.）。
 
 ===Original===
 He folded the letter carefully, and together with the others put it back into the pouch, tucking the whole away into his own tunic. In his journeyings here and there some faint rumours had come to his ears of the late King’s being still alive, in Scotland, with a great force of French and Scots waiting to cross the border. He had paid no attention to the tale, thinking it but a fantastic belief of the common folk, but this letter warned him that there was more in it than that. He realised that he had surprised a pretty plot, and his eyes kindled a little at the knowledge. He turned and beckoned to Roger, who was trying to comfort the girl.

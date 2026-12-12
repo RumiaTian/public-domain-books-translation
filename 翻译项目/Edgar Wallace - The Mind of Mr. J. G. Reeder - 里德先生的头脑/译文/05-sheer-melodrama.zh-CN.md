@@ -10,11 +10,11 @@ Mr. Reeder discovered all about Tommy’s depot in his spare time, and reported 
 He left the inspector to make all the arrangements, and amongst those who learnt of the projected coup was a certain detective officer who made more money from questionable associations than he did from Government. This officer “blew” the raid to Tommy, and when Mr. Reeder and his bold men arrived at Golders Green, there was Tommy and three friends playing a quiet game of auction bridge, and the only Treasury notes discoverable were veritable old masters.
 
 ===Chinese===
-策划突袭汤米·芬纳洛（Tommy Fenalow）伪钞铺子、并把除行动队人员组成之外的一切细节都打理周详的，正是里德先生。汤米在戈尔德斯格林（Golders Green）设着一处仓库，受信任的主顾从四方前来，每一百英镑国库券收 7 英镑 10 先令，每一千英镑收 70 英镑。只有专家才分辨得出汤米的钞票同财政部授权印制的国库券有什么两样：棕、绿两色深浅无误，编号属于已发行序列，纸张也分毫不差。这些钞票在德国印制，每千张成本3英镑，汤米坐享的是百分之几千的利润。
+策划突袭汤米·芬纳洛（Tommy Fenalow）伪钞铺子、并把除行动队人员组成之外的一切细节都打理周详的，正是里德先生。汤米在戈尔德斯格林（Golders Green）设着一处仓库，受信任的主顾从四方前来，每一百英镑国库券收 7 英镑 10 先令，每一千英镑收 70 英镑。只有专家才分辨得出汤米的钞票同财政部授权印制的国库券有什么两样：棕、绿两色深浅无误，编号属于已发行序列，纸张也分毫不差。这些钞票在德国印制，每千张成本 3 英镑，汤米坐享的是百分之几千的利润。
 
 里德先生利用闲暇把汤米那处仓库的底细查了个通透，将此事呈报给他的上司——检察总长（Director of Public Prosecutions）。从白厅到苏格兰场（Scotland Yard）不过两分钟脚程，这消息传递得也恰恰只用了这点工夫。
 
-“带上格雷亚什（Greyash）探长，亲自督办这次突袭。”——这便是上司的指示。
+“带上格雷亚什探长（Inspector Greyash），亲自督办这次突袭。”——这便是上司的指示。
 
 具体安排他都交给了探长去办，而在风闻这次筹划中行动的人里，有一名警探，他从不清白的交际中捞到的钱比政府发给他的薪水还多。这位警探把突袭行动“漏”给了汤米。待里德先生带着他那些勇猛的部下赶到戈尔德斯格林，只见汤米正同三位朋友安安静静打着一局竞叫桥牌，而能搜出来的国库券，张张都是不折不扣的真旧票。
 
@@ -76,7 +76,7 @@ He was a general practitioner of crime, with a leaning towards specialisation in
 During Mr. Ras Las Punjabi’s brief rest in Poona, the police commissioner sahib, whose unromantic name was Smith, married a not very good-looking girl with a lot of money. Smith Sahib knew that beauty was only skin deep and that she had a kind heart, which is notoriously preferable to the garniture of coronets. It was honestly a love match. Her father owned jute mills in Calcutta, and on festive occasions, such as the Governor-General’s ball, she carried several lakhs of rupees on her person; but even rich people are loved for themselves alone.
 
 ===Chinese===
-拉斯·拉尔·旁遮普在印度警界享有盛名，公认为印度有史以来所出产的最聪明的土著罪犯。除了在浦那（Poona）监狱短期服刑一回，拉斯·拉尔从未见识过监狱的内部。他在土人圈子里的名望大到这般地步：那段短短的囹圄岁月里，有几座庙宇专门为他的早日脱难上香祈祷；众人一口咬定，若非警察总监萨希布（sahib，对欧洲老爷的尊称）狠狠作了些厉害的伪证，他根本不会被定罪——何况萨希布们本就官官相护，判他入狱的还是一位欧洲法官。
+拉斯·拉尔·旁遮普在印度警界享有盛名，公认为印度有史以来所出产的最聪明的土著罪犯。除了在浦那监狱（Poona Jail）短期服刑一回，拉斯·拉尔从未见识过监狱的内部。他在土人圈子里的名望大到这般地步：那段短短的囹圄岁月里，有几座庙宇专门为他的早日脱难上香祈祷；众人一口咬定，若非警察总监萨希布（sahib，对欧洲老爷的尊称）狠狠作了些厉害的伪证，他根本不会被定罪——何况萨希布们本就官官相护，判他入狱的还是一位欧洲法官。
 
 他是犯罪行当的全科通才，又偏重珠宝盗窃这一门专科。此人仪表堂皇，甚至堪称绅士气派：乌黑发亮的头发从侧边分开，在一侧眉梢卷起一道墨色的波浪。他的英语、印度斯坦语和泰米尔语都说得极好，法律知识只得皮毛（名片上印着一行字：“法学士考试落第”（Failed LL.B.）），对宝石这门学问却精通得很。
 
@@ -104,7 +104,7 @@ Released from prison, he decided that the moment was not ripe for a return to In
 Mr. Tommy Fenalow found means of getting in touch with the gentleman from the Orient whilst he was in Wormwood Scrubbs, and the handsome limousine that met Ras Lal at the gates of the Scrubbs when he came out of jail was both hired and occupied by Tommy, a keen business man, who had been offered by his German printer a new line of one-hundred-rupee notes that might easily develop into a most profitable sideline.
 
 ===Chinese===
-在沃姆伍德·斯克拉布斯（Wormwood Scrubbs）监狱的单人牢房里，搅得他神魂不宁的正是这个念头。印度会怎么看他？——他要沦为集市的笑柄，“三流庸才们的笑柄”——这是他自己的说法。于是他的仇恨自动转了向，从史密斯萨希布转到了 J. G. 里德先生身上。这仇恨真实得很，而且正因为这位里德萨希布其貌不扬、无足轻重，反倒恨得愈发真切——他把此人比作一头老母牛、一只鬼祟的黄鼠狼，还有种种更难翻译的东西。在六个月的拘押里，他筹划下一桩桩狠辣而认真的报复行动。
+在沃姆伍德·斯克拉布斯监狱（Wormwood Scrubbs）的单人牢房里，搅得他神魂不宁的正是这个念头。印度会怎么看他？——他要沦为集市的笑柄，“三流庸才们的笑柄”——这是他自己的说法。于是他的仇恨自动转了向，从史密斯萨希布转到了 J. G. 里德先生身上。这仇恨真实得很，而且正因为这位里德萨希布其貌不扬、无足轻重，反倒恨得愈发真切——他把此人比作一头老母牛、一只鬼祟的黄鼠狼，还有种种更难翻译的东西。在六个月的拘押里，他筹划下一桩桩狠辣而认真的报复行动。
 
 出狱之后，他断定回印度的时机尚未成熟。他要细细研究 J. G. 里德先生其人及其习性。好在他有的是钱，耗得起工夫，而且机缘凑巧，还能公私兼顾。
 

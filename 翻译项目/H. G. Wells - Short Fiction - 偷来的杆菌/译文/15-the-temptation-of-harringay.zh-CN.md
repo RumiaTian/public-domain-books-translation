@@ -34,7 +34,7 @@ He walked about the studio and looked at the thing from this point and from that
 
 “一幅画罢了，”据他说他当时这么自言自语，“不过是一幅手摇风琴师的画——一张普普通通的肖像。要是真是个活生生的风琴师，我倒也不在乎。可不知怎的，我从来都不能把东西画活。我怀疑是不是我的想象力出了毛病。”这话听上去也确有几分真实。他的想象力*确有*毛病。
 
-“那一笔创造的神奇啊！取来画布与颜料，便造出一个活人——就像亚当是用赭红土捏成的那样！可这玩意儿！就算它在街上走来走去，碰见你的人也会一眼看出它不过是画室里炮制出来的。连街上的小孩子都会冲它嚷：‘回家去，你该进画框里待着啦’〔此句原文 ‘Garnome and git frimed’ 是模仿伦敦土腔小孩口齿不清念 ‘Go home and get framed’〕。就差那么一点点……唉——照这样是不行的。”
+“那一笔创造的神奇啊！取来画布与颜料，便造出一个活人——就像亚当是用赭红土捏成的那样！可这玩意儿！如果你在街上碰见它走来走去，也会一眼看出它不过是画室里炮制出来的。连街上的小孩子都会冲它嚷：‘回家去，你该进画框里待着啦’〔此句原文 ‘Garnome and git frimed’ 是模仿伦敦土腔小孩口齿不清念 ‘Go home and get framed’〕。就差那么一点点……唉——照这样是不行的。”
 
 ===Original===
 He went to the blinds and began to pull them down. They were made of blue Holland with the rollers at the bottom of the window, so that you pull them down to get more light. He gathered his palette, brushes, and mahl stick from his table. Then he turned to the picture and put a speck of brown in the corner of the mouth; and shifted his attention thence to the pupil of the eye. Then he decided that the chin was a trifle too impassive for a vigil.
@@ -176,7 +176,7 @@ For a few minutes nothing could be heard but the brush going and the spluttering
 
 “胡说八道，”哈林盖说，“你以为我只为画一幅好画、再被人臭骂一顿的乐趣，就肯下地狱吗？吃我一笔。”
 
-他的血性被激了起来。他说，那番凶险反倒更激出了他的胆气。于是他在那张怪物嘴上狠狠抹了一道朱砂。那意大利人呸呸地吐着，想把它擦掉——显然惊骇万分。接着——据哈林盖说——便开始了一场异乎寻常的搏斗：哈林盖拿着红颜料连连挥洒，那幅画则扭来扭去，他前一笔刚落下，后一笔就被擦掉。“*两幅*杰作，”那恶魔道，“两幅毫无疑义的杰作，换一个切尔西（Chelsea）画家的灵魂。成交？”哈林盖用画答回答了他。
+他的血性被激了起来。他说，那番凶险反倒更激出了他的胆气。于是他在那张怪物嘴上狠狠抹了一道朱砂。那意大利人呸呸地吐着，想把它擦掉——显然惊骇万分。接着——据哈林盖说——便开始了一场异乎寻常的搏斗：哈林盖拿着红颜料连连挥洒，那幅画则扭来扭去，他前一笔刚落下，后一笔就被擦掉。“*两幅*杰作，”那恶魔道，“两幅毫无疑义的杰作，换一个切尔西（Chelsea）画家的灵魂。成交？”哈林盖用画笔回答了他。
 
 好几分钟里，除了画笔的挥动声、那意大利人的吐唾沫声和惊呼声外，什么也听不见。他的手臂和手掌替他挡下了不少笔，虽说哈林盖屡屡能从他的防守中钻过去。不久，调色板上的颜料见了底，两个对手都气喘吁吁地停了下来，彼此对视。那幅画被红颜料抹得浑身都是，仿佛刚在屠宰场里打过滚似的，上气不接下气，颜料顺着脖子往下淌，难受得了不得。不过总的算来，第一回合他还是占了上风。“你想一想，”它说，仍硬着头皮坚持自己的立场，“两幅至高无上的杰作——风格各异。每一幅都抵得上一座大教堂——”
 

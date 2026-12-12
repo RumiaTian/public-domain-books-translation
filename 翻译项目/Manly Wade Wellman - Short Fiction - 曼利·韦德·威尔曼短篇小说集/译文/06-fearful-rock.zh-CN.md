@@ -30,7 +30,7 @@ These two men had reared her from babyhood, here in this low, spacious manor of 
 
 他左手边的一只凳子上，蹲着他那身躯庞大的儿子拉吕（Larue）。拉吕的身体是一堆看着松软的圆球和气囊——好大一副肚皮，膝盖滚圆的短腿，虚胖的手，夹在肥肩之间一颗粗大的秃头。他那身白亚麻衣裳只比皮肤白上一色，松垮的、褪成粉色的嘴唇动个不停。有一回埃涅德听见他自言自语，离得近，字字听得真切。他翻来覆去说的是：“我要杀了你。我要杀了你。我要杀了你。”
 
-从襁褓时起，把她抚养长大的就是这两个男人，就在欧扎克（Ozark）乡间这座低矮宽敞的砖木庄园里。十六八年前，这一带还有印第安人，如今已走得干干净净，寥寥几户拓荒者也都在偏远的田庄上。曼迪弗一家只同他们的奴隶住在一起——那些黑人一个个异常阴沉寡言，在黑人里头算得上少见的。
+从襁褓时起，把她抚养长大的就是这两个男人，就在欧扎克（Ozark）乡间这座低矮宽敞的砖木庄园里。十六至十八年前，这一带还有印第安人，如今已走得干干净净，寥寥几户拓荒者也都在偏远的田庄上。曼迪弗一家只同他们的奴隶住在一起——那些黑人一个个异常阴沉寡言，在黑人里头算得上少见的。
 
 ===Original===
 Persil Mandifer was continuing: “I have brought you up as a gentleman would bring up his real daughter—for the sole and simple end of making her a good wife. That explains, my dear, the governess, the finishing-school at St. Louis, the books, the journeys we have undertaken to New Orleans and elsewhere. I regret that this distressing war between the states,” and he paused to draw from his pocket his enameled snuffbox, “should have made recent junkets impracticable. However, the time has come, and you are not to be despised. Your marriage is now to befall you.”
@@ -73,8 +73,6 @@ Persil Mandifer’s lips crawled into a smile, very wide on his narrow blade of 
 “他的名字？”拉吕说，像是被她的无知惊呆了。
 
 “他的名字？”摇椅里的瘦男人重复了一遍。他手里那件十字架似的东西开始悠悠地、合着节拍地摆荡，他一面放出链子，好让那钟摆似的动作荡得更宽、更慢。“他没有名字。”
-
----
 
 ===Original===
 Enid felt her lips grow cold and dry. “He has no—”

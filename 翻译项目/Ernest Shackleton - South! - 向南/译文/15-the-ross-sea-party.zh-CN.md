@@ -34,7 +34,7 @@ It had been proposed that a party of three men should travel to Cape Crozier fro
 
 他将在1915-16年季节里把补给点布设到更南的地方。
 
-极光号南下的航程平静无事。12月25日圣诞节，它下锚于麦夸里岛（Macquarie Island）捕猎海豹的窝棚外。道格拉斯·莫森爵士的澳大利亚南极探险队架设的无线电台，可在西北方一座小山上望见，探险队的木屋立在山脚。这间木屋仍由气象员驻守；当天稍晚，气象员塔洛克（Tulloch）先生驾小艇来船，并在船上用了晚餐。极光号带有给麦夸里岛队伍的一些物资；随后几天里分批用小艇送上岸。登陆点是一片崎岖、为海藻所护的海滩，新西兰三桅帆船克莱德号（Clyde）的残骸卧在那里。麦夸里岛的锚地凶险难测；从事捕海豹与捕鲸业的几条船已把骸骨留在了多岩的海岸——那里卧着大群大群晒太阳的海豹和象海豹。极光号于12月31日离岛；三天后他们望见第一座冰山——一座高出海面250英尺的平顶冰山。位置为南纬62°44′、东经169°58′。次日，在南纬64°27′38″，极光号穿过第一带浮冰。1月7日上午9时，南维多利亚地（South Victoria Land）海军部山脉（Admiralty Range）的一座巨峰萨拜因山（Mount Sabine）进入视野，距离七十五英里。
+极光号南下的航程平静无事。12月25日圣诞节，它下锚于麦夸里岛（Macquarie Island）捕猎海豹的窝棚外。道格拉斯·莫森爵士的澳大利亚南极探险队架设的无线电台，可在西北方一座小山上望见，探险队的木屋立在山脚。这间木屋仍由气象员驻守；当天稍晚，气象员塔洛赫（Tulloch）先生驾小艇来船，并在船上用了晚餐。极光号带有给麦夸里岛队伍的一些物资；随后几天里分批用小艇送上岸。登陆点是一片崎岖、为海藻所护的海滩，新西兰三桅帆船克莱德号（Clyde）的残骸卧在那里。麦夸里岛的锚地凶险难测；从事捕海豹与捕鲸业的几条船已把骸骨留在了多岩的海岸——那里卧着大群大群晒太阳的海豹和象海豹。极光号于12月31日离岛；三天后他们望见第一座冰山——一座高出海面250英尺的平顶冰山。位置为南纬62°44′、东经169°58′。次日，在南纬64°27′38″，极光号穿过第一带浮冰。1月7日上午9时，南维多利亚地（South Victoria Land）海军部山脉（Admiralty Range）的一座巨峰萨拜因山（Mount Sabine）进入视野，距离七十五英里。
 
 原计划派三人一队，在冬季各月里从越冬地出发前往克罗泽角（Cape Crozier），采集帝企鹅的蛋。船将顺路停靠克罗泽角，卸下给养，为这支队伍立起一座纤维混凝土板的小屋。1月9日下午，船抵克罗泽角外；一只小艇载着斯坦豪斯（Stenhouse）、科普（Cope）、乔伊斯、宁尼斯（Ninnis）、莫杰（Mauger）和艾特肯（Aitken）下船寻找登陆点。
 
@@ -46,7 +46,7 @@ It had been proposed that a party of three men should travel to Cape Crozier fro
 ===Chinese===
 
 > "我们朝冰障驶去，"斯坦豪斯写道，"发现一道缺口通向一个大湾，湾腹向东凹进冰障深处。我们试着攀上悬崖下的陡峭冰脚，未能如愿，随后沿湾上行。我们贴着垂直的冰缘划行，折进冰崖间的一处湾澳，来到一个死胡同湾，湾底是一座石窟。石窟顶头的雪台上，蹲着几只阿德利企鹅。冰的色泽里那美丽的绿与蓝，幻化出如舞台布景般不真实的画面。沿湾缘折回陆地时，我们捉住并杀了其中一只企鹅，把另一只惊得不轻——它一头扎进冰上的一个凹龛，聒噪了好一阵，才被船钩钩出来擒获。我们回到最初的登陆点；运气站在我们这边：宁尼斯正挂在崖上竭力捉企鹅的那道冰檐，我们刚一离开，冰障便崩解了，一块重达数百吨的冰轰然翻进海里。
-> "自离船以来，一片薄雾已从南方吹起；回到湾口时，船影已隐约难辨。我们在冰脚上找到一处坡，乔伊斯和我凿着踏级，爬上悬崖与冰之间的一岩屑台，觉得它或许通向帝企鹅栖息地的近旁。我派小艇回船报告船长：我们没找到可以卸放木屋和物资的地点；随后我与乔伊斯沿着悬崖与冰之间那条窄窄的陆地南行，希望找到栖息地。我们沿着崖脚走了约一英里，道路起伏，时而小心翼翼爬下一道冲沟，时而翻过头顶绝壁崩落的岩石与岩屑，却不见任何栖息地的踪影，也不见任何可能成为栖息地的地方。贴近悬崖、与我们走的路只隔一线，冰障正向海移动，已现裂痕与挤压的迹象。望见前方崖壁的一处转折——我们以为那边或许更有希望——我们继续跋涉，收获的景象让乔伊斯承认是他平生所见最壮丽的一幕。
+> "自离船以来，一片薄雾已从南方吹起；回到湾口时，船影已隐约难辨。我们在冰脚上找到一处坡，乔伊斯和我凿着踏级，爬上悬崖与冰之间的一处岩屑台，觉得它或许通向帝企鹅栖息地的近旁。我派小艇回船报告船长：我们没找到可以卸放木屋和物资的地点；随后我与乔伊斯沿着悬崖与冰之间那条窄窄的陆地南行，希望找到栖息地。我们沿着崖脚走了约一英里，道路起伏，时而小心翼翼爬下一道冲沟，时而翻过头顶绝壁崩落的岩石与岩屑，却不见任何栖息地的踪影，也不见任何可能成为栖息地的地方。贴近悬崖、与我们走的路只隔一线，冰障正向海移动，已现裂痕与挤压的迹象。望见前方崖壁的一处转折——我们以为那边或许更有希望——我们继续跋涉，收获的景象让乔伊斯承认是他平生所见最壮丽的一幕。
 
 ===Original===
 
@@ -135,7 +135,7 @@ During succeeding days the party plodded forward. They were able to cover from f
 
 ===Chinese===
 
-2月2日雪面好些了，队伍不用倒运便走了六英里。他们在软雪里扎营；次日启程时，一百五十码的路倒运了两个小时。随后他们接上乔伊斯的辙印，路好走多了。2月4日早晨，麦金托什超过乔伊斯先行，他的队伍在接下来的一段行军里开道。4日夜里他们走了十英里。行军中一条狗"撂了挑子"，麦金托什提到打算增加狗的口粮。雪面硬些了；2月5日夜间麦金托什走了十一英里二十五码，但走完时雪橇上只剩两条狗。乔伊斯昼行夜宿，所以两队每天在路上交错而过。
+2月2日雪面好些了，队伍不用倒运便走了六英里。他们在软雪里扎营；次日启程时，一百五十码的路倒运了两个小时。随后他们接上乔伊斯的辙印，路好走多了。2月4日早晨，麦金托什超过乔伊斯先行，他的队伍在接下来的一段行军里开道。4日夜里他们走了十英里。行军中一条狗"撂了挑子"，麦金托什提到打算增加狗的口粮。雪面硬些了；2月5日夜间麦金托什走了十一英里二十五码，但走完时雪橇上已载着两条走不动的狗。乔伊斯昼行夜宿，所以两队每天在路上交错而过。
 
 2月10日一场南来的暴风雪把两队困在帐篷里二十四个多小时。次晨天气转缓；上午11时，麦金托什在乔伊斯身旁扎营，着手重新编排队伍。他的一条狗已于9日死去，另外几条也拉不出多少力了。他决定从两队里挑出最好的狗，与乔伊斯和怀尔德继续前进；史密斯、杰克和盖兹带着余下的狗返回小屋角。这涉及雪橇载重的调整，好让各补给点能拿到应有的物资。他有八条狗，史密斯有五条。此刻设下一座油料与燃料补给点，以石标为记，石标上一根竹杆高出十英尺。这一改变让进展改观。史密斯当即折返；另一队走得相当快——狗能拉橇，人手不必多帮忙。队伍每行进一小时便垒一座雪石标，既作寻找补给点的向导，也作归途的标记。2月13日又一场暴风雪把队伍拖住；低温之下，他们在睡袋里过了一段难受的时光。
 
@@ -167,6 +167,8 @@ The experiences of the next few days were unhappy. Another blizzard brought heav
 
 > "我们确实离开了营地，"麦金托什说，"可只走出约四百码，雾便浓得几步之外什么也看不见，只得重新支起帐篷，此刻正坐在里面盼天气放晴。我们只带了十天的口粮返程，这意味着得拼尽全力赶路。这些停顿真叫人恼火。可怜的狗饿得慌；它们啃挽具，啃身边摸得到的任何皮带。我们自顾不暇，除了每狗三块饼干的定量，再给不出别的；可我确信它们需要的超过每天一磅。那正是它们如今的所得。……午饭之后，天色稍清，但光线很坏。我们决定前进。在这样的光线里走路真怪异。没有对比，没有轮廓；天与地浑然一体，我们分辨不出起伏，便一头栽进起伏里，摔得结结实实。我们捡到了第一座去程石标，真是万幸。过了第二座石标，一切又归混沌，只好扎营——当日行程4英里703码。狗们正受饥饿的煎熬，见什么吞什么。除了绳索，它们什么都吃。倘若不曾浪费那三天，我们本可以在布拉夫补给点好好喂它们一顿；如今已不可能。雪下得正紧。"
 
+随后几天的经历很不愉快。又一场暴风雪带来大雪，把队伍拖住了25日、26日整整两天。
+
 ===Original===
 
 > “Outside is a scene of chaos. The snow, whirling along with the wind, obliterates everything. The dogs are completely buried, and only a mound with a ski sticking up indicates where the sledge is. We long to be off, but the howl of the wind shows how impossible it is. The sleeping-bags are damp and sticky, so are our clothes. Fortunately, the temperature is fairly high and they do not freeze. One of the dogs gave a bark and Joyce went out to investigate. He found that Major, feeling hungry, had dragged his way to Joyce’s ski and eaten off the leather binding. Another dog has eaten all his harness, canvas, rope, leather, brass, and rivets. I am afraid the dogs will not pull through; they all look thin and these blizzards do not improve matters.﻿ ﻿… We have a week’s provisions and one hundred and sixty miles to travel. It appears that we will have to get another week’s provisions from the depot, but don’t wish it. Will see what luck tomorrow. Of course, at Bluff we can replenish.”
@@ -178,11 +180,12 @@ The remaining four dogs collapsed on March 2.
 
 ===Chinese===
 
-随后几天的经历很不愉快。又一场暴风雪带来大雪，把队伍拖住了25日、26日整整两天。
-
 > "外面是一片混沌。雪卷着风，把一切抹去。狗完全被埋了；只剩一座雪丘顶着一根滑雪板，指示着雪橇的所在。我们巴不得上路，可风的嚎叫表明那根本不可能。睡袋又湿又黏，衣服也一样。所幸气温相当高，它们没有冻结。一条狗叫了一声，乔伊斯出去查看。发现那条叫Major的狗饿了，拖着身子挪到乔伊斯的滑雪板旁，把皮绑带啃掉了。另一条狗把自己的挽具吃了个精光——帆布、绳子、皮革、铜件、铆钉。我怕这些狗撑不下去了；它们全都瘦了，这些暴风雪更让情形雪上加霜。……我们还剩一周的口粮，却有一百六十英里的路要走。看来只得从补给点再取一周的口粮，但我们不愿如此。且看明天的运气。当然，到了布拉夫便可以补充。"
-
 > "我们如今已减到二十四小时一顿饭，"麦金托什一天后写道。"这样不吃不喝让我们更冷。这是腐烂的、悲惨的时光。等待已够难受，还添上那不快的念头：不得不动用已入补给点的物资——为它们我们挣扎得这般辛苦。"
+
+27日天气放晴；下午麦金托什和乔伊斯回到补给点，怀尔德留在后面垒石标，并试着在太阳下晒睡袋。留在补给点的物资是两又四分之一罐饼干（每罐42磅）、三袋够三人吃三周的口粮（每袋一周的量）、三罐油。麦金托什从补给点取走一袋一周的口粮，回到营地。队伍次晨续行归途；雪橇上张起帆，借南风之力，一天走了九英里半。但狗已近体力的极限：行军途中三条狗倒下，再也拉不动了。那天傍晚，离开极光号以来第一次，人们望见太阳沉入南方的地平线——提醒他们南极的夏天行将落幕。
+
+3月2日，剩下的四条狗全部倒下。
 
 ===Original===
 
@@ -191,9 +194,8 @@ The remaining four dogs collapsed on March 2.
 
 ===Chinese===
 
-27日天气放晴；下午麦金托什和乔伊斯回到补给点，怀尔德留在后面垒石标，并试着在太阳下晒睡袋。留在补给点的物资是两又四分之一罐饼干（每罐42磅）、三袋够三人吃三周的口粮（每袋一周的量）、三罐油。麦金托什从补给点取走一袋一周的口粮，回到营地。队伍次晨续行归途；雪橇上张起帆，借南风之力，一天走了九英里半。但狗已近体力的极限：行军途中三条狗倒下，再也拉不动了。那天傍晚，离开极光号以来第一次，人们望见太阳沉入南方的地平线——提醒他们南极的夏天行将落幕。
-
-3月2日，剩下的四条狗全部倒下。
+> "午饭之后我们走了半小时，还顺利。随后Nigger开始东倒西歪，四条腿终于撑不住了。我们把它从挽具里解出来，让它跟着走；可它已把力出尽，如今只能趴下。Nigger之后，我的朋友Pompey也垮了。我想吹雪是罪魁。Pompey近来一直出色，拉得又稳又好。随后Scotty——倒数第二条狗——也倒了。它们全趴在我们的辙印里。它们死得并不痛苦，因为它们蜷进雪里，坠入一场再不会醒来的睡眠。我们只剩一条狗，Pinkey。它向来不是拉橇的主力，但我们并不看轻它。我们养得起，可以给它充足的饼干。我们必须照料它，看能不能至少带一条狗回去。如今是我们自己拉橇——张着帆（帐篷的铺地布），Pinkey也帮一把。有一阵子一阵狂暴的阵风袭来，把雪橇掀翻。帆被吹离雪橇、挣脱拉索；我们正要扎营，风却又落成中等的风，于是修好雪橇，继续前行。
+> "今晚风刮得正紧，也冷。又一场壮丽的日落。金色的霞光照亮天空。月亮洒下柔美的清辉，与沉落的太阳更绚烂的光交织。倘若一切都如这景象般美好，我们尽可自认身在乐土；可帐篷里又黑又冷，我在冻硬的睡袋里瑟瑟发抖。袋里的毛是我呼气凝成的一团冰。人钻进袋里，用半僵的手指扣上搭扣，听得见冰的噼啪声。转眼化开的冰水一滴滴滴在头上。接着是一阵寒颤。你搓揉着身子，翻过身去焐焐朝上那一面的袋子。一汪水在身下积起。约摸两个钟头后你或许能打个盹，可我醒来时总觉得压根没合过眼。"
 
 ===Original===
 
@@ -205,8 +207,11 @@ The conditions of travel changed the next day. A southerly wind made possible th
 
 ===Chinese===
 
-> "午饭之后我们走了半小时，还顺利。随后Nigger开始东倒西歪，四条腿终于撑不住了。我们把它从挽具里解出来，让它跟着走；可它已把力出尽，如今只能趴下。Nigger之后，我的朋友Pompey也垮了。我想吹雪是罪魁。Pompey近来一直出色，拉得又稳又好。随后Scotty——倒数第二条狗——也倒了。它们全趴在我们的辙印里。它们死得并不痛苦，因为它们蜷进雪里，坠入一场再不会醒来的睡眠。我们只剩一条狗，Pinkey。它向来不是拉橇的主力，但我们并不看轻它。我们养得起，可以给它充足的饼干。我们必须照料它，看能不能至少带一条狗回去。如今是我们自己拉橇——张着帆（帐篷的铺地布），Pinkey也帮一把。有一阵子一阵狂暴的阵风袭来，把雪橇掀翻。帆被吹离雪橇、挣脱拉索；我们正要扎营，风却又落成中等的风，于是修好雪橇，继续前行。
-> "今晚风刮得正紧，也冷。又一场壮丽的日落。金色的霞光照亮天空。月亮洒下柔美的清辉，与沉落的太阳更绚烂的光交织。倘若一切都如这景象般美好，我们尽可自认身在乐土；可帐篷里又黑又冷，我在冻硬的睡袋里瑟瑟发抖。袋里的毛是我呼气凝成的一团冰。人钻进袋里，用半僵的手指扣上搭扣，听得见冰的噼啪声。转眼化开的冰水一滴滴滴在头上。接着是一阵寒颤。你搓揉着身子，翻过身去焐焐朝上那一面的袋子。一汪水在身下积起。约摸两个钟头后你或许能打个盹，可我醒来时总觉得压根没合过眼。"
+3月3日，队伍只走了三英里半。雪橇拉得沉得吓人；麦金托什决定卸下外层滑木，把底面刮光。这些滑木本该在出发前便卸下，把下层滑木磨光。他还把一切多余的装备——包括狗挽具——留在身后，以减轻重量，发觉轻了的雪橇好拉多了。当晚气温零下28度（华氏），是行军至此记录的最低值。
+
+> "我们正以每小时一英里的速度苦苦挣扎，"麦金托什5日写道。"拉得非常吃力，雪面很黏。Pinkey仍随我们同行。我们盼着能把它带回去。它想吃多少便吃多少。它也该如此。"
+
+次日起，行军的条件变了。南风让帆有了用武之地；麻烦变成防止雪橇在崎岖的雪波（sastrugi）上颠跳翻覆。摆弄绳索和帆造成许多冻伤，人偶尔还被雪橇拖着在雪面上滑行。余下的那条狗下午垮了，只得留下。麦金托什觉得放慢速度是付不起的代价。计程表出了毛病，当天的里程没有记录。夜里风势增强；到7日早晨，已刮成暴风雪。队伍直到8日早晨才再度移动。雪橇仍然沉得吓人；他们为缓慢的进展而沮丧——每天走六到八英里。10日，他们把布拉夫峰与迪斯卡沃里山（Mount Discovery）连成一线。我的指令原是布拉夫补给点须设在这条线上；去程因浓浊的天气无法辨认地标，补给点设在了线以北，麦金托什如今打算把物资移到正确的位置。他在约四英里外望见了补给点的旗；在新的补给点址扎营之后，他与乔伊斯和怀尔德走了过去，物资原封未动，一如他离开时。
 
 ===Original===
 
@@ -218,19 +223,6 @@ The party spent the next day in their sleeping-bags, while a blizzard raged outs
 
 ===Chinese===
 
-3月3日，队伍只走了三英里半。雪橇拉得沉得吓人；麦金托什决定卸下外层滑木，把底面刮光。这些滑木本该在出发前便卸下，把下层滑木磨光。他还把一切多余的装备——包括狗挽具——留在身后，以减轻重量，发觉轻了的雪橇好拉多了。当晚气温零下28度（华氏），是行军至此记录的最低值。
-
-> "我们正以每小时一英里的速度苦苦挣扎，"麦金托什5日写道。"拉得非常吃力，雪面很黏。Pinkey仍随我们同行。我们盼着能把它带回去。它想吃多少便吃多少。它也该如此。"
-
-次日起，行军的条件变了。南风让帆有了用武之地；麻烦变成防止雪橇在崎岖的雪波（sastrugi）上颠跳翻覆。摆弄绳索和帆造成许多冻伤，人偶尔还被雪橇拖着在雪面上滑行。余下的那条狗下午垮了，只得留下。麦金托什觉得放慢速度是付不起的代价。计程表出了毛病，当天的里程没有记录。夜里风势增强；到7日早晨，已刮成暴风雪。队伍直到8日早晨才再度移动。雪橇仍然沉得吓人；他们为缓慢的进展而沮丧——每天走六到八英里。10日，他们把布拉夫峰与迪斯卡沃里山（Mount Discovery）连成一线。我的指令原是布拉夫补给点须设在这条线上；去程因浓浊的天气无法辨认地标，补给点设在了线以北，麦金托什如今打算把物资移到正确的位置。他在约四英里外望见了补给点的旗；在新的补给点址扎营之后，他与乔伊斯和怀尔德走了过去，物资原封未动，一如他离开时。
-
-===Original===
-
-Saturday, March 13, was another day spent in the sleeping-bags. A blizzard was raging and everything was obscured. The men saved food by taking only one meal during the day, and they felt the effect of the short rations in lowered vitality. Both Joyce and Wild had toes frostbitten while in their bags and found difficulty in getting the circulation restored. Wild suffered particularly in this way and his feet were very sore. The weather cleared a little the next morning, but the drift began again before the party could break camp, and another day had to be spent in the frozen bags.
-The march was resumed on March 15.
-
-===Chinese===
-
 > "我们把物资装上雪橇，把那面大标记旗插在雪橇上，返回我们的帐篷——它此刻已望不见了。说实在的，不带帐篷不带睡袋贸然外出，本非明智之举。天色许诺晴好，我们便赌了一回。越走天色越暗，最终只能凭着星光赶路——太阳已沉。四个半小时之后，我们望见了那顶绿色的小帐篷。最后两个钟头拉得真苦，黑暗里的行军真怪异。我们今天干得漂亮：实实在在走了十四个钟头。此刻我们坐在帐篷里，享用一锅上好的稠肉糜糊。一盏灯已用旧罐头加甲基化酒精拼凑出来。"
 
 次日队伍在睡袋里度过，外面暴风雪肆虐。3月12日天气又晴，他们为补给点垒起石标。放上石标的物资包括六周的饼干、三周的三人全份口粮，以及三罐油。午后不久队伍再度北行，走了三英里扎营。
@@ -239,14 +231,24 @@ The march was resumed on March 15.
 
 ===Original===
 
-> “About 11 p.m. last night the temperature commenced to get lower and the gale also diminished. The lower temperature caused the bags, which were moist, to freeze hard. We had no sleep and spent the night twisting and turning. The morning brought sunshine and pleasure, for the hot hoosh warmed our bodies and gave a glow that was most comforting. The sun was out, the weather fine and clear but cold. At 8:30 a.m. we made a start. We take a long time putting on our finneskoe, although we get up earlier to allow for this. This morning we were over four hours’ getting away. We had a fine surface this morning for marching, but we did not make much headway. We did the usual four miles before lunch. The temperature was −23° F. A mirage made the sastrugi appear to be dancing like some ice-goblins. Joyce calls them ‘dancing jimmies.’ After lunch we travelled well, but the distance for the day was only 7 miles 400 yds. We are blaming our sledge-meter for the slow rate of progress. It is extraordinary that on the days when we consider we are making good speed we do no more than on days when we have a tussle.”
-> “March 15.﻿—The air temperature this morning was −35° F. Last night was one of the worst I have ever experienced. To cap everything, I developed toothache, presumably as a result of frostbitten cheek. I was in positive agony. I groaned and moaned, got the medicine-chest, but could find nothing there to stop the pain. Joyce, who had wakened up, suggested methylated spirit, so I damped some cotton-wool, then placed it in the tooth, with the result that I burnt the inside of my mouth. All this time my fingers, being exposed (it must have been at least 50° below zero), were continually having to be brought back. After putting on the methylated spirit I went back to the bag, which, of course, was frozen stiff. I wriggled and moaned till morning brought relief by enabling me to turn out. Joyce and Wild both had a bad night, their feet giving them trouble. My feet do not affect me so much as theirs. The skin has peeled off the inside of my mouth, exposing a raw sore, as the result of the methylated spirit. My tooth is better though. We have had to reduce our daily ration. Frostbites are frequent in consequence. The surface became very rough in the afternoon, and the light, too, was bad owing to cumulus clouds being massed over the sun.
+Saturday, March 13, was another day spent in the sleeping-bags. A blizzard was raging and everything was obscured. The men saved food by taking only one meal during the day, and they felt the effect of the short rations in lowered vitality. Both Joyce and Wild had toes frostbitten while in their bags and found difficulty in getting the circulation restored. Wild suffered particularly in this way and his feet were very sore. The weather cleared a little the next morning, but the drift began again before the party could break camp, and another day had to be spent in the frozen bags.
+The march was resumed on March 15.
 
 ===Chinese===
 
 3月13日，星期六，又是一天睡袋里的日子。暴风雪正狂，一切被遮得严严实实。人们一天只开一顿饭省粮；口粮之短已让他们觉出元气的衰减。乔伊斯和怀尔德都在睡袋里冻伤了脚趾，血液循环迟迟难以恢复。怀尔德受害尤深，双脚疼得厉害。次晨天气稍清，但队伍还来不及拔营，吹雪又起，只得在冻硬的睡袋里再耗一天。
 
 3月15日，行军恢复。
+
+===Original===
+
+> “About 11 p.m. last night the temperature commenced to get lower and the gale also diminished. The lower temperature caused the bags, which were moist, to freeze hard. We had no sleep and spent the night twisting and turning. The morning brought sunshine and pleasure, for the hot hoosh warmed our bodies and gave a glow that was most comforting. The sun was out, the weather fine and clear but cold. At 8:30 a.m. we made a start. We take a long time putting on our finneskoe, although we get up earlier to allow for this. This morning we were over four hours’ getting away. We had a fine surface this morning for marching, but we did not make much headway. We did the usual four miles before lunch. The temperature was −23° F. A mirage made the sastrugi appear to be dancing like some ice-goblins. Joyce calls them ‘dancing jimmies.’ After lunch we travelled well, but the distance for the day was only 7 miles 400 yds. We are blaming our sledge-meter for the slow rate of progress. It is extraordinary that on the days when we consider we are making good speed we do no more than on days when we have a tussle.”
+> “March 15.﻿—The air temperature this morning was −35° F. Last night was one of the worst I have ever experienced. To cap everything, I developed toothache, presumably as a result of frostbitten cheek. I was in positive agony. I groaned and moaned, got the medicine-chest, but could find nothing there to stop the pain. Joyce, who had wakened up, suggested methylated spirit, so I damped some cotton-wool, then placed it in the tooth, with the result that I burnt the inside of my mouth. All this time my fingers, being exposed (it must have been at least 50° below zero), were continually having to be brought back. After putting on the methylated spirit I went back to the bag, which, of course, was frozen stiff. I wriggled and moaned till morning brought relief by enabling me to turn out. Joyce and Wild both had a bad night, their feet giving them trouble. My feet do not affect me so much as theirs. The skin has peeled off the inside of my mouth, exposing a raw sore, as the result of the methylated spirit. My tooth is better though. We have had to reduce our daily ration. Frostbites are frequent in consequence. The surface became very rough in the afternoon, and the light, too, was bad owing to cumulus clouds being massed over the sun.
+
+===Chinese===
+
+> "昨晚约11时，气温开始下降，大风也随之减弱。低温让潮湿的睡袋冻得梆硬。我们没睡成觉，整夜辗转反侧。早晨带来了阳光和欢愉——热肉糜糊暖了身子，给出一阵最叫人安心的暖流。太阳出来了，天气晴朗明澈，只是冷。上午8时30分我们出发。尽管为了留出时间，我们起得更早，套上芬纳皮靴仍要花很长工夫。今晨我们花了四个多小时才动身。今晨行军的雪面不错，但进展不大。午饭前照例只走了四英里。气温零下23度（华氏）。一阵蜃景让雪波看上去像一群冰妖在跳舞。乔伊斯管它们叫'舞动吉米'（dancing jimmies）。午饭之后我们走得不错，但全天只走了7英里400码。我们正怪罪计程表少算了里程。奇怪的是，我们自认跑得快的日子，走的路并不比苦苦挣扎的日子多。
+> "3月15日——今晨气温零下35度（华氏）。昨夜是我经历过的最糟的夜晚之一。雪上加霜的是，我发了牙疼——多半是面颊冻伤所致。我痛得死去活来。我哼哼个不停，翻出药箱，却找不到任何止痛的东西。乔伊斯醒了，提议用甲基化酒精；我浸了些药棉塞进牙缝，结果把口腔内侧烧坏了。这整段时间，我的手指一直露在外面（外面至少是零下50度），不得不一次次缩回来。敷上甲基化酒精之后，我回到袋里——袋子自然冻得梆硬。我扭动、呻吟，直到早晨带来解脱，让我得以起身。乔伊斯和怀尔德都熬了个糟透的夜晚，双脚闹得凶。我的脚倒不像他们那么折腾我。甲基化酒精把我口腔内侧的皮烧脱了，露出一块生疼的疮面。不过牙好些了。我们不得不削减每日口粮。冻伤因此频频。下午雪面变得非常崎岖，光线也坏——积云在太阳上聚成一片。
 
 ===Original===
 
@@ -258,8 +260,11 @@ The party found the light bad again the next day. After stumbling on ski among t
 
 ===Chinese===
 
-> "昨晚约11时，气温开始下降，大风也随之减弱。低温让潮湿的睡袋冻得梆硬。我们没睡成觉，整夜辗转反侧。早晨带来了阳光和欢愉——热肉糜糊暖了身子，给出一阵最叫人安心的暖流。太阳出来了，天气晴朗明澈，只是冷。上午8时30分我们出发。尽管为了留出时间，我们起得更早，套上芬纳皮靴仍要花很长工夫。今晨我们花了四个多小时才动身。今晨行军的雪面不错，但进展不大。午饭前照例只走了四英里。气温零下23度（华氏）。一阵蜃景让雪波看上去像一群冰妖在跳舞。乔伊斯管它们叫'舞动吉米'（dancing jimmies）。午饭之后我们走得不错，但全天只走了7英里400码。我们正抱怨计程表拖慢了进程。奇怪的是，我们自认跑得快的日子，走的路并不比苦苦挣扎的日子多。
-> "3月15日——今晨气温零下35度（华氏）。昨夜是我经历过的最糟的夜晚之一。雪上加霜的是，我发了牙疼——多半是面颊冻伤所致。我痛得死去活来。我哼哼个不停，翻出药箱，却找不到任何止痛的东西。乔伊斯醒了，提议用甲基化酒精；我浸了些药棉塞进牙缝，结果把口腔内侧烧坏了。这整段时间，我的手指一直露在外面（外面至少是零下50度），不得不一次次缩回来。敷上甲基化酒精之后，我回到袋里——袋子自然冻得梆硬。我扭动、呻吟，直到早晨带来解脱，让我得以起身。乔伊斯和怀尔德都熬了个糟透的夜晚，双脚闹得凶。我的脚倒不像他们那么折腾我。甲基化酒精把我口腔内侧的皮烧脱了，露出一块生疼的疮面。不过牙好些了。我们不得不削减每日口粮。冻伤因此频频。下午雪面变得非常崎岖，光线也坏——积云在太阳上聚成一片。
+我们接连不断地跌跤，因为我们分不清雪波表面的高低起伏。我们踩着滑雪板赶路。走了6英里100码之后，晚6时扎营。我写着这些字，正从睡袋里坐起身。这是有些日子以来的头一回——平日里袋子一打开，寒气便穿透一切。今晚气温稍高，但仍在零下21度（华氏）（冰点下53度）。我们的火柴同其他东西一样在告罄；除了点普里默斯，别的用途一律戒了。"
+
+次日光线仍然很坏。在雪波间踩着滑雪板跌绊了两个小时之后，人们弃了滑雪板，进展反而好些；但仍频频跌跤，因为雪那灰暗无影的表面上，坡与沟壑根本无从分辨。那天他们走了九英里半；次日3月18日——这次行军最好的几天之一——他们又走了十英里。
+
+> "我盼着见到船。我们个个带着这一路跋涉的印记。怀尔德当居榜首。他的鼻子是一幅令《笨拙》周刊也会眼红的图画；他的耳朵也溃了，一只大脚趾成了黑色的疮。乔伊斯的鼻子还不错，小疮无数。我的下巴因面颊冻伤而肿胀，鼻子上也有那么一点。……我们弃了此前一直使用的滑雪板，穿着芬纳皮靴赶路。这让雪橇走得顺了，但不如滑雪板舒服。我们遭遇了一片极高、极崎岖的雪波——高得出奇——行军途中冷风扑面。我们的须髯结成冰团。下回出来我一定要把脸刮干净。冻住的胡须贴在旁边，鼻翼便更容易冻伤。……我问自己，人到底为什么要到地球的这些地方来。瞧瞧我们：白天冻伤，夜里结冰。这是什么样的日子！"
 
 ===Original===
 
@@ -270,18 +275,6 @@ The men camped abreast of “Corner Camp,” where they had been on February 1, 
 > “March 23, 1915.﻿—No sooner had we camped last night than a blizzard with drift came on and has continued ever since. This morning finds us prisoners. The drift is lashing into the sides of the tent and everything outside is obscured. This weather is rather alarming, for if it continues we are in a bad way. We have just made a meal of cocoa mixed with biscuit-crumbs. This has warmed us up a little, but on empty stomachs the cold is penetrating.”
 
 The weather cleared in the afternoon, but too late for the men to move that day. They made a start at 7 a.m. on the 24th after a meal of cocoa and biscuit-crumbs.
-
-===Chinese===
-
-我们接连不断地跌跤，因为我们分不清雪波表面的高低起伏。我们踩着滑雪板赶路。走了6英里100码之后，晚6时扎营。我写着这些字，正从睡袋里坐起身。这是有些日子以来的头一回——平日里袋子一打开，寒气便穿透一切。今晚气温稍高，但仍在零下21度（华氏）（冰点下53度）。我们的火柴同其他东西一样在告罄；除了点普里默斯，别的用途一律戒了。"
-
-次日光线仍然很坏。在雪波间踩着滑雪板跌绊了两个小时之后，人们弃了滑雪板，进展反而好些；但仍频频跌跤，因为雪那灰暗无影的表面上，坡与沟壑根本无从分辨。那天他们走了九英里半；次日3月18日——这次行军最好的几天之一——他们又走了十英里。
-
-> "我盼着见到船。我们个个带着这一路跋涉的印记。怀尔德当居榜首。他的鼻子是一幅令《笨拙》周刊也会眼红的图画；他的耳朵也溃了，一只大脚趾成了黑色的疮。乔伊斯的鼻子还不错，小疮无数。我的下巴因面颊冻伤而肿胀，鼻子上也有那么一点。……我们弃了此前一直使用的滑雪板，穿着芬纳皮靴赶路。这让雪橇走得顺了，但不如滑雪板舒服。我们遭遇了一片极高、极崎岖的雪波——高得出奇——行军途中冷风扑面。我们的须髯结成冰团。下回出来我一定要把脸刮干净。冻住的胡须贴在旁边，鼻翼便更容易冻伤。……我问自己，人到底为什么要到地球的这些地方来。瞧瞧我们：白天冻伤，夜里结冰。这是什么样的日子！"
-
-===Original===
-
-> “We have some biscuit-crumbs in the bag and that is all. Our start was made under most bitter circumstances, all of us being attacked by frostbites. It was an effort to bare hands for an instant. After much rubbing and ‘bringing back’ of extremities we started. Wild is a mass of bites, and we are all in a bad way. We plugged on, but warmth would not come into our bodies. We had been pulling about two hours when Joyce’s smart eyes picked up a flag. We shoved on for all we were worth, and as we got closer, sure enough, the cases of provisions loomed up. Then what feeds we promised to give ourselves. It was not long before we were putting our gastronomic capabilities to the test. Pemmican was brought down from the depot, with oatmeal to thicken it, as well as sugar. While Wild was getting the Primus lighted he called out to us that he believed his ear had gone. This was the last piece of his face left whole﻿—nose, cheeks, and neck all having bites. I went into the tent and had a look. The ear was a pale green. I quickly put the palm of my hand to it and brought it round. Then his fingers went, and to stop this and bring back the circulation he put them over the lighted Primus, a terrible thing to do. As a result he was in agony. His ear was brought round all right, and soon the hot hoosh sent warmth tingling through us. We felt like new beings. We simply ate till we were full, mug after mug. After we had been well satisfied, we replaced the cases we had pulled down from the depot and proceeded towards the Gap. Just before leaving Joyce discovered a note left by Spencer-Smith and Richards. This told us that both the other parties had returned to the Hut and apparently all was well. So that is good. When we got to the Barrier-edge we found the ice-cliff on to the newly formed sea-ice not safe enough to bear us, so we had to make a detour along the Barrier-edge and, if the sea ice was not negotiable, find a way up by Castle Rock. At 7 p.m., not having found any suitable place to descend to the sea-ice we camped. Tonight we have the Primus going and warming our frozen selves. I hope to make Hut Point tomorrow.”
 
 ===Chinese===
 
@@ -296,9 +289,7 @@ The weather cleared in the afternoon, but too late for the men to move that day.
 
 ===Original===
 
-Mackintosh and his companions broke camp on the morning of March 25, with the thermometer recording 55° of frost, and, after another futile search for a way down the ice-cliff to the sea-ice, they proceeded towards Castle Rock. While in this course they picked up sledge-tracks, and, following these, they found a route down to the sea-ice. Mackintosh decided to depot the sledge on top of a well-marked undulation and proceed without gear. A short time later the three men, after a scramble over the cliffs of Hut Point, reached the door of the hut.
-
-> “We shouted. No sound. Shouted again, and presently a dark object appeared. This turned out to be Cope, who was by himself. The other members of the party had gone out to fetch the gear off their sledge, which they also had left. Cope had been laid up, so did not go with them. We soon were telling each other’s adventures, and we heard then how the ship had called here on March 11 and picked up Spencer-Smith, Richards, Ninnis, Hooke, and Gaze, the present members here being Cope, Hayward, and Jack. A meal was soon prepared. We found here even a blubber-fire, luxurious, but what a state of dirt and grease! However, warmth and food are at present our principal objects. While we were having our meal Jack and Hayward appeared.﻿ ﻿… Late in the evening we turned into dry bags. As there are only three bags here, we take it in turns to use them. Our party have the privilege.﻿ ﻿… I got a letter here from Stenhouse giving a summary of his doings since we left him. The ship’s party also have not had a rosy time.”
+> “We have some biscuit-crumbs in the bag and that is all. Our start was made under most bitter circumstances, all of us being attacked by frostbites. It was an effort to bare hands for an instant. After much rubbing and ‘bringing back’ of extremities we started. Wild is a mass of bites, and we are all in a bad way. We plugged on, but warmth would not come into our bodies. We had been pulling about two hours when Joyce’s smart eyes picked up a flag. We shoved on for all we were worth, and as we got closer, sure enough, the cases of provisions loomed up. Then what feeds we promised to give ourselves. It was not long before we were putting our gastronomic capabilities to the test. Pemmican was brought down from the depot, with oatmeal to thicken it, as well as sugar. While Wild was getting the Primus lighted he called out to us that he believed his ear had gone. This was the last piece of his face left whole﻿—nose, cheeks, and neck all having bites. I went into the tent and had a look. The ear was a pale green. I quickly put the palm of my hand to it and brought it round. Then his fingers went, and to stop this and bring back the circulation he put them over the lighted Primus, a terrible thing to do. As a result he was in agony. His ear was brought round all right, and soon the hot hoosh sent warmth tingling through us. We felt like new beings. We simply ate till we were full, mug after mug. After we had been well satisfied, we replaced the cases we had pulled down from the depot and proceeded towards the Gap. Just before leaving Joyce discovered a note left by Spencer-Smith and Richards. This told us that both the other parties had returned to the Hut and apparently all was well. So that is good. When we got to the Barrier-edge we found the ice-cliff on to the newly formed sea-ice not safe enough to bear us, so we had to make a detour along the Barrier-edge and, if the sea ice was not negotiable, find a way up by Castle Rock. At 7 p.m., not having found any suitable place to descend to the sea-ice we camped. Tonight we have the Primus going and warming our frozen selves. I hope to make Hut Point tomorrow.”
 
 ===Chinese===
 
@@ -306,8 +297,9 @@ Mackintosh and his companions broke camp on the morning of March 25, with the th
 
 ===Original===
 
-Mackintosh learned here that Spencer-Smith, Jack, and Gaze, who had turned back on February 10, had reached Hut Point without difficulty. The third party, headed by Cope, had also been out on the Barrier but had not done much. This party had attempted to use the motor-tractor, but had failed to get effective service from the machine and had not proceeded far afield. The motor was now lying at Hut Point. Spencer-Smith’s party and Cope’s party had both returned to Hut Point before the end of February.
-The six men now at Hut Point were cut off from the winter quarters of the Expedition at Cape Evans by the open water of McMurdo Sound. Mackintosh naturally was anxious to make the crossing and get in touch with the ship and the other members of the shore party; but he could not make a move until the sea-ice became firm, and, as events occurred, he did not reach Cape Evans until the beginning of June. He went out with Cope and Hayward on March 29 to get his sledge and brought it as far as Pram Point, on the south side of Hut Point. He had to leave the sledge there owing to the condition of the sea-ice. He and his companions lived an uneventful life under primitive conditions at the hut. The weather was bad, and though the temperatures recorded were low, the young sea-ice continually broke away. The blubber-stove in use at the hut seemed to have produced soot and grease in the usual large quantities, and the men and their clothing suffered accordingly. The whites of their eyes contrasted vividly with the dense blackness of their skins. Wild and Joyce had a great deal of trouble with their frostbites. Joyce had both feet blistered, his knees were swollen, and his hands also were blistered. Jack devised some blubber-lamps, which produced an uncertain light and much additional smoke. Mackintosh records that the members of the party were contented enough but “unspeakably dirty,” and he writes longingly of baths and clean clothing. The store of seal-blubber ran low early in April, and all hands kept a sharp lookout for seals. On April 15 several seals were seen and killed. The operations of killing and skinning made worse the greasy and blackened clothes of the men.
+Mackintosh and his companions broke camp on the morning of March 25, with the thermometer recording 55° of frost, and, after another futile search for a way down the ice-cliff to the sea-ice, they proceeded towards Castle Rock. While in this course they picked up sledge-tracks, and, following these, they found a route down to the sea-ice. Mackintosh decided to depot the sledge on top of a well-marked undulation and proceed without gear. A short time later the three men, after a scramble over the cliffs of Hut Point, reached the door of the hut.
+
+> “We shouted. No sound. Shouted again, and presently a dark object appeared. This turned out to be Cope, who was by himself. The other members of the party had gone out to fetch the gear off their sledge, which they also had left. Cope had been laid up, so did not go with them. We soon were telling each other’s adventures, and we heard then how the ship had called here on March 11 and picked up Spencer-Smith, Richards, Ninnis, Hooke, and Gaze, the present members here being Cope, Hayward, and Jack. A meal was soon prepared. We found here even a blubber-fire, luxurious, but what a state of dirt and grease! However, warmth and food are at present our principal objects. While we were having our meal Jack and Hayward appeared.﻿ ﻿… Late in the evening we turned into dry bags. As there are only three bags here, we take it in turns to use them. Our party have the privilege.﻿ ﻿… I got a letter here from Stenhouse giving a summary of his doings since we left him. The ship’s party also have not had a rosy time.”
 
 ===Chinese===
 
@@ -317,12 +309,19 @@ The six men now at Hut Point were cut off from the winter quarters of the Expedi
 
 ===Original===
 
-It is to be regretted that though there was a good deal of literature available, especially on this particular district, the leaders of the various parties had not taken advantage of it and so supplemented their knowledge. Joyce and Mackintosh of course had had previous Antarctic experience: but it was open to all to have carefully studied the detailed instructions published in the books of the three last Expeditions in this quarter.
+Mackintosh learned here that Spencer-Smith, Jack, and Gaze, who had turned back on February 10, had reached Hut Point without difficulty. The third party, headed by Cope, had also been out on the Barrier but had not done much. This party had attempted to use the motor-tractor, but had failed to get effective service from the machine and had not proceeded far afield. The motor was now lying at Hut Point. Spencer-Smith’s party and Cope’s party had both returned to Hut Point before the end of February.
+The six men now at Hut Point were cut off from the winter quarters of the Expedition at Cape Evans by the open water of McMurdo Sound. Mackintosh naturally was anxious to make the crossing and get in touch with the ship and the other members of the shore party; but he could not make a move until the sea-ice became firm, and, as events occurred, he did not reach Cape Evans until the beginning of June. He went out with Cope and Hayward on March 29 to get his sledge and brought it as far as Pram Point, on the south side of Hut Point. He had to leave the sledge there owing to the condition of the sea-ice. He and his companions lived an uneventful life under primitive conditions at the hut. The weather was bad, and though the temperatures recorded were low, the young sea-ice continually broke away. The blubber-stove in use at the hut seemed to have produced soot and grease in the usual large quantities, and the men and their clothing suffered accordingly. The whites of their eyes contrasted vividly with the dense blackness of their skins. Wild and Joyce had a great deal of trouble with their frostbites. Joyce had both feet blistered, his knees were swollen, and his hands also were blistered. Jack devised some blubber-lamps, which produced an uncertain light and much additional smoke. Mackintosh records that the members of the party were contented enough but “unspeakably dirty,” and he writes longingly of baths and clean clothing. The store of seal-blubber ran low early in April, and all hands kept a sharp lookout for seals. On April 15 several seals were seen and killed. The operations of killing and skinning made worse the greasy and blackened clothes of the men.
 
 ===Chinese===
 
 麦金托什在这里得知，2月10日折返的斯宾塞-史密斯、杰克和盖兹，已无甚波折地抵达小屋角。科普率领的第三支队也上过冰障，但收获寥寥。这一队曾试图使用机动拖拉机，机器却没能给出有效的服务，他们也没走多远。拖拉机如今卧在小屋角。斯宾塞-史密斯队和科普队都在二月结束前回到了小屋角。
 
-此刻聚在小屋角的六个人，被麦克默多海峡的开阔水面与探险队在埃文斯角的越冬地隔开。麦金托什自然急于渡过海峡、与船和岸上队伍的其余成员取得联系；但海冰未固之前他寸步难行；而如事态所展，他直到六月初才抵达埃文斯角。3月29日，他与科普和海沃德出去取他的雪橇，把它拖到小屋角南侧的普拉姆角（Pram Point）。海冰的状况使他不得不把雪橇留在那里。他和同伴们在小屋里过着原始条件下波澜不惊的日子。天气恶劣，记录的气温虽低，新成的海冰却接连崩离。小屋里烧着的那只海兽脂炉照例产出了大量烟灰与油污，人和衣物深受其害。他们眼白与漆黑的皮肤对比鲜明。怀尔德和乔伊斯的冻伤带来许多麻烦。乔伊斯双脚起了泡，膝盖肿胀，双手也起了泡。杰克设计了几盏海兽脂灯，光色明灭不定，烟却格外地多。麦金托什记道，队员们还算心满意足，却"脏得难以言表"；他满怀憧憬地写到洗澡和干净衣服。海豹脂的储备四月初便告罄，全员密切守望海豹。4月15日，望见并杀了几只海豹。宰杀剥皮的活计，让队员们油污漆黑的衣物又糟蹋了一层。
+此刻聚在小屋角的六个人，被麦克默多海峡的开阔水面与探险队在埃文斯角的越冬地隔开。麦金托什自然急于渡过海峡、与船和岸上队伍的其余成员取得联系；但海冰未固之前他寸步难行；而如事态所展，他直到六月初才抵达埃文斯角。3月29日，他与科普和海沃德出去取他的雪橇，把它拖到小屋角南侧的普拉姆角（Pram Point）。海冰的状况使他不得不把雪橇留在那里。他和同伴们在小屋里过着原始条件下波澜不惊的日子。天气恶劣，记录的气温虽低，新成的海冰却接连崩离。小屋里烧着的那只脂肪炉照例产出了大量烟灰与油污，人和衣物深受其害。他们眼白与漆黑的皮肤对比鲜明。怀尔德和乔伊斯的冻伤带来许多麻烦。乔伊斯双脚起了泡，膝盖肿胀，双手也起了泡。杰克设计了几盏海兽脂灯，光色明灭不定，烟却格外地多。麦金托什记道，队员们还算心满意足，却"脏得难以言表"；他满怀憧憬地写到洗澡和干净衣服。海豹脂的储备四月初便告罄，全员密切守望海豹。4月15日，望见并杀了几只海豹。宰杀剥皮的活计，让队员们油污漆黑的衣物又糟蹋了一层。
+
+===Original===
+
+It is to be regretted that though there was a good deal of literature available, especially on this particular district, the leaders of the various parties had not taken advantage of it and so supplemented their knowledge. Joyce and Mackintosh of course had had previous Antarctic experience: but it was open to all to have carefully studied the detailed instructions published in the books of the three last Expeditions in this quarter.
+
+===Chinese===
 
 令人惋惜的是，尽管有大量文献可读——尤其是关于这一特定地区的文献——各队的领队却不曾加以利用，以补益自己的知识。乔伊斯和麦金托什自然有过南极经历；但研读最近三次在这一带活动的探险队著作中刊布的详细指南，本是人人都可为的功课。

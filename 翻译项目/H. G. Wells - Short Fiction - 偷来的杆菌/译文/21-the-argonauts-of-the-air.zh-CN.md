@@ -272,7 +272,7 @@ That was what the people in the train from Basingstoke saw. If you had drawn a l
 
 它似乎在空中悬停了一瞬，越缩越小，随即一侧身，消失在库姆山（Coombe Hill）以东那一簇簇蓝茸茸的树梢后面。人们目瞪口呆地凝视着，直到它消失之后许久，还没有人肯把目光收回来。
 
-这就是从贝辛斯托克开来的那趟列车上的人所看到的情景。倘若你从车头到守车，在这趟列车正中画一道线，你会发现，在飞行器所在的那一面，对面已经没有一个活人。那东西越过铁路线的当儿，人们疯了一样从一扇窗奔到另一扇窗。司机和司炉一直目不转睛地盯着温布尔登一带的低矮山丘，压根儿没察觉自己已经一口气驶过了库姆、莫尔登（Maiden）和雷恩斯公园（Raynes Park），直到他们回过神来，才发现自己正以一种极不雅观的速度冲进了温布尔登车站。
+这就是从贝辛斯托克开来的那趟列车上的人所看到的情景。倘若你从车头到守车，在这趟列车正中画一道线，你会发现，在背对飞行器的那一面，已经找不到一个活人。那东西越过铁路线的当儿，人们疯了一样从一扇窗奔到另一扇窗。司机和司炉一直目不转睛地盯着温布尔登一带的低矮山丘，压根儿没察觉自己已经一口气驶过了库姆、莫尔登（Maiden）和雷恩斯公园（Raynes Park），直到他们回过神来，才发现自己正以一种极不雅观的速度冲进了温布尔登车站。
 
 ===Original===
 From the moment when Monson had started the carrier with a “*Now!*” neither he nor Woodhouse said a word. Both men sat with clenched teeth. Monson had crossed the line with a curve that was too sharp, and Woodhouse had opened and shut his white lips; but neither spoke. Woodhouse simply gripped his seat, and breathed sharply through his teeth, watching the blue country to the west rushing past, and down, and away from him. Monson knelt at his post forward, and his hands trembled on the spoked wheel that moved the wings. He could see nothing before him but a mass of white clouds in the sky.

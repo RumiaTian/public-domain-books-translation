@@ -24,10 +24,10 @@ Sir Clinton’s face betrayed a natural annoyance.
 “This is an ungodly hour to be ringing anyone up in his bed, inspector. It’s barely dawn. However, since you’re here, you may as well come up. My room’s No. 89.”
 
 ===Chinese===
+
 克林顿爵士的脸上不由自主地露出恼火。
 
-“这个钟点把人从床上叫起来，实在不成话，探长。天还没大亮呢。不过，你既然已经来了，不妨就上来一趟。我住89号房。”
-
+“这个钟点把人从床上叫起来，实在不成话，探长。天还没大亮呢。不过，你既然已经来了，不妨就上来一趟。我住 89 号房。”
 
 ===Original===
 He laid down the receiver, got out of bed, and put on his dressing-gown. As he moved across the room and mechanically began to brush his hair, a glance through the window showed him that the rain of the previous night had blown over and the sky was blue. The sun had not yet risen, and a pale full moon was low on the western horizon, A murmur of the incoming tide rose from the beaches; and the white crests of the waves showed faintly in the half-light.
@@ -147,12 +147,12 @@ Armadale paused, and looked at Sir Clinton doubtfully.
 “I understand, inspector.” The chief constable answered his unspoken query. “There’s no room for fooling at present. This is a case where we’re up against time. Come along!”
 
 ===Chinese===
-“当时天光太暗，辨认不了东西，还有点云。所以最好的办法，似乎就是让我带来的人在公路上巡逻，不让人下到沙滩上去。其实清晨那个钟点，也不见得会有人在外面走动。爵士，我本想着天没亮透，犯不上那么早把您吵醒；可一看有了动手查勘的机会，我就赶紧上来了。您明白，爵士，潮水正在上涨；潮头一路涨上去，什么印迹都会被冲掉。您要想想看看这些印迹，眼下就是最后的机会，误了这村可就没这店了。所以我不能再耽搁。咱们得把天亮到满潮之间这段工夫用到极致。”
+
+“当时天光太暗，辨认不了东西，还有点云。所以最好的办法，似乎就是让我带来的人在公路上巡逻，不让人下到沙滩上去。其实清晨那个钟点，也不见得会有人在外面走动。爵士，我本想着天没亮透，犯不上那么早把您吵醒；可一看有了动手查勘的机会，我就赶紧上来了。您明白，爵士，潮水正在上涨；潮头一路涨上去，什么印迹都会被冲掉。您要是想看看这些印迹，眼下就是最后的机会，误了这村可就没这店了。所以我不能再耽搁。咱们得把天亮到满潮之间这段工夫用到极致。”
 
 阿玛代尔顿了顿，拿不准地看着克林顿爵士。
 
 “我明白，探长。”郡警察局长回答了他没问出口的疑问。“眼下可没工夫儿戏。这个案子，咱们是在和时间赛跑。走吧！”
-
 
 ===Original===
 As he stood aside to let the inspector leave the room in front of him, Sir Clinton was struck by a fresh idea.
@@ -162,12 +162,12 @@ As he stood aside to let the inspector leave the room in front of him, Sir Clint
 Armadale hesitated most obviously before turning to obey.
 
 ===Chinese===
+
 克林顿爵士侧身让探长先出房门，忽然又想起一个新主意。
 
-“顺便把温多弗先生也叫醒，探长。他就在隔壁——90号房。叫他穿好衣服随后跟来。我去把车开出来，这样赶到那儿能省一两分钟。”
+“顺便把温多弗先生也叫醒，探长。他就在隔壁——90 号房。叫他穿好衣服随后跟来。我去把车开出来，这样赶到那儿能省一两分钟。”
 
 阿玛代尔迟疑了好一阵，才转身照办。
-
 
 ===Original===
 “Don’t you see, inspector? All these tracks will be washed out in an hour or two. We’ll be none the worse of having an extra witness to anything we find; and your fishermen pals would never understand what was important and what wasn’t. Mr. Wendover will make a useful witness if we ever need him. Hurry, now!”
@@ -719,6 +719,7 @@ Wendover accepted the rectification, and continued.
 “The step’s not a long one either. That looks like a rather small girl with a neat foot, doesn’t it?”
 
 ===Chinese===
+
 “鞋很小，”温多弗不理会这个批评，接着说。
 
 “三号半上下，”阿玛代尔从手头的活计上抬起眼，更正道。“依我看大不过三号半，说不定还要小些。”
@@ -726,9 +727,6 @@ Wendover accepted the rectification, and continued.
 温多弗接受了这个修正，继续往下说。
 
 “步子也不大。这么着，瞧着就像个脚丫秀气的小个子姑娘，是不是？”
-
-克林顿爵士点了点头。
-
 
 ===Original===
 Sir Clinton nodded.
@@ -738,12 +736,11 @@ Sir Clinton nodded.
 The inspector fished a tape-measure from his pocket; and, with the help of Wendover, Sir Clinton made measurements of various distances.
 
 ===Chinese===
+
+克林顿爵士点了点头。
 “瞧着像。探长，你带卷尺没有？依我看，咱们该把步幅长度记下来。说不定日后有用。这可说不准。”
 
 探长从口袋里掏出卷尺；克林顿爵士在温多弗帮衬下，量了各种距离。
-
-“从一个右脚尖印到下一个，不多不少二十四英寸，”他宣布道。“而且走得很匀。好了，探长，你那儿要是完事了，咱们就去看下一串脚印。就是单独的那一串，多半是被害人的。”
-
 
 ===Original===
 “Just twenty-four inches from one right toe-mark to the next,” he announced. “And it seems a very regular walk. Now if you’re ready, inspector, we’ll go on to the next trail. It’s the single one, so it’s probably the murdered man’s.”
@@ -753,12 +750,11 @@ They moved round the rock a little. The inspector’s face lighted up at the sig
 “Rubber soles, sir; and a fairly well-marked set of screws to check anything with. If they do belong to the murdered man, we’ll have no trouble in identifying them.”
 
 ===Chinese===
+
+“从一个右脚尖印到下一个，不多不少二十四英寸，”他宣布道。“而且走得很匀。好了，探长，你那儿要是完事了，咱们就去看下一串脚印。就是单独的那一串，多半是被害人的。”
 他们绕着岩石挪了一段。一看见那串脚印，探长的脸顿时放光了。
 
 “是胶底，爵士；鞋底上还有一圈挺清楚的螺丝钉印，拿去比对什么都有富余。要是它们当真属于被害人，认出它们来不费吹灰之力。”
-
-克林顿爵士表示同意。
-
 
 ===Original===
 Sir Clinton agreed.
@@ -766,10 +762,9 @@ Sir Clinton agreed.
 “Don’t bother taking casts of them yet. We may not need them. Let’s go on to the next tracks.”
 
 ===Chinese===
+
+克林顿爵士表示同意。
 “先别忙着翻模。未必用得上。接着看下一串脚印吧。”
-
-他们只得横穿比林福德的印迹，一直走到岩石的那一头，才到了目的地。
-
 
 ===Original===
 They had to cut across Billingford’s trail and walk to the far end of the rock before they reached their objective.
@@ -781,9 +776,10 @@ The inspector fell to work on his casting, whilst Sir Clinton took another serie
 “Twenty-six and a half inches,” he reported, after several trials of comparison. “Now, once the inspector’s finished with his impression-taking, we can have a look at the body. We’ve just done the business in time, for the tide’s almost washing the base of the rock now.”
 
 ===Chinese===
+
+他们只得横穿比林福德的印迹，一直走到岩石的那一头，才到了目的地。
 “这是咱们先前注意到的那串脚印的另一头，”温多弗指出。“就是那个穿高尔夫球鞋的女人，从防波堤附近的公路上下来的。”
 
 探长埋头翻模，克林顿爵士则又把脚印显示出的步幅量了一系列数据。
 
 “二十六英寸半，”反复比对几番之后，他报告道。“好了，等探长拓完印，咱们就可以看看尸体了。这事办得正是时候——潮水这会儿差不多已经洗到岩石脚底下了。”
-

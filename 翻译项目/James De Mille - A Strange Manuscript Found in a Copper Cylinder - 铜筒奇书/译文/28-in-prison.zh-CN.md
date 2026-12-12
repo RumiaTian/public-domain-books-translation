@@ -16,11 +16,11 @@ We were now left to our own conjectures.
 
 这一下，只剩我们自己去胡乱揣度了。
 
-“不知道他们会怎么处置我们？”我说。
+「不知道他们会怎么处置我们？」我说。
 
-“这无从料想。”阿尔玛说。
+「这无从料想。」阿尔玛说。
 
-“我猜，”我说，“他们总要想法子惩罚我们；可在科塞金人中间算是惩罚的，在我看来无宁是荣耀与犒赏。说不定他们会饶下我们的性命，因为在他们眼里，这该是想得到的最重的刑罚、最深的耻辱了。”
+「我猜，」我说，「他们总要想法子惩罚我们；可在科塞金人中间算是惩罚的，在我看来无宁是荣耀与犒赏。说不定他们会饶下我们的性命，因为在他们眼里，这该是想得到的最重的刑罚、最深的耻辱了。」
 
 ===Original===
 Almah sighed.
@@ -36,9 +36,9 @@ We learned that much gratification was felt by the council, and also expressed, 
 ===Chinese===
 阿尔玛叹了口气。
 
-“科塞金人在这上头行事，未必如人所想，”她说，“他们很可能唯恐我们再逃，索性议定即刻把我们献祭了。”
+「科塞金人在这上头行事，未必如人所想，」她说，「他们很可能唯恐我们再逃，索性议定即刻把我们献祭了。」
 
-到了下一个约姆（jom），大祭司来探访我。他告知我，赤贫者们开了一回国务会议，专门查究了我们新近的这场出走。他和莱拉都受了盘问，追我们去的那些科塞金人也都受了盘问；只是莱拉的证词，分量远比谁都重。
+到了下一个约姆，大祭司来探访我。他告知我，赤贫者们开了一回国务会议，专门查究了我们新近的这场出走。他和莱拉都受了盘问，追我们去的那些科塞金人也都受了盘问；只是莱拉的证词，分量远比谁都重。
 
 国务会议从莱拉的呈报里得出结论：我们逃往马戈内斯，专是为求取那至为蒙福的死；她则是为着国家的利益追踪我们；而她一到，我们又慨然舍了一己的私愿，当即随她折返。
 
@@ -66,11 +66,11 @@ I asked her why she had made such a report of us.
 ===Chinese===
 我问她，为什么把我们的事报成那般。
 
-“为讨他们的好感，”莱拉说，“他们若当真以为你因为贪恋生命而逃避死亡，就会鄙夷你到那个地步，只怕要闯出大祸来。”
+「为讨他们的好感，」莱拉说，「他们若当真以为你因为贪恋生命而逃避死亡，就会鄙夷你到那个地步，只怕要闯出大祸来。」
 
-“是啊，”我说，“可在科塞金人中间，你所称的祸事，多半恰恰是我求之不得的。我倒情愿受人鄙夷，被看作不配死亡、不配米斯塔·科塞克、不配这一类荣耀的人。”
+「是啊，」我说，「可在科塞金人中间，你所称的祸事，多半恰恰是我求之不得的。我倒情愿受人鄙夷，被看作不配死亡、不配米斯塔·科塞克、不配这一类荣耀的人。」
 
-“哦，是啊，”莱拉说，“可事情不会那样顺当；你要明白，赤贫者们爱死亡爱得太深切，巴不得把它赐给所有人；他们若知道你怕死，就会按捺不住，当即把死亡赐到你身上，好教你知道这是多么甘美的一件事。而我竭力要防的，恰恰就是这一条。”
+「哦，是啊，」莱拉说，「可事情不会那样顺当；你要明白，赤贫者们爱死亡爱得太深切，巴不得把它赐给所有人；他们若知道你怕死，就会按捺不住，当即把死亡赐到你身上，好教你知道这是多么甘美的一件事。而我竭力要防的，恰恰就是这一条。」
 
 ===Original===
 “Well,” said I, “and what is the result? Do you know what their decision is?”
@@ -86,17 +86,17 @@ Layelah hesitated.
 “I’m afraid it will not sound very pleasant to you,” said Layelah, “but at any rate your life is spared for the present. They have decided to give you what they call the greatest possible honors and distinctions.”
 
 ===Chinese===
-“那么，”我说，“结果怎样？你可知道他们的裁决么？”
+「那么，」我说，「结果怎样？你可知道他们的裁决么？」
 
-“知道。”莱拉说。
+「知道。」莱拉说。
 
-“是什么？”我急切地问。
+「是什么？」我急切地问。
 
 莱拉迟疑着。
 
-“到底是什么？”我又喊道，满心不耐。
+「到底是什么？」我又喊道，满心不耐。
 
-“我怕说出口来，你听着不会痛快，”莱拉说，“不过无论如何，眼下你的性命是保住了。他们决意要授给你他们所谓的至高无上的尊荣与殊恩。”
+「我怕说出口来，你听着不会痛快，」莱拉说，「不过无论如何，眼下你的性命是保住了。他们决意要授给你他们所谓的至高无上的尊荣与殊恩。」
 
 ===Original===
 Layelah paused, and looked at me earnestly. For my part these words sounded ominous, and were full of the darkest meaning.
@@ -108,9 +108,9 @@ Layelah paused, and looked at me earnestly. For my part these words sounded omin
 ===Chinese===
 莱拉停了停，恳切地望着我。在我这方面，这些话听来字字凶险，浸透了最黑暗的意味。
 
-“全都告诉我，”我说，“别叫我悬着心。”
+「全都告诉我，」我说，「别叫我悬着心。」
 
-“好吧，”莱拉说，“我怕你会觉得难以消受；可我必须告诉你。那么，我就尽量简括、尽量照着官样来讲。
+「好吧，」莱拉说，「我怕你会觉得难以消受；可我必须告诉你。那么，我就尽量简括、尽量照着官样来讲。」
 
 ===Original===
 “First, then, they have decreed the blessing of separation. You and Almah must now be parted, since this is regarded as the highest bliss of lovers.
@@ -124,15 +124,15 @@ Layelah paused, and looked at me earnestly. For my part these words sounded omin
 “Fifthly, you are to associate with the greatest of the paupers, the class that is the most honored and influential. You will be present at all their highest councils, and will have the privilege of perpetual intercourse with those reverend men. They will tell you of the joys of poverty, the happiness of darkness, and the bliss of death.”
 
 ===Chinese===
-“第一，他们颁下了分离的福分。你同阿尔玛从此必须分开，因为这在他们看来是情人们的至福。
+「第一，他们颁下了分离的福分。你同阿尔玛从此必须分开，因为这在他们看来是情人们的至福。」
 
-“第二，他们颁下了贫穷的福分。这一切奢华都要撤去，你在这一节上要擢升到与头等赤贫者平等的地位。
+「第二，他们颁下了贫穷的福分。这一切奢华都要撤去，你在这一节上要擢升到与头等赤贫者平等的地位。」
 
-“第三，你要领受黑暗的福分。你要从这道烦扰硌人的亮光里挪出去——亮光在此地被看作一种咒诅——从此生活在无光之中。
+「第三，你要领受黑暗的福分。你要从这道烦扰硌人的亮光里挪出去——亮光在此地被看作一种咒诅——从此生活在无光之中。」
 
-“第四，下一道敕令，是监禁的重赏。你要从自由的种种祸害里被解救出来，关进一处黑洞洞的窟穴，从那里既逃不脱，也休想同外面任何人通个消息。
+「第四，下一道敕令，是监禁的重赏。你要从自由的种种祸害里被解救出来，关进一处黑洞洞的窟穴，从那里既逃不脱，也休想同外面任何人通个消息。」
 
-“第五，你要同最尊贵的赤贫者们过从——那是最受尊崇、最有权势的一等人。他们最高的各项议事你都要列席，并且有幸同那些可敬的人永远周旋。他们会对你讲贫穷之乐、黑暗之福与死亡之至乐。”
+「第五，你要同最尊贵的赤贫者们过从——那是最受尊崇、最有权势的一等人。他们最高的各项议事你都要列席，并且有幸同那些可敬的人永远周旋。他们会对你讲贫穷之乐、黑暗之福与死亡之至乐。」
 
 ===Original===
 Layelah paused, and looked at me earnestly.
@@ -146,9 +146,9 @@ Layelah’s words sounded like the words of a mocking demon. Yet she did not wis
 ===Chinese===
 莱拉停了停，恳切地望着我。
 
-“还有么？”我喘着气问。
+「还有么？」我喘着气问。
 
-“没有了，”她说，“这还不够么？有几位本主张当即赐死，却被其余的人投票压倒了。这个你总不至于懊悔吧。”
+「没有了，」她说，「这还不够么？有几位本主张当即赐死，却被其余的人投票压倒了。这个你总不至于懊悔吧。」
 
 莱拉这些话，听来像是一个揶揄的恶魔所说的话。然而她并非有意折磨我；她不过用官样的言语宣示了我的判决，毫不设法缓及其可怕的分量。至于我，早已被绝望压倒。心里只剩一个念头——不是为我自己，而是为阿尔玛。
 
@@ -160,9 +160,9 @@ Layelah’s words sounded like the words of a mocking demon. Yet she did not wis
 At this a groan burst from me. Horror overwhelmed me. I threw myself down upon the floor and covered my face with my hands. All was lost! Our fate﻿—Almah’s fate﻿—was darkness, imprisonment, and death. Could anything be imagined that might mitigate such woes as these? Could anything be conceived of as more horrible? Yes; there remained something more, and this was announced by Layelah.
 
 ===Chinese===
-“那阿尔玛呢？”我喊道。
+「那阿尔玛呢？」我喊道。
 
-“阿尔玛，”莱拉说——“她的处分一模一样；你们两个同在这一纸判决之内。”
+「阿尔玛，」莱拉说——「她的处分一模一样；你们两个同在这一纸判决之内。」
 
 听了这话，我迸出一声呻吟。恐怖将我整个吞没。我扑倒在地，双手掩面。一切都完了！我们的命运——阿尔玛的命运——是黑暗、监禁与死亡。还能想出什么来纾解这样的苦难么？还能设想什么比这更可怕么？能的；还有更甚的在后头，而这正是莱拉接下来要宣布的。
 
@@ -172,7 +172,7 @@ At this a groan burst from me. Horror overwhelmed me. I threw myself down upon t
 To this I had nothing to say; I was stupefied with horror. To such words what answer could be made? At that moment I could think of nothing but this tremendous sentence﻿—this infliction of appalling woes under the miserable name of blessings! I could not think of Layelah; nor did I try to conjecture what her motives might be in thus coming to me as the messenger of evil. I could not find space amid my despair for speculations as to her own part in this, or stop to consider whether she was acting the part of a mere messenger, or was influenced by resentment or revenge. All this was far away from my thoughts; for all my mind was filled with the dread sentence of the Council of Paupers and the baleful prospect of the woes that awaited us.
 
 ===Chinese===
-“最后，”她说，“敕令已定：你不惟要领受死亡的福分，还要享有一项罕有的殊荣——跻身于那班蒙拣选、留待米斯塔·科塞克之用的少数人之中。这恩典此前从不曾颁给外人；那素来被看作外邦人受之有愧的过高尊荣；可是如今，赤贫者大议会施展了旷古未有的宽宏，把这一项作为末后的至善，追加进他们为你和阿尔玛颁定的种种尊荣与恩赏之中。”
+「最后，」她说，「敕令已定：你不惟要领受死亡的福分，还要享有一项罕有的殊荣——跻身于那班蒙拣选、留待米斯塔·科塞克之用的少数人之中。这恩典此前从不曾颁给外人；那素来被看作外邦人受之有愧的过高尊荣；可是如今，赤贫者大议会施展了旷古未有的宽宏，把这一项作为末后的至善，追加进他们为你和阿尔玛颁定的种种尊荣与恩赏之中。」
 
 对此我无话可说；我已被恐怖震得呆了。这样的话，还能拿什么作答？那一刻，我满心只有这道骇人的判决——这顶着福分这一凄惨名目施加的骇人祸殃！我顾不上想莱拉，也不去揣测她这样跑来充当报凶的信使，用意究竟何在。绝望之中，我已无余地推究她在里头的干系，也无心细辨她是纯然做一个传话的差役，还是出于怀恨与报复。这一切都远远离开我的心头；因为我全部的心神，都被赤贫者议会那可怕的判决，同那等候着我们的祸殃的不祥前景塞满了。
 
@@ -220,9 +220,9 @@ He assured me that he had all his life cultivated the loftiest feelings of love 
 ===Chinese===
 有一回，我忍不住问他，何不干脆自杀了事。
 
-“那，”他说，“是不容许的。自杀的诱惑，是人性能经验的最强烈的诱惑之一，可我们当然必须同它搏斗，因为它违犯一切法律。至大的福分不可以强取。它必须由自然或者他人赐下。亵渎死亡这蒙福奥秘的人，声名扫地。”
+「那，」他说，「是不容许的。自杀的诱惑，是人性能经验的最强烈的诱惑之一，可我们当然必须同它搏斗，因为它违犯一切法律。至大的福分不可以强取。它必须由自然或者他人赐下。亵渎死亡这蒙福奥秘的人，声名扫地。」
 
-他向我保证，他一生都在涵养对他人最崇高的仁爱之情。他最大的幸福在于为他人行善，尤其是杀死他们。死亡的福分既是万福之最，自然也是他最喜欢颁给旁人的一桩；他爱同类爱得越深，便越想把这份福分赐给他们。“你，”他说，“于我尤其亲爱；把死亡的福分赐给你，比赐给世上任何别人都更叫我情愿。我爱你，阿塔莫尔，此时此刻我就渴望杀死你。”
+他向我保证，他一生都在涵养对他人最崇高的仁爱之情。他最大的幸福在于为他人行善，尤其是杀死他们。死亡的福分既是万福之最，自然也是他最喜欢颁给旁人的一桩；他爱同类爱得越深，便越想把这份福分赐给他们。「你，」他说，「于我尤其亲爱；把死亡的福分赐给你，比赐给世上任何别人都更叫我情愿。我爱你，阿塔莫尔，此时此刻我就渴望杀死你。」
 
 ===Original===
 “You had better not try it,” said I, grimly.
@@ -236,15 +236,15 @@ He shook his head despondingly.
 “It is my pleasing and glorious office,” he replied, “to kill more than any other; for, you must know, I am the *Sar Tabakin*” (chief of the executioners).
 
 ===Chinese===
-“那你最好别试。”我狠声说。
+「那你最好别试。」我狠声说。
 
 他沮丧地摇了摇头。
 
-“哦，不，”他说，“那是犯法的。时辰不到，我千万动不得手。”
+「哦，不，」他说，「那是犯法的。时辰不到，我千万动不得手。」
 
-“你杀的人多么？”我问。
+「你杀的人多么？」我问。
 
-“我这桩差使，”他答道，“又可喜又光荣，杀的人比谁都多；因为，你必须知道，我就是萨尔·塔巴金（Sar Tabakin）”（刽子手之首）。
+「我这桩差使，」他答道，「又可喜又光荣，杀的人比谁都多；因为，你必须知道，我就是萨尔·塔巴金（Sar Tabakin）」（刽子手之首）。
 
 ===Original===
 The Chief Pauper’s love of death had grown to be an all-absorbing passion. He longed to give death to all. As with us there are certain philanthropists who have a mania for doing good, so here the pauper class had a mania for doing what they considered good in this way. The Chief Pauper was a sort of Kosekin Howard or Peabody, and was regarded by all with boundless reverence. To me, however, he was an object of never-ending hate, abhorrence, and loathing; and, added to this, was the thought that there might be here some equally hideous female﻿—someone like the nightmare hag of the outer sea﻿—a torment and a horror to Almah.

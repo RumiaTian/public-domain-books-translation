@@ -18,7 +18,7 @@ He had so many things to tell them that he forgot how weary he was. Now that his
 Young Peter had torn his coat half off his back at play that day, and it must be mended before schooltime next morning. It was a piece of patching not long or difficult, but his mother laid it down to look at her Wully—she laid it down and took it again a dozen times before it was done. She couldn't deny her eyes the sight of his white, thin, beautiful face. He ought to go to bed. She could see that. She urged him to again and again, as they sat around the stove. But he had always one more thing to tell as he started to go. He had never written in full about getting back to his regiment after his last visit home, had he? Well, when he got back, there was not an officer left whom he had known. And the one to whom he had to tell his tale of escaping from his guard—oh, he was a new man, most hated by the boys—he had put Wully and two others in prison in the loft of a barn, on bread and water. And every night the guard, who knew them, used to hand up on the end of bayonets all the food they could desire. And the officer heard of it, and was more angry. He was a man who raged. And he changed the guard, and yet the men who hated his being there, in place of the colonel they had liked, Wully's friends, managed some way to feed the prisoners, so that really in the loft they had nothing to do but to sleep well-fed, and rest. And presently the new colonel waxed more raging and swearing, and sent the three away to another place to be disciplined, sent them—guess where, of all places—to Colonel Ingersoll for punishment!
 
 ===Chinese===
-他有那么多话要讲给他们听，竟忘了自己有多么困乏。如今险难已经过去，他再不必为了顾念母亲，把自己受的那些苦处往轻里说了。他动情地数落那个政府：从爱荷华一个士兵的家里，往新奥尔良的一所军医院送封信，它都办不到。若能有家里的音信，那场热病他本不至于那么难熬；而他若再壮实些，对收不着信这件事，多半也会想得更开些。在他看来，自己简直是被关在一座专为折磨他而设的疯人院里。他宁可爱打上几个月的仗，也不想过那些没完没了、无可奈何、神思错乱的日子。如今只要他活着，那段日子他不愿再提，也不愿再听人提起。
+他有那么多话要讲给他们听，竟忘了自己有多么困乏。如今险难已经过去，他再不必为了顾念母亲，把自己受的那些苦处往轻里说了。他动情地数落那个政府：从艾奥瓦一个士兵的家里，往新奥尔良的一所军医院送封信，它都办不到。若能有家里的音信，那场热病他本不至于那么难熬；而他若再壮实些，对收不着信这件事，多半也会想得更开些。在他看来，自己简直是被关在一座专为折磨他而设的疯人院里。他宁可爱打上几个月的仗，也不想过那些没完没了、无可奈何、神思错乱的日子。如今只要他活着，那段日子他不愿再提，也不愿再听人提起。
 
 小彼得（Young Peter）那天玩耍时把褂子从背上撕掉了半边，第二天上学前非补好不可。这原是件不长也不难的针线活，可他母亲一放下手里的活计去看她的伍利——放下，又拿起，这样反反复复十几回，活儿才补完。她没法不让自己的眼睛去看他那张苍白、清瘦、好看的脸。他该上床去了，这她看得出来。一家人围着炉子坐着，她一遍又一遍地催他。可他每回起身要走，总还有一件事没讲完。上回探家归队的事，他信里没有细写过，是不是？唔，他归队的时候，认识的军官一个也不剩了。他得向其中一个人报告自己如何从看守手里逃回来——哦，那人是个新来的，弟兄们顶恨他——他把伍利和另外两个人关了禁闭，关在谷仓的草楼里，只给面包清水。好在夜夜都有认得他们的哨兵，用刺刀尖把各样吃食挑上来，要多少有多少。军官得了信，越发恼怒。他是个一点就着的暴性子。他换了岗哨，可那些恨他来顶替他们喜欢的上校的弟兄——伍利的朋友们——总有法子给囚犯们弄吃的，于是他们在草楼里实在无事可做，只有吃饱睡足，安安静静地歇着。不久，新上校愈发暴跳如雷、骂不绝口，把这三个人打发到别处去受整顿，打发到哪儿你猜猜看，天底下那么多地方，偏偏打发到英格索尔上校（Colonel Ingersoll）那儿去受罚！
 
@@ -126,7 +126,7 @@ Bad enough to be taken for her Peter at any time! And she had to stand there stu
 "Is it you, Wully?" As if she couldn't see that it was! Standing there filling the door, hiding the room from him! "Whatever is the matter?"
 
 ===Chinese===
-房门开了，站在门口的——哦，该死，还有其余一切的咒骂！苏格兰人的、军营的，一齐骂尽吧！——竟是克丽丝蒂的*舅妈*，莉比·基思（Libby Keith）。她也是伍利的姑妈，就是他父亲那个嫁给了珍妮·麦克奈尔的兄弟约翰·基思（John Keith）的妹妹！伍利还是头一回真心想咒骂一位姑妈，虽说他对这一位，也不过出于本分地喜欢罢了。她一见是他，声音里顿时满是懊丧。
+房门开了，站在门口的——哦，该死，还有其余一切的咒骂！苏格兰人的、军营的，一齐骂尽吧！——竟是克丽丝蒂的*舅妈*，莉比·基思（Libby Keith）。她也是伍利的姑姑，就是他父亲那个嫁给了珍妮·麦克奈尔的兄弟约翰·基思的妹妹！伍利还是头一回真心想咒骂一位姑姑，虽说他对这一位，也不过出于本分地喜欢罢了。她一见是他，声音里顿时满是懊丧。
 
 “我的老天爷呀！”她哀声叹道。“我还当是我家彼得呢！”
 
@@ -146,7 +146,7 @@ Not only had she not an impulse of welcome, she shrank away from him! She gave h
 "Are you back?" she asked. She pulled her hand away in a panic. "It's a fine day," he heard her murmur.
 
 ===Chinese===
-姑娘在哪儿呢？莫非他舅妈要在门口久堵不放？他迈开大步朝她走去，催着她那慢吞吞的殷勤劲儿。她在那儿！克丽丝蒂在那儿！她看见他了。他朝她走去——
+姑娘在哪儿呢？莫非他姑姑要在门口久堵不放？他迈开大步朝她走去，催着她那慢吞吞的殷勤劲儿。她在那儿！克丽丝蒂在那儿！她看见他了。他朝她走去——
 
 她却从他跟前缩了回去！
 
@@ -164,7 +164,7 @@ It was the bitterest day of his life! He sat down weakly. Men stagger down helpl
 She put a shawl over her head, and went to the door, and closed it after her. Wully jumped to his feet, and went to bend down over his sweetheart.
 
 ===Chinese===
-这是他一生里顶苦的一天！他软软地坐了下去。人只有叫子弹穿过了身子，才会那样无可奈何地瘫倒。那可咒的舅妈这时却亲亲热热地招呼起他来。他不知道自己都答了她些什么。这总不会是真的吧——克丽丝蒂竟不愿意看见他？她拣了个屋里离他顶远的地方坐了下来，埋头勤勤恳恳地织着毛线。有时她抬起眼来望望炉火，却从不曾抬起眼来望一望，好解一解伍利的饥渴。他的热切，她的拒斥，到头来连那个迟钝的舅妈也看出来了。她明白了：伍利是昨儿夜里才到的家，今天一早，冒着那样的大雨，骑马过来看这个不愿意见他的姑娘。他这气色，当真病得不轻。啧，啧！要真有这么一门亲事，伊莎贝尔·麦克劳克林该“得意”坏了。要不是克丽丝蒂是彼得的亲表妹，莉比·基思求之不得要让这姑娘做自己的儿媳妇。她有时觉得，儿子心里也动过这个念头。她心里是同情那个当兵的。其实不过坐了几分钟，她便沉重地站起身来，说：
+这是他一生里顶苦的一天！他软软地坐了下去。人只有叫子弹穿过了身子，才会那样无可奈何地瘫倒。那可咒的姑姑这时却亲亲热热地招呼起他来。他不知道自己都答了她些什么。这总不会是真的吧——克丽丝蒂竟不愿意看见他？她拣了个屋里离他顶远的地方坐了下来，埋头勤勤恳恳地织着毛线。有时她抬起眼来望望炉火，却从不曾抬起眼来望一望，好解一解伍利的饥渴。他的热切，她的拒斥，到头来连那个迟钝的姑姑也看出来了。她明白了：伍利是昨儿夜里才到的家，今天一早，冒着那样的大雨，骑马过来看这个不愿意见他的姑娘。他这气色，当真病得不轻。啧，啧！要真有这么一门亲事，伊莎贝尔·麦克劳克林该“得意”坏了。要不是克丽丝蒂是彼得的亲表妹，莉比·基思求之不得要让这姑娘做自己的儿媳妇。她有时觉得，儿子心里也动过这个念头。她心里是同情那个当兵的。其实不过坐了几分钟，她便沉重地站起身来，说：
 
 “我看哪，那些抱窝的母鸡该离窝了吧，克丽丝蒂。”
 
@@ -234,8 +234,8 @@ Turning back, he saw, through tears, that the girl was looking after him. He wou
 
 “舅妈！伍利要走啦！你要不要见他一面？”
 
-莉比舅妈迈着沉重的步子走了进来。她劝他留下吃口饭，至少也要给他弄点热乎的。瞧，骑这一路马，他浑身都湿透了！
+莉比姑姑迈着沉重的步子走了进来。她劝他留下吃口饭，至少也要给他弄点热乎的。瞧，骑这一路马，他浑身都湿透了！
 
-“不用为我费心！”他气冲冲地说，连自己的声音都快认不出来了。“我不过骑马过来看看史蒂文森（Stevenson）家的一头牛犊。我这就上路！”他冲出屋去，留下舅妈在背后琢磨她那些心思。
+“不用为我费心！”他气冲冲地说，连自己的声音都快认不出来了。“我不过骑马过来看看史蒂文森（Stevenson）家的一头牛犊。我这就上路！”他冲出屋去，留下姑姑在背后琢磨她那些心思。
 
-回头一望，他泪眼模糊里看见那姑娘正望着他的背影。他偏不往史蒂文森家去。他就径直骑回家去，让她自己明白他是为什么来的。这时他寒得厉害，为她的回绝而惊心，也为愤怒、羞辱和悲伤所侵袭。脸上淌的是泪还是雨，他已分不清。“傻瓜！”他一个劲儿对自己说。他先前是何等的一个*傻瓜*呀！他怎么竟把那么多的事都当成了想当然？她给他的信，他统共只得到过一封短短的，一封羞怯怯的信。可他从不怀疑她常给他写信，那些信同他母亲的信一样，从没有送到他的手里。当然，她从来没有真的说过她会等他。她从没许诺过。可那个下午在他心里就是这个意思。准是别的什么人赢得了她。他们准是人人都想要她。当他躺在那所医院里，单靠回味他们相爱的光景做梦度日的时候，另一个人已经顶了他的位置，偎上她的脸庞。还是说，她母亲的惨死叫她的心冷了？这么想也是白想，这一带随便哪个没叫人亲过的寻常姑娘，还不都会给他一个体体面面的归家欢迎？就是个泛泛之交，见他还乡，也会比她高兴些。高兴！她何止是不高兴。她是怀着惊怕、惶恐，甚至是厌恶，从他跟前缩了回去。她若只是在哀悼母亲，本会到他身边来的。他若伤心绝望，也自知道该去哪里寻安慰！他以为自己赢得了她，实在是十足的傻瓜。可话又说回来，毕竟还有那个下午，他的指望总还有个凭据。难道那个下午于她竟毫无意义？难道他能相信，那样的事她已经习以为常？只要她的面容为他绽开过一丝光彩，哪怕一丝，他也就别无所求了。他本可以等着，敬重她的丧亲之痛。可那退缩，那惊怕——他该怎么解说？他这个傻瓜，还一直以为她对他的情意，多少同他对她的一样呢！她对他一无所求，只求他走开。他这趟登门的事，莉比舅妈这下全要知道，讲给全家听了。这他原也不在乎，只要她欢迎他来！可这创伤直叫他作呕难当。
+回头一望，他泪眼模糊里看见那姑娘正望着他的背影。他偏不往史蒂文森家去。他就径直骑回家去，让她自己明白他是为什么来的。这时他寒得厉害，为她的回绝而惊心，也为愤怒、羞辱和悲伤所侵袭。脸上淌的是泪还是雨，他已分不清。“傻瓜！”他一个劲儿对自己说。他先前是何等的一个*傻瓜*呀！他怎么竟把那么多的事都当成了想当然？她给他的信，他统共只得到过一封短短的，一封羞怯怯的信。可他从不怀疑她常给他写信，那些信同他母亲的信一样，从没有送到他的手里。当然，她从来没有真的说过她会等他。她从没许诺过。可那个下午在他心里就是这个意思。准是别的什么人赢得了她。他们准是人人都想要她。当他躺在那所医院里，单靠回味他们相爱的光景做梦度日的时候，另一个人已经顶了他的位置，偎上她的脸庞。还是说，她母亲的惨死叫她的心冷了？这么想也是白想，这一带随便哪个没叫人亲过的寻常姑娘，还不都会给他一个体体面面的归家欢迎？就是个泛泛之交，见他还乡，也会比她高兴些。高兴！她何止是不高兴。她是怀着惊怕、惶恐，甚至是厌恶，从他跟前缩了回去。她若只是在哀悼母亲，本会到他身边来的。他若伤心绝望，也自知道该去哪里寻安慰！他以为自己赢得了她，实在是十足的傻瓜。可话又说回来，毕竟还有那个下午，他的指望总还有个凭据。难道那个下午于她竟毫无意义？难道他能相信，那样的事她已经习以为常？只要她的面容为他绽开过一丝光彩，哪怕一丝，他也就别无所求了。他本可以等着，敬重她的丧亲之痛。可那退缩，那惊怕——他该怎么解说？他这个傻瓜，还一直以为她对他的情意，多少同他对她的一样呢！她对他一无所求，只求他走开。他这趟登门的事，莉比姑姑这下全要知道，讲给全家听了。这他原也不在乎，只要她欢迎他来！可这创伤直叫他作呕难当。

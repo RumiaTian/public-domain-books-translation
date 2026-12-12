@@ -180,9 +180,10 @@ A moment later Carthoris and Thuvia entered the corridor from the secret chamber
 “It is fortunate that you left me here, red man,” said the bowman. “I but just now intercepted one who seemed overanxious to reach this door—it was he whom they call Astok, Prince of Dusar.”
 
 ===Chinese===
+
 想到自己一石二鸟，既算计了那贵族又顺势除了他，阿斯托克禁不住要咧嘴而笑。可就在他转过拐角时，迎面撞上一个赤褐色头发、白皮肤的高大巨人。
 
-那人并不多问来意，挥着长剑便扑了上来，阿斯托克接连格挡了十来记凶狠的劈砍，才脱出身来，顺着跑道狼狈逃回。
+那人并不多问来意，挥着长剑便扑了上来，阿斯托克接连格挡了十来记凶狠的劈砍，才脱出身来，顺着坡道狼狈逃回。
 
 片刻之后，卡托里斯和图维亚从密室走进走廊。
 
@@ -312,13 +313,14 @@ The girl nodded.
 “I am going to try to take the survivors aboard,” he continued. “It will need both Kar Komak and myself to man the guns while the Kaolians take to the boarding tackle. Keep her bow depressed against the rifle fire. She can bear it better in her forward armour, and at the same time the propellers will be protected.”
 
 ===Chinese===
+
 徽旗在微风中刚一展开，*图里亚号*的船首便朝地面猛地俯冲下去。
 
 「你能驾驶她吗？」卡托里斯问图维亚。
 
 姑娘点了点头。
 
-「我要设法把幸存者接上船来，」他接着说，「得我和卡·科马克两个操纵火炮，考尔人去抓登船索。顶着步枪火力时要把船首压低。她前部装甲最经得起打，这样推进器也能同时受到保护。」
+「我要设法把幸存者接上船来，」他接着说，「得我和卡·科马克两个操纵火炮，考尔人去抓登船索具。顶着步枪火力时要把船首压低。她前部装甲最经得起打，这样推进器也能同时受到保护。」
 
 ===Original===
 He hurried to the cabin as Thuvia took the control. A moment later the boarding tackle dropped from the keel of the *Thuria*, and from a dozen points along either side stout, knotted leathern lines trailed downward. At the same time a signal broke from her bow:
@@ -420,7 +422,8 @@ At the top of his lungs he voiced the savage war-cry of his forgotten day. He ro
 Leaping over the ship’s side to the ground, he joined the last of his bowmen as they raced off over the dead sea-bottom in pursuit of the fleeing green horde.
 
 ===Chinese===
-一队接一队的乌坦（utan，绿人军队的连队）从*图里亚号*的腹中涌出，扑向那些倒霉的绿人。库兰·提斯和他的考尔人瞪大眼睛，惊得说不出话——成千上万这样陌生而剽悍的战士，竟从那艘舒舒服服顶多容纳五十人的小船的舱梯里鱼贯而出。
+
+一队接一队的乌坦从*图里亚号*的腹中涌出，扑向那些倒霉的绿人。库兰·提斯和他的考尔人瞪大眼睛，惊得说不出话——成千上万这样陌生而剽悍的战士，竟从那艘舒舒服服顶多容纳五十人的小船的舱梯里鱼贯而出。
 
 绿人终于顶不住人海如潮的猛攻了。起初是缓缓地，他们在赭色平原上节节后退。弓手们穷追不舍。卡·科马克站在*图里亚号*的甲板上，兴奋得浑身发颤。
 

@@ -74,7 +74,8 @@ Gorton was leaning sideways and peering into the gloom of the gutter. A gleam fr
 Gorton backed the car and the body came into the light. Its face was crushed. Gorton gasped and swallowed. "But it's not him neither," he muttered.
 
 ===Chinese===
-戈顿正侧着身子，朝路边暗沟的黑暗处张望。边灯的一线光亮映上一具一动不动的躯体。「把车转一下，」戈顿咕哝道。他脸都白了。雷吉跳下车，戈顿比他还快。「我的老天爷，是大公！」他说，嗓音陡然拔高。
+
+戈顿正侧着身子，朝路边暗沟的黑暗处张望。边灯的一线光亮映上一具一动不动的躯体。「吓了我一跳，」戈顿咕哝道。他脸都白了。雷吉跳下车，戈顿比他还快。「我的老天爷，是大公！」他说，嗓音陡然拔高。
 
 「别犯傻，戈顿。」雷吉俯身查看那躯体。「把灯给他照过来。」
 
@@ -356,9 +357,10 @@ Reggie met him at the door and took him upstairs before that puzzling pair, the 
 "If he was, I can find it out for myself. Damme, Fortune, don't bias me. Most unprofessional. That's the worst of general practice. You fellows must always be saying something."
 
 ===Chinese===
+
 劳森·亨特爵士相当胖，两条腿相当短。面色发灰，一双眼睛一副煮过了头的样子。人们说他消化不良，其实他那只容量可观的胃从不曾疼过一回；也有人猜想他嗜酒，其实酒精和医生正是他最厌恶的两样东西。他作为外科医生的欧陆声名，是靠「自有主见」挣来的。
 
-雷吉在门口接他，赶在那对令人费解的夫妇——大公和大公夫人——见到他之前，把他领上了楼。「您能来太好了，爵士。这个病例有点怪。」
+雷吉在门口接他，赶在那对令人费解的男女——大公和大公夫人——见到他之前，把他领上了楼。「您能来太好了，爵士。这个病例有点怪。」
 
 「哪个病例不怪。」劳森·亨特爵士说。
 
@@ -1072,9 +1074,10 @@ The Archduke slid across to the window. Lomas, too, stood up and looked out. The
 The Archduke smiled. "Dr. Fortune has hallucinations," and he pulled out his handkerchief and dabbed his face, sat down, and drank his tea in gulps.
 
 ===Chinese===
+
 「哎，那是什么？」雷吉喊道，朝窗子点了点头。「哦，我想是那辆车，洛马斯。你的人准是找到它，给开到这儿来了。」
 
-「车，殿下？」大公说。洛马斯举起了单边眼镜。
+「车，先生？」大公说。洛马斯举起了单边眼镜。
 
 「干那桩事的车。」
 

@@ -62,8 +62,6 @@ It was Ransome. He looked much improved in health and spirits since Pursuivant h
 
 “我瞧见您的火车进站了，就在地平线那一头，”他对法官说，“我就坐在这儿外头，等皮茨先生把您接回来。来吧，二位，喝一杯。”
 
----
-
 ===Original===
 
 They followed him into a pleasant front room, with ancient flower-figured paper and white-painted woodwork, and massive old furniture that was older and better preserved than any of them. Ransome had set out a tray, with bottles, glasses, and a bowl of cracked ice.
@@ -180,8 +178,6 @@ Pursuivant also rose, and set down his empty glass. “I want to go back to town
 
 “哦，行吧，”兰塞姆应承下来，把枪立在墙角。他把法官送到门口。
 
----
-
 ===Original===
 
 Crispinville was not the county seat, but Pursuivant knew that there would be a township trustee, a clerk and a constable. When he reached the hamlet, he approved once again the well-painted old houses and the quaint little stores with canopy-like arcades jutting out over the wooden sidewalk, admired the square-steepled church that dominated all. He estimated that what Pitts called “the Year One” for this community would be well before the middle of the Eighteenth Century.
@@ -230,19 +226,17 @@ The ninth year of the region of George II; Pursuivant computed that it would be 
 
 普瑟文特接过纸页，解开绳结，小心翼翼地摊开来，生怕在折痕处断裂。纸上是铁锈色墨水写成的字。头一页的开头，是用印刷体大写字母写成的一行行字，粗陋古拙，却遒劲有力：
 
-> **克里斯平维尔镇政务会** 
+> 克里斯平维尔镇政务会 
 
- **记事录**， 
+ 记事录， 
 
- **创于本日，6 月 14 日**， 
+ 创于本日，6 月 14 日， 
 
- **当乔治二世在位** 
+ 当乔治二世在位 
 
- **第九年**
+ 第九年
 
 乔治二世在位第九年——普瑟文特一推算，克里斯平维尔建为正式社区，应在 1735 年。文书由他把这些文件捧进饭厅，摊开在桌面上。
-
----
 
 ===Original===
 
@@ -348,8 +342,6 @@ The old records of Crispinville, telling of superstition and pioneering and grim
 
 “车开来了吗，皮茨先生？好，我们一起开车回去。”
 
----
-
 ===Original===
 
 The house was still empty when they got there. Pursuivant moved away through the back yard, across a meadow and among brush and small trees at the foot of the hillside. It was as bright and hot as a tropical seashore. The judge’s blue eyes had found and followed the trail of Ransome’s tennis shoes. Pitts followed just behind.
@@ -381,8 +373,6 @@ The judge’s shaggy head shook. “I’m afraid not. See here—some of the paw
 法官那颗毛发蓬乱的脑袋摇了摇。“恐怕不是。瞧这儿——有几串爪印压在兰塞姆先生的鞋印上头。这一伙——一群——随你怎么叫法——是后头才来的。兰塞姆先生追的，只是先前那只独自留下一条道的。”
 
 “我明白了，”皮茨轻声说。“我明白了；这些别的兔子——是在——*猎*兰塞姆先生！”
-
----
 
 ===Original===
 
@@ -504,8 +494,6 @@ There was a momentary pause in the oncoming torrent of fur. A little eddy showed
 
 “还是念那句话吧，”他嗓音沙哑地劝道。“它们朝你围上来了。”
 
----
-
 ===Original===
 
 They converged slowly and smoothly, flowing like a puddle of grease—but grease scummed over with fur and green-black eyes, sprouting a meadow of ears. Pursuivant lifted the clubbed shotgun and set himself to strike. The leader-rabbit sprang suddenly at him. Pursuivant swung the gun, as a batter strikes at a ball. He could not miss—but the weapon swished thinly in the air, and the little sinewy body struck him at the base of the throat. A moment later more rabbits were springing at him—a dozen, a score, hundreds. His flailing with the gun did not find a single mark. He swayed under the bombardment, but kept his feet—he was stronger and bulkier than Ransome, he would take more battering to bring down—
@@ -565,8 +553,6 @@ Pursuivant was content to leave it at that. Later he would write and make an inq
 “别担心，法官，”皮茨答道。“咱们这会儿没事了。这种事从前也出过——乡亲们都说，靠近那洞的兔子会杀人。有外乡人没了踪影，乡亲们就去找他们、把他们埋了——谁也不觉得奇怪了——我去镇上找两个人，帮我把兰塞姆先生抬回来——”
 
 事情就这样了结，普瑟文特也乐得由它去。回头他要写封信，向特罗布里奇医生（Dr. Trowbridge）讨教一二——他是德·格朗丹的朋友，也是钻研灵异之学的同好。
-
----
 
 ===Original===
 

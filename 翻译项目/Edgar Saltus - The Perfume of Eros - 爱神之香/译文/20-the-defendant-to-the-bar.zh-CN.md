@@ -99,7 +99,7 @@ By turn Orr took them in hand. With some he was curiously perfunctory. Of the ca
 
 「你在哪儿找到他的？」
 
-「莱克星顿大道和二十三街的交口，先生。」
+「列克星敦大道和二十三街的交口，先生。」
 
 「你立刻就找到他了吗？」
 
@@ -185,7 +185,7 @@ Orr pounded on the table in front of him. “Your name! Your name! I want your n
 
 「理查德·哈里斯，先生。」
 
-奥尔在面前的桌上擂了一拳。「你的名字！你的名字！我要的是你的名字，不要你像其余那些垃圾一样瞎编。你进过几回监狱？你曾在金卡丁公爵夫人（Duchess of Kincardine）手下、伯克利广场（Berkeley Square）的山街（Hill Street）做事。你从那儿卷款潜逃后，警察是在哪儿抓住你的？回答我。」
+奥尔在面前的桌上擂了一拳。「你的名字！你的名字！我要的是你的名字，不要你像其余那些垃圾一样瞎编。你进过几回监狱？你曾在金卡丁公爵夫人（Duchess of Kincardine）手下、伯克利广场（Berkeley Square）的山街（Hill Street）做事。你从那儿潜逃后，警察是在哪儿抓住你的？回答我。」
 
 ===Original===
 From behind the rail objections exploded like shell. But through the running fire of them Orr held his own, sandbagging the man with one charge after another, charge of theft, charge of forgery, but particularly of boasting the week before, in a Sixth Avenue saloon where grooms and footmen congregate, that he could testify to anything that he was paid for.

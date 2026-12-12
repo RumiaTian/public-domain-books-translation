@@ -1,4 +1,4 @@
-## XXIX / 二十九
+## XXIX / 第二十九章
 
 ===Original===
 A wide-seated split-bottom chair with a pillow for a mattress, made a fine bed for Emma, who seemed glad enough to sleep and roused only for food or fresh clothes. Then she wailed pitifully and shook her fists and waved her thin legs about. Mary woke at her first whimper and, gathering her up close in her arms, soothed her with low crooning words, fed her with Nan’s sweet rich milk, and patted her back to sleep again.

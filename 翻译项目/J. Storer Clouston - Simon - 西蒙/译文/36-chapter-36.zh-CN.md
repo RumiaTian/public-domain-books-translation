@@ -40,7 +40,7 @@ She said that he was, but this time the visitor exhibited neither surprise nor d
 “Oh, never indeed!” said she. “The master has never been a smoking gentleman. Quite against smoking he’s always been, sir.”
 
 ===Chinese===
-“早上好，玛丽，”他说，那派头把绅士的客气同老友的随和融治得恰到好处，“想必拉塔先生这会儿在事务所办公吧。”
+“早上好，玛丽，”他说，那派头把绅士的客气同老友的随和融洽得恰到好处，“想必拉塔先生这会儿在事务所办公吧。”
 
 她说正是。可这一回，这位来客既没露出惊讶，也没显出失望。
 
@@ -48,7 +48,7 @@ She said that he was, but this time the visitor exhibited neither surprise nor d
 
 “昨儿夜里主人又到园子里去了，先生！”她说。
 
-“当真？”卡林顿先生嚷道，“我的天哪，多古怪！这事咱们非得查一查不可；说实在的，我有了个主意，正要请你帮个忙。对了，问拉塔先生这么一句，听着未免有点怪——您在这宅子里，可曾见过烟斗或是烟丝的踪影？”
+“当真？”卡林顿先生嚷道，“我的天哪，多古怪！这事咱们非得查一查不可；说实在的，我有了个主意，正要请你帮个忙。对了，问起拉塔先生这么一句，听着未免有点怪——您在这宅子里，可曾见过烟斗或是烟丝的踪影？”
 
 “哎哟，从来没有过，真的！”她说，“主人生来就不是抽烟的绅士。他一向最反对抽烟了，先生。”
 

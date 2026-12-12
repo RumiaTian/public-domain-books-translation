@@ -108,7 +108,7 @@ Abbershaw interposed hastily.
 
 “整件事都有点蹊跷，迈克尔。”他说，目光定定地盯住这小伙子。普伦德比会了意，不再作声，怀亚特却朝他转过身来。
 
-“如今道歉也无济于事了，”他说。“这整桩事全然超出了我的阅历。是我叔父要我邀一伙人来度这个周末的。他以前也常这么办。吉迪恩我从前在这宅子里见过，可同他统共没说上六句话。至于那个德国佬道利什，完完全全是个陌生人。”
+“如今道歉也无济于事了，”他说。“这整桩事全然超出了我的阅历。是我姑父要我邀一伙人来度这个周末的。他以前也常这么办。吉迪恩我从前在这宅子里见过，可同他统共没说上六句话。至于那个德国佬道利什，完完全全是个陌生人。”
 
 ===Original===
 Prenderby, to whom the words had sounded like a reproach, coloured, and what might have been an uncomfortable pause was covered by the sudden return of Chris Kennedy. He was in high good humour. His handsome young face was flushed with excitement, and the others could not banish the suspicion that he was enjoying the situation thoroughly.

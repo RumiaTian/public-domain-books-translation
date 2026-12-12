@@ -58,14 +58,14 @@ The *Aurora* could have found safe winter quarters farther up McMurdo Sound, tow
 
 > "斯坦豪斯决定以此湾为船的越冬之地，并非草率之举，而是深思熟虑、权衡了一切可能之后的结论。斯坦豪斯已经试过冰瀑舌和其他几处地点，但在每一处，船都处在暴露而危险的境地。试到这座湾时，船顶住了几场狂暴的暴风雪，其中几场冰还留住了。冰崩离时，系泊撑住了。船以船首朝北泊定。船首双锚已抛，船尾埋定两锚，尾缆以七段钢缆系于锚上。把这些都考虑进去，他断定船在此处是安全的，这一判断相当公允。那场把船和冰卷出海湾的暴风雪，远算不上她顶过的最凶的一场。这一事故再一次证明：这些地区条件之无常。我只祈祷并相信：船和船上的人安然无恙。我确信，我们再见面时，他们会有一段惊心动魄的故事可讲。"
 
+极光号本可以在麦克默多海峡更靠里、更靠小屋角的地方找到安全的越冬泊位，但那样便有被冻结在随后整个夏季的风险；在麦金托什南下之前，我已指示他务必避开这一危险。
+
 ===Original===
 
 > “Meanwhile we are making all preparations here for a prolonged stay. The shortage of clothing is our principal hardship. The members of the party from Hut Point have the clothes we wore when we left the ship on January 25. We have been without a wash all that time, and I cannot imagine a dirtier set of people. We have been attempting to get a wash ever since we came back, but owing to the blow during the last two days no opportunity has offered. All is working smoothly here, and everyone is taking the situation very philosophically. Stevens is in charge of the scientific staff and is now the senior officer ashore. Joyce is in charge of the equipment and has undertaken to improvise clothes out of what canvas can be found here. Wild is working with Joyce. He is a cheerful, willing soul. Nothing ever worries or upsets him, and he is ever singing or making some joke or performing some amusing prank. Richards has taken over the keeping of the meteorological log. He is a young Australian, a hard, conscientious worker, and I look forward to good results from his endeavours. Jack, another young Australian, is his assistant. Hayward is the handy man, being responsible for the supply of blubber. Gaze, another Australian, is working in conjunction with Hayward. Spencer-Smith, the padre, is in charge of photography, and, of course, assists in the general routine work. Cope is the medical officer.
 > “The routine here is as follows: Four of us, myself, Stevens, Richards, and Spencer-Smith, have breakfast at 7 a.m. The others are called at 9 a.m., and their breakfast is served. Then the table is cleared, the floor is swept, and the ordinary work of the day is commenced. At 1 p.m. we have what we call ‘a counter lunch,’ that is, cold food and cocoa. We work from 2 p.m. till 5 p.m. After 5 p.m. people can do what they like. Dinner is at 7. The men play games, read, write up diaries. We turn in early, since we have to economize fuel and light. Night-watches are kept by the scientific men, who have the privilege of turning in during the day. The day after my arrival here I gave an outline of our situation and explained the necessity for economy in the use of fuel, light, and stores, in view of the possibility that we may have to stay here for two years.﻿ ﻿… We are not going to commence work for the sledging operations until we know more definitely the fate of the *Aurora*.
 
 ===Chinese===
-
-极光号本可以在麦克默多海峡更靠里、更靠小屋角的地方找到安全的越冬泊位，但那样便有被冻结在随后整个夏季的风险；他在南下之前，我已指示麦金托什务必避开这一危险。
 
 > "与此同时，我们正在这里为长期驻留作一切准备。衣物的短缺是我们最大的困苦。从小屋角过来的那几位，身上穿的还是1月25日离船时的衣服。整整这么久我们没洗过澡；我无法想象还有比我们更脏的一群人。打回来那天起，我们便一直试图洗个澡，可过去两天风大，一直没有机会。这里一切运转顺遂，人人以相当的达观看待处境。史蒂文斯统领科学队，如今是岸上资历最深的军官。乔伊斯掌管装备，并已承诺用手头能找到的一切帆布拼凑衣物。怀尔德与乔伊斯共事。他是个乐呵呵、肯卖力的角色。什么都不曾烦扰他、打倒他，他永远在唱歌，或讲个笑话，或来点滑稽的恶作剧。理查兹接管了气象日志。他是位年轻的澳大利亚人，一个坚韧而尽责的实干家；我期待他的努力结出好果实。杰克，另一位年轻的澳大利亚人，是他的助手。海沃德是百事通，负责海兽脂的供应。盖兹，又一位澳大利亚人，与海沃德协作。斯宾塞-史密斯——随队牧师——掌管摄影，自然也参与日常杂务。科普是军医。
 > "这里的作息如下：我们四人——我、史蒂文斯、理查兹和斯宾塞-史密斯——早晨7点吃早饭。其余的人9点被唤醒，随后开早饭。然后收拾桌子，扫地板，一天的正事开始。下午1点，我们吃所谓'吧台午餐'——冷食加可可。我们从下午2点干到5点。5点之后，各随各意。晚餐7点。人们玩游戏、读书、写日记。我们早早睡下——燃料和灯光都须节省。守夜由科学队员担任，他们享有白天安睡的特权。抵达这里的次日，我概述了我们的处境，并说明鉴于可能在此滞留两年，燃料、灯光与物资的使用都必须节省。……在确切知道极光号的命运之前，我们不打算动手为雪橇行动做准备。
@@ -97,7 +97,7 @@ Mackintosh and Stevens paid a visit to Cape Royds on August 13. They had decided
 
 ===Chinese===
 
-队伍急于访问埃文斯角以北的罗伊兹角（Cape Royds），但六月底，开阔的水面仍横贯海峡，渡越无从谈起。罗伊兹角有1907-09年沙克尔顿探险队用过的小屋，里面存的物资和给养本可能大有用处。乔伊斯和怀尔德用备用的睡袋缝制了芬纳皮靴（fur boots）。麦金托什提到，节省衣物和鞋靴的必要，使人们不得不比原想少活动。小屋里找到一批相当数量的帆布和皮革，有些人便试着做鞋。许多海豹被杀获运回；肉和海兽脂的供应足以应付目前之需。
+队伍急于访问埃文斯角以北的罗伊兹角（Cape Royds），但六月底，开阔的水面仍横贯海峡，渡越无从谈起。罗伊兹角有1907-09年沙克尔顿探险队用过的小屋，里面存的物资和给养本可能大有用处。乔伊斯和怀尔德用备用的睡袋缝制了芬纳皮靴（毛皮靴）。麦金托什提到，节省衣物和鞋靴的必要，使人们不得不比原想少活动。小屋里找到一批相当数量的帆布和皮革，有些人便试着做鞋。许多海豹被杀获运回；肉和海兽脂的供应足以应付目前之需。
 
 七月里，麦金托什沿海冰向北去了几趟，但每次都走不远。一道裂缝大致从难达岛（Inaccessible Island）延伸到巴恩冰川（Barne Glacier），冰在其外显得脆弱松散。渐渐增亮的天光预告着太阳的回归。理查兹和杰克在称量物资，为雪橇远征作准备。8月1日，麦金托什从小屋后的山丘上望见开阔的水面自难达岛向西铺展，并记下：麦克默多海峡多半从未整个封冻。一周之后，开阔水面的范围似乎有所扩大，人们开始对到罗伊兹角不抱指望。暴风雪频频而不休。随着光线转好，人们在屋子近旁找到几件有用的东西，包括斯科特探险队队员留下的几双废弃的袜子和内衣，以及一箱糖渍果皮——用来做了糕点。8月12日，小屋里起了一场小火。斯科特船长在小屋里安装的乙炔气照明设备已被启用；一天，它漏了气。队里一个人举着点着的蜡烛寻找漏点，随之而来的爆炸点燃了一些木料。所幸火很快扑灭。在这个阶段失去小屋，将是一场悲剧。
 
@@ -144,7 +144,7 @@ The scheme adopted by Mackintosh, after discussion with the members of his party
 
 罗伊兹角的队伍当天下午返回；得知那里再没找到烟草，众人不免失望。
 
-向小屋点拉运物资——为冰障上的布点行军作准备——定于9月1日开始。在此之前，麦金托什已与队员们充分讨论了方案。他认为埃文斯角的雪橇给养业已充足——船上卸下的补给，再加上斯科特探险队1912-13年和沙克尔顿探险队1907-09年留下的物资。衣物与帐篷的供应则更困难。从船上带来的衣物，可以再用小屋角和埃文斯角找到的旧衣补贴。巴宝莉防风外衣又旧又糟，撑不起一季拉橇的开场。旧睡袋已被拆开做芬纳皮靴、修补其他睡袋。现有三顶帐篷：一顶完好，是极光号卸下的；两顶旧的，斯科特船长所留。雪橇倒是够用，但头一回用狗拉橇的经历不幸，如今只剩四条可用的狗。它们凑不成一整队，只能作人力拖运的辅助。
+向小屋角拉运物资——为冰障上的布点行军作准备——定于9月1日开始。在此之前，麦金托什已与队员们充分讨论了方案。他认为埃文斯角的雪橇给养业已充足——船上卸下的补给，再加上斯科特探险队1912-13年和沙克尔顿探险队1907-09年留下的物资。衣物与帐篷的供应则更困难。从船上带来的衣物，可以再用小屋角和埃文斯角找到的旧衣补贴。巴宝莉防风外衣又旧又糟，撑不起一季拉橇的开场。旧睡袋已被拆开做芬纳皮靴、修补其他睡袋。现有三顶帐篷：一顶完好，是极光号卸下的；两顶旧的，斯科特船长所留。雪橇倒是够用，但头一回用狗拉橇的经历不幸，如今只剩四条可用的狗。它们凑不成一整队，只能作人力拖运的辅助。
 
 麦金托什与队员们商议之后采纳的方案是：九个人分成三队，每队三人，承担拉橇任务。留一人在埃文斯角，夏季继续气象观测。留在小屋角的机动拖拉机要运回埃文斯角，如有可能修到能开动。麦金托什估算，布点队伍的消耗加上向南布到比尔德莫尔冰川脚下各补给点的存粮，合计需4,000磅。第一座补给点设在明纳崖（Minna Bluff）之外，从那里向南，每一纬度设一座。最南一座设在比尔德莫尔冰川脚下。头一项任务是把物资从埃文斯角拉到小屋角——十三英里的路程。全部雪橇物资都得运过去；麦金托什提议在那里加放额外的给养，以防某支队伍从冰障上晚归，不得不在小屋角过冬。
 

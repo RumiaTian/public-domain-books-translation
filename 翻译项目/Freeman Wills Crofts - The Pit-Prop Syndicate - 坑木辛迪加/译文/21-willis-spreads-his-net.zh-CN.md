@@ -134,7 +134,8 @@ Madeleine braced herself up.
 “I know you are right, and if there is no other way I shall not hesitate,” she said, but there was a piteous look in her eyes. “And you will help me, Seymour?” She looked appealingly at her companion.
 Merriman demurred on the ground that, even after taking all Willis’s precautions, the girl would still be in danger, but she would not consider that aspect of the question at all, and at last he was overborne. Madeleine with her companion’s help then rewrote the letter in her own phraseology, and addressed it to Captain Beamish, c/o Messrs. The Landes Pit-Prop Syndicate, Ferriby, Hull. Having arranged that he would receive immediate telephonic information of a reply, Willis left the house and was driven back to Brighton. Next morning he returned to London.
 ===Chinese===
-“完全没有的事，”威利斯平静地答道，“你们还没听完我的全盘方案。我的设想是：比米什一接到那封信，就会把它呈给阿彻，两人会商定，必须查明科伯恩小姐到底知道些什么，并在钱的问题上让她安下心来。他们会说：‘想不到她是这种人，可看样子她分明是奔着能捞一把来的。那就每年付她一千两千，算作她父亲那笔所谓股份的利息——这在我们不过是沧海一粟，在她眼里可就成了个大数目——倘若她当真知道些什么，这也正好攥住她，叫她守口如瓶。’然后比米什就会请科伯恩小姐同他见面，多半是在伦敦。她赴约时不会独自一人，而是带着一位亲近的朋友，也许就是您，梅里曼先生——毕竟您到过那片林间空地，对种种情由略知一二。你们要带上武器，此外我还会派苏格兰场的两个人守在近旁听候召唤——譬如，会面若定在一家餐馆，就让他们扮成侍者。科伯恩小姐，在那次会面上，您要以一副全新的面目出场。您要唱一出空城计。您要告诉比米什船长，您知道他在走私白兰地，他出的那点钱根本摆不平这件事；必须当场付清 25,000 英镑，作为令尊在该企业中股份的代价，而且交款的方式要不露一点痕迹，叫人看不出您早已知情。会面的情形我们以后可以细商，但必须安排得让比米什看出，整件事背后有梅里曼先生的手笔。25,000 英镑一到手，那些足以定罪的笔记便交出来。您就解释说：为防不测，您已把它们连同全案的书面陈述，装进一只封好的信封，送交了您的律师，并吩咐他，若当天下午之前不蒙您亲自取回，便将信封拆阅。至于您的顾虑，科伯恩小姐，我完全明白，这对您将是一桩多么别扭难堪的差事。换在寻常情况下，我是绝不会提这个主意的。可是，我请您对付的这伙人，当初把你父亲诱进那辆他们打算就在里面毙掉他的出租汽车时，可曾有过半分迟疑？他们是装出一副友好的面孔，利用他对他们的信任做下的，而且是蓄意为之、冷酷为之。为了替您父亲的在天之灵讨回公道，您不必因为一时的仁心体恤，就对我提议的做法踌躇不前。”
+
+“完全没有的事，”威利斯平静地答道，“你们还没听完我的全盘方案。我的设想是：比米什一接到那封信，就会把它呈给阿彻，两人会商定，必须查明科伯恩小姐到底知道些什么，并在钱的问题上让她安下心来。他们会说：‘想不到她是这种人，可看样子她分明是奔着能捞一把来的。那就每年付她一千两千，算作她父亲那笔所谓股份的利息——这在我们不过是沧海一粟，在她眼里可就成了个大数目——倘若她当真知道些什么，这也正好攥住她，叫她守口如瓶。’然后比米什就会请科伯恩小姐同他见面，多半是在伦敦。她赴约时不会独自一人，而是带着一位亲近的朋友，也许就是您，梅里曼先生——毕竟您到过那片林间空地，对种种情由略知一二。你们要带上武器，此外我还会派苏格兰场的两个人守在近旁听候召唤——譬如，会面若定在一家餐馆，就让他们扮成侍者。科伯恩小姐，在那次会面上，您要以一副全新的面目出场。您要唱一出空城计。您要告诉比米什船长，您知道他在走私白兰地，他出的那点钱根本摆不平这件事；必须当场付清 25,000 英镑，作为令尊在该企业中股份的代价，而且交款的方式要不露一点痕迹，叫人看不出您早已知情。会面的情形我们以后可以细商，但必须安排得让比米什看出，整件事背后有梅里曼先生的手笔。25,000 英镑一到手，那些足以定罪的笔记便交出来。您就解释说：为防不测，您已把它们连同全案的书面陈述，装进一只封好的信封，送交了您的律师，并吩咐他，若当天下午之前不蒙您亲自取回，便将信封拆阅。至于您的顾虑，科伯恩小姐，我完全明白，这对您将是一桩多么别扭难堪的差事。换在寻常情况下，我是绝不会提这个主意的。可是，我请您对付的这伙人，当初把您父亲诱进那辆他们打算就在里面毙掉他的出租汽车时，可曾有过半分迟疑？他们是装出一副友好的面孔，利用他对他们的信任做下的，而且是蓄意为之、冷酷为之。为了替您父亲的在天之灵讨回公道，您不必因为一时的仁心体恤，就对我提议的做法踌躇不前。”
 玛德琳挺直了身子。
 “我知道您是对的，只要别无他路，我就不会迟疑，”她说，可眼里含着一副哀恳的神情。“您会帮着我的吧，西摩？”她向同伴投去求恳的目光。
 梅里曼推托说，即便把威利斯的防范措施一一用上，姑娘仍会身处险境；可她对问题的这一面根本不予考虑，最后他终于被说服了。于是玛德琳在同伴的协助下，用自己的措辞重写了那封信，写明由费里比、赫尔的朗德坑木辛迪加转交比米什船长收。一切安排妥当，只等回信一到，威利斯便会立刻得到电话通知；随后他离开那所宅子，乘车回布莱顿去了。第二天早晨，他返回伦敦。
@@ -147,9 +148,10 @@ Willis looked his question.
 “They are selling it round to other houses. They have three men doing nothing else. They go in and buy anything from a bottle up to three or four kegs, and there is always a good reason for the purchase. Usually it is that they represent a publican whose stock is just out, and who wants a quantity to keep him going. But the point is that all the purchases are perfectly in order. They are openly made and the full price is paid. But, following it up, I discovered that there is afterwards a secret rebate. A small percentage of the price is refunded. This pays everyone concerned and ensures secrecy.”
 Willis nodded.
 ===Chinese===
+
 他估计*吉伦丁号*将在下星期五抵达费里比，星期四那天他便回到了赫尔。他不愿被人看见同亨特在一起，因为他料想后者此番的差事，到这时多半已闹得人尽皆知。于是他换了一家旅馆住下，打电话给那位消费税局的官员，约好当晚见面。
 九点前后亨特来了，两人进了威利斯的卧室，探长把自己在波尔多的经过讲了一遍。随后亨特也讲了对方走后自己的发现。
-“你要的东西我终于全弄到手了，”他说，“你还记得吧，咱们俩都看出来，那五家酒馆进的白兰地，多得根本卖不完？嗯，我查出了他们是怎么打发那批余货的。”
+“我要的东西终于全弄到手了，”他说，“你还记得吧，咱们俩都看出来，那五家酒馆进的白兰地，多得根本卖不完？嗯，我查出了他们是怎么打发那批余货的。”
 威利斯的眼光替他问出了这个问题。
 “他们转手卖给别的酒馆。有三个人专干这一件事。他们上门买货，少则一瓶，多则三四小桶，而每一笔买卖总有个说得过去的因由。通常的说法是，他们代表某位存货刚告罄的酒馆老板，要进一批货应急。但妙处在于，所有这些买卖全都规规矩矩：明来明去地成交，十足照价付款。可是顺着往下追查，我发现事后有一笔回扣是私下给的——货款的一小成会退回去。这一手把经手人个个喂饱，也保住了秘密。”
 威利斯点了点头。
@@ -276,11 +278,12 @@ Willis remained in the cottage until dark that evening, then, making his way to 
 On Monday he began his shadowing of Archer, lest the latter should go to town that day. But the distiller made no move until the Tuesday, travelling up that morning by the 6:15 from Hull.
 At 12:25 they reached King’s Cross. Archer leisurely left the train, and crossing the platform, stepped into a taxi and was driven away. Willis, in a second taxi, followed about fifty yards behind. The chase led westwards along the Euston Road until, turning to the left down Gower Street, the leading vehicle pulled up at the door of the Gresham Hotel in Bedford Square. Willis’s taxi ran on past the other, and through the backlight the inspector saw Archer alight and pass into the hotel.
 ===Chinese===
+
 威利斯这一回可是大受鼓舞。昨晚的失手，看来不至像他担心的那样严重。尽管出了岔子，他还是摸到了阴谋家们的计划；想到自己的计策运转得如此之妙，想到这伙人正一脚踏进他布好的陷阱，他得意得直乐。就他看来，局面里所有的王牌全攥在他手里；只要出牌谨慎，不但人能到手，定他们罪的证据也必定能到手。
 要探得辛迪加开会的地点，他就得跟阿彻进城，在他办事时盯他的梢。这天是星期六，那位总经理说过要在下星期二动身。从那时到开会还有一个星期，必要部署的时间绰绰有余。
 当晚威利斯在村舍里一直待到天黑，随后摸到费里比车站，回到赫尔。一进城，他头一件事就是给玛德琳去信，请她把比米什的回信转寄到苏格兰场他手中。
 星期一，他就开始盯阿彻的梢，生怕对方当天进城。可那位蒸馏酒商到星期二才动身，那天早晨搭的是赫尔 6 点 15 分的车。
-12 点 25 分，他们抵达国王十字车站。阿彻不慌不忙下了车，穿过站台，钻进一辆出租汽车走了。威利斯坐着第二辆出租车，跟在后面约五十码处。追逐的路线沿尤斯顿路（Euston Road）一路向西，到高尔街（Gower Street）口向左一拐，前车便停在了贝德福德广场（Bedford Square）格雷沙姆旅馆（Gresham Hotel）门前。威利斯的出租车从旁边赶过头里那辆，借着车尾的灯光，探长看见阿彻下车走进了旅馆。
+12 点 25 分，他们抵达国王十字车站。阿彻不慌不忙下了车，穿过站台，钻进一辆出租汽车走了。威利斯坐着第二辆出租车，跟在后面约五十码处。追逐的路线沿尤斯顿路（Euston Road）一路向西，到高尔街（Gower Street）口向左一拐，前车便停在了贝德福德广场（Bedford Square）格雷沙姆旅馆（Gresham Hotel）门前。威利斯的出租车从旁边赶过头里那辆，透过后车窗，探长看见阿彻下车走进了旅馆。
 
 ===Original===
 Stopping at a door in Bloomsbury Street, Willis sat watching. In about five minutes Archer reappeared, and again entering his taxi, was driven off southwards. Willis’s car slid once more in behind the other, and the chase recommenced. They crossed Oxford Street, and passing down Charing Cross Road stopped at a small foreign restaurant in a narrow lane off Cranbourne Street.
@@ -290,8 +293,9 @@ This second call lasted longer than the first, and a quarter of an hour had pass
 The manager, who was a sly, evil-looking person seemingly of Eastern blood, began to hedge, but Willis cut him short with scant ceremony.
 “Now look here, my friend,” he said brusquely, “I haven’t time to waste with you. That man that you were talking to is wanted for murder, and what you have to decide is whether you’re going to act with the police or against them. If you give us any trouble you may find yourself in the dock as an accomplice after the fact. In any case it’s not healthy for a man in your position to run up against the police.”
 ===Chinese===
+
 威利斯把车停在布卢姆斯伯里街（Bloomsbury Street）一处门前，坐着守望。约莫五分钟后，阿彻重新露面，又上了那辆出租车，向南驶去。威利斯的车重新滑到前车后面，追逐再开。两车穿过牛津街，沿查令十字路（Charing Cross Road）驶下去，停在克兰伯恩街旁一条窄巷里的一家外国小餐馆门前。
-威利斯的出租车故技重施，停在一家铺子对面，探长从那里能借着尾灯望见前一辆车。他以为需要的情报已经到手，只是还有一层风险：万一在那家小餐馆里订不着合意的房间，阿彻说不定得另找地方。
+威利斯的出租车故技重施，停在一家铺子对面，探长从那里能透过后车窗望见前一辆车。他以为需要的情报已经到手，只是还有一层风险：万一在那家小餐馆里订不着合意的房间，阿彻说不定得另找地方。
 这第二趟停留的工夫比第一趟长，过了一刻钟，那位蒸馏酒商才出来，重新坐进出租车。这一回的追逐很短。到特罗卡德罗（Trocadero），阿彻下了车，打发走出租车，进了那座大楼。威利斯小心地跟进去，正好看见对方拣了张桌子坐下，慢条斯理地拿起菜单。他估计这只猎物至少还会在原地待上半个钟头，便趁人不备溜出餐厅，重新跳上自己的出租车，赶回克兰伯恩街旁那家小餐馆。他把经理请来，拉到一边。
 “我是苏格兰场的威利斯探长，”他说道，语气干脆，同他平日随和的谈吐大异其趣。“你看。”他出示了证件，经理见了，点头哈腰。“方才有位先生来这儿打听房间，我正在盯他的梢。我要知道你们之间谈了些什么。”
 这经理是个狡诈的、面目不善的家伙，看样子带着东方血统，开口便想搪塞，威利斯毫不客气地打断了他。
@@ -336,8 +340,9 @@ The manager wrung his hands.
 “It had better,” Willis rejoined, and with a menacing look he strode out of the restaurant.
 “The Gresham Hotel,” he called to his driver, as he reentered his taxi.
 ===Chinese===
+
 经理绞着双手。
-“Ach！”他叫道，“可我的房间（*meine Zimmern*）！我的房间，要统统毁掉的呀！”
+“哎呀（*Ach*）！”他叫道，“可我的房间（*meine Zimmern*）！我的房间，要统统毁掉的呀！”
 “你的房间一点也不会糟，”威利斯宣称，“弄坏的地方我会叫人修好，各样事情我也会付你一笔说得过去的钱。你规规矩矩照办，就吃不了亏；要不然——”他咄咄逼人地瞪着对方的脸——“我的计划若有一丝半点风声漏到那伙人耳朵里——哼，少说要吃十年官司。”
 “一定照办！一切都按您说的办！”
 “最好是这样，”威利斯回了一句，带着一脸威吓，大步走出了餐馆。
@@ -348,9 +353,10 @@ His manner to the manageress of the Bedford Square hotel was very different from
 “So far so good,” thought Willis exultingly, as he drove off. “They’re walking into the trap! I shall have them all. I shall have them in a week.”
 At the Yard he dismissed his taxi, and on reaching his room he found the letter he was expecting from Madeleine. It contained that from Beamish, and the latter ran:
 ===Chinese===
+
 他对贝德福德广场这家旅馆女经理的态度，同方才对那德国人的做派判若两人。他自称是苏格兰场的探长，打听阿彻来此的用意。对方毫不迟疑地照实相告：那位蒸馏酒商订了一间私人客厅，为一场事务性会晤，定在下一个星期二上午十一点钟，会晤双方是一位科伯恩小姐、一位梅里曼先生和一位比米什船长。
 “到这一步，一切顺利，”威利斯乘车离去时得意地想道，“他们正往陷阱里走！我要把他们一网打尽。不出一个星期，他们一个也跑不了。”
-到了苏格兰场，他打发走出租车；一进自己的房间，就看见了玛德琳那封他正等着的信息。信里装着比米什的回信，全文如下：
+到了苏格兰场，他打发走出租车；一进自己的房间，就看见了玛德琳那封他正等着的来信。信里装着比米什的回信，全文如下：
 
 ===Original===
 > “Dear Miss Coburn,—I have just received your letter of 25th inst., and I hasten to reply.

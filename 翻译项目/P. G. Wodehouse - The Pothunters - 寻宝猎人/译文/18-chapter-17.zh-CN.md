@@ -201,8 +201,7 @@ Charteris dodged behind Tony, and his assailant, not observing this, proceeded t
 查特里斯闪到托尼背后，袭击者未及察觉，便对后者动起粗来——托尼在刚才整场对话里一直袖手旁观。
 
 
-“撒手，你这蠢货，”他喊道。看守的手已利落地与他的左眼接触过，并从那里转移到他肩上安营扎寨。作为回答，看守只是抓得更紧。”
-
+“撒手，你这蠢货，”他喊道。看守的手已利落地与他的左眼接触过，并从那里转移到他肩上安营扎寨。作为回答，看守只是抓得更紧。
 
 ===Original===
 
@@ -297,14 +296,13 @@ It was Biffen. He looked at them casually as he came up, but stopped short in su
 “没事。不过是有人沿路走来。起初还当是那看守。咦，是比芬。”
 
 
-正是比芬。他走近时随意瞟了他们一眼，看清是谁后，惊讶地收住了脚。”
+正是比芬。他走近时随意瞟了他们一眼，看清是谁后，惊讶地收住了脚。
 
 
 “查特里斯先生！”
 
 
 “正是在下，”查特里斯说。“月下漫步呢，比芬？”
-
 
 ===Original===
 
@@ -473,8 +471,7 @@ The Babe reflected.
 “亲爱的伙计，名单上的每位社级长都派出去找他了。他几点离开这儿的？”
 
 
-宝贝想了想。”
-
+宝贝想了想。
 
 ===Original===
 
@@ -532,7 +529,7 @@ He flashed one of the lamps in front of him. The light fell on a black opening i
 “不很深，谢天谢地。不过，他若掉下去，可能就爬不上来了，尤其是但凡伤着点的话。稍等。我去蹬上靴子，一起去找。很快。”
 
 
-他回来后，三人便向采石坑出发。”
+他回来后，三人便向采石坑出发。
 
 
 “这不结了，”宝贝叫道，就情势而论，嗓音里那股得意全然不合时宜。“我怎么说来着？”前方黑暗中传来一声呼喊。他们立刻听出是吉姆的声音。
@@ -542,7 +539,6 @@ He flashed one of the lamps in front of him. The light fell on a black opening i
 
 
 他把一盏灯朝前一晃。灯光落在一个黑黢黢的地洞口上，吉姆的声音再度自地腹传来，这回就在他们立足处近旁。
-
 
 ===Original===
 
@@ -643,8 +639,7 @@ It was. The Babe, with his father and a party of friends arrayed in evening dres
 “真该在场。喂，是宝贝回来了吗？”
 
 
-正是。宝贝，带着他父亲和一伙盛装晚礼服的友人。众人抬着一架梯子。”
-
+正是。宝贝，带着他父亲和一伙盛装晚礼服的友人。众人抬着一架梯子。
 
 ===Original===
 

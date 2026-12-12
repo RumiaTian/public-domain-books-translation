@@ -182,8 +182,6 @@ He disappeared into the outer darkness after Mamie.
 「这事您写封信跟我细说吧，夫人，」史蒂夫说，「我这阵子工夫实在排得满。」
 他追着玛米而去，消失在外面的黑暗之中。
 
----
-
 ===Original===
 
 In the room they had left, Kirk and Ruth faced each other in silence. Lora Delane Porter eyed them grimly. It was the hour of her defeat, and she knew it. Forces too strong for her were at work. Her grand attack, the bringing of these two together that Ruth might confront Kirk in his guilt, had recoiled upon her. The Old Guard had made their charge up the hill, and it had failed. Victory had become a rout. With one speech Steve had destroyed her whole plan of campaign.

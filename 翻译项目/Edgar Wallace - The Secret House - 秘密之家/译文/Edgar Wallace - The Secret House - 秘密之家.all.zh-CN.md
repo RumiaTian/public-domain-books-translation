@@ -1140,7 +1140,7 @@ T. B. 点了点头。
 ===Chinese===
 “要是那具尸体偏偏是我朋友蒙塔古·法洛克的，”T. B. 打趣道，“我就大大松口气了。你那两个贼图什么——金条？”
 
-“金条倒谈不上！不，他们看上去是相当平庸的小偷小摸。他们动手翻检的是几只衣箱——是“曼达维亚”号（Mandavia）前天从海岸各港运来的旅客行李的一部分。那批行李净是些笨重的大家伙，就是旅客会寄存在船坞一两天、等安排好搬运再取的那类东西。被翻动的箱子里，有刚果地区某高级专员公署第一秘书的一只衣箱，有某位太太——名字我忘了——的一只衣物篮，她是一位专员的夫人；还有戈德沃西医生（Dr. Goldworthy）的一只小箱子，他刚从刚果回来，在那里研究昏睡病。”
+“金条倒谈不上！不，他们看上去是相当平庸的小偷小摸。他们动手翻检的是几只衣箱——是‘曼达维亚’号（Mandavia）前天从海岸各港运来的旅客行李的一部分。那批行李净是些笨重的大家伙，就是旅客会寄存在船坞一两天、等安排好搬运再取的那类东西。被翻动的箱子里，有刚果地区某高级专员公署第一秘书的一只衣箱，有某位太太——名字我忘了——的一只衣物篮，她是一位专员的夫人；还有戈德沃西医生（Dr. Goldworthy）的一只小箱子，他刚从刚果回来，在那里研究昏睡病。”
 
 “听着不怎么惊险，”T. B. 若有所思地说，“可是，神气活现的罪犯干嘛开着汽车、带着手枪和面罩来——如果我没记错见报的案情，他们是蒙了面的吧？”埃拉点点头。“干嘛跑这么一趟平淡无奇的差事？”
 
@@ -1188,9 +1188,9 @@ Ela held the locket to the light, and read:
 
 埃拉把坠盒举到光前，念道：
 
-> “莫尔：科特。
+> “莫尔：科特（Mor: Cot.）。
 
- 上帝保估英王。”
+ 上帝保佑国壬。”
 
 ===Original===
 “Immensely patriotic, but unintelligible and illiterate,” said T. B., slipping the medallion into his pocket, and locking away the dossier in one of the drawers of his desk.
@@ -1318,7 +1318,7 @@ For an instant the lad’s attention was deflected by the radiant vision. The gi
 ===Chinese===
 这是伦敦一个糟糕的夜晚——不狂暴、不喧腾，而是像裹着面纱的东方女人一样，被一件柔软的灰色雾袍蒙到了眼睛。它吞没了城中终日车声如雷的石峡谷，堵死了迷宫般的黑暗小巷，抹去了开阔的广场。贴近地面处，雾又浓又稠，密不透风，让人看不清一步之外，走路像幽灵，一步一探险，闯进一个陌生的世界。
 
-雾偶尔散开一块。乔利蒂剧院（Jollity Theatre）门前，一排弧光灯撑出一方摇曳的、雾气弥漫的黄色空间，一列列车辆像油亮的怪甲虫，从外界的虚无中钻出来，吐下乘客，又消失不见。行人们成群结队、衣香鬓影，川流着穿过那块红艳艳的亮斑，宛如幻灯片上的人影。
+雾偶尔散开一块。欢乐剧院（Jollity Theatre）门前，一排弧光灯撑出一方摇曳的、雾气弥漫的黄色空间，一列列车辆像油亮的怪甲虫，从外界的虚无中钻出来，吐下乘客，又消失不见。行人们成群结队、衣香鬓影，川流着穿过那块红艳艳的亮斑，宛如幻灯片上的人影。
 
 在流动的人群里，一个尖脸的男孩格外显眼：他名义上在卖报，一双锐利的眼睛却盯着到站的车辆。突然，他朝路边蹿去——一辆电动双门轿车刚刚停稳。一个男人沉沉地下了车，转身去扶一位年轻小姐。
 
@@ -1396,7 +1396,7 @@ Frank Doughton looked across at her with smiling significant eyes, which brought
 
 说完他一转身，大大咧咧地朝姑娘鞠了个滑稽的躬，对她那位年轻护送者闪电般扫视了一眼，一转身就消失在人海里。
 
-整件事前后不到一分钟。不久，四个人便在包厢里落了座，《河岸街少女》（The Strand Girl）序曲的欢快乐声飘进了他们的耳朵。
+整件事前后不到一分钟。不久，四个人便在包厢里落了座，《斯特兰德少女》（The Strand Girl）序曲的欢快乐声飘进了他们的耳朵。
 
 “真希望我是伦敦街头的野孩子，”姑娘若有所思地说，手指抚着胸前的紫罗兰，“想想那些历险！你说呢，弗兰克？”
 
@@ -2216,7 +2216,7 @@ A cry from the girl stopped him. She was white and shaking.
 
 “他走了。”对方耸耸肩。
 
-“开枪的时候他还在这儿——就在这个包厢，我的朋友，弹痕可以作证。”他指着后面珐琅板上的痕迹。“灯亮起来时，他人已经没了——就这么回事。”
+“开枪的时候他还在这儿——枪是朝这个包厢打的，我的朋友，弹痕可以作证。”他指着后面珐琅板上的痕迹。“灯亮起来时，他人已经没了——就这么回事。”
 
 “他走不了，”T. B. 简截地说，“剧院已被包围。我手里有逮捕他的拘票。”
 
@@ -2658,7 +2658,7 @@ T. B. 的目光越过他望向远处。
 
 ---
 
-一列火车驶进滑铁卢（Waterloo）车站的到达站台，一个高个子男人下了车。走近了看，他不像第一眼印象里那么年轻。因为他两鬓已经染霜，嘴角也有了清晰的纹路。
+一列火车驶进滑铁卢车站（Waterloo）的到达站台，一个高个子男人下了车。走近了看，他不像第一眼印象里那么年轻。因为他两鬓已经染霜，嘴角也有了清晰的纹路。
 
 他的脸晒成了棕色，不必有多高明的观察和推理本领也能看出：此人刚从炎热的异乡居所回到英国。
 
@@ -2716,7 +2716,7 @@ She was well, even richly, dressed, but she did not at first give this impressio
 He pulled forward a chair to the side of his desk.
 
 ===Chinese===
-法林顿的尸体被打捞上来的次日早晨，T. B. 史密斯坐在他那间俯瞰布雷克利广场的大书房里。他已用过分俭的早餐，托盘撤走了，正在桌前忙着，男仆进来通报康斯坦丝·德克斯夫人到访。T. B. 面无表情地看着那张名片。
+法林顿的尸体被打捞上来的次日早晨，T. B. 史密斯坐在他那间俯瞰布雷克利广场的大书房里。他已用过清简的早餐，托盘撤走了，正在桌前忙着，男仆进来通报康斯坦丝·德克斯夫人到访。T. B. 面无表情地看着那张名片。
 
 “请夫人上来，乔治。”他说着起身迎客，那夫人已经仪态万方地翩然进门。
 
@@ -2778,7 +2778,7 @@ T. B. nodded.
 
 T. B. 点点头。
 
-“它是在法林顿先生宅子的地下前窗区找到的，”他说，“就在那两个人毙命布雷克利广场的当天夜里。”
+“它是在法林顿先生宅子的地下天井找到的，”他说，“就在那两个人毙命布雷克利广场的当天夜里。”
 
 “您想说明什么？”她问。
 
@@ -2816,7 +2816,7 @@ He saw her lips press tighter together, and went on carelessly:
 
 “恐怕您还特意跑到大布拉德利打听了一圈，”她讥讽他，“那里人人都知道我开车，凡是肯费心去查的人都会打听到，我的车正是您说的这一种。”
 
-“可我并没有费这个心，”T. B. 微笑着说，“我倒好奇，康斯坦丝夫人，那个时辰您在宅子里做什么。我一刻也不曾怀疑是您开的枪；事实上，我有充分的证据表明，子弹是从地下前窗区以外的地方射出的。”
+“可我并没有费这个心，”T. B. 微笑着说，“我倒好奇，康斯坦丝夫人，那个时辰您在宅子里做什么。我一刻也不曾怀疑是您开的枪；事实上，我有充分的证据表明，子弹是从地下天井以外的地方射出的。”
 
 “假如我说，”她反诘，“那天夜里我在家里开宴会，根本没有出门呢？”
 
@@ -2860,7 +2860,7 @@ She faced him suddenly resolute, defiant.
 
 “那位探险家。”T. B. 点头道。
 
-“他出国去了，”她继续说，“突然其来，毫无征兆，无缘无故地解除了我们的婚约——我怎么也查不出缘由。他在非洲期间，我写去的所有信件、所有电报，我为联系他做的一切努力，全都石沉大海。整整四年，我没有他一点音讯，没有得到对他反常行径的任何解释，随后我突然收到了他的死讯。起初人们以为他死于热病，可来看我的戈德沃西医生让我确信：乔治·道顿是被人毒死的，下毒的人巴不得他死。”
+“他出国去了，”她继续说，“突如其来，毫无征兆，无缘无故地解除了我们的婚约——我怎么也查不出缘由。他在非洲期间，我写去的所有信件、所有电报，我为联系他做的一切努力，全都石沉大海。整整四年，我没有他一点音讯，没有得到对他反常行径的任何解释，随后我突然收到了他的死讯。起初人们以为他死于热病，可来看我的戈德沃西医生让我确信：乔治·道顿是被人毒死的，下毒的人巴不得他死。”
 
 ===Original===
 Her voice trembled, but with an effort she recovered herself.
@@ -2926,7 +2926,7 @@ Three miles away, out of sight of the rectory in a fold of the hill was this gre
 
 车轮碾过砾石甬道的声响引来仆人开门，她一言不发地擦过仆役身边，跑上楼进了自己的房间，先关门上锁，然后才拧亮电灯。电灯在这样的小镇上还是稀罕物，可她家能通上电，全靠她与那非凡人物的交情——秘密之家的主人。
 
-三英里外，山坳里有一座疮痍嶙峋的大宅，从牧师宅邸望不见它。据街谈巷议，宅子是一个失恋之人盖的，此人想从此隐居避世——大布拉德利那些迷信的镇民倒也尊重他这个心愿。秘密之家坐落在当地人称“凶手谷”（Murderers’ Valley）的洼地里，那是一道秀美的小山谷，多年前曾是一桩骇人罪案的现场。这座宅子非但没有减损山谷的凶名，反倒添了几分；没有人见过秘密之家的主人；他的秘书和他的两名意大利仆人常来大布拉德利采买；他那辆遮得严严实实的汽车时不时嗖地一声穿过街市。大布拉德利揣度着主人的身份，所能做的无非是巴望哪天那辆密闭汽车的轮子飞脱一只，逼得车主露一露真容。
+三英里外，山坳里有一座高大森然的大宅，从牧师宅邸望不见它。据街谈巷议，宅子是一个失恋之人盖的，此人想从此隐居避世——大布拉德利那些迷信的镇民倒也尊重他这个心愿。秘密之家坐落在当地人称“凶手谷”（Murderers’ Valley）的洼地里，那是一道秀美的小山谷，多年前曾是一桩骇人罪案的现场。这座宅子非但没有减损山谷的凶名，反倒添了几分；没有人见过秘密之家的主人；他的秘书和他的两名意大利仆人常来大布拉德利采买；他那辆遮得严严实实的汽车时不时嗖地一声穿过街市。大布拉德利揣度着主人的身份，所能做的无非是巴望哪天那辆密闭汽车的轮子飞脱一只，逼得车主露一露真容。
 
 ===Original===
 But in the main the town was content to allow the eccentric owner of the Secret House all the privacy he desired. He might do things which were unheard of, as indeed he did, and Great Bradley, standing aloof, was content to thank God that it was not cast in the same bizarre mould as this wealthy unknown, and took comfort from the reflection.
@@ -2938,7 +2938,7 @@ There were honest British working men in Great Bradley who spoke bitterly of the
 Lady Constance Dex had been fortunate in that she had secured one of the few favours which the Secret House had shown to the town. An underground cable had been laid to her house, and she alone of all human beings in the world was privileged to enter the home of this mysterious stranger without challenge.
 
 ===Chinese===
-不过大体上，镇子也乐得让秘密之家这位古怪的主人享尽他想要的清静。他尽可以做些闻所未闻的事——他也确实做了——大布拉德利敬而远之，只庆幸感谢上帝没有把自己铸成这位阔绰无名氏那副怪模子，并从这想法里获得安慰。
+不过大体上，镇子也乐得让秘密之家这位古怪的主人享尽他想要的清静。他尽可以做些闻所未闻的事——他也确实做了——大布拉德利敬而远之，只顾感谢上帝没有把自己铸成这位阔绰无名氏那副怪模子，并从这想法里获得安慰。
 
 因为他干的古怪事着实不少。他自有一座发电房；你能望见沃德利小林（Wadleigh Copse）上方露出的烟囱，房里的大功率发电机产出大宅照明取暖所需的一切。
 
@@ -3010,7 +3010,7 @@ T. B. thought for a while.
 
 戈登·比林斯爵士（Sir Gordon Billings）耸了耸肩。
 
-“就是警察局长们惯常呈上的那种语焉不详的报告，”他干巴巴地说，“据说主人是个美国人，是个病号，性子古怪。还有更邪门的——这您可要吃惊了——他已被有资质的医疗机构鉴定为精神失常。”
+“就是警察局长们惯常呈上的那种语焉不详的报告，”他干巴巴地说，“据说主人是个美国人，是个病号，性子古怪。还有更邪门的——这你可要吃惊了——他已被有资质的医疗机构鉴定为精神失常。”
 
 “精神失常？”T. B. 诧异地重复。
 
@@ -3134,7 +3134,7 @@ A man with an odd yellow face, who, with his steady unwinking eyes might have be
 
 这地方的总体格局倒有几分像家旅馆，T. B. 心想。
 
-两条铺着地毯的走廊一左一右，面前的墙上等距开着一个个门洞。引路人带他往左，走到走廊尽头，打开正对着的桃花心木大门。里面还有一道门。他开了这道门，走进一间大房间，T. B. 跟了进去。屋里几乎没有家具。墙上的镶板是磨光的爱神木；正中央端端正正铺着一块厚绒的深蓝色地毯，地毯上立着一张银床架。可吸引 T. B. 注意的，并不是这些陈设，不是床边那张华贵的小镀金桌，也不是悬垂的吊灯；他的目光立刻落在了床上那个人身上。
+两条铺着地毯的走廊一左一右，面前的墙上等距开着一个个门洞。引路人带他往左，走到走廊尽头，打开正对着的花梨木大门。里面还有一道门。他开了这道门，走进一间大房间，T. B. 跟了进去。屋里几乎没有家具。墙上的镶板是磨光的爱神木；正中央端端正正铺着一块厚绒的深蓝色地毯，地毯上立着一张银床架。可吸引 T. B. 注意的，并不是这些陈设，不是床边那张华贵的小镀金桌，也不是悬垂的吊灯；他的目光立刻落在了床上那个人身上。
 
 那是一张蜡黄的怪脸，那双一眨不眨的眼睛，若不是胸口规律地起伏、嘴唇一阵阵抽动，简直像一尊蜡像。T. B. 估摸他有七十上下，只多不少。他脸上毫无表情；转向闯入者的那双眼睛，又亮又小，像两粒豆。
 
@@ -3346,11 +3346,11 @@ She hesitated again.
 “We were lovers,” she went on, defiantly﻿—“why should I not confess to an experience of which I am proud?﻿—and our marriage was to have taken place on the very day he sailed for West Africa. George Doughton was the very soul of honour, a man to whom the breath of scandal was as a desert wind, withering and terrible. He was never in sympathy with the modern spirit of our type, was old-fashioned in some respects, had an immense and beautiful conception of women and their purity, and carried his prejudices against, what we call smart society, to such an extent that, if a man or woman of his set was divorced in circumstances discreditable to themselves, he would cut them out of his life.”
 
 ===Chinese===
-我告诉过您，我这一生只有过一场恋情；那场恋情，”她平静地说下去，“就是和乔治·道顿；他儿子您大概认识。”
+“我告诉过您，我这一生只有过一场恋情；那场恋情，”她平静地说下去，“就是和乔治·道顿；他儿子您大概认识。”
 
 T. B. 点点头。
 
-“那是一见钟情。乔治·道顿是个鳏夫，心地宽厚，性子随和，人见人爱。他也勇敢出众，是个大名鼎鼎的探险家，这您知道。我最初在伦敦遇见他；他把我介绍给已故的法林顿先生——那是他的一位朋友。后来法林顿先生到的大布拉德利，在这里租了座房子消夏，乔治·道顿来做客，我对他的了解，超过了平生对任何一个人的了解。”
+“那是一见钟情。乔治·道顿是个鳏夫，心地宽厚，性子随和，人见人爱。他也勇敢出众，是个大名鼎鼎的探险家，这您知道。我最初在伦敦遇见他；他把我介绍给已故的法林顿先生——那是他的一位朋友。后来法林顿先生到了大布拉德利，在这里租了座房子消夏，乔治·道顿来做客，我对他的了解，超过了平生对任何一个人的了解。”
 
 她又迟疑了。
 
@@ -3434,7 +3434,7 @@ She smiled, implying a negative.
 
 “这个您可没告诉过我。”T. B. 说。
 
-“没什么好讲的，”她疲惫地摆了摆手，“吓破我胆的正是这个神秘的敲诈者，我也把乔治·道顿的知情归咎于他的阴谋——如今我明白了，有人把我的过去告诉了他，而告诉他的正是蒙塔古·法洛克。他索要的天文数字。我尽其所能地给，几乎把自己弄到破产，才勉强挡住这个敲诈者，可一切都是徒劳。”
+“没什么好讲的，”她疲惫地摆了摆手，“吓破我胆的正是这个神秘的敲诈者，我也把乔治·道顿的知情归咎于他的阴谋——如今我明白了，有人把我的过去告诉了他，而告诉他的正是蒙塔古·法洛克。他索要的是天文数字。我尽其所能地给，几乎把自己弄到破产，才勉强挡住这个敲诈者，可一切都是徒劳。”
 
 她站起身，在屋里踱步。
 
@@ -3514,7 +3514,7 @@ Frank nodded.
 
 “这我全知道，”弗兰克粗声打断，“受邀出席那场盛事的可不止您一位。”
 
-“您也去？”伯爵有点意外。他自己是以逝去姑娘的朋友兼顾问的身份前往的——这个位置，是某一封信替他谋来的。那封信统共三行字，嘱咐姑娘信任波尔塔沃。弗兰克正是为这封信而来，而且开门见山。
+“您也去？”伯爵有点意外。他自己是以这位痛失亲人的姑娘的朋友兼顾问的身份前往的——这个位置，是某一封信替他谋来的。那封信统共三行字，嘱咐姑娘信任波尔塔沃。弗兰克正是为这封信而来，而且开门见山。
 
 “波尔塔沃伯爵，”他说，“法林顿先生失踪的第二天，有个信使给格雷小姐送来一封信。”
 
@@ -3606,8 +3606,6 @@ The Count closed the door behind his visitor, and stood for some moments in thou
 
 伯爵送走客人，关上门，怔怔地站了半晌。
 
----
-
 ===Original===
 It was a depressed little party which assembled an hour later in the drawing-room of the Brakely Square house. To the Count’s annoyance, Frank was one of these, and he had contrived to secure a place near the sad-faced girl and engage her in conversation. The Count did not deem it advisable at this particular moment to make any attempt to separate them: he was content to wait.
 
@@ -3624,7 +3622,7 @@ T. B. 史密斯也在场。
 
 他弄到请柬的办法很简单：通知安排事宜的诸位，这番好意若不给他，他就要换一种身份光临——不是朋友那种。
 
-城里大律师行德本汉-特里律师事务所（Debenham & Tree）的资深合伙人也在座，同一们文书坐在一张摆着纸墨的桌前，桌上的东西还有一只火漆封得严严实实的大信封，处在助手警惕的目光之下。
+城里大律师行德本汉-特里律师事务所（Debenham & Tree）的资深合伙人也在座，同一名文书坐在一张摆着纸墨的桌前，桌上的东西还有一只火漆封得严严实实的大信封，处在助手警惕的目光之下。
 
 ===Original===
 There were many people present to whom the reading of this will would be a matter of the greatest moment. Farrington had left no private debts. Whatever plight the shareholders of the company might be in, he himself, so far as his personal fortune was concerned, was certainly solvent.
@@ -3794,7 +3792,7 @@ T. B. 微微一笑。
 
 “现在我只剩一句话要说，”律师一面细心折起眼镜收进口袋，一面说，“法林顿先生的银行里还有一笔相当可观的存款。这笔钱在多大程度上用于清偿逝者身为公众公司董事所负的债务，将由法庭裁定。也就是说，已故法林顿先生的私人财产是否会没收变卖、用以偿付其他债权人，将成为最高司法机构的问题。”
 
-一阵眩晕，一片嘈杂的议论。波尔塔沃快步走到律师跟前，两人急促地交谈了片刻；随后冒险家蓦地转身离开了房间。T. B. 把这个动静看在眼里，疾步跟上。他在宅子敞开的大门洞追上了伯爵。
+一阵嗡嗡声，一片嘈杂的议论。波尔塔沃快步走到律师跟前，两人急促地交谈了片刻；随后冒险家蓦地转身离开了房间。T. B. 把这个动静看在眼里，疾步跟上。他在宅子敞开的大门洞追上了伯爵。
 
 “跟您说句话，伯爵。”他说，两人一同走下台阶，来到街上。“这份遗嘱让您相当意外吧？”
 
@@ -3860,7 +3858,7 @@ T. B. said nothing; there was no purpose to be served in hastening the issue at 
 
 T. B. 没有说话；在此时此刻催逼摊牌没有意义。这人已经恢复了镇定，晚些时候总会开口的，T. B. 甘愿等，眼下只管招呼这位不速之客。
 
-“这地方真奇特，”伯爵打量着房间，从容地说，“这就是苏格兰场！大名鼎鼎的苏格兰场！天下罪犯无不闻风丧胆，连我们波兰的本地面贼对它也略知一二。”
+“这地方真奇特，”伯爵打量着房间，从容地说，“这就是苏格兰场！大名鼎鼎的苏格兰场！天下罪犯无不闻风丧胆，连我们波兰的本地蟊贼对它也略知一二。”
 
 “确实是个奇特的地方，”T. B. 说，“要不要我带您看看其中最奇特的地方？”
 
@@ -4244,7 +4242,7 @@ He followed Fall along the corridor, and the doctor opened a small door and illu
 
 “你下来是要逼我答应你对多丽丝的企图，”法林顿说，“我想，这事最好就此了结。”他按了铃，片刻之后福尔走了进来。
 
-“伯爵临走前，给他点些茶点，”他说，“他要回伦敦。”
+“伯爵临走前，给他备些茶点，”他说，“他要回伦敦。”
 
 这道吩咐平平淡淡，反倒让波尔塔沃伯爵安下心来——刚才有一瞬间，他站在那里惊惶失措；这座沉默的大宅里有一种东西叫他不寒而栗。恐惧一去，他那副无礼的自负又回来了。他站在门口。
 
@@ -4614,7 +4612,7 @@ He mounted the steps which led to the entrance hall. The steel-beaded curtain st
 
 “小朋友，”他低声说，“为了科学刑侦事业，只好牺牲你了。”
 
-他登上通向门厅的台阶。钢珠帘仍旧垂在门前，几乎拂着门垫，和他先前所见一样。他放开兔子，那受惊的小东西先是徒劳地想逃回草坪，随后犹犹豫豫地蹦上门垫，经 T. B. 威吓的手势一逼，便把鼻子拱进垂着的珠帘，想钻出一条活路。它一碰到珠帘，登时蓝光一闪，这倒霉的小兽被一股大力抛过 T. B. 身边，摔在下方的砾石道上。侦探急忙下去拾起它。它已经死透了。他摸了摸它头部烧焦的毛发，怜悯地低唤了一声"vale"（拉丁语：别了）。
+他登上通向门厅的台阶。钢珠帘仍旧垂在门前，几乎拂着门垫，和他先前所见一样。他放开兔子，那受惊的小东西先是徒劳地想逃回草坪，随后犹犹豫豫地蹦上门垫，经 T. B. 威吓的手势一逼，便把鼻子拱进垂着的珠帘，想钻出一条活路。它一碰到珠帘，登时蓝光一闪，这倒霉的小兽被一股大力抛过 T. B. 身边，摔在下方的砾石道上。侦探急忙下去拾起它。它已经死透了。他摸了摸它头部烧焦的毛发，怜悯地用拉丁语低唤了一声“别了”（vale）。
 
 ===Original===
 "As I suspected," he said in a low voice, "an electric deathtrap for anybody trying to get into the house that way. Now, Johnson."
@@ -4634,7 +4632,7 @@ It was a sumptuously arranged bureau, panelled in rosewood, and set about with c
 ===Chinese===
 “跟我想的一样，”他低声说，“谁想从那儿进宅子，就撞上一副电杀机关。好了，约翰逊（Johnson）。”
 
-第三个人正忙着掏出一双橡胶靴；他又从口袋里取出一副厚橡胶手套，信心十足地走上台阶。他俯身想把门垫从原地拽出来，可那根本办不到。他用手小心翼翼地把钢珠拢起；仗着靴子和手套，他不怕触电，但仍格外小心，不让珠帘碰到身上其他任何部位。他把*珠帘*轻轻拨到一边，用结实的橡皮筋把它挽住，然后 T. B. 上前。其间他也照着同伴的样子，在脚上套了厚橡胶套鞋，戴上同样质地的手套。他白天留意过的那把锁是寻常样式；唯一的危险是屋里人以防万一，给门上了闩或挂了链子，但显然他们自恃那道电珠帘足以保得平安，别无戒备。经他摆弄几下钥匙，门开了，T. B. 走进门厅。他侧耳细听，全身感官都绷紧了，想捕捉警报铃的动静，却什么也没有。埃拉和另一人跟了进来。
+第三个人正忙着掏出一双橡胶靴；他又从口袋里取出一副厚橡胶手套，信心十足地走上台阶。他俯身想把门垫从原地拽出来，可那根本办不到。他用手小心翼翼地把钢珠拢起；仗着靴子和手套，他不怕触电，但仍格外小心，不让珠帘碰到身上其他任何部位。他把珠帘轻轻拨到一边，用结实的橡皮筋把它挽住，然后 T. B. 上前。其间他也照着同伴的样子，在脚上套了厚橡胶套鞋，戴上同样质地的手套。他白天留意过的那把锁是寻常样式；唯一的危险是屋里人以防万一，给门上了闩或挂了链子，但显然他们自恃那道电珠帘足以保得平安，别无戒备。经他摆弄几下钥匙，门开了，T. B. 走进门厅。他侧耳细听，全身感官都绷紧了，想捕捉警报铃的动静，却什么也没有。埃拉和另一人跟了进来。
 
 “你们最好留在门厅，”T. B. 说，“反正我们只能赌哨兵不会察觉珠帘出了岔子；说不定他一时半会儿还转不回来。”他抱着指望补了一句。
 
@@ -4768,7 +4766,7 @@ T. B. slipped into the apartment and made a quick scrutiny. There was nothing of
 
 T. B. 溜进屋里迅速扫视一圈。这里没有任何可疑之处。
 
-“但愿你现在满意了，”福尔医生边领路往外走边说，“也但望你楼下那两位朋友没等得不耐烦。”
+“但愿你现在满意了，”福尔医生边领路往外走边说，“也但愿你楼下那两位朋友没等得不耐烦。”
 
 “这么说，你看见他们了。”T. B. 说。
 
@@ -4864,7 +4862,7 @@ She did not, in truth, wish to marry anybody. She could well afford to allow the
 
 天平并不偏向弗兰克，而遗嘱里的那道命令，以及她必须——她对自己这样说——作出某种牺牲的自觉，都叫她心生怨怼。即便天下最温柔的姑娘，自以为是在遵从一位死者、一位格外疼爱她、以她为荣的人的遗命，也难平这样一件事：他把他那双死去的手压到她身上，责令她服从一道很可能令她厌恶痛恨的命令。
 
-说实在的，她谁都不想嫁。她尽可以从容地让自己的财产问题搁置一旁；她至少还有五年时间，来弄清自己对比弗兰克·道顿究竟是何心绪。她喜欢他，他的陪伴、他对她的那种态度里，有种格外令人振奋、令人安心的东西。他那样彬彬有礼，那样和善，满怀着敏捷而强烈的同情——然而，她自忖，有些深处是他触及不到的，而那些深处究竟是什么，她自己也说不清。
+说实在的，她谁都不想嫁。她尽可以从容地让自己的财产问题搁置一旁；她至少还有五年时间，来弄清自己对弗兰克·道顿究竟是何心绪。她喜欢他，他的陪伴、他对她的那种态度里，有种格外令人振奋、令人安心的东西。他那样彬彬有礼，那样和善，满怀着敏捷而强烈的同情——然而，她自忖，有些深处是他触及不到的，而那些深处究竟是什么，她自己也说不清。
 
 ===Original===
 She was strolling in Green Park on a glorious April morning, in a complacent mood, for the trees were in fresh green bud and the flower beds were a blaze of colour, when she met Frank, and Frank was so obviously exhilarated that something of his enthusiasm was conveyed to her. He saw her before she had seen him, and came with quickening footsteps toward her.
@@ -5008,7 +5006,7 @@ The eyes which she turned upon him were bright with unshed tears.
 
 “你觉得那会有什么不同吗？”她急忙问。
 
-“会有这样的不同，”他以同样平静的口吻答道，“那样你就不会把我看成品图你财产的人，或者以为我指望从这桩婚事里得到什么，除了世上最亲爱、最甜美的女人。”
+“会有这样的不同，”他以同样平静的口吻答道，“那样你就不会把我看成贪图你财产的人，或者以为我指望从这桩婚事里得到什么，除了世上最亲爱、最甜美的女人。”
 
 她转向他的那双眼睛，亮着未落的泪光。
 
@@ -5078,8 +5076,6 @@ It was signed "Gregory Farrington," and heavily underlined beneath the signature
 
 签名是“格雷戈里·法林顿”，签名底下重重画着一行加着底线的小字：“若还要顾念我的安危，阅后即焚。”
 
----
-
 ===Original===
 T. B. Smith stepped briskly into the office of his chief and closed the door behind him.
 
@@ -5100,11 +5096,11 @@ T. B. nodded.
 ===Chinese===
 T. B. 史密斯快步走进上司的办公室，随手带上了门。
 
-“有什么消息？”比尔克爵士（Sir George）抬眼问道。
+“有什么消息？”乔治爵士（Sir George）抬眼问道。
 
 “我知道的消息都可以奉告，”T. B. 说，“还有一大堆我不知道、只是揣测的。”
 
-“先听事实，再听你那些传奇。”比尔克爵士往椅背上一靠，粗声粗气地说。
+“先听事实，再听你那些传奇。”乔治爵士往椅背上一靠，粗声粗气地说。
 
 “事实其一，”T. B. 拉过一把椅子坐到桌边，扳着食指逐条数来，“格雷戈里·法林顿还活着。从泰晤士河里捞上来的那具尸体，无疑是袭击海关大楼案中中弹的那位先生。由此推断，格雷戈里就是那场袭击里的第二个人，而夺取那位可敬的戈德沃西医生（Dr. Goldworthy）那只箱子的事，是经过精心策划的。那只箱子显然装着一本日记，足以把格雷戈里出卖给一个有权给他造成莫大伤害的人。”
 
@@ -5166,7 +5162,7 @@ T. B. shook his head.
 
 “蒙塔古·法洛克就住在秘密之家里。”T. B. 说。
 
-“那拿住他岂不容易？”比尔克爵士诧异地问，“你动手了没有？”
+“那拿住他岂不容易？”乔治爵士诧异地问，“你动手了没有？”
 
 T. B. 摇摇头。
 
@@ -5202,7 +5198,7 @@ T. B. 摇摇头。
 
 “我猜她来，要么是为了拿他同谋的证据当面质问法林顿——这可能性不大——要么就是为了证实她情人在绝笔信里讲的那番话。”
 
-“可法林顿为什么不照寻常路数销声匿迹——再说了，他又何必销声匿迹呢？”比尔克爵士问，“他在城里信誉良好，他经手着侄女的财产。他本可以堵死你的怀疑；他可不是那种会被这点小事吓住的人。”
+“可法林顿为什么不照寻常路数销声匿迹——再说了，他又何必销声匿迹呢？”乔治爵士问，“他在城里信誉良好，他经手着侄女的财产。他本可以堵死你的怀疑；他可不是那种会被这点小事吓住的人。”
 
 “这正是我犯迷糊的地方。”T. B. 说，“我得承认，他的失踪与他素来的为人并不相符。那姑娘的财产确实在他手里，而且我毫不怀疑，他对自己的侄女有一份很真挚的感情。顺带一提，她的继承权下个月就到期了；我想这与此事无关。倘若他侵吞了她的财产，或者把托付给他照管的钱挥霍光了，倒还说得通；可他死了这件事，并不能让已然失去的财产失而复得。”
 
@@ -5412,7 +5408,7 @@ In that moment of resentment against the tyranny of his employer, he forgot all 
 He took it from her hand with a little smile, walked to the fireplace and dropped it gently upon the glowing coals.
 
 ===Chinese===
-在那一刻，对雇主专横霸道的怨愤，使他忘掉了秘密之家的一切凶险，忘掉了它那迅雷般狠毒的报复。他只知道——带着猛兽眼睁睁看着猎物被夺走时的那种本能——这个人正在加给他的损失。五分钟后，他已到了布雷克利广场，坐进姑娘身边。她脸色苍白，满面忧容；眼圈乌黑，分明诉说着一夜无眠。
+在那一刻，对雇主专横霸道的怨愤，使他忘掉了秘密之家的一切凶险，忘掉了它那迅雷般狠毒的报复。他只知道——带着猛兽眼睁睁看着猎物被夺走时的那种本能——这个人正在加给他的损失。五分钟后，他已到了布雷克利广场，来到姑娘身边。她脸色苍白，满面忧容；眼圈乌黑，分明诉说着一夜无眠。
 
 “我不知道该怎么办，”她说，“我很喜欢弗兰克。我什么都能对你说，是不是，波尔塔沃伯爵？”
 
@@ -5608,8 +5604,6 @@ This was a matter which required a great deal of examination.
 
 这事需要好好推敲一番。
 
----
-
 ===Original===
 Two of those three days were dream days for Frank Doughton; he could not believe it possible that such a fortune could be his. But with his joy there ran the knowledge that he was marrying a woman who had no desire for such a union.
 
@@ -5618,7 +5612,7 @@ But she would learn to love him; so he promised himself in his optimism and the 
 He had one or two clues and was following these industriously. For the moment, however, he must drop this work and concentrate his mind upon the tremendous and remarkable business which his coming marriage involved. He had a series of articles to write for the *Monitor*, and he applied himself feverishly to this work.
 
 ===Chinese===
-那三天里，头两天对弗兰克·道顿来说如同做梦一般；他简直不能相信，那样一笔财产竟能归他所有。可欢喜之余，他也清楚，自己娶的是一个全然无意于这桩结合的女人。
+那三天里，头两天对弗兰克·道顿来说如同做梦一般；他简直不能相信，那样的好运竟能落到他头上。可欢喜之余，他也清楚，自己娶的是一个全然无意于这桩结合的女人。
 
 不过她会学着爱他的；他凭着乐观的天性和对自己爱情的确信，如此向自己许诺。他对自己怀有无限的信心。这些天他拼命工作，不仅赶写小说，还循着那封迟到多年的信提供的线索追查。他已经仔细翻检了教区名册，想找出过去五十年里的那些安妮。这件事办得有点束手束脚，因为安妮必然数以百计——那些婚后没有独立身份的女人，没有财产资格列入纳税人名册；还有无名的安妮，或许那只是人家的昵称，并非受洗时用的本名。
 
@@ -5932,8 +5926,6 @@ The outhouse consisted of a large coachhouse and a small stable. There was no lo
 
 “劳驾解释一下，你在这儿干什么？”他问，随即倒抽一口冷气——他手里那个睡眼惺忪的俘虏，竟是弗兰克·道顿。
 
----
-
 ===Original===
 "It is a curious story you tell me," said T. B.
 
@@ -6052,7 +6044,7 @@ Ela shook his head helplessly.
 "There is a meaning to it," said Ela, "and it is not a cryptogram either. You see how he has forgotten to put the *e* in 'save'? And he has spelt 'king' 'keng.'"
 
 ===Chinese===
-> “Mor: Cot.（荒原小屋）
+> “莫尔：科特（Mor: Cot.）。
 
  上帝保佑国壬。”
 
@@ -6062,7 +6054,7 @@ Ela shook his head helplessly.
 
 “天哪，可不是嘛，”T. B. 拿起小金盒说，“我从前竟没想到这一层。这人发现的正是荒原小屋的秘密，还想拿它敲咱们那位朋友的竹杠。至于后面那句爱国的附言嘛，我是全然参不透了。”
 
-“那句话有名堂，”埃拉说，“而且还不是什么密码。你瞧，他把 save 里的 e 给落了；又把 king 拼成了 keng。”
+“那句话有名堂，”埃拉说，“而且还不是什么密码。你瞧，他把‘save’里的 *e* 给落了；又把‘king’拼成了‘keng’。”
 
 ===Original===
 They waited before the house whilst Brown drove to the rectory, and then on to the town. Jeremiah Bangley arrived in a state of calm anticipation. That his sister had disappeared did not seem to strike him as a matter for surprise, though he permitted himself to say that it was a very remarkable occurrence.
@@ -6538,7 +6530,7 @@ He left immediately for town, and picked up Ela at luncheon at the Fritz Hotel, 
 
 “可暗示也罢，提醒也罢，都不管用。姑娘的财产就要交到她自己手里，他的监护权几乎同寻找托灵顿百万富翁的期限一道到期。他只好铤而走险；当然，促成他这一动的，还有别的缘故。
 
-“他知道我盯上了他；他也断得准，康斯坦丝·德克斯夫人一旦查明是她送她的情人去死的，必定饶不了他——这些都推了他一把；可他失踪的主因，还是他那场假死之后宣读的那份遗嘱。
+“他知道我盯上了他；他也断得准，康斯坦丝·德克斯夫人一旦查明是他送她的情人去死的，必定饶不了他——这些都推了他一把；可他失踪的主因，还是他那场假死之后宣读的那份遗嘱。
 
 “那份遗嘱里，他给姑娘下了不容抗辩的指令：立刻嫁给弗兰克·道顿，不得耽搁。我疑心那姑娘如今已经知道他还活着。多半是被她的拖延吓慌了，他在‘所谓死亡’这一节上，已经向她摊了牌。”
 
@@ -6720,7 +6712,7 @@ Poltavo smiled.
 ===Chinese===
 他按铃，一个男人用自己的钥匙开了门进来。他是个意大利人，长相尤其惹人厌；是波尔塔沃不时雇用的虾兵蟹将之一，干的都是些有失他自己身份的活计，或是办起来凶险过甚的差事。
 
-“卡洛斯（Carlos），”波尔塔沃用意大利语说，“安东尼奥（Antonio）被捕了，警察把他押到加去了。”
+“卡洛斯（Carlos），”波尔塔沃用意大利语说，“安东尼奥（Antonio）被捕了，警察把他押到加来去了。”
 
 “这我知道，先生。”那人点点头，“他运气真好。消息传来时，我还当他要坐牢呢。”
 
@@ -7074,7 +7066,7 @@ T. B. nodded.
 
 T. B. 点点头。
 
-“拿下了，”他说，“而且我颇为得意，这一竿子怕是把整窝都兜在手里了。”
+“拿下了，”他说，“而且我颇为得意，这一网下去，怕是把整窝都兜住了。”
 
 “秘密之家？”埃拉急切地问。
 
@@ -7830,7 +7822,7 @@ Lady Constance jumped into the car after him.
 ===Chinese===
 埃拉的脸刷地惨白。
 
-“上帝啊！”他喘道，“他们把 T. B. 得手了！”
+“上帝啊！”他喘道，“T. B. 落到他们手里了！”
 
 他愣立了片刻，举棋不定。那场面已在脑中过了一遍，他知道上司将遭逢怎样的命运。
 
@@ -7857,8 +7849,6 @@ Lady Constance jumped into the car after him.
 “可他们会怎么处置他？”
 
 “他们会怎么做，我心里大致有数。”埃拉狠狠地说，“法林顿在打最后一副牌，T. B. 史密斯要当他的最后一个祭品了。”
-
----
 
 ===Original===
 In the darkness of the underground chamber T. B. faced his enemies, striving to pierce the gloom, his finger in position upon the delicate trigger of his automatic pistol.
@@ -8230,4 +8220,4 @@ Then Ela heard a silent sneeze and through the smoke from the revolver shots the
 1. Splits: detectives. ↩︎
 
 ===Chinese===
-1. 分卷：侦探类。 ↩︎
+1. 密探（splits）：侦探（俚语）。 ↩︎

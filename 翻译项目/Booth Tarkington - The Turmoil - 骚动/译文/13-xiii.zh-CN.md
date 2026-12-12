@@ -26,14 +26,14 @@ There was a muffled explosion beneath the floor, and the windows rattled. The fi
 There came a second explosion, and Uncle Gideon ran out into the hall. Bibbs went to the head of the great staircase, and, looking down, discovered the source of the disturbance. Gideon’s grandson, a boy of fourteen, had brought his camera to the funeral and was taking “flashlights” of the Moor. Uncle Gideon, reassured by Bibbs’s explanation, would have returned to finish his quotation from Bildad the Shuhite, but Bibbs detained him, and after a little argument persuaded him to descend to the dining-room whither Bibbs followed, after closing the door of his father’s room.
 
 ===Chinese===
+
 比布斯轻轻推开门。父亲穿着内衣，脸朝下躺在床上；吉迪恩叔公坐在近旁一把摇椅里，前摇后晃，一边说话一边抚着自己长长的白胡须，两眼直望天花板。比布斯急切地朝他招手，叔公却毫不理会。
 
-“书亚人比勒达开口了，他他说：‘你的儿女若得罪了他，他必把他们丢弃——’”
+“书亚人比勒达开口了，他说：‘你的儿女若得罪了他，他必把他们丢弃——’”
 
 楼下地板底下传来一声闷闷的爆响，窗玻璃震得咯咯直响。床上脸朝下躺着的那个人影一动不动，吉迪恩叔公却从椅子里蹿了起来。“我的天！”他喊道，“那是什么？”
 
 第二声爆响接踵而至，吉迪恩叔公奔到门厅里去了。比布斯走到大楼梯口，朝下一望，找到了这场骚动的源头。吉迪恩的孙子——一个十四岁的男孩——带着照相机来送葬，这会儿正给摩尔人像拍“镁光照片”。吉迪恩听了比布斯的解释放了心，转身还要回去把书亚人比勒达那段引文念完；比布斯却把他拦住，小小争执了几句，才劝得他下楼进餐厅；比布斯随后跟去，先掩上了父亲房间的门。
-
 
 ===Original===
 He kept his eye on Gideon after dinner, diplomatically preventing several attempts on the part of that comforter to reascend the stairs; and it was a relief to Bibbs when George announced that an automobile was waiting to convey the ancient man and his grandson to their train. They were the last to leave, and when they had gone Bibbs went sighing to his own room.
@@ -58,12 +58,12 @@ He stretched himself wearily upon the bed, but presently rose, went to the windo
 > Three miles may be three hundred miles, or it may be three feet. When it is three feet you have not time to say a great deal before you reach the end of it. Still, it may be that one should begin to speak.
 
 ===Chinese===
-> 美立在墓碑之间并不显得不合时宜。它立在哪里都不合时宜。可是，一个已经同男人订过婚的女子，在他的葬礼上是不会显得美的。不过，在一个她认识而且喜欢的男人的葬礼上，女子却可能显得美。而在那种情形之下，倘若她同死者的兄弟同车从墓园回家，她多半不想说话：她也不愿那位兄弟开口。沉默通常不是愚蠢便是怯懦。可对于一个男人——想说快了就口吃，不口吃时又拖沓得没有谁有工夫听完他一句话——沉默是明智的。然而沉默太多也难免惹人起疑。那也许是矜持，也许是一片空洞。也许是威严，也许是一口假牙。
+
+> 美立在墓碑之间并不显得不合时宜。它立在哪里都不会不合时宜。可是，一个已经同男人订过婚的女子，在他的葬礼上是不会显得美的。不过，在一个她认识而且喜欢的男人的葬礼上，女子却可能显得美。而在那种情形之下，倘若她同死者的兄弟同车从墓园回家，她多半不想说话：她也不愿那位兄弟开口。沉默通常不是愚蠢便是怯懦。可对于一个男人——想说快了就口吃，不口吃时又拖沓得没有谁有工夫听完他一句话——沉默是明智的。然而沉默太多也难免惹人起疑。那也许是矜持，也许是一片空洞。也许是威严，也许是一口假牙。
 
 > 有时候，一种本来闻不见的气味，会在一个小小的封闭处所里变得可以闻见，譬如一辆关上门的马车。从一位小姐的手套里升起来的、幽灵一样的汽油味儿，对于坐在她身旁的男人，也许比春天阿卡狄亚（Arcady）的全部芬芳更甜美。这得看是哪位小姐——不过，确有其人！
 
 > 三英里可以是三百英里，也可以是三英尺。它若是三英尺，你还没来得及说上多少话，就已经到了头。尽管如此，人也许还是应当开口的。
-
 
 ===Original===
 > No one could help wishing to stay in a world that holds some of the people that are in this world. There are some so wonderful you do not understand how the dead *could* die. How could they let themselves?
@@ -118,12 +118,12 @@ During the drive Mrs. Sheridan talked fragmentarily of Jim’s childhood. “But
 “It’s a pity! Oh, it’s a pity!” she moaned. “And you’ll have to learn to know about ’em *now*, Bibbs! I haven’t said much to you, because I felt it was all between your father and you, but I honestly do believe it will just kill him if he has to have any more trouble on top of all this! You mustn’t *let* him, Bibbs—you mustn’t! You don’t know how he’s grieved over you, and now he can’t stand any more—he just can’t! Whatever he says for you to do, you *do* it, Bibbs, you *do* it! I want you to promise me you will.”
 
 ===Chinese===
-“哦，我不是在怪你，比布斯，”她说。“你回来以后，吉姆晚上就很少在家——又是办他的事，又是出门拜访，又是上戏园子逛别处，常常连饭都不在家里吃。就在他出事前的那个晚上，他还在泵厂那一带一家寒碜的小饭铺里吃的饭呢，他一门心思维着夜工，样样都要赶在他答应爸爸的那个钟点上收尾弄齐整。我寻思，要是机会再多些，你兴许也会多陪陪吉姆的，比布斯。我猜你简直觉得你压根儿谈不上真正认得他。”
+
+“哦，我不是在怪你，比布斯，”她说。“你回来以后，吉姆晚上就很少在家——又是办他的事，又是出门拜访，又是上戏园子逛别处，常常连饭都不在家里吃。就在他出事前的那个晚上，他还在泵厂那一带一家寒碜的小饭铺里吃的饭呢，他一门心思盯着夜工，样样都要赶在他答应爸爸的那个钟点上收尾弄齐整。我寻思，要是机会再多些，你兴许也会多陪陪吉姆的，比布斯。我猜你简直觉得你压根儿谈不上真正认得他。”
 
 “我想我实在谈不上，妈妈。您瞧，他忙；再说，他感兴趣的那些事，我也说不上什么话，因为我对它们懂得不多。”
 
 “可惜呀！唉，可惜呀！”她哀声说道。“如今你可非得学着懂那些事儿不可了，比布斯！我一直没多跟你说，因为我觉得这都是你父亲跟你之间的事；可我实实在在相信这一条：这一摊子事上头再添一桩烦恼，就要活活要了他的命！你不能容他那样，比布斯——你不能容！你不知道他为你的事伤了多少心，如今他再也受不住了——实在受不住了！不管他叫你做什么，你就去做，比布斯，你就去做！我要你答应我，你肯的。”
-
 
 ===Original===
 “I would if I could,” he said, sorrowfully.

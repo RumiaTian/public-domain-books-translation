@@ -9,7 +9,7 @@ Mac Cann pushed it entire into his mouth, and ate it as one who eats in a trance
 “Why did you give me your potato?” said he.
 ===Chinese===
 他们把吃食分了：东西不多，有些还湿了；但每人分到一块面包、一截奶酪，还有三个冷土豆。
-玛丽说她身上有点儿不对劲，便把自己两个冷土豆递给小天使阿特，阿特不费什么事就吃下去了。
+玛丽说她身上有点儿不对劲，便把自己两个冷土豆递给智天使阿特，阿特不费什么事就吃下去了。
 “倒不如给我呢。”她父亲说。
 “我分你一个我的。”艾琳·尼·库利说着，递了一个过去。
 麦克·坎恩把它整个塞进嘴里，像梦游中的人似的吃着：他直勾勾地望着艾琳。
@@ -224,7 +224,7 @@ He shouted, and the company sprang to their feet.
 “She got out through the window,” he roared.
 “The devil damn the soul of her,” said he.
 ===Chinese===
-早晨麦克·坎恩一醒来，急急地用胳膊肘撑起身子，望向艾琳·尼·库利昨夜躺下睡的地方﻿——可她不在那儿，哪儿也没有她。
+早晨麦克·坎恩一醒来，急急地用胳膊肘撑起身子，望向艾琳·尼·库利昨夜躺下睡的地方——可她不在那儿，哪儿也没有她。
 他大喊一声，众人都跳了起来。
 “她从窗户出去了。”他吼道。
 “让魔鬼诅咒她的魂儿。”他说。

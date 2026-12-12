@@ -12,7 +12,7 @@ and then to my other Friends.
 
 ===Chinese===
 
-**这些穗子**，
+**这些麦穗**，
 
 是我在一个个
 

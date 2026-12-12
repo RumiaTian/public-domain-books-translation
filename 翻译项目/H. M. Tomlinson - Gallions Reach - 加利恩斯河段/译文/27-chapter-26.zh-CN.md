@@ -128,9 +128,10 @@ Colet went outside. The island of Penang was already a place apart, and they wer
 There were a score of superior passengers at the saloon table. The table was full. Norrie insisted that Colet should sit beside him. He was to talk eagerly whenever the man on the other side showed the least sign of affability.
 
 ===Chinese===
+
 科利特走到舱外。槟城这座岛已经成了一个退远的去处，渔栅、舢板、汽船和中国帆船正一件件落在他们身后。那些古怪的物事意味着什么，他并不都清楚——那是人类的手在另一种自然秩序上留下的陌生印记——但他满意于它们都是友善的。马六甲海峡的水面是上方一片光的映像，那光铺陈得散漫无章，仿佛天上那位掌灯的闲得发慌，想看看那几扇久不启用的天上凸窗一旦打开，人间这座戏台会演成什么光景。诺里急着要绕到中国海沿岸去，可是为着他，沿着这一带海岸实在不必赶路。
 
-餐厅的餐桌上有二十来位上等乘客。桌子坐满了。诺里非要科利特坐在他身边不可。交待下来的是：另一边那位只要露出一星半点亲热的意思，都得由科利特热络地陪谈。
+餐厅的餐桌上有二十来位上等乘客。桌子坐满了。诺里非要科利特坐在他身边不可。交代下来的是：另一边那位只要露出一星半点亲热的意思，都得由科利特热络地陪谈。
 
 ===Original===
 “I can’t stand it. It isn’t natural. If that planter once begins with his insufferable rubber, I shall have to kill him with the water-bottle, or else sit with the Malays on deck and eat bananas and dried fish.”

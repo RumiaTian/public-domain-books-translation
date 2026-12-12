@@ -100,13 +100,12 @@ The hundred yards dwindled to fifty, and he had diminished Crake’s lead by a t
 Crake looked round again, and this time did what he had nearly done before. His legs gave way; he rolled over; and there he remained, with the School House watching him in silent dismay, while Kennedy went on and pitched in a heap on the other side of the gates.
 
 ===Chinese===
+
 他过碑三十码后，欢呼再度炸响。这回是肯尼迪，狼狈至极，但比克雷克齐整些。登克罗夫特全宿舍成群结队，沿路旁一路小跑，一路呐喊。克雷克听见喊声，回头一望，险些栽倒，随即强打精神，又摇摇晃晃地挪起来。只剩一百码了，长长一条观众巷道的尽头，学校大门遥遥在望。在肯尼迪眼里，那两排人像两道密不透风的黑树篱。他没法冲刺——尽管一百个声音在喊他冲。他能维持着不停步，已是勉力为之。如今全凭意志在跑。他打定主意要挪到大门，哪怕爬。
 
 一百码缩成五十，他已把克雷克的领先啃掉三分之一。离大门二十码，他只落后六码光景。
 
 克雷克又回了一次头，这一回，把先前险些做成的事做成了。他双腿一软，滚倒在地，就此躺定。学校宿舍的人默然惊惶地看着他，而肯尼迪继续向前，一头栽进大门另一侧，瘫作一堆。
-
----
 
 ===Original===
 “Feeling bad?” said Jimmy Silver, looking in that evening to make inquiries.

@@ -4,13 +4,13 @@
 Eastward of the old city of Limerick, about ten Irish miles under the range of mountains known as the Slieveelim hills, famous as having afforded Sarsfield a shelter among their rocks and hollows, when he crossed them in his gallant descent upon the cannon and ammunition of King William, on its way to the beleaguering army, there runs a very old and narrow road. It connects the Limerick road to Tipperary with the old road from Limerick to Dublin, and runs by bog and pasture, hill and hollow, straw-thatched village, and roofless castle, not far from twenty miles.
 
 ===Chinese===
-在古城利默里克（Limerick）以东约十里爱尔兰旧驿之处，有一脉山峦名唤斯利夫埃利姆（Slieveelim）。当年萨瑟兰·萨斯菲尔德（Sarsfield）英姿勃发，突袭威廉王（King William）正运往围城大军的辎重炮弹，翻越此山时，曾借这山间岩穴沟壑藏身——此事遂令此山声名远扬。就在这脉山岭之下，蜿蜒着一条极古老、极狭窄的道路。它把利默里克通往蒂珀雷里（Tipperary）的大道，与利默里克通往都柏林的旧路连为一体，一路经过泥沼与牧场、山岭与沟壑、麦秸覆顶的村落和无顶的废堡，绵延近二十英里。
+在古城利默里克（Limerick）以东约十爱尔兰里之处，有一脉山峦名唤斯利夫埃利姆（Slieveelim）。当年萨斯菲尔德（Sarsfield）英姿勃发，突袭威廉王（King William）正运往围城大军的辎重炮弹，翻越此山时，曾借这山间岩穴沟壑藏身——此事遂令此山声名远扬。就在这脉山岭之下，蜿蜒着一条极古老、极狭窄的道路。它把利默里克通往蒂珀雷里（Tipperary）的大道，与利默里克通往都柏林的旧路连为一体，一路经过泥沼与牧场、山岭与沟壑、麦秸覆顶的村落和无顶的废堡，绵延近二十英里。
 
 ===Original===
 Skirting the healthy mountains of which I have spoken, at one part it becomes singularly lonely. For more than three Irish miles it traverses a deserted country. A wide, black bog, level as a lake, skirted with copse, spreads at the left, as you journey northward, and the long and irregular line of mountain rises at the right, clothed in heath, broken with lines of grey rock that resemble the bold and irregular outlines of fortifications, and riven with many a gully, expanding here and there into rocky and wooded glens, which open as they approach the road.
 
 ===Chinese===
-我所说的那脉草木青葱的山岭，沿其脚下一带，这条道路有一段格外荒僻孤寂。足有三英里爱尔兰旧驿的路程，它穿过一片了无人烟的乡野。一路北行，左侧铺展着一片辽阔的黑沼，平如湖面，四围矮树丛生；右侧则隆起一道绵长而不规整的山脊，满覆石楠，灰岩的纹路断续其间，状似堡垒那样险峻粗犷的轮廓；山腹之中又裂开许多沟壑，有的地方豁然张开，化作岩石嶙峋、林木掩映的幽谷，待到逼近路旁，便向行人敞开了口。
+我所说的那脉石楠丛生的山岭，沿其脚下一带，这条道路有一段格外荒僻孤寂。足有三爱尔兰里以上的路程，它穿过一片了无人烟的乡野。一路北行，左侧铺展着一片辽阔的黑沼，平如湖面，四围矮树丛生；右侧则隆起一道绵长而不规整的山脊，满覆石楠，灰岩的纹路断续其间，状似堡垒那样险峻粗犷的轮廓；山腹之中又裂开许多沟壑，有的地方豁然张开，化作岩石嶙峋、林木掩映的幽谷，待到逼近路旁，便向行人敞开了口。
 
 ===Original===
 A scanty pasturage, on which browsed a few scattered sheep or kine, skirts this solitary road for some miles, and under shelter of a hillock, and of two or three great ash-trees, stood, not many years ago, the little thatched cabin of a widow named Mary Ryan.
@@ -34,7 +34,7 @@ But whatever other dangers threatened, there was one well provided against by th
 Here certainly were defences and bulwarks against the intrusion of that unearthly and evil power, of whose vicinity this solitary family were constantly reminded by the outline of Lisnavoura, that lonely hill-haunt of the “Good people,” as the fairies are called euphemistically, whose strangely dome-like summit rose not half a mile away, looking like an outwork of the long line of mountain that sweeps by it.
 
 ===Chinese===
-这一道道防备与壁垒，自是专为抵御那超凡入邪之力的侵扰而设；至于这股力量就近在咫尺，这孤零零的一家人是无时无刻不被提醒着的——提醒他们的，是利斯纳武拉（Lisnavoura）那座山的轮廓。那座孤零零的山头，素来是"好人们"（the Good People）盘踞出没之所——人们对仙灵（fairies）向来这般讳饰地称呼。它那形貌奇特的穹顶状山巅，就在不到半里之外拔地而起，望去仿佛那条逶迤而过的山脉前伸出来的一座前哨堡垒。
+这一道道防备与壁垒，自是专为抵御那超凡入邪之力的侵扰而设；至于这股力量就近在咫尺，这孤零零的一家人是无时无刻不被提醒着的——提醒他们的，是利斯纳武拉（Lisnavoura）那座山的轮廓。那座孤零零的山头，素来是"好人们"（the Good People）盘踞出没之所——人们对仙灵（fairies）向来这般讳饰地称呼。它那形貌奇特的穹顶状山巅，就在不到半英里之外拔地而起，望去仿佛那条逶迤而过的山脉前伸出来的一座前哨堡垒。
 
 ===Original===
 It was at the fall of the leaf, and an autumnal sunset threw the lengthening shadow of haunted Lisnavoura, close in front of the solitary little cabin, over the undulating slopes and sides of Slieveelim. The birds were singing among the branches in the thinning leaves of the melancholy ash-trees that grew at the roadside in front of the door. The widow’s three younger children were playing on the road, and their voices mingled with the evening song of the birds. Their elder sister, Nell, was “within in the house,” as their phrase is, seeing after the boiling of the potatoes for supper.
@@ -136,7 +136,7 @@ Scared and horrified, Nell, not daring to follow, gazed after her, and burst int
 
 "哎呀，妈！他们不过是顺着路跑下去一截罢了。这会儿就该瞧见他们回来了。这帮小东西跟山羊似的，一会儿爬这儿、一会儿跑那儿；要叫我逮着了，捏在手心里，嘿，少不得要挨个儿揍他们一顿。"
 
-"愿主饶恕你，内尔！孩子们没了。他们被拐走啦，我们四下里一个人都没有，汤姆神父（Father Tom）又在三里开外！我该怎么办呢，今夜谁来帮我们？哎呀，苦哇，苦哇！那些小东西没了呀！"
+"愿主饶恕你，内尔！孩子们没了。他们被拐走啦，我们四下里一个人都没有，汤姆神父（Father Tom）又在三英里开外！我该怎么办呢，今夜谁来帮我们？哎呀，苦哇，苦哇！那些小东西没了呀！"
 
 "嘘，妈，别急：您没瞧见他们正上来了？"
 
@@ -214,7 +214,7 @@ All these servants were diminutive, and ludicrously out of proportion with the e
 The children were so frightened they could only gape and turn white in their panic. But a very sweet voice from the open window of the carriage reassured them, and arrested the attack of the lackeys.
 
 ===Chinese===
-这一众仆役，身量都极矮小，与那几匹高头大马相较，比例滑稽得可笑；他们面相尖削蜡黄，一双小眼睛不安分地闪着火光，一脸刁钻狠毒之色，看得孩子们心里发凉。那小个子车夫在三尖帽下虎着脸，龇出一口白牙；他那双火珠般的小眼睛在眼眶里气得直打颤，一边把马鞭在他们头顶上一圈又一圈地抡着，那鞭梢在夕照里看起来活像一道火光，破空之声则像一群"鞭子精"在半空中齐声尖叫。
+这一众仆役，身量都极矮小，与那几匹高头大马相较，比例滑稽得可笑；他们面相尖削蜡黄，一双小眼睛不安分地闪着火光，一脸刁钻狠毒之色，看得孩子们心里发凉。那小个子车夫在三尖帽下虎着脸，龇出一口白牙；他那双火珠般的小眼睛在眼眶里气得直打颤，一边把马鞭在他们头顶上一圈又一圈地抡着，那鞭梢在夕照里看起来活像一道火光，破空之声则像一群"田凫"（fillapoueeks）在半空中齐声尖叫。
 
 "在大路上截住公主！"车夫用尖锐的假声叫道。
 

@@ -50,7 +50,7 @@ The two men started toward the corner. But they had not covered one-half the dis
 ===Chinese===
 弗雷·费利佩迟疑了，冈萨雷斯中士咧嘴一笑。
 
-「是不敢发那个伪誓了，呃？」中士问道。「我就料到这一问会叫你迟疑，我这穿法袍的方济各会修士！士兵们，搜那些皮捆！」
+「是不敢发那个伪誓了，呃？」中士问道。「我就料到这一问会叫你迟疑，这位穿法袍的方济各会修士！士兵们，搜那些皮捆！」
 
 那两人朝屋角走去。可还没走完一半的路，洛丽塔·普利多小姐（Señorita Lolita Pulido）已从皮捆后面站起身来，直面着他们。
 
@@ -80,7 +80,7 @@ Sergeant Gonzales uttered an exclamation of annoyance. He did not doubt that the
 
 「洛丽塔·普利多小姐绝不回那污秽的监牢去——现在不去，任何时候也不去，诸位先生！」她说道。「她宁可把这柄刀刺进自己的心窝，像名门血裔的女子那样死去！总督大人（his excellency）若是想要一名死囚，尽可以如他的愿！」
 
-冈萨雷斯中士懊恼地叫出声来。他毫不怀疑，倘若手下人上前捉拿，小姐当真会照她威胁的那样去做。若是寻常囚犯，他本可以下令动手；可此刻下这道命令，他拿不准总督是否会认可他处置得当。毕竟，普利多小姐是一位唐的女儿，她若自戕身亡，说不定会给总督大人招来麻烦，或许会成为引爆火药库的那粒火星。
+冈萨雷斯中士懊恼地叫出声来。他毫不怀疑，倘若手下人上前捉拿，小姐当真会照她威胁的那样去做。若是寻常囚犯，他本可以下令动手；可此刻下这道命令，他拿不准总督是否会认可他处置得当。毕竟，普利多小姐是一位绅士的女儿，她若自戕身亡，说不定会给总督大人招来麻烦，或许会成为引爆火药库的那粒火星。
 
 ===Original===
 “Señorita, the person who takes his or her own life risks eternal damnation,” the sergeant said. “Ask this *fray* if it is not so. You are only under arrest, not convicted and sentenced. If you are innocent, no doubt you soon will be set at liberty.”

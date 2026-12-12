@@ -150,11 +150,12 @@ Duncan came up to the shack, pushed the door open and entered. Shotwell, strippe
 Breakfast was cooking on the stove, with an elderly native acting as cook.
 
 ===Chinese===
+
 一诈就露馅了，邓肯心满意足地想。
 
 他走出田地，穿过院子，朝屋子走去。肖特韦尔（Shotwell）的一件衬衫晾在晾衣绳上，在透不过气的清晨里软塌塌地垂着。
 
-这家伙真该死，邓肯想。跑到这儿来跟那些蠢土著作混，问个没完，碍手碍脚。不过平心而论，那正是肖特韦尔的差事。社会学那帮人派他出来，干的就是这个。
+这家伙真该死，邓肯想。跑到这儿来跟那些蠢土著鬼混，问个没完，碍手碍脚。不过平心而论，那正是肖特韦尔的差事。社会学那帮人派他出来，干的就是这个。
 
 邓肯走到棚屋前，推门进去。肖特韦尔光着上身，正在盥洗台前。
 
@@ -236,6 +237,7 @@ Shotwell pulled up his chair. “You didn’t answer me. What is a Cytha like?�
 Duncan poured porridge gruel into his bowl, handed the pan to Shotwell. “It’s a sort of special thing. The natives are scared to death of it. You hear a lot of stories about it. Said to be unkillable. It’s always capitalized, always a proper noun. It has been reported at different times from widely scattered places.”
 
 ===Chinese===
+
 「我们？」
 
 「土著会派个人上来替我追踪。他们里头有的比狗还强。」
@@ -246,7 +248,7 @@ Duncan poured porridge gruel into his bowl, handed the pan to Shotwell. “It’
 
 「那好吧。给我讲讲赛萨。」
 
-邓肯往自己碗里倒上麦片糊，把锅递给肖特韦尔。「这东西有点特别。土著怕它怕得要死。你能听到许多关于它的传说。据说杀不死。它永远大写，永远是个专有名词。不同的年代、天南地北的地方，都有人报告见过它。」
+邓肯往自己碗里倒上麦片糊，把锅递给肖特韦尔。「这东西有点特别。土著怕它怕得要死。你能听到许多关于它的传说。据说杀不死。它（在英文里）永远大写，永远是个专有名词。不同的年代、天南地北的地方，都有人报告见过它。」
 
 ===Original===
 “No one’s ever bagged one?”
@@ -326,13 +328,14 @@ The door pushed open and a native walked in timidly.
 “Cytha!” yipped the native. “Zikkara did not tell me Cytha!”
 
 ===Chinese===
+
 门被推开，一个土著怯生生地走了进来。
 
 「济卡拉说，老爷要我，」这土著对他们说，「我叫西帕（Sipar）。除了尖叫兽（screamers）、高跷鸟（stilt-birds）、长角兽（longhorns）和多诺万兽（donovans），我什么都能追踪。那些是我的禁忌。」
 
 「那敢情好，」邓肯答道，「这么说，你没有赛萨的禁忌。」
 
-「赛萨！」土著失声叫道，「济卡拉没跟我说 是赛萨啊！」
+「赛萨！」土著失声叫道，「济卡拉没跟我说是赛萨啊！」
 
 ===Original===
 Duncan paid no attention. He got up from the table and went to the heavy chest that stood against one wall. He rummaged in it and came out with a pair of binoculars, a hunting knife and an extra drum of ammunition. At the kitchen cupboard, he rummaged once again, filling a small leather sack with a gritty powder from a can he found.

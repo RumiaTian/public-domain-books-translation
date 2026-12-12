@@ -427,6 +427,7 @@ Instinctively I struck the chords and sang. And not to break upon the record of 
  Of the home of melody.
 
 ===Chinese===
+
 > 弯成三重的弧拱吧，
  
 
@@ -439,7 +440,7 @@ Instinctively I struck the chords and sang. And not to break upon the record of 
  让带翅的话语浮翔、俯冲。
  
 
- *你哑默么？* 哦，不死的爱，
+ 你哑默么？ 哦，不死的爱，
  
 
  你的言语必胜过言词；
@@ -523,6 +524,7 @@ Instinctively I struck the chords and sang. And not to break upon the record of 
  Out its loves and longings flee!
 
 ===Chinese===
+
 > 两泓平静的熔金般的荣光之湖，
  
 
@@ -538,7 +540,7 @@ Instinctively I struck the chords and sang. And not to break upon the record of 
  这终于便是欢悦之门，
  
 
- 通向那向外挣扎的*我*：
+ 通向那向外挣扎的我：
  
 
  在一阵光与哀伤的雨里，

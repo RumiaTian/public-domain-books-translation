@@ -254,7 +254,7 @@ The firing slacked off as the word was passed around the perimeter, and finally 
 
 「你可说不准，」奥斯卡责备道。「说不定里头挤满了拉维克的打手，正等着咱们走上去，好一锅端呢。」
 
-*有可能。不过极不可能*，我想。自动扶梯停着没开，我们也不打算去启动它们、惊动那场子虚乌有的伏击。我们蹑手蹑脚往上走，我甚至还拔出了手枪，以示自己并非有勇无谋。大交谊厅空空如也。我们当中有几个人走过去，查看了吧台后面——那是厅里唯一的藏身之处。然后我们折向后部，蹑手蹑脚上了三楼。
+*有可能。不过极不可能*，我想。自动扶梯停着没开，我们也不打算去启动它们、惊动那场子虚乌有的伏击。我们蹑手蹑脚往上走，我甚至还拔出了手枪，以示自己并非有勇无谋。交谊大厅空空如也。我们当中有几个人走过去，查看了吧台后面——那是厅里唯一的藏身之处。然后我们折向后部，蹑手蹑脚上了三楼。
 
 ===Original===
 The meeting room was empty. So were the offices behind it. I looked in all of them, expecting to find Bish Ware’s body. Maybe a couple of other bodies, too. I’d seen him shoot the tread-snail, and I didn’t think he’d die unpaid for. In Steve Ravick’s office, the safe was open and a lot of papers had been thrown out. I pointed that out to Oscar, and he nodded. After seeing that, he seemed to relax, as though he wasn’t expecting to find anybody any more. We went to the third floor. Ravick’s living quarters were there, and they were magnificently luxurious. The hunters, whose money had paid for all that magnificence and luxury, cursed.
@@ -298,7 +298,7 @@ We were all in the social room; a couple of the men had poured drinks or drawn t
 
 “I’m afraid they took him along for a hostage,” Oscar said. “The guard was knocked out with Walt’s gas gadget, that Bish was carrying.”
 ===Chinese===
-我们全都聚在大交谊厅里；有几个汉子在吧台给自己斟了酒、接了啤酒，在收银机上按的是「无销售」键了事。另有一个人捧着一盒雪茄四处散发——那是他从四楼拉维克的套房里顺来的。乔和大约两三百名猎手挤上了自动扶梯，他们在下面把扶梯开动了。
+我们全都聚在交谊大厅里；有几个汉子在吧台给自己斟了酒、接了啤酒，在收银机上按的是「无销售」键了事。另有一个人捧着一盒雪茄四处散发——那是他从四楼拉维克的套房里顺来的。乔和大约两三百名猎手挤上了自动扶梯，他们在下面把扶梯开动了。
 
 「我敢打赌，你们也没找见比什·韦尔，」乔正说着。
 
@@ -315,4 +315,4 @@ That started an argument. While it was going on, I went to the communication scr
 
 这话激起一场争论。趁他们争得热闹，我走到通信屏幕前接通《时报》，把事情经过告诉了爸爸。
 
-「是啊，」他说。「我就怕你们查出这么个结果。几分钟前，格伦·穆雷尔（Glenn Murell）从太空港来了电话。他说莫特·霍尔斯特克（Mort Hallstock）乘车进了太空港，他还从一些工人那儿听说，比什·韦尔、史蒂夫·拉维克和利奥·贝尔歇（Leo Belsher）是乘一辆吉普、打主城层进的太空港。他们声称受到暴徒威胁要求庇护，眼下科特兰船长（Captain Courtland）手下的警察正在保护他们。」
+「是啊，」他说。「我就怕你们查出这么个结果。几分钟前，格伦·穆雷尔（Glenn Murell）从太空港来了电话。他说莫特·霍尔斯特克（Mort Hallstock）乘车进了太空港，他还从一些工人那儿听说，比什·韦尔、史蒂夫·拉维克和利奥·贝尔歇（Leo Belsher）是乘一辆吉普、打主城层进的太空港。他们声称受到暴徒威胁要求庇护，眼下科特兰上尉（Captain Courtland）手下的警察正在保护他们。」

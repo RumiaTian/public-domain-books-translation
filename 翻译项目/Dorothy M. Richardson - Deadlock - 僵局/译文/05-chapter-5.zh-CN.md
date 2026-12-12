@@ -34,7 +34,7 @@ She was forgetting something important to the day; the little volume of stories 
 “Still you are gay. That is good. We will not allow philosophy; to darken; these most happy few moments.”
 
 ===Chinese===
-「您不用鱼吗？啊，可惜了。真的，它从九点半起就摆到现在了。」
+「您不用鱼吗？啊，可惜了。真的，它从八点半（half-nine）起就摆到现在了。」
 
 「*Asseyez-vous, mademoiselle*（请坐，小姐）。我觉得；早餐这个时辰；*迷人*。在这个时辰，人总是，或者说应该；快活。」
 
@@ -58,7 +58,7 @@ She was forgetting something important to the day; the little volume of stories 
 That was meant for Mr. Shatov! The pale sensitive features were quivering in control﻿ … her fury changed to joy as she leapt between them murmuring reflectively out across the table that she agreed, but had met many depressing coal-heavers and knew nothing about philosophers dull or otherwise. In the ensuing comfortable dead silence she wandered away marvelling at her eloquence.﻿ … *Cats* said that sort of thing, with disarming smiles. Was that what was called sarcasm? How fearfully funny. She had been sarcastic. To a Frenchman. Perhaps she had learned it from him. Mr. Shatov overtook her as she was getting on to a bus at the corner.
 
 ===Chinese===
-这句话是冲着沙托夫先生去的！那张苍白而敏感的脸正颤抖着强自克制……她的怒火化作欢喜，一跃跳到两人之间，若有所思地隔着桌子喃喃说出去：她同意，只是她也碰到过许多叫人丧气的运煤工，至于乏味的或不乏味的哲学家，她一无所知。在随之而来的那种舒坦的死寂里，她飘然走开，惊叹于自己的口才。……*猫儿*才说那种话，还带着化解敌意的微笑。这就是人们所说的讥讽么？可笑得吓人。她竟讥讽了人。还是对一位法国人。说不定还是跟他学的。她正要在街角上公交车时，沙托夫先生赶了上来。
+这句话是冲着沙托夫先生去的！那张苍白而敏感的脸正颤抖着强自克制……她的怒火化作欢喜，一跃跳到两人之间，若有所思地隔着桌子喃喃说出去：她同意，只是她也碰到过许多叫人丧气的运煤工，至于乏味的或不乏味的哲学家，她一无所知。在随之而来的那种舒坦的死寂里，她飘然走开，惊叹于自己的口才。……*猫儿*才说那种话，还带着化解敌意的微笑。这就是人们所说的讥讽么？可笑得吓人。她竟讥讽了人。还是对一位法国人。说不定还是跟他学的。她正要在街角上公共马车时，沙托夫先生赶了上来。
 
 ===Original===
 “You do not go walkingly?” he bellowed from the pavement. Poor little man; left there with his day and his loneliness till six o’clock.
@@ -190,7 +190,7 @@ Presently everything in her life existed only for the sake of the increasing bun
 But they would arrive suddenly in her mind, thrilling her into animation, lighting up some remote part of her consciousness from which would come pell-mell, emphatic and incoherently eloquent, statements to which she listened eagerly, Mr. Shatov, too, reduced to a strangely silenced listener, and dropping presently off along some single side issue, she would be driven back by the sheer pain of the effort of contraction, and would impatiently bring the sitting to an end and seek solitude. It was as if she were confronted by some deeper convinced self who did, unknown to her, take sides on things, both sides, with equal emphasis, impartially, but with a passion that left her in an enhancement of longing to discover the secret of its nature. For the rest of the evening this strange self seemed to hover about her, holding her in a serenity undisturbed by reflection.
 
 ===Chinese===
-可它们会突然降临到她心里，震颤得她焕发起身，点亮她意识的某个偏远角落；从那里会乱纷纷涌出一片斩钉截铁、雄辩而不相连贯的陈说，她热切地听着，沙托夫先生也沦为一个奇怪地哑了声的听众；而不久话头顺着某一条单一的旁枝滑落下去时，她便被那收拢之力纯粹的痛楚逼退回来，不耐烦地收束这场对谈，去寻独处。仿佛她面对着某个更深沉的、笃定的自我，它在她不知情时对诸事表态——两边都表，同样着力，不偏不倚——却怀着一种热情，那热情使她愈发渴望揭开它本性的秘密。那晚余下的时光，这奇怪的自我仿佛盘旋在她左右，把她持在一种不为思虑所扰的安宁里。
+可它们会突然降临到她心里，震颤得她精神焕发，点亮她意识的某个偏远角落；从那里会乱纷纷涌出一片斩钉截铁、雄辩而不相连贯的陈说，她热切地听着，沙托夫先生也沦为一个奇怪地哑了声的听众；而不久话头顺着某一条单一的旁枝滑落下去时，她便被那收拢之力纯粹的痛楚逼退回来，不耐烦地收束这场对谈，去寻独处。仿佛她面对着某个更深沉的、笃定的自我，它在她不知情时对诸事表态——两边都表，同样着力，不偏不倚——却怀着一种热情，那热情使她愈发渴望揭开它本性的秘密。那晚余下的时光，这奇怪的自我仿佛盘旋在她左右，把她持在一种不为思虑所扰的安宁里。
 
 ===Original===
 Sometimes the memory of her work would leap out when a conversation was flagging, and lift her as she sat inert, to a distance whence the dulled expiring thread showed suddenly glowing, looping forward into an endless bright pattern interminably animated by the changing lights of fresh inflowing thoughts. During the engrossing incidents of her day’s work she forgot them completely, but in every interval they were there; or not there; she had dreamed them.﻿ …

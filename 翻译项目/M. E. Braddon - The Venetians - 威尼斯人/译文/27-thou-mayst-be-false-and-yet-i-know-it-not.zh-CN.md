@@ -1,4 +1,4 @@
-## XXVII “Thou Mayst Be False and Yet I Know It Not” / 或许你已负心，而我浑然不知
+## XXVII “Thou Mayst Be False and Yet I Know It Not” / XXVII 「或许你已负心，而我浑然不知」
 ===Original===
 
 Before addressing his confidences to Sophy Marchant, Mr. Sefton had assured himself that she did not belong to that exceptional order of womankind who, in honour and discretion, are on a level with wise and honourable men. He had known the young lady quite long enough to know that, although sharp and clever, she was shallow-brained, impulsive, and emotional. He was very sure that with every desire to spare her sister pain she would end by telling Eve of her husband’s infidelity. The secret would be kept for some days, perhaps, or even for some weeks; but it would be as a consuming fire, and would ultimately burst into flame﻿—a flame that would devastate his rival’s home.
@@ -90,13 +90,13 @@ Sophy rewarded him with a most ungracious scowl, and moved to the other side of 
 ===Chinese===
 
 多半是那孩子的血统。他的儿子——他的儿子——另一个女人和他的。而她，他崇拜的妻子，却没有一个儿子可以放进他怀里，没有一个孩子来满足这位出身高贵的男人延续宗嗣的心愿。
-「我就是活到老，他也许会绝了后嗣而死，」她想。「世上也许不再有梅尔伍德（Merewood）的范西塔特家。汉娜的丈夫并没有因为她无子而恨她——可他还有别的妻子呢。」
+「我就是活到老，他也许会绝了后嗣而死，」她想。「世上也许不再有米尔伍德的范西塔特家。汉娜的丈夫并没有因为她无子而恨她——可他还有别的妻子呢。」
 她想象丈夫疼爱那个异邦人的儿子，将来或许立他做继承人，想把他接进家门，求她收下夏甲（Hagar）的孩子，让孩子唤她母亲。这种事她听说过有人做。
 「不，不，不，说什么也不行，」她对自己抗议。「我做不到。」
 她起身在屋里踱来踱去，索菲敷着眼睛，想把自己情绪糟蹋过的那点娇俏姿色修补回来。
 「我这副样子没法去赴晚会了，」索菲望着镜中肿胀的眼皮，懊丧地喊。
 「十点半才用动身。十一点走也不晚。来得及让你把好模样找回来。本森给你送一份清淡的小晚饭来，然后你最好躺下，美美睡上一大觉。」
-「你以为我这份心绪吃得下睡不着？」索菲抗议；可一刻钟后，本森端来一顿开胃的饭食，这场错付了痴情的牺牲者便发现，剧烈的情绪同饥饿并不相克。
+「你以为我这份心绪吃得下、睡得着？」索菲抗议；可一刻钟后，本森端来一顿开胃的饭食，这场错付了痴情的牺牲者便发现，剧烈的情绪同饥饿并不相克。
 她把晚饭吃完，中间不时掉一两滴泪，十点半下楼到客厅来，穿着她最动人的连衫裙，轻盈蓬松的头发堆得越高越好，闪着伊芙在那场难忘的猎狐舞会上戴过的那批精巧的假钻星饰。
 「索菲，」范西塔特喊道，「我敢赌咒，你几乎同伊芙那晚雪中的模样一样美了。我瞧见什么了？那几点颤巍巍的小星星我准认得！你戴着传家的钻石呢。」
 索菲回敬他一个极不客气的白眼，挪到屋子另一边去了。范西塔特正看一份晚报，泰然不觉小姨子的态度变了；可伊芙看见了那道怒目、那个躲闪的动作，纳闷什么竟惹出这般无礼。性子吧；不过是可怜的索菲那点火暴性子，发作起来从来不挑人的。

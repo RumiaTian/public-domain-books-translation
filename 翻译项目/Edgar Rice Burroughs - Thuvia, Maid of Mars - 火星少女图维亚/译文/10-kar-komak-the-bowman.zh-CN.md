@@ -262,7 +262,8 @@ Good fortune was with them, however, and although they sighted two detachments o
 And so they came, upon the morning of the third day, within sight of the glistening domes of distant Aaanthor. Throughout the journey Carthoris had ever strained his eyes ahead in search of Thuvia and the great banth; but not till now had he seen aught to give him hope.
 
 ===Chinese===
-那是一段漫长而乏味的旅程，危机四伏。弓手赶不上卡托里斯的脚程——这颗小行星的引力阻滞之力远比地球小得多，他的肌肉载着他在行星表面奔行如飞。巴苏姆人一天走五十英里算是不错的平均速度，可约翰·卡特的儿子若肯丢下这位新结识的同伴，一天走上一百多英里也易如反掌。
+
+那是一段漫长而乏味的旅程，危机四伏。弓手赶不上卡托里斯的脚程——这颗小星球的引力阻滞之力远比地球小得多，他的肌肉载着他在行星表面奔行如飞。巴苏姆人一天走五十英里算是不错的平均速度，可约翰·卡特的儿子若肯丢下这位新结识的同伴，一天走上一百多英里也易如反掌。
 
 一路上，他们随时有被托夸斯游队发现的危险，在抵达托夸斯边界之前尤其如此。
 
@@ -334,13 +335,14 @@ To the girl’s memory flashed the occasion upon which he had used those same wo
 Then she had not chidden him for the use of that familiar salutation, nor did she chide him now, though she was promised to another. She wondered at herself﻿—flushing at her own turpitude; for upon Barsoom it is a shameful thing for a woman to listen to those two words from another than her husband or her betrothed.
 
 ===Chinese===
+
 此刻他已喘着粗气，停在她面前。脸上燃着勇敢的、鼓舞人的笑。
 
 「鼓起勇气，我的公主。」他轻声道。
 
 姑娘的记忆里电光一闪：他也说过同样的话——在洛萨塔里奥的觐见厅里，当地面大理石开始倾斜下滑、载着他们滑向未知命运的时候。
 
-那一次，她没有责怪他用这亲昵的称呼；这一次她也没有，尽管她已许配他人。她暗自诧异——为自己这般不知廉耻而红了脸；因为在巴苏姆，女子听丈夫或未婚夫之外的男人说出这两个字，乃是可耻之事。
+那一次，她没有责怪他用这亲昵的称呼；这一次她也没有，尽管她已许配他人。她暗自诧异——为自己这般不知廉耻而红了脸；因为在巴苏姆，女子听丈夫或未婚夫之外的男人说出这个称呼，乃是可耻之事。
 
 ===Original===
 Carthoris saw her flush of mortification, and in an instant regretted his words. There was but a moment before the green warriors would be upon them.

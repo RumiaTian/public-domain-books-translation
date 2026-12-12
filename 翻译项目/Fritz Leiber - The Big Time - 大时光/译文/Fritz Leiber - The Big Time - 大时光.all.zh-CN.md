@@ -16,8 +16,6 @@
 > 等这阵甚嚣尘上散了场，
 > 胜败输赢已见分晓。
 
----
-
 ===Original===
 My name is Greta Forzane. Twenty-nine and a party girl would describe me. I was born in Chicago, of Scandinavian parents, but now I operate chiefly outside space and time—not in Heaven or Hell, if there are such places, but not in the cosmos or universe you know either.
 
@@ -44,8 +42,6 @@ How I got recruited into the Change War, how it’s conducted, what the two side
 ===Chinese===
 我是怎么被招募（Recruited）进变更战争的，这场战争怎么打，交战双方都是谁，你们为什么对它没有自觉的认识，还有我心里对它的真实想法——到时候你自会知道。
 
----
-
 ===Original===
 The place outside the cosmos where I and my pals do our nursing job I simply call the Place. A lot of my nursing consists of amusing and humanizing Soldiers fresh back from raids into time. In fact, my formal title is Entertainer and I’ve got my silly side, as you’ll find out.
 
@@ -60,7 +56,7 @@ My pals are two other gals and three guys from quite an assortment of times and 
 When it started, I had been on the Big Time for a thousand sleeps and two thousand nightmares, and working in the Place for five hundred-one thousand. This two-nightmares routine every time you lay down your dizzy little head is rough, but you pretend to get used to it because being on the Big Time is supposed to be worth it.
 
 ===Chinese===
-事情开张那会儿，我已经在大时光里熬过一千次入眠、两千场噩梦，这一千次入眠里有五百次是在场所里当的班。每回把你那颗发晕的小脑袋一搁下，就雷打不动来上两场噩梦，这滋味够呛，可你还得装作习以为常，因为据说身处大时光，是值当的。
+事情开张那会儿，我已经在大时光里熬过一千次入眠、两千场噩梦，其中在场所里当班的占了五百次入眠、一千场噩梦。每回把你那颗发晕的小脑袋一搁下，就雷打不动来上两场噩梦，这滋味够呛，可你还得装作习以为常，因为据说身处大时光，是值当的。
 
 ===Original===
 The Place is midway in size and atmosphere between a large nightclub where the Entertainers sleep in and a small zeppelin hangar decorated for a party, though a zeppelin is one thing we haven’t had yet. You go out of the Place, but not often if you have any sense and if you are an Entertainer like me, into the cold light of a morning filled with anything from the earlier dinosaurs to the later spacemen, who look strangely similar except for size.
@@ -82,13 +78,11 @@ Ha! Now the kind of recuperation Soldiers get when they come to the Place is a h
 
 哈！士兵们上场所来享受的这种疗养，可就是另一匹毛色鲜亮得多的马了（译注：a horse of a far brighter color，戏仿英语成语 a horse of a different color「截然不同的另一码事」），两相对照简直晃眼。娱乐便是我们的本行，我们让他们痛快个够，再让他们乐得踉踉跄跄重返战场——只是偶尔偶尔，也会出点什么事，往这场派对上投下一小片阴影。
 
----
-
 ===Original===
 I am dead in some ways, but don’t let that bother you—I am lively enough in others. If you met me in the cosmos, you would be more apt to yak with me or try to pick me up than to ask a cop to do same or a father to douse me with holy water, unless you are one of those hard-boiled reformer types. But you are not likely to meet me in the cosmos, because (bar Basin Street and the Prater) 15th Century Italy and Augustan Rome—until they spoiled it—are my favorite (Ha!) vacation spots and, as I have said, I stick as close to the Place as I can. It is really the nicest Place in the whole Change World. (Crisis! I even *think* of it capitalized!)
 
 ===Chinese===
-从某些方面讲，我已经死了，可你别让这个绊着——在别的方面，我鲜活得很。你要是在宇宙里撞见我，多半更想同我闲扯两句，或者干脆把我搭讪上手，而不至于去喊警察来办我，或者请你老爸拿圣水浇我——除非你是那种心肠铁硬的改良派。不过你多半不会在宇宙里撞见我，因为（撇开贝森街和普拉特游乐场不谈）15 世纪的意大利和奥古斯都时代的罗马——在他们把后者糟蹋掉之前——是我顶顶中意的（哈！）度假去处，再说我也讲过了，我能贴着场所多近就贴多近。放眼整个变更世界（Change World），它实在是顶惬意的一处。（了不得！我连*想*它，想的都是大写！）
+从某些方面讲，我已经死了，可你别让这个绊着——在别的方面，我鲜活得很。你要是在宇宙里撞见我，多半更想同我闲扯两句，或者干脆把我搭讪上手，而不至于去喊警察来办我，或者请神父拿圣水浇我——除非你是那种心肠铁硬的改良派。不过你多半不会在宇宙里撞见我，因为（撇开贝森街和普拉特游乐场不谈）15 世纪的意大利和奥古斯都时代的罗马——在他们把后者糟蹋掉之前——是我顶顶中意的（哈！）度假去处，再说我也讲过了，我能贴着场所多近就贴多近。放眼整个变更世界（Change World），它实在是顶惬意的一处。（了不得！我连*想*它，想的都是大写！）
 
 ===Original===
 Anyhoo, when this thing started, I was twiddling my thumbs on the couch nearest the piano and thinking it was too late to do my fingernails and whoever came in probably wouldn’t notice them anyway.
@@ -127,8 +121,6 @@ Then the red telltale on the Major Maintainer went out and the Door began to dar
 你可以说，我们这帮招待员个个都有点紧张兮兮；当了魔鬼，并不自动附带胆量。
 
 接着，主维持器上的红色指示灯熄了，西德和博对面的虚空里，门（the Door）开始转暗，我觉出变更之风刮得正凶，心口漏跳了两拍，再一眨眼，三名士兵已经从宇宙跨进了场所，头三步踏得地板咚咚作响——他们身上的时代和体重正跟着换挡。
-
----
 
 ===Original===
 They were dressed as officers of hussars, as we’d been advised, and—praise the Bonny Dew!—I saw that the first of them was Erich, my own dear little commandant, the pride of the von Hohenwalds and the Terror of the Snakes. Behind him was some hard-faced Roman or other, and beside Erich and shouldering into him as they stamped forward was a new boy, blond, with a face like a Greek god who’s just been touring a Christian hell.
@@ -202,15 +194,11 @@ The blond lad knew enough German to understand that last crack. He threw back hi
 
 「两位先生，你们失态了，」他厉声喝道，自己却站了个趔趄，撑在新小子扬起的手臂上。「此处是悉尼·莱辛厄姆（Sidney Lessingham）的娱乐疗养之所。此处还有女士——」
 
----
-
 ===Original===
 With a contemptuous snarl, the New Boy shoved him off and snatched with his bare hand for his saber. Beau reeled against the divan, it caught him in the shins and he fell toward the Maintainers. Sid whisked them out of the way as if they were a couple of beach radios—simply nothing in the Place is nailed down—and had them back on the coffee table before Beau hit the floor. Meanwhile, Erich had his saber out and had parried the New Boy’s first wild slash and lunged in return, and I heard the scream of steel and the rutch of his boot on the diamond-studded pavement.
 
 ===Chinese===
 新小子轻蔑地嗥了一声，把他搡开，光着手就去抓佩剑。博一个趔趄撞上躺椅，躺椅磕了他的小腿，他朝维持器栽过去。西德把两台维持器一把掂开，仿佛它们不过是两台海滩收音机——场所里简直没有一件东西是钉死的——又在博扑到地板上之前把它们放回了咖啡桌。与此同时，埃里希已经拔剑出鞘，格开新小子劈头第一记乱斩，回敬一记突刺，我听见钢铁的啸叫，还有他的靴子碾上钻石缀饰地面时那一声刮响。
-
----
 
 ===Original===
 Beau rolled over and came up pulling from the ruffles of his shirt bosom a derringer I knew was some other weapon in disguise—a stun gun or even an Atropos. Besides scaring me damp for Erich and everybody, that brought me up short: us Entertainers’ nerves must be getting as naked as the Soldiers’, probably starting when the Spiders canceled all cosmic leaves twenty sleeps back.
@@ -241,8 +229,6 @@ For a second or so, the two black hussars drifted and contorted. Erich laughed h
 西德在场地正中发话，口气够和软，却半点不容胡闹：「行了，小伙子们，乐子也乐够了。这就把剑入鞘。」
 
 有那么一两秒，两名黑衣骠骑兵在半空漂着、拧着。埃里希刺耳地笑了一声，干脆利落地照办——指挥官是惯了自由落体的。金发小子不拧了，倒悬着朝埃里希瞪了一眼，犹豫片刻，竟把剑捅回了鞘，尽管为此慢悠悠翻了一个筋斗。随后西德把他们那片的重力重新拧开，拧得够慢，免得他们落地崴了脚。
-
----
 
 ===Original===
 Erich laughed, lightly this time, and stepped out briskly toward us. He stopped to clap the New Boy firmly on the shoulder and look him in the face.
@@ -287,8 +273,6 @@ Our side in the Change War is the Spiders, the other side is the Snakes, though 
 
 ===Chinese===
 在变更战争里，我们这一方是蜘蛛（the Spiders），另一方是蛇（the Snakes），不过我们大伙儿——蜘蛛也好，蛇也好——也个个都是二重身兼魔鬼，因为我们都是从宇宙里自己的生命线上剜出来的。你的生命线，就是你打出生到断气的全部。我们是二重身，因为我们既能在宇宙里，也能在宇宙外头活动；是魔鬼，因为我们这么干的时候还显得有几分生气——幽灵们可办不到。招待员和士兵，不论替哪边卖命，一律是魔鬼兼二重身——虽说人们讲，蛇方的场所简直是恶梦成了精。僵尸呢，是生命线摊在所谓「过去」里的死人。
-
----
 
 ===Original===
 “What were you doing in Saint Petersburg before the ambush?” I asked Erich. “That is, if you can talk about it.”
@@ -362,8 +346,6 @@ Maud and Beau were supporting the Roman to a couch, Maud taking most of his weig
 
 「……你还肯管这叫活。」我尽本分地接了下茬。
 
----
-
 ===Original===
 He was right. Maud had fifty-odd years of psychomedical experience, 23rd Century at that. It should have been Doc’s job, but that was fifty drunks back.
 
@@ -426,8 +408,6 @@ He scowled around at me suspiciously, as if he were wondering whether I had all 
 
 「因为咱们有时脚底发凉（译注：英语 cold feet，兼有『临阵胆怯』之意）。至少我是这样。所以说，连指手套是拿到了的。」
 
----
-
 ===Original===
 A sickly light dawned in his Prussian puss. He muttered, “Got mittens … *Gott mit uns* … God with us,” and roared softly, “Greta, I don’t know how I put up with you, the way you murder a great language for cheap laughs.”
 
@@ -471,8 +451,6 @@ He was right about the backstage part. The Place is a regular theater-in-the-rou
 
 > 昨夜在罗马，
 
----
-
 ===Original===
 Beau had gone behind the bar and was talking quietly at Doc, but with his eyes elsewhere, looking very sallow and professional in his white, and I thought—Damballa!—I’m in the French Quarter. I couldn’t see the New Girl. Sid was at last getting to the New Boy after the fuss about Mark. He threw me a sign and I started over with Erich in tow.
 
@@ -507,8 +485,6 @@ Her timing was bad. Sid’s last words and Erich’s approach had darkened the l
 
 「消消气，小子，你要还爱我的话！」西德雷鸣般喝道，又朝博射去那道「稳住」的眼神。「她不过是个可怜的异教徒，想安慰安慰你。把你的火气咽下去，你这黑心的小坏蛋，说不定它能酿成诗呢。啊呀，叫我戳着痛处了？招了吧，你就是个诗人。」
 
----
-
 ===Original===
 There isn’t much gets by Sid, though for a second I forgot my psychology and wondered if he knew what he was doing with his insights.
 
@@ -517,7 +493,7 @@ There isn’t much gets by Sid, though for a second I forgot my psychology and w
 ===Chinese===
 很少有什么能逃过西德的眼睛，虽说有一秒钟我忘了自己的心理学本行，纳闷他那些洞见究竟是有意为之还是无心插柳。
 
-「对，我就是个诗人，没错，」新小子咆哮道。「我是布鲁斯·马钱特（Bruce Marchant），你们这帮该死的僵尸。我是个诗人，活在一个连钦定本《圣经》的字句、连你们拿来当笑料的宝贝威尔都难逃蛇方黏涎和蜘蛛脏腿的世界里。改写咱们的历世，偷走咱们的确定性，口口声声自己该死的全知全能、用心良善、办事高效，到头来落个什么？落这么一只该死的蜘蛛配发（S.I.）手套！」
+「对，我就是个诗人，没错，」新小子咆哮道。「我是布鲁斯·马钱特（Bruce Marchant），你们这帮该死的僵尸。我是个诗人，活在一个连钦定本《圣经》的字句、连你们拿来当笑料的宝贝威尔都难逃蛇方黏涎和蜘蛛脏腿的世界里。改写咱们的历史，偷走咱们的确定性，口口声声自己该死的全知全能、用心良善、办事高效，到头来落个什么？落这么一只该死的蜘蛛配发（S.I.）手套！」
 
 ===Original===
 He held up his black-gloved left hand which still held the mate and he shook it.
@@ -542,8 +518,6 @@ One of us didn’t laugh. Ever since the New Girl heard the name Bruce Marchant,
 
 ===Chinese===
 我们中间有一个没笑。打新姑娘听见布鲁斯·马钱特这个名字起，她眼里就有了一种神色，像刚领过圣餐。我很高兴她总算对什么来了兴趣，因为此前她大抵是副翘鼻子加扫兴样，虽说她来场所时带着的推荐是：二十年代在伦敦和纽约当过真资格的「哇嗷女郎」（whoopee girl，纵情狂欢的时髦女郎）。她收拾托盘和那些零碎时朝我们投来不以为然的目光，也没忘那只手套——她把它端端正正供在托盘中央，像件圣物。
-
----
 
 ===Original===
 Beau cut over and tried to talk to her, but she ghosted past him and once again he couldn’t do anything because of the tray in his hands. He came over and got rid of the drinks quick. I took a big gulp right away because I saw the New Girl stepping through the screen into Surgery and I hate to be reminded we have it and I’m glad Doc is too drunk to use it, some of the Arachnoid surgical techniques being very sickening as I know only too well from a personal experience that is number one on my list of things to be forgotten.
@@ -603,8 +577,6 @@ By that time, Bruce had come back to us, saying in a carefully hard voice, “Lo
 ===Chinese===
 「哦，我知道我会硬起心肠习惯的，别以为我做不到。不是那么回事，」布鲁斯声色俱厉。「个人的昏乱、这摊子把我心灵搅成的烂账，我也不在乎；哪怕是重铸历史、毁掉往昔那些曾经号称不朽的无价之美，只要我觉得这是为了至善，我也不会介意。蜘蛛们向我们担保，为了挫败蛇方，西方最终战胜东方是重中之重。可他们为此干了些什么？我给你们举几个漂亮的例子。为了稳定早期地中海世界的权力格局，他们扶植克里特、牺牲希腊，把雅典变成一座幽灵城，把柏拉图变成无足轻重的寓言家，把整个希腊文化调进了小调。」
 
----
-
 ===Original===
 “You got time for culture?” I heard myself say and I clapped my hand over my mouth in gentle reproof.
 
@@ -647,8 +619,6 @@ I knew then, but Erich translated softly. “ ‘Salt, salt, I bring salt. No wh
 
 我当时就明白了，但埃里希轻声翻译了出来。「『盐，盐，我送盐来。别用鞭子，慈悲的老爷们。』他在用我同胞的语言对他们说话。」大夫的最后几个月，就是在纳粹经营的盐矿里过的。
 
----
-
 ===Original===
 He saw us and got up, straightening his top hat very carefully. He frowned hard while my heart thumped half a dozen times. Then his face slackened, he shrugged his shoulders and muttered, “*Nichevo*.”
 
@@ -689,8 +659,6 @@ He saw us and got up, straightening his top hat very carefully. He frowned hard 
 
 「是啊，咱们照抄了他们。这显得咱们多有出息？」他反唇相讥，那架势活像个女人。「咱们要是需要爱因斯坦，为什么不复活他，把他当个人来打交道？」
 
----
-
 ===Original===
 Beau said, serving his culture in slightly thicker slices, “*Pardonnez-moi*, but when you have enjoyed your status as Doubleganger a soupçon longer, you will understand that great men can rarely be Resurrected. Their beings are too crystallized, sir, their lifelines too tough.”
 
@@ -730,8 +698,6 @@ Bruce was saying hoarsely but loudly, “And so we’re sent on operations in th
 
 ===Chinese===
 布鲁斯正嘶哑而高声地说：「于是我们被派去过去执行行动，而每一场行动都会朝未来吹起变更之风，快慢全看它们顶头遭遇的阻力，有时彼此荡漾交叠，而其中任何一阵风，都可能把我们自己的死期挪到复活之日前头，于是一眨眼——哪怕在这儿，宇宙之外——我们就会霉烂腐朽，或者碎成尘土，消散无踪。带着我们名字的那阵风，是可能从门缝里漏进来的。」
-
----
 
 ===Original===
 Faces hardened at that, because it’s bad form to mention Change Death, and Erich flared out with, “*Halts Maul, Kamerad!* There’s always another Resurrection.”
@@ -782,8 +748,6 @@ All through it, Bruce just stood there admiring the glove, moving the fingers a 
 「不要紧，*Liebchen*，」他宽我的心。「*Ach, der Handschuh*（啊，这只手套）！」
 
 这一路笑闹里，布鲁斯只顾站在那儿欣赏那只手套，时不时动一动手指，新姑娘站在一边望着他，仿佛他吃的是她亲手烤的蛋糕。
-
----
 
 ===Original===
 When the hysteria quieted down, he looked up at her with a big smile. “What did you say your name was?”
@@ -853,7 +817,7 @@ Just the same, as I watched Lili in her dark bangs and pearl necklace and tight 
 That one almost made me whoop—what monkeys we are, I thought—though I’d be the first to admit that the best line to use on a poet is one of his own—in fact, as many as possible. I decided I could safely forget our little Britons and devote myself to Erich or whatever needed me.
 
 ===Chinese===
-「不，我不是 1917 年死的——只是那年被招募，」莉莉正对布鲁斯说。「整个二十年代我都活着，这从我的穿戴上就看得出来。可咱们别谈那个了，好不好？哦，马钱特先生，您觉得您还记得起来战壕里起头的那些诗吗？哪怕一首？我想象不出还能有哪首，赛得过您那首十四行，尤其是收尾那两句：『风里枝影摇，夜色已深沉；仰望群里吧，可怜的小猿，且入梦。』」
+「不，我不是 1917 年死的——只是那年被招募，」莉莉正对布鲁斯说。「整个二十年代我都活着，这从我的穿戴上就看得出来。可咱们别谈那个了，好不好？哦，马钱特先生，您觉得您还记得起来战壕里起头的那些诗吗？哪怕一首？我想象不出还能有哪首，赛得过您那首十四行，尤其是收尾那两句：『风里枝影摇，夜色已深沉；仰望群星吧，可怜的小猿，且入梦。』」
 
 这一句差点让我叫出好来——咱们都是些什么猴儿啊，我心想——尽管我第一个承认：对付诗人，最好使的诗句就是他自己写的那句——实际上，越多越好。我断定，咱们这对小不列颠人尽可以放心撇下不管，我还是专心伺候埃里希，或者专心伺候任何用得着我的地方吧。
 
@@ -864,8 +828,6 @@ That one almost made me whoop—what monkeys we are, I thought—though I’d be
 
 ===Chinese===
 > 地狱才是我的去处。因为下地狱的，有好教士，有好骑士——比武场上死的，大战里死的——有勇武的士兵、豪侠的君子。我跟他们同去。那儿还去那些美丽高贵的夫人，除了自家夫君，还养着两三个情郎。那儿去金子，去银子，去黑貂和银貂。那儿去竖琴师、吟游诗人，去地上的君王。（译注：化用中古法国传奇《奥卡森与妮科莱特》。）
-
----
 
 ===Original===
 I exchanged my drink for a new one from another tray Beau was bringing around. The gray of the Void was beginning to look real pleasant, like warm thick mist with millions of tiny diamonds floating in it. Doc was sitting grandly at the bar with a steaming tumbler of tea—a chaser, I guess, since he was just putting down a shot glass. Sid was talking to Erich and laughing at the same time and I said to myself it begins to feel like a party, but something’s lacking.
@@ -895,8 +857,6 @@ Maud chuckled proudly and Erich shouted, “Welcome back from the Void, *Kamerad
 ===Chinese===
 莫德自豪地轻笑，埃里希高喊：「欢迎从虚空归来，*Kamerad*（伙计），」随即，因为他是德国人，认定一切派对都必须吵闹而煞有介事，他跳上一张躺椅，宣布道：「*Herren und Damen*（先生们女士们），请允许我介绍罗马人中最最高贵的一位：马库斯·维普萨伊乌斯·尼日尔（Marcus Vipsaius Niger），尼禄·克劳狄乌斯座下的使者（在前一条时间流里人称日耳曼尼库斯），于罗马纪年 763 年（说对了没，马克？换成公元就是 10 年，你们这帮榆木脑袋！）在亚历山大港战役中勇战帕提亚人与蛇方，壮烈殉国。*Hoch, hoch, hoch!*（万岁，万岁，万岁！）」
 
----
-
 ===Original===
 We all swung our glasses and cheered with him and Sid yelled at Erich, “Keep your feet off the furniture, you unschooled rogue,” and grinned and boomed at all three hussars, “Take your ease, Recuperees,” and Maud and Mark got their drinks, the Roman paining Beau by refusing Falernian wine in favor of scotch and soda, and right away everyone was talking a mile a minute.
 
@@ -924,8 +884,6 @@ The Gallery gets you, though. It’s a bunch of paintings and sculptures and esp
 
 ===Chinese===
 不过艺术品廊就是勾人。里面是一堆画、雕塑，尤其是些古里古怪的小玩意儿，全是在这儿疗养的士兵亲手做的，其中不少单凭用料就在讲变更战争的故事——黄铜弹壳、敲落的燧石片、粘成未来主义造型的碎古陶、被一个火星人重新捶打的捣碎的印加金子、月球人珠状细线绕出的涡纹、一幅蛋彩画画在布满细裂纹的厚石英圆片上——那圆片曾嵌在某艘星舰的舷窗里——还有一句苏美尔铭文，凿在一块出自原子炉的砖上。
-
----
 
 ===Original===
 There are a lot of things in the Gallery and I can always find some I haven’t ever seen before. It gets you, as I say, thinking about the guys that made them and their thoughts and the far times and places they came from, and sometimes, when I’m feeling low, I’ll come and look at them so I’ll feel still lower and get inspired to kick myself back into a good temper. It’s the only history of the Place there is and it doesn’t change a great deal, because the things in it and the feelings that went into them resist the Change Winds better than anything else.
@@ -967,13 +925,11 @@ Bruce looked up, all smiles from Lili, and said, “What was that, dear chap?”
 
 布鲁斯抬起头，那一脸笑是冲莉莉的，答道：「你说什么来着，亲爱的伙计？」
 
----
-
 ===Original===
 Erich’s forehead got dark as the Door and I was glad the hussars had parked their sabers along with their shakos, but before he could even get out a Jerry cussword, Doc breezed up in that plateau-state of drunkenness so like hypnotized sobriety, moving as if he were on a dolly, ghosted the bowl out of Erich’s hand, said, “A beautiful specimen of Middle Systemic Venusian. When Eightaitch finished it, he told me you couldn’t look at it and not feel the waves of the Northern Venusian Shallows rippling around your hoofs. But it might look better inverted. I wonder. Who are you, young officer? *Nichevo*,” and he carefully put the bowl back on its shelf and rolled on.
 
 ===Chinese===
-埃里希的额头黑得跟门似的，幸好骠骑兵们早把军刀连同筒帽一起卸下了，可他连一句德国粗口都还没骂出口，大夫就飘了过来，带着他那高原期的醉态——活像被催眠了的清醒——整个人像搁在滑轨车上来似的平移过来，幽灵一样把碗从埃里希手里抽走，说道：「中系统纪金星期的一件漂亮标本。八艾奇（Eightaitch）做完它的时候告诉我，你只要看上一眼，就不可能感觉不到金星北浅海的波浪在你蹄子周围荡漾。不过倒过来看没准更好。我在想。你是谁，年轻军官？*Nichevo*（没什么）。」说着他把碗仔仔细细放回架上，滚滚而去。
+埃里希的额头黑得跟门似的，幸好骠骑兵们早把军刀连同筒帽一起卸下了，可他连一句德国粗口都还没骂出口，大夫就飘了过来，带着他那高原期的醉态——活像被催眠了的清醒——整个人像搁在滑轨车上来似的平移过来，幽灵一样把碗从埃里希手里抽走，说道：「中系统期金星工艺的一件漂亮标本。八艾奇（Eightaitch）做完它的时候告诉我，你只要看上一眼，就不可能感觉不到金星北浅海的波浪在你蹄子周围荡漾。不过倒过来看没准更好。我在想。你是谁，年轻军官？*Nichevo*（没什么）。」说着他把碗仔仔细细放回架上，滚滚而去。
 
 ===Original===
 It’s a fact that Doc knows the Art Gallery better than any of us, really by heart, he being the oldest inhabitant, though he maybe picked a bad time to show off his knowledge. Erich was going to take out after him, but I said, “Nix, *Kamerad*, remember gloves and sugar,” and he contented himself with complaining, “That *nichevo*—it’s so gloomy and hopeless, *ungeheuerlich*. I tell you, *Liebchen*, they shouldn’t have Russians working for the Spiders, not even as Entertainers.”
@@ -1000,8 +956,6 @@ But she couldn’t have had anything like the experience I’d had during my sho
 
 ===Chinese===
 可她绝不可能有我那种经历——我在蜘蛛方当护士的那段又短又苦的职业生涯里，挣来了我最恨的那场噩梦：眼看着一位医生啪嗒一拨开关，一个重伤但分明是人的生命，变成一长串亮晶晶的怪果子——呃，一想起来我就想把隔夜的饼干连同纽扣一起吐出去。想想吧，亲爱的老安东爹爹，当年还想让他家格蕾塔闺女去当医生呢。
-
----
 
 ===Original===
 Well, I could see this wasn’t getting me anywhere I wanted to go, and after all there was a party going on.
@@ -1067,9 +1021,7 @@ Then Beau raised an eyebrow at Erich, who nodded, and next thing they were launc
 ===Chinese===
 > 德·贝拉什、弗蕾斯卡、卡梅尔太太，被卷出
 > 颤抖的大熊星环之外，
-> 裂成碎原子。（译注：出自 T. S. 艾略特《荒原》删改残稿。）
-
----
+> 裂成碎原子。（译注：出自 T. S. 艾略特《格隆肖》（Gerontion）。）
 
 ===Original===
 I realized the piano had deserted Erich and I cranked my head up and saw Beau, Maud and Sid streaking for the control divan. The Major Maintainer was blinking emergency-green and fast, but the code was plain enough for even me to recognize the Spider distress call and for a second I felt just sick. Then Erich blew out his reserve breath in the middle of “Door” and I gave myself another of those helpful mental boots at the base of the spine and we hurried after them toward the center of the Place along with Mark.
@@ -1127,8 +1079,6 @@ Erich’s grin showed his teeth. “Make it first through the Door next operatio
 
 埃里希龇牙一笑。「加一条：下次行动谁第一个冲进门——赌约成立。」
 
----
-
 ===Original===
 It didn’t take that to tell me things were serious, or the thought that there’s always a first time for bumping into something from really outside the cosmos. The Snakes have broken our code more than once. Maud was quietly serving out weapons and Doc was helping her. Only Bruce and Lili stood off. But they were watching.
 
@@ -1166,8 +1116,6 @@ They reached the control divan and Illy dumped his load and the others let down 
 
 ===Chinese===
 他们到了控制躺椅跟前，伊尔利撂下他那一摞，其他人放下青铜箱，卡比晃了晃，却在两个 E.T. 上来搀扶时甩开了他们；西德想故技重施，也被她怒目相向——虽说她正是他跟布鲁斯提过的那位「甜蜜的凯夫特朋友」。
-
----
 
 ===Original===
 She leaned straight-armed on the divan and took two gasping breaths so deep that the ridges of her spine showed through her brown-skinned waist, and then she threw up her head and commanded, “Wine!”
@@ -1209,8 +1157,6 @@ Sid thought to ask Illy if he wanted Moon-normal gravity in one sector, but my b
 
 西德想起问伊尔利，要不要单独给他一区月球标准重力，可我这位就爱混着来，再说体重那么轻，地球标准重力也难不倒他。用他跟我说过的话说：「木星重力会为难一只甲虫吗，格蕾塔姑娘？」
 
----
-
 ===Original===
 I asked Illy about the satyr and he squeaked that his name was Sevensee and that he’d never met him before this operation. I knew the satyrs were from a billion years in the future, just as the Loonies were from a billion in the past, and I thought—Kreesed us!—but it must have been a real big or emergency-like operation to have the Spiders using those two for it, with two billion years between them—a time-difference that gives you a feeling of awe for a second, you know.
 
@@ -1251,9 +1197,7 @@ Then I saw she wasn’t altogether the iron babe, for her voice broke and she st
 > Whenever I take up a newspaper and read it, I fancy I see ghosts creeping between the lines. There must be ghosts all over the world. They must be as countless as the grains of the sands, it seems to me.
 
 ===Chinese===
-> 每当我拿起一份报纸来读，我总仿佛看见幽灵在字里行间爬动。全世界一定到处都是幽灵。依我看，它们必定多得数不清，像沙粒一样。（译注：易卜生《当我们死而复苏时》。）
-
----
+> 每当我拿起一份报纸来读，我总仿佛看见幽灵在字里行间爬动。全世界一定到处都是幽灵。依我看，它们必定多得数不清，像沙粒一样。（译注：出自易卜生《群鬼》。）
 
 ===Original===
 My Elizabethan boy friend put his fists on his hips and laid down the law to us as if we were a lot of nervous children who’d been playing too hard.
@@ -1287,8 +1231,6 @@ There’s your basis for the Place and the wild way it goes about its work, and 
 
 这就是场所的根基，也是它那套疯疯癫癫办事路数的根基，还是大多数别的疗养站或娱乐站的根基。「招待员」这名目容易叫人误会，可我喜欢。她得远远不止是个好派的派对女郎——或男孩——虽说这一条她也得够格。她得同时是护士、心理学家、女演员、母亲、实务民俗学家，外加一长串名头更长的行当——还要是个靠得住的朋友。
 
----
-
 ===Original===
 None of us are all those things perfectly or even near it. We just try. But when the call comes, Entertainers have to forget grudges and gripes and envies and jealousies—and remember, they’re lively people with sharp emotions—because there isn’t any time then for anything but *help and don’t ask who*!
 
@@ -1319,9 +1261,7 @@ Erich acted stiffly hurt at losing me, but I knew he wasn’t. He thinks he has 
 And when Sid formally wafted the Countess out of Stores—a real blonde stunner in a white satin hobble skirt with a white egret swaying up from her tiny hat, way ahead of Maud and Lili and me when it comes to looks, though transparent as cigarette smoke—and when Erich clicked his heels and bowed over her hand and proudly conducted her to a couch, black Svengali to her Trilby, and started to German-talk some life into her with much head cocking and toothy smiling and a flow of witty flattery, and when she began to flirt back and the dream look in her eyes sharpened hungrily and focused on him—well, then I knew that Erich was happy and felt he was doing proud by the Reichswehr. No, my little commandant wasn’t worrying me on that score.
 
 ===Chinese===
-再说，当西德郑重其事地把伯爵夫人（the Countess）从库房区里请出来——一位真正的金发尤物，白色缎面窄摆裙，小帽上摇曳着一枝白鹭羽，论容貌把莫德、莉莉和我甩出几条街，虽说透明得像香烟的烟——当埃里希碰响靴跟，吻她的手，风风光光把她引到一张躺椅上，当她的黑斯文加利，配他那特丽尔比（译注：Svengali 与 Trilby，杜·莫里耶小说《软帽子》里的催眠大师与受其摆布的歌女），歪着脑袋、龇着牙笑，用滔滔不绝的机智恭维外加德语，给她嘴里说进一点生气，而她也回抛起媚眼、眼里那副梦茫茫的神色饿津津地聚焦到他身上——好吧，那时候我就知道，埃里希是快活的，还觉得他给国防军争了光。不，我那位小指挥官在那一头上不叫我操心。
-
----
+再说，当西德郑重其事地把伯爵夫人（the Countess）从库房区里请出来——一位真正的金发尤物，白色缎面窄摆裙，小帽上摇曳着一枝白鹭羽，论容貌把莫德、莉莉和我甩出几条街，虽说透明得像香烟的烟——当埃里希碰响靴跟，吻她的手，风风光光把她引到一张躺椅上，当她的黑斯文加利，配她那特丽尔比（译注：Svengali 与 Trilby，杜·莫里耶小说《软帽子》里的催眠大师与受其摆布的歌女），歪着脑袋、龇着牙笑，用滔滔不绝的机智恭维外加德语，给她嘴里说进一点生气，而她也回抛起媚眼、眼里那副梦茫茫的神色饿津津地聚焦到他身上——好吧，那时候我就知道，埃里希是快活的，还觉得他给国防军争了光。不，我那位小指挥官在那一头上不叫我操心。
 
 ===Original===
 Mark had drawn a Greek hetaera, name of Phryne; I suppose not the one who maybe still does the famous courtroom striptease back in Athens, and he was waking her up with little sips of his scotch and soda, though, from some looks he’d flashed, I got the idea Kaby was the kid he really went for. Sid was coaxing the fighting gal to take some high-energy bread and olives along with the wine, and, for a wonder, Doc seemed to be carrying on an animated and rational conversation with Sevensee and Maud, maybe comparing notes on the Northern Venusian Shallows, and Beau had got on to Panther Rag, and Bruce and Lili were leaning on the piano, smiling very appreciatively, but talking to each other a mile a minute.
@@ -1351,15 +1291,13 @@ Maybe he had something there, though my banners were kind of Ash Wednesday, a ch
 ===Chinese===
 > 少女、宁芙与母亲，是这座岛屿永恒的王家三一体；而女神在这三种面目中受人崇拜——新月、满月与残月——她便是至高的主宰。（译注：罗伯特·格雷夫斯《白色女神》。）
 
----
-
 ===Original===
 Kaby pushed back at Sid some seconds of bread and olives, and, when he raised his bushy eyebrows, gave him a curt nod that meant she knew what she was doing. She stood up and sort of took a position. All the talk quieted down fast, even Bruce’s and Lili’s. Kaby’s face and voice weren’t strained now, but they weren’t relaxed either.
 
 “Woe to Spider! Woe to Cretan! Heavy is the news I bring you. Bear it bravely, like strong women. When we got the gun unlimbered, I heard seaweed fry and crackle. We three leaped behind the rock wall, saw our gun grow white as sunlight in a heat-ray of the Serpents! Natch, we feared we were outnumbered and I called upon my Caller.”
 
 ===Chinese===
-卡比把面包和橄榄朝西德推回去了几秒钟，等他扬起浓眉，便朝他利落地一点头，意思是她知道自己在于什么。她站起身，摆出了一种登台的架势。所有谈话声飞快静了下来，连布鲁斯和莉莉的也一样。卡比的脸和嗓音此刻都不紧绷了，可也谈不上松弛。
+卡比把西德添给她的第二份面包和橄榄推了回去，等他扬起浓眉，便朝他利落地一点头，意思是她知道自己在干什么。她站起身，摆出了一种登台的架势。所有谈话声飞快静了下来，连布鲁斯和莉莉的也一样。卡比的脸和嗓音此刻都不紧绷了，可也谈不上松弛。
 
 「蜘蛛遭殃！克里特遭殃！我带来的消息沉甸甸。要像刚强的女子那样，勇敢地担着。我们刚把炮架开，我就听见海草炸得噼啪响。我们三个跃到石墙后，眼看着我们的炮在蛇方的热射线里白得像太阳！自然，我们怕对方人多，我便向我的呼叫器呼告。」
 
@@ -1390,8 +1328,6 @@ There was an indignant murmur at this, for our cutthroat Change War has its code
 「我们望见他们的当口，他们也望见了我们，」卡比滔滔而下，「他们放出一阵索命的齐射。热射线和刀子射线裹着风火的风暴砸在我们四周，月球人为克里特三重女神而战，折了一条触手。于是我们闪进一座沙丘背后，掉头朝水边败退。我们在那儿看见的景象可怕极了：克里特英勇的船队尽数沉没或正在沉没，蓝天被它们的死亡之烟熏得污浊。希腊人又一次把我们打趴了！——靠着那群肮脏的蛇方帮衬。
 
 「在我们的残骸四周，他们的黑船窜来窜去，像一群黑甲虫，以污秽为食，这一天却拿英雄下酒。在那片安静向阳的海滩上，我觉出一阵变更飓风在刮，在我身体深处动着手脚，一阵阵酸痛，都是陌生人的。我一半的记忆翻成了双份，一半的生命线折了又拧，持剑的手上添了三颗新痣。女神，女神，三重女神——」
-
----
 
 ===Original===
 Her voice wavered and Sid reached out a hand, but she straightened her back.
@@ -1426,8 +1362,6 @@ No murmur this time. This reaction was genuine; we’d been hit where we lived a
 这回没有低吼。这一下反应是实打实的；我们被人打到了家门口，我看得出每个人都被吓得跟我一样五内翻腾。也许布鲁斯和莉莉除外——他们还牵着手，柔光焕发。我断定他们是那种被爱情壮了胆的人；爱情可没这功效——对我而言。它只给我添两个要操心的人。
 
 「我看得出来，你们懂我们的心情，」卡比续道。「这玩意儿把我们的裤子都吓掉了。要是由得我们，我们连内闭维持器都干了——扯断一切拴着我们的纽带，豁出去与世隔绝碰运气。可那位小老维持器已经烧成一汪滚烫通红的浆水，咕嘟咕嘟顶着有手球大的泡。我们死死坐定，看着虚空合拢。我一遍又一遍向我的呼叫器呼告。」
-
----
 
 ===Original===
 I squeezed my eyes shut, but that made it easier to see the three of them with the Void shutting down on them. (Was ours still behaving? Yes, Bibi Miriam.) Poetry or no poetry, it got me.
@@ -1479,8 +1413,6 @@ She nodded, looking blank and almost a little shy as poetic possession faded fro
 ===Chinese===
 > 大约经过 0.1 毫秒（一秒的万分之一）后，火球半径约为 45 英尺，温度在 300,000 摄氏度上下。此刻，在 100,000 码（5.7 英里）外观测，其亮度约为地表所见太阳的 100 倍……爆炸后不到一秒，火球便急速膨胀至 450 英尺的最大半径。（译注：出自 1950 年《原子武器的效应》。）
 
----
-
 ===Original===
 Brother, that was all we needed to make everybody but Kaby and the two E.T.s start yelping at once, me included. It may seem strange that Change People, able to whiz through time and space and roust around outside the cosmos and knowing at least by hearsay of weapons a billion years in the future, like the Mindbomb, should panic at being shut in with a little primitive mid-20th Century gadget. Well, they feel the same as atomic scientists would feel if a Bengal tiger were brought into their laboratory, neither more nor less scared.
 
@@ -1512,8 +1444,6 @@ I’d never talked with anyone from a Place that had been Introverted.
 我的心智抽了一下，因为内闭一个场所，比钻狐狸洞还糟上好几级。按说法，它不光要把门关得死紧，还要落锁——连变更之风都透不进来——把场所从宇宙上整个砍断。
 
 我从没跟哪个内闭过的场所里出来的人说过话。
-
----
 
 ===Original===
 Mark dumped Phryne off his lap and ran after Maud. The Greek Ghostgirl, quite solid now, looked around with sleepy fear and fumbled her apple-green chiton together at the throat. She wrenched my attention away from everyone else for a moment, and I couldn’t help wondering whether the person or Zombie back in the cosmos, from whose lifeline the Ghost has been taken, doesn’t at least have strange dreams or thoughts when something like this happens.
@@ -1556,8 +1486,6 @@ Then my fat friend from Lynn Regis looked real distraught at the Void and bluste
 
 ===Chinese===
 随后，我这位来自雷吉斯林恩（即金斯林）的胖朋友望着虚空，一脸真正的心乱如麻，冲着不特定的谁大放厥词：「皇天啊，你们以为我会背叛主上、开蜘蛛方的小差，像只跑乏了的狐狸钻进洞去，还把洞口拖塌在身后吗？这等怯懦，瘟死它！是谁出的这主意？内闭可不是走投无路才使的招。没有命令、监督和钦准，它就意味着完蛋。想想看，要是卡比呼救之前我就内闭了，嘿？」
-
----
 
 ===Original===
 His warrior maid nodded with harsh approval and he noticed it and shook his free hand at her and scolded her, “Not that I say yea to your mad plan for that Devil’s casket, you half-clad lackwit. And yet to jettison. … Oh, ye gods, ye gods—” he wiped his hand across his face—“grant me a minute in which I may think!”
@@ -1603,8 +1531,6 @@ He stabbed a finger at Kaby. She nodded.
 
 「第二个问题。屋里有锁匠吗？」
 
----
-
 ===Original===
 For all Bruce’s easiness, he was watching us like a golden eagle and he caught Beau’s and Maud’s affirmatives before they had a chance to explain or hedge them and said, “That’s very good. Under certain circumstances, you two’d be the ones to go to work on the chest. But before we consider that, there’s Question Three: Is anyone here an atomics technician?”
 
@@ -1613,7 +1539,7 @@ That one took a little conversation to straighten out, Illy having to explain th
 ===Chinese===
 别看布鲁斯一派松弛，他拿眼睛扫我们扫得像只金雕，博和莫德的应声还没来得及解释或找补，就被他捉住了，他说：「很好。在某些情况下，动手开箱的就该是你们二位。可在考虑这个之前，还有第三个问题：在座有谁是原子技师吗？」
 
-这个问题费了点口舌才理清：伊尔利不得不解释，没错，早期月球人是有原子能的——他们不就是拿它把星球上的生命炸了个精光、炸出那许多狰狞的环形山吗？——可是不，他不算技师，他是个「事物师」（thinger）（起先我还当是他的吱吱匣漏了风）；什么是事物师？——呃，事物师就是用一种实在没法描述的方式操持事物的人；可是不，你没法「事物」原子能；这想法荒唐透顶，所以他当不成原子事物师；这字眼比自相矛盾还糟，真是的！——与此同时，七观凭着比月球人晚了两千个千年的优势哼了几声，大意是：他们那个文化压根不正经用什么能，就是扭着时空搬半人羊什么的，「实在不成，就想着挪。可在虚空里想不动，倒霉催的。得有——俺也说不清啥。反正没有。」
+这个问题费了点口舌才理清：伊尔利不得不解释，没错，早期月球人是有原子能的——他们不就是拿它把星球上的生命炸了个精光、炸出那许多狰狞的环形山吗？——可是不，他不算技师，他是个「事物师」（thinger）（起先我还当是他的吱吱匣漏了风）；什么是事物师？——呃，事物师就是用一种实在没法描述的方式操持事物的人；可是不，你没法「事物」原子能；这想法荒唐透顶，所以他当不成原子事物师；这字眼比自相矛盾还糟，真是的！——与此同时，七观凭着比月球人晚了两千个千年（译注：原文作 two-thousand-millennia，字面为两百万年，疑为作者笔误，据第 4 章双方实相隔二十亿年）的优势哼了几声，大意是：他们那个文化压根不正经用什么能，就是扭着时空搬半人羊什么的，「实在不成，就想着挪。可在虚空里想不动，倒霉催的。得有——俺也说不清啥。反正没有。」
 
 ===Original===
 “So we don’t have an A-tech,” Bruce summed up, “which makes it worse than useless, downright dangerous, to tamper with the chest. We wouldn’t know what to do if we did get inside safely. One more question.” He directed it toward Sid. “How long before we can jettison anything?”
@@ -1638,8 +1564,6 @@ His smile blinked out like a light and he took a couple of steps up and down the
 他的笑像灯一样啪地灭了，他在吧台上来回踱了两趟，像在丈量自己名下的地盘。两三只鸡尾酒杯飞出去摔得脆响，他却似乎没觉察，我们也几乎没觉察。他挨个盯视我们每一个人的那副样子，瘆得慌。我们不得不仰起头。他那张脸的背后，笔直的金发在脸侧撩动，再往后，就只有虚空。
 
 「好，那么，」他忽而又重复一遍。「我们是十二个蜘蛛方的人，加两位幽灵，有的是时间聊上一聊，我们又全在同一条血淋淋的船上，打着同一场血淋淋的仗，所以谈的是什么，人人心里有数。这话题我前一阵提过一回，可那时我为一只手套上了火，闹成了一个大笑话。好啊！可现在，手套摘下来了！」（译注：英语 the gloves are off，习语「动真格了」，此处与布鲁斯那对手套正相映成趣。）
-
----
 
 ===Original===
 Bruce ripped them out of his belt where they’d been tucked and slammed them down on the bar, to be kicked off the next time he paced back and forth, and it wasn’t funny.
@@ -1671,8 +1595,6 @@ He threw out his arms against the Void. “And knowing all that, it’s doubly s
 
 「哦，这日子是甜的，没错，可我要问你们——」说到这里，他的眼睛又飞快地把我们挨个扎了一遍——「我问的是，它把我们做成了什么。我说了，我一直在得到一幅全新的图景：我的生活曾经是什么样；倘若有过连我们魔鬼都做不出的那种改动，它本可以是什么样；以及它现在是什么样。我一直看着我们大家方才对种种事件的反应——对圣彼得堡的消息，对这位克里特军官讲得那样美的故事——只是她要讲的并不美——尤其对那口血淋淋的炸弹箱。而我只想问你们每一个人：你被做成什么样了？」
 
----
-
 ===Original===
 He stopped his pacing and stuck his thumbs in his belt and seemed to be listening to the wheels turning in at least eleven other heads—only I stopped mine pretty quick, with Dave and Father and the Rape of Chicago coming up out of the dark on the turn and Mother and the Indiana Dunes and Jazz Limited just behind them, followed by the unthinkable thing the Spider doctor had flicked into existence when I flopped as a nurse, because I can’t stand that to be done to my mind by anybody but myself.
 
@@ -1682,8 +1604,6 @@ I stopped them by using the old infallible Entertainers’ gimmick, a fast surve
 他停下踱步，两个拇指别进腰带，像在侧耳听至少另外十一颗脑袋里齿轮的转动——只是我那颗很快就刹了闸，因为戴夫、父亲，还有芝加哥浩劫，正从黑暗里随转盘转上来，母亲、印第安纳沙丘和「爵士特快」紧随其后，最后压轴的，是那位蜘蛛医生在我护士生涯砸锅时啪嗒一声变出来的那件不可想象之物——因为我没法容忍任何人这样摆弄我的脑子，除了我自己。
 
 我用招待员那套百试百灵的老把戏刹住了它们：飞快检阅一遍天底下最有意思的话题——别人的麻烦。
-
----
 
 ===Original===
 Offhand, Beau looked as if he had most troubles, shamed by his boss and his girl given her heart to a Soldier; he was hugging them to himself very quiet.
@@ -1721,8 +1641,6 @@ But beyond all that, and like the rest of us, I could tell from the way Sid was 
 ===Chinese===
 > 给我一个立足之点，我便能撬动整个世界。（译注：阿基米德语。）
 
----
-
 ===Original===
 Bruce’s voice had a faraway touch and he was looking up left at the Void as he said, “Have you ever really wondered why the two sides of this war are called the Snakes and the Spiders? Snakes may be clear enough—you always call the enemy something dirty. But Spiders—our name for ourselves? Bear with me, Ilhilihis; I know that no being is created dirty or malignant by Nature, but this is a matter of anthropoid feelings and folkways. Yes, Mark, I know that some of your legions have nicknames like the Drunken Lions and the Snails, and that’s about as insulting as calling the British Expeditionary Force the Old Contemptibles.
 
@@ -1755,8 +1673,6 @@ Spiders and Snakes. *Spinne und Schlange*, as Erich called them. S. & S. But S.S
 
 蜘蛛和蛇。用埃里希的话说，*Spinne und Schlange*（蜘蛛与蛇）。S.&S.。可 S.S. 代表的是纳粹的党卫军（Schutzstaffel），那些黑衫队——万一那帮残忍疯癫的德国佬里有哪些发现了时间旅行，而且——我一个急刹把自己拽住，问自己：格蕾塔，你还能疯到什么份上？
 
----
-
 ===Original===
 From where he was on the floor, the front of the bar his sounding board, Doc shrieked up at Bruce like one of the damned from the pit, “Don’t speak against the Spiders! Don’t blaspheme! They can hear the Unborn whisper. Others whip only the skin, but they whip the naked brain and heart,” and Erich called out, “That’s enough, Bruce!”
 
@@ -1780,8 +1696,6 @@ The cut on his cheek had opened again and was oozing a little, but he didn’t p
 他脸颊上的刀口又裂开了，渗着一点血，可他毫不在意，我们也没在意，只听他嘴唇讥诮地抿薄了，说：「可我忘了，这是场宇宙战争，蜘蛛们正在亿万颗行星、数以万亿计的宜居气体云上、贯穿千百万个纪元地指挥作战，而我们不过是一个小小世界——一个小小的太阳系，七观——我们实在不能指望咱们那些高深莫测的老爷，在他们千头万绪的操劳和遍地开花的职责之余，对咱们心爱的书册和世纪、咱们中意的先知和时代，表现出格外的体恤或温柔，也不好指望他们过分操心去保全任何一件咱们碰巧珍视的小玩意儿。
 
 「也许有些多愁善感之辈，宁可永远死去，也不愿活在一个没有《大全》（*Summa*）、没有场方程、没有《过程与实在》（*Process and Reality*）、没有《哈姆雷特》（*Hamlet*）、没有《马太福音》、没有济慈、没有《奥德赛》（*Odyssey*）的世界里，可咱们的老爷是务实的生灵，他们侍奉的，是那些不管天塌地陷也要活下去的硬汉的需求。」
-
----
 
 ===Original===
 Erich’s “Bruce, I’m telling you that’s enough,” was lost in the quickening flow of the New Boy’s words. “I won’t spend much time on the minor signs of our major crack-up—the canceling of leaves, the sharper shortages, the loss of the Express Room, the use of Recuperation Stations for ops and all the other frantic patchwork—last operation but one, we were saddled with three Soldiers from outside the Galaxy and, no fault of theirs, they were no earthly use. Such little things might happen at a bad spot in any war and are perhaps only local. But there’s a big thing.”
@@ -1815,8 +1729,6 @@ I didn’t get to ask her me, too, what? Crush on Bruce? Nuts!—because just th
 
 「照这么下去，宇宙难道不会塌缩成它自己的一副轮廓，然后归于乌有？现实被剜出越来越多的二重身，还能消瘦到几分？每次行动还有一桩——它把僵尸们再唤醒一点，待它的变更之风平息，它留给他们的，是更多一分的惶惑、噩梦和憔悴。去过被反复翻整的时间区行动的人，都懂我的意思——他们拿眼角瞟你的那一眼，仿佛在说：『又是你？看在基督份上，走开吧。我们是死人。我们是不想醒来的那些，不想当魔鬼，也恨当幽灵。别再折磨我们了。』」
 
----
-
 ===Original===
 I looked around at the Ghostgirls; I couldn’t help it. They’d somehow got together on the control divan, facing us, their backs to the Maintainers. The Countess had dragged along the bottle of wine Erich had fetched her earlier and they were passing it back and forth. The Countess had a big rose splotch across the ruffled white lace of her blouse.
 
@@ -1845,8 +1757,6 @@ But I didn’t turn back to Bruce right away. Phryne’s chiton had slipped off 
 
 「蜘蛛们还告诉我们：虽然战争的硝烟让『现在』难以精确定位，但随着蛇方无条件投降、宇宙和平确立，它会回来，会像从前一样庄严地滚向未来，以它的过境催动连续体。你们真信吗？还是跟我一样相信：我们把未来连同过去都挥霍尽了，糟蹋在早到的体验里；真正的现在已经被涂毁、被永远偷走了——那真正成长的宝贵现在，一切生命所卧的赤子时刻，那像新生婴儿一样的时刻，是希望唯一的家？」
 
----
-
 ===Original===
 He let that start to sink in, then took a couple of quick steps and went on, his voice rising over Erich’s “Bruce, for the last time—” and seeming to pick up a note of hope from the very word he had used, “But although things look terrifyingly black, there remains a chance—the slimmest chance, but still a chance—of saving the cosmos from Change Death and restoring reality’s richness and giving the Ghosts good sleep and perhaps even regaining the real now. We have the means right at hand. What if the power of time traveling were used not for war and destruction, but for healing, for the mutual enrichment of the ages, for quiet communication and growth, in brief, to bring a peace message—”
 
@@ -1867,7 +1777,7 @@ He had got my attention, but I had much rather have him black my eye.
 ===Chinese===
 过了一会儿，莫德正不出声地给我看她肘弯上方那一圈白痕——我掐的——伊尔利正把一小把触手从我另一只手里轻轻抽出去，带着责备吱吱道：「格蕾塔姑娘，可别再这么干了。」
 
-埃里希站在箱顶上，我注意到他的靴子小心地跨开在那圈骷髅两侧——再说我本来也该如何道，跳上去可没法按对顺序踩它们——他直指着布鲁斯说：「——而这就意味着叛变，我年轻的朋友。*Um Gottes willen*（看在上帝份上），布鲁斯，听我的，趁你还没说出更糟的话，先下来。我比你老，布鲁斯。马克也比你老。信你的*Kameraden*（战友们）。拿他们的见识当你的指南。」
+埃里希站在箱顶上，我注意到他的靴子小心地跨开在那圈骷髅两侧——再说我本来也该知道，跳上去可没法按对顺序踩它们——他直指着布鲁斯说：「——而这就意味着叛变，我年轻的朋友。*Um Gottes willen*（看在上帝份上），布鲁斯，听我的，趁你还没说出更糟的话，先下来。我比你老，布鲁斯。马克也比你老。信你的*Kameraden*（战友们）。拿他们的见识当你的指南。」
 
 他赢得了我的注意，可我宁可他把我眼眶打青。
 
@@ -1884,8 +1794,6 @@ He had got my attention, but I had much rather have him black my eye.
 「我是英国人，来自一个总体战还算是亵渎、思想的花朵和蓓蕾还没被敲掉或冻伤的时代。我是诗人，而诗人比谁都智慧，因为他们是唯一有胆量同时思考和感受的人。对不对，西德？我对你们大家谈和平讯息的时候，我要你们具体地想：用各场所跨过时间的大山，送去真正需要的援手；不送去不该得的帮助，不送去早熟或带污染的知识；有时候干脆什么都不送，只带着无限的温柔和挂念去确认一下——一切都安好，宇宙的诸般荣光，正按它们本来的意图铺展——」
 
 「不错，你是诗人，布鲁斯，」埃里希插进来。「你能对着长笛如泣如诉，吹得我们滴眼泪。你能放开大管风琴的全部音栓，震得我们发抖，仿佛听见了耶和华的脚步。过去这二十分钟，你一直在给我们朗诵非常*charmante*（动听）的诗。可你是干什么的？一个招待员？还是一名士兵？」
-
----
 
 ===Original===
 Right then—I don’t know what it was, maybe Sid clearing his throat—I could sense our feelings beginning to turn against Bruce. I got the strangest feeling of reality clamping down and bright colors going dull and dreams vanishing. Yet it was only then I also realized how much Bruce had moved us, maybe some of us to the verge of mutiny, even. I was mad at Erich for what he was doing, but I couldn’t help admiring his cockiness.
@@ -1919,8 +1827,6 @@ I was still under the spell of Bruce’s words and the more-than-words behind th
 
 「你到底把女人当成什么？」布鲁斯怒不可遏。「当成你闲暇时搓两把的消遣？」
 
----
-
 ===Original===
 Erich kept on humming “Two Hearts in Waltz Time”—and jigging around to it, damn him—but he slipped in a nod to Bruce and a “Precisely.” So I knew where I stood, but it was no news to me.
 
@@ -1943,7 +1849,7 @@ That stopped Erich’s jig and got enough of a gasp from some of us to make it s
 “Babble on,” Bruce said, giving him a loose downward wave of his hand without looking. “I made you people a proposal.” He paused. “How do you stand, Sidney Lessingham?”
 
 ===Chinese===
-「布鲁斯！我们让你把这场蠢剧演得太过了。你似乎以为，因为场子里百无禁忌——决斗、酗酒，*und so weiter*（等等等等）——你就可以想说什么说什么，宿醉一过全都烟消云散。没那么便宜。诚然，在咱们这样一群怪物兼自由不羁之徒里，干的又是密探的营生，自然没有地球军队里那种明面上的军纪。
+「布鲁斯！我们让你把这场蠢剧演得太过了。你似乎以为，因为场所里百无禁忌——决斗、酗酒，*und so weiter*（等等等等）——你就可以想说什么说什么，宿醉一过全都烟消云散。没那么便宜。诚然，在咱们这样一群怪物兼自由不羁之徒里，干的又是密探的营生，自然没有地球军队里那种明面上的军纪。
 
 「可我告诉你，布鲁斯，让我把它碾进你脑子里——西德、卡比和马克会为我作证，作为同级军官——蜘蛛的指挥链照样伸进、穿过这个场所，就跟*der Führer*（元首）的号令统治着芝加哥一样确凿。而且无需我向你强调，布鲁斯，蜘蛛们的刑罚，会叫我在贝尔森和布痕瓦尔德的同胞——嗯，也黯然失色几分。所以，趁我们还有一丝理由把你的话解读成毫无品位的插科打诨——」
 
@@ -2011,8 +1917,6 @@ And Doc didn’t collapse then, though I could see he was hanging onto the bar t
 
 大夫这一次没有瘫倒，虽然我看得出他另一只手死死抠着吧台，而场所，里里外外，静得超出了我认知的极限，布鲁斯的目光终于移回西德。
 
----
-
 ===Original===
 But the eyes stopped short of Sid and I heard Bruce say, “Miss Forzane?” and I thought, “That’s funny,” and I started to look around at the Countess, and felt all the eyes and I realized, “Hey, that’s me! But this can’t happen to me. To the others, yes, but not to me. I just work here. Not to Greta, no, no, no!”
 
@@ -2039,8 +1943,6 @@ The Ghostgirls were gone. The Major Maintainer hadn’t merely been switched to 
 > 「你们当然也查过 D——的文件，翻过藏书室的书？」
 > 「当然；每个包裹我们都拆了；不仅每本书都打开，而且每一卷的每一页都翻过。……」（译注：爱伦·坡《失窃的信》。）
 
----
-
 ===Original===
 Three hours later, Sid and I plumped down on the couch nearest the kitchen, though too tired to want to eat for a while yet. A tighter search than I could ever have cooked up had shown that the Maintainer was not in the Place.
 
@@ -2063,15 +1965,13 @@ Anyway, I said to myself, “Greta, if this is Introversion, I want no part of i
 
 它不靠电线、无线电或任何那类复杂玩意儿工作。它就是挂进本地的时空里。
 
-听人讲过，它内部的工作部分由坚韧无比、坚硬无比的巨型分子构成，每一个本身 practically 就是一座马甲口袋里的宇宙。外面看，它像一台手提收音机，多几个旋钮，带些指示灯、开关、耳机插孔，还有一堆别的感觉性小零碎。
+听人讲过，它内部的工作部分由坚韧无比、坚硬无比的巨型分子构成，每一个本身几乎就是一座马甲口袋里的宇宙。外面看，它像一台手提收音机，多几个旋钮，带些指示灯、开关、耳机插孔，还有一堆别的感觉性小零碎。
 
 可维持器没了，虚空却还没合围上来。到这会儿，我已经累瘫了，合不上合不上都懒得计较。
 
 有一件事板上钉钉：维持器是在被偷走之前就被拨到了内闭档，要么就是它的消失自动造成了内闭，随你挑哪样，因为我们确确实实被内闭了——现实攥住我的念头，像顶顶讨厌的严师铁腕，我不用试也知道，酒泡不软它；一丝变更之风都没有，闷得人窒息；虚空的灰又那么深地钻进我脑袋里，以至于我想我隐约摸到了科学小子们给我讲解时的意思：场所是物质与心灵的一种交织——有位管它叫「巨型单子」（Giant Monad）的。
 
 总之，我对自己说：「格蕾塔，如果这就是内闭，我可不领教。被从宇宙上砍断漂走，还心知肚明，这滋味不好受。论孤独，太平洋正中的一条救生艇、星系之间的一艘星舰，都还排不上号。」
-
----
 
 ===Original===
 I asked myself why the Spiders had ever equipped Maintainers with Introversion switches anyway, when we couldn’t drill with them and weren’t supposed to use them except in an emergency so tight that it was either Introvert or surrender to the Snakes, and for the first time the obvious explanation came to me:
@@ -2114,8 +2014,6 @@ I edged a little closer to Sid and sort of squunched under his shoulder and rubb
 「哎呀，我为什么要送洗？」他茫然地问，我想他不是逗我。时间旅行者最后才弄明白的事，就是自己身上有没有味儿。随后他的脸阴下来，样子像是想缩到我肩膀底下来了。「不过说真的，小甜心，你这片林子，比舍伍德森林还多出好几棵树呢。」
 
 「可不是嘛。」我附和着，心里琢磨他那个眼神。他现在不该对我的姑娘气感兴趣。我知道自己一副狼狈相，可搜查当中他一直跟我贴得挺近，这种事说不准。随后我想起来，布鲁斯挨个问立场时，他是另一个没表态的人，这多半硌了他的男性自尊。我倒不——我还感激维持器把我从那一关里捞了出来呢，不管它把我们全体拖进了什么别的境地。那已经是上辈子的事了。
-
----
 
 ===Original===
 We’d all jumped to the conclusion that the two Ghostgirls had run away with the Maintainer, I don’t know where or why, but it looked so much that way. Maud had started yipping about how she’d never trusted Ghosts and always known that some day they’d start doing things on their own, and Kaby had got it firmly fixed in her head, right between the horns, that Phryne, being a Greek, was the ringleader and was going to wreak havoc on us all.
@@ -2167,8 +2065,6 @@ We figured that Phryne and the Countess had faded at the same time as the other 
 
 「然也，且待须臾。」我用同款古腔接了他一句。
 
----
-
 ===Original===
 Somebody must have got a door and walked out with the thing. It certainly wasn’t in the Place. The hunt had been a lulu. Something the size of a portable typewriter is not easy to hide and we had been inside everything from Beau’s piano to the renewer link of the Refresher.
 
@@ -2200,8 +2096,6 @@ Except for some trick hiding places, that left the Void, and things don’t vani
 其余全查完之后，马克坚持要攻坚地板。博和西德都试着向他解释：这场所是单面的，地板底下什么都没有，绝对什么都没有；只要你往下钻进四分之一英寸，它就变得比罩在外面的钻石硬得多——那正是虚空的固态等价物。可马克是个死脑筋（跟所有罗马人一样，西德私下跟我说的），折断了四根加强钻石钻头才罢休。
 
 除掉几处机关藏点，剩下的就只有虚空了，而朝虚空扔东西它们不会消失——只会半熔半冻地钉在那儿，除非你捞得回来。盥洗区背后、约莫齐眼的高度，嵌着三颗金星椰子，是一位赫梯大力士在一场大型混战里扔的。我尽量不看它们，因为它们太像巫婆头，看得我发毛。场所紧贴虚空的那些部分有着古怪的空间属性，手术区有件装置就利用了它，利用的方式让我起更大的鸡皮疙瘩，不过这跑题了。
-
----
 
 ===Original===
 During the hunt, Kaby and Erich had used their Callers as direction finders to point out the Maintainer, just as they’re used in the cosmos to locate the Door—and sometimes in the Big Places, people tell me. But the Callers only went wild—like a compass needle whirling around without stopping—and nobody knew what that meant.
@@ -2263,8 +2157,6 @@ I grabbed a handful and snuggled back against him.
 > 使官能窒毙于玄想，而万物
 > 皆成子虚。（译注：莎士比亚《麦克白》。）
 
----
-
 ===Original===
 My big bad waif from King’s Lynn had set the tray on his knees and started to wolf the food down. The others were finishing up. Erich, Mark and Kaby were having a quietly furious argument I couldn’t overhear at the end of the bar nearest the bronze chest, and Illy was draped over the piano like a real octopus, listening in.
 
@@ -2274,8 +2166,6 @@ Beau and Sevensee were pacing up and down near the control divan and throwing ea
 我那位来自金斯林的大号流浪坏小子已经把托盘搁上膝盖，开始狼吞虎咽。其他人也在收尾。埃里希、马克和卡比在离青铜箱顶近的那头吧台边进行一场安静而狂怒的争论，我听不真切，伊尔利则像只正经章鱼似的趴在钢琴上旁听。
 
 博和七观在控制躺椅附近来回踱步，时不时朝对方抛一个词。再过去，布鲁斯和莉莉坐在我们对面的躺椅上，正就什么事谈得恳切。莫德在吧台另一头坐下，织起了毛线——这属于我们为打发派对之间漫长空白而在场所里养成的习惯，同类还有下棋、静饮，或者学用吱吱匣说话。大夫在艺术品廊里东摸西摸，拿起这件放下那件，好歹还站稳着没倒。
-
----
 
 ===Original===
 Lili and Bruce stood up, still gabbing intensely at each other, and Illy began to pick out with one tentacle a little tune in the high keys that didn’t sound like anything on God’s earth. “Where do they get all the energy?” I wondered.
@@ -2310,8 +2200,6 @@ I could understand the others bouncing around a bit. It was a wonder they didn�
 我认定，自己的感觉就像被人丢进一池水泥，按在水底直到它凝固。
 
 别人多少蹦跶两下，我能理解。他们没一头撞上虚空已是奇迹。莫德似乎挺得最稳；没准她在星际间漫长守望的日子里预过习；再者她比我们所有人都老，连西德也不例外——虽说那个「老」得记成*小写*的。
-
----
 
 ===Original===
 The restless work of the search for the Maintainer had masked the feeling, but now it was beginning to come full force. Before the search, Bruce’s speech and Erich’s interruptions had done a passable masking job too. I tried to remember when I’d first got the feeling and decided it was after Erich had jumped on the bomb, about the time he mentioned poetry. Though I couldn’t be sure. Maybe the Maintainer had been Introverted even earlier, when I’d turned to look at the Ghostgirls. I wouldn’t have known. Nuts!
@@ -2357,11 +2245,9 @@ Good group thinking probably, to sink differences in the emergency, but that did
 ===Chinese===
 搜查期间，关于它的失踪、或至少它的被内闭，飞过一些相当离奇的猜测：一桩等同于巫术的蛇方科学绝技；蜘蛛最高统帅自上而下对各场所实施的「闭关自守」，没准是对特快室失守的应激，仓促得连警报都来不及发；再有就是晚期宇宙人（Late Cosmicians）之手——那伙神秘的假想存在，据信已成功地把变更战争向未来的延伸挡在了七观纪元之后很远——除非晚期宇宙人正是打变更战争的那一方。
 
-这些猜测绕得远远的，唯独自一点：把我们中的任何一个列为嫌疑人——不管他是蛇方奸细、蜘蛛政治警察，还是——布鲁斯之后，谁知道呢——变更世界某个秘密公安委员会或蜘蛛革命地下的特工，又或者纯粹单干。同样，自打维持器被摸走，对埃里希和布鲁斯两派的分裂，也没有人吱过半个字。
+这些猜测绕得远远的，唯独避开一点：把我们中的任何一个列为嫌疑人——不管他是蛇方奸细、蜘蛛政治警察，还是——布鲁斯之后，谁知道呢——变更世界某个秘密公安委员会或蜘蛛革命地下的特工，又或者纯粹单干。同样，自打维持器被摸走，对埃里希和布鲁斯两派的分裂，也没有人吱过半个字。
 
 兴许是好的集体思维：危难当头，化异见于一炉——可这条管不着我自己怎么想。
-
----
 
 ===Original===
 Who wanted to escape so bad they’d Introvert the Place, cutting off all possible contact and communication either way with the cosmos and running the very big risk of not getting back to the cosmos at all?
@@ -2408,8 +2294,6 @@ Bruce’s motives seemed so obvious, especially the mortal (or was it immortal?)
 倘若罪犯是我，那我就是疯子，而这恰恰是全案最好的解释。吼——！
 
 布鲁斯的动机显眼得很，尤其是他煽动叛变给自己招来的那种致命——或者说，夺他永生——的危险，以至于他那么久暴露在吧台的众目睽睽之下，简直可惜了。可以肯定，维持器若是在他跳上吧台之前就被内闭，那盏闪烁的蓝灯我们谁都该瞧见了。就此而言，我回头看幽灵少女那会儿也该瞧见——倘若它像西德说的那样工作的话，何况他说自己也从没见过它动真格，只在手册里读到过——噢，皇天！
-
----
 
 ===Original===
 But Bruce didn’t need opportunity, as I’m sure all the males in the Place would have told me right off, because he had Lili to pull the job for him and she had as much opportunity as any of the rest of us. Myself, I have large reservations to this woman-putty-in-the-hands-of-the-man-she-loves-madly theory, but I had to admit there was something to be said for it in this case, and it had seemed quite natural to me when the rest of us had decided, by unspoken agreement, that neither Lili’s nor Bruce’s checks counted when we were hunting for the Maintainer.
@@ -2483,8 +2367,6 @@ Not me, though—I don’t work that way. Besides, I didn’t feel up to it—Ne
 > 他们离开战壕，爬向坡顶，
 > 而时间在他们腕上空白而忙碌地走着。（译注：西格夫里德·萨松《序曲：部队》。）
 
----
-
 ===Original===
 “Please don’t, Lili.”
 
@@ -2507,7 +2389,7 @@ She took a deep breath and stuck out her chin and said in a voice that was even 
 
 「我偏要，我亲爱的。」
 
-「小甜心，醒醒！打起战来了？」
+「小甜心，醒醒！打起颤来了？」
 
 我睁开一条眼缝，冲西迪撒了个谎还带着笑，把双手死死扣在一起，看布鲁斯和莉莉在控制躺椅附近进行一场高贵的争吵，心里巴望自己也有场伟大的恋爱，好晕开我的愁苦，给我当一剂过得去的变更之风代用品。
 
@@ -2533,8 +2415,6 @@ There was a rasp of laughter from the bar. The militarists were reacting. Erich 
 
 吧台那边响起一声锉刀似的笑。军国主义者们开始反攻。埃里希跨出来，一脸快活。「这下咱们还得听女人演讲了，」他喊道，「这场所到底算什么？悉尼·莱辛厄姆的『星期六晚邮』缝纫会吗？」
 
----
-
 ===Original===
 Beau and Sevensee, who’d stopped their pacing halfway between the bar and the control divan, turned toward Erich, and Sevensee looked a little burlier, a little more like half a horse, than satyrs in mythology book illustrations. He stamped—medium hard, I’d say—and said, “Ahh, go flya kite.” I’d found out he’d learned English from a Demon who’d been a longshoreman with syndicalist-anarchist sympathies. Erich shut up for a moment and stood there grinning, his hands on his hips.
 
@@ -2558,8 +2438,6 @@ Lili nodded to the satyr and cleared her throat, looking scared. But she didn’
 「我又成了年轻姑娘，十七岁，我猜哪个女人都想回到十七岁，可我脑袋里装的并不是十七岁——我是一个 1929 年在纽约死于布赖特氏病的女人，同时，因为一场大变更把我的生命线吹进了新的矿层，也是一个 1955 年在纳粹占领下的伦敦死于同一种病的女人，而且死得慢得多，因为你们可以想见，那儿的酒紧缺得多。我只好抱着两套记忆活，而变更世界并没有把它们涂掉——据我所知，对哪个魔鬼它都不涂——甚至也没像我希望的那样，把它们推到背景里去。
 
 「每逢哪位变更世界的爷们儿对我说：『嗨，美人儿，给个笑？』或者『这件裙子真阔气，小丫头』，我就一下回到贝尔维尤医院，低头看自己肿胀的身子和那变得像冰凌辐条一样的光；或者回到斯特普尼那间泡透了杜松子味的卧室，菲莉丝在我旁边咳嗽着把自己咳死；顶好也不过是恍惚一刻，变回格拉摩根的一个小姑娘，望着罗马古道，憧憬着铺在前头的锦绣人生。」
-
----
 
 ===Original===
 I looked at Erich, remembering he had a long nasty future back in the cosmos himself, and at any rate he wasn’t smiling, and I thought maybe he’s getting a little humility, knowing someone else has two of those futures, but I doubted it.
@@ -2590,8 +2468,6 @@ I looked at Erich, remembering he had a long nasty future back in the cosmos him
 「再过几分钟，他就要爬出战壕，那边的野灰军装、平头的机枪手已经贴上了瞄具，枪口正缓缓地摇。可她今天不会死。她要死在 1929 年和 1955 年。
 
 「而就在她快要疯掉的时候，吱呀一响，阴影里踮脚走出一个日本人，梳着女人的发式，一张顶白的脸，两道顶黑的眉。他穿玫瑰色长袍，黑腰带上左右别着两把武士刀，右手却握着一支古怪的银色手枪。他朝她微笑，仿佛两人既是兄妹又是恋人，他说：『*Voulez-vous vivre, mademoiselle?*（小姐，您愿意活吗？）』她怔住，他点点头，说：『小姐想活，是，不是？』」
-
----
 
 ===Original===
 Sid’s paw closed quietly around my shaking hands. It always gets me to hear about anyone’s Resurrection, and although mine was crazier, it also had the Krauts in it. I hoped she wouldn’t go through the rest of the formula and she didn’t.
@@ -2629,7 +2505,7 @@ And she went on, “And then the Change Winds died when the Snakes vaporized the
 ===Chinese===
 「莉莲·福斯特就是这样走进了变更世界，连同它钢版蚀刻的噩梦、它致命的节奏和更致命的倦怠。我比以往任何时候都更有生气，可那是尸体从无休止的电击里得到的那种生气，我召集不起半点目的或希望，而布鲁斯·马钱特似乎比任何时候都更遥远。
 
-「然后，不到六个钟头之前，一名黑军装的士兵跨门而入，我心想：『不可能，可真像照片上的他，』接着我好像听见有人叫出「布鲁斯」这个名字，随后他向全世界似的喊出他是布鲁斯·马钱特，于是我知道，复活之外还有复活，一场真正的复活。哦，布鲁斯——」
+「然后，不到六个钟头之前，一名黑军装的士兵跨门而入，我心想：『不可能，可真像照片上的他，』接着我好像听见有人叫出『布鲁斯』这个名字，随后他向全世界似的喊出他是布鲁斯·马钱特，于是我知道，复活之外还有复活，一场真正的复活。哦，布鲁斯——」
 
 她望着他，他正又哭又笑，而青春的美丽尽数涌回她的脸，我心想：「这一定是变更之风，可又不可能是。别哭丧着面对它，格蕾塔——有一种东西，行的神迹比变更更大。」
 
@@ -2646,8 +2522,6 @@ And she went on, “And then the Change Winds died when the Snakes vaporized the
 ===Chinese===
 > 「现在」是扛得动的担子。压弯脊背的，是加上去的过去之错与未来之惧的分量。
 > 我必须学会关上通往明天的前门、通往昨天的后门，安顿在此时此地。
-
----
 
 ===Original===
 Nobody laughed at Erich’s screwball sarcasms and still I thought, “Yes, perish his hysterical little gray head, but he’s half right—Lili’s got the big thing now and she wants to serve it up to the rest of us on a platter, only love doesn’t cook and cut that way.”
@@ -2672,8 +2546,6 @@ She paused. “Surely you understand what I mean? Sidney and Beauregard and Dr. 
 「当魔鬼的可怕之处，在于全部时间都任你游荡，」莉莉面带微笑地说。「你永远关不上通往昨天的后门、通往明天的前门，痛痛快快活在当下。可如今这已经替我们办妥了：门关死了，我们再不必翻过去和未来的旧账。蜘蛛和蛇方永远找不到我们，因为谁听说过一处彻底失踪的场所还能获救？而知情人士告诉我，对外面的人来说，内闭就是终结。所以我们既躲开了蜘蛛和蛇方，也再不必当奴隶或当敌人，我们还有一处场所来过我们的新生活——这场所，从一开始就是为我们备下的。」
 
 她顿了顿。「你们一定明白我的意思吧？是悉尼、博雷加德和佩什科夫大夫（Dr. Pyeshkov）讲给我听的。场所是一座收支平衡的水族箱，跟宇宙一模一样。谁也说不清它已在大时光里使用了多少纪元，没运进一星半点新物质——只有奢侈品和人——也没倾出一星半点废料。谁也说不清它还能再供养生命多少纪元。我从未听说哪台副维持器磨损过。我们拥有任何人敢于指望的全部未来、全部安稳。我们有一处场所，可以同住。」
-
----
 
 ===Original===
 You know, she was dead right and I realized that all the time I’d had the conviction in the back of my mind that we were going to suffocate or something if we didn’t get a Door open pretty quick. I should have known differently, if anybody should, because I’d once been in the Place without a Door for as long as a hundred sleeps during a foxhole stretch of the Change War and we’d had to start cycling our food and it had been okay.
@@ -2719,8 +2591,6 @@ She looked swiftly at Bruce and then at Sid and she quoted, “ ‘Come, my frie
 
 她飞快地看了看布鲁斯，又看了看西德，引诵道：「『来吧，朋友们，去寻一个更新的世界，为时未晚。』」（译注：丁尼生《尤利西斯》。）
 
----
-
 ===Original===
 I squeezed Sid’s hand and I started to say something to him, but he didn’t know I was there; he was listening to Lili quote Tennyson with his eyes entranced and his mouth open, as if he were imagining new things to put into it—oh, Siddy!
 
@@ -2757,8 +2627,6 @@ I was jealous of her for a second, but it was a double miracle for her, consider
 
 我嫉妒了她一秒钟，可考虑到她的年纪，这是双重奇迹，我嫉妒不起来。而且说老实话，我也有点心慌。即便跟戴夫在一起的时候，生孩子这档子事也让我犯过嘀咕。
 
----
-
 ===Original===
 Yet I stood up with Siddy—I couldn’t stop myself and I guess he couldn’t either—and hand in hand we walked to the control divan. Beau and Sevensee were there and Bruce, of course, and then, so help me, those Soldiers to the death, Kaby and Mark, started over from the bar and I couldn’t see anything in their eyes about the greater glory of Crete and Rome, but something, I think, about each other, and after a moment Illy slowly detached himself from the piano and followed, lightly trailing his tentacles on the floor.
 
@@ -2780,8 +2648,6 @@ We were all crowded around the control divan like a football team huddling. The 
 我们全围拢在控制躺椅边，活像一支橄榄球队围圈喊话。咱们是「和平打包队」，这名称自己跳进我脑子。七观当后卫或中锋，伊尔利打左边锋——好一个接球手！号码也吉利。埃里希独自留在吧台，可现在连他——「哦不，不会吧，」我心想——连他也朝我们走来。随即我看见，他的脸抽动得空前难看。他在半路停下，勉强挤出一个笑，那也是空前难看的一个。「这就是我的小指挥官，」我心想，「毫无团队精神。」
 
 「这么说，如今莉莉和布鲁斯——对，还有*Grossmutterchen*（老外婆）莫德——有他们的小窝了，」他说，他那嗓门再使一点劲就能劈成尖叫。「可我们其余的算什么——专往人家窝里下蛋的牛鹂？」
-
----
 
 ===Original===
 He crooked his neck and flapped his hands and croaked, “Cuc-koo! Cuc-koo!” And I said to myself, “I often thought you were crazy, boy, but now I know.”
@@ -2823,8 +2689,6 @@ That did it.
 
 这一下成了。
 
----
-
 ===Original===
 It didn’t come soon enough or, I think, in the right spirit to please me, but I will say it for Bruce that he didn’t muck it up by tipping or softening his punch. He took one step forward and his shoulders spun and his fist connected sweet and clean.
 
@@ -2863,11 +2727,11 @@ Erich’s chest was heaving, but his voice was cool and collected as he said, �
 
 那玩意儿不碎，想必是压垮埃里希的最后一根稻草。我发誓，我看得见红色顺着他的眼睛朝脑子涌上去。他一转身冲进库房区，朝那口青铜炸弹箱跑去，只差几步。
 
-在我这里，一切都变成了慢镜头，尽管我自己一动没动。几乎每个月人都追着埃里希冲了出去。布鲁斯却没有，西迪冲了一步也折了回来，伊尔利蹲身欲跃，而就在七观毛茸茸的小腿和博那两条绞动的白裤之间，我看见那圈显微镜下的骷髅，看着埃里希的指头按卡比给的顺序按下去：一、三、五、六、二、四、七。我得以整整祷告了七次，求他按错一个。
+在我这里，一切都变成了慢镜头，尽管我自己一动没动。几乎每个男人都追着埃里希冲了出去。布鲁斯却没有，西迪冲了一步也折了回来，伊尔利蹲身欲跃，而就在七观毛茸茸的小腿和博那两条绞动的白裤之间，我看见那圈显微镜下的骷髅，看着埃里希的指头按卡比给的顺序按下去：一、三、五、六、二、四、七。我得以整整祷告了七次，求他按错一个。
 
 他直起身。伊尔利像一只巨大的银蜘蛛落在箱边，触手在箱顶上徒劳地抽打。其余的人惊惶地涌到近前，刹住。
 
-埃里希胸口起伏着，嗓音却冷静自持：「福斯特小姐，你方才提到我们有未来。现在你可以把它说得更具体了。除非我们回到宇宙扔掉这口箱子，或者找到一名蜘蛛方原子技师，或者没法接通总部请教如何拆掉这颗炸弹，否则我们的未来，长度不多不少，三十分钟。」
+埃里希胸口起伏着，嗓音却冷静自持：「福斯特小姐，你方才提到我们有未来。现在你可以把它说得更具体了。除非我们回到宇宙扔掉这口箱子，或者找到一名蜘蛛方原子技师，或者设法接通总部请教如何拆掉这颗炸弹，否则我们的未来，长度不多不少，三十分钟。」
 
 ## XIII The Tiger Is Loose / 老虎出笼
 
@@ -2884,8 +2748,6 @@ Erich’s chest was heaving, but his voice was cool and collected as he said, �
 > 可他来自何方、孕于何腹，
 > 是生自兽类，还是出于泥土，我未尝读到：
 > 但千真万确，他是吃狼奶和虎奶长大的。（译注：斯宾塞《仙后》。）
-
----
 
 ===Original===
 I guess when they really push the button or throw the switch or spring the trap or focus the beam or what have you, you don’t faint or go crazy or anything else convenient. I didn’t. Everything, everybody, every move that was made, every word that was spoken, was painfully real to me, like a hand twisting and squeezing things deep inside me, and I saw every least detail spotlighted and magnified like I had the seven skulls.
@@ -2912,8 +2774,6 @@ Bruce was resting one hand on the head of the control divan and was looking towa
 西德如我所说折了回来，一只手朝副维持器伸去，但没有碰，那张多须的脸上，一副要把死亡与毁灭呼到每一个从金斯林醉醺醺闯去剑桥和伦敦的泼皮头上的神情，我随即明白了缘由：他若早一秒想到副维持器，本可以用重压重力把埃里希钉死在够不着按钮的地方。
 
 布鲁斯一只手搭着控制躺椅的椅头，望向围在箱子边的那群人，我想是望着埃里希，那眼神仿佛埃里希为他做了件相当美妙的事，虽说换了我，被人拉进任何人的自杀惊喜派对，实在乐不起来。布鲁斯看上去实在太悠然出神了，梵天雷劈他——要知道他脑袋里必然钉着同一根钢刺，而我们其余人脑子里钉着它，我是再清楚不过的：再过二十九分钟左右，场所就要变成一只口袋里的太阳。
-
----
 
 ===Original===
 Erich was the first to get down to business, as I’d have laid any odds he would be. He had the jump on us and he wasn’t going to lose it.
@@ -2955,8 +2815,6 @@ Bruce laughed a little—deprecatingly, so help me—and started toward him. “
 
 「在他们使着打补丁战术的时候吗？」埃里希笑着把他自己的话原样掷回去。
 
----
-
 ===Original===
 Kaby spoke up beside me and said, “Benson-Carter was a magician of matter and he was going on the operation disguised as an old woman. We have the cloak and hood with the other garments,” and I wondered how this cold fish of a she-officer could be the same girl who was giving Mark slurpy looks not ten minutes ago.
 
@@ -2983,11 +2841,9 @@ Erich didn’t make a move to mix into either fight, which is my little commanda
 
 可这个宇宙里，除了人，别的东西也会选边站、也会动作快。伊尔利半路落在博身上，触手把他一圈圈勒紧，两人歪歪扭扭滚作一团，像一根喝醉的白银两色理发店旋柱。博两只手各攥住一条触手，与此同时他的脸开始发紫，他们俩各自受的那份罪，看得我直龇牙。
 
-没准七观也往西德的炼狱里掺了一蹄子，因为布鲁斯从半人羊手里挣脱出来，想放倒马克，却被罗马人拧住胳膊，没让他结结实实挨上这一拳。
+没准七观也往西德的炼狱里掺了一蹄子，因为布鲁斯从半人羊手里挣脱出来，想放倒马克，却被罗马人拧住胳膊，没让他结结实实打上这一拳。
 
 埃里希却没有挪一步去掺和任何一场，这才是我的小指挥官的做派。除了对我，抡拳头打人有失他的身份。
-
----
 
 ===Original===
 Then Sid made his choice, but there was no way for me to tell what it was, for, as he reached for the Minor Maintainer, Kaby contemptuously snatched it away from his hands and gave him a knee in the belly that doubled me up in sympathy and sent him sprawling on his knees toward the fighters. On the return, Kaby gave Lili, who’d started to grab too, an effortless backhand smash that set her down on the divan.
@@ -3017,7 +2873,7 @@ Erich, Mark and Illy had got clear and they headed toward us. Maud picked the mo
 
 重力没逮住我，虽说左胳膊已经觉出了分量。我大半个身子在盥洗区，可我也跟着趴平了，一半出于我那股疯癫的恻隐，多半是不想赌卡比会不会把我撂倒。
 
-埃里希、马克和伊尔利脱出了重压区，朝我们奔来。莫德挑了这一刻出手；她若想出手，也没多少时刻好挑。老姑娘这回可真显出了「老」字，可我猜，她那个奇迹的念头，必是在「太阳被劫」的恐惧旁边活了下来，而且分量不轻，因为她迅猛扑出，摆好架势，一只直臂要把卡比推进重压区，另一只手去夺副维持器。
+埃里希、马克和伊尔利脱出了重压区，朝我们奔来。莫德挑了这一刻出手；她若想出手，也没多少时刻好挑。老姑娘这回可真显出了「老」字，可我猜，她那个奇迹的念头，必是在「口袋太阳」的恐惧旁边活了下来，而且分量不轻，因为她迅猛扑出，摆好架势，一只直臂要把卡比推进重压区，另一只手去夺副维持器。
 
 ## XIV “Now Will You Talk?” / 「现在你肯说了吗？」
 
@@ -3026,8 +2882,6 @@ Erich, Mark and Illy had got clear and they headed toward us. Maud picked the mo
 
 ===Chinese===
 > 如同钻石，我们是被自己的粉末割开的。（译注：韦伯斯特《白魔》。）
-
----
 
 ===Original===
 Cretans have eyes under their back hair, or let’s face it, Entertainers aren’t Soldiers. Kaby weaved to one side and flicked a helpful hand and poor old Maud went where she’d been going to send Kaby. It sickened me to see the gravity take hold and yank her down.
@@ -3067,8 +2921,6 @@ Lili looked as if half her face were about to start bleeding, but she didn’t l
 
 「与此同时，你的内里敞开着，任凭治你的人处置。你靠洞里的空气活上一阵。治人的先给你一种让你睡着的空气，不然你约莫五十次心跳之内就会疯。咱们来看看，不给你睡气，十次心跳能把你怎样。现在你肯说了吗？」
 
----
-
 ===Original===
 I hadn’t been listening to her, though, not the real me, or I’d have gone mad without getting the treatment. I once heard Doc say your liver is more mysterious and farther away from you than the stars, because although you live with your liver all your life, you never see it or learn to point to it instinctively, and the thought of someone messing around with that intimate yet unknown part of you is just too awful.
 
@@ -3107,8 +2959,6 @@ So a left-hand glove had disappeared—the last I’d seen of it, Lili had been 
 
 于是一只左手套消失了——我末一眼见它，是莉莉把它放上托盘——而一只右手套出现了。这只能归结为一件事：莉莉把那只左手套变成了一只一模一样的右手套。用寻常里外翻面的法子她办不到，因为衬里对不上。
 
----
-
 ===Original===
 But as I knew only too sickeningly well, there was an extraordinary way to turn things inside out, things like human beings. You merely had to put them on the Invertor in Surgery and flick the switch for full Inversion.
 
@@ -3125,7 +2975,7 @@ What Doc had been trying to say with his “Inversh … bosh …” was “Inver
 
 或者拨到半逆置，把一件东西变成它自己的完美三维镜像——右手套之于左手套，正是如此。科学小子们管这叫「经第四维旋转」；我听说它用在过高度不对称的火星人身上做手术，甚至有人丢了右手，把截下来的右臂变成截下来的左臂，好给他安一只体面无懈可击的右手。
 
-照规矩，手术区里从来只有活物才被逆置，谁也不会想到对一件死物下手，尤其在一个大夫是酒鬼、手术区几百年入眠没开过张的场所。
+照规矩，手术区里从来只有活物才被逆置，谁也不会想到对一件死物下手，尤其在一个大夫是酒鬼、手术区几百次入眠没开过张的场所。
 
 可人刚堕入爱河的时候，就会想出种种美妙的疯点子来讨人欢心。莉莉醉在爱里，把布鲁斯多出来的那只左手套带进手术区，半逆置了一下，得到一只右手套送他。
 
@@ -3144,8 +2994,6 @@ I said to myself, “Greta, this is going to give you a major psychosis, but you
 我看着离我鼻子一英尺的那座抽象雕塑，看着那团聚成堆的、高尔夫球大小的灰球体。我早知道维持器的内部由坚韧无比、坚硬无比的巨型分子构成，可我没意识到它们竟有*那*么大。
 
 我对自己说：「格蕾塔，这一下够你得一场重型精神病了，可这事非你不可，因为他们个个实际上已经活在负时间里，没人会来听你的推理。」
-
----
 
 ===Original===
 I got up as quietly as if I were getting out of a bed I shouldn’t have been in—there are some things Entertainers are good at—and Kaby was just saying “you go mad in about fifty heartbeats.” Everybody on their feet was looking at Lili. Sid seemed to have moved, but I had no time for him except to hope he hadn’t done anything that might attract attention to me.
@@ -3176,8 +3024,6 @@ It must have been working as sweet and steady as ever, all the time it was Inver
 ===Chinese===
 > 黑腿的蜘蛛们，
 > 心是地狱的红。
-
----
 
 ===Original===
 “Jesu!” I turned and Sid’s face was sticking through the screen like a tinted bas-relief hanging on a gray wall and I got the impression he had peered unexpectedly through a slit in an arras into Queen Elizabeth’s bedroom.
@@ -3215,9 +3061,7 @@ At first I couldn’t figure out who he could be talking to, but I swear I never
 
 起初我猜不出他可能在跟谁讲话，可我发誓，我从没听他用过这般宫廷式的谄媚嗓音，那么洪亮，却又盛满敬畏，底下还压着一层——没错——赤裸裸的恐惧。
 
-「大人，您这般光临鄙所，我上上下下涨满了惶恐，」他说。「我说『鄙』，也说我自己：我一直为您尽心梳妆，做梦也不敢想您竟肯屈尊......却也明知您的眼睛确实始终看顾着我......虽然我不过是漂泊在群阳之间的一撮可怜尘土......我自贬自抑。求您示下：小人何以效劳，老爷？我甚至不知该怎样称呼您才最合体统，大人......大王......蜘蛛皇帝！」
-
----
+「大人，您这般光临鄙所，我上上下下涨满了惶恐，」他说。「我说『鄙』，也说我自己：我一直为您尽心梳妆，做梦也不敢想您竟肯屈尊……却也明知您的眼睛确实始终看顾着我……虽然我不过是漂泊在群阳之间的一撮可怜尘土……我自贬自抑。求您示下：小人何以效劳，老爷？我甚至不知该怎样称呼您才最合体统，大人……大王……蜘蛛皇帝！」
 
 ===Original===
 I felt like I was getting very small, but not a bit less visible, worse luck, and even with the Change Winds inside me to give me courage, I thought this was really too much, coming on top of everything else; it was simply unfair.
@@ -3253,17 +3097,15 @@ I walked through the screen with Lili beside me.
 ===Chinese===
 随后，屏风那边传来了就当时情形而言我这辈子听过的最糟的声响：一阵听似无语词、像是从远处传来的嗥叫哀嚎，带着一股叫我发抖的威胁，虽说其中又有一种讨厌的耳熟，我一时对不上号。西德的声音插了进去，又响、又急、又怕。
 
-「您恕罪，大人，我没有想到......确实，那重力......我这就去料理。」他把手和半个脑袋唰地抽回屏风这侧，头也不回地打了个响指，我还没眨完眼，副维持器已经进了他的手心。
+「您恕罪，大人，我没有想到……确实，那重力……我这就去料理。」他把手和半个脑袋唰地抽回屏风这侧，头也不回地打了个响指，我还没眨完眼，副维持器已经进了他的手心。
 
 西德随即整个人没了影，嗥叫也停了，我心想：倘若蜘蛛大人受了不合规格的重力、要这样表达不快，那但愿头目们别来找我搭话。
 
-埃里希抿了抿唇，朝其他士兵一点头，四人齐步穿过屏风，仿佛为这一刻操练了一辈子。我闪过一个妄想：埃里希没准会让我挽他的胳膊，可他大步从我身边走过，仿佛我是......一个招待员。
+埃里希抿了抿唇，朝其他士兵一点头，四人齐步穿过屏风，仿佛为这一刻操练了一辈子。我闪过一个妄想：埃里希没准会让我挽他的胳膊，可他大步从我身边走过，仿佛我是……一个招待员。
 
 我犹豫了一下，可外面在发生什么，我非看不可，哪怕被一口吞了。再说，我还捏着一点念头：这套仪礼再拖长些，连蜘蛛大人也要亲自发现，他对密闭空间里的原子爆炸免疫到什么程度了。
 
 我穿过屏风，莉莉走在我旁边。
-
----
 
 ===Original===
 The Soldiers had stopped a few feet in front of it. I looked around ahead for whatever it was going to turn out to be, prepared to drop a curtsy or whatever else, bar nothing, that seemed expected of me.
@@ -3301,15 +3143,13 @@ I could see there was going to have to be a little explaining.
 
 西德不但让我们信了真蜘蛛驾到，先前还让我们信了库房区边缘的重力比实际重得多。他把那几位士兵骗了个通透，包括我那位翘尾巴的胜利者小指挥官，而那记背身伸手、响指不停顿的时机功夫，我默默收进了档案——实在漂亮。
 
-「博雷加德！」西德喊。「到主维持器那儿去，呼叫总部。但别走门区，皇天在上，绕盥洗区走。在这个区里，一个魔鬼我信不过，跟你同处更不行——在更多东西亮出来、说清楚之前。」
+「博雷加德！」西德喊。「到主维持器那儿去，呼叫总部。但别走门区，皇天在上，绕盥洗区走。在这个区里，你们这些魔鬼我一个也信不过，谁都不许跟我待在同一区——在更多真相亮出来、说清楚之前。」
 
 「西迪，你太了不起了，」我说着朝他走去。「我刚把维持器解出来，一抬眼就看见你那张可亲的老脸——」
 
-「退下，刁钻的小贱人！不许再近我一枚红指甲盖的宽度，你这诡计女王、欺瞒大祭司！」他咆哮。「我最信不过的就是你。你为何藏起维持器，说真的我不知道，可回头你得不把真相吐给我，不然我挖你的杂碎。」
+「退下，刁钻的小贱人！不许再近我一枚红指甲盖的宽度，你这诡计女王、欺瞒大祭司！」他咆哮。「我最信不过的就是你。你为何藏起维持器，说真的我不知道，可回头你得把真相吐给我，不然我挖你的杂碎。」
 
 我看得出来，回头免不了要解释几句。
-
----
 
 ===Original===
 Doc, touched off, I guess, by Sid waving his hand at me, threw back his head and let off one of those shuddery Siberian wolf-howls he does so blamed well. Sid waved toward him sharply and he shut up, beaming toothily, but at least I knew who was responsible for the Spider wail of displeasure that Sid had either called for or more likely got as a gift of the gods and used in his act.
@@ -3354,8 +3194,6 @@ Then Bruce once more shot Erich that look of challenge and he spun and grabbed S
 我没听懂。随后布鲁斯朝埃里希投去一个满不在乎的挑战，又望向莉莉，仿佛在为什么事求她原谅。她的表情我读不出来；她喉咙上的淤伤青着，脸颊肿着。
 
 随后布鲁斯再一次朝埃里希抛去那记挑衅，随即一转身，攥住七观一只手腕，伸出一脚——半马人对近身缠斗大约就是不灵，再说这半人羊就算跟我一样晕头转向也全在情理——把他搡得跌进莫德怀里，两个滚倒在地板上，毛腿和珠灰小裙缠作一堆。布鲁斯直奔炸弹箱。
-
----
 
 ===Original===
 Most of us yelled, “Stop him, Sid, pin him down,” or something like that—I know I did because I was suddenly sure that he’d been asking Lili’s pardon for blowing the two of them up—and all the rest of us too, the love-blinded stinker.
@@ -3413,8 +3251,6 @@ The long silence was too much for me; I guess I must have the shortest span for 
 ===Chinese===
 > 对「无限宇宙束」和「开放式公理系统」熟不熟？——那种认为一切皆可能的观念——我说的可是一切——而且一切都已发生过。*一切*。
 
----
-
 ===Original===
 An hour later, I was nursing a weak highball and a black eye in the sleepy-time darkness on the couch farthest from the piano, half watching the highlighted party going on around it and the bar, while the Place waited for rendezvous with Egypt and the Battle of Alexandria.
 
@@ -3445,11 +3281,9 @@ The funniest thing (ha-ha!) was that I had ended up the least-trusted person. Si
 
 西德没提他自己那件脏衣裳，可他知道我们知道：他这个场所老板当得一败涂地，全靠临了那手空空妙计才扳回一城。
 
-想起西德那手戏法，我有一阵子又琢磨起真蜘蛛来。溜出手术区之前，我对他们必然的长相有过一幅活生生的图景，可现在再也要不回来了。想不起来，这叫我丧气——哦，八成我根本只是想象自己有过一幅图景，就像瘾君子嗑上了「宇宙终极奥秘」那一口。我还想查出蜘蛛的底细？——除了方才混战里那种神经质的念头？——笑活人！
+想起西德那手戏法，我有一阵子又琢磨起真蜘蛛来。溜出手术区之前，我对他们必然的长相有过一幅活生生的图景，可现在再也要不回来了。想不起来，这叫我丧气——哦，八成我根本只是想象自己有过一幅图景，就像瘾君子嗑上了「宇宙终极奥秘」那一口。我还想查出蜘蛛的底细？——除了方才混战里那种神经质的念头？——笑死人！
 
 顶好笑的事（哈哈！）是：到头来我成了最没人信的那个。西德不肯给我时间解释我怎么推出了维持器的下落，而等莉莉开口承认是她藏的，她那副爱答不理的做派，我看未必人人都信——虽说她确实漏了个写实的细节：手套那回她没使半逆置；她只是把它里外翻成一只右手，然后做了一次全逆置，把衬里翻了回去。
-
----
 
 ===Original===
 I tried to get Doc to confirm that he’d reasoned the thing out the same way I had, but he said he had been blacked out the whole time, except during the first part of the hunt, and he didn’t remember having any bright ideas at all. Right now, he was having Maud explain to him twice, in detail, everything that had happened. I decided that it was going to take a little more work before my reputation as a great detective was established.
@@ -3483,8 +3317,6 @@ I was glad to be out of the party. Who can compete with a highly experienced, ut
 
 我庆幸自己退出了派对。谁争得过一位经验老到、幻灭到底的十七岁姑娘——头一回真正地自抛自掷？
 
----
-
 ===Original===
 Something touched my hand. Illy had stretched a tentacle into a furry wire to return me the black glove, although he ought to have known I didn’t want it. I pushed it away, privately calling Illy a washed-out moronic tarantula, and right away I felt a little guilty. What right had I to be critical of Illy? Would my own character have shown to advantage if I’d been locked in with eleven octopoids a billion years away? For that matter, where did I get off being critical of anyone?
 
@@ -3512,8 +3344,6 @@ I had tried a while back. I had gone up behind him and said, “Hey, how’s my 
 埃里希有了他的*Kamerad*（战友），量身合体：有胆量拆掉他有胆量引爆的炸弹，还有那份聪明。不得不服埃里希敢把我们全体逼进「找不出维持器就下油锅」的绝地——至于还要再奉送他点什么，我想不出世上有什么够恶心的。
 
 前一阵我试过了。我从他背后凑上去，说：「嘿，我的邪恶小指挥官怎么样了？忘了你的*und so weiter*（等等等等）啦？」趁他转身，我一爪子挠下去，甩了他一脸颊。我的乌眼青就是这么来的。莫德要给我上电子水蛭，我只要了老式的冰水手帕。总之，埃里希脸上也有了抓痕，跟布鲁斯那道配成对：没那么深，但足足四道，我安慰自己，没准会感染——搜查之后我就没洗过手。倒不是说埃里希不爱疤。
-
----
 
 ===Original===
 Mark was the one who helped me up after Erich knocked me down.
@@ -3569,8 +3399,6 @@ Realizing this almost gave my mind stage fright, but I was too fagged to be hocu
 
 明白这一层，几乎叫我的脑子怯场，可我累过头了，没力气被这份自觉唬住。我只管往后一靠，任那些念头流进来。有人跟你说话总是好的，哪怕是一只体重不达标的章鱼，而且没了那股吱吱声，伊尔利听着不那么傻气了；他的措辞沉稳了许多。
 
----
-
 ===Original===
 “Feeling sad, Greta girl, because you’ll never understand what’s happening to us all,” Illy asked me, “because you’ll never be anything but a shadow fighting shadows—and trying to love shadows in between the battles? It’s time you understood we’re not really fighting a war at all, although it looks that way, but going through a kind of evolution, though not exactly the kind Erich had in mind.
 
@@ -3609,8 +3437,6 @@ The feather-talk faded out and Illy’s tendril tips merged into a soft pad on w
 
 羽语淡了下去，伊尔利的绒须尖并成一片软垫，我在上面敲：「谢了，长腿蛛爹爹。」
 
----
-
 ===Original===
 Chewing over in my mind what Illy had just told me, I looked back at the gang around the piano. The party seemed to be breaking up; at least some of them were chopping away at it. Sid had gone to the control divan and was getting set to tune in Egypt. Mark and Kaby were there with him, all bursting with eagerness and the vision of tanks on ranks of mounted Zombie bowmen going up in a mushroom cloud; I thought of what Illy had told me and I managed a smile—seems we’ve got to win and lose all the battles, every which way.
 
@@ -3627,7 +3453,7 @@ Erich and Bruce waved to Mark and smiled, as if to show him that whether he came
 
 马克刚套上他那身帕提亚行头，快活地哼哼：「又穿裤子！」顶着一顶毛皮衬里的冰淇淋筒似的帽子大步流星，塞了金属的坎迪斯宽袍（candys，帕提亚贵族的塞棉宽袖袍）袖子盖过手背扑扑飞。他朝布鲁斯和埃里希挥着一把心形护手的短剑，催他们快着点。
 
-卡比也将随队出征，穿的是原本备给本森-卡特的老妇装。一想到她得罩住那身胸甲、装驼背蹒跚，我闷闷地乐了半声。
+卡比也将随队出征，穿的是原本备给本森-卡特的老妇装。一想到她得把那胸脯遮得严严实实、装老迈蹒跚，我闷闷地乐了半声。
 
 布鲁斯和埃里希这会儿还没到听马克号令的地步。埃里希走到吧台边对布鲁斯说了句什么，布鲁斯下来，随他走到钢琴边，埃里希拍了拍博的肩，俯身对他说了句什么，博点点头，把《莱姆豪斯布鲁斯》（Limehouse Blues）利落地收了个快板尾，另起了一支曲子，慢的，怀旧的。
 
@@ -3685,7 +3511,7 @@ Erich and Bruce waved to Mark and smiled, as if to show him that whether he came
 > 变更突击队出来撒欢，
 > 受诅咒贯穿一切可能性，
 > 幽灵少女们，垂怜我们这般人，
-> 嘘——嘘——嘘！」（译注：仿罗伯特·W. 瑟维斯《迷途者军团》。）
+> 嘘——嘘——嘘！」（译注：仿吉卜林《绅士士兵》（Gentlemen-Rankers）。）
 
 ===Original===
 While they were singing, I looked down at my charcoal skirt and over at Maud and Lili and I thought, “Three gray hustlers for three black hussars, that’s our speed.” Well, I’d never thought of myself as a high-speed job, winning all the races—I wouldn’t feel comfortable that way. Come to think of it, we’ve got to lose and win all the races in the long run, the way the course is laid out.

@@ -102,7 +102,7 @@ He stood up to his full height, dressed all in black velvet.
 “您认定是正义的。”他重复道。“然而眼前这个人，狂怒于他就像一场酷刑。他青眼看着您。可是，一个生来为战的人，就必得去战，而且必得把错的一边叫作对的一边。”
 “愿上帝救助你，”凯瑟琳说。“与上帝的选民对垒列阵的东西，还有什么善可言？”
 “这些是豪言壮语，”他答道，“可十字军的时代已经过去了。眼前这位国王，与之交战的是一个半善半恶的世界。他一部分是为亲爱的圣徒而战；一部分，同他交战的人又是在为上帝的选民而战。所以他必须把自己这边的一切都称作好的，否则，无论有理之处还是无理之处，他都要一败涂地。”
-“我没听懂你的话，”凯瑟琳说。“就说当年拉栖代梦人同大王相争的时候。……
+“我没听懂你的话，”凯瑟琳说。“就说当年拉栖代梦人同大王相争的时候。……”
 “哎呀，亲爱的人儿，”他说，“那还是黑白分明的世界的年月；如今咱们全都成了灰色，或者花斑。”
 “那就告诉我，国王要把我怎么样。”她答道。
 
@@ -116,7 +116,7 @@ She opened her mouth, but he silenced her with his hand.
 
 ===Chinese===
 他做了个怪相。
-“您满腹的学问，终究改不了您是个十足的女人。您只会说：他要做什么？您只会说：废话少说。您只会说：快说正题。可正题是这个。……
+“您满腹的学问，终究改不了您是个十足的女人。您只会说：他要做什么？您只会说：废话少说。您只会说：快说正题。可正题是这个。……”
 “看在上天的份上，”她说，“我到底进不进监狱？”
 “那么，看在上天的份上，”他说，“您会的——下个月，或者明年，或者十年之后。这是千真万确的，因为您是在把一位国王逼向狂怒。”
 她张口欲言，他抬手止住了她。
@@ -207,7 +207,7 @@ He nodded his great head.
 ===Chinese===
 “哎呀，我说的全是心里的话，”他答道。“您细细想想吧，等到事情显豁的时候，就太迟了。喏，且让我给您画一画国王。”
 “陛下我可是亲眼见过的。”她抢白道。
-“可您的眼睛太清亮了，”他叹道。“它们只看得见一个人的黑与白，偏偏看不见那灰色。您学得又慢。不过，您已经明白，这里并不是一个非善即恶、一是一二是的世界了。……
+“可您的眼睛太清亮了，”他叹道。“它们只看得见一个人的黑与白，偏偏看不见那灰色。您学得又慢。不过，您已经明白，这里并不是一个非善即恶、一是一、二是二的世界了。……”
 “不，”她说，“这一点我没有明白，往后也永远不会明白。”
 “哦，明白啦，”他嘲弄她道。“您已经明白：温彻斯特主教虽站在您那一派天军诸圣一边，却是个恶棍兼傻瓜。您已经明白：我这个被您算作恶棍的人，倒是向着您的，还是个极有智慧的人。您已经明白：御玺大臣——这十年来您一直祷告求他倒台的那一位——若撇开他的行事不谈，竟是这震颤不宁的地方里唯一的好人。”
 “他的行事可恨到了极处。”凯瑟琳斩钉截铁地说。
@@ -219,7 +219,7 @@ Something seductive in his voice, and the good humour with which he called himse
 Whilst he had talked she had grown assured that the King meditated no imprisoning of her. The conviction had come so gradually that it had merely changed her terrified weariness into a soft languor. She lay back in her chair and felt a comfortable limpness in all her limbs.
 
 ===Chinese===
-“可如今不是普鲁塔克的时代了，”他答道，“况且我疑心，普鲁塔克的时代从来不曾有过。因为您已经明白：一个人行事可以恶到极处，就像御玺大臣那样，却仍旧是天底下最好的人。还有……”他朝她讥诮地一低他那大脑袋，“您已经明白：一个人可以恶到极处，行事却为您的益处办得漂亮之至。所以，还是让我来给您画一画国王吧。……
+“可如今不是普鲁塔克的时代了，”他答道，“况且我疑心，普鲁塔克的时代从来不曾有过。因为您已经明白：一个人行事可以恶到极处，就像御玺大臣那样，却仍旧是天底下最好的人。还有……”他朝她讥诮地一低他那大脑袋，“您已经明白：一个人可以恶到极处，行事却为您的益处办得漂亮之至。所以，还是让我来给您画一画国王吧。……”
 他话音里带着某种蛊惑，加上他自称恶棍时那副好脾气，叫凯瑟琳只回了一句：
 “哎呀，你这个不可救药的饶舌鬼！”
 听他讲着讲着，她渐渐确信，国王并无囚禁她的意思。这信念来得如此缓慢，不过把她那吓坏了的疲惫，换成了绵绵的慵困。她仰靠在椅中，觉出四肢一片舒坦的松软。
@@ -228,7 +228,7 @@ Whilst he had talked she had grown assured that the King meditated no imprisonin
 “His Highness,” Throckmorton said, “God preserve him and send him good fortune﻿—is a great and formidable club. His Highness is a most great and most majestic bull. He is a thunderbolt and a glorious light; he is a storm of hail and a beneficent sun. There are few men more certain than he when he is certain. There is no one so full of doubts when he doubteth. There is no wind so mighty as he when he is inspired to blow; but God alone, who directeth the wind in its flight, knoweth when he will storm through the world. His Highness is a balance of a pair of scales. Now he is up, now down. Those who have ruled him have taken account of this. If you had known the Sieur Cromwell as I have, you would have known this very well. The excellent the Privy Seal hath been beknaved by the hour, and hath borne it with a great composure. For, well he knew that the King, standing in midst of a world of doubts, would, in the next hour, the next week, or the next month, come in the midst of doubts to be of Privy Seal’s mind. Then Privy Seal hath pushed him to action. Now his Highness is a good lover, and being himself a great doubter, he loveth a simple and convinced nature. Therefore he hath loved Privy Seal.﻿ ﻿…”
 
 ===Chinese===
-“陛下，”斯罗克莫顿说，“愿上帝保佑他、赐他好运——是一根巨大而可畏的大棒。陛下是一头极其雄伟、极其堂皇的公牛。他是一道霹雳，又是一派荣光；他是一场冰雹，又是一轮慈惠的太阳。他拿定主意的时候，世上少有人比他更拿得定；他起疑的时候，又没有人比他疑心更重。他鼓起风来的时候，没有哪阵风比他更猛；可是他何时将挟着风雷扫过这个世界，唯有那位指引风之行踪的上帝知道。陛下是一座天平的两端，忽而翘起，忽而落下。凡驾驭过他的人，都算准了这一点。您若像我一样识得克伦威尔先生其人，便深知此中三昧。卓越的御玺大臣，时时刻刻被人骂作恶棍，他却以绝大的镇定受了。因为他深知：国王立在一个疑虑重重的世界中央，下一时辰、下一周、下个月，便会在重重疑虑之中，转到御玺大臣的心思上来。到那时，御玺大臣便推他行动。再者，陛下是个长于用情的人，他自己疑心重，便偏爱质朴而笃定的天性。所以他一向钟爱御玺大臣。……
+“陛下，”斯罗克莫顿说，“愿上帝保佑他、赐他好运——是一根巨大而可畏的大棒。陛下是一头极其雄伟、极其堂皇的公牛。他是一道霹雳，又是一派荣光；他是一场冰雹，又是一轮慈惠的太阳。他拿定主意的时候，世上少有人比他更拿得定；他起疑的时候，又没有人比他疑心更重。他鼓起风来的时候，没有哪阵风比他更猛；可是他何时将挟着风雷扫过这个世界，唯有那位指引风之行踪的上帝知道。陛下是一座天平的两端，忽而翘起，忽而落下。凡驾驭过他的人，都算准了这一点。您若像我一样识得克伦威尔先生其人，便深知此中三昧。卓越的御玺大臣，时时刻刻被人骂作恶棍，他却以绝大的镇定受了。因为他深知：国王立在一个疑虑重重的世界中央，下一时辰、下一周、下个月，便会在重重疑虑之中，转到御玺大臣的心思上来。到那时，御玺大臣便推他行动。再者，陛下是个长于用情的人，他自己疑心重，便偏爱质朴而笃定的天性。所以他一向钟爱御玺大臣。……”
 
 ===Original===
 “In the name of the saints,” Katharine laughed, “call you Privy Seal’s a simple nature?”
@@ -241,9 +241,9 @@ He answered imperturbably:
 ===Chinese===
 “凭诸位圣徒起誓，”凯瑟琳笑了，“你竟说御玺大臣是个质朴的天性？”
 他不动声色地答道：
-“那您说加图的天性就繁复么？此人成年累月、成年累月，翻来覆去只说一句话：‘迦太基必须毁灭！’
+“那您说加图的天性就繁复么？此人成年累月、成年累月，翻来覆去只说一句话：‘迦太基必须毁灭！’”
 “可这个人并不是什么高贵的罗马人。”凯瑟琳愤然叫道。
-“再没有比这更像罗马人的天性了，”斯罗克莫顿嘲弄她道。“加图喊了多年的 *Delenda est Carthago*〔迦太基必遭毁灭〕，克伦威尔也经营了多年的 *Floreat rex meus*〔愿吾王昌隆〕。加图不避任何手段，御玺大臣也不曾避过。霍华德小姐：御玺大臣当年还是红衣主教麾下一个无足轻重的仆役时，头一封信里便对国王写道：‘我托马斯·克伦威尔，只要陛下肯听我一言，便能叫陛下做古往今来最富、最强盛的王。’十年前他这样写；这十年来，他日日这样说、这样写。这才叫质朴的天性。……
+“再没有比这更像罗马人的天性了，”斯罗克莫顿嘲弄她道。“加图喊了多年的 *Delenda est Carthago*〔迦太基必遭毁灭〕，克伦威尔也经营了多年的 *Floreat rex meus*〔愿吾王昌隆〕。加图不避任何手段，御玺大臣也不曾避过。霍华德小姐：御玺大臣当年还是红衣主教麾下一个无足轻重的仆役时，头一封信里便对国王写道：‘我托马斯·克伦威尔，只要陛下肯听我一言，便能叫陛下做古往今来最富、最强盛的王。’十年前他这样写；这十年来，他日日这样说、这样写。这才叫质朴的天性。……”
 “可那些卑污的行径呢！”凯瑟琳说。
 
 ===Original===
@@ -326,7 +326,7 @@ She shook her head negligently, and he laughed:
 “Why, you will see it yet. A small, square thing upon a green hill. The noblest of our land kneel before it, by his Highness’ orders. Yet the worship of idols is contemned now.” He let his malicious eyes wander over her relaxed, utterly resting figure.
 
 ===Chinese===
-“不！不！因为陛下实在已经把他能给的都给了。是这冷酷的世界，把他推到与您敌对、也违逆他本心的地步。信我的话，论爱善的教义，陛下胜过您、胜过我、也胜过罗马主教。所以嘛。……
+“不！不！因为陛下实在已经把他能给的都给了。是这冷酷的世界，把他推到与您敌对、也违逆他本心的地步。信我的话，论爱善的教义，陛下胜过您、胜过我、也胜过罗马主教。所以嘛。……”
 他顿了顿，归结道：
 “这位克伦威尔勋爵，行走在一件小东西的阴影底下——那东西几乎不投什么影子。您见过它么？”
 她漫不经心地摇了摇头，他笑了：

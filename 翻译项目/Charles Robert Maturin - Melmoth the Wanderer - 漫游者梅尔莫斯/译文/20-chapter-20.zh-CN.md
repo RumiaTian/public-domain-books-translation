@@ -16,6 +16,7 @@ Oh what was love made for, if ’tis not the same
 
 The next day, the young female who had excited so much interest the preceding evening, was to quit Madrid, to pass a few weeks at a villa belonging to her family, at a short distance from the city. That family, including all the company, consisted of her mother Doña Clara di Aliaga, the wife of a wealthy merchant, who was monthly expected to return from the Indies; her brother Don Fernan di Aliaga, and several servants; for these wealthy citizens, conscious of their opulence and formerly high descent, piqued themselves upon travelling with no less ceremony and pompous tardiness than accompanied the progress of a grandee. So the old square-built, lumbering carriage, moved on like a hearse; the coachman sat fast asleep on the box; and the six black horses crawled at a pace like the progress of time when he visits affliction. Beside the carriage rode Fernan di Aliaga and his servants, with umbrellas and huge spectacles; and within it were placed Doña Clara and her daughter. The interior of this arrangement was the counterpart of its external appearance﻿—all announced dullness, formality, and withering monotony.
 ===Chinese===
+
 爱情究竟为何而生，倘若无论欢欣抑或苦痛、
 
 无论荣耀抑或耻辱，它竟不能始终如一！
@@ -24,7 +25,7 @@ The next day, the young female who had excited so much interest the preceding ev
 
 我唯知无论你为何人，我必爱你不渝。
 
-> 穆尔
+——穆尔
 
 次日，前一天傍晚惹起众人极大兴致的那位年轻女子，便要动身离开马德里，前往离城不远的一座自家别墅小住数周。同行的一家老小连同随从，包括她的母亲堂娜·克拉拉·迪·阿利亚加——一位每月都在盼着从印度群岛归来的富商之妻；她的兄长唐·费尔南·迪·阿利亚加；以及几名仆役。这等豪富市民向来深知自家家财万贯、门第亦曾显赫，因此颇以出行排场与沉稳迟缓的派头不亚于西班牙大贵族为荣。于是乎，那辆老旧方正、笨重异常的马车活像灵车般缓缓挪动；车夫坐在御座上呼呼大睡；六匹黑马爬行得慢如苦难降临时光阴的脚步。马车旁骑马随行的是费尔南·迪·阿利亚加与他的仆从们，撑着遮阳伞，架着硕大的眼镜；车厢里坐着堂娜·克拉拉与她的女儿。车厢内里的光景与外头的派头一般无二——处处透着沉闷、拘谨与令人枯萎的单调。
 
@@ -73,6 +74,7 @@ It was near noon, and dinner in a cool low apartment near the garden awaited onl
 
 “To think, I fear,” said Doña Clara; “for often I observe, on her return, the traces of tears on her face. I tremble, Father, lest those tears be shed for that heathen land, that region of Satan, where her youth was passed.”
 ===Chinese===
+
 此时已近正午，花园旁一间阴凉低矮的厅堂里早已备好正餐，单等忏悔神父何塞神父驾临。他终于到了。此人身材魁梧，骑着一头神气十足的骡子。初看之下，他五官间似带着几分深思熟虑的纹路；可细看便知，那些纹路多半只是天生骨骼皮肉的构造，而非什么心智操劳的痕迹。河道虽已开凿，却并未引水入渠。不过，尽管何塞神父学识浅陋、心胸略显狭隘，却是个好人，本意也良善。他贪恋权柄，也忠心耿耿维护天主教教会的利益；只是他私底下常常怀疑（这怀疑他向来藏在肚里）独身戒律是否真有绝对必要，而且每当听人提起火刑（auto-da-fé）的烈焰，他总觉浑身发冷（真是奇怪的反应！）。正餐用毕；水果与美酒——女眷们照例滴酒不沾——摆上了桌，最上等的那一份自然摆在何塞神父面前；伊西多拉向母亲与神父行过深深一礼后，照例退回自己房中。堂娜·克拉拉转向忏悔神父，投去一道急欲求答的目光。
 
 「到了她午睡的时辰了，」神父一边说着，一边顺手摘了一串葡萄。
@@ -81,7 +83,7 @@ It was near noon, and dinner in a cool low apartment near the garden awaited onl
 
 「去干什么？」神父嗓音里带着惊骇问道。
 
-「我怕她是去*思想*，」堂娜·克拉拉说，「因为我常留意到，她回来时脸上总留着泪痕。神父啊，我实在担惊受怕，唯恐那些眼泪是为了那个异教徒的国度、那片撒旦盘踞的土地——她年少时曾流落的地方——而流的。」
+「我怕她是去思想，」堂娜·克拉拉说，「因为我常留意到，她回来时脸上总留着泪痕。神父啊，我实在担惊受怕，唯恐那些眼泪是为了那个异教徒的国度、那片撒旦盘踞的土地——她年少时曾流落的地方——而流的。」
 
 ===Original===
 “I’ll give her a penance,” said Father Jose, “that will save her the trouble of shedding tears on the score of memory at least﻿—these grapes are delicious.”
@@ -126,6 +128,7 @@ It was near noon, and dinner in a cool low apartment near the garden awaited onl
 
 “Long!” repeated the priest, “Aye, and may continue much longer﻿—we have never played more than three hours a day on an average.”
 ===Chinese===
+
 「我自会罚她做一场补赎，」何塞神父说道，「少说也能省了她为追忆往事而流泪的功夫——这葡萄真是甜美。」
 
 「可是，神父，」堂娜·克拉拉带着一颗迷信心灵那种软弱却又坐立难安的焦灼追问道，「您虽宽慰了我这桩心事，我心里还是难受。啊，神父，她有时说话真是怪得很！——活像个无师自通的生灵，除了自己那颗心，既不需要导师，也不需要忏悔神父。」
@@ -162,7 +165,7 @@ It was near noon, and dinner in a cool low apartment near the garden awaited onl
 
 「神父，」堂娜·克拉拉见何塞神父听她禀报时显得漫不经心，心里略微有些气恼，决意抛出一条骇人的铁证来惊醒他，「神父，我亲耳听见她竟敢盼望英国大使随员里的那些异端分子兴许不至于永世——」
 
-「噤声！——这等话我绝不能听，否则我便有责任对这等失足严加追究了。不过，女儿，」何塞神父接着说道，「为了宽慰你，我姑且说句实在话。正如同我手里这只美桃千真万确——劳驾再递一只——也正如同我必将喝干这杯马拉加酒一样」——此处一阵长长的停顿印证了誓言的兑现——「同样千真万确的是」——何塞神父将喝空的酒杯倒扣在桌上——「伊西多拉小姐身上——身上确有基督徒的根基，不管在你看来多么不可思议——我指着我身上的道袍向你发誓；至于其余的，略施一点补赎——一个——我自会斟酌。眼下，女儿，等令郎唐·费尔南午睡醒来——想来倒不必怀疑他回房是去*思想*——请转告他，我已备好继续咱们四个月前开的那盘棋了。我的兵已经推进到倒数第二格，下一步便要升变成后了。」
+「噤声！——这等话我绝不能听，否则我便有责任对这等失足严加追究了。不过，女儿，」何塞神父接着说道，「为了宽慰你，我姑且说句实在话。正如同我手里这只美桃千真万确——劳驾再递一只——也正如同我必将喝干这杯马拉加酒一样」——此处一阵长长的停顿印证了誓言的兑现——「同样千真万确的是」——何塞神父将喝空的酒杯倒扣在桌上——「伊西多拉小姐身上——身上确有基督徒的根基，不管在你看来多么不可思议——我指着我身上的道袍向你发誓；至于其余的，略施一点补赎——一个——我自会斟酌。眼下，女儿，等令郎唐·费尔南午睡醒来——想来倒不必怀疑他回房是去思想——请转告他，我已备好继续咱们四个月前开的那盘棋了。我的兵已经推进到倒数第二格，下一步便要升变成后了。」
 
 「一盘棋竟下了这么久？」堂娜·克拉拉问。
 
@@ -210,9 +213,10 @@ Isidora blushed at this anonymous vanity, while she mildly smiled or wept at the
 
 “Holy saints!” said Doña Clara, still more and more perplexed, “I thought the usual phrase on such occasions was *pax vobiscum*, or﻿—”
 ===Chinese===
-「妹妹，我真奇怪，」费尔南因被何塞神父吃掉了王后而心情格外恶劣，开口道，「我真奇怪，你怎么从不像别的闺秀那样拿针线消遣，或者摆弄些女子家精巧雅致的小玩意儿。」
 
-「或者读些虔诚的圣书，」堂娜·克拉拉从挂毯上抬眼扫了一下，随即又垂下眼帘，「就说那位波兰圣徒的传记吧，像*她*一样生在蒙昧之地，却蒙拣选成了圣器——可敬的神父，我一时忘了他的圣名。」
+「妹妹，我真奇怪，」费尔南因何塞神父的兵升变成了王后而心情格外恶劣，开口道，「我真奇怪，你怎么从不像别的闺秀那样拿针线消遣，或者摆弄些女子家精巧雅致的小玩意儿。」
+
+「或者读些虔诚的圣书，」堂娜·克拉拉从挂毯上抬眼扫了一下，随即又垂下眼帘，「就说那位波兰圣徒的传记吧，像她一样生在蒙昧之地，却蒙拣选成了圣器——可敬的神父，我一时忘了他的圣名。」
 
 「将军，」何塞神父答道。
 
@@ -232,7 +236,7 @@ Isidora blushed at this anonymous vanity, while she mildly smiled or wept at the
 
 「那是我说的，夫人，」神父说着把心神拉回棋盘，全神贯注地欣赏着自己方才赢下的这一局。
 
-「诸位圣徒啊！」堂娜·克拉拉愈发糊涂了，「我还以为那等场合寻常该说的是*愿主与尔等同在*（*pax vobiscum*），或者是——」
+「诸位圣徒啊！」堂娜·克拉拉愈发糊涂了，「我还以为那等场合寻常该说的是愿主与尔等同在（pax vobiscum），或者是——」
 
 ===Original===
 Before Father Jose could reply, a shriek from Isidora pierced the ears of everyone. All gathered round her in a moment, reinforced by four female attendants and two pages, whom the unusual sound had summoned from the antechamber. Isidora had not fainted; she still stood among them pale as death, speechless, her eye wandering round the group that encircled her, without seeming to distinguish them. But she retained that presence of mind which never deserts woman where a secret is to be guarded, and she neither pointed with finger, or glanced with eye, towards the casement, where the cause of her alarm had presented itself. Pressed with a thousand questions, she appeared incapable of answering them, and, declining assistance, leaned against the casement for support.
@@ -302,9 +306,10 @@ But why waste I my Latin and logic on thee, who art incapable of both? Mark me, 
 
 “I am believing as fast as I can,” answered Don Fernan, in the tone of one who is reluctantly swallowing a distasteful mess; “but my faith will be choked if you don’t allow it time to swallow. As for digestion,” he muttered, “let that come when it pleases God.”
 ===Chinese===
+
 伊西多拉感激地欠身行礼，退回自己房中；何塞神父则花了整整一个钟头与堂娜·克拉拉的疑神疑鬼及费尔南的阴郁暴躁周旋，无非是想诱使他们在争辩气头上把知道或担心的底细统统吐露出来，好印证自己的猜想，借此巩固自己在府中的权威。
 
-「人皆欲窥人家之秘，而后令人畏之。」（*Scire volunt secreta domus, et inde timeri.*）
+「人皆欲窥人家之秘，而后令人畏之。」（Scire volunt secreta domus, et inde timeri.）
 
 对于一个因职业而被硬生生斩断了心中一切天伦与情欲纽带的人来说，这种欲望不仅自然，甚至几乎是必然的；若它由此滋生出恶毒、野心与作祟的念头，我们该责怪的也是制度，而非个人。
 
@@ -312,7 +317,7 @@ But why waste I my Latin and logic on thee, who art incapable of both? Mark me, 
 
 「这正是我毕生的心愿！」堂娜·克拉拉双手合十、闭目惊呼，仿佛已亲眼看见女儿荣登仙班。
 
-「我绝不答应，神父，」费尔南说道，「凭我妹妹的美貌与家财，我大有资格去攀附西班牙头等显赫的望族——他们那副狒狒般的体格与古铜色的脸皮，若能嫁接上这么一枝名花，足可洗刷百年；而他们引以为傲的贵族血统，若能注入我们这等『饮用黄金』（*aurum potabile*）般的家资，也绝不会吃亏。」
+「我绝不答应，神父，」费尔南说道，「凭我妹妹的美貌与家财，我大有资格去攀附西班牙头等显赫的望族——他们那副狒狒般的体格与古铜色的脸皮，若能嫁接上这么一枝名花，足可洗刷百年；而他们引以为傲的贵族血统，若能注入我们这等『饮用黄金』（aurum potabile）般的家资，也绝不会吃亏。」
 
 「孩子，你忘了，」神父说道，「你妹妹早年那段非同寻常的身世。咱们天主教贵族里头，有许多人宁愿让流放摩尔人或遭禁犹太人的黑血淌在子孙血管里，也不愿娶一个曾经——」
 
@@ -340,7 +345,7 @@ But why waste I my Latin and logic on thee, who art incapable of both? Mark me, 
 
 「看不出这怎么就顺理成章！」何塞神父画了个十字重复道：
 
-「『神明遮蔽了他们的眼目，使他们看不见。』（*Excaecavit oculos eorum ne viderent.*）
+「『神明遮蔽了他们的眼目，使他们看不见。』（Excaecavit oculos eorum ne viderent.）
 
 可我何必对着你这既不懂拉丁文又不懂逻辑的家伙白费唇舌呢？听好了，我只用一条无可辩驳的铁证——谁敢反驳，谁便是——反驳者——就这么简单。果阿的宗教裁判所早已查明了我所言非虚，如今谁还敢否认？」
 
@@ -385,15 +390,16 @@ Sleep, however, did not visit her so soon as she expected, for an hour after she
 
 Doña Clara, catching only the last words, returned to her apartment with light step and gladdened heart, and, full of pious consolation, renewed her devotions before the image of the virgin in her apartment, at each side of whose niche two wax tapers were burning, till the cool morning breeze made it possible for her to retire with some hope of rest.
 ===Chinese===
-「女儿，」神父深谙婉言进谏的良机（*mollia tempora fandi*），看出阴郁暴怒的费尔南眼下再也受不住更多逼迫，「女儿，这就够了——对于那些在恩典之路上脚下绊倒的人，我们须以温和引导。女儿，与我一同祈祷吧，愿令郎的双眼早日睁开，得见令爱蒙召入修道的荣耀与福乐——在那里，神圣恩泽无穷无尽，使蒙福的修女们超脱于世间一切卑微俗务的烦扰，超脱于一切琐碎迫切的匮乏，那些匮乏……咳！……嗯……说实在的，此刻我自己倒也觉得有几分匮乏。方才说话说得嗓子都哑了；加之今夜酷热难当，耗尽了我的气力，我想此时若能来一只鹧鸪翅膀，倒也不算不合时宜的点心。」
 
-堂娜·克拉拉使了个眼色，立刻有人端上一个托盘，盛着美酒与一只烤鹧鸪——那鹧鸪肥美得足以诱使那位法国主教哪怕再厌恶「顿顿吃鹧鸪」（*toujours perdrix*），也忍不住再添一顿。「瞧啊，女儿，瞧我在方才这场令人心痛的争辩里耗费了多少元气——我真有资格说一句：为尔家焦心，将我吞噬殆尽。」
+「女儿，」神父深谙婉言进谏的良机（mollia tempora fandi），看出阴郁暴怒的费尔南眼下再也受不住更多逼迫，「女儿，这就够了——对于那些在恩典之路上脚下绊倒的人，我们须以温和引导。女儿，与我一同祈祷吧，愿令郎的双眼早日睁开，得见令爱蒙召入修道的荣耀与福乐——在那里，神圣恩泽无穷无尽，使蒙福的修女们超脱于世间一切卑微俗务的烦扰，超脱于一切琐碎迫切的匮乏，那些匮乏……咳！……嗯……说实在的，此刻我自己倒也觉得有几分匮乏。方才说话说得嗓子都哑了；加之今夜酷热难当，耗尽了我的气力，我想此时若能来一只鹧鸪翅膀，倒也不算不合时宜的点心。」
+
+堂娜·克拉拉使了个眼色，立刻有人端上一个托盘，盛着美酒与一只烤鹧鸪——那鹧鸪肥美得足以诱使那位法国主教哪怕再厌恶「顿顿吃鹧鸪」（toujours perdrix），也忍不住再添一顿。「瞧啊，女儿，瞧我在方才这场令人心痛的争辩里耗费了多少元气——我真有资格说一句：为尔家焦心，将我吞噬殆尽。」
 
 「那您和这家的焦心很快就要两讫了，」费尔南一边退下，一边低声嘟囔道。他将斗篷搭上肩头，临走前惊奇地瞥了一眼神父那副津津有味拆吃心爱飞禽翅膀与胸脯的麻利身手——神父嘴里还一面交替着向堂娜·克拉拉低声训诫，一面嘟囔着厨子忘了放甜椒和柠檬。
 
 「神父，」唐·费尔南从门口大步折返，站到神父面前，「神父，我有一事相求。」
 
-「若在贫僧力所能及之内，无有不从，」何塞神父拨弄着盘里的鸟骨架说道，「只是你看，眼下只剩一条大腿，而且上面肉也颇少了。」
+「若在我力所能及之内，无有不从，」何塞神父拨弄着盘里的鸟骨架说道，「只是你看，眼下只剩一条大腿，而且上面肉也颇少了。」
 
 「晚辈所说所想的并非此事，可敬的神父，」费尔南微微一笑，「我只是想恳请您，在父亲大人归来之前，暂且莫再重提舍妹入修道院的事。」
 
@@ -517,7 +523,8 @@ Isidora looked and wept. Tears had now become her language when alone﻿—it wa
 
 Isidora wept, and confessed she had not found Christianity what she had at first believed it; but with her wild and eccentric ingenuousness, she accused herself the next moment of her confession﻿—and she added, “I am so ignorant in this new world﻿—I have so much to learn﻿—my senses so often deceive me﻿—and my habits and perceptions so different from what they ought to be﻿—I mean from what those around me are﻿—that I should not speak or think but as I am taught. Perhaps, after some years of instruction and suffering, I may be able to discover that happiness cannot exist in this new world, and Christianity is not so remote from Catholicism as it appears to me now.”
 ===Chinese===
-「那座岛上发生过的一切我都记得。我从前的人生全是期盼——如今的人生全是追忆。*幸福之人的生命全是希望——不幸之人的生命全是记忆。*是的，我记得自己曾瞥见一眼那样纯美圣洁的宗教；等他们把我带到基督教国度时，我原以为会看见人人都是基督徒。」
+
+「那座岛上发生过的一切我都记得。我从前的人生全是期盼——如今的人生全是追忆。幸福之人的生命全是希望——不幸之人的生命全是记忆。是的，我记得自己曾瞥见一眼那样纯美圣洁的宗教；等他们把我带到基督教国度时，我原以为会看见人人都是基督徒。」
 
 「那你看到的都是些什么人呢，伊玛莉？」
 
@@ -548,6 +555,7 @@ Isidora wept, and confessed she had not found Christianity what she had at first
 
 “Is it a dream that I see you now?” said Isidora﻿—“is it a dream that I talk with you?﻿—Tell me, for my senses are bewildered; and it appears to me no less strange, that you should be here in Spain, than that I should be in my native island. Alas! in the life that I now lead, dreams have become realities, and realities seem only like dreams. How is it you are here, if indeed you are here?﻿—how is it that you have wandered so far to see me? How many oceans you must have crossed, how many isles you must have seen, and none like that where I first beheld you! But is it you indeed I behold? I thought I saw you last night, but I had rather trust even my dreams than my senses. I believed you only a visitor of that isle of visions, and a haunter of the visions that recall it﻿—but are you in truth a living being, and one whom I may hope to behold in this land of cold realities and Christian horrors?”
 ===Chinese===
+
 「可在这座充满智巧与奢华的新世界里，你就从未觉得快活过么？」梅尔莫斯用连自己也未曾察觉的温柔语调问道。
 
 「有时有过。」
@@ -564,7 +572,7 @@ Isidora wept, and confessed she had not found Christianity what she had at first
 
 「是的，你；你永远坐在载我去印度小岛的那条独木舟里——你凝望着我，可你的神情变得那样陌生，叫我不敢对你开口——我们转瞬之间飞越重洋，可你永远坐在舵旁，却从不登岸——只要那座天堂小岛一现形，你便消失了；等我们返航时，大海一片漆黑，我们的航程就像席卷海面的风暴一样漆黑迅疾——你望着我，却从不说话——啊，是的！你夜夜都陪着我！」
 
-「可是，伊玛莉，那全都是梦——虚妄的梦。*我*从西班牙摇船渡你过印度洋！——这全是你想象出的幻觉。」
+「可是，伊玛莉，那全都是梦——虚妄的梦。我从西班牙摇船渡你过印度洋！——这全是你想象出的幻觉。」
 
 「那我现在看见你也是梦么？」伊西多拉问道，「——我同你说话也是梦么？——告诉我吧，我的感官全都乱了；在我看来，你人会在西班牙，并不比我人在故乡小岛更不奇怪。唉！在我如今过的日子里，梦成了现实，现实反倒像一场梦。倘若你果真在这里，你究竟是怎么来的呢？——你究竟是怎样跋涉这么远来看我的？你一定渡过了多少重洋，见过了多少岛屿，却没有一座像我头一回遇见你的那座岛！可我眼前见到的果真是你么？昨夜我以为看见了你，可我宁可信自己的梦，也不敢信自己的眼睛。我原以为你只是那座幻梦之岛的访客，只是在唤起它的梦境里出没——可你果真是一个活生生的人，一个我在这片冷酷现实与基督教恐怖的土地上还能指望见到的人么？」
 
@@ -590,7 +598,8 @@ Isidora wept, and confessed she had not found Christianity what she had at first
 
 “Well,” said the wanderer, with a bitter and self-satirizing laugh, “I shall be persuaded at last that I am ‘a marvellous proper man.’ Well, if it must be so, happy man be his dole! And when shall the auspicious day, beautiful Immalee, *still* beautiful Isidora, in spite of your Christian name (to which I have a most anti-catholic objection)﻿—when shall that bright day dawn on your long slumbering eyelashes, and waken them with kisses, and beams, and light, and love, and all the paraphernalia with which folly arrays misery previous to their union﻿—that glittering and empoisoned drapery that well resembles what of old Dejanira sent to her husband﻿—when shall the day of bliss be?” And he laughed with that horrible convulsion that mingles the expression of levity with that of despair, and leaves the listener no doubt whether there is more despair in laughter, or more laughter in despair.
 ===Chinese===
-「嘘！——嘘！——啊，别再说这样可怕的话了！你果真是我在岛上见到的那个人么？你果真是打从那一刻起便织进我的祷告、我的希望、我的心坎里的那个人么？你果真是当生命本身都快撑不住时、我的指望仍赖以维系的那个存在么？在乘船来这基督教国度的途中，我受了好多苦。我病得那样重，连你见了也会怜惜我——他们强迫我穿的衣裳——强迫我说的话——强迫我信的宗教——把我带来的这个国度——啊，*你*！——唯独你！——唯有想到你、唯有你的影子，才撑住了我！我爱过，而去爱便是活着。在一切天然纽带断裂之中——在失却那宛如梦境却至今充盈我梦乡、使睡眠成为第二重生命的甜美生涯之中——我一直想着你——一直梦见你——一直爱着你！」
+
+「嘘！——嘘！——啊，别再说这样可怕的话了！你果真是我在岛上见到的那个人么？你果真是打从那一刻起便织进我的祷告、我的希望、我的心坎里的那个人么？你果真是当生命本身都快撑不住时、我的指望仍赖以维系的那个存在么？在乘船来这基督教国度的途中，我受了好多苦。我病得那样重，连你见了也会怜惜我——他们强迫我穿的衣裳——强迫我说的话——强迫我信的宗教——把我带来的这个国度——啊，你！——唯独你！——唯有想到你、唯有你的影子，才撑住了我！我爱过，而去爱便是活着。在一切天然纽带断裂之中——在失却那宛如梦境却至今充盈我梦乡、使睡眠成为第二重生命的甜美生涯之中——我一直想着你——一直梦见你——一直爱着你！」
 
 「爱我？——世上从未有过哪个生灵爱我而不用眼泪向我敬酒的。」
 
@@ -607,9 +616,10 @@ Isidora wept, and confessed she had not found Christianity what she had at first
 
 “Reserve them for our nuptial hour, my lovely bride,” said Melmoth to himself; “you will have occasion for them then.”
 ===Chinese===
+
 「我听不懂你的话，」纯洁羞怯的伊西多拉说道，「你若不想把我吓疯，便别再笑了——至少别再那样可怕地笑！」
 
-「*我哭不出来，*」梅尔莫斯说道，将他那双在月光下分外刺目的枯涩灼热眼睛钉在她身上，「在我体内，泪水的泉眼早已同世间其余一切福泽一样彻底干涸了。」
+「我哭不出来，」梅尔莫斯说道，将他那双在月光下分外刺目的枯涩灼热眼睛钉在她身上，「在我体内，泪水的泉眼早已同世间其余一切福泽一样彻底干涸了。」
 
 「倘若仅此而已，我可以替我们俩流泪，」伊西多拉说道。她的泪水流得更急了，一半出于追忆，一半出于悲伤——当这两道源泉汇在一处时，唯有上帝与受苦者才知晓那泪水落得何等疾急而苦涩。
 
@@ -624,13 +634,14 @@ There was a custom then, however indelicate and repulsive it may sound to modern
 
 “Did I confess that?” echoed Melmoth; “It must have been *reluctantly* indeed. Beautiful Immalee! I am a convert to you;” and he stifled a Satanic laugh as he spoke; “to your new religion, and your beauty, and your Spanish birth and nomenclature, and everything that you would wish. I will incontinently wait on your pious mother, and angry brother, and all your relatives, testy, proud, and ridiculous as they may be. I will encounter the starched ruffs, and rustling manteaus, and whale-boned farthingales of the females, from your good mother down to the oldest duenna who sits spectacled, and armed with bobbin, on her inaccessible and untempted sofa; and the twirled whiskers, plumed hats, and shouldered *capas* of all your male relatives. And I will drink chocolate, and strut among them; and when they refer me to your mustachioed man of law, with his threadbare cloak of black velvet over his shoulder, his long quill in his hand, and his soul in three sheets of widespread parchment, I will dower you in the most ample territory ever settled on a bride.”
 ===Chinese===
-那时节曾有一项风俗——不管在今人耳中听来多么有失矜持与刺耳——凡是怀疑情郎真心的闺秀，大可要求对方拿出纯洁与诚意的凭证，即公开向女方家族求亲，并在教会见证下举行庄严婚礼。或许，比起如今那种暧昧不明的调情、全凭些从未界定过的模糊准则与从未受过考验的忠贞来维系，这般做法倒更富于真诚与贞洁的精神。当意大利悲剧里的那位贵女几乎在头一次幽会时便质问情郎是否怀着正经名分之意、并要求他立刻迎娶自己作为凭证时，她吐露的言辞岂不比世间其余女子一味寄望于飘忽不定的冲动——那种狂野即兴的情绪、那座「沙上之屋」、从未在心灵不可动摇的深处扎根的感情——更加质朴、更加坦荡、也更发自*肺腑*地纯洁么？顺从着这股心思，伊西多拉用连自己听了都微微发颤的嗓音低语道：「你若爱我，便别再偷偷摸摸地来找我了。我母亲心肠是好的，只是严厉了些——我兄长也是和善的，只是性子急了些——我父亲——我从未见过他！我不知该说什么，但若他果真是*我*的父亲，他定会喜爱你的。当着他们的面来见我吧，那样我再见到你时，欢喜里便不再掺着痛苦与羞愧了。求取教会的祝福，然后，兴许——」
+
+那时节曾有一项风俗——不管在今人耳中听来多么有失矜持与刺耳——凡是怀疑情郎真心的闺秀，大可要求对方拿出纯洁与诚意的凭证，即公开向女方家族求亲，并在教会见证下举行庄严婚礼。或许，比起如今那种暧昧不明的调情、全凭些从未界定过的模糊准则与从未受过考验的忠贞来维系，这般做法倒更富于真诚与贞洁的精神。当意大利悲剧里的那位贵女几乎在头一次幽会时便质问情郎是否怀着正经名分之意、并要求他立刻迎娶自己作为凭证时，她吐露的言辞岂不比世间其余女子一味寄望于飘忽不定的冲动——那种狂野即兴的情绪、那座「沙上之屋」、从未在心灵不可动摇的深处扎根的感情——更加质朴、更加坦荡、也更发自肺腑地纯洁么？顺从着这股心思，伊西多拉用连自己听了都微微发颤的嗓音低语道：「你若爱我，便别再偷偷摸摸地来找我了。我母亲心肠是好的，只是严厉了些——我兄长也是和善的，只是性子急了些——我父亲——我从未见过他！我不知该说什么，但若他果真是我的父亲，他定会喜爱你的。当着他们的面来见我吧，那样我再见到你时，欢喜里便不再掺着痛苦与羞愧了。求取教会的祝福，然后，兴许——」
 
 「『兴许！』」梅尔莫斯冷笑一声顶了回去，「你倒学会了欧洲人的『兴许！』——学会了把一个斩钉截铁的字眼悬在半空——学会了明明正把心扉的帷幕越拉越紧，却偏装作要掀开它——学会了明明想教我们怀抱希望，却偏要教我们先感到绝望！」
 
-「啊，不是的！——不是的！」纯真的姑娘答道，「我便是*真诚*。对着你说话时，我便是伊玛莉——虽然在这片他们称作基督教的土地上，在众人面前我是伊西多拉。我头一回爱你时，只需问一问我自己的心——如今却有许多颗心要顾及，而且其中有些心与我的并不相同。但你若爱我，你便能像我一样向他们俯就——你能爱他们的上帝、他们的家园、他们的盼望以及他们的故土。即便同*你*在一起，除非你敬拜那架当年你亲手引我迷茫视线望见的十字架、敬奉那个你曾勉为其难承认是世上最美善仁慈的宗教，否则我也无法快乐。」
+「啊，不是的！——不是的！」纯真的姑娘答道，「我便是真诚。对着你说话时，我便是伊玛莉——虽然在这片他们称作基督教的土地上，在众人面前我是伊西多拉。我头一回爱你时，只需问一问我自己的心——如今却有许多颗心要顾及，而且其中有些心与我的并不相同。但你若爱我，你便能像我一样向他们俯就——你能爱他们的上帝、他们的家园、他们的盼望以及他们的故土。即便同你在一起，除非你敬拜那架当年你亲手引我迷茫视线望见的十字架、敬奉那个你曾勉为其难承认是世上最美善仁慈的宗教，否则我也无法快乐。」
 
-「我承认过那个么？」梅尔莫斯反问道，「那必定真是*勉为其难*得很了。美丽的伊玛莉！我如今归顺你了；」他一边说一边强忍住一声撒旦式的狂笑，「归顺你的新宗教、你的美貌、你的西班牙出身与名姓，以及你所盼望的一切。我这就刻不容缓地去拜见你虔诚的母亲、暴怒的兄长，以及你那帮无论多么暴躁、傲慢又可笑的亲眷。我要去会一会你们家女眷们浆得硬挺的拉夫领、窸窣作响的长袍与鲸骨撑起的蓬蓬裙——从你仁慈的母亲，一直到那位戴着眼镜、手里攥着线轴、端坐在高不可攀且无人问津的沙发上的最老女监护；还要去会一会你们家男眷们捻得翘起的八字胡、插着羽饰的帽子与搭在肩上的斗篷（*capas*）。我会同他们喝热可可、在他们中间昂首阔步；等他们把我打发给你们家那位留着八字胡的律师——肩上搭着磨破的黑丝绒斗篷、手里攥着长鹅毛笔、把灵魂全押在三张摊开的羊皮纸契约上——我便替你置下一份历来新娘所能获赠的最广袤的嫁妆领地。」
+「我承认过那个么？」梅尔莫斯反问道，「那必定真是勉为其难得很了。美丽的伊玛莉！我如今归顺你了；」他一边说一边强忍住一声撒旦式的狂笑，「归顺你的新宗教、你的美貌、你的西班牙出身与名姓，以及你所盼望的一切。我这就刻不容缓地去拜见你虔诚的母亲、暴怒的兄长，以及你那帮无论多么暴躁、傲慢又可笑的亲眷。我要去会一会你们家女眷们浆得硬挺的拉夫领、窸窣作响的长袍与鲸骨撑起的蓬蓬裙——从你仁慈的母亲，一直到那位戴着眼镜、手里攥着线轴、端坐在高不可攀且无人问津的沙发上的最老女监护；还要去会一会你们家男眷们捻得翘起的八字胡、插着羽饰的帽子与搭在肩上的斗篷（capas）。我会同他们喝热可可、在他们中间昂首阔步；等他们把我打发给你们家那位留着八字胡的律师——肩上搭着磨破的黑丝绒斗篷、手里攥着长鹅毛笔、把灵魂全押在三张摊开的羊皮纸契约上——我便替你置下一份历来新娘所能获赠的最广袤的嫁妆领地。」
 
 ===Original===
 “Oh let it be, then, in that land of music and sunshine where we first met! One spot where I might set my foot amid its flowers, is worth all the cultivated earth of Europe!” said Isidora.
@@ -641,13 +652,14 @@ There was a custom then, however indelicate and repulsive it may sound to modern
 
 “What have you to do with it?” repeated Melmoth; “Oh, you know not how much you may have to do with it and me yet! In other cases, the possession of the territory is the security for the man﻿—but here the man is the security for the everlasting possession of the territory. Mine heirs must inherit it forever and ever, if they hold by my tenure. Listen to me, beautiful Immalee, or Christian, or whatever other name you choose to be called by! Nature, your first sponsor, baptized you with the dews of Indian roses﻿—your Christian sponsors, of course, spared not water, salt, or oil, to wash away the stain of nature from your regenerated frame﻿—and your last sponsor, if you will submit to the rite, will anoint you with a new chrism. But of that hereafter. Listen to me while I announce to you the wealth, the population, the magnificence of that region to which I will endower you. The rulers of the earth are there﻿—all of them. There be the heroes, and the sovereigns, and the tyrants. There are their riches, and pomp, and power﻿—Oh what a glorious accumulation!﻿—and they have thrones, and crowns, and pedestals, and trophies of fire, that burn forever and ever, and the light of their glory blazes eternally. There are all you read of in story, your Alexanders and Caesars, your Ptolemies and Pharaohs. There be the princes of the East, the Nimrods, the Belshazzars, and the Holoferneses of their day. There are the princes of the North, the Odins, the Attilas (named by your church the scourge of God), the Alarics, and all those nameless and name-undeserving barbarians, who, under various titles and claims, ravaged and ruined the earth they came to conquer. There be the sovereigns of the South, and East, and West, the Muhammadans, the Caliphs, the Saracens, the Moors, with all their gorgeous pretensions and ornaments﻿—the crescent, the Koran, and the horsetail﻿—the trump, the gong, and the *atabal* (or to suit it to your Christianised ear, lovely Neophyte!) ‘the noise of the captains, and the shoutings.’ There be also those triple-crowned chieftains of the West, who hide their shorn heads under a diadem, and for every hair they shave, demand the life of a sovereign﻿—who, pretending to humility, trample on power﻿—whose title is, Servant of servants﻿—and whose claim and recognizance is, Lord of lords. Oh! you will not lack company in that bright region, for bright it will be!﻿—and what matter whether its light be borrowed from the gleam of sulphur, or the trembling light of the moon, by which I see you look so pale?”
 ===Chinese===
+
 「啊，那就选在我们初遇的那片充满音乐与阳光的土地吧！只要能在那里的花丛间有一寸容我落脚之地，便胜过欧洲所有的良田沃土！」伊西多拉说。
 
-「不！——那必得是一片连你们那些蓄须的律师也熟稔得多的领地；哪怕是你虔诚的母亲与傲慢的家族，一旦听我陈明并证实了我的所有权，也必得承认。兴许他们自己在那里还与*我*共租呢；可说来奇怪，他们绝不会同我打官司争夺那份独家占有的地契。」
+「不！——那必得是一片连你们那些蓄须的律师也熟稔得多的领地；哪怕是你虔诚的母亲与傲慢的家族，一旦听我陈明并证实了我的所有权，也必得承认。兴许他们自己在那里还与我共租呢；可说来奇怪，他们绝不会同我打官司争夺那份独家占有的地契。」
 
-「你说的这些我一句也不懂，」伊西多拉说道，「可我觉得自己再同你这样谈下去，便有违西班牙女子与基督徒的体统了。你若还像从前那样想——你若还怀着*我*此生永志不变的情感——便用不着这番只会教人困惑惊惧的言辞。你说的那片领地与我何干？唯有因为*你*是它的主人，它在我眼中才有价值！」
+「你说的这些我一句也不懂，」伊西多拉说道，「可我觉得自己再同你这样谈下去，便有违西班牙女子与基督徒的体统了。你若还像从前那样想——你若还怀着我此生永志不变的情感——便用不着这番只会教人困惑惊惧的言辞。你说的那片领地与我何干？唯有因为你是它的主人，它在我眼中才有价值！」
 
-「与你何干？」梅尔莫斯重复道，「啊，你尚且不知自己往后与它、与我竟有莫大的干系！在别处，占有领地是人的保障——可在这里，人本身才是永久占有这片领地的保障。我的子孙若按我的租约承袭，便须世世代代永居其间。听我说，美丽的伊玛莉，抑或基督徒，无论你爱叫什么名字！大自然作为你头一位教母，曾用印度玫瑰的露珠为你施洗——你的基督教教父教母自然也没吝惜水、盐与圣油，好洗净你重生躯体上的天然污点——而你最后一位教父，只要你肯顺从他的仪轨，自会用一种崭新的圣油为你敷膏。不过这事日后再谈。先听我向你细数我将作为嫁妆封给你的那片疆土有多么富庶、繁盛而宏伟。世上的统治者全在那里——一个不落。那里有英雄、君王与暴君。那里有他们的财富、排场与权势——啊，何等辉煌的积聚！——他们拥有宝座、王冠、基座以及烈火铸成的战利品，永永远远燃烧不熄，他们荣耀的光芒永恒炽烈。史书上你读到过的人物全在那里——你们的亚历山大与凯撒、托勒密与法老。那里有东方的王公，昔日威震一时的宁录、伯沙撒与赫罗弗尼斯。那里有北方的君主，奥丁、阿提拉（你们教会称之为『上帝之鞭』）、阿拉里克，以及一切藉着五花八门的名号与借口蹂躏毁灭所征服大地的无名或不配留名的蛮族。那里有南、东、西方的君王，穆罕默德信徒、哈里发、撒拉逊人、摩尔人，连同他们全部华丽浮夸的徽号与饰物——新月、《古兰经》与马尾旗——号角、铜锣与战鼓（*atabal*），（或者换个合你这已受洗耳朵的词儿，可爱的新教友！）『队长的高喊与呐喊』。那里还有西方那些戴着三重冕的教宗首领，把剃光了头发的脑袋藏在皇冠底下，每剃掉一根头发便要索取一位君王的性命——口口声声装作谦卑，脚下却践踏着世俗王权——头衔叫作『众仆之仆』，实则自居『万主之主』。啊！在那片光辉灿烂的疆土上，你绝不会缺少伴侣——因为那里确实光辉灿烂！——至于那光辉究竟是借自硫磺的幽焰，还是借自眼下照得你脸色如此惨白的微颤月光，又有何打紧？」
+「与你何干？」梅尔莫斯重复道，「啊，你尚且不知自己往后与它、与我竟有莫大的干系！在别处，占有领地是人的保障——可在这里，人本身才是永久占有这片领地的保障。我的子孙若按我的租约承袭，便须世世代代永居其间。听我说，美丽的伊玛莉，抑或基督徒，无论你爱叫什么名字！大自然作为你头一位教母，曾用印度玫瑰的露珠为你施洗——你的基督教教父教母自然也没吝惜水、盐与圣油，好洗净你重生躯体上的天然污点——而你最后一位教父，只要你肯顺从他的仪轨，自会用一种崭新的圣油为你敷膏。不过这事日后再谈。先听我向你细数我将作为嫁妆封给你的那片疆土有多么富庶、繁盛而宏伟。世上的统治者全在那里——一个不落。那里有英雄、君王与暴君。那里有他们的财富、排场与权势——啊，何等辉煌的积聚！——他们拥有宝座、王冠、基座以及烈火铸成的战利品，永永远远燃烧不熄，他们荣耀的光芒永恒炽烈。史书上你读到过的人物全在那里——你们的亚历山大与凯撒、托勒密与法老。那里有东方的王公，昔日威震一时的宁录、伯沙撒与赫罗弗尼斯。那里有北方的君主，奥丁、阿提拉（你们教会称之为『上帝之鞭』）、阿拉里克，以及一切藉着五花八门的名号与借口蹂躏毁灭所征服大地的无名或不配留名的蛮族。那里有南、东、西方的君王，穆罕默德信徒、哈里发、撒拉逊人、摩尔人，连同他们全部华丽浮夸的徽号与饰物——新月、《古兰经》与马尾旗——号角、铜锣与战鼓（atabal），（或者换个合你这已受洗耳朵的词儿，可爱的新教友！）『队长的高喊与呐喊』。那里还有西方那些戴着三重冕的教宗首领，把剃光了头发的脑袋藏在皇冠底下，每剃掉一根头发便要索取一位君王的性命——口口声声装作谦卑，脚下却践踏着世俗王权——头衔叫作『众仆之仆』，实则自居『万主之主』。啊！在那片光辉灿烂的疆土上，你绝不会缺少伴侣——因为那里确实光辉灿烂！——至于那光辉究竟是借自硫磺的幽焰，还是借自眼下照得你脸色如此惨白的微颤月光，又有何打紧？」
 
 ===Original===
 “I look pale!” said Isidora gasping; “I *feel* pale! I know not the meaning of your words, but I know it must be horrible. Speak no more of that region, with its pride, its wickedness, and its splendour! I am willing to follow you to deserts, to solitudes, which human step never trod but yours, and where mine shall trace, with sole fidelity, the print of yours. Amid loneliness I was born; amid loneliness I could die. Let me but, wherever I live, and whenever I die, be yours!﻿—and for the place, it matters not, let it be even”﻿—and she shivered involuntarily as she spoke; “Let it be even﻿—”
@@ -662,11 +674,12 @@ There was a custom then, however indelicate and repulsive it may sound to modern
 
 “But think,” rejoined Melmoth, “if your taste for music be indeed so exquisite, how it will be indulged, how it will be enlarged, in hearing those voices accompanied and reechoed by the thunders of ten thousand billows of fire, lashing against rocks which eternal despair has turned into adamant! They talk of the music of the spheres!﻿—Dream of the music of those living orbs turning on their axis of fire forever and ever, and ever singing as they shine, like your brethren the Christians, who had the honour to illuminate Nero’s garden in Rome on a rejoicing night.”
 ===Chinese===
-「我脸色惨白！」伊西多拉喘息着说，「我*觉得*自己脸色惨白！我不懂你话里的意思，可我知道那定然十分可怕。别再提那片充满傲慢、邪恶与辉煌的疆土了！我情愿追随你去荒漠、去绝域——去除了你的足迹之外从未有过凡人踏足之处，在那里我的脚印将忠贞不二地紧随你的足印。我生于孤寂之中；也甘愿死于孤寂之中。只要无论我活在何处、何时死去，都能属于你！——至于地方嘛，无关紧要，哪怕是——」她说话间不由自主地打了个寒噤，「哪怕是——」
 
-「哪怕是——*哪里*？」梅尔莫斯追问道，话音里同时交织着对这不幸女子如此赤诚的狂野得意，以及对她浑然不觉为自己招来的归宿的毛骨悚然。
+「我脸色惨白！」伊西多拉喘息着说，「我觉得自己脸色惨白！我不懂你话里的意思，可我知道那定然十分可怕。别再提那片充满傲慢、邪恶与辉煌的疆土了！我情愿追随你去荒漠、去绝域——去除了你的足迹之外从未有过凡人踏足之处，在那里我的脚印将忠贞不二地紧随你的足印。我生于孤寂之中；也甘愿死于孤寂之中。只要无论我活在何处、何时死去，都能属于你！——至于地方嘛，无关紧要，哪怕是——」她说话间不由自主地打了个寒噤，「哪怕是——」
 
-「哪怕是你在的地方，」痴情的伊西多拉答道，「教我在那里吧！在那里我定然也会快活，恰似在我头一回见你的那座鲜花与阳光之岛上一样。啊！世上再没有哪里的花朵比当年开在岛上的更芬芳艳丽！再没有哪里的流水比得上我曾倾听过的那样悦耳，再没有哪里的微风比得上我曾呼吸过的那样馨香——那时我总以为它们在替我重复你脚步的回声，或是你嗓音的旋律——那是我平生头一回听见的人间*天籁*，而等我再也听不见它时——」
+「哪怕是——哪里？」梅尔莫斯追问道，话音里同时交织着对这不幸女子如此赤诚的狂野得意，以及对她浑然不觉为自己招来的归宿的毛骨悚然。
+
+「哪怕是你在的地方，」痴情的伊西多拉答道，「教我在那里吧！在那里我定然也会快活，恰似在我头一回见你的那座鲜花与阳光之岛上一样。啊！世上再没有哪里的花朵比当年开在岛上的更芬芳艳丽！再没有哪里的流水比得上我曾倾听过的那样悦耳，再没有哪里的微风比得上我曾呼吸过的那样馨香——那时我总以为它们在替我重复你脚步的回声，或是你嗓音的旋律——那是我平生头一回听见的人间天籁，而等我再也听不见它时——」
 
 「你会听见更美妙得多的声音！」梅尔莫斯打断她，「一万个——一千万个灵魂的合唱——那声音永生不灭，永不停歇，没有半刻休止、半息间断！」
 
@@ -683,13 +696,14 @@ There was a custom then, however indelicate and repulsive it may sound to modern
 
 “It is﻿—it is. Come, and be mine!﻿—myriads of voices summon you﻿—hear and obey them! Their voices thunder in the echoes of mine﻿—their fires flash from my eyes, and blaze in my heart. Hear me, Isidora, my beloved, hear me! I woo you in earnest, and forever! Oh how trivial are the ties by which mortal lovers are bound, compared to those in which you and I shall be bound to eternity! Fear not the want of a numerous and splendid society. I have enumerated sovereigns, and pontiffs, and heroes﻿—and if you should condescend to remember the trivial amusements of your present *séjour*, you will have enough to revive its associations. You love music, and doubtless you will have most of the musicians who have chromatized since the first essays of Tubal Cain to Lully, who beat himself to death at one of his own oratorios, or operas, I don’t know which. They will have a singular accompaniment﻿—the eternal roar of a sea of fire makes a profound bass to the chorus of millions of singers in torture!”
 ===Chinese===
+
 「你叫我浑身发抖！」
 
 「发抖！——烈火竟有这般奇效。呸！何必如此扭捏作态！我早已许诺，等你抵达新领地时，那里有世间一切威武宏伟、绚丽奢靡之物——君王与享乐者——醉醺醺的暴君与养尊处优的奴仆——玫瑰铺就的床榻与烈火织成的华盖！」
 
 「这便是你邀我同去的家园么？」
 
-「正是——正是。来吧，归属于我！——千千万万个声音在召唤你——听从并顺服它们吧！它们的声音在我的回声里轰鸣——它们的烈火在我眼中闪烁、在我心中燃烧。听我说，伊西多拉，我的挚爱，听我说！我是真心地、永永远远地向你求爱！比起你我将在永恒里系上的纽带，凡间恋人们那点羁绊算得上何等微不足道！别怕在那里缺少济济一堂、显赫辉煌的社交圈。我已经数过君王、教宗与英雄——而你若还屈尊记挂眼下这处逗留之地（*séjour*）里的琐碎消遣，那里也尽够唤醒你的旧日记忆。你爱音乐，毫无疑问，自土八该隐（Tubal Cain）初试乐律以来直至在自己某部清唱剧或歌剧（我记不清是哪部了）上拿指挥棒把自己砸死的吕利（Lully），历代大半作曲家都在那里。他们自有一套奇特的伴奏——火海永恒的咆哮，正替数百万在酷刑中哀号的歌者合唱垫着深沉的低音！」
+「正是——正是。来吧，归属于我！——千千万万个声音在召唤你——听从并顺服它们吧！它们的声音在我的回声里轰鸣——它们的烈火在我眼中闪烁、在我心中燃烧。听我说，伊西多拉，我的挚爱，听我说！我是真心地、永永远远地向你求爱！比起你我将在永恒里系上的纽带，凡间恋人们那点羁绊算得上何等微不足道！别怕在那里缺少济济一堂、显赫辉煌的社交圈。我已经数过君王、教宗与英雄——而你若还屈尊记挂眼下这处逗留之地（séjour）里的琐碎消遣，那里也尽够唤醒你的旧日记忆。你爱音乐，毫无疑问，自土八该隐（Tubal Cain）初试乐律以来直至在自己某部清唱剧或歌剧（我记不清是哪部了）上拿指挥棒把自己砸死的吕利（Lully），历代大半作曲家都在那里。他们自有一套奇特的伴奏——火海永恒的咆哮，正替数百万在酷刑中哀号的歌者合唱垫着深沉的低音！」
 
 ===Original===
 “What is the meaning of this horrible description?” said the trembling Isidora; “your words are riddles to me. Do you jest with me for the sake of tormenting, or of laughing at me?”
@@ -712,9 +726,10 @@ There was a custom then, however indelicate and repulsive it may sound to modern
 
 “Doubtless their language is not always melody, particularly when they address each other on controverted points in religion. Indeed, I can conceive nothing less akin to harmony than the debate of a Dominican and Franciscan on the respective efficacy of the cowl of the order, to ascertain the salvation of him who happens to die in it. But have you no other reason for *being* fond of music, and for only *having been* fond of dancing? Nay, let me have ‘your most exquisite reason.’ ”
 ===Chinese===
+
 「这番可怕的描绘究竟是什么意思？」战栗的伊西多拉问道，「你的话于我如同谜语。你这样拿我取笑，是为了折磨我，还是为了嘲弄我？」
 
-「嘲弄！」她那狂野的访客重复道，「这倒是个绝妙的提议——*及时行乐万岁！（vive la bagatelle!）*让我们永远笑下去吧！——我们有的是同类替咱们撑场面。凡是在世上敢于欢笑过的人全在那里——歌者、舞者、快活人、享乐者、才华横溢之辈、受尽宠爱之人——凡是敢于错认自己宿命、甚至妄想享乐并非罪过、或者以为微笑并未违背自己身为受苦者之天职的人，全在那里。所有这等人必得在那样一种境遇下赎清自己的过错：到那时，哪怕是德谟克利特（Democritus）最顽固的门徒、他们当中最*笑个不停*的家伙，恐怕也不得不承认，至少在*那里*，『笑乃是狂妄』。」
+「嘲弄！」她那狂野的访客重复道，「这倒是个绝妙的提议——及时行乐万岁！（vive la bagatelle!）让我们永远笑下去吧！——我们有的是同类替咱们撑场面。凡是在世上敢于欢笑过的人全在那里——歌者、舞者、快活人、享乐者、才华横溢之辈、受尽宠爱之人——凡是敢于错认自己宿命、甚至妄想享乐并非罪过、或者以为微笑并未违背自己身为受苦者之天职的人，全在那里。所有这等人必得在那样一种境遇下赎清自己的过错：到那时，哪怕是德谟克利特（Democritus）最顽固的门徒、他们当中最笑个不停的家伙，恐怕也不得不承认，至少在那里，『笑乃是狂妄』。」
 
 「我听不懂你的话，」伊西多拉说道，无知与恐惧交织成的痛楚令她的心直往下沉。
 
@@ -724,22 +739,23 @@ There was a custom then, however indelicate and repulsive it may sound to modern
 
 「跳舞呢，我优雅美丽的心肝？」
 
-「我*从前*喜欢。」
+「我从前喜欢。」
 
 「你这两句回答语气轻重不同，是什么意思？」
 
-「我爱音乐——我必将永远爱它——它是追忆的语言。哪怕只是一小段旋律，也足以将我载回我自己那座小岛如梦似幻的福乐与魔幻生涯之中。至于跳舞，我却说不上那么喜欢。跳舞是我*学来*的——而音乐却是我*感受*到的。我永远忘不了头一回听见音乐的那个时辰，那时我以为那就是基督徒彼此交谈的语言。打那以后，我才听见他们说起另一种截然不同的语言。」
+「我爱音乐——我必将永远爱它——它是追忆的语言。哪怕只是一小段旋律，也足以将我载回我自己那座小岛如梦似幻的福乐与魔幻生涯之中。至于跳舞，我却说不上那么喜欢。跳舞是我学来的——而音乐却是我感受到的。我永远忘不了头一回听见音乐的那个时辰，那时我以为那就是基督徒彼此交谈的语言。打那以后，我才听见他们说起另一种截然不同的语言。」
 
-「他们的语言无疑并不总是悦耳的旋律，尤其是当他们就宗教争议彼此辩论的时候。说实在的，世上再没有比一名多明我会修士与一名方济各会修士争论究竟穿哪一派的僧袍死去才能稳妥升天堂更不谐和的场面了。不过，你*至今*仍爱音乐、却*曾经*才爱跳舞，莫非另有缘由？说吧，让我听听你『最精妙的缘由』。」
+「他们的语言无疑并不总是悦耳的旋律，尤其是当他们就宗教争议彼此辩论的时候。说实在的，世上再没有比一名多明我会修士与一名方济各会修士争论究竟穿哪一派的僧袍死去才能稳妥升天堂更不谐和的场面了。不过，你至今仍爱音乐、却曾经才爱跳舞，莫非另有缘由？说吧，让我听听你『最精妙的缘由』。」
 
 ===Original===
 It seemed as if this unhappy being was impelled by his ineffable destiny to deride the misery he inflicted, in proportion to its bitterness. His sarcastic levity bore a direct and fearful proportion to his despair. Perhaps this is also the case in circumstances and characters less atrocious. A mirth which is not gaiety is often the mask which hides the convulsed and distorted features of agony﻿—and laughter, which never yet was the expression of rapture, has often been the only intelligible language of madness and misery. Ecstasy only smiles﻿—despair laughs. It seemed, too, as if no keenness of ironical insult, no menace of portentous darkness, had power to revolt the feelings, or alarm the apprehensions, of the devoted being to whom they were addressed. Her “most exquisite reasons,” demanded in a tone of ruthless irony, were given in one whose exquisite and tender melody seemed still to retain the modulation on which its first sounds had been formed﻿—that of the song of birds, mingled with the murmur of waters.
 
 “I love music, because when I hear it I think of you. I have ceased to love dancing, though I was at first intoxicated with it, because, when dancing, I have sometimes forgot you. When I listen to music, your image floats on every note﻿—I hear you in every sound. The most inarticulate murmurs that I produce on my guitar (for I am very ignorant) are like a spell of melody that raises a form indescribable﻿—not you, but *my idea of you*. In your presence, though that seems necessary to my existence, I have never felt that exquisite delight that I have experienced in that of your image, when music has called it up from the recesses of my heart. Music seems to me like the voice of religion summoning to remember and worship the God of my heart. Dancing appears like a momentary apostasy, almost a profanation.”
 ===Chinese===
+
 这位不幸的生灵仿佛受自己那不可言喻的宿命驱使，他加诸旁人的苦楚越深重，便越是要加以嘲弄。他那刻薄的轻佻与他内心的绝望恰成可怖的正比。兴许在没那么凶残的境遇与性情里，情形亦复如此。一种并非欢欣的嬉笑，往往是遮掩剧痛扭曲面容的面具——而大笑，这从未真正表露过狂喜的表情，倒常常成了疯狂与凄惨唯一能让人听懂的语言。狂喜只会微笑——绝望才会大笑。然而，仿佛无论何等尖刻的反讽侮辱、何等不祥阴森的威吓，都无法激怒那位痴心倾听的女子，也无法惊醒她的戒心。那句以冷酷反讽讨要来的「最精妙的缘由」，她却用那样柔美动听的嗓音答了出来——那嗓音仿佛至今仍保留着它最初学发声时的韵律，即百鸟鸣啭与溪水潺潺的交融。
 
-「我爱音乐，因为每当我听见它，便会想起你。我不再爱跳舞了，尽管起初我也曾为此沉醉，只因跳舞的时候，我有时会忘了你。聆听音乐时，你的影子在每一个音符上浮动——我在每一个声响里都能听见你。哪怕我在吉他上拨出的最含混不成调的低吟（因为我实在愚笨），也宛如一道旋律的咒语，唤起一个难以形容的身影——不是你，而是*我心目中的你*。在你本人面前，虽说你之存在于我生命不可或缺，我却从未尝过那般极致甘美的欢欣——唯独当音乐从我心底深处唤起你的影子时，我才体会过那般欢欣。音乐于我而言，宛如宗教的呼唤，召我去铭记并敬拜我心中的神明。跳舞则像是一场短暂的叛教，几乎是一种亵渎。」
+「我爱音乐，因为每当我听见它，便会想起你。我不再爱跳舞了，尽管起初我也曾为此沉醉，只因跳舞的时候，我有时会忘了你。聆听音乐时，你的影子在每一个音符上浮动——我在每一个声响里都能听见你。哪怕我在吉他上拨出的最含混不成调的低吟（因为我实在愚笨），也宛如一道旋律的咒语，唤起一个难以形容的身影——不是你，而是我心目中的你。在你本人面前，虽说你之存在于我生命不可或缺，我却从未尝过那般极致甘美的欢欣——唯独当音乐从我心底深处唤起你的影子时，我才体会过那般欢欣。音乐于我而言，宛如宗教的呼唤，召我去铭记并敬拜我心中的神明。跳舞则像是一场短暂的叛教，几乎是一种亵渎。」
 
 ===Original===
 “That, indeed, is a sweet and subtle reason,” answered Melmoth, “and one that, of course, has but one failure﻿—that of not being sufficiently flattering to the hearer. And so my image floats on the rich and tremulous waves of melody one moment, like a god of the overflowing billows of music, triumphing in their swells, and graceful even in their falls﻿—and the next moment appears, like the dancing demon of your operas, grinning at you between the brilliant movement of your fandangoes, and flinging the withering foam of his black and convulsed lips into the cup where you pledge at your banqueting. Well﻿—dancing﻿—music﻿—let them go together! It seems that my image is equally mischievous in both﻿—in one you are tortured by reminiscence, and in the other by remorse. Suppose that image is withdrawn from you forever﻿—suppose that it were possible to break the tie that unites us, and whose vision has entered into the soul of both.”
@@ -797,23 +813,24 @@ As he spoke, his expression was at once so convulsed and so derisive, so indicat
 
 At these words, Melmoth approached as close as possible to the casement, and uttered a certain word which Isidora did not at first appear to hear, or understand﻿—trembling she repeated her request. In a still lower tone the answer was returned. Incredulous, and hoping that the answer had deceived her, she again repeated her petition. A withering monosyllable, not to be told, thundered in her ears﻿—and she shrieked as she closed the casement. Alas! the casement only shut out the form of the stranger﻿—not his image.
 ===Chinese===
+
 「虚荣！爱胡思乱想的美人儿，你不知自己在说什么；连那专司控诉的天使自己，也得把这一条从我的罪状簿上勾去。那是我被禁止、也绝无可能犯下的罪过；那是一种属于尘世的情感，故而我既无从沾染，也无从享用。不过有一点千真万确：此刻我的确感到了一丝凡人的骄傲。」
 
 「骄傲！骄傲什么？自从认识你以来，我唯一感到的骄傲便是至高无上的奉献——那种忘我的骄傲，教献祭的牺牲品比主持祭礼的祭司更为自己的花环感到自豪。」
 
-「可我感到的却是另一种骄傲，」梅尔莫斯答道，口气也傲慢无比，「——一种恰似当年降临你兴许在书上读到过的那几座古城的风暴般的骄傲：当它用毁灭的利爪抓起画作、宝石、乐器与欢宴，将它们摧毁、枯萎、封进灰烬之中时，它高声宣告：『向全世界毁灭吧，哪怕毁灭到世尽头，唯独在黑暗与腐朽里为我而活！保留你形体全部精妙的曲线！保留你色彩全部不灭的光华！——但单单为我一人保留！——为我，这个孤零零、无脉搏、无眼目、无心肝的拥抱者，拥抱一位不育的新娘——伏在永恒不毛的漆黑空巢上孵卵的怪物——一座山峦，体内的岩浆烈火早已将世间一切欢喜、生命一切福乐与来世一切盼望窒息、硬化并永远封存！』」
+「可我感到的却是另一种骄傲，」梅尔莫斯答道，口气也傲慢无比，「——一种恰似当年降临你兴许在书上读到过的那几座古城的风暴般的骄傲：当它用毁灭的利爪抓起画作、宝石、乐器与欢宴，将它们摧毁、枯萎、封进灰烬之中时，它高声宣告：『向全世界毁灭吧，哪怕毁灭到世界尽头，唯独在黑暗与腐朽里为我而活！保留你形体全部精妙的曲线！保留你色彩全部不灭的光华！——但单单为我一人保留！——为我，这个孤零零、无脉搏、无眼目、无心肝的拥抱者，拥抱一位不育的新娘——伏在永恒不毛的漆黑空巢上孵卵的怪物——一座山峦，体内的岩浆烈火早已将世间一切欢喜、生命一切福乐与来世一切盼望窒息、硬化并永远封存！』」
 
-他说话时，神情既抽搐又嘲弄，既透着恶毒又带着轻佻，教人心里直发毛，仿佛每一根触及并拧绞的神经都要枯萎；以至于伊西多拉尽管满怀纯真无助的赤诚，面对这个可怖的生灵也禁不住浑身战栗，战战兢兢、焦灼难安地追问道：「那么，你究竟愿不愿意属于我？或者，你这番可怕的话教我如何去懂？唉！*我*的心从未把自己裹进迷雾里——我心中真诚的光芒也从未像你颁布我宿命律法时那样，在雷鸣与烈火中迸发。」
+他说话时，神情既抽搐又嘲弄，既透着恶毒又带着轻佻，教人心里直发毛，仿佛每一根触及并拧绞的神经都要枯萎；以至于伊西多拉尽管满怀纯真无助的赤诚，面对这个可怖的生灵也禁不住浑身战栗，战战兢兢、焦灼难安地追问道：「那么，你究竟愿不愿意属于我？或者，你这番可怕的话教我如何去懂？唉！我的心从未把自己裹进迷雾里——我心中真诚的光芒也从未像你颁布我宿命律法时那样，在雷鸣与烈火中迸发。」
 
 「那么，伊西多拉，你愿意属于我么？」
 
 「去求我双亲吧。按照我虽不配却仍属其中的圣教仪轨，当着众人堂堂正正娶我，我便永远属于你。」
 
-「*永远！*」梅尔莫斯重复道，「说得好，*我*的新娘。那么，你将*永远*属于我了？——会的么，伊西多拉？」
+「永远！」梅尔莫斯重复道，「说得好，我的新娘。那么，你将永远属于我了？——会的么，伊西多拉？」
 
 「是的！——是的！——我说过。可太阳快要升起来了，我闻见橙花香气愈发浓了，晨风也凉了起来。快走吧——我在这里待得太久了——仆人们兴许快起身了，别叫他们撞见你——快走吧，我求你。」
 
-「我走——只问一句话——因为对我而言，日出也好、你们的仆人出现也好，天上地下的一切全都无关紧要。叫太阳待在地平线底下等着我吧。*你是我的！*」
+「我走——只问一句话——因为对我而言，日出也好、你们的仆人出现也好，天上地下的一切全都无关紧要。叫太阳待在地平线底下等着我吧。你是我的！」
 
 「是的，我是你的；可你必须向我家人求亲。」
 
@@ -830,4 +847,3 @@ At these words, Melmoth approached as close as possible to the casement, and utt
 「因为，」她说着落下泪来，「同你说话的那些人，向上帝祈祷时可不会用我这样的言语。他们会同你谈起家财与嫁妆；他们会打听你曾告诉过我的那片你拥有广袤丰饶领地的所在；若是他们问起我那些，我该如何作答呢？」
 
 听见这话，梅尔莫斯尽可能贴近窗棂，吐出了一个字眼——起初伊西多拉似乎没听清，或者没听懂——她浑身发抖地再次恳求他明说。他用更低沉的嗓音回了一个字。伊西多拉不敢置信，仍盼着方才那回答是自己听错了，第三次苦苦追问。一个令人如坠冰窟、不可言说的单音节字眼如惊雷般炸响在她耳畔——她发出一声尖叫，猛地关上了窗棂。唉！窗棂关住的只是陌生人的身形——却关不住他的影子。
-

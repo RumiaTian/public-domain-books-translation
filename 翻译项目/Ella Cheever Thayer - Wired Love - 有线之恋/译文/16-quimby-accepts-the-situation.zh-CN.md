@@ -1,4 +1,4 @@
-## XIV Quimby Accepts the Situation / 十四、昆比接受现实
+## XIV Quimby Accepts the Situation / 第十四章 昆比接受现实
 
 ===Original===
 When Quimby rushed out into the street, it was with some wild and indefinite intention of flying to the ends of the earth, but recalled to his senses by the stares of the passersby, he concluded he had better first return and get his hat. When he reached his own room, where Clem was thoughtfully pacing the floor, he flung himself face downwards upon the bed, groaning and kicking his feet spasmodically.
@@ -210,11 +210,12 @@ Cyn felt a mischievous desire to hint that time might relieve him of his objecti
 “I am very, very sorry!” murmured Nattie, and Clem saw there were tears in her eyes.
 
 ===Chinese===
+
 「我一直在跟他讲的就是这个，」克莱姆说，「哪个女人也不肯在这种情况下硬贴上来！」
 
 「她肯的，我感觉得到！」执迷不悟的昆比答道。「罗杰斯小姐——纳蒂，我——我谢谢你，我——我会永远记着你，当一个高不可及又可亲的人，还盼着某个更配得上你的人，能替我圆上我原本想做而没能做成的一切。可是我——我生来就是出岔子的命，你知道的，我——我习惯了——而且真该谢天谢地，那岔子没出在克林小姐身上！」
 
-「我很抱、很抱歉！」纳蒂喃喃说，克莱姆看见她眼里含着泪。
+「我非常、非常抱歉！」纳蒂喃喃说，克莱姆看见她眼里含着泪。
 
 ===Original===
 “Moral—never make love in the dark!” said Cyn, looking with solemn warning at Clem.

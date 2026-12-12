@@ -448,7 +448,8 @@ Maskull kept looking from one to the other in amazement. There seemed to be a de
 ===Original===
 They set off through a wood, keeping close to its border, so that for a mile or more they were within sight of the long, narrow lake that flowed beside it. The trees were low and thin; their *dolm*-coloured leaves were all folded. There was no underbrush﻿—they walked on clean, brown earth. A distant waterfall sounded. They were in shade, but the air was pleasantly warm. There were no insects to irritate them. The bright lake outside looked cool and poetic.
 ===Chinese===
-他们穿过一片树林上路，紧贴着林缘走，因此有一英里多的路程，始终望得见旁边那条又长又窄的湖。树木低矮稀疏；*多尔姆*色的叶子全都合拢着。林下没有灌木——他们走在干净的褐色泥土上。远处传来瀑布声。他们在荫翳里，空气却暖得宜人。没有蚊虫来搅扰他们。林外明亮的湖水，看去清凉而富有诗意。
+
+他们穿过一片树林上路，紧贴着林缘走，因此有一英里多的路程，始终望得见旁边那条又长又窄的湖。树木低矮稀疏；多尔姆色的叶子全都合拢着。林下没有灌木——他们走在干净的褐色泥土上。远处传来瀑布声。他们在荫翳里，空气却暖得宜人。没有蚊虫来搅扰他们。林外明亮的湖水，看去清凉而富有诗意。
 
 ===Original===
 Gangnet pressed Maskull’s arm affectionately. “If the bringing of you from your world had fallen to me, Maskull, it is here I would have brought you, and not to the scarlet desert. Then you would have escaped the dark spots, and Tormance would have appeared beautiful to you.”
@@ -713,7 +714,8 @@ None of the three men said anything more until they emerged into the open day. T
 ===Original===
 Three parts of this country consisted of smooth water. It was a succession of large, low-shored lakes, divided by narrow strips of tree-covered land. The lake immediately before them had its small end to the forest. It was there about a third of a mile wide. The water at the sides and end was shallow, and choked with *dolm*-coloured rushes; but in the middle, beginning a few yards from the shore, there was a perceptible current away from them. In view of this current, it was difficult to decide whether it was a lake or a river. Some little floating islands were in the shallows.
 ===Chinese===
-这片国土的四分之三是平滑的水面。那是一个接一个湖岸低矮的大湖，被窄窄的、覆着林木的陆地隔开。紧挨着他们的那片湖，窄端朝着森林。在那里湖面约三分之一英里宽。两侧和尽头的湖水很浅，塞满了*多尔姆*色的芦苇；可是在湖心，离岸几码的地方，有一股感觉得到的水流背他们而去。有这股水流在，就难以断定它是湖还是河。浅水处漂着几座小小的浮岛。
+
+这片国土的四分之三是平滑的水面。那是一个接一个湖岸低矮的大湖，被窄窄的、覆着林木的陆地隔开。紧挨着他们的那片湖，窄端朝着森林。在那里湖面约三分之一英里宽。两侧和尽头的湖水很浅，塞满了多尔姆色的芦苇；可是在湖心，离岸几码的地方，有一股感觉得到的水流背他们而去。有这股水流在，就难以断定它是湖还是河。浅水处漂着几座小小的浮岛。
 
 ===Original===
 “Is it here that we take to the water?” inquired Maskull.
@@ -858,7 +860,8 @@ Krag laughed, but said no more. Presently he lay down at full length, with his f
 ===Original===
 Two hours passed. The land on either side was more than a mile distant. In front of them there was no land at all. Behind them, the Lichstorm Mountains were blotted out from view by a haze that had gathered together. The sky ahead, just above the horizon, began to be of a strange colour. It was an intense *jale*-blue. The whole northern atmosphere was stained with *ulfire*.
 ===Chinese===
-两个钟头过去了。两侧的陆地都已在一英里开外。前方则根本没有陆地。身后，利奇风暴山脉被聚拢来的薄雾遮没，看不见了。前方的天空，紧贴地平线之上，开始显出一种奇异的颜色。那是一种浓烈的*杰尔色*蓝。整个北方大气都染上了*乌尔火色*。
+
+两个钟头过去了。两侧的陆地都已在一英里开外。前方则根本没有陆地。身后，利奇风暴山脉被聚拢来的薄雾遮没，看不见了。前方的天空，紧贴地平线之上，开始显出一种奇异的颜色。那是一种浓烈的杰尔色蓝。整个北方大气都染上了乌尔火色。
 
 ===Original===
 Maskull’s mind grew disturbed. “Alppain is rising, Gangnet.”
@@ -883,7 +886,8 @@ Gangnet smiled wistfully. “It begins to trouble you?”
 ===Original===
 The two men went on watching the blue sunrise. The entire sky in the north, halfway up to the zenith, was streaked with extraordinary colours, among which *jale* and *dolm* predominated. Just as the principal character of an ordinary dawn is mystery, the outstanding character of this dawn was wildness. It did not baffle the understanding, but the heart. Maskull felt no inarticulate craving to seize and perpetuate the sunrise, and make it his own. Instead of that, it agitated and tormented him, like the opening bars of a supernatural symphony.
 ===Chinese===
-两人继续望着这场蓝色的日出。北方的整片天空，直到半壁天顶，都涂满了异彩，其中以*杰尔色*和*多尔姆*为主。寻常黎明的主调是神秘，而这场黎明的基调是狂野。它难倒的不是理智，而是心。马斯库尔没有那种想把日出抓住、留住、据为己有的、说不出口的渴望。非但如此，它搅动他、折磨他，像一部超自然交响曲的最初几个小节。
+
+两人继续望着这场蓝色的日出。北方的整片天空，直到半壁天顶，都涂满了异彩，其中以杰尔色和多尔姆为主。寻常黎明的主调是神秘，而这场黎明的基调是狂野。它难倒的不是理智，而是心。马斯库尔没有那种想把日出抓住、留住、据为己有的、说不出口的渴望。非但如此，它搅动他、折磨他，像一部超自然交响曲的最初几个小节。
 
 ===Original===
 When he looked back to the south, Branchspell’s day had lost its glare, and he could gaze at the immense white sun without flinching. He instinctively turned to the north again, as one turns from darkness to light.
@@ -1013,7 +1017,8 @@ Gangnet’s face was transfigured with an extraordinary spiritual beauty; he loo
 ===Original===
 They both rose. At the same moment the gathering mist began to obscure Alppain’s disk, changing it from blue to a vivid *jale*.
 ===Chinese===
-两人都站了起来。就在这时，越聚越浓的雾开始遮暗阿尔佩因的圆盘，把它从蓝色变成一片鲜烈的*杰尔色*。
+
+两人都站了起来。就在这时，越聚越浓的雾开始遮暗阿尔佩因的圆盘，把它从蓝色变成一片鲜烈的杰尔色。
 
 ===Original===
 “What do you want with us, Krag?” asked Maskull with simple composure.

@@ -374,7 +374,8 @@ The next evening the two friends left Hull by a late train, and reaching Leatham
 “We’re certain enough of that,” Leatham went on, “and we’re certain of something else too. I arranged to drop down on the wharf when the discharging was about finished, and I had a chat with the captain; superior chap, that. I told him I was interested in his ship, for it was the largest I have ever seen up at my wharf, and that I had been thinking of getting one something the same built. I asked him if he would let me see over her, and he was most civil and took me over the entire boat. There was no part of her we didn’t examine, and I’m prepared to swear there were no props left on board. So we may take it that whatever else they’re up to, they’re not carrying brandy in faked pit-props. Nor, so far as I can see, in anything else either.”
 The three men smoked in silence for some time and then Hilliard spoke.
 ===Chinese===
-“这一点咱们够确定了，”利瑟姆接着说，“另有一点也一样确定。我安排在卸货快完时踱到码头上去，跟船长聊了聊；是个自视甚高的家伙。我告诉他，我对他的船很感兴趣，因为那是我码头上见过的最大的船，我还说，一直琢磨着造一条大致相仿的。我问他能不能让我上船看看，他客气得很，领我把整条船走了一遍。船上没有一处我们没查到，我敢起誓，船上没剩下一根坑木。所以咱们可以认定：不管他们还搞别的什么名堂，总不是用假坑木运白兰地。而且依我看，用别的什么运也不是。”
+
+“这一点咱们够确定了，”利瑟姆接着说，“另有一点也一样确定。我安排在卸货快完时踱到码头上去，跟船长聊了聊；是个很有派头的家伙。我告诉他，我对他的船很感兴趣，因为那是我码头上见过的最大的船，我还说，一直琢磨着造一条大致相仿的。我问他能不能让我上船看看，他客气得很，领我把整条船走了一遍。船上没有一处我们没查到，我敢起誓，船上没剩下一根坑木。所以咱们可以认定：不管他们还搞别的什么名堂，总不是用假坑木运白兰地。而且依我看，用别的什么运也不是。”
 三人闷头抽了一阵烟，随后希利亚德开了口。
 
 ===Original===

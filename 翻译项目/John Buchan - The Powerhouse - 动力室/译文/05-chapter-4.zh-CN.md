@@ -119,9 +119,6 @@ That night I went carefully over every item in the evidence to try and decide on
 
 ===Chinese===
 那天夜里，我把凭证的每一条都仔细过了一遍，好决定下一步该怎么走。我必须更多地摸清我的敌人们。拉姆利这一头，我十分肯定他会让我无从下手；可我想，对付那位“超级管家”，我或许还能多几分胜算。事实证明，我几乎立刻就摸到了他的踪迹。
-
----
-
 ===Original===
 Next day I was in a case at the Old Bailey. It was an important prosecution for fraud, and I appeared, with two leaders, for the Bank concerned. The amazing and almost incredible thing about this story of mine is the way clues kept rolling in unsolicited, and I was to get another from this dull prosecution. I suppose that the explanation is that the world is full of clues to everything, and that, if a man’s mind is sharp-set on any quest, he happens to notice and take advantage of what otherwise he would miss.
 
@@ -198,7 +195,7 @@ The clerk had given me the name of the office to whose address he had written to
 I rang up the partner whom I knew and told him a very plausible story of having a message for one of Mr. Pavia’s servants, and asked him if he were in touch with them and could forward letters. He made me hold the line, and then came back and told me that he had forwarded letters for Tuke, the butler, and one Routh who was a groom or footman. Tuke had gone abroad to join his master and he did not know his address. But he advised me to write to the White Lodge.
 
 ===Chinese===
-我给认识的那位合伙人打了个电话，编了一套十分入情入理的话，说我有一桩口信要转给帕维亚先生手下一个仆人，便问他是否与那些仆人有联络、能否代为转信。他让我别挂线，过了一会儿回来告诉我，说他确实替一位名叫图克的管家、还有一个叫劳思的马夫（或是一名男仆）转转过信件。图克已经出国去侍奉主人了，他不知道图克的下落。不过他劝我不妨写信到白屋（the White Lodge）去。
+我给认识的那位合伙人打了个电话，编了一套十分入情入理的话，说我有一桩口信要转给帕维亚先生手下一个仆人，便问他是否与那些仆人有联络、能否代为转信。他让我别挂线，过了一会儿回来告诉我，说他确实替一位名叫图克的管家、还有一个叫劳思的马夫（或是一名男仆）转过信件。图克已经出国去侍奉主人了，他不知道图克的下落。不过他劝我不妨写信到白屋（the White Lodge）去。
 
 ===Original===
 I thanked him and rang off. That was settled anyhow. Tuke’s real name was Routh, and it was Tuke who had gone to Bokhara.
@@ -210,7 +207,7 @@ I thanked him and rang off. That was settled anyhow. Tuke’s real name was Rout
 My next step was to ring up Macgillivray at Scotland Yard and get an appointment in half an hour’s time. Macgillivray had been at the Bar—I had read in his chambers—and was now one of the heads of the Criminal Investigation Department. I was about to ask him for information which he was in no way bound to give me, but I presumed on our old acquaintance.
 
 ===Chinese===
-我的下一步，便是给苏格兰场（Scotland Yard）的麦克吉利夫雷（Macgillivray）挂个电话，约他半小时后见一面。麦克吉利夫雷曾是律师界（the Bar）中人——我曾在他的事务所里做过见习生——如今是刑事调查局的几位主管之一。我要向他打听的消息，他全然没有义务奉告，可我只好倚老卖老，借我们那点旧交情了。
+我的下一步，便是给苏格兰场（Scotland Yard）的麦克吉利夫雷（Macgillivray）挂个电话，约他半小时后见一面。麦克吉利夫雷曾是律师界（the Bar）中人——我曾在他的事务所里做过见习生——如今是刑事调查局的几位主管之一。我要向他打听的消息，他全然没有义务奉告，可我只好仗着我们那点旧交情了。
 
 ===Original===
 I asked him first whether he had ever heard of a secret organisation which went under the name of the Powerhouse. He laughed out loud at my question.
@@ -239,9 +236,6 @@ Macgillivray promised to make certain inquiries, and I walked home in a state of
 
 ===Chinese===
 麦克吉利夫雷答应去查问一番，我便踏着一种扬眉吐气的心情走回了家。如今我确切地知道是谁去了布哈拉，也对这位旅人的过往有所了解。一个名誉扫地的天才，正是拉姆利那些图谋最合适的人选——这种人巴不得跳出常规的藩篱，去使唤自己的脑力。在这突厥斯坦（Turkestan）某处的荒原上，这位昔日的工会干事正在追寻皮特-赫伦的下落。我想，图克先生这种人，下手未必会有多少顾忌。
-
----
-
 ===Original===
 I dined at the club and left early. Going home, I had an impression that I was being shadowed.
 
@@ -282,7 +276,7 @@ Next day the sense of espionage increased. I was in the habit of walking down to
 I walked up Park Lane, for it seemed to me that by taking the Tube at the Marble Arch Station I could bring matters to the proof. I have a knack of observing small irrelevant details, and I happened to have noticed that a certain carriage in the train which left Marble Arch about 9:30 stopped exactly opposite the exit at the Chancery Lane Station, and by hurrying up the passage one could just catch the lift which served an earlier train and so reach the street before any of the other travellers.
 
 ===Chinese===
-我沿着公园巷（Park Lane）走去，因为我心想，在大理石拱门站（Marble Arch Station）搭地铁，便可把事情验证个明白。我有个记取细枝末节的本事，而我又恰好留意到：约莫 9:30 从大理石拱门开出的一班列车里，某一节车厢正好停在大法官巷站（Chancery Lane Station）的出口对面，只要在过道里加快脚步，便能刚好赶上一部为一班更早列车服务的电梯，从而抢在其他所有旅客之前到达地面。
+我沿着公园巷（Park Lane）走去，因为我心想，在大理石拱门站（Marble Arch Station）搭地铁，便可把事情验证个明白。我有个记取细枝末节的本事，而我又恰好留意到：约莫九点半从大理石拱门开出的一班列车里，某一节车厢正好停在大法官巷站（Chancery Lane Station）的出口对面，只要在过道里加快脚步，便能刚好赶上一部为一班更早列车服务的电梯，从而抢在其他所有旅客之前到达地面。
 
 ===Original===
 I performed this manoeuvre with success, caught the early lift, reached the street and took cover behind a pillar-box from which I could watch the exit of passengers from the stairs. I judged that my tracker, if he missed me below, would run up the stairs rather than wait for the lift. Sure enough, a breathless gentleman appeared, who scanned the street eagerly, and then turned to the lift to watch the emerging passengers. It was clear that the espionage was no figment of my brain.
@@ -354,7 +348,7 @@ With an ingenuous countenance I explained that he had been at Oxford with me and
 ===Chinese===
 他戴着那副有色眼镜，打趣似的端详着我的脸。
 
-“我要到格罗夫纳街（Grosvenor Place）去拜访一个人，”他说，“便也斗胆请你赏光同行，聊作回报。这么说，你认识我那位年轻朋友皮特-赫伦？”
+“我要到格罗夫纳坊（Grosvenor Place）去拜访一个人，”他说，“便也斗胆请你赏光同行，聊作回报。这么说，你认识我那位年轻朋友皮特-赫伦？”
 
 我一脸坦然地解释说，他跟我是牛津（Oxford）的同学，我们还有共同的朋友。
 
@@ -366,9 +360,7 @@ With an ingenuous countenance I explained that he had been at Oxford with me and
 ===Chinese===
 “一个才华横溢的年轻人，”拉姆利说。“跟你一样，他偶尔也来为老朽的孤寂解解闷。那么，他跟你提起过我？”
 
-“提过，”我说，厚着脸皮撒了个谎。“他从前常跟我说起您的收藏。”
-
-（倘若拉姆利与查尔斯相知甚深，他定能当场拆穿我，因为后者即便为了卢浮宫（the Louvre）的全部珍宝，也不肯多过一条马路。）
+“提过，”我说，厚着脸皮撒了个谎。“他从前常跟我说起您的收藏。”（倘若拉姆利与查尔斯相知甚深，他定能当场拆穿我，因为后者即便为了卢浮宫（the Louvre）的全部珍宝，也不肯多过一条马路。）
 
 ===Original===
 “Ah, yes, I have picked up a few things. If ever you should care to see them I should be honoured. You are a connoisseur? Of a sort? You interest me for I should have thought your taste lay in other directions than the dead things of art. Pitt-Heron is no collector. He loves life better than art, as a young man should. A great traveller our friend—the Laurence Oliphant or Richard Burton of our day.”
@@ -380,7 +372,7 @@ With an ingenuous countenance I explained that he had been at Oxford with me and
 We stopped at a house in Grosvenor Place, and he relinquished my arm. “Mr. Leithen,” he said, “a word from one who wishes you no ill. You are a friend of Pitt-Heron, but where he goes you cannot follow. Take my advice and keep out of his affairs. You will do no good to him, and you may bring yourself into serious danger. You are a man of sense, a practical man, so I speak to you frankly. But, remember, I do not warn twice.”
 
 ===Chinese===
-我们在格罗夫纳街的一宅门前停下，他松开了我的胳膊。“利思滕先生，”他说，“这是一个对你并无恶意的人的一句话。你是皮特-赫伦的朋友，可他要去的地方，你跟不了。听我一句劝，别再插手他的事。你帮不了他什么，倒可能给自己招来大祸。你是个明白人，一个务实的人，所以我把话跟你挑明了说。不过你记着，我从不警告第二次。”
+我们在格罗夫纳坊的一宅门前停下，他松开了我的胳膊。“利思滕先生，”他说，“这是一个对你并无恶意的人的一句话。你是皮特-赫伦的朋友，可他要去的地方，你跟不了。听我一句劝，别再插手他的事。你帮不了他什么，倒可能给自己招来大祸。你是个明白人，一个务实的人，所以我把话跟你挑明了说。不过你记着，我从不警告第二次。”
 
 ===Original===
 He took off his glasses, and his light, wild eyes looked me straight in the face. All benevolence had gone, and something implacable and deadly burned in them. Before I could say a word in reply he shuffled up the steps of the house and was gone.﻿ ﻿…

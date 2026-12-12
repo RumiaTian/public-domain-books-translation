@@ -72,6 +72,7 @@ Odour of musk and roses
  And every flower that sweetest smell discloses.
 
 ===Chinese===
+
 麝香与玫瑰的气息
 
  熏香你绯红的双唇，
@@ -82,7 +83,7 @@ Odour of musk and roses
 
  借给你的葬礼，
 
- 还有每一朵吐露至甜香气 的花。
+ 还有每一朵吐露至甜香气的花。
 
 ===Original===
 

@@ -1,4 +1,4 @@
-## XX / 二十
+## XX / 第二十章
 
 ===Original===
 Mademoiselle de Chaucheron Rings Down the Curtain
@@ -266,6 +266,7 @@ Clothilde gazed at Cleone for a moment. Then she swept a deep curtsey.
 “*Je me trompe*,” she said, smiling. “*Le petit Philippe au cœur trouvé.*”
 
 ===Chinese===
+
 菲利普和克莱奥妮被欢迎的人群围在当中。克莱奥妮的手被吻了十几次。欢天喜地的问题接连朝菲利普抛来。
 
 圣丹坦一把握住他的手。
@@ -286,7 +287,7 @@ Clothilde gazed at Cleone for a moment. Then she swept a deep curtsey.
 
 菲利普从圣丹坦的拉扯中脱出身来，握住妻子的手。
 
-“*Mademoiselle de Chaucheron, chérie*（亲爱的德·肖什龙小姐）。”他说着，躬身一礼。
+“*Mademoiselle de Chaucheron, chérie*（德·肖什龙小姐，亲爱的）。”他说着，躬身一礼。
 
 克洛蒂尔德盯着克莱奥妮端详了片刻。随即她深深行了个屈膝礼。
 

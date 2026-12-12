@@ -6,7 +6,7 @@ For this perplexing matter the curious may consult Paul Verville’s *Notice sur
 
 ===Chinese===
 
-关于此困惑之处，好奇者可查阅保罗·维尔维尔（Paul Verville）的《尼古拉斯·德·卡昂生平考》（*Notice sur la vie de Nicolas de Caen*）第93页及以下。尼古拉斯在其“尾声”中当然承认了对安托万·里齐（Antoine Riczi）的借鉴。↩︎
+关于此困惑之处，好奇者可查阅保罗·维尔维尔（Paul Verville）的《尼古拉·德·卡昂生平考》（*Notice sur la vie de Nicolas de Caen*）第93页及以下。尼古拉在其“跋”中当然承认了对安托万·里齐（Antoine Riczi）的借鉴。↩︎
 
 ===Original===
 
@@ -22,7 +22,7 @@ Not without indulgence in anachronism. But Nicolas, be it repeated, was no Gradg
 
 ===Chinese===
 
-不无时代错置之嫌。但须再次强调，尼古拉斯绝非葛擂梗式（Gradgrindian）的刻板之人。↩︎
+不无时代错置之嫌。但须再次强调，尼古拉绝非葛擂梗式（Gradgrindian）的刻板之人。↩︎
 
 ===Original===
 
@@ -30,7 +30,7 @@ Nicolas gives this ballad in full, but, for obvious reasons, his translator woul
 
 ===Chinese===
 
-尼古拉斯全文收录了这首民谣，但出于显而易见的原因，其译者宁愿另作处理。↩︎
+尼古拉全文收录了这首民谣，但出于显而易见的原因，其译者宁愿另作处理。↩︎
 
 ===Original===
 
@@ -38,4 +38,4 @@ Nicolas unaccountably omits to mention that during the French wars she had ruled
 
 ===Chinese===
 
-尼古拉斯莫名地省略了提及，在法兰西战争期间，她曾以摄政王身份卓越地统治英格兰——尽管此事实，如您稍后将见，乃其编年史之关键。↩︎
+尼古拉莫名地省略了提及，在法兰西战争期间，她曾以摄政身份卓越地统治英格兰——尽管此事实，如您稍后将见，乃其编年史之关键。↩︎

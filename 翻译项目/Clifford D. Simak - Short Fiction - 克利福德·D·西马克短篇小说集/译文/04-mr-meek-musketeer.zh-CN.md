@@ -70,9 +70,10 @@ Thirty years of reducing high adventure to cold figures. Thirty years of recordi
 Nor could Belmont have guessed or Meek formed in words the romanticism that glowed within the middle-aged bookkeeper's heart… a thing that sometimes hurt… something earthbound that forever cried for space.
 
 ===Chinese===
+
 因为贝尔蒙特无从知晓，而驼着背、头发花白的簿记员奥利弗·米克也无法诉说的，是那三十年的节俭与梦想。三十年里，他就坐在那儿，对着账本和计算器佝偻着背，窗外便是太空港，他看着一艘艘虚空之船从那里升空。三十年里，他零星捕捉着那些驾驶飞船的人谈话的片段。那些人和那些船，身上还沾着遥远异星的陌生尘埃。船身上带着奇异的划痕与疤痕，那些人的舌尖上则带着奇异的言辞。
 
-三十年，把惊心动魄的冒险压缩成冰冷的数字。三十年，把奇异的货物和更为奇异的故事记进账册。三十年，透过一扇窗子看着出航的火箭在停机坪上掘出一个又一个熔融的坑。三十年，停留在生活的边缘、最最边沿……却从不曾真正置身其中。
+三十年，把惊心动魄的冒险压缩成冰冷的数字。三十年，把奇异的货物和更为奇异的故事记进账册。三十年，透过一扇窗子看着出航的火箭在停机坪上掘出一个又一个熔融的坑。三十年，停留在生活的边缘、最最边沿……却*从不曾*真正置身其中。
 
 贝尔蒙特也猜不到，米克更无法形诸言语的，是那在这位中年簿记员心底燃烧的浪漫情怀……一种时时作痛的东西……某种被拴在地球上、却永远向着太空呼喊的东西。
 
@@ -364,13 +365,14 @@ In the space of an hour, he had seen more money pass across the table than he ha
 But there was something else too… something wrong about the dealing. He couldn't figure quite what it was, but he had read an article about how gamblers dealt the cards when they didn't aim to give the other fellow quite an even break. And there had been something about Luke's dealing… something that he had read about in that article.
 
 ===Chinese===
+
 斯蒂菲手里攥着一个葫芦——三条A带一对K——他眼里那神情，活像一只正悄悄逼近一碟奶油的猫。
 
 牌桌上只剩两个人在赌了：斯蒂菲，还有一个油头滑脑、名叫卢克（Luke）的家伙。随着赌注越抬越高、赌局越来越火热，桌上其余的人都陆续退出了。
 
 奥利弗·米克站在斯蒂菲身后，敬畏地看着，几乎屏住了呼吸。
 
-这才是生活……是在月球出口公司那个塞满计算器和落满灰尘的账本的小格档里，做梦也梦不到的那种生活。
+这才是生活……是在月球出口公司那个塞满计算器和落满灰尘的账本的小隔间里，做梦也梦不到的那种生活。
 
 短短一个钟头里，他眼看着从这桌面上易手的钱，比他这辈子挣过的所有的钱加起来还多。赌注节节攀升、层层垒高，一笔笔身家性命就押在翻开一张牌的一瞬间。
 

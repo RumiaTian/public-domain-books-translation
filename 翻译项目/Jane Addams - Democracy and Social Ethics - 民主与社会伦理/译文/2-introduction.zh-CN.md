@@ -93,14 +93,15 @@ Partly through this wide reading of human life, we find in ourselves a new affin
 ===Original===
 We can recall among the selfish people of our acquaintance at least one common characteristic—the conviction that they are different from other men and women, that they need peculiar consideration because they are more sensitive or more refined. Such people "refuse to be bound by any relation save the personally luxurious ones of love and admiration, or the identity of political opinion, or religious creed." We have learned to recognize them as selfish, although we blame them not for the will which chooses to be selfish, but for a narrowness of interest which deliberately selects its experience within a limited sphere, and we say that they illustrate the danger of concentrating the mind on narrow and unprogressive issues.
 
-===Chinese====
+===Chinese===
 在我们认识的自私者当中，至少能想起一个共同特征——他们坚信自己与众不同，因为更敏感或更文雅而需要特殊的体谅。这类人「拒绝受任何关系的约束，除非那是爱慕与钦羡这类供个人享受的关系，或是政见的一致、宗教信条的相同」。我们已学会把他们认作自私，尽管我们责备的并非那种选择自私的意志，而是那种刻意把自身经验限定在狭小圈子里选取的兴趣之狭窄；我们会说，他们恰好例示了将心思集中于狭隘而不求进步之事上的危险。
 
 ===Original===
 We know, at last, that we can only discover truth by a rational and democratic interest in life, and to give truth complete social expression is the endeavor upon which we are entering. Thus the identification with the common lot which is the essential idea of Democracy becomes the source and expression of social ethics. It is as though we thirsted to drink at the great wells of human experience, because we knew that a daintier or less potent draught would not carry us to the end of the journey, going forward as we must in the heat and jostle of the crowd.
 
 ===Chinese===
-我们终于知道，唯有凭借一种理性的、民主的对生活的关切，才能发现真理；而赋予真理以完全的社会表达，正是我们正在投入的事业。于是，与共同命运融为一体——这一民主的根本观念——便成为社会伦理的源泉与表达。这就好比我们渴切地要在人类经验的巨井中痛饮，因为我们知道，较为清淡、效力较弱的饮品无法支撑我们走完全程——我们既必须在人群的燥热与推挤中前行。
+
+我们终于知道，唯有凭借一种理性的、民主的对生活的关切，才能发现真理；而赋予真理以完全的社会表达，正是我们正在投入的事业。于是，与共同命运融为一体——这一民主的根本观念——便成为社会伦理的源泉与表达。这就好比我们渴切地要在人类经验的巨井中痛饮，因为我们知道，较为清淡、效力较弱的饮品无法支撑我们走完全程——我们必须在人群的燥热与推挤中前行。
 
 ===Original===
 The six following chapters are studies of various types and groups who are being impelled by the newer conception of Democracy to an acceptance of social obligations involving in each instance a new line of conduct. No attempt is made to reach a conclusion, nor to offer advice beyond the assumption that the cure for the ills of Democracy is more Democracy, but the quite unlooked-for result of the studies would seem to indicate that while the strain and perplexity of the situation is felt most keenly by the educated and self-conscious members of the community, the tentative and actual attempts at adjustment are largely coming through those who are simpler and less analytical.

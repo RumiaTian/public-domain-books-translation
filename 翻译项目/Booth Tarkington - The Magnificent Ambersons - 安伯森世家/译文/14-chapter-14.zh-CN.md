@@ -28,11 +28,12 @@ George immediately seized pen and paper, plaintively but vigorously requesting L
 > Isabel.
 
 ===Chinese===
+
 乔治立刻抓起了纸笔，又委屈又起劲地恳求露西，千万别去设想他留胡子——无论是仪表堂堂的胡子还是别的什么样，哪怕到了风烛残年也断乎没有。把这场关于想象之胡的抗议书写完毕之后，他的信在末尾软了下来，透出一股温柔劲儿；跟着便去读母亲的来信——那封信恰与露西的信同时送到。伊莎贝尔写自阿什维尔（Asheville），她刚陪着丈夫抵达那里。
 
 > 我看你父亲的气色已经好些了，亲爱的，虽然我们到这儿才不过几个钟头。说不定我们恰好找着了给他调养身子的理想地方。医生们说，他们巴不得正是如此；果真如此，那我们同他打的那场长久攻坚战——好劝得他服软前来——也就值了。可怜的好人儿，他闷闷不乐，倒不是为了自己的病，而是为了要撇下他那间事务所里的一摊子烦难，把它们暂且丢开一阵——他真能丢得开就好啦！好一家人加上他顶要好的那几位朋友一齐施压，才把他劝了来——父亲、我哥哥乔治、范妮，还有尤金·摩根，轮番地缠个不停，他实在只好让步。我怕只怕，我一心急着要他依了医生的心愿，在这上头急昏了头，我哥哥乔治同悉尼和阿米莉亚的那场为难，我没能像本该的那样帮他一把。我实在过意不去！哥哥乔治这回恼火得很，我从没见他恼成这样——他们如愿以偿了，听说不久就要坐船去佛罗伦萨（Florence）定居。父亲说，他受够了没完没了的劝说——我恐怕他用的字眼是“唠叨”。我不明白人怎么能这样行事。哥哥乔治说，他们就算是安伯森家的人，也俗气！我恐怕差不多同意他这话。至少，我看他们不体谅人。可我真不明白，干吗要把这一肚子统统倒给你，可怜的小宝贝！等你放假回家，这事早就忘得干干净净了；反正它跟你也该没多大相干，或者压根儿不相干。忘掉我犯的这个傻吧！
 
-> 你父亲正等着我陪他散步呢——这是个顶好的兆头，因为近来做在家里，他总觉得走不动多少路。我可不能让他久等。落雨天千万记着穿雨衣、套胶鞋；天一开始转凉，就穿上阿尔斯特大衣。你要是能瞧瞧你父亲现在的模样就好了。气色好多了！要是这地方对他相宜，我们打算住上六个星期。眼下看着，真的已经相宜了！他刚在门口喊了一声，说他在等着呢。别抽太多烟，亲爱的孩子。
+> 你父亲正等着我陪他散步呢——这是个顶好的兆头，因为近来待在家里，他总觉得走不动多少路。我可不能让他久等。落雨天千万记着穿雨衣、套胶鞋；天一开始转凉，就穿上阿尔斯特大衣。你要是能瞧瞧你父亲现在的模样就好了。气色好多了！要是这地方对他相宜，我们打算住上六个星期。眼下看着，真的已经相宜了！他刚在门口喊了一声，说他在等着呢。别抽太多烟，亲爱的孩子。
 
 > 挚爱你的母亲
 
@@ -80,6 +81,7 @@ When George left the room, his arm was about his black-robed mother, his shoulde
 Isabel did look pretty pale, but not ghastly pale, as Fanny did. Fanny’s grief was overwhelming; she stayed in her room, and George did not see her until the next day, a few minutes before the funeral, when her haggard face appalled him. But by this time he was quite himself again, and during the short service in the cemetery his thoughts even wandered so far as to permit him a feeling of regret not directly connected with his father. Beyond the open flower-walled grave was a mound where new grass grew; and here lay his great-uncle, old John Minafer, who had died the previous autumn; and beyond this were the graves of George’s grandfather and grandmother Minafer, and of his grandfather Minafer’s second wife, and her three sons, George’s half-uncles, who had been drowned together in a canoe accident when George was a child—Fanny was the last of the family. Next beyond was the Amberson family lot, where lay the Major’s wife and their sons Henry and Milton, uncles whom George dimly remembered; and beside them lay Isabel’s older sister, his Aunt Estelle, who had died, in her girlhood, long before George was born. The Minafer monument was a granite block, with the name chiseled upon its one polished side, and the Amberson monument was a white marble shaft taller than any other in that neighbourhood. But farther on there was a newer section of the cemetery, an addition which had been thrown open to occupancy only a few years before, after dexterous modern treatment by a landscape specialist. There were some large new mausoleums here, and shafts taller than the Ambersons’, as well as a number of monuments of some sculptural pretentiousness; and altogether the new section appeared to be a more fashionable and important quarter than that older one which contained the Amberson and Minafer lots. This was what caused George’s regret, during the moment or two when his mind strayed from his father and the reading of the service.
 
 ===Chinese===
+
 ……他到站的时候，接他的是乔治舅舅和安伯森少校——少校有生以来头一回来接他这位外孙。老人家坐在他那辆闭式马车里（那车身上还欠着一层漆），停在车站门口；可外孙一露面，他便下了车，颤巍巍地迎上前来，一把抓住乔治的手。“可怜的孩子！”他说着，一遍又一遍拍他的肩膀。“可怜的孩子！可怜的小乔治！”
 
 乔治对自己的损失还没有全然醒悟过来：这会儿他只是晕头晕脑；少校拍个不停，嘴里翻来覆去念叨着“可怜的孩子”，乔治险些被一股难以抗拒的冲动攫住，想告诉他外祖父：他又不是一条卷毛狗。可他还是低低应了声“谢谢”，上了马车，两位亲人怀着毕恭毕敬的同情跟着上了车。他发觉，马车驶上大街以后，少校的颤抖并不见消退，人也似乎比夏天时衰弱了许多。不过，乔治主要的关切还在自己的情感上——说得更确切些，是在自己情感的缺席上；外祖父和舅舅这份惶急的体恤，反倒叫他觉得自己虚伪。他并没有痛断肝肠；可他觉得理当痛断肝肠，于是怀着一层暗地的羞惭，把自己的木然掩饰在一副庄严做作的神态底下。
@@ -88,9 +90,7 @@ Isabel did look pretty pale, but not ghastly pale, as Fanny did. Fanny’s grief
 
 乔治走出房间的时候，胳膊挽着一身黑衣的母亲，肩膀还随着抽噎一阵阵地颤。他倚在母亲身上；她轻轻地抚慰他；不多时，他定下神来，随即又自觉起来，暗自疑心方才是不是把自己弄得不够男子汉气概。“我没事了，妈妈，”他别别扭扭地说。“别为我操心：您顶好去躺一躺，或者怎么着；您的脸色挺白。”
 
-伊莎贝尔的脸色确实相当苍白，却还不像范妮那样白得怕人。范妮的悲恸排山倒海；她关在自己房里，乔治直到第二天、葬礼前几分钟才见着她——她那张憔悴的脸叫他心头一寒。不过到这时，他已经全然恢复如常了，甚至在墓地上那场简短的仪式里，他的心思竟还游荡得够远，容他生出一层与父亲并无直接干系的憾意。敞开的、四壁鲜花环绕的墓穴之外，有一座生着新草的土丘；他的叔祖父老约翰·米纳弗就长眠在那里——他是去年秋天故去的；再过去，是乔治的外祖父米纳弗和外祖母的坟墓，还有外祖父米纳弗的续弦和她的三个儿子的坟茔——那三位是乔治的异母伯叔，乔治还是小孩子的时候，他们同乘一条独木舟，一齐淹死了——范妮是这一房最后的一位了。再往前是安伯森家的墓区：少校夫人和他们的儿子亨利（Henry）与米尔顿（Milton）葬在那里，这两位伯叔乔治只有依稀的记忆；他们身旁躺着伊莎贝尔的姐姐、乔治的埃丝特尔（Estelle）姑妈——她还在姑娘家的年纪上便亡故了，远在乔治出生之前。米纳弗家的纪念碑是一方花岗石，仅有的一个磨光面上凿着姓氏；安伯森家的纪念碑是一根白色大理石柱，比那一带任何一座都高。可再往远处，还有一片较新的墓区——几年前经一位园林专家妙手整治之后，方才开放落葬的新增地界。这里有几座硕大的新陵寝，有比安伯森家还高的石柱，还有若干座在雕刻上颇为自负的碑碣；总而言之，这片新区看上去，比安伯森家与米纳弗家墓穴所在的那片旧区，时派得多，也显要得多。乔治走神的那一两分钟里所生的憾意，便是由此而来——那些时刻，他本该追念父亲，谛听祭文。
-
----
+伊莎贝尔的脸色确实相当苍白，却还不像范妮那样白得怕人。范妮的悲恸排山倒海；她关在自己房里，乔治直到第二天、葬礼前几分钟才见着她——她那张憔悴的脸叫他心头一寒。不过到这时，他已经全然恢复如常了，甚至在墓地上那场简短的仪式里，他的心思竟还游荡得够远，容他生出一层与父亲并无直接干系的憾意。敞开的、四壁鲜花环绕的墓穴之外，有一座生着新草的土丘；他的叔祖父老约翰·米纳弗就长眠在那里——他是去年秋天故去的；再过去，是乔治的祖父米纳弗和祖母的坟墓，还有祖父米纳弗的续弦和她的三个儿子的坟茔——那三位是乔治的异母伯叔，乔治还是小孩子的时候，他们同乘一条独木舟，一齐淹死了——范妮是这一房最后的一位了。再往前是安伯森家的墓区：少校夫人和他们的儿子亨利（Henry）与米尔顿（Milton）葬在那里，这两位舅舅乔治只有依稀的记忆；他们身旁躺着伊莎贝尔的姐姐、乔治的埃丝特尔（Estelle）姨妈——她还在姑娘家的年纪上便亡故了，远在乔治出生之前。米纳弗家的纪念碑是一方花岗石，仅有的一个磨光面上凿着姓氏；安伯森家的纪念碑是一根白色大理石柱，比那一带任何一座都高。可再往远处，还有一片较新的墓区——几年前经一位园林专家妙手整治之后，方才开放落葬的新增地界。这里有几座硕大的新陵寝，有比安伯森家还高的石柱，还有若干座在雕刻上颇为自负的碑碣；总而言之，这片新区看上去，比安伯森家与米纳弗家墓穴所在的那片旧区，时派得多，也显要得多。乔治走神的那一两分钟里所生的憾意，便是由此而来——那些时刻，他本该追念父亲，谛听祭文。
 
 ===Original===
 On the train, going back to college, ten days later, this regret (though it was as much an annoyance as a regret) recurred to his mind, and a feeling developed within him that the new quarter of the cemetery was in bad taste—not architecturally or sculpturally perhaps, but in presumption: it seemed to flaunt a kind of parvenu ignorance, as if it were actually pleased to be unaware that all the aristocratic and really important families were buried in the old section.

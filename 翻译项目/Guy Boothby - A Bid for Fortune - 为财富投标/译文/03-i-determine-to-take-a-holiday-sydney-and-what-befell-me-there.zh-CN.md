@@ -6,10 +6,11 @@ And big shame to me if I were not so strong, considering the free, open-air, dev
 Any way you look at it, it’s calculated to give you a turn, at fifteen years of age, to know that there’s not a living soul on the face of God’s globe that you can take by the hand and call relation. That old saying about “Blood being thicker than water” is a pretty true one, I reckon: friends may be kind﻿—they were so to me﻿—but after all they’re not the same thing, nor can they be, as your own kith and kin.
 However, I had to look my trouble in the face and stand up to it as a man should, and I suppose this kept me from brooding over my loss as much as I should otherwise have done. At any rate, ten days after the news reached me, I had shipped aboard the *Little Emily*, trading schooner, for Papeete, booked for five years among the islands, where I was to learn to water copra, to cook my balances, and to lay the foundation of the strange adventures that I am going to tell you about in this book.
 ===Chinese===
+
 首先，照《警察公报》（Police Gazette）上的说法，报上姓名、年龄、相貌与职业：理查德·哈特拉斯（Richard Hatteras），听凭差遣，人称迪克（Dick），北昆士兰（North Queensland）星期四岛（Thursday Island）人氏；采珠人、椰干（copra）商人、海参（bêche-de-mer）与玳瑁收购商，总而言之是个南洋行商。年方二十八，谈不上特别英俊；倘若信了某些人的话，也谈不上特别和善；不穿鞋身高六英尺二，胸围四十六英寸；壮实得像日本函馆（Hakodate）的摔跤力士，随时乐意掏出十英镑，赏给那位能把我摔个四脚朝天的人。
-想我过的是自由自在、露天浪荡、无所顾忌的日子，若还不结实，那才丢人呢。嘿，多数男孩还在琢磨几时才让脱下灯笼裤的年纪，我早干上大人的活了。十五岁不到我就环游了半个世界，胡子还没冒尖，就遭过两回海难、被丢在荒岛上过一回。我父亲是英国人，用他自己的话说，没给自己挣下多少好处，可脾性和善；在他们短短的婚姻里，对我母亲来说，他是天下女人所能指望的最好的丈夫。可怜的母亲，在我出生那年害热病死在菲律宾（Philippines）；不出半年，父亲也随纵帆船“*特洛伊的海伦*”（*Helen of Troy*）号沉进了莱恩群岛（Line Islands）以西一度处的海底——据信是撞上了某场气旋的尾巴，连船带人一锅端，只留下一条性命讲述这段事。就这样，十二个月里我接连没了爹娘；既然如此，每当我把棕榈叶帽往头上一扣，据我所知，那帽檐底下罩着的，便是我在这个世上的全家亲眷了。
+想我过的是自由自在、露天浪荡、无所顾忌的日子，若还不结实，那才丢人呢。嘿，多数男孩还在琢磨几时才让脱下灯笼裤的年纪，我早干上大人的活了。十五岁不到我就环游了半个世界，胡子还没冒尖，就遭过两回海难、被丢在荒岛上过一回。我父亲是英国人，用他自己的话说，没给自己挣下多少好处，可脾性和善；在他们短短的婚姻里，对我母亲来说，他是天下女人所能指望的最好的丈夫。可怜的母亲，在我出生那年害热病死在菲律宾（Philippines）；不出半年，父亲也随纵帆船“特洛伊的海伦”号（*Helen of Troy*）沉进了莱恩群岛（Line Islands）以西一度处的海底——据信是撞上了某场气旋的尾巴，连船带人一锅端，只留下一条性命讲述这段事。就这样，十二个月里我接连没了爹娘；既然如此，每当我把棕榈叶帽往头上一扣，据我所知，那帽檐底下罩着的，便是我在这个世上的全家亲眷了。
 不管怎么说，才十五岁就知道：上帝造的这颗星球上，再没有一个活人你能拉住他的手唤一声亲眷——这滋味准教你心里发凉。“血浓于水”这句老话，依我看实在灵验：朋友尽可以待你不薄——他们待我确实不薄——可终究不是一码事，也永远成不了一码事，比不得自家的骨肉至亲。
-话虽如此，我也只得正视自己的不幸，像条汉子那样挺住；想来正因如此，我才没有一味闷头咀嚼丧亲之痛。总之，噩耗传来十天之后，我便签约上了贸易纵帆船“*小艾米莉*”（*Little Emily*）号，驶往帕皮提（Papeete），订下五年海岛契约，去学给椰干掺水、在秤杆上做手脚，也为我日后要在本书里讲述的种种奇遇打下了根基。
+话虽如此，我也只得正视自己的不幸，像条汉子那样挺住；想来正因如此，我才没有一味闷头咀嚼丧亲之痛。总之，噩耗传来十天之后，我便签约上了贸易纵帆船“小艾米莉”号（*Little Emily*），驶往帕皮提（Papeete），订下五年海岛契约，去学给椰干掺水、在秤杆上做手脚，也为我日后要在本书里讲述的种种奇遇打下了根基。
 
 ===Original===
 After my time expired and I had served my Trading Company on half the mudbanks of the Pacific, I returned to Australia and went up inside the Great Barrier Reef to Somerset﻿—the pearling station that had just come into existence on Cape York. They were good days there then, before all the newfangled laws that now regulate the pearling trade had come into force; days when a man could do almost as he liked among the islands in those seas. I don’t know how other folk liked it, but the life just suited me﻿—so much so that when Somerset proved inconvenient and the settlement shifted across to Thursday, I went with it, and, what was more to the point, with money enough at my back to fit myself out with a brand new lugger and full crew, so that I could go pearling on my own account.
@@ -168,9 +169,10 @@ I got back to my hotel by lunchtime, and during the progress of that meal a bril
 “I do, sir. And I do hear she’s goin’ ’ome to be presented at Court, sir!”
 “Ah! Thank you. Will you give her my card, and say that I hope she is none the worse for her fright last evening?”
 ===Chinese===
+
 第二天早晨我又穿上最好的套装，格外把自己梳理了一番，踱进城去，看能否在街上撞见她。凭什么觉得撞得见，我自己也说不上来；但无论如何，我命里注定不会失望。正穿乔治街时，一辆马车打我身旁驶过，车里坐的正是那位倩影搅得我神魂颠倒的姑娘。她瞧见并认出了我——那雍容的一颔首、一嫣然便是凭证。随后她驶出视野；那一分钟没把我的性命断送掉已是奇迹，因为我如痴如梦，呆立望着她去的方向，直到两辆双轮马车和一辆啤酒坊的货车险些把我碾倒，我才醒悟过来：还是到人行道上去继续冥想稳妥些。
 午饭前我回到旅馆，饭吃到一半，一个妙主意闪进脑海。假如我鼓起勇气登门拜访呢？有何不可？探问一声她受惊之后可安好，原是一桩礼貌之举。这念头一冒头，我便急着想动身。只是行此正式礼数为时尚早，只得在门厅里干等了一个钟头。然后唤来一辆双轮马车，问明宅邸方位，驱车前往波茨角（Potts Point）。那是街上最末一幢宅子——一座气派的公馆，坐落在布置精雅的庭园里。应门的管家听了我的来意，一句话把我的希望摔了个粉碎：韦瑟雷尔小姐出门了。
-“您瞧，小姐眼下忙得很呢，先生。她和老爷星期五乘‘*奥里萨巴*’（*Orizaba*）号回英国。”
+“您瞧，小姐眼下忙得很呢，先生。她和老爷星期五乘‘奥里萨巴’号（*Orizaba*）回英国。”
 “什么！”我惊得几乎忘形，失声叫道，“您是说韦瑟雷尔小姐乘‘奥里萨巴’号回英国？”
 “是这么回事，先生。我还听说，小姐这趟回家，是要进宫觐见呢，先生！”
 “啊！多谢。可否把我的名片交给她，就说我希望她昨晚受的惊没落下什么后患？”

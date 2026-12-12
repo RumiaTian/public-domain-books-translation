@@ -10,31 +10,29 @@ If it had been possible for Theodore Savage to place on record for those who cam
 When the Distribution Office—like his Hepplewhite furniture, his colour-prints and his English glass—was with yesterday's seven thousand years, it is more than possible that Theodore Savage, looking back on his youth, saw existence, till he neared the age of thirty, as a stream of scarcely ruffled content. Sitting crouched to the fire in the sweat-laden air of his cabin or humped idly on a hillside in the dusk of summer evening, it may well have seemed, when his thoughts strayed backwards, that the young man who once was impossibly himself was a being whom care did not touch. What he saw with the eye of his mind and memory was a neat young Mr. Savage who was valeted in comfortable chambers and who worked, without urgence, for limited hours, in a room that looked on Whitehall. Who in his plentiful leisure gained a minor reputation on the golf-links! Who frequented studios, bought—now and then—a picture and collected English glass and bits of furniture. Who was passably good-looking, in an ordinary way, had a thoughtful taste in socks and ties and was careful of his hands as a woman. ... So—through the vista of years and the veil of contrast—Theodore may have seen his young manhood; and in time, perhaps, it was difficult for a coarse-fingered labourer, dependent for his bread on the moods of nature, to sympathize greatly with the troubles of neat Mr. Savage or think of him as subject to the major afflictions of humanity.
 
 ===Chinese===
-当配给局——如同他的赫普怀特家具、彩印版画和英国玻璃器皿——与昨日的七千年一同湮没之后，西奥多·萨维奇回望青春时，极有可能觉得三十岁之前的人生不过是几乎无波无澜的安逸之流。蜷缩在小屋汗气弥漫的炉火旁，或在夏日黄昏的山坡上慵懒地弓背而坐，思绪飘回往事时，那个曾经不可思议的年轻时的自己，或许显得像个无忧无虑的存在。他以心灵之眼回忆起的是一个整洁利落的年轻萨维奇先生，住在舒适的公寓里有人伺候，在俯瞰白厅的房间里不紧不慢地工作几小时。闲暇充裕时还在高尔夫球场上博得些许名声！常去画室，偶尔买一幅画，收集英国玻璃器皿和家具碎片。相貌尚可，中人之姿，对袜子和领带的品味颇为考究，双手保养得像女人一样细致。……于是——穿越岁月的纵深和对比的帷幕——西奥多或许就这样审视着自己的青年时代；久而久之，一个指尖粗糙、靠天吃饭的粗人，大概很难对整洁的萨维奇先生的烦恼感同身受，也难以想象他竟会遭受人间的重大苦难。
+
+当配给局——如同他的赫普怀特家具、彩印版画和英国玻璃器皿——与昨日的七千年一同湮没之后，西奥多·萨维奇回望青春时，极有可能觉得三十岁之前的人生不过是几乎无波无澜的安逸之流。蜷缩在小屋汗气弥漫的炉火旁，或在夏日黄昏的山坡上慵懒地弓背而坐，思绪飘回往事时，那个曾经不可思议的年轻时的自己，或许显得像个无忧无虑的存在。他以心灵之眼回忆起的是一个整洁利落的年轻萨维奇先生，住在舒适的公寓里有人伺候，在俯瞰白厅的房间里不紧不慢地工作几小时。闲暇充裕时还在高尔夫球场上博得些许名声！常去画室，偶尔买一幅画，收集英国玻璃器皿和零星古董家具。相貌尚可，中人之姿，对袜子和领带的品味颇为考究，双手保养得像女人一样细致。……于是——穿越岁月的纵深和对比的帷幕——西奥多或许就这样审视着自己的青年时代；久而久之，一个指尖粗糙、靠天吃饭的粗人，大概很难对整洁的萨维奇先生的烦恼感同身受，也难以想象他竟会遭受人间的重大苦难。
 
 ===Original===
 All the same, he would spend long hours in communion with his vanished self; striving at times to trace resemblances between the bearded, roughened features that a fishing-pool reflected and the smooth-chinned civil servant with brushed hair and white collar whom he followed in thought through his work, his amusements, his lovemaking and the trivial details of existence. ... And imagining, sometimes, the years and the happenings that might have been if his age, like his youth, had been soaped and collared, routined by his breeding and his office; if gods and men had not run amuck in frenzy and his sons had been born of a woman who lived delicately—playing Chopin of an evening to young Mr. Savage and giving him cream in his tea? ...
 
 ===Chinese===
-尽管如此，他仍会花上长长时间与消逝的自我神交；时常试图辨认钓鱼池中映出的那张胡子拉碴、粗糙沧桑的面孔，与他跟随思绪穿越其工作、娱乐、恋爱和生活琐碎的那个下巴光洁、头发梳得一丝不苟、系着白领子的文官之间，究竟有几分相似。……偶尔，他还会想象——倘若他的壮年也如青年时代那般被香皂和硬领打理得体、被教养和公职规范得井然有序；倘若神明与世人未曾癫狂失控，倘若他的儿子们由一位精致生活的女子所生——夜晚为年轻的萨维奇先生弹奏肖邦，茶里给他加奶油——那些本可能发生的故事和年岁？
 
----
+尽管如此，他仍会花上长长时间与消逝的自我神交；时常试图辨认钓鱼池中映出的那张胡子拉碴、粗糙沧桑的面孔，与他跟随思绪穿越其工作、娱乐、恋爱和生活琐碎的那个下巴光洁、头发梳得一丝不苟、系着白领子的文官之间，究竟有几分相似。……偶尔，他还会想象——倘若他的壮年也如青年时代那般被香皂和硬领打理得体、被教养和公职规范得井然有序；倘若神明与世人未曾癫狂失控，倘若他的儿子们由一位精致生活的女子所生——夜晚为年轻的萨维奇先生弹奏肖邦，茶里给他加奶油——那些本可能发生的故事和年岁？
 
 ===Original===
 Even if life in his Civil Service days was not all that it shone through the years of contrast, Theodore Savage could have had very little of hardship to complain of in the days when he added to a certain amount of private income a salary earned by the duties of the unexacting billet which a family interest had secured for him. If he had no particular vocation for the bureaucratic life—if good painting delighted, and official documents bored him—he had sufficient common sense to understand that it is given to most of us, with sufficient application, to master the intricacies of official documents, while only to few is it given to master an art. After a phase of abortive experiment in his college days he had realized—fortunately—that his swift and instinctive pleasure in beauty had in it no creative element; whereupon he settled down, early and easily, into the life and habits of the amateur. ... There remained with him to the end of his days an impression of a young man living pleasurably, somewhat fastidiously; pursuing his hobbies, indulging his tastes, on the whole without much damage to himself or to others affected; acting decently according to his code and, when he fell in love and out of it, falling not too grossly or disastrously. If he had a grievance against his work at the Distribution Office, it was no more serious than this: it took much time, certain hours every days, from the interests that counted in his life. And against that grievance, no doubt, he set the ameliorating fact that his private means unaided would hardly have supported his way of existence, his many pleasant interests and himself; it was his civil servant's salary that had furnished his rooms in accordance with his taste and made possible the purchase of his treasured Fragonard and his bell-toned Georgian wineglasses. ... The bearded toiler, through a mist of years, watched a young man dawdling, without fear of the future, through a world of daily comforts that to his sons would seem fantastic, the creation of legend or of dream.
 
 ===Chinese===
-即便他在文官生涯中的生活并不像在对比岁月里所显现的那般光鲜，西奥多·萨维奇在那段日子——以家族关系谋得的闲职薪俸加上一定的私人收入——也几乎没有什么困苦可抱怨。如果说他对官僚生涯并无特别志趣——如果说精美的画作令他愉悦而公文使他厌烦——他至少有足够的常识明白：多数人只要肯下功夫，便能掌握公文的繁复，而只有少数人才能精通艺术。在大学阶段一番无果的尝试之后，他——幸好——意识到自己对美的那种迅疾而本能的愉悦并不包含创造的成分；于是他早早地、轻松地安顿下来，过上了业余爱好者的典型生活。……直到生命尽头，他给人的印象始终是一个生活愉快、略带挑剔的年轻人；追求自己的爱好，满足自己的品味，总体上对自己和他人并无太大损害；依照自己的准则行事得体，恋爱与失恋时也不至于太粗俗或太惨烈。如果他对配给局的工作有什么不满，也不过是如此：那份工作占用了他生活中许多重要的兴趣所在的时间和精力。不过毫无疑问，他也会想到一个宽慰的事实：单靠私人收入，他根本无法维持这种生活方式、这些众多的愉悦爱好以及他本人；正是文官的薪水让他得以按自己的品味布置房间，购买珍藏的弗拉戈纳尔（Fragonard）画作和音色清亮的乔治王朝酒杯。……透过岁月的迷雾，那个胡子拉碴的劳力者注视着一个年轻人无所畏惧地穿行于日常安逸的世界——对他的儿子们而言，这个世界将是神话般的奇想或梦境的创造。
 
----
+即便他在文官生涯中的生活并不像在对比岁月里所显现的那般光鲜，西奥多·萨维奇在那段日子——以家族关系谋得的闲职薪俸加上一定的私人收入——也几乎没有什么困苦可抱怨。如果说他对官僚生涯并无特别志趣——如果说精美的画作令他愉悦而公文使他厌烦——他至少有足够的常识明白：多数人只要肯下功夫，便能掌握公文的繁复，而只有少数人才能精通艺术。在大学阶段一番无果的尝试之后，他——幸好——意识到自己对美的那种迅疾而本能的愉悦并不包含创造的成分；于是他早早地、轻松地安顿下来，过上了业余爱好者的典型生活。……直到生命尽头，他给人的印象始终是一个生活愉快、略带挑剔的年轻人；追求自己的爱好，满足自己的品味，总体上对自己和他人并无太大损害；依照自己的准则行事得体，恋爱与失恋时也不至于太粗俗或太惨烈。如果他对配给局的工作有什么不满，也不过是如此：那份工作占用了他生活中许多重要的兴趣所在的时间和精力。不过毫无疑问，他也会想到一个宽慰的事实：单靠私人收入，他根本无法维持这种生活方式、这些众多的愉悦爱好以及他本人；正是文官的薪水让他得以按自己的品味布置房间，购买珍藏的弗拉戈纳尔（Fragonard）画作和音色清亮的乔治王朝酒杯。……透过岁月的迷雾，那个胡子拉碴的劳力者注视着一个年轻人无所畏惧地穿行于日常安逸的世界——对他的儿子们而言，这个世界将是神话般的奇想或梦境的创造。
 
 ===Original===
 It was that blind and happy lack of all fear of the future that lent interest to the toiler's watching; knowing what he knew of the years that lay ahead, there was something of grim and dramatic humour in the sight of himself—yea, Theodore Savage, the broken-nailed, unshorn—arrayed of a morning in a flowered silk dressing-gown or shirt-fronted for an evening at the opera. ... As it was in the beginning, is now and ever shall be—that, so it seemed to him in later years, had been the real, if unspoken, motto of the world wherein he had his being in the days of his unruffled content. ...
 
 ===Chinese===
-正是那对未来全然无所畏惧的盲目而幸福的无知，才使劳力者的注视有了趣味；深知未来岁月的真相，眼见自己——对，西奥多·萨维奇，指甲断裂、蓬头垢面的西奥多·萨维奇——晨起穿着花纹丝绸晨衣，或晚间衬衫前襟挺括地出席歌剧，其中自有一种冷峻而戏剧性的幽默。……太初如是，今亦如是，且永将如是——在他后来的岁月里，这似乎就是那个曾经安享无波无澜的太平岁月的世界所奉行的、虽未宣之于口却真实存在的箴言。
 
----
+正是那对未来全然无所畏惧的盲目而幸福的无知，才使劳力者的注视有了趣味；深知未来岁月的真相，眼见自己——对，西奥多·萨维奇，指甲断裂、蓬头垢面的西奥多·萨维奇——晨起穿着花纹丝绸晨衣，或晚间衬衫前襟挺括地出席歌剧，其中自有一种冷峻而戏剧性的幽默。……太初如是，今亦如是，且永将如是——在他后来的岁月里，这似乎就是那个曾经安享无波无澜的太平岁月的世界所奉行的、虽未宣之于口却真实存在的箴言。
 
 ===Original===
 Of the last few weeks in the world that was and ever should be he recalled, on the whole, very little of great hurrying and public events; it was the personal, intimate scenes that stood out and remained to a line and a detail. His first meeting with Phillida Rathbone, for instance, and the chance interview with her father that led to it: he could see himself standing by Rathbone's desk in the Distribution Office, see the bowl between his fingers, held to the light—see its very shape and conventional pattern of raised flowers.
@@ -60,9 +58,10 @@ The worry born of ignorance faded out of Rathbone's face as he conned the docume
 "What do you make of it?" asked Rathbone, still blatantly indifferent. "I picked it up this morning—for my daughter. Supposed to be Chelsea—should you say it was?"
 
 ===Chinese===
-"你懂古瓷器吗？"他问道——表面上的、甚至略显做作的冷漠掩盖着内心的焦虑。
-"不太懂，"西奥多谦虚地说；但他把这询问当作征求意见，伸手去拿那只碗。
-"你觉得怎么样？"拉思伯恩问道，仍然一副明目张胆的无所谓样子。"我今天早上买的——送我女儿的。据说出自切尔西——你觉得呢？"
+
+“你懂古瓷器吗？”他问道——表面上的、甚至略显做作的冷漠掩盖着内心的焦虑。
+“不太懂，”西奥多谦虚地说；但他把这询问当作征求意见，伸手去拿那只碗。
+“你觉得怎么样？”拉思伯恩问道，仍然一副明目张胆的无所谓样子。“我今天早上买的——送我女儿的。据说出自切尔西——你觉得呢？”
 
 ===Original===
 If the answer had been in the negative the private acquaintance between chief and subordinate would probably have made no further progress; no man, even when he makes use of it, is grateful for the superior knowledge in a junior that convicts him to his face of gullibility. As it was, the verdict was favourable and Rathbone, in the relief of finding that he had not blundered, grew suddenly friendly—to the point of a dinner invitation; which was given, in part, as instinctive thanks for restored self-esteem, in part because it might interest Phillida to meet a young man who took gimcracks as gravely as herself. The invitation, as a matter of course, was accepted; and three days later Savage met Phillida Rathbone.
@@ -74,7 +73,8 @@ If the answer had been in the negative the private acquaintance between chief an
 "I've asked a young fellow you're sure to get on with"—so Rathbone had informed his daughter; who, thereupon, as later she confessed to Theodore, had made up her mind to be bored. She threw away her prejudice swiftly when she found the new acquaintance talked music with intelligence—she herself had music in her brain as well as in her fingertips—while he from the beginning was attracted by a daintiness of manner and movement that puzzled him in Rathbone's daughter. ... From that first night he must have been drawn to her, since the evening remained to him clear in every detail; always in the hollow of a glowing fire he could summon up Phillida, himself and Rathbone, sitting, the three of them, round the table with its silver and tall roses. ... In the centre a branching cluster of roses—all yellow, like Phillida's dress. ... Rathbone, for the most part, good-naturedly silent, Phillida and himself talking swiftly. ... In shaded light and a solid, pleasant comfort; ordinary comfort, which he took for granted as an element of daily life, but which yet was the heritage of many generations, the product of long centuries of striving and cunning invention. ... Later, in the drawing-room, the girl made music—and he saw himself listening from his corner of the sofa with a cigarette, unlit, between his fingers. Above all it was her quality of daintiness that pleased him; she was a porcelain girl, with something of the grace that he associated with the eighteenth century. ...
 
 ===Chinese===
-"我请了一个你肯定会喜欢的年轻人"——拉思伯恩这样通知女儿；而她——后来向西奥多承认——当时已打定主意要感到无聊。当她发现这位新相识谈论音乐时见解独到——她自己脑中和指尖都流淌着音乐——便迅速抛开了成见；而他则从一开始就被她举止和动作中的那种精致所吸引，这在拉思伯恩的女儿身上让他颇为费解。……从那个夜晚起，他一定被她吸引了，因为那晚的每个细节都清晰地留在他的记忆里；他总能在炉火的光晕中唤起菲莉达、他自己和拉思伯恩三人围坐在摆着银器和高挑玫瑰的餐桌旁的画面。……桌子中央是一簇分枝的玫瑰——全是黄色的，和菲莉达的裙子一样。……拉思伯恩大半时间好脾气地沉默着，菲莉达和他自己则热烈地交谈。……在柔和的灯光和实在而舒适的安逸中；这种安逸他视作日常生活的寻常元素而理所当然地享用，但它其实是数代人的遗产，是漫长世纪的奋斗和精巧发明的结晶。……后来在客厅里，女孩弹起了琴——他看见自己坐在沙发一角，指间夹着一支未点燃的烟，聆听她的演奏。最令他愉悦的是她的那种精致；她是个瓷娃娃般的姑娘，带着某种让他联想到十八世纪的优雅。
+
+“我请了一个你肯定会喜欢的年轻人”——拉思伯恩这样通知女儿；而她——后来向西奥多承认——当时已打定主意要感到无聊。当她发现这位新相识谈论音乐时见解独到——她自己脑中和指尖都流淌着音乐——便迅速抛开了成见；而他则从一开始就被她举止和动作中的那种精致所吸引，这在拉思伯恩的女儿身上让他颇为费解。……从那个夜晚起，他一定被她吸引了，因为那晚的每个细节都清晰地留在他的记忆里；他总能在炉火的光晕中唤起菲莉达、他自己和拉思伯恩三人围坐在摆着银器和高挑玫瑰的餐桌旁的画面。……桌子中央是一簇分枝的玫瑰——全是黄色的，和菲莉达的裙子一样。……拉思伯恩大半时间好脾气地沉默着，菲莉达和他自己则热烈地交谈。……在柔和的灯光和实在而舒适的安逸中；这种安逸他视作日常生活的寻常元素而理所当然地享用，但它其实是数代人的遗产，是漫长世纪的奋斗和精巧发明的结晶。……后来在客厅里，女孩弹起了琴——他看见自己坐在沙发一角，指间夹着一支未点燃的烟，聆听她的演奏。最令他愉悦的是她的那种精致；她是个瓷娃娃般的姑娘，带着某种让他联想到十八世纪的优雅。
 
 ===Original===
 After half an hour that was sheer content to Theodore she broke off from her playing to sit on the arm of her father's chair and ruffle his grey hair caressingly.
@@ -83,34 +83,38 @@ Whereat Rathbone laughed and returned the caress; and Phillida explained, for th
 "I believe we've driven him to the Montagu divorce case," she announced, looking over his shoulder. " 'Housemaid cross-examined—the Colonel's visits.' Daddy, have you fallen to that?"
 
 ===Chinese===
+
 半小时纯粹的满足之后，她中断了演奏，坐在父亲椅子的扶手上，爱抚地揉乱他灰白的头发。
-"老爹，我弹钢琴吵到你看报纸了吗？"
+“老爹，我弹钢琴吵到你看报纸了吗？”
 拉思伯恩笑着回以爱抚；菲莉达则向客人解释道，这可怜的老头子分不清调子，肯定无聊透了——上楼后一直听她弹琴，晚饭时又尽是音乐话题。
-"我相信我们把他逼到蒙塔古离婚案上了，"她看着父亲肩头的报纸说。"'女仆被盘问——上校的来访。'爹，你读到那儿了？"
+“我相信我们把他逼到蒙塔古离婚案上了，”她看着父亲肩头的报纸说。“‘女仆被盘问——上校的来访。’爹，你读到那儿了？”
 
 ===Original===
 "No, minx," he rebuked her, "I haven't. I'm not troubling to wade through the housemaid's evidence for the very good reason that it's quite unnecessary. I shall hear all about it from you."
 "That's a nasty one," Phillida commented, rubbing her cheek against her father's. She turned the paper idly, reading out the headlines. " 'American elections—Surprises at Newmarket—Bank Rate'—There doesn't seem much news except the housemaid and the colonel, does there?"
 
 ===Chinese===
-"没有，小淘气，"他嗔怪道，"我没读。我才懒得去啃女仆的证词，理由很充分——根本没必要。反正你会全告诉我的。"
-"那可真是个烂摊子，"菲莉达一边说，一边把脸颊贴着父亲的脸蹭了蹭。她随意翻着报纸，念出标题。"'美国大选——纽马克特赛马场爆冷——银行利率'——好像除了女仆和上校就没啥新闻了，是吧？"
+
+“没有，小淘气，”他嗔怪道，“我没读。我才懒得去啃女仆的证词，理由很充分——根本没必要。反正你会全告诉我的。”
+“这话可真够损的，”菲莉达一边说，一边把脸颊贴着父亲的脸蹭了蹭。她随意翻着报纸，念出标题。“‘美国大选——纽马克特赛马场爆冷——银行利率’——好像除了女仆和上校就没啥新闻了，是吧？”
 
 ===Original===
 Rathbone laughed as he pinched her cheek and pointed—to a headline here and a headline there, to a cloud that was not yet the size of a man's hand.
 "It depends on what you call news. It seems to have escaped you that we've just had a Budget. That matters to those of us who keep expensive daughters. And, little as the subject may interest you, I gather from the size of his type, that the editor attaches some importance to the fact that the Court of Arbitration has decided against the Karthanian claim. That, of course, compared to a housemaid in the witness-box is—"
 
 ===Chinese===
+
 拉思伯恩笑着捏了捏她的脸，指着这里一个标题、那里一个标题，指着一朵尚未大如人掌的云。
-"那得看你管什么叫新闻。看来你没注意到我们刚发布了财政预算。这对养着奢侈女儿的人可事关重大。而且，尽管这话题引不起你什么兴趣，我从字体大小判断，编辑对仲裁法院（Court of Arbitration）驳回卡尔塔尼亚（Karthania）诉求这一事实还是颇为重视的。当然了，跟女仆出庭作证比起来——"
+“那得看你管什么叫新闻。看来你没注意到我们刚发布了财政预算。这对养着奢侈女儿的人可事关重大。而且，尽管这话题引不起你什么兴趣，我从字体大小判断，编辑对仲裁法院（Court of Arbitration）驳回卡尔塔尼亚（Karthania）诉求这一事实还是颇为重视的。当然了，跟女仆出庭作证比起来——”
 
 ===Original===
 "Ponderous," she finished and laughed across at Theodore. "Important, no doubt, but ponderous—the Court of Arbitration always is. That's why I skipped it." ... Then, carelessly interested, and running her eye down the columns of the newspaper, she supposed the decision was final and those noisy little Karthanians would have to be quiet at last. Rathbone shrugged his shoulders and hoped so.
 "But they'll have to, won't they?" said Phillida. "Give me a match, Daddy—There's no higher authority than the Court of Arbitration, is there?"
 
 ===Chinese===
-"沉重，"她替他说完，朝西奥多笑起来。"重要，当然重要，但是沉重——仲裁法院总是这样。所以我跳过去了。"……接着，她漫不经心地扫视报纸各栏，想当然地认为裁决是最终的，那些吵闹的卡尔塔尼亚小人终于该安静了。拉思伯恩耸耸肩，希望如此。
-"但他们必须接受，对吧？"菲莉达说。"给我根火柴，爹——没有比仲裁法院更高的权威了，不是吗？"
+
+“沉重，”她替他说完，朝西奥多笑起来。“重要，当然重要，但是沉重——仲裁法院总是这样。所以我跳过去了。”……接着，她漫不经心地扫视报纸各栏，想当然地认为裁决是最终的，那些吵闹的卡尔塔尼亚小国人终于该安静了。拉思伯恩耸耸肩，希望如此。
+“但他们必须接受，对吧？”菲莉达说。“给我根火柴，爹——没有比仲裁法院更高的权威了，不是吗？”
 
 ===Original===
 "If," Rathbone suggested as he held a light to her cigarette, "if your newspaper reading were not limited to scandals and chiffons, you might have noticed that your noisy little friends in the East have declared with their customary vehemence that in no circumstances whatever will they accept an adverse verdict—not even from the Court of Arbitration."
@@ -118,9 +122,10 @@ Rathbone laughed as he pinched her cheek and pointed—to a headline here and a 
 She tried to blow a smoke-ring with conspicuous ill-success, and Theodore, watching her from his corner of the sofa—intent on her profile against the light—heard Rathbone explaining that "against everybody else" was hardly the way to put it, since the Federal Council was not a happy family at present. There was very little doubt that Karthania was being encouraged to make trouble—and none at all that there would be difference of opinion on the subject of punitive action. ... Phillida, with an arm round her father's neck, was divided between international politics and an endeavour to make the perfect ring—now throwing in a question anent the constitution and dissensions of the League, now rounding her mouth for a failure—while Theodore, on the sofa, leaned his head upon his hand that he might shade his eyes and watch her without seeming to watch. ... He listened to Rathbone—and did not listen; and that, as he realized later, had been so far his attitude to interests in the mass. The realities of his life were immediate and personal—with, in the background, dim interests in the mass that were vaguely distasteful as politics. A collective game played with noisy idealism and flaring abuse, which served as copy to the makers of newspapers and gave rise at intervals to excited conversation and argument. ...
 
 ===Chinese===
-"假如，"拉思伯恩一边给她点烟，一边说，"假如你读报不只是看丑闻和时装，你或许会注意到，你东方那些吵闹的小朋友已经一如既往地激烈宣称，无论在何种情况下都不会接受不利裁决——即便是仲裁法院的裁决也不行。"
-"但他们必须接受，不是吗？"菲莉达平静地重复道。"我是说——他们不能跟所有人为敌。跟联盟（the League）作对。"
-她试图吹一个烟圈，明显不成功，西奥多从沙发角落注视着她——凝神于她逆光中的侧脸——听见拉思伯恩解释说"跟所有人为敌"的说法并不确切，因为联邦委员会（Federal Council）眼下并非一团和气。毫无疑问，卡尔塔尼亚正被怂恿制造麻烦——而关于惩罚行动的分歧也毫无悬念。……菲莉达一只手臂搂着父亲的脖子，在国际政治和努力吹出完美烟圈之间左右开弓——时而抛出一个关于联盟章程和内部分歧的问题，时而撅起嘴准备吹——又一次失败；与此同时，西奥多在沙发上用手支着头，以便遮住目光、不露痕迹地注视着她。……他听拉思伯恩说话——又没有听进去；他后来意识到，迄今为止，这就是他对公共利益的态度。他生活中的真实是直接的、个人的——背景中隐约有公共利益的影子，却像政治一样令他隐约生厌。一场以喧嚣的理想主义和激烈的谩骂进行的集体游戏，为报纸提供素材，时不时引发激烈的讨论和争辩。……
+
+“假如，”拉思伯恩一边给她点烟，一边说，“假如你读报不只是看丑闻和时装，你或许会注意到，你东方那些吵闹的小朋友已经一如既往地激烈宣称，无论在何种情况下都不会接受不利裁决——即便是仲裁法院的裁决也不行。”
+“但他们必须接受，不是吗？”菲莉达平静地重复道。“我是说——他们不能跟所有人为敌。跟联盟（the League）作对。”
+她试图吹一个烟圈，明显不成功，西奥多从沙发角落注视着她——凝神于她逆光中的侧脸——听见拉思伯恩解释说“跟所有人为敌”的说法并不确切，因为联邦委员会（Federal Council）眼下并非一团和气。毫无疑问，卡尔塔尼亚正被怂恿制造麻烦——而关于惩罚行动的分歧也毫无悬念。……菲莉达一只手臂搂着父亲的脖子，在国际政治和努力吹出完美烟圈之间左右开弓——时而抛出一个关于联盟章程和内部分歧的问题，时而撅起嘴准备吹——又一次失败；与此同时，西奥多在沙发上用手支着头，以便遮住目光、不露痕迹地注视着她。……他听拉思伯恩说话——又没有听进去；他后来意识到，迄今为止，这就是他对公共利益的态度。他生活中的真实是直接的、个人的——背景中隐约有公共利益的影子，却像政治一样令他隐约生厌。一场以喧嚣的理想主义和激烈的谩骂进行的集体游戏，为报纸提供素材，时不时引发激烈的讨论和争辩。……
 
 ===Original===
 What was real, and only real while Rathbone talked, was the delicate poise of Phillida's head, the decorative line of Phillida's body, his pleasure in the sight of her, his comfort in a well-ordered room; these things were realities, tangible or aesthetic, in whose company a man, if he were so inclined, might discuss academically an Eastern imbroglio and the growing tendency to revolt against the centralized authority of the League. Between life, as he grasped it, and public affairs there was no visible, essential connection. The Karthanian imbroglio, as he strolled to his chambers, was an item in the makeup of a newspaper, the subject of a recent conversation; it was the rhythm of Phillida's music that danced in his brain as a living and insistent reality. That, and not the stirrings of uneasy nations, kept him wakeful till long after midnight.
@@ -134,19 +139,22 @@ What was real, and only real while Rathbone talked, was the delicate poise of Ph
 While Theodore Savage paid his court to Phillida Rathbone, the Karthanian decision was the subject of more than conversation; diplomatists and statesmen were busy while he drifted into love and dreamed through the sudden rumours that excited his fellows at the office. In London, for the most part, journalism was guarded and reticent, the threat of secession at first hardly mentioned; but in nations and languages that favoured secession the press was voicing the popular cry with enthusiasm that grew daily more heated. Through conflicting rumour this at least was clear: at the next meeting of the Council of the League its authority would be tested to the uttermost, since the measure of independent action demanded by the malcontent members would amount to a denial of the federal principle, to secession in fact if not in name. ... Reaction against central and unified authority was not a phenomenon of yesterday; it had been gathering its strength through years of racial friction, finding an adherent in every community that considered itself aggrieved by a decision of the Council or award of the Court of Arbitration, and for years it had taxed the ingenuity of the majority of the Council to avoid open breach and defiance.
 
 ===Chinese===
-当西奥多·萨维奇向菲莉达·拉思伯恩（Phillida Rathbone）献殷勤时，卡尔塔尼亚裁决引发的远不止闲谈；外交官和政治家们忙着应对，而他却在坠入爱河的过程中，对办公室同僚们兴奋议论的那些突如其来的传闻充耳不闻。在伦敦，新闻界大体上谨慎而缄默，起初几乎不提分裂的威胁；但在那些拥护分裂的国家和语言中，报纸正以日益高涨的热情发出大众的呼声。尽管传言相互矛盾，有一点至少是清楚的：在联盟（the League）理事会下次会议上，其权威将受到最严峻的考验，因为不满成员要求的独立行动措施，将等于对联邦原则的否定，即便不叫分裂，实质也是如此。……对中央集权和统一权威的反叛并非昨日现象；它在多年的种族摩擦中积蓄力量，每一个认为自己被理事会决议或仲裁法院（Court of Arbitration）裁决所伤害的群体都成了它的拥护者；多年来，理事会多数成员绞尽脑汁以避免公开的破裂和对抗。
+
+当西奥多·萨维奇向菲莉达·拉思伯恩献殷勤时，卡尔塔尼亚裁决引发的远不止闲谈；外交官和政治家们忙着应对，而他却在坠入爱河的过程中，对办公室同僚们兴奋议论的那些突如其来的传闻充耳不闻。在伦敦，新闻界大体上谨慎而缄默，起初几乎不提分裂的威胁；但在那些拥护分裂的国家和语言中，报纸正以日益高涨的热情发出大众的呼声。尽管传言相互矛盾，有一点至少是清楚的：在联盟理事会下次会议上，其权威将受到最严峻的考验，因为不满成员要求的独立行动措施，将等于对联邦原则的否定，即便不叫分裂，实质也是如此。……对中央集权和统一权威的反叛并非昨日现象；它在多年的种族摩擦中积蓄力量，每一个认为自己被理事会决议或仲裁法院裁决所伤害的群体都成了它的拥护者；多年来，理事会多数成员绞尽脑汁以避免公开的破裂和对抗。
 
 ===Original===
 Before open breach and its consequences, both sides had so far manoeuvred, hesitated, compromised; it had been left to a minor, a very minor, state, to rush in where others feared to tread. The flat refusal of a heady, half-civilized little democracy to accept the unfavourable verdict of the Court of Arbitration was the spark that might fire a powder-barrel; its frothy demonstrations, ridiculous in themselves, appealed to the combative instinct in others, to race-hatreds, old herding feuds and jealousies. These found vent in answering demonstrations, outbursts of popular sympathy in states not immediately affected; the noisy rebel was hailed as a martyr and pioneer of freedom, and became the pretext for resistance to the Council's oppression. There was no doubt of the extent of the regrouping movement of the nations, of the stirrings of a widespread combativeness which denounced Federation as a system whereby dominant interests and races exploited their weaker rivals. With the meeting of the Council would come the inevitable clash of interests; the summons to the offending member of the League to retreat from its impossible position, and—in case of continued defiance—the proposal to take punitive action. That proposal, to all seeming, must bring about a crisis; those members of the League who had encouraged the rebel in defiance would hardly consent to cooperate in punitive measures; and refusal—withdrawal of their military contingents—would mean virtual secession and denial of majority rule. If collective excitement and anger ran high, it might mean even more than secession; there were possibilities—first hinted at, later discussed without subterfuge—of actual and armed opposition should the Council attempt to enforce its decree and authority. ... Humanity, once more, was gathering into herds and growing sharply conscious alike of division and comradeship.
 
 ===Chinese===
-在公开破裂及其后果面前，双方迄今都在迂回、犹豫、妥协；让一个微不足道的小国去闯别人不敢涉足的险境。一个头脑发热、半开化的小民主国家断然拒绝接受仲裁法院不利裁决的行为，如同点燃火药桶的火星；它那些泡沫般的示威活动本身虽属荒唐，却激起了其他人心中的战斗本能、种族仇恨、古老的群体宿怨和嫉妒。这些情绪在同样性质的示威活动中得到发泄，在未直接受影响的国家里爆发出民众的同情；那个吵闹的反叛者被奉为殉道者和自由先驱，成为抵抗理事会压迫的借口。各国重新组合的规模毋庸置疑，一股广泛的战斗性正在觉醒，它谴责联邦制度是主导利益和种族剥削弱小对手的体系。理事会召开时，利益冲突将不可避免地爆发；联盟将召令那个犯事的成员从其不可接受的立场上退缩——倘若继续抗拒——则将提议采取惩罚行动。这一提议看似必然引发危机；那些曾鼓励叛逆者抗拒的联盟成员几乎不可能同意配合惩罚措施；而拒绝——撤回军事分遣队——将意味着事实上的分裂和对多数规则的否定。如果集体兴奋和愤怒高涨，其后果甚至可能超越分裂；存在这样的可能性——起初只是暗示，后来则无所掩饰地讨论——即若理事会试图强制执行其法令和权威，将可能爆发实际的武装对抗。……人类，再次聚集成群，对分裂和同伴情谊都变得同样敏锐地自觉。
+
+在公开破裂及其后果到来之前，双方迄今都在迂回、犹豫、妥协；让一个微不足道的小国去闯别人不敢涉足的险境。一个头脑发热、半开化的小民主国家断然拒绝接受仲裁法院不利裁决的行为，如同点燃火药桶的火星；它那些泡沫般的示威活动本身虽属荒唐，却激起了其他人心中的战斗本能、种族仇恨、古老的群体宿怨和嫉妒。这些情绪在同样性质的示威活动中得到发泄，在未直接受影响的国家里爆发出民众的同情；那个吵闹的反叛者被奉为殉道者和自由先驱，成为抵抗理事会压迫的借口。各国重新组合的规模毋庸置疑，一股广泛的战斗性正在觉醒，它谴责联邦制度是主导利益和种族剥削弱小对手的体系。理事会召开时，利益冲突将不可避免地爆发；联盟将召令那个犯事的成员从其不可接受的立场上退缩——倘若继续抗拒——则将提议采取惩罚行动。这一提议看似必然引发危机；那些曾鼓励叛逆者抗拒的联盟成员几乎不可能同意配合惩罚措施；而拒绝——撤回军事分遣队——将意味着事实上的分裂和对多数规则的否定。如果集体兴奋和愤怒高涨，其后果甚至可能超越分裂；存在这样的可能性——起初只是暗示，后来则无所掩饰地讨论——即若理事会试图强制执行其法令和权威，将可能爆发实际的武装对抗。……人类，再次聚集成群，对分裂和同伴情谊都变得同样敏锐地自觉。
 
 ===Original===
 It was some time before Theodore was even touched by the herding instinct and spirit; apart, in a delicate world of his own, he concerned himself even less than usual with the wider interests of politics. By his fellows in the Distribution Office he was known as an incurable optimist; even when the cloud had spread rapidly and darkened he saw "strained relations" through the eyes of a lover, and his mind, busied elsewhere, refused to dwell anxiously on "incidents" and "disquieting possibilities." They intruded clumsily on his delicate world and, so soon as might be, he thrust them behind him and slipped back to the seclusion that belonged to himself and a woman. All his life, thought and impulse, for the time being, was a negation, a refusal of the idea of strife and destruction; in his happy egoism he planned to make and build—a home and a lifetime of content.
 
 ===Chinese===
-西奥多过了相当一段时间才受到群体本能和精神的影响；沉浸在自己精致的小世界里，他比平时更少关心政治的广泛利益。配给局的同事们都知道他是个无可救药的乐观主义者；即便乌云迅速蔓延变暗，他也透过情人的眼睛看待"紧张关系"，心思忙于他处，拒绝焦虑地思考那些"事件"和"令人不安的可能性"。它们笨拙地侵入他精致的世界，他一有机会就把它们抛在脑后，溜回属于他和一个女人的幽静之所。此刻，他全部的生命、思想和冲动都是一种否定，是对冲突和毁灭的拒绝；在幸福的自我中心主义中，他计划着创造和建造——一个家，一段安逸的人生。
+
+西奥多过了相当一段时间才受到群体本能和精神的影响；沉浸在自己精致的小世界里，他比平时更少关心政治的广泛利益。配给局的同事们都知道他是个无可救药的乐观主义者；即便乌云迅速蔓延变暗，他也透过情人的眼睛看待“紧张关系”，心思忙于他处，拒绝焦虑地思考那些“事件”和“令人不安的可能性”。它们笨拙地侵入他精致的世界，他一有机会就把它们抛在脑后，溜回属于他和一个女人的幽静之所。此刻，他全部的生命、思想和冲动都是一种否定，是对冲突和毁灭的拒绝；在幸福的自我中心主义中，他计划着创造和建造——一个家，一段安逸的人生。
 
 ===Original===
 Now and again, and in spite of his reluctance, his veil of happy egoism was brushed aside—some chance word or incident forcing him to look upon the menace. There was the evening in Vallance's rooms, for instance—where the talk settled down to the political crisis, and Holt, the long journalist, turned sharply on Vallance, who supposed we were drifting into war.
@@ -154,15 +162,17 @@ Now and again, and in spite of his reluctance, his veil of happy egoism was brus
 "Unpleasant, if you like," said Vallance; "but not impossible. At least—it never has been."
 
 ===Chinese===
+
 尽管不情愿，他那层幸福自我主义的面纱还是时不时被掀开——某个偶然的词语或事件迫使他正视威胁。比如在瓦兰斯（Vallance）房间里的那个夜晚——话题落在了政治危机上，那个瘦高的记者霍尔特（Holt）突然转向瓦兰斯，后者认为我们正在滑向战争。
-"那是胡说，瓦兰斯！胡说！不可能——不可想象！"
-"令人不快，如果你愿意这么说，"瓦兰斯说；"但并非不可能。至少——从未有过不可能的事。"
+“那是胡说，瓦兰斯！胡说！不可能——不可想象！”
+“令人不快，如果你愿意这么说，”瓦兰斯说；“但并非不可能。至少——从未有过不可能的事。”
 
 ===Original===
 "That's no reason," Holt retorted; "we're not living yesterday. There'll be no war, and I'll tell you why: because the men who will have to start it—daren't!" He had a penetrating voice which he raised when excited, so that other talk died down and the room was filled with his argument. Politicians, he insisted, might bluff and use threats—menace with a bogey, shake a weapon they dared not use—but they would stop short at threats, manoeuvre for position and retreat. Let loose modern science, mechanics and chemistry, they could not—there was a limit to human insanity, if only because there was a limit to the endurance of the soldier. Unless you supposed that all politicians were congenital idiots or criminal lunatics out to make holocausts. What was happening at present was manoeuvring pure and simple; neither side caring to prejudice its case by open admission that appeal to force was unthinkable, each side hoping that the other would be the first to make the admission, each side trotting out the dummy soldiers that were only for show, and would soon be put back in their boxes. ... War, he repeated, was unthinkable. ...
 
 ===Chinese===
-"那不成理由，"霍尔特反驳道；"我们活的不是昨天。不会有战争，我告诉你们为什么：因为那些必须发动战争的人——不敢！"他声音洪亮，激动时更加高亢，因此其他谈话都平息了，房间里充满了他的论证。他坚持认为，政客们或许会虚张声势、使用威胁——用稻草人吓人、摇晃他们不敢使用的武器——但他们会止步于威胁，为争取有利位置而周旋，然后退缩。一旦放开现代科学、机械和化学，他们就无法得逞——人类的疯狂毕竟有限度，至少士兵的承受力是有极限的。除非你认为所有政客都是天生的白痴或一心制造浩劫的疯子。目前发生的事不过是纯粹的周旋；双方都不愿因公开承认诉诸武力不可想象而损害自己的立场，双方都希望对方先做出让步，双方都搬出仅供展览的稻草兵，很快就会放回盒子。……他重申，战争是不可想象的。
+
+“那不成理由，”霍尔特反驳道；“我们活的不是昨天。不会有战争，我告诉你们为什么：因为那些必须发动战争的人——不敢！”他声音洪亮，激动时更加高亢，因此其他谈话都平息了，房间里充满了他的论证。他坚持认为，政客们或许会虚张声势、使用威胁——用稻草人吓人、摇晃他们不敢使用的武器——但他们会止步于威胁，为争取有利位置而周旋，然后退缩。他们绝不敢放开现代科学、机械和化学——人类的疯狂毕竟有限度，至少士兵的承受力是有极限的。除非你认为所有政客都是天生的白痴或一心制造浩劫的疯子。目前发生的事不过是纯粹的周旋；双方都不愿因公开承认诉诸武力不可想象而损害自己的立场，双方都希望对方先做出让步，双方都搬出仅供展览的稻草兵，很快就会放回盒子。……他重申，战争是不可想象的。
 
 ===Original===
 "Man," said a voice behind Theodore, "does much that is unthinkable!"
@@ -173,12 +183,13 @@ Theodore turned that he might look at the speaker—Markham, something in the sc
 "That's one explanation," said Markham. "The other is that he is divided between his two fears—the fear of war and the fear of his democracy, which, being in a quarrelsome and restless mood, would break him if he flinched and applauds him to the echo when he blusters. And, maybe, at the moment, his fear of being broken is greater than his fear of the impossible—at any rate the threat is closer. ... The man himself may be reasonable—even now—but he is the instrument of instinctive emotion. Almost any man, taken by himself, is reasonable—and, being reasonable, cautious. Meyer can think, just as well as you and I, so long as he stands outside a crowd; but neither you nor I, nor Meyer, can think when we are one with thousands and our minds are absorbed into a jelly of impulse and emotion."
 
 ===Chinese===
-"人啊，"西奥多身后一个声音说，"做了许多不可想象的事！"
+
+“人啊，”西奥多身后一个声音说，“做了许多不可想象的事！”
 西奥多转身看向说话者——马卡姆（Markham），搞科学研究的，一直叼着烟斗默默坐在那里，直到他慢慢吐出这句话。
-"你的错误，"他接着说，"在于把这些人物——政治家、政客——当作自由的行动者，并且以为他们只有一种恐惧。看看迈耶（Meyer）今天的演讲——那很有意义。他迄今为止一直温和节制，是个约束力量；现在他却怒火中烧，与极端派站到了一起。你怎么看？"
-"不过是，"霍尔特说，"迈耶头脑发热了。"
-"在这种愉快的状态下，"瓦兰斯暗示道，"不可能和不可想象的东西或许吓不住他。"
-"这是一种解释，"马卡姆说。"另一种是他被两种恐惧撕裂——对战争的恐惧和对其民众的恐惧；他的民众此刻正处于好斗而躁动的状态，若他退缩会毁掉他，若他虚张声势则会对他报以满堂喝彩。而且，也许此刻他对被毁灭的恐惧超过了对不可能之事的恐惧——至少威胁离他更近。……他本人或许现在还是理性的——但他已是本能情感的工具。几乎任何人，单看个体，都是理性的——而理性的人都谨慎。只要置身人群之外，迈耶和你我一样能思考；但你我迈耶任何人，一旦与千万人融为一体，心智被吸收进冲动和情感的果冻中，就无法思考了。
+“你的错误，”他接着说，“在于把这些人物——政治家、政客——当作自由的行动者，并且以为他们只有一种恐惧。看看迈耶（Meyer）今天的演讲——那很有意义。他迄今为止一直温和节制，是个约束力量；现在他却怒火中烧，与极端派站到了一起。你怎么看？”
+“不过是，”霍尔特说，“迈耶头脑发热了。”
+“在这种愉快的状态下，”瓦兰斯暗示道，“不可能和不可想象的东西或许吓不住他。”
+“这是一种解释，”马卡姆说。“另一种是他被两种恐惧撕裂——对战争的恐惧和对其民众的恐惧；他的民众此刻正处于好斗而躁动的状态，若他退缩会毁掉他，若他虚张声势则会对他报以满堂喝彩。而且，也许此刻他对被毁灭的恐惧超过了对不可能之事的恐惧——至少威胁离他更近。……他本人或许现在还是理性的——但他已是本能情感的工具。几乎任何人，单看个体，都是理性的——而理性的人都谨慎。只要置身人群之外，迈耶和你我一样能思考；但你我迈耶任何人，一旦与千万人融为一体，心智被吸收进冲动和情感的果冻中，就无法思考了。”
 
 ===Original===
 "I like your phrase about jelly," said Vallance. "It has an odd picturesqueness. Your argument itself—or, rather, your assertion—strikes me as a bit sweeping."
@@ -189,12 +200,13 @@ Holt snorted something that sounded like "Rot!" and Vallance, sprawling an arm a
 "Neither," said Markham, "or both—you can take your choice. I have every sympathy with the people, the multitude; it's hard lines that it can only achieve destruction—just because there is so much of it, because it isn't smaller. But I also sympathize with the politician in his efforts to control the destructive impulse of the multitude. And, finally—in view of that progress of science of which Holt has reminded us, and of which I know a little myself—I'm exceedingly sorry for us all."
 
 ===Chinese===
-"我喜欢你那个关于果冻的说法，"瓦兰斯说。"有种奇特的画面感。不过你的论证本身——或者说你的断言——在我看来有些过于绝对。"
-"尽管如此，"马卡姆点头道，"值得深思。……作为群体的人只能感受；不存在什么群体心智或群体智力——只有群体欲望和情感。这就是我说迈耶——无论他多有才智或多理智——是本能情感的工具的意思。……而本能情感，霍尔特——在受伤之前——是极其勇敢而愚蠢的。它不够聪明，不懂恐惧；甚至不怕大规模的杀戮——数百万人的饥荒——或者最新式的毒气和烈性炸药。把它煽动得足够厉害，它就会朝那些东西冲去——就像旅鼠奔向大海。"
-霍尔特哼了一声，像是说"胡扯！"，瓦兰斯一只手臂懒洋洋地搭在壁炉架上，问道："又是你众多理论中的一个？"
-"随你怎么说，"马卡姆同意，"但这是从事实中推导出来的理论。……事实是，没有哪个政客会在不想打一场的时候把群众纳入他的信心圈子，不是吗？事实是，没有哪个群众运动是创造性的或建设性的——同步的行动、同步的思想，过去如此，将来也必然如此是破坏性的。让我们所说的人民运动起来，就必须有东西被打破。群体生活仍然处于初级的、动物的阶段；它尚未获得人类的建设能力……而群众、人民、民主——随便你怎么称呼——在过去几年里一直在骚动；重新觉醒，变得活跃，四处寻找可以打破的东西……这意味着政治家再次面临给它东西可打的必然性。他自然更希望破坏发生在远方——无论有没有联盟，永恒而显而易见的手段就是战争……用刀剑和火枪打还不算太冒险，但现在——正如霍尔特所说——已经不可能了。作为半个化学家，我确信霍尔特说得对；但我同样确信，作为群体的人不会思考。此外，我怀疑作为群体的人，除了经历碰得头破血流的痛苦过程外，是否曾认清什么是不可能的。"
-"我在政治上是个门外汉，"瓦兰斯说，"也许我迟钝——但恐怕我不太明白你的观点究竟是进步的还是极端而无耻的反动？"
-"都不是，"马卡姆说，"或者说都是——你自便。我对人民、对大众深表同情；它只能带来破坏——仅仅因为它人数太多、不够少——这确实残酷。但我也同情那些试图控制大众破坏冲动的政治家。最后——鉴于霍尔特提醒我们的科学进步，我自己也略知一二——我为我们所有人感到无比痛惜。"
+
+“我喜欢你那个关于果冻的说法，”瓦兰斯说。“有种奇特的画面感。不过你的论证本身——或者说你的断言——在我看来有些过于绝对。”
+“尽管如此，”马卡姆点头道，“值得深思。……作为群体的人只能感受；不存在什么群体心智或群体智力——只有群体欲望和情感。这就是我说迈耶——无论他多有才智或多理智——是本能情感的工具的意思。……而本能情感，霍尔特——在受伤之前——是极其勇敢而愚蠢的。它不够聪明，不懂恐惧；甚至不怕大规模的杀戮——数百万人的饥荒——或者最新式的毒气和烈性炸药。把它煽动得足够厉害，它就会朝那些东西冲去——就像旅鼠奔向大海。”
+霍尔特哼了一声，像是说“胡扯！”，瓦兰斯一只手臂懒洋洋地搭在壁炉架上，问道：“又是你众多理论中的一个？”
+“随你怎么说，”马卡姆同意，“但这是从事实中推导出来的理论。……事实是，没有哪个政客会在不想打一场的时候把群众拉作心腹，不是吗？事实是，没有哪个群众运动是创造性的或建设性的——同步的行动、同步的思想，过去如此，将来也必然如此是破坏性的。让我们所说的人民运动起来，就必须有东西被打破。群体生活仍然处于初级的、动物的阶段；它尚未获得人类的建设能力……而群众、人民、民主——随便你怎么称呼——在过去几年里一直在骚动；重新觉醒，变得活跃，四处寻找可以打破的东西……这意味着政治家再次面临给它东西可打的必然性。他自然更希望破坏发生在远方——无论有没有联盟，永恒而显而易见的手段就是战争……用刀剑和火枪打还不算太冒险，但现在——正如霍尔特所说——已经不可能了。作为半个化学家，我确信霍尔特说得对；但我同样确信，作为群体的人不会思考。此外，我怀疑作为群体的人，除了经历碰得头破血流的痛苦过程外，是否曾认清什么是不可能的。”
+“我在政治上是个门外汉，”瓦兰斯说，“也许我迟钝——但恐怕我不太明白你的观点究竟是进步的还是极端而无耻的反动？”
+“都不是，”马卡姆说，“或者说都是——你自便。我对人民、对大众深表同情；它只能带来破坏——仅仅因为它人数太多、不够少——这确实残酷。但我也同情那些试图控制大众破坏冲动的政治家。最后——鉴于霍尔特提醒我们的科学进步，我自己也略知一二——我为我们所有人感到无比痛惜。”
 
 ===Original===
 Someone from across the room asked: "You make it war, then?"
@@ -205,22 +217,22 @@ Someone from across the room asked: "You make it war, then?"
 "I hope you're right, for my own sake," said Markham good-temperedly. He knocked out his pipe as he spoke and made ready to go—while Theodore looked after him, interested, for the moment, disturbingly. ... Markham's unemotional and matter-of-fact acceptance of "periodic bloodletting" made rumour suddenly real, and for the first time Theodore saw the Karthanian imbroglio as more than the substance of telegrams and articles, something human, actual, and alive. ... Saw himself, even Phillida, concerned in it—through a medley of confused and threatening shadows. ... For the moment he was roused from his self-absorption and thrust into the world that he shared with the common herd of men. He and Phillida were no longer as the gods apart, with their lives to make in Eden; they were little human beings, the sport of a common human destiny. ... He remembered how eagerly he caught at Holt's condemnation of Markham as a crank and Vallance's next comment on the crisis.
 
 ===Chinese===
-房间那边有人问："那你认为会是战争？"
-"我认为是战争。我们已经和平了一代人之久，所以我们的定期放血早该到来了。联盟把它拖延了一阵子，但并未改变人类的构造；卡尔塔尼亚争端——或任何其他争端——的真正因素，是人类群体对需要打破什么东西、以及拿什么去撞击的定期需求。……抵抗和自我牺牲——对它们的需要——旅鼠奔向大海的召唤。……而且，也许在这一代人身上这种需求更加强烈，因为这一代人从未经历过战争，也不惧怕战争。"
-"教育，"霍尔特对着空气说，"已经普及且强制——已经好多年了。推论是，过往战争的记录——以及附带的破坏记录——对于我们所谓普通大众中的大多数人来说并非不可得。"
-"作为印刷的文字，是的，"马卡姆同意。"但即便是识字人口，有多大比例能接受印刷文字的陈述如同亲身经历？"
-"我们又不全是傻瓜，"霍尔特反驳道，"我认为不会是战争。"
-"我希望你是对的，为了我自己，"马卡姆好脾气地说。他边说边磕掉烟斗，准备离开——西奥多目送他离去，此刻带着兴趣，甚至有些不安。……马卡姆对"定期放血"那种冷静而实事求是的接受，让传言突然变得真实起来，西奥多第一次将卡尔塔尼亚乱局视为超越电报和文章内容的东西，一种真实、鲜活的人间事。……他看见自己，甚至菲莉达，都被卷入其中——穿过一片混乱而威胁的阴影。……此刻他从自我沉溺中被唤醒，被推入与芸芸众生共享的世界。他和菲莉达不再是高高在上的神明，在伊甸园中构筑自己的生活；他们成了渺小的人类，共同人类命运的玩物。……他记得自己多么急切地抓住霍尔特对马卡姆怪人论的谴责，以及瓦兰斯接着对危机的评论。
+
+房间那边有人问：“那你认为会是战争？”
+“我认为是战争。我们已经和平了一代人之久，所以我们的定期放血早该到来了。联盟把它拖延了一阵子，但并未改变人类的构造；卡尔塔尼亚争端——或任何其他争端——的真正因素，是人类群体对需要打破什么东西、以及拿什么去撞击的定期需求。……抵抗和自我牺牲——对它们的需要——旅鼠奔向大海的召唤。……而且，也许在这一代人身上这种需求更加强烈，因为这一代人从未经历过战争，也不惧怕战争。”
+“教育，”霍尔特对着空气说，“已经普及且强制——已经好多年了。推论是，过往战争的记录——以及附带的破坏记录——对于我们所谓普通大众中的大多数人来说并非不可得。”
+“作为印刷的文字，是的，”马卡姆同意。“但即便是识字人口，有多大比例能接受印刷文字的陈述如同亲身经历？”
+“我们又不全是傻瓜，”霍尔特反驳道，“我认为不会是战争。”
+“我希望你是对的，为了我自己，”马卡姆好脾气地说。他边说边磕掉烟斗，准备离开——西奥多目送他离去，此刻带着兴趣，甚至有些不安。……马卡姆对“定期放血”那种冷静而实事求是的接受，让传言突然变得真实起来，西奥多第一次将卡尔塔尼亚乱局视为超越电报和文章内容的东西，一种真实、鲜活的人间事。……他看见自己，甚至菲莉达，都被卷入其中——穿过一片混乱而威胁的阴影。……此刻他从自我沉溺中被唤醒，被推入与芸芸众生共享的世界。他和菲莉达不再是高高在上的神明，在伊甸园中构筑自己的生活；他们成了渺小的人类，共同人类命运的玩物。……他记得自己多么急切地抓住霍尔特对马卡姆怪人论的谴责，以及瓦兰斯接着对危机的评论。
 
 ===Original===
 "We had exactly the same scare three—or was it four?—years ago. This is the trouble about Transylvania all over again—just the same alarums and excursions. That fizzled out quietly in a month or six weeks and the chances are that Karthania will fizzle out, too."
 "Of course it will," Holt declared with emphasis—and proceeded to demolish Markham's theories. Theodore left before he had finished his argument; as explained dogmatically in Holt's penetrating voice, the intrigues and dissensions of the Federal Council were once more unreal and frankly boring. The argument satisfied, but no longer interested—and ten minutes after Markham's departure his thoughts had drifted away from politics to the private world he shared with Phillida Rathbone.
 
 ===Chinese===
-"我们三年前——还是四年前？——有过完全相同的恐慌。这不过是特兰西瓦尼亚问题的翻版——同样的警报和骚动。那次在一个月或六周内悄无声息地平息了，卡尔塔尼亚大概也会如此。"
-"当然会，"霍尔特加重语气宣称——接着便开始瓦解马卡姆的理论。西奥多在他论证结束前就离开了；在霍尔特洪亮的声音中教条式的解释下，联邦委员会的阴谋和分歧再次变得不真实且令人厌倦。论证让人满意，但不再引人入胜——马卡姆离开十分钟后，他的思绪已从政治漂回到与菲莉达·拉思伯恩共享的私人世界。
 
----
+“我们三年前——还是四年前？——有过完全相同的恐慌。这不过是特兰西瓦尼亚问题的翻版——同样的警报和骚动。那次在一个月或六周内悄无声息地平息了，卡尔塔尼亚大概也会如此。”
+“当然会，”霍尔特加重语气宣称——接着便开始瓦解马卡姆的理论。西奥多在他论证结束前就离开了；在霍尔特洪亮的声音中教条式的解释下，联邦委员会的阴谋和分歧再次变得不真实且令人厌倦。论证让人满意，但不再引人入胜——马卡姆离开十分钟后，他的思绪已从政治漂回到与菲莉达·拉思伯恩共享的私人世界。
 
 ===Original===
 For very delight of it he lingered over his courtship, finding charm in the pretence of uncertainty long after it had ceased to exist. To Phillida also there was pleasure not only in the winning, but in the exquisite game itself; once or twice when Theodore was hovering near avowal, she deferred the inevitable, eluded him with laughter, asked tacitly to play a little longer. ... In the end the avowal came suddenly, on the flash and impulse of a moment—when Phillida hesitated over one of his gifts, a print she had admired on the wall of his sitting-room, duly brought the next day for her acceptance.
@@ -228,11 +240,12 @@ For very delight of it he lingered over his courtship, finding charm in the pret
 "If you'd take all I have—and me with it," he stammered. ... That was the crisis of the exquisite game—and pretence of uncertainty was over.
 
 ===Chinese===
-出于纯粹的愉悦，他故意拖延求爱，在早已不存在的不确定性伪装中寻找魅力。对菲莉达来说，乐趣也不仅在于赢得，更在于这场精致的游戏本身；有那么一两次，当西奥多接近表白时，她推迟了必然的结局，笑着躲避，含蓄地请求再玩一会儿。……最终，表白突然到来，出于刹那的灵光和冲动——当时菲莉达对他的礼物犹豫不决，那是一幅版画，他曾挂在起居室的墙上，她很欣赏，第二天他便带来了给她。
-"不，我不该收下——这是你的珍藏之一，"她抗议道。
-"如果你愿意收下我所有的一切——连我一起，"他结结巴巴地说。……那是精致游戏的高潮——不确定性的伪装就此终结。"
 
-## III
+出于纯粹的愉悦，他故意拖延求爱，在早已不存在的不确定性伪装中寻找魅力。对菲莉达来说，乐趣也不仅在于赢得，更在于这场精致的游戏本身；有那么一两次，当西奥多接近表白时，她推迟了必然的结局，笑着躲避，含蓄地请求再玩一会儿。……最终，表白突然到来，出于刹那的灵光和冲动——当时菲莉达对他的礼物犹豫不决，那是一幅版画，他曾挂在起居室的墙上，她很欣赏，第二天他便带来了给她。
+“不，我不该收下——这是你的珍藏之一，”她抗议道。
+“如果你愿意收下我所有的一切——连我一起，”他结结巴巴地说。……那是精致游戏的高潮——不确定性的伪装就此终结。
+
+## III / 第三章
 
 ===Original===
 One impression of those first golden hours that stayed with him always was the certainty with which they had dwelt on the details of their common future; he could see Phillida with her hands on his shoulders explaining earnestly that they must live very near to the Dad﻿—the dear old boy had no one but herself and they mustn’t let him miss her too much. And when Theodore asked, “You don’t think he’ll object to me?” Rathbone’s disapproval was the only possible cloud﻿—which lifted at Phillida’s amused assurance that the old dear wasn’t as blind as all that and, having objections, would have voiced them before it was too late.
@@ -286,7 +299,8 @@ Again he paused so long that Theodore repeated “Only?”
 He was dry and curiously deliberate﻿—leaning back in his chair, speaking quietly, with fingers pressed together.﻿ ﻿… To the end Theodore remembered him like that; a square-jawed man, leaning back in his chair, speaking slowly, unemotionally﻿—the harbinger of infinite misfortune.﻿ ﻿… And himself, the listener, a young man engrossed by his own new happiness; irritated, at first, by the intrusion of that which did not concern it; then (as once before in Vallance’s rooms) uneasy and conscious of a threat.
 
 ===Chinese===
-他语气平淡，出奇地从容——靠在椅背上，轻声说话，手指交叉。……西奥多至死都记得他这副模样；一个方下巴的男人，靠在椅背上，说话缓慢，毫无感情——他是无尽不幸的先兆。……而他自己，这个倾听者，是个沉浸在新婚幸福中的年轻人；起初，他因这无关之事的侵入而恼怒；随后（就像以前在瓦兰斯房间里一样）感到不安，意识到了威胁。
+
+他语气平淡，出奇地从容——靠在椅背上，轻声说话，手指交叉。……西奥多至死都记得他这副模样；一个方下巴的男人，靠在椅背上，说话缓慢，毫无感情——他是无尽不幸的先兆。……而他自己，这个倾听者，是个沉浸在初尝订婚幸福中的年轻人；起初，他因这无关之事的侵入而恼怒；随后（就像以前在瓦兰斯房间里一样）感到不安，意识到了威胁。
 
 ===Original===
 He heard himself asking, “You think it’s﻿—serious?” and saw Rathbone’s mouth twist into the odd semblance of a smile.
@@ -419,6 +433,9 @@ It was his restless delight that made sleep impossible﻿—and he sat at his wi
 Events in the next few days moved rapidly in an atmosphere of tense and rising life; races and peoples were suddenly and acutely意识地 the awareness of their collective life; and the neighbourly quarrel and bitterness of yesterday was forgotten in the new comradeship born of common hatred and common passion for self-sacrifice. There was talk at first, with diplomatists and leader-writers, of a possibility of localizing the conflict; but within forty-eight hours of the issue of the minority protest it was clear that the League would be rent. On one side, as on the other, statesmen were popular only when known to be unyielding in the face of impossible demands; crowds gathered when ministers met to take counsel and greeted them with cries to stand fast. Behind vulgar effervescence and music-hall thunder was faith in a righteous cause; and, as ever, man believed in himself and his cause with a hand on the hilt of his sword. Freedom and justice were suddenly real and attainable swiftly﻿—through violence wrought on their enemies.﻿ ﻿… Humanity, once more, was inspired by ideals that justified the shedding of blood and looked death in the face without fear.
 
 ===Chinese===
+
+---
+
 接下来的几天里，事件在紧张而高涨的生活气氛中迅速发展；种族与民族突然强烈地意识到他们的集体生活；昨天的邻里争吵与苦涩在共同仇恨和共同自我牺牲热情中诞生的新同志情谊中被遗忘。起初，外交官和社论作者们还在谈论局部化冲突的可能性；但在少数派抗议发出后的四十八小时内，很明显联盟将被撕裂。双方的政治家只有在表现出面对不可能要求时毫不屈服才受民众欢迎；当部长们会商时，人群聚集起来，高呼要坚守立场。在庸俗的亢奋和音乐厅的雷鸣背后，是对正义事业的信念；一如既往，人们相信自己和自己的事业，手按剑柄。自由与正义突然变得真实且可迅速实现——通过对敌人施加暴力。……人类再次被那些为流血辩护、无惧死亡的理想所鼓舞。
 
 ===Original===
@@ -438,6 +455,9 @@ At the news young men surged to the recruiting-stations, awaiting their turn for
 Theodore Savage, in the days that followed his betrothal, was kept with his nose to the Distributive grindstone, working long hours of overtime in an atmosphere transformed out of recognition. The languid and formal routine of departments was succeeded by a fever of hurried innovation; gone were the lazy, semi-occupied hours when he had been wont to play with his thoughts of Phillida and the long free evenings that were hers as a matter of course. In the beginning he felt himself curiously removed from the strong, heady atmosphere that affected others like wine. Absorption in Phillida counted for something in his aloofness, but even without it his temperament was essentially averse from the crowd-life; he was stirred by the common desire to be of service, but was conscious of no mounting of energy restless and unsatisfied.﻿ ﻿… Having little conviction or bias in politics, he accepted without question the general version of the origins of conflict and resented, in orthodox fashion, the gross breach of faith and agreement which betrayed long established design. “It had got to be” and “They’ve been getting ready for years” were phrases on the general lip which he saw no reason to discredit; and, with acceptance of the inevitability of conflict, he ceased to find conflict “unthinkable.” In daily intercourse with those to whom it was thinkable, practical, a certainty﻿—to some, in the end, a desirable certainty﻿—Holt’s phrase lost its meaning and became a symbolic extravagance.﻿ ﻿… So far he was caught in the swirl of the crowd-life; but he was never one with it and remained conscious of it always as something that flowed by him, something apart from himself.
 
 ===Chinese===
+
+---
+
 在订婚后的日子里，西奥多·萨维奇埋头于配给局的工作，在完全改变的气氛中长时间加班。部门慵懒而正式的日常被匆忙创新的狂热所取代；那些他惯于思念菲莉达的慵懒、半工作状态的时光消失了，那些原本理所当然属于她的漫长自由夜晚也消失了。起初，他感到自己奇怪地远离了那如酒般影响他人的浓烈气氛。对菲莉达的专注在一定程度上造成了他的疏离，但即使没有它，他的性情本质上也厌恶群体生活；他被服务大众的共同愿望所触动，但并未感到那种不安而未满足的能量在增长。……由于对政治缺乏信念或偏见，他毫无异议地接受了冲突起源的普遍说法，并以正统方式憎恶背信弃义和对长期既定计划的严重背叛。“必须如此”和“他们已经准备了好几年”是人们嘴边的话，他没有理由不相信；随着接受冲突的必然性，他不再觉得冲突“不可想象”。在与那些认为冲突可想象、实际、确定——对某些人来说最终是可喜的确定——的人日常交往中，霍尔特的话失去了意义，成为一种象征性的夸张。……至此，他被卷入了群体生活的漩涡；但他从未与之合一，并始终意识到它是流经他的事物，是与他分离的事物。
 
 ===Original===
@@ -456,7 +476,8 @@ Above all he knew it as something apart when he saw how it had seized and master
 He felt the implied consolation and sympathy﻿—with a twinge of conscience, not entirely sure of deserving it. But for the rigid departmental order, he knew he should have thought it his duty to volunteer and take his share of the danger that others were clamouring to face; but he had not cursed vehemently, like his junior, Cassidy, when Holles, equally blasphemous, burst into the room with the news that enlistment was barred. He thought of Cassidy’s angry blue eyes as he swore that, by hook or by crook, he would find his way into the air-service.﻿ ﻿… Phillida would have sympathized with Cassidy and the flash of her eyes answered his; she too, for the moment, was one with the crowd-life, and there were moments when he felt it was sweeping her away from his hold.
 
 ===Chinese===
-他感受到那隐含的安慰与同情——带着一丝良心不安，并不完全确定自己值得。但若非严格的部门规定，他本应认为志愿参军、承担他人争相面对的危险是他的责任；但他没有像他的下级卡西迪那样激烈咒骂，当同样亵渎的霍勒斯冲进房间宣布征募被禁止时。他想起卡西迪愤怒的蓝眼睛，他发誓无论如何都要进入航空队。……菲莉达会同情卡西迪，她眼神的闪光回应了他的眼神；那一刻，她也与群体生活合一，有时他觉得它正将她从他的掌控中卷走。
+
+他感受到那隐含的安慰与同情——带着一丝良心不安，并不完全确定自己值得。但若非严格的部门规定，他本应认为志愿参军、承担他人争相面对的危险是他的责任；当同样满口脏话的霍勒斯冲进房间宣布禁止入伍时，他却没有像下属卡西迪那样激烈咒骂。他想起卡西迪愤怒的蓝眼睛，他发誓无论如何都要进入航空队。……菲莉达会同情卡西迪，她眼神的闪光回应了他的眼神；那一刻，她也与群体生活合一，有时他觉得它正将她从他的掌控中卷走。
 
 ===Original===
 He felt it most on their last evening, on the night the ultimatum expired; when he came from the office, after hours of overtime, uncertain whether he should find her, wondering whether her excited restlessness had driven her out into the crowds that surged round Whitehall. As he ran up the stairs the sound of a piano drifted from the room above; no definite melody but a vague, irregular striking of chords that came to an end as he entered the room and Phillida looked up, expectant.
@@ -600,7 +621,8 @@ It was just the crowd and its going to and fro that she needed, and she set to w
 He could feel her arm tremble and thrill on his own as they came in sight of the Clock Tower and the swarm of expectant humanity that moved and murmured round Westminster. On him the first impression was of seething insignificance that the Clock Tower dwarfed and the dignity of night reproved; on her, as he knew by the trembling of her fingers, a quickening of life and sensation.﻿ ﻿…
 
 ===Chinese===
-当他看到大本钟和威斯敏斯特周围涌动、低语的期待人群时，他能感觉到她的手臂在他手臂上颤抖和悸动。对他来说，第一印象是沸腾的微不足道，大本钟将其矮化，夜晚的庄严加以责备；对她，正如他从她手指的颤抖所知，是生命与感觉的加速。……
+
+当他们看到大本钟和威斯敏斯特周围涌动、低语的期待人群时，他能感觉到她的手臂在他手臂上颤抖和悸动。对他来说，第一印象是沸腾的微不足道，大本钟将其矮化，夜晚的庄严加以责备；对她，正如他从她手指的颤抖所知，是生命与感觉的加速。……
 
 ===Original===
 They were still at the shifting edges of the crowd when a man’s voice called “Phillida!” and one of her undergraduate cousins linked himself on to their company. For nearly an hour the three moved backwards and forwards﻿—through the hum and mutter of voices, the ceaseless turning of eyes to Big Ben and the shuffling of innumerable feet.﻿ ﻿… When the quarters chimed, there was always a hush; when eleven throbbed solemnly, no man stirred till the last beat died.﻿ ﻿… With silence and arrested movement the massed humanity at the base of the Clock Tower was no longer a seething insignificance; without speech, without motion, it was suddenly dignified﻿—life faced with its destiny and intent upon a Moving Finger.﻿ ﻿…
@@ -622,11 +644,10 @@ The Moving Finger had written off another five minutes or so when police were su
 For a time he lingered uncertainly on the edge of the pushing, shuffling mass; perhaps would have lingered till the hour struck, if there had not drifted to his memory the evening at Vallance's when Holt had declared this night to be impossible—and when Markham had "made it war." And, with that, he remembered also that Markham had rooms nearby—in one of the turnings off Great Smith Street.
 
 ===Chinese===
-移动的指尖（Moving Finger）又划去了大约五分钟光景，警察突然行动起来，人群的一部分令人难受地猛挤过来；人们正为一辆公务车的通过让路——在拥挤人群的后退旋涡中，西奥多被推向一边，菲莉达和拉思伯恩（Rathbone）家的男孩则被推向另一边。有那么一瞬间，他看见他们回头张望、向他招手；紧接着，旋涡又将他推得更远——待旋涡退去时，他们已消融在漂移变幻的万千人潮中。他又推搡着寻找了十分钟，终于放弃这徒劳的追逐，闷闷不乐地挤到人群的威斯敏斯特一侧。……菲莉达，他了解她，会一直待到午夜钟响，如果兴致来了还会更晚；何况有拉思伯恩家的男孩做伴，到时候会送她回家。……用不着担心——但他诅咒那该死的运气，这也许是他们最后一个夜晚了。
 
-他在推推搡搡的人群边缘踟蹰了一阵；若不是瓦兰斯（Vallance）家那个夜晚的记忆飘进脑海——霍尔特（Holt）曾断言今夜不可能，马卡姆（Markham）则说"就当是战争吧"——他或许会一直待到钟声敲响。与此同时，他也想起马卡姆就住在附近——大史密斯街（Great Smith Street）某个拐角处。
+移动的指尖（Moving Finger）又划去了大约五分钟光景，警察突然行动起来，人群的一部分令人难受地猛挤过来；人们正为一辆公务车的通过让路——在拥挤人群的后退旋涡中，西奥多被推向一边，菲莉达和拉思伯恩家的男孩则被推向另一边。有那么一瞬间，他看见他们回头张望、向他招手；紧接着，旋涡又将他推得更远——待旋涡退去时，他们已消融在漂移变幻的万千人潮中。他又推搡着寻找了十分钟，终于放弃这徒劳的追逐，闷闷不乐地挤到人群的威斯敏斯特一侧。……菲莉达，他了解她，会一直待到午夜钟响，如果兴致来了还会更晚；何况有拉思伯恩家的男孩做伴，到时候会送她回家。……用不着担心——但他诅咒那该死的运气，这也许是他们最后一个夜晚了。
 
----
+他在推推搡搡的人群边缘踟蹰了一阵；若不是瓦兰斯家那个夜晚的记忆飘进脑海——霍尔特曾断言今夜不可能，马卡姆则说“就当是战争吧”——他或许会一直待到钟声敲响。与此同时，他也想起马卡姆就住在附近——大史密斯街（Great Smith Street）某个拐角处。
 
 ===Original===
 There was a light in the room that he knew for Markham's and it was only after he had rung that he wondered what had urged him to come. He was still wondering when the door opened and could think of no better explanation than "I saw you were up—by your light."
@@ -670,35 +691,36 @@ In the silence that followed they heard the chiming of three-quarters—and ther
 … That, or something like that.… Odd, that he should remember them now—when for years he had not remembered.… "Lord—through—this—hour—"
 
 ===Chinese===
-那个房间亮着灯，他知道那是马卡姆的住处；按了门铃之后，他才纳闷起是什么驱使自己来到这里。门开了，他仍在纳闷，只能想出一句解释："我看见你亮着灯——就上来了。"
 
-"你要是早来五分钟，"马卡姆一边领他上楼一边说，"就看不到灯了。我刚从实验室回来——拿饼干和威士忌当晚餐。"
+那个房间亮着灯，他知道那是马卡姆的住处；按了门铃之后，他才纳闷起是什么驱使自己来到这里。门开了，他仍在纳闷，只能想出一句解释：“我看见你亮着灯——就上来了。”
 
-"那这件事对你有什么影响吗？"西奥多问。"我是说，对你的工作？"
+“你要是早来五分钟，”马卡姆一边领他上楼一边说，“就看不到灯了。我刚从实验室回来——拿饼干和威士忌当晚餐。”
 
-马卡姆给客人倒上威士忌，点了点头。"有，我在为国效力——军方把我整个人连锅端了：显然，所有搞过化学研究的人都一样。过去这几天我一直拼命干，自从局势真正严峻起来以后。……你呢——你在当兵吗？"
+“那这件事对你有什么影响吗？”西奥多问。“我是说，对你的工作？”
 
-"没有，"西奥多说，并告诉他部门的禁令。
+马卡姆给客人倒上威士忌，点了点头。“有，我在为国效力——军方把我整个人连锅端了：显然，所有搞过化学研究的人都一样。过去这几天我一直拼命干，自从局势真正严峻起来以后。……你呢——你在当兵吗？”
 
-"最终可能也差不多，"马卡姆说。……"你看，那天晚上我是对的。"
+“没有，”西奥多说，并告诉他部门的禁令。
 
-"对，"西奥多答道，"我想这就是我今晚过来的原因。今晚的人群让我想起了你在瓦兰斯家说的那些话——虽然我觉得当时我并不相信你。……这场仗会打多久？"
+“最终可能也差不多，”马卡姆说。……“你看，那天晚上我是对的。”
 
-"天知道，"马卡姆嘴里塞满了饼干说。"双方很快都会受够的——但昂首阔步走进地狱是一回事，找到出路又是另一回事。……我只相当确定一件事——我本该在出生时就被扼死的。"
+“对，”西奥多答道，“我想这就是我今晚过来的原因。今晚的人群让我想起了你在瓦兰斯家说的那些话——虽然我觉得当时我并不相信你。……这场仗会打多久？”
+
+“天知道，”马卡姆嘴里塞满了饼干说。“双方很快都会受够的——但昂首阔步走进地狱是一回事，找到出路又是另一回事。……我只相当确定一件事——我本该在出生时就被扼死的。”
 
 西奥多盯着他，不确定自己是否听清了最后几个字。
 
-"你本该——？"
+“你本该——？”
 
-"对——你没听错。如果人类这种动物非要打仗——似乎没什么能阻止它——那就应该把搞科学的人全部杀光。把这一族人彻底铲除，禁止其存在。……霍尔特那天晚上从根本上说也是对的。科学实践与战争艺术不可兼得；归根结底，只能取其一。我觉得，我们将要非常明确地证明这一点。"
+“对——你没听错。如果人类这种动物非要打仗——似乎没什么能阻止它——那就应该把搞科学的人全部杀光。把这一族人彻底铲除，禁止其存在。……霍尔特那天晚上从根本上说也是对的。科学实践与战争艺术不可兼得；归根结底，只能取其一。我觉得，我们将要非常明确地证明这一点。”
 
-"等你证明了——我们就不打了？"
+“等你证明了——我们就不打了？”
 
 马卡姆耸了耸肩，把盘子推到一边，往烟斗里装着烟丝。
 
-"奇怪的是，人们竟然不明白我们所制造和使用的东西反过来对我们自身的影响。我们只管制造和使用，管它什么后果。……拉瓦锡（Lavoisier）发明化学天平时，他有没有停下来想过化学反应与人类情感爆发结合在一起的可能性？如果他想过……！"
+“奇怪的是，人们竟然不明白我们所制造和使用的东西反过来对我们自身的影响。我们只管制造和使用，管它什么后果。……拉瓦锡（Lavoisier）发明化学天平时，他有没有停下来想过化学反应与人类情感爆发结合在一起的可能性？如果他想过……！”
 
-沉默中，他们听到了三点三刻的钟声——一个毫不相干的画面突然闪入西奥多的记忆：他自己，一个小男孩，牵着母亲的手，圆睁着眼睛仰望伦敦的大本钟（Big Ben）——母亲正在教他配合钟声的那几句词。
+沉默中，他们听到了三刻的钟声——一个毫不相干的画面突然闪入西奥多的记忆：他自己，一个小男孩，牵着母亲的手，圆睁着眼睛仰望伦敦的大本钟（Big Ben）——母亲正在教他配合钟声的那几句词。
 
 > 主啊——引领——此时此刻
  
@@ -708,9 +730,7 @@ In the silence that followed they heard the chiming of three-quarters—and ther
  
  脚步——不致——滑跌。
 
-……就是那首，或者差不多的。……奇怪，他竟然在此刻记起了那些——已经多年不曾记起。……"主啊——引领——此时此刻——"
-
----
+……就是那首，或者差不多的。……奇怪，他竟然在此刻记起了那些——已经多年不曾记起。……“主啊——引领——此时此刻——”
 
 ===Original===
 He realized suddenly that Markham was speaking—in jerks, between pulls at his pipe. "… And the same with mechanics—not the engine but the engine plus humanity. Take young James Watt and his interest in the lid of a teakettle! In France, by the way, they tell the same story of Papin; but, so far as the rest of us are concerned it doesn't much matter who first watched the lid of a kettle with intelligence—the point is that somebody watched it and saw certain of its latent possibilities. Only its more immediate possibilities—and we may take it for granted that amongst those which he did not foresee were the most important. The industrial system—the drawing of men into crowds where they might feed the machine and be fed by it—the shrinkage of the world through the use of mechanical transport. That—the shrinkage—when we first saw it coming, we took to mean union of peoples and the clasping of distant hands—forgetting that it also meant the cutting of distant throats.… Yet it might have struck us that we are all potential combatants—and the only known method of preventing a fight is to keep the combatants apart! These odd, simple facts that we all of us know—and lose sight of… the drawing together of peoples has always meant the clashing of their interests… and so new hatreds. Inevitably new hatreds."
@@ -740,17 +760,18 @@ There was no other sound for the twelve booming strokes of the hour: it was only
 "Over!" said Markham. "Hear it crash?… Well, here's to the centuries—after all, they did the best they knew for us!"
 
 ===Chinese===
-他突然意识到马卡姆正在说话——断断续续的，一边从烟斗里吸着烟。"……机械也是一样——不是引擎本身的问题，而是引擎加上人性。想想年轻的詹姆斯·瓦特（James Watt）对茶壶盖子的兴趣！顺便说一句，在法国，同样的故事讲的是帕平（Papin）；但对我们其他人来说，到底是谁第一个带着智慧注视茶壶的盖子并不那么重要——关键在于有人注视了，并且看到了它某些潜在的可能性。只是那些比较直接的可能性——我们可以想当然地认为，在他没有预见到的可能性中，最重要的恰恰被遗漏了。工业体系——把人们聚集到一起，让他们去喂养机器、也被机器喂养——机械运输的使用带来的世界缩小。那个——缩小——当我们第一次看到它来临时，我们以为它意味着民族的联合和远方之手的相握——却忘了它也意味着远方之喉的割断。……然而我们本该想到，我们所有人都是潜在的斗士——而已知的唯一防止打架的方法，就是把斗士们隔开！这些奇怪的、简单的事实，我们都知道——却又视而不见……人们聚到一起，总是意味着利益的冲突……于是新的仇恨。必然的新的仇恨。"
 
-西奥多引述道："'所有人天然互相仇恨。'……你相信这个？"
+他突然意识到马卡姆正在说话——断断续续的，一边从烟斗里吸着烟。“……机械也是一样——不是引擎本身的问题，而是引擎加上人性。想想年轻的詹姆斯·瓦特（James Watt）对茶壶盖子的兴趣！顺便说一句，在法国，同样的故事讲的是帕平（Papin）；但对我们其他人来说，到底是谁第一个带着智慧注视茶壶的盖子并不那么重要——关键在于有人注视了，并且看到了它某些潜在的可能性。只是那些比较直接的可能性——我们可以想当然地认为，在他没有预见到的可能性中，最重要的恰恰被遗漏了。工业体系——把人们聚集到一起，让他们去喂养机器、也被机器喂养——机械运输的使用带来的世界缩小。那个——缩小——当我们第一次看到它来临时，我们以为它意味着民族的联合和远方之手的相握——却忘了它也意味着远方之喉的割断。……然而我们本该想到，我们所有人都是潜在的斗士——而已知的唯一防止打架的方法，就是把斗士们隔开！这些奇怪的、简单的事实，我们都知道——却又视而不见……人们聚到一起，总是意味着利益的冲突……于是新的仇恨。必然的新的仇恨。”
 
-"对个体，不——但对所有群体，信。集体生活有任何一种形式能够对其同类——对另一个群体——怀有爱意吗？有任何教会会为了另一个教会的利益而退让吗？……你和我，作为人与人之间，是文明的；但作为一个整体，我们是一种生活的一部分，其唯一的标准和动机是自利，自身的利益……道德上的兽性生活。如果你理解了这个，你就理解了今晚。……它向我们索取牺牲，自己却从不付出。……我们大众就到了这一步。"
+西奥多引述道：“‘所有人天然互相仇恨。’……你相信这个？”
 
-半掩的窗外传来等待钟声的人群的嗡嗡低语。……西奥多不安地动了动，感觉到无数张面孔虽看不见却在转向时钟——而透过那嗡嗡声，他意识到了自己腕表那急促而微弱的跳动。……他犹豫着要不要看它——当他掏出表说出"还有五分钟"时，自己的声音在他耳中听来颇为陌生。
+“对个体，不——但对所有群体，信。集体生活有任何一种形式能够对其同类——对另一个群体——怀有爱意吗？有任何教会会为了另一个教会的利益而退让吗？……你和我，作为人与人之间，是文明的；但作为一个整体，我们是一种生活的一部分，其唯一的标准和动机是自利，自身的利益……道德上的兽性生活。如果你理解了这个，你就理解了今晚。……它向我们索取牺牲，自己却从不付出。……我们大众就到了这一步。”
 
-"五分钟，"马卡姆说。……他突然笑起来，把酒瓶推过桌子。"你知道我们现在在哪里吗——你和我，我们所有人？在世纪的巅峰之上。它们把我们一路推了上来，现在我们到了——在顶上！再过五分钟——三百个小秒——我们将听到巅峰翻卷过去的声音。……来，喝一杯！"
+半掩的窗外传来等待钟声的人群的嗡嗡低语。……西奥多不安地动了动，感觉到无数张面孔虽看不见却在转向时钟——而透过那嗡嗡声，他意识到了自己腕表那急促而微弱的跳动。……他犹豫着要不要看它——当他掏出表说出“还有五分钟”时，自己的声音在他耳中听来颇为陌生。
 
-他猛然打住，竖起一根手指。"你的表慢了！"
+“五分钟，”马卡姆说。……他突然笑起来，把酒瓶推过桌子。“你知道我们现在在哪里吗——你和我，我们所有人？在世纪的巅峰之上。它们把我们一路推了上来，现在我们到了——在顶上！再过五分钟——三百个小秒——我们将听到巅峰翻卷过去的声音。……来，喝一杯！”
+
+他猛然打住，竖起一根手指。“你的表慢了！”
 
 人群的嗡嗡低语已经停止，一片无声的寂静中传来威斯敏斯特钟楼的祈祷钟声。
 
@@ -764,7 +785,7 @@ There was no other sound for the twelve booming strokes of the hour: it was only
 
 十二下洪亮的报时声中再无其他声响：直到最后一下余音颤动着归于寂静，万千人群才爆发出震撼的雷鸣般的欢呼。
 
-"结束了！"马卡姆说。"听到了吗，那崩塌之声？……好吧，敬世纪们一杯——不管怎么说，它们已尽其所能了！"
+“结束了！”马卡姆说。“听到了吗，那崩塌之声？……好吧，敬世纪们一杯——不管怎么说，它们已尽其所能了！”
 
 ## V / 第五章
 
@@ -774,11 +795,10 @@ The war-footing arrangements of the Distribution Office included a system of foo
 He made the journey to York with a carriageful of friendly and talkative folk who, in normal days, would have been strangers to him and to each other; as it was, they exchanged newspapers and optimistic views and grew suddenly near to each other in their common interest and resentment.… That was what war meant in those first stirring days—friendliness, good comradeship, the desire to give and serve, the thrill of unwonted excitement.… Looking back from after years it seemed to him that mankind, in those days, was finer and more gracious than he had ever known it—than he would ever know it again.
 
 ===Chinese===
-配给局（Distribution Office）的战时安排包括一套需要地方监督的粮食管制体系；各地的省级中心由此应运而生，而战争宣布后的第二天早晨，西奥多·萨维奇（Theodore Savage）仅得到一个多小时的通知，便被派往其中一处——约克。他打电话给菲莉达（Phillida），两人在国王十字车站匆匆见了一面，在站台上度过了仓促的十分钟；她仍然热情高涨，激动得浑身是劲，满心想着要行动——盼着开始接受医院工作的培训——已经得到了一个机会——等写信时会把一切都告诉他。她的兴奋冲淡了离别的苦涩——或许，在她那份给予和服务的渴望中，她甚至为被要求做出离别的牺牲而感到骄傲。……他最后看到的，是她微笑的脸庞和欢快的小手一挥。
+
+配给局的战时安排包括一套需要地方监督的粮食管制体系；各地的省级中心由此应运而生，而战争宣布后的第二天早晨，西奥多·萨维奇仅得到一个多小时的通知，便被派往其中一处——约克。他打电话给菲莉达，两人在国王十字车站匆匆见了一面，在站台上度过了仓促的十分钟；她仍然热情高涨，激动得浑身是劲，满心想着要行动——盼着开始接受医院工作的培训——已经得到了一个机会——等写信时会把一切都告诉他。她的兴奋冲淡了离别的苦涩——或许，在她那份给予和服务的渴望中，她甚至为被要求做出离别的牺牲而感到骄傲。……他最后看到的，是她微笑的脸庞和欢快的小手一挥。
 
 他搭乘一节车厢前往约克，同车满是友善健谈的人们，在和平日子里，这些人彼此之间以及与他之间都不过是陌路；但此刻，他们交换着报纸和乐观的看法，因共同的关注和不满而忽然变得亲近起来。……那便是战争在最初那些激荡日子里的意义——友善、良好的同志情谊、给予和服务的渴望，以及那份前所未有的兴奋带来的悸动。……多年之后回首往事，他觉得那个时代的人类比他所曾认识的——也比他此后将要认识的——任何时期都更加高贵而温雅。
-
----
 
 ===Original===
 The first excitement over, he lived somewhat tediously at York between his office and dingily respectable lodgings; discovering very swiftly that, so far as he, Theodore Savage, was concerned, a state of hostilities meant the reverse of alarums and excursions. For him it was the strictest of official routine and the multiplication of formalities. His hours of liberty were fewer than in London, his duties more tiresome, his chief less easy to get on with; there was frequent overtime, and leave—which meant Phillida—was not even a distant possibility. For all his honest desire of service he was soon frankly bored by his work; its atmosphere of minute regularity and insistent detail was out of keeping with the tremor and uncertainty of war, and there was something aesthetically wrong about a fussy process of docketing and checking while nations were at death grips and the fate of a world in the balance.… His one personal satisfaction was the town, York itself—the walls, the Bars, and above all the Minster; he lodged near the Minster, could see it from his window, and its enduring dignity was a daily relief alike from the feverish perusal of war news, his landlady's colour-scheme and taste in furniture and the fidgety trifling of the office.
@@ -788,13 +808,12 @@ In the evening he read many newspapers and wrote long letters to Phillida; who a
 There were few casualties in the beginning because curiously little happened; Western Europe was removed from the actual storm-centre, and in England, after the first few days of alarmist rumours concerning invasion by air and sea, the war, for a time, settled down into a certain amount of precautionary rationing and a daily excitement in newspaper form—so much so that the timorous well-to-do, who had retired from London on the outbreak of hostilities, trickled back in increasing numbers. Hostilities, in the beginning, were local and comparatively ineffective; one of the results of the limitation of troops and armaments enforced by the constitution of the League was to give to the opening moves of the contest a character unprepared and amateurish. The aim, on either side, was to obtain time for effective preparation, to organize forces and resources; to train fighters and mobilize chemists, to convert factories, manufacture explosive and gas, and institute a system of cooperation between the strategy of far-flung allies. Hence, in the beginning, the conflict was partial and, as regards its strategy, hesitating; there were spasms of bloody incident which were deadly enough in themselves, but neither side cared to engage itself seriously before it had attained its full strength.… First blood was shed in a fashion that was frankly medieval; the heady little democracy whose failure to establish a claim in the Court of Arbitration had been the immediate cause of the conflict, flung itself with all its half-civilized resources upon its neighbour and enemy, the victorious party to the suit. Between the two little communities was a treasured feud which had burst out periodically in defiance of courts and councils; and, control once removed, the border tribesmen gathered for the fray with all the enthusiasm of their rude forefathers, and raided each other's territory in bands armed with knives and revolvers. Their doings made spirited reading in the press in the early days of the war—before the generality of newspaper readers had even begun to realize that battles were no longer won by the shock of troops and that the root-principle of modern warfare was the use of the enemy civilian population as an auxiliary destructive force.
 
 ===Chinese===
+
 最初的兴奋劲过去之后，他在约克过着颇为乏味的日子，日复一日往返于办公室和那间灰暗而体面的住处之间；他很快就发现，就他西奥多·萨维奇本人而言，战时状态恰恰意味着警报与征战的反面。对他来说，这意味着最严格的公务例行公事和没完没了的繁文缛节。他自由支配的时间比在伦敦时更少，差事更烦人，上司也更难相处；加班是家常便饭，而休假——意味着去见菲莉达——连一点影子都看不到。尽管他怀着真诚的服务热忱，但很快就对自己的工作感到腻烦了；那种一丝不苟的刻板和繁琐入微的细节，与战争带来的颤栗与不确定格格不入，在举国生死搏斗、世界命运悬而未决之时，那种喋喋不休的登记和核查程序在审美上就令人难以忍受。……他唯一的个人慰藉便是约克城本身——城墙、城门，尤其是大教堂（Minster）；他就住在大教堂附近，从窗口便能望见它，它那永恒的庄严日日为他纾解了阅读战争新闻时的焦躁、房东太太的配色方案和家具品味，以及办公室里那些令人坐立不安的琐碎小事。
 
-到了晚上，他便大量阅读报纸，给菲莉达写长长的信；从信中他得知，她也发现战争可能相当枯燥。"我们还没有病人，"她在后来的一封信中潦草地写道，"不过，我当然正在学习各种以后会有用的东西。包扎和铺床——然后还要听讲座。等待和互相包扎练习确实有点无聊——但自然我很庆幸伤亡人数还不够多。到目前为止，正规医院收治了所有伤员——像我们这样的'临时医院'连排都排不上。……消息真的很棒，不是吗？"
+到了晚上，他便大量阅读报纸，给菲莉达写长长的信；从信中他得知，她也发现战争可能相当枯燥。“我们还没有病人，”她在后来的一封信中潦草地写道，“不过，我当然正在学习各种以后会有用的东西。包扎和铺床——然后还要听讲座。等待和互相包扎练习确实有点无聊——但自然我很庆幸伤亡人数还不够多。到目前为止，正规医院收治了所有伤员——像我们这样的‘临时医院’连排都排不上。……消息真的很棒，不是吗？”
 
-起初伤亡甚少，因为奇怪的是几乎什么也没有发生；西欧远离真正的风暴中心，而在英格兰，最初关于空中和海上入侵的恐慌性传言过后，战争一度安定下来，变成了一定程度的预防性配给和报纸上的每日新闻刺激——以至于那些在敌对行动爆发时从伦敦撤走的胆小富人们，又开始悄悄地以越来越多的数量回流。最初的军事行动是局部的，且相对无效；联盟（the League）宪法对兵力和军备的限制所带来的后果之一，便是使这场竞赛的开局行动带有一种未加准备且业余的特征。双方的首要目标都是争取时间来完成有效的备战，组织力量和资源；训练战士、动员化学家、改造工厂、制造炸药和毒气，并在远距离盟友的战略之间建立起合作体系。因此，冲突一开始是局部性的，在战略上也是犹疑的；虽然偶有血腥事件的爆发，其本身足以致命，但双方都不愿在实力尚未臻于完整之前认真投入。……第一滴血是以一种坦率的中世纪方式流淌的；那个热血沸腾的小民主国家，因其未能在仲裁法院（Court of Arbitration）确立索赔权而成为冲突的直接导火索，倾其半开化的全部资源扑向邻国——那场诉讼的胜方。两个小社群之间积存着一段珍视的宿怨，曾不顾法庭与议会的裁决定期爆发；一旦控制解除，边境部族便以他们粗犷祖先的全部热情聚集起来，手持刀枪和左轮手枪结队突袭对方的领土。他们的行径在战争初期的报纸上成了生动的读物——在大多数读者甚至还没开始意识到战斗不再靠部队冲锋取胜，而现代战争的根本原则乃是将敌方平民人口用作辅助性破坏力量之前。
-
----
+起初伤亡甚少，因为奇怪的是几乎什么也没有发生；西欧远离真正的风暴中心，而在英格兰，最初关于空中和海上入侵的恐慌性传言过后，战争一度安定下来，变成了一定程度的预防性配给和报纸上的每日新闻刺激——以至于那些在敌对行动爆发时从伦敦撤走的胆小富人们，又开始悄悄地以越来越多的数量回流。最初的军事行动是局部的，且相对无效；联盟宪法对兵力和军备的限制所带来的后果之一，便是使这场竞赛的开局行动带有一种未加准备且业余的特征。双方的首要目标都是争取时间来完成有效的备战，组织力量和资源；训练战士、动员化学家、改造工厂、制造炸药和毒气，并在远距离盟友的战略之间建立起合作体系。因此，冲突一开始是局部性的，在战略上也是犹疑的；虽然偶有血腥事件的爆发，其本身足以致命，但双方都不愿在实力尚未臻于完整之前认真投入。……第一滴血是以一种坦率的中世纪方式流淌的；那个热血沸腾的小民主国家，因其未能在仲裁法院确立索赔权而成为冲突的直接导火索，倾其半开化的全部资源扑向邻国——那场诉讼的胜方。两个小社群之间积存着一段珍视的宿怨，曾不顾法庭与议会的裁决定期爆发；一旦控制解除，边境部族便以他们粗犷祖先的全部热情聚集起来，手持刀枪和左轮手枪结队突袭对方的领土。他们的行径在战争初期的报纸上成了生动的读物——在大多数读者甚至还没开始意识到战斗不再靠部队冲锋取胜，而现代战争的根本原则乃是将敌方平民人口用作辅助性破坏力量之前。
 
 ===Original===
 Certain states and races grasped the principle sooner than others, being marked out for early enlightenment by the accident of geographical position. In those not immediately affected, such as Britain, censorship on either side ruled out, as impossible for publication, the extent of the damage inflicted on allies, and the fact that it was not only in enemy countries that large masses of population, hunted out of cities by chemical warfare and the terror from above, had become nomadic and predatory. That, as the struggle grew fiercer, became, inevitably, the declared aim of the strategist; the exhaustion of the enemy by burdening him with a starving and nomadic population. War, once a matter of armies in the field, had resolved itself into an open and thoroughgoing effort to ruin enemy industry by setting his people on the run; to destroy enemy agriculture not only by incendiary devices—the so-called poison-fire—but by the secondary and even more potent agency of starving millions driven out to forage as they could.… The process, in the stilted phrase of the communiqué, was described as "displacement of population"; and displacement of population, not victory in the field, became the real military objective.
@@ -804,13 +823,12 @@ To the soldier, at least, it was evident very early in the struggle that the per
 There were reasons, political and military, why the average British civilian, during the opening phases of the struggle, knew little of warfare beyond certain food restrictions, the news vouchsafed in the communiqués and the regulation comments thereon; the enemy forces which might have brought home to him the meaning of the term "displacement" were occupied at first with other and nearer antagonists. Hence continental Europe—and not Europe alone—was spotted with ulcers of spreading devastation before displacement was practised in England. There had been stirrings of uneasiness from time to time—of uneasiness and almost of wonder that the weapon she was using with deadly effect had not been turned against herself; but at the actual moment of invasion there was something like public confidence in a speedy end to the struggle—and the principal public grievance was the shortage and high price of groceries.
 
 ===Chinese===
-某些国家和种族比其他国家更早领悟了这一原则，由于地理位置的偶然因素而率先受到启迪。在那些未直接受到波及的国家，如英国，双方的审查制度排除了一切可能发表的内容——盟友所遭受的损害程度，以及不仅在敌国、而且在各地都有大量人口被化学战争和来自空中的恐怖逐出城市、沦为流浪掠夺群体的事实。随着战事愈演愈烈，这不可避免地成为战略家公开宣称的目标：通过让敌方背负饥饿流浪人口的负担来消耗敌人。战争，曾经不过是战场上的军事较量，已演变为一种公开而彻底的努力——通过让敌方人民四处逃亡来摧毁其工业；不仅通过纵火装置——即所谓的"毒火"——来摧毁敌方农业，而且通过一种次级但更为强大的力量：数百万饥饿民众被驱赶出去自谋生路。……这个过程，用公报中那种刻板的措辞来说，被称为"人口转移"（displacement of population）；而人口转移，而非战场上的胜利，成了真正的军事目标。
 
-至少对军人而言，在战争初期就很清楚，科学摧毁手段的完善必然导致与工业战争相关联的间接战略体系；人口转移不过是罢工者通过让非战斗社区挨饿来攻击政府这一方法的自然延伸。科学士兵的目标，如同昔日士兵一样，是切断敌人的交通线，拦截和阻碍其补给；而实现这一目标最显而易见的途径，便是无情地打乱敌方工业中心的秩序，放出一群饥饿的工业人口去践踏和吞噬他的庄稼。双方的制造区都因变得无法居住而无法开工；从一个又一个拥挤的中心涌出成群的肮脏而惊恐的人，在逃亡中吞噬着沿途的乡村。寻找食物，寻找避难所，朝这边或那边奔逃；被头顶的恐怖追逐，或者想象自己被追逐；分散开来，竭力彼此分离，让自己变小、变得隐没不见。……随着空中舰队日益壮大、战术日臻完善——随着一个又一个工业中心倒下并消亡——瓦解的过程迅疾无比。战争最初那种试探性和犹疑的开局，已被一场席卷一切的毁灭狂潮所取代；而政治家们因自己人民的骤然崩塌——骤然跌入原始状态——而陷入绝望，只能寄望于在敌方一侧实施更迅速的"转移"来求得拯救。
+某些国家和种族比其他国家更早领悟了这一原则，由于地理位置的偶然因素而率先受到启迪。在那些未直接受到波及的国家，如英国，双方的审查制度排除了一切可能发表的内容——盟友所遭受的损害程度，以及不仅在敌国、而且在各地都有大量人口被化学战争和来自空中的恐怖逐出城市、沦为流浪掠夺群体的事实。随着战事愈演愈烈，这不可避免地成为战略家公开宣称的目标：通过让敌方背负饥饿流浪人口的负担来消耗敌人。战争，曾经不过是战场上的军事较量，已演变为一种公开而彻底的努力——通过让敌方人民四处逃亡来摧毁其工业；不仅通过纵火装置——即所谓的“毒火”——来摧毁敌方农业，而且通过一种次级但更为强大的力量：数百万饥饿民众被驱赶出去自谋生路。……这个过程，用公报中那种刻板的措辞来说，被称为“人口转移”（displacement of population）；而人口转移，而非战场上的胜利，成了真正的军事目标。
 
-出于政治和军事上的原因，普通英国平民在战争初期对战事所知甚少，仅限于某些食品配给限制、公报中发布的消息以及那些循规蹈矩的评论；那些本可能让他们切身体会"转移"一词含义的敌军，最初忙于对付其他更近的对手。因此，欧洲大陆——不仅仅是欧洲——在"转移"尚未在英国实施之前，便已遍布蔓延的毁灭疮痍。不时有过不安的骚动——不安，甚至近乎疑惑：那件正在产生致命效果的武器为何没有反过来对付自己；但在入侵的实际时刻，人们几乎相信战争会迅速结束——而公众最主要的不满，不过是杂货的短缺和高昂的价格。
+至少对军人而言，在战争初期就很清楚，科学摧毁手段的完善必然导致与工业战争相关联的间接战略体系；人口转移不过是罢工者通过让非战斗社区挨饿来攻击政府这一方法的自然延伸。科学士兵的目标，如同昔日士兵一样，是切断敌人的交通线，拦截和阻碍其补给；而实现这一目标最显而易见的途径，便是无情地打乱敌方工业中心的秩序，放出一群饥饿的工业人口去践踏和吞噬他的庄稼。双方的制造区都因变得无法居住而无法开工；从一个又一个拥挤的中心涌出成群的肮脏而惊恐的人，在逃亡中吞噬着沿途的乡村。寻找食物，寻找避难所，朝这边或那边奔逃；被头顶的恐怖追逐，或者想象自己被追逐；分散开来，竭力彼此分离，让自己变小、变得隐没不见。……随着空中舰队日益壮大、战术日臻完善——随着一个又一个工业中心倒下并消亡——瓦解的过程迅疾无比。战争最初那种试探性和犹疑的开局，已被一场席卷一切的毁灭狂潮所取代；而政治家们因自己人民的骤然崩塌——骤然跌入原始状态——而陷入绝望，只能寄望于在敌方一侧实施更迅速的“转移”来求得拯救。
 
----
+出于政治和军事上的原因，普通英国平民在战争初期对战事所知甚少，仅限于某些食品配给限制、公报中发布的消息以及那些循规蹈矩的评论；那些本可能让他们切身体会“转移”一词含义的敌军，最初忙于对付其他更近的对手。因此，欧洲大陆——不仅仅是欧洲——在“转移”尚未在英国实施之前，便已遍布蔓延的毁灭疮痍。不时有过不安的骚动——不安，甚至近乎疑惑：那件正在产生致命效果的武器为何没有反过来对付自己；但在入侵的实际时刻，人们几乎相信战争会迅速结束——而公众最主要的不满，不过是杂货的短缺和高昂的价格。
 
 ===Original===
 Whatever he forgot and confused in after days—and there were stretches of time that remained with him only as a blur—Theodore remembered very clearly every detail and event of the night when disaster began. Young Hewlett's voice as he announced disaster—and what he, Theodore, was doing when the boy rapped on the window. Not only what happened, but his mood when the interruption came and the causes of it; he had suffered an irritating day at the office, crossed swords with a self-important chief and been openly snubbed for his pains. As a result, his landlady's evening grumble on the difficulties of wartime housekeeping seemed longer and less bearable than usual, and he was still out of tune with the world in general when he sat down to write to Phillida. He remembered phrases of the letter—never posted—wherein he worked off his irritation. "I got into trouble today through thinking of you when I was supposed to be occupied with indents. You are responsible, Blessed Girl, for several most horrible muckers, affecting the service of the country.… Your empty hospital don't want you and my empty-headed boss don't want me—oh, lady mine, if I could only make him happy by sacking myself and catching the next train to London!"… And so on and so on.…
@@ -820,13 +838,12 @@ It was late, nearing midnight, when he finished his letter and, for want of othe
 "Who's that?" he asked, pushing up the window. It was Hewlett, one of his juniors at the office, out of breath with running and excitement.
 
 ===Chinese===
-无论他在日后的岁月中忘记或混淆了什么——有些时段只留下一团模糊的记忆——西奥多却异常清晰地记得灾难降临那一夜的每一个细节和事件。年轻的休利特（Hewlett）宣告灾难降临时的声音——以及当那男孩敲响窗玻璃时他自己正在做什么。不仅是发生了什么，还有被打断时他的心境以及造成这种心境的原因；他在办公室度过了烦人的一天，与一个自以为是的上司发生了冲突，结果当众被羞辱了一番。结果，房东太太关于战时持家之难的晚间唠叨显得比平时更冗长、更难以忍受，而当他坐下来给菲莉达写信时，他仍然与整个世界格格不入。他记得那封——从未寄出的——信中的几句话，他在信中发泄着自己的怨气。"我今天因为想你而惹了麻烦，本该忙着填写申请单的。福星姑娘，你该为好几桩糟糕透顶的失误负责，都影响到国家的公务了。……你那空荡荡的医院不需要你，我那榆木脑袋的老板也不需要我——哦，我的女士，要是我能通过炒了自己的鱿鱼、搭下班火车去伦敦来让他高兴就好了！"……诸如此类，不一而足。……
+
+无论他在日后的岁月中忘记或混淆了什么——有些时段只留下一团模糊的记忆——西奥多却异常清晰地记得灾难降临那一夜的每一个细节和事件。年轻的休利特（Hewlett）宣告灾难降临时的声音——以及当那男孩敲响窗玻璃时他自己正在做什么。不仅是发生了什么，还有被打断时他的心境以及造成这种心境的原因；他在办公室度过了烦人的一天，与一个自以为是的上司发生了冲突，结果当众被羞辱了一番。结果，房东太太关于战时持家之难的晚间唠叨显得比平时更冗长、更难以忍受，而当他坐下来给菲莉达写信时，他仍然与整个世界格格不入。他记得那封——从未寄出的——信中的几句话，他在信中发泄着自己的怨气。“我今天因为想你而惹了麻烦，本该忙着填写申请单的。福星姑娘，你该为好几桩糟糕透顶的失误负责，都影响到国家的公务了。……你那空荡荡的医院不需要你，我那榆木脑袋的老板也不需要我——哦，我的女士，要是我能通过炒了自己的鱿鱼、搭下班火车去伦敦来让他高兴就好了！”……诸如此类，不一而足。……
 
 他写完信时已是深夜，临近午夜，由于无事可做，便回头翻起一份读了一半的晚报；公报内容寥寥，但有一篇社论指出人口转移对敌方资源和士气的必然影响，他耐着性子读完了那令人宽慰的乐观论调。放下报纸时，他才意识到自己有多困，打着哈欠站起身来；他正走向门口准备就寝，这时窗户上的敲击声让他停下了脚步。他拉开百叶窗，看到一张紧贴在玻璃上的脸——鼻子压得扁平，惨白一片。
 
-"谁啊？"他一边问一边推起窗户。是休利特，他办公室里的一个下属，跑得上气不接下气，满是兴奋。
-
----
+“谁啊？”他一边问一边推起窗户。是休利特，他办公室里的一个下属，跑得上气不接下气，满是兴奋。
 
 ===Original===
 "I say, Savage, come along out. There's no end going on—fires, the whole sky's red. They've come over at last and no mistake. Crashaw and I have been watching 'em and I thought you'd like to have a look. It's worth seeing—we're just along there, on the wall. Hurry up!"
@@ -840,17 +857,16 @@ As the minutes drew out the news spread through the town and the watchers on the
 Of his own sensations while he watched from the wall Theodore remembered little save the bodily sensation of chill; he saw himself standing with his back to the wind, his shoulders hunched and the collar of his coat turned up. The murmur of hushed voices remained with him and odd snatches of fragmentary talk; there was the woman who persisted uneasily, "But you can't 'ear 'em coming with these 'ere silent engines—why, they might be right over us naow!" And the man who answered her gruffly with "You'd jolly well know if they were!"… And perpetual conjecture as to distance and direction of the glow; disputes between those who asserted that over there was Leeds, and those who scoffed contemptuously at the idea—arguing that, if Leeds were the centre of disturbance, the guns would have sounded much nearer.… Petty talk, he remembered, and plainly enough—but not how much he feared or foresaw. He must have been anxious, uneasy, or he would not have stood for long hours in the chill of the wind; but his definite impressions were only of scattered, for the most part uneducated, talk, of silhouetted figures that shifted and grouped, of turning his eyes from the lurid skyline to the shadowy rock that in daylight was the mass of the cathedral.… In the end sheer craving for warmth drove him in; leaving Hewlett and Crashaw deaf to his reminder that the office expected them at nine.
 
 ===Chinese===
-"我说，萨维奇，快出来看看。外面热闹着呢——到处是火光，整个天空都是红的。他们终于来了，千真万确。克拉肖（Crashaw）和我一直看着，我想你会想来瞧瞧。值得一看——我们就在那边城墙上。快点！"
 
-那男孩急切地蹦跳着想赶回去，西奥多不得不跑着才能跟上他。休利特气喘吁吁地解释说，他和克拉肖整个晚上都在台球室消磨时光；回住处的路上，他们注意到天空中突然出现了光——像是闪光——于是登上城墙去看个究竟。……不，那不只是探照灯——那些闪光你也看得见——突然的闪光，整片天空都是红的。火灾——在南方。这是真的，毫无疑问——唯一令人惊异的是他们为什么没有早点来。……城墙台阶顶上站着三四个人影，脑袋全都转向一个方向；休利特最先登上台阶，喊道"还在继续吗？"，另一个声音应道"可不是！"
+“我说，萨维奇，快出来看看。外面热闹着呢——到处是火光，整个天空都是红的。他们终于来了，千真万确。克拉肖（Crashaw）和我一直看着，我想你会想来瞧瞧。值得一看——我们就在那边城墙上。快点！”
+
+那男孩急切地蹦跳着想赶回去，西奥多不得不跑着才能跟上他。休利特气喘吁吁地解释说，他和克拉肖整个晚上都在台球室消磨时光；回住处的路上，他们注意到天空中突然出现了光——像是闪光——于是登上城墙去看个究竟。……不，那不只是探照灯——那些闪光你也看得见——突然的闪光，整片天空都是红的。火灾——在南方。这是真的，毫无疑问——唯一令人惊异的是他们为什么没有早点来。……城墙台阶顶上站着三四个人影，脑袋全都转向一个方向；休利特最先登上台阶，喊道“还在继续吗？”，另一个声音应道“可不是！”
 
 他们站在宽阔平坦的城墙上，在一阵寒风中观望着。南方和西南方的天际线被一种明灭不定的红光染得通红，正如休利特所说，还有闪光——是爆炸弹或照明弹的绽裂。有时那发红的天际线会在某些地方突然搏动，变得金光灿灿，喷射出长长的火焰飘带。……他们猜测着方向，揣度距离有多远；风从北方锐利地吹来，朝着红光的方向；因此风把声音从他们身边带走，偶尔传来的不过是低沉的隆隆声。
 
-随着时间推移，消息在城中传开，城墙上的观望者越来越多；不仅有男人，还有被惊醒的女人，她们对着照明弹发出尖锐而兴奋的"哦"声，并不停地向身边男人追问。年轻的休利特就在西奥多肘边，毫不掩饰地沉浸在第一次目睹战争的兴奋之中；他不时地解释说他猜咱们的人正在给他们好看，到这会儿他们肯定后悔来了——以此为自己的热情做辩护。……一个披着披肩的女人尖刻地质问他们怎么还不停下来，是不是看够了？休利特想不出回答，便假装没听见走开了。
+随着时间推移，消息在城中传开，城墙上的观望者越来越多；不仅有男人，还有被惊醒的女人，她们对着照明弹发出尖锐而兴奋的“哦”声，并不停地向身边男人追问。年轻的休利特就在西奥多肘边，毫不掩饰地沉浸在第一次目睹战争的兴奋之中；他不时地解释说他猜咱们的人正在给他们好看，到这会儿他们肯定后悔来了——以此为自己的热情做辩护。……一个披着披肩的女人尖刻地质问，要是他们吃够苦头了，怎么还不罢手？休利特想不出回答，便假装没听见走开了。
 
-关于自己在城墙上观看时的感受，西奥多除了身体上的寒意之外几乎什么也不记得；他只记得自己背风而立，耸着肩膀，外套衣领竖起。那些压低了嗓门的窃窃私语留在他记忆中，还有些断断续续的零碎话语；有个女人不安地坚持说，"可你听不见它们来呀，那些无声引擎——天哪，它们说不定就在咱们头顶上！"一个男人粗声粗气地回答说，"真要在头顶上，你准知道！"……还有对红光方向和距离的无休猜测；一些人坚称那边是利兹（Leeds），另一些人嗤之以鼻——争辩说如果利兹是动乱中心，炮声应该听起来近得多。……琐碎的闲谈，他记得，清清楚楚——但他不记得自己有多恐惧或预见了什么。他一定曾焦虑不安，否则不会在寒风中站上那么久；但他明确的印象只是些零散的、多半未受过教育的谈话，是一些移动和聚拢的黑色剪影，是从可怕的天际线将目光转向那团在白昼里便是大教堂主体的暗影岩石。……最终，对温暖的纯粹渴望驱使他回了屋；留下休利特和克拉肖对他的提醒——九点钟办公室还等着他们——充耳不闻。
-
----
+关于自己在城墙上观看时的感受，西奥多除了身体上的寒意之外几乎什么也不记得；他只记得自己背风而立，耸着肩膀，外套衣领竖起。那些压低了嗓门的窃窃私语留在他记忆中，还有些断断续续的零碎话语；有个女人不安地坚持说，“可你听不见它们来呀，那些无声引擎——天哪，它们说不定就在咱们头顶上！”一个男人粗声粗气地回答说，“真要在头顶上，你准知道！”……还有对红光方向和距离的无休猜测；一些人坚称那边是利兹（Leeds），另一些人嗤之以鼻——争辩说如果利兹是动乱中心，炮声应该听起来近得多。……琐碎的闲谈，他记得，清清楚楚——但他不记得自己有多恐惧或预见了什么。他一定曾焦虑不安，否则不会在寒风中站上那么久；但他明确的印象只是些零散的、多半未受过教育的谈话，是一些移动和聚拢的黑色剪影，是从可怕的天际线将目光转向那团在白昼里便是大教堂主体的暗影岩石。……最终，对温暖的纯粹渴望驱使他回了屋；留下休利特和克拉肖对他的提醒——九点钟办公室还等着他们——充耳不闻。
 
 ===Original===
 With the morning came news and—more plentifully—rumour; also, the wind having dropped, a persistent thunder from the south. Industrial Yorkshire, it was clear, was being subjected to that process of human displacement which, so far, it had looked on as an item in the daily communiqué; the attack, moreover, was an attack in force, since the invaders did not find it needful to desist with the passing of darkness. Rumour, in the absence of official intelligence, invented an enveloping air-fleet which should cut them off from their base; and meanwhile the thunder continued.…
@@ -860,13 +876,12 @@ This much, at least, was shortly official and certain: nearly all rail, road and
 It was after the second red night that the refugees appeared in their thousands—a horde of human rats driven out of their holes by terror, by fire and by gas. Whatever their status and possessions in the life of peace, they came with few exceptions on foot; as roads, like railways, were a target for the airman, the highway was avoided for the bypath or the open field, and the flight from every panic-stricken centre could be traced by long wastes of trampled crops. There were those who, terrified beyond bearing by the crash of masonry and long trembling underground, saw safety only in the roofless open, refused to enter houses and persisted in huddling in fields—unafraid, as yet, of the so-called poison-fire which had licked up the crops in Holderness and the corn-growing district round Pontefract.… Leeds, for a day or two, was hardly touched; but with the outpouring of fugitives from Dewsbury, Wakefield, Halifax and Bradford, Leeds also began to vomit her terrified multitudes. A wave of vagrant destitution rushed suddenly and blindly northward—anywhere away from the ruin of explosive, the flames and death by suffocation; while authority strove vainly to control and direction the torrent of overpowering misery.
 
 ===Chinese===
-早晨带来了消息，还有——更多的是——谣言；此外，风停了，南方传来持续不断的隆隆雷鸣。工业化的约克郡（Yorkshire）显然正在遭受人口转移的过程——到目前为止，它还只当作每日公报上的一个条目来看待；而且，这次攻击是倾全力的进攻，因为入侵者并不认为有必要随着黑夜的降临而停手。在缺乏官方情报的情况下，谣言编造出了一支包抄的空中舰队，将切断他们与后方基地的联系；与此同时，雷鸣声持续不断。……
 
-至少，以下情况很快成为官方的定论：几乎所有向南的铁路、公路和邮政通讯都被切断了——开往伦敦方向的火车已经停运，公路上的普通车辆在路障处被拦截并折返。只有军用车辆使用道路——它们驶回来，将报告与空中侦察员带回的情报汇总；但通常这些信息仅供官方掌握，直到难民大批涌来时，普通人才真正明白了"转移"的全部含义。
+早晨带来了消息，还有——更多的是——谣言；此外，风停了，南方传来持续不断的隆隆雷鸣。工业化的约克郡（Yorkshire）显然正在遭受人口转移的过程——到目前为止，它还只当作每日公报上的一个条目来看待；而且，这次攻击是倾全力的进攻，因为入侵者并不认为有必要随着黑夜的消逝而停手。在缺乏官方情报的情况下，谣言编造出了一支包抄的空中舰队，将切断他们与后方基地的联系；与此同时，雷鸣声持续不断。……
 
-第二个红色夜晚过后，难民成千上万地出现了一群被恐惧、火焰和毒气从藏身之处驱赶出来的人鼠。无论他们在和平生活中拥有何种地位和财产，他们几乎无一例外都是步行而来；由于道路如同铁路一样是飞行员的目标，公路被避开，人们选择小径或开阔的田野，而从每一个惊恐中心逃出的行踪，都可以从被践踏的长长废墟般的庄稼中追溯出来。有些人被石墙崩塌的巨响和长时间的地面颤抖吓得魂飞魄散，只觉得无顶的开阔地才安全，拒绝进入房屋，坚持蜷缩在田野里——此时他们还不怕那所谓的"毒火"，那毒火已经舔尽了霍尔德内斯（Holderness）和庞蒂弗拉克特（Pontefract）周围产粮区的庄稼。……利兹（Leeds）在头一两天里几乎没有受到波及；但随着来自迪斯伯里（Dewsbury）、韦克菲尔德（Wakefield）、哈利法克斯（Halifax）和布拉德福德（Bradford）的逃亡者大量涌入，利兹也开始呕出她惊恐万状的群众。一波流浪的赤贫人群突然而盲目地向北涌去——逃往任何远离爆破废墟、火焰和窒息死亡的地方；而当局则徒劳地试图控制和引导这股势不可挡的苦难洪流。
+至少，以下情况很快成为官方的定论：几乎所有向南的铁路、公路和邮政通讯都被切断了——开往伦敦方向的火车已经停运，公路上的普通车辆在路障处被拦截并折返。只有军用车辆使用道路——它们驶回来，将报告与空中侦察员带回的情报汇总；但通常这些信息仅供官方掌握，直到难民大批涌来时，普通人才真正明白了“转移”的全部含义。
 
----
+第二个红色夜晚过后，难民成千上万地出现了——一群被恐惧、火焰和毒气从藏身之处驱赶出来的人鼠。无论他们在和平生活中拥有何种地位和财产，他们几乎无一例外都是步行而来；由于道路如同铁路一样是飞行员的目标，公路被避开，人们选择小径或开阔的田野，而从每一个惊恐中心逃出的行踪，都可以从被践踏的长长废墟般的庄稼中追溯出来。有些人被石墙崩塌的巨响和长时间的地面颤抖吓得魂飞魄散，只觉得无顶的开阔地才安全，拒绝进入房屋，坚持蜷缩在田野里——此时他们还不怕那所谓的“毒火”，那毒火已经舔尽了霍尔德内斯（Holderness）和庞蒂弗拉克特（Pontefract）周围产粮区的庄稼。……利兹（Leeds）在头一两天里几乎没有受到波及；但随着来自迪斯伯里（Dewsbury）、韦克菲尔德（Wakefield）、哈利法克斯（Halifax）和布拉德福德（Bradford）的逃亡者大量涌入，利兹也开始呕出她惊恐万状的群众。一波流浪的赤贫人群突然而盲目地向北涌去——逃往任何远离爆破废墟、火焰和窒息死亡的地方；而当局则徒劳地试图控制和引导这股势不可挡的苦难洪流。
 
 ===Original===
 It was in the early morning that the torrent reached York and rolled through it; overwhelming the charity, private and public, that at first made efforts to cope with the rush of misery. Theodore's room for a time was given up to a man with bandaged eyes and puffed face whom his wife had led blindfold from Castleford. The man himself sat dumb and suffering, breathing heavily through blistered lips; the woman raged vulgarly against the Government which had neglected to supply them with gas-masks, to have the place properly defended, to warn people! "The bloody fools ought to have known what was coming and if her man was blinded for the rest of his life it was all the fault of this 'ere Government that never troubled its blasted 'ead as long as it drew its money."… That was in the beginning, before the flood of misery had swollen so high that even the kindliest shrank from its squalid menace; and Theodore, because it was the first he heard, remembered her story when he had forgotten others more piteous.
@@ -878,15 +893,14 @@ All day, all night, displaced humanity came stumbling in panic from the south an
 All day the approaches to the station were besieged by those who hoped for a train; and, on the second night of the invasion, Theodore, sent by his chief with a message to the military transport officer, fought his way through a solid crowd on the platform—a crowd excluded from a train that was packed and struggling with humanity. A crowd that was squalid, unreasoning and blindly selfish; intent only on flight and safety—and some of it brutally intent. There were scuffles with porters and soldiers who refused to open locked doors, angry hootings and wild swayings backward and forward as the train moved out of the station; Theodore's efforts to make his way to the stationmaster's office were held to be indicative of a desire to travel by the next train and he was buffeted aside without mercy. There was something in the brute mass of terror that sickened him—a suggestion already of the bestial, the instinctive, the unhuman.
 
 ===Chinese===
-清晨时分，那股洪流便到达了约克，滚滚穿城而过；起初，私人和公共的慈善机构还试图应对这苦难洪流的冲击，但很快便被淹没了。西奥多的房间一度让给了一个眼睛包着绷带、脸面肿胀的男人——他的妻子从卡斯尔福德（Castleford）一路蒙着他的眼睛带他来的。那个男人自己默默坐着，痛苦不堪，水泡破裂的嘴唇间沉重地喘息着；妻子则粗俗地怒骂政府，说政府没有给他们配发防毒面具，没有好好保卫这个地方，没有提前警告人们！"那些该死的蠢货早该知道要出什么事，要是她男人一辈子瞎了眼，那全是这该死政府的错，只要它领着钱就从不费心去操它那该死的脑袋。"……那是在最初的时候，在苦难的洪水还没有涨得那么高、以至于连最善良的人也从它那肮脏的威胁前退缩之前；而西奥多因为那是他听到的第一桩，所以记住了她的故事，尽管他已忘记了其他更悲惨的。
+
+清晨时分，那股洪流便到达了约克，滚滚穿城而过；起初，私人和公共的慈善机构还试图应对这苦难洪流的冲击，但很快便被淹没了。西奥多的房间一度让给了一个眼睛包着绷带、脸面肿胀的男人——他的妻子从卡斯尔福德（Castleford）一路蒙着他的眼睛带他来的。那个男人自己默默坐着，痛苦不堪，水泡破裂的嘴唇间沉重地喘息着；妻子则粗俗地怒骂政府，说政府没有给他们配发防毒面具，没有好好保卫这个地方，没有提前警告人们！“那些该死的蠢货早该知道要出什么事，要是她男人一辈子瞎了眼，那全是这该死政府的错，只要它领着钱就从不费心去操它那该死的脑袋。”……那是在最初的时候，在苦难的洪水还没有涨得那么高、以至于连最善良的人也从它那肮脏的威胁前退缩之前；而西奥多因为那是他听到的第一桩，所以记住了她的故事，尽管他已忘记了其他更悲惨的。
 
 正午之前，地方当局——文职和军事——只剩下一个问题：安置被转移的人口；也就是说，收容那些无法全部庇护、无法全部喂饱的流浪者，他们弄脏了田野，堵塞了街道，不停地向前赶路，又因精疲力竭而倒下。通往北方的铁路仍然畅通，遵照伦敦的无线电指令，满载难民的火车被发往北方，以期减轻当地资源的压力。交通的混乱加剧了粮食供应的困难，即使在恐慌和迁移的第一天，农业社区就发出了警报的呼声。盲目的恐怖与饥饿共同造成了破坏；田野被践踏，逃亡者已经在掠夺——明天会更加肆无忌惮。
 
 日日夜夜，被转移的人群从南方和西南方惊恐地蹒跚而来；传播着他们所逃离的折磨、留下的死者，以及那些仍蜷缩在地狱中无法鼓起勇气逃亡的、比死还不如的人的消息。铁路无法承载要求被送到北方安全地带的人数的十分之一；到第一个晚上，城镇几乎被吃空了，房主们对苦难铁了心，把自己反锁在里面，唯恐苦难演变为绝望。而在乡间，农民们把牲畜关进棚圈，日夜不停地守望着防备饥饿的人群。
 
-整天，车站入口处被那些盼着搭火车的人群围得水泄不通；在入侵的第二个夜晚，西奥多被上司派去给军事运输官送信，在站台上穿过密不透风的人群——一列挤满人、在人性的挣扎中艰难启动的火车将这些人拒之门外。一群肮脏、失去理性、盲目自私的人；只想着逃命和安全——其中一些人还带着残忍的用心。有与搬运工和拒绝打开锁着的门的士兵的推搡争斗，有愤怒的嘘声和火车驶出车站时人群疯狂的前后摇晃；西奥多试图挤到站长办公室去的努力被当作是想搭下一班火车，他被毫不留情地推到一边。那恐怖的野蛮群体中有某种东西让他感到恶心——一种已经暗示着兽性、本能和非人性的东西。
-
----
+整天，车站入口处被那些盼着搭火车的人群围得水泄不通；在入侵的第二个夜晚，西奥多被上司派去给军事运输官送信，在站台上穿过密不透风的人群——一群被一列挤满了人、人堆里一片挣扎的火车拒之门外的人群。一群肮脏、失去理性、盲目自私的人；只想着逃命和安全——其中一些人还带着残忍的用心。有与搬运工和拒绝打开锁着的门的士兵的推搡争斗，有愤怒的嘘声和火车驶出车站时人群疯狂的前后摇晃；西奥多试图挤到站长办公室去的努力被当作是想搭下一班火车，他被毫不留情地推到一边。那恐怖的野蛮群体中有某种东西让他感到恶心——一种已经暗示着兽性、本能和非人性的东西。
 
 ===Original===
 The transport officer looked up at him with tired, angry eyes and demanded what the hell he wanted?… Whereat Theodore handed him a typewritten note from a punctilious chief and explained that they had tried to get through on the telephone, either to him or the stationmaster, but—
@@ -918,35 +932,34 @@ He straightened himself suddenly and grabbed at the papers on his table.
 "Now, you've got what the damn fool sent you for—and I'm trying to make out my report."
 
 ===Chinese===
+
 运输官抬起疲倦而愤怒的眼睛看着他，问他他妈的到底想干什么？……于是西奥多递上一份一丝不苟的上司写就的打印便条，解释说他们曾试图通过电话联系他或者站长，但——
 
-"我倒不这么想，"运输官粗鲁地说。"我们俩都有更重要的事要操心，犯不着管你们这些小小的配给局的人。电话接线员倒是给我捎了个什么蠢消息来，可我告诉他我不想听。"
+“我倒不这么想，”运输官粗鲁地说。“我们俩都有更重要的事要操心，犯不着管你们这些小小的配给局的人。电话接线员倒是给我捎了个什么蠢消息来，可我告诉他我不想听。”
 
 他瞥了一眼打印便条——然后瞪着它——接着爆发出一阵咯咯的笑声；最后笑声变成了亵渎之词夹杂着下流的辱骂。
 
-"看到这个了吗？"他骂够了之后问道。"好吧，至少你知道是怎么回事。那个————已经派人来索要明天难民列车服务的详情——想知道开往纽卡斯尔泰恩（Newcastle-on-Tyne）的列车数量和运力。我想他还要一式两份填表——然后做很多很多很多复写本。老天爷啊！"——他又一次喷出了亵渎之词。……"好吧，我就不费心写答案了；就算你没比他多长脑子，你也能记住。两个问题的答案都是零；零列火车到纽卡斯尔，零运力。就这样！……而且——要是让你那该死的傻瓜老板知道了能让他好受点的话——我们整天都没有往纽卡斯尔发过任何火车。"
+“看到这个了吗？”他骂够了之后问道。“好吧，至少你知道是怎么回事。那个————已经派人来索要明天难民列车服务的详情——想知道开往纽卡斯尔泰恩（Newcastle-on-Tyne）的列车数量和运力。我想他还要一式两份填表——然后做很多很多很多复写本。老天爷啊！”——他又一次喷出了亵渎之词。……“好吧，我就不费心写答案了；就算你没比他多长脑子，你也能记住。两个问题的答案都是零；零列火车到纽卡斯尔，零运力。就这样！……而且——要是让你那该死的傻瓜老板知道了能让他好受点的话——我们整天都没有往纽卡斯尔发过任何火车。”
 
-"可是我以为——"西奥多开口说——心里嘀咕这人是不是喝醉了？他确实醉得不轻——跟惊恐的魔鬼搏斗了两天，靠大量威士忌撑过来的；但无论醉与否，他对自己掌握的情况确信无疑，便带着权威的口吻一口气说了出来。
+“可是我以为——”西奥多开口说——心里嘀咕这人是不是喝醉了？他确实醉得不轻——跟惊恐的魔鬼搏斗了两天，靠大量威士忌撑过来的；但无论醉与否，他对自己掌握的情况确信无疑，便带着权威的口吻一口气说了出来。
 
-"不是去纽卡斯尔。头两三趟到了达林顿（Darlington）——今天早上。在那儿被截住了。然后是诺萨勒顿（Northallerton）——现在我们把他们送到瑟斯克（Thirsk），让那边的人去对付。我敢打赌他们只要能行就会把人送得更远——你总不会以为他们也想被吃空吧，跟我们一样。不过据我所知，他们正从另一边往里接人。"
+“不是去纽卡斯尔。头两三趟到了达林顿（Darlington）——今天早上。在那儿被截住了。然后是诺萨勒顿（Northallerton）——现在我们把他们送到瑟斯克（Thirsk），让那边的人去对付。我敢打赌他们只要能行就会把人送得更远——你总不会以为他们也想被吃空吧，跟我们一样。不过据我所知，他们正从另一边往里接人。”
 
-"另一边？"西奥多重复道。"什么意思？"运输官忽然变得守口如瓶，靠在椅背上吹起了口哨。
+“另一边？”西奥多重复道。“什么意思？”运输官忽然变得守口如瓶，靠在椅背上吹起了口哨。
 
-"我能告诉你的就这些，"他过了好一会儿才说。"从昨天起，火车就没有开到过达林顿以远。我猜总部知道原因，但他们没告诉我——我只收到了命令。只要我们把车发出去，被截住不关我们的事——我们只管发车，什么也不问。"
+“我能告诉你的就这些，”他过了好一会儿才说。“从昨天起，火车就没有开到过达林顿以远。我猜总部知道原因，但他们没告诉我——我只收到了命令。只要我们把车发出去，被截住不关我们的事——我们只管发车，什么也不问。”
 
-"你的意思是，"西奥多结结巴巴地说，"这种事——也在北边进行？"
+“你的意思是，”西奥多结结巴巴地说，“这种事——也在北边进行？”
 
-"你觉得呢？"运输官说。"老把戏了，不是吗？……两边同时赶——不让他们安顿，来回赶，让他们不停地跑！……我们对他们玩这手够多了——现在算是稍微找补回来一点。……不过，我没有官方消息。你知道的和我一样多。"
+“你觉得呢？”运输官说。“老把戏了，不是吗？……两边同时赶——不让他们安顿，来回赶，让他们不停地跑！……我们对他们玩这手够多了——现在算是稍微找补回来一点。……不过，我没有官方消息。你知道的和我一样多。”
 
-"可是，"西奥多追问，"从北边过来的人呢。他们说什么——他们一定知道的。"
+“可是，”西奥多追问，“从北边过来的人呢。他们说什么——他们一定知道的。”
 
-"没有人从那边过来，"对方冷冷地说。"今天早上起的军事命令——瑟斯克以北没有客运交通。我们自己这边已经够多了，不是吗？……我只说一句——上帝保佑瑟斯克吧，尤其保佑那个站长！"
+“没有人从那边过来，”对方冷冷地说。“今天早上起的军事命令——瑟斯克以北没有客运交通。我们自己这边已经够多了，不是吗？……我只说一句——上帝保佑瑟斯克吧，尤其保佑那个站长！”
 
 他突然直起身子，一把抓起桌上的文件。
 
-"好了，你拿到了那个蠢货派你来要的东西——我还得赶着写报告呢。"
-
----
+“好了，你拿到了那个蠢货派你来要的东西——我还得赶着写报告呢。”
 
 ===Original===
 As Theodore fought his way out of the station and the crowd that seethed round it, he had an intolerable sense of being imprisoned between two fires. If he could see far enough to the north—to Durham and the Tyneside—there would be another hot, throbbing horizon and another stream of human destitution pouring lamentably into the night.… And, between the two fires, the two streams were meeting—turning back upon themselves, intermingling… in blind and agonized obedience to the order to "keep 'em going!"… What happened when a train was halted by signal and the thronged misery inside it learned that here, without forethought or provision made, its flight must come to an end? At Thirsk, Northallerton, by the wayside, anywhere, in darkness?… A thin sweep of rain was driving down the street, and he fancied wretched voices calling through darkness, through rain. Asking what, in God's name, was to become of them and where, in God's name, they were to go?… And the overworked officials who could give no answer, seeking only to be rid of the massed and dreadful helplessness that cumbered the ground on which it trod!… Displacement of population—the daily, stilted phrase—had become to him a raw and livid fact and he stood amazed at the limits of his own imagination. Day after day he had read the phrase, been familiar with it; yet, so far, the horror had been words to him. Now the daily, stilted phrase was translated, comprehensible: "Don't let 'em settle—keep 'em going."
@@ -954,11 +967,12 @@ As Theodore fought his way out of the station and the crowd that seethed round i
 Back at the office, he discovered that his errand to the station had been superfluous; his chief, the man of precedent, order and many carbon copies, was staring, haggard and bewildered, at a typewritten document signed by the military commandant.… And obtaining, incidentally, his first glimpse into a world till now unthinkable—where precedent was not, where reference was useless and order had ceased to exist.
 
 ===Chinese===
-西奥多挤出车站和周围沸腾的人群时，有一种无法忍受的感觉，仿佛被困在两团火之间。假如他能向北望得够远——望到达勒姆（Durham）和泰恩赛德（Tyneside）——那里会有另一片炽热跳动的地平线，另一股人类赤贫的溪流正悲惨地倾泻进黑夜。……而在这两团火之间，两股溪流正在相遇——折返回去，互相掺杂……在盲目而痛苦地服从着"不让他们安顿——让他们不停地跑"的命令。……当一列火车被信号截停，车厢里挤成一团的苦难者得知他们的逃亡必须在此——在毫无预见和准备的情况下——终结时，会发生什么？在瑟斯克，在诺萨勒顿，在路边，在任何地方，在黑暗中？……一阵细雨斜斜地扫过街道，他恍惚听到悲苦的声音穿过黑暗、穿过雨水在呼喊。问着以上帝的名义，他们会变成什么，以上帝的名义，他们该往哪里去？……而那些疲惫不堪的官员们无法给出答案，只求摆脱那些堆积在他们脚下的、可怕的无助！……人口转移——那个日常的、刻板的措辞——对他而言已变成了一个血淋淋的、触目惊心的事实，他惊异于自己想象力的局限。日复一日，他曾读到这个措辞，对它早已熟知；然而此前，那恐怖对他不过是些文字。如今，那日常的、刻板的措辞被翻译了，变得可以理解："不让他们安顿——让他们不停地跑。"
+
+西奥多挤出车站和周围沸腾的人群时，有一种无法忍受的感觉，仿佛被困在两团火之间。假如他能向北望得够远——望到达勒姆（Durham）和泰恩赛德（Tyneside）——那里会有另一片炽热跳动的地平线，另一股人类赤贫的溪流正悲惨地倾泻进黑夜。……而在这两团火之间，两股溪流正在相遇——折返回去，互相掺杂……在盲目而痛苦地服从着“不让他们安顿——让他们不停地跑”的命令。……当一列火车被信号截停，车厢里挤成一团的苦难者得知他们的逃亡必须在此——在毫无预见和准备的情况下——终结时，会发生什么？在瑟斯克，在诺萨勒顿，在路边，在任何地方，在黑暗中？……一阵细雨斜斜地扫过街道，他恍惚听到悲苦的声音穿过黑暗、穿过雨水在呼喊。问着以上帝的名义，他们会变成什么，以上帝的名义，他们该往哪里去？……而那些疲惫不堪的官员们无法给出答案，只求摆脱那些堆积在他们脚下的、可怕的无助！……人口转移——那个日常的、刻板的措辞——对他而言已变成了一个血淋淋的、触目惊心的事实，他惊异于自己想象力的局限。日复一日，他曾读到这个措辞，对它早已熟知；然而此前，那恐怖对他不过是些文字。如今，那日常的、刻板的措辞被翻译了，变得可以理解：“不让他们安顿——让他们不停地跑。”
 
 回到办公室，他发现自己去车站的差事纯属多余；他的上司，那个讲究先例、秩序和大量复写本的人，正茫然、憔悴而困惑地盯着一份由军事指挥官签署的打印文件。……而他在此过程中，初次窥见了一个此前无法想象的世界——在那里，先例不复存在，参考毫无用处，秩序已然消亡。
 
-## VI
+## VI / 第六章
 
 ===Original===
 That night ended Theodore's life as a clerk in the Civil Service. The confusion consequent on the breakdown of transport had left of the Distribution system but a paralysed mockery, a name without functions attached to it; and with morning Theodore and his able-bodied fellows were impressed into a special constabulary, hastily organized as a weapon against vagrancy grown desperate and riotous. They were armleted, put through a hurried course of instruction, furnished with revolvers or rifles and told to shoot plunderers at sight.
@@ -974,19 +988,18 @@ Very steadily the process of displacement continued. On most nights, in one dire
 For the first few days of disaster there was a certain amount of news, or what passed for news, from the outside world; in districts yet untouched and not wholly panic-stricken, local journals struggled out and communiques true or false were published by the military authorities. But with the rapid growth of the life nomadic, the herding and driving to and fro, with the consequent absence of centres for the dissemination of news or information, the outside world withdrew to a distance and veiled itself in silence unbroken. With the disappearance of the newspaper there was left only rumour, and rumour was always current sometimes hopeful, sometimes dreadful, always wild; today, Peace was coming, a treaty all but signed and tomorrow London was in ruins. No one knew for certain what was happening out of eyeshot, or could more than guess how far devastation extended. This alone was a certainty; that in every direction that a man might turn, he met those who were flying from destruction, threatened or actual; and that night after night and day after day, humanity crouched before the science itself had perfected. Sometimes there were visible encounters in the air, contending squadrons that chased, manoeuvred and gave battle; but the invaders, driven off, returned again and the process of displacement continued. And, with every hour of its continuance, the death-roll grew longer, uncounted; and men, who had struggled to retain a hold on their humanity and the life civilized, gave up the struggle, became predatory beasts and fought with each other for the means to keep life in their bodies.
 
 ===Chinese===
-那一夜终结了西奥多·萨维奇（Theodore Savage）作为文职公务员的生活。交通崩溃造成的混乱使得配给局（Distribution Office）沦为一具瘫痪的空壳，一个徒有其名而无实际职能的机构；第二天一早，西奥多和他那些体格健全的同伴们被征召进一支特别警察部队，仓促组建起来作为对抗日益绝望和骚乱的流浪者的武器。他们戴上了臂章，接受了仓促的训练课程，配备了左轮手枪或步枪，并被命令格杀勿论任何抢劫者。
 
-任何临时凑合的配给制度都无法满足成千上万在恐慌或入侵者驱赶下四处奔逃的人们最基本的需求；因此，军事当局出于自保，不得不将矛头对准日益威胁的逃亡者和赤贫人群。只要秩序的表象还在，它就竭力保护和维持战斗部队的补给；这不可避免地意味着让那些饥饿而无用的人、那群吞噬一切的嘴巴自生自灭。交通中断意味着完全依赖本地食物储备；随着库存减少和抢劫加剧，军方接管了所有物资。西奥多在履行新职责的最初几个小时里，帮忙将一家杂货店的全部货物装上一辆武装卡车，并护送它穿过约克（York）的街道。当司机发动引擎时，人群发起了凶猛的冲锋；那些多日未进食的人们，一直带着阴郁的渴望看着店铺里一袋袋、一罐罐的宝藏被搬空；引擎轰鸣时，一个孩子凄厉地哭喊，一个女人尖叫着"别让他们拿走，别让他们拿走！"整群人咆哮着向前涌来。苍白如狼的面孔出现在车厢尾板前，卡车尚未驶离，护卫队就动用了左轮手枪。西奥多，尚未对开枪麻木，抓起最近的投掷物——一罐肉——朝一张脸砸去；当他们驶离时，那群人中有三四个正为罐头里的"宝藏"相互撕扯。
+那一夜终结了西奥多·萨维奇作为文职公务员的生活。交通崩溃造成的混乱使得配给局沦为一具瘫痪的空壳，一个徒有其名而无实际职能的机构；第二天一早，西奥多和他那些体格健全的同伴们被征召进一支特别警察部队，仓促组建起来作为对抗日益绝望和骚乱的流浪者的武器。他们戴上了臂章，接受了仓促的训练课程，配备了左轮手枪或步枪，并被命令格杀勿论任何抢劫者。
+
+任何临时凑合的配给制度都无法满足成千上万在恐慌或入侵者驱赶下四处奔逃的人们最基本的需求；因此，军事当局出于自保，不得不将矛头对准日益威胁的逃亡者和赤贫人群。只要秩序的表象还在，它就竭力保护和维持战斗部队的补给；这不可避免地意味着让那些饥饿而无用的人、那群吞噬一切的嘴巴自生自灭。交通中断意味着完全依赖本地食物储备；随着库存减少和抢劫加剧，军方接管了所有物资。西奥多在履行新职责的最初几个小时里，帮忙将一家杂货店的全部货物装上一辆武装卡车，并护送它穿过约克的街道。当司机发动引擎时，人群发起了凶猛的冲锋；那些多日未进食的人们，一直带着阴郁的渴望看着店铺里一袋袋、一罐罐的宝藏被搬空；引擎轰鸣时，一个孩子凄厉地哭喊，一个女人尖叫着“别让他们拿走，别让他们拿走！”整群人咆哮着向前涌来。苍白如狼的面孔出现在车厢尾板前，卡车尚未驶离，护卫队就动用了左轮手枪。西奥多，尚未对开枪麻木，抓起最近的投掷物——一罐肉——朝一张脸砸去；当他们驶离时，那群人中有三四个正为罐头里的“宝藏”相互撕扯。
 
 日子一天天过去，他注意到自己如何迅速地从文明人的观念和习惯滑向原始乃至动物的习性。这不仅是因为他对每个人都心存疑虑，行动谨慎，时刻警惕并准备暴力；他像动物一样学会了对与己无关的痛苦无动于衷。暴力，只要不直接波及他，不过是远处的噪音——仅此而已；正如他迅速习惯了杀戮，他也变得对悲惨景象麻木不仁。起初，当他吞下口粮时，想到自己填饱肚子而百万人在挨饿，他会感到恶心；后来，作为秩序的执行者，他毫不留情地驱赶着成群的饥民，当他们聚成威胁之势时就驱散，当他们可能给当局制造麻烦时就开枪，并冷漠地看待死亡本身。
 
-回首往事，他惊异于有序社会崩溃的速度之快；法律、制度、身心习惯——它们都消失了，只剩下动物的恐惧和填饱肚子的生存需求。距离那个年轻人休利特（Hewlett）叫他去观看天空中红色闪光和亮光的夜晚，仅仅过了一个多星期，几个世纪以来建立的秩序结构就所剩无几，只剩下一支腹背受敌的军队——既要对抗内部失序，又要抵御外来攻击——挣扎求存。自动地，不可避免地——在饥饿、盲目流浪和恐怖的压力下——那个曾经是一个民族、一个行政整体的存在，正在退回到部落式的分离主义，这是对抗游牧无政府状态的最后一道屏障。随着饥饿的赤贫席卷全国，尚未赤贫的地方试图系统而拼命地将流浪者拒之门外，并用武力保卫他们的残余财产。乡民们击退了吞噬他们物资、践踏他们庄稼的"人祸"；竖起路障禁止陌生人通过，村庄外围经常发生血腥的小规模冲突。随着面包变得更加稀缺和珍贵，对偷窃者的惩罚也愈发野蛮；部落正义——私刑——取代了地方法庭和巡回审判，抢劫者，甚至被怀疑抢劫的人，都被吊上树干，尸体悬荡着以儆效尤。一两天后，毒火可能席卷田野，吞噬那些执行部落正义之人的家园；或者一股过于强大的赤贫之潮将他们驱逐；而他们自己也沦为无家可归者，壮大了抢劫者和流浪者的洪流。人类正以令人困惑的速度，滑落回他历经漫长世代奋斗才摆脱的原始野蛮和与野兽共有的法则。
+回首往事，他惊异于有序社会崩溃的速度之快；法律、制度、身心习惯——它们都消失了，只剩下动物的恐惧和填饱肚子的生存需求。距离那个年轻人休利特叫他去观看天空中红色闪光和亮光的夜晚，仅仅过了一个多星期，几个世纪以来建立的秩序结构就所剩无几，只剩下一支腹背受敌的军队——既要对抗内部失序，又要抵御外来攻击——挣扎求存。自动地，不可避免地——在饥饿、盲目流浪和恐怖的压力下——那个曾经是一个民族、一个行政整体的存在，正在退回到部落式的分离主义，这是对抗游牧无政府状态的最后一道屏障。随着饥饿的赤贫席卷全国，尚未赤贫的地方试图系统而拼命地将流浪者拒之门外，并用武力保卫他们的残余财产。乡民们击退了吞噬他们物资、践踏他们庄稼的“人祸”；竖起路障禁止陌生人通过，村庄外围经常发生血腥的小规模冲突。随着面包变得更加稀缺和珍贵，对偷窃者的惩罚也愈发野蛮；部落正义——私刑——取代了地方法庭和巡回审判，抢劫者，甚至被怀疑抢劫的人，都被吊上树干，尸体悬荡着以儆效尤。一两天后，毒火可能席卷田野，吞噬那些执行部落正义之人的家园；或者一股过于强大的赤贫之潮将他们驱逐；而他们自己也沦为无家可归者，壮大了抢劫者和流浪者的洪流。人类正以令人困惑的速度，滑落回他历经漫长世代奋斗才摆脱的原始野蛮和与野兽共有的法则。
 
-这一替代过程持续稳定地进行着。大多数夜晚，在某个方向或另一个方向，会突然爆发出光芒——爆炸的强光、燃烧建筑的火光，或毒火的青蓝色反光。寂静的引擎不发出任何预警，危险的第一个信号是毒气弹和高爆弹的爆炸，或是毒火随风蔓延时掠过干燥田野和树篱时突然显现的惨白。它所过之处，不仅留下大片烧焦的作物和黑黢黢的枯树骨架，还常常留下那些被它追赶并吞噬的无家可归者的焦尸。突然而无理性的恐慌频繁发生——因想象的威胁而疯狂逃窜——许多城镇轮到自己时，只剩下空壳和空荡荡的建筑；死寂的城镇，居民早已全体逃离。约克已沉默了数日，直到敌人俯冲下来将其摧毁，而西奥多在里彭路（Ripon road）营地看守军需物资，最后望了一眼在火海映衬下巍峨的大教堂尖顶。人类的死亡已不再让他动容；但他为高度人类成就的陨落转过了头。
+这一人口转移过程持续稳定地进行着。大多数夜晚，在某个方向或另一个方向，会突然爆发出光芒——爆炸的强光、燃烧建筑的火光，或毒火的青蓝色反光。寂静的引擎不发出任何预警，危险的第一个信号是毒气弹和高爆弹的爆炸，或是毒火随风蔓延时掠过干燥田野和树篱时突然显现的惨白。它所过之处，不仅留下大片烧焦的作物和黑黢黢的枯树骨架，还常常留下那些被它追赶并吞噬的无家可归者的焦尸。突然而无理性的恐慌频繁发生——因想象的威胁而疯狂逃窜——许多城镇轮到自己时，只剩下空壳和空荡荡的建筑；死寂的城镇，居民早已全体逃离。约克已沉默了数日，直到敌人俯冲下来将其摧毁，而西奥多在里彭路（Ripon road）营地看守军需物资，最后望了一眼在火海映衬下巍峨的大教堂尖顶。人类的死亡已不再让他动容；但他为高度人类成就的陨落转过了头。
 
-灾难最初几天，还有些来自外界的消息，或者说类似消息的东西；在尚未完全被恐慌笼罩的地区，地方报纸挣扎着出版，军方发布了或真或假的公报。但随着游牧生活的迅速蔓延、人群被驱赶和四处流离，新闻或信息的传播中心随之消失，外界退到远处，笼罩在不被打破的寂静中。随着报纸的消失，只剩下谣言，而谣言总是流传——有时充满希望，有时骇人听闻，总是荒诞不经；今天，和平即将到来，条约几乎签署——明天伦敦已成废墟。没有人确切知道视野之外发生了什么，也无法猜测破坏蔓延了多远。只有一点是肯定的：无论转向何方，他遇到的都是逃离破坏（无论是已发生还是迫在眉睫的破坏）的人；日复一夜，日复一日，人类在它自身完善的科学面前瑟缩。有时空中可见交战——追逐、机动、战斗的飞行中队；但被击退的入侵者还会返回，替代过程仍在继续。随着每一小时的持续，死亡名单越来越长，无法计数；那些曾努力坚守人性与文明生活的人，放弃了挣扎，变成了掠夺性的野兽，为维系生命的手段而相互争斗。
-
----
+灾难最初几天，还有些来自外界的消息，或者说类似消息的东西；在尚未完全被恐慌笼罩的地区，地方报纸挣扎着出版，军方发布了或真或假的公报。但随着游牧生活的迅速蔓延、人群被驱赶和四处流离，新闻或信息的传播中心随之消失，外界退到远处，笼罩在不被打破的寂静中。随着报纸的消失，只剩下谣言，而谣言总是流传——有时充满希望，有时骇人听闻，总是荒诞不经；今天，和平即将到来，条约几乎签署——明天伦敦已成废墟。没有人确切知道视野之外发生了什么，也无法猜测破坏蔓延了多远。只有一点是肯定的：无论转向何方，他遇到的都是逃离破坏（无论是已发生还是迫在眉睫的破坏）的人；日复一夜，日复一日，人类在它自身完善的科学面前瑟缩。有时空中可见交战——追逐、机动、战斗的飞行中队；但被击退的入侵者还会返回，人口转移仍在继续。随着每一小时的持续，死亡名单越来越长，无法计数；那些曾努力坚守人性与文明生活的人，放弃了挣扎，变成了掠夺性的野兽，为维系生命的手段而相互争斗。
 
 ===Original===
 In after years Theodore tried vainly to remember how long he was quartered in the camp on the Ripon road whether it was weeks or a matter of days only. Then or later he lost all sense of time, retaining only a memory of happenings, of events that followed each other and connecting them roughly with the seasons frosty mornings, wet and wind or summer heat. There were the nights when York flamed and the days when thick smoke hung over it; and the morning when aeroplanes fought overhead and two crashed within a mile of the camp. There was the night of pitched battle with a rabble of the starving, grown desperate, which rushed the guard suddenly out of the darkness and beat and hacked at the doors of the sheds which contained the hoarded treasure of food. Theodore, with every other man in the camp, was turned out hastily to do battle with the horde of invaders to shoot into the mass of them and drive them back to their starvation. In the end the rush was stemmed and the camp cleared of the mob; but there was a hideous five minutes of shots and knife-thrusts and hand-to-hand struggling before the final stampede. Even after the stampede the menace was not at an end; when the sun rose it showed to the watchers in the camp a sullen rabble that lingered not a field's breadth distant a couple of hundred wolfish men and women who could not tear themselves away from the neighbourhood of food, who glared covetously and took hopeless counsel together till the order to charge them was given and they broke and fled, spitting back hatred.
@@ -1000,6 +1013,7 @@ Once a score or so of women, with a tall, frantic girl as their leader, stood fo
 More dreadful even than the women who dragged with them children they could not feed, were those who sought to bribe the possessors of food with the remnant of their feminine attractions; who eyed themselves anxiously in streams, pulled their sodden clothes into a semblance of jauntiness and made piteous attempts at flirtation. Money being worthless, since it could buy neither safety nor food, the price for those who traded their bodies was paid in a hunk of bread or meat. Those women suffered most who had no man of their own to forage and fend for them, and were no longer young enough for other men to look on with pleasure. They as humanity fell to sheer wolfishness and the right of the strongest were beaten back and thrust aside when it came to the sharing-out of spoil.
 
 ===Chinese===
+
 多年后，西奥多徒劳地试图回忆自己在里彭路营地驻扎了多久——是几周还是仅仅几天。那时或后来，他完全失去了时间感，只保留了事件发生的记忆，那些相继发生的事件，并粗略地与季节联系起来——霜冻的早晨、风雨交加的日子或夏日的炎热。有那些约克燃烧的夜晚和浓烟笼罩的白昼；还有那个早晨，飞机在头顶交战，两架在距离营地一英里内坠毁。那是一个与绝望的饥饿暴民激战的夜晚，他们突然从黑暗中冲向警卫，敲打、砍劈存放着囤积食物宝藏的棚屋门。西奥多和营地里的其他人被匆忙叫醒，与这群入侵者作战——朝他们的人群开枪，将他们赶回饥饿中。最终，冲锋被遏制，暴民被清除出营地；但在最后的溃逃之前，有可怕的五分钟，枪声、刺刀捅刺和肉搏混战。甚至溃逃之后，威胁并未结束；太阳升起时，营地守望者看到一群阴沉的暴民滞留在离营地不到一箭之遥的地方——几百个狼一般的男男女女，无法从食物附近离开，他们贪婪地对视，绝望地商议，直到冲锋令下，他们才溃散逃离，唾骂着仇恨。
 
 此后，夜间警卫加倍，指挥官紧急请求增援；营地周围拉起了带刺铁丝网，命令驱散任何聚集并在附近逗留的人群。在铁丝网和哨兵线后，这支小驻军如同生活在无政府与毁灭洪流中的孤岛——秩序的残余，自卫以对抗混乱。尽管他们以严明的纪律面对无政府、以无情的手段击退混乱，他们心里清楚（只要他们敢于去想）那个时刻可能临近——必须临近，如果救援不来——那时他们每一个人都将被扫出他们的孤岛，遭遇共同的命运，变成那些向他们爬来乞食却被拒绝的、几乎非人的生物。当夜幕降临，地平线映出红色火焰时，他们会想轮到自己还有多久——并庆幸东方的微明；当每支卡车队驶来，从他们迅速减少的储备中运走物资时，他们会审视那些和他们一样无知无助的人的面孔，想看看他们是否带来了好消息。而消息总是他们自己消息的重复；关于毁灭与燃烧，关于饥荒与饥民的威胁。没有来自那个他们唯一能指望获得拯救的外部世界的信息——除了千篇一律的军事命令。
@@ -1009,8 +1023,6 @@ More dreadful even than the women who dragged with them children they could not 
 有一次，大约二十来个女人，由一个高个子疯女孩领头，在铁丝网边站了数小时，要求士兵开枪——如果他们不给食物，就开枪。然后，只得到沉默的回答，那高个子女孩喊道，上帝作证，士兵们会被迫开枪！她带领同伴们——有些还带着孩子——撕扯并扑过那片扭曲的带刺铁丝网。当她们翻越时，流着血，哭喊着，衣服褴褛，她们被抓住手腕，推搡到营地门口——有些软弱无力，另一些则踢打着扭动着想挣脱。当大门在她们身后关上闩好，她们拍打大门——然后凄惨地躺倒在地……最后凄惨地蹒跚离开。
 
 比那些拖着无法喂养的孩子的女人更可怕的，是那些试图用残余的女性魅力换取食物的人；她们在溪流边焦虑地打量自己，把湿透的衣服拉扯出几分神气的样子，并可怜巴巴地尝试调情。金钱已毫无价值，因为它既买不到安全也买不到食物，那些出卖身体的女人得到的报酬不过是一块面包或肉。那些没有自己的男人为她们觅食和提供保护、且不再年轻到能让其他男人愉快地注视的女人，受苦最深。她们——随着人类沦为纯粹的狼性和强者权利——在分配战利品时被击退和推开。
-
----
 
 ===Original===
 He remembered very clearly a day when news that was authentic reached them from the outside world; an aeroplane came down with engine-trouble in a field on the edge of the camp, and the haggard-faced pilot, beset with breathless questions, laughed roughly when they asked him of London how lately he had been there, what was happening? "Oh yes, I was over it a day or two ago. You're no worse off than they are down south London's been on the run for days." He turned back to his engine and whistled tunelessly through the silence that had fallen on his hearers. Theodore said it over slowly to himself, "London's been on the run for days." If so if so then what, in God's name, of Phillida?
@@ -1056,49 +1068,48 @@ Theodore heard himself asking, "If there isn't any government what is there?"
 "What's left of the army," said the other, "that's all that hangs together. Bits of it, here and there getting smaller, losing touch with the other bits; hanging on to its rations what's left of 'em. And we hold together just as long as we can fight back the rabble; not an hour, not a minute longer! When we've gnawed our way through the last of our rations what then? You may do what you like, but I'm keeping a shot for myself. Whether we're through with it or whether we're not. Just stopping fighting won't clear up this mess. And I'll die what I am. Not rabble!"
 
 ===Chinese===
-他清楚地记得有一天，外界传来了真实的消息；一架飞机因引擎故障降落在营地边缘的一块地里，面容憔悴的飞行员被追问得喘不过气，当他们问他伦敦的情况——他最近何时去过那里，发生了什么？他粗鲁地笑了。"哦，是的，一两天前我飞过它上空。你们不比南边的人更糟——伦敦已经逃亡好几天了。"他转身回到引擎旁，吹起了不成调的口哨，听者陷入了沉默。西奥多慢慢地对自己重复着："伦敦已经逃亡好几天了。"如果是这样——如果是这样——那么，天哪，菲莉达（Phillida）怎么样了？
+
+他清楚地记得有一天，外界传来了真实的消息；一架飞机因引擎故障降落在营地边缘的一块地里，面容憔悴的飞行员被追问得喘不过气，当他们问他伦敦的情况——他最近何时去过那里，发生了什么？他粗鲁地笑了。“哦，是的，一两天前我飞过它上空。你们不比南边的人更糟——伦敦已经逃亡好几天了。”他转身回到引擎旁，吹起了不成调的口哨，听者陷入了沉默。西奥多慢慢地对自己重复着：“伦敦已经逃亡好几天了。”如果是这样——如果是这样——那么，天哪，菲莉达怎么样了？
 
 至今他都在压制着对菲莉达的恐惧，否认自己（就像他向别人否认的那样）灾难广泛而普遍的传言，坚持认为她至少是安全的。如果说有一件事无法忍受，那就是菲莉达流浪，菲莉达挨饿——他那精致的淑女衣衫褴褛、乞讨面包……就像那些用双手拍打大门的憔悴女人。
 
-"必须停止，"他突然哽咽道，"必须停止——这样下去不行！"
+“必须停止，”他突然哽咽道，“必须停止——这样下去不行！”
 
 飞行员停止了吹口哨，盯着他扭曲的脸。
 
-"不，"他冷冷地说，"这样下去不行。更重要的是，它正在停止，逐渐地——自行停止；你们可能还没注意到，但我们注意到了。总的来说，它们正在离开，不像以前那么多了。而且"——他的嘴讽刺地扭曲着——"我们也正在离开，出于同样的原因。"
+“不，”他冷冷地说，“这样下去不行。更重要的是，它正在停止，逐渐地——自行停止；你们可能还没注意到，但我们注意到了。总的来说，他们正在罢手，不像以前来得那么密了。而且”——他的嘴讽刺地扭曲着——“我们也在罢手，出于同样的原因。”
 
-"同样的原因？"有人重复道。
+“同样的原因？”有人重复道。
 
-"因为我们撑不下去了。你们不指望我们能长久坚持下去，对吧？"他耸耸肩，朝西方地平线上的一团烟云甩了甩头。"那就是曾经运转我们的东西——化作了烟。食物、工厂、运输，天知道还有什么。那些曾运转我们、让我们维持下去的东西……我们现在靠自己的脂肪过活——就那点脂肪——另一边的人也一样。我们只能在脂肪耗尽前维持；但现在它快耗尽了，当我们用完它——当没有脂肪剩下时！"他令人不快地笑了，盯着翻滚的烟云。
+“因为我们撑不下去了。你们不指望我们能长久坚持下去，对吧？”他耸耸肩，朝西方地平线上的一团烟云甩了甩头。“那就是曾经运转我们的东西——化作了烟。食物、工厂、运输，天知道还有什么。那些曾运转我们、让我们维持下去的东西……我们现在靠自己的脂肪过活——就那点脂肪——另一边的人也一样。我们只能在脂肪耗尽前维持；但现在它快耗尽了，当我们用完它——当没有脂肪剩下时！”他令人不快地笑了，盯着翻滚的烟云。
 
 另一个人问他关于那个一直流传的谈判传言——是否有真实成分，他是否听到了什么？
 
-"和你们听到的大同小异，"他说，耸耸肩。"有传言——总是有——很多；但我想我知道的不比你们多。理所当然，总有人试图结束它——但谁在试图和谁修补？还有什么可修补的？天知道！他们说真正的麻烦是当政府消失后，就没有人可谈判了。没有负责任的当局——有时根本没有当局。无处着手。你无法与暴民达成协议；你甚至无法弄清它想要什么——而它现在到处都是暴民。当一无所有时，你如何掌控它、与它打交道？谁来谈判，谁签字，谁下令？同时，我们继续下去，直到被命令停止——我们这些剩下的人。我想他们也差不多——继续下去是因为不知道如何停止。"
+“和你们听到的大同小异，”他说，耸耸肩。“有传言——总是有——很多；但我想我知道的不比你们多。理所当然，总有人试图结束它——但谁在试图和谁修补？还有什么可修补的？天知道！他们说真正的麻烦是当政府消失后，就没有人可谈判了。没有负责任的当局——有时根本没有当局。无处着手。你无法与暴民达成协议；你甚至无法弄清它想要什么——而它现在到处都是暴民。当一无所有时，你如何掌控它、与它打交道？谁来谈判，谁签字，谁下令？同时，我们继续下去，直到被命令停止——我们这些剩下的人。我想他们也差不多——继续下去是因为不知道如何停止。”
 
-西奥多问他所说的"没有政府"是什么意思。"你不是字面意思吧？你不是指……？"
+西奥多问他所说的“没有政府”是什么意思。“你不是字面意思吧？你不是指……？”
 
-"为什么不？"飞行员说。"这里有政府吗？"——他朝道路甩了甩头。道路长长的白色带子上点缀着一群群或单个的流浪者——衣衫褴褛的流浪者——不知爬向何方。
+“为什么不？”飞行员说。“这里有政府吗？”——他朝道路甩了甩头。道路长长的白色带子上点缀着一群群或单个的流浪者——衣衫褴褛的流浪者——不知爬向何方。
 
-"看那儿，"他说，"看那儿——谁在管理它？为它制定规则，保卫它，让它存活？……而且到处都是这样。"
+“看那儿，”他说，“看那儿——谁在管理它？为它制定规则，保卫它，让它存活？……而且到处都是这样。”
 
-有人低声重复"到处都是"；其他人默默地盯着那条点缀着白点的道路带子。
+有人低声重复“到处都是”；其他人默默地盯着那条点缀着白点的道路带子。
 
-"你不是指……？"西奥多又问。
+“你不是指……？”西奥多又问。
 
 飞行员耸耸肩，粗鲁地笑了。
 
-"我相信，"他说，"还有一些可怜的人自称政府，试图成为政府——至少，前几天还有。有时我想知道他们如何尝试，彼此说什么——可怜的家伙！当那些曾是部门负责的人向他们呈上每日报告时，他们会是什么表情？你们能想象他们那愚蠢、可怕的脸吗？即使他们还存在，天哪他们能做什么——除了让我们继续互相残杀，希望转机出现。如果他们下令、签署文件、制定法律，有人听吗，有人理会吗？那对*那*有区别吗？"他又朝道路甩了甩头，语气和手势中充满了厌恶、恐惧和蔑视。"而在其他曾经是文明世界的地方——那种地狱持续更久的地方——你们认为会发生什么？"
+“我相信，”他说，“还有一些可怜的人自称政府，试图成为政府——至少，前几天还有。有时我想知道他们如何尝试，彼此说什么——可怜的家伙！当那些曾是部门负责的人向他们呈上每日报告时，他们会是什么表情？你们能想象他们那愚蠢、可怕的脸吗？即使他们还存在，天哪他们能做什么——除了让我们继续互相残杀，希望转机出现。如果他们下令、签署文件、制定法律，有人听吗，有人理会吗？那对那些人有区别吗？”他又朝道路甩了甩头，语气和手势中充满了厌恶、恐惧和蔑视。“而在其他曾经是文明世界的地方——那种地狱持续更久的地方——你们认为会发生什么？”
 
 没人回答；他又粗鲁地笑了，仿佛对他们的希望不屑一顾，西奥多旁边的一个男人——一个下士——转过身来，脸色苍白，咆哮着。
 
-"该死的！……我有个女孩。……我有个女孩！……"
+“该死的！……我有个女孩。……我有个女孩！……”
 
 他哽咽了，走开，僵硬地站着，盯着道路。
 
-西奥多听到自己问道："如果没有政府——还剩下什么？"
+西奥多听到自己问道：“如果没有政府——还剩下什么？”
 
-"军队的残余，"另一个人说，"那是唯一还凝聚在一起的东西。零散的部队，这里那里——越来越小，与其他部分失去联系；坚守着他们的口粮——剩下的那点。……我们凝聚在一起，只要还能击退暴民；一小时，一分钟也不多！当我们啃完最后一口口粮——那又怎样？……你们想怎样就怎样，但我会为自己留一颗子弹。不管我们是完了还是没完。停止战斗并不能解决这烂摊子。……而我会死——死得其所。不是暴民！"
-
----
+“军队的残余，”另一个人说，“那是唯一还凝聚在一起的东西。零散的部队，这里那里——越来越小，与其他部分失去联系；坚守着他们的口粮——剩下的那点。……我们凝聚在一起，只要还能击退暴民；一小时，一分钟也不多！当我们啃完最后一口口粮——那又怎样？……你们想怎样就怎样，但我会为自己留一颗子弹。不管我们是完了还是没完。停止战斗并不能解决这烂摊子。……而我会死——死得其所。不是暴民！”
 
 ===Original===
 Whether after days or whether after weeks, there came a time when they ceased to have dealings with the world beyond their wire defences; when the store-sheds in the camp were all but emptied of their hoard of foodstuffs and such military authority as might still exist took no further interest in the doings of a useless garrison. Orders and communications, once frequent, grew fewer, and finally, as military authority crumbled, they were left to isolation, to their own defence and devices. Since no man any longer had need of them, they were cut off from intercourse with those other remnants of the life disciplined whence lorries had once arrived in search of rations; separated from such other bands of their fellows as still held together, they were no longer part of an army, were nothing but a band of armed men. Though their own daily rations were cut down to the barest necessities of life, there was little grumbling, since even the dullest knew the reason; as the airman had told them, they were living on their own fat, for so long as their own fat lasted. For all their isolation, their fears and daily perils kept them disciplined; they held together, obeyed orders and kept watch, not because they still felt themselves part of a nation or a military force, but because there remained in their common keeping the means to support bare life. It was not loyalty or patriotism, but the sense of their common danger, their common need of defence against the famished world outside their camp, that kept them comrades, obedient to a measure of discipline, and made them still a community.
@@ -1106,13 +1117,12 @@ Whether after days or whether after weeks, there came a time when they ceased to
 There had been altercation of the fiercest before they were left to themselves when lorries drove up for food which was refused them, on the ground that the camp had not sufficient for its own needs. Disputes at the refusal were furious and violent; men, driven out forcibly, went off shouting threats that they would come back and take what was denied them would bring their machine-guns and take it. Those who yet had the wherewithal to keep life in their bodies knew the necessity that prompted the threat and lived thenceforth in a state of siege against men who had once been their comrades. With the giving out of military supplies and the consequent breaking of the bonds of discipline, bands of soldiers, scouring the countryside, were an added terror to their fellow-vagrants and, so long as their ammunition lasted, fared better than starvation unarmed. If central authority existed it gave no sign; while military force that had once been united an army dissolved into its primitive elements: tribes of armed men, held together by their fear of a common enemy. In the wreck of civilization, of its systems, institutions and polity, there endured longest that form of order which had first evolved from the chaos of barbarism the disciplined strength of the soldier. A people retracing its progress from chaos retraced it step by step.
 
 ===Chinese===
+
 无论过了几天还是几周，他们最终与铁丝网防御之外的世界断绝了往来；营地里的储藏棚几乎搬空了囤积的食物，任何可能还存在的军事当局对这支无用驻军的行动不再感兴趣。曾经频繁的命令和通讯变得稀少，最终，随着军事当局崩溃，他们被隔绝，自卫自谋。既然不再有人需要他们，他们与那些曾乘卡车来寻找口粮的纪律生活残余断绝了联系；与其他仍然凝聚在一起的同袍队伍分离，他们不再是一支军队的一部分，只是一群武装人员。尽管他们自己的每日口粮削减到仅够维持生命的最低限度，却很少有人抱怨，因为连最迟钝的人也知道原因；正如飞行员告诉他们的，他们靠自己的脂肪过活，只要脂肪还在。尽管与世隔绝，他们的恐惧和每日危险维持着他们的纪律；他们凝聚在一起，服从命令，保持警戒，并非因为他们仍觉得自己是一个民族或一支军事力量的一部分，而是因为他们共同守护着维持基本生命的手段。不是忠诚或爱国主义，而是他们共同的危险感、共同需要防御营地外饥饿世界的意识，使他们保持同志关系，服从某种程度的纪律，并使他们仍然是一个群体。
 
 在被遗弃之前，曾发生过最激烈的争吵——当卡车驶来索要食物却被拒绝，理由是营地自己的补给不足。拒绝引发了愤怒而暴力的争论；被强行赶走的人们离开时高喊威胁，说他们会回来拿走被拒绝的东西——会带着他们的机枪来拿。那些还有手段维持生命的人知道这威胁背后的必要性，从此生活在与昔日战友为敌的围困状态中。随着军需物资耗尽、随之而来的纪律纽带断裂，成群的士兵扫荡乡村，成为流浪者同胞的额外恐怖，只要弹药还在，他们就比手无寸铁挨饿的人过得好。如果中央权威存在，它没有迹象；而曾经统一的军事力量——一支军队——分解成了原始元素：武装人员部落，因对共同敌人的恐惧而凝聚。在文明及其制度、机构和政体的废墟中，那种最先从野蛮混乱中进化出的秩序形式——士兵的纪律力量——存续最久。一个从混乱中倒退的民族，正一步步倒退。
 
----
-
-## VII
+## VII / 第七章
 
 ===Original===
 The end of civilization came to Theodore Savage and his fellows as it had come to uncounted thousands.
@@ -1122,7 +1132,8 @@ There had been a still warm day with a haze on it—he judged it early autumn or
 Theodore was asleep when the alarm was given—by a shout at the door of his hut. One of ten or a dozen, aroused like himself, he grabbed at his rifle as he stumbled to his feet; believing in the first hurried moment of waking that he was called to drive back yet another night onslaught of the starving enemy without. He ran out of the hut into a strong, pallid glare that wavered. A stretch of gorse and bramble-patch two hundred yards away was alight, burning lividly, and further off the same bluish flame was running like a wave across a field. Enemy aeroplanes were dropping their firebombs—here and there, flash on flash, of pale, inextinguishable flame.
 
 ===Chinese===
-文明的终结降临到西奥多·萨维奇（Theodore Savage）和他的同伴身上，如同降临到无数人身上一样。
+
+文明的终结降临到西奥多·萨维奇和他的同伴身上，如同降临到无数人身上一样。
 
 那是一个尚有余温、薄雾弥漫的日子——他估计是初秋，或许还是夏末；除此之外，这一天和营地里的任何一天没什么两样——警觉地守望，不停地扫视天空和远方，忍受着流浪饥饿的侵袭，还有那懒洋洋的空气中从倒毙于地、无人掩埋的尸体上飘来的恶臭。夜幕降临前，一阵来自东方的寒风驱散了薄雾；天黑后不久，一轮满月洒下冰冷无情的白光，投下浓黑的阴影。
 
@@ -1136,7 +1147,8 @@ With the crash of the first explosion he cowered instinctively and pressed himse
 As they ran they broke instinctively—avoiding each other, since a group made a mark for a gunner. Theodore, when he dared cower no longer, rushed with a dozen through the gate of the camp but, once outside it, they scattered right and left and there was no one near him when his flight ended with a stumble. He stayed where he had fallen, a good mile from the camp, in the blessed shadow of a hedgerow; he crept close to it and lay in the blackness of the shadow, breathing great sobs and trembling—crouching in dank grass and peering through the leafage at the distant furnace he had fled from. The crackling of machine-guns had ceased, but here and there, for miles around were stretches of flame running rapidly before a dry wind. Half a mile away an orchard was blazing with hayricks; and he drew a long sigh of relief when another flare leaped up—further off. That was miles away, that last one; they were going, thank God they were going! He waited to make sure—half an hour or more—then stumbled back in search of his companions; through fields on to the road that led past what once had been the camp.
 
 ===Chinese===
-从他被惊醒算起，还不到五分钟，营地及其守军作为一个群体便不复存在了，西奥多·萨维奇和他的活下来战友成了流落大地的流浪者。金雀花和荆棘丛位于东边，风正从东方吹来；火焰势不可挡地扑向一丛黑色的冷杉——那些巨大的火炬照亮了四周。天空中那恐怖之物的引导之手已将目标锁定；营地里伪装过的小屋和棚屋，在它看来清晰如同白昼。它的下一颗炸弹在营地中央爆炸，把十几个士兵炸成血肉碎片，点燃了最近的木建筑。趁着大火燃烧，空中的恐怖之物一次又一次俯冲攻击——然后扑向它无助的猎物，用机枪扫射战壕里的人和四处奔逃、寻找黑暗掩护的人。对西奥多·萨维奇来说，那就是文明的终结。
+
+从他被惊醒算起，还不到五分钟，营地及其守军作为一个群体便不复存在了，西奥多·萨维奇和他的活下来的战友成了流落大地的流浪者。金雀花和荆棘丛位于东边，风正从东方吹来；火焰势不可挡地扑向一丛黑色的冷杉——那些巨大的火炬照亮了四周。天空中那恐怖之物的引导之手已将目标锁定；营地里伪装过的小屋和棚屋，在它看来清晰如同白昼。它的下一颗炸弹在营地中央爆炸，把十来个士兵炸成血肉碎片，点燃了最近的木建筑。趁着大火燃烧，空中的恐怖之物一次又一次俯冲攻击——然后扑向它无助的猎物，用机枪扫射战壕里的人和四处奔逃、寻找黑暗掩护的人。对西奥多·萨维奇来说，那就是文明的终结。
 
 第一声爆炸的巨响中，他本能地蜷缩起来，紧贴最近一座棚屋的墙壁；冲天的火光让他看到其他人也像他一样蜷缩着，所有人都在竭力缩小自己、否认自己的人性。即便在极度的肉体恐惧中，他仍感到无情的屈辱；机枪噼啪作响，扫射着那些四散奔逃的渺小生灵——它们曾经是人，如今不过是机械完美的玩物，任其宰割。那机械的完美，人类双手的造物，翱翔在它的创造者头上，朝他们的无助吐唾沫，将他们摧毁；他们蜷缩在角落里，直到被它发现，然后尖叫着逃跑，无力反击那追猎他们的无形野兽。甚至无力投降、臣服于它的仁慈；他们只能无力地憎恨——然后逃跑。
 
@@ -1190,7 +1202,8 @@ With sunrise and awakening came the pangs of sharp hunger, and he dragged himsel
 He lived thenceforth as men have always lived when terror drives them this way and that, and the earth, untended, has ceased to yield her bounties; warring with his fellows and striving to outwit them for the remnant of bounty that was left. He hunted and scraped for his food like a homeless dog; when found, he carried it apart in stealth and bolted it secretly, after the fashion of a dog with his offal. In time all his mental values changed and were distorted: he saw enemies in all men, existed only to exist—that he might fill his stomach—and death affected him only when he feared it for himself. He had grown to be self-centred, confined to his body and its daily wants and that side of his nature which concerned itself with the future and the needs of others was atrophied. He had lost the power of interest in all that was not personal, material and immediate; and, as the uncounted days dragged out into weeks, even the thought of Phillida, once an ever-present agony, ceased to enter much into his daily struggle to survive. He starved and was afraid: that was all. His life was summed up in the two words, starvation and fear.
 
 ===Chinese===
-从那以后，他像所有被恐惧驱赶的人一样生活——当大地无人照料、不再产出她的丰饶时；他与同伴交战，为争夺所剩无几的残羹而竭力智胜他们。他像一条丧家犬一样猎取和搜刮食物；找到后偷偷带走，像狗吃腐肉一样悄悄吞下。渐渐地，他所有的精神价值都改变了、扭曲了：他在所有人身上都看到敌人，只为活着而活着——只为填饱肚子——只有当他为自己恐惧死亡时，死亡才会影响他。他变得自我中心，局限于自己的身体和日常需求，天性中关注未来和他人需求的那一面已经萎缩。他丧失了对一切非个人、非物质、非眼前事物的兴趣；随着数不清的日子拖成数周，甚至对菲莉达（Phillida）的思念——曾经是无时不在的痛苦——也不再大量进入他每日的生存挣扎。他挨饿、恐惧：仅此而已。他的一生可以归结为两个词：饥饿与恐惧。
+
+从那以后，他像所有被恐惧驱赶的人一样生活——当大地无人照料、不再产出她的丰饶时；他与同伴交战，为争夺所剩无几的残羹而竭力智胜他们。他像一条丧家犬一样猎取和搜刮食物；找到后偷偷带走，像狗吃腐肉一样悄悄吞下。渐渐地，他所有的精神价值都改变了、扭曲了：他在所有人身上都看到敌人，只为活着而活着——只为填饱肚子——只有当他为自己恐惧死亡时，死亡才会影响他。他变得自我中心，局限于自己的身体和日常需求，天性中关注未来和他人需求的那一面已经萎缩。他丧失了对一切非个人、非物质、非眼前事物的兴趣；随着数不清的日子拖成数周，甚至对菲莉达的思念——曾经是无时不在的痛苦——也不再大量进入他每日的生存挣扎。他挨饿、恐惧：仅此而已。他的一生可以归结为两个词：饥饿与恐惧。
 
 ===Original===
 At night, as a rule, he sheltered in a house or deserted farm-building that stood free for anyone to enter—sometimes alone, but as often as not in company. Starved rabble, as long as it hunted for food, avoided its rivals in the chase; but when night, perforce, brought cessation of the hunt, the herding instinct reasserted itself and lasted through the hours of darkness. As autumn sharpened, guarded fires were lit in cellars where they could not be seen from above and fed with broken furniture, with fragments of doors and palings; and one by one, human beasts would slink in and huddle down to the warmth—some uncertainly, seeking a new and untried refuge, and others returning to their shelter of the night before. The little gangs who shared fire and roof for the space of a night never ate in each other's company; food was invariably devoured apart, and those who had possessed themselves of more than an immediate supply would hide and even bury it in a secret place before they came in contact with their fellows. Hence no gang, no little herd, was permanent or contained within itself the beginnings of a social system; its members shared nothing but the hours of a night and performed no common social duties. A face became familiar because seen for a night or two in the glow of a common fire; when it vanished none knew—and none troubled to ask—whether a man had died between sunrise and sunset or whether he had drifted further off in his daily search for the means to keep life in his body. When a man died in the night, with others round him, the manner of his ending was known; otherwise he passed out of life without notice from those who yet crawled on the earth. With morning the herd of starvelings that had sheltered together broke up and foraged, each man for himself and his own cravings; rooted in fields and trampled gardens, crouched on riverbanks fishing, laid traps for vermin, ransacked shops and houses where scores had preceded them. And some, it was muttered—as time went on and the need grew yet starker—fed horribly and therefore plentifully.
@@ -1208,13 +1221,14 @@ The sight or suspicion of food and plunder would always draw vagrancy together i
 
 食物和掠夺物的迹象或猜测总能把流浪者聚集成群；一个又一个未遭敌人蹂躏的地区被成群结队的劫掠者扫荡出文明的存在——他们扑向残存的繁荣，将其撕碎；他们洗劫店铺和住所，宰杀羊、马、牛并吞食它们，而且常常在破坏的狂怒和强烈的嫉妒中，放火烧毁房屋和谷仓，唯恐别人过得比自己好。但当畜群和仓库都消失殆尽，当农业和城市工业都不复存在，再也没有什么可吞噬和掠夺时，共同行动的动机便消失了。在同等的悲惨中联合变得不可能，人人与邻人为敌；如果各地形成了由更强壮、更凶残者组成的团伙，为共同行动而联合起来，他们也只能在邻居还有可以抢夺的财物——食物储备或可欲的女人——时维持团结；一旦邻居被洗劫一空、再无东西可掠夺，团伙便分崩离析，或者成员之间反目成仇。在掠食的生活中，人已经不再有创造力；在一个没人能指望明天的世界里，建设和远见毫无意义。
 
-## VIII
+## VIII / 第八章
 
 ===Original===
 In a world where all were vagabond and brutal, where each met each with suspicion and all men were immersed in the intensity of their bodily needs, very few had thoughts to exchange. Mentally, as well as actually, they lived to themselves and where they did not distrust they were indifferent; the starvelings who slunk into shelter that they might huddle for the night round a common fire found little to say to one another. As human desire concentrated itself on the satisfaction of animal cravings, so human speech degenerated into mere expression of those cravings and the emotions aroused by them. Only once or twice while he starved and drifted did Theodore talk with men who sought to give expression to more than their present terrors and the immediate needs of their bodies, who used speech that was the vehicle of thought.
 
 ===Chinese===
-在一个所有人都流浪野蛮的世界里，人人相互猜疑，所有人都沉浸在肉体需求的强烈渴求中，几乎没有人有思想可交流。无论精神上还是实际上，他们都各自为生，不信任的地方便是漠然；那些溜进庇护所、为了围坐在篝火旁过夜而蜷缩在一起的饥饿者，彼此几乎无话可说。当人类的欲望集中于满足兽性的渴望时，人类的言语便退化为仅仅表达那些渴望及其激起的情绪。西奥多（Theodore）在饥饿漂泊的日子里，只有一两次与那些试图表达超越当前恐惧和肉体急需之物的人交谈过——那些使用语言作为思想载体的人。
+
+在一个所有人都流浪野蛮的世界里，人人相互猜疑，所有人都沉浸在肉体需求的强烈渴求中，几乎没有人有思想可交流。无论精神上还是实际上，他们都各自为生，不信任的地方便是漠然；那些溜进庇护所、为了围坐在篝火旁过夜而蜷缩在一起的饥饿者，彼此几乎无话可说。当人类的欲望集中于满足兽性的渴望时，人类的言语便退化为仅仅表达那些渴望及其激起的情绪。西奥多在饥饿漂泊的日子里，只有一两次与那些试图表达超越当前恐惧和肉体急需之物的人交谈过——那些使用语言作为思想载体的人。
 
 ===Original===
 One such he remembered—met haphazard, as all men met each other—when he sheltered for an autumn night on the outskirts of a town left derelict. With falling dusk came a sudden sharp patter of rain and he took refuge hurriedly in the nearest house—a redbrick villa, standing silent with gaping windows. What was left of the door swung loosely on its hinges—half the lower panels had been hacked away to serve as firewood; the hall was befouled with the feet of many searchers and of the furniture remained but a litter of rags and fragments that could not be burned.
@@ -1230,25 +1244,28 @@ He thought the place empty till he scented smoke from the basement; whereupon he
 "'My mind to me a kingdom is,'" the sick man repeated. "Well, even if we've forgotten who wrote it, there's one thing about him that's certain; he didn't know what we know—hadn't lived in our kind of hell. The place where you haven't a mind—only fear and a stomach. … The flesh and the devil—hunger and fear; they haven't left us a world! … But if there's ever a world again, I believe I shall have learned how to write. Now I know what we are—the fundamentals and the nakedness. …"
 
 ===Chinese===
-"'My mind to me a kingdom is,'"他突然引用道。"谁写的——你还记得吗？"
-"不，"西奥多说，"我忘了。"他凝视着那个畏缩蜷伏、颤抖的双手伸向火焰的身影。这个人也许不仅濒死而且疯了——他在流浪中遇到过许多这样的人；在临终时喃喃念着诗句，就像某个人——是谁来着？——在临终时喃喃念着绿色的田野。
-"'My mind to me a kingdom is,'"病人重复道。"好吧，即使我们忘了谁写的，有件事是确定的；他不知道我们所知道的——没有活在我们这样的地狱里。那个你没有思想——只有恐惧和肚子的地方。……肉体与魔鬼——饥饿与恐惧；它们没有给我们留下一个世界！……但如果还有世界重来的一天，我相信我会学会如何写作。现在我知道我们是什么——本质与赤裸。……"
+
+“'My mind to me a kingdom is,'”他突然引用道。“谁写的——你还记得吗？”
+“不，”西奥多说，“我忘了。”他凝视着那个畏缩蜷伏、颤抖的双手伸向火焰的身影。这个人也许不仅濒死而且疯了——他在流浪中遇到过许多这样的人；在临终时喃喃念着诗句，就像某个人——是谁来着？——在临终时喃喃念着绿色的田野。
+“'My mind to me a kingdom is,'”病人重复道。“好吧，即使我们忘了谁写的，有件事是确定的；他不知道我们所知道的——没有活在我们这样的地狱里。那个你没有思想——只有恐惧和肚子的地方。……肉体与魔鬼——饥饿与恐惧；它们没有给我们留下一个世界！……但如果还有世界重来的一天，我相信我会学会如何写作。现在我知道我们是什么——本质与赤裸。……”
 
 ===Original===
 "Were you a writer?" Theodore asked him—and at the question his old humanity stirred curiously within him.
 "Yes," said the other, "I was a writer. … When I think of what I wrote—the little, little things that seemed important! … I spent a year once—a whole good year—on a book about a woman who was finding out she didn't love her husband. She was well fed and housed, lived comfortably—and I wrote of her as if she were a tragedy. The work I put into it—the work and the thought! I tried to get what I called atmosphere. … And all the time there was this in us—this raw, red thing—and I never even touched it, never guessed what we were without our habits. … Do you know where we made the mistake?"—he turned suddenly to Theodore, thrusting out a finger—"We were not civilized—it was only our habits that were civilized; but we thought they were flesh of our flesh and bone of our bone. Underneath, the beast in us was always there—lying in wait till his time came. The beast that is ourselves, that is flesh of our flesh—clothed in habits, in rags that have been torn from us."
 
 ===Chinese===
-"你以前是作家吗？"西奥多问他——这个问题在他心中激起了旧日人性的奇妙悸动。
-"是的，"对方说，"我是作家。……想想我写过的东西——那些看似重要的琐碎小事！……我曾花了一年——整整一年好时光——写一本关于一个女人发现她不爱丈夫的书。她吃穿不愁，住得舒适——我却把她写得像一出悲剧。我投入的工作——那些工作和思考！我试图营造我所谓的氛围。……而我们内心一直有这种东西——这种原始的、血腥的东西——我却从未触及过它，从未猜想过脱离习惯后我们究竟是什么。……你知道我们错在哪里吗？"——他突然转向西奥多，伸出一根手指——"我们并非文明——只是我们的习惯文明；但我们以为习惯就是我们的血肉。在底层，我们内心的野兽一直潜伏着——等待它的时机到来。那野兽就是我们自己，就是我们的血肉——裹在习惯里，裹在从我们身上剥下的破布里。
+
+“你以前是作家吗？”西奥多问他——这个问题在他心中激起了旧日人性的奇妙悸动。
+“是的，”对方说，“我是作家。……想想我写过的东西——那些看似重要的琐碎小事！……我曾花了一年——整整一年好时光——写一本关于一个女人发现她不爱丈夫的书。她吃穿不愁，住得舒适——我却把她写得像一出悲剧。我投入的工作——那些工作和思考！我试图营造我所谓的氛围。……而我们内心一直有这种东西——这种原始的、血腥的东西——我却从未触及过它，从未猜想过脱离习惯后我们究竟是什么。……你知道我们错在哪里吗？”——他突然转向西奥多，伸出一根手指——“我们并非文明——只是我们的习惯文明；但我们以为习惯就是我们的血肉。在底层，我们内心的野兽一直潜伏着——等待它的时机到来。那野兽就是我们自己，就是我们的血肉——裹在习惯里，裹在从我们身上剥下的破布里。”
 
 ===Original===
 He broke off to cough horribly and lay breathless and exhausted for a time; then, when breath came back to him, talked on while Theodore listened—not so much to his words as to a voice from the world that had passed.
 "The religions were right," he said. "They were right through and through; the only sane thing and the only safe thing is humility—to realize your sin, to confess it and repent. … We—we were bestial and we did not know it; and when you don't even suspect you sin how can you repent and save your soul alive? … We dressed ourselves and taught ourselves the little politenesses and ceremonies which made it easy to forget that we were brutes in our hearts; we never faced our own possibilities of evil and beastliness, never confessed and repented them, took no precautions against them. Our limitless possibilities. … We thought our habits—we called them virtues—were as real and natural and ingrained as our instincts; and now what is left of our habits? When we should have been crying, 'Lord have mercy on us,' we believed in ourselves, our enlightenment and progress. Enlightenment that ended as science applied to destruction and progress that has led us—to this. … And today it has gone, every shred of it, and we're back at what we started with—hunger and lust! Brute instincts … and the primitive passion, hatred—against those who thwart hunger and lust. Nothing else—how can there be anything else? When we lost all we loved, we lost the habit and power of loving. … 'My mind to me a kingdom is'—of hatred and hunger and lust."
 
 ===Chinese===
+
 他停下来剧烈地咳嗽，一时喘不过气、精疲力竭；然后，当他恢复呼吸时，又继续说下去，西奥多聆听着——与其说听他的话，不如说在听那个已逝世界传来的回声。
-"宗教是对的，"他说。"它们彻头彻尾是对的；唯一理智和唯一安全的东西是谦卑——认识到你的罪，忏悔它，悔改。……我们——我们是兽性的，而我们不知道；当你甚至不怀疑自己有罪时，你怎么能悔改并拯救你的灵魂？……我们给自己穿上衣服，教自己那些小小的礼貌和仪式，使我们容易忘记内心是野兽；我们从不直面自己作恶和兽性的可能性，从不忏悔和悔改，也从不加以防范。我们无限的可能性。……我们以为我们的习惯——我们称之为美德——像我们的本能一样真实、自然和根深蒂固；而现在我们的习惯还剩下什么？当我们本该呼喊'主啊，怜悯我们'时，我们却相信自己，相信我们的启蒙和进步。启蒙以应用于毁灭的科学告终，进步则把我们引向——这个地步。……而今天，一切都荡然无存，我们回到了起点——饥饿与情欲！兽性的本能……以及原始的激情、仇恨——针对那些阻碍饥饿和情欲的东西。没有别的——怎么可能有别的？当我们失去所有所爱之物时，我们也失去了爱的习惯和能力。……'我的思想就是我的王国'——仇恨、饥饿和情欲的王国。
+“宗教是对的，”他说。“它们彻头彻尾是对的；唯一理智和唯一安全的东西是谦卑——认识到你的罪，忏悔它，悔改。……我们——我们是兽性的，而我们不知道；当你甚至不怀疑自己有罪时，你怎么能悔改并拯救你的灵魂？……我们给自己穿上衣服，教自己那些小小的礼貌和仪式，使我们容易忘记内心是野兽；我们从不直面自己作恶和兽性的可能性，从不忏悔和悔改，也从不加以防范。我们无限的可能性。……我们以为我们的习惯——我们称之为美德——像我们的本能一样真实、自然和根深蒂固；而现在我们的习惯还剩下什么？当我们本该呼喊‘主啊，怜悯我们’时，我们却相信自己，相信我们的启蒙和进步。启蒙以应用于毁灭的科学告终，进步则把我们引向——这个地步。……而今天，一切都荡然无存，我们回到了起点——饥饿与情欲！兽性的本能……以及原始的激情、仇恨——针对那些阻碍饥饿和情欲的东西。没有别的——怎么可能有别的？当我们失去所有所爱之物时，我们也失去了爱的习惯和能力。……‘我的思想就是我的王国’——仇恨、饥饿和情欲的王国。”
 
 ===Original===
 "Yes," said Theodore—and he, too, stared at the fire. … What the other had said was truth and truth only. Even Phillida had left him; the power of loving her was gone. "I hadn't thought of it like that—but it's right. … We can only hate."
@@ -1257,10 +1274,11 @@ He covered his eyes and sat silent until Theodore asked him, "Does that mean you
 "There's Law," said the other. "Is that God? … We have got to see into our own souls and to pay for everything we take. That's all I know, so far—except that what we think we own—owns us. That's what the wise men meant by renunciation. … It's what we made and thought we owned that has turned on us—the creatures that were born for our pleasure and power, to increase our comfort and our riches. As we made them they fastened on us—set their claws in us—and they have taken our minds from us as well as our bodies. As we made them, they followed the law of their life. We created life without a soul; but it was life and it went its own way."
 
 ===Chinese===
-"是的，"西奥多说——他也凝视着火焰。……对方所说的是真理，仅仅是真理。连菲莉达（Phillida）也离开了他；爱她的力量已经消失。"我以前没这样想过——但你说得对。……我们只能恨。"
-"正是这个，"垂死的人说，"超越一切折磨。……上帝怜悯我们！"
-他捂住眼睛沉默地坐着，直到西奥多问他："这是说你仍然相信上帝？"
-"有法则，"对方说。"那就是上帝吗？……我们必须看清自己的灵魂，为我们所拿走的一切付出代价。这就是我目前所知的一切——除了我们以为自己拥有的东西——拥有我们。这就是智者所说的禁欲的含义。……是我们制造并以为拥有的东西反噬了我们——那些为我们的愉悦和权力而生、为增进我们的舒适和财富而创造的造物。我们制造它们时，它们就附着于我们——把爪子刺入我们——夺走了我们的心智和身体。我们制造它们时，它们遵循着自己的生命法则。我们创造了没有灵魂的生命；但那确实是生命，它走上了自己的道路。
+
+“是的，”西奥多说——他也凝视着火焰。……对方所说的是真理，仅仅是真理。连菲莉达也离开了他；爱她的力量已经消失。“我以前没这样想过——但你说得对。……我们只能恨。”
+“正是这个，”垂死的人说，“超越一切折磨。……上帝怜悯我们！”
+他捂住眼睛沉默地坐着，直到西奥多问他：“这是说你仍然相信上帝？”
+“有法则，”对方说。“那就是上帝吗？……我们必须看清自己的灵魂，为我们所拿走的一切付出代价。这就是我目前所知的一切——除了我们以为自己拥有的东西——拥有我们。这就是智者所说的舍弃的含义。……是我们制造并以为拥有的东西反噬了我们——那些为我们的愉悦和权力而生、为增进我们的舒适和财富而创造的造物。我们制造它们时，它们就附着于我们——把爪子刺入我们——夺走了我们的心智和身体。我们制造它们时，它们遵循着自己的生命法则。我们创造了没有灵魂的生命；但那确实是生命，它走上了自己的道路。”
 
 ===Original===
 Crouched to the fire, and between his bouts of coughing, he played with the idea and insisted on it. Everything that we made, that we thought dead and dumb, had a life that we could not control. In the case of books and art we admitted the fact, had a name for the life, called it influence: influence a form of independent existence. … In the same way we took metals and welded them, made machines; which were beasts, potent beasts, whose destiny was the same as our own. To live and develop and, developing, to turn on the power that enslaved them. … That was what had happened; they had made themselves necessary, fastened on us and, grown strong enough, had turned on their masters and killed—even though they died in the killing. The revolt against servitude had always been accounted a virtue in men and the law of all life was the same. The beasts we had made could not live without us, but they would have their revenge before they died.
@@ -1274,9 +1292,10 @@ Crouched to the fire, and between his bouts of coughing, he played with the idea
 "The humiliation," the sick man nodded. "Always in the end the slave rules his master—it's the price paid for servitude, possession. I tell you, they were wise men who preached renunciation—before what we own takes hold of us and possession turns to servitude. For there's a law of average in all things—have you ever felt it as I have? A law of balance which we never strike aright. … When the mighty tread hard enough on the humble and meek, the humble and meek are exalted and begin to tread hard in their turn. That's obvious and we've generally known it; but it's the same in what we call material things. We rise into the air—make machines that can fly—and grovel underground to protect ourselves from the flying-man. As we struck the balance to the one side, so it has to swing back on the other; a few men rise high into the air and many creep down into trenches and cellars, crouch flat. … If we could work out the numbers and heights mathematically, be sure that we should strike the perfect balance—represented by the surface of the earth. Balance—in all things balance."
 
 ===Chinese===
-"想想我们，"他说，"我们如何奔跑、尖叫、躲藏！……那些耐心的仆从，我们的财物和动产，为我们的愉悦而被带入生命——它们追逐我们，而我们奔跑、尖叫、躲藏！"
-"是的，"西奥多回答，"我也感受到了——那种屈辱。"
-"屈辱，"病人点头道。"奴隶最终总会统治主人——这是为奴役和占有付出的代价。我告诉你，那些宣扬禁欲的人是智者——在我们拥有的东西控制我们之前，在占有变成奴役之前。因为万物皆有平均律——你曾像我一样感受到它吗？一种平衡法则，我们从未正确把握。……当强者足够用力地践踏卑微温顺之人时，卑微温顺之人便被抬高，转而开始用力践踏。这是显而易见的，我们通常都知道；但在所谓的物质方面也是一样。我们升上天空——制造能飞的机器——又匍匐到地下以保护自己免受飞行者的伤害。当我们把平衡偏向一侧时，它必须摆回另一侧；少数人高高飞上天空，许多人却匍匐到壕沟和地窖里，趴在地上。……如果我们能用数学计算出数量和高度，我们肯定能找到完美的平衡——以地表为代表。平衡——万物皆在平衡中。
+
+“想想我们，”他说，“我们如何奔跑、尖叫、躲藏！……那些耐心的仆从，我们的财物和动产，为我们的愉悦而被带入生命——它们追逐我们，而我们奔跑、尖叫、躲藏！”
+“是的，”西奥多回答，“我也感受到了——那种屈辱。”
+“屈辱，”病人点头道。“奴隶最终总会统治主人——这是为奴役和占有付出的代价。我告诉你，那些宣扬舍弃的人是智者——在我们拥有的东西控制我们之前，在占有变成奴役之前。因为万物皆有平均律——你曾像我一样感受到它吗？一种平衡法则，我们从未正确把握。……当强者足够用力地践踏卑微温顺之人时，卑微温顺之人便被抬高，转而开始用力践踏。这是显而易见的，我们通常都知道；但在所谓的物质方面也是一样。我们升上天空——制造能飞的机器——又匍匐到地下以保护自己免受飞行者的伤害。当我们把平衡偏向一侧时，它必须摆回另一侧；少数人高高飞上天空，许多人却匍匐到壕沟和地窖里，趴在地上。……如果我们能用数学计算出数量和高度，我们肯定能找到完美的平衡——以地表为代表。平衡——万物皆在平衡中。”
 
 ===Original===
 He rambled on, perhaps half-delirious, coughing out his thoughts and theories concerning a world he was leaving. … In all things balance, inevitably; the purpose of life which, so far, we sought blindly—by passion and recoil from it, by excess and consequent exhaustion. … It was in the cities where men herded, where life swarmed, that death had come most thickly, that desolation was swiftest and most complete. The ground underneath them needed rest from men; there was an average of life it could support and bear with. Now, the average exceeded, the cities lay ruined, were silent, knew the peace they had craved for—while those who once swarmed in them avoided them in fear or scattered themselves in the open country, finding no sustenance in brickwork, stone or paved street. … With the machine and its consequence, the industrial system, population had increased beyond the average allotted to the race; now the balance was righting itself by a very massacre of famine—induced by the selfsame process of invention which had fostered reproduction unhindered. Because millions too many had crawled upon earth, long stretches of earth must lie waste and desolate till the average had worked itself out. … The art of life was adjustment of the balance in all things—was action and reaction rightly applied, was provision of counterweight, discovery of the destined mean. Was control of Truth, lest it turn into a lie; was check upon the power and velocity of Good ere it swung to immeasurable Evil. …
@@ -1289,8 +1308,9 @@ The fire, for want of more wood to pile on it, had died low, to a flicker in the
 "They're running," said the dying man and felt towards the stairs. "It's gas—it must be gas! Oh God, where's the door—where's the door?"
 
 ===Chinese===
-火堆因缺乏更多木材添柴而渐渐熄灭，只剩灰烬中的微光，两人几乎坐在黑暗中；一个在阵阵颤抖的间隙，低声诉说着他的法则信条；另一个时而聆听，时而回望那个曾经存在——并永远应该存在的世界。……他和马卡姆（Markham）在一起，聆听威斯敏斯特的钟声——（在世纪之巅，马卡姆曾说）——这时外面突然响起尖锐的叫声和路上急促的脚步声。那些为躲避夜晚而爬进城中的人类老鼠，正惊恐万状地从洞穴中逃窜。
-"他们跑了，"垂死的人说着，摸索着走向楼梯。"是毒气——一定是毒气！天哪，门在哪里——门在哪里？"
+
+火堆因缺乏更多木材添柴而渐渐熄灭，只剩灰烬中的微光，两人几乎坐在黑暗中；一个在阵阵颤抖的间隙，低声诉说着他的法则信条；另一个时而聆听，时而回望那个曾经存在——并永远应该存在的世界。……他和马卡姆在一起，聆听威斯敏斯特的钟声——（在世纪之巅，马卡姆曾说）——这时外面突然响起尖锐的叫声和路上急促的脚步声。那些为躲避夜晚而爬进城中的人类老鼠，正惊恐万状地从洞穴中逃窜。
+“他们跑了，”垂死的人说着，摸索着走向楼梯。“是毒气——一定是毒气！天哪，门在哪里——门在哪里？”
 
 ===Original===
 As they groped and stumbled through the door and up the stairway, he was clutching at Theodore's arm and gasping in an ecstasy of terror; as fearful of losing his few poor hours of life as if they had been years of health and usefulness. In the open air was darkness with figures flying dimly by; a thin stream of panic that raced against death by suffocation.
@@ -1302,7 +1322,7 @@ He wrenched himself free and ran on till he could run no further.
 那个濒死的人抓住西奥多的手臂，恳求他看在基督的份上不要抛下他——只要有人帮一把他就能跑！西奥多让他拖着走了几步；然后回头一看，只见一个女人摇摇晃晃，双手在空中乱抓。
 他挣脱开来，继续奔跑，直到再也跑不动了。
 
-## IX
+## IX / 第九章
 
 ===Original===
 It was somewhere towards the end of autumn that Theodore Savage realized that the war had come to an end so far, at least, as his immediate England was concerned. What was happening elsewhere he and his immediate England had no means of knowing and were long past caring to know. There was no definite ending but a leaving-off, a slackening; the attacks the burnings and panics by degrees were fewer and not only fewer but less devastating, because carried out with smaller forces; there were days and nights without alarm, without smoke cloud or glow on the horizon. Then yet longer intervals and so on to complete cessation. By the time the nights had grown long and frosty the war that was organized and alien had ended; there remained only the daily, personal and barbaric form of war wherein every man's hand was raised against his neighbour and enemy. That warfare ceased not and could not cease until the human herd had reduced itself to the point at which the bare earth could support it.
@@ -1314,15 +1334,14 @@ He judged, by the length of the nights, that it was somewhere about the middle o
 With the coming of winter the human remnant was perforce less vagrant and migratory, and Theodore, driven by weather to shelter, lived for weeks in what once had been a country town, a cluster of dead houses with, here and there, a silent factory. Only the buildings, the semblance of a township, remained; the befouled and neglected body whence the life of a community had fled; and he never knew what its living name had been or what was the manner of industry or commerce whereby it had supported its inhabitants. It lay in a flattish agricultural country and a railway had run through its outskirts; the rusted metals stretched north and south and the remnants of a station still existed platforms, charred buildings and trucks and locomotives in sidings. Perhaps the charred buildings had been burned in a fury of drunken and insane destruction, perhaps shivering destitution had set light to them for the sake of a few hours' warmth.
 
 ===Chinese===
-大约在秋末的某个时候，西奥多·萨维奇（Theodore Savage）意识到战争已经结束了——至少，就他所在的英格兰而言是如此。其他地方发生了什么，他和他所在的英格兰既无从得知，也早已不愿知道。没有明确的终结，只是停止、松弛；攻击——焚烧与恐慌——逐渐减少，不仅数量减少，破坏力也减弱，因为实施攻击的兵力更小了；出现了没有警报、没有烟云或地平线上光芒的日夜。然后间隔越来越长……直到完全停止。当夜晚变得漫长而寒冷时，那场有组织的、外来的战争已经结束；留下的只是日常的、个人的、野蛮形式的战争，每个人的拳头都指向邻居和敌人。那种战争不会停止，也不可能停止——直到人类畜群缩减到贫瘠的大地所能供养的程度。
+
+大约在秋末的某个时候，西奥多·萨维奇意识到战争已经结束了——至少，就他所在的英格兰而言是如此。其他地方发生了什么，他和他所在的英格兰既无从得知，也早已不愿知道。没有明确的终结，只是停止、松弛；攻击——焚烧与恐慌——逐渐减少，不仅数量减少，破坏力也减弱，因为实施攻击的兵力更小了；出现了没有警报、没有烟云或地平线上光芒的日夜。然后间隔越来越长……直到完全停止。当夜晚变得漫长而寒冷时，那场有组织的、外来的战争已经结束；留下的只是日常的、个人的、野蛮形式的战争，每个人的拳头都指向邻居和敌人。那种战争不会停止，也不可能停止——直到人类畜群缩减到贫瘠的大地所能供养的程度。
 
 后来他觉得这几乎是一个奇迹——他竟然在战争期间和之后活了下来；有时他惊异于竟然有人能在饥饿与暴力、瘟疫与腐烂尸体的废墟中存活数月，而这就是他所知的世界。他不是一次、也不是二十次濒临死亡，而是每天如此；死于力竭，或死于像他一样饥饿而鲁莽之人的嫉妒。和平的嘲弄没有带来丰饶或希望，没有重建或新秩序曙光的迹象；只要人类在被扫荡一空的土地上相互捕食，像狼一样游荡，重建和秩序就是绝对不可能的。除非大地再次结出果实，否则公共生活的复兴、任何制度都不可能出现。
 
 他根据夜晚的长度判断，大约在十一月中旬，第一场雪突然而厚重地降临；这预示着一个严酷寒冬的到来，它杀死了成千上万为争夺残羹和害虫般食物而相互撕扯的瘦骨嶙峋的人形野兽。在普遍的匮乏和饥饿中，只有一种动物形式大量繁殖并茁壮成长；老鼠充斥空荡的建筑，在街道和田野中找到可怕的食物来源，反过来也被猎杀、诱捕和食用。
 
 随着冬天的到来，人类残余被迫减少了流浪和迁徙，西奥多被天气驱赶到庇护所，在一个曾经是乡村小镇的地方住了数周，那里是一簇死寂的房屋，间或有一座寂静的工厂。只剩下建筑，一个小镇的空壳；被玷污和忽视的躯体，社区的生命早已逃离；他从不知道它曾经的名字是什么，也不知道它曾经以何种工业或商业方式养活居民。它坐落在一片平坦的农业区，一条铁路曾穿过其郊区；锈蚀的铁轨向南北延伸，车站的残迹依然存在——站台、烧焦的建筑、侧线上的货车和机车。也许烧焦的建筑是在醉酒和疯狂破坏的狂怒中被焚烧的，也许是颤抖的赤贫者为了几小时的温暖而点燃的。
-
----
 
 ===Original===
 The shell of the town its brickwork and stone was still practically intact; it was anarchy, pillage and starvation, not the violence of an enemy, that had reduced it to a city of the dead. The means of supporting life were absent, but certain forms of what had once been luxury remained and were counted as nothing. At a corner of the main street stood a jeweller's premises which, time and again, had been entered and ransacked; the dwelling-house behind it contained not so much as a fragment of dried crust but in the shop itself rings, brooches and pendants were still lying for any man to take disordered, scattered and trampled underfoot, because worthless to those who craved for bread. The only item of jeweller's stock that still had value to starving men was a watch if it furnished a burning-glass, a means of lighting a fire when other means were unavailable.
@@ -1334,15 +1353,14 @@ The discovery meant more than a supply of food and the staving-off of death by s
 For a week or more they lived under the beginnings of a social system which was rendered possible by their certainty of a daily mess; and then came what, perhaps, was inevitable discovery of pilfering from the store that gave life to them all. The pilferers, detected by the night guard, fled on the instant, well knowing that their sin against the very existence of the little community was a sin beyond hope of forgiveness; they eluded pursuit in the darkness and by morning had vanished from the neighbourhood. For the time only; since they took with them the knowledge of the hoarded grain they had forfeited a knowledge which was power and a weapon to themselves, a danger to those they had fled from. Two days later, after nightfall, a skeleton rabble, armed with knives, clubs and stones, was led into the town by the renegades; and there was fought out a fierce, elementary battle, a struggle of starved men for the prize of life itself. From the first the case of the defenders was hopeless; outnumbered and taken by surprise, they were beaten in detail, overwhelmed and in less than five minutes the survivors were flying for their lives, the darkness their only hope of safety.
 
 ===Chinese===
+
 小镇的外壳——砖石结构——实际上仍然完好无损；是无政府、掠夺和饥饿，而非敌人的暴力，将其变成了死城。维持生命的手段已经消失，但某些曾经的奢侈形式仍然存在，却被视作无物。在主街的一角，有一家珠宝店，一次又一次地被闯入和洗劫；后面的住宅里连一块干面包皮都没有，但店铺本身，戒指、胸针和吊坠仍然躺在那里，供任何人取走——凌乱、散落、被践踏在脚下，因为对渴望面包的人来说一文不值。珠宝店库存中唯一对饥饿者仍有价值的物品是一块手表——如果它能提供一个凸透镜，一种在其他手段不可用时点燃火焰的方式。
 
-西奥多熬过了冬天——像他所有的同伴一样——以破坏性的方式，靠他人积蓄和劳作的遗产与残余过活；在别人的土地上刮挖，在别人的劳动成果——家具和木制品——上燃烧，不考虑明天。冬初，大约四五十个男女的影子，每天在死寂的街道和远处的田野中爬行，寻找维系生命的手段；但随着一周周过去，冬天变得严酷，饥饿和饥饿带来的疾病使他们的人数减少了一半。那些最擅长诱捕害虫的人活得最好；他们长期以鼠肉为食，直到一些追踪猎物的捕鼠者发现了一笔无价之宝——天赐之物——在一个空酿酒厂的地窖里，成袋的谷物。
+西奥多熬过了冬天——像他所有的同伴一样——以破坏性的方式，靠他人积蓄和劳作的遗产与残余过活；在别人的土地上刮挖，烧着别人的劳动成果——家具和木制品，不考虑明天。冬初，大约八九十到一百来个男女的影子，每天在死寂的街道和远处的田野中爬行，寻找维系生命的手段；但随着一周周过去，冬天变得严酷，饥饿和饥饿带来的疾病使他们的人数减少了一半。那些最擅长诱捕害虫的人活得最好；他们长期以鼠肉为食，直到一些追踪猎物的捕鼠者发现了一笔无价之宝——天赐之物——在一个空酿酒厂的地窖里，成袋的谷物。
 
 这一发现不仅仅意味着食物供应和暂缓饿死；拥有可以小心维持数周的资源后，一种共同利益产生了，那种构成社会制度的同志情谊。在最初的疯狂争抢——填满双手和塞满饥饿的胃——之后，这些人的影子和骷髅控制了本能，开始商议；胃已填满、渴望已满足的事实，赋予了他们建设、预见和克制的能力；他们不再本能地敌对和完全兽性，采取共同措施保存和配给这份天降的恩赐。他们建议、协商、听取意见并发表意见，变得理性；根据囤积的大小清点人数；最终共同决定每日配额的数量，以换取每个人在守卫职责中——对抗自己饥饿的渴望以及老鼠的侵入——的份额。有了食物——有了财产——他们重新成为了人；能够为明天制定计划，能够协调而明智地行动。他们此前感受到的对彼此的敌意突然转移到了可能强行闯入并分享他们宝藏的陌生人——外国人——身上。因此他们采取预防措施防止陌生人到来，在城镇外围警戒，赶走偶然的来访者，以免他们好运的消息传开。随着职责的分担，死去的同志情谊复苏了；他们开始在领取每日口粮时互相认出和问候。如果说有些人仅仅因为共同的警戒才没有挪用超过自己份额的共同储备，那么另一些人则被荣誉感所唤醒。
 
 一个多星期，他们生活在一种社会制度的雏形之下，这种制度因他们对每日口粮的确信而成为可能；然后发生了也许不可避免的事情——从维持他们生命的仓库中偷窃被发现。偷窃者被夜间警卫发现后立刻逃跑了，深知他们对这个小小社区存在的背叛是不可饶恕的罪过；他们在黑暗中逃脱了追捕，到早上已从附近消失。只是暂时的；因为他们带走了他们所背叛的囤积谷物的知识——这种知识对他们自己来说是力量和武器，对他们逃离的人来说是危险。两天后，夜幕降临后，一群骨瘦如柴的暴民，手持刀、棍棒和石头，被叛徒带进了小镇；一场激烈而原始的战斗展开了，饥饿的人们为生命本身的奖赏而搏斗。从一开始，防御者的处境就毫无希望；人数处于劣势且措手不及，他们被各个击破，被压倒——不到五分钟，幸存者就为保命而逃窜，黑暗是他们安全的唯一希望。
-
----
 
 ===Original===
 Theodore Savage was of the remnant who owed their lives to darkness and the speed with which they fled. As he neared the outskirts of the town and slackened, exhausted, to draw breath, he heard the patter of running steps behind him and for a moment believed himself pursued till a passing burst of moonlight showed the runner as a woman, like himself seeking safety in flight. A young woman, with a sobbing open mouth, who clutched at his arm and besought him not to leave her to be killed to save her, to get her away! He knew her by sight as he knew all the members of the destitute little community a girl with a face once plump, now hollowed, whom he had seen daily when she came, in stupid wretchedness, to hold out her bowl for her share of the common ration; one of a squalid company of three or four women who herded together and whose habit of instinctive fellowship was broken by the sudden onslaught which had driven them apart in flight.
@@ -1356,25 +1374,25 @@ He would gladly have been rid of her lamenting helplessness but she clung to him
 She obeyed and stilled her sobbing to gasps and whimpers holding tightly to his arm while he hurried her through by-streets to the open country. He knew no more than she where they were going when they left the silent outskirts of the town behind them, and, pressing against each other for warmth, bent their heads to a January wind.
 
 ===Chinese===
+
 西奥多·萨维奇是那些因黑暗和逃亡速度而保住性命的幸存者之一。当他接近城镇边缘，筋疲力尽地放慢脚步喘息时，他听到身后有奔跑的脚步声，一度以为自己被追赶——直到一束月光照亮了奔跑者，是一个女人，和他一样在逃亡中寻求安全。一个年轻女人，张着哭泣的嘴，抓住他的手臂，恳求他不要丢下她被杀——救救她，带她离开！他认得她，就像他认得这个赤贫小社区的所有成员一样——一个曾经圆润、如今凹陷的女孩，他每天都能看到她愚蠢而悲惨地伸出手碗领取她的公共配给份额；她是三四个聚在一起的肮脏女人之一——她们本能的同志情谊习惯被突如其来的袭击打破，使她们在逃亡中分散。
 
-"我不知道他们都去哪儿了，"她哀号道。"别丢下我——看在上帝的份上别丢下我。噢，我该怎么办？我不知道该去哪儿——看在上帝的份上。"
+“我不知道他们都去哪儿了，”她哀号道。“别丢下我——看在上帝的份上别丢下我。噢，我该怎么办？我不知道该去哪儿——看在上帝的份上。”
 
 他本想摆脱她哀号的无助，但她惊恐地抓住他不放，那惊恐不容否认，她几乎和逃离血腥斗殴一样害怕前方孤独的黑暗。
 
-"闭嘴，"他一边拉她走一边命令道。"别发出那种声音，否则他们会听到我们。紧跟着我——躲在阴影里。"
+“闭嘴，”他一边拉她走一边命令道。“别发出那种声音，否则他们会听到我们。紧跟着我——躲在阴影里。”
 
 她服从了，将哭泣止息为喘息和呜咽——紧紧抓住他的手臂，而他则带着她穿过小巷来到空旷的乡间。当他们离开城镇寂静的郊区时，他和她一样不知道要去哪里，他们互相依偎取暖，低头迎着一月的寒风。
 
----
-
-## X / X
+## X / 第十章
 
 ===Original===
 That night for Theodore Savage was the beginning of an odd partnership, a new phase of his life uncivilized. The girl who had clutched at him as the drowning clutch at straws was destined to bear him company for more than a winter's night and a journey to comparative safety; being by nature and training of the type that clings, as a matter of right, to whomsoever will fend for it, she drifted after him instinctively. When she woke in the morning in the shelter he had found for her she looked round for him to guide and, if possible, feed her﻿—and awaited his instructions passively.
 
 ===Chinese===
-那个夜晚对西奥多·萨维奇（Theodore Savage）而言，是一段奇异伙伴关系的开端，是他未经文明化的生活的新阶段。那个像溺水者抓住稻草般紧抓住他的女孩，注定要陪伴他不止一个冬夜和一段通往相对安全之地的旅程；她天性与教养都属于那种认为依附他人是理所当然、只要有谁愿意庇护便紧随其后的人，因此她本能地跟着他。清晨在她为她找到的庇护所里醒来时，她环顾四周寻找他的指引和，如果可能的话，食物——然后被动地等待他的吩咐。
+
+那个夜晚对西奥多·萨维奇而言，是一段奇异伙伴关系的开端，是他未经文明化的生活的新阶段。那个像溺水者抓住稻草般紧抓住他的女孩，注定要陪伴他不止一个冬夜和一段通往相对安全之地的旅程；她天性与教养都属于那种认为依附他人是理所当然、只要有谁愿意庇护便紧随其后的人，因此她本能地跟着他。清晨在他为她找到的庇护所里醒来时，她环顾四周寻找他的指引和，如果可能的话，食物——然后被动地等待他的吩咐。
 
 ===Original===
 One human being﻿—so it did not threaten him with violence﻿—was no more to him than another, and perhaps he hardly noticed that when he rose and moved on she followed. From that hour forth she was always at his heels﻿—complaining or too wretched to complain. He would let her hang on his arm as they trudged and shared his findings of food with her﻿—because she had followed, was there; and it was some time before he realized that he had shouldered a responsibility which had no intention of shifting itself from his back.﻿ ﻿… When he realized the fact he had already tacitly accepted it; and for the first few weeks of their existence in common he was too fiercely occupied in the task of keeping them both alive to consider or define his relationship to the creature who whimpered and stumbled at his heels and took scraps of food from his hands. When, at last, he considered it, the relationship was established on both sides. She was his dependent, after the fashion of a child or an accustomed dog; and having learned to look to him for food, for guidance and protection, she could be cast off only by direct cruelty and the breaking of a daily habit.
@@ -1398,19 +1416,22 @@ They prowled and starved together through the long bitterness of winter in a wor
 Once, when a solitary wayfarer shrank from them and scuttled to the cover of a ragged patch of firwood, there came back to Theodore, like a rushing mighty wind, the memory of his last days in London, the thought of his journey down to York. The strange, glad fellowship of the outbreak of war, the eagerness to serve and be sacrificed; the friendliness of strangers, the dear love of England, the brotherhood!﻿ ﻿… The creature who scuttled at his very sight would have been his brother in those first days of splendid sacrifice!
 
 ===Chinese===
-有一次，一个孤独的旅人畏缩着从他们身边逃开，匆匆钻入一片稀疏的冷杉林中寻求遮蔽，此时一股如同疾风骤雨般的记忆涌回西奥多的心头——他在伦敦最后的日子，他南下约克（York）的旅程。战争爆发时那种奇异而欢乐的同袍之情，那种渴望服役与牺牲的热忱；陌生人的友善，对英格兰深沉的爱，手足之情！……那个一见他便仓皇逃窜的家伙，在那些光荣牺牲的最初日子里本可以成为他的兄弟！
+
+有一次，一个孤独的旅人畏缩着从他们身边逃开，匆匆钻入一片稀疏的冷杉林中寻求遮蔽，此时一股如同疾风骤雨般的记忆涌回西奥多的心头——他在伦敦最后的日子，他前往约克的旅程。战争爆发时那种奇异而欢乐的同袍之情，那种渴望服役与牺牲的热忱；陌生人的友善，对英格兰深沉的爱，手足之情！……那个一见他便仓皇逃窜的家伙，在那些光荣牺牲的最初日子里本可以成为他的兄弟！
 
 ===Original===
 "Lord God!" he said and laughed long and uncontrollably; while the girl, Ada, stared in open-mouthed bewilderment﻿—then pulled at his arm and began to cry, believing he was going off his head.
 
 ===Chinese===
-"上帝啊！"他说着，笑了很久，无法自控；而那个女孩，艾达（Ada），张着嘴，一脸茫然地瞪着他——然后拉住他的胳膊哭了起来，以为他疯了。
+
+“上帝啊！”他说着，笑了很久，无法自控；而那个女孩，艾达（Ada），张着嘴，一脸茫然地瞪着他——然后拉住他的胳膊哭了起来，以为他疯了。
 
 ===Original===
 In their hunted and fugitive life their wanderings, of necessity, were planless; they drifted east or west, by this road or that, as fear, the weather or the cravings of their hunger prompted. They sought food, thought food only and, as far as possible, avoided the neighbourhood of those, their fellow-men, who might try to share their meagre findings. Houseroom, bare houseroom, stood ready for their taking in the country as well as in the town; but wherever there was more than houseroom﻿—food or the mere possibility of food﻿—the human wolf was at hand to dispute it with his rivals. There was a time when a road, followed blindly, led them down to the sea and the corpse of a pretentious little watering-place﻿—where stiff, blank terraces of ornate brick and plaster stared out at the unbroken sea-line; they found themselves shelter in a bow-windowed villa that still bore the legend "Ocean View: Apartments," trudged along the tidemark in search of sand-crabs and fished from an iron-legged pier. When a long winter gale swept the pier with breakers and put a stop to their fishing, they turned and tramped inland again.﻿ ﻿… And there was another time when they were the sole inhabitants of a stretch of Welsh mining-village﻿—they knew it for Welsh by the street-names﻿—where they hunted their rats and grubbed for roots in allotments already trampled over. For very starvation they moved on again; and later﻿—how much later they could not remember﻿—took shelter, because they could go no further, in a cottage on the outskirts of a moorland hamlet, where they were almost at extremity when a bitter spell of cold, at the end of winter, sent them food in the shape of frozen rooks and starlings. And, a day or two later, they were driven out again; Theodore, searching for dead birds in the snow, met others engaged in the same hungry quest﻿—other and earlier settlers in the neighbourhood who saw in him a poacher on their scanty hunting-grounds and, gathering together in a common hate and need, fell on the intruders and chased them out with stones and threats. Theodore and the girl were hunted from their homestead and out on to the bleakness of the moor; whence, looking back breathless and aching from their bruises, they saw half a dozen yelling starvelings who still threatened them with shouts and upraised fists.﻿ ﻿… They went on blindly because they dared not stay; and that, for many days, was the last they saw of mankind.
 
 ===Chinese===
-在他们被追捕和逃亡的生活中，他们的游荡必然是无计划的；他们随恐惧、天气或饥饿的驱使，向东或向西，沿这条路或那条路漂泊。他们寻找食物，只想着食物，并尽可能避开那些可能试图分享他们微薄收获的同类——他们的同胞。容身之所，仅仅是容身之所，在乡间和城镇都唾手可得；但凡有容身之所之外的东西——食物或仅仅是食物的可能性——人狼就会出现与他的对手争夺。有一回，他们盲目地沿着一条路走到了海边，来到一座曾经浮夸的小海滨胜地的残骸前——一排排刻板而空洞的华丽砖石与灰泥露台面朝连绵不绝的海平线；他们在一栋凸窗别墅中找到了栖身之所，门上仍挂着"海景：出租"的字样，沿着潮汐线跋涉寻找沙蟹，从一座铁腿码头上钓鱼。当一场漫长的冬季风暴卷着碎浪席卷码头，迫使他们停止钓鱼时，他们便转身又向内陆跋涉而去。……还有一次，他们是威尔士一个采矿村仅有的居民——从街名他们认出那是威尔士——在那里他们捕猎老鼠，在已被踩踏过的分配地上挖掘根茎。实在饿得不行，他们再次上路；后来——多久以后他们已记不清——因为再也走不动了，便在一个荒原小村庄的外围一间小屋里栖身，就在他们几乎走投无路时，冬末的一阵酷寒送来了冻僵的秃鼻乌鸦和椋鸟作为食物。一两天后，他们又被赶了出去；西奥多在雪地里搜寻死鸟时，遇到了其他同样在进行饥饿搜寻的人——那些更早定居于此的邻人，将他视为侵入他们贫瘠猎场的偷猎者，出于共同的仇恨与需求聚集起来，袭击了这些入侵者，用石头和威胁将他们赶走。西奥多和女孩被赶出他们的家园，来到荒凉的荒原上；他们气喘吁吁、浑身伤痛地回望，看到五六个仍在叫嚣的饥民用喊叫和高举的拳头威胁着他们。……他们盲目地继续前行，因为不敢停留；而那是许多天以来，他们最后一次见到人类。
+
+在他们被追捕和逃亡的生活中，他们的游荡必然是无计划的；他们随恐惧、天气或饥饿的驱使，向东或向西，沿这条路或那条路漂泊。他们寻找食物，只想着食物，并尽可能避开那些可能试图分享他们微薄收获的同类——他们的同胞。容身之所，仅仅是容身之所，在乡间和城镇都唾手可得；但凡有容身之所之外的东西——食物或仅仅是食物的可能性——人狼就会出现与他的对手争夺。有一回，他们盲目地沿着一条路走到了海边，来到一座曾经浮夸的小海滨胜地的残骸前——一排排刻板而空洞的华丽砖石与灰泥露台面朝连绵不绝的海平线；他们在一栋凸窗别墅中找到了栖身之所，门上仍挂着“海景：出租”的字样，沿着潮汐线跋涉寻找沙蟹，从一座铁腿码头上钓鱼。当一场漫长的冬季风暴卷着碎浪席卷码头，迫使他们停止钓鱼时，他们便转身又向内陆跋涉而去。……还有一次，他们是威尔士一个采矿村仅有的居民——从街名他们认出那是威尔士——在那里他们捕猎老鼠，在已被踩踏过的分配地上挖掘根茎。实在饿得不行，他们再次上路；后来——多久以后他们已记不清——因为再也走不动了，便在一个荒原小村庄的外围一间小屋里栖身，就在他们几乎走投无路时，冬末的一阵酷寒送来了冻僵的秃鼻乌鸦和椋鸟作为食物。一两天后，他们又被赶了出去；西奥多在雪地里搜寻死鸟时，遇到了其他同样在进行饥饿搜寻的人——那些更早定居于此的邻人，将他视为侵入他们贫瘠猎场的偷猎者，出于共同的仇恨与需求聚集起来，袭击了这些入侵者，用石头和威胁将他们赶走。西奥多和女孩被赶出他们的家园，来到荒凉的荒原上；他们气喘吁吁、浑身伤痛地回望，看到五六个仍在叫嚣的饥民用喊叫和高举的拳头威胁着他们。……他们盲目地继续前行，因为不敢停留；而那是许多天以来，他们最后一次见到人类。
 
 ===Original===
 It must have been towards the end of February or the beginning of March that they ended their long goings to and fro and found the refuge that, for many months, was to give them hiding and sustenance. Since they had been driven from their last shelter they had sighted no enemy in the shape of a living man, but the days that followed their flight had been almost foodless; and in the end they had come near to death from exposure on a stretch of hill and heath-covered country where they lost all sense of direction or even of desire. There, without doubt, they would have left their bones if there had not already been a promise of spring in the air; as it was, they could hardly drag themselves along when the moor dropped suddenly into a valley, a wide strip of land once pasture, now bleak and blackened from the passing of the poison-fire which had seared it from end to end. Here and there were charred mummies of men and of animals, lying thickest round a farmhouse, partly burned out; but beyond the burned farmhouse was a stream that might yield them fish; and with the warmth that was melting the snow on the hilltops little shafts of green life were piercing through the blackened soil. Before dark, in what once had been a garden, they scraped with their nails and their knives and found food﻿—worm-eaten roots that would once have seemed unfit for cattle, that they thrust into their mouths unwashed. They sheltered for the night within the skeleton walls of the farm; and when, with morning, they crawled into the sun, the last patch of snow had vanished from the hills and the tiny shafts of green were more radiant against the blackened soil.﻿ ﻿… The long curse and barrenness of winter was over and Nature was beginning anew her task of supporting her children.
@@ -1454,13 +1475,14 @@ As the year rolled over him, Theodore came to know the earth as primitive man an
 ===Chinese===
 随着岁月在他身上流转，西奥多开始像原始人和野蛮人那样认识大地——它是生命之源，是不确定的食物储藏室，是教会人狡黠和无限坚韧耐心的导师。当天气使游荡或捕鱼变得不可能时，他会坐在遮蔽处，双手放在膝上，被动而无焦躁，一连几个小时几乎纹丝不动，等待雨停。过了好几个月，他心中才萌生出超越安全和每日面包的渴望，才开始思考他所逃离的人类世界，但只怀着恐惧和对那沉默山丘之外世界正在发生之事的退缩式好奇。在他因饥饿而疲惫的身体里，是一个同样疲惫而麻木的心灵；只有非常缓慢地——随着大自然的宁静与疗愈在他身上发挥作用——思辨能力和对外界的兴趣才逐渐回归。在他孤独生活的最初阶段，他仍然少言寡语，除了个人的、肉体的事物之外几乎不思考；精神上与未来和过去都已隔绝，他满足于从饥饿的压迫中解脱出来，躲藏在人类——敌人——的视线之外。
 
-## XI
+## XI / 第十一章
 
 ===Original===
 Of the woman whom chance and her own helplessness had thrown upon his hands he knew, in those first months, curiously little. She remained to him what she had been from the moment she clutched at his arm and fled with him﻿—an encumbrance for which he was responsible﻿—and as the numbness passed from his brain and he began once more to live mentally, she entered less and less into his thoughts. She was Ada Cartwright﻿—as pronounced by its owner he took the name at first for Ida﻿—ex-factory hand and dweller in the northeast of London; once vulgarly harmless in the company of like-minded gigglers, now stupefied by months of fear and hunger, bewildered and incapable in a life uncivilized that demanded of all things resource. As she ate more plentifully and lost her starved hollows, she was not without comeliness of the vacant, bouncing type; a comeliness hidden from Theodore by her tousled hair, her tattered garments and the heavy wretchedness that sulked in her eyes and turned down the corners of her mouth. She was helpless in her new surroundings, with the dazed helplessness of those who have never lived alone or bereft of the minor appliances of civilization; to Theodore, at times, she seemed half-witted, and he treated her perforce as a backward child, to be supervised constantly lest it fail in the simplest of tasks.
 
 ===Chinese===
-对于那个因命运和自身无助而落到他手中的女人，在最初几个月里，他奇怪地知之甚少。她对他而言仍是那个她抓住他手臂、随他逃走时的模样——一个他负责的累赘——随着麻木从他脑中消退，他重新开始精神生活，她在他的思绪中出现得越来越少。她是艾达·卡特赖特（Ada Cartwright）——按其主人的发音，他起初把名字听成了艾达——前工厂女工，居住在伦敦东北部；曾经与同样爱笑闹的同伴一起，平凡而无害，如今被数月的恐惧和饥饿弄得麻木，在野蛮生活中困惑而无能，这种生活要求一切都要有谋略。随着她吃得更饱，饥饿造成的凹陷消失，她并非没有那种空洞、活泼型的美；但这种美被她蓬乱的头发、破烂的衣物以及眼中郁结的沉重愁苦和嘴角下垂的神情所掩盖，西奥多看不到。她在新环境中无助，带着从未独自生活或被剥夺文明小工具的人的茫然无助；对西奥多来说，有时她似乎智力低下，他不得不把她当作一个落后的孩子对待，不断监督以防她在最简单的任务上出错。
+
+对于那个因命运和自身无助而落到他手中的女人，在最初几个月里，他奇怪地知之甚少。她对他而言仍是那个她抓住他手臂、随他逃走时的模样——一个他负责的累赘——随着麻木从他脑中消退，他重新开始精神生活，她在他的思绪中出现得越来越少。她是艾达·卡特赖特（Ada Cartwright）——按其主人的发音，他起初把名字听成了伊达（Ida）——前工厂女工，居住在伦敦东北部；曾经与同样爱笑闹的同伴一起，平凡而无害，如今被数月的恐惧和饥饿弄得麻木，在野蛮生活中困惑而无能，这种生活要求一切都要有谋略。随着她吃得更饱，饥饿造成的凹陷消失，她并非没有那种空洞、活泼型的美；但这种美被她蓬乱的头发、破烂的衣物以及眼中郁结的沉重愁苦和嘴角下垂的神情所掩盖，西奥多看不到。她在新环境中无助，带着从未独自生活或被剥夺文明小工具的人的茫然无助；对西奥多来说，有时她似乎智力低下，他不得不把她当作一个落后的孩子对待，不断监督以防她在最简单的任务上出错。
 
 ===Original===
 It was his well-meant efforts to renew her scanty and disreputable wardrobe that first revealed to him something of the mind that worked behind her outward sullen apathy. In the beginning of disaster clothing had been less of a difficulty than the other necessities of life; long after food was a treasure beyond price it could often be had for the taking and, when other means of obtaining it failed, those who needed a garment would strip it from the dead, who had no more need of it. In their hidden solitude it was another matter, and they were soon hard put to it to replace the rags that hung about them; thus Theodore accounted himself greatly fortunate when, ransacking the rooms of an empty cottage, he came on a cupboard with three or four blankets which he proceeded to convert into clothing by the simple process of cutting a hole in the middle. He returned to the camp elated by his acquisition; but when he presented Ada with her improvised cloak, the girl astonished him by turning her head and bursting into noisy tears.
@@ -1521,6 +1543,9 @@ If he had been alone in his wilderness, unburdened by the responsibility of Ada 
 It was with the breaking of the next spring that there came a change into the life that he lived with Ada.
 
 ===Chinese===
+
+---
+
 随着下一个春天的到来，他与艾达的生活发生了变化。
 
 ===Original===
@@ -1557,7 +1582,8 @@ It was the indifferent, busy chirping of the nesting birds that helped him to th
 Below the dead village the valley opened out, the hills receded and were lower; but between them, so far as his eye could discern, the trees were still blackened and lifeless. Down either side the stream the fire-blast had swept without mercy; and, from the completeness with which the country had been seared, Theodore judged that it had been largely cornland, waving with ripe stalks at the moment of disaster and fired after days of dry weather.﻿ ﻿… All life, save the life of man, teemed in the hot March sun; the herbage thrust bravely to obliterate his handiwork, larks shrilled invisibly and lithe, dark fish were darting through the arches of the bridge.
 
 ===Chinese===
-在死去的村庄下方，山谷开阔，群山退去且较低；但在它们之间，目之所及，树木仍然焦黑无生命。沿着小溪两侧，火焰无情地横扫；从这片土地被灼烧的彻底程度判断，西奥多认为这曾主要是玉米地，在灾难发生时长满成熟的茎秆，并在数天干燥天气后着火。……在三月炎热的阳光下，除了人的生命外，所有生命都繁盛；草木勇敢地挺立，要抹去他的杰作，云雀看不见地尖声鸣叫，灵活、深色的鱼在桥拱下游弋。
+
+在死去的村庄下方，山谷开阔，群山退去且较低；但在它们之间，目之所及，树木仍然焦黑无生命。沿着小溪两侧，火焰无情地横扫；从这片土地被灼烧的彻底程度判断，西奥多认为这曾主要是麦田，在灾难发生时长满成熟的茎秆，并在数天干燥天气后着火。……在三月炎热的阳光下，除了人的生命外，所有生命都繁盛；草木勇敢地挺立，要抹去他的杰作，云雀看不见地尖声鸣叫，灵活、深色的鱼在桥拱下游弋。
 
 ===Original===
 He went only a yard or two beyond the end of the bridge﻿—having, as the sun warned him, reached the limit of distance he could well accomplish if he was to return to the camp by nightfall. On his way back through the village he fought with his repugnance to the grinning company of the dead and turned into one of the silent houses that stood open for any man to enter. Though the dead still dwelt there﻿—stricken down, on the day of disaster before they could reach the open air﻿—there were the usual abundant traces that living men had been there before him; the door had been forced and rooms littered and fouled in the frequent search for clothing and food. All the same, in the hugger-mugger on a kitchen floor he found treasure of string and stuffed the blanket-bag slung over his back with odds and ends of rusting hardware; finally mounting to the floor above the kitchen where, at the head of the staircase, an open door faced him and beyond it a chest of drawers. The drawers had been pulled out and emptied on the floor; what remained of their contents was a dirty litter, sodden by rain when it drove through the window and browned with the dust of many months, and it was not until Theodore had picked up a handful of the litter that he saw it was composed of women’s trifles of underwear. What he held was a flimsy bodice made of soiled and faded lawn with a narrow little edging of lace.
@@ -1595,19 +1621,20 @@ It was well past dusk when he trudged up the path that led to the camp and found
 "Wrong again," he rejoined, amused by the contempt in her voice. She was still contemptuous when he opened his bag and tossed her a dingy bundle; but as she disentangled it, saw lace and embroidery, she brightened suddenly and knelt down to examine in the firelight; while the sight of the cracked hand-glass brought an instant "Oh!" followed by intent contemplation and much patting and twisting of hair.
 
 ===Chinese===
-天色早已暗下来，他沿着通往营地的小路跋涉而上，发现艾达（Ada）在矮树林边上守望着，独自面对黑暗令她不安。
 
-"你可够久的，"她闷闷不乐地埋怨道，"一整天——打吃过早饭起。我都开始想你是不是迷路了，我一个人坐在这儿听那些猫头鹰叫，气得不行。我讨厌它们那恶心的尖叫；浑身起鸡皮疙瘩。"
+天色早已暗下来，他沿着通往营地的小路跋涉而上，发现艾达在矮树林边上守望着，独自面对黑暗令她不安。
 
-"别在意，"他安慰她，"到火堆这边来。我给你带了样东西——一份礼物。"
+“你可够久的，”她闷闷不乐地埋怨道，“一整天——打吃过早饭起。我都开始想你是不是迷路了，我一个人坐在这儿听那些猫头鹰叫，气得不行。我讨厌它们那恶心的尖叫；浑身起鸡皮疙瘩。”
 
-"土豆？"艾达猜道，仍然不高兴。
+“别在意，”他安慰她，“到火堆这边来。我给你带了样东西——一份礼物。”
 
-"这次不是土豆，"他告诉她，"比蔬菜好——穿的东西。"
+“土豆？”艾达猜道，仍然不高兴。
 
-"穿的东西，"她毫无热情地重复了一遍，"我猜又是条旧毯子吧！"
+“这次不是土豆，”他告诉她，“比蔬菜好——穿的东西。”
 
-"又猜错了，"他答道，被她语气中的轻蔑逗乐了。他打开袋子，扔给她一个灰扑扑的包裹时，她仍是一脸不屑；但当她解开包裹，看到蕾丝和刺绣时，顿时来了精神，跪下来在火光下细看；而那面有裂纹的手镜更让她发出一声"噢！"，紧接着便是专心致志的端详，以及不断地抚弄和扭绞头发。
+“穿的东西，”她毫无热情地重复了一遍，“我猜又是条旧毯子吧！”
+
+“又猜错了，”他答道，被她语气中的轻蔑逗乐了。他打开袋子，扔给她一个灰扑扑的包裹时，她仍是一脸不屑；但当她解开包裹，看到蕾丝和刺绣时，顿时来了精神，跪下来在火光下细看；而那面有裂纹的手镜更让她发出一声“噢！”，紧接着便是专心致志的端详，以及不断地抚弄和扭绞头发。
 
 ===Original===
 Theodore dished supper while she sat and pondered her reflection; and even while she ate hungrily she had eyes and thoughts for nothing but her new possessions. Some were what he had taken them to be—underclothes, for the most part of an ordinary pattern; but mingled with the plainer linen articles were one or two more decorative, lace collars and the like, and it was on these, dingy as they were, that she fell with delight that was open and audible. He watched her curiously when, for the first time since he had known her, he saw her mouth widen in a smile. She was no longer inert, the sullen, lumpish Ada, she was critical, interested, alive; she fingered her treasures, she smoothed them and made guesses at their price when new; she held them up, now this way, now that, for his admiration and her own. Finally, while Theodore stretched his tired length by the camp fire, she ran off to her shelter for a broken scrap of comb; and when he looked up, a few minutes later, she was posing self-consciously before the hand-glass, with hair newly twisted and a dirty scrap of lace round her neck.… She was another woman as she sat with her rags arranged to show her new frippery; tilting the hand-mirror this way and that and twitching now at the collar and now at her straying ends of hair.
@@ -1621,11 +1648,10 @@ Lying stretched on an arm by the fire, he watched her little feminine antics, am
 She pouted "You might tell me," glancing at him from under her lashes; then, as he still persisted in refusal, slapped him on the shoulder for an obstinate boy, turned her back and pretended to sulk. He returned the slap—she expected it and giggled; the next move in the game was his catching of her wrist as she raised her hand for a rejoinder—and for a moment they wrestled inanely, after the fashion of Hampstead Heath.… As he let her go, it dawned on him that this was flirtation as she knew it.
 
 ===Chinese===
+
 他一条胳膊撑着躺在火边，看着她那些女性的小把戏，觉得有趣，也由此暂时忘却了自己；他意识到在此之前自己几乎从未把她当作一个女人来想，在他眼里她几乎只是一头牲畜、一个需要引导和喂养的生灵；而她一个劲儿地缠着他，要他带她去找到那些宝贝的那所房子，看看里面还有没有更多。他不想用那些东西骇人的来历来扫她兴；所以，尽管她撒娇央求得明明白白，他还是固执地拒绝了。……那房子很远，他告诉她——远得她不想走那么远的路；然而她依然坚持，甚至表示长途跋涉也在所不辞，他便编起了谎，解释说那房子状况危险——摇摇欲坠、破败不堪、随时可能倒塌——为了她好，他不会说它在哪里，免得她经不住诱惑去冒闯入的险。
 
-她撅着嘴说"你就告诉我嘛"，从睫毛底下瞟了他一眼；见他仍然拒绝，便拍了他肩膀一下，骂他是个倔小子，转过身去假装生气。他也回拍了她一下——她料到了，咯咯地笑了；游戏的下一步是他抓住了她举起来要还击的手腕——两人有那么一会儿像在汉普斯特德荒野（Hampstead Heath）上那样无聊地扭打起来。……他松开她时，恍然大悟——这就是她所知道的调情。
-
----
+她撅着嘴说“你就告诉我嘛”，从睫毛底下瞟了他一眼；见他仍然拒绝，便拍了他肩膀一下，骂他是个倔小子，转过身去假装生气。他也回拍了她一下——她料到了，咯咯地笑了；游戏的下一步是他抓住了她举起来要还击的手腕——两人有那么一会儿像在汉普斯特德荒野（Hampstead Heath）上那样无聊地扭打起来。……他松开她时，恍然大悟——这就是她所知道的调情。
 
 ===Original===
 It did not take long for him to realize that they stood to each other, from that night on, in a new and more difficult relation; from foundling and guardian, the leader and led, they had developed into woman and man. For a time fear and hunger had suppressed in Ada the consciousness of sex—which a yard or two of lace and the possession of a hand-glass had revived. Once revived, it coloured her every action, gave meaning to her every word and glance; so that, day by day and hour by hour, the man who dwelt beside her was reminded of bodily desire.
@@ -1637,9 +1663,10 @@ So soon as the next night he saw the result as inevitable; the outcome of life r
 He put the thought from him and once more turned over and slept.
 
 ===Chinese===
+
 没过多久他就意识到，从那一夜起，他们之间的关系已步入了一个新的、更艰难的阶段；从弃儿与守护者、引领者与追随者，他们已演变为女人与男人。有一段时间，恐惧和饥饿在艾达心中压抑着性意识——而一两码蕾丝和一面手镜又将它唤醒了。一旦苏醒，它便浸染了她的每一个举动，赋予她的每一句话和每一个眼神以含义；日复一日、时复一时，住在她身旁的这个男人都被提醒着肉体的欲望。
 
-一天夜里她离开后，他躺着凝视火光，直面这个局面，不知她是否看清了自己正在滑向何方？也许看清了——也许没有；她只是凭本能行事，出于习惯。在他看来（他确信），男人就是用来调情的对象；一种笨拙的挑逗欲望的企图是她唯一知道的交谈方式。……如今她重新成了一个女人——不再只是茫然的痛苦和空瘪的胃——她不可避免地滑回了工厂时代那些咯咯笑着的诱惑手段，滑回了那些已深入骨髓的习惯。……结果会怎样？……他把这个念头推开，翻了个身，疲惫至极地睡去了。
+一天夜里她离开后，他躺着凝视火光，直面这个局面，不知她是否看清了自己正在滑向何方？也许看清了——也许没有；她只是凭本能行事，出于习惯。在她看来（他确信），男人就是用来调情的对象；一种笨拙的挑逗欲望的企图是她唯一知道的交谈方式。……如今她重新成了一个女人——不再只是茫然的痛苦和空瘪的胃——她不可避免地滑回了工厂时代那些咯咯笑着的诱惑手段，滑回了那些已深入骨髓的习惯。……结果会怎样？……他把这个念头推开，翻了个身，疲惫至极地睡去了。
 
 到了第二天晚上，他就已经看到了那不可避免的结果；那是生活沦为纯粹的动物生存、朝夕相对、与世隔绝、日日被性意识所占据的必然结局。如果他们继续在一起——他们怎么可能不继续在一起？——那只是时间问题，至多数周，或许数日甚至数小时。……他撑起身，在夜色中望向那间遮蔽和庇护着艾达的原木棚屋，不知她是否也醒着。如果醒着，她想的肯定是他；也许她同样知道这只是时间问题。也许——也许她只是顺其自然，跟随本能。……他发现自己在想：如果她睁开眼睛，发现他站在她棚屋的入口处，发现他正俯身向她……现在？
 
@@ -1657,13 +1684,14 @@ With the morning it seemed further off, less inevitable; the sun was hidden behi
 She giggled again—more faintly, more nervously—as she yielded to the pull of his fingers and sat down; offering no protest when, instead of releasing her arm, he drew it through his own and held it pressed to his side.… It was a windless night, very silent; no sound but the rush of the little stream below them, now and then a bird-cry and the snap and crackle of their fire. Once or twice Ada tried talking—of a hooting owl, of a buzzing insect—for the sake, obviously, of talking, of hearing a voice through the silence; but as he answered not at all, or by monosyllables, her forced little chatter died away. Even if the thought was not conscious, he knew she was his for the taking.
 
 ===Chinese===
+
 到了早晨，那件事似乎更远了，不那么势在必行了；太阳隐没在灰蒙蒙的湿雾后面，艾达哆哆嗦嗦、迷迷糊糊地走进阴冷不适的天气里，心情沮丧，无心施展女性的媚态。一天的劳作——必要的砍柴和同样必要的为食物储备而捕鱼——把他的思绪引入了别的方向，直到傍晚坐在火堆旁——暖和了、吃饱了、歇够了，没有事务分心——他才重新意识到，甚至更强烈地意识到，他们之间的态度和交往已发生了变化。一种新的东西，一种期待，已经悄悄渗入其中；一种兴奋与拘束。当他们的手偶然碰到时，他们注意到了，立刻变得不自在；当一阵沉默降临，艾达便尴尬、不自在，明显地努力用她那毫无意义的咯咯笑声来打破沉默。当他们的目光相遇时，她的便垂下去，望向别处。……当她终于起身道晚安时，他确信她也知道了。既然双方都知道，结局已不可避免、确定无疑。……
 
-"你这就要走了，"他说——一边奇异地笑着抓住了她的手腕。
+“你现在还不能走，”他说——一边奇异地笑着抓住了她的手腕。
 
-"天晚了——我困了，"她傻笑着推辞；但并没有把手腕从他手中抽出来的意思。
+“天晚了——我困了，”她傻笑着推辞；但并没有把手腕从他手中抽出来的意思。
 
-"别胡说了，"他告诉她，"还早呢——你待在火边更好。坐下来再陪我一会儿。"
+“别胡说了，”他告诉她，“还早呢——你待在火边更好。坐下来再陪我一会儿。”
 
 她又咯咯地笑了——更轻了、更紧张了——顺着他手指的拉力坐了下来；当他没有放开她的手臂，而是将它挽入自己臂弯、紧贴在身侧时，她也没有抗议。……那是一个无风的夜晚，万籁俱寂；除了脚下小溪的潺潺流水、偶尔的鸟鸣和篝火的噼啪声，别无他响。艾达试了几次开口说话——谈一只咕咕叫的猫头鹰、一只嗡嗡叫的虫子——显然只是为了说话，为了在寂静中听到一个声音；但他要么根本不答，要么只用单音节敷衍，她那勉强的闲聊便渐渐消散了。即便他并非有意如此，他也知道，她已是唾手可得。
 
@@ -1679,15 +1707,16 @@ Man civilized is various, divided from his kind by many barriers—of taste, of 
 He said "You!" … and laughed oddly again.
 
 ===Chinese===
-她的手臂挽在他的臂弯里——她的身体紧贴着他，近得能感受到她急促的呼吸——他坐着凝视火光；而到了最后，当那不可避免之事即将完成时，一个纤细的记忆飘入了他的脑海——那个他曾渴望过的女人。菲莉达（Phillida），一个不可能的幻影，从一段消逝的存在中探出身来，如同少女从天堂探出身来；他用文明的、艺术家的眼睛看着眼前这个唾手可得的女人。……艾达感觉到他握着她手臂的力道松了，感觉到他在她倚靠的肩膀的压力下微微退缩。
 
-"怎么了？"她问道——不安地；也许是她那熟悉的声音把他拉回了原始的现实。火光的辉映，头顶那穹隆般的黑暗夜幕；其下两个生灵，一男一女，与自然独处，只受本能法则的支配。……一个死去的世界、一个死去的女人的幻影消散了，他不再用文明人挑剔的眼光来看待一切。
+她的手臂挽在他的臂弯里——她的身体紧贴着他，近得能感受到她急促的呼吸——他坐着凝视火光；而到了最后，当那不可避免之事即将完成时，一个纤细的记忆飘入了他的脑海——那个他曾渴望过的女人。菲莉达，一个不可能的幻影，从一段消逝的存在中探出身来，如同少女从天堂探出身来；他用文明的、艺术家的眼睛看着眼前这个唾手可得的女人。……艾达感觉到他握着她手臂的力道松了，感觉到他在她倚靠的肩膀的压力下微微退缩。
+
+“怎么了？”她问道——不安地；也许是她那熟悉的声音把他拉回了原始的现实。火光的辉映，头顶那穹隆般的黑暗夜幕；其下两个生灵，一男一女，与自然独处，只受本能法则的支配。……一个死去的世界、一个死去的女人的幻影消散了，他不再用文明人挑剔的眼光来看待一切。
 
 文明的人各不相同，被许多屏障隔开——品味、言语、思维习惯和教养；而像野兽一样生活的人则被裁成同一种样式，他那简单需求和欲望的样式。……温热的肩膀紧贴着他，他将它搂得更紧了；他是在一个充满辛劳和本能的世界中的男人——在四季中流汗、疲累。他的痛苦是肉体的，他的欢愉是肉体的……而在这黑夜中与一个伴侣独处。
 
-"喂，你这是干嘛？"她问道，假装抗议，他的手绕过她的头，将她的脸颊贴上他的嘴唇。
+“喂，你这是干嘛？”她问道，假装抗议，他的手绕过她的头，将她的脸颊贴上他的嘴唇。
 
-他说"你！"……又奇异地笑了起来。
+他说“你！”……又奇异地笑了起来。
 
 ## XIII / 第十三章
 
@@ -1699,13 +1728,12 @@ Her conscience, in the matter of legal and religious observance, was not unduly 
 Theodore, being male, was not troubled by her abstract longings for the minor dignities of matrimony—and, expecting little from his married life, it could not bring him disillusion. Ada might have fancied that what stirred in her was love; he had always known himself moved by a physical instinct only. Thus of the pair he was the less to be pitied when the increased familiarity of their life in common brought its necessary trouble in the shape of friction—revealing the extent of their unlikeness and even, with time, their antagonism. One of the results of her vague but ever-present sense of grievance, her lasting homesickness for a world that had crumbled, was a lack of interest in the world as it was and a reluctance to adapt herself to an environment altogether hateful; hence, on Theodore's side, a justified annoyance at her continued want of resource and the burdensome stupidity which threw extra labour on himself.
 
 ===Chinese===
-他们迅速而平淡地安定下来，进入了婚姻状态，而这种状态并未给他们此前共同的生活带来任何立即的改变——除了一点。婚姻——没有戒指，没有先前的订婚仪式，没有婚礼庆典、蜜月旅行、乔迁新居和朋友们的评头论足——竟然出奇地简单，而恰恰因为这份简单，令人失望——至少对艾达（Ada）来说是如此。
+
+他们迅速而平淡地安定下来，进入了婚姻状态，而这种状态并未给他们此前共同的生活带来任何立即的改变——除了一点。婚姻——没有戒指，没有先前的订婚仪式，没有婚礼庆典、蜜月旅行、乔迁新居和朋友们的评头论足——竟然出奇地简单，而恰恰因为这份简单，令人失望——至少对艾达来说是如此。
 
 在遵守法律和宗教礼仪这方面，她的良心并不特别敏感，而她那些尚未成形的顾虑——关于他们的结合缺乏法律或宗教的认可——也很容易被丈夫的一番保证化解：在一个没有教堂或登记处的世界里，他们已经是尽可能真正地结了婚。比起证书或祝福，她更怀念的是婚礼的全套行头和伴随而来的排场，那一直被她视为人生巅峰的时刻；她的面纱、她的花束、她的伴娘团、她的重要性！……当她背靠树干坐着，百无聊赖地对斑驳的阳光或叶脉的纹理视而不见时，她会在失落的内心深处渴望那本该属于她的婚后居所——那间俗气的小客厅；将那不可能存在的华丽陈设与她遮风避雨的破旧屋顶作着对比。那间俗气、乏味、憋闷的小房间，她本该在那儿摆放结婚礼物、展示她的照片，并向朋友们炫耀新婚的荣耀……那才是她所理解的婚姻；被提升的重要性、为人妇的尊严的展示。然而现实却是一桩引不起任何嫉妒、激不起任何玩笑、除了当事人外无人在意的婚姻；身处一成不变的环境，一成不变的不适——身为在人群中长大的她，从中看不到多少美，也看不出任何意义；在频繁的孤独和她那热爱喧闹的灵魂所厌恶的寂静中度过；夜晚陪伴着一个疲惫的男人，而她做妻子的身份对他而言不过是肉体关系。
 
-身为男人，西奥多（Theodore）并不为她那些对婚姻细微尊严的抽象渴望所困扰——而且，他对自己的婚姻生活期望甚少，也就不会带来幻灭。艾达也许曾幻想心中涌动的是爱情；而他一直清楚自己不过是被身体本能所驱动。因此，当共同生活中日益增长的亲密不可避免地带来了摩擦——暴露出他们之间的巨大差异，甚至随着时间推移而产生的敌意时——在这对夫妻中，他是更不值得同情的那个。她那模糊却始终存在的不满感，她对那个已崩塌世界的持久乡愁，其结果之一便是对现实世界的兴趣匮乏，以及不愿适应一个完全可憎的环境；因此，从西奥多的角度来看，他有理由对她持续的无能和那增添他额外劳苦的沉重愚钝感到恼火。
-
-她是个彻底无助的女人；像城市里被分工塑造出来的专家一样无助。乡村对她来说，不过是可以坐着旅游大巴、在酒吧方便停靠的地方。一生都在人群中度过的她，是一个不完整、未发育的个体；她与人群一起上学，一起工作，分享人群的喧嚣和现成的娱乐；很可能在红色毁灭降临之前，她根本想象不到其他的存在方式……离开学校后，她进了一家细绳工厂，在那里靠日复一日、年复一年地操作一台专门生产细麻绳的机器，换来一份相当不错的工资。学会了轻松操作那台机器后，生活就再没什么可教她的了，发展也就停滞了。她的饭食大多从工厂食堂、廉价餐馆或市政厨房不费事地获得；因此她的家务活很少——每天草草打扫一下卧室（常常省略），偶尔修补一件买来的成衣。自上学以来，她的读物只有小说，而且对此也并不十分着迷，通常更喜欢更有陪伴感的娱乐——看电影、与闺蜜闲聊、以及或明或暗的打情骂俏。二十三岁那年（灾难降临时），她是一个丰满、无用而聒噪的年轻女人——心地不坏，但脑袋空空；既不会煮土豆，也对任何不直接关系到她自身的事物提不起兴趣。
+身为男人，西奥多并不为她那些对婚姻细微尊严的抽象渴望所困扰——而且，他对自己的婚姻生活期望甚少，也就不会带来幻灭。艾达也许曾幻想心中涌动的是爱情；而他一直清楚自己不过是被身体本能所驱动。因此，当共同生活中日益增长的亲密不可避免地带来了摩擦——暴露出他们之间的巨大差异，甚至随着时间推移而产生的敌意时——在这对夫妻中，他是更不值得同情的那个。她那模糊却始终存在的不满感，她对那个已崩塌世界的持久乡愁，其结果之一便是对现实世界的兴趣匮乏，以及不愿适应一个完全可憎的环境；因此，从西奥多的角度来看，他有理由对她持续的无能和那增添他额外劳苦的沉重愚钝感到恼火。她是个彻底无助的女人；像城市里被分工塑造出来的专家一样无助。乡村对她来说，不过是可以坐着旅游大巴、在酒吧方便停靠的地方。一生都在人群中度过的她，是一个不完整、未发育的个体；她与人群一起上学，一起工作，分享人群的喧嚣和现成的娱乐；很可能在红色毁灭降临之前，她根本想象不到其他的存在方式……离开学校后，她进了一家细绳工厂，在那里靠日复一日、年复一年地操作一台专门生产细麻绳的机器，换来一份相当不错的工资。学会了轻松操作那台机器后，生活就再没什么可教她的了，发展也就停滞了。她的饭食大多从工厂食堂、廉价餐馆或市政厨房不费事地获得；因此她的家务活很少——每天草草打扫一下卧室（常常省略），偶尔修补一件买来的成衣。自上学以来，她的读物只有小说，而且对此也并不十分着迷，通常更喜欢更有陪伴感的娱乐——看电影、与闺蜜闲聊、以及或明或暗的打情骂俏。二十三岁那年（灾难降临时），她是一个丰满、无用而聒噪的年轻女人——心地不坏，但脑袋空空；既不会煮土豆，也对任何不直接关系到她自身的事物提不起兴趣。
 
 ===Original===
 There were moments when she irritated Theodore intensely by her infantile helplessness and the blunders that resulted therefrom, by her owlish stupidity in the face of the new and unfamiliar. And there were moments when, for that very owlishness, he pitied her with equal intensity, realizing that his own loss, his daily wretchedness, was a small thing indeed beside hers. The ruin of a world could not rob him utterly of his heritage of all the ages; part of that heritage no ruin could touch, since he had treasure stored in his heart and brain for so long as his memory should last. But for Ada, whose world had been a world of cheap finery, of giggling gossip and evenings at the cinema, there remained from the ages—nothing. Gossip and cinemas, flowered hats and ribbon-trimmed camisoles—they had left not a wrack, save regret, for her mind to feed on.… As the workings of her vacant little soul were laid bare to him, he understood how dreadful was its plight; how pitiably complete must be the blankness of a life such as hers, bereft of the daily little personal interests wherein had been summed up a world. She—unhandy, unresourceful, superficial—was one of the natural and inevitable products of a mechanical civilization; which, in saving her trouble, had stunted her, interposing itself between primary cause and effect. Bread, to her, was food bought at a counter—not grown with labour in a field; the result not of rain, sun and furrow, but of sixpence handed to a tradesman. And cunning men of science had wrestled with the forces of nature that she might drop a penny in the slot for warmth or suck sweets with her "boy" at the pictures.
@@ -1715,7 +1743,8 @@ He guessed her a creature who had always lived noisily, a babbler whom even his 
 The sight often moved him to pity; but he cast about in vain for a means of allaying her sodden and persistent discontent. Once or twice he attempted to awaken her interest by explaining, as he would have explained to a child, the movements of nightly familiar stars, the habits of birds or the process of growth in vegetation. These things, as he took care to point out, now concerned her directly, were part of the round of her existence; but the fact had no power to stimulate a mind which had been accustomed to accept, without interest or inquiry, the marvels of mechanical science. She carried over into her new life the same lack of curiosity which had characterized her dealings with the old; she was no more alive to the present phenomena of the open field than to the past phenomena of the electric switch, the petrol-engine or the gas-meter.… And the workings of the gas-meter at least had been pleasant—while the workings of raw nature repelled her. Thus Theodore's only reward for his attempt at education was a bored, inattentive remark, to the effect that she had heard her teacher say something like that at school.
 
 ===Chinese===
-有些时候，她那孩子般的无助和由此产生的失误，她面对新奇陌生事物时的愚钝，让西奥多恼怒不已。还有些时候，正是这份愚钝让他对她产生了同等强烈的同情，意识到自己的损失、他每日的痛苦，与她的相比实在微不足道。世界的毁灭无法剥夺他全部的世代遗产；那部分遗产是任何毁灭都无法触及的，只要他的记忆尚存，他就拥有贮藏在心脑中的宝藏。但对于艾达来说，她的世界曾是一个廉价饰品、咯咯笑语和电影之夜的世界——世代留下的，什么都没有。闲聊和电影、印花帽子和丝带装饰的内衣——它们没有留下任何遗存供她的心灵滋养，除了遗憾……当她那空虚的小灵魂的运作被他看穿时，他理解了她的处境有多么可怕；像她这样的人生，其空白是多么令人怜悯地彻底，失去了那些曾汇聚成一个世界的日常个人小趣味。她——笨拙、缺乏应变力、肤浅——是机械文明自然而然且不可避免的产物；这种文明在为她省去麻烦的同时，也使她发育不良，在原始的因果之间横加干预。面包对她而言，是在柜台买来的食物——不是在田地里辛勤劳作生长出来的；不是雨水、阳光和犁沟的成果，而是交给商贩六便士换来的。狡黠的科学家们与自然力量搏斗，只是为了让她能在投币口投一枚便士取暖，或在电影院里与她的"男友"一起吮吸糖果。
+
+有些时候，她那孩子般的无助和由此产生的失误，她面对新奇陌生事物时的愚钝，让西奥多恼怒不已。还有些时候，正是这份愚钝让他对她产生了同等强烈的同情，意识到自己的损失、他每日的痛苦，与她的相比实在微不足道。世界的毁灭无法剥夺他全部的世代遗产；那部分遗产是任何毁灭都无法触及的，只要他的记忆尚存，他就拥有贮藏在心脑中的宝藏。但对于艾达来说，她的世界曾是一个廉价饰品、咯咯笑语和电影之夜的世界——世代留下的，什么都没有。闲聊和电影、印花帽子和丝带装饰的内衣——它们没有留下任何遗存供她的心灵滋养，除了遗憾……当她那空虚的小灵魂的运作被他看穿时，他理解了她的处境有多么可怕；像她这样的人生，其空白是多么令人怜悯地彻底，失去了那些曾汇聚成一个世界的日常个人小趣味。她——笨拙、缺乏应变力、肤浅——是机械文明自然而然且不可避免的产物；这种文明在为她省去麻烦的同时，也使她发育不良，在原始的因果之间横加干预。面包对她而言，是在柜台买来的食物——不是在田地里辛勤劳作生长出来的；不是雨水、阳光和犁沟的成果，而是交给商贩六便士换来的。狡黠的科学家们与自然力量搏斗，只是为了让她能在投币口投一枚便士取暖，或在电影院里与她的“男友”一起吮吸糖果。
 
 他猜想她是一个总在喧闹中生活的生物，一个喋喋不休的话痨，即使在他沉默寡言的时候，如果她有话可说，他也不会让她闭嘴；但在那个她与他共享的孤寂世界里，她被它震慑住了，被它的沉寂压得喘不过气，为她那唯一的表达方式——闲扯——找不到多少话题。在广袤天空的宁静与辽阔之下，她渴望那种排斥一切辽阔与宁静的生活；她悲伤中最深重的悲伤，是对微不足道的、毫无意义的噪音和小小的个人刺激的无助的、无休止的渴求……有时候，夜晚他们围坐在炉火旁，他会看到她的脸在空白而阴郁中显得可怜；她的眼睛从炉火的光芒游移到火焰之外的黑暗，又从黑暗回到光芒。试图——或者他这样想象——从过去那些无聊往事和漫无目的、转瞬即逝的事件的片段记忆中，拼凑出某种内在生活！
 
@@ -1743,11 +1772,12 @@ The irritation came to a head one afternoon in the early days of autumn when, wi
 The suspicion that lay at the back of the refusal infuriated him: it was suddenly intolerable to be followed and spied on, and he lost his temper badly. The rough-tongued vehemence of his anger surprised himself as much as it frightened his wife; he swore at her, threatened to duck her in the stream, and poured out his grievances abusively. What good was she?—a clog on him, who could not even tend a fire, a helpless idiot who had to be waited on, a butterfingered idler without brains! Let her do what he told her and make herself of use, unless she wanted to be turned out to fend for herself.… Much of what he said was justified, but it was put savagely and coarsely; and when—cowed, perhaps, by the suggestion of a ducking—Ada had taken to her heels in tears, he was remorseful as well as surprised at his own vehemence. He had not known himself as a man who could rail brutally and use threats to a woman; the revelation of his new possibilities troubled him; and when, towards sundown, he gathered up his meagre prey and stepped out homeward, it was with the full intention of making amends to Ada for the roughness of his recent outburst.
 
 ===Chinese===
+
 愤怒在一个初秋的午后达到了顶点。他运气持续不佳，在离家大约一英里的地方钓鱼。多种原因共同引发了这场爆发；对冬季补给日益增长的忧虑，因前一晚发现他的蔬菜储备中有相当一部分已经坏掉且散发恶臭而加剧；几个小时的钓鱼一无所获；还有大风的恶劣天气，让他蜷缩在水边瑟瑟发抖。中午过后天气更加恶化，大风带来了雨水——一场冰冷的斜雨迫使他匆匆赶往艾达从早上起就躲藏的那片树丛。看到她坐在那儿盯着他——毫无意义地警戒着，白费力气地发着抖——他突然猛烈地恼火起来；雨一停，他就厉声转向她，命令她立刻回家。她要把炉火烧旺，熊熊的炉火——他到傍晚会浑身湿透冻僵。她要把水烧开，这样他一带回食材，饭马上就能做……他说话时，她用探究的、不信任的阴沉目光看着他；然后，确信他是认真的，她半站起身——只是，又犹豫了一会儿，便滑回原来的位置，背靠着一棵山毛榉的树干。
 
-"我不想走，"她固执地说，"我就要待在这儿。我看不出我有什么不该待在这儿的。你干嘛想赶我走？"
+“我不想走，”她固执地说，“我就要待在这儿。我看不出我有什么不该待在这儿的。你干嘛想赶我走？”
 
-拒绝背后的猜疑激怒了他：被跟踪和监视突然变得无法忍受，他勃然大怒。他那粗野而激烈的情绪爆发既吓到了他自己，也吓到了他的妻子；他咒骂她，威胁要把她扔到溪水里，还粗暴地倾泻着他的不满。她有什么用？——一个拖累，连火都看不好，一个需要人伺候的无用白痴，一个笨手笨脚、没脑子的闲人！让他告诉她做什么她就做什么，干点有用的事，不然就让她滚出去自生自灭……他说的话很多是有道理的，但表达方式却粗暴而粗鄙；当艾达——或许是被扔进水里的威胁吓住了——含着眼泪跑开时，他既后悔又为自己的激烈感到惊讶。他不知道自己竟是一个能对女人恶语相向、以暴力相威胁的人；对自己新暴露的可能性感到不安；当傍晚时分，他收拾好少得可怜的渔获往家走时，心中已完全打算向艾达为刚才粗暴的爆发做出补偿。
+拒绝背后的猜疑激怒了他：被跟踪和监视突然变得无法忍受，他勃然大怒。他那粗野而激烈的情绪爆发既吓到了他自己，也吓到了他的妻子；他咒骂她，威胁要把她扔到溪水里，还粗暴地倾泻着他的不满。她有什么用？——一个拖累，连火都看不好，一个需要人伺候的无用白痴，一个笨手笨脚、没脑子的闲人！让她照他的吩咐去做，干点有用的事，不然就让她滚出去自生自灭……他说的话很多是有道理的，但表达方式却粗暴而粗鄙；当艾达——或许是被扔进水里的威胁吓住了——含着眼泪跑开时，他既后悔又为自己的激烈感到惊讶。他不知道自己竟是一个能对女人恶语相向、以暴力相威胁的人；对自己新暴露的可能性感到不安；当傍晚时分，他收拾好少得可怜的渔获往家走时，心中已完全打算向艾达为刚才粗暴的爆发做出补偿。
 
 ===Original===
 His path took him through a copse of brushwood into what had been a cart-track; now grass-grown and crumbling between hedges that straggled and encroached. The wind, rising steadily, was sweeping ragged clouds before it and as he emerged from the shelter of the copse he was met by a stinging rain. He bent his head to it, in shivering discomfort, thrusting chilled hands under his cloak for warmth and longing for the blaze and the good warm meal that should thaw them; he had left the copse a good minute behind him when, from the further side of the overgrown hedge, he heard sudden rending of brambles, a thud, and a human cry. A yard or two on was a gap in the hedge where a gate still swung on its hinges; he rushed to it, quivering at the thought of possibilities—and found Ada struggling to her knees!
@@ -1757,11 +1787,12 @@ She began to cry loudly when she saw him, like a child caught in flagrant transg
 In contact with her stubborn folly his repentance and kindly resolutions were forgotten; he cut short her bid for sympathy with a curt "Get along with you," caught her by the arm and started her with a push along the road—too angry to notice that, for the first time, he had handled her with actual violence. Then, bending his head to the sweep of the rain, he strode on, leaving her to follow as she would.
 
 ===Chinese===
+
 他的小径穿过一片灌木丛，进入一条昔日的车辙道；如今杂草丛生，两侧歪斜蔓延、不断侵入的树篱之间路面破碎不堪。风越刮越猛，将破碎的云层向前推卷，当他从灌木丛的遮蔽处走出来时，迎面扑来一阵刺骨的冷雨。他低头迎着雨水，在发抖的不适中将冰冷的双手揣进斗篷里取暖，渴望着那堆炉火和那顿能让他暖和过来的热饭；离开灌木丛大约一分钟后，他从那道荒草丛生的树篱另一侧，突然听到了荆棘的撕裂声、一声闷响和一声人的喊叫。一两码外，树篱上有一处缺口，一扇门还在铰链上晃荡；他冲向那扇门，想到各种可能性而浑身颤抖——发现艾达正挣扎着跪起来！
 
-看到他，她开始大声哭泣，像个当场被抓住的顽童；一边嚎啕大哭，一边用愤怒的泪水抗议着说"她不想被使来唤去"和"她就是要待在她喜欢的地方！"他很快便明白，她之前的逃跑不过是装样子，事实上她一直裹在可笑的猜疑中发着抖，在灌木丛的掩护后整个下午都在窥视着他——部分是为了有人作伴，但主要是为了确认他确实还在。看到他收拾渔具往家走，她试图偷偷超过他；沿着树篱另一边跑着，希望能在他到营地之前把火灰吹旺，避免他再次爆发。一个意想不到的兔子洞绊住了她匆忙的脚步，导致了这场灾难和暴露；她笨拙地试图利用这场不幸，揉着腿抱怨自己受了伤。
+看到他，她开始大声哭泣，像个当场被抓住的顽童；一边嚎啕大哭，一边用愤怒的泪水抗议着说“她不想被使来唤去”和“她就是要待在她喜欢的地方！”他很快便明白，她之前的逃跑不过是装样子，事实上她一直裹在可笑的猜疑中发着抖，在灌木丛的掩护后整个下午都在窥视着他——部分是为了有人作伴，但主要是为了确认他确实还在。看到他收拾渔具往家走，她试图偷偷超过他；沿着树篱另一边跑着，希望能在他到营地之前把火灰吹旺，避免他再次爆发。一个意想不到的兔子洞绊住了她匆忙的脚步，导致了这场灾难和暴露；她笨拙地试图利用这场不幸，揉着腿抱怨自己受了伤。
 
-面对她这执拗的愚蠢，他的悔意和善意的决心都被抛在了脑后；他用一句冷淡的"走你的吧"打断了她博取同情的企图，抓住她的胳膊推了她一把让她上路——气得没注意到，这是他第一次真正对她动了粗。然后，他低下头迎着横扫而来的雨水，大步走开，留她自行跟上。
+面对她这执拗的愚蠢，他的悔意和善意的决心都被抛在了脑后；他用一句冷淡的“走你的吧”打断了她博取同情的企图，抓住她的胳膊推了她一把让她上路——气得没注意到，这是他第一次真正对她动了粗。然后，他低下头迎着横扫而来的雨水，大步走开，留她自行跟上。
 
 ===Original===
 Perhaps her leg really pained her, perhaps she judged it best to keep her distance from his wrath; at any rate she was a hundred yards or more behind him when he reached the camp and, stirring the ashes that should have been a fire, found only a flicker alive. He cursed Ada's idiocy between his chattering teeth as he set to work to rekindle the fire; his hands shaking, half from anger, half from cold, as he gathered the fuel together. When, after a long interval of coaxing and cursing, the flame quivered up into the twilight, it showed him Ada sitting humped at the entrance to their shelter; and at sight of her, inert and watching him—watching him!—his wrath flared sudden and furious.
@@ -1775,13 +1806,14 @@ She began to whimper, "You're crool to me!"—and repeated her parrot-like burde
 He was wearied, thwarted, wet through and unfed since the morning; baulked of fire and a meal by the folly that had irked him for days; a man living primitively, in contact with nature and brought face to face with the workings of the law of the strongest. It chanced that she had lumped herself down by the bundle of osier-rods he had laid together for his basket-making; so that when he gripped her by the nape of the neck a weapon lay ready to his hand. He used it effectively, while she wriggled, plunged and howled; there was nothing of the Spartan in her temperament, and each swooping stroke produced a yell. He counted a dozen and then dropped her, leaving her to rub and bemoan her smarts while he filled the cookpot at the stream.
 
 ===Chinese===
+
 也许她的腿真的很疼，也许她觉得最好和他保持距离以避开他的怒火；无论如何，当他到达营地时，她落在他身后一百码或更远。他拨弄着那本该是一堆火的灰烬，发现只剩一点微弱的火星。他一边哆嗦着牙齿咒骂艾达的愚蠢，一边动手重新生火；收拾柴火时，他的手颤抖着，一半因为愤怒，一半因为寒冷。在长时间的哄劝和咒骂之后，火焰终于在暮色中颤颤巍巍地燃起来，映出了坐在他们避难所入口处蜷缩成一团的艾达；看到她那死气沉沉的样子，盯着他——盯着他！——他的怒火猛然间又猛烈地烧了起来。
 
-"你把锅装满水了吗？"他站在她面前问道，"没有？……那你刚才在干什么——坐在那儿瞪着眼看我干活？"
+“你把锅装满水了吗？”他站在她面前问道，“没有？……那你刚才在干什么——坐在那儿瞪着眼看我干活？”
 
-她开始抽泣，"你对我太残忍了！"——然后像鹦鹉学舌般重复着那套徒劳的猜疑和不满；说她知道他想把她支开好甩掉她，她不能被独自丢下一整夜！他感到自己被她那愚蠢的、没有骨气的纠缠窒息了，当他抓住她的肩膀时，他颤抖着，愤怒地咆哮。
+她开始抽泣，“你对我太残忍了！”——然后像鹦鹉学舌般重复着那套徒劳的猜疑和不满；说她知道他想把她支开好甩掉她，她不能被独自丢下一整夜！他感到自己被她那愚蠢的、没有骨气的纠缠窒息了，当他抓住她的肩膀时，他颤抖着，愤怒地咆哮。
 
-"老天爷，跟你说话有什么用？你要是觉得我是个骗子，那随你怎么想——就这样。你以为我在乎你的想法？……但有一件事是确定的——你会照我说的做，你会干活。干活，听见没？——别像一坨泥似的坐在那儿游手好闲、瞪着眼让我伺候你！学着用你那双笨手，别指望我给你生火做饭。你会听话的，我告诉你——你会照吩咐做。不然——我会教你的……"
+“老天爷，跟你说话有什么用？你要是觉得我是个骗子，那随你怎么想——就这样。你以为我在乎你的想法？……但有一件事是确定的——你会照我说的做，你会干活。干活，听见没？——别像一坨泥似的坐在那儿游手好闲、瞪着眼让我伺候你！学着用你那双笨手，别指望我给你生火做饭。你会听话的，我告诉你——你会照吩咐做。不然——我会教你的……”
 
 他疲惫、受挫、浑身湿透，从早上起就没吃上饭；因为那烦了他好几天的愚蠢，他既没有火也没有饭；一个过着原始生活的人，与自然接触，直面弱肉强食法则的运作。碰巧她坐在他编篮子用的那捆柳条旁边；所以当他掐住她的后颈时，手边就有一件现成的武器。他有效地使用了它，而她扭动着、扑腾着、号叫着；她的气质里没有斯巴达人的刚强，每一记挥舞都伴随着一声惨叫。他数了十二下，然后把她放下，留她自己去揉搓、哀号她的疼痛，而他则去溪边装满了锅。
 
@@ -1807,19 +1839,20 @@ The episode marked his acceptance of a new standard, his definite abandonment of
 They had adapted themselves to their environment, the environment of primitive humanity. That morning when he started for his snaring he started alone; Ada stayed, without remonstrance, to dry moss, collect firewood and perform the small duties of the camp.
 
 ===Chinese===
-当他端着装满水的锅回来时，她那嘈杂的嚎啕已经变成了抽噎和抽鼻子。他的怒火也已经平息，仅仅因为惩罚这个动作本身就发泄完了，随着怒气消退，他感到了某种尴尬。即使没有后悔，他至少是感到不安——不确定该如何对待她、如何与她说话——于是他尽可能地掩饰自己的不安，忙着刮鱼鳞、清理鱼，大声地折断柴火……一个更聪明的女人或许会从他的举止和动作中猜出他的尴尬，并懂得如何将其转化为悔恨以获取优势；而艾达坐在苔藓铺的床铺上蜷缩着，忍受着疼痛，除了几声不得体的抽鼻子之外，找不到更有效的抗议方式来对付这种虐待。随着每一个沉默的时刻过去，他的地位变得更强，她的更弱；他无意识地察觉到她对这种新的、残酷关系的默认，当他——头也不回地——说"过来，如果你想吃晚饭的话"时，不用看他就知道她会听从他的话，接过他给的食物吃起来。
+
+当他端着装满水的锅回来时，她那嘈杂的嚎啕已经变成了抽噎和抽鼻子。他的怒火也已经平息，仅仅因为惩罚这个动作本身就发泄完了，随着怒气消退，他感到了某种尴尬。即使没有后悔，他至少是感到不安——不确定该如何对待她、如何与她说话——于是他尽可能地掩饰自己的不安，忙着刮鱼鳞、清理鱼，大声地折断柴火……一个更聪明的女人或许会从他的举止和动作中猜出他的尴尬，并懂得如何将其转化为悔恨以获取优势；而艾达坐在苔藓铺的床铺上蜷缩着，忍受着疼痛，除了几声不得体的抽鼻子之外，找不到更有效的抗议方式来对付这种虐待。随着每一个沉默的时刻过去，他的地位变得更强，她的更弱；他无意识地察觉到她对这种新的、残酷关系的默认，当他——侧过头去——说“过来，如果你想吃晚饭的话”时，不用看他就知道她会听从他的话，接过他给的食物吃起来。
 
 ---
 
-他们讨论过这件事一次，而且非常简短——在一顿默默吃完的饭的尾声。饱腹带来勇气和信心；艾达吃饱了，精神振作了一些，试着用赌气的口吻说"你对我太残忍了"。
+他们讨论过这件事一次，而且非常简短——在一顿默默吃完的饭的尾声。饱腹带来勇气和信心；艾达吃饱了，精神振作了一些，试着用赌气的口吻说“你对我太残忍了”。
 
-回答是："你活该。"
+回答是：“你活该。”
 
 在这不祥的开场白之后，她花了两三分钟才决定下一句话说什么。
 
-"我相信，"她含泪颤声说，"你把我背上的皮都打掉了。"
+“我相信，”她含泪颤声说，“你把我背上的皮都打掉了。”
 
-"胡说！"他简短地说。但那是事实。
+“胡说！”他简短地说。确实如此。
 
 ---
 
@@ -1833,7 +1866,8 @@ They had adapted themselves to their environment, the environment of primitive h
 It was a solid fact that from the day of her subjection to the rod and rule of her overlord, Ada found life more bearable; and watching her, at first in puzzlement, Theodore came by degrees to understand the reason for the change in her which was induced﻿—so it seemed﻿—by the threat and magic of an osier-wand. In the end he realized that the fundamental cause of her sodden, stupid wretchedness had been lack of effective interest﻿—and that in finding an interest, however humble, she had found herself a place in the world. Her interest, in the beginning, was nothing more exalted than the will to avoid a second switching; but, undignified as it was in its origin, it implied a stimulus to action which had hitherto been wanting, and a process of adaptation to the new relationship between herself and her man. By accepting him as master, with the right unquestioned of reward and punishment, she had provided herself with that object in life to which she had been unable to attain by the light of her own mentality.
 
 ===Chinese===
-这是一个不争的事实：自从臣服于主人的棍棒和统治之日起，艾达（Ada）发现生活变得可以忍受了；西奥多（Theodore）观察着她，起初是困惑的，渐渐地，他理解了她变化的原因——这变化似乎是由一根柳条的威胁和魔力引起的。最终他认识到，她那种沉闷、愚蠢的悲惨状态的根本原因，是缺乏有效的兴趣——而在找到兴趣，无论多么卑微时，她也找到了自己在这个世界上的位置。她的兴趣，起初并不比避免第二次挨打的意愿更高尚；但尽管其起源并不光彩，它意味着一种此前缺乏的行动刺激，以及一个适应她与她的男人之间新关系的过程。通过接受他为主人，不质疑他奖惩的权利，她为自己提供了一个凭自己的心智之光无法达到的生活目标。
+
+这是一个不争的事实：自从臣服于主人的棍棒和统治之日起，艾达发现生活变得可以忍受了；西奥多观察着她，起初是困惑的，渐渐地，他理解了她变化的原因——这变化似乎是由一根柳条的威胁和魔力引起的。最终他认识到，她那种沉闷、愚蠢的悲惨状态的根本原因，是缺乏有效的兴趣——而在找到兴趣，无论多么卑微时，她也找到了自己在这个世界上的位置。她的兴趣，起初并不比避免第二次挨打的意愿更高尚；但尽管其起源并不光彩，它意味着一种此前缺乏的行动刺激，以及一个适应她与她的男人之间新关系的过程。通过接受他为主人，不质疑他奖惩的权利，她为自己提供了一个凭自己的心智之光无法达到的生活目标。
 
 ===Original===
 With an eye on the osier-heap she worked that she might please and, finding occupation, brooded less; learning imperceptibly to look on the new world primitive as a reality whose hardships could be mitigated by effort, instead of an impossible nightmare. As she wrestled with present difficulties﻿—the daily tasks she dared no longer neglect﻿—the trams, shopwindows and chiffons of the past receded on her mental horizon. Not, fundamentally, that they were any less dear to her; but the need of placating an overlord at hand took up part of her thoughts and time. Too slothful, both in mind and in body, to acquire of her own intelligence and initiative the changed habits demanded by her changed surroundings, she was unconsciously relieved﻿—because instantly more comfortable﻿—when the necessary habits were forced on her.
@@ -1860,29 +1894,33 @@ Meanwhile, resigning himself to his daily and solitary round, he worked hard and
 It was when the days were nearly at their shortest that the round and tenor of his life was broken by the shock of a disturbing knowledge. Trudging homewards toward sunset on a mild December evening, he came upon his wife sitting groaning in the path; she had been on her way to the stream for water when a paroxysm of sickness overtook her. Since the days of starvation he had never seen her ill and the violence of the paroxysm frightened him; when it was over and she leaned on him exhausted as he led her back to their camping-place, he questioned her anxiously as to what had upset her﻿—had she pain, had she eaten anything unwholesome or unusual? She shook her heads silently in answer to his queries till he sat her down by the fire; then, as he knelt beside her, stirring the logs into a blaze, she caught his arm suddenly and pressed her face tightly against it.
 
 ===Chinese===
+
 ---
-就在白天几乎缩到最短的时候，一个令人不安的知识的冲击，打破了他生活的常态和节奏。在一个温和的十二月傍晚，日落时分，他步履沉重地走回家时，发现他的妻子坐在路上呻吟；她正要去溪边打水，一阵剧烈的病痛袭来。自挨饿的日子以来，他从未见过她生病，而这次发作的剧烈吓坏了他；当发作结束，她精疲力竭地靠着他，他领她回到露营地时，他焦急地询问是什么让她不舒服——她疼痛吗，她吃了什么有害或不寻常的东西吗？他对她的询问，她只是默默地摇头，直到他让她在火堆旁坐下；然后，当他跪在她身边，把木柴拨旺时，她突然抓住他的胳膊，把脸紧紧地贴在上面。
+就在白天几乎缩到最短的时候，一个令人不安的知识的冲击，打破了他生活的常态和节奏。在一个温和的十二月傍晚，日落时分，他步履沉重地走回家时，发现他的妻子坐在路上呻吟；她正要去溪边打水，一阵剧烈的病痛袭来。自挨饿的日子以来，他从未见过她生病，而这次发作的剧烈吓坏了他；当发作结束，她精疲力竭地靠着他，他领她回到露营地时，他焦急地询问是什么让她不舒服——她疼痛吗，她吃了什么有害或不寻常的东西吗？面对他的询问，她只是默默地摇头，直到他让她在火堆旁坐下；然后，当他跪在她身边，把木柴拨旺时，她突然抓住他的胳膊，把脸紧紧地贴在上面。
 
 ===Original===
 "Ow, Theodore, I’m going to ’ave a baiby!"
 "What?" he said. "What?"﻿—and stared at her, his mouth wide open.﻿ ﻿… Perhaps she was hurt or disappointed at his manner of taking the news; at any rate she burst into floods of noisy weeping, rocking herself backwards and forwards and hiding her face in her hands. He did his best to soothe her, stroking her hair and encircling her shoulders with an arm; seeking vainly for the words that would stay her tears, for something that would hearten and uplift her. He supposed she was frightened﻿—more frightened even than he was; his first bewildered thought, when he heard the news, had been "What, in God’s name, shall we do?"
 
 ===Chinese===
-"哦，西奥多，我要生个孩子了！"
-"什么？"他说。"什么？"——他盯着她，嘴巴张得老大。……也许她对他接受消息的方式感到受伤或失望；无论如何，她突然大声哭了起来，前后摇晃着身体，用手捂着脸。他尽力安抚她，抚摸她的头发，用一只手臂搂着她的肩膀；徒劳地寻找能止住她眼泪的话，寻找能鼓舞和振奋她的话。他猜想她害怕了——甚至比他还害怕；他听到这个消息时第一个困惑的想法是"天哪，我们该怎么办？"
+
+“哦，西奥多，我要生个孩子了！”
+“什么？”他说。“什么？”——他盯着她，嘴巴张得老大。……也许她对他接受消息的方式感到受伤或失望；无论如何，她突然大声哭了起来，前后摇晃着身体，用手捂着脸。他尽力安抚她，抚摸她的头发，用一只手臂搂着她的肩膀；徒劳地寻找能止住她眼泪的话，寻找能鼓舞和振奋她的话。他猜想她害怕了——甚至比他还害怕；他听到这个消息时第一个困惑的想法是“天哪，我们该怎么办？”
 
 ===Original===
 He drew her head to his shoulder, muttering "There, there," as one would to a child, till her noisy demonstrative sobbing died down to an intermittent whimper; and when she was quieted she volunteered an answer to the question his mind had been forming. She thought it would be somewhere about five months﻿—but it mightn’t be so long, she couldn’t be sure. She didn’t know enough about it to be sure﻿—how could she, seeing as it was her first?﻿ ﻿… She had been afraid for ever so long now﻿—weeks and weeks﻿—but she’d gone on hoping and that was why she hadn’t said anything about it before. Now there wasn’t any doubt﻿—she wondered he hadn’t seen for himself﻿ ﻿… and she clung to him again with another burst of noisy weeping.
 
 ===Chinese===
-他把她的头拉到自己肩上，像对孩子一样喃喃地说着"好了，好了"，直到她那吵闹的、夸张的啜泣平息成断断续续的呜咽；当她平静下来时，她主动回答了他心中一直在想的问题。她认为大约五个月了——但也可能没那么久，她不能确定。她对此了解不够，无法确定——考虑到这是她的第一次，她怎么可能确定？……她已经害怕了很长时间了——好几个星期——但她一直抱着希望，这就是为什么她之前没有提过。现在没有任何疑问了——她奇怪他怎么没自己看出来……她又扑到他怀里，爆发出另一阵大声的哭泣。
+
+他把她的头拉到自己肩上，像对孩子一样喃喃地说着“好了，好了”，直到她那吵闹的、夸张的啜泣平息成断断续续的呜咽；当她平静下来时，她主动回答了他心中一直在想的问题。她觉得大约还有五个月——但也可能没那么久，她不能确定。她对此了解不够，无法确定——考虑到这是她的第一次，她怎么可能确定？……她已经害怕了很长时间了——好几个星期——但她一直抱着希望，这就是为什么她之前没有提过。现在没有任何疑问了——她奇怪他怎么没自己看出来……她又扑到他怀里，爆发出另一阵大声的哭泣。
 
 ===Original===
 "But," he ventured uncertainly, reaching out after comfort, "when it’s over﻿—and there’s the baby﻿—you’ll be glad, won’t you?"
 His appeal to the maternal instinct had no immediate success. Ada protested with yet noisier crying that she was bound to die when the baby came, so how could she possibly be glad? It was all very well for him to talk like that﻿—he didn’t have to go through it! Lots of women died, even when they had proper ’orspitals and doctors and nurses.﻿ ﻿…
 
 ===Chinese===
-"但是，"他试探性地说，不确定地寻求安慰，"当它结束——有了孩子——你会高兴的，不是吗？"
+
+“但是，”他试探性地说，不确定地寻求安慰，“当它结束——有了孩子——你会高兴的，不是吗？”
 他对母性本能的诉求没有立即奏效。艾达用更大声的哭喊抗议，说孩子出生时她肯定会死，她怎么可能高兴？他说得倒轻松——他不需要经历这个！很多女人死了，即使她们有合适的医院、医生和护士。……
 
 ===Original===
@@ -1915,7 +1953,8 @@ With his elbows on his knees and his chin on his hands, he stared into the fire 
 With the thought returned the dread which had flashed into his mind when Ada revealed to him his fatherhood. If their life in hiding were destined to continue﻿—if all men within reach were as those they had fled from, there would come the moment when﻿—he should not know what to do!﻿ ﻿… He remembered, years ago, in the rooms of a friend, a medical student, how, with prurient youthful curiosity, he had picked up a textbook on midwifery﻿—and sought feverishly to recall what he had read as he fluttered its pages and eyed its startling illustrations.
 
 ===Chinese===
-随着这个念头，当他向艾达揭示他的父职身份时，闪现在他脑海中的恐惧又回来了。如果他们藏身的生活注定要继续——如果附近所有的人都是他们逃离的那种人，那么将会有一个时刻，他不知道该怎么办！……他记得，多年前，在一个朋友，一个医学生的房间里，如何出于青春期的好奇心，他拿起一本产科教科书——并拼命试图回忆他读过的内容，一边翻动书页，一边看着那些惊人的插图。
+
+随着这个念头，当艾达向他揭示他即将为人父时，闪现在他脑海中的恐惧又回来了。如果他们藏身的生活注定要继续——如果附近所有的人都是他们逃离的那种人，那么将会有一个时刻，他不知道该怎么办！……他记得，多年前，在一个朋友，一个医学生的房间里，如何出于青春期的好奇心，他拿起一本产科教科书——并拼命试图回忆他读过的内容，一边翻动书页，一边看着那些惊人的插图。
 
 ===Original===
 As had happened sometimes in the first days of loneliness, the immensity of the world overwhelmed him; he sat crouched by his fire, an insect of a man, surrounded by unending distances. An insect of a man, a pygmy, whom nature in her vastness ignored; yet, for all his insignificance, the guardian of life, the keeper of a woman and her child.﻿ ﻿… They would look to him for sustenance, for guidance and protection; and he, the little man, would fend for them﻿—his mate and his young.﻿ ﻿…
@@ -1927,7 +1966,8 @@ As had happened sometimes in the first days of loneliness, the immensity of the 
 Of a sudden he knew himself close kin to the bird and beast; to the buck-rabbit diving to the burrow where his doe lay cuddled with her soft blind babies; to the round-eyed blackbird with a beakful gathered for the nest.﻿ ﻿… The loving, anxious, protective life of the winged and furry little fathers﻿—its unconscious sacrifice brought a lump to his throat and the world was less alien and dreadful because peopled with his brethren﻿—the guardians of their mates and their young.
 
 ===Chinese===
-突然间，他知道自己与鸟兽是近亲；就像雄兔钻进洞穴，那里它的雌兔正依偎着它柔软、看不见的幼崽；就像黑眼的黑鸟叼着满嘴食物归巢。……那些有翅膀和毛皮的小父亲们充满爱意、焦虑、保护性的生活——它们无意识的牺牲让他喉咙哽咽，世界不再那么陌生和可怕，因为这里生活着他的同类——他们配偶和幼崽的守护者。
+
+突然间，他知道自己与鸟兽是近亲；就像雄兔钻进洞穴，那里它的雌兔正依偎着它柔软、看不见的幼崽；就像圆眼睛的黑鸟叼着满嘴食物归巢。……那些有翅膀和毛皮的小父亲们充满爱意、焦虑、保护性的生活——它们无意识的牺牲让他喉咙哽咽，世界不再那么陌生和可怕，因为这里生活着他的同类——他们配偶和幼崽的守护者。
 
 ## XV / 第十五章
 
@@ -1937,7 +1977,8 @@ It was clear to him, so soon as he knew of his coming fatherhood, that, in spite
 As he had expected, her first suggestion had been that they should break camp and journey forth together; but he had argued her firmly out of the idea, insisting less on the possible dangers of his journey—which he strove, rather, to disguise from her—than on her own manifest unfitness for exertion and exposure to December weather. Once more the habit of wifely obedience came to his assistance and her own, and she bowed to her overlord's decision—if tearfully, without temper or sullenness; while, the decision once taken, it was he, and not Ada, who lay wakeful through the night and conjured up visions of possible disaster in his absence. His imagination was quickened by the new, strange knowledge of his responsibility, the protective sense it had awakened; and, lying wide awake in the still of the night, it was not only possible danger to Ada that he dreaded—he was suddenly afraid for himself. If misfortune befell him on his journey into the unknown, it would be more than his own misfortune; on his strength, his luck and well-being depended the life of his woman and her unborn child. If evil befell him and he never came back to them—if he left his bones in the beyond.… At the thought the sweat broke out on his face and he started up shivering on his moss-bed.
 
 ===Chinese===
-一得知自己即将成为父亲，他就清楚地意识到，尽管冬季旅行有种种不利，他那推迟已久的探索之旅必须立即启程；男性的陪伴，尤其是女性的陪伴，是必须冒着任何危险和艰难去寻求的必需品。因此——带着忧虑——他第二天早上向艾达（Ada）提出了这件事；最终，她的反对比他预想的要小，她那较小的恐惧被更大的恐惧压倒了。为了免遭将来独自分娩的确定危险，她忍受了眼下日日夜夜孤独的痛苦；他们一起为他外出世界的探索之旅和她在营地的孤独居留做着准备。
+
+一得知自己即将成为父亲，他就清楚地意识到，尽管冬季旅行有种种不利，他那推迟已久的探索之旅必须立即启程；男性的陪伴，尤其是女性的陪伴，是必须冒着任何危险和艰难去寻求的必需品。因此——带着忧虑——他第二天早上向艾达提出了这件事；最终，她的反对比他预想的要小，她那较小的恐惧被更大的恐惧压倒了。为了免遭将来独自分娩的确定危险，她忍受了眼下日日夜夜孤独的痛苦；他们一起为他外出世界的探索之旅和她在营地的孤独居留做着准备。
 
 正如他所预料的，她的第一个建议是他们应该拔营一起出发；但他坚决地打消了她的这个念头，与其说是强调他旅途可能的危险——他更愿意对她隐瞒这些——不如说是强调她自己显然不适合在十二月的天气里劳作和暴露在外。妻子服从丈夫的习惯再次帮了他也帮了她，她屈服于她主宰的决定——虽然含着眼泪，却没有发脾气或赌气；而一旦决定做出，整夜辗转难眠、想象着他不在时可能发生的灾难的，是他而不是艾达。对新责任的认识、被唤醒的保护意识，激发了他的想象力；在夜深人静中睁大双眼躺着，他所恐惧的不仅是艾达可能面临的危险——他突然为自己感到害怕。如果他在进入未知的旅途中遭遇不幸，那将不仅仅是他自己的不幸；他女人和她未出生孩子的生命都系于他的力量、运气和安康。如果他遭遇不幸，永远回不到她们身边——如果他把自己的骨头留在了远方……想到这里，他满脸冒汗，在苔藓床上颤抖着坐了起来。
 
@@ -1953,15 +1994,16 @@ He worked through the day at preparations for the morning's departure which, if 
 He affected not to hear and strode away whistling; he had purposely tried to make the parting as careless and unemotional as his daily going forth to work. Purposely, therefore, he did not look back until he was too far away to see her face; it was only when the trees were about to hide him that he turned, waved and shouted and saw her lift an arm in reply. She did not shout back—he guessed that she could not—and when the trees hid him he ran for a space, lest the temptation to follow and call him back should master her.
 
 ===Chinese===
+
 他花了一整天做第二天清晨出发的准备，虽然简单，但需要思考和时间；确保他妻子手边有充足的食物和干柴，这样生火做饭就不必费太多力气。为自己的补给，他装了一袋煮熟的鱼、栗子之类的东西——省着点够吃五六天。天黑前一切都准备就绪，以便第二天一早出发；他在十二月阴沉的冬日黎明前第一抹微红中醒来起身。害怕艾达最后一刻崩溃，他原本计划趁她还睡着时离开；但他扔进余烬里的一根柴火的噼啪声惊醒了她，她坐起来，把散乱的棕色头发从眼前拨开。
 
-"你要走了？"她声音哽咽地问道；他避开了她的目光，点头答"是"，然后把包甩上肩。
+“你要走了？”她声音哽咽地问道；他避开了她的目光，点头答“是”，然后把包甩上肩。
 
-"这就走，"他故作轻松地告诉她，"照顾好自己，好好吃早餐。锅里有水——记得照看好火。我给你备了很多柴火在手边——够你用到我回来。再见！"
+“这就走，”他故作轻松地告诉她，“照顾好自己，好好吃早餐。锅里有水——记得照看好火。我给你备了很多柴火在手边——够你用到我回来。再见！”
 
-"你就不能好好告别吗？"她在他身后呜咽着说。
+“你就不能好好告别吗？”她在他身后呜咽着说。
 
-他装作没听见，吹着口哨大步走开了；他有意让这次离别显得随意而不动感情，就像他每天出门干活一样。因此，他故意不回头，直到走远了看不见她的脸；直到树木快要遮住他时，他才转身挥手大喊，看到她抬起手臂回应。她没有回喊——他猜她喊不出来——树木遮住他之后，她跑了一小段路，生怕想要追上去把他叫回来的念头占了上风。
+他装作没听见，吹着口哨大步走开了；他有意让这次离别显得随意而不动感情，就像他每天出门干活一样。因此，他故意不回头，直到走远了看不见她的脸；直到树木快要遮住他时，他才转身挥手大喊，看到她抬起手臂回应。她没有回喊——他猜她喊不出来——树木遮住他之后，他跑了一小段路，生怕想要追上去把他叫回来的念头占了上风。
 
 ===Original===
 He had planned out his journey often enough during the last few months; considering the drift of the river and lie of the country and attempting to reduce them to map-form on the soil by the aid of a pointed stick. His idea was to make, in the first place, for the silent village which had hitherto been the limit of his voyaging; and thence to follow the road beside the river which in time, very surely, must bring him to the haunts of men. Somewhere on the banks of the river—beyond the tract of devastated ground—must dwell those who drank from its waters and fished in them; who perhaps—now the night of destruction was over and humanity had ceased to tear at and prey upon itself—were rebuilding their civilization and salving their treasures from ruin!… The air, crisp and frosty, set him walking eagerly, and as his body glowed from the swiftness of his pace a pleasurable excitement took hold of him; his sweating fears of the night were forgotten and his brain worked keenly, adventurously. Somewhere, and not far, were men like unto himself, beginning their life and their world anew in communities reviving and hopeful. Even, it might be—he began to dream dreams—communities comparatively unscathed; with homes and lands unpoisoned, unshattered, living ordered and orderly lives!… Some such communities the devils of destruction must have spared… if a turn in the valley should reveal to him suddenly a town like the old towns, with men going out and in!
@@ -2011,7 +2053,7 @@ By that token he was back among men.
 
 以此为证，他回到了人类中间。
 
-## XVI
+## XVI / 第十六章
 
 ===Original===
 When they had him down and helpless at their feet, a dry branch was thrust into the embers and, as it flamed, held aloft that the light might fall upon his face. To him it revealed the half-dozen faces that looked down at him—weatherworn, hairy and browned with dirt, the eyes, for the moment, aglow with the pleasure of the hunter who has tracked and snared his prey. They held their prey and gazed at it, as they would have gazed at and measured a beast they had roped into helplessness. Satisfaction at the capture shone in their faces; the natural and grim satisfaction of him who has met and mastered his natural enemy. That, for the moment, was all; they had met with a man and overcome him. Curiosity, even, would come later.
@@ -2021,11 +2063,12 @@ Theodore, after his first instinctive lunge and struggle, lay motionless—flacc
 "For God's sake—I wasn't doing any harm. If you'll only listen—my wife. All that I want…"
 
 ===Chinese===
+
 他们把他摁倒在地、无力反抗时，有人把一根干树枝塞进余烬，等它烧着后高高举起，让火光照亮他的脸。火光让他看清了俯视他的那六张面孔——饱经风霜，毛发丛生，沾满污垢，眼睛因捕获猎物的猎人般的快感而闪闪发光。他们抓住了猎物，打量着它，就像打量和估量一头被绳索困住的野兽。捕获的满足感写在他们脸上；那是遭遇并制服天敌之人自然而冷酷的满足。在那一刻，仅此而已；他们遇到了一个人，制服了他。好奇心，甚至，要到后来才出现。
 
-西奥多在最初本能的挣扎之后，便一动不动地躺着——松弛而被打败了；他痛苦地瞬间明白，人依然是他逃入荒野之前的样子——追猎彼此、撕裂彼此的兽人。在火把的光线下，那些肮脏粗陋的面孔凶猛而兽性十足；俯视他的眼睛有着动物般瞪视的专注。他预料会挨一刀或捅一刀而死，于是闭上眼睛不去看那逼近的死亡；然而他却清晰得如同亲眼所见一般，看见了艾达（Ada）坐在营火旁的身影，蜷缩着倾听他的脚步声。倾听着他，在可怕的黑暗中凝视着——一夜又一夜可怕的黑暗。在对妻儿心碎的怜悯折磨中，他结结巴巴地为自己的生命求情。
+西奥多在最初本能的挣扎之后，便一动不动地躺着——松弛而被打败了；他痛苦地瞬间明白，人依然是他逃入荒野之前的样子——追猎彼此、撕裂彼此的兽人。在火把的光线下，那些肮脏粗陋的面孔凶猛而兽性十足；俯视他的眼睛有着动物般瞪视的专注。他预料会挨一刀或捅一刀而死，于是闭上眼睛不去看那逼近的死亡；然而他却清晰得如同亲眼所见一般，看见了艾达坐在营火旁的身影，蜷缩着倾听他的脚步声。倾听着他，在可怕的黑暗中凝视着——一夜又一夜可怕的黑暗。在对妻儿心碎的怜悯折磨中，他结结巴巴地为自己的生命求情。
 
-"看在上帝的份上——我没有做任何坏事。只要你们听我说——我的妻子。我想要的只是她……"
+“看在上帝的份上——我没有做任何坏事。只要你们听我说——我的妻子。我想要的只是她……”
 
 ===Original===
 If they were moved they did not show it, and it may be they were not moved—having lived, themselves, through so much of misery and bodily terror that they had ceased to respond to its familiar workings in others. Fear and the expression of fear to them were usual and normal, and they listened undisturbed while he tried to stammer out his pleading. Not only undisturbed but apparently uninterested; while he spoke one was twisting the knife from his belt and another taking stock of the contents of his food-bag; and he had only gasped out a broken sentence or two when the holder of the torch—as it seemed the leader—cut him short with "Are you alone?" Once satisfied on that head he listened no more, but dropped the torch back on to the fire and kicked apart the dying embers. The action was apparently a sign to move on; the hands that gripped Theodore dragged him to his feet and urged him forward; and, with a captor holding to either arm, he stumbled out of the clump of stark trees into the open desert—now whitened by a moon at the full.
@@ -2033,7 +2076,8 @@ If they were moved they did not show it, and it may be they were not moved—hav
 There was little enough talk amongst his captors as, for more than two hours, they thrust and guided him along; such muttered talk as there was, was not addressed to their prisoner and he judged it best to be silent. It was—so he guessed—the red shine of his fire that had drawn attention to his presence; and, the fear of instant death removed, he drew courage from the thought that the men who held and hurried him must be dwellers in some nearby village. Once he had reached it and been given opportunity to tell his story and explain his presence, they would cease to hold him in suspicion—so he comforted himself as they strode through the wilderness in silence.
 
 ===Chinese===
-如果他们被打动了，他们也没有表露出来，而且很可能他们并没有被打动——他们自己经历了太多苦难和肉体的恐惧，以至于对他人的苦难已经麻木了。恐惧和恐惧的表达对他们来说是寻常和正常的，他们不动声色地听着他结结巴巴地哀求。不仅不动声色，而且显然毫无兴趣；他说话时，一个在从腰带上解刀子，另一个在清点他的食物袋里有什么；他才喘着气说出一两个残破的句子，那个举火把的人——似乎是领头的——就用"你是一个人吗？"打断了他。一旦确认了这一点，他便不再听了，而是把火把扔回火堆，踢散了将熄的余烬。这个动作显然是出发的信号；抓住西奥多的两只手把他拽起来，催促他往前走；两边各有一个押送者架着他的胳膊，他跌跌撞撞地走出光秃秃的树丛，来到开阔的荒野上——此刻已被满月照得一片银白。
+
+如果他们被打动了，他们也没有表露出来，而且很可能他们并没有被打动——他们自己经历了太多苦难和肉体的恐惧，以至于对他人的苦难已经麻木了。恐惧和恐惧的表达对他们来说是寻常和正常的，他们不动声色地听着他结结巴巴地哀求。不仅不动声色，而且显然毫无兴趣；他说话时，一个在从腰带上解刀子，另一个在清点他的食物袋里有什么；他才喘着气说出一两个残破的句子，那个举火把的人——似乎是领头的——就用“你是一个人吗？”打断了他。一旦确认了这一点，他便不再听了，而是把火把扔回火堆，踢散了将熄的余烬。这个动作显然是出发的信号；抓住西奥多的两只手把他拽起来，催促他往前走；两边各有一个押送者架着他的胳膊，他跌跌撞撞地走出光秃秃的树丛，来到开阔的荒野上——此刻已被满月照得一片银白。
 
 押送他的人一路上几乎没怎么说话，两个多小时里他们推搡着、引导着他前进；偶尔的低语也不是对囚犯说的，他觉得最好保持沉默。是——他猜测——他篝火的红色光芒暴露了他的存在；而当即死的恐惧消除后，他从一个想法中汲取了勇气：这些抓住他、催促他赶路的人一定是附近某个村庄的居民。一旦到达那里，有机会讲述自己的经历、解释自己的来意，他们就会消除对他的怀疑——他这样安慰自己，任由他们沉默地穿过荒野。
 
@@ -2067,13 +2111,14 @@ Theodore told him; while the steel-blue eyes searched his face as well as they m
 "… And so," he ended uncertainly, "they found me. I wasn't doing any harm. … I suppose they saw my fire? …"
 
 ===Chinese===
-"过来，"他说——话音刚落，西奥多就被推到他跟前。"放开他"——西奥多被松开了。有人得到示意，从火堆旁的柴堆上点燃一根木棍举起来；有那么一会儿，直到木棍燃尽，一片寂静，老人仔细端详着这个陌生人。突如其来的光亮让推搡和拥挤停了下来，人群和西奥多一起，等待老人发话。
 
-"告诉我，"命令终于来了，"你在这里做什么。告诉我一切"——他抬起一根脏瘦的手指，像是一种威胁——"你在我们的地盘上做什么，你从哪里来，你想要什么？……说实话，否则对你没好处。"
+“过来，”他说——话音刚落，西奥多就被推到他跟前。“放开他”——西奥多被松开了。有人得到示意，从火堆旁的柴堆上点燃一根木棍举起来；有那么一会儿，直到木棍燃尽，一片寂静，老人仔细端详着这个陌生人。突如其来的光亮让推搡和拥挤停了下来，人群和西奥多一起，等待老人发话。
 
-西奥多告诉了他；那双钢蓝色的眼睛在昏暗中尽可能仔细地审视着他的脸，半隐半现的人群默默站着。他讲述了他和艾达一起度过的生活；讲述他们与同伴完全隔绝将近两年的日子；讲述孩子的到来以及随之而来的对妻子帮助的需求——他始终意识到，不仅审判者那审视、毫不退缩的目光在注视着他，房间角落和阴影中那些怀疑的眼睛也在盯着他。他有两三次在讲述中犹豫了，被那漫长而持续的沉默所压迫；因为自始至终没有任何评论、没有一句感兴趣或鼓励的话——只有一次，当他停顿下来希望得到鼓励时，老人命令道"继续！"他继续说下去，努力稳住声音，对抗着他不知道是什么的敌意、怀疑和恐惧。
+“告诉我，”命令终于来了，“你在这里做什么。告诉我一切”——他抬起一根脏瘦的手指，像是一种威胁——“你在我们的地盘上做什么，你从哪里来，你想要什么？……说实话，否则对你没好处。”
 
-"……于是，"他不确定地结束了，"他们发现了我。我没有做任何坏事。……我想他们看到了我的篝火？……"
+西奥多告诉了他；那双钢蓝色的眼睛在昏暗中尽可能仔细地审视着他的脸，半隐半现的人群默默站着。他讲述了他和艾达一起度过的生活；讲述他们与同伴完全隔绝将近两年的日子；讲述孩子的到来以及随之而来的对妻子帮助的需求——他始终意识到，不仅审判者那审视、毫不退缩的目光在注视着他，房间角落和阴影中那些怀疑的眼睛也在盯着他。他有两三次在讲述中犹豫了，被那漫长而持续的沉默所压迫；因为自始至终没有任何评论、没有一句感兴趣或鼓励的话——只有一次，当他停顿下来希望得到鼓励时，老人命令道“继续！”他继续说下去，努力稳住声音，对抗着他不知道是什么的敌意、怀疑和恐惧。
+
+“……于是，”他不确定地结束了，“他们发现了我。我没有做任何坏事。……我想他们看到了我的篝火？……”
 
 ===Original===
 From someone in the darkness behind him came a grunt that might indicate assent—then, again, there was silence that lasted. The dumb, heavy threat of it was suddenly intolerable and Theodore broke it with vehemence.
@@ -2093,21 +2138,22 @@ It was the first question only that was answered.
 "I don't know," said the old man and shrugged his lean shoulders. "But you haven't any right on it. It's ours."
 
 ===Chinese===
+
 身后黑暗中有人发出一声或许是表示赞同的咕哝——然后又是持续的沉默。那沉默中无声而沉重的威胁突然变得无法忍受，西奥多激烈地打破了它。
 
-"看在上帝的份上告诉我你们打算怎么办！我的要求不高，而且不是为我自己要求的。如果你们自己帮不了我，一定有别的人能帮我——告诉我这是哪里，我该去哪里。我的妻子——她需要帮助。"
+“看在上帝的份上告诉我你们打算怎么办！我的要求不高，而且不是为我自己要求的。如果你们自己帮不了我，一定有别的人能帮我——告诉我这是哪里，我该去哪里。我的妻子——她需要帮助。”
 
 他的爆发没有得到实际的回应，但一些半隐半现的身影动了动，他听到阴影中有低语声，他以为是女人的声音。
 
-"告诉我这是哪里，"他重复道，"我能去哪里寻求帮助。"
+“告诉我这是哪里，”他重复道，“我能去哪里寻求帮助。”
 
 只有第一个问题得到了回答。
 
-"你在我们的地盘上。"
+“你在我们的地盘上。”
 
-"你们的地盘——但这是哪里？在英格兰的什么地方？"
+“你们的地盘——但这是哪里？在英格兰的什么地方？”
 
-"我不知道，"老人说着，瘦削的肩膀耸了耸。"但你没有权利在这里。这是我们的地。"
+“我不知道，”老人说着，瘦削的肩膀耸了耸。“但你没有权利在这里。这是我们的地。”
 
 ===Original===
 He pushed back his chair and stood up to his full, tall height; then, raising his hand, addressed the assembly of his followers.
@@ -2131,25 +2177,26 @@ The "No" in answer was vigorous; refusal, it seemed, was unanimous. Theodore tri
 "And are you—for letting him go?"
 
 ===Chinese===
+
 他把椅子向后一推，站直了高大的身躯；然后抬起手，向聚集的追随者们讲话。
 
-"你们都听到了他说的话，也知道他想要什么。现在让我听听你们的想法。大声说出来，别在彼此耳边嘀咕。"
+“你们都听到了他说的话，也知道他想要什么。现在让我听听你们的想法。大声说出来，别在彼此耳边嘀咕。”
 
 他放下手臂，站着等待回应；片刻之后，房间后面有人答话了。
 
-"现在是冬天，"一个男人的声音说，半是不满，半是挑衅，"我们自己都不够吃。我们不想要更多张嘴了——我们已经多得养不活了。"一阵赞同的低语鼓励了他，他继续说——声音更大了，边说边挤过人群。"我们自顾自，他也得自顾自。他被带到我们的地盘上，我们能放他走他就该谢天谢地了。他凭什么到那儿去？"
+“现在是冬天，”一个男人的声音说，半是不满，半是挑衅，“我们自己都不够吃。我们不想要更多张嘴了——我们已经多得养不活了。”一阵赞同的低语鼓励了他，他继续说——声音更大了，边说边挤过人群。“我们自顾自，他也得自顾自。他在我们的地盘上被我们抓到，我们肯放他走他就该谢天谢地了。他凭什么到那儿去？”
 
 这一次赞同的低语更响了，第二个声音盖过它喊道：
 
-"要是我们再在这里抓到他，可没这么容易脱身！"
+“要是我们再在这里抓到他，可没这么容易脱身！”
 
 随后的赞同不只是赞同；掌声涌起，几乎成了喧嚣。老人抬起结节的手让众人安静下来。
 
-"那么你们不收留他？不想要他？"
+“那么你们不收留他？不想要他？”
 
-回答的"不"字很有力；拒绝似乎是全体一致的。西奥多试图说话，想解释他所要求的只是……但那只结节的手又抬了起来。
+回答的“不”字很有力；拒绝似乎是全体一致的。西奥多试图说话，想解释他所要求的只是……但那只结节的手又抬了起来。
 
-"那么你们——愿意放他走？"
+“那么你们——愿意放他走？”
 
 ===Original===
 The words dropped out slowly and were followed by a hush—significant as the question itself. This much was clear to the listener: that behind them lay a fear and a threat. The nature of the threat could be guessed at—since they would not keep him and dared not let him go; but where and what was the motive for the fear that had prompted the slow, sly question and the uneasy silence that followed it? He heard his own heartbeats in the long uneasy silence—while he sought in vain for the reason of their dread of one man and tried in vain to find words. It seemed minutes—long minutes—and not seconds till a voice made answer from the shadows:
@@ -2159,9 +2206,10 @@ The words dropped out slowly and were followed by a hush—significant as the qu
 And at the words, as a signal, came voices from this side and that—speech hurried, excited and tumultuous. It wasn't safe—what did they know of him and how could they prove his story true? He might be a spy—now he knew where to find them, knew they had food, he might come back and bring others with him! When he tried to speak the voices grew louder, over-shouted him—and one man at his side, gesticulating wildly, cried out that they would be mad to let him go, since they could not tell how much he knew. The phrase was taken up, as it seemed in panic—by man after man and woman after woman—they could not tell how much he knew! They pressed nearer as they shouted, their faces closing in on him—spitting, working mouths and angry eyes. They were handling him almost; and when once they handled him—he knew it—the end would be sure and swift. He dared not move, lest fingers went up to his throat. He dared not even cry out.
 
 ===Chinese===
+
 字眼缓缓落下，随之而来的是沉默——那沉默的含义如同问题本身一样意味深长。听者清楚地意识到：沉默背后隐藏着恐惧和威胁。威胁的性质可以猜到——因为他们既不愿收留他，又不敢放他走；但是，是什么动机驱使了那个缓慢、狡猾的问题和随后不安的沉默，那恐惧又来自何处、是什么？在那漫长的不安沉默中，他听到了自己的心跳——他徒劳地寻找他们惧怕一个人的原因，徒劳地试图找话说。仿佛过了几分钟——漫长的几分钟——而不是几秒钟，才有一个声音从阴影中答道：
 
-"如果不够安全的话就不行。"
+“如果不够安全的话就不行。”
 
 话音刚落，像一个信号，这边和那边都响起声音——急促、激动、嘈杂。不够安全——他们了解他什么，又怎么能证明他说的是真的？他可能是个间谍——现在他知道上哪儿找他们了，知道他们有食物，他可能还会带别人回来！他试图说话，但声音更大了，盖过了他——他身边一个男人疯狂地比划着，叫嚷说放他走是疯了，因为他们不知道他知道多少。这句话似乎在恐慌中被一个又一个男人、一个又一个女人接过去——他们不知道他知道多少！他们越喊越逼近，面孔向他围拢过来——唾沫横飞、嘴巴翕动、眼睛里满是怒火。他们几乎要动手了；一旦他们动了手——他知道——结局将是必然而迅速的。他不敢动，怕手指会掐上他的喉咙。他甚至不敢叫喊。
 
@@ -2171,9 +2219,10 @@ It was the old man who saved him with another call for silence. Not out of mercy
 "If they came again"—he jerked his head towards the open—"we should be a man the stronger. Now they are stronger than we are—by nearly a dozen. …"
 
 ===Chinese===
+
 是老人再次要求安静，救了他。不是出于仁慈——那张布满皱纹、肮脏的脸上没什么仁慈可言——而是因为，似乎还有另一个问题需要考虑。
 
-"如果他们再来"——他朝开阔地扬了扬头——"我们就多一个人手。现在他们比我们多将近一打……"
+“如果他们再来”——他朝开阔地扬了扬头——“我们就多一个人手。现在他们比我们多将近一打……”
 
 ===Original===
 At least it was reprieve and Theodore knew himself in safety, if only for a passing moment. For their own comfort, if not for his, his guards escorted him to the fire in the open, where they crouched down, stolid and watchful, Theodore between them—exhausted by emotion and flaccid both in body and mind. There was a curious relief in the knowledge that he had shot his last bolt and can do nothing more to save himself; that whatever befell him—release or swift death—was a happening beyond his control. No effort more was required of him and all that he could do was to wait.
@@ -2201,15 +2250,16 @@ When he spoke at last his words were a surprise—instead of a judgment, came a 
 He knew that, pointless as the question seemed, there was something that mattered behind it; his face was being searched for the truth and the ring of listeners had ceased to jostle and were waiting in silence for the answer.
 
 ===Chinese===
+
 过了几分钟，也许是几个小时，一只手搭上他的肩膀摇了摇；他迟钝地抬起眼睛，看见看守已经站了起来，旁边还有第三个人——无疑是被派来传唤他们的。他站起来，知道决定已经做出，不管怎样都好，但他仍然奇怪地麻木而无动于衷。……他身边的两个人挤进那间拥挤的小屋，用胳膊肘把同伴们推开，连推带拽地把他们的俘虏拖到壁炉近旁，让他与审判者面对面。当他们后退一两步——退到房间里拥挤程度所允许的极限——有人又在火上点着了一根树枝举起来，让光线落在囚犯身上。
 
 这个举动让西奥多确信他的判决是死刑，而受刑的过程不过是为了给旁观者的眼睛提供一点消遣。……那位老人正等着，全神贯注，手托着下巴，他可以通过延长囚犯的悬念来延长这场消遣。……
 
 当他终于开口时，他的话令人意外——传来的不是判决，而是一个提问。
 
-"你以前是干什么的？"他突然问道；这个出人意料、毫不相干的问题让仍然麻木的西奥多犹豫了一下——然后机械地重复道，"我以前是干什么的？"
+“你以前是干什么的？”他突然问道；这个出人意料、毫不相干的问题让仍然麻木的西奥多犹豫了一下——然后机械地重复道，“我以前是干什么的？”
 
-"在毁灭之前的日子——你是干什么的？你做什么样的工作？你怎么谋生？"
+“在毁灭之前的日子——你是干什么的？你做什么样的工作？你怎么谋生？”
 
 他知道这个问题看似毫无意义，但背后一定有什么重要的东西；人们正在审视他的脸庞以辨真假，围成一圈的听众已经停止了推搡，正默默等待着回答。
 
@@ -2233,23 +2283,24 @@ The question sent him back through the ages. In the eye of his mind he saw his d
 "No," Theodore repeated, "I have never had anything to do with either engineering or science. When I left the University I went straight into the Distribution Office and I stayed there till the war."
 
 ===Chinese===
-"我——我是个职员，"他结结巴巴地说，一脸茫然。
 
-"职员，"对方重复道——在西奥多听来带着怀疑的语气。"职员有很多种——他们做各种各样的事。你具体做什么？"
+“我——我是个职员，”他结结巴巴地说，一脸茫然。
 
-"我是公务员，"西奥多解释道。"配给局（Distribution Office）的职员——在白厅。"
+“职员，”对方重复道——在西奥多听来带着怀疑的语气。“职员有很多种——他们做各种各样的事。你具体做什么？”
 
-"那意味着你写信——做账？"
+“我是公务员，”西奥多解释道。“配给局的职员——在白厅。”
 
-"是的。主要写信……归档。还有起草报告。……"
+“那意味着你写信——做账？”
 
-这个问题将他送回了久远的岁月。在他的脑海中，他看到了日常的办公室——书架、一排排卷宗、没完没了的卷宗——以及他自己，衣着整洁、手指干净，坐在办公桌前。衣着整洁、手指干净，在短暂的工作日里无所事事；卡西迪（Cassidy）的脑袋在窗边的桌子旁——还有伯恩鲍姆（Birnbaum），那个犹太男孩，总是戴着胸花。……他费力地把自己从那里拉回此时此地——从体面的官僚生活记忆拉回到一群散发着恶臭的野蛮人之中。……
+“是的。主要写信……归档。还有起草报告。……”
 
-"你一直就是那样——只是个职员？你从来没有用其他方式谋生过？"……他再次感到这个答案很重要，他的"没有！"正被热切地等待着。
+这个问题将他送回了久远的岁月。在他的脑海中，他看到了日常的办公室——书架、一排排卷宗、没完没了的卷宗——以及他自己，衣着整洁、手指干净，坐在办公桌前。衣着整洁、手指干净，在短暂的工作日里无所事事；卡西迪的脑袋在窗边的桌子旁——还有伯恩鲍姆（Birnbaum），那个犹太男孩，总是戴着胸花。……他费力地把自己从那里拉回此时此地——从体面的官僚生活记忆拉回到一群散发着恶臭的野蛮人之中。……
 
-"你从来不是工程师？"老人追问。"或者任何种类的科学工作者？"
+“你一直就是那样——只是个职员？你从来没有用其他方式谋生过？”……他再次感到这个答案很重要，他的“没有！”正被热切地等待着。
 
-"不是，"西奥多重复道，"我跟工程或科学都毫无关系。我大学毕业后就直接进了配给局，一直待到战争爆发。"
+“你从来不是工程师？”老人追问。“或者任何种类的科学工作者？”
+
+“不是，”西奥多重复道，“我跟工程或科学都毫无关系。我大学毕业后就直接进了配给局，一直待到战争爆发。”
 
 ===Original===
 "University!" The word (so it seemed to him) was snatched at. "You're a college man?"
@@ -2269,21 +2320,22 @@ In the crowd was a sudden thrill that was almost murmur; and Theodore hesitated 
 The dirty old face peered up at him, waiting for his "Yes"; and he knew the other faces that he could not see were peering from the shadow with the same odd, sinister eagerness. All waiting, expectant.﻿﻿ … The temptation to lie was overwhelming and what held him back was no scruple of conscience but the brute impossibility of making good his claim to a knowledge he did not possess. The utter ignorance betrayed by the form of the old man's speech—"You know chemistry—do you know about machines?"—would make no allowance for the difficulty of applying knowledge and see no difference between theory and instant practice.﻿﻿ … In his hopelessness he gave them the truth and the truth only.
 
 ===Chinese===
-"大学！"这个词（在他看来）被一把抓住了。"你是大学生？"
 
-"我在牛津读过书，"西奥多告诉他。
+“大学！”这个词（在他看来）被一把抓住了。“你是大学生？”
 
-"大学生——那他们一定教过你科学。大学总是教科学的。化学之类的——你懂化学吗？"
+“我在牛津读过书，”西奥多告诉他。
+
+“大学生——那他们一定教过你科学。大学总是教科学的。化学之类的——你懂化学吗？”
 
 人群中涌起一阵几乎可以听到的骚动；西奥多犹豫着才回答，舌头在嘴里变得又干又涩。……这些人，这些文明的弃儿，是否希望在他身上找到一个向导和救星，带领他们回归曾经是日常生活一部分的科学——尽管他们对科学毫无实际知识——从而减轻他们野蛮生活的重负？……如果真是这样，对他们撒谎到底有多安全？撒了谎之后，他又能掩饰自己对机械和化学过程的多大无知？他们会对他在成就和证明方面抱有什么期望？……也许是奇迹——彻头彻尾的不可能。……
 
-"科学——他们教过你，"老人反复地、坚持地说道。
+“科学——他们教过你，”老人反复地、坚持地说道。
 
-"是的，他们教过我，"他结结巴巴地说，拖延着回答。"也就是说，我过去常常去听课。……"
+“是的，他们教过我，”他结结巴巴地说，拖延着回答。“也就是说，我过去常常去听课。……”
 
-"那你懂化学？气体——怎么制造它们？……还有机器——你了解机器吗？你能帮我们造机器——告诉我们怎么造一台？"
+“那你懂化学？气体——怎么制造它们？……还有机器——你了解机器吗？你能帮我们造机器——告诉我们怎么造一台？”
 
-那张肮脏的老脸仰望着他，等待着他的"是"；他知道其他那些他看不见的脸也从暗处带着同样诡异的、险恶的热切窥视着他。所有人都在等待，满怀期望。……撒谎的诱惑是压倒性的，阻止他的不是良心的顾虑，而是他根本不可能证明自己拥有他并不具备的知识。老人话语中流露出的那种彻底的无知——"你懂化学——你了解机器吗？"——不会理解应用知识的困难，也分不清理论和即时实践之间的区别。……在绝望中，他只给了他们真相，仅仅只是真相。
+那张肮脏的老脸仰望着他，等待着他的“是”；他知道其他那些他看不见的脸也从暗处带着同样诡异的、险恶的热切窥视着他。所有人都在等待，满怀期望。……撒谎的诱惑是压倒性的，阻止他的不是良心的顾虑，而是他根本不可能证明自己拥有他并不具备的知识。老人话语中流露出的那种彻底的无知——“你懂化学——你了解机器吗？”——不会理解应用知识的困难，也分不清理论和即时实践之间的区别。……在绝望中，他只给了他们真相，仅仅只是真相。
 
 ===Original===
 "I have told you already I am not an engineer—I have never had any training in mechanics. As for chemistry—I had to attend lectures at school and college. But that was all—I never really studied it and I'm afraid I remember very little—almost nothing that would be of any practical use to you.﻿﻿ … I don't know what you want but, whatever it is, it would need some sort of apparatus—a chemist has to have his tools like other men. Even if I were a trained chemist I should need those—even if I were a trained chemist I couldn't separate gases with my bare hands. For that sort of thing you need a laboratory—a workshop—the proper appliances.﻿﻿ … I'll work for you in any way that's possible—any way—but you mustn't expect impossibilities, chemistry and mechanics from a man who hasn't been trained in them.﻿﻿ … And why should you expect me to do what you can't do yourselves—why should you? Is it fair?﻿﻿ …"
@@ -2295,13 +2347,14 @@ There was no immediate answer, but suddenly he knew that the silence around him 
 He was saved and Ada with him—so much he knew; but as yet it was not clear what had saved him. He was to be their man—take an oath and be one with them—and there was the phrase "devil's knowledge," twice repeated.﻿﻿ … He stared stupidly at the man who had granted his life—realizing that his ordeal was over only when the packed room emptied itself and the old man turned back to his fire.
 
 ===Chinese===
-"我已经告诉过你我不是工程师——我从来没有受过任何机械方面的训练。至于化学——我在中学和大学时不得不去听化学课。但仅此而已——我从未真正学过它，恐怕我记住的很少——几乎没有能对你们有任何实际用处的东西。……我不知道你们想要什么，但不管是什么，都需要某种器具——化学家也像其他人一样需要他的工具。即使我是一个训练有素的化学家，我也需要那些工具——即使我是一个训练有素的化学家，我也不能用赤手空拳分离气体。做那种事你需要实验室——车间——合适的设备。……我会尽一切可能为你们工作——任何方式——但你们不能指望一个没有受过训练的人做出不可能的事，指望他精通化学和机械。……而且你们凭什么指望我做到你们自己都做不到的事——凭什么？这公平吗？……"
+
+“我已经告诉过你我不是工程师——我从来没有受过任何机械方面的训练。至于化学——我在中学和大学时不得不去听化学课。但仅此而已——我从未真正学过它，恐怕我记住的很少——几乎没有能对你们有任何实际用处的东西。……我不知道你们想要什么，但不管是什么，都需要某种器具——化学家也像其他人一样需要他的工具。即使我是一个训练有素的化学家，我也需要那些工具——即使我是一个训练有素的化学家，我也不能用赤手空拳分离气体。做那种事你需要实验室——车间——合适的设备。……我会尽一切可能为你们工作——任何方式——但你们不能指望一个没有受过训练的人做出不可能的事，指望他精通化学和机械。……而且你们凭什么指望我做到你们自己都做不到的事——凭什么？这公平吗？……”
 
 没有立即的回答，但他突然意识到，周围的沉默已经不再带有威胁和紧张。老人的眼睛已经离开了他；它们正环视房间，似乎在寻找认同。……最终，它们回到西奥多身上——判决下达了。
 
-"如果你说的都是真的，我们就收留你；但如果你对我们撒了谎，你知道那些被禁止的东西，我们迟早会发现，到那时你就站在那里，我们会杀了你。如果你说的都是真的——一个跟我们一样的普通人，没有魔鬼的知识——你可以到我们这里来，带上你的女人，如果她也没有魔鬼的知识。也就是说，如果你能养活她；我们自己的口粮也只够勉强糊口。从今天起你就是我们的人；明天你要宣誓成为像我们一样的人，过我们这样的日子，成为我们对抗所有敌人和危险的人。你同意吗？"
+“如果你说的都是真的，我们就收留你；但如果你对我们撒了谎，你知道那些被禁止的东西，我们迟早会发现，千真万确，我们会杀了你。如果你说的都是真的——一个跟我们一样的普通人，没有魔鬼的知识——你可以到我们这里来，带上你的女人，如果她也没有魔鬼的知识。也就是说，如果你能养活她；我们自己的口粮也只够勉强糊口。从今天起你就是我们的人；明天你要宣誓成为像我们一样的人，过我们这样的日子，成为我们对抗所有敌人和危险的人。你同意吗？”
 
-他得救了，艾达（Ada）也得救了——这一点他知道；但他还不清楚到底是什么救了他。他将成为他们的人——宣誓与他们融为一体——而那个被重复了两遍的词"魔鬼的知识"……他呆呆地望着那个赐予他生命的人——直到挤满人的房间空了，老人转身回到他的炉火旁，他才意识到磨难已经结束。
+他得救了，艾达也得救了——这一点他知道；但他还不清楚到底是什么救了他。他将成为他们的人——宣誓与他们融为一体——而那个被重复了两遍的词“魔鬼的知识”……他呆呆地望着那个赐予他生命的人——直到挤满人的房间空了，老人转身回到他的炉火旁，他才意识到磨难已经结束。
 
 ## XVIII / 第十八章
 
@@ -2315,11 +2368,12 @@ He was so far taken into tribal fellowship that he had ceased to be openly a pri
 In a flash it was clear to him, and he saw through the farce whereby he had been tested and tempted; understood the motive that had prompted its cruel low cunning and all that the cunning implied of acceptance of barbarism, insistence on it.… What these outcasts, these remnants of humanity feared above all things was a revival of the science, the mechanical powers, that had wrecked their cities, their houses and their lives and made them—what they were.… In knowledge was death and in ignorance alone was a measure of peace and security; hence, fearing lest he was of those who knew too much, they had tempted him to confess to forbidden knowledge, to boast of it—that, having boasted, they might kill him without mercy, make an end of his wits with his life. In the torments inflicted by science destructive they had turned upon science and renounced it; and, that their terrors might not be renewed in the future, they were setting up against it an impassable barrier of ignorance. They had put devil's knowledge behind them—with intention forever.… If when they questioned him and led him on, he had yielded to the natural impulse to lie, they would have knocked him on the head—like vermin—without scruple; and the sweat broke out on him as he remembered how nearly he had lied.…
 
 ===Chinese===
-正是"魔鬼的知识"这个说法，在他最初的困惑消退之后，给了西奥多（Theodore）一把钥匙，让他得以理解眼前这一幕的意义，以及那些他将成为其一员之人的来日前景。还有那突如其来关于马卡姆（Markham）的记忆……在世纪的巅峰之上，在巅峰翻卷而下的那一夜……
+
+正是“魔鬼的知识”这个说法，在他最初的困惑消退之后，给了西奥多一把钥匙，让他得以理解眼前这一幕的意义，以及那些他将成为其一员之人的来日前景。还有那突如其来关于马卡姆的记忆……在世纪的巅峰之上，在巅峰翻卷而下的那一夜……
 
 他已被纳入部落的同伴之列，不再被明目张胆地视为囚徒；但那两个在余下的夜晚与他共用一间棚屋的人，小心地把自己安置在客人与入口之间。他从他们那里几乎问不出什么有见地的话，因为他们一倒到苔藓上便睡着了；然而好几个小时里，他们打着鼾，西奥多却睁着眼躺卧着，努力把关于自己误入的这个世界的零散信息拼凑成形。
 
-"没有魔鬼的知识"——如果他理解得没错，这就是进入灾难之后幸存生活的入场资格。"魔鬼的知识"是——如果他没疯的话——科学、机械、工程方面的学问，那是千千万万普通文明人日常习得的东西。普通人的日常习得之物在这里是该诅咒的；如果他没疯，他之所以保住性命，恰恰是因为他不通这些技艺，没有这些本事。和饶他一命的人一样无知，不懂实用科学和机械——一个普通人，和他们一样。……无知在这里被珍视，被奉为美德——那位老人的盘问"你是上过大学的人？"，实质是伪装成问话的指控。
+“没有魔鬼的知识”——如果他理解得没错，这就是进入灾难之后幸存生活的入场资格。“魔鬼的知识”是——如果他没疯的话——科学、机械、工程方面的学问，那是千千万万普通文明人日常习得的东西。普通人的日常习得之物在这里是该诅咒的；如果他没疯，他之所以保住性命，恰恰是因为他不通这些技艺，没有这些本事。和饶他一命的人一样无知，不懂实用科学和机械——一个普通人，和他们一样。……无知在这里被珍视，被奉为美德——那位老人的盘问“你是上过大学的人？”，实质是伪装成问话的指控。
 
 他猛然间看穿了这一切，看穿了那场测试和引诱他的闹剧；明白了驱动这一切的残忍而卑劣的心机，以及那心机背后对野蛮的接纳与执念。……这些被遗弃者、这些人类残余最恐惧的，莫过于科学和机械力量的复兴——正是这些东西摧毁了他们的城市、房屋和生活，把他们变成了……如今这般模样。……知识带来死亡，唯无知才有几分太平与安全；因此，唯恐他属于知道太多的人，他们引诱他承认禁忌的知识，引诱他炫耀——这样，一旦他炫耀了，他们便可以毫不留情地杀掉他，用他的命了结他的聪明才智。在破坏性科学带来的酷虐折磨中，他们转而对抗科学、弃绝了科学；而为了不让恐惧在未来重演，他们正以无知筑起一道不可逾越的屏障。他们把魔鬼的知识抛在了身后——决意永远如此。……如果在盘问和引诱他的时候，他屈服于撒谎的本能冲动，他们就会像对待害虫一样毫不犹豫地敲碎他的脑袋；想到自己差一点就撒了谎，汗水便从他身上冒了出来。……
 
@@ -2335,15 +2389,16 @@ The command, the prohibition, had suddenly a new significance. Was this, then, t
 He sat numbly repeating the words half aloud till there flashed into his brain a memory, a vision of Markham. In his room off Great Smith Street on the night when war was declared—talking rapidly with his mouth full of biscuit. "Only one thing I'm fairly certain about—I ought to have been strangled at birth.… If the human animal must fight, it should kill off its scientific men. Stamp out the race of 'em!"… What was that but a paraphrase, a modern application of the command laid upon Adam. "Of the Tree of the Knowledge of good and evil thou shalt not eat … lest ye die."
 
 ===Chinese===
+
 他坐起身来，浑身是汗，凝视着黑暗，把前额的头发往后捋去。……他又回到了人群之中——这些人出于蓄意和决断，背弃了他们的祖先以耐心、辛劳和世代积累所获得的知识！他们出于蓄意和决断，企图从他们的子孙手中窃走世代的遗产、人类心智的瑰宝！……这正是此言所指——人类心智的瑰宝！对漫长世代以耐心、学识和虔诚所奋斗之一切的弃绝。……这不可思议、这背叛——一无所知，忘却父辈为他们赢得的一切。……他忆起了往日关于教育乃天赋权利的论说，以及改革者和政党的鼓噪。原来其目的竟在于此。
 
-他自问，这些人究竟是什么人，做出了如此可怕的决定——他们在旧世界里是什么样的人？如今他们企图像野兽一样活着，对他们而言，不仅物质世界已经死亡，人类抱负的世界也已消亡。……他们竟沦落至此，这些曾经是人的人——他们心中的野兽征服了头脑……而如同火焰一般，那条诫命在他脑中灼灼燃起："你不可吃那棵知识树上的果子！你不可吃……免得你死。"
+他自问，这些人究竟是什么人，做出了如此可怕的决定——他们在旧世界里是什么样的人？如今他们企图像野兽一样活着，对他们而言，不仅物质世界已经死亡，人类抱负的世界也已消亡。……他们竟沦落至此，这些曾经是人的人——他们心中的野兽征服了头脑……而如同火焰一般，那条诫命在他脑中灼灼燃起：“你不可吃那棵知识树上的果子！你不可吃……免得你死。”
 
 那条诫命、那道禁令，忽然有了全新的含义。那么，这难道就是那个一直以来看似无意义的传说的真谛？这难道就是那稚拙象征背后的真相？那致命的真相——知识是毁灭之力——毁灭之力如此巨大，凡人、易犯错的人无力驾驭？……奇怪的是他从前竟从未想到过这一点——他一辈子都熟悉这致命的真相，却一直把它当作原始的幼稚之谈来阅读！
 
-"那棵分辨善恶的知识树上的果子，你不可吃……免得你死。……"
+“那棵分辨善恶的知识树上的果子，你不可吃……免得你死。……”
 
-他木然地半声重复着这些词句，直到一个记忆、一个马卡姆的影像闪入脑海。在大史密斯街（Great Smith Street）旁他房间里的那个宣战之夜——马卡姆满嘴饼干飞快地说着话。"我唯一相当确定的一件事是——我出生时就该被掐死。……如果人类这种动物非打不可，那就该杀掉他们的科学家。把这一族斩草除根！"……这难道不是那条降于亚当身上的诫命的改述、一种现代应用？"那棵分辨善恶的知识树上的果子，你不可吃……免得你死。"
+他木然地半声重复着这些词句，直到一个记忆、一个马卡姆的影像闪入脑海。在大史密斯街旁他房间里的那个宣战之夜——马卡姆满嘴饼干飞快地说着话。“我唯一相当确定的一件事是——我出生时就该被掐死。……如果人类这种动物非打不可，那就该杀掉他们的科学家。把这一族斩草除根！”……这难道不是那条降于亚当身上的诫命的改述、一种现代应用？“那棵分辨善恶的知识树上的果子，你不可吃……免得你死。”
 
 ===Original===
 To his first impulse—of amazement and shrinking, as from treason—succeeded understanding of the outlook of these men and their decision. More, he wondered why, even in the worst of his despair, he had always believed in the persistence, the rebirth, of the civilization that had bred him.… These people—he saw it—were logical, as Markham had been logical—were wise after the event as Markham had been wise before it; and it amazed him that in his porings and guessings at a world reviving he had never hit upon their simple solution of the eternal problem of war. Markham's solution; which, till this moment, he had not taken literally.… "You can't combine the practice of science and the art of war; in the end it's one or the other. We, I think, are going to prove that—very definitely." One or the other. The fighting instinct or knowledge!
@@ -2355,15 +2410,14 @@ The thought led him on to wonder whether they were alone in their self-denying o
 In the end, from sheer exhaustion, he ceased to surmise and argue with himself—and slept suddenly and heavily, huddling for warmth on his moss-bed against the body of his nearest gaoler.
 
 ===Chinese===
-继最初的冲动——惊骇与退缩，仿佛面对叛国——之后，他理解了这些人的眼光和他们的决定。更有甚者，他不明白为何即便在最绝望的时候，他也始终相信培育了他的那种文明会延续、会重生。……他看清了——这些人是合乎逻辑的，如同马卡姆曾合乎逻辑一样；他们事后明智，正如马卡姆事前明智；令他惊异的是，在他反复揣度和猜测那个复兴中的世界时，竟从未想到过他们对战争这一永恒难题的简单解答。马卡姆的解答——直到此刻，他才按字面意思来理解。……"科学的实践与战争的艺术不可兼得；到头来只能取其一。我想，我们将以非常明确的方式证明这一点。"取其一。战斗本能与知识！
+
+继最初的冲动——惊骇与退缩，仿佛面对叛国——之后，他理解了这些人的眼光和他们的决定。更有甚者，他不明白为何即便在最绝望的时候，他也始终相信培育了他的那种文明会延续、会重生。……他看清了——这些人是合乎逻辑的，如同马卡姆曾合乎逻辑一样；他们事后明智，正如马卡姆事前明智；令他惊异的是，在他反复揣度和猜测那个复兴中的世界时，竟从未想到过他们对战争这一永恒难题的简单解答。马卡姆的解答——直到此刻，他才按字面意思来理解。……“科学的实践与战争的艺术不可兼得；到头来只能取其一。我想，我们将以非常明确的方式证明这一点。”取其一。战斗本能与知识！
 
 人，因为要战斗，就必须否认自己拥有知识——那驾驭自然之力的知识；自然的秘密必须被他自身的无知所遮蔽——以免在他内心战斗冲动涌起之时，知识成为他无限毁灭的工具。这些叛逆者，在痛苦中，为自己的罪孽——为整个世界的共同罪孽——做了忏悔；直面了自身本性的残酷；弃绝了知识树上的果子，引领自己走出了诱惑。既然作为有情欲的人必须战斗，他们便限制自己的毁灭之力。……他如此解读他们那奇特的自我克制法令。
 
-这个想法引导他进一步思索：他们是否是唯一实行自我克制法令的人。……当然不是——除非他们隐居在彻底的隔绝之中，与同类全无接触。而他们显然并非与世隔绝；他们提到过更强大的人，提到过属于他们的土地——这意味着存在边界体系，以及对越界和偷窃的惩罚。此外，"对抗一切敌人"这一措辞至少暗示了流血冲突的可能性——然而那些没有放弃机械和科学知识之优势的敌人，将会是能够一交手就压倒以蛮族方式作战的族群的敌人。……那么，他们与一个更文明的世界、与那些没有弃绝知识的族群之间，究竟是什么关系？……
+这个想法引导他进一步思索：他们是否是唯一实行自我克制法令的人。……当然不是——除非他们隐居在彻底的隔绝之中，与同类全无接触。而他们显然并非与世隔绝；他们提到过更强大的人，提到过属于他们的土地——这意味着存在边界体系，以及对越界和偷窃的惩罚。此外，“对抗一切敌人”这一措辞至少暗示了流血冲突的可能性——然而那些没有放弃机械和科学知识之优势的敌人，将会是能够一交手就压倒以蛮族方式作战的族群的敌人。……那么，他们与一个更文明的世界、与那些没有弃绝知识的族群之间，究竟是什么关系？……
 
 最终，精疲力竭之下，他不再揣测、不再与自己争辩——沉沉地、突然地睡去了，蜷缩在苔藓铺就的床铺上，紧贴着身旁看守的身体取暖。
-
----
 
 ===Original===
 It was a thrust from a foot that awakened him, and he crawled out shivering into the half-light of dawn and the chill of a frostbitten morning; the camp was alive and emerging from its shelters, the women already occupied in cooking the morning meal. Theodore and his guardians shared a bowl of steaming mess; a mingling of potatoes, dried greenstuff and gobbets of meat which he guessed to be rat-flesh. They shared it wolfishly, each man eating fast lest his fellows had more than their portion; the meal over, the bowl was flung back to the women for washing, and his gaolers—his mates now—relaxed; there was no further reason for unfriendliness and they were willing enough to be communicative, with the slow uncommunicativeness of men who have little but their daily round to talk about.
@@ -2371,9 +2425,10 @@ It was a thrust from a foot that awakened him, and he crawled out shivering into
 They had neighbours, yes—at least what you might call neighbours; there was a settlement, much the same size as their own, some three or four hours' journey away, on the other side of the river—that was the nearest, and the tribesmen met sometimes but not often. Being questioned, they explained that there was frequent trouble about fishing rights—where our stretch of river ended and theirs began; trouble and, now and then, fighting. Yes, of course, they lived as we do—how else should they live?… They were better off for shelter, having taken possession of a village—but we, in the hills, were much safer, not so easy to attack or surprise.… No, they were not the only ones; on this side the river, but farther away, was another settlement, a larger one; there had been trouble with them, too, as they were very short of food and sent out raiding parties. They had fallen on the village across the water, carried off some of its winter stock and set light to three or four houses; later—a month ago—they had fallen on us, less successfully because we were warned and on the lookout for them.… That was why we always have watchers at night—the watchers who saw your fire.…
 
 ===Chinese===
+
 他被一脚踢醒，哆哆嗦嗦地爬出来，迎上黎明的微光和霜冻早晨的寒意；营地已活泛起来，人们正从各自的栖身处走出来，女人们已经在忙着做早饭。西奥多和他的看守们共享了一碗热气腾腾的糊粥——土豆、干菜叶和肉块的混合物，他猜那是鼠肉。他们狼吞虎咽地分吃着，每个人都快快地吃，生怕同伙多占了份额；饭毕，碗被扔回给女人们去洗，他的看守们——现在该叫同伴了——也放松下来；已无理由再保持敌意，他们很乐意聊上几句，带着那种除了日常琐事便无话可说之人的慢吞吞和寡言。
 
-他们有邻居，是的——至少算是你所说的邻居；有一个与他们规模相仿的聚落，在河对岸，大约三四小时的路程——那是最近的，部落的人偶尔碰面，但不常来往。经询问，他们解释说，关于捕鱼权——即我们的河段到哪里结束、他们的从哪里开始——常常发生争端；争端不断，偶尔还有打斗。是的，当然，他们和我们一样过活——还能怎样过活呢？……他们在住所方面更宽裕些，占据了一个村子——但我们在山里安全得多，不容易被攻击或偷袭。……不，他们并不是唯一的一伙；河的这一边，但更远些，还有另一个聚落，更大的一个；和他们也出过麻烦，因为他们非常缺粮，会派出劫掠队。他们袭击了河对岸的村子，抢走了一些过冬的存粮，还放火烧了三四栋房子；后来——大约一个月前——他们袭击了我们，不太成功，因为我们提前得到了消息，对他们有所防备。……所以我们总在夜里安排守夜人——就是发现了你们篝火的那些守夜人。……
+他们有邻居，是的——至少算是你所说的邻居；有一个与他们规模相仿的聚落，在河对岸，大约三四小时的路程——那是最近的，部落的人偶尔碰面，但不常来往。经询问，他们解释说，关于捕鱼权——即我们的河段到哪里结束、他们的从哪里开始——常常发生争端；争端不断，偶尔还有打斗。是的，当然，他们和我们一样过活——还能怎样过活呢？……他们在住所方面更宽裕些，占据了一个村子——但我们在山里安全得多，不容易被攻击或偷袭。……不，他们并不是唯一的一伙；河的这一边，但更远些，还有另一个聚落，更大的一个；和他们也出过麻烦，因为他们非常缺粮，会派出劫掠队。他们袭击了河对岸的村子，抢走了一些过冬的存粮，还放火烧了三四栋房子；后来——大约一个月前——他们袭击了我们，不太成功，因为我们提前得到了消息，对他们有所防备。……所以我们总在夜里安排守夜人——就是发现了你篝火的那些守夜人。……
 
 ===Original===
 Even from a first halting conversation with men who found anything but sheer statement of fact a difficulty, Theodore was able to construct in outline the common life of this new humanity, its politics, internal and external. The constitution of the tribe—the origin and keystone of the social system—had been, in the beginning, as much a matter of reckless chance as the mating of himself and Ada; small wandering groups of men, who had come alive through the agony of war and famine, had been knit together by a common need or a terror of loneliness, and insensibly welded into a whole, an embryo community. It was a matter of chance, too, in the beginning whether the meeting with another little wandering group would result in bloodshed for the possession of food—sometimes for the possession of women—or a welcome and the joining up of forces; but to the joining-up process there was always a limit—the limit of resources available. A tribe which desired to augment its strength as against its rivals was faced with the difficulty of filling many hungry mouths.… Their own community had once been faced with such a difficulty and had solved it by driving out three or four of its weaker members.
@@ -2383,9 +2438,10 @@ Even from a first halting conversation with men who found anything but sheer sta
 He surmised as he listened—and realized later—that it was the need of avoiding constant strife that had broken the nomadic habit and solidified the wandering and fluid groups into tribes with a settled dwelling-place. Until a limit was set to their wanderings, groups and single nomads drifted hither and thither in the search for food, snarling at each other when they met; the end of sheer anarchy came with appropriation, by a particular group, of a stretch of country which gave some promise of supporting it. That entailed the institution of communal property, the setting up of a barrier against the incursions of others—a barrier which was also a limit beyond which the group must not trespass on the land and possessions of others.… Swiftly, insensibly and naturally, there was growing up a system of boundaries; boundaries established, in the first place, by chance, by force or rough custom and defined later by meetings between headmen of villages. Within its boundaries each tribe or group existed as best it might, overstepping its limits at its peril; but disputing at intervals—as men have disputed since the world began—the precise terms of the agreement that defined its limits. And, agreements being verbal only, there were many occasions for dispute.
 
 ===Chinese===
-即便只是与那些除了陈述事实便觉困难的人进行最初的断断续续的对话，西奥多也得以大致勾勒出这个新人类的共同生活、其内部和外部的政治。部落的构成——社会制度的起源和基石——在最初，和他自己与艾达（Ada）的结合一样，纯属鲁莽的偶然；一小群一小群在战争和饥荒的苦难中活下来的人，因共同的需要或对孤独的恐惧而联结在一起，不知不觉间锻造成一个整体、一个雏形的共同体。起初，与另一小群流浪者的相遇是会因争夺食物——有时是争夺女人——而引发流血，还是会受到欢迎并联合力量，也全凭运气；但联合的过程始终有一个限度——那就是可用资源的限度。一个部落若想增强实力以对抗对手，便面临填饱更多饥饿之口的难题。……他们自己的共同体曾面临这样的难题，驱逐了三四个较弱的成员，以此解决了问题。
 
-"他们后来怎么样了？"西奥多问道，得到的回答是没人知道。那是在冬天，粮食告罄，他们被赶了出去——其中一些人在入夜后回到营地边缘，哭喊着要求重新被接纳。男人们跑出来用棍棒和投石将他们赶走。此后他们便走了，再未出现。……后来到了夏天，一场疾病爆发，再次减少了他们的人口。当风沿着山谷长时间吹来时，会带来一股恶臭——还有苍蝇。那就是致病的原因。疫病非常严重；据说下游的一个村子里，超过一半的居民死了。
+即便只是与那些除了陈述事实便觉困难的人进行最初的断断续续的对话，西奥多也得以大致勾勒出这个新人类的共同生活、其内部和外部的政治。部落的构成——社会制度的起源和基石——在最初，和他自己与艾达的结合一样，纯属鲁莽的偶然；一小群一小群在战争和饥荒的苦难中活下来的人，因共同的需要或对孤独的恐惧而联结在一起，不知不觉间锻造成一个整体、一个雏形的共同体。起初，与另一小群流浪者的相遇是会因争夺食物——有时是争夺女人——而引发流血，还是会受到欢迎并联合力量，也全凭运气；但联合的过程始终有一个限度——那就是可用资源的限度。一个部落若想增强实力以对抗对手，便面临填饱更多饥饿之口的难题。……他们自己的共同体曾面临这样的难题，驱逐了三四个较弱的成员，以此解决了问题。
+
+“他们后来怎么样了？”西奥多问道，得到的回答是没人知道。那是在冬天，粮食告罄，他们被赶了出去——其中一些人在入夜后回到营地边缘，哭喊着要求重新被接纳。男人们跑出来用棍棒和投石将他们赶走。此后他们便走了，再未出现。……后来到了夏天，一场疾病爆发，再次减少了他们的人口。当风沿着山谷长时间吹来时，会带来一股恶臭——还有苍蝇。那就是致病的原因。疫病非常严重；据说下游的一个村子里，超过一半的居民死了。
 
 他一边听一边推测——后来才意识到——正是避免持续冲突的需要打破了游牧习惯，将漂泊不定的流动群体固化为拥有定居点的部落。在流浪不受限制之前，各群体和独行的游牧者四处漂泊寻找食物，相遇时便龇牙相向；纯粹的无政府状态的终结，始于某个特定群体占据了一片有望供养自己的土地。这导致了公共财产制度的确立，以及抵御外人入侵的屏障的建立——这道屏障同时也是一个界限，群体不得越过它去侵入他人的土地和财产。……一套边界体系正在迅速地、不知不觉地、自然而然地生长起来；边界最初由偶然、武力或粗陋的习俗所确立，后来则由村寨头人之间的会面来划定。在各自的边界之内，每个部落或群体尽力生存，越界便有危险；但也会不时地——正如自世界开辟以来人们一直在争论的那样——就划定边界的协议的具体条款发生争执。而由于协议仅凭口头，争端便有了许多借口。
 
@@ -2395,11 +2451,10 @@ As he questioned his new-made comrades and heard their answers, there died in Th
 Direct questioning brought only a shake of the head. Towns—yes, of course there were towns—further on; but no one lived in them—you could not get a living out of pavements, bricks and hard roads.… Up the river—the way he had come—was a stretch of dead land where nothing grew and no one lived; he had seen it for himself and knew best what lay beyond it. Lower down the river were the other camps like their own; so many they knew of, and others they had heard of further off. In the distance—on the other side of those hills—there had been a large town in the old days; ruins of it—miles of streets and ruins—were lying on both banks of the river. They themselves had never entered it—only seen it from a distance—but those who lived nearer had said it was mostly in ruins and that bodies were thick in the streets. In the summer, they had heard, it was forbidden to enter it; because it was those who had gone there in search of plunder who first were smitten with the sickness which spread from their camp along the valley. It was the wind blowing over the town—so they said—which brought the bad smell and the flies.… No, they did not know its name; had never heard it.
 
 ===Chinese===
-当他询问新结识的同伴并倾听他们的回答时，西奥多心中仅存的那个希望破灭了——他曾以为，这些他误入其间的、如同田野牲畜一般活着的人，不过是一个正在复兴的文明世界的边缘居民。他没有听到关于以任何不同于他们自身方式生活的人的任何消息、任何传闻；所谈论的只有这里的一个营地、那里的一个村寨——人们在其中捕鱼、打猎、刨挖土地以寻找他人播下的残余。各群体之间的正式交往充满猜忌和圆滑的外交手腕，全靠头人们的会面来维系；尽管随着生活日渐安稳，偶有以物易物的贸易。有一个共同体定居在一片被遗弃的土豆田里，即便在粗放而无技艺的耕作下，产出也绰绰有余；另一个共同体则奇迹般地拥有了山羊——起初不过三四只，在山间被发现，从那场将乡间牲畜屠杀殆尽的饥荒中逃脱出来。他们繁殖这些山羊，招人妒忌，手持武器守护它们，偶尔拿来交换；换来的价格每每引起苦涩的怨恨和争执。……然而，那些拥有比山羊或他人田地遗余更多财产的人，那些像世界文明时代人们曾经生活的样子一样生活的人——无影无踪，连一句话都听不到！
+
+当他询问新结识的同伴并倾听他们的回答时，西奥多心中仅存的那个希望破灭了——他曾以为，这些他误入其间的、如同田野牲畜一般活着的人，不过是一个正在复兴的文明世界的边缘居民。他没有听到关于以任何不同于他们自身方式生活的人的任何消息、任何传闻；所谈论的只有这里的一个营地、那里的一个村寨——人们在其中捕鱼、打猎、刨挖土地以寻找他人播下的残余。各群体之间的正式交往充满猜忌和圆滑的外交手腕，全靠头人们的会面来维系；尽管随着生活日渐安稳，偶有以物易物的贸易。有一个共同体定居在一片被遗弃的土豆田里，即便在粗放而无技艺的耕作下，产出也绰绰有余；另一个共同体则奇迹般地拥有了山羊——起初不过三四只，在山间被发现，从那场将乡间牲畜屠杀殆尽的饥荒中逃脱出来。他们繁殖这些山羊，招人妒忌，手持武器守护它们，偶尔拿来交换；换来的价格每每引起苦涩的怨恨和争执。……然而，那些拥有比山羊或他人田地遗余更多财产的人，那些还按文明时代的方式生活的人——无影无踪，连一句话都听不到！
 
 直接发问只换来摇头。城镇——当然有城镇——在更远的地方；但没人住在里面——你没法靠人行道、砖石和硬路谋生。……沿河上游——也就是他来的方向——有一片死寂的土地，寸草不生，无人居住；他亲眼见过，也最清楚那之后是什么。河的下游是其他像他们一样的营地；他们知道的就有那么多，还听说更远处有一些。在远方——在那些山的另一边——过去有一座大城；它的废墟——绵延数英里的街道和断壁残垣——横卧在河的两岸。他们自己从未进去过——只是从远处眺望过——但住得更近的人说那里大半已是废墟，街上尸体累累。夏天，他们听说，入城是被禁止的；因为正是那些进去搜寻财物的人最先染上了疫病，从他们的营地沿山谷蔓延开来。正是吹过城镇的风——他们如此说——带来了恶臭和苍蝇。……不，他们不知道它的名字；从未听说过。
-
----
 
 ===Original===
 It was when he turned from the present to the past that Theodore found himself against a barrier, the barrier unexpected of a plain unwillingness to talk of the world that had vanished. When spoken of at all it was spoken of carefully, with precaution and choosing of phrase, and no man gave easily many details of his life before the Ruin.
@@ -2409,9 +2464,10 @@ At first the strange attitude puzzled him—he could make nothing of the odd, su
 The seed of his doctrine fell on fruitful soil—on brutalized minds in starved bodies; the shaggy, half-naked enthusiast was hailed as a lawgiver, saint and saviour, and the harvest of souls was abundant. On every side the faith was embraced with fervour; the bitter experience of the convert confirming the prophet's inspiration. Tribe after tribe reconciled itself to a God who had turned in wrath from His creatures, offended by their upstart pretensions and encroachments on the power of Deity. Tribe after tribe made confession of its sin, grovelling at the feet of a jealous Omnipotence and renouncing the works of the devil and the deadly pride of the intellect; and in tribe after tribe there were hideous little massacres—blood-offerings, sweet and acceptable sacrifice, that should purify mankind from its guilt. Those who were known to have pried into the hidden secrets of Omnipotence were cut off in their wickedness, lest they should corrupt others—were dragged to the feet of the prophet and slaughtered, lest they should defile humanity anew through the pride of the intellect and the power of their devil-sent knowledge. Men known to be learned or suspected of learning; men possessed of no more than mechanical training and skill.… There was a story of one whom certain in the tribe would have spared—a doctor of medicine who had comforted many in the past. But the prophet cried out that this uttermost sacrifice, too, was demanded of them till, frenzied with piety, they turned on their healer and beat out the brains that had served them.… And over the bodies had followed an orgy of repentance, of groaning and revivalistic prayer; the priest blessing the sacrifice with uplifted arms and calling down the vengeance of God Most High upon those who should be false to the vow they had sworn in the blood of sinners. He chanted the vow, they repeating it after him; taking oath to renounce the evil thing, to stamp it out wherever met with, in man, in woman, in child.
 
 ===Chinese===
+
 当西奥多从当下转向过去时，他发现自己撞上了一道屏障——一道出人意料的、赤裸裸的不愿谈论已消逝世界的屏障。即便谈论，也是小心翼翼地、字斟句酌地谈，没有人轻易透露自己在灾难之前的生活细节。
 
-起初这奇特的态度令他困惑——他摸不透那些古怪、警惕的目光——那是他的提问所招致的回应——那些试图回避的举动、那些谨慎的、不置可否的回答；他渐渐才领悟到这些态度的含义，才明白这些人加诸自身的对过去的弃绝是多么彻底。遗忘——西奥多后来得知——不仅仅是预防措施；它在新生的世界里被作为宗教来宣讲、作为信条来接受。那个以宗教的语言表达了共同需要和本能的先知，在适当的时候现身了——一个目光狂热、口才雄辩的稻草人般的人物，燃烧着对自己神圣使命的信念，燃烧着对世界之罪的憎恶。他来自无人知晓的所在，带着他的福音穿行于一片荒芜的土地，宣扬他的"通过无知获得拯救"的信条，诅咒那些尚未悔悟的罪人——他们竟妄图保留那招致了上帝对世界之审判的致命知识！
+起初这奇特的态度令他困惑——他摸不透那些古怪、警惕的目光——那是他的提问所招致的回应——那些试图回避的举动、那些谨慎的、不置可否的回答；他渐渐才领悟到这些态度的含义，才明白这些人加诸自身的对过去的弃绝是多么彻底。遗忘——西奥多后来得知——不仅仅是预防措施；它在新生的世界里被作为宗教来宣讲、作为信条来接受。那个以宗教的语言表达了共同需要和本能的先知，在适当的时候现身了——一个目光狂热、口才雄辩的稻草人般的人物，燃烧着对自己神圣使命的信念，燃烧着对世界之罪的憎恶。他来自无人知晓的所在，带着他的福音穿行于一片荒芜的土地，宣扬他的“通过无知获得拯救”的信条，诅咒那些尚未悔悟的罪人——他们竟妄图保留那招致了上帝对世界之审判的致命知识！
 
 他的教义之种落到了丰饶的土壤上——落到了饥饿身体中被兽化的心灵上；那个毛发蓬乱、半裸的热情者被奉为立法者、圣人和救世主，灵魂的收获十分丰盛。四面八方的人以狂热拥抱了这一信仰；皈依者的痛苦经历印证了先知的灵感。一个又一个部落接受了那位因造物的僭越和对神性权力的侵犯而震怒背弃他们的上帝。一个又一个部落忏悔了自己的罪过，匍匐在嫉妒的全能者脚下，弃绝了魔鬼的作为和那致命的知识骄傲；一个又一个部落发生了骇人的小型屠杀——血祭，那甘美而被悦纳的献祭，用以洗净人类的罪愆。那些被知悉窥探了全能者隐秘的人，在邪恶中被剪除，以免他们腐蚀他人——被拖到先知脚下屠杀，以免他们通过知识的骄傲和那魔鬼所赐知识的力量再次玷污人类。被知晓有学问或被怀疑有学问的人；仅仅拥有机械训练和技能的人。……有一个故事，讲的是部落中某些人本想饶过的一位——一个过去曾安慰过许多人的医生。但先知高喊，这最终极的牺牲也是他们必须献上的，直到他们被虔诚冲昏了头脑，转而攻击自己的治疗者，打碎了曾为他们效力的脑颅。……尸体之上接着是一场忏悔的狂欢、呻吟和复兴式的祈祷；祭司高举双臂祝福祭品，祈求至高上帝将复仇降于那些背弃了他们以罪人之血所立誓言的人。他吟诵誓言，他们跟着重复；宣誓弃绝那邪恶之物，无论在何处发现——在男人身上、在女人身上、在孩子身上——都要将其根除。
 
@@ -2421,11 +2477,10 @@ The prophet (so Theodore learned) had continued his wanderings, preaching the go
 Lest it should fade from their minds, there were days set apart for renewal of the vow, for public, ceremonial repetition of the creed and doctrine of ignorance; and, with the Ruin an ever-present memory to the remnant of humanity, the tendency was to interpret the Law with all strictness—there were devotees and fanatics who watched with a mingling of animal fear and religious hate for signs of relapse and backsliding. Denunciation was of all things dreaded; and outspoken regret for a world that had passed had more than once been pretext for denunciation. To dwell in speech on the doings of that world might be interpreted—had been interpreted—as a hankering after the Thing Forbidden, a desire to revive the Accursed.… Hence the parrying of questions, the barrier of protective silence which the newcomer broke through with difficulty.
 
 ===Chinese===
+
 先知（西奥多后来得知）继续他的漫游，一路宣讲福音——穿过一个又一个村寨、一个又一个聚落，直到他消失在传闻所能及的范围之外。他嘱咐他的追随者等待他的回归；但无论他是否再来，他的教义都已牢牢确立。他为他的皈依者留下了教士阶层的萌芽、一套传统和一部律法——律法中包括对未能遵守誓言者的死刑惩罚。……
 
 为了不让誓言在他们脑中褪色，设有特定的日子来重申誓言，公开、仪式化地重复无知的信条和教义；而由于灾难对人类残余而言是永远鲜活的记忆，人们倾向于以最严苛的方式来诠释律法——有些虔信者和狂热者以动物般的恐惧和宗教式的憎恶，监视着背离和倒退的迹象。告密举报是所有事情中最令人恐惧的；对那个已逝世界直言不讳的怀念不止一次成为被举报的口实。在言谈中沉湎于那个世界的行事，可能被解读——也确实曾被解读为——对禁忌之物的渴望，对复兴那受诅咒之物的企求。……因此才有了对提问的闪避，那由保护性沉默筑起的屏障，新来者难以突破。
-
----
 
 ===Original===
 It took more than a day for Theodore to understand his new world and its meaning, to grasp its social system and civil and religious polity; but at the end of one day he knew roughly the conditions in which he was destined to live out the rest of his life.
@@ -2467,13 +2522,14 @@ The night was rainless, and when the meal was over the men, for the most part, l
 "Give me both your hands," he ordered—and held them between his own. As in days long past—(so Theodore remembered)—the overlord, the suzerain, had taken the hands of his vassal.﻿﻿ … Did he remember—this latter-day barbarian—the ritual of chivalry, the feudal customs of Capet, Hohenstaufen and Plantagenet? Or was his imitation of their lordly rite unconscious?
 
 ===Chinese===
+
 暮色降临时，男人们三三两两地回到了村子，女人们则忙着在露天的篝火上——只要天气干燥——以及在泥砌的遮风灶台上烹煮晚饭。当她们让男人们久等盘碗食物时，就会传来不耐烦的叫喊，偶尔还有拳头落下。……西奥多吃着晚饭，突然注意到，虽然有一两个女人抱着婴儿，但营地里没有一个比爬行阶段更大的孩子——没有一个孩子从那场灾难中幸存下来。
 
 那晚没有下雨，饭后大多数男人躺在或蹲在篝火旁——有些人昏昏欲睡，有些人在跟妻子说话；但仪式开始时他们都站了起来，头领要求安静，用一只脏兮兮的爪子般的手向西奥多招了招。
 
-"过来！"西奥多应声走了过去。老人坐在一棵倒下的树干上；他等到部落成员们——所有人——在两侧站好，然后示意西奥多跪下。
+“在！”西奥多说着走了过去。老人坐在一棵倒下的树干上；他等到部落成员们——所有人——在两侧站好，然后示意西奥多跪下。
 
-"把你的双手都给我，"他命令道——然后把它们握在自己双手之间。正如久远的往日——（西奥多记得）——宗主、君主握住了他的封臣的双手。……这位后世的野蛮人——他是否还记得骑士制度的礼仪，卡佩（Capet）、霍亨施陶芬（Hohenstaufen）和金雀花（Plantagenet）王朝的封建习俗？还是说他模仿那套庄严仪式只是出于无意识？
+“把你的双手都给我，”他命令道——然后把它们握在自己双手之间。正如久远的往日——（西奥多记得）——宗主、君主握住了他的封臣的双手。……这位后世的野蛮人——他是否还记得骑士制度的礼仪，卡佩（Capet）、霍亨施陶芬（Hohenstaufen）和金雀花（Plantagenet）王朝的封建习俗？还是说他模仿那套庄严仪式只是出于无意识？
 
 ===Original===
 "So that you may live and be one of us," the old man began, "you will swear two things—to be true to your fellows and humble and meek towards God. Before God and before all of us you will take your oath; and, if you break it, may you die the death of the wicked and may fire consume you to eternity!"
@@ -2491,17 +2547,18 @@ The words were intoned and not spoken for the first time: the ritual of the cere
 And word by word, and line by line, Theodore repeated the formula that cut him off from the world of his youth and the heritage of all the ages. It was a rhythmical formula, its phrasing often Biblical; instinctively the prophet, when he framed his new ritual, had followed the music of the old.﻿﻿ … Written pages and the stonework of churches might perish, but the word that was spoken endured.﻿﻿ …
 
 ===Chinese===
-"为了让你活下来并成为我们的一员，"老人开口说道，"你要宣誓两件事——忠于你的同伴，对上帝谦卑温顺。在上帝面前，在我们所有人面前，你将立下誓言；如果你违背了它，愿你像恶人一样死去，愿烈火将你焚烧到永恒！"
+
+“为了让你活下来并成为我们的一员，”老人开口说道，“你要宣誓两件事——忠于你的同伴，对上帝谦卑温顺。在上帝面前，在我们所有人面前，你将立下誓言；如果你违背了它，愿你像恶人一样死去，愿烈火将你焚烧到永恒！”
 
 这些话是以吟诵的方式说出的，并非第一次：仪式的仪轨已经确立，在特定的节点和间隔处，旁观者会以低声的赞同或警告插话——这已经成了惯例。
 
-"首先：你要宣誓，直到死亡降临，做我们的人，对抗一切危险和敌人。"
+“首先：你要宣誓，直到死亡降临，做我们的人，对抗一切危险和敌人。”
 
-"我愿做你们的人直到死亡降临，"西奥多宣誓道，"对抗一切危险和敌人。"
+“我愿做你们的人直到死亡降临，”西奥多宣誓道，“对抗一切危险和敌人。”
 
-"你们是见证人，"头领环顾四周说道，听众以一阵低沉的附和声回应。女人们没有加入——她们似乎没有表决或同意的权利；但她们全都凑近了，从男人们的肩膀后面窥视着仪式。
+“你们是见证人，”头领环顾四周说道，听众以一阵低沉的附和声回应。女人们没有加入——她们似乎没有表决或同意的权利；但她们全都凑近了，从男人们的肩膀后面窥视着仪式。
 
-"现在，"命令传来，"你要向上帝宣誓，净化你的心灵，放弃魔鬼的知识——为你自己，也为你的后人。跟着我一句一句地念——用你的心和你的嘴唇一同宣誓。"
+“现在，”命令传来，“你要向上帝宣誓，净化你的心灵，放弃魔鬼的知识——为你自己，也为你的后人。跟着我一句一句地念——用你的心和你的嘴唇一同宣誓。”
 
 于是，一字一句，一行一行，西奥多重复着那将他与青年时代的世界以及所有世代的遗产割裂开来的誓词。那是一套有韵律的仪文，措辞常常带有《圣经》风格；那位先知在制定他的新仪式时，本能地遵循了古老的音乐。……写在纸上的文字和教堂的石刻可能朽坏，但被说出的话却长存。……
 
@@ -2523,30 +2580,32 @@ He rose and looked round him on the faces that were near enough to see—searche
 The old man stretched out a hand in token of comradeship admitted—and Theodore took it mechanically.
 
 ===Chinese===
-"我在上帝面前、在人面前宣誓起誓，我愿一生谦卑行走，摒弃智识的骄傲。铭记温柔的人必承受地土，心灵贫穷的人在至高者眼中蒙悦纳。因此，我宣誓起誓，我愿净化我心中被禁止之物，我愿弃绝并驱逐一切关于那不被允许我这有罪之人知晓的学问的记忆。我所知所记的那些被禁止之物，对我来说将如同死去，如同从未诞生。……愿我的双手在我着手制造那被禁止之物前被砍掉；愿失明击打我，若我试图窥探上帝的隐秘奥秘。探究大地的秘密，探究空气的秘密，水或火的秘密。因为耶和华我们的上帝是嫉妒的上帝，大地、空气、水和火的秘密属于创造它们的祂，不可向罪人揭示。……因此，我祈求我的舌头在我说出一个字之前便烂在口中，若那一个字会激起他人对不可揭示之物的渴望。
 
-"我呼求至高的主——祂造了天和地以及其中一切——来听我所起的这誓；若我背弃了这誓，我呼求祂以最大的愤怒降罚于我。……我呼求我的同胞来听我所起的这誓；若我以思想、言语或行为背弃了这誓，愿他们毫不留情地流我的血。若我背弃了这誓，愿他们将我的罪报应到我的头上；正如我将把他们的罪报应到任何一个——在我眼前或在我耳中——渴求被禁止之物的男人、女人或孩子身上。
+“我在上帝面前、在人面前宣誓起誓，我愿一生谦卑行走，摒弃智识的骄傲。铭记温柔的人必承受地土，心灵贫穷的人在至高者眼中蒙悦纳。因此，我宣誓起誓，我愿净化我心中被禁止之物，我愿弃绝并驱逐一切关于那不被允许我这有罪之人知晓的学问的记忆。我所知所记的那些被禁止之物，对我来说将如同死去，如同从未诞生。……愿我的双手在我着手制造那被禁止之物前被砍掉；愿失明击打我，若我试图窥探上帝的隐秘奥秘。探究大地的秘密，探究空气的秘密，水或火的秘密。因为耶和华我们的上帝是嫉妒的上帝，大地、空气、水和火的秘密属于创造它们的祂，不可向罪人揭示。……因此，我祈求我的舌头在我说出一个字之前便烂在口中，若那一个字会激起他人对不可揭示之物的渴望。
 
-"唯有如此，我们才能净化和洗涤我们的心灵；唯有如此，我们才能在没有魔鬼知识的情况下生活，并在没有它的情况下养育我们的孩子。愿这地在我们活着的日子里享有平安，愿至高者的愤怒远离我们。
+“我呼求至高的主——祂造了天和地以及其中一切——来听我所起的这誓；若我背弃了这誓，我呼求祂以最大的愤怒降罚于我。……我呼求我的同胞来听我所起的这誓；若我以思想、言语或行为背弃了这誓，愿他们毫不留情地流我的血。若我背弃了这誓，愿他们将我的罪报应到我的头上；正如我将把他们的罪报应到任何一个——在我眼前或在我耳中——渴求被禁止之物的男人、女人或孩子身上。
 
-"愿上帝如此帮助我。阿门。"
+“唯有如此，我们才能净化和洗涤我们的心灵；唯有如此，我们才能在没有魔鬼知识的情况下生活，并在没有它的情况下养育我们的孩子。愿这地在我们活着的日子里享有平安，愿至高者的愤怒远离我们。
 
-"阿门！"两侧那群朦胧的人影齐声回应；当他们的声音回响在夜色中消散后，头领松开了西奥多的双手。
+“愿上帝如此帮助我。阿门。”
 
-他站起来，环顾四周那些近得能看清的面孔——在火光中搜寻着遗憾或对过去的记忆……而在那一圈木然无表情的面孔和沙漠般寂静的更远处、更深处，他看见了马卡姆（Markham）在为过去的世纪举杯致意，听见了万人的动人雷鸣和威斯敏斯特教堂钟声的祈祷。
+“阿门！”两侧那群朦胧的人影齐声回应；当他们的声音回响在夜色中消散后，头领松开了西奥多的双手。
 
-> 主——穿越——这一刻——……
+他站起来，环顾四周那些近得能看清的面孔——在火光中搜寻着遗憾或对过去的记忆……而在那一圈木然无表情的面孔和沙漠般寂静的更远处、更深处，他看见了马卡姆在为过去的世纪举杯致意，听见了万人的动人雷鸣和威斯敏斯特教堂钟声的祈祷。
+
+> 主啊——引领——此时此刻……
 
 老人伸出一只手，表示接纳他为同袍——西奥多机械地握住了它。
 
-## XX
+## XX / 第二十章
 
 ===Original===
 With dawn Theodore and a stolid companion, appointed by the headman, set out on their journey to the camp where Ada awaited them. They reached it only after weatherbound delays; as they towed their boat against a current that was almost too strong for their paddling they were overtaken by a blinding snowstorm and escaped from it barely with their lives. They made fast their boat to the stump of a tree and groped through the smother to a shed near the river’s edge; and there, for the better part of a day, they sheltered while the storm lasted. When it moderated and they pushed on through the dead village, a thick sheet of snow had obliterated the minor landmarks whereby Theodore had been wont to guide his way. It was close upon sunset on the third day of their journey when they trudged into the hidden valley and the familiar tree-clump came in sight—and dusk was thickening into moonless dark when Ada, hearing voices, ran forward with a scream of welcome. She sobbed and laughed incoherently as she clung round her husband’s neck; hysterical, perhaps near insanity, through loneliness and the terror of loneliness.
 In the intensity of her relief at the ending of her ordeal she forgot, at first, to be greatly disappointed because the world of Theodore’s discovery was a world without a cinema or charabanc; with her craving for company, it was sheer delight to know that in a few days more she would be in the midst of some two score human beings, whatever their manner of living. It took time and explanation to make her understand that the desire for charabanc and cinema must no longer be openly expressed; she stared uncomprehendingly when Theodore strove to make clear to her the religious, as well as the practical, idea that lay behind the prohibition.
 
 ===Chinese===
-黎明时分，西奥多（Theodore）和一个由头领指派的沉默同伴动身前往艾达（Ada）等待的营地。他们抵达时已是天气耽搁之后；当他们逆着几乎难以划动的水流拖行小船时，一场令人目盲的暴风雪袭来，他们九死一生才逃脱。他们将船拴在树桩上，在弥漫的雪雾中摸索到河边的一处棚屋；在那里，他们躲避了整整大半天，直到暴风雪过去。雪势稍缓后，他们穿过死寂的村庄继续前行，厚厚的积雪已掩盖了西奥多平日赖以辨别方向的那些小地标。旅程第三天日落时分，他们跋涉进入隐蔽的山谷，熟悉的树丛映入眼帘——暮色渐浓，化为无月的黑暗，艾达听到人声，尖叫着迎上前来。她语无伦次地哭着、笑着，紧紧搂住丈夫的脖子；因孤独和对孤独的恐惧，她几近歇斯底里，或许已濒临疯狂。
+
+黎明时分，西奥多和一个由头领指派的沉默同伴动身前往艾达等待的营地。他们抵达时已是天气耽搁之后；当他们逆着几乎难以划动的水流拖行小船时，一场令人目盲的暴风雪袭来，他们九死一生才逃脱。他们将船拴在树桩上，在弥漫的雪雾中摸索到河边的一处棚屋；在那里，他们躲避了整整大半天，直到暴风雪过去。雪势稍缓后，他们穿过死寂的村庄继续前行，厚厚的积雪已掩盖了西奥多平日赖以辨别方向的那些小地标。旅程第三天日落时分，他们跋涉进入隐蔽的山谷，熟悉的树丛映入眼帘——暮色渐浓，化为无月的黑暗，艾达听到人声，尖叫着迎上前来。她语无伦次地哭着、笑着，紧紧搂住丈夫的脖子；因孤独和对孤独的恐惧，她几近歇斯底里，或许已濒临疯狂。
 她从磨难中解脱，欣慰之情如此强烈，以至于起初忘了因西奥多所发现的世界没有电影院和游览车而深感失望；以她对同伴的渴望，得知再过几天就能置身于大约四十个人中间，无论他们过着怎样的生活，已是纯粹的喜悦。西奥多花了好一番功夫和解释，才让她明白对游览车和电影院的渴望再也不能公开表露；当西奥多竭力向她阐明这一禁令背后的宗教以及实际的考量时，她茫然地瞪着眼，毫无理解。
 
 ===Original===
@@ -2590,10 +2649,11 @@ The unkempt women met their fellow not unkindly. They drew her to the fire and r
 He knew what she was weeping for—shaking with miserable sobs; the evenings at the pictures, the little bits of machine-made finery, the petty products of "devil's knowledge" that had made up her daily life. The cry to her "Gawd" was a prayer for the return of these things and the hope of them had so far sustained her in peril, hardship and loneliness. Pictures and finery had always been there, just a mile or two beyond the horizon—awaiting her enjoyment so soon as it was safe to reach them. Now, in her overpowering misery and darkness of soul, she was facing the dread possibility that they no longer awaited her, that the horizon was immeasurable, infinite. … Guns and bombs and poisons—nobody wanted them and she understood people making up their minds to do without 'em. But the other things—you couldn't go on living without the other things—shops and proper houses and railways. …
 
 ===Chinese===
+
 “我知道，”她呜咽着说。“当然，如果我必须的话，我会宣誓。但你没法子不去想——就算你把脸赌咒发黑，你也没法子不去想。”
 “无论你怎么想，”他坚持说，“你都不能说出来——对任何人都不行。”
 “我知道，”她顺从地吸着鼻子说，“我什么都不会说的……可是，哦天哪，哦天哪——我们就再也不会快乐了吗？”
-他知道她为何哭泣——因痛苦的啜泣而浑身颤抖；那些在电影院度过的夜晚，那些小件的机器制造的华丽服饰，那些构成她日常生活的"魔鬼知识"的微末产物。她对"天哪"的哭喊是祈求这些东西的回归，对它们的希望迄今支撑着她度过危险、艰辛和孤独。电影院和华服总是在那里，就在地平线以外一两英里处——只要安全到达就能享受它们。如今，在她难以承受的痛苦和灵魂的黑暗中，她正面对着一个可怕的可能性：它们不再在等着她了，地平线是无边无际、无穷无尽的。……枪炮、炸弹和毒气——没人想要它们，她理解人们决定不再需要它们。但其他的东西——没有其他的东西你就没法继续活下去——商店、像样的房子和铁路。……
+他知道她为何哭泣——因痛苦的啜泣而浑身颤抖；那些在电影院度过的夜晚，那些小件的机器制造的华丽服饰，那些构成她日常生活的“魔鬼知识”的微末产物。她对“天哪”的哭喊是祈求这些东西的回归，对它们的希望迄今支撑着她度过危险、艰辛和孤独。电影院和华服总是在那里，就在地平线以外一两英里处——只要安全到达就能享受它们。如今，在她难以承受的痛苦和灵魂的黑暗中，她正面对着一个可怕的可能性：它们不再在等着她了，地平线是无边无际、无穷无尽的。……枪炮、炸弹和毒气——没人想要它们，她理解人们决定不再需要它们。但其他的东西——没有其他的东西你就没法继续活下去——商店、像样的房子和铁路。……
 
 ===Original===
 "It can't be for always," she persisted, "it can't be"—and was cheered by the sudden heat of his agreement, the sudden note of protest in his voice. The knowledge that he sympathized encouraged her and, with her head on his shoulder, sniffing, but comforted, she began to plan out their deliverance.
@@ -2620,16 +2680,18 @@ The goal of his first journey was the town lying lower down the river, the forbi
 Silent streets and empty houses had long been familiar to him, but until that day he had not known how swiftly nature, left to herself, could take hold of them. The river and the life that sprang from it was overwhelming what man had deserted. Three winters of neglect in a low-lying, well-watered country had wrought havoc with the work of the farmer and the engineer; streams which had been channelled and guided for centuries had already burst their way back to freedom. With every flooded winter more banks were undermined, more channels silted up and shifted; and that which had been ploughland, copse or water-meadow was relapsing into bog undrained. The valley above and below the town was a green swamp studded with reedy little pools; a refuge for the waterbird where a man would set foot at his peril. Buildings here and there stood rotting, forlorn and inaccessible—barns, sheds and farmhouses, their walls leaning drunkenly as foundations shifted in the mud; and in the town itself, as surely, if more slowly, the waters were taking possession. … Towns had vanished, he knew—vanished so completely that their very sites had been matter of dispute to antiquarians—but never till today had he visualized the process; the rising of layer on layer of mud, the sapping of foundations by water. The forces that made ruin and the forces that buried it; flood and frost and the persistent thrust of vegetation. As the waterlogged ground slid beneath them, rows of jerry-built houses were sagging and cracking to their fall; here and there one had crumbled and lay in a rubble heap, the water curdling at its base. … How many lifetimes, he wondered, till the river had the best of it and the houses where men had gone out in were one and all of them a rubble heap—under water and mud and rank greenery? He saw them, decades or centuries ahead, as a waste, a stretch of bogland where the river idled; bogland, now flooded, now drying and cracked in the sun; and with broken green islets still thrusting through the swamp—broken green islets of moss-covered rock that underneath was brick and mortar. In time it might be—with more decades or centuries—the islets also would sink lower in the swamp, disappear. …
 
 ===Chinese===
+
 他第一次旅程的目标是河流下游的那座城镇，那座曾滋生瘟疫和苍蝇的禁城。他迂回地接近它，沿着山脊行进，避开他知道有人居住的区域；抱着一线希望，尽管传闻如此，他或许能找到某种公民生活和他所熟悉的人类生活的重建迹象。……当他从山脚下来、跋涉穿过城镇郊区时，发现的是惯常的静默荒凉；一片被洪水淹没、散发着恶臭的荒凉——街道无人居住，成了水道和死水，其他地方则淤积着厚厚的泥浆，浮渣滋生着茂盛的杂草。
-寂静的街道和空荡的房屋对他来说早已熟悉，但直到那天他才知道，放任自然接管这一切时，自然的行动有多么迅速。河流及其衍生的生命正在吞噬人类遗弃的一切。低洼多水之地的三个冬季的忽视，已对农民和工程师的成果造成了巨大的破坏；数百年来被引导和规束的溪流已经冲破束缚，重获自由。每个洪水泛滥的冬天，更多的河岸被侵蚀，更多的河道淤塞改道；曾经是耕地、矮林或水草牧场的地方正在退化为未排水的沼泽。城镇上下的山谷是一片长满芦苇小潭的绿色沼泽；是水鸟的避难所，人涉足其中则有性命之忧。各处的建筑在腐烂，孤寂而难以接近——谷仓、棚屋和农舍，墙壁因泥中地基的移动而倾斜欲倒；在城镇本身，水流同样在占据领地，只是更为缓慢。……他知道城镇消失了——消失得如此彻底，以至于它们的确切位置曾是考古学家争论的话题——但直到今天他才真正想象出这一过程：一层层淤泥的堆积，水流对地基的侵蚀。造成毁灭的力量和掩埋毁灭的力量；洪水、霜冻和植被持续的推进。当浸透水的地面在他们身下滑动时，一排排偷工减料的房屋正倾斜开裂，即将倒塌；有些已经坍塌，化为一堆瓦砾，水在废墟底部翻涌。……他想知道，要多少代人的时间，河流才能彻底获胜，那些人们曾经进进出出的房屋全部变成一堆瓦砾——沉没在水、淤泥和茂盛的绿意之下？他看到它们，在数十年或数百年之后，成为一片荒原，一条河流蜿蜒其间的沼泽地；这片沼泽，时而被洪水淹没，时而在阳光下干涸龟裂；断裂的绿色小岛依然从沼泽中探出——那是覆盖着苔藓的岩石，底下却是砖石和灰浆。再过数十年或数百年，这些小岛或许也会沉入沼泽，消失不见。……
+寂静的街道和空荡的房屋对他来说早已熟悉，但直到那天他才知道，放任自然接管这一切时，自然的行动有多么迅速。河流及其衍生的生命正在吞噬人类遗弃的一切。低洼多水之地的三个冬季的忽视，已对农民和工程师的成果造成了巨大的破坏；数百年来被引导和规束的溪流已经冲破束缚，重获自由。每个洪水泛滥的冬天，更多的河岸被侵蚀，更多的河道淤塞改道；曾经是耕地、矮林或水草牧场的地方正在退化为未排水的沼泽。城镇上下的山谷是一片长满芦苇小潭的绿色沼泽；是水鸟的避难所，人涉足其中则有性命之忧。各处的建筑在腐烂，孤寂而难以接近——谷仓、棚屋和农舍，墙壁因泥中地基的移动而倾斜欲倒；在城镇本身，水流同样在占据领地，只是更为缓慢。……他知道城镇消失了——消失得如此彻底，以至于它们的确切位置曾是考古学家争论的话题——但直到今天他才真正想象出这一过程：一层层淤泥的堆积，水流对地基的侵蚀。造成毁灭的力量和掩埋毁灭的力量；洪水、霜冻和植被持续的推进。当浸透水的地面在它们下方滑动时，一排排偷工减料的房屋正倾斜开裂，即将倒塌；有些已经坍塌，化为一堆瓦砾，水在废墟底部翻涌。……他想知道，要多少代人的时间，河流才能彻底获胜，那些人们曾经进进出出的房屋全部变成一堆瓦砾——沉没在水、淤泥和茂盛的绿意之下？他看到它们，在数十年或数百年之后，成为一片荒原，一条河流蜿蜒其间的沼泽地；这片沼泽，时而被洪水淹没，时而在阳光下干涸龟裂；断裂的绿色小岛依然从沼泽中探出——那是覆盖着苔藓的岩石，底下却是砖石和灰浆。再过数十年或数百年，这些小岛或许也会沉入沼泽，消失不见。……
 
 ===Original===
 The process, unhindered, was certain as sunrise; the important little streets that humanity had built for its vanished needs and its vanished business would be absorbed into an indifferent wilderness, in all things sufficient to itself. The rigid important little streets had been no more than an episode in the ceaseless life of the wilderness; an episode ending in failure, to be decently buried and forgotten.
 He plodded aimlessly through street after street that was fordable till the shell of a "County Infirmary" mocked at Ada's hopes and recalled the first purpose of his journey; a gaunt sodden building, the name yet visible on walls that sweated fungi and mould. Then, that he might leave nothing undone in the way of help and search, he trudged and waded to the lower outskirts of the town; where the roads lost themselves in grass and flooded water, and there stretched to the limit of his eyesight a dull winter landscape without sign of living care or habitation. In end—having strained his eyes after that which was not—he turned to slink back to his own place; skirting alien territory where the sight of a stranger might mean an alarm and a manhunt, and sheltering at night where his fire might be hidden from the watcher.
 
 ===Chinese===
+
 这一过程未受阻碍，确如日出般必然；人类为已消逝的需求和已消逝的事务而建造的那些看似重要的小街道，将被一片自给自足的冷漠荒野所吞噬。那些严整的重要小街道，不过是荒野无尽生命中的一个片段；一个以失败告终的片段，注定被体面地掩埋和遗忘。
-他漫无目的地跋涉过一条又一条可以涉水而过的街道，直到一座"县立医院"的空壳嘲弄着艾达的希望，也唤起了他此行的最初目的；一座阴冷潮湿的建筑，名字依然可见于渗出真菌和霉斑的墙壁上。然后，为了在救助和搜寻方面不遗余力，他跋涉和趟水来到城镇的外围低地；那里的道路消失在草丛和洪水中，他目力所及之处是一片沉闷的冬日景象，毫无生命照料或居留的迹象。最终——在徒劳地张望之后——他转身悄悄溜回自己的住处；绕过陌生人的领地，在那里被陌生人看见可能意味着警报和搜捕，夜间则在火光能被看守者遮蔽的地方栖身。
+他漫无目的地跋涉过一条又一条可以涉水而过的街道，直到一座“县立医院”的空壳嘲弄着艾达的希望，也唤起了他此行的最初目的；一座阴冷潮湿的建筑，名字依然可见于渗出真菌和霉斑的墙壁上。然后，为了在救助和搜寻方面不遗余力，他跋涉和趟水来到城镇的外围低地；那里的道路消失在草丛和洪水中，他目力所及之处是一片沉闷的冬日景象，毫无生命照料或居留的迹象。最终——在徒劳地张望之后——他转身悄悄溜回自己的住处；绕过陌生人的领地，在那里被陌生人看见可能意味着警报和搜捕，夜间则在火光能被看守者遮蔽的地方栖身。
 
 ===Original===
 "You 'aven't found nothin'?" Ada whimpered, when he had told his necessary lies to the curious and they were out of earshot in their hut. Her eyes had grown piteous when he stumbled in alone; she had dreamt in his absence of sudden and miraculous deliverance—following him in fancy through streets with tramlines, where dwelt women who wore corsets—also doctors. Who, perhaps, when they knew the greatness of her need, would send a motor-ambulance—to fetch her to a bed with sheets on it.
@@ -2645,7 +2707,8 @@ He plodded aimlessly through street after street that was fordable till the shel
 It was in the third spring after the Ruin of Man that Ada’s time was accomplished and she bore a son to her husband; on a day in late April or early May there was going and coming round the shelter that was Theodore’s home. The elder women of the tribe, by right of their experience, took possession, and from early morning till long after nightfall they busied themselves with the torment and mystery of birth; and with the aid of nothing but their rough and unskilled kindliness Ada suffered and brought forth a squalling red mannikin﻿—the heir of the ages and their outcast. The child lived and, despite its mother’s fecklessness, was lusty; as a boy, ran shoeless, and, in summer, naked as Adam; and grew to his primitive manhood without letters, knowing of the world that was past and gone only legends derived from his elders.
 
 ===Chinese===
-这是人类毁灭后的第三个春天，艾达（Ada）的孕期结束了，她为丈夫生下了一个儿子；在四月末或五月初的一天里，西奥多（Theodore）的住所周围人来人往。部落里的年长妇女们凭借经验接管了这事，从清晨直到深夜许久之后，她们都忙于分娩的痛苦和神秘；仅仅凭借粗糙而不熟练的善意，艾达忍受着痛苦，生下一个啼哭的红皮肤小人儿——时代的继承者，也是时代的弃儿。这孩子活了下来，尽管母亲疏忽大意，他却很健壮；作为男孩，他光脚奔跑，夏天里像亚当一样赤身裸体；他在原始的成年状态中长大，没有文字知识，对那个早已逝去的世界，只从长辈那里听来一些传说。
+
+这是人类毁灭后的第三个春天，艾达的孕期结束了，她为丈夫生下了一个儿子；在四月末或五月初的一天里，西奥多的住所周围人来人往。部落里的年长妇女们凭借经验接管了这事，从清晨直到深夜许久之后，她们都忙于分娩的痛苦和神秘；仅仅凭借粗糙而不熟练的善意，艾达忍受着痛苦，生下一个啼哭的红皮肤小人儿——时代的继承者，也是时代的弃儿。这孩子活了下来，尽管母亲疏忽大意，他却很健壮；作为男孩，他光脚奔跑，夏天里像亚当一样赤身裸体；他在原始的成年状态中长大，没有文字知识，对那个早已逝去的世界，只从长辈那里听来一些传说。
 
 ===Original===
 His coming, to Theodore, meant more than paternity; the birth of his son made him one with the life of the tribe. By the child’s wants and helplessness﻿—still more when other children followed﻿—his father was tied to an existence which offered the necessary measure of security; to the stretch of land where he had the right to hunt unmolested, the patch he had the right to sow and reap, and the company of those who would aid him in protecting his children. He had given his hostages to fortune and the limits set to his secret expeditions in search of a lost world were the limits set by the needs of those dependent on him, by his fear of leaving them too long unprotected, unprovided for.
@@ -2679,11 +2742,12 @@ Theodore thought of Ada and the countless millions like her, leaned his chin on 
 "I know," the child assented, puzzled by his father’s smile. "The good ones didn’t want to﻿—the good ones like you and Mummy. But the others﻿—all the wicked ones﻿—why did they? It was stupid of them."
 
 ===Chinese===
+
 有一次，他八岁的儿子稳稳地站在他面前，要求他直白地解释一下父亲那代人的愚行。
-"为什么，"他皱着眉头问，"人们想要发现上帝的秘密？"
+“为什么，”他皱着眉头问，“人们想要发现上帝的秘密？”
 西奥多想到艾达和无数像她一样的人，手托着下巴，苦笑着。
-"我们有些人没有，"他回答。"我们有些人——许多人——对上帝的秘密没有兴趣。当别人发现时，我们利用了它们，但我们自己完全满足于无知。在所有事情上都无知。"
-"我知道，"孩子表示同意，被父亲的笑容弄糊涂了。"好人不想——像你和妈妈这样的好人。但是其他人——所有那些坏人——他们为什么要呢？他们真愚蠢。"
+“我们有些人没有，”他回答。“我们有些人——许多人——对上帝的秘密没有兴趣。当别人发现时，我们利用了它们，但我们自己完全满足于无知。在所有事情上都无知。”
+“我知道，”孩子表示同意，被父亲的笑容弄糊涂了。“好人不想——像你和妈妈这样的好人。但是其他人——所有那些坏人——他们为什么要呢？他们真愚蠢。”
 
 ===Original===
 "They wanted to find out," said Theodore, "and there have always been people like that. From the beginning, the very beginning of things﻿—ever since there were men on the earth. The desire to know burned them like a fire. There is an old story of a woman who brought great trouble into the world because she wanted to know. She was given a box and told never to open it; but she disobeyed because she was filled with a great curiosity to know what had been put inside it. Her longing tormented her night and day and she could think of nothing else; till at last she opened the box and horrible creatures flew out."
@@ -2691,9 +2755,10 @@ The boy, interested, demanded more of Pandora and the horrible creatures. "Is it
 "Yes," Theodore told him, "I believe it is a true story. It was so long ago that we cannot tell exactly how it happened: I may not have told it you quite rightly, but on the whole it is a true story.﻿ ﻿… And the wicked people﻿—our wicked people who brought ruin on the world﻿—were much like Pandora and her box. It was the same thing over again; they wanted to know so strongly that they forgot everything else; they had only the longing to find out and it seemed as if nothing else mattered."
 
 ===Chinese===
-"他们想要发现，"西奥多说，"而且一直都有这样的人。从一开始，从最开始——自从地球上有了人。求知欲像火一样燃烧着他们。有一个关于一个女人的故事，她因为想知道而给世界带来了巨大的麻烦。她得到一个盒子，被告知永远不要打开它；但她违背了，因为她充满了强烈的好奇心，想知道里面放了什么。她的渴望日夜折磨着她，她无法思考别的事情；直到最后她打开了盒子，可怕的生物飞了出来。"
-男孩很感兴趣，要求更多关于潘多拉和那些可怕生物的故事。"这是一个真实的故事吗？"当父亲给出了他所能记起和编造的更多细节后，他问道。
-"是的，"西奥多告诉他，"我相信这是一个真实的故事。那发生在很久以前，我们无法确切知道它是如何发生的：我可能没有完全正确地告诉你，但总的来说，这是一个真实的故事。……而那些坏人——我们那些给世界带来毁灭的坏人——就像潘多拉和她的盒子。这是同样的事情再次发生；他们太想知道了，以至于忘记了一切；他们只想发现，仿佛其他事情都不重要了。"
+
+“他们想要发现，”西奥多说，“而且一直都有这样的人。从一开始，从最开始——自从地球上有了人。求知欲像火一样燃烧着他们。有一个关于一个女人的故事，她因为想知道而给世界带来了巨大的麻烦。她得到一个盒子，被告知永远不要打开它；但她违背了，因为她充满了强烈的好奇心，想知道里面放了什么。她的渴望日夜折磨着她，她无法思考别的事情；直到最后她打开了盒子，可怕的生物飞了出来。”
+男孩很感兴趣，要求更多关于潘多拉和那些可怕生物的故事。“这是一个真实的故事吗？”当父亲给出了他所能记起和编造的更多细节后，他问道。
+“是的，”西奥多告诉他，“我相信这是一个真实的故事。那发生在很久以前，我们无法确切知道它是如何发生的：我可能没有完全正确地告诉你，但总的来说，这是一个真实的故事。……而那些坏人——我们那些给世界带来毁灭的坏人——就像潘多拉和她的盒子。这是同样的事情再次发生；他们太想知道了，以至于忘记了一切；他们只想发现，仿佛其他事情都不重要了。”
 
 ===Original===
 "Weren’t they afraid?" the boy asked doubtfully, still puzzled by his father’s odd smile. "Afraid of what would happen to them?"
@@ -2702,10 +2767,11 @@ The boy, interested, demanded more of Pandora and the horrible creatures. "Is it
 "Yes," Theodore assented﻿—with the orthodox truth, more deceptive than a lie, that meant one thing to him and another to the world barbarian. "Yes, God told them so; but though He said it very plainly not many of them understood.﻿ ﻿…" They were talking, he knew, across more than the gulf between the mind of a child and a man; between them lay the centuries, the barrier of many generations. To his son, now and always, dead and gone chemists and mathematicians must appear in the likeness of present evildoers﻿—raiders of the territory and robbers of the property of God; to his son, now and always, inventors and spectacled professors in mortarboards would be greedy, foolish chieftains who planned war against Heaven as a tribe plans assault upon its rivals. These were and must always be his "wicked," his destroyers of the Golden Age; his life and outlook being what it was, how should he picture the war against Heaven as pure-hearted, instinctive and unconscious?
 
 ===Chinese===
-"他们不害怕吗？"男孩怀疑地问，仍然被父亲奇怪的笑容弄糊涂了。"不害怕会发生什么吗？"
-"不，"西奥多回答。"直到为时已晚，他们看到自己做了什么，我想很多人都不害怕。在末日来临前，到处都有一些人开始害怕，但大多数人没有看到他们要去哪里。"
-"但他们一定知道，"他的儿子坚持说，皱着眉头。"上帝告诉他们，如果他们试图学习他的秘密，他会惩罚他们。"
-"是的，"西奥多表示同意——带着那种比谎言更具欺骗性的正统真理，对他意味着一件事，对野蛮世界意味着另一件事。"是的，上帝是这么告诉他们的；但尽管他说得很明白，却没多少人理解。……"他知道，他们之间的对话，跨越的不仅仅是孩子与成人之间心智的鸿沟；横亘在他们之间的是几个世纪，是许多代人的屏障。对他的儿子来说，现在和将来，那些死去的化学家和数学家必定会以当代作恶者的形象出现——是上帝领地的掠夺者和财产的窃贼；对他的儿子来说，现在和将来，发明家和戴着眼镜、戴着学位帽的教授们将是贪婪、愚蠢的酋长，他们策划对天堂发动战争，就像一个部落策划进攻其对手一样。这些人过去是、将来也必定是他眼中的"恶人"，是黄金时代的毁灭者；他的人生和世界观既然如此，他又怎能将对天堂的战争描绘成纯粹出于本能、无意识的呢？
+
+“他们不害怕吗？”男孩怀疑地问，仍然被父亲奇怪的笑容弄糊涂了。“不害怕会发生什么吗？”
+“不，”西奥多回答。“直到为时已晚，他们看到自己做了什么，我想很多人都不害怕。在末日来临前，到处都有一些人开始害怕，但大多数人没有看到他们要去哪里。”
+“但他们一定知道，”他的儿子坚持说，皱着眉头。“上帝告诉他们，如果他们试图学习他的秘密，他会惩罚他们。”
+“是的，”西奥多表示同意——带着那种比谎言更具欺骗性的正统真理，对他意味着一件事，对野蛮世界意味着另一件事。“是的，上帝是这么告诉他们的；但尽管他说得很明白，却没多少人理解。……”他知道，他们之间的对话，跨越的不仅仅是孩子与成人之间心智的鸿沟；横亘在他们之间的是几个世纪，是许多代人的屏障。对他的儿子来说，现在和将来，那些死去的化学家和数学家必定会以当代作恶者的形象出现——是上帝领地的掠夺者和财产的窃贼；对他的儿子来说，现在和将来，发明家和戴着眼镜、戴着学位帽的教授们将是贪婪、愚蠢的酋长，他们策划对天堂发动战争，就像一个部落策划进攻其对手一样。这些人过去是、将来也必定是他眼中的“恶人”，是黄金时代的毁灭者；他的人生和世界观既然如此，他又怎能将对天堂的战争描绘成纯粹出于本能、无意识的呢？
 
 ===Original===
 "Why not?" the child persisted, repeating the question when his father stroked his head absently.
@@ -2718,13 +2784,16 @@ The boy, interested, demanded more of Pandora and the horrible creatures. "Is it
 "No," Theodore told him, "you wouldn’t have killed them.﻿ ﻿… One of them said the same thing to me﻿—one of the wicked ones. He said we should have stamped out the race of them. Afterwards I knew he was right, but at the time I didn’t understand. I couldn’t. I heard what he said, but the words had no real meaning for me."
 
 ===Chinese===
-"为什么不能？"孩子坚持问，当父亲心不在焉地抚摸他的头时，他又重复了这个问题。
-"因为……他们不了解自己。如果他们了解自己和自己的激情，他们就会明白为什么知识被禁止了。"
-"是的，"孩子含糊地说——然后转到了他感兴趣的事情上。
-"为什么其他人没有让他们理解？你和其他好人？"
-"因为，"西奥多说，"我们自己也不理解。那是我们其余人的错误——罪过。我们不寻求知识，但我们接受了他人知识的果实并吃掉了。"（他无意中使用了熟悉的遗传比喻。）
-"我会杀了他们，"他的儿子坚定地宣称。"每一个。我会告诉他们停止，如果他们不停，我就杀了他们。把他们扔进河里——或者用石头砸他们直到他们死。那就是我会做的。"
-"不，"西奥多告诉他，"你不会杀他们。……他们中的一个人也对我说过同样的话——一个坏人。他说我们应该消灭他们那个种族。后来我知道他是对的，但当时我不理解。我无法理解。我听到了他说的话，但那些话对我来说没有真正的意义。"
+
+“为什么不能？”孩子坚持问，当父亲心不在焉地抚摸他的头时，他又重复了这个问题。
+“因为……他们不了解自己。如果他们了解自己和自己的激情，他们就会明白为什么知识被禁止了。”
+“是的，”孩子含糊地说——然后转到了他感兴趣的事情上。
+“为什么其他人没有让他们理解？你和其他好人？”
+“因为，”西奥多说，“我们自己也不理解。那是我们其余人的错误——罪过。我们不寻求知识，但我们接受了他人知识的果实并吃掉了。”
+
+（他无意中使用了熟悉的遗传比喻。）
+“我会杀了他们，”他的儿子坚定地宣称。“每一个。我会告诉他们停止，如果他们不停，我就杀了他们。把他们扔进河里——或者用石头砸他们直到他们死。那就是我会做的。”
+“不，”西奥多告诉他，“你不会杀他们。……他们中的一个人也对我说过同样的话——一个坏人。他说我们应该消灭他们那个种族。后来我知道他是对的，但当时我不理解。我无法理解。我听到了他说的话，但那些话对我来说没有真正的意义。”
 
 ===Original===
 He saw something that was almost contempt in his son’s eyes and took the grubby face between his hands.
@@ -2733,10 +2802,11 @@ He stroked the grubby face as he released it.
 "That’s the Law, son; and all that matters you’ll learn that way. That way and no other﻿—just as we did."
 
 ===Chinese===
+
 他在儿子眼中看到了几乎是轻蔑的神情，把那张脏兮兮的脸捧在手里。
-"那个坏人——也是个非常聪明的人——告诉了我一些对你我同样真实的话；他说我们除了通过自己的经历，永远无法真正了解任何事情。我可以告诉你太阳是温暖的，水是冰冷的，但如果你从未感受过太阳的温暖或水的冰冷，你就不会明白我的意思。我们的情况就是这样；总是有少数人明白，知识是一团火焰，最终会灼伤我们——但我们其余人，直到被灼伤之后，才能尝试拯救自己。"
+“那个坏人——也是个非常聪明的人——告诉了我一些对你我同样真实的话；他说我们除了通过自己的经历，永远无法真正了解任何事情。我可以告诉你太阳是温暖的，水是冰冷的，但如果你从未感受过太阳的温暖或水的冰冷，你就不会明白我的意思。我们的情况就是这样；总是有少数人明白，知识是一团火焰，最终会灼伤我们——但我们其余人，直到被灼伤之后，才能尝试拯救自己。”
 他抚摸着那张脏兮兮的脸，然后松开了手。
-"这就是法则，儿子；所有重要的事情，你都会通过这种方式学会。只有这种方式，别无其他——就像我们曾经那样。"
+“这就是法则，儿子；所有重要的事情，你都会通过这种方式学会。只有这种方式，别无其他——就像我们曾经那样。”
 
 ===Original===
 ---
@@ -2756,7 +2826,8 @@ The process, the odd transformation, would be simple as it was inevitable. It wa
 Given time and black ignorance of mechanics and science, and the engineer would be promoted to a giant or demigod; who, by virtue of a strength that was more than human, dammed rivers, drained bogs and pierced mountains. "As it was in the beginning, is now and ever shall be"﻿—and always in the past there had been giants. Titans﻿—and Hercules, removing mighty obstacles and cleansing the stables of Augeas. He came to understand that all wonders were facts misinterpreted and that (given time and ignorance) a post-office underling, tapping out his Morse code, might be seen as a genie or an Oberon﻿—the absolute master of obedient sprites who could lay their girdles round the earth; and he pictured a college-bred, sober-suited Hercules planning his Labours in the office of a limited company﻿—jotting down figures, estimating costs and scanning the reports of geologists. Figures and reports, like his tunnels and dams, would pass into the limbo of science forgotten and forbidden, but the memory of his labours, his defiance of brute nature, would live on as the story of a demigod; and the childhood that was barbarism would explain his achievements by a giant strength that could tear down trees and move mountains.
 
 ===Chinese===
-只要有时间，加上对机械和科学的完全无知，工程师就会被提升为巨人或半神；凭借超越人类的力量，他们堵塞河流、排干沼泽、穿透山脉。"太初如何，今亦如何，永世不渝"——而在过去，总有巨人存在。泰坦——还有赫拉克勒斯，移除巨大的障碍，清洗奥吉亚斯的牛圈。他逐渐明白，所有奇迹都是被误解的事实，而（只要有时间和无知）一个邮局的小职员，敲击着他的摩尔斯电码，可能会被视为精灵或奥伯龙——服从的精灵们的绝对主宰，他们能将腰带绕地球一周；他想象一个受过大学教育、穿着朴素西装的赫拉克勒斯在一家有限公司的办公室里策划他的功业——记下数字，估算成本，阅读地质学家的报告。数字和报告，就像他的隧道和水坝一样，将被遗忘和禁止，进入科学的虚无领域，但他功业的记忆，他对自然暴力的反抗，将以半神的故事流传下去；而那个处于野蛮时代的童年，将用能拔起树木、移动山岳的巨大力量来解释他的成就。
+
+只要有时间，加上对机械和科学的完全无知，工程师就会被提升为巨人或半神；凭借超越人类的力量，他们堵塞河流、排干沼泽、穿透山脉。“太初如何，今亦如何，永世不渝”——而在过去，总有巨人存在。泰坦——还有赫拉克勒斯，移除巨大的障碍，清洗奥吉亚斯的牛圈。他逐渐明白，所有奇迹都是被误解的事实，而（只要有时间和无知）一个邮局的小职员，敲击着他的摩尔斯电码，可能会被视为精灵或奥伯龙——服从的精灵们的绝对主宰，他们能将腰带绕地球一周；他想象一个受过大学教育、穿着朴素西装的赫拉克勒斯在一家有限公司的办公室里策划他的功业——记下数字，估算成本，阅读地质学家的报告。数字和报告，就像他的隧道和水坝一样，将被遗忘和禁止，进入科学的虚无领域，但他功业的记忆，他对蛮荒自然的抗争，将以半神的故事流传下去；而那个处于野蛮时代的童年，将用能拔起树木、移动山岳的巨大力量来解释他的成就。
 
 ===Original===
 The idea took fast root and grew in him﻿—the idea of a world that, time and again, had returned to the helplessness of childhood. He saw science as the burden that, time and again, the race found intolerable; as Dead-Sea fruit that turned to ashes in the mouth, as riches that humanity strove for, attained and renounced﻿—renounced because it dared not keep them. In his hours of dreaming he made fairies and demigods out of dapper little sedentary persons, the senders of forgotten telegrams, with forgotten engines﻿—motorcars and aeroplanes﻿—at their insignificant command; and once, in the night, when Ada snored beside him, he asked himself if Lucifer, Son of the Morning﻿—Lucifer who strove with his God and was worsted﻿—were more, in his beginnings, than a scientist intent on his work? A chemist, a spectacled professor, resplendent only in degrees and learning? An Archfiend of Knowledge who had sinned against God in the secret places of a laboratory and not upon the shining plains of Heaven? And whom ignorance and time had glorified into the Tempter, the Evil One﻿—setting him magnificently in the flaming Hell which he and his like, by their skill and patience, had created and let loose upon man?﻿ ﻿… This, at least, was certain; that in years to come and under other names, his children’s children would retell the story of Lucifer, Son of the Morning; the Enemy of Man who was flung out of Heaven because, in his overweening vanity, he encroached on the power of a God.
@@ -2769,10 +2840,11 @@ It was the new world that taught him that man invents nothing, is incapable of p
 So, at least, his children taught him to believe.
 
 ===Chinese===
-正是这个新世界教会了他，人类不会发明任何东西，不具备纯粹的创造力；那些看起来最狂野、最奇特的想象，不过是无效而扭曲的尝试，试图记录下一段半遗忘的经历。那些曾经看似预言的东西，他现在看是记忆；世界末日，当天堂燃烧，人们呼唤岩石来遮盖自己时，在它属于未来之前，它首先属于过去。只有那些曾将这些恐怖视为现实的民族，才可能预见到它的恐怖；一个因对征服天空和从天而降的灾难的模糊种族记忆而困扰的民族。……
+
+正是这个新世界教会了他，人类不会发明任何东西，不具备纯粹的创造力；那些看起来最狂野、最奇特的想象，不过是无效而扭曲的尝试，试图记录下一段半遗忘的经历。那些曾经看似预言的东西，他现在看作是记忆；世界末日，当天穹燃烧，人们呼唤岩石来遮盖自己时，在它属于未来之前，它首先属于过去。只有那些曾将这些恐怖视为现实的民族，才可能预见到它的恐怖；一个因对征服天空和从天而降的灾难的模糊种族记忆而困扰的民族。……
 至少，他的孩子们是这样教他相信的。
 
-## XXII / XXII
+## XXII / 第二十二章
 
 ===Original===
 With years and rough husbandry the resources of the tribe were augmented and it emerged from its first starved misery; more land was brought under cultivation and, as tillage improved and better crops were raised, the little community was less dependent on the haphazard luck of its fishing and snaring and lived further from the line of utter want. While, save in bad seasons, the inter-tribal raiding that was caused by sheer starvation was less frequent. Even so, strife was frequent enough﻿—small intermittent feud that flared now and again into savagery; the desire of a growing community to extend its hunting-grounds at the expense of a neighbour meant, almost inevitably, appeal to the right of the strongest. Other quarrels had their origin in the border inroads and reprisals of poachers or a barbaric setting of the eternal story that was old when Helen launched a thousand ships.
@@ -2790,19 +2862,22 @@ With husbandry, even rough husbandry, came the small beginnings of commerce, the
 In the beginning the village was a straggle of rude huts, the tribesmen building how and where they would; later it took shape within its first wall and was roughly circular, enclosed by a fence of stake and thornbush. The raising of the fence was a sign and result of the beginning of primitive competition in armament; it was the knowledge that one village had fortified itself that set others to the driving in of stakes. One November evening Theodore, trudging in with his catch, saw a group round the headman’s fire; the centre of interest, a youth who had returned from poaching on other men’s land and brought back news of their doings. His trespassing had taken him within sight of the neighbouring village﻿—which lately was a cluster of huts, like their own, and now was surrounded by a wall. A stockade, fully the height of a man, with only one gap for a gate.﻿ ﻿… The poacher’s news was discussed with uneasy interest. The fortified tribe, in point of numbers, was already stronger than its rival; if it added this new advantage to its numbers, what was there to prevent it from raiding and robbing as it would? Having raided and robbed, it could shelter behind its defences﻿—beat off attack, make sorties and master the countryside! Its security meant the insecurity of others, the dependence of others on its goodwill and neighbourly honesty; the issue was as plain to the handful of tribesmen as to old-time nations competing in battleships, aeroplanes and guns, and the suspicions muttered round the headman’s fire were the raw material of arguments once familiar in the councils of emperors.
 
 ===Chinese===
-起初，村庄只是一片杂乱搭建的简陋棚屋，部落成员随心所欲地建造；后来，它在第一道围墙内初具规模，大致呈圆形，由木桩和荆棘丛构成的栅栏环绕。栅栏的竖立是原始军备竞赛开始的标志与结果；正是得知一个村庄已设防，才促使其他村庄也开始打桩筑墙。一个十一月的傍晚，西奥多（Theodore）拖着捕获物回来时，看到一群人围在酋长的火堆旁；兴趣的中心是一个从他人土地上盗猎归来的年轻人，他带回了关于邻人动向的消息。他的越界使他得以窥见邻村的景象——那里不久前还像他们自己一样是一簇棚屋，现在却被一道墙围住了。一道齐人高的栅栏，只留了一个缺口作为门。……盗猎者带来的消息引起了不安的关注。那个设防的部落在人数上本已强于对手；如果它再添上这新的优势，还有什么能阻止它随心所欲地劫掠抢劫？劫掠之后，它还可以躲在防御工事后面——击退进攻、出击并掌控乡间！它的安全意味着他人的不安全，意味着他人要仰赖它的善意和睦邻的诚信；这个问题对这少数部落成员来说，就如同对旧时代竞相建造战舰、飞机和火炮的国家一样明晰，而围绕在酋长火堆旁低声说出的猜疑，正是当年在帝王议会中熟悉的论据的原始材料。
+
+起初，村庄只是一片杂乱搭建的简陋棚屋，部落成员随心所欲地建造；后来，它在第一道围墙内初具规模，大致呈圆形，由木桩和荆棘丛构成的栅栏环绕。栅栏的竖立是原始军备竞赛开始的标志与结果；正是得知一个村庄已设防，才促使其他村庄也开始打桩筑墙。一个十一月的傍晚，西奥多拖着捕获物回来时，看到一群人围在酋长的火堆旁；兴趣的中心是一个从他人土地上盗猎归来的年轻人，他带回了关于邻人动向的消息。他的越界使他得以窥见邻村的景象——那里不久前还像他们自己一样是一簇棚屋，现在却被一道墙围住了。一道齐人高的栅栏，只留了一个缺口作为门。……盗猎者带来的消息引起了不安的关注。那个设防的部落在人数上本已强于对手；如果它再添上这新的优势，还有什么能阻止它随心所欲地劫掠抢劫？劫掠之后，它还可以躲在防御工事后面——击退进攻、出击并掌控乡间！它的安全意味着他人的不安全，意味着他人要仰赖它的善意和睦邻的诚信；这个问题对这少数部落成员来说，就如同对旧时代竞相建造战舰、飞机和火炮的国家一样明晰，而围绕在酋长火堆旁低声说出的猜疑，正是当年在帝王议会中熟悉的论据的原始材料。
 
 ===Original===
 In the end, as the result of uneasy discussion, Theodore and another were dispatched to spy out the new menace, to get as near as they might to the wall, ascertain its strength and the method of its building; and with their return from a night expedition there was more consultation and a hurried planning of defences. Before winter was over the haphazard settlement was a compound, a walled town in embryo; within the narrow limits of a circle small enough for a handful of men to defend all huts were crowded, all provisions stored, all animals driven at sunset﻿—so that, in case of night attack, no man could be cut off and the strength of the tribe be at hand to resist the assailants. With waste, healthy miles stretching out on either side, the village itself was an evil-smelling huddle of cabins; since a short stretch of wall was easier to defend than a long, men and beasts were crowded together in a foulness that made for security. In times of feud﻿—and times of feud were seldom distant﻿—stones were heaped beside the barrier, in readiness to serve as missiles, watch and ward was kept turn and turn by the able-bodied and﻿—naturally, inevitably and almost unconsciously﻿—there was evolved a system of military discipline, of penalty for mutiny and cowardice.
 
 ===Chinese===
-最终，在不安的商议之后，西奥多和另一人被派去侦察新的威胁，尽可能靠近那道墙，探明其强度和建造方法；当他们夜间行动归来后，又进行了更多商议，并匆忙规划防御工事。冬天尚未结束，这个随意的聚落已变成一个围场，一个雏形中的城墙小镇；在一个仅够少数人防守的狭小圆形区域内，所有的棚屋都挤在一起，所有的储粮都集中存放，所有的牲畜在日落时被赶回——这样，万一遭遇夜袭，没有人会被隔绝在外，部落的力量也能就近抵抗入侵者。在大片荒芜、但两侧延伸着健康林地的环境中，村庄本身是一片恶臭弥漫的棚屋群；既然短墙比长墙更容易防守，人和牲畜便挤在一起，这种污秽却带来了安全。在仇杀时期——仇杀时期很少遥远——石头被堆在栅栏旁，以备投掷之用，警戒由健壮者轮流担任，而且——自然而然、不可避免且几乎是无意识地——一套军事纪律体系演化出来，对哗变和怯懦的惩罚也随之确立。
+
+最终，在不安的商议之后，西奥多和另一人被派去侦察新的威胁，尽可能靠近那道墙，探明其强度和建造方法；当他们夜间行动归来后，又进行了更多商议，并匆忙规划防御工事。冬天尚未结束，这个随意的聚落已变成一个围场，一个雏形中的城墙小镇；在一个仅够少数人防守的狭小圆形区域内，所有的棚屋都挤在一起，所有的储粮都集中存放，所有的牲畜在日落时被赶回——这样，万一遭遇夜袭，没有人会被隔绝在外，部落的力量也能就近抵抗入侵者。尽管两侧延伸着数英里空旷而空气清新的荒野，村庄本身是一片恶臭弥漫的棚屋群；既然短墙比长墙更容易防守，人和牲畜便挤在一起，这种污秽却带来了安全。在仇杀时期——仇杀时期很少遥远——石头被堆在栅栏旁，以备投掷之用，警戒由健壮者轮流担任，而且——自然而然、不可避免且几乎是无意识地——一套军事纪律体系演化出来，对哗变和怯懦的惩罚也随之确立。
 
 ===Original===
 As in every social system from the beginning of time, the community was welded to a conscious whole not by the love its members bore to each other, but by hatred and fear of the outsider; it was the enemy, the urgent common need to be saved from him, that made of man a comrade and a citizen; the peril from outside was the natural antidote to everyday hatreds and the ceaseless bickerings of close neighbours. The instinctive politics of a squalid village were in miniature the policy of vanished nations, and untraditioned little headmen, like dead and gone kings, quelled internal feuds by diverting attention to the danger that threatened from abroad. The foundations of community life in the new world, like the foundations of community life in the old, were laid in the selfishness of fear; but for all its base origin the life of the community imposed upon its members the essential virtues of the soldier and citizen, a measure of discipline and sacrifice. From these, in time, would grow loyalty and pride in sacrifice; the enclosure of ramshackle huts and pens was breaking its savages to achievements undreamed of and virtues as yet beyond their ken; the blind, stubborn instincts that created Babylon﻿—created London and Rome and destroyed them﻿—were laying well and truly in a mud-walled compound the foundations of cities which should rise, flourish, perish in the stead of London and of Rome.
 
 ===Chinese===
-如同自古以来的每一个社会体系，这个社群并非因其成员彼此相爱而凝聚成一个有意识的整体，而是因对外人的仇恨与恐惧；正是敌人，正是亟待共同拯救的迫切需求，使人成为同伴和公民；外部的危险是日常仇恨与邻里间无休止争吵的天然解药。这个肮脏村庄的本能政治，正是那些消逝民族政策的缩影，而那些没有传统的小酋长们，如同已故的君王们一样，通过将注意力引向来自国外的威胁来平息内部纷争。新世界社群生活的基石，如同旧世界社群生活的基石一样，建立在恐惧的自私之上；但尽管起源卑劣，社群的生活却为其成员赋予了士兵与公民的基本美德，一种纪律与牺牲的精神。假以时日，忠诚与对牺牲的自豪感将从中萌生；这些摇摇欲坠的棚屋与围栏的 enclosure，正将其野蛮人塑造成就未敢想象的功业与尚不可及的美德；那些盲目而固执的本能曾创造巴比伦——创造伦敦与罗马并摧毁它们——如今正实实在在地在泥墙围场内奠定未来城市的基石，这些城市将崛起、兴盛、衰亡，取代伦敦与罗马的位置。
+
+如同自古以来的每一个社会体系，这个社群并非因其成员彼此相爱而凝聚成一个有意识的整体，而是因对外人的仇恨与恐惧；正是敌人，正是亟待共同拯救的迫切需求，使人成为同伴和公民；外部的危险是日常仇恨与邻里间无休止争吵的天然解药。这个肮脏村庄的本能政治，正是那些消逝民族政策的缩影，而那些没有传统的小酋长们，如同已故的君王们一样，通过将注意力引向来自国外的威胁来平息内部纷争。新世界社群生活的基石，如同旧世界社群生活的基石一样，建立在恐惧的自私之上；但尽管起源卑劣，社群的生活却为其成员赋予了士兵与公民的基本美德，一种纪律与牺牲的精神。假以时日，忠诚与对牺牲的自豪感将从中萌生；这些摇摇欲坠的棚屋与围栏的围合，正将其野蛮人塑造成就未敢想象的功业与尚不可及的美德；那些盲目而固执的本能曾创造巴比伦——创造伦敦与罗马并摧毁它们——如今正实实在在地在泥墙围场内奠定未来城市的基石，这些城市将崛起、兴盛、衰亡，取代伦敦与罗马的位置。
 
 ===Original===
 Outside the little fortress with its noisome huddle of sheds and shelters lay a belt of ploughed land, of patches scraped and sown, where the women worked by the side of their men and worked alone when their men were gone hunting or fishing. One or two members of the tribe who were countrymen born were its saviours in its first years of leanness, imparting their knowledge of soil and seed to their unskilled comrades bred in towns; and, by slow degrees, as the lesson was learned, the belt of tilled ground grew wider and more fertile, the little community more prosperous.
@@ -2814,15 +2889,16 @@ Outside the little fortress with its noisome huddle of sheds and shelters lay a 
 As families grew and the tribe settled down the makeshift shelters of wood and moss were succeeded by stronger and better built cabins; by the time that her second child was born Ada was established in a weatherproof hut﻿—a mud-walled building, roofed with dried grass and with a floor of earth beaten hard. In its early years it possessed a glazed window, a pane which Theodore had found whole in a crumbling house and set immovably in an aperture cut in his wall. But, as years went on, unbroken glass was hard to come by; and there came a day when the window-aperture, no longer glazed, was plastered up to keep out the weather.
 
 ===Chinese===
-随着家庭的繁衍和部落的定居，那些用木头和苔藓搭建的临时棚屋被更坚固、更精良的小屋所取代；当艾达（Ada）的第二个孩子出生时，她已住进了一座防风防雨的棚屋——一座泥墙建筑，屋顶覆盖着干草，地面是夯实的泥土。早年间，它还拥有一扇玻璃窗，那是西奥多在一栋摇摇欲坠的房子里找到的一块完好的窗玻璃，他把它牢牢地嵌入在墙上凿出的洞口里。但年复一年，完整的玻璃越来越难找到；终于有一天，那个不再镶嵌玻璃的窗洞被泥灰封死，以抵御风雨。
+
+随着家庭的繁衍和部落的定居，那些用木头和苔藓搭建的临时棚屋被更坚固、更精良的小屋所取代；当艾达的第二个孩子出生时，她已住进了一座防风防雨的棚屋——一座泥墙建筑，屋顶覆盖着干草，地面是夯实的泥土。早年间，它还拥有一扇玻璃窗，那是西奥多在一栋摇摇欲坠的房子里找到的一块完好的窗玻璃，他把它牢牢地嵌入在墙上凿出的洞口里。但年复一年，完整的玻璃越来越难找到；终于有一天，那个不再镶嵌玻璃的窗洞被泥灰封死，以抵御风雨。
 
 ===Original===
 Long before he set about the building of his cabin Theodore had brought a strip of ground under cultivation, sown a patch of potatoes and straggling beans which, in time, expanded to a field. His life, henceforth, was largely the anxious life of the seasons; the sowing and tending and reaping of his crop, the struggle with the soil and the barrenness thereof, the ceaseless war against vermin.﻿ ﻿… He ended rich, as the men of his time counted riches; the possessor of goats, the owner of land which other men envied him, the father of sons who could till it. The new world gave him what it had to give; and gradually, with the passing of years, the hope of life civilized died in him and he ceased to strain his eyes at the distance.
 
 ===Chinese===
+
 远在动手建造自己的棚屋之前，西奥多就已开垦了一小片土地，种下了一块土豆和零星的豆子，这些作物日后扩展成了一片田地。从此以后，他的生活便大体上是那种随季节起伏的焦虑生活；播种、照料、收割庄稼，与土壤及其贫瘠抗争，与害虫进行无休止的战争。……他最终变得富有了，以那个时代人们的财富标准衡量；他拥有山羊，拥有一片令他人羡慕的土地，还有能耕种它的儿子们。新世界给予了它所能给予的一切；随着岁月的流逝，他对文明生活的希望在他心中逐渐熄灭，他不再向远方凝望。
 
----
 ===Original===
 She, before she was thirty, was a haggard slattern of a woman; pitiable by reason of her discontent, and looking far older than her years. Childbearing aged her and the fieldwork she hated﻿—the bent-backed drudgery she tried in vain to shirk and to which she brought no shred of understanding; even more she was aged by the weary desire that sulked in the corners of her mouth. Before she lost her comeliness she had more than once sought distraction from her dullness in clumsy flirtation; which perhaps was no more than silly ogling and nudging and perhaps led to actual unfaithfulness. Theodore﻿—not greatly interested in his wife’s doings﻿—ignored the danger to his household peace until it was forcibly thrust upon his notice by a jealous spitfire who cursed Ada for running after other women’s husbands, and proceeded to tear out her hair. Ada’s snuffling protestations when the spitfire was pulled off did not savour of injured innocence; he judged her guilty, at least in thought, cuffed her soundly and from that time kept his eye on her. He was not (as she liked to think) jealous﻿—salving her bruises with the comforting balm that two males were disputing the possession of her body; what stirred him to wrath fundamentally was his outraged sense of property in Ada, his woman, and the possibility that her lightness might entail on him the labour of supporting another man’s child. The intrigue﻿—if intrigue it were﻿—ended on the day of the cuffing and hairpulling; her Lothario, awed by his spitfire or unwilling to tackle an outraged husband, avoided her company from that day forth and Ada sank back to domesticity.
 
@@ -2851,7 +2927,8 @@ She died at the end of a long hard winter during which she had failed and compla
 Of the four or five children she had brought into the world but two were living on the day of her death, her eldest-born and a youngster at the crawling stage; but the care of even two children was a burdensome matter for a man unaided, and it was esteemed natural and no insult to the dead, that Theodore should take another wife as speedily as might be﻿—in the course not of months but of weeks. He found a woman to suit his needs without going further than his own tribe; a woman left widowed a year or two before, who was glad enough to accept the offer of a better living than she could hope to make by her own scratching of a rod or two of earth and the uncertain charity of neighbours. The proposal of marriage, made in stolid fashion, was accepted as a matter of course﻿ ﻿… and, that night, Theodore stared through the fire into a room in Westminster where a girl in a yellow dress made music﻿ ﻿… and a young man listened from the corner of a sofa with a cigarette, unlit, between his fingers. He was dreaming at a table﻿—with silver and branching yellow roses﻿—when his son nudged him that supper was ready, and he dipped his hand into a greasy bowl for the meat.
 
 ===Chinese===
-她带到世上的四五个孩子，在她死的那天只有两个还活着，她的长子和一个尚在爬行阶段的幼儿；但即使照顾两个孩子，对一个孤身男人来说也是沉重的负担，而且人们认为西奥多尽快再娶是自然的事，并非对死者的不敬——不是在几个月内，而是在几周内。他在自己的部落里就找到了一个适合他需求的女人；一个一两年前守寡的女人，她非常乐意接受一个比她自己靠耕种一两 rod 土地和邻居不确定的施舍所能维持的更好的生活。他以一种木讷的方式提出了求婚，对方理所当然地接受了……那天晚上，西奥多凝视着火焰，目光仿佛穿透火焰，看到了威斯敏斯特的一个房间，一个穿着黄色裙子的女孩在演奏音乐……一个年轻人坐在沙发角落里听着，手指间夹着一支未点燃的香烟。他正坐在桌旁做梦——桌上摆着银器和盛开的黄玫瑰——这时他的儿子推了推他，说晚饭准备好了，他便把手伸进一个油腻的碗里抓肉。
+
+她带到世上的四五个孩子，在她死的那天只有两个还活着，她的长子和一个尚在爬行阶段的幼儿；但即使照顾两个孩子，对一个孤身男人来说也是沉重的负担，而且人们认为西奥多尽快再娶是自然的事，并非对死者的不敬——不是在几个月内，而是在几周内。他在自己的部落里就找到了一个适合他需求的女人；一个一两年前守寡的女人，她非常乐意接受一个比她自己靠耕种一两杆土地和邻居不确定的施舍所能维持的更好的生活。他以一种木讷的方式提出了求婚，对方理所当然地接受了……那天晚上，西奥多凝视着火焰，目光仿佛穿透火焰，看到了威斯敏斯特的一个房间，一个穿着黄色裙子的女孩在演奏音乐……一个年轻人坐在沙发角落里听着，手指间夹着一支未点燃的香烟。他正坐在桌旁做梦——桌上摆着银器和盛开的黄玫瑰——这时他的儿子推了推他，说晚饭准备好了，他便把手伸进一个油腻的碗里抓肉。
 
 ===Original===
 The wedding followed swiftly on the heels of betrothal, and was celebrated in the manner already compulsory and established; by a public promise made solemnly before the headman, by a clasping of hands and a ceremony of religious blessing. This last was moulded, like all tribal ceremonies, on remembered formulae and ritual; and the tradition that a wedding should be accompanied by much eating and general merrymaking was also faithfully observed.
@@ -2885,17 +2962,18 @@ Sometimes the two lives clashed suddenly and oddly—to the wonder of those who 
 His own lips framed the words involuntarily, attempting the accent long unheard. "*Au soleil de Messidor, au soleil de Messidor*"﻿ … and his wife and children stared after him as, thrusting the half-eaten bowl aside, he rose and went out, muttering gibberish. They were not unused to these fits in the housefather, to the change in his eyes, the sudden forgetting of their presence; but never lost their fear of them as something uncanny and inexplicable.
 
 ===Chinese===
-岁月流逝，他的子女们在那个原始世界中长大成人——那是他们所知的唯一世界——西奥多·萨维奇（Theodore Savage）的生命日渐分明地一分为二：肉体活在当下，精神活在过去。他有他外在的、乡野的、日复一日的自我——劳动者、猎人和渔夫，生儿育女，暮色中跋涉回家大口吃饭、沉沉入睡，偶尔还会殴打妻子：一个汗流浃背、筋肉虬结的动物般的人，其存在被他自身和儿女们的肉体需要所框定；他时而抚弄孩子，时而掌掴他们，如同野兽对待幼崽那般又打又疼。他的世界不过是山谷中一块被围起来的菜地，一条他捕鱼的河流，一片他下套的树林，以及傍晚迎接他归来的茅屋。……日久天长，他跟亲族和邻居交谈的就只有这些事——天气、打猎或捕鱼的运气、同伴们的恋爱、出生和死亡。随着一个只知原始世界的新世代的成长，这个小小的社群越来越多地活在当下，越来越少地提及过去；那个已消逝的世界甚至比从前更少被提起，提起时也更加鬼鬼祟祟。
+
+岁月流逝，他的子女们在那个原始世界中长大成人——那是他们所知的唯一世界——西奥多·萨维奇的生命日渐分明地一分为二：肉体活在当下，精神活在过去。他有他外在的、乡野的、日复一日的自我——劳动者、猎人和渔夫，生儿育女，暮色中跋涉回家大口吃饭、沉沉入睡，偶尔还会殴打妻子：一个汗流浃背、筋肉虬结的动物般的人，其存在被他自身和儿女们的肉体需要所框定；他时而抚弄孩子，时而掌掴他们，如同野兽对待幼崽那般又打又疼。他的世界不过是山谷中一块被围起来的菜地，一条他捕鱼的河流，一片他下套的树林，以及傍晚迎接他归来的茅屋。……日久天长，他跟亲族和邻居交谈的就只有这些事——天气、打猎或捕鱼的运气、同伴们的恋爱、出生和死亡。随着一个只知原始世界的新世代的成长，这个小小的社群越来越多地活在当下，越来越少地提及过去；那个已消逝的世界甚至比从前更少被提起，提起时也更加鬼鬼祟祟。
 
 即便不是这样，部落里除西奥多之外也没有哪个人拥有学者的头脑；因此他的另一种生活——他关于过去的生活——只能独自品味。那是一段鲜活的记忆生活，他在其中翻寻，反复咀嚼那些已然消逝的宝藏——死去的美、死去的文学、学问与艺术的无形珍宝；这种生活有时退隐为一场不可能之梦，有时又真切得令人窒息、压迫感十足，以致日常的劳作、流汗和欲望都变得模糊朦胧——仿佛一层薄纱遮蔽了现实。
 
-两种生活有时会突然而怪异地碰撞——令旁观者惊讶不已。比如有一天，妻子把晚饭烧糊了，他抬起手正要惩罚她的粗心，眼前却猝不及防地闪过一个画面：菲莉达（Phillida）俯身在钢琴前，姿态优雅。……不单是菲莉达，还有那个房间、她周围的陈设；每一个细节都清晰如昨，肖邦的乐曲在耳畔流淌。……家具、帷幔、一座路易十六风格的座钟和一幅霍加斯的版画——还有那些一闪而过却连名字都想不起的物件，他已经太久没有用过那些曾经用来描述它们的日常词汇了。死去的世界将他一把拽了回去，据为己有；面对它的真实，当下褪色了，烧糊的炖菜无关紧要，他的手无力地垂到身侧；而他妻子张着嘴正要号哭抗议，却愣在那里，惊讶中带着几分满意。他透过敞开的茅屋门凝视远方，没有看见门外蓬松的树丛，也没有看见山丘蜿蜒的天际线；然后他机械地拿起那把结实的木勺，把属于自己的那份食物铲进嘴里，却毫无滋味。耳畔如同一首歌，回响着往日纷繁的声音——艺术、日常器物、书籍、日常政治、学问。……菲莉达弯起的双手触碰琴键的画面让位给了另一个急切的、戴眼镜的学者的面孔——那位曾试图向他阐释法语诗歌的韵律与之美的人。他已经忘了那个人的名字——早已忘了——但从大脑某个隐秘的角落里，一个声音穿越岁月回荡而来，用抚摩般的语调吟诵着那几行诗：
+两种生活有时会突然而怪异地碰撞——令旁观者惊讶不已。比如有一天，妻子把晚饭烧糊了，他抬起手正要惩罚她的粗心，眼前却猝不及防地闪过一个画面：菲莉达俯身在钢琴前，姿态优雅。……不单是菲莉达，还有那个房间、她周围的陈设；每一个细节都清晰如昨，肖邦的乐曲在耳畔流淌。……家具、帷幔、一座路易十六风格的座钟和一幅霍加斯的版画——还有那些一闪而过却连名字都想不起的物件，他已经太久没有用过那些曾经用来描述它们的日常词汇了。死去的世界将他一把拽了回去，据为己有；面对它的真实，当下褪色了，烧糊的炖菜无关紧要，他的手无力地垂到身侧；而他妻子张着嘴正要号哭抗议，却愣在那里，惊讶中带着几分满意。他透过敞开的茅屋门凝视远方，没有看见门外蓬松的树丛，也没有看见山丘蜿蜒的天际线；然后他机械地拿起那把结实的木勺，把属于自己的那份食物铲进嘴里，却毫无滋味。耳畔如同一首歌，回响着往日纷繁的声音——艺术、日常器物、书籍、日常政治、学问。……菲莉达弯起的双手触碰琴键的画面让位给了另一个急切的、戴眼镜的学者的面孔——那位曾试图向他阐释法语诗歌的韵律与之美的人。他已经忘了那个人的名字——早已忘了——但从大脑某个隐秘的角落里，一个声音穿越岁月回荡而来，用抚摩般的语调吟诵着那几行诗：
 
 > O Corse à cheveux plats, que la France était belle
  
   Au soleil de Messidor!
 
-他的嘴唇不由自主地翕动着，试图发出那个久已不闻的口音。"Au soleil de Messidor, au soleil de Messidor"（梅西多尔的阳光下，梅西多尔的阳光下）……他把吃了一半的碗推到一边，站起身走出门去，嘴里嘟囔着谁也听不懂的话，妻子和孩子们呆望着他的背影。他们对这一家之主的这类发作早已不陌生——他眼神的骤变，对他们在场的突然无视；但他们始终无法消除对此的恐惧，觉得那是某种不可名状、无法解释的怪事。
+他的嘴唇不由自主地翕动着，试图发出那个久已不闻的口音。“Au soleil de Messidor, au soleil de Messidor”（在穑月〔共和历七月〕的阳光下，在穑月的阳光下）……他把吃了一半的碗推到一边，站起身走出门去，嘴里嘟囔着谁也听不懂的话，妻子和孩子们呆望着他的背影。他们对这一家之主的这类发作早已不陌生——他眼神的骤变，对他们在场的突然无视；但他们始终无法消除对此的恐惧，觉得那是某种不可名状、无法解释的怪事。
 
 ===Original===
 With these masterful rushes of the past came often an infinite melancholy; which was not so much a regret for what had been as a sense of the pity of oblivion. So that he would lie outstretched with his face to the earth, rebellious at the thought that with him and a few of his own generation must pass all knowledge of human achievement, the very memory of that which had once been glorious.﻿ … Not only the memory of actual men whose fame had once been blown about the world; but the memory of sound, of music, and of marvels in stone, uplifted by the skill of generations; the memory of systems, customs, laws, wrought wisely by the hand of experience; and of fanciful people, more real than living men and women. With him and his like would pass not only Leonardo, Caesar and the sun of Messidor, but Rosalind, d'Artagnan and Faust; the heroes, the merrymen, the women loved and loving who, created of dreams, had shared the dead world with their fellows created of dust.﻿ … Once deemed immortal, they had been slain by science as surely as their fellows of dust.
@@ -2903,7 +2981,8 @@ With these masterful rushes of the past came often an infinite melancholy; which
 At times he pondered vaguely whether he might not save the memory of some of them alive by teaching his children to love them; but in the end he realized that, as we grasp nothing save through ourselves and our own relation to it, the embodied desires and beauty of an inconceivable age would be meaningless to his young barbarians.
 
 ===Chinese===
-伴随这股势不可挡的对往昔的奔涌追忆而来的，往往是一种无尽的忧郁；与其说那是对曾经存在过的事物的惋惜，不如说是对被遗忘本身的悲悯。于是他会趴在地上，脸贴着泥土，心中涌起反叛——想到他和少数同代人一旦逝去，人类成就的全部知识也将随之湮灭，那些曾经辉煌的一切的记忆都将不复存在。……不仅是那些曾经声名远播的真实人物的记忆；还有声音、音乐的记忆，世代工匠的技艺所筑起的石砌奇迹的记忆；由经验之手明智地锻造出的制度、习俗与法律的记忆；还有那些虚构的人物——比活着的男女更加真实。与他和他那一代人一同消逝的，不仅是达·芬奇、凯撒和梅西多尔的太阳，还有罗莎琳、达达尼昂和浮士德；那些英雄、那些欢乐之人、那些被爱和爱着的女性——他们由梦想创造，与那些由尘土创造的同伴共享着那个死去的世界。……他们曾被视为不朽，但正如那些尘土同伴一样，他们也被科学确定无疑地杀死了。
+
+伴随这股势不可挡的对往昔的奔涌追忆而来的，往往是一种无尽的忧郁；与其说那是对曾经存在过的事物的惋惜，不如说是对被遗忘本身的悲悯。于是他会趴在地上，脸贴着泥土，心中涌起反叛——想到他和少数同代人一旦逝去，人类成就的全部知识也将随之湮灭，那些曾经辉煌的一切的记忆都将不复存在。……不仅是那些曾经声名远播的真实人物的记忆；还有声音、音乐的记忆，世代工匠的技艺所筑起的石砌奇迹的记忆；由经验之手明智地锻造出的制度、习俗与法律的记忆；还有那些虚构的人物——比活着的男女更加真实。与他和他那一代人一同消逝的，不仅是达·芬奇、凯撒和穑月的太阳，还有罗莎琳、达达尼昂和浮士德；那些英雄、那些欢乐之人、那些被爱和爱着的女性——他们由梦想创造，与那些由尘土创造的同伴共享着那个死去的世界。……他们曾被视为不朽，但正如那些尘土同伴一样，他们也被科学确定无疑地杀死了。
 
 有时他会隐约思索，是否可以通过教孩子们去爱他们来挽救其中某些人的记忆；但他终究意识到，我们只能通过自身以及与事物的关系来理解一切，一个不可想象的时代所凝聚的欲望与美，对于他那些年轻的蛮族儿女来说将毫无意义。
 
@@ -2917,11 +2996,12 @@ He came to believe that the problem—like all others—had been faced in forgot
 So, in times past, had arisen—and might again arise—a scientific priesthood whose initiates, to the vulgar, were magicians; a caste that guarded science as a mystery and confined the knowledge which is power of destruction to those who had been trained not to use it. The old lost learning of dead and gone kingdoms was a science shielded by its devotees from defilement by human emotion; a pure, cold knowledge, set apart and worshipped for itself.﻿ … And somewhere in the vastness of the great round world the beginnings of a priesthood, a scientific caste, might be building unconsciously on the lines of ancient wisdom, and laying the foundations of yet another Egypt or Chaldea. A State whose growth would be rooted in the mystery of knowledge and fear of human passion; whose culture and civilization would be moulded by a living and terrible tradition of catastrophe through science uncontrolled.﻿ … And, so long as the tradition was living and terrible, the initiate would stand guard before his mysteries, that the world might be saved from itself; only when humanity had forgotten its downfall and ruin had ceased to be even a legend, would the barrier between science and emotion be withdrawn and knowledge be claimed as the right of the uncontrolled, the multitude.
 
 ===Chinese===
+
 即便他不再相信他所知晓的那种生命的存续，不再相信会有某种文明伸出手来认领他，有些时候他还是相信——或几乎相信——在茫茫大圆世界的某个角落，必定有一群人紧守着他们的遗产；他无法想象所有活着的人都沉沦于兽性，或宣誓效忠于彻底无知的信条。饥饿和盲目的恐惧——他知道，因为他亲眼见过——能把最高贵的人贬低到野兽的水平；但随着恐惧的消退和身体实际需求的满足，心灵的饥渴便会苏醒。在广袤大圆世界的某个角落，必定有人因为渴望比饱腹和日常安全更多的东西，仍然紧握着那名为知识的力量。一些偶然聚集在一起的小团体，一些被好运从毁灭中拯救出来的人；足智多谋之士与周围的混乱搏斗并战胜了它，战胜之后便在建设自己的文明。……恰恰是在周围混乱的彻底之中，在周围野蛮的深渊之中，蕴藏着他们凌驾一切的机会和可能，以及他们强制推行自身意志的力量。
 
 如果这样的群体、这样的未来国度确实存在，他问自己——它们会怎样建设？以它们所知的一切，它们会努力追求一个怎样的世界？……至少有一点是确定的：那不会是它们父辈的世界，不会是它们自己年轻时的世界。它们亲眼目睹自己的文明被科学与人类激情的合谋所摧毁；因此，如果它们拒绝无知这一替代方案，固守那危险的科学宝藏，那么它们的课题就是驾驭激情。
 
-他逐渐相信，这个问题——如同所有其他问题一样——在被遗忘的世代中早已被面对过；古老的世纪已经学到了那场毁灭正在重新教授的被遗忘的教训。对于一个已经意识到知识之险的种族来说，只有两个选择：放弃——即盲目的无知与野蛮的信条——或将科学作为秘密宝藏来守护，使之远离人类情感的火焰。在久远消逝的古代文明中，知识曾是一种奥秘，是某一阶层的专属与特权；我们从传统中得知，某些古老的智慧只能向入门者揭示。……盲目的恐惧屠杀了它的科学家，更明智的恐惧则提升了他们，将他们区隔为入门者。当科学与人类情感联手造成了极致的毁灭与痛苦之后，那个不计后果的、关于人人皆可启蒙的理想主义梦想便烟消云散了；从废墟中崛起的社会制度，其目标和传统将是为科学与人类情感之间竖起一道铁壁。那才是真正的目标——而非让所有庸众启蒙——让愚蠢者、冲动者和自私者也分得一份破坏的力量。同样是激发了"无知誓言"的自我保存需求，在更高、更清醒的头脑中，将推动培养出一个阶层——一个埃及祭司般的阶层——免于盲目的激情和群体的共同冲动；一个在沉默和严格自制中被训练出来的阶层，其修习之路对求学者和入门者都充满艰辛。机械、电力和化学的致命公式，只会托付给那些已经从庸众的日常激情中被净化的人；那些通过一次又一次考验，束缚了自己的天然冲动、剥除了本能与欲望的人。
+他逐渐相信，这个问题——如同所有其他问题一样——在被遗忘的世代中早已被面对过；古老的世纪已经学到了那场毁灭正在重新教授的被遗忘的教训。对于一个已经意识到知识之险的种族来说，只有两个选择：放弃——即盲目的无知与野蛮的信条——或将科学作为秘密宝藏来守护，使之远离人类情感的火焰。在久远消逝的古代文明中，知识曾是一种奥秘，是某一阶层的专属与特权；我们从传统中得知，某些古老的智慧只能向入门者揭示。……盲目的恐惧屠杀了它的科学家，更明智的恐惧则提升了他们，将他们区隔为入门者。当科学与人类情感联手造成了极致的毁灭与痛苦之后，那个不计后果的、关于人人皆可启蒙的理想主义梦想便烟消云散了；从废墟中崛起的社会制度，其目标和传统将是为科学与人类情感之间竖起一道铁壁。那才是真正的目标——而非让所有庸众启蒙——让愚蠢者、冲动者和自私者也分得一份破坏的力量。同样是激发了“无知誓言”的自我保存需求，在更高、更清醒的头脑中，将推动培养出一个阶层——一个埃及祭司般的阶层——免于盲目的激情和群体的共同冲动；一个在沉默和严格自制中被训练出来的阶层，其修习之路对求学者和入门者都充满艰辛。机械、电力和化学的致命公式，只会托付给那些已经从庸众的日常激情中被净化的人；那些通过一次又一次考验，束缚了自己的天然冲动、剥除了本能与欲望的人。
 
 在过去的时代，曾兴起——并可能再次兴起——一个科学祭司阶层，其入门者在俗众眼中就是魔法师；一个将科学作为奥秘来守护的阶层，将那具有毁灭力量的知识限制在那些被训练不去使用它的人手中。那些逝去王国的古老失落学问，是一门被其信奉者保护、免遭人类情感玷污的科学；一门纯粹而冰冷的知识，被分离出来，因其自身而受到崇拜。……在广袤大圆世界的某个角落，一个祭司阶层、一个科学种姓的雏形，可能正沿着古代智慧的路线无意识地建造着，为又一个埃及或迦勒底奠定基础。一个其成长将扎根于知识的奥秘和对人类情感之恐惧的国家；一个其文化和文明将被一种关于失控科学所致灾难的活生生的、可怕的传统所塑造的国家。……只要这传统仍然鲜活而可怕，入门者就会守护在他的奥秘之前，使世界免于自我毁灭；只有当人类遗忘了自己的堕落，毁灭甚至不再是一段传说时，科学与情感之间的屏障才会被撤除，知识才会被宣布为无节制者——即大众——的权利。
 
@@ -2947,11 +3027,12 @@ There were seasons and regions where abasement produced its own reaction; when, 
 Since it seemed that the new world must in all things follow in the ways of the old, the gentler deities who delighted not in blood would in due time reveal themselves to man grown capable of mercy. As the memory of judgment faded with the centuries—as the earth waxed fruitful and life was kindlier—humanity would dare to lift its head from the dust and the life religious would be more than blind cringing to a despot. The Heaven of the future would find room for gods who were gracious and friendly; for white Baldurs and Olympians who walk with men and instruct them; and there would arise prophets whose message was not vengeance, but a call to "rejoice in the Lord."﻿ … And in further time, it might be, the God who is a Spirit﻿﻿ … and a Christ.﻿﻿ … The rise, the long, slow upward struggle of the soul of man was as destined and inevitable as its fall; all human achievement, material or spiritual, was founded in the baseness of mire and clay—and rose towering above its foundations. As the State, which had its origin in no more than common fear and hatred, in the end would be honoured without thought of gain and its flag held sacred by its sons; so Deity, beginning as vengeance personified, would advance to a spiritual Law and a spiritual Love. When the power of loving returned to the race, it would cease to abase itself and lift up its eyes to a Father—endowing its Deity with that which was best in itself; when it achieved and took pleasure in its own thoughts and the works of its hands, it would see in the Highest not the Vengeance that destroys but the Spirit that heals and creates.
 
 ===Chinese===
+
 在他的一生中，天堂的黑暗从未被打破，没有出现过以慈悲和忍耐为属性的神；审判日仍然记忆犹新，记忆过于清晰而令人窒息，无法容纳神圣之爱或怜悯众生的天父的概念。唯有恐惧——仅仅是恐惧——引领他的人民走向主的脚下。第一代人的复仇之神，以及逐渐从至高宝座上将他赶走的部落超人，都是愤怒的、嫉妒他们的专制、贪婪地渴求口头赞美的。因此，安抚和无知便是人全部的宗教义务，而用以恰当地敬拜神灵的仪式，就是卑躬屈膝的奉承和献祭的仪式。……罪人的血在天堂眼中是可接受的；全能的主摧毁了一个世界来平息他的复仇，而他的直系后裔——天上的战士们——则为那些向信徒举刀之人的杀戮而欢欣；最终，为血本身和燔祭的气味而欢欣。一个精神上被震慑的种族（唯恐更糟的事降临）发展出了残酷的献祭仪式，向一个以贬低其人民为乐、只能通过他们的痛苦才能安抚的神灵进贡。
 
 有些季节和地区，卑躬屈膝会引发自身的反弹；当尽管有献祭的残酷，神灵仍然对信徒的祈祷充耳不闻，将他们交到敌人手中，或以饥荒和瘟疫来惩罚他们时，得救的希望被彻底击碎，信徒们就像被逼到角落里的老鼠，不再匍匐，转而反抗那些让他们失望的暴君；而那创造天穹的全能之主，缩成了一个地方神像的大小，在人像中被责骂和殴打。
 
-既然新世界似乎必须在一切事物上追随旧世界的道路，那些不以血为乐的温和神灵，终将在适当的时候向有能力怜悯的人类显现自己。随着审判的记忆随世纪消逝——随着大地变得丰饶、生活变得更加仁慈——人类将敢于从尘土中抬起头来，而宗教生活将不再是对专制者的盲目匍匐。未来的天堂将为那些仁慈友好的神灵留出空间；为那些与人同行、教导人类的白皙巴尔德（Baldur）和奥林匹亚诸神留出空间；将会出现先知，他们的讯息不是复仇，而是呼唤"在主里欢喜"。……更久以后，也许会出现那位作为灵的上帝……和一位基督。……人类灵魂的上升——那漫长而缓慢的向上奋斗——如同其堕落一样是命中注定且不可避免的；所有人类的成就，无论是物质的还是精神的，都建立在泥沼和尘土的卑劣之上——并高耸于其基础之上。正如国家最初不过源于普通的恐惧和仇恨，最终却会受到无功利的尊崇，其旗帜被子孙奉为神圣；同样，神灵最初是复仇的人格化，最终将发展为一种精神法则和精神之爱。当爱的能力回归种族时，它将不再贬低自己，而是仰望天父——将其自身最美好的品质赋予它的神灵；当它实现并享受自身的思想和双手所创造的作品时，它将在至高者身上看到的不是毁灭的复仇，而是治愈和创造的精神。
+既然新世界似乎必须在一切事物上追随旧世界的道路，那些不以血为乐的温和神灵，终将在适当的时候向有能力怜悯的人类显现自己。随着审判的记忆随世纪消逝——随着大地变得丰饶、生活变得更加仁慈——人类将敢于从尘土中抬起头来，而宗教生活将不再是对专制者的盲目匍匐。未来的天堂将为那些仁慈友好的神灵留出空间；为那些与人同行、教导人类的白皙巴尔德（Baldur）和奥林匹亚诸神留出空间；将会出现先知，他们的讯息不是复仇，而是呼唤“在主里欢喜”。……更久以后，也许会出现那位作为灵的上帝……和一位基督。……人类灵魂的上升——那漫长而缓慢的向上奋斗——如同其堕落一样是命中注定且不可避免的；所有人类的成就，无论是物质的还是精神的，都建立在泥沼和尘土的卑劣之上——并高耸于其基础之上。正如国家最初不过源于普通的恐惧和仇恨，最终却会受到无功利的尊崇，其旗帜被子孙奉为神圣；同样，神灵最初是复仇的人格化，最终将发展为一种精神法则和精神之爱。当爱的能力回归种族时，它将不再贬低自己，而是仰望天父——将其自身最美好的品质赋予它的神灵；当它实现并享受自身的思想和双手所创造的作品时，它将在至高者身上看到的不是毁灭的复仇，而是治愈和创造的精神。
 
 ===Original===
 Meanwhile the foundation of the life religious was, and must be, the timorous virtue of ignorance, of humble avoidance of inquiry into the dreadful secrets of God. In Theodore's youth he had turned from the orthodox religions, which repelled by what seemed to him a fear of knowledge and inquiry; now he understood that man, being by nature destructive, can survive only when his powers of destruction are limited; and that the ignorance enjoined by priest and bigot had been—and would be again—an essential need of the race, an expression of the will to live.﻿ … The jealous God who guards his secrets is the god of the race that survives.
@@ -2987,11 +3068,12 @@ Even in his lifetime legends clustered thick about him, and sickness or accident
 With his death the local legends increased and multiplied; the distorted, varied myths of the Ruin of Man and its causes showing an inevitable tendency to group themselves around one striking and mysterious figure, to make of that figure a cause and a personification of the Great Disaster. Theodore Savage, to those who came after, was Merlin, Frankenstein and Adam; the fool who tasted of forbidden fruit, the magician whose arts had brought ruin on a world, the devil-artisan whose unholy skill had created monsters that destroyed him. His grave was an awesome spot, apart from other graves, which the timorous avoided after dark; and, long after all trace of it had vanished, there clung to the neighbourhood a tradition of haunting and mystery.﻿﻿ … To his children's children his name was the symbol of a dead civilization; a civilization that had passed so completely from the ken of living man that its lost achievements, the manner of its ending, could only be expressed in symbol.
 
 ===Chinese===
+
 西奥多·萨维奇活到了极高龄；具体多少岁他说不上来，因为早在记忆衰退之前，他就已经失去了计数时间的能力。但在去世前的整整十年里，他驼背而行，关节疼痛，拄着拐杖，老眼昏花，牙齿掉光，形容枯槁；他比所有那些与他一起开创新世界的人都活得更久，他孙子的一个儿子正是那个在——时候到来时——为他挖掘墓穴、将松土撒在他头上的人之一。
 
 他在极老之年并不缺乏关怀——部分原因也许是部落对他日益增长的敬畏，与年俱增；作为那场大灾难和人类陨落之前传说时代唯一的幸存者，尽管他已经虚弱无力，仍然令人畏惧。在他那个小社群中，只有他能记忆大灾难并理解其原因；只有他默默地掌握着那部分曾给世界带来炽烈审判的隐秘而禁忌的知识。在乡间各地，有一些比他年轻的白发老人，能模糊地记起遥远童年的恐怖——天空燃烧、建筑倒塌的轰响、恐慌、潜伏和饥饿。这些事情他们能像一场过去的噩梦一样记起……但只是记起，无法解释。在西奥多秃顶的前额和浑浊的、流淌着液体的眼睛背后，埋藏着那些与他比邻而居的人所无法理解的因果。
 
-正因为如此，西奥多·萨维奇在他衰老无助的日子里受到了恭敬的对待。当他半盲地坐在茅屋门口的阳光下时，路过的人无不恭敬地向他致意；而在大多数人那里，这种致意不仅仅是尊敬或善意的表示——而是一种紧张地想要安抚的欲望的标志和结果。最终，他被认为掌握着不洁的技艺，部落的孩子们躲避他、害怕他，被长辈的闲话所惊吓；于是村里的母亲们发现他很有用，可以用威胁叫"老秃头"来吓唬那些不听话的孩子，制止他们的暴躁脾气。
+正因为如此，西奥多·萨维奇在他衰老无助的日子里受到了恭敬的对待。当他半盲地坐在茅屋门口的阳光下时，路过的人无不恭敬地向他致意；而在大多数人那里，这种致意不仅仅是尊敬或善意的表示——而是一种紧张地想要安抚的欲望的标志和结果。最终，他被认为掌握着不洁的技艺，部落的孩子们躲避他、害怕他，被长辈的闲话所惊吓；于是村里的母亲们发现他很有用，可以用威胁叫“老秃头”来吓唬那些不听话的孩子，制止他们的暴躁脾气。
 
 在他生前，传说就已密集地围绕着他，人畜的疾病或意外都被归咎于他那昏花老眼的一瞥或他那空虚头脑的恶意；甚至有一次——尽管他从未知道或怀疑过——有过一场焦虑而隐秘的讨论，是否为了社区的利益应该把他敲死。那场隐秘的讨论止于讨论而已——不是因为支持仁慈的人很多，而是因为没有人愿意对一个巫师施暴，唯恐灾祸降临到自己头上；而插曲过后，部落恢复了对族长惯常的怯懦尊敬，惯常地通过礼貌和少量食物供奉来确保他的善意。这些在老人的晚年增添了舒适——他也从未怀疑过给他敬意和美食背后的动机。
 

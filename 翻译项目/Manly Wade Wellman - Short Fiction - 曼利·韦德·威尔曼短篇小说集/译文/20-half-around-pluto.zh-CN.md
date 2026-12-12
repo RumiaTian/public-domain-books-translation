@@ -38,7 +38,7 @@ Lieutenant Wofforth sat up, supporting himself on his sound arm. “How long hav
 
 “眼下该问的问题，”他说，“是‘出了什么事？’”
 
-两人正在摘头盔。“撞晕了又坠了机，长官，”个子较小的那个——詹克斯（Jenks）——说，露出一张蜡黄凹陷的脸。
+两人正在摘头盔。“引擎熄火坠毁了，长官，”个子较小的那个——詹克斯（Jenks）——说，露出一张蜡黄凹陷的脸。
 
 沃福思中尉（Lieutenant Wofforth）用没受伤的胳膊撑着坐起来。“我昏过去多久了？”
 
@@ -98,8 +98,6 @@ He sat at the control and began to write in the log book. Corbett and Jenks drif
 
 “少贫嘴，你们俩，快来帮我穿太空服，”沃福思又起身喊道。“咱们要把雪橇发动机发动起来，离开这儿！”
 
----
-
 ===Original===
 Outside, the sled lay ready under the frigid sky. Wofforth tramped around it, leaned over and poked the load.
 
@@ -157,8 +155,6 @@ Wriggling out of his space gear, he lay down, asleep almost before his weary lim
 > 第一日：航向正西。行程 410 英里。余程约 9,590 英里。补给足。士气佳。
 
 蜕下太空服，他躺下身，疲惫的四肢还没来得及松弛开，人几乎已经睡着。
-
----
 
 ===Original===
 Everyone was awake before dawn. They made coffee on the heater, and broke out protein biscuits for breakfast.
@@ -263,8 +259,6 @@ Spirits good, Wofforth corrected his entry, and closed the log book. He thought 
 “呸，你这根干柴棍！那你别吃壁虎呀。”
 
 士气高昂——沃福思把日志改了一笔，合上本子。他想起了莉娅·斯特罗明格。她是位极其干练的军官。她的头发黑得像冥王星的夜，眼睛亮得像远方的太阳。
-
----
 
 ===Original===
 Wofforth wrote in his log book:
@@ -428,8 +422,6 @@ Stripping, he lowered his body into the makeshift tub and began to scrub himself
 
 他脱了衣裳，把身子沉进那个凑合的浴盆，用一只手搓洗起来。
 
----
-
 ===Original===
 He wakened in the morning to the sound of furious argument.
 
@@ -552,9 +544,7 @@ It greatened, yawned. He leaped through, and with a groaning gasp of prayer he d
 
 “就是现在！”他给自己鼓劲，眼看着坑壁上那道裂口朝自己扑来。
 
-裂口变宽，张开大口。他一跃而入，随着一声祈祷似的粗重喘息，把操纵杆猛拽过来，将雪橇拐向正路。
-
----
+裂口变宽，张开大口。他一跃而入，随着一声祈祷似的粗重喘息，把操纵杆猛拽过来，将雪橇向右拐去。
 
 ===Original===
 It worked, as he had not dared hope. The runners bounced, bit. Then he was racing around the inside of the great cup’s rim, like a hurtling bubble on the inner surface of a whirlpool’s funnel. Two miles across, three miles and more on the half diameter—the engine laboring up to three hundred miles an hour, centrifugal force holding it there—

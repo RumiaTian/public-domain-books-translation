@@ -64,7 +64,7 @@ Mingo was a patent-leather black boy with wide, alive nostrils and a mouth that 
 
 明戈是个黑得像漆皮似的黑小伙，鼻孔宽宽的活泛得很，嘴巴稍稍一逗就咧开一脸灯塔般亮堂的笑。他身子敦实，肌肉发达，撑在一双往后弯的弓子腿上，仿佛那样更能稳稳托住他粗壮的身板；一双手硬邦邦的，是给城里新铺水管搅混凝土、挖沟挖出来的。
 
-“我知道就是今晚，可我去不了，”桑迪听见他小姨在门口说。她们说的是本鲍的舞会。“他那乐队也不常来这儿。偏要闷在家里，心里真不是滋味，这一切都见鬼去，尤其是今天晚上！”
+“我知道就是今晚，可我去不了，”桑迪听见他小姨在门口说。他们说的是本鲍的舞会。“他那乐队也不常来这儿。偏要闷在家里，心里真不是滋味，这一切都见鬼去，尤其是今天晚上！”
 
 “嗐，管它呢，照样去，”明戈求她。“我攒了两个礼拜的钱，就为了带你去，西装也送去洗熨得挺挺的。嘿！你要是去不成、昨天就知道了，干吗不跟我说？这么对哥们儿，可真够意思！”
 
@@ -288,8 +288,6 @@ Who understands the earth? Do you, Mingo? Who understands the sun? Do you, Harri
 
 “嗷，奏吧，本鲍先生！”
 
----
-
 ===Original===
 During intermission, when the members of the band stopped making music to drink gin and talk to women, Harriett and Mingo bought Sandy a box of crackerjacks and another bottle of soda and left him standing in the middle of the floor holding both. His young aunt had forgotten time, so Sandy decided to go upstairs to the narrow unused balcony that ran the length of one side of the place. It was dusty up there, but a few broken chairs stood near the railing and he sat on one of them. He leaned his arms on the banister, rested his chin in his hands, and when the music started, he looked down on the mass of moving couples crowding the floor. He had a clear view of the energetic little black drummer eagle-rocking with staccato regularity in his chair as his long, thin sticks descended upon the tightly drawn skin of his small drum, while his foot patted the pedal of his big bass-drum, on which was painted in large red letters: “**Benbow’s Famous Kansas City Band**.”
 
@@ -483,8 +481,6 @@ And for a moment nothing was heard save the shuf-shuf-shuffle of feet and the im
 > 反正俺是不会在这儿了！
 
 一时间什么也听不见了，只有嚓—嚓—嚓的曳步声，和大鼓深沉的轰响——像一根活着的血脉，在孤独的心口一下一下地搏动。
-
----
 
 ===Original===
 “Sandy!… Sandy!… My stars! Where is that child?… Has anybody seen my little nephew?” All over the hall. … “Sandy!… Oh-o-o, Lord!” Finally, with a sigh of relief: “You little brat, darn you, hiding up here in the balcony where nobody could find you!… Sandy, wake up! It’s past four o’clock and I’ll get killed.”

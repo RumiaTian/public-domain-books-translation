@@ -123,7 +123,7 @@ It was a cold night and very pleasant by the fireside, where some scented logs f
 “Well, imagine anything you like. Let us take three things a long way apart﻿—” He paused for a second to consider﻿—“say, an old blind woman spinning in the Western Highlands, a barn in a Norwegian saeter, and a little curiosity shop in North London kept by a Jew with a dyed beard. Not much connection between the three? You invent a connection﻿—simple enough if you have any imagination, and you weave all three into the yarn. The reader, who knows nothing about the three at the start, is puzzled and intrigued and, if the story is well arranged, finally satisfied. He is pleased with the ingenuity of the solution, for he doesn’t realise that the author fixed upon the solution first, and then invented a problem to suit it.”
 
 ===Chinese===
-“呃，随你怎么想都行。让我们取三件相距遥远的东西——”他顿了一秒钟，想了想——“就说：西部高地上一位纺线的盲眼老妪，挪威一座夏季牧场（saeter）里的谷仓，还有北伦敦一家小古玩铺，铺主是个染了胡子的犹太人。这三者之间没多少关联吧？你便发明出一个关联来——只要有点想象力，这再容易不过——再把三者一齐编进故事。读者起初对这三样一无所知，于是困惑，好奇，倘若故事编排得当，最后心满意足。他为解谜的巧思而欢喜，却没有意识到，作者是先定下了谜底，再倒回来编造谜面。”
+“呃，随你怎么想都行。让我们取三件相距遥远的东西——”他顿了一秒钟，想了想——“就说：西部高地上一位纺线的盲眼老妪，挪威一座山间牧场（saeter）里的谷仓，还有北伦敦一家小古玩铺，铺主是个染了胡子的犹太人。这三者之间没多少关联吧？你便发明出一个关联来——只要有点想象力，这再容易不过——再把三者一齐编进故事。读者起初对这三样一无所知，于是困惑，好奇，倘若故事编排得当，最后心满意足。他为解谜的巧思而欢喜，却没有意识到，作者是先定下了谜底，再倒回来编造谜面。”
 
 ===Original===
 “I see,” I said. “You’ve gone and taken the gilt off my favourite light reading. I won’t be able any more to marvel at the writer’s cleverness.”

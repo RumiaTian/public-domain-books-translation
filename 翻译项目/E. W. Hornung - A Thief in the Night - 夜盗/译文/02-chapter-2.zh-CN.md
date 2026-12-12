@@ -29,7 +29,7 @@ Raffles regarded me with that tantalizing smile of his which might mean nothing,
 
 “Should you?” said Raffles coldly, with as cold an eye looking into mine. “Then you had better prepare to repel princes when I’m gone.”
 ===Chinese===
-「老克劳肖才不会呢！」我说。「他是把好手，好到不会被抓第二回。要我说，他简直是职业撬贼行当里的亲王。」
+「老克劳肖才不会呢！」我说。「他是把好手，好到不会被抓第二回。要我说，他简直是职业撬锁贼行当里的亲王。」
 
 「是吗？」拉夫尔斯冷冷地说，一双同样冷淡的眼睛直望进我的眼底。「那么等我走了，你最好备好迎战各路亲王。」
 
@@ -199,7 +199,7 @@ I could have rent my garments in mortification and annoyance with myself and Raf
 ===Original===
 For my own part, I must confess that its weight concerned me less than the vast size of that infernal chest, as I drove with it past club and park at ten o’clock in the morning. Sit as far back as I might in the four-wheeler, I could conceal neither myself nor my connection with the huge iron-clamped case upon the roof: in my heated imagination its wood was glass through which all the world could see the guilty contents. Once an officious constable held up the traffic at our approach, and for a moment I put a bloodcurdling construction upon the simple ceremony. Low boys shouted after us﻿—or if it was not after us, I thought it was﻿—and that their cry was “Stop thief!” Enough said of one of the most unpleasant cab-drives I ever had in my life. *Horresco referens.*
 ===Chinese===
-至于我自己，得承认一路上叫我悬心的倒不是它的分量，而是那口天杀的箱子大得出奇的体量——早晨十点钟，我载着它驶过俱乐部和公园。任我在四轮马车里坐得多么靠后，也没法把我自己遮住，更没法把我同车顶上那口铁箍紧扣的大箱子的干系掩去分毫：在我发烧般的想象里，那箱子的木板成了玻璃，全世界都能看透里面装的赃物。有一回，一位好事的警察在我们驶近时拦下往来车辆，毕恭毕敬行了个礼，那一瞬间，我竟把这寻常的礼数往叫人血液凝固的方向解读。街上的顽童追着我们叫喊——就算喊的不是我们，我也当是——喊的又是「抓贼！」。我此生坐过的最不痛快的一段马车之旅，就此少叙为妙。*思之犹寒*（Horresco referens）。
+至于我自己，得承认一路上叫我悬心的倒不是它的分量，而是那口天杀的箱子大得出奇的体量——早晨十点钟，我载着它驶过俱乐部和公园。任我在四轮马车里坐得多么靠后，也没法把我自己遮住，更没法把我同车顶上那口铁箍紧扣的大箱子的干系掩去分毫：在我发烧般的想象里，那箱子的木板成了玻璃，全世界都能看透里面装的赃物。有一回，一位多事的警察在我们驶近时挥手拦下往来车辆，那一瞬间，我竟把这寻常的举动往叫人血液凝固的方向解读。街上的顽童追着我们叫喊——就算喊的不是我们，我也当是——喊的又是「抓贼！」。我此生坐过的最不痛快的一段马车之旅，就此少叙为妙。*思之犹寒*（Horresco referens）。
 
 ===Original===
 At the bank, however, thanks to the foresight and liberality of Raffles, all was smooth water. I paid my cabman handsomely, gave a florin to the stout fellow in livery whom he helped with the chest, and could have pressed gold upon the genial clerk who laughed like a gentleman at my jokes about the Liverpool winners and the latest betting on the Family Plate. I was only disconcerted when he informed me that the bank gave no receipts for deposits of this nature. I am now aware that few London banks do. But it is pleasing to believe that at the time I looked﻿—what I felt﻿—as though all I valued upon earth were in jeopardy.
@@ -365,7 +365,7 @@ I did not mind driving through the streets with the thing this time. My present 
 ===Original===
 At Mount Street it just went into the lift; that was a stroke of luck; and the lift-man and I between us carried it into my flat. It seemed a featherweight to me now. I felt a Samson in the exaltation of that hour. And I will not say what my first act was when I found myself alone with my white elephant in the middle of the room; enough that the siphon was still doing its work when the glass slipped through my fingers to the floor.
 ===Chinese===
-到了芒特街（Mount Street），它恰好塞得进电梯——算是一桩走运；电梯工和我两人合力，把它抬进了我的公寓。此刻它在我手里轻若鸿毛。在那时刻的高扬里，我自觉是一员参孙（Samson）。至于独自与我的「白象」同处一室、站在屋子正中时，我的头一件事是什么，我就不说了；只说一句：玻璃杯从我指间滑落、摔在地板上的时候，虹吸苏水瓶还在履行它的职责。
+到了芒特街（Mount Street），它恰好塞得进电梯——算是一桩走运；电梯工和我两人合力，把它抬进了我的公寓。此刻它在我手里轻若鸿毛。在那时刻的高扬里，我自觉是一员参孙（Samson）。至于独自与我的「白象」同处一室、站在屋子正中时，我的头一件事是什么，我就不说了；只说一句：玻璃杯从我指间滑落、摔在地板上的时候，虹吸苏打水瓶还在履行它的职责。
 
 ===Original===
 “Bunny!”

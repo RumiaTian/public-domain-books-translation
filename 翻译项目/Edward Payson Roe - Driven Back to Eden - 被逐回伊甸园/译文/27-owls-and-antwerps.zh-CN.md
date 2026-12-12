@@ -10,7 +10,7 @@ I did not share in the superstition, although I disliked the uncanny sounds, and
 The moonlight illumined everything with a soft, mild radiance; and the trees, with their tracery of bough and twig, stood out distinctly. Before we could discover the creature, it flew with noiseless wing from a maple near the door to another perch up the lane, and again uttered its weird notes.
 
 ===Chinese===
-每天清晨，只要不是风雨天气，默顿（Merton）便挎着枪在园中四处巡查，寻找鹰隼和其他这时节准许射猎的动物。他那份神情煞是庄重要紧，仿佛正出门迎击更凶恶的敌人、护卫我们全家。起初他一直没瞧见可打的目标，因为他答应过我不射无害的鸟儿。不过他总要让着自己，对一处靶子放上一枪，打固定目标的准头也日渐长进。然而一天傍晚，我们差不多正要歇息的时候，一个怪声把我们惊动了。起初它让我想起小狗呜呜咽咽的半截吠声，可随后那阵低沉的喉音颤鸣使我断定，这是一只鸣角鸮（screech owl），因为我记得小时候听过这种鸟的叫声。
+每天清晨，只要不是风雨天气，默顿便挎着枪在园中四处巡查，寻找鹰隼和其他这时节准许射猎的动物。他那份神情煞是庄重要紧，仿佛正出门迎击更凶恶的敌人、护卫我们全家。起初他一直没瞧见可打的目标，因为他答应过我不射无害的鸟儿。不过他总要让着自己，对一处靶子放上一枪，打固定目标的准头也日渐长进。然而一天傍晚，我们差不多正要歇息的时候，一个怪声把我们惊动了。起初它让我想起小狗呜呜咽咽的半截吠声，可随后那阵低沉的喉音颤鸣使我断定，这是一只鸣角鸮（screech owl），因为我记得小时候听过这种鸟的叫声。
 
 我一说明这声音的来历，默顿便飞身去取枪，妻子却惊呼道：“哎呀！这回又是什么祸事临头了？我母亲常说，房屋附近有猫头鹰啼叫可不是好兆头。”
 
@@ -56,10 +56,10 @@ By the 7th of April there was a prospect of warmer and more settled weather, and
 The canes were left until a heavy shower of rain washed them clean; then Winnie and Bobsey tied them up. We gave steady and careful attention to the Antwerps, since they would be our main dependence for income. I also raked in around the hills of one row a liberal dressing of wood ashes, intending to note its effect.
 
 ===Chinese===
-那孩子戴上鹿皮手套护住双手，往我们这位伤员的翅膀上敷羊脂。伤处终于痊愈，鸟儿也重获自由。它渐渐精神起来，也驯顺了，晚间还爱与人亲近，给孩子们和小琼斯（Junior）添了不少乐趣。
+那孩子戴上鹿皮手套护住双手，往我们这位伤员的翅膀上敷羊脂。伤处终于痊愈，鸟儿也重获自由。它渐渐精神起来，也驯顺了，晚间还爱与人亲近，给孩子们和小琼斯添了不少乐趣。
 
-到了四月七日，天气眼看要转暖，也趋于稳定，琼斯先生（Mr. Jones）嘱咐我们抓紧时间，把安特卫普（Antwerp）树莓的覆土揭开。去岁入冬时，这些枝条都被压弯得贴着地面，再覆上泥土。要不折断枝条而除掉覆土，得细心又有技巧地干。不过我们很快便摸到了窍门：先把土推开、拨到一旁，再把枝条轻轻从余土里穿提出来，抖搂干净。
+到了四月七日，天气眼看要转暖，也趋于稳定，琼斯先生嘱咐我们抓紧时间，把安特卫普树莓的覆土揭开。去岁入冬时，这些枝条都被压弯得贴着地面，再覆上泥土。要不折断枝条而除掉覆土，得细心又有技巧地干。不过我们很快便摸到了窍门：先把土推开、拨到一旁，再把枝条轻轻从余土里穿提出来，抖搂干净。
 
 “务必当心把地面耙平，”琼斯先生叮嘱我们，“株丛周围留下一堆堆土疙瘩，那是万万不行的。”我们一一照办。
 
-枝条先那样晾着，等一场大雨冲刷干净；随后温妮（Winnie）和鲍勃西（Bobsey）便把它们捆扎起来。我们对安特卫普树莓照料得又勤又细，因为它们将是我们赖以进项的主要指望。我还往其中一行的株丛周围搂进足量的草木灰，打算看看它的功效如何。
+枝条先那样晾着，等一场大雨冲刷干净；随后温妮和鲍勃西便把它们捆扎起来。我们对安特卫普树莓照料得又勤又细，因为它们将是我们赖以进项的主要指望。我还往其中一行的株丛周围搂进足量的草木灰，打算看看它的功效如何。

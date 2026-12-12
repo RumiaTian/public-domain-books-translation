@@ -4,7 +4,7 @@
 For years my consciousness of this small piece of collaboration has been very vague, almost impalpable, like fleeting visits from a ghost. If I ever thought of it, and I must confess that I can hardly remember ever doing it on purpose till it was brought definitely to my notice by my Collaborator, I always regarded it as something in the nature of a fragment. I was surprised and even shocked to discover that it was rounded. But I need not have been. Rounded as it is in form, using the word form in its simplest sense—printed form—it remains yet a fragment from its very nature and also from necessity. It could never have become anything else. And even as a fragment it is but a fragment of something else that might have been—of a mere intention.
 
 ===Chinese===
-多年来，我对这次小小合作的意识一直十分模糊，几乎不可捉摸，如同幽灵的匆匆造访。我若曾想起过它——我必须承认，在合作者明确提请我注意之前，我几乎记不起自己曾有意这样做过——我总把它当作某种片段性质的东西。发现它竟已成形，我既惊讶，甚至有些震动。但其实不必如此。它就形式而言确已成形——这里取"形式"最简单的含义，即印刷形式——但从其本性及必然性看，它仍不过是一个片段。它永远也不可能变成别的什么。而即便作为片段，它也只是某种本可能成为别的东西的片段——不过是一个意图的片段。
+多年来，我对这次小小合作的意识一直十分模糊，几乎不可捉摸，如同幽灵的匆匆造访。我若曾想起过它——我必须承认，在合作者明确提请我注意之前，我几乎记不起自己曾有意这样做过——我总把它当作某种片段性质的东西。发现它竟已成形，我既惊讶，甚至有些震动。但其实不必如此。它就形式而言确已成形——这里取“形式”最简单的含义，即印刷形式——但从其本性及必然性看，它仍不过是一个片段。它永远也不可能变成别的什么。而即便作为片段，它也只是某种本可能成为别的东西的片段——不过是一个意图的片段。
 
 ===Original===
 But, as it stands, what impresses me most is the amount this fragment contains of the crudely materialistic atmosphere of the time of its origin, the time when the *English Review* was founded. It emerges from the depths of a past as distant from us now as the square-skirted, long frock-coats in which unscrupulous, cultivated, high-minded *jouisseurs* like ours here attended to their strange business activities and cultivated the little blue flower of sentiment. No doubt our man was conceived for purposes of irony; but our conception of him, I fear, is too fantastic.
@@ -30,7 +30,7 @@ After signing these few prefatory words I will pass the pen to him in the hope t
 J. C.
 
 ===Chinese===
-签罢这短短几句序言，我便把笔交给他，希望他会受触动，在每一个事实、印象和评价的要点上与我针锋相对。我说的是"希望"。是的，热切的希望。因为若能捕捉到那些曾为旧日增添生气的、绝望而认真的滑稽争吵的回声，那将是件乐事。可惜的是，总会到那样一个时刻：一个人生命中所有的乐趣，都只能到过去里去寻找了。
+签罢这短短几句序言，我便把笔交给他，希望他会受触动，在每一个事实、印象和评价的要点上与我针锋相对。我说的是“希望”。是的，热切的希望。因为若能捕捉到那些曾为旧日增添生气的、绝望而认真的滑稽争吵的回声，那将是件乐事。可惜的是，总会到那样一个时刻：一个人生命中所有的乐趣，都只能到过去里去寻找了。
 
 J. C.
 
@@ -40,31 +40,31 @@ J. C.
 No, I find nothing to contradict, for, the existence of this story having been recalled to my mind by a friend, the details of its birth and its attendant circumstances remain for me completely forgotten, a dark, blind-spot on the brain. I cannot remember the houses in which the writing took place, the view from the windows, the pen, the table cloth. At a given point in my life I forgot, literally, all the books I had ever written; but, if nowadays I reread one of them, though I possess next to none and have reread few, nearly all the phrases come back startlingly to my memory and I see glimpses of Kent, of Sussex, of Carcassonne—of New York, even; and fragments of furniture, mirrors, who knows what? So that, if I didn’t happen to retain, almost by a miracle, for me, of retention, the marked up copy of *Romance* from which was made the analysis lately published in a certain periodical, I am certain that I could have identified the phrases exactly as they there stand. Looking at the book now I can hear our voices as we read one passage or another aloud for purposes of correction. Moreover I could say: This passage was written in Kent and hammered over in Sussex; this, written in Sussex and worked on in Kent; or this again was written in the downstairs café and hammered in the sitting room on the first-floor, of an hotel that faces the sea on the Belgian coast.
 
 ===Chinese===
-不，我发现没有什么可反驳的，因为一位朋友使我想起了这个小说的存在之后，关于它诞生的种种细节及伴随的境况，对我来说已全然忘却，成了大脑上一个漆黑的盲点。我记不得写作是在哪些房子里进行的，记不得窗外的景致，记不得那支笔，那块桌布。在我生命中的某一时刻，我竟真真切切地忘掉了自己曾写过的所有书；但如今我若重读其中一本——尽管我几乎一本也不曾留存，重读过的更是寥寥——几乎所有句子都会惊人地回到我的记忆中，我瞥见肯特、苏塞克斯、卡尔卡松的片段——甚至纽约；还有家具的碎片、镜子，天知道还有什么？所以，要不是我碰巧——对我来说简直是奇迹般地——留存了那本做了标记的《传奇》（*Romance*），也就是最近某刊物上发表的那篇分析所依据的版本，我确信自己本可以一字不差地认出那里的每一句话。如今看着这本书，我能听见我们为修改而高声朗读某个段落时彼此的声音。而且我能说：这一段写于肯特，在苏塞克斯反复锤炼过；这一段写于苏塞克斯，在肯特加工过；又或者这一段写于楼下咖啡馆，在比利时海岸一家面海旅馆一楼的起居室里反复锤炼过。
+不，我发现没有什么可反驳的，因为一位朋友使我想起了这个小说的存在之后，关于它诞生的种种细节及伴随的境况，对我来说已全然忘却，成了大脑上一个漆黑的盲点。我记不得写作是在哪些房子里进行的，记不得窗外的景致，记不得那支笔，那块桌布。在我生命中的某一时刻，我竟真真切切地忘掉了自己曾写过的所有书；但如今我若重读其中一本——尽管我几乎一本也不曾留存，重读过的更是寥寥——几乎所有句子都会惊人地回到我的记忆中，我瞥见肯特、苏塞克斯、卡尔卡松的片段——甚至纽约；还有家具的碎片、镜子，天知道还有什么？所以，要不是我碰巧——对我来说简直是奇迹般地——留存了那本做了标记的《传奇》（*Romance*），也就是最近某刊物上发表的那篇分析所依据的版本，我确信自己本可以一字不差地认出那里的每一句话。如今看着这本书，我能听见我们为修改而高声朗读某个段落时彼此的声音。而且我能说：这一段写于肯特，在苏塞克斯反复锤炼过；这一段写于苏塞克斯，在肯特加工过；又或者这一段写于楼下咖啡馆，在比利时海岸一家面海旅馆二楼的起居室里反复锤炼过。
 
 ===Original===
 But of *The Nature of a Crime* no phrase at all suggests either the tones of a voice or the colour of a day. When an old friend, last year, on a Parisian Boulevard said: "Isn’t there a story by yourself and Collaborator buried in the So & So?" I repediated the idea with a great deal of heat. Eventually I had to admit the, as it were, dead fact. And, having admitted that to myself, and my Collaborator having corroborated it, I was at once possessed by a sort of morbid craving to get the story republished in a definitive and acknowledged form. One may care infinitely little for the fate of one’s work and yet be almost hypochondriacally anxious as to the form its publication shall take—if the publication is likely to occur posthumously. I became at once dreadfully afraid that some philologist of that Posterity for which one writes, might, in the course of his hyena occupations, disinter these poor bones and, attributing sentence one to writer A and sentence two to B, maul at least one of our memories. With the nature of *those* crimes one is only too well acquainted. Besides, though one may never read comments one desires to get them over. It is indeed agreeable to hear a storm rage in the distance and rumble eventually away.
 
 ===Chinese===
-但关于《罪之本性》（*The Nature of a Crime*），没有任何一句话能唤起某种嗓音的调子或某一天的色彩。去年，一位老朋友在巴黎的一条大道上说："你不是和你的合作者在某某刊物上埋了一篇小说吗？"我极其激烈地否定了这个说法。最终我不得不承认这个仿佛已经死去的事实。而在向自己承认了这一点、合作者也加以证实之后，我立刻被一种病态的渴望攫住，想要以一个确定的、被认可的形式把这篇小说重新出版。一个人可能对自己作品的命运毫不在意，却对它出版时将采取的形式近乎疑病症般地焦虑——如果这次出版很可能发生在身后的话。我立刻变得极为恐惧，生怕我们所写作的那个"后代"中的某个语文学家，在他那鬣狗般的营生中，会把这些可怜的骨头挖掘出来，把第一句归于作者甲、第二句归于作者乙，从而糟蹋我们至少一人的身后之名。对于*这类*罪行的本性，人们实在太了解了。况且，虽然一个人也许永远不会去读那些评论，他却希望能把它们熬过去。能在远处听一场风暴肆虐、最终隆隆远去，确实令人愉快。
+但关于《罪之本性》（*The Nature of a Crime*），没有任何一句话能唤起某种嗓音的调子或某一天的色彩。去年，一位老朋友在巴黎的一条大道上说：“你不是和你的合作者在某某刊物上埋了一篇小说吗？”我极其激烈地否定了这个说法。最终我不得不承认这个仿佛已经死去的事实。而在向自己承认了这一点、合作者也加以证实之后，我立刻被一种病态的渴望攫住，想要以一个确定的、被认可的形式把这篇小说重新出版。一个人可能对自己作品的命运毫不在意，却对它出版时将采取的形式近乎疑病症般地焦虑——如果这次出版很可能发生在身后的话。我立刻变得极为恐惧，生怕我们所写作的那个“后代”中的某个语文学家，在他那鬣狗般的营生中，会把这些可怜的骨头挖掘出来，把第一句归于作者甲、第二句归于作者乙，从而糟蹋我们至少一人的身后之名。对于*这类*罪行的本性，人们实在太了解了。况且，虽然一个人也许永远不会去读那些评论，他却希望能把它们熬过去。能在远处听一场风暴肆虐、最终隆隆远去，确实令人愉快。
 
 ===Original===
 Let me, however, since my Collaborator wishes it and in the name of Fun that is today hardly an echo, differ from him for a shade as to the nature of those passages of time. I protest against the word: quarrels. There were not any. And I should like to make the note that our collaboration was almost purely oral. We wrote and read aloud the one to the other. Possibly in the end we even wrote *to* read aloud the one to the other: for it strikes me very forcibly that *The Nature of a Crime* is for the most part prose meant for recitation, or of that type.
 
 ===Chinese===
-不过，既然我的合作者愿意，看在今天几乎连回声都不剩的"乐趣"的份上，请允许我在那些时光片断的性质上与他略有一点点分歧。我反对"争吵"这个词。根本没有什么争吵。而且我愿记下一笔：我们的合作几乎纯粹是口头的。我们写下来，然后互相朗读给对方听。也许到后来，我们甚至是为了朗读给对方听而写作：因为我十分强烈地感到，《罪之本性》在很大程度上是为朗诵而写的散文，或属于那一类。
+不过，既然我的合作者愿意，看在今天几乎连回声都不剩的“乐趣”的份上，请允许我在那些时光片断的性质上与他略有一点点分歧。我反对“争吵”这个词。根本没有什么争吵。而且我愿记下一笔：我们的合作几乎纯粹是口头的。我们写下来，然后互相朗读给对方听。也许到后来，我们甚至是为了朗读给对方听而写作：因为我十分强烈地感到，《罪之本性》在很大程度上是为朗诵而写的散文，或属于那一类。
 
 ===Original===
 Anyhow, as the memory comes back to me overwhelmingly, I would read on and read on. One begins with a fine propulsion. Sometimes that would last to the end. But, as often as not, by a real telepathy, with my eyes on the page and my voice going on I would grow aware of an exaggerated stillness on the part of my Collaborator in the shadows. It was an extraordinary kind of stillness: not of death: not of an ice age. Yes, it was the stillness of a prisoner on the rack determined to conceal an agony. I would read on, my voice gradually sticking to my jaws. When it became unbearable I would glance up. On the other side of the hearth I would have a glimpse of a terribly sick man, of a convulsed face, of fingers contorted. Guido Fawkes beneath the *peine forte et dure* looked like that. You are to remember that we were very serious about writing. I would read on. After a long time it would come: "Oh!… Oh, oh!… Oh my God.… My dear Ford.… My dear faller.…" (That in those days was the fashionable pronunciation of "fellow.")
 
 ===Chinese===
-不管怎样，随着回忆汹涌地涌回，我记得自己会一直读下去、读下去。一开始总有一股不错的冲劲。有时那股劲能一直撑到最后。但常常，凭借一种真正的心电感应，我眼睛盯着书页、嘴里读着，便会觉察到暗影中合作者那异乎寻常的安静。那是一种非同寻常的安静：不是死亡的安静，不是冰河世纪的安静。是的，那是拉肢刑架上一个囚犯决心隐忍剧痛时的安静。我会继续读下去，嗓音渐渐地黏在了颌骨上。等到无法忍受时，我便抬眼瞥一下。在壁炉的另一边，我会瞥见一个病得可怕的人，一张抽搐的脸，扭曲的手指。盖伊·福克斯（Guido Fawkes）在承受"重刑苛罚"（*peine forte et dure*）时大概就是这副模样。要知道，我们对待写作是非常认真的。我会继续读下去。过了很久，那句话才会来："哦！……哦，哦！……哦，我的天。……我亲爱的福特。……我亲爱的法勒。"（在那些日子里，这是"fellow"一词时髦的发音。）
+不管怎样，随着回忆汹涌地涌回，我记得自己会一直读下去、读下去。一开始总有一股不错的冲劲。有时那股劲能一直撑到最后。但常常，凭借一种真正的心电感应，我眼睛盯着书页、嘴里读着，便会觉察到暗影中合作者那异乎寻常的安静。那是一种非同寻常的安静：不是死亡的安静，不是冰河世纪的安静。是的，那是拉肢刑架上一个囚犯决心隐忍剧痛时的安静。我会继续读下去，嗓音渐渐地黏在了颌骨上。等到无法忍受时，我便抬眼瞥一下。在壁炉的另一边，我会瞥见一个病得可怕的人，一张抽搐的脸，扭曲的手指。盖伊·福克斯（Guido Fawkes）在承受“重刑苛罚”（*peine forte et dure*）时大概就是这副模样。要知道，我们对待写作是非常认真的。我会继续读下去。过了很久，那句话才会来：“哦！……哦，哦！……哦，我的天。……我亲爱的福特（Ford）。……我亲爱的法勒（faller）。”（在那些日子里，这是“fellow”一词时髦的发音。）
 
 ===Original===
 For myself, I would listen always with admiration. Always with an admiration that I have never since recaptured. And if there were admirablenesses that did not seem to me to fit in with the given scene I could at least, at the end of the reading, say with perfect sincerity: "Wonderful! *How* you do things!…" before beginning on: "But don’t you perhaps think.…"
 
 ===Chinese===
-至于我自己，我总是怀着钦佩去倾听。总是怀着一种此后我再也没能重新获得的钦佩。即便其中有一些在我看来与既定场景不相称的精彩之处，在朗读结束时，我至少也能完全真诚地说："妙极了！你写得*真*好！……"然后才开始说："不过，你难道不觉得……"
+至于我自己，我总是怀着钦佩去倾听。总是怀着一种此后我再也没能重新获得的钦佩。即便其中有一些在我看来与既定场景不相称的精彩之处，在朗读结束时，我至少也能完全真诚地说：“妙极了！你写得*真*好！……”然后才开始说：“不过，你难道不觉得……”
 
 ===Original===
 And I really do not believe that either my Collaborator or myself ever made an objection which was not jointly sustained. That is not quarrels. When I last looked through the bound proofs of *Romance* I was struck with the fact that whereas my Collaborator eliminated almost every word of action and eighty percent of the conversations by myself, I supplied almost all the descriptive passages of the really collaborated parts—and such softer sentiment as was called for. And my Collaborator let them get through.
@@ -88,13 +88,13 @@ F. M. F.
 You are, I suppose, by now in Rome. It is very curious how present to me are both Rome and yourself. There is a certain hill—you, and that is the curious part of it, will never go there—yet, yesterday, late in the evening, I stood upon its summit and you came walking from a place below. It is always midday there: the seven pillars of the Forum stand on high, their capitals linked together, and form one angle of a square. At their bases there lie some detritus, a broken marble lion, and I think but I am not certain, the bronze she-wolf suckling the two bronze children. Your dress brushed the herbs: it was grey and tenuous: I suppose you do not know how you look when you are unconscious of being looked at? But I looked at you for a long time—at my You.
 
 ===Chinese===
-我想，你此刻该已到了罗马。说来奇怪，罗马和你本人竟都如此清晰地呈现在我眼前。有那么一座小山——而你，这正是奇怪之处，永远不会去到那里——然而昨天，夜深时分，我站在它的山顶，你从下面某个地方走了上来。那里永远是正午：广场的七根石柱高高矗立，柱头彼此相连，构成一个方形的一角。柱基四周散落着一些碎石、一只残破的大理石狮子，我想——但我不敢确定——还有那尊青铜母狼，正在哺育两个青铜孩童。你的衣裾拂过那些花草：是灰色的、轻盈的；我想你并不知道自己不经意间被人注视时是什么模样吧？可我注视了你很久——注视着我的那个「你」。
+我想，你此刻该已到了罗马。说来奇怪，罗马和你本人竟都如此清晰地呈现在我眼前。有那么一座小山——而你，这正是奇怪之处，永远不会去到那里——然而昨天，夜深时分，我站在它的山顶，你从下面某个地方走了上来。那里永远是正午：广场的七根石柱高高矗立，柱头彼此相连，构成一个方形的一角。柱基四周散落着一些碎石、一只残破的大理石狮子，我想——但我不敢确定——还有那尊青铜母狼，正在哺育两个青铜孩童。你的衣裾拂过那些花草：是灰色的、轻盈的；我想你并不知道自己不经意间被人注视时是什么模样吧？可我注视了你很久——注视着我的那个“你”。
 
 ===Original===
 I saw your husband yesterday at the club and he said that you would not be returning till the end of April. When I got back to my chambers I found a certain letter. I will tell you about it afterwards—but I forbid you to look at the end of what I am writing now. There is a piece of news coming: I would break it to you if I could—but there is no way of breaking the utterly unexpected. Only, if you read this through you will gather from the tenor, from the tone of my thoughts, a little inkling, a small preparation for my disclosure. Yes: it is a "disclosure."
 
 ===Chinese===
-昨天我在俱乐部见到你丈夫，他说你到四月底才回来。我回到寓所后发现了一封信。我待会儿再跟你说它——但我禁止你现在就去翻看我正在写的这些东西的结尾。有一个消息将要到来：若能做到，我真想缓缓透露给你——可是对于全然出乎意料的事，根本没有缓缓透露的法子。不过，只要你把这封信读完，你将从字里行间、从我思绪的基调中，得到一点暗示，一点对我即将披露之事的小小心理准备。是的：这是一次「披露」。
+昨天我在俱乐部见到你丈夫，他说你到四月底才回来。我回到寓所后发现了一封信。我待会儿再跟你说它——但我禁止你现在就去翻看我正在写的这些东西的结尾。有一个消息将要到来：若能做到，我真想缓缓透露给你——可是对于全然出乎意料的事，根本没有缓缓透露的法子。不过，只要你把这封信读完，你将从全文的要旨、从我思绪的基调中，得到一点暗示，一点对我即将披露之事的小小心理准备。是的：这是一次“披露”。
 
 ===Original===
 … Briefly, then, it was this letter—a business letter—that set me thinking: that made that hill rise before me. Yes, I stood upon it and there before me lay Rome—beneath a haze, in the immense sea of plains. I have often thought of going to Rome—of going with you, in a leisurely autumn of your life and mine. Now—since I have received that letter—I know that I shall never see any other Rome than that from an imagined hilltop. And when, in the wonderful light and shadelessness of that noon, last evening, you came from a grove of silver poplars, I looked at you—*my* you—for a very long while. You had, I think, a parasol behind your head, you moved slowly, you looked up at the capitals of those seven pillars.… And I thought that I should never—since you will not return before the end of April—never see you again. I shall never see again the you that every other man sees.…
@@ -114,7 +114,7 @@ It is very curious—the world now. I walked slowly down here from Gordon Square
 June will never come. Imagine that for a moment. We have discussed the ethics of suicide. You see why June will never come!
 
 ===Chinese===
-如今这世界——真奇怪。我从戈登广场一路慢慢走回这里。我走得很慢——因为我一切的事都已做完。路上我遇见了格雷登·班克斯御用大律师（K.C.）。他若知道当时他在我眼中是多么不真实，定会大吃一惊。他身高六英尺，左颊上有一颗褐色的痣。我很难想象他为何存在。各种各样的薄雾匆匆掠过他身旁。那地方就在自然历史博物馆外面。他说他的锡福德铁路法案将于六月提交委员会审议。而我纳闷：六月是什么？……我笑了，心想：六月永远不会来了！
+如今这世界——真奇怪。我从戈登广场一路慢慢走回这里。我走得很慢——因为我一切的事都已做完。路上我遇见了格雷登·班克斯御用大律师（Graydon Bankes, K.C.）。他若知道当时他在我眼中是多么不真实，定会大吃一惊。他身高六英尺，左颊上有一颗褐色的痣。我很难想象他为何存在。各种各样的薄雾匆匆掠过他身旁。那地方就在自然历史博物馆外面。他说他的锡福德铁路法案将于六月提交委员会审议。而我纳闷：六月是什么？……我笑了，心想：六月永远不会来了！
 
 六月永远不会来了。想想这意味着什么。我们讨论过自杀的伦理。你明白了为什么六月永远不会来了吧！
 
@@ -138,7 +138,7 @@ Ah, my dear one—that is why I have so loved you. From our two poles we have me
 ===Chinese===
 我向你隐瞒过什么吗？没有吧？而你，以我爱你那份伟大的智慧，容忍了这些别的事情。你本来也会容忍这一件的——你，这个见过那么多罪人、自己却从未犯罪的人……
 
-啊，我亲爱的人——这便是我如此爱你的缘由。从我们各自的极端，我们在一片共同的怀疑主义之地相遇了——以至于我不确定当初是你还是我先说出：「什么也不要信：对谁都不要苛刻。」但至少我们都受过苦。一个人拖着我这些年来拖着的这颗炮弹到处走，不可能不生出些睿智的念头。而我也深知，在你那阴郁可怕的一生中，你赢得了你那伟大的智慧。你被人嫉妒过；你也曾想过：置身于某片林木之中的人，还能看清那片风景的美吗？而我，则因我的天赋、才华、财富、官职、姓名后头的那些字母、我那又大又空的宅邸、我的绘画品味——因我的……因我的种种机缘，而被人嫉妒。
+啊，我亲爱的人——这便是我如此爱你的缘由。从我们各自的极端，我们在一片共同的怀疑主义之地相遇了——以至于我不确定当初是你还是我先说出：“什么也不要信：对谁都不要苛刻。”但至少我们都受过苦。一个人拖着我这些年来拖着的这颗炮弹到处走，不可能不生出些睿智的念头。而我也深知，在你那阴郁可怕的一生中，你赢得了你那伟大的智慧。你被人嫉妒过；你也曾想过：置身于某片林木之中的人，还能看清那片风景的美吗？而我，则因我的天赋、才华、财富、官职、姓名后头的那些字母、我那又大又空的宅邸、我的绘画品味——因我的……因我的种种机缘，而被人嫉妒。
 
 ===Original===
 Great criminals and the very patient learn one common lesson: Believe in nothing, be harsh to no one!
@@ -156,7 +156,7 @@ But you cannot understand how immensely leisurely I feel. It is one o'clock at n
 The stress of every secret emotion makes for sincerity in the end. Silence is like a dam. When the flood is at its highest the dam gives way. I am not conceited enough to think that I can sweep you along, terrified, in the rush of my confidences. I have not the elemental force. Perhaps it is just that form of "greatness" that I have lacked all my life—that profound quality which the Italians call *terribilita*. There is nothing overpowering or terrible in the confession of a love too great to be kept within the bounds of the banality which is the safeguard of our daily life. Men have been nerved to crime for the sake of a love that was theirs. The call of every great passion is to unlawfulness. But your love was not mine, and my love for you was vitiated by that conventional reverence which, as to nine parts in ten, is genuine, but as to the last tenth a solemn sham behind which hide all the timidities of a humanity no longer in its youth. I have been of my time—altogether of my time—lacking courage for a swoop, as a bird respects a ragged and nerveless scarecrow. Altogether a man of my time. Observe, I do not say "our time." You are of all time—you are the loved Woman of the first cry that broke the silence and of the last song that shall mark the end of this ingenious world to which love and suffering have been given, but which has in the course of ages invented for itself all the virtues and all the crimes. And being of this world and of my time I have set myself to deal ingeniously with my suffering and my love.
 
 ===Chinese===
-每一种隐秘情感的积压，终将走向真诚。沉默犹如一道堤坝。当洪水涨到最高处，堤坝便会崩溃。我还没有自负到以为我能在一股倾诉的洪流中把你卷走、令你惊惧。我没有那种原初的力量。也许我一生所缺的，恰恰正是那种形式的「伟大」——意大利人称之为 *terribilita* 的那种深沉品质。一份大得无法被囿于庸常——那庸常是我们日常生活的护身符——之中的爱的告白，既无压倒一切之势，亦无可怖之处。有人曾为属于自己的爱而壮起胆子走向犯罪。每一种伟大激情的召唤，都指向非法。但你的爱不属于我，而我对你的爱则被那种惯常的敬意所削弱——那敬意十之有九是真诚的，但最后的十分之一却是一个庄严的幌子，其后藏着一个不再青春的人类的一切怯懦。我属于我的时代——完完全全属于我的时代——缺少俯冲一击的勇气，正如一只鸟畏惧一个破烂瘫痪的稻草人。彻头彻尾是我这个时代的人。请注意，我说的不是「我们的时代」。你属于一切时代——你是那打破沉寂的第一声啼哭所爱的女子，也是那标志这个精巧世界终结的最后一支歌所爱的女子；这世界被赋予了爱与苦难，却在漫长的岁月里为自己发明了一切美德和一切罪行。而既然属于这世界、属于我的时代，我便也精巧地处置起我的苦难与我的爱。
+每一种隐秘情感的积压，终将走向真诚。沉默犹如一道堤坝。当洪水涨到最高处，堤坝便会崩溃。我还没有自负到以为我能在一股倾诉的洪流中把你卷走、令你惊惧。我没有那种原初的力量。也许我一生所缺的，恰恰正是那种形式的“伟大”——意大利人称之为 *terribilita* 的那种深沉品质。一份大得无法被囿于庸常——那庸常是我们日常生活的护身符——之中的爱的告白，既无压倒一切之势，亦无可怖之处。有人曾为属于自己的爱而壮起胆子走向犯罪。每一种伟大激情的召唤，都指向非法。但你的爱不属于我，而我对你的爱则被那种惯常的敬意所削弱——那敬意十之有九是真诚的，但最后的十分之一却是一个庄严的幌子，其后藏着一个不再青春的人类的一切怯懦。我属于我的时代——完完全全属于我的时代——缺少俯冲一击的勇气，正如一只鸟畏惧一个破烂瘫痪的稻草人。彻头彻尾是我这个时代的人。请注意，我说的不是“我们的时代”。你属于一切时代——你是那打破沉寂的第一声啼哭所爱的女子，也是那标志这个精巧世界终结的最后一支歌所爱的女子；这世界被赋予了爱与苦难，却在漫长的岁月里为自己发明了一切美德和一切罪行。而既然属于这世界、属于我的时代，我便也精巧地处置起我的苦难与我的爱。
 
 ===Original===
 Now everything is over—even regrets. Nothing remains of finite things but a few days of life and my confession to make to you—to you alone of all the world.
@@ -178,13 +178,13 @@ This is the great secret—the heart of my confession. The distance did not coun
 If there had been kingdoms to conquer, a crusade to preach—but no. I should not have had the courage to go beyond the sound of your voice. You might have called to me any time! You never did. Never. And now it is too late. Moreover, I am a man of my time, the time is not of great deeds but of colossal speculations. The moments when I was not with you had to be got through somehow. I dared not face them empty-handed lest from sheer distress I should go mad and begin to execrate you. Action? What form of action could remove me far enough from you whose every thought was referred to your existence? And as you were to me a soul of truth and serenity I tried to forget you in lies and excitement. My only refuge from the tyranny of my desire was in abasement. Perhaps I was mad. I gambled. I gambled first with my own money and then with money that was not mine. You know my connection with the great Burden fortune. I was trustee under my friend's, Alexander Burden's will. I gambled with a determined recklessness, with closed eyes. You understand now the origin of my houses, of my collections, of my reputation, of my taste for magnificence—which you deigned sometimes to mock indulgently with an exquisite flattery as at something not quite worthy of me. It was like a breakneck ride on a wild horse, and now the fall has come. It was sudden. I am alive but my back is broken. Edward Burden is going to be married. I must pay back what I have borrowed from the Trust. I cannot. Therefore I am dead.
 
 ===Chinese===
-假使有王国可供征服，有十字军可供鼓吹——但不。我不会有勇气走出你声音所及的范围。你本可以随时呼唤我！可你从未如此。从未。如今已经太迟了。况且，我是我那个时代的人，那不是一个英雄壮举的时代，而是一个投机狂潮的时代。那些不在你身边的时刻，总得设法熬过去。我不敢两手空空地面对它们，唯恐纯粹出于痛苦而发狂，开始咒骂你。行动？什么样的行动能把我带离你足够远——你每一个念头都系于你的存在？而既然你在我眼中是一个真实而宁静的灵魂，我便试图在谎言与刺激之中把你忘掉。逃离我的欲望之暴政，我唯一的避难所便是自甘堕落。也许我是疯了。我赌博。我起初赌自己的钱，后来赌不属于自己的钱。你知道我与那笔庞大的伯登家产的关系。我是我朋友亚历山大·伯登遗嘱的受托人。我闭着眼睛、以一种决绝的鲁莽去赌。如今你明白了吧——我的宅邸、我的收藏、我的名声、我对奢华的品味，都是从何而来的。你偶尔曾优雅地奉承着，宽容地嘲弄它一番，仿佛它多少配不上我。那好比在一匹野马上作亡命之驰，而如今坠马之时到了。它来得猝不及防。我还活着，但脊梁已断。爱德华·伯登要结婚了。我必须偿还从信托中挪用的款项。我还不起。因此，我死了。
+假使有王国可供征服，有十字军可供鼓吹——但不。我不会有勇气走出你声音所及的范围。你本可以随时呼唤我！可你从未如此。从未。如今已经太迟了。况且，我是我那个时代的人，那不是一个英雄壮举的时代，而是一个投机狂潮的时代。那些不在你身边的时刻，总得设法熬过去。我不敢两手空空地面对它们，唯恐纯粹出于痛苦而发狂，开始咒骂你。行动？什么样的行动能把我——我每一个念头都系于你的存在——带离你足够远？而既然你在我眼中是一个真实而宁静的灵魂，我便试图在谎言与刺激之中把你忘掉。逃离我的欲望之暴政，我唯一的避难所便是自甘堕落。也许我是疯了。我赌博。我起初赌自己的钱，后来赌不属于自己的钱。你知道我与那笔庞大的伯登家产的关系。我是我朋友亚历山大·伯登（Alexander Burden）遗嘱的受托人。我闭着眼睛、以一种决绝的鲁莽去赌。如今你明白了吧——我的宅邸、我的收藏、我的名声、我对奢华的品味，都是从何而来的。你偶尔曾优雅地奉承着，宽容地嘲弄它一番，仿佛它多少配不上我。那好比在一匹野马上作亡命之驰，而如今坠马之时到了。它来得猝不及防。我还活着，但脊梁已断。爱德华·伯登（Edward Burden）要结婚了。我必须偿还从信托中借出的款项。我还不起。因此，我死了。
 
 ===Original===
 (A mouse has just come out from beneath one of the deed-boxes. It looks up at me. It may have been eating some of the papers in the large cupboard. Tomorrow morning I shall tell Saunders to get a cat. I have never seen a mouse here before. I have never been here so late before. At times of pressure, as you know, I have always taken my papers home. So that these late hours have been, as it were, the prerogative of the mouse. No. I shall not get a cat. To that extent I am still a part of the world: I am master of the fate of mice!)
 
 ===Chinese===
-（一只老鼠刚从一只契据箱底下钻了出来。它抬头望着我。它也许一直在啃那只大橱柜里的文件。明天早上我要叫桑德斯去找只猫来。我从前从未在这里见过老鼠。我从前从未在这里待到这么晚。你也知道，忙碌的时候，我总是把文件带回家去。所以，这些深夜时光，可以说是老鼠的特权。不。我不会去找猫。在这一点上，我与这世界仍有牵连：我是老鼠命运的主宰！）
+（一只老鼠刚从一只契据箱底下钻了出来。它抬头望着我。它也许一直在啃那只大橱柜里的文件。明天早上我要叫桑德斯（Saunders）去找只猫来。我从前从未在这里见过老鼠。我从前从未在这里待到这么晚。你也知道，忙碌的时候，我总是把文件带回家去。所以，这些深夜时光，可以说是老鼠的特权。不。我不会去找猫。在这一点上，我与这世界仍有牵连：我是老鼠命运的主宰！）
 
 ===Original===
 I have, then, ten hours, less the time it has taken me to chronicle the mouse, in which to talk to you. It is strange, when I look back on it, that in all the years we have known each other—seven years, three months and two days—I have never had so long as ten hours in which I might talk to you. The longest time was when we came back from Paris together, when your husband was in such a state that he could neither see nor hear. (I've seen him, by the by, every day since you have been gone. He's really keeping away from it wonderfully well; in fact, I should say that he has not once actually succumbed. I fancy, really, that your absence is good for him in a way: it creates a new set of circumstances, and a change is said to be an excellent aid in the breaking of a habit. He has, I mean, to occupy himself with some of the things, innumerable as they are, that you do for him. I find that he has even had his passbook from the bank and has compared it with his counterfoils. I haven't, on account of this improvement, yet been round to his chemist's. But I shall certainly tell them that they *must* surreptitiously decrease the strength of it.)
@@ -208,19 +208,49 @@ I break off to look through what I have already written to you. There is, first,
 ===Chinese===
 我停下笔，回头翻看已经写给你的东西。首先，有一个问题：为何我从未告诉你我的秘密；其次，有一个问题：我的秘密究竟是什么；我起了这么多头，却没有一个追到尽头。但所有这些问题，最终都归结为一个问题——我们之间那份珍贵而不可估量的情谊。
 
+===Original===
+I think it has been one of the great charms of our relationship that all our talks have been just talks. We have discussed everything under the sun, but we have never discussed anything *au fond*. We have strayed into all sorts of byways and have never got anywhere. I try to remember how many evenings in the last five years we have not spent together. I think they must be less than a hundred in number. You know how, occasionally, your husband would wake out of his stupors—or walk *in* his stupor and deliver one of his astonishingly brilliant disquisitions. But remember how, always, whether he talked of free love or the improvement in the breed of carriage-horses, he always thrashed his subject out to the bitter end. It was not living with a man: it was assisting at a performance. And, when he was sunk into his drugs or when he was merely literary, or when he was away, how lazily we talked. I think no two minds were ever so fitted one into another as yours and mine. It is not of course that we agree on all subjects—or perhaps upon any. In the whole matter of conduct we are so absolutely different—you are always for circumspection, for a careful preparation of the ground, for patience; and I am always ready to act, and afterwards draw the moral from my own actions. But somehow, in the end, it has all worked out in our being in perfect agreement. Later I will tell you why that is.
+
+===Chinese===
+我想，我们之间情谊的一大魅力，便在于我们所有的谈话都仅仅是谈话。我们谈论过世间万物，却从未对任何事追根究底（*au fond*）。我们漫步拐进各种各样的岔路，却从未抵达任何终点。我试着回想，过去五年里有多少个夜晚我们没有一同度过。我想必定不到一百个。你知道，你丈夫偶尔会从昏沉中醒来——或者就*在*昏沉之中踱着步，发表一篇令人惊叹的精彩高论。可你记得吗，无论他谈论自由恋爱还是改良马车挽马的品种，他总是把话题彻底嚼烂、穷追到底。那不是与一个人共同生活：那是在观看一场演出。而当他沉溺于药物，或只是沉浸于舞文弄墨，又或外出不在时，我们谈起天来是何等慵懒。我想，世上从未有两颗心智像你我这般严丝合缝。当然，并非我们在所有话题上都意见一致——甚至可能没有任何一个话题是一致的。在立身行事的整个问题上，我们截然不同——你向来主张审慎周全、步步为营、耐心等待；而我总是随时准备行动，事后再从自己的行动中总结教训。可不知怎的，到头来，这一切总归结为我们达成了完美的默契。稍后我会告诉你那是为什么。
+
+===Original===
+Let me return to my mouse. For you will observe that the whole question revolves, really, around that little allegorical mite. It is an omen: it is a symbol. It is a little herald of the Providence that I do not believe in—of the Providence you so implicitly seek to obey. For instinctively you believe in Providence—in God, if you will. I as instinctively disbelieve. Intellectually of course you disbelieve in a God. You say that it is impossible for Reason to accept an Overlord; I that Reason forces one to accept an Overlord; that Reason forces one to believe in an Omnipotent Ruler—only I am unable to believe. We, my dear, are in ourselves evidence of a design in creation. For we are the last word of creation. It has taken all the efforts, all the birthpangs of all the ages to evolve—you and me. And, being evolved, we are intellectually so perfectly and so divinely fashioned to dovetail together. And, physically too, are we not divinely meant the one for the other? Do we not react to the same causes: should not we survive the same hardships or succumb to the same stresses? Since you have been away I have gone looking for people—men, women, children, even animals—that could hold my attention for a minute. There has not been one. And what purer evidence of design could you ask for than that?
+
+===Chinese===
+让我回到我那只老鼠上来。因为你会发现，整个问题其实都围绕着那个小小的寓言生灵打转。它是一个预兆：它是一个象征。它是那位我不相信的天意派来的小使者——也是你如此深信不疑、一心顺从的天意的使者。因为凭着本能，你相信天意——若你愿意，也可以说是相信上帝。而我同样凭着本能不信。在理智上，你当然不信上帝。你说，理性不可能接受一位至高主宰；而我说，理性迫使人接受一位至高主宰，理性迫使人相信一位全能的统治者——只是我无力去信。亲爱的，我们自身便是造物蓄意设计的明证。因为我们是造物的终极之作。历经千秋万代的全部努力、全部阵痛，才演化出了——你和我。而既已演化出来，我们在心智上被造得如此完美、如此神妙地榫卯相合。在身体上，我们难道不也是天造地设、专为彼此而生的么？我们难道不是对同样的缘由作出反应：我们难道不是能熬过同样的磨难，或屈服于同样的重压么？自从你离开后，我四处寻觅能够哪怕留住我一分钟注意力的人——男人、女人、孩子，甚至动物。一个也没有。除了这一点，你还能要求比这更纯粹的蓄意设计之明证么？
+
+===Original===
+I have made this pact with the Providence that I argue for, with the Providence in whose existence I cannot believe—that if, from under the castle of black metal boxes, the mouse reappear and challenge death—then there is no future state. And, since I can find no expression save in you, if we are not reunited I shall no longer exist. So my mouse is the sign, the arbitrament, a symbol of an eternal life or the herald of nothingness.
+
+===Chinese===
+我已与我所论证的那位天意、与那位我无法相信其存在的天意立下这样一个契约——倘若那只老鼠从那座黑色金属箱城堡底下再度现身、向死亡发起挑战——那么便没有来世。而既然除了在你身上我找不到任何表达，倘若我们不再重逢，我便不复存在。因此，我的老鼠便是征兆，便是仲裁，是永生的象征，抑或虚无的先声。
+
+===Original===
+I will make to you the confession that since this fancy, this profound truth, has entered my mind, I have not raised my eyes from the paper. I dread—I suppose it is dread—to look across the ring of light that my lamp casts. But now I will do so. I will let my eyes travel across the bundles of dusty papers on my desk. Do you know I have left them just as they were on the day when you came to ask me to take your railway tickets? I will let my eyes travel across that rampart of blue and white dockets.… The mouse is not there.
+
+===Chinese===
+我要向你坦白，自从这个奇想、这个深刻的真理闯入我脑海以来，我的视线便再未离开过纸面。我畏惧——我想那是畏惧——把目光越过台灯投下的那圈光晕。但现在我要这么做了。我要让目光掠过我书桌上那一捆捆落满灰尘的文件。你知道吗，自打那天你来托我替你买火车票之后，我一直让它们保持原样？我要让目光掠过那道由蓝白两色卷宗垒成的壁垒。……老鼠不在那里。
+
+===Original===
+But that is not an end of it. I am not a man to be ungenerous in my dealings with the Omnipotent: I snatch no verdict.
+
+===Chinese===
+但这还不算完。与全能者打交道，我绝非小气之人：我不抢着下判词。
+
 ## II / 二
 
 ===Original===
 Last night it was very late and I grew tired, so I broke off my letter. Perhaps I was really afraid of seeing that mouse again. Those minute superstitions are curious things. I noticed, when I looked at the enumeration of these pages tonight, I began to write upon the thirteenth sheet—and that gives me a vague dissatisfaction. I read, by the by, a paragraph in a newspaper: it dealt with half-mad authors. One of these, the writer said, was Zola; he was stated to be half mad because he added together the numbers on the backs of cabs passing him in the street. Personally, I do that again and again—and I know very well that I do it in order to dull my mind. It is a sort of narcotic. Johnson, we know, touched his street-posts in a certain order: that, too, was to escape from miserable thoughts. And we all know how, as children, we have obeyed mysterious promptings to step upon the lines between the paving-stones in the street.… But the children have their futures: it is well that they should propitiate the mysterious Omnipotent One. In their day, too, Johnson and Zola had their futures. It was well that Johnson should "touch" against the evil chance; that Zola should rest his mind against new problems. In me it is mere imbecility. For I have no future.
 
 ===Chinese===
-昨夜实在很晚了，我疲倦起来，便中断了这封信。也许，我其实是怕再看见那只老鼠。那些细微的迷信，真是古怪的东西。我注意到，今夜我数了数这些稿纸的页码，发现自己开始写在第十三张上——这让我隐隐感到不快。顺便说一句，我在报纸上读到过一段文字：讲的是半疯的作家。其中一位，那作者说，是左拉；据说他之所以半疯，是因为他要把街头经过他身边的马车背上的号码一一加起来。就我个人而言，我也一遍又一遍地这样做——而且我十分清楚，我这样做是为了麻痹自己的心智。那是一种麻醉剂。我们知道，约翰逊以某种特定的顺序去触摸街边的路灯柱：那同样是为了逃避痛苦的念头。我们也都知道，小时候我们如何遵从那些神秘的冲动，专门去踩街上铺路石之间的接缝。……但孩子们还有他们的未来：他们去讨好那神秘的全能者，是应当的。在他们那个年代，约翰逊和左拉也各有各的未来。约翰逊去"触摸"以避邪祟，左拉以新的算题安顿心神，都是应当的。而在我就纯属愚蠢了。因为我没有未来。
+昨夜实在很晚了，我疲倦起来，便中断了这封信。也许，我其实是怕再看见那只老鼠。那些细微的迷信，真是古怪的东西。我注意到，今夜我数了数这些稿纸的页码，发现自己开始写在第十三张上——这让我隐隐感到不快。顺便说一句，我在报纸上读到过一段文字：讲的是半疯的作家。其中一位，那作者说，是左拉（Zola）；据说他之所以半疯，是因为他要把街头经过他身边的马车背上的号码一一加起来。就我个人而言，我也一遍又一遍地这样做——而且我十分清楚，我这样做是为了麻痹自己的心智。那是一种麻醉剂。我们知道，约翰逊（Johnson）以某种特定的顺序去触摸街边的路灯柱：那同样是为了逃避痛苦的念头。我们也都知道，小时候我们如何遵从那些神秘的冲动，专门去踩街上铺路石之间的接缝。……但孩子们还有他们的未来：他们去讨好那神秘的全能者，是应当的。在他们那个年代，约翰逊和左拉也各有各的未来。约翰逊去“触摸”以避邪祟，左拉以新的算题安顿心神，都是应当的。而在我就纯属愚蠢了。因为我没有未来。
 
 ===Original===
 Do you find it difficult to believe that? You know the Burdens, of course. But I think you do not know that, for the last nine years, I have administered the Burden estates all by myself. The original trustees were old Lady Burden and I; but nine years ago Lady Burden gave me a power of attorney and since then I have acted alone. It was just before then that I had bought the houses in Gordon Square—the one I live in, the one you live in, and the seven others. Well, rightly speaking, those houses have been bought with Burden money, and all my pictures, all my prints, all my books, my furniture, my reputation as a connoisseur, my governorship of the two charities—all the me that people envy—have been bought with the Burden money. I assure you that at times I have found it a pleasurable excitement.… You see, I have wanted you sometimes so terribly—so terribly that the juggling with the Burden accounts has been as engrossing a narcotic as to Zola was the adding up of the numbers upon the backs of cabs. Mere ordinary work would never have held my thoughts.
 
 ===Chinese===
-你觉得这难以置信吗？你当然认识伯登一家。但我想你并不知道，过去九年来，一直是我独自一人打理着伯登家的产业。最初的受托人是老伯登夫人和我；但九年前伯登夫人给了我一份委托书，从那以后便由我一人行事。正是在那之前不久，我买下了戈登广场的那些宅邸——我住的那一幢、你住的那一幢，以及另外七幢。说到底，那些宅邸是用伯登家的钱买的，而我所有的画、所有的版画、所有的藏书、我的家具、我作为鉴赏家的名声、我在那两家慈善机构的理事职位——所有人们所羡慕的那个"我"——都是用伯登家的钱买来的。我向你保证，有时我觉得这还是一种令人愉悦的刺激。……你看，我有时对你的渴望是那样可怕——可怕到摆弄伯登家的账目，对我而言便如左拉把马车背上的号码加起来一样，是一种令人全神贯注的麻醉剂。寻常的工作从来拢不住我的心思。
+你觉得这难以置信吗？你当然认识伯登一家。但我想你并不知道，过去九年来，一直是我独自一人打理着伯登家的产业。最初的受托人是老伯登夫人和我；但九年前伯登夫人给了我一份委托书，从那以后便由我一人行事。正是在那之前不久，我买下了戈登广场的那些宅邸——我住的那一幢、你住的那一幢，以及另外七幢。说到底，那些宅邸是用伯登家的钱买的，而我所有的画、所有的版画、所有的藏书、我的家具、我作为鉴赏家的名声、我在那两家慈善机构的理事职位——所有人们所羡慕的那个“我”——都是用伯登家的钱买来的。我向你保证，有时我觉得这还是一种令人愉悦的刺激。……你看，我有时对你的渴望是那样可怕——可怕到摆弄伯登家的账目，对我而言便如左拉把马车背上的号码加起来一样，是一种令人全神贯注的麻醉剂。寻常的工作从来拢不住我的心思。
 
 ===Original===
 Under old Burden's will young Edward Burden comes of age when he reaches the age of twenty-five or when he marries with my consent. Well, he will reach the age of twenty-five and he will marry on April 5. On that day the solicitors of his future wife will make their scrutiny of my accounts. It is regarded, you understand, as a mere formality. But it amuses me to think of the faces of Coke and Coke when they come to certain figures! It was an outlaw of some sort, was it not, who danced and sang beneath the gallows? I wonder, now, what sort of traitor, outlaw, or stealthy politician I should have made in the Middle Ages. It is certain that, save for this one particular of property, I should be in very truth illustrious. No doubt the state shall come at last in which there shall no more be any property. I was born before my time.
@@ -238,7 +268,7 @@ For it is certain that I am illustrious save in that one respect. Today young Ed
 It was odd how I felt towards *her*. You know his pompous, high forehead, the shine all over him, the grave, weighty manner. He held his hat—a wonderful shiny, "good" hat—before his mouth, for all the world as if he had been in church. He made, even, a speech in introducing Miss Averies to me. You see, in a sense, he was in a temple. My office enshrined a deity, a divinity: the law, property, the rights of man as maintained by an august constitution. I am for him such a wonderfully "safe" man. My dear one, you cannot imagine how I feel towards him: a little like a deity, a little like an avenging Providence. I imagine that the real Deity must feel towards some of His worshippers much as I feel towards this phoenix of the divines.
 
 ===Chinese===
-我对*她*的感觉，很是奇特。你知道他那副神气活现的高额头，他通体的光泽，那庄重沉甸的派头。他把帽子——一顶亮闪闪的、很"体面"的帽子——举在嘴前，活脱脱像在教堂里一般。他居然还致了一番辞，把艾弗里丝小姐介绍给我。你看，在某种意义上，他是置身于一座神庙之中。我的办公室供奉着一位神明、一种神性：法律、财产、由一部庄严的宪法所维护的人之权利。在他眼中我是那样一个不可思议地"可靠"的人。我亲爱的，你无法想象我对他的感觉：有一点像一位神明，有一点像一位降罚的天意。我想，真正的神明对祂的某些信众的感觉，大概一如我对这位圣徒模范的感觉。
+我对*她*的感觉，很是奇特。你知道他那副神气活现的高额头，他通体的光泽，那庄重沉甸的派头。他把帽子——一顶亮闪闪的、很“体面”的帽子——举在嘴前，活脱脱像在教堂里一般。他居然还致了一番辞，把艾弗里丝小姐（Miss Averies）介绍给我。你看，在某种意义上，他是置身于一座神庙之中。我的办公室供奉着一位神明、一种神性：法律、财产、由一部庄严的宪法所维护的人之权利。在他眼中我是那样一个不可思议地“可靠”的人。我亲爱的，你无法想象我对他的感觉：有一点像一位神明，有一点像一位降罚的天意。我想，真正的神明对祂的某些信众的感觉，大概一如我对这位神学家中的凤毛麟角的感觉。
 
 ===Original===
 The Deity is after all the supreme Artist—and the supreme quality of Art is surprise.
@@ -248,13 +278,13 @@ Imagine then the feeling of the Deity towards some of those who most confidently
 ===Chinese===
 神明终究是至高的艺术家——而艺术至高的品质，便是出人意料。
 
-那么，请想象神明对某些满怀自信地踏入祂殿堂之人的感觉。请想象祂对那些满口"诚实是上策"、"天才是下苦功的能力"之类陈词滥调之人的态度。一连许多天，世界在他们眼中便是如此。然后忽然之间：诚实不再划算；那个以无尽的辛劳为他的"伟大作品"搜集资料的家伙，被发现产出的竟是一部"无尽的沉闷"之作。那便是那位忍受一切的神明向祂的信众显圣。因为二加二不再等于四的那一天，终究会来的。对爱德华·伯登而言，那一天将在四月五日到来。
+那么，请想象神明对某些满怀自信地踏入祂殿堂之人的感觉。请想象祂对那些满口“诚实是上策”、“天才是下苦功的能力”之类陈词滥调之人的态度。一连许多天，世界在他们眼中便是如此。然后忽然之间：诚实不再划算；那个以无尽的辛劳为他的“伟大作品”搜集资料的家伙，被发现产出的竟是一部“无尽的沉闷”之作。那便是那位忍受一切的神明向祂的信众显圣。因为二加二不再等于四的那一天，终究会来的。对爱德华·伯登而言，那一天将在四月五日到来。
 
 ===Original===
 After all he has done nothing to make two and two become four. He has not even checked his accounts: well: for some years now I have been doing as much as that. But with his fiancée it is different. She is a fair, slight girl with eyes that dilate under all sorts of emotion. In my office she appears not a confident worshipper but a rather frightened fawn led before an Anthropomorphic Deity. And, strangely enough, though young Burden who trusts me inspires me with a sardonic dislike, I felt myself saying to this poor little thing that faced me: "Why: I have wronged you!" And I regretted it.
 
 ===Chinese===
-毕竟，二加二之所以等于四，并不是他促成的。他连自己的账目都未曾核对过：这些年来，倒是我在替他做这件事。但他的未婚妻则不同。她是个白皙纤弱的姑娘，一双眼睛在任何情绪之下都会睁得大大的。在我这间办公室里，她不像一个自信的信徒，倒像一头惊惶的小鹿，被牵到了一位人形神明跟前。而奇怪的是，尽管信任我的小伯登令我生出一种讥讽的厌恶，我却发觉自己对面前这个可怜的小东西说出了口："哎呀，我对不住你！"而我随即后悔了。
+毕竟，二加二之所以等于四，并不是他促成的。他连自己的账目都未曾核对过：这些年来，倒是我在替他做这件事。但他的未婚妻则不同。她是个白皙纤弱的姑娘，一双眼睛在任何情绪之下都会睁得大大的。在我这间办公室里，她不像一个自信的信徒，倒像一头惊惶的小鹿，被牵到了一位人形神明跟前。而奇怪的是，尽管信任我的小伯登令我生出一种讥讽的厌恶，我却发觉自己对面前这个可怜的小东西说出了口：“哎呀，我对不住你！”而我随即后悔了。
 
 ===Original===
 She, you see, has after all given something towards a right to enjoy the Burden estates and the Burden wealth; she has given her fragile beauty, her amiability, her worship, no doubt, of the intolerable Edward. And all this payment in the proper coin: so she has in a sense a right.…
@@ -274,9 +304,9 @@ I wrote last night that you have something in your power. If you wished it you c
 "Ah: you trust me, my sleek friend. Well.…"
 
 ===Chinese===
-昨夜我写道，有一件事在你权限之内。只要你愿意，你能让我继续活下去。我确信你不会愿意：因为你会明白，无论是出于任性还是出于再也无法忍受，我已厌倦了过这种日子。我对你的渴望可怕到这般地步，以至于如今，即便是愚弄伯登所带来的刺激，再也无法催眠我、让我甘心接受一个没有你的生活。坦白说，我已精疲力竭。倘若我还得继续活下去，我就不得不要求你以这种或那种方式成为我的人。有了那个，再加上我的能力——因为我当然颇有才能——我便可以永无止境地继续愚弄伯登。我可以把亏空补回去：我可以把伯登产业那桩荒唐的"经营中产业"做得比从前任何时候都更牢靠。只要我不愿让他们发现，我想他妻子的律师们是查不出我做了什么的。因为坦白讲，在这件事上我是费了一番心思，好让自己觉得有趣、显得精巧的。我伪造过整份整份的营造商估算单——为那些从未动工的修缮；我凭空捏造过一大批拖欠租金的租户。近来我做这些已不是为了钱：纯粹是为了看着爱德华·伯登时那种自得其乐：
+昨夜我写道，有一件事在你权限之内。只要你愿意，你能让我继续活下去。我确信你不会愿意：因为你会明白，无论是出于任性还是出于再也无法忍受，我已厌倦了过这种日子。我对你的渴望可怕到这般地步，以至于如今，即便是愚弄伯登所带来的刺激，再也无法催眠我、让我甘心接受一个没有你的生活。坦白说，我已精疲力竭。倘若我还得继续活下去，我就不得不要求你以这种或那种方式成为我的人。有了那个，再加上我的能力——因为我当然颇有才能——我便可以永无止境地继续愚弄伯登。我可以把亏空补回去：我可以把伯登产业那桩荒唐的“经营中产业”做得比从前任何时候都更牢靠。只要我不愿让他们发现，我想他妻子的律师们是查不出我做了什么的。因为坦白讲，在这件事上我是费了一番心思，好让自己觉得有趣、显得精巧的。我伪造过整份整份的营造商估算单——为那些从未动工的修缮；我凭空捏造过一大批拖欠租金的租户。近来我做这些已不是为了钱：纯粹是为了看着爱德华·伯登时那种自得其乐：
 
-"啊：你信任我，我油光水滑的朋友。好嘛……"
+“啊：你信任我，我油光水滑的朋友。好嘛……”
 
 ===Original===
 But indeed I fancy that I am rich enough to be able to restore to them all that I have taken. And, looking at Edward Burden's little fiancée, I was almost tempted to set upon that weary course of juggling. But I am at the end of my tether. I cannot live without you longer. And I do not wish to ask you. Later I will tell you. Or No—I will tell you now.
@@ -288,7 +318,7 @@ But indeed I fancy that I am rich enough to be able to restore to them all that 
 You see, my dear thing, it is a question of going one better. It would be easy enough to deceive your husband: it would be easier still to go away together. I think that neither you nor I have ever had any conscientious scruples. But, analysing the matter down to its very depths, I think we arrive at this, that without the motives for self-restraint that other people have we are anxious to show more self-restraint than they. We are doing certain work not for payment but for sheer love of work. Do I make myself clear? For myself I have a great pride in your image. I can say to myself: "Here is a woman, my complement. She has no respect for the law. She does not value what a respect for the law would bring her. Yet she remains purer than the purest of the makers of law." And I think it is the converse of that feeling that you have for me.
 
 ===Chinese===
-你看，我亲爱的，这是一桩"更胜一筹"的事。欺骗你丈夫很容易：私奔就更易如反掌。我想你我二人从来不曾有过什么良心上的顾忌。但是，把这事一直剖析到底，我想我们得出的结论是：我们没有旁人那种自我克制的动机，却急于表现出比他们更强的克制。我们做某些事不是为了报酬，而是纯粹出于对做事本身的热爱。我说清楚了吗？就我而言，我对你的形象怀有一种极大的骄傲。我可以对自己说："这里有一位女子，是我的另一半。她不敬重法律。她不在乎敬重法律会给她带来什么。然而她仍比那些最纯洁的立法者更为纯洁。"而我想，你对我的感情，正是这种感情的对应。
+你看，我亲爱的，这是一桩“更胜一筹”的事。欺骗你丈夫很容易：私奔就更易如反掌。我想你我二人从来不曾有过什么良心上的顾忌。但是，把这事一直剖析到底，我想我们得出的结论是：我们没有旁人那种自我克制的动机，却急于表现出比他们更强的克制。我们做某些事不是为了报酬，而是纯粹出于对做事本身的热爱。我说清楚了吗？就我而言，我对你的形象怀有一种极大的骄傲。我可以对自己说：“这里有一位女子，是我的另一半。她不敬重法律。她不在乎敬重法律会给她带来什么。然而她仍比那些最纯洁的立法者更为纯洁。”而我想，你对我的感情，正是这种感情的对应。
 
 ===Original===
 If you desire me to live on, I will live on: I am so swayed by you that if you desire me to break away from this ideal of you, the breath of a command will send me round to your side.
@@ -320,7 +350,7 @@ I had to hurry and be there for the first notes because you—my you—would, I 
 I found you naturally: but I found, too, something else. It has always a little puzzled me why we return to Tristan. There are passages in that thing as intolerable as anything in any of the Germanic master's scores. But we are held—simply by the idea of the love-philtre: it's that alone that interests us. We do not care about the initial amenities of Tristan and the prima donna: we do not believe in Mark's psychologising: but, from the moment when those two dismal marionettes have drained unconsideringly the impossible cup, they become suddenly alive, and we see two human beings under the grip of a passion—acting as irrationally as I did when I promised my cabman five shillings to get me to the theatre in time for the opening bars.
 
 ===Chinese===
-我当然找到了你：但我也找到了别的什么。为什么我们总是回到《特里斯坦》里来，这一直令我有点困惑。那部作品里有些段落，与那位日耳曼大师任何一部总谱中的任何东西一样令人难以忍受。但我们被牢牢攫住——仅仅是因为那春药（love-philtre）的念头：唯有它吸引着我们。我们并不在乎特里斯坦与那位女一号开场时的那些虚礼：我们也不相信马克的那些心理分析：但从那两个沉闷的木偶不假思索地饮下那杯不可思议之酒的那一刻起，他们骤然活了过来，我们看见两个被一种激情攫住的人——行事之非理性，正如我许诺给车夫五先令、好让我赶上开场前几个小节时一样。
+我当然找到了你：但我也找到了别的什么。为什么我们总是回到《特里斯坦》里来，这一直令我有点困惑。那部作品里有些段落，与那位日耳曼大师任何一部总谱中的任何东西一样令人难以忍受。但我们被牢牢攫住——仅仅是因为那春药（love-philtre）的念头：唯有它吸引着我们。我们并不在乎特里斯坦与那位首席女伶开场时的那些虚礼：我们也不相信马克的那些心理分析：但从那两个沉闷的木偶不假思索地饮下那杯不可思议之酒的那一刻起，他们骤然活了过来，我们看见两个被一种激情攫住的人——行事之非理性，正如我许诺给车夫五先令、好让我赶上开场前几个小节时一样。
 
 ===Original===
 It is, you see, the love-philtre that performs this miracle. It interests—it is real to us—because every human being knows what it is to act, irrationally, under the stress of some passion or other. We are drawn along irresistibly: we commit the predestined follies or the predestined heroisms: the other side of our being acts in contravention of all our rules of conduct or of intellect. Here, in Tristan, we see such madness justified with a concrete substance, a herb, a root. We see a vision of a state of mind in which morality no longer exists: we are given a respite, a rest: an interval in which no standard of conduct oppresses us. It is an idea of an appeal more universal than any other in which the tired imagination of humanity takes refuge.
@@ -332,13 +362,13 @@ It is, you see, the love-philtre that performs this miracle. It interests—it i
 The thought that somewhere in the world there should be something that I could give to you, or you to me, that would leave us free to do what we wish without the drag of the thought of what we owe, to each other, to the world! And after all, what greater gift could one give to another? It would be the essential freedom. For assuredly, the philtre could do no more than put it in a man's power to do what he would do if he were let loose. He would not bring out more than he had in him: but he would fully and finally express himself.
 
 ===Chinese===
-一想到这世上某处该有一样东西，我可以给你、或你可以给我，使我们得以自由地做我们想做的事，而不被"我们对彼此、对这世界亏欠了什么"的念头所拖累！终究，一个人能给予另一个人的，还有什么比这更大的礼物呢？那将是本质的自由。因为可以肯定，春药所能做的，无非是使一个人得以做他一旦被解放便会去做的事。他不会焕发出超过他本己所含的东西：但他会完完全全地、一劳永逸地表达自己。
+一想到这世上某处该有一样东西，我可以给你、或你可以给我，使我们得以自由地做我们想做的事，而不被“我们对彼此、对这世界亏欠了什么”的念头所拖累！终究，一个人能给予另一个人的，还有什么比这更大的礼物呢？那将是本质的自由。因为可以肯定，春药所能做的，无非是使一个人得以做他一旦被解放便会去做的事。他不会焕发出超过他本己所含的东西：但他会完完全全地、一劳永逸地表达自己。
 
 ===Original===
 Something unexpected has changed the current of my thoughts. Nothing can change their complexion, which is governed not by what others do but by the action which I must face presently. And I don't know why I should use the word unexpected, unless because at the moment I was very far from expecting that sort of perplexity. The correct thing to say would be that something natural has happened.
 
 ===Chinese===
-一件出乎意料的事改变了我思绪的流向。什么也改变不了它们的色调——那色调不由旁人做什么来决定，而是由我即将面对的那一行动来决定。我也不知道为何要用"出乎意料"这个词，除非是因为当时我万没想到会遇上这一类困惑。准确的说法应当是：发生了一件再自然不过的事。
+一件出乎意料的事改变了我思绪的流向。什么也改变不了它们的色调——那色调不由旁人做什么来决定，而是由我即将面对的那一行动来决定。我也不知道为何要用“出乎意料”这个词，除非是因为当时我万没想到会遇上这一类困惑。准确的说法应当是：发生了一件再自然不过的事。
 
 ===Original===
 Perfectly natural. Asceticism is the last thing that one could expect from the Burdens. Alexander Burden, the father, was an exuberant millionaire, in no vulgar way, of course; he was exuberant with restraint, not for show, with a magnificence which was for private satisfaction mainly. I am talking here of the ascetic temperament which is based on renunciation, not of mere simplicity of tastes, which is simply scorn for certain orders of sensations. There have been millionaires who have lived simply. There have been millionaires who have lived sordidly—but miserliness is one of the supreme forms of sensualism.
@@ -356,13 +386,13 @@ Poor Burden had a magnificent physique. The reserved abilities of generations of
 Yesterday at eight in the evening he came to see me. I thought at first he wanted some money urgently. But very soon I reflected that he need not have looked so embarrassed in that case. And presently I discovered that it was not money that he was in need of. He looked as though he had come, with that characteristic gravity of his—so unlike his father—to seek absolution at my hands. But that intention he judged more decorous, I suppose, to present to me as a case of conscience.
 
 ===Chinese===
-昨天晚上八点他来看我。起初我以为他急需用钱。但很快我便想到，若是那样，他不必显得那样局促。不久我便发现，他所需要的并非钱。他那副神气，仿佛是带着他特有的那种庄重——与他父亲截然不同——来我这里寻求赦免。但那个意图，我想，他认为以"良心问题"的名义呈到我面前更为得体。
+昨天晚上八点他来看我。起初我以为他急需用钱。但很快我便想到，若是那样，他不必显得那样局促。不久我便发现，他所需要的并非钱。他那副神气，仿佛是带着他特有的那种庄重——与他父亲截然不同——来我这里寻求赦免。但那个意图，我想，他认为以“良心问题”的名义呈到我面前更为得体。
 
 ===Original===
 Of course it was the case of a girl—not his fiancée. At first I thought he was in an ugly scrape. Nothing of the kind. The excellent creature who had accepted his protection for some two years past—how dull they must have seemed to her—was perhaps for that reason perfectly resigned to forego that advantage. At the same time, she was not too proud to accept a certain provision, compensation—whatever you like to call it. I had never heard of anything so proper in my life. He need not have explained the matter to me at all. But evidently he had made up his mind to indulge in the luxury of a conscience.
 
 ===Chinese===
-当然，那是一个姑娘的事——不是他的未婚妻。起初我以为他陷入了一桩难堪的困境。完全不是。那个过去大约两年间接受他庇护的出色尤物——他对她必定乏味得很——也许正因如此，才完全甘心放弃这一好处。与此同时，她也不至于清高到不肯接受一笔安置费、补偿金——你爱怎么叫都行。我这辈子从未听过比这更得体的事。他本完全不必向我解释。但他显然已下定决心，要享受一番良心的奢侈。
+当然，那是一个姑娘的事——不是他的未婚妻。起初我以为他陷入了一桩难堪的困境。完全不是。那个过去大约两年间接受他庇护的出色人儿——他对她必定乏味得很——也许正因如此，才完全甘心放弃这一好处。与此同时，她也不至于清高到不肯接受一笔安置费、补偿金——你爱怎么叫都行。我这辈子从未听过比这更得体的事。他本完全不必向我解释。但他显然已下定决心，要享受一番良心的奢侈。
 
 ===Original===
 To indulge that sort of conscience leads one almost as far as indulged passion, only, I cannot help thinking, on a more sordid road. A luxury snatched from the fire is in a way purified, but to find this one he had gone apparently to the bottom of his heart. I don't charge him with a particularly odious degree of corruption, but I perceived clearly that what he wanted really was to project the sinful effect of that irregular connection—let us call it—into his regulated, reformed, I may say lawfully blessed state—for the sake of retrospective enjoyment, I suppose. This rather subtle, if unholy, appetite, he was pleased to call the voice of his conscience. I listened to his dialectic exercises till the great word that was sure to come out sooner or later was pronounced.
@@ -372,7 +402,7 @@ To indulge that sort of conscience leads one almost as far as indulged passion, 
 ===Chinese===
 纵容那种良心，几乎和纵容的激情一样把人引向远处，只不过——我忍不住想——走的是一条更为卑污的路。从火中抢出的奢侈，在某种意义上是被净化过的，但为了找到这一份奢侈，他显然已深挖到了自己的心底。我并不指控他腐化到了何等可憎的程度，但我清楚地察觉到，他真正想要的，是把那段不正经的关系——姑且这么称呼——的罪恶性，投射到他规规矩矩、改过自新、可说是合法受祝福的状态中去——我想，是为了事后的回味。这一颇为精微、虽说并不神圣的嗜好，他乐于称之为他良心的声音。我听着他的那些辩证练习，直到那个迟早要冒出来的大词终于被说了出来。
 
-"看来，"他一脸痛苦地说，"从严格的道德立场看，我应当向安妮全盘坦白。"
+“看来，”他一脸痛苦地说，“从严格的道德立场看，我应当向安妮（Annie）全盘坦白。”
 
 ===Original===
 I listened to him—and, by Heaven, listening to him I *do* feel like the Godhead of whom I have already written to you. You know, positively he said that at the very moment of his "fall" he had thought of what *I* should think of him. And I said:
@@ -380,9 +410,9 @@ I listened to him—and, by Heaven, listening to him I *do* feel like the Godhea
 "My good Edward, you are the most debauched person I have ever met."
 
 ===Chinese===
-我听他说着——而天哪，听他说着的时候，我*确实*觉得自己像我此前写信跟你提到的那位神明。你知道，他竟然说，在他"堕落"的那一刻，他想到了*我*会怎么看他。于是我说：
+我听他说着——而天哪，听他说着的时候，我*确实*觉得自己像我此前写信跟你提到的那位神明。你知道，他竟然说，在他“堕落”的那一刻，他想到了*我*会怎么看他。于是我说：
 
-"我亲爱的爱德华，你是我所遇见过的最为放荡的人。"
+“我亲爱的爱德华，你是我所遇见过的最为放荡的人。”
 
 ===Original===
 His face fell, his soft lips dropped right down into a horseshoe. He had come to me as one of those bland optimists *would* go to his deity. He expected to be able to say: "I have sinned," and to be able to hear the Deity say: "That's all right, your very frank confession does you infinite credit." His deity was, in fact, to find him some way out of his moral hole. I was to find him some genial excuse; to make him feel good in his excellent digestion once more. That was, absolutely, his point of view, for at my brutal pronouncement he stuttered:
@@ -390,9 +420,9 @@ His face fell, his soft lips dropped right down into a horseshoe. He had come to
 "But—but surely… the faults of youth… and surely there are plenty of others?…"
 
 ===Chinese===
-他的脸沉了下来，那两片柔软的嘴唇垂成了一个马蹄形。他来见我，正如那些温吞的乐天派*会*去见他的神明那样。他指望能够说一声："我犯了罪"，然后听见神明说："不要紧，你这番坦率的自白令你光彩无限。"他的神明，其实是要替他找个法子从他的道德困境里脱身。我要替他寻一个亲切的借口；让他那副消化良好的肠胃再度舒服起来。这完完全全就是他的想法，因为在我那句粗暴的判词面前，他结巴了：
+他的脸沉了下来，那两片柔软的嘴唇垂成了一个马蹄形。他来见我，正如那些温吞的乐天派*会*去见他的神明那样。他指望能够说一声：“我犯了罪”，然后听见神明说：“不要紧，你这番坦率的自白令你光彩无限。”他的神明，其实是要替他找个法子从他的道德困境里脱身。我要替他寻一个亲切的借口；让他那副消化良好的肠胃再度舒服起来。这完完全全就是他的想法，因为在我那句粗暴的判词面前，他结巴了：
 
-"可——可 surely……年轻的过失嘛……再说这种人 surely 多的是吧？……"
+“可——可这总归……年轻的过失嘛……再说这样的人肯定多的是吧？……”
 
 ===Original===
 I shook my head at him and panic was dropping out of his eyes: "Can't I marry Annie honourably?" he quavered. I took a sinister delight in turning the knife inside him. I was going to let him go anyhow: the sort of cat that I am always lets its mice go. (That mouse, by the by, has never again put in an appearance.)
@@ -400,9 +430,9 @@ I shook my head at him and panic was dropping out of his eyes: "Can't I marry An
 "My dear fellow," I said, "does not your delicacy let you see the hole you put me into? It's to my interest that you should not marry Miss Averies and you ask me to advise you on the point."
 
 ===Chinese===
-我冲他摇了摇头，惊慌正从他眼中淌出："我就不能光明正大地娶安妮吗？"他颤声说。我怀着一种阴险的快意，在他体内转动那把刀。我横竖是要放过他的：我这种人，向来放了爪下的老鼠。（顺便说一句，那只老鼠此后再未现身。）
+我冲他摇了摇头，惊慌正从他眼中淌出：“我就不能光明正大地娶安妮吗？”他颤声说。我怀着一种阴险的快意，在他体内转动那把刀。我横竖是要放过他的：我这种人，向来放了爪下的老鼠。（顺便说一句，那只老鼠此后再未现身。）
 
-"我亲爱的朋友，"我说，"你的体贴心难道没让你看出你把我置于何地为？你不娶艾弗里丝小姐才符合我的利益，你却来请我就此给我出主意。"
+“我亲爱的朋友，”我说，“你的体贴难道没让你看出你把我置于何等境地？你不娶艾弗里丝小姐才符合我的利益，你却来请我就此给你出主意。”
 
 ===Original===
 His mouth dropped open: positively he had never considered that when he married I lost the confounded three hundred a year for administering the Burden Trust. I sat and smiled at him to give him plenty of time to let his mind agonize over his position.
@@ -414,9 +444,9 @@ His mouth dropped open: positively he had never considered that when he married 
 ===Chinese===
 他嘴巴张得大大的：他显然从未想过，他一结婚，我便失去打理伯登信托那每年可恶的三百镑。我坐着朝他微笑，好让他有充裕的时间，让他的心智为其处境而辗转煎熬。
 
-"哦，真见鬼。"他说。……他那双愚蠢的眼睛在我房间里转来转去，寻找他觉得理应为他出头的那位天意。当那双眼睛重新落到我身上时，我说：
+“哦，真见鬼。”他说。……他那双愚蠢的眼睛在我房间里转来转去，寻找他觉得理应为他出头的那位天意。当那双眼睛重新落到我身上时，我说：
 
-"好了，走吧。那当然是年轻的过失。当然啦，凡是配称男子汉的人，都勾引过一位牧师的女儿。"
+“好了，走吧。那当然是年轻的过失。当然啦，凡是配称男子汉的人，都勾引过一位牧师的女儿。”
 
 ===Original===
 He said:
@@ -430,9 +460,9 @@ That was too much for him to take in, so he smoothed his hat.
 ===Chinese===
 他说：
 
-"哦，可那其中没有任何庸俗的成分。"
+“哦，可那其中没有任何庸俗的成分。”
 
-"是啊，"我答道，"你带着你的道德顾忌，过得好不快活。我真羡慕你这本事。跟艾弗里丝小姐在一起，日子可就要乏味多了，你知道的。"
+“是啊，”我答道，“你带着你的道德顾忌，过得好不快活。我真羡慕你这本事。跟艾弗里丝小姐在一起，日子可就要乏味多了，你知道的。”
 
 这话他一下子消化不了，于是他抚了抚帽子。
 
@@ -448,27 +478,27 @@ I told him I was laughing at him about that too.
 "It was the correct thing to do, you know," were the words he shut the door upon. The ass.…
 
 ===Chinese===
-"你说我……放荡……你只是在取笑我。这不太公平。我是极其认真的。"
+“你说我……放荡……你只是在取笑我。这不太公平。我是极其认真的。”
 
-"跟我相比，你不过是在演戏。"我答道。他那副神情，像极了把一张支票放进胸前内袋后扣上外套的人。你看，他得到了他期待的那张支票：我对他那次成功勾引的赞许，我对他好运的羡慕。那才是他来此的目的——而他得到了。他相当厚颜地带着它走了，但他在门槛处停下，抛下一句：
+“跟我相比，你不过是在演戏。”我答道。他那副神情，像极了把一张支票放进胸前内袋后扣上外套的人。你看，他得到了他期待的那张支票：我对他那次成功勾引的赞许，我对他好运的羡慕。那才是他来此的目的——而他得到了。他相当厚颜地带着它走了，但他在门槛处停下，抛下一句：
 
-"当然啦，我要是早知道你对我求助于安妮的律师来办财产协议会不高兴……"
+“当然啦，我要是早知道你对我求助于安妮的律师来办财产协议会不高兴……”
 
 我告诉他，那件事我也在取笑他。
 
-"那可是合乎规矩的做法，你知道的。"——他甩下这句话，带上了门。这蠢驴……
+“那可是合乎规矩的做法，你知道的。”——他甩下这句话，带上了门。这蠢驴……
 
 ===Original===
 The phrase of his—that he had thought of me at the moment of his fall—gives you at once the measure of his respect for me. But it gave me much more. It gave me my cue: it put it into my head to say he was debauched. And, indeed, that is debauchery. For it is the introduction of one's morals into the management of one's appetites that makes an indulgence of them debauchery. Had my friend Edward regarded his seduction as the thing he so much desired me to tell him it was; a thing of youth, high spirits—a thing we all do—had he so regarded it I could not really have called it debauchery. But—and this is the profound truth—the measure of debauchery is the amount of joy we get from the indulgence of our appetites. And the measure of joy we get is the amount of excitement: if it brings into play not only all our physical but all our moral nature then we have the crucial point beyond which no man can go. It isn't, in fact, the professional seducer, the artist in seduction that gets pleasure from the pursuit of his avocation, any more than it is the professional musician who gets thrills from the performance of music. You cannot figure to yourself the violinist, as he fiddles the most complicated passage of a concerto, when he really surmounts the difficulty by dint of using all his knowledge and all his skill—you cannot imagine him thinking of his adviser, his mother, his God and all the other things that my young friend says he thought about. And it is the same with the professional seducer. He may do all that he knows to bring his object about—but that is not debauchery. It is, by comparison, a joyless occupation: it is drinking when you are thirsty. Putting it in terms of the most threadbare allegory—you cannot imagine that Adam got out of the fall the pleasure that Edward Burden got out of his bite of the apple.
 
 ===Chinese===
-他那句话——他在堕落的那一刻想到了我——一下子便向你道出了他对我的敬意之深浅。但它给我的远不止于此。它给了我的话头：使我想出说他"放荡"这个主意。而事实上，那确实是放荡。因为正是把一个人的道德引入对其欲望的管理之中，才使对这些欲望的纵容变成了放荡。倘若我的朋友爱德华把他的勾引看作他极力想让我承认的那样——一件属于年轻气盛的事、一件人人都会做的事——倘若他这样看待它，我便不能真称之为放荡。但是——而这一点才是深刻的真相——放荡的程度，取决于我们从纵容欲望中所获得的快乐的多少。而我们所获快乐的多少，便是兴奋的程度：如果它不仅调动了我们全部的身体本性，也调动了我们全部的道德本性，那么我们便抵达了那任何人都无法超越的临界点。事实上，从其营生中获得快感的，并非职业的勾引者、勾引的艺术家，正如从演奏音乐中获得颤栗的，并非职业的音乐家。你无法想象那位小提琴家，在他拉奏一首协奏曲中最繁复的段落、凭借全部学识与技艺真正克服了难关之际——你无法想象他此时还在想他的顾问、他的母亲、他的上帝，以及我那位年轻朋友自称当时想到的一切别的东西。职业的勾引者也是如此。他可以施展浑身解数来达成目的——但那并非放荡。相较之下，那是一项无趣的营生：是口渴时的饮水。用最陈腐的寓言来说——你无法想象亚当从那次堕落中所获得的快感，能比得上爱德华·伯登从他那一口苹果中所获得的。
+他那句话——他在堕落的那一刻想到了我——一下子便向你道出了他对我的敬意之深浅。但它给我的远不止于此。它给了我的话头：使我想出说他“放荡”这个主意。而事实上，那确实是放荡。因为正是把一个人的道德引入对其欲望的管理之中，才使对这些欲望的纵容变成了放荡。倘若我的朋友爱德华把他的勾引看作他极力想让我承认的那样——一件属于年轻气盛的事、一件人人都会做的事——倘若他这样看待它，我便不能真称之为放荡。但是——而这一点才是深刻的真相——放荡的程度，取决于我们从纵容欲望中所获得的快乐的多少。而我们所获快乐的多少，便是兴奋的程度：如果它不仅调动了我们全部的身体本性，也调动了我们全部的道德本性，那么我们便抵达了那任何人都无法超越的临界点。事实上，从其营生中获得快感的，并非职业的勾引者、勾引的艺术家，正如从演奏音乐中获得颤栗的，并非职业的音乐家。你无法想象那位小提琴家，在他拉奏一首协奏曲中最繁复的段落、凭借全部学识与技艺真正克服了难关之际——你无法想象他此时还在想他的顾问、他的母亲、他的上帝，以及我那位年轻朋友自称当时想到的一切别的东西。职业的勾引者也是如此。他可以施展浑身解数来达成目的——但那并非放荡。相较之下，那是一项无趣的营生：是口渴时的饮水。用最陈腐的寓言来说——你无法想象亚当从那次堕落中所获得的快感，能比得上爱德华·伯登从他那一口苹果中所获得的。
 
 ===Original===
 But Edward Burden, whilst he shilly-shallied with "Shall I?" and "Shan't I?" could deliciously introduce into the matter *all* his human relationships. He could think of me, of his mother, of the fact that potentially he was casting to the winds the very cause for his existence. For assuredly, if Edward Burden have a cause for existence it is that he should not, morally or physically, do anything that would unfit him to make a good marriage. So he had, along with whatever physical pleasure there might be, the immense excitement of staking his all along with the tremendous elation of the debate within himself that went before. For he was actually staking his all upon the chance that he could both take what he desired and afterwards reconcile it with his conscience to make a good match. Well, he has staked and won. That is the true debauchery. That, in a sense, is the compensating joy that Puritanism gets.
 
 ===Chinese===
-但爱德华·伯登，在他"要不要呢？""不要吧？"地犹豫不决之际，可以津津有味地把*全部*人际关系引入这件事中来。他可以想到我、想到他的母亲、想到他实际上正把自己存在的理由抛到九霄云外。因为可以肯定，假如爱德华·伯登有一个存在的理由，那就是他无论在道德上还是身体上，都不应做任何有损他结一门好姻缘的事。于是，在可能有的任何肉体快感之外，他还获得了一种巨大的兴奋——孤注一掷的兴奋，连同此前内心那场辩论所带来的巨大亢奋。因为他实际上是在拿自己的一切去赌：赌他既能得到他所渴望的，事后又能与自己的良心和解、结下一门好亲。好吧，他赌了，也赢了。那才是真正的放荡。在某种意义上，那正是清教主义所获得的补偿性快感。
+但爱德华·伯登，在他“要不要呢？”“不要吧？”地犹豫不决之际，可以津津有味地把*全部*人际关系引入这件事中来。他可以想到我、想到他的母亲、想到他实际上正把自己存在的理由抛到九霄云外。因为可以肯定，假如爱德华·伯登有一个存在的理由，那就是他无论在道德上还是身体上，都不应做任何有损他结一门好姻缘的事。于是，在可能有的任何肉体快感之外，他还获得了一种巨大的兴奋——孤注一掷的兴奋，连同此前内心那场辩论所带来的巨大亢奋。因为他实际上是在拿自己的一切去赌：赌他既能得到他所渴望的，事后又能与自己的良心和解、结下一门好亲。好吧，他赌了，也赢了。那才是真正的放荡。在某种意义上，那正是清教主义所获得的补偿性快感。
 
 ## V / 五
 
@@ -476,13 +506,13 @@ But Edward Burden, whilst he shilly-shallied with "Shall I?" and "Shan't I?" cou
 I have just come in. Again you will not guess from where. From choosing a motorcar with Burden and his fiancée. It seems incredible that I should be called upon to preside at these preparations for my own execution. I looked at hundreds of these shiny engines, with the monstrously inflated white wheels, and gave a half-amused—but I can assure you a half-interested—attention to my own case. For one of these will one day—and soon now—be arrested in a long rush, by my extinction. In it there will be seated the two young people who went with me through the garages. They will sit in some sort of cushioned ease—the cushions will be green, or red, or blue in shiny leather. I think, however, that they will not be green—because Miss Averies let slip to me, in a little flutter of shy confidence, the words: "Oh, don't let's have green, because it's an unlucky colour." Edward Burden, of course, suppressed her with a hurried whisper as if, in thus giving herself away to me, she must be committing a sin against the house of Burden.
 
 ===Chinese===
-我刚回来。这一次你也猜不出从哪里。从陪伯登和他未婚妻挑汽车回来。我竟被召来主持自己行刑前的种种准备，这实在令人难以置信。我看着上百辆亮闪闪的引擎、配着那大得畸形、鼓鼓的白轮子，半是好笑地——但我向你保证，也是半是饶有兴致地——关注着我自己的案子。因为其中某一辆，有朝一日——而且如今已不远了——将在一阵长长的疾驰中，因我的消亡而骤停。车里将坐着与我一同走过那些车行的两个年轻人。他们将以某种软垫的安逸坐定——那些软垫将是绿的、或红的、或蓝的亮面皮革。不过我想，它们不会是绿的——因为艾弗里丝小姐在一阵羞怯信赖的小小悸动中，对我漏出了一句："哦，咱们别挑绿的吧，因为那是不吉利的颜色。"爱德华·伯登当然急忙压低声音制止了她，仿佛她这样向我交了底，便是对伯登家族犯了罪。
+我刚回来。这一次你也猜不出从哪里。从陪伯登和他未婚妻挑汽车回来。我竟被召来主持自己行刑前的种种准备，这实在令人难以置信。我看着上百辆亮闪闪的引擎、配着那大得畸形、鼓鼓的白轮子，半是好笑地——但我向你保证，也是半是饶有兴致地——关注着我自己的案子。因为其中某一辆，有朝一日——而且如今已不远了——将在一阵长长的疾驰中，因我的消亡而骤停。车里将坐着与我一同走过那些车行的两个年轻人。他们将以某种软垫的安逸坐定——那些软垫将是绿的、或红的、或蓝的亮面皮革。不过我想，它们不会是绿的——因为艾弗里丝小姐在一阵羞怯信赖的小小悸动中，对我漏出了一句：“哦，咱们别挑绿的吧，因为那是不吉利的颜色。”爱德华·伯登当然急忙压低声音制止了她，仿佛她这样向我交了底，便是对伯登家族犯了罪。
 
 ===Original===
 That, naturally, is the Burden tradition: a Burden's wife must possess frailties: but she must feign perfection even to a trusted adviser of the family. She must not confess to superstitions. It was amusing, the small incident, because it was the very first attempt that little Miss Averies has ever made to get near me. God knows what Edward may have made me appear to her: but I fancy that, whatever Edward may have said, she had pierced through that particular veil: she realizes, with her intuition, that I am dangerous. She is alarmed and possibly fascinated because she feels that I am not "straight"—that I might, in fact, be a woman or a poet. Burden, of course, has never got beyond seeing that I dress better than he does and choose a dinner better than his uncle Darlington.
 
 ===Chinese===
-那自然便是伯登家的传统：伯登家的妻子可以有种种弱点：但她必须对家族最信赖的顾问也装出完美无缺的样子。她不可承认自己有迷信。这一桩小事颇有趣味，因为那是小小的艾弗里丝小姐为接近我所做的头一次尝试。天知道爱德华在她面前把我描绘成了什么样子：但我想，无论爱德华说过什么，她都已看穿了那一层帷幕：她凭直觉意识到，我是危险的。她惊惶，也许还着了迷，因为她感觉到我并不"直"——事实上，我也许是个女人，或是个诗人。伯登当然从未超出这一点：他只看得到我比他穿得好、比他叔叔达灵顿更会点菜。
+那自然便是伯登家的传统：伯登家的妻子可以有种种弱点：但她必须对家族最信赖的顾问也装出完美无缺的样子。她不可承认自己有迷信。这一桩小事颇有趣味，因为那是小小的艾弗里丝小姐为接近我所做的头一次尝试。天知道爱德华在她面前把我描绘成了什么样子：但我想，无论爱德华说过什么，她都已看穿了那一层帷幕：她凭直觉意识到，我是危险的。她惊惶，也许还着了迷，因为她感觉到我并不“直”——事实上，我也许是个女人，或是个诗人。伯登当然从未超出这一点：他只看得到我比他穿得好、比他叔叔达灵顿（Darlington）更会点菜。
 
 ===Original===
 I came, of course, out of the motorcar ordeal with flying colours—on these lines. I lived, in fact, up to my character for being orthodox in the matter of comfort. I even suggested two little mirrors, like those which were so comforting to us all when we sat in hansom cabs. That struck Burden as being the height of ingenuity—and I know it proved to Miss Averies, most finally, that I am dangerous, since no woman ever looks in those little mirrors without some small motive of coquetry. It was just after that that she said to me:
@@ -492,7 +522,7 @@ I came, of course, out of the motorcar ordeal with flying colours—on these lin
 ===Chinese===
 当然，我从这场汽车的考验中凯旋而归——在这些方面。事实上，我不负我在舒适方面向来正统的名声。我甚至提议装两面小镜子，就像我们坐双轮马车时那般令人心安的小镜。伯登觉得这是巧思的巅峰——而我知道，这对艾弗里丝小姐最彻底地证明了我是个危险人物，因为没有一个女子照那种小镜子时不带一丝小小的卖弄之心的。正是在那之后，她对我说：
 
-"您不觉得新茶罐顶上那些小量器，用来量中国茶，太奢侈了吗？"
+“您不觉得新茶罐顶上那些小量器，用来量中国茶，太奢侈了吗？”
 
 ===Original===
 That, of course, admitted me to the peculiar intimacy that women allow to other women, or to poets, or to dangerous men. Edward, I know, dislikes the drinking of China tea because it is against the principle of supporting the British flag. But Miss Averies in her unequal battle with this youth of the classical features slightly vulgarized, called me in to show a sign of sympathy—to give at least the flicker of the other side—of the woman, the poet, or the pessimist among men. She asked me, in fact, not to take up the cudgels to the extent of saying that China tea is the thing to drink—that would have been treason to Edward—but she desired that her instinct should be acknowledged to the extent of saying that the measures of canisters should be contrived to suit the one kind of tea as well as the other. In his blind sort of way Edward caught the challenge in the remark and his straight brows lowered a very little.
@@ -508,13 +538,13 @@ That, of course, admitted me to the peculiar intimacy that women allow to other 
 ===Chinese===
 那当然把我纳入了一种女子对别的女子、或对诗人、或对危险男子才会给予的特殊亲昵。我知道，爱德华不喜欢喝中国茶，因为那违背了拥护英国旗帜的原则。但艾弗里丝小姐在与这个五官端正却略带俗气的年轻人的这场力量悬殊的较量中，把我拉进来以示一点同情——至少闪现一下另一面的光——女人的一面、诗人的一面、或男人中悲观主义者的一面。她其实并非请我拔刀相助到宣称中国茶才该喝的地步——那对爱德华便是叛国——她只是希望她的直觉获得承认，承认茶罐的量器本应设计得同样适合这一种茶。爱德华以他那种浑然的方式察觉到了这话里的挑战，他那两道直眉微微压低了些。
 
-"你一年里在家里用不了三磅以上的中国茶，量器的事就无所谓。"他说。"我们在沙克尔顿从没用超过这个数。"
+“你一年里在家里用不了三磅以上的中国茶，量器的事就无所谓。”他说。“我们在沙克尔顿从没用超过这个数。”
 
-"可那样泡出来的茶太浓了，爱德华。"
+“可那样泡出来的茶太浓了，爱德华。”
 
-"那你就别把量器装满。"他答道。
+“那你就别把量器装满。”他答道。
 
-"哦，我真希望，"她对着我，"您能劝劝爱德华，干脆别让我泡茶了。我怕得很。仆人们泡得好多了。"
+“哦，我真希望，”她对着我，“您能劝劝爱德华，干脆别让我泡茶了。我怕得很。仆人们泡得好多了。”
 
 ===Original===
 "So," I asked, "Edward has arranged everything down to the last detail?"
@@ -524,17 +554,17 @@ Edward looked to me for approval and applause.
 "You see, Annie has had so little experience, and I've had to look after my mother's house for years." His air said: "Yes! You'll see our establishment will be run on the very best lines! Don't you admire the way I'm taming her already?"
 
 ===Chinese===
-"那么，"我问，"爱德华已经把一切安排到最细的末节了？"
+“那么，”我问，“爱德华已经把一切安排到最细的末节了？”
 
 爱德华望着我，等着我的赞许和喝彩。
 
-"你看，安妮没什么经验，而我打理我母亲的家已有好些年了。"他那副神气在说："没错吧！你将看到我们那个家会照着最上乘的路子来办！你难道不佩服我这么快就驯服了她吗？"
+“你看，安妮没什么经验，而我打理我母亲的家已有好些年了。”他那副神气在说：“没错吧！你将看到我们那个家会照着最上乘的路子来办！你难道不佩服我这么快就驯服了她吗？”
 
 ===Original===
 I gave him, of course, a significant glance. Heaven knows why: for it is absolutely true that I am tired of appearing reliable—to Edward Burden or anyone else in the world. What I want to do is simply to say to Edward Burden: "No, I don't at all admire your dragging down a little bundle of ideals and sentiments to your own fatted calf's level."
 
 ===Chinese===
-我当然回了他一个意味深长的眼色。天知道为什么：因为千真万确的是，我已厌倦了在任何人——爱德华·伯登或这世上任何旁人——面前显得可靠。我所想做的，不过是对爱德华·伯登说："不，我丝毫不欣赏你把一小束理想与情愫拖到你那头圈肥的牛犊的水平。"
+我当然回了他一个意味深长的眼色。天知道为什么：因为千真万确的是，我已厌倦了在任何人——爱德华·伯登或这世上任何旁人——面前显得可靠。我所想做的，不过是对爱德华·伯登说：“不，我丝毫不欣赏你把一小束理想与情愫拖到你那头养肥的牛犊的水平。”
 
 ===Original===
 I suppose I have in me something of the poet. I can imagine that if I had to love or to marry this little Averies girl I should try to find out what was her tiny vanity and I should minister to it. In some way I should discover from her that she considered herself charming, or discreet, or tasteful, or frivolous, beyond all her fellows. And, having discovered it, I should bend all my energies to giving her opportunities for displaying her charm, her discreetness or her coquetry. With a woman of larger and finer mould—with you!—I should no doubt bring into play my own idealism. I should invest her with the attributes that I consider the most desirable in the world. But in either case I cannot figure myself dragging her down to my own social or material necessities.
@@ -552,7 +582,7 @@ That is what Edward Burden is doing for little Miss Averies. I don't mean to say
 They flee from them, I am convinced, because they fear for their worldly material fortunes. They fear, that is to say, that the poet is not a stable man of business: they recognise that he is a gambler—and it seems to them that it is folly to trust to a gambler for lifelong protection. In that they are perhaps right. But I think that no woman doubts her power to retain a man's affection—so that it is not to the reputation for matrimonial instability that the poet owes his disfavour. A woman lives, in short, to play with this particular fire, since to herself she says: "Here is a man who has broken the hearts of many women. I will essay the adventure of taming him." And, if she considers the adventure a dangerous one, that renders the contest only the more alluring, since at heart every woman, like every poet, is a gambler. In that perhaps she is right.
 
 ===Chinese===
-我深信，她们逃离他们，是因为担心自己在世俗物质上的命运。也就是说，她们担心诗人不是个可靠的生意人：她们承认他是个赌徒——在她们看来，把终身的庇护托付给一个赌徒，便是愚蠢。在这一点上她们也许没错。但我想，没有哪个女子会怀疑自己留住一个男人爱意的能力——所以诗人之所以不受青睐，并非因为他在婚姻上不稳定的名声。简而言之，一个女子活着，就是要玩这一种火，因为她对自己说："这个男人伤过许多女人的心。我要尝试驯服他这一场冒险。"而倘若她觉得这场冒险危险，那只会使这场较量更加诱人，因为每一个女子，正如每一个诗人，骨子里都是赌徒。在这点上她也许是对的。
+我深信，她们逃离他们，是因为担心自己在世俗物质上的命运。也就是说，她们担心诗人不是个可靠的生意人：她们承认他是个赌徒——在她们看来，把终身的庇护托付给一个赌徒，便是愚蠢。在这一点上她们也许没错。但我想，没有哪个女子会怀疑自己留住一个男人爱意的能力——所以诗人之所以不受青睐，并非因为他在婚姻上不稳定的名声。简而言之，一个女子活着，就是要玩这一种火，因为她对自己说：“这个男人伤过许多女人的心。我要尝试驯服他这一场冒险。”而倘若她觉得这场冒险危险，那只会使这场较量更加诱人，因为每一个女子，正如每一个诗人，骨子里都是赌徒。在这点上她也许是对的。
 
 ===Original===
 But it seems to me that women make a great mistake in the value of the stakes they are ready to pay in order to enter this game. They will stake, that is to say, their relatively great coin—their sentimental lives; but they hoard with closed fingers the threepenny bit which is merely the material future.
@@ -562,19 +592,19 @@ They prefer, that is to say, to be rendered the mere presiding geniuses of well-
 ===Chinese===
 但在我看来，女子们为了加入这场赌局而愿意付出的赌注，其价值上有一个大错。也就是说，她们愿意押上她们相对大的硬币——她们的情感生活；却攥紧手指，吝惜那只不过关系到物质未来的三便士硬币。
 
-也就是说，她们宁可只做一张摆满佳肴的餐桌的主持天才。做一位"夫人"——你当记得，从词源学上讲，这个字意为"切面包的人"——总好过做一个理想。
+也就是说，她们宁可只做一张摆满佳肴的餐桌的主持天才。做一位“夫人”——你当记得，从词源学上讲，这个字意为“切面包的人”——总好过做一个理想。
 
 ===Original===
 And in this they are obviously wrong. If a woman can achieve the obvious miracle of making a dangerous man stable in his affections she may well be confident that she can persuade him to turn his serious attention to the task of keeping a roof over her head. Certainly, I know, if I were a woman which of the two types of men I would choose. Upon the lowest basis it is better for all purposes of human contracts to be married to a good liar than to a bad one. For a lie is a figurative truth—and it is the poet who is the master of these illusions. Even in the matter of marital relations it is probable that the poet is as faithful as the Edward Burdens of this world—only the Edward Burdens are more skilful at concealing from the rest of the world their pleasant vices. I doubt whether they are as skilful at concealing them from the woman concerned—from the woman, with her intuition, her power to seize fine shades of coolness and her awakened self-interest. Imagine the wife of Edward Burden saying to him, "You have deceived me!" Imagine then the excellent youth, crimsoning, stuttering. He has been taught all his life that truth must prevail though the skies fall—and he stammers: "Yes: I have betrayed you." And that is tragedy, though in the psychological sense—and that is the important one—Edward Burden may have been as faithful as the ravens, who live for fifteen decades with the same mate. He will, in short, blunder into a tragic, false position. And he will make the tragedy only the more tragic in that all the intellectual powers he may possess will be in the direction of perpetuating the dismal position. He will not be able to argue that he has not been unfaithful—but he will be able to find a hundred arguments for the miserable woman prolonging her life with him. Position, money, the interests of the children, the feelings of her family and of his—all these considerations will make him eloquent to urge her to prolong her misery. And probably she will prolong it.
 
 ===Chinese===
-而在这点上她们显然错了。倘若一个女子能实现那一显然的奇迹——使一个危险男子在感情上稳定下来——她便大可自信，能说服他把严肃的注意力转向"为她撑起一片屋顶"这一任务。我当然知道，假如我是女子，我会在两类男子中选哪一类。即便从最低的立足点说，就人类一切契约的目的而言，嫁给一个善于说谎的人也胜过嫁给一个不善说谎的人。因为谎言是一种比喻性的真实——而诗人正是这些幻象的大师。即便在婚姻关系上，诗人很可能与这世上的爱德华·伯登们一样忠贞——只不过爱德华·伯登们更善于向世人掩饰他们那些令人愉快的恶习。我却怀疑，他们是否同样善于向那个有关的女子掩饰——向那个凭着直觉、凭着捕捉细微冷淡之色和已被唤醒的自利之心的女子。想象爱德华·伯登的妻子对他说："你欺骗了我！"再想象那个优秀青年涨红了脸、结结巴巴的样子。他从小受的教育便是：天塌下来真理也要伸张——于是他嗫嚅道："是的：我辜负了你。"这便是悲剧了，尽管从心理学的意义上——而这才是重要的意义——爱德华·伯登也许像渡鸦一样忠贞，那种鸟与同一伴侣相守一百五十年。简而言之，他将跌跌撞撞地陷进一个悲剧性的、虚假的处境。而他只会使这悲剧更加悲惨，因为他可能拥有的一切心智力量，都将用于延续这个阴郁的处境。他将无法辩称自己未曾不忠——但他将能找到上百条理由，劝说那个可怜的女子继续与他共度。地位、金钱、子女的利益、她家人和他家人的感受——所有这些考量都将使他能言善辩地劝她延续她的痛苦。而她多半会延续下去。
+而在这点上她们显然错了。倘若一个女子能实现那一显然的奇迹——使一个危险男子在感情上稳定下来——她便大可自信，能说服他把严肃的注意力转向“为她撑起一片屋顶”这一任务。我当然知道，假如我是女子，我会在两类男子中选哪一类。即便从最低的立足点说，就人类一切契约的目的而言，嫁给一个善于说谎的人也胜过嫁给一个不善说谎的人。因为谎言是一种比喻性的真实——而诗人正是这些幻象的大师。即便在婚姻关系上，诗人很可能与这世上的爱德华·伯登们一样忠贞——只不过爱德华·伯登们更善于向世人掩饰他们那些令人愉快的恶习。我却怀疑，他们是否同样善于向那个有关的女子掩饰——向那个凭着直觉、凭着捕捉细微冷淡之色和已被唤醒的自利之心的女子。想象爱德华·伯登的妻子对他说：“你欺骗了我！”再想象那个优秀青年涨红了脸、结结巴巴的样子。他从小受的教育便是：天塌下来真理也要伸张——于是他嗫嚅道：“是的：我辜负了你。”这便是悲剧了，尽管从心理学的意义上——而这才是重要的意义——爱德华·伯登也许像渡鸦一样忠贞，那种鸟与同一伴侣相守一百五十年。简而言之，他将跌跌撞撞地陷进一个悲剧性的、虚假的处境。而他只会使这悲剧更加悲惨，因为他可能拥有的一切心智力量，都将用于延续这个阴郁的处境。他将无法辩称自己未曾不忠——但他将能找到上百条理由，劝说那个可怜的女子继续与他共度。地位、金钱、子女的利益、她家人和他家人的感受——所有这些考量都将使他能言善辩地劝她延续她的痛苦。而她多半会延续下去。
 
 ===Original===
 This, of course, is due to the excellent Edward's lack of an instinctive sympathy. The poet, with a truer vision, will in the same case, be able to face his Miss Averies' saying: "You have deceived me!" with a different assurance. Supposing the deflection to have been of the momentary kind he will be able to deny with a good conscience since he will be aware of himself and his feelings. He will at least be able to put the case in its just light. Or, if the deflection be really temperamental, really permanent, he will be unable—it being his business to look at the deeper verities—to lie himself out of the matter. He will break, strictly and sharply. Or, if he do not, it may be taken as a sign that his Miss Averies is still of value to him—that she, in fact, is still the woman that it is his desire to have for his companion. This is true, of course, only in the large sense, since obviously there are poets whose reverence for position, the interest of children or the feelings of their friends and relatives, may outweigh their hatred of a false position. These, however, are poets in the sense that they write verse: I am speaking of those who live the poet's life; to such, a false position is too intolerable to be long maintained.
 
 ===Chinese===
-这当然要归咎于那位优秀的爱德华缺乏一种出于本能的同情。而诗人，凭着更真切的洞察，在同样的情形下，将能以另一种笃定，面对他的艾弗里丝小姐那句"你欺骗了我！"假如那次偏离只是一时的，他便能问心无愧地否认，因为他了解自己和他的情感。他至少能将事情放在它恰当的光照下来陈述。又或者，假如那偏离确属性情上的、确属持久的，他便无法——因为正视更深层的真实乃他的本分——用谎言把自己摘出去。他会干脆利落地决裂。又或者，假如他不决裂，那便可视为一个信号：他的艾弗里丝小姐对他仍有价值——事实上，她仍是那个他渴望与之相伴的女子。当然，这只是在宽泛意义上成立，因为显然有些诗人，对地位、子女的利益或亲友感受的顾忌，可能压过了他们对虚伪处境的憎恶。然而那些只是在写诗这个意义上才算诗人的诗人；我说的是那些过着诗人生活的人；对他们而言，虚伪的处境太过难以忍受，无法长久维持。
+这当然要归咎于那位优秀的爱德华缺乏一种出于本能的同情。而诗人，凭着更真切的洞察，在同样的情形下，将能以另一种笃定，面对他的艾弗里丝小姐那句“你欺骗了我！”假如那次偏离只是一时的，他便能问心无愧地否认，因为他了解自己和他的情感。他至少能将事情放在它恰当的光照下来陈述。又或者，假如那偏离确属性情上的、确属持久的，他便无法——因为正视更深层的真实乃他的本分——用谎言把自己摘出去。他会干脆利落地决裂。又或者，假如他不决裂，那便可视为一个信号：他的艾弗里丝小姐对他仍有价值——事实上，她仍是那个他渴望与之相伴的女子。当然，这只是在宽泛意义上成立，因为显然有些诗人，对地位、子女的利益或亲友感受的顾忌，可能压过了他们对虚伪处境的憎恶。然而那些只是在写诗这个意义上才算诗人的诗人；我说的是那些过着诗人生活的人；对他们而言，虚伪的处境太过难以忍受，无法长久维持。
 
 ===Original===
 But this again is only one of innumerable side-issues: let me return to my main contention that a dinner of herbs with a dangerous man is better than having to consume the flesh of stalled oxen with Edward Burden. Perhaps that is only a way of saying that you would have done better to entrust yourself to me than to—(But no, your husband is a better man than Edward Burden. He has at least had the courage to revert to his passion. I went this afternoon to your chemists and formally notified them that if they supplied him with more than the exactly prescribed quantity of that stuff, I, as holding your power of attorney, should do all that the law allows me to do against them.)
@@ -586,7 +616,7 @@ But this again is only one of innumerable side-issues: let me return to my main 
 Even to the dullest of men, marrying is for the most part an imaginative act. I mean marrying as a step in life sanctioned by law, custom and that general consent of mankind which is the hallmark of every irrational institution. By irrational I do not mean wrong or stupid. Marriage is august by the magnitude of the issues it involves, balancing peace and strife on the fine point of a natural impulse refined by the need of a tangible ideal. I am not speaking here of mere domestic peace or strife which for most people that count are a question of manners and a mode of life. And I am thinking of the peace mostly—the peace of the soul which yearns for some sort of certitude in this earth, the peace of the heart which yearns for conquest, the peace of the senses that dreads deception, the peace of the imaginative faculty which in its restless quest of a high place of rest is spurred on by these great desires and that great fear.
 
 ===Chinese===
-即便对最迟钝的男子而言，结婚在很大程度上也是一种富于想象力的行为。我说的是作为人生中一步、受法律习俗认可、受人类普遍同意（那是每一种非理性制度的标志）所认可的结婚。所谓非理性，我并非指错误或愚蠢。婚姻因其所涉问题之重大而庄严——它在一个被某种切实理想所升华的自然冲动之尖端，权衡着和平与纷争。我在这里说的不是单纯的家常和气或龃龉，对大多数算得上数的人而言，那不过是举止与生活方式的问题。我主要想到的是那种和平——灵魂渴望在这世上某种确定的和平，心灵渴望征服的和平，感官畏惧受骗的和平，那不安地寻觅一处高远安息之所的想象力，被这些巨大渴望和那种巨大恐惧所鞭策的和平。
+即便对最迟钝的男子而言，结婚在很大程度上也是一种富于想象力的行为。我说的是作为人生中一步、受法律习俗认可、受人类普遍同意（那是每一种非理性制度的标志）所认可的结婚。所谓非理性，我并非指错误或愚蠢。婚姻因其所涉问题之重大而庄严——它在一个被某种切实理想所升华的自然冲动之尖端，权衡着和平与纷争。我在这里说的不是单纯的家常和气或龃龉，对大多数算得上数的人而言，那不过是举止与生活方式的问题。我主要想到的是那种和平——那种属于灵魂的和平，渴望在这世上求得某种笃定；那种属于心灵的和平，渴望征服；那种属于感官的和平，畏惧受骗；还有那种属于想象力的和平，它被这些巨大的渴望与那种巨大的恐惧所鞭策，永不安宁地寻觅着一处高远的安息之所。
 
 ===Original===
 And even Edward Burden's imagination is moved by these very desires and that very fear—or else he would not have dreamt of marrying. I repeat, marriage is an imaginative institution. It's true that his imagination is a poor thing but it is genuine nevertheless. The faculty of which I speak is of one kind in all of us. Not to everyone is given that depth of feeling, that faculty of absolute trust which *will not* be deceived, and the exulting masterfulness of the senses which are the mark of a fearless lover. Fearless lovers are rare, if obstinate, and sensual fools are countless as grains of sand by the seashore. I can imagine that correct young man perfectly capable of setting himself deliberately to worry a distracted girl into surrender.
@@ -600,7 +630,7 @@ And even Edward Burden's imagination is moved by these very desires and that ver
 I don't know why, tonight in particular, the fact that I am a dead man occurs to me very insistently. I had forgotten this for two whole days. If anyone very dear to you has ever been *in extremis* at a distance and you have journeyed to be at the last bedside, you will know how possible this is—how for hours at a time the mind will go wandering away from the main fact that is drawing you onwards, till suddenly it comes back: someone is dying at a distance. And I suppose one's I is the nearest friend that one has—and my I is dying at a distance. At the end of a certain number of days is the deathbed towards which I am hurrying—it is a fact which I cannot grasp. But one aspect grows more clear to me every time I return to this subject.
 
 ===Chinese===
-我不知道为什么，偏偏今夜，"我已是一个死人"这一事实如此执拗地浮现于我心头。整整两天我都把它忘了。假如曾有一个你至亲的人在远方*危在旦夕*（*in extremis*），而你跋涉前去赴那最后的病榻之侧，你就会知道这是何等可能的事——心智如何会一连好几个钟头从那牵引你前行的主事实上游离开去，直到它忽然又回来：有人在远方正在死去。而我想，一个人的"我"便是他最近的挚友——而我的"我"正在远方死去。在某一数目的日子尽头，便是那张我正赶赴的病榻——这是一个我无法把握的事实。但每一次回到这个话题，都有一个方面在我眼中愈加清晰。
+我不知道为什么，偏偏今夜，“我已是一个死人”这一事实如此执拗地浮现于我心头。整整两天我都把它忘了。假如曾有一个你至亲的人在远方*危在旦夕*（*in extremis*），而你跋涉前去赴那最后的病榻之侧，你就会知道这是何等可能的事——心智如何会一连好几个钟头从那牵引你前行的主事实上游离开去，直到它忽然又回来：有人在远方正在死去。而我想，一个人的“我”便是他最近的挚友——而我的“我”正在远方死去。在某一数目的日子尽头，便是那张我正赶赴的病榻——这是一个我无法把握的事实。但每一次回到这个话题，都有一个方面在我眼中愈加清晰。
 
 ===Original===
 You remember that, when we have discussed suicide, we have agreed that to the man of action death is a solution: to the man of thoughts it is none. For the man of action expresses himself in action, and death is the negation of action: the man of thought sees the world only in thoughts, and over thought death exercises no solution of continuity. If one dies one's actions cease, one's problem continues. For that reason it is only in so far as I am a man of action that I shall be dying. You understand what I mean—for I do not mean that it is my actions that have killed me. It is simply because I have taken refuge from my thoughts in action, and because after April 5 that refuge will be closed to me, that I take refuge in a final action which, properly speaking, is neither action nor refuge.
@@ -656,13 +686,13 @@ You will ask: why Death? Why not some alternative? Flight or prison? Well: priso
 ===Chinese===
 正是第二天早上，我听说小伯登希望他未婚妻的律师们审查伯登信托的账目——死亡便赫然矗立在我面前了。
 
-你会问：为什么是死？为什么不是别的什么出路？逃亡或入狱？那么：入狱将是一场穿越时间的难以忍受的跋涉，逃亡，则是一场同样难以忍受、外加穿越空间的跋涉。这两样都是我们所熟悉的：唯有死亡，尽管人类对它已有那么多的经验，却仍是彻头彻尾的陌生。对一个赌徒而言，它是一注诱人得难以置信的孤注——因为我们既不知自己押的是什么，也不知自己会赢得什么。就我个人而言，我可能赢得很多，因为生命于我已无所可持，我只押上了我的命——而我所求的，不过是把你遗忘，或某种最终的、不可理喻的与你的合一。因为我所寻求的与你的合一，是一种奇特的东西；我想，它几乎完全不是身体的合一，而是一种我们的思想一同前行的意识。那我们也许能在无尽的"此后"之中找到。又或者我们会找到忘忧之草（the Herb Oblivion）。
+你会问：为什么是死？为什么不是别的什么出路？逃亡或入狱？那么：入狱将是一场穿越时间的难以忍受的跋涉，逃亡，则是一场同样难以忍受、外加穿越空间的跋涉。这两样都是我们所熟悉的：唯有死亡，尽管人类对它已有那么多的经验，却仍是彻头彻尾的陌生。对一个赌徒而言，它是一注诱人得难以置信的孤注——因为我们既不知自己押的是什么，也不知自己会赢得什么。就我个人而言，我可能赢得很多，因为生命于我已无所可持，我只押上了我的命——而我所求的，不过是把你遗忘，或某种最终的、不可理喻的与你的合一。因为我所寻求的与你的合一，是一种奇特的东西；我想，它几乎完全不是身体的合一，而是一种我们的思想一同前行的意识。那我们也许能在无尽的“此后”之中找到。又或者我们会找到忘忧之草（the Herb Oblivion）。
 
 ===Original===
 Either of these things I desire. For, in so far as we can dogmatise about Death we may lay it down that Death is the negation of Action but is powerless against Thought. I do not desire Action: and at the same time I do not fear Thought. For it is not my thoughts of you that I fear: left alone with them I can say: "What is she more than any other material object?" It is my feelings that wear out my brain—my feelings that make me know that you are more than every material object living or still, and more than every faith dead or surviving. For feeling is neither Thought nor Action: it is the very stuff of Life itself. And, if Death be the negation of Life it may well be the end of consciousness.
 
 ===Chinese===
-这两样东西中无论哪一样，都是我所渴望的。因为，就我们能够对死亡下断语的范围而言，我们可以说：死亡是对行动的否定，但对思想却无能为力。我不渴望行动：同时我也不畏惧思想。因为我所畏惧的不是我对你的思想：只身与那些思想相对时，我可以说："她与任何别的物质客体又有什么分别？"是感情磨耗了我的脑子——是我的感情让我知道，你胜过一切或活或静的物质客体，胜过一切或死或存的信仰。因为感情既非思想亦非行动：它正是生命本身的质料。而如果死亡是对生命的否定，那它很可能也就是意识的终结。
+这两样东西中无论哪一样，都是我所渴望的。因为，就我们能够对死亡下断语的范围而言，我们可以说：死亡是对行动的否定，但对思想却无能为力。我不渴望行动：同时我也不畏惧思想。因为我所畏惧的不是我对你的思想：只身与那些思想相对时，我可以说：“她与任何别的物质客体又有什么分别？”是感情磨耗了我的脑子——是我的感情让我知道，你胜过一切或活或静的物质客体，胜过一切或死或存的信仰。因为感情既非思想亦非行动：它正是生命本身的质料。而如果死亡是对生命的否定，那它很可能也就是意识的终结。
 
 ===Original===
 The worst that Death can do to me is to deliver me up forever to unsatisfied longings for you. Well, that is all that Life has done, that is all that Life can do, for me.
@@ -678,7 +708,7 @@ But Life can do so much more that is worse. Believe me when I say that I dread i
 No, I seek in Death a refuge from exposure not because exposure would cripple my energies: it would probably help them: and not because exposure would mean disgrace; I should probably find ironical satisfaction in it—but simply because it would mean imprisonment. That I dread beyond belief: I clench my fingers when, in conversation, I hear the words: "A long sentence." For that would mean my being delivered up for a long time—forever—to you. I write "forever" advisedly and after reflection, since a long subjection, without relief, to that strain would leave upon my brain a wound that must prove ineffaceable. For to be alone and to think—those are my terrors.
 
 ===Chinese===
-不，我在死亡中寻求的免于败露的避难，并非因为败露会削弱我的精力：它大概反而会有所助益：也不是因为败露意味着身败名裂；我说不定还能从中获得一种反讽的满足——而仅仅是因为它意味着入狱。那才是我畏惧到难以置信的事：每当交谈中听到"长期徒刑"这几个字，我便攥紧手指。因为那将意味着我被长期地——永远地——交付给你。我写下"永远"二字是经过斟酌与反思的，因为长期地、毫无间断地承受那种重压，将在我的脑上留下一道注定无法磨灭的创伤。因为独处与思索——那才是我的恐惧。
+不，我在死亡中寻求的免于败露的避难，并非因为败露会削弱我的精力：它大概反而会有所助益：也不是因为败露意味着身败名裂；我说不定还能从中获得一种反讽的满足——而仅仅是因为它意味着入狱。那才是我畏惧到难以置信的事：每当交谈中听到“长期徒刑”这几个字，我便攥紧手指。因为那将意味着我被长期地——永远地——交付给你。我写下“永远”二字是经过斟酌与反思的，因为长期地、毫无间断地承受那种重压，将在我的脑上留下一道注定无法磨灭的创伤。因为独处与思索——那才是我的恐惧。
 
 ===Original===
 One reads that men who have been condemned for long years to solitary imprisonment go mad. But I think that even that sad gift from Omnipotent Fate would not be mine. As I figure the world to myself, Fate is terrible only to those who surrender to her. If I surrendered, to the extent of living to go to prison, then assuredly the future must be uniformly heavy, uniformly doomed, in my eyes. For I would as soon be mad as anything else I can think of. But I should not go mad. Men go mad because of the opportunities they miss: because the world changes outside their prison walls, or because their children starve. But I have no opportunities to miss or take: the changes of the world to me are nothing, and there is no soul between whom and starvation I could stand.
@@ -694,7 +724,7 @@ But I have just received an incomprehensible note from Edward Burden. He asks me
 ===Chinese===
 趁着我在做这最后的财产处分——让我最后告诉你，关于你丈夫本人我做了些什么。有一个事实——这一直被我藏着，作为给你最后的惊喜——他几乎痊愈了……
 
-但我刚刚收到爱德华·伯登一封莫明其妙的便笺。他向我要一些他那该死的产业的具体情况，还问我能否在短期内借给他几千镑。天知道他又陷入了什么新的困境。这当然可能加速我的垮台。但无论发生什么，我总会找到时间给你写下我最后的话——此外一切真的都无所谓了……
+但我刚刚收到爱德华·伯登一封莫名其妙的便笺。他向我要一些他那该死的产业的具体情况，还问我能否在短期内借给他几千镑。天知道他又陷入了什么新的困境。这当然可能加速我的垮台。但无论发生什么，我总会找到时间给你写下我最后的话——此外一切真的都无所谓了……
 
 ## VII / 七
 
@@ -710,7 +740,7 @@ Let me, then, finish with this earth: I told you, when I finished writing last n
 
 可我何必再关心这件事呢？这世上再没有什么能使我欢喜或使我烦恼了。因为我已下了决心：这是我在世上的最后一夜。当我再次放下这支笔，便再也不拿起任何一支笔了。因为我已把能对你说的话都说尽了。我已疲倦到了极点。今夜我要把所有这些信扎成一个包裹——我必须坐守通宵，因为要到明早我才能把这个包裹挂号寄给你——而挂号寄出它，便是我在有人居住的地球上所做的最后一桩举动。因为咬破戒指里的玻璃，将不是一桩行动，而是一连串新思绪的开端。或者，我最后的行动只有到了你在罗马读到这些字句时，才算终结。又或者，那不过是思想——那活着的部分的我——恳求你将你的思想给我做伴。我累得连这件事都想不清楚了！
 
-那么，让我与这尘世了结吧：昨晚搁笔时我告诉过你，罗伯特（Robert）几乎痊愈了。我之所以告诉你这件事，并非为了把救主的位置揽到自己头上。但我想你愿意这治疗继续下去，而万一在我死后出了什么意外，它也许会再度前功尽弃。那么简而言之：我做了两件事。其一，我说服了你们的药剂师，将氯醛（chloral）的浓度极缓慢地降低，使那些瓶子里装的近乎一半是水。而罗伯特觉察不出分别。当然，眼下至关重要的是，他不可知道这个如此善意地施于他的把戏——这样一来，万一他出远门，或因这样那样的缘故换了药剂师，就必须仔细安排好，让他拿到手的，是恰好按比例稀释过的混合药剂，而非纯氯醛。如此，他便可以被逐步带向饮用几乎纯净的水。
+那么，让我与这尘世了结吧：昨晚搁笔时我告诉过你，罗伯特（Robert）几乎痊愈了。我之所以告诉你这件事，并非为了把救主的位置揽到自己头上。但我想你愿意这治疗继续下去，而万一在我死后出了什么意外，它也许会再度前功尽弃。那么简而言之：我做了两件事。其一，我说服了你们常去药店的药剂师，将氯醛（chloral）的浓度极缓慢地降低，使那些瓶子里装的近乎一半是水。而罗伯特觉察不出分别。当然，眼下至关重要的是，他不可知道这个如此善意地施于他的把戏——这样一来，万一他出远门，或因这样那样的缘故换了药店，就必须仔细安排好，让他拿到手的，是恰好按比例稀释过的混合药剂，而非纯氯醛。如此，他便可以被逐步带向饮用几乎纯净的水。
 
 ===Original===
 But that alone would hardly be satisfactory: a comparatively involuntary cure is of little value in comparison with an effort of the will. You may, conceivably, expel nature with a fork, but nothing but a passion will expel a passion. The only point to be proved is whether there exists in your husband any other passion for the sake of which he might abandon his passion for the clearness of vision which he always says his chloral gives him. He has not, of course, the incentives usual to men: you cannot, in fact, “get” him along ordinary lines.… But apart from his physical craving for the drug he *has* that passion for clearness of intellect that he says the drug gives him—and it is through that, that at last, I have managed to hit his pride.
@@ -772,9 +802,9 @@ Supposing I had tacitly arranged with myself that I would die in the street, I t
 
 ===Chinese===
 我获缓刑了！
-我不知道，在那张给你的便笺里，我是否把事情的原委交代清楚了。经过是这样的。我急于早早了结我在这世上的事务，八点钟一敲响，我便动身去街角的邮局，把那一包信给你挂号寄走。在这桩差事办完之前——这是我在人世要做的最后一桩事——我什么也没留意：我只是一味地匆匆忙忙。可是，等到把那一小捆东西递到一个犯困的女店员手里之后，我忽然对自己说："这下我*算*死了！"我开始——正如人们说小孩子那样——忽然"留意"起周围来。一桩我此前从未觉得的重负，似乎从我身上脱落了下去。我清清楚楚地注意到，那个女店员正犯着困，她一只手伸过黄铜栅栏去接包裹的时候，另一只手遮在嘴上，掩住一个哈欠。
+我不知道，在那张给你的便笺里，我是否把事情的原委交代清楚了。经过是这样的。我急于早早了结我在这世上的事务，八点钟一敲响，我便动身去街角的邮局，把那一包信给你挂号寄走。在这桩差事办完之前——这是我在人世要做的最后一桩事——我什么也没留意：我只是一味地匆匆忙忙。可是，等到把那一小捆东西递到一个犯困的女店员手里之后，我忽然对自己说：“这下我*算*死了！”我开始——正如人们说小孩子那样——忽然“留意”起周围来。一桩我此前从未觉得的重负，似乎从我身上脱落了下去。我清清楚楚地注意到，那个女店员正犯着困，她一只手伸过黄铜栅栏去接包裹的时候，另一只手遮在嘴上，掩住一个哈欠。
 
-走到外面的人行道上，这世界究竟遭了什么变故，着实令人称奇。它已失去了一切利害干系：却又变得迷人、鲜明。你看，我身上已不剩任何感官，只剩下视觉和听觉。鲜明：正是这个词。我看着一个报童把报纸扔下一个地下室的采光井，发现*原来*人的报纸就是这样进到屋子里来的，这显得妙趣横生。我看着一个送牛奶的走上几级台阶，把一罐牛奶放在刮泥器旁边，我又饶有兴味地看见一只黑猫跟在他身后。那是我在这世上度过的最为澄明的片刻——我已死去的那段时间。它们之所以如此澄明，是因为除了那些细碎的小事，再没有别的什么压在我的心上。那是一种异乎寻常的、丰盈的感觉。我想，亚当和夏娃在未曾吃下知识之果以前，所感到的必是这般。
+走到外面的人行道上，这世界究竟遭了什么变故，着实令人称奇。它已失去了一切利害干系：却又变得迷人、鲜明。你看，我身上已不剩任何感官，只剩下视觉和听觉。鲜明：正是这个词。我看着一个报童把报纸扔进地下室台阶前的凹道，发现*原来*人的报纸就是这样进到屋子里来的，这显得妙趣横生。我看着一个送牛奶的走上几级台阶，把一罐牛奶放在刮泥器旁边，我又饶有兴味地看见一只黑猫跟在他身后。那是我在这世上度过的最为澄明的片刻——我已死去的那段时间。它们之所以如此澄明，是因为除了那些细碎的小事，再没有别的什么压在我的心上。那是一种异乎寻常的、丰盈的感觉。我想，亚当和夏娃在未曾吃下知识之果以前，所感到的必是这般。
 
 即便我曾暗自安排好要死在街头，我想我也仍会一路走回家去，只为把那种纯粹的、令人愉悦的好奇之感多把玩一会儿。因为那纯粹是好奇心——想看看这个我从未真正看过的世界，在一双彻底不带成见的眼睛面前，究竟是如何自行其是的。
 
@@ -824,7 +854,7 @@ So then, I stand reprieved—and the final verdict is in your hands.
 ===Chinese===
 仅在这一意义上，我才是获了缓刑。至于爱德华·伯登那一方面，我已全然得救。我站在你面前，请你把大拇指向上或向下。因为，我既已这样对你说了出来，便是把一项对我的权利交到了你手里。既然我寻死的那桩迫切的必要已成过去，我便不得不问你：我究竟是投身于新的、把我引向死亡的冒险，还是去寻某种介质，让我们能以某种方式共度属于我们自己的一生。我原打算以一死了之来避开牢狱：如今牢狱已不再是我生存图景中的一环。可是，我现在必须要有某种朝你而去的方式，否则我便必须再去冒某场新的、疯狂的险，好把你从我念头里挤出去。你知道的，我并非要你做我暗中包藏的情妇，我也并非要你与我私奔。但我说，你*必须*在念想之中、如同我在这一包信里被剖白并交付于你那样地属于我。否则，我便必须再赌一次——而既然已尝过在死亡的阴影里下赌的滋味，我便必须永远那样赌下去。我的意思是，我必须感觉到自己正朝你而去，或者，去犯下一些罪，好让我能够将你忘却。
 
-亲爱的，我已是一个疲倦至极的人。你若知道这些年来我渴望你，正如我渴望你那样，究竟是怎样一回事，你一定会纳闷：我坐在那把椅子上，为何不不顾伯登那封信、把戒指举到牙齿之间、了结一切。我有一种不可遏制的对安息的渴望——或者那不过是渴求你的支撑。一想到我必须永远面对——或者说，在那还能延续的时间里一直面对——这般躲避对你的思念所带来的麻烦的躁动，那几乎叫人无法忍受。我之所以按捺住了，是因为我已经给你写下了这些信。我爱你，而我也知道你爱我——可是，倘若没有这些信，我便会以我的死在你身上留下一道伤口。既已写下它们，我便再无法对你下那样的狠手。我的意思是，假如我死时不让你知道缘由，那对你而言不过是一场伤心的死亡——毕竟，承受并忘却死亡，是世人的本分，也是你作为世人之一所应尽的本分。可如今你既已非知道不可，我便无法面对那种残忍——让你心中塞满你不该承受的悔恨之痛。因为我知道你原本是会悔恨的，而那悔恨并不该你有，因为我从没给过你任何机会、任何时间，让你能向我伸出手来。如今我把它给了你，专候你的裁决。
+亲爱的，我已是一个疲倦至极的人。你若知道这些年来我渴望你，正如我渴望你那样，究竟是怎样一回事，你一定会纳闷：我坐在那把椅子上，为何不顾伯登那封信、把戒指举到牙齿之间、了结一切。我有一种不可遏制的对安息的渴望——或者那不过是渴求你的支撑。一想到我必须永远面对——或者说，在那还能延续的时间里一直面对——这般躲避对你的思念所带来的麻烦的躁动，那几乎叫人无法忍受。我之所以按捺住了，是因为我已经给你写下了这些信。我爱你，而我也知道你爱我——可是，倘若没有这些信，我便会以我的死在你身上留下一道伤口。既已写下它们，我便再无法对你下那样的狠手。我的意思是，假如我死时不让你知道缘由，那对你而言不过是一场伤心的死亡——毕竟，承受并忘却死亡，是世人的本分，也是你作为世人之一所应尽的本分。可如今你既已非知道不可，我便无法面对那种残忍——让你心中塞满你不该承受的悔恨之痛。因为我知道你原本是会悔恨的，而那悔恨并不该你有，因为我从没给过你任何机会、任何时间，让你能向我伸出手来。如今我把它给了你，专候你的裁决。
 
 因为，摆在面前的确凿的两条路便是这样：我愿在这一年之内把伯登的产业清理得干干净净，并为我已写信告诉你的那套新的、相对稳妥的计划付诸实施，以赚得安稳可靠的钱：这一切我都会做，只要你肯在这一个限度上做我的人——与我们彼此分享念想这一个限度。又或者，你不肯，那我便要拿伯登的钱，比从前任何时候都更疯狂地赌下去。而那最终的结局便是死亡，便是从你身边得一处避难之所。
 

@@ -10,7 +10,7 @@ The Vicar stood up, motionless, staring. “Oh! I *forgot* to explain servants t
 
 ===Chinese===
 
-“他喝醉了！”拉思本-斯莱特先生（Mr. Rathbone-Slater）打破一片可怕的沉寂说。“*他*的毛病就在这儿。”
+“他喝醉了！”拉思本-斯莱特先生打破一片可怕的沉寂说。“*他*的毛病就在这儿。”
 
 杰霍拉姆太太歇斯底里地笑了。
 
@@ -78,7 +78,7 @@ In the informal indignation meeting that followed, Lady Hammergallow took the (i
 
 “我方才一直想让他安静下来，”杰霍拉姆太太说，“顺着哄着他。可你们知道他跟我说了些什么——就在那儿！”
 
-“他拉的那个曲子，”威尔默丁斯先生说（Mr. Wilmerdings），“——我得承认，我不愿当面说他。可是说真的！那根本就是*信马由缰*。”
+“他拉的那个曲子，”威尔默丁斯先生说，“——我得承认，我不愿当面说他。可是说真的！那根本就是*信马由缰*。”
 
 ===Original===
 
@@ -90,7 +90,7 @@ In the informal indignation meeting that followed, Lady Hammergallow took the (i
 
 ===Chinese===
 
-“不过是瞎摆弄一把提琴罢了，嗯？”乔治·哈林盖（George Harringay）说，“我原先还当是我听不懂呢。你们那些高雅音乐，好多不都是——”
+“不过是瞎摆弄一把提琴罢了，嗯？”乔治·哈林盖说，“我原先还当是我听不懂呢。你们那些高雅音乐，好多不都是——”
 
 “哦，*乔治*！”皮尔布赖特家的小姐说。
 
@@ -106,7 +106,7 @@ In the informal indignation meeting that followed, Lady Hammergallow took the (i
 
 ===Chinese===
 
-“这种事可得千万小心，”帕帕弗家最年长的小姐说（Miss Papaver）。
+“这种事可得千万小心，”帕帕弗家最年长的小姐说。
 
 “他告诉我，他爱上了教区牧师家的女仆！”杰霍拉姆太太说，“我差点当着他的面笑出来。”
 

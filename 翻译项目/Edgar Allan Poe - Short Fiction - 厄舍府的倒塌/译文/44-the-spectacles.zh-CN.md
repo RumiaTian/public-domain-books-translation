@@ -17,7 +17,7 @@ I assumed the name, Simpson, with some reluctance, as in my true patronym, Frois
 
 ===Chinese===
 
-我领受辛普森这个姓，带几分不情愿；因为在我真正的父姓弗鲁瓦萨尔（Froissart）里，我怀着一种情有可原的骄傲——相信自己可以溯及《编年史》那位不朽作者的世系。顺便说说名字这个题目，我可以提一提我的几位直系先人的名字之间一种奇特的音响上的巧合。我的父亲是巴黎（Paris）的弗鲁瓦萨尔先生。他的妻子——我的母亲，他十五岁娶的她——是克鲁瓦萨尔小姐，银行家克鲁瓦萨尔（Croissart）的长女；银行家的妻子，又是十六岁嫁的，是维克托·瓦萨尔（Voissart）一个的长女。瓦萨尔先生，出奇地，娶过一位名字相类的太太——一位穆瓦萨尔（Moissart）小姐。她出嫁时也全然是个孩子；而她的母亲，穆瓦萨尔太太，领上祭坛时也不过十四岁。这些早婚在法国是常事。然而这里是穆瓦萨尔、瓦萨尔、克鲁瓦萨尔、弗鲁瓦萨尔，全在直系的世系上。至于我自己的名字，如我所说，经立法的改动成了辛普森，而我这一面抵拒到这样的地步，以至于有一个时期，我当真为了附带那个无用而恼人的条件，迟疑过要不要领受那份遗产。
+我领受辛普森这个姓，带几分不情愿；因为在我真正的父姓弗鲁瓦萨尔（Froissart）里，我怀着一种情有可原的骄傲——相信自己可以溯及《编年史》那位不朽作者的世系。顺便说说名字这个题目，我可以提一提我的几位直系先人的名字之间一种奇特的音响上的巧合。我的父亲是巴黎（Paris）的弗鲁瓦萨尔先生。他的妻子——我的母亲，他十五岁娶的她——是克鲁瓦萨尔小姐，银行家克鲁瓦萨尔（Croissart）的长女；银行家的妻子，又是十六岁嫁的，是维克托·瓦萨尔（Voissart）的长女。瓦萨尔先生，出奇地，娶过一位名字相类的太太——一位穆瓦萨尔（Moissart）小姐。她出嫁时也全然是个孩子；而她的母亲，穆瓦萨尔太太，领上祭坛时也不过十四岁。这些早婚在法国是常事。然而这里是穆瓦萨尔、瓦萨尔、克鲁瓦萨尔、弗鲁瓦萨尔，全在直系的世系上。至于我自己的名字，如我所说，经立法的改动成了辛普森，而我这一面抵拒到这样的地步，以至于有一个时期，我当真为了附带那个无用而恼人的条件，迟疑过要不要领受那份遗产。
 
 ===Original===
 
@@ -33,7 +33,7 @@ For two hours my companion, who was a musical *fanatico*, gave his undivided att
 
 去年冬天的一个夜里，我同一个朋友塔尔博特（Talbot）先生一起走进P——剧院的一间包厢。那是歌剧的夜晚，戏单摆出一种极难得的吸引力，因此场内拥挤到极点。然而我们到底及时占到了为我们保留的前排座位；我们费了点劲，用臂肘挤了进去。
 
-整整两个钟头，我的同伴——一个音乐的*狂热信徒*——把全副注意给了舞台；在此期间，我自娱于观察观众，那大半是本城的真正精英。在这点上我心满意足之后，正要转眼去看那位首席女歌手，目光却被一重包厢里的一副身影攫住、钉牢；那间包厢原先逃过了我的观察。
+整整两个钟头，我的同伴——一个音乐的*狂热信徒*——把全副注意给了舞台；在此期间，我自娱于观察观众，那大半是本城的真正精英。在这点上我心满意足之后，正要转眼去看那位首席女歌手，目光却被一间私人包厢里的一副身影攫住、钉牢；那间包厢原先逃过了我的观察。
 
 ===Original===
 
@@ -309,16 +309,6 @@ After this, it is needless to say, that I devoted to the infernal deities both m
 
 「欧仁妮·拉朗。」
 
-===Original===
-
-But I had yet a resource left, in my constitutional audacity. Hitherto it had served me well, and I now resolved to make it avail me to the end. Besides, after the correspondence which had passed between us, what act of mere informality *could* I commit, within bounds, that ought to be regarded as indecorous by Madame Lalande? Since the affair of the letter, I had been in the habit of watching her house, and thus discovered that, about twilight, it was her custom to promenade, attended only by a negro in livery, in a public square overlooked by her windows. Here, amid the luxuriant and shadowing groves, in the gray gloom of a sweet midsummer evening, I observed my opportunity and accosted her.
-
-The better to deceive the servant in attendance, I did this with the assured air of an old and familiar acquaintance. With a presence of mind truly Parisian, she took the cue at once, and, to greet me, held out the most bewitchingly little of hands. The valet at once fell into the rear, and now, with hearts full to overflowing, we discoursed long and unreservedly of our love.
-
-As Madame Lalande spoke English even less fluently than she wrote it, our conversation was necessarily in French. In this sweet tongue, so adapted to passion, I gave loose to the impetuous enthusiasm of my nature, and, with all the eloquence I could command, besought her to consent to an immediate marriage.
-
-===Chinese===
-
 这封气度高贵的短简，我吻了一百万遍；为了它，无疑我还干下了如今已逃出我记忆的另外一千种挥霍。然而塔尔博特*仍*不肯回来。唉！他哪怕对他的缺席已叫他朋友受的苦有最模糊的念头，他那副同情的天性岂不会立刻飞来救我？然而他*仍*不来。我写信。他回信。他被要紧的事务耽搁——但不久便回。他求我不要焦躁——节制我的狂喜——读点安抚的书——只喝莱茵白葡萄酒，别喝更烈的——并请哲学的慰藉来帮忙。蠢材！他倘若自己来不了，那么，以一切理性的名义，他为什么不可以附寄一封引荐的信给我？我又写信给他，恳请他即刻寄来一封。我的信被*那个*男仆退了回来，信封上有如下的铅笔批注。那坏蛋下乡投他主人去了：
 
 「昨日离S——，去向不明——没说上哪儿——也没说几时回——想着顶好把信退回，认得您的笔迹，又晓得您老是一样，多多少少，火烧眉毛。
@@ -331,9 +321,11 @@ As Madame Lalande spoke English even less fluently than she wrote it, our conver
 
 ===Original===
 
-At this impatience she smiled. She urged the old story of decorum﻿—that bugbear which deters so many from bliss until the opportunity for bliss has forever gone by. I had most imprudently made it known among my friends, she observed, that I desired her acquaintance﻿—thus that I did not possess it﻿—thus, again, there was no possibility of concealing the date of our first knowledge of each other. And then she adverted, with a blush, to the extreme recency of this date. To wed immediately would be improper﻿—would be indecorous﻿—would be outré. All this she said with a charming air of naivete which enraptured while it grieved and convinced me. She went even so far as to accuse me, laughingly, of rashness﻿—of imprudence. She bade me remember that I really even knew not who she was﻿—what were her prospects, her connections, her standing in society. She begged me, but with a sigh, to reconsider my proposal, and termed my love an infatuation﻿—a will o’ the wisp﻿—a fancy or fantasy of the moment﻿—a baseless and unstable creation rather of the imagination than of the heart. These things she uttered as the shadows of the sweet twilight gathered darkly and more darkly around us﻿—and then, with a gentle pressure of her fairy-like hand, overthrew, in a single sweet instant, all the argumentative fabric she had reared.
+But I had yet a resource left, in my constitutional audacity. Hitherto it had served me well, and I now resolved to make it avail me to the end. Besides, after the correspondence which had passed between us, what act of mere informality *could* I commit, within bounds, that ought to be regarded as indecorous by Madame Lalande? Since the affair of the letter, I had been in the habit of watching her house, and thus discovered that, about twilight, it was her custom to promenade, attended only by a negro in livery, in a public square overlooked by her windows. Here, amid the luxuriant and shadowing groves, in the gray gloom of a sweet midsummer evening, I observed my opportunity and accosted her.
 
-I replied as best I could﻿—as only a true lover can. I spoke at length, and perseveringly of my devotion, of my passion﻿—of her exceeding beauty, and of my own enthusiastic admiration. In conclusion, I dwelt, with a convincing energy, upon the perils that encompass the course of love﻿—that course of true love that never did run smooth﻿—and thus deduced the manifest danger of rendering that course unnecessarily long.
+The better to deceive the servant in attendance, I did this with the assured air of an old and familiar acquaintance. With a presence of mind truly Parisian, she took the cue at once, and, to greet me, held out the most bewitchingly little of hands. The valet at once fell into the rear, and now, with hearts full to overflowing, we discoursed long and unreservedly of our love.
+
+As Madame Lalande spoke English even less fluently than she wrote it, our conversation was necessarily in French. In this sweet tongue, so adapted to passion, I gave loose to the impetuous enthusiasm of my nature, and, with all the eloquence I could command, besought her to consent to an immediate marriage.
 
 ===Chinese===
 
@@ -341,7 +333,19 @@ I replied as best I could﻿—as only a true lover can. I spoke at length, and 
 
 为了更好地瞒过随行的仆人，我带着老熟人式的熟稔的神气做这件事。她怀着真正巴黎人的镇定，立刻接了腔，向我打招呼，伸出一只魅惑到极点的小手。仆人立刻退到后头，此刻，两颗满得要溢出来的心，我们长久地、毫无保留地谈着我们的爱。
 
-拉朗太太说英语比写英语还要不流利些，我们的谈话自然用法语。在这 sweet 的、最宜于激情的语言里，我放纵我天性的急切的热情，用尽我所能有的一切口才，恳求她答应立刻成婚。
+拉朗太太说英语比写英语还要不流利些，我们的谈话自然用法语。在这甜美的、最宜于激情的语言里，我放纵我天性的急切的热情，用尽我所能有的一切口才，恳求她答应立刻成婚。
+
+===Original===
+
+At this impatience she smiled. She urged the old story of decorum﻿—that bugbear which deters so many from bliss until the opportunity for bliss has forever gone by. I had most imprudently made it known among my friends, she observed, that I desired her acquaintance﻿—thus that I did not possess it﻿—thus, again, there was no possibility of concealing the date of our first knowledge of each other. And then she adverted, with a blush, to the extreme recency of this date. To wed immediately would be improper﻿—would be indecorous﻿—would be outré. All this she said with a charming air of naivete which enraptured while it grieved and convinced me. She went even so far as to accuse me, laughingly, of rashness﻿—of imprudence. She bade me remember that I really even knew not who she was﻿—what were her prospects, her connections, her standing in society. She begged me, but with a sigh, to reconsider my proposal, and termed my love an infatuation﻿—a will o’ the wisp﻿—a fancy or fantasy of the moment﻿—a baseless and unstable creation rather of the imagination than of the heart. These things she uttered as the shadows of the sweet twilight gathered darkly and more darkly around us﻿—and then, with a gentle pressure of her fairy-like hand, overthrew, in a single sweet instant, all the argumentative fabric she had reared.
+
+I replied as best I could﻿—as only a true lover can. I spoke at length, and perseveringly of my devotion, of my passion﻿—of her exceeding beauty, and of my own enthusiastic admiration. In conclusion, I dwelt, with a convincing energy, upon the perils that encompass the course of love﻿—that course of true love that never did run smooth﻿—and thus deduced the manifest danger of rendering that course unnecessarily long.
+
+===Chinese===
+
+对这份急切她微笑。她搬出体统的老故事——那吓退许多人的木妖，直到福分的时机永远过去。她指出，我已经极不谨慎地在朋友们中间声张过我渴求认识她——这样便等于说我并不认识她——这样再说一遍，我们初次相识的日期便无从隐瞒了。然后她红着脸提到这日期的极端的近。立刻成婚会不妥——会有失体统——会太古怪。这一切她说得妩媚天真，叫我心醉，又叫我难过，又叫我相信。她甚至笑着责我鲁莽——责我轻率。她叫我记住：我其实连她是谁也不知道——她的境遇、她的亲眷、她在社会上的地位是什么。她叹着气求我重新考虑我的提议，称我的爱是一场迷恋——一盏鬼火——一时的幻想或异想——一个没有根基、立不稳的造物，与其说是心的，不如说是想象力的。这一切她说着，甜美的暮色的影子在我们四周愈聚愈暗——然后，她那仙女般的手轻轻一捏，在一个甜美的瞬间里，把她筑起的全部说理的楼宇推翻。
+
+我竭尽所能地回答——唯有真正的情人才能那样回答。我长久地、执着地讲我的奉献，我的激情——讲她超凡的美，和我自己热烈的爱慕。末了，我以折服人的力量，细说环绕爱的路途的危难——那从来不曾平坦行过的真爱的路途——从而推明：把那路途不必要地拉长，是何等显然的危险。
 
 ===Original===
 
@@ -355,9 +359,13 @@ Here I paused for an instant, in the expectation that Madame Lalande would inter
 
 ===Chinese===
 
-对这份急切她微笑。她搬出体统的老故事——那吓退许多人的木妖，直到福分的时机永远过去。她指出，我已经极不谨慎地在朋友们中间声张过我渴求认识她——这样便等于说我并不认识她——这样再说一遍，我们初次相识的日期便无从隐瞒了。然后她红着脸提到这日期的极端的近。立刻成婚会不妥——会有失体统——会太古怪。这一切她说得妩媚天真，叫我心醉，又叫我难过，又叫我相信。她甚至笑着责我鲁莽——责我轻率。她叫我记住：我其实连她是谁也不知道——她的境遇、她的亲眷、她在社会上的地位是什么。她叹着气求我重新考虑我的提议，称我的爱是一场迷恋——一盏鬼火——一时的幻想或异想——一个没有根基、立不稳的造物，与其说是心的，不如说是想象力的。这一切她说着，甜美的暮色的影子在我们四周愈聚愈暗——然后，她那仙女般的手轻轻一捏，在一个甜美的瞬间里，把她筑起的全部说理的楼宇推翻。
+这后一个论证终于似乎软化了她决心的严峻。她让步了；但还有一个障碍，她说，她确信我没有恰当地考虑过。这是一个细微的题目——尤其由一个女人提出；提到它，她明白她必须牺牲自己的情感；然而为了*我*，一切牺牲都该作。她提到*年龄*的题目。我可知道——可曾全然知道我们之间的悬殊？丈夫的年纪比妻子大上几年——哪怕十五或二十——世人认为可以容许，甚至认为妥当；但她一向抱定一个信念：妻子的年岁决不应超过丈夫。这种反常的悬殊，唉！屡屡生出一生不幸。此刻她知道我自己的年纪不超过二十二；而我呢，相反，多半*不*知道我的欧仁妮的年岁，远远超出那个数目。
 
-我竭尽所能地回答——唯有真正的情人才能那样回答。我长久地、执着地讲我的奉献，我的激情——讲她超凡的美，和我自己热烈的爱慕。末了，我以折服人的力量，细说环绕爱的路途的危难——那从来不曾平坦行过的真爱的路途——从而推明：把那路途不必要地拉长，是何等显然的危险。
+关于这一切，有一种灵魂的高贵——坦白的尊严——使我欢喜——使我着迷——把我的锁链永远铆牢。我几乎按捺不住那攫住我的过度的狂喜。
+
+「我最甜的欧仁妮，」我叫道，「你方才说的这一切是为了什么？你的年岁在某种限度上超过我的。但那又怎样？世界的习俗不过是许多约定俗成的蠢事。对我们这样相爱的人们，一年同一个钟头有什么不同？你说我二十二；行，照算：实在，你干脆叫我二十三也行。此刻你自己呢，我最亲爱的欧仁妮，至多不过——至多不过——不过——不过——不过——」
+
+说到这里我停了一瞬，指望拉朗太太插进来，报出她真实的年龄。但法国女人很少直截，对一句为难的问题，总带着一点她自己实用的小回答。在眼前的例子里，欧仁妮过去片刻以来仿佛在怀里寻找什么，终于让一枚小像落在草地上，我立刻拾起来，递还给她。
 
 ===Original===
 
@@ -367,13 +375,9 @@ With this, she took my arm, and I attended her home. The mansion was quite a fin
 
 ===Chinese===
 
-这后一个论证终于似乎软化了她决心的严峻。她让步了；但还有一个障碍，她说，她确信我没有恰当地考虑过。这是一个细微的题目——尤其由一个女人提出；提到它，她明白她必须牺牲自己的情感；然而为了*我*，一切牺牲都该作。她提到*年龄*的题目。我可知道——可曾全然知道我们之间的悬殊？丈夫的年纪比妻子大上几年——哪怕十五或二十——世人认为可以容许，甚至认为妥当；但她一向抱定一个信念：妻子的年岁决不应超过丈夫。这种反常的悬殊，唉！屡屡生出一生不幸。此刻她知道我自己的年纪不超过二十二；而我呢，相反，多半*不*知道我的欧仁妮的年岁，远远超出那个数目。
+「收下它吧！」她说，带着她最销魂的笑容之一。「替我收下它——替这太谄媚地画了我的她收下它。况且，在这件小玩物的背面，你也许会发现你似乎渴望的那点消息。此刻，实在，天色已经相当黑——但你可以早晨从容地细看。这一会儿，你且给我作今晚送我回家的伴儿。我的朋友们就要开一个小小的音乐*聚会*。我还许你听几支好歌。我们法国人绝不像你们美国人那样拘礼，把你扮作一个老熟人偷偷带进去，毫不费难。」
 
-关于这一切，有一种灵魂的高贵——坦白的尊严——使我欢喜——使我着迷——把我的锁链永远铆牢。我几乎按捺不住那攫住我的过度的狂喜。
-
-「我最甜的欧仁妮，」我叫道，「你方才说的这一切是为了什么？你的年岁在某种限度上超过我的。但那又怎样？世界的习俗不过是许多约定俗成的蠢事。对我们这样相爱的人们，一年同一个钟头有什么不同？你说我二十二；行，照算：实在，你干脆叫我二十三也行。此刻你自己呢，我最亲爱的欧仁妮，至多不过——至多不过——不过——不过——不过——」
-
-说到这里我停了一瞬，指望拉朗太太插进来，报出她真实的年龄。但法国女人很少直截，对一句为难的问题，总带着一点她自己实用的小回答。在眼前的例子里，欧仁妮过去片刻以来仿佛在怀里寻找什么，终于让一枚小像落在草地上，我立刻拾起来，递还给她。
+说着她挽起我的胳膊，我送她回家。那宅子相当精美，我相信陈设也雅。但后一点我几乎无从评断；因为我们到达时天刚黑；而在夏季的酷热里，美国上等人家在这最宜人的时辰，很少点起灯火。我到达约莫一点钟后，果然主要客厅里点起一盏带罩的日灯；这样我可以看见，这间屋子陈设着不寻常的雅致，甚至豪华；但套房里另外两间屋子——宾客大半聚在那里——整个晚上留在一片十分宜人的幽影里。这是一个想得很好的习惯，给宾客至少在光与影之间留一个挑选；我们的海外朋友们，最好也立刻学起来。
 
 ===Original===
 
@@ -389,9 +393,15 @@ Here, in imitation of Malibran, she modified the original phrase of Bellini, so 
 
 ===Chinese===
 
-「收下它吧！」她说，带着她最销魂的笑容之一。「替我收下它——替这太谄媚地画了我的她收下它。况且，在这件小玩物的背面，你也许会发现你似乎渴望的那点消息。此刻，实在，天色已经相当黑——但你可以早晨从容地细看。这一会儿，你且给我作今晚送我回家的伴儿。我的朋友们就要开一个小小的音乐*聚会*。我还许你听几支好歌。我们法国人绝不像你们美国人那样拘礼，把你扮作一个老熟人偷偷带进去，毫不费难。」
+这样度过的这一晚，无疑是我一生最甜的一晚。拉朗太太没有把她朋友的音乐才能说过头；我在这里听到的歌，维也纳之外的任何私人圈子里，我不曾听见有人胜过。器乐演奏者很多，才华出众。唱歌的大半是太太们，没有一个唱得不算好。终于，一声不容分说的点名「拉朗太太」，她立刻起身，毫无做作，毫无推诿，从一直在我身旁躺倚的长椅上起来，由一两位先生和她在剧院里那位女伴陪着，到主要客厅的钢琴那里去。我本想亲自护送，却觉得，鉴于我进这宅子的情形，最好留在原处不惹人注意。这样我被剥夺了看她唱歌的乐趣，虽不曾被剥夺听的乐趣。
 
-说着她挽起我的胳膊，我送她回家。那宅子相当精美，我相信陈设也雅。但后一点我几乎无从评断；因为我们到达时天刚黑；而在夏季的酷热里，美国上等人家在这最宜人的时辰，很少点起灯火。我到达约莫一点钟后，果然主要客厅里点起一盏带罩的日灯；这样我可以看见，这间屋子陈设着不寻常的雅致，甚至豪华；但套房里另外两间屋子——宾客大半聚在那里——整个晚上留在一片十分宜人的幽影里。这是一个想得很好的习惯，给宾客至少在光与影之间留一个挑选；我们的海外朋友们，最好也立刻学起来。
+她给满座的印象仿佛是电——而给着我自己的效果还要更多。我不知道怎样恰当地描述它。它一部分无疑出于浸透我的爱的情感；但主要出于我确信这位歌者的极端的敏感。艺术力所不及，不能给咏叹调或宣叙调配上比她的更炽烈的*表情*。她唱《奥泰罗》里那支浪漫曲的吐音——她在《卡普莱蒂》里给「*Sul mio sasso*」那些字所配的音——此刻还在我的记忆里鸣响。她的低音区绝对是奇迹。她的嗓音囊括整整三个八度，从女低音的D到女高音上的D；虽然力量足灌满圣卡洛剧院，却以最细的精确执行声乐作品里的每一重困难——上行的下行的音阶，收腔，或*花腔*。在《梦游女》的终曲里，她在这样的字句上造出一种极显著的效果：
+
+啊！人间的思想万难企及
+
+那充溢着我的欢愉。
+
+这里，模仿马利布兰，她改动贝利尼原句，让嗓音降到男高音的G，随即一个急转，打上高音谱表之上的G，跳过两个八度的间隔。
 
 ===Original===
 
@@ -405,15 +415,13 @@ As she spoke she twirled in her fingers the identical double eyeglass which had 
 
 ===Chinese===
 
-这样度过的这一晚，无疑是我一生最甜的一晚。拉朗太太没有把她朋友的音乐才能说过头；我在这里听到的歌，维也纳之外的任何私人圈子里，我不曾听见有人胜过。器乐演奏者很多，才华出众。唱歌的大半是太太们，没有一个唱得不算好。终于，一声不容分说的点名「拉朗太太」，她立刻起身，毫无做作，毫无推诿，从一直在我身旁躺倚的长椅上起来，由一两位先生和她在剧院里那位女伴陪着，到主要客厅的钢琴那里去。我本想亲自护送，却觉得，鉴于我进这宅子的情形，最好留在原处不惹人注意。这样我被剥夺了看她唱歌的乐趣，虽不曾被剥夺听的乐趣。
+这些歌唱的奇迹之后，她从钢琴前起身，回到我身旁的座位；我便以最深的热情向她表示我对她演奏的欣喜。我的惊异我却一字不提，然而我的惊异是十足真实的；因为平日交谈里嗓音的某种微弱，或者毋宁说某种颤抖的不定，原使我预备着料想：她唱起来未必显出什么了不起的本领。
 
-她给满座的印象仿佛是电——而给着我自己的效果还要更多。我不知道怎样恰当地描述它。它一部分无疑出于浸透我的爱的情感；但主要出于我确信这位歌者的极端的敏感。艺术力所不及，不能给咏叹调或宣叙调配上比她的更炽烈的*表情*。她唱《奥泰罗》里那支浪漫曲的吐音——她在《卡普莱蒂》里给「*Sul mio sasso*」那些字所配的音——此刻还在我的记忆里鸣响。她的低音区绝对是奇迹。她的嗓音囊括整整三个八度，从女低音的D到女高音上的D；虽然力量足灌满圣卡洛剧院，却以最细的精确执行声乐作品里的每一重困难——上行的下行的音阶，收腔，或*花腔*。在《梦游女》的终曲里，她在这样的字句上造出一种极显著的效果：
+我们的谈话此刻长久，恳切，不断，全无保留。她叫我讲我生平早年的许多片段，屏息凝神听那叙述的每一个字。我什么也不隐瞒——觉得对她那信托的爱，我有权利什么也不隐瞒。受了她在年龄这一纤微问题上坦白的鼓舞，我以十足的坦率不但详陈我的许多小恶习，而且把那些道德上的、甚至肉体上的弱点作了全盘招认——披露这些需要高得多的勇气，因而是爱更可靠的凭证。我提到我大学时代的失检——我的挥霍——我的宴饮——我的债——我的调情。我甚至说到我曾一度烦恼过的一点轻微的痨咳——一种慢性的风湿——祖传痛风的一阵刺痛——末了，还有那麻烦而不便、却至今被小心隐瞒着的我的眼睛的弱点。
 
-啊！人间的思想万难企及
+「在后一点上，」拉朗太太笑着说，「你来招认，无疑是失算的；因为没有这招认，我想当然谁也不会指控你这桩罪。对了，」她继续说，「你可还记得——」说到这里我仿佛看见一片红晕，甚至透过屋里的幽暝，分明浮上她的面颊——「你可还记得，*我亲爱的朋友*，如今挂在我颈上的这只小小的助目的器具吗？」
 
-那充溢着我的欢愉。
-
-这里，模仿马利布兰，她改动贝利尼原句，让嗓音降到男高音的G，随即一个急转，打上高音谱表之上的G，跳过两个八度的间隔。
+她说话时，手指捻着那副双层观剧镜，正是它在剧院里把我搅得那样狼狈的那一副。
 
 ===Original===
 
@@ -427,13 +435,13 @@ As she spoke she twirled in her fingers the identical double eyeglass which had 
 
 ===Chinese===
 
-这些歌唱的奇迹之后，她从钢琴前起身，回到我身旁的座位；我便以最深的热情向她表示我对她演奏的欣喜。我的惊异我却一字不提，然而我的惊异是十足真实的；因为平日交谈里嗓音的某种微弱，或者毋宁说某种颤抖的不定，原使我预备着料想：她唱起来未必显出什么了不起的本领。
+「记得很清楚——唉！我记得它，」我叫道，把那只递镜给我看的纤手热烈地按住。它们构成一件复杂而华丽的玩物，錾花繁复，金银丝细巧，闪着珠宝的光；即使在不足的光里，我也忍不住看出那些珠宝价值极高。
 
-我们的谈话此刻长久，恳切，不断，全无保留。她叫我讲我生平早年的许多片段，屏息凝神听那叙述的每一个字。我什么也不隐瞒——觉得对她那信托的爱，我有权利什么也不隐瞒。受了她在年龄这一纤微问题上坦白的鼓舞，我以十足的坦率不但详陈我的许多小恶习，而且把那些道德上的、甚至肉体上的弱点作了全盘招认——披露这些需要高得多的勇气，因而是爱更可靠的凭证。我提到我大学时代的失检——我的挥霍——我的宴饮——我的债——我的调情。我甚至说到我曾一度烦恼过的一点轻微的痨咳——一种慢性的风湿——祖传痛风的一阵刺痛——末了，还有那麻烦而不便、却至今被小心隐瞒着的我的眼睛的弱点。
+「*好哇！我的朋友*，」她接着说，神气里带某种令我颇为惊异的郑重——「*好哇！我的朋友*，你恳切地求过我一样恩典，你高兴把它称作无价的。你要求过我，明天把我的手交给你。我倘若依从你的恳求——我还可以添一句，依从我自己胸膛的恳求——我岂不是有权利要求你还我一样极小——极小的谢礼？」
 
-「在后一点上，」拉朗太太笑着说，「你来招认，无疑是失算的；因为没有这招认，我想当然谁也不会指控你这桩罪。对了，」她继续说，「你可还记得——」说到这里我仿佛看见一片红晕，甚至透过屋里的幽暝，分明浮上她的面颊——「你可还记得，*我亲爱的朋友*，如今挂在我颈上的这只小小的助目的器具吗？」
+「说出来！」我叫道，那一股劲几乎招来全座的注意，若非他们的在场拦着，我早已狂喜地扑倒在她的脚前。「说出来，我的爱人，我的欧仁妮，我的亲亲！——说出来！——可是，唉！还没说出来，它已经答应了。」
 
-她说话时，手指捻着那副双层观剧镜，正是它在剧院里把我搅得那样狼狈的那一副。
+「那么你该克服，*我的朋友*，」她说，「为了你所爱的欧仁妮，克服你终于招认的这一点小小的弱点——这弱点，品性上的多过肉体上的——请相信我，它同你真实天性的高贵这样不相称——同你平日的性格的坦白这样不谐——倘若再容它支配下去，迟早必定把你卷进某一场很不愉快的窘事。你要为我的缘故克服这种做作——它引着你，如你自己承认的，对你的目力的衰弱作默认的或含蓄的否认。因为你实际上否认这衰弱，正由于你拒绝使用解救它的惯常的手段。那么你要明白我的意思：我要你戴眼镜：——啊，别响！——你已经答应戴它了，*为了我*。你要收下我此刻拿在手里的小玩物；它作为助目的器械固然绝妙，作为宝石却实在谈不上什么大价值。你看见，只消这样——或这样——小作改动，它便能以眼镜的形式配到眼睛上，或作单片眼镜揣在马甲口袋里。然而你既已答应*为了我*戴它，便是照前一种式样，并且习惯地戴。」
 
 ===Original===
 
@@ -447,13 +455,13 @@ Having planned all this, I immediately took leave, and went in search of Talbot,
 
 ===Chinese===
 
-「记得很清楚——唉！我记得它，」我叫道，把那只递镜给我看的纤手热烈地按住。它们构成一件复杂而华丽的玩物，錾花繁复，金银丝细巧，闪着珠宝的光；即使在不足的光里，我也忍不住看出那些珠宝价值极高。
+这一请求——我必须招认吗？——叫我困惑不浅。但与它相连的那个条件，自然使犹豫全然无从谈起。
 
-「*好哇！我的朋友*，」她接着说，神气里带某种令我颇为惊异的郑重——「*好哇！我的朋友*，你恳切地求过我一样恩典，你高兴把它称作无价的。你要求过我，明天把你的手给你。我倘若依从你的恳求——我还可以添一句，依从我自己胸膛的恳求——我岂不是有权利要求你还我一样极小——极小的谢礼？」
+「成了！」我叫道，使出那一刻所能凑起的全副热情。「成了——满心欢喜地议定。为了你，我牺牲一切情感。今夜我戴这只亲爱的单片镜，*当作*单片镜，戴在心口；但等那给我称你为妻的乐事的早晨最早的一线曙光，我就把它放到我的——放到我的鼻子上，此后永远戴着，照你指望的那一种少些浪漫、少些时行、然而肯定更有用处的形式。」
 
-「说出来！」我叫道，那一股劲几乎招来全座的注意，若非他们的在场拦着，我早已狂喜地扑倒在她的脚前。「说出来，我的爱人，我的欧仁妮，我的亲亲！——说出来！——可是，唉！还没说出来，它已经答应了。」
+此刻我们的谈话转到我们明天的种种安排的细节。塔尔博特，我从我的未婚妻那里得知，刚进了城。我要立刻去见他，雇一辆马车。晚会不到两点散不了；到两点，车要停在门口；趁宾客散去的纷乱，拉朗太太可以毫不惹眼地钻进去。然后我们去一位牧师的宅子，他将在那里等着；在那里成婚，丢下塔尔博特，取道往东方作一次短游；把时髦世界留在家里，随它对这桩事作它认为最好的评论。
 
-「那么你该克服，*我的朋友*，」她说，「为了你所爱的欧仁妮，克服你终于招认的这一点小小的弱点——这弱点，品性上的多过肉体上的——请相信我，它同你真实天性的高贵这样不相称——同你平日的性格的坦白这样不谐——倘若再容它支配下去，迟早必定把你卷进某一场很不愉快的窘事。你要为我的缘故克服这种做作——它引着你，如你自己承认的，对你的目力的衰弱作默认的或含蓄的否认。因为你实际上否认这衰弱，正由于你拒绝使用解救它的惯常的手段。那么你要明白我的意思：我要你戴眼镜：——啊，别响！——你已经答应戴它了，*为了我*。你要收下我此刻拿在手里的小玩物；它作为助目的器械固然绝妙，作为宝石却实在谈不上什么大价值。你看见，只消这样——或这样——小作改动，它便能以眼镜的形式配到眼睛上，或作单片眼镜揣在马甲口袋里。然而你既已答应*为了我*戴它，便是照前一种式样，并且习惯地戴。」
+这一切计划停当，我立刻告辞，去找塔尔博特；但半路上我忍不住走进一家旅店，为着细看那枚小像；这我是靠那副眼镜的强力办到的。那面容美得惊人！那双又大又亮的眼睛！——那希腊人的骄傲的鼻子！——那深色的丰盈的卷发！——「啊！」我得意地对自己说，「这当真是我爱人的活的画像！」我翻过背面，发现了几个字——「欧仁妮·拉朗——年二十七岁零七个月。」
 
 ===Original===
 
@@ -467,13 +475,13 @@ It was now nearly if not altogether daylight; and, as I gazed, enraptured, at th
 
 ===Chinese===
 
-这一请求——我必须招认吗？——叫我困惑不浅。但与它相连的那个条件，自然使犹豫全然无从谈起。
+我在家里找到了塔尔博特，立刻把我交的好运告诉他。他当然声称惊异到极点，却由衷地祝贺我，并把他的权力之内的每一种帮助都捧出来。一句话，我们原原本本把计划实行了；凌晨两点——行礼之后整十分钟——我发觉自己在一辆密闭的车里，同拉朗太太——我该说，同辛普森太太——一路飞快地出城，朝东北偏北、再偏北的方向。
 
-「成了！」我叫道，使出那一刻所能凑起的全副热情。「成了——满心欢喜地议定。为了你，我牺牲一切情感。今夜我戴这只亲爱的单片镜，*当作*单片镜，戴在心口；但等那给我称你为妻的乐事的早晨最早的一线曙光，我就把它放到我的——放到我的鼻子上，此后永远戴着，照你指望的那一种少些浪漫、少些时行、然而肯定更有用处的形式。」
+塔尔博特替我们作了决定：既然我们要彻夜不睡，第一站便在C——歇脚——一座离城二十英里的村子，在那里吃一顿早茶，略作休息，再上路。因此四点整，马车停在主要客栈的门口。我把我的爱妻搀下车，吩咐立刻开早饭。这期间我们被引进一间小客厅，坐了下来。
 
-此刻我们的谈话转到我们明天的种种安排的细节。塔尔博特，我从我的未婚妻那里得知，刚进了城。我要立刻去见他，雇一辆马车。晚会不到两点散不了；到两点，车要停在门口；趁宾客散去的纷乱，拉朗太太可以毫不惹眼地钻进去。然后我们去一位牧师的宅子，他将在那里等着；在那里成婚，丢下塔尔博特，取道往东方作一次短游；把时髦世界留在家里，随它对这桩事作它认为最好的评论。
+此刻差不多——即便不是全然——天亮了；当我狂喜地望着身旁的天使，一个奇特的念头忽然钻进我的脑袋：这当真是我同拉朗太太那出名的可爱相识以来，头一回在白天近近地端详那可爱的时刻。
 
-这一切计划停当，我立刻告辞，去找塔尔博特；但半路上我忍不住走进一家旅店，为着细看那枚小像；这我是靠那副眼镜的强力办到的。那面容美得惊人！那双又大又亮的眼睛！——那希腊人的骄傲的鼻子！——那深色的丰盈的卷发！——「啊！」我得意地对自己说，「这当真是我爱人的活的画像！」我翻过背面，发现了几个字——「欧仁妮·拉朗——年二十七岁零七个月。」
+「此刻呢，*我的朋友*，」她说，拉起我的手，打断这一串回想，「此刻呢，*我亲爱的朋友*，既然我们已经牢不可解地结成一体——既然我已依从你热烈的恳求，履行了我们约定的我这一半——我想你没有忘记，你也有一件小小的恩惠要施与——一句你存心要守的小小的诺言。啊！让我看看！让我想想！对，你昨晚对欧仁妮许下的那亲爱的诺言的确切字句，我容易得很就记起来了。听着！你当时说：『成了！——满心欢喜地议定！为了你，我牺牲一切情感。今夜我戴这只亲爱的单片镜，当作单片镜，戴在心口；但等那给我称你为妻的殊荣的早晨最早的一线曙光，我就把它放到我的——放到我的鼻子上，此后永远戴着，照你指望的那一种少些浪漫、少些时行、然而肯定更有用处的形式。』这些是原话，我亲爱的丈夫，是不是？」
 
 ===Original===
 
@@ -487,13 +495,13 @@ Now I have already said that Madame Eugénie Lalande﻿—that is to say, Simpso
 
 ===Chinese===
 
-我在家里找到了塔尔博特，立刻把我交的好运告诉他。他当然声称惊异到极点，却由衷地祝贺我，并把他的权力之内的每一种帮助都捧出来。一句话，我们原原本本把计划实行了；凌晨两点——行礼之后整十分钟——我发觉自己在一辆密闭的车里，同拉朗太太——我该说，同辛普森太太——一路飞快地出城，朝东北偏北、再偏北的方向。
+「是原话，」我说；「你的记性极好；而且，我的美丽的欧仁妮，我绝没有想躲避履行它们所含的那桩小小的诺言的意思。瞧！看哪！它们戴上正合适——不是吗？」说到这里，我把那镜子安成眼镜的寻常样式，小心翼翼按到适当的位置上；而辛普森太太，扶正她的便帽，抱起两臂，直挺挺坐在椅子里，带着几分僵硬古板——实在说，带着几分有失庄严的姿态。
 
-塔尔博特替我们作了决定：既然我们要彻夜不睡，第一站便在C——歇脚——一座离城二十英里的村子，在那里吃一顿早茶，略作休息，再上路。因此四点整，马车停在主要客栈的门口。我把我的爱妻搀下车，吩咐立刻开早饭。这期间我们被引进一间小客厅，坐了下来。
+「我的天老爷！」我叫道，几乎就在镜框落到我鼻子上的那一刻——「*哎呀*，我的天老爷！——怎么，这副镜子*究竟*是怎么回事？」说着赶紧摘下来，用一块绸手帕细细擦了，重新戴上。
 
-此刻差不多——即便不是全然——天亮了；当我狂喜地望着身旁的天使，一个奇特的念头忽然钻进我的脑袋：这当真是我同拉朗太太那出名的可爱相识以来，头一回在白天近近地端详那可爱的时刻。
+但倘若头一回发生的事叫我吃惊，那么第二回，这吃惊便升成了骇异；而这骇异是深极——是极至——实在可以说是可怕的。以一切丑陋事物的名义，这是什么意思？我能信我的眼睛吗？——*能*吗？——问题在这里。那是——那是——那*胭脂*吗？而那些——那些——那些是*皱纹*，在欧仁妮·拉朗的脸上？而哦！朱庇特，还有大大小小每一位神祇！——什么——什么——什么——*什么*成了她的牙齿？我把眼镜狠狠摔在地上，一跃而起，直挺挺立在地板中央，面对辛普森太太，两臂叉腰，龇着牙，口吐白沫，但同时被恐怖与愤怒弄得全然说不出话。
 
-「此刻呢，*我的朋友*，」她说，拉起我的手，打断这一串回想，「此刻呢，*我亲爱的朋友*，既然我们已经牢不可解地结成一体——既然我已依从你热烈的恳求，履行了我们约定的我这一半——我想你没有忘记，你也有一件小小的恩惠要施与——一句你存心要守的小小的诺言。啊！让我看看！让我想想！对，你昨晚对欧仁妮许下的那亲爱的诺言的确切字句，我容易得很就记起来了。听着！你当时说：「成了！——满心欢喜地议定！为了你，我牺牲一切情感。今夜我戴这只亲爱的单片镜，当作单片镜，戴在心口；但等那给我称你为妻的殊荣的早晨最早的一线曙光，我就把它放到我的——放到我的鼻子上，此后永远戴着，照你指望的那一种少些浪漫、少些时行、然而肯定更有用处的形式。」这些是原话，我亲爱的丈夫，是不是？」
+此刻我早已说过：欧仁妮·拉朗太太——该说辛普森太太——英语说得比写的好不了多少；由于这个缘故，寻常场合她从来正当地不作说英语的尝试。但愤怒会把一位太太赶到任何极端；在眼前的例子里，它把辛普森太太赶到一个极不寻常的极端：试图用一种她并不全懂的语言进行一场谈话。
 
 ===Original===
 
@@ -523,29 +531,11 @@ Now I have already said that Madame Eugénie Lalande﻿—that is to say, Simpso
 
 ===Chinese===
 
-「是原话，」我说；「你的记性极好；而且，我的美丽的欧仁妮，我绝没有想躲避履行它们所含的那桩小小的诺言的意思。瞧！看哪！它们戴上正合适——不是吗？」说到这里，我把那镜子安成眼镜的寻常样式，小心翼翼按到适当的位置上；而辛普森太太，扶正她的便帽，抱起两臂，直挺挺坐在椅子里，带着几分僵硬古板——实在说，带着几分有失庄严的姿态。
-
-「我的天老爷！」我叫道，几乎就在镜框落到我鼻子上的那一刻——「*哎呀*，我的天老爷！——怎么，这副镜子*究竟*是怎么回事？」说着赶紧摘下来，用一块绸手帕细细擦了，重新戴上。
-
-但倘若头一回发生的事叫我吃惊，那么第二回，这吃惊便升成了骇异；而这骇异是深极——是极至——实在可以说是可怕的。以一切丑陋事物的名义，这是什么意思？我能信我的眼睛吗？——*能*吗？——问题在这里。那是——那是——那*胭脂*吗？而那些——那些——那些是*皱纹*，在欧仁妮·拉朗的脸上？而哦！朱庇特，还有大大小小每一位神祇！——什么——什么——什么——*什么*成了她的牙齿？我把眼镜狠狠摔在地上，一跃而起，直挺挺立在地板中央，面对辛普森太太，两臂叉腰，龇着牙，口吐白沫，但同时被恐怖与愤怒弄得全然说不出话。
-
-此刻我早已说过：欧仁妮·拉朗太太——该说辛普森太太——英语说得比写的好不了多少；由于这个缘故，寻常场合她从来正当地不作说英语的尝试。但愤怒会把一位太太赶到任何极端；在眼前的例子里，它把辛普森太太赶到一个极不寻常的极端：试图用一种她并不全懂的语言进行一场谈话。
-
-===Original===
-
-“Yes,” she replied, leaning fully back in her chair, and stretching out her lower limbs at great length; “yes, Moissart, and Voissart, and Croissart, and Froissart. But Monsieur Froissart, he vas von *ver* big vat you call fool﻿—he vas von ver great big donce like yourself﻿—for he lef *la belle France* for come to dis stupide Amérique﻿—and ven he get here he went and ave von *ver* stupide, von *ver*, *ver* stupide sonn, so I hear, dough I not yet av ad de plaisir to meet vid him﻿—neither me nor my companion, de Madame Stephanie Lalande. He is name de Napoleon Bonaparte Froissart, and I suppose you say dat *dat*, too, is not von *ver* respectable name.”
-
-Either the length or the nature of this speech, had the effect of working up Mrs. Simpson into a very extraordinary passion indeed; and as she made an end of it, with great labor, she jumped up from her chair like somebody bewitched, dropping upon the floor an entire universe of bustle as she jumped. Once upon her feet, she gnashed her gums, brandished her arms, rolled up her sleeves, shook her fist in my face, and concluded the performance by tearing the cap from her head, and with it an immense wig of the most valuable and beautiful black hair, the whole of which she dashed upon the ground with a yell, and there trammpled and danced a fandango upon it, in an absolute ecstasy and agony of rage.
-
-Meantime I sank aghast into the chair which she had vacated. “Moissart and Voissart!” I repeated, thoughtfully, as she cut one of her pigeon-wings, and “Croissart and Froissart!” as she completed another﻿—“Moissart and Voissart and Croissart and Napoleon Bonaparte Froissart!﻿—why, you ineffable old serpent, that’s *me*﻿—that’s *me*﻿—d’ye hear? that’s *me*”﻿—here I screamed at the top of my voice﻿—“that’s *me‑e‑e*! *I* am Napoleon Bonaparte Froissart! and if I havn’t married my great, great, grandmother, I wish I may be everlastingly confounded!”
-
-===Chinese===
-
-「外尔，莫西厄先生，」她说，显然十分惊愕地把我打量了好一会儿——「外尔，莫西厄先生？——还有瓦当？——瓦德马当？你跳的是圣维特斯舞吗？要是不合我的意，你为什么花钱买口袋里的猪？」
+「喂，莫西厄先生，」她说，显然十分惊愕地把我打量了好一会儿——「喂，莫西厄先生？——那又怎样？——到底怎么回事？你跳的是圣维特斯舞吗？要是不合我的意，你为什么花钱买口袋里的猪？」
 
 「你这贱货！」我说，喘了口气——「你——你——你这作恶的老妖婆！」
 
-「阿格？——欧雷？——我并没有那么老，到底！我一天也不比八十二多！」
+「妖婆？——老？——我并没有那么老，到底！我一天也不比八十二多！」
 
 「八十二！」我脱口喊道，踉跄着退到墙边——「八十二万个狒狒！小像上写着二十七岁零七个月！」
 
@@ -553,7 +543,7 @@ Meantime I sank aghast into the chair which she had vacated. “Moissart and Voi
 
 「穆瓦萨尔！」我说。
 
-「对，穆瓦萨尔，」她说，学着我的发音——说实话，我的发音实在不高明——「还有瓦当？你*知道*穆瓦萨尔什么？」
+「对，穆瓦萨尔，」她说，学着我的发音——说实话，我的发音实在不高明——「那又怎样？你*知道*穆瓦萨尔什么？」
 
 「什么也不知道，你老怪物！——关于他我一无所知；只是从前有过一个那样的祖先。」
 
@@ -567,11 +557,11 @@ Meantime I sank aghast into the chair which she had vacated. “Moissart and Voi
 
 ===Original===
 
-Madame Eugénie Lalande, quasi Simpson﻿—formerly Moissart﻿—was, in sober fact, my great, great, grandmother. In her youth she had been beautiful, and even at eighty-two, retained the majestic height, the sculptural contour of head, the fine eyes and the Grecian nose of her girlhood. By the aid of these, of pearl-powder, of rouge, of false hair, false teeth, and false tournure, as well as of the most skilful modistes of Paris, she contrived to hold a respectable footing among the beauties *en peu passées* of the French metropolis. In this respect, indeed, she might have been regarded as little less than the equal of the celebrated Ninon De L’Enclos.
+“Yes,” she replied, leaning fully back in her chair, and stretching out her lower limbs at great length; “yes, Moissart, and Voissart, and Croissart, and Froissart. But Monsieur Froissart, he vas von *ver* big vat you call fool﻿—he vas von ver great big donce like yourself﻿—for he lef *la belle France* for come to dis stupide Amérique﻿—and ven he get here he went and ave von *ver* stupide, von *ver*, *ver* stupide sonn, so I hear, dough I not yet av ad de plaisir to meet vid him﻿—neither me nor my companion, de Madame Stephanie Lalande. He is name de Napoleon Bonaparte Froissart, and I suppose you say dat *dat*, too, is not von *ver* respectable name.”
 
-She was immensely wealthy, and being left, for the second time, a widow without children, she bethought herself of my existence in America, and for the purpose of making me her heir, paid a visit to the United States, in company with a distant and exceedingly lovely relative of her second husband’s﻿—a Madame Stephanie Lalande.
+Either the length or the nature of this speech, had the effect of working up Mrs. Simpson into a very extraordinary passion indeed; and as she made an end of it, with great labor, she jumped up from her chair like somebody bewitched, dropping upon the floor an entire universe of bustle as she jumped. Once upon her feet, she gnashed her gums, brandished her arms, rolled up her sleeves, shook her fist in my face, and concluded the performance by tearing the cap from her head, and with it an immense wig of the most valuable and beautiful black hair, the whole of which she dashed upon the ground with a yell, and there trammpled and danced a fandango upon it, in an absolute ecstasy and agony of rage.
 
-At the opera, my great, great, grandmother’s attention was arrested by my notice; and, upon surveying me through her eyeglass, she was struck with a certain family resemblance to herself. Thus interested, and knowing that the heir she sought was actually in the city, she made inquiries of her party respecting me. The gentleman who attended her knew my person, and told her who I was. The information thus obtained induced her to renew her scrutiny; and this scrutiny it was which so emboldened me that I behaved in the absurd manner already detailed. She returned my bow, however, under the impression that, by some odd accident, I had discovered her identity. When, deceived by my weakness of vision, and the arts of the toilet, in respect to the age and charms of the strange lady, I demanded so enthusiastically of Talbot who she was, he concluded that I meant the younger beauty, as a matter of course, and so informed me, with perfect truth, that she was “the celebrated widow, Madame Lalande.”
+Meantime I sank aghast into the chair which she had vacated. “Moissart and Voissart!” I repeated, thoughtfully, as she cut one of her pigeon-wings, and “Croissart and Froissart!” as she completed another﻿—“Moissart and Voissart and Croissart and Napoleon Bonaparte Froissart!﻿—why, you ineffable old serpent, that’s *me*﻿—that’s *me*﻿—d’ye hear? that’s *me*”﻿—here I screamed at the top of my voice﻿—“that’s *me‑e‑e*! *I* am Napoleon Bonaparte Froissart! and if I havn’t married my great, great, grandmother, I wish I may be everlastingly confounded!”
 
 ===Chinese===
 
@@ -583,7 +573,11 @@ At the opera, my great, great, grandmother’s attention was arrested by my noti
 
 ===Original===
 
-In the street, next morning, my great, great, grandmother encountered Talbot, an old Parisian acquaintance; and the conversation, very naturally turned upon myself. My deficiencies of vision were then explained; for these were notorious, although I was entirely ignorant of their notoriety, and my good old relative discovered, much to her chagrin, that she had been deceived in supposing me aware of her identity, and that I had been merely making a fool of myself in making open love, in a theatre, to an old woman unknown. By way of punishing me for this imprudence, she concocted with Talbot a plot. He purposely kept out of my way to avoid giving me the introduction. My street inquiries about “the lovely widow, Madame Lalande,” were supposed to refer to the younger lady, of course, and thus the conversation with the three gentlemen whom I encountered shortly after leaving Talbot’s hotel will be easily explained, as also their allusion to Ninon De L’Enclos. I had no opportunity of seeing Madame Lalande closely during daylight; and, at her musical soirée, my silly weakness in refusing the aid of glasses effectually prevented me from making a discovery of her age. When “Madame Lalande” was called upon to sing, the younger lady was intended; and it was she who arose to obey the call; my great, great, grandmother, to further the deception, arising at the same moment and accompanying her to the piano in the main drawing-room. Had I decided upon escorting her thither, it had been her design to suggest the propriety of my remaining where I was; but my own prudential views rendered this unnecessary. The songs which I so much admired, and which so confirmed my impression of the youth of my mistress, were executed by Madame Stephanie Lalande. The eyeglass was presented by way of adding a reproof to the hoax﻿—a sting to the epigram of the deception. Its presentation afforded an opportunity for the lecture upon affectation with which I was so especially edified. It is almost superfluous to add that the glasses of the instrument, as worn by the old lady, had been exchanged by her for a pair better adapted to my years. They suited me, in fact, to a T.
+Madame Eugénie Lalande, quasi Simpson﻿—formerly Moissart﻿—was, in sober fact, my great, great, grandmother. In her youth she had been beautiful, and even at eighty-two, retained the majestic height, the sculptural contour of head, the fine eyes and the Grecian nose of her girlhood. By the aid of these, of pearl-powder, of rouge, of false hair, false teeth, and false tournure, as well as of the most skilful modistes of Paris, she contrived to hold a respectable footing among the beauties *en peu passées* of the French metropolis. In this respect, indeed, she might have been regarded as little less than the equal of the celebrated Ninon De L’Enclos.
+
+She was immensely wealthy, and being left, for the second time, a widow without children, she bethought herself of my existence in America, and for the purpose of making me her heir, paid a visit to the United States, in company with a distant and exceedingly lovely relative of her second husband’s﻿—a Madame Stephanie Lalande.
+
+At the opera, my great, great, grandmother’s attention was arrested by my notice; and, upon surveying me through her eyeglass, she was struck with a certain family resemblance to herself. Thus interested, and knowing that the heir she sought was actually in the city, she made inquiries of her party respecting me. The gentleman who attended her knew my person, and told her who I was. The information thus obtained induced her to renew her scrutiny; and this scrutiny it was which so emboldened me that I behaved in the absurd manner already detailed. She returned my bow, however, under the impression that, by some odd accident, I had discovered her identity. When, deceived by my weakness of vision, and the arts of the toilet, in respect to the age and charms of the strange lady, I demanded so enthusiastically of Talbot who she was, he concluded that I meant the younger beauty, as a matter of course, and so informed me, with perfect truth, that she was “the celebrated widow, Madame Lalande.”
 
 ===Chinese===
 
@@ -595,10 +589,20 @@ In the street, next morning, my great, great, grandmother encountered Talbot, an
 
 ===Original===
 
+In the street, next morning, my great, great, grandmother encountered Talbot, an old Parisian acquaintance; and the conversation, very naturally turned upon myself. My deficiencies of vision were then explained; for these were notorious, although I was entirely ignorant of their notoriety, and my good old relative discovered, much to her chagrin, that she had been deceived in supposing me aware of her identity, and that I had been merely making a fool of myself in making open love, in a theatre, to an old woman unknown. By way of punishing me for this imprudence, she concocted with Talbot a plot. He purposely kept out of my way to avoid giving me the introduction. My street inquiries about “the lovely widow, Madame Lalande,” were supposed to refer to the younger lady, of course, and thus the conversation with the three gentlemen whom I encountered shortly after leaving Talbot’s hotel will be easily explained, as also their allusion to Ninon De L’Enclos. I had no opportunity of seeing Madame Lalande closely during daylight; and, at her musical soirée, my silly weakness in refusing the aid of glasses effectually prevented me from making a discovery of her age. When “Madame Lalande” was called upon to sing, the younger lady was intended; and it was she who arose to obey the call; my great, great, grandmother, to further the deception, arising at the same moment and accompanying her to the piano in the main drawing-room. Had I decided upon escorting her thither, it had been her design to suggest the propriety of my remaining where I was; but my own prudential views rendered this unnecessary. The songs which I so much admired, and which so confirmed my impression of the youth of my mistress, were executed by Madame Stephanie Lalande. The eyeglass was presented by way of adding a reproof to the hoax﻿—a sting to the epigram of the deception. Its presentation afforded an opportunity for the lecture upon affectation with which I was so especially edified. It is almost superfluous to add that the glasses of the instrument, as worn by the old lady, had been exchanged by her for a pair better adapted to my years. They suited me, in fact, to a T.
+
+===Chinese===
+
+第二天早晨在街上，我的曾曾祖母遇见塔尔博特——一位巴黎的老相识；话头自然转到我的身上。我的目力的缺陷那时得到了说明；这些缺陷原是人所共知的，虽然我全然不知道它们的出名；我那位好心的老亲戚大为懊恼地发现：她错了，她以为我已知道她的身份，其实我不过是在剧院里向一个不相识的老太太公开求爱，出尽自己的洋相。为惩罚我这桩轻率，她同塔尔博特合谋了一个圈套。他故意躲开我，不给引见。我在街上打听「可爱的寡妇，拉朗太太」，自然被当作指那位年轻些的；于是我离开塔尔博特的旅店不久遇见的那三位绅士的谈话，便容易解释了，他们提到妮侬·德·朗克洛，也一样。白天我没有机会近近地看拉朗太太；在她的音乐晚会上，我拒绝眼镜之助的那点愚蠢的弱点，有效地阻止我发现她的年龄。有人请「拉朗太太」唱歌时，指的是那位年轻的；起身应召的正是她；我的曾曾祖母为助成这场骗局，也同时起身，陪她到主要客厅的钢琴那里。倘若我决意护送她过去，她原打算劝我就地安坐；但我自己那点审慎的打算省了她的麻烦。我那样叹赏、那样加固我对我情人的年轻之感的那些歌，是斯特凡妮·拉朗太太唱的。那副观剧镜的赠送，是给这场恶作剧添一条责备——给这桩戏谑的警句添一根刺。赠送它给了我听那番关于做作的训诫的机会，那训诫把我教诲得格外透彻。几乎无须补一句：那器械的玻璃，老太太戴的时候，早已换过一副更适合我的年岁的。它们事实上同我配得再合适没有。
+
+===Original===
+
 The clergyman, who merely pretended to tie the fatal knot, was a boon companion of Talbot’s, and no priest. He was an excellent “whip,” however; and having doffed his cassock to put on a greatcoat, he drove the hack which conveyed the “happy couple” out of town. Talbot took a seat at his side. The two scoundrels were thus “in at the death,” and through a half-open window of the back parlor of the inn, amused themselves in grinning at the denouement of the drama. I believe I shall be forced to call them both out.
 
 Nevertheless, I am not the husband of my great, great, grandmother; and this is a reflection which affords me infinite relief;﻿—but I *am* the husband of Madame Lalande﻿—of Madame Stephanie Lalande﻿—with whom my good old relative, besides making me her sole heir when she dies﻿—if she ever does﻿—has been at the trouble of concocting me a match. In conclusion: I am done forever with billets doux, and am never to be met without **spectacles**.
 
 ===Chinese===
 
-第二天早晨在街上，我的曾曾祖母遇见塔尔博特——一位巴黎的老相识；话头自然转到我的身上。我的目力的缺陷那时得到了说明；这些缺陷原是人所共知的，虽然我全然不知道它们的出名；我那位好心的老亲戚大为懊恼地发现：她错了，她以为我已知道她的身份，其实我不过是在剧院里向一个不相识的老太太公开求爱，出尽自己的洋相。为惩罚我这桩轻率，她同塔尔博特合谋了一个圈套。他故意躲开我，不给引见。我在街上打听「可爱的寡妇，拉朗太太」，自然被当作指那位年轻些的；于是我离开塔尔博特的旅店不久遇见的那三位绅士的谈话，便容易解释了，他们提到妮侬·德·朗克洛，也一样。白天我没有机会近近地看拉朗太太；在她的音乐晚会上，我拒绝眼镜之助的那点愚蠢的弱点，有效地阻止我发现她的年龄。有人请「拉朗太太」唱歌时，指的是那位年轻的；起身应召的正是她；我的曾曾祖母为助成这场骗局，也同时起身，陪她到主要客厅的钢琴那里。倘若我决意护送她过去，她原打算劝我就地安坐；但我自己那点审慎的打算省了她的麻烦。我那样叹赏、那样加固我对我情人的年轻之感的那些歌，是斯特凡妮·拉朗太太唱的。那副观剧镜的赠送，是给这场恶作剧添一条责备——给这桩戏谑的警句添一根刺。赠送它给了我听那番关于做作的训诫的机会，那训诫把我教诲得格外透彻。几乎无须补一句：那器械的玻璃，老太太戴的时候，早已换过一副更适合我的年岁的。它们事实上同我配得再合适没有。
+那位牧师压根不是什么神父，不过是塔尔博特的一名酒肉朋友，装模作样替我们系上那道致命的姻缘结罢了。不过，他倒是位极高明的「御手」；他脱下法衣、换上大衣，亲自赶着那辆载着「佳偶」出城的马车。塔尔博特就坐在他身旁。于是这两个恶棍「亲眼看着好戏落幕」，透过客栈后客厅那扇半开的窗户，饶有兴致地咧着嘴欣赏这出戏的结局。我想，我怕是不得不向他们俩双双下战书了。
+
+尽管如此，我终究不是我曾曾祖母的丈夫；一想到这一点，我便如释重负；——但我*确实*是拉朗太太的丈夫——是斯特凡妮·拉朗太太的丈夫——我那位好心的老亲戚除了指定我作她百年之后的唯一继承人（倘若她真有百年之后的话），还特意费心替我撮合了这门亲事。总而言之：我从此永远戒绝情书，而且绝不摘下**眼镜**出门见人。

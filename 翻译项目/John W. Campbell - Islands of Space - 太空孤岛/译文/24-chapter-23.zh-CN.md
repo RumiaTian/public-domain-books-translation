@@ -44,7 +44,7 @@ Morey lowered his book and looked at Arcot. "And just what have you been so busy
 "They located the negative charges on one ship and the positive charges on the one next to it. Their mutual attraction pulled them toward each other. As they got closer, the charges arced across, heating and fusing the two ships. But they still had enough motion toward each other to crash.
 
 ===Chinese===
-"你能想象如果一艘飞船带负电、旁边那艘带正电会发生什么吗！静电力的大小是惊人的！如果你在北极放两盎司带正电的铁离子，在南极放等量的带负氯离子，即使隔了那么远的距离，引力也能达到三百六十吨！
+"你能想象如果一艘飞船带负电、旁边那艘带正电会发生什么吗！静电力的大小是惊人的！如果你在北极放两盎司带正电的铁离子，在南极放等量的带负电的氯离子，即使隔了那么远的距离，引力也能达到三百六十吨！
 
 "他们把负电荷放在一艘飞船上，正电荷放在相邻的飞船上。两者之间的相互吸引使它们向彼此靠近。靠得越近，电荷之间就形成电弧，加热并熔化了两艘飞船。但它们仍然有足够的动量继续冲撞。
 
@@ -174,7 +174,7 @@ When the conference was ended, Arcot and his friends returned to their ship. Tor
 ===Chinese===
 会议结束后，阿科特和他的朋友们回到了飞船。托洛斯在气闸外等着他们。
 
-"About how soon you leave?"他用英语问道。
+"你们大概多久出发？"他用英语问道。
 
 "呃——明天，"阿科特惊讶地说。"你在练习我们的语言？"
 
@@ -206,7 +206,7 @@ The next day, amid great ceremony, the first of the new Nansalian ships came fro
 
 "准备好了吗，托洛斯？"阿科特咧嘴笑道。
 
-"Ready, Arcot. The sooner the better!"他用那口独特口音的英语说道。
+"完全没问题，阿科特。越快越好！"他用那口独特口音的英语说道。
 
 ===Original===
 Five hours saw them out of the galaxy. Twelve hours more, and they were heading for home at full speed, well out in space.
@@ -216,7 +216,7 @@ The Home Galaxy was looming large when they next stopped for observation. Old Th
 They were going home!
 
 ===Chinese===
-五个小时后他们飞出了银河系。又过了十二个小时，他们已经在太空深处全速朝家的方向飞去。
+五个小时后他们飞出了这个星系。又过了十二个小时，他们已经在太空深处全速朝家的方向飞去。
 
 当他们再次停下观察时，本星系已经在眼前变得巨大。老萨拉诺给他们指的路完全正确！
 

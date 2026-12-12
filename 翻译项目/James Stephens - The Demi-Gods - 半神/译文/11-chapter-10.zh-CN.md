@@ -16,7 +16,7 @@ For Mac Cann and his daughter there was no longer any strangeness in their compa
 
 我们邻人身上当真有一头狼吗？我们看见的正是我们自己，我们的眼睛朝四面八方投射出自己的影像；我们若怀着恐惧去看，所见的一切便狰狞可怖；我们若怀着爱去看，那么沟渠和牢狱里也会向我们映现天国的颜色。我们永远在彼此身上凭空造作；我们把自己的罪孽四处播撒，管它们叫邻人；那让我们把自己的美德播撒出去，为自己筑一座居住的城吧。
 
-对麦克·坎恩和他女儿来说，同伴身上再也不再有丝毫生分之处了。随着昼夜交替，随着旅途上言谈与行止彼此补足，他们每一个都开始从肉体的伪装里舒展开来，没过多久，他们中随便哪一个都能向一位好奇的陌生人介绍其余几位，就习性心思而言，说出份内相当确切的情报来。
+对麦克·坎恩和他女儿来说，同伴身上再也没有丝毫生分之处了。随着昼夜交替，随着旅途上言谈与行止彼此补足，他们每一个都开始从肉体的伪装里舒展开来，没过多久，他们中随便哪一个都能向一位好奇的陌生人介绍其余几位，就习性心思而言，说出份内相当确切的情报来。
 
 ===Original===
 What conversations they had engaged in! Sitting now by a hedge close to a tiny chaotic village, compact of ugliness and stupidity, now at twilight as they camped in a disused quarry, leaning their shoulders against great splintered rocks, and hearing no sound but the magnified, slow trickle of water and the breeze that sung or screamed against a razor edge of rock; or lying on the sheltered side of a pit of potatoes, they stared at the moon as she sailed on her lonely voyages, or watched the stars that glanced and shone from the drifting clouds; and as they lifted their eyes to these sacred voyagers in whose charge is the destiny of man they lifted their minds also and adored mutely that mind of which these are the thoughts made visible.

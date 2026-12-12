@@ -34,7 +34,7 @@ A new gale of laughter from towering captors all around me. It hushed suddenly a
 
 “我没有心上人。”我顶了一句，想把嗓门装得像个老兵。可他笑得更响了。
 
-“听见没有，弟兄们？”他冲押送队里其他人喊道，“这个小家伙压根儿没过心上人。”他们把咯咯的哄笑同他的笑声搅作一处，我直后悔自己开了口。他们把我的话翻来覆去地学，还添上奚落和哄笑。我皱紧眉头，忍住不哭。这时正是黄昏，一天里最叫人心里发堵的时辰。我们被押着往回走了好几里地，到了一座小镇上什么后备集结的所在。
+“听见没有，弟兄们？”他冲押送队里其他人喊道，“这个小家伙压根儿没有过心上人。”他们把咯咯的哄笑同他的笑声搅作一处，我直后悔自己开了口。他们把我的话翻来覆去地学，还添上奚落和哄笑。我皱紧眉头，忍住不哭。这时正是黄昏，一天里最叫人心里发堵的时辰。我们被押着往回走了好几里地，到了一座小镇上什么后备集结的所在。
 
 “这回真是从摇篮里抓兵了，”高大的蓝衣骑兵正对撞见的熟人说，“这个小毛头——他居然说没有心上人！”
 
@@ -84,8 +84,6 @@ There he left me. I could hear him talking to someone in the next room. There wa
 
 他把我撂在那里。我听得见他在隔壁屋里同什么人说话。有一扇窗，我本可以打那儿爬出去。可是天黑，我又累、又饿、又难受，还没满十五岁。要我一路杀回去，穿过格兰特、谢尔曼和其余那些北军，是办不到的。我原地等着，一直等到中士开了门，说：“到这边来，威基特。”
 
----
-
 ===Original===
 
 The front room was lighted by one candle, stuck in its own grease on a table. There sat a tall, gray officer with a chaplain’s cross for insignia. He was eating supper—bread, bacon and coffee. My eyes must have been wolfish, for he asked if I’d have some. I took enough to make a sandwich, and thanked him kindly. Then the chaplain said, “My boy, is it true what Sergeant Jaeger heard? That you’re only a child, and never had a sweetheart?”
@@ -98,7 +96,7 @@ I stuck my chin out and stood up straight. The Yankees must be worse than all ou
 
 ===Chinese===
 
-前屋点着一支蜡烛照明，蜡烛插在桌上自己凝出的一摊蜡油里。屋里坐着一位高个子、头发花白的军官，徽记是随军牧师的十字。他正在吃晚饭——面包、咸肉，还有咖啡。我的眼神想必饿狼似的，因为他问我要不要吃一点。我拿了够做一个三明治的分量，诚恳地道了谢。随后随军牧师开了口：“孩子，杰格中士（Sergeant Jaeger）听来的话是真的吗？说你不过是个娃娃，还从来没过心上人？”
+前屋点着一支蜡烛照明，蜡烛插在桌上自己凝出的一摊蜡油里。屋里坐着一位高个子、头发花白的军官，徽记是随军牧师的十字。他正在吃晚饭——面包、咸肉，还有咖啡。我的眼神想必饿狼似的，因为他问我要不要吃一点。我拿了够做一个三明治的分量，诚恳地道了谢。随后随军牧师开了口：“孩子，杰格中士（Sergeant Jaeger）听来的话是真的吗？说你不过是个娃娃，还从来没有过心上人？”
 
 我扬起下巴，站得笔直。要是连他们中间的传道人都拿这种事打趣，那北军只怕比我们南方所有的主笔和演说家骂的还要坏。“长官，”我说，把嗓音沉在胸腔里，“这可不关您的事。”
 
@@ -144,7 +142,7 @@ I swallowed the last bite of bacon, and shook my head. “I’ll escape,” I an
 
 ===Chinese===
 
-“只起誓你说的从没过心上人这话是真的。”他说，我便起了誓。随军牧师把书收起来，望向杰格中士。
+“只起誓你说的从来没有过心上人这话是真的。”他说，我便起了誓。随军牧师把书收起来，望向杰格中士。
 
 “我心里有个声音说，我们缺的帮手这回有了——这帮手在我们自家队伍里，原是求不稳的。”他说。“照应好这孩子，没了他，我们就全完了。”
 
@@ -192,7 +190,7 @@ I saw a straight, narrow-cut nose, a mouth that must be very red to be so darkly
 
 “有人叫我睡在这儿的，夫人。”我说。“这是您的家吗？”
 
-“是，”她悄声说，“这是我的家。”她在床沿坐下。她的手从我脸上挪到我肩上，那手劲同杰格中士的一样大。“你叫科尔·威基特。你是个勇敢的士兵，可你从来没过心上人。”
+“是，”她悄声说，“这是我的家。”她在床沿坐下。她的手从我脸上挪到我肩上，那手劲同杰格中士的一样大。“你叫科尔·威基特。你是个勇敢的士兵，可你从来没有过心上人。”
 
 ===Original===
 
@@ -257,8 +255,6 @@ I stared stupidly, like a country idiot. Jaeger cleared his throat, and tugged h
 “她是谁？”我问，那几个字在喉咙里好半天才挣出来。
 
 “一个我们回头自会登门回访的人。”他粗声粗气地把我打发了。“她当自己能毁掉我们指望的那股力量。该还手了。”
-
----
 
 ===Original===
 

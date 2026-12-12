@@ -22,9 +22,10 @@ He interrupted quietly, though at her phrase, “the little new home,” his pun
 He stopped in amazement: no chair had been left in the kitchen, but Fanny gave a despairing glance around her, in search of one, then sank abruptly, and sat flat upon the floor.
 
 ===Chinese===
+
 “呃——呃——”她嗫嚅着；可她知道他要说什么，这也正是她近来愈来愈心神不定的缘故。“要不——兴许——兴许咱们顶好先把那些——那些东西搬到小小的新家去，乔治。咱们先——”
 
-他静静地截住了她的话头；只是听到她那句‘小小的新家’，一阵剧烈的冲动攫住了他，只想放声喊上一嗓子，撒腿就跑。“我要说的，正是这个新住处。我来来回回想过了，主意已定。母亲房里的那些东西，我要你全数拿去用，替我收存着；那套小公寓，我信一定正合你的心意；多出来的那间卧室，兴许你还能邀一位女朋友来同住，跟你合摊开销。至于我自己，我另有了安排，不跟你去了。我想你未必怎么在意，我也看不出你*凭什么*要在意——我是说，特别在意。眼下这几天，不论哪一天，我都算不得什么叫人快活的伴儿。我想不出你，或是随便哪个旁人，会对我怀有多深的情分，所以——”
+他静静地截住了她的话头；只是听到她那句“小小的新家”，一阵剧烈的冲动攫住了他，只想放声喊上一嗓子，撒腿就跑。“我要说的，正是这个新住处。我来来回回想过了，主意已定。母亲房里的那些东西，我要你全数拿去用，替我收存着；那套小公寓，我信一定正合你的心意；多出来的那间卧室，兴许你还能邀一位女朋友来同住，跟你合摊开销。至于我自己，我另有了安排，不跟你去了。我想你未必怎么在意，我也看不出你*凭什么*要在意——我是说，特别在意。眼下这几天，不论哪一天，我都算不得什么叫人快活的伴儿。我想不出你，或是随便哪个旁人，会对我怀有多深的情分，所以——”
 
 他愕然收住了话：厨房里一把椅子也没剩下，范妮却绝望地朝四下里扫了一眼，像在寻一把椅子，随即猛地往下一沉，一屁股坐平在了地板上。
 
@@ -50,7 +51,8 @@ She stared at him with such a forlorn blankness as he had never seen. “I’d b
 “Certainly you would. You’d be using more of your money than—”
 
 ===Chinese===
-“哪儿能呢，范妮姑妈！”他分辩道。“起头儿那些日子，我多少要算你的一副担子。我每周挣八块钱，一个月三十二块上下。房租每月三十六块；包桌客饭一人一餐就要二十多块；这么一来，我那半份房租——十八块——一扣，薪水剩下的连个零头都不够，早饭午饭种种杂货我该摊的那一份，更没了着落。你瞧，这么着，你不但家务、厨下一肩全挑，掏的钱还得比我的多。”
+
+“哪儿能呢，范妮姑妈！”他分辩道。“起头儿那些日子，我多少要算你的一副担子。我每周挣八块钱，一个月三十二块上下。房租每月三十六块；包桌客饭每人每月就要超过二十二块；这么一来，我那半份房租——十八块——一扣，薪水剩下的连个零头都不够，早饭午饭种种杂货我该摊的那一份，更没了着落。你瞧，这么着，你不但家务、厨下一肩全挑，掏的钱还得比我的多。”
 
 她直瞪瞪地望着他，那副凄惶茫然的呆相，他生平未见。“我要掏——”她有气无力地说。“我要掏——”
 
@@ -92,11 +94,12 @@ She shook her head. “No, I haven’t told you anything.”
 “I *couldn’t* tell till I had to,” she said piteously. “I couldn’t till George Amberson went away. He couldn’t do anything to help, anyhow, and I just didn’t want him to talk to me about it—he’s been at me so much about not putting more in than I could afford to lose, and said he considered he had my—my word I *wasn’t* putting more than that in it. So I thought: What was the use? What was the use of going over it all with him and having him reproach me, and probably reproach himself? It wouldn’t do any good—not any good on earth.” She got out her lace handkerchief and began to cry. “Nothing does any good, I guess, in this old world. Oh, how tired of this old world I am! I didn’t know *what* to do. I just tried to go ahead and be as practical as I could, and arrange *some* way for us to live. Oh, I knew you didn’t want me, George! You always teased me and berated me whenever you had a chance from the time you were a little boy—you did *so*! Later, you’ve tried to be kinder to me, but you don’t want me around—oh, I can see *that* much! You don’t suppose I want to thrust myself on you, do you? It isn’t very pleasant to be thrusting yourself on a person you know doesn’t want you—but I knew you oughtn’t to be left all alone in the world; it isn’t good. I knew your mother’d want me to watch over you and try to have *something* like a home for you—I know she’d want me to do what I tried to do!” Fanny’s tears were bitter now, and her voice, hoarse and wet, was tragically sincere. “I tried—I tried to be practical—to look after your interests—to make things as nice for you as I could—I walked my heels down looking for a place for us to live—I walked and walked over this town—I didn’t ride one block on a streetcar—I wouldn’t use five cents no matter how tired I—Oh!” She sobbed uncontrollably. “Oh! and now—you don’t want—you want—you want to leave me in the lurch! You—”
 
 ===Chinese===
+
 “我知道，”她虚弱地说。“我对他也是这么说的。威尔伯的保险金一共有多少，他不知道，要不就是忘了；而我——哦，那看着实在是一条十拿九稳的路子，能把小钱滚成真正的家当——我还想着，乔治，万一哪天*你*用得着，我也好为你派上用场——眼前一片光明，我就索性想，索性全放进去吧。我真放了——除去末一回的利息，一个子儿不留——如今全蚀光了。”
 
 “我的老天爷！”乔治在光秃秃的地板上，踩着磨旧的木板来回踱起步来。“这样的事，你干吗偏挨到今天才说？”
 
-“不挨到非说不可的时候，我*开不了口*，”她凄凄惶惶地说。“乔治·安伯森舅舅没走，我开不了口。反正他也帮不上什么忙，我就是不愿听他为这件事来同我讲——为着‘放进去的钱别超过赔得起的数’，他念叨过我多少回，还说照他看，他手里有我的——我的许诺：我*并没*放进超过那个数的钱。于是我就想：有什么用呢？同他从头到尾翻腾一遍，惹他责备我，兴许还惹他责备他自己，有什么用呢？一点用处也没有——天底下一点用处也没有。”她掏出花边手帕，哭了起来。“我猜，在这个老世界上，做什么都不顶用。哦，这个老世界，我真是腻味透了！我不知道*怎么办*才好。我只顾硬着头皮往前走，能多实际就多实际，给咱们俩安排出*一条*过日子的路。哦，我知道你不要我，乔治！打你还是个小不点儿起，一得着机会你就打趣我、数落我——你*就是*这样！后来，你想法子待我温和些了，可你不愿意我在眼前——哦，单是这一点我*看得*出来！你总不至于当我乐意上赶着你吧？明知道人家不要你，偏要上赶着，那滋味可不怎么好受——可我知道，不该让你孤零零一个人撂在世上；那样不好。我知道你母亲会要我照看你，给你张罗个*多少像样*的家——我知道，我尽力想做的，正是她要我做的！”这时范妮的眼泪已是苦的了，嗓音又哑又湿，字字都是悲切切的真话。“我尽力了——我尽力做到实际——照应你的利益——凡事给你张罗到我能张罗到的最好——为给咱们寻个住处，我把鞋后跟都走塌了——我在这座城里走了一遍又一遍——一个街区的电车也没坐过——再累我也不肯使那五分钱——哦！”她抽抽噎噎，再也按捺不住。“哦！可如今——你不要——你要——你要撇下我不管！你——”
+“不挨到非说不可的时候，我*开不了口*，”她凄凄惶惶地说。“乔治·安伯森没走，我开不了口。反正他也帮不上什么忙，我就是不愿听他为这件事来同我讲——为着‘放进去的钱别超过赔得起的数’，他念叨过我多少回，还说照他看，他手里有我的——我的许诺：我*并没*放进超过那个数的钱。于是我就想：有什么用呢？同他从头到尾翻腾一遍，惹他责备我，兴许还惹他责备他自己，有什么用呢？一点用处也没有——天底下一点用处也没有。”她掏出花边手帕，哭了起来。“我猜，在这个老世界上，做什么都不顶用。哦，这个老世界，我真是腻味透了！我不知道*怎么办*才好。我只顾硬着头皮往前走，能多实际就多实际，给咱们俩安排出*一条*过日子的路。哦，我知道你不要我，乔治！打你还是个小不点儿起，一得着机会你就打趣我、数落我——你*就是*这样！后来，你想法子待我温和些了，可你不愿意我在眼前——哦，单是这一点我*看得*出来！你总不至于当我乐意上赶着你吧？明知道人家不要你，偏要上赶着，那滋味可不怎么好受——可我知道，不该让你孤零零一个人撂在世上；那样不好。我知道你母亲会要我照看你，给你张罗个*多少像样*的家——我知道，我尽力想做的，正是她要我做的！”这时范妮的眼泪已是苦的了，嗓音又哑又湿，字字都是悲切切的真话。“我尽力了——我尽力做到实际——照应你的利益——凡事给你张罗到我能张罗到的最好——为给咱们寻个住处，我把鞋后跟都走塌了——我在这座城里走了一遍又一遍——一个街区的电车也没坐过——再累我也不肯使那五分钱——哦！”她抽抽噎噎，再也按捺不住。“哦！可如今——你不要——你要——你要撇下我不管！你——”
 
 ===Original===
 George stopped walking. “In God’s name, Aunt Fanny,” he said, “quit spreading out your handkerchief and drying it and then getting it all wet again! I mean stop crying! Do! And for heaven’s sake, get up. Don’t sit there with your back against the boiler and—”
@@ -120,9 +123,10 @@ He got her to her feet; she leaned upon him, already somewhat comforted, and, wi
 Fanny continued to brighten. “I’m sure it’s the most practical plan we could possibly have worked out, George—and it *is* a comfort to be among nice people. I think we’ll both enjoy it, because the truth is we’ve been keeping too much to ourselves for a long while. It isn’t good for people.”
 
 ===Chinese===
+
 他扶她站起身来；她倚着他，已经多少得了安慰；他伸臂搂着她进了饭厅，让她在摆在粗陋餐桌旁的两把厨房椅里坐下了。“好了！”他说，“缓过来吧！”随后他端来咖啡壶，还有盛在铁皮盘里的几块方糖；一瞧咖啡杯全碎了，便把玻璃水杯摆上桌，倒了些灰白的咖啡进去。这工夫，范妮的兴致已经明显回转：她抬起头，一脸哀恳的急切。“我*是*早就把秋天的衣裳置齐了，乔治，”她说；“欠人的账单也都付清了。衣裳上头，一个子儿也不欠了，乔治。”
 
-“那敢情好，”他蔫蔫地说。跟着一阵头晕目眩袭来，叫他赶紧坐了下来。恍惚一瞬，他觉得自己仿佛不是范妮的侄子，倒像跟她成了亲。他抬起苍白的手，抹了抹更加苍白的前额。“好，咱们算算眼下是个什么光景，”他有气无力地说。“算算你选中的这地方，咱们住得住住不起。”
+“那敢情好，”他蔫蔫地说。跟着一阵头晕目眩袭来，叫他赶紧坐了下来。恍惚一瞬，他觉得自己仿佛不是范妮的侄子，倒像跟她成了亲。他抬起苍白的手，抹了抹更加苍白的前额。“好，咱们算算眼下是个什么光景，”他有气无力地说。“算算你选中的这地方，咱们住得起住不起。”
 
 范妮的兴头有增无减。“我敢说，这是咱们能筹划出来的顶实际的章程了，乔治——况且同体面人住在一处，*确实*是桩宽心的事。我想咱们俩都会过得快活，因为说实话，咱们闷守自家也闷得太久了。人这么闷着没有好处。”
 
@@ -134,11 +138,12 @@ Fanny continued to brighten. “I’m sure it’s the most practical plan we cou
 “That’s good,” he said grimly. “But the rent is thirty-six dollars a month; the dinner is twenty-two and a half for each of us, and we’ve got to have some provision for other food. We won’t need any clothes for a year, perhaps—”
 
 ===Chinese===
+
 “我说的是钱，范妮姑妈。你瞧——”
 
 “我担保咱们张罗得开，”她急忙截住。“城里真就再找不出一处更便宜的、咱们还能真住得下去又——”说到这里，她自己把话头截住了。“哦！有一桩*顶大*的省钱处，我忘了告诉你，这一桩尤其是为你的荷包省的，因为这种事你手总是太松：那儿一概不许给小费。还贴着告示，明令禁止。”
 
-“那可不坏，”他冷冷地说。“可房租每月三十六块；客饭一人一顿二十二块五，别的吃食也得预备出一笔。衣服嘛，一年之内咱们兴许不必添——”
+“那可不坏，”他冷冷地说。“可房租每月三十六块；客饭每人每月二十二块五，别的吃食也得预备出一笔。衣服嘛，一年之内咱们兴许不必添——”
 
 ===Original===
 “Oh, longer!” she exclaimed. “So you see—”
@@ -218,9 +223,10 @@ George rose. “See here, Aunt Fanny,” he said decisively. “You stay here an
 George had stood before him in great and increasing embarrassment; and he was unable to allow the address to proceed to its conclusion.
 
 ===Chinese===
+
 “我想说的是——”乔治开了个头，却被他的恩主截住。
 
-“稍候片刻，我的孩子。我预备了一小篇欢迎辞，哪怕你足足提前了五个钟头，我也非要讲完不可。首先，你外祖父是我的战时老战友，又是我顶好的主顾；这些年我全凭同他业务上的往来兴旺发达，他的外孙进我事务所的门，欢迎之至，为他奔走，我也必尽我最大的力气。不过我得向你招认，小乔治：你早年少不更事的时候，我兴许对你存过一点小小的——怎么说呢，成见，不见得全向着你；可无论那点成见多么小，它从好些年以前那个下午就开始消散了——那天，在少校的图书室里，你就那样顶撞了你的阿米莉亚·安伯森姑妈，像男子汉、像绅士该有的那样同她讲话。那时我就看出你这块料子是块好料——只是始终想提上一句。那以后我的成见若还没有消尽，那么最后一点残余，也在过去这一年临到你头上的艰难时日里消磨干净了——你所显露的情意何等深挚，你又何等不动声色地体恤你的外祖父和身边的每一个人，我都亲眼看着。我只想再添一句：我想你会发现，如今在勤勉与俭朴之中，你自会尝到一种正当的乐趣，这乐趣，换一条轻浮些的营生之路是到不了你身上的。法律是一位善妒的情妇，一位严厉的情妇，可——”
+“稍候片刻，我的孩子。我预备了一小篇欢迎辞，哪怕你足足提前了五个钟头，我也非要讲完不可。首先，你外祖父是我的战时老战友，又是我顶好的主顾；这些年我全凭同他业务上的往来兴旺发达，他的外孙进我事务所的门，欢迎之至，为他奔走，我也必尽我最大的力气。不过我得向你招认，小乔治：你早年少不更事的时候，我兴许对你存过一点小小的——怎么说呢，成见，不见得全向着你；可无论那点成见多么小，它从好些年以前那个下午就开始消散了——那天，在少校的图书室里，你就那样顶撞了你的阿米莉亚·安伯森舅妈，像男子汉、像绅士该有的那样同她讲话。那时我就看出你这块料子是块好料——只是始终想提上一句。那以后我的成见若还没有消尽，那么最后一点残余，也在过去这一年临到你头上的艰难时日里消磨干净了——你所显露的情意何等深挚，你又何等不动声色地体恤你的外祖父和身边的每一个人，我都亲眼看着。我只想再添一句：我想你会发现，如今在勤勉与俭朴之中，你自会尝到一种正当的乐趣，这乐趣，换一条轻浮些的营生之路是到不了你身上的。法律是一位善妒的情妇，一位严厉的情妇，可——”
 
 乔治一直站在他跟前，窘迫之色有增无已，实在由不得这篇颂词讲到结尾。
 

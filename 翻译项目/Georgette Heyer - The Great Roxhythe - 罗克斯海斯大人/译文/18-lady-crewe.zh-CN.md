@@ -22,8 +22,6 @@ Christopher linked his arm in his. Together they strolled down the Strand.
 
 克里斯托弗挽起他的手臂。两人一道沿着河岸街信步而行。
 
----
-
 ===Original===
 “I had not thought to meet you today, Sydney!”
 
@@ -42,8 +40,6 @@ Christopher linked his arm in his. Together they strolled down the Strand.
 
 “是么？罗德里克还在国外？”
 
----
-
 ===Original===
 “With the Prince of Orange,” nodded Christopher. “I have not seen him for two years. I was at the Hague in ’68, and I found him greatly changed.”
 
@@ -61,8 +57,6 @@ Christopher linked his arm in his. Together they strolled down the Strand.
 “如今他活脱脱是个满口诗篇的清教徒，”克里斯托弗怏怏地说。“还是讲讲你自己吧，西德尼！你如今在做什么？”
 
 “我在罗素（Russell）勋爵手下任机要秘书，”哈考特答道。“你呢？”
-
----
 
 ===Original===
 “I have much the same post, I fancy,” smiled Christopher. “I am Lord Roxhythe his secretary.” He said it with pride, and was gratified by Harcourt’s start of surprise.
@@ -86,8 +80,6 @@ Harcourt compressed his lips quickly.
 
 哈考特倏地抿紧了嘴唇。
 
----
-
 ===Original===
 “I confess, I, too, am—surprised. You are with a strange man, Chris.”
 
@@ -110,8 +102,6 @@ The shrewd grey eyes looked into his.
 
 “你随意，”克里斯托弗答。
 
----
-
 ===Original===
 “Then of course I do. Why should I seek to warn you?”
 
@@ -129,8 +119,6 @@ Christopher was pleased. After that they spoke no more of Roxhythe. He refused a
 “我不会的，我向你担保。能侍奉当今数一数二的权势人物，你该自认是福气。”
 
 克里斯托弗心下舒坦。此后两人再没提起罗克斯海斯。他辞谢了当晚赴宴的邀请，托辞要去赴克鲁夫人（Lady Crewe）的假面舞会，却应下了星期五的约。随后两人便分了手。
-
----
 
 ===Original===
 When Christopher returned to Bevan House he found that Roxhythe had returned unexpectedly from Paris. Overjoyed he hurried into the library where my lord was seated.
@@ -154,8 +142,6 @@ My lord smiled at him.
 
 “哎呀，那还用说！”克里斯托弗诧异道。“这有什么可问的？”
 
----
-
 ===Original===
 “So few people are. The King, Fanny, and you. It is quite refreshing. Is everything well with you?”
 
@@ -173,8 +159,6 @@ My lord smiled at him.
 “好个冒失的孩子！”罗克斯海斯说。“她闹的什么性子？”
 
 “似乎上礼拜她的舞会您没有去。”
-
----
 
 ===Original===
 “Did I not? No, I remember now.”
@@ -194,8 +178,6 @@ Christopher chuckled a little, hunting through the desk for it. Roxhythe watched
 
 “女人的信，”读罢他说道，“无论何时都是桩可惊叹的东西。动了气的女人的信，则是不理为妙。记牢这一点，克里斯！”他把信笺抛进火里。“我今晚可有约会？”
 
----
-
 ===Original===
 “Yes,” said Christopher, still chuckling. “You have. It is the night of Lady Crewe’s masquerade.”
 
@@ -213,8 +195,6 @@ It was not until they were seated in the coach that evening on the way to the Cr
 “这会有趣，”他说。“我们去。”
 
 直到晚间二人坐上马车、往克鲁家去的路上，克里斯托弗才想起早晨同哈考特的邂逅。他讲给罗克斯海斯听。他素来事无巨细都对爵爷说。
-
----
 
 ===Original===
 My lord was mildly interested.
@@ -238,8 +218,6 @@ My lord was mildly interested.
 
 “正是；还有一双灰眼睛。”
 
----
-
 ===Original===
 “I have met him, then. I fancy he is one of those who disapprove of my existence.”
 
@@ -257,8 +235,6 @@ Roxhythe lost a little of his sleepiness.
 罗克斯海斯的睡意褪去了几分。
 
 “哦，是么？偏偏还是乡村党的人。唉，罢了！”他阖上了眼睛。
-
----
 
 ===Original===
 Christopher roused him presently.
@@ -286,8 +262,6 @@ Christopher handed him the strip of velvet.
 
 “你真是无价之宝，”罗克斯海斯喟叹。
 
----
-
 ===Original===
 The ballroom at Stoke House was very crowded. As Roxhythe entered, Lady Crewe detached herself from a group of guests and came towards him, rustling silks.
 
@@ -310,8 +284,6 @@ Roxhythe looked down at the golden curls. One hand clutched my lady’s domino t
 
 “我真是荣幸之至，”那颤巍巍的声音接着说。夫人再也把持不住。“哦，你怎敢这样怠慢我？你怎敢？”
 
----
-
 ===Original===
 “I?” said Roxhythe. “Sweetest Millicent!”
 
@@ -330,8 +302,6 @@ Roxhythe looked down at the golden curls. One hand clutched my lady’s domino t
 
 “别想哄我！我的舞会你为什么不来了？我的信你为什么置之不理？”
 
----
-
 ===Original===
 “Dear child, I was in Paris at the time of your party? Believe me, I was desolated.”
 
@@ -349,8 +319,6 @@ She gave a short, angry laugh.
 “哦可不是，勋爵大人！这一点我毫不怀疑！你在巴黎的风流账我们都听说了！还伤心欲绝呢，亏你说得出口！”
 
 “我最亲爱、顶美的人儿，我们且离开这人来人往的地方，心平气和地谈一谈如何？我让你瞧瞧，我当真是伤心欲绝来着。”爵爷伸出了手臂。
-
----
 
 ===Original===
 For an instant Lady Crewe hesitated. Then she looked up into Roxhythe’s face and saw his smile.
@@ -374,8 +342,6 @@ For an instant Lady Crewe hesitated. Then she looked up into Roxhythe’s face a
 
 “我亲爱的，拿恶言恶语的死缠烂打来对付我，从来不是聪明做法。”
 
----
-
 ===Original===
 The beautiful mouth drooped. My lady turned away, fumbling with her fan. A tiny sob reached Roxhythe.
 
@@ -398,8 +364,6 @@ She did not reply. He drew her close to him, so that her head was almost resting
 
 她没有答话。他把她拉近身前，她的头几乎要靠上他的肩头。
 
----
-
 ===Original===
 “Most Beautiful?”
 
@@ -417,8 +381,6 @@ She could feel his arm about her waist, his breath on her hair. Above all, she w
 “你根本不在乎……我！你……不过是假装……因为觉得有趣！你冷得很，冷得很！”
 
 她能觉出他的手臂环着她的腰，他的气息拂着她的头发。最要紧的是，她分明感到他那股古怪而无情的魔力——纵凭他怎样冷落，也断难将它毁去。
-
----
 
 ===Original===
 “Should I have braved your anger tonight had I not cared?”
@@ -438,8 +400,6 @@ She twisted one of the ribbons of his domino about her finger. His strong, white
 
 她把斗篷上的一根缎带在指头上绕来绕去。他那只坚实白皙的手握住她的手，按上了自己的唇。
 
----
-
 ===Original===
 “I cannot help forgiving you,” she whispered. “You—you—must not hold me so—here!”
 
@@ -457,8 +417,6 @@ Roxhythe followed slowly. For a while he stood talking to Lord Finchhelm, but pr
 “不行——哦，不行！”她觉出他的唇落在自己发上，挣脱开来。“叫人瞧见了怎么好！你得放我走！我丈夫万一正看着呢！”她溜回了舞厅。
 
 罗克斯海斯缓缓跟了进去。他先同芬奇姆勋爵（Lord Finchhelm）立谈了片刻，不多时又寻到克鲁夫人跟前。
-
----
 
 ===Original===
 “My sweet life, I want to talk to you.”
@@ -482,8 +440,6 @@ She tilted her head.
 
 她歪了歪头。
 
----
-
 ===Original===
 “What do you want to say to me?”
 
@@ -506,8 +462,6 @@ She was a child, playing with a forbidden toy.
 
 “我怕我不爱听。”
 
----
-
 ===Original===
 “Then I’ll tell you how much I love you.”
 
@@ -525,8 +479,6 @@ She was a child, playing with a forbidden toy.
 “那你便来感受它吧，心肝儿。”
 
 “你呀，坏得很，”她一本正经地说。
-
----
 
 ===Original===
 “You would not like me else, dear.”
@@ -549,8 +501,6 @@ She was a child, playing with a forbidden toy.
 “我本不该去的。再说这也不过是场游戏。”
 
 “再没有什么比‘本不该’更撩人的了，宝贝儿。”
-
----
 
 ===Original===
 “No. But should one give way to temptation?”

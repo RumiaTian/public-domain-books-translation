@@ -7,7 +7,7 @@ Jim had been following him without success until Digby Groat had alighted at Pic
 
 He reached the ground floor in safety and hesitated. Should he go into the laboratory whither Digby was certain to come, or should he﻿—? A hurried footstep on the stairs above decided him: he slipped through the door leading to Digby’s study. Hiding-place there was none: he had observed the room when he had been in there a few days previously. He was safe so long as nobody came in and turned on the lights. Jim heard the footsteps pass the door, and pulled his soft felt hat farther over his eyes. The lower part of his face he had already concealed with a black silk handkerchief, and if the worst came to the worst, he could battle his way out and seek safety in flight. Nobody would recognize him in the old grey suit he wore, and the soft collarless shirt. It would not be a very noble end to the adventure, but it would be less ignominious than being exposed again to the scorn of Eunice.
 ===Chinese===
-门外黑黢黢的走廊里，一个男人正屏息凝神地听着。他整个晚上都在跟踪迪格比·格罗特，一路跟进了这所宅子。听见屋里脚步响动，他闪身躲进一条旁廊，静候时机。尤妮丝从廊口飞奔而过，吉姆·斯蒂尔觉得，该是自己行动的时候了。用不了几分钟，全家都会惊动起来，因为他料想老太太已经昏死过去。这么一大清早就闯进这座深宅大院，实在是铤而走险的疯狂之举，可他有一个特别的理由，非要查明那天夜里他亲眼看见塞进迪格比手里的那封信的内容不可。
+门外黑黢黢的走廊里，一个男人正屏息凝神地听着。他整个晚上都在跟踪迪格比·格罗特，一路跟进了这所宅子。听见屋里脚步响动，他闪身躲进一条旁廊，静候时机。尤妮斯从廊口飞奔而过，吉姆·斯蒂尔觉得，该是自己行动的时候了。用不了几分钟，全家都会惊动起来，因为他料想老太太已经昏死过去。这么早就闯进这座深宅大院，实在是铤而走险的疯狂之举，可他有一个特别的理由，非要查明那天夜里他亲眼看见塞进迪格比手里的那封信的内容不可。
 
 此前吉姆一路跟踪，却一无所获，直到迪格比·格罗特在皮卡迪利广场（Piccadilly Circus）下车，看那样子是要买份报纸。这时一个陌生人挨近了他，吉姆看见那只白色信封飞快地递了过去。他打定主意，非要见到那封信不可。
 
@@ -24,7 +24,7 @@ It was the voice of Eunice calling from the floor above, and Digby hurried out, 
 
 「格罗特先生，请快上来！」
 
-是尤妮丝在楼上唤人的声音。迪格比匆匆奔出，门也没关。他的身影刚一消失，吉姆就站了起来；他头一眼先看桌子。那封信还照迪格比撂下时的样子躺在那里，他一把塞进口袋。眨眼间他已出了房门，到了走廊里。杰克逊正站在楼梯脚下朝上望，一时没有看见吉姆；待到看清那张蒙着面巾的脸，他张口正要喊出警报，就在这一瞬间，吉姆挥拳连击两下，那人轰然倒地。
+是尤妮斯在楼上唤人的声音。迪格比匆匆奔出，门也没关。他的身影刚一消失，吉姆就站了起来；他头一眼先看桌子。那封信还照迪格比撂下时的样子躺在那里，他一把塞进口袋。眨眼间他已出了房门，到了走廊里。杰克逊正站在楼梯脚下朝上望，一时没有看见吉姆；待到看清那张蒙着面巾的脸，他张口正要喊出警报，就在这一瞬间，吉姆挥拳连击两下，那人轰然倒地。
 
 ===Original===
 “What is that?” said Digby’s voice, but Jim was out of the house, the door slammed behind him, and was racing along the sidewalk toward Berkeley Square, before Digby Groat knew what had happened. He slackened his pace, turned sharp to the right, so that he came back on his track, and stopped under a street light to read the letter.

@@ -84,8 +84,6 @@ She brightened at that.
 
 「啊，你这聪明人！」她说，「我压根儿没想到这个。那也许就足以解释一切了。我希望是这样。就冲你这么机灵，棋就让你安安静静地下吧。」
 
----
-
 ===Original===
 I had occasion half an hour later to go to the post-office, a hundred yards up the High Street, on the matter of a registered letter which I wanted to despatch that evening. Dusk was gathering, but the red glow of sunset still smouldered in the west, sufficient to enable me to recognise familiar forms and features of passersby. Just as I came opposite the post-office there approached from the other direction a tall, finely built woman, whom, I felt sure, I had never seen before. Her destination was the same as mine, and I hung on my step a moment to let her pass in first. Simultaneously I felt that I knew, in some vague, faint manner, what Madge had meant when she talked about a “sickness of the soul.” It was no nearer realisation to me than is the running of a tune in the head to the audible external hearing of it, and I attributed my sudden recognition of her feeling to the fact that in all probability my mind had subconsciously been dwelling on what she had said, and not for a moment did I connect it with any external cause. And then it occurred to me who, possibly, this woman was.﻿ ﻿…
 
@@ -95,8 +93,6 @@ She finished the transaction of her errand a few seconds before me, and when I g
 半小时后，我有事要到高街（High Street）上百码开外的那家邮局去，为的是当晚要寄一封挂号信。暮色正在聚拢，可西方天际仍有落日的余烬在隐隐发红，足以让我辨认出行人熟悉的身影与面孔。正走到邮局门前时，从另一头走来一位身材高挑、体态端庄的女子，我敢肯定，自己从未见过她。她的目的地与我相同，我便在台阶上略一驻足，让她先进去。与此同时，我感到自己模模糊糊、隐隐约约地体会到了，玛吉所说「灵魂的作呕」是什么意思。这体会之于我，并不比脑子里哼着一支曲子更接近真正用耳朵听见它演奏；我把这突如其来的感同身受，归结为大概是我的心思下意识里一直在玛吉方才那番话上盘旋，一刻也没把它和任何外在的原因联系起来。紧接着，我忽而想到这位女子可能是谁了……
 
 她比我早几秒钟办完事，等我回到街上，她已在人行道上走出十几码远，朝着我家、也朝着门楼的方向走去。到了自家门前，我故意磨蹭了一下，看见她顺着那条从大路通往门楼入口的台阶走了下去。就在我转身进自家门的那一刻，先前一直躲躲闪闪的那段不请自来的回忆，赫然浮上了心头，我把它一把网住了。原来，是她的丈夫，在那份留在梳妆室桌上、开枪自尽前一刻所写的、无法解释的遗书里，写下了「我的灵魂作呕」。这真是古怪——也不过就是古怪罢了——玛吉竟用了与他一模一样的字眼。
-
----
 
 ===Original===
 Charles Alington, my wife’s brother, who arrived next afternoon, is quite the happiest man whom I have ever come across. The material world, that perennial spring of thwarted ambition, physical desire, and perpetual disappointment, is practically unknown to him. Envy, malice, and all uncharitableness are equally alien, because he does not want to obtain what anybody else has got, and has no sense of possession, which is queer, since he is enormously rich. He fears nothing, he hopes for nothing, he has no abhorrences or affections, for all physical and nervous functions are in him in the service of an intense inquisitiveness. He never passed a moral judgment in his life, he only wants to explore and to know. Knowledge, in fact, is his entire preoccupation, and since chemists and medical scientists probe and mine in the world of tinctures and microbes far more efficiently than he could do, as he has so little care for anything that can be weighed or propagated, he devotes himself, absorbedly and ecstatically, to that world that lies about the confines of conscious existence. Anything not yet certainly determined appeals to him with the call of a trumpet: he ceases to take an interest in a subject as soon as it shows signs of assuming a practical and definite status. He was intensely concerned, for instance, in wireless transmission, until Signor Marconi proved that it came within the scope of practical science, and then Charles abandoned it as dull. I had seen him last two months before, when he was in a great perturbation, since he was speaking at a meeting of Anglo-Israelites in the morning, to show that the Scone Stone, which is now in the Coronation Chair at Westminster, was for certain the pillow on which Jacob’s head had rested when he saw the vision at Bethel; was addressing the Psychical Research Society in the afternoon on the subject of messages received from the dead through automatic script, and in the evening was, by way of a holiday, only listening to a lecture on reincarnation. None of these things could, as yet, be definitely proved, and that was why he loved them. During the intervals when the occult and the fantastic do not occupy him, he is, in spite of his fifty years and wizened mien, exactly like a schoolboy of eighteen back on his holidays and brimming with superfluous energy.
@@ -183,8 +179,6 @@ Fungus came in first. He lolloped in a festive manner into the middle of the roo
 芬格斯先进来。他颠颠儿地、带着一股喜气地闯到屋子中央，打着响鼻、呼哧呼哧地与人寒暄了一番，随即掉头就跑。他在外面的拼花地板上滑了一跤，我们听见他跌跌撞撞地下了厨房的楼梯。
 
 「没礼貌的狗。」玛吉说，「查尔斯，让我把您介绍给阿克斯太太。我哥哥，阿克斯太太：查尔斯·阿灵顿爵士（Sir Charles Alington）。」
-
----
 
 ===Original===
 Our little dinner-table of four would not permit of separate conversations, and general topics, springing up like mushrooms, wilted and died at their very inception. What mood possessed the others I did not at that time know, but for myself I was only conscious of some fundamental distaste of the handsome, clever woman who sat on my right, and seemed quite unaffected by the withering atmosphere. She was charming to the eye, she was witty to the ear, she had grace and gracefulness, and all the time she was something terrible. But by degrees, as I found my own distaste increasing, I saw that my brother-in-law’s interest was growing correspondingly keen. The “pretty lady” whose presence at dinner he had desired and obtained was enchaining him﻿—not, so I began to guess, for her charm and her prettiness, but for some purpose of study, and I wondered whether it was her beautiful Jewish profile that was confirming to his mind some Anglo-Israelitish theory, whether he saw in her fine brown eyes the glance of the seer and the clairvoyante, or whether he divined in her some reincarnation of one of the famous or the infamous dead. Certainly she had for him some fascination beyond that of the legitimate charm of a very handsome woman; he was studying her with intense curiosity.
@@ -290,8 +284,6 @@ Charles got up briskly. Usually he is more than ready to discuss such topics, bu
 
 「因为我方才是在胡说八道。你对我够了解的，知道我在这一向上是个惯犯。」
 
----
-
 ===Original===
 It was indeed strange to find how completely both the first impression that Madge had formed of Mrs. Acres and the feeling that followed so quickly on its heels were endorsed by those who, during the next week or two, did a neighbour’s duty to the newcomer. All were loud in praise of her charm, her pleasant, kindly wit, her good looks, her beautiful clothes, but even while this “Lobgesang” was in full chorus it would suddenly die away, and an uneasy silence descended, which somehow was more eloquent than all the appreciative speech. Odd, unaccountable little incidents had occurred, which were whispered from mouth to mouth till they became common property. The same fear that Fungus had shown of her was exhibited by another dog. A parallel case occurred when she returned the call of our parson’s wife. Mrs. Dowlett had a cage of canaries in the window of her drawing-room. These birds had manifested symptoms of extreme terror when Mrs. Acres entered the room, beating themselves against the wires of their cage, and uttering the alarm-note.﻿ ﻿… She inspired some sort of inexplicable fear, over which we, as trained and civilised human beings, had control, so that we behaved ourselves. But animals, without that check, gave way altogether to it, even as Fungus had done.
 
@@ -308,9 +300,7 @@ Then came a day when Madge and I were bidden to a party at the Gatehouse on Chri
 
 这种对她古怪而隐秘的恐惧——就像头一晚在我家那样，她似乎对此全无察觉——在不同人身上程度大不相同。多数人像我一样有所感知，却只是极为隐约地感知到；我们在门楼里举止一如既往，只是隐隐地带着这份不安。但对其中少数人，尤其是对玛吉而言，这恐惧竟发展成了一种挥之不去的魔障。她竭力与之抗争；她的意志完全站在反抗的一边，可这番挣扎似乎反倒坐实了它对她的支配。可悲又可怜的是，阿克斯太太打一开始便极喜欢她，时常过来串门，进门先用她那悦耳而安详的嗓音在窗下招呼玛吉一声，好叫芬格斯知道，它所憎恶的那一位又到了。
 
-后来有一天，玛吉和我接到邀请，去门楼参加圣诞夜的一场聚会。这是阿克斯太太眼下的最后一次款待，因为她随后便要动身去埃及住上两个月。于是，想到前面有这段喘息，玛吉几乎是兴冲冲地接受了邀请。可那一晚真到了跟前，她却突发一阵剧烈的恶心与战栗，竟完全无法赴约。她的医生找不出任何身体上的毛病来解释这情形：看样子，单是对独自度过这个夜晚的预感便引起了它，而这也正是她对我们这位和善可亲的邻居的畏缩，到了登峰造极的地步。她只能告诉我，她开始更衣赴宴时，那种感觉就像睡眠中某个瞬间，昏沉的脑中某处正有一场噩梦在悄然成熟。某种独立于她的意志之外的东西，在对即将来临的一切起着反感……
-
----
+后来有一天，玛吉和我接到邀请，去门楼参加圣诞夜的一场聚会。这是阿克斯太太眼下的最后一次款待，因为她随后便要动身去埃及住上两个月。于是，想到前面有这段喘息，玛吉几乎是兴冲冲地接受了邀请。可那一晚真到了跟前，她却突发一阵剧烈的恶心与战栗，竟完全无法赴约。她的医生找不出任何身体上的毛病来解释这情形：看样子，单单是对这个夜晚的预感便引起了它，而这也正是她对我们这位和善可亲的邻居的畏缩，到了登峰造极的地步。她只能告诉我，她开始更衣赴宴时，那种感觉就像睡眠中某个瞬间，昏沉的脑中某处正有一场噩梦在悄然成熟。某种独立于她的意志之外的东西，在对即将来临的一切起着反感……
 
 ===Original===
 Spring had begun to stretch herself in the lap of winter when next the curtain rose on this veiled drama of forces but dimly comprehended and shudderingly conjectured; but then, indeed, nightmare ripened swiftly in broad noon. And this was the way of it.
@@ -350,8 +340,6 @@ He held out his hand for the paper again, and turned over the leaves.
 
 「劳合社（Lloyd’s）的消息，」他说，「『白沙瓦』号昨天下午抵达了蒂尔伯里（Tilbury）。海葬多半是在英吉利海峡（English Channel）某处举行的。」
 
----
-
 ===Original===
 On the afternoon of Easter Sunday Madge and I motored out to the golf links three miles away. She proposed to walk along the beach just outside the dunes while I had my round, and return to the clubhouse for tea in two hours’ time. The day was one of most lucid spring: a warm southwest wind bowled white clouds along the sky, and their shadows jovially scudded over the sandhills. We had told her of Mrs. Acres’s death, and from that moment something dark and vague which had been lying over her mind since the autumn seemed to join this fleet of the shadows of clouds and leave her in sunlight. We parted at the door of the clubhouse, and she set out on her walk.
 
@@ -382,9 +370,7 @@ Madge, after that one hysterical outburst, had completely recovered herself, and
 ===Chinese===
 尸体被发现的消息已用电话通知了塔尔顿，很快便来了四个人抬着一副担架。尸首的身份毫无疑问，因为虽已在水中泡了三天，却毫无腐烂的迹象。海葬时给她缀上的那些重物，想必是出于某种奇特的机缘，已从她身上脱落；而更加奇特的是，她竟漂流到了离她家最近的那片海岸。那一夜，遗体停放在停尸房，第二天尽管是法定公假日，仍对它进行了死因庭审。庭审之后，遗体被运回门楼入殓，停放在镶板客厅里，等候次日出殡。
 
-玛吉那一阵歇斯底里发作过后，已彻底恢复了常态。星期一傍晚，她用园中早暖催开的花儿编了一个小小的花圈，我便带着它去了门楼。尽管阿克斯太太的死讯以及随后发现遗体一事已广为周知，却没有任何亲友前来回应；我把这一只孤零零的花圈放在棺上，心中猛地涌起一种感觉，攫住我、围住我：棺中之人竟是如此彻底地孤独无依。就在此时，一个不啻异象的事情在我眼前发生了。那些刚采下的鲜花，才搁到棺上，便立刻萎蔫了。水仙的茎秆弯下，它们明亮的杯状花朵阖拢了；紫罗香花的香气消散，我眼睁睁看着它们枯萎……这意味着什么呢，连春天的花瓣都瑟缩着、奄奄一息？
-
----
+玛吉那一阵歇斯底里发作过后，已彻底恢复了常态。星期一傍晚，她用园中早暖催开的花儿编了一个小小的花圈，我便带着它去了门楼。尽管阿克斯太太的死讯以及随后发现遗体一事已广为周知，却没有任何亲友前来回应；我把这一只孤零零的花圈放在棺上，心中猛地涌起一种感觉，攫住我、围住我：棺中之人竟是如此彻底地孤独无依。就在此时，一个不啻异象的事情在我眼前发生了。那些刚采下的鲜花，才搁到棺上，便立刻萎蔫了。水仙的茎秆弯下，它们明亮的杯状花朵阖拢了；桂竹香的香气消散，我眼睁睁看着它们枯萎……这意味着什么呢，连春天的花瓣都瑟缩着、奄奄一息？
 
 ===Original===
 I told Madge nothing of this; and she, as if through some pang of remorse, was determined to be present next day at the funeral. No arrival of friends or relations had taken place, and from the Gatehouse there came none of the servants. They stood in the porch as the coffin was brought out of the house, and even before it was put into the hearse had gone back again and closed the door. So, at the cemetery on the hill above Tarleton, Madge and her brother and I were the only mourners.
@@ -412,8 +398,6 @@ Pick and shovel were busy, and soon the resting-place was ready. The interrupted
 
 镐和铲又忙了起来，不久那安息之所便备好了。中断的仪式继续进行，一掬湿土啪嗒一声落在棺盖上；待一切结束，我离开墓地，却不知为何仍觉得一切并未结束。某种不安、某种不确攫住了我，我没有回家，而是朝着内陆那片丘陵起伏、林木丛生的乡野信步走去，想靠走路甩掉那些在我周遭扑扇着翅膀的、蝙蝠似的恐惧。雨已停了，一片朦胧的阳光穿透仍像毯子般笼着田野与林木的海雾。整整半个钟头，我大步疾行，竭力想压下那已用利爪攫住我头脑的某种荒诞的念头。我拒绝直视那个念头，对自己说它何其荒诞、何其无理；可每当我伸手要去掐死它，玛吉那两句话的回响便又涌来：「大海不容她；仁慈的大地不肯收留她。」纵然我能对此闭目，那又会想起她死的那天的事，想起查尔斯那一套关于灵魂转世的迷信信条的、种种半已遗忘的碎片。整件事，尽管它的每一部分都匪夷所思，却以某种可怕的一致性，紧紧地扣在一起。
 
----
-
 ===Original===
 Before long the rain began again, and I turned, meaning to go by the main-road into Tarleton, which passes in a wide-flung curve some half-mile outside the cemetery. But as I approached the path through the fields, which, leaving the less direct route, passes close to the cemetery and brings you by a steeper and shorter descent into the town, I felt myself irresistibly impelled to take it. I told myself, of course, that I wished to make my wet walk as short as possible; but at the back of my mind was the half-conscious, but none the less imperative need to know by ocular evidence that the grave by which I had stood that afternoon had been filled in, and that the body of Mrs. Acres now lay tranquil beneath the soil. My path would be even shorter if I passed through the graveyard, and so presently I was fumbling in the gloom for the latch of the gate, and closed it again behind me. Rain was falling now thick and sullenly, and in the bleared twilight I picked my way among the mounds and slipped on the dripping grass, and there in front of me was the newly turned earth. All was finished: the gravediggers had done their work and departed, and earth had gone back again into the keeping of the earth.
 
@@ -437,8 +421,6 @@ Now, it is open to anyone who may read this tale to reject the incident of this 
 ---
 
 自然，任何读到这则故事的人，都完全可以拒不相信棺木自行出土一事，并借「巧合」这一令人宽慰的理论，来解释其余那些怪事。他当然可以让自己信服：确有一个名叫伯莎·阿克斯的人，在复活节前的这个星期四死于海上，并被海葬：这一点毫无稀奇之处。海葬时缀上的重物从帆布裹尸布上滑脱，遗体随后被冲到塔尔顿附近的海岸上（为何不能是塔尔顿，而非要是别的某座滨海小镇呢？），也并非绝无可能；至于最初掘出的墓穴尺寸不够、容不下棺木这一事实，本身也未必含有什么深意。所有这些事都发生在同一个人身上，固然古怪，可巧合这件事的本性，本就是古怪。它们构成了一系列触目惊心的事件，可除非巧合触目惊心，否则它们根本不会被人留意。所以，你要是拒不相信此处记录的最后一桩事，或者用地层的某种扰动、一场地震、或者墓地正下方某处泉水的破裂来解释它，你尽可以舒舒服服地靠在「巧合」这只软垫上……
-
----
 
 ===Original===
 For myself, I give no explanation of these events, though my brother-in-law brought forward one with which he himself is perfectly satisfied. Only the other day he sent me, with considerable jubilation, a copy of some extracts from a medieval treatise on the subject of reincarnation which sufficiently indicates his theory. The original work was in Latin, which, mistrusting my scholarship, he kindly translated for me. I transcribe his quotations exactly as he sent them to me.

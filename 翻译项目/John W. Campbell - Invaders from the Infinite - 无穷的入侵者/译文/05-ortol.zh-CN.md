@@ -82,9 +82,10 @@ Almost at once the relux covering of the Thessian ship shone with characteristic
 Arcot continued to bathe the ship in energy, keeping their “eyes” closed. As long as he could hold his barrage on them, they would not damage him.
 
 ===Chinese===
+
 阿科特自己也射出一道宇宙射线（cosmic ray），把塞特人的船从里到外扫了个透彻。就在他需要的那一瞬，敌舰致盲了。*老水手号*立即俯冲，自动射线瞄准装置再也咬不住他的船。一脱离那道致命的分子射线，他便关掉护盾，开动自己的全部分子射线。塞特人的船正开着自己的射线，无法升起护盾——正如方才阿科特被敌人的射线逼得只能撑盾自保、无法还击一样。
 
-几乎同时，塞特飞船的雷卢克斯外罩泛起特有的虹彩，迅速转化为卢克斯金属。那道分子射线倏然熄灭，一面射线护盾骤然张开，取而代之。塞特人在敛势自守了。他们的射线如今已无所作为。阿科特固然难望摧毁他们的射线护盾，可他们也再无法攻他的护盾：他们的射线已然失效，而且防护用的雷卢克斯已损耗过多，不至于莽撞到再冒一次射线对攻的险。
+几乎同时，塞特飞船的雷卢克斯外罩泛起特有的虹彩，迅速转化为卢克斯金属。那道分子射线倏然熄灭，一面射线屏障骤然张开，取而代之。塞特人在敛势自守了。他们的射线如今已无所作为。阿科特固然难望摧毁他们的射线护盾，可他们也再无法攻他的护盾：他们的射线已然失效，而且防护用的雷卢克斯已损耗过多，不至于莽撞到再冒一次射线对攻的险。
 
 阿科特继续让能量洪流倾泻在敌舰上，把他们的“眼睛”死死闭住。只要他这轮弹幕压制不断，他们就奈何不了他分毫。
 
@@ -94,9 +95,10 @@ Arcot continued to bathe the ship in energy, keeping their “eyes” closed. As
 Morey dived. Almost simultaneously the Thessians succeeded in the maneuver they had been attempting for some time. There were a dozen rays flaring wildly from the ship, searching blindly over the sky and ground, hoping to stumble on the enemy ship, while their own ship dived and twisted. Arcot was busily dodging the sweeping rays, but finally one hit his viewplates, and his own ship was blind. Instantly he threw the ray screen out, cutting off his own molecular ray. His own cosmics he set rotating in cones that covered the three dimensions—save below, where the city lay. Immediately the Thessian had retreated to this one segment where Arcot did not dare throw his own rays. The Thessian cosmics continued to make his relux screens necessary, and his ship remained blind.
 
 ===Chinese===
-“莫里——进功率室去，把自己绑在配电板上。把所有功率线圈组统统接上磁体。我兴许会把它们烧个精光，可我抱有指望——”阿科特早已让发电机全功率运转，为功率线圈充能。
 
-莫里应声俯游而去。几乎在同一时刻，塞特人终于做成了那个他们尝试已久的机动。十几道射线从敌舰上狂乱迸射，在天空与地面之间盲目扫掠，指望碰巧撞上敌船；他们自己的船则一边俯冲一边翻滚。阿科特忙于闪避扫来的射线，但终于有一道击中了他的观察屏，他的船也随之致盲。他立时张起射线护盾，切断了自己的分子射线。他的宇宙射线则被他调成旋转的锥面，罩住三维空间的各个方向——唯独下方除外，因为城市就在那里。塞特人立刻便退进了这唯一一段阿科特不敢放出己方射线的空域。塞特人的宇宙射线继续逼得他非撑着雷卢克斯护板不可，他的船依旧两眼一抹黑。
+“莫里——进动力室去，把自己绑在配电板上。把所有功率线圈组统统接上磁体。我兴许会把它们烧个精光，可我抱有指望——”阿科特早已让发电机全功率运转，为功率线圈充能。
+
+莫里应声俯游而去。几乎在同一时刻，塞特人终于做成了那个他们尝试已久的机动。十几道射线从敌舰上狂乱迸射，在天空与地面之间盲目扫掠，指望碰巧撞上敌船；他们自己的船则一边俯冲一边翻滚。阿科特忙于闪避扫来的射线，但终于有一道击中了他的观察屏，他的船也随之致盲。他立时张起射线屏障，切断了自己的分子射线。他的宇宙射线则被他调成旋转的锥面，罩住三维空间的各个方向——唯独下方除外，因为城市就在那里。塞特人立刻便退进了这唯一一段阿科特不敢放出己方射线的空域。塞特人的宇宙射线继续逼得他非撑着雷卢克斯护板不可，他的船依旧两眼一抹黑。
 
 ===Original===
 His ray screen was showing signs of weakening. The Thessians got a third ray into position for operation, and opened up. Almost at once the tubes heated terrifically. In an instant they would give way. Arcot threw his ship into space, and let the tubes cool under the water jacket. Morey reported the coils ready as soon as he came out of space.
@@ -106,9 +108,10 @@ Arcot cut in the new set of eyes, and put up his molecular ray screen again. The
 Half a mile below the enemy ship was vainly scurrying around an empty sky. Wade laughed at the strange resemblance to a puppy chasing its tail. The *Ancient Mariner* was utterly lost to them.
 
 ===Chinese===
-他的射线护盾已显出疲态。塞特人把第三道射线调到发射位置，开了火。几乎立刻，功率管便热得骇人，转眼就要顶不住了。阿科特把船抛进空间，让功率管在水套里冷却。等他一回到正常空间，莫里便报告线圈已经就绪。
 
-阿科特接入新的一组“眼睛”，重新张起分子射线护盾，然后把能量切回去，继续为线圈充能。
+他的射线屏障已显出疲态。塞特人把第三道射线调到发射位置，开了火。几乎立刻，功率管便热得骇人，转眼就要顶不住了。阿科特把船抛进空间，让功率管在水套里冷却。等他一回到正常空间，莫里便报告线圈已经就绪。
+
+阿科特接入新的一组“眼睛”，重新张起分子射线屏障，然后把能量切回去，继续为线圈充能。
 
 在下方半英里处，敌舰在一片空荡荡的天空里徒劳地乱窜。韦德见这情景活像一只追咬自己尾巴的小狗，不禁失笑。老水手号在他们眼里已无影无踪。
 

@@ -126,7 +126,8 @@ Sir Clinton acquiesced with a nod.
 “I’m not quite through,” Armadale continued. “Assume he was tied up as I’ve explained. If it had been a one-man job, there would have been some signs of a struggle﻿—marks on his wrists or something of that sort. Peter Hay seems to have been a fairly muscular person, quite strong enough to put up some sort of show if he got a chance; certainly he’d have given one man enough trouble to leave some marks on his own skin.”
 
 ===Chinese===
-“我还没讲完呢。”阿玛代尔继续道。“假定他像我解释的那样被捆住了。若是单人干的活儿，总该有些搏斗过的迹象——袭击者手腕上的抓痕之类。彼得·海似乎是个相当筋骨结实的人，只要得了机会，完全有力气招架一番；对付单独一个人，他保准会给对方添够麻烦，让那人自己身上留下些痕迹。”
+
+“我还没讲完呢。”阿玛代尔继续道。“假定他像我解释的那样被捆住了。若是单人干的活儿，总该有些搏斗过的迹象——他手腕上的挣扎伤痕之类。彼得·海似乎是个相当筋骨结实的人，只要得了机会，完全有力气招架一番；对付单独一个人，他保准会给对方添够麻烦，也在自己身上留下些痕迹。”
 
 ===Original===
 “More than one man, then?” Sir Clinton suggested.

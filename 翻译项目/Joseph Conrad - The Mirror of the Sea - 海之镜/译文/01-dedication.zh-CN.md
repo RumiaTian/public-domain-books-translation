@@ -12,8 +12,6 @@ cheered the first dark days of my parting with the sea
 these pages are affectionately inscribed
 
 ===Chinese===
-谨以此书
-
 献给
 
 凯瑟琳·桑德森夫人（Mrs. Katherine Sanderson）

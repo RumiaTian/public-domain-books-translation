@@ -8,9 +8,9 @@ He reached out with an arm that seemed to be made of dry dust, ready to crumble;
 They were in hyperspace; beside them rode the twin ghost ships.
 
 ===Chinese===
-数小时后，阿科特（Arcot）恢复了知觉。飞船里一片寂静。他依然被安全带固定在控制室的座椅上。反光金属（relux screens）已经就位，一切完全平静。他不知道飞船是静止的，还是正以超光速在太空中疾驰，他半清醒时的第一个冲动就是想看看外面。
+数小时后，阿科特（Arcot）恢复了知觉。飞船里一片寂静。他依然被安全带固定在控制室的座椅上。反光金属（relux）屏蔽板已经就位，一切完全平静。他不知道飞船是静止的，还是正以超光速在太空中疾驰，他半清醒时的第一个冲动就是想看看外面。
 
-他伸出一只手臂，那手臂仿佛由干尘构成，随时可能碎裂；而且完全不听使唤。他的神经狂乱地跳动着。他拉下正在摸索的开关，电机启动，反光金属随之降下。
+他伸出一只手臂，那手臂仿佛由干尘构成，随时可能碎裂；而且完全不听使唤。他的神经狂乱地跳动着。他拉下正在摸索的开关，电机启动，反光金属屏蔽板随之降下。
 
 他们正处于超空间之中；旁边伴行着两艘幽灵般的孪生飞船。
 
@@ -72,7 +72,7 @@ They had already prepared a meal, and Arcot was promptly hustled to the galley. 
 “I have an idea,” said Arcot. “I’m hungry! You wait until after I’ve eaten, and I’ll talk.” He fell to on the food.
 
 ===Chinese===
-“这个嘛，”莫里严肃地回答，“正是我们想问你的。我们连一点头绪都没有。我们总共睡了两天，现在我们离所有的宇宙岛（Island Universes）都太远了，根本分辨不出哪个是哪个。我们完全不知道自己在哪儿。
+“这个嘛，”莫里严肃地回答，“正是我们想问你的。我们连一点头绪都没有。我们总共睡了两天，现在我们离所有的岛宇宙（Island Universes）都太远了，根本分辨不出哪个是哪个。我们完全不知道自己在哪儿。
 
 “我让船停了下来；我们只是在漂浮。我确实不知道发生了什么，但我希望你可能有点想法。”
 
@@ -142,7 +142,7 @@ The rest looked at the glowing point of the nebula. Out in space, a star is a ha
 It was as good a course as any, and the ship’s own inertia recommended it; they had only to redirect the ship with greater accuracy.
 
 ===Chinese===
-其他人望向那星云发光的点。在太空中，恒星是一个坚硬、明亮、没有维度的光点。但星云却带着微弱的雾气发光；它们太远了，从不会有恒星那样的明亮光芒，但它们如此巨大，尺度如此宏伟，以至于即使横跨数百万光年的空间，它们看起来也像是边缘模糊不清的小小发光圆盘。当人们透过透明的金属（lux metal）舷窗望出去时，他们看到了柔软的黑色太空帷幕上那模糊的光点。
+其他人望向那星云发光的点。在太空中，恒星是一个坚硬、明亮、没有维度的光点。但星云却带着微弱的雾气发光；它们太远了，从不会有恒星那样的明亮光芒，但它们如此巨大，尺度如此宏伟，以至于即使横跨数百万光年的空间，它们看起来也像是边缘模糊不清的小小发光圆盘。当人们透过透明的光金属（lux metal）舷窗望出去时，他们看到了柔软的黑色太空帷幕上那模糊的光点。
 
 这个方向跟其他方向一样好，而且飞船自身的惯性也推荐它；他们只需更精确地调整航向即可。
 
@@ -294,7 +294,7 @@ The planets were rather more massive than those of Sol. The innermost planet had
 The next, which Morey called Terra, was very much like Earth. At a distance of a hundred and twenty-four million miles from the sun, it must have received almost the same amount of heat that Earth does, for this sun was considerably brighter than Sol.
 
 ===Chinese===
-这些行星的质量比太阳系的行星要大得多。最内层行星的直径是水星的一又三分之一倍，距离主星四百万英里。他将其命名为赫尔墨斯（Hermes）。下一颗行星，他命名为阿佛洛狄忒（Aphrodite），即希腊神话中对应罗马维纳斯的女神，只比金星稍大一点，距离主星约八千万英里——离中心恒星七千五百万英里。
+这些行星的质量比太阳系的行星要大得多。最内层行星的直径是水星的一又三分之一倍，到主星的距离比水星远四百万英里。他将其命名为赫尔墨斯（Hermes）。下一颗行星，他命名为阿佛洛狄忒（Aphrodite），即希腊神话中对应罗马维纳斯的女神，只比金星稍大一点，到主星的距离比金星远约八百万英里——离中心恒星七千五百万英里。
 
 接下来的一颗，莫里称之为特拉（Terra），与地球非常相似。距离恒星一亿两千四百万英里，它接收的热量必然与地球几乎相同，因为这颗恒星比太阳明亮得多。
 

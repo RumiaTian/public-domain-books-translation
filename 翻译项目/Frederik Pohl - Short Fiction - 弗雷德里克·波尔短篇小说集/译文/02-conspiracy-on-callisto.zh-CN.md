@@ -64,7 +64,7 @@ Duane stared at him a long second, then nodded abruptly. “I was right the firs
 Already his hand was streaking toward the grip of his dis-gun, touching it, drawing it forth. But the white-haired man was faster. His arms swept up and pinioned Duane, holding him impotent.
 
 ===Chinese===
-“别管我怎么想，”史蒂文斯说，嗓音干脆而恼怒，“我不在乎公不公平，杜安，除了对我自己的那份公道。这桩买卖全是我一个人干的——货是我提供的。我的价码定死了，十万地球元。安德烈亚斯答应给你多少，与我无关。事实是，我拿走我那份之后，就只剩一万了。你就拿这么多！”
+“别管我怎么想，”史蒂文斯说，嗓音干脆而恼怒，“我不在乎公不公平，杜安，除了对我自己的那份公道。这桩买卖全是我一个人干的——货是我提供的。我的价码定死了，十万地球美元。安德烈亚斯答应给你多少，与我无关。事实是，我拿走我那份之后，就只剩一万了。你就拿这么多！”
 
 杜安死死盯了他一秒，猛地点头。“我一开始就没想错，”他说，“我‘非’杀你不可！”
 
@@ -109,9 +109,6 @@ And the lights went out in a burst of crashing pain for Peter Duane.
 随后主发动机轰然复活，飞船开始对抗自己蓄下的加速度。通道地板以眨眼般的速度腾起，迎面砸向他们——
 
 对彼得·杜安来说，世界在一阵天崩地裂的剧痛里熄了灯。
-
----
-
 ===Original===
 Someone was talking to him. Duane tried to force an eye open to see who it was, and failed. Something damp and clinging was all about his face, obscuring his vision. But the voice filtered in.
 

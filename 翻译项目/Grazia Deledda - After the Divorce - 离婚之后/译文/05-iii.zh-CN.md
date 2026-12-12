@@ -10,7 +10,8 @@ Meanwhile, the Eras pursued their journey under the burning July sun. The road a
 Thus they travelled on, and on; descending steadily towards the bed of a torrent, whose course ran through the bottom of the valley. The path, though not very steep, was rugged and at times difficult to follow as it wound its way between rocks, stretches of barren, dusty ground, and yellow stubble. At long intervals a scraggy tree would raise its solitary head; lifeless, immovable in the breathless atmosphere, like some lonely hermit of the wilderness; its shadow falling athwart the sunbaked earth, like that of a little wandering cloud, lost and frightened in the great expanse of light its presence alone seems to mar. Occasionally the shrill note of a wild bird would issue from one of these oases of shade, only to die away instantly, choked and overpowered by the weight of the all-embracing silence. Big purple thistles, pink-belled convolvuluses, and lilac mallows, rearing themselves here and there in defiance of the sun, seemed only to enhance the general air of desolation; while below and above stretched endless lines of ancient grey stone-walls, covered with dry yellow moss. Fields of uncut grain, with spears like yellow pine-cones, closed in the distance.
 
 ===Chinese===
-他们就这样走啊，走啊，一路朝着一条山洪的河床不断下降；那河床蜿蜒穿过谷底。小路虽不算陡，却崎岖不平，在乱石、成片荒瘠多尘的地面和黄色的麦茬地之间绕来绕去，有时难辨踪迹。隔上老远老远，才有一棵瘦骨嶙峋的树孤零零地昂起头，在这沉闷无风的空气里没有一丝生气、纹丝不动，像荒野中一位孤独的隐士；它的影子横落在烤得发烫的土地上，好比一小朵飘泊的云，迷失而惶恐于那一片浩瀚的光明之中——仿佛唯独它的存在，才给那光明添了一点瑕疵。偶尔有一声野鸟的尖鸣从这样一小片荫凉的绿洲里发出，随即立刻消逝，被那无所不在的寂静的重负噎住、压倒。大朵大朵的紫色蓟花、吊着粉色小铃的旋花、丁香色的锦葵，东一丛西一丛地昂然顶着烈日，反倒像是给四下的荒凉气象更添了几分；而上下远近，伸展着一道道望不到头的古老公灰色石墙，墙上覆着干黄的苔藓。一田一田还没收割的谷物，穗尖挺得像黄色的松果，在远处围拢过来，闭合了视野。
+
+他们就这样走啊，走啊，一路朝着一条山洪的河床不断下降；那河床蜿蜒穿过谷底。小路虽不算陡，却崎岖不平，在乱石、成片荒瘠多尘的地面和黄色的麦茬地之间绕来绕去，有时难辨踪迹。隔上老远老远，才有一棵瘦骨嶙峋的树孤零零地昂起头，在这沉闷无风的空气里没有一丝生气、纹丝不动，像荒野中一位孤独的隐士；它的影子横落在烤得发烫的土地上，好比一小朵飘泊的云，迷失而惶恐于那一片浩瀚的光明之中——仿佛唯独它的存在，才给那光明添了一点瑕疵。偶尔有一声野鸟的尖鸣从这样一小片荫凉的绿洲里发出，随即立刻消逝，被那无所不在的寂静的重负噎住、压倒。大朵大朵的紫色蓟花、吊着粉色小铃的旋花、丁香色的锦葵，东一丛西一丛地昂然顶着烈日，反倒像是给四下的荒凉气象更添了几分；而上下远近，伸展着一道道望不到头的古老灰色石墙，墙上覆着干黄的苔藓。一田一田还没收割的谷物，穗尖挺得像黄色的松果，在远处围拢过来，闭合了视野。
 
 ===Original===
 On, and on, they went. Giovanna’s head was burning beneath her woollen kerchief upon which the sun’s rays beat mercilessly; and big tears coursed silently down her cheeks. She tried to hide them from her mother, who was riding on the saddle, while she was seated on the crupper, but Aunt Bachissia heard, Aunt Bachissia saw, even out of the back of her head; and presently she could contain herself no longer.
@@ -99,13 +100,15 @@ It was nearly dark when the Eras at last reached the village. Mount Bellu, the c
 The Era cottage stood on a little flat clearing, above the level of the street. Higher up on the hillside, overlooking it, was another house, a white one. A large almond-tree, growing beside a piece of crumbling wall that extended from one corner of the cottage, overhung the street, which, beyond this point, merged into the open country.
 
 ===Chinese===
-埃拉家的农舍坐落在一小块平坦的空地上，比街面高出一些。再往山坡上去，俯瞰着它的是另一座房子，一座白房子。农舍一角延伸出一堵破败的残墙，墙边长着一棵高大的扁桃树，树冠罩临着街道；过了这个地方，街道便融入了开阔的野地。
+
+埃拉家的农舍坐落在一小块平坦的空地上，比街面高出一些。再往山坡上去，俯瞰着它的是另一座房子，一座白房子。农舍一角延伸出一堵破败的残墙，墙边长着一棵高大的杏树，树冠罩临着街道；过了这个地方，街道便融入了开阔的野地。
 
 ===Original===
 Scattered about on the level stretch of ground between the two houses﻿—the grey cottage of the Eras and the white dwelling of the Dejases﻿—beneath the shadow of the almond-tree, lay a quantity of great boulders, convenient and comfortable resting-places; hence the spot had come to be used by the villagers as a sort of common or place of public resort. Hardly had the horse stopped before the cottage, when Giovanna slid down and, with lagging steps and hanging head, advanced towards a woman﻿—a relative left in charge during their absence﻿—who came forward to meet them with the baby in her arms. Taking the child from her, Giovanna clasped it closely to her breast, and began to weep, burying her head on the chubby little shoulder. Her tears were now flowing quietly enough, a feeling of numbness and of utter despair crept over her, and the unhappiness of the preceding months seemed as nothing in comparison with the misery and desolation of the present moment. The baby, hardly yet five months old, had clear, violet eyes, and little, unformed features set in a stiff, red cap with fringe hanging down over the forehead. He recognised his mother, and began pulling with all his strength on the end of her kerchief, kicking both little feet, and crying: “*Ah﻿—ah﻿—aah*﻿—”
 
 ===Chinese===
-在两座房子之间那片平整的空地上——一边是埃拉家的灰色农舍，一边是德亚斯家的白色宅子——扁桃树的荫影底下，四处散放着许多大圆石，是又方便又舒适的坐处；因此这块地方渐渐被村里人当作一种公地，一处公共聚会的场所。马在农舍前刚一停下，乔凡娜就溜下鞍来，拖着一双沉重的脚步、垂着头，朝一个女人走去——那是她们不在家时留下照看门户的一位亲戚——她抱着婴孩迎上前来。乔凡娜接过孩子，紧紧搂在胸口，把头埋在那圆胖的小肩膀上，哭了起来。此刻她的眼泪流得已经够平静了，一种麻木和彻底绝望的感觉爬上心头；比起眼前这一刻的凄苦与荒凉，前几个月的不幸简直算不得什么了。那婴孩还不到五个月大，有一双清亮的紫色眼睛，小小的、还没长开模样的五官，扣在一顶硬邦邦的红色小帽里，帽檐的流苏垂在额前。他认出了母亲，开始使出全身力气去拉她头巾的巾角，两只小脚乱蹬，嘴里叫着：“*啊——啊——啊啊*——”
+
+在两座房子之间那片平整的空地上——一边是埃拉家的灰色农舍，一边是德亚斯家的白色宅子——杏树的荫影底下，四处散放着许多大圆石，是又方便又舒适的坐处；因此这块地方渐渐被村里人当作一种公地，一处公共聚会的场所。马在农舍前刚一停下，乔凡娜就溜下鞍来，拖着一双沉重的脚步、垂着头，朝一个女人走去——那是她们不在家时留下照看门户的一位亲戚——她抱着婴孩迎上前来。乔凡娜接过孩子，紧紧搂在胸口，把头埋在那圆胖的小肩膀上，哭了起来。此刻她的眼泪流得已经够平静了，一种麻木和彻底绝望的感觉爬上心头；比起眼前这一刻的凄苦与荒凉，前几个月的不幸简直算不得什么了。那婴孩还不到五个月大，有一双清亮的紫色眼睛，小小的、还没长开模样的五官，扣在一顶硬邦邦的红色小帽里，帽檐的流苏垂在额前。他认出了母亲，开始使出全身力气去拉她头巾的巾角，两只小脚乱蹬，嘴里叫着：“*啊——啊——啊啊*——”
 
 ===Original===
 “Malthinu, my little Malthineddu, my sole comfort in all the earth; your daddy is dead,” sobbed Giovanna.

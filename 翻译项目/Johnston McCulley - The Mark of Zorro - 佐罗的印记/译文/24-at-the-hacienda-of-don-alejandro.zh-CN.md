@@ -124,7 +124,7 @@ Don Alejandro glanced at the deaf and dumb native and grinned. Bernardo grinned 
 “Ah! He would be!” said Don Alejandro.
 
 ===Chinese===
-「我去了一趟普利多家的庄园，同唐·卡洛斯（Don Carlos）和他的夫人谈了谈，也见了洛丽塔 小姐（Señorita Lolita）。」
+「我去了一趟普利多家的庄园，同唐·卡洛斯（Don Carlos）和他的夫人谈了谈，也见了洛丽塔小姐（Señorita Lolita）。」
 
 「那位小姐可合你的意？」
 

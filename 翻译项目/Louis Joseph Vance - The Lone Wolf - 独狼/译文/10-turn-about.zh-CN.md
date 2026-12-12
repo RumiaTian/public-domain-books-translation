@@ -130,7 +130,7 @@ In his fretting, pacing softly to and fro, at each turn he passed his dressing-t
 不错，他手里有欧姆贝夫人的珍珠；可那不是能脱手的货——至少在巴黎脱不了手。
 那么于伊斯曼图纸呢？
 于伊斯曼图纸的种种用场，他短短地运了一回神。
-他心焦起来，放轻脚步来回踱着，每一转折都打梳妆台前经过；偶然一遭，他在镜中照见自己，猛可里立定——仿佛从那副尊容的摹写里窥见了什么，惊得他如遭雷击：那张脸本已倦容沉重，又因筹度这桩骇人的 contretemps（法语：意外的变故）而憔悴不堪。
+他心焦起来，放轻脚步来回踱着，每一转折都打梳妆台前经过；偶然一遭，他在镜中照见自己，猛可里立定——仿佛从那副尊容的摹写里窥见了什么，惊得他如遭雷击：那张脸本已倦容沉重，又因筹度这桩骇人的意外变故（*contretemps*）而憔悴不堪。
 
 ===Original===
 And instantly he was back beside the American, studying narrowly the contours of that livid mask. Here, then, was that resemblance which had baffled him; and now that he saw it, he could not deny that it was unflatteringly close: feature for feature the face of the murderer reproduced his face, coarsened perhaps but recognizably a replica of that Michael Lanyard who confronted him every morning in his shaving-glass, almost the only difference residing in the scrubby black moustache that shadowed the American’s upper lip.
@@ -155,7 +155,7 @@ The insentient masquerader on the floor had called himself “good-enough Smith�
 他干活干得飞快，兴奋得紧弦高吊——一半是绝境里逼出来的孤注，一半才是这计划本身对他常识的召唤，或是对他浪漫脾性的投合。
 两分钟工夫，那撇胡子已从那张呆滞松垂的面具上刮了个一干二净。
 无可置疑，此刻的相像已臻极致；这美国人冒充迈克尔·兰亚德，一冒一个准儿。
-这一步办妥，他便热病一般火速继续筹备。尽管如此，他没有漏掉任何细节。不到二十分钟，他已同那美国人通身换了行头，连衬衫、领子、领带都换到了家；又把从对方身上取来的那几件零碎，连同折叠撬棍和几件随身私物，一并装进自家口袋，就此预备同他自己道别——同那个巴黎所熟识的迈克尔·兰亚德，道一声 adieu（法语：永别）。
+这一步办妥，他便热病一般火速继续筹备。尽管如此，他没有漏掉任何细节。不到二十分钟，他已同那美国人通身换了行头，连衬衫、领子、领带都换到了家；又把从对方身上取来的那几件零碎，连同折叠撬棍和几件随身私物，一并装进自家口袋，就此预备同他自己道别——同那个巴黎所熟识的迈克尔·兰亚德，道一声永别（*adieu*）。
 地板上那位无知无觉的假面客，自称过「尽够用」史密斯；如今他得屈就「尽够用」兰亚德，至少在独狼的用场上尽够一用；无论如何，警察是会照单全收的。而倘若迈克尔·兰亚德的名声注定要披上凶残谋杀的污名，他在九泉之下也无须怨叹，因为借这一场敷衍塞责的死亡，独狼将赢得比从前更阔大的自由。
 
 ===Original===

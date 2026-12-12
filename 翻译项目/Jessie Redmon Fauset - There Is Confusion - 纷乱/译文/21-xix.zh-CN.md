@@ -110,8 +110,6 @@ He dismissed the theme airily, one hand on her shoulder, the other fumbling for 
 
 「噢，我打算把医学撂下不学了。就跟汤姆一块儿干音乐这行得了。天哪，知道你不会介意，可真好，玛吉。真想不通我干吗在老学堂里硬熬这么久，手边现成摆着这么份称心省力的差事。往后还是怎么省事怎么来吧。这世界本就欠我一碗饭吃。」
 
----
-
 ===Original===
 Afterwards, back in his room with the green iron bedstead and the Bye Bible, he felt a difference, a sense of let-downness. He threw himself across the bed and groaned, “Joanna, how could you?”
 

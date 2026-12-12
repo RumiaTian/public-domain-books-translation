@@ -25,7 +25,8 @@ All things concerned seemed to have taken on a new interest, and Mr. Fairbanks 
 “Of course, though,” said Mr. Fairbanks thoughtfully, “you must realize that to a disinterested observer this affair of Mr. Carleton and Miss Burt does not help to turn suspicion away from him.”
 
 ===Chinese===
-“可我不明白，”他抱怨道，“卡尔顿先生何苦那样傻，把圣物匣（reliquary）那桩事瞒起来。他当时为什么不立刻解释清楚？”
+
+“可我不明白，”他抱怨道，“卡尔顿先生何苦那样傻，把圣物盒那桩事瞒起来。他当时为什么不立刻解释清楚？”
 
 “卡尔顿是个性格奇特的人，”罗布说，“他对自己的私事讳莫如深，敏感得躲躲闪闪；又因自己清白，起初压根不怕怀疑会落到自己头上，也就觉得没有理由去讲那桩在旁人眼里不过是愚昧迷信的事。倘若真被推上法庭，他无疑会把这件事和盘托出。他反正是个怪人：极其内敛，敏感得近乎反常，天性又不坦率。可一旦洗脱了嫌疑，他就会好接近些，说不定还能在我们的追查中助一臂之力。”
 
@@ -271,7 +272,8 @@ He thought it over, and decided on a radical course of action.
 Instead of alighting there himself, he wrote a telegram which he had despatched from the way station to Miss Kitty French, and which ran:
 
 ===Chinese===
-可他要在中央车站迎候她的计划，被一桩意外搅了：他坐的这趟车因一处轴箱发热而误点，他得知自己到达纽约时，杜皮伊小姐早已先到了。
+
+可他要在大中央车站迎候她的计划，被一桩意外搅了：他坐的这趟车因一处轴箱发热而误点，他得知自己到达纽约时，杜皮伊小姐早已先到了。
 
 从途中某站折返原路，倒也行得通，可罗布不愿事情没办成便回梅普尔顿去。
 

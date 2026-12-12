@@ -8,11 +8,12 @@ This year there was not much to choose between the two teams. Dacre’s had thre
 This frequently happened, and this year it was almost certain to happen again, for no less a celebrity than MacArthur, commonly known as the Babe, had been heard to state that he was negotiating with his parents to that end. Which House he would go to was at present uncertain. He did not know himself, but it would, he said, probably be one of the two favourites for the cup. This lent an added interest to the competition, for the presence of the Babe would almost certainly turn the scale. The Babe’s nationality was Scots, and, like most Scotsmen, he could play football more than a little. He was the safest, coolest centre three-quarter the School had, or had had for some time. He shone in all branches of the game, but especially in tackling. To see the Babe spring apparently from nowhere, in the middle of an inter-school match, and bring down with violence a man who had passed the back, was an intellectual treat. Both Dacre’s and Merevale’s, therefore, yearned for his advent exceedingly. The reasons which finally decided his choice were rather curious. They arose in the following manner:
 
 ===Chinese===
-圣奥斯汀（St. Austin's）一年一度的宿舍橄榄球杯，今年将在达克家（Dacre's）与梅雷维尔家（Merevale's）之间决出高下：达克家是现任捧杯人，梅雷维尔家去年屈居亚军，而最近五届统共三度捧杯。这只奖杯在梅雷维尔家多少已成一种传统，但近来达克家已成了劲敌，而且——如前文所述——如今捧杯的正是他们。
 
-今年两队实力相去无几。达克家有三人入选一线队（First Fifteen），两人入选二线队；梅雷维尔家则两人入一线，四人入二线。圣奥斯汀并非全然的寄宿学校，各队里最亮的一些球星多为走读生，于是乎，其中一位随时可能突然悟出往日行径之愚妄，洗心革面，皈依某座宿舍，成为其寄宿成员。
+圣奥斯汀（St. Austin's）一年一度的宿舍橄榄球杯，今年将在戴克家（Dacre's）与梅雷维尔家（Merevale's）之间决出高下：戴克家是现任捧杯人，梅雷维尔家去年屈居亚军，而最近五届统共三度捧杯。这只奖杯在梅雷维尔家多少已成一种传统，但近来戴克家已成了劲敌，而且——如前文所述——如今捧杯的正是他们。
 
-这种事屡有发生，而今年几乎笃定要再度发生，因为响当当的名将麦克阿瑟（MacArthur）——人送绰号「宝贝儿」（the Babe）——已有人听他放话，说他正就此与父母磋商。他将投奔哪座宿舍，眼下尚在未定之天。他自己心里也没数，但据他说，多半会是杯赛的两大热门之一。这就给这场争夺平添了兴味，因为宝贝儿一旦驾到，天平几乎必定倾斜。宝贝儿原籍苏格兰，而一如多数苏格兰人，他打起橄榄球来绝非泛泛。他是全校现有、乃至多年来所曾有的最稳、最冷静的中路后锋（centre three-quarter）。这门运动样样他都出彩，尤以扑搂见长。在校际比赛正酣之际，眼看宝贝儿凭空跃出，将一名已甩开后卫的对手狠狠掀翻在地，实为一场智识的盛宴。因此之故，达克家与梅雷维尔家无不对他的降临渴慕之极。最终左右他抉择的缘由颇为离奇。事情是这么来的：
+今年两队实力相去无几。戴克家有三人入选一线队（First Fifteen），两人入选二线队；梅雷维尔家则两人入一线，四人入二线。圣奥斯汀并非全然的寄宿学校，各队里最亮的一些球星多为走读生，于是乎，其中一位随时可能突然悟出往日行径之愚妄，洗心革面，皈依某座宿舍，成为其寄宿成员。
+
+这种事屡有发生，而今年几乎笃定要再度发生，因为响当当的名将麦克阿瑟（MacArthur）——人送绰号「宝贝儿」（the Babe）——已有人听他放话，说他正就此与父母磋商。他将投奔哪座宿舍，眼下尚在未定之天。他自己心里也没数，但据他说，多半会是杯赛的两大热门之一。这就给这场争夺平添了兴味，因为宝贝儿一旦驾到，天平几乎必定倾斜。宝贝儿原籍苏格兰，而一如多数苏格兰人，他打起橄榄球来绝非泛泛。他是全校现有、乃至多年来所曾有的最稳、最冷静的中路后锋（centre three-quarter）。这门运动样样他都出彩，尤以扑搂见长。在校际比赛正酣之际，眼看宝贝儿凭空跃出，将一名已甩开后卫的对手狠狠掀翻在地，实为一场智识的盛宴。因此之故，戴克家与梅雷维尔家无不对他的降临渴慕之极。最终左右他抉择的缘由颇为离奇。事情是这么来的：
 
 ===Original===
 The Babe’s sister was at Girton. A certain Miss Florence Beezley was also at Girton. When the Babe’s sister revisited the ancestral home at the end of the term, she brought Miss Beezley with her to spend a week. What she saw in Miss Beezley was to the Babe a matter for wonder, but she must have liked her, or she would not have gone out of her way to seek her company. Be that as it may, the Babe would have gone a very long way out of his way to avoid her company. He led a fine, healthy, out-of-doors life during that week, and doubtless did himself a lot of good. But times will occur when it is imperative that a man shall be under the family roof. Mealtimes, for instance. The Babe could not subsist without food, and he was obliged, Miss Beezley or no Miss Beezley, to present himself on these occasions. This, by the way, was in the Easter holidays, so that there was no school to give him an excuse for absence.
@@ -172,11 +173,12 @@ There was another long pause.
 “Ah!” said Miss Beezley. She made frequent use of that monosyllable. It generally gave the Babe the same sort of feeling as he had been accustomed to experience in the happy days of his childhood when he had been caught stealing jam.
 
 ===Chinese===
+
 「跟我讲讲圣奥斯汀几位老师的名字，麦克阿瑟先生。」比兹利小姐说。她惯于用考卷的口吻说话，那派头在有些人看来未免近乎专横，好在问题不出在勃朗宁或高等代数上，宝贝儿感激不尽，竟无暇计较这一层。他一口气报出一串名字。
 
-「……再有是梅雷维尔——人挺正派——还有达克。」
+「……再有是梅雷维尔——人挺正派——还有戴克。」
 
-「达克先生是怎样一个人？」
+「戴克先生是怎样一个人？」
 
 「我看，是个相当讨人嫌的家伙。」
 
@@ -184,7 +186,7 @@ There was another long pause.
 
 「呃，我说不清该怎么确切形容。他不打板球，也不沾任何运动。大家普遍认为他是个十足的草包。」
 
-「真的！这可真有意思，麦克阿瑟先生。那么『草包』又是什么？依我看，归结起来，」见宝贝儿竭力搜寻定义，她补充道，「无非是这么回事：您本人不喜欢他。」宝贝儿对这项指控照单全收。达克先生身怀一手炉火纯青的挖苦功夫，曾几度害得他浑身发扭，而挖功了得的老师难得大受欢迎。
+「真的！这可真有意思，麦克阿瑟先生。那么『草包』又是什么？依我看，归结起来，」见宝贝儿竭力搜寻定义，她补充道，「无非是这么回事：您本人不喜欢他。」宝贝儿对这项指控照单全收。戴克先生身怀一手炉火纯青的挖苦功夫，曾几度害得他浑身发扭，而挖功了得的老师难得大受欢迎。
 
 「啊！」比兹利小姐说。这个单音节字她使用得颇为频繁。它通常给宝贝儿带来一种感觉，与童年幸福岁月里偷果酱被当场拿住的滋味一般无二。
 
@@ -218,11 +220,12 @@ Charteris had the journalistic taint very badly. He was always the first to get 
 “Thanks,” said the Babe, placidly. “Good night.”
 
 ===Chinese===
+
 「最近上流社会的一桩罗曼史，你听说了吗，宝贝儿？」两人正走出球场时，他发话道，「不过你当然没听说。你是什么也听不见的。」
 
 「哦？」宝贝儿耐心地问。
 
-「你认识达克吧？」
+「你认识戴克吧？」
 
 「这名字我好像在哪儿听见过。」
 
@@ -240,7 +243,8 @@ The Babe accepted the commission. He was shown into the drawing room. To his con
 “… faculty which he displayed in such poems as ‘Sordello,’ ” said the voice.
 
 ===Chinese===
-几天之后，宝贝儿打完一场临时凑队的橄榄球赛正往家走，被校长半路截住。「麦克阿瑟，」他说，「你回家的路上要经过达克先生的宿舍，对吧？那就麻烦你替我捎话，请他今晚主持晚自习。我发现我去不成了。」按圣奥斯汀的惯例，校长每周须亲临主持一次晚自习；不过他履行这份职责的勤勉程度，一如那位大名鼎鼎的爱尔兰人——能免几回是几回。
+
+几天之后，宝贝儿打完一场临时凑队的橄榄球赛正往家走，被校长半路截住。「麦克阿瑟，」他说，「你回家的路上要经过戴克先生的宿舍，对吧？那就麻烦你替我捎话，请他今晚主持晚自习。我发现我去不成了。」按圣奥斯汀的惯例，校长每周须亲临主持一次晚自习；不过他履行这份职责的勤勉程度，一如那位大名鼎鼎的爱尔兰人——能免几回是几回。
 
 宝贝儿领受了这桩差事。他被引进客厅。令他惊愕的是——他本非应酬场上的人——屋里似乎正进行着一场茶会。门开之际，有人的一句话刚好收尾。
 
@@ -254,9 +258,10 @@ He would have fled if he had been able, but the servant was already announcing h
 “Mr. MacArthur and I have met before,” said Miss Beezley, for it was she. “Curiously enough, the subject which we have just been discussing is one in which he takes, I think, a great interest. I was saying, Mr. MacArthur, when you came in, that few of Tennyson’s works show the poetic faculty which Browning displays in ‘Sordello.’”
 
 ===Chinese===
+
 那嗓音，宝贝儿是认得的。
 
-若是来得及，他早逃了，可仆人已在通传他的名姓。达克先生开始尽地主之谊。
+若是来得及，他早逃了，可仆人已在通传他的名姓。戴克先生开始尽地主之谊。
 
 「麦克阿瑟先生与我从前有过一面之缘，」比兹利小姐说——正是她。「说来也巧，我们方才讨论的题目，我想，恰是他极感兴趣的。麦克阿瑟先生，您进来时我正说：丁尼生（Tennyson）的作品里，鲜有能显出勃朗宁在《索尔代洛》里显出的那种诗才的。」
 
@@ -272,13 +277,14 @@ The Babe delivered his message.
 The Babe had had no intention of going out of his way to that extent, but the chance of escape offered by the suggestion was too good to be missed. He went.
 
 ===Chinese===
-宝贝儿孤立无援地望向达克先生。
 
-「我看，这话可让麦克阿瑟够不着底了。」达克先生说。「麦克阿瑟，你找我有什么事？」
+宝贝儿孤立无援地望向戴克先生。
+
+「我看，这话可让麦克阿瑟够不着底了。」戴克先生说。「麦克阿瑟，你找我有什么事？」
 
 宝贝儿传达了口信。
 
-「哦，是的，当然。」达克先生说。「你今晚经过学舍（School House）吗？若经过，就替我向校长致意，并说我乐意之至。」
+「哦，是的，当然。」戴克先生说。「你今晚经过学舍（School House）吗？若经过，就替我向校长致意，并说我乐意之至。」
 
 宝贝儿本没打算为这事绕这么远的路，但这话送上门来的脱身良机，好得不容错过。他去了。
 
@@ -298,9 +304,10 @@ On his way he called at Merevale’s, and asked to see Charteris.
 “Hullo! Why, was your young heart set in that direction? You amaze and pain me, Babe. I think we’d better have a story on the subject in *The Glow Worm*, with you as hero and Dacre as villain. It shall end happily, of course. I’ll write it myself.”
 
 ===Chinese===
+
 路上他在梅雷维尔家停脚，求见查特里斯。
 
-「我说，查特里斯，」他说，「你还记得你告诉过我达克要结婚了？」
+「我说，查特里斯，」他说，「你还记得你告诉过我戴克要结婚了？」
 
 「记得。」
 
@@ -310,7 +317,7 @@ On his way he called at Merevale’s, and asked to see Charteris.
 
 「我的天！」宝贝儿说。
 
-「嚯！怎么，你那颗少年的心竟是朝着那个方向安放的？你可叫我又惊又痛啊，宝贝儿。我看咱们最好在《萤火虫》上就这个题目登一篇小说，你当男主角，达克当反派。结局自然皆大欢喜。我亲自执笔。」
+「嚯！怎么，你那颗少年的心竟是朝着那个方向安放的？你可叫我又惊又痛啊，宝贝儿。我看咱们最好在《萤火虫》上就这个题目登一篇小说，你当男主角，戴克当反派。结局自然皆大欢喜。我亲自执笔。」
 
 ===Original===
 “You’d better,” said the Babe, grimly. “Oh, I say, Charteris.”

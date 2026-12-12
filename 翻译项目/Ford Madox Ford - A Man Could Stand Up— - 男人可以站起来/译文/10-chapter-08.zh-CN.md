@@ -248,7 +248,8 @@ He looked at Tietjens with infuriated eyes.
 “Look here. You’re an educated man, aren’t you? The sort of man that could write a book. You write a book about that. You write to the papers about it. You’d be more use to the Army doing that than being here. I daresay you’re a good enough officer. Old Campion is too keen a commander to stick a rotten officer into this job, godson or no godson.… Besides, I don’t believe the whole story about you. If a General wanted to give a soft godson’s job to a fellow, it would be a soft job and a fat one. He wouldn’t send him here. So take the battalion with my blessing. You won’t worry over it more than I have: the poor bloody Glamorgan’s.”
 
 ===Chinese===
-「你听着！」他说，「你是个受过教育的人……这场战争最坏的是什么？最*坏*的是什么？你说给我听！」他的胸膛开始起伏。「就是他们不放过我们。从来不！一个都不放过！他们要是放过我们，我们还能打仗。可从来没有。……谁都不放过！还不光是营里那些该死的文书，虽说我搞不来文书。从来搞不来，往后也搞不来。……是家里的人。自己家里人。老天爷在上，你总以为一个可怜虫蹲在战壕里的时候，他们总该放过他吧。……见鬼：我住院的时候还收到过律师的信，谈家里的纠纷。你想想！……想想看！我不是说商家催账那种信。是自家人。我甚至连麦克凯克尼那样的浑老婆都没有——虽说人家说你倒有一个。我老婆有点儿挥霍，孩子们开销大。这已经够烦的了。……可我父亲十八个月前死了。他和我叔合伙。开营造行。他们想把他名下的生意份额从遗产里抠掉，让我老母亲一个子儿不剩。我弟弟妹妹又把遗产官司拖进大法官法院（Chancery），为的是追回我父亲贴补我老婆孩子的那一点点。我驻印度的时候，我老婆孩子住在我父亲家。……如今我在这边。……我的律师说，他们能从我那份里抠：扣他们娘儿几个的赡养费。他管这叫「赠与失效原则」（doctrine of ademption）……失效……原则……我当军士那会儿日子倒好过些，」他阴郁地补了一句，「可军士们也没人放过。总归有小娘们儿追着他们。再不然就是老婆跟比利时人好上了，还有人为这个写信来告状。D连的卡茨中士每礼拜收到一封匿名信，说的都是他老婆。你让他怎么尽职责！可他照尽。我呢，到今天为止也一样。……”他带着重新涌起的火气补充道：
+
+「你听着！」他说，「你是个受过教育的人……这场战争最坏的是什么？最*坏*的是什么？你说给我听！」他的胸膛开始起伏。「就是他们不放过我们。从来不！一个都不放过！他们要是放过我们，我们还能打仗。可从来没有。……谁都不放过！还不光是营里那些该死的文书，虽说我搞不来文书。从来搞不来，往后也搞不来。……是家里的人。自己家里人。老天爷在上，你总以为一个可怜虫蹲在战壕里的时候，他们总该放过他吧。……见鬼：我住院的时候还收到过律师的信，谈家里的纠纷。你想想！……想想看！我不是说商家催账那种信。是自家人。我甚至连麦克凯克尼那样的浑老婆都没有——虽说人家说你倒有一个。我老婆有点儿挥霍，孩子们开销大。这已经够烦的了。……可我父亲十八个月前死了。他和我叔合伙。开营造行。他们想把他名下的生意份额从遗产里抠掉，让我老母亲一个子儿不剩。我弟弟妹妹又把遗产官司拖进大法官法院（Chancery），为的是追回我父亲贴补我老婆孩子的那一点点。我驻印度的时候，我老婆孩子住在我父亲家。……如今我在这边。……我的律师说，他们能从我那份里抠：扣他们娘儿几个的赡养费。他管这叫『赠与失效原则』（doctrine of ademption）……失效……原则……我当军士那会儿日子倒好过些，」他阴郁地补了一句，「可军士们也没人放过。总归有小娘们儿追着他们。再不然就是老婆跟比利时人好上了，还有人为这个写信来告状。D连的卡茨中士每礼拜收到一封匿名信，说的都是他老婆。你让他怎么尽职责！可他照尽。我呢，到今天为止也一样。……」他带着重新涌起的火气补充道：
 
 「你听着。你是个受过教育的人，不是吗？是能写书的那路人。你就写一本书，写这个。你给报纸写信去说这个。你干这个比蹲在这儿对军队更有用。我估摸你这军官当得还算够格。老坎皮恩眼力太毒，绝不会把一个烂军官塞进这个位子，教子也罢、不是教子也罢。……再说，你的那些传闻我一个字也不信。一个将军要是想给哪个家伙安个照顾教子的闲差，那差事得又轻闲又肥。他不会把人派到这儿来。所以，带上我的祝福把这个营收下吧。你为它操的心不会比我多：这个可怜的、该死的格拉摩根郡团。」
 
@@ -256,7 +257,8 @@ He looked at Tietjens with infuriated eyes.
 So he had his battalion! He drew an immense breath. The bumps began to come back along the line. He figured those shells as being like sparrow-hawks beating along a hedge. They were probably pretty accurate. The Germans were pretty accurate. The trenches were probably being knocked about a good deal, the pretty, pinkish gravel falling about in heaps as it would lie in a park, ready to be spread on paths. He remembered how he had been up on the Montagne Noire, still, thank God, behind where they were now. Why did he thank God? Did he really care where the Army was. Probably! But enough to say “thank God” about? Probably too.… But as long as they kept on at the job did anything matter? Anything else? It was keeping on that mattered. From the Montagne Noir he had seen our shells bursting on a thinnish line in the distance, in shining weather. Each shell existing in a white puff, beautifully. Forward and backward along the line.… Under Messines village. He had felt exhilaration to think that our gunners were making such good practice. Now some Hun on a hill was feeling exhilaration over puffs of smoke in our line!… But he, Tietjens was… Damn it, he was going to make two hundred and fifty quid towards living with Valentine Wannop—when you really *could* stand up on a hill… anywhere!
 
 ===Chinese===
-这么说他有营了！他深深吸了一大口气。闷响开始重新沿着防线滚来。他把那些炮弹想象成贴着树篱掠行的雀鹰。它们多半打得相当准。德国人打得相当准。战壕多半正被砸得够呛，那漂亮的淡红色砾石成堆成堆地坍落，就像码在公园里等着铺上小径的模样。他记起自己曾登上蒙塔涅努瓦山（Montagne Noire，法语「黑山」）——谢天谢地，那地方还在他们如今防线的后面。他为什么谢天谢地？他真在乎大军在哪儿吗？多半在乎！可在乎到要说「谢天谢地」的地步吗？多半也。……可只要他们还在把差事撑下去，别的还重要吗？还有什么别的事？要紧的就是撑下去。从蒙塔涅努瓦山上，他望见过我们的炮弹在远处一条细细的战线上炸开，那天日光耀眼。每一发都在一蓬白烟里存在，漂漂亮亮。沿战线往前、又往后。……就在梅西讷（Messines）村底下。他当时心里一阵振奋，想到我们的炮手打得这么准。此刻某个山头上的德国佬正为我方战线上的一蓬蓬烟振奋呢！……而他，蒂金斯，他……见鬼，他要掏出二百五十镑来，贴补同瓦伦丁·万诺普过日子的开销——等到人真*能*在一座山岗上站起来的时候……随便哪儿都行！
+
+这么说他有营了！他深深吸了一大口气。闷响开始重新沿着防线滚来。他把那些炮弹想象成贴着树篱掠行的雀鹰。它们多半打得相当准。德国人打得相当准。战壕多半正被砸得够呛，那漂亮的淡红色砾石成堆成堆地坍落，就像码在公园里等着铺上小径的模样。他记起自己曾登上蒙塔涅努瓦山（Montagne Noire，法语「黑山」）——谢天谢地，那地方还在他们如今防线的后面。他为什么谢天谢地？他真在乎大军在哪儿吗？多半在乎！可在乎到要说「谢天谢地」的地步吗？多半也。……可只要他们还在把差事撑下去，别的还重要吗？还有什么别的事？要紧的就是撑下去。从蒙塔涅努瓦山上，他望见过我们的炮弹在远处一条细细的战线上炸开，那天日光耀眼。每一发都在一蓬白烟里存在，漂漂亮亮。沿战线往前、又往后。……就在梅西讷（Messines）村底下。他当时心里一阵振奋，想到我们的炮手打得这么准。此刻某个山头上的德国佬正为我方战线上的一蓬蓬烟振奋呢！……而他，蒂金斯，他……见鬼，他要挣下二百五十镑，拿来贴补同瓦伦丁·万诺普过日子的开销——等到人真*能*在一座山岗上站起来的时候……随便哪儿都行！
 
 ===Original===
 The Adjutant, Notting, looked in and said:
@@ -424,9 +426,10 @@ The other cried out:
 “I’ve got cancer. A big swelling under the armpit.” He passed his hand over his bare flesh through the opening of his shirt, the long arm disappearing to the elbow. “Good God… I suppose when I said my pals had gone back on me you thought I’d asked them for help and been refused. I haven’t.… They’re all killed. That’s the worst way you can go back on a pal, isn’t it? Don’t you understand men’s language?”
 
 ===Chinese===
+
 蒂金斯分辩道：
 
-「我不清楚那些章程。你方才说你清楚……」
+「我不清楚那些章程。你方才说你得了……」
 
 对面那位喊道：
 
@@ -530,6 +533,7 @@ A problem worried him. He did not like putting it since it might seem to questio
 He had hit on the Colonel’s heel of Achilles.
 
 ===Chinese===
+
 他是铁了心要走一趟战壕。他必须……那句话怎么说来着……「寻一处可与上苍独对的地方」。他也仍抱着那个信条：必须让弟兄们看看他那条面粉口袋似的身躯，一路梦游般踱过去；可神情是留神的。
 
 有个难题困扰着他。他不愿意提，因为提了似乎就是在质疑上校的军事才干。他把话裹了一层说：上校对于同左右翼友邻单位保持联络，可有什么特别的高见？还有传令递信方面。
@@ -537,8 +541,6 @@ He had hit on the Colonel’s heel of Achilles.
 ……那是蒂金斯的一桩痴念。他若能做主，会叫全营日夜操练通讯联络。他始终没能发现这个营里采取过任何这类预防措施。左右两翼的营里也没有。……
 
 他正好撞在了上校的阿喀琉斯之踵上。
-
----
 
 ===Original===
 In the open it became evident: more and more and more and always more evident! The news that General Campion was taking over that command had changed Tietjens’ whole view of the world.
@@ -640,11 +642,12 @@ It occurred to him now that, very likely, the urgent announcements from Staff of
 On the other hand, the whole thing might be a plant of the Huns. The paper—the movement order—might have been meant to reach our Army Headquarters. On the face of it, important movement orders do not lie about in Company offices. Not usually. The Huns might be trying to call our attention to this part of the line whilst their real attack might be coming somewhere else. That again was unlikely because that particular part of the line was so weak owing to poor General Puffles’ unpopularity with the great ones at home that the Huns would be mad if they attacked anywhere else. And the French were hurrying up straight to that spot in terrific force. He might then be a hero!… But he didn’t look like a hero!
 
 ===Chinese===
+
 这桩事留给蒂金斯的，是那家伙被问到打算怎么处置偷来的连队公款时所用的那句话。他要去托特纳姆宫路开一家小糖果铺。他从前，不消说，是个跑堂的：在老康普顿街。蒂金斯迷迷糊糊地想，此人往后会有什么下场。他们对逃兵是怎么处置的？也许拘押起来：也许叫他们在战俘营里当军士。他是回不去德国了。……留给他的就是这些——还有他在那一幕里感到的恐惧与憎恶：仿佛那件事使他自己也堕落了似的。他把这事从心里撂开了。
 
 他现在想到，参谋部各方面那些紧急通报，很可能正是那页纸招出来的！那页令人作呕的家伙想要抢走的纸。他记得，自己当时觉得那么恶心，以至懒得叫人给那家伙上镣铐。……这就引出一串问题：一个人会一面开小差、一面拒绝背叛自己的祖国吗？咳，也可能。人的性格里的矛盾没有个完。看看指挥官：干练的军官和昏聩的蠢驴合于一身：连军务上也如此！
 
-反过来，整桩事也可能是德国佬设的局。那页纸——那道调动命令——也许本来就是打算送到我方集团军司令部去的。明摆着，要紧的调动命令不会乱丢在连部办公室里。通常不会。德国佬或许想把我们注意力引到这段防线上，而真正的进攻落在别处。可这又不象，因为恰是那段防线最薄弱——都怪可怜的帕夫尔斯将军在国内大人物那儿不吃香——德国佬要是改打别处才是疯了。何况法军正以雷霆之势直扑那一点。那么，他倒可能是位英雄！……可他那长相不像英雄！
+反过来，整桩事也可能是德国佬设的局。那页纸——那道调动命令——也许本来就是打算送到我方集团军司令部去的。明摆着，要紧的调动命令不会乱丢在连部办公室里。通常不会。德国佬或许想把我们注意力引到这段防线上，而真正的进攻落在别处。可这又不像，因为恰是那段防线最薄弱——都怪可怜的帕夫尔斯将军在国内大人物那儿不吃香——德国佬要是改打别处才是疯了。何况法军正以雷霆之势直扑那一点。那么，他倒可能是位英雄！……可他那长相不像英雄！
 
 ===Original===
 This sort of complication was wearisome nowadays, though once it would have delighted him to dwell on it and work it out with nice figures and calculations of stresses. Now his only emotion about the matter was that, thank God, it was none of his job. The Huns didn’t appear to be coming.

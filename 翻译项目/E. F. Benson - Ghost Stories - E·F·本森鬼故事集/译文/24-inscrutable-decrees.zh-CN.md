@@ -8,11 +8,11 @@ There, with a shock of arrest, I saw that Sybil Rorke, widow of the late Sir Ern
 What a mysterious affair it had been! No one, I supposed, knew the history of it except he, now that Lady Rorke was dead. If anyone knew, it should have been myself, and yet Archie, my oldest friend, whose best man I was to have been, had never opened his lips to a syllable of explanation. I knew, in fact, no whit more than the whole world knew, namely, that a year after Sir Ernest Rorke’s death the engagement of his widow to the new baronet, Sir Archibald Rorke, was made public, and that within a fortnight of the date fixed for the wedding it was laconically announced that the marriage would not take place. When, on seeing that, I rang Archie up on the telephone, I was told that he had already left London, and he wrote to me a few days later from Lincote﻿—the place in Hampshire, which he had inherited from his cousin﻿—saying that he had nothing to tell me about the breaking off of his engagement beyond the fact that it was true. The whole﻿—he had written a word and carefully erased it﻿—episode was now an excised leaf from his life. He was proposing to stay down at Lincote alone for a month or so, and would then turn on to the new page.
 
 ===Chinese===
-那天早晨，我在《泰晤士报》（*Times*）那些更为庄重的版面上没找到什么重大的新闻，于是，仅仅因为懒得动弹、不愿着手去办那一大堆等着我的事，我翻到头版，从第七栏开始，煞有介事地对着“招聘”栏琢磨起来，心里盼着那位“爱好游戏的淑女”——她正谋求一份家庭女教师的职位——能找到正合心意的事。我扫了一眼各类学术团体主办的讲座启事，暗自庆幸既不必去讲、也不必去听其中任何一场。我推敲起“商业良机”一栏；又徒劳地想去猜想那些神秘的“个人启事”短笺里藏着什么线索，便仍这么横着、像螃蟹似的翻阅，翻到了“讣告续编”。
+那天早晨，我在《泰晤士报》（*Times*）那些更为庄重的版面上没找到什么重大的新闻，于是，仅仅因为懒得动弹、不愿着手去办那一大堆等着我的事，我翻到头版，从第七栏开始，煞有介事地对着「招聘」栏琢磨起来，心里盼着那位「爱好游戏的淑女」——她正谋求一份家庭女教师的职位——能找到正合心意的事。我扫了一眼各类学术团体主办的讲座启事，暗自庆幸既不必去讲、也不必去听其中任何一场。我推敲起「商业良机」一栏；又徒劳地想去猜想那些神秘的「个人启事」短笺里藏着什么线索，便仍这么横着、像螃蟹似的翻阅，翻到了「讣告续编」。
 
 在那儿，我猛地一怔：西比尔·罗克（Sybil Rorke），已故厄内斯特·罗克爵士（Sir Ernest Rorke）的遗孀，已于托基（Torquay）猝然辞世，年仅三十二岁。关于一位曾经那样声名显赫、光彩照人的女子，竟只有这么一则光秃秃的通告，这似乎有些蹊跷；我翻到讣告栏细看，才发现自己方才漫不经心的浏览，竟在那里漏掉了一段表达敬意与惋惜的文字。她在睡梦中死去，并已宣布将进行死因研讯。这么看来，我方才的慵懒倒也派上了些用场，因为阿奇·罗克（Archie Rorke）——厄内斯特爵士的远房表弟，却又是其产业与爵位的继承人——今晚会到乡间来与我小住几日，我能在见到他之前先知晓此事，倒也欣慰。这事会对他有多大影响，或者到底会不会影响他，我全然无从揣想。
 
-这真是一桩扑朔迷离的事！我想，如今罗克夫人既已辞世，除了他，怕再没人知道其中的始末了。如果还有人知道，那本该是我，然而阿奇——我最老的朋友，我本要做他的伴郎的人——却从未向我吐露过半个字的解释。事实上，我所知的，并不比世人所知的多出一丝一毫，即：厄内斯特·罗克爵士去世一年后，其遗孀与新封的准男爵阿奇博尔德·罗克爵士（Sir Archibald Rorke）订婚的消息公之于世；而就在原定婚期前两周，却又简短地宣布婚礼将不再举行。我见报后打电话给阿奇，却被告知他已离开伦敦；几天后他从林科特（Lincote）——汉普郡（Hampshire）的那处地方，他是从表兄那里继承的——给我来信说，关于他解除婚约一事，除了“确有其事”之外，他无可奉告。整件——他原本写了一个词，又细心地涂掉了——“这桩事”，如今已是从他生命里裁去的一页。他打算独自在林科特住上一个月光景，然后再翻到新的一页去。
+这真是一桩扑朔迷离的事！我想，如今罗克夫人既已辞世，除了他，怕再没人知道其中的始末了。如果还有人知道，那本该是我，然而阿奇——我最老的朋友，我本要做他的伴郎的人——却从未向我吐露过半个字的解释。事实上，我所知的，并不比世人所知的多出一丝一毫，即：厄内斯特·罗克爵士去世一年后，其遗孀与新封的准男爵阿奇博尔德·罗克爵士（Sir Archibald Rorke）订婚的消息公之于世；而就在原定婚期前两周，却又简短地宣布婚礼将不再举行。我见报后打电话给阿奇，却被告知他已离开伦敦；几天后他从林科特（Lincote）——汉普郡（Hampshire）的那处地方，他是从表兄那里继承的——给我来信说，关于他解除婚约一事，除了「确有其事」之外，他无可奉告。整件——他原本写了一个词，又细心地涂掉了——「这桩事」，如今已是从他生命里裁去的一页。他打算独自在林科特住上一个月光景，然后再翻到新的一页去。
 
 ===Original===
 Lady Rorke, so I heard, had also left London immediately and passed the summer in Italy. Then she took a furnished house in Torquay, where she lived for the remainder of the year which intervened between the breaking off of her engagement and her death. She cut herself completely off from all her friends﻿—and no woman, surely, ever commanded a larger host of them﻿—saw nobody, seldom went outside her house and garden, and observed the same unbroken silence as did Archie about what had happened. And now, with all her youth and charm and beauty, she had gone down dumb into the Great Silence.
@@ -24,7 +24,7 @@ Lady Rorke, so I heard, had also left London immediately and passed the summer i
 With the prospect of seeing Archie that evening it was no wonder that the thought of Lady Rorke ran all day in my head like a tune heard long ago which now recalled itself to my mind in scattered staves of melody. Meetings and talks with her, phrase by phrase, reconstructed themselves, and as these memories grew definite and complete I found that, even as before, when I was actually experiencing them, there lurked underneath the gay rhythms and joyousness something macabre and mysterious. Today that was accentuated, whereas before when I listened for it, trying to isolate it from the rest and so perhaps dispel it, it was always overscored by some triumphant crescendo: her presence diverted eye and ear alike. Yet such a simile halts; perhaps, still in simile, I shall more accurately define this underlying “something” by saying that her presence was like some gorgeous rosebush, full of flowers, and sun, and sweetness; then, even as one admired and applauded and inhaled, one saw that among its buds and blossoms there emerged the spikes of some other plant, bitter and poisonous, but growing from the same soil as the rose, and intertwined with it. But immediately a fresh glory met your eye, a fresh fragrance enchanted you.
 
 ===Chinese===
-想到今晚会见到阿奇，也就难怪一整天里，罗克夫人的影子都在我脑子里萦回，像一支很久以前听见过的曲子，此刻零零散散地、一节节旋律地重新浮现到心头。与她的一次次会面、一次次交谈，一句一句地在脑中重现；随着这些记忆渐渐清晰、完整起来，我发觉，正如当初亲身经历时一样，在那轻快的节奏与欢乐之下，仍潜伏着某种阴森而诡秘的东西。今日这一点被凸显了出来，而在从前，每当我刻意去捕捉它，想把它从其余部分里分离出来从而或许驱散它时，它又总是被某一节辉煌的渐强所盖过：有她在场，耳目便都被引开了。然而这种比喻终究不贴切；或许，仍沿用比喻，我能更准确地界定这潜伏的“某物”：她在场，好比一丛华丽的蔷薇，满是花朵、满是阳光、满是甜美；随后，就在你欣赏、赞叹、深嗅之际，你却看见，在它的花蕾与花朵之间，钻出了另一种植物的尖刺，又苦又毒，却与蔷薇同根而生，与它缠绕在一起。可紧接着，又有新的光彩扑入你的眼帘，新的芬芳令你神迷。
+想到今晚会见到阿奇，也就难怪一整天里，罗克夫人的影子都在我脑子里萦回，像一支很久以前听见过的曲子，此刻零零散散地、一节节旋律地重新浮现到心头。与她的一次次会面、一次次交谈，一句一句地在脑中重现；随着这些记忆渐渐清晰、完整起来，我发觉，正如当初亲身经历时一样，在那轻快的节奏与欢乐之下，仍潜伏着某种阴森而诡秘的东西。今日这一点被凸显了出来，而在从前，每当我刻意去捕捉它，想把它从其余部分里分离出来从而或许驱散它时，它又总是被某一节辉煌的渐强所盖过：有她在场，耳目便都被引开了。然而这种比喻终究不贴切；或许，仍沿用比喻，我能更准确地界定这潜伏的「某物」：她在场，好比一丛华丽的蔷薇，满是花朵、满是阳光、满是甜美；随后，就在你欣赏、赞叹、深嗅之际，你却看见，在它的花蕾与花朵之间，钻出了另一种植物的尖刺，又苦又毒，却与蔷薇同根而生，与它缠绕在一起。可紧接着，又有新的光彩扑入你的眼帘，新的芬芳令你神迷。
 
 ===Original===
 As I rummaged among my memories of her, certain scenes which significantly illustrated this curiously vivid impression stirred and made themselves manifest to me, and now they were not broken in upon by her presence. One such occurred on the first evening that I ever met her, which was in the summer before the death of her husband. The moment that she entered the room where we were waiting before dinner for her arrival, the stale, sultry air of a June evening grew fresh and effervescent; never have I come across so radiant and infectious a vitality. She was tall and big, with the splendour of the Juno-type, and though she was then close on thirty, the iridescence of girlhood was still hers. Without effort she Pied-pipered a rather stodgy party to dance to her flutings, she caused everyone to become silly and pleased and full of laughter. At her bidding we indulged in ridiculous games, dumb-crambo, and whatnot, and after that the carpet was rolled up and we capered to the strains of a gramophone. And then the incident occurred.
@@ -162,7 +162,7 @@ Again this morning I tried to expunge from that picture, so trivial and yet so v
 Yet through the triumphant music of her pageant, there sounded, to my ears at least, fragments of a very ugly tune. It was not only in these two instances of its emergence that I heard it, it was chiefly and most persistently audible in her treatment of Archie Rorke, her husband’s cousin. Everyone knew, for none could help knowing, that he was desperately in love with her, and it is impossible to imagine that she alone was ignorant of it. It is, no doubt, the instinct of many women to fan a passion which they do not share, and which they have no intention of indulging, just as the male instinct is to gratify a passion that he does not really feel, but there are limits to mercilessness. She was not “cruel to be kind”; she was kind to be demoniacally cruel. She had him always by her; she gave him those little touches and comrade-like licences which meant nothing to her, but crazed him with thirst; she held the glass close to his lips and then tilted it up and showed it him empty. The more charitable explanation was that she, perhaps, knew that her husband could not live long, and that she intended to marry Archie, and such, so it subsequently appeared, her intentions were. But when I saw her feeding him with husks and putting an empty glass to his lips, nothing, to my mind, could account for her treatment of him except a rapture of cruelty at the sight of his aching. And somehow, awfully and aptly, that seemed to fit in with the affair of the thrush, and the meeting with the forlorn child in the dentist’s waiting-room. Yet ever, through that gruesome twilight, there blazed forth her charm and her beauty and the beam of her joyous vitality, and I would cudgel myself for my nasty interpretations.
 
 ===Chinese===
-然而，透过她那场庆典般辉煌的乐声，至少在我耳中，总断断续续地响着一支十分难听的调子。我不仅在上述它冒头的两个场合听见过它，它最响、最缠绵不休的，是在她对待阿奇·罗克——她丈夫的表弟——的态度里。人人都知道——谁也没法不知道——他正发狂地爱着她，而很难想象唯独她对此一无所知。许多女人确有一种本能，要去煽动一份她们并不回报、也无意纵容的激情，正如男人的本能是去满足一份他其实并未真正感觉到的激情；但无情的放肆，总该有个限度。她并非“为行善而残酷”；她是“为行恶魔般的残酷而施小恩”。她总把他留在身边；她给他那些小小的亲昵、那种同伴般的不拘小节，那些对她毫无意义的举动，却渴得他发狂；她把杯子端到他唇边，又把它倾翻过来，让他看着那空空的杯底。更宽容些的解释是，她也许知道丈夫命不久长，并有意要嫁给阿奇，而后来事态的走向，她的意图似乎也正是如此。可当我看见她拿麸皮喂他、把一只空杯举到他唇边，那么在我看来，除了看见他痛苦而生出的一种残忍的狂喜之外，再没有什么能解释她对他的所作所为了。而且，不知怎的，既可怕又恰切地，这一节似乎正与画眉那一幕、与牙医候诊室里那个孤苦孩子那一幕严丝合缝。然而在那一片阴森的暮色里，她的魅力、她的美貌、她那勃勃生机的光彩，又始终灼灼地照出来；我便为自己那些刻薄的解读，一再地敲自己的脑袋。
+然而，透过她那场庆典般辉煌的乐声，至少在我耳中，总断断续续地响着一支十分难听的调子。我不仅在上述它冒头的两个场合听见过它，它最响、最缠绵不休的，是在她对待阿奇·罗克——她丈夫的表弟——的态度里。人人都知道——谁也没法不知道——他正发狂地爱着她，而很难想象唯独她对此一无所知。许多女人确有一种本能，要去煽动一份她们并不回报、也无意纵容的激情，正如男人的本能是去满足一份他其实并未真正感觉到的激情；但无情的放肆，总该有个限度。她并非「为行善而残酷」；她是「为行恶魔般的残酷而施小恩」。她总把他留在身边；她给他那些小小的亲昵、那种同伴般的不拘小节，那些对她毫无意义的举动，却渴得他发狂；她把杯子端到他唇边，又把它倾翻过来，让他看着那空空的杯底。更宽容些的解释是，她也许知道丈夫命不久长，并有意要嫁给阿奇，而后来事态的走向，她的意图似乎也正是如此。可当我看见她拿麸皮喂他、把一只空杯举到他唇边，那么在我看来，除了看见他痛苦而生出的一种残忍的狂喜之外，再没有什么能解释她对他的所作所为了。而且，不知怎的，既可怕又恰切地，这一节似乎正与画眉那一幕、与牙医候诊室里那个孤苦孩子那一幕严丝合缝。然而在那一片阴森的暮色里，她的魅力、她的美貌、她那勃勃生机的光彩，又始终灼灼地照出来；我便为自己那些刻薄的解读，一再地敲自己的脑袋。
 
 ===Original===
 It was early in the spring of next year that I was spending a weekend with her and her husband at Lincote. She had suggested my coming down on Saturday morning before the party assembled later in the day, and at lunch I was alone with her husband and her. Sir Ernest was very silent; he looked ill and haggard, and, in fact, hardly spoke a word except when suddenly he turned to the butler and said, “Has anything been heard of the child yet?” He was told that there was no news, and subsided into silence again. I thought that some queer shadow as of suspense or anxiety crossed Lady Rorke’s face at the question; but on the answer, it cleared off again, and, as if to sweep the subject wholly away, she asked me if I could tolerate a saunter with her through the woods till her guests arrived.
@@ -170,7 +170,7 @@ It was early in the spring of next year that I was spending a weekend with her a
 Out she came like some splendid Diana of the Forests, and like the goddess’s was the swift, swinging pace of her saunter. Spring all round was riotous in blossom and birdsong; it was just that ecstatic moment of the year when the hounds of spring have run winter to death, and as we gained the high ridge of down above the woods she stopped and threw her arms wide.
 
 ===Chinese===
-第二年早春，我在林科特和她及其丈夫一起度周末。她建议我在那天晚些时候大批客人到齐之前，星期六一早就先到；于是午饭时，只有我和她夫妇俩在座。厄内斯特爵士沉默寡言；他看上去病恹恹、形容憔悴，事实上，除了有一次突然转身问管家“那孩子可有消息了吗？”之外，几乎一言不发。被告知尚无音讯后，他又归于沉默。我觉得，问到那孩子时，罗克夫人脸上一闪而过某种古怪的阴影，像是期待，又像是忧虑；可一听那回答，阴影便又散去，她像是想把这话头整个儿扫开似的，转而问我，在她那些客人到来之前，可否陪她在林子里随便走走。
+第二年早春，我在林科特和她及其丈夫一起度周末。她建议我在那天晚些时候大批客人到齐之前，星期六一早就先到；于是午饭时，只有我和她夫妇俩在座。厄内斯特爵士沉默寡言；他看上去病恹恹、形容憔悴，事实上，除了有一次突然转身问管家「那孩子可有消息了吗？」之外，几乎一言不发。被告知尚无音讯后，他又归于沉默。我觉得，问到那孩子时，罗克夫人脸上一闪而过某种古怪的阴影，像是期待，又像是忧虑；可一听那回答，阴影便又散去，她像是想把这话头整个儿扫开似的，转而问我，在她那些客人到来之前，可否陪她在林子里随便走走。
 
 她走了出来，俨然一位光辉的林中狄安娜（Diana of the Forests）；她那轻盈的大步，也正如女神那般。四下里，春光在花与鸟的歌中纵情狂欢；那正是一年之中那个心醉神迷的时刻，春天的猎犬已将冬天追杀至死；当我们登上林子上方那道高高的丘陵山脊时，她停下脚步，张开了双臂。
 
@@ -190,7 +190,7 @@ She paused.
 
 从她身上发出的那道光黯淡了下来，她的双臂垂落，她又往前走去。随后，她声音柔柔的，目光也柔柔的，又开了口。
 
-「就在两天前，这儿发生了一桩很可悲的事，」她说，「一个小女孩——她叫什么来着？哦，是了——艾伦·达文波特（Ellen Davenport）——从村子里送一封信到宅子里来。我不在家，于是她把信留下，据说是动身回家去了。自那以后再没有人见过她。方圆几英里内的各村都散发了她的相貌特征；可正如你午饭时听见的，至今全无音讯；园林里的树丛和灌木丛都搜过了，毫无结果。然而，悲惨之中也有壮美。我昨日去看望她母亲，她悲痛欲绝，却不肯放弃希望。“若是上帝的旨意，”她对我说，“我们定能找到我的艾伦，她还有一口气；若是找到她时她已死了，那也是上帝的旨意。”」
+「就在两天前，这儿发生了一桩很可悲的事，」她说，「一个小女孩——她叫什么来着？哦，是了——艾伦·达文波特（Ellen Davenport）——从村子里送一封信到宅子里来。我不在家，于是她把信留下，据说是动身回家去了。自那以后再没有人见过她。方圆几英里内的各村都散发了她的相貌特征；可正如你午饭时听见的，至今全无音讯；园林里的树丛和灌木丛都搜过了，毫无结果。然而，悲惨之中也有壮美。我昨日去看望她母亲，她悲痛欲绝，却不肯放弃希望。『若是上帝的旨意，』她对我说，『我们定能找到我的艾伦，她还有一口气；若是找到她时她已死了，那也是上帝的旨意。』」
 
 她停了停。
 
@@ -314,7 +314,7 @@ His hands, with which he gripped the arms of his chair, were trembling. Twice he
 
 「『艾伦·达文波特，』她说。
 
-「一阵凌乱的恐惧攫住了我。可也许这小小的白色身影，这双圆睁凝视的眼睛，只是某种幻觉，某种根本不具有客观实在的东西。整整一天，我脑子里都鲜活着地想着那可怜的小娃娃——我亲眼看见她的遗骸从湖底的淤泥里被取出来——于是我极力说服自己，我所见的不过是我心思的某种奇异投射。然而我感到并非如此；它是独立于我之外的。可它为什么要显现，又是为何而来呢？是我执意要西比尔为我举行这场降神会的，如今天知道我多么希望当初没这么要求！只有一桩我倒觉得庆幸，那就是她还处在无意识的出神之中。也许那幻影会在我出神之前再度隐去。
+「一阵凌乱的恐惧攫住了我。可也许这小小的白色身影，这双圆睁凝视的眼睛，只是某种幻觉，某种根本不具有客观实在的东西。整整一天，我脑子里都鲜活地想着那可怜的小娃娃——我亲眼看见她的遗骸从湖底的淤泥里被取出来——于是我极力说服自己，我所见的不过是我心思的某种奇异投射。然而我感到并非如此；它是独立于我之外的。可它为什么要显现，又是为何而来呢？是我执意要西比尔为我举行这场降神会的，如今天知道我多么希望当初没这么要求！只有一桩我倒觉得庆幸，那就是她还处在无意识的出神之中。也许那幻影会在她醒转之前再度隐去。
 
 ===Original===
 “And then I heard a stir of movement from the chair where she sat, and, turning, I saw that she had raised her head. Her eyes were open and on her face such a mask of terror as I have never known human being could wear. Recognition was there, too; I saw that Sybil knew who the phantom was.
@@ -332,7 +332,7 @@ His hands, with which he gripped the arms of his chair, were trembling. Twice he
 “I got up and turned on the switch that kindled the electric lights, and knew that something within me had grown cold and that something had snapped. She still sat where she was, not looking at me at all, but blankly in front of her. She said no word of denial in answer to the terrible accusation that had been uttered. And I think I was glad of that, for there are times when it is not only futility to deny, but blasphemy. For my part, I could neither look at her nor speak to her. I remember holding out my hands to the empty grate, as if there had been a fire burning there. And standing there I heard her rise, and drearily wondered what she would say and knew how useless it would be. And then I heard the whisper of her dress on the carpet and the noise of the door opening and shutting, and when I turned I found that I was alone in the room. Presently I let myself out of the house.”
 
 ===Chinese===
-「随后，我听见她坐的那张椅子里有一阵动静，转过头去，只见她已经抬起了头。她双眼睁开，脸上带着一副我从未想过人能戴得上的恐怖面具。那里面也有认出；我看见西比尔知道那幻影是谁。
+「随后，我听见她坐的那张椅子里有一阵动静，转过头去，只见她已经抬起了头。她双眼睁开，脸上带着一副我从未想过人能戴得上的恐怖面具。那眼神里也有相认之意；我看见西比尔知道那幻影是谁。
 
 「那张在桌子上方幽幽发光的身形，把头转向她，那双苍白的嘴唇再一次张开。
 
@@ -362,7 +362,7 @@ He moved towards the door.
 ===Chinese===
 接着是长长一段沉默，但我没有打破它，因为我感到他还没有完全讲完。
 
-「我曾全心全意地爱过她，」他说，「她知道。也许正因为如此，我从未试图再去找她，她也未试图来找我。那个小小的白色身影，将永远横在我们之间，因为她无法否认它的真实，无法否认它所说的话的真。那么，这就是我的故事了。你甚至不必告诉我，你觉得我当初是否可以另作他法，因为我知道我不能。她也不能。」
+「我曾全心全意地爱过她，」他说，「她知道。也许正因为如此，我从未试图再去找她，她也未试图来找我。那个小小的白色身影，将永远横在我们之间，因为她无法否认它的真实，无法否认它所说的话的真实性。那么，这就是我的故事了。你甚至不必告诉我，你觉得我当初是否可以另作他法，因为我知道我不能。她也不能。」
 
 他站起身来。
 

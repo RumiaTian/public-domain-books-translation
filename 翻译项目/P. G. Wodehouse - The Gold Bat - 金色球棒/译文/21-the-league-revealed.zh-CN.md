@@ -1,4 +1,4 @@
-## XXI The League Revealed / 二十一、联盟现形
+## XXI The League Revealed / 第二十一章 联盟现形
 
 ===Original===
 “What do you think of that?” said Clowes.

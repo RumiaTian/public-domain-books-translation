@@ -1,4 +1,4 @@
-## X The Geek Luftwaffe and the Kragan Airlift / 十 土佬空军与克拉冈空运
+## X The Geek Luftwaffe and the Kragan Airlift / 第十章 土佬空军与克拉冈空运
 
 ===Original===
 At 02:45, an attack developed on the northwestern corner of the Reservation, in the direction of the explosives magazines. It turned out to be relatively trivial. Remnants of the mob that had been broken up by air attack on the road had gotten together and were making rushes in small bands, keeping well spread out. Beating them off took considerable ammunition, but it was accomplished with negligible casualties to the defenders. They finally stopped coming around daylight.
@@ -38,7 +38,7 @@ M’zangwe grimaced. “I haven’t had to put any of them under actual arrest, 
 ===Chinese===
 “你手下那班民政官员，你还摆弄得动吗？”
 
-姆赞圭做了个苦脸。“到目前为止，我还没到真逮捕谁的地步，可我们已经不得不硬把布尔曼从通讯设备跟前架开。他要打电话给你，骂你为什么不着把北部所有的人都撤到孔克鲁克去。”
+姆赞圭做了个苦脸。“到目前为止，我还没到真逮捕谁的地步，可我们已经不得不硬把布尔曼从通讯设备跟前架开。他要打电话给你，骂你为什么不把北部所有的人都撤到孔克鲁克去。”
 
 “他疯了？”
 
@@ -64,7 +64,7 @@ The situation at Konkrook was brightening steadily. The second wave of Kankad’
 ===Chinese===
 到03时30分，天已大亮；对防线西北角的攻击完全停止了。沃林斯比把三百来名斯基尔克劳工发动了起来；他搜罗了能找到的全部篷布，让帐篷铺里的两台缝纫机赶制沙袋。令冯·施利希滕又惊又喜的是，朱尔斯·基夫尼也接手了他那份防空差事，把消防、损管和急救的组织工作做得井井有条。贾曼上校的飞行吉普和战斗车在四郊一圈圈越兜越远地巡逻，见到任何看着像反重力装备的东西就扫射。大约10时30分，西面山坡上开始响起零零星星的骚扰冷枪，有一部分巡逻队只得召回。而在百忙之中，保拉·昆顿还见缝插针，让人备好了一份完整的简报，汇总这颗行星上地球占领区其他各地的情况。
 
-孔克鲁克的局势正稳步好转。坎卡德那支临时拼凑的空运机队的第二波，加上孔克鲁克方面反重力载具的加强，已经抵达；贡贡克岛和大陆农场上如今已有将近两千名生力克拉冈人，坎卡德本人在其中。「毕宿五」号已抵达坎卡德城，正在装载又一千名克拉冈人。……基加克方面再无消息。拂晓时收到麦金农上校发来的电文，大意是土佬已突破他最后的防线，他将炸毁总督府；此后基加克便音讯断绝。……到07时30分，「北极星」号已将杀人团（Murderers）运抵克林克王宫登陆——该团装备着一色的上好地球步枪，外加几挺机枪和几具火箭筒——到08时45分，它又运来了另一个团，食吉尔团（Jeel-Feeders）。连接王宫与总督府的三车道大街已拓宽成六车道，继而又拓宽成八车道。……格兰克的圭多·卡拉梅西尼斯仍与约克克王维持着不安的和平；这位国王仍在盘算，起义者和公司到底谁是最后的赢家，不敢朝任何一个方向迈出不可挽回的一步。……八男四女——塔卡德海东岸一处商站的幸存者——乘一辆卡车抵达孔克鲁克；南岸另一处商站通过电视广播报告，当地土著拒绝起来攻打他们，还把混进去传扬 znidd suddabit 的拉基德门徒中的五个钉上了十字架。
+孔克鲁克的局势正稳步好转。坎卡德那支临时拼凑的空运机队的第二波，加上孔克鲁克方面反重力载具的加强，已经抵达；贡贡克岛和大陆农场上如今已有将近两千名生力克拉冈人，坎卡德本人在其中。「毕宿五」号已抵达坎卡德城，正在装载又一千名克拉冈人。……基加克方面再无消息。拂晓时收到麦金农上校发来的电文，大意是土佬已突破他最后的防线，他将炸毁驻扎官府；此后基加克便音讯断绝。……到07时30分，「北极星」号已将杀人团（Murderers）运抵克林克王宫登陆——该团装备着一色的上好地球步枪，外加几挺机枪和几具火箭筒——到08时45分，它又运来了另一个团，饲吉尔团（Jeel-Feeders）。连接王宫与驻扎官府的三车道大街已拓宽成六车道，继而又拓宽成八车道。……格兰克的圭多·卡拉梅西尼斯仍与约克克王维持着不安的和平；这位国王仍在盘算，起义者和公司到底谁是最后的赢家，不敢朝任何一个方向迈出不可挽回的一步。……八男四女——塔卡德海东岸一处商站的幸存者——乘一辆卡车抵达孔克鲁克；南岸另一处商站通过电视广播报告，当地土著拒绝起来攻打他们，还把混进去传扬 znidd suddabit 的拉基德门徒中的五个钉上了十字架。
 
 ===Original===
 At 11:00, Paula Quinton and Barney Mordkovitz virtually ordered him to get some sleep. He went to his quarters at Company House, downed a spaceship-captain’s-size drink of honey-rum, and slept until 16:00. As he dressed and shaved, he could hear, through the open window, the slow sputter of small-arms’ fire, punctuated by the occasional *whump-whump-whump* of 40 mm auto-cannon or the hammering of a machine-gun.
@@ -102,7 +102,7 @@ The *Northern Star* was still bringing loyal troops into Krink. King Jonkvank, w
 “We are killing traitors wherever we find them!” he exulted. “The city is yellow with their blood; their heads are piled everywhere! How is it with you at Skilk?”
 
 ===Chinese===
-新的报告接连送来。库尔克——东岸自由城邦中最靠北的那座——小型总督府的全体驻军，已乘两艘百英尺长的反重力驳船和五辆飞车抵达坎卡德城。其中两辆飞车比难民船队的其余船只晚了半个钟头才到——它们中途拐到基加克，向奥格齐尔德王致了致意。它们报告说：基加克总督府已成废墟，中央建筑群消失在一个巨大的弹坑里；「扬·斯穆茨」号和「克里斯蒂安·德韦特」号仍停在公司船坞，看来都被摧毁总督府的那场爆炸所伤。其中一辆飞车用火箭和机枪收拾了一伙看样子正想修理这两艘船的基加克人；另一辆则炸飞了奥格齐尔德王的硝化甘油厂。冯·施利希滕接通孔克鲁克，下令组织一次对基加克的轰炸，务使那两艘船彻底趴窝。
+新的报告接连送来。库尔克——东岸自由城邦中最靠北的那座——小型驻扎官府的全体驻军，已乘两艘百英尺长的反重力驳船和五辆飞车抵达坎卡德城。其中两辆飞车比难民船队的其余船只晚了半个钟头才到——它们中途拐到基加克，向奥格齐尔德王致了致意。它们报告说：基加克驻扎官府已成废墟，中央建筑群消失在一个巨大的弹坑里；「扬·斯穆茨」号和「克里斯蒂安·德韦特」号仍停在公司船坞，看来都被摧毁驻扎官府的那场爆炸所伤。其中一辆飞车用火箭和机枪收拾了一伙看样子正想修理这两艘船的基加克人；另一辆则炸飞了奥格齐尔德王的硝化甘油厂。冯·施利希滕接通孔克鲁克，下令组织一次对基加克的轰炸，务使那两艘船彻底趴窝。
 
 「北极星」号仍在往克林克运送效忠的部队。冯·施利希滕致电琼克万克王，对方兴高采烈。
 
@@ -116,7 +116,7 @@ Jonkvank reacted as he was intended to. “Oh, no, general, don’t do all that!
 Von Schlichten shrugged. “When you are strong, you can flog your enemies with a whip; when you are weak, all you can do is kill them. If I had five thousand more troops, here.﻿ ﻿…”
 
 ===Chinese===
-“我们也杀了许多。”冯·施利希滕吹嘘道。“今夜我们还要杀更多；我们正在酿造大威力的炸弹，要让它们如雨点般落在斯基尔克头上，直到没有一块石头还叠在另一块上，没有一个出生才一天的婴孩还活着！”
+“我们也杀了许多。”冯·施利希滕吹嘘道。“今夜我们还要杀更多；我们正在制备大威力的炸弹，要让它们如雨点般落在斯基尔克头上，直到没有一块石头还叠在另一块上，没有一个出生才一天的婴孩还活着！”
 
 琼克万克的反应正如他所料。“哦，别，将军，千万别那样！”他叫起来。“你以地球人的信义答应过我，斯基尔克归我。你要给我的难道是一座废墟和尸体的城？废墟对谁都没用，我又不是吉尔人，不吃尸体。”
 
@@ -130,7 +130,7 @@ Von Schlichten nodded. Jonkvank’s argument made sense; he would have taken a s
 “Well, get as many as you can over here, as soon as possible,” he said. “We’ll try to do as little damage to Skilk as we can, but﻿ ﻿…”
 
 ===Chinese===
-“哦，我一定派兵，尽快派。”琼克万克忙不迭地许诺。“把我最好的团全派来：杀人团、食吉尔团、收尸团（Corpse-Reapers）、蹂躏团（Devastators）、造惧团（Fear-Makers）。只是这桩罪孽的叛乱刚刚在此平定，我总不能冒险——一从城里抽走部队，它马上再闹起来。”
+“哦，我一定派兵，尽快派。”琼克万克忙不迭地许诺。“把我最好的团全派来：杀人团、饲吉尔团、收尸团（Corpse-Reapers）、蹂躏团（Devastators）、造惧团（Fear-Makers）。只是这桩罪孽的叛乱刚刚在此平定，我总不能冒险——一从城里抽走部队，它马上再闹起来。”
 
 冯·施利希滕点点头。琼克万克的理由站得住；换了他自己，也会是同样的立场。
 

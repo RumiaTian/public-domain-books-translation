@@ -7,10 +7,11 @@ And then there would be Hilliard. Merriman had always enjoyed his company, and h
 However, Hilliard insisted on going to the mill, and he, Merriman, could then pay that call on the Coburns. It would not be polite to be in the neighbourhood and not do so. And it would be impossible to call without asking Miss Coburn to come on the river. As the train rumbled on through the rapidly darkening country Merriman began once again to picture the details of that excursion. No doubt they could have tea on board.﻿ ﻿… He mustn’t forget to buy some decent cakes in Bordeaux.﻿ ﻿… Perhaps she would help him to get it ready while Hilliard steered and pottered over his old engines.﻿ ﻿… He could just imagine her bending over a tea tray, her graceful figure, the little brown tendrils of her hair at the edge of her tam-o’-shanter, her brown eyes flashing up to meet his own.﻿ ﻿…
 
 ===Chinese===
-晚上九点，开往欧洲大陆的船车联运列车驶出查令十字车站（Charing Cross），其时暮色已经四合，西摩·梅里曼（Seymour Merriman）坐在头等车厢的一角。白日里天朗气清、阳光灿烂，看来一段好天气还大有指望。此刻列车隆隆驶过车站尽头的大桥，天空与河流展现出一片绚丽的图景：绯红、粉红与金黄，渐渐晕染，由紫罗兰色、灰色，直到近乎墨黑。透过桥梁钢架的格构，北岸一座座高大的楼宇衬着远处的天光短暂地显出身影，一团团黑沉沉、楼顶锯齿般参差的庞然巨影；随后河过桥尽，近处的屋宇遮断了视野，列车一头扎进南伦敦迷宫般杂芜无际的市井。
+
+晚上九点，开往欧洲大陆的船车联运列车驶出查令十字车站，其时暮色已经四合，西摩·梅里曼坐在头等车厢的一角。白日里天朗气清、阳光灿烂，看来一段好天气还大有指望。此刻列车隆隆驶过车站尽头的大桥，天空与河流展现出一片绚丽的图景：绯红、粉红与金黄，渐渐晕染，由紫罗兰色、灰色，直到近乎墨黑。透过桥梁钢架的格构，北岸一座座高大的楼宇衬着远处的天光短暂地显出身影，一团团黑沉沉、楼顶锯齿般参差的庞然巨影；随后河过桥尽，近处的屋宇遮断了视野，列车一头扎进南伦敦迷宫般杂芜无际的市井。
 这趟旅行最初被提出来时，梅里曼心里那一点小小的、愉快的兴奋，并没有随着念头的新鲜劲儿褪去而消减。打从上学当孩子的时候起，他还从来不曾这样热切地盼望过一个假期。单说乘机动艇出游，便是一桩全新的体验。他从来没有做过任何形式的巡游。最接近的一回，是在诺福克湖区（Norfolk Broads）玩了两天帆船，可他只觉得那玩意儿单调乏味，能结束时倒松了口气。但这一趟，他料想必是另一番光景。他喜欢在国外四处溜达，不是钻在世界大都会的大旅馆里——那种旅馆说到底全世界都如出一辙——而是到能接触地道异国生活的地方去。再说，要领略一个国家，还有什么比乘着机动艇慢慢巡行它的水路更好的法子？梅里曼对前景心满意足。
-再说，还有希利亚德（Hilliard）作伴。梅里曼向来喜欢和他相处，觉得此人是旅途上再理想不过的伙伴。诚然，希利亚德对卡车那桩事犯起了偏执劲儿。梅里曼对此事有那么点兴趣，可若叫他自己，做梦也想不到要回那家锯木厂去查个究竟。但希利亚德似乎兴致极高。他这副态度，无疑有一部分可以归到他天生爱解谜断案上头。也许，他还半信半疑地当真觉着自己那套走私的怪想有些门道，或者至少觉得，万一那*当真*是实情，他就有机会露上一手，干成一桩能让他扬名立万的大事。一个人的本行把心思浸染到何等地步！梅里曼想。眼前这位希利亚德，就因为身在海关（the Customs），念头便全往海关的行当上跑，一碰到弄不明白的事，张口就往走私上头猜。他若当过兵，就会猜是偷运军火；若是个政客，就会猜是往国内夹带无政府主义书刊的门道。唉，他是没见过玛德琳·科伯恩（Madeleine Coburn）！等他见了她，这么荒唐的念头很快就会丢开。说她会掺和这种事，这念头荒唐得连叫人生气都不配。
-话说回来，希利亚德坚持要去锯木厂，那么他梅里曼便可以趁便到科伯恩家拜望。到了那一带而不登门，未免失礼；而登了门，断无不请科伯恩小姐（Miss Coburn）同游河上之理。列车隆隆驶过渐渐暗下去的乡野，梅里曼又开始在心里描画那趟出游的种种细节。到时候自然可以在船上用茶。……他可别忘了在波尔多（Bordeaux）买些像样的点心。……也许她会帮他张罗，而希利亚德在旁边掌舵、摆弄他那些老引擎。……他简直能想见她俯身在茶盘前的模样：窈窕的身段，塔姆帽帽檐边一绺绺褐色的小鬈发，那双褐色的眼睛倏地抬起，与他的目光相遇。……
+再说，还有希利亚德作伴。梅里曼向来喜欢和他相处，觉得此人是旅途上再理想不过的伙伴。诚然，希利亚德对卡车那桩事犯起了偏执劲儿。梅里曼对此事有那么点兴趣，可若叫他自己，做梦也想不到要回那家锯木厂去查个究竟。但希利亚德似乎兴致极高。他这副态度，无疑有一部分可以归到他天生爱解谜断案上头。也许，他还半信半疑地当真觉着自己那套走私的怪想有些门道，或者至少觉得，万一那*当真*是实情，他就有机会露上一手，干成一桩能让他扬名立万的大事。一个人的本行把心思浸染到何等地步！梅里曼想。眼前这位希利亚德，就因为身在海关，念头便全往海关的行当上跑，一碰到弄不明白的事，张口就往走私上头猜。他若当过兵，就会猜是偷运军火；若是个政客，就会猜是往国内夹带无政府主义书刊的门道。唉，他是没见过玛德琳·科伯恩！等他见了她，这么荒唐的念头很快就会丢开。说她会掺和这种事，这念头荒唐得连叫人生气都不配。
+话说回来，希利亚德坚持要去锯木厂，那么他梅里曼便可以趁便到科伯恩家拜望。到了那一带而不登门，未免失礼；而登了门，断无不请科伯恩小姐同游河上之理。列车隆隆驶过渐渐暗下去的乡野，梅里曼又开始在心里描画那趟出游的种种细节。到时候自然可以在船上用茶。……他可别忘了在波尔多买些像样的点心。……也许她会帮他张罗，而希利亚德在旁边掌舵、摆弄他那些老引擎。……他简直能想见她俯身在茶盘前的模样：窈窕的身段，塔姆帽帽檐边一绺绺褐色的小鬈发，那双褐色的眼睛倏地抬起，与他的目光相遇。……
 
 ===Original===
 Dover came unexpectedly soon and Merriman had to postpone the further consideration of his plans until he had gone on board the boat and settled down in a corner of the smoker room. There, however, he fell asleep, not awaking until roused by the bustle of the arrival in Calais.
@@ -113,8 +114,9 @@ Hilliard paused, while Merriman congratulated him on his journey.
 “I know you did, but wait a minute. I got back to the forest again in the shelter of the mill building, and I walked around through the trees and chose a place for what I wanted to do next morning. I had decided to spend the day watching the lorries going to and from the works, and I naturally wished to remain unobserved myself. The wood, as you know, is very open. The trees are thick, but there is very little undergrowth, and it’s nearly impossible to get decent cover. But at last I found a little hollow with a mound between it and the lane and road﻿—just a mere irregularity in the surface like what a Tommy would make when he began to dig himself in. I thought I could lie there unobserved, and see what went on with my glass. I have a very good prism monocular﻿—twenty-five diameter magnification, with a splendid definition. From my hollow I could just see through the trees vehicles passing along the main road, but I had a fairly good view of the lane for at least half its length. The view, of course, was broken by the stems, but still I should be able to tell if any games were tried on. I made some innocent looking markings so as to find the place again, and then went back to the river and so to the bridge and my taxi.”
 
 ===Chinese===
+
 希利亚德顿了顿，梅里曼对他这趟航程称贺了一番。
-“是啊，我们运气不算坏。”他又说了下去，“可这其实并不是我要跟你讲的事。我随身带了钓竿钓具，星期天我雇了辆汽车，沿巴约讷（Bayonne）公路开出城，一直来到你说的那座横跨小河的桥——原来那条河就叫莱斯克河（the Lesque）。我吩咐司机六点回来接我，自己沿着河往下走，做了一番踏勘。厂里歇工，我借着厂房挡住经理住宅的视线，凑到近前，痛痛快快四下里看了一遍，没让人察觉——至少我想是没让人察觉。唔，我得说，那整套营生看上去是真格的。那些截好的树段毫无疑问就是坑木，我愣是找不出一丁点儿可疑的地方来。”
+“是啊，我们运气不算坏。”他又说了下去，“可这其实并不是我要跟你讲的事。我随身带了钓竿钓具，星期天我雇了辆汽车，沿巴约讷公路开出城，一直来到你说的那座横跨小河的桥——原来那条河就叫莱斯克河（the Lesque）。我吩咐司机六点回来接我，自己沿着河往下走，做了一番踏勘。厂里歇工，我借着厂房挡住经理住宅的视线，凑到近前，痛痛快快四下里看了一遍，没让人察觉——至少我想是没让人察觉。唔，我得说，那整套营生看上去是真格的。那些截好的树段毫无疑问就是坑木，我愣是找不出一丁点儿可疑的地方来。”
 “我早说过，这里头不可能真有什么毛病。”梅里曼插嘴道。
 “我知道你说过，可你先容我讲完。我借着厂房的遮蔽退回林子里，在树木间绕行，为第二天早晨要干的事选好了一处地方。我已打定主意，要用一整天的工夫盯住进出厂子的卡车，自然也希望自己别暴露。那片林子你也知道，非常透空。树长得很密，可林下灌木极少，想找个像样的藏身处几乎不可能。但最后我终于找到一小片洼地，它与那条小道和公路之间隔着一道土脊——不过是地面上一点小小的不平，就像英国大兵刚动手挖散兵坑时堆起的那点土。我想，我趴在那儿不至于被发现，还能用望远镜观察动静。我有一具上好的棱镜单筒望远镜——二十五倍放大，成像极为清晰。从我的洼地里，透过树身正好能望见公路上过往的车辆，而对那条小道，至少半段路视野相当不错。视线固然时时被树干截断，可若是有人耍什么花招，我应当看得出来。我做了几处不起眼的记号，好回头再找到这地方，然后回到河边，一路走回桥头，上了我的汽车。”
 
@@ -213,8 +215,9 @@ Hilliard nodded swiftly.
 “I think it is.” Hilliard spoke very quietly. “I think it’s your business and mine﻿—the business of any decent man. There’s a chance that Miss Coburn may be in danger. We should make sure.”
 
 ===Chinese===
+
 “我说不上自己有多想。”
-“咱们俩都想，”希利亚德斩钉截铁地重申，“而且咱们俩都有正当的理由。你听着。先说我的。我在海关总署（Customs Department）做事，调查可疑的进口买卖，本就是我的分内之事。我设法查清有没有走私在进行，难道不算名正言顺？当然名正言顺。再说，梅里曼，我也不能装不知道：这样的案子若由我揭发出来，我这个人就算功成名就了。可你记住，咱们不是存心跟这些人过不去，只是要弄清楚他们是不是在坑害咱们。这道理站得住吧？”
+“咱们俩都想，”希利亚德斩钉截铁地重申，“而且咱们俩都有正当的理由。你听着。先说我的。我在海关总署做事，调查可疑的进口买卖，本就是我的分内之事。我设法查清有没有走私在进行，难道不算名正言顺？当然名正言顺。再说，梅里曼，我也不能装不知道：这样的案子若由我揭发出来，我这个人就算功成名就了。可你记住，咱们不是存心跟这些人过不去，只是要弄清楚他们是不是在坑害咱们。这道理站得住吧？”
 “这么说对你或许成立，可我看不出这事跟我有什么相干。”
 “我看有相干。”希利亚德说得很轻，“我认为这是你的事，也是我的事——是任何一个正派人的事。科伯恩小姐有可能身处险境。咱们应当弄个明白。”
 

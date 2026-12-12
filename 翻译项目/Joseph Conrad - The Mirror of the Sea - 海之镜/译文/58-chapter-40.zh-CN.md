@@ -14,10 +14,10 @@ She who was my cradle in those years had been built on the River of Savona by a 
 ===Chinese===
 如果地中海——所有航海者那令人敬畏（有时脾气坏得可怕）的乳母——注定要摇晃我的青春，那么为这摇篮提供必要的襁褓，命运便将它交给了最随意的一群不靠谱的年轻人（尽管他们个个比我年长），这些人仿佛被普罗旺斯的阳光灌醉了，以巴尔扎克（Balzac）《十三人故事》（*Histoire des Treize*）为范本，掺着几分披风与剑（*de cape et d'épée*）的浪漫，挥霍着生活，轻浮而快活。
 
-那些年里充当我摇篮的那条船，由一位著名的造船匠在萨沃纳河（River of Savona）上建造，由另一位好心人在科西嘉装配索具，证件上登记为一艘六十吨的"塔尔塔纳帆船"（tartane）。实际上，她是一艘地道的巴朗瑟勒帆船（balancelle），两根短桅前倾，两根弯曲的横桁各与船体等长；一个真正的拉丁之湖的孩子，两面巨大的帆展开来像海鸟纤细身躯上尖尖的翅膀，而她自己——像一只鸟——与其说在航行，不如说在海面上掠过。
+那些年里充当我摇篮的那条船，由一位著名的造船匠在萨沃纳河（River of Savona）上建造，由另一位好心人在科西嘉装配索具，证件上登记为一艘六十吨的“塔尔塔纳帆船”（tartane）。实际上，她是一艘地道的巴朗瑟勒帆船（balancelle），两根短桅前倾，两根弯曲的横桁各与船体等长；一个真正的拉丁之湖的孩子，两面巨大的帆展开来像海鸟纤细身躯上尖尖的翅膀，而她自己——像一只鸟——与其说在航行，不如说在海面上掠过。
 
 ===Original===
 Her name was the *Tremolino*. How is this to be translated? The *Quiverer*? What a name to give the pluckiest little craft that ever dipped her sides in angry foam! I had felt her, it is true, trembling for nights and days together under my feet, but it was with the high-strung tenseness of her faithful courage. In her short, but brilliant, career she has taught me nothing, but she has given me everything. I owe to her the awakened love for the sea that, with the quivering of her swift little body and the humming of the wind under the foot of her lateen sails, stole into my heart with a sort of gentle violence, and brought my imagination under its despotic sway. The *Tremolino*! To this day I cannot utter or even write that name without a strange tightening of the breast and the gasp of mingled delight and dread of one's first passionate experience.
 
 ===Chinese===
-她的名字叫*特雷莫利诺号*（*Tremolino*）。这个名字该怎么译？*颤动号*（*The Quiverer*）？把这样的名字赐给一条曾在怒涛的白色泡沫中侧身破浪的最勇敢的小船，未免太不像话了！诚然，我感受过她在我的脚下日日夜夜地颤抖，但那是她忠实勇气的紧绷与亢奋。在她短暂而辉煌的生涯中，她没有教给我什么，却给了我一切。我对大海被唤醒的热爱，正是拜她所赐——伴随着她那灵巧小船身的震颤和拉丁帆脚下风的嗡鸣，这热爱以一种温柔的暴力潜入了我的心房，将我的想象力置于它专横的统治之下。*特雷莫利诺号*！直到今天，每当我念出或写下这个名字，胸口总会涌起一种奇异的紧缩感，夹杂着初次激情体验的欣喜与畏惧，令人屏息。
+她的名字叫特雷莫利诺号（*Tremolino*）。这个名字该怎么译？颤动号（*The Quiverer*）？把这样的名字赐给一条曾在怒涛的白色泡沫中侧身破浪的最勇敢的小船，未免太不像话了！诚然，我感受过她在我的脚下日日夜夜地颤抖，但那是她忠实勇气的紧绷与亢奋。在她短暂而辉煌的生涯中，她没有教给我什么，却给了我一切。我对大海被唤醒的热爱，正是拜她所赐——伴随着她那灵巧小船身的震颤和拉丁帆脚下风的嗡鸣，这热爱以一种温柔的暴力潜入了我的心房，将我的想象力置于它专横的统治之下。特雷莫利诺号！直到今天，每当我念出或写下这个名字，胸口总会涌起一种奇异的紧缩感，夹杂着初次激情体验的欣喜与畏惧，令人屏息。

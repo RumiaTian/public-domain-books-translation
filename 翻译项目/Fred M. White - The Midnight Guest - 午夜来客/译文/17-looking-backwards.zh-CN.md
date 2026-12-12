@@ -172,7 +172,8 @@ She could see it now quite clearly in her mind. The pleasant-mannered chambermai
 Mrs. Delahay started. With difficulty she restrained her feelings, for the chambermaid’s innocent words had let a flood of light in a dark place. In the happy old days people were constantly mistaking her for her sister. Was it possible that her sister was still alive? Was it possible that she had been deceived all this time? A little dissimulation might be the means of getting the truth from the voluble chambermaid.
 
 ===Chinese===
-德拉海夫人猛然一惊。她好不容易才按捺住自己的情绪，因为客房女侍这几句无心之言，已在幽暗的地方照进了一大亮光。在从前那些幸福的日子里，人们就常把她错认成她的姐姐。莫非她的姐姐可能还活着？莫非这些年她一直受着欺骗？稍稍周旋一番，也许就能从这喋喋不休的客房女侍嘴里套出真相来。
+
+德拉海夫人猛然一惊。她好不容易才按捺住自己的情绪，因为客房女侍这几句无心之言，已在幽暗的地方照进了一大片亮光。在从前那些幸福的日子里，人们就常把她错认成她的姐姐。莫非她的姐姐可能还活着？莫非这些年她一直受着欺骗？稍稍周旋一番，也许就能从这喋喋不休的客房女侍嘴里套出真相来。
 
 ===Original===
 “You have sharp eyes,” she said, “and, no doubt, a good memory. How long did I stay here, and where did I go afterwards?”

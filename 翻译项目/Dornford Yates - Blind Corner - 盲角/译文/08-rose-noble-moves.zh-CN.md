@@ -102,11 +102,12 @@ I do not think either of us doubted that the fat was now in the fire: for that a
 The time was half past ten; and Mansel was due to arrive at eleven o’clock.
 
 ===Chinese===
+
 他的报告实在叫人心慌。
 
-「河对岸有人：我望见火把闪了一下光。」
+「河对岸有人：我望见手电筒闪了一下光。」
 
-我想我们俩谁也不疑心大祸已然临头：因为盗贼一伙之外，谁会在采石场左近——说实在的，方圆二十英里——拿着一支电火把，那是断断想不到的。
+我想我们俩谁也不疑心大祸已然临头：因为盗贼一伙之外，谁会在采石场左近——说实在的，方圆二十英里——拿着一支手电，那是断断想不到的。
 
 这时是十点半；曼塞尔定的是十一点到。
 
@@ -142,9 +143,10 @@ Indeed, the night itself was an invisible cloak: I never remember darkness so im
 I then did my best to consider what manner of ambush the thieves would determine to lay, but could only decide that the track which led to the quarry and the junction of the two roads were, for the moment, the two most probable points: we, therefore, crossed the road and began to move towards the junction, in the hope of hearing some sound which would help us to a better understanding of what was afoot. The track which led to the quarry ran out of the Villach road.
 
 ===Chinese===
+
 我们很快过了水，在一条汩汩作响的小溪汇入大河的地方上了岸，便在溪沟里穿衣服，不大担心被人瞧见听见。
 
-说真的，黑夜本身就是一件隐身斗篷：这样密不透风怎么穿的黑，我平生未记：空气也一丝不动。
+说真的，黑夜本身就是一件隐身斗篷：这样密不透风的黑，我平生未记：空气也一丝不动。
 
 我随即竭力揣想盗贼会布下什么样的埋伏，却只能断定，通往采石场的小道和两条路的岔口，此刻是两处最可能的地界：于是我们横过大路，朝岔口走去，指望听见点什么声响，好把眼前的事看得更明白些。通往采石场的小道，正是打菲拉赫大路岔出去的。
 
@@ -264,11 +266,12 @@ So thick was the darkness that Bell, not unnaturally, sculled to the side of the
 We had just passed the slope of the woods and come to the cliff, when a torch was flashed twice from the bank five paces away. Before we could think, came two flashes from the opposite side.
 
 ===Chinese===
+
 我们悄没声地顺流而下；将近河湾，曼塞尔一示意，摇桨的贝尔便扣桨浮住。四下里什么也听不见；随水漂了片刻，曼塞尔低声叫贝尔朝溜槽划。
 
 黑得这样浓，贝尔自然把船荡向溪流侧边，等辨出河岸，才顺着岸边往下划。
 
-我们刚过林子的坡脚，来到崖前，五步开外的岸边，火把连闪了两下。我们还没来得及想，对岸又闪了两下。
+我们刚过林子的坡脚，来到崖前，五步开外的岸边，手电筒连闪了两下。我们还没来得及想，对岸又闪了两下。
 
 ===Original===
 And that was all.
@@ -366,11 +369,12 @@ He was lightly clad, but the clothes he was wearing were drenched; and the absur
 For a moment he fumbled: then the bright eye of a torch illumined the chamber.
 
 ===Chinese===
+
 那份恶心，那份惊骇，我永远写不出来：可脑子是件古怪的器官——我躺在石地上，压着他那一大坨身躯，居然还在想，以罗斯·诺布尔那身肥膘，攀上溜槽实在算得一项惊人的业绩，又纳闷他没赌一句咒，这一程是怎么上来的。
 
 他衣衫单薄，穿在身上的却全湿透了；说我落在一头水怪爪牙里，这荒唐的念头实在叫我作呕。尽管如此，我还算明白，只有躺着不动：过了一小会儿，罗斯·诺布尔撑起了双膝。
 
-他摸索了片刻：随后，一支火把亮眼般的光照亮了石室。
+他摸索了片刻：随后，一支手电筒亮眼般的光照亮了石室。
 
 ===Original===
 At this my heart leaped up, for, had he desired to apprise Mansel of his entry, he could not have found a surer or swifter way; for all the three windows were open, and their sudden radiance was bound to publish my plight.
@@ -452,11 +456,12 @@ This show of strength surprised me, for the flap was very heavy, and I would nev
 Rose Noble took the torch from his mouth and leaned his back against the wall.
 
 ===Chinese===
-他随即叉开腿骑上溜槽，把火把衔在牙间，腾出的那只手摸着梯子，把它收了上来。接着他拿起活门，安回原处。
+
+他随即叉开腿骑上溜槽，把手电筒衔在牙间，腾出的那只手摸着梯子，把它收了上来。接着他拿起活门，安回原处。
 
 这份力气叫我吃惊：活门沉得很，这样肥胖虚软的一个人，竟能把这么重的活儿做得毫不费力，我断断想不到。
 
-罗斯·诺布尔从牙间取下火把，脊背靠上墙根。
+罗斯·诺布尔从牙间取下手电筒，脊背靠上墙根。
 
 ===Original===
 “When Ellis comes,” said he, “I shall ask you to show us around. I like to think that you will grant that request.” I said nothing, and after a moment he continued slowly enough. “Nobody likes getting stuck: but, when he’s stuck good and proper, the wise guy swallows his dose. And now, listen to me, you young fool. I’ve taken possession here, *and here I stay*: so long as I stay, Mansel will remain outside: he’s very welcome to get up that drain﻿—if he can; but, short of the ladder, I don’t believe he’ll try. If he wants the well, he can have it: but I rather fancy he’ll be thinking more about you﻿—they say blood’s thicker than water﻿ ﻿… Well, he’s welcome to think. If he asks me, *I haven’t seen you: I found the ladder waiting and came right up*.”
@@ -518,7 +523,8 @@ I shrugged my shoulders.
 “Yes,” said Rose Noble. “I am. Maybe it’s a shade one-sided; but you gave it that name.” He jerked his torch at the ramp which led to the oubliette. “I’ve yet to see these diggings; but I haven’t played ‘King o’ the Castle’ for a whole raft of years, and I guess it’ll save us all time if you give me the book of the rules. In return, I offer you a painless captivity, a hell of a lot of hard work, and a free pass-out three days after we touch.”
 
 ===Chinese===
-「是，」罗斯·诺布尔说，「我是想做。也许偏了一星半点；可『买卖』这名字是你叫的。」他把火把朝通往囚井的坡道一扬。「这坑道我还一眼没看；『山大王』的把戏，我也整整好些年没玩了，我想你把规则手册交给我，咱们彼此都省工夫。作为回礼，我给你一场不遭罪的囚禁、一大堆要命的苦活，还有我们得手三天之后的一纸自由离场凭证。」
+
+「是，」罗斯·诺布尔说，「我是想做。也许偏了一星半点；可『买卖』这名字是你叫的。」他把手电筒朝通往囚井的坡道一扬。「这坑道我还一眼没看；『山大王』的把戏，我也整整好些年没玩了，我想你把规则手册交给我，咱们彼此都省工夫。作为回礼，我给你一场不遭罪的囚禁、一大堆要命的苦活，还有我们得手三天之后的一纸自由离场凭证。」
 
 ===Original===
 I laughed.
@@ -542,7 +548,8 @@ I could not think what to do.
 I was unarmed, for I had left my pistol for Rowley when he had taken my place: the other firearms hung upon a wall of the chamber, all of them loaded, but all of them out of my reach. Yet, had they lain by my side, the fellow had me in check; and I knew that, were I to move, he would shoot me down. For all that, my case was nothing to what it must be when Ellis and Job were come. Till then, at least, we were but man to man: but, if Rose Noble was able to bring but one of them up, I was as good as lost: and so was our enterprise. That I must, therefore, take action before they could enter the shoot was very evident, and I saw at once that when he went to admit them was the moment to make my attempt. His torch, of course, was his blessing, and my unspeakable curse: but for this we should have been better matched, for, though he had his pistol, I knew my way about and was, indeed, accustomed to moving in the gallery without any light. I, therefore, determined, something desperately, that, when he stooped for the flap, by hook or by crook I must dash the torch from his mouth, and, if I could not there and then follow up this assault, at least to jump to one side and so out of his ken.
 
 ===Chinese===
-我身上没有家伙——罗利接替我时，手枪留给了他：其余枪械挂在石室墙上，支支上着膛，却支支够不着。其实枪就搁在身边，这家伙也制得住我；我知道，我只要一动，他就会把我撂倒。尽管如此，我这处境比起埃利斯和乔布到来之后，还算不得什么。至少这会儿，我们还只是单打独斗：可罗斯·诺布尔哪怕只带上来一个，我多半就完了，我们的大业也随之一完。因此，必须赶在他们进溜槽之前动手，这再明白不过；而且我一眼看定：他去开门放他们进来的那一刻，正是我出手的时机。他那支火把，自然是他一人的护符，是我说不出的祸祟：若没这东西，我们本还可算棋逢对手——他固然有枪，可地形我烂熟，在画廊里摸黑走动本是我惯了的。于是我横下一条心，说拼也要拼：等他俯身去够活门，无论如何要把火把从他嘴里打掉；纵使不能当场乘势再扑，至少也要跳向一旁，跳出他的视线。
+
+我身上没有家伙——罗利接替我时，手枪留给了他：其余枪械挂在石室墙上，支支上着膛，却支支够不着。其实枪就搁在身边，这家伙也制得住我；我知道，我只要一动，他就会把我撂倒。尽管如此，我这处境比起埃利斯和乔布到来之后，还算不得什么。至少这会儿，我们还只是单打独斗：可罗斯·诺布尔哪怕只带上来一个，我多半就完了，我们的大业也随之一完。因此，必须赶在他们进溜槽之前动手，这再明白不过；而且我一眼看定：他去开门放他们进来的那一刻，正是我出手的时机。他那支手电筒，自然是他一人的护符，是我说不出的祸祟：若没这东西，我们本还可算棋逢对手——他固然有枪，可地形我烂熟，在画廊里摸黑走动本是我惯了的。于是我横下一条心，说拼也要拼：等他俯身去够活门，无论如何要把手电筒从他嘴里打掉；纵使不能当场乘势再扑，至少也要跳向一旁，跳出他的视线。
 
 ===Original===
 And here it came to me that, so far as his torch was concerned, my luck was indeed dead out; for if ever any one of us went up or down the shoot without saving his torch from the water, whether because he forgot it or took the chance, so surely that torch was useless and would give no glimmer of light until it had been looked to and its battery changed.
@@ -554,9 +561,10 @@ At length:
 “Well,” said Rose Noble.
 
 ===Chinese===
-这时我才想起，单就那支火把而言，我的运气当真走到了头：我们中间不管谁上下溜槽，只要没把火把护得没沾水——不管是因为忘性发作，还是心存侥幸——那火把保管成了废物，非得侍弄过、换过电池，才肯再漏出半点光。
 
-于是我们就这么站着，中间隔着活门：我竭力想隔着火把的强光盯住罗斯·诺布尔，他眼睛却锁定我的眼睛；两个人，我想，都在等铃响。
+这时我才想起，单就那支手电筒而言，我的运气当真走到了头：我们中间不管谁上下溜槽，只要没把手电筒护得没沾水——不管是因为忘性发作，还是心存侥幸——那手电筒保管成了废物，非得侍弄过、换过电池，才肯再漏出半点光。
+
+于是我们就这么站着，中间隔着活门：我竭力想隔着手电筒的强光盯住罗斯·诺布尔，他眼睛却锁定我的眼睛；两个人，我想，都在等铃响。
 
 末了：
 
@@ -584,9 +592,10 @@ And, as he laughed, the light of his torch went out.
 We were both of us taken by surprise: but for this particular accident he, I imagine, was more unready than I, and, though he fired, he was an instant too late, for I had taken my chance and leaped to the right.
 
 ===Chinese===
+
 想来这恶棍看出了他的话把我惊着了——老实说，也确实惊着了；因为话已够狠，他咬出这话时的那层意思更是明明白白：总之他狞笑起来——萨堤尔一般肥腻的笑声，听得我血都凉了。
 
-他正笑着，火把的光灭了。
+他正笑着，手电筒的光灭了。
 
 我们两个都吃了一惊：不过单就这场意外而言，我想他比我更没防备；他虽然开了枪，却迟了一瞬，因为我已抓住机会，向右一跃。
 
@@ -826,9 +835,10 @@ And there, when Mansel returned, he took up the tale.
 “What then happened you know. But for your warning, Chandos, Rose Noble must have shot me dead.
 
 ===Chinese===
+
 「我们顺流而下，在进庄的大路下方上了岸。只怕潘特布的『记号』叫我们踏破了不少，可这也是没法子的事。我撬厨房大厅那扇门的时候，乔治和罗利奔井边取绳子去了。贝尔和我还没抽开第二块石板，他们已带着一盘绳、一条毯子回来了。
 
-「下到底下，一点声息也听不见。方才望见的光已经没有了，我也不怕招认，我心里着实悬着。火把一举，人就成了靶子；可我觉着非有亮不可：便不再耽搁，打发贝尔取探照灯去了。
+「下到底下，一点声息也听不见。方才望见的光已经没有了，我也不怕招认，我心里着实悬着。手电筒一举，人就成了靶子；可我觉着非有亮不可：便不再耽搁，打发贝尔取探照灯去了。
 
 「此后的事，你们都知道。钱多斯，若不是你那声示警，罗斯·诺布尔定把我打死了。
 
@@ -894,6 +904,7 @@ Soon the lights were put out, and we lay down to take our rest: but for an hour 
 And here let me say I was sorry for Rose Noble: for, unconscionable villain though he was, he deserved to have won that trick. To enter the gallery, as he did, was a great accomplishment, and, but for the failure of his torch, he must, I think, have brought us all to our knees. Yet, all he got for his valour was a broken head.
 
 ===Chinese===
+
 不久灯灭了，我们躺下休息：可一个多钟头里，我只想着那十一二分钟，想着自己离死有多近，翻来覆去睡不着。
 
-这里让我说一句：我为罗斯·诺布尔难过：他虽是丧尽天良的匪徒，那一墩牌本该归他赢。像他那样摸进画廊，是一桩了不起的本事；他的火把若不熄火，我想我们准得个个跪地求饶。然而这份勇烈换来的全部酬报，只是一颗砸破的脑袋。
+这里让我说一句：我为罗斯·诺布尔难过：他虽是丧尽天良的匪徒，那一墩牌本该归他赢。像他那样摸进画廊，是一桩了不起的本事；他的手电筒若不熄火，我想我们准得个个跪地求饶。然而这份勇烈换来的全部酬报，只是一颗砸破的脑袋。

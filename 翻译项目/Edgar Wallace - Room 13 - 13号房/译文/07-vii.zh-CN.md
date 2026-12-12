@@ -1,4 +1,4 @@
-## VII
+## VII / 第七章
 
 ===Original===
 The old man made his way back to the road and passed quickly along until he came to the main highway. Two men were seated in the shade of a bush, eating bread and cheese. They came quickly enough when he whistled them, tall, broad-shouldered men whose heavy jowls had not felt a lather-brush for days.
@@ -10,13 +10,13 @@ The old man made his way back to the road and passed quickly along until he came
 "Either of you boys know Johnny Gray?" he asked.
 
 ===Chinese===
-"你们哥俩谁认识约翰尼·格雷（Johnny Gray）？"他问。
+「你们哥俩谁认识约翰尼·格雷（Johnny Gray）？」他问。
 
 ===Original===
 "I was on the 'moor' with him," said one gruffly, "if he's the fellow that went down for 'ringing in' horses?"
 
 ===Chinese===
-"我跟他在'荒原'上待过，"一个粗声粗气地说，"就是那个因为赛马造假进去的家伙？"
+「我跟他在『荒原』上待过，」一个粗声粗气地说，「就是那个因为赛马造假进去的家伙？」
 
 ===Original===
 Emanuel nodded.
@@ -28,7 +28,7 @@ Emanuel nodded.
 "He's in the house, and it's likely he'll walk to the station, and likely enough take the shortcut across the fields. That'll be easy for you. He's got to be coshed—you understand? Get him good, even if you have to do it in the open. If there's anybody with him, get him in London. But get him."
 
 ===Chinese===
-"他在宅子里，八成会步行去车站，很可能走田间小路抄近道。对你们来说好办得很。你们得给他来一下——明白吗？狠狠地收拾，哪怕在大庭广众之下也得动手。要是有人跟他一块儿，就等到了伦敦再收拾。总之必须搞定他。"
+「他在宅子里，八成会步行去车站，很可能走田间小路抄近道。对你们来说好办得很。你们得给他来一下——明白吗？狠狠地收拾，哪怕在大庭广众之下也得动手。要是有人跟他一块儿，就等到了伦敦再收拾。总之必须搞定他。」
 
 ===Original===
 Emanuel came back to his observation post as the first of the cars went into the drive. Jeff was moving quickly—and there was need.
@@ -52,7 +52,7 @@ A second car went in and came out. Some guests were leaving. Now, if Johnny had 
 Emanuel looked backward. His bulldogs had seen and were moving parallel to the unconscious Gray.
 
 ===Chinese===
-伊曼纽尔回头望去。他的两条"斗牛犬"已经看见了猎物，正沿着与毫不知情的格雷平行的路线逼近。
+伊曼纽尔回头望去。他的两条「斗牛犬」已经看见了猎物，正沿着与毫不知情的格雷平行的路线逼近。
 
 ===Original===
 From the road two paths led to the field, forming a Y where they met. Johnny had passed the fork when he heard the footsteps behind him. Glancing back, he saw a familiar face and did some shrewd guessing. He could run and easily outdistance these clumsy men. He preferred to face them, and turned, holding his malacca cane in both hands.
@@ -64,7 +64,7 @@ From the road two paths led to the field, forming a Y where they met. Johnny had
 "'Lo, Gray," said the bigger of the men. "Where'n thunder are you going in such a hurry? I want to talk with you, you dirty squeaker! You're the fellow that told the deputy I was getting tobacco in through a screw!"
 
 ===Chinese===
-"哟，格雷，"那个块头较大的男人说，"你他娘的急着去哪儿？我有话跟你聊聊，你这个告密的混蛋！就是你向看守长打报告说我通过狱警弄烟叶！"
+「哟，格雷，」那个块头较大的男人说，「你他娘的急着去哪儿？我有话跟你聊聊，你这个告密的混蛋！就是你向看守长打报告说我通过狱警弄烟叶！」
 
 ===Original===
 It was a crude invention, but good enough to justify the rough house that was booked to follow. They carried sticks in their hands, pliable canes, shotted at the end.
@@ -82,7 +82,7 @@ The blow missed Johnny as he stepped back, and then something long and bright gl
 "Bad boy!" said Johnny reproachfully.
 
 ===Chinese===
-"坏孩子！"约翰尼带着责备的口吻说。
+「坏孩子！」约翰尼带着责备的口吻说。
 
 ===Original===
 The razor-pointed rapier flickered from face to face, and the men stumbled back, getting into one another's way. One of the men felt something wet on his cheek, and put up his hand. When it came down it was wet and red.
@@ -94,7 +94,7 @@ The razor-pointed rapier flickered from face to face, and the men stumbled back,
 "Beast, you have my brand!" said Johnny with deadly pleasantry. "Come when I call you."
 
 ===Chinese===
-"畜生，你脸上有我的印记了！"约翰尼用冷酷的幽默说，"下次我叫你就得来。"
+「畜生，你脸上有我的印记了！」约翰尼用冷酷的幽默说，「下次我叫你就得来。」
 
 ===Original===
 He clicked the sword back in its wooden sheath and strode away. His indifference, his immense superiority, was almost as tremendously impressive as his cold toleration.
@@ -106,7 +106,7 @@ He clicked the sword back in its wooden sheath and strode away. His indifference
 "He's ice, that fellow," said the man with the cut cheek. A sob of rage softened the rasp of his voice. "By… I'll kill him for that!"
 
 ===Chinese===
-"那家伙冷得像冰，"脸上挨了一剑的那个说。愤怒的哽咽使他粗哑的声音变得柔和了些。"我发誓……我非宰了他不可！"
+「那家伙冷得像冰，」脸上挨了一剑的那个说。愤怒的哽咽使他粗哑的声音变得柔和了些。「我发誓……我非宰了他不可！」
 
 ===Original===
 But he made no attempt to follow, and his companion was glad.
@@ -142,19 +142,19 @@ Officially, it was their first meeting since they had been members of the same f
 "Why, if it isn't Gray! Well, fancy meeting you, old man! Well, this is a surprise! When did you come out?"
 
 ===Chinese===
-"哎呀，这不是格雷嘛！真是没想到，老伙计！太叫人意外了！你什么时候出来的？"
+「哎呀，这不是格雷嘛！真是没想到，老伙计！太叫人意外了！你什么时候出来的？」
 
 ===Original===
 "Cease your friendly badinage," said Johnny shortly. "If we can get an empty compartment, I've got a few words to say to you, Emanuel."
 
 ===Chinese===
-"少跟我装熟，"约翰尼冷冷地说，"找个空车厢，我有几句话要跟你说，伊曼纽尔。"
+「少跟我装熟，」约翰尼冷冷地说，「找个空车厢，我有几句话要跟你说，伊曼纽尔。」
 
 ===Original===
 "Been down to the wedding?" asked the old man slyly. "Nice girl, eh? Done well for herself? They tell me he's a Canadian millionaire. Ain't that Peter's luck! That fellow would fall off rock and drop in feathers, he's that lucky."
 
 ===Chinese===
-"去喝喜酒了？"老人狡黠地问，"好姑娘，嗯？嫁得不错吧？听说对方是个加拿大百万富翁。彼得的运气就是好！那家伙就算从岩石上摔下来，掉下来都能摔进鹅绒堆里，就是这么走运。"
+「去喝喜酒了？」老人狡黠地问，「好姑娘，嗯？嫁得不错吧？听说对方是个加拿大百万富翁。彼得的运气就是好！那家伙就算从岩石上摔下来，掉下来都能摔进鹅绒堆里，就是这么走运。」
 
 ===Original===
 Johnny made no answer. When the train stopped and he found himself opposite a first-class carriage, he opened the door and Emanuel hopped in.
@@ -166,13 +166,13 @@ Johnny made no answer. When the train stopped and he found himself opposite a fi
 "If you're short of money—" began Legge.
 
 ===Chinese===
-"要是你手头紧——"莱格开口道。
+「要是你手头紧——」莱格开口道。
 
 ===Original===
 "I'm not," said the other curtly. "I'm short of nothing except bad company. Now listen, Emanuel,"—the train was puffing slowly from the station when he spoke again—"I'm going to give you a chance."
 
 ===Chinese===
-"我不缺钱，"对方干巴巴地说，"我什么都不缺，就缺你这种损友。听着，伊曼纽尔，"——火车缓缓驶出站台时他才又开口——"我给你一个机会。"
+「我不缺钱，」对方干巴巴地说，「我什么都不缺，就缺你这种损友。听着，伊曼纽尔，」——火车缓缓驶出站台时他才又开口——「我给你一个机会。」
 
 ===Original===
 The wide-eyed astonishment of Emanuel Legge was very convincing, but Johnny was not open to conviction at the moment.
@@ -184,7 +184,7 @@ The wide-eyed astonishment of Emanuel Legge was very convincing, but Johnny was 
 "I don't get you, Johnny," he said. "What's all this talk about giving me a chance? Have you been drinking?"
 
 ===Chinese===
-"我不明白你什么意思，约翰尼，"他说，"什么给我一个机会？你是不是喝多了？"
+「我不明白你什么意思，约翰尼，」他说，「什么给我一个机会？你是不是喝多了？」
 
 ===Original===
 Johnny had seated himself opposite the man, and now he leant forward and placed his hand upon the other's knee.
@@ -196,25 +196,25 @@ Johnny had seated himself opposite the man, and now he leant forward and placed 
 "Emanuel," he said gently, "call off that boy, and there'll be no squeak. Take that wounded fawn look from your face, because I haven't any time for fooling. You call off Jeff and send the girl back home tonight, or I squeak. Do you understand that?"
 
 ===Chinese===
-"伊曼纽尔，"他柔声说，"把你那小子撤回去，这事就算揭过。把你那副受伤小鹿的表情收起来，我没工夫跟你演戏。你让杰弗里收手，今晚把那姑娘送回家，否则我就告发。听懂了吗？"
+「伊曼纽尔，」他柔声说，「把你那小子撤回去，这事就算揭过。把你那副受伤小鹿的表情收起来，我没工夫跟你演戏。你让杰弗里收手，今晚把那姑娘送回家，否则我就告发。听懂了吗？」
 
 ===Original===
 "I understand your words, Johnny Gray, but what they mean is a mystery to me." Emanuel Legge shook his head. "What boy are you talking about? I've only got one boy, and he's at college—"
 
 ===Chinese===
-"你的话我都听懂了，约翰尼·格雷，可它们是什么意思，我就一头雾水了。"伊曼纽尔·莱格摇了摇头，"你说什么小子？我就一个儿子，在上大学——"
+「你的话我都听懂了，约翰尼·格雷，可它们是什么意思，我就一头雾水了。」伊曼纽尔·莱格摇了摇头，「你说什么小子？我就一个儿子，在上大学——」
 
 ===Original===
 "You're a paltry old liar. I'm talking about Jeff Legge, who married Peter's daughter today. I've tumbled to your scheme, Emanuel. You're getting even with Peter. Well, get even with him, but try some other way."
 
 ===Chinese===
-"你这老骗子，满嘴胡扯。我说的是杰弗里·莱格，今天刚娶了彼得的女儿。你的如意算盘我已经看穿了，伊曼纽尔。你这是要报复彼得。行，你报复他，换个别的方式。"
+「你这老骗子，满嘴胡扯。我说的是杰弗里·莱格，今天刚娶了彼得的女儿。你的如意算盘我已经看穿了，伊曼纽尔。你这是要报复彼得。行，你报复他，换个别的方式。」
 
 ===Original===
 "She's married him of her own free will," began the man. "There's no law against that, is there, Johnny? Fell in love with him right on the spot! That's what I like to see, Johnny—young people in love."
 
 ===Chinese===
-"她是自愿嫁给他的，"那男人说，"法律又没禁止这个，对吧，约翰尼？两人一见钟情嘛！我就爱看这个，约翰尼——年轻人谈恋爱。"
+「她是自愿嫁给他的，」那男人说，「法律又没禁止这个，对吧，约翰尼？两人一见钟情嘛！我就爱看这个，约翰尼——年轻人谈恋爱。」
 
 ===Original===
 If he hoped to rattle his companion he was disappointed.
@@ -226,25 +226,25 @@ If he hoped to rattle his companion he was disappointed.
 "Now he can unmarry of his own free will," said Johnny calmly. "Listen to me, Emanuel Legge. When you arrive in London, you'll go straight away to the Charlton Hotel and talk very plainly to your son. He, being a sensible man, will carry out your instructions—"
 
 ===Chinese===
-"那他也可以自愿离婚，"约翰尼平静地说，"听好了，伊曼纽尔·莱格。等你到了伦敦，直接去查尔顿酒店，跟你儿子把话说清楚。他是个明白人，会照你说的做——"
+「那他也可以自愿离婚，」约翰尼平静地说，「听好了，伊曼纽尔·莱格。等你到了伦敦，直接去查尔顿酒店，跟你儿子把话说清楚。他是个明白人，会照你说的做——」
 
 ===Original===
 "*Your* instructions," corrected Emanuel, his mouth twisted in a permanent smile. "And what happens if I don't, Johnny?"
 
 ===Chinese===
-"照你说的做？"伊曼纽尔纠正道，嘴角永远挂着那抹扭曲的笑，"要是我不照办呢，约翰尼？"
+「照你说的做？」伊曼纽尔纠正道，嘴角永远挂着那抹扭曲的笑，「要是我不照办呢，约翰尼？」
 
 ===Original===
 "I squeak," said Johnny, and the smile broadened.
 
 ===Chinese===
-"那我就告发，"约翰尼说，伊曼纽尔的笑容更大了。
+「那我就告发，」约翰尼说，伊曼纽尔的笑容更大了。
 
 ===Original===
 "They are married, old man. You can't divorce 'em. You can turn a brown horse into a black 'un, but you can't turn Mrs. Jeffrey Legge into Miss Marney Kane, clever as you are."
 
 ===Chinese===
-"他们已经结婚了，老伙计。你没法拆散他们。你再有本事，能把棕色马染成黑色，也没法把杰弗里·莱格太太变回玛妮·凯恩（Marney Kane）小姐。"
+「他们已经结婚了，老伙计。你没法拆散他们。你再有本事，能把棕色马染成黑色，也没法把杰弗里·莱格太太变回玛妮·凯恩（Marney Kane）小姐。」
 
 ===Original===
 Johnny leant forward.
@@ -256,19 +256,19 @@ Johnny leant forward.
 "I can turn Mr. Jeffrey Legge into Dartmoor Jail," he said unpleasantly, "and that's what I propose to do."
 
 ===Chinese===
-"我能把杰弗里·莱格先生送进达特穆尔监狱，"他冷冷地说，"这正是我打算做的事。"
+「我能把杰弗里·莱格先生送进达特穆尔监狱，」他冷冷地说，「这正是我打算做的事。」
 
 ===Original===
 "On what charge?" Emanuel raised his eyebrows. "Give us a little rehearsal of this squeal of yours, Gray."
 
 ===Chinese===
-"以什么罪名？"伊曼纽尔扬起了眉毛，"给咱们预演一下你的告发吧，格雷。"
+「以什么罪名？」伊曼纽尔扬起了眉毛，「给咱们预演一下你的告发吧，格雷。」
 
 ===Original===
 "He's the Big Printer," said Johnny, and the smile slowly dissolved. "The Government has spent thousands to catch him; they've employed the best secret service men in the world to pull him down, and I can give them just the information they want. I know where his stuff is planted. I know where it is printed; I know at least four of his agents. You think Jeff's secret is his own and yours, but you're mistaken, Emanuel. Craig knows he's the Big Printer; he told me so at lunch. All he wants is evidence, and the evidence I can give him. Old Reeder knows—you think he's a fool, but he knows. I could give him a squeak that would make him the cleverest lad in the world."
 
 ===Chinese===
-"他就是'大印钞师'（the Big Printer），"约翰尼说，笑容慢慢消失了，"政府花了大价钱抓他，雇了全世界最顶尖的特工来把他拉下马，而我正好掌握他们想要的情报。我知道他的伪钞（slush）藏在哪儿，知道他在哪儿印，至少认识他四个手下。你以为杰弗里的秘密只有你俩知道，那你错了，伊曼纽尔。克雷格探长（Inspector Craig）知道他是'大印钞师'——吃午饭的时候他亲口告诉我的。他缺的只是证据，而证据我能给他。老里德先生（Reeder）也知道了——你以为他是个傻瓜，可他什么都知道。只要我向他告密，他就是世界上最聪明的探员。"
+「他就是『大印钞师』（the Big Printer），」约翰尼说，笑容慢慢消失了，「政府花了大价钱抓他，雇了全世界最顶尖的特工来把他拉下马，而我正好掌握他们想要的情报。我知道他的伪钞（slush）藏在哪儿，知道他在哪儿印，至少认识他四个手下。你以为杰弗里的秘密只有你俩知道，那你错了，伊曼纽尔。克雷格探长（Inspector Craig）知道他是『大印钞师』——吃午饭的时候他亲口告诉我的。他缺的只是证据，而证据我能给他。老里德先生（Reeder）也知道了——你以为他是个傻瓜，可他什么都知道。只要我向他告密，他就是世界上最聪明的探员。」
 
 ===Original===
 Emanuel Legge licked his dry lips.
@@ -280,13 +280,13 @@ Emanuel Legge licked his dry lips.
 "Going in for the con business, Johnny?" he asked banteringly. There was no amusement in his voice. "What a confidence man you'd make! You look like a gentleman, and talk like one. Why, they'd fall for you and never think twice! But that confidence stuff doesn't mean anything to me, Johnny. I'm too old and too wide to be bluffed—"
 
 ===Chinese===
-"改行搞诈骗了，约翰尼？"他半带戏谑地问，语气里却没有半分笑意，"你可真是块当骗子的好料！你瞧着像个绅士，说话也像。哎呀，人家准会被你哄得团团转，想都不想就上当！不过这套骗术对我来说没用，约翰尼。我这把年纪了，见过的世面太多了，骗不了我——"
+「改行搞诈骗了，约翰尼？」他半带戏谑地问，语气里却没有半分笑意，「你可真是块当骗子的好料！你瞧着像个绅士，说话也像。哎呀，人家准会被你哄得团团转，想都不想就上当！不过这套骗术对我来说没用，约翰尼。我这把年纪了，见过的世面太多了，骗不了我——」
 
 ===Original===
 "There's no bluff here," interrupted Johnny. "I have got your boy like that!" He held out his hand and slowly clenched it.
 
 ===Chinese===
-"我没唬你，"约翰尼打断他，"你儿子已经被我拿住了！"他伸出手，慢慢攥成拳头。
+「我没唬你，」约翰尼打断他，「你儿子已经被我拿住了！」他伸出手，慢慢攥成拳头。
 
 ===Original===
 For fully five minutes Emanuel Legge sat huddled in a corner of the compartment, staring out upon the flying scenery.
@@ -298,7 +298,7 @@ For fully five minutes Emanuel Legge sat huddled in a corner of the compartment,
 "You've got him like that, have you, Johnny boy?" he said gently. "Well, there's no use deceiving you, I can see. Slush is funny stuff—they call it 'phoney' in America. Did you know that? I guess you would, because you're well educated. But it's good slush, Johnny. Look at this. He's a note. Is it good or bad?"
 
 ===Chinese===
-"你已经拿住他了，是吗，小约翰尼？"他柔声说，"好吧，看来瞒着你也没用了。伪钞这玩意儿挺有意思——在美国他们管它叫'phoney'。你知道吗？我猜你知道，你受过好教育。不过这批伪钞质量相当好，约翰尼。看这个。这是一张钞票。你看是真是假？"
+「你已经拿住他了，是吗，小约翰尼？」他柔声说，「好吧，看来瞒着你也没用了。伪钞这玩意儿挺有意思——在美国他们管它叫『phoney』。你知道吗？我猜你知道，你受过好教育。不过这批伪钞质量相当好，约翰尼。看这个。这是一张钞票。你看是真是假？」
 
 ===Original===
 His fingers had gone into his waistcoat pocket and withdrew a thin pad of paper an inch square. Fold by fold he opened it out and showed a five-pound note. He caressed the paper with finger and thumb. The eyes behind the powerful glasses gleamed; the thin-lined face softened with pride.
@@ -310,7 +310,7 @@ His fingers had gone into his waistcoat pocket and withdrew a thin pad of paper 
 "Is it good or bad, Johnny?"
 
 ===Chinese===
-"是真是假，约翰尼？"
+「是真是假，约翰尼？」
 
 ===Original===
 Though the day was bright and hot, and not a cloud was in the sky, the four electric lamps in the carriage lit up suddenly. In the powerful light of day they seemed pale ghosts of flame, queerly dim. As the sunshine fell upon them their shadows were cast upon the white cornice of the carriage.
@@ -322,7 +322,7 @@ Though the day was bright and hot, and not a cloud was in the sky, the four elec
 "There's a tunnel coming," said Emanuel. "It will give you a chance of seeing them at their best—feel 'em, Johnny! The real paper; bankers have fallen for 'em…"
 
 ===Chinese===
-"前面有隧道，"伊曼纽尔说，"正好让你看个清楚——摸摸看，约翰尼！真钞的手感；银行家都被骗过去了……"
+「前面有隧道，」伊曼纽尔说，「正好让你看个清楚——摸摸看，约翰尼！真钞的手感；银行家都被骗过去了……」
 
 ===Original===
 With a roar the train plunged into the blackness of the tunnel. Emanuel stood with his back to the carriage door, the note held taut between his hands.
@@ -334,7 +334,7 @@ With a roar the train plunged into the blackness of the tunnel. Emanuel stood wi
 "There's only one flaw—the watermark. I'm giving away secrets, eh? Look!"
 
 ===Chinese===
-"唯一的破绽就是水印。这可是泄露天机了，嗯？看好了！"
+「唯一的破绽就是水印。这可是泄露天机了，嗯？看好了！」
 
 ===Original===
 He stretched his arms up until he held the note against one of the bracket lamps. To see, John Gray had to come behind him and peer over his shoulder. The thunder of the train in the narrow tunnel was almost deafening.
@@ -346,7 +346,7 @@ He stretched his arms up until he held the note against one of the bracket lamps
 "Look at the *F*," shouted Emanuel. "See… that *F* in 'Five'—it's printed too shallow…"
 
 ===Chinese===
-"看那个*F*，"伊曼纽尔大声喊，"看见没有……'Five'里那个*F*——印得太浅了……"
+「看那个*F*，」伊曼纽尔大声喊，「看见没有……『Five』里那个*F*——印得太浅了……」
 
 ===Original===
 As Johnny bent forward the old man thrust at him with his shoulder, and behind that lurch of his was all the weight and strength of his body. Taken by surprise, John Gray was thrown from his balance. He staggered back against the carriage door, felt it give and tried to recover his equilibrium. But the thrust was too well timed. The door flew open, and he dropped into the black void, clutching as he did so the window ledge. For a second he swayed with the in and out swinging of the door. Then Legge's clenched fist hammered down on his fingers, and he dropped…

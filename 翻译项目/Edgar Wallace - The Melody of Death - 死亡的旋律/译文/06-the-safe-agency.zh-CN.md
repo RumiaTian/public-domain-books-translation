@@ -1,4 +1,4 @@
-## VI The Safe Agency / VI 保险柜商行
+## VI The Safe Agency / 六　保险柜商行
 
 ===Original===
 The City of London is filled, as all the world knows, with flourishing and well-established businesses.
@@ -30,11 +30,12 @@ The real tragedy and sorrow is to be found in the hundred and one little busines
 Some firms endeavour to establish themselves with violence, with a flourish of their largest trumpets. Some drift into business noiselessly, and in some mysterious way make good. Generally, one may suppose, they came with the invaluable asset of a “connection,” shifting up from the suburbs to a more impressive address.
 
 ===Chinese===
+
 在世人心目中，这座城市如画的愁苦，体现在天黑后横陈于河滨大道（the Embankment）的落魄残躯，或垂着眼睛、拖着脚步蹭过人行道边缘、捡寻弃置雪茄烟头的那些人身上。这已经够悲惨了，尽管我们怜悯的那些不幸者，对自己的命运其实比大多数人想象的要满足得多。
 
 真正的悲剧与哀愁，在于那形形色色欢天喜地开张的小生意，一口吞掉两三个乐观者多年的积蓄。从油漆清漆气味刺鼻的崭新办公室里发出的精美笺头，威风凛凛陈列在新书架上的空白账簿，每日大批寄出的函件，小册子和宣传单，说明表格，以及没有经验的广告主的全套行头，还有涓滴般流回来的回音——它们都是这场悲伤游戏的组成部分。
 
-有的商号力求以雷霆万钧之势立足，把最大的号角吹得震天响。有的悄无声息地漂进商界，又以某种神秘的方式站稳了脚跟。一般可以推测，后者带来了一份无价的资产——“人脉”，从郊区搬到了更显赫的地址。
+有的商号力求以雷霆万钧之势立足，把最大的号角吹得震天响。有的悄无声息地漂进商界，又以某种神秘的方式站稳了脚跟。一般可以推测，后者带来了一份无价的资产——「人脉」，从郊区搬到了更显赫的地址。
 
 ===Original===
 One of the businesses which came into existence in London in the year 1924 was a firm which was defined in the telephone book and in the directory as “The St. Bride’s Safe Company.” It dealt in new and secondhand safes, strong rooms and all the cunning machinery of protection.
@@ -46,7 +47,8 @@ The principal of the business was apparently a Midland gentleman, who engaged a 
 He found more supplies from time to time in addition to the floating stock-in-trade, and though orders came very infrequently, the proprietor of the concern cheerfully continued to pay the large rent and the fairly generous salaries of the staff.
 
 ===Chinese===
-1924年在伦敦开张的商号中，有一家在电话簿和工商名录里登记为“圣布莱德保险柜公司”（The St. Bride’s Safe Company）。它经营新旧保险柜、保险库房，以及一切精巧的防护器械。
+
+1924年在伦敦开张的商号中，有一家在电话簿和工商名录里登记为「圣布莱德保险柜公司」（The St. Bride's Safe Company）。它经营新旧保险柜、保险库房，以及一切精巧的防护器械。
 
 它仅有的一间陈列室里摆满了各牌各代的保险柜，新旧俱全，还有铁栅、防盗警铃、大大小小的现金柜——铁与钢所能做到的一切抵抗职业窃贼光顾的例证，这里应有尽有。
 
@@ -86,7 +88,7 @@ The door was locked when he tried it, and with a cheery smile the new proprietor
 ===Chinese===
 正是在前一章所载那桩惊人事变的次日，吉尔伯特·斯坦德顿（Gilbert Standerton）决定办几件事，其中一件便是买一只保险柜。
 
-他家里需要一只，至于为何非有这件家具不可，个中缘由不必细表。他从前从不觉得需要保险柜。一旦觉得需要，就想立刻弄到手。可惜——或者说幸好，视情形而定——他下这个决心的时候太晚，经营这种稀罕商品的店家大多已经打烊。他赶到金融城时已过六点。
+他家里需要一只，至于为何非有这件家具不可，个中缘由不必细表。他从前从不觉得需要保险柜。一旦觉得需要，就想立刻弄到手。可惜——或者说幸好，视情形而定——他下这个决心的时候太晚，经营这种稀罕商品的店家大多已经打烊。他赶到伦敦金融城时已过六点。
 
 那晚蒂明斯先生早早走了，但他留下了一位再称职不过的代理。
 
@@ -110,19 +112,20 @@ Gilbert entered, and the door was bolted behind him.
 “I want a small one,” said the other. “I would like a secondhand Chubb if you have one.”
 
 ===Chinese===
-“我们打烊了，”他说，“恐怕我的经理已经回家了。我能为您效劳吗？”
+
+「我们打烊了，」他说，「恐怕我的经理已经回家了。我能为您效劳吗？」
 
 吉尔伯特看着他。
 
-“是的，”他缓缓地说，“我想买一只保险柜。”
+「是的，」他缓缓地说，「我想买一只保险柜。」
 
-“那我也许能帮上忙，”这位先生和颜悦色地说，“请进来好吗？”
+「那我也许能帮上忙，」这位先生和颜悦色地说，「请进来好吗？」
 
 吉尔伯特走进去，门在他身后重新上了闩。
 
-“您要什么样的保险柜？”那人问。
+「您要什么样的保险柜？」那人问。
 
-“我要一只小的，”这一位说，“要是有的话，我想要一只二手的查布（Chubb）。”
+「我要一只小的，」这一位说，「要是有的话，我想要一只二手的查布（Chubb）。」
 
 ===Original===
 “I think I have got the very thing. I suppose you want it for your office?”
@@ -138,11 +141,12 @@ He was on his way out, when he saw the great safe which stood at the end of the 
 It was rather out of the ordinary, being about eight feet in height and about that width. It looked for all the world like a great steel wardrobe. Three sets of locks guarded the interior, and there was in addition a small combination lock.
 
 ===Chinese===
-“我想我这里正好有一只。您是要放在办公室用吧？”
+
+「我想我这里正好有一只。您是要放在办公室用吧？」
 
 吉尔伯特摇头。
 
-“不，是家里用，”他简短地说，“而且我希望能马上送到。”
+「不，是家里用，」他简短地说，「而且我希望能马上送到。」
 
 他把各式藏放贵重物品的容器检视了一遍，终于选定了一只。
 
@@ -170,23 +174,24 @@ The man smiled at him and stroked his upturned moustache thoughtfully.
 “It is quite usual,” said the other briefly. He tapped the sides with his knuckles in a reflective mood. “It is rather an expensive piece of property.”
 
 ===Chinese===
-“那是一只非常气派的保险柜。”吉尔伯特说。
 
-“可不是吗？”对方漫不经心地说。
+「那是一只非常气派的保险柜。」吉尔伯特说。
 
-“那一只什么价？”
+「可不是吗？」对方漫不经心地说。
 
-“已经卖掉了。”东家有点粗声粗气地说。
+「那一只什么价？」
 
-“卖掉了？我想看看内部。”吉尔伯特说。
+「已经卖掉了。」东家有点粗声粗气地说。
+
+「卖掉了？我想看看内部。」吉尔伯特说。
 
 那人朝他笑了笑，若有所思地捻着上翘的胡髭。
 
-“很抱歉不能从命，”他说，“实情是，新买主付清货款时把钥匙一并带走了。”
+「很抱歉不能从命，」他说，「实情是，新买主付清货款时把钥匙一并带走了。」
 
-“那太遗憾了，”吉尔伯特说，“因为这是我所见过的最有趣的保险柜之一。”
+「那太遗憾了，」吉尔伯特说，「因为这是我所见过的最有趣的保险柜之一。」
 
-“这很常见。”对方简短地说。他用指节若有所思地叩着箱壁。“这件家什可相当值钱。”
+「这很常见。」对方简短地说。他用指节若有所思地叩着箱壁。「这件家什可相当值钱。」
 
 ===Original===
 “It looks as if you had it here permanently.”
@@ -204,9 +209,10 @@ With a pleasant good night he was ushered out of the shop, and the door was clos
 Though he was a very clever man in more ways than one, it is a curious fact that he never placed his customer until many months afterwards.
 
 ===Chinese===
-“瞧这架势，倒像是要在这里安家落户了。”
 
-“可不是吗？”对方心不在焉地说，“我总得让它住得舒舒服服的。”
+「瞧这架势，倒像是要在这里安家落户了。」
+
+「可不是吗？」对方心不在焉地说，「我总得让它住得舒舒服服的。」
 
 他一笑，随即领路走向铺子的另一头。
 
@@ -214,6 +220,6 @@ Though he was a very clever man in more ways than one, it is a curious fact that
 
 在愉快的道别声中，他被送出店门，门在他身后关上了。
 
-“我从前在哪儿见过你这张脸来着？”东家自言自语道。
+「我从前在哪儿见过你这张脸来着？」东家自言自语道。
 
 此人虽然在方方面面都精明过人，但说来奇怪，直到好几个月之后，他才认出这位顾客是谁。

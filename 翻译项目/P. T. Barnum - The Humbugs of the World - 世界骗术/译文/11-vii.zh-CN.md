@@ -141,3 +141,29 @@ Alderman.﻿—“Oh, there is, is there? What is it? Let me see.” Reads:
 As I before remarked, the “candy” was a very good article for the purposes for which it was made; and as Pease was an indefatigable man, as well as a good advertiser, he soon acquired a fortune. Mr. Pease, Junior, is now living in affluence in Brooklyn, and is bringing up a “happy family” to enjoy the fruits of his industry, probity, good habits, and genius.
 
 The “humbug” in this transaction, of course consisted solely in the manner of advertising. There was no humbug or deception about the article manufactured.
+
+===Chinese===
+
+恰在此时，一名报童路过。
+
+“喂，小子，给我拿份《晨报》（*Morning Ledger*），”市议员说着接过报纸，递给报童一便士，“让咱们瞧瞧哈里斯堡那帮该死的乡巴佬眼下又在折腾什么名堂。啊！——这是什么？”（朗读道：）“‘流血，流血，流血！’啊哈！诸位，你们还笑吗？白纸黑字在这儿呢。”接着念道：
+
+> “‘流血，流血，流血！多尔派叛军已经占领普罗维登斯。军队已被征召出动。父与子兵戎相见，手足相残。鲜血已经流淌在我们的街头。’
+
+“诸位，现在还笑得出来吗？鲜血已经流淌在普罗维登斯的街头；不出两周，鲜血就要流淌在费城的街头了！普罗维登斯的保守派与哈里斯堡的保守派必须对这片血海负责，正是他们及其违宪行径导致了鲜血横流！让咱们接着看这出悲剧的下文。”继续念道：
+
+> “‘面对如此骇人的局面，可有任何补救之法？’”
+
+市议员插嘴道：“当然没有，除非把那帮践踏我们光——荣宪法的无赖统统绞死。”接着念道：
+
+> “‘面对如此骇人的局面，可有任何补救之法？有的，确有良方。’”
+
+市议员惊呼：“哦，居然有？是什么法子？让我瞧瞧。”继续念道：
+
+> “‘买两包皮斯夏至草糖。’”
+
+“见鬼去吧，该死的《晨报》！”此刻怒火翻倍、恼羞成怒的市议员暴跳如雷地吼道，满脸厌恶至极地把报纸狠狠摔在人行道上；此时他身旁已围拢了二十来号人，众人顿时爆发出一阵哄笑与欢呼。
+
+正如我先前所言，就其主治功效而言，这“糖果”确实是货真价实的好东西；而皮斯先生本人既精力过人，又深谙广告之道，很快便积聚起万贯家财。小皮斯先生如今在布鲁克林过着富足优渥的生活，正养育着一个“快乐之家”，安享他勤勉、正直、良好习惯与过人才智所结出的硕果。
+
+在这桩买卖里，“欺罔”（humbug）之处自然仅仅在于它登广告的手法。至于生产出来的糖果本身，则绝无半点欺罔或诈伪。

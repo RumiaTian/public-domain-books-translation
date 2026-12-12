@@ -74,7 +74,7 @@ The three men stopped, and moved their heads as though they were looking about t
 ===Chinese===
 他攀下一段陡坡，便到了环抱山谷的那道墙和那条水渠近旁，渠水在此把多余的水，化作一缕飘摇如线的细小瀑布，喷洒进峡谷深处。此时他已能看见，在草地更远的那一头，有若干男女正卧在一堆堆垛好的草上歇晌；离村子近些的地方，有一些躺着的孩童；再近一些，则有三个男子挑着水桶，沿着一条从围墙通向房屋的小路走来。这三人穿着驼绒织成的衣裳，皮作的靴子和腰带，头上戴着有后襟和护耳的布帽。他们一个跟一个鱼贯而行，走得很慢，一边走一边打呵欠，活像熬了一整夜的人。他们的举止间，有一种令人心安的富足和体面，努涅斯略一踌躇，便尽量惹眼地站到他所立的那块岩石前面，发出一声洪亮的喊叫，回声在谷中四处回荡。
 
-那三个人停下脚步，把头转来转去，仿佛在四下张望。他们的脸一会儿朝这边，一会儿朝那边，努涅斯尽情地向他们打着手势。可任凭他怎样比画，他们似乎都看不见他；过了一阵，他们朝着右方遥远的群山，像是回答似地喊了起来。努涅斯又喊了一声，再喊了一声，眼见自己的手势全无用处，“盲”字便浮上了他心头最高的位置。“这帮蠢货，必是瞎子，”他说。
+那三个人停下脚步，把头转来转去，仿佛在四下张望。他们的脸一会儿朝这边，一会儿朝那边，努涅斯尽情地向他们打着手势。可任凭他怎样比画，他们似乎都看不见他；过了一阵，他们朝着右方遥远的群山，像是回答似的喊了起来。努涅斯又喊了一声，再喊了一声，眼见自己的手势全无用处，“盲”字便浮上了他心头最高的位置。“这帮蠢货，必是瞎子，”他说。
 
 ===Original===
 When at last, after much shouting and wrath, Nunez crossed the stream by a little bridge, came through a gate in the wall, and approached them, he was sure that they were blind. He was sure that this was the Country of the Blind of which the legends told. Conviction had sprung upon him, and a sense of great and rather enviable adventure. The three stood side by side, not looking at him, but with their ears directed towards him, judging him by his unfamiliar steps. They stood close together like men a little afraid, and he could see their eyelids closed and sunken, as though the very balls beneath had shrunk away. There was an expression near awe on their faces.
@@ -804,7 +804,7 @@ He did not turn aside as he had meant to do, but went on, and passed through the
 
 她听得见他越走越远的、缓慢的脚步声，那脚步声里的某种节拍，叫她痛哭失声。
 
-他本来一心要去一个僻静的地方，那里的草甸开满了雪白的水仙，他要在那儿一直待到献祭的时辰到来；可他走着走着，抬起眼来，望见了早晨——那早晨，如一位身披金甲的天使，正从一层层阶地之上踏步而下……
+他本来一心要去一个僻静的地方，那里的草甸开满了雪白的水仙，他要在那儿一直待到献祭的时辰到来；可他走着走着，抬起眼来，望见了早晨——那早晨，如一位身披金甲的天使，正从陡峭的山坡上踏步而下……
 
 他觉得，在这份辉煌面前，他自己，以及谷里这个盲人的世界，以及他的爱情，以及一切，都不过是罪孽的深渊。
 

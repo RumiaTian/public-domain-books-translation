@@ -262,6 +262,7 @@ Philip rubbed some rouge on to his cheeks.
 “Care?” said Philip. “I﻿—yes, sir. I care﻿—greatly.”
 
 ===Chinese===
+
 “好啊，先生，您瞧着便是。今儿下午同我们一道去。汤姆和我受邀去夫人那儿喝盅武夷茶。”
 
 “萨莉已经请过我了。我一定来。见鬼，这孩子中了什么邪？”
@@ -270,11 +271,9 @@ Philip rubbed some rouge on to his cheeks.
 
 “这谜语您若能替我解开，先生，我将——不胜感激。”
 
-“你还在乎，菲利普？还在乎么？”他看着菲利普拾起兔脚粉扑，指尖微微发颤。
+“你还在乎，菲利普？还在乎么？”他看着菲利普拾起兔脚刷，指尖微微发颤。
 
 “在乎？”菲利普说。“我——是的，先生。我在乎——很在乎。”
-
----
 
 ===Original===
 Lady Malmerstoke glanced critically at her niece.
@@ -702,7 +701,8 @@ Sir Maurice kissed her hand.
 “Maurice,” she retorted, “you were ever a punctilious ramrod. Philip’s the only one of you I want to see. He says such audacious things,” she explained. “So gratifying to an old woman. Well, Tom?”
 
 ===Chinese===
-“准是托马，”马尔默斯托克夫人断定。“也不知他更胖了没有？”
+
+“准是托马斯，”马尔默斯托克夫人断定。“也不知他更胖了没有？”
 
 珍妮弗咯咯直乐。这样又古怪又福态的老太太，她还从来没见识过。
 
@@ -744,13 +744,14 @@ Her ladyship gave a little crow of delight.
 “I? What have I done? She’s shocked at your forwardness!”
 
 ===Chinese===
-托马深深一躬。
+
+托马斯深深一躬。
 
 “怎么着，萨莉？”
 
 “这么回话可不礼貌，”她说。“你眼睛没瞎，我好得很。我敢说，你倒是瘦了！”
 
-托马讪讪地挺直了身子。
+托马斯讪讪地挺直了身子。
 
 “有么，亲爱的？”
 
@@ -914,7 +915,8 @@ Jennifer gazed up at him with wide eyes.
 Only too glad to obey, Sir Maurice rose.
 
 ===Chinese===
-“写给您的什么？”托马问。
+
+“写给您的什么？”托马斯问。
 
 “我的假发，汤姆，我的假发！我们议论它的时候你不在场。克莱奥妮嫌它丑得吓人，菲利普偏不依。他把那假发夸出花来，还许我一首颂歌！菲利普，我谢过你没有？”
 
@@ -996,6 +998,7 @@ Philip turned back to her.
 “That is a foolish habit, Jenny. They say I chatter French all day. Which is very affected.”
 
 ===Chinese===
+
 “明天晌午准交货，”菲利普当场拍板，“只要你答应别叫错我的名字！”
 
 “可是——”
@@ -1008,7 +1011,7 @@ Philip turned back to her.
 
 “是啊。可我觉得她变了，您不觉得么？”
 
-“从头到脚，彻头彻尾，”菲利普缓缓地说。
+“*De tête en pieds*（从头到脚），”菲利普缓缓地说。
 
 “什么呀？”珍妮弗看着有点慌。
 
@@ -1038,9 +1041,10 @@ Philip turned back to her.
 “A daisy.”
 
 ===Chinese===
+
 “法语？您如今会说法语了？多神气呀！”珍妮弗屏息道。“再说一句！求您了！”
 
-“你美目之光辉，直透我心。”他微笑着一躬。
+“*La lumière de tes beaux yeux me pénètre jusqu’au cœur.*（你美目之光辉，直透我心。）”他微笑着一躬。
 
 “哦！什么意思呀？”
 

@@ -10,7 +10,8 @@ James Denny supplied the deficiency from a dish that was standing on an electric
 “Are you going for long, sir?” he ventured.
 
 ===Chinese===
-「我几乎觉得，詹姆斯，再来一份腰子我也能消受。」德拉蒙德隔着餐桌望向他的仆人，后者正细心地把两三打信件分成一摞摞。「你说这会不会叫烹调安排彻底乱了套？我今天前面有一趟路程，需要一顿丰盛的早餐。
+
+「我几乎觉得，詹姆斯，再来一份腰子我也能消受。」德拉蒙德隔着餐桌望向他的仆人，后者正细心地把两三打信件分成一摞摞。「你说这会不会叫烹调安排彻底乱了套？我今天前面有一趟路程，需要一顿丰盛的早餐。」
 
 詹姆斯·丹尼（James Denny）从电炉上温着的一只盘子里，把缺的这份补上了。
 

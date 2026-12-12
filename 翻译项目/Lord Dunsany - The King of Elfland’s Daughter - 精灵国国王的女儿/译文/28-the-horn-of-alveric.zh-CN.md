@@ -6,7 +6,7 @@ Northward to lonely lands through wearying years Alveric wandered, where windy f
 So day by day and season after season that company wandered on, the lonely mateless man, the moonstruck lad and the madman, and that old grey tent with its long twisted pole. And all the stars became known to them, and all the four winds familiar, and rain and mist and hail, but the flow of yellow windows all warm and welcome at night they knew only to say farewell to: with the earliest light in the first chill of dawn Alveric would awake from impatient dreams, and Niv would arise shouting, and away they would go upon their crazed crusade before any sign of awakening appeared on the quiet dim gables. And every morning Niv prophesied that they would surely find Elfland; and the days wore away and the years.
 
 ===Chinese===
-岁岁年年，阿尔韦里克（Alveric）向北漂泊，走入寂寥之地；他那灰白枯瘦的帐篷被风吹得支离破碎，给清冷的暮色平添一层阴郁。孤零零的田庄上，人家在屋中点起灯火，干草垛在苍绿色的天幕前渐渐化作黑影，那时人们有时会听见尼夫（Niv）与曾德（Zend）的木槌声，清晰地穿过那片再无他人涉足之地的静谧，传进耳中。他们的孩子趴在窗前，想看看是不是有星星落下来，却也许会瞥见那顶古怪的灰色帐篷的影儿，在最后一道树篱之上扬着它的破片飘荡——而片刻之前那里还只有暮霭的灰。次日清晨便有种种揣测与惊异，有孩子们的欢喜与畏惧，有长辈们讲给他们听的故事，有偷偷摸摸地探到人间田野尽头去的小小冒险，有从最后一道树篱昏绿的缝隙间怯怯地东张西望（虽说朝东望是被禁止的），还有种种传闻与期盼；这一切都被那来自东方的奇事搅在一起，就此沉入传说，在那个清晨之后还流传了许多年；而阿尔韦里克和他的帐篷，早已不见了踪影。
+岁岁年年，阿尔韦里克向北漂泊，走入寂寥之地；他那灰白枯瘦的帐篷被风吹得支离破碎，给清冷的暮色平添一层阴郁。孤零零的田庄上，人家在屋中点起灯火，干草垛在苍绿色的天幕前渐渐化作黑影，那时人们有时会听见尼夫与曾德的木槌声，清晰地穿过那片再无他人涉足之地的静谧，传进耳中。他们的孩子趴在窗前，想看看是不是有星星落下来，却也许会瞥见那顶古怪的灰色帐篷的影儿，在最后一道树篱之上扬着它的破片飘荡——而片刻之前那里还只有暮霭的灰。次日清晨便有种种揣测与惊异，有孩子们的欢喜与畏惧，有长辈们讲给他们听的故事，有偷偷摸摸地探到人间田野尽头去的小小冒险，有从最后一道树篱昏绿的缝隙间怯怯地东张西望（虽说朝东望是被禁止的），还有种种传闻与期盼；这一切都被那来自东方的奇事搅在一起，就此沉入传说，在那个清晨之后还流传了许多年；而阿尔韦里克和他的帐篷，早已不见了踪影。
 
 日复一日，季复一季，这一行人就这样走下去：那孤身无伴的男子，那中了月魔的少年，那疯子，还有那顶灰白旧帐篷和它那根又长又扭曲的帐杆。所有的星宿他们都认识了，四方的风也全都熟稔，还有雨、雾、冰雹；唯有夜里那一扇扇泄出暖光、满含欢迎的黄灿灿的窗户，他们只懂得与之作别：黎明的第一缕清寒之光初现时，阿尔韦里克便从不耐烦的梦中醒来，尼夫一跃而起大声呼喝，于是他们便在那一片静谧昏暗的山墙还毫无醒觉之象以前，踏上这疯狂的远征。每个早晨尼夫都预言他们必能寻见精灵国；而日子一天天磨蚀，岁月一年年流逝。
 
@@ -16,7 +16,7 @@ Thyl had long left them; Thyl who prophesied victory to them in burning song, wh
 The horses were dead; Niv and Zend carried all they had on the pole. Many years had gone. One autumn morning Alveric left the camp to go to the houses of men. Niv and Zend eyed each other. Why should Alveric seek to ask the way of others? For somehow or other their mad minds knew his purpose more swiftly than sane intuitions. Had he not Niv’s prophecies to guide him, and the things that Zend had been told on oath by the full moon?
 
 ===Chinese===
-锡尔（Thyl）早已离他们而去；那个曾在烈火般的歌中为他们预言胜利的锡尔，那个在最冷的夜里鼓舞过阿尔韦里克、领他走过最崎岖的路途的锡尔，某天傍晚忽然唱起了一个少女头发的歌——这本该是引领他们漂泊的人啊。后来有一天，在暮霭之中，一只乌鸫正唱着，五月花盛开绵延数里，他便转身奔人间的宅舍而去，娶了那少女，从此再不是任何流浪者之队中的人了。
+锡尔早已离他们而去；那个曾在烈火般的歌中为他们预言胜利的锡尔，那个在最冷的夜里鼓舞过阿尔韦里克、领他走过最崎岖的路途的锡尔，某天傍晚忽然唱起了一个少女头发的歌——这本该是引领他们漂泊的人啊。后来有一天，在暮霭之中，一只乌鸫正唱着，五月花盛开绵延数里，他便转身奔人间的宅舍而去，娶了那少女，从此再不是任何流浪者之队中的人了。
 
 马都死了；尼夫和曾德把他们所有的一切都挑在那根帐杆上。许多年过去了。一个秋日的清晨，阿尔韦里克离开营地，往人间的宅舍去。尼夫和曾德对望一眼。阿尔韦里克何必去问旁人路呢？因为不知怎的，他们那疯癫的心智比清醒的直觉更快地便猜到了他的用意。难道他没有尼夫的预言可作指引，没有曾德听满月起誓所闻的那些话么？
 
@@ -52,7 +52,7 @@ The wizard had on a silken cloak of black, which he held to be due to the future
 ===Chinese===
 阿尔韦里克穿过人们耕种的田野，走过那等候着昏星升起的苍白空气，来到了巫师塔那扇深色的橡木门前，一阵阵微风掠过，桃金娘便轻轻拂着门扉。一个年轻的巫术学徒开了门，沿着那段老鼠比人更熟稔的古老木梯，把阿尔韦里克领到了巫师楼上的房间。
 
-巫师披着一件黑色丝质斗篷，他认为这是对未来应尽的礼数；少了它，他便不肯探问将临的岁月。等那年轻的学徒退下，他便走向高几上的一卷书，从书页间抬起头来问阿尔韦里克，他要从未来寻求什么。阿尔韦里克便问他：自己当如何才能抵达精灵国。于是巫师翻开那部大书暗沉的封皮，翻动其中的书页，有很长一段时间，他所翻过的页上全是一片空白，但再翻到书的更深处，便现出许多文字，只是其字形为阿尔韦里克平生所未见。巫师解释道，这样的书乃是记载万事的；而他既只关心将来的岁月，便无须去读过往之事，于是搜求了一部专述未来的书；倘若他肯钻研人类已经犯下的那些蠢事，原可从巫术学院（the College of Wizardry）再多得些别的卷册。
+巫师披着一件黑色丝质斗篷，他认为这是对未来应尽的礼数；少了它，他便不肯探问将临的岁月。等那年轻的学徒退下，他便走向高几上的一卷书，从书页间抬起头来问阿尔韦里克，他要从未来寻求什么。阿尔韦里克便问他：自己当如何才能抵达精灵国。于是巫师翻开那部大书暗沉的封皮，翻动其中的书页，有很长一段时间，他所翻过的页上全是一片空白，但再翻到书的更深处，便现出许多文字，只是其字形为阿尔韦里克平生所未见。巫师解释道，这样的书乃是记载万事的；而他既只关心将来的岁月，便无须去读过往之事，于是搜求了一部专述未来的书；倘若他肯钻研人类已经犯下的那些蠢事，原可从巫术学院再多得些别的卷册。
 
 ===Original===
 Then he read for a while in his book, and Alveric heard the rats returning softly to the streets and houses that they had made in the stairs. And then the wizard found what he sought of the future, and told Alveric that it was written in his book how he never should come to Elfland while he carried a magical sword.
@@ -70,9 +70,9 @@ By weary ways with lonely wanderings they came far to the south, and never the b
 And one day where the edge of Earth was a wild untended heath, running down to the rocky waste in which Alveric had camped, he saw at evening a woman in the hat and cloak of a witch sweeping the heath with a broom. And each stroke as she swept the heath was away from the fields we know, away to the rocky waste, eastwards towards Elfland. Big gusts of black dried earth and puffs of sand were blowing towards Alveric from every powerful stroke. He walked towards her from his sorry encampment and stood near and watched her sweeping; but still she laboured at her vigorous work, striding away behind dust from the fields we know, and sweeping as she strode. And after a while she lifted her face as she swept and looked at Alveric, and he saw that it was the witch Ziroonderel. After all these years he saw that witch again, and she saw beneath the flapping rags of his cloak that sword that she had made for him once on her hill. Its scabbard of leather could not hide from the witch that it was that very sword, for she knew the flavour of magic that rose from it faintly and floated wide through the evening.
 
 ===Chinese===
-他们沿着疲惫的路途、伴着孤寂的漂泊，远远地来到南方，精灵国的边境及其那沉沉的暮霭层层却始终不曾出现；然而阿尔韦里克绝不肯抛下他的剑，因为他很清楚精灵国畏惧它的魔法，而若改用一柄只能吓唬凡人的刀刃，要再夺回莉拉泽尔（Lirazel）便希望渺茫。过了些时候，尼夫又开始发预言，曾德也常在满月之夜深更来到阿尔韦里克床前，用他的故事把他吵醒。可无论曾德开口时带着多少神秘，无论尼夫发预言时多么激昂，阿尔韦里克到如今已明白：那些故事与预言都是空而无用的，二者都不能把他带进精灵国。在这片荒凉之地上怀着这悲哀的认知，他仍在黎明时拔营，仍在行军，仍在寻找边境，月份便这样一月一月地过去。
+他们沿着疲惫的路途、伴着孤寂的漂泊，远远地来到南方，精灵国的边境及其那沉沉的暮霭层层却始终不曾出现；然而阿尔韦里克绝不肯抛下他的剑，因为他很清楚精灵国畏惧它的魔法，而若改用一柄只能吓唬凡人的刀刃，要再夺回莉拉泽尔便希望渺茫。过了些时候，尼夫又开始发预言，曾德也常在满月之夜深更来到阿尔韦里克床前，用他的故事把他吵醒。可无论曾德开口时带着多少神秘，无论尼夫发预言时多么激昂，阿尔韦里克到如今已明白：那些故事与预言都是空而无用的，二者都不能把他带进精灵国。在这片荒凉之地上怀着这悲哀的认知，他仍在黎明时拔营，仍在行军，仍在寻找边境，月份便这样一月一月地过去。
 
-有一天，大地的尽头是一片荒未经人照料的石楠荒原，向下延展到阿尔韦里克扎营的那片乱石荒滩。傍晚时分，他看见一个头戴女巫之帽、身披女巫斗篷的女子，正用一把扫帚扫着那片荒原。她每一帚扫去，都是从我们所知的原野扫开，扫向那片乱石荒滩，向东，朝着精灵国的方向。她每一帚用力扫下，便有大团大团干黑的泥土和阵阵飞沙朝着阿尔韦里克扑来。他从他那寒酸的营地朝她走去，就近站定，看她扫地；可她只顾奋力地干她的活，在从我们所知原野卷起的尘土后头大步迈着，一边走一边扫。过了一会儿，她一边扫一边抬起脸来望向阿尔韦里克，他这才看清，那是女巫齐龙德尔泽尔（Ziroonderel）。这么多年之后他又见到了这个女巫，而她也在他斗篷飘扬的破布下，看见了那把她昔日在自己的山丘上为他铸造的剑。那皮革的剑鞘瞒不过女巫——正是那一把剑，因为她认得那从剑上隐隐升起、在暮色里远远荡开的那一缕魔法的气息。
+有一天，大地的尽头是一片荒芜未经人照料的石楠荒原，向下延展到阿尔韦里克扎营的那片乱石荒滩。傍晚时分，他看见一个头戴女巫之帽、身披女巫斗篷的女子，正用一把扫帚扫着那片荒原。她每一帚扫去，都是从我们所知的原野扫开，扫向那片乱石荒滩，向东，朝着精灵国的方向。她每一帚用力扫下，便有大团大团干黑的泥土和阵阵飞沙朝着阿尔韦里克扑来。他从他那寒酸的营地朝她走去，就近站定，看她扫地；可她只顾奋力地干她的活，在从我们所知原野卷起的尘土后头大步迈着，一边走一边扫。过了一会儿，她一边扫一边抬起脸来望向阿尔韦里克，他这才看清，那是女巫齐龙德尔泽尔。这么多年之后他又见到了这个女巫，而她也在他斗篷飘扬的破布下，看见了那把她昔日在自己的山丘上为他铸造的剑。那皮革的剑鞘瞒不过女巫——正是那一把剑，因为她认得那从剑上隐隐升起、在暮色里远远荡开的那一缕魔法的气息。
 
 ===Original===
 “Mother Witch!” said Alveric.
@@ -202,7 +202,7 @@ Then Alveric made his way back to his rocky camp by the light of its lonely fire
 
 「那它还能为我出战吗？」阿尔韦里克说。
 
-「不能。」女巫说。「可你一旦越过边境，便拿这张符纸，在假砝码碰过的每一处把剑身擦一遍。」她又在斗篷底下摸索了一阵，取出一张写在羊皮纸上的一首诗。「它会重新为剑施上魔法。」她说。
+「不能。」女巫说。「可你一旦越过边境，便拿这张符纸，在假砝码碰过的每一处把剑身擦一遍。」她又在斗篷底下摸索了一阵，取出一张写着一首诗的羊皮纸。「它会重新为剑施上魔法。」她说。
 
 阿尔韦里克接过了那枚砝码和那张写有字的东西。
 

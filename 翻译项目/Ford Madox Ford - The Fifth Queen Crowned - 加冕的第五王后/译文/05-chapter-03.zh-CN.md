@@ -1,4 +1,4 @@
-### III
+### III / 第三章
 
 ===Original===
 When Henry was calmed by his pacing in her chamber he came out to her in the sunlight, rolling and bear-like, and so huge that the terrace seemed to grow smaller.
@@ -14,9 +14,10 @@ She laughed at him, for she took pleasure in his society and, except when she wa
 “It takes a woman to teach kings,” she said.
 
 ===Chinese===
+
 亨利在内室里踱步踱平了怒气，便出到日光下她跟前，脚步滚重如熊，身躯又那样魁伟，露台也仿佛被他衬得小了一圈。
 
-「心肝儿，」他对她说，「俺做了一件事，好教汝欢喜。」他抬起两根手指向上一扬，免了诺福克公爵这一跪，随即扣住凯瑟琳的臂肘，以自身为轴，像一座巨大的转枢似的把她抡着转了半圈，两人便面朝凉亭。「柠檬脸的叔祖，汝休得与他多谈，」他说，「甜言蜜语，留着给俺。俺这就告诉汝，俺做了什么好事讨汝欢心。」
+「心肝儿，」他对她说，「我做了一件事，好教汝欢喜。」他抬起两根手指向上一扬，免了诺福克公爵这一跪，随即扣住凯瑟琳的臂肘，以自身为轴，像一座巨大的转枢似的把她抡着转了半圈，两人便面朝凉亭。「柠檬脸的叔祖，汝休得与他多谈，」他说，「甜言蜜语，留着给我。我这就告诉汝，我做了什么好事讨汝欢心。」
 
 「先存着，再去另做一件，再来告诉我。」她说。
 
@@ -54,13 +55,14 @@ Henry seated himself carefully in the great chair of the small pavilion. He spre
 “And I do take it,” he continued with gravity, “that this maid is thy maid Margot.”
 
 ===Chinese===
+
 亨利在小凉亭的大椅里小心落座，岔开双膝，对着景致眨眼。她环顾一眼，确知诺福克已经走远——她不愿让他瞧见自己与国王亲狎到何等地步——便在他脚边一方小踏垫上坐下；他于是一只大手覆上她的头顶。她把双臂横搭过他的膝头，仰起脸，满目恳求地望着他。
 
-「俺琢磨着，」他说，「俺必得让哪个男人富起来，好娶哪位贫寒的少女。」
+「我琢磨着，」他说，「我必得让哪个男人富起来，好娶哪位贫寒的少女。」
 
 「哦，所罗门王！」她说。
 
-「俺还琢磨着，」他郑重其事地续道，「这位少女，便是汝的侍女玛戈。」
+「我还琢磨着，」他郑重其事地续道，「这位少女，便是汝的侍女玛戈。」
 
 ===Original===
 “How know you that?” she said.
@@ -76,13 +78,14 @@ Henry seated himself carefully in the great chair of the small pavilion. He spre
 “Then that is along of a man?” he asked. “Didst not stick thy needle in her arm? Or wilto be quit of her?”
 
 ===Chinese===
+
 「汝怎生知道？」她说。
 
-「俺留意过她。」他板着面孔咬定说。
+「我留意过她。」他板着面孔咬定说。
 
 「哟，想看不见她也难，」她答道，「她壮得赛过拉犁的公牛。」
 
-「俺留意到，」他说——他眨着小眼睛，仿佛她的话语正绕着他的脑袋窃窃私语，令他受用——「俺留意到，汝是钟爱她的。」
+「我留意到，」他说——他眨着小眼睛，仿佛她的话语正绕着他的脑袋窃窃私语，令他受用——「我留意到，汝是钟爱她的。」
 
 「哟，她也着实喜欢我。她是个好姑娘——就是今日，她扯了我的头发。」
 
@@ -128,6 +131,7 @@ He reflected pleasurably.
 “Why, trust thee to pleasure me,” she said. “You will find out a way always.”
 
 ===Chinese===
+
 「可我这王后，实在孤单得很，」她说，「汝时常不在跟前。」
 
 他惬意地寻思着。
@@ -136,7 +140,7 @@ He reflected pleasurably.
 
 「只要他们都是汝所深爱的人。」她说。
 
-「哟，汝那侍女，俺看中意。」他答道。他又慢吞吞地想了想。「咱们得给她的男人在汝跟前安个差事。」他得意洋洋地说。
+「哟，汝那侍女，我看中意。」他答道。他又慢吞吞地想了想。「咱们得给她的男人在汝跟前安个差事。」他得意洋洋地说。
 
 「哟，指望得上汝讨我欢心，」她说，「汝总能想出法子来。」
 
@@ -170,6 +174,7 @@ He said—
 “Let us finish this business within the hour. Sit you upon your chair that I may call one to send this ruffler here.”
 
 ===Chinese===
+
 「哦嗬！哦嗬！」过了一会儿，他一巴掌拍在大腿上，笑得像个孩子。她陪着他笑，银铃也似，落在一个介于「啊」与「欸」之间的细小声息上。他收了自己的笑去听她的，然后正色道——
 
 「我想，汝的笑声是我此生听过的最好听的声响。为博汝一笑，我甘愿把汝的侍女玛戈嫁上二十回。」
@@ -178,7 +183,7 @@ He said—
 
 他说——
 
-「咱们一个钟头内把这事办完。汝且坐上您的椅子，好教俺唤个人来，把那浪荡子传到此地。」
+「咱们一个钟头内把这事办完。汝且坐上您的椅子，好教我唤个人来，把那浪荡子传到此地。」
 
 ===Original===
 She rose, with one sinuous motion that pleased him well, half to her feet and, feeling behind her with one hand for the chair, aided herself with the other upon his shoulder because she knew that it gave him joy to be her prop.
@@ -308,7 +313,8 @@ The King uttered the one word, “Magister!”
 Udal’s fingers picked at the fur of his moth-eaten gown.
 
 ===Chinese===
-自听得『宰相』这头衔那一刻起，尤达尔的脸就一直是铜绿一般的灰败。
+
+自听得「宰相」这头衔那一刻起，尤达尔的脸就一直是铜绿一般的灰败。
 
 「呜呼！」他说，「这是坦塔罗斯的酷刑——近着水，却永世喝不得。」
 
@@ -600,7 +606,8 @@ He shook his head.
 “It is more than that!” he said.
 
 ===Chinese===
-「汝还没猜着俺的秘密是什么？俺今日为汝做下了什么？」
+
+「汝还没猜着我的秘密是什么？我今日为汝做下了什么？」
 
 她仍望着远处的田畴。她摆出一脸笑——
 

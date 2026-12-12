@@ -486,7 +486,7 @@ A few minutes sufficed to put the chief constable in possession of all the avail
 
 ===Chinese===
 
-「审讯时要传他到庭吧？」
+「验尸审讯时要传他到庭吧？」
 
 ===Original===
 
@@ -518,7 +518,7 @@ They ran rapidly into the town and pulled up at the police station. Kent, recogn
 
 ===Chinese===
 
-「有了，长官，这事我当面见他谈过了。他把审讯定在明天十一点。」
+「有了，长官，这事我当面见他谈过了。他把验尸审讯定在明天十一点。」
 
 ===Original===
 
@@ -550,7 +550,7 @@ Kent led the way to his room and there a discussion took place on the procedure 
 
 ===Chinese===
 
-肯特领路到他房间里去，大家便在那里商议审讯该采用的程序。证人名单拟了出来，每人预计将作何证供，都附注在旁。有几桩事实，大家认为不宜摆到明面上，于是吩咐肯特去见验尸官，请他把这一层也布置妥当。诸事办完，少校起身。
+肯特领路到他房间里去，大家便在那里商议验尸审讯该采用的程序。证人名单拟了出来，每人预计将作何证供，都附注在旁。有几桩事实，大家认为不宜摆到明面上，于是吩咐肯特去见验尸官，请他把这一层也布置妥当。诸事办完，少校起身。
 
 ===Original===
 
@@ -558,7 +558,7 @@ Kent led the way to his room and there a discussion took place on the procedure 
 
 ===Chinese===
 
-「那么，肯特，复审时再见。弗伦奇，你若肯同路，我送你回旅馆。说实话，我想同你谈谈，」出了警察局，他接着说道。「这步新进展确实叫人大费疑猜，我想细谈一谈。你有专用客厅吗？」
+「那么，肯特，续开的验尸审讯上再见。弗伦奇，你若肯同路，我送你回旅馆。说实话，我想同你谈谈，」出了警察局，他接着说道。「这步新进展确实叫人大费疑猜，我想细谈一谈。你有专用客厅吗？」
 
 ===Original===
 
@@ -798,7 +798,7 @@ Major Valentine showed signs of breaking up the conference, but French raised hi
 
 ===Chinese===
 
-「请稍待片刻，长官。我在想，这次审讯给了咱们一个机会，兴许正该借上一用。那批钞票再没有一张露过头。长官，您说，这是什么缘故？」
+「请稍待片刻，长官。我在想，这次验尸审讯给了咱们一个机会，兴许正该借上一用。那批钞票再没有一张露过头。长官，您说，这是什么缘故？」
 
 ===Original===
 

@@ -20,9 +20,10 @@ Another was Kiron, the soldier, a clean-limbed, handsome, athletic fellow who ha
 The third had been a slave. His name was Zog. What he lacked in intelligence he made up in strength and good nature. He had killed an officer who had struck him and was being taken back to Thora for trial and execution. Zog was proud of the fact that he was a free man, though he admitted that the edge was taken off his enthusiasm by the fact that everyone else was free and the realization that he had enjoyed more freedom as a slave than he did now as a freeman.
 
 ===Chinese===
-囚犯中有三人，各因其独特之处而格外引起我的注意。比如甘福尔，一个身形魁伟、五大三粗的汉子，往昔在「君」治下曾是个农夫。他聪明得出奇，虽说也曾投身革命，如今对索尔党（Thorists）却痛骂不已——只是这话他只敢偷偷对我耳语。
-另一个是当兵的基隆，一个体格匀称、相貌英俊、身手矫健的汉子，原在「君」的军队里当差，革命时与众一同哗变。他如今受罚，是因为顶撞了一位军官、不肯听命——而那位军官在升迁之前，不过是政府里一个卑微的小书记。
-第三个原本是奴隶。他叫佐格。智力上欠缺之处，他以力气和好脾气来弥补。他杀了一个动手打他的军官，正被押回索拉（Thora）受审处决。佐格以自己是个自由人为荣，却又承认这股得意被人人皆自由这一事实打了折扣——他还意识到，自己当奴隶时反倒比现在当自由人更自在些。
+
+囚犯中有三人，各因其独特之处而格外引起我的注意。比如甘福尔（Gamfor），一个身形魁伟、五大三粗的汉子，往昔在「君」治下曾是个农夫。他聪明得出奇，虽说也曾投身革命，如今对索尔党（Thorists）却痛骂不已——只是这话他只敢偷偷对我耳语。
+另一个是当兵的基隆（Kiron），一个体格匀称、相貌英俊、身手矫健的汉子，原在「君」的军队里当差，革命时与众一同哗变。他如今受罚，是因为顶撞了一位军官、不肯听命——而那位军官在升迁之前，不过是政府里一个卑微的小书记。
+第三个原本是奴隶。他叫佐格（Zog）。智力上欠缺之处，他以力气和好脾气来弥补。他杀了一个动手打他的军官，正被押回索拉（Thora）受审处决。佐格以自己是个自由人为荣，却又承认这股得意被人人皆自由这一事实打了折扣——他还意识到，自己当奴隶时反倒比现在当自由人更自在些。
 
 ===Original===
 “Then,” he explained, “I had one master; now I have as many masters as there are government officials, spies, and soldiers, none of whom cares anything about me, while my old master was kind to me and looked after my welfare.”
@@ -122,8 +123,9 @@ However, notwithstanding all this (and possibly because of it), I was confident 
 “At least we know the general direction of Thora,” he argued; “so all we have to do is sail in the other direction.”
 
 ===Chinese===
-然而，由于他们那些错漏百出的地图，这些仪器的价值大打折扣；因为无论他们定的是什么航向，只要不是正北，沿直线行驶便总在逼近南极地带。他们或许知道前方有陆地、距自己多远，却永远拿不准那是什么陆地——除非那是趟短途而熟络的航行。正因如此，只要办得到，他们便贴着海岸航行，结果原本可短的航程被大大拖长。另一个后果是，阿姆托人航海探险的范围被大大局限；局限到这般地步，我相信南温带有大片大片的区域，韦帕贾人和索尔党人从未发现过，至于北半球的存在，他们更是做梦也想不到。在达努斯（Danus）给我看过的地图上，相当大的区域除了 *joram*（海洋）这一个词之外，别无所有。
-然而，尽管如此（或许正因如此），我有把握，我们能把这些船驾驶得与她眼下的军官们一样妥帖；这一点基隆也赞同。
+
+然而，由于他们那些错漏百出的地图，这些仪器的价值大打折扣；因为无论他们定的是什么航向，只要不是正北，沿直线行驶便总在逼近南极地带。他们或许知道前方有陆地、距自己多远，却永远拿不准那是什么陆地——除非那是趟短途而熟络的航行。正因如此，只要办得到，他们便贴着海岸航行，结果原本可短的航程被大大拖长。另一个后果是，阿姆托人航海探险的范围被大大局限；局限到这般地步，我相信南温带有大片大片的区域，韦帕贾人和索尔党人从未发现过，至于北半球的存在，他们更是做梦也想不到。在达努斯（Danus）给我看过的地图上，相当大的区域除了乔拉姆（joram，意为「海洋」）这一个词之外，别无所有。
+然而，尽管如此（或许正因如此），我有把握，我们能把这艘船驾驶得与她眼下的军官们一样妥帖；这一点基隆也赞同。
 「至少我们知道索拉的大致方向，」他争道，「所以我们要做的，不过是朝相反方向开罢了。」
 
 ===Original===
@@ -131,7 +133,8 @@ As our plans matured, the feasibility of the undertaking appeared more and more 
 Our plan of action was worked out in detail; each man knew exactly what was expected of him. Certain men were to overpower the watch, others were to go to the officers’ quarters and secure their weapons and keys; then we would confront the crew and offer those who chose an opportunity to join us. The others—well, there I was confronted with a problem. Almost to a man the Soldiers of Liberty wanted to destroy all those who would not join us, and really there seemed no alternative; but I still hoped that I could work out a more humane disposition of them.
 
 ===Chinese===
-随着计划日渐成熟，这桩勾当的可行之处看起来愈发确凿。我们已招募了二十名囚犯，其中五人是韦帕贾人；我们把这支小队伍组织成一个秘密结社，有口令——每日一换——有暗号，还有握手礼，最后一项倒叫我忆起大学兄弟会的日子。我们还立了个名号。我们自称「自由之兵」。我被推举为 *vookor*，也就是船长。甘福尔、基隆、佐格、霍南（Honan）是我手下的主要副手，不过我告诉他们，若我们夺船成功，卡姆洛特（Kamlot）将是副统领。
+
+随着计划日渐成熟，这桩勾当的可行之处看起来愈发确凿。我们已招募了二十名囚犯，其中五人是韦帕贾人；我们把这支小队伍组织成一个秘密结社，有口令——每日一换——有暗号，还有握手礼，最后一项倒叫我忆起大学兄弟会的日子。我们还立了个名号。我们自称「自由之兵」。我被推举为乌科尔（vookor），也就是船长。甘福尔、基隆、佐格、霍南（Honan）是我手下的主要副手，不过我告诉他们，若我们夺船成功，卡姆洛特（Kamlot）将是副统领。
 我们的行动计划已拟定得纤悉无遗；每人都清楚自己该做什么。一些人负责制服值更的，另一些人去军官住处夺取他们的武器与钥匙；随后我们便面对全体船员，给肯入伙者一个机会。至于其余的人——唉，我便撞上一道难题。「自由之兵」几乎众口一词，要铲除所有不肯入伙的人，而旁瞧着似乎也别无他法；可我仍盼能想出个更人道的处置之策。
 
 ===Original===
@@ -182,9 +185,10 @@ He did not say Soldier of Liberty, but “*kung, kung, kung*,” which are the A
 “Tonight!” I replied. “Pass the word to Gamfor and Honan, and you four to the other Soldiers of Liberty.”
 
 ===Chinese===
+
 「我的朋友定定地看我，然后说：『基隆，我们胜似兄弟。若我能助你，你只管开口。』
 「这我知道。而我又知我们离败露已有多近，便决定向他吐实、拉他入伙；于是我照实告诉了他。希望你别怪我做得不对，卡森。」
-「绝无此理，」我向他保证，「我们已被迫把我们之中那些你不如了解、不如信任你那朋友的计划，告诉了旁人。你告诉他之后，他怎么说？」
+「绝无此理，」我向他保证，「我们早已不得不把计划告诉了旁人，而我们对他们的了解与信任，还远不及你对你这位朋友的了解与信任。你告诉他之后，他怎么说？」
 「他说他愿意助我们一臂之力，待我们动手时他也加入。他还答应，许多别的兵丁也会照样行事；可他做的最重要的一桩，是给了我一把军械库的钥匙。」
 「好！」我叫起来，「这下我们没理由不立即动手了。」
 「今夜？」佐格急切地问。

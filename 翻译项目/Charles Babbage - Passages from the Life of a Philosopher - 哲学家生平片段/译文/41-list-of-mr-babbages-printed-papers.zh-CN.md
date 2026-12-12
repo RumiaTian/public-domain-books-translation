@@ -81,8 +81,6 @@ The above two works were executed in conjunction with the Rev. G. Peacock (Dean 
 
 ===Chinese===
 
-巴贝奇先生已刊著述目录
-
 因作者及出版商屡接函索作者历年印行的散篇论文，谨借此机会列出目录，并注明各篇所在的出版物。
 
 -
@@ -131,7 +129,7 @@ The above two works were executed in conjunction with the Rev. G. Peacock (Dean 
 
 -
 
-《机会博弈中若千问题的考察》。——《爱丁堡皇家学会汇刊》1820，第九卷第 153 页。
+《机会博弈中若干问题的考察》。——《爱丁堡皇家学会汇刊》1820，第九卷第 153 页。
 
 -
 
@@ -249,7 +247,7 @@ Letter to T. P. Courtenay on the Proportion of Births of the two Sexes amongst L
 
 -
 
-《论计算机表机器的理论原理》。——《布鲁斯特爱丁堡科学期刊》第八卷第 122 页，1822。
+《论计算数表机器的理论原理》。——《布鲁斯特爱丁堡科学期刊》第八卷第 122 页，1822。
 
 -
 
@@ -309,7 +307,7 @@ Letter to T. P. Courtenay on the Proportion of Births of the two Sexes amongst L
 
 -
 
-《关于多和对数表共有的若千错误的通报》。——《天文学会纪要》四开本，1827，第三卷第 65 页。
+《关于多种对数表共有的若干错误的通报》。——《天文学会纪要》四开本，1827，第三卷第 65 页。
 
 -
 
@@ -371,7 +369,7 @@ There are many editions and also American reprints, and several Translations of 
 
 ===Chinese===
 
-「1828 年 9 月 18 日柏林哲学家大会纪实」，由一 correspondent（〔C·B〕）寄发。戴维·布鲁斯特编《爱丁堡科学期刊》第十卷第 225 页，1829。
+「1828 年 9 月 18 日柏林哲学家大会纪实」，由一位通讯员（〔C·B〕）寄发。戴维·布鲁斯特编《爱丁堡科学期刊》第十卷第 225 页，1829。
 
 -
 
@@ -497,7 +495,7 @@ Letter to the Members of the British Association. 8vo. 1839.
 
 -
 
-《第九布里奇沃特论》。八开本，1837 年 5 月；第二版，1838 年 1 月。
+《第九篇布里奇沃特论文》。八开本，1837 年 5 月；第二版，1838 年 1 月。
 
 -
 

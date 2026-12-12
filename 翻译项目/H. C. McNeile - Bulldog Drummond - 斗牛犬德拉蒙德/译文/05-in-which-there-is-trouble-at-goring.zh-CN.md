@@ -576,11 +576,12 @@ Completely regardless of the scandalised horror on the exquisite being’s face,
 
  chess of Lamp-
 ===Chinese===
+
 > …珠项链以及
 
  …现正于
 
- …棋之兰普—
+ …爵夫人之兰普—
 
 ===Original===
 The Duchess of Lampshire’s pearls were world-famous; the Marquis of Laidley was apparently enjoying his tea. And between the two there seemed to be a connection rather too obvious to be missed.

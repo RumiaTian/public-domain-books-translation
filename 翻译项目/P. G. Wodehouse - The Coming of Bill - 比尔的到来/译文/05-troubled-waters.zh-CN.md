@@ -80,8 +80,6 @@ Thus, in her decisive way, did Mrs. Porter spread light and sweetness with both
 
 波特夫人就这样，以她那干脆利落的方式，双手播撒光明与甜美：一面成就乔治肉体的得救，一面成全露丝与柯克的爱情——把他俩单独撂在一处，让他们在画室那罗曼蒂克的幽暗里加深彼此的相识。
 
----
-
 ===Original===
 
 Percy proceeded downtown, pondering. His first impulse, I regret to say, was to send Ruth’s father an anonymous letter. This plan he abandoned from motives of fear rather than of self-respect. Anonymous letters are too frequently traced to their writers, and the prospect of facing Kirk in such an event did not appeal to him.
@@ -189,8 +187,6 @@ Bailey did not reply. And to the feast of reason and flow of soul that went on a
 「珀西是个好样的小家伙，」她说，「这么说，他认识令妹。嘿，这可真好！」
 
 贝利没有答腔。那一桌余下的餐点里，桌上照常进行着「智慧的盛宴、心灵的流淌」，他却贡献寥寥，害得里斯小姐当晚同朋友聊起他来——说得不算不公道——先叫他「那根木头」，后来干脆叫他「一个死人」。
-
----
 
 ===Original===
 

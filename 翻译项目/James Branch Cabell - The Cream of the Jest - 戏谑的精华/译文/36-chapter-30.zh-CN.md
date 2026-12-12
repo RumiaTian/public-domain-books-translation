@@ -20,10 +20,6 @@ Sometimes, however, this law would lead to odd results, and left the dream an en
 
 然而，这法则有时也会引出古怪的结果，使梦成为一个谜。譬如，在与缪里尔·阿拉代斯（Muriel Allardyce）交谈过的那一日的当夜，他便有过一段离奇的经历。……
 
----
-
-			
-
 ===Original===
 
 “You are in all things a fortunate man, Master﻿—ah﻿—whatever your true name may be,” said the boy, pettishly flinging down the cards.
@@ -95,10 +91,6 @@ And Kennaston, awake, was pleading, with meaningless words: “Valentia! forgive
 肯纳斯顿斜睨着眼，碰了碰少年拇指上那枚硕大的图章戒指；随即，宇宙便仿佛围拢过来把他包住，恰似一只手合拢。在这莫名的渴慕与自憎交并的短促一瞬里，他省悟到：这张少年的脸，正是埃塔尔的脸。
 
 肯纳斯顿醒了过来，嘴里正用无意义的言语哀告着：「瓦伦蒂娅（Valentia）！饶恕我，瓦伦蒂娅！……」
-
----
-
-			
 
 ===Original===
 

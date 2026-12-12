@@ -198,7 +198,7 @@ Jeanne pressed her back on to the cushions.
 
 让娜把她按回垫子上。
 
-“平安呢，*亲爱的*（chérie），千真万确。是他把你抱回来的。*小宝贝，小宝贝*（mignonne），我不会骗你的！”
+“平安呢，亲爱的（chérie），千真万确。是他把你抱回来的。小宝贝，小宝贝（mignonne），我不会骗你的！”
 
 ===Original===
 The strained muscles relaxed. Margaret lay still, eyes closed. Presently she opened them, and looked wistfully up at her lady.
@@ -212,4 +212,4 @@ The strained muscles relaxed. Margaret lay still, eyes closed. Presently she ope
 
 “我——我疯了，让娜，”她说，嘴唇簌簌直颤。“他——是死——是活——我——当真——满不在乎！我——我的头——晕得厉害！让娜！我——我——在哭！我这是——怎么了？”
 
-“是爱，*亲爱的*，”让娜低低说道，温柔地吻了吻她。
+“是爱，亲爱的，”让娜低低说道，温柔地吻了吻她。

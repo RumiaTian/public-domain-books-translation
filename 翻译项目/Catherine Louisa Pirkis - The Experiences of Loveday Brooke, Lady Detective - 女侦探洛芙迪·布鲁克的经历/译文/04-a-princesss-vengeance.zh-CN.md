@@ -124,11 +124,12 @@ Mr. Dyer introduced Miss Brooke, and she expressed her sympathy with him on the 
 “It is very good of you, I’m sure,” he replied, in a slow, soft drawl, not unpleasant to listen to. “My mother receives this afternoon from half past four to half past six, and I shall be very glad if you will allow me to introduce you to the inside of our house, and to the very ill-looking set that we have somehow managed to gather about us.”
 
 ===Chinese===
+
 他是个高挑英俊的年轻人，二十七八岁模样，从头到脚“收拾得体体面面”：八字胡上了蜡，钮孔里插一朵兰花，戴着浅色小羊皮手套，脚蹬漆皮靴。论外表，实在看不出丝毫足以印证他向戴尔先生所说的话——他“整夜不曾合眼，事实上，再这样煎熬二十四小时，就要了他的命了”。
 
 戴尔先生介绍了布鲁克小姐，她便就那桩占满他心思的痛心事，向他表达了同情。
 
-“您真是太好了，”他答道，语调慢悠悠、软绵绵的，拖着长腔，倒也不难听。“家母今天下午四点半到六点会客，若蒙您允许，我很乐意把您引进我们家屋里瞧瞧，也瞧瞧我们不知怎的竟招惹到身边的这帮模样不善的家伙。”
+“您真是太好了，”他答道，语调慢悠悠、软绵绵的，拖着长腔，倒也不难听。“家母今天下午四点半到六点半会客，若蒙您允许，我很乐意把您引进我们家屋里瞧瞧，也瞧瞧我们不知怎的竟招惹到身边的这帮模样不善的家伙。”
 
 ===Original===
 “The ill-looking set?”
@@ -706,9 +707,10 @@ The Major drew on his gloves; his colour had come back to him; he had resumed hi
 “I don’t think,” he said slowly, “I’ll trouble my mother or the Princess; and I shall be glad, if you have the opportunity, if you will make people understand that I only moved in the matter at all out of—of mere kindness to a young and friendless foreigner.”
 
 ===Chinese===
+
 “屈南！”
 
-“是的，这才是那姑娘的真姓；看来是格温夫人给她改叫屈尼耶的，因为她说‘屈南’按英语的读法听着刺耳——人们总爱在n后面硬加个g。她以‘屈尼耶’之名把姑娘介绍给德鲁斯太太，也许是忘了姑娘的真姓，要不就是觉得这事无关紧要。这一桩，无疑大大减轻了勒布伦领结婚证、把证书转交瑞士牧师时怕被察觉的顾虑。或许您有点奇怪，方才我们一开头谈话时，我怎么知道那些情形。那是今早从勒布伦嘴里问出来的。八点半我下楼到教堂，发现他已在那儿等着新娘了。他一看见我，激动得不得了，以为我要把您领来对付他，在最后一刻搅黄他的婚事。我向他担保绝无其事，他说的那番情形，我便转述给您了。不过，这故事里若还有什么细节您觉得欠缺，我想德鲁斯太太或公主定会补全——眼下既已无须再守什么秘密了。”
+“是的，这才是那姑娘的真姓；看来是格温夫人给她改叫屈尼耶的，因为她说‘屈南’按英语的读法听着刺耳——人们总爱在n后面硬加个g。她以‘屈尼耶’之名把姑娘介绍给德鲁斯太太，也许是忘了姑娘的真姓，要不就是觉得这事无关紧要。这一桩，无疑大大减轻了勒布伦领结婚证、把证书转交瑞士牧师时怕被察觉的顾虑。或许您有点奇怪，方才我们一开头谈话时，我怎么知道那些情形。那是今早从勒布伦嘴里问出来的。八点半我去了教堂，发现他已在那儿等着新娘了。他一看见我，激动得不得了，以为我要把您领来对付他，在最后一刻搅黄他的婚事。我向他担保绝无其事，他说的那番情形，我便转述给您了。不过，这故事里若还有什么细节您觉得欠缺，我想德鲁斯太太或公主定会补全——眼下既已无须再守什么秘密了。”
 
 少校戴上手套；他的脸色已恢复如常；那副从容圆滑的仪态也回来了。
 

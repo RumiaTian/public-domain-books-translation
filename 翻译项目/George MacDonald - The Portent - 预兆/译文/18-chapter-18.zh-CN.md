@@ -26,19 +26,20 @@ This was spoken in Gaelic, of course. I turned and looked at her with more obser
 “Only one to me, your honour; and that’s yourself. But you will not remember me?”
 
 ===Chinese===
-「这位绅士可不是撒克逊人，」她说，「你们说的每一个字他都听得懂。」
+
+“这位绅士可不是撒克逊人，”她说，“你们说的每一个字他都听得懂。”
 
 这番话自然是用盖尔语（Gaelic）说的。我转过身，更加留心地打量起她来。她朝我行了一个屈膝礼，用同一种语言说道：
 
-「老爷您，我这么琢磨着，该是坎贝尔家的人吧。」
+“老爷您，我这么琢磨着，该是坎贝尔家的人吧。”
 
-「我正是坎贝尔家的人，」我答道，便等着她说下去。
+“我正是坎贝尔家的人，”我答道，便等着她说下去。
 
-「老爷您的教名，该不会是邓肯吧，先生？」
+“老爷您的教名，该不会是邓肯吧，先生？”
 
-「正是邓肯，」我答道，「不过世上叫邓肯·坎贝尔的多得很。」
+“正是邓肯，”我答道，“不过世上叫邓肯·坎贝尔的多得很。”
 
-「于我却只有一位，老爷；那便是您本人。可您怕是不记得我了吧？」
+“于我却只有一位，老爷；那便是您本人。可您怕是不记得我了吧？”
 
 ===Original===
 I did not remember her. Before long, however, urged by her anxiety to associate her Present with my Past, she enabled me to recall in her timeworn features those of a servant in my father’s house when I was a child.
@@ -54,17 +55,18 @@ I did not remember her. Before long, however, urged by her anxiety to associate 
 “Dear old Margaret! Is she alive?”
 
 ===Chinese===
+
 我的确不记得她了。然而不多时，在她那急于将自己的如今与我的往昔勾连起来的热切催促之下，我终于从她那被岁月磨蚀的面容里，唤回了一个我幼年时父亲家中女仆的影子。
 
-「可你怎么会认得我呢？」我说。
+“可你怎么会认得我呢？”我说。
 
-「自打离开您父亲家以后，我也常能见着您哪，先生。可说实话，只怕是这一辈子里，我每天听的、比什么都多的，就是关于您的事儿。」
+“自打离开您父亲家以后，我也常能见着您哪，先生。可说实话，只怕是这一辈子里，我每天听的、比什么都多的，就是关于您的事儿。”
 
-「我不大懂你的意思。」
+“我不大懂你的意思。”
 
-「我是说，从老玛格丽特那里听来的。」
+“我是说，从老玛格丽特那里听来的。”
 
-「亲爱的老玛格丽特！她还健在？」
+“亲爱的老玛格丽特！她还健在？”
 
 ===Original===
 “Alive and hearty, though quite bedridden. Why, sir, she must be within near sight of a hundred.”
@@ -80,17 +82,18 @@ I did not remember her. Before long, however, urged by her anxiety to associate 
 “Of course I will. Tell her so when you go home.”
 
 ===Chinese===
-「健在着哪，精神也足，只是已全然卧床不起了。嗳呀，先生，她离一百岁怕是近在眼前了。」
 
-「她住在哪儿？」
+“健在着哪，精神也足，只是已全然卧床不起了。嗳呀，先生，她离一百岁怕是近在眼前了。”
 
-「还住在那座老石屋里哪，先生。怎么劝都不肯挪窝。新来的领主（laird）要把她赶出去；可玛格丽特嘟囔了几句什么，竟把他吓得脸白得跟他的衬衫一个样，打那以后，他就再没敢跨过她那道门槛了。」
+“她住在哪儿？”
 
-「可你又是怎么能常常见到她的呢？」
+“还住在那座老石屋里哪，先生。怎么劝都不肯挪窝。新来的领主（laird）要把她赶出去；可玛格丽特嘟囔了几句什么，竟把他吓得脸白得跟他的衬衫一个样，打那以后，他就再没敢跨过她那道门槛了。”
 
-「我就没离开过她身边，先生。她自己照料不了自己啦，可怜的老太太。她待我就跟亲娘一样。愿上帝保佑她！可老爷您会来看看她吧？」
+“可你又是怎么能常常见到她的呢？”
 
-「我自然要去。你回家时就这么对她说。」
+“我就没离开过她身边，先生。她自己照料不了自己啦，可怜的老太太。她待我就跟亲娘一样。愿上帝保佑她！可老爷您会来看看她吧？”
+
+“我自然要去。你回家时就这么对她说。”
 
 ===Original===
 “Will you honour me by sleeping at my house, sir?” said the old man to whom she had been talking. “My farm is just over the brow of the hill, you know.”
@@ -106,17 +109,18 @@ I had by this time recognised him, and I accepted his offer at once.
 “Then I shall be with you in the evening, for I have nothing to keep me here.”
 
 ===Chinese===
-「先生肯赏光到舍下歇宿一夜么？」方才与她说话的那个老人开口道，「我的农庄就在这山脊那一边，您是晓得的。」
+
+“先生肯赏光到舍下歇宿一夜么？”方才与她说话的那个老人开口道，“我的农庄就在这山脊那一边，您是晓得的。”
 
 这时我也已认出他来，便当即应下了他的邀请。
 
-「先生，我们什么时候可以恭候您光临呢？」他问。
+“先生，我们什么时候可以恭候您光临呢？”他问。
 
-「你什么时候到家？」我反问道。
+“你什么时候到家？”我反问道。
 
-「今天下午，先生。我的事已经办完了。」
+“今天下午，先生。我的事已经办完了。”
 
-「那我傍晚便到府上叨扰，因为我没有什么事要在此处逗留。」
+“那我傍晚便到府上叨扰，因为我没有什么事要在此处逗留。”
 
 ===Original===
 “Will you take a seat in my gig?”
@@ -128,10 +132,11 @@ I had by this time recognised him, and I accepted his offer at once.
 We parted for the meantime. I rambled about the neighbourhood till it was time for an early dinner.
 
 ===Chinese===
-「先生坐我的轻便马车去可好？」
 
-「不了，多谢。我自己骑了马来。我想，你那儿也能一并容得下它吧？」
+“先生坐我的轻便马车去可好？”
 
-「乐意之至，先生。」
+“不了，多谢。我自己骑了马来。我想，你那儿也能一并容得下它吧？”
+
+“乐意之至，先生。”
 
 我们就此暂且作别。我在邻近一带四处闲逛，直逛到该用一顿略早的正餐的时辰。

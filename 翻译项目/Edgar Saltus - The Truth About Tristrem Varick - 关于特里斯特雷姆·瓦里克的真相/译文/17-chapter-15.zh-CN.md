@@ -7,10 +7,10 @@ Mrs. Manhattan, who was returning with spoils from the Rue de la Paix, asked hi
 Mrs. Manhattan complained of this conduct to Nicholas, her husband, alleging that the young man was fatuous in his impertinence.
 “My dear,” returned that wise habitué of the Athenaeum, “when a man gives away seven million, it is because he has forgotten how to be conventional.”
 ===Chinese===
-归程无事故，也无奇遇。除非铁路倾覆、轮船失事，没有什么能分去他的思绪。甚至可能，他的头脑是空的，空得像一张无人的停尸架，却又被一个压倒一切的执念缠绕着。旅人应办的寻常事务，他机械地一一办妥，那神情气度，像一介受着催眠暗示的臣民。同船渡海的一位后来人说，大半的时间里，他脸上的表情是全然的茫然。他能蜷在同一个姿势里几个钟头，一根手指刚好分开双唇；随后又猛然一惊，带着纵乐初醒之人的战栗。
-曼哈顿夫人（Mrs. Manhattan）正带着和平街（Rue de la Paix）的战利品回国。一天下午，恰同他一道走下舱梯，她问他这一冬是在哪儿过的。
+归程无事故，也无奇遇。除非铁路倾覆、轮船失事，没有什么能分去他的思绪。甚至可能，他的头脑是空的，空得像一张无人的停尸架，却又被一个压倒一切的执念缠绕着。旅人应办的寻常事务，他机械地一一办妥，那神情气度，像一个受着催眠暗示的受术者。一位同船渡海的旅伴事后曾说，大半的时间里，他脸上的表情是全然的茫然。他能蜷在同一个姿势里几个钟头，一根手指刚好分开双唇；随后又猛然一惊，带着纵乐初醒之人的战栗。
+曼哈顿太太（Mrs. Manhattan）正带着和平街（Rue de la Paix）的战利品回国。一天下午，恰同他一道走下舱梯，她问他这一冬是在哪儿过的。
 「是的，正是。」特里斯特雷姆答，径自若无其事地走了。
-曼哈顿夫人向她丈夫尼古拉斯（Nicholas）抱怨这一举止，说这年轻人蠢得无礼。
+曼哈顿太太向她丈夫尼古拉斯（Nicholas）抱怨这一举止，说这年轻人蠢得无礼。
 「亲爱的，」这位雅典娜俱乐部（Athenaeum）的贤明常客答道，「一个人把七百万拱手让人，那是因为他已经忘了怎样讲究俗套。」
 
 ===Original===

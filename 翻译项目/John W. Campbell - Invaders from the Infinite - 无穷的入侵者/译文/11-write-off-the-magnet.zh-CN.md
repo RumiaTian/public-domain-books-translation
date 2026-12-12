@@ -42,7 +42,8 @@ Arcot, protected in space, was thinking swiftly. Moleculars—useless. They had 
 “Take the ship back into normal space, head for the hill over behind the Dome, and drop behind it. It’s solid rock, and even their rays will take a moment or so to move it. As soon as you get there, drop to the ground, and turn off the screen. No—here, I’ll do it. You just take it there, land on the ground, and shut off the screen. I promise the rest!” Arcot dived for the artificial matter room.
 
 ===Chinese===
-阿科特身在另一重空间之中，安然无恙，思绪飞转。分子射线——没用，他们不得不张着自己的护盾。人工物质（artificial matter）——会被他们自己的分子护盾挡住！而磁体对付穹顶里那些带防护的机械，也已经失了灵。飞船倒还没有防护，可穹顶有。
+
+阿科特身在另一重空间之中，安然无恙，思绪飞转。分子射线——没用，他们不得不张着自己的护盾。人工物质（artificial matter）——会被他们自己的分子射线屏障挡住！而磁体对付穹顶里那些带防护的机械，也已经失了灵。飞船倒还没有防护，可穹顶有。
 
 “我看咱们唯一保险的地方就是地底下——钻得深深的！”韦德干巴巴地插了一句。
 
@@ -108,8 +109,9 @@ But it fused most of Antarctica. It destroyed the last traces of the camp in Ant
 “No, we’ll go back to Vermont, and have the time-field stuff I ordered installed, then go to Sirius, and see what they have. They moved their planets from the gravitation field of Negra, their dead, black star, to the field of Sirius—and I’d like to know how they did it.2 Then—Intergalactia.” He started the ship toward Vermont, while Morey got into communication with the field, and gave them a brief report.
 
 ===Chinese===
+
 “是啊——可北极营地，连同南极营地，也一样全灭了。”韦德答道。
 
 “下一步呢，阿科特？咱们这就动身去星系际空间吗？”莫里从动力室上来，问道。
 
-“不，先回佛蒙特，把我订购的时间场装置装上，然后去天狼星，看看他们那边有什么。他们把自己的行星从涅格拉（Negra）——那颗死去的黑星——的引力场，挪进了天狼星的引力场。我很想知道他们是怎么办到的。2 然后——星系际空间。”他驾船朝佛蒙特飞去，莫里则与前线部队取得了联系，向他们简要通报了战况。
+“不，先回佛蒙特，把我订购的时间场装置装上，然后去天狼星，看看他们那边有什么。他们把自己的行星从涅格拉（Negra）——那颗死去的黑星——的引力场，挪进了天狼星的引力场。我很想知道他们是怎么办到的。² 然后——星系际空间。”他驾船朝佛蒙特飞去，莫里则与机场取得了联系，向他们简要通报了战况。

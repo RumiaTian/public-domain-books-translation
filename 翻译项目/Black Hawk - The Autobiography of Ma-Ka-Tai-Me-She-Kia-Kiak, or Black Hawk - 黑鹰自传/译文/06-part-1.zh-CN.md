@@ -350,9 +350,10 @@ I inquired about my old friend, the trader at Peoria, and observed, “that I ha
 The next day arms and ammunition, knives, tomahawks and clothing were given to my band. We had a great feast in the evening, and the morning following I started with about five hundred braves to join the British army. We passed Chicago and observed that the fort had been evacuated by the Americans, and their soldiers had gone to Fort Wayne. They were attacked a short distance from the fort and defeated. They had a considerable quantity of powder in the fort at Chicago, which they had promised to the Indians, but the night before they marched away they destroyed it by throwing it into a well. If they had fulfilled their word to the Indians, they doubtless would have gone to Fort Wayne without molestation. On our arrival, I found that the Indians had several prisoners, and I advised them to treat them well. We continued our march, joining the British below Detroit, soon after which we had a battle. The Americans fought well, and drove us back with considerable loss. I was greatly surprised at this, as I had been told that the Americans would not fight.
 
 ===Chinese===
+
 我对他说，我心里大失所望，因为我本想沿密西西比河而下，攻打那些移民定居点。他说，他奉命蹂躏圣路易斯一带的乡野。但他本人在密西西比河上做了多年生意，一直蒙当地人善待，他不忍派勇士去屠戮无助的妇人和无辜的孩子。那边没有士兵可供我们交战，而他要派我们去的地方，兵多将广。只要我们击败他们，密西西比河流域便是我们的了。这番话让我十分受用，因为它出自一位勇士之口。
 
-我问起步在皮奥里亚的老友，还说我原指望他会比我先到。迪克森上校摇头道：「我派了一个又一个信使去请他，还许他重金，请他来，并把波塔瓦托米人和基卡普人一并带来。」他却回绝说：『你们的英国父亲出的钱还不够让我入伙。如今我已给他设下了圈套。我已派戈莫（Gomo）带一队印第安人去捉他，要活的押到这里来。不出几日他便到。』」
+我问起在皮奥里亚的老友，还说我原指望他会比我先到。迪克森上校摇头道：「我派了一个又一个信使去请他，还许他重金，请他来，并把波塔瓦托米人和基卡普人一并带来。他却回绝说：『你们的英国父亲出的钱还不够让我入伙。』如今我已给他设下了圈套。我已派戈莫（Gomo）带一队印第安人去捉他，要活的押到这里来。不出几日他便到。」
 
 第二天，我的人马领到了枪支弹药、刀斧和衣物。当晚我们大摆筵席，次日清晨，我便率约五百名勇士启程去与英军会合。我们路过芝加哥，见美国士兵已弃堡撤离，去了韦恩堡（Fort Wayne）。他们在离堡不远的地方遭到袭击，被击溃了。芝加哥堡中原有一批数量可观的火药，他们本已许给印第安人，可开拔前夜却把它倒进井里毁掉了。他们当初若肯对印第安人守信，此行必可安然无扰地抵达韦恩堡。我们赶到时，发现印第安人抓了几名俘虏，我劝他们好好相待。我们继续进军，在底特律下游与英军会师，不久便打了一仗。美国人打得很顽强，把我们击退，我方损失不小。这让我大感意外，因为我素来听说美国人是不会打仗的。
 
@@ -428,11 +429,12 @@ They recounted to us all that had taken place, the number that had been slain by
 After “sugar-making” was over in the spring, I visited the Fox village at the lead mines. They had nothing to do with the war, and consequently were not in mourning. I remained there some days, spending my time very pleasantly with them in dancing and feasting. I then paid a visit to the Pottawattomie village on the Illinois river, and learned that Sanatuwa and Tatapuckey had been to St. Louis. Gomo told me that “peace had been made between his people and the Americans, and that seven of his band remained with the war chief to make the peace stronger.” He then told me: “Washeown is dead! He had gone to the fort to carry some wild fowl to exchange for tobacco, pipes and other articles. He had secured some tobacco and a little flour, and left the fort before sunset, but had not proceeded far when he was *shot dead* by a white war chief, who had concealed himself near the path for that purpose. He then dragged him to the lake and threw him in, where I afterwards found him. I have since given two homes and a rifle to his relatives, not to break the peace, to which they have agreed.”
 
 ===Chinese===
+
 波塔瓦托米人走后不久，我族三十名勇士从密苏里河上的和平营来访。他们展示了在密苏里河上剥来的五张头皮，邀我们共舞庆功，我们欣然从命。他们讲述了获得这些头皮的经过。我和我的勇士们也把在奎弗河附近夺来的两张头皮拿给他们看，讲了我们出征的缘由、夺头皮的经过，以及其中经历的凶险。
 
 他们也把种种始末讲给我们听：那个号称「和平派」、也被公认是和平派的队伍，杀敌之数远远超过了我方随英军作战的战士们的战功。这一队人本是来投英军的，但我劝他们回到和平营去，并把波塔瓦托米人带来的消息告诉了他们。他们返回密苏里河，我几个勇士的家人在那里，便随他们同去了。
 
-春天「熬糖」（sugar-making）的活计结束后，我去铅矿（lead mines）旁的福克斯族村落做客。他们与战争无涉，因而也无丧亲之痛。我在那里盘桓数日，同他们歌舞宴饮，过得十分惬意。随后我又去伊利诺伊河畔的波塔瓦托米村落拜访，得知萨纳图瓦（Sanatuwa）和塔塔普基（Tatapuckey）已去过圣路易斯。戈莫告诉我：「他的族人与美国人已经讲和，他队里留了七个人在战首那里，好叫这份和平更加牢靠。」接着他又告诉我：「瓦肖恩死了！他先前带了几只野禽去堡里，想换些烟叶、烟斗和其他物件。他换得了些烟叶和一点面粉，日落前离开堡垒，不想走出不远，便被一个白人战首开枪打死——那人预先埋伏在路旁，就为干这个。事后他把尸首拖到湖边，抛进湖里，我后来就是在那里找到他的。此后我送了他家眷两匹马和一支来复枪，求他们别坏了和平大计，他们应允了。」
+春天「熬糖」（sugar-making）的活计结束后，我去铅矿（lead mines）旁的福克斯族村落做客。他们与战争无涉，因而也无丧亲之痛。我在那里盘桓数日，同他们歌舞宴饮，过得十分惬意。随后我又去伊利诺伊河畔的波塔瓦托米村落拜访，得知萨纳图瓦（Sanatuwa）和塔塔普基（Tatapuckey）已去过圣路易斯。戈莫告诉我：「他的族人与美国人已经讲和，他队里留了七个人在战首那里，好叫这份和平更加牢靠。」接着他又告诉我：「瓦肖恩死了！他先前带了几只野禽去堡里，想换些烟叶、烟斗和其他物件。他换得了些烟叶和一点面粉，日落前离开堡垒，不想走出不远，便被一个白人战首开枪打死——那人预先埋伏在路旁，就为干这个。事后他把尸首拖到湖边，抛进湖里，我后来就是在那里找到他的。此后我送了他家眷两匹马〔原文作 homes，疑为 horses 之讹〕和一支来复枪，求他们别坏了和平大计，他们应允了。」
 
 ===Original===
 I remained for some time at the village of Gomo, and went with him to the fort to pay a visit to the war chief. I spoke the Pottawattomie tongue well, and was taken for one of their people by him. He treated us friendly, and said he was very much displeased about the murder of Washeown. He promised us he would find out and punish the person who killed him. He made some inquiries about the Sacs, which I answered. On my return to Rock river, I was informed that a party of soldiers had gone up the Mississippi to build a fort at Prairie du Chien. They stopped near our village, appearing very friendly, and were treated kindly by our people.
@@ -480,11 +482,12 @@ Soon after I returned from my wintering ground we received information that peac
 They came and we all started from Rock river, but we had not gone far before our chief was taken sick and we stopped with him at the village on Henderson river. The Foxes went on and we were to follow as soon as our chief got better, but he rapidly became worse and soon died. His brother now became the principal chief. He refused to go down, saying, that if he started, he would be taken sick and die as his brother had done. This seemed to be reasonable, so we concluded that none of us would go at this time. The Foxes returned. They said, “we have smoked the pipe of peace with our enemies, and expect that the Americans will send a war party against you if you do not go down.” This I did not believe, as the Americans had always lost by their armies that were sent against us. La Gutrie and other British traders arrived at our village in the fall. La Gutrie told us that we must go down and make peace, as this was the wish of our English father. He said he wished us to go down to the Two River country to winter, where game was plenty, as there had been no hunting there for several years.
 
 ===Chinese===
+
 我看着我的勇士朝他匍匐接近，最后他一动不动地伏了片刻，连草都不曾颤动；待哨兵转身要走，勇士开枪，哨兵应声倒地。我朝堡垒望去，只见白人乱作一团，四散奔逃，有几个顺着陡岸朝一艘船跑去。同伴与我会合后，我们回到大队人马那里，一同匆匆返回罗克河，平安抵村。我把药囊挂起，将来复枪和长矛收起，觉得再不会用到它们了——除非白人寻衅，我无意再对他们兴兵。直到翌年春天，再没有发生什么值得记述的事，只是急流下游那座堡垒已被美国人弃守烧毁。
 
 我从越冬地回来后不久，便得到消息：英美两国已经议和，也要求我们讲和，并邀我们前往波蒂奇迪苏（Portage des Sioux）缔约。有人主张去，有人主张不去。我们的首席民务首领诺米特（Nomite）说，等福克斯族人从矿区下来，他就动身前往。
 
-他们来了，我们全体从罗克河启程；不料走出不远，首领便病倒了，我们只好陪他停在亨德森河（Henderson river）畔的村落里。福克斯族人先行赶路，我们打算等首领病愈便随后跟上；可他的病情急转直下，不久便去世了。他的兄弟继任为首席首领。他拒绝前往，说自己若一动身，也会像兄弟那样病倒死去。这话听来在理，于是我们商定这次谁也不去。福克斯族人回来了。他们说：「我们已同敌人吸过和平烟。你们若不下前去，只怕美国人会派战伍来打你们。」这话我不信——美国人历次派来打我们的军队，无不折损。秋天，拉古特里和其他几个英国商人来到我们村落。拉古特里说，我们必须下去讲和，因为这是我们的英国父亲的心愿。他还说，希望我们南下双河地区过冬，那里多年无人行猎，猎物极多。
+他们来了，我们全体从罗克河启程；不料走出不远，首领便病倒了，我们只好陪他停在亨德森河（Henderson river）畔的村落里。福克斯族人先行赶路，我们打算等首领病愈便随后跟上；可他的病情急转直下，不久便去世了。他的兄弟继任为首席首领。他拒绝前往，说自己若一动身，也会像兄弟那样病倒死去。这话听来在理，于是我们商定这次谁也不去。福克斯族人回来了。他们说：「我们已同敌人吸过和平烟。你们若不下去，只怕美国人会派战伍来打你们。」这话我不信——美国人历次派来打我们的军队，无不折损。秋天，拉古特里和其他几个英国商人来到我们村落。拉古特里说，我们必须下去讲和，因为这是我们的英国父亲的心愿。他还说，希望我们南下双河地区过冬，那里多年无人行猎，猎物极多。
 
 ===Original===
 Having heard the principal war chief had come up with a number of troops, and commenced the erection of a fort near the Rapids des Moines, we consented to go down with the traders to visit the American chief, and tell him the reason why we had not been down sooner. When we arrived at the head of the rapids, the traders left their goods, and all of their boats with one exception, in which they accompanied us to see the Americans. We visited the war chief on board his boat, telling him what we had to say, and explaining why we had not been down sooner. He appeared angry and talked to La Gutrie for some time. I inquired of him what the war chief said. He told me that he was threatening to hang him up to the yard arm of his boat. “But,” said he, “I am not afraid of what he says. He dare not put his threats into execution. I have done no more than I had a right to do as a British subject.”
@@ -524,13 +527,14 @@ Here for the first time, I touched the goose quill to the treaty not knowing, ho
 What do we know of the manners, the laws, and the customs of the white people? They might buy our bodies for dissection, and we would touch the goose quill to confirm it and not know what we were doing. This was the case with me and my people in touching the goose quill for the first time.
 
 ===Chinese===
+
 圣路易斯的大首领传话叫我们下去确认条约，我们没有迟疑，立即启程，好同他共吸和平烟。抵达后，我们会见了聚议的大首领们。他们向我们转述了我们华盛顿大父亲的训辞，指控我们犯下滔天罪行和种种过失，尤其是初次受邀时抗命不来。我们心里明明白白：正是大父亲欺骗了我们，才逼得我们投了英国人。我们实在不敢相信，这番话竟出自大父亲之口，让这些首领转达给我们。我不是民务首领，因而不曾答话；我们的民务首领们却对那位专员说：「你们说的是谎话。我们的大父亲没有给我们传过这样的话。他心里清楚，我们当初落到那般境地，正是他一手造成的。」白人首领们听了这答话显得怒不可遏，说：「那我们就撕毁条约，向你们开战，因为你们粗暴地侮辱了我们。」
 
 我们的首领并无侮辱之意，也向他们言明：「我们只是想说明你们对我们讲了谎话，并无惹你们动怒之意——就像你们白人不信别人的话时那样说话罢了。」议事于是继续进行，双方共吸了和平烟。
 
-就在这里，我生平第一次在条约上碰了鹅毛笔——却不知这一碰，便是答应让出我的村落。倘若当时有人向我讲明，我必会反对，绝不会在他们那份条约上签字——我最近的行止，足可为证。
+就在这里，我生平第一次在条约上摸了鹅毛笔——却不知这一碰，便是答应让出我的村落。倘若当时有人向我讲明，我必会反对，绝不会在他们那份条约上签字——我最近的行止，足可为证。
 
-白人的规矩、法律和习俗，我们知道多少？他们便是买下我们的尸体去做解剖，我们也会碰碰鹅毛笔表示应允，还不知道自己干了什么。我和我的族人第一次碰鹅毛笔时，情形正是如此。
+白人的规矩、法律和习俗，我们知道多少？他们便是买下我们的尸体去做解剖，我们也会摸摸鹅毛笔表示应允，还不知道自己干了什么。我和我的族人第一次摸鹅毛笔时，情形正是如此。
 
 ===Original===
 We can only judge of what is proper and right by our standard of what is right and wrong, which differs widely from the whites, if I have been correctly informed. The whites may do wrong all their lives, and then if they are sorry for it when about to die, all is well, but with us it is different. We must continue to do good throughout our lives. If we have corn and meat, and know of a family that have none, we divide with them. If we have more blankets than we absolutely need, and others have not enough, we must give to those who are in want. But I will presently explain our customs and the manner in which we live.
@@ -682,7 +686,8 @@ A party of our people were about starting for the Iowa village to give the young
 That fall I visited Malden with several of my band, and was well treated by the agent of our British Father, who gave us a variety of presents. He also gave me a medal, and told me there never would be war between England and America again; but for my fidelity to the British, during the war that had terminated some time before, requested me to come with my band and get presents every year, as Colonel Dixon had promised me.
 
 ===Chinese===
-大约就在这时，我的长子病故了。他一向孝顺听话，刚刚长成大人。不久，我最小的女儿——一个惹人怜爱、性情温存的孩子——也死了。这是沉重的打击，因为我深爱我的孩子。悲恸之中，我离开喧闹的村落，在玉米田里一座土丘上搭起棚屋，围上栅栏，在四周种了玉米和豆子。我与家人独处于此。我把所有东西都散给了人，让自己一贫如洗。身上只留了一块野牛皮袍。我涂黑面孔，决意为失去的两个孩子斋戒二十个月圆——白天只饮水，日落时才吃一点煮玉米。我守完了这个誓愿，只盼大神垂怜于我。
+
+大约就在这时，我的长子病故了。他一向孝顺听话，刚刚长成大人。不久，我最小的女儿——一个惹人怜爱、性情温存的孩子——也死了。这是沉重的打击，因为我深爱我的孩子。悲恸之中，我离开喧闹的村落，在玉米田里一座土丘上搭起棚屋，围上栅栏，在四周种了玉米和豆子。我与家人独处于此。我把所有东西都散给了人，让自己一贫如洗。身上只留了一块野牛皮袍。我涂黑面孔，决意为失去的两个孩子斋戒二十四个月圆——白天只饮水，日落时才吃一点煮玉米。我守完了这个誓愿，只盼大神垂怜于我。
 
 这时，我族与艾奥瓦族起了些纠纷。我们的年轻人屡屡杀死他们的人，这些裂痕向来都以向死者亲属赠送礼物的方式弥合。但在上次与他们的议事会上，我们许诺：倘若我方再杀他们的人，便不再以礼物抵偿，而是交出伤人者本人。我们把这一决定晓谕了全族；尽管如此，第二年冬天，我们还是有个年轻人杀了一个艾奥瓦人。
 
@@ -906,13 +911,14 @@ I replied:
 “I am a *Sac*! My forefather was a **Sac**! I and all the nations call me a **Sac**!!”
 
 ===Chinese===
+
 我答道：
 
 「我们从未卖过我们的土地。我们也从未从美国父亲那里领过分文年金。我们决意守住自己的村落。」
 
 战首显然动怒了，起身喝道：
 
-「*黑鹰*是谁？*黑鹰*算什么东西？」
+「*黑鹰*是谁？*黑鹰*是谁？」
 
 我答道：
 
@@ -972,9 +978,10 @@ We crossed the river during the night, and encamped some distance below Rock Isl
 The corn that had been given us was soon found to be inadequate to our wants, when loud lamentations were heard in the camp by the women and children, for their roasting ears, beans and squashes. To satisfy them, a small party of braves went over in the night to take corn from their own fields. They were discovered by the whites and fired upon. Complaints were again made of the depredations committed by some of my people, on their own corn fields.
 
 ===Chinese===
+
 战首指定次日便迁走我们。我本想留下，让正规军把我当俘虏带走；可我怕的是那一大群骑马的青白面孔的民兵——他们的长官约束不住他们。
 
-夜里我们渡了河，在罗克岛下游不远处扎营。大战首又召开了一次议事会，要与我们立约。约中言明，他补给我们玉米，抵偿我们撇在田里正生长的那一茬。我在这份条约上碰了鹅毛笔，从此决意安分度日。
+夜里我们渡了河，在罗克岛下游不远处扎营。大战首又召开了一次议事会，要与我们立约。约中言明，他补给我们玉米，抵偿我们撇在田里正生长的那一茬。我在这份条约上摸了鹅毛笔，从此决意安分度日。
 
 给的那点玉米，很快便不敷食用；营中妇孺哭声四起，哭他们那没了指望的青玉米、豆子和西葫芦。为安抚他们，一小队勇士趁夜过河，到自家田里掰玉米去了。他们被白人发现，遭到枪击。于是又有控诉，说我的一些族人在「他们自己的玉米田」里为祸。
 

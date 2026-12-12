@@ -140,13 +140,14 @@ I went away reproaching myself for not coming back from the village soon, as I t
 In the evening, after the small boys had gone to bed, the doctor came, a tall gray-haired man. At the gate he was met by the superintendent, and the two walked slowly up the steps, talking earnestly. We four had been watching for the doctor on the porch; as he came along we caught now and then a word, but we did not understand its meaning. We judged by the shaking of the doctor’s head that he thought Brush’s case was serious.
 
 ===Chinese===
-“不行，弗兰克，你不能见他，”她答道。“他病得很重。校监正陪着他，想法子减轻他的痛苦。快走吧，”女士说着，用她小小的手抚了抚我的光头。“别弄出声响，也告诉其他男孩们要非常安静。”
+
+“不行，弗兰克，你不能见他，”她答道。“他病得很重。校监正陪着他，想法子减轻他的痛苦。快走吧，”女士说着，用她小小的手抚了抚我没戴帽子的头。“别弄出声响，也告诉其他男孩们要非常安静。”
 
 我走开了，一路责怪自己没有照对布拉什说过的那样早点从村里回来。我回到男孩们那里，他们焦急地打量我的脸，埃德温问：“你见着他了吗？”
 
 “没有，他们不让我见。”顿了顿，我问：“他什么时候病的？当时谁跟他在一起？”
 
-“就在核桃树底下，”莱斯特说；“他正给我们念约瑟的故事，用他总带在身边的那本小黑圣经。他突然咳嗽、气噎；书掉在地上，溅满了血，他一把抓住我哥哥的胳膊。我跑去告诉校监。他们把布拉什抬进屋的时候，埃德温刚回来，我们把这事告诉了他。”
+“就在核桃树底下，”莱斯特说；“他正给我们念约瑟的故事，用他总带在身边的那本小黑圣经。他突然咳嗽、气噎；书掉在地上，溅满了血，他一把抓住我弟弟的胳膊。我跑去告诉校监。他们把布拉什抬进屋的时候，埃德温刚回来，我们把这事告诉了他。”
 
 晚上，小男孩们睡下之后，大夫来了，是个高个子灰白头发的人。校监在大门口迎住他，两人一面恳谈一面慢慢走上台阶。我们四个一直在廊子上盼着大夫；他走过时，我们断断续续听见几个词，可不懂什么意思。从大夫摇头的样子判断，我们认为布拉什的病不轻。
 
@@ -162,9 +163,10 @@ We looked at him inquiringly. “Let’s go get plums for Brush!” he continued
 Edwin ran to the kitchen and borrowed from one of the cooks a small tin pail. We hurried to our orchard, where we saw no signs of trespass; the bushes were laden with beautiful ripe fruit. We filled the little pail with the choicest, then each one picked for himself. It was nearly suppertime when we appeared at Brush’s door. The three boys looked at me; so I tapped very gently, and the teacher who was nursing the sick boy opened the door.
 
 ===Chinese===
+
 一天天过去；大夫来了又走；布拉什的门始终对我们关着，也没有关于他的好消息。我们想他想得慌；想他削木头的声响，想他那不伤人的数落；玩也玩得无精打采。
 
-来学校办事的印第安人，也都惦记不上他那一声热心的“我来帮忙”了。没人顶得上他的缺；没人能像他那样给他们传话。每个人临走，都给这少年留下一句话打气，盼他早日康复。
+来学校办事的印第安人，也都无比想念他那一声热心的“我来帮忙”。没人顶得上他的缺；没人能像他那样给他们传话。每个人临走，都给这少年留下一句话打气，盼他早日康复。
 
 一天下午放学时，教师特意叮嘱学生们，出门时、在楼里走动时都不要出声，免得打扰那病中的男孩。我们四个信步走向泉水。霜降了，树叶开始转红转黄。野雁吵吵嚷嚷从头顶飞过，逃离将至的冬天，去晒更暖的太阳。我们正像往常那样数着那些灰鸟——它们像一个大大的 V 字浮在空中——沃伦忽然喊道：“哎，伙计们，李子！”
 

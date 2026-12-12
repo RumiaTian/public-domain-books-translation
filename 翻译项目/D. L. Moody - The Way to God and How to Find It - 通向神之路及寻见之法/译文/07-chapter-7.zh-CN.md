@@ -145,7 +145,8 @@ Then there is another very striking passage. In Romans 8:9, Paul says: “Now, i
 But although you may be born again, it will require time to become a full-grown Christian. Justification is instantaneous; but sanctification is a lifework. We are to grow in wisdom. Peter says “Grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ” (2 Peter 3:18); and in the first chapter of his Second Epistle, “Add to your faith virtue; and to virtue knowledge; and to knowledge temperance; and to temperance patience; and to patience godliness; and to godliness brotherly kindness; and to brotherly kindness charity. For if these things be in you and abound they make you that ye shall neither be barren nor unfruitful in the knowledge of our Lord Jesus Christ.” So that we are to add grace to grace. A tree may be perfect in its first year of growth; but it does not attain its maturity. So with the Christian: he may be a true child of God, but not a matured Christian. The eighth of Romans is very important, and we should be very familiar with it. In the fourteenth verse the apostle says: “For as many as are led by the Spirit of God they are the sons of God.” Just as the soldier is led by his captain, the pupil by his teacher, or the traveller by his guide; so the Holy Spirit will be the guide of every true child of God.
 
 ===Chinese===
-此外还有一段非常发人深省的经文。罗马书 8:9，保罗说：「如果神的灵住在你们心里，你们就不属肉体，乃属圣灵了。人若没有基督的灵，就不是属基督的。」这话便该了结一切争论，即便一个人也许已经行过种种外面形式，而有人认为那些形式是构成教会成员所必需的。请读保罗的生平，再把你自己的放在旁边。你的生命若与他相似，便是你已经重生——你在基督耶稣里成了新造之物的明证。
+
+此外还有一段非常发人深省的经文。罗马书 8:9，保罗说：「人若没有基督的灵，就不是属基督的。」这话便该了结一切争论，即便一个人也许已经行过种种外面形式，而有人认为那些形式是构成教会成员所必需的。请读保罗的生平，再把你自己的放在旁边。你的生命若与他相似，便是你已经重生——你在基督耶稣里成了新造之物的明证。
 
 但你虽然已经重生，要长成一个完全长成的基督徒，仍需时日。称义是顷刻之间的事；成圣却是一生的功夫。我们当在智慧上有长进。彼得说：「要在我们主救主耶稣基督的恩典和知识上有长进」（彼得后书 3:18）；又在他的第二封书信第一章里说：「有了信心，又要加上德行；有了德行，又要加上知识；有了知识，又要加上节制；有了节制，又要加上忍耐；有了忍耐，又要加上虔敬；有了虔敬，又要加上爱弟兄的心；有了爱弟兄的心，又要加上爱众人的心。你们若充充足足地有这几样，就不至于在认识我们的主耶稣基督上闲懒不结果子了。」所以我们当恩上加恩。一棵树在生长的头一年也许已经完全；却未到成熟之时。基督徒也是这样：他也许已是神真正的儿女，却还不是长成的基督徒。罗马书第八章十分重要，我们当十分熟悉。第十四节，使徒说：「因为凡被神的灵引导的，都是神的儿子。」正如士兵被他的将帅引导，学生被他的老师引导，旅客被他的向导引导；照样，圣灵要作每一个神真儿女的向导。
 
@@ -187,7 +188,8 @@ Job lived in a darker day than we do; but we read in Job 19:25: “I *know* that
 The same confidence breathes through Paul’s last words to Timothy: “For the which cause I also suffer these things: nevertheless I am not ashamed; for I *know* whom I have believed, and am persuaded that He is able to keep that which I have committed unto Him against that day.” It is not a matter of doubt, but of knowledge. “I know.” “I am persuaded.” The word “Hope,” is not used in the Scripture to express doubt. It is used in regard to the second coming of Christ, or to the resurrection of the body. We do not say that we “hope” we are Christians. I do not say that I “hope” I am an American, or that I “hope” I am a married man. These are settled things. I may say that I “hope” to go back to my home, or I hope to attend such a meeting. I do not say that I “hope” to come to this country, for I am here. And so, if we are born of God we know it; and He will not leave us in darkness if we search the Scriptures.
 
 ===Chinese===
-这话里有当有的响亮气概。这便是你的确据。「我**知道**。」你想那称我为义的神，还会定我的罪吗？那简直是荒谬。神要这样救我们，叫人、天使、魔鬼都不能对任何人——或对祂自己——提出任何控告。祂要把这工做全。
+
+这话里有当有的响亮气概。这便是你的确据。「我**知道**。」你想那称我为义的神，还会定我的罪吗？那简直是荒谬。神要这样救我们，叫人、天使、魔鬼都不能对我们——或对祂自己——提出任何控告。祂要把这工做全。
 
 约伯所住的时代比我们更黑暗；但我们在约伯记 19:25 读到：「我*知道*我的救赎主活着，末了必站立在地上。」
 
@@ -215,7 +217,8 @@ Will God demand payment twice of the debt which Christ has paid for us? If Chris
 Isaiah tells us that, “He was wounded for our transgressions; He was bruised for our iniquities; the chastisement of our peace was upon Him: and with His stripes we are healed.” In Romans 4:25, we read: He “was delivered for our offences, and was raised again for our justification.” Let us believe, and get the benefit of His finished work.
 
 ===Chinese===
-有人说，直到你站在白色大宝座前，你才能知道自己得救了没有。哎，亲爱的朋友，你的生命若与基督一同藏在神里面，你就不会为你的罪受审判。我们也许会为赏赐受审判。这一点在那仆人的事上教导得清楚：那仆人受了五千银子，又带着另外五千来，说：『主啊，你交给我五千；看哪，我又赚了五千。』主人说：『好，你这又良善又忠心的仆人：你在不多的事上有忠心，我要把许多事派你管理；可以进来享受你主人的快乐。』（马太福音 25:20–21）。我们将照管家的职分受审。那是一件事；救恩——永生——却是另一件事。
+
+有人说，直到你站在白色大宝座前，你才能知道自己得救了没有。哎，亲爱的朋友，你的生命若与基督一同藏在神里面，你就不会为你的罪受审判。我们也许会为赏赐受审判。这一点在那仆人的事上教导得清楚：那仆人受了五千银子，又带着另外五千来，说：「主啊，你交给我五千；看哪，我又赚了五千。」主人说：「好，你这又良善又忠心的仆人：你在不多的事上有忠心，我要把许多事派你管理；可以进来享受你主人的快乐。」（马太福音 25:20–21）。我们将照管家的职分受审。那是一件事；救恩——永生——却是另一件事。
 
 基督既已替我们偿清了债，神还要向我们追讨两遍吗？基督既在自己的身体上担当了我的罪，我还要为这些罪交账吗？
 
@@ -227,9 +230,10 @@ Then again in John 10:9: “I am the door: by Me if any man enter in he shall be
 Now, a great many people want some token outside of God’s word. That habit always brings doubt. If I made a promise to meet a man at a certain hour and place tomorrow, and he were to ask me for my watch as a token of my sincerity, it would be a slur on my truthfulness. We must not question what God has said: He has made statement after statement, and multiplied figure upon figure. Christ says: “I am the door; by Me if any man enter in he shall be saved.” “I am the Good Shepherd, and know My sheep, and am known of Mine.” “I am the light of the world; he that followeth Me shall not walk in darkness, but shall have the light of life.” “I am the truth;” receive Me, and you will have the truth; for I am the embodiment of truth. Do you want to know the way? “I am the way:” follow Me, and I will lead you into the kingdom. Are you hungering after righteousness? “I am the Bread of life:” if you eat of Me you shall never hunger. “I am the Water of life:” if you drink of this water it shall be within you “a well of water springing up unto everlasting life.” “I am the resurrection and the life: he that believeth in Me, though he were dead, yet shall he live; and whosoever liveth and believeth in Me shall never die.” (John 11:2﻿–﻿26).
 
 ===Chinese===
+
 又在约翰福音 10:9：「我就是门，凡从我进来的，必然得救，并且出入得草吃。」这是应许。再到第二十七节：「我的羊听我的声音，我也认识他们，他们也跟着我。我又赐给他们永生，他们永不灭亡，谁也不能从我手里把他们夺去。我父把羊赐给我，他比万有都大，谁也不能从我父手里把他们夺去。」请想想这话！父、子、圣灵，都保证要保守我们。你看，这不仅是父，不仅是子，而是三位一体（Triune God）之神三个位格。
 
-如今，许多人要在神的话语之外另求一个凭据。这习惯总带来疑惑。我若应许某人在明日的某时某地相会，他却向我要我的手表作为我诚意的凭据，那便有辱我的诚实。我们不可质疑神所说的话：祂已经一项又一项地陈述，一个比方又一个比方地增加。基督说：「我就是门，凡从我进来的，必然得救。」「我是好牧人，我认识我的羊，我的羊也认识我。」「我是世界的光；跟从我的，就不在黑暗里走，必要得着生命的光。」「我就是真理」；接受我，你就有了真理；因为我是真理的化身。你想要知道道路吗？「我就是道路」；跟从我，我就领你进神的国。你饥渴慕义吗？「我是生命的粮」；你若吃我就永不饿。「我是生命的活水」；你若喝这水，它便在你里头「成为泉源，直涌到永生」。「复活在我，生命也在我；信我的人虽然死了，也必复活；凡活着信我的人必永远不死。」（约翰福音 11:2–26）。
+如今，许多人要在神的话语之外另求一个凭据。这习惯总带来疑惑。我若应许某人在明日的某时某地相会，他却向我要我的手表作为我诚意的凭据，那便有辱我的诚实。我们不可质疑神所说的话：祂已经一项又一项地陈述，一个比方又一个比方地增加。基督说：「我就是门，凡从我进来的，必然得救。」「我是好牧人，我认识我的羊，我的羊也认识我。」「我是世界的光；跟从我的，就不在黑暗里走，必要得着生命的光。」「我就是真理」；接受我，你就有了真理；因为我是真理的化身。你想要知道道路吗？「我就是道路」；跟从我，我就领你进神的国。你饥渴慕义吗？「我是生命的粮」；你若吃我就永不饿。「我是生命的活水」；你若喝这水，它便在你里头「成为泉源，直涌到永生」。「复活在我，生命也在我；信我的人虽然死了，也必复活；凡活着信我的人必永远不死。」（约翰福音 11:25–26；原书误作 11:2–26）。
 
 ===Original===
 Let me remind you where our doubts come from. A good many of God’s dear people never get beyond knowing themselves servants. He calls us “friends.” If you go into a house you will soon see the difference between the servant and the son. The son walks at perfect liberty all over the house; he is at home. But the servant takes a subordinate place. What we want is to get beyond servants. We ought to realize our standing with God as sons and daughters. He will not “un-child” His children. God has not only adopted us, but we are His by birth: we have been born into His kingdom. My little boy was as much mine when he was a day old as now that he is fourteen. He was *my son*; although it did not appear what he would be when he attained manhood. He is mine; although he may have to undergo probation under tutors and governors. The children of God are not perfect; but we are perfectly His children.

@@ -18,7 +18,7 @@ The lieutenant rolled himself a cigarette. “I don’t mind hearing about it on
 The lieutenant made no answer, but lounged back in his folding-chair, still smiling.
 
 ===Chinese===
-人种学家若有所思地看着那根 bhimraj 羽毛（bhimraj）。"他们好像不大舍得割爱。"他说。
+人种学家若有所思地看着那根比姆拉杰鸟（*bhimraj*）羽毛。"他们好像不大舍得割爱。"他说。
 
 "这是酋长们的圣物，"中尉说，"您知道的，就像黄绸对中国皇帝来说是圣物一样。"
 

@@ -34,6 +34,7 @@ But it was not too late. If he went straight back to New York now and resumed hi
 “Good enough!” said Mr. Waddington to his immortal soul; and hobbled stiffly but light-heartedly to the boudoir.
 
 ===Chinese===
+
 西格斯比·H·沃丁顿在原地踉跄了一下。加拉格尔！正是这个名字。不是马尔卡希。不是加里蒂。不是墨菲。是加拉格尔！
 
 同他之前的许许多多好汉一样，西格斯比·沃丁顿对“记忆力”那副蠢头蠢脑的昏聩行径满腹愤懑。他明明点名要的是加拉格尔，记忆力凭什么端到他面前的尽是些不中用的马尔卡希、加里蒂和墨菲？纯然糟蹋他的光阴！
@@ -41,8 +42,6 @@ But it was not too late. If he went straight back to New York now and resumed hi
 然而为时尚不为晚。倘若他此刻径直返回纽约，重续旧日的搜寻，局面或许仍有可为。而且他看出，命运已经递给了他一个返回纽约的再好不过的托辞。值此危局，一串贵重的珍珠项链失窃，当务之急便是必须有一位头脑冷静、思虑清晰、深谙世故的人物搭下一班火车进城，把案情呈交警察总局（Police Headquarters）。
 
 “好得很！”沃丁顿先生对自己不朽的灵魂说道；随即拖着僵硬的双腿、心里却轻快无比地一瘸一拐朝闺房去了。
-
----
 
 ===Original===
 Voices reached his ears as he opened the door. They ceased as he entered, and Mrs. Waddington looked up peevishly.

@@ -1,4 +1,4 @@
-## IV The Wild Weddings; or, the Polygamy Charge / 四　狂野的婚礼；或曰多妻罪
+## IV The Wild Weddings; or, the Polygamy Charge / 第四章　狂野的婚礼；或曰多妻罪
 
 ===Original===
 “A modern man,” said Dr. Cyrus Pym, “must, if he be thoughtful, approach the problem of marriage with some caution. Marriage is a stage﻿—doubtless a suitable stage﻿—in the long advance of mankind towards a goal which we cannot as yet conceive; which we are not, perhaps, as yet fitted even to desire. What, gentlemen, is the ethical position of marriage? Have we outlived it?”
@@ -57,7 +57,7 @@ When Dr. Pym resumed it was realized that his face had grown at once both tragic
 “I pause upon this pre‑liminary fact,” he said seriously, “because this fact alone would give us the victory, were we aspiring after victory and not after truth. As far as the personal and domestic problem holds us, that problem is solved. Dr. Warner and I entered this house at an instant of highly emotional diff’culty. England’s Warner has entered many houses to save human kind from sickness; this time he entered to save an innocent lady from a walking pestilence. Smith was just about to carry away a young girl from this house; his cab and bag were at the very door. He had told her she was going to await the marriage license at the house of his aunt. That aunt,” continued Cyrus Pym, his face darkening grandly﻿—“that visionary aunt had been the dancing will-o’-the-wisp who had led many a high-souled maiden to her doom. Into how many virginal ears has he whispered that holy word? When he said ‘aunt’ there glowed about her all the merriment and high morality of the Anglo-Saxon home. Kettles began to hum, pussy cats to purr, in that very wild cab that was being driven to destruction.”
 
 ===Chinese===
-「我在这件预·备事实前停一停，」他严肃地说，「因为单凭这一件事实，我们就能稳操胜券——倘若我们追求的是胜利而不是真理的话。就缠住我们的那个私人家庭问题而言，问题已经解决。华纳医生与我走进这座房子的那一刻，正是一个情绪极其激动的困·难（diff'culty）时刻。英格兰的华纳进过千家万户，把人类从疾病中拯救出来；这一次他进来，是把一位无辜的小姐从一个行走的瘟疫手中拯救出来。史密斯正要把一位年轻姑娘从这座房子里带走；他的马车和提包就在大门口。他告诉她，她将去他姑妈家等结婚许可。那位姑妈，」赛勒斯·皮姆继续说，脸庄严地沉了下来——「那位幻影般的姑妈，一直是那盏跳舞的鬼火，把许多灵魂高贵的少女引向了毁灭。他朝多少处女的耳朵里耳语过那个神圣的字眼啊？他说『姑妈』时，她周围便亮起盎格鲁-撒克逊家庭全部的欢快与高洁。水壶呜呜响起来，猫咪打起呼噜来，就在那辆正驶向毁灭的疯狂马车上。」
+「我在这件预·备事实前停一停，」他严肃地说，「因为单凭这一件事实，我们就能稳操胜券——倘若我们追求的是胜利而不是真理的话。就缠住我们的那个私人家庭问题而言，问题已经解决。华纳医生与我走进这座房子的那一刻，正是一个情绪极其激动的困·难（diff'culty）时刻。英格兰的华纳进过千家万户，把人类从疾病中拯救出来；这一次他进来，是把一位无辜的小姐从一个行走的瘟疫手中拯救出来。史密斯正要把一位年轻姑娘从这座房子里带走；他的马车和提包就在大门口。他告诉她，她将去他姨妈家等结婚许可。那位姨妈，」赛勒斯·皮姆继续说，脸庄严地沉了下来——「那位幻影般的姨妈，一直是那盏跳舞的鬼火，把许多灵魂高贵的少女引向了毁灭。他朝多少处女的耳朵里耳语过那个神圣的字眼啊？他说『姨妈』时，她周围便亮起盎格鲁-撒克逊家庭全部的欢快与高洁。水壶呜呜响起来，猫咪打起呼噜来，就在那辆正驶向毁灭的疯狂马车上。」
 
 ===Original===
 Inglewood looked up, to find, to his astonishment (as many another denizen of the eastern hemisphere has found), that the American was not only perfectly serious, but was really eloquent and affecting﻿—when the difference of the hemispheres was adjusted.
@@ -133,7 +133,7 @@ Dr. Pym closed his eyes, but the unfortunate fact that there was no more light l
 ===Chinese===
 > 「10 月 12 日，本行致函伯纳德与朱克装订行。朱克先生拆阅后，发现函中内容如下：
 > 「对这封信，天性诙谐的朱克先生回复如下：
-> 「收到这封非同寻常的回信后，我们的特里普先生调取了他本人发去的那封信的原件，发现打字员当真用这些疯癫的天书，替换了真正口授给她的句子。我们的特里普先生约谈了那位姑娘，担心她精神失衡，而她只淡淡说了句「一听见手摇风琴，她向来都会变成那样」，这并没能让他怎么放心。她愈发歇斯底里、愈发荒唐，作出了一连串最不可信的陈述——诸如：她已与摇琴人订婚；那人惯于用手摇风琴对她小夜曲；她则惯于用打字琴回应他（理查王与布隆德尔的做派）；还说那位风琴人的乐耳精妙绝伦、对她的爱慕炽烈无比，以致他能分辨出机器上不同字母的音，为之如闻仙乐。对这一切陈述，我们的特里普先生和我们其余众人，自然只付出了那一种赞同——付给必须尽快交由亲属看管之人的那一种。可当我们护送这位女士下楼时，她的故事得到了最骇人、甚至最气人的证实：那个摇琴人——一个小脑袋的巨汉，显系她的疯病同伙——已把手摇风琴像攻城槌一样推进了办公处大门，正大声嚷嚷着索要他那所谓的未婚妻。等我亲自赶到现场，他正抡着那双类人猿似的长臂，对她朗诵一首诗。不过疯子上门朗诵诗，我们办公室见得多了，接下来的事我们可没怎么防备。他念的那节诗，我记得是这样开头的，
+> 「收到这封非同寻常的回信后，我们的特里普先生调取了他本人发去的那封信的原件，发现打字员当真用这些疯癫的天书，替换了真正口授给她的句子。我们的特里普先生约谈了那位姑娘，担心她精神失衡，而她只淡淡说了句「一听见手摇风琴，她向来都会变成那样」，这并没能让他怎么放心。她愈发歇斯底里、愈发荒唐，作出了一连串最不可信的陈述——诸如：她已与摇琴人订婚；那人惯于用手摇风琴对她奏小夜曲；她则惯于用打字机回应他（理查王与布隆德尔的做派）；还说那位风琴人的乐耳精妙绝伦、对她的爱慕炽烈无比，以致他能分辨出机器上不同字母的音，为之如闻仙乐。对这一切陈述，我们的特里普先生和我们其余众人，自然只付出了那一种赞同——付给必须尽快交由亲属看管之人的那一种。可当我们护送这位女士下楼时，她的故事得到了最骇人、甚至最气人的证实：那个摇琴人——一个小脑袋的巨汉，显系她的疯病同伙——已把手摇风琴像攻城槌一样推进了办公处大门，正大声嚷嚷着索要他那所谓的未婚妻。等我亲自赶到现场，他正抡着那双类人猿似的长臂，对她朗诵一首诗。不过疯子上门朗诵诗，我们办公室见得多了，接下来的事我们可没怎么防备。他念的那节诗，我记得是这样开头的，
 > 可他没能再往下念。特里普先生朝他猛地一动，下一刻，那巨人已把可怜的打字员小姐像洋娃娃似的抱起，安在风琴顶上，哐当一声推出办公处大门，顺着大街飞奔而去，像一辆腾空的手推车。我把此事报了警；可那一对惊人的男女再也无迹可寻。我个人很惋惜；因为那位女士不仅讨人喜欢，以她的身份而言还格外有教养。因我即将离开汉伯里与布特尔两先生的麾下，特将诸事录成此件，留交该社。
 > （签名）**奥布里·克拉克**，
 
@@ -258,7 +258,7 @@ Cyrus Pym was leaning forward with lowered eyelids, ready with one of his more p
 “Besides this red hair, there is another unifying thread that runs through these scattered incidents. There is something very peculiar and suggestive about the names of these women. Mr. Trip, you will remember, said he thought the typewriter’s name was Blake, but could not remember exactly. I suggest that it might have been Black, and in that case we have a curious series: Miss Green in Lady Bullingdon’s village; Miss Brown at the Hendon School; Miss Black at the publishers. A chord of colours, as it were, which ends up with Miss Gray at Beacon House, West Hampstead.”
 
 ===Chinese===
-「除了这头红发，还有一条统一的线索贯穿这些散乱的事件：这些女人的名字，透着一种非常古怪、非常有所暗示的东西。你们记得，特里普先生说，他记得打字员姓布莱克（Blake），可又记不真切。我提示一下：那也许本是 Black。若果真如此，我们就得到一个古怪的系列：布林登夫人村里的格林小姐；亨登女校的布朗小姐；出版社的布莱克小姐。可说是一组和弦般的颜色，最后终结于西汉普斯特德灯塔屋的格雷小姐。」
+「除了这头红发，还有一条统一的线索贯穿这些散乱的事件：这些女人的名字，透着一种非常古怪、非常有所暗示的东西。你们记得，特里普先生说，他记得打字员姓布莱克（Blake），可又记不真切。我提示一下：那也许本是「黑」（Black）。若果真如此，我们就得到一个古怪的系列：布林登夫人村里的格林小姐；亨登女校的布朗小姐；出版社的布莱克小姐。可说是一组和弦般的颜色，最后终结于西汉普斯特德灯塔屋的格雷小姐。」
 
 ===Original===
 Amid a dead silence Moon continued his exposition. “What is the meaning of this queer coincidence about colours? Personally I cannot doubt for a moment that these names are purely arbitrary names, assumed as part of some general scheme or joke. I think it very probable that they were taken from a series of costumes﻿—that Polly Green only meant Polly (or Mary) when in green, and that Mary Gray only means Mary (or Polly) when in gray. This would explain﻿—”

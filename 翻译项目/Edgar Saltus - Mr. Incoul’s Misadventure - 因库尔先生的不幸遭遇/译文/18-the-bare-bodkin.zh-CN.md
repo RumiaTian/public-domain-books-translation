@@ -88,9 +88,9 @@ He mixed himself another absinthe, holding the carafe high in the air, watching 
 
 “经过这许多事，再没有什么可剩的了。我可以改名换姓。我可以去巴西或澳大利亚，可图什么呢？我逃不开我自己。
 
-> 我逃避我自己，
+> *Da me stesso*（我逃避我自己，）
 
-> 一路逃避，却永远把自己带在身边。
+> *Sempre fuggendo, avrò me sempre appresso.*（一路逃避，却永远把自己带在身边。）
 
 ===Original===
 

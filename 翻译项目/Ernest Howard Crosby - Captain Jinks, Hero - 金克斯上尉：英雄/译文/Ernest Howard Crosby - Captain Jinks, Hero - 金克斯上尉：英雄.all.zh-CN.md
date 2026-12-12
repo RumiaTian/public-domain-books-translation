@@ -196,7 +196,7 @@ One night as Sam lay in his tent dreaming that he had just won the battle of Wat
 
 “到，长官。”
 
-“这儿有一道命令，命你即刻到林子里老哈特堡（Fort Hut）去报到。口令是‘老光荣’（Old Gory）；说出口令，哨兵就会放你出营。快去，立刻向堡里的上校报到。”
+“这儿有一道命令，命你即刻到林子里老哈特堡（Fort Hut）去报到。口令是‘老血旗’（Old Gory，星条旗昵称‘老光荣’Old Glory 的血腥谐仿）；说出口令，哨兵就会放你出营。快去，立刻向堡里的上校报到。”
 
 “出了什么事？”萨姆喊道，“是敌人来进攻吗？”
 
@@ -420,7 +420,7 @@ Sam was untied again and led forward to the middle of the ring, the faithful Smi
 “I should say so. All the generals were ducked in it. Kneel down there and look in. Do you see that round dent in the middle? That’s where General Meriden bumped his head in it. He never did things by halves.”
 
 ===Chinese===
-“天哪，他肚子里衬了铁皮。”桑德斯失声道，他那偏塌的鼻子给他添了一副凶相。“克拉克，你真该查一查他的五脏管道。”
+“天哪，他肚子里衬了铁皮。”桑德斯失声道，他那偏塌的鼻子给他添了一副凶相。“克拉克，当年你要是有他这副下水管道就好了。”
 
 “闭嘴，少管闲事。”克拉克说，“来，让他上水桶。这一味不顶事了。另外那家伙待在原地已经够快活了。”
 
@@ -1232,7 +1232,7 @@ Cleary met Sam at the station in the city and took him to a modest hotel.
 ===Chinese===
 “还没有，”萨姆说，“还没到手。叔叔要我上斯洛堡（Slowburgh）他那儿住几天，彼此熟识熟识，委任状会寄到那边去。我要进的是第二百志愿步兵团。你的这些计划我不大都懂，可我希望捞着个真正为祖国打仗的机会，我也愿意做一名了不起的军人。这你是知道的，克利里。”
 
-“知道，老兄，我知道，你也一定当得上——只要胆量和报纸办得到。可惜你没弄到上校，不过上尉也不赖，咱们转眼就把你跳升成将军。你从来就想当英雄，不是吗？好，我一得机会就给你起个诨名叫「英雄」金克斯，保管叫得响，我打包票！”
+“知道，老兄，我知道，你也一定当得上——只要胆量和报纸办得到。可惜你没弄到上校，不过上尉也不赖，咱们转眼就把你跳升成将军。你从来就想当英雄，不是吗？好，我一得机会就给你起个诨名叫“英雄”金克斯，保管叫得响，我打包票！”
 
 “哦！多谢，”萨姆说。
 
@@ -1254,7 +1254,7 @@ Sam beamed with delight. It was the first time that he had heard his new title�
 
 萨姆喜形于色。这是他头一回听到自己的新头衔——一个其实他此刻尚无权利享用的头衔。
 
-“想必克利里先生已经向您解释过，”主编接着说，“我们的盘算是什么。办报不比从前了。它已经成了一门非常复杂的生意。从前新闻来了我们照单全收，人家对我们的指望也就到此为止；可如今要是还照老法子办事，不出一个礼拜我们就得关门大吉。如今我们需要新闻，就干脆制造新闻。我不是说我们凭空捏造新闻——从长远看那划不来；人家摸清了你的把戏，你终究要吃亏。不，我的意思是，我们制造出催生新闻的事件。去年我们新闻闹了饥荒，全部真相就是这么回事；于是我们张罗了这场战争。结果大获全胜。我们的销路翻了两番，如今每个月还在成倍地翻。我们稳稳压过别家报纸，因为这场仗是出了名的「我们的战争」，大家自然指望我们比谁都更知底细。”
+“想必克利里先生已经向您解释过，”主编接着说，“我们的盘算是什么。办报不比从前了。它已经成了一门非常复杂的生意。从前新闻来了我们照单全收，人家对我们的指望也就到此为止；可如今要是还照老法子办事，不出一个礼拜我们就得关门大吉。如今我们需要新闻，就干脆制造新闻。我不是说我们凭空捏造新闻——从长远看那划不来；人家摸清了你的把戏，你终究要吃亏。不，我的意思是，我们制造出催生新闻的事件。去年我们新闻闹了饥荒，全部真相就是这么回事；于是我们张罗了这场战争。结果大获全胜。我们的销路翻了两番，如今每个月还在成倍地翻。我们稳稳压过别家报纸，因为这场仗是出了名的“我们的战争”，大家自然指望我们比谁都更知底细。”
 
 ===Original===
 “But I thought the war was to free the oppressed Cubapinos﻿—an outburst of popular sympathy with the downtrodden sufferers from Castalian misrule,” interposed Sam, flushing. “That’s the reason why I applied for a commission, and I am ready to pour out my last drop of blood for my country.”
@@ -1356,7 +1356,7 @@ Sam nodded assent.
 
 “承蒙您们抬举，实在太好了，”萨姆说，“可为什么单挑中我，不挑前线哪位大名鼎鼎的将军呢？”
 
-“嘿，您还不明白？您又当不成实干的本行报人。老百姓对将军们的名字已经听腻了一半。他们想要几个新名字。供给新名字正是我们的营生。再说，旁的报纸全都盯着将军们。我们必须有个自家的小英雄。哄笑将军（General Laughter）或者惹眼将军（General Notice）每有举动，全国报界早已一拥而上。他们的照片摆遍了各种姿势，传记连最末一个细节也不放过，还有出生地、家眷、祖上的画像，诸如此类一应俱全。我们根本抢不到头里，老百姓已经渐渐觉得，这到底不是我们的战争了。等我们一开始捧您，他们就会明白，这场战争的抵押权还攥在我们手里。现成的稿子我们这儿全备好了，一触即发，别人连一个字也捞不着。这将是迄今最大的一桩独家新闻——除非克利里先生看错了您，而您根本不打算建立什么功勋。”
+“嘿，您还不明白？您又当不成实干的本行报人。老百姓对将军们的名字已经听腻了一半。他们想要几个新名字。供给新名字正是我们的营生。再说，旁的报纸全都盯着将军们。我们必须有个自家的小英雄。劳夫特（Laughter，意为“哄笑”）将军或者诺蒂斯（Notice，意为“引人注目”）将军每有举动，全国报界早已一拥而上。他们的照片摆遍了各种姿势，传记连最末一个细节也不放过，还有出生地、家眷、祖上的画像，诸如此类一应俱全。我们根本抢不到头里，老百姓已经渐渐觉得，这到底不是我们的战争了。等我们一开始捧您，他们就会明白，这场战争的抵押权还攥在我们手里。现成的稿子我们这儿全备好了，一触即发，别人连一个字也捞不着。这将是迄今最大的一桩独家新闻——除非克利里先生看错了您，而您根本不打算建立什么功勋。”
 
 “我看他没有看错，”萨姆郑重地说，“只要捞着机会，我的确打算建功立业。”
 
@@ -1542,7 +1542,7 @@ While Sam accepted the explanations of the editor and Jonas as expressions of wi
 
 ===Chinese===
 
-萨姆把编辑和乔纳斯（Jonas）那番解释，当作见多识广的长者的真知灼见接受了下来，可对这些新朋友正在经营的一些生意，他心里仍隐隐有些不放心，便把这层意思向克利里（Cleary）露了露。
+萨姆把主编和乔纳斯（Jonas）那番解释，当作见多识广的长者的真知灼见接受了下来，可对这些新朋友正在经营的一些生意，他心里仍隐隐有些不放心，便把这层意思向克利里（Cleary）露了露。
 
 “那些事儿听着是挺玄乎的，”克利里一边走开一边答道，“可看世界得把眼光放宽些。咱们的文明是不是比古巴平人（Cubapinos）的高明？”
 
@@ -1570,7 +1570,7 @@ While Sam accepted the explanations of the editor and Jonas as expressions of wi
 
 “对，从来都是。”
 
-“那就准没错了。人家比咱们高明那么多，咱们有什么资格对人家的事业说三道四？我看你说得很对。你当记者的，理应确信自己干的是正经事才好。我当兵的倒是无所谓——兵只管听令行事；可你是平民，总得自己动脑子想，你能想得通、把这番道理讲得这么滴水不漏，我真替你高兴。对了，编辑要你捎话给我什么来着？”
+“那就准没错了。人家比咱们高明那么多，咱们有什么资格对人家的事业说三道四？我看你说得很对。你当记者的，理应确信自己干的是正经事才好。我当兵的倒是无所谓——兵只管听令行事；可你是平民，总得自己动脑子想，你能想得通、把这番道理讲得这么滴水不漏，我真替你高兴。对了，主编要你捎话给我什么来着？”
 
 “哦！对了。差点儿忘了。你瞧，人家要为咱们出这么大力气，咱们也得全力帮衬他们。他们要你把能搜罗到的关于你自己的材料统统留在他们那儿。你得在斯洛堡（Slowburgh）拍照，摆出各式各样的姿势，穿上你的学员制服拍一套，等你领到志愿兵装束，再穿上拍一套。然后，你还得尽量把早年各个时期的照片都交给他们——什么‘襁褓中的英雄金克斯’‘婴儿车里的英雄金克斯’‘上学堂的英雄金克斯’，凑起来该是多漂亮的一组系列啊！你懂我的意思。接着你还得写一份自传，谈谈你对天下万事的见解，再把亲朋好友的地址统统留下，到时候好挨个儿采访。你会办的，对不对？如今时兴的办事路数就是这样，要当个成名的军人，舍此别无他途。”
 
@@ -1942,7 +1942,7 @@ Mr. Tucker, a little, old, red-faced man on the other side of the stove, advanc
 
 “俺们刚才正念叨这帮古巴平人哩，”雷迪解释道，“咱们为他们掏心掏肺，他们倒反咬咱们一口。真是岂有此理。反正他们不过是一群猴儿，一个个都该枪毙，一个也别留。咱们不是把他们从狠毒的卡斯塔利亚人（Castalians）手里解放出来了吗？他们恨那帮人恨了整整三百年哪。”
 
-“眼下他们恨咱们，恨得似乎也挺见工夫嘛。”角落里一个人说，那嗓音萨姆听着耳熟。他转过头去，认出了头天火车上那位推销员。
+“眼下他们恨咱们，恨得似乎也挺见工夫嘛。”角落里一个人说，那嗓音萨姆听着耳熟。他转过头去，认出了前一天遇见的那个推销员。
 
 “恨咱们？欢迎之至，”杰克逊答道，“要说恨人这门手艺，咱们要是一年之内叫他们恨咱们的份儿赶不上卡斯塔利亚人三百年挣下的，那我可就把咱们瞧扁了。他们是慢得要死的一路货色，咱们可不是。就是这么回事。你看呢，上尉？”
 
@@ -2142,7 +2142,7 @@ By the next morning’s mail Sam’s commission arrived, and with it orders to r
 “Oh, I don’t mean that. But your name might be more of an ad by that time.”
 
 ===Chinese===
-“帮你，就是帮国家。”克利里笑道，“我又给你弄来一份合同。你瞧，杂志这一路也值得下功夫。报纸把新闻嚼完，杂志接着用，两边互不碍事。于是我征得《里拉报》（The Lyre，谐音「说谎者」）的同意去接这路买卖，昨天见了《涂鸦匠杂志》（Scribblers’ Magazine）的主编，事情算定下来了——只要一切照我预想的发展。”
+“帮你，就是帮国家。”克利里笑道，“我又给你弄来一份合同。你瞧，杂志这一路也值得下功夫。报纸把新闻嚼完，杂志接着用，两边互不碍事。于是我征得《里拉报》（The Lyre，谐音“说谎者”）的同意去接这路买卖，昨天见了《涂鸦匠杂志》（Scribblers’ Magazine）的主编，事情算定下来了——只要一切照我预想的发展。”
 
 “你这话怎么讲？”萨姆问。
 
@@ -2392,7 +2392,7 @@ It was somewhat after the hour fixed that the three men came together. Foster br
 
 “嘿，他一路上百般掣肘，能搅多少搅多少，倒好像这地方不是咱们的一样。”
 
-“我料着就是这话。”克利里说，“国内那帮铜斑蛇（copperheads，主和派蔑称）说咱们拿他当盟友，那当然是胡说八道。”
+“我料着就是这话。”克利里说，“国内那帮铜头蛇（copperheads，主和派蔑称）说咱们拿他当盟友，那当然是胡说八道。”
 
 “当然，”福斯特说，“咱们何曾拿他当过盟友。咱们不过是把他运到这儿来加以利用，接济他一些枪械，让他替咱们看管一部分俘虏。群岛咱们是打算留在手里的，这话却不能对他明说，因为咱们正用得着他，一时半刻又离不开他。他是个无知无识的家伙，军官和绅士的行止规矩，他连个影子都没有。”
 
@@ -2428,13 +2428,13 @@ It was somewhat after the hour fixed that the three men came together. Foster br
 ===Chinese===
 “那咱们同他们是怎么开战的？”萨姆问。
 
-“这里头有点绕。那天晚上我正在戏园子里，戏演到一半，听得枪响，我们一拥而出，只见四下里全动了起来，局面越滚越大，竟成了一场正经的仗。我们逼他们后撤，不多时枪声就歇了。第二天我四处打听是怎么起的头。实情是：头一天，诺蒂斯（Notice，字面即「布告」）将军命令第六十八团（the 68th）向前推进约半英里，该团便照办了。古巴平人不依，非要跨过新立的警戒线不可。当天傍晚，他们的一名军官越线走过，哨兵一枪把他撂倒。这一下就开了端。”
+“这里头有点绕。那天晚上我正在戏园子里，戏演到一半，听得枪响，我们一拥而出，只见四下里全动了起来，局面越滚越大，竟成了一场正经的仗。我们逼他们后撤，不多时枪声就歇了。第二天我四处打听是怎么起的头。实情是：头一天，诺蒂斯（Notice，字面即“布告”）将军命令第六十八团（the 68th）向前推进约半英里，该团便照办了。古巴平人不依，非要跨过新立的警戒线不可。当天傍晚，他们的一名军官越线走过，哨兵一枪把他撂倒。这一下就开了端。”
 
 “那个团是不是越过了划在他们那侧中立区的界线？”克利里问。
 
 “哦，越了。可那有什么不对？这整个地方不都是咱们的么？再说那个团不过是奉命行事。”
 
-“我就纳闷，将军下这道命令做什么？”克利里边往外国烟，边出神地问。
+“我就纳闷，将军下这道命令做什么？”克利里边往外吐烟，边出神地问。
 
 ===Original===
 “They say it was because he had what he called ‘overmastering political reasons.’ That is, there was the army bill up in Congress and it had to go through, and he was given the tip that some fighting would help it, and he took the hint. It was good statesmanship and generalship, too. All subordinate things must bend to the great general interests of the country. It was a good move, for it settled the business. Gomaldo sent in the next day and tried to patch up a truce, but Notice wouldn’t see his messengers. He told them they must surrender unconditionally. It was fine, soldierly conduct. He’s a brick.”
@@ -2530,7 +2530,7 @@ Sam’s morning was occupied in familiarizing himself with the regimental routin
 
 “安慰还不止这一层呢，”福斯特说，“咱们正把这病像野火似的在土人里传开。到头来还是咱们占上风。”
 
-“我只盼他们别把那面‘老光荣’（Old Gory，Old Glory 的戏写，兼有「血淋淋」之意）挂在那所房子上。”萨姆说。
+“我只盼他们别把那面“老血旗”（Old Gory，Old Glory 的戏写，兼有“血淋淋”之意）挂在那所房子上。”萨姆说。
 
 ===Original===
 “There was some talk of taking it down, but you see it’s the policy of the Administration never to haul down the flag when it has once been raised. It presents rather a problem, you see.”
@@ -2602,7 +2602,7 @@ Sam examined the list, which was printed and framed and hanging on the wall, and
 
 “可咱们的准保更好。”萨姆回敬道。
 
-“如今新任局长下了狱，是比原先强些。”福斯特说，“据说他捞了七万五千美元（$75,000）。”
+“如今新任局长下了狱，是比原先强些。”福斯特说，“据说他捞了七万五千美元。”
 
 “这正好示范了咱们整治贪墨的手段！”萨姆叫道，“也该给这些古巴平人立个榜样。他会被解送回国受审。凡撞见盗窃邮件的，不论什么盗法，都该照此办理。”
 
@@ -2754,7 +2754,7 @@ To this Sam made no answer.
 On arriving at the barracks he succeeded in having a separate room assigned to him, and thenceforth he and Foster were strangers.
 
 ===Chinese===
-“这也正是我想知道的。”克利里应道，“两位上将里，有一位自己承认当时不在场；另一位呢，要是信海军里人的话，大半工夫都绕着大烟囱捉迷藏。不过我看他们对他未免苛刻了些，缘由我也想不出。听说沃平顿要设一座常设法庭，专司今后判定功劳属于谁。这主意不坏。我个人的见解是，那场仗是自己打赢自己的；大多数的仗若都如此，我也不会吃惊。打一场战争，不带海军上将也不带将军，瞧瞧结局如何，那才有趣呢。我不信会差到哪里去。反正照海军的说法——一位上将不在场，另一位在‘费城号’（Philadelphia，本义「兄弟之爱」）的前甲板上玩捉人游戏——事情瞧着就是这样。一艘战舰，起名叫‘兄弟之爱’，这名字真够古怪的，是不是？”
+“这也正是我想知道的。”克利里应道，“两位上将里，有一位自己承认当时不在场；另一位呢，要是信海军里人的话，大半工夫都绕着大烟囱捉迷藏。不过我看他们对他未免苛刻了些，缘由我也想不出。听说沃平顿要设一座常设法庭，专司今后判定功劳属于谁。这主意不坏。我个人的见解是，那场仗是自己打赢自己的；大多数的仗若都如此，我也不会吃惊。打一场战争，不带海军上将也不带将军，瞧瞧结局如何，那才有趣呢。我不信会差到哪里去。反正照海军的说法——一位上将不在场，另一位在‘费城号’（Philadelphia，本义“兄弟之爱”）的前甲板上玩捉人游戏——事情瞧着就是这样。一艘战舰，起名叫‘兄弟之爱’，这名字真够古怪的，是不是？”
 
 对此，萨姆没有作声。
 
@@ -2838,13 +2838,13 @@ One morning a fellow member of the staff, a young lieutenant whom he scarcely kn
 
 “但愿如此。”萨姆说，眼见建功立业的机会临头，心中大喜。
 
-“这事相当微妙，”中尉接着说，“而且我得说，选中您去办这件事，本身就是对您的一种抬举。事情是这样的：琼斯上尉（Captain Jones）遇上麻烦了。他的账上亏空了大约$3,000。”
+“这事相当微妙，”中尉接着说，“而且我得说，选中您去办这件事，本身就是对您的一种抬举。事情是这样的：琼斯上尉（Captain Jones）遇上麻烦了。他的账上亏空了大约三千美元。”
 
 “那是怎么弄出来的？”萨姆问。
 
-“哦，那不是问题的关键。我看这也不影响什么。反正我们得把他从这摊烂泥里捞出来。陆军的荣誉危在旦夕。平民百姓不理解我们，不懂得我们军人的荣誉标准。这件事一旦捅出去，他们什么罪名都会安到我们头上。我们必须凑出$3,000。就是这么回事。”
+“哦，那不是问题的关键。我看这也不影响什么。反正我们得把他从这摊烂泥里捞出来。陆军的荣誉危在旦夕。平民百姓不理解我们，不懂得我们军人的荣誉标准。这件事一旦捅出去，他们什么罪名都会安到我们头上。我们必须凑出三千美元。就是这么回事。”
 
-“老天爷！咱们怎么凑得出来？”萨姆嚷道，“我的薪饷也剩不下几个钱了，不过到下个发饷日，我大概还能捐个$25。”
+“老天爷！咱们怎么凑得出来？”萨姆嚷道，“我的薪饷也剩不下几个钱了，不过到下个发饷日，我大概还能捐个二十五美元。”
 
 ===Original===
 “We’re not going to pass the hat around. That would be beneath the dignity of the army. What we want you to do is this﻿—and, indeed, we have settled it that you should do it. You are to go tomorrow afternoon to Banks & Company, the army contractors, and have a confidential talk with Banks. Tell him you must have $3,000 at once. Here’s a letter of introduction to him. He will see that you represent the people that run things here. Tell him that his contracts will probably be preferred to Short & Co.’s, and tell him that for the future we shan’t inspect his things as closely as we have in the past. You needn’t go into particulars. He will understand. It’s an ordinary business matter.”
@@ -2860,7 +2860,7 @@ One morning a fellow member of the staff, a young lieutenant whom he scarcely kn
 “Then it must be all right, I suppose,” said Sam.
 
 ===Chinese===
-“我们可不打算四处凑份子。那样做有失陆军的体面。我们要您做的是这么一桩事——而且，说实话，我们已经商定由您去办。您明天下午到陆军承包商班克斯公司（Banks & Company）去一趟，同班克斯（Banks）本人密谈一次。告诉他，您必须立刻拿到$3,000。这是给他的一封介绍信。他自然会看出，您代表着此地当家主事的人物。告诉他，他的合同多半会优先于肖特公司（Short & Co.）的；再告诉他，往后我们查验他的货品，不会像从前那样苛刻。细节您不必多谈。他心里会明白的。这不过是一桩寻常的生意往来。”
+“我们可不打算四处凑份子。那样做有失陆军的体面。我们要您做的是这么一桩事——而且，说实话，我们已经商定由您去办。您明天下午到陆军承包商班克斯公司（Banks & Company）去一趟，同班克斯（Banks）本人密谈一次。告诉他，您必须立刻拿到三千美元。这是给他的一封介绍信。他自然会看出，您代表着此地当家主事的人物。告诉他，他的合同多半会优先于肖特公司（Short & Co.）的；再告诉他，往后我们查验他的货品，不会像从前那样苛刻。细节您不必多谈。他心里会明白的。这不过是一桩寻常的生意往来。”
 
 “这个主意我不大喜欢，”萨姆沉吟道，“你自己为什么不去？”
 
@@ -3256,7 +3256,7 @@ Here the same tactics were renewed, and in another half-hour Sam ordered his men
 ===Chinese===
 “他们现在占据的，就是今天早晨他们待过的那几条堑壕。”一名中尉解释道。
 
-老一套战法再来了一遍，又过了半个钟头，萨姆下令再度冲锋。这一回敌人坚持得久些，进攻一方倒下了不少人，可还没等他们冲到堑壕，古巴平人又飞跑了，萨姆眼见他的士兵把最后两三个敌人从背后捅死。堑壕里横七竖八躺着不少尸体，个个都是头部中弹。萨姆站在堑壕边缘，把老光荣旗（Old Gory）插在那儿，士兵们齐声欢呼——这是他得意已极的一刻。一个负伤的古巴平人正好躺在他面前，一名士兵朝那脑袋上踢了一脚，把他踢死了。萨姆看在眼里，心里微微一惊——却惊觉这在他看来竟没有什么不对。
+老一套战法再来了一遍，又过了半个钟头，萨姆下令再度冲锋。这一回敌人坚持得久些，进攻一方倒下了不少人，可还没等他们冲到堑壕，古巴平人又飞跑了，萨姆眼见他的士兵把最后两三个敌人从背后捅死。堑壕里横七竖八躺着不少尸体，个个都是头部中弹。萨姆站在堑壕边缘，把老血旗（Old Gory）插在那儿，士兵们齐声欢呼——这是他得意已极的一刻。一个负伤的古巴平人正好躺在他面前，一名士兵朝那脑袋上踢了一脚，把他踢死了。萨姆看在眼里，心里微微一惊——却惊觉这在他看来竟没有什么不对。
 
 “我倒有几分想踢下一个见到的伤兵，”他心想，“那想必挺好玩”；不过他没有这么做。
 
@@ -3328,7 +3328,7 @@ Sam was taking his supper when Cleary came in, hot and grimy.
 On the following day headquarters were moved into San Diego. Sam was lodged in the town hall with the general, and Cleary got rooms close by. There were rumors of renewed activity on the part of the Cubapinos, but it was thought that their resistance for the future would be of a guerrilla nature. There was, however, one savage tribe to the north which had terrorized a large district of country, and the general decided that it must be subdued. Sam heard of this plan, but did not know whether he would be sent on the expedition or not, and urged Cleary to use his influence so that he might be one of the party.
 
 ===Chinese===
-第二天，司令部移驻圣迭戈（San Diego）。萨姆同将军一起被安置在镇公所里下榻，克利里（Cleary）则在近旁弄到了住处。有传言说古巴平诺人（Cubapinos）又要蠢蠢欲动，但大家都认为，他们今后的抵抗将带有游击的性质。不过，北边有一个野蛮部落，把一大片乡野搅得人心惶惶，将军决定非把它降服不可。萨姆听说了这个计划，却不知道自己会不会被派上这次远征，便催克利里去使动他的影响力，好让自己也跻身随队之列。
+第二天，司令部移驻圣迭戈（San Diego）。萨姆同将军一起被安置在镇公所里下榻，克利里（Cleary）则在近旁弄到了住处。有传言说古巴平人（Cubapinos）又要蠢蠢欲动，但大家都认为，他们今后的抵抗将带有游击的性质。不过，北边有一个野蛮部落，把一大片乡野搅得人心惶惶，将军决定非把它降服不可。萨姆听说了这个计划，却不知道自己会不会被派上这次远征，便催克利里去使动他的影响力，好让自己也跻身随队之列。
 
 ===Original===
 “I’ll manage it for you, old man,” said Cleary, two or three days after the battle. “I’ve got the general in a tight place, and all I’ve got to do is to let him know it and he’ll do whatever I want.”
@@ -3358,7 +3358,7 @@ On the following day headquarters were moved into San Diego. Sam was lodged in t
 
 “竟有这种事？”萨姆叫了起来，“这就说得通了——为什么第三旅那边看不懂命令，为什么我花了一整天才找到圣迭戈。不知道是真是假。那戈马尔多（Gomaldo）怎么反倒没打赢呢？想必就差一口气。”
 
-“他为什么没打赢，再明白不过了。”克利里说，“加西亚（Garcia）那家伙是他的间谍，还是个精明的间谍。他能从你我嘴里掏的都掏走了，不过也没多少油水。后来他又花钱买通了将军的土著仆人。战斗前夜你一走，他也溜之大吉，还从那土著仆人嘴里套出了一份口供，将军打算干什么，全在里头。半夜之前，他就把消息送到了戈马尔多手上；太阳还没出来，古巴平诺军队已经准备停当，专等我们的各路纵队开进——每一路都给设下了埋伏。倘若那些命令发得顺顺当当，我们早叫人家包了饺子，这是我的看法。可你瞧，命令全发岔了，各纵队走的全是岔路，可怜的戈马尔多的全盘计划都泡了汤。我看他准是把加西亚绞死了，谁叫他骗了他。开战之后，你就一直没见着将军的那个仆人，对吧？”
+“他为什么没打赢，再明白不过了。”克利里说，“加西亚（Garcia）那家伙是他的间谍，还是个精明的间谍。他能从你我嘴里掏的都掏走了，不过也没多少油水。后来他又花钱买通了将军的土著仆人。战斗前夜你一走，他也溜之大吉，还从那土著仆人嘴里套出了一份口供，将军打算干什么，全在里头。半夜之前，他就把消息送到了戈马尔多手上；太阳还没出来，古巴平军队已经准备停当，专等我们的各路纵队开进——每一路都给设下了埋伏。倘若那些命令发得顺顺当当，我们早叫人家包了饺子，这是我的看法。可你瞧，命令全发岔了，各纵队走的全是岔路，可怜的戈马尔多的全盘计划都泡了汤。我看他准是把加西亚绞死了，谁叫他骗了他。开战之后，你就一直没见着将军的那个仆人，对吧？”
 
 ===Original===
 “Now that you speak of it, I don’t think I have,” said Sam. “But he’s a great general all the same, don’t you think so?”
@@ -3394,7 +3394,7 @@ Sam sighed and made no other reply.
 
 “打赢那一仗，到底有没有我多少功劳？”
 
-“说老实话，萨姆——就咱俩私底下讲——我不知道有没有。可《里拉报》（The Lyre，谐音「说谎者」）会说有，历史便就此定案了。”
+“说老实话，萨姆——就咱俩私底下讲——我不知道有没有。可《里拉报》（The Lyre，谐音“说谎者”）会说有，历史便就此定案了。”
 
 萨姆叹了口气，再没有别的回答。
 
@@ -3980,7 +3980,7 @@ Carlos looked at it in ecstasy.
 
 “萨姆，脱衣服。”克利里低声道。萨姆一把扯掉外衣和衬衫，露出那位手艺高明的水手长留下的杰作。围拢来的野蛮人齐声发出一阵赞叹。卡洛斯猛冲上前，搂住他的脖子，用自己的鼻子在他鼻子上狠狠地蹭。
 
-“看在老天的份上，救救我，克利里！”萨姆喊道，“我这鼻子要变得比桑德斯（Saunder）的还惨了，玛丽安（Marian）对破鼻子是有偏见的。”
+“看在老天的份上，救救我，克利里！”萨姆喊道，“我这鼻子要变得比桑德斯的还惨了，玛丽安（Marian）对破鼻子是有偏见的。”
 
 克利里觉得还是不去干预为好，好在那首领终于蹭累了。克利里亮出自己胳膊上不起眼的刺花，詹姆斯上校也给他看自己胳膊上同样无关紧要的图案——他年轻时也刺过花——卡洛斯却几乎看都不看。他的心思全叫萨姆的红头发和他那斑驳多彩的皮肤占满了。
 
@@ -4078,7 +4078,7 @@ There was a sound of boisterous laughter in the next room. A young officer ran f
 ===Chinese===
 饭后，主人提议为萨姆干杯，并伴之以一篇慷慨激昂的爱国演说，听得满座心潮澎湃。他指着墙上结彩一般悬挂的国旗。
 
-“瞧瞧咱们的老光荣旗（Old Gory）！”他高声道，“她代表什么？代表普天之下受压迫者的权利，代表自由和平等的权利，代表——”
+“瞧瞧咱们的老血旗（Old Gory）！”他高声道，“她代表什么？代表普天之下受压迫者的权利，代表自由和平等的权利，代表——”
 
 隔壁房间里忽然传出一阵哄堂大笑。一名年轻军官抢上前来，对演说者耳语道：“当心；那边关着几个被俘的叛军军官，说不定听得见您的话。说话留神，他们有几个会说英语。”专员嗯嗯啊啊，支吾了半天，竭力定住神。
 
@@ -4100,7 +4100,7 @@ The native gentlemen bowed assent.
 ===Chinese===
 这番话博得满堂喝彩，演说者满意地微笑了。随后，他的表情渐渐转为悲戚。
 
-“我很沉痛地说，”他开口了——“作为一个伟大国度的公民，我不得不承认这一点，实在引以为耻：我们国内有少数怯懦卑劣之徒——我配称他们为‘男人’吗？不，连‘女人’都不配——我说，那是些东西，他们不赞成我们的光辉业绩，唾弃这面旗帜，唾弃她所代表、也是我方才论及的崇高原则；他们说什么我们无权夺走属于别人的土地，说什么我们无权屠戮身处我们之中的叛军和叛徒。我且请问席上各位爱国的古巴平诺人（Cubapinos）：我们是不是正在把这些岛屿引入一个更高尚、更尊贵的文明？”
+“我很沉痛地说，”他开口了——“作为一个伟大国度的公民，我不得不承认这一点，实在引以为耻：我们国内有少数怯懦卑劣之徒——我配称他们为‘男人’吗？不，连‘女人’都不配——我说，那是些东西，他们不赞成我们的光辉业绩，唾弃这面旗帜，唾弃她所代表、也是我方才论及的崇高原则；他们说什么我们无权夺走属于别人的土地，说什么我们无权屠戮身处我们之中的叛军和叛徒。我且请问席上各位爱国的古巴平人（Cubapinos）：我们是不是正在把这些岛屿引入一个更高尚、更尊贵的文明？”
 
 几位本地绅士欠身躬首，表示赞同。
 
@@ -4272,7 +4272,7 @@ The unfortunate man retired, shrugging his shoulders. As he went out Cleary came
 
 “那又有什么相干？”萨姆嚷道，“军队的本分就是征服一个国家。我们已经干过两回了，愿意再干多少回都成。”
 
-“好哇，好哇！”克利里嚷道，“你官越升越大，兵也当得越来越地道了。我看，你有一种真正的军人本能。这国家归谁拿着，当然毫不相干；只是莫里托人有点叫我失望。至于圣迭戈——你老团队的那位布思上校（Booth）在那里指挥，我总疑心他没去救援莫里托守备队，是出于对你的嫉妒。他巴不得莫里托地盘失守，好贬低咱们那桩壮举。不过，这笔账咱们早晚要同他算的。电报检查官那边我去过了，一个字也传不回国内。我刚刚发了一篇通讯，说全岛已尽入我们掌中，土人正成千上万地宣誓效忠。”
+“好哇，好哇！”克利里嚷道，“你官越升越大，兵也当得越来越地道了。我看，你有一种真正的军人本能。这国家归谁拿着，当然毫不相干；只是莫里托人有点叫我失望。至于圣迭戈——你老团队的那位布斯上校（Booth）在那里指挥，我总疑心他没去救援莫里托守备队，是出于对你的嫉妒。他巴不得莫里托地盘失守，好贬低咱们那桩壮举。不过，这笔账咱们早晚要同他算的。电报检查官那边我去过了，一个字也传不回国内。我刚刚发了一篇通讯，说全岛已尽入我们掌中，土人正成千上万地宣誓效忠。”
 
 ===Original===
 “That’s right,” said Sam. “It’s really a kindness to the people at home, for if they think it’s true it makes them just as happy as if it were true, and I think it’s positively cruel to worry them unnecessarily.”
@@ -4342,7 +4342,7 @@ The man thought a minute.
 ===Chinese===
 “圣迭戈那边情形怎样？”两人一路走时萨姆问，“你到那边去过，是吧？”
 
-“去过了。咱们不得不撤回来。古巴平诺人在河下游一座镇子上集结了一支兵力，在那边威胁我们。我们摸到离他们很近的地方，在他们盘踞的一座修道院底下埋了炸药，炸飞了他们好一批人，可也没伤着他们多少元气，因为紧接着又有一大批新兵从山里补充进来。那座修道院，看来天生就是个挨炸的命：几年前有几个卡斯塔利亚无政府主义者就密谋炸它，还差一点儿得手。我们这回用的正是他们挖的坑道——修士们懒得堵，一直没堵。无政府分子的密谋当年败露了，他们绞死了十来个。”
+“去过了。咱们不得不撤回来。古巴平人在河下游一座镇子上集结了一支兵力，在那边威胁我们。我们摸到离他们很近的地方，在他们盘踞的一座修道院底下埋了炸药，炸飞了他们好一批人，可也没伤着他们多少元气，因为紧接着又有一大批新兵从山里补充进来。那座修道院，看来天生就是个挨炸的命：几年前有几个卡斯塔利亚无政府主义者就密谋炸它，还差一点儿得手。我们这回用的正是他们挖的坑道——修士们懒得堵，一直没堵。无政府分子的密谋当年败露了，他们绞死了十来个。”
 
 “那些无政府主义者真是惨无人道的畜生！”萨姆嚷道，“想想吧，他们竟要炸掉满满一屋子人！我真想找一座小些的岛，把全世界的无政府主义者统统弄到那儿去，让他们把那套宝贵理论施行到底。想想那会是一副什么人间地狱！他们要是由着性子来，会造出多么凶残的仇恨与毁灭的机器——装满炸药、浑身支棱着各式爆炸机关的家什！”
 
@@ -4436,7 +4436,7 @@ Sam opened them and gazed at them entranced. There was page upon page of his exp
 
 “这个我可不怎么喜欢，”萨姆说，“骑兵陆战队是些什么玩意儿？我不信真有这么一号。”
 
-“哦，那不要紧。这好像是一支老歌，早在咱们出世之前就风行过，你的名字又把它唱红了。这给你做的广告可漂亮极了。整桩事情，对《竖琴报》（The Lyre）来说是一手漂亮活儿。乔纳斯（Jonas）为这个向我道了好几回喜。他本想亲自来向你道贺，只是不愿让人瞧见他跟你在一起。我求你替他撤下的那些东西，你一样样都撤了，他可不愿意人家知道他走了你的门路。这就是他从不来拜访你的缘故。不过他说，这是他平生所知最漂亮的一桩新闻买卖。告诉你吧，咱们俩凑在一块儿，可真是天作之合。说不定我还要写一本书，就叫《金克斯在哈维拉》（With Jinks at Havilla）。这书名够别致的，是不是？只是我怕国内这一片嚷嚷，叫你在这儿的军官们中间吃不开——他们认识你的时候，你还只是个上尉呢。调到波斯兰尼亚（Porsslania）去，你看怎么样？咱们在那边的军队正缺新人，我也动了心，想换个地方，去当《竖琴报》驻那边的记者。如今我求他们什么事，他们没有不答应的。”
+“哦，那不要紧。这好像是一支老歌，早在咱们出世之前就风行过，你的名字又把它唱红了。这给你做的广告可漂亮极了。整桩事情，对《里拉报》（The Lyre）来说是一手漂亮活儿。乔纳斯（Jonas）为这个向我道了好几回喜。他本想亲自来向你道贺，只是不愿让人瞧见他跟你在一起。我求你替他撤下的那些东西，你一样样都撤了，他可不愿意人家知道他走了你的门路。这就是他从不来拜访你的缘故。不过他说，这是他平生所知最漂亮的一桩新闻买卖。告诉你吧，咱们俩凑在一块儿，可真是天作之合。说不定我还要写一本书，就叫《金克斯在哈维拉》（With Jinks at Havilla）。这书名够别致的，是不是？只是我怕国内这一片嚷嚷，叫你在这儿的军官们中间吃不开——他们认识你的时候，你还只是个上尉呢。调到波斯兰尼亚（Porsslania）去，你看怎么样？咱们在那边的军队正缺新人，我也动了心，想换个地方，去当《里拉报》驻那边的记者。如今我求他们什么事，他们没有不答应的。”
 
 “我很愿意去，”萨姆说，“这种舞文弄墨的差事我腻烦透了。喏，到了，这就是咱们的仓库。”
 
@@ -4464,7 +4464,7 @@ Sam took up a copy and looked at it too.
 One day while Sam was still waiting for Cleary to carry out his designs, his secretary told him that a sergeant wished to see him, and Sam directed him to show him into his office. The man was a rather sinister-looking individual, and his speech betrayed his Anglian origin.
 
 ===Chinese===
-一天，萨姆还在等着克利里（Cleary）去推行他的那些计划，他的秘书进来禀报，说有个中士求见，萨姆便吩咐让人到办公室来。来人是个相貌颇为阴鸷的家伙，一张嘴便露出了英格兰（Anglian）人的出身。
+一天，萨姆还在等着克利里（Cleary）去推行他的那些计划，他的秘书进来禀报，说有个中士求见，萨姆便吩咐让人到办公室来。来人是个相貌颇为阴鸷的家伙，一张嘴便露出了安格利亚（Anglian）人的出身。
 
 ===Original===
 “Colonel,” said he, after the door was closed and they were alone, “I’m only a sergeant promoted from the ranks, but I’m not just an ordinary common soldier. I know a thing or two, and I’ve got a plan and I thought perhaps you would be glad to ’ear of it. I ’ave the ’abit of observing things, and most soldiers don’t. Why, bless me, you can march them into a country and out again, and with their eyes front, they don’t see a bloomin’ thing. They’re trained to see nothin’. They’re good for nothin’ but to do as they’re bid. I used to be in the army in the old country, and once at Baldershot I saw Lord Bullsley come along on horseback and stop two soldiers carryin’ a soup-pail.
@@ -4562,7 +4562,7 @@ As the sergeant went out Cleary came in, and Sam laid the matter before him.
 After some consultation the general approved the plan and authorized Sam to carry it out. The latter set Keene to work at once at forging a letter from Baluna acknowledging receipt of the orders for reinforcements and informing Gomaldo that he was sending him the first company of one hundred troops. Meanwhile he selected three officers of the Regular Army to accompany him besides Keene, and through the latter approached three native officers who had been captured at San Diego. One of these was a close confidential friend of Gomaldo’s, but Keene succeeded after much persuasion in winning them all over. It was an easier task to make up a company of native privates, who readily followed their officers when a small payment on account had been given to each man.
 
 ===Chinese===
-商量了一番，将军批准了这个计划，并授权萨姆付诸实施。萨姆随即派基恩着手伪造一封巴卢纳的回信，信中确认收到请求增援的信函，并通知戈马尔多：他将派出第一批援军，一个整连一百名士兵。与此同时，除基恩之外，他又挑选了三名正规军军官随行，并通过基恩去接洽三名在圣地亚哥（San Diego）被俘的当地军官。其中一人是戈马尔多的心腹密友，可基恩费尽唇舌，终究把他们全都劝转了过来。至于凑足一连当地士兵，那就容易了——每人先支了一小笔饷钱，他们便乐得跟随长官开拔。
+商量了一番，将军批准了这个计划，并授权萨姆付诸实施。萨姆随即派基恩着手伪造一封巴卢纳的回信，信中确认收到请求增援的信函，并通知戈马尔多：他将派出第一批援军，一个整连一百名士兵。与此同时，除基恩之外，他又挑选了三名正规军军官随行，并通过基恩去接洽三名在圣迭戈（San Diego）被俘的当地军官。其中一人是戈马尔多的心腹密友，可基恩费尽唇舌，终究把他们全都劝转了过来。至于凑足一连当地士兵，那就容易了——每人先支了一小笔饷钱，他们便乐得跟随长官开拔。
 
 ===Original===
 “I don’t quite like the job,” Sam confessed to Cleary, “but the general says it’s all right and so it must be.”
@@ -4574,7 +4574,7 @@ After some consultation the general approved the plan and authorized Sam to carr
 At last the expedition started out. All the natives were dressed in the native uniform, and the five white men were clad as privates in the invading army and held as prisoners. After passing the outposts near San Diego they turned toward the south in the direction of the mountains where Gomaldo’s captured letter had been dated. They were received with rejoicings in each native village as soon as they showed the forged letter of Baluna and exhibited their white prisoners. The villagers showed much interest in the latter, but treated them kindly, expressing their pity for them and offering them food. They had no difficulty in obtaining exact directions as to Gomaldo’s situation, but found that it lay in the midst of an uninhabited district where it was impossible to obtain supplies, the village where he had established his headquarters being the only one within many miles. They scraped together what food they could in the shape of rice, Indian corn, and dried beef, and set out on the last stage of their journey. There had been heavy rains recently, and the mountain paths were almost impassable. There were swift rivers to cross, precipices to climb, and jungles to penetrate. The heat was intense, and the men began to suffer from it. The advance was very slow, and soon the provisions gave out. It began to seem probable that the whole expedition would perish in the mountains. Sam called a council of war, and, at Keene’s suggestion, picked out the two most vigorous privates, who went ahead bearing the alleged Baluna letter and another from Gomaldo’s renegade friend, who was nominally in command, asking for speedy succor. The two ambassadors were well schooled in what they should say, and were promised a large sum of money if they succeeded.
 
 ===Chinese===
-远征队终于出发了。当地人一律穿本地军装，五个白人则扮成侵略军的列兵，被当作俘虏押解着。过了圣地亚哥附近的哨所，他们便折向南面，朝那封缴获的戈马尔多信上落款的山中进发。每到一座当地村庄，他们一亮出伪造的巴卢纳信件、一展出白人俘虏，便受到欢天喜地的接待。村人们对俘虏大为好奇，待他们却很厚道，口口声声怜惜他们，还奉上吃食。要打听戈马尔多驻地的确切位置，他们毫不费力；可随即发现，那地方坐落在一片荒无人烟的地带，粮秣无从筹措——方圆多少英里之内，只有他安营的那一座村子。他们东拼西凑弄到些大米、玉米和牛肉干，便踏上旅程的最后一程。近来连降大雨，山路几乎无法通行。湍急的河流要蹚，陡峭的悬崖要攀，密林要钻。暑气炙人，士兵们开始吃苦头了。行进极慢，粮草很快告罄。眼看着整支远征队多半要葬身山里。萨姆召集军事会议，依基恩的主意，挑出两名最精壮的士兵先行，带着那封所谓的巴卢纳信件，还有名义上统领全队的那位戈马尔多叛友的一封信，赶去求援。这两名信使该说什么话，都被反复调教周全，并得了许诺：事成之后，重金酬谢。
+远征队终于出发了。当地人一律穿本地军装，五个白人则扮成侵略军的列兵，被当作俘虏押解着。过了圣迭戈附近的哨所，他们便折向南面，朝那封缴获的戈马尔多信上落款的山中进发。每到一座当地村庄，他们一亮出伪造的巴卢纳信件、一展出白人俘虏，便受到欢天喜地的接待。村人们对俘虏大为好奇，待他们却很厚道，口口声声怜惜他们，还奉上吃食。要打听戈马尔多驻地的确切位置，他们毫不费力；可随即发现，那地方坐落在一片荒无人烟的地带，粮秣无从筹措——方圆多少英里之内，只有他安营的那一座村子。他们东拼西凑弄到些大米、玉米和牛肉干，便踏上旅程的最后一程。近来连降大雨，山路几乎无法通行。湍急的河流要蹚，陡峭的悬崖要攀，密林要钻。暑气炙人，士兵们开始吃苦头了。行进极慢，粮草很快告罄。眼看着整支远征队多半要葬身山里。萨姆召集军事会议，依基恩的主意，挑出两名最精壮的士兵先行，带着那封所谓的巴卢纳信件，还有名义上统领全队的那位戈马尔多叛友的一封信，赶去求援。这两名信使该说什么话，都被反复调教周全，并得了许诺：事成之后，重金酬谢。
 
 ===Original===
 For two long days the party waited entirely without food, and they were just beginning to despair, when the two men returned with a dozen carriers sent by Gomaldo bringing an ample supply of bread and meat. He also delivered a letter in which the native general congratulated his friend on his success in leading the reinforcements and in capturing the prisoners, and gave express instructions that the latter should be treated with all consideration. The carriers were commanded by a native lieutenant, who insisted that the prisoners should share equally with the native troops, and saw to it personally that Sam and his friends were served. His kindness cut Sam to the heart. After a few hours’ delay the expedition set out again, and on the following day it reached the mountain village where Gomaldo had established himself.
@@ -4608,7 +4608,7 @@ The news of the capture preceded the party, and when, after a march of several d
 During the past months great events had taken place in the ancient empire of Porsslania. Many years earlier the various churches had sent missionaries to that benighted land to reclaim its inhabitants from barbarism and heathenism. These emissaries were not received with the enthusiastic gratitude which they deserved, and some of the Porsslanese had the impudence to assert that they were a civilized people when their new teachers had been naked savages. They proved their barbarism, however, by indulging in the most unreasonable prejudices against a foreign religion, and when cornered in argument they would say to the missionaries, “How would you like us to convert your people to our religion?” an answer so illogical that it demonstrates either their bad faith or the low development of their intellects. The missionaries of some of the sects, by the help of their governments, gradually obtained a good deal of land and at the same time a certain degree of civil jurisdiction. The foreign governments, wishing to bless the natives with temporal as well as celestial advantages, followed up the missionary pioneers with traders in cheap goods, rum, opium, and firearms, and finally endeavored to introduce their own machinery and factory system, which had already at home raised all the laboring classes to affluence, put an end to poverty, and realized the dream of the prophets of old. The Porsslanese resolutely resisted all these benevolent enterprises and doggedly expressed their preference for their ancient customs. In order to overcome this unreasonable opposition and assure the welfare of the people, the various Powers from time to time seized the great ports of the Empire. The fertile diplomacy of the courts found sufficient grounds for this. Most frequently the pretext was an attack upon a missionary or even a case of cold-blooded murder, and it became a proverb among the Porsslanese that it takes a province to bury a missionary. Finally, all the harbors of the Empire were in the hands of foreigners, who used this advantageous position to confer blessings thick and fast upon the reluctant population, who richly deserved, as a punishment, to be left to themselves. At last a revolutionary party sprang up among this deluded people, claiming that their own Government was showing too much favor to foreign religions and foreign machines. The Government did not put down this revolt. Some said that it did not have the power and that the provinces were practically independent of the central authority. Others whispered that the Imperial Court secretly favored the rebels. However this may be, the Fencers, as the rebels were called from their skill with the native sword, succeeded without much difficulty in getting possession of the imperial city and imprisoning the foreign embassies and legations in the enclosure of the Anglian Embassy. The Imperial Court meanwhile fled to a distant city and left the entire control of the situation in the hands of the Fencers. The peril of the legations was extreme. They were cut off completely from the coast, which was many miles distant, and the foreign newspaper correspondents amused themselves by sending detailed accounts of the manner in which they had been tortured and murdered. The principal men among the Porsslanese assured the Powers that the legations were safe, but they were not believed. A great expedition was organized in which all the great Powers took a part. The forts near the sea were stormed and taken. The intermediate city of Gin-Sin was besieged and finally fell, and the forces advanced to the gates of the Capital. Before long they succeeded in taking possession of the great city. The Fencers fled in confusion, and at least two-thirds of the population fled with them, fearing the vengeance of the foreigners. The legations were saved, after one ambassador had been shot by an assassin. The city was divided into districts, each of which was turned over to the safekeeping of one of the foreign armies, and the object of the expedition had been accomplished. In the meantime many foreign residents, including many missionaries in various parts of the Empire, had been murdered, the inhabitants not recognizing the obvious fact that they and their countrymen were their best friends.
 
 ===Chinese===
-过去几个月里，古老的波斯兰尼亚（Porsslania）帝国发生了许多大事。许多年前，各家教会便派遣传教士前往那片蒙昧之地，要把当地居民从野蛮与异教中拯救出来。这些使者并未受到他们理所应得的热情感激，有些波斯兰（Porsslanese）人竟放肆到声称：早在他们的新老师还是赤身露体的野人时，他们自己已是一个文明的民族了。然而，他们对一种外来宗教抱持最不可理喻的偏见，恰恰证明了自己的野蛮；每逢辩到理屈词穷，他们便会反问传教士：“倘若我们让你们的百姓改信我们的宗教，你们乐意吗？”——这回答竟是如此不合逻辑，足见他们不是居心不良，便是智力低下。某些教派的传教士，借着本国政府的撑腰，渐渐攫取了大片土地，同时还取得了某种程度的民事司法权。各国政府一心想让土著在尘世的好处之外兼得天国的好处，便紧随着传教先锋的足迹，派去了贩卖廉价杂货、朗姆酒、鸦片和火器的商人，末了又致力于引进他们本国的机器和工厂制度——那制度在他们国内早已使全体劳动阶级富贵荣华、根绝了贫穷、实现了古时先知的梦想。波斯兰人对这些慈善事业一概顽抗不屈，固执地表示他们更中意自己的古老风俗。为克服这等无理的阻挠、确保万民的福祉，列强便不时夺取帝国的大港口。各国外交的丰富才思，总能为这类行径找到充足的理由。最常用的口实，莫过于某位传教士挨了打，甚至一桩冷血的凶杀案；久而久之，波斯兰人中便生出一句谚语：埋一名传教士，得赔上一个省。到后来，帝国所有的港口尽入外人之手；外国人便借这有利地位，把恩泽又密又急地赐给那些百般不情愿的百姓——这些百姓实在罪有应得，罚他们自生自灭才好。终于，在这群被引入迷途的民众中间，兴起了一个革命党派，声言他们自己的政府对外国宗教和外国机器太施恩宠了。政府并没有镇压这场叛乱。有人说政府无力镇压，各行省实际上早已不听中央号令；也有人交头接耳，说朝廷暗地里偏向叛党。不管真相如何，“剑民”（Fencers）——叛党因娴于本土刀剑之术而得的称号——没费多大周折便占据了京城，把各国公使使馆统统围困在安格利亚（Anglian）使馆的大院里。朝廷则逃到了远处一座城市，把整个局面的处置权一骨脑儿丢给了剑民。各国使馆危在旦夕。他们同远在许多英里之外的海岸完全断了联系，各国外报的记者们则以发去一篇篇绘声绘色的通讯自娱，详述使馆人员如何受尽酷刑、如何惨遭屠戮。波斯兰的头面人物再三向列强担保使馆安然无恙，却无人相信。于是一支庞大的远征军组成了，各大强国无不参与。临海的炮台被强攻攻克。居中的要冲金辛（Gin-Sin）城被围困多时，终告陷落，大军随即推进到京城城下。不久，他们便攻占了这座大都。剑民仓皇出逃，城中百姓慑于外国人的报复，至少有三分之二也随之逃散。使馆总算得救了，此前已有一位公使死于刺客枪下。全城被划分为若干区域，各交由一支外国军队妥为看管，远征的目的算是达到了。这期间，帝国各地的许多外国侨民遇害了，其中包括许多传教士——当地居民竟认不清这个明摆着的事实：这些人和他们的同胞，本是当地居民最好的朋友。
+过去几个月里，古老的波斯兰尼亚（Porsslania）帝国发生了许多大事。许多年前，各家教会便派遣传教士前往那片蒙昧之地，要把当地居民从野蛮与异教中拯救出来。这些使者并未受到他们理所应得的热情感激，有些波斯兰（Porsslanese）人竟放肆到声称：早在他们的新老师还是赤身露体的野人时，他们自己已是一个文明的民族了。然而，他们对一种外来宗教抱持最不可理喻的偏见，恰恰证明了自己的野蛮；每逢辩到理屈词穷，他们便会反问传教士：“倘若我们让你们的百姓改信我们的宗教，你们乐意吗？”——这回答竟是如此不合逻辑，足见他们不是居心不良，便是智力低下。某些教派的传教士，借着本国政府的撑腰，渐渐攫取了大片土地，同时还取得了某种程度的民事司法权。各国政府一心想让土著在尘世的好处之外兼得天国的好处，便紧随着传教先锋的足迹，派去了贩卖廉价杂货、朗姆酒、鸦片和火器的商人，末了又致力于引进他们本国的机器和工厂制度——那制度在他们国内早已使全体劳动阶级富贵荣华、根绝了贫穷、实现了古时先知的梦想。波斯兰人对这些慈善事业一概顽抗不屈，固执地表示他们更中意自己的古老风俗。为克服这等无理的阻挠、确保万民的福祉，列强便不时夺取帝国的大港口。各国外交的丰富才思，总能为这类行径找到充足的理由。最常用的口实，莫过于某位传教士挨了打，甚至一桩冷血的凶杀案；久而久之，波斯兰人中便生出一句谚语：埋一名传教士，得赔上一个省。到后来，帝国所有的港口尽入外人之手；外国人便借这有利地位，把恩泽又密又急地赐给那些百般不情愿的百姓——这些百姓实在罪有应得，罚他们自生自灭才好。终于，在这群被引入迷途的民众中间，兴起了一个革命党派，声言他们自己的政府对外国宗教和外国机器太施恩宠了。政府并没有镇压这场叛乱。有人说政府无力镇压，各行省实际上早已不听中央号令；也有人交头接耳，说朝廷暗地里偏向叛党。不管真相如何，“剑民”（Fencers）——叛党因娴于本土刀剑之术而得的称号——没费多大周折便占据了京城，把各国公使使馆统统围困在安格利亚（Anglian）使馆的大院里。朝廷则逃到了远处一座城市，把整个局面的处置权一股脑儿丢给了剑民。各国使馆危在旦夕。他们同远在许多英里之外的海岸完全断了联系，各国外报的记者们则以发去一篇篇绘声绘色的通讯自娱，详述使馆人员如何受尽酷刑、如何惨遭屠戮。波斯兰的头面人物再三向列强担保使馆安然无恙，却无人相信。于是一支庞大的远征军组成了，各大强国无不参与。临海的炮台被强攻攻克。居中的要冲金辛（Gin-Sin）城被围困多时，终告陷落，大军随即推进到京城城下。不久，他们便攻占了这座大都。剑民仓皇出逃，城中百姓慑于外国人的报复，至少有三分之二也随之逃散。使馆总算得救了，此前已有一位公使死于刺客枪下。全城被划分为若干区域，各交由一支外国军队妥为看管，远征的目的算是达到了。这期间，帝国各地的许多外国侨民遇害了，其中包括许多传教士——当地居民竟认不清这个明摆着的事实：这些人和他们的同胞，本是当地居民最好的朋友。
 
 ===Original===
 Affairs had reached this position when orders came to Havilla for Colonel Jinks to proceed to join the army in Porsslania, where he would be placed in command of a regiment. His fidus Achates, Cleary, had also received permission from his journal to accompany him, and the two set sail on a transport which carried details of troops. It is true that these troops could ill be spared from the Cubapines, as the country was still in the hands of the natives with the exception of here and there a strip of the seacoast, and there was much illness among the troops, many being down with fever and worse diseases. But it was necessary for the Government to make as good a showing in Porsslania as the other Powers, and the reinforcements had to go.
@@ -4984,7 +4984,7 @@ It was the young lieutenant who had seated himself at the piano and was clearing
 
  让扬基佬用麦秆嘬他的鸡尾酒。
 
-> “让廓尔喀兵喝下他的包头巾和“帕卡”，
+> “让廓尔喀兵喝下他的包头巾和‘帕卡’，
 
  让荷兰佬开怀畅饮陈年杜松子酒。
 
@@ -5082,7 +5082,7 @@ The party broke up at a late hour, and Sam and Cleary walked back together to th
 “Convenient for spanking, I suppose.”
 
 ===Chinese===
-“‘法政’这头衔安在那位牧师身上，再合适不过了，是不是？他是员战将。他们该给他升升级。‘炸弹格利德’总比‘格利德法政’听着响亮。”克利里说。
+“‘法政’（Canon，谐音 Cannon‘加农炮’）这头衔安在那位牧师身上，再合适不过了，是不是？他是员战将。他们该给他升升级。‘炸弹格利德’总比‘格利德法政’听着响亮。”克利里说。
 
 “唔。”萨姆含糊应了一声。
 
@@ -5192,7 +5192,7 @@ The journey was a very slow one and occupied three days, although the natives we
 
 ===Chinese===
 
-旅途走得极慢，足足花去三天，尽管土人只要还撑得住就被逼着干活，有一天竟拉了二十一个钟头的纤。京城终于到了，我们的两位旅人下了船，雇上一辆驴车，吩咐拉到划给他们自己军队的防区。这里同别处一样，满目疮痍。不过，一长列驮着货物的骆驼表明，买卖已开始重整旗鼓。他们驶过绵延数英里的焚毁房屋，穿过厚重的城墙再往前，终于望见一座军营那叫人亲切的景象——老光荣旗在上空至高无上地飘着。司令官塔菲将军（General Taffy）热诚地接待了萨姆，并任命他统带第二十七志愿步兵团。这位将军的骁勇与才干在全军素负盛名；尽管如此，萨姆却对他生了强烈的偏见，因为将军办起差事来似乎有气无力，而且不赞成眼下以火与剑推行绥靖的普遍方针。萨姆把这种软弱归因于两点：将军原是从平民中被任命进军界的，不曾享过东点教育的恩泽。
+旅途走得极慢，足足花去三天，尽管土人只要还撑得住就被逼着干活，有一天竟拉了二十一个钟头的纤。京城终于到了，我们的两位旅人下了船，雇上一辆驴车，吩咐拉到划给他们自己军队的防区。这里同别处一样，满目疮痍。不过，一长列驮着货物的骆驼表明，买卖已开始重整旗鼓。他们驶过绵延数英里的焚毁房屋，穿过厚重的城墙再往前，终于望见一座军营那叫人亲切的景象——老血旗在上空至高无上地飘着。司令官塔菲将军（General Taffy）热诚地接待了萨姆，并任命他统带第二十七志愿步兵团。这位将军的骁勇与才干在全军素负盛名；尽管如此，萨姆却对他生了强烈的偏见，因为将军办起差事来似乎有气无力，而且不赞成眼下以火与剑推行绥靖的普遍方针。萨姆把这种软弱归因于两点：将军原是从平民中被任命进军界的，不曾享过东点教育的恩泽。
 
 ===Original===
 
@@ -5390,7 +5390,7 @@ Some of the natives fell on their knees and begged for quarter, but it was of no
 
 “撒切尔（Thatcher），长官。”
 
-“哎呀，可不是嘛，你就是撒切尔——斯洛堡的乔什·撒切尔。还记得那天晚上在旅馆里，咱们一块儿喝过酒吗？还记得金克斯上尉吗？”
+“哎呀，可不是嘛，你就是撒切尔——斯洛堡的乔希·撒切尔。还记得那天晚上在旅馆里，咱们一块儿喝过酒吗？还记得金克斯上尉吗？”
 
 “记得，长官，可我不知道您就是他——还是位上校呢，长官。”那人说，萨姆正热忱地握着他的手。
 
@@ -5636,7 +5636,7 @@ Sam began to twist his mustache upward, but it would not stay.
 As soon as Sam was well enough to be moved the doctors sent him down to the coast, and Cleary, who had been up and down the river several times in the course of his newspaper work, went with him. Sam still felt feeble, and although he could walk without a crutch, he now had a decided limp which was sure to be permanent. They arrived at the port a few days before the expected arrival of the Emperor, and the whole place was overflowing with excitement. The Emperor, who had never seen a skirmish, was notwithstanding considered the greatest general of his time, and he was coming now to prove it before the world and incidentally to wreak vengeance upon a people, one of whom had killed his ambassador. The town was profusely decorated, the Tutonian garrison was increased, and Count von Balderdash, the commander-in-chief, himself took command. Six fleets were drawn up in the wide bay to await the coming of the warlord. It was announced that he would make his entry at night, and that the hour of arrival had been timed for a dark moonless night. This was asserted to be for the better display of fireworks. Finally, one morning the Tutonian fleet of four or five large vessels was sighted in the distance. They steamed slowly up and down in the distance until night fell, and then, as their colored electric lights, outlining the masts and funnels, became distinct in the darkness, they began to approach. Each of the awaiting fleets was distinguished with particular-colored lights, and they had taken their position at a considerable distance from the shore, leaving a passage near the ruined forts for the Emperor. Sam and Cleary found a good lookout on a dismantled bastion, and saw the whole parade. As the leading vessel came near the first fleet the latter saluted with its guns. Suddenly the lights on the advancing ship were extinguished, and a strong flashlight was throw from above upon the forward deck. There in bold relief stood a single figure, brilliantly illuminated by the light. Cleary and Sam turned their field-glasses upon it.
 
 ===Chinese===
-萨姆一能经得起挪动，医生们便送他下山去海边休养；克利里（Cleary）因跑新闻的营生已在那条江上来回走过好几趟，便随他同去。萨姆仍觉虚弱，虽然走路已无须拄拐，却落下了一条明显的跛腿，而且这一跛是注定要跟他一辈子的。他们在皇帝驾临的前几天抵达港口，全城上下沸腾着按捺不住的兴奋。这位皇帝从未见过一场接仗，却照样被公认为当世最伟大的将军；如今他御驾亲临，要向全世界证明这一点，顺带向一个民族泄愤雪恨——那民族中有人杀了他的公使。全城装点得花团锦簇，图托尼亚（Tutonian）驻军增添了兵力，总司令冯·巴尔德达什伯爵（Count von Balderdash）亲自出马指挥。六支舰队在宽阔的海湾里列队，恭候这位战争元首驾到。官方宣布，他将于夜间入港，抵港时刻特意掐算在一个无月黑夜。据称，这是为了让焰火放得更加好看。终于，一天早晨，人们望见远处出现了四五艘大船组成的图托尼亚舰队。它们在远处缓缓来回游弋，直到夜幕四合；随后，勾出桅杆和烟囫轮廓的彩色电灯在黑暗中渐渐分明，它们才开始驶近。每一支迎候的舰队都以特定颜色的灯号相区别，各队在离岸颇远的水面占好阵位，只在残破的炮台近旁给皇帝留出一条水道。萨姆和克利里在一座拆去炮位的棱堡上找到一处视野上佳的瞭望点，将整场检阅尽收眼底。当前导舰驶近第一支舰队时，那支舰队鸣炮致敬。骤然间，来舰上的灯火齐齐熄灭，一道强烈的探照灯光从高处投向前甲板。灯光璀璨的映照之下，赫然立着一个孤零零的身影。克利里和萨姆急忙把望远镜对准了那里。
+萨姆一能经得起挪动，医生们便送他下山去海边休养；克利里（Cleary）因跑新闻的营生已在那条江上来回走过好几趟，便随他同去。萨姆仍觉虚弱，虽然走路已无须拄拐，却落下了一条明显的跛腿，而且这一跛是注定要跟他一辈子的。他们在皇帝驾临的前几天抵达港口，全城上下沸腾着按捺不住的兴奋。这位皇帝从未见过一场接仗，却照样被公认为当世最伟大的将军；如今他御驾亲临，要向全世界证明这一点，顺带向一个民族泄愤雪恨——那民族中有人杀了他的公使。全城装点得花团锦簇，图托尼亚（Tutonian）驻军增添了兵力，总司令冯·巴尔德达什伯爵（Count von Balderdash）亲自出马指挥。六支舰队在宽阔的海湾里列队，恭候这位战争元首驾到。官方宣布，他将于夜间入港，抵港时刻特意掐算在一个无月黑夜。据称，这是为了让焰火放得更加好看。终于，一天早晨，人们望见远处出现了四五艘大船组成的图托尼亚舰队。它们在远处缓缓来回游弋，直到夜幕四合；随后，勾出桅杆和烟囱轮廓的彩色电灯在黑暗中渐渐分明，它们才开始驶近。每一支迎候的舰队都以特定颜色的灯号相区别，各队在离岸颇远的水面占好阵位，只在残破的炮台近旁给皇帝留出一条水道。萨姆和克利里在一座拆去炮位的棱堡上找到一处视野上佳的瞭望点，将整场检阅尽收眼底。当前导舰驶近第一支舰队时，那支舰队鸣炮致敬。骤然间，来舰上的灯火齐齐熄灭，一道强烈的探照灯光从高处投向前甲板。灯光璀璨的映照之下，赫然立着一个孤零零的身影。克利里和萨姆急忙把望远镜对准了那里。
 
 ===Original===
 “By Jove! it’s the Emperor,” cried Cleary. “He’s got on his admiral’s uniform, and now he’s passing his own fleet that Balderdash brought with him.”
@@ -5932,7 +5932,7 @@ Sam walked back to his lodgings alone. He wished to think, and purposely avoided
 This was an unpatriotic thought, and Sam was ashamed of it. Yet it was true, he would gladly have found himself one of His Majesty’s subjects and a member of his incomparable army. Then he recalled his memorable interview with the Emperor, and rejoiced in the remembrance that he had deserved and received his commendation. He tried to imagine how it would feel to be one of his officers, or even one of his privates. If he had been selected as one of the squad to show the perfection of their discipline, how gladly he would have taken his place in line with the rest! He would have obeyed without flinching, he was sure of it. He put himself in the place of one of the squad. He is ordered to take his position opposite one of the condemned. He looks and sees that it is his Uncle George. Would he obey the order to shoot? Most certainly. The musket goes off and his uncle falls. He goes through the list of his friends and relations. He does not quite like to shoot the girls, but he does it. It is his duty. His commander-in-chief, who represents his Creator, has ordered it. He can rely implicitly on his wisdom. Then he thinks of Cleary. Yes, he would shoot Cleary down without hesitation. And then comes the turn of his father and mother. He has no trouble with the former, for he is sure that his father as a man must understand his feelings, and he sees a smile of approval on his face as he, too, falls prostrate. With his mother it is more difficult. There had not been much sympathy between them in recent years, yet he recalled his early boyhood on the farm, and it went against him to aim his piece at her. But after all it was his duty, and with an inaudible sigh he pulled the trigger. It was done. No one could have noticed his reluctance. It was quite likely that some of the soldiers that afternoon felt as much compunction as that. But as Sam went over all this long list of tests and passed them successfully, he felt, almost unconsciously, that he was coming to a precipice. His sense of happiness had left him, and he began to dread the end of his cogitations. There was a trial in store that he was afraid of facing. In order to postpone it he went over all his friends and relations again, and added mere acquaintances to the list. He busied himself in this way for an hour or two, but at last the final question forced itself upon him and insisted upon an answer. Would he be willing to shoot Marian under orders? It was with misgivings that he began to imagine this episode. As before, he marched to his place and lifted his rifle to aim. He sees before him the figure which had been haunting his dreams ever since he left East Point. She is bound; a handkerchief is tied over her eyes, but he sees the mouth and longs to kiss it. He has a strong impulse to run forward and throw his arms around her. The command “Fire!” is given, but—he does not shoot. He can not. He has disobeyed orders! He, the man whose one aim in life has been to become a perfect soldier, who only just now was considering himself fit to be a soldier of the warlord, had disobeyed orders; he had shown himself a mutineer, a deserter, a traitor; he had lost his patriotism and loyalty; he had dishonored the flag; he had trampled under foot all the gods that he had worshiped now for many years. He had flatly broken the only code of morals that he knew—he was a coward, a hypocrite, a mere civilian, masquerading in the uniform of an officer! Sam buried his face in his hands and the tears trickled down through his fingers. Then he sprang up and walked to and fro for a long time. At last he took Marian’s photograph from his pocket and put it on his dressing-table. He must be a man. He must hold true to his faith. He screwed up his courage and went through the forms of the afternoon in his room dimly lighted by lanterns in the street. He stood up in the line before the Emperor, and again listened to his inspiring speech. Now he felt sure that he would not fail. He placed himself opposite the photograph when the order was given. He raised an imaginary gun and aimed with assurance—but just then his eye fell upon the face which he could barely distinguish. He saw Marian again as she had been when he bade her farewell. True, she was as much a believer in the military scheme of life as he was, but he knew by instinct that she would draw the line somewhere. She was not created to be a martyr to her faith. The order “Fire!” came, but Sam, instead of obeying, threw down his musket and ran forward, seized the photograph and kissed it. He looked up, half expecting to see a crowd of spectators eying him with derision. He cast himself upon his bed with his clothes on and tossed about for a long time, until at last sleep came to his relief.
 
 ===Chinese===
-这是一个不爱国的念头，萨姆为它害了臊。然而这念头是真心话：倘若能做陛下的一名臣民、做他那支举世无双军队的一员，他是求之不得。接着他回想起同皇帝那回难忘的谒见，想起自己当之无愧地领受了他的嘉许，心里一阵欢喜。他试着想象，做他的一名军官、甚至他的一名列兵，会是什么滋味。倘若他被选中加入那支小队，去展示他们军纪的尽善尽美，他会多么乐意同其余人一道站进队列里去啊！他会毫不畏缩地服从，这一点他有把握。他把自己放在了小队一员的位置上。他奉命在一个死囚对面站定。他定睛一看，那人是他的乔治叔叔（Uncle George）。他会服从开枪的命令吗？当然会。火枪一响，叔叔倒下。他把亲友的名单在心里从头过了一遍。姑娘们他有点下不去手，但他照样开枪。这是他的职责。他的总司令——那位代表造物主的人——已经下了命令。他可以放心大胆地信赖总司令的智慧。然后他想到克利里。是的，他会毫不迟疑地把克利里打倒。接着轮到他的父亲和母亲。父亲这一关他不费事，因为他确信，父亲身为男子汉，必定体谅他的心情；他看见父亲倒下时，脸上还带着一抹赞许的微笑。母亲这一关就难了。近些年他们母子之间本就没有多少温情，然而他想起幼年在农场上的时光，要他把枪口对准她，实在违逆他的本心。可这终究是他的职责，于是他随着一声谁也听不见的叹息扣动了扳机。完了。谁也察觉不出他的勉强。那天下午的士兵里，很可能有人怀着同样深的愧疚。可是，萨姆把这长长一串考验从头到尾一一过了关，却几乎是浑然不觉地感到，自己正走向一道悬崖。幸福感离他而去，他开始害怕这番思索的尽头。还有一场考验在前面等着，那是他不敢面对的。为了把它往后推，他把所有亲友又从头数了一遍，还把泛泛之交也添进名单里。他这样忙忙碌碌打发了两个来钟头，可最后那个问题终于自己逼上门来，非要一个答案不可：奉命枪杀玛丽安（Marian），他干得出来吗？他心怀忐忑，开始想象这一幕。同方才一样，他走到自己的位置上，举枪瞄准。他看见面前那个自离开东点以来一直萦绕他梦中的身影。她被绑着；一方手帕蒙住了她的眼睛，可他看得见那两片嘴唇，渴望吻上去。他有一股强烈的冲动，想冲上前去把她搂进怀里。“开火！”的口令下了，可是——他没有开枪。他开不了枪。他违抗了命令！他，这个平生唯一志向就是做完美士兵的人，这个片刻之前还自认为配当战争元士兵卒的人，竟违抗了命令；他暴露出自己是哗变者、逃兵、叛徒；他失掉了爱国心和忠心；他玷污了军旗；他把他膜拜多年的众神一股脑踩在了脚下。他把他所知的唯一一部道德法典公然背弃了——他是个懦夫、伪君子，一个冒穿着军官制服的十足平民！萨姆把脸埋进双手，眼泪顺着指缝往下淌。随后他跳起来，来回踱了很久。末了，他从口袋里取出玛丽安的照片，摆在梳妆台上。他得做个男子汉。他得坚守自己的信仰。他鼓起勇气，在街上灯笼昏昏照着的房间里，把下午的那套仪式从头演习了一遍。他站进皇帝面前的队列里，又听了一遍那篇振奋人心的演讲。这一回他确信自己不会失败了。口令下达时，他站到照片对面。他端起一支想象的枪，笃定地瞄准——可就在这时，他的目光落在那张依稀可辨的脸上。他又看见了玛丽安，一如他向她道别时的模样。诚然，她同他一样笃信以军事为纲的人生哲学，但他凭本能知道，她总会在什么地方划出一条界线。她生来就不是为信仰殉道的人。“开火！”的口令来了，可萨姆非但没有服从，反而扔下火枪，冲上前去，一把抓起照片吻了上去。他抬起头，半以为会看见一群看客正拿揶揄的眼光打量他。他和衣扑到床上，翻来覆去折腾了许久，直到睡眠终于来搭救他。
+这是一个不爱国的念头，萨姆为它害了臊。然而这念头是真心话：倘若能做陛下的一名臣民、做他那支举世无双军队的一员，他是求之不得。接着他回想起同皇帝那回难忘的谒见，想起自己当之无愧地领受了他的嘉许，心里一阵欢喜。他试着想象，做他的一名军官、甚至他的一名列兵，会是什么滋味。倘若他被选中加入那支小队，去展示他们军纪的尽善尽美，他会多么乐意同其余人一道站进队列里去啊！他会毫不畏缩地服从，这一点他有把握。他把自己放在了小队一员的位置上。他奉命在一个死囚对面站定。他定睛一看，那人是他的乔治叔叔（Uncle George）。他会服从开枪的命令吗？当然会。火枪一响，叔叔倒下。他把亲友的名单在心里从头过了一遍。姑娘们他有点下不去手，但他照样开枪。这是他的职责。他的总司令——那位代表造物主的人——已经下了命令。他可以放心大胆地信赖总司令的智慧。然后他想到克利里。是的，他会毫不迟疑地把克利里打倒。接着轮到他的父亲和母亲。父亲这一关他不费事，因为他确信，父亲身为男子汉，必定体谅他的心情；他看见父亲倒下时，脸上还带着一抹赞许的微笑。母亲这一关就难了。近些年他们母子之间本就没有多少温情，然而他想起幼年在农场上的时光，要他把枪口对准她，实在违逆他的本心。可这终究是他的职责，于是他随着一声谁也听不见的叹息扣动了扳机。完了。谁也察觉不出他的勉强。那天下午的士兵里，很可能有人怀着同样深的愧疚。可是，萨姆把这长长一串考验从头到尾一一过了关，却几乎是浑然不觉地感到，自己正走向一道悬崖。幸福感离他而去，他开始害怕这番思索的尽头。还有一场考验在前面等着，那是他不敢面对的。为了把它往后推，他把所有亲友又从头数了一遍，还把泛泛之交也添进名单里。他这样忙忙碌碌打发了两个来钟头，可最后那个问题终于自己逼上门来，非要一个答案不可：奉命枪杀玛丽安（Marian），他干得出来吗？他心怀忐忑，开始想象这一幕。同方才一样，他走到自己的位置上，举枪瞄准。他看见面前那个自离开东点以来一直萦绕他梦中的身影。她被绑着；一方手帕蒙住了她的眼睛，可他看得见那两片嘴唇，渴望吻上去。他有一股强烈的冲动，想冲上前去把她搂进怀里。“开火！”的口令下了，可是——他没有开枪。他开不了枪。他违抗了命令！他，这个平生唯一志向就是做完美士兵的人，这个片刻之前还自认为配当战争元首兵卒的人，竟违抗了命令；他暴露出自己是哗变者、逃兵、叛徒；他失掉了爱国心和忠心；他玷污了军旗；他把他膜拜多年的众神一股脑踩在了脚下。他把他所知的唯一一部道德法典公然背弃了——他是个懦夫、伪君子，一个冒穿着军官制服的十足平民！萨姆把脸埋进双手，眼泪顺着指缝往下淌。随后他跳起来，来回踱了很久。末了，他从口袋里取出玛丽安的照片，摆在梳妆台上。他得做个男子汉。他得坚守自己的信仰。他鼓起勇气，在街上灯笼昏昏照着的房间里，把下午的那套仪式从头演习了一遍。他站进皇帝面前的队列里，又听了一遍那篇振奋人心的演讲。这一回他确信自己不会失败了。口令下达时，他站到照片对面。他端起一支想象的枪，笃定地瞄准——可就在这时，他的目光落在那张依稀可辨的脸上。他又看见了玛丽安，一如他向她道别时的模样。诚然，她同他一样笃信以军事为纲的人生哲学，但他凭本能知道，她总会在什么地方划出一条界线。她生来就不是为信仰殉道的人。“开火！”的口令来了，可萨姆非但没有服从，反而扔下火枪，冲上前去，一把抓起照片吻了上去。他抬起头，半以为会看见一群看客正拿揶揄的眼光打量他。他和衣扑到床上，翻来覆去折腾了许久，直到睡眠终于来搭救他。
 
 ===Original===
 When he awoke in the morning the sun had long been up. In the first moments of waking and before he opened his eyes, he could not recall what it was that was troubling him. Suddenly the whole situation came back to him, tenfold clearer than before. He saw at once beyond all possibility of contradiction that he could not shoot Marian, no matter who ordered him to do it; that for him the ideal of a perfect soldier was altogether unattainable, and that he was obliged to admit to himself that his entire life was a failure. The public might praise and acclaim him, but he was essentially a fraud and could never secure his own approval.
@@ -6262,7 +6262,7 @@ While Sam and his friend were conversing on deck, another conversation which was
 It was at ten o’clock the next morning that the steamer came alongside the wharf. The city was in gala dress and flags waved everywhere. The day was observed almost as a holiday, and many schools permitted their pupils to take part in the procession which awaited the arrival of Captain Jinks, as Sam was now commonly known in his native land. A reception was arranged for him at the City Hall, and the Mayor came down to the steamer in a carriage with four horses to escort him thither. From the deck Sam could see a banner stretched across the street, on which was an inscription to the “Hero of San Diego, the Subduer of the Moritos, the Captor of Gomaldo, the Conqueror of the Great White Temple, and the Friend and Instructor of the Emperor.” A few months before, Sam would have enjoyed this display without alloy, but now his health was really shattered, and in the bottom of his heart he felt that he was unworthy of it all, for he was not the perfect soldier he had believed he was, and under his uniform beat the heart of a vulgar civilian. His military instincts had their limit; his obedience could only be relied upon under certain circumstances. He was a mere amateur, and had no claim to rank as a military hero at all.
 
 ===Chinese===
-第二天上午十点，轮船靠上了码头。全城披上节日盛装，彩旗处处飘扬。这一天差不多被当成节日来过，许多学校准许学生加入等候的队伍，迎接金克斯上尉——萨姆如今在祖国通行的称呼——的到来。市政厅为他安排了一场招待会，市长乘着四驾马车亲临轮船，护送他前往。萨姆从甲板上望得见一幅横跨街面的横幅，上面题着献给“圣地亚哥（San Diego）的英雄、摩里托人（Moritos）的镇服者、戈马尔多（Gomaldo）的俘获者、大白庙的征服者、皇帝的朋友兼导师”的字样。若在几个月前，这番排场萨姆受用起来本会纯净无杂；可如今他的身子骨实在垮了，心底深处，他觉得自己当不起这一切，因为他并不是自己原先认定的那种完美士兵，军装底下跳动的，是一颗庸俗平民的心。他的军人本能自有止境；他的服从，只有在某种情势之下才靠得住。他不过是个业余角色，根本无权跻身军事英雄之列。
+第二天上午十点，轮船靠上了码头。全城披上节日盛装，彩旗处处飘扬。这一天差不多被当成节日来过，许多学校准许学生加入等候的队伍，迎接金克斯上尉——萨姆如今在祖国通行的称呼——的到来。市政厅为他安排了一场招待会，市长乘着四驾马车亲临轮船，护送他前往。萨姆从甲板上望得见一幅横跨街面的横幅，上面题着献给“圣迭戈（San Diego）的英雄、莫里托人（Moritos）的镇服者、戈马尔多（Gomaldo）的俘获者、大白庙的征服者、皇帝的朋友兼导师”的字样。若在几个月前，这番排场萨姆受用起来本会纯净无杂；可如今他的身子骨实在垮了，心底深处，他觉得自己当不起这一切，因为他并不是自己原先认定的那种完美士兵，军装底下跳动的，是一颗庸俗平民的心。他的军人本能自有止境；他的服从，只有在某种情势之下才靠得住。他不过是个业余角色，根本无权跻身军事英雄之列。
 
 ===Original===
 A swarm of reporters settled down upon General Jinks as soon as they could get on board, insisting upon having his opinion as to the growth of the city since he had seen it, the superiority of its climate to that of any part of the world, and the beauty of its women. Sam answered all these questions satisfactorily, and surrendered himself to the committee of citizens who had come on deck to welcome him. His luggage was passed without delay by the Custom House officials, and he was conducted down the wharf toward the carriage which awaited him. With true chivalry young ladies’ schools had been given the best positions on the wharf, and Sam soon found himself passing through a double row of pretty girls. He could hear such remarks as this:
@@ -6346,13 +6346,13 @@ Sam listened and heard sung for the first time lines that were to be imprinted u
 The news of the kissing reached the City Hall before the procession, and when he alighted there Sam had to kiss an immense number of women who were determined not to be outdone by their sisters at the wharf, while the whole crowd sang “Captain Jinks” in a frenzy of enthusiasm. The reception accorded to Sam at St. Kisco was so elaborate, and the arrangements made to do him honor were so extended, that he was obliged to stay there for several days. Meanwhile the news of his arrival and of his gallantry in kissing his countrywomen, young and old, spread all over the land and took hold of the popular imagination. Invitations to visit various cities on his way across the Continent began to come in, and everywhere Sam was acclaimed as the hero and idol of the people.
 
 ===Chinese===
-亲吻的消息赶在游行队伍之前传到了市政厅。萨姆在那里下车时，又不得不亲吻一大群妇女——她们打定了主意，决不能输给码头上的姐妹们——全场人群则狂热万分地唱着《金克斯上尉》。圣基斯科为萨姆举行的欢迎如此隆重，为他增光的各项安排又如此繁多，他不得不好在那里盘桓几天。其间，他归来的消息，连同他亲吻自己同胞妇女、不论老幼的骑士风度，传遍了全国，攫住了大众的想象。横穿大陆途中各城市发出的访问邀请接踵而来，所到之处，萨姆无不被誉为人民的英雄和偶像。
+亲吻的消息赶在游行队伍之前传到了市政厅。萨姆在那里下车时，又不得不亲吻一大群妇女——她们打定了主意，决不能输给码头上的姐妹们——全场人群则狂热万分地唱着《金克斯上尉》。圣基斯科为萨姆举行的欢迎如此隆重，为他增光的各项安排又如此繁多，他不得不在那里盘桓几天。其间，他归来的消息，连同他亲吻自己同胞妇女、不论老幼的骑士风度，传遍了全国，攫住了大众的想象。横穿大陆途中各城市发出的访问邀请接踵而来，所到之处，萨姆无不被誉为人民的英雄和偶像。
 
 ===Original===
 “It’s great, it’s great, old man!” cried Cleary. “Why, that kissing business is worth a dozen victories! The people here say that no general or admiral has had such a send-off in St. Kisco. Look at today’s papers! Thirteen places have petitioned to have their post-offices named after you. There will be Jinksvilles and Jinkstowns everywhere, and one is called Samjinks. Then they’re naming their babies after you like wildfire. Samuela is becoming a common girl’s name, and one chap has called his girl Samjinksina. All the girls are practising the Jinks limp, too. I saw one huge picture of you painted on the dead side of a house. It was an ad of the ‘Captain Jinks 5-cent Cigar.’ That’s the limit of a man’s ambition, I should say. And now they’re beginning to nominate you for President. I’m going to try to work that up. I’m sending a despatch to *The Lyre* this morning. If they take it up, we can put it through. The Republicrats hold their convention at St. Lewis next month, and they’ve been looking around for a military candidate, and you’re just the thing. Every woman in the country will be for you. They won’t dare to put up a candidate against you. You’ll just have a walkover. That song, ‘Captain Jinks,’ will do it alone. Everybody is singing it.”
 
 ===Chinese===
-“了不起，真了不起，老伙计！”克利里嚷道。“嗐，那场亲吻的买卖，抵得上十来场胜仗！这儿的人都说，从来没有哪位将军或海军上将，在圣基斯科受过这样的欢迎。瞧瞧今天的报纸！已有十三个地方递了呈文，请求让他们的邮局以你的名字命名。往后金克斯维尔、金克斯敦要遍地开花，还有一个地方干脆叫萨姆金克斯。他们还一阵风似的拿你的名字给婴儿起名。萨穆埃拉眼看要成寻常的女孩名了，有个家伙给他闺女起名叫萨姆金克辛娜。姑娘们还个个都在练金克斯式的瘸步。我还见着一幅你本人的巨像，画在一堵房子的背墙上，那是‘金克斯上尉五分雪茄’的广告。照我说，一个人的雄心壮志，到这步也就到头了。眼下他们又开始提名你当总统了。我要设法把这事张罗起来。今天上午我就给《竖琴报》（The Lyre）发一篇电讯稿。他们要是接了这个茬，咱们就能把它办成。共和民主党（Republicrats）下个月在圣刘易斯（St. Lewis）开大会，他们正四处物色一个军人候选人，你就是现成的人选。全国的妇女都会拥护你。他们可不敢再推出一个候选人来跟你打对台。你稳稳当当不战而胜。单凭《金克斯上尉》那支歌就够了。人人都在唱呢。”
+“了不起，真了不起，老伙计！”克利里嚷道。“嗐，那场亲吻的买卖，抵得上十来场胜仗！这儿的人都说，从来没有哪位将军或海军上将，在圣基斯科受过这样的欢迎。瞧瞧今天的报纸！已有十三个地方递了呈文，请求让他们的邮局以你的名字命名。往后金克斯维尔、金克斯敦要遍地开花，还有一个地方干脆叫萨姆金克斯。他们还一阵风似的拿你的名字给婴儿起名。萨穆埃拉眼看要成寻常的女孩名了，有个家伙给他闺女起名叫萨姆金克辛娜。姑娘们还个个都在练金克斯式的瘸步。我还见着一幅你本人的巨像，画在一堵房子的背墙上，那是‘金克斯上尉五分雪茄’的广告。照我说，一个人的雄心壮志，到这步也就到头了。眼下他们又开始提名你当总统了。我要设法把这事张罗起来。今天上午我就给《里拉报》（The Lyre）发一篇电讯稿。他们要是接了这个茬，咱们就能把它办成。共和民主党（Republicrats）下个月在圣刘易斯（St. Lewis）开大会，他们正四处物色一个军人候选人，你就是现成的人选。全国的妇女都会拥护你。他们可不敢再推出一个候选人来跟你打对台。你稳稳当当不战而胜。单凭《金克斯上尉》那支歌就够了。人人都在唱呢。”
 
 ===Original===
 “I thought I was too young,” said Sam. “Isn’t there an age limit?”
@@ -6518,7 +6518,7 @@ The old lady walked along with a martial tread, and was loudly cheered as she pa
 ===Chinese===
 老太太迈着军人的步伐走在队伍里，一路过去，喝彩声不断。
 
-“咱们要想有座位坐，就趁早进教堂吧。”年轻人说。克利里随着他进去，把那员老将留在了身后。教堂里拥挤不堪，又十分闷热，克利里只好在讲台的踏级上坐了下来；不过这是一场值得一看的爱国主义展览。乐队奏得酣畅起劲，满场听众的兴奋达到了极点。主席先生致了辞，乔什·撒切尔（Josh Thatcher）代表自己和三位同伴简短答谢了几句。接着有人向他们献了花，一个小姑娘朗诵了《轻骑兵的冲锋》（“Charge of the Light Brigade”）；不过节目的重头戏，是本堂牧师泰勒博士（Dr. Taylor）的演说。他是鼎鼎大名的演说家——不仅在本教派、在本县有名，在全国戒酒会（National Order of Total Abstinence）里也是数一数二的人物，那组织的台柱之一。他在演说里欢迎四位英雄回到各自的炉灶火塘边，感谢他们征服了那么多的国土，把文明与基督教的恩泽一路播撒到了地角天涯。
+“咱们要想有座位坐，就趁早进教堂吧。”年轻人说。克利里随着他进去，把那员老将留在了身后。教堂里拥挤不堪，又十分闷热，克利里只好在讲台的踏级上坐了下来；不过这是一场值得一看的爱国主义展览。乐队奏得酣畅起劲，满场听众的兴奋达到了极点。主席先生致了辞，乔希·撒切尔（Josh Thatcher）代表自己和三位同伴简短答谢了几句。接着有人向他们献了花，一个小姑娘朗诵了《轻骑兵的冲锋》（“Charge of the Light Brigade”）；不过节目的重头戏，是本堂牧师泰勒博士（Dr. Taylor）的演说。他是鼎鼎大名的演说家——不仅在本教派、在本县有名，在全国戒酒会（National Order of Total Abstinence）里也是数一数二的人物，那组织的台柱之一。他在演说里欢迎四位英雄回到各自的炉灶火塘边，感谢他们征服了那么多的国土，把文明与基督教的恩泽一路播撒到了地角天涯。
 
 ===Original===
 “We have been told, my friends, by wicked and unpatriotic scoffers, that these wars have stirred up the passions of our people, that there are more lynchings and deeds of violence than ever before, and that negro soldiers returning from the war have shot down citizens from car-windows. I have even been told that its effect is to be seen in the attempts of worthy citizens, including a distinguished judge, to have the whipping-post reestablished in our midst. I can only say for myself that such traitors and traducers should be the first victims of the whipping-post. (Cheers.) So far from crime having increased since the departure of these young heroes, I can testify that there has been a marked decrease in our community. Since they left, not a single barn has been burned, not a chicken stolen. My friend, Mrs. Crane, informs me that she keeps more chickens than ever before, and that she has not missed one in over a year. I am also told that during the absence of these young men the amount of liquor drunk in our town has sensibly diminished. The war then has been a blessing to us and to our nation.”
@@ -6532,7 +6532,7 @@ During these remarks Josh Thatcher, who was sitting in the front row, gave sundr
 “We welcome our heroes back,” continued the orator. “We open our arms to them. All that we have is theirs. We applaud their manly courage and Christian self-sacrifice. We shall never, never forget their services, and we shall recite their noble deeds to our children and to our children’s children.”
 
 ===Chinese===
-这番话讲着的时候，坐在前排的乔什·撒切尔不住用胳膊肘捅他的堂弟汤姆（Tom），两人放声大笑。
+这番话讲着的时候，坐在前排的乔希·撒切尔不住用胳膊肘捅他的堂弟汤姆（Tom），两人放声大笑。
 
 “我们欢迎我们的英雄归来。”演说家继续说道，“我们向他们张开双臂。我们所有的一切都属于他们。我们为他们男子汉的气概和基督徒式的自我牺牲鼓掌。我们永远、永远不会忘记他们的功绩，我们要把他们的高尚行迹，讲给我们的儿女听，讲给我们儿女的儿女听。”
 
@@ -6598,7 +6598,7 @@ The doctor knocked.
 
 “朋友，上前，对口令。”还是那个声音说。
 
-“老光荣！”（Old Gory，星条旗昵称“老荣耀”的讹音）医生喊道，那腔调全无半点军人气概。他推开门，两人走了进去。
+“老血旗！”医生喊道，那腔调全无半点军人气概。他推开门，两人走了进去。
 
 ===Original===
 Cleary saw what seemed to be the shadow of Sam, pale, haggard, and emaciated, sitting in a shabby undress uniform before a large deal table. Upon the table was a most elaborate arrangement of books and blocks of wood, apparently representing fortifications, which were manned by a dilapidated set of lead soldiers﻿—the earliest treasures of Sam’s boyhood, which had been sent to him from home at his request. Sam did not lift his eyes from the table, and moved the men about with his hand as if he were playing a game of chess.

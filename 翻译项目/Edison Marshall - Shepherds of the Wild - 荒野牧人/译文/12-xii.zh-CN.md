@@ -146,7 +146,7 @@ Hugh narrated with much enthusiasm the encounter between the flock leader and th
 “If it hadn’t been for that, he would have likely been lamb stew long ago. He was exceptionally large at birth, and father had him retained partly because he was interested in his unusual coloring, and partly because he thought that his extra size would give him value as a ram. He endeared himself to the herder, and this year﻿—he’s a yearling ram but he’s not yet mature﻿—father let him run with the flock. None of us know what to make of him.”
 
 ===Chinese===
-「你说的准是那只一岁的公羊——」休点了点头。「你必定是一天之内就学了不少羊的学问——不然绝不会留意到他。斑点*就是*个谜——打生下来便是。他今天都干了些什么？」
+「你说的准是那只一岁公羊——」休点了点头。「你必定是一天之内就学了不少羊的学问——不然绝不会留意到他。斑点*就是*个谜——打生下来便是。他今天都干了些什么？」
 
 休眉飞色舞地讲了头羊同郊狼遭遇的那一幕；他讲得入了迷，竟全然忘了诧异自己这份出乎意料的轻快心境、这股飘飘然的兴头。
 
@@ -154,7 +154,7 @@ Hugh narrated with much enthusiasm the encounter between the flock leader and th
 
 「正是——」
 
-「若非仗着这个，他早就多半成一锅炖羔羊肉了。他落地时便大得出奇，父亲把他留了下来——一半是那身异样的毛色引起了他的兴味，一半是他想这副超群的大个头日后做种羊必有价值。他又深得牧羊人的欢心，到今年——他虽是一岁的公羊，却还没长足——父亲便放他随群跑了。我们谁都摸不透他是个什么路数。」
+「若非仗着这个，他早就多半成一锅炖羔羊肉了。他落地时便大得出奇，父亲把他留了下来——一半是那身异样的毛色引起了他的兴味，一半是他想这副超群的大个头日后做种羊必有价值。他又深得牧羊人的欢心，到今年——他虽是一岁公羊，却还没长足——父亲便放他随群跑了。我们谁都摸不透他是个什么路数。」
 
 ===Original===
 They got up, built the fire high so that its glow went out over the flock, and tried to get another glimpse of him. They found him easily enough, at the very foremost of the band, his brown color in vivid contrast to the whiteness of the ewes. And in finding him Alice made another, less pleasing discovery.

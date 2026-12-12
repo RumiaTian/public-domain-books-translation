@@ -136,7 +136,8 @@ We saw many rabbits dodging among the rocks, and gulls and cormorants in quantit
 We walked round the downs, looking over the cliffs into every bay; but we could see no extensive sandy beach such as that described by Captain Robinson. There were small patches of sand here and there, and that was all. The shore was formed of rock and shingle. It is probable that many changes have taken place on this exposed islet since the visit of the *Prometheus*; the sands may have been washed away, and there is no doubt that rocks and rocky landslips are constantly falling from above.
 
 ===Chinese===
-我们绕丘原走了一周，凭崖俯瞰每一处海湾；却始终望不见罗宾逊船长（Captain Robinson）描述的那种大片沙滩。星星点点的小块沙地倒有几处，仅此而已。海岸尽由岩石与砾石构成。这座迎风裸露的小岛，自「普罗米修斯号」造访以来想必已历多变；沙或许早被冲刷殆尽，而且毫无疑问，岩石和崩落的岩块至今还在不断从上方坠落。
+
+我们绕丘原走了一周，凭崖俯瞰每一处海湾；却始终望不见罗宾逊舰长描述的那种大片沙滩。星星点点的小块沙地倒有几处，仅此而已。海岸尽由岩石与砾石构成。这座迎风裸露的小岛，自「普罗米修斯号」造访以来想必已历多变；沙或许早被冲刷殆尽，而且毫无疑问，岩石和崩落的岩块至今还在不断从上方坠落。
 
 ===Original===
 We saw clearly that it would be useless for us to dig in any of these bays; for none of them corresponded with the description given by the Spanish sailor; so we came to the conclusion that our search must be undertaken, if anywhere, on the middle island and not on the Great Salvage.
@@ -256,7 +257,8 @@ Picking our way through the outer shoals we made for what appeared to be the bes
 On a sandy slope above the rocks we found the ruined walls of a stone hut. By placing our sails over these we made a snug little house. “And now,” cried our medical adviser, “I suggest that, before doing anything else, we have breakfast.” Our early morning sail on the ocean had given us all a hearty appetite; so a fire was lit, cocoa made, and the ship biscuits and tinned beef were duly appreciated. Then we enjoyed our pipes, and leaving Arthur behind to make the camp as comfortable as he could, we set forth to explore the island. Our first discovery was that the corner on which we had landed became a separate islet at high-water; for it was divided from the bulk of the Great Piton by a broad depression, across which at about three-quarters flood the sea rushed with a violent current. This depression was of rock and lava, and it had been worn into a smooth and level floor by the action of innumerable tides. At low water it was several feet above the sea, so that one could then walk across dryshod.
 
 ===Chinese===
-在岩石上方一片沙坡上，我们发现一座石屋的残墙。把帆往墙上一盖，便成了个舒适的小屋。「我说，」我们的医务顾问嚷道，「我提议别的先别忙，先吃早饭。」清早在洋面上驶了这一程，我们个个胃口大开；于是生了火，煮了可可，船用硬饼干和罐头牛肉也吃得津津有味。随后我们悠然抽了烟斗，把阿瑟留下拾掇营地，让他尽量弄得舒坦，我们便动身探岛。我们的第一个发现是：我们登岸的这个岬角，到满潮时便成了独立的小岛；因为它同一大皮通的主体之间隔着一片宽阔的洼地，潮水涨到约四分之三时，海便裹着湍急的水流从那里奔涌而过。这片洼地由岩石和熔岩构成，经无数个潮汐打磨，磨成了光滑平整的一片底。低潮时它高出海面好几英尺，人可以干着鞋走将过去。
+
+在岩石上方一片沙坡上，我们发现一座石屋的残墙。把帆往墙上一盖，便成了个舒适的小屋。「我说，」我们的医务顾问嚷道，「我提议别的先别忙，先吃早饭。」清早在洋面上驶了这一程，我们个个胃口大开；于是生了火，煮了可可，船用硬饼干和罐头牛肉也吃得津津有味。随后我们悠然抽了烟斗，把阿瑟留下拾掇营地，让他尽量弄得舒坦，我们便动身探岛。我们的第一个发现是：我们登岸的这个岬角，到满潮时便成了独立的小岛；因为它同大皮通的主体之间隔着一片宽阔的洼地，潮水涨到约四分之三时，海便裹着湍急的水流从那里奔涌而过。这片洼地由岩石和熔岩构成，经无数个潮汐打磨，磨成了光滑平整的一片底。低潮时它高出海面好几英尺，人可以干着鞋走将过去。
 
 ===Original===
 We walked along the whole southern shore of the island, and it appeared to us that there were at least three coves to which the Spaniard’s description could apply equally well. We found no inhabitants, but there were frequent signs of the Portuguese fishermen who occasionally visit the islet. We saw many footprints on the sands, showing that some men had been here very recently. We came across their rough stone huts full of fleas, some of their fishing-tackle, mounds of coarse salt, the ashes of their fires, and in one cavern there were stored the large iron pots in which they cooked their food.

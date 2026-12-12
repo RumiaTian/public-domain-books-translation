@@ -28,13 +28,14 @@ She was off without awaiting the reply, on to another subject. Conversationally 
 They sat alone at the dinner-table; the lackeys had withdrawn, and even the little black page had been sent away. Prudence answered my lady, since Robin sat silent. “Oh, believe me, ma’am, we ask ourselves! The old gentleman had a maggot in his brain belike. A beau geste, I am persuaded; nothing else.”
 
 ===Chinese===
+
 如今她安居在阿灵顿街（Arlington Street）的宅子里：有胖玛尔特（Marthe）照看她，有时兴规矩定下的一只猴子蹲在裙褶里，还有一个黑人小听差替她跑腿。她待客极尽奢靡，相识众多，此外还有小小一队爱慕者。
 
 「您明白吗，这些英国人把我当成一件奇人异士看待，」她向普鲁登丝（Prudence）扬声道。「我一炮而红，*parole d’honneur*！」
 
 她不等回答便又飞走了，扑向另一个话题。谈吐之间她像只蝴蝶，忽东忽西，四处翩跹。关于新近的那些处决，她有许多话可说：惊骇中双手高高扬起，嘴里迸出几句辛辣的法语感叹。她提起坎伯兰公爵殿下（his Grace of Cumberland），言语间毫无恭维；听到他那难听的绰号，她发出一串轻快的笑声，可一想到这绰号是怎么挣来的，转眼便双眼盈泪。血！英格兰非要血气熏天不可！她打了个寒噤。但决不能再有处决了：这是定了的：起义也不许再有。那一切全是愚蠢；愚不可及的愚蠢。*Peste*，梅里奥特家（Merriot）怎么会上了一条这般凄凉的苦役船？……
 
-他们单独坐在餐桌旁；仆役们已经退下，连那个黑人小听差也被打发开了。罗宾（Robin）闷声不响，便由普鲁登丝回答夫人。「哦，请相信我，夫人，我们自己也在纳闷呢！老爷子脑子里怕是钻了蛆虫。依我看，那不过是为着摆一记漂亮的手势；仅此而已。」
+他们单独坐在餐桌旁；仆役们已经退下，连那个黑人小听差也被打发开了。罗宾（Robin）闷声不响，便由普鲁登丝回答夫人。「哦，请相信我，夫人，我们自己也在纳闷呢！老先生脑子里怕是钻了蛆虫。依我看，那不过是为着摆一记漂亮的手势；仅此而已。」
 
 ===Original===
 “But stupid, my child, stupid! There was never a hope. Moreover, we do very well with little fierce George. Bah, why plunge all in disorder for a pretty princeling?”
@@ -82,13 +83,14 @@ Robin made a face at his sister. “The creature must needs play the mother to m
 “Madam, behold my little mentor!” Prudence retorted. “Give you my word I have my scoldings from him, and not the old gentleman. ’Tis a waspish tongue, egad.”
 
 ===Chinese===
+
 他姐姐的平静一时间被搅起了涟漪。她带着几分忧虑朝夫人望去，夫人忙向她俯过身来，拍了拍她的手。
 
 「啊，这话别再提了！*Au fond*，你们英国人骨子里不喜欢看血流成河。人人都觉得血已经流得够了：风向转了。蛰伏着别动，一切自会平息。这一点我有把握——*moi qui te parle*！」
 
-罗宾朝姐姐做了个鬼脸。「这位夫人偏要给我当起母亲来，太太。」
+罗宾朝姐姐做了个鬼脸。「这丫头偏要给我当起母亲来，夫人。」
 
-「太太，您瞧瞧我这位小导师！」普鲁登丝回敬道。「我向您担保，吃训斥的是我——训我的是他，倒不是老爷子。那张嘴可真黄蜂似的毒，天哪。」
+「夫人，您瞧瞧我这位小导师！」普鲁登丝回敬道。「我向您担保，吃训斥的是我——训我的是他，倒不是老先生。那张嘴可真黄蜂似的毒，天哪。」
 
 ===Original===
 Talk ran awhile then on the vagaries of Mr. Colney. My lady must needs speculate upon his whereabouts; his dutiful children could not permit themselves to indulge in the optimism of hazarding a guess. Sufficient for them that he had named London as a meeting-place: wherefor behold them here, in all obedience.
@@ -100,11 +102,12 @@ It was Robin who said with a laugh:﻿—“Lud, ma’am, and did you ever know 
 My lady reflected on the likelihood of this, but it was evident that she continued to feel some trepidation at the thought of *ce cher* Robert coming to London, which was, in fact, the lion’s den.
 
 ===Chinese===
+
 随后话题转到科尔尼先生（Mr. Colney）的古怪行径上，谈了好一阵。夫人免不得要揣测他如今身在何方；他那对孝顺儿女却不敢纵容自己，乐观到贸然瞎猜的地步。他既指定了伦敦作会合之地，他们于愿已足：瞧，他们便百依百顺地来了。
 
 夫人连声叫忧；普鲁登丝嗑开一颗坚果。夫人急欲知道科尔尼先生在前番叛乱里干的究竟是哪一路营生；她的追问只换来一道戏谑扬起的眉毛和半个耸肩。*Eh bien*，那么，他现身京城可保无事么？他岂不是分明在北方出过十足的风头？
 
-倒是罗宾笑着开了口：——「老天，夫人，您几时见过他不出风头？他干的向来是暗地里的勾当，东一趟西一趟——依我看，是个居中传话的角色。谁了解他些什么？什么也不了解！可我敢拿我最后一枚几尼打赌，他的行踪掩盖得滴水不漏。」
+倒是罗宾笑着开了口：「老天，夫人，您几时见过他不出风头？他干的向来是暗地里的勾当，东一趟西一趟——依我看，是个居中传话的角色。谁了解他些什么？什么也不了解！可我敢拿我最后一枚几尼打赌，他的行踪掩盖得滴水不漏。」
 
 夫人思忖着这话有几分可信，但显然，一想到*ce cher*罗伯特（Robert）要来伦敦——那可是狮穴虎窟——她心头依旧忐忑难安。
 
@@ -118,11 +121,12 @@ Prudence smiled. “My lady, he has very often informed us that ‘I contrive’
 “Oh, one of your old families. They are Viscounts of Barham these many years, you must know. The last one died some few months since, and the new one is only some cousin, I think, of name Rensley.”
 
 ===Chinese===
+
 普鲁登丝微微一笑。「夫人，他屡屡告知我们，『我运筹成了』尽可拿来作他的箴言，老实说，我是信他的。」
 
 「『我运筹成了』，」夫人沉吟道。「是啊，这就是罗伯特。可那是特雷梅因家（Tremaine）的箴言。」
 
-「这么着，倒更像老爷子的作为了——顺手借来就用。」罗宾说。「特雷梅因家是什么人家？」
+「这么着，倒更像老先生的作为了——顺手借来就用。」罗宾说。「特雷梅因家是什么人家？」
 
 「哦，是你们的老门第之一。要知道，他们家做巴勒姆（Barham）子爵已经有许多年了。上一位几个月前才去世，如今的新爵主，我想不过是他们家的一位堂亲，姓伦斯利（Rensley）。」
 
@@ -184,11 +188,12 @@ She caught herself up on the thought, turned away from the mirror, and began to 
 The neckcloth was tossed on to the table, and a soft chuckle came. Ludicrous to think of security with Mr. Colney for sire. She reflected ruefully that her father was somewhat of a rogue; disreputable even. A gaming house in Frankfort, forsooth! She had a smile for that memory. Hand to mouth days, those, with herself in boy’s clothes, as now. The old gentleman had judged it wisest, and when one remembered some of those who came to the gaming house one had to admit he had reason. A dice box in one pocket, and a pistol in the other, though! Proper training for a girl just coming out of her teens! A mad life, egad, but there had been much to recommend it. One had learned something, after all. Sure, only to live with the old gentleman was an education: one owed him a deal, but if one desired to enter into a life of security his very existence must prove a bar.
 
 ===Chinese===
+
 那张姣好的嘴角泛起一丝讥诮的弧度。以一己之智斗天下人之智，倒也罢了；以一己之智斗单独一个人，就不大好了。前者说到底是一场凶险的、注定要输的赌局，押上的是全部身家；后者呢，多少沾了点寻常骗子的味道。安东尼爵士会待人以友；可一想到自己只能给他看一副假面目，就叫人不痛快。
 
 她猛地收住这个念头，从镜前转过身去，动手解开颈间的花边。天哪，只因一位大块头绅士和颜悦色地看她，她就有多愁善感起来的危险了。这英格兰真是个惹人伤感的国度：它唤醒了人心底对安稳的渴望。
 
-领结被抛到桌上，一声轻笑随即溢出。想想看，摊上科尔尼先生这么位生身父亲，还谈什么安稳，实在可笑。她怅然自忖，父亲多少算个无赖；甚至声名狼藉。法兰克福（Frankfort）的一家赌场，好家伙！忆及此事她不禁莞尔。那些日子是过一天算一天的日子，她自己一身男孩装束，一如眼下。老爷子当年断定这样最稳妥，而只要想起赌场里进出的某些客人，谁也得承认他自有道理。只是——一只口袋里装骰子筒，另一只口袋里掖手枪！给一个刚跨出少女年纪的姑娘受的教养，可真够齐整！疯疯癫癫的日子，天哪，可也实在有它的好处。人到底长了不少见识。说真的，单是同老爷子一起过活，就是一堂教养课：欠他的着实不少；可谁若想踏入安稳的人生，他这个人的存在本身就是一道拦路的坎。
+领结被抛到桌上，一声轻笑随即溢出。想想看，摊上科尔尼先生这么位生身父亲，还谈什么安稳，实在可笑。她怅然自忖，父亲多少算个无赖；甚至声名狼藉。法兰克福（Frankfort）的一家赌场，好家伙！忆及此事她不禁莞尔。那些日子是过一天算一天的日子，她自己一身男孩装束，一如眼下。老先生当年断定这样最稳妥，而只要想起赌场里进出的某些客人，谁也得承认他自有道理。只是——一只口袋里装骰子筒，另一只口袋里掖手枪！给一个刚跨出少女年纪的姑娘受的教养，可真够齐整！疯疯癫癫的日子，天哪，可也实在有它的好处。人到底长了不少见识。说真的，单是同老先生一起过活，就是一堂教养课：欠他的着实不少；可谁若想踏入安稳的人生，他这个人的存在本身就是一道拦路的坎。
 
 ===Original===
 She perceived in her thoughts a tendency to edge round to the contemplation of Sir Anthony, and judged it time to have done. Dimly she could see difficulties ahead; characteristically she dismissed them with a fatalistic gesture. Time enough to ponder them when they presented themselves.

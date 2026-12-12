@@ -1,4 +1,4 @@
-## VII / 七
+## VII / 第七章
 
 ===Original===
 Christmas Eve was the gayest in years, for the crops had been good, the price of cotton high and money more plentiful than usual. All day the sky had been overcast, but at sunset a keen wind rose from the west and brought out the stars and swept the crisp brown leaves from the cotton stalks down the long straight rows of the field to mix with the leaves that were falling from the trees in the Quarters. Some of them skipped gaily about on pointed tips until they found quiet spots to rest, while others joined small whirling groups and kept going from place to place.
@@ -69,8 +69,6 @@ The circle stepped faster.
 「是咧，太太。」
 
 「那就嘘——小乖乖，嘘——别打我跟前过！」
-
----
 
 ===Original===
 Shouts of laughter followed as the blindfolded girl tried to catch somebody in the ring, to take her place. If July were at home, Mary would join them, but he had taken his box and gone to the crossroads store to pleasure himself with his friends there.

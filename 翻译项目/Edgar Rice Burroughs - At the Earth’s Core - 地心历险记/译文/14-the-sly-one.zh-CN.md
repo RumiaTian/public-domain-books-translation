@@ -1,4 +1,4 @@
-## XIII The Sly One / 十三 狡猾鬼
+## XIII The Sly One / 狡猾鬼
 
 ===Original===
 The Sagoths were gaining on us rapidly, for once they had sighted us they had greatly increased their speed. On and on we stumbled up the narrow canyon that Ghak had chosen to approach the heights of Sari. On either side rose precipitous cliffs of gorgeous, parti-colored rock, while beneath our feet a thick mountain grass formed a soft and noiseless carpet. Since we had entered the canyon we had had no glimpse of our pursuers, and I was commencing to hope that they had lost our trail and that we would reach the now rapidly nearing cliffs in time to scale them before we should be overtaken.
@@ -22,7 +22,7 @@ Realizing that I could not hope to outdistance the Sagoths to the top of the can
 ===Chinese===
 峡谷再度猛地向左一拐，而右侧另一条岔谷同总方向的偏角较小，看上去倒比左边的支谷更像主谷。萨戈思人此刻离我们已不足两百五十码，我明白，除了用计，再别指望逃脱。还有一线机会救下格哈克和佩里；跑到岔口，我抓住了这个机会。
 我在岔口停住，等到最前面的萨戈思人现身。格哈克和佩里已消失在左边峡谷的一道弯后；萨戈思人狂野的吼叫宣告他看见了我，我转身便朝右边的支谷飞奔而上。我的计策成功了：整队猎人的队伍争先恐后地追着我涌上一条峡谷，而格哈克则带着佩里从另一条脱险而去。
-跑步从来不是我特别擅长的运动；如今性命就系在这双腿上，我也说不出自己跑得比往日好到哪里去——想当年我那可怜的跑垒，就曾招来看台上球迷们沙哑的、责骂的吼叫：“冰车！”“快叫辆马车吧！”
+跑步从来不是我特别擅长的运动；如今性命就系在这双腿上，我也说不出自己跑得比往日好到哪里去——想当年我那可怜的跑垒，就曾招来看台上球迷们沙哑的、责骂的吼叫：「冰车！」「快叫辆马车吧！」
 萨戈思人飞快地追近。其中有一个比同伙更快，已经逼近到危险的程度。峡谷已变成一道石缝，朝着两座相抵的山峰之间一处像是垭口的地方陡峭上升。那边是什么，我连猜也猜不出——也许是一面直壁，往下几百英尺，落到对面的谷底。难道我一头扎进了死胡同？
 我明白，论跑步无论如何抢先不过萨戈思人到达峡谷顶端，便决意孤注一掷，设法暂时挡住他们；为此，我解下那张粗制的弓，从挂在肩后的皮箭囊里抽出一支箭。我右手搭箭的当口，便停住脚步，转身面向那大猩猩似的人。
 

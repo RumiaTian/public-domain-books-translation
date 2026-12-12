@@ -48,7 +48,7 @@ Sir Malcolm gave a gasp of relief.
 ===Chinese===
 卡林顿的嗓音忽然恢复了平日的轻快调门。
 
-“恕罪，”他说，“这样冷不防一把揪住你。实在是关于凯尔代尔枪杀案，我非常想见你一面。”
+“恕罪，”他说，“这样冷不防一把揪住你。实在是关于凯尔代尔猎场的事，我非常想见你一面。”
 
 马尔科姆爵士如释重负，长长舒了口气。
 
@@ -276,7 +276,7 @@ Sir Malcolm looked extremely surprised, but obeyed.
 
 “坐下，马尔科姆爵士，”他说，“定定神，听我说几句话。”
 
-马尔科姆爵士一脸的惊愕莫明，但还是依言坐下了。
+马尔科姆爵士一脸的惊愕莫名，但还是依言坐下了。
 
 “我下面要说的话属于绝密，你必须向我保证，我告诉你的哪怕一个字也不得外传。”
 
@@ -304,7 +304,7 @@ It was Carrington’s turn to look disconcerted. Recovering himself he said with
 ===Chinese===
 马尔科姆爵士默不作声地盯了他几秒钟，随即放声大笑起来。
 
-“好蛋，先生！”他说，“好蛋！我要是没把这杯黑刺李金酒喝完，真该为你的健康干上一杯！”
+“妙极了，先生！”他说，“妙极了！我要是没把这杯黑刺李金酒喝完，真该为你的健康干上一杯！”
 
 这回轮到卡林顿张皇失措了。他定了定神，含笑说道：
 
@@ -412,7 +412,7 @@ The last of the baronet’s worries seemed to disappear.
 “Ah!” he said complacently. “Well, let them talk about me!”
 
 ===Chinese===
-“恐怕这个我拦不住——还得再让它们说上一阵子。”
+“恐怕这个我拦不住——还得再让他们说上一阵子。”
 
 男爵最后一点心事似乎烟消云散了。
 

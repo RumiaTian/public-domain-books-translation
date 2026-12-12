@@ -66,9 +66,9 @@ In truth the girl’s appearance left no doubt on the point. French, pausing for
 “Now I must tell you something that had happened before. A very great friend of Miss Darke’s, a young lady also employed in the box office of a cinema, had recently died. She was a jolly, gay young thing, but for several weeks she had appeared to be in trouble. Then one day she disappeared and later her body was found in a pool in a quarry. There was a verdict of suicide, but Miss Darke never believed she had committed suicide. She said she was not that kind of girl, and she was convinced that she had been murdered.
 
 ===Chinese===
-「还有没有让我讲下去的必要呢，莫兰小姐？」他温和地说。「下文的情形，您难道想象不出？达克小姐起先赢了几笔像样的钱，只道自己就要发财了。接着她开始输；到头来欠下了韦斯汀豪斯的债；这人便换了一副凶面孔，赌咒发誓要到影院当局跟前告发她；又是控告，又是坐监，一句句地吓，直吓得那可怜的姑娘魂儿都快出窍了。这一幕您描想得出吧，描想不出吗，莫兰小姐？」
+「还有没有让我讲下去的必要呢，莫兰小姐？」他温和地说。「下文的情形，您难道想象不出？达克小姐起先赢了几笔像样的钱，只道自己就要发财了。接着她开始输；到头来欠下了韦斯汀豪斯的债；这人便换了一副凶面孔，赌咒发誓要到影院当局跟前告发她；又是控告，又是坐监，一句句地吓，直吓得那可怜的姑娘魂儿都快出窍了。这一幕您想象得出吧，莫兰小姐？」
 
-她描想得何等真切，是显而易见的：双眼越睁越大，脸上也褪了血色。
+她想象得何等真切，是显而易见的：双眼越睁越大，脸上也褪了血色。
 
 「余下的事，我相信您也不难想见，」弗伦奇接着说。「危难当头，莱斯特兰奇小姐竟意想不到地露了面；她满怀怜惜，关切达克小姐那副愁眉苦脸的样儿，随即指点她去找自己的表哥，说这位表哥从前搭救过她，帮她渡过同样的难关。接着，这人便拿达克小姐的恐惧心做文章，好把她诱进他的罪恶圈套里去。啊，我看得出来，不必再往下讲了。这中间的底细，您知道得同我一样多。」
 
@@ -310,7 +310,7 @@ Here, thought French in high delight, was something tangible at last! A gleam of
 
 「于是您便应承下传递这些钱来了？」
 
-「不然还能怎样呢，弗伦奇先生？这两个人里头，一个我欠他十五镑，另一个欠他十镑，两个都撂下话，说我不还钱就叫我自己砸饭碗。我又一个子儿也没有，他们又不肯宽限时日。」
+「不然还能怎样呢，弗伦奇先生？这两个人里头，一个我欠他十五镑，另一个欠他十镑，两个都撂下话，说我不还钱就叫我丢掉饭碗。我又一个子儿也没有，他们又不肯宽限时日。」
 
 弗伦奇满心欢喜地想：这一下总算抓着了实打实的东西！一线亮光开始照进这一连串神秘的变故里来。他兴致更浓，接着问下去。
 

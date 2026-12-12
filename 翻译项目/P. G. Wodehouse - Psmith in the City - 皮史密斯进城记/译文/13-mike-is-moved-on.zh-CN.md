@@ -6,9 +6,10 @@ Setting aside this important difference, there was a good deal of the public sch
 As far as Mike’s personal comfort went, the presence of these two Wrykinians was very much for the good. Both of them knew all about his cricket, and they spread the news. The New Asiatic Bank, like most London banks, was keen on sport, and happened to possess a cricket team which could make a good game with most of the second-rank clubs. The disappearance to the East of two of the best bats of the previous season caused Mike’s advent to be hailed with a good deal of enthusiasm. Mike was a county man. He had only played once for his county, it was true, but that did not matter. He had passed the barrier which separates the second-class bat from the first-class, and the bank welcomed him with awe. County men did not come their way every day.
 
 ===Chinese===
+
 这一段插曲，可以说给迈克和普史密斯联袂主演的那出商业大戏的第一幕落了幕。而正如一幕落幕后常有的一样，此后清静了一阵，直到事情重新朝另一个高潮攒动。日子一天天过去，迈克渐渐对银行的生活习以为常，并且发现它终究也有可人意的一面。凡是许多人同做一件事——哪怕这件事未必是让他们自择人生目标时的首选——彼此之间必有一种同侪之谊的氛围，同公学的精神有点相似，只是淡了一百倍。这样一个共同体缺少公学精神的主要动力，即对学校及其成就的自豪。谁也没法为一家银行的成就自豪。承销一笔新的日本借款的业务派给新亚银行时，它的雇员们并没有站到凳子上欢呼。恰恰相反，他们想到的是这将带来的额外工作，咒骂了好一阵——尽管无可否认，这对银行是件大事——不亚于公学赢得阿什伯顿杯。银行有一种冷冰冰的非人格性。学校却是活物。
-撇开这个重大的差别不谈，新亚银行颇有些公学的气象。各部主任不像学校里的导师那样专断，人也被更当作大人对待，彼此像成人对成人；不过，一种校园共和国的风味依然分明。行里的多数人——除了几个从伦敦城别家商号调来的头脑精明的苏格兰青年——都是公学旧生。迈克头一个星期里就找到了两位怀尔金旧生。两人他都不大熟，在他入校队第二年就离校了。但有他们在近旁，并且知道他们受的是正经地方的教育，总归令人愉快。
-就迈克个人的舒心而论，这两位怀尔金旧生的在场大有好处。两人对他的板球底细一清二楚，把消息传了开去。新亚银行同多数伦敦银行一样热衷体育，又恰好拥有一支能与多数二流俱乐部打得出好戏的板球队。上一季最好的两名击球手远走东方，迈克的到来便备受热忱欢迎。迈克是郡级选手。诚然，他只替本郡出场过一次，但这无关紧要。他已跨过把二流击球手与一流击球手隔开的那道界线，银行敬畏地迎接了他。郡级选手可不是天天都能碰上的。
+撇开这个重大的差别不谈，新亚银行颇有些公学的气象。各部主任不像学校里的导师那样专断，人也被更当作大人对待，彼此像成人对成人；不过，一种校园共和国的风味依然分明。行里的多数人——除了几个从伦敦城别家商号调来的头脑精明的苏格兰青年——都是公学旧生。迈克头一个星期里就找到了两位瑞金旧生。两人他都不大熟，在他入校队第二年就离校了。但有他们在近旁，并且知道他们受的是正经地方的教育，总归令人愉快。
+就迈克个人的舒心而论，这两位瑞金旧生的在场大有好处。两人对他的板球底细一清二楚，把消息传了开去。新亚银行同多数伦敦银行一样热衷体育，又恰好拥有一支能与多数二流俱乐部打得出好戏的板球队。上一季最好的两名击球手远走东方，迈克的到来便备受热忱欢迎。迈克是郡级选手。诚然，他只替本郡出场过一次，但这无关紧要。他已跨过把二流击球手与一流击球手隔开的那道界线，银行敬畏地迎接了他。郡级选手可不是天天都能碰上的。
 
 ===Original===
 Mike did not like being in the bank, considered in the light of a career. But he bore no grudge against the inmates of the bank, such as he had borne against the inmates of Sedleigh. He had looked on the latter as bound up with the school, and, consequently, enemies. His fellow workers in the bank he regarded as companions in misfortune. They were all in the same boat together. There were men from Tonbridge, Dulwich, Bedford, St. Paul’s, and a dozen other schools. One or two of them he knew by repute from the pages of Wisden. Bannister, his cheerful predecessor in the Postage Department, was the Bannister, he recollected now, who had played for Geddington against Wrykyn in his second year in the Wrykyn team. Munroe, the big man in the Fixed Deposits, he remembered as leader of the Ripton pack. Every day brought fresh discoveries of this sort, and each made Mike more reconciled to his lot. They were a pleasant set of fellows in the New Asiatic Bank, and but for the dreary outlook which the future held﻿—for Mike, unlike most of his follow workers, was not attracted by the idea of a life in the East﻿—he would have been very fairly content.
@@ -16,9 +17,10 @@ The hostility of Mr. Bickersdyke was a slight drawback. Psmith had developed a 
 “By kindness,” said Psmith to Mike, after one of these expeditions. “By tact and kindness. That is how it is done. I do not despair of training Comrade Rossiter one of these days to jump through paper hoops.”
 
 ===Chinese===
-作为一种前程来看，迈克并不喜欢待在银行里。但他对银行里的人并无宿怨，不像当年对塞德利的人那样。他曾经把后者看作与学校绑在一处的，因而是敌人。银行里的同事，他则看作同病相怜的伙伴。大家坐在同一条船上。这里有汤布里奇、达利奇、贝德福德、圣保罗以及另外十来所公学出来的人。有一两位，他早在《威斯登》的书页上闻名。他邮费部那位乐呵呵的前任班尼斯特，他现在想起来了，正是他进怀尔金校队第二年时替格丁顿队对怀尔金出过场的那位班尼斯特。定期存款部的大个子门罗，他记得是里普顿队前锋群的领队。每天都有这类新发现，每一样都让迈克更安于自己的命运。新亚银行这班人很可亲，若不是前程望过去灰暗——迈克与多数同事不同，对去东方度过一生的前景并不动心——他本可以相当知足了。
-比克斯代克先生的敌意是个小小的不快。普史密斯养成一个习惯，晚上总带迈克去俱乐部；这丝毫无助于从经理脑子里抹去他同那位怀尔金旧生旧日交手的记忆。就罗西特先生的嘉许而言，晴雨表一直停在「天晴」上，迈克因此大可不必常去经理的地毯前领训；但有两回，他寄信时省去了先行贴邮票这道手续，比克斯代克先生便得了机会，而且用足了机会。除了这几桩事，生活相当惬意。多亏普史密斯慈善为怀的努力，邮费部成了一个挺幸福的家庭，昔日坐过邮费台子的人——尤其是班尼斯特——对罗西特先生身上的变化惊叹不已。他不再像扑食的黑豹那样从巢穴里蹿出来。向上司告发下属，如今在他似乎成了一门失传的技艺。普史密斯与罗西特先生气宇轩昂、从容不迫地结伴去吃午饭的景象成了家常便饭，不再引人议论。
-「靠仁慈，」一次这样的出征之后，普史密斯对迈克说。「靠手腕加仁慈。事情就是这样办成的。我不灰心，早晚有一天，能把罗西特同志训练得钻纸圈。」
+
+作为一种前程来看，迈克并不喜欢待在银行里。但他对银行里的人并无宿怨，不像当年对塞德利的人那样。他曾经把后者看作与学校绑在一处的，因而是敌人。银行里的同事，他则看作同病相怜的伙伴。大家坐在同一条船上。这里有汤布里奇、德威、贝德福德、圣保罗以及另外十来所公学出来的人。有一两位，他早在《威斯登》的书页上闻名。他邮务部那位乐呵呵的前任班尼斯特，他现在想起来了，正是他进瑞金校队第二年时替格丁顿队对瑞金出过场的那位班尼斯特。定期存款部的大个子门罗，他记得是里普顿队前锋群的领队。每天都有这类新发现，每一样都让迈克更安于自己的命运。新亚银行这班人很可亲，若不是前程望过去灰暗——迈克与多数同事不同，对去东方度过一生的前景并不动心——他本可以相当知足了。
+比克斯代克先生的敌意是个小小的不快。普史密斯养成一个习惯，晚上总带迈克去俱乐部；这丝毫无助于从经理脑子里抹去他同那位瑞金旧生旧日交手的记忆。就罗西特先生的嘉许而言，晴雨表一直停在“天晴”上，迈克因此大可不必常去经理的地毯前领训；但有两回，他寄信时省去了先行贴邮票这道手续，比克斯代克先生便得了机会，而且用足了机会。除了这几桩事，生活相当惬意。多亏普史密斯慈善为怀的努力，邮务部成了一个挺幸福的家庭，昔日坐过邮费台子的人——尤其是班尼斯特——对罗西特先生身上的变化惊叹不已。他不再像扑食的黑豹那样从巢穴里蹿出来。向上司告发下属，如今在他似乎成了一门失传的技艺。普史密斯与罗西特先生气宇轩昂、从容不迫地结伴去吃午饭的景象成了家常便饭，不再引人议论。
+“靠仁慈，”一次这样的出征之后，普史密斯对迈克说。“靠手腕加仁慈。事情就是这样办成的。我不灰心，早晚有一天，能把罗西特同志训练得钻纸圈。”
 
 ===Original===
 So that, altogether, Mike’s life in the bank had become very fairly pleasant.
@@ -26,9 +28,10 @@ Out of office-hours he enjoyed himself hugely. London was strange to him, and wi
 “I need you, Comrade Jackson,” he said, when Mike lodged a protest on finding himself bound for the stalls for the second night in succession. “We must stick together. As my confidential secretary and adviser, your place is by my side. Who knows but that between the acts tonight I may not be seized with some luminous thought? Could I utter this to my next door neighbour or the programme girl? Stand by me, Comrade Jackson, or we are undone.”
 
 ===Chinese===
+
 于是，总的说来，迈克在银行里的日子已经过得相当舒坦了。
 办公时间之外，他玩得痛痛快快。伦敦于他是生地方，有普史密斯作伴，他从里面榨出了无穷的乐趣。普史密斯对西区并不陌生，事实证明是位极好的向导。起初，对那位什么都抢着付账的习惯，迈克回回必加劝阻，普史密斯却以慵懒的坚定把一切异议挥开。
-「我需要你，杰克逊同志，」当迈克发现连续第二天晚上自己正被带往正厅前排座、再次提出抗议时，他说。「我们必须抱成团。你是我的机要秘书兼顾问，你的位置理应在我身边。说不定今晚幕间休息时，我会灵光乍现呢？这种话我能说给邻座听、说给卖戏单的姑娘听吗？支持我，杰克逊同志，否则我们就完了。」
+“我需要你，杰克逊同志，”当迈克发现连续第二天晚上自己正被带往正厅前排座、再次提出抗议时，他说。“我们必须抱成团。你是我的机要秘书兼顾问，你的位置理应在我身边。说不定今晚幕间休息时，我会灵光乍现呢？这种话我能说给邻座听、说给卖戏单的姑娘听吗？支持我，杰克逊同志，否则我们就完了。”
 
 ===Original===
 So Mike stood by him.

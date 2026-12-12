@@ -66,8 +66,6 @@ Threats and oaths rent the balmy air. Through the turmoil resounded solid blows.
 
 威吓与咒骂撕破了温暖的空气。乱哄哄之中响着结实的拳头声。帕尔拔腿就跑，推开一片阔叶灌木，发现自己已置身于这场热闹的正中央。
 
----
-
 ===Original===
 A dozen men, with scraggly beards and skimpy rags of clothing, were setting upon an unclassifiable creature that snarled and fought back. It was erect and coarsely hairy—Parr saw that much before the enigma gave up the unequal fight and ran clumsily away into a mass of bright-flowered scrub. Execrations and a volley of sticks and stones speeded its flight.
 
@@ -183,8 +181,6 @@ Parr only half heard him. “Evolution turned backward—it can’t be true. It�
 帕尔只听进去一半。“进化开倒车——这不可能是真的。这是逆天而行。”
 
 “火星人天生就跟自然作对，”萨多答得一针见血，“火星是个死掉的世界，火星人是魔鬼。要说谁能找到这种地方并加以利用，舍他们其谁。你不信也无妨。这儿的时间和日子自会叫你信。”
-
----
 
 ===Original===
 In the days that followed—the asteroid turned once in approximately twenty-two hours—Parr was driven to belief. Perhaps the slowness of the idea’s dawning kept him from some form of insanity.
@@ -374,8 +370,6 @@ Parr made no answer, because he did not know. The armor was too loosely hung tog
 
 “您若肯随我们来，”萨多恭敬地说，“我们领您看看我们住的地方，也就是您将要统领的地方。”
 
----
-
 ===Original===
 They held council that night among the grass huts—the nine that were left after the unsuccessful attack on the patroller. Varina Pemberton, very pretty in her brief sports costume, sat on the stump that was chief’s place; but Shanklin did most of the talking.
 
@@ -489,8 +483,6 @@ Parr hefted his club, wondering if this would be an enemy. “Yes. They drove me
 帕尔掂了掂棍子，拿不准这是不是个敌人。“是。他们赶了我。我成了流犯里的流犯。”
 
 “呃。”对方似乎被这话弄糊涂了，仿佛这话讲的是一种过于复杂的处境。帕尔的眼睛渐渐适应了黑暗，看出这是个怪模怪样、浑身长毛的家伙，村里赶出来的退化流民之一。“呃，”问话的又应了一声，“你来我们这儿。营里添一口人。来。”
-
----
 
 ===Original===
 Among tall trees, thickly grown, lay a throng of sleepers. Parr’s companion led him there, and made an awkward gesture.
@@ -652,8 +644,6 @@ With one hand holding his half-smashed skull, he lifted the other in salute to P
 
 他一只手捂着半碎的脑壳，另一只手抬起来，向帕尔行了个礼。
 
----
-
 ===Original===
 It took time—several days—but Parr got over his first revulsion at the bestial traits of his new companions. After all, in shedding the wit and grace of man, they were recovering the honest simplicity of animals. For instance, Ling was not malicious about being displaced, as Shanklin had been. Too, there was much more real mutual helpfulness, if not so much talk about it. When one of the horde found a new crop of berries or roots or nuts, he set up a yell for his friends to come and share. A couple of oldsters, doddering and incompetent gargoyles, were fed and cared for by the younger beast-men. And all stood ready to obey Parr’s slightest word or gesture.
 
@@ -666,7 +656,7 @@ They paused for noonday lunch in a grove of ferny trees beyond the plain, then s
 ===Chinese===
 这需要时间——好几天——但帕尔终于克服了对新伙伴们兽形兽貌的最初反感。毕竟，他们在丢掉人的机智与体面的同时，也找回了几分动物的老实与单纯。比方说，林对于被取而代之毫无怨毒，不像尚克林那样。还有，这里互相帮衬是真帮衬，只是嘴上说得少。群伙里谁发现了一片新的浆果、块根或坚果，便扬声大喊，唤朋友们来分享。有两个老家伙，老态龙钟、笨手笨脚活像两个石雕怪像，年幼些的兽人自会喂他们、照料他们。至于帕尔，哪怕最轻微的一句话、一个手势，人人无不听命。
 
-就这样，尽管对他们来说是桩新鲜事，还是有几个跟他一道去探察这个世界的北极。路程不过十五英里，却要穿过几片只长草、不产粮的平原——那些地方从来不值得跋涉。帕尔点了林，还有一个自称鲁巴（Ruba）的、比较有心眼的货色。伊扎克（Izak）——就是帕尔被人村落放逐那夜最初接待并给他引路的那个性情温和的——也央求同去。另有几个本想入伙，怎奈腿脚退化，走不动远路。于是四个鱼贯而行——帕尔领头，其后是大个子林，再后鲁巴，最后伊扎克。每人用藤索背着一个叶片包的果子和一只解渴的瓜。他们还带着棍子。
+就这样，尽管对他们来说是桩新鲜事，还是有几个跟他一道去探察这个世界的北极。路程不过十五英里，却要穿过几片只长草、不产粮的平原——那些地方从来不值得跋涉。帕尔点了林，还有一个自称鲁巴（Ruba）的、比较有心眼的货色。伊扎克（Izak）——就是帕尔被人类村落放逐那夜最初接待并给他引路的那个性情温和的——也央求同去。另有几个本想入伙，怎奈腿脚退化，走不动远路。于是四个鱼贯而行——帕尔领头，其后是大个子林，再后鲁巴，最后伊扎克。每人用藤索背着一个叶片包的果子和一只解渴的瓜。他们还带着棍子。
 
 平原上青草茂密，齐到林那多节的膝盖。不时有小动物蹦跳着或急窜着躲开。兽人们抄起石头就扔，直到帕尔喝止——他不禁暗想，那些逃窜的小东西从前是不是也是人。烈日晒得他在板甲之下汗如雨下，可就是把整个太阳系给他，他也不肯把甲脱下来。
 
@@ -793,8 +783,6 @@ The big panel or rock, that had been half-open, was closed. As for the wheel, it
 “什么为什么？”伊扎克问，一头雾水。
 
 “是啊，什么为什么？”帕尔重复道，“我只能瞎猜，伊扎克，而最近我猜的没一样值钱。回家吧，对咱们的邻居们留点神。”
-
----
 
 ===Original===
 The Martians had come again—the same space-patroller, repaired, and twice as many hands and a new skipper. They carried no Terrestrial exile—for once their errand was different.
@@ -1070,8 +1058,6 @@ They tramped away into the gloom, with querulous backward looks. Parr took a lon
 
 “这话好！”林说。
 
----
-
 ===Original===
 They went to the other side of the little spinning world, and there nobody bothered them. Time and space were relative, as once Einstein remarked to illustrate a rather different situation; anyway, the village under Varina Pemberton numbered only eight men—Parr and Ling could avoid that many easily on a world with nearly nine hundred square miles of brush, rock and gully.
 
@@ -1192,8 +1178,6 @@ Parr turned and looked at Ling. So that was it! Day by day, the change had not b
 
 “别站着挠头琢磨了，帕尔，”萨多催他，“细说起来话长，咱们没工夫。你说过要帮彭伯顿小姐解围的。走。”
 
----
-
 ===Original===
 It was like the television thrillers, after all, Parr reflected. But Sadau was right on one count—Parr didn’t quite fill the role of the space-hero. He had neither the close-clipped moustache nor the gleaming top boots. But he did have the regulation deep, unfathomable eyes and the murderous impulse.
 
@@ -1231,8 +1215,6 @@ The handsome fellow in uniform chuckled. “We weren’t late, at least. We’ve
 可瓦莉娜·彭伯顿并没演女主角那出戏。她没有扑上去拥抱，而是把两只纤手往腰上一叉。她开口了，话音带着酸味：“沃罗尔上尉（Captain Worrall），你来得可真够晚的。我那部分活儿，几个星期前就干完了。”
 
 那位穿制服的俊俏汉子呵呵一笑。“至少我们没迟到。我们在这儿潜伏有些时候了——几个钟头前就看清了我替他打掉刀的那位打的什么主意。不过我们也瞧见了这几位，”他朝帕尔点点头，“他们摸上来的架势那么正经八百，我不忍心搅了他们的营救。”
-
----
 
 ===Original===
 Other uniformed men—hands of the Terrestrial Space Fleet—were coming into view from among the boughs. They, too, were armed. Ling walked across to Parr, a struggling captive under each arm.

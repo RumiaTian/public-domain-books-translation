@@ -22,7 +22,7 @@ Once he nearly got me. It was early in the morning, and the Folk were not yet up
 He kept me there half a day before he gave up. After that, when Lop-Ear and I were reasonably sure of gaining the double-cave, we did not retreat up the cliff to our own cave when Red-Eye came upon the scene. All we did was to keep an eye on him and see that he did not cut across our line of retreat.
 
 ===Chinese===
-虽说红眼若当着众人的面把垂耳和我撕成碎片，别的族人也不会来救，但他们到底是同情我们的。也许那不是同情，只是他们表达对红眼的憎恨的方式；无论如何，他一靠近，他们总向我们报警。在森林里、在饮水处、在洞前空地上，他们警觉得很快。这样，在同返祖的红眼的世仇里，我们就有了许多双眼睛的优势。
+虽说红眼若当着众人的面把垂耳和我撕成碎片，别的族人也不会来救，但他们到底是同情我们的。也许那不是同情，只是他们表达对红眼的憎恨的方式；无论如何，他一靠近，他们总向我们报警。在森林里、在饮水处、在洞前空地上，他们警觉得很快。这样，在同红眼——那个返祖者——的世仇里，我们就有了许多双眼睛的优势。
 
 有一回他差点得手。那是一清早，族人还没起床。突袭是全面的。我上崖回洞的路被切断了。不等我明白过来，我已冲进了那个双洞——多年前垂耳头一回甩掉我的地方，也是老剑齿虎追那两个族人时碰得头破血流的地方。等我穿过两洞之间的通道，却发现红眼没有跟进来。下一刻他从外面冲进了洞。我又从通道滑回去，他冲出去、绕一圈、再朝我冲进来。我不过是把穿通道的把戏又演了一遍。
 
@@ -64,7 +64,7 @@ There was nothing long-continued about these rhythms that we struck. A rhythm wa
 In the intervals of pandemonium, each chattered, cut up, hooted, screeched, and danced, himself sufficient unto himself, filled with his own ideas and volitions to the exclusion of all others, a veritable centre of the universe, divorced for the time being from any unanimity with the other universe-centres leaping and yelling around him. Then would come the rhythm—a clapping of hands; the beating of a stick upon a log; the example of one that leaped with repetitions; or the chanting of one that uttered, explosively and regularly, with inflection that rose and fell, “A-bang, a-bang! A-bang, a-bang!” One after another of the self-centred Folk would yield to it, and soon all would be dancing or chanting in chorus. “Ha-ah, ha-ah, ha-ah-ha!” was one of our favorite choruses, and another was, “Eh-wah, eh-wah, eh-wah-hah!”
 
 ===Chinese===
-这些嘻嘻会极好地说明了族人的没头没尾和没定性。我们本是因共同的愤怒和合作的冲动聚到一起，却被一个粗陋节奏的确立领进了忘却。我们爱群居、爱扎堆，这些又唱又笑的聚会满足了我们。在某种意义上，嘻嘻会是原始人议事会的雏形，也是后世人大国民议会和国际大会的雏形。但我们年轻世界的族人缺少言语，每当我们这样聚拢，便掀起一片巴别塔式的喧声，喧声之中升起节奏的一致——它自身之内，已含着日后艺术的要素。那是正在诞生的艺术。
+这些嘻嘻会极好地说明了族人的没头没尾和没定性。我们本是因共同的愤怒和合作的冲动聚到一起，却被一个粗陋节奏的确立领进了忘却。我们爱群居、爱扎堆，这些又唱又笑的聚会满足了我们。在某种意义上，嘻嘻会是原始人议事会的雏形，也是后世人类大型国民议会和国际大会的雏形。但我们年轻世界的族人缺少言语，每当我们这样聚拢，便掀起一片巴别塔式的喧声，喧声之中升起节奏的一致——它自身之内，已含着日后艺术的要素。那是正在诞生的艺术。
 
 我们敲出的这些节奏没有长性。一个节奏很快就丢了，大乱接着统治，直到我们找回旧节奏或敲出新节奏。有时六七个节奏同时开敲，每个节奏后面都有一群人拼命想把别的节奏压下去。
 
@@ -78,7 +78,7 @@ We were afraid only of the dark. We had no germs of religion, no conceptions of 
 Possibly it was out of this fear of the real denizens of the dark that the fear of the unreal denizens was later to develop and to culminate in a whole and mighty unseen world. As imagination grew it is likely that the fear of death increased until the Folk that were to come projected this fear into the dark and peopled it with spirits. I think the Fire People had already begun to be afraid of the dark in this fashion; but the reasons we Folk had for breaking up our hee-hee councils and fleeing to our holes were old Saber-Tooth, the lions and the jackals, the wild dogs and the wolves, and all the hungry, meat-eating breeds.
 
 ===Chinese===
-就这样，我们疯狂地又蹦又晃、东倒西歪，在太古世界晦暗的暮色里又唱又跳，引人忘却，求得分群一致，把自己撩拨进一场感官的迷狂。就这样，我们对红眼的怒火被艺术抚平了，我们喊着嘻嘻会狂野的合唱，直到黑夜用它恐怖提醒我们，我们才悄悄爬回岩里的洞，彼此轻声呼唤着，星星出来，黑暗落定。
+就这样，我们疯狂地又蹦又晃、东倒西歪，在太古世界晦暗的暮色里又唱又跳，引人忘却，求得群体一致，把自己撩拨进一场感官的迷狂。就这样，我们对红眼的怒火被艺术抚平了，我们喊着嘻嘻会狂野的合唱，直到黑夜用它的恐怖提醒我们，我们才悄悄爬回岩里的洞，彼此轻声呼唤着，星星出来，黑暗落定。
 
 我们只怕黑。我们没有宗教的胚芽，没有看不见的世界的观念。我们只知道真实的世界，我们怕的东西也都是真实的东西：具体的危险，食肉的、有血有肉的野兽。正是它们让我们怕黑，因为黑夜是猎兽的时辰。一到那时它们便出巢，从潜藏无形的黑暗里朝人扑来。
 

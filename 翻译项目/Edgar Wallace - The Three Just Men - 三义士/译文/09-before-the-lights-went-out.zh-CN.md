@@ -19,7 +19,7 @@ Mirabelle was not especially happy. Her partner was the most correct of dancers,
 ===Chinese===
 「咱们坐下歇歇，好不好？」她恳求道。「我热得很。」
 
-「尊贵的女士可愿移步到小厅里去？」他问。「那边凉快些，椅子也舒服。」
+「雍容的小姐可愿移步到小厅里去？」他问。「那边凉快些，椅子也舒服。」
 
 ===Original===
 She looked at him oddly.
@@ -31,7 +31,7 @@ She looked at him oddly.
 ===Chinese===
 她古怪地看了他一眼。
 
-「『尊贵的女士』是德国人的说法——您怎么用起它来了，埃文顿勋爵（Lord Evington）？我觉得这说法很动听。」她连忙向他保证。
+「『雍容的小姐』是德国人的说法——您怎么用起它来了，埃文顿勋爵（Lord Evington）？我觉得这说法很动听。」她连忙向他保证。
 
 「我在德国住了许多年，」格瑟先生说，「我不喜欢德国人——他们太蠢。」
 

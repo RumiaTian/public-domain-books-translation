@@ -5,7 +5,7 @@ When Alveric came to the enchanted wood the light in which Elfland glowed had ne
 A line of pine trees up which ivy climbed, as high as their lowering black foliage, stood like sentinels at the edge of the wood. The silver spires were shining as though it were they that made all this azure glow in which Elfland swam. And Alveric having by now come far into Elfland, and being now before its capital palace, and knowing that Elfland guarded its mysteries well, drew his father’s sword before he entered the wood. The other still hung on his back, slung in its new scabbard over his left shoulder.
 
 ===Chinese===
-待阿尔韦里克（Alveric）来到那片施过魔法的森林，精灵国所辉映的那片光既未增长也未衰减；他看出那光并非源于照亮我们所知之原野的任何辉芒——除非那些美妙时刻中游移的光，那些偶尔使我们原野为之惊异、一来即逝的光，是由于某种魔法上一时的失序，才迷走入精灵国边境之内的。那施过魔法的白昼之光，既非日所为，也非月所为。
+待阿尔韦里克来到那片施过魔法的森林，精灵国所辉映的那片光既未增长也未衰减；他看出那光并非源于照亮我们所知之原野的任何辉芒——除非那些美妙时刻中游移的光，那些偶尔使我们原野为之惊异、一来即逝的光，是由于某种魔法上一时的失序，才迷走入精灵国边境之内的。那施过魔法的白昼之光，既非日所为，也非月所为。
 一排松树挺立在林缘，有如哨兵一般；常春藤攀缘其上，直攀到它们那低垂的黑色枝叶那么高。银色的尖塔熠熠生辉，仿佛正是它们成就了精灵国沐浴其中的那全部蔚蓝的辉光。阿尔韦里克此时已深入精灵国，立于其主宫殿之前，深知精灵国对其奥秘守护甚严，故在入林之前便拔出了他父亲的那柄剑。另一柄剑仍挂在他背上，装在新制的剑鞘里，斜悬于他左肩之上。
 
 ===Original===
@@ -22,14 +22,14 @@ He had not gone many paces when he heard behind him a sound like a faint breeze 
 
 ===Chinese===
 于是他将父亲的剑还入身侧的鞘中，越过肩头抽出另一柄，径直走向那株挪动过的树，趁常春藤向他扑来时一挥：那常春藤便一下子全部跌落地上，并非失了性命，却成了一堆寻常的常春藤。接着他朝那株树干砍了一记，飞出一片木屑，并不比寻常刀剑所能削下的更大，然而整株树都战栗了一下；随着那一阵战栗，那株松树素来带着的一股凶险之气顿时消失，它便立在那里，成了一株寻常的、被剥夺了魔法的树。于是他提剑前行，穿过森林。
-他没走几步，便听见身后一阵声响，犹如树梢上一缕微弱的轻风，然而那林中根本没有一丝风。他便回头一望，看见那些松树正尾随而来。它们缓缓地追着他，与他的剑远远地保持着距离，但从左右两翼却向他逼近，使他看出自己正渐渐被一弯新月亮所合围，那新月愈挤愈厚，一路挤入它所遇见的那些树丛之中，不久便要将他碾死。阿尔韦里克立刻看出：回头是必死之途，便决意径直前行，主要倚仗脚力；因为他那敏锐的感知已察觉到，操纵这片森林的那魔法有些迟缓之处，仿佛那施法之人已经年迈，或已厌倦了魔法，或正被别的事所打断。于是他径直向前，路上一株树也不放过，无论是施过魔法的还是未施过魔法的，都给以他的魔法之剑一击；而那金属中从太阳的另一面流淌而来的符文，比森林里所有的咒法都更为强盛。那些树干带着阴森之气的巨大橡树，在阿尔韦里克挥动那柄魔法之剑一闪而过之时，都颓然垂头，尽失其魔法。他的脚步快过那些笨拙的松树。不久他便在那片诡谲可怖的森林里留下了一条全然失去魔法的树的尾迹——那些树立在那里，如今连一丝浪漫或神秘的影子都不剩了。
+他没走几步，便听见身后一阵声响，犹如树梢上一缕微弱的轻风，然而那林中根本没有一丝风。他便回头一望，看见那些松树正尾随而来。它们缓缓地追着他，与他的剑远远地保持着距离，但从左右两翼却向他逼近，使他看出自己正渐渐被一弯新月所合围，那新月愈挤愈厚，一路挤入它所遇见的那些树丛之中，不久便要将他碾死。阿尔韦里克立刻看出：回头是必死之途，便决意径直前行，主要倚仗脚力；因为他那敏锐的感知已察觉到，操纵这片森林的那魔法有些迟缓之处，仿佛那施法之人已经年迈，或已厌倦了魔法，或正被别的事所打断。于是他径直向前，路上一株树也不放过，无论是施过魔法的还是未施过魔法的，都给以他的魔法之剑一击；而那金属中从太阳的另一面流淌而来的符文，比森林里所有的咒法都更为强盛。那些树干带着阴森之气的巨大橡树，在阿尔韦里克挥动那柄魔法之剑一闪而过之时，都颓然垂头，尽失其魔法。他的脚步快过那些笨拙的松树。不久他便在那片诡谲可怖的森林里留下了一条全然失去魔法的树的尾迹——那些树立在那里，如今连一丝浪漫或神秘的影子都不剩了。
 
 ===Original===
 And all of a sudden he came from the gloom of the wood to the emerald glory of the Elf King’s lawns. Again, we have hints of such things here. Imagine lawns of ours just emerging from night, flashing early lights from their dewdrops when all the stars have gone; bordered with flowers that just begin to appear, their gentle colours all coming back after night; untrodden by any feet except the tiniest and wildest; shut off from the wind and the world by trees in whose fronds is still darkness: picture these waiting for the birds to sing; there is almost a hint there sometimes of the glow of the lawns of Elfland; but then it passes so quickly that we can never be sure. More beautiful than aught our wonder guesses, more than our hearts have hoped, were the dewdrop lights and twilights in which these lawns glowed and shone. And we have another thing by which to hint of them, those seaweeds or sea-mosses that drape Mediterranean rocks and shine out of blue-green water for gazers from dizzy cliffs: more like sea-floors were these lawns than like any land of ours, for the air of Elfland is thus deep and blue.
 At the beauty of these lawns Alveric stood gazing as they shone through twilight and dew, surrounded by the mauve and ruddy glory of the massed flowers of Elfland, beside which our sunsets pale and our orchids droop; and beyond them lay like night the magical wood. And jutting from that wood, with glittering portals all open wide to the lawns, with windows more blue than our sky on summer’s nights; as though built of starlight; shone that palace that may be only told of in song.
 
 ===Chinese===
-蓦地，他从那森林的幽暗之中走了出来，来到精灵国王那些草坪的翡翠般的辉煌之中。再说一遍，我们在此世也有这类事物的暗示。试想我们人间的一片草坪刚刚从夜色中显现，群星俱已隐去，露珠上闪着清晨的光；边上正当初绽的花朵，它们柔和的颜色在夜后一点点地归来；除了最微小最野的那些足印之外，未被任何脚步踏过；被一些树隔绝于风与世界之外，那些树的枝叶之间尚存着黑暗：请想象这般景象正等着鸟儿来啼唱；那里面有时几乎有一点精灵国草坪那种辉光的暗示；但随即逝去得那样快，使我们永难确信。比我们所能猜想的一切更美，比我们心头所盼望的一切更多，那些露珠之光与暮色之光，正是这片草坪在其中熠熠生辉的光。我们还有另一桩可以借以暗示它们的事物：那些披挂在地中海礁石上的海草或海苔，从蓝绿色的水里向悬崖上头晕眩的凝望者闪出光来：这片草坪与其说像我们人世的任何一片陆地，不如说更像海底，因为精灵国的空气便是这样深邃，这样蓝。
+蓦地，他从那森林的幽暗之中走了出来，来到精灵国王那些草坪的翡翠般的辉煌之中。再说一遍，我们在此世也有这类事物的暗示。试想我们人间的一片草坪刚刚从夜色中显现，群星俱已隐去，露珠上闪着清晨的光；边上正当初绽的花朵，它们柔和的颜色在夜后一点点地归来；除了最微小最野的那些足印之外，未被任何脚步踏过；被一些树隔绝于风与世界之外，那些树的枝叶之间尚存着黑暗：请想象这般景象正等着鸟儿来啼唱；那里面有时几乎有一点精灵国草坪那种辉光的暗示；但随即逝去得那样快，使我们永难确信。比我们所能猜想的一切更美，比我们心头所盼望的一切更多，那些露珠之光与暮色之光，正是这片草坪在其中熠熠生辉的光。我们还有另一桩可以借以暗示它们的事物：那些披挂在地中海礁石上的海草或海苔，从蓝绿色的水里向高耸令人晕眩的悬崖上的凝望者闪出光来：这片草坪与其说像我们人世的任何一片陆地，不如说更像海底，因为精灵国的空气便是这样深邃，这样蓝。
 阿尔韦里克为这片草坪之美所摄，伫立凝望，看它们在暮色与露水之间熠熠生辉；四周是精灵国成簇花朵那锦葵色与火红色相间的辉煌，与之相比，我们人世的落日黯然失色，我们的兰花也低垂了头；而在它们的那一边，那片施过魔法的森林如夜色般横陈。从那森林中突兀而出，闪闪发光的大门一齐向草坪敞开，窗户比我们夏夜的星空更蓝；仿佛以星光筑就；那座只能在歌谣中被传唱的宫殿，便如此熠熠生辉。
 
 ===Original===
@@ -42,7 +42,7 @@ And Alveric gazed in her eyes all speechless and powerless still: it was indeed 
 正当阿尔韦里克手提其剑立于林缘，几乎屏住了呼吸，双目越过草坪凝望着精灵国最盛的辉煌之际；只从其中一道门里，单独走出了精灵国王的女儿。她耀眼地走到草坪之上，未曾看见阿尔韦里克。她的双足拂过露水与沉甸甸的空气，又轻轻地在翡翠般的草上按了一瞬，那草便弯下又挺起，一如我们的蓝铃花，当蓝色的蝴蝶落在上面又飞离之时，沿着白垩的丘陵无拘无束地游荡。
 她走过之际，他不曾呼吸，也不曾动弹；纵然那些松树仍在追他，他也不能动弹了——然而那些松树已留在森林之中，不敢触碰那些草坪。
 她戴着一顶王冠，仿佛是以巨大的淡色蓝宝石雕琢而成；她在那些草坪与花园之上闪耀，犹如一道黎明出乎意料地从漫长的夜里，来到某颗比我们更近太阳的行星之上。当她从阿尔韦里克身畔经过时，忽然回过头来；她的双目微微一奇地睁大了。她从未见过来自我们所知之原野的男人。
-而阿尔韦里克凝视着她的双眼，仍然一言不能发，一动不能动：那果然是莉拉泽尔（Lirazel）公主，带着她那一份美丽。继而他又看出，她的王冠并非蓝宝石所制，而是冰。
+而阿尔韦里克凝视着她的双眼，仍然一言不能发，一动不能动：那果然是莉拉泽尔公主，带着她那一份美丽。继而他又看出，她的王冠并非蓝宝石所制，而是冰。
 
 ===Original===
 “Who are you?” she said. And her voice had the music that, of earthly things, was most like ice in thousands of broken pieces rocked by a wind of spring upon lakes in some northern country.
@@ -54,7 +54,7 @@ And when he saw her sigh for the fields we know he told her somewhat of that lan
 「你是谁？」她说。她的声音里有一种乐音，在人世万物之中，最像北方某国湖泊之上、被一阵春风摇动的成千块碎冰所发之声。
 他便说：「我从那片被绘入地图、为人所知的原野上来。」
 于是她为那片原野叹息了片刻，因为她曾听说，那里的生命如何美丽地逝去，那里的原野上又如何总有年轻的一代代相继而生；她便想起了更迭的四季、孩童与年岁——这些都是精灵国的吟游诗人们在讲述人世时所曾歌咏过的。
-当他看见她为我们所知的原野而叹息，他便对她略略讲了一些他所从来的那片土地。她又进一步相问，不久他便给她讲起了他的家园与厄尔之谷（the Vale of Erl）的故事。她听得惊奇，又问了他许多；于是他便把他人世所知的一切都告诉了她，并不敢妄凭自己区区二十年里亲眼所见，便来讲述人世的故事，而是讲述那些关于兽与人之道的传说与寓言——那些是厄尔之民从漫长的岁月里抽引出来的，也是他们的老人在傍晚的炉火旁、当孩子们问起久远以前发生过什么之时所讲的。就这样，在那片草坪的边上——草坪那不可思议的辉煌由我们所从未见过的花朵镶成框，他们身后便是那片施过魔法的森林，那座只能在歌谣中传唱的宫殿在近处熠熠生辉——他们谈论起老翁老妪那朴素的智慧，讲起收获与玫瑰、五月花的绽放，讲起园中何时下种，野生的兽类又知道些什么；如何医病，如何播种，如何苫屋顶，以及那些风，在怎样的季节里，吹过我们所知的原野。
+当他看见她为我们所知的原野而叹息，他便对她略略讲了一些他所从来的那片土地。她又进一步相问，不久他便给她讲起了他的家园与厄尔之谷的故事。她听得惊奇，又问了他许多；于是他便把他人世所知的一切都告诉了她，并不敢妄凭自己区区二十年里亲眼所见，便来讲述人世的故事，而是讲述那些关于兽与人之道的传说与寓言——那些是厄尔之民从漫长的岁月里抽引出来的，也是他们的老人在傍晚的炉火旁、当孩子们问起久远以前发生过什么之时所讲的。就这样，在那片草坪的边上——草坪那不可思议的辉煌由我们所从未见过的花朵镶成框，他们身后便是那片施过魔法的森林，那座只能在歌谣中传唱的宫殿在近处熠熠生辉——他们谈论起老翁老妪那朴素的智慧，讲起收获与玫瑰、五月花的绽放，讲起园中何时下种，野生的兽类又知道些什么；如何医病，如何播种，如何苫屋顶，以及那些风，在怎样的季节里，吹过我们所知的原野。
 
 ===Original===
 And then there appeared those knights who guard that palace lest any should come through the enchanted wood. Four of them they came shining over the lawns in armour, their faces not to be seen. In all the enchanted centuries of their lives they had not dared to dream of the princess: they had never bared their faces when they knelt armed before her. Yet they had sworn an oath of dreadful words that no man else should ever speak with her, if one should come through the enchanted wood. With this oath now on their lips they marched towards Alveric.
@@ -70,7 +70,7 @@ As the first knight struck, Alveric parried, and stopped the blow, but there cam
 But as Alveric continued to parry the swift blows of the guard, that sword that was kin to the lightning grew weary of these defences, for it had in its essence speed and desperate journeys; and, lifting Alveric’s hand along with it, it swept blows at the elvish knights, and the armour of Elfland could not hold it out. Thick and curious blood began to pour through rifts in the armour, and soon of that glittering company two were fallen; and Alveric, encouraged by the zeal of his sword fought cheerily and soon overthrew another, so that only he and one of the guard remained, who seemed to have some stronger magic about him than had been given to his fallen comrades. And so it was, for when the Elf King had first enchanted the guard he had charmed this elvish soldier first of all, while all the wonder of his runes were new; and the soldier and his armour and his sword had something still of this early magic about them, more potent than any inspirations of wizardry that had come later from his master’s mind. Yet this knight, as Alveric soon was able to feel along his arm and his sword, had none of those three master runes of which the old witch had spoken when she made the sword on her hill; for these were preserved unuttered by the King of Elfland himself, with which to hedge his own presence. To have known of their existence she must have flown by broom to Elfland and spoken secretly alone with the King.
 
 ===Chinese===
-然而随着阿尔韦里克继续招架卫队那疾风般的劈砍，那柄与闪电同宗的剑渐渐厌倦了这些防御，因为它的本性里便是速度与孤注一掷的远行；于是它带动阿尔韦里克的手，一并向那些精灵骑士劈去，精灵国的盔甲竟抵挡不住。又浓又奇的血开始顺着盔甲的裂缝涌出，不久那一队闪闪发光的人中便倒下了两个；阿尔韦里克受他剑之锐气所鼓舞，斗得兴起，不多时又打翻了一个，于是场上只剩他与卫队中的一人相对，而此人似乎周身带着一股比他那几位倒下的同袍更强的魔法。事实也确乎如此，因为精灵国王当初为卫队施法之时，最先施法的便是这位精灵兵士，那时他全部符文的奇能尚是新的；所以这兵士、他的盔甲与他的剑，都还带着些许这种早期魔法的余韵，比日后从他主人心智中所生出的任何巫术灵感都更为强盛。然而这一位骑士——阿尔韦里克不久便顺着臂与剑感觉出来——并不具备那三道主符文（master-runes），就是那位老女巫在山上铸剑之时所说的那三道；因为这三道为精灵国王亲自秘而不宣，留作拱卫他自身圣容之用。她若要知晓这三道的存在，非得乘扫帚飞到精灵国，与国王单独密谈不可。
+然而随着阿尔韦里克继续招架卫队那疾风般的劈砍，那柄与闪电同宗的剑渐渐厌倦了这些防御，因为它的本性里便是速度与孤注一掷的远行；于是它带动阿尔韦里克的手，一并向那些精灵骑士劈去，精灵国的盔甲竟抵挡不住。又浓又奇的血开始顺着盔甲的裂缝涌出，不久那一队闪闪发光的人中便倒下了两个；阿尔韦里克受他剑之锐气所鼓舞，斗得兴起，不多时又打翻了一个，于是场上只剩他与卫队中的一人相对，而此人似乎周身带着一股比他那几位倒下的同袍更强的魔法。事实也确乎如此，因为精灵国王当初为卫队施法之时，最先施法的便是这位精灵兵士，那时他全部符文的奇能尚是新的；所以这兵士、他的盔甲与他的剑，都还带着些许这种早期魔法的余韵，比日后从他主人心智中所生出的任何巫术灵感都更为强盛。然而这一位骑士——阿尔韦里克不久便顺着臂与剑感觉出来——并不具备那三道主符文，就是那位老女巫在山上铸剑之时所说的那三道；因为这三道为精灵国王亲自秘而不宣，留作拱卫他自身圣容之用。她若要知晓这三道的存在，非得乘扫帚飞到精灵国，与国王单独密谈不可。
 
 ===Original===
 And the sword that had visited Earth from so far away smote like the falling of thunderbolts; and green sparks rose from the armour, and crimson as sword met sword; and thick elvish blood moved slowly, from wide slits, down the cuirass; and Lirazel gazed in awe and wonder and love; and the combatants edged away fighting into the forest; and branches fell on them hacked off by their fight; and the runes in Alveric’s far-travelled sword exulted, and roared at the elf-knight; until in the dark of the wood, amongst branches severed from disenchanted trees, with a blow like that of a thunderbolt riving an oak tree, Alveric slew him.
@@ -80,7 +80,7 @@ At that crash, and at that silence, Lirazel ran to his side.
 And she said: “To the fields you know.”
 
 ===Chinese===
-那柄自极远之地降临过人世的剑，劈下时如同雷石（thunderbolt）之落；绿色的火星从盔甲上腾起，剑与剑相交之时又有绯红之火；又浓的精灵之血从宽宽的裂缝里缓缓流下胸甲；莉拉泽尔怀着敬畏、惊奇与爱意凝望着；两个交锋之人一边厮杀一边挪进了森林；被他们的争斗斫断的树枝纷纷落在他们身上；阿尔韦里克那柄远行之剑中的符文欢腾起来，朝着那精灵骑士怒吼；直到森林的幽暗之中，在被剥夺了魔法的树所斫断的枝丫之间，阿尔韦里克以一记如雷石劈开橡树般的猛击，将他诛杀。
+那柄自极远之地降临过人世的剑，劈下时如同雷石之落；绿色的火星从盔甲上腾起，剑与剑相交之时又有绯红之火；又浓的精灵之血从宽宽的裂缝里缓缓流下胸甲；莉拉泽尔怀着敬畏、惊奇与爱意凝望着；两个交锋之人一边厮杀一边挪进了森林；被他们的争斗斫断的树枝纷纷落在他们身上；阿尔韦里克那柄远行之剑中的符文欢腾起来，朝着那精灵骑士怒吼；直到森林的幽暗之中，在被剥夺了魔法的树所斫断的枝丫之间，阿尔韦里克以一记如雷石劈开橡树般的猛击，将他诛杀。
 听见那一声巨响，又随之而来的那一片寂静，莉拉泽尔奔到了他的身侧。
 「快！」她说，「因为我父亲有三道符文……」她不敢把它们说出来。
 「往何处去？」阿尔韦里克说。

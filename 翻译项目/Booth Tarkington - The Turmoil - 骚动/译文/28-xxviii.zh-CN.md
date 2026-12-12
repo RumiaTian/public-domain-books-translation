@@ -146,7 +146,8 @@ Bibbs﻿—whiter than when he came from the sanitarium﻿—opened the door. He
 She heard his door close as she and Mrs. Sheridan reached the top of the stairs, and she glanced over her shoulder quickly, but Bibbs was not following; he had gone back into his room.
 
 ===Chinese===
-“要我说呀，”她说，“这事不该容它再往下去了。太缺德！我心疼可怜的比布斯，我不忍看他叫人耍成这样，也不忍看一家人叫人耍成这样！我心疼可怜的比布斯，可他自己只要肯停一分钟想一想，也不能不明白，*随便哪一个*姑娘都不会轻易爱上他这样的男人。兴许他近来齐整些了，可他*从前*那副样子你是知道的——一个裹在好衣裳里的长白布条儿。姑娘家喜欢男人身上有点儿*分量*——横竖得有那么点儿闯劲儿！从前谁也没拿正眼瞧过可怜的比布斯，她也没有——不，*先生*！不先试过罗斯科和吉姆两个，她才不稀罕！非到她和她娘家走投无路了，她才——”
+
+“要我说呀，”她说，“这事不该容它再往下去了。太缺德！我心疼可怜的比布斯，我不忍看他叫人耍成这样，也不忍看一家人叫人耍成这样！我心疼可怜的比布斯，可他自己只要肯停一分钟想一想，也不能不明白，*随便哪一个*姑娘都不会轻易爱上他这样的男人。兴许他近来齐整些了，可他*从前*那副样子你是知道的——一个裹在好衣裳里的长白布条儿。姑娘家喜欢男人身上有点儿*分量*——横竖得有那么点儿闯劲儿！从前谁也没拿正眼瞧过可怜的比布斯，她也没有——不，*绝没有*！不先试过罗斯科和吉姆两个，她才不稀罕！非到她和她娘家走投无路了，她才——”
 
 比布斯——比他从疗养院出来那会儿还要白——开了门。他跨过门槛，立定望着她。两个女人都尖叫起来。
 
@@ -218,13 +219,14 @@ Mrs. Sheridan went nervously to the door and stood there, looking toward the st
 Sheridan interrupted her with a hooting laugh. “She don’t!” he said. “You’re barkin’ up the wrong tree, Sibyl. She ain’t that kind of a girl.”
 
 ===Chinese===
+
 “呃，我——我倒有点儿巴望你压根儿没提这事，西比尔。我知道你的本意是一片好意，可我不信要是——”
 
 “谢里丹老太太，你总不见得*愿意*要那样一个姑娘进门吧？哎呀，她——”
 
 “我不知道，我不知道，”这位心乱的女人颤声说。“他要是喜欢她，就这么给搅了，似乎有点儿可惜。他那么古怪，又从来没享过多少乐子。再说，我瞧原先那个样子，他倒更有可能肯依爸爸的心愿行事。她要是肯嫁给他——”
 
-谢里丹一声嗤笑，打断了她。“她才不肯！你攀错树了，西比尔。她不是那种姑娘。”
+谢里丹一声嗤笑，打断了她。“她才不肯！你打错算盘了，西比尔。她不是那种姑娘。”
 
 ===Original===
 “But, father Sheridan, didn’t she﻿—”

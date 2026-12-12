@@ -70,8 +70,6 @@ Into the stratosphere, with the speed steadily and carefully increasing, the shi
 
 “喏，就在那儿——地球种种祸患的老巢，”他说。
 
----
-
 ===Original===
 “What’s that lump traveling along between us and Mars?” was Bull Mike’s question.
 
@@ -157,8 +155,6 @@ Neil was at the television. Suddenly he started violently and gestured to his co
 “那才不是陆军的船！”宿祢一见图像便断言，“瞧它船壳的线条，看它侧面那徽记——*那是一艘带武装的火星侦察船！*”
 
 “你说得对，”尼尔道，“它差不多已经压到咱们头顶上了。快溜吧。”
-
----
 
 ===Original===
 Sukune jumped to the control board and began to strike a combination of keys. As quickly as possible he turned the nose of their ship back toward Earth. A glance through a port showed the Martian already within sight of the naked eye.
@@ -312,8 +308,6 @@ By the same token, the dancers and hammerers were so dynamically done as to seem
 
 同样地，那些舞者和抡锤者也画得动感十足，仿佛就在我眼前半动半停。画家的功力扎实，仅此可见一斑。然而，钉在十字架上的囚徒通体清晰，这些家伙却通体是雾。没有轮廓，没有棱角，没有肌肉——他们的五官眉目，看不见也辨不出。我甚至说不准他们有没有头发。仿佛在那四合的昏暝之中，每一个都被一束光挑亮；那光勾出了形体，却闪烁模糊；那光里也绝对没有半分温暖或诚实的成分。
 
----
-
 ===Original===
 
 “Hold on, there!” came a sharp challenge from the stairs behind and below me. “What are you doing? And what’s that picture doing?”
@@ -352,7 +346,7 @@ No signature or other clue to the artist’s identity.
 
 他摇了摇头。“哦，没有，先生。一个钟头前他还在后门口，胳膊底下夹着那块破烂货。争吵的话我听见了几句。他出口伤人，人家叫他带着他的画滚蛋。可他准是想法子混了进来，自己把它挂上了。”他小心翼翼地凑近那幅画，活像防着那些粉红舞者会朝他扑出来似的，指了指画框的下沿。“要是正经的馆藏品，这里本该有一块铭牌，写着画家的姓名和画题。”
 
-我也凑上前去。果然如警卫所说，没有铭牌。但在画布左下角，有几个张牙舞爪的大写字母，暗底上一道浅色的颜料，拼出 **各各他（Golgotha）** 一词。字母底下，还有一行小得勉强能认的字迹：
+我也凑上前去。果然如警卫所说，没有铭牌。但在画布左下角，有几个张牙舞爪的大写字母，暗底上一道浅色的颜料，拼出 各各他（Golgotha） 一词。字母底下，还有一行小得勉强能认的字迹：
 
 我出卖我的灵魂，为的是画一幅活的画。
 
@@ -385,8 +379,6 @@ And the upshot of it was, he smuggled me and the unwanted painting out of the Mu
 “是帮我自己个儿的忙，”我答道。“我家里正需要再添一幅画。”
 
 事情到头来是这样：他把我连同那幅没人要的画，偷偷摸摸送出了美术馆。怎么送出去的，姑且不谈。光是我已经说出来的这些，就够害他丢差事，也够叫我往后在那儿不受待见了。
-
----
 
 ===Original===
 
@@ -447,8 +439,6 @@ On the instant they were not there.
 这时他们已经把我团团围住，一只只橡皮似的手掌在我肩膀上、胳膊肘上、睡衣上衣上胡乱摸索。不等我把门锁拧开，他们就会把我拖倒在地。一阵撕扯肺腑的战栗攫住了我，倒像把他们从身上抖落了个干净。接着我绊在一张小桌上，全凭运气，那只手落处摸着一根竹手杖。我又喊叫起来，声嘶力竭，抡起手杖像使鞭子一样四面抽打。我的打击落在那些非人的凶徒身上，几乎不能伤他们分毫，可他们还是缩了回去，摇摇晃晃、连蹦带舞地退到一个安全的距离。我又一次觉出他们在笑，在嘲弄。眼下我是把他们打退了，可他们笃定，到头来我总逃不出他们的手心。正在这时，我那只空着乱摸的手按到了一个开关。门厅里霎时大放光明。
 
 一眨眼，他们没了。
-
----
 
 ===Original===
 
@@ -541,8 +531,6 @@ She was outlined against the rectangle of light from the hall. My assailants let
 门一下子开了；想必是我没锁门。“我来了，”传来她毫不畏惧的回答。
 
 走廊里那方亮光照出她的身形。袭击我的那些家伙放开我，朝她舞去。她倒抽一口气，却没有尖叫。我扶着墙跌跌撞撞往前挪，摸到了一个电灯开关，我们面前的客厅霎时亮堂起来。多尔比小姐和我奔到灯下，在那儿站定会合，就像石器时代的人想必曾在火堆旁站定，面对黑夜里的怪物。我看了看她；她还是一身齐全的衣裙，跟我送她回去时一样，显然一直没睡。胭脂在她苍白的脸颊上敷成平塌塌的两块，可她的目光平平稳稳。
-
----
 
 ===Original===
 
@@ -709,7 +697,7 @@ All at once I knew that I loved her.
 > 就像《仲夏夜之梦》（*A Midsummer Night’s Dream*）里的彼得·昆斯（Peter Quince）那样，我这篇开场白也如一匹未驯的劣马驹，撒开蹄子不知收束。但愿我的读者们能像忒修斯公爵（Duke Theseus）那样，由此确信我的诚意。
 > 谨此署名，
 
- **吉尔伯特·康纳特（Gilbert Connatt）**
+ 吉尔伯特·康纳特（Gilbert Connatt）
 > 纽约市
 
  1938 年 8 月 1 日
@@ -728,11 +716,11 @@ All at once I knew that I loved her.
 > 我们，以下署名诸人，已读毕吉尔伯特·康纳特所附的陈述，兹声明其所记实质属实。
 > 谨此署名，
 
- **西格丽德·霍尔加（Sigrid Holgar）**
+ 西格丽德·霍尔加（Sigrid Holgar）
 
- **基思·希拉里·普瑟文特（Keith Hilary Pursuivant）**
+ 基思·希拉里·普瑟文特（Keith Hilary Pursuivant）
 
- **雅各布·A·斯威茨（Jacob A. Switz）**
+ 雅各布·A·斯威茨（Jacob A. Switz）
 
 ## I The Sacrifice / 一 献祭
 
@@ -766,7 +754,7 @@ These two men had reared her from babyhood, here in this low, spacious manor of 
 
 他左手边的一只凳子上，蹲着他那身躯庞大的儿子拉吕（Larue）。拉吕的身体是一堆看着松软的圆球和气囊——好大一副肚皮，膝盖滚圆的短腿，虚胖的手，夹在肥肩之间一颗粗大的秃头。他那身白亚麻衣裳只比皮肤白上一色，松垮的、褪成粉色的嘴唇动个不停。有一回埃涅德听见他自言自语，离得近，字字听得真切。他翻来覆去说的是：“我要杀了你。我要杀了你。我要杀了你。”
 
-从襁褓时起，把她抚养长大的就是这两个男人，就在欧扎克（Ozark）乡间这座低矮宽敞的砖木庄园里。十六八年前，这一带还有印第安人，如今已走得干干净净，寥寥几户拓荒者也都在偏远的田庄上。曼迪弗一家只同他们的奴隶住在一起——那些黑人一个个异常阴沉寡言，在黑人里头算得上少见的。
+从襁褓时起，把她抚养长大的就是这两个男人，就在欧扎克（Ozark）乡间这座低矮宽敞的砖木庄园里。十六至十八年前，这一带还有印第安人，如今已走得干干净净，寥寥几户拓荒者也都在偏远的田庄上。曼迪弗一家只同他们的奴隶住在一起——那些黑人一个个异常阴沉寡言，在黑人里头算得上少见的。
 
 ===Original===
 Persil Mandifer was continuing: “I have brought you up as a gentleman would bring up his real daughter—for the sole and simple end of making her a good wife. That explains, my dear, the governess, the finishing-school at St. Louis, the books, the journeys we have undertaken to New Orleans and elsewhere. I regret that this distressing war between the states,” and he paused to draw from his pocket his enameled snuffbox, “should have made recent junkets impracticable. However, the time has come, and you are not to be despised. Your marriage is now to befall you.”
@@ -809,8 +797,6 @@ Persil Mandifer’s lips crawled into a smile, very wide on his narrow blade of 
 “他的名字？”拉吕说，像是被她的无知惊呆了。
 
 “他的名字？”摇椅里的瘦男人重复了一遍。他手里那件十字架似的东西开始悠悠地、合着节拍地摆荡，他一面放出链子，好让那钟摆似的动作荡得更宽、更慢。“他没有名字。”
-
----
 
 ===Original===
 Enid felt her lips grow cold and dry. “He has no—”
@@ -1218,7 +1204,7 @@ The old man surveyed him with a flicker of shrewdness in those bright eyes that 
 ===Chinese===
 帕拉丁站在原地，拼命想找出个解释。落到他身上的这件事，是可以相信的，甚至合乎逻辑。学者们管它叫麦斯麦术（Mesmerism），或者用一个新近的名字：催眠术（hypnotism）。
 
-小时候，帕拉丁玩过一个把戏：把母鸡的喙按在地板上，再从喙尖用粉笔画出一道线。不把他从那道假系绳上拎开，母鸡就动弹不得。他确信，如今这情形轮到了自己。他的肌肉是松弛还是紧绷，凭感觉竟说不出来。总之就是动不了。眼睛转不动。攥住刀柄的手也松不开。没错，就是催眠术。只要他把道理想通想透，就能破了这个咒。
+小时候，帕拉丁玩过一个把戏：把母鸡的喙按在地板上，再从喙尖用粉笔画出一道线。不把它从那道假系绳上拎开，母鸡就动弹不得。他确信，如今这情形轮到了自己。他的肌肉是松弛还是紧绷，凭感觉竟说不出来。总之就是动不了。眼睛转不动。攥住刀柄的手也松不开。没错，就是催眠术。只要他把道理想通想透，就能破了这个咒。
 
 可他依旧纹丝不动，仿佛他自己就是街那头拴着他坐骑的那尊小铁人。
 
@@ -1298,7 +1284,7 @@ Paradine saw the page—it bore the number 60 in one corner, and at its top was 
 
 “打这往后，”蒂格发下话来，“俺叫你干啥你就干啥，不然俺就给你念点你更不爱听的。”说着，他把摊开的书意味深长地递了过来。
 
-帕拉丁看清了那一页——一角印着页码 60，顶上是一行大写标题：**为受咒所困者解禁**。标题底下，正是蒂格方才使他重新动弹的那几句，句子中间夹着一道道涂抹的墨痕。
+帕拉丁看清了那一页——一角印着页码 60，顶上是一行大写标题：“为受咒所困者解禁”。标题底下，正是蒂格方才使他重新动弹的那几句，句子中间夹着一道道涂抹的墨痕。
 
 “你划掉了一些字眼。”帕拉丁立刻指出。
 
@@ -1338,7 +1324,7 @@ If Paradine had never thought of that before, neither had his superiors, except 
 Teague extended the argument:
 
 ===Chinese===
-蒂格摇了摇他那张苍老的头。“来，咱们去那边台阶上坐坐。”他抬手一指，相邀道。
+蒂格摇了摇他那颗苍老的头。“来，咱们去那边台阶上坐坐。”他抬手一指，相邀道。
 
 两人顺街往回走，进了一处院子，在门廊里落了座。头顶荫凉的树叶悬垂着，静得像一片片石头。透过尖桩栅栏的缝隙，望得见外面一堆堆安静的蓝色——那本是一支能征惯战的联邦军师。四下没有一点人声，除了蒂格的。
 
@@ -1656,8 +1642,6 @@ In the village he had two friends﻿—black-eyed John Frey, the storekeeper’s
 
 村里他有两个朋友——一个是黑眼睛的约翰·弗赖（John Frey），店主的儿子，替店里在县城和村子之间收发邮件；一个是艾薇·希尔（Ivy Hill），镇治安官的漂亮金发女儿——那位治安官，正是山坳的主人，白让杰尔·贝蒂斯住进旧屋的也正是他。约翰·弗赖和艾薇·希尔彼此爱得深，连带着爱起了世上一切旁的东西，连熏得一身黑、饿着肚子的吉布也在内。吉布领情；他若是有本事，也想回敬他们一份爱。可他那颗小心脏只搁得下一份忠心，而那份忠心，早交给山坳里的那座房子了。
 
----
-
 ===Original===
 
 One day, Jael Bettiss slouched darkly into old Mr. Frey’s store, and up to the counter that served for postoffice. Leering, she gave John Frey a letter. It was directed to a certain little-known publisher, asking for a certain little-known book. Several days later, she appeared again, received a parcel, and bore it to her home.
@@ -1725,8 +1709,6 @@ Once more she went off into gales of wild, cracked mirth, and threw a dish at Gi
 她又爆发出一阵狂野嘶哑的大笑，随手朝吉布摔过去一只盘子。他及时窜进墙角，那飞盘撞在墙上，摔成蓝白瓷片。可杰尔·贝蒂斯照着书高声念了一串煞有介事的咒文胡话，那盘子便在地板上自行复原；碎片彼此爬拢、拼合，裂纹尽数消隐，好比涓涓水珠汇成一泓。最后，女巫枯枝般的食指一勾，那盘子像微风里的一片落叶，悠悠飘起，轻轻落回桌上。吉布警惕地瞧着。
 
 “这跟往后的作为比起来，不过雕虫小技。”杰尔·贝蒂斯赌咒发誓似的说。
-
----
 
 ===Original===
 
@@ -1811,8 +1793,6 @@ The woman who returned to the front door, where Gib watched with a cat’s appre
 “他上钩了，”她得意地尖声嚷。“那枚铜板——那枚我在爱情魔药里泡了三个钟头的铜板——他一碰就给套牢了！”她咚咚地走到桌边，拍拍那本书，好像那是个活生生、招人疼的物件。
 
 “是您教我的，”她对着书柔声哼唱。“您正在替我赢得约翰·弗赖的爱！”她顿了顿，嗓音又凶起来。“有什么不该？我又老又丑又古怪，可我也能爱，而约翰·弗赖是全村最俊的男人！”
-
----
 
 ===Original===
 
@@ -1918,8 +1898,6 @@ For Gib, stealing near, had caught it up in his mouth and was scampering away to
 
 因为吉布已经蹑着脚凑近，一口叼住那手帕，撒腿朝镇子边上跑，一直跑回山坳里的那座房子。
 
----
-
 ===Original===
 
 Meanwhile, Jael Bettiss worked hard at a certain project of wax-modeling. Any witch, or student of witchcraft, would have known at once why she did this.
@@ -2008,8 +1986,6 @@ Nothing would ever root it out of his feline soul.
 
 什么也休想把这念想，从他猫的心魂里刨出去。
 
----
-
 ===Original===
 
 On the evening of the third day, witch and cat faced each other across the tabletop in the old house in the hollow.
@@ -2089,8 +2065,6 @@ Drawing her cloak around her, she stalked purposefully toward the old quarry beh
 “只要我的法术灵——它从来不失灵——那辆车自会鬼使神差，顺着山道慢悠悠绕到采石场另一头。约翰·弗赖会在那儿停车。艾薇·希尔也会——永远停在那儿。”
 
 她裹紧斗篷，大步流星，直奔屋后的老采石场而去。
-
----
 
 ===Original===
 
@@ -2212,8 +2186,6 @@ Gib, moving silently as fate, crept to the back of the car. None of the three hu
 
 “是啊，是啊，”约翰·弗赖机械地跟着说。“你会忘掉你的苦楚。”
 
----
-
 ===Original===
 
 Gib scrambled stealthily to the running-board, then over the side of the car and into the rear seat. He found what he had hoped to find. Ivy Hill’s purse﻿—and open.
@@ -2272,7 +2244,7 @@ And she drew back a whole staggering step. Rocks were just behind her. Gib saw, 
 
 吉布虽然跌向地面，却在半空拧过身子，四脚落地。他朝仇家望了一眼。没错，是杰尔·贝蒂斯——却是生着鹰钩喙、黏糊泪眼、狰狞歪嘴和凿子般黄牙的杰尔·贝蒂斯——原形毕露、那副撒谎的美貌假面被剥了个精光的杰尔·贝蒂斯！
 
-她跌跌撞撞地整退了一步。她脚后就是乱石。吉布瞧见了，一纵身扑上去。他闪电般顺着她的斗篷攀上去，两只前爪一齐撕抓他亲手揭破的那张丑脸。他为他那被禁归的家而扑击——当年马尔科·博扎里斯（Marco Bozzaris）为希腊拼争，石墙杰克逊（Stonewall Jackson）为弗吉尼亚力战，也不比这更狠。
+她跌跌撞撞地倒退了一大步。她脚后就是乱石。吉布瞧见了，一纵身扑上去。他闪电般顺着她的斗篷攀上去，两只前爪一齐撕抓他亲手揭破的那张丑脸。他为他那被禁归的家而扑击——当年马尔科·博扎里斯（Marco Bozzaris）为希腊拼争，石墙杰克逊（Stonewall Jackson）为弗吉尼亚力战，也不比这更狠。
 
 ===Original===
 
@@ -2285,8 +2257,6 @@ The waters of the quarry closed over them both.
 杰尔·贝蒂斯又一声尖叫，尖利而充满恐怖。她的脚已在深渊边上打了滑。她双臂乱张，斗篷在臂上扑打，像一对疯狂的翅膀。她坠了下去，吉布跟她一起坠下，还在又撕又打。
 
 采石场的黑水，在他们两个头上合拢了。
-
----
 
 ===Original===
 
@@ -2362,7 +2332,7 @@ He could only purr to show his relief and gratitude.
 
 可吉布并不打算开口。说话的本事，已随着杰尔·贝蒂斯和她的法术一同去了。可人家说的关于他和山坳里那座房子的话，他大体听得明白。那儿将有一场新的生活，这一回，是快活而友善的。而他将成为其中的一份子，直到永远，也永远属于他心爱的家。
 
-他只会呼噜呼噜地念，好表明他的宽心与感激。
+他只会喉咙里打着呼噜，好表明他的宽心与感激。
 
 ## The Song of the Slaves / 奴隶之歌
 
@@ -2396,13 +2366,11 @@ The lanky Portuguese who strode free at the head of the file turned aside and st
 
 “西尔瓦（Silva）！”他喊道。
 
-那个大步流星走在队伍最前头、身上不带锁链的瘦高葡萄牙人侧身出列，站到根德面前。“*Patrao*？（葡语「老板」）”他恭恭敬敬地问，一笑之间，牙齿在核桃色的脸上闪闪发亮。
+那个大步流星走在队伍最前头、身上不带锁链的瘦高葡萄牙人侧身出列，站到根德面前。“*Patrao*？（葡语“老板”）”他恭恭敬敬地问，一笑之间，牙齿在核桃色的脸上闪闪发亮。
 
 “那些人在唱什么？”根德质问，“我倒没想到，他们还有什么可唱的。”
 
 “一支奴隶歌，*Patrao*。”西尔瓦抬起那双修长的手——腕上戴着银镯——做了个轻盈的、不以为意的手势。“没什么要紧的。不过是土人赶路时自己编了唱唱的东西。”
-
----
 
 ===Original===
 Gender struck his boot with his coiled whip of hippopotamus hide. The afternoon sun, sliding down toward the shaggy jungle-tops, kindled harsh pale lights in his narrow blue eyes. “How does the song go?” he persisted.
@@ -2487,8 +2455,6 @@ But when they made camp that night, Gender slept only in troubled snatches, and 
 “一派胡言！”根德炸了。
 
 可是当晚扎营之后，根德只断断续续睡了几觉，觉觉不安稳；梦里总有那支歌，越唱越深沉，越压越沉重，末了竟化作一团又黑又密的乌云，把他整个人吞没了。
-
----
 
 ===Original===
 The ship that Gender had engaged for the expedition lay in a swampy estuary, far from any coastal town, and the dawn by which he loaded his goods aboard was strangely fiery and forbidding. Dunlapp, the old slaver-captain that commanded for him, met him in the cabin.
@@ -2628,8 +2594,6 @@ Gender faced him almost threateningly.
 
 “不这样又怎么办，嗯？你自己说的，英国人不会饶咱们。”
 
----
-
 ===Original===
 The night passed by, and by the first gray light the British ship was revealed almost upon them. A megaphoned voice hailed them; then a shot hurtled across their bows. At Gender’s smug nod, Dunlapp ordered his men to lay to. A boat put out from the pursuer, and shortly a British officer and four marines swung themselves aboard.
 
@@ -2674,8 +2638,6 @@ The Englishman turned pale. He was a lean, sharp-featured man with strong, white
 
 “让人下棉花地干活是一回事，把他们从家园里生生扯走、戴着锁链塞上一条臭气熏天的船、为了逃脱罪有应得的惩办再把他们淹死，那是另一回事。”军官朝甲板上啐了一口。“再见，屠夫。听好了，整个查尔斯顿都会听说你的事。”
 
----
-
 ===Original===
 Gender’s plantation occupied a great, bluff-rimmed island at the mouth of a river, looking out toward the Atlantic. Ordinarily that island would be called beautiful, even by those most exacting followers of Chateaubriand and Rousseau; but, on his first night at home again. Gender hated the fields, the house, the environs of fresh and salt water.
 
@@ -2706,7 +2668,7 @@ What was the matter with everybody? savagely demanded Gender of himself; these m
 ===Chinese===
 “布鲁图斯（Brutus），”他唤那个收拾桌子的奴隶，“你信不信，仇恨能成个形儿？”
 
-“恨，玛萨（Marsa，黑人口语里的「老爷」）？”那张乌黑的脸上是端端正正的恭顺。
+“恨，玛萨（Marsa，黑人口语里的“老爷”）？”那张乌黑的脸上是端端正正的恭顺。
 
 “对。恨，许许多多人凑在一处、拧成一股的恨。”根德知道对奴隶不可交心太多，字句拣着说。“比方说，好多人恨同一样东西，兴许还编一支歌唱唱它——”
 
@@ -2762,7 +2724,7 @@ Gender’s eyes took on the pale tint of rage. One more result of the Britisher�
 > “我已命她与你断绝一切往来；我已把话讲得足够透彻，让她看清你是何等不配她的敬重与眷顾。我因何形成此等判断，缘由大可不必尽数告知于你；我只再补一句：任你说什么、做什么，都改动不了它分毫。
 > “你恭顺的仆人，
 
-**“福雷斯特·斯特林法官（Judge Forrester Stirling）。”**
+“福雷斯特·斯特林法官（Judge Forrester Stirling）。”
 
 ===Original===
 Gender hastily swigged a portion of his drink, and crushed the paper in his hand. So that was the judge’s interfering way—it sounded as though he had copied it from a complete letter-writer for heavy fathers. He, Gender, began to form a reply in his mind:
@@ -2814,7 +2776,7 @@ He sprang to his feet, paper and glass falling from his hands. His thin lips dre
 > 他们在深渊里莹莹发亮；
 > 他们从豁开的大浪里呼喊……
 
-可那声呼喊的是什么，根德仿佛不是读到，而是听见了。
+可那一声呼喊是什么，根德仿佛不是读到，而是听见了。
 
 他霍地跳起来，报纸和酒杯从手里跌落。薄嘴唇张开了，耳朵紧张地捕捉着。那声音很轻，却错不了——许多人的嗓音在歌唱。
 
@@ -2849,8 +2811,6 @@ On that instant the song stopped, and Gender could see only the seaward slope of
 根德快步绕过桌子，直奔窗口。他猛地推起窗扇，那股狠劲险些震碎玻璃，整个人凶巴巴地探身出去。
 
 就在这一瞬，歌声停了。根德只望得见自家地面朝海的那道缓坡，一直斜到俯临水面的断崖唇边。再往外，是一片开阔的波浪，在一轮大得出奇的鹿皮色月亮底下斑斑驳驳地闪着光；那月亮此刻还搅动着崖脚低语的潮水。这里没有树，连一丛灌木都没有，藏不住捣乱的人。此刻噤了声的歌者，想必是躲进了断崖遮护底下的一条小船。
-
----
 
 ===Original===
 Gender strode from the room, fairly tore open a door, and made heavy haste toward the sea. He paused, on the lip of the bluff. Nothing was to be seen, beneath him or farther out. The mockers, if they had been here, had already fled. He growled, glared, and tramped back to his house. He entered the parlor once more, drew down the sash, and sought his chair again. Choosing another glass, he began once more to mix whisky and water. But he stopped in the middle of his pouring.
@@ -2929,8 +2889,6 @@ The face had not fallen. It stared at him, a scant yard away. Between the dull, 
 根德已经站起身，抢步向前，把空枪丢在桌上，将上好弹的那支一甩换进右手。两个箭步，他几乎扑到窗前——随即踉跄着倒退回来。
 
 那张脸没有倒下。它盯着他，相距不足一码。那双迟钝的、活着的眼睛之间，露出一个圆圆的黑洞——子弹打进的地方。可那东西岿然不动，甚至有几分安详。它的两只湿手缓缓地、有条不紊地动起来，把玻璃碴的残茬一片片拔掉。
-
----
 
 ===Original===
 Gender rocked where he stood, unable for the moment to command his body to retreat. The shoulders beneath the face heightened. They were bare and wet and deadly dusky, and they clinked the collar-shackle beneath the lax chin. Two hands stole into the room, their fish-colored palms opening toward Gender.
@@ -3050,8 +3008,6 @@ It was Ransome. He looked much improved in health and spirits since Pursuivant h
 
 “我瞧见您的火车进站了，就在地平线那一头，”他对法官说，“我就坐在这儿外头，等皮茨先生把您接回来。来吧，二位，喝一杯。”
 
----
-
 ===Original===
 
 They followed him into a pleasant front room, with ancient flower-figured paper and white-painted woodwork, and massive old furniture that was older and better preserved than any of them. Ransome had set out a tray, with bottles, glasses, and a bowl of cracked ice.
@@ -3168,8 +3124,6 @@ Pursuivant also rose, and set down his empty glass. “I want to go back to town
 
 “哦，行吧，”兰塞姆应承下来，把枪立在墙角。他把法官送到门口。
 
----
-
 ===Original===
 
 Crispinville was not the county seat, but Pursuivant knew that there would be a township trustee, a clerk and a constable. When he reached the hamlet, he approved once again the well-painted old houses and the quaint little stores with canopy-like arcades jutting out over the wooden sidewalk, admired the square-steepled church that dominated all. He estimated that what Pitts called “the Year One” for this community would be well before the middle of the Eighteenth Century.
@@ -3218,19 +3172,17 @@ The ninth year of the region of George II; Pursuivant computed that it would be 
 
 普瑟文特接过纸页，解开绳结，小心翼翼地摊开来，生怕在折痕处断裂。纸上是铁锈色墨水写成的字。头一页的开头，是用印刷体大写字母写成的一行行字，粗陋古拙，却遒劲有力：
 
-> **克里斯平维尔镇政务会** 
+> 克里斯平维尔镇政务会 
 
- **记事录**， 
+ 记事录， 
 
- **创于本日，6 月 14 日**， 
+ 创于本日，6 月 14 日， 
 
- **当乔治二世在位** 
+ 当乔治二世在位 
 
- **第九年**
+ 第九年
 
 乔治二世在位第九年——普瑟文特一推算，克里斯平维尔建为正式社区，应在 1735 年。文书由他把这些文件捧进饭厅，摊开在桌面上。
-
----
 
 ===Original===
 
@@ -3336,8 +3288,6 @@ The old records of Crispinville, telling of superstition and pioneering and grim
 
 “车开来了吗，皮茨先生？好，我们一起开车回去。”
 
----
-
 ===Original===
 
 The house was still empty when they got there. Pursuivant moved away through the back yard, across a meadow and among brush and small trees at the foot of the hillside. It was as bright and hot as a tropical seashore. The judge’s blue eyes had found and followed the trail of Ransome’s tennis shoes. Pitts followed just behind.
@@ -3369,8 +3319,6 @@ The judge’s shaggy head shook. “I’m afraid not. See here—some of the paw
 法官那颗毛发蓬乱的脑袋摇了摇。“恐怕不是。瞧这儿——有几串爪印压在兰塞姆先生的鞋印上头。这一伙——一群——随你怎么叫法——是后头才来的。兰塞姆先生追的，只是先前那只独自留下一条道的。”
 
 “我明白了，”皮茨轻声说。“我明白了；这些别的兔子——是在——*猎*兰塞姆先生！”
-
----
 
 ===Original===
 
@@ -3492,8 +3440,6 @@ There was a momentary pause in the oncoming torrent of fur. A little eddy showed
 
 “还是念那句话吧，”他嗓音沙哑地劝道。“它们朝你围上来了。”
 
----
-
 ===Original===
 
 They converged slowly and smoothly, flowing like a puddle of grease—but grease scummed over with fur and green-black eyes, sprouting a meadow of ears. Pursuivant lifted the clubbed shotgun and set himself to strike. The leader-rabbit sprang suddenly at him. Pursuivant swung the gun, as a batter strikes at a ball. He could not miss—but the weapon swished thinly in the air, and the little sinewy body struck him at the base of the throat. A moment later more rabbits were springing at him—a dozen, a score, hundreds. His flailing with the gun did not find a single mark. He swayed under the bombardment, but kept his feet—he was stronger and bulkier than Ransome, he would take more battering to bring down—
@@ -3553,8 +3499,6 @@ Pursuivant was content to leave it at that. Later he would write and make an inq
 “别担心，法官，”皮茨答道。“咱们这会儿没事了。这种事从前也出过——乡亲们都说，靠近那洞的兔子会杀人。有外乡人没了踪影，乡亲们就去找他们、把他们埋了——谁也不觉得奇怪了——我去镇上找两个人，帮我把兰塞姆先生抬回来——”
 
 事情就这样了结，普瑟文特也乐得由它去。回头他要写封信，向特罗布里奇医生（Dr. Trowbridge）讨教一二——他是德·格朗丹的朋友，也是钻研灵异之学的同好。
-
----
 
 ===Original===
 
@@ -3784,8 +3728,6 @@ And Tom-Tom sat up, his fingers tugging at the clamps that imprisoned him.
 
 汤姆-汤姆坐了起来，手指扯着拘住它的夹子。
 
----
-
 ===Original===
 The Los Angeles papers made little enough fuss over the death of old Bratton. True, he was murdered﻿—they found him stabbed, lying face down across the threshold of his rear room that was jammed full of strange mechanical junk﻿—but the murder of a janitor is not really big crime news in a city the size of Los Angeles.
 
@@ -3830,7 +3772,7 @@ He admitted a part in the kidnapping and ransom collection. He described the cel
 
 肉票获释后讲起被囚的经历：一间阴湿的地窖，蒙着眼，戴着镣。有一回，一瞥之间他看见一个看押人，长相酷似前科档案照里的朱尼·索尔茨，可那人显然不当家。事实上，那人对一个发号施令的尖利而专断的嗓音恭恭敬敬地听着。而那尖嗓子的主人有一次走近他被绑着的椅子；声音发出的位置离地窖地面非常、非常近，仿佛说话者身高不过两英尺。
 
-一个又矮又尖的家伙！难道是哪个娃娃在统率这伙亡命徒？法律界的智者们更倾向于认为这是巧妙的伪装——发令者蹲得低、捏着嗓子说话，免得被认出来。对几家乌烟瘴气的酒馆进行了一番讲究章法的大网捞捕之后，警方捞到迪尔森旧部中的一员，并被巧妙地——虽说粗暴了点——撬开了嘴。
+一个又矮又尖的家伙！难道是哪个娃娃在统率这伙亡命徒？法律界的智者们更倾向于认为这是巧妙的伪装——发令者蹲得低、捏着嗓子说话，免得被认出来。对几家乌烟瘴气的酒馆进行了一番讲究章法的大网捞捕之后，警方捞到迪尔森旧部中的一员，并巧妙地——虽说粗暴了点——撬开了他的嘴。
 
 他承认参与了绑票和收赎金。他交代地窖窝点在城郊一处破败地段。他指名道姓地咬出了几个同伙，包括朱尼·索尔茨。可审讯的人一碰到索尔特帮真正老大的话题，他嘴巴啪地一下就闭死了。不是朱尼·索尔茨——朱尼只是个幌子。不是，警局档案里查得到的都不是，他脸色发白地一口咬定，再多一个字也不说。要杀便杀，他的话已经说完了。
 
@@ -3929,8 +3871,6 @@ On the same day, police, federal agents, newspapers and the public generally wer
 他被人从背后用一圈细而结实的绳索勒住了喉咙。自杀？可那绳索被拽进了那道小小的通气孔，牢牢系在孔内上方深处一根凸出的铆钉上。
 
 同一天，警方、联邦探员、报界和广大公众都被一条消息搅得沸沸扬扬：红遍舞台、银幕和广播的女低音明星香农·科尔，在贝弗利山的卧室里遭了绑架。毫无线索，于是调查转向她的熟人，其中有刚从舞台、银幕和广播界退下来的本·加斯孔。
-
----
 
 ===Original===
 Benjamin Franklin Gascon left the office of the Los Angeles chief of detectives, where he had spent a most trying forenoon convincing his interrogators that he had no idea why he should be brought into the case. He knew nothing of the underworld. True, he knew Miss Cole professionally, but﻿—and his face was rueful﻿—had no reason to count himself a really close friend of hers. He had not seen her since the termination of their latest radio assignment. His personal affairs, meanwhile, were quite open to investigation; he had grown weary of ventriloquism, and had retired to live on the income from his investments. Later, he might resume his earlier profession, medicine. He was attending lectures now at the University of California in Los Angeles. And once again, he had no idea of how he was being brought into this case, or of who could have kidnapped Miss Cole.
@@ -4226,8 +4166,6 @@ Gascon spun around. A moment ago he had put his hand on the doorknob. When he ha
 
 “进来吧，加斯管，”木偶汤姆-汤姆命令道。
 
----
-
 ===Original===
 Tom-Tom did not look as Gascon had remembered him. The checked jacket was filthy and frayed, and in the breast of it was a round black hole the size of a fingertip. The paint had been flaked away from the comical face, one broad ear was half broken off, the wig was tousled and matted. And the eyes goggled no more in the clownish fashion that had been made so famous in publicity photographs. They crouched deep in Tom-Tom’s wooden face and glowed greenly, like the eyes of a meat-eating animal.
 
@@ -4263,8 +4201,6 @@ His wooden hand moved across the desktop and touched a button. A section of the 
 它的木头手横过桌面，按下一个按钮。一面墙像舞台幕布似的滑开，露出一个衣橱门大小的开口。开口装着金属栅栏。栅栏后面站着香农·科尔，长长的黑发凌乱，脸色苍白，金线锦缎的睡衣皱巴巴的。
 
 “本！”她声音发哽地说。“它把你也抓来了？”
-
----
 
 ===Original===
 Gascon exclaimed, and turned as if to spring toward the grating. But at the same instant, with a swiftness that was more than a cat’s, Tom-Tom also moved. He seemed to fly across his desk as though flung by a catapult. His hard head struck Gascon’s stomach, doubling him up, and then Tom-Tom’s arms whipped around Gascon’s ankles, dragging them sidewise. Down fell the ventriloquist, heavily and clumsily. The gun flew from his hand, bouncing on the floor like a ball. Tom-Tom caught it in mid-bounce, and lifted it with both hands.
@@ -4490,8 +4426,6 @@ Gascon decided to think such thoughts with the greatest stealth. If Tom-Tom coul
 
 加斯孔打定主意，这类念头要想得万分隐秘。倘若汤姆-汤姆能窥破它们，就要出大事了。他脱掉外衣，带着生死攸关的郑重，动手干起了机器人的活计。
 
----
-
 ===Original===
 Morning had probably come to the outside world. Gascon, wan and weary, stepped back and mopped his brow with a shirt sleeve. Tom-Tom spoke from where he sat cross-legged on the bench beside the controls.
 
@@ -4530,7 +4464,7 @@ Simple reactions﻿—and Tom-Tom had sprung up from his birthcouch to kill the 
 
 简单的反应——而汤姆-汤姆当年正是从产床上蹦起来，杀了赐它生命的人。加斯孔把脑线接到充作神经的接线柱上时，双手微微发颤。汤姆-汤姆亲自拿一块盖板扣上开口，用烙铁焊死。
 
-“我自己的脑子，装在这木头脑壳里，有装甲护着，”它评点道。“子弹也好斧头也好，都够不着。至于星期五这儿的脑子，除非从头顶上头够下来，谁也伤不着。它个子够高，想从顶上够可不容易，对吧，加斯管？”
+“我自己的脑子，装在这木头脑壳里，有装甲护着，”它评点道。“子弹也好斧头也好，都够不着。至于星期五这儿的脑子，除非从头顶上方够下来，谁也伤不着。它个子够高，想从顶上够可不容易，对吧，加斯管？”
 
 “没错，”加斯孔点头，脑海里浮出一幅画面：那大金属家伙弯下腰去，露出那块焊死的软肋。汤姆-汤姆和他把引线夹上了手腕、脚踝和脖颈。
 
@@ -4656,8 +4590,6 @@ Shannon said one thing: “Ben, how much can we tell the police?”
 
 “问题不在于能说多少，”加斯孔字字千钧地答道，“而在于能少说多少。”
 
----
-
 ===Original===
 When Autumn returned, Ben Gascon was on the air again after all. His sponsors feared that his marriage to Shannon Cole might damage their popularity as co-stars, but radio fans showed quite the opposite reaction. Gascon introduced a fresh note in the form of a new dummy, which he named Jack Duffy, a greenhorn character with a husky voice instead of a shrill one and rural humor instead of cocktail-hour repartee.
 
@@ -4735,8 +4667,6 @@ Threats and oaths rent the balmy air. Through the turmoil resounded solid blows.
 第一眼望去，它实在不坏。第二眼望去，它也实在不怪。托地球型大气的福，天空湛蓝，飘着几缕薄云；在他站立的小平原四周，一丛丛热带绿树竞相生长。石楠般的蕨类，叶片镶着白边黄边，就生在他赤裸的脚下。太阳悬在头顶正中，空气里带着七月般的暖意。狭窄的地平线自然近在咫尺，好在树丛错落，远处的地形起伏破碎，倒不显得跟地球的天际线差得太远。帕尔心想，日子久了，忍也许忍得下来，甚至还能过得有滋有味。且慢，其他流放到这儿的地球人怎么样了？正纳闷间，他听见了他们突然爆发的、兴奋的人声。
 
 威吓与咒骂撕破了温暖的空气。乱哄哄之中响着结实的拳头声。帕尔拔腿就跑，推开一片阔叶灌木，发现自己已置身于这场热闹的正中央。
-
----
 
 ===Original===
 A dozen men, with scraggly beards and skimpy rags of clothing, were setting upon an unclassifiable creature that snarled and fought back. It was erect and coarsely hairy—Parr saw that much before the enigma gave up the unequal fight and ran clumsily away into a mass of bright-flowered scrub. Execrations and a volley of sticks and stones speeded its flight.
@@ -4853,8 +4783,6 @@ Parr only half heard him. “Evolution turned backward—it can’t be true. It�
 帕尔只听进去一半。“进化开倒车——这不可能是真的。这是逆天而行。”
 
 “火星人天生就跟自然作对，”萨多答得一针见血，“火星是个死掉的世界，火星人是魔鬼。要说谁能找到这种地方并加以利用，舍他们其谁。你不信也无妨。这儿的时间和日子自会叫你信。”
-
----
 
 ===Original===
 In the days that followed—the asteroid turned once in approximately twenty-two hours—Parr was driven to belief. Perhaps the slowness of the idea’s dawning kept him from some form of insanity.
@@ -5044,8 +4972,6 @@ Parr made no answer, because he did not know. The armor was too loosely hung tog
 
 “您若肯随我们来，”萨多恭敬地说，“我们领您看看我们住的地方，也就是您将要统领的地方。”
 
----
-
 ===Original===
 They held council that night among the grass huts—the nine that were left after the unsuccessful attack on the patroller. Varina Pemberton, very pretty in her brief sports costume, sat on the stump that was chief’s place; but Shanklin did most of the talking.
 
@@ -5159,8 +5085,6 @@ Parr hefted his club, wondering if this would be an enemy. “Yes. They drove me
 帕尔掂了掂棍子，拿不准这是不是个敌人。“是。他们赶了我。我成了流犯里的流犯。”
 
 “呃。”对方似乎被这话弄糊涂了，仿佛这话讲的是一种过于复杂的处境。帕尔的眼睛渐渐适应了黑暗，看出这是个怪模怪样、浑身长毛的家伙，村里赶出来的退化流民之一。“呃，”问话的又应了一声，“你来我们这儿。营里添一口人。来。”
-
----
 
 ===Original===
 Among tall trees, thickly grown, lay a throng of sleepers. Parr’s companion led him there, and made an awkward gesture.
@@ -5322,8 +5246,6 @@ With one hand holding his half-smashed skull, he lifted the other in salute to P
 
 他一只手捂着半碎的脑壳，另一只手抬起来，向帕尔行了个礼。
 
----
-
 ===Original===
 It took time—several days—but Parr got over his first revulsion at the bestial traits of his new companions. After all, in shedding the wit and grace of man, they were recovering the honest simplicity of animals. For instance, Ling was not malicious about being displaced, as Shanklin had been. Too, there was much more real mutual helpfulness, if not so much talk about it. When one of the horde found a new crop of berries or roots or nuts, he set up a yell for his friends to come and share. A couple of oldsters, doddering and incompetent gargoyles, were fed and cared for by the younger beast-men. And all stood ready to obey Parr’s slightest word or gesture.
 
@@ -5336,7 +5258,7 @@ They paused for noonday lunch in a grove of ferny trees beyond the plain, then s
 ===Chinese===
 这需要时间——好几天——但帕尔终于克服了对新伙伴们兽形兽貌的最初反感。毕竟，他们在丢掉人的机智与体面的同时，也找回了几分动物的老实与单纯。比方说，林对于被取而代之毫无怨毒，不像尚克林那样。还有，这里互相帮衬是真帮衬，只是嘴上说得少。群伙里谁发现了一片新的浆果、块根或坚果，便扬声大喊，唤朋友们来分享。有两个老家伙，老态龙钟、笨手笨脚活像两个石雕怪像，年幼些的兽人自会喂他们、照料他们。至于帕尔，哪怕最轻微的一句话、一个手势，人人无不听命。
 
-就这样，尽管对他们来说是桩新鲜事，还是有几个跟他一道去探察这个世界的北极。路程不过十五英里，却要穿过几片只长草、不产粮的平原——那些地方从来不值得跋涉。帕尔点了林，还有一个自称鲁巴（Ruba）的、比较有心眼的货色。伊扎克（Izak）——就是帕尔被人村落放逐那夜最初接待并给他引路的那个性情温和的——也央求同去。另有几个本想入伙，怎奈腿脚退化，走不动远路。于是四个鱼贯而行——帕尔领头，其后是大个子林，再后鲁巴，最后伊扎克。每人用藤索背着一个叶片包的果子和一只解渴的瓜。他们还带着棍子。
+就这样，尽管对他们来说是桩新鲜事，还是有几个跟他一道去探察这个世界的北极。路程不过十五英里，却要穿过几片只长草、不产粮的平原——那些地方从来不值得跋涉。帕尔点了林，还有一个自称鲁巴（Ruba）的、比较有心眼的货色。伊扎克（Izak）——就是帕尔被人类村落放逐那夜最初接待并给他引路的那个性情温和的——也央求同去。另有几个本想入伙，怎奈腿脚退化，走不动远路。于是四个鱼贯而行——帕尔领头，其后是大个子林，再后鲁巴，最后伊扎克。每人用藤索背着一个叶片包的果子和一只解渴的瓜。他们还带着棍子。
 
 平原上青草茂密，齐到林那多节的膝盖。不时有小动物蹦跳着或急窜着躲开。兽人们抄起石头就扔，直到帕尔喝止——他不禁暗想，那些逃窜的小东西从前是不是也是人。烈日晒得他在板甲之下汗如雨下，可就是把整个太阳系给他，他也不肯把甲脱下来。
 
@@ -5463,8 +5385,6 @@ The big panel or rock, that had been half-open, was closed. As for the wheel, it
 “什么为什么？”伊扎克问，一头雾水。
 
 “是啊，什么为什么？”帕尔重复道，“我只能瞎猜，伊扎克，而最近我猜的没一样值钱。回家吧，对咱们的邻居们留点神。”
-
----
 
 ===Original===
 The Martians had come again—the same space-patroller, repaired, and twice as many hands and a new skipper. They carried no Terrestrial exile—for once their errand was different.
@@ -5740,8 +5660,6 @@ They tramped away into the gloom, with querulous backward looks. Parr took a lon
 
 “这话好！”林说。
 
----
-
 ===Original===
 They went to the other side of the little spinning world, and there nobody bothered them. Time and space were relative, as once Einstein remarked to illustrate a rather different situation; anyway, the village under Varina Pemberton numbered only eight men—Parr and Ling could avoid that many easily on a world with nearly nine hundred square miles of brush, rock and gully.
 
@@ -5862,8 +5780,6 @@ Parr turned and looked at Ling. So that was it! Day by day, the change had not b
 
 “别站着挠头琢磨了，帕尔，”萨多催他，“细说起来话长，咱们没工夫。你说过要帮彭伯顿小姐解围的。走。”
 
----
-
 ===Original===
 It was like the television thrillers, after all, Parr reflected. But Sadau was right on one count—Parr didn’t quite fill the role of the space-hero. He had neither the close-clipped moustache nor the gleaming top boots. But he did have the regulation deep, unfathomable eyes and the murderous impulse.
 
@@ -5901,8 +5817,6 @@ The handsome fellow in uniform chuckled. “We weren’t late, at least. We’ve
 可瓦莉娜·彭伯顿并没演女主角那出戏。她没有扑上去拥抱，而是把两只纤手往腰上一叉。她开口了，话音带着酸味：“沃罗尔上尉（Captain Worrall），你来得可真够晚的。我那部分活儿，几个星期前就干完了。”
 
 那位穿制服的俊俏汉子呵呵一笑。“至少我们没迟到。我们在这儿潜伏有些时候了——几个钟头前就看清了我替他打掉刀的那位打的什么主意。不过我们也瞧见了这几位，”他朝帕尔点点头，“他们摸上来的架势那么正经八百，我不忍心搅了他们的营救。”
-
----
 
 ===Original===
 Other uniformed men—hands of the Terrestrial Space Fleet—were coming into view from among the boughs. They, too, were armed. Ling walked across to Parr, a struggling captive under each arm.
@@ -6156,8 +6070,6 @@ Tamping down the tobacco in the bowl, Clay held a match to it. He shrugged in de
 
 克莱把斗钵里的烟丝按紧，划火柴点着了。他认输似的耸耸肩——拿孩子有什么法子？惊险、危险、吓人的故事，他们偏偏最来劲。他和克莱太太一直想把海伦圈在《彼得兔》那样温和的童话里，可海伦的口味死死认准了小红帽的狼，还有比那更阴森的角色。克莱忽然想到，把故事讲得这样温吞，说不定反倒憋屈了孩子的天性。那可不妙——J. G. 弗雷泽（J. G. Fraser）对这种儿童趣味是怎么说来着？欧文·S·科布（Irvin S. Cobb）呢？弗洛伊德（Freud）呢？克莱打定主意，往后再不剥夺海伦听巨人的乐子了。今夜若做噩梦，责任全在他自己头上。
 
----
-
 ===Original===
 
 “Oh, yes, indeed,” he nodded. “The Trees of Truth would be full of giants. Big ones.”
@@ -6282,8 +6194,6 @@ To fall in with her humor, Clay lifted his head and looked.
 
 为了凑她的趣，克莱抬起头来，看了看。
 
----
-
 ===Original===
 
 There were three of them, and not more than thirty yards away, taller than the topmost branches of the gorgeous red-and-gold trees.
@@ -6350,7 +6260,7 @@ After one convulsive struggle, like a chicken in the jaws of a fox, Clay made hi
 
 他们的腿比他整个人还长。人家跨一步，顶他迈四步。先是身后，继而是头顶，他听见了像鼓风炉似的喘息。一只巨掌攥住了他——指头就有他的胳膊长。他正跑在半路，就被凌空提离了地面。空气被一阵深沉如雷的咆哮震得嗡嗡作响——那是一场惊天动地的狂笑大合奏。
 
-他猛挣了一下，随即像狐狸嘴里的鸡，让自己瘫软下来。说不定往后还有机会，气力最好留着那时候使。倘若没有机会，一个注定要死的人也该死得有尊严——三个巨人把他围在当中，两个男的，一个女的，丑态百出地得意个不了。在他们眼里，他比海伦之于他还小——像个洋娃娃，或是个婴孩。他近在咫尺看清了他们的眼睛——每只果然只有一只，深深陷在低平的额头正中——有网球那么大；他们的嘴像敞开的挎包，里头密密排着一行行鲨鱼般尖利的牙；还有那一身毛发，那拼布似的兽皮衣，那光脚板活像缀了一圈脚趾的长枕头。吊在半空，克莱认出了自己的手笔。在阿马苏基特，这真理之树之中，凡是说出口的话都会变成事实。一位父亲哄小女儿开心的随口瞎编，就这样有了形状，有了血肉，有了性命。
+他猛挣了一下，随即像狐狸嘴里的鸡，让自己瘫软下来。说不定往后还有机会，气力最好留着那时候使。倘若没有机会，一个注定要死的人也该死得有尊严——三个巨人把他围在当中，两个男的，一个女的，丑态百出地得意个不了。在他们眼里，他比海伦之于他还小——像个洋娃娃，或是个婴孩。他近在咫尺看清了他们的眼睛——每人果然只有一只，深深陷在低平的额头正中——有网球那么大；他们的嘴像敞开的挎包，里头密密排着一行行鲨鱼般尖利的牙；还有那一身毛发，那拼布似的兽皮衣，那光脚板活像缀了一圈脚趾的长枕头。吊在半空，克莱认出了自己的手笔。在阿马苏基特，这真理之树之中，凡是说出口的话都会变成事实。一位父亲哄小女儿开心的随口瞎编，就这样有了形状，有了血肉，有了性命。
 
 ===Original===
 
@@ -6387,8 +6297,6 @@ This, Clay thought with the corner of his brain kept sensible, was an end that n
 这样的下场，克莱用脑中尚存清明的那一角想着，是任谁也永远不会相信的。他从此再不会被人看见。海伦回到小屋，会讲出一个没人听得懂的故事。就算搜寻的人找见他的骸骨，剔得精光、压得粉碎——
 
 “不许你们碰我爸爸！”近旁有人厉声喝道。
-
----
 
 ===Original===
 
@@ -6596,8 +6504,6 @@ He wanted Pursuivant to stay. The judge gazed at him with big blue eyes, decepti
 
 他是想留普瑟文特住下。法官用那双蓝汪汪的大眼睛打量他，眼神天真得骗人。随后他点头道：“多谢。我很乐意住下。”
 
----
-
 ===Original===
 After stowing the car, he returned through the snow. The little man still waited at the door to usher him in. “What did you say your name was?”
 
@@ -6652,8 +6558,6 @@ Another dab at the forelock. “To tell the truth, I don’t know either.” He,
 
 “呃，后来打起仗来了。磨坊主带着儿子投了华盛顿的军队。英国人占了纽约，接着是一场漫长艰苦的恶斗，要看他们是就在那儿收手，还是索性把全国其余的地方也一并吞掉。”
 
----
-
 ===Original===
 Pursuivant nodded. He knew that dark, desperate phase of his nation’s history. After the first disaster to American arms, the fighting had taken on the somber complexion of raids, ambuscades, betrayals. Considerable savagery on both sides. Nathan Hale and John Andre﻿—two fine gentlemen﻿—hanged like felons. Thousands of other tragedies. All the New York area﻿—including this part of New Jersey﻿—stock full of grim deeds, giving rise to creepy tales.
 
@@ -6686,7 +6590,7 @@ Scribbling in his book, the judge could see in his mind one of those fancy-portr
 
 “这可难叫人相信，”普瑟文特应道。“华盛顿麾下有些人是跟印第安人摸爬滚打出来的老硬汉。”
 
-“这个黑森兵比印第安人还厉害。他能剥个精光——大冬天也照剥不误——浑身涂上莫霍克人（Mohawk）的花纹出外杀人。他是百步穿杨的神枪手，使起刀剑、战斧、匕首来更是个煞星。”斯克罗普停下来，咬掉雪茄的烟头。“论追踪潜伏，什么猎物也逃不过他，他一个人能同时对付两个兵，有时候更多。他袭掠农场，屠戮平民，连女人孩子也不放过。他手上血债累累。
+“这个黑森兵比印第安人还厉害。他能剥个精光——大冬天也照剥不误——浑身涂上莫霍克人（Mohawk）的花纹出外杀人。他是百步穿杨的神枪手，使起刀剑、战斧、匕首来更是个煞星。”斯克罗普停下来，咬掉雪茄的烟头。“论追踪潜伏，什么猎物也逃不过他，他一个人能同时对付两个兵，有时候更多。他袭掠农场，屠戮平民，连女人孩子也不放过。他手上血债累累。”
 
 法官一面在本子上刷刷地记，脑海里已浮出那类往往鲜活如真的想象画像——一个赤裸的巨汉，涂着红黑相间的条纹，颧骨粗重的一张脸，浓白的眉毛压着眯缝的眼。腰带上插满兵器。那黑森兵就是这副模样吗？普瑟文特装上烟斗，把烟嘴送到胡子底下。“讲下去。”他催道。
 
@@ -6706,7 +6610,7 @@ Strange that Hessian butcher would look in full dress﻿—white small-clothes a
 
 “她们请他吃饭，”斯克罗普继续道。“他穿上了最好的军礼服——”
 
-那黑森屠夫盛装起来该是什么光景——白色的紧身裤袜和绑腿箍着两条粗壮的腿，红呢军装配白领亮扣，紧箍着桶一样的胸膛。扑了粉的头发，掷弹兵的高帽，多么不伦不类！
+那黑森屠夫盛装起来该是什么光景——白色的紧身裤袜和绑腿箍着两条粗壮的腿，红呢军装配白领亮扣，紧箍着桶一样的胸膛。扑了粉的头发，掷弹兵的高帽，多么不伦不类！不过斯克罗普已经讲到了紧要关头：
 
 ===Original===
 “When he sat down at the table, one of the women﻿—mother or daughter, the stories disagree﻿—stuck a serving knife into his back. They got rid of the body somehow﻿—walled it up or buried it in the cellar. But the spirit returned.”
@@ -6780,8 +6684,6 @@ He finished, and Scrope’s face showed a sudden thankful relief﻿—which went
 
 “放开我！放开我！”
 
----
-
 ===Original===
 He staggered backward to the door, turned halfway and braced himself against the jamb. He seemed to struggle with something beyond. Pursuivant sprang toward him, and at that instant Scrope was walking shakily back toward the center of the room. His eyes were glassy, his lips slack, his face pale.
 
@@ -6816,7 +6718,7 @@ Pursuivant filled Scrope’s glass again. Plainly Scrope was trying to save his 
 Scrope looked blank, and Pursuivant continued, “I take nothing for granted. This looks like the beginning of one of my adventures.”
 
 ===Chinese===
-斯克罗普顺从地喝了。脸色稍稍回暖。他急急地说，像一个人硬要说自己信下一件有望的好事：“是我自己的想象脱了缰，对不对？”
+斯克罗普顺从地喝了。脸色稍稍回暖。他急急地说，像一个人硬要说服自己相信一件有望的好事：“是我自己的想象脱了缰，对不对？”
 
 “是吗？”
 
@@ -6847,8 +6749,6 @@ He went to the inner door and peered. There was a dim hallway to a kitchen, an o
 “卧室，”斯克罗普答道，勉强稳住嗓音。“要开个灯吗？”
 
 “不必了，谢谢。”普瑟文特走进过道。
-
----
 
 ===Original===
 It was like stepping into a fog﻿—into the vapor, for instance, of many damp, filthy coats in a sealed closet. Pursuivant snorted, and walked quickly through to the kitchen, turning on a light. Breathing was comfortable there. The sweat dried on his brow and his tawny mustache.
@@ -7188,8 +7088,6 @@ Scrope looked wide-eyed, scared. Pursuivant elaborated:
 
 “咒语的最后一遍，就到那东西的巢穴里去念——可以说是念到它自家的粪堆上去。咱们要把它就地永远除掉，叫它没法从咱们手底下躲出去。”
 
----
-
 ===Original===
 Again an hour was passed. The two rose from their chairs in the kitchen.
 
@@ -7274,8 +7172,6 @@ Strong hands seized him, hands as cold as marsh ice. He had a sense of filth and
 
 一双强有力的大手扼住了他，冷得像沼泽里的冰。他觉出一股污秽和凶暴劈头砸来。他回手还击。
 
----
-
 ===Original===
 Judge Keith Pursuivant was big, strong and cunning, but here was his match. It worked those cold hands to his throat, striving to shut off his breath and the words he spoke. He heard it panting and snarling, like the unknown animals of which one dreams. His own fists struck for that featureless face, battering it backward upon its cloudy shoulders, but the thing wrestled closer and closer, trying to throttle him.
 
@@ -7307,8 +7203,6 @@ Scrope, set on his feet again, seemed ready to faint. Pursuivant shook sense and
 斯克罗普重新落了地，眼看就要晕过去。普瑟文特连摇带撼，把理智和镇定摇回他身上。
 
 “走，”他下令。“别停下。到外头去。这地方烧得像只柳条筐。”
-
----
 
 ===Original===
 They reached the outside, and Pursuivant let Alvin Scrope lean against a tree for support. He himself hurried to the double garage. He started and brought out first one, then the other of the cars, parking them at a point safe from any flying sparks or embers.
@@ -7438,7 +7332,7 @@ Pursuivant and Scrope suddenly shook hands.
 Yes, Jack Wilmot wrote so concerning me, and rallied me, saying these lines he would cut upon my monument; and now he is dead at thirty-three, while I live at fifty, none so merry a monarch as folks deem me. Jack’s verse makes me out a coxcomb, but he knew me not in my youth. He was but four, and sucking sugarplums, when his father and I were fugitives after Worcester. Judge from this story, if he rhymes the truth of me.
 
 ===Chinese===
-是的，杰克·威尔莫特（Jack Wilmot）就是这样写我、这样打趣我的，还说要把这几行诗刻到我的墓碑上去；如今他三十三岁上就死了，我倒活到了五十岁，做起人们以为的那样一位快活君主。杰克的诗把我写成个自命不凡的蠢货，可他并不认识年轻时的我。他父亲和我在伍斯特（Worcester）败后亡命的时候，他不过四岁，还在咂蜜饯糖块呢。我讲的这段故事里，他的诗到底押没押对真相，请诸位自己评判。
+是的，杰克·威尔莫特（Jack Wilmot）就是这样写我、这样打趣我的，还说要把这几行诗刻到我的墓碑上去；如今他三十三岁上就死了，我倒活到了五十岁，远非人们以为的那样一位快活君主。杰克的诗把我写成个自命不凡的蠢货，可他并不认识年轻时的我。他父亲和我在伍斯特（Worcester）败后亡命的时候，他不过四岁，还在咂蜜饯糖块呢。我讲的这段故事里，他的诗到底押没押对真相，请诸位自己评判。
 
 ===Original===
 I think it was then, with the rain soaking my wretched borrowed clothes and the heavy tight plough-shoes rubbing my feet all to blisters, that I first knew consciously how misery may come to kings as to vagabonds. Egad, I was turned the second before I had well been the first. Trying to think of other things than my present sorry state among the dripping trees of Spring Coppice, I could but remember sorrier things still. Chiefly came to mind the Worcester fight, that had been rather a cutting down of my poor men like barley, and Cromwell’s Ironside troopers the reapers; How could so much ill luck befall—Lauderdale’s bold folly, that wasted our best men in a charge? The mazed silence of Leslie’s Scots horse, the first of their blood I ever heard of before or since who refused battle? I remembered too, as a sick dream, how I charged with a few faithful at a troop of Parliamentarian horse said to be Cromwell’s own guard; I had cut down a mailed rider with a pale face like the winter moon, and rode back dragging one of my own, wounded sore, across my saddle bow. He had died there, crying to me: “God save your most sacred Majesty!” And now I had need of God to save me.
@@ -7473,8 +7367,6 @@ But they rode past, and out of sight. I sat up, and wiped muck from my long nose
 正这样胡思乱想，我听见一种极不妙的声音——马蹄声。我半截身子扑进一片落叶松丛，从密簇簇的枝叶间向外窥探，右手攥住那把作伪装用的斧头。林子外是一条小路，路上鱼贯驰来敌人——一队克伦威尔的骑兵，个个面目剽悍、杀气腾腾，胸甲和头盔都是铁的。他们左右逡巡，搜索张望。那军官一双明亮的苦毒眼睛，像长枪尖似的，仿佛要扎透我的藏身处。我把斧头攥得更紧，在心里对天起誓：一旦被发觉，我就战斗而死——怎么说，这也比我可怜父王的死法强。
 
 但他们径直驰了过去，消失不见。我坐起身，抹去长鼻子上的泥浆。“我暂时还是自由的，”我对自己说，“托上帝的福，总有一天，我要坐回属于我的王座。到那时，我要把这些铁甲军一个个找出来，让泰伯恩（Tyburn）的绞架吃个饱，让伦敦塔的断头台不得闲。”
-
----
 
 ===Original===
 For I was young and cruel then, as now I am old and mellow. Religion perplexed and irked me. I could not understand nor like Cromwell’s Praise-God men of war, whose faces were as sharp and merciless as, alas, their swords. “I’ll give them texts to quote,” I vowed. “I have heard their canting war-cries. ‘Smite and spare not!’ They shall learn how it is to be smitten and spared not.”
@@ -7545,8 +7437,6 @@ And yet a new voice, this time soft and a woman’s: “Let the door be opened a
 “要敬重我们主上们的许诺，”头一个声音答道。“书上怎么说？”
 
 接着又是一个新的声音，这回是软软的女人声：“把门打开，把过路人拽进来。”
-
----
 
 ===Original===
 I swear that I had not the least impulse to retreat, even to step aside. ’Twas as if all my life depended on knowing more. As I stood, ears aprick like any cat’s, the door creaked inward by three inches. An arm in a dark sleeve shot out, and fingers as lean and clutching as thorn-twigs fastened on the front of my jump-coat.
@@ -7660,8 +7550,6 @@ I folded my arms, as if I must keep my hands from doing more strangeness. I had 
 
 “但凭吩咐，威尔·琼斯，”灰发男人讥讽道。“在下名叫瓦卢瓦·彭布鲁（Valois Pembru），从前是个教书先生。我女儿里根（Regan），”他朝那姑娘挥了挥一只爪子。“迪肯，我们的亲戚兼仆从，您已经认识了——认得够深，深到能给他治病了。至于我们的行当嘛，我们是——我们是——”
 
----
-
 ===Original===
 He seemed to have said too much, and his daughter came to his rescue. “We are liers in wait,” she said.
 
@@ -7672,9 +7560,9 @@ I did not like his lofty air, like a man cozening puppies. “I came myself, of 
 “True,” muttered Diccon, his eyes on me. “All over Spring Coppice falls the rain, and not elsewhere. Not one, but eight charms in yonder book can bring rain—’twas to drive your honor to us, that you might heal—”
 
 ===Chinese===
-他像是说漏了嘴，他女儿赶来解围。“我们是伺伏的人，”她说。
+他像是说漏了嘴，他女儿赶来解围。“我们是伺伏者，”她说。
 
-“对，伺伏的人，”彭布鲁如获至宝地接过话头。“我们安安静静地守株待兔，等好东西自己撞上门来。比如您，威尔·琼斯。您果真愿意坐上英格兰的王座么？为着这个问题，我们才把您请到这儿来。”
+“对，伺伏者，”彭布鲁如获至宝地接过话头。“我们安安静静地守株待兔，等好东西自己撞上门来。比如您，威尔·琼斯。您果真愿意坐上英格兰的王座么？为着这个问题，我们才把您请到这儿来。”
 
 我不喜欢他那副高高在上的做派，像个哄弄小狗崽的人。“我是自己来的，出于自愿，”我告诉他，“外头在下雨。”
 
@@ -7787,8 +7675,6 @@ Then it was Regan, standing across the door.
 “空口无凭，你们的话都是白说，”我答道。“不行，小姐，别拦我。我走了。”
 
 “凭证自然会有的，”她急忙向我保证。“迪肯，把火拨旺。”
-
----
 
 ===Original===
 He did so. Watching, I saw that in sooth he was but a lad—his disease, now banished by my touch, had put a false seeming of age upon him. Flames leaped up, and upon them Pembru cast a handful of herbs whose sort I did not know. The color of the fire changed as I gazed, white, then rosy red, then blue, then again white. The wench Regan was babbling words from the hair-bound book; but, though I had learned most tongues in my youth, I could not guess what language she read.
@@ -7912,8 +7798,6 @@ I turned back, the while Regan finished reading and closed the book upon her sli
 
 “我什么也不改，”我说，“只改一改这屋里缺门的毛病。”说着一脚踹在墙上，踹得坚实的枝条骨架直晃，震下片片泥皮。我那只满是水泡的脚疼得直颤，可再一脚，就有几根木杆从绑扎处迸脱出来。再过片刻，我就能在墙上开出一条道，闯出去了。
 
----
-
 ===Original===
 Regan shouted new words from the book. I remember a few, like uncouth names—Sator, Arepos, Janna. I have heard since that these are powerful matters with the Gnostics. In the midst of her outcry, I thought smoke drifted before me—smoke that stank like dead flesh, and thickened into globes and curves, as if it would make a form. Two long streamers of it drifted out like snakes, to touch or seize me, I gave back, and Regan stood at my side.
 
@@ -7958,9 +7842,7 @@ But—
 ===Chinese===
 可是——
 
-“**住口！**”迪肯大吼一声。
-
----
+“住口！”迪肯大吼一声。
 
 ===Original===
 We all looked—Regan and I and Valois Pembru. Diccon rose from where he crouched. In his slim, strong hands was the foul hairy book that Regan had laid aside. His finger marked a place on the open page.
@@ -7997,8 +7879,6 @@ Whither the door had gone, thither it now came back. We found it open before us,
 “快，陛下！这边！”
 
 门先前消失到了哪里，如今便从哪里回来。只见它就在我们面前敞开着，我们手脚并用爬出去，到了露天底下。
-
----
 
 ===Original===
 The hut burnt behind us like a hayrick, and I heard no more cries therefrom. “Pembru!” I cried. “Regan! Are they slain?”
@@ -8045,8 +7925,6 @@ He turned suddenly and made off amid the leafage. I walked on alone, toward wher
 “——不过是人间的战争，”他替我说了下去。“各人用自己的法子憎恨地狱。这一手干得漂亮，陛下。记住，克伦威尔的气数七年便尽。在那之前，安心等待。此刻——愿上帝与您同行！”
 
 他蓦地转身，钻进枝叶间去了。我独自前行，朝潘德雷尔兄弟将要同我会合的地方走去——他们会带来消息，说我们下一处该往哪里觅安身之地。
-
----
 
 ===Original===
 Many things churned in my silly head, things that have not sorted themselves in all the years since; but this came to the top of the churn like fair butter.
@@ -8138,8 +8016,6 @@ Softly, but not too softly for Disbro’s excellent ears. Disbro chuckled.
 
 “那一段我会，”普兰特简短地说，“沃尔弗拉姆献给金星的颂歌，出自《汤豪舍》（*Tannhauser*）。”
 
----
-
 ===Original===
 It had started him thinking again. Gwen had played it so often on her violin. Played it and sung it. Those were the days he hadn’t known she was married, down in her red-and-gold apartment in the Artists Quarter. He’d been sculpting her﻿—she’d had the second best figure he ever saw. Then he found out about her husband, for the husband burst in upon them. The husband had tried to kill Planter, but Planter had killed the husband. And Gwen had sworn his life away.
 “Check elapsed time,” Disbro bade him.
@@ -8196,8 +8072,6 @@ Planter hadn’t thought about it lately. But suddenly he knew that he did want 
 普兰特近来没想过这个。可他忽然明白，自己确实想活。他家是出了名的长寿人家。祖父活到一百零七岁，还自称记得第二次世界大战结束的情形。
 
 “还有六天可以琢磨，”迪斯布罗正说着，“然后我们就试一把。活着落地，我们便笑。试的时候死了，也就什么都不用操心了。浮上这儿来，行吗？接你的班。我要小睡一会儿。”
-
----
 
 ===Original===
 Through choking steam, white and ever-swirling, drove the silvery cigar that was the ninth rocket ship to attempt to voyage across space. From its snout blossomed sudden flame, blue and red and blue again﻿—rocket counterblasts that were designed to act as brakes. They worked, somewhat. The speed cut from bullet-rate to falling-rate. From falling-rate to flying-rate. Then, of a sudden, partial clarity around it. Within an upper envelope of blinding vapors, Venus had a thinner atmosphere, partially transparent. Below showed a surface of fluffy greens, all sorts of greens﻿—lettuce, apple, olive, emerald, spinach, sea greens. Vegetation, plainly, and lots of it. The ship, steadying in its plunge like a skilled diver, nosed across toward a wet, slate-dark patch that must be open ground. From the stern, where rocket tubes had ceased blazing, broke out a massive expanse of fabric﻿—a parachute. Another and another. Down floated the craft, thudding, at last, upon its resting place.
@@ -8265,8 +8139,6 @@ Planter clapped Max on the big shoulder. “It’ll be all right,” he reassure
 
 普兰特拍拍马克斯宽大的肩膀。“没事的，”他安抚这大个子，“给我拿把扳手来，行吗？紧管套用的那把长柄的就成。”
 
----
-
 ===Original===
 He scrambled up along the levers, which made a ladder of sorts. The hatch to the engines had to be loosened with the wrench. Beyond, as Max had sagely warned him, it was stiflingly hot. He avoided gleaming, sweltering tubes and housings, scrambling to where a four-foot circle of nuts showed in the bulkheading. This would be the plate that closed the central stern, among the rear rocket-jets. He began to loosen one.
 “Stop that, you fool!” It was Disbro, who had climbed after him and was watching. “Who knows about this lower atmosphere of Venus?”
@@ -8333,8 +8205,6 @@ Max, beside him, gave a sort of gurgling bellow of surprise and fear.
 
 “呃——！什么东西抓住迪斯布罗先生了！”
 
----
-
 ===Original===
 For once, Max was being articulate. For once, Disbro was being silent.
 Glancing down, Planter saw the slender, elegant figure writhed close against the metal hull, clutching with both hands the grab-iron. Disbro stared groundwards, and what could be seen of his face was as white as a wood-boring grub. One of his legs was drawn up, knee bracing upon the plates, the other stretched out grotesquely, as if to point a toe at something in the muck.
@@ -8364,7 +8234,7 @@ Planter seemed to be thinking in two compartments. One set of thoughts dictated 
 Cut free! That was it. He had a knife, in the side pocket of his coveralls.
 
 ===Chinese===
-它当即撒开迪斯布罗，狂乱地挥舞起来。光亮的体表上进出血来——金星的血是红的，普兰特心念一动，正如金星的草木是绿的。迪斯布罗发出一声哽咽的咕噜，也许是道谢，也许是松了口气，也许是又在攒劲。片刻之后，他已像猴子般攀上了普兰特的绳索。
+它当即撒开迪斯布罗，狂乱地挥舞起来。光亮的体表上迸出血来——金星的血是红的，普兰特心念一动，正如金星的草木是绿的。迪斯布罗发出一声哽咽的咕噜，也许是道谢，也许是松了口气，也许是又在攒劲。片刻之后，他已像猴子般攀上了普兰特的绳索。
 
 可普兰特没跟上去。他打伤的那条肢体正缩回视线之外，像虫子钻回洞里；但又有两条一模一样的，已经咬住了他的脚和膝盖。
 
@@ -8415,8 +8285,6 @@ Words that Planter understood!
 普兰特竟听得懂这些话！
 
 “你这蠢货，”持弩的姑娘说，“你这下三滥的蠢货。”
-
----
 
 ===Original===
 Disbro, barely able to stir for shock and weariness, climbed only a few hand’s breadths out of danger before he must stop and wheeze for breath. At last he could make himself heard:
@@ -8511,8 +8379,6 @@ Rain began to fall, fat drops the size of marbles.
 
 “没有姑娘，”马克斯说，“可我看见了。”
 
----
-
 ===Original===
 The rain that drove Disbro and Max back into their shelter filtered through layers of leafage, beginning to wash the mud from Planter’s clothing. He stared again at his rescuer.
 “I seem to have understood what you said,” he managed at last.
@@ -8597,8 +8463,6 @@ Planter, following, peered with wonder and caution. He saw a body larger than hi
 
 “快点，”她隔着玫瑰色的肩膀朝普兰特厉声说，“把缴获带上。他总有同伙，可不能叫他们撞见我们。”
 
----
-
 ===Original===
 Her tone was still reminiscent of Disbro speaking to Max. Planter’s ravenous curiosity was at last completely overridden. “Young lady,” he said flatly. “I’m not prepared to endure any more﻿—”
 She suddenly screamed, not like a warrior but like any girl who is mortally frightened.
@@ -8661,8 +8525,6 @@ Planter’s heart warmed to her. “Thanks for your kind words,” he smiled bac
 普兰特的心朝她暖了过来。“多谢你吉言，”他回以微笑，“不过我干的，是个男人都会干。”
 
 “男人全是奴隶，”她一句话惊得他一怔，“等我带你回巢窟（the Nest），你准叫其他女武士们大开眼界。”
-
----
 
 ===Original===
 Disbro, standing on the glass port-pane that was now floor for the control-room, labored and cursed at his keyboard. He pressed one, two, an octave. The nosed-over ship stirred, but did not rise.
@@ -8766,8 +8628,6 @@ To the Venusian chief he said: “I think I’ll muscle in on your territory.”
 
 对那金星人头领，他说：“我看，我要到你们的地盘上插一脚。”
 
----
-
 ===Original===
 Mara, the crossbow-girl, brought Planter to the place she called the Nest.
 It was hollowed out in the thickest part of the towering jungle, as a rabbit’s form is hollowed among tall grasses. The floor was of plaited and pressed withes, supported on stumps and roots of many tall growths. Rounding upward and outward from this were walls, also of wooden poles and twigs, woven into the growing tangle. The roof was similarly made, but strengthened and waterproofed with earth, dried and baked by some sort of intense heat.
@@ -8825,8 +8685,6 @@ True enough, Planter was dark of complexion, with black curls and ruddy tan jaws
 
 “地球？”她复述了一遍，“你从那儿来？咦，我们大伙儿也都是啊。”
 
----
-
 ===Original===
 Down a trail went a patrol of Skygors. Among them, not much under them in size, tramped Max. His broad shoulders bore a great burden of supplies from the ship. At the head of the procession, next to the chief, walked Disbro.
 As someone else was saying to Planter at almost the same moment, the chief Skygor boomed to Disbro: “You are not like men we know.”
@@ -8850,8 +8708,6 @@ Disbro understood only part, and took exception to that. “I’m no slave of yo
 “不。是对等的人。我们早就需要对等的男人，好去宰了那些野姑娘。”
 
 “你瞧见了吧，迪斯布罗先生？”马克斯在后头搭腔。
-
----
 
 ===Original===
 David Planter was embarrassed.
@@ -8992,6 +8848,8 @@ Mara studied the massed logs that made a rough raft. “Skygor work. And eke the
 
 玛拉端详着那堆拼成粗陋木筏的圆木。“斯凯戈的手笔。还有你飞船上捆的那圈铁丝绳。”
 
+“他们叫斯凯戈抓走了？抓去当奴隶？”普兰特又爬了下来。他的手摸向腰间的斯凯戈手枪，脸色紧绷发白。“我要把他们救回来。你说的那座沼泽城在哪儿？”
+
 ===Original===
 She pointed. “Not far. But the way is perilous. The trails throng with Skygors, and there is the spell.”
 “That sounds like some old superstition,” snorted Planter. “I’m not afraid of Skygors. I killed two today.”
@@ -9054,8 +8912,6 @@ Just beyond them the branches thinned out over a great open space in the jungle.
 她起身，两人再度上路。又走了一程，她再次停住，抬手一指。
 
 就在前方，枝叶稀疏下去，露出丛林间一大片空旷。铺天盖地的白雾穹顶下，横陈着斯凯戈的沼泽城。
-
----
 
 ===Original===
 Planter, gazing in wonder at the strange city, thought of old Venice, or of a beaver colony in a diked pond. Before and beneath him was a quiet greeny-clear body of water. Around its rim grew shrubs, bushes and huge reeds, their roots clasping the great facing of white rock which apparently paved the banks and bottom of the pool. In the water itself, poking above the surface in little pointed clusters and plainly visible where they extended beneath, were the houses of the Skygors.
@@ -9150,8 +9006,6 @@ Meanwhile, he was falling, through branches and leafage, to splash clumsily into
 
 紧接着他正往下坠，穿过枝叶，笨重地扑通落进泥潭水里。噪声戛然而止。斯凯戈围了上来，蹼手牢牢抓住他，而他早已被榨干，只庆幸那一片安静，无力反抗。
 
----
-
 ===Original===
 He may have fainted. Later on, he could not be sure. But his next clear memory was of lying in one of the inflated paddle-boats, in which sat Skygors with weapons. There also sat Disbro, watching him intently.
 “Disbro!” muttered Planter. “They got you, too?”
@@ -9166,7 +9020,7 @@ Planter studied Disbro. “Easy does it,” he said softly. “Better not act as
 
 “迪斯布罗！”普兰特咕哝，“你也叫他们逮了？”
 
-“不，可没‘也把你逮了’，”迪斯布罗学着他腔调，“我跟他们搭伙了，明白吗？”
+“不，可没‘也把我逮了’，”迪斯布罗学着他腔调，“我跟他们搭伙了，明白吗？”
 
 普兰特坐起来，两只斯凯戈把武器抽出一半，警告他。“我还当你被俘了，”他含含糊糊地说。
 
@@ -9195,6 +9049,8 @@ Inside, he found himself in a large bare room with dry, roughcast walls. Disbro 
 
 船把他们送到一座巨大圆筒建筑水线处的一个门洞前。迪斯布罗同他的新朋友们大摇大摆走了进去。一名卫兵用枪管捅捅普兰特，叫他跟上。普兰特依言而行，回头望见另一艘船，马克斯坐在上头，还带着他扛的那一大堆行李。几只斯凯戈跟马克斯同船，分明相处得不错。马克斯也看见了普兰特，脸抽动着皱起来，像在费劲地想理出个道理。
 
+进了门，他发现自己在一间大而空荡的屋子里，墙面干燥粗糙。迪斯布罗等在那里，身边一只斯凯戈，那一身繁复的锁子甲表明他是个军官。
+
 ===Original===
 “Disbro,” boomed this individual cordially, “You say this is your enemy? What shall be done to him?”
 “I leave that to you, Phra,” answered Disbro, with the grand manner of bestowing gifts. “You have your own ways of handling such problems. I am content.”
@@ -9205,8 +9061,6 @@ Like Mara and the other crossbow-girls, this man was blond, but the resemblance 
 “Below with him! Put him to the spring mill!”
 
 ===Chinese===
-进了门，他发现自己在一间大而空荡的屋子里，墙面干燥粗糙。迪斯布罗等在那里，身边一只斯凯戈，那一身繁复的锁子甲表明他是个军官。
-
 “迪斯布罗，”这位热络地轰鸣道，“你说这是你的仇人？该怎么发落他？”
 
 “这就交给你了，弗拉（Phra），”迪斯布罗答道，摆出赏赐礼物般的大方派头。“这类难题，你们自有办法。我没有意见。”
@@ -9326,8 +9180,6 @@ Planter went to the kettles for another helping of stew, and ate more slowly. �
 
 “还是少说为妙，”格兰菲尔凑近了低语。“这种话交不上几个朋友。”
 
----
-
 ===Original===
 Planter changed the subject, asking various questions about Venus. His companions eyed him strangely as he displayed his ignorance, but made cheerful answer.
 The noise that had overwhelmed him was a vibrating metal instrument, they said. Their description made it sound like an organ of sorts. As he had surmised, it was always in some sort of operation, and could be turned on full force if need be. The Skygors, with senses meant to endure great noises, were not hurt by such a din, but human ears would be tortured if not quickly closed. “Our labors give the instrument power,” informed Glanfil, rather proudly.
@@ -9402,8 +9254,6 @@ Again Disbro waved the words away. “Why should I? I’ll run them, too. Look, 
 “你到底打的什么主意？”普兰特追问。
 
 “我就是法律，”迪斯布罗敲敲胸口。“眼下我跟斯凯戈搭伙。回头兴许把它们也报销了。可不管怎么着，我是第一个登上金星的远征队的指挥官。我有权以我自己的名义占领它。”他站起身，嗓音清亮而傲然地扬起来。“占领，跟哥伦布一样！不是一个大陆——是一整个世界！”
-
----
 
 ===Original===
 Planter, leaning forward on his stool, clutched the edge of the table so strongly that his knuckles whitened.
@@ -9555,8 +9405,6 @@ Now he knew why he had been told, with such a voice of doom, to jump into the wa
 
 这下他明白了，为什么它们要用那样一种宣判死刑的口气，叫他自己跳进水里。
 
----
-
 ===Original===
 Planter’s blood was still up because of that brisk battle with Disbro. He was young, strong, in gilt-edge condition. His new impulse was to keep on fighting, against the thing which had the size, the intention, and apparently the appetite, to engulf him.
 The huge swimmer was a Skygor, of tremendous size. Logic in the back of Planter’s head bade him not to be amazed; on this damp, fecund world, monsters of such sort were not too unthinkable. As it broke surface, he heard a hubbub like many steam sirens. The smaller Skygors, on housetops and bridges, were all chanting some sort of ear-bursting litany, waving their flippers in unison. Plainly they worshiped this giant of their race. He, Planter, was a gift﻿—a sacrifice.
@@ -9579,6 +9427,8 @@ But then it gasped, wriggled. The paw opened, the knife fell. Planter managed to
 
 可紧接着它倒抽一口气，扭动起来。爪子一松，刀落了。普兰特赶在刀入水前一把抄住。片刻后他看清了缘由——一双人类的大手从后面扣住了那条黏滑的喉咙。那斯凯戈挣扎着，被拖回窗内不见了。原处露出马克斯那张平实憨直的脸。
 
+“呃！”马克斯咕噜一声，“你遇上麻烦啦，普兰特先生？”
+
 ===Original===
 He put out a hand to help. At the same moment a monstrous flipper struck at Planter, driving him deep under water.
 He filled his lungs with air at the last moment, spun and tried to kick away. His enemy had its hooked claws in his clothing and was drawing him toward the dark cavern of its mouth. Planter struck with the knife he had snatched, and buried the blade in the slimy-green lower lip of the creature. It let go, and a cloud of blood﻿—red as the blood of Earth’s creatures﻿—suddenly obscured the water, so that Planter could attempt another escape.
@@ -9589,8 +9439,6 @@ Coarsely built Max might have been. Stupid he undoubtedly was. Cowardly and clum
 He had time for no more, for he, too, submerged. Planter clasped his knife in his teeth, and turned in the water. He could not desert that plucky rescuer.
 
 ===Chinese===
-“呃！”马克斯咕噜一声，“你遇上麻烦啦，普兰特先生？”
-
 他伸手来拉。就在同一瞬，一只巨大的蹼掌拍向普兰特，把他深深拍进水里。
 
 他在最后一刻吸满一肺空气，一个翻身想蹬开。敌人的钩爪已抠进他的衣裳，把他朝那张暗窟窿似的嘴拖去。普兰特抡起抢来的刀，一刀扎进那东西黏绿的下唇。它撒了爪，一团血——红得和地球生灵的血一样——霎时染浑了水，普兰特这才得了个再逃的机会。
@@ -9651,9 +9499,7 @@ Max laughed, very cheerfully. “What a wallop that sea-elephant has! I guess it
 
 “怎么——回事——”普兰特只能气若游丝。
 
-马克斯笑得畅快极了。“那头海象的拳可真够劲！我看它把我的脑子打进原形了。当年在地球上，也是一记重拳把我打回了糊涂。这么着，顺理成章——”
-
-是啊，顺理成章。……马克斯不再是一副大汉身子里那个混沌痴傻的孩子了。
+马克斯笑得畅快极了。“那头海象的拳可真够劲！我看它把我的神志打回来了。当年在地球上，是一记重拳把我打糊涂的。这么着，顺理成章——”
 
 ===Original===
 Yes, logical.﻿ ﻿… Max was no longer a dim, stupid child in a big man’s body.
@@ -9665,6 +9511,8 @@ She sprang across the prostrate form of Planter. He managed to rise to an elbow,
 Pale fire flashed. The string hummed. At a scant five feet of distance she slammed a pen-missile full into the thing’s immense chest.
 
 ===Chinese===
+是啊，顺理成章。……马克斯不再是一副大汉身子里那个混沌痴傻的孩子了。
+
 普兰特觉出自己在垮。他的力气打光了。才一转身朝丛林去，他就一个趔趄栽倒，仰面翻了过去。
 
 整座水城的景象尽收眼底。斯凯戈成群结队地涌来抓他，挤上充气船，或者泅水。因为在它们前头，一个恶魔似的怪物正往外爬——就是他和马克斯躲闪至今的那具庞然怪胎。它用强壮而笨拙的双腿直立起来，眼睛四处剜探，搜寻猎物的踪迹。
@@ -9675,6 +9523,8 @@ Pale fire flashed. The string hummed. At a scant five feet of distance she slamm
 
 她跃过普兰特俯卧的身子。他撑起一边胳膊肘时，她正好抢在来势汹汹的死神跟前站定。它高高耸在她头顶，双爪扬起，要抓要碾。可她已举起了弩。
 
+苍白的火光一闪。弦声嗡鸣。隔着不过五英尺，她把一枚笔状弹丸整个轰进那东西宽阔的胸膛。
+
 ===Original===
 It staggered back from her, its face gone into a terrible oversize mask of awful pain. Those great legs, like dark, gnarled stumps, bowed and bent. It fell uncouthly, supported itself on spread hands. Planter could see the hole Mara had burned in it, a great red raw pit the size of a bushel basket. Then it was down, motionless. Dead.
 Max had helped Planter up. “Can you run?” he was demanding.
@@ -9684,8 +9534,6 @@ Max had helped Planter up. “Can you run?” he was demanding.
 Through the jungle to the water’s edge pressed other human figures, in Terrestrial overalls and helmets.
 
 ===Chinese===
-苍白的火光一闪。弦声嗡鸣。隔着不过五英尺，她把一枚笔状弹丸整个轰进那东西宽阔的胸膛。
-
 它踉跄后退，那张脸扭成一具痛苦得骇人的特大号面具。那两条像乌黑瘤桩的大腿弯了、折了。它难看地倒下去，用摊开的手撑了撑。普兰特看得见玛拉在它身上烧出的洞，一个红生生的大坑，有蒲式耳筐那么大。然后它倒了下去，不动了。死了。
 
 马克斯把普兰特扶起来。“还能跑吗？”他连声问。
@@ -9697,8 +9545,6 @@ Through the jungle to the water’s edge pressed other human figures, in Terrest
 “打斯凯戈！瞧，你的朋友们来了！”
 
 丛林里，穿地球连体服、戴地球头盔的人影正朝水边压来。
-
----
 
 ===Original===
 A slim, square-faced man in the neatest of overall costumes had grabbed Planter’s elbow. It was beginning to rain again. Thunder sounded, like Skygors grumbling high in the mist. “Quick!” said the square-faced man. “You’re Planter, aren’t you? And that other man﻿—but where’s Disbro.”
@@ -9754,7 +9600,7 @@ Then he saw that Mara, who had thought of saving his ears, was down at his feet.
 “I knew you would come back,” her lips formed words. “David Planter﻿—my David Planter﻿—”
 
 ===Chinese===
-它是什么时候来的，谁也说不上。忽然间它就在那儿了，用它把自己填满整个空间，仿佛是一件碾压一切的实体。
+它是什么时候来的，谁也说不上。忽然间它就在那儿了，以自身填满整个空间，仿佛是一件碾压一切的实体。
 
 普兰特耳朵半堵着，险些瘫倒。他浑身照旧每一根纤维都在共振，只是还挨得住。他看见马克斯打晃，却站住了。霍默森医生的人，方才几乎稳操胜券，此刻都倒了下去，在半疯的苦楚里翻滚挣扎。普兰特明白了——在他脑子里那个永远在诊断怪事的后厢里，即使在最险的关头也照常运转。
 
@@ -9766,19 +9612,17 @@ Then he saw that Mara, who had thought of saving his ears, was down at his feet.
 
 “我知道你会回来的，”她的唇形拼出话语。“戴维·普兰特——我的戴维·普兰特——”
 
-然后她一跃而起，端平了弩。
-
 ===Original===
 Then she was up, crossbow at the ready.
 Because back came the Skygors, a wave of them in boats and as swimmers. Sure of their victory through sound, they were going to mop up the attackers.
 Max had a rifle. He lifted it, but on inspiration Planter leaped at him and gestured for him to hold fire. From beside one of the fallen Terrestrials he caught a grenade thrower. It was a simple amplification of an ordinary rifle. Upon the muzzle fitted a metal device like a bottomless bottle, the neck clamping tight to the barrel. Into the spread body of the bottle could be slid a cylindrical grenade, the size and shape of a condensed-milk tin. The grenade was pierced with a hole, and the gun, if fired, would send its bullet through that hole, while the gases of the exploding powder operated to hurl the grenade far and forcefully and accurately.
 
 ===Chinese===
+然后她一跃而起，端平了弩。
+
 因为斯凯戈杀回来了，船上的、泅水的，一大浪。它们笃信声音带给它们胜利，要来收拾进攻者了。
 
 马克斯手里有支步枪。他举起来，普兰特灵机一动，扑过去打手势叫他先别开火。他从一名倒下的地球人身边抄起一具榴弹发射器。那不过是普通步枪的一件放大变体：枪口上套一个像无底瓶的金属件，瓶颈紧紧卡住枪管。瓶身张开的肚膛里可以滑进一枚圆筒榴弹，炼乳罐头的大小和形状。榴弹正中穿一个孔，枪一响，子弹正好穿过那个孔，而火药爆发的气体便把榴弹远远地、又猛又准地抛射出去。
-
----
 
 ===Original===
 Planter had never used one, but he had seen them used. A quick check showed him that the rifle’s magazine was full. From the belt of the fallen man he twitched a grenade, slipped it into place. He knelt, placed the rifle butt on the soggy mass of rotting vegetation that made up the shoreside jungle floor. By guess, he slanted his weapon about forty-five degrees forward. The foremost press of Skygors approached.
@@ -9817,6 +9661,8 @@ On the floor, above the basement where the slaves worked, he came face to face w
 
 船在那座普兰特头一回被拖去做奴隶的屋子边靠了岸。那屋子不是为防守造的，进攻者分成小队，在走廊和露天桥上四下扫荡。普兰特冲下楼梯，听见斯凯戈笔状弹丸的噗噗声，和枪火的噼啪你来我往。过了一阵，玛拉和别的姑娘们嚷嚷起来。她们也找到一条船，渡了过来。
 
+在奴隶们干活的地下室上面一层，他迎面撞上一只斯凯戈。那家伙哀求地举起双臂——有臂膀的生灵通用的投降姿势。“我不想打，”这一只告饶，“你是主人。”
+
 ===Original===
 “Then come downstairs,” snapped Planter. He clattered down, among the slaves. “Stop work!” he bawled, almost as loudly as a Skygor, and the men, bred to obey big voices, did so.
 “Outside!” was Planter’s next command. One or two moved to obey, others hung back.
@@ -9827,8 +9673,6 @@ Planter caught the green shoulders and shook the creature roughly. It was larger
 “You will drain the pool,” protested the Skygor.
 
 ===Chinese===
-在奴隶们干活的地下室上面一层，他迎面撞上一只斯凯戈。那家伙哀求地举起双臂——有臂膀的生灵通用的投降姿势。“我不想打，”这一只告饶，“你是主人。”
-
 “那就下楼来，”普兰特厉声说。他咚咚地冲下楼梯，走进奴隶中间。“停工！”他吼，嗓门不输斯凯戈，那些被大嗓门使唤惯了的男人便停了手。
 
 “出去！”是普兰特的下一道令。一两个动了动，其余的磨蹭着不动。
@@ -9843,10 +9687,6 @@ Planter caught the green shoulders and shook the creature roughly. It was larger
 
 “你要把潭放空的，”斯凯戈抗议。
 
-“我要的就是把潭放空，”普兰特说。
-
-“那么——”斯凯戈抓住第三根操纵杆，拉了下去。
-
 ===Original===
 “I want to drain the pool,” Planter said.
 “Then﻿—” The Skygor caught the third lever and pulled it down.
@@ -9857,6 +9697,10 @@ Planter hurried upstairs again. His prisoner kept at his heels.
 “Of course, I believe,” responded the Skygor.
 
 ===Chinese===
+“我要的就是把潭放空，”普兰特说。
+
+“那么——”斯凯戈抓住第三根操纵杆，拉了下去。
+
 普兰特又匆匆上楼。他的俘虏紧随脚跟。
 
 “你为什么帮我？”他问它。
@@ -9896,8 +9740,6 @@ Max brushed his hands together, as if to clear them of dust.
 马克斯两手互相搓了搓，像拍掉灰。
 
 “不知我想这么干多久了，”他说。“上楼看收官去吧。”
-
----
 
 ===Original===
 Out of the mud pool where once a snake-armed krau had pursued Planter, the combined strength of many arms was hoisting the bogged ship. Cables had been woven through pulley-blocks at the tops of the biggest and strongest poolside stems. Free men of Venus, once slaves, hauled on these cables in brief, concerted rhythms. Here and there in the rope-gangs toiled a Skygor, accepting defeat and companionship with the same mild grace. Women﻿—free women﻿—laughed and encouraged, and now and again threw themselves into the tugging labor that was a game, Max oversaw everything.
@@ -10061,7 +9903,7 @@ A new gale of laughter from towering captors all around me. It hushed suddenly a
 
 “我没有心上人。”我顶了一句，想把嗓门装得像个老兵。可他笑得更响了。
 
-“听见没有，弟兄们？”他冲押送队里其他人喊道，“这个小家伙压根儿没过心上人。”他们把咯咯的哄笑同他的笑声搅作一处，我直后悔自己开了口。他们把我的话翻来覆去地学，还添上奚落和哄笑。我皱紧眉头，忍住不哭。这时正是黄昏，一天里最叫人心里发堵的时辰。我们被押着往回走了好几里地，到了一座小镇上什么后备集结的所在。
+“听见没有，弟兄们？”他冲押送队里其他人喊道，“这个小家伙压根儿没有过心上人。”他们把咯咯的哄笑同他的笑声搅作一处，我直后悔自己开了口。他们把我的话翻来覆去地学，还添上奚落和哄笑。我皱紧眉头，忍住不哭。这时正是黄昏，一天里最叫人心里发堵的时辰。我们被押着往回走了好几里地，到了一座小镇上什么后备集结的所在。
 
 “这回真是从摇篮里抓兵了，”高大的蓝衣骑兵正对撞见的熟人说，“这个小毛头——他居然说没有心上人！”
 
@@ -10111,8 +9953,6 @@ There he left me. I could hear him talking to someone in the next room. There wa
 
 他把我撂在那里。我听得见他在隔壁屋里同什么人说话。有一扇窗，我本可以打那儿爬出去。可是天黑，我又累、又饿、又难受，还没满十五岁。要我一路杀回去，穿过格兰特、谢尔曼和其余那些北军，是办不到的。我原地等着，一直等到中士开了门，说：“到这边来，威基特。”
 
----
-
 ===Original===
 
 The front room was lighted by one candle, stuck in its own grease on a table. There sat a tall, gray officer with a chaplain’s cross for insignia. He was eating supper—bread, bacon and coffee. My eyes must have been wolfish, for he asked if I’d have some. I took enough to make a sandwich, and thanked him kindly. Then the chaplain said, “My boy, is it true what Sergeant Jaeger heard? That you’re only a child, and never had a sweetheart?”
@@ -10125,7 +9965,7 @@ I stuck my chin out and stood up straight. The Yankees must be worse than all ou
 
 ===Chinese===
 
-前屋点着一支蜡烛照明，蜡烛插在桌上自己凝出的一摊蜡油里。屋里坐着一位高个子、头发花白的军官，徽记是随军牧师的十字。他正在吃晚饭——面包、咸肉，还有咖啡。我的眼神想必饿狼似的，因为他问我要不要吃一点。我拿了够做一个三明治的分量，诚恳地道了谢。随后随军牧师开了口：“孩子，杰格中士（Sergeant Jaeger）听来的话是真的吗？说你不过是个娃娃，还从来没过心上人？”
+前屋点着一支蜡烛照明，蜡烛插在桌上自己凝出的一摊蜡油里。屋里坐着一位高个子、头发花白的军官，徽记是随军牧师的十字。他正在吃晚饭——面包、咸肉，还有咖啡。我的眼神想必饿狼似的，因为他问我要不要吃一点。我拿了够做一个三明治的分量，诚恳地道了谢。随后随军牧师开了口：“孩子，杰格中士（Sergeant Jaeger）听来的话是真的吗？说你不过是个娃娃，还从来没有过心上人？”
 
 我扬起下巴，站得笔直。要是连他们中间的传道人都拿这种事打趣，那北军只怕比我们南方所有的主笔和演说家骂的还要坏。“长官，”我说，把嗓音沉在胸腔里，“这可不关您的事。”
 
@@ -10171,7 +10011,7 @@ I swallowed the last bite of bacon, and shook my head. “I’ll escape,” I an
 
 ===Chinese===
 
-“只起誓你说的从没过心上人这话是真的。”他说，我便起了誓。随军牧师把书收起来，望向杰格中士。
+“只起誓你说的从来没有过心上人这话是真的。”他说，我便起了誓。随军牧师把书收起来，望向杰格中士。
 
 “我心里有个声音说，我们缺的帮手这回有了——这帮手在我们自家队伍里，原是求不稳的。”他说。“照应好这孩子，没了他，我们就全完了。”
 
@@ -10219,7 +10059,7 @@ I saw a straight, narrow-cut nose, a mouth that must be very red to be so darkly
 
 “有人叫我睡在这儿的，夫人。”我说。“这是您的家吗？”
 
-“是，”她悄声说，“这是我的家。”她在床沿坐下。她的手从我脸上挪到我肩上，那手劲同杰格中士的一样大。“你叫科尔·威基特。你是个勇敢的士兵，可你从来没过心上人。”
+“是，”她悄声说，“这是我的家。”她在床沿坐下。她的手从我脸上挪到我肩上，那手劲同杰格中士的一样大。“你叫科尔·威基特。你是个勇敢的士兵，可你从来没有过心上人。”
 
 ===Original===
 
@@ -10284,8 +10124,6 @@ I stared stupidly, like a country idiot. Jaeger cleared his throat, and tugged h
 “她是谁？”我问，那几个字在喉咙里好半天才挣出来。
 
 “一个我们回头自会登门回访的人。”他粗声粗气地把我打发了。“她当自己能毁掉我们指望的那股力量。该还手了。”
-
----
 
 ===Original===
 
@@ -10475,8 +10313,6 @@ I reached it, groped along until I found a door. There was no latch, handle or e
 
 我挨到跟前，摸索着往前走，直到找着一扇门。门上没有门闩，没有把手，也没有进门按钮，我便抡拳重重砸那厚实的门板。门从里面开了，一股风把我整个人刮进去，扑倒在地。
 
----
-
 ===Original===
 I struck my forehead upon a floor of stone or concrete, and so was half-stunned, but still I could distinguish something like the sound of agitated voices. Then I felt myself grasped, by both shoulders, and drawn roughly erect. The touch restored my senses, and I wrenched myself violently free.
 
@@ -10557,8 +10393,6 @@ The other had drawn a weapon of his own, a pistol-form arrangement. I turned on 
 
 “这是怎么回事？”
 
----
-
 ===Original===
 The challenge was clear, rich, authoritative. Someone else had come, from a rearward door into the stonewalled vestibule where the encounter was taking place.
 
@@ -10625,7 +10459,7 @@ She made a gesture of salute, hand at shoulder height, and reported the matter. 
 “You will have to prove that,” he admonished me.
 
 ===Chinese===
-我们又穿过一道门，我发觉自己置身一间官署。一个穿着满饰浮纹护甲的男人坐在里面。他须着一圈灰白的短须，眼睛比贵妇多丽扎的还要蓝。
+我们又穿过一道门，我发觉自己置身一间官署。一个穿着满饰浮纹护甲的男人坐在里面。他蓄着一圈灰白的短须，眼睛比贵妇多丽扎的还要蓝。
 
 她行了一个敬礼，手举到肩头那么高，把事情禀报了。他点头示意她退到一处角落。
 
@@ -10656,8 +10490,6 @@ This latter man opened wide his clear old eyes at sight of me.
 后面这位老人一看见我，那双清亮的老眼睛猛地睁大了。
 
 “预言中的外乡人！”他叫道，一嗓子惊得我们全体一跳。
-
----
 
 ===Original===
 The officer rose from behind the table. “Are you totally mad, Sporr? You mystic doctors are too apt to become fuddled﻿—”
@@ -11129,8 +10961,6 @@ He looked sidelong at Skip and Oscar, their sharp white teeth busy with the pork
 
 他斜眼瞟着斯基普和奥斯卡，它们雪白的利齿正忙着对付猪肉。“怪物无理可喻。我读不透它们的心。我没法从它们跟前消失。在我的经验里，它们是全然陌生的东西。”
 
----
-
 ===Original===
 They really are terrifying to him, I thought. Like ghosts.﻿ ﻿…
 
@@ -11241,7 +11071,7 @@ Lieutenant Wofforth sat up, supporting himself on his sound arm. “How long hav
 
 “眼下该问的问题，”他说，“是‘出了什么事？’”
 
-两人正在摘头盔。“撞晕了又坠了机，长官，”个子较小的那个——詹克斯（Jenks）——说，露出一张蜡黄凹陷的脸。
+两人正在摘头盔。“引擎熄火坠毁了，长官，”个子较小的那个——詹克斯（Jenks）——说，露出一张蜡黄凹陷的脸。
 
 沃福思中尉（Lieutenant Wofforth）用没受伤的胳膊撑着坐起来。“我昏过去多久了？”
 
@@ -11301,8 +11131,6 @@ He sat at the control and began to write in the log book. Corbett and Jenks drif
 
 “少贫嘴，你们俩，快来帮我穿太空服，”沃福思又起身喊道。“咱们要把雪橇发动机发动起来，离开这儿！”
 
----
-
 ===Original===
 Outside, the sled lay ready under the frigid sky. Wofforth tramped around it, leaned over and poked the load.
 
@@ -11360,8 +11188,6 @@ Wriggling out of his space gear, he lay down, asleep almost before his weary lim
 > 第一日：航向正西。行程 410 英里。余程约 9,590 英里。补给足。士气佳。
 
 蜕下太空服，他躺下身，疲惫的四肢还没来得及松弛开，人几乎已经睡着。
-
----
 
 ===Original===
 Everyone was awake before dawn. They made coffee on the heater, and broke out protein biscuits for breakfast.
@@ -11466,8 +11292,6 @@ Spirits good, Wofforth corrected his entry, and closed the log book. He thought 
 “呸，你这根干柴棍！那你别吃壁虎呀。”
 
 士气高昂——沃福思把日志改了一笔，合上本子。他想起了莉娅·斯特罗明格。她是位极其干练的军官。她的头发黑得像冥王星的夜，眼睛亮得像远方的太阳。
-
----
 
 ===Original===
 Wofforth wrote in his log book:
@@ -11631,8 +11455,6 @@ Stripping, he lowered his body into the makeshift tub and began to scrub himself
 
 他脱了衣裳，把身子沉进那个凑合的浴盆，用一只手搓洗起来。
 
----
-
 ===Original===
 He wakened in the morning to the sound of furious argument.
 
@@ -11755,9 +11577,7 @@ It greatened, yawned. He leaped through, and with a groaning gasp of prayer he d
 
 “就是现在！”他给自己鼓劲，眼看着坑壁上那道裂口朝自己扑来。
 
-裂口变宽，张开大口。他一跃而入，随着一声祈祷似的粗重喘息，把操纵杆猛拽过来，将雪橇拐向正路。
-
----
+裂口变宽，张开大口。他一跃而入，随着一声祈祷似的粗重喘息，把操纵杆猛拽过来，将雪橇向右拐去。
 
 ===Original===
 It worked, as he had not dared hope. The runners bounced, bit. Then he was racing around the inside of the great cup’s rim, like a hurtling bubble on the inner surface of a whirlpool’s funnel. Two miles across, three miles and more on the half diameter—the engine laboring up to three hundred miles an hour, centrifugal force holding it there—

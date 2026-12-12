@@ -16,7 +16,8 @@ Venables regarded the painting with deep interest. All his journalistic instinct
 “I tell you there is no mistake here,” Walter Lance said definitely. “I am prepared to swear that that portrait was painted by my uncle. Of course, you remember the sensation there was at the time when the pictures were stolen. They vanished from the studio in the most mysterious fashion. Two of them were of comparative unimportance, but yonder work my uncle reckons to be the best thing he has ever done. And I quite agree with him.”
 
 ===Chinese===
-“我告诉你，这里头绝没有差错，”沃尔特·兰斯（Walter Lance）斩钉截铁地说，“我敢起誓，那幅肖像出自我叔叔的手笔。当然，当年那几幅画失窃时引起的轰动，你总还记得吧。它们以极其神秘的方式从画室里消失了。其中两幅无足轻重，可那边那一幅，我叔叔认为那是他平生最得意的杰作。这一点我完全赞同。”
+
+“我告诉你，这里头绝没有差错，”沃尔特·兰斯（Walter Lance）斩钉截铁地说，“我敢起誓，那幅肖像出自我叔父的手笔。当然，当年那几幅画失窃时引起的轰动，你总还记得吧。它们以极其神秘的方式从画室里消失了。其中两幅无足轻重，可那边那一幅，我叔父认为那是他平生最得意的杰作。这一点我完全赞同。”
 
 ===Original===
 “A portrait, I suppose?” Venables asked.
@@ -28,13 +29,15 @@ Venables regarded the painting with deep interest. All his journalistic instinct
 “Well, my uncle always denies it. He says the face is more or less a fancy one. And while he is prepared to admit that it is coloured by recollection, he says it is not intended for anybody in particular. But I can see a likeness there.”
 
 ===Chinese===
-“呃，我叔叔向来不承认。他说那张脸多多少少出自想象。虽然他愿意承认画作带着追忆的底色，却又说那并非有意画某一个人。可我看得出来那里面的相像。”
+
+“呃，我叔父向来不承认。他说那张脸多多少少出自想象。虽然他愿意承认画作带着追忆的底色，却又说那并非有意画某一个人。可我看得出来那里面的相像。”
 
 ===Original===
 “Of course you can, and a very strong one, too,” Venables exclaimed. “Do you mean to tell me that your uncle cannot see that that picture is Miss Vera Rayne?”
 
 ===Chinese===
-“你当然看得出来，而且像得厉害，”维纳布斯大声说，“难道你是想告诉我，你叔叔看不出那幅画上画的是薇拉·雷恩（Vera Rayne）小姐？”
+
+“你当然看得出来，而且像得厉害，”维纳布斯大声说，“难道你是想告诉我，你叔父看不出那幅画上画的是薇拉·雷恩（Vera Rayne）小姐？”
 
 ===Original===
 “That is the point I have put to him more than once. He says he can’t see it at all. And there are others who share the same opinion. On the other hand, there are certain friends of ours who take the same view of it as I do myself.”
@@ -52,7 +55,8 @@ Venables regarded the painting with deep interest. All his journalistic instinct
 “Ah, that I can’t tell you,” Walter replied. “Strange as it may seem, my uncle has always refused to say anything about Miss Rayne’s antecedents. All I know is that she is well bred, exceedingly beautiful, and perfect in every way.”
 
 ===Chinese===
-“啊，这个我可说不上来，”沃尔特答道，“说来奇怪，关于雷恩小姐的出身来历，我叔叔向来闭口不谈。我只知道她教养极佳，美貌非凡，无论哪一方面都完美无瑕。”
+
+“啊，这个我可说不上来，”沃尔特答道，“说来奇怪，关于雷恩小姐的出身来历，我叔父向来闭口不谈。我只知道她教养极佳，美貌非凡，无论哪一方面都完美无瑕。”
 
 ===Original===
 “Oh, of course,” Venables said hastily. “But here is Stevens back again. It wouldn’t be a bad plan to ask him point blank where that picture comes from.”
@@ -214,17 +218,19 @@ Stevens grinned and nodded as he tucked the five-pound note into his waistcoat p
 Venables listened carefully enough to Walter’s extraordinary story of the strange photograph, and of the mysterious attack on Lord Ravenspur in his studio, and the subsequent discovery of the yellow handbill. In the light of these disclosures everything was perfectly plain to a mind so astute as that of Venables. He shook his head gravely.
 
 ===Chinese===
-沃尔特讲起那张古怪照片的离奇来历，讲起拉文斯珀勋爵在画室里遭到的神秘袭击，以及后来发现那张黄色传单的经过，维纳布斯听得十分仔细。以维纳布斯那样敏锐的头脑，拿这些内情一对照，一切都昭然若揭。他神色凝重地摇了摇头。
+
+沃尔特讲起那张古怪照片的离奇来历，讲起拉文斯珀勋爵在画室里遭到的神秘袭击，以及后来发现那张黄色戏单的经过，维纳布斯听得十分仔细。以维纳布斯那样敏锐的头脑，拿这些内情一对照，一切都昭然若揭。他神色凝重地摇了摇头。
 
 ===Original===
 “This looks like a vendetta,” he said. “You may depend upon it that Miss Vera Rayne is the unconscious cause of all the mischief. Of course, I am treading on delicate ground now, but I suppose it is just possible that Miss Rayne may be Lord Ravenspur’s daughter. We know that Ravenspur used to spend a great part of his time in Corsica, and everybody is aware of the fact that lovemaking out there is a dangerous business. It looks very much to me as if this man Valdo was working out a plan of revenge, either on his own behalf, or on behalf of some noble family, hailing from that picturesque corner of Europe. My theory is further strengthened by the mysterious way in which these things have come about. See how anxious your uncle is to keep everything out of the hands of the police. I feel quite sure now that the death of Louis Delahay is all part of the same drama. It wouldn’t be a bad plan to mention Luigi Silva’s name to your uncle, and ask him if he has ever heard of the man before.”
 
 ===Chinese===
-“这看上去像一场族间仇杀（vendetta），”他说，“你只管相信，薇拉·雷恩小姐正是这一切祸端的浑然不觉的根由。当然，我这会儿是踩在微妙的地界上了，不过我想，雷恩小姐也未必没有可能，正是拉文斯珀勋爵的女儿。我们知道，拉文斯珀从前大半光阴都消磨在科西嘉，而人人都清楚，在那地方谈情说爱是桩危险的营生。依我看，这个瓦尔多八成是在执行一项复仇计划，不是替他自己，便是替欧洲那个风光如画的角落里出来的某个贵族世家。这些事情发生得如此神秘莫测，更进一步坐实了我的推断。你瞧，你叔叔多么急着要把一切瞒过警方。如今我深信，路易斯·德拉海（Louis Delahay）之死也是同一出戏里的一幕。你不妨向令叔提一提路易吉·西尔瓦（Luigi Silva）这个名字，问问他从前可曾听说过这个人。”
+
+“这看上去像一场族间仇杀（vendetta），”他说，“你只管相信，薇拉·雷恩小姐正是这一切祸端的浑然不觉的根由。当然，我这会儿是踩在微妙的地界上了，不过我想，雷恩小姐也未必没有可能，正是拉文斯珀勋爵的女儿。我们知道，拉文斯珀从前大半光阴都消磨在科西嘉，而人人都清楚，在那地方谈情说爱是桩危险的营生。依我看，这个瓦尔多八成是在执行一项复仇计划，不是替他自己，便是替欧洲那个风光如画的角落里出来的某个贵族世家。这些事情发生得如此神秘莫测，更进一步坐实了我的推断。你瞧，你叔父多么急着要把一切瞒过警方。如今我深信，路易斯·德拉海（Louis Delahay）之死也是同一出戏里的一幕。你不妨向令叔提一提路易吉·西尔瓦（Luigi Silva）这个名字，问问他从前可曾听说过这个人。”
 
 ===Original===
 “That is a good idea,” Walter exclaimed. “I’ll ask my uncle the question before I go to bed tonight.”
 
 ===Chinese===
-“这主意不错，”沃尔特大声说，“今晚睡觉之前，我就去问叔叔这个问题。”
 
+“这主意不错，”沃尔特大声说，“今晚睡觉之前，我就去问叔父这个问题。”

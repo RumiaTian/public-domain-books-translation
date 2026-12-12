@@ -154,13 +154,14 @@ That night he took formal leave of Thuvan Dihn, and though no mention was made o
 Carthoris was not present at the leave-taking, nor was Thuvia. The ceremony was as stiff and formal as court etiquette could make it, and when the last of the Dusarians clambered over the rail of the battleship that had brought them upon this fateful visit to the court of Ptarth, and the mighty engine of destruction had risen slowly from the ways of the landing stage, a note of relief was apparent in the voice of Thuvan Dihn as he turned to one of his officers with a word of comment upon a subject foreign to that which had been uppermost in the minds of all for hours.
 
 ===Chinese===
+
 阿斯托克立在皮马利亚旁，压低的眉弓下，一双黑眼睛眯成两道仇恨的细缝，望着那女人和那男人远去的背影——女人激起了他天性中最狂烈的情欲，而那男人，他此刻认定正是横在他爱情与得偿所愿之间的祸根。
 
 两人的身影没入大厦，阿斯托克耸了耸肩，低声咒骂一句，穿过御苑，朝他和随从下榻的宫殿另一翼走去。
 
 当夜，他向图万·丁正式辞行。虽然花园里那桩事无人提起，但透过杰达克礼数那层冷冰冰的面纱，看得出唯有王室待客的规矩，才压住了他对杜萨尔王子满心的轻蔑，没让它脱口而出。
 
-辞行仪式上卡托里斯不在场，图维亚也不在。典礼办得要多拘泥刻板有多拘泥刻板。当最后一个杜萨尔人翻过战舰的栏杆——正是这艘战舰载着他们来普塔斯宫廷作此凶多吉少的一访——那台庞大的毁灭机器也从停机台的滑道上缓缓升起，这时图万·丁转向一名军官，说了句题外话，题外到与几小时来压在所有人心头的事毫不相干，而他话音里那一丝如释重负，谁都听得出来。
+辞行仪式上卡托里斯不在场，图维亚也不在。典礼办得要多拘泥刻板有多拘泥刻板。当最后一个杜萨尔人翻过战舰的栏杆——正是这艘战舰载着他们来普塔斯宫廷作此凶多吉少的一访——那台庞大的毁灭机器也从起降台的滑道上缓缓升起，这时图万·丁转向一名军官，说了句题外话，题外到与几小时来压在所有人心头的事毫不相干，而他话音里那一丝如释重负，谁都听得出来。
 
 ===Original===
 But, after all, was it so foreign?
@@ -296,9 +297,10 @@ Had he returned at once he would have found her prone upon the ersite bench, her
 Carthoris of Helium had come all unannounced to the court of his father’s friend that day. He had come alone in a small flier, sure of the same welcome that always awaited him at Ptarth. As there had been no formality in his coming there was no need of formality in his going.
 
 ===Chinese===
+
 卡托里斯缓缓退开。他一手抚在心口，一手按在长剑的剑柄圆头上。
 
-「这颗心是你的——永远。」他说。片刻之后，他已走进宫殿，从姑娘的视线里消失了。
+「这颗心与这柄剑都是你的——永远。」他说。片刻之后，他已走进宫殿，从姑娘的视线里消失了。
 
 他若是立刻回头，便会看见她伏在厄尔赛特长凳上，脸埋在臂弯里。她在哭吗？无人看见。
 
@@ -312,11 +314,12 @@ Carthoris’ improvement upon this consisted of an auxiliary device which steere
 “You readily discern the advantages of this invention,” he was saying to Thuvan Dihn, who had accompanied him to the landing stage upon the palace roof to inspect the compass and bid his young friend farewell.
 
 ===Chinese===
+
 他向图万·丁解释说，他不过是在试验自己的一项发明——那艘飞船上装着的一件东西：普通火星航空罗盘的一项巧妙改进。这种罗盘一旦对准某个目的地，便会始终锁定不动，只消让船首恒指罗盘针的方向，便能沿最短路线抵达巴苏姆上的任何一点。
 
 卡托里斯的改进在于一套辅助装置，它能使飞船机械地朝罗盘所向行驶；待飞船到达罗盘所设定地点的正上方，装置便让飞船停住，并同样自动地将其降至地面。
 
-「您一眼就能看出这项发明的好处。」他对图万·丁说。杰达克伴他登上宫殿顶上的停机台，来察看这罗盘，也为年轻的朋友送行。
+「您一眼就能看出这项发明的好处。」他对图万·丁说。杰达克伴他登上宫殿顶上的起降台，来察看这罗盘，也为年轻的朋友送行。
 
 ===Original===
 A dozen officers of the court with several body servants were grouped behind the jeddak and his guest, eager listeners to the conversation﻿—so eager on the part of one of the servants that he was twice rebuked by a noble for his forwardness in pushing himself ahead of his betters to view the intricate mechanism of the wonderful “controlling destination compass,” as the thing was called.
@@ -326,9 +329,10 @@ A dozen officers of the court with several body servants were grouped behind the
 “Provided,” suggested Thuvan Dihn, “you do not chance to collide with some other night wanderer in the meanwhile.”
 
 ===Chinese===
+
 十几名宫廷军官带着几名贴身仆从围在杰达克与贵客身后，竖着耳朵听他们交谈——其中一个仆人听得尤其入神，为了抢到贵人前头细看那件奇妙玩意儿——所谓「目的地控制罗盘」——的复杂构造，竟两次挤到主子们前面，挨了贵族的呵斥。
 
-「举个例子，」卡托里斯接着说，「比如今晚，我要作一整夜的飞行。我把指针拨到右手这只刻度盘上——它代表巴苏姆的东半球——让针尖恰好落在赫利乌姆的经纬度上。然后我发动引擎，裹进睡觉用的丝绸与毛皮里，亮着灯，朝赫利乌姆疾飞而去，深信到了预定时刻，无论我还睡着没有，飞船都会缓缓降向我自家宫殿的停机台。」
+「举个例子，」卡托里斯接着说，「比如今晚，我要作一整夜的飞行。我把指针拨到右手这只刻度盘上——它代表巴苏姆的东半球——让针尖恰好落在赫利乌姆的经纬度上。然后我发动引擎，裹进睡觉用的丝绸与毛皮里，亮着灯，朝赫利乌姆疾飞而去，深信到了预定时刻，无论我还睡着没有，飞船都会缓缓降向我自家宫殿的起降台。」
 
 「前提是，」图万·丁提了一句，「你在半道上别撞上别的夜游人。」
 
@@ -582,6 +586,7 @@ A smile played upon his lips as he completed his task and turned to one who wait
 The warrior-artificer bowed. “Man builds naught,” he said, “that man may not destroy.” Then he left the cabin with the sketch.
 
 ===Chinese===
+
 另一艘飞船正朝南方的赫利乌姆疾飞。舱内，一个高大的红人俯身对着一只翻过来的凉鞋柔软的鞋底。他用精密的仪器测量着上面一件小物件留下的浅浅印痕。他身旁的拍纸簿上画着一把钥匙的轮廓，他正在上面记下测量的结果。
 
 完成任务后，他唇边浮起一丝笑意，转向桌子对面等候的人。
@@ -592,7 +597,6 @@ The warrior-artificer bowed. “Man builds naught,” he said, “that man may n
 
 战士工匠躬身一礼。「人造得出什么，」他说，「人便毁得掉什么。」说完，他带着草图出了舱。
 
----
 ===Original===
 As dawn broke upon the lofty towers which mark the twin cities of Helium—the scarlet tower of one and the yellow tower of its sister—a flier floated lazily out of the north.
 
@@ -795,7 +799,8 @@ In the council chamber of John Carter, Warlord of Mars, was Tardos Mors, Jeddak 
 Carthoris left the council chamber, and hastened to his palace.
 
 ===Chinese===
-瓦斯·科尔造访赫利乌姆王子王宫的第二天，双城上下人心惶惶，一片哗然，而这喧腾在卡托里斯的王宫里达到了顶点。消息传来：普塔斯的图维亚在她父王的宫廷被人劫走；随消息一同传来的，还有一层遮遮掩掩的暗示——赫利乌姆王子很可能对这桩勾当和公主的下落都知情不少。
+
+瓦斯·科尔进入赫利乌姆王子王宫的第二天，双城上下人心惶惶，一片哗然，而这喧腾在卡托里斯的王宫里达到了顶点。消息传来：普塔斯的图维亚在她父王的宫廷被人劫走；随消息一同传来的，还有一层遮遮掩掩的暗示——赫利乌姆王子很可能对这桩勾当和公主的下落都知情不少。
 
 火星大统领约翰·卡特的议事厅里，坐着赫利乌姆杰达克塔多斯·莫尔斯、其子小赫利乌姆杰德莫尔斯·卡杰克（Mors Kajak）、卡托里斯，以及帝国的一二十位大贵族。
 
@@ -1631,7 +1636,8 @@ Here seemed to be the principal force of the attacking horde. Here a great platf
 This, then, must be the notorious Hortan Gur, Jeddak of Torquas, the fierce old ogre of the southwestern hemisphere, as only for a jeddak are platforms raised in temporary camps or upon the march by the green hordes of Barsoom.
 
 ===Chinese===
-他没被发现，真是个奇迹，因为骑马的武士不断在营地与森林之间来来去去。漫长的一天渐渐过去，他仍旧继续着这看似徒劳的搜寻；将近日落时，他来到了正对西城墙一座巨大城门的地方。
+
+他没被发现，真是个奇迹，因为骑乘索阿特的武士不断在营地与森林之间来来去去。漫长的一天渐渐过去，他仍旧继续着这看似徒劳的搜寻；将近日落时，他来到了正对西城墙一座巨大城门的地方。
 
 这里似乎聚集着进攻部族的主力。这里搭起了一座高台，卡托里斯看见台上蹲踞着一个魁梧的绿人武士，四周围着他的族人。
 
@@ -1665,7 +1671,8 @@ The Torquasians were not looking in the direction of the forest. All eyes had be
 Carthoris had covered about half the distance between the forest and the green warriors, when a new factor succeeded in still further directing the attention of the latter from him.
 
 ===Chinese===
-于是，约翰·卡特之子——众杰达克之杰达克、巴苏姆大统领——疯了。他的父亲当年透过它怒视过无数仇敌的那层血红色的旧日迷雾，浮上了他的眼睛。
+
+于是，众杰达克之杰达克、巴苏姆大统领约翰·卡特的儿子疯了。他的父亲当年透过它怒视过无数仇敌的那层血红色的旧日迷雾，浮上了他的眼睛。
 
 他那半是地球血统的筋肉一呼即应，载着他腾跃如飞，直扑那个殴打他心上人的绿人怪物。
 
@@ -2383,6 +2390,7 @@ Then he hesitated, but Jav seized him by the wrist.
 “Come!” he whispered. “Or he will have the bowmen upon you, and this time there will be no escape. Did you not see how futile is your steel against thin air!”
 
 ===Chinese===
+
 贾夫紧贴着他擦身而过，低声耳语：
 
 「跟我来——他伤不了她，顶多是杀了她；而这件事，你留下与否他都能干。咱们最好现在就走——相信我。」
@@ -2393,7 +2401,7 @@ Then he hesitated, but Jav seized him by the wrist.
 
 他又犹豫起来，贾夫却一把攥住了他的手腕。
 
-「走啊！」他低声道，「不然他就要叫弓手来对付你了，这一回你可逃不掉。你没看见吗，你的钢刀对着稀薄的空气，是多么不管用！」
+「走啊！」他低声道，「不然他就要叫弓手来对付你了，这一回你可逃不掉。你没看见吗，你的钢剑对着稀薄的空气，是多么不管用！」
 
 ===Original===
 Carthoris turned unwillingly to follow. As the two left the room he turned to his companion.
@@ -2977,9 +2985,10 @@ The girl glanced apprehensively about, first for signs of the return of the bowm
 The wall behind the dais was pierced by two small doorways, hidden by heavy hangings. Thuvia was running quickly towards one of these when she heard the clank of a warrior’s metal at the end of the apartment behind her.
 
 ===Chinese===
+
 图维亚惊呆了。弓手们哪儿去了？他们为何不放箭？这一切究竟是什么意思？
 
-刚才一瞬间，屋里还神秘地挤满武装的人，显然是受召来护卫他们的杰达克；可现在，她的所作所为明明摆在眼前，他们却又同来时一样神秘地消失了，只留她独自伴着他们君主的躯体——她的长剑锋刃，才送进过那躯体的肋间。
+刚才一瞬间，屋里还神秘地挤满武装的人，显然是受召来护卫他们的杰达克；可现在，她的所作所为明明摆在眼前，他们却又同来时一样神秘地消失了，只留她独自伴着他们君主的躯体——她那细长的利刃，才送进过那躯体的肋间。
 
 姑娘惶惶四顾，先看弓手有没有回转的迹象，再找有没有脱身的路。
 
@@ -3031,11 +3040,12 @@ She held up her crimsoned blade that he might see it.
 “No,” she said, “he did not harm me.”
 
 ===Chinese===
+
 卡托里斯已到她身旁。他目光一扫，厅内景象尽收眼底——瘫在地板上一动不动的杰达克——正朝隐蔽出口奔去的姑娘。
 
 「他伤着你了吗，图维亚？」他问。
 
-她举起染血的剑给他看。
+她举起染血的匕首给他看。
 
 「没有，」她说，「他没有伤我。」
 
@@ -3533,13 +3543,14 @@ Suddenly an inspiration came to Carthoris.
 The suggestion seemed to hearten the Lotharian, and in another moment the three stood behind solid ranks of huge bowmen who hurled taunts and menaces at the advancing company emerging from the walled city.
 
 ===Chinese===
+
 贾夫脸色发白，抖了起来。到了这紧要关头，他似乎丢掉了信念给予他的勇气。巨大的班斯回身朝着逼近的弓手低吼。卡托里斯挡在图维亚与敌人之间，面对他们，静候冲锋的结果。
 
 灵光一闪，卡托里斯有了主意。
 
 「用你的弓手去迎击塔里奥的弓手！」他向贾夫喊道，「让咱们看看两股心智之间实体化的大战！」
 
-这提议似乎给洛萨人壮了胆。转瞬间，三人身后已立起一排排结实的巨汉弓手，朝着从城里涌出的那队人马叫骂威吓。
+这提议似乎给洛萨人壮了胆。转瞬间，三人身前已立起一排排结实的巨汉弓手，朝着从城里涌出的那队人马叫骂威吓。
 
 ===Original===
 Jav was a new man the moment his battalions stood between him and Tario. One could almost have sworn the man believed these creatures of his strange hypnotic power to be real flesh and blood.
@@ -3551,11 +3562,12 @@ Carthoris and Thuvia had difficulty in reconciling the reality of it all with th
 They saw Jav’s forces grow correspondingly until all about them rolled a sea of fighting, cursing warriors, and the dead lay in heaps about the field.
 
 ===Chinese===
+
 自己的营队一挡在他与塔里奥之间，贾夫顿时像换了个人。几乎可以起誓说，这人当真相信他这催眠异术造出的造物是血肉之躯。
 
 呐喊着嘶哑的战号，他们冲向塔里奥的弓手。带倒钩的箭矢又急又密地飞掠。人中箭倒下，地面被血染红。
 
-卡托里斯和图维亚很难把眼前这一切的「真实」同他们知道的真相调和起来。他们看见一队又一队乌坦（utan，连队）步伐齐整地开出城门，去增援塔里奥最先派出来捉拿他们的那支寡不敌众的队伍。
+卡托里斯和图维亚很难把眼前这一切的「真实」同他们知道的真相调和起来。他们看见一队又一队乌坦（utan，百人队）步伐齐整地开出城门，去增援塔里奥最先派出来捉拿他们的那支寡不敌众的队伍。
 
 他们也看见贾夫的兵力相应膨胀，直到四周翻滚着一片厮杀叫骂的战士之海，死尸在战场上堆积成丘。
 
@@ -3963,7 +3975,8 @@ Good fortune was with them, however, and although they sighted two detachments o
 And so they came, upon the morning of the third day, within sight of the glistening domes of distant Aaanthor. Throughout the journey Carthoris had ever strained his eyes ahead in search of Thuvia and the great banth; but not till now had he seen aught to give him hope.
 
 ===Chinese===
-那是一段漫长而乏味的旅程，危机四伏。弓手赶不上卡托里斯的脚程——这颗小行星的引力阻滞之力远比地球小得多，他的肌肉载着他在行星表面奔行如飞。巴苏姆人一天走五十英里算是不错的平均速度，可约翰·卡特的儿子若肯丢下这位新结识的同伴，一天走上一百多英里也易如反掌。
+
+那是一段漫长而乏味的旅程，危机四伏。弓手赶不上卡托里斯的脚程——这颗小星球的引力阻滞之力远比地球小得多，他的肌肉载着他在行星表面奔行如飞。巴苏姆人一天走五十英里算是不错的平均速度，可约翰·卡特的儿子若肯丢下这位新结识的同伴，一天走上一百多英里也易如反掌。
 
 一路上，他们随时有被托夸斯游队发现的危险，在抵达托夸斯边界之前尤其如此。
 
@@ -4035,13 +4048,14 @@ To the girl’s memory flashed the occasion upon which he had used those same wo
 Then she had not chidden him for the use of that familiar salutation, nor did she chide him now, though she was promised to another. She wondered at herself﻿—flushing at her own turpitude; for upon Barsoom it is a shameful thing for a woman to listen to those two words from another than her husband or her betrothed.
 
 ===Chinese===
+
 此刻他已喘着粗气，停在她面前。脸上燃着勇敢的、鼓舞人的笑。
 
 「鼓起勇气，我的公主。」他轻声道。
 
 姑娘的记忆里电光一闪：他也说过同样的话——在洛萨塔里奥的觐见厅里，当地面大理石开始倾斜下滑、载着他们滑向未知命运的时候。
 
-那一次，她没有责怪他用这亲昵的称呼；这一次她也没有，尽管她已许配他人。她暗自诧异——为自己这般不知廉耻而红了脸；因为在巴苏姆，女子听丈夫或未婚夫之外的男人说出这两个字，乃是可耻之事。
+那一次，她没有责怪他用这亲昵的称呼；这一次她也没有，尽管她已许配他人。她暗自诧异——为自己这般不知廉耻而红了脸；因为在巴苏姆，女子听丈夫或未婚夫之外的男人说出这个称呼，乃是可耻之事。
 
 ===Original===
 Carthoris saw her flush of mortification, and in an instant regretted his words. There was but a moment before the green warriors would be upon them.
@@ -4199,7 +4213,8 @@ Carthoris had read of the existence of tribes of apes that seemed to be progress
 As he glanced about the courtyard, he saw fully fifty of the hideous beasts, squatting on their haunches, and at a little distance from him another human being, closely guarded.
 
 ===Chinese===
-在地下通道里疾行了半个多钟头——地下通道是巴苏姆一切城池，无论今古，的共同特色——掳他的人忽然钻进一座院子的月光里，这里离中央广场已经很远。
+
+在地下通道里疾行了半个多钟头——地下通道是巴苏姆古今一切城池的共同特色——掳他的人忽然钻进一座院子的月光里，这里离中央广场已经很远。
 
 卡托里斯立刻看出，自己落在了巴苏姆大白猿一个部族的手里。先前让他认不准袭击者身份的，只有他们胸口的毛——因为大白猿除了头顶那一蓬炸开的乱毛，浑身是光的。
 
@@ -4299,7 +4314,8 @@ Kar Komak laughed.
 “You forget,” he said, “that they are but thin air﻿—figments of my brain. They will vanish, unscathed, when we have no further need for them. Praised be your first ancestor, redman, that you thought of this chance in time! It would never have occurred to me to imagine that I might wield the same power that brought me into existence.”
 
 ===Chinese===
-猿群怒啸着跳起来迎击。一阵箭雨半路迎头罩下，打翻了一打畜生，滚在地上没了声息。随后猿群与对手短兵相接。他们全部心神都被进攻者占了——连看守也撇下俘虏加入战团。
+
+猿群怒啸着跳起来迎击。一阵箭雨半路迎头罩下，打翻了十来头畜生，滚在地上没了声息。随后猿群与对手短兵相接。他们全部心神都被进攻者占了——连看守也撇下俘虏加入战团。
 
 「走！」卡·科马克低声道，「趁我那些弓手引开他们的注意，咱们现在可以逃了。」
 
@@ -4399,6 +4415,7 @@ The other bull, still squealing and enraged, followed after his fellow. There wa
 Even in the hands of the giant green men bridle reins would be hopelessly futile against the mad savagery and mastodonic strength of the thoat, and so they are guided by that strange telepathic power with which the men of Mars have learned to communicate in a crude way with the lower orders of their planet.
 
 ===Chinese===
+
 卡托里斯立刻猜破他们的错误，并加以利用。他知道，杀戮的快感会让他们即便发觉了误会也再打个没完，除非真凶现身岔开他们的注意。于是他抓紧时间继续穿过屋子，奔向对面那道门——门通向里面的围场，凶悍的索阿特正在那里嘶叫着互相打斗。
 
 一到这儿，摆在面前的可不是轻松差事。逮住并骑上这样一头惯常暴怒、桀骜难驯的畜生，即便在最好的条件下也绝非儿戏；何况眼下分秒必争、又须屏息敛声——换一个不像大统领之子那样足智多谋、乐观豁达的人，多半要觉得全然无望了。
@@ -4411,7 +4428,7 @@ Even in the hands of the giant green men bridle reins would be hopelessly futile
 
 另一头雄兽兀自嘶叫着、怒气冲冲，跟着同伴去了。两头都没笼头，因为这些奇特的生灵全凭暗示驾驭——它们若肯受驾驭的话。
 
-即便在绿人巨汉手里，缰绳笼头对付索阿特的疯狂凶暴和巨象般的力量也是全然无用，所以驭使他们的是那种奇异的心灵感应力——火星人凭它学会了与这颗行星上的低等生灵作粗浅的沟通。
+即便在绿人巨汉手里，缰绳笼头对付索阿特的疯狂凶暴和巨象般的力量也是全然无用，所以驭使它们的是那种奇异的心灵感应力——火星人凭它学会了与这颗行星上的低等生灵作粗浅的沟通。
 
 ===Original===
 With difficulty Carthoris urged the two beasts to the gate, where, leaning down, he raised the latch. Then the thoat that he was riding placed his great shoulder to the skeel-wood planking, pushed through, and a moment later the man and the two beasts were swinging silently down the avenue to the edge of the plaza, where Kar Komak hid.
@@ -4859,13 +4876,14 @@ And then the noble spoke, and like a flash it all came back to Carthoris﻿—th
 “And blessed be yours, Turjun,” replied Vas Kor.
 
 ===Chinese===
+
 「图尔均。」卡托里斯接口道，一把抓过脑中冒出的头一个名字。
 
 说话间，他的目光飞快扫向正走进屋来的高大武士。那魁伟的身形、那张沉默寡言的脸，还有那道从太阳穴直划到嘴角的青灰色剑疤，从前在哪里见过？
 
 「瓦斯·科尔，」卡托里斯在心里默念，「瓦斯·科尔！」这人从前在哪儿见过？
 
-待那贵族一开口，往事便电光石火般涌回卡托里斯脑海——那回在普塔斯停机台上，他正向图万·丁讲解新罗盘的种种机巧时站在前排的那名仆役；还有他动身踏上那趟倒霉的普塔斯之行当夜，独自看守他机库的那个奴隶——正是那趟旅行，鬼使神差地把他送到了遥远的阿南索。
+待那贵族一开口，往事便电光石火般涌回卡托里斯脑海——那回在普塔斯起降台上，他正向图万·丁讲解新罗盘的种种机巧时站在前排的那名仆役；还有他动身踏上那趟倒霉的普塔斯之行当夜，独自看守他机库的那个奴隶——正是那趟旅行，鬼使神差地把他送到了遥远的阿南索。
 
 「瓦斯·科尔，」他朗声重复道，「今日相会，托庇贵先祖之福。」那杜萨尔人哪里猜得到，这句巴苏姆人受引见时的客套话底下，藏着多么深的一层意思。
 
@@ -4905,9 +4923,10 @@ But his hand moved not toward the dagger’s hilt, for first Vas Kor must serve 
 And then, too, there was the instigator of the entire foul plot. *He* must pay the penalty; and who better than Vas Kor could lead the Prince of Helium to Astok of Dusar?
 
 ===Chinese===
+
 屋后一片开阔地里停着一艘飞船——一艘不小的巡洋运输舰，可载许多人，又快，火力也足。卡托里斯便睡在这里，卡·科马克和其他新兵也一样，由舰上的杜萨尔正规武士看守着。
 
-将近午夜，瓦斯·科尔从儿子的宅子回到舰上，径直进了自己的舱房。当值的正是卡托里斯和一名杜萨尔人。那贵族从他身旁一英尺之内走过——从悬在他甲具上那柄细长的赫利乌姆长剑一英尺之内走过时，这位赫利乌姆人好不容易才压住一抹冷笑。
+将近午夜，瓦斯·科尔从儿子的宅子回到舰上，径直进了自己的舱房。当值的正是卡托里斯和一名杜萨尔人。那贵族从他身旁一英尺之内走过——从悬在他甲具上那柄细长的赫利乌姆利刃一英尺之内走过时，这位赫利乌姆人好不容易才压住一抹冷笑。
 
 那本是多么容易的事！多么容易报那一记卑劣的暗算之仇——为赫利乌姆、为普塔斯、为图维亚报仇！
 
@@ -5069,13 +5088,14 @@ Already Vas Kor was commencing to presume upon his power over the young prince. 
 “As you say, Vas Kor!” he exclaimed. “You shall be a jed when the thing is done,” and then, to himself: “Nor will it then be difficult for me to find a jed I do not love.”
 
 ===Chinese===
+
 「我要当杰德。」瓦斯·科尔直截了当地说。
 
 阿斯托克迟疑了。
 
 「得先死一个杰德，才能再立一个杰德啊。」他辩道。
 
-「杰德又不是没死过，」瓦斯·科尔厉声道，「给你找个你不爱的杰德，想必不难，阿斯托克——不爱的人可多着呢。」
+「杰德又不是没死过，」瓦斯·科尔厉声道，「给你找个你不爱的杰德，想必不难，阿斯托克——不爱你的人可多着呢。」
 
 瓦斯·科尔已经开始拿捏起自己对这位年轻王子的权势。阿斯托克立刻就察觉、也立刻就领会了这位部下微妙的变化。一条狡计钻进了他那懦弱而邪恶的脑袋。
 
@@ -5225,13 +5245,14 @@ Close beside it was another drop that was utilized by common warriors. Carthoris
 “To the death,” replied Kar Komak.
 
 ===Chinese===
+
 可这些盟军能及时赶到战场、帮上赫利乌姆吗？还是说，赫利乌姆根本用不着他们？
 
-卡托里斯随图里亚号上其他船员一道，听了不少闲谈与传言。北来、南来两支赶来增援赫利乌姆舰队的消息，无人知晓；整个杜萨尔都深信，如今再没有什么能救得了赫利乌姆这个古老的强权，它注定要从巴苏姆的高空被永远抹去。
+卡托里斯随图里亚号上其他船员一道，听了不少闲谈与传言。从南方和北方赶来增援赫利乌姆的两支舰队，无人知晓；整个杜萨尔都深信，如今再没有什么能救得了赫利乌姆这个古老的强权，它注定要从巴苏姆的高空被永远抹去。
 
 卡托里斯虽是赫利乌姆的忠贞之子，也觉得连他挚爱的海军，未必斗得过三大强国合到一处的兵力。
 
-此时，图里亚号靠上了阿斯托克王宫上方的停机台。王子与瓦斯·科尔匆匆下船，钻进一架升降舱——那要把他们送到王宫下层。
+此时，图里亚号靠上了阿斯托克王宫上方的起降台。王子与瓦斯·科尔匆匆下船，钻进一架升降舱——那要把他们送到王宫下层。
 
 紧挨着它另有一架升降舱，供普通武士使用。卡托里斯碰了碰卡·科马克的手臂。
 
@@ -5473,9 +5494,10 @@ A moment later Carthoris and Thuvia entered the corridor from the secret chamber
 “It is fortunate that you left me here, red man,” said the bowman. “I but just now intercepted one who seemed overanxious to reach this door—it was he whom they call Astok, Prince of Dusar.”
 
 ===Chinese===
+
 想到自己一石二鸟，既算计了那贵族又顺势除了他，阿斯托克禁不住要咧嘴而笑。可就在他转过拐角时，迎面撞上一个赤褐色头发、白皮肤的高大巨人。
 
-那人并不多问来意，挥着长剑便扑了上来，阿斯托克接连格挡了十来记凶狠的劈砍，才脱出身来，顺着跑道狼狈逃回。
+那人并不多问来意，挥着长剑便扑了上来，阿斯托克接连格挡了十来记凶狠的劈砍，才脱出身来，顺着坡道狼狈逃回。
 
 片刻之后，卡托里斯和图维亚从密室走进走廊。
 
@@ -5605,13 +5627,14 @@ The girl nodded.
 “I am going to try to take the survivors aboard,” he continued. “It will need both Kar Komak and myself to man the guns while the Kaolians take to the boarding tackle. Keep her bow depressed against the rifle fire. She can bear it better in her forward armour, and at the same time the propellers will be protected.”
 
 ===Chinese===
+
 徽旗在微风中刚一展开，*图里亚号*的船首便朝地面猛地俯冲下去。
 
 「你能驾驶她吗？」卡托里斯问图维亚。
 
 姑娘点了点头。
 
-「我要设法把幸存者接上船来，」他接着说，「得我和卡·科马克两个操纵火炮，考尔人去抓登船索。顶着步枪火力时要把船首压低。她前部装甲最经得起打，这样推进器也能同时受到保护。」
+「我要设法把幸存者接上船来，」他接着说，「得我和卡·科马克两个操纵火炮，考尔人去抓登船索具。顶着步枪火力时要把船首压低。她前部装甲最经得起打，这样推进器也能同时受到保护。」
 
 ===Original===
 He hurried to the cabin as Thuvia took the control. A moment later the boarding tackle dropped from the keel of the *Thuria*, and from a dozen points along either side stout, knotted leathern lines trailed downward. At the same time a signal broke from her bow:
@@ -5713,7 +5736,8 @@ At the top of his lungs he voiced the savage war-cry of his forgotten day. He ro
 Leaping over the ship’s side to the ground, he joined the last of his bowmen as they raced off over the dead sea-bottom in pursuit of the fleeing green horde.
 
 ===Chinese===
-一队接一队的乌坦（utan，绿人军队的连队）从*图里亚号*的腹中涌出，扑向那些倒霉的绿人。库兰·提斯和他的考尔人瞪大眼睛，惊得说不出话——成千上万这样陌生而剽悍的战士，竟从那艘舒舒服服顶多容纳五十人的小船的舱梯里鱼贯而出。
+
+一队接一队的乌坦从*图里亚号*的腹中涌出，扑向那些倒霉的绿人。库兰·提斯和他的考尔人瞪大眼睛，惊得说不出话——成千上万这样陌生而剽悍的战士，竟从那艘舒舒服服顶多容纳五十人的小船的舱梯里鱼贯而出。
 
 绿人终于顶不住人海如潮的猛攻了。起初是缓缓地，他们在赭色平原上节节后退。弓手们穷追不舍。卡·科马克站在*图里亚号*的甲板上，兴奋得浑身发颤。
 

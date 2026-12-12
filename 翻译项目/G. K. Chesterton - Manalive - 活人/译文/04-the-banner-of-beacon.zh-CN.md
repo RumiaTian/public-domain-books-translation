@@ -74,7 +74,7 @@ But when Smith was in wild spirits he grew more and more serious, not more and m
 "And so there *is* a whale on the premises for all you know," asseverated Smith, striking the table with passion. "I bet you've never examined the premises! I bet you've never been round at the back as I was this morning—for I found the very thing you say could only grow on a tree. There's an old sort of square tent up against the dustbin; it's got three holes in the canvas, and a pole's broken, so it's not much good as a tent, but as a Canopy—" And his voice quite failed him to express its shining adequacy; then he went on with controversial eagerness: "You see I take every challenge as you make it. I believe every blessed thing you say couldn't be here has been here all the time. You say you want a whale washed up for oil. Why, there's oil in that cruet-stand at your elbow; and I don't believe anybody has touched it or thought of it for years. And as for your gold crown, we're none of us wealthy here, but we could collect enough ten-shilling bits from our own pockets to string round a man's head for half an hour; or one of Miss Hunt's gold bangles is nearly big enough to—"
 
 ===Chinese===
-「宅子里就是有一头鲸，你懂什么。」史密斯斩钉截铁，激动地捶着桌子。「我打赌你们从来没察看过宅子！我打赌你们从来没像我今早那样绕到后头去过——因为我找到了你说的那种只能长在树上的东西。垃圾桶边靠着一件旧的四四方方的帐篷；帆布上有三个洞，一根杆也断了，当帐篷是没什么大用了，可当华盖——」他的嗓音竟不足以表达它那光彩夺目的胜任；随后他又带着论战的热切说下去：「你瞧，你们出什么题我都照单全收。你们说的每一件不可能会在这儿的东西，我都信它一直就在这儿。你说要冲一头鲸上岸来炼油。嗐，你胳膊肘边那个调味架里就有油；我相信多少年没人碰过它、想过它了。至于你的金王冠，咱们这儿没一个阔人，可咱们能从各自口袋里凑出足够的十先令银币，串起来在谁头上箍半个钟头；要不，亨特小姐哪只金镯子差不多就够——」
+「宅子里就是有一头鲸，你懂什么。」史密斯斩钉截铁，激动地捶着桌子。「我打赌你们从来没察看过宅子！我打赌你们从来没像我今早那样绕到后头去过——因为我找到了你说的那种只能长在树上的东西。垃圾桶边靠着一件旧的四四方方的帐篷；帆布上有三个洞，一根杆也断了，当帐篷是没什么大用了，可当华盖——」他的嗓音竟不足以表达它那光彩夺目的胜任；随后他又带着论战的热切说下去：「你瞧，你们出什么题我都照单全收。你们说的每一件不可能会在这儿的东西，我都信它一直就在这儿。你说要冲一头鲸上岸来炼油。嗐，你胳膊肘边那个调味架里就有油；我相信多少年没人碰过它、想过它了。至于你的金王冠，咱们这儿没一个阔人，可咱们能从各自口袋里凑出足够的十先令金币，串起来在谁头上箍半个钟头；要不，亨特小姐哪只金镯子差不多就够——」
 
 ===Original===
 The good-humoured Rosamund was almost choking with laughter. "All is not gold that glitters," she said, "and besides—"
@@ -152,7 +152,7 @@ The French windows, thus flung open, let in an evening even lovelier than that o
 
 「说真的，」罗莎蒙德对迈克尔·穆恩说，「他该送疯人院去。你说是不是？」
 
-「恕我冒昧。」迈克尔相当阴沉地问；他黝黑的长脸映着落日，成了一团暗影，也不知是无意还是心境使然，在这满园的社交狂欢里，他显出一副孤零零、甚至满怀敌意的模样。
+「你说什么？」迈克尔相当阴沉地问；他黝黑的长脸映着落日，成了一团暗影，也不知是无意还是心境使然，在这满园的社交狂欢里，他显出一副孤零零、甚至满怀敌意的模样。
 
 「我只是说史密斯先生该进疯人院。」那位小姐重复道。
 
@@ -230,7 +230,7 @@ With the intellectual cruelty of which the Celt is capable when his abysses are 
 
 迈克尔沉默了几秒——那是凯尔特人深渊造反时特有的理智的残忍——然后退后一步，讥诮地一躬身。「当然，不是字面上的真。」他说，「只是实实在在的真。一则寓言吧？一篇社会讽刺。」
 
-「我恨透了、也鄙视透了你的讽刺！」罗莎蒙德·亨特喊道，把她全套泼辣的女性人格像旋风一样放了出来，字字句句都往伤人处说，「我鄙视它，就像鄙视你的劣等烟草、你那懒洋洋的讨厌做派、你的咆哮、你的激进主义、你的旧衣裳、你那份破小报、你样样稀松的烂成功。我不管你们管这叫不叫势利，我喜欢生活、喜欢成功、喜欢好看的东西、喜欢行动。你拿第欧根尼（Diogenes）吓不着我；我更喜欢亚历山大（Alexander）。」
+「我恨透了、也鄙视透了你的讽刺！」罗莎蒙德·亨特喊道，把她全套泼辣的女性人格像旋风一样放了出来，字字句句都往伤人处说，「我鄙视它，就像鄙视你的劣等烟草、你那懒洋洋的讨厌做派、你的咆哮、你的激进主义、你的旧衣裳、你那份破小报、你样样事情的彻底失败。我不管你们管这叫不叫势利，我喜欢生活、喜欢成功、喜欢好看的东西、喜欢行动。你拿第欧根尼（Diogenes）吓不着我；我更喜欢亚历山大（Alexander）。」
 
 「*Victrix causa deae*——胜利的事业自会讨得女神欢心。」迈克尔阴郁地说；这下更惹恼了她，因为她不懂这话什么意思，只当它俏皮。
 

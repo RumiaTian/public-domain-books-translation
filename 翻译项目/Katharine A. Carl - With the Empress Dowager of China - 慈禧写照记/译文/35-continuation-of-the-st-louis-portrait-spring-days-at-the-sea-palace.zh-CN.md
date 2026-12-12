@@ -6,9 +6,9 @@ There began now to be some discussion as to what would be the most propitious da
 Her Majesty ordered a magnificent frame for the portrait. She, herself, made the design. The Double Dragon at the top struggled for the “flaming pearl” with the character “*Sho*” on it. The sides were elaborately carved in designs representing the symbol of “ten thousand” years with the characters for longevity. The frame was to be set in a superbly carved stand, as the Chinese do their mirrors. The whole, of rare camphor-wood, was made by Her Majesty’s own artisans at the Palace﻿—the most expert workmen in China.
 
 ===Chinese===
-此时开始有人议论，究竟哪一日才是画像完工最为吉利的日子。我原以为画完便是，谁知不然。皇太后命人查阅历书，议定四月十九日乃完工的吉时，且须在午后四时之前！皇太后将这日子的“吉兆”告知于我，问我届时能否完工。原来画像开笔的日子是精心择定的，如今连完工的时辰也颇费了一番斟酌！皇太后殷切盼我的答复——能否恰在这吉日完工——神情颇为焦虑。我起初难以应承，因我从未想过要在某一特定时刻收笔！待我终于告诉她，四月十九日午后四时之前可以完工，她满心欢喜，说“好极了”，并请我务必“不要让她失望”。画像将近完工时，她常到画室里来，亲自看着我把种种饰物一一描上，似乎视这些配件与肖像本身同等紧要。因觐见之后每每疲惫不堪，此时她在前往觐见大殿之前，给了我两三次坐班的机会，我接连两三日从清晨六点半画到八点。凤冠上的珠宝，皆按朝廷规制，成了反复斟酌的题目。往往一颗珠宝画上之后，她又觉不甚合意，以为换一样更佳。她似乎以为，将珠宝从画上去掉，便如同从她身上取下一件饰物那般容易。但凡这些更改之请，她说来都如此和颜悦色，我从未有过半句怨言。她有时会说：“我给你添了许多麻烦，你真是太好了。”我倒不嫌麻烦，只是这些改动损耗了画面的鲜润，于整幅画的艺术效果并无增益。
+此时开始有人议论，究竟哪一日才是画像完工最为吉利的日子。我原以为画完便是，谁知不然。皇太后命人查阅历书，议定四月十九日乃完工的吉时，且须在午后四时之前！皇太后将这日子的「吉兆」告知于我，问我届时能否完工。原来画像开笔的日子是精心择定的，如今连完工的时辰也颇费了一番斟酌！皇太后殷切盼我的答复——能否恰在这吉日完工——神情颇为焦虑。我起初难以应承，因我从未想过要在某一特定时刻收笔！待我终于告诉她，四月十九日午后四时之前可以完工，她满心欢喜，说「好极了」，并请我务必「不要让她失望」。画像将近完工时，她常到画室里来，亲自看着我把种种饰物一一描上，似乎视这些配件与肖像本身同等紧要。因觐见之后每每疲惫不堪，此时她在前往觐见大殿之前，给了我两三次坐班的机会，我接连两三日从清晨六点半画到八点。凤冠上的珠宝，皆按朝廷规制，成了反复斟酌的题目。往往一颗珠宝画上之后，她又觉不甚合意，以为换一样更佳。她似乎以为，将珠宝从画上去掉，便如同从她身上取下一件饰物那般容易。但凡这些更改之请，她说来都如此和颜悦色，我从未有过半句怨言。她有时会说：「我给你添了许多麻烦，你真是太好了。」我倒不嫌麻烦，只是这些改动损耗了画面的鲜润，于整幅画的艺术效果并无增益。
 
-皇太后又为这幅画像定制了一架华美的画框，图样是她亲手所绘。框顶双龙戏珠，珠上镌一“寿”字。两侧精雕细琢，刻着“万”字不断头的纹样与“寿”字图案。画框将嵌于一架雕工绝妙的座子之中，恰如中国人镶嵌铜镜的法子。整座画框以上等樟木制成，出自皇太后宫中的匠人之手——乃是全中国最精湛的良工。
+皇太后又为这幅画像定制了一架华美的画框，图样是她亲手所绘。框顶双龙戏珠，珠上镌一「寿」字。两侧精雕细琢，刻着「万」字不断头的纹样与「寿」字图案。画框将嵌于一架雕工绝妙的座子之中，恰如中国人镶嵌铜镜的法子。整座画框以上等樟木制成，出自皇太后宫中的匠人之手——乃是全中国最精湛的良工。
 
 ===Original===
 The days were lengthening now, the trees beginning to bud and the flowers in the courts to bloom. The icy fetters that had locked the lake were broken; the boats again glided over its bosom. In the mornings we no longer had to take the winter “chairs” and be carried the long distance from the gates to the Throne-room. The comfortable boats once more lay moored at the foot of the landing-steps, just within the gates, and we enjoyed again those ideal trips across the lake.
@@ -18,7 +18,7 @@ The Empress Dowager began to take long promenades now and was much out-of-doors.
 Sometimes we would see the Empress Dowager in her Japanese jinricksha. This was a beautiful, gold-lacquered affair in dragon form, the two dragons’ heads in front. It had splendid gold-lacquered shafts and wheels﻿—the latter with rubber tires. It was pulled by one eunuch and pushed by another, and Her Majesty seemed greatly to enjoy this novelty for a while, but she said she preferred to walk or to be carried in her open chair, as a usual thing.
 
 ===Chinese===
-此时日头渐长，树木抽芽，庭中百花竞相开放。锁住湖面的冰枷已然断裂，船只又在其波光之上轻轻滑行。清晨我们不再须乘坐冬日的轿椅，从宫门一路抬到正殿那么远的一段路。那几只舒适的游船又重新泊在登岸的石阶脚下——就在宫门内侧——我们得以再度享受那几趟横渡湖面的理想之旅。
+此时日头渐长，树木抽芽，庭中百花竞相开放。锁住湖面的冰枷已然断裂，船只又在其波光之上轻轻滑行。清晨我们不再须乘坐冬日的轿椅，从宫门一路抬到宝座殿那么远的一段路。那几只舒适的游船又重新泊在登岸的石阶脚下——就在宫门内侧——我们得以再度享受那几趟横渡湖面的理想之旅。
 
 皇太后此时常出来作长距离的散步，多半时日都在户外。有时清晨我们赶到时，她已在花园之中了。一日我们在湖畔遇见她，便在彼处行了晨间请安之礼。又一日，她与皇上正在视察新建的殿宇——这些殿宇是为了替代联军占据北京时被焚毁的那些建筑，当年瓦德西伯爵（Count von Waldersee）曾将统帅部设于西苑之内。在被焚殿宇的旧址上，一座座壮丽的新厦正拔地而起。皇上与皇太后各带各的随从，仔细察看这些新建筑的每一处，似乎对其进展颇为关切。两宫驾临之时，工匠们自然要暂且回避。这些新殿之中，有一座将专门用来款待应邀入宫的外国人，其建造已在许多地方迁就了外国的式样。但愿它不至于失去中国的风神！我深信外国人见了这种革新必会引以为憾，他们宁愿要那地道的中国式陈设，哪怕它不太合乎现代招待会的需要。
 
@@ -32,7 +32,7 @@ There was also in the Sea Palace, as well as at the Summer Palace, a number of a
 In April, kite-flying time begins in China. High Officials and dignified literati indulge in the pastime as well as children and young people. The popular pastimes of the people, as well as their serious occupations, being always honored in the Palace, kites were, of course, sent off by the Empress Dowager and the Ladies. The first day the kites were to be flown Her Majesty sent for me to come into the garden, where the kite-flying was to take place. The kites were of paper, wonderfully fashioned, representing birds, fish, bats, and even personages. The strings were wound on curiously shaped reels and the cleverness with which Her Majesty let out the string and manipulated the kites was wonderful. After she had let one go, she graciously handed me her own reel and told me she would teach me to fly a kite. I was hard at work at my painting when I was called out into the garden and I wished to return to it as soon as possible; and as I knew I would not be very clever at kite-flying, I begged her to allow me to watch her instead. The young Empress and Princesses were also very proficient in flying them, and Her Majesty flew hers as she did everything else, with unusual grace.
 
 ===Chinese===
-西苑的宫苑之内，还安装了另外两种新式而新奇的代步之物。其一是条小铁路，从外门直通至寝宫，配有机车及一应行车设备。这是几位趋新的大臣所造，原想借此博得皇太后对某项铁路计划的支持。然而皇太后虽常说她在真正的铁路上曾有过一次旅行，如何津津有味，她的性情却太讲实用，对这种“玩具”式的乐趣不感兴趣。机车扑扑的喷气声，那些小车厢，还有为这么短一段毫无用处的路程大费周章——她到底受不住。
+西苑的宫苑之内，还安装了另外两种新式而新奇的代步之物。其一是条小铁路，从外门直通至寝宫，配有机车及一应行车设备。这是几位趋新的大臣所造，原想借此博得皇太后对某项铁路计划的支持。然而皇太后虽常说她在真正的铁路上曾有过一次旅行，如何津津有味，她的性情却太讲实用，对这种「玩具」式的乐趣不感兴趣。机车扑扑的喷气声，那些小车厢，还有为这么短一段毫无用处的路程大费周章——她到底受不住。
 
 西苑与颐和园之中，还各有汽车数辆，乃是中国出洋回来的王公大臣进呈两宫的，作为欧洲文明中一项新奇之物。其中一辆装点得金碧辉煌——通体御用明黄，髹以金漆，饰以双龙。车身四周镶着玻璃，车内设有形如宝座的座位，专为皇太后而设。至于司机若皇太后在车内，便须立着开车——这一难题彼时还未解决。然而这一回皇太后倒愿意将祖宗规矩抛诸脑后，一心想试乘一回这些汽车。只是她身边侍从极力反对，哪怕只在苑内走一小段也不肯。他们唯恐出事。我在宫中之时，她始终未曾试过一回，但我深信，以她那敢作敢为的性情，一日不曾坐过这种新式车马游历一番，便一日不得安宁。
 
@@ -48,7 +48,7 @@ When all was ready the Emperor took the handles of the plow and guided it down a
 ===Chinese===
 一个晴美的春日清晨，宫中船夫身手矫捷，轻撑着我们悄然滑过湖面。我倚在软垫之上，沉醉于眼前静谧可爱的景致，饱吸着春日里那不可名状的芳馨——正当此时，我那慵懒四顾、满怀惬意的目光，忽然瞥见远处湖岸上有一群男子。晨光洒在他们绣金朝服的金线之上，又以五彩的光芒点染他们帽顶的花翎，其所佩戴的品级与官阶便一览无遗。
 
-在宫禁之内见到男子乃是极不寻常之事，我顿时全神贯注，心知必有重大典礼正在进行。尤其待我定睛细看，只见那群人中间有一位身量不高、装束较他人朴素的人物——我当即认出，正是皇上。船渐行渐近，我看见皇上走向一架套着牛的犁，那犁就立在田中不远之处。真是天赐良机！我竟得以亲眼目睹皇上耕下这一年的第一犁！因为正式的典礼要到次日才在先农坛举行——就在那座宏大的三重天坛附近。我所见的乃是宫苑之内的“亲耕”之礼，只有皇室亲王与满洲最高贵族方得在旁观礼。
+在宫禁之内见到男子乃是极不寻常之事，我顿时全神贯注，心知必有重大典礼正在进行。尤其待我定睛细看，只见那群人中间有一位身量不高、装束较他人朴素的人物——我当即认出，正是皇上。船渐行渐近，我看见皇上走向一架套着牛的犁，那犁就立在田中不远之处。真是天赐良机！我竟得以亲眼目睹皇上耕下这一年的第一犁！因为正式的典礼要到次日才在先农坛举行——就在那座宏大的三重天坛附近。我所见的乃是宫苑之内的「亲耕」之礼，只有皇室亲王与满洲最高贵族方得在旁观礼。
 
 一切就绪之后，皇上扶住犁柄，引犁沿着地上划好的垄沟前行，待土翻起，便将种子撒入其中。此礼所用之牛，我曾听说是白色的，然在宫中这场典礼之上，却是一种柔和的浅黄褐色。这牛似乎久经训练，举止间自有一番端严，恰与在场诸人的神情相称，也合于这场合的肃穆庄重。
 

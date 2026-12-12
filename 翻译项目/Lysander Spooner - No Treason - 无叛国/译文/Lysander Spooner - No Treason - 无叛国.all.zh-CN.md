@@ -200,7 +200,7 @@ There is, therefore, no alternative but to say, either that the separate, indivi
 Clearly this individual consent is indispensable to the idea of treason; for if a man has never consented or agreed to support a government, he breaks no faith in refusing to support it. And if he makes war upon it, he does so as an open enemy, and not as a traitor—that is, as a betrayer, or treacherous friend.
 
 ===Chinese===
-显然，这种个别的同意，对于叛国（treason）的观念乃不可或缺；因为一个人倘若从未同意或约定支撑一个政府，那么他拒绝支撑它，并未背弃任何信义。而倘若他向它开战，他是以公开敌人的身份这样做，而不是以叛徒（traitor）——即出卖者、背信的伪友——的身份。
+显然，这种个别的同意，对于叛国（treason）的观念乃不可或缺；因为一个人倘若从未同意或约定支撑一个政府，那么他拒绝支撑它，并未背弃任何信义。而倘若他向它开战，他是以公开敌人的身份这样做，而不是以叛国者（traitor）——即出卖者、背信的伪友——的身份。
 
 ===Original===
 All this, or nothing, was necessarily implied in the Declaration made in 1776. If the necessity for consent, then announced, was a sound principle in favor of three millions of men, it was an equally sound one in favor of three men, or of one man. If the principle was a sound one in behalf of men living on a separate continent, it was an equally sound one in behalf of a man living on a separate farm, or in a separate house.
@@ -254,13 +254,13 @@ Thus the whole Revolution turned upon, asserted, and, in theory, established, th
 George the Third called our ancestors traitors for what they did at that time. But they were not traitors *in fact*, whatever he or his laws may have called them. They were not traitors in fact, because they betrayed nobody, and broke faith with nobody. They were his equals, owing him no allegiance, obedience, nor any other duty, except such as they owed to mankind at large. Their political relations with him had been purely voluntary. They had never pledged their faith to him that they would continue these relations any longer than it should please them to do so; and therefore they broke no faith in parting with him. They simply exercised their natural right of saying to him, and to the English people, that they were under no obligation to continue their political connection with them, and that, for reasons of their own, they chose to dissolve it.
 
 ===Chinese===
-乔治三世（George the Third）称我们的先辈因当时的所作所为而为叛徒。但无论他或他的法律怎样称呼他们，他们*事实上*并不是叛徒。说他们事实上不是叛徒，是因为他们没有出卖任何人，没有对任何人背信。他们与他是平等的，不欠他任何效忠、服从或任何其他义务，只欠他们对全人类所负的义务。他们与他的政治关系原是纯粹自愿的。他们从未向他立信担保，说这些关系要延续到他们乐意之时以后；因此他们与他决裂，并未背弃任何信义。他们只是行使了自己的自然权利，向他、也向英国人民声明：他们没有义务继续与他们的政治联系，而且出于自己的理由，他们选择解除这种联系。
+乔治三世（George the Third）称我们的先辈因当时的所作所为而为叛国者。但无论他或他的法律怎样称呼他们，他们*事实上*并不是叛国者。说他们事实上不是叛国者，是因为他们没有出卖任何人，没有对任何人背信。他们与他是平等的，不欠他任何效忠、服从或任何其他义务，只欠他们对全人类所负的义务。他们与他的政治关系原是纯粹自愿的。他们从未向他立信担保，说这些关系要延续到他们乐意之时以后；因此他们与他决裂，并未背弃任何信义。他们只是行使了自己的自然权利，向他、也向英国人民声明：他们没有义务继续与他们的政治联系，而且出于自己的理由，他们选择解除这种联系。
 
 ===Original===
 What was true of our ancestors, is true of revolutionists in general. The monarchs and governments, from whom they choose to separate, attempt to stigmatize them as traitors. But they are not traitors in fact; inasmuch as they betray, and break faith with, no one. Having pledged no faith, they break none. They are simply men, who, for reasons of their own—whether good or bad, wise or unwise, is immaterial—choose to exercise their natural right of dissolving their connection with the governments under which they have lived. In doing this, they no more commit the crime of treason—which necessarily implies treachery, deceit, breach of faith—than a man commits treason when he chooses to leave a church, or any other voluntary association, with which he has been connected.
 
 ===Chinese===
-我们的先辈如此，一般的革命者亦莫不如此。他们选择与之分离的君主和政府，企图把叛徒的污名加于其身。但他们事实上并不是叛徒，因为他们没有出卖任何人，没有对任何人背信。未曾立信，便无所背弃。他们只是一些人，出于自己的理由——理由是好是坏、是智是愚，无关宏旨——选择行使自己的自然权利，解除自己与一向生活于其下的政府的联系。这样做时，他们并没有犯下叛国罪——此罪必然意谓着背信、欺诈、毁约——正如一个人选择脱离他一向所属的教会或任何其他自愿团体时，并没有犯下叛国罪一样。
+我们的先辈如此，一般的革命者亦莫不如此。他们选择与之分离的君主和政府，企图把叛国者的污名加于其身。但他们事实上并不是叛国者，因为他们没有出卖任何人，没有对任何人背信。未曾立信，便无所背弃。他们只是一些人，出于自己的理由——理由是好是坏、是智是愚，无关宏旨——选择行使自己的自然权利，解除自己与一向生活于其下的政府的联系。这样做时，他们并没有犯下叛国罪——此罪必然意谓着背信、欺诈、毁约——正如一个人选择脱离他一向所属的教会或任何其他自愿团体时，并没有犯下叛国罪一样。
 
 ===Original===
 This principle was a true one in 1776. It is a true one now. It is the only one on which any rightful government can rest. It is the one on which the Constitution itself professes to rest. If it does not really rest on that basis, it has no right to exist; and it is the duty of every man to raise his hand against it.
@@ -280,6 +280,8 @@ If the men of the Revolution designed to incorporate in the Constitution the abs
 In subsequent numbers, the author hopes to show that, under the principle of individual consent, the little government that mankind need, is not only practicable, but natural and easy; and that the Constitution of the United States authorizes no government, except one depending wholly on voluntary support.
 
 ===Chinese===
+---
+
 在后续各分册中，作者希望表明：在个人同意的原则之下，人类所需要的那一点小小的政府，不仅切实可行，而且自然而简便；并且，美利坚合众国宪法所授权的政府，唯有全然依赖自愿支撑的那一种。
 
 ## II The Constitution / 第二分册　宪法
@@ -400,7 +402,7 @@ This is the only definition of treason given by the Constitution, and it is to b
 To determine, then, what is treason *in fact*, we are not to look to the codes of Kings, and Czars, and Kaisers, who maintain their power by force and fraud; who contemptuously call mankind their “subjects;” who claim to have a special license from Heaven to rule on earth; who teach that it is a religious duty of mankind to obey them; who bribe a servile and corrupt priesthood to impress these ideas upon the ignorant and superstitious; who spurn the idea that their authority is derived from, or dependent at all upon, the consent of their people; and who attempt to defame, by the false epithet of traitors, all who assert their own rights, and the rights of their fellow men, against such usurpations.
 
 ===Chinese===
-那么，要判定什么才是*事实上的*叛国，我们不要去看那些国王、沙皇和德皇的法典：他们靠武力和欺诈维持权势；轻蔑地把人类唤作自己的「臣民」（subjects）；自称领有上天特赐的在世统治特许状；教导世人说，服从他们乃人类的宗教义务；收买奴颜婢膝、腐化堕落的教士，把这套观念灌进愚昧迷信的人心里；唾弃那种主张他们的权威源自人民同意、或无论如何须以人民同意为凭的观念；并且拿「叛徒」这顶诬妄的帽子，加给一切主张自身权利与同胞权利、起来反抗这等篡夺的人。
+那么，要判定什么才是*事实上的*叛国，我们不要去看那些国王、沙皇和德皇的法典：他们靠武力和欺诈维持权势；轻蔑地把人类唤作自己的「臣民」（subjects）；自称领有上天特赐的在世统治特许状；教导世人说，服从他们乃人类的宗教义务；收买奴颜婢膝、腐化堕落的教士，把这套观念灌进愚昧迷信的人心里；唾弃那种主张他们的权威源自人民同意、或无论如何须以人民同意为凭的观念；并且拿「叛国者」这顶诬妄的帽子，加给一切主张自身权利与同胞权利、起来反抗这等篡夺的人。
 
 ===Original===
 Instead of regarding this false and calumnious meaning of the word treason, we are to look at its true and legitimate meaning in our mother tongue; at its use in common life; and at what would necessarily be its true meaning in any other contracts, or articles of association, which men might voluntarily enter into with each other.
@@ -592,7 +594,7 @@ Obviously there can be no law of treason more stringent than has now been stated
 The practical difficulty with our government has been, that most of those who have administered it, have taken it for granted that the Constitution, *as it is written* was a thing of no importance; that it neither said what it meant, nor meant what it said; that it was gotten up by swindlers, (as many of its authors doubtless were,) who said a great many good things, which they did not mean, and meant a great many bad things, which they dared not say; that these men, under the false pretence of a government resting on the consent of the whole people, designed to entrap them into a government of a part, who should be powerful and fraudulent enough to cheat the weaker portion out of all the good things that were said, but not meant, and subject them to all the bad things that were meant, but not said. And most of those who have administered the government, have assumed that all these swindling intentions were to be carried into effect, in the place of the written Constitution. Of all these swindles, the treason swindle is the most flagitious. It is the most flagitious, because it is equally flagitious, in principle, with any; and it includes all the others. It is the instrumentality by which all the others are made effective. A government that can at pleasure accuse, shoot, and hang men, as traitors, for the one general offence of refusing to surrender themselves and their property unreservedly to its arbitrary will, can practice any and all special and particular oppressions it pleases.
 
 ===Chinese===
-我们政府在实践上的症结一向是：历来临理政府的大多数人，都把这样的事当作理所当然：宪法*白纸黑字所写的*内容无足轻重；它说的不是它所指的，它指的也不是它所说的；它是一伙骗子（其起草者中无疑颇多此辈）炮制出来的东西：这些人说了许多动听的话却并不作此想，存了许多坏的念头却不敢说出口；这些人打着政府立足于全体人民之同意的虚伪旗号，蓄意以一个部分人的政府诱全体人民入彀——这一部分人只须足够强大、足够奸诈，便可把说过而并未作数的一切美事从较弱的那部分人手中骗光，再把想做而不敢明言的一切恶事尽数加于他们身上。而历来临理政府的大多数人都认定：应当让这一切欺诈意图付诸实施，以取代那部成文宪法。在这一切骗局之中，叛国骗局最为罪大恶极。说它最罪大恶极，是因为它在原则上同任何其他骗局一样恶毒，并且把其余一切骗局囊括在内；正是凭借这个工具，其余一切骗局才得以奏效。一个政府，倘能随意把人当作叛国者加以控告、枪杀、绞死，罪名只有一个总名：拒绝把自己和自己的财产毫无保留地交给它的专断意志摆布——那么，任何特殊的、具体的压迫，它都做得出来，且随心所欲。
+我们政府在实践上的症结一向是：历来执掌政府的大多数人，都把这样的事当作理所当然：宪法*白纸黑字所写的*内容无足轻重；它说的不是它所指的，它指的也不是它所说的；它是一伙骗子（其起草者中无疑颇多此辈）炮制出来的东西：这些人说了许多动听的话却并不作此想，存了许多坏的念头却不敢说出口；这些人打着政府立足于全体人民之同意的虚伪旗号，蓄意以一个部分人的政府诱全体人民入彀——这一部分人只须足够强大、足够奸诈，便可把说过而并未作数的一切美事从较弱的那部分人手中骗光，再把想做而不敢明言的一切恶事尽数加于他们身上。而历来执掌政府的大多数人都认定：应当让这一切欺诈意图付诸实施，以取代那部成文宪法。在这一切骗局之中，叛国骗局最为罪大恶极。说它最罪大恶极，是因为它在原则上同任何其他骗局一样恶毒，并且把其余一切骗局囊括在内；正是凭借这个工具，其余一切骗局才得以奏效。一个政府，倘能随意把人当作叛国者加以控告、枪杀、绞死，罪名只有一个总名：拒绝把自己和自己的财产毫无保留地交给它的专断意志摆布——那么，任何特殊的、具体的压迫，它都做得出来，且随心所欲。
 
 ===Original===
 The result—and a natural one—has been that we have had governments, State and national, devoted to nearly every grade and species of crime that governments have ever practised upon their victims; and these crimes have culminated in a war that has cost a million of lives; a war carried on, upon one side, for chattel slavery, and on the other for political slavery; upon neither for liberty, justice, or truth. And these crimes have been committed, and this war waged, by men, and the descendants of men, who, less than a hundred years ago, said that all men were equal, and could owe neither service to individuals, nor allegiance to governments, except with their own consent.
@@ -634,19 +636,19 @@ The first and second numbers of this series were published in 1867. For reasons 
 The Constitution has no inherent authority or obligation. It has no authority or obligation at all, unless as a contract between man and man. And it does not so much as even purport to be a contract between persons now existing. It purports, at most, to be only a contract between persons living eighty years ago. And it can be supposed to have been a contract then only between persons who had already come to years of discretion, so as to be competent to make reasonable and obligatory contracts. Furthermore, we know, historically, that only a small portion even of the people then existing were consulted on the subject, or asked, or permitted to express either their consent or dissent in any formal manner. Those persons, if any, who did give their consent formally, are all dead now. Most of them have been dead forty, fifty, sixty, or seventy years. *And the Constitution, so far as it was their contract, died with them.* They had no natural power or right to make it obligatory upon their children. It is not only plainly impossible, in the nature of things, that they *could* bind their posterity, but they did not even attempt to bind them. That is to say, the instrument does not purport to be an agreement between anybody but “the people” *then* existing; nor does it, either expressly or impliedly, assert any right, power, or disposition, on their part, to bind anybody but themselves. Let us see. Its language is:
 
 ===Chinese===
-宪法（the Constitution）并不具有任何固有的权威或约束力（obligation）。除了作为人与人之间订立的一份契约（contract），它根本毫无权威或约束力。而它甚至压根不曾自称是现今在世者之间的一份契约；它至多自称是八十年前在世者之间的一份契约。而且，即便就当时而言，也只能设想它是在那些已达知情明理之年、从而有能力订立合理的、具有约束力之契约的人之间订立的。况且，我们从历史上知道，即便在当时的全部人口中，也只有一小部分人曾就这个问题被征询、被请求，或被允许以任何正式的方式表达他们的同意（consent）或异议。那些曾以正式方式表示同意的人——如果确有其人——如今已全部故去，其中大多数已故去四十年、五十年、六十年或七十年。*而宪法，就其曾是他们的契约而言，已随他们一同死去。*他们没有任何自然的力量或权利，能使宪法对其子女具有约束力。他们*能够*约束自己的后代，这不仅按事物的本性显然不可能，而且他们甚至根本没有作过这种尝试。这就是说，这份文书（instrument）只是自称存在于*当时*的“人民”之间的一项协议（agreement），此外并不自称存在于任何人之间；而且，无论明示还是默示，它都没有宣称这些人拥有任何权利、权力或意愿，去约束自身以外的任何人。让我们看看。它的措辞是：
+宪法（the Constitution）并不具有任何固有的权威或约束力（obligation）。除了作为人与人之间订立的一份契约（contract），它根本毫无权威或约束力。而它甚至压根不曾自称是现今在世者之间的一份契约；它至多自称是八十年前在世者之间的一份契约。而且，即便就当时而言，也只能设想它是在那些已达知情明理之年、从而有能力订立合理的、具有约束力之契约的人之间订立的。况且，我们从历史上知道，即便在当时的全部人口中，也只有一小部分人曾就这个问题被征询、被请求，或被允许以任何正式的方式表达他们的同意（consent）或异议。那些曾以正式方式表示同意的人——如果确有其人——如今已全部故去，其中大多数已故去四十年、五十年、六十年或七十年。*而宪法，就其曾是他们的契约而言，已随他们一同死去。*他们没有任何自然的力量或权利，能使宪法对其子女具有约束力。他们*能够*约束自己的后代，这不仅按事物的本性显然不可能，而且他们甚至根本没有作过这种尝试。这就是说，这份文书（instrument）只是自称存在于*当时*的「人民」之间的一项协议（agreement），此外并不自称存在于任何人之间；而且，无论明示还是默示，它都没有宣称这些人拥有任何权利、权力或意愿，去约束自身以外的任何人。让我们看看。它的措辞是：
 
 ===Original===
 > “We, the people of the United States [that is, the people *then existing* in the United States], in order to form a more perfect union, insure domestic tranquillity, provide for the common defence, promote the general welfare, and secure the blessings of liberty to ourselves *and our posterity*, do ordain and establish this Constitution for the United States of America.”
 
 ===Chinese===
-> “我们，美利坚合众国的人民［即*当时*存在于美利坚合众国的人民］，为组建一个更完善的联邦、确保国内安宁、筹办共同防务、增进普遍福利，并使我们自己*和我们的后代*得享自由的幸福，特此为美利坚合众国制定并确立本宪法。”
+> 「我们，美利坚合众国的人民［即*当时*存在于美利坚合众国的人民］，为组建一个更完善的联邦、确保国内安宁、筹办共同防务、增进普遍福利，并使我们自己*和我们的后代*得享自由的幸福，特此为美利坚合众国制定并确立本宪法。」
 
 ===Original===
 It is plain, in the first place, that this language, *as an agreement*, purports to be only what it at most really was, viz.: a contract between the people *then existing*; and, of necessity, binding, as a contract, only upon those *then existing*. In the second place, the language neither expresses nor implies that they had any intention or desire, nor that they imagined they had any right or power, to *bind* their “posterity” to live under it. It does not say that their “posterity” will, shall, or must live under it. It only says, in effect, that their hopes and motives in adopting it were that it might prove useful to their posterity, as well as to themselves, by promoting their union, safety, tranquillity, liberty, etc.
 
 ===Chinese===
-首先，显而易见，这段话*作为一项协议*，只是自称它实际上至多曾是的东西，即：*当时*在世的人民之间的一份契约；而作为契约，它必然只约束*当时*在世的人。其次，这段话既未表达、也未暗示：他们有任何约束其“后代”生活于其下的意图或愿望，或者他们自认为拥有任何这样做的权利或权力。它并没有说他们的“后代”将会、应当或必须生活于其下。它实际上只是说，他们采纳宪法的希望与动机在于：通过增进联合、安全、安宁、自由等等，宪法或许能证明于他们的后代有益，也同样于他们自己有益。
+首先，显而易见，这段话*作为一项协议*，只是自称它实际上至多曾是的东西，即：*当时*在世的人民之间的一份契约；而作为契约，它必然只约束*当时*在世的人。其次，这段话既未表达、也未暗示：他们有任何约束其「后代」生活于其下的意图或愿望，或者他们自认为拥有任何这样做的权利或权力。它并没有说他们的「后代」将会、应当或必须生活于其下。它实际上只是说，他们采纳宪法的希望与动机在于：通过增进联合、安全、安宁、自由等等，宪法或许能证明于他们的后代有益，也同样于他们自己有益。
 
 ===Original===
 Suppose an agreement were entered into, in this form:
@@ -658,13 +660,13 @@ Suppose an agreement were entered into, in this form:
 > “We, the people of Boston, agree to maintain a fort on Governor’s Island, to protect ourselves *and our posterity* against invasion.”
 
 ===Chinese===
-> “我们，波士顿的人民，同意在总督岛（Governor’s Island）上维持一座堡垒，以保护我们自己*和我们的后代*免遭入侵。”
+> 「我们，波士顿的人民，同意在总督岛（Governor’s Island）上维持一座堡垒，以保护我们自己*和我们的后代*免遭入侵。」
 
 ===Original===
 This agreement, *as an agreement*, would clearly bind nobody but the people then existing. Secondly, it would assert no right, power, or disposition, on their part, to *compel* their “posterity” to maintain such a fort. It would only indicate that the supposed welfare of their posterity was one of the motives that induced the original parties to enter into the agreement.
 
 ===Chinese===
-这份协议*作为一项协议*，显然只约束当时在世的人民，此外不约束任何人。其次，它并不主张他们拥有任何权利、权力或意愿，去*强迫*他们的“后代”维持这样一座堡垒。它只是表明，其后代设想中的福祉，是促使原缔约方订立该协议的动机之一。
+这份协议*作为一项协议*，显然只约束当时在世的人民，此外不约束任何人。其次，它并不主张他们拥有任何权利、权力或意愿，去*强迫*他们的「后代」维持这样一座堡垒。它只是表明，其后代设想中的福祉，是促使原缔约方订立该协议的动机之一。
 
 ===Original===
 When a man says he is building a house for himself *and his posterity*, he does not mean to be understood as saying that he has any thought of *binding* them, nor is it to be inferred that he is so foolish as to imagine that he has any right or power to *bind* them, to live in it. So far as they are concerned, he only means to be understood as saying that his hopes and motives, in building it, are that they, or at least some of them, may find it for their happiness to live in it.
@@ -682,13 +684,13 @@ So when a man says he is planting a tree for himself *and his posterity*, he doe
 So it was with those who originally adopted the Constitution. Whatever may have been their personal intentions, the legal meaning of their language, so far as their “posterity” was concerned, simply was, that their hopes and motives, in entering into the agreement, were that it might prove useful and acceptable to their posterity; that it might promote their union, safety, tranquillity, and welfare; and that it might tend “to secure to them the blessings of liberty.” The language does not assert nor at all imply, any right, power, or disposition, on the part of the original parties to the agreement, to *compel* their “posterity” to live under it. If they had intended to *bind* their posterity to live under it, they should have said that their object was, not “to secure to them the blessings of liberty,” but to make slaves of them; for if their “posterity” are bound to live under it, they are nothing less than the slaves of their foolish, tyrannical, and dead grandfathers.
 
 ===Chinese===
-最初采纳宪法的人，情形也是如此。无论他们个人的意图如何，就其“后代”而言，他们语言的含义在法律上仅仅是：他们订立这项协议的希望与动机，是它或许能证明对后代有用并为他们所接受；是它或许能促进他们的联合、安全、安宁与福祉；是它或许有助于“保障他们得享自由的幸福”。这段话并没有主张，也全然没有暗示：协议的原缔约方拥有任何权利、权力或意愿，去*强迫*他们的“后代”生活于其下。倘若他们有意*约束*后代生活于其下，那他们就应当说，他们的目标不是“保障后代得享自由的幸福”，而是使后代沦为奴隶；因为倘若他们的“后代”受约束而必须生活于其下，那这些后代就纯粹是他们那些愚蠢、专横而早已死去的祖父辈的奴隶。
+最初采纳宪法的人，情形也是如此。无论他们个人的意图如何，就其「后代」而言，他们语言的含义在法律上仅仅是：他们订立这项协议的希望与动机，是它或许能证明对后代有用并为他们所接受；是它或许能促进他们的联合、安全、安宁与福祉；是它或许有助于「保障他们得享自由的幸福」。这段话并没有主张，也全然没有暗示：协议的原缔约方拥有任何权利、权力或意愿，去*强迫*他们的「后代」生活于其下。倘若他们有意*约束*后代生活于其下，那他们就应当说，他们的目标不是「保障后代得享自由的幸福」，而是使后代沦为奴隶；因为倘若他们的「后代」受约束而必须生活于其下，那这些后代就纯粹是他们那些愚蠢、专横而早已死去的祖父辈的奴隶。
 
 ===Original===
 It cannot be said that the Constitution formed “the people of the United States,” for all time, into a corporation. It does not speak of “the people” as a corporation, but as individuals. A corporation does not describe itself as “we,” nor as “people,” nor as “ourselves.” Nor does a corporation, in legal language, have any “posterity.” It supposes itself to have, and speaks of itself as having, perpetual existence, as a single individuality.
 
 ===Chinese===
-不能说宪法把“美利坚合众国人民”永久地组成了一个法人团体（corporation）。宪法说到“人民”时，不是把他们当作法人团体，而是当作个人。法人团体不会自称为“我们”，不会自称为“人民”，也不会自称为“我们自己”。而且在法律语言中，法人团体也没有什么“后代”。它以单一的个体身份，设想自己拥有、并且自称拥有永续的存在。
+不能说宪法把「美利坚合众国人民」永久地组成了一个法人团体（corporation）。宪法说到「人民」时，不是把他们当作法人团体，而是当作个人。法人团体不会自称为「我们」，不会自称为「人民」，也不会自称为「我们自己」。而且在法律语言中，法人团体也没有什么「后代」。它以单一的个体身份，设想自己拥有、并且自称拥有永续的存在。
 
 ===Original===
 Moreover, no body of men, existing at any one time, have the power to create a perpetual corporation. A corporation can become practically perpetual only by the voluntary accession of new members, as the old ones die off. But for this voluntary accession of new members, the corporation necessarily dies with the death of those who originally composed it.
@@ -700,7 +702,7 @@ Moreover, no body of men, existing at any one time, have the power to create a p
 Legally speaking, therefore, there is, in the Constitution, nothing that professes or attempts to bind the “posterity” of those who established it.
 
 ===Chinese===
-因此，从法律上说，宪法中没有任何内容自称或试图约束其制定者的“后代”。
+因此，从法律上说，宪法中没有任何内容自称或试图约束其制定者的「后代」。
 
 ===Original===
 If, then, those who established the Constitution, had no power to bind, and did not attempt to bind, their posterity, the question arises, whether their posterity have bound themselves? If they have done so, they can have done so in only one or both of these two ways, viz. by voting, and paying taxes.
@@ -756,19 +758,19 @@ No one, by voting, can be said to pledge himself for any longer period than that
 > “In truth, in the case of individuals, their actual voting is not to be taken as proof of consent, *even for the time being*. On the contrary, it is to be considered that, without his consent having even been asked, a man finds himself environed by a government that he cannot resist; a government that forces him to pay money, render service, and forego the exercise of many of his natural rights, under peril of weighty punishments. He sees, too, that other men practise this tyranny over him by the use of the ballot. He sees further, that, if he will but use the ballot himself, he has some chance of relieving himself from this tyranny of others, by subjecting them to his own. In short, he finds himself, without his consent, so situated that, if he use the ballot, he may become a master; if he does not use it, he must become a slave. And he has no other alternative than these two. In self-defence, he attempts the former. His case is analogous to that of a man who has been forced into battle, where he must either kill others, or be killed himself. Because, to save his own life in battle, a man attempts to take the lives of his opponents, it is not to be inferred that the battle is one of his own choosing. Neither in contests with the ballot﻿—which is a mere substitute for a bullet﻿—because, as his only chance of self-preservation, a man uses a ballot, is it to be inferred that the contest is one into which he voluntarily entered; that he voluntarily set up all his own natural rights, as a stake against those of others, to be lost or won by the mere power of numbers. On the contrary, it is to be considered that, in an exigency into which he had been forced by others, and in which no other means of self-defence offered, he, as a matter of necessity, used the only one that was left to him.
 
 ===Chinese===
-> “实际上，就个人而论，其实际投票不能被当作同意的证据，*哪怕是暂时的同意*。恰恰相反，应当看到：一个人甚至从未被征求过同意，就发现自己已为一个他无法抗拒的政府所包围；这个政府逼迫他出钱、服役、放弃行使自己的许多自然权利，违者有重罚之虞。他还看到，别人正是利用选票对他实行这种暴政。他进而看到，只要他自己也使用选票，他就有几分机会使别人屈从于自己的暴政，从而把自己从别人的暴政之下解救出来。总之，他发现自己未经同意便身处这样的境地：使用选票，他可能成为主人；不使用选票，他必定沦为奴隶。而除此之外，他别无选择。出于自卫，他尝试前者。他的处境，类似于一个被迫上阵的人，在那里他要么杀人，要么被杀。一个人在战场上为保全自己的性命而试图取对手的性命，由此不能推论说，这场战斗是他自己选择的。同样，在与选票的较量中——选票不过是子弹的替代品——一个人把使用选票当作自我保存的唯一机会，由此也不能推论说，这场较量是他自愿投入的；不能说他自愿把自己的一切自然权利都押作赌注，与他人的权利对赌，任凭人数多寡的力量来决定输赢。恰恰相反，应当看到：在一个被他人逼入、且别无其他自卫手段可用的危急境地中，他迫不得已，使用了唯一留给他的手段。
+> 「实际上，就个人而论，其实际投票不能被当作同意的证据，*哪怕是暂时的同意*。恰恰相反，应当看到：一个人甚至从未被征求过同意，就发现自己已为一个他无法抗拒的政府所包围；这个政府逼迫他出钱、服役、放弃行使自己的许多自然权利，违者有重罚之虞。他还看到，别人正是利用选票对他实行这种暴政。他进而看到，只要他自己也使用选票，他就有几分机会使别人屈从于自己的暴政，从而把自己从别人的暴政之下解救出来。总之，他发现自己未经同意便身处这样的境地：使用选票，他可能成为主人；不使用选票，他必定沦为奴隶。而除此之外，他别无选择。出于自卫，他尝试前者。他的处境，类似于一个被迫上阵的人，在那里他要么杀人，要么被杀。一个人在战场上为保全自己的性命而试图取对手的性命，由此不能推论说，这场战斗是他自己选择的。同样，在与选票的较量中——选票不过是子弹的替代品——一个人把使用选票当作自我保存的唯一机会，由此也不能推论说，这场较量是他自愿投入的；不能说他自愿把自己的一切自然权利都押作赌注，与他人的权利对赌，任凭人数多寡的力量来决定输赢。恰恰相反，应当看到：在一个被他人逼入、且别无其他自卫手段可用的危急境地中，他迫不得已，使用了唯一留给他的手段。
 
 ===Original===
 > “Doubtless the most miserable of men, under the most oppressive government in the world, if allowed the ballot, would use it, if they could see any chance of thereby meliorating their condition. But it would not, therefore, be a legitimate inference that the government itself, that crushes them, was one which they had voluntarily set up, or ever consented to.
 
 ===Chinese===
-> “无疑，世上最受压迫的政府之下的最悲惨的人们，倘若获准持有选票，只要能由此看到改善自身处境的一线机会，也会使用它。但由此并不能正当地推论：那个把他们碾碎的政府本身，就是他们自愿建立的，或是他们曾经同意过的。
+> 「无疑，世上最受压迫的政府之下的最悲惨的人们，倘若获准持有选票，只要能由此看到改善自身处境的一线机会，也会使用它。但由此并不能正当地推论：那个把他们碾碎的政府本身，就是他们自愿建立的，或是他们曾经同意过的。
 
 ===Original===
 > “Therefore, a man’s voting under the Constitution of the United States, is not to be taken as evidence that he ever freely assented to the Constitution, *even for the time being*. Consequently we have no proof that any very large portion, even of the actual voters of the United States, ever really and voluntarily consented to the Constitution, *even for the time being*. Nor can we ever have such proof, until every man is left perfectly free to consent, or not, without thereby subjecting himself or his property to be disturbed or injured by others.”
 
 ===Chinese===
-> “因此，一个人在美利坚合众国宪法之下的投票，不能被当作他曾自由赞同宪法的证据，*哪怕是暂时的赞同*。因此，我们没有任何证据证明：即便是美利坚合众国的实际选民当中，有任何很大一部分人曾经真正地、自愿地同意过宪法，*哪怕是暂时地同意*。我们也永远不可能有这样的证据，除非每个人都全然自由地决定同意与否，而不致因此使自己或自己的财产遭到他人的侵扰或损害。”
+> 「因此，一个人在美利坚合众国宪法之下的投票，不能被当作他曾自由赞同宪法的证据，*哪怕是暂时的赞同*。因此，我们没有任何证据证明：即便是美利坚合众国的实际选民当中，有任何很大一部分人曾经真正地、自愿地同意过宪法，*哪怕是暂时地同意*。我们也永远不可能有这样的证据，除非每个人都全然自由地决定同意与否，而不致因此使自己或自己的财产遭到他人的侵扰或损害。」
 
 ===Original===
 As we can have no legal knowledge as to who votes from choice, and who from the necessity thus forced upon him, we can have no legal knowledge, *as to any particular individual*, that he voted from choice; or, consequently, that by voting, he consented, or pledged himself, to support the government. Legally speaking, therefore, the act of voting utterly fails to pledge anyone to support the government. It utterly fails to prove that the government rests upon the voluntary support of anybody. On general principles of law and reason, it cannot be said that the government has any voluntary supporters at all, until it can be distinctly shown *who* its voluntary supporters are.
@@ -828,7 +830,7 @@ Such contingent consent as that is, in law and reason, no consent at all.
 10. As all voting is secret, (by secret ballot,) and as all secret governments are necessarily only secret bands of robbers, tyrants, and murderers, the general fact that our government is practically carried on by means of such voting, only proves that there is among us a secret band of robbers, tyrants and murderers, whose purpose is to rob, enslave, and, so far as necessary to accomplish their purposes, murder, the rest of the people. The simple fact of the existence of such a band does nothing towards proving that “the people of the United States,” or any one of them, voluntarily supports the Constitution.
 
 ===Chinese===
-10. 既然一切投票都是秘密的（以秘密投票方式），而一切秘密的政府都必然只是秘密的强盗、暴君和杀人犯团伙，那么我们的政府实际上靠这种投票来运转这一笼统事实，便只能证明：我们当中存在一个秘密的强盗、暴君和杀人犯团伙，其目的在于抢劫、奴役其余的人民，并在为达成其目的所必需的限度内杀害他们。这样一个团伙的存在，这一单纯的事实，丝毫不能证明“美利坚合众国人民”——或他们当中的任何一个人——在自愿支持宪法。
+10. 既然一切投票都是秘密的（以秘密投票方式），而一切秘密的政府都必然只是秘密的强盗、暴君和杀人犯团伙，那么我们的政府实际上靠这种投票来运转这一笼统事实，便只能证明：我们当中存在一个秘密的强盗、暴君和杀人犯团伙，其目的在于抢劫、奴役其余的人民，并在为达成其目的所必需的限度内杀害他们。这样一个团伙的存在，这一单纯的事实，丝毫不能证明「美利坚合众国人民」——或他们当中的任何一个人——在自愿支持宪法。
 
 ===Original===
 For all the reasons that have now been given, voting furnishes no legal evidence as to who the particular individuals are (if there are any), who *voluntarily* support the Constitution. It therefore furnishes no legal evidence that anybody supports it *voluntarily*.
@@ -852,7 +854,7 @@ And, as matter of fact, there is not the slightest probability that the Constitu
 The ostensible supporters of the Constitution, like the ostensible supporters of most other governments, are made up of three classes, viz.: 1. Knaves, a numerous and active class, who see in the government an instrument which they can use for their own aggrandizement or wealth. 2. Dupes﻿—a large class, no doubt﻿—each of whom, because he is allowed one voice out of millions in deciding what he may do with his own person and his own property, and because he is permitted to have the same voice in robbing, enslaving, and murdering others, that others have in robbing, enslaving, and murdering himself, is stupid enough to imagine that he is a “free man,” a “sovereign”; that this is “a free government”; “a government of equal rights,” “the best government on earth,”2 and suchlike absurdities. 3. A class who have some appreciation of the evils of government, but either do not see how to get rid of them, or do not choose to so far sacrifice their private interests as to give themselves seriously and earnestly to the work of making a change.
 
 ===Chinese===
-宪法表面上的支持者，如同大多数其他政府表面上的支持者一样，由三类人构成，即：1. 无赖，人数众多而活跃的一类，他们在政府身上看到一种可以用来为自己谋取权势或财富的工具。2. 受骗者——无疑人数庞大的一类——他们当中的每一个人，因为在决定如何处置自己的人身和自己的财产时，被允许在数百万人中拥有一票；因为别人在抢劫、奴役、谋杀他时有一票，他也被允许在抢劫、奴役、谋杀别人时拥有同样的一票，便愚蠢到想象自己是“自由人”，是“主权者”（sovereign）；想象这是“一个自由的政府”、“一个权利平等的政府”、“世界上最好的政府”2，以及诸如此类的胡话。3. 还有一类人对政府的祸害有所认识，但要么看不出如何铲除这些祸害，要么不愿把自己的私人利益牺牲到那种程度，去严肃而切实地献身于促成变革的工作。
+宪法表面上的支持者，如同大多数其他政府表面上的支持者一样，由三类人构成，即：1. 无赖，人数众多而活跃的一类，他们在政府身上看到一种可以用来为自己谋取权势或财富的工具。2. 受骗者——无疑人数庞大的一类——他们当中的每一个人，因为在决定如何处置自己的人身和自己的财产时，被允许在数百万人中拥有一票；因为别人在抢劫、奴役、谋杀他时有一票，他也被允许在抢劫、奴役、谋杀别人时拥有同样的一票，便愚蠢到想象自己是「自由人」，是「主权者」（sovereign）；想象这是「一个自由的政府」、「一个权利平等的政府」、「世界上最好的政府」2，以及诸如此类的胡话。3. 还有一类人对政府的祸害有所认识，但要么看不出如何铲除这些祸害，要么不愿把自己的私人利益牺牲到那种程度，去严肃而切实地献身于促成变革的工作。
 
 ### III / 三
 
@@ -884,13 +886,13 @@ The government does not, indeed, waylay a man in a lonely place, spring upon him
 The highwayman takes solely upon himself the responsibility, danger, and crime of his own act. He does not pretend that he has any rightful claim to your money, or that he intends to use it for your own benefit. He does not pretend to be anything but a robber. He has not acquired impudence enough to profess to be merely a “protector,” and that he takes men’s money against their will, merely to enable him to “protect” those infatuated travellers, who feel perfectly able to protect themselves, or do not appreciate his peculiar system of protection. He is too sensible a man to make such professions as these. Furthermore, having taken your money, he leaves you, as you wish him to do. He does not persist in following you on the road, against your will; assuming to be your rightful “sovereign,” on account of the “protection” he affords you. He does not keep “protecting” you, by commanding you to bow down and serve him; by requiring you to do this, and forbidding you to do that; by robbing you of more money as often as he finds it for his interest or pleasure to do so; and by branding you as a rebel, a traitor, and an enemy to your country, and shooting you down without mercy, if you dispute his authority, or resist his demands. He is too much of a gentleman to be guilty of such impostures, and insults, and villainies as these. In short, he does not, in addition to robbing you, attempt to make you either his dupe or his slave.
 
 ===Chinese===
-拦路劫匪把他行为的责任、危险和罪责，全都只揽在自己一人身上。他并不假装他对你的钱有什么正当的权利主张，也不假装他打算把这笔钱用于你自身的利益。除了强盗，他并不假装自己还是别的什么。他还没有无耻到这般地步，竟自称不过是个“保护者”，自称他违背人们的意愿拿走他们的钱，只是为了能够“保护”那些痴迷的旅人——这些人自认为完全有能力保护自己，要不就是不领他那一套独特保护体系的情。他是个明白人，说不出这样的表白。再者，拿了你的钱之后，他便如你所愿，离你而去。他不会违背你的意愿，执意在路上尾随你；不会凭借他提供给你的“保护”，僭称自己是你的正当“主权者”。他不会不停地“保护”你：命令你俯首帖耳、为他效劳；要求你做这个，禁止你做那个；一觉得于己有利或有趣，便又抢走你更多的钱；你若质疑他的权威、抗拒他的要求，便给你打上叛逆、叛国者、国家之敌的烙印，毫无怜悯地将你击倒。他是十足的绅士，干不出诸如此类的欺瞒、侮辱和恶行。总之，他在抢劫你之外，并不试图使你或是做他的受骗者，或是做他的奴隶。
+拦路劫匪把他行为的责任、危险和罪责，全都只揽在自己一人身上。他并不假装他对你的钱有什么正当的权利主张，也不假装他打算把这笔钱用于你自身的利益。除了强盗，他并不假装自己还是别的什么。他还没有无耻到这般地步，竟自称不过是个「保护者」，自称他违背人们的意愿拿走他们的钱，只是为了能够「保护」那些痴迷的旅人——这些人自认为完全有能力保护自己，要不就是不领他那一套独特保护体系的情。他是个明白人，说不出这样的表白。再者，拿了你的钱之后，他便如你所愿，离你而去。他不会违背你的意愿，执意在路上尾随你；不会凭借他提供给你的「保护」，僭称自己是你的正当「主权者」。他不会不停地「保护」你：命令你俯首帖耳、为他效劳；要求你做这个，禁止你做那个；一觉得于己有利或有趣，便又抢走你更多的钱；你若质疑他的权威、抗拒他的要求，便给你打上叛逆、叛国者、国家之敌的烙印，毫无怜悯地将你击倒。他是十足的绅士，干不出诸如此类的欺瞒、侮辱和恶行。总之，他在抢劫你之外，并不试图使你或是做他的受骗者，或是做他的奴隶。
 
 ===Original===
 The proceedings of those robbers and murderers, who call themselves “the government,” are directly the opposite of these of the single highwayman.
 
 ===Chinese===
-那些自称“政府”的强盗和杀人犯的所作所为，与这个孤身劫匪的行径恰成直接的反面。
+那些自称「政府」的强盗和杀人犯的所作所为，与这个孤身劫匪的行径恰成直接的反面。
 
 ===Original===
 In the first place, they do not, like him, make themselves individually known; or, consequently, take upon themselves personally the responsibility of their acts. On the contrary, they secretly (by secret ballot) designate some one of their number to commit the robbery in their behalf, while they keep themselves practically concealed. They say to the person thus designated:
@@ -902,43 +904,43 @@ In the first place, they do not, like him, make themselves individually known; o
 Go to A﻿—﻿— B﻿—﻿—, and say to him that “the government” has need of money to meet the expenses of protecting him and his property. If he presumes to say that he has never contracted with us to protect him, and that he wants none of our protection, say to him that that is our business, and not his; that we *choose* to protect him, whether he desires us to do so or not; and that we demand pay, too, for protecting him. If he dares to inquire who the individuals are, who have thus taken upon themselves the title of “the government,” and who assume to protect him, and demand payment of him, without his having ever made any contract with them, say to him that that, too, is our business, and not his; that we do not *choose* to make ourselves *individually* known to him; that we have secretly (by secret ballot) appointed you our agent to give him notice of our demands, and, if he complies with them, to give him, in our name, a receipt that will protect him against any similar demand *for the present year*. If he refuses to comply, seize and sell enough of his property to pay not only our demands, but all your own expenses and trouble beside. If he resists the seizure of his property, call upon the bystanders to help you (doubtless some of them will prove to be members of our band). If, in defending his property, he should kill any of our band who are assisting you, capture him at all hazards; charge him (in one of our courts) with murder; convict him, and hang him. If he should call upon his neighbors, or any others who, like him, may be disposed to resist our demands, and they should come in large numbers to his assistance, cry out that they are all rebels and traitors; that “our country” is in danger; call upon the commander of our hired murderers; tell him to quell the rebellion and “save the country,” cost what it may. Tell him to kill all who resist, though they should be hundreds of thousands; and thus strike terror into all others similarly disposed. See that the work of murder is thoroughly done, that we may have no further trouble of this kind hereafter. When these traitors shall have thus been taught our strength and our determination, they will be good loyal citizens for many years, and pay their taxes without a why or a wherefore.
 
 ===Chinese===
-去找甲——乙——，对他说，“政府”需要钱，以支付保护他和他的财产的开销。倘若他竟敢说，他从未与我们订立过保护他的契约，他根本不要我们的保护，那就对他说，这是我们的事，不是他的事；我们*选择*保护他，不管他愿不愿意让我们保护；而且我们要求他为这种保护付费。倘若他胆敢追问，那些如此僭取“政府”名号的人、那些自命保护他并要他付钱的人究竟是些什么人——尽管他从未与他们订过任何契约——就对他说，这也是我们的事，不是他的事；我们*不*愿向他公开我们*个人的*身份；我们已秘密地（以秘密投票方式）任命你为我们的代理人，去把我们的要求通知他；倘若他照办，就以我们的名义给他一张收据，使他免于*本年度*内的任何同类索取。倘若他拒不照办，就查封并变卖他的足量财产，不仅要偿付我们的索求，还要偿付你自己的全部开销和辛劳。倘若他抗拒对其财产的查封，就呼喝旁观者助你一臂之力（他们当中无疑会有人被证明是我们团伙的成员）。倘若他在保卫自己的财产时杀死了我们团伙中助你之人，就不计任何风险将他擒获；在我们的一个法庭上以谋杀罪控告他；给他定罪，把他绞死。倘若他召唤他的邻人，或其他任何像他一样倾向于抗拒我们要求的人，而他们成群结队前来相助，就高呼他们全是叛逆和叛国者；“我们的国家”危在旦夕；召唤我们雇用的杀人犯统领，叫他平定叛乱，“拯救国家”，不惜任何代价。叫他杀尽一切抵抗者，哪怕他们数以十万计；借此杀一儆百，震慑所有心怀同类意向之人。要确保杀戮之事做得干净彻底，好叫我们日后不再有这等麻烦。等这些叛国者被如此教训过、见识了我们的力量与决心之后，他们就会在往后许多年里做恭顺的良民，不问缘由、不问所以地缴纳税款。
+去找甲——乙——，对他说，「政府」需要钱，以支付保护他和他的财产的开销。倘若他竟敢说，他从未与我们订立过保护他的契约，他根本不要我们的保护，那就对他说，这是我们的事，不是他的事；我们*选择*保护他，不管他愿不愿意让我们保护；而且我们要求他为这种保护付费。倘若他胆敢追问，那些如此僭取「政府」名号的人、那些自命保护他并要他付钱的人究竟是些什么人——尽管他从未与他们订过任何契约——就对他说，这也是我们的事，不是他的事；我们*不*愿向他公开我们*个人的*身份；我们已秘密地（以秘密投票方式）任命你为我们的代理人，去把我们的要求通知他；倘若他照办，就以我们的名义给他一张收据，使他免于*本年度*内的任何同类索取。倘若他拒不照办，就查封并变卖他的足量财产，不仅要偿付我们的索求，还要偿付你自己的全部开销和辛劳。倘若他抗拒对其财产的查封，就呼喝旁观者助你一臂之力（他们当中无疑会有人被证明是我们团伙的成员）。倘若他在保卫自己的财产时杀死了我们团伙中助你之人，就不计任何风险将他擒获；在我们的一个法庭上以谋杀罪控告他；给他定罪，把他绞死。倘若他召唤他的邻人，或其他任何像他一样倾向于抗拒我们要求的人，而他们成群结队前来相助，就高呼他们全是叛逆和叛国者；「我们的国家」危在旦夕；召唤我们雇用的杀人犯统领，叫他平定叛乱，「拯救国家」，不惜任何代价。叫他杀尽一切抵抗者，哪怕他们数以十万计；借此杀一儆百，震慑所有心怀同类意向之人。要确保杀戮之事做得干净彻底，好叫我们日后不再有这等麻烦。等这些叛国者被如此教训过、见识了我们的力量与决心之后，他们就会在往后许多年里做恭顺的良民，不问缘由、不问所以地缴纳税款。
 
 ===Original===
 It is under such compulsion as this that taxes, so called, are paid. And how much proof the payment of taxes affords, that the people *consent* to support “the government,” it needs no further argument to show.
 
 ===Chinese===
-所谓税款，正是在这样的胁迫之下缴纳的。至于这种纳税究竟为民众*同意*支持“政府”提供了多少证明，已无须再费笔墨论证。
+所谓税款，正是在这样的胁迫之下缴纳的。至于这种纳税究竟为民众*同意*支持「政府」提供了多少证明，已无须再费笔墨论证。
 
 ===Original===
 2. Still another reason why the payment of taxes implies no consent, or pledge, to support the government, is that the tax payer does not know, and has no means of knowing, who the particular individuals are who compose “the government.” To him “the government” is a myth, an abstraction, an incorporeality, with which he can make no contract, and to which he can give no consent, and make no pledge. He knows it only through its pretended agents. “The government” itself he never sees. He knows indeed, by common report, that certain persons, of a certain age, are *permitted* to vote; and thus to *make* themselves parts of, or (if they choose) opponents of, the government, for the time being. But who of them do thus vote, and especially *how* each one votes (whether so as to aid or oppose the government), he does not know; the voting being all done secretly (by secret ballot). Who, therefore, practically compose “the government,” for the time being, he has no means of knowing. Of course he can make no contract with them, give them no consent, and make them no pledge. Of necessity, therefore, his paying taxes to them implies, on his part, no contract, consent, or pledge to support them﻿—that is, to support “the government,” or the Constitution.
 
 ===Chinese===
-2. 纳税之所以不意味着支持政府的任何同意或承诺，还有一层理由：纳税人不知道、也无从知道，组成“政府”的究竟是哪些特定的人。对他来说，“政府”是一个神话，一种抽象，一个无形无体之物；他无法与它订立契约，无法对它表示同意，也无法向它作出承诺。他只是通过那些冒牌代理人认识它。“政府”本身，他从未见过。诚然，他凭传闻知道，某些达到一定年龄的人*获准*投票，从而*使*自己暂时成为政府的一分子，或者（如果他们愿意的话）成为政府的反对者。但他们当中谁这样投了票，尤其每一个人*如何*投票（是助益政府还是反对政府），他并不知道；因为投票全部是秘密进行的（以秘密投票方式）。那么，实际上暂时组成“政府”的究竟是哪些人，他便无从知道。他当然无法与之订立契约，无法表示同意，也无法作出承诺。因此，必然地，他向他们纳税，并不意味着他一方作出任何支持他们的契约、同意或承诺——也就是说，不意味着支持“政府”或宪法。
+2. 纳税之所以不意味着支持政府的任何同意或承诺，还有一层理由：纳税人不知道、也无从知道，组成「政府」的究竟是哪些特定的人。对他来说，「政府」是一个神话，一种抽象，一个无形无体之物；他无法与它订立契约，无法对它表示同意，也无法向它作出承诺。他只是通过那些冒牌代理人认识它。「政府」本身，他从未见过。诚然，他凭传闻知道，某些达到一定年龄的人*获准*投票，从而*使*自己暂时成为政府的一分子，或者（如果他们愿意的话）成为政府的反对者。但他们当中谁这样投了票，尤其每一个人*如何*投票（是助益政府还是反对政府），他并不知道；因为投票全部是秘密进行的（以秘密投票方式）。那么，实际上暂时组成「政府」的究竟是哪些人，他便无从知道。他当然无法与之订立契约，无法表示同意，也无法作出承诺。因此，必然地，他向他们纳税，并不意味着他一方作出任何支持他们的契约、同意或承诺——也就是说，不意味着支持「政府」或宪法。
 
 ===Original===
 3. Not knowing who the particular individuals are, who call themselves “the government,” the tax payer does not know whom he pays his taxes to. All he knows is that a man comes to him, representing himself to be the agent of “the government”﻿—that is, the agent of a secret band of robbers and murderers, who have taken to themselves the title of “the government,” and have determined to kill everybody who refuses to give them whatever money they demand. To save his life, he gives up his money to this agent. But as this agent does not make his principals individually known to the tax payer, the latter, after he has given up his money, knows no more who are “the government”﻿—that is, who were the robbers﻿—than he did before. To say, therefore, that by giving up his money to their agent, he entered into a voluntary contract with them, that he pledges himself to obey them, to support them, and to give them whatever money they should demand of him in the future, is simply ridiculous.
 
 ===Chinese===
-3. 由于不知道自称“政府”的究竟是哪些特定的人，纳税人不知道自己是把税缴给了谁。他只知道有一个人来到他面前，自称是“政府”的代理人——也就是说，是一个秘密的强盗和杀人犯团伙的代理人；这个团伙僭取了“政府”的名号，并决意杀死一切拒绝交出其所索金钱的人。为了活命，他把自己的钱交给了这个代理人。但由于这个代理人并不使其委托人以个人身份为纳税者所知，后者交出钱财之后，对于谁是“政府”——也就是说，谁是劫匪——仍与从前一样一无所知。因此，说什么他由于把钱交给了他们的代理人，就与他们缔结了一项自愿的契约，说他承诺服从他们、支持他们，并答应今后他们索要多少钱就给他们多少钱——这简直是荒谬绝伦。
+3. 由于不知道自称「政府」的究竟是哪些特定的人，纳税人不知道自己是把税缴给了谁。他只知道有一个人来到他面前，自称是「政府」的代理人——也就是说，是一个秘密的强盗和杀人犯团伙的代理人；这个团伙僭取了「政府」的名号，并决意杀死一切拒绝交出其所索金钱的人。为了活命，他把自己的钱交给了这个代理人。但由于这个代理人并不使其委托人以个人身份为纳税者所知，后者交出钱财之后，对于谁是「政府」——也就是说，谁是劫匪——仍与从前一样一无所知。因此，说什么他由于把钱交给了他们的代理人，就与他们缔结了一项自愿的契约，说他承诺服从他们、支持他们，并答应今后他们索要多少钱就给他们多少钱——这简直是荒谬绝伦。
 
 ===Original===
 4. All political power, as it is called, rests practically upon this matter of money. Any number of scoundrels, having money enough to start with, can establish themselves as a “government;” because, with money, they can hire soldiers, and with soldiers extort more money; and also compel general obedience to their will. It is with government, as Caesar said it was in war, that money and soldiers mutually supported each other; that with money he could hire soldiers, and with soldiers extort money. So these villains, who call themselves governments, well understand that their power rests primarily upon money. With money they can hire soldiers, and with soldiers extort money. And, when their authority is denied, the first use they always make of money, is to hire soldiers to kill or subdue all who refuse them more money.
 
 ===Chinese===
-4. 所谓的政治权力，实际上全落在这个钱的问题上。任何数目的恶棍，只要有足够的本钱起家，就可以把自己立为“政府”；因为有了钱，他们就能雇到士兵；有了士兵，就能勒索到更多的钱；而且还能强迫人们普遍服从其意志。政府之事，正如恺撒论战争所说：钱与士兵互相支撑；有了钱，他就能雇士兵；有了士兵，他就能勒索钱。这些自称为政府的恶棍，十分明白他们的权力首先立足于金钱。有了钱，他们就能雇士兵；有了士兵，他们就能勒索钱。而当他们的权威遭到否认时，他们对金钱的头一项用途，总是雇兵去杀死或制服一切拒绝再给他们钱的人。
+4. 所谓的政治权力，实际上全落在这个钱的问题上。任何数目的恶棍，只要有足够的本钱起家，就可以把自己立为「政府」；因为有了钱，他们就能雇到士兵；有了士兵，就能勒索到更多的钱；而且还能强迫人们普遍服从其意志。政府之事，正如恺撒论战争所说：钱与士兵互相支撑；有了钱，他就能雇士兵；有了士兵，他就能勒索钱。这些自称为政府的恶棍，十分明白他们的权力首先立足于金钱。有了钱，他们就能雇士兵；有了士兵，他们就能勒索钱。而当他们的权威遭到否认时，他们对金钱的头一项用途，总是雇兵去杀死或制服一切拒绝再给他们钱的人。
 
 ===Original===
 For this reason, whoever desires liberty, should understand these vital facts, viz.: 1. That every man who puts money into the hands of a “government” (so called), puts into its hands a sword which will be used against himself, to extort more money from him, and also to keep him in subjection to its arbitrary will. 2. That those who will take his money, without his consent, in the first place, will use it for his further robbery and enslavement, if he presumes to resist their demands in the future. 3. That it is a perfect absurdity to suppose that any body of men would ever take a man’s money without his consent, for any such object as they profess to take it for, viz., that of protecting him; for why should they wish to protect him, if he does not wish them to do so? To suppose that they would do so, is just as absurd as it would be to suppose that they would take his money without his consent, for the purpose of buying food or clothing for him, when he did not want it. 4. If a man wants “protection,” he is competent to make his own bargains for it; and nobody has any occasion to rob him, in order to “protect” him against his will. 5. That the only security men can have for their political liberty, consists in their keeping their money in their own pockets, until they have assurances, perfectly satisfactory to themselves, that it will be used as they wish it to be used, for their benefit, and not for their injury. 6. That no government, so called, can reasonably be trusted for a moment, or reasonably be supposed to have honest purposes in view, any longer than it depends wholly upon voluntary support.
 
 ===Chinese===
-因此，凡渴望自由的人，都应当明白这些性命攸关的事实，即：1. 每一个把钱交到所谓“政府”手中的人，都是把一柄剑交到它手中，这柄剑将被用来对付他自己，向他勒索更多的钱，并且使他屈从于它的专断意志。2. 那些头一步不经他同意就夺走他的钱的人，倘若他日后胆敢抗拒他们的要求，就会用这笔钱来进一步抢劫他、奴役他。3. 设想有任何一群人会不经一个人同意就夺走他的钱，却是为了他们自称的那种目的——即保护他——那是十足的荒谬；因为倘若他并不希望他们保护，他们何以要保护他？设想他们会这样做，就如同设想他们会不经他同意就夺走他的钱，去为他买他并不想要的衣食，一样荒谬。4. 一个人倘若想要“保护”，他自有能力为自己的保护讨价还价；谁也没有必要为了“保护”他而去抢劫他，违背他的意愿。5. 人们政治自由的唯一保障，就在于把钱留在自己口袋里，直到他们得到令自己完全满意的担保：这笔钱将按他们所愿的方式使用，用于造福他们，而非加害他们。6. 任何一个所谓政府，只要不是全然依赖自愿的支持，便一刻也不能正当地加以信任，也不能正当地设想它怀有诚实的目的。
+因此，凡渴望自由的人，都应当明白这些性命攸关的事实，即：1. 每一个把钱交到所谓「政府」手中的人，都是把一柄剑交到它手中，这柄剑将被用来对付他自己，向他勒索更多的钱，并且使他屈从于它的专断意志。2. 那些头一步不经他同意就夺走他的钱的人，倘若他日后胆敢抗拒他们的要求，就会用这笔钱来进一步抢劫他、奴役他。3. 设想有任何一群人会不经一个人同意就夺走他的钱，却是为了他们自称的那种目的——即保护他——那是十足的荒谬；因为倘若他并不希望他们保护，他们何以要保护他？设想他们会这样做，就如同设想他们会不经他同意就夺走他的钱，去为他买他并不想要的衣食，一样荒谬。4. 一个人倘若想要「保护」，他自有能力为自己的保护讨价还价；谁也没有必要为了「保护」他而去抢劫他，违背他的意愿。5. 人们政治自由的唯一保障，就在于把钱留在自己口袋里，直到他们得到令自己完全满意的担保：这笔钱将按他们所愿的方式使用，用于造福他们，而非加害他们。6. 任何一个所谓政府，只要不是全然依赖自愿的支持，便一刻也不能正当地加以信任，也不能正当地设想它怀有诚实的目的。
 
 ===Original===
 These facts are all so vital and so self-evident, that it cannot reasonably be supposed that anyone will *voluntarily* pay money to a “government,” for the purpose of securing its protection, unless he first makes an explicit and purely voluntary contract with it for that purpose.
 
 ===Chinese===
-这些事实全都如此紧要、如此不言自明，以致不能合理地设想：会有任何人为了换取政府的保护而*自愿*向一个“政府”付钱，除非他先为此与它订立一项明确的、纯粹自愿的契约。
+这些事实全都如此紧要、如此不言自明，以致不能合理地设想：会有任何人为了换取政府的保护而*自愿*向一个「政府」付钱，除非他先为此与它订立一项明确的、纯粹自愿的契约。
 
 ===Original===
 It is perfectly evident, therefore, that neither such voting, nor such payment of taxes, as actually takes place, proves anybody’s consent, or obligation, to support the Constitution. Consequently we have no evidence at all that the Constitution is binding upon anybody, or that anybody is under any contract or obligation whatever to support it. And nobody *is* under any obligation to support it.
@@ -958,7 +960,7 @@ It is perfectly evident, therefore, that neither such voting, nor such payment o
 It is a general principle of law and reason, that a *written* instrument binds no one until he has signed it. This principle is so inflexible a one, that even though a man is unable to write his name, he must still “make his mark,” before he is bound by a written contract. This custom was established ages ago, when few men could write their names; when a clerk﻿—that is, a man who could write﻿—was so rare and valuable a person, that even if he were guilty of high crimes, he was entitled to pardon, on the ground that the public could not afford to lose his services. Even at that time, a written contract must be signed; and men who could not write, either “made their mark,” or signed their contracts by stamping their seals upon wax affixed to the parchment on which their contracts were written. Hence the custom of affixing seals, that has continued to this time.
 
 ===Chinese===
-法律与理性有一条一般原则：一份*书面*文书，在签署之前不约束任何人。这条原则铁定不移，以致一个人即便不会书写自己的姓名，也必须先“画押”（make his mark），方能受书面契约的约束。这一习俗确立于远古，那时很少有人会写自己的名字；那时，一个能书写的人——即文士（clerk）——是如此稀罕而宝贵的角色，以致即便身犯重罪，也有资格获得赦免，理由是公众承担不起失去其效劳的损失。就在那个时代，书面契约也必须签署；不会书写的人，或者“画押”，或者把印章钤于蜡上——蜡黏附在书写契约的羊皮纸上——以此签署契约。盖印的习俗由此相沿至今。
+法律与理性有一条一般原则：一份*书面*文书，在签署之前不约束任何人。这条原则铁定不移，以致一个人即便不会书写自己的姓名，也必须先「画押」（make his mark），方能受书面契约的约束。这一习俗确立于远古，那时很少有人会写自己的名字；那时，一个能书写的人——即文士（clerk）——是如此稀罕而宝贵的角色，以致即便身犯重罪，也有资格获得赦免，理由是公众承担不起失去其效劳的损失。就在那个时代，书面契约也必须签署；不会书写的人，或者「画押」，或者把印章钤于蜡上——蜡黏附在书写契约的羊皮纸上——以此签署契约。盖印的习俗由此相沿至今。
 
 ===Original===
 The law holds, and reason declares, that if a written instrument is not signed, the presumption must be that the party to be bound by it, did not choose to sign it, or to bind himself by it. And law and reason both give him until the last moment, in which to decide whether he will sign it, or not. Neither law nor reason requires or expects a man to agree to an instrument, *until it is written*; for until it is written, he cannot know its precise legal meaning. And when it is written, and he has had the opportunity to satisfy himself of its precise legal meaning, he is then expected to decide, and not before, whether he will agree to it or not. And if he do not *then* sign it, his reason is supposed to be, that he does not choose to enter into such a contract. The fact that the instrument was written *for him to sign*, or with the hope that he would sign it, goes for nothing.
@@ -1034,13 +1036,13 @@ Moreover, this supposed contract, which would not be received in any court of ju
 It is no exaggeration, but a literal truth, to say that, by the Constitution﻿—*not as I interpret it, but as it is interpreted by those who pretend to administer it*﻿—the properties, liberties, and lives of the entire people of the United States are surrendered unreservedly into the hands of men who, it is provided by the Constitution itself, shall never be “questioned” as to any disposal they make of them.
 
 ===Chinese===
-这样说绝非夸张，而是字字属实：按照宪法——*不是按我的解释，而是按那些僭居施政之职者的解释*——美利坚合众国全体人民的财产、自由与生命，都被毫无保留地交到一些人手中；而宪法本身明文规定，这些人无论怎样处置它们，都永远不得受到“质询”（questioned）。
+这样说绝非夸张，而是字字属实：按照宪法——*不是按我的解释，而是按那些僭居施政之职者的解释*——美利坚合众国全体人民的财产、自由与生命，都被毫无保留地交到一些人手中；而宪法本身明文规定，这些人无论怎样处置它们，都永远不得受到「质询」（questioned）。
 
 ===Original===
 Thus the Constitution (Art. 1, Sec. 6) provides that, “for any speech or debate [or vote,] in either house, they [the senators and representatives] shall not be questioned in any other place.”
 
 ===Chinese===
-例如，宪法（第1条第6款）规定：“对于在任一院内所作的任何演讲或辩论［或所投的票，］他们［参议员和众议员］不得在任何其他地方受到质询。”
+例如，宪法（第1条第6款）规定：「对于在任一院内所作的任何演讲或辩论［或所投的票，］他们［参议员和众议员］不得在任何其他地方受到质询。」
 
 ===Original===
 The whole lawmaking power is given to these senators and representatives, when acting by a two-thirds vote;5 and this provision protects them from all responsibility for the laws they make.
@@ -1064,7 +1066,7 @@ Thus the whole power of the government is in their hands, and they are made utte
 It is no answer to this view of the case to say that these men are under oath to use their power only within certain limits; for what care they, or what should they care, for oaths or limits, when it is expressly provided, by the Constitution itself, that they shall never be “questioned,” or held to any responsibility whatever, for violating their oaths, or transgressing those limits?
 
 ===Chinese===
-对这个看法，回答说这些人已宣誓只在一定限度之内行使其权力——这是不解决问题的；因为宪法本身明文规定：他们纵然违反誓言、逾越那些限度，也永远不得受到“质询”，永远不负任何责任；既然如此，他们对誓言或限度会在意什么？又应当在意什么？
+对这个看法，回答说这些人已宣誓只在一定限度之内行使其权力——这是不解决问题的；因为宪法本身明文规定：他们纵然违反誓言、逾越那些限度，也永远不得受到「质询」，永远不负任何责任；既然如此，他们对誓言或限度会在意什么？又应当在意什么？
 
 ===Original===
 Neither is it any answer to this view of the case to say that the particular individuals holding this power can be changed once in two or six years; for the power of each set of men is absolute during the term for which they hold it; and when they can hold it no longer, they are succeeded only by men whose power will be equally absolute and irresponsible.
@@ -1094,7 +1096,7 @@ But these men who claim and exercise this absolute and irresponsible dominion ov
 For still another reason they are neither our servants, agents, attorneys, nor representatives. And that reason is, that we do not make ourselves responsible for their acts. If a man is my servant, agent, or attorney, I necessarily make myself responsible for all his acts done within the limits of the power I have entrusted to him. If I have entrusted him, as my agent, with either absolute power, or any power at all, over the persons or properties of other men than myself, I thereby necessarily make myself responsible to those other persons for any injuries he may do them, so long as he acts within the limits of the power I have granted him. But no individual who may be injured in his person or property, by acts of Congress, can come to the individual electors, and hold them responsible for these acts of their so-called agents or representatives. This fact proves that these pretended agents of the people, of everybody, are really the agents of nobody.
 
 ===Chinese===
-他们不是我们的仆人、代理人、受托人或代表，还有一层理由。这层理由就是：我们并没有让自己为他们的行为承担责任。倘若一个人是我的仆人、代理人或受托人，那么凡他在我所托付权力的范围之内作出的一切行为，我必然要为之负责。倘若我以代理人身份把权力——无论是绝对的权力，还是任何权力——托付给他，去支配我自身以外其他他人的人身或财产，那么只要他在我所授予权力的范围之内行事，我就必然要向那些其他人负责，赔偿他可能加给他们的任何损害。然而，任何因国会的行为而在人身或财产上受到损害的个人，都无法找到具体的选民个体，让他们为其所谓代理人或代表的这些行为承担责任。这一事实证明：这些以人民、以全体人人自居的冒牌代理人，实际上谁的代理人也不是。
+他们不是我们的仆人、代理人、受托人或代表，还有一层理由。这层理由就是：我们并没有让自己为他们的行为承担责任。倘若一个人是我的仆人、代理人或受托人，那么凡他在我所托付权力的范围之内作出的一切行为，我必然要为之负责。倘若我以代理人身份把权力——无论是绝对的权力，还是任何权力——托付给他，去支配我自身以外他人的人身或财产，那么只要他在我所授予权力的范围之内行事，我就必然要向那些其他人负责，赔偿他可能加给他们的任何损害。然而，任何因国会的行为而在人身或财产上受到损害的个人，都无法找到具体的选民个体，让他们为其所谓代理人或代表的这些行为承担责任。这一事实证明：这些以人民、以全体人人自居的冒牌代理人，实际上谁的代理人也不是。
 
 ===Original===
 If, then, nobody is individually responsible for the acts of Congress, the members of Congress are nobody’s agents. And if they are nobody’s agents, they are themselves individually responsible for their own acts, and for the acts of all whom they employ. And the authority they are exercising is simply their own individual authority; and, by the law of nature﻿—the highest of all laws﻿—anybody injured by their acts, anybody who is deprived by them of his property or his liberty, has the same right to hold them individually responsible, that he has to hold any other trespasser individually responsible. He has the same right to resist them, and their agents, that he has to resist any other trespassers.
@@ -1163,7 +1165,7 @@ Men honestly engaged in attempting to establish justice in the world, have no oc
 ===Original===
 The secret ballot makes a secret government; and a secret government is a secret band of robbers and murderers. Open despotism is better than this. The single despot stands out in the face of all men, and says: “I am the State: My will is law: I am your master: I take the responsibility of my acts: The only arbiter I acknowledge is the sword: If anyone denies my right, let him try conclusions with me.”
 ===Chinese===
-秘密投票造就秘密的政府；而秘密的政府就是秘密的强盗和杀人犯团伙。公开的专制也比这要好。独夫暴君立于众人面前，说：“朕即国家：我的意志就是法律：我是你们的主人：我为自己的行为承担责任：我承认的唯一仲裁者是刀剑：谁若否认我的权力，就让他与我决一雌雄。”
+秘密投票造就秘密的政府；而秘密的政府就是秘密的强盗和杀人犯团伙。公开的专制也比这要好。独夫暴君立于众人面前，说：「朕即国家：我的意志就是法律：我是你们的主人：我为自己的行为承担责任：我承认的唯一仲裁者是刀剑：谁若否认我的权利，就让他与我决一雌雄。」
 ===Original===
 But a secret government is little less than a government of assassins. Under it, a man knows not who his tyrants are, until they have struck, and perhaps not then. He may *guess*, beforehand, as to some of his immediate neighbors. But he really *knows* nothing. The man to whom he would most naturally fly for protection, may prove an enemy, when the time of trial comes.
 ===Chinese===
@@ -1171,7 +1173,7 @@ But a secret government is little less than a government of assassins. Under it,
 ===Original===
 This is the kind of government we have; and it is the only one we are likely to have, until men are ready to say: “We will consent to no Constitution, except such an one as we are neither ashamed nor afraid to sign; and we will authorize no government to do anything in our name which we are not willing to be personally responsible for.”
 ===Chinese===
-我们拥有的就是这种政府；而且，在人们准备说出这样的话之前，我们也只可能拥有这种政府：“我们绝不同意任何宪法，除非它是我们既不耻于、也不惧于签署的宪法；凡是我们不愿为之承担个人责任的事情，我们也绝不授权任何政府以我们的名义去做。”
+我们拥有的就是这种政府；而且，在人们准备说出这样的话之前，我们也只可能拥有这种政府：「我们绝不同意任何宪法，除非它是我们既不耻于、也不惧于签署的宪法；凡是我们不愿为之承担个人责任的事情，我们也绝不授权任何政府以我们的名义去做。」
 ### IX / 九
 
 ===Original===
@@ -1188,25 +1190,25 @@ If any number of men, many or few, claim the right to govern the people of this 
 ===Original===
 It is obvious that, on general principles of law and reason, there exists no such thing as a government created by, or resting upon, any consent, compact, or agreement of “the people of the United States” with each other; that the only visible, tangible, responsible government that exists, is that of a few individuals only, who act in concert, and call themselves by the several names of senators, representatives, presidents, judges, marshals, treasurers, collectors, generals, colonels, captains, etc., etc.
 ===Chinese===
-显而易见，按照法律与理性的一般原则，根本不存在什么由“美利坚合众国人民”彼此之间的同意、契约或协议所创立或所依托的政府；现存的唯一看得见、摸得着、负得起责任的政府，仅仅是一小撮协同行事的人的政府，他们以参议员、众议员、总统、法官、执法官、司库、税务官、将军、上校、上尉等等名号自称。
+显而易见，按照法律与理性的一般原则，根本不存在什么由「美利坚合众国人民」彼此之间的同意、契约或协议所创立或所依托的政府；现存的唯一看得见、摸得着、负得起责任的政府，仅仅是一小撮协同行事的人的政府，他们以参议员、众议员、总统、法官、执法官、司库、税务官、将军、上校、上尉等等名号自称。
 ===Original===
 On general principles of law and reason, it is of no importance whatever that these few individuals *profess* to be the agents and representatives of “the people of the United States”; since they can show no credentials from the people themselves; they were never appointed as agents or representatives in any open authentic manner; they do not themselves know, and have no means of knowing, and cannot prove, who their principals (as they call them) are individually; and consequently cannot, in law or reason, be said to have any principals at all.
 ===Chinese===
-按照法律与理性的一般原则，这几个少数人*自诩*为“美利坚合众国人民”的代理人和代表，这一点毫无分量；因为他们拿不出人民自己出具的任何凭证；他们从未以任何公开、真实可靠的方式受任为代理人或代表；他们自己不知道、也无从知道、更无法证明，他们所谓的委托人（他们如此称呼）个人究竟是谁；因此，无论在法律上还是理性上，都根本不能说他们有什么委托人。
+按照法律与理性的一般原则，这几个少数人*自诩*为「美利坚合众国人民」的代理人和代表，这一点毫无分量；因为他们拿不出人民自己出具的任何凭证；他们从未以任何公开、真实可靠的方式受任为代理人或代表；他们自己不知道、也无从知道、更无法证明，他们所谓的委托人（他们如此称呼）个人究竟是谁；因此，无论在法律上还是理性上，都根本不能说他们有什么委托人。
 ===Original===
 It is obvious, too, that if these alleged principals ever did appoint these pretended agents, or representatives, they appointed them secretly (by secret ballot), and in a way to avoid all personal responsibility for their acts; that, at most, these alleged principals put these pretended agents forward for the most criminal purposes, viz.: to plunder the people of their property, and restrain them of their liberty; and that the only authority that these alleged principals have for so doing, is simply a *tacit understanding* among themselves that they will imprison, shoot, or hang every man who resists the exactions and restraints which their agents or representatives may impose upon them.
 ===Chinese===
-同样显而易见的是：即使这些所谓的委托人确实任命过这些冒牌代理人或代表，他们也是以秘密方式（通过秘密投票）任命的，并以一种规避其行为的一切个人责任的方式任命的；这些所谓的委托人把冒牌代理人推到前台，至多也是出于最罪恶的目的，即：掠夺人民的财产，剥夺人民的自由；而他们这样做的唯一“授权”，不过是他们彼此之间的一个*默契*：凡抵抗其代理人或代表可能施加于他们的勒索与限制者，一律监禁、枪杀或绞死。
+同样显而易见的是：即使这些所谓的委托人确实任命过这些冒牌代理人或代表，他们也是以秘密方式（通过秘密投票）任命的，并以一种规避其行为的一切个人责任的方式任命的；这些所谓的委托人把冒牌代理人推到前台，至多也是出于最罪恶的目的，即：掠夺人民的财产，剥夺人民的自由；而他们这样做的唯一「授权」，不过是他们彼此之间的一个*默契*：凡抵抗其代理人或代表可能施加于他们的勒索与限制者，一律监禁、枪杀或绞死。
 ===Original===
 Thus it is obvious that the only visible, tangible government we have is made up of these professed agents or representatives of a secret band of robbers and murderers, who, to cover up, or gloss over, their robberies and murders, have taken to themselves the title of “the people of the United States;” and who, on the pretence of being “the people of the United States,” assert their right to subject to their dominion, and to control and dispose of at their pleasure, all property and persons found in the United States.
 ===Chinese===
-由此可见，我们现存的这个唯一看得见、摸得着的政府，就是由秘密的强盗和杀人犯团伙的这些自封代理人或代表组成的；这个团伙为掩饰或粉饰自己的抢劫与谋杀，僭取了“美利坚合众国人民”的名号；并且以“美利坚合众国人民”自居为幌子，宣称自己有权使美利坚合众国境内的一切财产和人屈从其统治，任其随意控制和处置。
+由此可见，我们现存的这个唯一看得见、摸得着的政府，就是由秘密的强盗和杀人犯团伙的这些自封代理人或代表组成的；这个团伙为掩饰或粉饰自己的抢劫与谋杀，僭取了「美利坚合众国人民」的名号；并且以「美利坚合众国人民」自居为幌子，宣称自己有权使美利坚合众国境内的一切财产和人屈从其统治，任其随意控制和处置。
 ### II / 二
 
 ===Original===
 On general principles of law and reason, the oaths which these pretended agents of the people take “to support the Constitution,” are of no validity or obligation. And why? For this, if for no other reason, viz. *that they are given to nobody*. There is no privity, (as the lawyers say)—that is, no mutual recognition, consent and agreement—between those who take these oaths, and any other persons.
 ===Chinese===
-按照法律与理性的一般原则，人民的这些冒牌代理人所作的“支持宪法”的誓言，不具有任何效力或约束力。为什么？纵使没有别的理由，也至少有这一条：*这些誓言没有对任何人作出*。立誓者与任何其他人之间不存在相对关系（privity，如法学家所言）——也就是说，不存在相互的承认、同意与合意。
+按照法律与理性的一般原则，人民的这些冒牌代理人所作的「支持宪法」的誓言，不具有任何效力或约束力。为什么？纵使没有别的理由，也至少有这一条：*这些誓言没有对任何人作出*。立誓者与任何其他人之间不存在相对关系（privity，如法学家所言）——也就是说，不存在相互的承认、同意与合意。
 ===Original===
 If I go upon Boston Common, and in the presence of a hundred thousand people, men, women and children, with whom I have no contract on the subject, take an oath that I will enforce upon them the laws of Moses, of Lycurgus, of Solon, of Justinian, or of Alfred, that oath is, on general principles of law and reason, of no obligation. It is of no obligation, not merely because it is intrinsically a criminal one, *but also because it is given to nobody*, and consequently pledges my faith to nobody. It is merely given to the winds.
 ===Chinese===
@@ -1218,27 +1220,27 @@ It would not alter the case at all to say that, among these hundred thousand per
 ===Original===
 So far as I am concerned, then, these two, three, or five thousand persons are a secret band of robbers and murderers, who have secretly, and in a way to save themselves from all responsibility for my acts, designated me as their agent; and have, through some other agent, or pretended agent, made their wishes known to me. But being, nevertheless, individually unknown to me, and having no open, authentic contract with me, my oath is, on general principles of law and reason, of no validity as a pledge of faith *to them*. And being no pledge of faith *to them*, it is no pledge of faith to anybody. It is mere idle wind. At most, it is only a pledge of faith to an unknown band of robbers and murderers, whose instrument for plundering and murdering other people, I thus publicly confess myself to be. And it has no other obligation than a similar oath given to any other unknown body of pirates, robbers, and murderers.
 ===Chinese===
-因此，就我而言，这两千、三千或五千人就是一个秘密的强盗和杀人犯团伙：他们以秘密方式、并以使他们自己免于对我的行为承担一切责任的方式，指定我为他们的代理人；并且经由某个别的代理人或冒牌代理人，把他们的意愿传达给了我。然而，他们始终不为我个别地认识，与我之间也没有公开、真实可靠的契约，所以按照法律与理性的一般原则，我的誓言作为对*他们*的信义担保是无效的。既然对*他们*不构成信义担保，它就对任何人都不构成信义担保。它纯粹是一阵空风。至多，它只是一个不为人知的强盗和杀人犯团伙的信义担保——而我以此公开自认是这个团伙掠夺、杀害他人的工具。它的约束力，同对任何其他不为人知的海盗、强盗和杀人犯团伙立下的类似誓言相比，并无二致。
+因此，就我而言，这两千、三千或五千人就是一个秘密的强盗和杀人犯团伙：他们以秘密方式、并以使他们自己免于对我的行为承担一切责任的方式，指定我为他们的代理人；并且经由某个别的代理人或冒牌代理人，把他们的意愿传达给了我。然而，他们始终不为我个别地认识，与我之间也没有公开、真实可靠的契约，所以按照法律与理性的一般原则，我的誓言作为对*他们*的信义担保是无效的。既然对*他们*不构成信义担保，它就对任何人都不构成信义担保。它纯粹是一阵空风。至多，它只是对一个不为人知的强盗和杀人犯团伙的信义担保——而我以此公开自认是这个团伙掠夺、杀害他人的工具。它的约束力，同对任何其他不为人知的海盗、强盗和杀人犯团伙立下的类似誓言相比，并无二致。
 ===Original===
 For these reasons the oath taken by members of Congress “to support the Constitution,” are, on general principles of law and reason, of no validity. They are not only criminal in themselves, and therefore void; but they are also void for the further reason *that they are given to nobody*.
 ===Chinese===
-基于这些理由，国会议员所作的“支持宪法”的誓言，按照法律与理性的一般原则，是无效的。这些誓言不仅本身就属犯罪、因而无效，而且还另有无效的缘由：*它们没有对任何人作出*。
+基于这些理由，国会议员所作的「支持宪法」的誓言，按照法律与理性的一般原则，是无效的。这些誓言不仅本身就属犯罪、因而无效，而且还另有无效的缘由：*它们没有对任何人作出*。
 ===Original===
 It cannot be said that, in any legitimate or legal sense, they are given to “the people of the United States;” because neither the whole, nor any large proportion of the whole, people of the United States ever, either openly or secretly, appointed or designated these men as their agents to carry the Constitution into effect. The great body of the people—that is, men, women and children—were never asked, or even permitted, to signify, in any *formal* manner, either openly or secretly, their choice or wish on the subject. The most that these members of Congress can say, in favor of their appointment, is simply this: Each one can say for himself:
 ===Chinese===
-不能说这些誓言在任何正当或法律的意义上是向“美利坚合众国人民”作出的；因为美利坚合众国人民，无论是全体还是其中的大部分，从来不曾以公开或秘密的方式，任命或指定这些人为其实施宪法的代理人。人民中的绝大多数——也就是所有的男人、女人和儿童——从来不曾就此被征询，甚至不被允许以任何*正式*方式，公开地或秘密地表明他们在这个问题上的选择或意愿。这些国会议员能为自己的任命举出的理由，至多不过是下面这一套：每人可以为自己作这样的申明：
+不能说这些誓言在任何正当或法律的意义上是向「美利坚合众国人民」作出的；因为美利坚合众国人民，无论是全体还是其中的大部分，从来不曾以公开或秘密的方式，任命或指定这些人为其实施宪法的代理人。人民中的绝大多数——也就是所有的男人、女人和儿童——从来不曾就此被征询，甚至不被允许以任何*正式*方式，公开地或秘密地表明他们在这个问题上的选择或意愿。这些国会议员能为自己的任命举出的理由，至多不过是下面这一套：每人可以为自己作这样的申明：
 ===Original===
 “I have evidence satisfactory to myself, that there exists, scattered throughout the country, a band of men, having a tacit understanding with each other, and calling themselves ‘the people of the United States,’ whose general purposes are to control and plunder each other, and all other persons in the country, and, so far as they can, even in neighboring countries; and to kill every man who shall attempt to defend his person and property against their schemes of plunder and dominion. Who these men are, *individually*, I have no certain means of knowing, for they sign no papers, and give no open, authentic evidence of their *individual* membership. They are not known individually even to each other. They are apparently as much afraid of being individually known to each other, as of being known to other persons. Hence they *ordinarily* have no mode either of exercising, or of making known, their individual membership, otherwise than by giving their votes *secretly* for certain agents to do their will. But although these men are individually unknown, both to each other and to other persons, it is generally understood in the country that none but male persons, of the age of twenty-one years and upwards, can be members. It is also generally understood that *all* male persons, born in the country, having certain complexions, and (in some localities) certain amounts of property, and (in certain cases) even persons of foreign birth, are *permitted* to be members. But it appears that usually not more than one-half, two-thirds, or, in some cases, three-fourths, of all who are thus *permitted* to become members of the band, ever exercise, or consequently prove, their actual membership, in the only mode in which they ordinarily can exercise or prove it, viz., by giving their votes *secretly* for the officers or agents of the band. The number of these secret votes, so far as we have any account of them, varies greatly from year to year, thus tending to prove that the band, instead of being a permanent organization, is a merely *pro tempore* affair with those who choose to act with it for the time being. The gross number of these secret votes, or what purports to be their gross number, in different localities, is occasionally published. Whether these reports are accurate or not, we have no means of knowing. It is generally supposed that great frauds are often committed in depositing them. They are understood to be received and counted by certain men, who are themselves appointed for that purpose by the same secret process by which all other officers and agents of the band are selected. According to the reports of these receivers of votes (for whose accuracy or honesty, however, I cannot vouch), and according to my best knowledge of the whole number of male persons ‘in my district,’ who (it is supposed) were *permitted* to vote, it would appear that one-half, two-thirds or three-fourths actually did vote. Who the men were, *individually*, who cast these votes, I have no knowledge, for the whole thing was done secretly. But of the secret votes thus given for what they call a ‘member of Congress,’ the receivers reported that I had a majority, or at least a larger number than any other one person. And it is only by virtue of such a designation that I am now here to act in concert with other persons similarly selected in other parts of the country. It is understood among those who sent me here, that all the persons so selected, will, on coming together at the City of Washington, take an oath in each other’s presence ‘to support the Constitution of the United States.’ By this is meant a certain paper that was drawn up eighty years ago. It was never signed by anybody, and apparently has no obligation, and never had any obligation, as a contract. In fact, few persons ever read it, and doubtless much the largest number of those who voted for me and the others, never even saw it, or now pretend to know what it means. Nevertheless, it is often spoken of in the country as ‘the Constitution of the United States;’ and for some reason or another, the men who sent me here, seem to expect that I, and all with whom I act, will swear to carry this Constitution into effect. I am therefore ready to take this oath, and to cooperate with all others, similarly selected, who are ready to take the same oath.”
 ===Chinese===
-“我手中有令我自己满意的证据表明：这个国家各地散布着一伙人，他们彼此有默契，自称‘美利坚合众国人民’；他们总的目的在于控制并掠夺彼此以及国内一切其他人，而且只要力所能及，连邻国的人也不放过；还要杀死每一个试图保卫其人身和财产、抵抗其掠夺与统治图谋的人。至于这些人*个人*是谁，我没有任何确切的办法知道，因为他们不签署任何文件，也不提供关于其*个人*成员身份的任何公开、真实可靠的证据。他们彼此之间甚至也互不认识其个人身份。他们显然既怕被外人知道个人身份，也同样怕被彼此知道。因此，他们*通常*行使或表明其个人成员身份的唯一方式，就是*秘密*投票选出某些代理人去贯彻他们的意志。不过，虽然这些人个人身份对彼此和对外人都不为人知，但国内一般认为，只有年满二十一岁的男性才能成为成员。国内一般还认为，凡出生于本国、具有某种肤色、（在某些地方）拥有一定数额财产的男性，*都获准*成为成员，甚至（在某些情况下）外国出生的人也*获准*加入。但看来，在所有这些*获准*加入该团伙的人当中，通常真正行使、从而证明其实际成员身份的，不超过二分之一、三分之二，或（在某些情况下）四分之三；而行使或证明的唯一惯常方式，就是*秘密*投票选举该团伙的官员或代理人。就我们所有的记载而言，这些秘密投票的数目逐年出入很大，这倾向于证明：该团伙并不是一个永久性组织；对于愿意暂时与它合流的人来说，它不过是件*临时性*（pro tempore）的事情。这些秘密投票的总额，或者号称是总额的数目，偶尔会按不同地方公布出来。这些报道是否准确，我们无从知道。一般认为，投票的存放环节常有大肆舞弊之事。据说选票由某些人接收和清点，而这些人的任命，采用的正是与该团伙其他一切官员和代理人相同的秘密程序。根据这些收票人的报告（不过其准确性或诚实性我可不敢担保），并据我对‘我的选区’内（据说）*获准*投票的男性总数的了解，实际投了票的似乎有二分之一、三分之二或四分之三。投这些票的人*个人*是谁，我毫无所知，因为整个过程都是在秘密中完成的。但对于他们所谓的‘国会议员’所投的这些秘密票，收票人报告说，我获得了多数，或至少比任何其他人所得为多。正是凭借这样一种指定，我才得以在这里同国内其他地方以同样方式选出的人协同行事。派遣我到这里的人们之间有一个谅解：所有如此选出的人，到华盛顿市聚齐之后，当彼此在场，宣誓‘支持美利坚合众国宪法’。这里所说的宪法，是八十年前起草的一份文件。它从未经任何人签署，显然作为契约不具有约束力，也从来不曾具有过约束力。事实上，很少人读过它，而投票选举我和其他人的那些人当中，无疑绝大部分甚至从未见过它，如今也装作知道它的含义。尽管如此，国内常把它称作‘美利坚合众国宪法’；由于某种缘故，派我到这里来的人似乎期待我以及所有与我共事的人宣誓实施这部宪法。因此，我准备宣读这个誓言，并同其他一切以同样方式被选出、准备作同样宣誓的人合作。”
+「我手中有令我自己满意的证据表明：这个国家各地散布着一伙人，他们彼此有默契，自称『美利坚合众国人民』；他们总的目的在于控制并掠夺彼此以及国内一切其他人，而且只要力所能及，连邻国的人也不放过；还要杀死每一个试图保卫其人身和财产、抵抗其掠夺与统治图谋的人。至于这些人*个人*是谁，我没有任何确切的办法知道，因为他们不签署任何文件，也不提供关于其*个人*成员身份的任何公开、真实可靠的证据。他们彼此之间甚至也互不认识其个人身份。他们显然既怕被外人知道个人身份，也同样怕被彼此知道。因此，他们*通常*行使或表明其个人成员身份的唯一方式，就是*秘密*投票选出某些代理人去贯彻他们的意志。不过，虽然这些人个人身份对彼此和对外人都不为人知，但国内一般认为，只有年满二十一岁的男性才能成为成员。国内一般还认为，凡出生于本国、具有某种肤色、（在某些地方）拥有一定数额财产的男性，*都获准*成为成员，甚至（在某些情况下）外国出生的人也*获准*加入。但看来，在所有这些*获准*加入该团伙的人当中，通常真正行使、从而证明其实际成员身份的，不超过二分之一、三分之二，或（在某些情况下）四分之三；而行使或证明的唯一惯常方式，就是*秘密*投票选举该团伙的官员或代理人。就我们所有的记载而言，这些秘密投票的数目逐年出入很大，这倾向于证明：该团伙并不是一个永久性组织；对于愿意暂时与它合流的人来说，它不过是件*临时性*（pro tempore）的事情。这些秘密投票的总额，或者号称是总额的数目，偶尔会按不同地方公布出来。这些报道是否准确，我们无从知道。一般认为，投票的存放环节常有大肆舞弊之事。据说选票由某些人接收和清点，而这些人的任命，采用的正是与该团伙其他一切官员和代理人相同的秘密程序。根据这些收票人的报告（不过其准确性或诚实性我可不敢担保），并据我对『我的选区』内（据说）*获准*投票的男性总数的了解，实际投了票的似乎有二分之一、三分之二或四分之三。投这些票的人*个人*是谁，我毫无所知，因为整个过程都是在秘密中完成的。但对于他们所谓的『国会议员』所投的这些秘密票，收票人报告说，我获得了多数，或至少比任何其他人所得为多。正是凭借这样一种指定，我才得以在这里同国内其他地方以同样方式选出的人协同行事。派遣我到这里的人们之间有一个谅解：所有如此选出的人，到华盛顿市聚齐之后，当彼此在场，宣誓『支持美利坚合众国宪法』。这里所说的宪法，是八十年前起草的一份文件。它从未经任何人签署，显然作为契约不具有约束力，也从来不曾具有过约束力。事实上，很少人读过它，而投票选举我和其他人的那些人当中，无疑绝大部分甚至从未见过它，如今也并不自称知道它的含义。尽管如此，国内常把它称作『美利坚合众国宪法』；由于某种缘故，派我到这里来的人似乎期待我以及所有与我共事的人宣誓实施这部宪法。因此，我准备宣读这个誓言，并同其他一切以同样方式被选出、准备作同样宣誓的人合作。」
 ===Original===
 This is the most that any member of Congress can say in proof that he has any constituency; that he represents anybody; that his oath “to support the Constitution,” is *given to anybody*, or pledges his faith *to anybody*. He has no open, written, or other authentic evidence, such as is required in all other cases, that he was ever appointed the agent or representative of anybody. He has no written power of attorney from any single individual. He has no such legal knowledge as is required in all other cases, by which he can identify a single one of those who pretend to have appointed him to represent them.
 ===Chinese===
-这就是任何一位国会议员为证明他有什么选民、他代表什么人、他的“支持宪法”誓言*对什么人作出*、向什么人担保了信义，所能说出的全部了。他没有任何公开、书面或其他真实可靠的证据——如其他一切场合所要求的那样——证明他曾被任命为任何人的代理人或代表。他没有任何个人出具的书面授权委托书（power of attorney）。他也不具备在其他一切场合所要求的那种法律上的认知依据，凭以确认那些自称任命他为代表的人当中的任何一个人。
+这就是任何一位国会议员为证明他有什么选民、他代表什么人、他的「支持宪法」誓言*对什么人作出*、向什么人担保了信义，所能说出的全部了。他没有任何公开、书面或其他真实可靠的证据——如其他一切场合所要求的那样——证明他曾被任命为任何人的代理人或代表。他没有任何个人出具的书面授权委托书（power of attorney）。他也不具备在其他一切场合所要求的那种法律上的认知依据，凭以确认那些自称任命他为代表的人当中的任何一个人。
 ===Original===
 Of course his oath, professedly given to them, “to support the Constitution,” is, on general principles of law and reason, an oath given to nobody. It pledges his faith to nobody. If he fails to fulfil his oath, not a single person can come forward, and say to him, you have betrayed *me*, or broken faith with *me*.
 ===Chinese===
-当然，他那号称向他们作出的“支持宪法”的誓言，按照法律与理性的一般原则，就是一个没有对任何人作出的誓言。它不向任何人担保他的信义。倘若他不履行誓言，也不会有任何人站出来对他说：你背叛了*我*，或对我背弃了信义。
+当然，他那号称向他们作出的「支持宪法」的誓言，按照法律与理性的一般原则，就是一个没有对任何人作出的誓言。它不向任何人担保他的信义。倘若他不履行誓言，也不会有任何人站出来对他说：你背叛了*我*，或对我背弃了信义。
 ===Original===
 No one can come forward and say to him: I appointed you *my* attorney to act for *me*. I required you to swear that, as *my* attorney, you would support the Constitution. You promised *me* that you would do so; and now you have forfeited the oath you gave to *me*. No single individual can say this.
 ===Chinese===
@@ -1258,7 +1260,7 @@ On general principles of law and reason, it would be a sufficient answer for him
 ===Original===
 “I never knew you. Where is your evidence that *you*, either individually or collectively, ever appointed me *your* attorney? that *you* ever required me to swear *to you*, that, as *your* attorney, I would support the Constitution? or that I have now broken any faith I ever pledged *to you*? You may, or you may not, be members of that secret band of robbers and murderers, who act in secret; appoint their agents by a secret ballot; who keep themselves *individually* unknown even to the agents they thus appoint; and who, therefore, cannot claim that they have any agents; or that any of their pretended agents ever gave his oath, or pledged his faith, *to them*. I repudiate you altogether. My oath was given to others, with whom you have nothing to do; or it was idle wind, given only to the idle winds. Begone!”
 ===Chinese===
-“我从来不认识你们。你们有什么证据，能证明*你们*——无论以个人身份还是集体身份——曾任命我做*你们的*代理人？曾要求我向*你们*宣誓，说我作为*你们的*代理人将支持宪法？或者证明我如今背弃了我曾向*你们*担保的信义？你们也许是、也许不是那个秘密的强盗和杀人犯团伙的成员；这个团伙暗中行事，以秘密投票任命其代理人，甚至对其如此任命的代理人也隐匿自己的*个人*身份，因此他们不能声称自己有什么代理人，也不能声称他们的任何冒牌代理人曾向*他们*立誓或向*他们*担保信义。我根本不承认你们。我的誓言是向别人作出的，与你们毫不相干；要不然，它就是一阵空风，只对着空中的风作出。滚开吧！”
+「我从来不认识你们。你们有什么证据，能证明*你们*——无论以个人身份还是集体身份——曾任命我做*你们的*代理人？曾要求我向*你们*宣誓，说我作为*你们的*代理人将支持宪法？或者证明我如今背弃了我曾向*你们*担保的信义？你们也许是、也许不是那个秘密的强盗和杀人犯团伙的成员；这个团伙暗中行事，以秘密投票任命其代理人，甚至对其如此任命的代理人也隐匿自己的*个人*身份，因此他们不能声称自己有什么代理人，也不能声称他们的任何冒牌代理人曾向*他们*立誓或向*他们*担保信义。我根本不承认你们。我的誓言是向别人作出的，与你们毫不相干；要不然，它就是一阵空风，只对着空中的风作出。滚开吧！」
 ### XII / 十二
 
 ===Original===
@@ -1268,7 +1270,7 @@ For the same reasons, the oaths of all the other pretended agents of this secret
 ===Original===
 The oaths of the tax-gatherers and treasurers of the band, are, on general principles of law and reason, of no validity. If any tax-gatherer, for example, should put the money he receives into his own pocket, and refuse to part with it, the members of this band could not say to him: “You collected that money as *our* agent, and for *our* uses; and you swore to pay it over to *us*, or to those *we* should appoint to receive it. You have betrayed *us*, and broken faith with *us*.”
 ===Chinese===
-这个团伙的收税官和司库们的誓言，按照法律与理性的一般原则，也是无效的。比如说，假若有哪个收税官把他收来的钱装进自己的口袋，拒绝交出，这个团伙的成员也无从对他说：“你是作为*我们的*代理人、为*我们的*用途收的这笔钱；你宣誓要把钱交给*我们*，或交给*我们*指定接收的人。你背叛了*我们*，对*我们*背弃了信义。”
+这个团伙的收税官和司库们的誓言，按照法律与理性的一般原则，也是无效的。比如说，假若有哪个收税官把他收来的钱装进自己的口袋，拒绝交出，这个团伙的成员也无从对他说：「你是作为*我们的*代理人、为*我们的*用途收的这笔钱；你宣誓要把钱交给*我们*，或交给*我们*指定接收的人。你背叛了*我们*，对*我们*背弃了信义。」
 ===Original===
 It would be a sufficient answer for him to say to them:
 ===Chinese===
@@ -1276,42 +1278,42 @@ It would be a sufficient answer for him to say to them:
 ===Original===
 “I never knew you. You never made yourselves *individually* known to me. I never gave my oath to you, as individuals. You may, or you may not, be members of that secret band, who appoint agents to rob and murder other people; but who are cautious not to make themselves individually known, either to such agents, or to those whom their agents are commissioned to rob. If you are members of that band, you have given me no proof of it, and you have no proof that you ever commissioned me to rob others for your benefit. I never knew you, as individuals, and of course never promised you that I would pay over to you the proceeds of my robberies. I committed my robberies on my own account, and for my own profit. If you thought I was fool enough to allow you to keep yourselves concealed, and use me as your tool for robbing other persons; or that I would take all the personal risk of the robberies, and pay over the proceeds to you, you were particularly simple. As I took all the risk of my robberies, I propose to take all the profits. Begone! You are fools, as well as villains. If I gave my oath to anybody, I gave it to other persons than you. But I really gave it to nobody. I only gave it to the winds. It answered my purposes at the time. It enabled me to get the money I was after, and now I propose to keep it. If you expected me to pay it over to you, you relied only upon that honor that is said to prevail among thieves. You now understand that that is a very poor reliance. I trust you may become wise enough to never rely upon it again. If I have any *duty* in the matter, it is to give back the money to those from whom I took it; not to pay it over to such villains as you.”
 ===Chinese===
-“我从来不认识你们。你们从未让我个别地认识你们。我从未以个人身份向你们立过誓。你们也许是、也许不是那个秘密团伙的成员；那个团伙任命代理人去抢劫和谋杀他人，自己却小心翼翼地不向这些代理人、也不向其代理人奉命抢劫的对象暴露个人身份。如果你们是那个团伙的成员，你们从未向我出示过证明，而你们也没有证据证明你们曾委托我为你们的利益去抢劫他人。我从不认识你们这些个人，当然也从未答应过你们，说我要把我抢劫的所得上交给你们。我干抢劫是为自己打算、为自己谋利。如果你们以为我蠢到甘愿让你们藏而不露、拿我当你们抢劫他人的工具；或者以为我会承担抢劫的全部人身风险，却把所得交给你们，那你们可真是天真到家了。我既然承担了抢劫的全部风险，也就打算独占全部收益。滚开吧！你们不但是恶棍，还是蠢货。倘若我的誓言是对什么人作出的，那也是对别人，而不是对你们。但说实话，它没对任何人作出，我只是对着风作出了这个誓言。它当时达到了我的目的，使我拿到了我垂涎的那笔钱；如今我打算把它留归己有。如果你们指望我把钱交给你们，那你们倚仗的不过是据说在盗贼之间通行的那种‘义气’。你们如今该明白，这种倚靠实在靠不住。但愿你们变得聪明些，永不再倚仗它。倘若我在这件事上还有什么*义务*，那就是把钱退还给我从他们手中拿来的那些人，而不是交给你们这样的恶棍。”
+「我从来不认识你们。你们从未让我个别地认识你们。我从未以个人身份向你们立过誓。你们也许是、也许不是那个秘密团伙的成员；那个团伙任命代理人去抢劫和谋杀他人，自己却小心翼翼地不向这些代理人、也不向其代理人奉命抢劫的对象暴露个人身份。如果你们是那个团伙的成员，你们从未向我出示过证明，而你们也没有证据证明你们曾委托我为你们的利益去抢劫他人。我从不认识你们这些个人，当然也从未答应过你们，说我要把我抢劫的所得上交给你们。我干抢劫是为自己打算、为自己谋利。如果你们以为我蠢到甘愿让你们藏而不露、拿我当你们抢劫他人的工具；或者以为我会承担抢劫的全部人身风险，却把所得交给你们，那你们可真是天真到家了。我既然承担了抢劫的全部风险，也就打算独占全部收益。滚开吧！你们不但是恶棍，还是蠢货。倘若我的誓言是对什么人作出的，那也是对别人，而不是对你们。但说实话，它没对任何人作出，我只是对着风作出了这个誓言。它当时达到了我的目的，使我拿到了我垂涎的那笔钱；如今我打算把它留归己有。如果你们指望我把钱交给你们，那你们倚仗的不过是据说在盗贼之间通行的那种『义气』。你们如今该明白，这种倚靠实在靠不住。但愿你们变得聪明些，永不再倚仗它。倘若我在这件事上还有什么*义务*，那就是把钱退还给我从他们手中拿来的那些人，而不是交给你们这样的恶棍。」
 ### XII / 十二
 
 ===Original===
 On general principles of law and reason, the oaths which foreigners take, on coming here, and being “naturalized” (as it is called), are of no validity. They are necessarily given to nobody; because there is no open, authentic association, to which they *can* join themselves; or to whom, as individuals, they *can* pledge their faith. No such association, or organization, as “the people of the United States,” having ever been formed by any open, written, authentic, or voluntary contract, there is, on general principles of law and reason, no such association, or organization, in existence. And all oaths that purport to be given to such an association are necessarily given only to the winds. They cannot be said to be given to any man, or body of men, as individuals, because no man, or body of men, can come forward *with any proof* that the oaths were given to them, as individuals, or to any association of which they are members. To say that there is a tacit understanding among a portion of the male adults of the country, that they will call themselves “the people of the United States,” and that they will act in concert in subjecting the remainder of the people of the United States to their dominion; but that they will keep themselves personally concealed by doing all their acts secretly, is wholly insufficient, on general principles of law and reason, to prove the existence of any such association, or organization, as “the people of the United States;” or consequently to prove that the oaths of foreigners were given to any such association.
 ===Chinese===
-按照法律与理性的一般原则，外国人来到这里、经所谓“归化”（naturalized）时所立的誓言，也是无效的。这些誓言必然没有对任何人作出；因为不存在他们*可以*加入的任何公开、真实可靠的社团，也不存在他们*可以*作为个人向其担保信义的任何人。既然“美利坚合众国人民”这样的社团或组织，从未通过任何公开的、书面的、真实可靠的或自愿的契约组建起来，那么按照法律与理性的一般原则，这样的社团或组织就不存在。一切号称向这样的社团作出的誓言，必然只是对着风作出的。不能说这些誓言是向作为个人的任何人或任何人群作出的，因为没有任何人或人群能拿出*任何证据*，证明这些誓言是向作为个人的他们、或向他们所属的任何社团作出的。说什么这个国家的一部分成年男性之间有默契，要自称“美利坚合众国人民”，要协同行事使其余的美利坚合众国人民屈从于他们的统治，同时又要以一切行为都在暗中进行的方式隐匿自己的个人身份——按照法律与理性的一般原则，这完全不足以证明存在“美利坚合众国人民”这样的社团或组织，从而也不足以证明外国人的誓言是向任何这样的社团作出的。
+按照法律与理性的一般原则，外国人来到这里、经所谓「归化」（naturalized）时所立的誓言，也是无效的。这些誓言必然没有对任何人作出；因为不存在他们*可以*加入的任何公开、真实可靠的社团，也不存在他们*可以*作为个人向其担保信义的任何人。既然「美利坚合众国人民」这样的社团或组织，从未通过任何公开的、书面的、真实可靠的或自愿的契约组建起来，那么按照法律与理性的一般原则，这样的社团或组织就不存在。一切号称向这样的社团作出的誓言，必然只是对着风作出的。不能说这些誓言是向作为个人的任何人或任何人群作出的，因为没有任何人或人群能拿出*任何证据*，证明这些誓言是向作为个人的他们、或向他们所属的任何社团作出的。说什么这个国家的一部分成年男性之间有默契，要自称「美利坚合众国人民」，要协同行事使其余的美利坚合众国人民屈从于他们的统治，同时又要以一切行为都在暗中进行的方式隐匿自己的个人身份——按照法律与理性的一般原则，这完全不足以证明存在「美利坚合众国人民」这样的社团或组织，从而也不足以证明外国人的誓言是向任何这样的社团作出的。
 
 ### XIV / 十四
 
 ===Original===
 On general principles of law and reason, all the oaths which, since the war, have been given by Southern men, that they will obey the laws of Congress, support the Union, and the like, are of no validity. Such oaths are invalid, not only because they were extorted by military power, and threats of confiscation, and because they are in contravention of men’s natural right to do as they please about supporting the government, *but also because they were given to nobody*. They were nominally given to “the United States.” But being nominally given to “the United States,” they were necessarily given to nobody, because, on general principles of law and reason, there were no “United States,” to whom the oaths could be given. That is to say, there was no open, authentic, avowed, legitimate association, corporation, or body of men, known as “the United States,” or as “the people of the United States,” to whom the oaths could have been given. If anybody says there was such a corporation, let him state who were the individuals that composed it, and how and when they became a corporation. Were Mr. A, Mr. B, and Mr. C members of it? If so, where are their signatures? Where the evidence of their membership? Where the record? Where the open, authentic proof? There is none. Therefore, in law and reason, there was no such corporation.
 ===Chinese===
-按照法律与理性的一般原则，战后南方人所立的一切誓言——什么要遵守国会法律、支持联邦云云——都是无效的。这类誓言无效，不仅因为它们是在军事力量和没收财产的威胁之下被勒索出来的，因为它们违反了人们在支持政府的问题上悉听自便的自然权利，*还因为它们没有对任何人作出*。这些誓言名义上是向“美利坚合众国”作出的。但名义上向“美利坚合众国”作出，就必然等于没有对任何人作出，因为按照法律与理性的一般原则，并不存在可供誓言献予的“美利坚合众国”。也就是说，不存在任何公开的、真实可靠的、公开申明的、正当的社团、法人或人群，以“美利坚合众国”或“美利坚合众国人民”之名为人所知，可供誓言献予。谁要说存在这样一个法人，就请他说明它由哪些个人组成，他们如何、何时成为法人。甲先生、乙先生、丙先生是它的成员吗？如果是，他们的签名在哪里？其成员身份的证据在哪里？记录在哪里？公开、真实可靠的证明在哪里？一样也没有。因此，无论在法律上还是理性上，都不存在这样一个法人。
+按照法律与理性的一般原则，战后南方人所立的一切誓言——什么要遵守国会法律、支持联邦云云——都是无效的。这类誓言无效，不仅因为它们是在军事力量和没收财产的威胁之下被勒索出来的，因为它们违反了人们在支持政府的问题上悉听自便的自然权利，*还因为它们没有对任何人作出*。这些誓言名义上是向「美利坚合众国」作出的。但名义上向「美利坚合众国」作出，就必然等于没有对任何人作出，因为按照法律与理性的一般原则，并不存在可供誓言献予的「美利坚合众国」。也就是说，不存在任何公开的、真实可靠的、公开申明的、正当的社团、法人或人群，以「美利坚合众国」或「美利坚合众国人民」之名为人所知，可供誓言献予。谁要说存在这样一个法人，就请他说明它由哪些个人组成，他们如何、何时成为法人。甲先生、乙先生、丙先生是它的成员吗？如果是，他们的签名在哪里？其成员身份的证据在哪里？记录在哪里？公开、真实可靠的证明在哪里？一样也没有。因此，无论在法律上还是理性上，都不存在这样一个法人。
 ===Original===
 On general principles of law and reason, every corporation, association, or organized body of men, having a legitimate corporate existence, and legitimate corporate rights, must consist of certain known individuals, *who can prove, by legitimate and reasonable evidence, their membership*. But nothing of this kind can be proved in regard to the corporation, or body of men, who call themselves “the United States.” Not a man of them, in all the Northern States, can prove by any legitimate evidence, such as is required to prove membership in other legal corporations, that he himself, or any other man whom he can name, is a member of any corporation or association called “the United States,” or “the people of the United States,” or, consequently, that there is any such corporation. And since no such corporation can be proved to exist, it cannot of course be proved that the oaths of Southern men were given to any such corporation. The most that can be claimed is that the oaths were given to a secret band of robbers and murderers, who called themselves “the United States,” and extorted those oaths. But that certainly is not enough to prove that the oaths are of any obligation.
 ===Chinese===
-按照法律与理性的一般原则，凡具有正当法人地位、正当法人权利的法人、社团或有组织的人群，都必须由某些已知的个人组成，*这些人能够以正当而合理的证据证明其成员身份*。然而，对于那些自称“美利坚合众国”的法人或人群，此类事情没有一样能被证明。北方各州之中，没有一个人能以任何正当的证据——如证明其他合法法人成员身份所要求的那种证据——证明他本人、或他能点出姓名的任何其他人，是任何名为“美利坚合众国”或“美利坚合众国人民”的法人或社团的成员，从而也证明不了存在任何这样的法人。既然这样的法人无法被证明存在，当然也就无法证明南方人的誓言是向任何这样的法人作出的。至多只能这样主张：这些誓言是向一个自称“美利坚合众国”、并勒索了这些誓言的秘密的强盗和杀人犯团伙作出的。但这肯定不足以证明这些誓言具有任何约束力。
+按照法律与理性的一般原则，凡具有正当法人地位、正当法人权利的法人、社团或有组织的人群，都必须由某些已知的个人组成，*这些人能够以正当而合理的证据证明其成员身份*。然而，对于那些自称「美利坚合众国」的法人或人群，此类事情没有一样能被证明。北方各州之中，没有一个人能以任何正当的证据——如证明其他合法法人成员身份所要求的那种证据——证明他本人、或他能点出姓名的任何其他人，是任何名为「美利坚合众国」或「美利坚合众国人民」的法人或社团的成员，从而也证明不了存在任何这样的法人。既然这样的法人无法被证明存在，当然也就无法证明南方人的誓言是向任何这样的法人作出的。至多只能这样主张：这些誓言是向一个自称「美利坚合众国」、并勒索了这些誓言的秘密的强盗和杀人犯团伙作出的。但这肯定不足以证明这些誓言具有任何约束力。
 
 ### XV / 十五
 
 ===Original===
 On general principles of law and reason, the oaths of soldiers, that they will serve a given number of years, that they will obey the orders of their superior officers, that they will bear true allegiance to the government, and so forth, are of no obligation. Independently of the criminality of an oath, that, for a given number of years, he will kill all whom he may be commanded to kill, without exercising his own judgment or conscience as to the justice or necessity of such killing, there is this further reason why a soldier’s oath is of no obligation, viz. that, like all the other oaths that have now been mentioned, *it is given to nobody*. There being, in no legitimate sense, any such corporation, or nation, as “the United States,” nor, consequently, in any legitimate sense, any such government as “the government of the United States,” a soldier’s oath given to, or contract made with, such nation or government, is necessarily an oath given to, or a contract made with, nobody. Consequently such oath or contract can be of no obligation.
 ===Chinese===
-按照法律与理性的一般原则，士兵们的誓言——什么服役若干年、服从长官命令、真诚效忠政府云云——不具有任何约束力。姑且不论这样一种誓言的罪性——凭它，士兵将在若干年内杀掉一切奉命杀戮之人，而对这种杀戮是否正义、是否必要，不行使他自己的判断和良知——士兵的誓言之所以没有约束力，还有一层理由，即：像上文提到的所有其他誓言一样，*它没有对任何人作出*。既然无论在哪一种正当意义上都不存在“美利坚合众国”这样的法人或国家，从而也不存在任何正当意义上的“美利坚合众国政府”这样的政府，那么士兵向这样的国家或政府立下的誓言、或与它缔结的契约，就必然是没有对任何人立下的誓言、没有与任何人缔结的契约。因此，这样的誓言或契约不可能具有任何约束力。
+按照法律与理性的一般原则，士兵们的誓言——什么服役若干年、服从长官命令、真诚效忠政府云云——不具有任何约束力。姑且不论这样一种誓言的罪性——凭它，士兵将在若干年内杀掉一切奉命杀戮之人，而对这种杀戮是否正义、是否必要，不行使他自己的判断和良知——士兵的誓言之所以没有约束力，还有一层理由，即：像上文提到的所有其他誓言一样，*它没有对任何人作出*。既然无论在哪一种正当意义上都不存在「美利坚合众国」这样的法人或国家，从而也不存在任何正当意义上的「美利坚合众国政府」这样的政府，那么士兵向这样的国家或政府立下的誓言、或与它缔结的契约，就必然是没有对任何人立下的誓言、没有与任何人缔结的契约。因此，这样的誓言或契约不可能具有任何约束力。
 
 ### XVI / 十六
 
 ===Original===
 On general principles of law and reason, the treaties, so called, which purport to be entered into with other nations, by certain persons calling themselves ambassadors, secretaries, presidents, and senators of the United States, in the name, and on behalf, of “the people of the United States,” are of no validity. These so-called ambassadors, secretaries, presidents, and senators, who claim to be the agents of “the people of the United States,” for making these treaties, can show no open, written, or other authentic evidence that either the whole “people of the United States,” or any other open, avowed, responsible body of men, calling themselves by that name, ever authorized these pretended ambassadors and others to make treaties in the name of, or binding upon any one of, “the people of the United States.” Neither can they show any open, written, or other authentic evidence that either the whole “people of the United States,” or any other open, avowed, responsible body of men, calling themselves by that name, ever authorized these pretended ambassadors, secretaries, and others, in their name and behalf, to recognize certain other persons, calling themselves emperors, kings, queens, and the like, as the rightful rulers, sovereigns, masters, or representatives of the different peoples whom they assume to govern, to represent, and to bind.
 ===Chinese===
-按照法律与理性的一般原则，那些所谓的条约——由某些自称美利坚合众国大使、国务卿、总统和参议员的人，以“美利坚合众国人民”的名义并代表他们，号称与其他国家缔结——是无效的。这些号称是“美利坚合众国人民”缔约代理人的所谓大使、国务卿、总统和参议员，拿不出任何公开、书面或其他真实可靠的证据，证明全体“美利坚合众国人民”、或任何其他以这个名字自称的公开的、公开申明的、负得起责任的人群，曾经授权这些冒牌大使及其他人，以“美利坚合众国人民”的名义缔结条约，或缔结对“美利坚合众国人民”中任何一人有约束力的条约。他们同样拿不出任何公开、书面或其他真实可靠的证据，证明全体“美利坚合众国人民”、或任何其他以这个名字自称的公开的、公开申明的、负得起责任的人群，曾经授权这些冒牌大使、国务卿及其他人，以他们的名义并代表他们，去承认另外某些自称皇帝、国王、女王等等的人，是这些人所僭称要统治、代表和束缚的各族人民的正当统治者、君主、主人或代表。
+按照法律与理性的一般原则，那些所谓的条约——由某些自称美利坚合众国大使、国务卿、总统和参议员的人，以「美利坚合众国人民」的名义并代表他们，号称与其他国家缔结——是无效的。这些号称是「美利坚合众国人民」缔约代理人的所谓大使、国务卿、总统和参议员，拿不出任何公开、书面或其他真实可靠的证据，证明全体「美利坚合众国人民」、或任何其他以这个名字自称的公开的、公开申明的、负得起责任的人群，曾经授权这些冒牌大使及其他人，以「美利坚合众国人民」的名义缔结条约，或缔结对「美利坚合众国人民」中任何一人有约束力的条约。他们同样拿不出任何公开、书面或其他真实可靠的证据，证明全体「美利坚合众国人民」、或任何其他以这个名字自称的公开的、公开申明的、负得起责任的人群，曾经授权这些冒牌大使、国务卿及其他人，以他们的名义并代表他们，去承认另外某些自称皇帝、国王、女王等等的人，是这些人所僭称要统治、代表和束缚的各族人民的正当统治者、君主、主人或代表。
 ===Original===
 The “nations,” as they are called, with whom our pretended ambassadors, secretaries, presidents and senators profess to make treaties, are as much myths as our own. On general principles of law and reason, there are no such “nations.” That is to say, neither the whole people of England, for example, nor any open, avowed, responsible body of men, calling themselves by that name, ever, by any open, written, or other authentic contract with each other, formed themselves into any bona fide, legitimate association or organization, or authorized any king, queen, or other representative to make treaties in their name, or to bind them, either individually, or as an association, by such treaties.
 ===Chinese===
-我们那些冒牌大使、国务卿、总统和参议员号称与之缔约的所谓“国家”，同我们自己的“国家”一样是虚构。按照法律与理性的一般原则，不存在这样的“国家”。也就是说，比如说，全体英格兰人民、或任何以这个名字自称的公开的、公开申明的、负得起责任的人群，从来不曾通过彼此之间任何公开、书面或其他真实可靠的契约，把自己组成任何真诚的（bona fide）、正当的社团或组织，也从来不曾授权任何国王、女王或其他代表，以他们的名义缔结条约，或以这类条约束缚他们——无论是束缚其个人，还是束缚其作为社团。
+我们那些冒牌大使、国务卿、总统和参议员号称与之缔约的所谓「国家」，同我们自己的「国家」一样是虚构。按照法律与理性的一般原则，不存在这样的「国家」。也就是说，比如说，全体英格兰人民、或任何以这个名字自称的公开的、公开申明的、负得起责任的人群，从来不曾通过彼此之间任何公开、书面或其他真实可靠的契约，把自己组成任何真诚的（bona fide）、正当的社团或组织，也从来不曾授权任何国王、女王或其他代表，以他们的名义缔结条约，或以这类条约束缚他们——无论是束缚其个人，还是束缚其作为社团。
 ===Original===
 Our pretended treaties, then, being made with no legitimate or bona fide nations, or representatives of nations, and being made, on our part, by persons who have no legitimate authority to act for us, have intrinsically no more validity than a pretended treaty made by the Man in the Moon with the king of the Pleiades.
 ===Chinese===
@@ -1321,19 +1323,19 @@ Our pretended treaties, then, being made with no legitimate or bona fide nations
 ===Original===
 On general principles of law and reason, debts contracted in the name of “the United States,” or of “the people of the United States,” are of no validity. It is utterly absurd to pretend that debts to the amount of twenty-five hundred millions of dollars are binding upon thirty-five or forty millions of people, when there is not a particle of legitimate evidence—such as would be required to prove a private debt—that can be produced against any one of them, that either he, or his properly authorized attorney, ever contracted to pay one cent.
 ===Chinese===
-按照法律与理性的一般原则，以“美利坚合众国”或“美利坚合众国人民”的名义订立的债务，是无效的。说什么数额高达二十五亿美元的债务约束着三千五百万或四千万人民，而在能对其中任何一个人出示的证据中，找不到一丝一毫正当的证据——像证明私人债务所要求的那种证据——证明他本人或其正式授权的代理人曾订约偿付一分钱，这种说法荒谬绝伦。
+按照法律与理性的一般原则，以「美利坚合众国」或「美利坚合众国人民」的名义订立的债务，是无效的。说什么数额高达二十五亿美元的债务约束着三千五百万或四千万人民，而在能对其中任何一个人出示的证据中，找不到一丝一毫正当的证据——像证明私人债务所要求的那种证据——证明他本人或其正式授权的代理人曾订约偿付一分钱，这种说法荒谬绝伦。
 ===Original===
 Certainly, neither the whole people of the United States, nor any number of them, ever separately or individually contracted to pay a cent of these debts.
 ===Chinese===
-可以肯定，美利坚合众国人民，无论是全体还是其中任何一部分人，从来不曾共同地或个别地订约偿还这些债务的一分钱。
+可以肯定，美利坚合众国人民，无论是全体还是其中任何一部分人，从来不曾分别地或个别地订约偿还这些债务的一分钱。
 ===Original===
 Certainly, also, neither the whole people of the United States, nor any number of them, ever, by any open, written, or other authentic and voluntary contract, united themselves as a firm, corporation, or association, by the name of “the United States,” or “the people of the United States,” and authorized their agents to contract debts in their name.
 ===Chinese===
-同样可以肯定，美利坚合众国人民，无论是全体还是其中任何一部分人，从来不曾通过任何公开、书面或其他真实可靠的自愿契约，以“美利坚合众国”或“美利坚合众国人民”之名联合为一个商号、法人或社团，并授权其代理人以他们的名义订立债务。
+同样可以肯定，美利坚合众国人民，无论是全体还是其中任何一部分人，从来不曾通过任何公开、书面或其他真实可靠的自愿契约，以「美利坚合众国」或「美利坚合众国人民」之名联合为一个商号、法人或社团，并授权其代理人以他们的名义订立债务。
 ===Original===
 Certainly, too, there is in existence no such firm, corporation, or association as “the United States,” or “the people of the United States,” formed by any open, written, or other authentic and voluntary contract, and having corporate property with which to pay these debts.
 ===Chinese===
-同样可以肯定，世上也并不存在这样一个商号、法人或社团——名为“美利坚合众国”或“美利坚合众国人民”，由任何公开、书面或其他真实可靠的自愿契约组成，并且拥有可用以偿还这些债务的法人财产。
+同样可以肯定，世上也并不存在这样一个商号、法人或社团——名为「美利坚合众国」或「美利坚合众国人民」，由任何公开、书面或其他真实可靠的自愿契约组成，并且拥有可用以偿还这些债务的法人财产。
 ===Original===
 How, then, is it possible, on any general principle of law or reason, that debts that are binding upon nobody individually, can be binding upon forty millions of people collectively, when, on general and legitimate principles of law and reason, these forty millions of people neither have, nor ever had, any corporate property? never made any corporate or individual contract? and neither have, nor ever had, any corporate existence?
 ===Chinese===
@@ -1341,7 +1343,7 @@ How, then, is it possible, on any general principle of law or reason, that debts
 ===Original===
 Who, then, created these debts, in the name of “the United States?” Why, at most, only a few persons, calling themselves “members of Congress,” etc. who pretended to represent “the people of the United States,” but who really represented only a secret band of robbers and murderers, who wanted money to carry on the robberies and murders in which they were then engaged; and who intended to extort from the future people of the United States, by robbery and threats of murder (and real murder, if that should prove necessary), the means to pay these debts.
 ===Chinese===
-那么，这些以“美利坚合众国”名义设立的债务，究竟是谁搞出来的呢？咳，至多不过是几个自称“国会议员”等等的人物；他们号称代表“美利坚合众国人民”，实际上只代表一个秘密的强盗和杀人犯团伙；这伙人要钱去进行他们当时正在从事的抢劫和谋杀，并打算靠抢劫和以谋杀相威胁（如果证明有必要，就真刀真枪地杀），从未来的美利坚合众国人民身上勒索偿还这些债务的手段。
+那么，这些以「美利坚合众国」名义设立的债务，究竟是谁搞出来的呢？咳，至多不过是几个自称「国会议员」等等的人物；他们号称代表「美利坚合众国人民」，实际上只代表一个秘密的强盗和杀人犯团伙；这伙人要钱去进行他们当时正在从事的抢劫和谋杀，并打算靠抢劫和以谋杀相威胁（如果证明有必要，就真刀真枪地杀），从未来的美利坚合众国人民身上勒索偿还这些债务的手段。
 ===Original===
 This band of robbers and murderers, who were the real principals in contracting these debts, is a secret one, because its members have never entered into any open, written, avowed, or authentic contract, by which they may be individually known to the world, or even to each other. Their real or pretended representatives, who contracted these debts in their name, were selected (if selected at all) for that purpose secretly (by secret ballot), and in a way to furnish evidence against none of the principals *individually*; and these principals were really known *individually* neither to their pretended representatives who contracted these debts in their behalf, nor to those who lent the money. The money, therefore, was all borrowed and lent in the dark; that is, by men who did not see each other’s faces, or know each other’s names; who could not then, and cannot now, identify each other as principals in the transactions; and who consequently can prove no contract with each other.
 ===Chinese===
@@ -1383,7 +1385,7 @@ The answer to these questions is, that only those who have the will and the powe
 ===Original===
 Among savages, mere physical strength, on the part of one man, may enable him to rob, enslave, or kill another man. Among barbarians, mere physical strength, on the part of a body of men, disciplined, and acting in concert, though with very little money or other wealth, may, under some circumstances, enable them to rob, enslave, or kill another body of men, as numerous, or perhaps even more numerous, than themselves. And among both savages and barbarians, mere want may sometimes compel one man to sell himself as a slave to another. But with (so called) civilized peoples, among whom knowledge, wealth, and the means of acting in concert, have become diffused; and who have invented such weapons and other means of defence as to render mere physical strength of less importance; and by whom soldiers in any requisite number, and other instrumentalities of war in any requisite amount, can always be had for money, the question of war, and consequently the question of power, is little else than a mere question of money. As a necessary consequence, those who stand ready to furnish this money, are the real rulers. It is so in Europe, and it is so in this country.
 ===Chinese===
-在蒙昧人（savages）当中，单凭一个人的体力，就足以使他抢劫、奴役或杀死另一个人。在野蛮人（barbarians）当中，单凭一伙受过训练、协同行事之人的体力——尽管他们几乎没有钱财或其他财富——在某些情况下，也足以使他们抢劫、奴役或杀死另一伙人数与他们相当、甚至可能更多的人。无论在蒙昧人还是野蛮人当中，单是穷困，有时也会迫使一个人把自己卖身为奴。然而对于所谓文明的民族来说——知识的财富、物质的财富以及协同行动的手段已经普及；他们发明的武器和其他防御手段已使单纯的体力变得不那么重要；对这些人来说，只要有钱，任何所需数量的士兵和其他战争工具总可以弄到手——战争问题，从而权力问题，几乎不过是一个金钱问题。其必然结果是：随时准备提供这笔钱的人，才是真正的统治者。欧洲如此，这个国家也如此。
+在蒙昧人（savages）当中，单凭一个人的体力，就足以使他抢劫、奴役或杀死另一个人。在野蛮人（barbarians）当中，单凭一伙受过训练、协同行事之人的体力——尽管他们几乎没有钱财或其他财富——在某些情况下，也足以使他们抢劫、奴役或杀死另一伙人数与他们相当、甚至可能更多的人。无论在蒙昧人还是野蛮人当中，单是穷困，有时也会迫使一个人把自己卖身为奴。然而对于所谓文明的民族来说——知识、财富以及协同行动的手段已经普及；他们发明的武器和其他防御手段已使单纯的体力变得不那么重要；对这些人来说，只要有钱，任何所需数量的士兵和其他战争工具总可以弄到手——战争问题，从而权力问题，几乎不过是一个金钱问题。其必然结果是：随时准备提供这笔钱的人，才是真正的统治者。欧洲如此，这个国家也如此。
 ===Original===
 In Europe, the nominal rulers, the emperors and kings and parliaments, are anything but the real rulers of their respective countries. They are little or nothing else than mere tools, employed by the wealthy to rob, enslave, and (if need be) murder those who have less wealth, or none at all.
 ===Chinese===
@@ -1419,7 +1421,7 @@ This business of lending blood-money is one of the most thoroughly sordid, cold-
 ===Original===
 When these emperors and kings, so called, have obtained their loans, they proceed to hire and train immense numbers of professional murderers, called soldiers, and employ them in shooting down all who resist their demands for money. In fact, most of them keep large bodies of these murderers constantly in their service, as their only means of enforcing their extortions. There are now, I think, four or five millions of these professional murderers constantly employed by the so-called sovereigns of Europe. The enslaved people are, of course, forced to support and pay all these murderers, as well as to submit to all the other extortions which these murderers are employed to enforce.
 ===Chinese===
-这些所谓的皇帝和国王一旦借得款项，就去雇用和训练大批大批被称作士兵的职业杀人犯，用他们去枪杀一切抗拒其勒索钱财要求的人。事实上，他们当中的多数人常年豢养着大群这样的杀人犯，作为实行其勒索的唯一手段。眼下，我想大约有四五百万这样的职业杀人犯，被欧洲那些所谓的君主常年雇用着。被奴役的人民当然被迫供养和支付所有这些杀人犯，同时还要忍受雇用这些杀人犯来实行的其他一切勒索。
+这些所谓的皇帝和国王一旦借得款项，就去雇用和训练大批大批被称作士兵的职业杀人犯，用他们去枪杀一切抗拒其勒索钱财要求的人。事实上，他们当中的多数人常年豢养着大群这样的杀人犯，作为实行其勒索的唯一手段。眼下，我想大约有四五百万这样的职业杀人犯，被欧洲那些所谓的君主常年雇用着。被奴役的人民当然被迫供养所有这些杀人犯并支付其薪饷，同时还要忍受雇用这些杀人犯来实行的其他一切勒索。
 ===Original===
 It is only in this way that most of the so-called governments of Europe are maintained. These so-called governments are in reality only great bands of robbers and murderers, organized, disciplined, and constantly on the alert. And the so-called sovereigns, in these different governments, are simply the heads, or chiefs, of different bands of robbers and murderers. And these heads or chiefs are dependent upon the lenders of blood-money for the means to carry on their robberies and murders. They could not sustain themselves a moment but for the loans made to them by these blood-money loan-mongers. And their first care is to maintain their credit with them; for they know their end is come, the instant their credit with them fails. Consequently the first proceeds of their extortions are scrupulously applied to the payment of the interest on their loans.
 ===Chinese===
@@ -1431,17 +1433,17 @@ In addition to paying the interest on their bonds, they perhaps grant to the hol
 ===Original===
 Thus it is evident that all these men who call themselves by the high-sounding names of Emperors, Kings, Sovereigns, Monarchs, Most Christian Majesties, Most Catholic Majesties, High Mightinesses, Most Serene and Potent Princes, and the like, and who claim to rule “by the grace of God,” by “Divine Right,”—that is, by special authority from Heaven—are intrinsically not only the merest miscreants and wretches, engaged solely in plundering, enslaving, and murdering their fellow men, but that they are also the merest hangers on, the servile, obsequious, fawning dependents and tools of these blood-money loan-mongers, on whom they rely for the means to carry on their crimes. These loan-mongers, like the Rothschilds, laugh in their sleeves, and say to themselves: These despicable creatures, who call themselves emperors, and kings, and majesties, and most serene and potent princes; who profess to wear crowns, and sit on thrones; who deck themselves with ribbons, and feathers and jewels; and surround themselves with hired flatterers and lickspittles; and whom we suffer to strut around, and palm themselves off, upon fools and slaves, as sovereigns and lawgivers specially appointed by Almighty God; and to hold themselves out as the sole fountains of honors, and dignities, and wealth, and power—all these miscreants and impostors know that we make them, and use them; that in us they live, move, and have their being; that we require them (as the price of their positions) to take upon themselves all the labor, all the danger, and all the odium of all the crimes they commit for our profit; and that we will unmake them, strip them of their gewgaws, and send them out into the world as beggars, or give them over to the vengeance of the people they have enslaved, the moment they refuse to commit any crime we require of them, or to pay over to us such share of the proceeds of their robberies as we see fit to demand.
 ===Chinese===
-由此可见，所有这些顶着皇帝、国王、君主、大王、最基督徒陛下、最天主教陛下、至尊威严阁下、最尊贵强大的亲王殿下之类显赫名号的人物——这些自称“蒙上帝恩宠”、凭“神授君权”（也就是凭上天特别授权）进行统治的人物——在本质上不仅是彻头彻尾的恶棍败类，一心只干抢劫、奴役、谋杀其同类的勾当；而且是这些血钱放贷贩子面前彻头彻尾的食客门客，是一帮卑躬屈膝、谄媚逢迎的依附者与工具；他们要进行罪恶勾当，全靠这些放贷贩子供给手段。这些放贷贩子——像罗斯柴尔德家族——暗自窃笑，心里说：这些卑不足道的家伙，自称皇帝、国王、陛下、最尊贵强大的亲王；自命头戴王冠、身登宝座；用绶带、羽毛和珠宝妆点自己，让雇来的阿谀奉承之徒和吮痈舐痔之辈簇拥左右；我们容许他们神气活现地招摇过市，把自己冒充为全能上帝特别任命的君主和立法者，愚弄蠢人和奴隶；容许他们自命为荣誉、尊位、财富和权力的唯一源泉——所有这些恶棍骗子心里都明白：是我们造就了他们，利用了他们；他们的生活、动作、存留都在乎我们；我们要求他们（作为他们地位的代价）为他们为我们牟利而犯下的一切罪行，包揽全部劳苦、全部危险和全部骂名；而一旦他们拒绝犯下我们要求的任何罪行，或拒绝把他们抢劫所得中我们认定要索取的那一份上交给我们，我们就立刻废除他们，剥掉他们的花哨行头，把他们像乞丐一样打发到世上，或者把他们交给被他们奴役的人民去报仇雪恨。
+由此可见，所有这些顶着皇帝、国王、君主、大王、最基督徒陛下、最天主教陛下、至尊威严阁下、最尊贵强大的亲王殿下之类显赫名号的人物——这些自称「蒙上帝恩宠」、凭「神授君权」（也就是凭上天特别授权）进行统治的人物——在本质上不仅是彻头彻尾的恶棍败类，一心只干抢劫、奴役、谋杀其同类的勾当；而且是这些血钱放贷贩子面前彻头彻尾的食客门客，是一帮卑躬屈膝、谄媚逢迎的依附者与工具；他们要进行罪恶勾当，全靠这些放贷贩子供给手段。这些放贷贩子——像罗斯柴尔德家族——暗自窃笑，心里说：这些卑不足道的家伙，自称皇帝、国王、陛下、最尊贵强大的亲王；自命头戴王冠、身登宝座；用绶带、羽毛和珠宝妆点自己，让雇来的阿谀奉承之徒和吮痈舐痔之辈簇拥左右；我们容许他们神气活现地招摇过市，把自己冒充为全能上帝特别任命的君主和立法者，愚弄蠢人和奴隶；容许他们自命为荣誉、尊位、财富和权力的唯一源泉——所有这些恶棍骗子心里都明白：是我们造就了他们，利用了他们；他们的生活、动作、存留都在乎我们；我们要求他们（作为他们地位的代价）为他们为我们牟利而犯下的一切罪行，包揽全部劳苦、全部危险和全部骂名；而一旦他们拒绝犯下我们要求的任何罪行，或拒绝把他们抢劫所得中我们认定要索取的那一份上交给我们，我们就立刻废除他们，剥掉他们的花哨行头，把他们像乞丐一样打发到世上，或者把他们交给被他们奴役的人民去报仇雪恨。
 ### XIX / 十九
 
 ===Original===
 Now, what is true in Europe, is substantially true in this country. The difference is the immaterial one, that, in this country, there is no visible, *permanent* head, or chief, of these robbers and murderers, who call themselves “the government.” That is to say, there is no *one man*, who calls himself the state, or even emperor, king, or sovereign; no one who claims that he and his children rule “by the Grace of God,” by “Divine Right,” or by special appointment from Heaven. There are only certain men, who call themselves presidents, senators, and representatives, and claim to be the authorized agents, *for the time being, or for certain short periods*, of *all* “the people of the United States;” but who can show no credentials, or powers of attorney, or any other open, authentic evidence that they are so; and who notoriously are not so; but are really only the agents of a secret band of robbers and murderers, whom they themselves do not know, and have no means of knowing, individually; but who, they trust, will openly or secretly, when the crisis comes, sustain them in all their usurpations and crimes.
 ===Chinese===
-如今，凡在欧洲为真的情形，在这个国家也大体为真。差别只在一个无关宏旨之处：在这个国家，这些自称“政府”的强盗和杀人犯没有一个看得见的*常设*首脑。也就是说，这里没有哪一个*个人*自称国家，甚至不自称为皇帝、国王或君主；没有人声称他和他的子孙“蒙上帝恩宠”、凭“神授君权”或受上天特别任命而进行统治。这里只有某些人，自称总统、参议员和众议员，号称是*全体*“美利坚合众国人民”*暂时地或在某些短时期内*的受权代理人；但他们拿不出任何凭证、授权委托书或任何其他公开、真实可靠的证据证明自己如此；而且众所周知他们并非如此；他们实际上只是一个秘密的强盗和杀人犯团伙的代理人——这个团伙他们自己并不认识，也无从认识其个人身份；但他们相信，一旦危机来临，这个团伙会公开地或秘密地在他们的一切篡夺和罪行中给他们撑腰。
+如今，凡在欧洲为真的情形，在这个国家也大体为真。差别只在一个无关宏旨之处：在这个国家，这些自称「政府」的强盗和杀人犯没有一个看得见的*常设*首脑。也就是说，这里没有哪一个*个人*自称国家，甚至不自称为皇帝、国王或君主；没有人声称他和他的子孙「蒙上帝恩宠」、凭「神授君权」或受上天特别任命而进行统治。这里只有某些人，自称总统、参议员和众议员，号称是*全体*「美利坚合众国人民」*暂时地或在某些短时期内*的受权代理人；但他们拿不出任何凭证、授权委托书或任何其他公开、真实可靠的证据证明自己如此；而且众所周知他们并非如此；他们实际上只是一个秘密的强盗和杀人犯团伙的代理人——这个团伙他们自己并不认识，也无从认识其个人身份；但他们相信，一旦危机来临，这个团伙会公开地或秘密地在他们的一切篡夺和罪行中给他们撑腰。
 ===Original===
 What is important to be noticed is, that these so-called presidents, senators, and representatives, these pretended agents of *all* “the people of the United States,” the moment their exactions meet with any formidable resistance from any portion of “the people” themselves, are obliged, like their co-robbers and murderers in Europe, to fly at once to the lenders of blood money, for the means to sustain their power. And they borrow their money on the same principle, and for the same purpose, viz., to be expended in shooting down all those “people of the United States”—their own constituents and principals, as they profess to call them—who resist the robberies and enslavement which these borrowers of the money are practising upon them. And they expect to repay the loans, if at all, only from the proceeds of the future robberies, which they anticipate it will be easy for them and their successors to perpetrate through a long series of years, upon their pretended principals, if they can but shoot down *now* some hundreds of thousands of them, and thus strike terror into the rest.
 ===Chinese===
-值得注意的是：这些所谓的总统、参议员和众议员，这些*全体*“美利坚合众国人民”的冒牌代理人，一旦他们的勒索遭到“人民”当中任何一部分人的任何有力抵抗，便立刻像他们在欧洲共同行抢杀人的同伙一样，赶紧奔向血钱放贷者，寻求维持其权力的手段。他们按同样的原则、为同样的目的借这些钱，即：用来枪杀一切抵抗其抢劫与奴役的“美利坚合众国人民”——那些他们口口声声称作自己的选民和委托人的人。而他们指望偿还这些贷款——如果终究还得上——也只能靠未来的抢劫所得；他们预期，只要*现在*能把其中几十万人枪杀掉，把恐怖打进其余人的心里，那么在今后长年累月里，他们和他们的后继者要对其冒牌委托人继续行抢，将是易如反掌。
+值得注意的是：这些所谓的总统、参议员和众议员，这些*全体*「美利坚合众国人民」的冒牌代理人，一旦他们的勒索遭到「人民」当中任何一部分人的任何有力抵抗，便立刻像他们在欧洲共同行抢杀人的同伙一样，赶紧奔向血钱放贷者，寻求维持其权力的手段。他们按同样的原则、为同样的目的借这些钱，即：用来枪杀一切抵抗其抢劫与奴役的「美利坚合众国人民」——那些他们口口声声称作自己的选民和委托人的人。而他们指望偿还这些贷款——如果终究还得上——也只能靠未来的抢劫所得；他们预期，只要*现在*能把其中几十万人枪杀掉，把恐怖打进其余人的心里，那么在今后长年累月里，他们和他们的后继者要对其冒牌委托人继续行抢，将是易如反掌。
 ===Original===
 Perhaps the facts were never made more evident, in any country on the globe, than in our own, that these soulless blood-money loan-mongers are the real rulers; that they rule from the most sordid and mercenary motives; that the ostensible government, the presidents, senators, and representatives, so-called, are merely their tools; and that no ideas of, or regard for, justice or liberty had anything to do in inducing them to lend their money for the war. In proof of all this, look at the following facts:
 ===Chinese===
@@ -1465,27 +1467,27 @@ And now these lenders of blood-money demand their pay; and the government, so ca
 ===Original===
 This programme having been fully arranged and systematized, they put their sword into the hands of the chief murderer of the war, and charge him to carry their scheme into effect. And now he, speaking as their organ, says: “*Let us have peace.*”
 ===Chinese===
-这套方案既经周密布置、系统化之后，他们便把剑交到这场战争的头号杀人犯手中，责令他把他们的计划付诸实施。如今，他以他们的喉舌的身份发言说：“*让我们享有和平。*”
+这套方案既经周密布置、系统化之后，他们便把剑交到这场战争的头号杀人犯手中，责令他把他们的计划付诸实施。如今，他以他们的喉舌的身份发言说：「*让我们享有和平。*」
 ===Original===
 The meaning of this is: Submit quietly to all the robbery and slavery we have arranged for you, and you can have “peace.” But in case you resist, the same lenders of blood-money, who furnished the means to subdue the South, will furnish the means again to subdue you.
 ===Chinese===
-这话的意思是：乖乖服从我们为你们安排好的一切抢劫和奴役，你们就可以有“和平”。但倘若你们抵抗，那帮血钱放贷者——正是他们提供了征服南方的手段——还会再一次提供征服你们的手段。
+这话的意思是：乖乖服从我们为你们安排好的一切抢劫和奴役，你们就可以有「和平」。但倘若你们抵抗，那帮血钱放贷者——正是他们提供了征服南方的手段——还会再一次提供征服你们的手段。
 ===Original===
 These are the terms on which alone this government, or, with few exceptions, any other, ever gives “peace” to its people.
 ===Chinese===
-这个政府——以及除了极少数例外之外的任何其他政府——能给其人民的“和平”，从来只有这样的条件。
+这个政府——以及除了极少数例外之外的任何其他政府——能给其人民的「和平」，从来只有这样的条件。
 ===Original===
 The whole affair, on the part of those who furnished the money, has been, and now is, a deliberate scheme of robbery and murder; not merely to monopolize the markets of the South, but also to monopolize the currency, and thus control the industry and trade, and thus plunder and enslave the laborers, of both North and South. And Congress and the president are today the merest tools for these purposes. They are obliged to be, for they know that their own power, as rulers, so called, is at an end, the moment their credit with the blood-money loan-mongers fails. They are like a bankrupt in the hands of an extortioner. They dare not say nay to any demand made upon them. And to hide at once, if possible, both their servility and their crimes, they attempt to divert public attention, by crying out that they have “Abolished Slavery!” That they have “Saved the Country!” That they have “Preserved our Glorious Union!” and that, in now paying the “National Debt,” as they call it (as if the people themselves, *all of them who are to be taxed for its payment*, had really and voluntarily joined in contracting it), they are simply “Maintaining the National Honor!”
 ===Chinese===
-就出钱的一方而言，这整件事过去是、如今仍是一个蓄意的抢劫与谋杀方案：不仅为了垄断南方的市场，还为了垄断通货，从而控制北南双方的工业和商业，从而掠夺和奴役北南双方的劳动者。而国会和总统，今天正是为这些目的服务的十足工具。他们不能不是，因为他们心里清楚：一旦他们在血钱放贷贩子那里的信用失效，他们自己作为所谓统治者的权力也就到了头。他们就像落在勒索者手里的破产者，对向他们提出的任何要求都不敢说半个不字。而为了尽可能把他们的奴颜和罪行一并掩盖起来，他们试图转移公众的视线，大声嚷嚷说他们“废除了奴隶制！”，“拯救了国家！”，“保卫了我们光荣的联邦！”，还说什么如今偿付他们所谓的“国债”（仿佛人民自己——*所有将要为此缴税的人民*——真的自愿参与订立了这笔债务），就纯粹是“维护国家荣誉！”
+就出钱的一方而言，这整件事过去是、如今仍是一个蓄意的抢劫与谋杀方案：不仅为了垄断南方的市场，还为了垄断通货，从而控制北南双方的工业和商业，从而掠夺和奴役北南双方的劳动者。而国会和总统，今天正是为这些目的服务的十足工具。他们不能不是，因为他们心里清楚：一旦他们在血钱放贷贩子那里的信用失效，他们自己作为所谓统治者的权力也就到了头。他们就像落在勒索者手里的破产者，对向他们提出的任何要求都不敢说半个不字。而为了尽可能把他们的奴颜和罪行一并掩盖起来，他们试图转移公众的视线，大声嚷嚷说他们「废除了奴隶制！」，「拯救了国家！」，「保卫了我们光荣的联邦！」，还说什么如今偿付他们所谓的「国债」（仿佛人民自己——*所有将要为此缴税的人民*——真的自愿参与订立了这笔债务），就纯粹是「维护国家荣誉！」
 ===Original===
 By “maintaining the national honor,” they mean simply that they themselves, open robbers and murderers, assume to be the nation, and will keep faith with those who lend them the money necessary to enable them to crush the great body of the people under their feet; and will faithfully appropriate, from the proceeds of their future robberies and murders, enough to pay all their loans, principal and interest.
 ===Chinese===
-所谓“维护国家荣誉”，他们的意思无非是：他们自己——一伙公开的强盗和杀人犯——僭称自己就是国家；对那些放钱给他们、使他们得以把广大人民踩在脚下的人，他们将信守不渝；并将忠实地从他们未来抢劫和谋杀的所得中，拨出足够的份额，以偿付他们全部贷款的本息。
+所谓「维护国家荣誉」，他们的意思无非是：他们自己——一伙公开的强盗和杀人犯——僭称自己就是国家；对那些放钱给他们、使他们得以把广大人民踩在脚下的人，他们将信守不渝；并将忠实地从他们未来抢劫和谋杀的所得中，拨出足够的份额，以偿付他们全部贷款的本息。
 ===Original===
 The pretence that the “abolition of slavery” was either a motive or justification for the war, is a fraud of the same character with that of “maintaining the national honor.” Who, but such usurpers, robbers, and murderers as they, ever established slavery? Or what government, except one resting upon the sword, like the one we now have, was ever capable of maintaining slavery? And why did these men abolish slavery? Not from any love of liberty in general—not as an act of justice to the black man himself, but only “as a war measure,” and because they wanted his assistance, and that of his friends, in carrying on the war they had undertaken for maintaining and intensifying that political, commercial, and industrial slavery, to which they have subjected the great body of the people, both white and black. And yet these impostors now cry out that they have abolished the chattel slavery of the black man—although that was not the motive of the war—as if they thought they could thereby conceal, atone for, or justify that other slavery which they were fighting to perpetuate, and to render more rigorous and inexorable than it ever was before. There was no difference of principle—but only of degree—between the slavery they boast they have abolished, and the slavery they were fighting to preserve; for all restraints upon men’s natural liberty, not necessary for the simple maintenance of justice, are of the nature of slavery, and differ from each other only in degree.
 ===Chinese===
-说什么“废除奴隶制”或是战争的动机、或是战争的辩护理由，这种托词同“维护国家荣誉”的托词是同一路货色的骗局。除了他们这样的篡夺者、强盗和杀人犯，还有谁建立过奴隶制？除了像我们如今这个政府这样以刀剑为凭的政府，还有什么政府有能力维持奴隶制？而这些人为什么废除奴隶制？不是出于对一般自由的任何热爱——也不是出于对黑人本身的一项正义之举——而只是“作为一项战争措施”，因为他们要在自己承担的那场战争中获得黑人和他的朋友们的援助；那场战争，正是为了维持并加紧那种政治的、商业的和工业的奴役——他们已把广大人民置于这种奴役之下，不分白人黑人。可如今这些骗子却大嚷大叫，说他们废除了黑人的动产奴隶制（chattel slavery）——尽管那根本不是战争的动机——仿佛他们以为借此就能掩饰、抵赎或辩护那另一种奴役——他们奋力使之永久化、并使之比以往任何时候都更严酷更无情的那一种。他们吹嘘废除了的那种奴隶制，同他们奋力保全的那种奴役之间，没有原则上的差别——只有程度上的差别；因为一切对人们自然自由的限制，凡非单纯维持正义所必需者，都属奴役的性质，彼此仅在程度上有所不同。
+说什么「废除奴隶制」或是战争的动机、或是战争的辩护理由，这种托词同「维护国家荣誉」的托词是同一路货色的骗局。除了他们这样的篡夺者、强盗和杀人犯，还有谁建立过奴隶制？除了像我们如今这个政府这样以刀剑为凭的政府，还有什么政府有能力维持奴隶制？而这些人为什么废除奴隶制？不是出于对一般自由的任何热爱——也不是出于对黑人本身的一项正义之举——而只是「作为一项战争措施」，因为他们要在自己承担的那场战争中获得黑人和他的朋友们的援助；那场战争，正是为了维持并加紧那种政治的、商业的和工业的奴役——他们已把广大人民置于这种奴役之下，不分白人黑人。可如今这些骗子却大嚷大叫，说他们废除了黑人的动产奴隶制（chattel slavery）——尽管那根本不是战争的动机——仿佛他们以为借此就能掩饰、抵赎或辩护那另一种奴役——他们奋力使之永久化、并使之比以往任何时候都更严酷更无情的那一种。他们吹嘘废除了的那种奴隶制，同他们奋力保全的那种奴役之间，没有原则上的差别——只有程度上的差别；因为一切对人们自然自由的限制，凡非单纯维持正义所必需者，都属奴役的性质，彼此仅在程度上有所不同。
 ===Original===
 If their object had really been to abolish slavery, or maintain liberty or justice generally, they had only to say: All, whether white or black, who want the protection of this government, shall have it; and all who do not want it, will be left in peace, so long as they leave us in peace. Had they said this, slavery would necessarily have been abolished at once; the war would have been saved; and a thousand times nobler union than we have ever had would have been the result. It would have been a voluntary union of free men; such a union as will one day exist among all men, the world over, if the several nations, so called, shall ever get rid of the usurpers, robbers, and murderers, called governments, that now plunder, enslave, and destroy them.
 ===Chinese===
@@ -1493,19 +1495,19 @@ If their object had really been to abolish slavery, or maintain liberty or justi
 ===Original===
 Still another of the frauds of these men is, that they are now establishing, and that the war was designed to establish, “a government of consent.” The only idea they have ever manifested as to what is a government of consent, is this—that it is one to which everybody must consent, or be shot. This idea was the dominant one on which the war was carried on; and it is the dominant one, now that we have got what is called “peace.”
 ===Chinese===
-这些人的另一个骗局是：说什么他们如今正在建立的、战争就是要建立的，是一个“同意的政府”。至于什么是同意的政府，他们所表现出来的一贯只有这么一个观念——那就是：人人都必须同意的政府，否则枪毙。这个观念是进行战争的主导观念；而在我们得到了所谓“和平”的今天，它依然是主导观念。
+这些人的另一个骗局是：说什么他们如今正在建立的、战争就是要建立的，是一个「同意的政府」。至于什么是同意的政府，他们所表现出来的一贯只有这么一个观念——那就是：人人都必须同意的政府，否则枪毙。这个观念是进行战争的主导观念；而在我们得到了所谓「和平」的今天，它依然是主导观念。
 ===Original===
 Their pretences that they have “Saved the Country,” and “Preserved our Glorious Union,” are frauds like all the rest of their pretences. By them they mean simply that they have subjugated, and maintained their power over, an unwilling people. This they call “Saving the Country;” as if an enslaved and subjugated people—or as if any people kept in subjection by the sword (as it is intended that all of us shall be hereafter)—could be said to have any country. This, too, they call “Preserving our Glorious Union;” as if there could be said to be any Union, glorious or inglorious, that was not voluntary. Or as if there could be said to be any union between masters and slaves; between those who conquer, and those who are subjugated.
 ===Chinese===
-他们那些“拯救了国家”、“保卫了我们光荣的联邦”的托词，同其余一切托词一样是骗局。托这些话，他们的意思无非是：他们已经征服了一个不情愿的人民，并维持着对其权力的支配。他们把这叫做“拯救国家”，仿佛一个被奴役、被征服的人民——仿佛任何被刀剑慑服的人民（正像打算让我们大家日后都被这样慑服那样）——还能说拥有什么国家似的。他们把这又叫做“保卫我们光荣的联邦”，仿佛还有什么不是出于自愿的联邦——光荣的也罢，不光荣的也罢——可以说成联邦似的；仿佛主人和奴隶之间、征服者和被征服者之间，还可以说什么联合似的。
+他们那些「拯救了国家」、「保卫了我们光荣的联邦」的托词，同其余一切托词一样是骗局。托这些话，他们的意思无非是：他们已经征服了一个不情愿的人民，并维持着对他们的权力支配。他们把这叫做「拯救国家」，仿佛一个被奴役、被征服的人民——仿佛任何被刀剑慑服的人民（正像打算让我们大家日后都被这样慑服那样）——还能说拥有什么国家似的。他们把这又叫做「保卫我们光荣的联邦」，仿佛还有什么不是出于自愿的联邦——光荣的也罢，不光荣的也罢——可以说成联邦似的；仿佛主人和奴隶之间、征服者和被征服者之间，还可以说什么联合似的。
 ===Original===
 All these cries of having “abolished slavery,” of having “saved the country,” of having “preserved the union,” of establishing “a government of consent,” and of “maintaining the national honor,” are all gross, shameless, transparent cheats—so transparent that they ought to decieve no one—when uttered as justifications for the war, or for the government that has succeeded the war, or for now compelling the people to pay the cost of the war, or for compelling anybody to support a government that he does not want.
 ===Chinese===
-所有这些叫嚷——什么“废除了奴隶制”，什么“拯救了国家”，什么“保卫了联邦”，什么建立了“同意的政府”，什么“维护了国家荣誉”——当它们被拿来为战争辩护、为战后接续的那个政府辩护、为如今强迫人民支付战争费用辩护、为强迫任何人支持一个他所不想要的政府辩护的时候，全都是粗鄙、无耻、一目了然的欺骗——一目了然到本不该骗过任何人。
+所有这些叫嚷——什么「废除了奴隶制」，什么「拯救了国家」，什么「保卫了联邦」，什么建立了「同意的政府」，什么「维护了国家荣誉」——当它们被拿来为战争辩护、为战后接续的那个政府辩护、为如今强迫人民支付战争费用辩护、为强迫任何人支持一个他所不想要的政府辩护的时候，全都是粗鄙、无耻、一目了然的欺骗——一目了然到本不该骗过任何人。
 ===Original===
 The lesson taught by all these facts is this: As long as mankind continue to pay “National Debts,” so-called—that is, so long as they are such dupes and cowards as to pay for being cheated, plundered, enslaved, and murdered—so long there will be enough to lend the money for those purposes; and with that money a plenty of tools, called soldiers, can be hired to keep them in subjection. But when they refuse any longer to pay for being thus cheated, plundered, enslaved, and murdered, they will cease to have cheats, and usurpers, and robbers, and murderers and blood-money loan-mongers for masters.
 ===Chinese===
-所有这些事实教给人们的教训就是：只要人类还继续偿付所谓“国债”，也就是说，只要他们还愚蠢怯懦到付钱请人来欺骗、抢劫、奴役和谋杀自己，就会有人有的是钱可放，供这些用途；而有了这笔钱，就雇得起大批被称作士兵的工具来使他们屈服。而一旦他们拒绝再为被人这样欺骗、抢劫、奴役和谋杀而付钱，欺骗者、篡夺者、强盗、杀人犯和血钱放贷贩子，也就再当不成他们的主人了。
+所有这些事实教给人们的教训就是：只要人类还继续偿付所谓「国债」，也就是说，只要他们还愚蠢怯懦到付钱请人来欺骗、抢劫、奴役和谋杀自己，就会有人有的是钱可放，供这些用途；而有了这笔钱，就雇得起大批被称作士兵的工具来使他们屈服。而一旦他们拒绝再为被人这样欺骗、抢劫、奴役和谋杀而付钱，欺骗者、篡夺者、强盗、杀人犯和血钱放贷贩子，也就再当不成他们的主人了。
 
 ## Appendix / 附录
 
@@ -1527,7 +1529,7 @@ Inasmuch as the Constitution was never signed, nor agreed to, by anybody, as a c
 2. Suppose it be “the best government on earth,” does that prove its own goodness, or only the badness of all other governments? ↩︎
 
 ===Chinese===
-2. 假使它是“世上最好的政府”，这证明的是它自身之优良，还是仅仅证明所有其他政府之恶劣？↩︎
+2. 假使它是「世上最好的政府」，这证明的是它自身之优良，还是仅仅证明所有其他政府之恶劣？↩︎
 
 ===Original===
 3. The very men who drafted it, never signed it in any way to bind themselves by it, *as a contract*. And not one of them probably ever would have signed it in any way to bind himself by it, *as a contract*. ↩︎
@@ -1551,31 +1553,31 @@ The following are some of the provisions of the Massachusetts statute:
 “No action shall be brought in any of the following cases, that is to say:…”
 
 ===Chinese===
-“凡属下列情形，均不得提起诉讼，即：……”
+「凡属下列情形，均不得提起诉讼，即：……」
 
 ===Original===
 “To charge a person upon a special promise to answer for the debt, default, or misdoings of another:…”
 
 ===Chinese===
-“基于一项特别承诺，而使某人为他人的债务、违约或不当行为承担责任：……”
+「基于一项特别承诺，而使某人为他人的债务、违约或不当行为承担责任：……」
 
 ===Original===
 “Upon a contract for the sale of lands, tenements, hereditaments, or of any interest in, or concerning them; or…”
 
 ===Chinese===
-“基于出售土地、保有地产（tenements）、世袭地产（hereditaments），或其中任何权益、或与之有关的任何权益的合同；或者……”
+「基于出售土地、保有地产（tenements）、世袭地产（hereditaments），或其中任何权益、或与之有关的任何权益的合同；或者……」
 
 ===Original===
 “Upon an agreement that is not to be performed within one year from the writing thereof:”
 
 ===Chinese===
-“基于自书面作成之日起一年内不得履行完毕的协议：”
+「基于自书面作成之日起一年内无法履行完毕的协议：」
 
 ===Original===
 “Unless the promise, contract, or agreement, upon which such action is brought, or some memorandum or note thereof, is in writing, and signed by the party to be charged therewith, or by some person thereunto by him lawfully authorized:…”
 
 ===Chinese===
-“除非据以提起此类诉讼的允诺、合同或协议，或其某种备忘录或字据，系以书面作成，并由应受其拘束的当事人签署，或由经其依法授权之人签署：……”
+「除非据以提起此类诉讼的允诺、合同或协议，或其某种备忘录或字据，系以书面作成，并由应受其拘束的当事人签署，或由经其依法授权之人签署：……」
 
 ===Original===
 “No contract for the sale of goods, wares, or merchandise, for the price of fifty dollars or more, shall be good or valid, unless the purchaser accepts and receives part of the goods so sold, or gives something in earnest to bind the bargain, or in part payment; or unless some note or memorandum in writing of the bargain is made and signed by the party to be charged thereby, or by some person thereunto by him lawfully authorized.”
@@ -1583,7 +1585,7 @@ The following are some of the provisions of the Massachusetts statute:
 ↩︎
 
 ===Chinese===
-“凡价金在五十美元或以上的货物、商品或货品之买卖合同，均不生效力、不具拘束力，除非买受人接受并受领所售货物之一部分，或给付某种定金以拘束该项交易，或作为部分付款；或除非已就该项交易作成某种书面笔记或备忘录，并由应受其拘束的当事人，或由经其依法授权之人签署。”
+「凡价金在五十美元或以上的货物、商品或货品之买卖合同，均不生效力、不具拘束力，除非买受人接受并受领所售货物之一部分，或给付某种定金以拘束该项交易，或作为部分付款；或除非已就该项交易作成某种书面字据或备忘录，并由应受其拘束的当事人，或由经其依法授权之人签署。」
 
 ↩︎
 

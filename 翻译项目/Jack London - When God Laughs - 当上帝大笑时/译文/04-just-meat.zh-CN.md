@@ -184,7 +184,7 @@ Matt’s eyes were beginning to sparkle, though sombrely, as his phlegmatic natu
 A string of large pearls emerged from wrappings of tissue paper and chamois skin. Jim scarcely glanced at them.
 
 ===Chinese===
-“多横财！多横财！”另一个喊得更狂热。
+“好一笔横财！好一笔横财！”另一个喊得更狂热。
 “差点忘了，”马特说着，手插进上衣内袋。
 一串大珍珠从薄纸和麂皮的包裹里露了出来。吉姆几乎没瞟它们一眼。
 
@@ -373,7 +373,7 @@ They read on silently, their heads side by side, the untouched coffee growing co
 Jim broke off to swear vilely and solemnly, concluding with, “Those damn oyster-eggs worth all that money!”
 
 ===Chinese===
-“原定昨夜十时乘*“萨约达”号*启程赴南洋诸岛——轮船因临时加货延误——”
+“原定昨夜十时乘*“萨约达”号*启程赴南太平洋诸岛——轮船因临时加货延误——”
 “所以咱们才在床上堵着他，”马特插话。“纯属手气——跟押中一赔五十的头马一个样。”
 “*“萨约达”号*今晨六时启了航——”
 “他没赶上，”马特说。“我瞧见他闹钟拨在五点。本来时间富余得很……偏偏我到了，把他的日程一笔勾销。接着念。”
@@ -454,7 +454,7 @@ Matt grunted a laugh and went on with his cooking. Jim poured out the coffee, bu
 “Hell’s the matter,” was the answer. “The Mexican cookin’ on your ranch’d be too much for me. If I’ve got hell a-comin’ in the next life, I’m not goin’ to torment my insides in this one. Damned peppers!”
 
 ===Chinese===
-“好一块好肉，”头一口下肚，吉姆下了判词。“可有句话我把你说明白。你那亚利桑那牧场，我永远不去，死了这条心吧。”
+“真是一块好肉，”头一口下肚，吉姆下了判词。“可有句话我把你说明白。你那亚利桑那牧场，我永远不去，死了这条心吧。”
 “这又是怎么了？”马特问。
 “地狱了呗，”回答是这么一句。“你牧场上的墨西哥菜我消受不起。来世反正有地狱等着我，这一世就别再糟蹋我这副五脏了。该死的辣椒！”
 

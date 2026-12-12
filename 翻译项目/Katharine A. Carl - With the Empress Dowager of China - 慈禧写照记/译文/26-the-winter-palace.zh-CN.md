@@ -1,4 +1,4 @@
-## XXIV The Winter Palace / 二十四 紫禁城
+## XXIV The Winter Palace / 第二十四章 紫禁城
 
 ===Original===
 The Summer Palace was always the Empress Dowager's favorite Palace, but after the Boxer rising and the subsequent occupation of Peking by the Allies, when foreign troops were stationed in both the Peking Palaces, and so much damage done them, she would have preferred to have lived the whole year round at the Summer Palace. As it is, she occupies it from eight to nine months of the year, going out to it at the first opportunity in the spring, and leaving it only when it is so cold as to make it impracticable. There is a system of heating it by furnaces beneath the floors, but Her Majesty never used these, and the small Chinese porcelain stoves, sorts of braziers, were quite insufficient for heating the immense halls. This, however, would not have influenced her, as she never minded the cold, but it was very difficult for the officials to take the long trip to the Summer Palace during the winter, and this consideration alone caused her to move into the Winter Palace when the weather became very cold. The members of the Cabinet and the Princes had summer homes in the immediate vicinity of the Palace, but there were thousands of officials who were obliged to come out every day from Peking.
@@ -42,7 +42,7 @@ Court in the Winter Palace—"Her Majesty Comes"
 
 一走进去，我便为正中那座大殿之美所折服——比例之谐调，色彩之沉郁华美。在我所见过的那些静谧、谐调的中国式室内之中，这一处最叫人心满意足，最富画意。它那暗红的墙壁、华美的藻井——色彩绚烂，金光点点——以及正中的穹顶，其精雕细琢的帆拱，皆施以鲜艳的原色，却在半明半暗之中被调和成一片浓郁的和美；因殿内并无「宫灯」，光线全靠下方的窗子透进来。
 
-紫禁城觐见——「太后驾到」
+紫禁城庭院——「太后驾到」
 
 ===Original===
 The curious feature of the domes in several of the palaces in the Violet City, so effective from within, giving elevation and space to the interiors, is that they are not visible from the outside of the edifice. The beautiful straight line of the roof, with its upturned corners, remains intact in its purity and retains its restful simplicity.
@@ -74,7 +74,7 @@ As I had now learned that my interest in her surroundings pleased her, I looked 
 In prominent places, each flanked by good-luck pennants, hung two steel-engravings: the first representing Queen Victoria in regal array; the second, the Queen and Prince Consort, surrounded by their children and grandchildren. I was surprised to see them here in Her Majesty's living-room, though I had heard that the Empress Dowager had a great admiration for the Queen, and that she thought there were many points of similarity in their reigns. They had each been widows the greater part of their lives, and had each ruled over great empires. She said she noticed in the Queen's face the same lines of longevity that she, herself, had. She probably dreams of as long a life as the great Queen of England had.
 
 ===Chinese===
-我既已知道，我对她周遭物事留心观瞧，她老人家心里是欢喜的，便将这屋里打量了一番。这屋子与正大殿一样高大，只是后墙分作上下两层，一道暗梯通到楼上的房间。楼下壁凹之内，设着一张床，是她午后小憩之所，与起居室之间用绣工精美的缎帘隔开。雕花的柚木墙上，有一圈稀世的雕饰带，每一格都镶嵌着螺钿的飞鸟与蝙蝠。墙上挂着抄录经史子集的字画；更有许多精美而奇巧的钟表，陈设在雕龙案上、窗座上与雕花的柜子上——这是自然！
+我既已知道，我对她周遭物事留心观瞧，她老人家心里是欢喜的，便将这屋里打量了一番。这屋子与大宝座殿一样高大，只是后墙分作上下两层，一道暗梯通到楼上的房间。楼下壁凹之内，设着一张床，是她午后小憩之所，与起居室之间用绣工精美的缎帘隔开。雕花的柚木墙上，有一圈稀世的雕饰带，每一格都镶嵌着螺钿的飞鸟与蝙蝠。墙上挂着抄录经史子集的字画；更有许多精美而奇巧的钟表，陈设在雕龙案上、窗座上与雕花的柜子上——这是自然！
 
 显眼之处各挂着两幅钢版画，每幅两侧皆缀着祈福的幡旗：头一幅画的是维多利亚女王（Queen Victoria）盛装御容；第二幅则是女王与王夫，为他们的子女孙辈所环绕。皇太后的起居室里竟挂着这些画像，我看了未免惊讶；虽说我也曾听闻，太后对这位女王极为景仰，以为自己与女王的在位多有相似之处。她们俩大半生都是寡居，又都统治着泱泱帝国。她说她瞧见女王面上也有她自己那样的长寿之纹。她大抵盼着也能如那位英国伟大的女王一般高寿。
 

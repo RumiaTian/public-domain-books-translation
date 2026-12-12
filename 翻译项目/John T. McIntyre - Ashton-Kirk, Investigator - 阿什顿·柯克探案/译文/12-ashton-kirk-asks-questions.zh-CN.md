@@ -26,11 +26,11 @@ Then Pendleton came. He was burdened with newspapers and wore an excited look.
 “Well, don’t neglect the morning issues, if you are going to mention any. In tomorrow’s *Star* there will be a portrait of Edyth four columns wide and eight inches high. I’ll expect such expressions as ‘beautiful society girl,’ ‘a recent debutante,’ ‘heiress to the vast fortune of the late structural steel king,’ ‘charming manner and brilliant mind.’ And at those odd times when they are not praising her gowns, her wealth or her good looks, they’ll be rather worse than insinuating that she knows all about the crime﻿—if she didn’t commit it herself!”
 
 ===Chinese===
-“当然！在我眼里，眼下这世界上再没有别的要紧事了。”接着他一拳砸在桌上。“这全是那个无赖的过错——艾伦·莫里斯（Allan Morris）！一丝一毫都不假！此刻，城里哪一家报纸上没有一版面记者或者业余侦探把鼻子贴在地上，追寻着线索。他们全都出动了。我来这儿之前在维尔家停了一下，可他们告诉我她不在家。出门的时候，从最高一级台阶到路边，我一路上被拦了四次，全是些板着脸的年轻人，个个急于在他们的本市编辑跟前立功。‘我是不是这家的朋友？维尔小姐有没有为此事显得不安？艾伦·莫里斯在哪儿？用布罗拉斯基的话说，是什么让他那么频繁地去见休姆？’我相信，要是我哪怕露出一丝鼓励的神色，他们在我车子开动之后都会从车尾扑上来。”
+“当然！在我眼里，眼下这世界上再没有别的要紧事了。”接着他一拳砸在桌上。“这全是那个无赖的过错——艾伦·莫里斯（Allan Morris）！一丝一毫都不假！此刻，城里哪一家报纸上没有版面记者或者业余侦探把鼻子贴在地上，追寻着线索。他们全都出动了。我来这儿之前在维尔家停了一下，可他们告诉我她不在家。出门的时候，从最高一级台阶到路边，我一路上被拦了四次，全是些板着脸的年轻人，个个急于在他们的本市编辑跟前立功。‘我是不是这家的朋友？维尔小姐有没有为此事显得不安？艾伦·莫里斯在哪儿？用布罗拉斯基的话说，是什么让他那么频繁地去见休姆？’我相信，要是我哪怕露出一丝鼓励的神色，他们在我车子开动之后都会从车尾扑上来。”
 
 “往后几天，晚报对维尔小姐来说将是场煎熬。”
 
-“嗯，你既然要提报纸，可别漏了早报。在明天的《明星报》（*Star*）上，会有一张伊迪丝（Edyth）的肖像，宽四栏，高八英寸。我料想会有这一类的字眼：‘美丽的社交名媛’、‘初入社交界的新人’、‘已故结构钢业大王的巨额财产继承人’、‘仪态迷人、才思敏捷’。而在他们不夸她的裙裾、她的财富或她的容貌的那些空当里，他们就要影射她对这桩罪案无所不知——甚至不如直说她本人就是凶手！”
+“嗯，你既然要提报纸，可别漏了早报。在明天的《星报》（*Star*）上，会有一张伊迪丝（Edyth）的肖像，宽四栏，高八英寸。我料想会有这一类的字眼：‘美丽的社交名媛’、‘初入社交界的新人’、‘已故结构钢业大王的巨额财产继承人’、‘仪态迷人、才思敏捷’。而在他们不夸她的裙裾、她的财富或她的容貌的那些空当里，他们就要影射她对这桩罪案无所不知——甚至不如直说她本人就是凶手！”
 
 ===Original===
 He paced up and down the floor, his huge motoring coat flapping distressfully about his legs. His face was flushed.
@@ -82,7 +82,7 @@ Mr. Bernstine wrinkled his smooth forehead in reflection.
 “Bolivia?” said he. “Now let me see.” He pondered heavily for a few moments and then sighed. “You see,” he explained, “we sell so many lots, from so many different places, that we can hardly keep the run of them. But our books will show,” proudly; “everything we do is in our books.”
 
 ===Chinese===
-不出半个小时，阿什顿·柯克便领着路朝汽车走去。他穿一套剪裁合身、熨烫平整的灰色西装，黄褐色皮鞋，戴一顶浅色的粗戴便帽。上车的时候，他说：
+不出半个小时，阿什顿·柯克便领着路朝汽车走去。他穿一套剪裁合身、熨烫平整的灰色西装，黄褐色皮鞋，戴一顶浅色的耐磨便帽。上车的时候，他说：
 
 “我们最好先去伯恩斯坦（Bernstine）的店。那儿最近，而且顺路去车站。”
 

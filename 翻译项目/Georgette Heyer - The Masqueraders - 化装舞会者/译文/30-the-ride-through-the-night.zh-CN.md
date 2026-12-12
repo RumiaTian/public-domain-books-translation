@@ -144,9 +144,10 @@ The hand closed over her wrist; there was some sternness in the pressure. “It 
 “Oh, it’s very edifying, sir, but it’s not what the life of my Lady Fanshawe should be.”
 
 ===Chinese===
+
 那只手扣住她的手腕；力道里透着几分严厉。「普鲁登丝，偏偏就是你说这种话的时候，我才能打心眼里生得起你的气。」
 
-「瞧我把您吓得魂不附体。可我说的句句是实话，爵士。但愿您肯细细想想。哪天我把我的生平讲给您听。」
+「瞧把我吓得魂不附体。可我说的句句是实话，爵士。但愿您肯细细想想。哪天我把我的生平讲给您听。」
 
 「想必我定会听得津津有味。」安东尼爵士说。
 
@@ -270,9 +271,10 @@ She shook her head, and went on to unbridle the mare. “Attend to Rufus, my lor
 Prudence went expertly to work on her mare, and stood back at last. “It’s warm enough here,” she remarked. “They’ll take no hurt. When they’ve cooled we’d best take them down to the stream. Lord, but I’m thirsty myself!”
 
 ===Chinese===
+
 「学着点儿，孩子，我此来就是专司伺候你的。」
 
-她摇头，继续去解母马的笼头。「照管您的鲁弗斯（Rufus）去吧，我的爵爷大人。怎么，我就成了您那些娇怯怯、弱不禁风的小东西中的一个了？」
+她摇头，继续去解母马的笼头。「照管您的鲁弗斯（Rufus）去吧，我的勋爵大人。怎么，我就成了您那些娇怯怯、弱不禁风的小东西中的一个了？」
 
 「恰恰相反，你这股子独立劲儿真叫人伤脑筋。」安东尼爵士从菊花青马背上卸下马鞍，牵它进谷仓。接下来几分钟，他拿一小束干草，忙着给这匹高头大马上上下下地擦蹭。
 

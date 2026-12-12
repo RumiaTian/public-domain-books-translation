@@ -1379,7 +1379,8 @@ Nightspore’s dark form came forward. “Was Krag there?”
 ===Original===
 “If he was. I didn’t see him. But I heard someone speak.”
 ===Chinese===
-“在是在的。我没见到他。可我听见有人说话。”
+
+“即便他在，我也没见到他。可我听见有人说话。”
 
 ===Original===
 “Was it Krag?”
@@ -1821,7 +1822,8 @@ Maskull beheld with awe the torpedo of crystal that was to convey them through t
 ===Original===
 Krag flashed the light on to the door of the car, to enable them to enter. Before doing so, Maskull gazed sternly once again at the gigantic, far-distant star, which was to be their sun from now onward. He frowned, shivered slightly, and got in beside Nightspore. Krag clambered past them onto his pilot’s seat. He threw the flashlight through the open door, which was then carefully closed, fastened, and screwed up.
 ===Chinese===
-克拉格把电筒的光打在舱门上，好让他们进去。进舱之前，马斯库尔又凛然凝望了一眼那颗巨大而遥远的星——从今往后，它将是他们的太阳。他皱起眉头，微微一颤，钻进去在夜孢子身边坐下。克拉格从他们身边爬过去，坐上他领航员的座位。他把电筒从敞开的门里扔了进去，那扇门随即被小心地关上、扣牢、拧紧。
+
+克拉格把电筒的光打在舱门上，好让他们进去。进舱之前，马斯库尔又凛然凝望了一眼那颗巨大而遥远的星——从今往后，它将是他们的太阳。他皱起眉头，微微一颤，钻进去在夜孢子身边坐下。克拉格从他们身边爬过去，坐上他领航员的座位。他把电筒顺着敞开的门扔了出去，那扇门随即被小心地关上、扣牢、拧紧。
 
 ===Original===
 He pulled the starting lever. The torpedo glided gently from its platform, and passed rather slowly away from the tower, seaward. Its speed increased sensibly, though not excessively, until the approximate limits of the Earth’s atmosphere were reached. Krag then released the speed valve, and the car sped on its way with a velocity more nearly approaching that of thought than of light.
@@ -2333,7 +2335,8 @@ She pressed his arm, while a score of unpaintable, delicate hues stained her che
 ===Original===
 During their conversation they had drawn near to the base of the hills, which sloped gently, and were not above fifty feet in height. Maskull now began to see strange specimens of vegetable life. What looked like a small patch of purple grass, above five feet square, was moving across the sand in their direction. When it came near enough he perceived that it was not grass; there were no blades, but only purple roots. The roots were revolving, for each small plant in the whole patch, like the spokes of a rimless wheel. They were alternately plunged in the sand, and withdrawn from it, and by this means the plant proceeded forward. Some uncanny, semi-intelligent instinct was keeping all the plants together, moving at one pace, in one direction, like a flock of migrating birds in flight.
 ===Chinese===
-他们一路说着话，已走近矮丘的脚下。丘坡平缓，高不过五十英尺。马斯库尔这时开始看到植物界的一些奇异标本。一小片看似紫色草的东西，五英尺见方开外，正在沙地上朝他们这边移动。等它走得够近了，他看出那不是草；没有草叶，只有紫色的根。整片里的每一棵小植株，都像无轮圈的轮子上的辐条一般旋转着。它们交替着扎进沙里、又从沙里拔出，靠这个法子向前推进。某种离奇的、半具智能的本能把所有植株拢在一起，以同一个步速、朝同一个方向移动，像一群迁徙的飞鸟在空中。
+
+他们一路说着话，已走近矮丘的脚下。丘坡平缓，高不过五十英尺。马斯库尔这时开始看到植物界的一些奇异标本。一小片看似紫色草的东西，五英尺见方开外，正在沙地上朝他们这边移动。等它走得够近了，他看出那不是草；没有草叶，只有紫色的根。整片里的每一棵小植株，其根须都像无轮圈的轮子上的辐条一般旋转着。它们交替着扎进沙里、又从沙里拔出，靠这个法子向前推进。某种离奇的、半具智能的本能把所有植株拢在一起，以同一个步速、朝同一个方向移动，像一群迁徙的飞鸟在空中。
 
 ===Original===
 Another remarkable plant was a large, feathery ball, resembling a dandelion fruit, which they encountered sailing through the air. Joiwind caught it with an exceedingly graceful movement of her arm, and showed it to Maskull. It had roots and presumably lived in the air and fed on the chemical constituents of the atmosphere. But what was peculiar about it was its colour. It was an entirely new colour﻿—not a new shade or combination, but a new primary colour, as vivid as blue, red, or yellow, but quite different. When he inquired, she told him that it was known as *ulfire*. Presently he met with a second new colour. This she designated *jale*. The sense impressions caused in Maskull by these two additional primary colours can only be vaguely hinted at by analogy. Just as blue is delicate and mysterious, yellow clear and unsubtle, and red sanguine and passionate, so he felt *ulfire* to be wild and painful, and *jale* dreamlike, feverish, and voluptuous.
@@ -3352,12 +3355,14 @@ Panawe paused for a moment or two, and then started his narrative in tranquil, m
 ===Original===
 “ ‘I am Muremaker,’ he cried in a scraping voice which shocked my ears. ‘All my life I have sorbed others﻿—now I am sorbed. Nuclamp and I fell out over a woman. Now Nuclamp holds me up like this. While the strength of his will lasts I shall remain suspended; but when he gets tired﻿—and it can’t be long now﻿—I drop into those depths.’
 ===Chinese===
-“‘我是缪尔梅克，’他用一种剐擦耳朵的声音喊道。‘我这一辈子都在吸摄（sorbing）别人——如今轮到我被吸摄了。努克兰普（Nuclamp）和我为一个女人闹翻了。现在努克兰普就这样把我吊着。他的意志之力撑多久，我就这样悬多久；可等他一累——那也不会久了——我就跌进那些深处。’
+
+“‘我是缪尔梅克，’他用一种剐擦耳朵的声音喊道。‘我这一辈子都在吸收（sorbing）别人——如今轮到我被吸收了。努克兰普（Nuclamp）和我为一个女人闹翻了。现在努克兰普就这样把我吊着。他的意志之力撑多久，我就这样悬多久；可等他一累——那也不会久了——我就跌进那些深处。’
 
 ===Original===
 “Had it been another man, I would have tried to save him, but this ogre-like being was too well known to me as one who passed his whole existence in tormenting, murdering, and absorbing others, for the sake of his own delight. I hurried away, and did not pause again that day.
 ===Chinese===
-“若是换了别人，我会设法救他，可这个妖魔般的人物，我太清楚了：他这一生，全在为了自己的快活而折磨、杀害、吸摄别人。我匆匆离去，那一天再没有歇过脚。
+
+“若是换了别人，我会设法救他，可这个妖魔般的人物，我太清楚了：他这一生，全在为了自己的快活而折磨、杀害、吸收别人。我匆匆离去，那一天再没有歇过脚。
 
 ===Original===
 “In Poolingdred I met Joiwind. We walked and talked together for a month, and by that time we found that we loved each other too well to part.”
@@ -10160,7 +10165,8 @@ It looked as if life forms were being coined so fast by Nature that there was no
 ===Original===
 Other creatures sported so wildly, in front of his very eyes, that they became of different “kingdoms” altogether. For example, a fruit was lying on the ground, of the size and shape of a lemon, but with a tougher skin. He picked it up, intending to eat the contained pulp; but inside it was a fully formed young tree, just on the point of bursting its shell. Maskull threw it away upstream. It floated back toward him; by the time he was even with it, its downward motion had stopped and it was swimming against the current. He fished it out and discovered that it had sprouted six rudimentary legs.
 ===Chinese===
-还有些生物就在他眼皮底下嬉闹变化得如此狂放，以至于干脆归入了别的“界”。例如，地上躺着一枚果实，大小形状似柠檬，皮却更韧。他拾起来，想吃完中之瓤；里面却是一株发育完全的小树，正要胀破外壳。马斯库尔把它往上游一抛。它又漂回他身边；等他与它并齐时，它已停止下漂，正逆水游动。他把它捞出来，发现它已萌出六条雏形的腿。
+
+还有些生物就在他眼皮底下嬉闹变化得如此狂放，以至于干脆归入了别的“界”。例如，地上躺着一枚果实，大小形状似柠檬，皮却更韧。他拾起来，想吃其中之瓤；里面却是一株发育完全的小树，正要胀破外壳。马斯库尔把它往上游一抛。它又漂回他身边；等他与它并齐时，它已停止下漂，正逆水游动。他把它捞出来，发现它已萌出六条雏形的腿。
 
 ===Original===
 Maskull sang no paeans of praise in honour of the gloriously overcrowded valley. On the contrary, he felt deeply cynical and depressed. He thought that the unseen power﻿—whether it was called Nature, Life, Will, or God﻿—that was so frantic to rush forward and occupy this small, vulgar, contemptible world, could not possess very high aims and was not worth much. How this sordid struggle for an hour or two of physical existence could ever be regarded as a deeply earnest and important business was beyond his comprehension. The atmosphere choked him, he longed for air and space. Thrusting his way through to the side of the ravine, he began to climb the overhanging cliff, swinging his way up from tree to tree.
@@ -10225,7 +10231,8 @@ He found himself incapable of grasping at first why the bodily peculiarities of 
 ===Original===
 As he continued staring into those strange, archaic eyes, he had an intuitive feeling that her lover was no other than Shaping himself. It came to him that the design of this love was not the continuance of the race but the immortality on Earth of the individual. No children were produced by the act; the lover aerself was the eternal child. Further, ae sought like a man, but received like a woman. All these things were dimly and confusedly expressed by this extraordinary being, who seemed to have dropped out of another age, when creation was different.
 ===Chinese===
-他继续凝视着那双奇异而古朴的眼睛，直觉地感到伊的恋人不是别人，正是塑形本身。他恍然悟到，这爱的图谋并非种族的延续，而是个体在大地上的不朽。此事不生子女；身为恋人的伊自己便是那永恒的孩子。再者，伊如男子般求索，又如女子般领受。这一切都由这个异乎寻常的存在含混而纷乱地表达出来——他仿佛是从另一个创世迥异的时代遗落下来的。
+
+他继续凝视着那双奇异而古朴的眼睛，直觉地感到伊的恋人不是别人，正是塑形本身。他恍然悟到，这爱的图谋并非种族的延续，而是个体在大地上的不朽。此事不生子女；身为恋人的伊自己便是那永恒的孩子。再者，伊如男子般求索，又如女子般领受。这一切都由这个异乎寻常的存在含混而纷乱地表达出来——伊仿佛是从另一个创世迥异的时代遗落下来的。
 
 ===Original===
 Of all the weird personalities Maskull had so far met in Tormance, this one struck him as infinitely the most foreign﻿—that is, the farthest removed from him in spiritual structure. If they were to live together for a hundred years, they could never be companions.
@@ -11187,7 +11194,8 @@ They walked on for above a mile in silence, while Maskull digested what had been
 ===Original===
 Maskull removed it. He found that the line of his brow was smooth and uninterrupted, as it had never yet been since his arrival in Tormance.
 ===Chinese===
-马斯库尔把它解了下来。他发现自己的眉线光滑而完整，自成来到托曼斯以来还不曾如此。
+
+马斯库尔把它解了下来。他发现自己的眉线光滑而完整，自从来到托曼斯以来还不曾如此。
 
 ===Original===
 “How has this come about﻿—and how did you know it?”
@@ -13101,7 +13109,8 @@ Sullenbode’s naked skin glowed softly through the darkness, but the clothed pa
 ===Original===
 Corpang spoke out of the night. “She looks like an evil spirit filled with deadliness.”
 ===Chinese===
-科尔潘从夜色里开了口。 “她看上去像个浑身浸透杀机的恶灵。”
+
+科尔潘从夜色里开了口。“她看上去像个浑身浸透杀机的恶灵。”
 
 ===Original===
 “It was like deliberately kissing lightning.”
@@ -14713,7 +14722,8 @@ Maskull kept looking from one to the other in amazement. There seemed to be a de
 ===Original===
 They set off through a wood, keeping close to its border, so that for a mile or more they were within sight of the long, narrow lake that flowed beside it. The trees were low and thin; their *dolm*-coloured leaves were all folded. There was no underbrush﻿—they walked on clean, brown earth. A distant waterfall sounded. They were in shade, but the air was pleasantly warm. There were no insects to irritate them. The bright lake outside looked cool and poetic.
 ===Chinese===
-他们穿过一片树林上路，紧贴着林缘走，因此有一英里多的路程，始终望得见旁边那条又长又窄的湖。树木低矮稀疏；*多尔姆*色的叶子全都合拢着。林下没有灌木——他们走在干净的褐色泥土上。远处传来瀑布声。他们在荫翳里，空气却暖得宜人。没有蚊虫来搅扰他们。林外明亮的湖水，看去清凉而富有诗意。
+
+他们穿过一片树林上路，紧贴着林缘走，因此有一英里多的路程，始终望得见旁边那条又长又窄的湖。树木低矮稀疏；多尔姆色的叶子全都合拢着。林下没有灌木——他们走在干净的褐色泥土上。远处传来瀑布声。他们在荫翳里，空气却暖得宜人。没有蚊虫来搅扰他们。林外明亮的湖水，看去清凉而富有诗意。
 
 ===Original===
 Gangnet pressed Maskull’s arm affectionately. “If the bringing of you from your world had fallen to me, Maskull, it is here I would have brought you, and not to the scarlet desert. Then you would have escaped the dark spots, and Tormance would have appeared beautiful to you.”
@@ -14978,7 +14988,8 @@ None of the three men said anything more until they emerged into the open day. T
 ===Original===
 Three parts of this country consisted of smooth water. It was a succession of large, low-shored lakes, divided by narrow strips of tree-covered land. The lake immediately before them had its small end to the forest. It was there about a third of a mile wide. The water at the sides and end was shallow, and choked with *dolm*-coloured rushes; but in the middle, beginning a few yards from the shore, there was a perceptible current away from them. In view of this current, it was difficult to decide whether it was a lake or a river. Some little floating islands were in the shallows.
 ===Chinese===
-这片国土的四分之三是平滑的水面。那是一个接一个湖岸低矮的大湖，被窄窄的、覆着林木的陆地隔开。紧挨着他们的那片湖，窄端朝着森林。在那里湖面约三分之一英里宽。两侧和尽头的湖水很浅，塞满了*多尔姆*色的芦苇；可是在湖心，离岸几码的地方，有一股感觉得到的水流背他们而去。有这股水流在，就难以断定它是湖还是河。浅水处漂着几座小小的浮岛。
+
+这片国土的四分之三是平滑的水面。那是一个接一个湖岸低矮的大湖，被窄窄的、覆着林木的陆地隔开。紧挨着他们的那片湖，窄端朝着森林。在那里湖面约三分之一英里宽。两侧和尽头的湖水很浅，塞满了多尔姆色的芦苇；可是在湖心，离岸几码的地方，有一股感觉得到的水流背他们而去。有这股水流在，就难以断定它是湖还是河。浅水处漂着几座小小的浮岛。
 
 ===Original===
 “Is it here that we take to the water?” inquired Maskull.
@@ -15123,7 +15134,8 @@ Krag laughed, but said no more. Presently he lay down at full length, with his f
 ===Original===
 Two hours passed. The land on either side was more than a mile distant. In front of them there was no land at all. Behind them, the Lichstorm Mountains were blotted out from view by a haze that had gathered together. The sky ahead, just above the horizon, began to be of a strange colour. It was an intense *jale*-blue. The whole northern atmosphere was stained with *ulfire*.
 ===Chinese===
-两个钟头过去了。两侧的陆地都已在一英里开外。前方则根本没有陆地。身后，利奇风暴山脉被聚拢来的薄雾遮没，看不见了。前方的天空，紧贴地平线之上，开始显出一种奇异的颜色。那是一种浓烈的*杰尔色*蓝。整个北方大气都染上了*乌尔火色*。
+
+两个钟头过去了。两侧的陆地都已在一英里开外。前方则根本没有陆地。身后，利奇风暴山脉被聚拢来的薄雾遮没，看不见了。前方的天空，紧贴地平线之上，开始显出一种奇异的颜色。那是一种浓烈的杰尔色蓝。整个北方大气都染上了乌尔火色。
 
 ===Original===
 Maskull’s mind grew disturbed. “Alppain is rising, Gangnet.”
@@ -15148,7 +15160,8 @@ Gangnet smiled wistfully. “It begins to trouble you?”
 ===Original===
 The two men went on watching the blue sunrise. The entire sky in the north, halfway up to the zenith, was streaked with extraordinary colours, among which *jale* and *dolm* predominated. Just as the principal character of an ordinary dawn is mystery, the outstanding character of this dawn was wildness. It did not baffle the understanding, but the heart. Maskull felt no inarticulate craving to seize and perpetuate the sunrise, and make it his own. Instead of that, it agitated and tormented him, like the opening bars of a supernatural symphony.
 ===Chinese===
-两人继续望着这场蓝色的日出。北方的整片天空，直到半壁天顶，都涂满了异彩，其中以*杰尔色*和*多尔姆*为主。寻常黎明的主调是神秘，而这场黎明的基调是狂野。它难倒的不是理智，而是心。马斯库尔没有那种想把日出抓住、留住、据为己有的、说不出口的渴望。非但如此，它搅动他、折磨他，像一部超自然交响曲的最初几个小节。
+
+两人继续望着这场蓝色的日出。北方的整片天空，直到半壁天顶，都涂满了异彩，其中以杰尔色和多尔姆为主。寻常黎明的主调是神秘，而这场黎明的基调是狂野。它难倒的不是理智，而是心。马斯库尔没有那种想把日出抓住、留住、据为己有的、说不出口的渴望。非但如此，它搅动他、折磨他，像一部超自然交响曲的最初几个小节。
 
 ===Original===
 When he looked back to the south, Branchspell’s day had lost its glare, and he could gaze at the immense white sun without flinching. He instinctively turned to the north again, as one turns from darkness to light.
@@ -15278,7 +15291,8 @@ Gangnet’s face was transfigured with an extraordinary spiritual beauty; he loo
 ===Original===
 They both rose. At the same moment the gathering mist began to obscure Alppain’s disk, changing it from blue to a vivid *jale*.
 ===Chinese===
-两人都站了起来。就在这时，越聚越浓的雾开始遮暗阿尔佩因的圆盘，把它从蓝色变成一片鲜烈的*杰尔色*。
+
+两人都站了起来。就在这时，越聚越浓的雾开始遮暗阿尔佩因的圆盘，把它从蓝色变成一片鲜烈的杰尔色。
 
 ===Original===
 “What do you want with us, Krag?” asked Maskull with simple composure.

@@ -274,7 +274,7 @@ Torlos paused a moment, then asked: "Is there any message you wish me to give th
 ===Chinese===
 托洛斯停顿了片刻，然后问道："你们有什么想让我转达给最高三人议会的口信吗？"
 
-"有，"阿科特回答。"把我们曾愚蠢地向萨托指挥官提出的条件转告他们。我们会把将城市连根拔起的分子射线交给他们——正如你们亲眼所见，它还能把一座山轰塌。我们会把热光束交给它，它能融化除了这艘飞船材料以外的任何东西。我们还会把制造这种材料的知识也一并奉上。
+"有，"阿科特回答。"把我们曾愚蠢地向萨托指挥官提出的条件转告他们。我们会把将城市连根拔起的分子射线交给他们——正如你们亲眼所见，它还能把一座山轰塌。我们会把热光束交给他们，它能融化除了这艘飞船材料以外的任何东西。我们还会把制造这种材料的知识也一并奉上。
 
 ===Original===
 "Best of all, we will give them the secret of the most terrific energy source known to mankind; the energy of matter itself. With these in your hands, Sator will soon be peaceful.

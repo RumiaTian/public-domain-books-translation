@@ -122,8 +122,6 @@ Demetrios laughed. He said:
 「我敢向枢机大人担保，必为您备下您最乐于消受的那等接待。」
 「我正巴不得如此呢，」枢机主教回道；他也笑了。平心而论，巴蒂斯塔的那个权宜之计，他并不知道。
 
----
-
 ===Original===
 
 The cardinal remained when they had gone. Seated in a king’s chair, Ayrart de Montors meditated rather wistfully upon that old time when he, also, had loved Melicent wholeheartedly. It seemed a great while ago, made him aware of his maturity.

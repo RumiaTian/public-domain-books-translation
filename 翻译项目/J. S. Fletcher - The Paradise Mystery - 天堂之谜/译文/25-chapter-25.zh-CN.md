@@ -10,7 +10,7 @@ Without replying in words to this suggestion, Folliot led the way through his ro
 “Quiet enough in here, doctor,” he observed. “You’ve never seen this place—bit of a fancy of mine.”
 
 ===Chinese===
-布赖斯匆匆赶上前去时，福利奥特正站在自家花园门口，双手插在外套后摆底下——活脱脱一幅慈善而悠闲的绅士画像，无所事事，倒也乐意把自己的时间分给任何人。他像先前瞟格拉斯代尔（Glassdale）那样瞟了布赖斯一眼——目光越过眼镜上方，那神情里不过带着几分淡淡的探究。可要是布赖斯没那么激动，他本会察觉：福利奥特招呼他进花园时，一双眼睛已飞快地扫过整个教堂区（the Close），确信四下无人、布赖斯的进来并未被人瞧见。除了一道大门附近那些高高的榆树下有一两个孩子在玩耍，远处的小径上有一个教士模样的人踱着步，偌大的教堂区再无半个人影。而福利奥特那大花园的这一头，同样也空无一人。
+布赖斯匆匆赶上前去时，福利奥特正站在自家花园门口，双手插在外套后摆底下——活脱脱一幅慈善而悠闲的绅士画像，无所事事，倒也乐意把自己的时间分给任何人。他像先前瞟格拉斯代尔那样瞟了布赖斯一眼——目光越过眼镜上方，那神情里不过带着几分淡淡的探究。可要是布赖斯没那么激动，他本会察觉：福利奥特招呼他进花园时，一双眼睛已飞快地扫过整个教堂区，确信四下无人、布赖斯的进来并未被人瞧见。除了一道大门附近那些高高的榆树下有一两个孩子在玩耍，远处的小径上有一个教士模样的人踱着步，偌大的教堂区再无半个人影。而福利奥特那大花园的这一头，同样也空无一人。
 
 布赖斯趁福利奥特关上院门、拐上一条通往更为幽僻之处的小径时说道：“我想跟你谈几句。私下谈谈。找个清静的地方吧。”
 
@@ -86,13 +86,14 @@ Bryce, who would have cheerfully hobnobbed with a man whom he was about to condu
 “I mean about recent matters,” replied Bryce. “I’ve interested myself in them—for reasons of my own. Ever since Braden was found at the foot of those stairs in Paradise, and I was fetched to him, I’ve interested myself. And—I’ve discovered a great deal—more, much more than’s known to anybody.”
 
 ===Chinese===
+
 布赖斯这个人，哪怕是要把一个人送上绞架，也能同他亲热地碰杯对饮；他端起杯子，喝了一口。
 
 “相当不少，”他放下杯子答道，“实话说——我正是来告诉您这个的！——我对每一件事，都知道得相当不少。”
 
 “这个词可太宽了！”福利奥特说道，“我猜总该有几分限定吧。你说的——每一件事，指的是什么？”
 
-“我是说最近那些事，”布赖斯答道，“我对此生了兴趣——出于我自己的缘故。自从布雷登被发现摔在「乐园」那道楼梯底下、而我被人叫去救他那天起，我就一直在留心。而且——我发现了很多——比任何别人所知道的都多，多得多。”
+“我是说最近那些事，”布赖斯答道，“我对此生了兴趣——出于我自己的缘故。自从布雷登被发现摔在“乐园”那道楼梯底下、而我被人叫去救他那天起，我就一直在留心。而且——我发现了很多——比任何别人所知道的都多，多得多。”
 
 ===Original===
 Folliot threw one leg over the other and began to jog his foot.
@@ -140,7 +141,7 @@ He paused there, watching Folliot. But Folliot showed no more than close attenti
 
 “那么，你都知道些什么呢？”他又停了片刻才问。
 
-“我这个人，有几分刨根问底的本事，”布赖斯大着胆子答道，“而且我把这本事练得更精了。我想要弄清布雷登的一切——弄清是谁杀了他——又是为什么。干这种事，你知道的，只有一条路子。你得往回追——追到很远很远——追到最开头的源头。我追了回去——追到布雷登成婚的那段日子。当然，不是作为布雷登——而是作为他真正的身份——约翰·布雷克（John Brake）。那是在莱斯特郡（Leicestershire）巴索普（Barthorpe）附近，一个叫布雷登梅德沃斯（Braden Medworth）的地方。”
+“我这个人，有几分刨根问底的本事，”布赖斯大着胆子答道，“而且我把这本事练得更精了。我想要弄清布雷登的一切——弄清是谁杀了他——又是为什么。干这种事，你知道的，只有一条路子。你得往回追——追到很远很远——追到最开头的源头。我追了回去——追到布雷登成婚的那段日子。当然，不是作为布雷登——而是作为他真正的身份——约翰·布雷克。那是在莱斯特郡巴索普附近，一个叫布雷登梅德沃斯的地方。”
 
 他停在这里，观察着福利奥特。可福利奥特除了凝神细听之外，别无表示，布赖斯便接着说了下去。
 
@@ -156,7 +157,7 @@ He paused there, watching Folliot. But Folliot showed no more than close attenti
 
 “你倒不妨说说——要是你知道的话，”福利奥特答道。
 
-“那个下手尤重的，姓雷——福尔基纳·雷（Falkiner Wraye），”布赖斯立刻答道，“另一个人——那个次要些的——弗拉德（Flood）。”
+“那个下手尤重的，姓雷——福尔基纳·雷，”布赖斯立刻答道，“另一个人——那个次要些的——弗拉德。”
 
 ===Original===
 The two men looked quietly at each other for a full moment’s silence. And it was Bryce who first spoke with a ring of confidence in his tone which showed that he knew he had the whip hand.
@@ -192,7 +193,7 @@ Bryce hesitated, giving Folliot a searching look. And Folliot nodded solemnly. �
 ===Chinese===
 “还没到那一步，”布赖斯反驳道，“您有点儿弄错了。我纵然有我的价钱，也跟格拉斯代尔想要的不是一路货色。可是在我们谈那类事情之前，我还想再多掌握些情况。听着！咱们打开天窗说亮话。布雷克也好，布雷登也罢，他死了，我才懒得分毫理会；科利肖死了，我也不在乎——一个摔断了脖子，另一个中了毒，我才不放在心上呢——可是，那天早晨布雷克被人从那道门里扔出去的时候，石匠瓦纳看见的那只手，究竟是谁的手？来，说吧！——究竟是谁的？”
 
-“不是我的，小子！”福利奥特笃定地答道。“当真？”
+“不是我的，小子！”福利奥特笃定地答道，“千真万确！”
 
 布赖斯迟疑了一下，用探究的目光审视着福利奥特。福利奥特则郑重其事地点了点头。“我跟你说，不是我的！”他重申道，“这事跟我毫无干系！”
 
@@ -250,7 +251,7 @@ Folliot replied with a shrewd glance.
 
 “一个人要是出卖了别人，反倒把自己也给卖了，那他就是个天字第一号的大傻瓜！”他答道，“倘若真有这么另一个人——”
 
-“说得好像必定有这么个人似的！”布赖斯打断他。
+“那还用说，必定有这么个人！”布赖斯打断他。
 
 “那他就稳如泰山了！”福利奥特断言，“休想从我嘴里套出关于他的半个字！”
 

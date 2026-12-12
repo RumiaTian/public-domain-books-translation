@@ -19,9 +19,6 @@ Lady Frances drew Roderick to the window-seat, a little apart.
 蒙哥马利露了几分钟的面，特为来看克里斯托弗。他也想听听这孩子对沃思的观感。两人一同退到一张长榻那边去了。
 
 弗朗西丝夫人把罗德里克引到窗座那儿，稍稍离旁人远了些。
-
----
-
 ===Original===
 
 “So you have not seen Chris for seven years, Mr. Dart? It is a long time.”
@@ -41,9 +38,6 @@ Roderick hesitated. Then he leaned forward.
 “哦！”弗朗西丝夫人轻咬着指尖。“我看不成。我们少不了他。”
 
 罗德里克迟疑了一下，随即向前倾过身来。
-
----
-
 ===Original===
 
 “Lady Frances, I know you have been very good to Chris. May I speak plainly?”
@@ -67,9 +61,6 @@ Roderick hesitated. Then he leaned forward.
 “眼下是不快活。我想他会缓过来的。”
 
 “在这儿缓不过来。恕我冒昧，罗克斯海斯贴得他太近。他啃噬着克里斯托弗的心。他该走开才是。”
-
----
-
 ===Original===
 
 Lady Frances was silent for a moment.
@@ -89,9 +80,6 @@ Lady Frances was silent for a moment.
 “我怕也是不会。他由不得自己，仍旧攀附着罗克斯海斯。弗朗西丝夫人，出了什么事我不知道，可我猜得着。这对克里斯是重重的一击。他从前待罗克斯海斯，准是痴心得有些荒唐。”
 
 “他如今也还惦着他。罗克斯海斯有本事叫人人亲近他——只要他乐意。信我一句，直到不久以前，他待克里斯托弗不止是好，连我这个打襁褓里就认得他的人都觉得意外。照他那一套，他是真心喜欢克里斯的。可也就只限于他那一套。”
-
----
-
 ===Original===
 
 “Madame, he evidently treated him very badly at the end. Chris would not have left him for a whim.”
@@ -111,9 +99,6 @@ Lady Frances was silent for a moment.
 “我也警告过。他犟。这下把他毁了。”
 
 “胡说！他还年轻。他会缓过来的。”
-
----
-
 ===Original===
 
 “It has broken his faith in mankind. No, do not shake your head, Lady Frances, I speak of what I know. Christopher, before he entered that man’s service, was the most innocent-minded youngster possible. He believed in the goodness of man. Now he does not. He is bitter.”
@@ -133,9 +118,6 @@ Lady Frances was silent for a moment.
 “我承认，淡得很。可那点苦味是在的。他猛然惊醒了一场，这一醒把他彻底改了。从前那个快活的克里斯，是再也不会回来了。”
 
 “他自然是沉静了些，也更收敛了——”
-
----
-
 ===Original===
 
 “And less frank.”
@@ -159,9 +141,6 @@ Lady Frances was silent for a moment.
 “达特先生，你往他年岁上打的折扣还不够。别忘了，你上回见他时，他正在长成人。如今他长成了。那孩子已是条汉子。”
 
 “不止是年岁。”罗德里克怏怏地望着屋子那头。“他要是从来不曾遇上罗克斯海斯，该有多好！”
-
----
-
 ===Original===
 
 “No. Roxhythe has matured him.”
@@ -181,9 +160,6 @@ Sir Jasper came towards them.
 “胡扯！”弗朗西丝夫人斩钉截铁。“胡扯！”
 
 贾斯珀爵士朝他们走过来。
-
----
-
 ===Original===
 
 “I am very churlish,” he smiled. “But I must go. These are busy times, Mr. Dart. Fanny, will you excuse me?”
@@ -203,9 +179,6 @@ Christopher found that his brother could be quite interesting when drawn out of 
 同罗德里克的私谈到此为止，弗朗西丝夫人便请他讲些在海外的经历。
 
 克里斯托弗发觉，哥哥被人从壳里引出来的时候，竟也能谈得满有趣。讲到一半，房门砰地推开了。
-
----
-
 ===Original===
 
 “The Most Noble the Marquis of Roxhythe!” announced the footman portentously.
@@ -225,9 +198,6 @@ The footman became flustered. It was evident that Roxhythe was close.
 “我不见客，”她说。
 
 男仆慌了神。明摆着，罗克斯海斯已经到了近前。
-
----
-
 ===Original===
 
 Christopher had risen. He was rather white, but quite composed. A small pulse was throbbing in his throat.
@@ -247,9 +217,6 @@ My lord bent over his cousin’s hand.
 男仆朝女主人投去一个告罪的眼色，便退了下去。
 
 爵爷俯身吻他表亲的手。
-
----
-
 ===Original===
 
 “My fair Frances, I felicitate you.”
@@ -269,9 +236,6 @@ Roxhythe waved his hand to the blue hangings of the room.
 罗克斯海斯朝满屋的蓝色帷幔一挥手。
 
 “好一幅绝妙的布景，”他答道。他向罗德里克一躬身。“幸会，达特先生。”跟着他望向克里斯托弗，含笑伸出手去。“我亲爱的克里斯！”
-
----
-
 ===Original===
 
 Christopher went to him quickly. He carried my lord’s hand to his lips and held it there for a moment.
@@ -291,9 +255,6 @@ Lady Frances fanned herself slowly.
 弗朗西丝夫人慢悠悠地摇着扇子。
 
 “请坐呀，大卫！你块头忒大。”
-
----
-
 ===Original===
 
 Roxhythe chose a high-backed chair with arms. He turned to Christopher.
@@ -313,9 +274,6 @@ Christopher smiled. His heart was leaping within him, but an apathetic calm seem
 克里斯托弗微微一笑。他的心在胸腔里翻腾，上面却像覆着一层漠然的平静。
 
 “他实在磨人得很，先生。一个钟头里，同一句话他要问上三遍，又是个一刻不得安生的人。”
-
----
-
 ===Original===
 
 My lord was pained.
@@ -339,9 +297,6 @@ Roxhythe turned to Roderick.
 罗克斯海斯转向罗德里克。
 
 “克里斯托弗早发现了，我这人有个怪癖：身边容不得一刻不得安生的同伴。打那以后，他拿这个取笑我就没个完。”
-
----
-
 ===Original===
 
 Roderick answered perfunctorily.
@@ -365,9 +320,6 @@ Presently Roderick looked across at his brother. He stood up.
 “哦——这就走？”夫人问道。
 
 “我们叨扰得太久了，”克里斯托弗说。“瞧，咱们都来了一个钟头了！”
-
----
-
 ===Original===
 
 “You were not wont to be so polite,” pouted Fanny. “But I’ll not press you to stay. Mr. Dart, I hope you will visit me again. You may bring Chris!”
@@ -382,14 +334,11 @@ As Christopher bent over her hand Frances whispered hurriedly.
 
 “你从前可没这么讲客套，”芬妮撅着嘴说。“不过我也不强留你们。达特先生，盼你再来望我。带克里斯来也使得！”
 
-“你太厚道了，”罗德里克躬身道。“这份恩许我必定领受。”
+“您太厚道了，”罗德里克躬身道。“这份恩许我必定领受。”
 
 克里斯托弗俯身吻她的手时，弗朗西丝匆匆悄声说。
 
 “对不住，克里斯！说真的，我一点没料到——”
-
----
-
 ===Original===
 
 “Why it’s nothing,” he answered. “Sooner or later it had to be.” He kissed her fingers again. Then he went to Roxhythe, who was talking inanely to Roderick. “My lord﻿—”
@@ -404,7 +353,7 @@ My lord’s fingers held his firmly.
 
 ===Chinese===
 
-“嗳，这算不得什么，”他答道。“早晚总免不了这一遭。”他又吻了吻她的手指，随后走向正同罗德里克说着无谓空话的罗克斯海斯。“大人——”
+“嗳，这算不得什么，”他答道。“早晚总免不了这一遭。”他又吻了吻她的手指，随后走向正同罗德里克说着无谓空话的罗克斯海斯。“爵爷——”
 
 罗克斯海斯转过身来。
 
@@ -413,9 +362,6 @@ My lord’s fingers held his firmly.
 “总有一天的，”克里斯托弗道。“只是——还——不到时候。”
 
 爵爷的手指把他攥得牢牢的。
-
----
-
 ===Original===
 
 “Don’t let it be too long, child. I miss you.”
@@ -439,9 +385,6 @@ When they were gone, her ladyship looked straight into Roxhythe’s eyes.
 “你是个魔鬼么？”她问，死一般平静。
 
 “我倒不曾这么想过，不过这念头真逗！也许我正是。”
-
----
-
 ===Original===
 
 “You knew that Chris was to be here today!”
@@ -461,9 +404,6 @@ When they were gone, her ladyship looked straight into Roxhythe’s eyes.
 “我敢赌咒你知道！不然便是从我男仆嘴里探来的。你为什么来？”
 
 “我想见他一面。”
-
----
-
 ===Original===
 
 “Why? To keep the wound open?”
@@ -483,9 +423,6 @@ When they were gone, her ladyship looked straight into Roxhythe’s eyes.
 “我想你如今是恨不得自己不曾毁掉他对你的信念。你要他回来。可我告诉你，他绝不会再回到你这儿来了。”
 
 “你能断定？咱们等着瞧。”
-
----
-
 ===Original===
 
 “I shall try to induce him to go away!”
@@ -509,9 +446,6 @@ When they were gone, her ladyship looked straight into Roxhythe’s eyes.
 “不。我不过是个人。”
 
 “没有人性！”
-
----
-
 ===Original===
 
 Roxhythe laughed.
@@ -531,9 +465,6 @@ Lady Frances sank back against the cushions. She gave a tiny sigh.
 “不。我想你终究就是罗克斯海斯。”
 
 “一个新物种，我亲爱的。”
-
----
-
 ===Original===
 
 “Sometimes so dear; mostly so cruel.”
@@ -553,9 +484,6 @@ Lady Frances sank back against the cushions. She gave a tiny sigh.
 “唉，是啊。”
 
 “这可真叫人心碎，”爵爷说。“怎么就唉上了？咱们向来是顶要好的朋友。”
-
----
-
 ===Original===
 
 “I know. I have nothing personal against you. But, oh, David! leave Christopher in peace! You have broken him; don’t try to make it worse.”

@@ -128,13 +128,15 @@ Mr. Markham was still feeling ruffled. Rensley was always quick of temper, and 
 
 Rensley sorted his hand rather sullenly, and took time over his discard. A well-known voice smote Mr. Markham’s ears: “Don’t despair, Devereux! She may die of an apoplexy yet!”
 ===Chinese===
+
 几分钟后伦斯利进来了，同来的还有他的朋友马卡姆先生（Mr. Markham）。马卡姆先生满面涨红；伦斯利先生沉着一张脸。实情是，他方才对他的那位跟班颇发了些脾气，两人起了一场小小的口角。有人邀伦斯利先生入一局法罗牌，他一口回绝了，理由是他已答应陪马卡姆。两人在紧挨着贝尔福特先生的一张桌旁坐下来玩皮克牌。
 
-该着由马卡姆先生发牌，伦斯利则悻悻地扫视牌室。他的目光落到巴勒姆勋爵身上，那位也同样正玩着皮克牌。他压着嗓子迸出一句狠咒骂，怒目而视。勋爵大人瞧见了，挥了挥一只白皙的手，这一番致意，伦斯利先生却没有领受。「让这家伙见鬼去，他哪里是我堂亲，就跟你不我堂亲一个样！」他对马卡姆先生说。
+该着由马卡姆先生发牌，伦斯利则悻悻地扫视牌室。他的目光落到巴勒姆勋爵身上，那位也同样正玩着皮克牌。他压着嗓子迸出一句狠咒骂，怒目而视。勋爵大人瞧见了，挥了挥一只白皙的手，这一番致意，伦斯利先生却没有领受。「让这家伙见鬼去，他哪里是我堂亲，就跟你不是我堂亲一个样！」他对马卡姆先生说。
 
 马卡姆先生心里还窝着火。伦斯利向来脾气急，一位有钱的子爵发火，人家也就担待了。可伦斯利若是眼看要丢了财又丢了爵衔，他的朋友马卡姆可没打算再和颜悦色地受他的坏气。「天哪，老兄，算了吧！」他没好气地说。「这过去的一个钟头，你嘴里就没说过别的。五张牌你全要么？」
 
 伦斯利闷闷地理了理一手牌，垫牌时又慢慢磨蹭。一个耳熟的声音敲进马卡姆先生耳朵：「别绝望，德弗罗！她兴许还会害一场中风死掉呢！」
+
 ===Original===
 Mr. Markham looked sharply round, and found that Mr. Merriot was seated close at hand. He bowed politely, but his brow was black as he faced Rensley again.
 
@@ -304,13 +306,15 @@ Mr. Belfort was of the opinion that this was a bad check.
 
 “Faugh, what do you know of it? You’re trying to brazen it out with a barefaced lie!”
 ===Chinese===
+
 伦斯利一拳捶在桌上。「那不是粉红客厅！」他断言，「根本没有什么粉红客厅！」
 
-贝尔福特先生的看法是，这一张是张空头支票。
+贝尔福特先生觉得，这一回可碰了个大钉子。
 
 「在我那时候，」勋爵大人不动声色地说，「那客厅是粉红的。」
 
 「啐，你知道个什么？你是想拿一个厚颜无耻的谎话硬撑到底！」
+
 ===Original===
 Mr. Fontenoy spoke grudgingly. “There was a pink salon,” he said. “Lady Barham used it.”
 

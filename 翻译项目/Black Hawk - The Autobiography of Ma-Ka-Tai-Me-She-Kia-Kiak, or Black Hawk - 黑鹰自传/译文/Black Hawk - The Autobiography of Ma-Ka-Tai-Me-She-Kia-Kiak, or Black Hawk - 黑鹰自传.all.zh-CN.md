@@ -64,9 +64,8 @@ Ma-ka-tai-me-she-kia-kiak
 Ma-taus-we Ki-sis, 1833
 
 ===Chinese===
-〔译注：本篇为黑鹰献词的索克语原文，1833 年初版印行；其英译即本书卷首《献词》（Dedication）一篇，以下中译据该英译对应排出。〕
 
-致 H·阿特金森准将：
+致 H·阿特金森准将： 〔译注：本篇为黑鹰献词的索克语原文，1833 年初版印行；其英译即本书卷首《献词》（Dedication）一篇，以下中译据该英译对应排出。〕
 
 先生——
 
@@ -94,9 +93,10 @@ The changes of fortune and vicissitudes of war made you my conqueror. When my la
 The story of my life is told in the following pages: it is intimately connected, and in some measure, identified, with a part of the history of your own: I have, therefore, dedicated it to you.
 
 ===Chinese===
+
 译文。
 
-致阿特金森将军：
+致 H·阿特金森准将：
 
 先生——
 
@@ -136,13 +136,14 @@ The Editor has written this work according to the dictation of Black Hawk, throu
 The Editor
 
 ===Chinese===
+
 兹将一位新近跻身美国杰出人物之列的英雄的生平公之于众，想必无须任何致歉之辞。在以下篇章中，读者将看到他身为战士、爱国者与政治犯的形象；无论身处何种境地，他始终是自己部众的首领，以尊严、坚毅和勇气捍卫着族人的权利。此前已有数种关于晚近这场战争的记述刊行于世，但他认为其中对他本人及其民族都欠公允，于是决意让世人知晓他的族人自白人手中蒙受的种种侵害、他的民族之所以兴战的缘由，以及这场战事自始至终的全貌。在他看来，这是他如今仅剩的办法，好使他那支小小的部众——那些曾与他并肩英勇作战者所余的残部——免受业已流布于世的种种说法之害。
 
 他所述关于 1804 年条约的各项事实值得留意：政府正是援引该条约的各项条款，声称对争议之地享有主权，并以刀剑推行其主张。该条约名义上将密西西比河以东的全部国土让与美国，其中包括黑鹰及其部众的村落与玉米田。据黑鹰说，该部族有四人当时正前往圣路易斯，为的是营救一名身陷囹圄的族人，却在诸部族乃至整个民族既不知情、亦未授权的情况下，被劝诱缔结了这项重要条约。
 
 与印第安人交涉购买其土地，历来惯例是召集全族大会；因为，正如陆军部长所确切指出的，部族首领的权力性质决定了他们很少敢于缔结事关重大的条约；而且我们可以补上一句，若事关如此重大——一如本案所涉及的条约——而无族中青年在场，则断然不会有此举。如此合情合理的规则本绝不容违犯；而当这种违犯竟被奉为政府权利主张的依据时，印第安人大可质疑政府剥夺其土地的权利。
 
-本书系编者依据黑鹰口述、经合众国译员转译，在罗克岛的索克-福克斯族事务代办处笔录而成。因此，编者自认对书中任何事实或观点概不负责，而将这位老首领及其故事交由公众评断；至于自己作为笔录者所尽的辛劳，则既不求名，亦不望誉。
+本书系编者依据黑鹰口述、经合众国译员转译，在罗克岛的索克与福克斯族事务代办处笔录而成。因此，编者自认对书中任何事实或观点概不负责，而将这位老首领及其故事交由公众评断；至于自己作为笔录者所尽的辛劳，则既不求名，亦不望誉。
 
 编者
 
@@ -498,9 +499,10 @@ I inquired about my old friend, the trader at Peoria, and observed, “that I ha
 The next day arms and ammunition, knives, tomahawks and clothing were given to my band. We had a great feast in the evening, and the morning following I started with about five hundred braves to join the British army. We passed Chicago and observed that the fort had been evacuated by the Americans, and their soldiers had gone to Fort Wayne. They were attacked a short distance from the fort and defeated. They had a considerable quantity of powder in the fort at Chicago, which they had promised to the Indians, but the night before they marched away they destroyed it by throwing it into a well. If they had fulfilled their word to the Indians, they doubtless would have gone to Fort Wayne without molestation. On our arrival, I found that the Indians had several prisoners, and I advised them to treat them well. We continued our march, joining the British below Detroit, soon after which we had a battle. The Americans fought well, and drove us back with considerable loss. I was greatly surprised at this, as I had been told that the Americans would not fight.
 
 ===Chinese===
+
 我对他说，我心里大失所望，因为我本想沿密西西比河而下，攻打那些移民定居点。他说，他奉命蹂躏圣路易斯一带的乡野。但他本人在密西西比河上做了多年生意，一直蒙当地人善待，他不忍派勇士去屠戮无助的妇人和无辜的孩子。那边没有士兵可供我们交战，而他要派我们去的地方，兵多将广。只要我们击败他们，密西西比河流域便是我们的了。这番话让我十分受用，因为它出自一位勇士之口。
 
-我问起步在皮奥里亚的老友，还说我原指望他会比我先到。迪克森上校摇头道：「我派了一个又一个信使去请他，还许他重金，请他来，并把波塔瓦托米人和基卡普人一并带来。」他却回绝说：『你们的英国父亲出的钱还不够让我入伙。如今我已给他设下了圈套。我已派戈莫（Gomo）带一队印第安人去捉他，要活的押到这里来。不出几日他便到。』」
+我问起在皮奥里亚的老友，还说我原指望他会比我先到。迪克森上校摇头道：「我派了一个又一个信使去请他，还许他重金，请他来，并把波塔瓦托米人和基卡普人一并带来。他却回绝说：『你们的英国父亲出的钱还不够让我入伙。』如今我已给他设下了圈套。我已派戈莫（Gomo）带一队印第安人去捉他，要活的押到这里来。不出几日他便到。」
 
 第二天，我的人马领到了枪支弹药、刀斧和衣物。当晚我们大摆筵席，次日清晨，我便率约五百名勇士启程去与英军会合。我们路过芝加哥，见美国士兵已弃堡撤离，去了韦恩堡（Fort Wayne）。他们在离堡不远的地方遭到袭击，被击溃了。芝加哥堡中原有一批数量可观的火药，他们本已许给印第安人，可开拔前夜却把它倒进井里毁掉了。他们当初若肯对印第安人守信，此行必可安然无扰地抵达韦恩堡。我们赶到时，发现印第安人抓了几名俘虏，我劝他们好好相待。我们继续进军，在底特律下游与英军会师，不久便打了一仗。美国人打得很顽强，把我们击退，我方损失不小。这让我大感意外，因为我素来听说美国人是不会打仗的。
 
@@ -576,11 +578,12 @@ They recounted to us all that had taken place, the number that had been slain by
 After “sugar-making” was over in the spring, I visited the Fox village at the lead mines. They had nothing to do with the war, and consequently were not in mourning. I remained there some days, spending my time very pleasantly with them in dancing and feasting. I then paid a visit to the Pottawattomie village on the Illinois river, and learned that Sanatuwa and Tatapuckey had been to St. Louis. Gomo told me that “peace had been made between his people and the Americans, and that seven of his band remained with the war chief to make the peace stronger.” He then told me: “Washeown is dead! He had gone to the fort to carry some wild fowl to exchange for tobacco, pipes and other articles. He had secured some tobacco and a little flour, and left the fort before sunset, but had not proceeded far when he was *shot dead* by a white war chief, who had concealed himself near the path for that purpose. He then dragged him to the lake and threw him in, where I afterwards found him. I have since given two homes and a rifle to his relatives, not to break the peace, to which they have agreed.”
 
 ===Chinese===
+
 波塔瓦托米人走后不久，我族三十名勇士从密苏里河上的和平营来访。他们展示了在密苏里河上剥来的五张头皮，邀我们共舞庆功，我们欣然从命。他们讲述了获得这些头皮的经过。我和我的勇士们也把在奎弗河附近夺来的两张头皮拿给他们看，讲了我们出征的缘由、夺头皮的经过，以及其中经历的凶险。
 
 他们也把种种始末讲给我们听：那个号称「和平派」、也被公认是和平派的队伍，杀敌之数远远超过了我方随英军作战的战士们的战功。这一队人本是来投英军的，但我劝他们回到和平营去，并把波塔瓦托米人带来的消息告诉了他们。他们返回密苏里河，我几个勇士的家人在那里，便随他们同去了。
 
-春天「熬糖」（sugar-making）的活计结束后，我去铅矿（lead mines）旁的福克斯族村落做客。他们与战争无涉，因而也无丧亲之痛。我在那里盘桓数日，同他们歌舞宴饮，过得十分惬意。随后我又去伊利诺伊河畔的波塔瓦托米村落拜访，得知萨纳图瓦（Sanatuwa）和塔塔普基（Tatapuckey）已去过圣路易斯。戈莫告诉我：「他的族人与美国人已经讲和，他队里留了七个人在战首那里，好叫这份和平更加牢靠。」接着他又告诉我：「瓦肖恩死了！他先前带了几只野禽去堡里，想换些烟叶、烟斗和其他物件。他换得了些烟叶和一点面粉，日落前离开堡垒，不想走出不远，便被一个白人战首开枪打死——那人预先埋伏在路旁，就为干这个。事后他把尸首拖到湖边，抛进湖里，我后来就是在那里找到他的。此后我送了他家眷两匹马和一支来复枪，求他们别坏了和平大计，他们应允了。」
+春天「熬糖」（sugar-making）的活计结束后，我去铅矿（lead mines）旁的福克斯族村落做客。他们与战争无涉，因而也无丧亲之痛。我在那里盘桓数日，同他们歌舞宴饮，过得十分惬意。随后我又去伊利诺伊河畔的波塔瓦托米村落拜访，得知萨纳图瓦（Sanatuwa）和塔塔普基（Tatapuckey）已去过圣路易斯。戈莫告诉我：「他的族人与美国人已经讲和，他队里留了七个人在战首那里，好叫这份和平更加牢靠。」接着他又告诉我：「瓦肖恩死了！他先前带了几只野禽去堡里，想换些烟叶、烟斗和其他物件。他换得了些烟叶和一点面粉，日落前离开堡垒，不想走出不远，便被一个白人战首开枪打死——那人预先埋伏在路旁，就为干这个。事后他把尸首拖到湖边，抛进湖里，我后来就是在那里找到他的。此后我送了他家眷两匹马〔原文作 homes，疑为 horses 之讹〕和一支来复枪，求他们别坏了和平大计，他们应允了。」
 
 ===Original===
 I remained for some time at the village of Gomo, and went with him to the fort to pay a visit to the war chief. I spoke the Pottawattomie tongue well, and was taken for one of their people by him. He treated us friendly, and said he was very much displeased about the murder of Washeown. He promised us he would find out and punish the person who killed him. He made some inquiries about the Sacs, which I answered. On my return to Rock river, I was informed that a party of soldiers had gone up the Mississippi to build a fort at Prairie du Chien. They stopped near our village, appearing very friendly, and were treated kindly by our people.
@@ -628,11 +631,12 @@ Soon after I returned from my wintering ground we received information that peac
 They came and we all started from Rock river, but we had not gone far before our chief was taken sick and we stopped with him at the village on Henderson river. The Foxes went on and we were to follow as soon as our chief got better, but he rapidly became worse and soon died. His brother now became the principal chief. He refused to go down, saying, that if he started, he would be taken sick and die as his brother had done. This seemed to be reasonable, so we concluded that none of us would go at this time. The Foxes returned. They said, “we have smoked the pipe of peace with our enemies, and expect that the Americans will send a war party against you if you do not go down.” This I did not believe, as the Americans had always lost by their armies that were sent against us. La Gutrie and other British traders arrived at our village in the fall. La Gutrie told us that we must go down and make peace, as this was the wish of our English father. He said he wished us to go down to the Two River country to winter, where game was plenty, as there had been no hunting there for several years.
 
 ===Chinese===
+
 我看着我的勇士朝他匍匐接近，最后他一动不动地伏了片刻，连草都不曾颤动；待哨兵转身要走，勇士开枪，哨兵应声倒地。我朝堡垒望去，只见白人乱作一团，四散奔逃，有几个顺着陡岸朝一艘船跑去。同伴与我会合后，我们回到大队人马那里，一同匆匆返回罗克河，平安抵村。我把药囊挂起，将来复枪和长矛收起，觉得再不会用到它们了——除非白人寻衅，我无意再对他们兴兵。直到翌年春天，再没有发生什么值得记述的事，只是急流下游那座堡垒已被美国人弃守烧毁。
 
 我从越冬地回来后不久，便得到消息：英美两国已经议和，也要求我们讲和，并邀我们前往波蒂奇迪苏（Portage des Sioux）缔约。有人主张去，有人主张不去。我们的首席民务首领诺米特（Nomite）说，等福克斯族人从矿区下来，他就动身前往。
 
-他们来了，我们全体从罗克河启程；不料走出不远，首领便病倒了，我们只好陪他停在亨德森河（Henderson river）畔的村落里。福克斯族人先行赶路，我们打算等首领病愈便随后跟上；可他的病情急转直下，不久便去世了。他的兄弟继任为首席首领。他拒绝前往，说自己若一动身，也会像兄弟那样病倒死去。这话听来在理，于是我们商定这次谁也不去。福克斯族人回来了。他们说：「我们已同敌人吸过和平烟。你们若不下前去，只怕美国人会派战伍来打你们。」这话我不信——美国人历次派来打我们的军队，无不折损。秋天，拉古特里和其他几个英国商人来到我们村落。拉古特里说，我们必须下去讲和，因为这是我们的英国父亲的心愿。他还说，希望我们南下双河地区过冬，那里多年无人行猎，猎物极多。
+他们来了，我们全体从罗克河启程；不料走出不远，首领便病倒了，我们只好陪他停在亨德森河（Henderson river）畔的村落里。福克斯族人先行赶路，我们打算等首领病愈便随后跟上；可他的病情急转直下，不久便去世了。他的兄弟继任为首席首领。他拒绝前往，说自己若一动身，也会像兄弟那样病倒死去。这话听来在理，于是我们商定这次谁也不去。福克斯族人回来了。他们说：「我们已同敌人吸过和平烟。你们若不下去，只怕美国人会派战伍来打你们。」这话我不信——美国人历次派来打我们的军队，无不折损。秋天，拉古特里和其他几个英国商人来到我们村落。拉古特里说，我们必须下去讲和，因为这是我们的英国父亲的心愿。他还说，希望我们南下双河地区过冬，那里多年无人行猎，猎物极多。
 
 ===Original===
 Having heard the principal war chief had come up with a number of troops, and commenced the erection of a fort near the Rapids des Moines, we consented to go down with the traders to visit the American chief, and tell him the reason why we had not been down sooner. When we arrived at the head of the rapids, the traders left their goods, and all of their boats with one exception, in which they accompanied us to see the Americans. We visited the war chief on board his boat, telling him what we had to say, and explaining why we had not been down sooner. He appeared angry and talked to La Gutrie for some time. I inquired of him what the war chief said. He told me that he was threatening to hang him up to the yard arm of his boat. “But,” said he, “I am not afraid of what he says. He dare not put his threats into execution. I have done no more than I had a right to do as a British subject.”
@@ -672,13 +676,14 @@ Here for the first time, I touched the goose quill to the treaty not knowing, ho
 What do we know of the manners, the laws, and the customs of the white people? They might buy our bodies for dissection, and we would touch the goose quill to confirm it and not know what we were doing. This was the case with me and my people in touching the goose quill for the first time.
 
 ===Chinese===
+
 圣路易斯的大首领传话叫我们下去确认条约，我们没有迟疑，立即启程，好同他共吸和平烟。抵达后，我们会见了聚议的大首领们。他们向我们转述了我们华盛顿大父亲的训辞，指控我们犯下滔天罪行和种种过失，尤其是初次受邀时抗命不来。我们心里明明白白：正是大父亲欺骗了我们，才逼得我们投了英国人。我们实在不敢相信，这番话竟出自大父亲之口，让这些首领转达给我们。我不是民务首领，因而不曾答话；我们的民务首领们却对那位专员说：「你们说的是谎话。我们的大父亲没有给我们传过这样的话。他心里清楚，我们当初落到那般境地，正是他一手造成的。」白人首领们听了这答话显得怒不可遏，说：「那我们就撕毁条约，向你们开战，因为你们粗暴地侮辱了我们。」
 
 我们的首领并无侮辱之意，也向他们言明：「我们只是想说明你们对我们讲了谎话，并无惹你们动怒之意——就像你们白人不信别人的话时那样说话罢了。」议事于是继续进行，双方共吸了和平烟。
 
-就在这里，我生平第一次在条约上碰了鹅毛笔——却不知这一碰，便是答应让出我的村落。倘若当时有人向我讲明，我必会反对，绝不会在他们那份条约上签字——我最近的行止，足可为证。
+就在这里，我生平第一次在条约上摸了鹅毛笔——却不知这一碰，便是答应让出我的村落。倘若当时有人向我讲明，我必会反对，绝不会在他们那份条约上签字——我最近的行止，足可为证。
 
-白人的规矩、法律和习俗，我们知道多少？他们便是买下我们的尸体去做解剖，我们也会碰碰鹅毛笔表示应允，还不知道自己干了什么。我和我的族人第一次碰鹅毛笔时，情形正是如此。
+白人的规矩、法律和习俗，我们知道多少？他们便是买下我们的尸体去做解剖，我们也会摸摸鹅毛笔表示应允，还不知道自己干了什么。我和我的族人第一次摸鹅毛笔时，情形正是如此。
 
 ===Original===
 We can only judge of what is proper and right by our standard of what is right and wrong, which differs widely from the whites, if I have been correctly informed. The whites may do wrong all their lives, and then if they are sorry for it when about to die, all is well, but with us it is different. We must continue to do good throughout our lives. If we have corn and meat, and know of a family that have none, we divide with them. If we have more blankets than we absolutely need, and others have not enough, we must give to those who are in want. But I will presently explain our customs and the manner in which we live.
@@ -830,7 +835,8 @@ A party of our people were about starting for the Iowa village to give the young
 That fall I visited Malden with several of my band, and was well treated by the agent of our British Father, who gave us a variety of presents. He also gave me a medal, and told me there never would be war between England and America again; but for my fidelity to the British, during the war that had terminated some time before, requested me to come with my band and get presents every year, as Colonel Dixon had promised me.
 
 ===Chinese===
-大约就在这时，我的长子病故了。他一向孝顺听话，刚刚长成大人。不久，我最小的女儿——一个惹人怜爱、性情温存的孩子——也死了。这是沉重的打击，因为我深爱我的孩子。悲恸之中，我离开喧闹的村落，在玉米田里一座土丘上搭起棚屋，围上栅栏，在四周种了玉米和豆子。我与家人独处于此。我把所有东西都散给了人，让自己一贫如洗。身上只留了一块野牛皮袍。我涂黑面孔，决意为失去的两个孩子斋戒二十个月圆——白天只饮水，日落时才吃一点煮玉米。我守完了这个誓愿，只盼大神垂怜于我。
+
+大约就在这时，我的长子病故了。他一向孝顺听话，刚刚长成大人。不久，我最小的女儿——一个惹人怜爱、性情温存的孩子——也死了。这是沉重的打击，因为我深爱我的孩子。悲恸之中，我离开喧闹的村落，在玉米田里一座土丘上搭起棚屋，围上栅栏，在四周种了玉米和豆子。我与家人独处于此。我把所有东西都散给了人，让自己一贫如洗。身上只留了一块野牛皮袍。我涂黑面孔，决意为失去的两个孩子斋戒二十四个月圆——白天只饮水，日落时才吃一点煮玉米。我守完了这个誓愿，只盼大神垂怜于我。
 
 这时，我族与艾奥瓦族起了些纠纷。我们的年轻人屡屡杀死他们的人，这些裂痕向来都以向死者亲属赠送礼物的方式弥合。但在上次与他们的议事会上，我们许诺：倘若我方再杀他们的人，便不再以礼物抵偿，而是交出伤人者本人。我们把这一决定晓谕了全族；尽管如此，第二年冬天，我们还是有个年轻人杀了一个艾奥瓦人。
 
@@ -1054,13 +1060,14 @@ I replied:
 “I am a *Sac*! My forefather was a **Sac**! I and all the nations call me a **Sac**!!”
 
 ===Chinese===
+
 我答道：
 
 「我们从未卖过我们的土地。我们也从未从美国父亲那里领过分文年金。我们决意守住自己的村落。」
 
 战首显然动怒了，起身喝道：
 
-「*黑鹰*是谁？*黑鹰*算什么东西？」
+「*黑鹰*是谁？*黑鹰*是谁？」
 
 我答道：
 
@@ -1120,9 +1127,10 @@ We crossed the river during the night, and encamped some distance below Rock Isl
 The corn that had been given us was soon found to be inadequate to our wants, when loud lamentations were heard in the camp by the women and children, for their roasting ears, beans and squashes. To satisfy them, a small party of braves went over in the night to take corn from their own fields. They were discovered by the whites and fired upon. Complaints were again made of the depredations committed by some of my people, on their own corn fields.
 
 ===Chinese===
+
 战首指定次日便迁走我们。我本想留下，让正规军把我当俘虏带走；可我怕的是那一大群骑马的青白面孔的民兵——他们的长官约束不住他们。
 
-夜里我们渡了河，在罗克岛下游不远处扎营。大战首又召开了一次议事会，要与我们立约。约中言明，他补给我们玉米，抵偿我们撇在田里正生长的那一茬。我在这份条约上碰了鹅毛笔，从此决意安分度日。
+夜里我们渡了河，在罗克岛下游不远处扎营。大战首又召开了一次议事会，要与我们立约。约中言明，他补给我们玉米，抵偿我们撇在田里正生长的那一茬。我在这份条约上摸了鹅毛笔，从此决意安分度日。
 
 给的那点玉米，很快便不敷食用；营中妇孺哭声四起，哭他们那没了指望的青玉米、豆子和西葫芦。为安抚他们，一小队勇士趁夜过河，到自家田里掰玉米去了。他们被白人发现，遭到枪击。于是又有控诉，说我的一些族人在「他们自己的玉米田」里为祸。
 
@@ -1934,9 +1942,10 @@ In closing this narrative of the life of this noble old chief it may be but just
 But it was rather as a speaker and counsellor that he was distinguished. His patriotism, his love of his country, his home, his lands and the rights of his people to their wide domain, moved his great soul to take up arms to protect the rights of his people. Revenge and conquest formed no part of his purpose. *Right* was all that he demanded, and for *that* he waged the unequal contests with the whites. With his tribe he had great personal influence and his young men received his counsel and advice, and yielded ready acquiescence in his admonitions. With other tribes he was held in high esteem, as well as by English and American soldiers, who had witnessed his prowess on the field of battle.
 
 ===Chinese===
+
 不过，另有一种说法——或许更为可靠——称，正如上文所述，黑鹰的遗骸确已焚毁于那座馆舍的大火之中，与伯灵顿地质与历史学会的藏品和财产同归于尽。
 
-在结束这位高贵老酋长生平台事的记述之际，简略谈一谈他的品性，或许正是理当如此的。他是一个印第安人，我们必须从这个立场来评判他。他的品格之中，构成高贵天性的那些要素异常鲜明。在人生的一切社会关系里，他都仁厚谦和。在家中，他是深情款款的丈夫和父亲。他没有沾染许多同族人因与白人交往而沾染的种种恶习，从不纵酒。作为战士，他不知恐惧为何物；在战场上，他个人武勇的功绩为他烙下了「勇士中的勇士」的印记。
+在结束这位高贵老酋长生平事迹的记述之际，简略谈一谈他的品性，或许正是理当如此的。他是一个印第安人，我们必须从这个立场来评判他。他的品格之中，构成高贵天性的那些要素异常鲜明。在人生的一切社会关系里，他都仁厚谦和。在家中，他是深情款款的丈夫和父亲。他没有沾染许多同族人因与白人交往而沾染的种种恶习，从不纵酒。作为战士，他不知恐惧为何物；在战场上，他个人武勇的功绩为他烙下了「勇士中的勇士」的印记。
 
 然而，他之所以卓异不群，更在于作为演说家和谋士的一面。他的爱国之心，他对自己的国土、家园、土地，以及族人对那片辽阔疆域所享权利的热爱，推动着他那伟大的灵魂拿起武器，捍卫族人的权利。复仇与征服从来不在他的图谋之中。他要求的只是*公道*，也正是为了*公道*，他才同白人进行那些众寡悬殊的抗争。在本族之中，他拥有巨大的个人威望；族中的青年们听从他的谋划与忠告，对他的告诫无不欣然服从。其他部族对他极为敬重；曾亲见他在战场上武勇的英国军人和美国军人，对他亦复如此。
 
@@ -2307,6 +2316,7 @@ Elijah Kilbourn, the subject of the great chieftain’s kindness, and to whom we
 “As we came up all the savages, some six or eight in number, rose quickly and appeared much surprised at my appearing thus suddenly amongst their number; but they offered me no harm, and they behaved with most marked respect to my captor, whom, upon a close inspection, I recognized to be Black Hawk himself.
 
 ===Chinese===
+
 「我们当时正在斯蒂芬森堡（Fort Stephenson）一带乡间执行侦察，」基尔伯恩如此开讲——下面的故事将用他本人的言语来讲述——「一天清早，我们中间的一人回来报信，说堡垒已被英国人与印第安人的联军围困。不多时我们便已上鞍，朝那个方向全速进发，专为赶去投入那场战斗——可一到那里，却发现敌人已被克罗甘少校（Major Crogan）麾下那支小小的英勇守军干净利落地击退。闻此消息，我们好生失望，不过随即又得知：野人的首领黑鹰在战斗结束后不久，已带着二十来名武士回他在罗克河边的村子去了。我们当即决定追踪前去。
 
 「次日日出时分，我们踏上了他的踪迹，一路小心翼翼地追到一条溪流的岸边。在这里我们查明，野人已分成几乎相等的两伙——一伙沿溪岸径直而下，另一伙则渡到对岸，继续朝罗克河走去。于是我们开了一场议事，队里最年长的几位认为：黑鹰改变了回村子的主意，带着大部分随从沿溪而下了，其余的人则是他为某件事派往镇上的。众人都赞同这个看法；但我们的领队是个极为精明的人，对这位酋长的动向心里仍存着几分疑惑，因此为万全计，他分派我们四个去追渡过溪去的那条踪迹，自己带着其余七八个人立刻沿溪岸去追另一条。
@@ -2317,7 +2327,7 @@ Elijah Kilbourn, the subject of the great chieftain’s kindness, and to whom we
 
 「转眼间那野人已一跃而起，枪口直指着我，手指压着扳机。逃是逃不掉的；我的马此前早已留在林中。身后的树丛太密，容不得我再迅速钻回去；近处又没有一棵够粗的大树，可以遮住我敌人的准头。他见我已在其掌握之中，便端着那管虎视眈眈的枪逼上前来，喝令我投降。抵抗与逃跑同样无望，我只好束手就擒，做了他的俘虏，指望日后设法脱身。这时他用一口流利的英语吩咐我朝某个方向走。我依言而行，走出去不过一箭之地，刚绕过一丛茂密的树木，便猛然撞见一座印第安营地——擒住我的人无疑正是这营地里的人。
 
-「我们走近时，那六八个野人一齐迅速起身，对我这样突然出现在他们中间显得大为惊讶；但他们并未伤害我，而且对擒我的人极为恭敬。我细细一打量，才认出他不是别人，正是黑鹰本人。
+「我们走近时，那六到八个野人一齐迅速起身，对我这样突然出现在他们中间显得大为惊讶；但他们并未伤害我，而且对擒我的人极为恭敬。我细细一打量，才认出他不是别人，正是黑鹰本人。
 
 ===Original===
 “ ‘The white mole digs deep, but Ma-ka-tai-me-she-kia-kiak (Black Hawk) flies high and can see far off,’ said the chieftain in a deep, gutteral tone, addressing me.
@@ -2469,9 +2479,10 @@ The Indians had made a raid on Bureau creek, situated between the Illinois and R
 On the 22nd of June, 1832, Major Dement reached Colonel Taylor’s command, having performed the duties to which he was assigned by General Atkinson. On his arrival Colonel Taylor informed the Major that he had arrived at an opportune time, as he wished him to take his command, swim their horses across the river, and promptly occupy the country between his position and the Lead Mines at Galena, a distance of about sixty miles, with headquarters at Kellogg’s Grove, thirty-seven miles in the direction of Galena and Apple River Fort. There had been stationed at the grove two companies of Regulars, commanded by Major Riley, and three companies of Volunteers that had abandoned this position the day before the arrival of Major Dement, and left the country without protection and entirely unguarded. These troops had been engaged in two or three skirmishes with the Indians, and according to the reports of the soldiers, had been worsted in each. Major Dement’s command numbered one hundred and forty men, all told, not one of whom had ever seen any military experience, but they were men to be relied upon. They were citizen soldiers, brave and intelligent, equal to any emergency, and had no superiors in the service. This being an odd battalion, Major Dement was entitled to the staff of a Colonel. His staff was composed of Zadoc Casey, Paymaster; —﻿—﻿— Anderson, Colonel Hicks, and others. The Captains of the companies, and the staff officers, were leading citizens, who had, at short warning, left their several avocations to engage in defending the country against the attacks of the Indians.
 
 ===Chinese===
+
 离开苹果河堡后，印第安人粮草充足，从容不迫地朝凯洛格林地的堡寨进发，打算把它拿下，因为已有侦察兵回来报告，说那里守备不甚雄厚——这是他们 6 月 23 日抵达前一天的情形。此时，伊利诺伊部队正集结在伊利诺伊河上一个叫威尔伯恩堡（Fort Wilbourn）的地方，即今日拉萨尔市（LaSalle）所在地或其附近。斯蒂尔曼之败后所谓的新征部队就集合在那里，约三千人，编为三个旅：第一旅由亚历山大·波西将军（Gen. Alexander Posey）指挥，第二旅由 M·K·亚历山大将军（Gen. M. K. Alexander）指挥，第三旅由詹姆斯·D·亨利将军（Gen. James D. Henry）指挥。万达利亚的约翰·德门特少校（Major John Dement）当选为一个侦察营的营长，该营由三个连组成。合众国正规军的阿特金森将军在这些部队编组期间总揽指挥。
 
-印第安人曾袭掠比尤罗溪（Bureau creek）——该溪位于伊利诺伊河与罗克河之间。波西将军旅里三个连的官兵推选约翰·德门特为少校，他们那个旅编成一个侦察营。比尤罗溪畔移民点遭袭的消息传到堡中时，德门特少校的营正整装待命，奉令即刻开赴险地，保护移民，并尽可能侦察、监视印第安人的动向。少校奉命扫荡乡野，直抵罗克河，然后向扎卡里·泰勒上校（Col. Zackary Taylor）报到——泰勒在罗克河畔迪克森渡口的一座小型防御工事里，统率着一小支合众国部队。
+印第安人曾袭掠比尤罗溪（Bureau creek）——该溪位于伊利诺伊河与罗克河之间。波西将军旅里三个连的官兵推选约翰·德门特为少校，这三个连编成一个侦察营。比尤罗溪畔移民点遭袭的消息传到堡中时，德门特少校的营正整装待命，奉令即刻开赴险地，保护移民，并尽可能侦察、监视印第安人的动向。少校奉命扫荡乡野，直抵罗克河，然后向扎卡里·泰勒上校（Col. Zackary Taylor）报到——泰勒在罗克河畔迪克森渡口的一座小型防御工事里，统率着一小支合众国部队。
 
 1832 年 6 月 22 日，德门特少校完成了阿特金森将军分派的任务，抵达泰勒上校的驻地。泰勒上校告诉少校，他来得正是时候：上校希望他率领所部，泅马渡河，迅速进占其驻地与加利纳铅矿之间约六十英里的地带，司令部设于凯洛格林地——朝加利纳和苹果河堡方向三十七英里处。原先驻扎在林地的是赖利少校指挥的两个正规军连，另有三个志愿兵连，却在德门特少校抵达前一天弃守而去，任这一带无人护卫、全无防备。这些部队先前与印第安人交过两三次锋，据士兵们讲，每战皆北。德门特少校所部共一百四十人，没有一个有过行伍经历，但都是靠得住的人。他们是平民士兵，勇敢而明达，临变不惊，在军中无可匹敌。由于这是一个独立营，德门特少校得享上校的幕僚编制。他的幕僚包括薪饷官扎多克·凯西（Zadoc Casey）、一位名字失载的安德森（Anderson）、希克斯上校（Colonel Hicks）等人。各连连长和幕僚军官都是地方上的头面人物，一得通知，便放下各自营生，投身抵御印第安人来犯的战事。
 
@@ -2485,7 +2496,8 @@ On the least exposed side of the Fort was a work bench; over this the Major thre
 That evening Gen. Posey came up with his brigade, and although the Indians were encamped a short distance away, he made no effort to attack them but contented himself with reporting the situation to Col. Z. Taylor at Dixon’s Ferry. Gen. Whiteside had said to Major Dement before crossing Rock river, that he was going into the Indian rendezvous, where he could have an Indian for breakfast every morning, and he found it literally true.
 
 ===Chinese===
-渡过罗克河后的第二天傍晚，少校所部行军至凯洛格林地的栅堡扎营。清晨，得知在离林地四五英里处有人见过印第安人的踪迹，遂征召二十五名志愿者外出侦察。人数很快招满，报名者几乎个个是军官——事后证明，收下他们实为不幸。这些志愿者尚未走出营地视野，就看见三个印第安人骑着矮种马，在堡垒与草原上一小片林地之间来回驰骋。侦察队按照各自马速，一前两后地追了上去，印第安人则直奔那片小林地。德门特少校正在营中注视志愿者的动向，一见印第安人的行动，立刻疑心是个圈套，便带一部分人上马，赶去接应。他先派出的那批人已追着那几个印第安人冲出一英里，到了草原深处。少校和他的接应队马匹精良，很快追上那支小队的殿后人员，但另有几人疯狂追赶逃敌，冲得太前，他已来不及赶上。逃奔的印第安人直奔约三英里外的一片树林，少校的部下紧追不舍。正如这位指挥官所担心的，林中埋伏着大批印第安人。距树林四五百码时，他勒住队伍，令部下下马列阵。他手下还有六七人冲在前面，跟着印第安人朝树林去。这批前出的人临近树林时，遭到一阵猛烈的火力迎击，两人阵亡，一人负伤。印第安人发出可怖的呐喊冲出树林，迅速逼近。他们都骑着马，赤裸到腰部，涂着出战的花纹。他们赶到阵亡士兵的遗体旁，一大群人围拢上去，用枪托砸、用刀戳那无生命的躯体。白人步枪一轮齐射，又击毙两三人；但当这支小小队伍的最后几人登上同伴列阵的山脊时，印第安人已紧逼其后，并包抄了两翼。就在此时，三个离营寻家的人进入视野，当着朋友们的面惨遭屠戮。营部主力本奉命整装待变，但一听到呐喊声，便不再遵令，纷纷急急上马，赶去救援同伴。及见印第安人势大，他们退回林地这边，与印第安人几乎是马鬃相接，翻身跃下马背，抢占了木堡。
+
+渡过罗克河后的第二天傍晚，少校所部行军至凯洛格林地的栅堡扎营。清晨，得知在离林地四五英里处有人见过印第安人的踪迹，遂征召二十五名志愿者外出侦察。人数很快招满，报名者几乎个个是军官——事后证明，收下他们实为不幸。这些志愿者尚未走出营地视野，就看见三个印第安人骑着矮种马，在堡垒与草原上一小片林地之间来回驰骋。侦察队按照各自马速，一前两后地追了上去，印第安人则直奔那片小林地。德门特少校正在营中注视志愿者的动向，一见印第安人的行动，立刻疑心是个圈套，便带一部分人上马，赶去接应。他先派出的那批人已追着那几个印第安人冲出一英里，到了草原深处。少校和他的接应队马匹精良，很快追上那支小队的殿后人员，但另有几人疯狂追赶逃敌，冲得太前，他已来不及赶上。逃奔的印第安人直奔约三英里外的一片树林，少校的部下紧追不舍。正如这位指挥官所担心的，林中埋伏着大批印第安人。距树林四五百码时，他勒住队伍，令部下下马列阵。他手下还有六七人冲在前面，跟着印第安人朝树林去。这批前出的人临近树林时，遭到一阵猛烈的火力迎击，两人阵亡，一人负伤。印第安人发出可怖的呐喊冲出树林，迅速逼近。他们都骑着马，赤裸到腰部，涂着出战的花纹。他们赶到阵亡士兵的遗体旁，一大群人围拢上去，用枪托砸、用刀戳那无生命的躯体。白人步枪一轮齐射，又击毙两三人；但当这支小小队伍的最后几人登上同伴列阵的山脊时，印第安人已紧逼其后，并包抄了两翼。就在此时，三个离营寻马〔原文作 homes，疑为 horses 之讹〕的人进入视野，当着朋友们的面惨遭屠戮。营部主力本奉命整装待变，但一听到呐喊声，便不再遵令，纷纷急急上马，赶去救援同伴。及见印第安人势大，他们退回林地这边，与印第安人几乎是马鬃相接，翻身跃下马背，抢占了木堡。
 
 堡垒受敌最少的一侧有一张工作台；少校把缰绳搭在台上，大多数马都挤聚在台边，仿佛意识到自己的危险。印第安人借着掩体蜂拥到木堡四周；空气中弥漫着不祥的寂静，很快便被白人的步枪声划破。枪法最好、枪械最精的人守在射击孔后，这支小小的守军打得火力十足。印第安人见打不出战果，便转而射击马匹，成功地打死了二十五匹。激战两小时后，他们撤退了，丢下九具尸体在阵地上。这是这场战争中，白人第一次坚守阵地直到援军到来而未后退的一仗。倘若主力在志愿者出营后留在木堡旁的树林里，在印第安人冲上来、尚在开阔草原上时不动声色，本可轻而易举将来敌击退。这正是少校的作战方略，但士兵们被枪声激得兴奋起来，又没有军官节制，便擅自出发，去接应那些暴露在开阔草原上、正没命奔向木堡的同伴。
 
@@ -2501,7 +2513,8 @@ While reciting the incidents of this battle to the author, when writing his auto
 After Dement’s engagement General Posey’s brigade started for Fort Hamilton and remained there a short time. News of Dement’s engagement and march of Posey’s brigade having been received at Dixon’s Ferry, where the two other brigades were stationed, Gen. Alexander, with the 2nd brigade was ordered to cross Rock river and march to Plum river to intercept the Indians, as it was deemed probable that they would make for that point to cross the Mississippi. Gen. Atkinson, with regulars, and Gen. Fry with his brigade, remained at Dixon waiting for news of the route taken by the Indians. Next day Capt. Walker and three Pottowottamie Indians came into Dixon and reported seventy-five Pottowottamies ready to join the army now encamped at Sycamore creek, and they were afraid that Black Hawk and his army was not far off. For their protection, and to await the coming of the balance of the second brigade, Col. Fry, of Henry’s brigade, was sent forward immediately. The next morning Gen. Henry’s brigade moved forward with Gen. Atkinson at the head, intending to march up Rock river, to the Four Lakes, and camped at Stillwell’s battleground the first night and joined Col. Fry and his Pottowottamie Indians on the 29th, and continued their march. On the 30th, when going into camp, they saw signs of Sac Indians, but the sentinels were undisturbed during the night. The next day they saw one Indian, but he was on the other side of Plum river. On the 2nd of July, Major Ewing being in front, spied a fresh trail, and soon after came upon the fresh trail of Black Hawk’s entire force, at a point near Keeshkanawy Lake. Scouts from the battalion came up to Black Hawk’s encampment, from which they had apparently taken their departure a few days before. Here they found five white men’s scalps which had been left hung up to dry. This battalion continued to march around the lake in detachments, one of which found where there had been another encampment, but on returning to camp and comparing notes they began to despair of finding the main body of Black Hawk’s army in that region. On the 5th of July, Gen. Atkinson with his army took a rest. During the day some scouts brought in an old Indian nearly blind and half famished with hunger, whom the Indians had left in their flight. After eating, Gen. Atkinson questioned him closely as to the whereabouts of Black Hawk and his army, but was satisfied from his replies and helpless condition, that he did not know, but on taking up his line of march the near morning, Gen. Atkinson did not leave him as the Indians had done, alone and without any means of subsistence, but left him an abundance of food, and as we afterwards learned, the old man recruited and afterwards got back to his tribe.
 
 ===Chinese===
-德门特少校竟被泰勒上校派往敌境、渡过罗克河，只带着这么一小队志愿兵；而后方却驻扎着大批由合众国正规军官统领的正规军和志愿兵，安然固守于工事之内——这似乎不可思议。依德门特少校之见，黑鹰麾下武士中的善战之辈，参加凯洛格林地这一仗的，比此后整个战争中任何一次列阵迎敌的都多。波西将军本可以轻易地推进到林地便向印第安人进攻，逼其接战，给他们致命一击，但他拒绝这样做；于是战争又拖了约两个月，直到巴德阿克斯之战才告终结——那一仗伊利诺伊部队并未参战。木堡这一仗，白人死四人，印第安人死十一人。白人损失了大部分马匹——印第安人从树林里射击，而那些可怜的牲口正挤作一团团守在木堡四周。
+
+德门特少校竟被泰勒上校派往敌境、渡过罗克河，只带着这么一小队志愿兵；而后方却驻扎着大批由合众国正规军官统领的正规军和志愿兵，安然固守于工事之内——这似乎不可思议。依德门特少校之见，黑鹰麾下武士中的善战之辈，参加凯洛格林地这一仗的，比此后整个战争中任何一次列阵迎敌的都多。波西将军本可以轻易地推进到林地便向印第安人进攻，逼其接战，给他们致命一击，但他拒绝这样做；于是战争又拖了约两个月，直到巴德阿克斯之战才告终结——那一仗伊利诺伊部队并未参战。木堡这一仗，白人死四人，印第安人死十一人。白人损失了大部分马匹——印第安人从树林里射击，而那些可怜的牲口正挤作一团守在木堡四周。
 
 黑鹰虽握有指挥之权，交战期间却留在树林里，从旁督视，以确保他的主要副手——那人的嗓音如号角一般——切实执行他的命令。
 
@@ -2659,7 +2672,8 @@ In order to appease the wrath of these soldiers and prevent some of them being k
 Messrs. James Ryason and Gabriel Shot, both honorable and highly respected Christian gentlemen, are the only survivors of that company now residing in this county.
 
 ===Chinese===
-在取道黄岸——奥夸卡（Oquawka）——开赴「战争之海」的数以百计的部队当中，S·S·菲尔普斯少校（Major S. S. Phelps）对他们良好的军纪与绅士的行止总称许有加，唯有一例除外：麦克多诺县（McDonough county）某连队里的几个人，偏偏在老酋长塔马（Tama）和他的妻子——她素以亲善白人而闻名——过河来为他那一小队人领取口粮的时候来到这里。这些士兵中有几个人把水壶里的酒传得太勤，一见印第安人便起了杀心，不但威胁那印第安人，还威胁收容他的菲少校（Major P.），斥他包庇窝藏。军官们似乎全然管束不住这些人——正当他们叫嚣得最凶、扬言三分钟一到便要动手之际，菲少校和他的一名文书约瑟夫·斯马特先生（Mr. Joseph Smart）端着扳开枪机的步枪站在那里，准备抢先开火；忽听得楼外一名较为安分的士兵喊道：「又开进来一个连队——彼得·巴特勒上尉（Capt. Peter Butler）的，从蒙茅斯（Monmouth）来的」——这些自诩的勇士顿时缩了回去。
+
+在取道黄岸——奥夸卡（Oquawka）——开赴战地〔原文作 sea of war，疑为 seat of war 之讹〕的数以百计的部队当中，S·S·菲尔普斯少校（Major S. S. Phelps）对他们良好的军纪与绅士的行止总称许有加，唯有一例除外：麦克多诺县（McDonough county）某连队里的几个人，偏偏在老酋长塔马（Tama）和他的妻子——她素以亲善白人而闻名——过河来为他那一小队人领取口粮的时候来到这里。这些士兵中有几个人把水壶里的酒传得太勤，一见印第安人便起了杀心，不但威胁那印第安人，还威胁收容他的菲少校（Major P.），斥他包庇窝藏。军官们似乎全然管束不住这些人——正当他们叫嚣得最凶、扬言三分钟一到便要动手之际，菲少校和他的一名文书约瑟夫·斯马特先生（Mr. Joseph Smart）端着扳开枪机的步枪站在那里，准备抢先开火；忽听得楼外一名较为安分的士兵喊道：「又开进来一个连队——彼得·巴特勒上尉（Capt. Peter Butler）的，从蒙茅斯（Monmouth）来的」——这些自诩的勇士顿时缩了回去。
 
 巴上尉（Capt. B.）连队里的一位詹姆斯·赖森先生（Mr. James Ryason）向我们保证，上述情节千真万确；他还说，菲少校和斯马特先生后来正是在这同一批士兵的威胁声中，护送塔马夫妇到河岸边乘独木舟渡河，并端着枪站在那里，随时准备保护这两位印第安人，直到他们走出枪弹射程——斯马特一路放话，谁敢开枪，他就先叫一颗子弹穿过谁的身子。
 
@@ -2693,9 +2707,10 @@ These Indians soon afterwards made their escape, and before the time fixed for t
 > Indictment was returned against the real murderers, Shash-quo-washi, Muck-que-che-qua, Muck-qua-pal-ashah, and Was-a-wau-a-quot, who, “not having the fear of God before their eyes, but being moved and seduced by the instigations of the devil,” killed Wm. Martin. The indictment was drawn by Thomas Ford, States Attorney, and recites that William Martin was shot a little below the shoulder blade. Among the witnesses named were Keokuk and Stabbing Chief. The guilty parties were never arrested, and a *nolle prosequi* was entered at the October term at court, 1835.
 
 ===Chinese===
+
 > 威廉·马丁于 1832 年 8 月 9 日在沃伦县小约克附近被两名印第安人枪杀并剥去头皮。在沃伦县巡回法院十月庭期的报告中，大陪审团陈称：
 
-> 「有六七名印第安人，属基奥卡克所辖索克-福克斯族部众，并未随黑鹰及索克-福克斯族其他酋长踏上征伐之路；他们从密西西比河西岸渡河，进入本州沃伦县有人居住的地带，以最野蛮的方式非法而蓄意地杀害了上述威廉·马丁。上述印第安人的姓名，大陪审团无从知晓。上述印第安人中有两名此前已由其酋长交出，曾在罗克岛的堡垒中被关押一时，但已逃脱，如今逍遥于其本族境内。因上述印第安人姓名不为本陪审团所知，大陪审团现无从提起公诉。但大陪审团建议：应将本报告副本送达本州州长，并请其提请合众国总统，向上述索克-福克斯族索交参与上述谋杀的全部印第安人，使其得依本州法律之权限，以谋杀罪被起诉、惩办。」
+> 「有六七名印第安人，属基奥卡克所辖索克与福克斯族部众，并未随黑鹰及索克与福克斯族其他酋长踏上征伐之路；他们从密西西比河西岸渡河，进入本州沃伦县有人居住的地带，以最野蛮的方式非法而蓄意地杀害了上述威廉·马丁。上述印第安人的姓名，大陪审团无从知晓。上述印第安人中有两名此前已由其酋长交出，曾在罗克岛的堡垒中被关押一时，但已逃脱，如今逍遥于其本族境内。因上述印第安人姓名不为本陪审团所知，大陪审团现无从提起公诉。但大陪审团建议：应将本报告副本送达本州州长，并请其提请合众国总统，向上述索克与福克斯族索交参与上述谋杀的全部印第安人，使其得依本州法律之权限，以谋杀罪被起诉、惩办。」
 
 > 遵照总统的要求，酋长们交出了四名印第安人，其名字连同各自的释义如下：
 
@@ -2805,9 +2820,10 @@ are widely known as the leading manufacturing cities of the great west, with rai
 Rock Island, at that time, was excluded from settlement by the orders of Government, as it had been reserved, on the recommendation of Hon. Lewis Cass, whilst he was in the Senate and Cabinet, as a site for a United States Arsenal and Armory. Fort Armstrong was situated on the lower end of the Island, and was then in command of Col. William Davenport. The Sac and Fox agency (Maj. Davenport, agent,) stood on the bank of the river about half a mile above the Fort; next came the residence and office of Antoine Le Clair, United States Interpreter for the Sam and Foxes, and a little higher up, the residence, storehouse and out buildings of Col. George Davenport, who had by an act of Congress, preempted a claim of two hundred acres of land running across the Island from bank to bank of the river. The Island is about two miles long, and being at the foot of the rapids has the best water power on the river, capable of running a much greater amount of machinery than is at present in operation. The entire Island is now owned and occupied by the Government, (the heirs of Col. Davenport having sold and deeded their interest), and is now used as an
 
 ===Chinese===
+
 作为大西部首屈一指的工业城市广为人知，铁路自此伸展开去，通达两洋；密西西比河虽把它们隔作两岸，一座宏丽的大桥又将它们连为一体，彼此往来之便，更胜于行走于铺石的街道。
 
-罗克岛当年奉政府之命禁止定居——它已依刘易斯·卡斯先生（Hon. Lewis Cass）——他在参议院和内阁任职期间——的举荐，被保留作合众国军械库与兵工厂的所在。阿姆斯特朗堡位于岛的下游一端，当时由威廉·达文波特上校（Col. William Davenport）统辖。索克-福克斯族事务代办处（代办为达文波特少校）设在河岸上、堡垒上游约半英里处；再往上是合众国驻索克-福克斯族译员安托万·勒克莱尔的宅邸与办公处；更往上一点，是乔治·达文波特上校（Col. George Davenport）的住宅、货栈和附属屋舍——他已依国会的一项法令，取得了一片横贯全岛、从河的一岸到另一岸共 200 英亩土地的优先购买权。此岛约两英里长，地处急流滩下端，拥有全河最好的水力，足以带动比现下运转中的机器多得多的机器。全岛如今为政府所有并占用（达文波特上校的继承人已将其权益出售并立契让渡），现用作——
+罗克岛当年奉政府之命禁止定居——它已依刘易斯·卡斯先生（Hon. Lewis Cass）——他在参议院和内阁任职期间——的举荐，被保留作合众国军械库与兵工厂的所在。阿姆斯特朗堡位于岛的下游一端，当时由威廉·达文波特上校（Col. William Davenport）统辖。索克与福克斯族事务代办处（代办为达文波特少校）设在河岸上、堡垒上游约半英里处；再往上是合众国驻索克与福克斯族译员安托万·勒克莱尔的宅邸与办公处；更往上一点，是乔治·达文波特上校（Col. George Davenport）的住宅、货栈和附属屋舍——他已依国会的一项法令，取得了一片横贯全岛、从河的一岸到另一岸共 200 英亩土地的优先购买权。此岛约两英里长，地处急流滩下端，拥有全河最好的水力，足以带动比现下运转中的机器多得多的机器。全岛如今为政府所有并占用（达文波特上校的继承人已将其权益出售并立契让渡），现用作——
 
 ### Armory and Arsenal, / 兵工厂与军械库，
 
@@ -2831,7 +2847,8 @@ At that day the old chief, Keokuk, boasted of having the handsomest site for a b
 A fine canal, running the entire length of the Rapids, from Montrose to Keokuk, has been built by the United States, through which steamboats can now pass at any stage of water﻿—but designed more particularly for low water﻿—so that there is no longer any detention to lighten steamboats over the Rapids.
 
 ===Chinese===
-位于下急流滩的末端，距罗克岛 139 英里，以索克族与福克斯族那位杰出酋长之名为名。1832 年我们初访此地时，河边只有一长排单层的房子，是美国皮毛公司代理人法纳姆上校（Col. Farnham）用作商行和货栈的——那是与索克族和福克斯族贸易的主要集散地；当时两族还是这片土地唯一的主人，也是当地主要的居民，只有少数几个人获准搭起棚屋，在枯水季节栖身——他们受雇为往来河上的汽船引航领水，因为满载的汽船无法越过急流滩。
+
+位于下急流滩的末端，距罗克岛 139 英里，以索克族与福克斯族那位杰出酋长之名为名。1832 年我们初访此地时，河边只有一长排单层的房子，是美国皮毛公司代理人法纳姆上校（Col. Farnham）用作商行和货栈的——那是与索克族和福克斯族贸易的主要集散地；当时两族还是这片土地唯一的主人，也是当地主要的居民，只有少数几个人获准搭起棚屋，在枯水季节栖身——他们受雇为往来河上的汽船卸驳减载，因为满载的汽船无法越过急流滩。
 
 当年，老酋长基奥卡克曾夸口说，他拥有全河所能寻见的最漂亮的大村址；自那时以来，这里已长成一座宏大而雅致的城市，街道宽阔，公共建筑精美，教堂、校舍漂亮，宅邸考究，大型商号、批零店铺与工厂林立，还有一所建筑雅致、蒸蒸日上的医科大学，已成功经营 20 多年。合众国南艾奥瓦联邦地区法院也设在此地。城中好旅馆充足：以帕特森旅馆（Patterson House）为首——那是一座五层高的巨大建筑，历来位列一流——另有若干规模较小但打理得当的旅馆，足以为时常云集此地的成千上万旅客提供充裕的住宿。各专业行当皆有才俊执业，其中不乏名重一方之士。这里有两家日报——*《风城报》（The Gale City）*与*《宪法报》（The Constitution）*，都办得有声有色。
 
@@ -2856,11 +2873,12 @@ It was well known that the Indians had been in the habit, for many years, of vis
 After the departure of our messenger we took a private room to talk over the programme for the meeting, when we suggested that, on assembling, the Major should make a little speech explanatory of his visit, in which he should express sorrow for the hardships it would be to leave their claims, with the hope that the time was not distant when all might lawfully return, etc. The Major said he was not a speechmaker, or a very good talker, but would read the orders sent to him to dispossess them, and see that they crossed the river.
 
 ===Chinese===
+
 战争结束、志愿军遣散之后不久，笔者与二十来名一同打完全场战事的人组建了一家公司，为的是规划兴建迪比克（Dubuque）镇。其中一人——詹姆斯·克雷格上尉（Capt. James Craig）——是测量员出身，便被推举去测设线路、规划镇址。1832 年 9 月中旬，他带着测链员、打桩工等人从加利纳出发（木桩已事先在对岸一座岛上锯好劈好，一应齐备，随取随用），如期完成了测量。临河的街区往后数三四条街的地段均测设完毕，每一块宅地都钉上了界桩；更靠后的地段则只按街区钉桩，未再细分。少数原始业主当即建房入住。其中有朗沃西兄弟几位先生（the Messrs. Langworthy），是有胆识、有干劲的年轻人，先做起了小本杂货生意，向矿工供货。他们坚信拓荒者必将闻风而来，此镇腾飞之日不远，不出几年便会成为人烟稠密之城。矿工和探矿者不久便占据了紧邻一带的地盘，竟有一处圈得的地界内打出了矿脉，就在我们测量的界线之内。
 
 尽人皆知，印第安人多年来习惯到他们国土上的这一地带采取铅产；因此，长期从事铅矿勘探的矿工们便猜想，河的这一侧、迪比克左近也会有铅矿。于是成百上千的人涌向这片新矿区，指望少费力、少花钱便发上横财。然而人人都明白：按照斯科特将军与雷诺兹州长刚刚同索克族和福克斯族缔结的条约，他们无权进入这些土地，因而天天提心吊胆，唯恐被合众国军队驱离。但人数仍在不断增加。终于，那道悬盼已久的命令下来了。罗克岛的印第安事务官达文波特少校（Major Davenport）奉命前往，随行一个步兵连，分乘两条麦基诺舟（Mackinaw boats），由比奇中尉（Lieut. Beach）统领，于 10 月 1 日前后在费弗河（Fever river，即加利纳）口附近登岸。少校带着乔治·达文波特上校写给笔者的一封信来到加利纳，请笔者协助他完成这项棘手的差事。我让人传话给比奇中尉，叫他次日午后之前不要溯河而上，因为矿工们一见到军队，恐怕就难以驾驭了；否则，我向少校保证，他不会遇到任何麻烦。我们随即前往迪比克对岸的一处地方，在渡口船夫那里寻得一个舒适的落脚点；此人颇有影响力，我便向他建议：不妨到对岸迪比克去，派人分赴各处矿营，请全体矿工于次日上午九点与事务官会面，听他陈说事由；同时向他们保证，此行专为和平了结而来，并申明任何人都不应显露违抗政府命令之意。
 
-信使出发后，我们寻了一间静室，商议会议的程序。我们提议：开会时，少校应作一篇简短的致辞，说明来意，其中对众人不得不离开各自地盘的苦处表达惋惜，并期望合法归来之日为期不远，云云。少校说自己不是擅于演说之人，也算不上能言善道，但他会把令他前来收回土地的命令当众宣读，并监督众人渡河西归。
+信使出发后，我们寻了一间静室，商议会议的程序。我们提议：开会时，少校应作一篇简短的致辞，说明来意，其中对众人不得不离开各自地盘的苦处表达惋惜，并期望合法归来之日为期不远，云云。少校说自己不是擅于演说之人，也算不上能言善道，但他会把令他前来收回土地的命令当众宣读，并监督众人渡河东归。
 
 ===Original===
 After some discussion, the writer, at his request, wrote out a short address for the Major, and on going over the next morning, we met some four or five hundred miners at the grocery store, who had assembled to listen to the orders sent for their removal. There being no boards or boxes into which to improvise a stand for the speaker, a whisky-barrel was introduced, from the head of which, after apologizing to the miners for the disagreeable duty that had been placed upon the Major, and in consequence of his suffering from a bad cold, we had taken the stand to read to them his short address, and as most of them had spent the summer in the service of the Government as soldiers in the field, and had been honorably discharged, the Major felt satisfied that there would be no objection manifested by anyone in the large crowd before us to disobey an order from the Government. After the close of the Major’s address, the question was put to vote by raising of hands. There was a general upraising of hands, which was declared to be unanimous for immediate removal. Owing to the good treatment received by the Major, he proposed to treat the entire party, and, to facilitate the matter, buckets of whisky with tin cups were passed around, and after all had partaken they shook hands with the Major and commenced crossing over in flatboats.

@@ -10,19 +10,19 @@ Which is, the Earth or the creatures that move upon it, the more important? This
 One of the great troubles of life is that Reason has taken charge of the administration of Justice, and by mere identification it has achieved the crown and sceptre of its master. But the imperceptible usurpation was recorded, and discriminating minds understand the chasm which still divides the pretender Law from the exiled King. In a like manner, and with feigned humility, the Cold Demon advanced to serve Religion, and by guile and violence usurped her throne; but the pure in heart still fly from the spectre Theology to dance in ecstasy before the starry and eternal goddess. Statecraft, also, that tender Shepherd of the Flocks, has been despoiled of his crook and bell, and wanders in unknown desolation while, beneath the banner of Politics, Reason sits howling over an intellectual chaos.
 
 ===Chinese===
-人生的一大祸患，在于理性篡掌了司法的行政，仅凭一次冒认，它就拿到了主人的冠冕与权杖。可那场不易察觉的篡位早被记录在案，目光敏锐的心智都明白：僭称的「法律」与遭放逐的「国王」之间，至今横着一道鸿沟。同样的手法，又伴着假意的谦卑，「寒冷的魔鬼」（the Cold Demon）趋前伺奉宗教，靠欺诈与强暴篡了她的王位；可心地纯洁的人依旧逃离「神学」这个幽灵，在群星闪烁的永恒女神面前狂喜起舞。还有治国之术，那位羊群的温良牧人，也被夺走了曲柄杖与铃铛，在无人知晓的荒凉里流浪；而在「政治」的旗帜底下，理性正对着一堆理智的乱墟嚎叫。
+人生的一大祸患，在于理性篡掌了司法的行政，仅凭一次冒认，它就拿到了主人的冠冕与权杖。可那场不易察觉的篡位早被记录在案，目光敏锐的心智都明白：僭称的“法律”与遭放逐的“国王”之间，至今横着一道鸿沟。同样的手法，又伴着假意的谦卑，“寒冷的魔鬼”（the Cold Demon）趋前伺奉宗教，靠欺诈与强暴篡了她的王位；可心地纯洁的人依旧逃离“神学”这个幽灵，在群星闪烁的永恒女神面前狂喜起舞。还有治国之术，那位羊群的温良牧人，也被夺走了曲柄杖与铃铛，在无人知晓的荒凉里流浪；而在“政治”的旗帜底下，理性正对着一堆理智的乱墟嚎叫。
 
 ===Original===
 Justice is the maintaining of equilibrium. The blood of Cain must cry, not from the lips of the Avenger, but from the aggrieved Earth herself who demands that atonement shall be made for a disturbance of her consciousness. All justice is, therefore, readjustment. A thwarted consciousness has every right to clamour for assistance, but not for punishment. This latter can only be sought by timorous and egotistic Intellect, which sees the Earth from which it has emerged and into which it must return again in its own despite, and so, being self-centred and envious and a renegade from life, Reason is more cruelly unjust, and more timorous than any other manifestation of the divinely erratic energy—erratic, because, as has been said, “the crooked roads are the roads of genius.” Nature grants to all her creatures an unrestricted liberty, quickened by competitive appetite, to succeed or to fail; save only to Reason, her Demon of Order, which can do neither, and whose wings she has clipped for some reason with which I am not yet acquainted. It may be that an unrestricted mentality would endanger her own intuitive perceptions by shackling all her other organs of perception, or annoy her by vexatious efforts at creative rivalry.
 
 ===Chinese===
-公义就是维持平衡。该隐的血必得哀告——不是从复仇者口中，而是从受害的大地自己口中，她要求为自己意识的扰动得到补偿。所以一切公义都是重新调平。受挫的意识完全有权呼求援助，却无权呼求惩罚。惩罚只能是那怯懦而自私的理智去寻求的东西：理智看见自己从中涌出、又必得违背本愿返回的大地，于是它自我中心、满怀嫉妒、叛离了生命，比神圣而任性的能量任何别的显现都更残酷地不公，也更怯懦——说是任性，因为正如那句话所说：「曲折之路，才是天才之路。」自然赋予她的一切造物一种不受约束的自由，由竞争的食欲催动着，去成功或去失败；唯独对理智，她的秩序之魔，她不肯给：理智既不能成功也不能失败，它的翅膀还被她剪去了，缘由何在，我还不得而知。也许，一种不受约束的心智会锁住她其他一切知觉的器官，从而危及她自己的直觉；也许，它还会以恼人的创造性竞争来搅扰她。
+公义就是维持平衡。该隐的血必得哀告——不是从复仇者口中，而是从受害的大地自己口中，她要求为自己意识的扰动得到补偿。所以一切公义都是重新调平。受挫的意识完全有权呼求援助，却无权呼求惩罚。惩罚只能是那怯懦而自私的理智去寻求的东西：理智看见自己从中涌出、又必得违背本愿返回的大地，于是它自我中心、满怀嫉妒、叛离了生命，比神圣而任性的能量任何别的显现都更残酷地不公，也更怯懦——说是任性，因为正如那句话所说：“曲折之路，才是天才之路。”自然赋予她的一切造物一种不受约束的自由，由竞争的食欲催动着，去成功或去失败；唯独对理智，她的秩序之魔，她不肯给：理智既不能成功也不能失败，它的翅膀还被她剪去了，缘由何在，我还不得而知。也许，一种不受约束的心智会锁住她其他一切知觉的器官，从而危及她自己的直觉；也许，它还会以恼人的创造性竞争来搅扰她。
 
 ===Original===
 It will, therefore, be understood that when the Leprecauns of Gort na Cloca Mora acted in the manner about to be recorded, they were not prompted by any lewd passion for revenge, but were merely striving to reconstruct a rhythm which was their very existence, and which must have been of direct importance to the Earth. Revenge is the vilest passion known to life. It has made Law possible, and by doing so it gave to Intellect the first grip at that universal dominion which is its ambition. A Leprecaun is of more value to the Earth than is a Prime Minister or a stockbroker, because a Leprecaun dances and makes merry, while a Prime Minister knows nothing of these natural virtues—consequently, an injury done to a Leprecaun afflicts the Earth with misery, and justice is, for these reasons, an imperative and momentous necessity.
 
 ===Chinese===
-因此可以明白：戈特纳克洛卡莫拉的矮妖们做出下面将要记下的那些行径时，并不是被什么下贱的复仇欲所驱使，而只是竭力想重建一种节奏——那节奏就是他们的存在本身，而且必定与大地有直接的利害。复仇是生命所知的最卑贱的情欲。它使「法律」成为可能，并由此给了理智第一把抓手，去攫取它觊觎的普世统治。对大地而言，一个矮妖比一位首相或一个股票经纪人更有价值，因为矮妖会跳舞、会作乐，而首相对这些天然的美德一无所知——因此，加于矮妖的伤害必使大地陷于悲苦；正因如此，公义才是紧迫而重大的必需。
+因此可以明白：戈特纳克洛卡莫拉的矮妖们做出下面将要记下的那些行径时，并不是被什么下贱的复仇欲所驱使，而只是竭力想重建一种节奏——那节奏就是他们的存在本身，而且必定与大地有直接的利害。复仇是生命所知的最卑贱的情欲。它使“法律”成为可能，并由此给了理智第一把抓手，去攫取它觊觎的普世统治。对大地而言，一个矮妖比一位首相或一个股票经纪人更有价值，因为矮妖会跳舞、会作乐，而首相对这些天然的美德一无所知——因此，加于矮妖的伤害必使大地陷于悲苦；正因如此，公义才是紧迫而重大的必需。
 
 ===Original===
 A community of Leprecauns without a crock of gold is a blighted and merriless community, and they are certainly justified in seeking sympathy and assistance for the recovery of so essential a treasure. But the steps whereby the Leprecauns of Gort na Cloca Mora sought to regain their property must forever brand their memory with a certain odium. It should be remembered in their favour that they were cunningly and cruelly encompassed. Not only was their gold stolen, but it was buried in such a position as placed it under the protection of their own communal honour, and the household of their enemy was secured against their active and righteous malice, because the Thin Woman of Inis Magrath belonged to the most powerful Shee of Ireland. It is in circumstances such as these that dangerous alliances are made, and, for the first time in history, the elemental beings invoked bourgeois assistance.
@@ -58,13 +58,13 @@ The place where he sat was a raised bank under a hedge, and this place directly 
 “All men are brothers, and it may be that these people are as hungry as I am.”
 
 ===Chinese===
-与安格斯·奥格会面之后，哲学家领受了神的祝福，踏上了归家的路程。走出山洞时，他既不知道自己身在何处，也不知道该向右还是向左。他唯一的向导之念是：来时是上山，那么回家就凭相反的方向，必是下山。于是他把脸朝向山下，起劲地走去。上山路他踏得雄健，下山路他走得心醉。他把嗓音抛给每一阵过路的风。他从遗忘之井里重新拾回了童年爱过的闪亮的字句和快活的调子，一路走着，放声唱个不停。太阳还没有升起，但远处，一片安静的亮光正悄悄爬上天空。天色却已近大亮，夜影只剩薄薄一层轻纱，一片沉静不动的安宁，从灰色的天空笼到低语的大地。鸟儿已开始蠢动，却还不曾歌唱。不时有一只孤鸟振翅划过寒气；但多半的鸟儿还在摇曳的巢里、在蕨丛下、在丛生的草窠里挤得更紧。这边一声细弱的啁啾，响起又止。稍远处一个惺忪的声音叫了声「唧唧」，又缩回翅膀的暖意里。连蚱蜢也缄默着。夜里巡游的生灵已经回到巢穴，正收拾各自的门庭；属于白昼的那些，则把安逸再搂紧一分钟。随后，第一道平直的光束像一位温柔的天使，踏上山顶。那纤细的光辉亮起来，渐渐强了。灰纱褪尽了。鸟儿从巢里一跃而起。蚱蜢醒来，霎时忙碌。叫声唤着叫声，没有停歇；不时有一支歌颤响几个开阔的瞬间。但多半还是叽叽喳喳——它们腾起、俯冲、掠过，只只都急着赶自己的早饭。
+与安格斯·奥格会面之后，哲学家领受了神的祝福，踏上了归家的路程。走出山洞时，他既不知道自己身在何处，也不知道该向右还是向左。他唯一的向导之念是：来时是上山，那么回家就凭相反的方向，必是下山。于是他把脸朝向山下，起劲地走去。上山路他踏得雄健，下山路他走得心醉。他把嗓音抛给每一阵过路的风。他从遗忘之井里重新拾回了童年爱过的闪亮的字句和快活的调子，一路走着，放声唱个不停。太阳还没有升起，但远处，一片安静的亮光正悄悄爬上天空。天色却已近大亮，夜影只剩薄薄一层轻纱，一片沉静不动的安宁，从灰色的天空笼到低语的大地。鸟儿已开始蠢动，却还不曾歌唱。不时有一只孤鸟振翅划过寒气；但多半的鸟儿还在摇曳的巢里、在蕨丛下、在丛生的草窠里挤得更紧。这边一声细弱的啁啾，响起又止。稍远处一个惺忪的声音叫了声“唧唧”，又缩回翅膀的暖意里。连蚱蜢也缄默着。夜里巡游的生灵已经回到巢穴，正收拾各自的门庭；属于白昼的那些，则把安逸再搂紧一分钟。随后，第一道平直的光束像一位温柔的天使，踏上山顶。那纤细的光辉亮起来，渐渐强了。灰纱褪尽了。鸟儿从巢里一跃而起。蚱蜢醒来，霎时忙碌。叫声唤着叫声，没有停歇；不时有一支歌颤响几个开阔的瞬间。但多半还是叽叽喳喳——它们腾起、俯冲、掠过，只只都急着赶自己的早饭。
 
 哲学家把手伸进褡裢，摸到饼最后的一点碎块；手一触到食物，一阵狂烈的饥饿便攫住了他，他当场坐下，准备开吃。
 
 他坐的地方是树篱下一道高起的土坡，正对着一扇通向大片田野的笨重木门。哲学家坐定后，抬眼透过大门望见一小队人走近了。四男三女，每人都提着一只铁皮桶。哲学家叹了口气，把饼放回褡裢，说道：
 
-「四海之内皆兄弟，说不定这些人跟我一样饿呢。」
+“四海之内皆兄弟，说不定这些人跟我一样饿呢。”
 
 ===Original===
 In a short time the strangers came near. The foremost of them was a huge man who was bearded to the eyelids and who moved like a strong wind. He opened the gate by removing a piece of wood wherewith it was jammed, and he and his companions passed through, whereupon he closed the gate and secured it. To this man, as being the eldest, the Philosopher approached.
@@ -94,25 +94,25 @@ He opened the parcel and handed the larger part of its contents to the Philosoph
 ===Chinese===
 不多时，那些陌生人走近了。走在最前的是个大个子，胡子一直长到眼皮边，走动起来像一阵劲风。他抽掉抵住门的木条，推开大门，和同伴们走了进去，随后又把门关好拴牢。哲学家朝这人走去，因为他是长者。
 
-「我正要用早饭，」他说，「你们要是饿了，也许愿意跟我一起吃。」
+“我正要用早饭，”他说，“你们要是饿了，也许愿意跟我一起吃。”
 
-「有什么不愿意的，」那人说，「拒绝好意邀请的人是条狗。这是我的三个儿子、三个女儿，我们都很感激您。」
+“有什么不愿意的，”那人说，“拒绝好意邀请的人是条狗。这是我的三个儿子、三个女儿，我们都很感激您。”
 
 说着，他在土坡上坐下，同伴们把铁皮桶放在身后，也一一坐下了。哲学家把饼分成八份，每人分了一份。
 
-「就这么一点，很抱歉。」他说。
+“就这么一点，很抱歉。”他说。
 
-「礼物，」大胡子说，「永远不嫌小。」他斯斯文文地分三口吃完了自己那份——其实他一口就能吞下；他的儿女们也都把各自的一份吃得很仔细。
+“礼物，”大胡子说，“永远不嫌小。”他斯斯文文地分三口吃完了自己那份——其实他一口就能吞下；他的儿女们也都把各自的一份吃得很仔细。
 
-「这饼又好又顶饱，」他吃完说道，「烙得好，分得也好。不过，」他接着说，「我正有个难处，先生，兴许您能给我出个主意？」
+“这饼又好又顶饱，”他吃完说道，“烙得好，分得也好。不过，”他接着说，“我正有个难处，先生，兴许您能给我出个主意？”
 
-「你有什么难处？」哲学家说。
+“你有什么难处？”哲学家说。
 
-「是这样，」那人说，「每天早晨我们出去挤奶，孩子们他们的娘都给每人包一份吃食，好让我们想不饿就不饿。可如今跟您吃了顿好早饭，随身带的这些吃食可怎么处置？带回去还给家里的主妇，她要不高兴的；把吃食扔了，又是罪过。要是这不至于怠慢了您这顿早饭，这几个小子丫头也许能把它们吃掉——您知道的，年轻人不管已经吃了多少，总能再添一口。」
+“是这样，”那人说，“每天早晨我们出去挤奶，孩子们他们的娘都给每人包一份吃食，好让我们想不饿就不饿。可如今跟您吃了顿好早饭，随身带的这些吃食可怎么处置？带回去还给家里的主妇，她要不高兴的；把吃食扔了，又是罪过。要是这不至于怠慢了您这顿早饭，这几个小子丫头也许能把它们吃掉——您知道的，年轻人不管已经吃了多少，总能再添一口。”
 
-「吃了总比糟蹋了好。」哲学家幽幽地说。
+“吃了总比糟蹋了好。”哲学家幽幽地说。
 
-年轻人们从口袋里掏出大包大包的食物，打了开来。大胡子说：「我自己也有一小份，您若肯帮我把它吃了，也不算浪费。」他掏出他那份——比谁的都大一倍。
+年轻人们从口袋里掏出大包大包的食物，打了开来。大胡子说：“我自己也有一小份，您若肯帮我把它吃了，也不算浪费。”他掏出他那份——比谁的都大一倍。
 
 他打开包，把大的一半递给哲学家；又把一只铁皮罐伸进一只奶桶里舀满，也搁在哲学家手边。霎时间，众人都风卷残云地吃了起来。
 
@@ -138,19 +138,19 @@ So the Philosopher shook him by the hand, and he shook the hands of his sons and
 ===Chinese===
 饭罢，哲学家装上烟斗，大胡子和他的三个儿子也各装了一斗。
 
-「先生，」大胡子说，「我很想请教，您怎么这么一大清早就在外头赶路？这个时辰，除了太阳、鸟儿，还有我们这些跟牛打交道的人，没有谁会动身。」
+“先生，”大胡子说，“我很想请教，您怎么这么一大清早就在外头赶路？这个时辰，除了太阳、鸟儿，还有我们这些跟牛打交道的人，没有谁会动身。”
 
-「我乐意奉告，」哲学家说，「只要您肯告诉我您的名字。」
+“我乐意奉告，”哲学家说，“只要您肯告诉我您的名字。”
 
-「我的名字，」大胡子说，「叫麦克·库尔（Mac Cúl）。」
+“我的名字，”大胡子说，“叫麦克·库尔（Mac Cúl）。”
 
-「昨夜，」哲学家说，「我从爱林沉睡者之洞（the Caves of the Sleepers of Erinn）安格斯·奥格的居所回来时，受托向一位名叫麦克·库尔的人传话——马群在睡梦里踏了蹄，沉睡者们翻了身。」
+“昨夜，”哲学家说，“我从爱林沉睡者之洞（the Caves of the Sleepers of Erinn）安格斯·奥格的居所回来时，受托向一位名叫麦克·库尔的人传话——马群在睡梦里踏了蹄，沉睡者们翻了身。”
 
-「先生，」大胡子说，「您的话像音乐一样在我心里震颤，可我的头脑听不懂它们。」
+“先生，”大胡子说，“您的话像音乐一样在我心里震颤，可我的头脑听不懂它们。”
 
-「我已学到，」哲学家说，「心没有听过的，头脑什么也听不见；心今天知道的，头脑明天就会明白。」
+“我已学到，”哲学家说，“心没有听过的，头脑什么也听不见；心今天知道的，头脑明天就会明白。”
 
-「全世界的鸟都在我灵魂里歌唱，」大胡子说，「我祝福您，因为您使我充满了希望和骄傲。」
+“全世界的鸟都在我灵魂里歌唱，”大胡子说，“我祝福您，因为您使我充满了希望和骄傲。”
 
 于是哲学家同他握手，又同他的儿女们握手——他们在父亲温和的吩咐下向哲学家躬身行礼。走出一段路，他回头再望，看见那一家人还站在他离开他们的地方，大胡子正站在大路当中拥抱着他的孩子们。
 
@@ -174,15 +174,15 @@ The girl turned her pale face and stared at him.
 
 哲学家走了很久，觉得有些乏了，便在一棵大树的荫下坐下来歇息。近旁有一座粗糙石头砌的房子。很多年前它是一座城堡，即便如今，虽经岁月与灾殃的缝补，它的正面仍旧好战而阴沉。他坐着的时候，一个年轻女子沿路走来，站住恳切地凝望着这座房子。她的头发黑得像夜，平滑得像止水，可她的脸那样风暴似地向前逼来，连她安静的姿势里也没有一丝安静。过了片刻，哲学家对她开了口。
 
-「姑娘，」他说，「你为什么这样恳切地望着这座房子？」
+“姑娘，”他说，“你为什么这样恳切地望着这座房子？”
 
 姑娘转过来她苍白的脸，盯着他看。
 
-「我没留意您坐在树下。」她说着，慢慢走上前来。
+“我没留意您坐在树下。”她说着，慢慢走上前来。
 
-「坐到我身边来，」哲学家说，「咱们聊聊。你若有什么烦恼，说给我听，也许说着说着，最沉的那一块就化掉了。」
+“坐到我身边来，”哲学家说，“咱们聊聊。你若有什么烦恼，说给我听，也许说着说着，最沉的那一块就化掉了。”
 
-「我很愿意坐在您身边。」姑娘说着坐下了。
+“我很愿意坐在您身边。”姑娘说着坐下了。
 
 ===Original===
 “It is good to talk trouble over,” he continued. “Do you know that talk is a real thing? There is more power in speech than many people conceive. Thoughts come from God, they are born through the marriage of the head and the lungs. The head moulds the thought into the form of words, then it is borne and sounded on the air which has been already in the secret kingdoms of the body, which goes in bearing life and come out freighted with wisdom. For this reason a lie is very terrible, because it is turning mighty and incomprehensible things to base uses, and is burdening the life-giving element with a foul return for its goodness; but those who speak the truth and whose words are the symbols of wisdom and beauty, these purify the whole world and daunt contagion. The only trouble the body can know is disease. All other miseries come from the brain, and, as these belong to thought, they can be driven out by their master as unruly and unpleasant vagabonds; for a mental trouble should be spoken to, confronted, reprimanded and so dismissed. The brain cannot afford to harbour any but pleasant and eager citizens who will do their part in making laughter and holiness for the world, for that is the duty of thought.”
@@ -192,11 +192,11 @@ While the Philosopher spoke the girl had been regarding him steadfastly.
 “Sir,” said she, “we tell our hearts to a young man and our heads to an old man, and when the heart is a fool the head is bound to be a liar. I can tell you the things I know, but how will I tell you the things I feel when I myself do not understand them? If I say these words to you ‘I love a man’ I do not say anything at all, and you do not hear one of the words which my heart is repeating over and over to itself in the silence of my body. Young people are fools in their heads and old people are fools in their hearts, and they can only look at each other and pass by in wonder.”
 
 ===Chinese===
-「把烦恼谈出来是好事，」他接着说，「你可知道，谈话是一件实在的东西？言语里的力量，比许多人想的要大。思想来自上帝，它们诞生于头脑与肺腑的婚配。头脑把思想塑成字句的形状，随后它便承载着、鸣响在空气上——那空气早已到过身体内里的秘密王国，进去时载着生命，出来时满载智慧。因此谎言极其可怕，因为那是把强大而不可解的东西拿去作卑贱的用途，是以污秽回报那赋予生命的元素的善意；可那些讲真话的人，他们的话是智慧与美的象征，他们能净化整个世界，震慑疫疠。身体唯一能有的烦恼是疾病。其余一切苦楚都来自头脑；这些既属于思想，就能被它们的主人像驱逐不守法度的讨厌游民一样驱逐出去；因为心里的烦恼就该对它说话、与它对质、申斥它，然后打发它走。头脑供养不起别的房客，只供养快活而热忱的公民——他们要为世界制造欢笑与神圣尽力，因为那正是思想的职分。」
+“把烦恼谈出来是好事，”他接着说，“你可知道，谈话是一件实在的东西？言语里的力量，比许多人想的要大。思想来自上帝，它们诞生于头脑与肺腑的婚配。头脑把思想塑成字句的形状，随后它便承载着、鸣响在空气上——那空气早已到过身体内里的秘密王国，进去时载着生命，出来时满载智慧。因此谎言极其可怕，因为那是把强大而不可解的东西拿去作卑贱的用途，是以污秽回报那赋予生命的元素的善意；可那些讲真话的人，他们的话是智慧与美的象征，他们能净化整个世界，震慑疫疠。身体唯一能有的烦恼是疾病。其余一切苦楚都来自头脑；这些既属于思想，就能被它们的主人像驱逐不守法度的讨厌游民一样驱逐出去；因为心里的烦恼就该对它说话、与它对质、申斥它，然后打发它走。头脑供养不起别的房客，只供养快活而热忱的公民——他们要为世界制造欢笑与神圣尽力，因为那正是思想的职分。”
 
 哲学家说话的时候，姑娘一直目不转睛地端详着他。
 
-「先生，」她说，「我们把心事讲给年轻男人，把头脑的事讲给年老人；心里糊涂的时候，头脑必得撒谎。我能把我知道的事告诉您，可我连自己都不懂那些我感觉着的事，又怎么告诉您？倘若我对您说『我爱一个男人』，我等于什么也没说；我的心在我身体的静默里一遍又一遍念着的那句话，您一个字也没听见。年轻人头脑是傻子，老年人心里是傻子，他们只能彼此望一望，惊奇怪异地错身而过。」
+“先生，”她说，“我们把心事讲给年轻男人，把头脑的事讲给年老人；心里糊涂的时候，头脑必得撒谎。我能把我知道的事告诉您，可我连自己都不懂那些我感觉着的事，又怎么告诉您？倘若我对您说‘我爱一个男人’，我等于什么也没说；我的心在我身体的静默里一遍又一遍念着的那句话，您一个字也没听见。年轻人头脑是傻子，老年人心里是傻子，他们只能彼此望一望，惊奇怪异地错身而过。”
 
 ===Original===
 “You are wrong,” said the Philosopher. “An old person can take your hand like this and say, ‘May every good thing come to you, my daughter.’ For all trouble there is sympathy, and for love there is memory, and these are the head and the heart talking to each other in quiet friendship. What the heart knows today the head will understand tomorrow, and as the head must be the scholar of the heart it is necessary that our hearts be purified and free from every false thing, else we are tainted beyond personal redemption.”
@@ -220,25 +220,25 @@ The girl laughed, and suddenly her pale face became rosy as the dawn and as radi
 “You are wrong,” she whispered, “because he does love me; but he does not know it yet. He is young and full of fury, and has no time to look at women, but he looked at me. My heart knows it and my head knows it, but I am impatient and yearn for him to look at me again. His heart will remember me tomorrow, and he will come searching for me with prayers and tears, with shouts and threats. I will be very hard to find tomorrow when he holds out his arms to the air and the sky, and is astonished and frightened to find me nowhere. I will hide from him tomorrow, and frown at him when he speaks, and turn aside when he follows me: until the day after tomorrow when he will frighten me with his anger, and hold me with his furious hands, and make me look at him.”
 
 ===Chinese===
-「你错了，」哲学家说，「上了年纪的人可以像这样拉住你的手，说：『愿一切好事都降临你，我的女儿。』一切烦恼都有同情来抚慰，一切爱都有记忆来存留；这便是头脑与心在安静的情谊里彼此交谈。心今天知道的，头脑明天就会明白；头脑既然要做心的学生，我们的心就必须纯净、不受一点虚假的玷染，否则我们便败坏得连自己也救赎不得。」
+“你错了，”哲学家说，“上了年纪的人可以像这样拉住你的手，说：‘愿一切好事都降临你，我的女儿。’一切烦恼都有同情来抚慰，一切爱都有记忆来存留；这便是头脑与心在安静的情谊里彼此交谈。心今天知道的，头脑明天就会明白；头脑既然要做心的学生，我们的心就必须纯净、不受一点虚假的玷染，否则我们便败坏得连自己也救赎不得。”
 
-「先生，」姑娘说，「我知道有两件大傻事——那就是爱与言语：这两样东西一旦给了出去，就再也收不回来；领受的人不见得更富，给出的人却变得又穷又窘。我把我的爱给了一个不想要它的男人。我把爱告诉了他，他却只朝我抬了抬眼皮；这就是我的烦恼。」
+“先生，”姑娘说，“我知道有两件大傻事——那就是爱与言语：这两样东西一旦给了出去，就再也收不回来；领受的人不见得更富，给出的人却变得又穷又窘。我把我的爱给了一个不想要它的男人。我把爱告诉了他，他却只朝我抬了抬眼皮；这就是我的烦恼。”
 
 有那么一刻，哲学家遭了击打似的默默坐着，望着地面。他奇怪地不愿意去看姑娘，尽管觉出她的眼睛定定地盯着自己。可过了一会儿，他还是看了看她，又开口了。
 
-「把礼物送给不知感激的人，既无从辩解，也不必哀伤。你的爱若是高贵的，你为什么作践它？它若是下贱的，那男人拒绝它就拒绝对了。」
+“把礼物送给不知感激的人，既无从辩解，也不必哀伤。你的爱若是高贵的，你为什么作践它？它若是下贱的，那男人拒绝它就拒绝对了。”
 
-「我们爱，就像风吹。」她答道。
+“我们爱，就像风吹。”她答道。
 
-「有一样东西，」哲学家说，「它既是世上最大的，又是世上最小的。」
+“有一样东西，”哲学家说，“它既是世上最大的，又是世上最小的。”
 
-「是什么？」姑娘说。
+“是什么？”姑娘说。
 
-「是骄傲，」他答道，「它住在一座空屋子里。从来不曾被心造访过的头脑，就是骄傲栖身的屋子。亲爱的，你是在错处，并不在爱里。把骄傲那个恶棍赶出去，往头发上插一朵花，重新大大方方地走路吧。」
+“是骄傲，”他答道，“它住在一座空屋子里。从来不曾被心造访过的头脑，就是骄傲栖身的屋子。亲爱的，你是在错处，并不在爱里。把骄傲那个恶棍赶出去，往头发上插一朵花，重新大大方方地走路吧。”
 
 姑娘笑了，她苍白的脸霎时红得像朝霞，亮得、美得像一朵云。她俯身向前，周身漾着暖意与美。
 
-「你错了，」她低声说，「因为他确实爱我；只是他自己还不知道。他年轻，一腔火气，没工夫看女人，可他看了我。我的心知道，我的头也知道；可我不耐烦，巴望他再看我一眼。他的心明天会记起我，他会带着祷告和眼泪、叫喊和威吓来寻我。明天，等他朝空中、朝天上张开手臂，惊惶地发现哪里也找不到我，那时我偏要难找得很。明天我要躲开他，他一说话我就皱眉，他一跟着我我就转身走开——直到后天，他会用他的怒气吓我，用他狂暴的双手抓住我，逼我看他。」
+“你错了，”她低声说，“因为他确实爱我；只是他自己还不知道。他年轻，一腔火气，没工夫看女人，可他看了我。我的心知道，我的头也知道；可我不耐烦，巴望他再看我一眼。他的心明天会记起我，他会带着祷告和眼泪、叫喊和威吓来寻我。明天，等他朝空中、朝天上张开手臂，惊惶地发现哪里也找不到我，那时我偏要难找得很。明天我要躲开他，他一说话我就皱眉，他一跟着我我就转身走开——直到后天，他会用他的怒气吓我，用他狂暴的双手抓住我，逼我看他。”
 
 ===Original===
 Saying this the girl arose and prepared to go away.
@@ -266,25 +266,25 @@ The young man spun around from where he stood, and was by the Philosopher’s si
 ===Chinese===
 说完这话，姑娘站起身，准备离去。
 
-「他就在那座房子里，」她说，「说什么也不能让他看见我在这儿。」
+“他就在那座房子里，”她说，“说什么也不能让他看见我在这儿。”
 
-「你把我全部的时间都耽误了。」哲学家微笑着说。
+“你把我全部的时间都耽误了。”哲学家微笑着说。
 
-「时间不干这个还干什么？」姑娘说着，吻了哲学家，顺着路飞快地跑走了。
+“时间不干这个还干什么？”姑娘说着，吻了哲学家，顺着路飞快地跑走了。
 
 她走了没几分钟，一个男子从那座灰房子里出来，快步穿过草地。走到隔开田野与大路的树篱前，他把双臂往空中一扬，往下一摆，跃过树篱跳到路上。他是个矮小结实的黑发青年，动作又快又突然，仿佛同一瞬里眼睛顾到了四面八方，脚下却又狂暴地只朝自己的方向奔去。
 
 哲学家温和地同他搭话。
 
-「跳得好。」他说。
+“跳得好。”他说。
 
 青年人在原地一个旋转，转眼已到了哲学家身边。
 
-「这对别人来说是跳得好，」他说，「对我只是小小一跳。您满身尘土，先生；您今天一定走了很远的路。」
+“这对别人来说是跳得好，”他说，“对我只是小小一跳。您满身尘土，先生；您今天一定走了很远的路。”
 
-「很远，」哲学家答道，「在这儿坐下吧，朋友，陪我待一会儿。」
+“很远，”哲学家答道，“在这儿坐下吧，朋友，陪我待一会儿。”
 
-「我不喜欢坐下，」青年人说，「但我从不拒绝请求，也从不拒绝友谊。」说着，他一屁股躺在草地上。
+“我不喜欢坐下，”青年人说，“但我从不拒绝请求，也从不拒绝友谊。”说着，他一屁股躺在草地上。
 
 ===Original===
 “Do you work in that big house?” said the Philosopher.
@@ -326,43 +326,43 @@ The young man leaped from the grass.
 “If you listen to your heart,” said the Philosopher, “you will learn every good thing, for the heart is the fountain of wisdom tossing its thoughts up to the brain which gives them form,”—and, so saying, he saluted the youth and went again on his way by the curving road.
 
 ===Chinese===
-「你在那座大房子里做事？」哲学家问。
+“你在那座大房子里做事？”哲学家问。
 
-「是，」他答道，「我替一个肥胖快活的男人驯猎犬，那人满肚子笑，也满肚子无礼。」
+“是，”他答道，“我替一个肥胖快活的男人驯猎犬，那人满肚子笑，也满肚子无礼。”
 
-「我看你不喜欢你的主人。」
+“我看你不喜欢你的主人。”
 
-「请相信，先生，我不喜欢任何主人；对这一个，我是恨。我到他手下做了一个礼拜，他没有一次把我当朋友看上一眼。就在今天，在犬舍里，他从我身边走过，就当我是棵树、是块石头。我差点跳起来掐住他的喉咙，对他说：『畜生，你不同你的同类打招呼吗？』可我只是望着他走远，放他去了——掐死一个胖子，终究是件不愉快的事。」
+“请相信，先生，我不喜欢任何主人；对这一个，我是恨。我到他手下做了一个礼拜，他没有一次把我当朋友看上一眼。就在今天，在犬舍里，他从我身边走过，就当我是棵树、是块石头。我差点跳起来掐住他的喉咙，对他说：‘畜生，你不同你的同类打招呼吗？’可我只是望着他走远，放他去了——掐死一个胖子，终究是件不愉快的事。”
 
-「既然不喜欢主人，何不另找一份差事？」哲学家说。
+“既然不喜欢主人，何不另找一份差事？”哲学家说。
 
-「我正想着呢。我也在想要不要杀了他，还是娶了他的女儿。她本想学她父亲那样从我身边走过，可我不能让女人这样待我：谁都不能。」
+“我正想着呢。我也在想要不要杀了他，还是娶了他的女儿。她本想学她父亲那样从我身边走过，可我不能让女人这样待我：谁都不能。”
 
-「你对她做了什么？」哲学家问。
+“你对她做了什么？”哲学家问。
 
 青年人嘿嘿一笑——
 
-「头一回，我没有看她；第二回她走近我，我把眼光放到别处；第三天，她先开了口，她站着说话，我却越过她的肩膀望向远处。她说她祝我在新家快活，说这话时还把嗓音放得好听；我谢了她，漫不经心地转身走了。」
+“头一回，我没有看她；第二回她走近我，我把眼光放到别处；第三天，她先开了口，她站着说话，我却越过她的肩膀望向远处。她说她祝我在新家快活，说这话时还把嗓音放得好听；我谢了她，漫不经心地转身走了。”
 
-「那姑娘美吗？」哲学家问。
+“那姑娘美吗？”哲学家问。
 
-「不知道，」他答道，「我还没有看过她，虽然现在我到处都看见她。我想，她是个要是娶了她就会惹我恼火的女人。」
+“不知道，”他答道，“我还没有看过她，虽然现在我到处都看见她。我想，她是个要是娶了她就会惹我恼火的女人。”
 
-「你既然没见过她，怎么会这么想？」
+“你既然没见过她，怎么会这么想？”
 
-「她有一双怯生生的脚，」青年人说，「我看了它们一眼，它们就害怕了。——您从哪里来的，先生？」
+“她有一双怯生生的脚，”青年人说，“我看了它们一眼，它们就害怕了。——您从哪里来的，先生？”
 
-「我乐意奉告，」哲学家说，「只要你肯告诉我你的名字。」
+“我乐意奉告，”哲学家说，“只要你肯告诉我你的名字。”
 
-「这好说，」他答道，「我叫麦克库兰（MacCulain）。」
+“这好说，”他答道，“我叫麦克库兰（MacCulain）。”
 
-「昨夜，」哲学家说，「我从爱林沉睡者之洞安格斯·奥格的居所回来时，受托向一位名叫麦克库兰的人传话：马查的灰马（the Grey of Macha）在睡梦里嘶鸣，拉埃格（Laeg）的剑在他翻身时当啷落地。」
+“昨夜，”哲学家说，“我从爱林沉睡者之洞安格斯·奥格的居所回来时，受托向一位名叫麦克库兰的人传话：马查的灰马（the Grey of Macha）在睡梦里嘶鸣，拉埃格（Laeg）的剑在他翻身时当啷落地。”
 
 青年人从草地上跳了起来。
 
-「先生，」他声音发紧地说，「我不懂您的话，可它们使我心里的一只鸟又叫又跳。」
+“先生，”他声音发紧地说，“我不懂您的话，可它们使我心里的一只鸟又叫又跳。”
 
-「你若肯听你的心，」哲学家说，「你就会学到一切好的东西，因为心是智慧的泉，把它的思想抛给头脑，头脑再给它们形状。」说着，他向青年人致意，顺着弯曲的路又上路了。
+“你若肯听你的心，”哲学家说，“你就会学到一切好的东西，因为心是智慧的泉，把它的思想抛给头脑，头脑再给它们形状。”说着，他向青年人致意，顺着弯曲的路又上路了。
 
 ===Original===
 Now the day had advanced, noon was long past, and the strong sunlight blazed ceaselessly on the world. His path was still on the high mountains, running on for a short distance and twisting perpetually to the right hand and to the left. One might scarcely call it a path, it grew so narrow. Sometimes, indeed, it almost ceased to be a path, for the grass had stolen forward inch by inch to cover up the tracks of man. There were no hedges but rough, tumbled ground only, which was patched by trailing bushes and stretched away in mounds and hummocks beyond the far horizon. There was a deep silence everywhere, not painful, for where the sun shines there is no sorrow: the only sound to be heard was the swish of long grasses against his feet as he trod, and the buzz of an occasional bee that came and was gone in an instant.
@@ -400,35 +400,35 @@ The Philosopher instantly sat down, and the boy handed him the parcel. He opened
 ===Chinese===
 这时天已大进，正午早过，强烈的阳光不停地炙照着世界。他的路仍在高山上，短短地伸出去一段，又不停向左向右拧转。那简直算不上是路，它窄得厉害。有时它实在几乎不成其为路了，因为青草一寸一寸地悄悄漫上来，要盖住人的足迹。没有树篱，只有高低翻腾的荒地，匍匐的灌木一簇簇补缀其间，土墩土丘连绵起伏，一直铺到远远的天边。到处是一片深深的寂静，却并不苦楚，因为有太阳的地方就没有哀愁：唯一听得见的，是他行走时长草扫过脚面的沙沙声，和偶尔一只蜜蜂嗡的一声来了又没了。
 
-哲学家饿得很了，四下张望有什么可吃的。「我要是头山羊或者母牛，」他说，「就能吃这草，吃了还长膘。我要是头驴，就能啃遍地都是的硬蓟草；我要是只鸟，就能啄食到处蠢动的无数毛虫和爬虫。可是人守着满地的充裕也不能吃，因为他离开了自然，靠狡诈扭曲的思想过活。」
+哲学家饿得很了，四下张望有什么可吃的。“我要是头山羊或者母牛，”他说，“就能吃这草，吃了还长膘。我要是头驴，就能啃遍地都是的硬蓟草；我要是只鸟，就能啄食到处蠢动的无数毛虫和爬虫。可是人守着满地的充裕也不能吃，因为他离开了自然，靠狡诈扭曲的思想过活。”
 
 正这样说着，他碰巧从地上抬起眼来，远远望见一个孤零零的身影，忽而隐入起伏的地面，忽而又在另一处冒出来。那身影的行动那样古怪、那样没个定准，哲学家费了好大劲才盯住它；实在说，若不是那一位恰好朝他这个方向来，他根本跟不住。走近了他才看清，那是个年少的孩子，正朝着四面八方随处乱跳地舞蹈。一座长满灌木的土墩把他遮了一瞬，下一瞬，两人已面对面站着，彼此对望。静了片刻，那孩子——他约莫十二岁，美得像清晨一样——向哲学家行了礼。
 
-「您迷路了吗，先生？」他说。
+“您迷路了吗，先生？”他说。
 
-「天下的路，」哲学家答道，「都在地上，所以人永远不会迷路——只是我把午饭丢了。」
+“天下的路，”哲学家答道，“都在地上，所以人永远不会迷路——只是我把午饭丢了。”
 
 孩子笑了起来。
 
-「你笑什么，我的孩子？」哲学家说。
+“你笑什么，我的孩子？”哲学家说。
 
-「因为，」他答道，「我正是给您送午饭来的。我还纳闷今天是什么把我引到这个方向来了，我平常更爱往东边走。」
+“因为，”他答道，“我正是给您送午饭来的。我还纳闷今天是什么把我引到这个方向来了，我平常更爱往东边走。”
 
-「你带着我的午饭？」哲学家急切地说。
+“你带着我的午饭？”哲学家急切地说。
 
-「带着呢，」孩子说，「我在家吃了自己的午饭，把您的午饭装进了口袋。我想，」他解释道，「要是走远了，说不定会饿。」
+“带着呢，”孩子说，“我在家吃了自己的午饭，把您的午饭装进了口袋。我想，”他解释道，“要是走远了，说不定会饿。”
 
-「是神指引了你。」哲学家说。
+“是神指引了你。”哲学家说。
 
-「他们常常这样。」孩子说着，从口袋里掏出一个小包。
+“他们常常这样。”孩子说着，从口袋里掏出一个小包。
 
 哲学家当场坐下，孩子把小包递给他。他打开一看，是面包和奶酪。
 
-「这是顿好饭。」他说着吃了起来。
+“这是顿好饭。”他说着吃了起来。
 
-「你也来一块吧，我的孩子？」
+“你也来一块吧，我的孩子？”
 
-「我想要一小块。」孩子说。他在哲学家面前坐下，两人快快活活地一起吃了。
+“我想要一小块。”孩子说。他在哲学家面前坐下，两人快快活活地一起吃了。
 
 ===Original===
 When they had finished the Philosopher praised the gods, and then said, more to himself than to the boy:
@@ -488,57 +488,57 @@ The Philosopher continued:
 ===Chinese===
 吃完，哲学家赞美了众神，随后与其说对孩子、不如说对自己说道：
 
-「要是再有一小口水喝，我就别无所求了。」
+“要是再有一小口水喝，我就别无所求了。”
 
-「离这儿四步有一条溪，」同伴说，「我用帽子给你舀水来。」他一跃而去。
+“离这儿四步有一条溪，”同伴说，“我用帽子给你舀水来。”他一跃而去。
 
 不多时他捧着帽子小心翼翼地回来了，哲学家接过来，喝了那水。
 
-「这世上我再无所求了，」他说，「只想同你说说话。太阳照着，风很和畅，草也柔软。再坐到我身边来一会儿吧。」
+“这世上我再无所求了，”他说，“只想同你说说话。太阳照着，风很和畅，草也柔软。再坐到我身边来一会儿吧。”
 
 于是孩子坐下，哲学家点起烟斗。
 
-「你住得远吗？」他说。
+“你住得远吗？”他说。
 
-「不远，」孩子说，「您要是有一棵树那么高，从这儿就望得见我母亲的房子；就算站在地上，您也看得见那边有一缕烟的影子，飘在我们小屋的上头。」
+“不远，”孩子说，“您要是有一棵树那么高，从这儿就望得见我母亲的房子；就算站在地上，您也看得见那边有一缕烟的影子，飘在我们小屋的上头。”
 
 哲学家望了望，可什么也看不见。
 
-「我的眼睛不如你的好，」他说，「因为我老了。」
+“我的眼睛不如你的好，”他说，“因为我老了。”
 
-「老了是什么滋味？」孩子问。
+“老了是什么滋味？”孩子问。
 
-「觉得僵了。」哲学家说。
+“觉得僵了。”哲学家说。
 
-「就这些？」孩子说。
+“就这些？”孩子说。
 
-「不知道，」哲学家默了片刻答道，「你能告诉我，年轻看上去是什么样子吗？」
+“不知道，”哲学家默了片刻答道，“你能告诉我，年轻看上去是什么样子吗？”
 
-「怎么不能。」孩子说。随后一丝困惑掠过他的脸，他接着说：「我想我说不上来。」
+“怎么不能。”孩子说。随后一丝困惑掠过他的脸，他接着说：“我想我说不上来。”
 
-「年轻人，」哲学家说，「不知道老是什么；老年人，忘了年轻是什么。等你开始变老，要常常深念你的青春，因为没有记忆的老年是一场虚掷的人生，而值得记起的，只有我们的童年。我来讲讲老和年轻的几样分别，然后你可以问我问题，咱们把这桩事的两面都弄清楚。第一，老年人比孩子疲得快。」
+“年轻人，”哲学家说，“不知道老是什么；老年人，忘了年轻是什么。等你开始变老，要常常深念你的青春，因为没有记忆的老年是一场虚掷的人生，而值得记起的，只有我们的童年。我来讲讲老和年轻的几样分别，然后你可以问我问题，咱们把这桩事的两面都弄清楚。第一，老年人比孩子疲得快。”
 
 孩子想了一会儿，答道：
 
-「这不算大分别，孩子也确实很累的。」
+“这不算大分别，孩子也确实很累的。”
 
 哲学家接着说：
 
-「老年人不像孩子那样常常想吃。」
+“老年人不像孩子那样常常想吃。”
 
-「这也不算大分别，」孩子答道，「因为两个都吃。告诉我大的分别。」
+“这也不算大分别，”孩子答道，“因为两个都吃。告诉我大的分别。”
 
-「我不知道，我的孩子；可我一向觉得有个大分别。也许，是老年人记得许多孩子连猜也猜不着的事。」
+“我不知道，我的孩子；可我一向觉得有个大分别。也许，是老年人记得许多孩子连猜也猜不着的事。”
 
-「可两个都有记忆，」孩子笑着说，「所以不算大分别。」
+“可两个都有记忆，”孩子笑着说，“所以不算大分别。”
 
-「这话对，」哲学家说，「也许终究没有那么多分别。告诉我你做的事，咱们看看我还能不能做。」
+“这话对，”哲学家说，“也许终究没有那么多分别。告诉我你做的事，咱们看看我还能不能做。”
 
-「可我不知道我做什么。」他答道。
+“可我不知道我做什么。”他答道。
 
-「你做的事你一定知道，」哲学家说，「只是未必知道怎么把它们排个次序。凡属考核，大麻烦就在于不知从哪儿开头；可万事总有两处可以着手——就是开头和结尾。从这两点上随便哪一点，都能望见全程。那咱们就从你今天早晨做的事开头。」
+“你做的事你一定知道，”哲学家说，“只是未必知道怎么把它们排个次序。凡属考核，大麻烦就在于不知从哪儿开头；可万事总有两处可以着手——就是开头和结尾。从这两点上随便哪一点，都能望见全程。那咱们就从你今天早晨做的事开头。”
 
-「这样我很满意。」孩子说。
+“这样我很满意。”孩子说。
 
 ===Original===
 The Philosopher then continued:
@@ -596,55 +596,55 @@ The boy regarded him steadfastly.
 ===Chinese===
 哲学家接着说：
 
-「今天早晨你醒来出了门，头一件事做的是什么？」
+“今天早晨你醒来出了门，头一件事做的是什么？”
 
 孩子想了想——
 
-「我出了门，然后捡起一块石头，使劲往田里扔，扔得越远越好。」
+“我出了门，然后捡起一块石头，使劲往田里扔，扔得越远越好。”
 
-「然后呢？」哲学家说。
+“然后呢？”哲学家说。
 
-「然后我就追那块石头，看能不能赶在它落地前追上它。」
+“然后我就追那块石头，看能不能赶在它落地前追上它。”
 
-「唔。」哲学家说。
+“唔。”哲学家说。
 
-「我跑得太快，一个跟头栽进草里。」
+“我跑得太快，一个跟头栽进草里。”
 
-「那之后你做了什么？」
+“那之后你做了什么？”
 
-「我就躺在摔倒的地方，双手拔了一把一把的草，扔在自己背上。」
+“我就躺在摔倒的地方，双手拔了一把一把的草，扔在自己背上。”
 
-「然后你起来了吗？」
+“然后你起来了吗？”
 
-「没有，我把脸埋进草里，嘴贴着地喊了好一阵，然后坐起来，很久很久没动。」
+“没有，我把脸埋进草里，嘴贴着地喊了好一阵，然后坐起来，很久很久没动。”
 
-「你在想事情？」哲学家说。
+“你在想事情？”哲学家说。
 
-「没有，我什么也没想，什么也没做。」
+“没有，我什么也没想，什么也没做。”
 
-「你做这些事是为什么？」哲学家说。
+“你做这些事是为什么？”哲学家说。
 
-「什么也不为。」孩子说。
+“什么也不为。”孩子说。
 
-「这就对啦，」哲学家得意地说，「这就是老年和年轻的分别。孩子做事什么也不为，老年人做事总要有个为什么。我疑心，我们是不是就因为凡事都要个为什么、不凭本能，才变老的？」
+“这就对啦，”哲学家得意地说，“这就是老年和年轻的分别。孩子做事什么也不为，老年人做事总要有个为什么。我疑心，我们是不是就因为凡事都要个为什么、不凭本能，才变老的？”
 
-「不知道，」孩子说，「样样都会老的。——您今天走了很远吗，先生？」
+“不知道，”孩子说，“样样都会老的。——您今天走了很远吗，先生？”
 
-「你告诉我你的名字，我就告诉你。」
+“你告诉我你的名字，我就告诉你。”
 
-「我的名字，」孩子说，「叫麦克库辛（MacCushin）。」
+“我的名字，”孩子说，“叫麦克库辛（MacCushin）。”
 
-「昨夜，」哲学家说，「我从沉睡者之洞安格斯·奥格的居所回来时，受托向一位名叫麦克库辛的人传话：安格斯·奥格和他的妻子卡蒂琳将得一个儿子，爱林的沉睡者们已在睡梦里翻了身。」
+“昨夜，”哲学家说，“我从沉睡者之洞安格斯·奥格的居所回来时，受托向一位名叫麦克库辛的人传话：安格斯·奥格和他的妻子卡蒂琳将得一个儿子，爱林的沉睡者们已在睡梦里翻了身。”
 
 孩子定定地望着他。
 
-「我知道，」他说，「安格斯·奥格为什么给我送这个口信。他要我给爱林的人民作一首诗，好教沉睡者们起身时，迎接他们的是朋友。」
+“我知道，”他说，“安格斯·奥格为什么给我送这个口信。他要我给爱林的人民作一首诗，好教沉睡者们起身时，迎接他们的是朋友。”
 
-「沉睡者们已经起身了，」哲学家说，「他们就在我们四下里。他们如今正走着路，只是忘了自己的名字和名字的含义。你要把他们的名字和他们的世系告诉他们，因为我已经老了，我的事做完了。」
+“沉睡者们已经起身了，”哲学家说，“他们就在我们四下里。他们如今正走着路，只是忘了自己的名字和名字的含义。你要把他们的名字和他们的世系告诉他们，因为我已经老了，我的事做完了。”
 
-「有一天我要作一首诗，」孩子说，「人人听见了都要欢呼。」
+“有一天我要作一首诗，”孩子说，“人人听见了都要欢呼。”
 
-「上帝与你同在，我的孩子。」哲学家说着，拥抱了孩子，继续赶路。
+“上帝与你同在，我的孩子。”哲学家说着，拥抱了孩子，继续赶路。
 
 ===Original===
 About half an hour’s easy travelling brought him to a point from which he could see far down below to the pine trees of Coille Doraca. The shadowy evening had crept over the world ere he reached the wood, and when he entered the little house the darkness had already descended.
@@ -662,7 +662,7 @@ But while the Philosopher was embracing Seumas and Brigid Beg, the door was sudd
 
 伊尼斯马格拉的瘦女人在门口迎住他，正要为他的久出恶语相加，哲学家却带着久违的温柔吻了她，对她说话又是那样温和，先使惊异锁住了她的舌头，随后又使欢喜把它放开，朝一个久已生疏的方向滔滔而去。
 
-「妻子，」哲学家说，「又见到你善良的脸，我说不出有多么欢喜。」
+“妻子，”哲学家说，“又见到你善良的脸，我说不出有多么欢喜。”
 
 瘦女人起初答不上这句话，只以难以置信的麻利坐上一锅燕麦糊、烙起一张饼、又试着烤土豆。过了一会儿她放声哭了，宣告这世界上再没有人比得上她丈夫的俊美和良善，又说自己是个有罪的人，配不上众神的恩慈，也配不上这样的伴侣。
 

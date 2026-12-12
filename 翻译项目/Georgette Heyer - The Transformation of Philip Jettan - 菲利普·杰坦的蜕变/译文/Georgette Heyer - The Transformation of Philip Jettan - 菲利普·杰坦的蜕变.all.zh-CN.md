@@ -1,4 +1,4 @@
-## I / 一
+## I / 第一章
 
 ===Original===
 The House of Jettan
@@ -16,13 +16,14 @@ The neighbours laughed behind their hands at old Tom’s childishness. They dubb
 Tom Jettan was busy thinking out a suitable name for his home when the countryside’s nickname came to his ears. He was not without humour in spite of his vanity, and when the sobriquet had sunk into his brain, he chuckled deep in his chest, and slapped his knee in appreciation. Not a month later the neighbours were horrified to find, cunningly inserted in the wrought-iron gates of the white house, a gilded scroll bearing the legend, “Jettan’s Pride.” No little apprehension was felt amongst them at having their secret joke thus discovered and utilised, and those who next waited on Tom did so with an air of ashamed nervousness. But Tom soon made it clear that, far from being offended, he was grateful to them for finding an appropriate name for his home.
 
 ===Chinese===
+
 若是在苏塞克斯（Sussex）的唐斯丘陵间寻访，在米德赫斯特（Midhurst）与布赖特赫尔姆斯通（Brighthelmstone，即今布莱顿）之间某处，稍稍偏向内陆，安然隐在两道波浪般起伏的冈峦之间，你便会找到小费蒂尔迪安（Little Fittledean）村——曾有三位绅士环绕着这村子建起自家的宅邸。一位选中村北，在半英里外唐斯山的坡上，此人是温顿（Winton）先生，一个没有妻室的乏味人，却有一双儿女：詹姆斯（James）与珍妮弗（Jennifer）。第二位把宅子建在村西，离伦敦大道和大费蒂尔迪安（Great Fittledean）不远，此人是托马斯·杰坦爵士（Sir Thomas Jettan）。他选址选得用心：傍着一座树林，又照荷兰式样辟出花园。那是上个世纪查理二世当政时的旧事了；当年那座白得刺眼的建筑，赤裸裸、直挺挺地戳在林木之间，张扬刺目，如今约七十年过去，已出落成一处宜人的宅邸，爬藤低垂，岁月流转反倒给它添了温厚。建宅的那位杰坦对这座房子得意得无以复加，没有一天不在园中昂首踱步，从上百个不同的制高点，把那具赤裸的楼体端详个遍。这宅子将做杰坦家晚年的乡居，他们看待它，几乎要同看待自己的儿女一样。它永不准变卖，要父传子、子传孙，绵延无数世代；它也万万不能落到女性继承人手里——哪怕血脉再嫡亲也不行——因为老汤姆认定，杰坦（Jettan）这个姓氏必须永远与这座宅子相连。
 
 老汤姆把这些主张向全乡广为宣讲。他的朋友故旧，个个被领去参观那座白房子，听他讲房主昔年的荒唐行径与今日的贤德——这贤德，他向众人保证，全拜拥有如此美好的家业所赐。他再也不去过祖祖辈辈都追逐过的那种蝴蝶般轻狂的日子了。这座房子是他的锚、他的寄托；他要把两个儿子抚养成人，教他们敬重此宅，说不定，那条认定杰坦家人人骨子里都是浪荡儿的家传定论，到头来竟能就此打破。
 
-乡邻们背地里掩着嘴，笑老汤姆的孩子气。他们拿这宅子打趣，善意地给那座至今未起名字的房子起了个诨名——「汤姆之傲」（Tom’s Pride）。
+乡邻们背地里掩着嘴，笑老汤姆的孩子气。他们拿这宅子打趣，善意地给那座至今未起名字的房子起了个诨名——“汤姆之傲”（Tom’s Pride）。
 
-汤姆·杰坦正忙着替他的宅子想一个合适的名字，偏偏这时乡邻起的诨名传进了他的耳朵。他虽虚荣，倒也不乏幽默。这个诨名一经钻进脑子，他便从胸腔深处呵呵笑出声来，一巴掌拍在膝盖上，大为称赏。不出一个月，乡邻们惊愕地发现，那白宅的锻铁大门上，巧妙地嵌着一面镀金卷轴，上题「杰坦之傲」（Jettan’s Pride）几个字。自己私下的玩笑竟这样被人识破并加以利用，众人不由得颇为惶恐；下一拨来拜访汤姆的人，个个带着几分羞惭不安的神气。可汤姆很快便让大家明白：他非但不恼，反倒感激他们替他的宅子找到了一个合适的名字。
+汤姆·杰坦正忙着替他的宅子想一个合适的名字，偏偏这时乡邻起的诨名传进了他的耳朵。他虽虚荣，倒也不乏幽默。这个诨名一经钻进脑子，他便从胸腔深处呵呵笑出声来，一巴掌拍在膝盖上，大为称赏。不出一个月，乡邻们惊愕地发现，那白宅的锻铁大门上，巧妙地嵌着一面镀金卷轴，上题“杰坦之傲”（Jettan’s Pride）几个字。自己私下的玩笑竟这样被人识破并加以利用，众人不由得颇为惶恐；下一拨来拜访汤姆的人，个个带着几分羞惭不安的神气。可汤姆很快便让大家明白：他非但不恼，反倒感激他们替他的宅子找到了一个合适的名字。
 
 ===Original===
 His hopeful prophecy concerning the breaking of tradition was not realised in either of his sons. The elder, Maurice, sowed all the wild oats of which he was capable before taking up his abode at the Pride; the other, Thomas, never ceased sowing wild oats, and showed no love for the house whatsoever.
@@ -52,17 +53,18 @@ At that Tom burst out laughing, but checked himself hurriedly as he met his brot
 “God save us, and the old gentleman but three days dead! Not that I meant any disrespect, y’know. Faith, the old man ’ud be the first to laugh with me, stap me if he wouldn’t!” He stifled another laugh, and shrugged his shoulders. “Or he would before he went crazy-pious over this devilish great barn of a house. You’ll never have the money to keep it, Maurry,” he added cheerfully, “let alone a wife.”
 
 ===Chinese===
-「我偏不娶，老兄！老头子准是脑筋糊涂了，才会指望一个杰坦家的人住进这个坑里！我明明白白告诉你，莫里斯，我才不要这地方。你才是长子，你必得担起那——那副担子！」话音未落他自己先咯咯笑了起来，他本来就是个积习难改的活宝。
 
-「我自然会住在这儿，」莫里斯答道，「一年住三个月，另外九个月——不住在这儿。谁拦得住我？」
+“我偏不娶，老兄！老头子准是脑筋糊涂了，才会指望一个杰坦家的人住进这个坑里！我明明白白告诉你，莫里斯，我才不要这地方。你才是长子，你必得担起那——那副担子！”话音未落他自己先咯咯笑了起来，他本来就是个积习难改的活宝。
 
-「遗嘱准许你这样？」汤姆将信将疑地问。
+“我自然会住在这儿，”莫里斯答道，“一年住三个月，另外九个月——不住在这儿。谁拦得住我？”
 
-「它并没有禁止。我还要娶位太太。」
+“遗嘱准许你这样？”汤姆将信将疑地问。
+
+“它并没有禁止。我还要娶位太太。”
 
 一听这话，汤姆放声大笑，可撞上哥哥责备的眼神，又慌忙收住。
 
-「老天保佑，老爷子去世才三天哪！你可别当我存心不敬。说实在的，老头子头一个会陪我一块儿笑——他要是不笑，天打雷劈！」他憋住又一阵笑，耸了耸肩。「至少，在他对这座大得吓人的谷仓似的宅子虔敬得走火入魔之前，他是会笑的。你压根养不起这宅子，莫里，」他乐呵呵地补上一句，「更别提太太了。」
+“老天保佑，老爷子去世才三天哪！你可别当我存心不敬。说实在的，老头子头一个会陪我一块儿笑——他要是不笑，天打雷劈！”他憋住又一阵笑，耸了耸肩。“至少，在他对这座大得吓人的谷仓似的宅子虔敬得走火入魔之前，他是会笑的。你压根养不起这宅子，莫里，”他乐呵呵地补上一句，“更别提太太了。”
 
 ===Original===
 Maurice twirled his eyeglass, frowning.
@@ -78,17 +80,18 @@ Tom came heavily to his feet. He stared at his brother, round-eyed.
 “Blister me, but I believe the place is turning you like the old gentleman! Now, Maurry, Maurry, stiffen your back, man!”
 
 ===Chinese===
+
 莫里斯捻着他的单眼镜，眉头微蹙。
 
-「家父留下的财产比我预想的还多。」他说。
+“家父留下的财产比我预想的还多。”他说。
 
-「哦，是啊！可玩乐一个礼拜就见底啦！老天爷，莫里，你还指望省着花、攒着过？」
+“哦，是啊！可玩乐一个礼拜就见底啦！老天爷，莫里，你还指望省着花、攒着过？”
 
-「哪里，我指望娶位太太来省着花。其余的事都交给她。」
+“哪里，我指望娶位太太来省着花。其余的事都交给她。”
 
 汤姆笨重地站起身，圆睁着两眼，直瞪着哥哥。
 
-「抽我的筋，这宅子真要把你变成老绅士第二了！喂，莫里，莫里，把腰杆挺直了，老兄！」
+“抽我的筋，这宅子真要把你变成老绅士第二了！喂，莫里，莫里，把腰杆挺直了，老兄！”
 
 ===Original===
 Maurice smiled.
@@ -104,17 +107,18 @@ Maurice looked up quickly.
 “Devilish good of you, Maurry, but I’ll not sponge on you yet. No, don’t start to argue with me, for my head’s not strong enough what with one thing and another. Tell me more of this wife of yours. Who is it to be?”
 
 ===Chinese===
+
 莫里斯微微一笑。
 
-「光一座杰坦之傲，还改造不了我，汤姆。我只是想，这地方实在好，卖掉或抛下都可惜。」
+“光一座杰坦之傲，还改造不了我，汤姆。我只是想，这地方实在好，卖掉或抛下都可惜。”
 
-「我要是能弄到两千几尼，」汤姆说，「谁想要杰坦之傲，只管从我手里拿去！」
+“我要是能弄到两千几尼，”汤姆说，“谁想要杰坦之傲，只管从我手里拿去！”
 
 莫里斯倏地抬头。
 
-「嗳，汤姆，我的东西样样都是你的，这你还不知道？要多少拿多少——两千也行，两万也行。」
+“嗳，汤姆，我的东西样样都是你的，这你还不知道？要多少拿多少——两千也行，两万也行。”
 
-「你真是太好心了，莫里，可我还不想揩你的油。别，别跟我争，我这脑袋经不起事儿，一件事接着一件事，已经够受的了。多说说你那位太太吧。人选定了谁？」
+“你真是太好心了，莫里，可我还不想揩你的油。别，别跟我争，我这脑袋经不起事儿，一件事接着一件事，已经够受的了。多说说你那位太太吧。人选定了谁？”
 
 ===Original===
 “I haven’t decided,” replied Maurice. He yawned slightly. “There are so many to choose from.”
@@ -130,17 +134,18 @@ Maurice shuddered.
 “But she is not﻿—dowerless.”
 
 ===Chinese===
-「还没定。」莫里斯答道，轻轻打了个呵欠，「候选的太多了，挑不过来。」
 
-「可不是——你这勾人的家伙——老实讲，真是这样！露西·法默（Lucy Farmer）你说怎么样？」
+“还没定。”莫里斯答道，轻轻打了个呵欠，“候选的太多了，挑不过来。”
+
+“可不是——你这勾人的家伙——老实讲，真是这样！露西·法默（Lucy Farmer）你说怎么样？”
 
 莫里斯打了个寒噤。
 
-「饶了我吧。我倒考虑过玛丽安娜·坦皮斯特（Marianne Tempest）。」
+“饶了我吧。我倒考虑过玛丽安娜·坦皮斯特（Marianne Tempest）。”
 
-「什么，老卡斯尔希尔（Castlehill）的女儿？不出一个月她就能要了你的命，小伙子。」
+“什么，老卡斯尔希尔（Castlehill）的女儿？不出一个月她就能要了你的命，小伙子。”
 
-「可她并非——没有嫁妆。」
+“可她并非——没有嫁妆。”
 
 ===Original===
 “No. But think of it, Maurry! Think of it! A shrew at twenty!”
@@ -156,17 +161,18 @@ Thomas pulled at his lip, irresolute.
 “No, and marriage is so damned final! ’Tisn’t as though ye could live together for a month or so before ye made up your minds. I doubt the girl would not consent to that.”
 
 ===Chinese===
-「是没有。可你想想吧，莫里！好好想想！二十岁上就当了泼妇！」
 
-「那你觉得简·巴特菲尔德（Jane Butterfield）如何？」
+“是没有。可你想想吧，莫里！好好想想！二十岁上就当了泼妇！”
+
+“那你觉得简·巴特菲尔德（Jane Butterfield）如何？”
 
 托马斯揪着下嘴唇，犹豫不决。
 
-「我不是贬低这姑娘，莫里斯，可是老天！你能跟她一起过日子吗？」
+“我不是贬低这姑娘，莫里斯，可是老天！你能跟她一起过日子吗？”
 
-「这事我没有试验过。」莫里斯答道。
+“这事我没有试验过。”莫里斯答道。
 
-「是啊，何况婚姻这玩意儿该死地一锤定音！又不比你们能先同住个把月、再拿定主意。我看那姑娘也不会点头。」
+“是啊，何况婚姻这玩意儿该死地一锤定音！又不比你们能先同住个把月、再拿定主意。我看那姑娘也不会点头。”
 
 ===Original===
 “And if she did consent, one would not desire to wed her,” remarked Maurice. “A pity. No, I believe I could not live with Jane.”
@@ -182,15 +188,16 @@ Thomas sat down again.
 Maurice’s thin lips twitched responsively.
 
 ===Chinese===
-「她若点了头，人家倒不想娶她了。」莫里斯评了一句，「可惜。不，我看我跟简是过不到一块儿的。」
+
+“她若点了头，人家倒不想娶她了。”莫里斯评了一句，“可惜。不，我看我跟简是过不到一块儿的。”
 
 托马斯重新坐了下来。
 
-「实话说吧，莫里，咱们杰坦家的人，结婚非得为了爱情不可。不管图不图钱，咱们家还没有一个人不是为爱成的婚。」
+“实话说吧，莫里，咱们杰坦家的人，结婚非得为了爱情不可。不管图不图钱，咱们家还没有一个人不是为爱成的婚。”
 
-「这就太不合时兴了。」莫里斯不以为然，「人家结婚图的是便利合适。至于情爱，五十段也使得。」
+“这就太不合时兴了。”莫里斯不以为然，“人家结婚图的是便利合适。至于情爱，五十段也使得。”
 
-「什么！同时来五十段？我看你会觉得稍有不便吧，莫里！老天！光是想想五十段情就——哦，见鬼！三段就够把人逼疯了，不信抽我的筋！」
+“什么！同时来五十段？我看你会觉得稍有不便吧，莫里！老天！光是想想五十段情就——哦，见鬼！三段就够把人逼疯了，不信抽我的筋！”
 
 莫里斯的薄嘴唇应景地抽动了一下。
 
@@ -214,24 +221,24 @@ Thomas had risen again. Now he slipped his arm in his brother’s.
 “If it comes to prevention, old sobersides, I’m game. I’ll make an uproar in the church and carry off the bride. Gad, but ’twould be amusing! Carry off one’s brother’s bride, under his stern nose. Devil take it, Maurry, that’s just what your nose is! I never thought on’t before﻿—stern, grim, old﻿—now, steady, Tom, my boy, or you’ll be laughing again with the old gentleman not yet underground!”
 
 ===Chinese===
-「天哪，才不！五十段情摊在一辈子里，没有一段拴得住你。这才叫福气，汤姆，你这坏东西！」
+
+“天哪，才不！五十段情摊在一辈子里，没有一段拴得住你。这才叫福气，汤姆，你这坏东西！”
 
 托马斯朝他晃起一根饱含智慧的手指，那张胖乎乎的快活脸霎时郑重起来。
 
-「而这五十段里，没有一段是真爱，莫里。她若真是真爱，说老实话，就决不会排在五十分之一的位置上！听我一句劝，小伙子，等着吧。该死，咱们可不能破了家里的传统！
+“而这五十段里，没有一段是真爱，莫里。她若真是真爱，说老实话，就决不会排在五十分之一的位置上！听我一句劝，小伙子，等着吧。该死，咱们可不能破了家里的传统！
 
-「杰坦家训有云：
-少年风流，
-成婚为爱，
-老来持重。
+“少年风流，杰坦家训有云，
 
-「不过『老来持重』这一句灵不灵，我可说不好。也许只有为爱成婚的人，才修得出美德来。反正，第二条你是不敢破的，莫里。」
+成婚为爱，老来持重。
 
-「哦？」莫里斯含笑，「有什么拦得住我？」
+“不过‘老来持重’这一句灵不灵，我可说不好。也许只有为爱成婚的人，才修得出美德来。反正，第二条你是不敢破的，莫里。”
+
+“哦？”莫里斯含笑，“有什么拦得住我？”
 
 托马斯又站了起来，这会儿伸臂挽住了哥哥的胳膊。
 
-「真要论拦人，老古板，我奉陪。我会到教堂里大闹一场，把新娘子抢走。天哪，那才叫有趣！当着自己哥哥那只严厉的鼻子的底下，把他新娘抢走。见鬼，莫里，你那只鼻子可不正是一只这样的鼻子！我从前竟没想过——严厉、冷酷、老气——喂，稳住，汤姆老弟，不然你又要笑了，老爷子可还没入土呢！」
+“真要论拦人，老古板，我奉陪。我会到教堂里大闹一场，把新娘子抢走。天哪，那才叫有趣！当着自己哥哥那只严厉的鼻子的底下，把他新娘抢走。见鬼，莫里，你那只鼻子可不正是一只这样的鼻子！我从前竟没想过——严厉、冷酷、老气——喂，稳住，汤姆老弟，不然你又要笑了，老爷子可还没入土呢！”
 
 ===Original===
 Maurice waited for his brother’s mirth to abate.
@@ -245,15 +252,16 @@ Maurice waited for his brother’s mirth to abate.
 “Then you have fifteen years to run before you need settle down. Take my advice, and wait!”
 
 ===Chinese===
+
 莫里斯等弟弟笑够了。
 
-「可是汤姆，你劝我非爱不婚，说来倒是轻巧！我却非结婚不可，因为你是指望不上的，咱们总得有后嗣。你说说，这可怎么办？」
+“可是汤姆，你劝我非爱不婚，说来倒是轻巧！我却非结婚不可，因为你是指望不上的，咱们总得有后嗣。你说说，这可怎么办？”
 
-「等一等，小伙子，等一等！你还没老到等不起的份上，再候些时日不迟。」
+“等一等，小伙子，等一等！你还没老到等不起的份上，再候些时日不迟。”
 
-「我三十五了，汤姆。」
+“我三十五了，汤姆。”
 
-「那你还有十五年好逍遥，才轮得到安顿下来。听我一句劝——等！」
+“那你还有十五年好逍遥，才轮得到安顿下来。听我一句劝——等！”
 
 ===Original===
 The end of it was that Maurice did wait. For four years he continued to rove through Europe, amusing himself in the usual way of gentlemen of his day, but in 1729 he wrote a long letter from Paris to his brother in London, declaring himself in love, and the lady an angel of goodness, sweetness, amiability, and affection. He said much more in this vein, all of which Tom had to read, yawning and chuckling by turns. The lady was one Maria Marchant. She brought with her a fair dowry and a placid disposition. So Tom wrote off to Maurice at once, congratulating him, and bestowing his blessing on the alliance. He desired his dear old Maurry to quit travelling, and to come home to his affectionate brother Tom.
@@ -305,17 +313,18 @@ Moggat listened in mournful silence. When Tom ceased for want of breath, he bowe
 “I tell you no gentleman would disturb another at this hour! Have done now, Moggat!”
 
 ===Chinese===
-「该死的，见鬼去吧，莫加特！你这是什么意思？我问你，你这是什么意思？人正喝着东西，你倒偷偷摸摸溜进屋来弄出动静！没错，先生！就在我喝东西的时候！让魔鬼把你抓去！听见没有？让魔鬼把你抓去！」
+
+“该死的，见鬼去吧，莫加特！你这是什么意思？我问你，你这是什么意思？人正喝着东西，你倒偷偷摸摸溜进屋来弄出动静！没错，先生！就在我喝东西的时候！让魔鬼把你抓去！听见没有？让魔鬼把你抓去！”
 
 莫加特愁眉苦脸、一言不发地听着。等汤姆气喘吁吁骂不下去了，他躬一躬身，接着往下说，仿佛方才什么事也没发生。
 
-「楼下有位先生，老爷，想跟您说话。」
+“楼下有位先生，老爷，想跟您说话。”
 
-「一位先生？你不知道绅士们没有这个钟点上门的吗，你这木头脑袋的蠢驴？再给我端点巧克力来！」
+“一位先生？你不知道绅士们没有这个钟点上门的吗，你这木头脑袋的蠢驴？再给我端点巧克力来！”
 
-「是，老爷，一位先生。」
+“是，老爷，一位先生。”
 
-「我告诉你，没有哪个绅士会在这个钟点搅扰别人！少啰嗦了，莫加特！」
+“我告诉你，没有哪个绅士会在这个钟点搅扰别人！少啰嗦了，莫加特！”
 
 ===Original===
 “And although I told the gentleman, sir, as how my master was not yet robed and accordingly could not see any visitors, he said it was of no consequence to him whatsoever, and he would be obliged to you to ask him upstairs at once, sir. So I﻿—”
@@ -331,17 +340,18 @@ Moggat sighed in patient resignation.
 “If you will allow me to say so, sir, this gentleman is not a bailiff.”
 
 ===Chinese===
-「老爷，小的虽然对那位先生说了，我们家老爷还没更衣，按说不能见客，可他说这个他全不在乎，还劳烦小的立刻请他上楼来，老爷。所以小的——」
 
-「好个放肆的东西！」汤姆咆哮道，「他叫什么名字？」
+“老爷，小的虽然对那位先生说了，我们家老爷还没更衣，按说不能见客，可他说这个他全不在乎，还劳烦小的立刻请他上楼来，老爷。所以小的——”
 
-「老爷，小的请问那位先生尊姓大名、如何回禀时，他让小的明白，那无关紧要。」
+“好个放肆的东西！”汤姆咆哮道，“他叫什么名字？”
 
-「让魔鬼抓了他！请他出去，莫加特！八成是那些该死的法警里的一个。哎呀，你这蠢货，怎么放他进来的？」
+“老爷，小的请问那位先生尊姓大名、如何回禀时，他让小的明白，那无关紧要。”
+
+“让魔鬼抓了他！请他出去，莫加特！八成是那些该死的法警里的一个。哎呀，你这蠢货，怎么放他进来的？”
 
 莫加特叹了口气，逆来顺受地忍着。
 
-「老爷若容小的多说一句，这位先生不是法警。」
+“老爷若容小的多说一句，这位先生不是法警。”
 
 ===Original===
 “Well, who is he?”
@@ -357,17 +367,18 @@ Tom snatched his nightcap off and threw it at Moggat.
 “Numskull! D’ye think I want a list of his clothes? Show him out, the swarthy rogue! Show him out!”
 
 ===Chinese===
-「那他是谁？」
 
-「小的很遗憾，老爷，小的不知道。」
+“那他是谁？”
 
-「你就是个蠢货！那人什么模样？」
+“小的很遗憾，老爷，小的不知道。”
 
-「那位『先生』」——莫加特把「先生」二字咬得略重了那么一点点——「生得高，老爷，而且——呃——瘦。眉眼略显黝黑。依小的看，他穿得讲究极了，时兴得很：一顶尖沿帽，一件下摆极宽的紫褐色外衣，照法国式样缀着花边，还有——」
+“你就是个蠢货！那人什么模样？”
+
+“那位‘先生’”——莫加特把“先生”二字咬得略重了那么一点点——“生得高，老爷，而且——呃——瘦。眉眼略显黝黑。依小的看，他穿得讲究极了，时兴得很：一顶尖沿帽，一件下摆极宽的紫褐色外衣，照法国式样缀着花边，还有——”
 
 汤姆一把扯下睡帽，朝莫加特掷了过去。
 
-「木头！你以为我要听他衣裳的单子吗？请他出去，那个黑心眼的滑头！请他出去！」
+“木头！你以为我要听他衣裳的单子吗？请他出去，那个黑心眼的滑头！请他出去！”
 
 ===Original===
 Moggat picked up the nightcap, and smoothed it sadly.
@@ -383,15 +394,16 @@ Moggat picked up the nightcap, and smoothed it sadly.
 Moggat bowed again.
 
 ===Chinese===
+
 莫加特捡起睡帽，哀哀地把它捋平。
 
-「那位先生好像急着要见您，老爷。」
+“那位先生好像急着要见您，老爷。”
 
-「可不是！想上门讨债呗，这无赖！我还不知道！又是吓唬又是——」
+“可不是！想上门讨债呗，这无赖！我还不知道！又是吓唬又是——”
 
-「不是的，老爷。」莫加特斩钉截铁地说，「小的不能昧着良心说那位先生吓唬人。说实在的，老爷，小的斗胆觉得，他是位少见的安静、冷静的先生。说话细声细气，老爷——哦，细声细气极了！」
+“不是的，老爷。”莫加特斩钉截铁地说，“小的不能昧着良心说那位先生吓唬人。说实在的，老爷，小的斗胆觉得，他是位少见的安静、冷静的先生。说话细声细气，老爷——哦，细声细气极了！”
 
-「把他打发走！」汤姆嚷道，「告诉你，我不在这个钟点受搅扰！说不定我还在睡觉呢，该死！叫那家伙挑个体面的时辰再来——别一大清早！行了，别跟我辩，莫加特！我告诉你，就是我亲兄弟本人来，我也不见！」
+“把他打发走！”汤姆嚷道，“告诉你，我不在这个钟点受搅扰！说不定我还在睡觉呢，该死！叫那家伙挑个体面的时辰再来——别一大清早！行了，别跟我辩，莫加特！我告诉你，就是我亲兄弟本人来，我也不见！”
 
 莫加特又躬了躬身。
 
@@ -409,17 +421,18 @@ Tom jumped as though he had been shot.
 “What? My brother? What d’ye mean? My brother?”
 
 ===Chinese===
-「小的这就去禀告那位先生，老爷。」
+
+“小的这就去禀告那位先生，老爷。”
 
 莫加特退出房门后，汤姆往椅背上一靠，拾起一封信来。不出五分钟，门又吱呀一响。汤姆回头，莫加特已到了他肘边。
 
-「嗯？你要干什么？」
+“嗯？你要干什么？”
 
-「禀老爷，那位先生说他就是您的兄弟。」莫加特轻声说。
+“禀老爷，那位先生说他就是您的兄弟。”莫加特轻声说。
 
 汤姆像中了枪似的跳了起来。
 
-「什么？我兄弟？你什么意思？我兄弟？」
+“什么？我兄弟？你什么意思？我兄弟？”
 
 ===Original===
 “Sir Maurice, sir.”
@@ -435,15 +448,16 @@ Sir Maurice was standing by the window in the library, drumming his fingers on t
 Thomas hopped across the room and seized both Maurice’s long, thin hands in his plump, chubby ones.
 
 ===Chinese===
-「莫里斯爵士，老爷。」
+
+“莫里斯爵士，老爷。”
 
 汤姆腾地跳起，一把抓过假发，歪歪斜斜往头上一扣。
 
-「活见鬼！莫里！喂，你这个疯头疯脑的木头疙瘩！竟敢让我兄弟在楼下干等？我问你，你敢？」他把晨袍裹得比先前更紧，一头冲出房门，奔下楼梯，直奔莫里斯等候的地方。
+“活见鬼！莫里！喂，你这个疯头疯脑的木头疙瘩！竟敢让我兄弟在楼下干等？我问你，你敢？”他把晨袍裹得比先前更紧，一头冲出房门，奔下楼梯，直奔莫里斯等候的地方。
 
 莫里斯爵士正站在书房窗前，手指敲着窗台。听见弟弟风风火火地闯进来，他转过身，鞠了一躬。
 
-「多好的欢迎啊，汤姆！『叫他挑个体面的时辰再来——就是亲兄弟本人来，我也不见』——真是的！」
+“多好的欢迎啊，汤姆！‘叫他挑个体面的时辰再来——就是亲兄弟本人来，我也不见’——真是的！”
 
 托马斯蹦跳着穿过房间，用自己胖乎乎的双手握住莫里斯那双瘦长的手。
 
@@ -461,15 +475,16 @@ Maurice leaned back, crossing his legs. A little smile flickered across his mout
 For a moment Tom stared at him.
 
 ===Chinese===
-「亲爱的莫里！亲爱的老伙计！我哪想到是你呀！我那蠢仆——唉，罢了！你什么时候到的英国？」
 
-「一礼拜前。我一直待在杰坦之傲。」
+“亲爱的莫里！亲爱的老伙计！我哪想到是你呀！我那蠢仆——唉，罢了！你什么时候到的英国？”
 
-「一礼拜？你这家伙搞什么鬼，拖到这会儿才来找我？」他一面说，一面把莫里斯按进椅子里，自己在他对面坐下，满脸放光。
+“一礼拜前。我一直待在杰坦之傲。”
+
+“一礼拜？你这家伙搞什么鬼，拖到这会儿才来找我？”他一面说，一面把莫里斯按进椅子里，自己在他对面坐下，满脸放光。
 
 莫里斯向后靠着，跷起了腿。一丝笑意掠过嘴角，可他回答时神色郑重。
 
-「我得先看着太太在新家安顿妥当。」他说。
+“我得先看着太太在新家安顿妥当。”他说。
 
 汤姆瞪了他片刻。
 
@@ -487,15 +502,16 @@ For a moment Tom stared at him.
 The grey eyes twinkled.
 
 ===Chinese===
-「太太？乖乖，你可真不耽搁工夫！在哪儿、什么时候娶的这位小姐？」
 
-「三个礼拜前，在巴黎。如今我回国来，是要践行杰坦家训的最后一句。」
+“太太？乖乖，你可真不耽搁工夫！在哪儿、什么时候娶的这位小姐？”
 
-「老天爷开恩！」托马斯脱口喊道，「不会是『老来持重』吧，小伙子！不会是你吧？」
+“三个礼拜前，在巴黎。如今我回国来，是要践行杰坦家训的最后一句。”
 
-「差不多是这么回事。」莫里斯点头道，「等你见了我的太太再说！」
+“老天爷开恩！”托马斯脱口喊道，“不会是‘老来持重’吧，小伙子！不会是你吧？”
 
-「是啊，我等着呢。」汤姆说，「那么如今打算怎么着？当乡下绅士，生上五六个孩子？」
+“差不多是这么回事。”莫里斯点头道，“等你见了我的太太再说！”
+
+“是啊，我等着呢。”汤姆说，“那么如今打算怎么着？当乡下绅士，生上五六个孩子？”
 
 那双灰眼睛炯炯一亮。
 
@@ -513,17 +529,18 @@ Maurice flushed slightly and smiled.
 “Maria, then. She is a very﻿—sweet, delicate lady.”
 
 ===Chinese===
-「汤姆，请你说话别这么粗俗。」
 
-「粗俗？*粗俗？*天哪，莫里斯，你是怎么了？」
+“汤姆，请你说话别这么粗俗。”
 
-「我是个有家室的人了。」莫里斯答道，「既然如此，我——呃——学会了管住舌头。我的太太——」
+“粗俗？*粗俗？*天哪，莫里斯，你是怎么了？”
 
-「莫里，你就不能称呼那位小姐的名字吗？」汤姆央求道，「说真的，这两个字我可受不了听这么多遍，你尽管得意去吧。」
+“我是个有家室的人了。”莫里斯答道，“既然如此，我——呃——学会了管住舌头。我的太太——”
+
+“莫里，你就不能称呼那位小姐的名字吗？”汤姆央求道，“说真的，这两个字我可受不了听这么多遍，你尽管得意去吧。”
 
 莫里斯微微红了脸，笑了。
 
-「那就叫玛丽亚吧。她是一位非常——甜美、娇弱的淑女。」
+“那就叫玛丽亚吧。她是一位非常——甜美、娇弱的淑女。”
 
 ===Original===
 “Lord! I’d made up my mind you’d wed a bold, strapping wench with a saucy smile, Maurry!”
@@ -535,11 +552,14 @@ Maurice flushed slightly and smiled.
 ---
 
 ===Chinese===
-「老天！我原本笃定你会娶个泼辣结实、笑起来带三分俏皮的大丫头呢，莫里！」
 
-「我？老天爷，才不！我的太——玛丽亚温柔、和顺，而且——」
+“老天！我原本笃定你会娶个泼辣结实、笑起来带三分俏皮的大丫头呢，莫里！”
 
-「是是，莫里，我知道！」托马斯急忙打断他，「我得亲眼见见她，所以别多说了，把新鲜劲儿留给我自己瞧，好伙计！哎，你用过早餐没有？没有？那跟我上楼来。那个滑头莫加特呢？莫加特！莫加特！啊，你在这儿！快去备早餐，伙计！再给我房里端些巧克力来。」他又把那件肥大的晨袍往身上一裹，抓起哥哥的胳膊，领着他往楼梯去了。
+“我？老天爷，才不！我的太——玛丽亚温柔、和顺，而且——”
+
+“是是，莫里，我知道！”托马斯急忙打断他，“我得亲眼见见她，所以别多说了，把新鲜劲儿留给我自己瞧，好伙计！哎，你用过早餐没有？没有？那跟我上楼来。那个滑头莫加特呢？莫加特！莫加特！啊，你在这儿！快去备早餐，伙计！再给我房里端些巧克力来。”他又把那件肥大的晨袍往身上一裹，抓起哥哥的胳膊，领着他往楼梯去了。
+
+---
 
 ===Original===
 Thus it was that Maurice Jettan brought home his bride. She was a gentle lady, with a sweet disposition; she adored her handsome husband, and duly presented him with a son, Philip. When the babe was shown to him, Tom discovered that he was a true Jettan, with all their characteristics. His father confessed that he saw no resemblance either to himself or to anyone, but he was nevertheless gratified by his brother’s remarks. Tom chuckled mightily and prophesied that young Philip would prove himself a Jettan in more ways than one. He hinted at a youth which should surpass his father’s in brilliancy, and Maurice smiled, looking proudly down at the red, crumpled face.
@@ -553,13 +573,16 @@ Maurice was still smiling down at his offspring.
 ---
 
 ===Chinese===
+
 莫里斯·杰坦就这样把新娘娶进了家门。她是位温柔的淑女，性情甜美，敬慕她英俊的丈夫，又如期给他添了一个儿子——菲利普（Philip）。婴儿抱给汤姆看时，他发现这是个地道的杰坦家种，杰坦家的种种特征一应俱全。做父亲的承认，他看不出这孩子像自己，也像不上任何别人，但弟弟这话还是让他心满意足。汤姆乐得直笑，预言小菲利普将来会在不止一个方面证明自己不愧是杰坦家的种。他还暗示，这孩子将来的少年风流，会比他父亲更胜一筹。莫里斯微笑着，骄傲地俯视那张红红的、皱巴巴的小脸。
 
-「还有啊，」汤姆总结道，「这孩子会有一位爸爸，在一切时兴事务上都能给他出主意，比我认识的任何人都高明。嗳，莫里斯，你要带他见识时髦世界！你千万当心，别在这乡下待得停滞生锈。你可不能掉出社交界去。」
+“还有啊，”汤姆总结道，“这孩子会有一位爸爸，在一切时兴事务上都能给他出主意，比我认识的任何人都高明。嗳，莫里斯，你要带他见识时髦世界！你千万当心，别在这乡下待得停滞生锈。你可不能掉出社交界去。”
 
 莫里斯仍旧低头微笑着看他的孩子。
 
-「不会掉的。我不能掉出去，汤姆。往后这孩子用得着我。」
+“不会掉的。我不能掉出去，汤姆。往后这孩子用得着我。”
+
+---
 
 ===Original===
 For five years he continued to take his place in London Society, but he found that the desire for excitement and gaiety was growing less and less within him. The death of Maria gave this desire the *coup de grâce*. Maurice took his small son down to the Pride as soon as he had recovered from the first shock of bereavement, and after that for some years he rarely visited London, except sometimes to see his brother or his tailor. Then he seemed to grow restless again, and started to spend more time with Tom. Bit by bit he reentered the world he had quitted, yet never did he give himself up to it as once he had done. The Pride seemed to call him, and little Philip held his heart with both hands. Thereafter he spent his time between London and the Pride. When he felt restless, he packed his bags and flitted either to London or to Paris; when the restlessness had passed, back he came to the Pride, there to spend two or three peaceful months.
@@ -569,13 +592,14 @@ When Philip was eighteen, he took him to London. Philip was very thoroughly bore
 But the years slipped by, and Philip showed no desire to follow in his father’s footsteps. He refused to go on the Grand Tour; he cared nothing for Dress or Fashionable Manners; he despised the life of Courts; he preferred to remain in the country, usurping, to a great extent, his father’s position as squire. He was now some twenty-three years old, tall and handsome, but, as his father told his uncle, “an unpolished cub.”
 
 ===Chinese===
+
 此后有五年，他照旧在伦敦社交界占着一席之地，却发觉自己心里对热闹欢娱的渴望日渐稀薄。玛丽亚的死，给了这份渴望*最后一击*（coup de grâce）。丧偶的最初震荡一平复，莫里斯便带着幼子南下杰坦之傲；此后数年他难得上伦敦，偶尔去去，也不过看看弟弟，或看看他的裁缝。再后来他似乎又不安分起来，开始多陪汤姆待些时日，一点一点重新踏进那个他曾退出的世界，却再不像当年那样全身沉溺。杰坦之傲仿佛在召唤他，小菲利普则用双手攥住了他的心。从此他就在伦敦与杰坦之傲之间分配光阴：心里烦躁了，便收拾行装，溜往伦敦或巴黎；烦躁过去了，又回到杰坦之傲，安安稳稳住上两三个月。
 
 菲利普十八岁那年，他带他去了趟伦敦。菲利普腻烦得不行。莫里斯爵士断定，引他进入社交界还嫌太早，便把他送回了乡下，心想再过两三年，这小子只怕自己就急着要离开了。
 
-谁知年复一年，菲利普毫无步他父亲后尘的意思。他拒绝去大陆壮游（Grand Tour）；对衣着打扮、时髦做派毫无兴趣；他鄙夷宫廷生活；宁可待在乡下，大大方方地僭占了父亲乡绅的位分。他如今二十三岁上下，身材高挑，相貌英俊，可是——用他父亲对他叔父的话说——「一块没打磨过的粗坯」。
+谁知年复一年，菲利普毫无步他父亲后尘的意思。他拒绝去大陆壮游（Grand Tour）；对衣着打扮、时髦做派毫无兴趣；他鄙夷宫廷生活；宁可待在乡下，在很大程度上僭占了父亲乡绅的位分。他如今二十三岁上下，身材高挑，相貌英俊，可是——用他父亲对他叔父的话说——“一块没打磨过的粗坯”。
 
-## II / 二
+## II / 第二章
 
 ===Original===
 In Which Is Presented Mistress Cleone Charteris
@@ -611,7 +635,8 @@ Delighted by the new state of affairs, Cleone queened it right royally, and play
 Cleone was stern with her heart, for there was much in Mr. Jettan that did not meet with her approval. However masterful and handsome he might be﻿—and Philip was both﻿—he was distressingly boorish in many ways. Before her return to Sharley House Cleone had spent a few months with her aunt, who lived in Town. Several men had made very elegant love to her and showered compliments about her golden head. She had not cared the snap of her fingers for any one of them, but their graceful homage was very gratifying. Philip’s speech was direct and purposeful, and his compliments were never neat. His clothes also left much to be desired. Cleone had an eye for colour and style; she liked her cavaliers to be *à la mode*. Sir Matthew Trelawney, for instance, had affected the most wonderful stockings, clocked with butterflies; Frederick King wore so excellently fitting a coat that, it was said, he required three men to ease him into it. Philip’s coat was made for comfort; he would have scorned the stockings of Matthew Trelawney. He even refused to buy a wig, but wore his own brown hair brushed back from his face and tied loosely at his neck with a piece of black ribbon. No powder, no curls, unpolished nails, and an unpainted face﻿—guiltless, too, of even the smallest patch﻿—it was, thought Cleone, enough to make one weep. Nevertheless, she did not weep, because, for one thing, it would have made her eyes red, and another, it would be of very little use. Philip must be reformed, since she﻿—well, since she did not dislike him.
 
 ===Chinese===
-克莱奥妮对自己的心管束甚严，因为杰坦先生身上有许多不合她意的地方。不论他多么刚毅英俊——菲利普两样都占——他在许多方面粗鲁得叫人痛心。回到沙利宅之前，克莱奥妮在住在城里的姨母家小住了几个月，好几位男士对她大献殷勤，情话讲得风雅至极，恭维话绕着她的金发纷纷洒落。他们对哪一个她都不屑弹一弹手指，可是那份优雅的敬意实在受用。菲利普说话直来直去、句句落到实处，恭维话从来讲不周全。他的衣着也大有可议之处。克莱奥妮对色彩和样式独具慧眼，她喜欢她的裙下之臣*入时*（à la mode）。比如马修·特雷劳尼爵士（Sir Matthew Trelawney）素来偏爱一双极讲究的长袜，袜筒上织着蝴蝶花纹；弗雷德里克·金（Frederick King）那件外衣合身得出奇，据说得三个人帮衬着他才穿得进去。菲利普的外衣却照着舒服裁剪；马修·特雷劳尼那种袜子，他会嗤之以鼻。他连假发都拒不肯买，只把自己一头棕色头发从脸上向后梳拢，拿一根黑丝带在颈后松松一系。不扑粉，不卷发，指甲不加修磨，脸上不施脂粉——连一小片美人贴也全然欠奉——克莱奥妮心想，这简直要叫人掉眼泪。不过她并没有哭：一来哭了眼睛要红，二来哭了也全无用处。菲利普必须加以改造，因为她——唔，因为她并不是不喜欢他。
+
+克莱奥妮对自己的心管束甚严，因为杰坦先生身上有许多不合她意的地方。不论他多么刚毅英俊——菲利普两样都占——他在许多方面粗鲁得叫人痛心。回到沙利宅之前，克莱奥妮在住在城里的姨母家小住了几个月，好几位男士对她大献殷勤，情话讲得风雅至极，恭维话绕着她的金发纷纷洒落。对他们当中哪一个，她都不屑弹一弹手指，可是那份优雅的敬意实在受用。菲利普说话直来直去、句句落到实处，恭维话从来讲不周全。他的衣着也大有可议之处。克莱奥妮对色彩和样式独具慧眼，她喜欢她的裙下之臣*入时*（à la mode）。比如马修·特雷劳尼爵士（Sir Matthew Trelawney）素来偏爱一双极讲究的长袜，袜筒上织着蝴蝶花纹；弗雷德里克·金（Frederick King）那件外衣合身得出奇，据说得三个人帮衬着他才穿得进去。菲利普的外衣却照着舒服裁剪；马修·特雷劳尼那种袜子，他会嗤之以鼻。他连假发都拒不肯买，只把自己一头棕色头发从脸上向后梳拢，拿一根黑丝带在颈后松松一系。不扑粉，不卷发，指甲不加修磨，脸上不施脂粉——连一小片美人贴也全然欠奉——克莱奥妮心想，这简直要叫人掉眼泪。不过她并没有哭：一来哭了眼睛要红，二来哭了也全无用处。菲利普必须加以改造，因为她——唔，因为她并不是不喜欢他。
 
 ===Original===
 At the present time Philip had just returned from Town, whither he had been sent by his father, ostensibly to transact some business concerning the estate, but really that his unfashionable soul might succumb to the delights of Town. Philip was not aware of this secret purpose, but Cleone knew all about it. She was very fond of Sir Maurice, and he of her. When Sir Maurice saw which way Philip looked for a wife, he was pleased enough, although a Jettan might have cast his eyes much higher. But Sir Maurice, mindful of the old adage, was content to let things run their course. All that worried him was the apparent obduracy of his son in the matter of the first prophecy. He loved Philip, he did not wish to lose him, he liked his companionship, but﻿—“By God, sir, you are a damned dull dog!”
@@ -629,19 +654,20 @@ Sir Maurice’s mouth quivered responsively.
 “So it seems,” said his father. “And you being yourself have fallen in love with a mighty pretty child; still being yourself, you are like to be left disconsolate.”
 
 ===Chinese===
-眼下菲利普刚从城里回来。他是被父亲打发去的，明面上是办几件田产上的事，实际上是指望他那不入时的灵魂拜倒在京城的赏心乐事脚下。这个秘密用意菲利普本人并不知情，克莱奥妮却了如指掌。她很喜欢莫里斯爵士，莫里斯爵士也很喜欢她。莫里斯爵士看出菲利普想娶的是谁，颇为满意，虽说一个杰坦家的人本可以把眼光放得高得多。但莫里斯爵士惦着那条老家训，乐得听其自然。唯一叫他犯愁的，是儿子在第一条预言上显然执迷不悟。他爱菲利普，不想失去他，喜欢有他作伴，可是——「天哪，先生，你可真是个闷死人的家伙！」
+
+眼下菲利普刚从城里回来。他是被父亲打发去的，明面上是办几件田产上的事，实际上是指望他那不入时的灵魂拜倒在京城的赏心乐事脚下。这个秘密用意菲利普本人并不知情，克莱奥妮却了如指掌。她很喜欢莫里斯爵士，莫里斯爵士也很喜欢她。莫里斯爵士看出菲利普想娶的是谁，颇为满意，虽说一个杰坦家的人本可以把眼光放得高得多。但莫里斯爵士惦着那条老家训，乐得听其自然。唯一叫他犯愁的，是儿子在第一条预言上显然执迷不悟。他爱菲利普，不想失去他，喜欢有他作伴，可是——“天哪，先生，你可真是个闷死人的家伙！”
 
 一听这话，小菲利普两道笔直的眉毛在鼻梁上拧了起来，随即又因为他一笑而舒展开。
 
-「这个嘛，先生，我认为家里有两个风流快活的，已经够了。」
+“这个嘛，先生，我认为家里有两个风流快活的，已经够了。”
 
 莫里斯爵士的嘴角应声一弯。
 
-「这话怎么说，菲利普？你是想教训我不成？」
+“这话怎么说，菲利普？你是想教训我不成？”
 
-「丝毫不敢，先生。您是您，可我——是我。」
+“丝毫不敢，先生。您是您，可我——是我。”
 
-「看出来了，」他父亲说，「你做你自己，爱上了一个千娇百媚的小东西；继续做你自己呢，多半要落得个形单影只。」
+“看出来了，”他父亲说，“你做你自己，爱上了一个千娇百媚的小东西；继续做你自己呢，多半要落得个形单影只。”
 
 ===Original===
 Philip had flushed slightly at the reference to Cleone. The end of the sentence left him frowning.
@@ -661,21 +687,22 @@ Philip answered low.
 “No, sir, I thank you. I shall do very well without a wig.”
 
 ===Chinese===
+
 提到克莱奥妮，菲利普微微红了脸；听到这句话的结尾，他却皱起了眉。
 
-「您这话什么意思，先生？」
+“您这话什么意思，先生？”
 
 那双精明的灰眼睛——与他自己的那双如此相像——怜悯地望着他。
 
-「小克莱奥妮小姐呀，你要是不改改你这副做派，她可一点也不会要你，我的儿子。你还不知道么？那样一个娇滴滴的人儿，同你这号没调教过的乡巴佬有什么相干？」
+“小克莱奥妮小姐呀，你要是不改改你这副做派，她可一点也不会要你，我的儿子。你还不知道么？那样一个娇滴滴的人儿，同你这号没调教过的乡巴佬有什么相干？”
 
 菲利普低声答道。
 
-「克莱奥妮小姐若肯把爱给我，那便是给我这个本来的我。她配得上一个男人，而不是一个扑了粉、镶着褶边的花花公子。」
+“克莱奥妮小姐若肯把爱给我，那便是给我这个本来的我。她配得上一个男人，而不是一个扑了粉、镶着褶边的花花公子。”
 
-「一个男人！*活见鬼*（Sacré tonnerre），你就算个男人了，*嗯*（hein）？菲利普，孩子，进城找你叔叔去，买顶假发。」
+“一个男人！*活见鬼*（Sacré tonnerre），你就算个男人了，*嗯*（hein）？菲利普，孩子，进城找你叔叔去，买顶假发。”
 
-「不必了，先生，谢谢您。没有假发我也过得很好。」
+“不必了，先生，谢谢您。没有假发我也过得很好。”
 
 ===Original===
 Sir Maurice drove his cane downwards at the floor in exasperation.
@@ -689,17 +716,16 @@ Philip nodded.
 “Bah!” retorted his father.
 
 ===Chinese===
+
 莫里斯爵士恼火地把手杖往地板上顿。
 
-「*千个魔鬼*（Mille diables）！照我说的，给我进城去，倔小子！顺手把跟詹金斯（Jenkins）那个无赖的买卖也了结了！」
+“*千个魔鬼*（Mille diables）！照我说的，给我进城去，倔小子！顺手把跟詹金斯（Jenkins）那个无赖的买卖也了结了！”
 
 菲利普点头。
 
-「既然您这样吩咐，我一定办到，先生。」
+“既然您这样吩咐，我一定办到，先生。”
 
-「呸！」他父亲回了一句。
-
----
+“呸！”他父亲回了一句。
 
 ===Original===
 He had gone; now he had come back, the business details settled to his satisfaction, but with no wig. Sir Maurice was pleased to see him again, more pleased than he appeared, as Philip was well aware. He listened to what his son had to tell him of Tom Jettan, failed to glean any of the latest society gossip, and dismissed Philip from his presence.
@@ -733,17 +759,18 @@ Cleone’s cheek became faintly tinged with pink.
 “What more?” she retorted. “ ’Tis all it is!”
 
 ===Chinese===
-「哎呀，先生，这就回来啦？」她笑着问道，颊上现出酒窝。
 
-「这就！」他应道，「都过了多少年了！十年，克莱奥妮！」
+“哎呀，先生，这就回来啦？”她笑着问道，颊上现出酒窝。
 
-「啐！」她说，「十天——多一刻都没有！」
+“这就！”他应道，“都过了多少年了！十年，克莱奥妮！”
 
-「在你看来就只有这么些？」他说。
+“啐！”她说，“十天——多一刻都没有！”
+
+“在你看来就只有这么些？”他说。
 
 克莱奥妮的脸颊悄悄染上一抹绯红。
 
-「不然呢？」她反唇相讥，「本来就这么些！」
+“不然呢？”她反唇相讥，“本来就这么些！”
 
 ===Original===
 Into Philip’s eyes came a gleam of triumph.
@@ -759,17 +786,18 @@ The roguish look fled.
 “Impudent!” she ended. “I declare I won’t see you!” As if to add weight to this statement, she shut the casement and moved away into the room.
 
 ===Chinese===
+
 菲利普眼中闪过一丝得色。
 
-「啊哈！这么说你数着日子来着！哦，克莱奥妮！」
+“啊哈！这么说你数着日子来着！哦，克莱奥妮！”
 
 那副促狭的神气霎时溜走了。
 
-「哦！」克莱奥妮撅起嘴叫道，「真是——真是——岂有此理——」
+“哦！”克莱奥妮撅起嘴叫道，“真是——真是——岂有此理——”
 
-「岂有此理什么，亲爱的克莱奥妮？」
+“岂有此理什么，亲爱的克莱奥妮？”
 
-「放肆！」她把话补完，「我宣告，我不要见你了！」像是要给这句宣言加重分量似的，她砰地关上窗扉，退进房间里去了。
+“放肆！”她把话补完，“我宣告，我不要见你了！”像是要给这句宣言加重分量似的，她砰地关上窗扉，退进房间里去了。
 
 ===Original===
 Presently, however, she relented, and tripped downstairs to the withdrawing-room, where she found Mr. Jettan paying his respects to her mamma. She curtseyed very demurely, allowed him to kiss the tips of her fingers, and seated herself beside Madam Charteris.
@@ -781,11 +809,12 @@ Madam patted her hand.
 Cleone raised her eyes to survey Philip.
 
 ===Chinese===
+
 不过没过多久她就心软了，一路碎步下楼来到客厅，只见杰坦先生正在向她母亲请安。她极端庄地行了个屈膝礼，由他吻了吻自己的指尖，然后在查特里斯太太身边坐下。
 
 太太拍了拍她的手。
 
-「嗳，孩子，菲利普从城里回来啦，却一个字的玩乐见闻也不讲给我们听！」
+“嗳，孩子，菲利普从城里回来啦，却一个字的玩乐见闻也不讲给我们听！”
 
 克莱奥妮抬眼把菲利普打量一番。
 
@@ -803,17 +832,18 @@ Cleone raised her eyes to survey Philip.
 “It remains to be seen,” she replied. “ ’Tis that Mr. Bancroft is to return! What think you of that?”
 
 ===Chinese===
-「妈妈，没什么可讲的。菲利普就是这么个古板严肃的人。」
 
-「嗐嗐！」她母亲说，「来，菲利普，都讲给我们听！难道就没有*一位*美人叫你失魂落魄？」
+“妈妈，没什么可讲的。菲利普就是这么个古板严肃的人。”
 
-「没有，太太。」菲利普答道，「那些敷粉的交际名媛丝毫吸引不了我。」说话时，他的目光落在克莱奥妮身上。
+“嗐嗐！”她母亲说，“来，菲利普，都讲给我们听！难道就没有*一位*美人叫你失魂落魄？”
 
-「想必你还没听到那个消息？」稍停片刻，克莱奥妮说，「还是莫里斯爵士已经告诉你了？」
+“没有，太太。”菲利普答道，“那些敷粉的交际名媛丝毫吸引不了我。”说话时，他的目光落在克莱奥妮身上。
 
-「没有——也就是说，我不知道。什么事？好消息？」
+“想必你还没听到那个消息？”稍停片刻，克莱奥妮说，“还是莫里斯爵士已经告诉你了？”
 
-「那要看怎么说了，」她答道，「是班克罗夫特先生要回来了！你觉得如何？」
+“没有——也就是说，我不知道。什么事？好消息？”
+
+“那要看怎么说了，”她答道，“是班克罗夫特先生要回来了！你觉得如何？”
 
 ===Original===
 Philip stiffened.
@@ -829,17 +859,18 @@ Cleone’s long lashes fluttered down to hide the laugh in her eyes.
 “To see his papa, of course. After so many years!”
 
 ===Chinese===
+
 菲利普僵住了。
 
-「班克罗夫特？哈罗德爵士的儿子？」
+“班克罗夫特？哈罗德爵士的儿子？”
 
-「正是，亨利·班克罗夫特。这不叫人激动么？想想吧——他一去差不多八年了！哎呀，他该有——」她扳起染着玫瑰色指甲的手指头数起来，「——二十六，或者二十七了。哦，是位大人先生了！我真好奇他如今是什么模样！」
+“正是，亨利·班克罗夫特。这不叫人激动么？想想吧——他一去差不多八年了！哎呀，他该有——”她扳起染着玫瑰色指甲的手指头数起来，“——二十六，或者二十七了。哦，是位大人先生了！我真好奇他如今是什么模样！”
 
-「哼。」菲利普评了一句，嗓音里听不出半点热情，「他回来干什么？」
+“哼。”菲利普评了一句，嗓音里听不出半点热情，“他回来干什么？”
 
 克莱奥妮长长的睫毛垂了下来，掩住眼底的笑意。
 
-「自然是看他父亲。这么多年了嘛！」
+“自然是看他父亲。这么多年了嘛！”
 
 ===Original===
 Philip gave vent to a sound very like a snort.
@@ -855,17 +886,18 @@ Madam Charteris assented vaguely. She was stitching at a length of satin, conten
 “Who?” Philip straightened in his chair.
 
 ===Chinese===
+
 菲利普发出一声极像喷鼻息的声响。
 
-「我敢打赌，还有个更有力的缘故！要不然他早就该回来了。」
+“我敢打赌，还有个更有力的缘故！要不然他早就该回来了。”
 
-「那好吧，我告诉你。爸爸两天前骑马去大费蒂尔迪安，发现哈罗德爵士乐坏了——是不是，妈妈？」
+“那好吧，我告诉你。爸爸两天前骑马去大费蒂尔迪安，发现哈罗德爵士乐坏了——是不是，妈妈？”
 
 查特里斯太太含含糊糊地表示同意。她正给一段缎子锁着边，乐得从谈话里退出来。
 
-「是呀。好像是说亨利——」
+“是呀。好像是说亨利——”
 
-「谁？」菲利普在椅子上坐直了。
+“谁？”菲利普在椅子上坐直了。
 
 ===Original===
 “Mr. Bancroft,” said Cleone. A smile trembled on her lips. “It seems that Mr. Bancroft has had occasion to fight a duel. Is it not too dreadful?”
@@ -877,13 +909,14 @@ Philip agreed with more heartiness than he had yet shown.
 “No one who has been in Town this last week could fail to have heard,” said Philip shortly. Then, very abruptly, he changed the subject.
 
 ===Chinese===
-「班克罗夫特先生。」克莱奥妮说，唇边颤着笑意，「好像是说，班克罗夫特先生有缘打了一场决斗。这不是太可怕了么？」
+
+“班克罗夫特先生。”克莱奥妮说，唇边颤着笑意，“好像是说，班克罗夫特先生有缘打了一场决斗。这不是太可怕了么？”
 
 菲利普表示同意，热心程度超出先前所有表现。
 
-「我真不明白，绅士们为什么非决斗不可。要我说，太可怕了。当然啦，又格外英勇，格外叫人兴奋。可怜的班克罗夫特先生还得了劝告，要他暂且离开伦敦一阵子，因为一位大人物动了怒。爸爸没说跟他交手的是哪位先生，不过哈罗德爵士觉得有趣极了。」她抬眼看看菲利普，恰好撞见他脸上轻蔑的皱眉。「哦，菲利普，*你*知道么？莫非你已经听说了？」
+“我真不明白，绅士们为什么非决斗不可。要我说，太可怕了。当然啦，又格外英勇，格外叫人兴奋。可怜的班克罗夫特先生还得了劝告，要他暂且离开伦敦一阵子，因为一位大人物动了怒。爸爸没说跟他交手的是哪位先生，不过哈罗德爵士觉得有趣极了。”她抬眼看看菲利普，恰好撞见他脸上轻蔑的皱眉。“哦，菲利普，*你*知道么？莫非你已经听说了？”
 
-「过去这一个礼拜在城里待过的人，就不可能没听说。」菲利普没好气地说。随即，他突兀地岔开了话题。
+“过去这一个礼拜在城里待过的人，就不可能没听说。”菲利普没好气地说。随即，他突兀地岔开了话题。
 
 ===Original===
 When Philip came back to the Pride it was close on the dinner hour. He walked slowly upstairs to change his clothes, for on that point Sir Maurice was obdurate. He would not allow buckskins or riding-boots at his table. He himself was fastidious to a fault. Every evening he donned stiff satins and velvets; his thin face was painted, powdered and patched; his wig tied with great precision in the nape of his neck. He walked now with a stick, but his carriage was still fairly upright. The stick was, as Philip told him, a mere affectation.
@@ -913,21 +946,22 @@ The grey eyes lifted.
 “Now what’s to do?” asked his father. “Why the scorn?”
 
 ===Chinese===
-「父亲，您听说班克罗夫特要回来了么？」
+
+“父亲，您听说班克罗夫特要回来了么？”
 
 莫里斯爵士从面前的果盘里拣了一枚坚果，用修长白皙的手指把它夹裂。
 
-「好像有谁跟我说过。怎么了？」
+“好像有谁跟我说过。怎么了？”
 
-「您没跟我提过一个字。」
+“您没跟我提过一个字。”
 
 灰眼睛抬了起来。
 
-「他是你的朋友么？我不知道啊。」
+“他是你的朋友么？我不知道啊。”
 
-「朋友！」菲利普啪的一声放下酒杯，「算不上，先生！」
+“朋友！”菲利普啪的一声放下酒杯，“算不上，先生！”
 
-「这是怎么了？」他父亲问，「哪儿来的这股鄙夷？」
+“这是怎么了？”他父亲问，“哪儿来的这股鄙夷？”
 
 ===Original===
 “Sir, if you could but hear the gossip about him!”
@@ -943,17 +977,18 @@ The grey eyes lifted.
 “I﻿—er﻿—knew her mother. Tell me, is she as charming?”
 
 ===Chinese===
-「先生，您要是听听关于他的那些传闻就好了！」
 
-「不用问，我准会听得津津有味。」莫里斯爵士说，「什么传闻？」
+“先生，您要是听听关于他的那些传闻就好了！”
 
-「那家伙永远在跟什么下九流的争吵纠缠不清。这一回是马尔尚夫人。呸！」
+“不用问，我准会听得津津有味。”莫里斯爵士说，“什么传闻？”
 
-「马尔尚夫人？不是多莉·马尔尚吧？」
+“那家伙永远在跟什么下九流的争吵纠缠不清。这一回是马尔尚夫人。呸！”
 
-「大概是她。怎么，先生，您认识她？」
+“马尔尚夫人？不是多莉·马尔尚吧？”
 
-「我——呃——认识她母亲。告诉我，她有她母亲那么迷人么？」
+“大概是她。怎么，先生，您认识她？”
+
+“我——呃——认识她母亲。告诉我，她有她母亲那么迷人么？”
 
 ===Original===
 “As I know neither her mother, nor Lady Marchand﻿—”
@@ -969,17 +1004,18 @@ Sir Maurice sighed.
 “The Prince of Wales is furious, as well he might be. And Bancroft brings himself and his morals here.”
 
 ===Chinese===
-「我不认识她母亲，也不认识马尔尚夫人——」
+
+“我不认识她母亲，也不认识马尔尚夫人——”
 
 莫里斯爵士叹了口气。
 
-「是啊，自然不认识。往下说。」
+“是啊，自然不认识。往下说。”
 
-「那是桩该死又下流的丑事，先生，细节我就给您省了。马尔尚勋爵和班克罗夫特在伊普斯威奇（Ipswich）城外决斗。班克罗夫特伤了他的肺，听说怕是活不成了。」
+“那是桩该死又下流的丑事，先生，细节我就给您省了。马尔尚勋爵和班克罗夫特在伊普斯威奇（Ipswich）城外决斗。班克罗夫特伤了他的肺，听说怕是活不成了。”
 
-「手法真笨。」莫里斯爵士评道，「所以班克罗夫特躲起来了？」
+“手法真笨。”莫里斯爵士评道，“所以班克罗夫特躲起来了？”
 
-「威尔士亲王大发雷霆——他也有理由发。于是班克罗夫特就带着他自己和他那套德行，到我们这儿来了。」
+“威尔士亲王大发雷霆——他也有理由发。于是班克罗夫特就带着他自己和他那套德行，到我们这儿来了。”
 
 ===Original===
 A faint smile hovered on Sir Maurice’s lips.
@@ -995,17 +1031,18 @@ In spite of himself, Philip laughed.
 “From Tom, of course. He could talk of nothing else.”
 
 ===Chinese===
+
 一丝浅笑浮上莫里斯爵士的唇边。
 
-「而杰坦先生义愤填膺。由此我推测，克莱奥妮小姐已经准备好迎接这位专断芳心的杀手了。你顶好还是买顶假发，菲利普。」
+“而杰坦先生义愤填膺。由此我推测，克莱奥妮小姐已经准备好迎接这位专断芳心的杀手了。你顶好还是买顶假发，菲利普。”
 
 菲利普忍不住笑了。
 
-「先生，您真是无可救药！」
+“先生，您真是无可救药！”
 
-「*没有更好的法子*（Faute de mieux）。另外，请允许我问一句，我这位正直的儿子，这一堆——下流见闻，你是从哪儿捡来的？」
+“*没有更好的法子*（Faute de mieux）。另外，请允许我问一句，我这位正直的儿子，这一堆——下流见闻，你是从哪儿捡来的？”
 
-「自然是汤姆那里。他别的话题都谈不上了。」
+“自然是汤姆那里。他别的话题都谈不上了。”
 
 ===Original===
 “Alack! The saint is still upon his pedestal. In fact, the story was forced upon you. Philip, you enrage me.” He looked up and met his son’s amused glance. “Yes, child, I am enraged. Pass the wine.”
@@ -1017,13 +1054,14 @@ Philip pushed the decanter towards him. His rather stern eyes were twinkling.
 “It’s a *piquante* situation,” agreed Sir Maurice. “But I shan’t disinherit you.”
 
 ===Chinese===
-「呜呼！圣徒依然端坐神坛。这么说，是这桩丑闻硬塞给你的。菲利普，你惹我冒火。」他抬眼遇上儿子含笑的一瞥。「对，孩子，我冒火了。把酒递给我。」
+
+“呜呼！圣徒依然端坐神坛。这么说，是这桩丑闻硬塞给你的。菲利普，你惹我冒火。”他抬眼遇上儿子含笑的一瞥。“对，孩子，我冒火了。把酒递给我。”
 
 菲利普把酒瓶推了过去。他那双略显严峻的眼睛里闪着光。
 
-「我敢起誓，从来没有谁摊上过这么一位出格的父亲，」他说，「我听说过有人因为儿子行为不端剥夺其继承权，可照眼下看，您倒要因为我品行无可指摘而剥夺我的继承权了。」
+“我敢起誓，从来没有谁摊上过这么一位出格的父亲，”他说，“我听说过有人因为儿子行为不端剥夺其继承权，可照眼下看，您倒要因为我品行无可指摘而剥夺我的继承权了。”
 
-「这局面确实*够味*（piquante），」莫里斯爵士附和道，「不过我不剥夺你。」
+“这局面确实*够味*（piquante），”莫里斯爵士附和道，“不过我不剥夺你。”
 
 ===Original===
 “No?”
@@ -1039,17 +1077,18 @@ Philip pushed the decanter towards him. His rather stern eyes were twinkling.
 “You infer, my son, that I desire you to follow not in my footsteps, but in﻿—let us say, Bancroft’s. Nothing could more thoroughly disgust me.”
 
 ===Chinese===
-「不么？」
 
-「剥夺有什么用？没了钱，你就休想——啊——步我后尘了。不过我倒真心想把你撵出家门。」
+“不么？”
 
-「半颗心而已，」菲利普纠正道，「另外那半颗，先生，正为我清白无瑕的名声欢欣鼓舞呢。」
+“剥夺有什么用？没了钱，你就休想——啊——步我后尘了。不过我倒真心想把你撵出家门。”
 
-「是么？」莫里斯爵士微微来了兴致，「说真的，这我还不知道。」
+“半颗心而已，”菲利普纠正道，“另外那半颗，先生，正为我清白无瑕的名声欢欣鼓舞呢。”
 
-「先生，我若真撒开了欢，变得跟您指望的一样轻狂，头一个吓坏的准是您自己。」
+“是么？”莫里斯爵士微微来了兴致，“说真的，这我还不知道。”
 
-「你这是在推论，我的儿子，说我指望你步的不是我这样的后尘，而是——姑且说——班克罗夫特那样的。再没有比这更叫我倒胃口的了。」
+“先生，我若真撒开了欢，变得跟您指望的一样轻狂，头一个吓坏的准是您自己。”
+
+“你这是在推论，我的儿子，说我指望你步的不是我这样的后尘，而是——姑且说——班克罗夫特那样的。再没有比这更叫我倒胃口的了。”
 
 ===Original===
 “Ah!” Philip leaned forward eagerly. “You admit that?”
@@ -1065,19 +1104,20 @@ Philip answered simply, and in admiration.
 “Bah!” snapped Sir Maurice.
 
 ===Chinese===
-「啊！」菲利普急切地倾身向前，「这话您认了？」
+
+“啊！”菲利普急切地倾身向前，“这话您认了？”
 
 莫里斯爵士啜了一口酒。
 
-「当然。我一向厌恶把一桩*风流事*（affaire）办得笨手笨脚。」他看着菲利普缩了回去。「一桩心中的韵事，应当办得纤巧雅致。一个杰坦家的人该记住：对他而言，真爱只有一次；其余的那些，」他一挥手，「都该得到与她们相称的温存礼遇。尤其要紧的是，收场要收得轻巧。我不愿任何女人因你而受损，孩子，但我要你识得女人，识得世界。我要你尝一尝文雅社交界的甘苦；要你领略掷哈扎德（Hazard）骰子的乐趣，领教自己的剑锋撞上别人剑锋时的振奋；要你在挑一条领巾、裁一件坎肩上都肯下功夫；要你学会把一句恭维话说得漂亮、把一个词藻玩得精巧；尤其要你认清你自己、认清你的同类、认清这个世界。」他顿了顿，端详着儿子。然后他笑了。「怎么样？对我这篇宏论，你有什么可说的？」
+“当然。我一向厌恶把一桩*风流事*（affaire）办得笨手笨脚。”他看着菲利普缩了回去。“一桩心中的韵事，应当办得纤巧雅致。一个杰坦家的人该记住：对他而言，真爱只有一次；其余的那些，”他一挥手，“都该得到与她们相称的温存礼遇。尤其要紧的是，收场要收得轻巧。我不愿任何女人因你而受损，孩子，但我要你识得女人，识得世界。我要你尝一尝文雅社交界的甘苦；要你领略掷哈扎德（Hazard）骰子的乐趣，领教自己的剑锋撞上别人剑锋时的振奋；要你在挑一条领巾、裁一件坎肩上都肯下功夫；要你学会把一句恭维话说得漂亮、把一个词藻玩得精巧；尤其要你认清你自己、认清你的同类、认清这个世界。”他顿了顿，端详着儿子。然后他笑了。“怎么样？对我这篇宏论，你有什么可说的？”
 
 菲利普答得直白，且满心叹服。
 
-「哎呀，先生，我被您的口才迷住了。说真的，父亲，您有一副出奇动听的嗓音。」
+“哎呀，先生，我被您的口才迷住了。说真的，父亲，您有一副出奇动听的嗓音。”
 
-「呸！」莫里斯爵士厉声道。
+“呸！”莫里斯爵士厉声道。
 
-## III / 三
+## III / 第三章
 
 ===Original===
 Mr. Bancroft Brings Trouble Into Little Fittledean
@@ -1099,17 +1139,18 @@ Sir Maurice turned in his saddle the better to see those pearly small-clothes. H
 “Well, I’m damned!” said Sir Maurice beneath his breath. “Puppy!”
 
 ===Chinese===
+
 在一个格外晴朗的早晨——杰坦先生从伦敦城回来已五六天了——小费蒂尔迪安的大街因为一道幻影的经过，变得愈发亮堂。
 
-那幻影身穿一件极淡的杏黄色呢外衣，配一件织花锦缎坎肩，和一条白得晃眼的及膝紧身裤。脚上是一双红跟鞋，长袜的袜筒上金线织花张牙舞爪。他手执一根琥珀云纹手杖和一个镶宝鼻烟盒，时不时举起一方薄如蛛网的手帕，掩一掩他那贵族气的鼻子。他迈着碎步沿街向集市走去，身后跟着全镇居民瞠目结舌的注视。村里的住户从未见过像这位华服绅士这般美妙、这般非凡的人物。他们望着那高高的红鞋跟一路嗒嗒敲过路面，赞叹着幻影那件外衣漂亮的剪裁。一群孩子停下玩耍，张着嘴呆看。幻影毫不在意，也可能压根儿没意识到她们的存在。哪怕一个尖细的童音央告「约翰」「快瞧瞧那双鞋！」，也不见他显出半点知觉，仿佛这村里除了他自己再无别人。他继续碎步前行，恹恹的，恰如其分地腻烦着。
+那幻影身穿一件极淡的杏黄色呢外衣，配一件织花锦缎坎肩，和一条白得晃眼的及膝紧身裤。脚上是一双红跟鞋，长袜的袜筒上金线织花张牙舞爪。他手执一根琥珀云纹手杖和一个镶宝鼻烟盒，时不时举起一方薄如蛛网的手帕，掩一掩他那贵族气的鼻子。他迈着碎步沿街向集市走去，身后跟着全镇居民瞠目结舌的注视。村里的住户从未见过像这位华服绅士这般美妙、这般非凡的人物。他们望着那高高的红鞋跟一路嗒嗒敲过路面，赞叹着幻影那件外衣漂亮的剪裁。一群孩子停下玩耍，张着嘴呆看。幻影毫不在意，也可能压根儿没意识到他们的存在。哪怕一个尖细的童音央告“约翰”“快瞧瞧那双鞋！”，也不见他显出半点知觉，仿佛这村里除了他自己再无别人。他继续碎步前行，恹恹的，恰如其分地腻烦着。
 
-再往街那头，一位绅士勒住了马，正同一 位行屈膝礼的村妇说话。那妇人羞怯地扯着围裙，仰脸朝他笑。不多时他也听见了鞋跟嗒嗒的声响。就在那丰腴的妇人睁大眼睛越过他望过去的同时，他抬头看见了那道幻影。
+再往街那头，一位绅士勒住了马，正同一位行屈膝礼的村妇说话。那妇人羞怯地扯着围裙，仰脸朝他笑。不多时他也听见了鞋跟嗒嗒的声响。就在那丰腴的妇人睁大眼睛越过他望过去的同时，他抬头看见了那道幻影。
 
 我绝不要你们以为幻影留意到了他。他径自往前走，晃着手杖，打着呵欠。
 
 莫里斯爵士在鞍上转过身，好把那条珠色小裤看得更清楚些。他的马好奇地双耳一竖，从鼻孔里喷了口气。
 
-「好啊，见鬼！」莫里斯爵士低声说，「浮华子！」
+“好啊，见鬼！”莫里斯爵士低声说，“浮华子！”
 
 ===Original===
 Mr. Bancroft proceeded leisurely towards the marketplace. He was very, very bored, and he had walked over from Great Fittledean in search of possible amusement. He almost despaired of finding it, but Fate favoured him.
@@ -1125,6 +1166,7 @@ Mr. Bancroft was profuse in his apologies. He swept off his hat and made her a l
 Mr. Bancroft said that it was. He was very modest about it, and he dubbed himself a clodhopping oaf so to have discommoded Cleone.
 
 ===Chinese===
+
 班克罗夫特先生慢悠悠地朝集市走去。他腻烦得要命，是从大费蒂尔迪安一路步行过来，寻些可能的消遣。他几乎要绝望了，可命运偏垂青于他。
 
 正穿过集市的，是克莱奥妮小姐，臂上挎一只篮子，鬈发上系着一顶十分相称的帽子。她一路轻快地走着，浑不觉有什么，双颊刚好透出一点红，那双大眼睛比往常更蓝了。班克罗夫特先生的倦意消了几分，简直可以说，他眼睛亮了一亮。
@@ -1133,7 +1175,7 @@ Mr. Bancroft said that it was. He was very modest about it, and he dubbed himsel
 
 班克罗夫特先生道歉不迭。他刷地摘下帽子，朝她深深一躬，弯着的左腿愈屈愈低。
 
-「哦！」克莱奥妮喘道，慌乱得恰到好处，「天哪！是您吗，班克罗夫特先生？」
+“哦！”克莱奥妮喘道，慌乱得恰到好处，“天哪！是您吗，班克罗夫特先生？”
 
 班克罗夫特先生说是的。对此他非常谦虚，骂自己是个笨手笨脚的蠢汉，竟这样惊扰了克莱奥妮。
 
@@ -1151,15 +1193,16 @@ Cleone looked up at him provocatively.
 Mr. Bancroft waved his handkerchief with a superb gesture.
 
 ===Chinese===
+
 克莱奥妮现出酒窝，行了个屈膝礼，准备继续赶路。然而班克罗夫特先生不肯。他坚持要替她拿篮子，并抗议说，这篮子沉得吓人，那双玉手哪里提得动。
 
 克莱奥妮挑衅地仰头看他。
 
-「先生，恐怕您并不认得我！」
+“先生，恐怕您并不认得我！”
 
-「不认得！哎呀，夫人，我这双眼既已见过您，又怎可能忘掉您那张甜美的脸？」班克罗夫特先生喊道，「那双蓝眼睛，夫人，在我灵魂上烙下了多深的印记；那两片柔唇——」
+“不认得！哎呀，夫人，我这双眼既已见过您，又怎可能忘掉您那张甜美的脸？”班克罗夫特先生喊道，“那双蓝眼睛，夫人，在我灵魂上烙下了多深的印记；那两片柔唇——”
 
-「可是，」克莱奥妮红着脸打断他，「我的名字您却想不起来了。承认吧，班克罗夫特先生，是不是这样？」
+“可是，”克莱奥妮红着脸打断他，“我的名字您却想不起来了。承认吧，班克罗夫特先生，是不是这样？”
 
 班克罗夫特先生以一个华美的手势挥了挥手帕。
 
@@ -1177,17 +1220,18 @@ Cleone shook her head.
 “You did not know it. And, indeed, I am prodigiously hurt and offended that you should have forgot me.”
 
 ===Chinese===
-「名字——呸！名字算什么？留在我心里的是这张脸。名字嘛，我确实是记不住的。区区一个名字，又怎唤得出这般美妙的形象？」他微微一躬，「您的名字该叫维纳斯，夫人。」
 
-「先生！」克莱奥妮吓了一跳，「我是克莱奥妮·查特里斯，班克罗夫特先生。」她一字一顿地说。
+“名字——呸！名字算什么？留在我心里的是这张脸。名字嘛，我确实是记不住的。区区一个名字，又怎唤得出这般美妙的形象？”他微微一躬，“您的名字该叫维纳斯，夫人。”
+
+“先生！”克莱奥妮吓了一跳，“我是克莱奥妮·查特里斯，班克罗夫特先生。”她一字一顿地说。
 
 班克罗夫特先生应付这个场面游刃有余。
 
-「亲爱的，」他亲热地说，「您莫非以为我原本不知道么？」
+“亲爱的，”他亲热地说，“您莫非以为我原本不知道么？”
 
 克莱奥妮摇摇头。
 
-「您原先并不知道。再说，您竟把我忘了，我可伤心透了，气坏了。」
+“您原先并不知道。再说，您竟把我忘了，我可伤心透了，气坏了。”
 
 ===Original===
 “Forgot you?” Mr. Bancroft was derisive. “Forget the little nymph who so tormented me in my youth? Fie on you, madam!”
@@ -1203,15 +1247,16 @@ Cleone shook her head.
 Cleone giggled. She found Mr. Bancroft’s compliments very entertaining and novel.
 
 ===Chinese===
-「把您忘了？」班克罗夫特先生满口讥诮，「忘掉那位在我少年时代把我折磨得好苦的小仙子？您羞不羞，夫人！」
 
-「哦，我才没有！您怎么能这么说，先生？一贯招人恼的明明是您！您记不记得我们从前怎么玩耍？您和珍妮弗，我和菲利普——哦，还有詹姆斯。」
+“把您忘了？”班克罗夫特先生满口讥诮，“忘掉那位在我少年时代把我折磨得好苦的小仙子？您羞不羞，夫人！”
 
-「玩的事我记得，」他答道，「珍妮弗可记不得。菲利普和詹姆斯又是哪两位？」
+“哦，我才没有！您怎么能这么说，先生？一贯招人恼的明明是您！您记不记得我们从前怎么玩耍？您和珍妮弗，我和菲利普——哦，还有詹姆斯。”
 
-「您的记性坏得吓人，」克莱奥妮责备道，「您总记得菲利普·杰坦吧？」
+“玩的事我记得，”他答道，“珍妮弗可记不得。菲利普和詹姆斯又是哪两位？”
 
-「有您这位佳人在场，我还怎能指望记住别人？」他抗议道，「有您在，旁人的存在我感觉得到么？」
+“您的记性坏得吓人，”克莱奥妮责备道，“您总记得菲利普·杰坦吧？”
+
+“有您这位佳人在场，我还怎能指望记住别人？”他抗议道，“有您在，旁人的存在我感觉得到么？”
 
 克莱奥妮咯咯直笑。她觉得班克罗夫特先生的恭维又新鲜又有趣。
 
@@ -1229,17 +1274,18 @@ Bancroft stepped forward, hat in hand.
 “I dare not hope for recognition, madam,” he bowed. “Henry Bancroft begs you will allow him to kiss your hand.”
 
 ===Chinese===
-「您真是荒唐透顶，先生。喏，这就是我家了。」
 
-「唉！」班克罗夫特先生叹道，「只恨它还差一里地才到。」他推开院门，替她扶着，一躬到底。「可否容我向查特里斯太太请安？」他恳求道。
+“您真是荒唐透顶，先生。喏，这就是我家了。”
 
-「随您的便，先生。」克莱奥妮垂下眼帘说。
+“唉！”班克罗夫特先生叹道，“只恨它还差一里地才到。”他推开院门，替她扶着，一躬到底。“可否容我向查特里斯太太请安？”他恳求道。
+
+“随您的便，先生。”克莱奥妮垂下眼帘说。
 
 他们在门厅里找到了太太，她正吩咐一个仆人。一见这位光彩夺目的班克罗夫特先生，她倒抽一口气，退后了一步。
 
 班克罗夫特先生手执帽子，趋前一步。
 
-「我不敢奢望您还认得我，夫人。」他鞠躬道，「亨利·班克罗夫特恳请您容他一吻贵手。」
+“我不敢奢望您还认得我，夫人。”他鞠躬道，“亨利·班克罗夫特恳请您容他一吻贵手。”
 
 ===Original===
 Madam Charteris extended it weakly.
@@ -1255,17 +1301,18 @@ Bancroft kissed the tips of her fingers, holding them lightly to his mouth with 
 “Mr. Bancroft was so kind as to relieve me of my basket,” explained her daughter. “He pretends that he had not forgot me, Mamma! But he cannot deceive me.”
 
 ===Chinese===
+
 查特里斯太太有气无力地伸出手来。
 
-「亨利·班克罗夫特？老天爷，当真是你？」
+“亨利·班克罗夫特？老天爷，当真是你？”
 
 班克罗夫特吻了吻她的指尖，用两根手指和一根拇指把那只手轻轻擎到唇边。
 
-「我在集市上遇见了克莱奥妮小姐，」他告诉她，「您可想见我的惊讶，夫人，还有我狂喜的销魂！」
+“我在集市上遇见了克莱奥妮小姐，”他告诉她，“您可想见我的惊讶，夫人，还有我狂喜的销魂！”
 
-「可不是！」太太结结巴巴地说，「在集市上——可不是么。」
+“可不是！”太太结结巴巴地说，“在集市上——可不是么。”
 
-「班克罗夫特先生好心地替我拿了篮子，」她女儿解释道，「他嘴上说没忘记我，妈妈！可他骗不了我。」
+“班克罗夫特先生好心地替我拿了篮子，”她女儿解释道，“他嘴上说没忘记我，妈妈！可他骗不了我。”
 
 ===Original===
 “He never sought to deceive you, Mistress Cleone. He spoke sooth when he said your image had remained with him throughout.”
@@ -1281,17 +1328,18 @@ Cleone laid the tips of her fingers on the arm.
 “Certainly, sir. We shall find Papa among the roses.” They walked to the door.
 
 ===Chinese===
-「他可从来没有想骗您，克莱奥妮小姐。他说您的形象一直留在他心里，这话是真的。」
 
-「带他到花园里去吧，克莱奥妮，」太太央求道，「他准想见你爸爸。」
+“他可从来没有想骗您，克莱奥妮小姐。他说您的形象一直留在他心里，这话是真的。”
+
+“带他到花园里去吧，克莱奥妮，”太太央求道，“他准想见你爸爸。”
 
 班克罗夫特先生原本没起过这个念头，却也体面地咽下了。
 
-「您肯引我前往么，克莱奥妮小姐？」他一躬，伸出一条手臂。
+“您肯引我前往么，克莱奥妮小姐？”他一躬，伸出一条手臂。
 
 克莱奥妮把指尖搭在那条手臂上。
 
-「愿意效劳，先生。我们到玫瑰丛里准能找到爸爸。」两人向门口走去。
+“愿意效劳，先生。我们到玫瑰丛里准能找到爸爸。”两人向门口走去。
 
 ===Original===
 “The roses!” sighed Mr. Bancroft. “A fit setting for your beauty, dear Cleone.”
@@ -1313,21 +1361,22 @@ Sir Maurice drew him apart.
 Mr. Charteris’ chubby countenance was wreathed in a great, sly smile, suspiciously like a grin.
 
 ===Chinese===
-「玫瑰！」班克罗夫特先生叹道，「正配衬您的美貌，亲爱的克莱奥妮。」
+
+“玫瑰！”班克罗夫特先生叹道，“正配衬您的美貌，亲爱的克莱奥妮。”
 
 克莱奥妮发出一串咯咯的轻笑。
 
-「先生，它们框住的是爸爸的美，可不是我的。」她答道。
+“先生，它们框住的是爸爸的美，可不是我的。”她答道。
 
 二十分钟后，莫里斯爵士踱进玫瑰园，只见班克罗夫特和克莱奥妮坐在一座凉亭里谈得入港，查特里斯先生正在近旁掐掉残花。
 
 查特里斯先生挥了挥他那把大剪刀，欢迎来客。
 
-「日安，莫里斯爵士！今天这天气，暖和得真叫舒服！您是特意骑马来看我们的？」
+“日安，莫里斯爵士！今天这天气，暖和得真叫舒服！您是特意骑马来看我们的？”
 
 莫里斯爵士把他拉到一边。
 
-「我在村里撞见了那个——那道彩虹。那是个什么玩意儿？他跑来干什么？」
+“我在村里撞见了那个——那道彩虹。那是个什么玩意儿？他跑来干什么？”
 
 查特里斯先生圆滚滚的脸庞绽开一个大大的、狡黠的笑，笑得几乎成了龇牙。
 
@@ -1343,15 +1392,16 @@ Mr. Charteris held up his hands.
 “Polished coxcomb!” snapped Sir Maurice. “Confound his impudence!” He turned and walked towards the arbour.
 
 ===Chinese===
-「您这辈子可见过能跟它比的？」他咯咯笑道，「这是小班克罗夫特——在避风头呢。」
 
-「我猜也是。避风头，嗯？浮华子！」
+“您这辈子可见过能跟它比的？”他咯咯笑道，“这是小班克罗夫特——在避风头呢。”
+
+“我猜也是。避风头，嗯？浮华子！”
 
 查特里斯先生举起双手。
 
-「哎，话可不能这么说，莫里斯爵士！一位说话温存得了不得的公子——一位打磨光亮的绅士，我向您保证。」
+“哎，话可不能这么说，莫里斯爵士！一位说话温存得了不得的公子——一位打磨光亮的绅士，我向您保证。”
 
-「打磨光亮的花花公子！」莫里斯爵士厉声道，「好个放肆的东西！」他转身朝凉亭走去。
+“打磨光亮的花花公子！”莫里斯爵士厉声道，“好个放肆的东西！”他转身朝凉亭走去。
 
 ===Original===
 Cleone rose and came forward.
@@ -1375,25 +1425,26 @@ Sir Maurice inclined his head.
 “I hear you intend to honour Fittledean for some few weeks?” he said. An inward laugh seemed to shake him. “You must meet my son, Philip.”
 
 ===Chinese===
+
 克莱奥妮起身迎上前来。
 
-「哎呀，莫里斯爵士！我刚才没看见您！」
+“哎呀，莫里斯爵士！我刚才没看见您！”
 
 莫里斯爵士把她的双手一同举到唇边。
 
-「你方才有事在身嘛，亲爱的。愿意引见一下你的骑士么？」
+“你方才有事在身嘛，亲爱的。愿意引见一下你的骑士么？”
 
 克莱奥妮朝他皱眉头。
 
-「莫里斯爵士——！这位是班克罗夫特先生，阁下。班克罗夫特先生，这位是莫里斯·杰坦爵士。」
+“莫里斯爵士——！这位是班克罗夫特先生，阁下。班克罗夫特先生，这位是莫里斯·杰坦爵士。”
 
 班克罗夫特先生的帽子扫到了地面，扑粉的头低垂着。
 
-「能与您重续旧谊，先生，我不胜欣喜。」
+“能与您重续旧谊，先生，我不胜欣喜。”
 
 莫里斯爵士微一颔首。
 
-「听说您有意在费蒂尔迪安盘桓几周？」他说。一阵忍住的笑意似乎在他身上发颤。「您务必见见我儿子菲利普。」
+“听说您有意在费蒂尔迪安盘桓几周？”他说。一阵忍住的笑意似乎在他身上发颤。“您务必见见我儿子菲利普。”
 
 ===Original===
 “Nothing could give me more pleasure,” Bancroft assured him. “I shall hope to do so at once. I am transported to meet such old friends, and to find that one”﻿—he bowed to Cleone﻿—“had not forgot me.”
@@ -1409,17 +1460,18 @@ Cleone slipped her hand in his arm.
 “Why, it’s very kind of you, Sir Maurice. Thank you very much.”
 
 ===Chinese===
-「那再令我愉快不过了，」班克罗夫特向他保证，「我盼着立刻就能见面。同老友重逢，又发现其中一位」——他朝克莱奥妮一躬——「竟没有忘记我，真叫我心花怒放。」
 
-「哼！」莫里斯爵士高深莫测地说。忽然，他朝这年轻人绽开笑脸。「我是特意骑马来请查特里斯先生星期三赏光来舍下用晚餐的——」
+“那再令我愉快不过了，”班克罗夫特向他保证，“我盼着立刻就能见面。同老友重逢，又发现其中一位”——他朝克莱奥妮一躬——“竟没有忘记我，真叫我心花怒放。”
 
-「荣幸之至，荣幸之至！」已经走过来的查特里斯先生连连点头。
+“哼！”莫里斯爵士高深莫测地说。忽然，他朝这年轻人绽开笑脸。“我是特意骑马来请查特里斯先生星期三赏光来舍下用晚餐的——”
 
-「——连同太太和克莱奥妮。你肯来么，亲爱的？我已经同你妈妈说好了。」
+“荣幸之至，荣幸之至！”已经走过来的查特里斯先生连连点头。
+
+“——连同太太和克莱奥妮。你肯来么，亲爱的？我已经同你妈妈说好了。”
 
 克莱奥妮把手滑进他的臂弯。
 
-「哎呀，您太客气了，莫里斯爵士。多谢您。」
+“哎呀，您太客气了，莫里斯爵士。多谢您。”
 
 ===Original===
 He patted the little hand. Then he again transferred his attention to Mr. Bancroft.
@@ -1445,27 +1497,28 @@ Cleone dimpled charmingly.
 “Of course not. But I think, with you, that it would be a very good plan. The boy is too stolid and cocksure.”
 
 ===Chinese===
+
 他拍拍那只小手，随即又把注意力转回班克罗夫特先生身上。
 
-「想必您也肯赏光，先生？」
+“想必您也肯赏光，先生？”
 
-「您太盛情了，先生。我赶忙领受。您方才说，是星期三？万分的乐意！」
+“您太盛情了，先生。我赶忙领受。您方才说，是星期三？万分的乐意！”
 
-「克莱奥妮，亲爱的，扶我到那丛玫瑰边上去。劳驾替我挑一朵钮孔花——不，不，查特里斯，要她亲手摘的！」他把克莱奥妮带到花园另一头，撇下班克罗夫特先生好不落寞。等走到听不见的地方，莫里斯爵士低头望进那双促狭的蓝眼睛。「亲爱的，你是个小妖精。」
+“克莱奥妮，亲爱的，扶我到那丛玫瑰边上去。劳驾替我挑一朵钮孔花——不，不，查特里斯，要她亲手摘的！”他把克莱奥妮带到花园另一头，撇下班克罗夫特先生好不落寞。等走到听不见的地方，莫里斯爵士低头望进那双促狭的蓝眼睛。“亲爱的，你是个小妖精。”
 
 克莱奥妮娇媚地现出酒窝。
 
-「我不知道您为什么这样说，爵士。」
+“我不知道您为什么这样说，爵士。”
 
-「当然不知道，」莫里斯爵士附和，「那么这回玩的是什么把戏？是想叫菲利普吃醋，嗯？」
+“当然不知道，”莫里斯爵士附和，“那么这回玩的是什么把戏？是想叫菲利普吃醋，嗯？”
 
-「爵士！您怎么可以！」
+“爵士！您怎么可以！”
 
-「我的宝贝，你的那点事我一清二楚，因为我是个老头子了。只管去叫菲利普吃醋。」
+“我的宝贝，你的那点事我一清二楚，因为我是个老头子了。只管去叫菲利普吃醋。”
 
-「我敢说，我从来没有——」
+“我敢说，我从来没有——”
 
-「当然没有。不过，我同你想的一样，觉得这是个顶好的办法。那孩子太死板，也太自以为是。」
+“当然没有。不过，我同你想的一样，觉得这是个顶好的办法。那孩子太死板，也太自以为是。”
 
 ===Original===
 “Cock﻿—Oh, indeed!”
@@ -1489,23 +1542,24 @@ Sir Maurice kissed her.
 Cleone blushed fiery red and hid her face in his coat.
 
 ===Chinese===
-「自以为——哦，可不是嘛！」
 
-「所以呢，你要是把菲利普从脚趾到头顶抖擞个遍——你就赚得一位父亲的祝福了。」
+“自以为——哦，可不是嘛！”
+
+“所以呢，你要是把菲利普从脚趾到头顶抖擞个遍——你就赚得一位父亲的祝福了。”
 
 克莱奥妮强忍住颤抖的嘴唇。
 
-「爵士——您是个——非常淘气的——同谋。」
+“爵士——您是个——非常淘气的——同谋。”
 
-「就这么说定了，」莫里斯爵士说，「现在替我挑朵玫瑰吧，小女巫。天哪，我要是年轻十岁，就自己动手叫菲利普吃醋了！」
+“就这么说定了，”莫里斯爵士说，“现在替我挑朵玫瑰吧，小女巫。天哪，我要是年轻十岁，就自己动手叫菲利普吃醋了！”
 
 克莱奥妮踮起脚尖，双手搭上他的肩膀。
 
-「您坏透了，坏得不得了。」她正色告诉他。
+“您坏透了，坏得不得了。”她正色告诉他。
 
 莫里斯爵士吻了她。
 
-「你也一样，小妖精，我想收你做儿媳妇。咱俩对脾气得很。」
+“你也一样，小妖精，我想收你做儿媳妇。咱俩对脾气得很。”
 
 克莱奥妮脸红得像火烧，把脸埋进他的外衣里。
 
@@ -1525,19 +1579,20 @@ Philip came into the library, riding-whip in hand. He had been on the fields all
 “And﻿—and did you go to﻿—Sharley House?”
 
 ===Chinese===
+
 莫里斯爵士一路策马回家，沉浸在思索里。他时不时暗自轻笑，可过后见到儿子时，又板起一如既往的面孔。
 
 菲利普手执马鞭走进书房。他在田里待了一上午，莫里斯爵士嫌恶地看了看他的靴子。菲利普一屁股坐进椅子里。
 
-「两块大草场割完了，先生。下礼拜该能收尾。」他焦急地望了望窗外，「但愿雨下不来。」
+“两块大草场割完了，先生。下礼拜该能收尾。”他焦急地望了望窗外，“但愿雨下不来。”
 
-「哦，下不来。」他父亲安然答道。
+“哦，下不来。”他父亲安然答道。
 
-「我可说不准。去年夏天干草都黑了。您——呃——您骑马进村了？」
+“我可说不准。去年夏天干草都黑了。您——呃——您骑马进村了？”
 
-「进了。」
+“进了。”
 
-「那——那您去没去——沙利宅？」
+“那——那您去没去——沙利宅？”
 
 ===Original===
 “Ay.”
@@ -1561,25 +1616,26 @@ The whip fell to the ground.
 “He was sitting in the arbour, talking to Cleone.”
 
 ===Chinese===
-「去了。」
 
-「他们——他们应了没有？」菲利普摆弄着马鞭，装出满不在乎的样子。
+“去了。”
 
-「应了。我还遇见了班克罗夫特那家伙。」
+“他们——他们应了没有？”菲利普摆弄着马鞭，装出满不在乎的样子。
 
-「哦！」菲利普说，「在哪儿？」
+“应了。我还遇见了班克罗夫特那家伙。”
 
-「玫瑰园里。」莫里斯爵士打个呵欠。
+“哦！”菲利普说，“在哪儿？”
+
+“玫瑰园里。”莫里斯爵士打个呵欠。
 
 马鞭掉到了地上。
 
-「什么？玫瑰园？谁家的玫瑰园？」
+“什么？玫瑰园？谁家的玫瑰园？”
 
-「自然是沙利宅的。」
+“自然是沙利宅的。”
 
-「他在——在那儿干什么？」
+“他在——在那儿干什么？”
 
-「他坐在凉亭里，正同克莱奥妮说话。」
+“他坐在凉亭里，正同克莱奥妮说话。”
 
 ===Original===
 “Confound him!” growled Philip, as if his worst fears were realised. “What’s he like?”
@@ -1599,21 +1655,22 @@ Sir Maurice glanced across at him.
 “Five!” said Philip emphatically.
 
 ===Chinese===
-「该死的！」菲利普咆哮道，仿佛他最坏的担心全应验了，「他什么样？」
+
+“该死的！”菲利普咆哮道，仿佛他最坏的担心全应验了，“他什么样？”
 
 莫里斯爵士瞥了他一眼。
 
-「他同你差不多高——兴许略高点。他——啊——似乎舌头软和，风度也讨喜。」
+“他同你差不多高——兴许略高点。他——啊——似乎舌头软和，风度也讨喜。”
 
-「哦，是么？」菲利普的嗓音森然得吓人。
+“哦，是么？”菲利普的嗓音森然得吓人。
 
-「他跟克莱奥妮正在重叙旧谊呢。」
+“他跟克莱奥妮正在重叙旧谊呢。”
 
-「哦，是么？什么旧谊？他从来就不是我们的朋友！」
+“哦，是么？什么旧谊？他从来就不是我们的朋友！”
 
-「是啊，也算不上，」莫里斯爵士无辜地说，「他比你大六七岁，对不对？」
+“是啊，也算不上，”莫里斯爵士无辜地说，“他比你大六七岁，对不对？”
 
-「五岁！」菲利普斩钉截铁地说。
+“五岁！”菲利普斩钉截铁地说。
 
 ===Original===
 “Only five? Of course, he looks and seems older, but he has seen more of the world, which accounts for it.”
@@ -1631,19 +1688,20 @@ Up sprang Philip in great annoyance.
 “Why not? What do we want with him?”
 
 ===Chinese===
-「才五岁？也难怪，他看着、听着都显老些，不过他见过的世面多，这就说通了。」
+
+“才五岁？也难怪，他看着、听着都显老些，不过他见过的世面多，这就说通了。”
 
 对此菲利普全然不予作答，只带着几分狐疑望住父亲。莫里斯爵士慢条斯理地过了两三分钟，才又开口。
 
-「对了，菲利普，班克罗夫特星期三来我们家吃饭。」
+“对了，菲利普，班克罗夫特星期三来我们家吃饭。”
 
 菲利普一跃而起，大为光火。
 
-「您说什么，先生？来这儿吃饭，还挑星期三？您总不是自己请那家伙来的吧？」
+“您说什么，先生？来这儿吃饭，还挑星期三？您总不是自己请那家伙来的吧？”
 
-「正是我请的。」莫里斯爵士坦然答道，「有何不可？」
+“正是我请的。”莫里斯爵士坦然答道，“有何不可？”
 
-「有何不可？我们要他干什么？」
+“有何不可？我们要他干什么？”
 
 ===Original===
 “It remains to be seen.” Sir Maurice hid a smile. “Bancroft is most desirous of meeting you.”
@@ -1663,23 +1721,24 @@ Philip glared at him.
 At that Philip stalked out of the room, leaving his father a prey to indecent mirth.
 
 ===Chinese===
-「那要走着瞧了。」莫里斯爵士掩住一个笑，「班克罗夫特可是热切得很，想同你认识。」
+
+“那要走着瞧了。”莫里斯爵士掩住一个笑，“班克罗夫特可是热切得很，想同你认识。”
 
 菲利普发出一声介于哼和喷鼻之间的声音。
 
-「依我看，他是想接着纠缠克——克莱奥妮小姐。」他反唇相讥。
+“依我看，他是想接着纠缠克——克莱奥妮小姐。”他反唇相讥。
 
-「嗯，她是个漂亮人儿。」他父亲说。
+“嗯，她是个漂亮人儿。”他父亲说。
 
 菲利普瞪住他。
 
-「我要是发现他拿他那套该死的殷勤纠缠克莱奥妮，我就——我就——」
+“我要是发现他拿他那套该死的殷勤纠缠克莱奥妮，我就——我就——”
 
-「哦，我看她并不觉得受纠缠。」莫里斯爵士答道。
+“哦，我看她并不觉得受纠缠。”莫里斯爵士答道。
 
 一听这话，菲利普大步冲出房去，留下他父亲一个人笑得不亦乐乎，全不成体统。
 
-## IV / 四
+## IV / 第四章
 
 ===Original===
 The Trouble Comes to a Head
@@ -1701,6 +1760,7 @@ Sir Maurice came forward, very stately in black with touches of purple.
 Bancroft turned on his heel to face Philip. He bowed again, slightly flourishing his handkerchief.
 
 ===Chinese===
+
 星期三下午五点半，亨利·班克罗夫特先生被引进杰坦之傲的客厅。正如他自己有意安排的那样，他到得最迟。
 
 莫里斯爵士站在空炉膛前，正同查特里斯先生说话；太太坐在长沙发上，女儿陪在身边，菲利普立在不远处。班克罗夫特先生通报进来时，众人一齐抬头，菲利普站起身——生平头一回，他痛切地意识到自己那件不合身的外衣和没有扑粉的头发。
@@ -1709,7 +1769,7 @@ Bancroft turned on his heel to face Philip. He bowed again, slightly flourishing
 
 莫里斯爵士迎上前来，一身黑色缀着紫调，庄重得很。
 
-「啊，班克罗夫特先生！不用我替您引见这几位女眷了，我知道。」他停了停，好让班克罗夫特朝长沙发那边抛去一个慵懒的眼波。「我想，您同我儿子彼此不至于全然陌生吧？」
+“啊，班克罗夫特先生！不用我替您引见这几位女眷了，我知道。”他停了停，好让班克罗夫特朝长沙发那边抛去一个慵懒的眼波。“我想，您同我儿子彼此不至于全然陌生吧？”
 
 班克罗夫特转身正对菲利普，又鞠了一躬，手帕轻轻一挥。
 
@@ -1733,23 +1793,24 @@ Instantly he swept round.
 “I thank you for the past tense, Mistress Cleone! At least, I am no longer so aged.”
 
 ===Chinese===
-「昔年的玩伴，」他低声说，「您的恭顺仆人，杰坦先生。」
+
+“昔年的玩伴，”他低声说，“您的恭顺仆人，杰坦先生。”
 
 菲利普笨拙地回了礼。
 
-「再见到您非常高兴，先生。」他说，打定主意要对这位最讨嫌的客人以礼相待。「您——呃——打算久住么？」
+“再见到您非常高兴，先生。”他说，打定主意要对这位最讨嫌的客人以礼相待。“您——呃——打算久住么？”
 
 班克罗夫特耸起肩膀，摊开双手。
 
-「本来没这么打算，先生，不过如今」——又一记眼波飞向克莱奥妮——「我想——也许——会吧！」他微微一笑，一双眼睛又快又刁地把菲利普浑身打量了一遍。「您可知道，先生，我敢起誓我差点认不出您了。您长得可真不少。」
+“本来没这么打算，先生，不过如今”——又一记眼波飞向克莱奥妮——“我想——也许——会吧！”他微微一笑，一双眼睛又快又刁地把菲利普浑身打量了一遍。“您可知道，先生，我敢起誓我差点认不出您了。您长得可真不少。”
 
 克莱奥妮插进谈话。
 
-「您从前比菲利普、比詹姆斯、比我都大那么多呢，班克罗夫特先生！」
+“您从前比菲利普、比詹姆斯、比我都大那么多呢，班克罗夫特先生！”
 
 他霎时转过身来。
 
-「多谢您用过去式，克莱奥妮小姐！至少，我如今不算那么老态了。」
+“多谢您用过去式，克莱奥妮小姐！至少，我如今不算那么老态了。”
 
 ===Original===
 “Why, sir, have you lost your years?” she asked.
@@ -1765,17 +1826,18 @@ Instantly he swept round.
 “Vanity, madam, mates not with such beauty as that of your daughter,” he retaliated. To the right he could see Philip, glowering, and his mischievous soul laughed. Then Sir Maurice claimed his attention, and he turned away.
 
 ===Chinese===
-「哎呀，先生，您把岁数丢了么？」她问。
 
-「在您身边，丢了，夫人。这有什么奇怪？」
+“哎呀，先生，您把岁数丢了么？”她问。
 
-「哦，我可真是受宠若惊，先生！」克莱奥妮展开扇子，举在脸前。
+“在您身边，丢了，夫人。这有什么奇怪？”
 
-「不是受宠若惊，克莱奥妮小姐，是恰如其分的赏识。」
+“哦，我可真是受宠若惊，先生！”克莱奥妮展开扇子，举在脸前。
 
-「嗐！」查特里斯太太说，「您怎么能说这种话，班克罗夫特先生？我宣告，您要把我女儿夸出虚荣心来了！」
+“不是受宠若惊，克莱奥妮小姐，是恰如其分的赏识。”
 
-「虚荣心么，夫人，同令嫒这等美貌是攀不上亲的。」他反唇相讥。他瞥见右边的菲利普正虎着脸，肚里的促狭鬼便笑开了。随后莫里斯爵士把他唤了过去，他才转开身。
+“嗐！”查特里斯太太说，“您怎么能说这种话，班克罗夫特先生？我宣告，您要把我女儿夸出虚荣心来了！”
+
+“虚荣心么，夫人，同令嫒这等美貌是攀不上亲的。”他反唇相讥。他瞥见右边的菲利普正虎着脸，肚里的促狭鬼便笑开了。随后莫里斯爵士把他唤了过去，他才转开身。
 
 ===Original===
 Philip walked to the couch and stood behind it, resting his arm on the back. He leaned over Cleone with an air of possession.
@@ -1793,17 +1855,18 @@ A dull red crept to the roots of Philip’s hair. He spoke lower still.
 A strangely tender light came into her eyes.
 
 ===Chinese===
+
 菲利普走到长沙发后，一条手臂搭上沙发背，用一种占有者的姿态朝克莱奥妮俯下身去。
 
-「打扮得花里胡哨的戏子！」他附在她耳边咕哝。
+“打扮得花里胡哨的戏子！”他附在她耳边咕哝。
 
 克莱奥妮仰脸朝他笑。
 
-「哎呀，先生，在我的容貌问题上，您跟他吵翻了么？」她一问，立时堵得他说不出话。她的笑转成嗔怪。「该您接词了，先生；我是不是该受冷落？」
+“哎呀，先生，在我的容貌问题上，您跟他吵翻了么？”她一问，立时堵得他说不出话。她的笑转成嗔怪。“该您接词了，先生；我是不是该受冷落？”
 
 一片暗红爬上菲利普的发根。他说得更低了。
 
-「你知道——我怎么看你，克莱奥妮。我没法——把心里想的——装点成漂亮话说出来。」
+“你知道——我怎么看你，克莱奥妮。我没法——把心里想的——装点成漂亮话说出来。”
 
 她的眼里漾起一缕异样的柔情。
 
@@ -1821,13 +1884,14 @@ Philip straightened at once, but he still stood behind her. Bancroft met his eye
 When dinner was announced, Cleone was talking to Bancroft. It was but natural that he should offer her his arm, but to Philip it seemed a most officious, impudent action. Sir Maurice led Madam Charteris into the dining-room; Mr. Charteris and Philip brought up the rear.
 
 ===Chinese===
-「你可以试试嘛，菲利普。」她说。
 
-「什么，在这儿？我才不！我不是那种当众歌唱你的妩媚的人。」他短促地一笑。「原来这就是你想要的？」
+“你可以试试嘛，菲利普。”她说。
+
+“什么，在这儿？我才不！我不是那种当众歌唱你的妩媚的人。”他短促地一笑。“原来这就是你想要的？”
 
 那缕柔情熄灭了。
 
-「不，先生。我想要的是，请您别俯得这么近。您挤着我了。」
+“不，先生。我想要的是，请您别俯得这么近。您挤着我了。”
 
 菲利普立刻直起身，却仍站在她身后。班克罗夫特迎上他的目光，一眼就读出了其中的挑战。他捻着单眼镜，微微一笑。
 
@@ -1871,19 +1935,20 @@ The party came to an end at last; Philip was alone with his father. Sir Maurice 
 “You perhaps conceive Mr. Bancroft a perfect gentleman?”
 
 ===Chinese===
+
 宴席终于散了；菲利普独自同父亲留在客厅。莫里斯爵士以手支颐，饶有兴味地望着他。菲利普半晌不言语，末了才把目光从窗外收回来，看向父亲。
 
-「而那个，」他刻毒地说，「就是您要我成为的样子。一个自命不凡、涂脂抹粉的浮华子，见着过路的每个女人就点头哈腰、挤眉弄眼！」
+“而那个，”他刻毒地说，“就是您要我成为的样子。一个自命不凡、涂脂抹粉的浮华子，见着过路的每个女人就点头哈腰、挤眉弄眼！”
 
-「绝非如此。」莫里斯爵士取出鼻烟盒，打开。「那是天底下我最不愿你成为的东西。」
+“绝非如此。”莫里斯爵士取出鼻烟盒，打开。“那是天底下我最不愿你成为的东西。”
 
-「您说过——」
+“您说过——”
 
-「我说的是，要你做个十分完美的绅士，识得这个世界和它的路数。」
+“我说的是，要你做个十分完美的绅士，识得这个世界和它的路数。”
 
-「那么？——」
+“那么？——”
 
-「你大概把班克罗夫特先生当成完美的绅士了？」
+“你大概把班克罗夫特先生当成完美的绅士了？”
 
 ===Original===
 “Not I! ’Tis you who﻿—”
@@ -1907,25 +1972,26 @@ Philip answered quickly.
 “Cleone, sir, will﻿—give herself where she pleases, but she is not one to overrate the tricks of such as Bancroft.”
 
 ===Chinese===
-「我才没有！是您——」
+
+“我才没有！是您——”
 
 莫里斯爵士举起一只秀气的手。
 
-「恕我！是你自己认定我这么想。班克罗夫特先生，诚如你一针见血所言，是个自命不凡、涂脂抹粉的傀儡。但他竭力模仿的，是我本人这个路数；是我愿你成为的那个东西。你是个乡巴佬，亲爱的；他是个娇生惯养的玩偶。努把力，去做个介于两者之间的东西吧。」
+“恕我！是你自己认定我这么想。班克罗夫特先生，诚如你一针见血所言，是个自命不凡、涂脂抹粉的傀儡。但他竭力模仿的，是我本人这个路数；是我愿你成为的那个东西。你是个乡巴佬，亲爱的；他是个娇生惯养的玩偶。努把力，去做个介于两者之间的东西吧。”
 
-「我宁可做现在的我！」
+“我宁可做现在的我！”
 
-「也就是个自命不凡的蠢汉。」
+“也就是个自命不凡的蠢汉。”
 
-「先生！」
+“先生！”
 
 莫里斯爵士拄着手杖站起身。
 
-「做你的本我好了，我的儿子，只是你想一想——克莱奥妮会更喜欢哪一个？是那位向她献优雅的敬意、拿蜜语灌她耳朵的人，还是那位在她面前张口结舌、不修边幅、不把她当年轻貌美的姑娘、只当她是他命中注定私产的人？」
+“做你的本我好了，我的儿子，只是你想一想——克莱奥妮会更喜欢哪一个？是那位向她献优雅的敬意、拿蜜语灌她耳朵的人，还是那位在她面前张口结舌、不修边幅、不把她当年轻貌美的姑娘、只当她是他命中注定私产的人？”
 
 菲利普飞快地答道。
 
-「克莱奥妮，先生，会——把她自己给她乐意给的人，可她不是那种高看班克罗夫特之流花招的人。」
+“克莱奥妮，先生，会——把她自己给她乐意给的人，可她不是那种高看班克罗夫特之流花招的人。”
 
 ===Original===
 “Or to underrate the discomforts of tying herself to one who is tied to the soil and his own pleasure,” said Sir Maurice softly.
@@ -1943,19 +2009,20 @@ The grey eyes met his, a trifle hurt.
 “A warning, sir?”
 
 ===Chinese===
-「也未必会小看，把自己拴给一个拴在土地上、拴在自己喜好里的人的苦处。」莫里斯爵士轻声说。
+
+“也未必会小看，把自己拴给一个拴在土地上、拴在自己喜好里的人的苦处。”莫里斯爵士轻声说。
 
 那双灰眼睛迎上他的目光，带着一点受伤的神气。
 
-「我自私么，父亲？就因为我不肯变成我所鄙夷的东西？」
+“我自私么，父亲？就因为我不肯变成我所鄙夷的东西？”
 
-「还狭隘，菲利普——鄙夷你自己并不了解的东西。」
+“还狭隘，菲利普——鄙夷你自己并不了解的东西。”
 
-「多谢！」年轻人的嗓音苦极了。「原来我该做一只涂了彩的鹦鹉！我告诉您，先生，克莱奥妮必须照我本来的样子接受我。」
+“多谢！”年轻人的嗓音苦极了。“原来我该做一只涂了彩的鹦鹉！我告诉您，先生，克莱奥妮必须照我本来的样子接受我。”
 
-「不然就照你本来的样子离开你。」莫里斯爵士温和地说。
+“不然就照你本来的样子离开你。”莫里斯爵士温和地说。
 
-「这是警告么，先生？」
+“这是警告么，先生？”
 
 ===Original===
 “That’s for you to judge, child. And now I’ll to bed.” He paused, looking at his son.
@@ -1979,15 +2046,16 @@ Despite the lisping conceit of Mr. Bancroft, his polished phrases and his elegan
 At the end of the week the trouble came to a head. In the garden of Sharley House, before Cleone, Mr. Bancroft threw veiled taunts at Philip, and very thinly veiled sneers. He continued to hold the younger man’s lack of polish up to scorn, always smiling and urbane.
 
 ===Chinese===
-「这要你自己判断，孩子。现在我要去睡了。」他顿了顿，看着儿子。
+
+“这要你自己判断，孩子。现在我要去睡了。”他顿了顿，看着儿子。
 
 菲利普走到他跟前。
 
-「晚安，先生。」
+“晚安，先生。”
 
 莫里斯爵士微笑着伸出手。
 
-「晚安，我的儿子。」
+“晚安，我的儿子。”
 
 菲利普吻了吻他的手指。
 
@@ -2015,19 +2083,20 @@ Philip stood very straight, shoulders squared.
 “﻿—and I resent it. There is that in your manner to which I object.”
 
 ===Chinese===
-克莱奥妮认出了菲利普眼里的凶光。她有点害怕，想把这裂缝抹平。可等地随后回屋去时，菲利普拦住了正要跟上的班克罗夫特先生。
 
-「同您说句话，先生。」
+克莱奥妮认出了菲利普眼里的凶光。她有点害怕，想把这裂缝抹平。可等她随后回屋去时，菲利普拦住了正要跟上的班克罗夫特先生。
+
+“同您说句话，先生。”
 
 班克罗夫特转过身，眉毛挑起，嘴唇几乎带着讥诮地卷着。
 
 菲利普站得笔直，双肩张齐。
 
-「您存心取笑我，先生——」
+“您存心取笑我，先生——”
 
-「我？」班克罗夫特懒洋洋地插话，「亲爱的先生！」
+“我？”班克罗夫特懒洋洋地插话，“亲爱的先生！”
 
-「——我对此很不满。您对我的那副做派，我有异议。」
+“——我对此很不满。您对我的那副做派，我有异议。”
 
 ===Original===
 Bancroft’s brows rose higher.
@@ -2051,25 +2120,26 @@ The colour flooded Philip’s face.
 “Perhaps because you are afraid,” he said quickly, guarding his temper.
 
 ===Chinese===
+
 班克罗夫特的眉毛挑得更高了。
 
-「对——我的——做派——您有——异议……」他轻轻重复。
+“对——我的——做派——您有——异议……”他轻轻重复。
 
-「但愿我说得够明白？」菲利普厉声道。
+“但愿我说得够明白？”菲利普厉声道。
 
 班克罗夫特举起单眼镜，透过它把菲利普从脚趾一路研究到头顶。
 
-「您该不会是想要个说法吧？」他拖长了调子说。
+“您该不会是想要个说法吧？”他拖长了调子说。
 
-「岂止想要，」菲利普回敬，「是拿定了主意要。」
+“岂止想要，”菲利普回敬，“是拿定了主意要。”
 
 他又被端详了一遍。班克罗夫特先生脸上的笑扩大了。
 
-「我不跟小学生打架。」他说。
+“我不跟小学生打架。”他说。
 
 血涌上了菲利普的脸。
 
-「也许是因为您害怕，」他飞快地说，一面攥住自己的火气。
+“也许是因为您害怕，”他飞快地说，一面攥住自己的火气。
 
 ===Original===
 “Perhaps,” nodded Bancroft. “Yet I have not the reputation of a coward.”
@@ -2091,21 +2161,22 @@ It was Bancroft’s turn to flush.
 Under his powder Bancroft was fiery red.
 
 ===Chinese===
-「也许吧，」班克罗夫特点头，「不过我可没有懦夫的名声。」
+
+“也许吧，”班克罗夫特点头，“不过我可没有懦夫的名声。”
 
 菲利普如鹰隼般扑击。
 
-「据我所知，先生，您有的是浪荡子的名声！」
+“据我所知，先生，您有的是浪荡子的名声！”
 
 这回轮到班克罗夫特脸红了。
 
-「我——请——您——再说一遍？」
+“我——请——您——再说一遍？”
 
-「有此必要。」菲利普一躬，多日来头一回觉得痛快。
+“有此必要。”菲利普一躬，多日来头一回觉得痛快。
 
-「你这——无礼的小子！」班克罗夫特喘道。
+“你这——无礼的小子！”班克罗夫特喘道。
 
-「我宁可当无礼的小子，先生，也不当无礼又抹粉的浮华子。」
+“我宁可当无礼的小子，先生，也不当无礼又抹粉的浮华子。”
 
 粉底下，班克罗夫特涨得通红。
 
@@ -2121,15 +2192,16 @@ Bancroft sneered at him.
 “A trifle countrified, Mr. Jettan. Do you propose to dispense with such needless formalities as seconds?”
 
 ===Chinese===
-「看来您是非讨不可了，杰坦先生。时间地点，悉听尊便。」
+
+“看来您是非讨不可了，杰坦先生。时间地点，悉听尊便。”
 
 菲利普拍了拍剑柄，班克罗夫特这才头一回注意到他佩着剑。
 
-「我留意到，班克罗夫特先生，您向来剑不离身。所以我预先留意，也佩上了我的。『时间』就是现在，『地点』就是那边！」他指向环着花园的树篱上方、篱外的矮树林。这一手戏剧效果漂亮极了，他自己也颇为得意。
+“我留意到，班克罗夫特先生，您向来剑不离身。所以我预先留意，也佩上了我的。‘时间’就是现在，‘地点’就是那边！”他指向环着花园的树篱上方、篱外的矮树林。这一手戏剧效果漂亮极了，他自己也颇为得意。
 
 班克罗夫特朝他冷笑。
 
-「未免有点土气，杰坦先生。您打算省掉助手之类不必要的繁文缛节么？」
+“未免有点土气，杰坦先生。您打算省掉助手之类不必要的繁文缛节么？”
 
 ===Original===
 “I think we can trust each other,” said Philip grandly.
@@ -2145,13 +2217,14 @@ Twenty minutes later Philip walked into the hall of Sharley House, a handkerchie
 Cleone’s eyes flew to his crooked arm.
 
 ===Chinese===
-「我想咱们信得过彼此。」菲利普豪迈地说。
 
-「那就请您头前带路。」班克罗夫特一躬。
+“我想咱们信得过彼此。”菲利普豪迈地说。
+
+“那就请您头前带路。”班克罗夫特一躬。
 
 接下来的事就不那么漂亮了。班克罗夫特精于决斗之道；菲利普生平从未交过手。击剑从来引不起他的兴趣，莫里斯爵士也早已死了心，只教得他一点入门的架势。不过，他怒极而无畏，班克罗夫特却想拿他耍着玩。他戳刺得那样狂、那样没章法，班克罗夫特一时失措，臂上结结实实挨了一道口子。此后他谨慎起来，没过多少回合，便在菲利普持剑臂的肘弯上方又轻巧又艺术地刺了一记。菲利普的剑一晃、落地，他便拿手帕拭净自己的剑，归鞘，一躬。
 
-「望您引以为戒，先生。」他说完，不等菲利普拾剑，径自走了。
+“望您引以为戒，先生。”他说完，不等菲利普拾剑，径自走了。
 
 二十分钟后，菲利普走进沙利宅的门厅，一条手帕紧紧缠在臂上，求见克莱奥妮小姐。听说她在起居室，他大步闯了进去。
 
@@ -2171,17 +2244,18 @@ Cleone sat down again. Her eyes flashed; Philip was nearer than ever to his down
 “I consider such a question an﻿—an impertinence!” cried Cleone. “What right have you to ask me such a thing?”
 
 ===Chinese===
-「哦！」她叫出声，半站起来，「你——你怎么了？你受伤了！」
 
-「区区小伤，不劳挂心，谢谢您。」菲利普答道，「我要你明明白白回答我，克莱奥妮。那家伙跟你算什么？」
+“哦！”她叫出声，半站起来，“你——你怎么了？你受伤了！”
+
+“区区小伤，不劳挂心，谢谢您。”菲利普答道，“我要你明明白白回答我，克莱奥妮。那家伙跟你算什么？”
 
 克莱奥妮重新坐下。她的眼睛里冒出火来；菲利普离栽跟头从未如此之近。
 
-「我完全听不懂您的话，先生。」她回答。
+“我完全听不懂您的话，先生。”她回答。
 
-「你爱不爱那个——那个昂首阔步的笨蛋？」菲利普问。
+“你爱不爱那个——那个昂首阔步的笨蛋？”菲利普问。
 
-「我认为这样的问题是一——一种冒犯！」克莱奥妮喊道，「您有什么权利问我这种事？」
+“我认为这样的问题是一——一种冒犯！”克莱奥妮喊道，“您有什么权利问我这种事？”
 
 ===Original===
 Philip’s brows met across the bridge of his nose.
@@ -2203,21 +2277,22 @@ Closer still came Philip, and spoke rather huskily.
 Still silence, but the blue eyes were downcast.
 
 ===Chinese===
+
 菲利普的眉毛在鼻梁上拧作一处。
 
-「你爱他？」
+“你爱他？”
 
-「不，我不爱！我是说——哦，您怎么敢？」
+“不，我不爱！我是说——哦，您怎么敢？”
 
 菲利普又逼近一步。怒容散了。
 
-「克莱奥妮——你可肯——你能不能——爱我？」
+“克莱奥妮——你可肯——你能不能——爱我？”
 
 克莱奥妮不作声。
 
 菲利普再逼近，嗓音有些发哑。
 
-「你肯不肯——嫁给我，克莱奥妮？」
+“你肯不肯——嫁给我，克莱奥妮？”
 
 依然沉默，可那双蓝眼睛低垂了。
 
@@ -2237,19 +2312,20 @@ Something in his voice brought tears to her eyes.
 “No?” Philip spoke very evenly. “But if I became﻿—your ideal﻿—you could marry me?”
 
 ===Chinese===
-「克莱奥妮，」菲利普笨嘴拙舌地说，「你——你总不是想要一个——碎步走路、满头扑粉的——花花公子。」
 
-「我也不想要一个——一个——生坯子——乡巴佬。」她狠心地说。
+“克莱奥妮，”菲利普笨嘴拙舌地说，“你——你总不是想要一个——碎步走路、满头扑粉的——花花公子。”
+
+“我也不想要一个——一个——生坯子——乡巴佬。”她狠心地说。
 
 菲利普挺直了身子。
 
-「你就这么看我，克莱奥妮？」
+“你就这么看我，克莱奥妮？”
 
 他嗓音里的一点什么，把眼泪催进了她的眼睛。
 
-「我——不——我——哦，菲利普，你*这个样子*我绝不能嫁！」
+“我——不——我——哦，菲利普，你*这个样子*我绝不能嫁！”
 
-「不能？」菲利普说得极平稳。「可要是我变成——你理想中的模样——你就能嫁我了？」
+“不能？”菲利普说得极平稳。“可要是我变成——你理想中的模样——你就能嫁我了？”
 
 ===Original===
 “I﻿—oh, you should not﻿—ask such questions!”
@@ -2267,21 +2343,22 @@ She held out her hand, and when he kissed it her fingers clung for an instant.
 He bowed, still holding her hand, and then, without a word, released it, and marched out, very dignified. It was another fine tragic effect, but Cleone, when the door closed behind him, broke into an hysterical laugh. She was rather amazed, and a little apprehensive.
 
 ===Chinese===
-「我——哦，您不该——问这种问题！」
 
-「照我本来的样子——你不要。你不想要——一个诚实人的爱。你要的是玩偶的漂亮恭维。要是我肯学做——一只玩偶——你就肯嫁我。好，我学。往后你不会再被——一个诚实人的爱——搅得心烦了。我这就去伦敦——总有一天我会回来。别了，克莱奥妮。」
+“我——哦，您不该——问这种问题！”
 
-「哦——天哪——您要——要进城去？」她喘着气问。
+“照我本来的样子——你不要。你不想要——一个诚实人的爱。你要的是玩偶的漂亮恭维。要是我肯学做——一只玩偶——你就肯嫁我。好，我学。往后你不会再被——一个诚实人的爱——搅得心烦了。我这就去伦敦——总有一天我会回来。别了，克莱奥妮。”
 
-「既然这是您的愿望，是的。」他回答。
+“哦——天哪——您要——要进城去？”她喘着气问。
+
+“既然这是您的愿望，是的。”他回答。
 
 她伸出手，他吻下去时，她的手指恋恋地勾了一瞬。
 
-「回到我身边来，菲利普。」她低声说。
+“回到我身边来，菲利普。”她低声说。
 
 他握着她的手鞠了一躬，随后一言不发地松开，昂首大步走了出去，好不庄重。这又是一手漂亮的悲剧效果，可屋门在他身后一关上，克莱奥妮便爆出一阵歇斯底里的笑。她自己颇觉惊讶，还有一点点心慌。
 
-## V / 五
+## V / 第五章
 
 ===Original===
 In Which Philip Finds That His Uncle Is More Sympathetic Than His Father
@@ -2303,17 +2380,18 @@ Philip threw himself down upon a bench.
 “I’m no match for him. He﻿—pinked me with some ease.”
 
 ===Chinese===
-菲利普回了家，满怀交战的情绪。他生克莱奥妮的气，为她那——照他的说法——薄情伤了心，可她又是那么可爱，仍旧浑身都是叫人动心的地方。直到此刻他才明白，她对他的幸福是多么不可或缺。她不肯嫁他，除非他改造自己，学会照班克罗夫特那样行事——她的意思就是这。她不爱现在的他；她要的是打磨，是花边和褶裥。菲利普抿紧了嘴唇。她会得到的——可他愤怒难平，愤怒得很。接着他想起父亲，火气更旺了。这两个人有什么权利，要把他改造成一个彻头彻尾虚伪、轻浮、没有男人气的东西？父亲听说他要「变成一位绅士」，准会乐开花。连父亲都觉得现在的他一无是处。好，他们要什么就给他们什么——到时候没准他们就后悔了。一阵自怜涌上来，他想自己多么深爱这两个人。他一个都不要他们变，他爱的是他们本来的样子；可他们……他觉得又痛又委屈。还有一桩事叫他膈应。他原是去找班克罗夫特先生算账的，到头来倒是班克罗夫特先生教训了他。这可不好受。班克罗夫特不光是言语的大师，也是刀剑的大师；而他菲利普，两样都不沾边。他翻来覆去地琢磨，又躁又烦。就这样，他回到了莫里斯爵士跟前。
+
+菲利普回了家，满怀交战的情绪。他生克莱奥妮的气，为她那——照他的说法——薄情伤了心，可她又是那么可爱，仍旧浑身都是叫人动心的地方。直到此刻他才明白，她对他的幸福是多么不可或缺。她不肯嫁他，除非他改造自己，学会照班克罗夫特那样行事——她的意思就是这。她不爱现在的他；她要的是打磨，是花边和褶裥。菲利普抿紧了嘴唇。她会得到的——可他愤怒难平，愤怒得很。接着他想起父亲，火气更旺了。这两个人有什么权利，要把他改造成一个彻头彻尾虚伪、轻浮、没有男人气的东西？父亲听说他要“变成一位绅士”，准会乐开花。连父亲都觉得现在的他一无是处。好，他们要什么就给他们什么——到时候没准他们就后悔了。一阵自怜涌上来，他想自己多么深爱这两个人。他一个都不要他们变，他爱的是他们本来的样子；可他们……他觉得又痛又委屈。还有一桩事叫他膈应。他原是去找班克罗夫特先生算账的，到头来倒是班克罗夫特先生教训了他。这可不好受。班克罗夫特不光是言语的大师，也是刀剑的大师；而他菲利普，两样都不沾边。他翻来覆去地琢磨，又躁又烦。就这样，他回到了莫里斯爵士跟前。
 
 他见父亲坐在平台上读尤维纳利斯（Juvenal）。莫里斯爵士抬眼一扫，看见了菲利普吊着的胳膊。他什么也没说，眼里却霎时闪过一道光。
 
 菲利普一屁股坐到长椅上。
 
-「哎，先生，班克罗夫特同我交过手了。」
+“哎，先生，班克罗夫特同我交过手了。”
 
-「我料到会有这一天。」他父亲点头。
+“我料到会有这一天。”他父亲点头。
 
-「我不是他的对手。他——不费什么劲就捅了我一下。」
+“我不是他的对手。他——不费什么劲就捅了我一下。”
 
 ===Original===
 Again Sir Maurice nodded.
@@ -2329,17 +2407,18 @@ Philip was silent.
 “Have I said so, sir?” Philip spoke sharply. “Cleone desires a beau﻿—she shall have one! I have told her that I shall not come to her until I am what﻿—she thinks﻿—is her desire! I will show her and you that I am not the dull-witted bumpkin you think me, fit for nothing better than”﻿—he mimicked his father’s tone﻿—“to till the earth! I’ll learn to be the painted fop you’d like to see me! Neither you nor she shall be offended longer by the sight of me as I am!”
 
 ===Chinese===
+
 莫里斯爵士又点点头。
 
-「还有——」菲利普说得艰难——「克莱奥妮——不要现在的——我。」他带几分怨气望向父亲。「不出您所料，先生，她更喜欢班克罗夫特之流的殷勤。」
+“还有——”菲利普说得艰难——“克莱奥妮——不要现在的——我。”他带几分怨气望向父亲。“不出您所料，先生，她更喜欢班克罗夫特之流的殷勤。”
 
-「于是——？」
+“于是——？”
 
 菲利普沉默。
 
-「于是杰坦先生就此退出战场。漂亮得很。」莫里斯爵士补了一句。
+“于是杰坦先生就此退出战场。漂亮得很。”莫里斯爵士补了一句。
 
-「我说过要退了么，先生？」菲利普的话锋利起来。「克莱奥妮要一位花花公子——她就该有一位！我已经告诉她，在我变成她——她认定是——她想要的东西之前，我不会再到她跟前去了！我要让她、也让您瞧瞧，我不是你们以为的那个蠢笨乡巴佬，只配」——他学着父亲的腔调——「『种地』！我这就学着做您乐见的那个抹粉浮华子！往后你们谁也不必再看见现在的我而倒胃口！」
+“我说过要退了么，先生？”菲利普的话锋利起来。“克莱奥妮要一位花花公子——她就该有一位！我已经告诉她，在我变成她——她认定是——她想要的东西之前，我不会再到她跟前去了！我要让她、也让您瞧瞧，我不是你们以为的那个蠢笨乡巴佬，只配”——他学着父亲的腔调——“‘种地’！我这就学着做您乐见的那个抹粉浮华子！往后你们谁也不必再看见现在的我而倒胃口！”
 
 ===Original===
 “Now, here’s a heat!” remarked Sir Maurice. “So you’ll to London, boy? To your uncle?”
@@ -2357,19 +2436,20 @@ Philip flung out his arm.
 “It’s also at Sharley House,” said his father dryly, “or why do you go to London?”
 
 ===Chinese===
-「嗬，好大的火气！」莫里斯爵士评道，「这么说你要去伦敦了，孩子？去找你叔叔？」
+
+“嗬，好大的火气！”莫里斯爵士评道，“这么说你要去伦敦了，孩子？去找你叔叔？”
 
 菲利普耸耸肩。
 
-「找他跟找别人一样。我无所谓。」
+“找他跟找别人一样。我无所谓。”
 
-「你这股劲头可配不上你的大事业，」莫里斯爵士说，眼里含着笑，「你必须全心全意投入你的冒险。」
+“你这股劲头可配不上你的大事业，”莫里斯爵士说，眼里含着笑，“你必须全心全意投入你的冒险。”
 
 菲利普猛地一挥手臂。
 
-「我的心在这儿，先生，在家里！」
+“我的心在这儿，先生，在家里！”
 
-「也在沙利宅，」他父亲干巴巴地说，「不然你去伦敦做什么？」
+“也在沙利宅，”他父亲干巴巴地说，“不然你去伦敦做什么？”
 
 ===Original===
 “Ay, it’s there! And I have the felicity of knowing that Cleone cares not one snap of her fingers for me! She trifles with me, and makes sport of me for her amusement!”
@@ -2383,11 +2463,12 @@ Sir Maurice returned to Juvenal.
 Not until his arm was healed did Philip set forth to London town. He parted amicably enough from his father, who gave him much advice, many introductions, and his blessing. Cleone he did not see at all, but when he had gone she went up to the Pride and held Sir Maurice’s hand very tightly. She shed a few tears; also she laughed a little. As for Sir Maurice﻿—well, he chided himself for a sentimental old fool, but with Philip’s departure had come a void which could only be filled by Philip’s return.
 
 ===Chinese===
-「是啊，在那儿！而且我有幸知道，克莱奥妮对我连一个响指的分量都没有！她拿我消遣，拿我寻开心！」
 
-「特拉-拉-拉-拉！」莫里斯爵士说，「那你去伦敦干什么？」
+“是啊，在那儿！而且我有幸知道，克莱奥妮对我连一个响指的分量都没有！她拿我消遣，拿我寻开心！”
 
-「去让她瞧瞧，我不是她以为的那个没脑子蠢汉！」菲利普答完，大步走掉。
+“特拉-拉-拉-拉！”莫里斯爵士说，“那你去伦敦干什么？”
+
+“去让她瞧瞧，我不是她以为的那个没脑子蠢汉！”菲利普答完，大步走掉。
 
 莫里斯爵士接着读他的尤维纳利斯。
 
@@ -2407,17 +2488,18 @@ Philip sank into a chair.
 “Artistic be damned!” said Philip, attacking it. Then he frowned. “H’m! No, Tom, ’tis a displeasing blend﻿—red and brown.”
 
 ===Chinese===
+
 侄儿被通报进来时，汤姆正在用早餐。已是正午，可汤姆昨夜辛苦了一宿。菲利普走进屋来，莫加特阴沉沉地觑着他，他风尘仆仆，鞍马劳顿，浑身僵直。他来得全无预兆，叔叔见了他却毫不惊讶。
 
-「来得正好，菲利普，我的孩子！这回又怎么了？」
+“来得正好，菲利普，我的孩子！这回又怎么了？”
 
 菲利普一屁股坐进椅子。
 
-「等我填饱肚子再说，」他咧嘴一笑，「那块牛里脊很合我的眼。」
+“等我填饱肚子再说，”他咧嘴一笑，“那块牛里脊很合我的眼。”
 
-「颜色可不算艺术，」汤姆端详着它说，「不过馋人，我认账。」
+“颜色可不算艺术，”汤姆端详着它说，“不过馋人，我认账。”
 
-「艺术见鬼去吧！」菲利普说着大动刀叉。随即皱眉。「哼！不，汤姆，这配色倒人胃口——红的配褐的。」
+“艺术见鬼去吧！”菲利普说着大动刀叉。随即皱眉。“哼！不，汤姆，这配色倒人胃口——红的配褐的。”
 
 ===Original===
 Tom looked at him in surprise.
@@ -2433,15 +2515,16 @@ Tom looked at him in surprise.
 Tom thereupon buried himself in the mass of correspondence that lay by his plate. When he came to the end, Philip had finished his repast. Tom pushed back his chair.
 
 ===Chinese===
+
 汤姆惊讶地看他。
 
-「颜色关你什么事，菲利普？」
+“颜色关你什么事，菲利普？”
 
-「不相干，上帝可怜见，」菲利普答道，埋头大嚼起来。
+“不相干，上帝可怜见，”菲利普答道，埋头大嚼起来。
 
-「这话我随声附和。」汤姆说，「你父亲可好？」
+“这话我随声附和。”汤姆说，“你父亲可好？”
 
-「还好；他叫我问候你。」
+“还好；他叫我问候你。”
 
 于是汤姆埋头处理盘边那一摞信件。处理完时，菲利普也已吃完。汤姆把椅子往后一推。
 
@@ -2465,21 +2548,22 @@ Tom stared at him. Then he burst out laughing.
 Tom choked his laughter.
 
 ===Chinese===
-「说吧，菲利普，什么风把你吹来的？莫加特，你这滑头，下去吧！」
+
+“说吧，菲利普，什么风把你吹来的？莫加特，你这滑头，下去吧！”
 
 菲利普等到房门在莫加特恋恋不舍的背影后关上。
 
-「我——得学着做——一位绅士。」他说。
+“我——得学着做——一位绅士。”他说。
 
 汤姆瞪住他，随即放声大笑。
 
-「老天爷，菲利普，竟到了这个地步？」
+“老天爷，菲利普，竟到了这个地步？”
 
-「我不明白你的意思。」菲利普恼道。
+“我不明白你的意思。”菲利普恼道。
 
-「什么！莫不是为了裙子？」
+“什么！莫不是为了裙子？”
 
-「汤姆，请你——请你——闭嘴！」
+“汤姆，请你——请你——闭嘴！”
 
 汤姆把笑硬咽了回去。
 
@@ -2501,21 +2585,22 @@ Philip hesitated.
 “Odd rot, what are ye now?”
 
 ===Chinese===
-「哦，我哑巴了！你打算怎么着手这件大事？」
 
-「我正想知道呢，汤姆。」
+“哦，我哑巴了！你打算怎么着手这件大事？”
 
-「而教你的就是我？」
+“我正想知道呢，汤姆。”
+
+“而教你的就是我？”
 
 菲利普迟疑。
 
-「这莫非是——一件最好独自学的事？」他问，出奇地没底气。
+“这莫非是——一件最好独自学的事？”他问，出奇地没底气。
 
-「你到底想学什么？」
+“你到底想学什么？”
 
-「做一位绅士。我不是说了么？」
+“做一位绅士。我不是说了么？”
 
-「怪话，你现在算什么？」
+“怪话，你现在算什么？”
 
 ===Original===
 Philip’s lips curled.
@@ -2533,19 +2618,20 @@ His uncle regarded him with some kindliness.
 “I want, or rather, they﻿—he﻿—wants me to learn how to dress, how to walk across a room, how to play with words, how to make love to women, how to bow, how to﻿—”
 
 ===Chinese===
+
 菲利普的嘴角一撇。
 
-「我有最可靠的权威，汤姆，说我是个笨手笨脚、没脑子的乡巴佬。」
+“我有最可靠的权威，汤姆，说我是个笨手笨脚、没脑子的乡巴佬。”
 
 叔叔带着几分和气看他。
 
-「小泼妇。」他煞有介事地说。
+“小妖精。”他煞有介事地说。
 
-「你说什么？」菲利普冷冷的。
+“你说什么？”菲利普冷冷的。
 
-「没什么没什么，」汤姆忙道，「这么说莫里斯又数落你了，嗯？好了，菲利普小伙子，从你的高台上下来吧，看在上帝份上讲点道理！你到底要什么？」
+“没什么没什么，”汤姆忙道，“这么说莫里斯又数落你了，嗯？好了，菲利普小伙子，从你的高台上下来吧，看在上帝份上讲点道理！你到底要什么？”
 
-「我要——或者说，他们——他——要我学会怎么穿衣裳，怎么走过一间屋子，怎么耍弄词令，怎么向女人献殷勤，怎么鞠躬，怎么——」
+“我要——或者说，他们——他——要我学会怎么穿衣裳，怎么走过一间屋子，怎么耍弄词令，怎么向女人献殷勤，怎么鞠躬，怎么——”
 
 ===Original===
 “Oh, stop, stop!” cried Tom. “I have the whole picture! And it’s no easy task, my boy. It will take you years to learn.”
@@ -2557,11 +2643,12 @@ His uncle regarded him with some kindliness.
 This advice Philip saw fit to follow. In a very short time he found that he had unburdened his sore heart to an astonishingly sympathetic uncle. Tom forbore to laugh﻿—although now and then he was seized by an inward paroxysm which he had much ado to choke down. When Philip came to the end of his recital and stared gloomily across at him, he tapped his teeth with one polished fingernail and looked exceeding wise.
 
 ===Chinese===
-「哦，停，停！」汤姆喊，「我全明白了！这可不是桩容易差事，我的孩子。学下来得花你好几年。」
 
-「怎么，先生，但愿您是悲观了，」菲利普说，「因为我打算——一年之内——把这些本事全学到手。」
+“哦，停，停！”汤姆喊，“我全明白了！这可不是桩容易差事，我的孩子。学下来得花你好几年。”
 
-「嗯，我喜欢你这股劲头，」汤姆认可道，「再喝点麦酒，小伙子，把事情原原本本讲给我听。」
+“怎么，先生，但愿您是悲观了，”菲利普说，“因为我打算——一年之内——把这些本事全学到手。”
+
+“嗯，我喜欢你这股劲头，”汤姆认可道，“再喝点麦酒，小伙子，把事情原原本本讲给我听。”
 
 这条忠告菲利普觉得不妨照办。没过多久他就发现，自己那颗酸痛的心，已经向一位体谅得出奇的叔叔倾倒一空。汤姆忍着不笑——虽说时不时有一阵内里的抽搐袭来，害他好一番强按。等菲利普讲完、阴郁地望着他，他便拿一根修得光亮的指甲轻敲牙齿，一脸的高深莫测。
 
@@ -2577,13 +2664,14 @@ This advice Philip saw fit to follow. In a very short time he found that he had 
 Tom was wrapped in thought; his eyes ran over his nephew’s form appraisingly.
 
 ===Chinese===
-「我的见解是，菲利普，你是咱们杰坦家所有人里最出色的一个——不过这话无关宏旨。照我看，家里那几位并不赏识你的真金品质——」
 
-「哦，他们反对的可不是我的品质！是我的缺少恶习。」
+“我的见解是，菲利普，你是咱们杰坦家所有人里最出色的一个——不过这话无关宏旨。照我看，家里那几位并不赏识你的真金品质——”
 
-「别打岔我的宏论，小伙子。他们认为你是个高贵的——你方才用的什么词来着？——乡巴佬。这个词妙极了。他们怀疑你在社交界崭露头角的本事。那就由咱们来证明他们看走了眼。你必须叫他们大吃一惊。」
+“哦，他们反对的可不是我的品质！是我的缺少恶习。”
 
-「我怕是惊不了。」菲利普说，嘴角泛起一丝笑影。
+“别打岔我的宏论，小伙子。他们认为你是个高贵的——你方才用的什么词来着？——乡巴佬。这个词妙极了。他们怀疑你在社交界崭露头角的本事。那就由咱们来证明他们看走了眼。你必须叫他们大吃一惊。”
+
+“我怕是惊不了。”菲利普说，嘴角泛起一丝笑影。
 
 汤姆陷入沉思；他的目光把这侄子的身量上下估价了一番。
 
@@ -2599,15 +2687,16 @@ Philip extended them, laughing.
 “Then ye know it now. You’re the spit of your father in his young days. Gad, what days they were! Before I grew fat,” he added sadly. “But I wander, I wander. Maurice and the petticoat﻿—what’s the girl’s name?”
 
 ===Chinese===
-「你身架好，腿也漂亮。手呢？」
+
+“你身架好，腿也漂亮。手呢？”
 
 菲利普笑着把双手伸出来。
 
-「唔！稍加点讲究，我就不看更好的了。跟杰坦家所有人一样，你这副脸盘子还过得去，简直可以说俊。」
+“唔！稍加点讲究，我就不看更好的了。跟杰坦家所有人一样，你这副脸盘子还过得去，简直可以说俊。”
 
-「是么？」菲利普吃了一惊，「我以前从不知道！」
+“是么？”菲利普吃了一惊，“我以前从不知道！”
 
-「现在知道了。你活脱是你父亲年轻时的模样。天哪，那是些什么日子啊！」他伤感地添了一句，「还是我发福之前。可我扯远了，扯远了。莫里斯和那条裙子——姑娘叫什么名字？」
+“现在知道了。你活脱是你父亲年轻时的模样。天哪，那是些什么日子啊！”他伤感地添了一句，“还是我发福之前。可我扯远了，扯远了。莫里斯和那条裙子——姑娘叫什么名字？”
 
 ===Original===
 “I don’t see why you should assu﻿—”
@@ -2621,15 +2710,16 @@ Philip extended them, laughing.
 “I doubt I could not,” said Philip. “And, indeed, I’ve no mind to.”
 
 ===Chinese===
-「我不明白你为什么非要激——」
 
-「别犯傻，小伙子！就是那个白净的小丫头，嗯？夏洛特——不，见鬼，是个什么异教名字！」
+“我不明白你为什么非要揣测——”
 
-「克莱奥妮。」菲利普投降般供了出来。
+“别犯傻，小伙子！就是那个白净的小丫头，嗯？夏洛特——不，见鬼，是个什么异教名字！”
 
-「对，就是这个——克莱奥妮。好吧，莫里斯和克莱奥妮认为你会添上一点打磨、一点风度。你要做的是出类拔萃。出类拔萃！」
+“克莱奥妮。”菲利普投降般供了出来。
 
-「我看我办不到，」菲利普说，「再说，我也无心于此。」
+“对，就是这个——克莱奥妮。好吧，莫里斯和克莱奥妮认为你会添上一点打磨、一点风度。你要做的是出类拔萃。出类拔萃！”
+
+“我看我办不到，”菲利普说，“再说，我也无心于此。”
 
 ===Original===
 “Then I’ve done with you.” Tom leaned back in his chair with an air of finality.
@@ -2649,21 +2739,22 @@ Philip collapsed.
 “Oh, very well!”
 
 ===Chinese===
-「那我就不管你了。」汤姆往椅背上一靠，一副拍板定案的架势。
 
-「别，别，汤姆！你得帮我！」
+“那我就不管你了。”汤姆往椅背上一靠，一副拍板定案的架势。
+
+“别，别，汤姆！你得帮我！”
 
 一只严厉的眼睛钉住他。
 
-「那你就得把自己全交到我手里。」
+“那你就得把自己全交到我手里。”
 
-「行，可是——」
+“行，可是——”
 
-「彻彻底底。」汤姆斩钉截铁。
+“彻彻底底。”汤姆斩钉截铁。
 
 菲利普垮了下来。
 
-「哦，好好好！」
+“哦，好好好！”
 
 ===Original===
 The round, good-tempered face lost its unaccustomed severity. Tom was again wrapped in thought.
@@ -2683,21 +2774,22 @@ Philip was horrified.
 “But﻿—but﻿—damn it, I say I will not!”
 
 ===Chinese===
+
 那张圆滚滚的快活脸收起了难得一见的严厉。汤姆又陷入沉思。
 
-「巴黎。」他终于说，说得侄子一头雾水。「你必须去那儿。」他解释道。
+“巴黎。”他终于说，说得侄子一头雾水。“你必须去那儿。”他解释道。
 
 菲利普吓坏了。
 
-「什么！我？去巴黎？绝不去！」
+“什么！我？去巴黎？绝不去！”
 
-「那我就洗手不——」
+“那我就洗手不——”
 
-「可是，汤姆，想想看！我法语懂得那么少！」
+“可是，汤姆，想想看！我法语懂得那么少！”
 
-「所以才更要去。」
+“所以才更要去。”
 
-「可——可——见鬼，我说了我不去！」
+“可——可——见鬼，我说了我不去！”
 
 ===Original===
 Tom yawned.
@@ -2717,19 +2809,20 @@ Philip became more and more unhappy.
 Philip had not thought of that. He relapsed into sulky silence.
 
 ===Chinese===
+
 汤姆打个呵欠。
 
-「随你便。」
+“随你便。”
 
 菲利普愈来愈苦闷。
 
-「我为什么非去巴黎不可？」他咆哮。
+“我为什么非去巴黎不可？”他咆哮。
 
-「你真像头使性子的狗熊，」汤姆训他，「不去巴黎你去哪儿？」
+“你真像头使性子的狗熊，”汤姆训他，“不去巴黎你去哪儿？”
 
-「我不能——难道我要学的东西在这儿学不成？」
+“我不能——难道我要学的东西在这儿学不成？”
 
-「学得成，好让你那帮朋友全来围观，看你从现在这个样子变成你将来那个样子，你挤我我挤你地看热闹！」
+“学得成，好让你那帮朋友全来围观，看你从现在这个样子变成你将来那个样子，你挤我我挤你地看热闹！”
 
 菲利普倒没想到这一层。他缩回愠怒的沉默里。
 
@@ -2745,13 +2838,14 @@ Philip brightened.
 This dazzling prospect did not appear to allure Philip. He sighed heavily.
 
 ===Chinese===
-「去巴黎，」汤姆接着说，「一个礼拜之内。幸亏你的钱多得烫手，用不着缩手缩脚。我带你去，替你置办行头，再替你引见。」
+
+“去巴黎，”汤姆接着说，“一个礼拜之内。幸亏你的钱多得烫手，用不着缩手缩脚。我带你去，替你置办行头，再替你引见。”
 
 菲利普亮堂起来。
 
-「真的？你可真够意思，汤姆！」
+“真的？你可真够意思，汤姆！”
 
-「可不，」汤姆表示同意，「不过我敢打赌，我自个儿在那边也有得乐。」他咯咯一笑。「对你父亲和任何人都只字别提。你就此人间蒸发，等你再露面，谁也认不出你来。」
+“可不，”汤姆表示同意，“不过我敢打赌，我自个儿在那边也有得乐。”他咯咯一笑。“对你父亲和任何人都只字别提。你就此人间蒸发，等你再露面，谁也认不出你来。”
 
 这幅光辉前景似乎并没让菲利普动心。他重重叹了口气。
 
@@ -2765,15 +2859,16 @@ This dazzling prospect did not appear to allure Philip. He sighed heavily.
 “More fool you,” said Tom cynically.
 
 ===Chinese===
-「看来非干不可了。可是——」他起身踱到窗前。「这全是我鄙夷的东西、我憎厌的东西。光有爱情——不顶事。唉，走着瞧吧。」他把手深深插进口袋。「他们要我做的那个东西，既不高贵，也不可敬。他们——他——他们——不在乎一个男人名声如何、品性如何！他必须对他们柔声软语，拿傻里傻气的恭维去哄他们的耳朵，拿漂亮的绸缎去哄他们的眼睛。旁的都不要紧。呸！」
 
-「是啊，你把这事看得太重了，」叔叔点头，「可她们全是一个样，小伙子——老天保佑她们！」
+“看来非干不可了。可是——”他起身踱到窗前。“这全是我鄙夷的东西、我憎厌的东西。光有爱情——不顶事。唉，走着瞧吧。”他把手深深插进口袋。“他们要我做的那个东西，既不高贵，也不可敬。他们——他——他们——不在乎一个男人名声如何、品性如何！他必须对他们柔声软语，拿傻里傻气的恭维去哄他们的耳朵，拿漂亮的绸缎去哄他们的眼睛。旁的都不要紧。呸！”
 
-「我还以为——这一个——不一样。」
+“是啊，你把这事看得太重了，”叔叔点头，“可她们全是一个样，小伙子——老天保佑她们！”
 
-「那你更傻。」汤姆冷冷地说。
+“我还以为——这一个——不一样。”
 
-## VI / 六
+“那你更傻。”汤姆冷冷地说。
+
+## VI / 第六章
 
 ===Original===
 The Beginning of the Transformation
@@ -2799,21 +2894,22 @@ Philip tried to squint down at them, and was rewarded by an impatient exclamatio
 “So it seems,” said Philip irritably. “Tom, for God’s sake, have done!”
 
 ===Chinese===
+
 菲利普站在屋子正中，连连抗议。一个油头滑面的贴身男仆跪在他跟前，好言好语地把那双金线织花长袜往他及膝裤的膝头以上拽；一位人到中年的时髦极品正给他整理梅希纳花边领巾——这是第七回了——额头皱出纹路，染过色的嘴唇里吐出一串法语咒骂。托马斯·杰坦先生在给菲利普右手的指甲做最后的、恋恋不舍的抛光。而菲利普，惨到极点，抗议全归无用。
 
 弗朗索瓦（François）跪坐回脚跟上，爱慕地端详菲利普的双腿。
 
-「好得没话说呀，先生！这么完美的一段小腿肚，先生！这么漂亮的一双腿。」他用英语解释道。
+“好得没话说呀，先生！这么完美的一段小腿肚，先生！这么漂亮的一双腿。”他用英语解释道。
 
 菲利普想眯眼往下看，立刻换来那位正同他的领巾搏斗的先生一声不耐烦的惊叹。
 
-「*闭嘴，蠢货！*（Tais-toi, imbécile!）你这样扭来扭去，我还怎么替你系领巾？抬起下巴来，菲利普！」
+“*闭嘴，蠢货！*（Tais-toi, imbécile!）你这样扭来扭去，我还怎么替你系领巾？抬起下巴来，菲利普！”
 
-「*可是，先生，我——我——这叫我——脖子疼。*（Mais, monsieur, je—je—cela me donne—mal au cou.）」
+“*可是，先生，我——我——这叫我——脖子疼。*（Mais, monsieur, je—je—cela me donne—mal au cou.）”
 
-「*要想漂亮，就得受罪。*（Il faut souffrir pour être bel）」侯爵严厉地回答。
+“*要想漂亮，就得受罪。*（Il faut souffrir pour être bel）”侯爵严厉地回答。
 
-「看来是这样，」菲利普烦躁地说，「汤姆，看在上帝份上，行了！」
+“看来是这样，”菲利普烦躁地说，“汤姆，看在上帝份上，行了！”
 
 ===Original===
 His uncle chuckled.
@@ -2833,21 +2929,22 @@ The Marquis disregarded him. Once more his nimble fingers busied themselves amon
 “It is well! François, the sapphire pin! Quickly!”
 
 ===Chinese===
+
 他叔叔咯咯一笑。
 
-「我这边完事了，别怕。让，漂亮极了！」
+“我这边完事了，别怕。让，漂亮极了！”
 
 德·夏托-班沃侯爵（Le Marquis de Château-Banvau）退后一步，欣赏自己的手笔。
 
-「我还不能全然满意。」他沉吟道。
+“我还不能全然满意。”他沉吟道。
 
 菲利普摆手挡开他。
 
-「不，不，先生！我敢说已经十全十美了！」
+“不，不，先生！我敢说已经十全十美了！”
 
 侯爵不理他。他灵巧的手指又一次在柔软的花边褶间忙碌起来。他眼睛忽然一亮。
 
-「这就对了！弗朗索瓦，蓝宝石别针！快！」
+“这就对了！弗朗索瓦，蓝宝石别针！快！”
 
 ===Original===
 The valet held it out. He and Tom watched anxiously as the Marquis’ hand hovered, uncertain. Philip felt that this was a supreme moment; he held his breath. Then the pin was fixed with one unerring movement, and the two onlookers drew deep breaths of relief.
@@ -2867,21 +2964,22 @@ Philip tried to rebel.
 “I will not be painted and powdered!”
 
 ===Chinese===
+
 男仆把别针捧上。他和汤姆焦灼地看着侯爵的手悬在半空，拿不定主意。菲利普觉得这是一记庄严的时辰；他屏住了呼吸。随后别针一针不差地别好，两位观者深深吐出宽慰之气。
 
 侯爵点头。
 
-「对，汤姆，你说得对。这是凯旋。坐下，菲利普。」
+“对，汤姆，你说得对。这是凯旋。坐下，菲利普。”
 
 菲利普颓然坐进梳妆台旁的椅子里。
 
-「现在又怎样？快完了吧？」
+“现在又怎样？快完了吧？”
 
-「现在上胭脂。弗朗索瓦，快！」
+“现在上胭脂。弗朗索瓦，快！”
 
 菲利普试图反抗。
 
-「我不许人给我涂脂抹粉！」
+“我不许人给我涂脂抹粉！”
 
 ===Original===
 The Marquis fixed him with a cold eye.
@@ -2901,21 +2999,22 @@ Philip smiled ruefully.
 “Then do your worst!”
 
 ===Chinese===
+
 侯爵用冰冷的眼光钉住他。
 
-「*您说什么？*（Plaît—il?）」
+“*您说什么？*（Plaît—il?）”
 
-「先生——我——我不干！」
+“先生——我——我不干！”
 
-「菲利普——若不是看你父亲的面子，我这会儿就撇下你了。照我说的做，*嗯*？」
+“菲利普——若不是看你父亲的面子，我这会儿就撇下你了。照我说的做，*嗯*？”
 
-「可是，先生，我不能不施脂粉就去么？」
+“可是，先生，我不能不施脂粉就去么？”
 
-「不能。」
+“不能。”
 
 菲利普苦笑。
 
-「那就使出您最狠的手段吧！」
+“那就使出您最狠的手段吧！”
 
 ===Original===
 “It is not my worst, *ingrat*. It is my best!”
@@ -2927,9 +3026,10 @@ The Marquis’ lips twitched. He signed to François.
 Under his deft hands Philip squirmed and screwed up his face. He complained that the haresfoot tickled him, and he winced when the Marquis pressed two patches on his face. When François dusted his cheeks with powder he sneezed, and when a single sapphire earring was placed in his left ear he scowled and muttered direfully.
 
 ===Chinese===
-「这不是我最狠的手段，*忘恩负义的小东西*（ingrat）。这是我最拿手的！」
 
-「那就最拿手的吧。说真的，我感激不尽，先生。」
+“这不是我最狠的手段，*忘恩负义的小东西*（ingrat）。这是我最拿手的！”
+
+“那就最拿手的吧。说真的，我感激不尽，先生。”
 
 侯爵的嘴角抽动。他朝弗朗索瓦示意。
 
@@ -2951,19 +3051,20 @@ The Marquis found him *fort amusant*, but troublesome.
 “It is *de rigueur*,” said the Marquis.
 
 ===Chinese===
+
 可最上等的酷刑还在后头。他发现，要哄他穿上那件外衣，得三个男人合力。等终于穿上身，他向他们保证，自己哪怕动一根手指头，它都会从肩膀上绷裂。
 
 侯爵觉得他*有趣得很*（fort amusant），就是累人。
 
-「别把它放在心上，小傻瓜！」
+“别把它放在心上，小傻瓜！”
 
-「不放在心上？」菲利普喊，「它碍得我动弹不得，我怎么不放在心上？」
+“不放在心上？”菲利普喊，“它碍得我动弹不得，我怎么不放在心上？”
 
-「*荒唐！*（Quelle absurdité!）剑，汤姆！」
+“*荒唐！*（Quelle absurdité!）剑，汤姆！”
 
-「挂着剑我怎么跳舞？」菲利普抗议。
+“挂着剑我怎么跳舞？”菲利普抗议。
 
-「这是*规矩*（de rigueur）。」侯爵说。
+“这是*规矩*（de rigueur）。”侯爵说。
 
 ===Original===
 Philip fingered the jewelled hilt.
@@ -2979,15 +3080,16 @@ Thomas looked at the Marquis, the Marquis nodded complacently. He led Philip to 
 But Philip said never a word. He stared and stared again at his reflection. He could not believe that it was himself. He saw a tall, slight figure dressed in a pale blue satin coat, and white small-clothes, flowered waistcoat, and gold-clocked stockings. High red-heeled shoes, diamond-buckled, were on his feet, lace foamed over his hands and at his neck, while a white wig, marvellously curled and powdered, replaced his shorn locks. Unconsciously he drew himself up, tilting his chin a little, and shook out his handkerchief.
 
 ===Chinese===
+
 菲利普摩挲着镶宝剑柄。
 
-「一件漂亮的玩物，」他说，「我从前从没在花哨玩意儿上花过这么多钱。」
+“一件漂亮的玩物，”他说，“我从前从没在花哨玩意儿上花过这么多钱。”
 
 弗朗索瓦把外衣的宽摆绕着剑理好，汤姆往菲利普手指上套戒指。一顶尖沿帽塞进他手里，还有一只珐琅鼻烟盒和一方手帕。
 
 托马斯看看侯爵，侯爵得意地点头。他把菲利普领到一面穿衣长镜前。
 
-「怎么样，我的朋友？」
+“怎么样，我的朋友？”
 
 可菲利普一个字也说不出。他盯着镜中的影子，看了又看。他不能相信那就是自己。他看见一个高挑颀长的身影，穿一件淡蓝缎外衣、白色及膝裤、织花坎肩和金线织花长袜。脚上是缀着钻石扣的红跟鞋，手上和颈间翻涌着花边泡沫，一头白假发，鬈得神乎其神、粉得雪白，取代了他剪掉的头发。他不自觉地挺起身，微微昂起下巴，抖开了手帕。
 
@@ -3009,21 +3111,22 @@ Unwontedly humble, Philip begged to be made less *gauche*.
 “Faith, I’m proud of ye now!” cried Tom. “Why, lad, you’ll be more modish than ever Maurice was!”
 
 ===Chinese===
-「喂！」侯爵不耐烦了，「你没有话说？」
+
+“喂！”侯爵不耐烦了，“你没有话说？”
 
 菲利普转过身。
 
-「*真是奇迹！*（C’est merveilleux!）」他喃喃道。
+“*真是奇迹！*（C’est merveilleux!）”他喃喃道。
 
 侯爵满面春风，却又摇头。
 
-「假以时日，是。眼下么，一千个不！*生硬得很，没法看！*（C’est gauche, c’est impossible!）」
+“假以时日，是。眼下么，一千个不！*生硬得很，没法看！*（C’est gauche, c’est impossible!）”
 
 菲利普一反常态地谦卑，恳求把自己治得别那么*生硬*（gauche）。
 
-「我正有此意，」侯爵说，「一个月上下，我就会为我的学生骄傲了。」
+“我正有此意，”侯爵说，“一个月上下，我就会为我的学生骄傲了。”
 
-「说真的，我这会儿就为他骄傲了！」汤姆喊，「哎呀，小伙子，你会比当年的莫里斯还要时兴！」
+“说真的，我这会儿就为他骄傲了！”汤姆喊，“哎呀，小伙子，你会比当年的莫里斯还要时兴！”
 
 ===Original===
 Philip flushed beneath his powder. A ruby on his finger caught his eye. He regarded it for a moment, frowning, then he took it off.
@@ -3043,19 +3146,20 @@ Philip flushed beneath his powder. A ruby on his finger caught his eye. He regar
 And so went Philip to his first ball.
 
 ===Chinese===
+
 菲利普在粉底下红了脸。指上一枚红宝石落进他眼里。他皱眉端详片刻，把它摘了下来。
 
-「哦？」侯爵问，「为什么？」
+“哦？”侯爵问，“为什么？”
 
-「我不喜欢它。」
+“我不喜欢它。”
 
-「你不喜欢它？为什么不喜欢？」
+“你不喜欢它？为什么不喜欢？”
 
-「不知道。我只戴蓝宝石和钻石。」
+“不知道。我只戴蓝宝石和钻石。”
 
-「天哪，小伙子说对了！」汤姆喊道，「他就该一身蓝！」
+“天哪，小伙子说对了！”汤姆喊道，“他就该一身蓝！”
 
-「一个月——两个月——我就带你进凡尔赛（Versailles）宫觐见。」侯爵拍板，「弗朗索瓦，把那颗可憎的红宝石拿走。现在——*前进！*（en avant!）」
+“一个月——两个月——我就带你进凡尔赛（Versailles）宫觐见。”侯爵拍板，“弗朗索瓦，把那颗可憎的红宝石拿走。现在——*前进！*（en avant!）”
 
 菲利普就这样赴了他的第一场舞会。
 
@@ -3071,13 +3175,14 @@ Before very long “le jeune Anglais” was looked for and welcomed. Ladies like
 However, it was quite well enough for Thomas, and he departed, chuckling and elated. He left Philip debating over two wigs and the arrangement of his jewels.
 
 ===Chinese===
+
 这个月月底，汤姆回了伦敦——他已把侄儿送上了他该走的那条路，把他托付给德·夏托-班沃先生照管，侯爵此时已对他生出一份活泛的兴趣。
 
 自那第一场舞会之后，菲利普把最后几缕反叛的碎条也抖落干净；他这场戏演得好，人也忙了起来。每天上午他同一位名师练习剑术，直到小剑有了几分火候；他从早到晚只说法语；他任由侯爵把自己引进社交界；他努力松开舌头，向好几位为他俊俏模样抛媚眼的姑娘轻薄地献殷勤，直到他轻飘飘的应对不再那么吃力、那么发僵。有一阵子他对自己的行头毫不操心，任汤姆或弗朗索瓦随意打扮。可有一天，弗朗索瓦把一双奶油色长袜举到他眼前，他隔着单片眼镜端详了好一会儿，然后挥手把它们挥到了一边。
 
 弗朗索瓦伤了心；他喜欢那双袜子。先生不肯考虑考虑么？先生斩钉截铁，绝不肯。弗朗索瓦要是喜欢奶油底子上织粉红花，就把袜子拿去好了。先生不穿；它们碍着他的眼。
 
-没过多久，「英国小郎君」（le jeune Anglais）便成了人人盼着的人物。女士们喜欢他，为他那坚定的下巴和明摆着的男人气概；男士们喜欢他，为他那份谦和，也为他那份钱。他受邀参加欢聚会（routs）和*化装舞会*（bals masqués）、牌局和*晚会*（soirées）。菲利普开始尝到甜头；他品着受人追捧的滋味。一点一点地，他开始指望起这些新交的邀请来。可侯爵先生还是不满意。倒不是不好，只是离他要的好还差着。
+没过多久，“英国小郎君”（le jeune Anglais）便成了人人盼着的人物。女士们喜欢他，为他那坚定的下巴和明摆着的男人气概；男士们喜欢他，为他那份谦和，也为他那份钱。他受邀参加欢聚会（routs）和*化装舞会*（bals masqués）、牌局和*晚会*（soirées）。菲利普开始尝到甜头；他品着受人追捧的滋味。一点一点地，他开始指望起这些新交的邀请来。可侯爵先生还是不满意。倒不是不好，只是离他要的好还差着。
 
 然而，对托马斯来说已经足够好了，他启程回国，咯咯笑着，兴高采烈。他撂下菲利普，正在两只假发之间斟酌，还有宝石怎么搭配。
 
@@ -3097,19 +3202,20 @@ The Marquis told his pupil that he was a gay dog, and was met by a chilling star
 “Permit me to enlighten you,” said Philip. “My affections are with a lady﻿—at home.”
 
 ===Chinese===
+
 不出两个礼拜，菲利普同一位吃醋的丈夫决斗了一场，就此在文雅社交界站稳了脚跟。免得你们为这突然的堕落吃惊，我告诉你们吧，决斗的理由实在寥寥——菲利普看那位夫人，同看一位姨妈差不多。所幸她对此一无所知。菲利普的朋友们没有袖手；他毫不费力就找到了助手，这场*韵事*（affaire）以干净利落的一记突刺收场——丈夫挨了一刺，菲利普的人气则又涨了一浪。
 
 侯爵对他的学生说，他真是条风流狗，迎面却挨来一记冷冰冰的瞪视。
 
-「我——请——您——再说一遍？」菲利普僵硬地说。
+“我——请——您——再说一遍？”菲利普僵硬地说。
 
-「好一份害臊劲儿！」侯爵喊，觉得有趣极了。
+“好一份害臊劲儿！”侯爵喊，觉得有趣极了。
 
-「您当真以为，德·福利-马丁夫人（Madame de Foli-Martin）的微笑迷得住我？」
+“您当真以为，德·福利-马丁夫人（Madame de Foli-Martin）的微笑迷得住我？”
 
-「当真！我当然这么以为！」
+“当真！我当然这么以为！”
 
-「请容我指点迷津，」菲利普说，「我的心属于一位小姐——在家乡。」
+“请容我指点迷津，”菲利普说，“我的心属于一位小姐——在家乡。”
 
 ===Original===
 “Oh, la, la!” deplored the Marquis. “A lady of the country? A simple country wench?”
@@ -3131,23 +3237,24 @@ Philip shrugged.
 “Certainly. I trust the King will consider himself sufficiently honoured.”
 
 ===Chinese===
-「哦，啦，啦！」侯爵痛心疾首，「乡下小姐？一个土头土脑的乡下丫头？」
 
-「感谢上帝，正是。」菲利普说。他叫他的朋友大为扫兴——朋友原指望他更有出息。不过他想想，还是换个话题稳妥。
+“哦，啦，啦！”侯爵痛心疾首，“乡下小姐？一个土头土脑的乡下丫头？”
 
-「菲利普，我带你去宫廷。」
+“感谢上帝，正是。”菲利普说。他叫他的朋友大为扫兴——朋友原指望他更有出息。不过他想想，还是换个话题稳妥。
+
+“菲利普，我带你去宫廷。”
 
 菲利普把一条裹着精致裤筒的腿跷上另一条。此刻的他，要说有什么，就是有点腻。
 
-「是么？兴许下礼拜？在那之前我忙得很。」
+“是么？兴许下礼拜？在那之前我忙得很。”
 
 那双精明的眼睛眨出笑来。
 
-「派头好极了，我的朋友。你会乐意向国王行礼的。」
+“派头好极了，我的朋友。你会乐意向国王行礼的。”
 
 菲利普耸耸肩。
 
-「当然。想必国王也会觉得自己受的礼遇够体面了。」
+“当然。想必国王也会觉得自己受的礼遇够体面了。”
 
 ===Original===
 “*Sans doute*,” bowed the Marquis. “But I counsel you, slayer of hearts, to cast your eyes away from la Pompadour.”
@@ -3179,41 +3286,43 @@ Philip smiled.
 “That is absurd, sir.”
 
 ===Chinese===
-「*那是自然*（Sans doute），」侯爵一躬，「不过我劝你一句，斩心的好手，眼睛可别往蓬帕杜夫人（la Pompadour）身上瞟。」
 
-「先生，我不是已经告诉过您——」
+“*那是自然*（Sans doute），”侯爵一躬，“不过我劝你一句，斩心的好手，眼睛可别往蓬帕杜夫人（la Pompadour）身上瞟。”
 
-「哦，是啊。可您如今有了那斩——斩心的名声。」
+“先生，我不是已经告诉过您——”
+
+“哦，是啊。可您如今有了那斩——斩心的名声。”
 
 菲利普卸下了做作的腔调。
 
-「老天！您是这么说的么，先生？我？」
+“老天！您是这么说的么，先生？我？”
 
-「时兴得很呐。」侯爵促狭地说，「您成个人物了。」
+“时兴得很呐。”侯爵促狭地说，“您成个人物了。”
 
-「可我——」他刹住话头，缩回慵懒里。「她们叫我疲乏。」说完打个呵欠。
+“可我——”他刹住话头，缩回慵懒里。“她们叫我疲乏。”说完打个呵欠。
 
-「什么！连萨尔维埃（la Salévier）也不行？」
+“什么！连萨尔维埃（la Salévier）也不行？”
 
-「那个顶着大得吓人的假发的女人——哦——啊！她还过得去，只是*明日黄花了，我亲爱的侯爵，明日黄花！*（passée, mon cher Marquis, passée!）」
+“那个顶着大得吓人的假发的女人——哦——啊！她还过得去，只是*明日黄花了，我亲爱的侯爵，明日黄花！*（passée, mon cher Marquis, passée!）”
 
-「*天哪*（Sangdieu），您怎么突然挑剔起来！那个乡下小妞儿就那么美？」
+“*天哪*（Sangdieu），您怎么突然挑剔起来！那个乡下小妞儿就那么美？”
 
-「请您原谅，侯爵，不过我宁愿让那位小姐的名字远离这场以及任何一场议论。」
+“请您原谅，侯爵，不过我宁愿让那位小姐的名字远离这场以及任何一场议论。”
 
-「不然我就要挨一剑穿心，*嗯*？」
+“不然我就要挨一剑穿心，*嗯*？”
 
 菲利普一笑。
 
-「那就荒唐了，先生。」
+“那就荒唐了，先生。”
 
 ===Original===
 That night he gave a card-party. The play was high and the bottles numerous. He lost some money, won a little, and was put to bed by his valet long after dawn. He awoke later with a splitting headache, but he considered himself a man. That was in September.
 
 ===Chinese===
-当天夜里他办了一场牌局。赌注下得大，酒瓶上得多。他输了一些钱，赢了一点，天亮许久才被贴身男仆放上床。他睡到日上三竿醒来，头疼欲裂，可他认定自己是个男子汉了。那时是九月。
 
-## VII / 七
+当天夜里他办了一场牌局。赌注下得大，空酒瓶堆成山。他输了一些钱，赢了一点，天亮许久才被贴身男仆放上床。他睡到日上三竿醒来，头疼欲裂，可他认定自己是个男子汉了。那时是九月。
+
+## VII / 第七章
 
 ===Original===
 Mr. Bancroft Comes to Paris and Is Annoyed
@@ -3235,17 +3344,18 @@ A slight gentleman in peach-coloured satin, powdered, painted, perfumed, came qu
 “At thy most exquisite feet, my lady!”
 
 ===Chinese===
+
 二月里，班克罗夫特先生来到了巴黎。菲利普前脚离开小费蒂尔迪安，他后脚就跟了去，因为他发现克莱奥妮不再微笑了。再者，没有吃醋的情人可供挫一挫，向她求爱的滋味也没了。他等到他那桩*风波*（affaire）平息下来，便回了伦敦。如今，百无聊赖的他来到巴黎，寻觅新的消遣。
 
 没过多久他就遇见了菲利普，而且那相遇的方式妙不可言、耸动人心。在他朋友德·尚贝尔先生（M. de Chambert）的引带下，他赴了德·莫格里公爵夫人（Duchesse de Maugry）府上的一场欢聚会。他被引见给一位德·肖什龙小姐（Mademoiselle de Chaucheron），是个活泼玲珑的小妇人，一双促狭的黑眼睛。班克罗夫特先生乐得做她那一小圈朝臣中的一员。他还遇见了几位旧相识——他在巴黎并非无名之辈。
 
 谈话热热闹闹地进行了一阵。忽然，小姐拍着手叫起来：
 
-「*瞧他来啦，我们的小菲利普！好啊，英国小家伙？*（Le voilà, notre petit Philippe! Eh bien, petit Anglais?）」
+“*瞧他来啦，我们的小菲利普！好啊，英国小家伙？*（Le voilà, notre petit Philippe! Eh bien, petit Anglais?）”
 
 一位身着桃红缎子的颀长绅士，扑着粉、抹着脂、熏着香，快步穿过人群，单膝跪在她面前。
 
-「拜倒在您最精巧的脚下，我的夫人！」
+“拜倒在您最精巧的脚下，我的夫人！”
 
 ===Original===
 Delighted, she gave him her hand to kiss.
@@ -3265,19 +3375,20 @@ Philip looked up, still holding Mademoiselle’s hand.
 Mademoiselle rapped his knuckles with her fan.
 
 ===Chinese===
+
 她喜不自胜，把手伸给他吻。
 
-「这么久你上哪儿去了，*小无赖*（vaurien）？」
+“这么久你上哪儿去了，*小无赖*（vaurien）？”
 
 菲利普把她的指尖一根一根吻过。
 
-「在外头的黑暗里憔悴着呢，*亲爱的*（chérie）。」
+“在外头的黑暗里憔悴着呢，*亲爱的*（chérie）。”
 
-「宫廷的黑暗里！」圣丹坦伯爵（Comte de Saint-Dantin）笑道，「菲利普，我看透你了，就是个流氓兼薄幸郎！」
+“宫廷的黑暗里！”圣丹坦伯爵（Comte de Saint-Dantin）笑道，“菲利普，我看透你了，就是个流氓兼薄幸郎！”
 
 菲利普抬起头，仍握着小姐的手。
 
-「有人说我坏话。我挨了什么指控？」
+“有人说我坏话。我挨了什么指控？”
 
 小姐拿扇子敲他的指节。
 
@@ -3297,19 +3408,20 @@ Instantly he turned back to her.
 “Rumour hath it that ’tis already lost,” smiled De Bergeret. “Eh, Philippe?”
 
 ===Chinese===
-「*来嘛！*（Voyons!）我的手你吻完了没有？」
+
+“*来嘛！*（Voyons!）我的手你吻完了没有？”
 
 他立刻转回她身上。
 
-「我数不清了！只好从头再来。等一等，伯爵，我这儿忙得很！」他一本正经地把每一根玫瑰色手指又吻了一遍。「再补一个，给这可爱的整体。*瞧！*（Voilà!）」
+“我数不清了！只好从头再来。等一等，伯爵，我这儿忙得很！”他一本正经地把每一根玫瑰色手指又吻了一遍。“再补一个，给这可爱的整体。*瞧！*（Voilà!）”
 
-「你可真是个流氓，」她告诉他，「因为你一点也不——动心！」
+“你可真是个流氓，”她告诉他，“因为你一点也不——动心！”
 
-「若真如此，我就是个无可救药的流氓了。」他快活地答。
+“若真如此，我就是个无可救药的流氓了。”他快活地答。
 
-「你骗不了我，*小菲利普*（le petit Philippe）！……这么甜，这么和气，这么个大恭维家——却没有一颗心可以丢！」
+“你骗不了我，*小菲利普*（le petit Philippe）！……这么甜，这么和气，这么个大恭维家——却没有一颗心可以丢！”
 
-「传闻说那颗心早丢过啦，」德·贝尔热雷（De Bergeret）微笑道，「嗯，菲利普？」
+“传闻说那颗心早丢过啦，”德·贝尔热雷（De Bergeret）微笑道，“嗯，菲利普？”
 
 ===Original===
 “Lost an hundred times,” mourned Philip, “and retrieved never!”
@@ -3327,17 +3439,18 @@ Philip pressed a hand to his forehead.
 Mademoiselle promptly hid behind her fan.
 
 ===Chinese===
-「丢了一百回，」菲利普哀声叹道，「一回也没找回来！」
 
-「哦！」小姐作势动怒，往后一缩，「你这恶棍，还这么薄情！起来！我不要再理你了！」
+“丢了一百回，”菲利普哀声叹道，“一回也没找回来！”
 
-「呜呼！」菲利普站起身，拿手帕掸掸膝盖，「多谢您了，*小甜心*（mignonne），跪得可真硬。」
+“哦！”小姐作势动怒，往后一缩，“你这恶棍，还这么薄情！起来！我不要再理你了！”
 
-「你倒是不说！她怎么样，蓬帕杜夫人？」德·萨尔米（De Salmy）叫道。
+“呜呼！”菲利普站起身，拿手帕掸掸膝盖，“多谢您了，*小甜心*（mignonne），跪得可真硬。”
+
+“你倒是不说！她怎么样，蓬帕杜夫人？”德·萨尔米（De Salmy）叫道。
 
 菲利普把一只手按上额头。
 
-「蓬帕杜夫人？我不知道；我忘了。她是蓝眼睛，不是黑眼睛。」
+“蓬帕杜夫人？我不知道；我忘了。她是蓝眼睛，不是黑眼睛。”
 
 小姐立刻躲到扇子后面去了。
 
@@ -3359,21 +3472,22 @@ Philip bowed distantly.
 “Gad, I could scarce credit mine eyes! *Nom de Dieu!*”
 
 ===Chinese===
+
 班克罗夫特先生目瞪口呆地瞪着菲利普，像中了定身法。恰在此时菲利普的目光扫过他这边，那双灰眼睛里毫无相识的神色，一掠而过。
 
-「老天爷！」班克罗夫特失声喊道，「这不会是杰坦先生吧？」
+“老天爷！”班克罗夫特失声喊道，“这不会是杰坦先生吧？”
 
-「*他说什么呀？*（Que lui dit-il?）」小姐问，因为班克罗夫特说的是英语。
+“*他说什么呀？*（Que lui dit-il?）”小姐问，因为班克罗夫特说的是英语。
 
 菲利普疏疏淡淡地一躬。
 
-「先生？」
+“先生？”
 
-「您没忘了我吧？班克罗夫特呀？」
+“您没忘了我吧？班克罗夫特呀？”
 
-「啊——班克罗夫特先生！我想起来了。愿为您效劳，先生。」他又一躬。
+“啊——班克罗夫特先生！我想起来了。愿为您效劳，先生。”他又一躬。
 
-「天哪，我简直不敢相信自己的眼睛！*以上帝之名！*（Nom de Dieu!）」
+“天哪，我简直不敢相信自己的眼睛！*以上帝之名！*（Nom de Dieu!）”
 
 ===Original===
 “Aha, that I understand!” said Mademoiselle relievedly. “It is one of your friends, Philippe?” She smiled upon Mr. Bancroft with more warmth, and extended her hand. “*L’ami de Philippe*﻿—ah, but you should have said!”
@@ -3389,17 +3503,18 @@ Philip threw out his hands.
 “Ah, no, *chérie*! That meeting was so disastrous to my vanity!”
 
 ===Chinese===
-「啊哈，这个我听得懂！」小姐松了口气说，「菲利普，他是你的朋友？」她带着多了几分暖意的笑望向班克罗夫特先生，伸出手来。「*菲利普的朋友*（l’ami de Philippe）——哎呀，你早该说的嘛！」
+
+“啊哈，这个我听得懂！”小姐松了口气说，“菲利普，他是你的朋友？”她带着多了几分暖意的笑望向班克罗夫特先生，伸出手来。“*菲利普的朋友*（l’ami de Philippe）——哎呀，你早该说的嘛！”
 
 被归为菲利普的朋友，班克罗夫特先生并不如何欢欣鼓舞，但他还是风度翩翩地俯身吻了小姐的手。
 
-「我没想到会在这儿遇见他，小姐。我们上回见面——是在一片树林里。」
+“我没想到会在这儿遇见他，小姐。我们上回见面——是在一片树林里。”
 
-「讲讲！」这位女士恳求道。
+“讲讲！”这位女士恳求道。
 
 菲利普摊开双手。
 
-「啊，不，*亲爱的*！那次会面对我的虚荣心打击太大！」
+“啊，不，*亲爱的*！那次会面对我的虚荣心打击太大！”
 
 ===Original===
 “*Raison de plus*,” decided Mademoiselle. “Tell me about it!”
@@ -3417,17 +3532,18 @@ Philip threw out his hands.
 Mademoiselle was still incredulous.
 
 ===Chinese===
-「*更要讲了*（Raison de plus），」小姐拍板，「快讲给我听！」
 
-「班克罗夫特先生和我在某个看法上有点小分歧，就在一片树林里解决了。我败得干脆利落。」
+“*更要讲了*（Raison de plus），”小姐拍板，“快讲给我听！”
 
-「*你？*」小姐喊道，「不可能！」
+“班克罗夫特先生和我在某个看法上有点小分歧，就在一片树林里解决了。我败得干脆利落。”
 
-「恰恰相反，*亲爱的*（bien aimée）；我那时可是个很不像样的人，是不是，先生？」
+“*你？*”小姐喊道，“不可能！”
 
-「也没多久以前。」班克罗夫特先生说。
+“恰恰相反，*亲爱的*（bien aimée）；我那时可是个很不像样的人，是不是，先生？”
 
-「六个月。」菲利普点头，转身去同圣丹坦伯爵说话。
+“也没多久以前。”班克罗夫特先生说。
+
+“六个月。”菲利普点头，转身去同圣丹坦伯爵说话。
 
 小姐还是不信。
 
@@ -3449,19 +3565,20 @@ Philip swung neatly round to face her.
 Philip raised his eyeglass. He observed Mr. Bancroft dispassionately. Then he shrugged, and turned back to Clothilde.
 
 ===Chinese===
-「不像样的人？菲利普？」
 
-「我闻到一桩秘辛了，」一位娇小的子爵说，「克洛蒂尔德（Clothilde），叫他讲！」
+“不像样的人？菲利普？”
 
-「当然，」她说，「菲利普！」
+“我闻到一桩秘辛了，”一位娇小的子爵说，“克洛蒂尔德（Clothilde），叫他讲！”
+
+“当然，”她说，“菲利普！”
 
 菲利普利落地旋身面向她。
 
-「*什么事，亲爱的克洛蒂尔德？*（Chère Clothilde?）」
+“*什么事，亲爱的克洛蒂尔德？*（Chère Clothilde?）”
 
-「过来！我要你给我讲清楚，什么叫不像样的人。你要是不讲——*好哇*（bien）！我就去问班克罗夫特先生！」
+“过来！我要你给我讲清楚，什么叫不像样的人。你要是不讲——*好哇*（bien）！我就去问班克罗夫特先生！”
 
-「哦，我可不泄露任何人的秘密！」班克罗夫特嘻嘻笑道。
+“哦，我可不泄露任何人的秘密！”班克罗夫特嘻嘻笑道。
 
 菲利普举起单眼镜，不动声色地把班克罗夫特先生打量了一遍，然后耸耸肩，转回克洛蒂尔德身上。
 
@@ -3479,17 +3596,18 @@ Philip raised his eyeglass. He observed Mr. Bancroft dispassionately. Then he sh
 “I have a natural aptitude,” smiled Philip. “Now are you satisfied?”
 
 ===Chinese===
-「*小天使*（Petite ange），这是个伤心的故事。六个月前我住在乡下，是个非常粗鄙的乡巴佬。后来有人让我看清了自己这套做派的愚蠢，于是如今——*我就成了这样*（me voici）！」
 
-「我早说我闻到秘辛了。」子爵安详地说。
+“*小天使*（Petite ange），这是个伤心的故事。六个月前我住在乡下，是个非常粗鄙的乡巴佬。后来有人让我看清了自己这套做派的愚蠢，于是如今——*我就成了这样*（me voici）！”
 
-「等等，等等！*你*，在乡下，菲利普？你哄人！」
+“我早说我闻到秘辛了。”子爵安详地说。
 
-「以我的名誉起誓，没有，*亲爱的*！我来巴黎，就是为了学文雅社交界的规矩。」
+“等等，等等！*你*，在乡下，菲利普？你哄人！”
 
-「六个月前？」德·贝尔热雷大吃一惊，「这是你头一回来？这么短的工夫你就学全了这些？」
+“以我的名誉起誓，没有，*亲爱的*！我来巴黎，就是为了学文雅社交界的规矩。”
 
-「我有天分。」菲利普微笑，「这下你们满意了？」
+“六个月前？”德·贝尔热雷大吃一惊，“这是你头一回来？这么短的工夫你就学全了这些？”
+
+“我有天分。”菲利普微笑，“这下你们满意了？”
 
 ===Original===
 “*Je n’en reviendrai jamais!*” Mademoiselle spoke emphatically. “*Jamais, jamais, jamais!*”
@@ -3511,23 +3629,24 @@ Philip cocked one eyebrow at the dainty Vicomte.
 “I dare swear I could enlighten M. de Ravel,” drawled Bancroft.
 
 ===Chinese===
-「*我一辈子都缓不过神来！*（Je n’en reviendrai jamais!）」小姐一字一顿地说，「*永远，永远，永远！*（Jamais, jamais, jamais!）」
 
-「我可一点都不满意。」
+“*我一辈子都缓不过神来！*（Je n’en reviendrai jamais!）”小姐一字一顿地说，“*永远，永远，永远！*（Jamais, jamais, jamais!）”
+
+“我可一点都不满意。”
 
 菲利普朝那位娇小的子爵挑起一边眉毛。
 
-「你还想要什么？」
+“你还想要什么？”
 
-「我想知道她长什么样。」
+“我想知道她长什么样。”
 
-「她？」
+“她？”
 
-「你那颗心丢给的那位小姐。」
+“你那颗心丢给的那位小姐。”
 
-「那可有一百个她，」菲利普轻飘飘地答，「而且个个都不一样！」
+“那可有一百个她，”菲利普轻飘飘地答，“而且个个都不一样！”
 
-「我敢起誓，我能替德·拉维尔先生（M. de Ravel）指点迷津。」班克罗夫特拖长了调子。
+“我敢起誓，我能替德·拉维尔先生（M. de Ravel）指点迷津。”班克罗夫特拖长了调子。
 
 ===Original===
 All eyes turned his way. Philip seated himself beside Mademoiselle. He was smiling faintly.
@@ -3543,15 +3662,16 @@ Philip played with Clothilde’s fan; he was still smiling, but the bright grey 
 There was a sudden silence. No one could mistake the menacing note in Philip’s smooth voice. Saint-Dantin made haste to fill the breach.
 
 ===Chinese===
+
 所有的目光转向他。菲利普在小姐身边坐下，唇边挂着淡淡的笑。
 
-「请讲，*我的朋友*（mon ami）。这位被我忘掉的小姐是谁？」
+“请讲，*我的朋友*（mon ami）。这位被我忘掉的小姐是谁？”
 
-「忘掉？哦，得了吧，杰坦！」
+“忘掉？哦，得了吧，杰坦！”
 
 菲利普摆弄着克洛蒂尔德的扇子；他仍在微笑，但迎向班克罗夫特的那双亮灰眼睛里含着挑战。
 
-「先生，倘若事情传出来，说我并未忘掉，那么无论您还是旁人，若想对那位小姐的名字有丝毫冒犯，我也许就会见怪。」他柔声道。
+“先生，倘若事情传出来，说我并未忘掉，那么无论您还是旁人，若想对那位小姐的名字有丝毫冒犯，我也许就会见怪。”他柔声道。
 
 四下忽然一静。菲利普那平稳嗓音里的威胁之意，谁也不会听错。圣丹坦赶紧出来补漏。
 
@@ -3575,23 +3695,24 @@ Saint-Dantin linked arms with Philip.
 “It’s too fatiguing,” said Philip. “I’ll come.”
 
 ===Chinese===
-「小菲利普随时准备跟我们大家决斗，这可不能答应。咱们别烦他了，他真被惹急了可是凶得很，我向你们保证！」他从容一笑，把鼻烟盒递给班克罗夫特。
 
-「他挑剔得很哪。」班克罗夫特讥诮道。
+“小菲利普随时准备跟我们大家决斗，这可不能答应。咱们别烦他了，他真被惹急了可是凶得很，我向你们保证！”他从容一笑，把鼻烟盒递给班克罗夫特。
+
+“他挑剔得很哪。”班克罗夫特讥诮道。
 
 伯爵先生合上鼻烟盒，退后一步，变得礼貌地兴味索然起来。
 
-「这个话题我看有点乏味了。小姐，愿意赏光跳支舞么？」
+“这个话题我看有点乏味了。小姐，愿意赏光跳支舞么？”
 
 班克罗夫特脸红了。小姐一跃而起。
 
-「我答应了朱尔（Jules）！」她含笑朝德·贝尔热雷点点头。两人一同走出这一小圈人。
+“我答应了朱尔（Jules）！”她含笑朝德·贝尔热雷点点头。两人一同走出这一小圈人。
 
 圣丹坦挽住菲利普的胳膊。
 
-「陪我到牌室去，菲利普。除非你想请萨尔维埃开舞？」他朝一位立在远处的丰腴美人点点头。
+“陪我到牌室去，菲利普。除非你想请萨尔维埃开舞？”他朝一位立在远处的丰腴美人点点头。
 
-「太累人，」菲利普说，「我去。」
+“太累人，”菲利普说，“我去。”
 
 ===Original===
 “Who is he, the ill-disposed gentleman in pink?” inquired the Comte, when they were out of earshot.
@@ -3613,23 +3734,24 @@ Philip withdrew his arm.
 “Saint-Dantin!”
 
 ===Chinese===
-「他是谁，那个穿粉衣裳、没安好心的家伙？」走出人群听不见的地方，伯爵问道。
 
-「一个无足轻重的小人。」菲利普耸耸肩。
+“他是谁，那个穿粉衣裳、没安好心的家伙？”走出人群听不见的地方，伯爵问道。
 
-「我看也是。可他倒有本事惹起你的火气？」
+“一个无足轻重的小人。”菲利普耸耸肩。
 
-「是的，」菲利普承认，「我不喜欢他那件外衣的颜色。」
+“我看也是。可他倒有本事惹起你的火气？”
 
-「随时可以召唤我，」圣丹坦立刻说，「我讨厌他的一切。他以前来过——去年。他谈吐毫无*分寸*（finesse）。伦敦那边容得下他，*嗯*？」
+“是的，”菲利普承认，“我不喜欢他那件外衣的颜色。”
 
-「不知道。但愿容不下。」
+“随时可以召唤我，”圣丹坦立刻说，“我讨厌他的一切。他以前来过——去年。他谈吐毫无*分寸*（finesse）。伦敦那边容得下他，*嗯*？”
 
-「*嗐，嗐！*（Hé, hé!）这么说，他插足过你和那位小姐之间？」
+“不知道。但愿容不下。”
+
+“*嗐，嗐！*（Hé, hé!）这么说，他插足过你和那位小姐之间？”
 
 菲利普抽回手臂。
 
-「圣丹坦！」
+“圣丹坦！”
 
 ===Original===
 “Oh, yes, yes, I know! We all know that in the background lurks﻿—a lady! Else why your so chaste and cold demeanour?”
@@ -3647,19 +3769,20 @@ Philip withdrew his arm.
 “Ah, no!” begged Saint-Dantin in alarm. “Your sonnets are vile, Philippe! So let us have no more verse from you, I pray! All else you can do, but, *sacré nom de Dieu*, your verse﻿—!”
 
 ===Chinese===
-「哦，是，是，我知道！我们都知道幕后藏着——一位小姐！不然你这么贞静冷淡的做派是为什么？」
 
-「我冷淡么？」
+“哦，是，是，我知道！我们都知道幕后藏着——一位小姐！不然你这么贞静冷淡的做派是为什么？”
 
-「骨子里，是。不是么？」
+“我冷淡么？”
 
-「当然是。怀有一颗心，太不合时兴了。」
+“骨子里，是。不是么？”
 
-「哦，菲利普，你真是个流氓。」
+“当然是。怀有一颗心，太不合时兴了。”
 
-「也有人这么说过。想必因为我清白得连一星半点的失检都没有。奇怪。十足十配得上这称号的人，倒没人叫他流氓。而我呢，名声一尘不染，却注定是个恶棍、一个骗子。我要以此为题写一首十四行诗。」
+“哦，菲利普，你真是个流氓。”
 
-「啊，别！」圣丹坦惊慌地求饶，「你的十四行诗糟透了，菲利普！所以求你别再写诗了！别的你样样都行，可是，*以圣父之名*（sacré nom de Dieu），你那个诗——！」
+“也有人这么说过。想必因为我清白得连一星半点的失检都没有。奇怪。十足十配得上这称号的人，倒没人叫他流氓。而我呢，名声一尘不染，却注定是个恶棍、一个骗子。我要以此为题写一首十四行诗。”
+
+“啊，别！”圣丹坦惊慌地求饶，“你的十四行诗糟透了，菲利普！所以求你别再写诗了！别的你样样都行，可是，*以圣父之名*（sacré nom de Dieu），你那个诗——！”
 
 ===Original===
 “Alas!” sighed Philip, “ ’tis my only ambition. I shall persevere.”
@@ -3675,17 +3798,18 @@ Saint-Dantin paused, a hand on the curtain that shut off the cardroom.
 “You are as inquisitive as a monkey,” said Philip, and propelled him into the cardroom.
 
 ===Chinese===
-「呜呼！」菲利普叹道，「这是我唯一的抱负。我要坚持到底。」
+
+“呜呼！”菲利普叹道，“这是我唯一的抱负。我要坚持到底。”
 
 圣丹坦顿住脚，一只手搭在隔开牌室的门帘上。
 
-「你唯一的抱负，菲利普？」
+“你唯一的抱负，菲利普？”
 
-「此刻是，」菲利普甜甜地答，「什么都经不起时日，玩久了就腻。」
+“此刻是，”菲利普甜甜地答，“什么都经不起时日，玩久了就腻。”
 
-「唯独那最大的抱负除外？」圣丹坦的眼睛纯粹是促狭。
+“唯独那最大的抱负除外？”圣丹坦的眼睛纯粹是促狭。
 
-「你好奇得跟只猴子似的。」菲利普说着，把他推进了牌室。
+“你好奇得跟只猴子似的。”菲利普说着，把他推进了牌室。
 
 ===Original===
 “For how long has that fellow lorded it here?” asked Bancroft of his friend.
@@ -3703,19 +3827,20 @@ De Chambert looked at him in surprise.
 “No, I do not. Conceited young upstart!”
 
 ===Chinese===
-「那家伙在这儿称王称霸多久了？」班克罗夫特问他的朋友。
+
+“那家伙在这儿称王称霸多久了？”班克罗夫特问他的朋友。
 
 德·尚贝尔拿手帕弹了弹那截大袖口。
 
-「哦，几个月吧！他让人耳目一新，是不是？这么年轻，这么讨人喜欢。」
+“哦，几个月吧！他让人耳目一新，是不是？这么年轻，这么讨人喜欢。”
 
-「讨人喜欢，见鬼去吧！」班克罗夫特说。
+“讨人喜欢，见鬼去吧！”班克罗夫特说。
 
 德·尚贝尔惊讶地看他。
 
-「你不喜欢我们的小菲利普？」
+“你不喜欢我们的小菲利普？”
 
-「不喜欢。自命不凡的小暴发户！」
+“不喜欢。自命不凡的小暴发户！”
 
 ===Original===
 “Con﻿—ah, but no! You misunderstand him! He pretends, and it is very amusing, but he is not conceited; he is just a *bébé*.”
@@ -3731,17 +3856,18 @@ De Chambert cast him a shrewd glance.
 “A word in your ear, m’sieu’! Do not speak your dislike too widely. *Le petit Philippe* has powerful friends. You will be frowned upon if you sneer at him.”
 
 ===Chinese===
-「自命——啊，不不！你误会他了！他是装的，装得很好玩，可他并不自命不凡；他就是个*娃娃*（bébé）。」
 
-「见鬼，难道他是人人都疼的宝贝？」
+“自命——啊，不不！你误会他了！他是装的，装得很好玩，可他并不自命不凡；他就是个*娃娃*（bébé）。”
 
-「*他是巴黎的最新风尚*（C’est le dernier cri de Paris.）。自然也有人吃醋，可是认识他的人全都太喜欢他，吃不起醋来。」
+“见鬼，难道他是人人都疼的宝贝？”
 
-「吃醋！」班克罗夫特喷鼻，「为那根小嫩葱吃醋！」
+“*他是巴黎的最新风尚*（C’est le dernier cri de Paris.）。自然也有人吃醋，可是认识他的人全都太喜欢他，吃不起醋来。”
+
+“吃醋！”班克罗夫特喷鼻，“为那根小嫩葱吃醋！”
 
 德·尚贝尔精明地瞥他一眼。
 
-「附耳过来一句话，先生！你的厌恶别到处去讲。*小菲利普*有大靠山。你要是讥笑他，是要遭人白眼的。」
+“附耳过来一句话，先生！你的厌恶别到处去讲。*小菲利普*有大靠山。你要是讥笑他，是要遭人白眼的。”
 
 ===Original===
 Bancroft struggled for words.
@@ -3757,17 +3883,18 @@ Bancroft struggled for words.
 “Curse all marvels!” said Bancroft fervently.
 
 ===Chinese===
+
 班克罗夫特一时找不着词。
 
-「我——不瞒你说，德·尚贝尔，我对你们这位小菲利普怀着一箭之仇。上回他的无礼就是我惩治的。」
+“我——不瞒你说，德·尚贝尔，我对你们这位小菲利普怀着一箭之仇。上回他的无礼就是我惩治的。”
 
-「啊哈？我看你再惩治一回可就欠考虑了。他朋友多得是，使起小剑来更是货真价实的魔鬼。你把敌意挂到脸上可不聪明，因为你走到哪儿都躲不开他，他还是女士们的心尖儿。这可说明问题，*嗯*？」
+“啊哈？我看你再惩治一回可就欠考虑了。他朋友多得是，使起小剑来更是货真价实的魔鬼。你把敌意挂到脸上可不聪明，因为你走到哪儿都躲不开他，他还是女士们的心尖儿。这可说明问题，*嗯*？”
 
-「我上回见他，」班克罗夫特气急败坏地说，「他穿的那件外衣，给我家听差我都嫌丢人，肚里的谈吐跟稻草人一样多！」
+“我上回见他，”班克罗夫特气急败坏地说，“他穿的那件外衣，给我家听差我都嫌丢人，肚里的谈吐跟稻草人一样多！”
 
-「是么？这事儿我倒是听说过一些。他是个奇迹，我们的菲利普。」
+“是么？这事儿我倒是听说过一些。他是个奇迹，我们的菲利普。”
 
-「所有的奇迹都见鬼去！」班克罗夫特虔敬地说。
+“所有的奇迹都见鬼去！”班克罗夫特咬牙切齿地说。
 
 ## VIII / 第八章
 
@@ -3871,6 +3998,7 @@ Saint-Dantin went forward to greet him.
 “*Chou!*” repeated Philip with awful scorn. “*Chou!*”
 
 ===Chinese===
+
 菲利普走进屋来，一身深深浅浅的黄，煞是晃眼。他手里拿着一卷羊皮纸，系着琥珀色缎带。他脚下像装了弹簧，眼里闪着纯粹的欢快，得意洋洋地挥着那卷羊皮纸。
 
 圣丹坦迎上前去招呼他。
@@ -3894,8 +4022,6 @@ Saint-Dantin went forward to greet him.
 “然后你就把假发朝我摔过来，我这才落荒而逃。”
 
 “卷心菜！”菲利普一迭声地重复，轻蔑之状吓人。“卷心菜！”
-
----
 
 ===Original===
 Gently but firmly Saint-Dantin took the parchment from him.
@@ -4255,11 +4381,12 @@ Cette petite perle.”
 Outraged, Philip threw the parchment at his head.
 
 ===Chinese===
+
 菲利普顿住，等着收最后一记满堂彩。圣丹坦霍然而起，闪电般地插进一句：
 
 “总之——
 
-她烦死我啦——哎呀我的个天哟（原文感叹词 saperlipopette 被硬拗作 saperlipopOtte，以与 tremblotte『颤悠悠』押韵）！——
+她烦死我啦——哎呀我的个天哟（原文感叹词 saperlipopette 被硬拗作 saperlipopOtte，以与 tremblotte‘颤悠悠’押韵）！——
 
 这颗小小的珍珠。”
 
@@ -4287,13 +4414,14 @@ Mr. Bancroft Is Enraged
 “The usual people, I fancy. And some others, no doubt.”
 
 ===Chinese===
+
 “菲利普，你今晚去德·法罗（De Farraud）家吗？”德·贝尔热雷突然问。他正歪在菲利普房里的躺椅上，看着菲利普往脸上安美人贴片。
 
 “德·法罗家？我没想到。在那儿能遇见谁？”
 
 “你的忠仆呗，”德·贝尔热雷一挥帽子说。
 
-“这前景可勾不起我的兴致，”菲利普答道。“不，别顶嘴！别说话。别动！”他俯身向前，挪过一支蜡烛好把光照在自己脸上，对着镜中的影子皱眉。握着兔脚粉扑的那只白手悬了一瞬，随即落在他嘴角边。菲利普坐直身子，端详效果。
+“这前景可勾不起我的兴致，”菲利普答道。“不，别顶嘴！别说话。别动！”他俯身向前，挪过一支蜡烛好把光照在自己脸上，对着镜中的影子皱眉。握着兔脚刷的那只白手悬了一瞬，随即落在他嘴角边。菲利普坐直身子，端详效果。
 
 “朱尔，我还能遇见谁？”
 
@@ -4463,6 +4591,7 @@ De Bergeret stopped short.
 “An old quarrel﻿—the settling of an unpaid score! *Allons!*”
 
 ===Chinese===
+
 德·贝尔热雷猛地站住。
 
 “什么！斗殴？那我可不去了！”
@@ -4472,8 +4601,6 @@ De Bergeret stopped short.
 “老天爷！菲利普，你越来越烦人了！”他的朋友规劝道。“干吗非要跟这家伙斗？”
 
 “旧怨一桩——一笔欠账要结！走了！”
-
----
 
 ===Original===
 “Oh, the devil,” muttered Bancroft.
@@ -4613,6 +4740,7 @@ De Bergeret cast his dice and nodded at Philip.
 “Well, I shall come as a spectator,” said De Vangrisse. “Jules, another hundred! I’ll not be beaten by you!”
 
 ===Chinese===
+
 菲利普走回德·旺格里塞处，在他椅子的扶手上坐下。
 
 德·贝尔热雷掷了骰子，朝菲利普点头。
@@ -4621,7 +4749,7 @@ De Bergeret cast his dice and nodded at Philip.
 
 “再圆满不过，”菲利普答。“掷吧，保罗，你能压过这一把。”
 
-“我可压不过！朱尔今晚手气邪门。恕我冒昧问一句——您是要同比班克罗夫特先生交手么？”
+“我可压不过！朱尔今晚手气邪门。恕我冒昧问一句——您是要同班克罗夫特先生交手么？”
 
 “当然。哦，见鬼！”——德·旺格里塞掷出了骰子。
 
@@ -4630,8 +4758,6 @@ De Bergeret cast his dice and nodded at Philip.
 “千恩万谢，保罗。不过圣丹坦和朱尔已经应承代我出面了。”
 
 “那我就去看热闹，”德·旺格里塞说。“朱尔，再加一百！我不能输给你！”
-
----
 
 ===Original===
 Le Vallon, who had watched the brief encounter between his friend and Philip with great curiosity, now edged across to where Bancroft was standing.
@@ -4769,11 +4895,12 @@ Saint-Dantin blinked, loosening the clasp on his wrist.
 “*Pas si éclatant*, Philippe,” he said. “You twist and turn like a puppet on wires! I only know that at least five here tonight swear they’ll see the fight.”
 
 ===Chinese===
+
 晚些时候，圣丹坦踱到菲利普那边——他正高坐在桌沿上，同几位朋友举杯。圣丹坦加入这一圈，一只手搭上菲利普的肩。正喝着酒的菲利普呛了一口。
 
 “要命！哦，是你，路易！什么事？”
 
-“有传闻说你要同比亲爱的班克罗夫特决斗，菲利普。”
+“有传闻说你要同亲爱的班克罗夫特决斗，菲利普。”
 
 “这就传开了？”菲利普吃了一惊。“谁告诉你的？”
 
@@ -5175,7 +5302,8 @@ Sir Maurice shook his head. Having seen his guest into a chair, he sat down on t
 “Fancy! There’s a coincidence! But there’s more to come! Where was I? Oh, yes﻿—‘came upon Moosoo de Château-Banvau the other day and found him in great amusement, which he offered me to share, and the which I agreed to. He propounded me the joke that we were to see, and one in which his *protégé*, a Mr. Philip Jettan, was the part cause of and your son, Henry, the other!’ Gad, that’s a fine sentence! Are ye listening to me, Jettan?”
 
 ===Chinese===
-“哼，那可比我强！总之：‘前两天我撞见了莫苏·德·夏托-班沃（Moosoo，系他把法语“先生”Monsieur 念成了英语腔）……’
+
+“哼，那可比我强！总之：‘前两天我撞见了莫苏·德·夏托-班沃（Moosoo，系他把法语‘先生’Monsieur 念成了英语腔）……’”
 
 “夏托-班沃！”
 
@@ -5199,6 +5327,7 @@ Cleone was rigid. Her fingers tightened unconsciously on Sir Maurice’s arm.
 “Philip’s *poetry*?﻿ ﻿…” said Sir Maurice faintly. “Proceed, Bancroft.”
 
 ===Chinese===
+
 这话问得多余。两位听客的注意力全在他身上。他满意了，接着念：“‘据侯爵说，这位小杰坦是时髦巴黎为之疯狂的人物，是淑女们的心肝宝贝’——听听这个！——‘又是天下头一号的捣蛋鬼。接着侯爵又告诉我，亨利也在巴黎，正约好同这位杰坦决斗。’”
 
 “哦，天哪！”克莱奥妮叫出声来。
@@ -5210,8 +5339,6 @@ Cleone was rigid. Her fingers tightened unconsciously on Sir Maurice’s arm.
 “‘杰坦在此地的年轻公子哥儿里极有人缘，他们风闻此事，便串通一气，为这场决斗设赌，据我所闻，大头都押在杰坦身上。其后为撩拨他——还是图个什么乐子——他们又私下密谋，不顾杰坦抗议，非要到场观战。念到这里侯爵放声大笑，说杰坦威胁道，他们若敢露面，他就要给他们念一首颂歌；这话似乎叫他乐不可支，为的是杰坦作诗这事本身就带着某种笑柄。’”
 
 “菲利普的——诗？……”莫里斯爵士有气无力地说。“往下念，班克罗夫特。”
-
----
 
 ===Original===
 “Ay, wait a bit! Here we are: ‘The Marquis was going to be present, having heard of the rumour, and swore to take me along with him. The which I did consent to, as you may imagine. Well, we came out to Neuilly in due course at half-after eight one morning, and mighty cold it was, but that’s neither here nor there. There we found a fair gathering of young rakes with their horses or chariots, some half dozen in all, laying wagers and all mightily amused. And, stap me, if there was not a fiddler scraping away as if his life depended on it. Soon after we were come, up drives a coach and out jumps three men, the first in great disorder at finding so many there assembled. This was Jettan, and prodigious elegant and finicky he was, too, all patched and painted, and tricked up in velvets and silks and I don’t know what. He fell into a great rage, though he was laughing half the time, and, indeed, ’twas a ridiculous situation, and he could scarce help but to be tickled by it. He turns to his seconds and rates them, but they were too amused to do aught but to hold their sides. Then young Jettan orders us all off and especially begs the Marquis to exert his influence, which he would not do. Then Jettan appealed to us to withdraw, whereat they were all the more entertained, and adjured him to *se taire*, as they call it, calling him *petit Philippe* and the like. Then Jettan started to laugh himself and pulls out a roll of parchment from his pocket, and was for declaiming some ode he had writ, but that three of them took it from him. Then he says, “At least, send that damned fiddler away!” and they replied, “All in good time,” but ’twas himself had asked for him. Before he could say more, which he was about to do, up comes another coach, and out gets your boy, Henry, and his seconds. When they saw what was toward they were mightily put out, as you may imagine, and, indeed, Henry was white and purple with rage, saying this was an insult and he was not to be so mocked, and the like. His seconds spoke apart with young Jettan’s, and I give you my word, they were dancing with fury, at least one was, but the little one seemed more entertained. Then up comes Jettan, very solemn and dignified, and bows to Henry. “I ask you to believe, moosoo,” says he, “that this is none of my designing. I desire,” says he, “to offer you my apologies for my friends’ ill-timed pleasantry.” Henry could scarce mouth forth a word, so enraged was he, and was for retiring at once, saying that he had borne much, but this was too much. The fiddler was ordered to stop his scraping now, and the onlookers all vowed they had come with serious intent to watch the fight, and would not go until they had done so. Jettan offers to meet Henry another day, when and where he will, but I could see Henry was burning to run him through. “Since we are here,” says he, “let us go on with it. I await your convenience,” he says, and, “I thank you,” replies Jettan and stands back. Henry’s seconds were all for retiring, but he’d have none of it, and bids them go to and choose the ground. At last all was prepared, and the two stripped off their coats and vests. Everyone was becomingly sober now, and, indeed, mighty anxious for young Jettan, who is the smaller of the two, and Henry looking murder as he was. Henry fought devilish hard, and, indeed, is a cunning fencer, as you no doubt apprehend, but young Jettan was like a bit of quicksilver, in and out with his sword most finicky and dainty. Soon we saw that Henry was no match for him at all, and, indeed, could have been run through the body a score of times, Jettan playing with him very pretty to see, but I was sore distressed to see Henry so put to it. He gave Jettan but the faintest scratch, and before we knew what was to do, there was Henry reeling back and his sword on the ground. At which Jettan bows very polite, and but a mite out of breath, and picks up the sword and hands it to Henry. Henry was for continuing, and a brave lad he is, but the seconds would have none of it, and ’twas all over. “I trust you are satisfied, sir?” says Jettan. “Satisfied be damned!” pants Henry, clutching at his shoulder. “Of the other matter between us,” says Jettan, “I can only counsel you to remember, for I meant what I said.” Then he walks off and we rode away.’ ” Bancroft stopped. “I saw the joke was against me. What do ye think of that, Sir Maurice?”
@@ -5317,7 +5444,8 @@ But a quick tread came across the hall and the door of the library was swept ope
 “God ha’ mercy, it’s Philip!” gasped Tom. “I never expected you for another week, lad!”
 
 ===Chinese===
-托马正埋头读最新一期《漫步者》（Rambler），门外车轮轧轧停下的声响惊动了他。他起身伸了个懒腰，纳闷这种天气还有谁来登门。他踱到窗前，朝雾蒙蒙的街上望去，不由一怔：来的不是轻便的城里马车，而是一辆大型旅行马车，行李压得车顶摇摇欲坠，拉车的四匹马冒着腾腾白气。正看着，车门豁然推开，一位身形轻巧的绅士一跃而下，等也不等踏板放下。他裹着一件巴黎式样的多层披肩大衣，脚上靴子锃亮。汤姆犯起了嘀咕。接着车上又下来两个人，一望便知是仆役，一个矮小精悍，一个瘦长干瘪，两人都蔫头耷脑。那位大衣剪裁考究的先生朝他们挥着手，噼里啪啦甩出一串吩咐。矮个子被手里的帽盒埋得几乎看不见人，点了点头，打了个寒噤，回身冲瘦高个发作起来。随后大衣先生转过身，蹬蹬蹬跑上台阶，直奔汤姆家大门。一声长长的门铃贯穿了整座房子。
+
+托马斯正埋头读最新一期《漫步者》（Rambler），门外车轮轧轧停下的声响惊动了他。他起身伸了个懒腰，纳闷这种天气还有谁来登门。他踱到窗前，朝雾蒙蒙的街上望去，不由一怔：来的不是轻便的城里马车，而是一辆大型旅行马车，行李压得车顶摇摇欲坠，拉车的四匹马冒着腾腾白气。正看着，车门豁然推开，一位身形轻巧的绅士一跃而下，等也不等踏板放下。他裹着一件巴黎式样的多层披肩大衣，脚上靴子锃亮。汤姆犯起了嘀咕。接着车上又下来两个人，一望便知是仆役，一个矮小精悍，一个瘦长干瘪，两人都蔫头耷脑。那位大衣剪裁考究的先生朝他们挥着手，噼里啪啦甩出一串吩咐。矮个子被手里的帽盒埋得几乎看不见人，点了点头，打了个寒噤，回身冲瘦高个发作起来。随后大衣先生转过身，蹬蹬蹬跑上台阶，直奔汤姆家大门。一声长长的门铃贯穿了整座房子。
 
 汤姆踱到壁炉前，背炉而立。来的兴许是朋友梅因沃林登门拜访，可他带这么多行李做什么？汤姆倒宁愿这位不速之客是走错了门，错把自家当成了别家。
 
@@ -5563,6 +5691,7 @@ Tom considered him.
 “It did not entice me. I am *le petit sans repos*, and *le petit Philippe au Cœur Perdu*, and *petit original*. *Hé, hé*, I shall be homesick! It is inevitable.”
 
 ===Chinese===
+
 “谁都不喜欢。回来了，往后打算做什么？”
 
 “谁知道呢？先到伦敦社交界正式亮相，自娱自乐一番——啊对！再置办一座宅子。”
@@ -5581,7 +5710,7 @@ Tom considered him.
 
 “那当然是最时髦的做派。你没沾染上？”
 
-“勾不住我。我是“闲不住的小家伙”，是“心碎的小菲利普”，是“独一份的小怪胎”。嘿，嘿，我会想家的！无可避免。”
+“勾不住我。我是‘闲不住的小家伙’，是‘心碎的小菲利普’，是‘独一份的小怪胎’。嘿，嘿，我会想家的！无可避免。”
 
 ===Original===
 “Are you so much at home in Paris?” asked Tom, rather surprised. “You liked the Frenchies?”
@@ -5637,6 +5766,7 @@ Tom considered him.
 “Merciful heaven!” gasped Tom. “A *rondeau*! Philip﻿—poet! *Sacr-ré mille petits cochons!*”
 
 ===Chinese===
+
 “什么什么？”汤姆失声叫道，惊得坐直了。
 
 “一首回旋诗：《致她耳畔轻颤的珍珠》。可惜你没能见着它。”
@@ -5646,8 +5776,6 @@ Tom considered him.
 “是珍珠，老兄！回旋诗你横竖看得到。”
 
 “老天爷慈悲！”汤姆倒吸一口气。“回旋诗！菲利普——诗人！该死的——一千头小猪崽！”
-
----
 
 ===Original===
 “Monsieur dines at home this evening?” asked François.
@@ -5707,6 +5835,7 @@ In answer to his frenzied call came the cadaverous one, shivering. François sei
 “*Sacré nom de Dieu!* Am I to be disturbed by your shrieking?” Philip had flung down the haresfoot. He slewed round in his chair. “Shut the door! Is it that you wish to annoy my uncle that you shout and scream in his house?” His voice was thunderous.
 
 ===Chinese===
+
 应着他这声狂喊来的，是那个瘦长干瘪的家伙，哆哆嗦嗦。弗朗索瓦一把揪住他胳膊摇晃。
 
 “你这癞蛤蟆生的杂种！”他咆哮道。“我叫你拿命看住的那只小盒子呢？我问你，在哪儿。你——”
@@ -5719,7 +5848,7 @@ In answer to his frenzied call came the cadaverous one, shivering. François sei
 
 “我说你没给！我的老天爷，我是忘了事的傻瓜么？听听你干的好事！你把先生的长袜弄丢了！凭你那没边儿的蠢，猪一样的蠢，驴一样的蠢——”
 
-“老天爷在上！你们要拿这尖叫吵死我不成？”菲利普把兔脚粉扑往桌上一摔，就着椅子猛地转过来。“把门关上！你们是非要搅得我叔叔不安生，才在他家里这么又嚷又叫的么？”他声若炸雷。
+“老天爷在上！你们要拿这尖叫吵死我不成？”菲利普把兔脚刷往桌上一摔，就着椅子猛地转过来。“把门关上！你们是非要搅得我叔叔不安生，才在他家里这么又嚷又叫的么？”他声若炸雷。
 
 ===Original===
 François spread out his hands.
@@ -5835,7 +5964,8 @@ Presently, kneeling before his master and adjusting his stockings, he volunteere
 “Ah, bah! Would I so demean myself, m’sieur? It is I who am of a peaceable nature, *n’est-ce pas*? But Jacques﻿—*voyons, c’est autre chose*! He is possessed of the hot temper, *ce pauvre* Jacques. I fear for that Moggat if he enrages our Jacques.” He shook his head solemnly, and picked up the grey satin coat. “If m’sieur would find it convenient to rise? Ah, *bien*!” He coaxed Philip into the coat, bit by bit. “I say to you, m’sieur, I am consumed of an anxiety. Jacques, he is a veritable fire-eater when he is roused, not like me, who am always *doux comme un enfant*. I think, perhaps, he will refuse to remain in the house with this pig of a Moggat.”
 
 ===Chinese===
-“我呀，早先来过这个国家。这儿的一套我熟得很。我懂英国人，哦，从里到外懂个透！总而言之，我认准他们是个蠢民族——先生当然除外，先生的法国气比英国气重——可我从来没有、从来没有倒霉到碰上这么可怕的英国人，就是先生叔叔家的这个仆人，这个莫加特。又倔，又没规矩！他拿怀疑的眼光瞧我！他那份粗鲁无礼，我都无法向先生诉说明白！他八成想着，我要去偷他外套。呸！我啐他那一套！我照先生的嘱咐跟他说话——客客气气。他偏装作听不懂我的话！我，英语说得跟法语一样好的人！请先生屈尊钻进这双鞋里试试！我告诉他，我瞧不起他！他鼻子里哼一声，嘴里嘟囔什么“该死的小吃青蛙佬”！我的老天，我真恨不得掴他耳光，那不知检点的家伙！”
+
+“我呀，早先来过这个国家。这儿的一套我熟得很。我懂英国人，哦，从里到外懂个透！总而言之，我认准他们是个蠢民族——先生当然除外，先生的法国气比英国气重——可我从来没有、从来没有倒霉到碰上这么可怕的英国人，就是先生叔叔家的这个仆人，这个莫加特。又倔，又没规矩！他拿怀疑的眼光瞧我！他那份粗鲁无礼，我都无法向先生诉说明白！他八成想着，我要去偷他外套。呸！我啐他那一套！我照先生的嘱咐跟他说话——客客气气。他偏装作听不懂我的话！我，英语说得跟法语一样好的人！请先生屈尊钻进这双鞋里试试！我告诉他，我瞧不起他！他鼻子里哼一声，嘴里嘟囔什么‘该死的小吃青蛙佬’！我的老天，我真恨不得掴他耳光，那不知检点的家伙！”
 
 “但愿你没动手？”菲利普焦急地问。
 
@@ -5897,6 +6027,7 @@ Philip glanced down at him. At the sight of François’ anxious, naive expressi
 François broke into responsive smiles at once.
 
 ===Chinese===
+
 “是，先生，”弗朗索瓦臊了。“都怪我这舌头自己会跑。”
 
 “最好给它上个岗，”菲利普简短地答。
@@ -5908,8 +6039,6 @@ François broke into responsive smiles at once.
 “你真是滑稽透了，”他说。
 
 弗朗索瓦立刻绽开一脸呼应的笑。
-
----
 
 ===Original===
 But when Philip had rustled away to join his uncle, the little valet nodded shrewdly to himself and clicked his tongue against the roof of his mouth.
@@ -5973,6 +6102,7 @@ The Duchess welcomed him effusively, for already Philip was a *persona grata* in
 Until now, however, Philip had seen nothing of Cleone, but on all sides he had heard of her. She was, he learned, London’s newest beauty.
 
 ===Chinese===
+
 表亲果然有着落，是个胖乎乎的好脾气汉子，大号玛丽-纪尧姆（Marie-Guillaume），叫人听着就欢喜。弗朗索瓦得意洋洋地把他展览了一通，就此雇下。菲利普的责任到此为止。弗朗索瓦把持家政的缰绳一把揽过，一个礼拜后，众人已在柯曾街安顿停当。菲利普不过说了一句想周四迁入新居。周四他出门去了拉内拉夫；等回到半月街，行李已经搬走了。他向汤姆道了别，沿街走去，拐过街角，进了柯曾街。他的宅子崭新齐整得像枚新别针；行李已开箱归置；弗朗索瓦志得意满。他们简直像已经在宅子里住了几个月：没有忙乱，没有折腾，没有那种慢慢安家的拖沓。弗朗索瓦、雅克和玛丽-纪尧姆只用一个钟头就各就各位。菲利普感慨万端地对弗朗索瓦宣布：你真是个不可多得的宝贝。
 
 当晚他赴了昆斯伯里公爵夫人的一场舞会。就在那儿，他遇见了克莱奥妮——这是他回英国后的头一遭。
@@ -5980,8 +6110,6 @@ Until now, however, Philip had seen nothing of Cleone, but on all sides he had h
 公爵夫人热热闹闹地欢迎他，因为菲利普此时已是社交界的一位红人，女主人们争相延请。汤姆抓紧时机把他介绍进了时髦圈。女士们被他那身法国气派迷住了，肆无忌惮地朝他抛媚眼。男士们则发现他风雅归风雅，骨子里出奇地谦和本色，纷纷向他伸出手去。人们开始盼着他到场，他若缺席，众人便觉扫兴。
 
 不过直到此刻，菲利普还没见过克莱奥妮，只是四面八方都听人说起她。他得知，她是伦敦最新出炉的美人。
-
----
 
 ===Original===
 She was dancing when Philip saw her first, smiling up at her partner with blue eyes that seemed bluer than ever, and lips that lay in a happy curve. Her golden hair was unpowdered and piled in curls upon the top of her head. Philip thought she was more beautiful than ever.
@@ -6359,6 +6487,7 @@ Cleone forced a laugh.
 “If I suggest such a thing he accuses me of mocking him. Ah, there is Miss Florence who beckons me! Mademoiselle will excuse me?” He bowed with a great flourish. “I shall hope to be allowed to wait on madame, your aunt. James, do not forget! Tomorrow at 14 Curzon Street!” He swept round on his heel and went quickly to where Mistress Florence Farmer was seated. Cleone watched him kiss the lady’s plump hand, and saw the ogling glances that Florence sent him. Desperately she sought to swallow the lump in her throat. She started to flirt with the adoring James. Out of the corner of his eye Philip watched her.
 
 ===Chinese===
+
 “汉弗莱·格兰德科特爵士把宅子租给了我，租期一个月上下。我这一家子管保叫你开眼。当家做主的是我的贴身仆人，那位了不得的弗朗索瓦。”
 
 “法国仆人！”
@@ -6371,19 +6500,16 @@ Cleone forced a laugh.
 
 “我稍一提这话头，他就控诉我取笑他。啊，弗洛伦丝小姐在唤我！小姐失陪？”他大张旗鼓地一躬。“盼着能有幸登门拜望您姨妈夫人。詹姆斯，别忘了！明天，柯曾街 14 号！”他脚跟一旋，翩然转身，径直走向弗洛伦丝·法默小姐的座位。克莱奥妮眼看着他吻那位夫人丰满的手，看见弗洛伦丝朝他抛去的一串媚眼。她拼命想把喉头的哽咽咽下去，随即同痴心的詹姆斯调起情来。菲利普用眼角余光注视着她。
 
----
-
 ===Original===
 Scalding tears dropped on to Cleone’s pillow that night. Philip had returned, indifferent, *blasé*, even scornful! Philip who had once loved her so dearly, Philip who had once been so strong and masterful, was now a dainty, affected Court gallant. Why, why had she sent him away? And, oh, how dared he treat her with that mocking admiration? Suddenly Cleone sat up.
 
 “I hate him!” she told the bedpost. “I hate him, and hate him, and hate him.”
 
 ===Chinese===
+
 那天夜里，滚烫的泪珠一滴滴落在克莱奥妮的枕上。菲利普回来了，淡漠、腻烦，甚至带着讥诮！那个曾经那样深爱她的菲利普，那个曾经那样刚强果决的菲利普，如今成了一位精巧做作的宫廷情郎。为什么，为什么她要赶他走？哦，他又怎么敢拿那种嘲弄的倾慕来对待她？克莱奥妮猛地坐起身。
 
 “我恨他！”她冲床柱宣布。“我恨他，恨他，恨他。”
-
----
 
 ===Original===
 Philip was smiling when François disrobed him, a smile that held much of tenderness.
@@ -6391,9 +6517,10 @@ Philip was smiling when François disrobed him, a smile that held much of tender
 “*Cela marche*,” decided François. “I go to have a mistress.”
 
 ===Chinese===
+
 弗朗索瓦伺候菲利普更衣时，他一直笑着，笑意里藏着许多温柔。
 
-“有门儿了，”弗朗索瓦断定。“我也要去弄位情妇。”
+“有门儿了，”弗朗索瓦断定。“我快要有位女主人了。”
 
 ## XIII / 第十三章
 
@@ -6421,7 +6548,8 @@ Sir Maurice swept in. He gave his cloak and hat to Moggat and walked to the libr
 Sir Maurice opened the door and disappeared.
 
 ===Chinese===
-一位高个绅士颇用力地按响了托马·杰坦先生宅门的门铃。开门的照旧是那个蔫头耷脑的莫加特。
+
+一位高个绅士颇用力地按响了托马斯·杰坦先生宅门的门铃。开门的照旧是那个蔫头耷脑的莫加特。
 
 “你家主人呢，莫加特？”来客劈头就问。
 
@@ -6436,8 +6564,6 @@ Sir Maurice opened the door and disappeared.
 “是，老爷。”
 
 莫里斯爵士推门而入，人影消失在门后。
-
----
 
 ===Original===
 Thomas was seated at his desk, but at the sound of the opening door he turned.
@@ -6493,7 +6619,8 @@ he read aloud.
 “ ‘I do trust that you are enjoying your Customary Good Health and that these fogs and bitter winds have not permeated so far as to Little Fittledean. As you will observe by the above written address, I have returned to this most barbarous land. For how long I shall allow myself to be persuaded to remain I cannot tell you, but after the affinity of Paris and the charm of the Parisians, London is quite insupportable. But for the present I remain, *malgré tout*. You will forgive me, I know, that I do not come to visit you at the Pride. The mere thought of the country at this season fills me with incalculable dismay. So I suggest, dear Father, that you honour me by enlivening with your presence this house that I have acquired from Sir Humphrey Grandcourt. Some small entertainment I can promise you, and my friends assure me that the culinary efforts of my *chef* are beyond compare. An exaggeration, believe me, which one who has tasted the wonders of a Paris *cuisine* will easily descry. I have to convey to you the compliments of M. de Château-Banvau and others. I would write more but that I am in labour with an ode. Believe me, Dear Father, thy most devoted, humble, and obedient son﻿—Philippe.’ ”
 
 ===Chinese===
-“‘我至爱的父亲大人：’
+
+“‘我至爱的父亲大人：’”
 
 他高声念道。
 
@@ -7197,6 +7324,7 @@ Philip rubbed some rouge on to his cheeks.
 “Care?” said Philip. “I﻿—yes, sir. I care﻿—greatly.”
 
 ===Chinese===
+
 “好啊，先生，您瞧着便是。今儿下午同我们一道去。汤姆和我受邀去夫人那儿喝盅武夷茶。”
 
 “萨莉已经请过我了。我一定来。见鬼，这孩子中了什么邪？”
@@ -7205,11 +7333,9 @@ Philip rubbed some rouge on to his cheeks.
 
 “这谜语您若能替我解开，先生，我将——不胜感激。”
 
-“你还在乎，菲利普？还在乎么？”他看着菲利普拾起兔脚粉扑，指尖微微发颤。
+“你还在乎，菲利普？还在乎么？”他看着菲利普拾起兔脚刷，指尖微微发颤。
 
 “在乎？”菲利普说。“我——是的，先生。我在乎——很在乎。”
-
----
 
 ===Original===
 Lady Malmerstoke glanced critically at her niece.
@@ -7637,7 +7763,8 @@ Sir Maurice kissed her hand.
 “Maurice,” she retorted, “you were ever a punctilious ramrod. Philip’s the only one of you I want to see. He says such audacious things,” she explained. “So gratifying to an old woman. Well, Tom?”
 
 ===Chinese===
-“准是托马，”马尔默斯托克夫人断定。“也不知他更胖了没有？”
+
+“准是托马斯，”马尔默斯托克夫人断定。“也不知他更胖了没有？”
 
 珍妮弗咯咯直乐。这样又古怪又福态的老太太，她还从来没见识过。
 
@@ -7679,13 +7806,14 @@ Her ladyship gave a little crow of delight.
 “I? What have I done? She’s shocked at your forwardness!”
 
 ===Chinese===
-托马深深一躬。
+
+托马斯深深一躬。
 
 “怎么着，萨莉？”
 
 “这么回话可不礼貌，”她说。“你眼睛没瞎，我好得很。我敢说，你倒是瘦了！”
 
-托马讪讪地挺直了身子。
+托马斯讪讪地挺直了身子。
 
 “有么，亲爱的？”
 
@@ -7849,7 +7977,8 @@ Jennifer gazed up at him with wide eyes.
 Only too glad to obey, Sir Maurice rose.
 
 ===Chinese===
-“写给您的什么？”托马问。
+
+“写给您的什么？”托马斯问。
 
 “我的假发，汤姆，我的假发！我们议论它的时候你不在场。克莱奥妮嫌它丑得吓人，菲利普偏不依。他把那假发夸出花来，还许我一首颂歌！菲利普，我谢过你没有？”
 
@@ -7931,6 +8060,7 @@ Philip turned back to her.
 “That is a foolish habit, Jenny. They say I chatter French all day. Which is very affected.”
 
 ===Chinese===
+
 “明天晌午准交货，”菲利普当场拍板，“只要你答应别叫错我的名字！”
 
 “可是——”
@@ -7943,7 +8073,7 @@ Philip turned back to her.
 
 “是啊。可我觉得她变了，您不觉得么？”
 
-“从头到脚，彻头彻尾，”菲利普缓缓地说。
+“*De tête en pieds*（从头到脚），”菲利普缓缓地说。
 
 “什么呀？”珍妮弗看着有点慌。
 
@@ -7973,9 +8103,10 @@ Philip turned back to her.
 “A daisy.”
 
 ===Chinese===
+
 “法语？您如今会说法语了？多神气呀！”珍妮弗屏息道。“再说一句！求您了！”
 
-“你美目之光辉，直透我心。”他微笑着一躬。
+“*La lumière de tes beaux yeux me pénètre jusqu’au cœur.*（你美目之光辉，直透我心。）”他微笑着一躬。
 
 “哦！什么意思呀？”
 
@@ -8099,7 +8230,7 @@ The pulse stopped its excited beating; the blue eyes lost their wistful softness
 
 那激跳的脉搏停了；蓝眼睛里凄然的柔光敛去。克莱奥妮转向站在肘边的詹姆斯。
 
-## XV / 十五
+## XV / 第十五章
 
 ===Original===
 Lady Malmerstoke on Husbands
@@ -8381,9 +8512,10 @@ Lady Malmerstoke chose that moment at which to billow into the room. She leaned 
 The two men bowed.
 
 ===Chinese===
+
 马尔默斯托克夫人偏挑中这个当口，像鼓满的风帆一样涌进屋来。她挽着“某位杰坦先生”的手臂。
 
-“菲利普，你这家伙真叫人伤心！你说的话没一个字当真！哦，老天！我可撞上一场招待会了。道声晚安，我亲爱的珍妮。咦，德里克爵士？这么一大早就来了？我想您二位认识杰坦先生吧？”
+“菲利普，你这家伙真叫人伤心！你说的话没一个字当真！哦，老天！我可撞上一场招待会了。你好哇，珍妮，亲爱的。咦，德里克爵士？这么一大早就来了？我想您二位认识杰坦先生吧？”
 
 两位先生相互鞠了一躬。
 
@@ -8473,7 +8605,8 @@ Cleone clapped her hands.
 “Oh, Aunt Sally! You are going to wed Mr. Jettan?”
 
 ===Chinese===
-“*Eh bien!*（好嘛！）谁叫你暗示我不想听您说话来着。”
+
+“*Eh bien!*（好嘛！）谁叫您暗示我不想听您说话来着。”
 
 “等我真做了你的婶婶，我要好好同你谈谈奉承老女人的事。”她板着脸说。
 
@@ -8681,6 +8814,7 @@ Her ladyship held up her hands.
 “Well”—my lady bit her finger—“I’ve been asking her that question, or one like it, myself.”
 
 ===Chinese===
+
 “天哪！出什么事了？”
 
 “要说谁能帮我，那就只有你了。”他开口道。
@@ -8689,7 +8823,7 @@ Her ladyship held up her hands.
 
 “不，莫里斯，不！你太老啦！”
 
-“你这话荒唐的女人！”他微微一笑。“她到底心里有没有菲利普？”
+“你这个荒唐的女人！”他微微一笑。“她到底心里有没有菲利普？”
 
 “这个嘛”——夫人咬着手指——“这个问题，或者差不多的问题，我自己方才也问过她。”
 
@@ -8799,7 +8933,7 @@ His face brightened.
 
 “你可以替我捎句话给他：有指望，但他须得小心行事。现在我要睡了。再见，莫里斯。”
 
-## XVI / 十六
+## XVI / 第十六章
 
 ===Original===
 Mistress Cleone Finds There Is No Safety in Numbers
@@ -8843,6 +8977,7 @@ Jennifer rose.
 “I don’t think I do, but I am sure you underrate your dancing. Let us essay each other!”
 
 ===Chinese===
+
 马尔默斯托克夫人笑着招呼他。
 
 “晚上好，菲利普！把你爸爸带来了吗？”
@@ -8870,8 +9005,6 @@ Jennifer rose.
 “好吧，我跳——可是——哦，我好紧张！想必你的舞跳得那么好。”
 
 “我不觉得我跳得有多好，倒是你，肯定把你自己的舞艺估低了。咱们俩就互相试试看吧！”
-
----
 
 ===Original===
 From across the room Cleone saw them. She promptly looked away, but contrived, nevertheless, to keep an eye on their movements. She saw Philip presently lead Jenny to a chair and sit talking to her. Then he hailed a passing friend and presented him to Jennifer. Cleone watched him walk across the room to a knot of men. He returned to Jennifer with several of them. Unreasoning anger shook Cleone. Why did Philip care what happened to Jennifer? Why was he so assiduous in his attentions? She told herself she was an ill-natured cat, but she was still angry. From Jennifer Philip went to Ann Nutley.
@@ -8987,6 +9120,7 @@ His voice sent a thrill through her. Almost he was the Philip of Little Fittlede
 “Yes, Cleone. Before you sent me away I was honest with you. When I came back, no. I wished to see whether you wanted me as I was, or as I pretended to be. You foiled me. Now I am again honest with you. I say that I love you, and I want you to be my wife.”
 
 ===Chinese===
+
 克莱奥妮惊得倒抽一口气。无名的怒火撼住了她。菲利普竟敢从安·纳特利的笑靥边上径直过来向她求婚！她瞟了他一眼。他神情十分郑重。莫非他是在嘲弄她？她强逼着自己把话说得轻巧。
 
 “我很难相信您这话是当真的，先生！”
@@ -9002,8 +9136,6 @@ His voice sent a thrill through her. Almost he was the Philip of Little Fittlede
 “您又可曾对我坦白过一句，杰坦先生？”她尖刻地回敬。
 
 “坦白过，克莱奥妮。在你打发我走之前，我对你句句是实话。等我回来之后，就不是了。我想看看你要的是本来的我，还是我装出来的我。这一手让你识破了。如今我对你又一次句句是实话。我爱你，我要你做我的妻子。”
-
----
 
 ===Original===
 “You say that you love me. …” Cleone tapped her fan on her knee. “Perhaps you will continue to be honest with me, sir. Am I the only one you have loved?”
@@ -9099,13 +9231,14 @@ Philip looked straight into her eyes.
 “I can only give you my word, Cleone.”
 
 ===Chinese===
+
 菲利普走错了一步。
 
 “克莱奥妮，你总不至于在吃小珍妮的醋吧？”他叫道。
 
 她挺直了身子。
 
-“吃醋？我有什么权利吃醋？您于我不过陌路，杰坦先生！我承认，从前我一度——喜欢过您。打那以后您变了。您离家以来向一打又一打的漂亮女人献过殷勤，这一点您无法抵赖。这我并不怪您。您尽可以自行其是。我不能容忍的是：您在英格兰待了这些时日，让我看得明明白白，我对您而言不比安·纳特利重，也不比朱莉·德·马尔什朗重，您却还跑来向我求婚。“她耳畔轻颤的珍珠”，是不是？好美的句子，先生。这一刻我勾起了您的兴致。我可不觉得这是我的荣幸，杰坦先生。”
+“吃醋？我有什么权利吃醋？您于我不过陌路，杰坦先生！我承认，从前我一度——喜欢过您。打那以后您变了。您离家以来向二十来个漂亮女人献过殷勤，这一点您无法抵赖。这我并不怪您。您尽可以自行其是。我不能容忍的是：您在英格兰待了这些时日，让我看得明明白白，我对您而言不比安·纳特利重，也不比朱莉·德·马尔什朗重，您却还跑来向我求婚。‘她耳畔轻颤的珍珠’，是不是？好美的句子，先生。这一刻我勾起了您的兴致。我可不觉得这是我的荣幸，杰坦先生。”
 
 菲利普脂粉底下的脸都白了。
 
@@ -9195,6 +9328,7 @@ Sir Deryk was surprised, but he did not show it.
 “Why, of course, dearest! I know of a small withdrawing-room nearby. Take my arm, it’s stifling in here!” He led her across the room to where a heavy curtain hung, shutting off a small, dimly-lighted apartment.
 
 ===Chinese===
+
 詹姆斯·温顿——他从不远离她左右——走过来在她身边坐下。克莱奥妮机械地招呼了他一声，接着便顺着自己那条凄苦的思路想下去。透过愁云惨雾，她听见詹姆斯的声音。那声音怯生生的，又透着十万分急切。他说了些什么她半个字也没听进去，只隐隐觉得他这份执着恼人得很。渐渐的，有这么几个字滤进了她的脑子：
 
 “答应我，克莱奥妮！答应吧！哦，说声答应，克莱奥妮！”
@@ -9224,8 +9358,6 @@ Sir Deryk was surprised, but he did not show it.
 德里克爵士颇为意外，但他没有露出来。
 
 “哎呀，当然，最亲爱的！我知道近旁有间小小的休息室。挽住我的手臂，这儿闷死人啦！”他领着她穿过舞厅，走到一幅厚重帷幕跟前——帷幕后面隔出一个小小的、灯光幽暗的套间。
-
----
 
 ===Original===
 Meanwhile Philip had gone to Lady Malmerstoke’s side. He sat down, frowning gloomily.
@@ -9335,6 +9467,7 @@ Philip clasped his head.
 “But surely not two such—such contradictory things! I have never done so in my life!”
 
 ===Chinese===
+
 “可是，马尔默斯托克夫人——”
 
 “话虽如此，倒不是我不同情那孩子。”夫人毫不容情地接着说。“她自然是个傻瓜，可姑娘家哪个不是。我这把年纪的女人，是不会去细细追究一个男人过去的——咱们学乖了。克莱奥妮知道你同别的女人调过一打情。我的好孩子，她才没因为这个就把你看轻半分！”
@@ -9349,7 +9482,7 @@ Philip clasped his head.
 
 “*Mais*（可是）——”
 
-“别跟我讲法国话，孩子，我受不了这个！你如今总该如何道了：女人对男人说的话，没有一句是她心里的意思。”
+“别跟我讲法国话，孩子，我受不了这个！你如今总该知道了：女人对男人说的话，没有一句是她心里的意思。”
 
 “哦，别说了，别说了！马尔默斯托克夫人，你不明白！克莱奥妮真的为那些风流韵事看轻我！她气得很！”
 
@@ -9945,7 +10078,7 @@ James set his chin stubbornly.
 
 “带我回家！”克莱奥妮哀求。“我同德里克爵士和詹姆斯都订、订了婚！哦，看在老天的份上，带我回家吧！”
 
-## XVII / 十七
+## XVII / 第十七章
 
 ===Original===
 Mistress Cleone at Her Wits’ End
@@ -10379,6 +10512,7 @@ Cleone collapsed on to the couch.
 “Oh, I do, I do, I do!” wept Cleone.
 
 ===Chinese===
+
 “可惜，孩子，你还没死。我不容你落入布伦德比的魔爪，也不容你把他拒了之后闹出丑闻。要为你出力，我是太老了，可我知道有一位不老。”
 
 “莫里斯爵士，我求您了，别去同他说！您不明白！您——哦，站住，站住！”
@@ -10417,8 +10551,6 @@ Cleone collapsed on to the couch.
 
 “哦，我爱，我爱，我爱呀！”克莱奥妮哭着说。
 
----
-
 ===Original===
 François admitted Sir Maurice. His round face was perturbed. It cleared somewhat at the sight of Sir Maurice.
 
@@ -10435,6 +10567,7 @@ Sir Maurice laughed.
 François pointed to the library door.
 
 ===Chinese===
+
 弗朗索瓦开门迎进莫里斯爵士。他的圆脸上满是惶急。一见是莫里斯爵士，神色稍霁。
 
 “*Ah, m’sieur, entrez donc!*（啊，先生，快请进！）菲利普先生他简直疯啦！——他发狂，他在屋里走来走去，像头关在笼里的野兽！是为了一个女人，十拿九稳是为了一个女人！这我*depuis longtemps*（老早就）看出来了！出大事了！先生他*hors de lui-même*（魂儿都没了）！”
@@ -10448,8 +10581,6 @@ François pointed to the library door.
 “我做得到——立竿见影。他在哪儿？”
 
 弗朗索瓦指了指书房的门。
-
----
 
 ===Original===
 Philip literally pounced on his father.
@@ -10571,7 +10702,7 @@ Philip flung back his head.
 
 “我有那么蠢吗？半句闲话都不会有！弗朗索瓦，弗朗索瓦！我的帽子、斗篷、靴子，还有我的**剑**！”
 
-## XVIII / 十八
+## XVIII / 第十八章
 
 ===Original===
 Philip Takes Charge of the Situation
@@ -10951,7 +11082,7 @@ Philip pressed his arm.
 
 “再谢一回，还是不了！我有个要紧约会。*Au revoir, mon cher!*（回头见，我亲爱的！）”
 
-## XIX / 十九
+## XIX / 第十九章
 
 ===Original===
 Philip Justifies His Chin
@@ -11085,6 +11216,7 @@ Cleone gave way to the insistence of his arms.
 “Oh, Philip—forgive me!” she wept. “I have—been mad!” She raised her head and Philips arms tightened still more. He bent over her and kissed her parted lips almost fiercely.
 
 ===Chinese===
+
 克莱奥妮的手指绝望地绞在一起。她的心仿佛跳到了嗓子眼里，几乎把她噎住。她不敢回头。她听见菲利普外衣下摆的窸窣声。她从来没有、从来没有这么羞愧过，也从来没有这么害怕过。
 
 “您的忠仆这厢问安，小姐！”
@@ -11130,8 +11262,6 @@ Cleone gave way to the insistence of his arms.
 克莱奥妮终于顺着那不容分说的双臂依顺了。
 
 “哦，菲利普——原谅我！”她哭着说。“我——我疯了！”她抬起头，菲利普的手臂收得更紧。他俯下身，近乎猛烈地吻上她微启的双唇。
-
----
 
 ===Original===
 Later, seated beside him on the couch, her head on his shoulder, and his arm about her, Cleone gave a great sigh.
@@ -11273,6 +11403,7 @@ There was a pause while Cleone digested this.
 “But—”
 
 ===Chinese===
+
 “哦！那今天呢？你是怎么——说服德里克爵士的？”
 
 “从手臂上说服的。不过他本来也没打算揪住你的许诺不放。”
@@ -11313,7 +11444,7 @@ There was a pause while Cleone digested this.
 
 “你没有吗？一丁点儿都没有？”
 
-“一个原子都没有！”
+“一丝一毫也没有！”
 
 “在巴黎也——没人？”
 
@@ -11357,6 +11488,7 @@ She lifted her face. He gazed down at her, rapt.
 “Oh, Cleone—I shall write a sonnet to your wonderful eyes!” he breathed.
 
 ===Chinese===
+
 他把她搂得更紧。
 
 “不过再怎么说，最美的人儿，我可从没在一个晚上——订两次婚！”他堵住了她冲到嘴边的那声抗议。
@@ -11375,7 +11507,7 @@ She lifted her face. He gazed down at her, rapt.
 
 他打开盒盖。一绺卷起的褐色头发掉了出来，还有一小片撕破的羊皮纸。菲利普把它翻了过来。
 
-“至死属你，菲利普。”他念道。“克莱奥妮，你的爱人。”
+“至死属你，菲利普。”他念道。“克莱奥妮，我的爱人。”
 
 她把脸埋进他的肩窝。
 
@@ -11387,7 +11519,7 @@ She lifted her face. He gazed down at her, rapt.
 
 “哦，克莱奥妮——我要为你那双奇妙的眼睛写一首十四行诗！”他轻声说。
 
-## XX / 二十
+## XX / 第二十章
 
 ===Original===
 Mademoiselle de Chaucheron Rings Down the Curtain
@@ -11655,6 +11787,7 @@ Clothilde gazed at Cleone for a moment. Then she swept a deep curtsey.
 “*Je me trompe*,” she said, smiling. “*Le petit Philippe au cœur trouvé.*”
 
 ===Chinese===
+
 菲利普和克莱奥妮被欢迎的人群围在当中。克莱奥妮的手被吻了十几次。欢天喜地的问题接连朝菲利普抛来。
 
 圣丹坦一把握住他的手。
@@ -11675,7 +11808,7 @@ Clothilde gazed at Cleone for a moment. Then she swept a deep curtsey.
 
 菲利普从圣丹坦的拉扯中脱出身来，握住妻子的手。
 
-“*Mademoiselle de Chaucheron, chérie*（亲爱的德·肖什龙小姐）。”他说着，躬身一礼。
+“*Mademoiselle de Chaucheron, chérie*（德·肖什龙小姐，亲爱的）。”他说着，躬身一礼。
 
 克洛蒂尔德盯着克莱奥妮端详了片刻。随即她深深行了个屈膝礼。
 

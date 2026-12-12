@@ -78,11 +78,12 @@ There was reason in what he said. Herbert, who woke the house of a morning, did 
 Chapple murmured wordlessly in reply. He realised that his defence was a thin one. Mr. Seymour followed up his advantage.
 
 ===Chinese===
+
 由于本学期宿舍人数增多，查普尔被从原本的寝室挪到了一间相距颇远的小屋里。
 
 「胡说。那口铃全宿舍上下都听得一清二楚。」
 
-他这话在理。每天早晨负责叫醒全宿舍的正是赫伯特，其手段便是摇铃。那是一口大铃，而且他摇得兴致盎然。任凭睡得再死，能伴着赫伯特的晨间独奏安然续梦的瞌睡虫少之又少。铃响五秒，他们便翻覆不安；七秒，便坐起身来；头一刻钟完结，人已站在床外，而你会纳闷这些字眼他们都是从哪儿学来的。
+他这话在理。每天早晨负责叫醒全宿舍的正是赫伯特，其手段便是摇铃。那是一口大铃，而且他摇得兴致盎然。任凭睡得再死，能伴着赫伯特的晨间独奏安然续梦的瞌睡虫少之又少。铃响五秒，他们便翻覆不安；七秒，便坐起身来；头十五秒一过，人已站在床外，而你会纳闷这些字眼他们都是从哪儿学来的。
 
 查普尔无言地咕哝了一声，权作回答。他意识到自己的辩词单薄得很。西摩先生乘胜追击。
 
@@ -328,13 +329,12 @@ Spoilt it! Chapple liked that! Spoilt it, if you please, when he had done a beau
 "Oh," said Chapple. "Oh, doesn't he!"
 
 ===Chinese===
+
 「什么？」查普尔倒抽一口气。
 
 「敲过八点了。不过不要紧，早饭晚到一小会儿，阿普尔比先生是从不计较的。」
 
 「哦，」查普尔说，「哦，他老人家可真不计较！」
-
----
 
 ===Original===
 Go into Seymour's at eight sharp any morning and look down the table, and you will see the face of G. M. Chapple—obscured every now and then, perhaps, by a coffee cup or a slice of bread and marmalade. He has not been late for three weeks. The spare room is now occupied by Postlethwaite, of the Upper Fourth, whose place in Milton's dormitory has been taken by Chapple. Milton is the head of the house, and stands alone among the house prefects for the strenuousness of his methods in dealing with his dormitory. Nothing in this world is certain, but it is highly improbable that Chapple will be late again. There are swagger-sticks.

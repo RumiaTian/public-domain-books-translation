@@ -6,7 +6,8 @@ I do not know how long I had been drifting in the boat. There are several days a
 I tried to sit up and succeeded, after a prodigious effort. My thoughts and sensations were curiously confused, and I found it difficult to orient myself in any manner. The physical sensation of extreme thirst was dominant over all else—my mouth was lined with running, throbbing fire—and I felt lightheaded, and the rest of my body was strangely limp and hollow. It was hard to remember just what had happened; and, for a moment, I was not even puzzled by the fact that I was alone in the boat. But, even to my dazed, uncertain senses, the roar of those breakers had conveyed a distinct warning of peril; and, sitting up, I reached for the oars.
 
 ===Chinese===
-我不知道自己已在小艇中漂流了多久。有好几个日日夜夜，在我记忆中不过是一连串灰白与漆黑交替的空白；此后，便是一段恍如幻灯走马般漫长的谵妄，以及一场漫无定限的、坠入漆黑忘却之深渊的沉落。我所吞下的海水想必将我激醒——因为当我恢复知觉时，我正仰卧在艇底，头在船尾微微抬起，六英寸深的咸水正一下一下舔舐着我的嘴唇。我呛咳着、窒息着，为那几口灌入喉中的海水所苦；小艇剧烈地颠簸着，每颠一次便有更多的水越过舷沿灌进来；而我已能听见不远处理涛拍岸的轰鸣。
+
+我不知道自己已在小艇中漂流了多久。有好几个日日夜夜，在我记忆中不过是一连串灰白与漆黑交替的空白；此后，便是一段恍如幻灯走马般漫长的谵妄，以及一场漫无定限的、坠入漆黑忘却之深渊的沉落。我所吞下的海水想必将我激醒——因为当我恢复知觉时，我正仰卧在艇底，头在船尾微微抬起，六英寸深的咸水正一下一下舔舐着我的嘴唇。我呛咳着、窒息着，为那几口灌入喉中的海水所苦；小艇剧烈地颠簸着，每颠一次便有更多的水越过舷沿灌进来；而我已能听见不远处碎浪拍岸的轰鸣。
 
 我挣扎着想坐起来，使尽了浑身力气，总算做到了。我的思绪与感官异样地混乱，发现自己无论如何也难以辨认方向。极度干渴的肉体感觉压倒了一切——我的口腔里仿佛敷满了一层奔涌跳动的烈火——我头昏眼花，周身上下有一种古怪的绵软与空虚。要记清究竟发生了什么，实在困难；有一瞬间，我甚至对自己竟孤身一人在艇上这一事实也不觉困惑。然而，即便在我那昏沉、恍惚的感官看来，那碎浪的轰鸣已分明传达出一个危险的警告；于是，我坐起身来，伸手去摸船桨。
 
@@ -30,9 +31,8 @@ I must have been a trifle lightheaded still; and the seawater I had drunk couldn
 The boat touched a beach of fine, pearly sand, before I began to wonder where I was and to speculate concerning the shores I had reached. I knew that we had been hundreds of miles southwest of Easter Island on the night of the fire, in a part of the Pacific where there is no other land; and certainly this couldn’t be Easter Island. What, then, could it be? I realized with a sort of shock that I must have found something not on any charted course or geological map. Of course, it was an isle of some kind; but I could form no idea of its possible extent; and I had no way of deciding offhand whether it was peopled or unpeopled. Except for the lush vegetation, and a few queer-looking birds and butterflies, and some equally queer-looking fish in the lagoon, there was no visible life anywhere.
 
 ===Chinese===
-小艇已触上一片细腻、珠母般的沙滩，我才开始思忖自己究竟身在何处，揣度我所抵达的这片海岸究竟是什么地方。我知道，失火的那一夜，我们正在复活节岛（Easter Island）西南方数百英里之处，那一带太平洋水域再无别的陆地；而这里，断不可能是复活节岛。那么，这里又能是什么地方呢？我几乎是带着一阵震惊地意识到：我必然是撞上了某一处从未标注在任何航线或地质地图上的所在。当然，这是一座岛屿——某种意义上的岛屿；但我无从揣想它可能的幅员；也无从当即判断它上面究竟有没有人烟。除了那葱茏茂密的植被、几种模样古怪的鸟与蝴蝶，以及潟湖中一些同样古怪的鱼之外，四下里看不见丝毫生灵的迹象。
 
----
+小艇已触上一片细腻、珠母般的沙滩，我才开始思忖自己究竟身在何处，揣度我所抵达的这片海岸究竟是什么地方。我知道，失火的那一夜，我们正在复活节岛（Easter Island）西南方数百英里之处，那一带太平洋水域再无别的陆地；而这里，断不可能是复活节岛。那么，这里又能是什么地方呢？我几乎是带着一阵震惊地意识到：我必然是撞上了某一处从未标注在任何航线或地质地图上的所在。当然，这是一座岛屿——某种意义上的岛屿；但我无从揣想它可能的幅员；也无从当即判断它上面究竟有没有人烟。除了那葱茏茂密的植被、几种模样古怪的鸟与蝴蝶，以及潟湖中一些同样古怪的鱼之外，四下里看不见丝毫生灵的迹象。
 
 ===Original===
 I got out of the boat, feeling very weak and wobbly in the hot white sunshine that poured down upon everything like a motionless universal cataract. My first thought was to find fresh water; and I plunged at random among the mighty fern-trees, parting their enormous leaves with extreme effort, and sometimes reeling against their boles to save myself from falling. Twenty or thirty paces, however, and then I came to a tiny rill that sprang in shattered crystal from a low ledge, to collect in a placid pool where ten-inch mosses and broad, anemone-like blossoms mirrored themselves. The water was cool and sweet: I drank profoundly, and felt the benison of its freshness permeate all my parched tissues.
@@ -136,9 +136,8 @@ Now I came to the waterfront, where the vessels with orange sails were moored at
 I returned to the town; and once again I sought to make my presence known to the inhabitants, but all in vain. And after a while, as I trudged from street to street, the sun went down behind the island, and the stars came swiftly out in a heaven of purpureal velvet. The stars were large and lustrous and were innumerably thick: with the eye of a practised mariner, I studied them eagerly; but I could not trace the wonted constellations, though here and there I thought that I perceived a distortion or elongation of some familiar grouping. All was hopelessly askew, and disorder crept into my very brain, as I tried once more to orient myself, and noticed that the inhabitants of the town were still busied with a similar endeavor.…
 
 ===Chinese===
-我回到镇上；再次试图让居民们知道我的存在，却仍是一场徒劳。过了一阵，当我在一条条街道间跋涉时，太阳落到了岛屿的背后，繁星迅即在一片紫红天鹅绒般的天穹上涌现出来。那些星辰又大又亮，密得数不胜数：我以一个老练水手的眼光，热切地研读着它们；可我无论如何也辨认不出惯见的那些星座，尽管偶尔我似乎觉出某一组熟悉的星象有了某种扭曲或拉长。一切都无可救药地歪斜了，当我再次试图辨认方向、并注意到镇上的居民仍在忙于同样的努力时，混乱悄然爬进了我的脑海深处。……
 
----
+我回到镇上；再次试图让居民们知道我的存在，却仍是一场徒劳。过了一阵，当我在一条条街道间跋涉时，太阳落到了岛屿的背后，繁星迅即在一片紫红天鹅绒般的天穹上涌现出来。那些星辰又大又亮，密得数不胜数：我以一个老练水手的眼光，热切地研读着它们；可我无论如何也辨认不出惯见的那些星座，尽管偶尔我似乎觉出某一组熟悉的星象有了某种扭曲或拉长。一切都无可救药地歪斜了，当我再次试图辨认方向、并注意到镇上的居民仍在忙于同样的努力时，混乱悄然爬进了我的脑海深处。……
 
 ===Original===
 I have no way of computing the length of my sojourn on the island. Time didn’t seem to have any proper meaning there; and, even if it had, my mental state was not one to admit of precise reckoning. It was all so impossible and unreal, so much like an absurd and troublesome hallucination; and half the time, I thought that it was merely a continuation of my delirium—that probably I was still drifting in the boat. After all, this was the most reasonable supposition; and I don’t wonder that those who have heard my story refuse to entertain any other. I’d agree with them, if it weren’t for one or two quite material details.…
@@ -174,9 +173,8 @@ The place was lit with flaring torches that flung demoniac shadows on the crowd 
 I had thought, of course, that the god was of wood or stone; but now, in a flash of terror and consternation, I wondered if I had been mistaken. For the oblique eyes opened more widely, and glowered upon the child, and the long arms, ending in knife-taloned fingers, lifted slowly and reached forward. And arrow-sharp fangs were displayed in the bestial grin of the leaning face. The child was still as a bird beneath the hypnotic eyes of a serpent; and there was no movement, and no longer even a whisper, from the waiting throng.…
 
 ===Chinese===
-我原以为，那神祇不过是木石所制；可此刻，在一阵惊恐与骇然的闪电之中，我不禁怀疑起自己是否看错了。因为那双斜睨的眼睛睁得更大了，凶光毕露地瞪视着那孩子，那两条长长的手臂——末端是利刃般的爪指——缓缓抬起，向前伸去。在那张俯倾下来的脸上，野兽般的狞笑间，露出了箭镞般锋利的獠牙。那孩子动也不动，如同一只被蛇的催眠之眼所镇住的鸟；而那屏息等候的人群，再无半点动静，连一声低语也没有了。……
 
----
+我原以为，那神祇不过是木石所制；可此刻，在一阵惊恐与骇然的闪电之中，我不禁怀疑起自己是否看错了。因为那双斜睨的眼睛睁得更大了，凶光毕露地瞪视着那孩子，那两条长长的手臂——末端是利刃般的爪指——缓缓抬起，向前伸去。在那张俯倾下来的脸上，野兽般的狞笑间，露出了箭镞般锋利的獠牙。那孩子动也不动，如同一只被蛇的催眠之眼所镇住的鸟；而那屏息等候的人群，再无半点动静，连一声低语也没有了。……
 
 ===Original===
 I can not recall what happened then: whenever I try to recall it, there is a cloud of horror and darkness in my brain. I must have left the temple and fled across the island by starlight; but of this, too, I remember nothing. My first recollection is of rowing seaward through the narrow chasm by which I had entered the lagoon, and of trying to steer a course by the wried and twisted constellations. After that, there were days and days on a bland, unrippling sea, beneath a heaven of dazzling incandescence; and more nights below the crazy stars; till the days and nights became an eternity of tortured weariness and my food and water were all consumed; and hunger and thirst and a feverous calenture with tossing, seething hallucinations, were all that I knew.

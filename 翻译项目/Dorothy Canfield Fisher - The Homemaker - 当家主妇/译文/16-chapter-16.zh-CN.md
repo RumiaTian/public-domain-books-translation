@@ -92,8 +92,6 @@ Why, Henry didn’t have a single one of those things, not one. And he was eleve
 
 可是您瞧，这些东西亨利一样也没有，一样也没有啊。而他已经十一岁了。
 
----
-
 ===Original===
 
 That afternoon when the children came home, he waited till they had unpacked their minds of the school-news, and then asked casually, “Say, Henry, wouldn’t you like to have a puppy to bring up? I used to think the world of my dog when I was your age.”
@@ -213,8 +211,6 @@ It had been as easy as that.
 他们又接着打了起来。
 
 事情就这样，轻而易举地成了。
-
----
 
 ===Original===
 

@@ -50,7 +50,7 @@ She opened a drawer and took out an index card and laid it before him, and he re
 ===Chinese===
 “你不在的时候，谁在这屋里？”他问。
 
-“我的助手，一个叫赫尔德（Helder）的姑娘。
+“我的助手，一个叫赫尔德（Helder）的姑娘。”
 
 ===Original===
 “Did any of your subscribers come into this room during that time?”

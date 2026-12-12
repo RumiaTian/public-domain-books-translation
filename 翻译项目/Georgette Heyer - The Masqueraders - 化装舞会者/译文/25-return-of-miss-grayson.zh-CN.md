@@ -100,9 +100,10 @@ Robin slipped the gold ring from his finger and tossed it to Prudence. “Pocket
 Robin watched John climb on to the box and gather up the reins. “It’s a most suspicious mind, alack. Well, *en avant*!” He jumped up into the coach, and Prudence swung herself into the saddle again.
 
 ===Chinese===
+
 「瞎说！」普鲁登丝道。「咱们不过是出门访友。谁会起疑？莱蒂小姐总得有人护送回家。老天，这差事疯得可以！」
 
-罗宾从手指上捋下金戒指，抛给普鲁登丝。「把它收好：不能让她知道。天哪，这事要是传进你那座的耳朵，我怕是要吃不了兜着走了。」
+罗宾从手指上捋下金戒指，抛给普鲁登丝。「把它收好：不能让她知道。天哪，这事要是传进你那座山的耳朵，我怕是要吃不了兜着走了。」
 
 「我会护着你的。」他姐姐应承道。「我敢说，他没准儿能猜着真相。」
 
@@ -136,7 +137,8 @@ The light chaise pulled up with them; Miss Merriot’s face appeared at the wind
 “Good God, child!” Miss Merriot was aghast. “Markham? Highwaymen? But what have you to do with all this?”
 
 ===Chinese===
-「我没法说；我没法说；这一切太可怕了！」莱蒂一阵哆嗦。「格雷戈里（Gregory）·马卡姆死了，哦天哪！我不能同他的尸首并排坐着一路回城去。我不能！」
+
+「我没法说；我没法说；这一切太可怕了！」莱蒂一阵哆嗦。「格雷戈里·马卡姆死了，哦天哪！我不能同他的尸首并排坐着一路回城去。我不能！」
 
 轻便马车随他们停了下来；梅里奥特小姐的脸出现在车窗口。「这是怎么了，我的彼得？*我的名誉作保*——这不是莱蒂么？哎呀，孩子，这是怎么弄的？你姑母呢？」
 

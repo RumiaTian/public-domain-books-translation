@@ -48,8 +48,6 @@ Still the young prelate talked rather oddly. “But,” said he, “you have an 
 
 「唔，听说那地方的老掌柜，向来是按各人的应得来款待客人的。」主教耸了耸肩，回敬道。
 
----
-
 ===Original===
 
 And Perion thought how true this was when, at the evening’s end, he was alone in his own room. His life was tolerably secure. He trusted Ahasuerus the Jew to see to it that, about dawn, one of the ship’s boats would touch at Fomor Beach near Manneville, according to their old agreement. Aboard the *Tranchemer* the Free Companions awaited their captain; and the savage land they were bound for was a thought beyond the reach of a kingdom’s lamentable curiosity concerning the whereabouts of King Helmas’ treasure. The worthless life of Perion was safe.

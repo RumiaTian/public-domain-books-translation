@@ -58,13 +58,12 @@ After some hasty preparations, Trask recorded a reply. He was sitting on a thron
 “We must, however, reject absolutely any efforts on his part to dictate the internal policies of our realm of Tanith. It is our earnest hope,”﻿—dammit, he’d said “earnest,” he should have thought of some other word﻿—“that no act on the part of his Majesty the King of Gram will create any breach in the friendship existing between his realm and ours.”
 
 ===Chinese===
+
 匆匆准备了一番之后，特拉斯克录制了答复。他自己也端坐在一张王座上，头戴一顶同安格斯国王同样华贵的王冠，身披黑白两色的印何阗裘袍。
 
 「朕，卢卡斯，塔尼丝亲王，」他如此起头，「十分愿意承认格拉姆国王——昔日的沃兹港公爵——的宗主权。朕诚挚期望，如有可能，与格拉姆国王保持和平友好，并与国王及其臣民开展贸易往来。
 
 「然而，凡他试图对朕之塔尼丝领地的内政发号施令，朕必断然拒斥。朕诚挚期望，」——该死，又用了『诚挚』，本该另想一个别的词——「格拉姆国王陛下方面不会有任何举动，在他之国度与朕之国度既存的友谊间造成裂痕。」
-
----
 
 ===Original===
 Three months later, the next ship, which had left Gram while King Angus’ summons was still in hyperspace, brought Baron Rathmore. Shaking hands with him as he left the landing craft, Trask wanted to know if he’d been sent out as the new Viceroy. Rathmore started to laugh and ended by cursing vilely.
@@ -126,6 +125,7 @@ He shook his head, “I have a throne, here on Tanith. On Gram I want nothing. I
 Rathmore shrugged. “I was afraid that would be it,” he said. “Well, I offered my sword; I won’t take it back. I can help you in what you’re doing on Tanith.”
 
 ===Chinese===
+
 「乔里斯公爵对此作何感想？」比格勒斯港公爵是弗拉维娅王后的兄弟。「我敢说，他心里不见得痛快。」
 
 「他眼下做的，是招募雇佣兵，采买作战反重力装备。卢卡斯，你为什么不回来？你不知道如今你在格拉姆是何等的声望。人人都会聚拢到你麾下。」
@@ -133,8 +133,6 @@ Rathmore shrugged. “I was afraid that would be it,” he said. “Well, I offe
 他摇了摇头。「我在塔尼丝这里有一张王座。在格拉姆，我别无所求。安格斯落得这般下场，我很惋惜，我原以为他会是个好国王。可既然他已经成了一个让人忍无可忍的国王，格拉姆的贵族和百姓就得靠自己的力量摆脱他。我在这儿有我自己的使命。」
 
 拉思莫尔耸了耸肩。「我就怕是这么个答复，」他说。「也罢，剑我既已献出，就不收回。你在塔尼丝做的事，我都能帮上一把。」
-
----
 
 ===Original===
 The captain of the free Space Viking *Damnthing* was named Roger-fan-Morvill Esthersan, which meant that he was some Sword-Worlder’s acknowledged bastard by a woman of one of the Old Federation planets. His mother’s people could have been Nergalers; he had coarse black hair, a mahogany-brown skin, and red-brown, almost maroon, eyes. He tasted the wine the robot poured for him and expressed appreciation, then began unwrapping the parcel he had brought in.
@@ -200,13 +198,12 @@ They played off the tapes that evening. They weren’t particularly informative.
 “I wondered about that, too.” Harkaman frowned. “This town where he landed seems, such as it was, to have been the planetary capital. They just landed, pretending friendship, which I can’t see why they needed to pretend, and then began looting and massacring. There wasn’t anything of real value there; all they took was what the men could carry themselves or stuff into their landing craft, and they did that because they have what amounts to a religious taboo against landing anywhere and leaving without stealing something. The real loot was at these two other towns; a steel mill and big stocks of steel at one, and all that skunk-apple oil at the other. So what did they do? They dropped a five-megaton bomb on each one, and blew both of them to Em-See-Square. That was a terror-raid pure and simple, but as Boake inquires, just who were they terrorizing? If there were big cities somewhere else on the planet, it would figure. But there aren’t. They blew out the two biggest cities, and all the loot in them.”
 
 ===Chinese===
+
 「一听就是邓南的做派，」休·拉思莫尔（Hugh Rathmore）厌恶地说。「他简直是杀性大发。布莱克克利夫家的坏血统。」
 
 「这事里有些古怪，」博克·瓦尔肯海恩说。「要说这是一场恐吓性劫掠，我认；可他究竟想吓唬谁，倒要去问欣嫩谷了。」
 
-「这一点我也纳闷。」哈卡曼皱起眉头。「他降落的这座镇子，不管多么寒碜，似乎便是这颗行星的都城。他们径直降落，佯装友好——我看不出他们有什么佯装的必要——接着便动手抢掠屠杀。那里并没有什么真正值钱的财物；他们掳走的，尽是兵卒们自己扛得动、塞得进登陆艇的东西；而他们之所以还要掳，是因为他们奉着一条近乎宗教禁忌的规矩：在什么地方降落，不偷走点什么就离开，是万万不可的。真正的赃财在那另外两座镇子上：一座有钢厂和大批钢材存栈，另一座堆着全部那些臭鼬果（skunk-apple）油。那么他们干了什么？他们往每座镇子各丢了一颗五百万吨级的炸弹，把两座镇子统统炸成了埃姆-西-平方。那是不折不扣的恐吓性劫掠，可是照博克的问法：他们究竟在恐吓谁？倘若这颗行星别处还有大城市，倒还讲得通。偏偏没有。他们炸掉的，正是最大的两座城，连同城中全部的赃财。
-
----
+「这一点我也纳闷。」哈卡曼皱起眉头。「他降落的这座镇子，不管多么寒碜，似乎便是这颗行星的都城。他们径直降落，佯装友好——我看不出他们有什么佯装的必要——接着便动手抢掠屠杀。那里并没有什么真正值钱的财物；他们掳走的，尽是兵卒们自己扛得动、塞得进登陆艇的东西；而他们之所以还要掳，是因为他们奉着一条近乎宗教禁忌的规矩：在什么地方降落，不偷走点什么就离开，是万万不可的。真正的赃财在那另外两座镇子上：一座有钢厂和大批钢材存栈，另一座堆着全部那些臭鼬果（skunk-apple）油。那么他们干了什么？他们往每座镇子各丢了一颗五百万吨级的炸弹，把两座镇子统统炸成了埃姆-西-平方。那是不折不扣的恐吓性劫掠，可是照博克的问法：他们究竟在恐吓谁？倘若这颗行星别处还有大城市，倒还讲得通。偏偏没有。他们炸掉的，正是最大的两座城，连同城中全部的赃财。」
 
 ===Original===
 “Then they wanted to terrorize somebody off the planet.”

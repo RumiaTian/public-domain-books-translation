@@ -490,7 +490,8 @@ No sooner had he turned his Dillingham over to a smiling attendant, however, tha
 “Or you could, Rod.”
 
 ===Chinese===
-「或者说，奉送的就是你罗德。」
+
+「或者换作你也能办到，罗德。」
 
 ===Original===
 “Could be.﻿ ﻿…” The big Lensman ruminated. “But *what* a hookup! Perfectly legitimate, and with plenty of precedents﻿—and arguments, of a sort﻿—in its favor. The outer planets. Then Alpha Centauri and Sirius and Procyon and so on. Monopoly﻿—all the traffic will bear.﻿ ﻿…”
@@ -544,7 +545,8 @@ No sooner had he turned his Dillingham over to a smiling attendant, however, tha
 The line at the receptionist’s desk was fairly short, but even so, Samms was not allowed to wait. That highly decorative, but far-from-dumb blonde, breaking off in mid-sentence her business of the moment, turned on her charm as though it had been a battery of floodlights, pressed a stud on her desk, and spoke to the man before her and to the Lensman:
 
 ===Chinese===
-接待员台前排的队伍不算长，可即便如此，也没让萨姆斯等。那位艳光可鉴却绝非遗傻的金发美人，把手头正办的事说到一半便收了话头，把她的魅力整个儿拧亮，仿佛那是一整排泛光灯；她按了一下台面上的按钮，对眼前的男士和这位透镜人说道：
+
+接待员台前排的队伍不算长，可即便如此，也没让萨姆斯等。那位艳光可鉴却绝非愚钝的金发美人，把手头正办的事说到一半便收了话头，把她的魅力整个儿拧亮，仿佛那是一整排泛光灯；她按了一下台面上的按钮，对眼前的男士和这位透镜人说道：
 
 ===Original===
 “Excuse me a moment, please. First Lensman Samms, sir﻿ ﻿… ?”

@@ -32,7 +32,7 @@ In an instant Layelah revived from her gloom. She looked around, clapped her lit
 
 莱拉霎时间便从愁云惨雾里活了过来。她四下张望，拍着一双小手，放声大笑，欢喜得手舞足蹈。
 
-“哦，阿塔莫尔，”她喊道，“看哪——看这些树，这青草，这些灌木！这是一片奇境。至于吃食，你尽可以用你的塞佩特-拉姆把它从天上召下来，不然我们在礁石上也寻得着。哦，阿塔莫尔！活着终究比死了好，我们可以在这里过活，可以快快活活的。这地方于我们，比奥林人的国度还要好，因为只有你我两个，你我便是彼此的一切。”
+「哦，阿塔莫尔，」她喊道，「看哪——看这些树，这青草，这些灌木！这是一片奇境。至于吃食，你尽可以用你的塞佩特-拉姆把它从天上召下来，不然我们在礁石上也寻得着。哦，阿塔莫尔！活着终究比死了好，我们可以在这里过活，可以快快活活的。这地方于我们，比奥林人的国度还要好，因为只有你我两个，你我便是彼此的一切。」
 
 ===Original===
 I could not help laughing, and I said:
@@ -44,9 +44,9 @@ I could not help laughing, and I said:
 ===Chinese===
 我不由得笑了，说道：
 
-“莱拉，这可不是科塞金人的言语。你该即刻到岛的那一头去，坐下来等死才是。”
+「莱拉，这可不是科塞金人的言语。你该即刻到岛的那一头去，坐下来等死才是。」
 
-“决不，”莱拉说，“你是我的，阿塔莫尔，我决不离开你。你若要我为你死，我甘愿舍了这条性命；可我不离开你。我爱你，阿塔莫尔；如今是生是死，全都一样，只要我有你。”
+「决不，」莱拉说，「你是我的，阿塔莫尔，我决不离开你。你若要我为你死，我甘愿舍了这条性命；可我不离开你。我爱你，阿塔莫尔；如今是生是死，全都一样，只要我有你。」
 
 ===Original===
 Our submersion in the sea and our long exposure afterward had chilled both of us, but Layelah felt it most. She was shivering in her wet clothes in spite of my coat which I insisted on her wearing, and I determined, if possible, to kindle a fire. Fortunately my powder was dry, for I had thrown off my flask with my coat before jumping into the sea, and thus I had the means of creating fire. I rubbed wet powder over my handkerchief, and then gathered some dried sticks and moss. After this I found some dead trees, the boughs of which were dry and brittle, and in the exercise I soon grew warm, and had the satisfaction of seeing a great heap of fagots accumulating. I fired my pistol into the handkerchief, which, being saturated with powder, caught the fire, and this I blew into a flame among the dried moss. A bright fire now sprang up and blazed high in the air; while I, in order to have an ample supply of fuel, continued to gather it for a long time. At length, as I came back, I saw Layelah lying on the sand in front of the fire, sound asleep. I was glad of this, for she was weary, and had seemed so weak and tremulous that I had felt anxious; so now I arranged my coat over her carefully, and then sat down for a time to think over this new turn which my fortune had taken.
@@ -70,7 +70,7 @@ With these words she clung sobbing to me. For my part I do not remember what I s
 ===Chinese===
 莱拉的一声喊叫把我惊醒。我一跃而起，见她立在那里仰望天空，激动已极。她一见我，便扑奔过来，泪如泉涌；我则满心诧异，只能呆呆望着上空。
 
-“哦！”莱拉喊道，“他们折回来了——他们找着我们了！我们就要离开这亲爱的、可爱的岛了。哦，阿塔莫尔，我这就要失去你了；因为你对你的可怜的莱拉，永远、永远、永远不会再有一丝一毫爱的念头了！”
+「哦！」莱拉喊道，「他们折回来了——他们找着我们了！我们就要离开这亲爱的、可爱的岛了。哦，阿塔莫尔，我这就要失去你了；因为你对你的可怜的莱拉，永远、永远、永远不会再有一丝一毫爱的念头了！」
 
 说着，她便偎在我身上呜呜咽咽哭个不住。至于我，已记不得当时说了些什么话去宽慰她，因为头顶的景象太过惊人，把我整个的心神都占了去。极光明亮，我望见天上有两个庞然巨物盘旋回转，像是要降落。我一眼便认出那是两头阿塔莱布；只是它们的脊背被巨大的翅膀遮蔽不见，我分辨不出它们是自行择地而降的游荡者，还是被骑者驱策至此——兴许正是那班与我们离散了的科塞金人。
 
@@ -84,7 +84,7 @@ There was no time for conversation or discussion. The athalebs drew swiftly near
 ===Chinese===
 至少这一点我记得。我对莱拉说，这几头阿塔莱布是野的，因为望见或嗅着我们这头受伤的，才寻到这里来；莱拉却摇了摇头，那神情凄然，大有深意。
 
-“哦，不，”她说，“是阿尔玛回来寻你了。是这火光引着他们来的。你若不生这火，他们永远、永远、永远也寻不着我们；可如今什么都完了。”
+「哦，不，」她说，「是阿尔玛回来寻你了。是这火光引着他们来的。你若不生这火，他们永远、永远、永远也寻不着我们；可如今什么都完了。」
 
 已没有工夫攀谈细论。那两头阿塔莱布盘着长长的圈子急遽下降，越降越近，末了在不远处宽阔的沙滩上落了地。这时我们看见它们背上有人，其中就有阿尔玛。我们急忙迎上前去，阿尔玛一头扑进我的怀抱，惹得莱拉怨愤已极——她就在我身旁，把这一切尽收眼底。她发出一声悲苦绝望的呼喊，匆匆走开了。
 

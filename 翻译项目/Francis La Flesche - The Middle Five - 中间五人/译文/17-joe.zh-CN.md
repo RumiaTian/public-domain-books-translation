@@ -10,11 +10,12 @@ It was a pitiful scene﻿—there, sitting on the green grass, was a crippled ol
 “Don’t cry! my little grandson,” she was saying; “don’t cry! These White-chests are kind; they will clothe and feed you. I can no longer take care of you, so I must give you to them. See these boys, what nice caps and coats and pants they have! You will have these things, too, and you will have plenty to eat. The White-chests will be good to you; I will come and see you very often. Don’t cry!”
 
 ===Chinese===
+
 那是课间休息。男孩们互相追逐、扭打，笑声喊声与学校四周树林里鹪鹩和其他鸟儿的歌唱交织在一起。女孩们的欢笑呼喊也不见得少些、静些，虽然她们的游玩地盘有限，还用栅栏围了起来，免得她们同粗野的异性过于自由地往来。功课和活计都被忘到脑后，男孩女孩个个在太阳底下撒欢，四周的空气仿佛都活了，满是快活。
 
 忽然，男孩们开始好奇地围向地上的两个身影。女孩们见这异常的骚动，跑到栅栏边，爬到不敢再爬的高度，问最近的男孩，是什么引来了这么大一群人。
 
-那是一幅凄惨的景象——青草地上坐着一个七十来岁的瘸腿老妇，用最慈爱最温和的声调说着话，那语气的抑扬难以描摹，却叫人想起母鸟对雏鸟的啁啾；她弯曲的手指、起皱的手，摩挲着一个可怜的、光着身子的小男孩的棕色脊背，那孩子正把胖乎乎的拳头往眼睛里塞，想把流个不停的眼泪挤回去。
+那是一幅凄惨的景象——青草地上坐着一个七八十岁的瘸腿老妇，用最慈爱最温和的声调说着话，那语气的抑扬难以描摹，却叫人想起母鸟对雏鸟的啁啾；她弯曲的手指、起皱的手，摩挲着一个可怜的、光着身子的小男孩的棕色脊背，那孩子正把胖乎乎的拳头往眼睛里塞，想把流个不停的眼泪挤回去。
 
 “别哭！我的小孙子，”她正说着；“别哭！这些白胸人心肠好；他们会给你穿衣、给你饭吃。我照看不动你了，只好把你交给他们。瞧这些男孩，他们的帽子、上衣和裤子多好看！你也会有的，还会有好多吃的。白胸人会待你好；我会常来看你。别哭！”
 
@@ -88,11 +89,12 @@ A crow was flying lazily over head, croaking as he went. I sent a stone whizzing
 “I’m goin’ to make one too!” said Joe, suddenly rising and hunting around for materials.
 
 ===Chinese===
-一个闷热的下午，我正坐在校门前的核桃树荫里，忙着用一只旧鞋给鲍勃做弹弓，乔朝我们这边过来，手膝着地趴下。他兴致十足地看我把皮子剪成菱形；过了一会儿他壮着胆问：“你做啥呢？”
 
-“等着瞧，”我答道，接着干活。弹弓兜做好后，我从鹿皮鞋的鞋耳上剪下两条皮绳，一条头上做个套环，再把两条绳都拴到弹弓兜上。虽然我嘴上没说，心里已经打定主意，等教会鲍勃用弹弓，就给乔也做一个。他缠着鲍勃打听我在做什么；可那小家伙不肯理他。
+一个闷热的下午，我正坐在校门前的核桃树荫里，忙着用一只旧鞋给小鲍勃做弹弓，乔朝我们这边过来，手膝着地趴下。他兴致十足地看我把皮子剪成菱形；过了一会儿他壮着胆问：“你做啥呢？”
 
-弹弓做好了，我叫鲍勃去捡些生锈的钉子和石子。他一蹦而起，没多大工夫就捡回来一大把。乔还坐在那儿，眼睛嘴巴张得老大。我把一颗钉子放进弹弓兜，为了给鲍勃示范，抡了三四圈，然后猛地甩出胳膊，松开一端的绳，钉子呼啸着穿过空中飞去。鲍勃乐得直拍手。
+“等着瞧，”我答道，接着干活。弹弓兜做好后，我从鹿皮鞋的鞋耳上剪下两条皮绳，一条头上做个套环，再把两条绳都拴到弹弓兜上。虽然我嘴上没说，心里已经打定主意，等教会小鲍勃用弹弓，就给乔也做一个。他缠着小鲍勃打听我在做什么；可那小家伙不肯理他。
+
+弹弓做好了，我叫小鲍勃去捡些生锈的钉子和石子。他一蹦而起，没多大工夫就捡回来一大把。乔还坐在那儿，眼睛嘴巴张得老大。我把一颗钉子放进弹弓兜，为了给小鲍勃示范，抡了三四圈，然后猛地甩出胳膊，松开一端的绳，钉子呼啸着穿过空中飞去。小鲍勃乐得直拍手。
 
 一只乌鸦懒洋洋地从头顶飞过，一路呀呀地叫。我把一颗石子嗖地朝它甩上去；差一点擦着它的头，它在空中翻了个完整的筋斗，把我们乐坏了。
 
@@ -110,13 +112,14 @@ He paid no heed to my words, but went on trying to balance stones in the old pie
 “Look now, look!” cried Joe. I turned to see what he was doing. He had succeeded in balancing a clod of earth nearly as large as his head in the rag sling, and was about to swing it.
 
 ===Chinese===
-我没理会他，继续教鲍勃用弹弓扔石头，万万没想到我们正滑向一场事故——它让乔一时吃了大苦头，也在我未定形的心里留下对白胸人的坏印象，许多许多年都消不掉。
+
+我没理会他，继续教小鲍勃用弹弓扔石头，万万没想到我们正滑向一场事故——它让乔一时吃了大苦头，也在我未定形的心里留下对白胸人的坏印象，许多许多年都消不掉。
 
 “我的做好啦！”乔喊道，举起一把用烂布条做的弹弓。
 
 “别用那个，”我赶紧说，“我给你做个好的。”
 
-他把我的话当耳旁风，继续试着在破布片上放稳石子。还没等他抡起来扔，石子就掉了。鲍勃不停让我替他扔，因为山坡近旁有男孩在玩捉人，他怕砸着他们，也怕把石子甩过栅栏——女孩们正在那头唱着、聊着她们的游戏呢。
+他把我的话当耳旁风，继续试着在破布片上放稳石子。还没等他抡起来扔，石子就掉了。小鲍勃不停让我替他扔，因为山坡近旁有男孩在玩捉人，他怕砸着他们，也怕把石子甩过栅栏——女孩们正在那头唱着、聊着她们的游戏呢。
 
 “快看，快看！”乔喊。我转身看他干什么。他居然把一块几乎有他脑袋大的土坷垃在破布弹弓上放稳了，正要抡起来。
 
@@ -168,6 +171,7 @@ The day was spoiled for me; I partly blamed myself for it, though my plans had b
 All the boys had come together in the yard, and someone called out, “Let’s play pull.” So they divided into two groups, grading each according to the size of the boys. Two of the strongest were selected, one from each side; they held a stout stick between them, then on each side the boys grasped each other around the waist. When all were ready, they began to pull, every boy crying, “Hue! Hue!” as he tugged and strained. In the dusk the contending lines looked like two great dark beasts tearing at each other and lashing their tails from side to side. Bob and Joe were at the very end of one side; Bob had tied a bit of rope around his waist, and Joe had hold of that with his only serviceable hand. The pulling lasted for quite a while; finally one side drew the other over the mark; the game ended, and the boys noisily disbanded.
 
 ===Chinese===
+
 那情景可怕极了。老妇人把光身的小男孩初次带进教室的那一幕浮上眼前；我听见老祖母把孩子交给灰胡子时说的话：“求你好好待他；我只求这一件事！”她可是告诉过孩子，白胸人会待他好的。
 
 可怜的乔——我做了件换作同龄男孩揍他一顿我也绝不会做的事：我拉起他的手，想法子安慰他，照料他的伤。
@@ -176,7 +180,7 @@ All the boys had come together in the yard, and someone called out, “Let’s p
 
 这一天算让我给毁了；我多少怪自己，虽然我的本意是让两个小男孩快活，来的却是苦痛。晚饭后我悄悄离开同伴，独自躺在草地上望着星星，想那天下午的事。我想把灰胡子的行为同传教士们的教诲调和起来，可无论从哪个角度看都调和不了。
 
-男孩们都聚到院子里，有人喊：“玩拔河吧。”于是分成两拨，按男孩个头大小搭配。两边各选一个最壮的；两人中间攥住一根粗棍，然后每边的男孩彼此搂住腰。一切就绪便开始拔，每个男孩一边使劲一边喊：“嘿！嘿！”暮色里，对峙的两条长队像两头互相撕咬的大黑兽，尾巴左右直甩。鲍勃和乔在一边的末尾；鲍勃腰上拴了截绳子，乔用他那只还能使的手攥着。拔了好一阵；最后一边把另一边拉过了界；游戏结束，男孩们闹哄哄地散了。
+男孩们都聚到院子里，有人喊：“玩拔河吧。”于是分成两拨，按男孩个头大小搭配。两边各选一个最壮的；两人中间攥住一根粗棍，然后每边的男孩彼此搂住腰。一切就绪便开始拔，每个男孩一边使劲一边喊：“嘿！嘿！”暮色里，对峙的两条长队像两头互相撕咬的大黑兽，尾巴左右直甩。小鲍勃和乔在一边的末尾；小鲍勃腰上拴了截绳子，乔用他那只还能使的手攥着。拔了好一阵；最后一边把另一边拉过了界；游戏结束，男孩们闹哄哄地散了。
 
 ===Original===
 “Frank! Frank!” I heard; it was Edwin and the rest of the gang.
@@ -190,11 +194,12 @@ All the boys had come together in the yard, and someone called out, “Let’s p
 “Graybeard beat Joe’s hand like everything; he was so mad I thought he’d kill the boy.” Then I recounted the scene, adding, “I can’t think of anything else; it was awful!”
 
 ===Chinese===
+
 “弗兰克！弗兰克！”我听见有人喊；是埃德温和那伙人。
 
 “我在这儿，”我应了一声，他们围拢过来。
 
-“乔的手肿得吓人，”鲍勃说着，一屁股躺倒在草地上。
+“乔的手肿得吓人，”小鲍勃说着，一屁股躺倒在草地上。
 
 “他怎么了？”沃伦问。
 

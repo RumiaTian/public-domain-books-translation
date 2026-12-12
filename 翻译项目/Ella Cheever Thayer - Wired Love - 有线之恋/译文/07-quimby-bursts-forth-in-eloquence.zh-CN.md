@@ -1,4 +1,4 @@
-## V Quimby Bursts Forth in Eloquence / 五、昆比雄辩大发
+## V Quimby Bursts Forth in Eloquence / 第五章 昆比雄辩大发
 
 ===Original===
 “That young lady over there acts very strangely. She is not crazy, is she?” inquired a gentleman who stood leaning against the counter over the way, and looking across at Nattie.

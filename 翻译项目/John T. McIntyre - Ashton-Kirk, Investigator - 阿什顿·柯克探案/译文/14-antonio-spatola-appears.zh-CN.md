@@ -18,13 +18,13 @@ But Bernstine leaned over and said something in a low tone; and the smile instan
 
 奥斯本一瞧见阿什顿·柯克，脸上便绽开一个心满意足的宽大笑容。
 
-"喂！"他招呼道，"见到你们真高兴。你们来得正是时候，正赶上我要使出新的一招。这几位就是把刺刀卖给斯帕托拉（Spatola）的人。你们觉得这怎么样？"
+“喂！”他招呼道，“见到你们真高兴。你们来得正是时候，正赶上我要使出新的一招。这几位就是把刺刀卖给斯帕托拉（Spatola）的人。你们觉得这怎么样？”
 
 可伯恩斯坦俯过身去，低声说了句什么；那笑容顿时收敛了。
 
-"哦，"奥斯本懊恼地说，"来见过你的就是*这位*，是吧？"接着他转向阿什顿·柯克问道："你是怎么打听到这桩刺刀的案子的？"
+“哦，”奥斯本懊恼地说，“来见过你的就是*这位*，是吧？”接着他转向阿什顿·柯克问道：“你是怎么打听到这桩刺刀的案子的？”
 
-"不过是稍微琢磨了一下，仅此而已。"侦探答道。
+“不过是稍微琢磨了一下，仅此而已。”侦探答道。
 
 ===Original===
 Mr. Bernstine now approached the speaker, a hurt look upon his face.
@@ -38,11 +38,11 @@ Mr. Bernstine now approached the speaker, a hurt look upon his face.
 ===Chinese===
 这时伯恩斯坦先生朝说话的人走近前来，脸上一副受了委屈的神情。
 
-"阿什顿·柯克先生，"他说，"这桩事情您为什么不告诉我们？为什么不来指点我们？您怎么能一走了之，把我们蒙在鼓里？我们忙得不可开交，几乎没有时间看报纸。赛姆（Sime）不过是碰巧才看到了一份。"他压低嗓音，又补了一句："给您介绍介绍，这才叫机灵人；他一下子就把整件事情看透了。所以我们径直上这儿来，尽我们所能帮司法一把。"说罢，他煞有介事地端起了肩膀。
+“阿什顿·柯克先生，”他说，“这桩事情您为什么不告诉我们？为什么不来指点我们？您怎么能一走了之，把我们蒙在鼓里？我们忙得不可开交，几乎没有时间看报纸。赛姆（Sime）不过是碰巧才看到了一份。”他压低嗓音，又补了一句：“给您介绍介绍，这才叫机灵人；他一下子就把整件事情看透了。所以我们径直上这儿来，尽我们所能帮司法一把。”说罢，他煞有介事地端起了肩膀。
 
-"他见过那把刺刀，并且愿意起誓作证。"奥斯本得意洋洋地说。
+“他见过那把刺刀，并且愿意起誓作证。”奥斯本得意洋洋地说。
 
-"那报上斯帕托拉的照片呢？"侦探问，"他认得出来吗？"
+“那报上斯帕托拉的照片呢？”侦探问，“他认得出来吗？”
 
 ===Original===
 Osborne’s face fell once more.
@@ -56,7 +56,7 @@ Osborne turned to Sime.
 ===Chinese===
 奥斯本的脸又一次垮了下来。
 
-"这种用粗网屏印出来的照相版从来就不顶用，"他说，"能把格莱斯顿（Gladstone）印成本丢·彼拉多（Pontius Pilate）。他要当面看一看这个人，那就一清二楚了。"
+“这种用粗网屏印出来的照相版从来就不顶用，”他说，“能把格莱斯顿（Gladstone）印成本丢·彼拉多（Pontius Pilate）。他要当面看一看这个人，那就一清二楚了。”
 
 说到这里，一名狱警便被打发去了；不多时他回来了，身后跟着六七个囚犯；其中一个是瘦削的、肤色黝黑的年轻人，神情紧张而富于表现力，一头鬈曲的黑发乱蓬蓬地纠结在一起。他面容憔悴枯槁，眼里透着惊惶；这人的一举一动，都带着一种令人怜惜的哀恳意味。
 
@@ -72,13 +72,13 @@ Osborne put his fingers under his collar and pulled as though to breathe more fr
 “I see,” said he. “He was too foxy to buy the thing himself. He sent someone else.” Then he fixed his eye on the prisoner and continued: “We’ve got the bayonet on you; so you might as well tell us all about it.”
 
 ===Chinese===
-"把他们仔细辨认一遍，"他吩咐道，"慢慢来，不用急。"
+“把他们仔细辨认一遍，”他吩咐道，“慢慢来，不用急。”
 
-"用不着。"雀斑脸的发货员答道。他指了指那个黝黑的年轻人。"照片上那个人就是他；不过他这个人我以前从来没有见过，在哪儿都没见过。"
+“用不着。”雀斑脸的发货员答道。他指了指那个黝黑的年轻人。“照片上那个人就是他；不过他这个人我以前从来没有见过，在哪儿都没见过。”
 
 奥斯本把手指伸到衣领底下拽了拽，仿佛想呼吸得畅快些；随后他示意另一名看守把其余的囚犯带走。
 
-"我明白了，"他说，"他滑头得很，不肯自己去买这东西，就派了别人来。"接着他把目光钉在囚犯身上，继续说："刺刀这案子已经坐实在你头上了；你索性把事情原原本本都讲了吧。"
+“我明白了，”他说，“他滑头得很，不肯自己去买这东西，就派了别人来。”接着他把目光钉在囚犯身上，继续说：“刺刀这案子已经坐实在你头上了；你索性把事情原原本本都讲了吧。”
 
 ===Original===
 “I don’t understand,” said Spatola, anxiously.
@@ -90,13 +90,13 @@ Osborne put his fingers under his collar and pulled as though to breathe more fr
 “There is,” said Osborne, grimly. “That’s what I’m trying to tell you about. Now, who bought the bayonet?”
 
 ===Chinese===
-"我不明白。"斯帕托拉焦急地说。
+“我不明白。”斯帕托拉焦急地说。
 
-"你让我们办得越省事，你自己的日子就越好过。"奥斯本对他说，"要是你让我们费九牛二虎之力，才能把这桩罪对上你，我们就给你顶格重判。别忘了这一点。"
+“你让我们办得越省事，你自己的日子就越好过。”奥斯本对他说，“要是你让我们费九牛二虎之力，才能把这桩罪对上你，我们就给你顶格重判。别忘了这一点。”
 
-"我什么也没有做，"斯帕托拉恳切地说，"我什么也没有做。可你们却把我关在这里。难道就没有法律了吗？"
+“我什么也没有做，”斯帕托拉恳切地说，“我什么也没有做。可你们却把我关在这里。难道就没有法律了吗？”
 
-"有，"奥斯本冷冷地说，"我正要跟你说的就是它。那么，刺刀是谁买的？"
+“有，”奥斯本冷冷地说，“我正要跟你说的就是它。那么，刺刀是谁买的？”
 
 ===Original===
 “The bayonet?” Spatola stared.
@@ -108,13 +108,13 @@ With a truly Latin gesture of despair, the Italian put his hands to his forehead
 “Always Hume,” he said. “Always Hume! I can not be free of him. He was evil!” in a sort of shrill whisper. “Even when he is dead, I am mocked by him. He was all evil! I believe he was a devil!”
 
 ===Chinese===
-"刺刀？"斯帕托拉瞪着眼睛。
+“刺刀？”斯帕托拉瞪着眼睛。
 
-"就是杀死休姆（Hume）的那把刺刀。"
+“就是杀死休姆（Hume）的那把刺刀。”
 
 这个意大利人做出一个十足拉丁式的绝望手势，把双手按到了额头上。
 
-"总是休姆，"他说，"总是休姆！我怎么也摆脱不了他。他是邪恶的！"他用一种近乎尖厉的耳语说道，"他死了还要捉弄我。他浑身都是邪恶！我相信他是个魔鬼！"
+“总是休姆，”他说，“总是休姆！我怎么也摆脱不了他。他是邪恶的！”他用一种近乎尖厉的耳语说道，“他死了还要捉弄我。他浑身都是邪恶！我相信他是个魔鬼！”
 
 ===Original===
 “That was no reason why you should kill him,” said Osborne in the positive manner of the third degree.
@@ -126,13 +126,13 @@ With a truly Latin gesture of despair, the Italian put his hands to his forehead
 “Just a moment,” interposed Ashton-Kirk. “I came here to have a few words with this prisoner, and by your leave, I’ll speak to him now.”
 
 ===Chinese===
-"这可不是你杀他的理由，"奥斯本用第三度审讯里那种一口咬定的口吻说。
+“这可不是你杀他的理由，”奥斯本用第三度审讯里那种一口咬定的口吻说。
 
-"我没有杀他，"斯帕托拉抗辩道，"有很多次，我心里是动过念头的。可我没有下手！"
+“我没有杀他，”斯帕托拉抗辩道，“有很多次，我心里是动过念头的。可我没有下手！”
 
-"这套话我先前就听你说过了。"奥斯本疲惫地说。接着他吩咐狱警："把他带下去，柯蒂斯（Curtis）。"
+“这套话我先前就听你说过了。”奥斯本疲惫地说。接着他吩咐狱警：“把他带下去，柯蒂斯（Curtis）。”
 
-"且慢，"阿什顿·柯克插言道，"我到这儿来，本来就是要跟这个囚犯谈几句话；承你许可，我现在就同他谈。"
+“且慢，”阿什顿·柯克插言道，“我到这儿来，本来就是要跟这个囚犯谈几句话；承你许可，我现在就同他谈。”
 
 ===Original===
 “All right,” replied Osborne. “Help yourself.”
@@ -144,11 +144,11 @@ He led Bernstine and Sime out of the cell room; the turnkey, with professional c
 An eager look came into the prisoner’s face.
 
 ===Chinese===
-"行啊，"奥斯本答道，"请自便。"
+“行啊，”奥斯本答道，“请自便。”
 
 他领着伯恩斯坦和赛姆走出了拘留室；那狱警出于职业上的客气，退到了一段稳妥的距离之外；阿什顿·柯克则转身面向这个意大利人。
 
-"你从前在卡尔森（Karlson）手下当过首席小提琴，"他说，"我记得很清楚。我一向赞赏你的艺术。"
+“你从前在卡尔森（Karlson）手下当过首席小提琴，”他说，“我记得很清楚。我一向赞赏你的艺术。”
 
 囚犯的脸上现出热切的神色。
 
@@ -162,13 +162,13 @@ Sadly the young Italian tapped his forehead with one long finger.
 “The fault,” he declared, “is here. I have not the﻿—what do you call it﻿—sense? What happened with Karlson happened a dozen times before﻿—in Italy, in France, in Spain. I have not the good sense!”
 
 ===Chinese===
-"多谢，"他说，"如今还肯记得我曾经是个做过些有价值的事情的人，实在不多。我还年轻，"他绝望地说，"却已经沦落到了这般田地。"
+“多谢，”他说，“如今还肯记得我曾经是个做过些有价值的事情的人，实在不多。我还年轻，”他绝望地说，“却已经沦落到了这般田地。”
 
-"这一跤确实摔得不轻，"阿什顿·柯克承认道，"从卡尔森手下首席小提琴的位置，跌到街头卖艺的乐师。这是怎么发生的？"
+“这一跤确实摔得不轻，”阿什顿·柯克承认道，“从卡尔森手下首席小提琴的位置，跌到街头卖艺的乐师。这是怎么发生的？”
 
 年轻的意大利人忧伤地用一根细长的手指敲着自己的额头。
 
-"毛病，"他宣称，"就在这里。我没有那种——你们管它叫什么来着——常识？在卡尔森那里发生的这种事，从前已经发生过十几回了——在意大利，在法国，在西班牙。我就是没有这点常识！"
+“毛病，”他宣称，“就在这里。我没有那种——你们管它叫什么来着——常识？在卡尔森那里发生的这种事，从前已经发生过十几回了——在意大利，在法国，在西班牙。我就是没有这点常识！”
 
 ===Original===
 But justification came into his eyes, and his hands began to gesticulate eloquently.
@@ -182,11 +182,11 @@ But justification came into his eyes, and his hands began to gesticulate eloquen
 ===Chinese===
 可他的眼睛里随即现出了为自己辩白的神色，双手也开始滔滔不绝地比划起来。
 
-"卡尔森是个瑞典人，"他带着轻蔑说，"瑞典人懂得音乐的科学；可他们生性冷硬；他们难得称得上是艺术家；他们不会表达。当这么一个国度的人——一个灵魂里结着本国寒冰的人——竟想来指点我，教我怎样演奏我自己意大利的热烈音乐时，我就骂他是傻瓜！"
+“卡尔森是个瑞典人，”他带着轻蔑说，“瑞典人懂得音乐的科学；可他们生性冷硬；他们难得称得上是艺术家；他们不会表达。当这么一个国度的人——一个灵魂里结着本国寒冰的人——竟想来指点我，教我怎样演奏我自己意大利的热烈音乐时，我就骂他是傻瓜！”
 
-"我明白了。"侦探说。
+“我明白了。”侦探说。
 
-"过错在我，"斯帕托拉悔恨地说，"可我实在忍不住。他*确实*是个傻瓜，而傻瓜向来不爱听真话。"
+“过错在我，”斯帕托拉悔恨地说，“可我实在忍不住。他*确实*是个傻瓜，而傻瓜向来不爱听真话。”
 
 ===Original===
 “The Germans, now,” said Ashton-Kirk, insinuatingly, “are somewhat different from the Swedes. Were you ever employed under a German conductor?”
@@ -198,13 +198,13 @@ But justification came into his eyes, and his hands began to gesticulate eloquen
 “I have read it,” cried Spatola. “I have read it! It is like that,” and he snapped his fingers impatiently.
 
 ===Chinese===
-"说到德国人嘛，"阿什顿·柯克旁敲侧击地说，"他们跟瑞典人多少有些不同。你可曾在德国指挥手下做过事？"
+“说到德国人嘛，”阿什顿·柯克旁敲侧击地说，“他们跟瑞典人多少有些不同。你可曾在德国指挥手下做过事？”
 
-"两回，"小提琴手耸了耸肩答道，"谁也不能否认德国人的艺术。可他们也有他们的毛病。他们说他们懂小提琴。他们确实懂；可那是意大利人教会的。小提琴属于意大利。它曾是克雷莫纳（Cremona）的荣耀，不是吗？是阿马蒂家族（the Amatis）、约瑟夫·瓜尔内里（Josef Guarnerius）和老安东尼奥·斯特拉迪瓦里（Antonio Stradivari）的温柔之手，把一个灵魂放进了那只木匣子里；而那灵魂，就是意大利的灵魂！"
+“两回，”小提琴手耸了耸肩答道，“谁也不能否认德国人的艺术。可他们也有他们的毛病。他们说他们懂小提琴。他们确实懂；可那是意大利人教会的。小提琴属于意大利。它曾是克雷莫纳（Cremona）的荣耀，不是吗？是阿马蒂家族（the Amatis）、约瑟夫·瓜尔内里（Josef Guarnerius）和老安东尼奥·斯特拉迪瓦里（Antonio Stradivari）的温柔之手，把一个灵魂放进了那只木匣子里；而那灵魂，就是意大利的灵魂！”
 
-"德国人豪普特（Haupt）写过一部论小提琴的专著，"阿什顿·柯克说，"你若肯读一读那部书——"
+“德国人豪普特（Haupt）写过一部论小提琴的专著，”阿什顿·柯克说，“你若肯读一读那部书——”
 
-"我读过，"斯帕托拉嚷道，"我读过！它也就不过如此，"他不耐烦地打了个响指。
+“我读过，”斯帕托拉嚷道，“我读过！它也就不过如此，”他不耐烦地打了个响指。
 
 ===Original===
 “But you’ve probably read a translation in the English or Italian,” insisted the investigator, smoothly. “And all translations lose something of their vitality, you know.”
@@ -216,13 +216,13 @@ Pendleton looked at Ashton-Kirk admiringly; the manner in which his friend had e
 “A race that has given the world such musicians as Wagner, Beethoven and Mozart,” said he, “must possess in a tremendous degree the musical sense. The German knowledge of tone and its combinations is extraordinary; and their music in turn is as complex as their psychology and as simple as the improvisation of a child.”
 
 ===Chinese===
-"不过你读的多半是英文或意大利文的译本吧，"侦探不动声色地坚持道，"而一切译本总要失去几分原作的生气，这你是知道的。"
+“不过你读的多半是英文或意大利文的译本吧，”侦探不动声色地坚持道，“而一切译本总要失去几分原作的生气，这你是知道的。”
 
-"我读的是德文本，"这个意大利人宣称，"用他自己的语言，就照他写下的原样。它算不得什么。"
+“我读的是德文本，”这个意大利人宣称，“用他自己的语言，就照他写下的原样。它算不得什么。”
 
 彭德尔顿钦佩地望着阿什顿·柯克；他的朋友用这种办法证实了斯帕托拉懂得德语这一事实，在他看来实在高明。但阿什顿·柯克除了对他们谈论的话题表示出的那种兴味之外，并未流露出任何别的神色。
 
-"一个给世界贡献了瓦格纳（Wagner）、贝多芬（Beethoven）和莫扎特（Mozart）这样一些音乐家的民族，"他说，"必定在极大的程度上具备音乐感。德国人对于音及其组合的见识是非凡的；而他们的音乐，反过来，既复杂得如同他们的心理，又单纯得如同孩童的即兴弹奏。"
+“一个给世界贡献了瓦格纳（Wagner）、贝多芬（Beethoven）和莫扎特（Mozart）这样一些音乐家的民族，”他说，“必定在极大的程度上具备音乐感。德国人对于音及其组合的见识是非凡的；而他们的音乐，反过来，既复杂得如同他们的心理，又单纯得如同孩童的即兴弹奏。”
 
 ===Original===
 Spatola seemed surprised at this apparent warmth; he looked at Ashton-Kirk questioningly.
@@ -236,11 +236,11 @@ A sullen look of suspicion came into Spatola’s face; he regarded the speaker f
 ===Chinese===
 对这番显见的热情，斯帕托拉似乎感到意外；他用探询的目光望着阿什顿·柯克。
 
-"而且，德国人虽有满腹学问，却又那么讲求实用，"后者接着说，"就在前几天，我偶然看到一本在莱比锡（Leipzig）出版的小册子，谈的是作曲家有时碰到的一种困难：当一支旋律掠过他的脑海时，怎样把音符落到纸上。作者声称，世界因此已经失去了成千上万的灵感；为了防止进一步的损失，他提出了一项发明——一套——不妨这么说吧——音乐速记法。"
+“而且，德国人虽有满腹学问，却又那么讲求实用，”后者接着说，“就在前几天，我偶然看到一本在莱比锡（Leipzig）出版的小册子，谈的是作曲家有时碰到的一种困难：当一支旋律掠过他的脑海时，怎样把音符落到纸上。作者声称，世界因此已经失去了成千上万的灵感；为了防止进一步的损失，他提出了一项发明——一套——不妨这么说吧——音乐速记法。”
 
 斯帕托拉的脸上现出一副阴沉而多疑的神情；他耷拉着眼眉，从眉底下打量着说话的人。
 
-"你或许不大明白这样一种发明的价值，"阿什顿·柯克接着说，"可要是你懂速记，懂它带来的那些捷径——"
+“你或许不大明白这样一种发明的价值，”阿什顿·柯克接着说，“可要是你懂速记，懂它带来的那些捷径——”
 
 ===Original===
 But the Italian interrupted him brusquely.
@@ -254,11 +254,11 @@ At this sudden display of resentment, the turnkey approached.
 ===Chinese===
 可这个意大利人粗鲁地打断了他。
 
-"这类东西我一无所知，"他说，"而且我也不想对它们有丝毫了解。"接着他用尖利而愤怒的语调又道："你们想从我这里得到什么？我并不认识你们。为什么要这样来烦扰我？是不是永远都要这样——一个接着又一个？"
+“这类东西我一无所知，”他说，“而且我也不想对它们有丝毫了解。”接着他用尖利而愤怒的语调又道：“你们想从我这里得到什么？我并不认识你们。为什么要这样来烦扰我？是不是永远都要这样——一个接着又一个？”
 
 见他突然露出这股怨气，狱警走近前来。
 
-"我要回我的牢房去，"斯帕托拉对他说，"请别再把我带出来了。我的神经很不好。近来我一直忧心忡忡，我受不了了。"
+“我要回我的牢房去，”斯帕托拉对他说，“请别再把我带出来了。我的神经很不好。近来我一直忧心忡忡，我受不了了。”
 
 ===Original===
 The turnkey looked at Ashton-Kirk, who nodded his head. And, as Spatola was led gesticulating away, Pendleton said in a low tone of conviction:
@@ -272,8 +272,8 @@ The turnkey looked at Ashton-Kirk, who nodded his head. And, as Spatola was led 
 ===Chinese===
 狱警望了望阿什顿·柯克，后者点了点头。于是，当斯帕托拉打着手势被带走时，彭德尔顿以低沉而深信不疑的语气说道：
 
-"我告诉你，柯克，你要找的人就是他。除了那些对他不利的其他事情之外，他还懂德语。"
+“我告诉你，柯克，你要找的人就是他。除了那些对他不利的其他事情之外，他还懂德语。”
 
-"可那些速记符号又怎么解释？"
+“可那些速记符号又怎么解释？”
 
-"他也懂。他的举止证明了这一点。你一提到速记，他立刻起了疑心，流露出不安和恼怒。我再说一遍，"他带着一锤定音的神气说，"他就是你要找的人。"
+“他也懂。他的举止证明了这一点。你一提到速记，他立刻起了疑心，流露出不安和恼怒。我再说一遍，”他带着一锤定音的神气说，“他就是你要找的人。”

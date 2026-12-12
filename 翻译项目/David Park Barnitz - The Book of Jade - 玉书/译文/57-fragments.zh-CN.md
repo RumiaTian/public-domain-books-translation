@@ -164,11 +164,12 @@ And since I understood not what so strong
  What they were doing these things for nor why.
 
 ===Chinese===
- ——是那提线以这样的急迫牵动他们，
+
+——是那提线以这样的急迫牵动他们，
 
  才使他们四肢摆出这般怪异的姿态？
 
- ——这些人就是所谓「行事者」，一个声音答道；
+ ——这些人就是所谓“行事者”，一个声音答道；
 
  在他们的一切作为里，我始终找不到
 
@@ -262,7 +263,8 @@ And since I understood not what so strong
  And all that Seven tir’d of long ago.
 
 ===Chinese===
- 于是我从这最后一群人中起身，
+
+于是我从这最后一群人中起身，
 
  随后信步所至，随意而行；
 
@@ -276,7 +278,7 @@ And since I understood not what so strong
 
  走过那些以大理石与歌诗为乐的人，
 
- 走过那「七宗罪」早已厌倦的一切。
+ 走过那“七宗罪”早已厌倦的一切。
 
 ===Original===
  And is this all the meaning of that throng,
@@ -489,9 +491,10 @@ Then since no one could answer unto me
  Why seek for truth among the low insane?
 
 ===Chinese===
- 这时旁边一人对我说——你为何偏要
 
- 向「它」求取知识？
+这时旁边一人对我说——你为何偏要
+
+ 向“它”求取知识？
  它什么都不知道，它；
 
  为什么要在卑贱的痴愚者中寻求真理？
@@ -654,17 +657,18 @@ Then since no one could answer unto me
  How long shall This cease not to rot and rot?
 
 ===Chinese===
- 那铁的、可怖的、咬牙切齿的劫数
+
+那铁的、可怖的、咬牙切齿的劫数
 
  还要让他就这样赤裸、老朽、痴愚、
 
  又盲又聋又臭地待在这可憎的幽暗里多久？
 
- 「这东西」还要在那污秽里蹲多久？
+ “这东西”还要在那污秽里蹲多久？
 
- 「这东西」还要这样点头哈腰多久？
+ “这东西”还要这样点头哈腰多久？
 
- 「这东西」还要这样烂了又烂、永烂不休多久？
+ “这东西”还要这样烂了又烂、永烂不休多久？
 
 ===Original===
  And he﻿—This rottenness that seemeth God

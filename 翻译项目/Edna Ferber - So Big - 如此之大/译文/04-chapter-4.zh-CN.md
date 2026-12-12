@@ -88,7 +88,7 @@ Selina had seen herself, dignified, yet gentle, instructing a roomful of Dutch c
 “Aggie Vander Sijde, parse this sentence: The ground is wet because it has rained.”
 
 ===Chinese===
-「阿琪·范德赛德（Aggie Vander Sijde），分析这个句子：The ground is wet because it has rained.——地湿了，因为下过雨。」
+「阿琪·范德赛德（Aggie Vander Sijde），分析这个句子：『The ground is wet because it has rained』——地湿了，因为下过雨。」
 
 ===Original===
 Miss Vander Sijde, eleven, arises with a switching of skirts and a tossing of pigtail. “ ‘Ground’ the subject; ‘is wet’ the predicate; ‘because’﻿ ﻿…”
@@ -100,7 +100,7 @@ Miss Vander Sijde, eleven, arises with a switching of skirts and a tossing of pi
 Selina is listening with school-teacherly expression indicative of encouragement and approval. “Jan Snip, parse this sentence: The flower will wither if it is picked.”
 
 ===Chinese===
-塞莉娜听着，一脸女教师的神情，透着鼓励与嘉许。「扬·斯尼普（Jan Snip），分析这个句子：The flower will wither if it is picked.——花儿要是摘了，就要枯的。」
+塞莉娜听着，一脸女教师的神情，透着鼓励与嘉许。「扬·斯尼普（Jan Snip），分析这个句子：『The flower will wither if it is picked』——花儿要是摘了，就要枯的。」
 
 ===Original===
 Brown lady’s cloth; ice-wool shawl; chalk in hand. Just a phase; a brief chapter in the adventure. Something to remember and look back on with a mingling of amusement and wonder. Things were going to happen. Such things, with life and life and life stretching ahead of her! In five years﻿—two﻿—even one, perhaps, who knows but that she might be lying on lacy pillows on just such a bleak winter morning, a satin coverlet over her, the morning light shaded by soft rose-coloured hangings. (Early influence of the *Fireside Companion*.)

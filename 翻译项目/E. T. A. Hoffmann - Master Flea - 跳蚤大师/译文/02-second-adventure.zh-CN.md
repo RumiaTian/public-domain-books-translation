@@ -10,7 +10,8 @@ But it was not till you overlooked the table with a good magnifying glass that t
 The flea-tamer had abundance of visitors. Throughout the whole day the hall was never free from the curious, who were not deterred by the high price of admission. In the evening, too, the company was numerous, nay, almost more numerous, as then even those people, who cared little about such trickeries, came to admire a work which gave the flea-tamer quite another character, and acquired for him the real esteem of the philosopher. This work was a night-microscope, that, as the sun-microscope by day, like a magic lantern, flung the object, brightly lit up, upon a white ground, with a sharpness and distinctness which left nothing more to be wished. Moreover, the flea-tamer carried on a traffic with the finest microscopes that could be, and which were readily bought at a great price.
 
 ===Chinese===
-这时节，法兰克福有一个人，操着天下最古怪的一门营生。人们管他叫驯蚤人（the flea-tamer），因为他——自然是费了不少心血和气力——居然把这些小生灵调教了出来，教会了它们玩各式各样精巧的把戏。你会满怀惊异地看到，一小队跳蚤立在一块磨得光亮的大理石板上，拖着小小的炮、弹药车和辎重车；另一些则臂挎步枪、背负弹药盒、腰间佩着马刀，在旁边蹦蹦跳跳地行军。随着艺人一声口令，它们表演出最艰深的队形变换，个个看上去比真正的士兵还生气勃勃、还欢天喜地；行军无非是最干净利落的蹦跳腾跃，左右转面则是最优雅的皮鲁埃特旋转。全军上下镇定自若得令人叹奇，那位将军俨然同时又是位令人击节的芭蕾舞大师。可更漂亮、更奇妙的还要数那些小金马车，由四匹、六匹或八匹跳蚤拉着。车夫和仆役是最小一号、几乎看不见的小金蝇，车里坐着的那一位就更分辨不清了。人们不由得想起麦布女王（Queen Mab）的车驾——莎士比亚笔下的茂丘西奥把它描写得那样精妙，以致一眼便看得出，她准是常打他本人的鼻子上驶来驶去。
+
+这时节，法兰克福有一个人，操着天下最古怪的一门营生。人们管他叫驯蚤人（the flea-tamer），因为他——自然是费了不少心血和气力——居然把这些小生灵调教了出来，教会了它们玩各式各样精巧的把戏。你会满怀惊异地看到，一小队跳蚤立在一块磨得光亮的大理石板上，拖着小小的炮、弹药车和辎重车；另一些则臂挎步枪、背负弹药盒、腰间佩着马刀，在旁边蹦蹦跳跳地行军。随着艺人一声口令，它们表演出最艰深的队形变换，个个看上去比真正的士兵还生气勃勃、还欢天喜地；行军无非是最干净利落的交叉跳（entrechat）与跃步，左右转面则是最优雅的单足旋转（pirouette）。全军上下镇定自若得令人叹奇，那位将军俨然同时又是位令人击节的芭蕾舞大师。可更漂亮、更奇妙的还要数那些小金马车，由四匹、六匹或八匹跳蚤拉着。车夫和仆役是最小一号、几乎看不见的小金蝇，车里坐着的那一位就更分辨不清了。人们不由得想起麦布女王（Queen Mab）的车驾——莎士比亚笔下的茂丘西奥把它描写得那样精妙，以致一眼便看得出，她准是常打他本人的鼻子上驶来驶去。
 
 但要等你拿一具上好的放大镜俯瞰全桌，驯蚤人的技艺才显出它的全部规模：直到那时，才现出器物的华美典雅、兵刃做工的精细、军服的闪光齐整，凡此种种都激起最深切的赞叹。那些小小的配件，比如马刺和纽扣，驯蚤人竟做得那样齐整匀称，用的是什么样的家什，简直叫人无法想象；相形之下，那桩原本会被当作裁缝行里绝活的事——给跳蚤套上一条裤子——倒显得是桩轻巧活计了；不过说真的，这件事里最难的，恐怕还得数量尺寸那一道。
 
@@ -62,13 +63,14 @@ Upon Pepusch’s quietly asking what had happened, the flea-tamer turned himself
 “Have I not,” said Pepusch, “have I not long ago warned you not to place your reliance upon tricks which you cannot execute without the possession of the **master**? and on how ticklish a point rests that possession, notwithstanding all your care, you have just now experienced.”
 
 ===Chinese===
+
 “我不知道，”驯蚤人开口了，悲苦不堪，全然被压垮了，“不知道是什么恶灵迷了我的眼，叫我竟没有察觉大军的逃散，直到众人已经围到桌前、就要开演。你可以想见，佩普施，那些看客发觉自己受了骗，先是嘀咕，随后就怒火直冒。他们骂我最卑劣的欺骗，火气越蹿越高，再也不肯听任何辩解，眼看就要亲自动手出气了。我有什么更好的办法躲过一顿饱打？只好立刻开动那台大显微镜，把众人裹进一团虫子的云雾里——他们见了这东西害怕，原是他们的天性。”
 
 “可是，”佩普施说，“你倒告诉我，你这支训练有素、对你忠心耿耿的队伍，怎么竟能一下子走得精光，你却没能当下察觉？”
 
 “哦！”驯蚤人喊道，“哦，佩普施！**他**弃我而去了！只有靠**他**我才成其为大师——我的全部失明、我的全部苦难，全是**他**的背信造成的！”
 
-“我不是早就警告过你吗，”佩普施说，“我不是早就警告过你，不要把靠山押在那些不占有那位**大师**就玩不转的把戏上？而这份占有，任凭你千小心万小心，又坐落在多么发发可危的一点上——这一点你方才亲身领教过了。”
+“我不是早就警告过你吗，”佩普施说，“我不是早就警告过你，不要把靠山押在那些不占有那位**大师**就玩不转的把戏上？而这份占有，任凭你千小心万小心，又坐落在多么岌岌可危的一点上——这一点你方才亲身领教过了。”
 
 ===Original===
 Pepusch further gave the flea-tamer to understand, that he could not at all comprehend how his being forced to give up these tricks could so much disturb his life, as the invention of the microscope, and his general dexterity in the preparation of microscopic glasses, had long ago established him. But the flea-tamer, on the other hand, maintained that very different things lay hid in these subtleties, and that he could not give them up without giving up his whole existence. Pepusch interrupted him by asking, “Where is Dörtje Elverdink?”
@@ -130,7 +132,8 @@ The flea-tamer arranged his wig on his bald head with his left hand, while with 
 “Stop!” interrupted George Pepusch, with a smile that was something satanic, “Stop! one confidence is worth another, and, therefore, I, on my side, will confide to you that I knew all that you have been telling me much earlier and much better than you did. I cannot laugh enough at your bigotry and your foolish pretensions. Know﻿—what you might have known long ago if your knowledge had not been confined to glass-grinding﻿—that I myself am the thistle, Zeherit, who stood where the princess had laid her head, and of whom you have thought fit to be silent through your whole history.”
 
 ===Chinese===
-“且慢！”乔治·佩普施打断了他，笑容里带着几分撒旦气，“且慢！你交了一次底，也值得我交一次；所以在我这方面，我要悄悄告诉你：你方才对我讲的这一切，我知道得比你早得多，也清楚得多。你的那股执迷、你那套愚蠢的僭越，真叫人笑个没够。你可要知道——倘若你的见识不曾囿于磨镜片一行，这一点你早就该知道了——我自己就是那株蓟草精泽赫里特（the thistle, Zeherit），当初公主枕首的地方站着的正是我；而你讲这整段历史，偏偏自作主张把他瞒了个干净。
+
+“且慢！”乔治·佩普施打断了他，笑容里带着几分撒旦气，“且慢！你交了一次底，也值得我交一次；所以在我这方面，我要悄悄告诉你：你方才对我讲的这一切，我知道得比你早得多，也清楚得多。你的那股执迷、你那套愚蠢的僭越，真叫人笑个没够。你可要知道——倘若你的见识不曾囿于磨镜片一行，这一点你早就该知道了——我自己就是那株蓟草精泽赫里特（the thistle, Zeherit），当初公主枕首的地方站着的正是我；而你讲这整段历史，偏偏自作主张把他瞒了个干净。”
 
 ===Original===
 “Pepusch!” cried the flea-tamer, “are you in your senses? The thistle, Zeherit, blooms in the distant Indies, in the beautiful valley, closed in by lofty rocks, where at times the wisest magi of the earth are wont to assemble: Lindhorst, the keeper of the records, can best inform you about it. And you, whom I have seen running about half starved with study and hunger, you pretend to be the thistle, Zeherit?”
@@ -138,9 +141,10 @@ The flea-tamer arranged his wig on his bald head with his left hand, while with 
 “What a wise man you are, Leeuwenhoek!” said Pepusch, laughing: “Well, think of my person what you will, but do not be absurd enough to deny that, in the moment of the thistle Zeherit’s feeling the sweet breath of Gamaheh, he bloomed in glowing love and passion, and that, when he touched the temples of the sleeping princess, she too dreamt sweetly of love. Too late the Thistle perceived the Leech-Prince, whom he else had killed with his thorns in a moment, but yet, with the help of the root, Mandragora, he would have succeeded in recalling the princess to life, if the stupid genius, Thetel, had not interfered with his awkward remedies. It is true that in his passion the genius put his hand into the saltbox, which he is used to carry at his girdle when he travels, like Pantagruel, and flung a good handful at the Leech-Prince. But it is quite false that he killed him in so doing. All the salt fell into the marsh; not a single grain hit the prince, whom the thistle, Zeherit, slew with his thorns, and having thus avenged the murder of Gamaheh, devoted himself to death. It is the genius only﻿—who interfered in matters not concerning him﻿—that is the cause of the princess lying so long in the sleep of flowers; the Thistle awoke much earlier, for the death of both was but the same sleep, from which they revived, although in other forms. You will have completed the measure of your gross blunders, if you suppose that the Princess Gamaheh was formed exactly as Dörtje Elverdink now is, and that it is you who restored her to life. It happened to you, my good Leeuwenhoek, as it did to the awkward servant in the remarkable story of the Three Pomegranates; he freed two maidens from the fruit, without having first assured himself of the means of keeping them in life, and in consequence saw them perish miserably before his eyes. Not you, but *he*, who has escaped from you, whose loss you so deeply feel and lament; he it was who completed the work, which you began so awkwardly.”
 
 ===Chinese===
+
 “佩普施！”驯蚤人喊道，“你脑子还清楚吗？蓟草精泽赫里特开花在遥远的东印度，在那座高崖环抱的美丽山谷里，世上最有智慧的术士们时不常在那里聚齐——这一点，档案保管人林德霍斯特（Lindhorst）最能讲给你听。而你——我是亲眼见过的，你抱着学问、饿着肚子，半死不活地满处跑——竟敢自称是蓟草精泽赫里特？”
 
-“你可真是个明白人，列文虎克！”佩普施笑道，“好吧，随你怎样看我这个人，可你千万别荒唐到连这个也想否认：蓟草精泽赫里特感受到加玛赫甜美气息的那一瞬，他曾在炽烈的爱与情热里开花；他触到沉睡公主的鬓角时，她也在梦里做了爱情的甜梦。蓟草发现水蛭王子，已经太迟了——不然他一眨眼就能用刺把他扎死；可若不是那个蠢精灵忒特尔拿他那笨手笨脚的方子横加阻挠，他本可以靠着曼德拉草根，把公主重新唤回生命。不错，精灵盛怒之下确实把手伸进了盐盒——他出门旅行时，照例像潘塔格吕埃（Pantagruel）一样把盐盒系在腰带上——抓起好好一把朝水蛭王子扔去。可说他这样就结果了王子，纯属捏造。盐统统落进了沼泽，一粒也没有沾着王子；王子是蓟草精泽赫里特用刺杀死的。他报了加玛赫被杀之仇，随后便甘愿就死。公主之所以在花眠中沉睡那么久，全怪那个精灵——偏偏是他，插手了一件与他毫不相干的事；蓟草精倒是早就醒了，因为他们两个的死不过是同一场睡眠，从这场睡眠里他们各自还了魂，只是换了别的形骸。你若以为加玛赫公主生得就跟如今的多尔特耶·埃尔弗丁克一模一样，以为让她还阳的是你，那你这一错，可就把粗疏的大错错到家了。我好心的列文虎克，你的遭遇，同《三颗石榴》（the Three Pomegranates）那个奇特故事里笨手笨脚的仆人一模一样：他把两位少女从果子里放了出来，却没有先弄清楚靠什么让她们活下去，结果眼睁睁看着她们惨死在自己面前。完成这件工程的不是你，而是*他*——那个从你身边逃走、你正为他的失去痛心哀叹的人；你笨手笨脚起了个头，是他替你做完了。
+“你可真是个明白人，列文虎克！”佩普施笑道，“好吧，随你怎样看我这个人，可你千万别荒唐到连这个也想否认：蓟草精泽赫里特感受到加玛赫甜美气息的那一瞬，他曾在炽烈的爱与情热里开花；他触到沉睡公主的鬓角时，她也在梦里做了爱情的甜梦。蓟草发现水蛭王子，已经太迟了——不然他一眨眼就能用刺把他扎死；可若不是那个蠢精灵忒特尔拿他那笨手笨脚的方子横加阻挠，他本可以靠着曼德拉草根，把公主重新唤回生命。不错，精灵盛怒之下确实把手伸进了盐盒——他出门旅行时，照例像潘塔格吕埃（Pantagruel）一样把盐盒系在腰带上——抓起好好一把朝水蛭王子扔去。可说他这样就结果了王子，纯属捏造。盐统统落进了沼泽，一粒也没有沾着王子；王子是蓟草精泽赫里特用刺刺死的。他报了加玛赫被杀之仇，随后便甘愿就死。公主之所以在花眠中沉睡那么久，全怪那个精灵——偏偏是他，插手了一件与他毫不相干的事；蓟草精倒是早就醒了，因为他们两个的死不过是同一场睡眠，从这场睡眠里他们各自还了魂，只是换了别的形骸。你若以为加玛赫公主生得就跟如今的多尔特耶·埃尔弗丁克一模一样，以为让她还阳的是你，那你这一错，可就把粗疏的大错错到家了。我好心的列文虎克，你的遭遇，同《三颗石榴》（the Three Pomegranates）那个奇特故事里笨手笨脚的仆人一模一样：他把两位少女从果子里放了出来，却没有先弄清楚靠什么让她们活下去，结果眼睁睁看着她们惨死在自己面前。完成这件工程的不是你，而是*他*——那个从你身边逃走、你正为他的失去痛心哀叹的人；你笨手笨脚起了个头，是他替你做完了。”
 
 ===Original===
 “Ha!” cried the flea-tamer, quite beside himself, “Ha! ’twas so I suspected! But you, Pepusch, you, to whom I have shown so much kindness, you are my worst enemy: I see it well now. Instead of advising me, instead of assisting me in my misfortunes, you amuse me with all manner of nonsensical stories.”

@@ -28,7 +28,7 @@ She looked at him wistfully and said: “This is a time when loss and disaster b
 She soon reappeared with her shawl cut in two equal parts. One she insisted on folding and putting around him as a Scotsman wears his plaid. “You will need it in the cool night wind,” she said, and then she took his arm in perfect trust, and they started.
 
 ===Chinese===
-她幽幽地凝望着他，说道：“值此丧失与灾难压在每一个人心头的时节，我知道自己理当竭力保持明朗的勇气，忘却一己的忧伤。今日我已勉力为之，藉着上帝的佑助，盼望假以时日终能做到。只是在人前我虽极力装出欢颜，此刻对着您这样一位挚友，或许可以多流露几分真情。去我父亲罹难的地方——会不会太远、太费工夫？他的遗骸想来不可能被人移走。”
+她幽幽地凝望着他，说道：“值此丧失与灾难压在每一个人心头的时节，我知道自己理当竭力保持明朗的勇气，忘却一己的忧伤。今日我已勉力为之，借着上帝的佑助，盼望假以时日终能做到。只是在人前我虽极力装出欢颜，此刻对着您这样一位挚友，或许可以多流露几分真情。去我父亲罹难的地方——会不会太远、太费工夫？他的遗骸想来不可能被人移走。”
 
 “唉，卢多尔夫小姐，”丹尼斯声音极轻柔地说道，“那里已不可能再有看得见的遗骸了。《公祷书》（Prayer Book）上的话在眼下竟字字成真——‘灰归灰’。但我可以带您去那地方，您想去看看也是人之常情。只是您吃得消这番劳顿吗？”
 
@@ -193,8 +193,6 @@ What though all around are only dreary ruins, where the night wind is sighing mo
 眼前那座家园纵然已成荒凉废墟，又有何妨？爱正将两双手的十指紧扣，去建造一座更美轮美奂、更胜往昔的新居——因为那屋宇之中将充盈着唯一能让房子成为家的真谛：爱。
 
 四周纵然尽是凄清断壁，夜风在瓦砾间幽咽悲鸣，又有何妨？爱已将那片荒漠化作了上帝的乐园；倘若爱在人世的凄凉荒原上便有如此伟力，那么到了天国完美无瑕的胜境之中，它的威能又该何等浩瀚无穷呢？
-
----
 
 ===Original===
 Our story is finished.

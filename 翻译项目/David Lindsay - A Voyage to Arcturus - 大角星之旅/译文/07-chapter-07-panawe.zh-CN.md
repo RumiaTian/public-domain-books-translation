@@ -610,12 +610,14 @@ Panawe paused for a moment or two, and then started his narrative in tranquil, m
 ===Original===
 “ ‘I am Muremaker,’ he cried in a scraping voice which shocked my ears. ‘All my life I have sorbed others﻿—now I am sorbed. Nuclamp and I fell out over a woman. Now Nuclamp holds me up like this. While the strength of his will lasts I shall remain suspended; but when he gets tired﻿—and it can’t be long now﻿—I drop into those depths.’
 ===Chinese===
-“‘我是缪尔梅克，’他用一种剐擦耳朵的声音喊道。‘我这一辈子都在吸摄（sorbing）别人——如今轮到我被吸摄了。努克兰普（Nuclamp）和我为一个女人闹翻了。现在努克兰普就这样把我吊着。他的意志之力撑多久，我就这样悬多久；可等他一累——那也不会久了——我就跌进那些深处。’
+
+“‘我是缪尔梅克，’他用一种剐擦耳朵的声音喊道。‘我这一辈子都在吸收（sorbing）别人——如今轮到我被吸收了。努克兰普（Nuclamp）和我为一个女人闹翻了。现在努克兰普就这样把我吊着。他的意志之力撑多久，我就这样悬多久；可等他一累——那也不会久了——我就跌进那些深处。’
 
 ===Original===
 “Had it been another man, I would have tried to save him, but this ogre-like being was too well known to me as one who passed his whole existence in tormenting, murdering, and absorbing others, for the sake of his own delight. I hurried away, and did not pause again that day.
 ===Chinese===
-“若是换了别人，我会设法救他，可这个妖魔般的人物，我太清楚了：他这一生，全在为了自己的快活而折磨、杀害、吸摄别人。我匆匆离去，那一天再没有歇过脚。
+
+“若是换了别人，我会设法救他，可这个妖魔般的人物，我太清楚了：他这一生，全在为了自己的快活而折磨、杀害、吸收别人。我匆匆离去，那一天再没有歇过脚。
 
 ===Original===
 “In Poolingdred I met Joiwind. We walked and talked together for a month, and by that time we found that we loved each other too well to part.”

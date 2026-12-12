@@ -76,7 +76,8 @@ Miss Fanny looked away. “It died down before long, I think,” she said nervou
 “I don’t know,” said Fanny, still averting her troubled eyes. “Things are so changed here, George. The other people you speak of—one hardly knows what’s become of them. Of course not a great many were doing the talking, and they—well, some of them are dead, and some might as well be—you never see them any more—and the rest, whoever they were, are probably so mixed in with the crowds of new people that seem never even to have heard of *us*—and I’m sure we certainly never heard of *them*—and people seem to forget things so soon—they seem to forget anything. You can’t imagine how things have changed here!”
 
 ===Chinese===
-“不，”范妮打断她。“她死了。你走后约莫六个星期，有一天她中风，一下子就死了。我信里没提这件事，因为我不想——我以为——”
+
+“不，”范妮打断他。“她死了。你走后约莫六个星期，有一天她中风，一下子就死了。我信里没提这件事，因为我不想——我以为——”
 
 “那么，*旁的*人还会接着来。*他们*会——”
 
@@ -194,13 +195,14 @@ Miss Fanny grew pink. “But it *must* go right!” she protested. “We saw wit
 The pink of Fanny’s cheeks became deeper. “But isn’t that man going to *do* anything to remedy it? Can’t he try to—”
 
 ===Chinese===
+
 “可你想想我们那次在路上试验，那时我们——”
 
 “那次试验是妙极了，”他承认。“那位发明家一席宏论，说得我们心花怒放，你、我，还有弗兰克·布朗森，一路旋风似的连夜疾驰，那份速度真叫人心惊肉跳。那是一种叫人陶醉的感觉：我们让灯光灌醉了——灯光，还有音乐。那次兜风我们万万不可忘记：凉风吻着我们的脸，道路朝前照亮好几英里。万万不可忘记，我们也永远不会忘记。它的代价——”
 
 “可总得想个办法呀。”
 
-“正是，非想不可！*我*的‘那件事’嘛，看来就是把表落在我叔父家了。幸好，你——”
+“正是，非想不可！*我*的‘那件事’嘛，看来就是把表押进当铺了。幸好，你——”
 
 范妮脸上的红晕更深了。“可那个人就不打算*做*点什么补救补救吗？他不能想法子——”
 

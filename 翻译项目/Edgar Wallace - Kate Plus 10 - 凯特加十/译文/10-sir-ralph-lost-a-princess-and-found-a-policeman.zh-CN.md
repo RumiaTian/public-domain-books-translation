@@ -31,9 +31,10 @@ Sir Ralph Sapson had never before called at Scotland House or showed the slighte
 “She is neither,” said the other, “she is the wife of Prince Dimitri Bacheffski, who is a large landowner in Poland.”
 
 ===Chinese===
+
 “别犯傻。”迈克尔好心地说，“我待你并不周到，我也不是什么好人。丢了东西吗？”
 “我为两件事来找你。”拉尔夫爵士说——他有先绕开场白的习惯，“两件事全不相干，其中一件自然根本不是警察的事——我不过是讨个朋友的主意。你认识巴切夫斯基公主吗？”
-“我不认识什么‘王后殿下’‘公爵夫人殿下’，也不认识哪路‘女大王’——随便她是哪一位。”
+“我不认识什么‘公主殿下’‘郡主殿下’，也不认识哪路‘贵人大驾’——随便她是哪一位。”
 “她哪样都不是。”对方说，“她是季米特里·巴切夫斯基王子的夫人，王子在波兰是个大地主。”
 
 ===Original===

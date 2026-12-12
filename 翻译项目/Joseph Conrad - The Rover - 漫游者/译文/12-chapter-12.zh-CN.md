@@ -112,7 +112,7 @@ He became giddy with virtuous fury. There was enough evidence there for any revo
 As it was he thought that he had said too much. Too much. “Prudence! Caution!” he repeated to himself, gesticulating with both arms. Suddenly he stumbled, and there was an amazing metallic clatter made by something that fell at his feet.
 
 ===Chinese===
-尽管如此，他还是觉得自己话说得太多了。太多了。“小心！谨慎！”他一边暗自念叨，一边两手比划着。忽然他绊了一跤，有什么东西掉在他脚边，发出一阵惊人嘁嚓哐啷的金属响声。
+尽管如此，他还是觉得自己话说得太多了。太多了。“小心！谨慎！”他一边暗自念叨，一边两手比划着。忽然他绊了一跤，有什么东西掉在他脚边，发出一阵惊人的金属哐啷声。
 
 ===Original===
 “They are trying to kill me now,” he thought, shaking with fright. He gave himself up for dead. Profound silence reigned all round. Nothing more happened. He stooped fearfully to look and recognized his own stable fork lying on the ground. He remembered he had left it at noon leaning against the wall. His own foot had made it fall. He threw himself upon it greedily. “Here’s what I need,” he muttered feverishly. “I suppose that by now the lieutenant would think I am gone to bed.”
@@ -400,7 +400,7 @@ The report of a gun from seaward cut his breath short as he lay there meditating
 In fact those two guns had proceeded from the *Amelia*. After passing beyond Cape Esterel, Captain Vincent dropped an anchor underfoot off the beach just as Peyrol had surmised he would do. From about six o’clock till nine the *Amelia* lay there with her unfurled sails hanging in the gear. Just before the moon rose the captain came up on deck and after a short conference with his first lieutenant, directed the master to get the ship under way and put her head again for the Petite Passe. Then he went below, and presently word was passed on deck that the captain wanted Mr. Bolt. When the master’s mate appeared in his cabin, Captain Vincent motioned him to a chair.
 
 ===Chinese===
-事实上，那两声炮响是从阿米莉亚号（*Amelia*）上发出来的。越过埃斯泰雷尔角之后，文森特舰长正如佩罗尔所料想的那样，在海滩外头于船首抛下了一枚锚。从大约六点钟到九点，阿米莉亚号就停在那儿，展开的帆挂在索具上耷拉着。月亮升起之前，舰长来到甲板上，跟大副简短商议了几句之后，便吩咐舵手长起锚开船，把船头重新对准小水道（Petite Passe）。随后他下了舱，不一会儿，甲板上便传下话来，说舰长要见博尔特先生（Bolt）。待那位准尉走进他的舱房，文森特舰长示意他坐下。
+事实上，那两声炮响是从阿米莉亚号（*Amelia*）上发出来的。越过埃斯泰雷尔角之后，文森特舰长正如佩罗尔所料想的那样，在海滩外头于船首抛下了一枚锚。从大约六点钟到九点，阿米莉亚号就停在那儿，展开的帆挂在索具上耷拉着。月亮升起之前，舰长来到甲板上，跟大副简短商议了几句之后，便吩咐航海长起锚开船，把船头重新对准小海峡（Petite Passe）。随后他下了舱，不一会儿，甲板上便传下话来，说舰长要见博尔特先生（Bolt）。待那位大副候补走进他的舱房，文森特舰长示意他坐下。
 
 ===Original===
 “I don’t think I ought to have listened to you,” he said. “Still, the idea was fascinating, but how it would strike other people it is hard to say. The losing of our man is the worst feature. I have an idea that we might recover him. He may have been captured by the peasants or have met with an accident. It’s unbearable to think of him lying at the foot of some rock with a broken leg. I have ordered the first and second cutters to be manned, and I propose that you should take command of them and enter the cove and, if necessary, advance a little inland to investigate. As far as we know there have never been any troops on that peninsula. The first thing you will do is to examine the coast.”

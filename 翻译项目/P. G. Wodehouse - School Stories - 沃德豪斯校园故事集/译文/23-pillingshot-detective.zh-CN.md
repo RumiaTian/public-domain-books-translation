@@ -772,6 +772,7 @@ Pillingshot smiled faintly.
 “Sh—h—h!” said Pillingshot, and glided out of the room.
 
 ===Chinese===
+
 皮林肖特淡淡一笑。
 
 「这一带共有十八种不同的泥巴，」他屈尊俯就地说道。「这一种，是学舍前院花坛里的泥。」
@@ -779,8 +780,6 @@ Pillingshot smiled faintly.
 「嗯？那又如何？」
 
 「嘘——！」皮林肖特说罢，飘然出了房门。
-
----
 
 ===Original===
 “Well?” asked Scott next day. “Clues pouring in all right?”

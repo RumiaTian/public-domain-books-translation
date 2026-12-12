@@ -44,7 +44,7 @@ A girl is sometimes affianced at the early age of from six to eight years, and t
 ===Chinese===
 倘若一个女子情愿终身不嫁，倘若一个寡妇始终忠于亡夫之念，她死后便要享极盛大的祭奠！并为她建起巍峨的牌坊！走遍中国，处处都能见到这些为节妇贞女所立的牌坊。倘若其家资不足以独自建此牌坊，便由众人捐资，亲戚无不解囊，乃至那贞节女子所居之村庄、之乡里百姓，也每每请求允许他们出一份力，共襄此举，以志纪念。这些牌坊或石或木，雕琢繁复，有时还饰以精绝的雕刻：神异的瑞兽、花卉，以及成千上万只各色飞禽（这后一种花样，象征亡魂所获的不朽）。牌坊的额枋之上，深深地刻进石里或木里、或贴金、或涂上鲜亮的朱漆，闪耀着那受表章的贞女或节妇的姓名；牌坊两侧则镌刻着她一生贞烈事迹的记述。
 
-女子有时自六至八岁便订了亲，那订亲之人从此便被称作她的丈夫。倘若他在迎娶之前去世（新娘从无不早于十六岁出嫁之理），她便被视为「寡妇」，从此须过着隐居的日子。她永不能再嫁他人。她可以抱养一个儿子，唤她「母亲」；但她永不能再指望自己享受天伦之乐——若想如此，便要招致她所敬重的所有人的唾骂。亡夫死后头三年，她身着深重的孝服，其后则服轻孝；她再不能穿上喜庆的红、欢悦的绿，或任何别的颜色，只可着青色或紫色——即所谓轻孝之服。
+女子有时自六至八岁便订了亲，那订亲之人从此便被称作她的丈夫。倘若他在迎娶之前去世（新娘从不早于十六岁出嫁），她便被视为「寡妇」，从此须过着隐居的日子。她永不能再嫁他人。她可以抱养一个儿子，唤她「母亲」；但她永不能再指望自己享受天伦之乐——若想如此，便要招致她所敬重的所有人的唾骂。亡夫死后头三年，她身着深重的孝服，其后则服轻孝；她再不能穿上喜庆的红、欢悦的绿，或任何别的颜色，只可着青色或紫色——即所谓轻孝之服。
 
 ===Original===
 The Northern Chinese and the Manchu ladies use a great deal of paint and powder on their faces; but a widow can never add one artificial iota to the rose of her cheek, to the cherry of her lips, or the lily of her brow. She can nevermore use paint or powder. In most instances the Chinese ladies are but the prettier for this, for they have beautiful skins, and the use of powder and paint is carried to such an excess as to be quite unnatural.

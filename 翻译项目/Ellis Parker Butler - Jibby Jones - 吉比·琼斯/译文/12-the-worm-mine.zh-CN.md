@@ -1,28 +1,28 @@
-## XII The Worm Mine / 蚯蚓矿
+## XII The Worm Mine / 第十二章 蚯蚓矿
 
 ===Original===
 The next morning we all went down to the shaft-house, which was the old shack near Mosquito Hollow, and set to work in the worm mine. Jibby’s idea was that we should mine some first-class worms and then set a trotline in the river and bait it with the worms, and twice a day we would “run” the trotline and get the fish. Then we would sell the fish to our folks and to the other families on our island. And, every day when we were not running the trotline, we would be catching fish with poles, and we would sell those fish, too. And before the summer was over, we would, maybe, have enough money to have Wampus’s motorboat mended.
 
 ===Chinese===
-第二天一早，我们都去了矿井工棚——就是蚊子洼（Mosquito Hollow）附近那座旧棚屋——在蚯蚓矿里干起活来。吉比的主意是，我们先开采些一流蚯蚓，然后在河里拉条延绳，用蚯蚓做饵，一天收两次绳，拿鱼上来。然后把鱼卖给家里人和岛上的别家。不收绳的日子，我们就用竿子钓鱼，也卖。等夏天过完，说不定就能攒够钱修好旺普斯（Wampus）的汽艇了。
+第二天一早，我们都去了矿井工棚——就是蚊子洼附近那座旧棚屋——在蚯蚓矿里干起活来。吉比的主意是，我们先开采些一流蚯蚓，然后在河里拉条延绳，用蚯蚓做饵，一天收两次绳，拿鱼上来。然后把鱼卖给家里人和岛上的别家。不收绳的日子，我们就用竿子钓鱼，也卖。等夏天过完，说不定就能攒够钱修好旺普斯的摩托艇了。
 
 ===Original===
 Well, I don’t know how that would have worked out, because we did not raise the money that way. We got it by solving the mystery of the stolen cider that we had heard the Rat talking to the Tough Customer about. But the credit belongs to Jibby Jones﻿—I guess you will see that.
 
 ===Chinese===
-唉，不知道那法子行不行得通，因为我们没靠这个挣钱。钱是后来破了偷苹果酒那桩案子挣来的，就是我们听老鼠（the Rat）跟凶汉（the Tough Customer）谈的那事。不过功劳该归吉比·琼斯（Jibby Jones）——你们往后就明白了。
+唉，不知道那法子行不行得通，因为我们没靠这个挣钱。钱是后来破了偷苹果酒那桩案子挣来的，就是我们听耗子跟凶汉谈的那事。不过功劳该归吉比·琼斯——你们往后就明白了。
 
 ===Original===
 It was Skippy Root’s father that offered the reward, because the barrels were his barrels. They had been stolen from his wholesale grocery house down in Riverbank.
 
 ===Chinese===
-悬赏是斯基皮·鲁特（Skippy Root）他爹出的，因为桶是他家的。是从里弗班克（Riverbank）他家的批发杂货铺偷走的。
+悬赏是斯基皮·鲁特他爹出的，因为桶是他家的。是从里弗班克他家的批发杂货铺偷走的。
 
 ===Original===
 The reward was twenty-five dollars, and there was something funny about the whole business, and my father and Mr. Root and Mr. Smale, and Tad’s father and Mr. Jones knew the joke and laughed about it a lot up on Birch Island where we were spending the summer, but they did not tell us or anybody. The notice in the paper only said, “$25 Reward for information leading to the recovery of five barrels stolen from the Root Wholesale Grocery,” or something like that. But I’ll tell you what the joke was. We found out later on.
 
 ===Chinese===
-悬赏二十五块，整件事有点滑稽，我爸、鲁特先生、斯梅尔先生、塔德（Tad）他爹，还有琼斯先生都知道这笑话，在桦树岛（Birch Island）我们度夏的地方笑了好一阵子，但没告诉我们，也没告诉别人。报纸上只登了“悬赏二十五美元，奖励提供线索追回根氏批发杂货铺被盗五桶货物者”，大概就这意思。不过我来告诉你们这笑话是什么。我们后来才知道。
+悬赏二十五美元，整件事有点滑稽，我爸、鲁特先生、斯梅尔先生、塔德他爹，还有琼斯先生都知道这笑话，在桦树岛我们度夏的地方笑了好一阵子，但没告诉我们，也没告诉别人。报纸上只登了“悬赏二十五美元，奖励提供线索追回鲁特批发杂货铺被盗五桶货物者”，大概就这意思。不过我来告诉你们这笑话是什么。我们后来才知道。
 
 ===Original===
 One of the things Mr. Root sold in his wholesale grocery was cider﻿—sweet cider﻿—and he sold it by the barrel, but he had five barrels of sweet cider that turned hard while it was in his grocery cellar, and it was against the law to sell hard cider or to have it around, so he thought he had better get rid of it. He didn’t want to go to jail. Nobody does, I guess.
@@ -106,7 +106,7 @@ Almost as soon as we began to run the tunnel out toward Mosquito Hollow, we stru
 “That’s enough,” Jibby said. “We’ll quit now and put up a sign on the shack﻿—‘Five Friends’ Worm Mine. Keep Out!’﻿—and not mine any more until we need more worms.”
 
 ===Chinese===
-“够了，”吉比说。“今天就收工，在棚屋上钉块牌子——‘五伙伴蚯蚓矿（Five Friends’ Worm Mine）。闲人免进！’——等需要更多蚯蚓再挖。”
+“够了，”吉比说。“今天就收工，在棚屋上钉块牌子——‘五友虫矿。闲人免进！’——等需要更多蚯蚓再挖。”
 
 ===Original===
 I didn’t like that idea; none of us did. Mining worms was more fun than fishing or anything else, and we all hated to stop, but it was Wampus who thought of the big idea.
@@ -130,7 +130,7 @@ It was, and we all said so.
 “All right, then,” Wampus said, “now is the time to mine worms. Now is the time everybody will be glad to buy worms. Now is the time when we have the only worm mine in existence, but in a week or so somebody will hear of the Five Friends’ Worm Mine and start another worm mine somewhere, and then there will be more and more worm mines started and everybody will be selling worms.”
 
 ===Chinese===
-“那好，”旺普斯说，“现在正是挖蚯蚓的好时候。现在正是大家乐意买蚯蚓的时候。现在咱们有世上独一份的蚯蚓矿，可过个把星期，就会有人听说五伙伴蚯蚓矿，在别的地方也开个蚯蚓矿，接着就会有越来越多的蚯蚓矿开起来，人人都卖蚯蚓了。”
+“那好，”旺普斯说，“现在正是挖蚯蚓的好时候。现在正是大家乐意买蚯蚓的时候。现在咱们有世上独一份的蚯蚓矿，可过个把星期，就会有人听说五友虫矿，在别的地方也开个蚯蚓矿，接着就会有越来越多的蚯蚓矿开起来，人人都卖蚯蚓了。”
 
 ===Original===
 “Selling them?” said Skippy.
@@ -142,13 +142,13 @@ It was, and we all said so.
 “Sure!” Wampus said. “I said ‘selling them’ and I mean ‘selling them.’ Why, right here on Birch Island, we can sell a can of worms a day to every family on the island. How many? Twenty families? And some will need two cans. Say twenty-four cans a day. And, leaving out Sundays, there are about sixty-five days that the families are up here﻿—that makes one hundred and thirty dozen cans of worms for the season. If we only got ten cents a can, that would be one hundred and fifty-six dollars.”
 
 ===Chinese===
-“当然！”旺普斯说。“我说‘卖蚯蚓’就是‘卖蚯蚓’。就说桦树岛上，咱们一天能卖给每家一罐蚯蚓。多少家？二十家？有的还得要两罐。算二十四罐一天。不算礼拜天，这儿的人大概住六十五天——那就是一百三十六打罐装蚯蚓。一罐只要卖十毛，就是一百五十六块。”
+“当然！”旺普斯说。“我说‘卖蚯蚓’就是‘卖蚯蚓’。就说桦树岛上，咱们一天能卖给每家一罐蚯蚓。多少家？二十家？有的还得要两罐。算二十四罐一天。不算礼拜天，这儿的人大概住六十五天——那就是一百三十打罐装蚯蚓。一罐只要卖一毛，就是一百五十六块。”
 
 ===Original===
 “Ten cents a can for worms like these!” exclaimed Tad, holding up a big one. “They are worth a cent apiece! If we put one hundred in a can we ought to get a dollar a can.”
 
 ===Chinese===
-“一罐才十毛，卖这么好的蚯蚓！”塔德举起一条大的，叫了起来。“这蚯蚓值一分钱一条！一罐装一百条，该卖一块钱一罐。”
+“一罐才一毛，卖这么好的蚯蚓！”塔德举起一条大的，叫了起来。“这蚯蚓值一分钱一条！一罐装一百条，该卖一块钱一罐。”
 
 ===Original===
 “That would be one thousand and fifty-six dollars, then,” Wampus said. “And only for what we sell on this island. Oh, boy! And think of how many people go fishing from town who don’t spend the summer on this island﻿—hundreds!”
@@ -161,12 +161,6 @@ It was, and we all said so.
 
 ===Chinese===
 “镇上？”斯基皮喊道。“干嘛光说镇上？沿密西西比河上下！全美国，到处！对了，欧洲、亚洲、非洲、澳洲、南美洲的人都钓鱼，不是吗？咱们要是卖蚯蚓的话……”
-
-===Original===
-“I put one hundred in a can we ought to get a dollar a can.”
-
-===Chinese===
-“一罐装一百条，该卖一块钱一罐。”
 
 ===Original===
 “Canned ones,” I said, “packed in cans with holes in the lids, like pepper-boxes, so the worms can breathe.”
@@ -202,7 +196,7 @@ We were all getting excited﻿—all except Jibby Jones. All Jibby said was:
 “And with letters stamped on it,” said Skippy. “It ought to be stamped ‘Five Friends’ Mine﻿—Best Quality Fishing Worms﻿—Riverbank, Iowa.’ ”
 
 ===Chinese===
-“还得压印上字，”斯基皮说。“应该压印‘五伙伴矿——特级钓饵蚯蚓——爱荷华州里弗班克’。”
+“还得压印上字，”斯基皮说。“应该压印‘五友矿——特级钓饵蚯蚓——艾奥瓦州里弗班克’。”
 
 ===Original===
 “Yes,” said Wampus, “when they were our best quality, but you don’t think we are going to throw away all the medium and small worms we get out of the mine, do you? No, sir! We’ll have three grades﻿—Best Quality, Prime Quality, and Family Quality. They will be one dollar a can, seventy-five cents a can, and fifty cents a can.”
@@ -220,7 +214,7 @@ We were all getting excited﻿—all except Jibby Jones. All Jibby said was:
 “And except the pails of bulk worms, assorted,” said Skippy. “We’ve got to have some put up that way, and maybe some in kegs and some in barrels, for general stores in the places where they don’t catch anything but goggle-eyes and mudcats. These would be the cheapest we would sell. They would be for stores where boys would come in with their own old rusty tomato cans and say, ‘Say, mister, gimme two cents’ worth of fishing worms.’ ”
 
 ===Chinese===
-“还有散装蚯蚓桶除外，”斯基皮说。“总得有些那样包装的，可能还有桶装的、大桶装的，卖给那些除了翻车鱼和鲶鱼什么也钓不着的地方的杂货铺。那是咱们最便宜的货。卖给那种铺子，男孩们拿着自家生锈的番茄罐头进去说：‘老板，给我两分钱的蚯蚓。’”
+“还有散装蚯蚓桶除外，”斯基皮说。“总得有些那样包装的，可能还有桶装的、大桶装的，卖给那些除了大耳鲈和泥鲶什么也钓不着的地方的杂货铺。那是咱们最便宜的货。卖给那种铺子，男孩们拿着自家生锈的番茄罐头进去说：‘老板，给我两分钱的蚯蚓。’”
 
 ===Original===
 Well, we went on planning about the worm mine that way for two or three days and we kept right on digging the tunnel out under Mosquito Hollow and timbering it up. Here and there we ran into sand, which has no worms in it, and then we shifted the direction of the tunnel a little. Jibby said the proper way was to follow the worm-veins wherever they went.

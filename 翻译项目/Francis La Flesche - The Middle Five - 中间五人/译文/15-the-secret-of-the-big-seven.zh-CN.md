@@ -82,13 +82,14 @@ There was a pause, and we all waited in suspense. Just then the wind rattled the
 “The Word of Command is before you two,” continued Aleck, “the Leader;” “and it is, that soon after Graybeard has gone to bed you are to go to the village and enter the house of Haeʻ-sha-ra-gae, where you will see a woman making pemmican. You will say to her, ‘Woman! we are the commanded and the bearers of the word of Command. Of you we demand a bag of pemmican. Give willingly, and you shall go beyond the four hills of life without stumbling; there shall be no weariness in the pathway of life to hinder your feet, and your grandchildren shall be many and their succession endless!’ Fail not in your mission. Your way out of the house shall be through one of the windows in our dormitory, and by a rope.”
 
 ===Chinese===
+
 “到！”乔治用英语应声答道，就像应灰胡子的点名。男孩们中间漾起一阵强忍的笑。亚历克，我毫不怀疑，正在肚子里乐呢。
 
 “埃德温！”头领用同样的调子接着点。
 
 “啊嗬！”埃德温应道，学着大人才有的、郑重其事的武士腔。
 
-“号令降临你们二人面前，”亚历克接着说，“内容是：灰胡子睡下之后不久，你们要进村，走进 Haeʻsha-ra-gae 的家，会看见一个女人在做干肉饼。你们对她说：‘女人！我们是奉命者，是号令的传递者。我们向你讨一袋干肉饼。甘愿地给吧，你便可以走过人生的四座山冈而不绊跌；人生之路再没有困顿拦你的脚，你的孙辈将多不胜数、代代无穷！’切勿误了使命。你们出屋的路，要走我们宿舍的一扇窗，用一根绳。”
+“号令降临你们二人面前，”亚历克接着说，“内容是：灰胡子睡下之后不久，你们要进村，走进 Haeʻ-sha-ra-gae 的家，会看见一个女人在做干肉饼。你们对她说：‘女人！我们是奉命者，是号令的传递者。我们向你讨一袋干肉饼。甘愿地给吧，你便可以走过人生的四座山冈而不绊跌；人生之路再没有困顿拦你的脚，你的孙辈将多不胜数、代代无穷！’切勿误了使命。你们出屋的路，要走我们宿舍的一扇窗，用一根绳。”
 
 ===Original===
 “It is bedtime, boys, come right up,” called Graybeard, from the head of the stairs. “See that the large doors are bolted.”

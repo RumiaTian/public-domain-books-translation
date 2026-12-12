@@ -130,7 +130,8 @@ The man’s face testified to the fact that Walter’s shot had hit the mark, bu
 “It is just as you feared,” Walter said, when he reached Ravenspur’s side. “A respectably-dressed man came here half an hour ago and left a letter for Vera, which was to be delivered to her when she was alone. The thing was done, and that is how the mischief began. I feel quite sure that I am right, and that that letter came, or purported to come, from Vera’s mother. The poor child would naturally go off, thinking no evil. You may depend upon it that that scoundrel Silva is at the bottom of it all. He cannot strike you in one way, so he has made up his mind to deal the blow in another direction. There is no time to be lost.”
 
 ===Chinese===
-“事情正像你担心的那样，”沃尔回到拉文斯珀身边时说道，“半个钟头前，来了个衣冠体面的男人，留下一封给薇拉的信，指明要等她独处时交到她手上。事情就这么办成了，祸根也就由此种下。我敢说我的判断错不了：那封信出自薇拉的母亲，或者至少是假托她母亲之名。可怜的孩子自然想不到其中有诈，就这么走掉了。你尽管相信，这一切的根子都在那个恶棍西尔瓦身上。他从一条路上伤不着你，便打定主意从另一条路下手。片刻也耽搁不得了。”
+
+“事情正像你担心的那样，”沃尔特回到拉文斯珀身边时说道，“半个钟头前，来了个衣冠体面的男人，留下一封给薇拉的信，指明要等她独处时交到她手上。事情就这么办成了，祸根也就由此种下。我敢说我的判断错不了：那封信出自薇拉的母亲，或者至少是假托她母亲之名。可怜的孩子自然想不到其中有诈，就这么走掉了。你尽管相信，这一切的根子都在那个恶棍西尔瓦身上。他从一条路上伤不着你，便打定主意从另一条路下手。片刻也耽搁不得了。”
 
 ===Original===
 “But how on earth did they find out our plans?” Ravenspur groaned. “All the servants are to be trusted.”

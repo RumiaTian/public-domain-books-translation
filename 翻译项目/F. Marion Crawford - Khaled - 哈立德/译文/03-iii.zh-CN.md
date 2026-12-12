@@ -140,13 +140,14 @@ Finding himself confronted by such an amazing question, Khaled was silent, and t
 A certain wit has also said that although it be impossible for any man to explain the nature of love to many persons at the same time, he generally finds it easy to make his explanations to one person only. But this is a mere quibbling jest and not deserving of any attention.
 
 ===Chinese===
+
 “不过，”她末了补了一句，“这也是安拉的旨意，不然我不会挑中你。”
 
 “可是，”他说，这最后几句话让他稍稍鼓起勇气，“这选择里多少总也有几分爱吧。”
 
 “我怎么说得清！”她轻笑一声，“爱是什么？”
 
-面对这样一个惊人的问题，哈立德沉默了，又握住她的手。因为虽然古往今来许多人问过爱是什么，却从没有人能用言语给出令发问者满意的回答，须知这答案与言语的缘分，并不比爱情本身更多——这层道理，某位洞悉人心的智者早已说得很透。他说，倘若一个爱着女人的男人，或一个爱着男人的女人，能用言语说清他或她之所以爱的确切缘由，那么爱情本身便可诉诸定义；但既然从无一人做到过，我便推断：爱得最深的人，自己也不知道爱由何构成﻿——旁人就更无从知晓，所以下定义是不可能的，谁也不必浪费时间去找它。
+面对这样一个惊人的问题，哈立德沉默了，又握住她的手。因为虽然古往今来许多人问过爱是什么，却从没有人能用言语给出令发问者满意的回答，须知这答案与言语的缘分，并不比爱情本身更多——这层道理，某位洞悉人心的智者早已说得很透。他说，倘若一个爱着女人的男人，或一个爱着男人的女人，能用言语说清他或她之所以爱的确切缘由，那么爱情本身便可诉诸定义；但既然从无一人做到过，我便推断：爱得最深的人，自己也不知道爱由何构成——旁人就更无从知晓，所以下定义是不可能的，谁也不必浪费时间去找它。
 
 还有一位俏皮人也说过：一个人虽无法同时向许多人解释爱的本性，向单独一个人解释却往往容易。不过这不过是强词夺理的笑话，不值一顾。
 
@@ -184,6 +185,7 @@ But again Khaled was silent, debating whether he should tell her the truth, how 
 “You mean, perhaps, that a woman is too weak to love so well,” she suggested. “And you think, perhaps, that we are weak because we sit all our lives upon the carpets in the harem eating sweetmeats, and listening to singing girls and to old women who tell us tales of long ago. Yet there have been strong women too﻿—as strong as men. Kenda, who tore out the heart of Kamsa﻿—was she weak?”
 
 ===Chinese===
+
 “可我怎么知道那是什么？”泽霍瓦问，一面把腕上光滑的金镯子往臂上捋，又任它们滑回腕间，叮叮当当响得像驼铃。
 
 “你若爱我，自然就知道了，”哈立德答道，“因为到那时，你或许能感受到我所感受的十分之一。”
@@ -192,7 +194,7 @@ But again Khaled was silent, debating whether he should tell her the truth, how 
 
 “因为世上没有一个女子能像我爱你这样爱，泽霍瓦。”
 
-“你也许是说，女子太弱，爱不了那么深，”她接口道，“你也许还想，我们弱，是因为我们一辈子坐在后宫的地毯上吃甜食，听歌女唱歌，听老太婆讲古时候的故事。可历史上也有过刚强的女子﻿——跟男人一样刚强。肯达（Kenda）挖出卡姆萨（Kamsa）的心——她弱吗？”
+“你也许是说，女子太弱，爱不了那么深，”她接口道，“你也许还想，我们弱，是因为我们一辈子坐在后宫的地毯上吃甜食，听歌女唱歌，听老太婆讲古时候的故事。可历史上也有过刚强的女子——跟男人一样刚强。肯达（Kenda）挖出卡姆萨（Kamsa）的心——她弱吗？”
 
 ===Original===
 “Women are stronger to hate than to love,” said Khaled.
@@ -206,6 +208,7 @@ But again Khaled was silent, debating whether he should tell her the truth, how 
 “Yet love is beauty,” Khaled answered. “For Kadijah was lovely in the eyes of the Prophet, upon whom be peace, because she loved him, though she was a widow and old.”
 
 ===Chinese===
+
 “女子恨起来强，爱起来弱。”哈立德说。
 
 “可男人会在对女人的爱里忘掉他的恨，也忘掉他的力量，”泽霍瓦笑道，“我宁可你根本不爱我，也不愿你在上阵的那天忘了刚强。因为我嫁你，是要你领我的人民去打仗，把战利品带回家来。”
@@ -214,7 +217,7 @@ But again Khaled was silent, debating whether he should tell her the truth, how 
 
 “那时我为什么要比现在更爱你？打仗与爱有什么相干？我再问一遍：我爱不爱你，与你何干？我不是你的妻、你不是我的主吗？你口口声声说的这个爱，究竟是什么？是你能穿的一件华服？是能缀在你头巾上的一颗宝石？是能铺在你屋里的一张地毯？是一窖黄金、一座龙涎香山、一斗阿曼（Oman）珍珠？你为什么非要它不可？难道我不够美吗？难道爱是让头发鲜亮的指甲花，是让眼睛变黑的眼墨（kohl），是让脸蛋光洁的杏仁煮蛋？这些东西我都有，还有埃及的香膏、叙利亚的香水；我若美得还不足以取悦你，那是安拉的旨意，爱也不会让我更美。”
 
-“可爱就是美，”哈立德答道，“因为赫蒂彻（Kadijah）虽是寡妇，又已年老，却在先知﻿——愿他平安——眼里可爱，就因为她爱他。”
+“可爱就是美，”哈立德答道，“因为赫蒂彻（Kadijah）虽是寡妇，又已年老，却在先知——愿他平安——眼里可爱，就因为她爱他。”
 
 ===Original===
 “Am I a widow? Am I old?” asked Zehowah with some indignation. “Do I need the imaginary cosmetic you call love to smooth my wrinkles, to lighten my eyes, or to make my teeth white?”

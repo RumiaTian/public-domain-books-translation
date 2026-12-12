@@ -34,11 +34,12 @@ Cicely, as if impelled by an unseen force, slowly turned and followed Marie’s 
 
 What they saw was Madeleine Van Norman, seated in a chair at the library table. Her right arm was on the table, and her head, which had fallen to one side, was supported by her right shoulder. Her eyes were partly closed, and her lips were parted, and the position of the rigid figure left no need for further evidence that this was not a natural sleep.
 ===Chinese===
+
 有那么一瞬，西塞莉直勾勾地瞪着这个男人。两人四目相接，目光仿佛凝在了一处，都一动不动地站着，如中了定身咒一般。
 
 这一僵局被玛丽打破了——这位马德琳的法国贴身女仆披着一件匆匆套上的晨衣，一路奔下楼来。
 
-“Mon Dieu!”她叫道，“Ou est Mademoiselle?”
+“Mon Dieu！（天哪！）”她叫道，“Où est Mademoiselle？（小姐在哪儿？）”
 
 卡尔顿猛然一惊，从西塞莉身上转过脸来，脸上仍是那副茫然的神情，朝书房宽敞的门口摆了摆手，示意玛丽过去。那姑娘朝门槛才跨出一步，便一声尖叫，顿住脚，再也不敢向前。
 
@@ -213,6 +214,7 @@ Miss Morton handed the paper to the housekeeper without a word, while the doctor
 
 “I did,” said Schuyler Carleton, stepping forward. His face was almost as white as the dead girl’s, and he was scarcely able to make his voice heard. “I came in with a latchkey, and found her here, just as you see her now.”
 ===Chinese===
+
 “让我瞧瞧，”马卡姆太太说，语气坚决，却又不免带着怯意。“比起一位外人来，我总该比谁都更熟悉马德琳的字迹。”
 
 莫顿小姐一言不发，把纸条递给管家；医生等在一旁，暗自纳罕，这两位妇人之间怎么仿佛如此隔膜不睦。
@@ -221,7 +223,7 @@ Miss Morton handed the paper to the housekeeper without a word, while the doctor
 
 “那么我想，她是自杀的了，可怜的姑娘，”医生说。“她想必真是绝望到了极点，因为能把钢刃刺得这样深，那用力是相当猛的。是谁最先在这里发现她的？”
 
-“是我，”斯凯勒·卡尔顿应道，跨步上前。他的脸色几乎同那死去的姑娘一样惨白，勉强才把声音发出来。“我用自备的钥匙开了门进来，就发现她在这儿，正像您现在看到的这样。”
+“是我，”斯凯勒·卡尔顿应道，跨步上前。他的脸色几乎同那死去的姑娘一样惨白，勉强才把声音发出来。“我用弹簧锁钥匙开了门进来，就发现她在这儿，正像您现在看到的这样。”
 
 ===Original===
 As Carleton spoke Cicely Dupuy stared at him with that curious expression that seemed to show something more than grief and horror. Her emotional bewilderment was not surprising in view of the awful situation, but her look was a strange one, and for some reason it greatly disconcerted the man.

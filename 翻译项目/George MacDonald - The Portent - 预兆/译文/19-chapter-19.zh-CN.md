@@ -6,9 +6,10 @@ The fog cleared off; and, as the hills began to throw long, lazy shadows, their 
 I lingered on the way. All the old places demanded my notice. They seemed to say, "Here we are—waiting for you." Many a tuft of harebells drew me towards the roadside, to look at them and their children, the blue butterflies, hovering over them; and I stopped to gaze at many a wild rosebush, with a sunset of its own roses. The sun had set to me, before I had completed half the distance. But there was a long twilight, and I knew the road well.
 
 ===Chinese===
+
 雾散了；当群山开始投下长长的、慵懒的影子——那是它们隔着宽阔山谷所能给出的唯一拥抱——我便跨上马，启程赶那几英里的路，去往我那位老相识的住处。
 
-我一路流连。所有旧时熟稔的所在，都似在唤我驻足。它们仿佛在说：「我们在这儿——正等着你呢。」一簇簇风铃草把我引到路旁，去看它们，看它们的孩儿——那在花上翩翩盘旋的蓝蝴蝶；我又屡屡驻足，凝望一丛丛野蔷薇，每一丛都仿佛自有一抹由它满树蔷薇映成的夕照。我还没走完一半路程，太阳在我这儿便已落了山。好在暮色尚长，而这条路我又熟稔于心。
+我一路流连。所有旧时熟稔的所在，都似在唤我驻足。它们仿佛在说：“我们在这儿——正等着你呢。”一簇簇风铃草把我引到路旁，去看它们，看它们的孩儿——那在花上翩翩盘旋的蓝蝴蝶；我又屡屡驻足，凝望一丛丛野蔷薇，每一丛都仿佛自有一抹由它满树蔷薇映成的夕照。我还没走完一半路程，太阳在我这儿便已落了山。好在暮色尚长，而这条路我又熟稔于心。
 
 ===Original===
 My horse was an excellent walker, and I let him walk on, with the reins on his neck; while I, lost in a dream of the past, was singing a song of my own making, with which I often comforted my longing by giving it voice.

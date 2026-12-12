@@ -1,4 +1,4 @@
-## I The Plan of the Parliament of Erl / 一 厄尔议会的图谋
+## I The Plan of the Parliament of Erl / 一 厄尔议会的谋划
 
 ===Original===
 In their ruddy jackets of leather that reached to their knees the men of Erl appeared before their lord, the stately white-haired man in his long red room. He leaned in his carven chair and heard their spokesman.
@@ -16,7 +16,7 @@ And thus their spokesman said.
 
 那代言人便如是说道。
 
-「七百年来，贵族的历代首领治理有方，恩泽不衰；其功业为那些二三流的游吟诗人所铭记，至今仍在那叮当作响的浅歌小曲中流传不息。然而世代如流水般逝去，再无新鲜之事。」
+「七百年来，您这一族的历代首领治理有方，恩泽不衰；其功业为那些二三流的游吟诗人所铭记，至今仍在那叮当作响的浅歌小曲中流传不息。然而世代如流水般逝去，再无新鲜之事。」
 
 「尔等想要什么？」领主问。
 
@@ -52,7 +52,7 @@ And very soon the young man stood before him, in that same carven chair from whi
 ===Chinese===
 他说：「去罢——趁我这残年未尽，须得即刻动身。自此向东，越过我们所知的原野，直抵那分明属于精灵国的疆土；再越过那条以暮色铸成的边界，去到那座唯歌谣中方有传唱的宫殿。」
 
-年轻人阿尔韦里克（Alveric）说：「那地方离此甚远。」
+年轻人阿尔韦里克说：「那地方离此甚远。」
 
 「不错，」他答道，「是很远。」
 
@@ -80,7 +80,7 @@ She was a princess of the magic line. The gods had sent their shadows to her chr
 “My people demand a magic lord to rule over them. They have chosen foolishly,” the old lord said, “and only the Dark Ones that show not their faces know all that this will bring: but we, who see not, follow the ancient custom and do what our people in their parliament say. It may be some spirit of wisdom they have not known may save them even yet. Go then with your face turned towards that light that beats from fairyland, and that faintly illumines the dusk between sunset and early stars, and this shall guide you till you come to the frontier and have passed the fields we know.”
 
 ===Chinese===
-年轻人想起了她的美貌，与那顶冰之王冠，想起了古传符文中所说她身上那股至甘至美。野山上长着细小的草莓，黄昏时分、初星之下，便有人歌咏她；倘若循声去寻那歌者，却空无一人。有时，只是将她的名字轻而又轻地一遍遍低唱。她的名字叫莉拉泽尔（Lirazel）。
+年轻人想起了她的美貌，与那顶冰之王冠，想起了古传符文中所说她身上那股至甘至美。野山上长着细小的草莓，黄昏时分、初星之下，便有人歌咏她；倘若循声去寻那歌者，却空无一人。有时，只是将她的名字轻而又轻地一遍遍低唱。她的名字叫莉拉泽尔。
 
 她是魔法一族的公主。诸神曾遣他们的阴影去赴她的洗礼；精灵们本也想去，却在他们那沾满露珠的田野上，望见诸神投下的一道道幽长、黝暗、移动的阴影，心生畏惧，于是便藏身于一簇簇淡粉色的银莲花间，从那里为莉拉泽尔祈福。
 
@@ -98,7 +98,7 @@ Near the Castle of Erl there lived a lonely witch, on high land near the thunder
 
 年轻人接了过来，虽然他心里明白，这样的剑并不能助他成事。
 
-厄尔城堡（the Castle of Erl）附近住着一位孤身的女巫，居于高处、临近雷霆之地——夏日里，雷声常沿着群山隆隆滚过。她独自栖身在一间狭小的茅屋里，独自在高原的田野上徘徊，以拾取雷石。这些雷石未经人世任何炉火锻冶；以它们为材，配以相宜的符文，便可打造出那种用以抵御非人间凶险的兵器。
+厄尔城堡附近住着一位孤身的女巫，居于高处、临近雷霆之地——夏日里，雷声常沿着群山隆隆滚过。她独自栖身在一间狭小的茅屋里，独自在高原的田野上徘徊，以拾取雷石。这些雷石未经人世任何炉火锻冶；以它们为材，配以相宜的符文，便可打造出那种用以抵御非人间凶险的兵器。
 
 ===Original===
 And alone would roam this witch at certain tides of spring, taking the form of a young girl in her beauty, singing among tall flowers in gardens of Erl. She would go at the hour when hawk-moths first pass from bell to bell. And of those few that had seen her was this son of the Lord of Erl. And though it was calamity to love her, though it rapt men’s thoughts away from all things true, yet the beauty of the form that was not hers had lured him to gaze at her with deep young eyes, till﻿—whether flattery or pity moved her, who knows that is mortal?﻿—she spared him whom her arts might well have destroyed and, changing instantly in that garden there, showed him the rightful form of a deadly witch. And even then his eyes did not at once forsake her, and in the moments that his glance still lingered upon that withered shape that haunted the hollyhocks he had her gratitude that may not be bought, nor won by any charms that Christians know. And she had beckoned to him and he had followed, and learned from her on her thunder-haunted hill that on the day of need a sword might be made of metals not sprung from Earth, with runes along it that would waft away, certainly any thrust of earthly sword, and except for three master-runes could thwart the weapons of Elfland.

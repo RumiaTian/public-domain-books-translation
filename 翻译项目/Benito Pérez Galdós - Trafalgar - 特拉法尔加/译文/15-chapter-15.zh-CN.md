@@ -1,4 +1,4 @@
-## XV
+## XV / 第十五章
 
 ===Original===
 “Out of the frying-pan into the fire,” said Marcial, when they laid him down on deck. “However, when the captain commands the men must obey. *Rayo* is an unlucky name for this cursed ship. They say she will be in Cádiz by midnight, and I say she won’t. We shall see what we shall see.”
@@ -118,9 +118,10 @@ The surgeon now said that his patients ought to be left to rest and that there m
 “Not a bit of it!﻿—Besides, my good sir, who told you that I was so stupid as to think that I could trust to the wind alone to propel my ship? If you knew﻿—I have an idea.﻿—But I do not care to explain my scheme to you for you would not understand me.”
 
 ===Chinese===
+
 “头一件事，得造一条船，船身长九十五到一百码。”
 
-“亏你说得出口！那可真是一艘了不得的「小巧」船！”一位军官说。“一百码！嗬，*圣特立尼达号*——愿上帝让她安息——才七十码，人人还嫌她太长。你是知道的，她航得不佳，操纵起来顶费劲。”
+“亏你说得出口！那可真是一艘了不得的“小巧”船！”一位军官说。“一百码！嗬，*圣特立尼达号*——愿上帝让她安息——才七十码，人人还嫌她太长。你是知道的，她航得不佳，操纵起来顶费劲。”
 
 “我看，要叫你们吃惊倒不必费多大的事，”马莱斯皮纳接着说。“一百码算得了什么？嗬，比这大得多的船也造得出来。你们还须知道，我要用铁来造她。”
 

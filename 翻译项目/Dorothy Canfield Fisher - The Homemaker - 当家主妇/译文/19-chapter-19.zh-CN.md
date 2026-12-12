@@ -46,7 +46,7 @@ But Margaret’s dress did not progress very rapidly. At a quarter of four Matti
 And then, right out of a clear sky, came the unheralded thunderbolt of a new idea﻿—how could it have come like that! She had not thought of the Knapps, not once all that day. She had been wrapped up in her work and in the children; yet the minute she had thought of Eva’s name﻿ ﻿… it was all there, as though she had been studying over them for weeks! Everything in her head had shucked together different, like when you look in a kaleidoscope and give it a shake, and there’s a new design. Why! Why! One thing after another came to her﻿ ﻿… how could it be she had never thought of it before? It was so plain now﻿ ﻿… why, yes!
 
 ===Chinese===
-可玛格丽特的裙子进展得不很快。到三点一刻，玛蒂还有袖子没裁出来，而且她*非*得把心思聚到袖子上不可，因为她的细麻纱买得不够，腋下还得镶拼条。“洛伦，你带吉米出去跑着玩一会儿，好不好，这才是好孩子。妈妈得把这个赶出来。”
+可玛格丽特的裙子进展得不很快。到三点三刻，玛蒂还有袖子没裁出来，而且她*非*得把心思聚到袖子上不可，因为她的细麻纱买得不够，腋下还得镶拼条。“洛伦，你带吉米出去跑着玩一会儿，好不好，这才是好孩子。妈妈得把这个赶出来。”
 
 “天哪！换了伊万杰琳·纳普（Evangeline Knapp），这裙子早就裁好、粗缝停当了……”
 
@@ -76,7 +76,7 @@ She hurried so that she was puffing as she went up the porch steps of the Knapp 
 ===Chinese===
 “那些香料饼干，亨利吃了受用吗？”她问。
 
-“当然受用，”莱斯特（Lester）说，“如今他吃什么都将就！亨利那副弱肠胃，像是整个儿长过去了。我跟他说，他吃起东西来活像一头狼。医生说，孩子临近十来岁的时候，有时候确实会把那些小时候的毛病长过去。”
+“当然受用，”莱斯特（Lester）说，“如今他吃什么都受用！亨利那副弱肠胃，像是整个儿长过去了。我跟他说，他吃起东西来活像一头狼。医生说，孩子临近十来岁的时候，有时候确实会把那些小时候的毛病长过去。”
 
 “哦，是，临近十来岁的时候，”玛蒂说。
 
@@ -150,13 +150,11 @@ She got up now, with a long breath, and silently took herself off.
 
 见她没跟上这套话，他又落到实处添了一句：“再说，缺了那一整套合格证书，我照样找不着教职，就像我没法挂牌行医一样。如今大学要你是博士。随便哪所十字街口的中学，也不会看一眼这样一个人——十五年前在州立大学（the State University）念过三年，打那以后一直在一家百货公司里把账记得一败涂地。”
 
-玛蒂认出了这一切无可辩驳的份量。“是，我明白。”她凄然说。
+玛蒂认出了这一切无可辩驳的分量。“是，我明白。”她凄然说。
 
 “玛蒂可真是个没学问、不切实际的老娃娃！”莱斯特想。
 
 她这才站起身，长长出了一口气，一声不响地走掉了。
-
----
 
 ===Original===
 Although it was long past time to start supper, she did not go home. She went straight down to Willing’s and into the Cloak-and-Suits. Eva was busy with customers as usual. “Everybody wants Eva to wait on them,” thought Mattie, sitting down heavily. Her eyes were fixed on Evangeline. What a splendid woman she was, and, now she had some money to spend on her clothes, what a stylish-looking woman! There wasn’t anybody in town could hold a candle to her. Mattie made these reflections automatically. These were always the first thoughts which came to her when she saw Eva.
@@ -222,8 +220,6 @@ Mrs. Knapp rolled up a fashionably wide sleeve and showed a clean, white upper 
 
 纳普太太（Mrs. Knapp）卷起一只时兴的宽袖口，露出一段白净的上臂。“梅里特医生（Dr. Merritt）总算找到治法了，”她说，“他在一个医学年会上听说的一种新药膏。一抹就灵。我一点儿湿疹也没再犯——哎呀，都记不得多久了！这事拖了他老大工夫才想起来，可他总算办到了。”
 
----
-
 ===Original===
 It was half-past five when Mrs. Farnham left the store, but still she did not start home. “*Let* them wait for supper!” she thought, desperately. What was supper compared to some other things! She hurried heavily along towards Dr. Merritt’s house, hoping to goodness he would be in.
 
@@ -248,7 +244,7 @@ He had long suspected that well-meaning Mrs. Farnham did a good deal of “poor
 ===Chinese===
 医生注意到，她说这话的时候声音发颤。她心肠多好啊，把别人的难处这样放在心上。
 
-他犹豫了一下。跟外人谈论自己的病人，本来全不是他的习惯，更别说法纳姆太太这样一位话匣子。可是近来他几次三番想过：莱斯特·纳普要想有起色，就得发起一场运动，把家人同情那眼咕嘟咕嘟直冒的泉眼给堵干。这一路运动他经验老到，可他从来安不下心来认这个必要。“该死的家人和他们那份同情！”他常常不耐烦地说，“他们‘可怜查理’呀、‘可怜玛丽’呀，把病人念叨进攻墓里的，比我们当医生送走的还多。”
+他犹豫了一下。跟外人谈论自己的病人，本来全不是他的习惯，更别说法纳姆太太这样一位话匣子。可是近来他几次三番想过：莱斯特·纳普要想有起色，就得发起一场运动，把家人同情那眼咕嘟咕嘟直冒的泉眼给堵干。这一路运动他经验老到，可他从来安不下心来认这个必要。“该死的家人和他们那份同情！”他常常不耐烦地说，“他们‘可怜查理’呀、‘可怜玛丽’呀，把病人念叨进坟墓里的，比我们当医生送走的还多。”
 
 他早就疑心，一片好心的法纳姆太太在纳普家没少干“可怜莱斯特”的营生。没准儿这正是拦她一拦的机会，好让她的脑筋顺着一条新道儿跑起来。当然，他得记住，跟她说话要用最简单、最初步的字眼。她实在差不多算个文盲。
 
@@ -302,8 +298,6 @@ Another look came into her eyes, an imploring, imploring look. She clasped her h
 
 另一种神色进了她的眼睛，一种恳求的、恳求的神色。她哀告地合起双手。“哦，*医生*！”她发着颤的声音向他央告。
 
----
-
 ===Original===
 From her eyes, from her voice, from her beseeching attitude, from her trembling hands, he took in her meaning﻿—took it in with a tingling shock of surprise at first. And then with a deep recognition of it as something he had known all along.
 
@@ -323,8 +317,6 @@ Mattie heard someone stirring in the house. “I must go! I must go!” she said
 
 ===Chinese===
 玛蒂听见屋里有人起动了。“我得走了！我得走了！”她哼哼着说。她一瘸一拐地顺小径走出去。那天下午她连赶了几趟，两只脚已赶得像牙疼一样地疼。
-
----
 
 ===Original===
 Half an hour later they had to come out and call the doctor to supper, fairly to shout in his ear he was so sunk in his thoughts, the evening paper lying unread across his knees.

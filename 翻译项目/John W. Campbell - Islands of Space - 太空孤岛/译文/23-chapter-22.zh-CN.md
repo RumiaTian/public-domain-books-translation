@@ -194,7 +194,7 @@ Twenty five thousand miles out in space, Arcot cut the acceleration. "We'll catc
 
 "古代水手号"以四个重力加速度追击逃跑的萨托船只，但敌舰很快从视野中急速消失。
 
-飞出两万五千英里后，阿科特切断了加速度。"我想现在能追上他们了，"他轻声说。他按下那个小红色开关一瞬间，然后松开。片刻之前，南萨尔行星还是他们身后的一巨大圆盘。现在它变成了一个小点，足有一百万英里远。
+飞出两万五千英里后，阿科特切断了加速度。"我想现在能追上他们了，"他轻声说。他按下那个小红色开关一瞬间，然后松开。片刻之前，南萨尔行星还是他们身后的一个巨大圆盘。现在它变成了一个小点，足有一百万英里远。
 
 ===Original===
 It took the Satorian fleet over an hour to reach them. They appeared as dim lights in the telectroscope. They rapidly became larger. Arcot had extinguished the lights, and since they were on the sunward side of the approaching ships, the *Ancient Mariner* was effectively invisible.
@@ -256,6 +256,6 @@ Torlos nodded. "They hit five other cities, but they didn't use as big a fleet a
 
 托洛斯点了点头。"他们袭击了另外五座城市，但没有投入像这里这么大规模的舰队。战斗计划似乎是让携带新武器的船只先攻击这里，然后依次攻击其他城市。他们没有足够的兵力发动全面进攻；显然，你们在这里让他们铤而走险了。
 
-"无论如何，其他城市用分子束投影器击退了磁射线船只。"
+"无论如何，其他城市用分子射线投射器击退了磁射线船只。"
 
 "很好，"阿科特心想。"那么南萨尔与萨托的战争实际上已经结束了！"

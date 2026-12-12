@@ -10,8 +10,8 @@ When we were fairly on the surface I came on deck and gazed over the dark waters
 那个八月的夜晚，倘若有人一直在守望这片海湾（幸好为我们计，并没有人），那么直到午夜过后一个钟头，他看到的都会是一幅孤寂安宁的景象，仿佛这里是格陵兰的某处小湾。战争简直像在另一颗行星上进行。一弯残月刚刚升起，天空布满云层，唯独头顶正上方有一簇星星在眨眼，夜色朦胧，却并不黑暗。海面之平稳沉静，已是大西洋沿岸所能见到的极致——水面如镜，只有一阵阵轻柔而规律的浪花在海滩上绽开碎裂。海岸呈半环形黑沉沉地耸起，在两翼（尤其在南面）高峻地立成漆黑的峭壁。
 我想那时已有一两只鸟在啼叫，正如稍后那样，但方圆百英里之内没有一点灯火，也没有任何人迹。倘若昔日住在那些岛上的某个维京人重访这片月光下的景象，他绝猜不出自己的老巢有一丝一毫的改变。可要是他稍等片刻，他就会揉着眼睛满心疑惑了。就在两个海岬之间，他会隐约看见那东西：——一个不是鱼的庞然大物从平静的水中升起，随后鬼鬼祟祟地、一点一点地朝南岸潜近。
 等我们完全浮出水面，我走上甲板，越过深色的海水望向更幽暗的海岸，心里怀着——如今我不妨坦白承认——一种颇为古怪的感觉。说实在的，我有些紧张，但我想我没有在维德曼面前露出半点痕迹。
-“可能用得着的东西你都想到了？”他低声问。
-“都想到了，长官，我想是。”我自信地回答。
+「可能用得着的东西你都想到了？」他低声问。
+「都想到了，长官，我想是。」我自信地回答。
 
 ===Original===
 “No need to give you tips!” he said with a laugh.
@@ -21,8 +21,8 @@ Along the middle of the bay ran a beach of sand and pebbles, with dunes and gras
 The tide was just right (we had thought of everything, I must say that), and after a minute or two’s groping along the rocks, we found a capital landing. Wiedermann and I jumped ashore as easily as if it had been a quay, and my bicycle should have been landed without a hitch. How it happened I know not, but just as the sailors were lifting it out, the boat swayed a little and one of the clumsy fellows let his end of it slip. A splash of spray broke over it; a mere nothing, it seemed at the time, and then I had hold of it and we lifted it on to the ledge.
 
 ===Chinese===
-“用不着给你什么叮嘱了！”他笑道。
-我觉得颇受抬举——可我的心跳还是比较平日快了那么一点！
+「用不着给你什么叮嘱了！」他笑道。
+我觉得颇受抬举——可我的心跳还是比平日快了那么一点！
 我们缓缓潜进，越来越近，机器以最轻微的脉动运转着，声息盖不过波浪拍打卵石的声响。一两只看不见的海鸥在头顶盘旋啼叫，除此之外，是一派近乎过分完美的寂静。我禁不住生出一种不快的疑心：有人在监视。有人马上就要发出警报，有人转眼间就要把我的计划搅得一塌糊涂。这纯属胡思乱想，可话又说回来，我从前从没干过间谍这一行——至少，战时没有干过。
 海湾中部是一带沙砾海滩，上方是沙丘和长草的海滨草地，但在南端，深水紧逼岸边，海滩尽头与峭壁起点之间有几道方便落脚的岩台。潜艇尽可能大胆地驶近，随即一刻也不耽搁地放下了小艇。维德曼、我、两名水兵，还有那辆摩托自行车勉强挤了进去，我们小心地朝岩台划去。
 潮水正合适（我必须说，我们把一切都考虑到了），沿着礁石摸索了一两分钟后，我们找到了一处绝佳的登陆点。维德曼和我跳上岸，轻松得就像踏上码头一样，我的自行车本该顺顺当当地卸下。事情怎么发生的我不得而知，但就在水兵们往外抬它的时候，小艇晃了一下，笨手笨脚的家伙中的一个让手里那头滑了出去。一股浪花溅在车上；当时看不过是小事一桩，接着我便抓住了它，我们把它抬上了岩台。
@@ -36,10 +36,10 @@ He gave my hand a hard clasp.
 
 ===Chinese===
 维德曼厉声训斥了那人，但我向他保证没造成什么损害，我们两人合力把车子推过平坦的岩石，拉上那边草坡的坡顶。
-“现在我自己一个人就行了，”我说，“再见，长官！”
+「现在我自己一个人就行了，」我说，「再见，长官！」
 他用力握了握我的手。
-“今晚是星期四，”他说，“星期天、星期一和星期二夜里我们都会回来，记住。
-“但愿英国海军和天气都肯行个方便！”我笑道。
+「今晚是星期四，」他说，「星期天、星期一和星期二夜里我们都会回来，记住。」
+「但愿英国海军和天气都肯行个方便！」我笑道。
 
 ===Original===
 “Do not fear!” said he. “I shall be here, and we shall get you aboard somehow. Come any one of those nights that suits *him*.”
@@ -49,9 +49,9 @@ We saluted, and I started on my way, wheeling my bicycle over the grass. I confe
 So here was I, Conrad von Belke, lieutenant in the German Navy, treading British turf underfoot, cut off from any hope of escape for three full days at least! And it was not ordinary British turf either. I was on the holy of holies, actually landed on those sacred, jealously-guarded islands (which, I presume, I must not even name here), where the Grand Fleet had its lair. As to the mere act of landing, well, you have just seen that there was no insuperable difficulty in stepping ashore from a submarine at certain places, if the conditions were favourable and the moment cunningly chosen; but I proposed to penetrate to the innermost sanctuary, and spend at least three days there﻿—a very different proposition!
 
 ===Chinese===
-“不用怕！”他说，“我会在这儿，无论如何也会把你接上艇。那几个晚上哪一夜方便，就听他的。”
-“听他的？”我笑道，“不如说听天意吧！”
-“总之，”他重复道，“我反正会来。祝你好运！”
+「不用怕！」他说，「我会在这儿，无论如何也会把你接上艇。那几个晚上哪一夜方便，就听他的。」
+「听他的？」我笑道，「不如说听天意吧！」
+「总之，」他重复道，「我反正会来。祝你好运！」
 我们互相敬礼，我推着自行车踏上了路程。不过我承认，没走出几码我就停下来回望。维德曼已从坡顶消失，片刻之后我听见小艇划回去的微弱声响。凭着灰暗的海面，我只能勉强辨认出潜艇的指挥塔和低矮的侧影。海鸥仍在啼叫，但我觉得调子更加阴沉了。
 就这样，我，康拉德·冯·贝尔克，德国海军中尉，脚踏着英国的土地，至少整整三天之内断绝了一切逃走的希望！而且这还不是寻常的英国土地。我置身于至圣所中的至圣之所，实实在在地登上了那座神圣的、被严加防范的岛屿（我想，在这里就连它的名字我也不该提），大舰队就藏身于此。至于单说登陆这个举动嘛，你们方才已经看到，只要条件合适、时机挑选得巧妙，在某些地点从潜艇上跨步上岸并无不可克服的困难；但我打算深入到这座圣所最核心的密处，并在那里至少待上三天——这可完全是另一回事！
 
@@ -62,9 +62,9 @@ My first task was to cover the better part of twenty miles before daybreak and j
 The first thing was to strike this road. Of course I knew the map by heart, and had a copy in my pocket as a precaution that was almost superfluous, but working by map-memory in the dark is not so easy when one is going across country.
 
 ===Chinese===
-选中我来干这差事，有三个理由：一是因为人们认为我在英国人所谓的“紧要关头”是个沉得住气的人；二是因为我讲英语不只是流利，还带着地道的口音和语调——事实上就像个本地人；我相信还有一条，就是他们认为我不算太蠢。你们下面还会听到，本来有一位远比我聪明的人来引导我。他才是这项孤注一掷的行动的头脑，我不过是他的信使和助手。不过，信使也得有相当的素质才行，而这篇自述的主要目的，正是在派我前来的人面前洗清我的名誉，所以我想指出：是他们郑重其事地挑中我来干这差事——不是我自告奋勇——而且我已竭尽全力。
+选中我来干这差事，有三个理由：一是因为人们认为我在英国人所谓的「紧要关头」是个沉得住气的人；二是因为我讲英语不只是流利，还带着地道的口音和语调——事实上就像个本地人；我相信还有一条，就是他们认为我不算太蠢。你们下面还会听到，本来有一位远比我聪明的人来引导我。他才是这项孤注一掷的行动的头脑，我不过是他的信使和助手。不过，信使也得有相当的素质才行，而这篇自述的主要目的，正是在派我前来的人面前洗清我的名誉，所以我想指出：是他们郑重其事地挑中我来干这差事——不是我自告奋勇——而且我已竭尽全力。
 带一辆摩托自行车是我自己的主意，不过这个主意得到了上头的热烈赞同。它有几样显而易见的好处。即便在那些偏僻的岛上，骑摩托车的人在路上也不算稀罕，所以我单单这副模样不会招来怀疑；再者，他们决想不到我这个路数的访客上岸时会配备这样一件东西。此外，我赶路快，万一到了最坏的地步，还有一线甩脱追捕的机会。但有一个理由对我格外有吸引力：我可以在一套摩托车手的罩衫底下穿着海军制服，这样万一被抓住，还可以振振有词地请求免遭间谍的命运；实际上，我对自己说，我并不是间谍——不过是个胆子大的侦察员罢了。英国人是否也这样看我，那是另一个问题！不过，摩托车终究给了我一线机会。
-我的第一桩任务，是在天亮前赶完将近二十英里的路，在这座圣所最核心的密殿里与“他”会合——或者不如说，在它的岸上会合。这差事看起来够简单了；时间充裕，我知道路况良好，那个钟点没有人会走动（无论如何不该有），而接应我安全到达的安排，你们下面会听到，是格外出奇的巧妙。只要一上了坚硬的干道，我实在看不出还有什么能拦得住我。
+我的第一桩任务，是在天亮前赶完将近二十英里的路，在这座圣所最核心的密殿里与「他」会合——或者不如说，在它的岸上会合。这差事看起来够简单了；时间充裕，我知道路况良好，那个钟点没有人会走动（无论如何不该有），而接应我安全到达的安排，你们下面会听到，是格外出奇的巧妙。只要一上了坚硬的干道，我实在看不出还有什么能拦得住我。
 头一件事是找到这条干道。地图当然早已烂熟于胸，口袋里还揣着一份以防万一——这预防措施几乎是多余的——可是在黑暗里凭记忆越野赶路，就没那么容易了。
 
 ===Original===
@@ -87,8 +87,8 @@ I reached the end of this branch, swung round to the right into the highroad pro
 I had cleaned the thing, oiled it, seen that everything was in order; what in heaven’s name could be the matter? And then with a dreadful sensation I remembered that wave of salt water.
 
 ===Chinese===
-“好了，”我对自己说，“出发！”
+「好了，」我对自己说，「出发！」
 于是我出发了，噗噗噗地穿过清凉的夜气，心情空前地轻快。开头那点小麻烦，如今平安过去了，倒显得这桩整个疯狂的冒险行动余下的部分都十分简单了。
 我驶到支线尽头，向右一拐上了正牌的干道，像一阵旋风似的呼啸前进。这时海已经看不见了，但左侧有一面湖泊的微光，近旁是低矮的石墙和影影绰绰的耕地。一座黑黢黢的低矮建筑飞掠而过，接着是一块嶙峋狰狞的立石，然后路面下凹，过了凹处又是一段小小的上坡。正当我冲上这道坡时，心里猛地一沉。噗噗！我的车响亮而断然地叫着，接着便是一阵可怕的停顿。噗！又是一声；随后两三声有气无力的爆炸，再往后就是寂静。我的路走完了；我跨下车，落到了路面上。
-“见鬼！”我喃喃道。
+「见鬼！」我喃喃道。
 我擦洗过这东西，上了油，查验过一切正常；到底见鬼出了什么毛病？接着，我带着一种可怕的感觉，想起了那股咸涩的海水。

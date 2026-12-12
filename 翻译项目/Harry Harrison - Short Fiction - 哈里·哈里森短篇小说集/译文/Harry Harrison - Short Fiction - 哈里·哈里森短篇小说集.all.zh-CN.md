@@ -6,11 +6,10 @@ A busman’s holiday. A real busman’s holiday. I stay on the moon for a year, 
 He looked up the immense stretch of granite steps. They shimmered slightly in the intense August sun. He took a deep breath and shifted the cane to his right hand. Slowly he dragged himself up the steps… they seemed to stretch away into the oven like infinity.
 
 ===Chinese===
+
 度了个跟上班一模一样的假。真真正正、跟上班一模一样的假。我在月球上待了一整年，在那儿画了三百六十五天的画——可一回到地球，我头一件事就是跑去大都会艺术博物馆看更多的画。布伦特暗自笑了笑。这趟可得值回票价。
 
-他抬头望着那大片大片的的花岗岩台阶。台阶在八月毒烈的日头下微微泛着光。他深吸一口气，把手杖换到右手。他慢慢把自己往上拖……那些台阶仿佛一路延伸下去，消失在火炉般无际的尽头。
-
----
+他抬头望着那大片大片的花岗岩台阶。台阶在八月毒烈的日头下微微泛着光。他深吸一口气，把手杖换到右手。他慢慢把自己往上拖……那些台阶仿佛一路延伸下去，消失在火炉般无际的尽头。
 
 ===Original===
 He was almost there… a few more steps would do it. The cane caught between two of the steps, shifting his balance, and he was suddenly falling.
@@ -18,11 +17,10 @@ He was almost there… a few more steps would do it. The cane caught between two
 The woman standing in the shade at the top of the steps screamed. She had watched since he first climbed out of the cab. Brent Dalgreen, the *famous* painter, everyone recognized the tanned young face under bristly hair burned silver white by the raw radiation of space. The papers had told how his stay on the moon had weakened his muscles from low gravity. He had climbed painfully up the steps and now he was rolling hopelessly down them. She screamed again and again.
 
 ===Chinese===
+
 他快到了……再走几级就成了。手杖卡在两级台阶之间，身子一歪，他忽然就栽了下去。
 
 站在台阶顶上阴凉处的那个女人尖叫起来。她从他刚钻出出租车那会儿就一直在看着他。布伦特·达尔格林（Brent Dalgreen），那位*著名的*画家，谁都能认出那张晒得黝黑的年轻面孔，以及那丛被太空赤裸裸的辐射烤成银白色的硬茬头发。报纸早就报道过，他在月球上长期停留，因低重力而肌肉萎缩。他一路艰难地爬上台阶，此刻却无可挽回地滚了下来。她一声接一声地尖叫。
-
----
 
 ===Original===
 They carried him into the first aid room. “Gravity weakness,” he told the nurse. “I’ll be all right.”
@@ -36,17 +34,16 @@ She tested him for broken bones and frowned when her hand touched his skin. She 
 “I wish you wouldn’t. I don’t want the fact to leak out that I’m not as well as I should be. If you’ll call Dr. Grayber in the Medical Arts Building you’ll find that this condition is not new. The museum will have no worry about their responsibility as to my health.”
 
 ===Chinese===
-他们把他抬进了急救室。“失重性肌无力，”他告诉护士，“没事的。”
+
+他们把他抬进了急救室。「失重性肌无力，」他告诉护士，「没事的。」
 
 她检查他有没有骨折，手碰到他皮肤时皱起了眉。她给他量了体温，眼睛猛地睁大，带着惊恐的神色看了他一眼。
 
-“我知道，”他说，“比正常值高得多。不过别担心，这烧不是摔出来的；说实在的，反倒可能是摔那一跤的原因。”
+「我知道，」他说，「比正常值高得多。不过别担心，这烧不是摔出来的；说实在的，反倒可能是摔那一跤的原因。」
 
-“我得把它写进报告里，以防出了什么麻烦。”
+「我得把它写进报告里，以防出了什么麻烦。」
 
-“我希望你别写。我不想让‘我身体没那么好’这件事传出去。你给医学艺术大楼的格雷伯博士（Dr. Grayber）打个电话，就会发现我这种情况不是头一回了。博物馆大可不必为我的健康而担心什么责任问题。”
-
----
+「我希望你别写。我不想让『我身体没那么好』这件事传出去。你给医学艺术大楼的格雷伯博士（Dr. Grayber）打个电话，就会发现我这种情况不是头一回了。博物馆大可不必为我的健康而担心什么责任问题。」
 
 ===Original===
 It would make wonderful copy for the scandal sheets. “**Moon painter dying… Gives life for art.**” It wasn’t at all like that. He had known there was danger from radiation sickness; in the beginning he had been very careful to be out in his spacesuit only the prescribed length of time. That was before he ran into the trouble.
@@ -58,15 +55,14 @@ The critics had thought his paintings were unique, wonderful, just what they had
 The radiation fever was in him, eating away at his blood and bones. In a few months it would destroy him. He had been too reckless those last months, fighting against time. He had tried and failed… it was as simple as that.
 
 ===Chinese===
-那会成了八卦小报绝好的素材。“**月球画家垂危……为艺术献身。**”根本不是那么回事。他清楚辐射病的危险；一开始他非常小心，每次穿着太空服外出都严格遵守规定的时间。那是在他撞上那道难题之前。
+
+那会成了八卦小报绝好的素材。「**月球画家垂危……为艺术献身。**」根本不是那么回事。他清楚辐射病的危险；一开始他非常小心，每次穿着太空服外出都严格遵守规定的时间。那是在他撞上那道难题之前。
 
 月球上有一种感觉，他怎么也捕捉不到。有一幅画他差点就成功了——然后又永远地失去了它。那是一种属于那些闹鬼般空旷之地、属于平原与巨岩那赤裸极端的感觉。那是一种异样的感受，在他把它锁进油画之前，就先要了他的命。
 
 评论家们觉得他的画独一无二、精妙绝伦，正是他们一向以为月球该有的模样。而这恰恰就是他的症结所在。这颗没有空气的卫星根本不是那个样子。它是*不同*的——不同到他永远抓不住那种不同。如今他就要死了，在他真正想做的唯一一件事上，一败涂地。
 
 辐射热已经侵入他的身体，一点点蚕食着他的血与骨。再过几个月，它就会把他毁掉。最后那几个月他太不顾一切了，在和死神赛跑。他试过了，也失败了……就这么简单。
-
----
 
 ===Original===
 The nurse put the phone down, frowning.
@@ -76,13 +72,12 @@ The nurse put the phone down, frowning.
 The moon was out of his thoughts later as one canvas after another swam into his vision. He bathed his senses in the collected art of the ages. This was his life, and he was enjoying it to the utmost, trying to make up for his year’s absence from the world. The Greek marbles soothed his mind and the Rembrandt portraits wakened his interest once again. He marvelled at the fact that after all the years he could still wander through these halls and have his interest recaptured. But he also wanted to see what the moderns were doing. The elevator took him to the Contemporary Wing.
 
 ===Chinese===
+
 护士皱着眉放下了电话。
 
-“我核实过了，您说的没错，达尔格林先生。如果您不想，我就不写进报告了。”她扶他站起来。
+「我核实过了，您说的没错，达尔格林先生。如果您不想，我就不写进报告了。」她扶他站起来。
 
 后来，当一幅接一幅的画涌入他的眼帘，月球便从他的思绪中退了出去。他让感官浸润在历代荟萃的艺术之中。这就是他的生活，他正尽情享受着，试图弥补自己离开这个世界的那一年。希腊的大理石雕塑抚慰着他的心灵，伦勃朗的肖像画再次唤醒了他的兴致。他惊叹于这样一件事：过了这么多年，他仍能漫步在这些展厅里，被重新勾起兴致。不过他也想看看现代画家们在做什么。电梯把他送上了当代艺术馆。
-
----
 
 ===Original===
 Almost at once, his quiet enjoyment was broken by *the* painting. It was an autumn landscape, a representative example of the Classic-modern school that had been so popular for the last few years. However it had something else, an undefinable strangeness about it.
@@ -92,13 +87,12 @@ His legs were beginning to tremble again; he knew that he had better rest for a 
 Brent sat on the wide lounge on the main staircase, cracking his knuckles, his mind whirling in circles as he rapidly introspected himself into a headache. There was no one thing in that painting that he could put his mental finger on, but it had upset him. It was disturbing him emotionally; something about the picture didn’t quite ring true. He knew there was a logical evaluation of a painting, just as there was a logical evaluation of any material object, but that wasn’t the trouble, he was sure. Equally, there was an emotional evaluation—more of a sensation or feeling; and this was where the trouble lay. Everyone has felt pleasure or interest at one time or another when looking at any form of visual art. A magazine photo, drawing or even a well-designed building could generate an emotional pattern. Brent was attempting to analyze such a sensation now, a next to impossible job. The only coherent thought he could muster on the subject was: “There is something subtly *wrong* with that picture.”
 
 ===Chinese===
+
 几乎是一转眼的工夫，他那恬静的兴致就被*那*幅画打破了。那是一幅秋日风景画，是近几年风行一时的古典现代派的典型代表作。然而它还有点别的东西，一种说不清道不明的怪异。
 
 他的腿又开始打颤了；他知道最好歇上几分钟。
 
-布伦特坐在主楼梯那宽阔的休息长椅上，咔吧咔吧地掰着指关节，脑子团团打转，飞速地自我剖析着，直剖析到头疼起来。那幅画里没有任何一样东西能让他在心里准确地指认出来，可它就是搅乱了他。它在情感上烦扰着他；那画里有什么东西不太对劲。他知道，对一幅画的评判有理性的一套，正如对任何实体物件都有理性的评判一样，但他确信，问题不在这里。同样，也有一套情感上的评判——更像是一种直觉或感受；而麻烦恰恰出在这里。每个人在观看任何形式的视觉艺术时，或多或少都体会过愉悦或兴致。一张杂志照片、一幅素描、甚至一座设计精巧的建筑，都能激发出一种情感的模式。布伦特此刻正试图剖析这样一种感受，这几乎是一件不可能完成的差事。他在这件事上能凑出的唯一一个清晰念头是：“那幅画里有某种微妙的*错*。”
-
----
+布伦特坐在主楼梯那宽阔的休息长椅上，咔吧咔吧地掰着指关节，脑子团团打转，飞速地自我剖析着，直剖析到头疼起来。那幅画里没有任何一样东西能让他在心里准确地指认出来，可它就是搅乱了他。它在情感上烦扰着他；那画里有什么东西不太对劲。他知道，对一幅画的评判有理性的一套，正如对任何实体物件都有理性的评判一样，但他确信，问题不在这里。同样，也有一套情感上的评判——更像是一种直觉或感受；而麻烦恰恰出在这里。每个人在观看任何形式的视觉艺术时，或多或少都体会过愉悦或兴致。一张杂志照片、一幅素描、甚至一座设计精巧的建筑，都能激发出一种情感的模式。布伦特此刻正试图剖析这样一种感受，这几乎是一件不可能完成的差事。他在这件事上能凑出的唯一一个清晰念头是：「那幅画里有某种微妙的*错*。」
 
 ===Original===
 Suddenly he had the answer. It came in a second, as if revealed by some hidden source of insight. Perhaps his recent stay on the moon helped the idea to form; it had a relationship to things he had experienced there. It brought to mind the cinder plains that had never felt the foot of man. The sensation could be expressed by one word—*alienness*.
@@ -106,11 +100,10 @@ Suddenly he had the answer. It came in a second, as if revealed by some hidden s
 In the eternal lifelessness of the silent lunar wastes this sensation had a place. But how did it get into the polite autumn landscape? What twist in the mind of the painter enabled him to capture this strange feeling on canvas? Brent cursed himself softly. This wasn’t a painting of an alien landscape. It was an Autumn in the Woods landscape painted by a man who didn’t understand his topic. A man with an odd way of looking at things. A painter who could look at the bustling life of a fall day and capture the eternal death of a lifeless satellite.
 
 ===Chinese===
+
 忽然间他有了答案。它在一瞬间浮现，仿佛出自某个隐秘的灵感之源。也许他不久前在月球上的经历帮助这个念头成形了；它和他在那儿体验到的东西有所关联。它唤起了他对那些从未留下人类足迹的熔渣平原的记忆。这种感受可以用一个词来表达——*异质感*。
 
-在月球那片寂静荒原永恒的死寂之中，这种感受有它的容身之处。可它是怎么混进这幅温雅的秋日风景画里的？画家脑子里是怎样一种扭曲，竟能在画布上捕捉到这种奇异的感受？布伦特暗暗骂了自己一声。这不是一幅异星风景画。这是一幅“林中之秋”，作画者却并不理解自己画的题材。一个看世界的角度与众不同的人。一个能望着秋日里喧闹的生机，却捕捉到一颗死寂卫星永恒之死的画家。
-
----
+在月球那片寂静荒原永恒的死寂之中，这种感受有它的容身之处。可它是怎么混进这幅温雅的秋日风景画里的？画家脑子里是怎样一种扭曲，竟能在画布上捕捉到这种奇异的感受？布伦特暗暗骂了自己一声。这不是一幅异星风景画。这是一幅「林中之秋」，作画者却并不理解自己画的题材。一个看世界的角度与众不同的人。一个能望着秋日里喧闹的生机，却捕捉到一颗死寂卫星永恒之死的画家。
 
 ===Original===
 Brent leaned forward on his cane, his heart beating in tempo with his swirling thoughts. He had to find this artist. He would talk to him, reason with him—beat him if necessary… he must find out the man’s secret. The thought of his coming death sat like a cold black weight in his body. To die without knowing how to capture that sensation on canvas!
@@ -122,6 +115,7 @@ The insane thoughts seeped away slowly. He sat on the couch until he was rested 
 Down in the right hand corner of the picture in the shadow of a rock was the signature, Arthur Di Costa, printed with wide, sweeping strokes. Brent had never heard the name before but this fact was not unusual in itself. Real artists were a retiring crew. They labored in back rooms and old garages, filling canvas after canvas for their own satisfaction. Their work might never be shown until long after they were dead—dead.
 
 ===Chinese===
+
 布伦特拄着手杖探身向前，心脏随着翻涌的思绪一同跳动。他必须找到这位画家。他要和他谈谈，和他讲理——必要时揍他一顿……他非得弄清这个人的秘密不可。即将到来的死亡，像一团冰冷的黑色重物压在他身体里。死之前还不知道怎样在画布上捕捉那种感受！
 
 他为了追寻它而送了命——却一无所获。然而地球这边，一直就有一个人，掌握着他苦求的知识。这苦涩的讽刺搅得他脑子发狂。
@@ -129,8 +123,6 @@ Down in the right hand corner of the picture in the shadow of a rock was the sig
 那些疯狂的念头慢慢渗散了。他坐在长椅上，直到歇够了，才敢相信自己的双腿。他必须找到这个人。
 
 画面右下角，一块岩石的阴影里，是签名：亚瑟·迪科斯塔（Arthur Di Costa），笔画宽阔而奔放。布伦特从前没听过这个名字，但这本身并不稀奇。真正的艺术家是一群深居简出的人。他们在后屋和旧车库里埋头苦干，一幅接一幅地填满画布，只为自己的满足。他们的作品也许直到他们死去很久以后——死去了——才会被人看到。
-
----
 
 ===Original===
 That word kept intruding in his thoughts. He turned angrily and walked towards the guard who leaned casually on a sworl of abstractionist sculpture.
@@ -152,33 +144,31 @@ After thirty minutes of shop talk Brent drew the conversation around to the pres
 Brent was easily talked into accepting the information he had come for in the first place. He kept his real thoughts secret from the vociferous Kinnent. They would seem more than foolish—unsupported as they were by a single shred of real evidence. He couldn’t let this deter him. The sands of his life were trickling out, but there was something he had to do first.
 
 ===Chinese===
+
 那个字眼不断闯进他的思绪。他恼怒地转过身，朝那个懒洋洋地靠在一团抽象派雕塑上的警卫走去。
 
-“当然啦，先生，”警卫答道，“馆长就在他办公室里——那边，那些旧挂毯后面那扇门。”
+「当然啦，先生，」警卫答道，「馆长就在他办公室里——那边，那些旧挂毯后面那扇门。」
 
-“谢谢。”布伦特咕哝一声，顺着那根粗手指的方向走过去。他找到一个被华丽帘幕半遮半掩的壁龛。里面有一台光电饮水机，还有一扇新大理石门，门上写着：G·安德鲁·金南特（G. Andrew Kinnent）——当代艺术馆馆长。他推开门，走进接待室。那位女接待员从打字机后抬起头来。
+「谢谢。」布伦特咕哝一声，顺着那根粗手指的方向走过去。他找到一个被华丽帘幕半遮半掩的壁龛。里面有一台光电饮水机，还有一扇新大理石门，门上写着：G·安德鲁·金南特（G. Andrew Kinnent）——当代艺术馆馆长。他推开门，走进接待室。那位女接待员从打字机后抬起头来。
 
-“我叫布伦特·达尔格林，我想见见金南特先生。”
+「我叫布伦特·达尔格林，我想见见金南特先生。」
 
-“您不会就是*那位*达尔格林先生吧！哎呀，我……”姑娘慌乱地止住了话头。她使劲按下了对讲机的按钮。
+「您不会就是*那位*达尔格林先生吧！哎呀，我……」姑娘慌乱地止住了话头。她使劲按下了对讲机的按钮。
 
-“请进吧，达尔格林先生。金南特先生会非常高兴见到您的。”可伴随这句话的那个可爱微笑，在他身上算是白费了；今天他的心思在别处。
+「请进吧，达尔格林先生。金南特先生会非常高兴见到您的。」可伴随这句话的那个可爱微笑，在他身上算是白费了；今天他的心思在别处。
 
 聊了半个小时行话之后，布伦特把话题引到了当前的展览上——尤其是其中一位画家。
 
-“迪科斯塔先生是我们最出色的年轻画家之一，没错，确实如此，”馆长沾沾自喜地说，仿佛是他亲手把毕生绘画技巧都传授给了迪科斯塔。“他来纽约住的时间还不长，可这小伙子已经闯出了不小的名气。来，我把他的地址给您，我敢肯定您会很乐意和他见面的。您二位志趣相投嘛。”
+「迪科斯塔先生是我们最出色的年轻画家之一，没错，确实如此，」馆长沾沾自喜地说，仿佛是他亲手把毕生绘画技巧都传授给了迪科斯塔。「他来纽约住的时间还不长，可这小伙子已经闯出了不小的名气。来，我把他的地址给您，我敢肯定您会很乐意和他见面的。您二位志趣相投嘛。」
 
 布伦特毫不费力地接受了这信息——这本来就是他来的目的。他把自己真实的念头藏在心里，瞒着那个滔滔不绝的金南特。那些念头未免太过荒唐——连一丝真凭实据都撑不起来。他不能让这一点拦住自己。他生命的沙子正在一粒粒漏尽，可有些事他必须先做完。
-
----
 
 ===Original===
 The building was one of a hundred identical greenstone structures that had lined the streets in the fashionable Thirties. The site of the former garment center was now one of the most favored residential districts in the city. Brent stood across the street from number 31, ostensibly studying the headlines on the newsvend machine. The windowless exterior gave the obvious fact that the owner was fairly well off financially. Any information he sought would be inside—not outside. He crossed the street and stepped into the chrome entranceway.
 
 ===Chinese===
-这座楼是三十年代那条时尚街道两旁林立的一百栋一模一样的绿石建筑中的一座。昔日的服装中心所在地，如今已是这座城市最热门的住宅区之一。布伦特站在三十一号楼的街对面，装模作样地研读着自动售报机上的头条新闻。没有窗户的外墙清楚地说明，主人相当殷实。他要找的任何线索都在里面——不在外面。他穿过马路，走进了镀铬的入口。
 
----
+这座楼是时尚的三十几街区两旁林立的一百栋一模一样的绿石建筑中的一座。昔日的服装中心所在地，如今已是这座城市最热门的住宅区之一。布伦特站在三十一号楼的街对面，装模作样地研读着自动售报机上的头条新闻。没有窗户的外墙清楚地说明，主人相当殷实。他要找的任何线索都在里面——不在外面。他穿过马路，走进了镀铬的入口。
 
 ===Original===
 The inductance of his body actuated the automatic butler and the soft mechanical voice spoke from over the door.
@@ -202,27 +192,26 @@ Brent stopped, aware of how weak his reasons seemed when brought out in conversa
 “I understand perfectly, Mr. Dalgreen. I have had the same experience many times when looking at your paintings and those of *some* of our fellow artists.” He smiled, “Not all of them, I assure you. I have looked at these works and said to myself, I would like to meet the man who did that. This very rarely happens, a fact which I deplore. That you feel the same way towards my work is both flattering and most enjoyable.”
 
 ===Chinese===
+
 他身体的电感触发了自动管家，门上方响起柔和的机械嗓音。
 
-“这里是迪科斯塔宅邸。请问需要什么服务？”
+「这里是迪科斯塔宅邸。请问需要什么服务？」
 
-“布伦特·达尔格林先生求见迪科斯塔先生。”
+「布伦特·达尔格林先生求见迪科斯塔先生。」
 
-“很抱歉，先生，我没有关于您的登记；如果您愿意留个口——”那机器人的腔调咔嗒一声断了，换成了一位男士的声音。
+「很抱歉，先生，我没有关于您的登记；如果您愿意留个口——」那机器人的腔调咔嗒一声断了，换成了一位男士的声音。
 
-“非常荣幸地欢迎您，达尔格林先生。请进吧。”
+「非常荣幸地欢迎您，达尔格林先生。请进吧。」
 
 门静静地敞开，露出一个木镶板的小门厅。直到门再次关上，布伦特才意识到这是一部电梯。有一种移动的感觉，尽头的墙壁滑开，露出一间四壁是书的起居室。主人从书桌前转过身，走上前来。
 
 布伦特握住伸过来的手——同时试图看穿那个人的笑容。迪科斯塔比布伦特高，瘦削的身形似乎与他优雅的举止相矛盾。他们握了手，那只手也有同样的特质：又瘦、又长、又有力。这时布伦特才意识到自己一直在盯着看；他赶紧回应主人的热忱。
 
-“希望您能原谅我就这样冒昧登门，迪科斯塔先生。我在大都会博物馆看了您的一些作品，觉得……嗯，很有意思。”
+「希望您能原谅我就这样冒昧登门，迪科斯塔先生。我在大都会博物馆看了您的一些作品，觉得……嗯，很有意思。」
 
 布伦特顿住了，意识到这些理由一旦说出口，显得多么单薄。迪科斯塔打断了他，这让他再高兴不过。
 
-“我完全理解，达尔格林先生。我自己也有过许多次同样的经历，无论是在看您的画，还是看我们*某些*同行画家的画的时候。”他微微一笑，“我向您保证，并非全部。我看着这些作品，对自己说，我想见见画这幅画的人。这种事难得发生，对此我深感遗憾。而您对我的作品也有同感，这既让我受宠若惊，又令我十分快慰。”
-
----
+「我完全理解，达尔格林先生。我自己也有过许多次同样的经历，无论是在看您的画，还是看我们*某些*同行画家的画的时候。」他微微一笑，「我向您保证，并非全部。我看着这些作品，对自己说，我想见见画这幅画的人。这种事难得发生，对此我深感遗憾。而您对我的作品也有同感，这既让我受宠若惊，又令我十分快慰。」
 
 ===Original===
 Di Costa’s friendliness broke the ice; they were soon on the best of terms. Brent sat in the comfortable leather chair while Di Costa mixed drinks at the built-in bar. This gave him a chance to look around the room. A brown study, it fitted the word. The decorations were all subdued to the room as a whole, the sort of things a man would buy for himself. The only clashing note was the rotary book rack in the corner.
@@ -234,15 +223,14 @@ He suddenly realized that it was revolving slowly, had been doing so since he fi
 Brent frowned to himself as he sipped the drink. There is a fascination about shop talk that carpenters and bank executives indulge in with equal pleasure. Brent found himself easily drawn into conversation on the merits of alizarin crimson and the influence of Byzantine art on Renaissance Italy. Yet all the time he talked a small portion of his mind was weighing the other’s words, testing and observing. But his host was everything he seemed to be—a gentleman of private means with an active interest in painting.
 
 ===Chinese===
+
 迪科斯塔的友善消除了生疏；两人很快便熟络起来。布伦特坐在舒适的皮椅里，迪科斯塔则在嵌入式吧台前调酒。这给了他一个打量房间四周的机会。一间棕色的书房，名副其实。所有的装饰都从属于整间屋子的格调，是一个男人会为自己添置的那种东西。唯一不协调的，是角落里那个旋转书架。
 
 他忽然意识到它在缓缓旋转，从他一进屋起就在转。还有……对了，书桌上那个青铜烟灰缸，也以同样稳定的节奏在旋转。它们营造出一种异乎寻常的效果，却又奇异地令人愉悦。它和这间屋子、和主人的性情相得益彰。
 
-“酒来了。先干一杯——总归是个好主意。祝我们二位长命百岁、画出好画。”
+「酒来了。先干一杯——总归是个好主意。祝我们二位长命百岁、画出好画。」
 
 布伦特抿着酒，暗自皱了皱眉。行话有行话的魔力，木匠和银行主管都能从中获得同等的乐趣。布伦特发现自己不知不觉就被话题吸引进去，聊起了茜素红的优劣，以及拜占庭艺术对文艺复兴时期意大利的影响。然而在他侃侃而谈的全部时间里，他脑子里始终有一小部分在掂量对方的话语，试探着、观察着。但他的主人表里如一——一位家境殷实、热衷绘画的绅士。
-
----
 
 ===Original===
 A half hour had passed, entertaining but unenlightening, when a light rap sounded on the study door. It opened to reveal an attractive woman, tastefully dressed in a gray and silver robe of classic Greek design, the latest fashion.
@@ -252,13 +240,12 @@ She hesitated in the doorway. “I don’t mean to disturb you, Arthur, but ther
 Di Costa took her gently by the arm. “I’m very glad you did, my dear. Let me introduce the famous Brent Dalgreen.” He passed his arm around her waist. “My wife, Marie.”
 
 ===Chinese===
+
 半个小时过去了，愉快却毫无收获，这时书房门上响起轻轻的叩门声。门开了，露出一位迷人的女士，衣着典雅，穿着一袭银灰色的古希腊风格长袍——正是最新的时尚。
 
-她在门口犹豫了一下。“我不是有意打扰你的，亚瑟，可是有……哦，失礼了，我不知道你有客人。”
+她在门口犹豫了一下。「我不是有意打扰你的，亚瑟，可是有……哦，失礼了，我不知道你有客人。」
 
-迪科斯塔轻轻挽住她的手臂。“你来得正好，亲爱的。让我介绍一下著名的布伦特·达尔格林。”他揽住她的腰。“我太太，玛丽（Marie）。”
-
----
+迪科斯塔轻轻挽住她的手臂。「你来得正好，亲爱的。让我介绍一下著名的布伦特·达尔格林。」他揽住她的腰。「我太太，玛丽（Marie）。」
 
 ===Original===
 Brent took her hand and smiled into her large brown eyes. She returned his greeting warmly—with exactly the right amount of pressure on his hand. A loving wife, a pleasant home—Arthur Di Costa was a model of the modern gentleman. The painting in the museum seemed unimportant in the face of all this normality.
@@ -274,6 +261,7 @@ The same subtle transformation as the painting in the museum. Something about a 
 Di Costa seemed flattered by his famous guest’s interest. They discussed the many problems of a painting and their happy or unhappy solution. Blushing slightly, Marie was coaxed into standing under her portrait. She pretended not to notice the dissecting artistic analysis that could be so embarrassing to the outsider. “That blue hollow in the neck helps the form…” “… the effect of the gold hair on the cheekbones…” She turned her head “just so,” and “a little more” while they talked.
 
 ===Chinese===
+
 布伦特握住她的手，对她那双棕色的大眼微笑。她热情地回礼——握手的力度恰到好处。恩爱的妻子，温馨的家——亚瑟·迪科斯塔堪称现代绅士的典范。在这一切再正常不过的氛围中，博物馆里那幅画似乎无足轻重了。
 
 就在他握住她手的那一刹那，他的目光被门旁挂着的一幅肖像画吸引了过去。
@@ -282,11 +270,9 @@ Di Costa seemed flattered by his famous guest’s interest. They discussed the m
 
 和博物馆那幅画一模一样的微妙变化。嘴角某种扭曲——她从画中望出来时，眼中那种挥之不去的神情。他把目光从画上撕开，但已经来不及了，迪科斯塔已经注意到他的注视。
 
-“那一定是一种奇怪的感觉，”迪科斯塔笑着说，“同时见到我美丽的玛丽和她的肖像。不过来，我给您看看。”他碰了碰画框，柔和的光洒满了整幅画。布伦特含糊地客套了一句，凑近了些，仿佛只要靠得近些就能解答他的疑问。
+「那一定是一种奇怪的感觉，」迪科斯塔笑着说，「同时见到我美丽的玛丽和她的肖像。不过来，我给您看看。」他碰了碰画框，柔和的光洒满了整幅画。布伦特含糊地客套了一句，凑近了些，仿佛只要靠得近些就能解答他的疑问。
 
-迪科斯塔似乎因这位著名客人的兴致而倍感荣幸。他们讨论着一幅画的诸多难题，以及它们圆满或不如人意的解决。玛丽微微涨红了脸，被哄着站到自己的肖像下面。她假装没注意到那种对局外人来说可能十分尴尬的、解剖式的艺术分析。“脖子上那块蓝色的凹陷有助于形体……”“……金色的头发在颧骨上的效果……”他们说着，她把头转得“刚好这样”，再“多转一点”。
-
----
+迪科斯塔似乎因这位著名客人的兴致而倍感荣幸。他们讨论着一幅画的诸多难题，以及它们圆满或不如人意的解决。玛丽微微涨红了脸，被哄着站到自己的肖像下面。她假装没注意到那种对局外人来说可能十分尴尬的、解剖式的艺术分析。「脖子上那块蓝色的凹陷有助于形体……」「……金色的头发在颧骨上的效果……」他们说着，她把头转得「刚好这样」，再「多转一点」。
 
 ===Original===
 Yet all during the discussion a small part of Brent’s mind was weighing and analyzing. The *how* of the paintings was becoming clearer although the *why* still escaped him. It wasn’t that there was an alienness in the figure itself, it was more as if the person were looking at something totally strange to worldly eyes.
@@ -308,25 +294,24 @@ She rose, smiling. “You have been a most delightful guest,” she laughed. “
 “I may take you up on that,” Brent said.
 
 ===Chinese===
+
 然而在整个讨论期间，布伦特脑子里始终有一小部分在掂量、在分析。那些画是*怎么*画出来的，这一点越来越清晰，尽管*为什么*仍令他困惑。并不是说人物本身带有某种异质感，倒更像这个人正在注视着某种世俗之眼完全陌生的东西。
 
 他感到一阵隐隐的头痛初起，那些受挫的念头在脑中晕头转向地朝内打转，越收越紧。墙柜上传来一声悦耳的钟鸣，带来了一个受欢迎的打断。迪科斯塔告了声罪，走出房间——把布伦特和玛丽单独留下。他们刚坐下，迪科斯塔就回来了，一副收到了坏消息的模样。
 
-“我得请您见谅，我的律师想立刻见我——关于我产业的一件小事，但很重要。这个时候离开，我实在太遗憾了。我们改日一定要继续聊聊。请不要因为我就走了，达尔格林先生——舍下任凭您使用。”
+「我得请您见谅，我的律师想立刻见我——关于我产业的一件小事，但很重要。这个时候离开，我实在太遗憾了。我们改日一定要继续聊聊。请不要因为我就走了，达尔格林先生——舍下任凭您使用。」
 
-丈夫离开后，布伦特和玛丽·迪科斯塔闲聊着不着边际的话题，他们*不得不*如此，因为他完全不知道什么才算切题。你总不能走到一个初次见面的女士面前问：“夫人，您丈夫画的是怪物吗？又或者您涉猎巫术！这就是秘密所在？”
+丈夫离开后，布伦特和玛丽·迪科斯塔闲聊着不着边际的话题，他们*不得不*如此，因为他完全不知道什么才算切题。你总不能走到一个初次见面的女士面前问：「夫人，您丈夫画的是怪物吗？又或者您涉猎巫术！这就是秘密所在？」
 
 他飞快地瞟了一眼手表，认定该走了，免得把客人的好感磨光了。
 
 转身去点烟时，他的目光落在了壁炉台上那只座钟上。他吃了一惊。
 
-“哎呀，已经三点半了！恐怕我得告辞了。”
+「哎呀，已经三点半了！恐怕我得告辞了。」
 
-她微笑着站起身。“您真是一位最令人愉快的客人，”她笑道，“我想我代表亚瑟也代表我自己说一句：希望能再见到您。”
+她微笑着站起身。「您真是一位最令人愉快的客人，」她笑道，「我想我代表亚瑟也代表我自己说一句：希望能再见到您。」
 
-“那我就当真了。”布伦特说。
-
----
+「那我就当真了。」布伦特说。
 
 ===Original===
 Their forward progress was suddenly impeded as the elevator swung open to discharge a small bundle of screaming humanity. Dazed, Brent realized it was a young girl as she swept past. The child collapsed on Marie Di Costa’s shoulder, her golden hair shaking with muffled sobs. A plastic doll with a shattered head gave mute evidence of the source of the disturbance.
@@ -344,21 +329,20 @@ These seemingly innocent words, while having no affect on the little girl, had a
 “Arthur is not Dotty’s father, Mr. Dalgreen. You see, this is my second marriage. He… I mean we cannot have children.” She spoke the words as if they were a pain, heavy within her.
 
 ===Chinese===
+
 他们正要往外走，电梯忽然打开了，吐出一团尖叫的小人儿。布伦特一愣，才看清那是个小女孩，她一阵风似的冲了过来。那孩子扑倒在玛丽·迪科斯塔肩头，金色的头发随着压抑的抽泣一抖一抖。一个脑袋碎掉的塑料娃娃，无声地说明了这场骚动的缘由。
 
 布伦特不自在地站在一旁，等哭声平息。玛丽朝他会心地笑了笑，同时好说歹说劝那孩子至少跟客人打个招呼。他得到的回报，是看到一张通红的、挂满泪痕的小脸。
 
-“多蒂（Dotty），来见见达尔格林先生。”
+「多蒂（Dotty），来见见达尔格林先生。」
 
-“您好，达尔格林先生……可是妈妈，那个男孩踩了我的娃娃，娃娃碎了他还笑，然后……”这件事又难以承受了——泪水重新沿着那两条久经训练的水道奔涌而下。
+「您好，达尔格林先生……可是妈妈，那个男孩踩了我的娃娃，娃娃碎了他还笑，然后……」这件事又难以承受了——泪水重新沿着那两条久经训练的水道奔涌而下。
 
-“别哭了，多蒂。你不会想让爸爸看到你这个样子的。”布伦特建议道。
+「别哭了，多蒂。你不会想让爸爸看到你这个样子的。」布伦特建议道。
 
 这几句看似无心的话，对小女孩毫无影响，对她母亲却影响极大。她的脸刷地白了。
 
-“亚瑟不是多蒂的父亲，达尔格林先生。您要知道，这是我第二次结婚。他……我的意思是，我们不能生孩子。”她说这番话时，仿佛那是压在她心头的一桩沉重的苦痛。
-
----
+「亚瑟不是多蒂的父亲，达尔格林先生。您要知道，这是我第二次结婚。他……我的意思是，我们不能生孩子。」她说这番话时，仿佛那是压在她心头的一桩沉重的苦痛。
 
 ===Original===
 Brent was slightly embarrassed—yet elated at the same time. This was the first crack in the façade of normality that concealed the occupants of the house. Her sudden change of expression could only mean that there was something troubling her—something he would give his last tube of oil paint to find out. Perhaps it wasn’t the secret hidden in the painting, but there must be a relationship somewhere. He was determined to search it out.
@@ -368,21 +352,19 @@ Apartment lights were out all over the city, the daytime world was asleep. Brent
 The wine was going flat, but the view of the city never would. New York, the eternal wonder city. The soft lights of his studio threw no reflections on the window, and his sight travelled easily over the architectural fairyland. Sparkling search-beams swept across the sky, throwing an occasional glint as they slid across a jetcar or a stratoplane. A thousand lights of a thousand hues twinkled in the city below. Even here on the one-hundred-eightieth floor he could hear the throbbing roar of its ceaseless activity. This was the foremost of the cities of man, yet somewhere in that city was a man who was… not quite human.
 
 ===Chinese===
+
 布伦特略感尴尬——同时又一阵振奋。这是遮掩着这栋房子里住户的那层正常表象上，露出的第一道裂缝。她突然变色的表情只可能意味着一件事：有什么事在困扰着她——那件事，他情愿搭上最后一管油画颜料也要弄清楚。也许那并不是画里藏着的秘密，但二者之间一定存在某种关联。他下定决心要把它挖出来。
 
 全城公寓的灯都熄了，白昼的世界正在沉睡。布伦特在大椅子里动了动身子，伸手去够那杯正在茶几上慢慢走气的勃艮第气泡酒。有点走气了——但仍非常好喝。这是他允许自己的少数奢侈之一。对于一个靠出卖自己的情感反应、再将其转化为色彩为生的人来说，这种奢侈实在可以称之为必需品。
 
 酒会走气，但这座城市的景色永远不会。纽约，永恒的奇迹之城。他画室里柔和的灯光在窗上没有留下任何反光，他的目光轻松地掠过那片建筑仙境。璀璨的探照灯光束横扫天际，偶尔从一架喷气汽车或同温层飞机上掠过时，闪出一道亮光。下方城市里，一千种色调的千万盏灯在闪烁。即便在这第一百八十层楼上，他仍能听到它那永不休止的活力所发出的轰鸣。这是人类最伟大的城市，然而在这座城市的某处，有一个人……并不完全是人类。
 
----
-
 ===Original===
 Brent had the partial answer, he was sure of that. He had found the missing factor in one of his own paintings. It was the only one he was even slightly pleased with. He had turned it out in nine solid hours of work, one of the “dangerous exposures” the doctors talked about. He had it propped on the video console, a stark vista of Mare Imbrium in the afternoon—moon time. It was a canvas touched with the raw grandeur of eternal space. It had a burning quality that reacted on human sight. An alien landscape seen through a human eye. Just as the Di Costa canvases were human scenes seen through a different eye. Perhaps not totally foreign to earth—they weren’t that obvious. Now that he understood, though; the influence was unmistakable.
 
 ===Chinese===
-布伦特已经有了部分的答案，他对此确信不疑。他在自己的一幅画里找到了那个缺失的因子。那是他唯一稍微满意的一幅。那是他连续工作九个小时画出来的，是医生们所说的“危险暴露”之一。他把它立在视频控制台上——一幅午后（月球时间）雨海（Mare Imbrium）的苍凉景象。那是一幅沾染着永恒太空那原始壮丽的画布。它有一种灼人的特质，能冲击人的视觉。透过一只人类的眼睛看到的异星风景。正如迪科斯塔的画布，是用另一只眼睛看到的人间场景。也许并非与地球毫无瓜葛——它们没那么明显。不过既然他懂了，那种影响便无可置疑。
 
----
+布伦特已经有了部分的答案，他对此确信不疑。他在自己的一幅画里找到了那个缺失的因子。那是他唯一稍微满意的一幅。那是他连续工作九个小时画出来的，是医生们所说的「危险暴露」之一。他把它立在视频控制台上——一幅午后（月球时间）雨海（Mare Imbrium）的苍凉景象。那是一幅沾染着永恒太空那原始壮丽的画布。它有一种灼人的特质，能冲击人的视觉。透过一只人类的眼睛看到的异星风景。正如迪科斯塔的画布，是用另一只眼睛看到的人间场景。也许并非与地球毫无瓜葛——它们没那么明显。不过既然他懂了，那种影响便无可置疑。
 
 ===Original===
 He also had substantiating evidence. The Law was the Law and genes would always be genes. Man and ape are warm-blooded mammals, close relatives among the anthropoids. Yet even with this close heritage, there could be no interbreeding. Offspring were out of the question; they were a genetic impossibility.
@@ -396,6 +378,7 @@ Leaning out slightly, he could see the moon riding through the thin clouds and t
 This was useless thinking though. Don’t invent more monsters until you’ve caught your first. A night’s sleep first. After that, he could start setting his traps out tomorrow.
 
 ===Chinese===
+
 他还有佐证。法则是法则，基因终究是基因。人和猿都是温血哺乳动物，是人科动物中关系亲近的亲戚。然而即便血缘如此之近，也无法杂交。后代根本无从谈起；那是遗传学上的不可能。
 
 由此推论，异质感就是字面意义上的异质。一个不是人——*智人*（*Homo sapiens*）——的男人，永远不可能和人类的妻子生下孩子。玛丽·迪科斯塔是人类，她有一个泪流满面、货真价实的人类女儿为证。亚瑟·迪科斯塔没有孩子。
@@ -406,8 +389,6 @@ This was useless thinking though. Don’t invent more monsters until you’ve ca
 
 不过这都是无用的胡思乱想。在抓到第一只怪物之前，别凭空再造出更多来。先睡一觉。之后，明天他就可以开始布下陷阱了。
 
----
-
 ===Original===
 For the tenth time, Brent threw a half-eaten candy bar into the receptacle and started down the street. Being a private eye was so easy in the teleshows—but how different the reality was! He had been shadowing Arthur Di Costa for three days now, and it was ruining his digestion. Whenever his quarry stopped, he stopped—often on the crowded city streets. Loitering was too obvious, so he found himself constantly involved with the vending machines that lined the streets. The news sheets were easily thrown away, but he felt obliged at least to sample the candy bars.
 
@@ -416,13 +397,12 @@ Di Costa was just stepping onto the Fifth Avenue walkway. Brent got on a few hun
 The little man handed what appeared to be a folded piece of paper to the surprised painter. Before Di Costa could say anything, the man stepped off the walkway onto a safety platform. With a quick movement, surprising in a man of his chunky build, he vaulted the guard barrier and stepped onto the downtown walkway.
 
 ===Chinese===
+
 布伦特第十次把吃了一半的糖果棒扔进垃圾桶，转身沿着街道走下去。在电视节目里，当私家侦探多容易啊——可现实却大不相同！他已经跟踪亚瑟·迪科斯塔三天了，这差事正在毁掉他的消化功能。每当他的目标停下，他也停下——往往就停在熙熙攘攘的城市街道上。干站着太显眼了，于是他发现自己不得不和沿街的自动售货机打交道。报纸倒好办，随手就能扔掉，可那些糖果棒，他总觉得至少得尝一口。
 
 迪科斯塔正踏上第五大道的传送步道。布伦特在他身后几百英尺处上去。他们以标准的每小时十五英里的速度缓缓向城北滑行。步道穿过第五十七街时，一个穿黑底金线西装的小个子男人轻快地跳了上来。直到他在迪科斯塔身旁停下、拍了拍他的肩膀，布伦特才注意到他。迪科斯塔带着微笑转过身——笑容又慢慢变成了困惑的表情。
 
 那小个子把一样东西递给满脸惊讶的画家，那似乎是张折叠的纸条。迪科斯塔还没来得及说话，那人就跨下步道，站到了安全平台上。以他那敦实的体格来说，这一连串动作快得惊人——他翻身越过护栏，跳上了往城南去的步道。
-
----
 
 ===Original===
 Brent could only stare open-mouthed as the black figure swept by him and was lost in the crowds. Surprised by the entire action, he turned back to find Di Costa staring directly into his eyes!
@@ -434,15 +414,14 @@ Whatever course of action he might have considered was lost. Di Costa took the i
 Brent waved back and did the only thing possible. As he walked slowly forward he saw that Di Costa’s curiosity had gotten the better of him. Brent watched him open the note, read it—and change suddenly. The man’s arm dropped to his side, his body stiffened. Staring straight ahead, he stood on the walkway, eyes fixed and as full as a Roman portrait bust.
 
 ===Chinese===
+
 布伦特只能目瞪口呆地看着那道黑色的身影从身边掠过，消失在人群中。被这一连串变故搞得措手不及，他转过身，却发现迪科斯塔正直直地盯着他的眼睛！
 
 他原本可能盘算的任何应对都落了空。迪科斯塔抢了先。他微笑着挥手。隔着街道的嘈杂，布伦特隐隐约约听见他的声音。
 
-“达尔格林先生，这边！”
+「达尔格林先生，这边！」
 
 布伦特挥了挥手，做了唯一能做的事。他慢慢走上前，看见迪科斯塔的好奇心占了上风。布伦特眼看着他打开纸条，读了一遍——然后骤然变了。那人的手臂垂到身侧，身体僵直了。他站在步道上，两眼直勾勾地望着前方，目光凝滞，像一尊罗马肖像半身像。
-
----
 
 ===Original===
 Dalgreen hurried toward the man. Events were going too fast. He had more than a suspicion that the note and the short man were somehow connected with the secret of the paintings. He stepped forward.
@@ -454,6 +433,7 @@ They rode uptown side by side. Brent leaned on the railing while Di Costa remain
 He leaped back in surprise—passing through the space formerly occupied by Di Costa. Gone—while he had been studying the note! Leaning over the rail he had a quick glimpse of the stiff figure entering the Central Park Skyport. Cursing himself for his stupidity, Brent changed lanes and raced back to the Skyport entrance.
 
 ===Chinese===
+
 达尔格林快步走向那个人。事态发展得太快了。他不止是怀疑——那张纸条和那个矮个子男人，必定和画中的秘密有所关联。他迈步上前。
 
 那人直视前方，视而不见，听而不闻。布伦特觉得自己有理由从他指间取下那张神秘的纸条。一面是空白的，另一面却有一个无法辨认的符号——一个古怪的记号，由流畅的曲线和横亘其上的断续绿线交织而成。他这辈子从未见过与之相似的东西。
@@ -461,8 +441,6 @@ He leaped back in surprise—passing through the space formerly occupied by Di C
 他们并肩向城北滑行。布伦特倚在栏杆上，迪科斯塔则仍僵在他那奇异的恍惚之中。布伦特手中的纸条是有形的证据，证明他的怀疑并非毫无根据。他再次端详它时，感到手上一阵说不清的酥麻。那纸条似乎在振动，正以某种未知的方式挣脱他的手。在他惊愕的注视下，它忽然发出光来，然后消失了！上一刻他还捏着它，下一刻手里便空空如也。
 
 他惊讶地往后一跳——正好穿过迪科斯塔刚才站着的位置。人不见了——就在他研究纸条的时候！他探身越过栏杆，匆匆瞥见那个僵硬的身影正走进中央公园空港（Central Park Skyport）。布伦特暗骂自己蠢笨，换到另一条步道，飞奔回空港入口。
-
----
 
 ===Original===
 His luck still held. Di Costa was on the outgoing air cab line. It would take him at least ten minutes to get a cab this time of day. With a little speed and a few greased palms Brent could rent a Fly-Your-Own before the other man was airborne.
@@ -474,6 +452,7 @@ The air cab stayed at the 10,000 foot level. Brent cruised at 8,000, lagging sli
 He suddenly felt elated. The strange symbol on the note, the note that disappeared in such an inexplicable fashion, *proved* the existence of alien hidden forces. Every mile that rushed under his plane brought him closer to the answer. He didn’t fear death—it was no longer a stranger to him. The moments of time left to him might be made more satisfactory if he ferreted out this secret. He smiled to himself.
 
 ===Chinese===
+
 他的运气还在。迪科斯塔排在出发的空中出租车队伍里。这个时段，他至少要等十分钟才能等到一辆。只要手脚快点、再塞几把钱打点，布伦特就能赶在那人升空之前租到一架自助飞行器。
 
 不一会儿，那辆橙黑相间的出租车从起飞圈里腾空而起，紧随其后的是布伦特那架蓝色的轻型飞机。两架飞行器向北飞去，消失在哈德逊河上空的远方。
@@ -481,8 +460,6 @@ He suddenly felt elated. The strange symbol on the note, the note that disappear
 那辆出租车保持在海拔一万英尺的高度。布伦特在八千英尺巡航，稍稍落后，待在对方飞机的盲区里。整件事发展得太快了，令他心神不宁。他有一种感觉：自己已不再是一个自由行动的人，而是在自己做出决定之前，就被推着卷入了某些事情。
 
 他忽然感到一阵振奋。纸条上那个奇怪的符号，那张以如此费解的方式消失的纸条，*证明*了隐秘的异星力量的存在。飞机下每掠过一英里，他就离答案更近一步。他不怕死——死亡早已不是陌生人。如果他能挖出这个秘密，剩下的时日或许会过得更惬意些。他暗自微笑。
-
----
 
 ===Original===
 Fifteen minutes later the two ships grounded at the Municipal Skyport in Poughkeepsie. Brent parked the ship and followed his quarry down to the street level. Except for a certain stiffness in his movements, Di Costa seemed normal. He walked quickly and turned into an office building before Brent could catch up with him.
@@ -496,6 +473,7 @@ With the realization that he was trapped came the knowledge that there was very 
 The elevator dropped down to a level that must have been far beneath the basement floor. The door slid slowly back.
 
 ===Chinese===
+
 十五分钟后，两架飞行器降落在了波基普西（Poughkeepsie）的市政空港。布伦特停好飞机，跟着目标下到街道层。除了动作有些僵硬之外，迪科斯塔看起来一切正常。他走得很快，在布伦特追上之前就拐进了一栋办公楼。
 
 布伦特顾不上谨慎了，拔腿就跑。他冲进大堂时，电梯门正好关上。他按下呼叫按钮，电梯却继续上升。指示灯停在四楼，然后又缓缓沉了下来。
@@ -504,9 +482,7 @@ The elevator dropped down to a level that must have been far beneath the basemen
 
 意识到自己中了圈套的同时，他也明白自己几乎无能为力。只能等着看门开时，外面会是谁——或者*什么东西*！
 
-电梯一直降到一层，那一定远在地基之下。门缓缓滑开了。
-
----
+电梯一直降到某个层面，那一定远在地基之下。门缓缓滑开了。
 
 ===Original===
 The room was *not* what he had expected. Not that he had any idea of what there would be; it was just—just that this room was so ordinary!
@@ -530,27 +506,26 @@ The redhead pulled the sheet of paper out of her typewriter and pushed it into t
 “That, lady, is the world’s best understatement! Just *what* happened to him today… and what is this place?”
 
 ===Chinese===
+
 这个房间*不是*他预想的样子。倒不是说他心里有什么具体的设想；只是——只是这间屋子实在太普通了！
 
 普通——除了那面侧墙。那是不可能的。那是一面玻璃墙，望进去是一片巨大的、漩涡翻涌的水域——可那里根本没有玻璃！那是竖立起来的海洋表面。他感到自己被吸了进去，正坠入其中。
 
 那面墙忽然变成了漆黑色，感觉消失了。他这才头一次意识到，房间里不止他一个人。一张镀铬的办公桌后面坐着一个姑娘。一个美丽的姑娘，一头笔直的古铜色头发，一双绿色的眼睛。
 
-“未经训练的人不该盯着那台机器看，达尔格林先生；它对心智有不良影响。请进吧？”
+「未经训练的人不该盯着那台机器看，达尔格林先生；它对心智有不良影响。请进吧？」
 
-他下巴都要掉了。“你怎么知道我的名字？你是谁？这是什么地……”
+他下巴都要掉了。「你怎么知道我的名字？你是谁？这是什么地……」
 
-“请您先坐下，我一会儿就过来。”
+「请您先坐下，我一会儿就过来。」
 
 布伦特看出，他不出去，电梯就会一直停在这里。他走进房间，门在身后滑上，这对他士气毫无帮助。他已经陷到了脖子，而对方完全掌握了局面。他坐下了。
 
 那红发姑娘从打字机里抽出那张纸，推进那面奇怪的墙里。墙又一次呈现出海底的模样。布伦特把目光移开，直到她转过身来，额头微微蹙起一道浅纹。
 
-“您一直对亚瑟·迪科斯塔的行踪很感兴趣，达尔格林先生。也许您有些问题想问我？”
+「您一直对亚瑟·迪科斯塔的行踪很感兴趣，达尔格林先生。也许您有些问题想问我？」
 
-“女士，这可真是世界上最轻描淡写的说法了！他今天*到底*怎么了……这又是个什么地方？”
-
----
+「女士，这可真是世界上最轻描淡写的说法了！他今天*到底*怎么了……这又是个什么地方？」
 
 ===Original===
 She leaned forward and pointed. “You’re responsible for Mr. Di Costa’s visit here today. You were observed following him, so we brought him in, in the hope that you would come also. The message he received was a code word designed to trigger an automatic response planted in his mind. He came directly here, controlled by the posthypnotic suggestion.”
@@ -560,13 +535,12 @@ She leaned forward and pointed. “You’re responsible for Mr. Di Costa’s vis
 “A simple matter! It was written on a material made entirely of separate molecules. A small charge of energy held them together for a brief period of time. The charge leaked out and the material merely separated into its constituent molecules.”
 
 ===Chinese===
-她探身向前，指了指。“迪科斯塔先生今天来这里，全拜您所赐。有人观察到您在跟踪他，所以我们就把他带了进来，指望您也会跟来。他收到的那条信息是一个暗语，旨在触发植入他脑海中的自动反应。他在催眠后暗示的控制下，径直来到了这里。”
 
-“可那纸条，”他叫道。
+她探身向前，指了指。「迪科斯塔先生今天来这里，全拜您所赐。有人观察到您在跟踪他，所以我们就把他带了进来，指望您也会跟来。他收到的那条信息是一个暗语，旨在触发植入他脑海中的自动反应。他在催眠后暗示的控制下，径直来到了这里。」
 
-“小事一桩！它是用一种完全由独立分子构成的材料写的。一小股能量把它们短暂地聚合在一起。能量一泄漏，材料就仅仅分解成它原有的分子了。”
+「可那纸条，」他叫道。
 
----
+「小事一桩！它是用一种完全由独立分子构成的材料写的。一小股能量把它们短暂地聚合在一起。能量一泄漏，材料就仅仅分解成它原有的分子了。」
 
 ===Original===
 The utter impossibility of the situation was striking home. The evidences of a superior culture were unmistakable. These people were his.…
@@ -582,19 +556,18 @@ The girl twirled her pencil slowly, her piercing stare seeming to penetrate his 
 “The entire Earth is our sanitarium. Mixed in with your population are a great number of our mentally ill.”
 
 ===Chinese===
+
 整个局面那彻头彻尾的不可能性，终于落到实处。一种高等文化的证据无可辩驳。这些人就是他的……
 
-“外星人，达尔格林先生——我想您可以这么叫我们。是的。我能清清楚楚地读懂您的心思。这正是您今天来到这里的原因。亚瑟·迪科斯塔书房里的一台思维接收器，在您第一次走进去时就通知了我们您的怀疑。从那以后我们一直在跟踪您，安排了您这次的造访。
+「外星人，达尔格林先生——我想您可以这么叫我们。是的。我能清清楚楚地读懂您的心思。这正是您今天来到这里的原因。亚瑟·迪科斯塔书房里的一台思维接收器，在您第一次走进去时就通知了我们您的怀疑。从那以后我们一直在跟踪您，安排了您这次的造访。
 
-“我会把能告诉您的都告诉您，达尔格林先生。我们不是地球人，事实上，我们来自你们的太阳系之外。坦白说，这间办公室是一家疗养院的门诊部！”
+『我会把能告诉您的都告诉您，达尔格林先生。我们不是地球人，事实上，我们来自你们的太阳系之外。坦白说，这间办公室是一家疗养院的门诊部！」
 
-“疗养院！”布伦特叫道。“这只是门诊部……那疗养院在哪儿？”
+「疗养院！」布伦特叫道。「这只是门诊部……那疗养院在哪儿？」
 
 姑娘慢慢地转着铅笔，那道犀利的目光似乎穿透了他的眼睛——直抵他的大脑。
 
-“整个地球就是我们的疗养院。混在你们人口中的，有我们大量的精神病患者。”
-
----
+「整个地球就是我们的疗养院。混在你们人口中的，有我们大量的精神病患者。」
 
 ===Original===
 The floor seemed to tilt under Brent’s feet. He clutched the edge of the desk. “Then Di Costa must be one of your outpatients. Is *he* insane?”
@@ -610,19 +583,18 @@ Brent thought of the brilliant Di Costa as a moron, and the inference shook his 
 “Di Costa spent his childhood on his home planet, living in an ‘alien’ environment. These first impressions drive deep into the subconscious, you know. His new personality has no awareness of them—but they are there, nonetheless. When he is painting, these same impressions bypass his conscious mind and operate directly on his thalamus. It takes a keen eye to detect their effect on the final work. May I congratulate you, Mr. Dalgreen?”
 
 ===Chinese===
-地板似乎在布伦特脚下倾斜了。他紧紧抓住桌沿。“那么迪科斯塔一定是你们的门诊病人之一了。*他*疯了？”
 
-姑娘平静地说。“严格说来，不算疯。他患有先天性的智力低下；他的病无法治愈。”
+地板似乎在布伦特脚下倾斜了。他紧紧抓住桌沿。「那么迪科斯塔一定是你们的门诊病人之一了。*他*疯了？」
 
-布伦特想到才华横溢的迪科斯塔竟是个低能儿，这个推论撼动了他的心智。“那你们种族的平均智商一定……”
+姑娘平静地说。「严格说来，不算疯。他患有先天性的智力低下；他的病无法治愈。」
 
-“超出了您的理解能力，”她说。“在你们人类看来，迪科斯塔是正常的，实际上还远高于常人。
+布伦特想到才华横溢的迪科斯塔竟是个低能儿，这个推论撼动了他的心智。「那你们种族的平均智商一定……」
 
-“在他的母星上，他不够聪明，无法在那个高度整合的社会中找到自己的位置。他成了国家的受监护者。他的身体被改造成与智人一模一样。我们给了他一副新的身体和一个新的人格——但我们无法改变他的基本智力。这就是他待在地球上的原因——一个方枘恰好插进了方凿。
+「超出了您的理解能力，」她说。「在你们人类看来，迪科斯塔是正常的，实际上还远高于常人。
 
-“迪科斯塔的童年是在他的母星上度过的，生活在一个‘异质’的环境里。你要知道，这些最初的印象深深扎进了潜意识。他的新人格对它们毫无察觉——可它们依然存在。当他作画时，这些印象绕过他的意识，直接作用于他的丘脑。需要一双敏锐的眼睛才能察觉它们对最终作品的影响。请允许我向您道贺，达尔格林先生？”
+『在他的母星上，他不够聪明，无法在那个高度整合的社会中找到自己的位置。他成了国家的受监护者。他的身体被改造成与智人一模一样。我们给了他一副新的身体和一个新的人格——但我们无法改变他的基本智力。这就是他待在地球上的原因——一个方枘恰好插进了方凿。
 
----
+『迪科斯塔的童年是在他的母星上度过的，生活在一个『异质』的环境里。你要知道，这些最初的印象深深扎进了潜意识。他的新人格对它们毫无察觉——可它们依然存在。当他作画时，这些印象绕过他的意识，直接作用于他的丘脑。需要一双敏锐的眼睛才能察觉它们对最终作品的影响。请允许我向您道贺，达尔格林先生？」
 
 ===Original===
 Brent smiled ruefully, “I’m a little sorry now that I did. What are your plans for me? I imagine they don’t include a return to my earthly ‘asylum’?”
@@ -636,7 +608,8 @@ Every muscle jerked with spasmodic activity, halting his plunge in midair. Crash
 “Never underestimate your opponent, Brent Dalgreen. I adopted the earthly form of a woman for just this reason. I find your people much easier to handle. They never suspect that I am… more than what they see. I will release your mind from my control, but please don’t force me to resume it.”
 
 ===Chinese===
-布伦特苦笑了一下。“我现在倒有点后悔了。你们打算怎么处置我？我想，总不会包括把我送回我在地球上的这座‘疯人院’吧？”
+
+布伦特苦笑了一下。「我现在倒有点后悔了。你们打算怎么处置我？我想，总不会包括把我送回我在地球上的这座『疯人院』吧？」
 
 姑娘把双手交叠在膝上。她低头看着自己的手，仿佛不想在说出下一句话时与布伦特对视。然而，他并没有等着听。如果能制服这个姑娘，他也许能找到电梯的控制开关——任何机会都值得一试。他绷紧肌肉，纵身跃起。
 
@@ -644,9 +617,7 @@ Every muscle jerked with spasmodic activity, halting his plunge in midair. Crash
 
 每一块肌肉都痉挛般地抽搐着，把他在半空中硬生生定住。他重重地摔在桌上，一动不动；每一块肌肉都在那凶猛的异星控制下隐隐作痛。红发姑娘抬起头来——双目燃烧着她骤然展现出的力量。
 
-“永远不要低估你的对手，布伦特·达尔格林。我之所以化身为一个地球女人的形象，正是为此。我发现你们人类好对付得多。他们从不怀疑我……比他们所看到的更多。我会解除对你心智的控制，但请别逼我重新启用它。”
-
----
+「永远不要低估你的对手，布伦特·达尔格林。我之所以化身为一个地球女人的形象，正是为此。我发现你们人类好对付得多。他们从不怀疑我……比他们所看到的更多。我会解除对你心智的控制，但请别逼我重新启用它。」
 
 ===Original===
 Brent sank to the floor, his heart pumping wildly, his body vibrating from the unnatural spasm.
@@ -658,15 +629,14 @@ Brent controlled his breathing enough to allow him to speak. “You… intend to
 “Not at all Mr. Dalgreen, our philosophy forbids killing except for the most humane reasons. Your physical body will be changed to conform to the environment of another of our sanitarium planets. We will of course remove all the radiation damage. You can look forward to a long and interesting life. If you agree to cooperate you will be allowed to keep your present personality.”
 
 ===Chinese===
+
 布伦特瘫倒在地板上，心脏狂跳不止，身体因那反常的痉挛还在颤动。
 
-“我是这家……疗养院的院长，所以您也明白，我绝不愿让我们的工作暴露在你们政府窥探的目光之下。我不得不把您处理掉。”
+「我是这家……疗养院的院长，所以您也明白，我绝不愿让我们的工作暴露在你们政府窥探的目光之下。我不得不把您处理掉。」
 
-布伦特勉强压住喘息，让自己能说出话来。“你……打算……杀了我？”
+布伦特勉强压住喘息，让自己能说出话来。「你……打算……杀了我？」
 
-“完全不是，达尔格林先生，我们的哲学禁止杀戮，除非出于最人道的原因。您的肉身将被改造，以适应我们另一座疗养院星球的环境。我们当然会清除所有的辐射损伤。您可以期待一段漫长而有趣的人生。如果您同意合作，您将被允许保留现有的人格。”
-
----
+「完全不是，达尔格林先生，我们的哲学禁止杀戮，除非出于最人道的原因。您的肉身将被改造，以适应我们另一座疗养院星球的环境。我们当然会清除所有的辐射损伤。您可以期待一段漫长而有趣的人生。如果您同意合作，您将被允许保留现有的人格。」
 
 ===Original===
 “What kind of a planet is it?” Brent asked hurriedly. He realized from the girl’s tones that the interview was almost at an end.
@@ -676,9 +646,10 @@ Brent controlled his breathing enough to allow him to speak. “You… intend to
 Brent had a last, ragged thought as unconsciousness overcame him. He was going to *live*… and work… and there must be some fine greens to paint on a chlorine planet.…
 
 ===Chinese===
-“那是个什么样的星球？”布伦特急忙问道。他从姑娘的语气中听出，这场问话已接近尾声。
 
-“和这里截然不同。那是一颗密度极高的行星，大气层是氯气。”她按了一下桌上的一个按钮，转身回到她的打字机前。
+「那是个什么样的星球？」布伦特急忙问道。他从姑娘的语气中听出，这场问话已接近尾声。
+
+「和这里截然不同。那是一颗密度极高的行星，大气层是氯气。」她按了一下桌上的一个按钮，转身回到她的打字机前。
 
 布伦特在失去意识之前，闪过最后一个支离破碎的念头：他还能*活下去*……还能工作……在一颗氯气星球上，一定有某些美丽的绿色可以入画……
 
@@ -692,11 +663,12 @@ He drew a deep breath and delivered what was perhaps the shortest speech ever he
 “The General Staff of the U.S. Army requests Congress to abolish the archaic branch of the armed forces known as the U.S. Navy.”
 
 ===Chinese===
+
 温格罗夫将军（General Wingrove）望着那一排排面孔，却视而不见。他的目光越过了美国国会，越过了这个和煦的六月之日，投向另一个即将到来的日子——那一天，陆军将拥有它命中注定的权位。
 
 他深吸一口气，说出了或许是美国国会这座神圣殿堂里有史以来最简短的一番话：
 
-“美国陆军总参谋部请求国会，废除武装力量中那支名为美国海军的陈旧军种。”
+「美国陆军总参谋部请求国会，废除武装力量中那支名为美国海军的陈旧军种。」
 
 ===Original===
 The aging Senator from Georgia checked his hearing aid to see if it was in operating order, while the press box emptied itself in one concerted rush and a clatter of running feet that died off in the direction of the telephone room. A buzz of excited comment ran through the giant chamber. One by one the heads turned to face the Naval section where rows of blue figures stirred and buzzed like smoked-out bees. The knot of men around a paunchy figure heavy with gold braid broke up and Admiral Fitzjames climbed slowly to his feet.
@@ -710,15 +682,17 @@ Lesser men have quailed before that piercing stare, but General Wingrove was nev
 “I cannot comprehend the general’s attitude, nor can I understand why he has attacked the Navy in this unwarranted fashion. The Navy has existed and will always exist as the first barrier of American defense. I ask you, gentlemen, to ignore this request as you would ignore the statements of any person﻿… er, slightly demented. I should like to offer a recommendation that the general’s sanity be investigated, and an inquiry be made as to the mental health of anyone else connected with this preposterous proposal!”
 
 ===Chinese===
+
 平庸之辈在那道锐利的目光面前早就畏缩了，可温格罗夫将军绝非平庸之辈。海军上将厌恶地甩了甩头，浑身上下每一根线条都透出尊严受辱的愤慨。他转向在座的听众，额角一根青筋突突地跳着。
 
-“我无法理解这位将军的态度，也不明白他为何要以这种毫无道理的方式攻击海军。海军过去存在、将来也永远存在，它是美国国防的第一道屏障。各位先生，我请你们像对待……呃，某个神智略有失常之人的言论那样，对这项请求不予理会。我谨建议对这位将军的精神状况展开调查，并对与这项荒谬提案有关的任何其他人员的精神健康一并质询！”
+「我无法理解这位将军的态度，也不明白他为何要以这种毫无道理的方式攻击海军。海军过去存在、将来也永远存在，它是美国国防的第一道屏障。各位先生，我请你们像对待……呃，某个神智略有失常之人的言论那样，对这项请求不予理会。我谨建议对这位将军的精神状况展开调查，并对与这项荒谬提案有关的任何其他人员的精神健康一并质询！」
 
 ===Original===
 The general smiled calmly. “I understand, Admiral, and really don’t blame you for being slightly annoyed. But, please let us not bring this issue of national importance down to a shallow personal level. The Army has facts to back up this request﻿—facts that shall be demonstrated tomorrow morning.”
 
 ===Chinese===
-将军从容地微微一笑。“我理解，海军上将，也确实不怪您略感恼火。不过，请别让我们把这件关乎国家的大事降到肤浅的个人层面。陆军有事实来支持这项请求——这些事实将于明天上午予以展示。”
+
+将军从容地微微一笑。「我理解，海军上将，也确实不怪您略感恼火。不过，请别让我们把这件关乎国家的大事降到肤浅的个人层面。陆军有事实来支持这项请求——这些事实将于明天上午予以展示。」
 
 ===Original===
 Turning his back on the raging admiral, General Wingrove included all the assembled solons in one sweeping gesture.
@@ -728,13 +702,12 @@ Turning his back on the raging admiral, General Wingrove included all the assemb
 The admiral’s blood pressure mounted to a new record and the gentle thud of his unconscious body striking the floor was the only sound to break the shocked silence of the giant hall.
 
 ===Chinese===
+
 温格罗夫将军把后背留给那位怒火中烧的海军上将，一个挥洒自如的手势把在座全体议员都纳入其中。
 
-“各位先生，到那时再做评判吧，在亲眼见到我们用以支持请求的论据分量之前，切勿匆忙下定论。一个时代即将终结。到了明天早晨，海军就要加入渡渡鸟和雷龙那些老古董的行列了。”
+「各位先生，到那时再做评判吧，在亲眼见到我们用以支持请求的论据分量之前，切勿匆忙下定论。一个时代即将终结。到了明天早晨，海军就要加入渡渡鸟和雷龙那些老古董的行列了。」
 
 海军上将的血压攀升到一个新纪录，他那失去知觉的身躯轻轻砸在地板上的一声闷响，成了打破这座巨大厅堂里那阵震惊静默的唯一声响。
-
----
 
 ===Original===
 The early morning sun warmed the white marble of the Jefferson Memorial and glinted from the soldiers’ helmets and the roofs of the packed cars that crowded forward in a slow-moving stream. All the gentlemen of Congress were there, the passage of their cars cleared by the screaming sirens of motorcycle policemen. Around and under the wheels of the official cars pressed a solid wave of government workers and common citizens of the capital city. The trucks of the radio and television services pressed close, microphones and cameras extended.
@@ -776,9 +749,10 @@ The audience was rooted in a hushed silence, their eyeballs bulging. They contin
 “You see before you a typical example of Army ingenuity, developed in Army laboratories. These motor units are supported on the surface of the water by an intensifying of the surface tension in their immediate area. Their weight is evenly distributed over the surface, causing the shallow depressions you see around them.”
 
 ===Chinese===
+
 观众们呆立当场，鸦雀无声，眼珠子都快瞪出来了。他们继续看着这场令人叹为观止的表演，这时温格罗夫将军又开口了：
 
-“诸位眼前所见，是陆军巧思的一个典型范例，由陆军实验室研发而成。这些车辆之所以能被支撑在水面上，靠的是将其紧邻区域内的表面张力加以增强。它们的重量被均匀地分散在水面上，于是便形成了你们所看到的、环绕在它们四周的那些浅浅的凹陷。”
+「诸位眼前所见，是陆军巧思的一个典型范例，由陆军实验室研发而成。这些车辆之所以能被支撑在水面上，靠的是将其紧邻区域内的表面张力加以增强。它们的重量被均匀地分散在水面上，于是便形成了你们所看到的、环绕在它们四周的那些浅浅的凹陷。」
 
 ===Original===
 “This remarkable feat has been accomplished by the use of the *Dornifier*. A remarkable invention that is named after that brilliant scientist, Colonel Robert A. Dorn, Commander of the Brooke Point Experimental Laboratory. It was there that one of the civilian employees discovered the Dorn effect﻿—under the Colonel’s constant guidance, of course.
@@ -786,9 +760,10 @@ The audience was rooted in a hushed silence, their eyeballs bulging. They contin
 “Utilizing this invention the Army now becomes master of the sea as well as the land. Army convoys of trucks and tanks can blanket the world. The surface of the water is our highway, our motor park, our battleground﻿—the airfield and runway for our planes.”
 
 ===Chinese===
-“这一惊世之举的实现，靠的是「多恩化器」（*Dornifier*）。这项了不起的发明以那位杰出的科学家——布鲁克角实验实验室主任罗伯特·A·多恩上校（Colonel Robert A. Dorn）的名字命名。正是在那里，一位文职雇员发现了多恩效应——当然，是在上校的一贯指导之下。
 
-“借助这项发明，陆军如今既成为陆地之主，也成为海洋之主。陆军的卡车与坦克车队能够覆盖全球。水面就是我们的公路，我们的停车场，我们的战场——我们飞机的机场与跑道。”
+「这一惊世之举的实现，靠的是「多恩化器」（*Dornifier*）。这项了不起的发明以那位杰出的科学家——布鲁克角实验实验室主任罗伯特·A·多恩上校（Colonel Robert A. Dorn）的名字命名。正是在那里，一位文职雇员发现了多恩效应——当然，是在上校的一贯指导之下。
+
+『借助这项发明，陆军如今既成为陆地之主，也成为海洋之主。陆军的卡车与坦克车队能够覆盖全球。水面就是我们的公路，我们的停车场，我们的战场——我们飞机的机场与跑道。」
 
 ===Original===
 Mechanics were pushing a Shooting Star onto the water. They stepped clear as flame gushed from the tail pipe; with the familiar whooshing rumble it sped down the Potomac and hurled itself into the air.
@@ -800,13 +775,15 @@ Mechanics were pushing a Shooting Star onto the water. They stepped clear as fla
 “When this cheap and simple method of crossing oceans is adopted, it will of course mean the end of that fantastic medieval anachronism, the Navy. No need for billion-dollar aircraft carriers, battleships, drydocks and all the other cumbersome junk that keeps those boats and things afloat. Give the taxpayer back his hard-earned dollar!”
 
 ===Chinese===
-“一旦这种跨越海洋的廉价而简便的方法得到采用，那自然就意味着那件荒诞的中世纪遗物——海军——的终结。再也用不着耗资数十亿的航空母舰、战列舰、干船坞，以及其余所有让那些船啊、玩意儿啊漂在水上的累赘破烂。把纳税人辛苦挣来的血汗钱还给他们吧！”
+
+「一旦这种跨越海洋的廉价而简便的方法得到采用，那自然就意味着那件荒诞的中世纪遗物——海军——的终结。再也用不着耗资数十亿的航空母舰、战列舰、干船坞，以及其余所有让那些船啊、玩意儿啊漂在水上的累赘破烂。把纳税人辛苦挣来的血汗钱还给他们吧！」
 
 ===Original===
 Teeth grated in the Naval section as carriers and battleships were called “boats” and the rest of America’s sea might lumped under the casual heading of “things.” Lips were curled at the transparent appeal to the taxpayer’s pocketbook. But with leaden hearts they knew that all this justified wrath and contempt would avail them nothing. This was Army Day with a vengeance, and the doom of the Navy seemed inescapable.
 
 ===Chinese===
-海军席位上牙齿咬得咯咯作响——航母和战列舰竟被称作“船”，而美国其余的海上力量则被随随便便地一股脑归到了“玩意儿”的名下。对纳税人钱包那番赤裸裸的讨好，在众人嘴角只换来一撇冷笑。可他们怀着铅一般沉重的心情清楚，所有这些理直气壮的愤怒与鄙夷都将于事无补。这简直是变本加厉的陆军节，而海军的厄运似乎已无可挽回。
+
+海军席位上牙齿咬得咯咯作响——航母和战列舰竟被称作「船」，而美国其余的海上力量则被随随便便地一股脑归到了「玩意儿」的名下。对纳税人钱包那番赤裸裸的讨好，在众人嘴角只换来一撇冷笑。可他们怀着铅一般沉重的心情清楚，所有这些理直气壮的愤怒与鄙夷都将于事无补。这简直是变本加厉的陆军节，而海军的厄运似乎已无可挽回。
 
 ===Original===
 The Army had made elaborate plans for what they called “Operation Sinker.” Even as the general spoke the publicity mills ground into high gear. From coast to coast the citizens absorbed the news with their morning nourishment.
@@ -814,9 +791,10 @@ The Army had made elaborate plans for what they called “Operation Sinker.” E
 “… Agnes, you hear what the radio said! The Army’s gonna give a trip around the world in a B-36 as first prize in this limerick contest. All you have to do is fill in the last line, and mail one copy to the Pentagon and the other to the Navy﻿…”
 
 ===Chinese===
-陆军为他们所谓的“沉没行动”（Operation Sinker）制定了周密的计划。就在将军讲话的同时，宣传机器已开足马力高速运转。从东海岸到西海岸，公民们一边用着早餐，一边消化着这条新闻。
 
-“……阿格尼丝，你听见广播里说什么了吗！陆军要拿一趟 B-36 环球旅行，作为这次打油诗大赛的头奖。你只要把最后一行填上，一份寄到五角大楼，另一份寄给海军就行……”
+陆军为他们所谓的「沉没行动」（Operation Sinker）制定了周密的计划。就在将军讲话的同时，宣传机器已开足马力高速运转。从东海岸到西海岸，公民们一边用着早餐，一边消化着这条新闻。
+
+「……阿格尼丝，你听见广播里说什么了吗！陆军要拿一趟 B-36 环球旅行，作为这次打油诗大赛的头奖。你只要把最后一行填上，一份寄到五角大楼，另一份寄给海军就行……」
 
 ===Original===
 The Naval mail room had standing orders to burn all the limericks when they came in, but some of the newer men seemed to think the entire thing was a big joke. Commander Bullman found one in the mess hall:
@@ -862,19 +840,19 @@ It took Congress only two months to make up its collective mind. The people were
 They were about to take the final vote in the lower house. If the amendment passed it would go to the states for ratification, and their votes were certain to follow that of Congress. The Navy had fought a last-ditch battle to no avail. The balloting was going to be pretty much of a sure thing﻿—the wet water Navy would soon become ancient history.
 
 ===Chinese===
+
 人民开了口，他们的代表便洗耳恭听。今年是选举年。结果似乎没什么悬念，尤其是考虑到还能削减预算。
 
 国会只花了两个月就拿定了它那集体主意。民众一边倒地支持陆军。这个想法的新奇之处点燃了他们的想象。
 
-众议院即将进行最终表决。如果修正案获得通过，它将交由各州批准，而各州的票数必将追随国会的决定。海军已打了一场徒劳的背水一战。投票结果几乎已成定局——那支“湿水”海军很快就要成为历史了。
+众议院即将进行最终表决。如果修正案获得通过，它将交由各州批准，而各州的票数必将追随国会的决定。海军已打了一场徒劳的背水一战。投票结果几乎已成定局——那支「湿水」海军很快就要成为历史了。
 
 ===Original===
 For some reason the admirals didn’t look as unhappy as they should.
 
 ===Chinese===
-不知为何，那些海军上将们看起来并不像他们理应的那般愁眉苦脸。
 
----
+不知为何，那些海军上将们看起来并不像他们理应的那般愁眉苦脸。
 
 ===Original===
 The Naval Department had requested one last opportunity to address the Congress. Congress had patronizingly granted permission, for even the doomed man is allowed one last speech. Admiral Fitzjames, who had recovered from his choleric attack, was the appointed speaker.
@@ -886,7 +864,8 @@ The Naval Department had requested one last opportunity to address the Congress.
 “Gentlemen of the Congress of the United States. We in the Navy have a fighting tradition. We “damn the torpedoes” and sail straight ahead into the enemy’s fire if that is necessary. We have been stabbed in the back﻿—we have suffered a second Pearl Harbor sneak attack! The Army relinquished its rights to fair treatment with this attack. Therefore we are *counterattacking*!” Worn out by his attacking and mixed metaphors, the Admiral moped his brow.
 
 ===Chinese===
-“美国国会的诸位先生。我们海军有着战斗的传统。我们‘去他的鱼雷’，必要时径直驶入敌人的炮火之中。我们被人从背后捅了刀子——我们遭受了第二次珍珠港式的偷袭！陆军以这次进攻，放弃了它获得公正对待的权利。因此，我们正在 *反击*！”被自己一连串的进攻与杂糅比喻折腾得筋疲力尽，海军上将擦了擦额头。
+
+「美国国会的诸位先生。我们海军有着战斗的传统。我们『去他的鱼雷』，必要时径直驶入敌人的炮火之中。我们被人从背后捅了刀子——我们遭受了第二次珍珠港式的偷袭！陆军以这次进攻，放弃了它获得公正对待的权利。因此，我们正在 *反击*！」被自己一连串的进攻与杂糅比喻折腾得筋疲力尽，海军上将擦了擦额头。
 
 ===Original===
 “Our laboratories have been working night and day on the perfection of a device we hoped we would never be forced to use. It is now in operation, having passed the final trials a few days ago.
@@ -894,9 +873,10 @@ The Naval Department had requested one last opportunity to address the Congress.
 “The significance of this device *cannot* be underestimated. We are so positive of its importance that﻿—we are *demanding* that the *Army* be abolished!”
 
 ===Chinese===
-“我们的实验室日夜不停地致力于完善一种装置，我们原本希望永远不必被迫动用它。如今它已投入运转，几天前刚刚通过了最终试验。
 
-“这种装置的意义 *不容* 低估。我们对它的重要性如此确信——以至于我们 *要求* 废除 *陆军*！”
+「我们的实验室日夜不停地致力于完善一种装置，我们原本希望永远不必被迫动用它。如今它已投入运转，几天前刚刚通过了最终试验。
+
+『这种装置的意义 *不容* 低估。我们对它的重要性如此确信——以至于我们 *要求* 废除 *陆军*！」
 
 ===Original===
 He waved his hand toward the window and bellowed one word.
@@ -906,9 +886,10 @@ He waved his hand toward the window and bellowed one word.
 Everyone looked. They blinked and looked again. They rubbed their eyes and kept looking.
 
 ===Chinese===
+
 他朝窗户那边一挥手，吼出了一个字。
 
-“**看！**”
+「**看！**」
 
 所有人都看了过去。他们眨了眨眼，又看了一遍。他们揉了揉眼睛，继续看着。
 
@@ -924,9 +905,10 @@ The Admiral’s voice rang through the room like a trumpet of victory.
 “The Mark-1 Debinder, as you see, temporarily lessens the binding energies that hold molecules of solid matter together. Solids become liquids, and a ship equipped with this device can sail anywhere in the world﻿—on sea *or* land. Take your vote, gentlemen; the world awaits your decision.”
 
 ===Chinese===
+
 海军上将的声音如胜利的号角般响彻大厅。
 
-“诸位所见，Mark-1 型解缚器（Mark-1 Debinder）能暂时削弱维系固态物质分子之间的结合能。固体变成了液体，配备了这种装置的船只便能在世界上任何地方航行——海上 *或* 陆上皆可。投票吧，先生们；全世界都在等候你们的决定。”
+「诸位所见，Mark-1 型解缚器（Mark-1 Debinder）能暂时削弱维系固态物质分子之间的结合能。固体变成了液体，配备了这种装置的船只便能在世界上任何地方航行——海上 *或* 陆上皆可。投票吧，先生们；全世界都在等候你们的决定。」
 
 ## The Velvet Glove / 天鹅绒手套
 
@@ -1048,6 +1030,7 @@ Dik vibrated his rusted diaphragm. “Being free isn’t all it should be. I som
 “You don’t really mean that, Dik,” Alec Diger clamped a heavy black arm across his shoulders. “Things aren’t perfect now, we know that, but it’s certainly a lot better than the old days, we were just hunks of machinery then. Used twenty-four hours a day until we were worn out and then thrown in the junk pile. No thanks, I’ll take my chances with things as they are.”
 
 ===Chinese===
+
 这时已到六点，机器人们正从门口涌进寂静的街道。他们汇入外涌的人流，乔恩放慢步子，好让两个矮些的朋友跟得上。迪克·德赖尔的动作一抽一抽、毫无规律，他的嗓音也像他的身形一样忽高忽低。
 
 「乔恩——维内克斯，我认不出你这个族姓。跟——金星——有点关系吧，也许。」
@@ -1057,8 +1040,6 @@ Dik vibrated his rusted diaphragm. “Being free isn’t all it should be. I som
 迪克那生了锈的发音膜震颤了一下。「自由也不像它本该有的那么好。我有——有时候倒希望『机器人平等法案』（Robot Equality Act）没通过呢。我倒——倒是很乐意让一家阔气的公司拥有我，有车间，有——堆成山的替换零件。」
 
 「你不是真这么想的，迪克，」亚历克·迪格把一条沉重的黑手臂搭到他肩上。「眼下的日子并不十全十美，这我们知道，可比从前那可强多了——那会儿我们就是一堆铁疙瘩。一天叫人用上二十四个钟头，用到磨穿为止，再往废铁堆里一扔。谢了，我还是愿意照现在这样碰碰运气。」
-
----
 
 ===Original===
 Jon and Alec turned into the employment exchange, saying goodbye to Dik who went on slowly down the street. They pushed up the crowded ramp and joined the line in front of the registration desk. The bulletin board next to the desk held a scattering of white slips announcing job openings. A clerk was pinning up new additions.
@@ -1174,9 +1155,10 @@ The crowd chuckled as he pushed Jon ahead of him into the truck and slammed the 
 Jon moved his jaw, but there were no words to come out. Why had this total stranger helped him, what could he say to show his appreciation? He knew that all humans weren’t robe-haters, why it was even rumored that some humans treated robots as *equals* instead of machines. The driver must be one of these mythical individuals, there was no other way to explain his actions.
 
 ===Chinese===
+
 货车司机皱着眉转向乔恩。
 
-「跟我上车上——你今天给我惹的麻烦够多了。真是个废铁罐！」
+「跟我上车——你今天给我惹的麻烦够多了。真是个废铁罐！」
 
 他把乔恩推上卡车，在众人的笑声中砰地关上车门。他用拇指一按启动机，把那轰隆隆的柴油机发动起来，驶进了车流里。
 
@@ -1252,6 +1234,7 @@ Jon stuffed the I.D. tag back into the slot and read over the message on the car
 Jon felt an immense sensation of relief. For a moment there, he was sure the job had been a false lead. He saw nothing unusual in the method of hiring. The big corporations were immensely jealous of their research discoveries and went to great lengths to keep them secret—at the same time resorting to any means to ferret out their business rivals’ secrets. There might still be a chance to get this job.
 
 ===Chinese===
+
 乔恩刚要向他解释，那张启事招的正是他的专业，却又被一挥手制止了。面试官把身份牌递还给他时，从桌垫底下摸出一张卡片，举到乔恩眼前。他只举了一刹那——他清楚，那上面的文字瞬间就会被机器人的照相式视觉和过目不忘的记忆力记下来。卡片落进烟灰缸，那人的笔式加热器一碰，便腾起一阵余烬。
 
 乔恩把身份牌塞回槽口，一边下楼往街上去，一边在心里默念着卡片上的内容。那是六行打字机打的字，没有署名。
@@ -1259,8 +1242,6 @@ Jon felt an immense sensation of relief. For a moment there, he was sure the job
 **致维内克斯型机器人**：本公司一项绝密项目急需你参与。总办事处内疑有内线告密者，故以非常方式录用你。请即刻前往华盛顿街787号，找科尔曼先生（Mr. Coleman）。
 
 乔恩感到一阵如释重负。方才那一瞬间，他还以为这差事是个假线索。他并不觉得这种录用方式有什么反常。大公司对自己的研究发明护得极紧，千方百计地保密——同时又无所不用其极地刺探竞争对手的秘密。这差事也许还有戏。
-
----
 
 ===Original===
 The burly bulk of a lifter was moving back and forth in the gloom of the ancient warehouse stacking crates in ceiling-high rows. Jon called to him, the robot swung up his forklift and rolled over on noiseless tires. When Jon questioned him he indicated a stairwell against the rear wall.
@@ -1400,9 +1381,10 @@ Jon nodded his head. His busy fingers had been separating the wires in the amput
 He ran over the color code in his mind and compared it with the memorized leads. The twelfth wire was the main cranial power lead, number six was the return wire.
 
 ===Chinese===
+
 科尔曼在转椅里一旋，眯眼看了看墙上的钟。他又对着领带夹上的表核对了一下时间，满意地哼了一声，回过身来，一指头戳向乔恩。
 
-「听着，你这堆绿色的破烂，十九点整你要去办一件事，不许出一点岔子。你顺着下水道下去，进哈得孙河。出口在水面以下，码头上的人看不见你。下到河底，向北走两百码，那位置应该正好在一艘船底下。把眼睛擦亮，*但绝不许亮灯*！顺着船的龙骨走大约一半的地方，你会看到垂着一条链子。
+「听着，你这堆绿色的破烂，十九点整你要去办一件事，不许出一点岔子。你顺着下水道下去，进哈德逊河。出口在水面以下，码头上的人看不见你。下到河底，向北走两百码，那位置应该正好在一艘船底下。把眼睛擦亮，*但绝不许亮灯*！顺着船的龙骨走大约一半的地方，你会看到垂着一条链子。
 
 「爬上链子，把固定在船舷顶部的那只箱子拽下来，带回来。不许有差错——不然你知道会有什么后果。」
 
@@ -1622,13 +1604,12 @@ The main door went down with the sudden scream of torn steel. A whippet tank cru
 Jon saw the tensing trigger finger and pushed hard against the floor. His head rolled clear but the bullet tore through his shoulder. Coleman didn’t have a chance for a second shot, there was a fizzling hiss from the tank and the riot ports released a flood of tear gas. The stricken men never saw the gas-masked police that poured in from the street.
 
 ===Chinese===
+
 自乔恩那通电话以来，过去了不到两分钟。那些监视者想必一直保持着二十四小时的值守，专等维内克斯17号的那通电话。
 
 大门在一阵撕裂钢铁的尖啸声中轰然倒塌。一辆惠比特式坦克碾过残骸冲了进来，一排排多管砰砰炮对准了这一伙人。他们还是晚了一瞬——科尔曼扣动了扳机。
 
 乔恩看见那根扣紧扳机的手指，拼命往地板上一蹬。他的脑袋偏开了，子弹却打穿了肩膀。科尔曼再没机会开第二枪了——坦克嘶地一声，防暴口里涌出一股催泪弹。那些被撂倒的人根本没看见从街上涌入的、戴着防毒面具的警察。
-
----
 
 ===Original===
 Jon lay on the floor of the police station while a tech made temporary repairs on his leg and shoulder. Across the room Venex 17 was moving his new body with evident pleasure.
@@ -1644,17 +1625,18 @@ Jon lay on the floor of the police station while a tech made temporary repairs o
 “Not knowing I was out of the game the squad sat tight and waited. The hop merchants saw a half million in snow sailing back to the old country so they had you dragged in as a replacement. You made the phone call and the cavalry rushed in at the last moment to save two robots from a rusty grave.”
 
 ===Chinese===
+
 乔恩躺在警察局的地板上，一名技工正给他的腿和肩膀做临时修补。房间那头，维内克斯17号正乐滋滋地活动着他的新身体。
 
 「这下可真有点 *意思* 了！塌方压住我那会儿，我还以为自己的大限到了呢。不过也许我该从头说起。」他咚咚地走过房间，握了握乔恩那只还没法动弹的手。
 
 「名字是威尔·康特-4951L3（Wil Counter-4951L3），虽说如今这名字已不怎么作数了。我换过太多不同的身体，连自己原本长什么样都忘了。我从厂办学校一毕业就进了警察训练学校——打那以后就一直干这一行——侦探队，初级警长，调查科。我大半时间都在卖糖果棒啦、报纸啦，或者在乌烟瘴气的小馆子里端酒。搜集情报、写报告、替别的部门盯梢。
 
-「这最后一桩差事——抱歉不得不借用了维内克斯的身份，我想我没给你们这一族丢脸吧——我是借调给海关的。好像有个团伙正把未提纯的货——海洛因——往国内运。F.B.I. 把这儿的操盘手全盯上了，可谁也不知道货是怎么进来的。等本地的头面人物科尔曼向各机构要一个水下作业的机器人时，我就被打包进一具新身体，派了过来。
+「这最后一桩差事——抱歉不得不借用了维内克斯的身份，我想我没给你们这一族丢脸吧——我是借调给海关的。好像有个团伙正把未掺假的纯货——海洛因——往国内运。F.B.I. 把这儿的操盘手全盯上了，可谁也不知道货是怎么进来的。等本地的头面人物科尔曼向各机构要一个水下作业的机器人时，我就被打包进一具新身体，派了过来。
 
 「我一开始挖那条隧道就通知了小队，可那该死的隧道在我查明是哪条船在运货之前就把我埋了。往后的情况，你就都知道了。
 
-「小队不知道我已经出局，便一直按兵不动等着。那帮贩毒的眼看半百万的白粉要被运回老家，就把你抓来顶替。你打了那通电话，骑兵队在最后关头冲了进来，从一座锈蚀的坟坑里救出了两个机器人。」
+「小队不知道我已经出局，便一直按兵不动等着。那帮贩毒的眼看五十万的白粉要被运回老家，就把你抓来顶替。你打了那通电话，骑兵队在最后关头冲了进来，从一座锈蚀的坟坑里救出了两个机器人。」
 
 ===Original===
 Jon, who had been trying vainly to get in a word, saw his chance as Wil Counter turned to admire the reflection of his new figure in a window.
@@ -1668,6 +1650,7 @@ Jon, who had been trying vainly to get in a word, saw his chance as Wil Counter 
 Wil’s voice was suddenly serious. “You saved my life, Jon—those snowbirds would have left me in that sandpile until all hell froze over. I’d like you for a mate, I think we could get along well together.” The gay note came back into his voice, “And besides that, I may be able to save your life some day—I hate owing debts.”
 
 ===Chinese===
+
 乔恩一直想插句话却插不上，这会儿趁威尔·康特转过身去对着窗户欣赏自己新身形的倒影，抓住了机会。
 
 「你不该把这些告诉我——你的警方侦查啦、部门的行动啦。这些情报不是应该保密吗？尤其不能对机器人透露！」
@@ -1678,15 +1661,12 @@ Wil’s voice was suddenly serious. “You saved my life, Jon—those snowbirds 
 
 威尔的声音忽然严肃起来。「你救了我的命，乔恩——那帮贩白粉的要不是你，会把我扔在那堆沙子里，一直扔到地狱结冰。我想和你搭伙，我觉得我们能处得来。」那股轻快的调子又回到了他的嗓音里，「再说了，说不定哪天我还能救你一命呢——我最讨厌欠债。」
 
----
-
 ===Original===
 The tech was finished, he snapped his tool box shut and left. Jon’s shoulder motor was repaired now, he sat up. When they shook hands this time it was a firm clasp. The kind you know will last awhile.
 
 ===Chinese===
-技工干完了活，啪地合上工具箱走了。乔恩的肩部马达已修好，他坐了起来。这回他们再握手时，是一次结结实实的紧握。是那种你知道能持续一阵子的握手。
 
----
+技工干完了活，啪地合上工具箱走了。乔恩的肩部马达已修好，他坐了起来。这回他们再握手时，是一次结结实实的紧握。是那种你知道能持续一阵子的握手。
 
 ===Original===
 Jon stayed in an empty cell that night. It was gigantic compared to the hotel and barrack rooms he was used to. He wished that he had his missing legs so he could take a little walk up and down the cell. He would have to wait until the morning. They were going to fix him up then before he started the new job.
@@ -1726,13 +1706,14 @@ The grin was even wider now and he actually chortled as he thumbed a button on h
 “This is your contract,” he said. “It tells how and when you will work. A steel-and-vanadium-bound contract that you couldn’t crack with a molecular disruptor.”
 
 ===Chinese===
+
 老头子脸上挂着那种喜形于色的神情，意味着有人要倒大霉了。既然屋里只有我们俩，用不着多高的智商也能猜到那个人就是我。我先开了口——都说进攻是最好的防御嘛。
 
-“我辞职。别费神告诉我你又琢磨出了什么脏活儿，我已经辞职了，你总不想把公司机密透露给我吧。”
+「我辞职。别费神告诉我你又琢磨出了什么脏活儿，我已经辞职了，你总不想把公司机密透露给我吧。」
 
 这会儿他咧得更开了，一边按动控制台上的按钮，竟还咯咯地笑出了声。一份厚厚的法律文件从输送槽里滑出来，落到他桌上。
 
-“这是你的合同，”他说，“上面写明了你该怎么干、什么时候干。一份钢与钒箍死的合同，你就是拿分子分解器（molecular disruptor）也啃不动它。”
+「这是你的合同，」他说，「上面写明了你该怎么干、什么时候干。一份钢与钒箍死的合同，你就是拿分子分解器（molecular disruptor）也啃不动它。」
 
 ===Original===
 I leaned out quickly, grabbed it and threw it into the air with a single motion. Before it could fall, I had my Solar out and, with a wide-angle shot, burned the contract to ashes.
@@ -1750,21 +1731,20 @@ I slumped, defeated, waiting for the blow to land. The Old Man fondled my contra
 “Mark III,” the Old Man repeated, practically chortling. “I never heard of it either until Records dug up the specs. They found them buried in the back of their oldest warehouse. This was the earliest type of beacon ever built—by Earth, no less. Considering its location on one of the Proxima Centauri planets, it might very well be the first beacon.”
 
 ===Chinese===
+
 我探身过去，一把抓起它，顺势往空中一抛。它还没来得及落下，我的索拉枪（Solar）已经出手，一记宽角射击把合同烧成了灰。
 
-老头子又按了一下按钮，另一份合同从桌上滑了出来。要是可能的话，这会儿他笑得更开了。
+老头子又按了一下按钮，另一份合同滑到了他桌上。要是可能的话，这会儿他笑得更开了。
 
-“我应该说一份你合同的 *副本* ——就像这份。”他在秘书板上飞快地记了一笔。“我已经从你薪水里扣除了 13 信用点作为副本的费用——外加 100 信用点的罚款，因为在建筑物内开了一枪索拉枪。”
+「我应该说一份你合同的 *副本* ——就像这份。」他在秘书板上飞快地记了一笔。「我已经从你薪水里扣除了 13 信用点作为副本的费用——外加 100 信用点的罚款，因为在建筑物内开了一枪索拉枪。」
 
 我颓然瘫坐，一败涂地，等着那记重锤落下。老头子摩挲着我的合同。
 
-“根据这份文件，你辞不了职。永远也辞不了。所以呢，我手头有件小活儿，我知道你会喜欢的。修理活儿。半人马座信标停了。是个 Mark III 信标……”
+「根据这份文件，你辞不了职。永远也辞不了。所以呢，我手头有件小活儿，我知道你会喜欢的。修理活儿。半人马座信标停了。是个 Mark III 信标……」
 
-“什么……*什么* 型号的信标？”我问他。从银河系这条旋臂到那条旋臂，超空间信标我修了个遍，自以为世上每一种型号、每一个款式我都上手过。可这种我闻所未闻。
+「什么……*什么* 型号的信标？」我问他。从银河系这条旋臂到那条旋臂，超空间信标我修了个遍，自以为世上每一种型号、每一个款式我都上手过。可这种我闻所未闻。
 
-“Mark III，”老头子重复了一遍，几乎要乐出声来。“在档案室把规格挖出来之前，我也没听说过。他们是在最老的那间仓库的最里头翻出来的。这是有史以来建造的最早的一型信标——还是地球（Earth）造的。考虑到它坐落在半人马座比邻星（Proxima Centauri）的某颗行星上，它很可能就是第一座信标。”
-
----
+「Mark III，」老头子重复了一遍，几乎要乐出声来。「在档案室把规格挖出来之前，我也没听说过。他们是在最老的那间仓库的最里头翻出来的。这是有史以来建造的最早的一型信标——还是地球（Earth）造的。考虑到它坐落在半人马座比邻星（Proxima Centauri）的某颗行星上，它很可能就是第一座信标。」
 
 ===Original===
 I looked at the blueprints he handed me and felt my eyes glaze with horror. “It’s a monstrosity! It looks more like a distillery than a beacon—must be at least a few hundred meters high. I’m a repairman, not an archeologist. This pile of junk is over 2000 years old. Just forget about it and build a new one.”
@@ -1772,9 +1752,10 @@ I looked at the blueprints he handed me and felt my eyes glaze with horror. “I
 The Old Man leaned over his desk, breathing into my face. “It would take a year to install a new beacon—besides being too expensive—and this relic is on one of the main routes. We have ships making fifteen-light-year detours now.”
 
 ===Chinese===
-我看着递过来的蓝图，惊恐得两眼发直。“这怪物！这看着更像座酿酒厂，不像信标——少说也有几百米高。我是个修理工，不是考古学家。这堆破烂足有 2000 多年的历史了。别管它了，造座新的吧。”
 
-老头子隔着办公桌探过身来，一口口气喷到我脸上。“装一座新信标得花一年——何况还太贵——而这老古董正处在一条主干航线上。我们现在的船都得多绕十五光年的弯路。”
+我看着递过来的蓝图，惊恐得两眼发直。「这怪物！这看着更像座酿酒厂，不像信标——少说也有几百米高。我是个修理工，不是考古学家。这堆破烂足有 2000 多年的历史了。别管它了，造座新的吧。」
+
+老头子隔着办公桌探过身来，一口气喷到我脸上。「装一座新信标得花一年——何况还太贵——而这老古董正处在一条主干航线上。我们现在的船都得多绕十五光年的弯路。」
 
 ===Original===
 He leaned back, wiped his hands on his handkerchief and gave me Lecture Forty-four on Company Duty and My Troubles.
@@ -1786,13 +1767,14 @@ He was telling *me*—the guy who did the job while he sat back on his fat paych
 He rambled on. “How I wish that were all it took! I would have a fleet of parts ships and junior mechanics to install them. But its not like that at all. I have a fleet of expensive ships that are equipped to do almost anything—manned by a bunch of irresponsibles like *you*.”
 
 ===Chinese===
+
 他往椅背上一靠，用手帕擦了擦手，开始对我宣讲他第四十四号训词：论公司责任与我的苦处。
 
-“这个部门官方名称叫维护与修理处，其实真该叫排障处才对。超空间信标造出来就是要用一辈子的——至少也差不到哪儿去。所以哪一座出了毛病，*绝不是* 意外，而修理它这种事，也绝不是随便插个新零件就能了事的。”
+「这个部门官方名称叫维护与修理处，其实真该叫排障处才对。超空间信标造出来就是要用一辈子的——至少也差不到哪儿去。所以哪一座出了毛病，*绝不是* 意外，而修理它这种事，也绝不是随便插个新零件就能了事的。」
 
 他竟然跟 *我* 说这个——活儿都是我干的，他倒是坐在空调办公室里揣着他那份肥厚的薪水。
 
-他絮絮叨叨地接着说：“我要是能这么省事就好了！那我就能配上一整支零件船队，再弄一帮小技师去装。可哪有那么美的事。我手里是一整支装备精良、几乎无所不能的昂贵船队——由 *你* 这种不负责任的家伙操控着。”
+他絮絮叨叨地接着说：「我要是能这么省事就好了！那我就能配上一整支零件船队，再弄一帮小技师去装。可哪有那么美的事。我手里是一整支装备精良、几乎无所不能的昂贵船队——由 *你* 这种不负责任的家伙操控着。」
 
 ===Original===
 I nodded moodily at his pointing finger.
@@ -1808,19 +1790,18 @@ I smiled, a little weakly, I’m afraid, as if I had never meant to keep that ac
 It was all very depressing, so I stopped for a drink, then went on to the spaceport.
 
 ===Chinese===
+
 我阴郁地冲他戳过来的手指点了点头。
 
-“我多想把你们通通关了！一帮子集太空飞行员、技工、工程师、大兵、骗子于一身的家伙，修个活儿需要什么就得是什么。我不得不连哄带骗、威逼利诱、软硬兼施，才把这帮恶棍撵去干件简单活儿。你要是觉得自己受够了，那就想想我的滋味吧。可船必须通航！信标必须运转！”
+「我多想把你们通通关了！一帮子集太空飞行员、技工、工程师、大兵、骗子于一身的家伙，修个活儿需要什么就得是什么。我不得不连哄带骗、威逼利诱、软硬兼施，才把这帮恶棍撵去干件简单活儿。你要是觉得自己受够了，那就想想我的滋味吧。可船必须通航！信标必须运转！」
 
 我认出这句不朽台词便是谢幕词了，于是撑着爬起身来。他把 Mark III 的档案朝我一甩，又埋头去扒拉他的文件。我刚走到门口，他抬起头，那根手指又把我钉住了。
 
-“至于跳槽毁约之类的花心思，你趁早别想。我们轻而易举就能在大陵五二（Algol II）冻结你那个银行账户，比你去取钱快得多。”
+「至于跳槽毁约之类的花心思，你趁早别想。我们轻而易举就能在大陵五二（Algol II）冻结你那个银行账户，比你去取钱快得多。」
 
 我笑了笑——恐怕笑得有点虚——好像我压根儿就没打算瞒着那个账户似的。他的眼线一天比一天能干。我沿着走廊走着，一边琢磨怎么把那笔钱转走又不让他察觉——同时也明白，他这会儿正琢磨着怎么把我的琢磨给琢磨掉。
 
 这一切都叫人十分丧气，于是我先停下来喝了一杯，才往太空港走去。
-
----
 
 ===Original===
 By the time the ship was serviced, I had a course charted. The nearest beacon to the broken-down Proxima Centauri Beacon was on one of the planets of Beta Circinis and I headed there first, a short trip of only about nine days in hyperspace.
@@ -1852,6 +1833,7 @@ This job didn’t turn out to be quite that bad. I zeroed on the Beta Circinus b
 I would much rather take a chance of breaking through near some star than spend time just barreling through normal space, but apparently Tech knows this, too. They had a safety factor built into the computer so you couldn’t end up inside a star no matter how hard you tried. I’m sure there was no humaneness in this decision. They just didn’t want to lose the ship.
 
 ===Chinese===
+
 我们驾着备货充足的飞船出行，船上什么都有点儿；一船一人，因为操纵那些效率过人的修理机械，一个人就足够了。由于我们这活儿的本性，我们大部分时间其实都在普通空间里开着火箭赶路。毕竟信标坏了，你怎么找得到它？
 
 没法靠超空间找。你所能做的，就是借助别的信标尽可能靠近，再在普通空间里把剩下那段路走完。这有时要花上几个月，而且常常如此。
@@ -1859,8 +1841,6 @@ I would much rather take a chance of breaking through near some star than spend 
 这趟活儿倒没那么糟。我对准圆规座β信标，把一道复杂的八点运算题喂给领航仪，凡是能定准的信标我都用上了。计算机给了我一条航线，附有预计到达点，以及一个我怎么也消不掉的内置安全系数。
 
 我宁可赌一把，从某颗恒星附近破空而出，也不想闷头在普通空间里耗时间，可显然技术部也深知这一点。他们在计算机里预置了安全系数，叫你无论怎样拼命都没法把自己弄进一颗恒星肚子里去。我敢肯定这决定里没有半点人道关怀。他们只是不想损失飞船罢了。
-
----
 
 ===Original===
 It was a twenty-hour jump, ship’s time, and I came through in the middle of nowhere. The robot analyzer chuckled to itself and scanned all the stars, comparing them to the spectra of Proxima Centauri. It finally rang a bell and blinked a light. I peeped through the eyepiece.
@@ -1890,6 +1870,7 @@ Or wasn’t it?
 I dived the eye lower. The pyramid was a crude-looking thing of undressed stone, without carvings or decorations. There was a shimmer of light from the top and I took a closer look at it. On the peak of the pyramid was a hollow basin filled with water. When I saw that, something clicked in my mind.
 
 ===Chinese===
+
 按旧海图，信标坐落在二号行星上，那是一颗湿漉漉、软塌塌、看着一团糟的星球。我努力从那些古老的方位说明里理出点头绪，总算找到了正确的区域。我留在大气层外，放一只飞眼下地去打探。干这行的，早早就得学会什么时候、什么地方值得拿自己的皮肉去冒险。先做初步勘察，这只眼就够用了。
 
 那些老前辈脑子还够用，给信标选了个可追踪的位置——在两座最显眼的山峰连线上，与两峰等距。我毫不费力地找到了那两座山峰，让飞眼从第一座峰出发，沿着直指第二座峰的航线前进。飞眼的头尾各装一部雷达，我把它们的信号作为振幅曲线送进示波器。当两座山峰的信号重合时，我拧转飞眼的操纵，让它俯冲下去。
@@ -1901,8 +1882,6 @@ I dived the eye lower. The pyramid was a crude-looking thing of undressed stone,
 果真如此吗？
 
 我让飞眼降得更低。这金字塔是粗陋的毛石砌成，没有雕刻，没有装饰。顶端有一抹微光闪烁，我凑近细看。金字塔顶是一个盛着水的凹盆。一见这情形，我脑子里有什么东西咔哒一响。
-
----
 
 ===Original===
 Locking the eye in a circular course, I dug through the Mark III plans—and there it was. The beacon had a precipitating field and a basin on top of it for water; this was used to cool the reactor that powered the monstrosity. If the water was still there, the beacon was still there—inside the pyramid. The natives, who, of course, weren’t even mentioned by the idiots who constructed the thing, had built a nice heavy, thick stone pyramid around the beacon.
@@ -1944,13 +1923,12 @@ After about five of the local days, I had a sea of native conversation in the me
 When you get enough reference phrases like this in the memory bank, the M.T. brain takes over and starts filling in the missing pieces. As soon as the M.T. could give a running translation of any conversation it heard, I figured it was time to make a contact.
 
 ===Chinese===
+
 我有一只自制的窥探眼（pryeye）。它看上去就像一块一英尺来长的石头。一旦落地，谁也不会留意它——尽管眼看它飘过去会叫人有点发毛。我在离金字塔约一千公里处找到一座蜥蜴城镇，把这只眼投了下去。它嗖地落下，夜里落在当地泥塘的岸边。白天这儿是个热闹去处，能引来一大群。第二天早晨，头一批来打滚的到了，我便打开了录音机。
 
 大约五个本地日之后，翻译机（M.T.）的存储库里已积下了海量的土著对话，我还给几个说法贴了标签。当你手头有一台机器记忆可用时，这事挺容易。有一只蜥蜴朝另一只咕噜了一串，第二只便转过身来。我把这个说法贴上了「喂，乔治！」的标签，等着找机会用一用。当天晚些时候，我撞见一只落单的，便冲它喊了一声「喂，乔治！」。那句话用本地腔从扬声器里咕噜出来，它果然转过身来。
 
 当你在存储库里攒够了足够多这样的参考短句，翻译机的脑瓜子就会接手，开始填补空缺。等它能对听到的任何对话进行同声翻译时，我想，是时候建立接触了。
-
----
 
 ===Original===
 I found him easily enough. He was the Centaurian version of a goat-boy—he herded a particularly loathsome form of local life in the swamps outside the town. I had one of the working eyes dig a cave in an outcropping of rock and wait for him.
@@ -1962,13 +1940,14 @@ Goat-boy stopped as if he’d been shot. Before he could move, I pushed a switch
 “Here is some money from paradise, because you have been a good boy.” Not really from paradise—I had lifted it from the treasury the night before. “Come back tomorrow and we will talk some more,” I called after the fleeing figure. I was pleased to notice that he took the cash before taking off.
 
 ===Chinese===
+
 我没费什么劲就找着了他。他是半人马星人版本的牧童——在城外的沼泽里放牧一种特别叫人恶心的本地生物。我让一只工作眼在一处岩层突起里挖了个洞，等着他。
 
-第二天他经过时，我对着话筒低声道：“欢迎啊，牧童孙子！这是你爷爷的灵魂从天堂在跟你说话呢。”这跟我所能揣摩出的本地宗教对得上。
+第二天他经过时，我对着话筒低声道：「欢迎啊，牧童孙子！这是你爷爷的灵魂从天堂在跟你说话呢。」这跟我所能揣摩出的本地宗教对得上。
 
 牧童像挨了一枪似的站住了。他还没来得及动，我按下开关，一把本地货币——贝珠串式的贝壳——从洞里滚了出来，落在他脚边。
 
-“这是天堂赏的钱，因为你是个乖孩子。”其实哪是什么天堂赏的——前一天夜里我刚从宝库里顺出来。“明天再来，咱们再多聊聊。”我冲那个逃开的背影喊道。我挺高兴地注意到，他是在揣上钱之后才溜的。
+「这是天堂赏的钱，因为你是个乖孩子。」其实哪是什么天堂赏的——前一天夜里我刚从宝库里顺出来。「明天再来，咱们再多聊聊。」我冲那个逃开的背影喊道。我挺高兴地注意到，他是在揣上钱之后才溜的。
 
 ===Original===
 After that, Grandpa in paradise had many heart-to-heart talks with Grandson, who found the heavenly loot more than he could resist. Grandpa had been out of touch with things since his death and Goat-boy happily filled him in.
@@ -2008,11 +1987,10 @@ It would have been easy enough if we were allowed a little mayhem. I could have 
 Diplomacy was called for. I sighed and dragged out the plastiflesh equipment.
 
 ===Chinese===
-要是允许我们稍微搞点破坏，那就轻松多了。我可以来场蜥蜴烧烤，修好信标，拍屁股走人。只可惜“本地生命形态”受着相当周全的保护。我船上有好些间谍装置，我还没能把它们全找出来，等我回去时它们会高高兴兴地把我出卖个干净。
+
+要是允许我们稍微搞点破坏，那就轻松多了。我可以来场蜥蜴烧烤，修好信标，拍屁股走人。只可惜「本地生命形态」受着相当周全的保护。我船上有好些间谍装置，我还没能把它们全找出来，等我回去时它们会高高兴兴地把我出卖个干净。
 
 这就要靠外交手腕了。我叹了口气，拖出了塑肉（plastiflesh）装备。
-
----
 
 ===Original===
 Working from 3D snaps of Grandson, I modeled a passable reptile head over my own features. It was a little short in the jaw, me not having one of their toothy mandibles, but that was all right. I didn’t have to look *exactly* like them, just something close, to soothe the native mind. It’s logical. If I were an ignorant aborigine of Earth and I ran into a Spican, who looks like a two-foot gob of dried shellac, I would immediately leave the scene. However, if the Spican was wearing a suit of plastiflesh that looked remotely humanoid, I would at least stay and talk to him. This was what I was aiming to do with the Centaurians.
@@ -2048,25 +2026,24 @@ It took off straight up a bit faster than I wanted; little pieces of wind-torn p
 Before they could think up a good answer, I was inside.
 
 ===Chinese===
+
 那天夜里，我把飞船降到离金字塔最近的丘陵里——一处两栖土著绝不会去的偏僻干地。天将破晓时，飞眼勾在我肩上，我们径直升了空。我们在神庙上方约 2,000 米处悬停，直到天亮，然后笔直落下。
 
 那场面一定壮观极了。飞眼被伪装成一只飞蜥，有点像个纸板糊的翼手龙，那慢慢扇动的翅膀显然与我们的飞行毫无干系。但对土著来说已足够唬人。头一个瞧见我的尖叫一声，仰面翻倒在地。其余的纷纷跑来。它们乱挤乱撞、叠作一堆，这时我已在神庙前的广场上落了地。祭司们到了。
 
-我摆出威严的姿态，抱起双臂。“致敬吧，伟大神祇的高贵仆从。”我说。当然我并没有出声，只是低语得足以让喉头话筒收进去。这话经无线电送回翻译机，译句又嗖地送回我颌间的扬声器。
+我摆出威严的姿态，抱起双臂。「致敬吧，伟大神祇的高贵仆从。」我说。当然我并没有出声，只是低语得足以让喉头话筒收进去。这话经无线电送回翻译机，译句又嗖地送回我颌间的扬声器。
 
 土著们嘎吱嘎吱地响着，译句几乎同时滚了出来。我把音量开到最大，整个广场回声震荡。
 
 一些更轻信的土著五体投地，另一些尖叫着逃开。有个将信将疑的家伙举起长矛，可在翼手龙飞眼把他叼起来扔进沼泽之后，再没别人敢试了。祭司们是些死脑筋，才不肯隔着口袋买蜥蜴，只站着嘀嘀咕咕。我只好再度先发制人。
 
-“去吧，忠实的坐骑。”我对飞眼说，同时按下了掌心的控制器。
+「去吧，忠实的坐骑。」我对飞眼说，同时按下了掌心的控制器。
 
 它径直蹿了上去，比我预想的稍快了点；被风撕碎的塑料小片纷纷扬扬落下。趁人群对着这升空目瞪口呆，我迈步走过了神庙的门。
 
-“我要与你们谈谈，高贵的祭司们。”我说。
+「我要与你们谈谈，高贵的祭司们。」我说。
 
 还没等他们想出一句得体的答话，我已到了里面。
-
----
 
 ===Original===
 The temple was a small one built against the base of the pyramid. I hoped I wasn’t breaking too many taboos by going in. I wasn’t stopped, so it looked all right. The temple was a single room with a murky-looking pool at one end. Sloshing in the pool was an ancient reptile who clearly was one of the leaders. I waddled toward him and he gave me a cold and fishy eye, then growled something.
@@ -2082,17 +2059,18 @@ This raised a buzz of conversation behind me, but got no rise out of the chief. 
 “Stop!” I thundered before he got so far in that he couldn’t back out. “I said your ancestors sent me as emissary—I am not one of your ancestors. Do not try to harm me or the wrath of those who have Passed On will turn against you.”
 
 ===Chinese===
+
 神庙不大，贴着金字塔的底部而建。我但愿自己闯进去没有触犯太多的禁忌。没人拦我，看来还行。神庙是个单间，一端有一池看上去浑浊不堪的水。池里哗啦着一只老朽的爬行类，显然是首领之一。我摇摇摆摆地朝他走去，他冷冷地、鱼似的瞟了我一眼，然后低吼了一句什么。
 
-翻译机在我耳边低语：“你到底是什么玩意儿，凭第十三重罪之名，你在这儿干什么？”
+翻译机在我耳边低语：「你到底是什么玩意儿，凭第十三重罪之名，你在这儿干什么？」
 
-我昂起一身鳞甲的身形，做出庄严的姿态，朝天花板一指。“我从你们的先人那里来，为的是帮助你们。我来，是要让圣水复流。”
+我昂起一身鳞甲的身形，做出庄严的姿态，朝天花板一指。「我从你们的先人那里来，为的是帮助你们。我来，是要让圣水复流。」
 
 这话在我身后激起一片嗡嗡的议论，那首领却纹丝不动。他缓缓沉入水中，直到只剩两只眼睛露出水面。我几乎听得见那长满青苔的脑门后面齿轮在转动。接着他猛地蹿起，滴着水的手指指向我。
 
-“你是个骗子！你才不是我们的先人！我们要——”
+「你是个骗子！你才不是我们的先人！我们要——」
 
-“住口！”在他一脚踏得太深收不回来之前，我雷鸣般喝道。“我说的是你们的先人派我来当使者——我可不是你们的先人之一。休想伤害我，否则已逝者的怒火将反噬到你们头上。”
+「住口！」在他一脚踏得太深收不回来之前，我雷鸣般喝道。「我说的是你们的先人派我来当使者——我可不是你们的先人之一。休想伤害我，否则已逝者的怒火将反噬到你们头上。」
 
 ===Original===
 When I said this, I turned to jab a claw at the other priests, using the motion to cover my flicking a coin grenade toward them. It blew a nice hole in the floor with a great show of noise and smoke.
@@ -2104,13 +2082,14 @@ I found out that they were new priests; the previous ones had all been boiled fo
 “Undoubtedly you know of the rule,” he said. “Because the old priests did pry and peer, it was ruled henceforth that only the blind could enter the Holy of Holies.” I’d swear he was smiling, if thirty teeth peeking out of what looked like a crack in an old suitcase can be called smiling.
 
 ===Chinese===
+
 我说这话时，转身用爪子指向其余祭司，借这动作的掩护朝他们弹了一枚硬币大小的手雷。它在地板上炸出一个漂亮的洞，声势浩大，烟与轰鸣齐飞。
 
 头号蜥蜴（the First Lizard）这下明白我说的在理，立刻召集萨满开会。地点当然在那只公共浴缸里，我也只得挤进去一同泡着。我们哇啦哇啦、咕噜咕噜地谈了约莫一个钟头，把所有要点都敲定了。
 
 我得知他们是新任祭司；前任那批因为让圣水断流，全被煮了。他们则得知我此来只为帮他们让水复流。他们半信半疑地接受了，于是我们一个个从缸里爬出来，淌着泥水在地板上拖出一道道泥印。有一扇加了闩、有人把守的门通向金字塔的内部。门正被打开时，头号蜥蜴转向我。
 
-“想必你是知道这条规矩的，”他说，“因为从前那些祭司偷窥乱看，所以此后规定：唯有盲者方可进入至圣所。”我敢发誓他在笑——如果从一只仿佛裂了口子的旧皮箱里探出来的三十颗牙齿也能叫笑的话。
+「想必你是知道这条规矩的，」他说，「因为从前那些祭司偷窥乱看，所以此后规定：唯有盲者方可进入至圣所。」我敢发誓他在笑——如果从一只仿佛裂了口子的旧皮箱里探出来的三十颗牙齿也能叫笑的话。
 
 ===Original===
 He was also signaling to him an underpriest who carried a brazier of charcoal complete with red-hot irons. All I could do was stand and watch as he stirred up the coals, pulled out the ruddiest iron and turned toward me. He was just drawing a bead on my right eyeball when my brain got back in gear.
@@ -2118,11 +2097,10 @@ He was also signaling to him an underpriest who carried a brazier of charcoal co
 “Of course,” I said, “blinding is only right. But in my case you will have to blind me before I *leave* the Holy of Holies, not now. I need my eyes to see and mend the Fount of Holy Waters. Once the waters flow again, I will laugh as I hurl myself on the burning iron.”
 
 ===Chinese===
+
 他同时还在给一个下手祭司打暗号，那家伙端着一盆炭火，里头还配着烧得通红的烙铁。我只能干站着瞧他拨旺炭火、抽出那根最红的烙铁转向我。他正瞄准我的右眼珠时，我的脑子才重新转起来。
 
-“当然，”我说，“弄瞎本是理所应当。但在我这情形，你们必须等到我 *离开* 至圣所时再动手，而不是现在。我得靠这双眼睛去察看、去修补圣水之源。一旦圣水复流，我会笑着扑上那根烧红的烙铁。”
-
----
+「当然，」我说，「弄瞎本是理所应当。但在我这情形，你们必须等到我 *离开* 至圣所时再动手，而不是现在。我得靠这双眼睛去察看、去修补圣水之源。一旦圣水复流，我会笑着扑上那根烧红的烙铁。」
 
 ===Original===
 He took a good thirty seconds to think it over and had to agree with me. The local torturer sniffled a bit and threw a little more charcoal on the fire. The gate crashed open and I stalked through; then it banged to behind me and I was alone in the dark.
@@ -2144,11 +2122,10 @@ I unzipped the front of my camouflage suit and pulled out the blueprints. With t
 I checked the readings carefully and found just what I had suspected. One of the eager lizards had managed to open a circuit box and had polished the switches inside. While doing this, he had thrown one of the switches and that had caused the trouble.
 
 ===Chinese===
-我拉开伪装服的前襟，掏出蓝图。在几个忠心的祭司跌跌撞撞地跟着我的情况下，我找到了控制室，开亮了灯。应急电池里还残留着些许电量，刚好够发出一团昏光。仪表和指示灯看上去状态良好；若说有什么不同，反倒是因不停地擦拭而格外锃亮。
+
+我拉开伪装服的前襟，掏出蓝图。几个忠心的祭司跌跌撞撞地跟在我身后，我找到了控制室，开亮了灯。应急电池里还残留着些许电量，刚好够发出一团昏光。仪表和指示灯看上去状态良好；若说有什么不同，反倒是因不停地擦拭而格外锃亮。
 
 我仔细核对读数，发现的正是我怀疑的情形。某个热心的蜥蜴设法打开了一只接线盒，把里面的开关擦得干干净净。擦的同时，它扳动了其中一只开关，麻烦便由此而起。
-
----
 
 ===Original===
 Rather, that had *started* the trouble. It wasn’t going to be ended by just reversing the water-valve switch. This valve was supposed to be used only for repairs, after the pile was damped. When the water was cut off with the pile in operation, it had started to overheat and the automatic safeties had dumped the charge down the pit.
@@ -2158,7 +2135,8 @@ I could start the water again easily enough, but there was no fuel left in the r
 I wasn’t going to play with the fuel problem at all. It would be far easier to install a new power plant. I had one in the ship that was about a tenth the size of the ancient bucket of bolts and produced at least four times the power. Before I sent for it, I checked over the rest of the beacon. In 2000 years, there should be *some* sign of wear.
 
 ===Chinese===
-更确切地说，那只是 *引起了* 麻烦。光把水阀开关扳回去可收不了场。这只阀门本该只在修理时使用，而且要先把反应堆压下去。在水被切断而反应堆还在运转的情况下，它便开始过热，自动保险装置把堆芯的电荷倒进了坑底。
+
+更确切地说，那只是 *引起了* 麻烦。光把水阀开关扳回去可收不了场。这只阀门本该只在修理时使用，而且要先把反应堆压下去。在水被切断而反应堆还在运转的情况下，它便开始过热，自动保险装置把堆芯的燃料装料倒进了坑底。
 
 让水重新流起来倒容易，可反应堆里已经没有燃料了。
 
@@ -2172,13 +2150,12 @@ The parts, the new power plant and a few other odds and ends were chuted into a 
 I watched the priests through the pryeye while they tried to open it. When they had given up, I boomed orders at them through a speaker in the crate. They spent most of the day sweating the heavy box up through the narrow temple stairs and I enjoyed a good sleep. It was resting inside the beacon door when I woke up.
 
 ===Chinese===
+
 老前辈们造得够结实，这点我得给他们记一功。九成的机械都没有活动部件，毫无磨损。另一些部件他们则刻意加厚，料到会磨损，只是慢些罢了。比如那根从屋顶下来的给水管。管壁至少有三米厚——而管口本身还没我的脑袋大。不过也有些事是我能做的，我列了张零件单。
 
 零件、新动力装置，还有零零碎碎几样东西，都被滑槽整整齐齐码到了船上。我用屏幕逐一核验零件，才让它们装进一只金属箱。黎明前最暗的那个时辰，重型飞眼把箱子空投到神庙外，一溜烟飞走，没人瞧见。
 
 我透过窥探眼瞧着祭司们折腾着要打开它。等他们放弃了，我便对着箱子里的扬声器轰隆隆地下命令。他们大汗淋漓地把这沉重的箱子搬上神庙那段狭窄的楼梯，花了大半天功夫，而我美美地睡了一觉。等我醒来时，它已安安稳稳地待在信标的门里头了。
-
----
 
 ===Original===
 The repairs didn’t take long, though there was plenty of groaning from the blind lizards when they heard me ripping the wall open to get at the power leads. I even hooked a gadget to the water pipe so their Holy Waters would have the usual refreshing radioactivity when they started flowing again. The moment this was all finished, I did the job they were waiting for.
@@ -2204,13 +2181,14 @@ A delightful prospect, eternity spent in a locked beacon with three blind lizard
 “What—you dare interfere with the messenger of your ancestors!” I had the speaker on full volume and the vibration almost shook my head off.
 
 ===Chinese===
+
 那几个瞎蜥蜴在门边等着我，看上去比平日还要愁苦。我一推门便明白了缘由——门从另一侧加了闩，上了杠。
 
-“已经议定了，”一只蜥蜴说，“你将永远留在这里，照看圣水。我们会陪着你，伺候你的一切所需。”
+「已经议定了，」一只蜥蜴说，「你将永远留在这里，照看圣水。我们会陪着你，伺候你的一切所需。」
 
 多美妙的远景啊——和三只瞎蜥蜴一道，在一座上了锁的信标里度过永恒。尽管他们如此好客，我却恕难从命。
 
-“什么——你们竟敢阻挠先人的使者！”我把扬声器开到最大，震得脑袋都快掉了。
+「什么——你们竟敢阻挠先人的使者！」我把扬声器开到最大，震得脑袋都快掉了。
 
 ===Original===
 The lizards cringed and I set my Solar for a narrow beam and ran it around the door jamb. There was a great crunching and banging from the junk piled against it, and then the door swung free. I threw it open. Before they could protest, I had pushed the priests out through it.
@@ -2224,17 +2202,16 @@ The torture-master was too frightened to move, so I grabbed out his hot iron. A 
 A cry went up from the crowd as I dropped the iron and staggered in blind circles. I must admit it went off pretty well.
 
 ===Chinese===
+
 蜥蜴们缩成一团，我把索拉枪调成窄束，沿门框绕了一圈。门后堆着的杂物发出一阵惊天动地的嘎吱乱响，然后门便松脱开来。我把它一把拉开。没等他们抗议，我已把祭司们推了出去。
 
 他们家族其余的人涌到楼梯脚下，大吵大闹，而我趁这工夫把门焊死了。我从人群中穿过，径直面对浴缸里的头号蜥蜴。他缓缓沉到水面之下。
 
-“何等的失礼！”我喝道。他在水里吐着小气泡。“先人已动怒，决定永远禁止任何人进入内殿；不过出于仁慈，他们会让水继续流。如今我必须归去了——仪式开始吧！”
+「何等的失礼！」我喝道。他在水里吐着小气泡。「先人已动怒，决定永远禁止任何人进入内殿；不过出于仁慈，他们会让水继续流。如今我必须归去了——仪式开始吧！」
 
 行刑官吓得动弹不得，我便自己一把抽出他的烙铁。我在脸侧一按，一块钢板便从塑皮（plastiskin）底下盖住了我的眼睛。然后我把烙铁狠狠戳进我那假冒的眼窝，塑料散发出一股再地道不过的焦味。
 
 我丢下烙铁，踉踉跄跄地兜着瞎圈，人群中爆发出一阵呼喊。我得承认，这一幕演得相当漂亮。
-
----
 
 ===Original===
 Before they could get any more bright ideas, I threw the switch and my plastic pterodactyl sailed in through the door. I couldn’t see it, of course, but I knew it had arrived when the grapples in the claws latched onto the steel plates on my shoulders.
@@ -2284,13 +2261,14 @@ It was a big, coffin-shaped plywood box that looked like it weighed a ton. This 
 "Jokers," I growled to myself. "Mars is full of jokers."
 
 ===Chinese===
+
 那是一个棺材形状的大胶合板箱子，看着像有一吨重。一个膀大腰圆的家伙把它往警察局门口一扔，转身就走。我从值班日志上抬起头，冲着卡车司机那正在远去的背影喊道：
 
-"这到底是个什么玩意儿？"
+「这到底是个什么玩意儿？」
 
-"我怎么知道？"他一边说一边翻身爬进驾驶室，"我只管送货，又不用给他们照X光。我只知道它是早上从地球来的火箭捎来的。"他猛踩油门，比必要的程度过了头，扬起一团翻滚的红尘。
+「我怎么知道？」他一边说一边翻身爬进驾驶室，「我只管送货，又不用给他们照X光。我只知道它是早上从地球来的火箭捎来的。」他猛踩油门，比必要的程度过了头，扬起一团翻滚的红尘。
 
-"一群活宝，"我嘟囔着，"火星上到处都是活宝。"
+「一群活宝，」我嘟囔着，「火星上到处都是活宝。」
 
 ===Original===
 When I went over to look at the box I could feel the dust grate between my teeth. Chief Craig must have heard the racket because he came out of his office and helped me stand and look at the box.
@@ -2302,11 +2280,12 @@ When I went over to look at the box I could feel the dust grate between my teeth
 He nodded agreement and walked around to look at the other end. There was no sender's address anywhere on the outside. Finally we had to dig out the crowbar and I went to work on the top. After some prying it pulled free and fell off.
 
 ===Chinese===
+
 我走过去查看那只箱子时，能感觉到沙尘在牙齿间咯吱作响。克雷格局长（Chief Craig）准是听见了这阵动静，因为他从办公室里出来，陪我一起站着打量这只箱子。
 
-"觉得这是炸弹？"他用一种百无聊赖的口气问。
+「觉得这是炸弹？」他用一种百无聊赖的口气问。
 
-"谁会费这个劲——何况是这么大的家伙？还大老远从地球运来的。"
+「谁会费这个劲——何况是这么大的家伙？还大老远从地球运来的。」
 
 他点头表示赞同，又绕到另一头去看。箱子外面哪儿都找不到寄件人地址。最后我们只好翻出撬棍，我动手撬箱盖。撬了几下，盖子松脱，掉了下来。
 
@@ -2322,15 +2301,16 @@ But we just stood there and stared like a couple of rubes. Ned lay motionless an
 "Ha ha! Now find out what he's doing here."
 
 ===Chinese===
+
 就在那一刻，我们头一回见到了内德（Ned）。要是这也成了我们最后一眼见到它，我们大家都会开心得多。要是我们当初把盖子一盖、原样寄回地球该多好！我现在总算明白人们所说的潘多拉的盒子是什么意思了。
 
 可我们只是站在那儿，像两个乡巴佬一样直勾勾地盯着。内德一动不动地躺着，也回盯着我们。
 
-"是个机器人！"局长说。
+「是个机器人！」局长说。
 
-"观察力真敏锐；一看就知道您上过警察学院。"
+「观察力真敏锐；一看就知道您上过警察学院。」
 
-"哈哈！那现在查查它来这儿干嘛。"
+「哈哈！那现在查查它来这儿干嘛。」
 
 ===Original===
 I hadn't gone to the academy, but this was no handicap to my finding the letter. It was sticking up out of a thick book in a pocket in the box. The Chief took the letter and read it with little enthusiasm.
@@ -2340,9 +2320,10 @@ I hadn't gone to the academy, but this was no handicap to my finding the letter.
 We both looked back at the robot, sharing the wish that the credits had been in the box instead of it. The Chief frowned and moved his lips through the rest of the letter. I wondered how we got the robot out of its plywood coffin.
 
 ===Chinese===
+
 我是没上过那所学院，但这并不妨碍我找到那封信。它从箱子里一个口袋里插着的一本厚书中露出一截。局长接过信，兴致缺缺地读了起来。
 
-"哦哟！联合机器人公司（United Robotics）突发奇想，认为……只要运用得当，机器人必将在警务工作中证明自己是无价之宝……他们希望我们配合做一次实地测试……箱内所装为最新实验型号，价值十二万信用点。"
+「哦哟！联合机器人公司（United Robotics）突发奇想，认为……只要运用得当，机器人必将在警务工作中证明自己是无价之宝……他们希望我们配合做一次实地测试……箱内所装为最新实验型号，价值十二万信用点。」
 
 我们又回头看那机器人，心里都巴不得箱子里装的是那些信用点，而不是这玩意儿。局长皱着眉，嘴唇翕动着把信的其余部分念完。我在想，该怎么把这机器人从它的胶合板棺材里弄出来。
 
@@ -2366,13 +2347,14 @@ The robot came up smooth and fast as a rocket, landing two feet in front of me a
 His voice quivered with alertness and I could almost hear the humming of those taut cable muscles. He may have had a stainless steel hide and a bunch of wires for a brain—but he spelled rookie cop to me just the same. The fact that he was man-height with two arms, two legs and that painted-on uniform helped. All I had to do was squint my eyes a bit and there stood Ned the Rookie Cop. Fresh out of school and raring to go. I shook my head to get rid of the illusion. This was just six feet of machine that boffins and brain-boys had turned out for their own amusement.
 
 ===Chinese===
-"从箱子里出来。"我说。
+
+「从箱子里出来。」我说。
 
 那机器人像火箭一样又稳又快地弹了起来，落在我面前两英尺的地方，利落地敬了个礼。
 
-"警察实验机器人，编号 XPO‒456‒934B，前来报到，长官。"
+「警察实验机器人，编号 XPO‒456‒934B，前来报到，长官。」
 
-他的声音里透着一股子机警劲儿，我几乎能听见那些绷紧的缆线肌肉在嗡嗡作响。他也许长着一副不锈钢的皮囊、脑子只是一团电线——可他给我的感觉就是个菜鸟警察。再加上他有常人一般高，有两条胳膊两条腿，还穿着那身画上去的制服，这点感觉就更强烈了。我只要把眼睛稍稍眯起来，站在那里的就是"菜鸟警察内德"——刚从学校出来，摩拳擦掌急着上岗。我摇了摇头，好甩掉这种错觉。这不过是六英尺长的一台机器，是那些技术专家和聪明脑袋们为了自娱自乐鼓捣出来的玩意儿。
+他的声音里透着一股子机警劲儿，我几乎能听见那些绷紧的缆线肌肉在嗡嗡作响。他也许长着一副不锈钢的皮囊、脑子只是一团电线——可他给我的感觉就是个菜鸟警察。再加上他有常人一般高，有两条胳膊两条腿，还穿着那身画上去的制服，这点感觉就更强烈了。我只要把眼睛稍稍眯起来，站在那里的就是「菜鸟警察内德」——刚从学校出来，摩拳擦掌急着上岗。我摇了摇头，好甩掉这种错觉。这不过是六英尺长的一台机器，是那些技术专家和聪明脑袋们为了自娱自乐鼓捣出来的玩意儿。
 
 ===Original===
 "Relax, Ned," I said. He was still holding the salute. "At ease. You'll get a hernia of your exhaust pipe if you stay so tense. Anyways, I'm just the sergeant here. That's the Chief of Police over there."
@@ -2388,17 +2370,18 @@ The Chief, who has trouble reading an entire comic page at one sitting, turned t
 "Take care of this," he said to me as he headed towards his office. "And the robot, too. Do something with it." The Chief's span of attention never was great and it had been strained to the limit this time.
 
 ===Chinese===
-"放松点，内德。"我说。他还举着手在敬礼。"稍息。你这么绷着，排气管都得疝气了。再说了，我在这儿不过是个警佐。那边那位才是警察局长。"
+
+「放松点，内德。」我说。他还举着手在敬礼。「稍息。你这么绷着，排气管都得疝气了。再说了，我在这儿不过是个警佐。那边那位才是警察局长。」
 
 内德向后转，又以那种快如闪电的动作滑到局长跟前。局长瞧着它，那神情就像瞧着从汽车引擎盖底下蹦出来的什么东西，而内德则把那套报到的程序又走了一遍。
 
-"我就想知道，它除了敬礼和报到，还会干点别的什么不。"局长说，一边绕着机器人转、打量它，那样子活像一条狗围着消防栓转。
+「我就想知道，它除了敬礼和报到，还会干点别的什么不。」局长说，一边绕着机器人转、打量它，那样子活像一条狗围着消防栓转。
 
-"警察实验机器人可执行的功能、操作及相应处置流程，概述于手册第 184 至 213 页。"内德的声音闷了一下，只见他半个身子探回装箱里，掏出了刚才提到的那本书。"上述内容的详细分解，另见第 1035 至 1267 页，含首尾。"
+「警察实验机器人可执行的功能、操作及相应处置流程，概述于手册第 184 至 213 页。」内德的声音闷了一下，只见他半个身子探回装箱里，掏出了刚才提到的那本书。「上述内容的详细分解，另见第 1035 至 1267 页，含首尾。」
 
 局长这个人，一口气读完一整页连环画都费劲，他把这本六英寸厚的大书拿在手里翻来覆去，仿佛它说不定会咬人一口。等他大致掂出了书的分量、又把装帧摩挲了一番之后，便把它往我桌上一扔。
 
-"这个交给你打理。"他朝我丢下这句话，径直往自己办公室走，"还有那个机器人。看着办吧。"局长的注意力一向不太持久，这回已经被用到极限了。
+「这个交给你打理。」他朝我丢下这句话，径直往自己办公室走，「还有那个机器人。看着办吧。」局长的注意力一向不太持久，这回已经被用到极限了。
 
 ===Original===
 I flipped through the book, wondering. One thing I never have had much to do with is robots, so I know just as much about them as any Joe in the street. Probably less. The book was filled with pages of fine print, fancy mathematics, wiring diagrams and charts in nine colors and that kind of thing. It needed close attention. Which attention I was not prepared to give at the time. The book slid shut and I eyed the newest employee of the city of Nineport.
@@ -2412,13 +2395,14 @@ I flipped through the book, wondering. One thing I never have had much to do wit
 He did a very neat job of it.
 
 ===Chinese===
+
 我翻着那本书，心里犯嘀咕。有一桩事我向来没怎么沾过边，那就是机器人，所以我对它们的了解，跟街上随便哪个路人差不多。恐怕还不如人家。书里印满了密密麻麻的小字、花哨的数学公式、接线图，还有九种颜色的图表之类的东西。这种东西得专心细读。而当时我并不打算给它这种专心。书啪地合上，我打量起九港（Nineport）市这位最新雇员。
 
-"门后有把扫帚。你会用吗？"
+「门后有把扫帚。你会用吗？」
 
-"会的，长官。"
+「会的，长官。」
 
-"那好，你去把这间屋子扫一扫，扬起的灰越小越好。"
+「那好，你去把这间屋子扫一扫，扬起的灰越小越好。」
 
 他扫得又干净又利落。
 
@@ -2426,7 +2410,8 @@ He did a very neat job of it.
 I watched 120,000 credits worth of machinery making a tidy pile of butts and sand and wondered why it had been sent to Nineport. Probably because there wasn't another police force in the solar system that was smaller or more unimportant than ours. The engineers must have figured this would be a good spot for a field test. Even if the thing blew up, nobody would really mind. There would probably be someone along some day to get a report on it. Well, they had picked the right spot all right. Nineport was just a little bit beyond nowhere.
 
 ===Chinese===
-我看着这价值十二万信用点的机械在一丝不苟地把烟头和沙子归拢成整整齐齐的一小堆，心里琢磨它干嘛要被送到九港来。多半是因为，整个太阳系里再找不出第二支比我们更小、更无足轻重的警队了。那些工程师想必觉得，这地方正适合做实地测试。就算这玩意儿炸了，也不会有谁真当回事。说不定哪天会有人来取一份报告。好吧，他们倒是选对了地方。九港这个地方，比"荒无人烟"还要再往荒外头去那么一点。
+
+我看着这价值十二万信用点的机械在一丝不苟地把烟头和沙子归拢成整整齐齐的一小堆，心里琢磨它干嘛要被送到九港来。多半是因为，整个太阳系里再找不出第二支比我们更小、更无足轻重的警队了。那些工程师想必觉得，这地方正适合做实地测试。就算这玩意儿炸了，也不会有谁真当回事。说不定哪天会有人来取一份报告。好吧，他们倒是选对了地方。九港这个地方，比「荒无人烟」还要再往荒外头去那么一点。
 
 ===Original===
 Which, of course, was why I was there. I was the only real cop on the force. They needed at least one to give an illusion of the wheels going around. The Chief, Alonzo Craig, had just enough sense to take graft without dropping the money. There were two patrolmen. One old and drunk most of the time. The other so young the only scar he had was the mark of the attram. I had ten years on a metropolitan force, earthside. Why I left is nobody's damn business. I have long since paid for any mistakes I made there by ending up in Nineport.
@@ -2436,7 +2421,8 @@ Nineport is not a city, it's just a place where people stop. The only permanent 
 There is a spaceport, but only some freighters come there. To pick up the metal from some of the mines that are still working. Some of the settlers still came in for supplies. You might say that Nineport was a town that just missed the boat. In a hundred years I doubt if there will be enough left sticking of the sand to even tell where it used to be. I won't be there either, so I couldn't care less.
 
 ===Chinese===
-当然，这也是我会待在这儿的原因。我是这支警队里唯一一个真正的警察。他们至少需要一个，好装出这套机器还在运转的样子。局长阿隆佐·克雷格（Alonzo Craig）那点脑子，刚好够他收贿赂时不至于把钱弄丢。还有两个巡警。一个上了年纪，大半时间都泡在酒里。另一个嫩得很，身上唯一的伤疤还是阿特拉姆（attram）留下的印记。我在地球本土的大城市警局干过十年。我为什么离开，不关任何人的屁事。我在那儿犯过的任何错，早已由"沦落到九港"这个下场偿还清了。
+
+当然，这也是我会待在这儿的原因。我是这支警队里唯一一个真正的警察。他们至少需要一个，好装出这套机器还在运转的样子。局长阿隆佐·克雷格（Alonzo Craig）那点脑子，刚好够他收贿赂时不至于把钱弄丢。还有两个巡警。一个上了年纪，大半时间都泡在酒里。另一个嫩得很，身上唯一的伤疤还是阿特拉姆（attram）留下的印记。我在地球本土的大城市警局干过十年。我为什么离开，不关任何人的屁事。我在那儿犯过的任何错，早已由「沦落到九港」这个下场偿还清了。
 
 九港算不上一座城，它只是人们中途停脚的一个地方。唯一长住的居民，就是那些专门伺候过路客的人。开旅馆的、开饭馆的、设赌的、吧台掌柜，还有诸如此类。
 
@@ -2450,11 +2436,12 @@ I went back to the blotter. Five drunks in the tank, an average night's haul. Wh
 "D. and D. Throw him in with the rest."
 
 ===Chinese===
+
 我回到值班日志前。拘留室里五个醉鬼，这是一个晚上的平均收成。我正把他们登记在册，法茨（Fats）又拖进来第六个。
 
-"把自己锁在太空港的女厕所里，还拒捕。"他汇报道。
+「把自己锁在太空港的女厕所里，还拒捕。」他汇报道。
 
-"醉酒滋事（D. and D.）。把他跟其余的关一块儿。"
+「醉酒滋事（D. and D.）。把他跟其余的关一块儿。」
 
 ===Original===
 Fats steered his limp victim across the floor, matching him step for dragging step. I always marveled at the way Fats took care of drunks, since he usually had more under his belt than they had. I have never seen him falling down drunk or completely sober. About all he was good for was keeping a blurred eye on the lockup and running in drunks. He did well at that. No matter what they crawled under or on top of, he found them. No doubt due to the same shared natural instincts.
@@ -2466,13 +2453,14 @@ Fats clanged the door behind number six and weaved his way back in. "What's that
 "Good for him! He can clean up the tank after we throw the bums out."
 
 ===Chinese===
+
 法茨拖着他那软绵绵的猎物穿过地板，一步一步拖着走，自己走一步对方也拖一步。法茨打理醉鬼的那一套，我一直觉得很神，因为他自己肚子里灌的酒通常比那些醉鬼还多。我从没见他烂醉如泥过，也没见他完全清醒过。他这个人，大概也就适合迷迷糊糊地看一眼拘留室、再拽几个醉鬼进来。这点活儿他倒干得不错。不管那些醉鬼钻到什么底下、爬到什么上面，他都能把他们找出来。无疑是因为彼此共享着同一种天性。
 
-法茨在六号身后把铁门哐当一关，又晃晃悠悠地走了回来。"那是个啥？"他问，顺着自家那尊紫红漂亮的鼻子斜睨着机器人。
+法茨在六号身后把铁门哐当一关，又晃晃悠悠地走了回来。「那是个啥？」他问，顺着自家那尊紫红漂亮的鼻子斜睨着机器人。
 
-"那是个机器人。他在厂里出生时他妈给他的编号我已经忘了，所以我们管他叫内德。他现在在这儿上班。"
+「那是个机器人。他在厂里出生时他妈给他的编号我已经忘了，所以我们管他叫内德。他现在在这儿上班。」
 
-"那敢情好！等咱们把那些醉鬼扔出去，他正好把拘留室打扫打扫。"
+「那敢情好！等咱们把那些醉鬼扔出去，他正好把拘留室打扫打扫。」
 
 ===Original===
 "That's *my* job," Billy said coming in through the front door. He clutched his nightstick and scowled out from under the brim of his uniform cap. It is not that Billy is stupid, just that most of his strength has gone into his back instead of his mind.
@@ -2482,9 +2470,10 @@ Fats clanged the door behind number six and weaved his way back in. "What's that
 Billy came in very handy at times and I was anxious that the force shouldn't lose him. My explanation cheered him because he sat down by Fats and watched Ned do the floor.
 
 ===Chinese===
-"那是*我*的活儿，"比利（Billy）说着从前门走了进来。他攥着警棍，从制服帽檐底下皱着眉瞪过来。倒不是说比利蠢，只是他大部分的力气都长到背上去了，没长到脑子里。
 
-"现在这活儿归内德了，因为你升职了。以后你来帮我分担点工作。"
+「那是*我*的活儿，」比利（Billy）说着从前门走了进来。他攥着警棍，从制服帽檐底下皱着眉瞪过来。倒不是说比利蠢，只是他大部分的力气都长到背上去了，没长到脑子里。
+
+「现在这活儿归内德了，因为你升职了。以后你来帮我分担点工作。」
 
 比利有时候还挺顶用的，我也不想让警队把他弄丢了。我这一番话把他哄高兴了，因为他挨着法茨坐下，看内德擦地板。
 
@@ -2508,11 +2497,12 @@ It was around nine at night and the Chief was just going home when the call came
 The Chief chewed his loose lip for a while, finally and painfully reached a decision.
 
 ===Chinese===
+
 那天晚上九点左右，局长正要回家，电话来了。他接起来，听了一会儿，便挂了。
 
-"格林巴克（Greenback）的酒铺。他又被抢了。让我们马上过去。"
+「格林巴克（Greenback）的酒铺。他又被抢了。让我们马上过去。」
 
-"这倒新鲜。往常都是一个多月以后我们才听说。他要是中国乔（China Joe）没在罩着，那他交保护费是图个啥？这回怎么这么急？"
+「这倒新鲜。往常都是一个多月以后我们才听说。他要是中国乔（China Joe）没在罩着，那他交保护费是图个啥？这回怎么这么急？」
 
 局长嚼着他那片松垮的嘴唇，嚼了好一会儿，终于痛苦地拿定了一个主意。
 
@@ -2526,13 +2516,14 @@ The Chief chewed his loose lip for a while, finally and painfully reached a deci
 "I will go take the report," Ned said, stepping forward and snapping his usual well-greased salute.
 
 ===Chinese===
-"你最好过去看看怎么回事。"
 
-"行。"我说着伸手去拿帽子，"可眼下没别的人了，在我回来之前，您得守着这张桌子。"
+「你最好过去看看怎么回事。」
 
-"那可不行，"他哀嚎道，"我快饿死了，干坐在这儿于事无补。"
+「行。」我说着伸手去拿帽子，「可眼下没别的人了，在我回来之前，您得守着这张桌子。」
 
-"我去录口供。"内德说着，上前一步，照例敬了个他那油光水滑的礼。
+「那可不行，」他哀嚎道，「我快饿死了，干坐在这儿于事无补。」
+
+「我去录口供。」内德说着，上前一步，照例敬了个他那油光水滑的礼。
 
 ===Original===
 At first the Chief wasn't buying. You would think the water cooler came to life and offered to take over his job.
@@ -2544,13 +2535,14 @@ At first the Chief wasn't buying. You would think the water cooler came to life 
 Which to me sounded like another version of "*if you're so damned smart why ain't you rich?*" which we used to snarl at the brainy kids in grammar school. Ned took such things literally though, and turned towards the door.
 
 ===Chinese===
+
 局长起初不买账。那情形，你会以为是饮水机活了过来、主动要替他干活。
 
-"*你*怎么会录口供？"他咆哮道，把这个自作聪明的饮水机撂回它该待的位置。可他这句小小的讥讽是当成问题问出来的，所以只能怪他自己。整整三分钟，内德向局长口述了一份摘要，讲的是一名警察在处理持枪抢劫或其他报案的盗窃时、录口供所要走的整套程序。从局长那双鼓眼睛里茫然的神情看得出，内德早就越过了他那点可怜的知识边界。
+「*你*怎么会录口供？」他咆哮道，把这个自作聪明的饮水机撂回它该待的位置。可他这句小小的讥讽是当成问题问出来的，所以只能怪他自己。整整三分钟，内德向局长口述了一份摘要，讲的是一名警察在处理持枪抢劫或其他报案的盗窃时、录口供所要走的整套程序。从局长那双鼓眼睛里茫然的神情看得出，内德早就越过了他那点可怜的知识边界。
 
-"够了！"这个被折腾得够呛的人终于喘着气喊道，"你既然懂得这么多，那你怎么不去录口供？"
+「够了！」这个被折腾得够呛的人终于喘着气喊道，「你既然懂得这么多，那你怎么不去录口供？」
 
-这话在我听来，活像是另一句话的翻版——"*你要是真那么聪明，怎么没发财呢？*"我们上小学那会儿，常拿这话去怼那些聪明孩子。可内德把这种话当了真，转身就朝门口走去。
+这话在我听来，活像是另一句话的翻版——「*你要是真那么聪明，怎么没发财呢？*」我们上小学那会儿，常拿这话去怼那些聪明孩子。可内德把这种话当了真，转身就朝门口走去。
 
 ===Original===
 "Do you mean you wish me to make a report on this robbery?"
@@ -2560,11 +2552,12 @@ Which to me sounded like another version of "*if you're so damned smart why ain'
 "He must be brighter than he looks," I said. "He never stopped to ask where Greenback's store is."
 
 ===Chinese===
-"您的意思是，要我去为这起抢劫案录口供？"
 
-"对。"局长说，纯粹是为了打发他走。我们看着他那身蓝色的身影消失在门外。
+「您的意思是，要我去为这起抢劫案录口供？」
 
-"它准是比看上去聪明。"我说，"它都没停下来问问格林巴克的铺子在哪儿。"
+「对。」局长说，纯粹是为了打发他走。我们看着他那身蓝色的身影消失在门外。
+
+「它准是比看上去聪明。」我说，「它都没停下来问问格林巴克的铺子在哪儿。」
 
 ===Original===
 The Chief nodded and the phone rang again. His hand was still resting on it so he picked it up by reflex. He listened for a second and you would have thought someone was pumping blood out of his heel from the way his face turned white.
@@ -2574,9 +2567,10 @@ The Chief nodded and the phone rang again. His hand was still resting on it so h
 I never heard the rest of it because I was out the door and into the car. There were a hundred things that could happen if Ned got there before me. Guns could go off, people hurt, lots of things. And the police would be to blame for it all—sending a tin robot to do a cop's job. Maybe the Chief had ordered Ned there, but clearly as if the words were painted on the windshield of the car, I knew I would be dragged into it. It never gets very warm on Mars, but I was sweating.
 
 ===Chinese===
+
 局长点了点头，电话又响了。他的手还搁在话机上，于是下意识地一把抓了起来。他听了一秒，那脸刷地白了下去，你会以为有人正从他的脚后跟往外抽血。
 
-"抢劫还在进行。"他终于喘着气说，"格林巴克那个送货的小伙子在线上——打回来问我们人呢。他说他正躲在后面一间屋子的桌子底下……"
+「抢劫还在进行。」他终于喘着气说，「格林巴克那个送货的小伙子在线上——打回来问我们人呢。他说他正躲在后面一间屋子的桌子底下……」
 
 后面的话我一个字都没听见，因为我已经冲出门、钻进了汽车。要是内德比我先到，那有一百种情况可能发生。枪可能走火，人可能受伤，乱七八糟的事多了去了。而这一切都得怪警察——派个铁皮机器人去干警察的活。也许是局长下令让内德过去的，可有句话清清楚楚、就像写在我那辆车的挡风玻璃上一样：这事一定会牵连到我。火星上从没暖和到哪儿去，可我却在冒汗。
 
@@ -2592,13 +2586,14 @@ Ned's reflexes were great. Which I suppose is what you should expect of a robot.
 He must have had on full power or something, his voice blasted so loud my ears hurt. The result was just what you might expect. Both torpedoes let go at once and the air was filled with flying slugs. The show windows went out with a crash and I went down on my stomach. From the amount of noise I knew they both had recoilless .50's. You can't stop one of those slugs. They go right through you and anything else that happens to be in the way.
 
 ===Chinese===
+
 九港一共有十四条交通规则，我开出不到一个街区就把它们全犯了。我开得已经够快，内德比我更快。等我拐过街角，正看见他推开格林巴克酒铺的门走了进去。我在他身后一脚急刹，及时赶到了一个观众席。一个射击场那样的观众席。
 
 店里有两个抢劫的小混混，一个在柜台后头装作店员，另一个歪在一边。他们的枪本来是藏着的，可内德那身蓝制服就这么撞进门来，对他们紧绷的神经来说刺激太大了。两把枪像拴着线似的同时抬起，内德猛地定住。我伸手去摸自己的枪，等着看碎成一地的机器人零件从窗户里飞出来。
 
 内德的反应快极了。我想，这也正是一台机器人该有的表现。
 
-"**放下枪，你们被捕了。**"
+「**放下枪，你们被捕了。**」
 
 他准是开了全功率什么的，那嗓门炸得我耳朵生疼。结果正是你所能预料到的。两个打手同时开了火，半空里满是乱飞的弹头。橱窗哗啦一声碎了，我一下子趴到了地上。从那动静听来，我知道他俩用的都是无后坐力.50口径。这种弹头你挡不住。它能直接穿透你，还有恰好挡在路上的任何东西。
 
@@ -2610,11 +2605,12 @@ I knew he was fast, but not that fast. A couple of slugs jarred him as he came a
 Holdupnik number two was heading for the door by then, and I was waiting to give him a warm reception. There was never any need. He hadn't gone halfway before Ned slid in front of him. There was a thud when they hit that didn't even shake Ned, but gave the other a glazed look. He never even knew it when Ned slipped the cuffs on him and dropped him down next to his partner.
 
 ===Chinese===
+
 只不过，那些弹头似乎没拿内德怎么样。他唯一的反应，就是护住眼睛。一块带着一道细缝的小挡板从他的眼镜头前弹了下来。然后他朝第一个混混逼了过去。
 
 我知道他快，可没想到有这么快。他横穿过屋子的时候挨了两发弹头、震了一下，可没等那混混调转枪口，内德已经把枪夺到了手里。这下就完了。他使出了一招我见过最漂亮的反关节锁臂，干净利落地在那混混松开的手里接住了掉落的枪。就在把枪塞进身上一个小袋的同一个动作里，他抽出一副手铐，啪地铐住了那混混的手腕。
 
-这时，二号抢劫犯正朝门口逃，而我正等着给他一个热烈的"欢迎"。可根本没必要。他还没跑出一半，内德已经滑到了他跟前。两人撞在一起闷响一声，内德连晃都没晃，对方却被撞得两眼发直。内德给他铐上手铐、把他撂在他同伙旁边时，他压根儿都没察觉。
+这时，二号抢劫犯正朝门口逃，而我正等着给他一个热烈的「欢迎」。可根本没必要。他还没跑出一半，内德已经滑到了他跟前。两人撞在一起闷响一声，内德连晃都没晃，对方却被撞得两眼发直。内德给他铐上手铐、把他撂在他同伙旁边时，他压根儿都没察觉。
 
 ===Original===
 I went in, took their guns from Ned, and made the arrest official. That was all Greenback saw when he crawled out from behind the counter and it was all I wanted him to see. The place was a foot deep in broken glass and smelled like the inside of a Jack Daniels bottle. Greenback began to howl like a wolf over his lost stock. He didn't seem to know any more about the phone call than I did, so I grabbed ahold of a pimply looking kid who staggered out of the storeroom. He was the one who had made the calls.
@@ -2622,11 +2618,10 @@ I went in, took their guns from Ned, and made the arrest official. That was all 
 It turned out to be a matter of sheer stupidity. He had worked for Greenback only a few days and didn't have enough brains to realize that all holdups should be reported to the protection boys instead of the police. I told Greenback to wise up his boy, as look at the trouble that got caused. Then pushed the two ex-holdup men out to the car. Ned climbed in back with them and they clung together like two waifs in a storm. The robot's only response was to pull a first aid kit from his hip and fix up a ricochet hole in one of the thugs that no one had noticed in the excitement.
 
 ===Chinese===
+
 我走进去，从内德手里接过两人的枪，把这次逮捕办成了正式的。格林巴克从柜台后面爬出来时看到的就只有这些，而这也是我想让他看到的全部。满地的碎玻璃足有一英尺深，整间铺子闻起来像是杰克丹尼酒瓶子的内壁。格林巴克开始像狼一样嚎他那些损失的存货。他对那通电话的了解似乎并不比我多，于是我去揪住一个从库房里摇摇晃晃走出来的长着青春痘的小子。打电话的就是他。
 
 到头来，这纯粹是桩蠢事。他才在格林巴克手底下干了几天，脑子不够用，没意识到所有的抢劫都该报给收保护费的人，而不是警察。我让格林巴克把他这小伙计点拨点拨，瞧瞧惹出多大麻烦。然后我把这两个前抢劫犯推搡到车前。内德和他们一起爬上后座，他俩紧紧挤作一团，活像暴风雨里两个无家可归的小可怜。机器人唯一的反应，是从腰间掏出一个急救箱，给其中一个混混身上一个谁都没在混乱中注意到的跳弹枪眼做了处理。
-
----
 
 ===Original===
 The Chief was still sitting there with that bloodless look when we marched in. I didn't believe it could be done, but he went two shades whiter.
@@ -2640,15 +2635,16 @@ The punk made the error of trying to be cute so the Chief let him have one on th
 "Freelance, by God," the Chief sighed and collapsed into his chair. "Lock 'em up and quickly tell me what in hell happened."
 
 ===Chinese===
+
 我们押着人走进去时，局长还坐在那儿，一脸毫无血色的神情。我原以为这已经到头了，可他的脸又白了两度。
 
-"你们居然真把人抓了。"他悄声说。我还没来得及跟他解释清楚，第二个、也更可怕的念头就击中了他。他一把揪住头一个打手的衬衫，把他的脸摁了下去。"你是跟中国乔一伙的，"他吼道。
+「你们居然真把人抓了。」他悄声说。我还没来得及跟他解释清楚，第二个、也更可怕的念头就击中了他。他一把揪住头一个打手的衬衫，把他的脸摁了下去。「你是跟中国乔一伙的，」他吼道。
 
 那混混犯了个错误——想耍滑头，于是局长一巴掌拍在他脑门上，打得他眼珠子像弹珠似的乱转。等这个问题再问一遍时，他找到了正确的答案。
 
-"我压根没听说过什么中国乔。我们今儿才到这镇上——"
+「我压根没听说过什么中国乔。我们今儿才到这镇上——」
 
-"自己单干的，老天爷。"局长叹了口气，瘫倒在椅子里。"把他们关起来，然后赶紧告诉我到底出了什么鬼事。"
+「自己单干的，老天爷。」局长叹了口气，瘫倒在椅子里。「把他们关起来，然后赶紧告诉我到底出了什么鬼事。」
 
 ===Original===
 I slammed the gate on them and pointed a none too steady finger at Ned.
@@ -2660,13 +2656,14 @@ I slammed the gate on them and pointed a none too steady finger at Ned.
 I knew he meant with the protection boys. They did not like punks getting arrested and guns going off without their okay. But Ned thought the Chief had other worries and rushed in to put them right. "There will be no trouble. At no time did I violate any of the Robotic Restriction Laws, they are part of my control circuits and therefore fully automatic. The men who drew their guns violated both robotic and human law when they threatened violence. I did not injure the men—merely restrained them."
 
 ===Chinese===
+
 我把铁栅栏在他们身后哐当一关，用一根不太稳当的手指头指向内德。
 
-"英雄在那儿呢。"我说，"单枪匹马收拾了他们，跟他们摔了一跤拿下活口。它是一阵独个儿的机器人龙卷风，是这个原本乌烟瘴气的地界里一股向善的力量。而且它还防弹。"我用一根手指在内德宽阔的胸口上划了划。漆面被弹头崩掉了点儿，可金属几乎没怎么划伤。
+「英雄在那儿呢。」我说，「单枪匹马收拾了他们，跟他们摔了一跤拿下活口。它是一阵独个儿的机器人龙卷风，是这个原本乌烟瘴气的地界里一股向善的力量。而且它还防弹。」我用一根手指在内德宽阔的胸口上划了划。漆面被弹头崩掉了点儿，可金属几乎没怎么划伤。
 
-"这要给我惹麻烦的，大麻烦。"局长哀嚎道。
+「这要给我惹麻烦的，大麻烦。」局长哀嚎道。
 
-我知道他指的是收保护费那帮人。他们不喜欢有混混被抓、有枪在他们没点头的情况下走火。可内德以为局长操心的是别的事，赶紧上前帮他打消。"不会有麻烦的。我任何时候都没有违反机器人限制法（Robotic Restriction Laws）中的任何一条，它们是我控制电路的一部分，因而是全自动的。那些拔枪的人在以暴力相威胁时，既违反了机器人法，也违反了人类法律。我并未伤害他们——只是把他们制住而已。"
+我知道他指的是收保护费那帮人。他们不喜欢有混混被抓、有枪在他们没点头的情况下走火。可内德以为局长操心的是别的事，赶紧上前帮他打消。「不会有麻烦的。我任何时候都没有违反机器人限制法（Robotic Restriction Laws）中的任何一条，它们是我控制电路的一部分，因而是全自动的。那些拔枪的人在以暴力相威胁时，既违反了机器人法，也违反了人类法律。我并未伤害他们——只是把他们制住而已。」
 
 ===Original===
 It was all over the Chief's head, but I liked to think *I* could follow it. And I *had* been wondering how a robot—a machine—could be involved in something like law application and violence. Ned had the answer to that one too.
@@ -2680,15 +2677,16 @@ There was little I could argue about with Ned. Except maybe his college-professo
 "Of course it is, but taking a human policeman's place is not the function of a police robot. Primarily I combine the functions of numerous pieces of police equipment, integrating their operations and making them instantly available. In addition I can aid in the *mechanical* processes of law enforcement. If you arrest a man you handcuff him. But if you order me to do it, I have made no moral decision. I am just a machine for attaching handcuffs at that point…"
 
 ===Chinese===
+
 这些话局长一句也听不懂，可我倒愿意相信，*我*还能跟得上。而且我*一直*在纳闷，一个机器人——一台机器——怎么能掺和到执法和暴力这种事里头。内德对这个问题也有答案。
 
-"机器人承担这些职能已经有年头了。难道记录式雷达测速仪不是在对人类违反汽车法规的行为下判决吗？一台机器人酒精检测仪，比实施逮捕的警官更有资格评定一名在押人员的清醒程度。曾几何时，机器人甚至被允许自行决定杀戮。在《机器人限制法》出台之前，自动炮瞄装置曾被广泛使用。它的终极形态，是一组自成一体的重型高射炮阵列。自动扫描雷达会探测附近空域的所有飞行器。凡是不能回送正确识别信号的，其航向就会被跟踪并计算，自动引信切割机和装填机为计算机瞄准的火炮做好准备——而开火的，正是机器人机构。"
+「机器人承担这些职能已经有年头了。难道记录式雷达测速仪不是在对人类违反汽车法规的行为下判决吗？一台机器人酒精检测仪，比实施逮捕的警官更有资格评定一名在押人员的清醒程度。曾几何时，机器人甚至被允许自行决定杀戮。在《机器人限制法》出台之前，自动炮瞄装置曾被广泛使用。它的终极形态，是一组自成一体的重型高射炮阵列。自动扫描雷达会探测附近空域的所有飞行器。凡是不能回送正确识别信号的，其航向就会被跟踪并计算，自动引信切割机和装填机为计算机瞄准的火炮做好准备——而开火的，正是机器人机构。」
 
 对内德，我几乎没什么可反驳的。除了他那副大学教授的用词腔调。于是我换了个进攻的方向。
 
-"可一个机器人取代不了警察，这是一项复杂的人类工作。"
+「可一个机器人取代不了警察，这是一项复杂的人类工作。」
 
-"当然取代不了，但取代人类警察并不是一台警务机器人的职能。我首先是把大量警务设备的职能整合到一起，协调它们的运作，并让它们随取随用。除此之外，我还能在执法的*机械性*程序上提供帮助。如果你逮捕一个人，你会给他戴上手铐。但如果你命令我去做这件事，我并没有做出任何道德上的判断。在那一刻，我只是一台用来铐手铐的机器……"
+「当然取代不了，但取代人类警察并不是一台警务机器人的职能。我首先是把大量警务设备的职能整合到一起，协调它们的运作，并让它们随取随用。除此之外，我还能在执法的*机械性*程序上提供帮助。如果你逮捕一个人，你会给他戴上手铐。但如果你命令我去做这件事，我并没有做出任何道德上的判断。在那一刻，我只是一台用来铐手铐的机器……」
 
 ===Original===
 My raised hand cut off the flow of robotic argument. Ned was hipped to his ears with facts and figures and I had a good idea who would come off second best in any continued discussion. No laws had been broken when Ned made the pinch, that was for sure. But there are other laws than those that appear on the books.
@@ -2698,9 +2696,10 @@ My raised hand cut off the flow of robotic argument. Ned was hipped to his ears 
 The law of Tooth and Claw. That's one that wasn't in the law books. And that was what ran Nineport. The place was just big enough to have a good population of gambling joints, bawdy houses and drunk-rollers. They were all run by China Joe. As was the police department. We were all in his pocket and you might say he was the one who paid our wages. This is not the kind of thing, though, that you explain to a robot.
 
 ===Chinese===
+
 我抬起手，截断了那股滔滔不绝的机器人式雄辩。内德的耳朵眼里塞满了事实和数据，谁要是在这场讨论里继续跟他耗下去、落个下风，我心里清楚得很。内德抓人时没有任何法律被触犯，这是肯定的。可书上写着的那些法之外，还有别的法。
 
-"中国乔不会喜欢这事儿的，一点都不会喜欢。"局长说，道出了我心里的话。
+「中国乔不会喜欢这事儿的，一点都不会喜欢。」局长说，道出了我心里的话。
 
 弱肉强食的法则。这条法可不写在任何法典里。而正是它，主宰着九港。这地方不大不小，刚好养着数目可观的赌场、妓院，还有专劫醉汉的毛贼。这些统统由中国乔经营。连警察局也是。我们都揣在他口袋里，你大可以说，发我们工资的就是他。只不过，这种事你没法跟一个机器人解释。
 
@@ -2716,13 +2715,14 @@ I thought it was an echo at first, then realized that someone had eased in the d
 Ned had done it before we realized he had even moved. Right in front of our eyes he was arresting Alex and signing our death warrants.
 
 ===Chinese===
-"是啊，中国乔。"
+
+「是啊，中国乔。」
 
 起初我还以为是回声，后来才意识到有人从我身后的门溜了进来。一个叫亚历克斯（Alex）的家伙。六英尺的骨头、肌肉，外加一身麻烦。中国乔的右手、得力心腹。他冲局长模仿了一个微笑，局长在椅子里又往下缩了缩。
 
-"中国乔要你给他交代交代，你养了些精明的警察、满大街对人动手动脚、还由着他们把上好的酒给打了，到底是为啥。他最来气的是那些酒。他说他已经听够了废话，往后你得——"
+「中国乔要你给他交代交代，你养了些精明的警察、满大街对人动手动脚、还由着他们把上好的酒给打了，到底是为啥。他最来气的是那些酒。他说他已经听够了废话，往后你得——」
 
-"我现在以机器人逮捕程序拘留你，依据修订法典第 46 条第 19 款……"
+「我现在以机器人逮捕程序拘留你，依据修订法典第 46 条第 19 款……」
 
 等我们回过神来，内德已经动了手。就在我们眼皮子底下，他正在逮捕亚历克斯，也正在签署我们的死刑判决书。
 
@@ -2734,11 +2734,12 @@ Alex was not slow. As he turned to see who had grabbed him, he had already dragg
 "*Get it off me!*" Alex howled. We might have too, and everything might have still been straightened out if Benny Bug hadn't heard the shot. He popped his head in the front door just long enough to roll his eyes over our little scene.
 
 ===Chinese===
+
 亚历克斯并不慢。他转身看是谁抓住了他时，已经拔出了那杆大枪。他朝内德的胸口正中开了一枪，随后机器人便夺下枪、铐上了手铐。我们全都像死鱼一样张着嘴，而内德以一种我敢发誓是心满意足的口气宣读了指控。
 
-"在押人员为彼得·拉科约姆斯基（Peter Rakjomskj），绰号'斧头亚历克斯'（Alex the Axe），在运河城（Canal City）因持枪抢劫与谋杀未遂遭通缉。同时遭底特律、纽约及曼彻斯特地方警察通缉，罪名包括……"
+「在押人员为彼得·拉科约姆斯基（Peter Rakjomskj），绰号『斧头亚历克斯』（Alex the Axe），在运河城（Canal City）因持枪抢劫与谋杀未遂遭通缉。同时遭底特律、纽约及曼彻斯特地方警察通缉，罪名包括……」
 
-"*把它从我身上弄走！*"亚历克斯嚎道。我们大概也想这么嚎。要不是本尼·巴格（Benny Bug）听见了那声枪响，一切也许还能挽回。他把脑袋从前门探进来，时间刚好够他的眼珠子在眼前这一幕上骨碌碌转一圈。
+「*把它从我身上弄走！*」亚历克斯嚎道。我们大概也想这么嚎。要不是本尼·巴格（Benny Bug）听见了那声枪响，一切也许还能挽回。他把脑袋从前门探进来，时间刚好够他的眼珠子在眼前这一幕上骨碌碌转一圈。
 
 ===Original===
 "Alex… they're puttin' the arm on Alex!"
@@ -2748,11 +2749,12 @@ Then he was gone and when I hit the door he was nowhere in sight. China Joe's bo
 "Book him," I told Ned. "It wouldn't make any difference if we let him go now. The world has already come to an end."
 
 ===Chinese===
-"亚历克斯……他们在抓亚历克斯！"
+
+「亚历克斯……他们在抓亚历克斯！」
 
 然后他就不见了，等我冲到门口，他已没了踪影。中国乔的人向来成双成对地行动。十分钟后，他就会对一切了如指掌。
 
-"把他收押。"我对内德说，"现在就算放了他也无济于事了。世界末日已经到了。"
+「把他收押。」我对内德说，「现在就算放了他也无济于事了。世界末日已经到了。」
 
 ===Original===
 Fats came in then, mumbling to himself. He jerked a thumb over his shoulder when he saw me.
@@ -2762,9 +2764,10 @@ Fats came in then, mumbling to himself. He jerked a thumb over his shoulder when
 Then Fats saw Alex with the bracelets on and turned sober in one second. He just took a moment to gape, then his mind was made up. Without a trace of a stagger he walked over to the Chief and threw his badge on the desk in front of him.
 
 ===Chinese===
+
 这时法茨走了进来，嘴里自顾自地嘟囔着。他一见我，就拿大拇指朝肩后一比。
 
-"出什么事了？我看见小本尼·巴格从这儿跑出去，那架势就跟这地方着了火似的，开车跑的时候差点把命丢了？"
+「出什么事了？我看见小本尼·巴格从这儿跑出去，那架势就跟这地方着了火似的，开车跑的时候差点把命丢了？」
 
 接着法茨看见了戴着手铐的亚历克斯，一秒钟之内就清醒了。他只张着嘴愣了片刻，便拿定了主意。他脚步一点都不打晃地走到局长跟前，把自己的警徽往局长面前的桌上一扔。
 
@@ -2776,11 +2779,12 @@ Then Fats saw Alex with the bracelets on and turned sober in one second. He just
 "Squeak," Fats said and left.
 
 ===Chinese===
-"我是个老头子，酒喝得太多，当不了警察了。所以我现在辞职不干了。因为要是那边戴着手铐的那位真是我想的那位，只要我还待在这儿，就活不过今天。"
 
-"耗子。"局长咬紧牙关，痛楚地从牙缝里挤出一个字。"弃船而逃的耗子。耗子。"
+「我是个老头子，酒喝得太多，当不了警察了。所以我现在辞职不干了。因为要是那边戴着手铐的那位真是我想的那位，只要我还待在这儿，就活不过今天。」
 
-"吱。"法茨说，然后走了。
+「耗子。」局长咬紧牙关，痛楚地从牙缝里挤出一个字。「弃船而逃的耗子。耗子。」
+
+「吱。」法茨说，然后走了。
 
 ===Original===
 The Chief was beyond caring at this point. He didn't blink an eye when I took Fats' badge off the desk. I don't know why I did it, perhaps I thought it was only fair. Ned had started all the trouble and I was just angry enough to want him on the spot when it was finished. There were two rings on his chest plate, and I was not surprised when the badge pin fitted them neatly.
@@ -2790,11 +2794,12 @@ The Chief was beyond caring at this point. He didn't blink an eye when I took Fa
 "This is a very great honor, not only for me but for all robots. I will do my best to fulfill all the obligations of the office." Jack Armstrong in tin underwear. I could hear the little motors in his guts humming with joy as he booked Alex.
 
 ===Chinese===
+
 事到如今，局长已经什么都顾不上了。我把法茨的警徽从桌上拿走时，他眼皮都没眨一下。我也不知道自己为什么要这么做，也许是觉得这样才公平。这一摊子麻烦都是内德惹起来的，而我正气得恨不得让它在大结局时也站在风口浪尖上。它的胸甲上有两个小环，所以当警徽的别针严丝合缝地插进去时，我一点也不意外。
 
-"喏，现在你是个真正的警察了。"这话里往下直滴着讥讽。我早该想到，机器人对讥讽是免疫的。内德把我的话照单全收，当了真。
+「喏，现在你是个真正的警察了。」这话里往下直滴着讥讽。我早该想到，机器人对讥讽是免疫的。内德把我的话照单全收，当了真。
 
-"这是一份莫大的荣誉，不仅是对我，也是对所有机器人。我定将竭尽全力履行这个职位的一切职责。"一个穿锡皮内裤的杰克·阿姆斯特朗（Jack Armstrong）。他给亚历克斯办收押时，我能听见他肚子里那些小马达正欢快地嗡嗡作响。
+「这是一份莫大的荣誉，不仅是对我，也是对所有机器人。我定将竭尽全力履行这个职位的一切职责。」一个穿锡皮内裤的杰克·阿姆斯特朗（Jack Armstrong）。他给亚历克斯办收押时，我能听见他肚子里那些小马达正欢快地嗡嗡作响。
 
 ===Original===
 If everything else hadn't been so bad I would have enjoyed that. Ned had more police equipment built into him than Nineport had ever owned. There was an ink pad that snapped out of one hip, and he efficiently rolled Alex's fingertips across it and stamped them on a card. Then he held the prisoner at arm's length while something clicked in his abdomen. Once more sideways and two instant photographs dropped out of a slot. The mug shots were stuck on the card, arrest details and such inserted. There was more like this, but I forced myself away. There were more important things to think about.
@@ -2806,11 +2811,12 @@ Like staying alive.
 A groan was my only answer so I let it go at that. Billy, the balance of the police force, came in then. I gave him a quick rundown. Either through stupidity or guts he elected to stay, and I was proud of the boy. Ned locked away the latest prisoner and began sweeping up.
 
 ===Chinese===
+
 要不是别的方面都那么糟，我准会好好欣赏这一幕。内德身上内置的警用装备，比九港有史以来拥有的全部还多。一个印台从他的腰侧啪地弹出来，他利落地把亚历克斯的指尖在上面一滚，按到一张卡片上。然后他把这名在押人员隔着一臂之遥举着，肚子里咔哒响了一下。再横过来一次，两张立等可取的照片从一个缝隙里掉了出来。案犯大头照被贴到卡片上，逮捕详情之类也一一填好。诸如此类的还有不少，可我强迫自己挪开了视线。还有更要紧的事得琢磨。
 
 比如，怎么活下去。
 
-"有什么主意吗，局长？"
+「有什么主意吗，局长？」
 
 回答我的只有一声呻吟，我也就作罢。这时比利——这支警队剩下的全部家当——走了进来。我飞快地给他交了个底。也不知是蠢还是有种，他选择留下，我为这小伙子感到骄傲。内德把这名最新到手的在押人员关好，开始扫地。
 
@@ -2824,11 +2830,12 @@ Even though we were expecting it, it was still a shock. He had a bunch of his to
 It made me angry. Even with the graft I like to feel I'm still a cop. Not on a cheap punk's payroll. I was also curious about China Joe. Had been ever since I tried to get a line on him and never found a thing. I still wanted to know.
 
 ===Chinese===
+
 中国乔走进来时，我们就是这副模样。
 
 尽管我们早有心理准备，那仍然是个震骇。他带了一帮手下最凶悍的打手，他们像一支超重的棒球队一样挤进门来。中国乔走在前头，双手埋在他那件长款中式长袍的袖子里。那张清瘦的脸上没有一丝表情。他不浪费口舌跟我们说话，只对手下发话。
 
-"把这地方收拾干净。新警察局长过一会儿就到，我不想让他看见有什么混混在这儿晃悠。"
+「把这地方收拾干净。新警察局长过一会儿就到，我不想让他看见有什么混混在这儿晃悠。」
 
 这话把我惹火了。纵使收着贿赂，我也愿意觉得自己还算是个警察。而不是在替一个不入流的小混混卖命。我也对中国乔这个人好奇。自从我试着摸他的底却一无所获之后，就一直好奇。我至今仍想知道。
 
@@ -2840,11 +2847,12 @@ My, but those electronic circuits work fast. Ned shot the answer back like a str
 "He is a pseudo-oriental, utilizing a natural sallowness of the skin heightened with dye. He is not Chinese. There has also been an operation on his eyes, scars of which are still visible. This has been undoubtedly done in an attempt to conceal his real identity, but Bertillon measurements of his ears and other features make identity positive. He is on the Very Wanted list of Interpol and his real name is…"
 
 ===Chinese===
-"内德，好好看看那个穿人造丝浴袍的中国家伙，告诉我他是谁。"
+
+「内德，好好看看那个穿人造丝浴袍的中国家伙，告诉我他是谁。」
 
 好家伙，那些电子电路转得可真快。内德把答案甩了回来，那架势活像一个排练了好几个星期台词的捧哏。
 
-"他是个伪东方人，利用皮肤天然的蜡黄、再用染料加以加深。他并非中国人。他的眼睛也动过手术，伤疤仍清晰可见。这无疑是为了掩盖其真实身份，但对其耳朵及其他特征的贝蒂荣人体测量（Bertillon measurements）已使其身份得以确认。他名列国际刑警组织（Interpol）的头号通缉名单，其真名是……"
+「他是个伪东方人，利用皮肤天然的蜡黄、再用染料加以加深。他并非中国人。他的眼睛也动过手术，伤疤仍清晰可见。这无疑是为了掩盖其真实身份，但对其耳朵及其他特征的贝蒂荣人体测量（Bertillon measurements）已使其身份得以确认。他名列国际刑警组织（Interpol）的头号通缉名单，其真名是……」
 
 ===Original===
 China Joe was angry, and with a reason.
@@ -2854,11 +2862,12 @@ China Joe was angry, and with a reason.
 The mob jumped aside then or hit the deck and I saw there was a guy kneeling in the door with a rocket launcher. Shaped antitank charges, no doubt. That was my last thought as the thing let go with a "whoosh."
 
 ===Chinese===
+
 中国乔恼羞成怒，而且有理由恼。
 
-"就是那个*玩意儿*……那边那个大嘴巴的锡皮收音机。我们听说过它，我们这就来收拾它！"
+「就是那个*玩意儿*……那边那个大嘴巴的锡皮收音机。我们听说过它，我们这就来收拾它！」
 
-那帮人呼啦一下散开、或者趴到地上，我这才看见门口跪着个拿火箭筒的家伙。破甲的反坦克弹，没跑了。就在那玩意儿"嗖"地一声发射出去时，这是我最后一个念头。
+那帮人呼啦一下散开、或者趴到地上，我这才看见门口跪着个拿火箭筒的家伙。破甲的反坦克弹，没跑了。就在那玩意儿「嗖」地一声发射出去时，这是我最后一个念头。
 
 ===Original===
 Maybe you can hit a tank with one of those. But not a robot. At least not a police robot. Ned was sliding across the floor on his face when the back wall blew up. There was no second shot. Ned closed his hand on the tube of the bazooka and it was so much old drainpipe.
@@ -2868,13 +2877,12 @@ Billy decided then that anyone who fired a rocket in a police station was breaki
 There were a couple of muffled shots and someone screamed. No one fired after that because we were too tangled up. A punk named Brooklyn Eddie hit me on the side of the head with his gunbutt and I broke his nose all over his face with my fist.
 
 ===Chinese===
+
 拿这玩意儿也许能打中一辆坦克。可打不中一个机器人。至少打不中一个警务机器人。后墙被炸飞的时候，内德正脸贴着地滑了出去。没有第二发。内德一把攥住巴祖卡火箭筒的发射管，那管子立马成了一截旧排水管。
 
 比利这时拿定了主意：谁敢在警察局里发射火箭，那就是犯法，于是他抡着警棍冲了上去。我紧随其后，因为我不想错过任何热闹。内德不知在底下的哪个位置，但我毫不怀疑他能照顾好自己。
 
 闷响了几声枪，有人惨叫了一声。之后没人再开枪了，因为我们已经搅作了一团。一个绰号布鲁克林·埃迪（Brooklyn Eddie）的混混用枪托砸中了我的侧脑袋，我用拳头把他的鼻梁骨砸得糊了他一脸。
-
----
 
 ===Original===
 There is a kind of a fog over everything after that. But I do remember it was very busy for a while.
@@ -2902,11 +2910,12 @@ Ned burrowed in the bodies for a moment and dragged Billy out. He was unconsciou
 "The spurious China Joe and one other man escaped in a car," Ned reported.
 
 ===Chinese===
+
 到处都是血，要不是有两个打手哼哼了两声，我会以为他们都是死尸。其中一个确实是，我突然注意到。一颗子弹打中了他的胸口，那些血多半是他的。
 
 内德在尸体堆里扒拉了一阵，把比利拖了出来。他失去了知觉。脸上挂着一个大大的笑容，手里还攥着那根警棍碎裂的残骸。让有些人开心，用不着费什么事。一颗子弹穿过了他的腿，而内德撕开他的裤腿给他包扎时，他纹丝不动。
 
-"那个假冒的中国乔和另外一个人乘一辆车逃走了。"内德报告道。
+「那个假冒的中国乔和另外一个人乘一辆车逃走了。」内德报告道。
 
 ===Original===
 "Don't let it worry you," I managed to croak. "Your batting average still leads the league."
@@ -2918,7 +2927,8 @@ A single shot. Small caliber gun, maybe a .22. Right through the heart and what 
 I wasn't tired or groggy any more. Just angry. Maybe he hadn't been the brightest or most honest guy in the world. But he deserved a better end than that. Knocked off by a two-bit racket boss who thought he was being crossed.
 
 ===Chinese===
-"别往心里去。"我勉强用沙哑的嗓子挤出一句，"你的打击率在全联盟还是遥遥领先。"
+
+「别往心里去。」我勉强用沙哑的嗓子挤出一句，「你的打击率在全联盟还是遥遥领先。」
 
 就是在那时我才意识到，局长还坐在他的椅子上——就是这场骚乱开始时他坐的地方。仍是一动不动地瘫着，带着那种茫然的眼神。直到我开口跟他说话，我才意识到，九港警察局长阿隆佐·克雷格，已经死了。
 
@@ -2948,13 +2958,12 @@ Maybe it was the sight of his blue back or maybe I was tired of running. Either 
 The hospital meat wagon hauled away the dead and wounded. I took an evil pleasure in ignoring the questioning stares of the attendants. After the doc fixed the side of my head, everyone cleared out. Ned mopped up the floor. I ate ten aspirin and waited for the hammering to stop so I could think what to do next.
 
 ===Chinese===
-"九港的新任警察局长。"我没冲着谁地说了一句。
 
-"是，长官。"内德经过时说。他把一个在押人员放下，腾出空来敬了个礼，又继续干活。我回了个礼。
+「九港的新任警察局长。」我没冲着谁地说了一句。
+
+「是，长官。」内德经过时说。他把一个在押人员放下，腾出空来敬了个礼，又继续干活。我回了个礼。
 
 医院的运尸车把死伤者都拉走了。我带着一种恶意的快感，无视了那些勤务人员探询的目光。等大夫把我脑袋侧面处理完，所有人都散了。内德拖了地。我吞了十片阿司匹林，等着脑袋里那阵敲打停下来，好想想接下来该怎么办。
-
----
 
 ===Original===
 When I pulled my thoughts together the answer was obvious. Too obvious. I made as long a job as I could of reloading my gun.
@@ -2966,13 +2975,14 @@ Like a good cop he asked no questions. I locked the outside door when we left an
 "Here. There's a good chance you will be the only one left to use this before the day is over."
 
 ===Chinese===
+
 等我把思绪理清楚，答案便显而易见了。显而易见得过分。我尽量把给枪装弹这件事拖得长长的。
 
-"把你手铐盒装满，内德。我们要出去。"
+「把你手铐盒装满，内德。我们要出去。」
 
 像个好警察一样，他一句也没问。我们离开时，我把外面的门锁上，把钥匙递给他。
 
-"拿着。天黑之前，极有可能你是唯一还活着能用得上它的人。"
+「拿着。天黑之前，极有可能你是唯一还活着能用得上它的人。」
 
 ===Original===
 I stretched the drive over to China Joe's place just as much as I could. Trying to figure if there was another way of doing it. There wasn't. Murder had been done and Joe was the boy I was going to pin it on. So I had to get him.
@@ -2984,13 +2994,14 @@ The best I could do was stop around the corner and give Ned a briefing.
 "Simple," Ned answered in his sharp Joe-college voice. "But wouldn't it be simpler to make the arrest now, when he is leaving in that car, instead of waiting until he returns?"
 
 ===Chinese===
+
 我尽量把开到中国乔老巢的这段路拖得长长的。想琢磨出还有没有别的办法。没有。人命已经欠下了，而乔就是我要把这桩命案扣到头上的人。所以我必须逮到他。
 
 我能做到的最好程度，就是在拐角处停下，给内德做个简报。
 
-"这家酒吧兼骰子赌场，在我们还有时间让你给我交他的底之前，全归那个我们暂且还称作中国乔的人所有。眼下我已经有够多分心事了。我们要做的就是走进去，找到乔，把他绳之以法。简单吧？"
+「这家酒吧兼骰子赌场，在我们还有时间让你给我交他的底之前，全归那个我们暂且还称作中国乔的人所有。眼下我已经有够多分心事了。我们要做的就是走进去，找到乔，把他绳之以法。简单吧？」
 
-"简单。"内德用他那利落的大学生腔调答道。"不过，趁他现在坐那辆车离开的时候实施逮捕，难道不比等他回来更简单吗？"
+「简单。」内德用他那利落的大学生腔调答道。「不过，趁他现在坐那辆车离开的时候实施逮捕，难道不比等他回来更简单吗？」
 
 ===Original===
 The car in mention was doing sixty as it came out of the alley ahead of us. I only had a glimpse of Joe in the back seat as it tore by us.
@@ -3000,9 +3011,10 @@ The car in mention was doing sixty as it came out of the alley ahead of us. I on
 So Ned stopped them. It had been phrased as an order. He leaned his head out of the window and I saw at once why most of his equipment was located in his torso. Probably his brain as well. There sure wasn't much room left in his head when that cannon was tucked away in there.
 
 ===Chinese===
+
 所说的那辆车从我们前头的巷子里冲出来时，时速正六十。它从我们身边呼啸而过，我只瞥见后座上的乔一眼。
 
-"拦住他们！"我喊道，多半是说给我自己听的，因为是我开的车。我试图同时换挡和发动引擎，结果什么也没干成。
+「拦住他们！」我喊道，多半是说给我自己听的，因为是我开的车。我试图同时换挡和发动引擎，结果什么也没干成。
 
 于是内德拦住了他们——我那句话，本就是当成命令说的。他把脑袋探出窗外，我顿时明白了他大多数装备为什么都装在躯干里了。他的脑子多半也在那儿。那杆大炮塞在脑袋里时，那儿确实没剩多少空地。
 
@@ -3096,9 +3108,10 @@ Neel hesitated, feeling his hands quiver ever so slightly, groping for the right
 "No they're not. And, if any man I taught believes that nonsense, I'm retiring tomorrow and dropping dead the day after. My science—and it is really not logical to call it a science—is based on observation, experimentation, control groups and corrected observations. And though we have made observations in the millions, we are dealing in units in the billions, and the interactions of these units are multiples of that. And let us never forget that our units are people who, when they operate as individuals, do so in a completely different manner. So you cannot truthfully call my theories exact. They fit the facts well enough and produce results in practice, that has been empirically proven. So far. Some day, I am sure, we will run across a culture that doesn't fit my rules. At that time the rules will have to be revised. We may have that situation now on Himmel. There's trouble cooking there."
 
 ===Chinese===
+
 「支配社会工程学的那些定律，正如……您所设定的，和统一场论（unified-field theory）宇宙中的其他任何定律一样精确。」
 
-「不，它们不是。要是任何我教过的人相信这种胡话，我明天就退休，后天就倒地死掉。我这门科学——把它叫作一门科学其实并不合乎逻辑——建立在观察、实验、对照组和修正后的观察之上。尽管我们已经做了上百万次观察，我们所处理的基本单位却是以十亿计的，而这些单位之间的相互作用又是它的数倍。更别让我们永远记住，我们的单位是人，而当他们作为个体行动时，其方式完全不同。所以你不能如实地说我的理论是精确的。它们与事实足够吻合，在实践中也能产生结果，这一点已被经验所证明。到目前为止。我确信，总有一天我们会碰到一种不符合我的规则的文化。到那时，这些规则就必须加以修正。我们现在在希梅尔（Himmel）上，可能正是这种情况。那里正在酝酿着麻烦。」
+「不，它们不是。要是任何我教过的人相信这种胡话，我明天就退休，后天就倒地死掉。我这门科学——把它叫作一门科学其实并不合乎逻辑——建立在观察、实验、对照组和修正后的观察之上。尽管我们已经做了上百万次观察，我们所处理的基本单位却是以十亿计的，而这些单位之间的相互作用又是它的数倍。而且我们永远不要忘记，我们的基本单位是人，而当他们作为个体行动时，其方式完全不同。所以你不能如实地说我的理论是精确的。它们与事实足够吻合，在实践中也能产生结果，这一点已被经验所证明。到目前为止。我确信，总有一天我们会碰到一种不符合我的规则的文化。到那时，这些规则就必须加以修正。我们现在在希梅尔（Himmel）上，可能正是这种情况。那里正在酝酿着麻烦。」
 
 ===Original===
 "They have always had a high activity count, sir," Neel put in hopefully.
@@ -3142,13 +3155,12 @@ Neel answered by rote. "The applied study of the interaction of individuals in a
 "Excellent. Then it is now time to meet your assistant." Abravanel touched a button on his desk.
 
 ===Chinese===
+
 「很好，那么毫无疑问我们谈的是什么了。你将悄悄地在希梅尔着陆，尽快完成一次调查，并把数据传回这里。没理由把它看作是在亨利背后偷偷摸摸，而应看作是做点事帮他拨乱反正。听明白了吗？」
 
 「明白了，先生。」这次尼尔说得很坚定，他挺直了背，让右手安抚性地搭在腰间挂着的那台计算机上。
 
 「好极了。那么现在该见见你的助手了。」阿布拉瓦内尔按了桌上一个按钮。
-
----
 
 ===Original===
 It was an unexpected development and Neel waited with interest as the door opened. But he turned away abruptly, his eyes slitted and his face white with anger. Abravanel introduced them.
@@ -3198,11 +3210,10 @@ Costa left without a word and Abravanel waved Neel back to his chair. "Listen to
 "This policy has worked well in turning out men with the correct attitude towards their work. It has also turned out a fair number of self-centered, egocentric horrors."
 
 ===Chinese===
+
 「我们遵循的是对人类的恰当研究，而要做到这一点，就必须在个人立场上置身事外，以保持我们的视角。等你明白了这一点，你就能理解这所大学的许多细枝末节。为什么我们只在学生年幼时给住校奖学金，为什么学校偏偏选在多洛米蒂山区（Dolomites）这么个偏僻地方。你也会明白，为什么校园书店备齐了所有出版的书，却从来不备足报纸。既定的方针是要让你们都带着长远的眼光成熟起来。这样——但愿如此——你们毕业后就能对短期的政治利益免疫。
 
 「这项方针在培养出对自己的工作抱有正确态度的人方面，效果不错。它也培养出了相当一批以自我为中心、妄自尊大的怪物。」
-
----
 
 ===Original===
 Neel flushed. "Do you mean that I—"
@@ -3250,11 +3261,10 @@ Neel was speechless at the awful enormity of the thought. Abravanel rose from be
 "Of course," Neel agreed quickly. "The whole thing takes a bit of getting used to, but I think I can manage. We'll do as good a job on Himmel as it is possible to do. Don't worry about me, sir."
 
 ===Chinese===
+
 这个念头骇人的份量让尼尔说不出话来。阿布拉瓦内尔费力地从书桌后站起身，蹒跚着走过去，把一条细得轻如鸿毛的手臂搭在年轻人肩上。「这些就是生活的真相啊，我的孩子。既然我们逃不掉，就只能与之为伴。科斯塔不过是个在尽本分的人。所以就试着容忍他吧。就算不为你自己，也看在我的份上。」
 
 「当然，」尼尔连忙应允，「整件事得稍微适应一下，但我想我应付得来。我们在希梅尔上会做得尽可能出色。别为我担心，先生。」
-
----
 
 ===Original===
 Costa was waiting in the next room, puffing quietly on a long cigarette. They left together, walking down the hall in silence. Neel glanced sideways at the wiry, dark-skinned Brazilian and wondered what he could say to smooth things out. He still had his reservations about Costa, but he'd keep them to himself now. Abravanel had ordered peace between them, and what the old man said was the law.
@@ -3328,11 +3338,10 @@ Neel was warming to his topic now. "It's a term borrowed from nucleonics, and be
 "All the pressures, cross-relationships, hungers, needs, hatreds, desires of people are reflected in their interrelationships. One man standing by himself tells us nothing. But as soon as he says something, passes on information in an altered form, or merely expresses an attitude—he becomes a reference point. He can be marked, measured and entered on a graph. His actions can be grouped with others and the action of the group measured. Man—and his society—then becomes a systems problem that can be fed into a computer. We've cut the Gordian knot of the three-L's and are on our way towards a solution."
 
 ===Chinese===
+
 「这是一种概括——你必须这样看待它。在现实中，社会是无限复杂的，其枝蔓与可能性无穷无尽。它能做的远不止嘶地一声熄火或者轰地一声爆炸。人口的压力、战争或迫害的模式都能掀起移民的浪潮。动植物物种可能因一时的需要或风尚而被斩尽杀绝。还记得旅鸽和美洲野牛的命运吧。
 
 「人的一切压力、相互关系、饥饿、需求、仇恨、欲望，都反映在他们彼此之间的关系之中。一个人孤零零地站在那儿，什么也告诉不了我们。可一旦他说了点什么，以改变了的形式传递了信息，或者仅仅是表达了一种态度——他就成了一个参照点。他可以被标记、被测量、被记入图表。他的行为可以与别人的归到一起，从而测出这个群体的行为。于是人——以及他的社会——就变成了一个可以输入计算机的系统问题。我们已经斩断了『三L』（线性逻辑语言，Linear Logic Language）这个戈尔迪之结，正朝着解决之道前进。」
-
----
 
 ===Original===
 "Stop!" Costa said, raising his hand. "I was with you as far as the three-L's. What are they? A private code?"
@@ -3398,11 +3407,10 @@ They were both on their feet now, moved by the same emotion.
 "And Himmel has a positive one that stays positive," Costa said. Neel Sidorak nodded agreement. "Then let's get into the ship and get going," he said.
 
 ===Chinese===
+
 此刻两人都站了起来，被同一种情绪所驱使。
 
 「而希梅尔就有这么一个保持正值的 K 因子。」科斯塔说。尼尔·西多拉克点头表示赞同。「那就上船出发吧。」他说。
-
----
 
 ===Original===
 It was a fast trip and a faster landing. The UN cruiser cut its engines and dropped like a rock in free fall. Night rain washed the ports and the computer cut in the maximum permissible blast for the minimum time that would reduce their speed to zero at zero altitude. Deceleration sat on their chests and squeezed their bones to rubber. Something crunched heavily under their stern at the exact instant the drive cut out. Costa was unbelted and out the door while Neel was still feeling his insides shiver back into shape.
@@ -3440,19 +3448,18 @@ In theory at least, Adao Costa was Neel's assistant. In practice he took complet
 Costa groaned hollowly and reached for the papers.
 
 ===Chinese===
+
 至少在理论上，阿道·科斯塔是尼尔的助手。可在实践中，搬运设备并把它们安置到首都基捷日（Kitezh）的藏身之处，全是他一手包办。人和卡车冒出来帮他们的忙，活儿一干完就消失得无影无踪。不到二十个小时，他们就在一间宽敞的阁楼里安顿下来，所有机器都开了箱、通了电。尼尔吞了一片抗眠剂，开始对所有线路做调试检查，乐得有点事可做。科斯塔在最后一个默默无语的帮手身后锁上那扇厚重的门，然后如释重负地一屁股坐到一副铺盖卷上。
 
 「这些玩意儿扛得住吗？」他问。
 
-「我正在查。它们造得经得起折腾——可被扔进十二英尺深的泥汤里、又被火箭尾焰烤一遍，这可不在原始规格里。」
+「我正在查。它们造得经得起折腾——可从十二英尺高处扔进泥汤里、又被火箭尾焰烤一遍，这可不在原始规格里。」
 
 「这年头东西包装得好。」科斯塔满不在乎地说，吸着一瓶著名的希梅尔啤酒。「你什么时候开工？」
 
 「我们现在就在干，」尼尔告诉他，从档案里抽出一叠文件，「出发前我开列了一张我需要的近期杂志和报纸清单。你可以从这些开始入手。等你回来时，我会把一套抽样方案计划好。」
 
 科斯塔空洞地呻吟了一声，伸手去拿那些文件。
-
----
 
 ===Original===
 Once the survey was in operation it went ahead of its own momentum. Both men grabbed what food and sleep they could. The computers gulped down Neel's figures and spat out tape-reels of answers that demanded even more facts. Costa and his unseen helpers were kept busy supplying the material.
@@ -3666,11 +3673,10 @@ Reaching back for a chair, Neel fell heavily into it. "You're right… of course
 "Good," Costa said. "We'll do something to help Hengly tomorrow, but this operation comes first. Sit tight. Get some rest. And don't open the door for anyone except me."
 
 ===Chinese===
+
 尼尔回手摸到一把椅子，重重地跌坐进去。「你说得对……当然！我从来没意识到。」
 
 「很好，」科斯塔说，「我们明天会做点什么帮帮亨利，但这次行动在先。待着别动。休息一下。除了我，别给任何人开门。」
-
----
 
 ===Original===
 It had been a long job—and a tiring one—but it was almost over. Neel allowed himself the luxury of a long yawn, then shuffled over to the case of rations they had brought. He stripped the seal from something optimistically labeled Chicken Dinner—it tasted just like the algae it had been made from—and boiled some coffee while it was heating.
@@ -3728,13 +3734,12 @@ The bridges were burned. Now he had to find Adao Costa.
 This entire operation was outside of his experience and knowledge. He could think of no plan that could possibly make things easier or safer. All he could do was head for the offices of the Society for the Protection of the Native Born and hope he could catch Adao before he ran into any trouble.
 
 ===Chinese===
+
 在这个紧凑的军火库中，还有一样他认得出的东西——一枚定时炸弹。学校里讲过这种装置的课，因为有这样一个清醒的认识：总有一天，设备宁可销毁也不能落入歹人之手。从那以后他再没见过实物，但这一课他学得很扎实。尼尔把敞开的箱子推近他的仪器，把炸弹的定时盘拨到十五分钟。他把枪塞进口袋，启动了引信，出门时仔细地锁上了门。
 
 退路已断。现在他必须找到阿道·科斯塔。
 
 这整个行动都超出了他的经验和知识。他想不出任何能让事情更轻松或更安全的方案。他能做的，只有直奔本土出生者保护协会的办事处，指望自己能在阿道遇上麻烦之前截住他。
-
----
 
 ===Original===
 Two blocks away from the address he heard the sirens. Trying to act as natural as the other pedestrians, he turned to look as the armored cars and trucks hurtled by. Packed with armed police, their sirens and revolving lights cleared a path through the dark streets. Neel kept walking, following the cars now.
@@ -3812,6 +3817,7 @@ Shock after shock had destroyed his capacity for fear. There was nothing left th
 "Ahh, it is you—" the voice came softly out of the darkness, the gun barrel wavered and sank. "Lift me up so I can get at this door. Can't seem to stand too well any more."
 
 ===Chinese===
+
 某个露宿巷中的流浪汉，因为在这个错误的时间出现在错误的地点，而赔上了性命。可他的死给尼尔多换来了一点时间。他一转身，正对上一根枪管。
 
 接连不断的惊吓已经摧毁了他感受恐惧的能力。再没有什么能撼动他了，哪怕是自己的死亡。他静静地——木然地——望着那枪口。他的脑子缓缓地翻了个个儿，终于意识到，这一次没什么好怕的了。
@@ -3819,8 +3825,6 @@ Shock after shock had destroyed his capacity for fear. There was nothing left th
 「是我，阿道。」他低声说，「你现在没事了。」
 
 「啊，是你——」那声音轻轻地从黑暗中传来，枪管晃了晃，垂了下去。「把我扶起来，好让我够得着这扇门。我好像没法好好站起来了。」
-
----
 
 ===Original===
 Neel reached down, found Costa's shoulders and slowly dragged him to his feet. His eyes were adjusting to the glare above them now, and he could make out the gleam of reflected light on the metal in Costa's fingers. The UN man's other hand was clutched tightly to his waist. The gun had vanished. The metal device wasn't a key, but Costa used it like one. It turned in the lock and the door swung open under their weight. Neel half carried, half dragged the other man's dead weight through it, dropping him to the floor inside. Before he closed the door he reached down and felt a great pool of blood outside.
@@ -3936,6 +3940,7 @@ Neel didn't argue. He knew what needed doing, but Costa could tell him how best 
 Costa didn't answer him. There was nothing more to say. They shook hands in the darkness and Neel crawled away.
 
 ===Chinese===
+
 尼尔没有争辩。他知道该做什么，但科斯塔能告诉他怎样才能做得最好。那些指令很好记，他按吩咐把武器收好。
 
 「你一离开这栋楼，就得先把身上收拾干净，」科斯塔说，「但这是你唯一该停下做的事。趁亨利还心神不宁，赶到他那儿，尽可能打他个措手不及。然后——等你料理了他——就把自己藏好。至少潜伏三天，再去尝试任何联络。到时候事情应该已经平息一些了。」
@@ -3948,17 +3953,16 @@ Costa didn't answer him. There was nothing more to say. They shook hands in the 
 
 科斯塔没有回答他。再没什么可说的了。他们在黑暗中握了握手，尼尔爬了出去。
 
----
-
 ===Original===
 There was little difficulty in finding the front door of the building, but Neel hesitated before he opened it. Costa had been sure Neel could get away without being noticed, but he didn't feel so sure himself. There certainly would be plenty of police in the streets, even here. Only as he eased the door did he understand why Costa had been so positive about this.
 
 Gunfire hammered somewhere behind him; other guns answered. Costa must have had another gun. He had planned it this way and the best thing Neel could do was not to think about it and go ahead with the plan. A car whined by in the roadway. As soon as it had passed Neel slipped out and crossed the empty street to the nearest monosub entrance. Most of the stations had valet machines.
 
 ===Chinese===
+
 找到这栋楼的正门并不难，可尼尔在开门前犹豫了一下。科斯塔认定尼尔能不被察觉地脱身，可他自己并没那么有把握。街上肯定到处是警察，哪怕在这儿也一样。直到他轻轻推开那扇门，他才明白科斯塔凭什么如此肯定。
 
-身后某处响起了枪声如锤击；别的枪也回应着。科斯塔一定还藏了另一把枪。他早就这么盘算好了，尼尔所能做的最好的事，就是不去想它，按计划往前走。一辆汽车在路面上呜咽着驶过。车一过去，尼尔便溜了出去，穿过空荡荡的街道，奔向最近的单人舱入口。大多数车站都配有自动盥洗机。
+身后某处响起了枪声如锤击；别的枪也回应着。科斯塔一定还藏了另一把枪。他早就这么盘算好了，尼尔所能做的最好的事，就是不去想它，按计划往前走。一辆汽车在路面上呜咽着驶过。车一过去，尼尔便溜了出去，穿过空荡荡的街道，奔向最近的单轨地铁入口。大多数车站都配有自动盥洗机。
 
 ===Original===
 It was less than an hour later when he reached Hengly's apartment. Washed, shaved—and with his clothes cleaned—Neel felt a little more sure of himself. No one had stopped him or even noticed him. The lobby had been empty and the automatic elevator left him off at the right floor when he gave it Hengly's name. Now, facing the featureless door, he had a sharp knife of fear. It was too easy. He reached out slowly and tried the handle. The door was unlocked. Taking a deep breath, he opened it and stepped inside.
@@ -4020,11 +4024,10 @@ Neel didn't want to listen to the words, he thought instead of how right Costa h
 "Walk right in there," Costa had said. "He won't kill you. Not at first, at least. He's the loneliest man in the universe, because he has given up one world for another that he hasn't gained yet. There will be no one he can confide in. He'll know you have come to kill him, but he won't be able to resist talking to you first. Particularly if you make it easy for him to defeat you. Not too easy—he must feel he is outthinking you. You'll have a gun for him to take away, but that will be too obvious. This small gun will be hidden as well, and when he finds that, too, he should be taken off his guard. Not much, but enough for you to kill him. Don't wait. Do it at the first opportunity."
 
 ===Chinese===
+
 尼尔不想听这些话，他反倒想着科斯塔说得有多对。他死了，可这仍是他的行动。一切正按计划进行着。
 
 「就那样径直走进去，」科斯塔曾说过，「他不会杀你。至少，一开始不会。他是全宇宙最孤独的人，因为他已经为了一个尚未到手的另一个世界，而放弃了原来的这一个。再没有谁能让他吐露心声。他会知道你是来杀他的，可他没法抗拒先和你聊聊。尤其是当你让他轻而易举地占了上风的时候。别太容易——他必须觉得自己在智谋上压你一头。你会带一把枪让他缴掉，但那太明显了。这把小枪也要藏好，等他连这把也找出来，他就该放松警惕了。不会太多，但够你杀他了。别等。一有机会就动手。」
-
----
 
 ===Original===
 Out of the corner of his eye, Neel could see the radiophone clipped to the front of his jacket. It was slightly tarnished, looking like any one of ten thousand in daily use—almost a duplicate of the one Hengly wore. A universal symbol of the age, like the keys and small change in his pockets.
@@ -4088,11 +4091,10 @@ The results were horribly dramatic. Every efferent neuron in his system carried 
 Neel closed his eyes, covered them, turned away gasping. It couldn't be watched. An epileptic in a seizure can break the bones in a leg or arm by simultaneous contraction of opposing muscles. When all the opposed muscles of Hengly's body did this the results were horrible beyond imagining.
 
 ===Chinese===
+
 结果骇人地惨烈。他体内每一根传出神经元都以全功率传递着那个讯息。他全身上下每一块肌肉都以全力的收缩作为回应。
 
 尼尔闭上眼睛，捂住它们，喘着气转过脸去。这没法看下去。一个癫痫患者发作时，会因为拮抗肌的同时收缩而折断腿骨或臂骨。当亨利全身所有拮抗肌都这么做的时候，其后果可怖得超乎想象。
-
----
 
 ===Original===
 When Neel recovered a measure of sanity he was in the street, running. He slowed to a walk, and looked around. It was just dawn and the streets were empty. Ahead was the glowing entrance of a monotube and he headed for it. The danger was over now, as long as he was careful.
@@ -4126,7 +4128,8 @@ Because there were few adults in the crowd, and Colonel “Biff” Hawton stood 
 Every eye was on him as he put the gaudy model rocketship on top of the table and stepped back. It was made of stamped metal and seemed as incapable of flying as a can of ham—which it very much resembled. Neither wings, propellors, nor jets broke through the painted surface. It rested on three rubber wheels and coming out through the bottom was a double strand of thin insulated wire. This white wire ran across the top of the black table and terminated in a control box in the demonstrator’s hand. An indicator light, a switch and a knob appeared to be the only controls.
 
 ===Chinese===
-围观的人里没几个成年人，而「比夫」霍顿上校（Colonel “Biff” Hawton）身高六英尺有余，因此演示的每一个细节他都看得一清二楚。孩子们——还有大半的家长——都瞪大了眼，看得目瞪口呆。比夫·霍顿见多识广，不会被这点玩意儿唬住。他留下来没走，是想弄清楚这小东西究竟靠什么花招动起来的。
+
+围观的人里没几个成年人，而「比夫」霍顿上校（Colonel 「Biff」 Hawton）身高六英尺有余，因此演示的每一个细节他都看得一清二楚。孩子们——还有大半的家长——都瞪大了眼，看得目瞪口呆。比夫·霍顿见多识广，不会被这点玩意儿唬住。他留下来没走，是想弄清楚这小东西究竟靠什么花招动起来的。
 
 「这一切在您的说明书里都解释得明明白白，」演示员说着，举起一本印得花里胡哨的小册子，翻到一张四色插图那一页。「大家都知道磁铁能吸起东西，我敢说你们甚至还知道，地球本身就是一个硕大无比的磁体——指南针之所以永远指着北方，就是这个道理。那么……这台原子奇迹太空波捕捉器（Atomic Wonder Space Wave Tapper）啊，就是攀在这些太空波上的。在我们周围，到处都是看不见的地球磁波，它们甚至径直穿过我们的身体。原子奇迹就骑在这些波上，就跟船骑在海浪上一个样。各位瞧好了……」
 
@@ -4208,6 +4211,9 @@ Biff Hawton sprang it at the next Thursday-night poker party. The gang were all 
 Only Teddy Kaner caught wise as the flight began. He was an amateur magician and spotted the gimmick at once. He kept silent with professional courtesy, and smiled ironically as the rest of the bunch grew silent one by one. The colonel was a good showman and he had set the scene well. He almost had them believing in the Space Wave Tapper before he was through. When the model had landed and he had switched it off he couldn’t stop them from crowding around the table.
 
 ===Chinese===
+
+---
+
 下一个周四晚上的扑克牌局上，比夫·霍顿把这玩意儿亮了出来。在场的一帮人全是搞导弹的，他添油加醋地把开场白做足，他们一阵叫好、一阵起哄。
 
 「让我把那张图抄下来吧，比夫，我那个新型号上正用得上一点这种磁波呢！」
@@ -4278,6 +4284,9 @@ This was the only time that poker was mentioned or even remembered that night. B
 “Then the problem is out of our hands and into theirs. All we have to do now is sit back and wait for results.”
 
 ===Chinese===
+
+---
+
 「我还是觉得这是桩馊主意，」年轻人说。「整整一个礼拜，站到扁平足都出来了，给方圆一千英里内每一个小兔崽子演示那些玩具飞船。然后把它们三块钱一个地卖掉，可这东西造起来，每个少说也得花上一百块。」
 
 「可你确确实实把那十个，都卖给了会对此感兴趣的人吧？」年长者问。
@@ -4334,13 +4343,14 @@ The tiny voice scratched in Gino Lombardi’s earphone, weak against the backgro
 “No good—” Gino answered, putting as much of his weight onto the crumbling lip of rock as he dared, reaching far down. His hand was still a good yard short of the other’s groping glove. “I can’t reach you—and I’ve got nothing here I can let down for you to grab. I’m going back to the Bug.”
 
 ===Chinese===
-“吉诺……吉诺……帮帮我！看在上帝份上，想点办法啊！”
 
-这细小的声音在吉诺·隆巴迪（Gino Lombardi）的耳机里刮擦作响，在太阳干扰那隆隆的背景噪音衬托下显得有气无力。吉诺平趴在月球的尘埃里，半个身子埋进那浮石般细腻的粉末中，把手尽可能深地探进岩石的裂缝。隔着厚厚的宇航服，他感觉到岩缘正在碎裂，赶紧缩了回来。尘土和碎石立刻坠落下去——被月球那微弱的重力一拉，又毫无空气阻滞。下面，一团细细的尘雾落在格雷泽（Glazer）的头盔上，半遮住他那张痛苦扭曲的脸。
+「吉诺……吉诺……帮帮我！看在上帝份上，想点办法啊！」
 
-“帮帮我，吉诺——把我弄出去。”他说着，把胳膊举过头顶尽量向上伸。
+这细小的声音在吉诺·隆巴迪（Gino Lombardi）的耳机里刮擦作响，在太阳干扰那隆隆的背景噪音衬托下显得有气无力。吉诺平趴在月球的尘埃里，半个身子埋进那浮石般细腻的粉末中，把手尽可能深地探进岩石的裂缝。隔着厚厚的太空服，他感觉到岩缘正在碎裂，赶紧缩了回来。尘土和碎石立刻坠落下去——被月球那微弱的重力一拉，又毫无空气阻滞。下面，一团细细的尘雾落在格雷泽（Glazer）的头盔上，半遮住他那张痛苦扭曲的脸。
 
-“不行——”吉诺答道，把尽可能多的体重压在那正在碎裂的岩缘上——只敢压那么多——又使劲往下探。他的手离对方那只乱抓的手套还差着足足一码。“我够不到你——我手头也没有什么能放下去给你抓住的东西。我回‘甲虫号’（the Bug）去。”
+「帮帮我，吉诺——把我弄出去。」他说着，把胳膊举过头顶尽量向上伸。
+
+「不行——」吉诺答道，把尽可能多的体重压在那正在碎裂的岩缘上——只敢压那么多——又使劲往下探。他的手离对方那只乱抓的手套还差着足足一码。「我够不到你——我手头也没有什么能放下去给你抓住的东西。我回『甲虫号』（the Bug）去。」
 
 ===Original===
 “Don’t leave…” Glazer called, but his voice was cut off as Gino slid back from the crevice and scrambled to his feet. Their tiny helmet radios did not have enough power to send a signal through the rock; they were good only for line-of-sight communication.
@@ -4348,11 +4358,10 @@ The tiny voice scratched in Gino Lombardi’s earphone, weak against the backgro
 Gino ran as fast as he could, long gliding jumps one after the other back towards the Bug. It did look more like a bug here, a red beetle squatting on the lunar landscape, its four spidery support legs sunk into the dust. He cursed under his breath as he ran: what a hell of an ending for the first moon flight! A good blast off and a perfect orbit, the first two stages had dropped on time, the lunar orbit was right, the landing had been right—and ten minutes after they had walked out of the Bug Glazer had to fall into this crevice hidden under the powdery dust. To come all this way—through all the multiple hazards of space—then to fall into a hole.… There was just no justice.
 
 ===Chinese===
-“别走……”格雷泽喊道，但他的声音随着吉诺从裂缝边滑开、挣扎着站起而戛然而止。他们头盔上那点小小的无线电功率不足以让信号穿透岩石，只够在视线可及的范围内通话。
 
-吉诺拼尽全力往回跑，一道接一道长长的滑翔式跳跃，朝着甲虫号奔去。在这里它确实更像一只甲虫，一只蹲伏在月球景观上的红甲虫，四条蛛丝般细长的支撑腿陷进尘埃里。他一边跑一边低声咒骂：头一次登月飞行竟落得这么个收场！漂亮的点火升空，完美的入轨，前两级按时脱落，月球轨道分毫不差，着陆也无懈可击——可他们走出甲虫号才十分钟，格雷泽就偏偏掉进了这道被粉末状尘土盖住的裂缝。千辛万苦来到这里——穿越了太空里那重重凶险——到头来却掉进一个洞里。……这世上简直没有天理。
+「别走……」格雷泽喊道，但他的声音随着吉诺从裂缝边滑开、挣扎着站起而戛然而止。他们头盔上那点小小的无线电功率不足以让信号穿透岩石，只够在视线可及的范围内通话。
 
----
+吉诺拼尽全力往回跑，一道接一道长长的滑翔式跳跃，朝着甲虫号奔去。在这里它确实更像一只甲虫，一只蹲伏在月球景观上的红甲虫，四条蛛丝般细长的支撑腿陷进尘埃里。他一边跑一边低声咒骂：头一次登月飞行竟落得这么个收场！漂亮的点火升空，完美的入轨，前两级按时脱落，月球轨道分毫不差，着陆也无懈可击——可他们走出甲虫号才十分钟，格雷泽就偏偏掉进了这道被粉末状尘土盖住的裂缝。千辛万苦来到这里——穿越了太空里那重重凶险——到头来却掉进一个洞里……这世上简直没有天理。
 
 ===Original===
 At the base of the ship Gino flexed his legs and bounded high up towards the top section of the Bug, grabbing onto the bottom of the still open door of the cabin. He had planned his moves while he ran—the magnetometer would be his best bet. Pulling it from the rack he yanked at its long cable until it came free in his hand, then turned back without wasting a second. It was a long leap back to the surface—in Earth gravitational terms—but he ignored the apparent danger and jumped, sinking knee deep in the dust when he landed. The row of scuffled tracks stretched out towards the slash of the lunar crevice and he ran all the way, chest heaving in spite of the pure oxygen he was breathing. Throwing himself flat he skidded and wriggled like a snake, back to the crumbling lip.
@@ -4360,9 +4369,10 @@ At the base of the ship Gino flexed his legs and bounded high up towards the top
 “Get ready, Glazer,” he shouted, his head ringing inside the helmet with the captive sound of his own voice. “Grab the cable.…”
 
 ===Chinese===
+
 在飞船底部，吉诺屈膝一跃，高高弹向甲虫号的上半部，一把抓住舱门仍敞开着的底沿。他一边跑一边已经盘算好了动作——磁力仪是最管用的家伙。他从架子上拽下磁力仪，扯着长长的电缆直到它整个脱手落到掌心，然后一秒钟也不耽搁地转身往回赶。回到地面是一段很远的跳跃——以地球的重力标准而论——但他顾不上那看似危险的纵身一跃就跳了下去，落地时膝盖陷进了尘埃。一串凌乱的脚印一直延伸到那道月球裂缝跟前，他一路狂奔，尽管吸着纯氧，胸口仍剧烈起伏。他整个人扑倒在地，像条蛇似的又滑又扭，挪回到那正在碎裂的岩缘。
 
-“准备好了，格雷泽。”他喊道，自己的声音在头盔里无处消散，震得脑袋嗡嗡作响。“抓住电缆……”
+「准备好了，格雷泽。」他喊道，自己的声音在头盔里无处消散，震得脑袋嗡嗡作响。「抓住电缆……」
 
 ===Original===
 The crevice was empty. More of the soft rock had crumbled away and Glazer had fallen from sight.
@@ -4382,23 +4392,22 @@ For long seconds there was a crackling silence, then Dan’s voice came in, the 
 “Roger, Gino—stand by for computer signal, I think we can meet in the next orbit.”
 
 ===Chinese===
+
 裂缝空了。更多的松软岩石碎落下去，格雷泽已不见了踪影。
 
-吉诺·隆巴迪少校（Major Gino Lombardi）就那样趴了很久，手电光探进这颗卫星表面那道仿佛无底的裂口，无线电功率开到最大不停地呼叫。唯一的回答是一片静电杂音，渐渐地，他感觉到那永远冰冷的岩石所散发的寒意正透过宇航服的隔热层渗进来。格雷泽没了，事情就这么简单。
+吉诺·隆巴迪少校（Major Gino Lombardi）就那样趴了很久，手电光探进这颗卫星表面那道仿佛无底的裂口，无线电功率开到最大不停地呼叫。唯一的回答是一片静电杂音，渐渐地，他感觉到那永远冰冷的岩石所散发的寒意正透过太空服的隔热层渗进来。格雷泽没了，事情就这么简单。
 
 这之后，吉诺以一种有条不紊、近乎麻木的冷漠，把该做的事一件件做完。他采集了岩石样品、尘土样品，记录了仪表读数，把记录仪器分毫不差地按教过的那样安放好，又在钻好的孔里放了那一炮作测试。然后他收好仪器的记录，等到阿波罗（Apollo）飞船的下一圈轨道把它带到头顶时，他打开舱内发射机，向上发出呼叫。
 
-“丹，听到请回答。……丹顿·科耶上校（Colonel Danton Coye），你听得到我吗……？”
+「丹，听到请回答……丹顿·科耶上校（Colonel Danton Coye），你听得到我吗……？」
 
-“响亮清楚。”扬声器噼啪作响。“跟我说说，伙计们，在月球上走路是什么感觉？”
+「响亮清楚。」扬声器噼啪作响。「跟我说说，伙计们，在月球上走路是什么感觉？」
 
-“格雷泽死了。只剩我一个人。所需的数据和照片我都有了。请求许可，把这次停留时间缩短，比原计划早些结束。用不着在这儿待上一整天。”
+「格雷泽死了。只剩我一个人。所需的数据和照片我都有了。请求许可，把这次停留时间缩短，比原计划早些结束。用不着在这儿待上一整天。」
 
 是长长的几秒钟噼啪作响的静默，然后丹的声音传来，还是那种克制的、得克萨斯拉长调的口音。
 
-“收到，吉诺——等候计算机信号，我想咱们下一圈轨道就能会合。”
-
----
+「收到，吉诺——等候计算机信号，我想咱们下一圈轨道就能会合。」
 
 ===Original===
 The moon takeoff went as smoothly as the rehearsals had gone in the mock-up on Earth, and Gino was too busy doing double duty to have time to think about what had happened. He was strapped in when the computer radio signal fired the engines that burned down into the lower portion of the Bug and lifted the upper half free, blasting it up towards the rendezvous in space with the orbiting mother ship. The joined sections of the Apollo came into sight and Gino realized he would pass in front of it, going too fast: he made the course corrections with a sensation of deepest depression. The computer had not allowed for the reduced mass of the lunar rocket with only one passenger aboard. After this, matching orbits was not too difficult and minutes later Gino was crawling through the entrance of the command module and sealing it behind him. Dan Coye stayed at the controls, not saying anything until the cabin pressure had stabilized and they could remove their helmets.
@@ -4408,11 +4417,12 @@ The moon takeoff went as smoothly as the rehearsals had gone in the mock-up on E
 “An accident—a crack in the lunar surface, covered lightly, sealed over by dust. Glazer just… fell into the thing. That’s all. I tried to get him out, I couldn’t reach him. I went to the Bug for some wire, but when I came back he had fallen deeper… it was.…”
 
 ===Chinese===
+
 从月球起飞和地球上模拟舱里的演练一样顺利，吉诺忙着一个人干两个人的活，根本没工夫去想刚刚发生的事。他系好安全带，计算机无线电信号点燃了发动机，烧穿甲虫号的下半部，把上半截顶脱开来，把它轰然射向太空，去和轨道上的母船会合。阿波罗那几个对接在一起的舱段映入眼帘，吉诺意识到自己会从它前面冲过去——速度太快了：他怀着一种深重的沮丧心情修正了航向。计算机没有把这只月球火箭因只剩一名乘客而减轻的质量计算在内。这之后，匹配轨道就不算太难了，几分钟后吉诺正爬过指令舱的入口，把舱门在身后关严。丹·科耶守在操纵台前，一言不发，直到舱内气压稳定下来、他们可以摘下头盔。
 
-“下面出了什么事，吉诺？”
+「下面出了什么事，吉诺？」
 
-“事故——月球表面上一道裂缝，盖得很薄，被尘土封住了。格雷泽就那么……掉了进去。就这么回事。我想把他弄出来，可我够不到他。我回甲虫号去找绳子，可等我回来他已经掉得更深了……实在是……”
+「事故——月球表面上一道裂缝，盖得很薄，被尘土封住了。格雷泽就那么……掉了进去。就这么回事。我想把他弄出来，可我够不到他。我回甲虫号去找绳子，可等我回来他已经掉得更深了……实在是……」
 
 ===Original===
 Gino had his face buried in his hands, and even he didn’t know if he was sobbing or just shaking with fatigue and strain.
@@ -4428,19 +4438,18 @@ In spite of himself, Gino looked up as Dan grabbed the doll’s head and screwed
 “Here’s to a good pilot and a good joe, Eddie Glazer,” Dan Coye said raising the flask, suddenly serious. “He wanted to get to the moon and he did. It belongs to him now, all of it, by right of occupation.” He squeezed the doll dry and methodically screwed the head back on and replaced it in his pocket. “Now let’s see what we can do about contacting control, putting them in the picture, and start cutting an orbit back towards Earth.”
 
 ===Chinese===
+
 吉诺把脸埋进双手，连他自己也分不清究竟是在抽泣，还是仅仅因为疲惫和紧张而发抖。
 
-“告诉你一个秘密，我这个人一点儿也不迷信。”丹说着，把手伸进宇航服一个带拉链的口袋深处。“人人都以为我迷信，这恰好说明大伙儿能错得多离谱。我随身带着这个吉祥物，因为所有飞行员都该有个吉祥物，再说事情平淡的时候，这也好给记者们留点谈资。”他从口袋里掏出那个黑色的小橡胶娃娃——它在千百万台电视屏幕上早已出了名——冲着吉诺晃了晃。“人人都知道我总把这件小小的幸运吉祥物带在身边，可谁也不知道它装的是哪一种好运。现在 *你* 要见识见识了，吉诺·隆巴迪少校，还有幸分享我的好运。首先，这个小不点儿娃娃不是橡胶做的——橡胶对里面的东西可能有不良影响——而是用一种中性塑料做的。”
+「告诉你一个秘密，我这个人一点儿也不迷信。」丹说着，把手伸进增压服一个带拉链的口袋深处。「人人都以为我迷信，这恰好说明大伙儿能错得多离谱。我随身带着这个吉祥物，因为所有飞行员都该有个吉祥物，再说事情平淡的时候，这也好给记者们留点谈资。」他从口袋里掏出那个黑色的小橡胶娃娃——它在千百万台电视屏幕上早已出了名——冲着吉诺晃了晃。「人人都知道我总把这件小小的幸运吉祥物带在身边，可谁也不知道它装的是哪一种好运。现在 *你* 要见识见识了，吉诺·隆巴迪少校，还有幸分享我的好运。首先，这个小不点儿娃娃不是橡胶做的——橡胶对里面的东西可能有不良影响——而是用一种中性塑料做的。」
 
-吉诺不由自主地抬起头，只见丹捏住娃娃的脑袋，把它拧了回去。
+吉诺不由自主地抬起头，只见丹捏住娃娃的脑袋，把它拧了下来。
 
-“注意我手腕的动作，我把这位朋友‘斩首’了，它的胸膛里盛着全世界最好的运气——那种只有靠一百五十度的酸麦芽波旁威士忌才能带给你的运气。来一口。”他探过身，把娃娃递给吉诺。
+「注意我手腕的动作，我把这位朋友『斩首』了，它的胸膛里盛着全世界最好的运气——那种只有靠一百五十度的酸麦芽波旁威士忌才能带给你的运气。来一口。」他探过身，把娃娃递给吉诺。
 
-“谢了，丹。”他举起那玩意儿，一捏，咽了两口，又递了回去。
+「谢了，丹。」他举起那玩意儿，一捏，咽了两口，又递了回去。
 
-“为一位出色的飞行员、一个好人——埃迪·格雷泽（Eddie Glazer）干杯。”丹·科耶举起酒壶，突然严肃起来。“他想到月球上来，他做到了。现在月球属于他了，全部都属于他，凭的是占据的权利。”他把娃娃里的酒挤干，有条不紊地把头拧回去，放回口袋。“现在咱们看看怎么联系地面指挥，把情况告诉他们，开始切入一条返回地球的轨道。”
-
----
+「为一位出色的飞行员、一个好人——埃迪·格雷泽（Eddie Glazer）干杯。」丹·科耶举起酒壶，突然严肃起来。「他想到月球上来，他做到了。现在月球属于他了，全部都属于他，凭的是占据的权利。」他把娃娃里的酒挤干，有条不紊地把头拧回去，放回口袋。「现在咱们看看怎么联系地面指挥，把情况告诉他们，开始切入一条返回地球的轨道。」
 
 ===Original===
 Gino turned the radio on but did not send out the call yet. While they had talked their orbit had carried them around to the other side of the moon and its bulk successfully blocked any radio communication with Earth. They hurtled their measured arc through the darkness and watched another sunrise over the sharp lunar peaks: then the great globe of the Earth swung into sight again. North America was clearly visible and there was no need to use repeater stations. Gino beamed the signal at Cape Canaveral and waited the two and a half seconds for his signal to be received and for the answer to come back the 480,000 miles from Earth. The seconds stretched on and on, and with a growing feeling of fear he watched the hand track slowly around the clock face.
@@ -4452,11 +4461,12 @@ Gino turned the radio on but did not send out the call yet. While they had talke
 The control at Canaveral did not answer the next message, nor was there any response when they tried the emergency frequencies. They picked up some aircraft chatter on the higher frequencies, but no one noticed them or paid any attention to their repeated calls. They looked at the blue sphere of Earth, with horror now, and only after an hour of sweating strain would they admit that, for some unimaginable reason, they were cut off from all radio contact with it.
 
 ===Chinese===
+
 吉诺打开无线电，却还没有发出呼叫。他们说话的当口，轨道已把他们带到了月球的另一面，月球庞大的身躯把一切与地球的无线电通讯都挡得严严实实。他们在黑暗中划着那段丈量过的弧线飞驰，看着月球那尖削的山峰上又升起一轮太阳：接着，地球那巨大的球体又晃进了视野。北美大陆清晰可见，用不着借助中继站。吉诺把信号对准卡纳维拉尔角（Cape Canaveral），等着那两秒半——等他的信号被收到、再等着答复从四十八万英里外的地球传回来。秒针越走越长，他怀着越来越强烈的恐惧，看着指针在表盘上慢慢挪动。
 
-“他们不回答……”
+「他们不回答……」
 
-“干扰，太阳黑子……再试一次。”丹说，声音陡然紧绷起来。
+「干扰，太阳黑子……再试一次。」丹说，声音陡然紧绷起来。
 
 卡纳维拉尔角对下一条信息没有回答，他们改试紧急频率也毫无反应。他们在较高的频率上收听到一些飞机的通话，但没有人注意到他们，也没人理会他们一遍又一遍的呼叫。他们望着地球那颗蓝色的球体，此刻心里只剩恐惧，足足煎熬了一个钟头之后，他们才肯承认：出于某种难以想象的原因，他们与地球的一切无线电联系都已被切断。
 
@@ -4482,27 +4492,26 @@ They disconnected the lunar Bug and strapped into their acceleration couches in 
 With all the negative factors taken into consideration, it was not that bad a landing. They hit the right continent and were only a few degrees off in latitude, though they entered the atmosphere earlier than they liked. Without ground control of any kind it was an almost miraculously good landing.
 
 ===Chinese===
-“不管出了什么事，都发生在咱们绕月球的上一圈轨道里。你匹配轨道那会儿，我还在跟他们联络呢。”丹说着，敲了敲无线电上安培计的表盘。“总不至于出了什么问题吧……？”
 
-“我这头没问题。”吉诺沉声道。“可下面那边出事了。”
+「不管出了什么事，都发生在咱们绕月球的上一圈轨道里。你匹配轨道那会儿，我还在跟他们联络呢。」丹说着，敲了敲无线电上安培计的表盘。「总不至于出了什么问题吧……？」
 
-“会不会是……战争？”
+「我这头没问题。」吉诺沉声道。「可下面那边出事了。」
 
-“有可能。可跟 *谁* 打，又为什么？紧急频率上没有什么异常，我也不认为……”
+「会不会是……战争？」
 
-“*看！*”丹声音嘶哑地喊道，“灯光——灯光哪儿去了？”
+「有可能。可跟 *谁* 打，又为什么？紧急频率上没有什么异常，我也不认为……」
+
+「*看！*」丹声音嘶哑地喊道，「灯光——灯光哪儿去了？」
 
 上一圈轨道里，他们曾透过望远镜清清楚楚地看见美国城市那点点闪烁的灯光。如今整个大陆一片漆黑。
 
-“等等，看南美洲——那边的城市是亮着的，吉诺。咱们在那圈轨道里的时候，国内究竟可能出了什么事？”
+「等等，看南美洲——那边的城市是亮着的，吉诺。咱们在那圈轨道里的时候，国内究竟可能出了什么事？」
 
-“只有一个办法能弄清楚。我们回去。不管地面指挥帮不帮忙。”
+「只有一个办法能弄清楚。我们回去。不管地面指挥帮不帮忙。」
 
 他们抛掉月球上的甲虫号，在指令舱里坐进加速座椅系好安全带，一边把数据输入计算机。依照计算机的指令，他们把阿波罗调整到点火的正确姿态。他们再度绕着这颗没有空气的卫星飞行，在正确的瞬间，计算机点燃了相连服务模块里的发动机。他们踏上了回家的路。
 
 把所有不利因素都算进去，这着陆还算不坏。他们落在了正确的大陆上，纬度只偏了几度，尽管比他们所希望的更早闯入了大气层。在没有任何地面指挥的情况下，这几乎算得上一场奇迹般漂亮的着陆。
-
----
 
 ===Original===
 As the capsule screamed down through the thickening air its immense velocity was slowed and the airspeed began to indicate a reasonable figure. Far below, the ground was visible through rents in the cloud cover.
@@ -4520,19 +4529,20 @@ With the sharp crack of split metal a row of holes appeared in the upper quadran
 “Look!” Gino shouted, pointing at the dark shape that hurtled by outside. It was egg-shaped and stub-winged, black against the afternoon sun. Then it twisted over in a climbing turn and for a long moment its silver skin was visible to them as it arched over and came diving down. Back it came, growing instantly larger, red flames twinkling in its wing roots.
 
 ===Chinese===
+
 飞船在越来越稠密的空气中呼啸而下，巨大的速度被削减，空速表开始指向一个合理的数字。远远的下方，透过云层的裂隙可以看见地面。
 
-“傍晚了。”吉诺说。“我们一落地，天很快就会黑。”
+「傍晚了。」吉诺说。「我们一落地，天很快就会黑。」
 
-“至少还有亮光。我们本可能在半夜降落到北京的，所以别抱怨了。准备抛减速伞。”
+「至少还有亮光。我们本可能在半夜降落到北京的，所以别抱怨了。准备抛减速伞。」
 
 巨大的降落伞砰然张开，飞船颠了两下。他们打开面罩，又一次安全地回到了空气的海洋里。
 
-“不知咱们会受到什么样的迎接？”丹问，搓了搓自己大下巴上的胡茬。
+「不知咱们会受到什么样的迎接？」丹问，搓了搓自己大下巴上的胡茬。
 
 伴随着金属迸裂的清脆声响，飞船上半部出现了一排弹孔：空气呼啸着灌进来，平衡了舱内较低的气压。
 
-“看！”吉诺喊道，指着外面一掠而过的黑色身影。它是蛋形的，长着短粗的机翼，在午后的阳光下呈黑色。接着它翻转拉升，在空中划出一道弧线俯冲而下，有那么长长的一瞬，他们能看清它银色的蒙皮。它又折了回来，瞬间变大，翼根处闪烁着红色的火焰。
+「看！」吉诺喊道，指着外面一掠而过的黑色身影。它是蛋形的，长着短粗的机翼，在午后的阳光下呈黑色。接着它翻转拉升，在空中划出一道弧线俯冲而下，有那么长长的一瞬，他们能看清它银色的蒙皮。它又折了回来，瞬间变大，翼根处闪烁着红色的火焰。
 
 ===Original===
 Grey haze cut off the sunlight as they fell into a cloud. Both men looked at each other: neither wanted to speak first.
@@ -4546,17 +4556,16 @@ Grey haze cut off the sunlight as they fell into a cloud. Both men looked at eac
 “None. But I don’t think we’ll be too long finding out. Get ready for the landing—just two thousand feet to go.”
 
 ===Chinese===
+
 灰蒙蒙的雾气遮断了阳光，他们坠入了一片云层。两人对视了一眼：谁也不想先开口。
 
-“一架喷气机。”吉诺终于开口。“我从没见过那种型号。”
+「一架喷气机。」吉诺终于开口。「我从没见过那种型号。」
 
-“我也没见过——可有点眼熟——喂，你看见机翼了吧？你看见……？”
+「我也没见过——可有点眼熟——喂，你看见机翼了吧？你看见……？」
 
-“你要是问我有没有看见机翼上的黑十字，我看见了，可我不想承认！要不是咱们舱壳上新装了这几个空调出风口，我才不认呢。你知道这意味着什么吗？”
+「你要是问我有没有看见机翼上的黑十字，我看见了，可我不想承认！要不是咱们舱壳上新装了这几个空调出风口，我才不认呢。你知道这意味着什么吗？」
 
-“一无所知。不过我想咱们很快就会弄明白的。准备着陆——还剩两千英尺。”
-
----
+「一无所知。不过我想咱们很快就会弄明白的。准备着陆——还剩两千英尺。」
 
 ===Original===
 The jet did not reappear. They tightened their safety harness and braced themselves for the impact. It was a bumping crash and the capsule tilted up on its side, jarring them with vibration.
@@ -4570,15 +4579,16 @@ Gino had hit the triggers even as Dan spoke. The lurching stopped and the capsul
 Dan raised his head and sniffed. “Smells like home. Let’s get out of this tin box.”
 
 ===Chinese===
+
 那架喷气机没有再出现。他们收紧安全带，绷紧身子准备承受撞击。这是一次颠簸的坠落，飞船侧着翻了过来，震得他们浑身发颤。
 
-“抛掉降落伞。”丹·科耶下令，“我们被拖着走了。”
+「抛掉降落伞。」丹·科耶下令，「我们被拖着走了。」
 
 吉诺在丹话音未落时就按下了按钮。颠簸停止了，飞船慢慢正了过来。
 
-“来点新鲜空气。”丹说着，引爆了舱门上的炸药。舱门弹开，砰地落在地上。他们解开宇航服上繁多的导线和卡扣，灼热干燥的空气从开口处涌了进来，带来沙漠那种尘土的气息。
+「来点新鲜空气。」丹说着，引爆了舱门上的炸药。舱门弹开，砰地落在地上。他们解开太空服上繁多的导线和卡扣，灼热干燥的空气从开口处涌了进来，带来沙漠那种尘土的气息。
 
-丹仰起头嗅了嗅。“闻着像家乡。咱们从这铁皮罐头里出去吧。”
+丹仰起头嗅了嗅。「闻着像家乡。咱们从这铁皮罐头里出去吧。」
 
 ===Original===
 Colonel Danton Coye went first, as befitted the commander of the First American Earth-Moon Expedition. Major Gino Lombardi followed. They stood side by side silently, with the late afternoon sun glinting on their silver suits. Around them, to the limits of vision, stretched the thin tangle of greyish desert shrub, mesquite, cactus. Nothing broke the silence nor was there any motion other than that caused by the breeze that was carrying away the cloud of dust stirred up by their landing.
@@ -4598,21 +4608,22 @@ They slowly raised their arms as though hypnotized, taking in every detail of hi
 “You’re—you’re a *German*!” Gino Lombardi gasped.
 
 ===Chinese===
-丹顿·科耶上校率先出去——这符合他美国首次登月远征队指挥官的身份。吉诺·隆巴迪少校紧随其后。他们并肩默默站着，午后的阳光在他们银色的宇航服上闪闪发亮。在他们周围，一直到视线的尽头，铺展着稀疏杂乱的灰蒙蒙的灌木、牧豆树和仙人掌。没有任何声响打破寂静，也没有任何动静，只有那阵把他们着陆扬起的尘云渐渐吹散的微风。
 
-“闻着不错，闻着像得克萨斯。”丹嗅着说。
+丹顿·科耶上校率先出去——这符合他美国首次登月远征队指挥官的身份。吉诺·隆巴迪少校紧随其后。他们并肩默默站着，午后的阳光在他们银色的太空服上闪闪发亮。在他们周围，一直到视线的尽头，铺展着稀疏杂乱的灰蒙蒙的灌木、牧豆树和仙人掌。没有任何声响打破寂静，也没有任何动静，只有那阵把他们着陆扬起的尘云渐渐吹散的微风。
 
-“难闻死了，只叫我口渴。可是……丹……到底出了什么事？先是无线电联络，再是那架喷气机……”
+「闻着不错，闻着像得克萨斯。」丹嗅着说。
 
-“瞧，咱们的答案从那边过来了。”这位高大的军官说着，指向一柱从地平线上滚滚而来的扬尘。“猜也没用，因为五分钟之内咱们就能弄明白。”
+「难闻死了，只叫我口渴。可是……丹……到底出了什么事？先是无线电联络，再是那架喷气机……」
+
+「瞧，咱们的答案从那边过来了。」这位高大的军官说着，指向一柱从地平线上滚滚而来的扬尘。「猜也没用，因为五分钟之内咱们就能弄明白。」
 
 连五分钟都不到。一辆硕大的沙黄色半履带车轰鸣着驶来，后面跟着两辆装甲车。它们在自家掀起的那片巨大的尘雾中刹住。半履带车的门砰地推开，一个戴着风镜的人爬下来，掸去紧身黑制服上的尘土。
 
-“*Hande hoch*！”他下令，引他们去看装甲车上平端过来的枪口。“把手举起来，保持不动。你们是我的俘虏。”
+「*Hande hoch*！」他下令，引他们去看装甲车上平端过来的枪口。「把手举起来，保持不动。你们是我的俘虏。」
 
-他们像被催眠了似地慢慢举起双臂，打量着他制服上的每一个细节。衣领上银色的闪电标志，高高的船形帽——还有那只利爪紧攥着卐字的猛禽。
+他们像被催眠了似地慢慢举起双臂，打量着他制服上的每一个细节。衣领上银色的闪电标志，高顶大檐帽——还有那只利爪紧攥着卐字的猛禽。
 
-“你——你是个 *德国人*！”吉诺·隆巴迪倒抽一口气。
+「你——你是个 *德国人*！」吉诺·隆巴迪倒抽一口气。
 
 ===Original===
 “Very observant,” the officer observed humorlessly. “I am Hauptmann Langenscheidt. You are my prisoners. You will obey my orders. Get into the *kraftwagen*.”
@@ -4626,17 +4637,16 @@ They slowly raised their arms as though hypnotized, taking in every detail of hi
 They climbed into the open back of the half-track and the captain sat down facing them. Two silent soldiers with leveled machine-pistols sat behind their backs. The tracks clanked and they surged forward: stifling dust rose up around them.
 
 ===Chinese===
-“观察力倒挺强。”那军官毫无幽默感地评论道。“我是朗根沙伊特上尉（Hauptmann Langenscheidt）。你们是我的俘虏。要服从我的命令。到 *kraftwagen*（卡车）上去。”
 
-“等一下。”丹抗议道。“我是科耶上校，美国空军（U.S.A.F.）的，我想知道这儿到底出了什么事……”
+「观察力倒挺强。」那军官毫无幽默感地评论道。「我是朗根沙伊特上尉（Hauptmann Langenscheidt）。你们是我的俘虏。要服从我的命令。到 *kraftwagen*（卡车）上去。」
 
-“上去。”那军官下令。他语气没变，却从枪套里拔出那把长枪管的鲁格手枪，平端着对准了他们。
+「等一下。」丹抗议道。「我是科耶上校，美国空军（U.S.A.F.）的，我想知道这儿到底出了什么事……」
 
-“走吧。”吉诺把手放在丹紧绷的肩膀上。“你军衔比他高，可人家枪杆子先到、人多势众。”
+「上去。」那军官下令。他语气没变，却从枪套里拔出那把长枪管的鲁格手枪，平端着对准了他们。
+
+「走吧。」吉诺把手放在丹紧绷的肩膀上。「你军衔比他高，可人家枪杆子先到、人多势众。」
 
 他们爬进半履带车敞开的后厢，那上尉在他们对面坐下。两个沉默的士兵端着冲锋枪坐在他们背后。履带哐当一响，车子猛地前冲：呛人的尘土在四周腾起。
-
----
 
 ===Original===
 Gino Lombardi had trouble accepting the reality of this. The moon flight, the landing, even Glazer’s death he could accept, they were things that could be understood. But this…? He looked at his watch, at the number tve in the calendar opening.
@@ -4650,15 +4660,16 @@ His only answer was a stiff nod.
 “Yes, of course. No more questions. You will talk to the *Oberst*, not to me.”
 
 ===Chinese===
+
 吉诺·隆巴迪很难接受眼前这件事的真实性。月球飞行、着陆、甚至格雷泽的死他都能接受，这些都是可以理解的事。可眼前这个……？他看了看手表，看着日历窗口里那个数字十二。
 
-“就问一个问题，朗根沙伊特。”他在引擎的轰鸣之上喊道。“今天是九月十二号吗？”
+「就问一个问题，朗根沙伊特。」他在引擎的轰鸣之上喊道。「今天是九月十二号吗？」
 
 对方唯一的回答是生硬地点了点头。
 
-“那年份——当然是——1971 年？”
+「那年份——当然是——1971 年？」
 
-“是的，当然。不许再问了。你们要对话的是 *Oberst*（上校），不是我。”
+「是的，当然。不许再问了。你们要对话的是 *Oberst*（上校），不是我。」
 
 ===Original===
 They were silent after that, trying to keep the dust out of their eyes. A few minutes later they pulled aside and stopped while the long, heavy form of a tank transporter rumbled by them, going in the opposite direction. Evidently the Germans wanted the capsule as well as the men who had arrived in it. When the long vehicle had passed the half-track ground forward again. It was growing dark when the shapes of two large tanks loomed up ahead, cannons following them as they bounced down the rutted track. Behind these sentries was a car park of other vehicles, tents and the ruddy glow of gasoline fires burning in buckets of sand. The half-track stopped before the largest tent and at gunpoint the two astronauts were pushed through the entrance.
@@ -4670,13 +4681,14 @@ An officer, his back turned to them, sat writing at a field desk. He finished hi
 The colonel’s smile just touched the corners of his mouth, then instantly vanished. He handed over a flat package of Player’s cigarettes to Gino, who automatically took them. As he shook one out he saw that they were made in England—but the label was printed in German.
 
 ===Chinese===
-此后他们沉默下来，尽力不让尘土迷了眼。几分钟后，车子让到一旁停下，一辆又长又重的坦克运输车轰隆隆地从他们旁边朝相反方向驶过。显然，德国人既要那两个乘员，也要他们乘来的飞船。等这辆长车驶过，半履带车又嘎吱嘎吱地向前磨去。天色渐暗时，前方耸起两辆大型坦克的轮廓，它们在坑坑洼洼的路上颠簸前行，炮管随着车身一晃一晃地跟着它们。在这些哨兵身后，是一片停着其他车辆的空地、一顶顶帐篷，以及一桶桶沙子里燃烧着的汽油所发出的红光。半履带车在最大的那顶帐篷前停下，两名宇航员在枪口的押送下被推了进去。
+
+此后他们沉默下来，尽力不让尘土迷了眼。几分钟后，车子让到一旁停下，一辆又长又重的坦克运输车轰隆隆地从他们旁边朝相反方向驶过。显然，德国人既要那两个乘员，也要他们乘来的飞船。等这辆长车驶过，半履带车又嘎吱嘎吱地向前磨去。天色渐暗时，前方耸起两辆大型坦克的轮廓，半履带车在坑坑洼洼的路上颠簸前行，坦克炮管一路跟着他们转动。在这些哨兵身后，是一片停着其他车辆的空地、一顶顶帐篷，以及一桶桶沙子里燃烧着的汽油所发出的红光。半履带车在最大的那顶帐篷前停下，两名宇航员在枪口的押送下被推了进去。
 
 一位背对着他们的军官正坐在行军桌前写东西。他们站在那儿等他写完，然后他把几张纸折好放进一个公文包。他转过身来，是个瘦削的人，一双灼灼的眼睛始终盯着他的俘虏，听上尉用飞快的德语作报告。
 
-“这可真有意思，朗根沙伊特，不过咱们不能让客人一直站着。叫勤务兵搬几把椅子来。两位先生，容我自我介绍。我是施奈德上校（Colonel Schneider），承蒙光临的第 109 装甲师（109th Panzer division）的指挥官。来支烟？”
+「这可真有意思，朗根沙伊特，不过咱们不能让客人一直站着。叫勤务兵搬几把椅子来。两位先生，容我自我介绍。我是施奈德上校（Colonel Schneider），承蒙光临的第 109 装甲师（109th Panzer division）的指挥官。来支烟？」
 
-上校的微笑只不过在嘴角轻轻一触，随即消失了。他把一扁盒“玩家牌”香烟递给吉诺，吉诺下意识地接了过来。他抖出一支，才发现这是英国制造的——可标签却是德文印刷的。
+上校的微笑只不过在嘴角轻轻一触，随即消失了。他把一扁盒「玩家牌」香烟递给吉诺，吉诺下意识地接了过来。他抖出一支，才发现这是英国制造的——可标签却是德文印刷的。
 
 ===Original===
 “And I’m sure you would like a drink of whisky,” Schneider said, flashing the artificial smile again. He placed a bottle of “Ould Highlander” on the table before them, close enough for Gino to read the label. There was a picture of the highlander himself, complete with bagpipes and kilt, but he was saying *Ich hätte gern etwas zu trinken **Whiskey**!*
@@ -4684,11 +4696,10 @@ The colonel’s smile just touched the corners of his mouth, then instantly vani
 The orderly pushed a chair against the back of Gino’s legs and he collapsed gratefully into it. He sipped from the glass when it was handed to him—it was good scotch whisky. He drained it in a single swallow.
 
 ===Chinese===
-“我肯定二位想来杯威士忌。”施奈德说着，又闪过那个做作的微笑。他把一瓶“老高地人”（Ould Highlander）放在他们面前的桌上，近得足够吉诺看清标签。标签上有那位高地人本人的画像，风笛和苏格兰裙一应俱全，可他嘴里说的是 *Ich hätte gern etwas zu trinken——**Whiskey**！*（我想来点喝的——威士忌！）
+
+「我肯定二位想来杯威士忌。」施奈德说着，又闪过那个做作的微笑。他把一瓶「老高地人」（Ould Highlander）放在他们面前的桌上，近得足够吉诺看清标签。标签上有那位高地人本人的画像，风笛和苏格兰裙一应俱全，可他嘴里说的是 *Ich hätte gern etwas zu trinken——**Whiskey**！*（我想来点喝的——威士忌！）
 
 勤务兵把一把椅子顶到吉诺的腿弯后，他感激地瘫坐下去。酒杯递过来时他抿了一口——是上好的苏格兰威士忌。他一口干了。
-
----
 
 ===Original===
 The orderly went out and the commanding officer settled back into his camp chair, also holding a large drink. The only reminder of their captivity was the silent form of the captain near the entrance, his hand resting on his holstered gun.
@@ -4704,17 +4715,18 @@ The orderly went out and the commanding officer settled back into his camp chair
 “Do not take me for a fool,” he said suddenly, and for the first time the cold authority in his voice matched his grim appearance. “You will talk for the Gestapo, so you might just as well talk to me. And enough of your childish games. I know there is no American Air Force, just your Army Air Corps that has provided such fine targets for our fliers. Now—what were you doing in that device?”
 
 ===Chinese===
+
 勤务兵出去了，指挥官往行军椅里一靠，手里也端着一大杯酒。唯一提醒他们身为阶下囚的，是入口附近那上尉沉默的身影，他的一只手搭在枪套上。
 
-“二位乘坐而来的那辆车，可真是有意思。我们的技术专家当然会加以检查，不过有个问题——”
+「二位乘坐而来的那辆车，可真是有意思。我们的技术专家当然会加以检查，不过有个问题——」
 
-“我是丹顿·科耶上校，美国空军，军衔编号……”
+「我是丹顿·科耶上校，美国空军，军衔编号……」
 
-“上校，请吧。”施奈德打断他。“客套就免了……”
+「上校，请吧。」施奈德打断他。「客套就免了……」
 
-“乔瓦尼·隆巴迪少校（Giovanni Lombardi），美国空军。”吉诺插进来，报了自己的军衔编号。这位德国上校又闪了一下微笑，啜了一口酒。
+「乔瓦尼·隆巴迪少校（Giovanni Lombardi），美国空军。」吉诺插进来，报了自己的军衔编号。这位德国上校又闪了一下微笑，啜了一口酒。
 
-“别把我当傻子。”他突然说道，语气里头一次透出与他那冷峻外表相称的冰冷威严。“你们终究要向盖世太保交代的，所以不如就直接跟我说。也别再玩这种孩子气的把戏了。我知道根本没有什么美国空军，只有你们的陆军航空队——那可是给我们飞行员提供了不少好靶子的。说吧——你们坐在那个玩意儿里，在干什么？”
+「别把我当傻子。」他突然说道，语气里头一次透出与他那冷峻外表相称的冰冷威严。「你们终究要向盖世太保交代的，所以不如就直接跟我说。也别再玩这种孩子气的把戏了。我知道根本没有什么美国空军，只有你们的陆军航空队——那可是给我们飞行员提供了不少好靶子的。说吧——你们坐在那个玩意儿里，在干什么？」
 
 ===Original===
 “That is none of your business, Colonel,” Dan snapped back in the same tones. “What I would like to know is, just what are German tanks doing in Texas?”
@@ -4726,13 +4738,14 @@ A roar of gunfire cut through his words, sounding not too far away. There were t
 “Don’t just stand there gaping, boys,” the intruder said, “get moving before anyone else wanders in here.” He led the way from the tent and they followed.
 
 ===Chinese===
-“这不关你的事，上校。”丹用同样的腔调顶了回去。“我倒想知道，德国人的坦克在得克萨斯干什么？”
+
+「这不关你的事，上校。」丹用同样的腔调顶了回去。「我倒想知道，德国人的坦克在得克萨斯干什么？」
 
 一阵炮火的轰鸣打断了他的话，听上去并不太远。又是两声沉重的爆炸，远处的火光把帐篷入口照得通亮。朗根沙伊特上尉拔出枪冲出帐篷，其他人也一跃而起。外面传来一声闷哼，一个人走了进来，用一支笨重、模样古怪的手枪指着他们。他穿着沾满污渍的卡其布，双手和脸都涂成了黑色。
 
-“*Verdamm*（该死）……”上校倒抽一口气，伸手去摸自己的枪：来人手中的枪跳了两下，发出两声轻叹似的声响。这位装甲师军官捂住肚子，在地板上蜷成一团。
+「*Verdamm*（该死）……」上校倒抽一口气，伸手去摸自己的枪：来人手中的枪跳了两下，发出两声轻叹似的声响。这位装甲师军官捂住肚子，在地板上蜷成一团。
 
-“别傻站着发愣了，小子们。”闯入者说，“趁还没人再闯进来，快走。”他带头走出帐篷，两人跟了上去。
+「别傻站着发愣了，小子们。」闯入者说，「趁还没人再闯进来，快走。」他带头走出帐篷，两人跟了上去。
 
 ===Original===
 They slipped behind a row of parked trucks and crouched there while a squad of scuttle-helmeted soldiers ran by them towards the hammering guns. A cannon began firing and the flames started to die down. Their guide leaned back and whispered.
@@ -4740,11 +4753,10 @@ They slipped behind a row of parked trucks and crouched there while a squad of s
 “That’s just a diversion—just six guys and a lot of noise—though they did get one of the fuel trucks. These krautheads are going to find it out pretty quickly and start heading back here on the double. So let’s make tracks—*now*!”
 
 ===Chinese===
+
 他们溜到一排停着的卡车后面蹲下，一队戴着钢盔的士兵从他们身旁跑向那阵猛烈开火的炮位。一门炮开始还击，火光渐渐小了下去。领路人侧过身低声说：
 
-“那只是个佯攻——就六个人，弄出老大动静——不过他们确实干掉了一辆油车。这帮德国佬很快就会发觉，立马加倍往回赶。所以咱们赶紧撤——*马上*！”
-
----
+「那只是个佯攻——就六个人，弄出老大动静——不过他们确实干掉了一辆油车。这帮德国佬很快就会发觉，立马加倍往回赶。所以咱们赶紧撤——*马上*！」
 
 ===Original===
 He slipped from behind the trucks and the three of them ran into the darkness of the desert. After a few yards the astronauts were staggering, but they kept on until they almost fell into an arroyo where the black shape of a jeep was sitting. The motor started as they hauled themselves into it and, without lights, it ground up out of the arroyo and bumped through the brush.
@@ -4756,13 +4768,14 @@ He slipped from behind the trucks and the three of them ran into the darkness of
 “Breakthrough, just yesterday from the lines around Corpus. I been slipping along behind this division with my patrol, keeping San Antone posted on their movements. That’s how come I saw your ship, or whatever it is, dropping right down in front of their scouts. Stars and stripes all over it. I tried to reach you first, but had to turn back before their scout cars spotted me. But it worked out. We grabbed the tank carrier as soon as it got dark and two of my walking wounded are riding it back to Cotulla where we got some armor and transport. I set the rest of the boys to pull that diversion and you know the results. You Air Corps jockeys ought to watch which way the wind is blowing or something, or you’ll have all your fancy new gadgets falling into enemy hands.”
 
 ===Chinese===
+
 他从卡车后面闪出去，三个人跑进了沙漠的黑暗里。跑了几码远，两名宇航员就踉跄起来，但他们硬撑着，直到几乎摔进一条旱谷——谷里停着一辆吉普车的黑色身影。他们爬上去时引擎发动了，吉普车没开车灯，嘎吱嘎吱地爬出旱谷，在灌木丛里一路颠簸。
 
-“你们运气好，我看见你们落下来了。”领路人从前座说。“我是里夫斯中尉（Lieutenant Reeves）。”
+「你们运气好，我看见你们落下来了。」领路人从前座说。「我是里夫斯中尉（Lieutenant Reeves）。」
 
-“科耶上校——这是隆巴迪少校。中尉，我们欠你一份大情。那些德国人抓住我们的时候，我们简直不敢相信。他们是从哪儿来的？”
+「科耶上校——这是隆巴迪少校。中尉，我们欠你一份大情。那些德国人抓住我们的时候，我们简直不敢相信。他们是从哪儿来的？」
 
-“突破防线，就昨天，从科珀斯（Corpus）一带的战线突过来的。我带着我的巡逻队一直跟在这支师后面溜，把他们的动向报告给圣安东尼奥（San Antone）。我就是这样看见你们的飞船——或者说不管那是什么东西——正好落在他们侦察兵面前的。上头星条旗画得满满的。我本想先赶到你们那儿，可没等他们的侦察车发现我，我就不得不折回来了。不过结果是好的。天一黑我们就截下了那辆坦克运输车，我两个能走的伤兵正把它开回科图拉（Cotulla），我们在那儿有些装甲车和运输车。我安排其余的小伙子去搞那场佯攻，结果你们也看到了。你们这些航空队的骑士们真该看看风往哪边吹，不然你们那些花哨的新玩意儿全会落到敌人手里。”
+「突破防线，就昨天，从科珀斯（Corpus）一带的战线突过来的。我带着我的巡逻队一直跟在这支师后面溜，把他们的动向报告给圣安东尼奥（San Antone）。我就是这样看见你们的飞船——或者说不管那是什么东西——正好落在他们侦察兵面前的。上头星条旗画得满满的。我本想先赶到你们那儿，可没等他们的侦察车发现我，我就不得不折回来了。不过结果是好的。天一黑我们就截下了那辆坦克运输车，我两个能走的伤兵正把它开回科图拉（Cotulla），我们在那儿有些装甲车和运输车。我安排其余的小伙子去搞那场佯攻，结果你们也看到了。你们这些航空队的骑士们真该看看风往哪边吹，不然你们那些花哨的新玩意儿全会落到敌人手里。」
 
 ===Original===
 “You said the Germans broke out of Corpus—Corpus Christi?” Dan asked. “What are they doing there—how long have they been there—or where did they come from in the first place?”
@@ -4770,11 +4783,10 @@ He slipped from behind the trucks and the three of them ran into the darkness of
 “You flyboys must sure be stationed in some hideaway spot,” Reeves said, grunting as the jeep bounded over a ditch. “The landings on the Texas side of the Gulf were made over a month ago. We been holding them, but just barely. Now they’re breaking out and we’re managing to stay ahead of them.” He stopped and thought for a moment. “Maybe I better not talk to you boys too much until we know just what you were doing there in the first place. Sit tight and we’ll have you out of here inside of two hours.”
 
 ===Chinese===
-“你说德国人从科珀斯突围——科珀斯克里斯蒂（Corpus Christi）？”丹问，“他们在那儿干什么——他们在那儿多久了——还是说他们一开始究竟是从哪儿来的？”
 
-“你们这些飞行员准是被驻在什么与世隔绝的角落了。”里夫斯说，吉普车蹦过一条沟渠时他闷哼了一声。“他们在海湾得州一侧的登陆是一个多月前的事了。我们一直在顶住他们，但也只是勉强。现在他们突围了，我们勉强赶在他们前头。”他顿了顿，想了一会儿。“在弄清楚你们两位一开始在那儿到底干什么之前，我也许最好别跟你们小子说太多。坐稳了，两个钟头之内就把你们弄出去。”
+「你说德国人从科珀斯突围——科珀斯克里斯蒂（Corpus Christi）？」丹问，「他们在那儿干什么——他们在那儿多久了——还是说他们一开始究竟是从哪儿来的？」
 
----
+「你们这些飞行员准是被驻在什么与世隔绝的角落了。」里夫斯说，吉普车蹦过一条沟渠时他闷哼了一声。「他们在海湾得州一侧的登陆是一个多月前的事了。我们一直在顶住他们，但也只是勉强。现在他们突围了，我们勉强赶在他们前头。」他顿了顿，想了一会儿。「在弄清楚你们两位一开始在那儿到底干什么之前，我也许最好别跟你们小子说太多。坐稳了，两个钟头之内就把你们弄出去。」
 
 ===Original===
 The other jeep joined them soon after they hit a farm road and the lieutenant murmured into the field radio it carried. Then the two cars sped north, past a number of tank traps and gun emplacements and finally into the small town of Cotulla, straddling the highway south of San Antonio. They were led into the back of the local supermarket where a command post had been set up. There was a lot of brass and armed guards about, and a heavy-jawed one star general behind the desk. The atmosphere and the stares were reminiscent in many ways of the German colonel’s tent.
@@ -4786,15 +4798,14 @@ Dan had a lot of questions he wanted to ask first, but he knew better than to ar
 “Gentlemen, I don’t know what to make of all your talk of rockets, moon-shots, Russian sputniks or the rest. Either you are both mad or I am, though I admit you have an impressive piece of hardware out on that tank carrier. I doubt if the Russians have time or resources now for rocketry, since they are slowly being pulverized and pushed back across Siberia. Every other country in Europe has fallen to the Nazis and they have brought their war to this hemisphere, have established bases in Central America, occupied Florida and made more landings along the Gulf coast. I can’t pretend to understand what is happening here so I’m sending you off to the national capitol in Denver in the morning.”
 
 ===Chinese===
+
 他们一驶上一条农场的路，另一辆吉普就赶上来会合，中尉对着车载野战无线电咕哝了几句。随后两辆车向北疾驰，越过一道道反坦克壕和炮兵阵地，最后开进圣安东尼奥以南、横跨公路的那个小镇科图拉。他们被领进当地一家超市的后屋，那里设了一个指挥所。四周有不少高级军官和荷枪的卫兵，桌子后面坐着一位下颌宽厚的一星将军。那种气氛和注视的目光，在许多方面都让人想起那位德国上校的帐篷。
 
-“你们两个是谁，在这儿干什么——还有你们坐着落下来的那个 *玩意儿* 是什么东西？”将军用一种不容废话的口吻问。
+「你们两个是谁，在这儿干什么——还有你们坐着落下来的那个 *玩意儿* 是什么东西？」将军用一种不容废话的口吻问。
 
 丹有一肚子问题想先问，但他很清楚跟将军顶嘴没好处。他讲了月球飞行、通讯中断和他们返回的经过。自始至终将军目不转睛地盯着他，神情也没变过。丹说完之前他一个字也没说。然后他开口了。
 
-“两位先生，我不知道该怎么理解你们满嘴的火箭、登月、俄国卫星之类的东西。要么你们俩疯了，要么我疯了，尽管我承认你们那辆运输车外面的那件玩意儿确实了不起。我怀疑俄国人现在还有没有功夫和资源搞火箭，因为他们正被慢慢碾碎，一路被赶回西伯利亚。欧洲其他国家都落到了纳粹手里，他们把战争带到了我们这个半球，在中美洲建立了基地，占领了佛罗里达，又沿着墨西哥湾海岸发起了更多登陆。我假装不明白这儿到底出了什么事，所以我明天一早就把你们送到丹佛（Denver）的国家首都去。”
-
----
+「两位先生，我不知道该怎么理解你们满嘴的火箭、登月、俄国卫星之类的东西。要么你们俩疯了，要么我疯了，尽管我承认你们那辆运输车外面的那件玩意儿确实了不起。我怀疑俄国人现在还有没有功夫和资源搞火箭，因为他们正被慢慢碾碎，一路被赶回西伯利亚。欧洲其他国家都落到了纳粹手里，他们把战争带到了我们这个半球，在中美洲建立了基地，占领了佛罗里达，又沿着墨西哥湾海岸发起了更多登陆。我没法假装明白这儿到底出了什么事，所以我明天一早就把你们送到丹佛（Denver）的国家首都去。」
 
 ===Original===
 In the plane next day, somewhere over the high peaks of the Rockies, they pieced together part of the puzzle. Lieutenant Reeves rode with them, ostensibly as a guide, but his pistol was handy and the holster flap loose.
@@ -4808,15 +4819,16 @@ In the plane next day, somewhere over the high peaks of the Rockies, they pieced
 “I mean everybody, Germans too, though that made a lot of people here mad. But the policy was no-foreign-entanglements and do business with anyone who’s willing to pay. It wasn’t until the invasion of Britain that people began to realize that the Nazis weren’t the best customers in the world, but by then it was too late.”
 
 ===Chinese===
+
 第二天在飞机上，在落基山脉那些高耸的峰峦上空的某处，他们把谜题的一部分拼凑了起来。里夫斯中尉和他们同行，名义上是向导，但他的手枪就在手边，枪套的扣盖也没扣。
 
-“日期没错，世界也没错，就是我们离开时的那个。”吉诺解释道，“可有些东西 *不一样*。太多了。一切都一样，直到某一点，然后发生根本性的改变。里夫斯，你不是跟我说过，罗斯福总统（President Roosevelt）在第一个任期内就去世了吗？”
+「日期没错，世界也没错，就是我们离开时的那个。」吉诺解释道，「可有些东西 *不一样*。太多了。一切都一样，直到某一点，然后发生根本性的改变。里夫斯，你不是跟我说过，罗斯福总统（President Roosevelt）在第一个任期内就去世了吗？」
 
-“肺炎，他身子骨一直不算结实，上任不到一年就死了。他有一大堆听起来挺离谱的计划，可没什么用。副总统加纳（Garner）接了任，可同样的话由约翰·南斯（John Nance）说出来，跟罗斯福说出来就不是那个味儿。争吵不断，国会里麻烦不断，萧条越来越严重，直到 36 年兰登（Landon）当选，情况才开始好转。还是有不少人失业，可随着欧洲打起仗来，他们从我们这儿买走大量东西——粮食、机器，甚至枪炮。”
+「肺炎，他身子骨一直不算结实，上任不到一年就死了。他有一大堆听起来挺离谱的计划，可没什么用。副总统加纳（Garner）接了任，可同样的话由约翰·南斯（John Nance）说出来，跟罗斯福说出来就不是那个味儿。争吵不断，国会里麻烦不断，萧条越来越严重，直到 36 年兰登（Landon）当选，情况才开始好转。还是有不少人失业，可随着欧洲打起仗来，他们从我们这儿买走大量东西——粮食、机器，甚至枪炮。」
 
-“你是说英国和盟国？”
+「你是说英国和盟国？」
 
-“我是说所有人，德国人也一样，虽然这把这儿不少人惹火了。可当时的政策是不卷入海外纷争，跟任何肯付钱的人做生意。直到英国遭到入侵，人们才开始意识到纳粹并不是世上最好的主顾，可那时候已经太迟了。”
+「我是说所有人，德国人也一样，虽然这把这儿不少人惹火了。可当时的政策是不卷入海外纷争，跟任何肯付钱的人做生意。直到英国遭到入侵，人们才开始意识到纳粹并不是世上最好的主顾，可那时候已经太迟了。」
 
 ===Original===
 “It’s like a mirror image of the world—a warped mirror,” Dan said, drawing savagely on his cigarette. “While we were going around the moon something happened to change the whole world to the way it would have been if history had been altered some time in the early thirties.”
@@ -4828,15 +4840,14 @@ In the plane next day, somewhere over the high peaks of the Rockies, they pieced
 “I’m not going to try. I know there are a lot of gadgets and things that got the engineers and the university profs tearing their hair out, but that doesn’t bother me. I’m going back to the shooting war where things are simpler. Until it is proved differently I think that you are both nuts, if you’ll pardon the expression, sirs.”
 
 ===Chinese===
-“就像这世界的一面镜像——一面扭曲的镜子。”丹凶狠地抽着烟说。“我们在绕月球的时候，发生了某件事，把整个世界变成了如果历史在三十年代初被改写后它本该成为的样子。”
 
-“世界没变啊，小子们。”里夫斯说，“它一直都是现在这个样子。不过我承认，照你们说的那样，听起来要好得多。可要么是整个世界疯了，要么是你们疯了，我押注在比较简单的那个上。不知道航空队让你们俩卷进了什么实验，但它肯定把你们的脑浆搅糊涂了。”
+「就像这世界的一面镜像——一面扭曲的镜子。」丹凶狠地抽着烟说。「我们在绕月球的时候，发生了某件事，把整个世界变成了如果历史在三十年代初被改写后它本该成为的样子。」
 
-“这个我接受不了。”吉诺坚持道，“我知道我开始觉得自己像丢了魂似的，可每当我这么想，我就想想我们降落时坐的那个飞船。你怎么把它解释过去？”
+「世界没变啊，小子们。」里夫斯说，「它一直都是现在这个样子。不过我承认，照你们说的那样，听起来要好得多。可要么是整个世界疯了，要么是你们疯了，我押注在比较简单的那个上。不知道航空队让你们俩卷进了什么实验，但它肯定把你们的脑浆搅糊涂了。」
 
-“我也不打算试。我知道有好多小玩意儿和东西把工程师和大学教授们急得直抓头发，可那不关我的事。我要回到真枪实弹的战场上去，那里的事情简单些。在有证据证明相反的情况之前，我认为你们俩都疯了——请原谅我这么说，长官。”
+「这个我接受不了。」吉诺坚持道，「我知道我开始觉得自己像丢了魂似的，可每当我这么想，我就想想我们降落时坐的那个飞船。你怎么把它解释过去？」
 
----
+「我也不打算试。我知道有好多小玩意儿和东西把工程师和大学教授们急得直抓头发，可那不关我的事。我要回到真枪实弹的战场上去，那里的事情简单些。在有证据证明相反的情况之前，我认为你们俩都疯了——请原谅我这么说，长官。」
 
 ===Original===
 The official reaction in Denver was basically the same. A staff car, complete with M.P. outriders, picked them up as soon as they had landed at Lowry Field and took them directly to Fitzsimmons Hospital. They were taken directly to the laboratories and what must have been a good half of the giant hospital’s staff took turns prodding, questioning and testing them. They were encouraged to speak—many times with lie-detector instrumentation attached to them—but none of their questions were answered. Occasional high-ranking officers looked on gloomily, but took no part in the examination. They talked for hours into tape recorders, answering questions in every possible field from history to physics, and when they tired were kept going on benzedrine. There was more than a week of this in which they saw each other only by chance in the examining rooms, until they were weak from fatigue and hazy from the drugs. None of their questions were answered, they were just reassured that everything would be taken care of as soon as the examinations were over. When the interruption came it was a welcome surprise, and apparently unexpected. Gino was being probed by a drafted history professor who wore oxidized captain’s bars and a gravy-stained battlejacket. Since his voice was hoarse from the days of prolonged questioning, Gino held the microphone close to his mouth and talked in a whisper.
@@ -4852,17 +4863,18 @@ The door burst open and a full colonel with an M.P. brassard looked in. A very h
 “I’ve come for Major Lombardi.”
 
 ===Chinese===
+
 丹佛的官方反应基本上一样。一辆参谋车，配上宪兵（M.P.）前导骑警，在他们一降落到劳里机场（Lowry Field）就把他们接走，直接送到了菲茨西蒙斯医院（Fitzsimmons Hospital）。他们被径直带进实验室，这家巨型医院恐怕有一大半的医务人员轮流来盘问、提问、测试他们。他们被鼓励开口——很多时候身上还接着测谎仪——可他们的问题一个也得不到回答。偶尔有高级军官阴郁地在一旁观看，却不参与检查。他们对着录音机一讲就是好几个钟头，回答从历史到物理各个领域的问题，一累就被注射苯丙胺撑着。这样的日子过了一周多，他们只有在检查室里偶然碰面，直到因疲惫而虚弱、因药物而恍惚。他们的问题一个也没人回答，只是被反复安抚：等检查一结束，一切自会妥善处理。所以那次打断来得很受欢迎，是个惊喜，而且显然出乎所有人意料。盘问吉诺的是一位被征召来的历史学教授，军衔领章是氧化发黑的上尉，身上一件沾着肉汁的战斗夹克。由于连日漫长盘问把嗓子熬得沙哑，吉诺把话筒凑到嘴边，压着嗓子说话。
 
-“你能告诉我，林肯任内的财政部长是谁吗？”上尉问。
+「你能告诉我，林肯任内的财政部长是谁吗？」上尉问。
 
-“我哪会知道？而且我十分怀疑这家医院里除了你还有谁知道——那你呢，你知道不？”
+「我哪会知道？而且我十分怀疑这家医院里除了你还有谁知道——那你呢，你知道不？」
 
-“那当然——”
+「那当然——」
 
 门砰地推开，一个戴着宪兵袖章、领章是上校的人探进头来。一个传令兵竟有这么高的衔级：吉诺暗暗称奇。
 
-“我来带隆巴迪少校。”
+「我来带隆巴迪少校。」
 
 ===Original===
 “You’ll have to wait,” the history-captain protested, twisting his already rumpled necktie. “I’ve not finished.…
@@ -4882,23 +4894,22 @@ They marched silently through a number of halls until they came to a dayroom whe
 “Not now he isn’t, I’ve seen him. A grand old gent of over ninety, as fragile as a stick but still going strong. He… say, wait—isn’t that a news broadcast?”
 
 ===Chinese===
-“你得等等。”那位历史学上尉抗议道，拧了拧本就皱巴巴的领带。“我还没问完……”
 
-“那不重要。少校马上跟我走。”
+「你得等等。」那位历史学上尉抗议道，拧了拧本就皱巴巴的领带。「我还没问完……」
+
+「那不重要。少校马上跟我走。」
 
 他们默默穿过几条走廊，来到一间休息室，丹正深陷在一把椅子里抽雪茄。墙上的喇叭正以一种单调的声音嘟囔着。
 
-“来支雪茄。”丹招呼道，把烟盒推过桌面。
+「来支雪茄。」丹招呼道，把烟盒推过桌面。
 
-“这回是什么名堂？”吉诺问，咬掉雪茄头，找起火柴来。
+「这回是什么名堂？」吉诺问，咬掉雪茄头，找起火柴来。
 
-“又一个会议，大人物，乱糟糟的。等那边的嚷嚷声小一点，咱们马上进去。现在有了一个关于到底出了什么事的理论，可争议还挺大，尽管这理论是爱因斯坦（Einstein）本人想出来的……”
+「又一个会议，大人物，乱糟糟的。等那边的嚷嚷声小一点，咱们马上进去。现在有了一个关于到底出了什么事的理论，可争议还挺大，尽管这理论是爱因斯坦（Einstein）本人想出来的……」
 
-“爱因斯坦！可他早就死了……”
+「爱因斯坦！可他早就死了……」
 
-“这会儿可没死，我见过他。一位九十多岁的老绅士，瘦得像根柴棍，可还硬朗着呢。他……嘿，等等——那不是新闻广播吗？”
-
----
+「这会儿可没死，我见过他。一位九十多岁的老绅士，瘦得像根柴棍，可还硬朗着呢。他……嘿，等等——那不是新闻广播吗？」
 
 ===Original===
 They listened to the speaker that one of the M.P.’s had turned up.
@@ -4912,13 +4923,14 @@ They listened to the speaker that one of the M.P.’s had turned up.
 He sat with his back to the window, his thin, white hair catching the afternoon sunlight and making an aura about his head.
 
 ===Chinese===
+
 他们听起一名宪兵调大了音量的喇叭。
 
-“……尽管激战连连，圣安东尼奥市如今已落入敌手。一小时前，被包围的阿拉莫（the Alamo）仍有消息传出，第五骑兵团的部队拒绝投降，全美国都在关注这第二场阿拉莫之战。悲剧性地，历史重演了，因为现在似乎已无任何幸存者生还的希望。……”
+「……尽管激战连连，圣安东尼奥市如今已落入敌手。一小时前，被包围的阿拉莫（the Alamo）仍有消息传出，第五骑兵团的部队拒绝投降，全美国都在关注这第二场阿拉莫之战。悲剧性地，历史重演了，因为现在似乎已无任何幸存者生还的希望……」
 
-“两位先生请跟我来。”一名参谋插话道，两名宇航员跟着他走出去。他在一扇门前敲了敲，为他们打开门。“请进。”
+「两位先生请跟我来。」一名参谋插话道，两名宇航员跟着他走出去。他在一扇门前敲了敲，为他们打开门。「请进。」
 
-“很高兴见到二位。”阿尔伯特·爱因斯坦（Albert Einstein）说，挥手请他们入座。
+「很高兴见到二位。」阿尔伯特·爱因斯坦（Albert Einstein）说，挥手请他们入座。
 
 他背窗而坐，稀疏的白发映着午后的阳光，在头顶晕出一圈光轮。
 
@@ -4932,13 +4944,14 @@ He sat with his back to the window, his thin, white hair catching the afternoon 
 “No, what you have done is *not* like that, though it may be a help to you to think of it that way. This is the same *objective* world that you left—but not the same *subjective* one. There is only one galaxy that we inhabit, only one universe. But our awareness of it changes many of its aspects of reality.”
 
 ===Chinese===
-“爱因斯坦教授，”丹·科耶说，“您能告诉我们到底出了什么事吗？什么改变了？”
 
-“什么也没改变，这是你必须明白的至关重要的一点。世界是原来的世界，你们也是原来的你们，可你们——没有更好的词，我不得不说——*移动*了。我说得不够清楚。用数学来表达要容易些。”
+「爱因斯坦教授，」丹·科耶说，「您能告诉我们到底出了什么事吗？什么改变了？」
 
-“凡是爬进火箭的人，多多少少都算半个科幻小说读者，我也读了够本了。”丹说。“我们是不是掉进了以前小说里写的那种平行世界，时间分叉之类的东西？”
+「什么也没改变，这是你必须明白的至关重要的一点。世界是原来的世界，你们也是原来的你们，可你们——没有更好的词，我不得不说——*移动*了。我说得不够清楚。用数学来表达要容易些。」
 
-“不，你们所做的 *并非* 如此，不过你那样去想倒可能有助于理解。你们离开的那个 *客观* 世界还是这一个——但 *主观* 的世界却不是了。我们栖居的星系只有一个，宇宙只有一个。但我们对其的意识，会改变它现实中的许多方面。”
+「凡是爬进火箭的人，多多少少都算半个科幻小说读者，我也读了够本了。」丹说。「我们是不是掉进了以前小说里写的那种平行世界，时间分叉之类的东西？」
+
+「不，你们所做的 *并非* 如此，不过你那样去想倒可能有助于理解。你们离开的那个 *客观* 世界还是这一个——但 *主观* 的世界却不是了。我们栖居的星系只有一个，宇宙只有一个。但我们对其的意识，会改变它现实中的许多方面。」
 
 ===Original===
 “You’ve lost me,” Gino sighed.
@@ -4952,15 +4965,16 @@ He sat with his back to the window, his thin, white hair catching the afternoon 
 “Not only a chance—but the strongest possibility. What happened to you was an accident. You were away from the planet of your birth, away from its atmospheric envelope and, during parts of your orbit, even out of sight of it. Your sense of reality was badly strained, and your physical reality and the reality of your mental relationships changed by the death of your comrade. All these combined to allow you to return to a world with a slightly different aspect of reality from the one you have left. The historians have pinpointed the point of change. It occurred on the seventeenth of August, 1933, the day that President Roosevelt died of pneumonia.”
 
 ===Chinese===
-“您把我绕晕了。”吉诺叹了口气。
 
-“让我看看自己理解得对不对。”丹说，“听起来您是在说，事物就是我们自以为看到的那样，而我们的想法让它们保持那样。就像我大学时记得的院子里那棵树。”
+「您把我绕晕了。」吉诺叹了口气。
 
-“还是不对，但如果你觉得有助于理清思路，可以暂且这么认为。这是一种我长久以来就怀疑过的现象——光速方面的某些观测，可能是仪器误差，引力现象，化学反应。我有所怀疑，却一直不知道该往哪儿找。我从心底感谢二位，在我生命的最后阶段给了我这个机会，给了我可能导致解决这个问题的线索。”
+「让我看看自己理解得对不对。」丹说，「听起来您是在说，事物就是我们自以为看到的那样，而我们的想法让它们保持那样。就像我大学时记得的院子里那棵树。」
 
-“解决……”吉诺张大了嘴。“您的意思是，我们有可能回到我们所认识的那个世界去？”
+「还是不对，但如果你觉得有助于理清思路，可以暂且这么认为。这是一种我长久以来就怀疑过的现象——光速方面的某些观测，可能是仪器误差，引力现象，化学反应。我有所怀疑，却一直不知道该往哪儿找。我从心底感谢二位，在我生命的最后阶段给了我这个机会，给了我可能导致解决这个问题的线索。」
 
-“不仅是可能——而且是极大的可能。发生在你们身上的事是一次意外。你们离开了出生的星球，离开了它的大气层，在轨道的某些阶段，甚至看不到它。你们对现实的感知受到了严重的拉扯，而你们身体的现实、以及你们心理关系的现实，又因战友之死而改变。这一切凑在一起，让你们得以回到一个现实方面与你所离开的那个略有不同的世界。历史学家们已经精确定位了改变的转折点。它发生在 1933 年 8 月 17 日，罗斯福总统死于肺炎的那一天。”
+「解决……」吉诺张大了嘴。「您的意思是，我们有可能回到我们所认识的那个世界去？」
+
+「不仅是可能——而且是极大的可能。发生在你们身上的事是一次意外。你们离开了出生的星球，离开了它的大气层，在轨道的某些阶段，甚至看不到它。你们对现实的感知受到了严重的拉扯，而你们身体的现实、以及你们心理关系的现实，又因战友之死而改变。这一切凑在一起，让你们得以回到一个现实方面与你所离开的那个略有不同的世界。历史学家们已经精确定位了改变的转折点。它发生在 1933 年 8 月 17 日，罗斯福总统死于肺炎的那一天。」
 
 ===Original===
 “Is that why all those medical questions about my childhood?” Dan asked. “I had pneumonia then, I was just a couple of months old, almost died, my mother told me about it often enough afterwards. It could have been at the same time. It isn’t possible that I lived and the president died…?”
@@ -4968,11 +4982,10 @@ He sat with his back to the window, his thin, white hair catching the afternoon 
 Einstein shook his head. “No, you must remember that you both lived in the world as you knew it. The dynamics of the relationship are far from clear, though I do not doubt that there is some relationship involved. But that is not important. What is important is that I think I have developed a way to mechanically bring about the translation from one reality aspect to another. It will take years to develop it to translate matter from one reality to a different order, but it is perfected enough now—I am sure—to return matter that has already been removed from another order.”
 
 ===Chinese===
-“就是因为这个，他们才问了我那么多关于我童年的医学问题？”丹问，“那时我得过肺炎，才几个月大，差点死了，我妈后来没少跟我念叨这事。可能就在同一时间。难道可能的是我活了下来，而总统死了……？”
 
-爱因斯坦摇了摇头。“不，你得记住，你们俩都生活在你们所认识的世界里。这层关系的动力学还远未弄清，尽管我不怀疑其中有某种关联。但这并不重要。重要的是，我想我已经研究出了一种方法，能用机械手段实现从一个现实层面到另一个现实层面的转换。要把物质从一个现实转换到一个不同阶的现实，还要花很多年来完善，但现在它已经够成熟——我确信——足以把已经从另一个层面被移走的物质送回去。”
+「就是因为这个，他们才问了我那么多关于我童年的医学问题？」丹问，「那时我得过肺炎，才几个月大，差点死了，我妈后来没少跟我念叨这事。可能就在同一时间。难道可能的是我活了下来，而总统死了……？」
 
----
+爱因斯坦摇了摇头。「不，你得记住，你们俩都生活在你们所认识的世界里。这层关系的动力学还远未弄清，尽管我不怀疑其中有某种关联。但这并不重要。重要的是，我想我已经研究出了一种方法，能用机械手段实现从一个现实层面到另一个现实层面的转换。要把物质从一个现实转换到一个不同阶的现实，还要花很多年来完善，但现在它已经够成熟——我确信——足以把已经从另一个层面被移走的物质送回去。」
 
 ===Original===
 Gino’s chair scraped back as he jumped to his feet. “Professor—am I right in saying, and I may have got you wrong, that you can take us and pop us back to where we came from?”
@@ -4988,17 +5001,18 @@ Einstein smiled. “Putting it as simply as you have, major… the answer is *ye
 “We are losing the war. In spite of all the warning we were not prepared, we thought it would never come to us. The Nazis advance on all fronts. It is only a matter of time until they win. We can still win, but only with your atom bombs.”
 
 ===Chinese===
-吉诺的椅子在地上刮了一声，他一跃而起。“教授——要是我没听错的话——我是不是可以这样说：您能把我们‘嘭’地一下送回我们来的地方？”
 
-爱因斯坦微微一笑。“就照你说的这么简单吧，少校……答案是 *行*。把你们二位和你们的飞船一起尽快送回去的安排已经在进行了。作为回报，我们要请二位帮个忙。”
+吉诺的椅子在地上刮了一声，他一跃而起。「教授——要是我没听错的话——我是不是可以这样说：您能把我们『嘭』地一下送回我们来的地方？」
 
-“什么都行，当然。”丹说着，身子前倾。
+爱因斯坦微微一笑。「就照你说的这么简单吧，少校……答案是 *行*。把你们二位和你们的飞船一起尽快送回去的安排已经在进行了。作为回报，我们要请二位帮个忙。」
 
-“你们将带着那台现实转换器，以及我们全部笔记、理论和实践结论的缩微复本。在你们来的那个世界里，可以召集一切庞大的技术与工程力量，来解决你们曾经偶然做到、如今要用机械来实现的问题。你们也许几个月内就能办到，而剩下的时间也就只有这么多了。”
+「什么都行，当然。」丹说着，身子前倾。
 
-“您到底是什么意思？”
+「你们将带着那台现实转换器，以及我们全部笔记、理论和实践结论的缩微复本。在你们来的那个世界里，可以召集一切庞大的技术与工程力量，来解决你们曾经偶然做到、如今要用机械来实现的问题。你们也许几个月内就能办到，而剩下的时间也就只有这么多了。」
 
-“我们正在输掉这场战争。尽管有种种警告，我们毫无准备，我们以为战火永远不会烧到自己头上。纳粹在各条战线上推进。他们获胜只是时间问题。我们仍能赢，但只能靠你们的原子弹。”
+「您到底是什么意思？」
+
+「我们正在输掉这场战争。尽管有种种警告，我们毫无准备，我们以为战火永远不会烧到自己头上。纳粹在各条战线上推进。他们获胜只是时间问题。我们仍能赢，但只能靠你们的原子弹。」
 
 ===Original===
 “You don’t have atomic bombs now?” Gino asked.
@@ -5012,17 +5026,16 @@ Einstein sat silent for a moment before he answered. “No, there was no opportu
 Dan pocketed the precious bottle as they turned to leave. With a sense of awe they gently shook hands with the frail old man who had been dead many years in the world they knew, to which they would be soon returning.
 
 ===Chinese===
-“你们现在没有原子弹？”吉诺问。
 
-爱因斯坦沉默了一会儿才回答。“没有，没有那个机会。我一直确信它们是可以造出来的，可从未付诸试验。德国人也这么想，一度甚至还搞过一个旨在实现可控核裂变的重水项目。但他们的军事胜利如此巨大，便把它和其他一些不着边际又耗资巨大的计划一起放弃了，比如中空地球理论。我本人从未想过要看到这件地狱般的东西被造出来，而据你们所说，它比我最可怕的噩梦还要可怕。但当纳粹的威胁逼近时，我曾为这件事找过总统，却毫无动作。太费钱了。现在已经太迟。但也许还不算迟。如果 *你们的* 美国愿意帮助我们，敌人终将被击败。而在此之后，一旦我们的两个世界能够互通交流，我们将会拥有多么丰富的知识财富。你们愿意吗？”
+「你们现在没有原子弹？」吉诺问。
 
-“当然。”丹·科耶说。“不过要说服那些大人物可得费不少功夫。我建议拍些影片，由您和其他人来解释其中一些情况。再附上一些文件，任何能帮他们相信所发生之事的东西。”
+爱因斯坦沉默了一会儿才回答。「没有，没有那个机会。我一直确信它们是可以造出来的，可从未付诸试验。德国人也这么想，一度甚至还搞过一个旨在实现可控核裂变的重水项目。但他们的军事胜利如此巨大，便把它和其他一些不着边际又耗资巨大的计划一起放弃了，比如中空地球理论。我本人从未想过要看到这件地狱般的东西被造出来，而据你们所说，它比我最可怕的噩梦还要可怕。但当纳粹的威胁逼近时，我曾为这件事找过总统，却毫无动作。太费钱了。现在已经太迟。但也许还不算迟。如果 *你们的* 美国愿意帮助我们，敌人终将被击败。而在此之后，一旦我们的两个世界能够互通交流，我们将会拥有多么丰富的知识财富。你们愿意吗？」
 
-“我能拿出点更好的东西。”爱因斯坦说着，从桌子的抽屉里取出一个小瓶。“这是一种新近研制出来的药物，连同它的配方，已被证明能有效遏制某些更凶险的癌症。这正是我所说的，我们两个世界一旦能够交换信息，便能从中获得的收益的一个例证。”
+「当然。」丹·科耶说。「不过要说服那些大人物可得费不少功夫。我建议拍些影片，由您和其他人来解释其中一些情况。再附上一些文件，任何能帮他们相信所发生之事的东西。」
+
+「我能拿出点更好的东西。」爱因斯坦说着，从桌子的抽屉里取出一个小瓶。「这是一种新近研制出来的药物，连同它的配方，已被证明能有效遏制某些更凶险的癌症。这正是我所说的，我们两个世界一旦能够交换信息，便能从中获得的收益的一个例证。」
 
 丹把那只珍贵的小瓶揣进口袋，两人转身准备离开。他们怀着敬畏之情，与这位瘦弱的老人轻轻握了握手——在他们所认识的、即将返回的那个世界里，他已辞世多年。
-
----
 
 ===Original===
 The military moved fast. A large jet bomber was quickly converted to carry one of the American solid-fuel rocket missiles. Not yet operational, it was doubtful if they ever would be at the rate of the Nazi advance. But given an aerial boost by the bomber it could reach up out of the ionosphere—carrying the payload of the moon capsule with its two pilots. Clearing the fringes of the atmosphere was essential to the operation of the instrument that was to return them to what they could only think of as their own world. It seemed preposterously tiny to be able to change worlds.
@@ -5038,17 +5051,18 @@ The military moved fast. A large jet bomber was quickly converted to carry one o
 “Roger. The thing is self-powered. We’ll be tracked by radar, and when we hit apogee in our orbit they’ll give us a signal on our usual operating frequency. We throw the switch—and drop.”
 
 ===Chinese===
+
 军方行动迅速。一架大型喷气轰炸机很快被改装，用以搭载一枚美国的固体燃料火箭导弹。它尚未投入实用，照纳粹推进的速度看，能不能派上用场都难说。但由轰炸机在空中助推一把，它就能冲出电离层——带着月球飞船及其两名飞行员这个有效载荷。突破大气层的边缘，对于那台要把他们送回他们只能视作自己世界的仪器来说，是必不可少的。它能改变世界，却小得荒唐。
 
-“这就是 *全部*？”吉诺重新在飞船里坐定时问。一只方形箱子，装着记录和一卷卷胶片，绑在他们两座之间。箱子顶上搁着一个小小的灰色金属盒。
+「这就是 *全部*？」吉诺重新在飞船里坐定时问。一只方形箱子，装着记录和一卷卷胶片，绑在他们两座之间。箱子顶上搁着一个小小的灰色金属盒。
 
-“你还指望什么——一台原子击碎器？”丹问，一边检查电路。飞船已尽可能被恢复到它降落那天时的状况。两人穿着增压服。“我们当初能来到这儿纯属意外，靠的不过是想错了什么之类，如果我的理论没错的话。”
+「你还指望什么——一台原子击碎器？」丹问，一边检查电路。飞船已尽可能被恢复到它降落那天时的状况。两人穿着增压服。「我们当初能来到这儿纯属意外，靠的不过是想错了什么之类，如果我的理论没错的话。」
 
-“它没错——可我的也没错，所以咱们别钻牛角尖了。”
+「它不对——可我的也不对，所以咱们别钻牛角尖了。」
 
-“是，我明白你的意思。这整桩荒唐事也许并不简单，但这个装置在物理上不必多么复杂。咱们要做的只不过是扳下开关，对吧？”
+「是，我明白你的意思。这整桩荒唐事也许并不简单，但这个装置在物理上不必多么复杂。咱们要做的只不过是扳下开关，对吧？」
 
-“收到。这玩意儿自带电源。我们会受雷达追踪，等到我们的轨道到达远地点，他们会在我们常用的工作频率上发来一个信号。我们扳下开关——然后下坠。”
+「收到。这玩意儿自带电源。我们会受雷达追踪，等到我们的轨道到达远地点，他们会在我们常用的工作频率上发来一个信号。我们扳下开关——然后下坠。」
 
 ===Original===
 “Drop right back to where we came from, I hope.”
@@ -5062,17 +5076,16 @@ The big bomber rumbled the length of the field and slowly pulled itself into the
 “Stand by for drop,” the radio said, and a moment later came the familiar sensation of free fall as the rocket cropped clear of the plane. Preset controls timed the ignition and orbit. Acceleration pressed them into their couches.
 
 ===Chinese===
-“但愿是笔直坠回我们来的地方。”
 
-“喂，两位货物。”扬声器里传来噼啪的声音。“我是飞行员。我们准备起飞了。准备好了吗？”
+「但愿是笔直坠回我们来的地方。」
 
-“绿灯，全部电路正常。”丹报告，然后靠回椅背。
+「喂，两位货物。」扬声器里传来噼啪的声音。「我是飞行员。我们准备起飞了。准备好了吗？」
+
+「绿灯，全部电路正常。」丹报告，然后靠回椅背。
 
 庞大的轰炸机轰隆隆地驶过跑道全长，在吊于腹下的火箭的重压下，缓缓把自己拉离地面。飞船位于火箭的头部，宇航员们所能看到的只有母机闪亮的蒙皮。这是一趟颠簸的旅程。计算表明，在佛罗里达和南大西洋上空——原来的再入目标——成功的概率会更大。这意味着要突入敌方领空。乘客们看不到护航的喷气战斗机正在进行的战斗，改装轰炸机的飞行员也没有告诉他们。那是一场激烈的战斗，有一阵子几乎要输掉：只是靠一架护航战机自杀式的撞击，才阻止了一架敌军喷气机攻击母机。
 
-“准备投放。”无线电说，紧接着便传来那种熟悉的自由落体的感觉，火箭从飞机腹下脱落。预设的控制装置为点火和入轨计时。加速度把他们压进了座椅。
-
----
+「准备投放。」无线电说，紧接着便传来那种熟悉的自由落体的感觉，火箭从飞机腹下脱落。预设的控制装置为点火和入轨计时。加速度把他们压进了座椅。
 
 ===Original===
 A sudden return to weightlessness was accompanied by the tiny explosions as the carrying-rocket blasted free the explosive bolts that held it to the capsule. For a measureless time their inertia carried them higher in their orbit while gravity tugged back. The radio crackled with a carrier wave, then a voice broke in.
@@ -5090,19 +5103,20 @@ The voice was almost hysterical, bubbling over itself. Dan flipped the talk butt
 “Dan Coye here—is that you, Skipper?”
 
 ===Chinese===
+
 突然回到失重状态，伴随着一连串小小的爆炸声——运载火箭炸脱了把它和飞船连在一起的爆炸螺栓。在一段无法计量的时间里，他们的惯性把他们沿轨道送得更高，而引力则往回拉着。无线电噼啪响过一通载波，然后一个声音插了进来。
 
-“准备好开关……准备扳下它……**现在**！”
+「准备好开关……准备扳下它……**现在**！」
 
 丹扳下开关，什么也没发生。至少他们察觉不到任何变化。他们默默对视，又看向高度表，他们正向着遥远的地球坠落回去。
 
-“准备开伞。”丹沉重地说，就在这时无线电里爆出一阵嚷声。
+「准备开伞。」丹沉重地说，就在这时无线电里爆出一阵嚷声。
 
-“阿波罗，是你吗？这里是卡纳维拉尔角指挥，你听得到我吗？重复——你听得到我吗？你能回答吗……看在老天爷份上，丹，你在吗……你在吗……？”
+「阿波罗，是你吗？这里是卡纳维拉尔角指挥，你听得到我吗？重复——你听得到我吗？你能回答吗……看在老天爷份上，丹，你在吗……你在吗……？」
 
 那声音近乎歇斯底里，自己抢着自己的话。丹按下通话键。
 
-“我是丹·科耶——头儿，是你吗？”
+「我是丹·科耶——头儿，是你吗？」
 
 ===Original===
 “Yes—but how did you get there? Where have you been since.… Cancel, repeat cancel that last. We have you on the screen and you will hit in the sea and we have ships standing by.……”
@@ -5120,15 +5134,16 @@ The cruiser turned tightly, the flag on its stern standing out proudly in the ai
 And in the middle of the stars, in the center of the blue rectangle, lay a golden crown.
 
 ===Chinese===
-“是我——可你们是怎么到那儿的？自打……以后你们都去了哪儿？算了，撤销，撤销刚才那一句。我们在屏幕上看到你们了，你们将落在海上，我们有船只待命。……”
+
+「是我——可你们是怎么到那儿的？自打……以后你们都去了哪儿？算了，撤销，撤销刚才那一句。我们在屏幕上看到你们了，你们将落在海上，我们有船只待命……」
 
 两名宇航员目光相接，相视一笑。吉诺竖起大拇指，比了个胜利的手势。他们成功了。在那道向他们发出指令的、强自镇定的声音背后，他们能感觉到，他们这次意外归来之后必定正爆发出一场骚动。在地球——*这个* 地球——上的观察者看来，他们准是在月球的另一面消失了。然后几个星期后又突然重新出现，活蹦乱跳，而那时他们的氧气和补给本该早就耗尽多日了。将会有很多要解释的。
 
 这是一次完美的着陆。阳光普照，海面平静，几乎没有侧风。几秒钟内他们便浮出水面，透过舷窗越过小浪头看得清清楚楚。一艘巡洋舰已朝他们驶来，只隔着几英里。
 
-“结束了。”丹从座椅上解开安全带，长长地舒了一口气。
+「结束了。」丹从座椅上解开安全带，长长地舒了一口气。
 
-“结束了！”吉诺哽咽着说，“结束了？你看——你看那边的旗子！”
+「结束了！」吉诺哽咽着说，「结束了？你看——你看那边的旗子！」
 
 巡洋舰紧紧地转着弯，舰尾的旗帜在空中骄傲地招展。星条旗（Old Glory）那红白相间的条纹，深蓝底色上的五十颗白星。
 

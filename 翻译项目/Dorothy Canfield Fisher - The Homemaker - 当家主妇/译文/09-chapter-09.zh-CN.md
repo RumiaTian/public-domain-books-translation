@@ -16,7 +16,7 @@ He was pleased to have his wife point out what had already occurred to him, the 
 
 他不以为然地摇头。“不行，没门儿，”他说，“一上来劲儿就这么足的人，向来难摆弄。什么都想自己作主。”
 
-妻子点破了他心里早已盘算过的事——他们同纳普太太各自经济处境的悬殊，给了他们一把掐住她的死把柄——他听了很受用。“我看她不会难摆弄，也不会要你不想给的待遇——家里放着那么多非保住饭碗不可的理由呢，”内尔说。不过她跟杰罗姆一样有颗生意人的脑袋，也同样觉得在这么单薄的地基上哪怕垫一丝指望都是空中楼阁，于是也泼上自己那份冷水，给他们的期望做审慎的降温。“可是个毫无经商阅历的女人！操持了十五二十年家务的女人，干别的什么都没用。”
+妻子点破了他心里早已盘算过的事——他们同纳普太太各自经济处境的悬殊，给了他们一把掐住她的死把柄——他听了很受用。“我看她不会难摆弄，也不会要你不想给的待遇——家里放着那么多非保住饭碗不可的理由呢，”内尔说。不过她跟杰罗姆一样有颗生意人的脑袋，也同样觉得在这么单薄的地基上哪怕垫一丝指望都是空中楼阁，于是也泼上自己那份冷水，给他们的期望做审慎的降温。“可是个毫无经商阅历的女人！操持了十五到二十年家务的女人，干别的什么都没用。”
 
 ===Original===
 “I forgot to tell you,” said Jerome, “that she had worked some before she was married. Her father keeps the store in Brandville. I looked him up. Very good rating. She may get some of her ability from him. Those country-store men sometimes acquire a real business hunch. But see here, how can her family manage if she’s away all day? I didn’t feel like asking her. But I wondered if she could be depended on. There’s nothing more of a bother in a store than somebody who is always having to miss a day.”
@@ -46,15 +46,13 @@ He remembered suddenly that the man was now a bedridden cripple, cooled down, pu
 
 他猛地想起这人如今已是个卧床的残废，火气退了下去，把烟斗放回嘴里，出声说道：“这样吧，过个把礼拜，你到女装外套部去转转，亲自对她有个印象。”
 
----
-
 ===Original===
 Miss Flynn, the veteran head saleswoman in the Cloak-and-Suits told Mrs. Willing that the new employee was a wonder, and that the way she had taken hold made them all sit up. “She’s just eating it up, Mrs. Willing, just eating it up. She’s learned her stock quicker than anybody you ever saw, as if she loved it. Now I never expect a stock-girl to know where things are inside the first week; they do *well* if they do. But Mrs. Knapp﻿—every minute there wasn’t a customer on hand, would she fluff up her hair and get out her vanity box or put her head together with the other girls, turning their backs on the stairs﻿—not much! Mr. Willing had told her the way he’s told every stock-girl we’ve tried, that the first thing to do was to learn her stock and she went to it as if ’twas to a wedding! With never a word from me, she just tore off into the stock-cabinet every chance she got. First off, she made a list of the things, the way they hung and then as she worked I could see her look at her piece of paper, her lips moving, just like a kid learning a spelling lesson. And yet for all she was so deep in that, she’d keep her eye out for customers﻿—yes, she did! You wouldn’t believe a *stock-girl* would feel responsible about customers, would you, Mrs. Willing, when there’s nothing in it for her? But for a fact she’d keep poking her head out of the stock-cabinet to make sure nobody had come in; and once I saw her, when she didn’t know I was looking, spot a customer coming up the stairs, and go to stir up that lazy Margaret Donahue to get busy, and she reading a novel under the counter the sly way she does behind my back!” Miss Flynn perceived that she had wandered from the sequence of her narrative and added now, “Well, by studying her work like that, it wasn’t three days﻿—really, I mean it, Mrs. Willing, not *three days* before she knew where every cloak and suit in this entire department was hung, or if it had been sold. I heard Ellen O’Hern that can’t remember a *thing* ask her to bring out that blue knit cape with the astrachan collar, and Mrs. Knapp say to her, in a nice quiet tone, so the customer couldn’t hear, ‘That was sold day before yesterday, don’t you remember, to Mrs. Emery,’ and go and get a blue broadcloth cape with a white wool collar that was the closest thing to the other cape. And Ellen O’Hern made the sale too. It was a good choice. I asked Mrs. Knapp how she ever happened to think of picking out just that and she said the customer just looked to her as though that blue broadcloth would be her style. I believe she slept nights on that list of stock she made and said it over as she did her hair in the morning. Lovely hair she’s got, hasn’t she, if she *is* so very plain in the face. And yet look at the style of her! Sometimes I think that the plain ones have more style than the pretty ones, always.”
 
 Before she had finished this aphorism, her Celtic wit perceived that her Celtic fluency had led her into what was rather a difficult position when she considered that she was talking with that important personage, the young and very pretty wife of the proprietor; and her Celtic tongue added smoothly, without so much as a comma, “though of course there *are* certain lucky people that have all of everything.” She smiled meaningly as she spoke, and told herself with an inward grin that she had got out of that pretty well, if she did say so.﻿ ﻿…
 
 ===Chinese===
-女装外套部的资深售货主管弗琳小姐（Miss Flynn）告诉威灵太太，新雇来的那个是个奇才，她上手的那股劲头让全部门的人都竖起了眉毛。“她简直是着了迷，威灵太太，着了迷。她摸清货品比您见过的谁都快，就像爱那些货爱得不行。我从来不指望一个理货员头一个礼拜里就能记住东西都在哪儿；真做到了就算*不错*的了。可纳普太太呢——眼前一没顾客的当儿，你道她会不会拢拢头发、掏出粉盒来，或是跟别的姑娘们凑在一块儿咬耳朵、拿后背冲着楼梯？才不呢！威灵先生跟她交代的话，跟交代给我们试用过的每个理货员的一模一样：头一件事就是把货品摸熟。她扑上去干的那架势，倒像是赶着去赴婚礼！不用我多一句嘴，她一得空就一头扎进货柜里去。起头，她把货品开了张单子，照着悬挂的次序记，干着活的时候，我瞧得见她瞅那张纸条，嘴唇一劲儿动，活像个背拼写课的小学生。可她尽管一头扎得那么深，还分得出神来照应顾客——是的，真有这事！您想得到吗，一个*理货员*，对顾客也上心担责，威灵太太，要知道这对她可半点儿好处都没有？可千真万确，她老是从货柜里探出脑袋来，看看有没有人进来；有一回，她不晓得我在瞧着，看见一位顾客上楼来了，就过去戳那个懒骨头玛格丽特·多诺霍（Margaret Donahue），催她赶紧招呼——那一位呢，正躲在柜台底下看小说呢，那股偷偷摸摸的劲儿，跟背着我时一模一样！就这么着，照她那么个钻研法，不到三天——真的，我不是说着玩，威灵太太，*不到三天*，全部门每一件外套、每一套套装挂在哪儿、卖没卖掉，她全都门儿清。我听见埃伦·奥赫恩（Ellen O’Hern）——她可是*什么都*记不住的——请她把那件阿斯特拉罕毛领的蓝色针织斗篷拿出来，纳普太太好声好气地跟她说，声音压得低低的，顾客听不见：‘那件前天就卖掉了，您不记得了吗，卖给了埃默里太太（Mrs. Emery），’说完就去取来一件蓝宽幅呢的斗篷，白领子是白羊毛的，跟原来那件最相近。那笔生意埃伦·奥赫恩也做成了。挑得地道。我问纳普太太，她怎么会偏偏想到挑那一件，她说，瞧那位顾客的样子，那件蓝宽幅呢正配她的风格。我看她夜里睡觉都搂着那张货单，早上梳头还在心里背呢。她头发多好啊，是不是，脸*是*生得太平常了点儿。可你瞧她那份气派！有时候我想，长相平常的女人反倒比漂亮女人更有气派，一向如此。”
+女装外套部的资深售货主管弗琳小姐（Miss Flynn）告诉威灵太太，新雇来的那个是个奇才，她上手的那股劲头让全部门的人都竖起了眉毛。“她简直是着了迷，威灵太太，着了迷。她摸清货品比您见过的谁都快，就像爱那些货爱得不行。我从来不指望一个理货员头一个礼拜里就能记住东西都在哪儿；真做到了就算*不错*的了。可纳普太太呢——眼前一没顾客的当儿，你道她会不会拢拢头发、掏出粉盒来，或是跟别的姑娘们凑在一块儿咬耳朵、拿后背冲着楼梯？才不呢！威灵先生跟她交代的话，跟交代给我们试用过的每个理货员的一模一样：头一件事就是把货品摸熟。她扑上去干的那架势，倒像是赶着去赴婚礼！不用我多一句嘴，她一得空就一头扎进货柜里去。起头，她把货品开了张单子，照着悬挂的次序记，干着活的时候，我瞧得见她瞅那张纸条，嘴唇一劲儿动，活像个背拼写课的小学生。可她尽管一头扎得那么深，还分得出神来照应顾客——是的，真有这事！您想得到吗，一个*理货员*，对顾客也上心担责，威灵太太，要知道这对她可半点儿好处都没有？可千真万确，她老是从货柜里探出脑袋来，看看有没有人进来；有一回，她不晓得我在瞧着，看见一位顾客上楼来了，就过去戳那个懒骨头玛格丽特·多诺霍（Margaret Donahue），催她赶紧招呼——那一位呢，正躲在柜台底下看小说呢，那股偷偷摸摸的劲儿，跟背着我时一模一样！”弗琳小姐察觉自己说岔了叙事的次序，接着又补道：“就这么着，照她那么个钻研法，不到三天——真的，我不是说着玩，威灵太太，*不到三天*，全部门每一件外套、每一套套装挂在哪儿、卖没卖掉，她全都门儿清。我听见埃伦·奥赫恩（Ellen O’Hern）——她可是*什么都*记不住的——请她把那件阿斯特拉罕毛领的蓝色针织斗篷拿出来，纳普太太好声好气地跟她说，声音压得低低的，顾客听不见：‘那件前天就卖掉了，您不记得了吗，卖给了埃默里太太（Mrs. Emery），’说完就去取来一件蓝宽幅呢的斗篷，白领子是白羊毛的，跟原来那件最相近。那笔生意埃伦·奥赫恩也做成了。挑得地道。我问纳普太太，她怎么会偏偏想到挑那一件，她说，瞧那位顾客的样子，那件蓝宽幅呢正配她的风格。我看她夜里睡觉都搂着那张货单，早上梳头还在心里背呢。她头发多好啊，是不是，脸*是*生得太平常了点儿。可你瞧她那份气派！有时候我想，长相平常的女人反倒比漂亮女人更有气派，一向如此。”
 
 这句高论还没落地，她的凯尔特机智便觉察到，她的凯尔特利口已把她带进了相当尴尬的境地——想想看，谈话的对象可是店主人年轻貌美的太太，一位非同小可的人物；于是她的凯尔特舌头又圆滑地接上一句，中间连个逗号都没打：“不过当然啦，*确实有*那么些有福气的人，样样都占全了。”说话时她意味深长地一笑，心里暗暗得意，自问这一手补救得还算漂亮，就算她自己夸自己也罢。……
 
@@ -90,8 +88,6 @@ Aloud she said, “I’m going to suggest to Mr. Willing that you let her have 
 
 “可不是嘛，可怜的人！可怜的人！”弗琳小姐立刻满口应道，一副悲悯的腔调。但尽管如此，那位年轻太太不动声色的观察，多少还是隐隐传到了她心里。威灵太太安的什么心？她可不喜欢没干系的人到她部门里来嗅来嗅去。说到底，威灵太太算老几？不就是个管广告的女人嘛，是不是？这么关心纳普太太，图的是什么？莫不是又想撵走一个忠心耿耿的花白头发的老雇员，就像旁的部门已经干过的那样？她的爱尔兰血沸腾起来。到时候自有一番话讲在前头。……
 
----
-
 ===Original===
 A few days later, “We were mistaken about that Mrs. Knapp, Mr. Willing,” said Miss Flynn somewhat belligerently. “Mrs. Willing said you wanted to have me try her out in saleswork, so I gave her a salesbook yesterday, and explained how to record sales and all, and turned her loose at the noon hour. But she hasn’t got the stuff in her. I’m sure of it.”
 
@@ -115,8 +111,6 @@ Miss Flynn went off, walking softly, and well satisfied.
 果然如她所料，威灵先生听着，嘴角往下撇，眉毛高高扬起。他低头望着自己在吸墨纸上画的那幅几何图样，默默想了一会儿，若有所思地咬着下嘴唇的一角。然后他郑重其事地说：“我看我还是亲自找纳普太太谈一谈的好。打烊的时候让她进来一趟，劳驾。”
 
 弗琳小姐脚步轻轻地下去了，心里十分受用。
-
----
 
 ===Original===
 He had made a point of not speaking to Mrs. Knapp except for a casual salutation since he had taken her up to the Cloak-and-Suits three weeks before, and now as she came into the office he looked at her hard to see what the experience had done for her, and make out if he could gather from her aspect, attitude, voice and intonation anything like the rich illustrative commentary which Miss Flynn had involuntarily given him.
@@ -198,7 +192,7 @@ She looked at him earnestly now and spoke seriously, “Mr. Willing, there is s
 “Oh, her husband is only a clerk in Camp’s Drug Store! They haven’t much money. She’d never have felt she could afford two. If she’d taken the bright sporty one she’d have had to wear it for a year. And I know her husband and children wouldn’t have liked it.”
 
 ===Chinese===
-这会儿她一脸恳切地望着他，郑重地说：“威灵先生，有一件事让我不安，我想说给您听。我顺顺当当做成了两三笔生意，随后进来一位顾客，是沃纳太太（Mrs. Warner），兴许您认得，来看羊毛衫。素净的、单色的、老派的那种我们刚巧没货，不过弗琳小姐说您订了一批，这一两天就到。沃纳太太要的正是那种。可她在玻璃陈列柜里看上了另一件，翠绿色带珠灰条纹的鲜亮货，就是小姑娘们配灰色双绉百褶裙、珠灰色长袜和凉鞋穿的那种，那件东西勾住了她的眼。我知道她穿上准难看死了——她四十五十之间，人相当富态——就是那种鞋跟总穿得歪塌的女人。我劝她等素色的到货再说。我想她到最后会更满意，也更愿意再上我们店里来。可弗琳小姐觉得，我竟放她空手走了没做成生意，大错特错。”
+这会儿她一脸恳切地望着他，郑重地说：“威灵先生，有一件事让我不安，我想说给您听。我顺顺当当做成了两三笔生意，随后进来一位顾客，是沃纳太太（Mrs. Warner），兴许您认得，来看羊毛衫。素净的、单色的、老派的那种我们刚巧没货，不过弗琳小姐说您订了一批，这一两天就到。沃纳太太要的正是那种。可她在玻璃陈列柜里看上了另一件，翠绿色带珠灰条纹的鲜亮货，就是小姑娘们配灰色双绉百褶裙、珠灰色长袜和凉鞋穿的那种，那件东西勾住了她的眼。我知道她穿上准难看死了——她四十到五十岁之间，人相当富态——就是那种鞋跟总穿得歪塌的女人。我劝她等素色的到货再说。我想她到最后会更满意，也更愿意再上我们店里来。可弗琳小姐觉得，我竟放她空手走了没做成生意，大错特错。”
 
 “您怎么不试着把两件都卖给她呢？”商人试探着问。
 

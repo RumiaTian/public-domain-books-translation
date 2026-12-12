@@ -1,10 +1,11 @@
-## III The Mayor’s Statue / 三、市长的雕像
+## III The Mayor’s Statue / 第三章 市长的雕像
 
 ===Original===
 One of the rules that governed the life of Donough O’Hara, the lighthearted descendant of the O’Haras of Castle Taterfields, Co. Clare, Ireland, was “Never refuse the offer of a free tea.” So, on receipt—per the Dexter’s fag referred to—of Trevor’s invitation, he scratched one engagement (with his mathematical master—not wholly unconnected with the working-out of Examples 200 to 206 in Hall and Knight’s Algebra), postponed another (with his friend and ally Moriarty, of Dexter’s, who wished to box with him in the gymnasium), and made his way at a leisurely pace towards Donaldson’s. He was feeling particularly pleased with himself today, for several reasons. He had begun the day well by scoring brilliantly off Mr. Dexter across the matutinal rasher and coffee. In morning school he had been put on to translate the one passage which he happened to have prepared—the first ten lines, in fact, of the hundred which formed the morning’s lesson. And in the final hour of afternoon school, which was devoted to French, he had discovered and exploited with great success an entirely new and original form of ragging. This, he felt, was the strenuous life; this was living one’s life as one’s life should be lived.
 
 ===Chinese===
-支配着多诺·奥哈拉（Donough O’Hara）——爱尔兰克莱尔郡塔特菲尔德堡奥哈拉家的乐天后裔——人生的原则之一，是「白给的茶局，永远别推」。于是，经由前述那位德克斯特宿舍跑腿生之手收到特雷弗的邀约之后，他勾掉了一桩约会（同他的数学教员——与演算霍尔与奈特《代数》（Hall and Knight’s Algebra）第 200 至 206 题并非全无干系），又推迟了另一桩（同他的朋友兼战友、德克斯特宿舍的莫里亚蒂，后者想同他在体育馆练拳），然后优哉游哉地朝唐纳森宿舍踱去。他今天自我感觉格外良好，理由有好几条。这一天开局开得好：晨间熏肉和咖啡之间，他把德克斯特先生抢白得体无完肤。上午课上，他被叫起来翻译的恰好是他备了课的那一段——那天功课共一百行，他备的正是头十行。而下午最后一节是法语课，他在课上发现并成功地运用了一种全新的、原创的捣乱形式。他觉得，这才叫奋发的生活；这才叫把日子过成日子本来该有的样子。
+
+支配着多诺·奥哈拉（Donough O』Hara）——爱尔兰克莱尔郡塔特菲尔德堡奥哈拉家的乐天后裔——人生的原则之一，是「白给的茶局，永远别推」。于是，经由前述那位德克斯特宿舍跑腿生之手收到特雷弗的邀约之后，他勾掉了一桩约会（同他的数学教员——与演算霍尔与奈特《代数》（Hall and Knight』s Algebra）第 200 至 206 题并非全无干系），又推迟了另一桩（同他的朋友兼战友、德克斯特宿舍的莫里亚蒂，后者想同他在体育馆练拳），然后优哉游哉地朝唐纳森宿舍踱去。他今天自我感觉格外良好，理由有好几条。这一天开局开得好：晨间熏肉和咖啡之间，他把德克斯特先生抢白得体无完肤。上午课上，他被叫起来翻译的恰好是他备了课的那一段——那天功课共一百行，他备的正是头十行。而下午最后一节是法语课，他在课上发现并成功地运用了一种全新的、原创的捣乱形式。他觉得，这才叫奋发的生活；这才叫把日子过成日子本来该有的样子。
 
 ===Original===
 He met Trevor at the gate. As they were going in, a carriage and pair dashed past. Its cargo consisted of two people, the headmaster, looking bored, and a small, dapper man, with a very red face, who looked excited, and was talking volubly. Trevor and O’Hara raised their caps as the chariot swept by, but the salute passed unnoticed. The Head appeared to be wrapped in thought.

@@ -16,10 +16,6 @@ Thereafter Felix Kennaston, as the world knows, wrote no more books, save to col
 
 此后，费利克斯·肯纳斯顿——正如世人所知——再没有写过别的书，只把晚近的诗作辑成一卷。「我怕是写不过《染色面纱》的作者了，」他惯常这样轻俏地宣称。而我们中间有几个人，当时便已疑心他说的是千真万确的实话。
 
----
-
-			
-
 ===Original===
 
 Meanwhile, Mr. and Mrs. Kennaston continued their round of decorous social duties: their dinner-parties were chronicled in the *Lichfield Courier-Herald*; and Kennaston delivered, by request, two scholarly addresses before the Lichfield Woman’s Club, was duly brought forward to shake hands with all celebrities who visited the city, and served acceptably in the vestry of his church.
@@ -35,10 +31,6 @@ Was Felix Kennaston content?﻿—that is a question he alone could have answere
 费利克斯·肯纳斯顿心满意足么？——这个问题，只有他一个人答得上来。
 
 「可我有什么不该满足的呢？」稍后，被这么劈面一问时，他答道。「我有一所漂亮的宅子，两辆汽车，四家银行里的存款，还有一位又好看、又疼我惯我的太太。随便哪个童话的结尾，第三个王子到头所得的也不过如此。不过，那老太婆说的自然是实情——人出门时总得付账。……哦，是的，总得付账！——这是一条免不了的规矩；可是通盘算来，要付的也并不算太破费。……所以，收起你那套粗陋的悲观主义吧，哈罗比（Harrowby）！」
-
----
-
-			
 
 ===Original===
 
@@ -67,10 +59,6 @@ For you are married, you and she: and you live, contentedly enough, in a foursqu
 手按着心口说，亲爱的格伦迪先生，您婚前写下的那些信，当年寄与的那个人，可就是如今这一位么？您尽管放心，您的妻子把那些书简妥妥实实收藏在什么地方呢：可究竟为着人间哪一样好处，您肯把它们念给她听？有朝一日，你们中的一个死了，那些信会重新变得字字真切，唤起一种高贵的哀愁；念信的那位未亡人，也会因重读而大有好处。可如今，它们只能证明您从前得以自由行走于一片高地，一片您如今不再登临的高地：而这桩彼此心照的事，是每一个做妻子的都得半带愧意与丈夫分享的秘密——哪怕在您最得意的姻缘里也不例外——正如它也恰恰是夫妻永远谈不出个好处来的唯一话题。
 
 因为你们结了婚，您同她：你们相当心满意足地住在一个四平八稳的世界里，那里有房租、有您的社交义务、有孩子们的贴身内衣要操心，都远在先要操心之列，很久很久以前便在先了，轮不到人再纵情去攀那种轻狂虚浮的高山。如今人们随口把您二位唤作格伦迪夫妇，几乎当成一个单位：可是，那位夫人，她那轻柔的呼吸——我们犯不上粗鲁地管它叫鼾声——您夜里随时都听得见的，您当真知道得很多么？不妨放肆地悬想一回：万一她待您的诚实，也不比您待她的多呢？
-
----
-
-			
 
 ===Original===
 

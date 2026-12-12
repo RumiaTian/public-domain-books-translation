@@ -82,7 +82,8 @@ Even Rularion of Jove did not come up with a definite solution. Nor did Bergenho
 “Twelve detets﻿—three globes of diesels. If we sit here and do nothing the boys will get edgy and go stale, so if you and Virge agree we’ll give ’em some practice. Lord knows they need it, and it’ll keep ’em on their toes. But about the Blacks﻿—they may be figuring on delaying any action until we’ve had time to crack from boredom. What’s your idea on that?”
 
 ===Chinese===
-「十二个 Detet（一艘飞船能探测到另一艘的距离单位，见尾注）——三团无人艇（diesels）。要是咱们干坐在这儿无所事事，小伙子们会烦躁发蔫，所以只要你和维吉点头，就让他们练上一练。天知道他们多需要练，这也能让他们绷紧神经。不过说到黑方——他们打的算盘，也许是拖到咱们闷出毛病来再动手。你有什么看法？」
+
+「十二个 detet——三层柴油探测舰包拢阵。要是咱们干坐在这儿无所事事，小伙子们会烦躁发蔫，所以只要你和维吉点头，就让他们练上一练。天知道他们多需要练，这也能让他们绷紧神经。不过说到黑方——他们打的算盘，也许是拖到咱们闷出毛病来再动手。你有什么看法？」
 
 ===Original===
 “I’ve been worried about the same thing. Practice will help, but whether enough or not I don’t know. What do you think, Virge? Will they hold it up deliberately or strike fast?”
@@ -118,7 +119,8 @@ The preliminary formation was a cone, not a cylinder. It was not a conventional 
 Kinnison grinned to himself as his mind, en rapport with Clayton’s, watched the enemy’s Cone of Battle enlarge upon the Admiral’s conning plate. It was big, and powerful; the Galactic Patrol’s publicly-known forces would have stood exactly the chance of the proverbial snowball in the nether regions. It was not, however, the Port Admiral thought, big enough to form an efficient cylinder, or to handle the Patrol’s real force in any fashion﻿—and unless they shifted within the next second or two it would be too late for the enemy to do anything at all.
 
 ===Chinese===
-金尼森与克莱顿心智相契相通，隔着元帅的显像板看着敌人的战斗锥逐渐放大，不由暗自咧嘴。它又大又强；拿银河巡逻队公开已知的兵力去碰，机会恰如那句俗话里扔进炼狱的雪球。然而——舰队元帅心想——它还不够大，既不足以组成一支高效的圆柱，也无论如何看待不了巡逻队的真实实力；而且，除非黑方在这一两秒内变阵，否则他们就太迟了，连半点作为都做不成。
+
+金尼森与克莱顿心智相契相通，隔着元帅的显像板看着敌人的战斗锥逐渐放大，不由暗自咧嘴。它又大又强；拿银河巡逻队公开已知的兵力去碰，机会恰如那句俗话里扔进炼狱的雪球。然而——舰队元帅心想——它还不够大，既不足以组成一支高效的圆柱，也无论如何应付不了巡逻队的真实实力；而且，除非黑方在这一两秒内变阵，否则他们就太迟了，连半点作为都做不成。
 
 ===Original===
 As though by magic about ninety-five percent of the Patrol’s tremendous cone changed into a tightly-packed double cylinder. This maneuver was much simpler than the previous one, and had been practiced to perfection. The mouth of the cone closed in and lengthened; the closed end opened out and shortened. Tractors and pressors leaped from ship to ship, binding the whole myriad of hitherto discrete units into a single structure as solid, even comparatively as to size, as a cantilever bridge. And instead of remaining quiescent, waiting to be attacked, the cylinder flashed forward, inertialess, at maximum blast.
@@ -340,7 +342,8 @@ The *Boise*, of course, inerted first; followed by the *Chicago* and nine of the
 Soon the two little sub-fleets were motionless in respect to each other. Eleven Black gigs were launched. Eleven Black vice-admirals came aboard, to the accompaniment of the full military honors customarily granted to visiting admirals of friendly powers. Each was armed with what seemed to be an exact duplicate of the Patrol’s own current blaster; Lewiston, Mark Seventeen. In the lead strode the tall, heavy, gray-haired man with whom Samms had been dealing; still defiant, still sullen, still concealing sternly his sheer desperation. His block was still on, full strength.
 
 ===Chinese===
-很快，两支小小的分舰队便彼此相对静止。十一艘黑色交通艇放了出去。十一位黑方中将在惯常授予友邦来访将领的全套军礼之中登舰。每人佩着一支看似与巡逻队现役制式手枪——刘易斯顿十七型——分毫不差的武器。走在最前头的，是那位高大魁伟、头发花白、一直与萨姆斯打交道的军人；依旧倔傲，依旧阴沉，依旧死死掖着那份彻底的绝望。他的屏蔽仍然开着，而且是全功率。
+
+很快，两支小小的分舰队便彼此相对静止。十一艘黑色交通艇放了出去。十一位黑方中将在惯常授予友邦来访将领的全套军礼之中登舰。每人佩着一支看似与巡逻队现役制式爆能枪——刘易斯顿十七型——分毫不差的武器。走在最前头的，是那位高大魁伟、头发花白、一直与萨姆斯打交道的军人；依旧倔傲，依旧阴沉，依旧死死掖着那份彻底的绝望。他的屏蔽仍然开着，而且是全功率。
 
 ===Original===
 The man next in line was much younger than the leader, much less wrought up, much more intent. Samms felt for this man’s ego, tuned to it, and got the shock of his life. This Black vice-admiral’s mind was not at all what he had expected to encounter﻿—it was, in every respect, of Lensman grade!

@@ -66,7 +66,8 @@ All this seems dull enough to be plausible. Yet no less an authority than Charle
 —Which is quite just, and, when you come to think it over, proves Dom Manuel to be nowadays, for practical purposes, at least as real as Dr. Paul Vanderhoffen.
 
 ===Chinese===
-然而，权威不亚于夏尔·加尼耶（Charles Garnier）的人，曾以相当愤然的驳斥作答：「曼努埃尔与齐格弗里德、阿喀琉斯与鲁斯泰姆，实际上是何等人物？他们凭怎样的功业，博得了本族之人向他们奉献的永恒赞叹？这些问题，永远无人能够回答。……然而波伊捷斯相信，它的罗曼史所妆点得这样美好的这个人物是真实的，因为这个国度再没有别的历史。何况曼努埃尔伯爵这个人物本来就是真实的：他是造就了他的那个种族净化了的形象，而且，倘若可以这样说的话，还是这个种族天才的化身。」
+
+凡此种种，听来乏味得足可乱真。然而，像夏尔·加尼耶（Charles Garnier）这样的大权威，曾以相当愤然的驳斥作答：「曼努埃尔与齐格弗里德、阿喀琉斯与鲁斯泰姆，实际上是何等人物？他们凭怎样的功业，博得了本族之人向他们奉献的永恒赞叹？这些问题，永远无人能够回答。……然而波伊捷斯相信，它的罗曼史所妆点得这样美好的这个人物是真实的，因为这个国度再没有别的历史。何况曼努埃尔伯爵这个人物本来就是真实的：他是造就了他的那个种族净化了的形象，而且，倘若可以这样说的话，还是这个种族天才的化身。」
 
 ——这话相当公允；而且细想之下，它证明了曼努埃尔大人时至今日、就实际的用途而言，至少和保罗·范德霍芬博士一样真实。
 
@@ -189,11 +190,12 @@ One day, toward autumn, as Manuel was sitting in this place, and looking into th
 
 The stranger now looked from the figure to Manuel, and the stranger deliberated the question (which later was to puzzle so many people) if any human being could be as simple as Manuel appeared. Manuel at twenty was not yet the burly giant he became. But already he was a gigantic and florid person, so tall that the heads of few men reached to his shoulder; a person of handsome exterior, high featured and blond, having a narrow small head, and vivid light blue eyes, and the chest of a stallion; a person whose left eyebrow had an odd oblique droop, so that the stupendous boy at his simplest appeared to be winking the information that he was in jest.
 ===Chinese===
+
 「是了，是了，这道誓约你已经提过，我正奇怪，这道誓约究竟算是怎样的一样东西。」
 
 「先生，那便是你可能称作契约或义务的东西，只不过它是格外强横、不近情理、说一不二而又隐秘的那一类，是维尔博尔格人（Virbolg）所使用的。」
 
-陌生人此刻把目光从泥像移到曼努埃尔身上，心中思量着一个人当真能像曼努埃尔看上去那样单纯么——这个问题日后来还要难倒许许多多人。二十岁的曼努埃尔还没有长成他日后那副魁伟的巨人模样。但他已是个高大健壮、面色红润的人物，身量之高，少有人的头顶够得着他的肩膀；他仪表堂堂，五官高挺，金发碧眼，生着一颗窄小的头颅、一双明亮的浅蓝色眼睛、一副公马般的胸膛；他的左眉古怪地斜垂着，以致这个惊人的小伙子即便在最老实本分的时候，看上去也像在眨眼透露：他是在开玩笑呢。
+陌生人此刻把目光从泥像移到曼努埃尔身上，心中思量着一个人当真能像曼努埃尔看上去那样单纯么——这个问题日后还要难倒许许多多人。二十岁的曼努埃尔还没有长成他日后那副魁伟的巨人模样。但他已是个高大健壮、面色红润的人物，身量之高，少有人的头顶够得着他的肩膀；他仪表堂堂，五官高挺，金发碧眼，生着一颗窄小的头颅、一双明亮的浅蓝色眼睛、一副公马般的胸膛；他的左眉古怪地斜垂着，以致这个惊人的小伙子即便在最老实本分的时候，看上去也像在眨眼透露：他是在开玩笑呢。
 
 ===Original===
 All in all, the stranger found this young swineherd ambiguous; and there was another curious thing too which the stranger noticed about Manuel.
@@ -825,9 +827,10 @@ Said Manuel, rapturously: “She is the finest and loveliest creature that I hav
 The beautiful girl was indignant, because she had recognized that, magician or no, there is small difference in husbands after the first month or two; and with Miramon tolerably well trained, she had no intention of changing him for another husband. Therefore Gisèle inquired, “And what about me?” in a tone that foreboded turmoil.
 
 ===Chinese===
+
 「说到这一点，我心里有几分疑影，」妮亚菲尔回答，「如今她就要开口了，我相信她会把这些疑影坐实的，因为吉赛尔夫人的心境可谈不上平静。」
 
-「我听说你被人降伏了，这算打的什么胡说，」那位高傲而容光焕发的夫人对米拉蒙·卢亚戈尔说。
+「我听说你被人降伏了，这算什么胡话，」那位高傲而容光焕发的夫人对米拉蒙·卢亚戈尔说。
 
 「唉，我的爱人，这千真万确。这位勇士不知以何等说不清道不明的法子，弄到了魔剑弗兰贝尔热这件兵器，而能降伏我的兵器唯此一件。于是我已向他屈服；我想，他就要把我的头从我的躯壳上斩下来了。」
 
@@ -1426,10 +1429,11 @@ And Manuel got clay and modeled the figure of a young man which had the features
 “I do not know,” said Manuel, “but I suppose it is because of a geas which is upon me to make myself a splendid and admirable young man in every respect, and not an old man.”
 
 ===Chinese===
+
 如今，对自身的疑虑既已从他心里出去，黑尔马斯过得无忧无虑，消化也见了好转，慈爱之心无穷无尽——因为一想到在黑尔马斯无所不知的地方，那些被拽到他跟前的可怜东西竟这般分不清智慧与不智慧，他就对他们生不起气来：他的一切行事都慈悲而公正，臣民们交口称颂。连王后也承认：只要习惯了那一套做派，又在「任人当擦脚垫使唤」这件事上拿出几分坚定，再一劳永逸地让他明白饭菜断断不能为他久等，那么照她想来，世上兴许还有日子过得更不如意的女人。
 曼努埃尔取来黏土，捏塑了一个年轻人的泥像：五官相貌，连同那副智慧的气度，都取自黑尔马斯国王。
 「像还是看得出来的，」国王说，「可它连我的一半丰采也没捏出来；再说，你怎么把我捏成了个年轻的毛头小子，把我的相貌跟你的相貌搅和到一块儿去了？」
-「我不知道，」曼努埃尔说，「不过我猜想，这是因为我身上加着一道誓约，要我把自己造造成一个方方面面都光彩焕发、可钦可佩的年轻人，而不是一个老人。」
+「我不知道，」曼努埃尔说，「不过我猜想，这是因为我身上加着一道誓约，要我把自己造就成一个方方面面都光彩焕发、可钦可佩的年轻人，而不是一个老人。」
 
 ===Original===
 “And does the sculpture satisfy you?” asks the King, smiling wisely.
@@ -1449,9 +1453,10 @@ But young Manuel replied sturdily:
 “To its shaping I consecrate youth that is strong in me, ardently yielding youth’s last least gift, who know that all grace which the gods have allotted me avails me in naught if it fails me in this. For all that a man has, that must I bring to the image I shape, that my making may live when time unmakes me and death dissevers me from the figure I make in this world of men.”
 
 ===Chinese===
+
 「我策马前行，去迎候人生为我贮藏的一切；至少这一点是确定了的：人生替我留藏的一切高贵收成，都发自一粒由我播下的种子——也由我亲手收割。因为我的誓约强而有力：或迟或早，我总要奉我的誓约行事，把我命中的结局，当作一份挣得妥妥当当、如数付给我的工钱领下，为我在世人中间造下的这尊泥像。
 「这尊泥像，早已被预见，却又从我眼前藏起，只在一场梦的光亮里远远望见一眼——待它的眉目看得更分明之后，我会再一次爱上它么，还是会有厌恶在我心里醒来？都不要紧：命运怎么说，我便怎么说——我，一个奉着誓约行事的人，到头来总能挣得一份酬劳，往最坏处说，那也是正该归我名下的，为我在世人中间造下的这尊泥像。
-「为塑造它，我把我体内健旺的青春奉作献祭，热切地交出青春最末又最微的一份礼物——我，一个心里有数的人：诸神分派给我的一切恩宠，若在这件事上接济不了我，便一切都算不得数。因为一个人所拥有的一切，我都必须带进我塑造的这个形象里，好教我这造物，在被时间拆毁我的时候，在被死亡将我与我在世人中间造下的这尊泥像生生拆散的时候，仍旧活下去。」
+「为塑造它，我把我体内健旺的青春奉作献祭，热切地交出青春最末又最微的一份礼物——我，一个心里有数的人：诸神分派给我的一切恩宠，若在这件事上接济不了我，便一切都算不得数。因为一个人所拥有的一切，我都必须带进我塑造的这个形象里，好教我这造物，在时间拆毁我的时候，在死亡将我与我在世人中间造下的这尊泥像生生拆散的时候，仍旧活下去。」
 
 ===Original===
 To this the King rather drily replied: “There is something in what you say. But that something is, I can assure you, not wisdom.”
@@ -2437,7 +2442,8 @@ Said Manuel, very sadly:
 
 “No, but it is not love which lies here expiring, now we part friendlily at the deathbed of that emotion which yesterday we shared. This emotion also was not divine; and so might not outlive the gainless months wherein, like one fishing for pearls in a millpond, I have toiled to evoke from your heart more than Heaven placed in this heart, wherein lies no love. Now the crying is stilled that was the crying of loneliness to its unfound mate: already dust is gathering light and gray upon the unmoving lips. Therefore let us bury our dead, and having placed the body in the tomb, let us honestly inscribe above this fragile, flower-like perished emotion, ‘Here lieth lust, not love.’ ”
 ===Chinese===
-「我为那一类唯有少年人才能怀有的念头，唱一首挽歌。『 surely，』我当时说，『那赋形而全美的灵魂，正透过这具美丽的躯壳熠熠透射，昭然自见。』我对你的崇拜便由此发端：你那双紫罗兰色的眼睛，无时无刻不守着一派清冷而易碎的光泽，从不见柔化；于我，它们始终正像人们传说中女神转向倾覆恋人的那双眸子——那些恋人唱着希望与知足的挽歌，唇上烧得血色尽褪，而灼伤他们的那片情焰，不朽的她既不能感受，也无从领会。你也正是这样望着我，亲爱的阿莉亚诺拉——你并非神明——除了一星漠不经意的好奇，再没有什么能撼动你，而我在这里唱我的挽歌。
+
+「我为那一类唯有少年人才能怀有的念头，唱一首挽歌。『自然，』我当时说，『那赋形而全美的灵魂，正透过这具美丽的躯壳熠熠透射，昭然自见。』我对你的崇拜便由此发端：你那双紫罗兰色的眼睛，无时无刻不守着一派清冷而易碎的光泽，从不见柔化；于我，它们始终正像人们传说中女神转向倾覆恋人的那双眸子——那些恋人唱着希望与知足的挽歌，唇上烧得血色尽褪，而灼伤他们的那片情焰，不朽的她既不能感受，也无从领会。你也正是这样望着我，亲爱的阿莉亚诺拉——你并非神明——除了一星漠不经意的好奇，再没有什么能撼动你，而我在这里唱我的挽歌。
 
 「而我呢，为了爱，也为了那盘旋着、欺蒙着、引诱着天下恋人的明亮幻梦的魅惑，直到今日，才总算看清：我拿这些念头苦苦纠缠的，原来是怎样一个人。我既是盲的，便认不出你的盲目——那盲目也曾盲目地奋力想要理解我，也曾如我渴求爱一般，饥渴地盼着理解。于是我们的吻，至多不过是遮掩了肉身的受挫的努力：那肉身心甘情愿，本想登临灵魂的高处，却力有未逮。如今这一局既已收场，它的结局与下场如何，须由时间来作证。至少，这一场博弈里你我各自折损了什么，都该稍稍哀恸一番——你折了一位恋人，我折了爱。
 
@@ -2583,7 +2589,8 @@ Of a sudden the fire became an ordinary fire, and the witches of Amneran screame
 All these things Manuel did precisely as King Helmas had directed.
 
 ===Chinese===
-于是曼努埃尔说：「象是所有动物里最大的，论智力也最接近人。它的鼻子里延得很长，抵得上一只手使唤。它的脚趾不分瓣，能活二百年。非洲产象，可印度产的象最大。」
+
+于是曼努埃尔说：「象是所有动物里最大的，论智力也最接近人。它的鼻孔伸延得很长，抵得上一只手使唤。它的脚趾不分瓣，能活二百年。非洲产象，可印度产的象最大。」
 
 这时那面镜子已经化成一泓深色的暖流，从他指缝间渗出，滴落在地上。但曼努埃尔紧紧攥住双掌间剩下的东西，而且，据说，他觉出那流体里有个小小的、柔软的、活着的东西在挣扎，仿佛他捧着的是一尾小小的鲦鱼。
 
@@ -2619,7 +2626,8 @@ Whereupon she laughed, merrily and sweetly and scornfully, and replied that neve
 
 “Very well, then,” said Manuel, “I have ready the means to compel you.” He showed this lovely woman the instruments of her torture. His handsome young face was very grave, as though already his heart were troubled. He thrust her hand into the cruel vise which was prepared. “Now, sorceress, whom all men dread save me, you shall tell me the Tuyla incantation as the reward of my endeavors, or else a little by a little I shall destroy the hand that has wrought so many mischiefs.”
 ===Chinese===
-曼努埃尔给她看她捏的那三尊泥像，它们一列排开。「我需要你帮这些忙。」
+
+曼努埃尔给她看他捏的那三尊泥像，它们一列排开。「我需要你帮这些忙。」
 
 弗蕾迪丝女王看了看它们，弗蕾迪丝笑了。「这些冻僵的怪胎捏得倒是煞费苦心。除此之外，谁还能要求什么呢？」
 
@@ -2716,9 +2724,10 @@ She turned to Manuel. She said:
 
 “I would that such women appeared more often,” said Manuel.
 ===Chinese===
+
 她转向曼努埃尔。她说：
 
-奥德拉的土地是我的王国。可你领受了我的罚则，把我变成了一个凡人女子。于是我行走在幽灵中间，因为唯有我失去的国度才是真实的。在这里，一切不过是行将消逝的影子无休无止的争斗；在这里，一切可见的东西、世人知晓的一切颜色，都是遮暗真彩的影子；在这里，时间和死亡——世人所知最黑暗的影子——用虚假的表象哄骗你们：因为凡世人据以为无可争辩的一切——只因它们显现在目力与感官之前——都不过是一片令人倦怠的雾霭漂流，遮掩着那不再属于我的世界。所以在你们这暮色朦胧的世界里，我们奥德拉之民看上去不过是些凡男凡女。
+「奥德拉的土地是我的王国。可你领受了我的罚则，把我变成了一个凡人女子。于是我行走在幽灵中间，因为唯有我失去的国度才是真实的。在这里，一切不过是行将消逝的影子无休无止的争斗；在这里，一切可见的东西、世人知晓的一切颜色，都是遮暗真彩的影子；在这里，时间和死亡——世人所知最黑暗的影子——用虚假的表象哄骗你们：因为凡世人据以为无可争辩的一切——只因它们显现在目力与感官之前——都不过是一片令人倦怠的雾霭漂流，遮掩着那不再属于我的世界。所以在你们这暮色朦胧的世界里，我们奥德拉之民看上去不过是些凡男凡女。」
 
 「但愿这样的女人出现得更勤些。」曼努埃尔说。
 
@@ -2731,11 +2740,12 @@ She turned to Manuel. She said:
 
 “No; we applaud you as the most beautiful,” says Manuel.
 ===Chinese===
-奥德拉的土地是我的王国，在那里，我是女王，君临人类目力与感官这层帷幕背后的一切。这层帷幕永远不许揭开；但它常常被戳破，人们认出那破口，便称之为火。透过这些撕裂之处，人们得以窥见那个真实的世界：这一瞥晃花他们昏花的眼睛和孱弱的官能，这一瞥嘲弄着他们那干瘦的膂力。透过这些破口，待开口裂得够大，东一处西一处总有那么几个男人——不像他们的同类那样没头没脑——懂得趁月亮空虚无力的那一个时辰，召唤我们奥德拉之民：我们为一桩古老的缘由而来：我们以男人女人的模样而来。
+
+「奥德拉的土地是我的王国，在那里，我是女王，君临人类目力与感官这层帷幕背后的一切。这层帷幕永远不许揭开；但它常常被戳破，人们认出那破口，便称之为火。透过这些撕裂之处，人们得以窥见那个真实的世界：这一瞥晃花他们昏花的眼睛和孱弱的官能，这一瞥嘲弄着他们那干瘦的膂力。透过这些破口，待开口裂得够大，东一处西一处总有那么几个男人——不像他们的同类那样没头没脑——懂得趁月亮空虚无力的那一个时辰，召唤我们奥德拉之民：我们为一桩古老的缘由而来：我们以男人女人的模样而来。」
 
 「啊，可你说话用的不是男人的嗓音，也不是女人的嗓音，」曼努埃尔答道，「因为你的声音是音乐。」
 
-奥德拉的土地是我的王国，而我和我的仆役们，常常单单为了取乐，悄悄走到你们中间。我们化作凡人，在你们这暗沉沉的影子世界里跌跌撞撞，受着目力与感官之律的束缚，心里却永远藏着奥德拉的种种奥秘，藏着我们怎样回到那边去的奥秘。有时，也是为了取乐，我们把奥德拉真实生命的一星火花囚进泥像：于是你们这些小人物——你们本没有真正的生命，只靠一缕受搅扰的影子明灭闪烁，支撑着你们短促的烦躁——便说这真是好看极了；便漫不经心地给我们鼓掌，把我们当作男人女人中最不足道的一类。
+「奥德拉的土地是我的王国，而我和我的仆役们，常常单单为了取乐，悄悄走到你们中间。我们化作凡人，在你们这暗沉沉的影子世界里跌跌撞撞，受着目力与感官之律的束缚，心里却永远藏着奥德拉的种种奥秘，藏着我们怎样回到那边去的奥秘。有时，也是为了取乐，我们把奥德拉真实生命的一星火花囚进泥像：于是你们这些小人物——你们本没有真正的生命，只靠一缕受搅扰的影子明灭闪烁，支撑着你们短促的烦躁——便说这真是好看极了；便漫不经心地给我们鼓掌，把我们当作男人女人中最不足道的一类。」
 
 「不；我们鼓掌，是因为你是最美丽的。」曼努埃尔说道。
 
@@ -2790,13 +2800,14 @@ But Manuel told her wherein her eyes were different from the eyes of any other p
 
 “For, in comparison with that alien clear beauty, there is no beauty in this world. He that has beheld the loveliness of Freydis must go henceforward as a hungry person, because of troubling memories: and his fellows deride him enviously. All the world is fretted by his folly, knowing that his faith in the world’s might is no longer firm-set, and that he aspires to what is beyond the world’s giving. In his heart he belittles the strong stupid lords of earth; and they, being strong, plan vengeance, the while that in a corner he makes images to commemorate what is lost: and so for him who has beheld the loveliness of Freydis there is no hope at all.
 ===Chinese===
+
 「咦，你竟然喜欢我的眼睛！」弗蕾迪丝说道——「你啊，一旦造得出活的泥像，从此就再不会把任何女人放在心上了，不是么？」
 
 可曼努埃尔却对她讲，她的眼睛同任何旁人的眼睛有怎样的不同，又怎样的更加危险；她听着，听得相当情愿，因为弗蕾迪丝并不是凡人女子。随后看得出，一桩忧伤、一重心头的大烦恼，已经因弗蕾迪丝的美落到曼努埃尔身上，因为他发出了这样的哀叹：
 
 「这世上多有损失：在这里，人们同哀愁无休无止地交战，时间像一个强壮的贼，把人人珍视的一切都剥抢了去。然而皇帝打了败仗、广袤的国土沦丧了，他耸耸肩，说：『下一仗我也许能赢。』蓄须的商人在海上折了船，他说：『下一趟航程，多半会是顺遂的。』就连老乞丐的性命在阴沟里离开了他，他也说：『我信得过，明天就能在乐园里做一个欢欢喜喜的小炽天使。』就这样，希望给每一处创伤当提神的药酒：可凡见过弗蕾迪丝之美的人，就再也没有任何指望了。」
 
-「因为，同那异样澄澈的美一比，这世上便再没有美。凡见过弗蕾迪丝之美的人，从此只得像个饿汉似的行走，只因那些搅扰不休的回忆：他的同伴们怀着嫉妒讥笑他。整个世界都被他的痴愚弄得意乱心烦，因为世人知道，他对这世间伟力的信仰已不再坚牢，知道他渴求着超出这世界所能给予的东西。他心里看轻世上那些强壮而愚蠢的领主；他们呢，仗着强壮，筹划着复仇；他却躲在一个角落里捏泥像，追纪念念那失去的一切：于是凡见过弗蕾迪丝之美的人，就再也没有任何指望了。」
+「因为，同那异样澄澈的美一比，这世上便再没有美。凡见过弗蕾迪丝之美的人，从此只得像个饿汉似的行走，只因那些搅扰不休的回忆：他的同伴们怀着嫉妒讥笑他。整个世界都被他的痴愚弄得意乱心烦，因为世人知道，他对这世间伟力的信仰已不再坚牢，知道他渴求着超出这世界所能给予的东西。他心里看轻世上那些强壮而愚蠢的领主；他们呢，仗着强壮，筹划着复仇；他却躲在一个角落里捏泥像，追念那失去的一切：于是凡见过弗蕾迪丝之美的人，就再也没有任何指望了。」
 
 ===Original===
 “He that has willed to look upon Queen Freydis does not dread to consort with serpents nor with swine; he faces the mirror wherein a man beholds himself without self-deceiving; he views the blood that drips from his soiled hands, and knows that this, too, was needed: yet these endurings purchase but one hour. The hour passes, and therewith passes also Freydis, the high Queen. Only the memory of her hour remains, like a cruel gadfly, for which the crazed beholder of Queen Freydis must build a lodging in his images, madly endeavoring to commingle memories with wet mud: and so for him who has beheld the loveliness of Freydis there is no hope at all.”
@@ -3257,11 +3268,12 @@ And thereafter Manuel talked with Freydis, confessing that the appearance of the
 “The answer is perhaps no, and not impossibly yes,” replied Freydis. “For by the ancient Tuyla mystery they extract that which is best in them to inform their images, and this is apt to leave them empty of virtue. But I would have you consider that their best endures, whereas that which is best in other persons is obliterated on some battlefield or mattress or gallows That is why I have been thinking that this afternoon﻿—”
 
 ===Chinese===
+
 「唔，唔，这件事我们且缓一缓，」曼努埃尔说。
 
 此后曼努埃尔便同弗蕾迪丝谈起了这事，承认这些施法者的模样叫他心里不安。他说，他原以为造出活生生的像是一桩可羡的事，直到他亲眼看到、又细心思量了这些惯于造像之辈的模样。他们是一族又丑又孱弱、动辄动火的生灵，曼努埃尔说：他们好逸恶劳、心怀怨毒、满口谎话，料理起日常事务来同白痴相去无几：他们明明白白地蔑视一切不会造像的人，又分明憎恶一切会造像的人。对曼努埃尔他们格外地居高临下，一口咬定他不过是个走运而做作的冒牌魔法师，还说这位自封的奇术师闯下的祸害，往往着实不小。那么，让一个高挑的小伙子去追摹的，竟是这群疯疯癫癫、捏泥塑像的独居胡蜂么？倘若曼努埃尔学来了他们的手艺（他末了这样问），会不会也沾上他们的德性？
 
-「答案么，或许是『不会』，也未尝不会还是『会』，」弗蕾迪丝答道。「因为凭着古老的图伊拉秘法，他们把自己身上最好的东西提炼出来，灌注进他们的造像里去，而这一来，他们自己往往就被掏空了德性。不过我要你想一想：他们最好的那部分得以长存，而旁人身上最好的那部分，却是在哪一处战场上、哪一张床垫上或哪一座绞架上被抹掉的。所以我今天下午一直在想——」
+「答案么，或许是『不会』，也未尝不是『会』，」弗蕾迪丝答道。「因为凭着古老的图伊拉秘法，他们把自己身上最好的东西提炼出来，灌注进他们的造像里去，而这一来，他们自己往往就被掏空了德性。不过我要你想一想：他们最好的那部分得以长存，而旁人身上最好的那部分，却是在哪一处战场上、哪一张床垫上或哪一座绞架上被抹掉的。所以我今天下午一直在想——」
 
 ===Original===
 “No, we will let that wait a bit, for I must turn this over in my mind,” said Manuel, “and my mature opinion about this matter must be expressed later.”
@@ -3435,9 +3447,10 @@ Said Manuel:
 “All, all, are put away in Death’s heaped storerooms, so safely put away that opulent Death may well grin scornfully at Life: for everything belongs to Death, and Life is only a mendicant scratching at his sores so long as Death permits it. No, Freydis, there can be no bribing Death! For what bribe anywhere has Life to offer which Death has not already lying disregarded in a thousand dusty coffers along with all that was worthiest in the old time?”
 
 ===Chinese===
+
 「论到美色，就是在那边亿兆煌煌的后妃之中，连海伦（Helen）的姿容也认不出来了。这里有的是漂亮女人，这里更坐着冠绝一切的弗蕾迪丝，所以我没什么好抱怨的。可那边有胸乳丰隆的塞弥拉弥斯（Semiramis），有美发如云的桂妮薇儿（Guenevere），有爱过基督的抹大拉的马利亚（Magdalene），有公牛那含笑的新娘欧罗巴（Europa），有莉莉丝（Lilith）——她炽热的一吻曾把撒旦烧得情热如焚——还有许许多多别的贵妇，正是凭着她们亲爱美貌的伟力，才锤炼出那些歌谣，教我们至今还记得往昔一切至可珍贵之物。
 
-「论到智慧，我们这里有精明的生意人，会把二加二加到一起；要把公道同不公道分开，也只消就地凑齐最近的十二个傻瓜列名陪审，便可立见分晓。我们这里有许多位黑尔马斯，正握着一管鹅毛，嘎嘎地大发睿智之论。可那边有加图（Cato）、涅斯托尔（Nestor）、梅林（Merlin）与苏格拉底（Socrates），那边阿伯拉尔（Abelard）与亚里士多德（Aristotle）同坐，七贤同大先知们商谈，那边还有往昔一切至可珍贵之物。
+「论到智慧，我们这里有精明的生意人，会把二加二加到一起；要把公道同不公道分开，也只消就地凑齐最近的十二个傻瓜列名陪审，便可立见分晓。我们这里有许多位黑尔马斯，正顶着一根鹅毛，嘎嘎地大发睿智之论。可那边有加图（Cato）、涅斯托尔（Nestor）、梅林（Merlin）与苏格拉底（Socrates），那边阿伯拉尔（Abelard）与亚里士多德（Aristotle）同坐，七贤同大先知们商谈，那边还有往昔一切至可珍贵之物。
 
 「一切，一切，都收进了死神堆叠的库房，收得那样稳妥，以致阔绰的死神尽可以冲着生命鄙夷地咧嘴一笑：因为万事万物都属于死神，而生命不过是个叫花子，趁死神容许，才抓挠着自己的疮疤。不，弗蕾迪丝，死神是贿赂不动的！生命还能拿出什么贿赂，是死神不曾早已同往昔一切至可珍贵之物一起、丢在他一千只积尘的钱柜里正无人理会地躺着的呢？」
 
@@ -4477,11 +4490,12 @@ Niafer now wept more and more broken-heartedly. And the big champion sat looking
 So in the Christmas holidays they bring a tall burly squinting gray-haired warrior to King Ferdinand, in a lemon grove behind the royal palace. Here the sainted King, duly equipped with his halo and his goose-feather, was used to perform the lesser miracles on Wednesdays and Saturdays.
 
 ===Chinese===
+
 妮亚菲尔这下越哭越伤心。这位魁伟的壮士坐在那里望着她，宽阔的肩膀松垮了下来。他恶狠狠地踢向那颗沉甸甸、绿莹莹的龙头——它还在他脚边淌着丑陋的血——可这全然无济于事。屠龙者败下阵来。对着这样的水势，他一筹莫展：他的决心被浸得潮软，他的独立精神被这场盐水的洪流冲刷净尽。他们还说，如今青春已逝，曼努埃尔大人开始思念清静与安逸的生活，那份俯首认命，比他自己肯承认的还要深几分。
 
 「那么，很好，」曼努埃尔隔了半晌说道，「咱们就渡过卢瓦河（Loir），骑马往南，去寻咱们那顶镶着红宝石的、见鬼的冠冕，寻你的仆人，再寻几座你的宫殿。」
 
-于是，圣诞假期里，他们把一个身材高大、筋骨粗壮、斜着眼睛、头发花白的武士领到费迪南德国王面前，地点在王宫后面的一座柠檬园里。这位成圣的国王装束一应俱全——头顶光环，手执鹅毛笔——惯于每逢星期三和星期六，在此施行些较小的奇迹。
+于是，圣诞假期里，他们把一个身材高大、筋骨粗壮、斜着眼睛、头发花白的武士领到费迪南德国王面前，地点在王宫后面的一座柠檬园里。这位成圣的国王装束一应俱全——头顶光环，帽缀鹅毛——惯于每逢星期三和星期六，在此施行些较小的奇迹。
 
 ===Original===
 The King was delighted by the change in Manuel’s looks, and said that experience and maturity were fine things to be suggested by the appearance of a nobleman in Manuel’s position. But, a pest! as for giving him any troops with which to conquer Poictesme, that was quite another matter. The King needed his own soldiers for his own ends, which necessitated the immediate capture of Cordova. Meanwhile here were the Prince de Gâtinais and the Marquess di Paz, who also had come with this insane request, the one for soldiers to help him against the Philistines, and the other against the Catalans.
@@ -4595,9 +4609,10 @@ It is not even possible, nowadays, to put warm interest in those once notable po
 Therefore it suffices to report that there was much killing and misery everywhere, and that in June, upon Corpus Christi day, the Conde de Tohil Vaca was taken, and murdered, with rather horrible jocosity which used unusually a heated poker, and Manuel’s forces were defeated and scattered.
 
 ===Chinese===
+
 时光把这些古老英雄事迹的意义洗刷净尽，正如颜色从轻薄的布匹上洗淡；所以编年史家们以不蘸墨的笔，挥手略过贝勒加德（Bellegarde）勇敢锡耶纳人与他们那绿色毒药的一段公案、略过当地那位对立教皇（Antipope）的种种行事，又吝惜纸张，不肯记下清瘦的托希尔·瓦卡那套奇妙的办法——他凭这办法在波伊捷斯向每一根烟囱征收一里弗尔（livre）的税款——凡此种种，都是明智之举。
 
-如今，就连对那些一度出名的陶罐，也没法再热心起来了——罐里烧滚着硫磺、油脂和生石灰，曾被倾下斯托里森德（Storisende）的城墙，害得曼努埃尔的部下好生难受。因为这场战争虽然极其英勇，形形色色的崇高道德原则全都招摇过市了一过，双方用的又都是最响亮的言辞，它却不知怎么，既没有促成人类的改造，也没有促成人类的毁灭：而在那场杀戮与全面的破坏告终之后，世界照旧往前走，同它在历次别的战争之后的走法大致不差——心里揣着个模糊的念头，觉得一大笔光阴与气力都投得不上算，又揣着个坚定的信念，觉得把这话说出口未免不体面。
+如今，就连对那些一度出名的陶罐，也没法再热心起来了——罐里烧滚着硫磺、油脂和生石灰，曾被倾下斯托里森德（Storisende）的城墙，害得曼努埃尔的部下好生难受。因为这场战争虽然极其英勇，形形色色的崇高道德原则全都招摇过市了一遍，双方用的又都是最响亮的言辞，它却不知怎么，既没有促成人类的改造，也没有促成人类的毁灭：而在那场杀戮与全面的破坏告终之后，世界照旧往前走，同它在历次别的战争之后的走法大致不差——心里揣着个模糊的念头，觉得一大笔光阴与气力都投得不上算，又揣着个坚定的信念，觉得把这话说出口未免不体面。
 
 因此，报告如下也就够了：到处都有大量的杀戮与苦难；到了六月，基督圣体节（Corpus Christi day）那一天，托希尔·瓦卡伯爵被俘，遇害身亡——那场杀戮带着相当可怕的谐谑，异乎寻常地动用了一根烧红的拨火棍；曼努埃尔的兵马也被击溃驱散。
 
@@ -5025,9 +5040,10 @@ Niafer grumbled, but obeyed. She presently lay in the golden bed of Freydis: the
 “But Freydis is so kind, my dear,” said Manuel, “and so fond of you!”
 
 ===Chinese===
+
 「话虽如此，妮亚菲尔，在你生养娃娃这桩微妙的事情上，我们方方面面对非利士人加以抚慰，实在是万分必要的。」
 
-妮亚菲尔嘟囔了几句，还是依了。不多时她便躺进了弗蕾迪丝那张金床：曼努埃尔随即循礼察看了妮亚菲尔身边那个微微起伏的小包袱里的内容：至于他自己有没有攀上这种场合照例要攀的情感高峰，那除曼努埃尔之外与谁都无关。无论如何，他开始用父亲们照例觉得这种大典所要求的腔调讲起话来。可是妮亚菲尔——她如今早就不浪漫了——只说，好在这一总算是过去了，真是谢天谢地，又说她指望他们这下能快些离开萨吉尔。
+妮亚菲尔嘟囔了几句，还是依了。不多时她便躺进了弗蕾迪丝那张金床：曼努埃尔随即循礼察看了妮亚菲尔身边那个微微起伏的小包袱里的内容：至于他自己有没有攀上这种场合照例要攀的情感高峰，那除曼努埃尔之外与谁都无关。无论如何，他开始用父亲们照例觉得这种大典所要求的腔调讲起话来。可是妮亚菲尔——她如今早就不浪漫了——只说，好在这一切总算是过去了，真是谢天谢地，又说她指望他们这下能快些离开萨吉尔。
 
 「可弗蕾迪丝这样厚道，亲爱的，」曼努埃尔说，「她又这样疼你！」
 
@@ -6081,9 +6097,10 @@ Said Manuel:
 “Of all my failures this is bitterest to bear, that out of so much grieving and aspiring I have gained no assured knowledge of the woman herself, but must perforce become lachrymose over such perished tinsels as her quivering red lips and shining hair! Of youth and love is there no more, then, to be won than virginal breasts and a small white belly yielded to the will of the lover, and brief drunkenness, and afterward such puzzled yearning as now dies into acquiescence, very much as the long low sobbing of that violin yonder dies into stillness now the song is done?”
 
 ===Chinese===
+
 曼努埃尔道：
 
-「是啊，可是小提琴那悠长的低泣，正像那个时节所孕育的朦胧思绪一般扰人——那个时节里，夏天还不曾从大地上消亡，只在夏天残破的圣祠间苍白地流连——它诉说着既有之事，也诉说着本可有而未有事。一种盲目的欲望，正是它，曾在温暖的月夜里，像热病似的在一个我记得的男孩血管里战栗，如今正徒劳地折磨着一个灰色的人，用无数旧日悲哀的灰色幽灵，用久已死灭的欢愉那细小而刺人的记忆。这样的渴念，于持重的、上了年纪的人滋生不出半点好处；可我的唇仍渴慕着一双唇，那唇的美好已不复存在于血肉之中；我渴求一段死去的时光连同它死去的炽热重新活转过来，好教年轻的曼努埃尔得以再爱一次。
+「是啊，可是小提琴那悠长的低泣，正像那个时节所孕育的朦胧思绪一般扰人——那个时节里，夏天还不曾从大地上消亡，只在夏天残破的圣祠间苍白地流连——它诉说着既有之事，也诉说着本可有而未有之事。一种盲目的欲望，正是它，曾在温暖的月夜里，像热病似的在一个我记得的男孩血管里战栗，如今正徒劳地折磨着一个灰色的人，用无数旧日悲哀的灰色幽灵，用久已死灭的欢愉那细小而刺人的记忆。这样的渴念，于持重的、上了年纪的人滋生不出半点好处；可我的唇仍渴慕着一双唇，那唇的美好已不复存在于血肉之中；我渴求一段死去的时光连同它死去的炽热重新活转过来，好教年轻的曼努埃尔得以再爱一次。
 
 「今夜此时，确凿无疑，在某处，当这音乐把犹疑而探询的手指按上早已愈合的创口时，有一个上了年纪的女人——她在一切方面都于我是陌生人——正同样这般徒劳地受着煎熬，她也在记起她半已忘却的事。『往昔我们本是一体，心贴着心地战栗，我们年轻的唇、连我们的灵魂也曾熔铸得不可分』——她此刻这样想着，如我这样想着——『生活竟任我们拿半吊子的营生瞎混，任凭两下割离的生命各自远远枯萎、终无所成——生活如此待人，可算得坦诚？』是啊，她今夜或许同我一样悲伤，这大有可能；可我不能断然确信这一点，因为年轻的爱里有一种光荣，炫目得叫恋爱的人看不清与他一同礼拜的伴侣；所以在那段我们一同侍奉爱神的亲爱时光里，我对她所知，并不比她对我所知更多。
 
@@ -6225,9 +6242,10 @@ Dom Manuel shook a gray head. “My children came from a source which is exhaust
 “﻿—Although I scarcely know how to begin, because I know that you will think this hard on you﻿—”
 
 ===Chinese===
+
 「我愿意尽力而为，因为没有一个将来做英格兰国王的儿子，你这儿确实不好看。可这种事情上，天底下这么多人，偏偏由我来帮你，我怎么帮得上呢？」
 
-「得了，曼努埃尔，得了三个孩子之后，你总该如何道哪些是必不可少的了吧！」
+「得了，曼努埃尔，得了三个孩子之后，你总该知道哪些是必不可少的了吧！」
 
 曼努埃尔大人摇了摇一头灰发。「我那些孩子，都出自一处业已枯竭的泉源。」
 
@@ -6545,7 +6563,8 @@ But tonight Dame Niafer was fretted, because the pastrycook was young Ruric’s 
 Then she told him all about her second waiting-woman, while Manuel said, “Yes,” and “I never heard the like,” and “You were perfectly right, my dear,” and so on, and all the while appeared to be thinking about something else in the back of his mind.
 
 ===Chinese===
-「说来容易——这可正是男人才说得出的话。哎呀，曼努埃尔，你总该如何道，这么一来，掌肉的厨子，还有管家，也都要跟着多讨，那就没完没了啦。」
+
+「说来容易——这可正是男人才说得出的话。哎呀，曼努埃尔，你总该知道，这么一来，掌肉的厨子，还有管家，也都要跟着多讨，那就没完没了啦。」
 
 「可是，亲爱的，那小子满口疯癫的渎神之言，还抡着一把大号角柄刀要割我的喉咙呢。」
 
@@ -7125,9 +7144,10 @@ Then the Count armed and departed from Storisende, riding on the black horse, in
 And thereafter Count Manuel was seen no more in Poictesme, nor did anyone ever know certainly whither he journeyed. There was a lad called Jurgen, the son of Coth of the Rocks, who came to Storisende in a frenzy of terror, very early the next morning, with a horrific tale of incredible events witnessed upon Upper Morven: but the child’s tale was not heeded, because everybody knew that Count Manuel was unconquerable, and﻿—having everything which men desire﻿—would never be leaving all these amenities of his own will, and certainly would never be taking part in any such dubious doings. Therefore little Jurgen was spanked, alike for staying out all night and for his wild lying: and they of Poictesme awaited the return of their great Dom Manuel; and not for a long while did they suspect that Manuel had departed homeward, after having succeeded in everything. Nor for a long while was the whole of little Jurgen’s story made public.
 
 ===Chinese===
+
 「慢着，恕我失礼，」曼努埃尔说，「不过在波伊捷斯，波伊捷斯伯爵在同行的任何人当中都走在头里。这话在你看来或许是件无关紧要的事，可如今我既承认我那些惯习的愚蠢、也同样承认它们的力量了，何况我平生一直走在头里。所以，朋友，你就骑马跟在我身后一点点，把这块裹尸布和这方面巾拿着，等我用得着它们。」
 
-于是伯爵披挂停当，骑上黑马，离开了斯托里森德：他身着镶珠嵌宝的盔甲，胸前擎着他的黑色盾牌，盾上錾着波伊捷斯的白银骏马和铭言『世界甘愿受欺』（Mundus vult decipi）。他身后，是骑白马的死神祖父，把伯爵的入殓衣裳打成整齐的一小包提着。他们朝着落日骑行，衬着那金黄的落日，两个人影都显出漆黑。
+于是伯爵披挂停当，骑上黑马，离开了斯托里森德：他身着镶珠嵌宝的盔甲，胸前擎着他的黑色盾牌，盾上錾着波伊捷斯的白银骏马和铭言「世界甘愿受欺」（Mundus vult decipi）。他身后，是骑白马的死神祖父，把伯爵的入殓衣裳打成整齐的一小包提着。他们朝着落日骑行，衬着那金黄的落日，两个人影都显出漆黑。
 
 从此以后，曼努埃尔伯爵再没有在波伊捷斯露过面，也不曾有人确切知道他去了哪里。有个名叫于尔根（Jurgen）的少年，是岩石的科斯（Coth of the Rocks）的儿子，第二天一大早惊骇若狂地跑到斯托里森德来，讲了一桩在上莫尔文（Upper Morven）亲眼所见的、骇人听闻的怪事：可是这孩子的话没有受到理会，因为人人都知道曼努埃尔伯爵是不可战胜的，而且——人所能欲望的他样样都有——绝不肯出于自愿撇下这一切清福，更绝不会去参与任何这样暧昧可疑的勾当。于是小于尔根挨了一顿打，既为着彻夜不归，也为着撒野谎：波伊捷斯的人们静候他们伟大的曼努埃尔大人归来；很久之后，他们才疑心到曼努埃尔原是在事事成功之后，动身回老家去了。也过了很久，小于尔根那故事的全貌才公之于世。
 
@@ -7183,9 +7203,10 @@ And Manuel sighed, almost as if in relief. “So this,” he said, “this is th
 “Certainly it is queer you should be saying that; for that, as everybody knows, was the favorite byword of your namesake the famous Count Manuel who is so newly dead in Poictesme yonder.﻿ ﻿… But what is that thing?”
 
 ===Chinese===
-「是了，是了，」死神祖父答道，一面缓缓地逐一解开欧布勒斯那群猪的拴绳。「是了，这的的确确是终结，因为你的一生正在那边逝去，只留待你那双老眼独自将最后一遍观看。至于我，在那儿除了寻常的水什么也看不见；我不明白，你在那幽暗的水潭里究竟看见了什么，值得你这样目不转睛。」
 
-「我不敢说确知，」曼努埃尔说，「只是此刻愈发朦朦胧胧了，我仿佛看见溺在那水里的，是我穿着另一副身躯——而非如今这副破败灰躯——时的全部情爱、欲望与奇遇。然而这是骗人的水：在那本该映出我这个老家伙残迹的地方，它显示出的，却是一个少年的脸，一个惯于追随自己的心思、自己的欲望的少年。」
+「是了，是了，」死神祖父答道，一面缓缓地逐一解开欧布勒斯那群猪的拴绳。「是了，这的的确确是终结，因为你的一生正在那边逝去，只留待你那双老眼独自作最后一回观看。至于我，在那儿除了寻常的水什么也看不见；我不明白，你在那幽暗的水潭里究竟看见了什么，值得你这样目不转睛。」
+
+「我不敢说确知，」曼努埃尔说，「只是此刻愈发朦朦胧胧了，我仿佛看见溺在那水里的，是我穿着另一副身躯——而非如今这副破败灰躯——时的全部情爱、欲望与奇遇。然而这是骗人的水：在那本该映出我这个老家伙残迹的地方，它显示出的，却是一个少年的脸，一个惯于追随自己的思考、自己的欲望的少年。」
 
 「你竟说出这样的话，实在古怪；因为尽人皆知，那正是与你同名的那位大名鼎鼎的曼努埃尔伯爵生前最爱的口头禅——他此刻才在波伊捷斯那边死去，新丧未久呢。……可那是件什么东西？」
 

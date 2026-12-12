@@ -8,11 +8,12 @@ The liner’s deck was a neat road, a disciplined promenade, and the seams of it
 A beneficence had come unexpectedly out of the blue, just as the apparitions of monsters had loomed beside the boat in the body of the sea, and as the hopeful lights of ships, in night watches, had declined into setting stars. But it had come. It enfolded them. They were in luck. Colet was tucked into a cabin, a luxurious place, not yet to be believed, but quite solid, for all that, and there he lay in the surrender of release, while yet his body was responsive to the soaring lightness of that boat. His body still had a ghostly apprehension of the swift lift and the descent. Couldn’t forget that. Never forget that; nor the swaying ridges of the great seas overshadowing them at dusk. Hale’s last words: “That’s all, Colet. Time to go.” And Wilson’s head at daybreak, watching; watching without a movement the march of the seas as if he knew all about them, but doubted the loyalty of their inferior nature. Nothing to do now but to snuff up the smell of cool linen again, and forget a book while listening to the soporific whirr of the electric fan. The surgeon would then come in, easy and bland.
 
 ===Chinese===
+
 班轮的甲板是一条整洁的路，一处规行矩步的散步场，刷洗过的木活的板缝伸展得又远又直，直得叫人难以相信，像平平淡淡的实情一样难以置信。甲板上还安着花园座椅。这层甲板的古怪之处，在于它过于结实、过于安稳。科利特只能把两只虚浮的脚扑塌扑塌地踩上去。在一块安稳的甲板上学走路，实在滑稽。那双脚还不晓得它是安稳的。
 
 「事务长，我动不了，」柯林斯（Collins）低声抱怨道，「我走不了路。」
 
-一份恩惠不期然从天而降，正如巨怪的幻影曾在海腹之中逼临小艇旁，正如夜更中有望的船火曾渐渐沉落成西沉的星。可它到底是来了。它把他们裹进怀里。他们交了好运。科利特被安顿进一间舱房，一处豪华所在，一时还叫人不敢相信，却又结结实实。他便躺在那里，在解脱之中彻底缴了械，而他的身体仍旧应和着那条小艇高扬的轻盈。他的身体还幽灵似的提防着那急骤的腾起与跌落。那是忘不掉的。永远忘不掉；也忘不掉黄昏时分覆在他们头顶的大海摇荡的峰脊。黑尔最后的话：「行了，科利特。该走了。」还有破晓时威尔逊的那颗头，望着；一动不动地望着海水的行军，仿佛他对海的底细一清二楚，却又拿不准它们那低劣的天性靠不靠得住。如今无事可做，只消重新去嗅凉爽被单的气息，一面听着电扇催眠的嗡鸣，一面把一本书读到忘却。随后船医就会进来，安闲而和悦。
+一份恩惠不期然从天而降，正如巨怪的幻影曾在海腹之中逼临小艇旁，正如夜更中有望的船火曾渐渐沉落成西沉的星。可它到底是来了。它把他们裹进怀里。他们交了好运。科利特被安顿进一间舱房，一处豪华所在，一时还叫人不敢相信，却又结结实实。他便躺在那里，在解脱之中彻底缴了械，而他的身体仍旧应和着那条小艇高扬的轻盈。他的身体还幽灵似的提防着那急骤的腾起与跌落。那是忘不掉的。永远忘不掉；也忘不掉黄昏时分覆在他们头顶的大海摇荡的峰脊。黑尔最后的话：「就这些了，科利特。该走了。」还有破晓时威尔逊的那颗头，望着；一动不动地望着海水的行军，仿佛他对海的底细一清二楚，却又拿不准它们那低劣的天性靠不靠得住。如今无事可做，只消重新去嗅凉爽被单的气息，一面听着电扇催眠的嗡鸣，一面把一本书读到忘却。随后船医就会进来，安闲而和悦。
 
 ===Original===
 “Morning, doctor. How’s the rest? How’s Lycett?”
@@ -194,7 +195,8 @@ The stranger swerved in his chair to inspect Colet. He frowned at him comically,
 “Well﻿ ﻿… I wonder whether we wouldn’t look twice at the scales, if we know what was in them? Though of all possible things the last I want is martyrdom. It’s too lonely.”
 
 ===Chinese===
-那生人在椅子里侧过身来打量科利特。他冲他滑稽地皱起眉头，而这番审视迎来的是一脸坦然的好兴致。这位生人比科利特大着几岁，面容刚硬却和善，一双眼睛此刻正善意地挪揄着他，唇上一撇小胡子，像是铁水浇铸出来的。他下巴上有道疤，科利特断定那多半是实打实挣来的。不过，那个下巴可不是轻易打得碎的。这个人也不是轻易折服得了的。
+
+那生人在椅子里侧过身来打量科利特。他冲他滑稽地皱起眉头，而这番审视迎来的是一脸坦然的好兴致。这位生人比科利特大着几岁，面容刚硬却和善，一双眼睛此刻正善意地揶揄着他，唇上一撇小胡子，像是铁水浇铸出来的。他下巴上有道疤，科利特断定那多半是实打实挣来的。不过，那个下巴可不是轻易打得碎的。这个人也不是轻易折服得了的。
 
 「我可不这么看。不过，要是你求的不多，也许你是对的。我找的是上秤用金衡计算的贵重金属；要是成色够，论吨算也行。找见的时候，我满怀爱意。找不见的时候，我一点儿也不快活。你那些玄想，就是搁上一顶殉道者的冠冕当砝码，也拨不动我的天平。」
 

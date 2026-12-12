@@ -82,7 +82,7 @@ Thus they came giggling through the night, and ran down the street of the villag
 In a brown mass thicker than young pigs are along the edge of a trough the trolls encumbered the floor of the pigeons' home. And time went over them as over all earthly things. And well they knew, though tiny was their intelligence, that by crossing the border of twilight they incurred the wasting of time; for nothing dwells by the brink of any danger and lives ignorant of its menace: as conies in rocky altitudes know the peril of the sheer cliff, so they that dwell near Earth's border knew well the danger of time. And yet they came. The wonder and lure of Earth had been overstrong for them. Does not many a young man squander youth as they squandered immortality?
 
 ===Chinese===
-巨怪们像一坨褐色的一团、比沿食槽挤作一排的小猪崽还要厚实，塞满了鸽子家园的地板。时间从它们身上越过，一如从一切人间之物身上越过。它们心里明白——纵然它们的智慧细小——只要越过暮色的边境，便会招致时光的消磨；因为没有任何生灵栖于某种危险的边缘却对其威胁懵然不知地活着：正如栖于高岩的兔儿知道悬崖绝壁之险，这些住在人间边境附近的，也深知时间之危。然而它们还是来了。人间的奇景与诱惑对它们而言太过强大。岂不见多少少年人挥霍青春，正如同它们挥霍了那不朽之身？
+巨怪们挤成褐色的一团，比沿食槽挤作一排的小猪崽还要厚实，塞满了鸽子家园的地板。时间从它们身上越过，一如从一切人间之物身上越过。它们心里明白——纵然它们的智慧细小——只要越过暮色的边境，便会招致时光的消磨；因为没有任何生灵栖于某种危险的边缘却对其威胁懵然不知地活着：正如栖于高岩的兔儿知道悬崖绝壁之险，这些住在人间边境附近的，也深知时间之危。然而它们还是来了。人间的奇景与诱惑对它们而言太过强大。岂不见多少少年人挥霍青春，正如同它们挥霍了那不朽之身？
 
 ===Original===
 And Lurulu showed them how to hold off time for a while, which otherwise would make them older and older each moment and whirl them on with Earth's restlessness all night long. Then he curled up his knees and shut his eyes and lay still. This, he told them, was sleep; and, cautioning them to continue to breathe, though being still in other respects, he then slept in earnest: and after some vain attempts the brown trolls did the same.

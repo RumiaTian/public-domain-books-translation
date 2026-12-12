@@ -124,7 +124,8 @@ We have imagined a case in which it would be our interest to raise false confide
 And you could deliver your messages, too. The enemy’s command might try to keep the contents of your Press from reaching his troops. But, thanks to the aeroplane, you can circularize the enemy’s troops almost as easily as traders can canvass custom at home. You can flood his front line with leaflets, speeches, promises, rumours, and caricatures. You can megaphone to it. Only in recent years has human ingenuity thought of converting the older and tamer form of political strife into the pandemonic “stunt” of a “whirlwind election.” Shall war not have her whirlwind canvasses no less renowned than those of peace? Some rather shamefaced passages of love there have been between us and the Rumour of Shakespeare, the person “painted full of tongues,” who “stuffs the ears of men with false reports,” to the advantage of her wooers. Why not espouse the good lady right out? Make an honest woman of her?
 
 ===Chinese===
-我们已经设想过一种情形：让敌人升起虚假的信心，或许还把他一记仓促的进攻诱到我们海岸上来，时机由我们自己挑。那时，倘若我们整个报界像一把提琴似的握在手里，随时可以接进任何曲调、再把它们放送出去，还有什么能拦住我们，不在一阵骤发的哀痛中，撒下一百句凄凉的、被迫吐出的招认：撑不住了，崩溃临头了，国家元首躲开自己的军队藏起来了，首相出逃了，海军军官吊上了桅桁（yardarm）的现代等价物，各位大臣与各位总司令（Commanders-in-Chief）正互相指着对方的脸挥拳？再举相反的情形：你打算在战场上以重兵强攻。这时，除火炮的预备弹幕之外，你还要加上一场断言与影射的弹幕——在「零时」（zero hour）之前无从驳斥——规模为前所未有：来自中立方面、煞有介事的证明，说敌军正被他们后方的政客出卖，说斑疹伤寒已在士兵们家中爆发，说他们的孩子正像苍蝇一样成片死去，说有些做母亲的，被饥馑与悲伤逼疯了，正在吃死人，指望以此哺养活着的。
+
+我们已经设想过一种情形：让敌人升起虚假的信心，或许还把他一记仓促的进攻诱到我们海岸上来，时机由我们自己挑。那时，倘若我们整个报界像一把提琴似的握在手里，随时可以接进任何曲调、再把它们放送出去，还有什么能拦住我们，不在一阵骤发的哀痛中，撒下一百句凄凉的、被迫吐出的招认：撑不住了，崩溃临头了，国家元首躲开自己的军队藏起来了，首相出逃了，海军军官吊上了桅桁（yardarm）的现代等价物，各位大臣与各位总司令（Commanders-in-Chief）正互相指着对方的脸挥拳？再举相反的情形：你打算在战场上以重兵强攻。这时，除火炮的预备弹幕之外，你还要加上一场断言与影射的弹幕——在「零时」（zero hour）之前无从驳斥——规模为前所未有：来自中立方面、煞有介事的证明，说敌军正被他们后方的政客出卖，说斑疹伤寒已在士兵们家中爆发，说他们的孩子正像苍蝇一样成片死去，说有些做母亲的，被饥馑与悲伤逼疯了，正在吃死人，指望以此哺养活着的。哦，你能说的可多着呢。
 
 而且，你的信也递得出去。敌人的统帅部可以设法不让你的报界内容传到他的部队耳中。但托飞机的福，你向敌军部队散发传单，几乎同商贩在国内兜揽生意一样容易。你可以用传单、演说、许诺、谣言与讽刺漫画灌满他的前线。你可以对它开动扩音器。也只是近年来，人类的机巧才想到，把政治争斗那种较古老、较温驯的形式，改造成「旋风式选举」这般群魔乱舞的「绝招」。难道战争就不配有她的旋风式拉票，名声不亚于和平时期的那些吗？我们与莎士比亚（Shakespeare）笔下的「传闻」（Rumour）——那位「周身画满舌头」、专「用虚假的报道塞满世人的耳朵」、好叫她的追求者得利的人物——之间，本已有过几段相当害臊的情缘。何不索性把这位好女士明媒正娶？替她正一正名分？
 
@@ -163,7 +164,8 @@ We must, to be on the conservative side, assume that the same phenomenon would a
  And with no language but a cry.
 
 ===Chinese===
-出于从保守处着想，我们必须假定：同一现象也会跟来看战后这样一番努力——把一部我们在不诚实的战争档上开过几年的报界，重新挂回和平的诚实之档。何况我们也并非全凭假定与推想。战争期间，宣传这门艺术充其量只是呱呱坠地。各种授意而发的带任务文章，军事的也罢，政治的也罢，几乎没有超出这新生方法的初啼（vagitus）——此刻它还是
+
+出于从保守处着想，我们必须假定：同一现象也会伴随着战后这样一番努力——把一部我们在不诚实的战争档上开过几年的报界，重新挂回和平的诚实之档。何况我们也并非全凭假定与推想。战争期间，宣传这门艺术充其量只是呱呱坠地。各种授意而发的带任务文章，军事的也罢，政治的也罢，几乎没有超出这新生方法的初啼（vagitus）——此刻它还是
 
 > 一个婴儿在夜里啼哭，
 > 除了啼哭，没有别的语言。

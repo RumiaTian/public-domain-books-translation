@@ -28,7 +28,7 @@ A woman’s voice replied, a voice he recognized. It belonged to Ethel Hazelton,
 “They searched the house and they discovered cook and Susan in their bedrooms, both tied up and gagged, but otherwise none the worse. They released them, of course, and then found that the house had been burgled.”
 “Burgled!” Cheyne ejaculated sharply. “Great Scott!” He was considerably startled and paused in some consternation, asking then if much stuff was missing.
 ===Chinese===
-“哦，切恩先生，恐怕我有个相当不妙的的消息要告诉您。您来电话后，我们就派詹姆斯（James）去了沃伦小筑。他发现切恩太太和阿加莎（Agatha）正站在门口台阶上想办法进门。她们按了半天铃，却没有人应。他也按了铃，后来总算找到一架梯子，从楼上一扇窗子爬了进去，替切恩太太和阿加莎开了门。我的话您听得清楚吗？”
+“哦，切恩先生，恐怕我有个相当不妙的消息要告诉您。您来电话后，我们就派詹姆斯（James）去了沃伦小筑。他发现切恩太太和阿加莎（Agatha）正站在门口台阶上想办法进门。她们按了半天铃，却没有人应。他也按了铃，后来总算找到一架梯子，从楼上一扇窗子爬了进去，替切恩太太和阿加莎开了门。我的话您听得清楚吗？”
 “清楚。请接着讲，哈泽尔顿小姐。”
 “他们搜了宅子，发现厨娘和苏珊（Susan）在卧室里，两个都被捆着堵着嘴，除此之外倒没什么伤。他们当然立刻解开了她们，这才发现宅子是遭了贼。”
 “遭了贼！”切恩厉声脱口喊道，“我的天哪！”他大吃一惊，怔了片刻，心里发慌，随后才问丢了多少东西。
@@ -133,6 +133,8 @@ Cheyne returned to the drawing room and told his news. “Nothing’s been taken
 切恩回到客厅，报了消息。“什么也没丢，”他宣称，“保险柜我查过了，东西都在。这屋里似乎也没缺什么。警士还问起您的首饰来着，妈妈。您看过它们是不是都在吗？”
 “我头一个念头就是这个，可它们都好好地在老地方。我收首饰的那口柜子肯定被人翻过，东西弄得底朝天，可什么也没少。”
 “真是稀奇，”切恩评论道。在他看来再明白不过：这伙神秘的贼追寻的是某份他们认定在他手里的文件，尽管他们凭什么以为他握着一份值钱的文件，他实在无从想象。可先搜他的口袋、再搜他的保险柜和宅子，明明白白指向这样一个结论。他不知道该不该把这个想法摆出来，随即决定，还是先听听旁人怎么说。
+
+“好了，妈妈，”他继续道，“已经过了您就寝的钟点，不过睡前我还是希望您把遭遇讲给我听。您知道，除了哈泽尔顿小姐在电话里提过的那些，详情我一点还没听过呢。”
 
 ===Original===
 Mrs. Cheyne answered with some eagerness, evidently anxious to relieve her mind by relating her experiences.

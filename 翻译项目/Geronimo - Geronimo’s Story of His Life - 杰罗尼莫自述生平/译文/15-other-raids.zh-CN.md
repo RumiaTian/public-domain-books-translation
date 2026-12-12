@@ -82,7 +82,7 @@ In none of the above-named instances were the bodies of the victims mutilated. H
 In 1884 two cowboys in the employment of the Sansimone Cattle Company were camped at Willow Springs, eighteen miles southwest of Skeleton Canyon, and not far from Old Mexico. Just at sundown their camp was surrounded by Apaches in war paint, who said that they had been at war with the Mexicans and wished to return to the United States. There were about seventy-five Indians in the whole tribe, the squaws and children coming up later. They had with them about one hundred and fifty Mexican horses. The Indians took possession of the camp and remained for about ten days, getting their supplies of meat by killing cattle of the company.
 
 ===Chinese===
-1884 年，受雇于桑西蒙畜牧公司的两名牧牛人在柳泉扎营，那里在骷髅峡谷西南十八英里处，离老墨西哥不远。日落时分，一群涂着战彩的阿帕奇人包围了他们的营地，说自己刚同墨西哥人打过仗，想返回美国。全族约七十五个印第安人，妇人和孩子随后赶到。他们带着约一百五十匹墨西哥马。印第安人占据了营地，盘桓了约十天，宰杀公司的牛充作肉食。
+1884 年，受雇于桑西蒙养牛公司的两名牧牛人在柳泉扎营，那里在骷髅峡谷西南十八英里处，离老墨西哥不远。日落时分，一群涂着战彩的阿帕奇人包围了他们的营地，说自己刚同墨西哥人打过仗，想返回美国。全族约七十五个印第安人，妇人和孩子随后赶到。他们带着约一百五十匹墨西哥马。印第安人占据了营地，盘桓了约十天，宰杀公司的牛充作肉食。
 
 ===Original===
 With this band of Indians was a white boy about fourteen years old, who had evidently been with them from infancy, for he could not speak a word of English, and did not understand much Spanish, but spoke the Apache language readily.

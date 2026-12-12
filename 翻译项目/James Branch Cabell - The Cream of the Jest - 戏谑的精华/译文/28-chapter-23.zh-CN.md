@@ -16,10 +16,6 @@ But most books﻿—even Felix Kennaston’s own little books﻿—did not seem 
 
 然而如今，大多数书——连费利克斯·肯纳斯顿自己的那几本小书也不例外——似乎都算不得如何沉重的要事了。一上床，攥紧那块闪着微光的碎金属，曾经发生过的一切的真实历史，才是肯纳斯顿的藏书室。从哪一卷里读、又读其中的哪一页，由不得他挑选；做主的，看来是偶然；只是那偶然翻开的一页，毫无翳障地摊在他眼前，他看得清清楚楚，那份清明，是他这一代的其他人所无缘享有的。
 
----
-
-			
-
 ===Original===
 
 Kennaston stood by the couch of Tiberius Caesar as he lay ill at Capreae. Beside him hung a memorable painting, by Parrhasius, which represented the virgin Atalanta in the act of according very curious assuagements to her lover’s ardor. Charicles, a Greek physician, was telling the Emperor of a new religious sect that had arisen in Judea, and of the persecutions these disciples of Christus were enduring. Old Caesar listened, made grave clucking noises of disapproval.
@@ -30,7 +26,7 @@ So he ran on, devising the reception of Christ into the Roman pantheon, as a min
 
 ===Chinese===
 
-肯纳斯顿立在提比略·凯撒（Tiberius Caesar）的卧榻之侧，其时皇帝卧病于卡普里岛（Capreae）。榻畔挂着一幅帕拉西乌斯（Parrhasius）的名画，画的是贞女阿塔兰忒（Atalanta），正以种种极其新奇的宽解，慰帖她情郎的炽情。希腊医生查里克勒斯（Charicles）正向皇帝讲起犹太地（Judea）新兴的一门教派，讲起这些基督（Christus）的门徒们正遭受的种种迫害。老凯撒一面听，一面发出不以为然的、庄重的啧啧声。
+肯纳斯顿立在提比略·凯撒（Tiberius Caesar）的卧榻之侧，其时皇帝卧病于卡普雷埃（Capreae）。榻畔挂着一幅帕拉西乌斯（Parrhasius）的名画，画的是贞女阿塔兰忒（Atalanta），正以种种极其新奇的宽解，慰帖她情郎的炽情。希腊医生查里克勒斯（Charicles）正向皇帝讲起犹太地（Judea）新兴的一门教派，讲起这些基督（Christus）的门徒们正遭受的种种迫害。老凯撒一面听，一面发出不以为然的、庄重的啧啧声。
 
 「恰恰相反，这是一门应当加以扶植的宗教。那人宣讲的是和平。这是我先父生前力争的，是我一生力争的，也是我的后继者所必须力争的。唯有和平能保全罗马：帝国太大了，像一只吹得太大太薄的气泡，头一次震动便会把它震成一汪皂沫。彼拉多把那人钉上十字架，做得好，不然我们便无法把他造成一位神；但对这些基督信众的迫害必须停止。这位拿撒勒人宣讲的，正是我一向宣讲的教义。我要为他建一座神庙。关于他的传闻确实缺些新意：这位由凡间女子所生的神，无非是狄俄尼索斯（Dionysos）、密特拉（Mithra）与赫拉克勒斯（Hercules）的旧日传说，稍稍拉扯改装了一番；乔达摩（Gautama）也曾在旷野中受试探；普罗米修斯（Prometheus）久已在神怒之下充当人类的替罪羊；而对波吕克斯（Pollux）与卡斯托耳（Castor）的崇拜、对阿多尼斯（Adonis）的崇拜，早把这些死而复生的故事弄得陈烂了。总而言之，查里克勒斯，你带给我的是一堆艺术性糟糕透顶的旧故事杂拌儿；可平民百姓偏喜欢旧故事，他们最爱听人讲自己早已听过的事物。我必定要给基督建一座神庙。」
 
@@ -47,10 +43,6 @@ So Charicles mingled poison in Caesar’s drink, that Caesar might die, and craz
 而查里克勒斯听得毛骨悚然，因为他暗地里是个基督徒，深知殉道者的血乃是教会的种子。他预见到，若没有一番有益的挫抑，对基督的崇拜至多不过是一季的社交风尚，恰如库柏勒（Cybele）之祭与埃拉伽巴路斯（Heliogabalus）之祭，各在不同的年份里风行过一时；此后便要衰微下去，恰恰如那些崇拜一般，沦为惹人耸肩的老古董。再说，岂不是写着，唯有为义受逼迫的人有福了？——可不是么，殉道是通往天国的唯一稳当的路；而一门被权势者眷顾扶持的宗教，明摆着，是生不出殉道者的。
 
 于是查里克勒斯往凯撒的饮剂里和入了毒，好教凯撒死去，疯癫的卡里古拉（Caligula）继位，将所有基督徒尽付刀剑。而青年盖乌斯·凯撒·卡里古拉——军营之子、众军之父、诸神所钟——头一个杀掉的，便是查里克勒斯。
-
----
-
-			
 
 ===Original===
 

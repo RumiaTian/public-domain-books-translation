@@ -30,9 +30,8 @@ Well Hall,
 谨献者
 
 E. 内斯比特
-于威尔庄园，
 
-肯特郡埃尔塔姆，1910 年。
+肯特郡埃尔塔姆威尔庄园，1910 年。
 
 ## I The Beginning / 起点
 
@@ -68,7 +67,7 @@ That was one of her charming ideas﻿—that wet days should not be made worse b
 ===Chinese===
 之后海伦说：「这是我弟弟菲利普。」那男人越过海伦和他握了手——又一件菲利普知道不合规矩的事——还说：「希望我们能成为最好的朋友。」皮普（Pip）说了声「你好」，因为礼貌上就该这么说。可他心里说的是：「我才不要和*你*做朋友。」
 
-然后那男人戴上帽子走了，菲利普和姐姐回了家。她看上去有些说不出的不一样。他被打发上床的时间比平时早了一点，却久久睡不着，因为他听见前门的门铃响，随后是一个男人的声音和海伦的声音，在他卧室楼下的小客厅里响个不停。他终于睡着了，早上醒来时天正下着雨，天色灰蒙蒙的，凄凄惨惨。他丢了领扣，套长袜时撕开了一道口子，手指让门夹了一下，又把漱口杯掉在地上——杯里还盛着水——杯子摔碎了，水流进了靴子里。你知道的，有些早晨事情就是这样接二连三地出。这天早晨正是如此。
+然后那男人脱帽致意，转身走了，菲利普和姐姐回了家。她看上去有些说不出的不一样。他被打发上床的时间比平时早了一点，却久久睡不着，因为他听见前门的门铃响，随后是一个男人的声音和海伦的声音，在他卧室楼下的小客厅里响个不停。他终于睡着了，早上醒来时天正下着雨，天色灰蒙蒙的，凄凄惨惨。他丢了领扣，套长袜时撕开了一道口子，手指让门夹了一下，又把漱口杯掉在地上——杯里还盛着水——杯子摔碎了，水流进了靴子里。你知道的，有些早晨事情就是这样接二连三地出。这天早晨正是如此。
 
 然后他下楼吃早饭，早饭的味道不像平常那么好。他当然迟到了。培根上的油都等得发灰了——海伦用她那快活的嗓音这么说，那嗓音一向说的都是他最爱听的话。可菲利普没有笑。这看上去不是个适合微笑的早晨，灰色的雨点正敲打着窗子。
 
@@ -749,7 +748,7 @@ His idea of persecution was derived from books. He thought it to be something va
 “May I sit down?” said Philip suddenly, and the soldiers made room for him on the bench.
 
 ===Chinese===
-「我宁可被法办，也不肯再下去爬那道梯子。」他说。「我想，被法办不会太难受吧——我是说法办这件事？」
+「我宁可受迫害，也不肯再下去爬那道梯子。」他说。「我想，受迫害不会太难受吧——我是说受迫害这件事？」
 
 他对受迫害的想象全是从书本里来的。他想那是某种模模糊糊不痛快的事，化个装就能逃掉——又冒险，又回回成功。
 
@@ -1382,7 +1381,7 @@ When the gaoler had shut the door and gone away the tall figure took off its mas
 
 「我们太高兴了，」露西说，「因为您可以告诉我们——」
 
-「我不回答问题，」诺亚先生说着，端端正正地在黄垫子上坐下，「不过我可以主动告诉你们一点事。我们不知道你们是谁。但我自己认为，你们可能就是那位解救者。
+「我不回答问题，」诺亚先生说着，端端正正地在黄垫子上坐下，「不过我可以主动告诉你们一点事。我们不知道你们是谁。但我自己认为，你们可能就是那位解救者。」
 
 ===Original===
 “Both of us,” said Philip jealously.
@@ -2213,7 +2212,7 @@ He drew a long breath, trying to draw courage in with it, threw back his shoulde
 He put all the food on a silver tray and carried it out on to the terrace, which lies between the two wings at the back of the house. Then he went back for milk, but there was none to be seen so he got a white jug full of water. The spoons he couldn’t find, but he found a carving-fork and a fish-slice. Did you ever try to eat cherry pie with a fish-slice?
 
 ===Chinese===
-他深深吸了口气，想连勇气一起吸进来，肩膀比先前更像个军人地向后一甩，从后门 march 进去，径直奔向食品间。然后他拿了自己认为早饭该吃的东西。他是这么认为的：
+他深深吸了口气，想连勇气一起吸进来，肩膀比先前更像个军人地向后一甩，从后门大步迈了进去，径直奔向食品间。然后他拿了自己认为早饭该吃的东西。他是这么认为的：
 
 - 1 个樱桃派，
 - 2 杯杯装蛋奶冻，
@@ -2270,6 +2269,8 @@ He could not hear exactly what they were saying, but he caught the words: “No.
 
 「这么说，不是所有人都消失了。」他说着，抓起托盘端了进去，把它藏到配膳室的架子底下。他不知道来的是什么人，小心总没大错。然后他出去，把自己缩在红砖扶壁的影子里，听见他们的声音越来越近。他们七嘴八舌一齐说个不停，那副急切起劲的样子，让你断定出了什么不寻常的事。
 
+他们说的确切听不清，但他捕到了这几个词：「不行。」
+
 ===Original===
 “Of course I’ve asked.”
 
@@ -2284,8 +2285,6 @@ He could not hear exactly what they were saying, but he caught the words: “No.
 Then everyone began speaking all at once, and you could not hear anything that anybody said. Philip was too busy keeping behind the buttress to see who they were who were talking. He was glad *something* had happened.
 
 ===Chinese===
-他们说的确切听不清，但他捕到了这几个词：「不行。」
-
 「我当然问过了。」
 
 「警察。」
@@ -2294,7 +2293,9 @@ Then everyone began speaking all at once, and you could not hear anything that a
 
 「是的，当然。」
 
-「最好弄确实了。」接着大家又同时说起话来，谁说了什么一句也听不清。菲利普忙着躲在扶壁后面，没看清说话的都是谁。他很高兴，总算*出了点事*。
+「最好弄确实了。」
+
+接着大家又同时说起话来，谁说了什么一句也听不清。菲利普忙着躲在扶壁后面，没看清说话的都是谁。他很高兴，总算*出了点事*。
 
 ===Original===
 “Now I shall have something to think about besides the nurse and my beautiful city that she has pulled down.”
@@ -2414,7 +2415,7 @@ Philip thought it best not to let anyone hear him breathe. By this means he hear
 ===Chinese===
 > 「露西小姐失踪。请即刻回家。
 
-> 「菲尔金斯。
+> 「菲尔金斯。」
 
 「我不明白你干吗署名菲尔金斯。你不过是个保姆——主人一家不在时，宅子里当家的可是我，我姓博布森。」厨娘说。
 
@@ -2957,7 +2958,7 @@ The loneliness of the place grew more and more unpleasing to Philip. But he went
 
 不过他看见前方矗立着一座粗粝的大建筑，挺像巨石阵（Stonehenge）的。
 
-「真希望我进的是另一座城，城里有人，有士兵，有灵狗，还有椰子。」他暗自想道，「这地方一个人也没有，连露西都不在。」
+「真希望我进的是另一座城，城里有人，有士兵，有灵缇犬，还有椰子。」他暗自想道，「这地方一个人也没有，连露西都不在。」
 
 这地方越来越冷清，越来越让菲利普喜欢不起来。可他还是继续走。往前走总比走回头路讲得通些。
 
@@ -3719,13 +3720,13 @@ When he came to himself again, Mr. Noah was giving him something nasty to drink
 “You did indeed,” said Mr. Noah; “however you may succeed with the other deeds, you are the hero of this one. And now, if you feel well enough, prepare to receive the reward of Valour and Chivalry.”
 
 ===Chinese===
+---
+
 等他再醒过来，诺亚先生正用一只药剂杯喂他喝一种难喝的东西，佩林先生在给他拍背，所有人都在疯了一样地欢呼，放的焰火比先前更多。他身边卧着那条龙，已没了气息，一动不动。
 
 「哦！」菲利普说，「我真的办到了？」
 
 「你确实办到了，」诺亚先生说，「后面几项功绩成与不成另说，这一项的英雄是你。现在，你要是觉得撑得住，就准备领受勇武与骑士精神的犒赏吧。」
-
-「哦！」菲利普说，眼睛一亮，「我还不知道有犒赏呢。」
 
 ===Original===
 “Oh!” said Philip, brightening, “I didn’t know there was to be a reward.”
@@ -3737,13 +3738,13 @@ Philip became aware that a figure in a white veil was standing quite near him; r
 “The Princess is yours,” said Mr. Noah, with generous affability.
 
 ===Chinese===
+「哦！」菲利普说，眼睛一亮，「我还不知道有犒赏呢。」
+
 「不过是惯例的那份，」诺亚先生说，「你知道的，公主。」
 
 菲利普这才发觉，一个罩着白面纱的身影就站在离他很近的地方；她脚边散着一截截砍断的绳子。
 
 「这位公主归你了。」诺亚先生说，一副慨然大方的和气模样。
-
-「可我不要她，」菲利普说，又想了想，补上一句，「谢谢。」
 
 ===Original===
 “But I don’t want her,” said Philip, adding by an afterthought, “thank you.”
@@ -3755,13 +3756,13 @@ Philip became aware that a figure in a white veil was standing quite near him; r
 “That’s not my affair,” said Mr. Noah. “Perhaps you might arrange to board her out while you’re doing your deeds. But at present she is waiting for you to take her by the hand and raise her veil.”
 
 ===Chinese===
+「可我不要她，」菲利普说，又想了想，补上一句，「谢谢。」
+
 「那你早该想到这一层，」诺亚先生说，「你不能立了功就躲犒赏，这可不成体统。带上她。她是你的了。」
 
 「谁想要谁拿去好了，」菲利普绝望地说，「她要是我的，我总可以把她送人吧？您自己也看得出来，我还有那么多功绩要办，哪有工夫伺候公主。」
 
 「那可不归我管，」诺亚先生说，「要不你办事期间，把她寄养在别人家也行。可眼下她正等着你牵她的手，掀起她的面纱呢。」
-
-「非得这样吗？」菲利普苦着脸说，「好吧，豁出去了。」
 
 ===Original===
 “Must I?” said Philip miserably. “Well, here goes.”
@@ -3771,6 +3772,8 @@ He took a small cold hand in one of his and with the other lifted, very gingerly
 “Why!” cried Philip, between relief and disgust, “it’s only Lucy!”
 
 ===Chinese===
+「非得这样吗？」菲利普苦着脸说，「好吧，豁出去了。」
+
 他一只手握住一只小小的冰凉的手，另一只手小心翼翼地掀起面纱的一角。公主的另一只手把面纱整个拉开——屠龙者和公主面对面了。
 
 「咦！」菲利普喊道，一半是如释重负，一半是大失所望，「不就是露西嘛！」
@@ -4134,11 +4137,11 @@ They turned to meet the calm gaze of Double-six.
 
 两人回头，迎上双六沉静的目光。
 
-「爵士，小姐，早餐要是用完了，」他说，「诺亚先生乐意在办公室见您。」
+「菲利普爵士，早餐要是用完了，」他说，「诺亚先生乐意在办公室见您。」
 
 「我也去吗？」露西抢在菲利普前头问，菲利普正要说：「我猜只有我？」
 
-「您要是愿意，也可以同来，小姐。」双六僵硬地鞠了一躬说。
+「您要是愿意，也可以同来，殿下。」双六僵硬地鞠了一躬说。
 
 ===Original===
 They found Mr. Noah very busy in a little room littered with papers; he was sitting at a table writing.
@@ -4284,7 +4287,7 @@ The floor of the room was covered by the carpet. It was loosely but difficultly 
 Philip sat down in the dark archway and gazed helplessly at the twisted strands of the carpet. After a moment of hesitation Lucy sat down too, clasped her arms round her knees, and she also gazed at the carpet. They had all the appearance of shipwrecked mariners looking out over a great sea and longing for a sail.
 
 ===Chinese===
-「好了，」诺亚先生说，「我就把你们交给它了。膳宿会在临时王宫（Provisional Palace）供应，就是你们昨晚睡的地方。全体公民一经请求，都有义务协助。晚饭一点开。上——早安！」
+「好了，」诺亚先生说，「我就把你们交给它了。膳宿会在临时王宫（Provisional Palace）供应，就是你们昨晚睡的地方。全体公民一经请求，都有义务协助。午饭一点开。*早*安！」
 
 菲利普在幽暗的拱道口坐下，一筹莫展地瞪着地毯上绞缠的绳股。露西迟疑了片刻，也坐下了，双臂抱着膝盖，同样瞪着那块地毯。两人那副样子，活像失事船只上的水手眺望着茫茫大海，盼着一点帆影。
 
@@ -4400,7 +4403,7 @@ But Lucy replied:
 “I shan’t then,” said Philip. But in the end he had to﻿—politely also.
 
 ===Chinese===
-他试了。他走回去，看着地毯那粗大的缆绳般的绳股。绳股望不到头，差事也寻不着个开头。露西就那么坐在那儿，像一朵白蜀葵。时间往前走，走着走着，就火烧眉毛地走到了晚饭点儿。
+他试了。他走回去，看着地毯那粗大的缆绳般的绳股。绳股望不到头，差事也寻不着个开头。露西就那么坐在那儿，像一朵白蜀葵。时间往前走，走着走着，就火烧眉毛地走到了午饭点儿。
 
 于是他回到露西跟前，说：
 
@@ -4504,7 +4507,7 @@ The news of Philip’s success spread like wildfire through the city, and the cr
 “Yes, indeed,” said Mr. Noah enthusiastically. “I must make him a baronet now. His title will grow grander with each deed. There’s an old prophecy that the person who finds out how to unravel the carpet must be the first to dance in the Hall of Public Amusements.
 
 ===Chinese===
-「可不是嘛，」诺亚先生兴冲冲地说，「如今我又得封他做从男爵了。他的头衔会随着一件件功绩越来越威风。有一条老预言说：找出拆开地毯法子的人，必须是头一个在公共娱乐厅里跳舞的人。
+「可不是嘛，」诺亚先生兴冲冲地说，「如今我又得封他做从男爵了。他的头衔会随着一件件功绩越来越威风。有一条老预言说：找出拆开地毯法子的人，必须是头一个在公共娱乐厅里跳舞的人。」
 
 ===Original===
 > “The clever one, the noble one,
@@ -5537,7 +5540,7 @@ You know when people are making the animals for Noah’s arks they make the big 
 ===Chinese===
 「为吃食而杀的就不会。用心如何，天差地别。我们放倒布拉格雷威的时候，我心里定的是葡萄干蛋糕的心思；那只平库格，我给它定的是黄油面包的心思；那几只格雷比斯特，我打算做成大米布丁、糖渍西梅、太妃糖、冰激凌，还有各种零七八碎。所以等我们切开它们，它们*当然*就是我定的那样。」
 
-「我明白了。」菲利普骑着骆驼一路小跑。「我说，」他又开口，「你介意我问一句吧——你们这儿怎么全是孩子？」
+「我明白了。」菲利普骑着骆驼一路小跑。「我说，」他又开口，「你不介意我问一句吧——你们这儿怎么全是孩子？」
 
 「这个嘛，」至高岛主说，「那属于古代史了，所以我想多半不是真的。不过据说，当初政府要保证我们永远做*快乐的*、温柔的岛民队伍，就认定唯一的办法是让我们当孩子。我们过得确实痛快极了。我们自己打猎、自己做饭、自己洗盘子刷家什，重活儿全交给 M.A. 们（文学硕士）。他们是在学院里让算术、历史那些东西折磨得太狠的人，只想休个假。所以他们上这儿来替我们干活；我们谁要是真想学点什么，M.A. 们也随叫随到。教什么都让他们高兴，可怜的家伙们。他们住在那些小屋里。等着轮班的名单总排得老长。哦对，他们跟我们一样穿海藻衣裳。他们星期二、星期四、星期六出猎。他们猎大猎物：凶猛的龙涎香兽（ambergris）——灰身子黄肚皮——还有大号的格雷比斯特。现在咱们一到家就开饭，吃完就得谈谈『那个』了。」
 
@@ -5838,7 +5841,7 @@ A great festival was held, speeches were made, and everyone who had lent a hand 
  还要祝福那双手，
  
 
- 为咱造出彩舟一座。
+ 为咱造出彩舟一座。」
 
 ===Original===
 There were three hundred and seventeen more lines, very much like these, and everyone said it was wonderful, and the laureate was a genius, and how did he do it, and what brains, eh? and things like that.
@@ -5848,7 +5851,7 @@ And Philip and Lucy had crowns too. The Lord High Islander made a vote of thanks
 ===Chinese===
 这样的诗还有三百一十七行，全都和这几句大同小异。人人说好极了，说桂冠诗人是天才，说他是怎么想出来的，多聪明的脑子啊，嗯？诸如此类。
 
-菲利普和露西也得了冠冕。至高岛主向菲利普当场提议致谢，菲利普谦虚地回答说，这实在没什么，谁都能做到。一种欢欣的情绪在人群中弥漫开来，人人都笑着和别人握手，连 M.A. 们也说起了文质彬彬的老笑话，互相捶背，互称『老伙计』——平常日子里他们可全不是这做派。整座城堡挂满了粉绿两色海藻编的花彩，跟人们戴的花冠一个样，整个场面是你能想象的最欢畅、最快活的样子。
+菲利普和露西也得了冠冕。至高岛主向菲利普当场提议致谢，菲利普谦虚地回答说，这实在没什么，谁都能做到。一种欢欣的情绪在人群中弥漫开来，人人都笑着和别人握手，连 M.A. 们也说起了文质彬彬的老笑话，互相捶背，互称「老伙计」——平常日子里他们可全不是这做派。整座城堡挂满了粉绿两色海藻编的花彩，跟人们戴的花冠一个样，整个场面是你能想象的最欢畅、最快活的样子。
 
 ===Original===
 And then the dreadful thing happened.
@@ -6218,6 +6221,8 @@ I am sorry to say that the Pretenderette dropped the wicker cage containing the 
 “Ah!” said the Pretenderette with satisfaction, “he won’t do any more pecking for some time to come.” And the wide Hippogriff wings swept on over the wide sea.
 
 ===Chinese===
+---
+
 我很遗憾地告诉你们，女僭王把装着鹦鹉的柳条笼子扔进了大海——那是不可饶恕的残忍与报复；说是不可饶恕——除非你念着她实在不懂一点好歹。骏鹰的白翅膀一路扫过天空；菲利普此时横躺在女僭王的膝盖上（对任何男孩来说这都是最不体面的姿势，我盼着你们谁也别落到这步田地），眼见笼子砸进水里，他尖叫起来，喊道：「哦，波莉！」
 
 「没事儿，」鹦鹉答道，「把你的喙昂起来！」
@@ -6278,7 +6283,7 @@ And that was how the parrot got free from the cage and went back to the shore to
 
 「多谢你，鸟兄弟。」它们齐声道，随即振翅疾飞，直奔鸟蛤滩去了。
 
-鹦鹉就是这样逃出笼子，回到岸上，去和布拉格雷维（blugraiwee）谈了那一小番话——就是我上一章跟你们讲过的那番。
+鹦鹉就是这样逃出笼子，回到岸上，去和布拉格雷威（blugraiwee）谈了那一小番话——就是我上一章跟你们讲过的那番。
 
 ===Original===
 ---
@@ -6294,6 +6299,8 @@ The ark was really very pleasant by daylight with the sun shining in at its wind
 “Oh, anybody can steer then,” said Billy; “you if you like.” So it was Lucy who steered the ark into harbour, under Mr. Noah’s directions. Arks are very easy to steer if you only know the way. Of course arks are not like other vessels; they require neither sails nor steam engines, nor oars to make them move. The very arkishness of the ark makes it move just as the steersman wishes. He only has to say “Port,” “Starboard,” “Right ahead,” “Slow” and so on, and the ark (unlike many people I know) immediately does as it is told. So steering was easy and pleasant; one just had to keep the ark’s nose towards the distant domes and pinnacles of a town that shone and glittered on the shore a few miles away. And the town grew nearer and nearer, and the black streak that was the people of the town began to show white dots that were the people’s faces. And then the ark was moored against a quay side, and a friendly populace cheered as Mr. Noah stepped on to firm land, to be welcomed by the governor of the town and a choice selection of eminent citizens.
 
 ===Chinese===
+---
+
 白天里，方舟实在很惬意，阳光从窗口照进来。当然，外面也是艳阳高照，米字旗在风里欢快地飘扬。早饭摆在方舟末端的露台上——你知道的——就是船头那块翘起来的地方。这顿早饭相当丰盛，海面也十分平静——是一片完美无瑕的海。这倒是件幸事，因为除了海什么都没有。方舟四面全是海，一点儿陆地也没有。
 
 「光秃秃全是海，我们到底怎么认路啊？」露西问至高岛主。
@@ -6440,6 +6447,8 @@ We now come back by way of the stars to Philip wrong way up in the clutches of t
 
 「哦，你要是开头问起『有什么用』来，我们就哪儿也到不了啦。」诺亚先生说，「再说，你说的话里一多半都是问句。」
 
+---
+
 很抱歉，这一章被一行行的星号3切成了碎块。可当你不得不讲述许多同时发生的事情时，星号实在难以避免。正因为如此，能让你的人马始终待在一起，那就再好不过了。我让我笔下的这伙人分散了，结果菲利普、鹦鹉和其余同伴同一时间正经历着三茬冒险。这可把我累坏了，星号也全由此而来。还望诸位海涵。闲话少叙。
 
 现在我们借着星号回到菲利普身边——他还头朝下地攥在女僭王的魔掌里。她曾对着骏鹰的耳朵念了那个魔法字眼，却没有附加任何具体指令。所以，至于飞去哪儿，骏鹰完全自己说了算。它在空中、天际间盘旋三圈，一甩白色鬃毛，径直朝那座不许去的岛（the Island-where-you-mayn’t-go）飞去。女僭王并不知道那是不许去的岛，等飞近了，她清清楚楚望见那彩虹色的沙滩、棕榈和瀑布、清凉的绿树丛、五彩缤纷的花朵和金光灿灿的果实，便觉得在那儿落落脚歇一会儿倒也不坏。因为连最讨人嫌的人也有累的时候，女僭王这一天也着实辛苦。于是她一点也没想勒住骏鹰或改变航向。骏鹰悬停在离岛上最美的林间草地只有几寸高的地方，她粗暴地把菲利普从膝头一掀，他扑通一声摔在地上，缩成了一团。我们的主人公当机立断——他要是到现在还算不上英雄，那就永远当不上了——一骨碌爬起来，一头扎进了灌木丛。哪怕是兔子，也窜不了这么快、这么急。
@@ -6494,13 +6503,13 @@ As he went towards the boathouse he grew happier and happier, recognising, one a
 “How pretty it is; I wish Helen was here,” he said; “she helped to make it. I should never have thought of it without her. She ought to be here,” he said. With that he felt very lonely, all of a sudden, and very sad. And as he went on, wondering whether in all this magic world there might not somehow be some magic strong enough to bring Helen there to see the island that was their very own, and to give her consent to his bringing Lucy to it, he turned a corner in the woodland path, and walked straight into the arms of﻿—Helen.
 
 ===Chinese===
-「这是我们完完全全自己的岛。」他说。一种回家般的美妙感觉涌遍全身，暖洋洋、喜滋滋。「我们说过，别人谁也不许来！所以女僭王才落不了地，所以大家才管它叫不许去的岛。我去找那棵小圆面包树，弄点吃的，然后到船屋去，把「闪电自由号」（the Lightning Loose）开出来，回去接露西。我真希望能把她带到这儿来。不过当然啦，不问过海伦，我可不能这么做。」
+「这是我们完完全全自己的岛。」他说。一种回家般的美妙感觉涌遍全身，暖洋洋、喜滋滋。「我们说过，别人谁也不许来！所以女僭王才落不了地，所以大家才管它叫不许去的岛。我去找那棵小圆面包树，弄点吃的，然后到船屋去，把『闪电自由号』（the Lightning Loose）开出来，回去接露西。我真希望能把她带到这儿来。不过当然啦，不问过海伦，我可不能这么做。」
 
 「闪电自由号」是海伦为这座岛发明的魔法游艇。
 
 他很快就找到了一丛结小圆面包的灌木，旁边还长着一棵果酱挞树。你要是自己不从树上摘过新鲜黏手的果酱挞，就想象不出它能有多好吃。它们跟七叶树的嫩芽一样黏糊糊，滋味可好吃多啦。
 
-他朝船屋走去，一路越来越快活，把他和海伦当初规划过、在地图上标注过的地方一一认了出来。他经过那座大理石加黄金的房子，门上写着「王宫」。他真想进去逛个痛快，可一想到露西，脚下便不停留。他顺着一条绿荫夹道的小径往船屋去，路过一栋可爱小茅屋的门口（门牌写着「王后宫」，这栋屋子，海伦当年一口咬定她最喜欢，要完全归她自己。
+他朝船屋走去，一路越来越快活，把他和海伦当初规划过、在地图上标注过的地方一一认了出来。他经过那座大理石加黄金的房子，门上写着「王宫」。他真想进去逛个痛快，可一想到露西，脚下便不停留。他顺着一条绿荫夹道的小径往船屋去，路过一栋可爱小茅屋的门口（门牌写着「王后宫」），这栋屋子，海伦当年一口咬定她最喜欢，要完全归她自己。
 
 「多美啊；真希望海伦就在这儿。」他说，「这岛也有她一份，没有她我根本想不出这些。她本该在这儿来的。」他说着，忽然感到说不出的孤单，说不出的难过。他一路走着，心里琢磨着，在这整个魔法世界里，会不会偏偏有一种魔法，强大到足以把海伦带到这儿来，亲眼看看这座完完全全属于他们俩的岛，再点头答应他带露西同来。就在这时，他在林间小径上拐过一个弯，一头撞进了一双臂弯里——是海伦。
 
@@ -6552,7 +6561,7 @@ And before they went to bed he had told her all about everything.
 
 「在布鲁塞尔。那封电报还没到呢。」
 
-「时间这种事我搞不懂，」菲利普斩钉截铁地说，「永远也搞不懂。我说海伦，我正要去找「闪电自由号」（the Lightning Loose），驾着它来一场发现之旅，找露西去。」
+「时间这种事我搞不懂，」菲利普斩钉截铁地说，「永远也搞不懂。我说海伦，我正要去找『闪电自由号』（the Lightning Loose），驾着它来一场发现之旅，找露西去。」
 
 ===Original===
 “I don’t think you need,” she said; “I met a parrot on the island just before I met you and it was saying poetry to itself.”
@@ -7082,7 +7091,7 @@ The banquet was all that you can imagine of interesting and magnificent. And Phi
 ===Chinese===
 「坐方舟去吗？」诺亚先生问，一边把黄垫子卷起来当肘枕，倚在上面，「那我就太高兴了。」
 
-「我想，」菲利普说，「我们可以坐「闪电自由号」去。您知道，我还从来没驾驶过它呢。您觉得我*行*吗？」
+「我想，」菲利普说，「我们可以坐『闪电自由号』去。您知道，我还从来没驾驶过它呢。您觉得我*行*吗？」
 
 「您当然行。」诺亚先生说，「就算不行，露西也能教您。您那艘迷人的游艇，掌舵原理和方舟一模一样。而且在这片国土上，所有风向都是顺的。您会发现艇上给养一应俱全。我还可以补充一句：去下一件功绩的路上，大半程都能走水路——先是海，然后是河。」
 
@@ -7194,7 +7203,7 @@ Philip hurried out on deck, and by the light of the lamps from the cabin, gazed 
 
 「我们得退回去。」菲利普说，「我一点儿也不喜欢这样。」
 
-「不巧，」鹦鹉说，「没有掉头的余地，而且「闪电自由号」造出来就不是倒着开的。」
+「不巧，」鹦鹉说，「没有掉头的余地，而且『闪电自由号』造出来就不是倒着开的。」
 
 ===Original===
 “Oh, dear,” whispered Brenda, “I wish we hadn’t come. Dear little dogs ought to be taken comfortable care of and not be sent out on nasty ships that can’t turn back when it’s dangerous.”
@@ -7666,6 +7675,8 @@ So Philip and Max curled up together on the deck, warmly covered with the spare 
 
 于是菲利普和麦克斯在甲板上蜷作一堆，暖暖和和地盖着备用的万国旗。这一盹打出了整整一夜好觉的长度——实际上约莫十个钟头。于是十个钟头的等待轻轻松松就熬过去了。可他们醒来之后还有得等，那可就不这么轻松了。
 
+---
+
 ===Original===
 When Lucy, sitting in the bucket with Brenda in her lap, felt the bucket lifted from the deck and swung loose in the air, it was as much as she could do to refrain from screaming. Brenda *did* scream, as you know, but Lucy stifled the sound in the folds of her frock.
 
@@ -7794,7 +7805,7 @@ And as Lucy sat at the door of the hut and watched the people in these four colo
 
 那些棚屋又破又寒碜，是在一座曾经宏大美丽的城市的废墟里圈出来的小角落——这里原有过花园和流水；可如今溪流干涸，园子里除了荒草和菠萝，什么都不长。
 
-不过女人们——她们穿的绿短褂和男人们的一样古板——倒不象她们的丈夫那么困。她们给露西端来新鲜菠萝吃，朦朦胧胧地对她衣服的剪裁和布伦达作揖讨食的本领大感兴趣。从女人们那里，她打听出好几件关于索姆诺伦蒂亚人的事。大家都穿一个式样的短褂，只是颜色不同：女人穿绿的，打水人穿红的，伺候大树懒的穿黑的，采菠萝的穿黄的。
+不过女人们——她们穿的绿短褂和男人们的一样古板——倒不像她们的丈夫那么困。她们给露西端来新鲜菠萝吃，朦朦胧胧地对她衣服的剪裁和布伦达作揖讨食的本领大感兴趣。从女人们那里，她打听出好几件关于索姆诺伦蒂亚人的事。大家都穿一个式样的短褂，只是颜色不同：女人穿绿的，打水人穿红的，伺候大树懒的穿黑的，采菠萝的穿黄的。
 
 露西坐在棚屋门口，望着这四种颜色的人懒洋洋地在废墟间来来去去，忽然明白他们是什么人了，不由得喊出声来：
 
@@ -8162,7 +8173,7 @@ The children approached it at the dinner hour and it listened patiently if drows
 
 如今树懒天天干活，远不像从前睡那么多觉的时候那么讨人嫌了。
 
-孩子们趁它吃晚饭的时辰凑上前去，它耐着性子——也就是打着瞌睡——听完了他们的问题。听完之后，它沉思起来——或者看起来像沉思；说不定是睡着了——直到城里时钟敲响一点，该上工的时辰。它这才起身，懒洋洋地蹭向它的机器。
+孩子们趁它吃午饭的时辰凑上前去，它耐着性子——也就是打着瞌睡——听完了他们的问题。听完之后，它沉思起来——或者看起来像沉思；说不定是睡着了——直到城里时钟敲响一点，该上工的时辰。它这才起身，懒洋洋地蹭向它的机器。
 
 「黄瓜。」它说着，开始摇起轮机的摇柄。他们只好等到吃茶点的时候再问这话什么意思，因为在那座城里，不许跟掌轮人说话的规矩执行得一丝不苟。
 
@@ -8358,7 +8369,7 @@ Some twenty or thirty people presently gathered in that round room from whose wi
 
 「可卫兵们为什么听她的？」菲利普问。
 
-「那些当然不是*咱们的*卫兵。」卫队长答道，「是她从一本书里弄出来的陌生士兵。她哄骗大家拆了正义大厅，谎称砌墙的那些巨书里藏着水果。书一打开，这些士兵就开步走了出来。他们自称塞夸尼人和埃杜伊人。等你们吃完晚饭，咱们该开个会。我们这儿有一大批人，五花八门。国难当头，等级身分就都顾不上了。」
+「那些当然不是*咱们的*卫兵。」卫队长答道，「是她从一本书里弄出来的陌生士兵。她哄骗大家拆了正义大厅，谎称砌墙的那些巨书里藏着水果。书一打开，这些士兵就开步走了出来。他们自称塞夸尼人和埃杜伊人。等你们吃完晚饭，咱们该开个会。我们这儿有一大批人，五花八门。国难当头，等级身份就都顾不上了。」
 
 不多时，二三十个人聚到了那间圆屋里——菲利普和露西初遭监禁时，就曾从这屋的窗子往外张望。真真是五花八门：火柴仆人、骨牌人、士兵、瓷人，诺亚先生的三个儿子和他的太太，还有一个海盗和两个水手。
 
@@ -8738,6 +8749,8 @@ The coronation was an occasion of unexampled splendour. There was a banquet (of 
 There was an extra crown for Lucy, made of silver and pearls and pale silvery moonstones.
 
 ===Chinese===
+---
+
 三天后，诺亚先生乘象抵达。他与孩子们重逢的情形，正如人们常说的，与其描述，不如想象。何况如今剩下来描写任何东西的工夫也不多了。诺亚先生解释说，把波利斯托波利斯从女僭王和蛮族手里解放出来，算作第七项功绩，菲利普现已登上王位，而大树懒那一功，则为他赢得了菠萝王子的封号。他的感激与赞颂之情热烈至极，菲利普却觉得，自己接下来说的话未免有点忘恩负义——可他又忍不住要说：
 
 「如今功绩我都做完了，我可以回海伦身边去了吗？」
@@ -8858,6 +8871,8 @@ When the four people on the doorstep of the Grange had finished saying how glad 
 Mr. Peter Graham went to the stable-yard and came back followed by two long tan dachshunds, who rushed up to the children frisking and fawning in a way they well knew.
 
 ===Chinese===
+---
+
 你会好奇，露西走失的那阵子去了哪儿，她是怎么解释的。她从来没解释过。你知道，有些事情是解释不了的。奇怪的是，也从来没有人要求过解释。大人们一定以为自己全知道——这当然离真相十万八千里。
 
 格兰奇庄园门前的四个人把重逢的欢喜说完之后——那一天，菲利普和露西从波利斯托基亚回来，海伦和彼得·格雷厄姆先生从比利时回来——海伦说：
@@ -8898,7 +8913,11 @@ And Max and Brenda of course loved everyone. Their characters were quite unchang
 You want to know what became of the redheaded, steely-eyed nurse, the Pretenderette, who made so much mischief and trouble? Well, I suppose she is still living with the Halma folk, teaching the Great Sloth to like his work and learning to be fond of people﻿—which is the only way to be happy. At any rate no one that I know of has ever seen her again anywhere else.
 
 ===Chinese===
+---
+
 麦克斯和布伦达呢，当然见人就爱。它们的性子一点儿没改。只是孩子们已经忘了动物的语言，所以他们和两条狗的交谈从此再无可能。可麦克斯和布伦达听得懂你说的每一个字——谁都看得出来。
+
+---
 
 你想知道那个红头发、钢灰色眼睛的保姆，那个闯下这么多祸、惹下这么多乱子的女僭王，后来怎么样了？这个嘛，我想她多半还跟哈尔玛人住在一起，教大树懒喜欢上它的活计，自己也学着去喜欢人——那是得到幸福的唯一法子。反正，凡是我认识的人，再没在别的任何地方见过她。
 

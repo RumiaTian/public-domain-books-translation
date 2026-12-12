@@ -220,7 +220,7 @@ Her father, rolling his tough chin with his fingers, went to the cart. He found 
 
 “我以为你渴了想喝水呢，”女儿温和地说。
 
-“我是渴了，”他答道，“可我受不了那些在泉水里蠕动来蠕动去的小生物。我不想稀里糊涂地把它们吞下去。啊！店里买来的桶装水里可没有那些玩意儿，这是实情。”
+“我是渴了，”他答道，“可我受不了那些在泉水里蠕动来蠕动去的小生物。我不想稀里糊涂地把它们吞下去。啊！店里买来的桶装酒里可没有那些玩意儿，这是实情。”
 
 ===Original===
 She was preparing the potatoes when a remark from her father caused her to pause.

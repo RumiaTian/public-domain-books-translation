@@ -112,9 +112,10 @@ Dom Manuel shook a gray head. “My children came from a source which is exhaust
 “﻿—Although I scarcely know how to begin, because I know that you will think this hard on you﻿—”
 
 ===Chinese===
+
 「我愿意尽力而为，因为没有一个将来做英格兰国王的儿子，你这儿确实不好看。可这种事情上，天底下这么多人，偏偏由我来帮你，我怎么帮得上呢？」
 
-「得了，曼努埃尔，得了三个孩子之后，你总该如何道哪些是必不可少的了吧！」
+「得了，曼努埃尔，得了三个孩子之后，你总该知道哪些是必不可少的了吧！」
 
 曼努埃尔大人摇了摇一头灰发。「我那些孩子，都出自一处业已枯竭的泉源。」
 

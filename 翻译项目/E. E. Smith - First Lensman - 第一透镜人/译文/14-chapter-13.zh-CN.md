@@ -202,7 +202,8 @@ Kinnison swung around, fingered a book out of a matched set, and riffled its lea
 “You talk as though the situations were comparable. They aren’t. Instead of giving up an insignificant fraction of their national sovereignty, all nations will have to give up practically all of it. They will have to change their thinking from a National to a Galactic viewpoint; will have to become units in a Galactic Civilization, just as counties used to be units of states, and states are units of the continents. The Galactic Patrol will not be able to stop at being the supreme and only authority in inter-systemic affairs. It is bound to become intra-systemic, intra-planetary, and intra-continental. Eventually, it must and it shall be the *sole* authority, except for such purely local organizations as city police.”
 
 ===Chinese===
-「你说得好像两种局面可以相提并论。并非如此。各国要放弃的不是国家主权里无足轻重的一小角，而是几乎全部。它们必须把思维从国家本位转到银河本位；必须成为银河文明的组成单元，就像县从前是州的单元、州又是大陆的单元一样。银河巡逻队不可能止步于做跨恒星系事务中至高且唯一的权威。它注定要深入恒星系内、行星内、大陆内部。最终，它必须、也必将成为*唯一*的权威，只把城市管理之类纯地方性组织除外。」
+
+「你说得好像两种局面可以相提并论。并非如此。各国要放弃的不是国家主权里无足轻重的一小角，而是几乎全部。它们必须把思维从国家本位转到银河本位；必须成为银河文明的组成单元，就像县从前是州的单元、州又是大陆的单元一样。银河巡逻队不可能止步于做跨恒星系事务中至高且唯一的权威。它注定要深入恒星系内、行星内、大陆内部。最终，它必须、也必将成为*唯一*的权威，只把城市警察之类纯地方性组织除外。」
 
 ===Original===
 “*What* a program!” Kinnison thought silently for minutes. “But I’m still betting that you can bring it off.”
@@ -514,7 +515,8 @@ Kinnison mimicked savagely the demagogue’s round and purple tones as he went o
 “Perhaps﻿—slightly﻿—but we’re not afraid of that. And finally, you said you’d like to kick Morgan from here to Andromeda. How would you like to kick him from Panama City to the North Pole?”
 
 ===Chinese===
-「也许——有一点——但我们不怕这个。最后，你说过想摩根从这里一路踹到仙女座。那么，把他从巴拿马城踹到北极去，你觉得如何？」
+
+「也许——有一点——但我们不怕这个。最后，你说过想把摩根从这里一路踹到仙女座。那么，把他从巴拿马城踹到北极去，你觉得如何？」
 
 ===Original===
 “I said it, and I wasn’t just warming up my jets, either. I’d like it.” The big Lensman’s nostrils flared, his lips thinned. “By God, Virge, I will!”
@@ -934,9 +936,8 @@ They were to laugh, later, at the incongruity of that threat, but it did produce
 She gulped twice before she could speak. “It comes from﻿—ulp!﻿—Arisia. I haven’t got one myself, so I don’t know very much﻿—ulp!﻿—about it at first hand, but from what the boys tell me it must be.﻿ ﻿…”
 
 ===Chinese===
-她干咽了两下才开得了口。「它是从——呃！——阿里西亚来的。我自己没有透镜，所以第一手的情况——呃！——我知道得不多，不过听小伙子们说，它想必是……」
 
----
+她干咽了两下才开得了口。「它是从——呃！——阿里西亚来的。我自己没有透镜，所以第一手的情况——呃！——我知道得不多，不过听小伙子们说，它想必是……」
 
 ===Original===
 Outside the building three black forms arrowed downward. Northrop and young Kinnison stopped at the sixth level; Costigan went on down to take care of the guards.
@@ -954,7 +955,8 @@ Outside the building three black forms arrowed downward. Northrop and young Kinn
 Neither made any reply; they were both too busy. The two thugs standing behind the steel chair, being armed openly, went first; then Jack put a bullet through Herkimer’s head. But Northrop was not content with that. He slid the pin to “full automatic” and ten more heavy slugs tore into the falling body before it struck the floor.
 
 ===Chinese===
-两人谁也没答话——都忙得顾不上。站在钢椅后面的那两名打手明着带了枪，最先被撂倒；接着杰克一枪打穿了赫基默的脑袋。可诺斯罗普犹嫌不足。他把快慢机拨到『全自动』，在那具躯体砸到地板之前，又有十发重型弹头撕裂了它。
+
+两人谁也没答话——都忙得顾不上。站在钢椅后面的那两名打手明着带了枪，最先被撂倒；接着杰克一枪打穿了赫基默的脑袋。可诺斯罗普犹嫌不足。他把快慢机拨到「全自动」，在那具躯体砸到地板之前，又有十发重型弹头撕裂了它。
 
 ===Original===
 Three quick slashes and the girl was free.

@@ -22,7 +22,8 @@ By the time we had been in the barracks a few hours stories began circulating ar
 Rumors of "Benzine Boards" and "washouts," "academic work" and "eight-hour examinations," "one eightys" and "check pilots," "walls with ears" and "cadet etiquette"—these and a hundred other strange terms were condescendingly passed down to us by the old cadets of six months experience. Someone remarked that less than forty percent of us could expect to finish the primary training at Brooks and that probably half of those would be washed out at Kelly.
 
 ===Chinese===
-"汽油委员会"和"淘汰生"、"学业"和"八小时考试"、"一百八"和"考核飞行员"、"有耳朵的墙"和"学员礼法"——这些以及上百个陌生的字眼，被那批只有六个月资历的老学员居高临下地传授给我们。有人说到，能读完布鲁克斯初级训练的不足四成，而这些人里大概还有一半会在凯利被淘汰。
+
+“汽油委员会”和“淘汰生”、“学业”和“八小时考试”、“一百八”和“考核飞行员”、“有耳朵的墙”和“学员礼法”——这些以及上百个陌生的字眼，被那批只有六个月资历的老学员居高临下地传授给我们。有人说到，能读完布鲁克斯初级训练的不足四成，而这些人里大概还有一半会在凯利被淘汰。
 
 ===Original===
 By bed check that night we had already begun to feel the apprehension which is a part of a flying cadet's life from his first day at Brooks until he has received his pilot's wings at Kelly.
@@ -40,7 +41,8 @@ Our actual flying training was to begin on the first of April. Two weeks were re
 When we did have a few spare moments in the afternoon, they were usually spent in trying to "chizzle" a hop from one of the instructors on the line.
 
 ===Chinese===
-下午真有片刻闲暇时，多半都用来磨着停机线上的哪位教官，"蹭"一次飞行。
+
+下午真有片刻闲暇时，多半都用来磨着停机线上的哪位教官，“蹭”一次飞行。
 
 ===Original===
 Early one morning we were allowed to take the training ships out and push them to the line for the old cadets to fly. But when one of the planes nosed over after eight husky rookies heaved up on the hundred and fifty pound tail, it was decided to put us to work moving hydrogen cylinders for a balloon ascension.
@@ -64,7 +66,8 @@ The flying instruction was carried on from two stages or different sections of t
 In 1924, the Curtiss Jenny was still used by the Army for a training plane, although the 90 hp Curtiss OX-5 engines had been replaced by 150 hp Hispano-Suizas. The more modern types of planes for training were still in the experimental stage. The Jennies had been designed during the war and they were becoming obsolete, but it is doubtful whether a better training ship will ever be built, although undoubtedly the newest type is much safer. Jennies were underpowered; they were somewhat tricky and they splintered badly when they crashed hard; but when a cadet learned to fly one of them, well, he was just about capable of flying anything on wings with a reasonable degree of safety.
 
 ===Chinese===
-1924年，陆军仍用柯蒂斯"珍妮"作教练机，只是90马力的柯蒂斯 OX-5 发动机已换成了150马力的伊斯帕诺-苏莎（Hispano-Suiza）——也就是"希索"。更现代的教练机型仍处于试验阶段。"珍妮"是大战期间设计的，渐显老态，但要说还能造出更好的教练机，倒也未必；尽管最新式机型无疑安全得多。"珍妮"动力不足，脾气有点怪，摔得狠了便散成碎木片；可一个学员一旦学会了飞"珍妮"，那么，凡有翅膀的东西，他都差不多能带着几分安全把握飞起来了。
+
+1924年，陆军仍用柯蒂斯“珍妮”作教练机，只是90马力的柯蒂斯 OX-5 发动机已换成了150马力的伊斯帕诺-苏莎（Hispano-Suiza）——也就是“希索”。更现代的教练机型仍处于试验阶段。“珍妮”是大战期间设计的，渐显老态，但要说还能造出更好的教练机，倒也未必；尽管最新式机型无疑安全得多。“珍妮”动力不足，脾气有点怪，摔得狠了便散成碎木片；可一个学员一旦学会了飞“珍妮”，那么，凡有翅膀的东西，他都差不多能带着几分安全把握飞起来了。
 
 ===Original===
 I had been particularly fortunate in my assignment of an instructor. Sergeant Winston held the record for flying time in the army with about thirty-three hundred hours. He was an excellent pilot and knew how to instruct if he wanted to. When my turn came he asked me how much flying time I had had and after I told him about three hundred and twenty-five hours he turned the controls over to me with orders to take the ship around and land it. I had some difficulty in flying with my right hand. The wartime ships which I was accustomed to were built to be flown with the left, but after the Armistice it was decided to change the throttle over to the other side on the theory that the right hand was the natural one to fly with. After three landings, however, Sergeant Winston got out of the cockpit and told me to fly around for thirty minutes and try to get used to right handed piloting.
@@ -82,7 +85,8 @@ When we were not flying we were gathered around the stage house watching the pro
 A cadet is usually given about ten hours of dual instruction before he is allowed to solo. The instructor first takes him up and after flying around for a few minutes, allows the student to take hold of the controls to get an approximate idea of the amount and direction of movement necessary for gentle banks and turns. Then the instructor throws his hands up in the air in full view of the student—the signal that he has turned over entire control of the ship. The cadet is given the opportunity suddenly to realize that flying is not a simple operation of pulling the stick back to go up and pushing it forward to come down, but that an instinctive and synchronized movement of all controls is necessary even to keep the machine in level flight.
 
 ===Chinese===
-学员通常要接受约十小时的双座带飞才能获准单飞。教官先带他上天，飞几分钟后让学生握住操纵面，大致体会一下做柔和压坡度和转弯所需的动作量与方向。然后教官当着学生的面把双手高高举起——这是把飞机全部操纵权交出的信号。学员这才猛然认识到，飞行并非"带杆上升、推杆下降"的简单操作；哪怕只是让机器保持平飞，也需要全部操纵杆舵本能而协调的配合。
+
+学员通常要接受约十小时的双座带飞才能获准单飞。教官先带他上天，飞几分钟后让学生握住操纵面，大致体会一下做柔和压坡度和转弯所需的动作量与方向。然后教官当着学生的面把双手高高举起——这是把飞机全部操纵权交出的信号。学员这才猛然认识到，飞行并非“带杆上升、推杆下降”的简单操作；哪怕只是让机器保持平飞，也需要全部操纵杆舵本能而协调的配合。
 
 ===Original===
 For a moment after the pilot turns over the controls the plane keeps on a straight course, then the nose begins to lose its normal position on the horizon, a wing dips down, and a blast of air rushes in from one side of the cockpit. Carefully learned instructions are forgotten and the controls serve only to move the earth still farther from its proper position. All this time the instructor's hands are gripping the top of the cowling. The cadet realizes that it is up to himself in some manner to level the plane out into a normal flying position once more, not realizing for an instant that his instructor can operate the stick nearly as well with his knees as with his hand and that he has probably already saved the plane from falling into a spin several times.
@@ -106,7 +110,8 @@ At the end of ten hours, if the cadet is not capable of soloing he is in grave d
 At Brooks when an instructor came to the conclusion that one of his students would never master the art of flying quickly enough to keep up with the standard of the class, he turned the cadet over for a check hop with the stage commander who was always a pilot of long experience. Few cadets ever passed this check; if the stage commander believed that any cadet had been misjudged, however, he had authority to place him back on flying status for further instruction. If the commander concurred with the decision of the instructor, he recommended the cadet for a final check on headquarters stage with the chief check pilot. The decision of this officer was final and to be returned to flying after a flight with him was an occurrence seldom recorded in cadet history. After failing his final check flight a cadet was ordered to appear before a board of officers known as the "Benzine Board." If he was reporting for misconduct or academic deficiency there was still some slight hope of beating the board, but if it was for inability to fly, the decision of "washout" was a foregone conclusion.
 
 ===Chinese===
-在布鲁克斯，教官一旦断定某个学员永远无法足够快地掌握飞行技艺、跟上全班的进度，便把该学员移交阶段指挥官做考核飞行——阶段指挥官向来由资深飞行员担任。能通过这种考核的学员寥寥无几；但阶段指挥官若认为某个学员受了错判，有权让他恢复飞行身份继续受训。若指挥官认同教官的判断，便将该学员上报到总部阶段场地，由首席考核飞行员做最终考核。这位军官的裁定即是终审；跟他飞过一遭还能重返蓝天的，在学员史上几乎查无记载。最终考核飞行失利后，学员即奉命到军官委员会——即"汽油委员会"——面前报到。若是因行为不端或学业不佳而去，或许还有一线生机；若因不会飞行而去，"淘汰"的裁定便是板上钉钉。
+
+在布鲁克斯，教官一旦断定某个学员永远无法足够快地掌握飞行技艺、跟上全班的进度，便把该学员移交阶段指挥官做考核飞行——阶段指挥官向来由资深飞行员担任。能通过这种考核的学员寥寥无几；但阶段指挥官若认为某个学员受了错判，有权让他恢复飞行身份继续受训。若指挥官认同教官的判断，便将该学员上报到总部阶段场地，由首席考核飞行员做最终考核。这位军官的裁定即是终审；跟他飞过一遭还能重返蓝天的，在学员史上几乎查无记载。最终考核飞行失利后，学员即奉命到军官委员会——即“汽油委员会”——面前报到。若是因行为不端或学业不佳而去，或许还有一线生机；若因不会飞行而去，“淘汰”的裁定便是板上钉钉。
 
 ===Original===
 The washing out for our class commenced in earnest with the approach of solo flights and the returns from our examinations. I was fortunate enough to have passed them and my previous flying experience kept me from worrying on any other account during the first part of our training.
@@ -124,13 +129,15 @@ There was no disgrace in washing out. It simply meant in the majority of cases, 
 Our first "Benzine Board" met about a month after the start of school and reconvened more or less regularly from that time until we were ready to be graduated from the primary school and transferred to Kelly for instructions on service types of planes.
 
 ===Chinese===
-我们的第一届"汽油委员会"在开学约一个月后开庭，此后或多或少定期复会，直到我们即将从初级学校毕业、转往凯利学习现役机型为止。
+
+我们的第一届“汽油委员会”在开学约一个月后开庭，此后或多或少定期复会，直到我们即将从初级学校毕业、转往凯利学习现役机型为止。
 
 ===Original===
 With the washing out process our barracks became less congested. It was not unusual to see the fellows on both sides pack up and cheerfully depart for destinations in different corners of the United States. After a few weeks there would be one bunk standing where eight had been—this in some part of the barracks on which the decisions of the "Benzine Board" had fallen hardest. In another case an entire bay was washed out and left entirely vacant. We never knew who would be next to go, and we could only continue to plug along as best we could with our flying and study a little harder on our ground-school work while we waited for the almost weekly list of washouts to be published on our bulletin board. We were in the full swing of cadet life and under the constant apprehension which accompanies it.
 
 ===Chinese===
-随着淘汰的推进，营房不再拥挤。眼看左右铺的伙伴打好行囊、兴高采烈地奔赴合众国四面八方，已不是稀罕事。几个星期后，原先摆八张床的地方只剩一张——这是营房里"汽油委员会"裁决落得最狠的地段；还有一回，整整一个隔间的学员全体淘汰，留下一片空铺。我们永远不知道下一个走的是谁，只能照旧在飞行上埋头苦撑，地面课程的功课再加把劲，等着几乎每周一期张榜公布的淘汰名单。我们正处在学员生活的全盛节奏之中，也时时笼罩在与之相伴的忧惧之下。
+
+随着淘汰的推进，营房不再拥挤。眼看左右铺的伙伴打好行囊、兴高采烈地奔赴合众国四面八方，已不是稀罕事。几个星期后，原先摆八张床的地方只剩一张——这是营房里“汽油委员会”裁决落得最狠的地段；还有一回，整整一个隔间的学员全体淘汰，留下一片空铺。我们永远不知道下一个走的是谁，只能照旧在飞行上埋头苦撑，地面课程的功课再加把劲，等着几乎每周一期张榜公布的淘汰名单。我们正处在学员生活的全盛节奏之中，也时时笼罩在与之相伴的忧惧之下。
 
 ===Original===
 Along with our trials and worries went the fascination of flying together with the priceless goal before us of graduation with an Air Service commission. The wings of the service would be for those of us who were able to survive the rigid training and discipline of a year in the United States Army flying schools.
@@ -142,7 +149,8 @@ Along with our trials and worries went the fascination of flying together with t
 Always there was something new to look forward to. The start of actual flying; the first solo; learning various stunts and maneuvers; transitions from Jennies to faster and quicker ships; and finally our transfer to Kelly Field, the alma mater of Army fliers.
 
 ===Chinese===
-总有新的盼头：真正飞行的开始、首次单飞、学习种种特技与机动、从"珍妮"换飞更快更灵的飞机，以及最后转场到凯利机场——陆军飞行员的摇篮。
+
+总有新的盼头：真正飞行的开始、首次单飞、学习种种特技与机动、从“珍妮”换飞更快更灵的飞机，以及最后转场到凯利机场——陆军飞行员的摇篮。
 
 ===Original===
 The Army Air Service was an exacting instructor. There was no favoritism shown and no amount of politics could keep a cadet from being washed out if he fell down in flying. As a result, only a small percent of those entering Brooks ever graduate from Kelly. In our class of one hundred and four, thirty-three finished their primary training and only eighteen of us received our wings. This appears on the surface to be an unusually low number but as a result of the rigid requirements and careful instruction, our Air Corps schools rank among the best in the world today. They have an extremely low fatality list, not one man in our class being seriously injured.
@@ -172,19 +180,22 @@ The instructor would attempt to smooth out the rough points in his students' fly
 One of the first lessons was the "three sixty"—so named because its completion required a total change in direction of three hundred and sixty degrees. The cadet would take off and climb to eight hundred or a thousand feet. The higher he went the less difficulty he had in properly completing the maneuver. Then he would fly into the wind directly over a landing "T" in the center of the field. As the plane passed over the "T" he throttled his motor and made a quick bank either to the right or left depending upon his preliminary instructions. The object was to make a complete circle and land without using the motor, bringing the plane to a stop beside the "T."
 
 ===Chinese===
-最初的科目之一是"三百六"（three sixty）——因完成它需要方向总共改变三百六十度而得名。学员起飞后爬升到八百或一千英尺：飞得越高，规规矩矩完成这个机动就越容易。然后顶着风飞到机场中央的降落"T"字布正上方，飞机一越过"T"字便收油门，按预先的嘱咐向左或向右迅速压坡度。目标是转完一整圈、不用发动机便降下，并让飞机停在"T"字旁。
+
+最初的科目之一是“三百六”（three sixty）——因完成它需要方向总共改变三百六十度而得名。学员起飞后爬升到八百或一千英尺：飞得越高，规规矩矩完成这个机动就越容易。然后顶着风飞到机场中央的降落“T”字布正上方，飞机一越过“T”字便收油门，按预先的嘱咐向左或向右迅速压坡度。目标是转完一整圈、不用发动机便降下，并让飞机停在“T”字旁。
 
 ===Original===
 "One eightys" were the next requirement and they were probably the cause of more crashes than any other maneuver. They were started in the same manner as the "three sixty," but with the plane heading down wind and at only five hundred feet altitude. They required quick manipulation of controls and a steep bank into the field just before landing.
 
 ===Chinese===
-接下来是"一百八"（one eighty），它大概是酿成事故最多的机动。起步方式与"三百六"相同，只是飞机顺风进入，且高度只有五百英尺。它要求操纵敏捷，并在临落地前向场内压出陡峭的坡度。
+
+接下来是“一百八”（one eighty），它大概是酿成事故最多的机动。起步方式与“三百六”相同，只是飞机顺风进入，且高度只有五百英尺。它要求操纵敏捷，并在临落地前向场内压出陡峭的坡度。
 
 ===Original===
 Next came acrobatics. Loops, spins, barrel rolls, Jenny Immelmans, figure-eights, wing-overs, and reversements, every one of which each cadet had to master thoroughly during his course at Brooks.
 
 ===Chinese===
-再往下是特技：筋斗、螺旋、桶滚、"珍妮"式殷麦曼、8字飞行、跃升倒转和回转（reversement）——每一项，每个学员在布鲁克斯期间都必须练到烂熟。
+
+再往下是特技：筋斗、螺旋、桶滚、“珍妮”式殷麦曼、8字飞行、跃升倒转和回转（reversement）——每一项，每个学员在布鲁克斯期间都必须练到烂熟。
 
 ===Original===
 After the first few weeks had passed we became more or less accustomed to life in the cadet detachment, and found a little time now and then to look around the country and even spend a night in San Antonio. Our examinations were purposely given on Saturday morning so that we would not spend the weekend studying. It was well known that too much studying affected a cadet's flying and the school schedule was arranged with that in mind.
@@ -208,13 +219,15 @@ One of the fellows found a scorpion in his bed and each night for a week thereaf
 Another evening it was reported that three polecats had crawled into a culvert in front of the barracks. For an hour we attempted to smoke them out. When that failed the fire department was called and we washed them out. The smoke had evidently taken effect, however, and soon three dead polecats came floating out from the culvert. The next problem was how to make use of such possibilities. That question was worthy of a most careful consideration. After a survey of the barracks we found that our cadet first sergeant was in San Antonio. There was scarcely one of us who did not have some small score to settle with him so we took one of the pillows from his bed and after removing the pillow case, placed it behind one of the polecats. The desired results were then obtained by stepping on the back end of the cat, and after cautiously inserting the pillow back in its case, we replaced it on the first sergeant's bunk. The results were far above expectation. One by one the occupants of that bay arose and carried their cots outside, until by midnight, when our sergeant returned, there were only a half dozen bunks left including his own. By that time the odor had permeated through the other bedding and he was unable to locate the pillow as being the primary cause of offense. Any night for nearly two weeks thereafter our first sergeant and his cot might be located out behind the barracks, and the inspection of quarters, which was to have been held the following morning, was postponed indefinitely.
 
 ===Chinese===
-又一个傍晚，有人报告三只臭鼬钻进了营房前的涵洞。我们熏了一个钟头想把它们熏出来，未果，又喊来消防队用水冲。看来烟已经起了作用，不多时三只死臭鼬顺水漂出了涵洞。接下来的问题是：这样的好材料该如何利用。这个问题值得最审慎的研究。勘察一番营房后，我们发现学员上士去了圣安东尼奥。我们中间难得有谁不欠他点小账，于是我们从他床上取下一只枕头，褪去枕套，垫在其中一只臭鼬身后。朝那鼬的尾部一踩，想要的效果便得到了；再把枕头小心翼翼地塞回枕套，放回上士的铺上。效果远远超出预期。那个隔间的人一个接一个爬起来，搬着床到外面去住；到半夜我们那位上士归来时，全间只剩六张床，包括他自己的。此时臭气已浸透其余被褥，他实在查不出那只枕头才是罪魁祸首。此后近两个星期里的任何一夜，我们的一等军士和他的行军床都可能安置在营房后头；而原定次日上午举行的内务检查，则被无限期推迟了。
+
+又一个傍晚，有人报告三只臭鼬钻进了营房前的涵洞。我们熏了一个钟头想把它们熏出来，未果，又喊来消防队用水冲。看来烟已经起了作用，不多时三只死臭鼬顺水漂出了涵洞。接下来的问题是：这样的好材料该如何利用。这个问题值得最审慎的研究。勘察一番营房后，我们发现学员上士去了圣安东尼奥。我们中间难得有谁不欠他点小账，于是我们从他床上取下一只枕头，褪去枕套，垫在其中一只臭鼬身后。朝那鼬的尾部一踩，想要的效果便得到了；再把枕头小心翼翼地塞回枕套，放回上士的铺上。效果远远超出预期。那个隔间的人一个接一个爬起来，搬着床到外面去住；到半夜我们那位上士归来时，全间只剩六张床，包括他自己的。此时臭气已浸透其余被褥，他实在查不出那只枕头才是罪魁祸首。此后近两个星期里的任何一夜，我们的上士和他的行军床都可能安置在营房后头；而原定次日上午举行的内务检查，则被无限期推迟了。
 
 ===Original===
 During our last six weeks at Brooks, life became much less difficult. Most of us who had survived the check pilots and "Benzine Board" were reasonably sure of graduating and although our studies were just as exacting as ever, we were able to absorb them much more easily. Also we had passed our primary flying tests and were making cross country flights in TW-3's; and learning formation flying in Voughts. And finally we were given a few hours in De Havilands in preparation for the advanced training at Kelly.
 
 ===Chinese===
-在布鲁克斯的最后六个星期，日子好过多了。我们这些闯过考核飞行员和"汽油委员会"的人大多稳操毕业的胜券，功课虽一如既往地严苛，吸收起来却容易多了。初级飞行考试也已通过，我们驾驶 TW-3 做长途转场，用沃特式（Vought）学编队飞行。最后，我们还飞了几个小时德·哈维兰，为凯利的高级训练做准备。
+
+在布鲁克斯的最后六个星期，日子好过多了。我们这些闯过考核飞行员和“汽油委员会”的人大多稳操毕业的胜券，功课虽一如既往地严苛，吸收起来却容易多了。初级飞行考试也已通过，我们驾驶 TW-3 做长途转场，用沃特式（Vought）学编队飞行。最后，我们还飞了几个小时德·哈维兰，为凯利的高级训练做准备。
 
 ===Original===
 We were paired up for the cross country flights. One of us flew on the way out, while the second acted as observer. On the return flight we traded about, so that each achieved an equal amount of experience, both as an observer and as a pilot. These trips were usually laid out in a triangular course, and included landing at each corner of the triangle.

@@ -326,7 +326,8 @@ This work gave him such a broad knowledge of the practical side of the law that 
 By reason of what I saw and heard in my early life, I came to have a good working knowledge of the practical side of government. I understood that it consisted of restraints which the people had imposed upon themselves in order to promote the common welfare.
 
 ===Chinese===
-父亲有时也做治安法官，且一直持有公证人（notary public）的委任状。这样，他可以受理契据的公证署认——契据他本会起草——可以为领恤文书作必要的宣誓鉴证——替老兵填这类文书他通常是分文不取——也可以为其他文书录取誓词。
+
+父亲有时也做治安法官，且一直持有公证人（notary public）的委任状。这样，他可以受理契据的公证认证——契据他本会起草——可以为领恤文书作必要的宣誓鉴证——替老兵填这类文书他通常是分文不取——也可以为其他文书录取誓词。
 
 我少年时，他还总是经手镇上各式各样的公务，为一桩桩事被一再选任。他做事不惮烦，细密而准确，阅历又深，本地律师都知道，难办的案子交他送达文书、具报回呈，结果是站得住法庭的。
 
@@ -674,11 +675,12 @@ In due time we crossed the Channel with William the Conqueror and learned how he
 But it was when he turned to the United States that Professor Morse became most impressive. He placed particular emphasis on the era when our institutions had their beginning. Washington was treated with the greatest reverence, and a high estimate was placed on the statesmanlike qualities and financial capacity of Hamilton, but Jefferson was not neglected. In spite of his many vagaries it was shown that in saving the nation from the danger of falling under the domination of an oligarchy, and in establishing a firm rule of the people which was forever to remain, he vindicated the soundness of our political institutions. The whole course was a thesis on good citizenship and good government. Those who took it came to a clearer comprehension not only of their rights and liberties but of their duties and responsibilities.
 
 ===Chinese===
+
 在阿默斯特的头两年，我读书很勤，成绩却只是平平，全靠父亲劝勉才得继续。到了三年级，我的能力开始增长，功课开始起色，学业也愈发有趣了。我发觉安森·D·莫尔斯教授（Professor Anson D. Morse）的历史课引人入胜。他讲中世纪与近代欧洲，讲得令人振奋，一心要给学生的不止往昔人事的事实，还有它们的意义。他于历史的政治一面功力极深，从查理曼到拿破仑，一个个大人物带到我们面前，眉目分明；又指给我们看大格里高利和英诺森三世的影响。阿贝拉尔与伊拉斯谟的著作论到了，路德与加尔文的重要时代也探了个透彻。
 
 到了时候，我们随征服者威廉渡过海峡，看他如何降伏并整合英格兰王国。议会同王权长期抗争、终获独立地位的意义，向我们阐明；法律之下自由制度如何缓慢生长、终至确立，也向我们细细讲解。我们看着不列颠帝国崛起，直到称霸海上。历代政治家的才略，爱国领袖的坚毅品性——安塞姆与西蒙·德·孟福尔，克伦威尔与清教徒，那些敢于抗衡君主暴政的人——学术的长进，商业的发展，司法的施行——凡此种种乃至更多，都摆在我们眼前供我们思索。通解欧洲历史所必需的一切，我们都学到了。
 
-但莫尔斯教授讲到合众国时，才最见精采。他特别着重我们各项制度发轫的那个时代。华盛顿受着最大的敬意；汉密尔顿的政治家才具与理财本领被推许甚高；杰斐逊也没有被冷落。尽管杰斐逊多有乖异之处，课堂上却表明：正是他使国家免于落入寡头统治的掌握，建立了永固不移的人民之治，从而证明了我们政治制度的健全。整门课程，便是一篇论好公民与好政府的论文。修习这门课的人，对自己的权利与自由有了更清楚的认识，对自己的义务与责任亦然。
+但莫尔斯教授讲到合众国时，才最见精彩。他特别着重我们各项制度发轫的那个时代。华盛顿受着最大的敬意；汉密尔顿的政治家才具与理财本领被推许甚高；杰斐逊也没有被冷落。尽管杰斐逊多有乖异之处，课堂上却表明：正是他使国家免于落入寡头统治的掌握，建立了永固不移的人民之治，从而证明了我们政治制度的健全。整门课程，便是一篇论好公民与好政府的论文。修习这门课的人，对自己的权利与自由有了更清楚的认识，对自己的义务与责任亦然。
 
 ===Original===
 The department of public speaking was under Professor Henry A. Frink. He had a strong hold on his students. His work went along with the other work, practically through the four years, beginning with composition and recitation and passing to the preparation and delivery of orations and participation in public debates. The allied subject of rhetoric I took under Professor John F. Genung, a scholarly man who was held in high respect. The courses in biology, chemistry, economics and geology I was not able to pursue, though they all interested me and were taught by excellent men.
@@ -736,15 +738,16 @@ In him was no pride of opinion, no atom of selfishness. He was a follower of the
 To many my report of his course will seem incomplete and crude. I am not writing a treatise but trying to tell what I secured from his teaching, and relating what has seemed important in it to me, from the memory I have retained of it, since I began it thirty-five years ago. He expected it to be supplemented. He was fond of referring to it as a mansion not made with hands, incomplete, but sufficient for our spiritual habitation. What he revealed to us of the nature of God and man will stand. Against it “the gates of hell shall not prevail.”
 
 ===Chinese===
+
 在伦理上，他教我们：正义自有标准；强权不构成公理；目的不能为手段正名；权宜作为行事原则，必归失败。完善人与人关系的唯一希望，在于恪守服务的法则——在这法则下，人挂念自己该给出的，甚于自己该得到的。当然，人们的勤劳理当有报。凭力气挣来的，无论多少，都归他们所有。但财产的持有，也带着义务：要把它用于更广大的服务。一个人不承认真理、不服从法律、不效忠国家，便是与自己天性交战，便是自戕。所以“罪的工价乃是死”。我们除非理性地活着，便要灭亡——身体上、心智上、灵性上，一齐灭亡。
 
-工作的必要与尊严，被反复致意。天赋才能授予我们，为的是叫我们服务自己、服务同胞。工作，是为着特定目标的明智行动的表现。使人堕落的不是勤劳，而是怠惰。各样的工作，自最早贱的贱役至最尊荣的高位，同样光荣。施加于人类最早的谕命之一，便是“治理这地”。那意味着工作。
+工作的必要与尊严，被反复致意。天赋才能授予我们，为的是叫我们服务自己、服务同胞。工作，是为着特定目标的明智行动的表现。使人堕落的不是勤劳，而是怠惰。各样的工作，自最卑贱的劳役至最尊荣的高位，同样光荣。施加于人类最早的谕命之一，便是“治理这地”。那意味着工作。
 
 他虽与当时流行的某些宗教学说不相合，却给了他的学生最坚实的宗教信念的根基。他不设奥秘，不立教条，从不要求我们凭信仰接受某个理论，而是用事实与逻辑支撑每一个立场。他信圣经，常引它来阐明己说。他解除了宗教与科学之间的一切冲突，指明两者共同立足的基础，便是我们认识真理的能力。
 
 加曼得了一种力量，能把他的学生带上精神生活的高山，让他们单独与神同在。
 
-他身上没有意见的骄矜，没有一毫自私。他是真理的追随者，十字架的门徒，担待了我们众人的软弱。在四年级最后一学期修完他课程的人，在毕业典礼上迎来的才是真正的开端——从此他们要在人生的实际事务中，开始服务同胞的努力。当然，要我们立刻全盘接受他教诲的结果、全然照着去生活，是不可能的。我想他也不曾指望。他不断提醒我们：心灵固然愿意，肉体却是**强壮**的；但只要我们恒久思念这些事，便将荣上加荣，借着日增的智力与德力，变化而成。他说对了。
+他身上没有意见的骄矜，没有一毫自私。他是真理的追随者，十字架的门徒，担待了我们众人的软弱。在四年级最后一学期修完他课程的人，在毕业典礼上迎来的才是真正的开端——从此他们要在人生的实际事务中，开始服务同胞的努力。当然，要我们立刻全盘接受他教诲的结果、全然照着去生活，是不可能的。我想他也不曾指望。他不断提醒我们：心灵固然愿意，肉体却是“强壮”的；但只要我们恒久思念这些事，便将荣上加荣，借着日增的智力与德力，变化而成。他说对了。
 
 在许多人看来，我对他这门课的记述未免残缺而粗陋。我不是在写论文，只是想说出我从他的教导中得到了什么，凭着三十五年前开始修习以来存留的记忆，讲述其中于我看来的要义。他本就指望后人补足。他爱把它比作一座非人手所造的房屋——未完工，却足以安顿我们的灵性。他所启示我们的神与人的本性，必站立得住。任凭“阴间的权柄，不能胜过它”。
 
@@ -798,11 +801,12 @@ I do not feel that anyone ever really masters the law, but it is not difficult t
 All my waking hours were so fully employed that I found little time for play. My college was but eight miles distant, yet I did not have any desire to go back to the intercollegiate games, though I was accustomed to attend the alumni dinner at commencement. There was a canoe club which I joined, on the Connecticut, about a mile over the meadow from the town where I often went on Sunday afternoons. I was full of the joy of doing something in the world. Another reason why I discarded all outside enterprises and kept strictly to my work and my books was because I was keeping my monthly expenditures within thirty dollars which was furnished me by my father. He would gladly have provided me more had I needed it, but I thought that was enough and was determined to live within it, which I did. Not much was left for any unnecessary pleasantries of life.
 
 ===Chinese===
+
 所里的藏书，不久便显得过于浩繁，不合我用，我便买了一批学生用的教科书和判例集，都是备考律师资格的主科所需。有了它们，我得以更快地熟悉主要的法律原则，因为寻常为律师书斋备的论著，动辄网罗一切权威判例，无关宏旨的细目太多，而我要的是法律的大纲大本。不多时，合同、侵权、证据和不动产，我都能应付了，马萨诸塞的诉讼程式也略知一二，制定法的实务一面，也有相当的面熟。
 
 我不觉得有谁曾真正精通法律；但精通法律的门径并不难——给定一组事实，便知道如何调集几乎一切适用的判例。依我看，律师办错了案子的事实，与办错了案子的法律，次数大约不相上下。
 
-醒着的时辰排得满满的，寻不出多少玩耍的工夫。母校不过八英里远，我却无意回去看校际比赛，虽然毕业典礼日的校友聚餐，我照例是要到的。康涅狄格河上有一个独木舟俱乐部，我加入了；从镇上越过草场约一英里便是，星期日下午我常去。我心里满是投身世事、做点事情的欢喜。我把一切旁骛都撇开，守定工作和书本，还有一个缘故：我给自己限定了每月三十元的用度——钱是父亲供给的。若我真需要，他多给些也是乐意的，但我觉得尽够了，打定主意不越这条线，也果真没有越。人生不必要的赏心乐事，便所剩无几了。
+醒着的时辰排得满满的，寻不出多少玩耍的工夫。母校不过八英里远，我却无意回去看校际比赛，虽然毕业典礼日的校友聚餐，我照例是要到的。康涅狄格河上有一个独木舟俱乐部，我加入了；从镇上越过草场约一英里便是，星期日下午我常去。我心里满是投身世事、做点事情的欢喜。我把一切旁骛都撇开，守定工作和书本，还有一个缘故：我给自己限定了每月三十美元的用度——钱是父亲供给的。若我真需要，他多给些也是乐意的，但我觉得尽够了，打定主意不越这条线，也果真没有越。人生不必要的赏心乐事，便所剩无几了。
 
 ===Original===
 Soon after I entered the office Mr. Hammond was elected District Attorney and Mr. Field became Mayor of the city, so that I saw something of the working of the city government and the administration of the criminal law.
@@ -892,13 +896,12 @@ As the Clerk of the Courts I learned much relating to Massachusetts practice, so
 My earnings had been such that I was able to make some small savings. My prospects appeared to be good. I had many friends and few enemies. There was a little more time for me to give to the amenities of life. I took my meals at Rahar’s Inn where there was much agreeable company consisting of professional and business men of the town and some of the professors of Smith College. I had my rooms on Round Hill with the steward of the Clarke School for the Deaf. While these relations were most agreeable and entertaining I suppose I began to want a home of my own.
 
 ===Chinese===
+
 我一向认为，对我专业才能的最大褒奖，来自 1903 年。那年暮春，担任汉普夏县法院书记官（Clerk of the Courts）多年的威廉·H·克拉普去世了。以才具、学识和勤勉而论，他在律师中名列前茅。他所居的职位关系重大，因为要保管全县高等法院与州最高司法法院的一切民刑案卷。州最高司法法院的各位法官任命我填补遗缺。我始终觉得，这是全州最高法院对我专业资历的一次评判。倘若我肯长任此职，同年 11 月本可顺利当选。薪俸 2,300 美元，职位也极清贵，但我宁可留在律师界——它或许更不安稳，却也更有天地。后来之事如今人尽皆知，任何人都可以评判我这一抉择。倘若当年另有决定，过去 25 年里，我本可以安心得多。
 
 担任法院书记官期间，我学得许多马萨诸塞州的诉讼实务，此后凡庭审文书，我都知道如何处置——倘若不是后来被迫把太多时间给了政治，这本会于我大有裨益。1904 年回到事务所之后，政治占去了我大量心力，那一年收入也随之减少。此前我已当选共和党市委员会主席。那是马萨诸塞政治永不停歇的年代：州选年年 11 月举行，市选紧接着 12 月到来。这一年又逢总统大选。州选中，我把我们选区出席州议会（General Court，马萨诸塞州立法机关）的众议员候选人以可观的优势送了上去；市选却没那么顺利。我们的市长已连任三届——在北安普顿这向来是极限——却又被提名第四次竞选，结果以大约 80 票之差落败。我们的错误在于：对对手的短处说得太多，对自己候选人的长处说得太少。这个错，我后来再没有犯过。自忖主席一职至多只能担任一年，我便没有接受连任，但仍留在委员会中。
 
 我的收入已能小有积蓄。前程看上去不坏。朋友多，仇怨少。人生的闲情逸致，也多少有了一份。我在拉哈尔旅馆（Rahar’s Inn）搭伙，那里的同伴很可人意——本镇的专业人士、商人，还有史密斯学院的几位教授。我的住处在圆山（Round Hill），与克拉克聋哑学校的管家同住。这些交往固然惬意有趣，但我想，我开始想要一个自己的家了。
-
----
 
 ===Original===
 After she had finished her course at the University of Vermont Miss Grace Goodhue went to the Clarke School to take the training to enable her to teach the deaf. When she had been there a year or so I met her and often took her to places of entertainment.
@@ -908,9 +911,10 @@ In 1904 Northampton celebrated its two hundred and fiftieth anniversary. One eve
 From our being together we seemed naturally to come to care for each other. We became engaged in the early summer of 1905 and were married at her home in Burlington, Vermont, on October fourth of that year. I have seen so much fiction written on this subject that I may be pardoned for relating the plain facts. We thought we were made for each other. For almost a quarter of a century she has borne with my infirmities, and I have rejoiced in her graces.
 
 ===Chinese===
+
 格雷斯·古德休小姐（Grace Goodhue）在佛蒙特大学完成学业后，进入克拉克聋哑学校接受训练，以便将来教导聋哑人。她在那里一年左右，我结识了她，时常带她去各处游乐。
 
-1904 年，北安普顿庆祝建镇 250 周年。其中一个晚上，是美国革命女儿会（Daughters of the American Revolution）为州长及其参事会举行的招待会。古德休小姐陪我到市政厅赴会，转了一阵之后，我们在两把舒适的空椅子上坐了下来。不多时，一位风致嫣然的女士向我们走来，说那两把椅子是留给州长和贝茨夫人的，我们只好让出来——我们也确实让了。14 年后，当收到的选票统计足以表明我已当选马萨诸塞州州长时，我转向她说：“美国革命女儿会如今可没法把我们从州长的椅子上请出去了。”
+1904 年，北安普顿庆祝建镇 250 周年。其中一个晚上，是美国革命女儿会（Daughters of the American Revolution）为州长及其委员会举行的招待会。古德休小姐陪我到市政厅赴会，转了一阵之后，我们在两把舒适的空椅子上坐了下来。不多时，一位风致嫣然的女士向我们走来，说那两把椅子是留给州长和贝茨夫人的，我们只好让出来——我们也确实让了。14 年后，当收到的选票统计足以表明我已当选马萨诸塞州州长时，我转向她说：“美国革命女儿会如今可没法把我们从州长的椅子上请出去了。”
 
 相处既久，我们自然而然彼此属意。1905 年初夏订婚，同年 10 月 4 日，在她佛蒙特州伯灵顿的家中成婚。关于这个题目，虚构的文字我见得太多了，容我把平实的事实讲出来：我们觉得彼此正是为对方而造。将近 25 年来，她宽容了我的种种短处，我则欣享她的种种美好。
 
@@ -936,12 +940,12 @@ My main thought in those days was to improve myself in my profession. I was stil
 The Speaker assigned me to the Committees on Constitutional Amendments and Mercantile Affairs. During the session I helped draft, and the Committee reported, a bill to prevent large concerns from selling at a lower price in one locality than they did in others, for the purpose of injuring their competitor. This seemed to me an unfair trade practice that should be abolished. We secured the passage of the bill in the House, but the Senate rewrote it in such a way that it finally failed. I also supported a resolution favoring the direct election of United States Senators and another providing for woman suffrage. These measures did not have the approbation of the conservative element of my party, but I had all the assurance of youth and ignorance in supporting them, and later I saw them all become the law.
 
 ===Chinese===
+
 我们喜欢孩子们降生的这所宅子，也喜欢那些厚道的邻里。后来本可以住进更阔气的宅邸，我们仍守着它。只要住在那里，我便是独立的，尽可以为公众效力，从不必担心一旦去职便撑持不起自己的身份。直到就任州长之前，我始终以执业律师为生，不倚赖任何官职的薪俸。这使我能自由地依自己认定的公共利益作出决断。我们住在那里，正是为了我能更好地服务人民。
 
 那些日子，我心心念念的是精进本业。我仍在研习法律与文学。因为觉得这段经历于此有益，我便做了马萨诸塞州众议院的候选人。在那场竞选中，我赢得了大批民主党人的选票——其中许多此后从未背离我——以大约 260 票的多数当选。
 
-议长把我分派到宪法修正与商务两个委员会。会期内，我参与起草、并由委员会提出了一项法案，禁止大商行为打击竞争者而在一地压价贱卖、在他处抬价出售。在我看来，这是不公道的商业行径，理应废除。法案在众议院获得通过，参议院却把它改写得以致最终夭折。我还支持一项赞成直选联邦参议员的决议，又支持另一项赋予妇女选举权的决议。这些主张未得党内保守一派的赞许，但我有青春与无知所赋予的全部自信去拥护它们；后来，我眼见它们尽数成为法律。
-
+议长把我分派到宪法修正与商务两个委员会。会期内，我参与起草、并由委员会提出了一项法案，禁止大商行为打击竞争者而在一地压价贱卖、在他处却维持较高售价。在我看来，这是不公道的商业行径，理应废除。法案在众议院获得通过，参议院却把它改写得以致最终夭折。我还支持一项赞成直选联邦参议员的决议，又支持另一项赋予妇女选举权的决议。这些主张未得党内保守一派的赞许，但我有青春与无知所赋予的全部自信去拥护它们；后来，我眼见它们尽数成为法律。
 
 ===Original===
 The next year I was reelected, but in running against a man who had a strong hold on some of the Republican Wards, my vote was cut down. Serving on the Judiciary Committee, which I wanted because I felt it would assist me in my profession, I became much interested in modifying the law so that an injunction could not be issued in a labor dispute to prevent one person seeking by argument to induce another to leave his employer. This bill failed. While I think it had merit, in later years I came to see that what was of real importance to the wage earners was not how they might conduct a quarrel with their employers, but how the business of the country might be so organized as to insure steady employment at a fair rate of pay. If that were done there would be no occasion for a quarrel, and if it were not done a quarrel would do no one any good.
@@ -1065,12 +1069,12 @@ It did not seem to me desirable to pursue a course of partisan opposition to the
 In the midst of the following summer the World War enveloped Europe. It had a distinctly sobering effect upon the whole people of our country. It was very apparent in Massachusetts, where they at once began to abandon their wanderings and seek their old landmarks for guidance. The division in our party was giving way to reunion. Confidence was returning.
 
 ===Chinese===
-参议院议长一职，尊严而有权柄。参议院各委员会概由他任命。当州长属于对立政党时——1914 年正是如此——主导立法的便是他。就职典礼上，他主持州议会两院联席会议，依照一套沿自殖民地时代的正式仪节，监誓州长与参事们就职；其仪式之隆重，远过首都华盛顿的总统宣誓就职。
+
+参议院议长一职，尊严而有权柄。参议院各委员会概由他任命。当州长属于对立政党时——1914 年正是如此——主导立法的便是他。就职典礼上，他主持州议会两院联席会议，依照一套沿自殖民地时代的正式仪节，监誓州长与州长委员会委员就职；其仪式之隆重，远过首都华盛顿的总统宣誓就职。
 
 在我看来，对州长一味走党派对抗的路子并不可取，我也没有那样做，而是与他合作，促成看似合乎公众利益的立法。1913 年秋关税税率下调，举国信心普遍低落，商业萧条，致使那年冬天不得不拨出大笔款项救济失业。但我看得出，民间的激进情绪正在稳步消退。
 
 次年盛夏，世界大战席卷欧洲。它使我国全体人民陡然清醒。这在马萨诸塞尤为明显：人们当即止住了游荡，重寻旧日的界标以为指引。我党的分裂正让位于重新团结。信心正在归来。
-
 
 ===Original===
 The Republican State Committee chose me to be chairman of the committee on resolutions at the state convention which met at Worcester, largely because of the impression made by my speech at the opening of the Senate. I drew a conservative platform, pitched in the same key, pointing out the great mass of legislation our party had placed on the statute books for the benefit of the wage earners and the welfare of the people, but declaring for the strict and unimpaired maintenance of our present social, economic and political institutions. While I did not deliver it well, in print it made an effective campaign document. After starting in the contest with little confidence, our strength increased, so that our candidate, Samuel W. McCall, received 198,627 votes and was defeated by only 11,815 plurality. All the rest of our state ticket was victorious. The political complexion of the Senate was completely changed. From a bare majority of twenty-one the Republican strength rose to thirty-three, and the opposition was reduced to seven Democrats.
@@ -1137,7 +1141,8 @@ It has become the custom in our country to expect all Chief Executives, from the
 It was during this period that I wrote nearly all of the speeches afterwards published in *Have Faith in Massachusetts*. They were short and mostly committed to memory for delivery. This forced me to be a constant student of public questions.
 
 ===Chinese===
-马萨诸塞的副州长一职与多数州不同。如前所述，他并不主持参议院。我们这个州的宪法比联邦宪法更古老，沿袭的是旧殖民地体制，多数州则仿行联邦体制。我依职分成为州长参事会的成员，并任财政和赦免两个委员会的主席。参事会每周只开会一天，我暗自庆幸，指望能重新腾出时间执业律师。但不久便见分晓：我必须时常外出，只得请拉尔夫·W·海门威（Ralph W. Hemenway）与我合伙。此后他把事务所经营得如此成功，以致那已是他的律师事务所，而非我的了。
+
+马萨诸塞的副州长一职与多数州不同。如前所述，他并不主持参议院。我们这个州的宪法比联邦宪法更古老，沿袭的是旧殖民地体制，多数州则仿行联邦体制。我依职分成为州长委员会的成员，并任财政和赦免两个委员会的主席。委员会每周只开会一天，我暗自庆幸，指望能重新腾出时间执业律师。但不久便见分晓：我必须时常外出，只得请拉尔夫·W·海门威（Ralph W. Hemenway）与我合伙。此后他把事务所经营得如此成功，以致那已是他的律师事务所，而非我的了。
 
 在我国，上自总统、下至各级行政首长，都得兼营一摊近乎娱乐承办处的活动，这已成惯例。无论多么琐屑的场合，主办者也要请他们光临致辞。麦考尔州长的做法似乎是来者不拒，届时能到的到场，其余的分派给属下。我便这样忙得不可开交。代表州长出席是一种荣誉，按我们的惯例也是职分的一部分。有些日子，我为此一连赶好几场集会，直到深夜，所以大部分时间只得住在波士顿。
 
@@ -1280,12 +1285,12 @@ Soon, Samuel Gompers began to telegraph me asking the removal of Mr. Curtis and 
 This issue I took to the people in my campaign for reelection as Governor. Though I was hampered by an attack of influenza and spoke but three or four times, I was able to make the issue plain even beyond the confines of Massachusetts. Many of the wage earners both organized and unorganized, who knew I had always treated them fairly, must have supported me, for I won by 125,101 votes. The people decided in favor of the integrity of their own government. President Wilson sent me a telegram of congratulations.
 
 ===Chinese===
+
 当传言四起，说为全波士顿供电的电厂也将罢工时，一艘军舰便驶抵电厂，舰上满载电气工人，随时准备翻越船舷登岸，维持电厂运转。一队队满载补给、枪械弹药的辎重车队从迪文斯营开来，全州卫队总动员。威尔逊总统发表声明，强烈谴责警察的叛离。志愿警察纷纷前来；民众认捐了 50 余万美元，以支付必要的开支——既照料卫队队员的家属，甚至也接济了一些离岗警察的家人。后来我帮这些人另谋生计，但拒绝再让他们当警察。群情激愤。支持的声援来自四面八方，反对的力量也十分活跃。
 
-不久，塞缪尔·冈珀斯开始连番致电我，要求撤换柯蒂斯先生、恢复工会警察的职务。这迫使我作答，答复中有一句话：“任何人，在任何时候、任何地方，都无权罢工以危害公共安全。”这句话引起了全国的注意。人们开始看清：倘若听任自愿结社把它们的意志凌驾于政府官员的权力之上，我们的政府便到头了。争点说到底只有一个——人民经由正式授权的机构制定的法律，究竟应当不应当至高无上。
+不久，塞缪尔·龚珀斯开始连番致电我，要求撤换柯蒂斯先生、恢复工会警察的职务。这迫使我作答，答复中有一句话：“任何人，在任何时候、任何地方，都无权罢工以危害公共安全。”这句话引起了全国的注意。人们开始看清：倘若听任自愿结社把它们的意志凌驾于政府官员的权力之上，我们的政府便到头了。争点说到底只有一个——人民经由正式授权的机构制定的法律，究竟应当不应当至高无上。
 
 州长连任竞选，我便把这个争点交给人民裁断。流感缠身使我只演说了三四次，但我把这个争点讲得明明白白，连马萨诸塞州境之外也听得见。许多工资劳动者——有组织的和无组织的——深知我一向待他们公道，想必投了我的票：我以 125,101 票获胜。人民作出了裁决：维护他们自己政府的廉正。威尔逊总统给我发来贺电。
-
 
 ===Original===
 I felt at the time that the speeches I made and the statements I issued had a clearness of thought and revealed a power I had not before been able to express, which confirmed my belief that, when a duty comes to us, with it a power comes to enable us to perform it. I was not thinking so much of the Governorship, which I already had, as of the grave danger to the country if the voters did not decide correctly. My faith that the people would respond to the truth was justified.
@@ -1337,7 +1342,7 @@ When I came to give the matter serious attention, and comprehended more fully wh
 
 很快，一场颇具规模的运动在本州和国内其他地区兴起，为的是争取愿意支持我的代表。我的一位老友、任职多年的共和党全国委员会秘书詹姆斯·B·雷诺兹（James B. Reynolds）受命主持这场运动，我的声势渐盛。克雷恩参议员以他那种不动声色却极见成效的作风，对此大为热心，并让人知道他支持我；吉列议长（Gillett）也是如此——他如今是我们的联邦参议员，当年在国会里代表的正是我的家乡选区。他们两人都作为许诺支持我的代表赴会。
 
-已有好几位候选人展开十分活跃的竞选。最耀眼的是两位：伦纳德·伍德少将和州长弗兰克·O·洛登。海勒姆·约翰逊参议员拥有相当的支持，沃伦·G·哈定参议员也以一种较为低调的姿态入了场。除此之外，还有几个州推出了各自的「本州宠儿」（favorite sons）。不久便有传闻说，初选中正有大笔大笔的金钱在花销。
+已有好几位候选人展开十分活跃的竞选。最耀眼的是两位：伦纳德·伍德少将和州长弗兰克·O·洛登。海勒姆·约翰逊参议员拥有相当的支持，沃伦·G·哈定参议员也以一种较为低调的姿态入了场。除此之外，还有几个州推出了各自的“本州宠儿”（favorite sons）。不久便有传闻说，初选中正有大笔大笔的金钱在花销。
 
 待我认真考虑此事，更透彻地明白这样一场角逐将要牵涉些什么，我便意识到，自己并非身处可以投身其中的位置。我是马萨诸塞州州长，第一义务在这份职务上。州议会正在开会，我不可能一面履职，一面奔走全国、积极参与争取代表的活动；至于让人为我筹集并花销一大笔金钱，我更是全然不愿。
 
@@ -1437,15 +1442,13 @@ When at last another Governor was inaugurated to take my place and the guns on B
 
 全国已在痛切地尝受通货紧缩的苦果。商业萧条。停战后的几个月里，我们一味奢侈挥霍、滥买滥购。付出过许多并未挣来的工资。上自联邦政府、下至庶民，全国一直靠借债度日。还账的日子到了，人们这才发现，我们的资本已大受折损。在费城的一次演说中，我力言：要解此困厄，唯一稳妥的法子，是全国听从本杰明·富兰克林的劝告，开始工作和储蓄。只要我们在节俭与勤勉上用心足够，我们的生产能力足以使人人长保富足。不出一年，全国便走上了这条路，随之而来的是一个极为丰饶的时代。
 
-大选到来时，情形已然明了：共和党的选票我们几乎尽数保住，还从所有这些移居未久、因而仍保有鲜明种族意识的族群赢得了巨大的支持。他们中许多人是为逃离欧洲彼时的境况而来的。他们忠于美国，却不愿卷入旧世界的任何纷争；战争已使他们如释重负，对国际联盟则普遍反对。这样一股合力，给了我们一场压倒性的胜利。
+大选到来时，情形已然明了：共和党的选票我们几乎尽数保住，还从所有这些移居未久、因而仍保有鲜明种族意识的族群赢得了巨大的支持。他们中许多人是为逃离欧洲彼时的境况而来的。他们忠于美国，却不愿卷入旧世界的任何纷争；战争结束已使他们如释重负，对国际联盟则普遍反对。这样一股合力，给了我们一场压倒性的胜利。
 
-大选过后，我得出席一连串庆祝活动。家乡北安普顿开了一场盛大的群众集会，会上数人登台演说。波士顿接连设宴为我庆功，午宴晚宴不断。圣诞节前不久，柯立芝夫人与我到俄亥俄州马里昂，在哈定夫妇家中作短暂拜访。他们接待我们，殷勤极了。他们的朋友何以对他们如此深情，我们至此了然。
+大选过后，我得出席一连串庆祝活动。家乡北安普顿开了一场盛大的群众集会，会上数人登台演说。波士顿接连设宴为我庆功，午宴晚宴不断。圣诞节前不久，柯立芝夫人与我到俄亥俄州马里恩，在哈定夫妇家中作短暂拜访。他们接待我们，殷勤极了。他们的朋友何以对他们如此深情，我们至此了然。
 
 我们详细讨论了他施政的种种打算。内阁成员的人选一一议及，他还重申了那已经公开表达过的邀我列席内阁的邀请。至于减税、修订关税以恢复国家繁荣的方针，则谈得较为随意。他真诚地关切公益，切望改善民生。
 
 待到另一位州长宣誓就职接替我、波士顿公园的礼炮向他鸣响第一声致敬时，柯立芝夫人与我正从北站登上午后列车返乡——那趟车，我任州长之前不知乘过多少回。它只有普通座席车厢，没有特等车厢，但我们出行惯是如此，一心只想回家。在波士顿，我已过了 9 年公职生涯。
-
----
 
 ===Original===
 
@@ -1553,7 +1556,7 @@ While the country was improving it was still depressed. There was some unemploym
 
 ===Chinese===
 
-这两年间，我作了一些演说，也讲了一些学。为此我行遍全国，足迹北起缅因、南至加利福尼亚，从双子城到查尔斯顿。我在结识各方人物。演说之外我少有著述，但读了很多，也听了很多。当时虽不自知，这于我却是一段最重要的准备时期。它使我在 1923 年 8 月有备而待。
+这两年间，我作了一些演说，也讲了一些学。为此我行遍全国，足迹东起缅因、西至加利福尼亚，从双子城到查尔斯顿。我在结识各方人物。演说之外我少有著述，但读了很多，也听了很多。当时虽不自知，这于我却是一段最重要的准备时期。它使我在 1923 年 8 月有备而待。
 
 国会的一次特别会期始于 1921 年 4 月，几乎连绵不断，直至 1923 年 3 月 4 日。完成的工作虽然浩繁，不久便显见：全国对政府更迭期待过高。政府能够、也确实止住了民众储蓄被浪费的局面，却无法把储蓄补回来。那须靠人民自己的辛勤与节俭，而这需要时间。
 
@@ -1779,7 +1782,8 @@ Wealth comes from industry and from the hard experience of human toil. To dissip
 When I became President it was perfectly apparent that the key by which the way could be opened to national progress was constructive economy. Only by the use of that policy could the high rates of taxation, which were retarding our development and prosperity, be diminished, and the enormous burden of our public debt be reduced.
 
 ===Chinese===
-我个人经商务的阅历，不过是一个乡间律师所能有的那一点。
+
+我个人在商务上的阅历，不过是一个乡间律师所能有的那一点。
 
 我主理公务的历练却相当广泛。任市长时，我执掌北安普顿市的财政；任副州长时，我担任州长委员会（Governor's Council）财政委员会主席，全州每一分钱的开支，都须先经该会核准，方能支取；任州长时，拨款与支出，两副担子都落在我肩上。
 
@@ -2005,7 +2009,8 @@ Yet the President exercises his authority in accordance with the Constitution an
 All situations that arise are likely to be simplified, and many of them completely solved, by an application of the Constitution and the law. If what they require to be done, is done, there is no opportunity for criticism, and it would be seldom that anything better could be devised. A Commission once came to me with a proposal for adopting rules to regulate the conduct of its members. As they were evenly divided, each side wished me to decide against the other. They did this because, while it is always the nature of a Commissioner to claim that he is entirely independent of the President, he would usually welcome Presidential interference with any other Commissioner who does not agree with him. In this case it occurred to me that the Department of Justice should ascertain what the statute setting up this Commission required under the circumstances. A reference to the law disclosed that the Congress had specified the qualifications of the members of the Commission and that they could not by rule either enlarge or diminish the power of their individual members. So their problem was solved like many others by simply finding out what the law required.
 
 ===Chinese===
-总统尽管不妨广求高明之见，最终的裁断却只能出于他自己。这份责任无人能与他分担，无人能替他作决定。他站在万事汇流的中心，那是别人谁也站不了的地方。旁人有了过失，可以撤换，往往还能补救；他却无从退避。他的决定是最终的，而且通常无可挽回。这便构成了他那令人骇然的担子。托付给他守护的，不仅是 120,000,000 同胞的福祉，还常常包括世界的和平交往。他手一翻，一支庞大舰队的炮火便会在世界上任何地方开动，携去死亡与毁灭的铁腕威力。他的任命权授予他执掌司法、科处刑罚、宣告各州议会与国会的立法无效的权力，并使他端坐于国家命脉的审判席上。政府的文武官员，除国会与法院之外，几乎全凭他的意旨而居其位。他可以任命，也可以罢免。政府岁入的数十亿美元，在他指挥下征收与开支。法律由国会制定，使法律得以施行的却是总统。牵涉如此之广的权力，从未授予过任何在位的君主。
+
+总统尽管不妨广求高明之见，最终的裁断却只能出于他自己。这份责任无人能与他分担，无人能替他作决定。他站在万事汇流的中心，那是别人谁也站不了的地方。旁人有了过失，可以撤换，往往还能补救；他却无从退避。他的决定是最终的，而且通常无可挽回。这便构成了他那令人骇然的担子。托付给他守护的，不仅是 120,000,000 同胞的福祉，还常常包括世界的和平交往。他手一翻，一支庞大舰队的炮火便会在世界上任何地方开动，携去死亡与毁灭的铁腕威力。他的任命赋予获任者执掌司法、科处刑罚、宣告各州议会与国会的立法无效之权，并使其端坐于国家命脉的审判席上。政府的文武官员，除国会与法院之外，几乎全凭他的意旨而居其位。他可以任命，也可以罢免。政府岁入的数十亿美元，在他指挥下征收与开支。法律由国会制定，使法律得以施行的却是总统。牵涉如此之广的权力，从未授予过任何在位的君主。
 
 然而总统行使权力，仍须依照宪法与法律。他实在是人民的代理人，履行人民托付给他的职能。宪法明确将行政权授予他。有些总统似乎把它解释成一种授权：凡宪法或法律未明文禁止的事，皆可施行。另一些总统则认为，他们的权力只及于宪法与法律明文许可之事。在我看来，这向来是个假设性的问题，预先妄下断语纯属徒劳。更好的做法，似乎是等问题出现，再就事论事地裁决。据说杰斐逊（Jefferson）曾认为，扩张合众国领土并无宪法依据；可当事真临头，他毫不迟疑地谈成了路易斯安那购地（Louisiana Purchase）。在一切寻常场合，赋予总统的各项特定权力，足以谋国家的福祉。有此，他已足够。
 
@@ -2047,7 +2052,8 @@ A competent man is assigned from the State Department to have the management of 
 These social functions are almost as much a part of the life of official Washington as a session of the Congress or a term of the Supreme Court. The season opens with the Cabinet dinner. Following this come the Diplomatic reception, the Diplomatic dinner, then the Judicial reception, the Supreme Court dinner, then the Congressional reception and the Speaker’s dinner, with the last reception of the year tendered to the Army and Navy. About fifty guests assemble at the dinners, except that given to the diplomats, when the presence of the Ambassadors or Ministers, with their wives, of all countries represented in Washington brings the number up to about ninety. The Marine Band is in attendance on all these occasions. Following the dinners a short musical recital by famous artists is given in the East Room, to which many additional guests are invited.
 
 ===Chinese===
-外国向总统的一切接洽，都经由国务院。大使或公使呈递国书时，由副国务卿将他带到白宫，引进绿厅（Green Room）。总统携副官在蓝厅（Blue Room）站定之后，外交官被引至驾前。他以一段简短的正式致辞呈上国书，总统致以同样的答词。双方表达过彼此的友好与善意，外交官的随员再被引进一一引见，随后礼成退下。除这类正式引见外国官员的场合外，白宫的礼节要求：在场宾客须待总统与白宫女主人退场之后，方可离去。
+
+外国向总统的一切接洽，都经由国务院。大使或公使呈递国书时，由副国务卿将他带到白宫，引进绿厅（Green Room）。总统携副官在蓝厅（Blue Room）站定之后，外交官被引至总统面前。他以一段简短的正式致辞呈上国书，总统致以同样的答词。双方表达过彼此的友好与善意，外交官的随员再被引进一一引见，随后礼成退下。除这类正式引见外国官员的场合外，白宫的礼节要求：在场宾客须待总统与白宫女主人退场之后，方可离去。
 
 国务院另派一位干员，负责打理白宫的官方社交事务。他手下有一支不小的班底，设在楼下一间地下室里，称为社交局（Social Bureau）。凡留下名帖的人、凡招待会应当邀请的官员，他们都细心造册，并不时修订，以应人事变迁。这些活动虽归总统督导，应付它们最有效的办法，却是备一位能干的白宫女主人。将近二十五年前我作的那番选择，常有人称许。这些社交事务大半握在柯立芝夫人手里，以致常常要到宴前在蓝厅迎宾、与客人见面时，我才知道今晚到场的都是哪些人。
 
@@ -2173,9 +2179,10 @@ The more experience I have had in making appointments, the more I am convinced t
 In determining upon all his actions, however, the President has to remember that he is dealing with two different minds. One is the mind of the country, largely intent upon its own personal affairs, and, while not greatly interested in the government, yet desirous of seeing it conducted in an orderly and dignified manner for the advancement of the public welfare. Those who compose this mind wish to have the country prosperous and are opposed to unjust taxation and public extravagance. At the same time they have a patriotic pride which moves them with so great a desire to see things well done that they are willing to pay for it. They gladly contribute their money to place the United States in the lead. In general, they represent the public opinion of the land.
 
 ===Chinese===
+
 谁都知道，财宝在哪里，心就在哪里。一个人既已把个人利益与名誉押在一项公职的作为上，他若失足，不会是因为旧日的关系，只会因为他是个坏人。能打动他的那些利害，也能打动任何一个坏人，与过往履历无关。任命职位上我们所需要的，是有学识、有阅历、更有足够的品格抵御诱惑的人。这一标准若能守住，他们先前的活动何妨之有；这一标准若守不住，凡能想出的对其过往职业的限制，都将无济于事。
 
-任命的经验愈多，我愈相信，给任命权设限的种种尝试都是错误。凡能觅得称职之人，皆应可以选用。一旦在居住地、行业或职业上设限，几乎总有这样的事：某个人人公认可谓最合适的人选，却被这些人为的条款刷掉。只要参议院握有驳回提名的权力，纵使总统的选择得到最大限度的自由，他滥用职权的危险也微乎其微。一切出缺，若都径直任命所能寻得的最佳才具与品格之士补任，公务必有大进。民间企业正是这样办的。改行他途，政府的各项运作都要受掣肘。
+任命的经验愈多，我愈相信，给任命权设限的种种尝试都是错误。凡能觅得称职之人，皆应可以选用。一旦在居住地、行业或职业上设限，几乎总有这样的事：某个人人公认最合适的人选，却被这些人为的条款刷掉。只要参议院握有驳回提名的权力，纵使总统的选择得到最大限度的自由，他滥用职权的危险也微乎其微。一切出缺，若都径直任命所能寻得的最佳才具与品格之士补任，公务必有大进。民间企业正是这样办的。改行他途，政府的各项运作都要受掣肘。
 
 然而总统在决定一切行动时，须记着自己面对的是两种不同的心智。一种是全国的心智：大体专注于各自的私事，对政府虽无大兴趣，却盼望它治理得井然、庄重，以增进公共福祉。构成这种心智的人们，愿国家昌盛，反对不公的赋税与公共靡费。同时，他们怀有爱国的自豪，巴不得诸事办得漂亮，为此甘愿出钱。他们乐于解囊，使合众国居于各国之先。大体而言，他们代表这块土地上的舆论。
 
@@ -2269,7 +2276,7 @@ It is difficult for men in high office to avoid the malady of self-delusion. The
 
 ===Chinese===
 
-我自己的健康虽几乎是完美的，但职责极为繁重，10 年将是极沉重的负担。对白宫女主人而言，这年月尤其漫长。柯立芝夫人的健康素来胜于常人，但我不信她在那里再住满 10 年，体力会没有受损之虞。
+我自己的健康虽几乎是完美的，但职责极为繁重，10 年将是极沉重的负担。对白宫女主人而言，这年月尤其漫长。柯立芝夫人的健康素来胜于常人，但我不信她在那里住满 10 年，体力会没有受损之虞。
 
 总统不但不该自私，还应当避免自私的形迹。一个看上去恋栈逐位的人，人民是不会信任的。
 
@@ -2319,7 +2326,7 @@ They have only the same title to nobility that belongs to all our citizens, whic
 
 我们的总统取自人民。让他们重返人民中间，是件有益的事。我出自他们，愿重为他们中的一员。
 
-我们的总统虽然个个都有良好的血统家世作底蕴，真正生于帝王之家的却寥寥无几。所幸他们离任后不由公费供养，人们也就不指望他们做出助长有闲阶级的榜样。
+我们的总统虽然个个都有良好的血统家世作底蕴，真正生于豪门显贵之家的却寥寥无几。所幸他们离任后不由公费供养，人们也就不指望他们做出助长有闲阶级的榜样。
 
 他们与全体公民一样，只拥有同一种高贵的头衔——建立在功业与品格之上的那一种——所以大可不必自命高人一等。他们从事某种体面的职业，与常人一样地服务社会，正是得体的。
 
@@ -2335,9 +2342,9 @@ Although I did not know it at the time, months later I found that Washington sai
 
 我们的国家不相信怠惰。它敬重辛勤劳作。我想再以一介平民的身份为国效力。
 
-作公开声明时，我在措辞上十分审慎。有人后来表示，当我说出「我不选择竞选」（I do not choose to run）时，他们对我的本意感到困惑。
+作公开声明时，我在措辞上十分审慎。有人后来表示，当我说出“我不选择竞选”（I do not choose to run）时，他们对我的本意感到困惑。
 
-虽然我当时并不知晓，几个月后我发现，华盛顿说的实际上是同一回事。当然，他在《告别演说》里说的也不比我更多——在那里他宣布，「选择与审慎」邀请他归隐。
+虽然我当时并不知晓，几个月后我发现，华盛顿说的实际上是同一回事。当然，他在《告别演说》里说的也不比我更多——在那里他宣布，“选择与审慎”邀请他归隐。
 
 ===Original===
 
@@ -2383,7 +2390,7 @@ When the convention assembles it is almost certain that it will look about to se
 
 我能设想这样一种局面：总统行使职权的影响来择定继任者，或属正当。上一次初选并不存在这种局面。本党有的是现成的可用之才，候选人实在应当出自人民自己的选择。如今这么多州都有了直接表达选民意愿的法律，尤其应当如此。
 
-在任总统凭借他对代表大会的影响，在继任者的提名上大有可为；然而「人选是被他强加的」这种感觉，会使获提名者背上沉重的包袱。
+在任总统凭借他对代表大会的影响，在继任者的提名上大有可为；然而“人选是被他强加的”这种感觉，会使获提名者背上沉重的包袱。
 
 代表大会开会时，几乎必先环顾各方，看哪位候选人在民间声势最盛；除非冒出什么特别的欠缺，大会便会提名此人。
 

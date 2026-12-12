@@ -8,7 +8,8 @@ Witham wore this air of detachment when Simon and Sarah came to it today, as if 
 He made as if to draw up at the house of a well-known doctor in the town, but Sarah stopped him before he reached the kerb. “Nay, nay,” she said nervously, “it’ll likely bide. I don’t know as I’m that fain to hear what he’s got to say. Anyway, I’d a deal sooner get my marketing done first.”
 
 ===Chinese===
-所有古老而有历史的城镇，似乎总在某些日子里显得更古旧、更有意蕴。但这些古老而丰饶的日子，也往往最为疏离。城镇仿佛敛容退避，沉思自己的过往。凭借某种自身的魔力，它们剔除一切最新的点缀——图书馆、车库、崭新的市政厅——只让你看到蜿蜒的巷弄，倾斜的墙垣与苔痕斑驳的屋顶。目光轻易便能捕捉那些看了一辈子却从未真正看见的东西：镌刻着石刻年份的碑石、漆色斑驳、凌驾于磨损廊柱之上的房屋、夹在店铺间的灰色竖框窗老屋。古老的颜料与图案在熟悉的招牌上突兀地显现，客栈的古老名字在耳中奏出新的乐音。河畔的母教堂仿佛因拱顶上萦绕的祈祷之重而俯首尘埃。圣坛中的旗帜似乎比上周更显脆弱。整座城镇的神魂沉落下去，宛如黄昏时分老人的眼睑低垂。
+
+所有古老而有历史的城镇，似乎总在某些日子里显得更古旧、更有意蕴。但这些古老而丰饶的日子，也往往最为疏离。城镇仿佛敛容退避，沉思自己的过往。凭借某种自身的魔力，它们剔除一切最新的点缀——图书馆、车库、崭新的市政厅——只让你看到蜿蜒的巷弄，倾斜的墙垣与苔痕斑驳的屋顶。目光轻易便能捕捉那些看了一辈子却从未真正看见的东西：镌刻着石刻年份的碑石、漆色斑驳、凌驾于磨损廊柱之上的房屋、夹在店铺间的灰色竖框窗老屋。古老的颜料与图案在熟悉的招牌上突兀地显现，客栈的古老名字在耳中奏出新的乐音。河畔的母教堂仿佛因拱顶上萦绕的祈祷之重而俯首尘埃。圣坛地面铺的石板似乎比上周更显脆弱。整座城镇的神魂沉落下去，宛如黄昏时分老人的眼睑低垂。
 
 西蒙（Simon）和萨拉（Sarah）今日来到威瑟姆（Witham）时，这座城便带着这副疏离的神情，仿佛从一年中最热闹的盛景之一抽身而退。长长的主街起伏绵延，除此之外却像筑在山坡台地上一般延伸，沿途散落着形形色色的路人。闲散的车流自动地阻塞又疏通，宛如一群深谙彼此习性的人自然形成的默契。人行道上簇拥着成群的交谈者，随意溢流到街道上。马头从他们肩后探出，车轮抵在他们膝边，既未扰动他们的谈话，也未惊扰他们的心神。牧羊犬紧贴主人脚跟，或是歪着脑袋从马蹄间溜过。店铺里人满为患，但那些在外面闲逛等候的人总能找到熟人消磨时光。西蒙经过时，他的老伙计们朝他扬扬头，忙碌的主妇们则在马鼻子前匆匆走过时颔首致意。
 
@@ -44,9 +45,10 @@ A door opened at the end of the dark passage, showing a warm parlour with flower
 Sarah, shaken and faint, and longing to sit down, yet hesitated as if afraid to step inside. It seemed to her, as she paused, that there was some ordeal in front of her which she could not face. Her heart beat and her throat was dry, and though she longed to go in, she was unable to stir. The man inside saw her against a background of misty yard, a white face and homely figure dressed in threadbare black. Once or twice his gaze left her to dwell on Simon, but it was always to the more dramatic figure that it returned. There was a current in the passage, full and sweeping like the wind that went before the still, small Voice of God. Sarah was caught by it, urged forward, filled with it with each breath. But even as she lifted her foot she heard a woman’s voice in the room beyond.
 
 ===Chinese===
-但萨拉坚称自己一点也不担心医生的事。她说自己原本好好的，只是突然间浑身不对劲。“兴许是站了那么久，听你跟那个铁皮人为了辆车吵吵闹闹！”她抖着嗓子补充道。“我敢说你为那事儿闹得天翻地覆。马车停在原处挺好。”
 
-“我就是受不了那些开铁皮车的家伙！”西蒙嘟囔着，垂头丧气却仍怒气未消。“不过别管那个了。进去坐下吧。要是我碰见梅，就让她来瞧你。”
+但萨拉坚称自己一点也不担心医生的事。她说自己原本好好的，只是突然间浑身不对劲。“兴许是站了那么久，听你跟那个开汽车的家伙为了辆车吵吵闹闹！”她抖着嗓子补充道。“我敢说你为那事儿闹得天翻地覆。马车停在原处挺好。”
+
+“我就是受不了那些开汽车的家伙！”西蒙嘟囔着，垂头丧气却仍怒气未消。“不过别管那个了。进去坐下吧。要是我碰见梅，就让她来瞧你。”
 
 黑暗过道尽头的一扇门开了，露出一间温暖的客厅，摆着鲜花，挂着深红的百叶窗。矮胖的女房东摇摇摆摆地朝他们走来，边走边说，她欢迎的声音振动先于她本人如浪潮般涌来。右边墙上又开了一扇门，一个男人从后面幽暗的角落探出头来。
 

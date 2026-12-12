@@ -25,10 +25,10 @@ Tom Anderson was the servant of a wealthy planter, who lived in the city of C﻿
 As they passed along, they were met by another servant, who said in hurried tones, but with a glad accent in his voice:﻿—
 
 ===Chinese===
+
 汤姆·安德森是北卡罗来纳 C—— 城一位富有种植园主家的仆人。这位种植园主已是桑榆暮景；早年间的他，冬天大半光阴都耗在州首府和首都里谈政治，夏天便到各处游乐胜地和温泉疗养地消磨岁月。他的种植园都交由监工照管，监工们又雇下黑人领班，帮着他们督耕田亩、管束人手。无奈老年体衰的种种病痛步步相逼，他便退出了操劳的生活，把产业的管理交到儿子们手里。罗伯特·约翰逊和托马斯·安德森替各自的主家在集市上置办好了吃食，一路往回走。两人看上去轻快得很、无忧无虑，一路说说笑笑、互相打趣；可时不时地，其中一个先偷偷四下一望，便凑到另一个耳边，悄悄递上几句战场的消息——那时南北双方正打得难解难分，像两扇巨大的磨盘，正把奴隶制碾作齑粉。
 
-走着走着，他们又迎面碰上一个仆人。那人语声匆匆，嗓音里却透着欢喜：——
-
+走着走着，他们又迎面碰上一个仆人。那人语声匆匆，嗓音里却透着欢喜：
 
 ===Original===
 “Did you see de fish in de market dis mornin’? Oh, but dey war splendid, jis’ as fresh, as fresh kin be.”
@@ -72,12 +72,12 @@ Entering his home, Robert set his basket down. In one arm he held a bundle of pa
 “Oh, sho, chile,” said Linda, “I can’t read de newspapers, but ole Missus’ face is newspaper nuff for me. I looks at her ebery mornin’ wen she comes inter dis kitchen. Ef her face is long an’ she walks kine o’ droopy den I thinks things is gwine wrong for dem. But ef she comes out yere looking mighty pleased, an’ larffin all ober her face, an’ steppin’ so frisky, den I knows de Secesh is gittin’ de bes’ ob de Yankees. Robby, honey, does you really b’lieve for good and righty dat dem Yankees is got horns?”
 
 ===Chinese===
-回到家中，罗伯特放下手里的篮子。他一只胳膊底下还夹着一沓报纸，是从火车上取来预备卖给寄膳寄宿客人的——他们都急着想听到战场来的消息。他抽出其中一份，小心地四下望了望，压低声音对厨娘琳达（Linda）说：——
+
+回到家中，罗伯特放下手里的篮子。他一只胳膊底下还夹着一沓报纸，是从火车上取来预备卖给寄膳寄宿客人的——他们都急着想听到战场来的消息。他抽出其中一份，小心地四下望了望，压低声音对厨娘琳达（Linda）说：
 
 “报纸上来了顶好的消息。分裂派被打得落花流水。北佬把他们打得连靴子都跑丢了。报上登得满满的。我告诉你，今儿早上这鸡蛋和黄油，新鲜得很呐。”
 
 “嗐，孩子，”琳达说，“俺不识字，看不了报纸，可老女主人的那张脸，对俺来说就是顶够用的报纸。她每天早上进这厨房，俺都瞧她的脸色。她要是脸拉得老长、走道儿蔫头耷脑的，俺就知道他们那边要倒霉。可她要是出来的时候一脸高兴，笑得满脸开花，脚步踩得欢欢实实的，俺就知道是分裂派占了北佬的上风。罗比，乖孩子，你当真真儿地信，那些北佬头上长着犄角吗？”
-
 
 ===Original===
 “Of course not.”
@@ -89,13 +89,14 @@ Entering his home, Robert set his basket down. In one arm he held a bundle of pa
 “Anyhow, Bobby, things goes mighty contrary in dis house. Ole Miss is in de parlor prayin’ for de Secesh to gain de day, and we’s prayin’ in de cabins and kitchens for de Yankees to get de bes’ ob it. But wasn’t Miss Nancy glad wen dem Yankees run’d away at Bull’s Run. It was nuffin but Bull’s Run an’ run away Yankees. How she did larff and skip ’bout de house. An’ den me thinks to myself you’d better not holler till you gits out ob de woods. I specs ’fore dem Yankees gits froo you’ll be larffin tother side ob your mouf. While you was gone to market ole Miss com’d out yere, her face looking as long as my arm, tellin’ us all ’bout de war and saying dem Yankees whipped our folks all to pieces. And she was ’fraid dey’d all be down yere soon. I thought they couldn’t come too soon for we. But I didn’t tell her so.”
 
 ===Chinese===
+
 “当然不信。”
 
 “嗐，俺可是听人这么说的来着。”
 
 “那你可是听了句弥天大谎喽。”
 
-“还有哇，博比，这个家里的日子，净是拧着来的事儿。老女主人坐在客厅里，祷告分裂派打赢这一仗；俺们呢，在小木屋里、厨房里祷告，求北佬得胜。可布尔溪（Bull’s Run）那一仗，北佬撒腿溃逃的时候，南希小姐（Miss Nancy）那个高兴哟！那阵子满耳朵不是布尔溪，就是逃跑的北佬。她又是笑又是蹦，满屋子转悠。俺心里就琢磨：你呀，还没走出林子，最好先别嚷嚷。俺估摸着，等那些北佬打完了这仗，你就要笑不成、改哭喽。你上集市去的那会儿，老女主人出来到这儿，脸拉得跟俺的胳膊一样长，跟俺们大讲这场仗，说北佬把俺们这边的人打得七零八落。她还生怕他们不多日子就要打到这里来。俺倒寻思，他们来得越快才越好呢。可这话俺没说给她听。”
+“还有哇，鲍勃，这个家里的日子，净是拧着来的事儿。老女主人坐在客厅里，祷告分裂派打赢这一仗；俺们呢，在小木屋里、厨房里祷告，求北佬得胜。可布尔溪（Bull’s Run）那一仗，北佬撒腿溃逃的时候，南希小姐（Miss Nancy）那个高兴哟！那阵子满耳朵不是布尔溪，就是逃跑的北佬。她又是笑又是蹦，满屋子转悠。俺心里就琢磨：你呀，还没走出林子，最好先别嚷嚷。俺估摸着，等那些北佬打完了这仗，你就要笑不成、改哭喽。你上集市去的那会儿，老女主人出来到这儿，脸拉得跟俺的胳膊一样长，跟俺们大讲这场仗，说北佬把俺们这边的人打得七零八落。她还生怕他们不多日子就要打到这里来。俺倒寻思，他们来得越快才越好呢。可这话俺没说给她听。”
 
 ===Original===
 “No, I don’t expect you did.”
@@ -158,12 +159,12 @@ Just then the bell rang, and Robert, answering, found Mrs. Johnson suffering fr
 “Lem me see. Las’ Sunday we had it in Gibson’s woods; Sunday ’fore las’, in de old cypress swamp; an’ nex’ Sunday we’el hab one in McCullough’s woods. Las’ Sunday we had a good time. I war jis’ chock full an’ runnin’ ober. Aunt Milly’s daughter’s bin monin all summer, an’ she’s jis’ come throo. We had a powerful time. Eberythin’ on dat groun’ was jis’ alive. I tell yer, dere was a shout in de camp.”
 
 ===Chinese===
-“博比，”他回来的时候，她说道，“俺琢磨着，俺们该趁早办一场祈祷会了。”
+
+“鲍勃，”他回来的时候，她说道，“俺琢磨着，俺们该趁早办一场祈祷会了。”
 
 “我赞成。打算在哪儿办呢？”
 
 “让俺想想。上个礼拜天，俺们是在吉布森树林（Gibson’s woods）开的；再上个礼拜天，是在老柏树沼泽；下个礼拜天，俺们要在麦卡洛克树林（McCullough’s woods）开一场。上个礼拜天那一场可真好。俺只觉得心里满满当当，直往外溢。米莉大婶（Aunt Milly）的闺女哀恸认罪了一整个夏天，如今总算渡过来啦。那一场大有能力，那块地上样样都是活的。俺告诉你们，营盘里响起了一片欢呼。”
-
 
 ===Original===
 “Well, you had better look out, and not shout too much, and pray and sing too loud, because, ’fore you know, the patrollers will be on your track and break up your meetin’ in a mighty big hurry, before you can say ‘Jack Robinson.’ ”
@@ -175,14 +176,14 @@ Just then the bell rang, and Robert, answering, found Mrs. Johnson suffering fr
 “Now, Bob, you sen’ word to Uncle Dan’el, Tom Anderson, an’ de rest ob dem, to come to McCullough’s woods nex’ Sunday night. I want to hab a sin-killin’ an’ debil-dribin’ time. But, boy, you’d better git out er yere. Ole Miss’ll be down on yer like a scratch cat.”
 
 ===Chinese===
+
 “唉，你们可得留点儿神，欢呼别太欢，祷告唱诗也别太响；不然说不上什么时候，巡逻队就循声追来，还没等你喊出一声‘杰克·罗宾逊’，就把你们的聚会冲个七零八落。”
 
-“哦，那个俺们自有防备。俺们有一口好好儿的大锅，去年冬天裂了道缝，可还盛得住好些水呢；俺们把它搁在一个地方，在那儿能跟它说上体己话。俺们自有俺们的快活日子。俺还要你礼拜天夜里来，把那些好鸡蛋、好鱼、好黄油的事儿，全都说给俺们听听。记住俺的话，博比，俺们大伙儿全都要得自由啦。俺在一幅异象里看得真真儿的，就像看见你脸上长的鼻子一样分明。”
+“哦，那个俺们自有防备。俺们有一口好好儿的大锅，去年冬天裂了道缝，可还盛得住好些水呢；俺们把它搁在一个地方，在那儿能跟它说上体己话。俺们自有俺们的快活日子。俺还要你礼拜天夜里来，把那些好鸡蛋、好鱼、好黄油的事儿，全都说给俺们听听。记住俺的话，鲍勃，俺们大伙儿全都要得自由啦。俺在一幅异象里看得真真儿的，就像看见你脸上长的鼻子一样分明。”
 
 “好啊，我但愿你的异象有个圆满的结果，也盼着这些鸡蛋搁得住、黄油保得新鲜，一直新鲜到我们下次聚会。”
 
 “还有，鲍勃，你捎信给丹尼尔大叔、汤姆·安德森，还有其余那几位，叫他们下个礼拜天夜里到麦卡洛克树林来。俺要办一场消罪孽、赶魔鬼的大会。不过，孩子，你顶好快些离开这儿。老女主人发起威来，可要像只抓人的野猫一样朝你扑下来啦。”
-
 
 ===Original===
 Although the slaves were denied unrestricted travel, and the holding of meetings without the surveillance of a white man, yet they contrived to meet by stealth and hold gatherings where they could mingle their prayers and tears, and lay plans for escaping to the Union army. Outwitting the vigilance of the patrollers and home guards, they established these meetings miles apart, extending into several States.

@@ -1,32 +1,3 @@
-## Endnotes / 尾注
-
-===Original===
-
-- 
-
-
-See this case, as touchingly related, in *Oliver Twist*, by Dickens. ↩︎
-
-===Chinese===
-
-- 
-
-
-此事之动人描述，详见狄更斯所著《雾都孤儿》。 ↩︎
-
-===Original===
-
-- 
-					
-
-The Temperance Band. ↩︎
-
-===Chinese===
-
-- 
-					
-
-禁酒乐队。 ↩︎
 ## Eliza Harris / 伊莱扎·哈里斯
 
 ===Original===
@@ -87,7 +58,7 @@ Her "star-spangled banner"—o'er millions of slaves?
 啊！我该如何诉说祖国蒙羞的耻辱？
 那荣耀上的污点，该如何为它们命名？
 怎能说她的旗帜在嘲弄中飘扬——
-那"星条旗"——飘扬在百万奴隶之上？
+那“星条旗”——飘扬在百万奴隶之上？
 
 ===Original===
 How say that the lawless may torture and chase
@@ -172,8 +143,6 @@ For the child of her love is no longer a slave!
 她将母亲深情的吻印在他额上：
 啊！贫困、危险与死亡她都不惧，
 因为她心爱的孩子不再是奴隶！
-
----
 
 ## The Soul / 灵魂
 
@@ -297,8 +266,6 @@ But the weight of the balance would still be light.
 也会使白昼昏暗，黑夜晦暗——
 然而天平上的分量依然轻如鸿毛。
 
----
-
 ## The Syrophenician Woman / 叙利亚腓尼基妇人
 
 ===Original===
@@ -332,8 +299,8 @@ But as though she was unheard,
 Jesus answered not a word.
 
 ===Chinese===
-"主啊！"她悲切地呼喊，
-"救救！啊，救救我的孩子免于一死！"
+“主啊！”她悲切地呼喊，
+“救救！啊，救救我的孩子免于一死！”
 然而仿佛未被听见，
 耶稣一言不发。
 
@@ -347,7 +314,7 @@ Down she knelt in anguish wild—
 怀着任何力量都无法动摇的决心，
 怀着女子炽烈的爱，
 她痛苦地跪倒在地——
-"夫子！救救，啊！救救我的孩子！"
+“夫子！救救，啊！救救我的孩子！”
 
 ===Original===
 "'Tis not meet," the Saviour said,
@@ -356,10 +323,10 @@ I am only sent to seek
 Israel's lost and scattered sheep."
 
 ===Chinese===
-"不可如此，"救主说，
-"将儿女的饼丢给狗吃是不合适的；
+“不可如此，”救主说，
+“将儿女的饼丢给狗吃是不合适的；
 我只被差遣去寻找
-以色列那迷失四散的羊群。"
+以色列那迷失四散的羊群。”
 
 ===Original===
 "True," she said, "Oh gracious Lord!
@@ -368,10 +335,10 @@ But the humblest, meanest, may
 Eat the crumbs they cast away."
 
 ===Chinese===
-"确实如此，"她说，"哦，恩慈的主！
+“确实如此，”她说，“哦，恩慈的主！
 你的话真实而信实：
 但最卑微、最贫贱的人，
-也可以吃掉他们丢弃的碎屑。"
+也可以吃掉他们丢弃的碎屑。”
 
 ===Original===
 "Woman," said th' astonish'd Lord,
@@ -380,12 +347,10 @@ By thy faith that knows no fail,
 Thou hast ask'd, and shalt prevail."
 
 ===Chinese===
-"妇人啊，"惊讶的主说，
-"就照你所说的成全吧！
+“妇人啊，”惊讶的主说，
+“就照你所说的成全吧！
 凭你那永不退却的信心，
-你已祈求，就必得胜。"
-
----
+你已祈求，就必得胜。”
 
 ## The Slave Mother / 奴隶母亲
 
@@ -509,8 +474,6 @@ Is breaking in despair.
 她是一位母亲，她的心
 在绝望中碎裂。
 
----
-
 ## Bible Defence of Slavery / 为奴隶制辩护的圣经
 
 ===Original===
@@ -556,7 +519,7 @@ Brings to the shrine of Slavery
 The sacrifice of truth!
 
 ===Chinese===
-一位"可敬的"人，他的光本应
+一位“可敬的”人，他的光本应
 指引长者与青年，
 却将真理的牺牲
 献于奴隶制的祭坛！
@@ -584,8 +547,6 @@ Make heathens at your doors!
 为他们黑暗的海岸代求，
 请记住奴隶制的残忍之手
 正在你们门前制造异教徒！
-
----
 
 ## Ethiopia / 埃塞俄比亚
 
@@ -673,8 +634,6 @@ And find redress from God.
 你痛苦的呼喊必将抵达
 上帝那里，获得昭雪。
 
----
-
 ## The Drunkard's Child / 酒鬼的孩子
 
 ===Original===
@@ -722,8 +681,8 @@ Lit up the glazing eye;
 ===Chinese===
 一丝认出的微笑
 点亮了那只失神的眼睛；
-"我很高兴，"那目光仿佛在说，
-"你来看我死去。"
+“我很高兴，”那目光仿佛在说，
+“你来看我死去。”
 
 ===Original===
 That smile reached to his callous heart,
@@ -756,9 +715,9 @@ Had scathed, and left their trace.
 And kiss me ere I go.
 
 ===Chinese===
-"父亲！"垂死的孩子说，
+“父亲！”垂死的孩子说，
 （声音微弱而低沉，）
-"啊！把我紧紧搂在你心口，
+“啊！把我紧紧搂在你心口，
 在我离去前吻我。
 
 ===Original===
@@ -771,7 +730,7 @@ Say, will you meet me there?"
 明亮的天使在召唤我离去，
 去往那美丽的圣城——
 啊！父亲，在我走之前告诉我，
-你在那里会与我相见吗？"
+你在那里会与我相见吗？“
 
 ===Original===
 He clasped him to his throbbing heart,
@@ -781,7 +740,7 @@ His first-born and his dead!
 
 ===Chinese===
 他将孩子紧紧搂在跳动的心口，
-"我会！我会！"他说；
+“我会！我会！”他说；
 恳求停止了——父亲怀抱着
 他的长子，也怀抱着他的亡者！
 
@@ -789,13 +748,13 @@ His first-born and his dead!
 The marble brow, with golden curls,
 Lay lifeless on his breast;
 Like sunbeams on the distant clouds
+Which line the gorgeous west.
 
 ===Chinese===
 那大理石般的额头，金色的卷发，
 了无生气地伏在他胸前；
-如同阳光投射在远方的云层上
-
----
+如同阳光投射在远方的云层上，
+镶嵌着瑰丽西天的边缘。
 
 ## The Slave Auction / 奴隶拍卖
 
@@ -809,7 +768,7 @@ Revealed their anguish and distress.
 拍卖开始了——年轻的姑娘们在那里，
 在悲惨中无助无援。
 她们被压抑的啜泣充满绝望，
-诉说着她们的痛苦与不幸。
+诉说着她们的痛苦与不幸。幸。
 
 ===Original===
 And mothers stood with streaming eyes,
@@ -871,15 +830,13 @@ Will press the life-drops from the heart.
 那沉闷而沉重的重压
 如何将生命之血从心脏中挤压出来。
 
----
-
 ## The Revel / 狂欢
 
 ===Original===
 "He knoweth not that the dead are there."
 
 ===Chinese===
-"他不知道死者在那里。"
+“他不知道死者在那里。”
 
 ===Original===
 In yonder halls reclining
@@ -940,8 +897,6 @@ That the dead, the dead are there!
 他们会战栗、惊跳、颤抖，
 他们会疯狂地哭泣——
 死者，死者就在那里！
-
----
 
 ## That Blessed Hope / 那蒙福的盼望
 
@@ -1005,8 +960,6 @@ I may that crown obtain!
 当祂带来生命的冠冕，
 我便能获得那冠冕！
 
----
-
 ## The Dying Christian / 临终的基督徒
 
 ===Original===
@@ -1068,8 +1021,6 @@ A spirit pure and bright.
 如爱与光明之物；
 但我们感到她永远活着，
 一个纯洁而明亮的灵魂。
-
----
 
 ## Report / 友人忠告
 
@@ -1181,8 +1132,6 @@ And make her your wife.
 就敞开心扉，
 让她成为你的妻子吧。
 
----
-
 ## Advice to the Girls / 给姑娘们的忠告
 
 ===Original===
@@ -1221,15 +1170,13 @@ At least has common sense.
 纵然没有天赋的头脑，
 至少也有常理。
 
----
-
 ## Saved by Faith / 因信得救
 
 ===Original===
 "She said, if I may but touch his clothes, I shall be whole."
 
 ===Chinese===
-"她说，我只要摸他的衣裳，就必痊愈。"
+“她说，我只要摸他的衣裳，就必痊愈。”
 
 ===Original===
 Life to her no brightness brought,
@@ -1288,8 +1235,8 @@ All my suffering shall depart."
 ===Chinese===
 在希望与恐惧交织的激励下，
 她焦虑的心如此思索；
-"如果我靠近触摸他，
-一切痛苦都将离去。"
+“如果我靠近触摸他，
+一切痛苦都将离去。”
 
 ===Original===
 "While the crowd around him stand,
@@ -1298,8 +1245,8 @@ Forth she reached her timid hand—
 As she touched her sickness fled.
 
 ===Chinese===
-"趁人群站在他周围，
-我要去触摸，"受苦者说；
+“趁人群站在他周围，
+我要去触摸，”受苦者说；
 她怯怯地伸出她的手——
 一触摸，疾病便逃遁了。
 
@@ -1310,10 +1257,10 @@ From the crowd a voice replied,
 "Why inquire in such a throng?"
 
 ===Chinese===
-"谁摸了我？"耶稣喊道；
-"有能力从我身上出去了。"
+“谁摸了我？”耶稣喊道；
+“有能力从我身上出去了。”
 人群中有人回答，
-"在这么拥挤的人群中，何必问呢？"
+“在这么拥挤的人群中，何必问呢？”
 
 ===Original===
 Faint with fear through every limb,
@@ -1325,7 +1272,7 @@ Tremblingly she knelt to him,
 恐惧使她全身颤抖无力，
 然而感恩让她无法否认，
 她颤巍巍地跪在他面前，
-"主啊！"她回答，"是我！"
+“主啊！”她回答，“是我！”
 
 ===Original===
 Kindly, gently, Jesus said—
@@ -1336,10 +1283,8 @@ Child! thy faith has made thee whole!"
 ===Chinese===
 耶稣慈爱温柔地说——
 那话语如香膏抚慰她的灵魂——
-"平安降临你身！
-女儿！你的信救了你！"
-
----
+“平安降临你身！
+女儿！你的信救了你！”
 
 ## Died of Starvation / 饿死
 
@@ -1352,7 +1297,7 @@ In vain the poor man plead.
 ===Chinese===
 他们将他投入监狱，
 因为他讨要面包；
-"我的妻子在挨饿——快死了！"
+“我的妻子在挨饿——快死了！”
 穷人徒劳地哀求。
 
 ===Original===
@@ -1387,7 +1332,7 @@ On the remnant of her life.
 
 ===Chinese===
 他在狱中恳求他们，
-"啊，让我去找我的妻子！"
+“啊，让我去找我的妻子！”
 因为他知道匮乏正蚕食着
 她所剩无几的生命。
 
@@ -1399,7 +1344,8 @@ Fever scorching through her brain.
 
 ===Chinese===
 那天夜里，他的妻子痛苦地呻吟，
-卧在床上；饥饿啃噬着她的内脏，
+卧在病榻之上；
+饥饿啃噬着她的内脏，
 高热灼烧着她的头脑。
 
 ===Original===
@@ -1498,15 +1444,13 @@ She had died for want of bread.
 因为悲痛的丈夫深知，
 她是因缺少面包而死。
 
----
-
 ## A Mother's Heroism / 母亲的英勇
 
 ===Original===
 When the noble mother of **Lovejoy** heard of her son's death, she said, "It is well! I had rather he should die so than desert his principles."
 
 ===Chinese===
-当**洛夫乔伊**（Lovejoy）崇高的母亲得知儿子的死讯时，她说："这很好！我宁愿他这样死去，也不愿他背弃自己的原则。"
+当**洛夫乔伊**（Lovejoy）崇高的母亲得知儿子的死讯时，她说：“这很好！我宁愿他这样死去，也不愿他背弃自己的原则。”
 
 ===Original===
 The murmurs of a distant strife
@@ -1565,8 +1509,8 @@ But light flashed to her eye:
 ===Chinese===
 唇上的血色和额头的红润褪去——
 但光芒闪入她的眼中：
-"这很好！这很好！"母亲说，
-"我的孩子这样死去。
+“这很好！这很好！”母亲说，
+“我的孩子这样死去。
 
 ===Original===
 "'Tis well that, to his latest breath,
@@ -1575,7 +1519,7 @@ Truth nerved him for the hour of death,
 And taught him how to die.
 
 ===Chinese===
-"这很好，直到他最后一息，
+“这很好，直到他最后一息，
 他都在为自由请命；
 真理赋予他面对死亡时刻的力量，
 教导他如何死去。
@@ -1587,12 +1531,10 @@ To trample on her fame and pride,
 And win a martyr's crown."
 
 ===Chinese===
-"它教导他如何抛却
+“它教导他如何抛却
 尘世的荣耀与声名；
 践踏她的虚荣与骄傲，
-赢得殉道者的冠冕。"
-
----
+赢得殉道者的冠冕。”
 
 ## The Fugitive's Wife / 逃亡者的妻子
 
@@ -1675,12 +1617,10 @@ No longer live a helpless slave,
 The meanest thing on earth!"
 
 ===Chinese===
-"不要背负！"我哭喊，"将你
+“不要背负！”我哭喊，“将你
 生来就承受的枷锁带进坟墓；
 不要再做一个无助的奴隶，
-这世间最卑微的东西！"
-
----
+这世间最卑微的东西！”
 
 ## The Contrast / 对比
 
@@ -1727,8 +1667,9 @@ Who lured her from life's brightness
 To agony and shame?
 
 ===Chinese===
-而那个玷污了她曾经清白无瑕的名誉，
-引诱她远离生命的光明，
+而那个玷污了她
+曾经清白无瑕的名誉，
+引诱她远离生命的光明、
 陷入痛苦与羞耻的人在哪里？
 
 ===Original===
@@ -1829,8 +1770,6 @@ That image of despair.
 在柔和的灯光中飘荡着
 那绝望的形象。
 
----
-
 ## The Prodigal's Return / 浪子回头
 
 ===Original===
@@ -1867,7 +1806,7 @@ Murm'ring, "He lives again!"
 他的父亲看见了他；怜悯扫过，
 渴望之情涌遍每根血管；
 他跑上前拥抱他的孩子，哭泣着，
-喃喃道："他活着回来了！"
+喃喃道：“他活着回来了！”
 
 ===Original===
 "Father, I've come, but not to claim
@@ -1876,10 +1815,10 @@ I come, a child of guilt and shame,
 To beg a servant's place."
 
 ===Chinese===
-"父亲，我回来了，但不是为了索求
+“父亲，我回来了，但不是为了索求
 你爱或恩典中的任何东西；
 我回来了，一个充满罪疚和耻辱的孩子，
-乞求一个仆人的位置。"
+乞求一个仆人的位置。”
 
 ===Original===
 "Enough! enough!" the father said,
@@ -1888,8 +1827,8 @@ The past with all its shadows fled,
 For now was found the lost.
 
 ===Chinese===
-"够了！够了！"父亲说，
-"拿来王子的华服！"——
+“够了！够了！”父亲说，
+“拿来王子的华服！”——
 过去连同它所有的阴影都消散了，
 因为现在失丧的已被找回。
 
@@ -1900,10 +1839,10 @@ And bid my house his coming greet
 With music, dance and song."
 
 ===Chinese===
-"给我可怜的孩子穿上鞋，
+“给我可怜的孩子穿上鞋，
 用戒指装饰他的手，
 吩咐我的家宅以
-音乐、舞蹈和歌唱迎接他的归来。"
+音乐、舞蹈和歌唱迎接他的归来。”
 
 ===Original===
 Oh! Saviour, mid this world of strife,
@@ -1929,8 +1868,6 @@ That we, the lost are found!
 天使们加入我们爱的颂歌，
 我们这些失丧的人已被找回！
 
----
-
 ## Eva's Farewell / 伊娃的告别
 
 ===Original===
@@ -1941,7 +1878,7 @@ And the zephyr's ever bland.
 
 ===Chinese===
 再见了，父亲！我即将死去，
-去往那"荣耀之地"，
+去往那“荣耀之地”，
 那里阳光永远照耀，
 微风永远温和。
 
@@ -1980,8 +1917,6 @@ Welcome to their cherub band.
 握握她冰冷的手，
 趁那光辉的天使军团迎接她之前，
 欢迎她加入小天使的行列。
-
----
 
 ## Be Active / 奋起行动
 
@@ -2117,8 +2052,6 @@ God is on the side of right!
 要知道在最黑暗的冲突中，
 上帝站在正义的一方！
 
----
-
 ## Lessons of the Street / 街头的启示
 
 ===Original===
@@ -2130,7 +2063,7 @@ From the "lessons of the street."
 ===Chinese===
 行走在人生尘土飞扬的大道上，
 在匆匆脚步的杂沓声中，
-我们能从"街头的启示"
+我们能从“街头的启示”
 获得许多教益。
 
 ===Original===
@@ -2153,9 +2086,9 @@ In an eager search for gold."
 
 ===Chinese===
 这里有一张额头似乎在告诉你，
-"我未老先衰；
+“我未老先衰；
 我将青春的精力
-耗在了对黄金的狂热追逐中。"
+耗在了对黄金的狂热追逐中。”
 
 ===Original===
 On the cheek of yon pale student
@@ -2191,7 +2124,7 @@ It seems to say, in every line,
 还有一张面容，在喧嚣与纷争中
 如此安详而温和；
 它仿佛在每一根线条中诉说，
-"我正追求更高尚的生命。"
+“我正追求更高尚的生命。”
 
 ===Original===
 Just then I caught a mournful glance,
@@ -2203,7 +2136,7 @@ A harrowing look, which plainly said,
 就在那时，我捕捉到一道哀伤的目光，
 当人潮如河流般奔涌而过，
 那令人心碎的眼神清楚地说，
-"我生命的乐章已经沉寂。"
+“我生命的乐章已经沉寂。”
 
 ===Original===
 Look on that face, so deathly pale,
@@ -2228,8 +2161,6 @@ Thus end the lessons of the street.
 流向死亡之水交汇之处；
 我们经过，我们消逝——
 街头的启示便是如此终结。
-
----
 
 ## "Gone to God" / "归于上帝"
 
@@ -2324,7 +2255,8 @@ Floating blindly on life's current,
 Only bound unto His throne.
 
 ===Chinese===
-上帝见证了那颗孤独之心的痛苦；
+上帝见证了那份痛苦，
+见证那颗全然孤独的心；
 在生命的洪流中盲目漂流，
 只与祂的宝座相连。
 
@@ -2351,8 +2283,6 @@ Of the lone one gone to rest.
 放在安静、不再疼痛的胸膛上；
 他们轻轻走过，低声耳语，
 关于那个孤独者已去安息。
-
----
 
 ## To the Union Savers of Cleveland / 致克利夫兰的联邦拯救者
 
@@ -2488,8 +2418,6 @@ Is the right of every race.
 直到你们明白简单的正义，
 是每个种族的权利。
 
----
-
 ## Bury Me in a Free Land / 将我葬在自由之地
 
 ===Original===
@@ -2511,10 +2439,9 @@ His shadow above my silent tomb
 Would make it a place of fearful gloom.
 
 ===Chinese===
-若在我的坟墓周围，
-我听到颤抖奴隶的脚步，
-我无法安息：
-他投在我寂静墓碑上的阴影
+若在我的坟墓周围，我听到
+颤抖奴隶的脚步声，我无法安息：
+他投在我寂静墓碑上的阴影，
 会使其成为阴森可怖之地。
 
 ===Original===
@@ -2537,10 +2464,9 @@ Like trembling doves from their parent nest.
 
 ===Chinese===
 若我看到鞭子在每一道可怕的伤口
-饮她的血，
+饮她的鲜血，我无法入睡，
 我看到她的孩子从她怀中被撕裂，
-如同颤抖的雏鸽被夺离父母的巢，
-我无法入睡。
+如同颤抖的雏鸽被夺离父母的巢。
 
 ===Original===
 I'd shudder and start if I heard the bay
@@ -2573,9 +2499,9 @@ My rest shall be calm in any grave
 Where none can call his brother slave.
 
 ===Chinese===
-我要安息在，亲爱的朋友们，在那里，
-膨胀的强权不能剥夺任何人最珍视的权利；
-在任何一处坟墓中我将安然入眠，
+亲爱的朋友们，我要安息在那样的地方：
+膨胀的暴政无法剥夺任何人最宝贵的权利；
+在任何一处坟墓中我都将安然入眠，
 在那里无人能称他的兄弟为奴隶。
 
 ===Original===
@@ -2589,6 +2515,7 @@ Is bury me not in a land of slaves.
 来吸引路人的目光；
 我渴望的灵魂所祈求的一切，
 就是不要把我葬在奴隶之邦。
+
 ## A Story of the Nile / 尼罗河的故事
 
 ### I: The Parting / 第一部分：离别
@@ -2744,17 +2671,16 @@ Had made a mournful void within the heart.
 
 往事如梦幻般飘然回溯：仿佛
 就在昨日，我还辗转于病榻之上，
-麻木感蔓延每一根神经，
-热流在血管中奔涌。
+麻木感蔓延每一根神经，热流在血管中奔涌。
 我就那样躺着，梦见美丽的百合，
 梦见莲花与旧日的欢愉，以及所有
 那些明媚而喜悦的希望——正是它们
 赋予青春以光彩与红润；日复一日
 时光缓缓流逝，直到某个清晨，
-百合的气息，轻柔地飘入空气中，
+百合的气息轻柔地飘入空气中，
 飘进我的房间，于是我再次渴望
 凝望尼罗河，如同凝望
-一位熟悉的友人的面庞——
+一位熟悉友人的面庞——
 长久的别离在心中留下了
 令人忧伤的空洞。
 
@@ -2787,8 +2713,9 @@ The stream." They ran and brought me a precious burden.
 遐想中，梦想着生命与希望，我看见
 一只小小的柳条篮子藏在
 尼罗河的芦苇与百合之间，我唤来
-侍女说道："妮莉亚丝和奥西莉亚，
-把漂在河边的那只小方舟取来。"
+侍女说道：“妮莉亚丝和奥西莉亚，
+把漂在河边的那只小方舟
+给我取来。”
 她们跑去捧来了一份珍贵的负担。
 
 ===Original===
@@ -2812,9 +2739,8 @@ Wonted kiss, and the babe lifted his voice and wept.
 迎接母亲惯常的亲吻，
 然而映入眼帘的却是陌生的面容，
 他退缩了，带着委屈和困惑的神情，
-失望摇动他颤抖的嘴唇——
-那嘴唇渴盼着母亲惯常的亲吻，
-于是婴儿放声大哭。
+失望摇动他颤抖的嘴唇——那嘴唇渴盼着
+母亲惯常的亲吻，于是婴儿放声大哭。
 
 ===Original===
 Then my heart yearned towards him, and I resolved
@@ -2837,12 +2763,12 @@ Within her arms and said, "Nurse this child for me;"
 惊人的美丽，我看见旁边
 有一位希伯来少女，她的目光
 带着急切的、询问的神情注视着我，
-她走近前来，怯怯地说："要不要我去
-请一位奶娘来？"我让她去了；
+她走近前来，怯怯地说：“要不要我去
+请一位奶娘来？”我让她去了；
 她很快回来，身后跟着一位
 希伯来妇人，她那忧伤、甜美而庄重的双眼
 似乎充溢着一种奇异而突然的喜悦。
-我将婴儿放入她怀中，说："替我哺育这孩子。"
+我将婴儿放入她怀中，说：“替我哺育这孩子。”
 
 ===Original===
 And the babe nestled there like one at home,
@@ -2869,9 +2795,10 @@ He surely must be a happy man."
 聆听他稚嫩的嘴唇咿呀学语时，
 我的父亲，威严而尊贵的法老，
 看见我俯身对着孩子，问道：
-"夏米安（Charmian），这是谁的孩子？我的哪位大臣
-称自己是这俊美孩童的父亲？
-他一定是个幸福的人。"
+“夏米安（Charmian），这是谁的孩子？
+我的哪位大臣称自己是这俊美孩童的
+父亲？
+他一定是个幸福的人。”
 
 ===Original===
 Then I said, "Father, he is mine. He is a
@@ -2884,14 +2811,14 @@ Nay, rather let me send for Nechos, whose
 Ready sword shall rid me of his hateful presence."
 
 ===Chinese===
-我说："父亲，他是我的。他是一个
-希伯来孩子，我从死亡中救了他。"
+我说：“父亲，他是我的。他是一个
+希伯来孩子，我从死亡中救了他。”
 他骤然后退，仿佛被毒蛇
-蜇了一口，说道："夏米安，把那孩子
+蜇了一口，说道：“夏米安，把那孩子
 带出去。你怎么敢将那个卑贱而
 奴性的种族的一员带进我的宫殿？
 不如让我派人去叫内科斯，
-他的利剑将为我除去这可憎的存在。"
+他的利剑将为我除去这可憎的存在。”
 
 ===Original===
 Then kneeling at his feet, and catching
@@ -2905,13 +2832,13 @@ A claim upon thy mercy."
 
 ===Chinese===
 我跪在他的脚边，抓住
-他的王袍，说道："不，不要这样，
+他的王袍，说道：“不，不要这样，
 尊贵的父亲，他是我的；我从
 死神的血盆大口中夺回了他，
 挫败了贪婪的鳄鱼的猎物；
 他在你宫殿的墙垣内吃过面包，
 你的盐沾在他年轻的双唇上；
-他有权利要求你的仁慈。"
+他有权利要求你的仁慈。”
 
 ===Original===
 "Charmian," he said,
@@ -2926,17 +2853,16 @@ Bring darkness to my kingdom. Now, Charmian,
 Give me up the child, and let him die."
 
 ===Chinese===
-他说："夏米安，
+他说：“夏米安，
 我已下令那个被憎恨的种族中
 每一个男婴都必须死。神谕已经宣告，
 金字塔将在他们的阴影前黯然失色，
-从他们之中将升起一颗星，
-其光芒将给大地笼罩一层不祥的辉光；
-这就是我将他们连根拔除的原因；
-他们的力量是对我的王座的威胁。
+从他们之中将升起一颗星，其光芒将给
+大地笼罩一层不祥的辉光；这就是我将他们
+连根拔除的原因；他们的力量是对我王座的威胁。
 我将他们隔绝于光明之外，以免他们
 给我的王国带来黑暗。现在，夏米安，
-把孩子交出来，让他死。"
+把孩子交出来，让他死。”
 
 ===Original===
 Then clasping the child closer to my heart,
@@ -2959,21 +2885,22 @@ Not thine, I'll spare the child."
 
 ===Chinese===
 我将孩子更紧地搂在怀中，
-说道："通向他生命的道路须经过我的身体；
+说道：“通向他生命的道路须经过我的身体；
 围绕这条生命，我以我的心筑起一道墙——
-一道有血有肉、充满爱意的墙。"
+一道有血有肉、充满爱意的墙。”
 我父亲的眉宇暗沉如远方的雷云，
 他的双眼中闪烁着愤怒的猛烈闪电；
 但正当我恳求着，急切地仰望，
 我看见他突然变了神色；
 他的目光流露出不寻常的温柔，说道：
-"夏米安，起来吧，你的祈祷被准许了；
+“夏米安，起来吧，你的祈祷被准许了；
 就在那一刻，你亡故的母亲出现在你的眼中，
 阿塞娜丝（Asenath）的光芒
 照亮了你的脸庞。阿塞娜丝是我家中的明灯；
 那颗骤然从我的居所隐去的星辰，
 留下我的生命陷入黑暗、悲伤与苦痛，
-为了她，而不是为了你，我饶恕这孩子。"
+为了她的缘故，而不是为了你，
+我饶恕这孩子。”
 
 ===Original===
 And thus I saved
@@ -3012,9 +2939,8 @@ Grandeur of his will, and again he essayed to speak.
 如此静寂，你几乎可以听见
 一个急促的呼吸和另一个
 激烈跳动的心脏：因为摩西
-拙于言辞，而她却满口
-温柔与爱的雄辩之词，
-已将肺腑之言倾注于唇间；
+拙于言辞，而她却满口温柔与爱的
+雄辩之词，已将肺腑之言倾注于唇间；
 但年轻人的选择坚定不移，
 他以沉着而庄严的意志
 击退了她唇间的反对，
@@ -3066,8 +2992,7 @@ And I, her last, her loved and precious child;
 关于迦勒底人，当迦勒底的国王
 召唤他去献祭，他如何
 转向那活着的上帝，弃绝了哑巴偶像，
-在对上帝的信仰引领下，离开了
-亲族、家园与族群；
+在对上帝的信仰引领下，离开了亲族、家园与族群；
 她还告诉我们——我们兄妹三人——
 我的兄长亚伦（Aaron），
 你派去请乳母的那位希伯来少女，
@@ -3199,13 +3124,14 @@ Faith that tore their lives apart and led him
 To another destiny.
 
 ===Chinese===
-悲恸、惊异与诧异如阴影般掠过她的脸庞，
-她站着，无意识地用手缓缓揉搓
-她深红长袍的金色流苏。
+悲恸、惊异与诧异如阴影般掠过
+她的脸庞，她站着，无意识地用手
+缓缓揉搓她深红长袍的金色流苏。
 她只经历过生命光明的一面，
 无法理解年轻人选择的伟大；
 但她心中油然升起敬佩之情，
-因为那虔诚的信仰撕裂了他们的生活，
+面对那虔诚的信仰——
+它撕裂了他们的生活，
 将他引向了另一种命运。
 
 ===Original===
@@ -3315,9 +3241,8 @@ Purposes and earnest faith.
 然而在他那双深邃的眼中仍有一缕
 温柔的光芒——那双眼睛正在向
 美丽的场景告别——在那些场景中，
-他的生活曾是一场充满欢愉的
-迷梦；但他将每一个虚妄的遗憾
-踩在脚下，如踩踏败敌，
+他的生活曾是一场充满欢愉的迷梦；
+但他将每一个虚妄的遗憾踩在脚下，如踩踏败敌，
 昂然走出，成为一个坚强的人，
 束以崇高的志向与虔诚的信仰。
 
@@ -3353,10 +3278,11 @@ The bitter bread of penury and pain."
 亚伦眼中跃动的不安光芒——
 仿佛一团暗火在他脑中闷燃；
 他以温柔慈爱的姿态俯身向母亲，
-说道："母亲，我来分担我族人的命运——
-住进这些低矮的茅屋——戴上
-奴役与劳役的徽章，吃下
-穷困与苦痛的苦涩面包。"
+说道：“母亲，我来分担我族人的命运——
+住进这些低矮的茅屋——
+戴上奴役与劳役的徽章，
+吃下穷困与苦痛的
+苦涩面包。”
 
 ===Original===
 A sudden light beamed from his mother's eye,
@@ -3374,15 +3300,17 @@ And be called the son of Pharaoh's daughter."
 
 ===Chinese===
 母亲的眼中忽然闪过一道光芒，
-她说："这是怎么回事，我的儿？就在昨天，
+她说：“这是怎么回事，我的儿？就在昨天，
 两个希伯来人从安城（On）前往歌珊，
-告诉我们他们经过了太阳神庙却不敢进入，
-只听说那是安城的一个大日子；
-说你已背弃了亲族、宗族与种族，
-跪拜在埃及虚妄的异教崇拜面前，
+告诉我们他们经过了太阳神庙
+却不敢进入，只听说那是安城的
+一个大日子；说你已背弃了
+亲族、宗族与种族，跪拜在
+埃及虚妄的异教崇拜面前，
 否认了亚伯拉罕、以撒和雅各的上帝，
-从今往后你将被纳入法老的
-王室谱系，被称为法老女儿之子。"
+从今往后你将被纳入
+法老的王室谱系，
+被称为法老女儿之子。”
 
 ===Original===
 When thy father Amram heard the cruel news
@@ -3400,7 +3328,7 @@ As idle words the cruel news that stabbed
 Thy father like a sword."
 
 ===Chinese===
-"当你父亲暗兰（Amram）听到这残酷的消息，
+“当你父亲暗兰（Amram）听到这残酷的消息，
 他将头俯在手杖上哭泣。
 但我有比那更强的信心。凭信心，
 当法老血腥的双手在我们颤栗的心弦间
@@ -3412,7 +3340,7 @@ Thy father like a sword."
 将你放入我怀中，命我为你
 做乳母；凭这信心支撑，我将那些
 如利剑般刺痛你父亲的残酷消息
-当作闲言碎语。"
+当作闲言碎语。”
 
 ===Original===
 "The Hebrews did not hear aright; last week
@@ -3436,7 +3364,7 @@ Me bind my soul to Egypt, and to swear
 Allegiance to her gods."
 
 ===Chinese===
-"那些希伯来人听错了；上周
+“那些希伯来人听错了；上周
 安城有过一个大日子，从伊索安（Esoan）的城门
 直到大海；埃及的王子、贵族
 和侍臣们齐聚一堂；
@@ -3454,7 +3382,7 @@ Allegiance to her gods."
 莲花叶；法老和他的女儿坐在
 他们尊贵的座位上等待；所有人都准备好了
 听我宣誓将灵魂献给埃及，
-宣誓效忠她的众神。"
+宣誓效忠她的众神。”
 
 ===Original===
 The priests of On
@@ -3473,20 +3401,20 @@ Glowing face, and my young soul gathering
 Inspiration from thy words.
 
 ===Chinese===
-"安城的祭司们走近，
+“安城的祭司们走近，
 将手按在我头上，命我宣誓：
-'以奥西里斯——万亡者的审判者，
+‘以奥西里斯——万亡者的审判者，
 和伊西斯——我们所有人的母亲——之名，
 从今往后我将断绝我的亲族、
 宗族与种族；只崇拜埃及的众神；
 将被纳入法老的王室谱系，
-被称为法老女儿之子。'
+被称为法老女儿之子。’
 那时，亲爱的母亲，我又重历了过去。
 我又坐在你身旁，唇间因
 孩童的惊奇而微微张开，
 我热切的双眼仰望着你
 红润的面庞，我年轻的灵魂从
-你的话语中汲取灵感。"
+你的话语中汲取灵感。”
 
 ===Original===
 Again I heard
@@ -3524,40 +3452,39 @@ Dying heart than the proudest tomb amid
 The princely dead of Egypt.
 
 ===Chinese===
-"我又听到
+“我又听到
 你讲述我们种族的伟大传统，
 那些幸福的希望和辉煌的应许——
 它们将金线编织在我们生活
 暗沉的织锦中，仍在我们命运的
-幽暗与阴影间闪烁。
-我又听你讲述亚伯拉罕，以他不变的
+幽暗与阴影间闪烁。我又听你
+讲述亚伯拉罕，以他不变的
 信仰和对上帝诚挚的信赖，
 那应许降临于他：他的后裔将使
-地上万族蒙福。
-讲述以撒，以失望的嘴唇祝福他的长子——
-长子的名分已从他身上离去。
-讲述雅各（Jacob），以他热烈的情感与
-迂回的道路，在以扫的震怒前逃亡；
-他如何在旷野沉睡，在梦中看见
-一架通天的梯子，上帝的使者
-在上面上下，醒来时，庄严的
-敬畏笼罩一切，他的灵魂呼喊：
-'这地方何等可畏！看哪，上帝在这里，
-而我竟不知道。'
+地上万族蒙福。讲述以撒，
+以失望的嘴唇祝福他的长子——
+长子的名分已从他身上离去。讲述雅各（Jacob），
+以他热烈的情感与迂回的道路，
+在以扫的震怒前逃亡；他如何在旷野
+沉睡，在梦中看见一架通天的梯子，
+上帝的使者在上面上下，
+醒来时，庄严的敬畏笼罩一切，
+他的灵魂呼喊：‘这地方何等可畏！
+看哪，上帝在这里，而我竟不知道。’
 讲述约瑟（Joseph），曾是这片土地上
 权倾一方的王子，却在神圣的恐惧中
 回避那只向他招引罪恶的白皙柔手；
 他的心在埃及的欢愉、浮华与傲慢中，
 始终忠于他的种族，
 当生命在他最脆弱的弦上颤动时，
-他将垂死的目光转向迦南，
-让兄弟们发誓将他葬在
-列祖的墓穴中，因为
-玛革拉的洞穴——亚伯拉罕曾在
-赫人的众子前俯首，买下一块地
-安放他挚爱的亡者——在他垂死的心中
-比埃及王室墓群中最华贵的陵墓
-更为珍贵。"
+他将垂死的目光转向迦南，让兄弟们
+发誓将他葬在列祖的墓穴中，
+因为麦比拉洞（Machpelah's cave）——
+亚伯拉罕曾在赫人的众子前俯首，
+买下一块地安放他挚爱的亡者——
+在他垂死的心中比埃及王室墓群中
+最华贵的陵墓
+更为珍贵。”
 
 ===Original===
 Then, like the angels, mother dear, who met
@@ -3573,15 +3500,13 @@ Behind the brightness of his glory.
 
 ===Chinese===
 然后，亲爱的母亲，如同天使
-在路上迎接我们的先祖雅各，
-你的话语化作光明的使者回来
-引导我的脚步，我拒绝被称为
-法老女儿之子。
-我看见安城的祭司们因恐惧
-而面色苍白，灰死般的惊恐
-蔓延上公主的脸庞，
-而法老的眉宇比他紫袍的颜色
-更加阴沉。但我忍耐住了，
+在路上迎接我们的先祖雅各，你的话语
+化作光明的使者回来引导我的脚步，
+我拒绝被称为法老女儿之子。
+我看见安城的祭司们因恐惧而面色苍白，
+灰死般的惊恐蔓延上公主的脸庞，
+而法老的眉宇比他紫袍的颜色更加阴沉。
+但我忍耐住了，
 如同看见那将面容隐藏在
 荣光的辉煌之后的上帝。
 
@@ -3591,7 +3516,7 @@ To cast my lot among the people of my race."
 
 ===Chinese===
 就这样我离开了埃及的威仪与傲慢，
-将我的命运投到我的族人之中。"
+将我的命运投到我的族人之中。“
 
 ### III: Flight Into Midian / 第三部分：逃往米甸
 
@@ -3627,8 +3552,9 @@ Were given.
 来充实那段记忆，他试图
 以冰冷、坚硬而无情如他本人一般的
 石头将它铭刻出来。
-而以色列正是那命定要承受
-残酷劳役的种族。
+而以色列正是
+那命定要承受残酷劳役的
+种族。
 
 ===Original===
 Day after day a cry of wrong
@@ -3647,13 +3573,13 @@ And Moses went to see his brethren.
 日复一日，冤屈与苦难的呼号，
 某种黑暗的灾祸与罪行，
 传入摩西的耳中，他说：
-"这些消息总在撕裂我的灵魂；
+“这些消息总在撕裂我的灵魂；
 我将前往法老的监工
 驱役劳作的田野，去看
 这些事情是否属实——他们是否鞭打
 弱者，驱赶老人从事超出
 他们体力的劳役——是否年迈者与女性
-都免不了他们残暴的鞭笞。"
+都免不了他们残暴的鞭笞。”
 于是摩西前去探望他的兄弟们。
 
 ===Original===
@@ -3738,18 +3664,16 @@ His power? Only a Hebrew youth.
 ===Chinese===
 但即使在那里，
 残酷的暴行也尾随着他的脚步；
-他听到一声沉重的呻吟，接着是
-刺耳而苦涩的话语，回头望去，
-他看见一个法老的官吏
-正用粗糙而残忍的手殴打
-一位老人。摩西的怒火
-溢出唇间，每一根神经都因
-不义的触感而颤抖，他猛冲向前，
-对那施暴者喊道："住手！你看见
-那位老人了吗？他的头比我们的
-沙漠白沙还要白；他的四肢
-已无力执行你的命令，
-因为你残酷的劳役已耗尽了他们的气力。"
+他听到一声沉重的呻吟，接着是刺耳而苦涩的话语，
+回头望去，他看见一个法老的官吏
+正用粗糙而残忍的手殴打一位老人。
+摩西的怒火溢出唇间，
+每一根神经都因不义的触感而颤抖，
+他猛冲向前，对那施暴者喊道：
+“住手！你看见那位老人了吗？
+他的头比我们的沙漠白沙还要白；
+他的四肢已无力执行你的命令，
+因为你残酷的劳役已耗尽了他们的气力。”
 那埃及人惊异地抬起眼睛；
 这是谁，竟敢质疑他的权力？
 不过是一个希伯来青年。
@@ -3766,9 +3690,9 @@ One tyrant less.
 
 ===Chinese===
 他傲慢的嘴唇因轻蔑的愤怒而扭曲，
-他挥动手臂以示威胁，说道："回去
+他挥动手臂以示威胁，说道：“回去
 干你的活，卑贱的奴隶，竟敢违抗
-法老的意志。"
+法老的意志。”
 于是摩西的怒火超越了
 审慎的界限，他重重一击，
 将施暴者打倒在地，
@@ -3805,17 +3729,16 @@ Mete to them the fate of the Egyptian?
 
 ===Chinese===
 又一天，摩西外出行走，
-看见两个兄弟正在争斗
-拼杀；他的心充满了温柔的怜悯。
-他们是兄弟，同受冤屈的
-分担者：难道他们的苦难不该更紧密
-地联结他们的心吗？团结而非分裂，
-才是他们的力量？他这样想着，说道：
-"你们是兄弟，为何彼此争斗？"
+看见两个兄弟正在争斗拼杀；
+他的心充满了温柔的怜悯。
+他们是兄弟，同受冤屈的分担者：
+难道他们的苦难不该更紧密地联结他们的心吗？
+团结而非分裂，才是他们的力量？
+他这样想着，说道：“你们是兄弟，
+为何彼此争斗？”
 但他们以愤怒的语调回击他的话，
 问他是不是来审判他们，
-是不是要给他们和那个埃及人
-同样的命运？
+是不是要给他们和那个埃及人同样的命运？
 
 ===Original===
 Then Moses knew the sand had failed to keep
@@ -3878,17 +3801,16 @@ All his life with strange and solemn glory.
 ===Chinese===
 岁月悄悄地从他身边溜走，却未从
 他的力量中带走一丝一毫，也未在他的
-肩头增加一份重负。
-他脸上的绒毛已蓄成浓密的胡须；
-在他年轻的眼中燃烧的火焰已沉淀为
-平静而坚定的光芒，然而他的心
-对他的种族的忠诚，一如他在法老的
-宫廷中向公主告别之时。
+肩头增加一份重负。他脸上的绒毛
+已蓄成浓密的胡须；在他年轻的眼中燃烧的火焰
+已沉淀为平静而坚定的光芒，
+然而他的心对他的种族的忠诚，
+一如他在法老的宫廷中
+向公主告别之时。
 他的面容上有一种耐心等待的神情，
 一种庄严而沉静的耐心，
-如同一个人仰望上帝，
-以谦卑的面容看见了
-某种伟大命运的翅膀——
+如同一个人仰望上帝，以谦卑的面容
+看见了某种伟大命运的翅膀——
 以其奇异而庄严的荣光
 笼罩了他的整个生命。
 
@@ -3901,9 +3823,8 @@ Great deliverance dawn. It happened thus:
 ===Chinese===
 但那一刻终于来临——他必须从沉思
 转入行动——多年的希望
-必须结出伟大的果实，
-以色列的伟大拯救即将破晓。
-事情是这样发生的：
+必须结出伟大的果实，以色列的
+伟大拯救即将破晓。事情是这样发生的：
 
 ===Original===
 One day, as Moses led his flocks, he saw
@@ -3943,8 +3864,8 @@ To Egypt's guilty king, and bid him let
 The oppressed go free.
 
 ===Chinese===
-于是摩西说："我要转去看看
-这景象。"当他转身时，他听到一个声音
+于是摩西说：“我要转去看看
+这景象。”当他转身时，他听到一个声音
 命他脱下凉鞋，因为看哪！他
 站在了圣地上。于是摩西将头
 俯在手杖上，将外袍展开遮住
@@ -3972,8 +3893,8 @@ And sons their holy wishes and their sad farewells.
 ===Chinese===
 受此差遣，他聚拢他的牛群羊群，
 前往叶忒罗（Jethro）的帐篷，说道：
-"我恳求你让我去探望我的亲族是否还在；
-"叶忒罗命他平安地去，不曾
+“我恳求你让我去探望我的亲族是否还在；”
+叶忒罗命他平安地去，不曾
 试图阻挡他灵魂的志向。
 然而那个家中有一场温柔的告别；
 有湿润的眼眶、颤动的嘴唇，
@@ -4006,8 +3927,7 @@ His youthful head their parting blessing.
 挑满流珥（Reuel）女儿们的空水桶起，
 从他在逃离法老之怒时
 在他的帐篷下找到庇护起。
-他们继续前行——
-摩西、西坡拉（Zipporah）和儿子们——
+他们继续前行——摩西、西坡拉（Zipporah）和儿子们——
 她回望身后她离开的家园，
 所有珍贵的记忆涌上心头；
 而他以热切的目光追踪
@@ -4043,8 +3963,7 @@ Of his God was trembling on his lips.
 这时，双冠的何烈山在他面前矗立；
 在那里他遇见了他的兄弟亚伦，
 上帝派来作他的代言人，
-陪伴他前往法老那里。
-他们的相聚温柔而欢欣。
+陪伴他前往法老那里。他们的相聚温柔而欢欣。
 他们谈论家乡和朋友，直到思绪
 从轻浅的涟漪汇入更深的河渠：
 然后他们谈到以色列的奴役，
@@ -4106,19 +4025,18 @@ A single yoke?"
 法老端坐于王座之上，四周环绕着
 宫廷的贵族们，他们在他脚下
 卑躬屈膝地行礼。法老以扭曲的嘴唇
-和涨红的面颊听取了希伯来人之神的
-讯息，然后冷冷而轻蔑地问道：
-"以色列有神吗？如果有，
-他世世代代住在何处？
-作为埃及最高祭司，
-我曾向伊西斯祈祷，尼罗河便
-泛滥两岸，使大地
+和涨红的面颊听取了希伯来人之神的讯息，
+然后冷冷而轻蔑地问道：“以色列有神吗？
+如果有，他世世代代住在何处？
+作为埃及最高祭司，我曾向伊西斯祈祷，
+尼罗河便泛滥两岸，使大地
 丰饶有余；但这些可怜的奴隶向
 他们的神呼号，然后在穷困与悲伤中
 爬进坟墓。显然米斯拉因（Mizraim）的神是大能的，
-以色列的神是软弱的；那我何必
-听从他的声音，或按他的吩咐
-卸下一副轭？"
+以色列的神是软弱的；
+那我何必听从他的声音，
+或按他的吩咐
+卸下一副轭？”
 
 ===Original===
 Thus reasoned that proud king,
@@ -4134,7 +4052,8 @@ But of their message.
 对摩西和他兄弟的话语充耳不闻，
 然而他在他们面前莫名地感到敬畏，
 因为他们站在那里如同感受到
-使命之伟大的人，他们想到的不是自己，
+使命之伟大的人，
+他们想到的不是自己，
 而是他们的使命。
 
 ### V / 第五部分
@@ -4173,7 +4092,7 @@ And revolt."
 与宫廷辞令，如一根柔顺的芦苇
 随时准备在国王主人最轻微的
 呼吸前弯曲——他是法老顺从的工具。
-他说："仁慈的陛下，你对这些奴隶
+他说：“仁慈的陛下，你对这些奴隶
 过于宽纵了；尽管他们的负担已很轻，
 他们仍在其下焦躁不安。他们游手好闲，
 血液在血管中放纵奔涌。
@@ -4181,7 +4100,7 @@ And revolt."
 我恳请你增加他们的劳役，加重
 他们的负担；如果他们在加重的
 劳役下精疲力竭，他们就更没有时间
-策划叛乱和造反。"
+策划叛乱和造反。”
 
 ===Original===
 Then Rhadma, oldest lord in Pharaoh's court,
@@ -4221,10 +4140,9 @@ And yet their tale of bricks shall be the same."
 脸上带着傲慢而邪恶的神情。
 他曾是先王的臣仆，
 手上戴着先王的戒指。
-他说："我很了解这个摩西。
-八十年前，夏米安公主在
-尼罗河畔发现了他，从死亡中救了他，
-收他为子，并让他通晓
+他说：“我很了解这个摩西。八十年前，
+夏米安公主在尼罗河畔发现了他，
+从死亡中救了他，收他为子，并让他通晓
 埃及一切的奥秘与学识。但血脉
 终会显露，这个卑贱的奴隶，血管中
 流着奴性的血液，宁愿做奴仆
@@ -4242,7 +4160,7 @@ And yet their tale of bricks shall be the same."
 叛乱与造反都在他们的计划之中。
 恳请你降旨，让这些人
 自己收集稻草，
-但砖块的数量不得减少。"
+但砖块的数量不得减少。”
 
 ===Original===
 And these words pleased Pharaoh well, and all his
@@ -4272,14 +4190,13 @@ And ye shall not 'minish of your tale of bricks."
 ===Chinese===
 那是歌珊悲惨的一天；
 国王的法令如一片阴沉的寿衣
-笼罩在他们的居所周围。
-人们在加重的任务下奄奄一息，
-于是向国王呼求，
+笼罩在他们的居所周围。人们在加重的
+任务下奄奄一息，于是向国王呼求，
 求他减轻他们的负担；但他嘶嘶地
-向他们耳中吐出嘲弄，说道："你们
+向他们耳中吐出嘲弄，说道：“你们
 懒惰，你们的脑中尽是虚妄
 愚蠢的念头；去干你们的活，
-砖块的数量不得减少。"
+砖块的数量不得减少。”
 
 ===Original===
 And then they turned their eyes
@@ -4344,18 +4261,16 @@ At the monarch's feet.
 摩西再次请求觐见国王：
 法老的额头因愤怒而阴沉，
 他愤怒而急促地站起来，挑衅地说道：
-"如果你的神真是伟大的，
-就给我们一些他的能力的
-记号或征兆吧。"
+“如果你的神真是伟大的，就给我们一些
+他的能力的记号或征兆吧。”
 于是摩西将手杖掷在地上，
 它颤动起来，显出生命的迹象；
 暗沉的木头发出光芒，然后变成一个
-布满闪亮鳞片和金色圆环、
-绿色、褐色和紫色条纹的东西；
-一个嘶嘶作响的可憎之物，
-它怒目圆睁，火光四射，
-从摩西身旁窜出，盘绕着，
-气喘吁吁地卧在君王的脚下。
+布满闪亮鳞片和金色圆环、绿色、褐色
+和紫色条纹的东西；一个嘶嘶作响的可憎之物，
+它怒目圆睁，火光四射，从摩西身旁窜出，
+盘绕着，气喘吁吁地
+卧在君王的脚下。
 
 ===Original===
 With wonder open-eyed
@@ -4375,8 +4290,7 @@ Than those dark sons of night.
 凝望着那变了形的手杖，然后召来
 他的术士们——狡猾的人，精通
 邪恶的法术——命他们也这样做。
-他们与黑暗势力勾结，
-也将他们的手杖变成了蛇；
+他们与黑暗势力勾结，也将他们的手杖变成了蛇；
 接着摩西的蛇猛窜出去，
 以令人惊骇的嘶声和愤怒的吞咽，
 将那些盘绕在路上的活物
@@ -4392,8 +4306,9 @@ Was red with blood, and lips, all parched with thirst,
 Shrank back in horror from the crimson draughts.
 
 ===Chinese===
-但上帝不只以此彰显他的大能：
-他改变了他们的水；每一处泉源、水井和池塘
+但上帝不只以此
+彰显他的大能：他改变了
+他们的水；每一处泉源、水井和池塘
 都变成了血红色，干渴的嘴唇
 在恐惧中退缩，不敢饮用那殷红的液体。
 
@@ -4471,10 +4386,9 @@ The last dread plague—the death of the first born.
 接着连续三日之久，既无金黄的
 光晕，也无绯红的霞彩，亦无柔和银白的光芒
 将白天从黎明中区分，亦无法度量
-时光的流逝；人们不离座位，
-默然敬畏地坐着。那漫长的黑夜如重负
-压在空气中——那黑暗如此浓稠厚重，
-几乎可以用手捧起。
+时光的流逝；人们不离座位，默然敬畏地坐着。
+那漫长的黑夜如重负压在空气中——
+那黑暗如此浓稠厚重，几乎可以用手捧起。
 然后降下了最后那可怕的灾祸——
 长子之死。
 
@@ -4569,10 +4483,10 @@ I'll bring them back, or mete them out their graves."
 往哪个方向去了？他们告诉他以色列
 朝大海方向行进，在巴力洗分（Baalzephon）附近
 扎营。
-于是法老说："旷野将困住他们，
+于是法老说：“旷野将困住他们，
 大海将在前方筑起屏障，
 我将率领我的战车和战士
-把他们抓回来，或者就地掩埋。"
+把他们抓回来，或者就地掩埋。”
 
 ===Original===
 Then Pharaoh's officers arose
@@ -4596,14 +4510,13 @@ And strong men bowed their heads in agony and dread;
 骄傲的盾徽在阳光下闪耀，
 法老乘着象牙、珍珠和黄金打造的
 战车驶出了埃及；与他同行的
-是他英勇的将士，旗帜在
-微风中飘扬，长矛与铠甲
-在晨光中闪耀；以色列人看到
-他们的旧日压迫者尾随而来，
-心都沉了下去——妇女们在无望的
-恐惧中哭泣；孩子们将脸藏在
-母亲的衣袍中，强壮的男人们在
-苦痛与恐惧中低下头颅。
+是他英勇的将士，旗帜在微风中飘扬，
+长矛与铠甲在晨光中闪耀；
+以色列人看到他们的旧日压迫者
+尾随而来，心都沉了下去——
+妇女们在无望的恐惧中哭泣；
+孩子们将脸藏在母亲的衣袍中，
+强壮的男人们在苦痛与恐惧中低下头颅。
 
 ===Original===
 And then a bitter, angry murmur rose—
@@ -4617,13 +4530,13 @@ Whose hearts were fainting in the wild, "Stand still."
 
 ===Chinese===
 然后一阵苦涩而愤怒的怨声响起——
-"难道埃及没有坟墓，你才把
-我们带到这儿来死？"
+“难道埃及没有坟墓，你才把
+我们带到这儿来死？”
 摩西抬起面容，闪耀着对上帝
 虔诚的信仰，让那些衰弱的心坚强起来，
 他们必看见他的拯救。
-"站住不要动，"摩西对那恐惧的群众说——
-他们的心在旷野中衰弱——"站住不要动。"
+“站住不要动，”摩西对那恐惧的群众说——
+他们的心在旷野中衰弱——“站住不要动。”
 
 ===Original===
 Ah, that was Moses' word, but higher and greater
@@ -4637,9 +4550,9 @@ And smite them with thy rod."
 啊，那是摩西的话，但更高更伟大的
 是上帝在那一刻的号令——不仅为了那一刻，
 而是为了此后所有的时间。
-"你对百姓说话，命他们
+“你对百姓说话，命他们
 前进；将你的手伸过水面，
-用手杖击打。"
+用手杖击打。”
 
 ===Original===
 And Moses smote
@@ -4681,10 +4594,9 @@ Doth fight against us; he is battling on their side."
 百姓的足迹，这时
 庄严的真相在他们面前破晓——上帝
 正为以色列而战。他们的面颊因恐惧
-而苍白，双眼因惊恐而圆睁，
-"让我们逃跑吧，"他们喊道，
-"逃离以色列，因为他们的上帝
-正与我们为敌；他在他们那边作战。"
+而苍白，双眼因惊恐而圆睁，“让我们逃跑吧，”
+他们喊道，“逃离以色列，因为他们的上帝
+正与我们为敌；他在他们那边作战。”
 
 ===Original===
 They had trusted in their chariots, but now
@@ -4784,15 +4696,13 @@ Triumphs in sweet and glad refrains.
 
 ===Chinese===
 那温柔的喜悦之潮再次涌过她的灵魂——
-她曾在法老的女儿
-认他为子时感受过的，她的母亲
-为她被救出的儿子喜极而泣。
-然后她又看见他在"以色列的痛苦与悲伤
-和埃及的威仪与骄傲之间"做出选择。
-但如今他作为他们的领袖
-凯旋般地站在那岸上，她大声
-击打铙钹，引领希伯来妇女们
-以音乐、舞蹈和歌唱，
+她曾在法老的女儿认他为子时感受过的，
+她的母亲为她被救出的儿子喜极而泣。
+然后她又看见他在“以色列的痛苦与悲伤
+和埃及的威仪与骄傲之间”做出选择。
+但如今他作为他们的领袖凯旋般地
+站在那岸上，她大声击打铙钹，
+引领希伯来妇女们以音乐、舞蹈和歌唱，
 她们以甜美欢乐的叠句
 呼喊着胜利。
 
@@ -4888,10 +4798,9 @@ With Christ, the elder brother of our race.
 这真理被接纳进世界的伟大生命中，
 不是作为虚妄的臆想或玄谈，
 而是作为一种活生生的、赋予生命的思想，
-应当将我们更紧密地连于上帝，
-并将我们与同胞相连——他们是与基督
-同为弟兄和共同继承者的人，
-基督是我们种族的长兄。
+应当将我们更紧密地连于上帝，并将我们
+与同胞相连——他们是与基督同为弟兄
+和共同继承者的人，基督是我们种族的长兄。
 
 ===Original===
 Before this truth let every blade of war
@@ -4961,8 +4870,9 @@ Of earth.
 闪电停止了它苍白的嬉戏，烟雾
 和黑暗在云中消散，柔和而美丽
 如环绕落日的夏日花环，
-西奈山矗立为大地神圣景象中
-一座裸露而崎岖的存在。
+西奈山矗立为一座裸露而崎岖的
+存在，屹立在大地神圣的
+景象之中。
 
 ### VIII / 第八部分
 
@@ -4982,14 +4892,12 @@ And pleasant savory things once gathered
 From the gardens of the Nile.
 
 ===Chinese===
-承受那躁动不安而叛逆的种族的重担
-是一件令人疲倦的事。
+承受那躁动不安而叛逆的种族的重担是一件令人疲倦的事。
 西奈的雷声几乎还在他们耳中轰鸣，
 他们就铸造了一只金牛犊，在沙漠中
 摆下偶像的筵席，唱起他们曾在
 米斯拉因的歌声中听到的欢快曲调——
-那时他们的歌声跪拜在
-虚妄的异教诸神面前；
+那时他们的歌声跪拜在虚妄的异教诸神面前；
 就这样许多年来，摩西承受着他族人的
 恶劣品性——他们愤怒的怨言、
 强烈的悔恨和对上帝的奇异遗忘。
@@ -5036,17 +4944,15 @@ Their bones to bleach beneath Arabia's desert sands.
 ===Chinese===
 而他——曾在王座的光辉下沐浴的人——
 从未以悔恨的目光回望过去，
-也从未叹息着想重新抓住
-已放弃的欢愉；但最悲惨的考验是
-看见他们脸上的光明与欢乐褪去——
+也从未叹息着想重新抓住已放弃的欢愉；
+但最悲惨的考验是看见他们脸上的光明与欢乐褪去——
 当那些不忠的探子在营中散布
 他们的恶报时；当百姓在无望的
-不信中哭泣，转身面向
-埃及的方向，从他们的队伍中推选一位
-首领，要他带领他们回去
-重新缚上已断裂的锁链时——
-上帝起身，将应许之门
-在他们生命前关闭，
+不信中哭泣，转身面向埃及的方向，
+从他们的队伍中推选一位首领，
+要他带领他们回去重新缚上
+已断裂的锁链时——
+上帝起身，将应许之门在他们生命前关闭，
 留他们的骨骸在阿拉伯的沙漠下
 化为白骨。
 
@@ -5062,7 +4968,6 @@ So rudely thrust aside.
 而上帝为他们的子孙
 保留了那份被粗暴抛弃的产业。
 
-### IX: The Death of Moses / 第九部分：摩西之死
 ## The Death of Moses / 摩西之死
 
 ===Original===
@@ -5137,13 +5042,15 @@ His later years; but God’s decree was otherwise.
 
 因他先祖的记忆而神圣的土壤，
 
-在那片美丽土地的庇荫藤蔓与庄严棕榈下
+安息直至生命平静的终结，
 
-安息直至生命平静的终结；那希望曾为他所有
+在那片美丽土地的庇荫藤蔓与庄严棕榈下；
 
-年轻的梦想染上色彩，也将其柔和的光晕
+那希望曾为他所有年轻的梦想染上色彩，
 
-笼罩他的晚年；但上帝的旨意却另有安排。
+也将其柔和的光晕笼罩他的晚年；
+
+但上帝的旨意却另有安排。
 
 ===Original===
 And so he bowed his meekened soul in calm
@@ -5159,7 +5066,7 @@ Of the tideless sea, then die with all its
 Loveliness in sight.
 
 ===Chinese===
-于是他谦卑的灵魂顺服地屈从
+于是他谦卑的灵魂平静地顺服于
 
 那召唤他攀登尼波山（Nebo）最高峰的谕令，
 
@@ -5167,7 +5074,9 @@ Loveliness in sight.
 
 更平静的涟漪，尽览那片宜人的土地，
 
-然后在一切美景的注视中离世。
+然后离世，
+
+让它一切的美景映在眼前。
 
 ===Original===
 As he passed from Moab’s grassy vale to climb
@@ -5213,7 +5122,15 @@ Murmur of regretful love; and Moses stood
 
 那慈爱信赖与崇高信念的目光
 
-仍从一双未被忧虑或时光磨灭的眼中闪耀。当他向上行去，温柔的祝福、恳切的祈祷与悲伤的告别在每一缕微风中升起，然后消融于一声甜美而充满眷恋的叹息；摩西独自
+仍从一双未被忧虑或时光磨灭的眼中闪耀。
+
+当他向上行去，温柔的祝福、
+
+恳切的祈祷与悲伤的告别
+
+在每一缕微风中升起，然后消融于一声
+
+甜美而充满眷恋的叹息；摩西独自
 
 ===Original===
 Alone on Nebo’s mount.
@@ -5225,7 +5142,11 @@ In triumph through the parted flood was there.
 
 ===Chinese===
 站在尼波山之巅。
-独自一人！那曾与他同行、在分开的洪水中凯旋而行的庞大队伍中，无一人在此。
+独自一人！没有一个
+
+曾与他同行、在分开的洪水中
+
+凯旋而行的庞大队伍中的人在此。
 
 ===Original===
 Aaron had died in Hor, with son and brother
@@ -5247,11 +5168,23 @@ For God’s great presence flowed around his path
 And stayed him in that solemn hour.
 
 ===Chinese===
-亚伦（Aaron）已在何珥山（Hor）去世，身边有他的儿子与兄弟；米利暗（Miriam）也已离去。
+亚伦（Aaron）已在何珥山（Hor）去世，
 
-亲族之手为她筑了坟墓，加低斯（Kadesh）安放了她的骨灰。但他孑然一身；没有妻儿在此握别他的手，在流血的心上系住那珍贵的临别之言。然而他并非全然孤独，
+身边有儿子与兄弟；米利暗（Miriam）也已离去。
 
-因为上帝伟大的同在环绕他的路径，在那庄严的时刻扶持着他。
+亲族之手为她筑了坟墓，加低斯（Kadesh）
+
+安放了她的骨灰。但他孑然一身；没有妻儿
+
+在此握别他临终的手，
+
+在流血的心上系住那珍贵的
+
+临别之言。然而他并非全然孤独，
+
+因为上帝伟大的同在环绕他的路径，
+
+在那庄严的时刻扶持着他。
 
 ===Original===
 He stood upon the highest peak of Nebo,
@@ -5297,17 +5230,21 @@ Crest, and he heard his garments rustle through
 
 和紫色的花朵映照得明亮。平静的湖泊
 
-与翠绿的草地，远处白雪皑皑的山巅，
+与翠绿的草地，远处白雪皑皑的
 
-滴着蜜汁的古老岩石，沐浴在
+山巅，滴着蜜汁的古老岩石，
 
-光明与美中的山丘；幽暗的树荫
+沐浴在光明与美中的山丘；
 
-与宁静的远景，饱含紫色宝藏的葡萄藤，
+幽暗的树荫与宁静的远景，
+
+饱含紫色宝藏的葡萄藤，
 
 果实冠顶的无花果树绿金交映，
 
-石榴泛着深红的红晕，橄榄树簇拥着更深沉的果实，
+石榴泛着深红的红晕，
+
+橄榄树簇拥着更深沉的果实，
 
 在他面前如异象般浮现，充满了美
 
@@ -5315,7 +5252,9 @@ Crest, and he heard his garments rustle through
 
 直至它从视线中消逝，而死亡天使的翅膀
 
-在山巅之上翱翔，他听见它的衣袍在
+在山巅之上翱翔，
+
+他听见它的衣袍在
 
 ===Original===
 The watches of the night.
@@ -5339,9 +5278,11 @@ His eyes with slumber, giving his beloved sleep.
 夜间守望中沙沙作响。
 然后另一个、更美的异象
 
-在他渴望的目光前显现；那是水晶喷泉之国，
+在他渴望的目光前显现；那是水晶喷泉
 
-爱与美，欢乐与光明，因为珍珠般的大门敞开了，
+之国，爱与美，欢乐
+
+与光明，因为珍珠般的大门敞开了，
 
 他被救赎的灵魂走了进去。当晨曦
 
@@ -5361,11 +5302,13 @@ Than the troupe of fair young angels
 That gathered ’round the dead.
 
 ===Chinese===
-啊，在那座山上从未见过
+啊，在那座山上
 
-比那群围绕着逝者的
+从未见过更动人的景象，
 
-美丽年轻天使更动人的景象。
+胜过那群美丽年轻的天使
+
+聚集在逝者的身旁。
 
 ===Original===
 With gentle hands they bore bim,
@@ -5459,7 +5402,7 @@ We know where he is laid.
 
 诚实的嘴唇也从未说过
 
-"我们知道他安葬在哪里。"
+“我们知道他安葬在哪里。”
 
 ## Lines to Hon. Thaddeus Stevens / 致国会议员撒迪厄斯·史蒂文斯（Thaddeus Stevens）
 
@@ -5551,7 +5494,7 @@ Of the nation’s scorn and hate?
 
 压榨出国家的蔑视与仇恨
 
-那恐惧的岁月？
+那可怕的苦酒？
 
 ===Original===
 Sadder than the crimson shadows
@@ -5781,7 +5724,7 @@ And to write above our slain
 
 在我们阵亡者的墓碑上
 
-写下"他们的战斗与牺牲是徒然。"
+写下“他们的战斗与牺牲是徒然。”
 
 ===Original===
 To your manhood we appeal,
@@ -5801,7 +5744,9 @@ Linked with bitter mockery.
 
 唯恐叛徒的铁蹄
 
-践踏我们新生的希望与信任，
+在尘土中碾碎践踏
+
+我们新生的希望与信任，
 
 让自由之名
 
@@ -6043,11 +5988,11 @@ His eyes grew full of light,
 My sword and armor bright.
 
 ===Chinese===
-"我听见他们在呼唤，"垂死的人喊道，
+“我听见他们在呼唤，”垂死的人喊道，
 
 他的眼中充满了光芒，
 
-"现在给我拿来我的战袍，
+“现在给我拿来我的战袍，
 
 我的宝剑和闪亮的铠甲。
 
@@ -6061,7 +6006,7 @@ The Valkyrs are gathering round my bed
 To lead me unto his hall.
 
 ===Chinese===
-"在风暴的间隙我听见一个声音，
+“在风暴的间隙我听见一个声音，
 
 我知道那是奥丁（Odin）的召唤。
 
@@ -6079,13 +6024,13 @@ I’ll walk to the palace of the braves
 Through a path of flame and fire.”
 
 ===Chinese===
-"把我抬到我最华丽的船上，
+“把我抬到我最华丽的船上，
 
 点燃一座葬礼的柴堆；
 
 我将踏着火焰之路
 
-走向勇士们的宫殿。"
+走向勇士们的宫殿。”
 
 ===Original===
 O! wild and bright was the stormy light
@@ -6289,7 +6234,7 @@ Nearer, nearer through the ages
 Life’s new spring for them arrives.
 
 ===Chinese===
-"在天堂里，天使们不断向青春的春天迈进，因此最年长的天使看上去最年轻。"
+“在天堂里，天使们不断向青春的春天迈进，因此最年长的天使看上去最年轻。”
 
 > 斯威登堡（Swedenborg）
 
@@ -6371,7 +6316,7 @@ Seems the youngest brother there.
 
 而最年长的天使
 
-在那裡看上去像最年轻的兄弟。
+在那里看上去像最年轻的兄弟。
 
 ===Original===
 There the stream of life doth never
@@ -6383,7 +6328,7 @@ And the pearly gates are ever
 Closed against his icy breath.
 
 ===Chinese===
-那裡生命的溪流永不
+那里生命的溪流永不
 
 流经死亡的悲伤平原，
 
@@ -6449,7 +6394,7 @@ That hung as a pall ’round our people that day.
 
 我们的年轻人准备投入战斗，
 
-那天如同丧笼罩在我们的人民之上。
+那天如同丧布笼罩在我们的人民之上。
 
 ===Original===
 Our leaders gazed angry and stern on the strife,
@@ -7163,7 +7108,7 @@ The ransom’d slave shall kneel in prayer
 And bury deep his rusty chain.
 
 ===Chinese===
-在尖叫与呻哮撕裂空气之处，
+在尖叫与呻吟撕裂空气之处，
 
 在泥土被殷红浸染之处，
 
@@ -7327,9 +7272,9 @@ And yet I fain would find
 The path of peace and right.
 
 ===Chinese===
-"啊，生命！"她悲伤地想，
+“啊，生命！”她悲伤地想，
 
-"我知道你的毒害与凋零，
+“我知道你的毒害与凋零，
 
 然而我多么渴望找到
 
@@ -7345,7 +7290,7 @@ But mine’s a deeper wound﻿—
 It eats into the soul.
 
 ===Chinese===
-"我曾见麻风病人得洁净，
+“我曾见麻风病人得洁净，
 
 我曾见病人得痊愈，
 
@@ -7363,7 +7308,7 @@ While women pass me by
 With cold, averted eyes.
 
 ===Chinese===
-"男人们曾践踏
+“男人们曾践踏
 
 曾经是他们奖赏的美丽，
 
@@ -7381,13 +7326,13 @@ And from these lips of love
 There comes a sense of rest.
 
 ===Chinese===
-"但此刻平安的希望
+“但此刻平安的希望
 
 悄悄来到我疲惫的胸前，
 
 从这些爱的唇间
 
-我感受到了安息。"
+我感受到了安息。”
 
 ===Original===
 The tender, loving Christ
@@ -7417,9 +7362,9 @@ I came thy guest, but thou
 Didst give no welcome kiss.
 
 ===Chinese===
-"西门，"救主说，
+“西门，”救主说，
 
-"你对我疏忽了，
+“你对我疏忽了，
 
 我来做客，你却
 
@@ -7435,7 +7380,7 @@ But she, with many tears,
 Hath bent and kissed my feet.
 
 ===Chinese===
-"你没有从你的泉中
+“你没有从你的泉中
 
 带来清凉甘甜的水，
 
@@ -7453,7 +7398,7 @@ But she anoints my feet,
 And wipes them with her hair.
 
 ===Chinese===
-"你没有用关怀
+“你没有用关怀
 
 将油倒在我的头上，
 
@@ -7471,13 +7416,13 @@ But she with love hath bound
 Her erring heart to me.”
 
 ===Chinese===
-"我知道她的脚步曾迷途，
+“我知道她的脚步曾迷途，
 
 她的罪或许很多，
 
 但她已用爱将
 
-她犯错的心与我相连。"
+她犯错的心与我相连。”
 
 ===Original===
 How sweetly fell his words
@@ -7513,7 +7458,7 @@ Were like those precious words﻿—
 
 能比得上那些珍贵的话语——
 
-"你所有的罪都被赦免了！"
+“你所有的罪都被赦免了！”
 
 ## The Mother's Blessing / 母亲的祝福
 
@@ -7527,7 +7472,9 @@ All my heart’s high aspirations
 Languish’d in a prayer for rest.
 
 ===Chinese===
-啊，我的灵魂因许多重担而疲惫，
+啊，我的灵魂已如此疲惫，
+
+被许多重担深深压迫，
 
 所有我内心的崇高渴望，
 
@@ -7675,7 +7622,7 @@ Bid Vashti come to me.
 
 听到了国王的命令——
 
-"我的大臣们正在我的宫殿宴饮，
+“我的大臣们正在我的宫殿宴饮，
 
 叫瓦实提（Vashti）来见我。
 
@@ -7689,7 +7636,7 @@ But with the glory of her eyes
 No rubies can compare.
 
 ===Chinese===
-"我已展示了我府中的珍宝，
+“我已展示了我府中的珍宝，
 
 我昂贵的稀世珠宝，
 
@@ -7707,7 +7654,7 @@ And, ’mid my lords and mighty men,
 Unveil her lovely face.
 
 ===Chinese===
-"我要她盛装加冕而来，
+“我要她盛装加冕而来，
 
 带着她所有女王的优雅，
 
@@ -7725,13 +7672,13 @@ Grows poor and pale when she appears,
 My beautiful, my own!”
 
 ===Chinese===
-"我王冠上闪烁的每一颗宝石，
+“我王冠上闪烁的每一颗宝石，
 
 或在宝座上闪耀的，
 
 当她出现时都变得黯淡贫寒，
 
-我的美人，我的爱人！"
+我的美人，我的爱人！”
 
 ===Original===
 All waiting stood the chamberlains
@@ -7761,9 +7708,9 @@ And by his crowds of merry men
 I never will be seen.
 
 ===Chinese===
-"去，告诉国王，"她骄傲地说，
+“去，告诉国王，”她骄傲地说，
 
-"我是波斯（Persia）的王后，
+“我是波斯（Persia）的王后，
 
 我绝不让他的众多侍臣
 
@@ -7779,7 +7726,7 @@ Before their rude and careless gaze
 My shrinking eyes shall meet.
 
 ===Chinese===
-"我愿从头上取下王冠
+“我愿从头上取下王冠
 
 踩在脚下，
 
@@ -7797,7 +7744,7 @@ Why, Persia’s women all would blush
 And weep for Vashti’s shame!
 
 ===Chinese===
-"王后在众人面前抛头露面！——
+“王后在众人面前抛头露面！——
 
 每个嘴唇都念着我的名字！——
 
@@ -7815,13 +7762,13 @@ And grief was in her eye:
 “That I would rather die.”
 
 ===Chinese===
-"回去！"她哭喊着，挥了挥手，
+“回去！”她哭喊着，挥了挥手，
 
 眼中满含悲伤：
 
-"去，告诉国王，"她悲伤地说，
+“去，告诉国王，”她悲伤地说，
 
-"我宁愿死。"
+“我宁愿死。”
 
 ===Original===
 They brought her message to the King,
@@ -7855,9 +7802,9 @@ To cross your monarch’s path?”
 
 从愤怒的紫色唇间——
 
-"对敢于违抗君王旨意的人
+“对敢于违抗君王旨意的人
 
-该如何处置？"
+该如何处置？”
 
 ===Original===
 Then spake his wily counsellors﻿—
@@ -7871,7 +7818,7 @@ All bow to thy command.
 ===Chinese===
 然后他狡猾的谋士们说——
 
-"啊，这美丽国度的国王！
+“啊，这美丽国度的国王！
 
 从遥远的印度（Ind）到埃塞俄比亚（Ethiop），
 
@@ -7887,7 +7834,7 @@ That Vashti doth not heed thy will
 Nor yield herself to thee,
 
 ===Chinese===
-"但如果在你的仆人眼前，
+“但如果在你的仆人眼前，
 
 他们清楚地看到这件事，
 
@@ -7905,7 +7852,7 @@ And from her deed to us would come
 Reproach and burning shame.
 
 ===Chinese===
-"那妇女们，在我们的统治下，
+“那妇女们，在我们的统治下，
 
 会学着蔑视我们的名字，
 
@@ -7923,13 +7870,13 @@ That Vashti lay aside her crown,
 Thy Queen no more to be.”
 
 ===Chinese===
-"那么，仁慈的国王，请用你的手签署
+“那么，仁慈的国王，请用你的手签署
 
 这严厉但公正的法令，
 
 让瓦实提摘下她的王冠，
 
-不再是你的王后。"
+不再是你的王后。”
 
 ===Original===
 She heard again the King’s command,
@@ -8419,7 +8366,7 @@ With lustre new shall shine.
 ===Chinese===
 它将用金色的辉煌淹没
 
-卡罗琳（Caroline）所有的小屋，
+卡罗来纳（Caroline）所有的小屋，
 
 那被阳光亲吻的劳作额头
 
@@ -9153,9 +9100,9 @@ Why this triumph of our foes?”
 
 带着苦涩的哀悼：
 
-"告诉我们，啊，雅各（Jacob）的上帝，
+“告诉我们，啊，雅各（Jacob）的上帝，
 
-为何敌人如此得胜？"
+为何敌人如此得胜？”
 
 ===Original===
 To his pleading came the answer
@@ -9171,9 +9118,9 @@ Why the hosts in fear did yield:
 
 为何大军恐惧地溃败：
 
-"因为一个可怕的过失
+“因为一个可怕的过失
 
-藏在他们的帐篷中间。"
+藏在他们的帐篷中间。”
 
 ===Original===
 Clear and plain before His vision,
@@ -9259,7 +9206,7 @@ Shout the nation’s Jubilee.
 ===Chinese===
 直到她在每一面旗帜上写下，
 
-"旗下的一切皆自由"，
+“旗下的一切皆自由”，
 
 被压迫与呻吟的数百万人民
 
@@ -9937,11 +9884,11 @@ Forever bless our English friends!
 
 忠于我们国家最高的福祉；
 
-愿那看见你们目标与目的上帝，
+愿那看见你们目标与目的的上帝，
 
 永远祝福我们的英国朋友！
 
-## Aunt Chloe / 克洛伊阿姨
+## Aunt Chloe / 克洛伊大婶
 
 ===Original===
 I remember, well remember,
@@ -9957,9 +9904,9 @@ Your children’s sold away!”
 
 那黑暗而可怕的日子，
 
-当他们悄悄对我说，"克洛伊（Chloe），
+当他们悄悄对我说，“克洛伊（Chloe），
 
-你的孩子们被卖走了！"
+你的孩子们被卖走了！”
 
 ===Original===
 It seemed as if a bullet
@@ -9991,9 +9938,9 @@ Crying like her heart would break.
 ===Chinese===
 我对表妹米莉（Milly）说，
 
-"一定有什么误会；
+“一定有什么误会；
 
-女主人在哪里？""在大房子里哭泣——
+老女主人在哪里？”“在大房子里哭泣——
 
 哭得心都要碎了。
 
@@ -10007,7 +9954,7 @@ Says he’s come to ’ministrate,
 Heap of debt on the estate.
 
 ===Chinese===
-"律师和女主人在一起；
+“律师和老女主人在一起；
 
 他说他是来管理事务的，
 
@@ -10025,12 +9972,13 @@ To kiss them both and shake their hands,
 And have a hearty cry.
 
 ===Chinese===
-"我想让你跟你的儿子们道个别——
+“我想这对你会有好处——
+
+去跟你的儿子们道个别——
 
 吻他们两个，握他们的手，
 
-好好哭一场会对你有好处。
-
+再痛痛快快地哭一场。
 ===Original===
 “Oh! Chloe, I knows how you feel,
 
@@ -10041,13 +9989,13 @@ I thought my poor old heart would break,
 When master sold my Saul.”
 
 ===Chinese===
-"哦！克洛伊，我知道你的感受，
+“哦！克洛伊，我知道你的感受，
 
 因为我经历过这一切；
 
 当主人卖掉我的索尔（Saul）时，
 
-我以为我可怜的老心要碎了。"
+我以为我可怜的老心要碎了。”
 
 ===Original===
 Just then I heard the footsteps
@@ -10079,7 +10027,7 @@ And bid me, both, good-bye.
 ===Chinese===
 我听见可怜的杰基（Jakey）说，
 
-"哦，妈妈，别哭！"
+“哦，妈妈，别哭！”
 
 我感到我的孩子们吻了我，
 
@@ -10117,9 +10065,9 @@ But child you must not faint.”
 
 （他现在是天堂里的圣徒）
 
-说，"你可怜的心在火中，
+说，“你可怜的心在火中，
 
-但孩子你不能晕倒。"
+但孩子你不能晕倒。”
 
 ===Original===
 Then I said to Uncle Jacob,
@@ -10149,9 +10097,9 @@ And he told me of the Saviour,
 And the fountain in His side.
 
 ===Chinese===
-然后他对我说，"可怜的克洛伊，
+然后他对我说，“可怜的克洛伊，
 
-道路是敞开的："
+道路是敞开的：”
 
 他告诉了我关于救主的事，
 
@@ -10167,13 +10115,13 @@ I takes all my troubles, Chloe,
 Right unto the mercy-seat.”
 
 ===Chinese===
-然后他说"就把你的重担
+然后他说“就把你的重担
 
 带到蒙福的主的脚前；
 
 我把所有的麻烦都带去，克洛伊，
 
-直接带到施恩座前。"
+直接带到施恩座前。”
 
 ===Original===
 His words waked up my courage,
@@ -10315,11 +10263,11 @@ And read her up the news.”
 ===Chinese===
 一天晚上，托马斯先生说，
 
-"把我的便鞋拿来：
+“把我的便鞋拿来：
 
 我要坐在母亲身边，
 
-给她读新闻。"
+给她读新闻。”
 
 ===Original===
 Soon I heard him tell old Mistus
@@ -10333,11 +10281,11 @@ We’ll whip them sure as night!”
 ===Chinese===
 我很快听见他告诉老女主人，
 
-"我们注定要打一仗；
+“我们注定要打一仗；
 
 但我们会打败北方佬，母亲，
 
-我们肯定会打败他们，如同黑夜降临！"
+我们肯定会打败他们，如同黑夜降临！”
 
 ===Original===
 Then I saw old Mistus tremble;
@@ -10367,13 +10315,13 @@ Why, dear mother! what’s the matter?
 You’re the picture of despair.”
 
 ===Chinese===
-"他们在炮轰萨姆特堡（Fort Sumpter）；
+“他们在炮轰萨姆特堡（Fort Sumpter）；
 
 哦！我真希望我在那里！——
 
 怎么了，亲爱的母亲？你看起来
 
-像绝望的画像。"
+像绝望的画像。”
 
 ===Original===
 “I was thinking, dearest Thomas,
@@ -10385,13 +10333,13 @@ If a fierce and dreadful battle
 Should tear our lives apart.”
 
 ===Chinese===
-"我在想，最亲爱的托马斯，
+“我在想，最亲爱的托马斯，
 
 如果一场激烈而可怕的战斗
 
 撕裂我们的生活，
 
-那会让我心碎。"
+那会让我心碎。”
 
 ===Original===
 “None but cowards, dearest mother,
@@ -10403,13 +10351,13 @@ When the tyrant’s hand is shaking,
 All the heart is holding dear.”
 
 ===Chinese===
-"只有懦夫，亲爱的母亲，
+“只有懦夫，亲爱的母亲，
 
 才会在暴君的手动摇时
 
 躲到后方，
 
-他手中握着所有珍爱之物。"
+他手中握着所有珍爱之物。”
 
 ===Original===
 I felt sorry for old Mistus;
@@ -10439,12 +10387,13 @@ Betwixt staying with his mother
 And joining in the fight.
 
 ===Chinese===
-托马斯先生也因那晚的选择而烦恼，
+托马斯先生也颇为烦恼，
 
-在留下陪伴母亲
+在那晚面临抉择——
 
-与投身战斗之间抉择。
+究竟是留下陪伴母亲，
 
+还是投身战火之中。
 ===Original===
 Soon down into the village came
 
@@ -10511,11 +10460,11 @@ Is a mighty dreadful thing.”
 ===Chinese===
 我对雅各叔叔说，
 
-"现在老女主人感受到了刺痛，
+“现在老女主人感受到了刺痛，
 
 因为与孩子分别
 
-是一件极其可怕的事。"
+是一件极其可怕的事。”
 
 ===Original===
 “Never mind,” said Uncle Jacob,
@@ -10527,9 +10476,9 @@ For I feel right sure and certain,
 Slavery’s bound to pass away;
 
 ===Chinese===
-"别介意，"雅各叔叔说，
+“别介意，”雅各叔叔说，
 
-"只要等待、守望并祈祷，
+“只要等待、守望并祈祷，
 
 因为我确切地感到
 
@@ -10545,7 +10494,7 @@ How it happened that the masters
 Did grind us to the dust.
 
 ===Chinese===
-"因为我问过圣灵，
+“因为我问过圣灵，
 
 如果上帝是善良而公正的，
 
@@ -10563,13 +10512,13 @@ And you could not beat it out my head,
 The Spirit spoke to me.”
 
 ===Chinese===
-"内心深处有些东西在讲道理，
+“内心深处有些东西在讲道理，
 
 这样的事不应永远存在；
 
 你无法将它赶出我的头，
 
-圣灵曾对我说话。"
+圣灵曾对我说话。”
 
 ===Original===
 And his dear old eyes would brighten,
@@ -10585,9 +10534,9 @@ And just wait a little while.”
 
 他的嘴唇露出微笑，
 
-说，"拾起信心与勇气，
+说，“拾起信心与勇气，
 
-再等一会儿。"
+再等一会儿。”
 
 ===Original===
 Mistus prayed up in the parlor,
@@ -10599,7 +10548,7 @@ We were praying in the cabins,
 Wanting freedom to begin.
 
 ===Chinese===
-女主人在客厅里祈祷，
+老女主人在客厅里祈祷，
 
 希望叛军能赢；
 
@@ -10617,7 +10566,7 @@ That his troops had whipped the Yankees
 And put them all to flight.
 
 ===Chinese===
-托马斯先生写信给女主人，
+托马斯先生写信给老女主人，
 
 讲述布尔溪（Bull's Run）之战，
 
@@ -10677,7 +10626,7 @@ When Uncle Jacob used to say,
 
 当雅各叔叔说，
 
-"北方注定要赢。"
+“北方注定要赢。”
 
 ===Original===
 And let the fight go as it would﻿—
@@ -10709,11 +10658,11 @@ Is just ’fore the break of day.”
 ===Chinese===
 他常对我们说，
 
-"孩子们，别忘记祈祷；
+“孩子们，别忘记祈祷；
 
 因为黎明前最黑暗的时刻
 
-正是破晓之前。"
+正是破晓之前。”
 
 ===Original===
 Well, one morning bright and early
@@ -10761,7 +10710,7 @@ We just poured our prayers and blessings
 Upon his precious head.
 
 ===Chinese===
-当我们告诉我们林肯先生（Mister Lincoln）
+当他们告诉我们林肯先生（Mister Lincoln）
 
 说奴隶制已死，
 
@@ -11231,10 +11180,11 @@ Just got right in the way.
 ===Chinese===
 我想约翰逊上校（Curnel Johnson）说过，
 
-如果不是我们这些激进派妇女
+他那一方本已赢得胜利，
 
-挡了路，他的那一方会赢。
+若不是我们这些激进派妇女
 
+偏偏挡在了路上。
 ===Original===
 And yet I would not have you think
 
@@ -11307,149 +11257,6 @@ For profit or for pleasure.
 
 而浪费他们的选票。
 
-## Aunt Chloe's Politics / 克洛伊阿姨的政治
-
-===Original===
-Of course, I don’t know very much
-
-About these politics,
-
-But I think that some who run ’em,
-
-Do mighty ugly tricks.
-
-===Chinese===
-当然，我对这些政治
-
-了解不多，
-
-但我认为有些操持它的人，
-
-玩弄了非常丑陋的把戏。
-
-===Original===
-I’ve seen ’em honey-fugle round,
-
-And talk so awful sweet,
-
-That you’d think them full of kindness,
-
-As an egg is full of meat.
-
-===Chinese===
-我见过他们花言巧语，
-
-说得如此甜美，
-
-你会认为他们充满善意，
-
-如同鸡蛋充满肉汁。
-
-===Original===
-Now I don’t believe in looking
-
-Honest people in the face,
-
-And saying when you’re doing wrong,
-
-That “I haven’t sold my race.”
-
-===Chinese===
-我不相信盯着
-
-诚实人的脸，
-
-然后在做错事时说，
-
-"我没有出卖我的种族。"
-
-===Original===
-When we want to school our children,
-
-If the money isn’t there,
-
-Whether black or white have took it,
-
-The loss we all must share.
-
-===Chinese===
-当我们想送孩子上学，
-
-如果钱不在那里，
-
-无论黑人还是白人拿走了，
-
-损失我们都要共同承担。
-
-===Original===
-And this buying up each other
-
-Is something worse than mean,
-
-Though I thinks a heap of voting,
-
-I go for voting clean.
-
-===Chinese===
-而这种互相收买
-
-比卑鄙更糟，
-
-虽然我重视投票，
-
-我主张清白地投票。
-
-## Learning to Read / 学习识字
-
-===Original===
-Very soon the Yankee teachers
-
-Came down and set up school;
-
-But, oh! how the Rebs did hate it﻿—
-
-It was agin’ their rule.
-
-===Chinese===
-很快北方的教师们
-
-来到这里开办学校；
-
-但是，哦！叛军多么恨它——
-
-这违背了他们的规矩。
-
-===Original===
-Our masters always tried to hide
-
-Book learning from our eyes;
-
-Knowledge didn’t agree with slavery﻿—
-
-’Twould make us all too wise.
-
-===Chinese===
-我们的主人总是试图
-
-将书本知识藏在我们眼中；
-
-知识与奴隶制不相容——
-
-它会让我们变得太聪明。
-
-===Original===
-But some of us would try to steal
-
-A little from the book,
-
-And put the words together,
-
-===Chinese===
-但我们有些人会试图偷取
-
-书本的一点知识，
-
-把单词拼凑在一起，
 ## Aunt Chloe’s Politics / 克洛伊大婶的政治观
 
 ===Original===
@@ -11517,7 +11324,7 @@ It was agin’ their rule.
 ===Chinese===
 很快北方的老师们
 来了，办起了学校；
-但是，哦！南方佬多么恨它——
+但是，哦！叛军多么恨它——
 这违背了他们的规矩。
 
 ===Original===
@@ -11584,7 +11391,7 @@ Though Rebs did sneer and frown.
 嗯，北方的人们不断送来
 北方的老师；
 他们挺身而出帮助我们，
-尽管南方佬嗤之以鼻、皱眉。
+尽管叛军嗤之以鼻、皱眉。
 
 ===Original===
 And, I longed to read my Bible,
@@ -11638,7 +11445,7 @@ Since freedom blessed our race
 We ought all to come together
 And build a meeting place.
 ===Chinese===
-雅各大叔常常告诉我们，
+雅各叔叔常常告诉我们，
 自从自由降临我们的民族
 我们就该齐聚一堂
 建造一座聚会的地方。
@@ -11661,7 +11468,7 @@ He was looking mighty feeble,
 And his head was awful gray.
 ===Chinese===
 当教堂建成后，
-雅各大叔来祈祷；
+雅各叔叔来祈祷；
 他看上去非常虚弱，
 他的头发灰白得吓人。
 
@@ -11785,7 +11592,7 @@ To tear us both apart.
 ===Chinese===
 “那么，杰基，你会留下来陪我，
 安慰我可怜的心；
-老夫人现在没有权力
+老女主人现在没有权力
 把我们俩拆散了。
 
 ===Original===
@@ -11794,7 +11601,7 @@ Because I have got my son;
 And Mister Thomas he is dead,
 And she’s got nary one.
 ===Chinese===
-“我现在比老夫人富有，
+“我现在比老女主人富有，
 因为我有了我的儿子；
 托马斯先生已经去世，
 而她一个孩子也没有。
@@ -12833,7 +12640,7 @@ My heart is nerved to share thy lot,
 Whatever that may be.
 ===Chinese===
 那么，亲爱的母亲，别再恳求我
-不要我不要跟随你；
+转离不再跟随你；
 我的心已鼓足勇气分担你的命运，
 无论那是什么。
 
@@ -13389,7 +13196,7 @@ Rescue and save the drifting child.
 主的教会伸出你的手臂，
 保护这不幸者免受伤害；
 在罪恶的浪潮狂野拍打的地方
-拯救并拯救这漂流的孩子。
+搭救并拯救这漂流的孩子。
 
 ===Original===
 Wash from her life guilt’s turbid foam,
@@ -13655,7 +13462,7 @@ And to-night my wayward boy is at home﻿—
 
 ===Original===
 At home with the mother that loves him best,
-With the hearts that have ached with sad unrest，
+With the hearts that have ached with sad unrest,
 With the hearts that are thrilling with untold joy
 Because we have found our wandering boy.
 ===Chinese===
@@ -14655,7 +14462,7 @@ Were outstretched from strand to strand.
 Strong men’s hearts grew faint with terror,
 As the tempest and the waves
 Wrecked their homes and swept them downward,
-Suddenly to yawning graves。
+Suddenly to yawning graves.
 ===Chinese===
 强壮的人的心因恐惧而衰弱，
 当风暴和海浪
@@ -14754,7 +14561,7 @@ Just to guide his wandering feet.
 When the storm had spent its fury,
 And the sea gave up its dead,
 She was mourning for her loved ones,
-Lost amid that night of dread。
+Lost amid that night of dread.
 ===Chinese===
 当风暴发泄完它的狂怒，
 大海交出它的死者，
@@ -14871,7 +14678,7 @@ The friend of the poor and desolate?
 为我的男孩祈求什么？他应成为
 国家力量的支柱？
 为我的女孩祈求什么？她应成为
-穷人和孤苦者的朋友试？
+穷人和孤苦者的朋友？
 
 ===Original===
 I do not ask they shall never tread
@@ -14897,19 +14704,14 @@ This I ask for my boy and girl.
 
 ===Original===
 I ask to clasp their hands again
-===Chinese===
-我祈求再次紧握他们的手## Mother's Treasures (续) / 母亲的珍宝（续）
-
-===Original===
-I ask to clasp their hands again
 'Mid the holy hosts of heaven,
 Enraptured say: "I am here, oh! God,
 And the children Thou hast given."
 ===Chinese===
 我祈求再次紧握他们的手，
 在天上的圣洁众军之中，
-欣喜地说："我在这里，哦！神啊，
-还有你赐给我的孩子们。"
+欣喜地说：“我在这里，哦！神啊，
+还有你赐给我的孩子们。”
 
 ## The Refiner's Gold / 精炼之金
 
@@ -15086,8 +14888,8 @@ Through battles gained and victories won.
 Then leaped upon the strand and bared
 His bosom to the bullets' hiss.
 ===Chinese===
-"必须有人，"我们的英雄坚定地说，
-"牺牲自己来救我们脱险；"
+“必须有人，”我们的英雄坚定地说，
+“牺牲自己来救我们脱险；”
 他跳上岸，敞开胸膛，
 迎向子弹的嘶鸣。
 
@@ -15097,10 +14899,10 @@ May win in battles yet unfought;
 I have no offering but my life,
 And if they kill me it is nought."
 ===Chinese===
-"但你们是战士，还能战斗，
+“但你们是战士，还能战斗，
 或许能在未来的战役中获胜；
 我除了生命别无奉献，
-如果他们杀了我，也没什么。"
+如果他们杀了我，也没什么。”
 
 ===Original===
 With steady hands he grasped the boat,
@@ -15134,7 +14936,7 @@ Where I may lay my dead.
 ===Chinese===
 他站在赫人的子孙面前，
 低下悲伤的头颅；
-"我来，"他说，"是为了买一块地，
+“我来，”他说，“是为了买一块地，
 好安葬我的亡者。
 
 ===Original===
@@ -15143,10 +14945,10 @@ My home has lost its light;
 Grant me a place where I may lay
 My dead away from sight."
 ===Chinese===
-"我在你们的地里是寄居的，
+“我在你们的地里是寄居的，
 我的家失去了光；
 请赐我一块地，
-让我的亡者远离人世安息。"
+让我的亡者远离人世安息。”
 
 ===Original===
 Then tenderly the sons of Heth
@@ -15156,7 +14958,7 @@ Choose thou her resting-place.
 ===Chinese===
 赫人的子孙温柔地
 注视着哀悼者的面容，
-说道："哦，王子啊，在我们的死者之中，
+说道：“哦，王子啊，在我们的死者之中，
 请为她选一处安息之所。
 
 ===Original===
@@ -15165,10 +14967,10 @@ We place at thy command;
 Against the plea thy grief hath made
 We close not heart nor hand."
 ===Chinese===
-"我们所爱之人的墓穴，
+“我们所爱之人的墓穴，
 都交由你支配；
 面对你悲伤的恳求，
-我们不会关门拒手。"
+我们不会关门拒手。”
 
 ===Original===
 The patriarch rose and bowed his head,
@@ -15177,9 +14979,9 @@ And said, "One place I crave;
 And called Machpelah's cave.
 ===Chinese===
 族长起身低头说道：
-"我只求一处地方；
+“我只求一处地方；
 就在以弗伦田地的尽头，
-名叫玛比拉的洞穴。
+名叫麦比拉洞。
 
 ===Original===
 "Entreat him that he sell to me
@@ -15187,10 +14989,10 @@ For her last sleep that cave;
 I do not ask for her I loved
 The freedom of a grave."
 ===Chinese===
-"请你求他将那洞穴卖给我，
+“请你求他将那洞穴卖给我，
 让她的安息之所；
 我不求为我所爱之人
-获得坟墓的自由。"
+获得坟墓的自由。”
 
 ===Original===
 The son of Zohar answered him,
@@ -15199,9 +15001,9 @@ Before our sons, the field and cave
 I freely give to thee."
 ===Chinese===
 琐辖的儿子回答他说：
-"请听我说，我的主；
+“请听我说，我的主；
 当着我们众子的面，
-这田地和洞穴我白白送给你。"
+这田地和洞穴我白白送给你。”
 
 ===Original===
 "I will not take it as a gift,"
@@ -15209,10 +15011,10 @@ The grand old man then said;
 "I pray thee let me buy the place
 Where I may lay my dead."
 ===Chinese===
-"我不会将它当作礼物接受，"
+“我不会将它当作礼物接受，”
 这位高贵的老人说；
-"我求你让我买下这地方，
-好安葬我的亡者。"
+“我求你让我买下这地方，
+好安葬我的亡者。”
 
 ===Original===
 And with the promise in his heart,
@@ -15466,8 +15268,8 @@ Te, salutant," rose the cry
 From the lips of men ill-fated,
 Doomed to suffer and to die.
 ===Chinese===
-"凯撒万岁，赴死者
-向你致敬，"呐喊声
+“凯撒万岁，赴死者
+向你致敬，”呐喊声
 从那些不幸之人的唇间升起，
 他们注定受苦和死去。
 
@@ -15499,10 +15301,10 @@ All unarmed a hermit sprang.
 But with flashing swords they answered,
 "Back unto your place, old man."
 ===Chinese===
-"停止你们的流血，"隐士喊道，
-"禁止这场屠杀吧；"
+“停止你们的流血，”隐士喊道，
+“禁止这场屠杀吧；”
 但他们挥舞着闪亮的剑回答：
-"滚回去，老家伙。"
+“滚回去，老家伙。”
 
 ===Original===
 From their path the gladiators
@@ -15532,7 +15334,7 @@ As with thumbs unbent they glared,
 Till the prefect gave the signal
 That his life should not be spared.
 ===Chinese===
-"打倒他，"人们喊道，
+“打倒他，”人们喊道，
 他们竖起拇指怒视，
 直到总督发出信号——
 不饶他的命。
@@ -15839,7 +15641,7 @@ The trail of weary wasting years,
 And torn and bleeding martyrs trod
 Through fire and torture up to God.
 ===Chinese===
-"为我建立一个国家，"主说。
+“为我建立一个国家，”主说。
 遥远的国度听到了这句话，
 为我建立一个真实而强大的国家，
 挡住旧世界的仇恨和不义；
@@ -16014,12 +15816,10 @@ And showed how a brave old man could die.
 他不轻视任何人，无论贫穷或黝黑；
 还有哈丽特·比彻（Harriet Beecher），她炽热的笔
 腐蚀了囚禁人们的锁链。
-今夜我们要用最翠绿的月桂
-加冕北埃尔巴（North Elba）的墓——
-那里长眠着约翰·布朗（John Brown），
+今夜我们要用最翠绿的月桂加冕
+北埃尔巴（North Elba）约翰·布朗（John Brown）长眠的墓，
 他把绞刑架变成了高高的祭坛，
 展示了一位勇敢的老人如何赴死。
-
 ===Original===
 And Lincoln, our martyred President,
 Who returned to his God with chains he had rent.
@@ -16128,7 +15928,7 @@ Passing through the gates of death.
 ===Chinese===
 自由之名在他唇间
 随最后一口气消逝。
-"古巴自由"是他的口号，
+“古巴自由”是他的口号，
 穿越了死亡之门。
 
 ===Original===
@@ -16184,7 +15984,7 @@ O'er the world shall have its sway.
 和平之神、万国之神，
 快吧！哦，快让那辉煌的日子到来——
 我们救赎者的统治
-将在全掌权。
+将在全世界掌权。
 
 ===Original===
 When the swords now blood encrusted,
@@ -16406,7 +16206,7 @@ In the star lit realms of space
 I was made to have a place.
 ===Chinese===
 然后这粒沙开口说：
-"我是他手中所造，
+“我是他手中所造，
 在星光照耀的宇宙中，
 我被造就有自己的位置。
 
@@ -16416,7 +16216,7 @@ Were its mountains 'gainst me hurled,
 All the force they could employ
 Wouldn't a single grain destroy;
 ===Chinese===
-"即使洪水淹没世界，
+“即使洪水淹没世界，
 即使它的山岳向我投来，
 它们能动用的所有力量
 也无法摧毁一粒沙；
@@ -16438,10 +16238,10 @@ Mid life's dangers and alarms
 Let calm trust your spirit fill;
 Know He's God, and then be still."
 ===Chinese===
-"在他永恒的臂膀中，
+“在他永恒的臂膀中，
 在生活的危险和惊恐中，
 让平静的信心充满你的灵；
-知道他是神，然后安静。"
+知道他是神，然后安静。”
 
 ===Original===
 Trustingly I raised my head
@@ -16742,7 +16542,7 @@ But say of every other age,
 不要责怪这个时代，不要以为它
 充满邪恶和不安；
 但对每一个其他时代说，
-"这个时代将是最美好的。"
+“这个时代将是最美好的。”
 
 ===Original===
 The age to brighten every path
@@ -16756,6 +16556,12 @@ The commonwealth of God.
 神的国度降临的时代。
 
 ## Dedication Poem / 献词诗
+
+===Original===
+Dedication Poem on the reception of the annex to the home for aged colored people, from the bequest of Mr. Edward T. Parker.
+
+===Chinese===
+献词诗：纪念爱德华·T·帕克先生（Mr. Edward T. Parker）遗赠建成有色人种养老院附楼。
 
 ===Original===
 Outcast from her home in Syria
@@ -16921,7 +16727,7 @@ Pressed to my lips a stone.
 ===Chinese===
 你责怪我爱了他吗？
 当我独自站立，
-向面包哭泣时，
+哭求面包时，
 冷漠的世界将一块石头按在我唇上。
 
 ===Original===
@@ -17207,8 +17013,9 @@ On the crimson fields of strife,
 Grander, nobler, than that pilot
 Yielding up for us his life.
 ===Chinese===
-声誉从未在血染的战场上
-加冕过比那位舵手更伟大、更高贵的英雄——
+声誉从未加冕过一位英雄，
+在血染的战场上，
+比那位舵手更伟大、更高贵——
 他为我们献出了生命。
 
 ## The Dying Bondman / 垂死的奴隶
@@ -17263,8 +17070,8 @@ That life's sands were almost run.
 But before I reach my country,
 Master write that I am free;
 ===Chinese===
-"主人，"垂死的奴隶说，
-"我很快就能看到家园和朋友；
+“主人，”垂死的奴隶说，
+“我很快就能看到家园和朋友；
 但在回到我的故乡之前，
 主人，请写下我已自由；
 
@@ -17274,7 +17081,7 @@ Would shrink back from me in pride,
 If I told them at our greeting
 I a slave had lived and died;﻿—
 ===Chinese===
-"因为我祖先的灵魂
+“因为我祖先的灵魂
 会骄傲地退缩回避，
 如果我在重逢时告诉他们
 我生为奴隶，死也为奴隶；——
@@ -17285,10 +17092,10 @@ That my kindred dead may see﻿—
 Master! write it, write it quickly!
 Master! write that I am free!"
 ===Chinese===
-"给我那珍贵的凭证，
+“给我那珍贵的凭证，
 好让我的先人看见——
 主人！写下来，快快写下来！
-主人！写我已自由！"
+主人！写我已自由！”
 
 ===Original===
 At his earnest plea the master
@@ -17308,11 +17115,11 @@ Backward fell upon the pillow,
 He was free among the dead.
 ===Chinese===
 他急切地抓住那文书；
-"我自由了！"他终于说道。
+“我自由了！”他终于说道。
 他倒回枕头上，
 在死者中获得了自由。
 
-## "A Little Child Shall Lead Them" / "小孩子要牵引他们"
+## "A Little Child Shall Lead Them" / “小孩子要牵引他们”
 
 ===Original===
 Only a little scrap of blue
@@ -17386,10 +17193,10 @@ Whom we had tried to save;
 Who said, when we told her story,
 "Don't put it in the grave."
 ===Chinese===
-"这枚徽章是什么意思？"她的父亲说，
+“这枚徽章是什么意思？”她的父亲说，
 我们曾试图拯救他的人；
 当我们告诉他她的故事时，
-他说，"不要把它放进坟墓。"
+他说，“不要把它放进坟墓。”
 
 ===Original===
 We took the badge from her bosom
@@ -17647,8 +17454,8 @@ Of our Father's loving care.
 Mid the wreck and roar of tempests,
 A house that will firmly stand.
 ===Chinese===
-"为我建造一座房屋，"主说，
-"但不要建在流沙上，
+“为我建造一座房屋，”主说，
+“但不要建在流沙上，
 要在风暴的废墟和咆哮中，
 建一座坚固屹立的房屋。
 
@@ -17658,7 +17465,7 @@ And gates of carbuncles bright,
 And thy fairest courts and portals
 Shall be filled with love and light.
 ===Chinese===
-"我要给你带来玛瑙的窗户，
+“我要给你带来玛瑙的窗户，
 和红宝石的大门，
 你最美丽的庭院和入口
 将充满爱和光明。
@@ -17669,7 +17476,7 @@ All fashioned around the throne,
 A house that shall last forever,
 With Christ as the cornerstone.
 ===Chinese===
-"你要用永不褪色的红宝石建造，
+“你要用永不褪色的红宝石建造，
 全都围绕着宝座，
 一座永远长存的房屋，
 以基督为房角石。
@@ -17680,7 +17487,7 @@ A fair and beautiful thing,
 It will be the presence-chamber
 Of thy Saviour, Lord and King.
 ===Chinese===
-"它将是一座皇家府邸，
+“它将是一座皇家府邸，
 一件美好而美丽的事物，
 它将是你的救主、主和王
 的觐见室。
@@ -17691,7 +17498,7 @@ To mansions of rest above,
 But grace shall forge all the fetters
 With the links and cords of love.
 ===Chinese===
-"你的房屋将以翅膀
+“你的房屋将以翅膀
 与天上的安息之所相连，
 但恩典将锻造所有的锁链，
 用爱的链环和绳索。
@@ -17702,10 +17509,10 @@ From sorrow and pain of heart,
 For the peace of God shall enter,
 And never again depart."
 ===Chinese===
-"在这座府邸中你将自由，
+“在这座府邸中你将自由，
 远离悲伤和心中的痛苦，
 因为神的平安将进入，
-永远不再离去。"
+永远不再离去。”
 
 ## Home, Sweet Home / 家，甜蜜的家
 
@@ -17773,7 +17580,7 @@ Rose with words of "Home, Sweet Home."
 从争斗和屠杀的田野上，
 温柔的思绪开始飘荡，
 一缕柔美的旋律升起，
-伴随着"家，甜蜜的家"的歌词。
+伴随着“家，甜蜜的家”的歌词。
 
 ===Original===
 Then the hearts of strong men melted,
@@ -17783,7 +17590,7 @@ Telling us we all are kin.
 ===Chinese===
 然后坚强的人心融化了，
 因为在我们的悲伤和罪恶中
-仍有那"天性的触碰"，
+仍有那“天性的触碰”，
 告诉我们彼此都是同类。
 
 ===Original===
@@ -17795,7 +17602,7 @@ Words that told of "Home, Sweet Home."
 在宏大而温柔的合唱中，
 飘向繁星点点的穹顶，
 那些拉近彼此的话语，
-讲述"家，甜蜜的家"的话语。
+讲述“家，甜蜜的家”的话语。
 
 ===Original===
 For awhile, all strife forgotten,
@@ -17920,7 +17727,7 @@ In safety by His side.
 蒙神所爱的，他们的安息
 必在安稳的他身旁。
 
-## He "Had Not Where to Lay His Head" / 他"没有枕头的地方"
+## He "Had Not Where to Lay His Head" / 他“没有枕头的地方”
 
 ===Original===
 The conies had their hiding-place,
@@ -17983,8 +17790,9 @@ His lonely agonizing pain,
 A love outflowing from His heart,
 That all the wandering world would gain.
 ===Chinese===
-那位无家可归者在孤独痛苦之外，
-看到从他心中涌出的爱，
+那位无家可归者凝望远方，
+超越他孤独而剧烈的痛苦，
+看见从他心中涌出的爱，
 那爱将使所有流浪的世界受益。
 
 ## Go Work in My Vineyard / 去我的葡萄园做工
@@ -18074,7 +17882,7 @@ For the "Lord of Paradise."
 ===Chinese===
 哦！那时我的任务变成了神圣的事，
 在我眼中变得多么珍贵！
-为"乐园之主"收集被压伤的谷粒
+为“乐园之主”收集被压伤的谷粒
 成了我的使命。
 
 ===Original===
@@ -18397,8 +18205,8 @@ And smiled and uttered peace.
 A sudden rapture filled his heart,
 And all his cares were past.
 ===Chinese===
-"钟声！钟声！"老人喊道，
-"我终于听到了它们的乐音；"
+“钟声！钟声！”老人喊道，
+“我终于听到了它们的乐音；”
 一阵突然的狂喜充满他的心，
 他所有的忧虑都消散了。
 
@@ -18419,10 +18227,10 @@ Enfolded in the air,
 The dear old chimes beside the gates
 Where all is bright and fair;
 ===Chinese===
-也许他在空中重逢了，
-那亲爱的旧钟声——
-在那一切明亮美好的大门旁；
-
+也许他再次重逢了，
+被拥入空中，
+听见那亲爱的旧钟声就在门旁——
+在那一切明亮美好的地方；
 ===Original===
 That he who crossed and bowed his head
 When Angelus was sung
@@ -18434,7 +18242,7 @@ By angel fingers strung.
 在更清澈的光中弹奏金色竖琴，
 那天使之手所调的琴弦。
 
-## "Do Not Cheer, Men Are Dying," Said Capt. Phillips, in the Spanish-American War / "不要欢呼，人们在死去，"菲利普斯上尉在美西战争中说
+## "Do Not Cheer, Men Are Dying," Said Capt. Phillips, in the Spanish-American War / “不要欢呼，人们在死去，”菲利普斯上尉在美西战争中说
 
 ===Original===
 Do not cheer, for men are dying
@@ -18589,8 +18397,8 @@ Do ye even so to them."
 ===Chinese===
 他从心中给出这诫命，
 为了减轻人的负担，
-"你们愿意人怎样待你们，
-你们也要怎样待人。"
+“你们愿意人怎样待你们，
+你们也要怎样待人。”
 
 ===Original===
 Life's heavy, wearisome burdens
@@ -18644,7 +18452,7 @@ Was the burden of their strain.
 ===Chinese===
 大地将以欢乐回应
 天使副歌的旋律，
-当"在地上平安归与他所喜悦的人"
+当“在地上平安归与他所喜悦的人”
 是他们歌声的主题。
 
 ## Behold the Lilies! / 看那百合花！
@@ -18934,10 +18742,10 @@ Her tones were gay and light;
 "From others you have turned aside,
 I claim your pledge to-night."
 ===Chinese===
-"用酒向我起誓，"少女喊道，
+“用酒向我起誓，”少女喊道，
 她的声音欢快轻盈；
-"你已经拒绝了别人，
-今晚我要你的承诺。"
+“你已经拒绝了别人，
+今晚我要你的承诺。”
 
 ===Original===
 The blood rushed to the young man's cheek
@@ -19103,7 +18911,7 @@ To a throne of love and light.
 ===Chinese===
 喜乐地看到嘲弄的叫喊
 穿越世代永远明亮，
-耻辱的十字架被变形
+耻辱的十字架蜕变
 成为爱与光的宝座。
 
 ===Original===
@@ -19169,10 +18977,10 @@ He would over Israel reign,
 But to-day he lies sepulchred.
 And our cherished hopes are vain.
 ===Chinese===
-"我们曾盼望，"他们悲伤地说，
-"他将统治以色列，
+“我们曾盼望，”他们悲伤地说，
+“他将统治以色列，
 但今天他被安葬了。
-我们珍藏的希望是徒然的。"
+我们珍藏的希望是徒然的。”
 
 ===Original===
 In the humble home of Mary
@@ -19202,10 +19010,10 @@ To this garden I have strayed.
 But, behold, I miss his body.
 And I know not where he's laid.
 ===Chinese===
-"来膏我的主和老师，
+“来膏我的主和老师，
 我来到了这花园。
 但是，看哪，我找不到他的身体。
-我不知道他被放在哪里。"
+我不知道他被放在哪里。”
 
 ===Original===
 Then a wave of strange emotion
@@ -19215,8 +19023,8 @@ Swept her soul, as angels said,
 ===Chinese===
 然后一阵奇异的情感
 掠过她的灵魂，天使说：
-"你们为什么在死人的居所中
-寻找活人？"
+“你们为什么在死人的居所中
+寻找活人？”
 
 ===Original===
 Unperceived, her Lord stood by her,
@@ -19279,8 +19087,8 @@ He is risen from the dead."
 But like words of idle meaning
 Seemed the glorious words she said.
 ===Chinese===
-"弟兄们，我看见了主：
-他已经从死里复活了。"
+“弟兄们，我看见了主：
+他已经从死里复活了。”
 但她所说的荣耀之言
 却像无意义的空话。
 
@@ -19292,7 +19100,7 @@ Breathing words of love and peace.
 ===Chinese===
 很快他们看到了那启示，
 那将停止他们哀伤的启示；
-基督，复活的，站在他们面前，
+复活的基督站在他们面前，
 说着爱与和平的话语。
 
 ===Original===
@@ -19339,7 +19147,7 @@ As harshly, fiercely cried his foes:
 他们拿走了他无缝的衣袍，
 用荆棘给他加冕，
 他凶恶的仇敌厉声喊道：
-"放巴拉巴，代替他。"
+“放巴拉巴，代替他。”
 
 ===Original===
 The friends he loved unto the end,
@@ -19725,7 +19533,7 @@ The prophet of Galilee,
 Though multitudes around him throng
 In longing his face to see.
 ===Chinese===
-他说他要来参加西门的宴席，
+“他要来了，”她说，“来赴西门的宴席，
 加利利的先知，
 虽然众人围拥在他周围，
 渴望见到他的容颜。
@@ -19827,7 +19635,7 @@ He rent her fetters with the words,
 如同一个人打破沉重的锁链，
 释放了一个囚犯，
 他用这些话撕碎了她的枷锁：
-"你的罪赦免了。"
+“你的罪赦免了。”
 
 ===Original===
 God be praised for the gracious words
@@ -19849,4 +19657,4 @@ Become whiter than driven snow.
 那些曾经被罪疚和罪恶染红的灵魂
 可以超越他们的深红污渍；
 他们生命上的猩红斑点
-变得比漂白的雪更白。
+变得比新降的积雪更白。

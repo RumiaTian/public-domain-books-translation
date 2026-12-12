@@ -6,7 +6,7 @@ The speaker nodded towards the wide-open French window of the high-ceilinged, ov
 The window gave access to a broad stone terrace. Beyond the terrace lay a wide lawn, bathed in bright moonlight, and across the lawn sauntered very slowly two figures, that of a tall man, and that of a slender woman dressed in a light-coloured frock. They were moving away from the beautiful old country-house where they were both staying as guests, making for an avenue of beeches.
 
 ===Chinese===
-“跟我讲讲莱克斯顿家的事吧，玛丽。你是在哪儿结识他们的？”弗洛拉·德斯蒙德小姐（Lady Flora Desmond）问她的女主人汉普顿太太。“方才席间我瞧着莱克斯顿太太，心想从没见过比这更好看的面孔。在我小时候，你这位小朋友准会被称作当年人们所谓的“职业美人”。”
+“跟我讲讲莱克斯顿家的事吧，玛丽。你是在哪儿结识他们的？”弗洛拉·德斯蒙德小姐（Lady Flora Desmond）问她的女主人汉普顿太太。“方才席间我瞧着莱克斯顿太太，心想从没见过比这更好看的面孔。在我小时候，你这位小朋友准会被称作当年人们所谓的‘职业美人’。”
 
 “她确实生得漂亮，而且是个招人疼的甜姐儿！瞧她这会儿，不正跟迈尔斯·拉什沃思（Miles Rushworth）在一块儿吗？”
 
@@ -27,7 +27,7 @@ She was a sharp-tongued, clever spinster who enjoyed putting her friends right, 
 
 她是个伶牙俐齿、聪明过人的老小姐，最喜欢纠正朋友的错处，把逆耳的实话直说给他们听。不过大家都能原谅罗德尼小姐，因为她嘴上虽然厉害，心地到底是善良的。
 
-“我那位百万富翁——随你怎么叫吧——是全英国最出色的业余台球手之一。我特意让杰克去把年轻一代里最棒的一位“职业球手”请了来。他只有今天晚上抽得出空，可如今呢，男的全体，外加两位女士，不是在台球室里打球就是围着看球，迈尔斯倒跑到花园里跟艾薇·莱克斯顿（Ivy Lexton）调情去了！”
+“我那位百万富翁——随你怎么叫吧——是全英国最出色的业余台球手之一。我特意让杰克去把年轻一代里最棒的一位‘职业球手’请了来。他只有今天晚上抽得出空，可如今呢，男的全体，外加两位女士，不是在台球室里打球就是围着看球，迈尔斯倒跑到花园里跟艾薇·莱克斯顿（Ivy Lexton）调情去了！”
 
 ===Original===
 “Not philandering, Mary,” observed Lady Flora, smiling. “Mr. Rushworth never philanders.”
@@ -102,7 +102,7 @@ She went on: “John Oram﻿—you know, Mary, the big solicitor﻿—once told 
 
 她接着说：“约翰·奥拉姆（John Oram）——就是那位大律师，玛丽，你知道的——有一回告诉我，在随便哪个年月里卖掉地产的十个人当中，到了十年期满，手里还留着些卖地价钱的，不过两个。”
 
-“杰维斯·莱克斯顿怕是挤不进那两个人里头，”他的女主人惋惜地说。
+“杰维斯·莱克斯顿怕是挤不进那两个人里头，”他的女主人惋惜地说，“艾薇今天跟我说，他们手头紧得可怕。”
 
 ===Original===
 “People often say that when it is laughably untrue! It’s the fashion to pretend one’s poor. Mrs. Lexton dresses beautifully. She must spend a great deal of money on her clothes,” interjected Joan Rodney.
@@ -248,13 +248,13 @@ Everything that had been of any real value there had gradually disappeared in th
 Yet they had started their married life, six years before, with a capital of sixty-eight thousand pounds. Now they were almost penniless. Indeed, what Ivy called to herself with greater truth than was usual “her little all,” that is, a pound note, and twelve shillings and sixpence in silver, lay on the stained, discoloured mahogany dressing-table before which she was now standing.
 
 ===Chinese===
-七月的太阳斜斜地照进那间难看的、简直有些寒碜相的卧室；艾薇·莱克斯顿（Ivy Lexton）衣裳只穿戴了一半，正开始在那面黯淡无光、蒙着粉尘的梳妆镜前，妆点她那张可爱的脸。
+七月的太阳斜斜地照进那间难看的、简直有些寒碜相的卧室；艾薇·莱克斯顿衣裳只穿戴了一半，正开始在那面黯淡无光、蒙着粉尘的梳妆镜前，妆点她那张可爱的脸。
 
-时间是早晨九点；一个钟头之前，她喝过了那杯茶，还有——出于对身段的顾念——一块硬饼干，那是她允许自己当作早餐的唯一东西。她的丈夫，那个无可救药地懒惰、性情随和、教养良好的杰维斯·莱克斯顿（Jervis Lexton），还在后面那间小卧室里酣睡。妻子管那间屋子叫他的更衣室，其实那既是他们的储物间，又是个什么都往里堆的「杂物窟」。
+时间是早晨九点；一个钟头之前，她喝过了那杯茶，还有——出于对身段的顾念——一块硬饼干，那是她允许自己当作早餐的唯一东西。她的丈夫，那个无可救药地懒惰、性情随和、教养良好的杰维斯·莱克斯顿，还在后面那间小卧室里酣睡。妻子管那间屋子叫他的更衣室，其实那既是他们的储物间，又是个什么都往里堆的“杂物窟”。
 
 近几个星期以来，屋里凡是真正值点钱的东西都已渐渐不见了；因为用他们自己那句酸楚的自嘲来说，艾薇和杰维斯·莱克斯顿当真是彻底破产了。
 
-然而六年前，他们开始婚后生活时，手里握着六万八千镑的本钱。如今他们几乎不名一文。的确，艾薇在心里称作「她的全部家当」的东西——这个说法比她平日的言辞更贴近实情——此刻正摊在她面前那张污渍斑斑、颜色发暗的桃花心木梳妆台上：一张一镑纸币，外加十二先令六便士的银币。她此刻就站在这张梳妆台前。
+然而六年前，他们开始婚后生活时，手里握着六万八千镑的本钱。如今他们几乎不名一文。的确，艾薇在心里称作“她的全部家当”的东西——这个说法比她平日的言辞更贴近实情——此刻正摊在她面前那张污渍斑斑、颜色发暗的桃花心木梳妆台上：一张一镑纸币，外加十二先令六便士的银币。她此刻就站在这张梳妆台前。
 
 ===Original===
 How amazed would her still large circle of friends and acquaintances have been had they learnt how desperate and how hopeless was her own and her husband’s financial position. Yesterday she had even tried to sell two charming frocks brought back for her by a good-natured friend from Paris. But she had only been offered a few shillings for the two, so she had brought them home again.
@@ -268,7 +268,7 @@ The Lextons had come there for two reasons. One, a stupid reason, because their 
 
 此刻，她的目光落在那张一镑纸币和那一小堆银币上，眼里涌起了愤怒的泪水。她多么憎恶这套肮脏可恨的出租房！沦落到这步田地，只能住在这里——两间破旧失修的卧室，连一个挂她那些漂亮衣裳的吊柜都没有，那张漆过的松木五斗柜的抽屉更是关也关不上、拉也拉不开——这是何等可怕、甚至骇人的事啊。
 
-莱克斯顿夫妇搬到这儿来，原因有二。其一是个愚蠢的原因：房东太太是当年杰维斯·莱克斯顿父亲马厩里雇过的一个小伙计的遗孀。更说得过去的理由是，由于屋里没有浴室，房钱便宜得叫人吃惊，简直便宜得离谱。用艾薇丈夫的话说，他们在这里「扎营」已经好几个月了，但他们几乎从不把自己的地址告诉任何朋友。杰维斯仍是一家著名俱乐部的会员，他那些有钱的熟人为了进那家俱乐部，什么代价都肯出；艾薇则在一家小型桥牌俱乐部持有几尼年费的会籍，她的信件每天从那里转递过来。
+莱克斯顿夫妇搬到这儿来，原因有二。其一是个愚蠢的原因：房东太太是当年杰维斯·莱克斯顿父亲马厩里雇过的一个小伙计的遗孀。更说得过去的理由是，由于屋里没有浴室，房钱便宜得叫人吃惊，简直便宜得离谱。用艾薇丈夫的话说，他们在这里“扎营”已经好几个月了，但他们几乎从不把自己的地址告诉任何朋友。杰维斯仍是一家著名俱乐部的会员，他那些有钱的熟人为了进那家俱乐部，什么代价都肯出；艾薇则在一家小型桥牌俱乐部持有几尼年费的会籍，她的信件每天从那里转递过来。
 
 ===Original===
 There came a knock at the bedroom door. It was a funny, fumbling knock, and she knew it for that of the landlady’s little boy.
@@ -282,7 +282,7 @@ She took them from him, and quickly glanced at the envelopes. The one, inscribed
 ===Chinese===
 卧室门上响起了敲击声。那是一种滑稽的、摸索似的敲法，她听得出这是房东太太的小儿子。
 
-她把一件镶着花边的浅粉色晨衣往身上一裹，尖声喊道：「进来。」
+她把一件镶着花边的浅粉色晨衣往身上一裹，尖声喊道：“进来。”
 
 孩子走了进来，脏兮兮的小手里攥着两封信。
 
@@ -304,7 +304,7 @@ The writer of the many sheets this thick, cream-laid envelope contained was name
 ===Chinese===
 就在不算太久以前，还有过那样的时光：一见到那手字，艾薇·莱克斯顿美丽的双眼便会放光。那时她会立刻撕开那只信封，好让自己的身心都饱尝喜悦，去领略信封里那几张朴素的大白纸上写满的炽热爱情的表白。
 
-可是如今，她对这位每天给她写信的罗杰·格雷托雷克斯（Roger Gretorex），已经不再有「那样的」感觉了。况且今天上午她就要去见他，怀着希望——不，是怀着十拿九稳的把握——指望他能把自己凑得出来的钱都交给她，帮她渡过这个可憎的难关。
+可是如今，她对这位每天给她写信的罗杰·格雷托雷克斯（Roger Gretorex），已经不再有“那样的”感觉了。况且今天上午她就要去见他，怀着希望——不，是怀着十拿九稳的把握——指望他能把自己凑得出来的钱都交给她，帮她渡过这个可憎的难关。
 
 格雷托雷克斯和至今拜倒在她裙下的那些男人属于截然不同的类型。他全心全意地崇拜她，心里却又明白，自己如今做的事，若在未受诱惑之前，换作别的男人，他会毫不迟疑地加以谴责。在这一点上，以及其他不那么要紧的事情上，他在艾薇·莱克斯顿看来都迂腐得可笑；她很快就腻烦了他，对他倾泻在她身上的那种带着醋意的深情，也感到餍足生厌。
 
@@ -370,7 +370,7 @@ And yet, so unsuspicious is human nature in that stratum of the financially, eas
 
 凡是牵涉到自己的事，艾薇·莱克斯顿反应敏捷、精明得近乎邪门，还有一股天生的机灵劲儿。她懂得怎样把自己出众的美貌、天生的仪态风韵，尤其是她对男人那种异乎寻常的吸引力，利用到十足十的地步。
 
-然而，在那个手头宽裕、安逸自得、只顾自己、耽于享乐的社会圈子里——艾薇在其中也扮演着一个并非不重要的角色——人心竟是不设防的；在那个圈子里遇到过她的男人，还有许多女人，都会告诉你：艾薇·莱克斯顿是「个讨人喜欢的小可人儿」「一个地道的爽快人」「一个有胆量的好姑娘」，还是「那个无赖莱克斯顿的了不起的好太太」。
+然而，在那个手头宽裕、安逸自得、只顾自己、耽于享乐的社会圈子里——艾薇在其中也扮演着一个并非不重要的角色——人心竟是不设防的；在那个圈子里遇到过她的男人，还有许多女人，都会告诉你：艾薇·莱克斯顿是“个讨人喜欢的小可人儿”“一个地道的爽快人”“一个有胆量的好姑娘”，还是“那个无赖莱克斯顿的了不起的好太太”。
 
 ===Original===
 When she had finished what was always to her an interesting and pleasant task, she stood still, and did nothing, for a moment. She longed to get away from this hateful room and this horrible house, yet Roger Gretorex would not be free of his poorer patients for quite a long while. This was the more tiresome as she always went into his tiny mid-Victorian house by the back way, through the surgery, which gave into a blind alley.
@@ -380,13 +380,12 @@ Suddenly her eyes fell on “her little all.” Why shouldn’t she take that po
 She slipped on a cool pale-pink cotton frock given her by that same generous friend who was now, to her regret, going out of her life. Then she jammed a little brown straw hat on her fair, naturally wavy, shingled head, and, tiptoeing down the carpetless stairs, she hurried through the dirty hall into the sunshiny street.
 
 ===Chinese===
+
 她做完了这件在她永远是饶有兴味、令人愉快的差事，便静静地站了一会儿，什么也没做。她巴不得马上离开这间可憎的屋子、这所讨厌的房子，可是罗杰·格雷托雷克斯还得好一阵子才打发得完他那些穷病人。这愈发叫人心烦，因为她每次都是打后门进他那栋维多利亚时代中期的小房子，要穿过那间通进死胡同的诊室。
 
-忽然，她的目光落在了「她的全部家当」上。何不带上那张一镑纸币，在去费里街的半道上，去拜访一下罗丝·阿伦德尔那位神奇的算命太太呢？说不定，转眼之间也有份意想不到的好运气正等着她呢。
+忽然，她的目光落在了“她的全部家当”上。何不带上那张一镑纸币，在去费里街的半道上，去拜访一下罗丝·阿伦德尔那位神奇的算命太太呢？说不定，转眼之间也有份意想不到的好运气正等着她呢。
 
 她套上一条清凉的浅粉色棉布裙——正是那位慷慨的朋友送的，而此人如今眼看就要从她的生活里退场了，她不免觉得可惜。接着她把一顶棕色小草帽往她那头金色的、天然鬈曲的短发上一扣，踮着脚走下没有地毯的楼梯，匆匆穿过肮脏的门厅，走进了阳光明媚的街道。
-
----
 
 ===Original===
 Ranelagh Reach consisted of a row of six early nineteenth-century houses on that part of the Embankment which forms a link between Westminster and Chelsea. Two of the houses had evidently been taken over lately by well-to-do people, for they had been repainted, and their window-boxes were now filled with ivy-leaved geraniums. The four other houses were shabby-looking and dilapidated, and it was in one of these that there dwelt the woman who had taken as her professional name that of Janet Thrawn. The blinds of No. 1 were down, the brown paint on the front door had peeled, and the steps had evidently not been “done” for days. Everything looked so poverty-stricken that Ivy felt surprised when a very neat and capable-looking maid opened the door in answer to her pull at the old-fashioned bell. She had expected to see a slatternly little girl.
@@ -398,11 +397,11 @@ Ranelagh Reach consisted of a row of six early nineteenth-century houses on that
 The inside of the little house was in its way as much of a surprise as the maid; it was very different from what the outside would have led the visitor to expect. There was a fine Persian rug on the floor of the narrow hall, and plenty of light came in from a window halfway up the staircase. Affixed to the red walls were plaster casts of hands, forming a curious, uncanny kind of decoration.
 
 ===Chinese===
-拉尼勒里奇是河滨大道上一排六幢十九世纪初期的房子，地处连接威斯敏斯特与切尔西（Chelsea）的那一段。其中两幢显然新近被有钱人接了手，重新油漆过，窗箱里如今栽满了藤叶天竺葵。另外四幢则破旧寒酸、年久失修，那位以珍妮特·索恩（Janet Thrawn）为职业化名的女人，就住在其中一幢里。1号的百叶窗垂着，前门上的棕漆已经剥落，台阶分明多日没有「打扫」过了。样样都显得穷相毕露，因此当一位十分整洁、看上去挺干练的女仆应着她拉响的老式门铃前来开门时，艾薇不免觉得意外。她原以为会见到一个邋遢的小丫头呢。
+拉尼勒里奇是河滨大道上一排六幢十九世纪初期的房子，地处连接威斯敏斯特与切尔西（Chelsea）的那一段。其中两幢显然新近被有钱人接了手，重新油漆过，窗箱里如今栽满了藤叶天竺葵。另外四幢则破旧寒酸、年久失修，那位以珍妮特·索恩（Janet Thrawn）为职业化名的女人，就住在其中一幢里。1号的百叶窗垂着，前门上的棕漆已经剥落，台阶分明多日没有“打扫”过了。样样都显得穷相毕露，因此当一位十分整洁、看上去挺干练的女仆应着她拉响的老式门铃前来开门时，艾薇不免觉得意外。她原以为会见到一个邋遢的小丫头呢。
 
-「我来见索恩太太；是阿伦德尔太太叫我来的。」
+“我来见索恩太太；是阿伦德尔太太叫我来的。”
 
-「小姐，要是您没有预先约好，我不敢说索恩太太能不能见您。不过请进来吧，我去问问看。」
+“小姐，要是您没有预先约好，我不敢说索恩太太能不能见您。不过请进来吧，我去问问看。”
 
 这小屋的内部，和那女仆一样，自有叫人意外之处；它与外表留给访客的预想大相径庭。狭窄门厅的地板上铺着一块上好的波斯地毯，楼梯半腰的一扇窗子透进充足的光线。红色的墙上固定着一只只手的石膏模型，构成一种古怪而瘆人的装饰。
 
@@ -418,15 +417,15 @@ As they reached the landing the maid murmured:
 Ivy Lexton looked round her nervously. There were evidently two rooms on this floor﻿—the front room, of which the blinds were down, and a back room, of which the door was masked by a heavy embroidered green silk curtain. On the patch of wall which formed the third side of the landing was a dark oil painting, bearing on its tarnished gold frame the inscription in black letters, “The Witch.” The subject was that of a white-haired woman being burnt alive, while an evil-looking crowd gloated over the hideous sight.
 
 ===Chinese===
-女仆上楼之后，艾薇·莱克斯顿突然生出一股「撒腿就跑」的冲动。一张一镑的纸币，此刻在她可不是小数目。可她正要转身朝前门走去，那女仆已经顺着老房子陡峭的楼梯下来了。
+女仆上楼之后，艾薇·莱克斯顿突然生出一股“撒腿就跑”的冲动。一张一镑的纸币，此刻在她可不是小数目。可她正要转身朝前门走去，那女仆已经顺着老房子陡峭的楼梯下来了。
 
-「索恩太太愿意见你。」她说。说完便转过身，领在访客前头上楼去了。
+“索恩太太愿意见你。”她说。说完便转过身，领在访客前头上楼去了。
 
 两人走到楼梯口时，女仆低声道：
 
-「索恩太太马上就来。」
+“索恩太太马上就来。”
 
-艾薇·莱克斯顿紧张地四下张望。这一层显然有两间屋子——前面一间百叶窗垂着，后面一间的房门被一幅厚重的绿绸绣花帷帘遮着。楼梯口第三面墙上挂着一幅色调幽暗的油画，黯淡的金框上以黑字题着「女巫」二字。画的是一个白发女人正被活活烧死，一群面目邪恶的人对着那可怖的景象幸灾乐祸。
+艾薇·莱克斯顿紧张地四下张望。这一层显然有两间屋子——前面一间百叶窗垂着，后面一间的房门被一幅厚重的绿绸绣花帷帘遮着。楼梯口第三面墙上挂着一幅色调幽暗的油画，黯淡的金框上以黑字题着“女巫”二字。画的是一个白发女人正被活活烧死，一群面目邪恶的人对着那可怖的景象幸灾乐祸。
 
 ===Original===
 There came the tinkle of a bell.
@@ -442,9 +441,9 @@ Then she felt a pang of disappointment. The room before her was so very ordinary
 ===Chinese===
 传来一阵铃铛的叮铃声。
 
-「索恩太太现在就可以见你了。」女仆简短地说，一面拉开帷帘，露出一扇已经半开的门。
+“索恩太太现在就可以见你了。”女仆简短地说，一面拉开帷帘，露出一扇已经半开的门。
 
-「进来！」一个浑厚响亮的声音唤道。
+“进来！”一个浑厚响亮的声音唤道。
 
 艾薇又兴奋又好奇——这是她生平头一回到算命的人家里来——从女仆身边擦身而过。
 
@@ -466,7 +465,7 @@ Making a determined effort over herself, Mrs. Thrawn withdrew her astonished an
 
 然而，再没有比这位想窥探一下未来的可爱姑娘更显得又单纯又动人的了。艾薇·莱克斯顿穿着那条肉色棉布裙，戴着一顶随手套上的简朴棕色软帽，帽子衬着她那张精致的小脸，看上去简直像个孩子。
 
-索恩太太狠了狠心，才把那惊愕的、甚至可以说是惊骇的目光从访客身上收回来，冷冷地说道：「今天上午我不能多给你时间，因为我有个约会」——她看了看腕表——「二十分钟后就到。我想你知道我的卦金是一镑、须得预付的吧？」
+索恩太太狠了狠心，才把那惊愕的、甚至可以说是惊骇的目光从访客身上收回来，冷冷地说道：“今天上午我不能多给你时间，因为我有个约会”——她看了看腕表——“二十分钟后就到。我想你知道我的卦金是一镑、须得预付的吧？”
 
 ===Original===
 Ivy felt a touch of resentment. Only twenty minutes for a whole pound? Yet she was beginning to feel the compelling power of the woman, and so, slowly, she took the one-pound note that remained to her out of her bag.
@@ -484,9 +483,9 @@ Then she turned the hand she held over, and taking a small lens out of the pocke
 
 索恩太太把纸币塞进长袍的一只贴袋里，示意客人坐到一张矮凳上，自己则在对面一把大扶手椅里坐了下来。有一瞬间，艾薇恍惚觉得自己回到了小时候快要挨骂的光景。
 
-「我们先从你的手看起。不！不是那样。请先伸出左手，先看手背。」
+“我们先从你的手看起。不！不是那样。请先伸出左手，先看手背。”
 
-索恩太太用她凉爽而坚定的手握住艾薇的手，平静地说：「用不着我告诉你，你有一种惊人的本事——唔，就是把心事守在自己肚子里，只要你觉得那样合适。」
+索恩太太用她凉爽而坚定的手握住艾薇的手，平静地说：“用不着我告诉你，你有一种惊人的本事——唔，就是把心事守在自己肚子里，只要你觉得那样合适。”
 
 接着她把手翻了过来，从那只如今躺着艾薇一镑纸币的口袋里取出一枚小小的放大镜，细细端详那只红润掌心里纵横交错的纹路。
 
@@ -502,15 +501,15 @@ The fortune-teller waited a moment, and, lifting her head, she gave her client a
 Mrs. Thrawn hesitated for what seemed to the other a long time. But at last she exclaimed, “From your point of view I should say ‘for the better,’ for I see money, a great deal of money, coming your way.”
 
 ===Chinese===
-「你这条命运线，是我平生所见最不寻常的——这话的分量可不轻。」她说。
+“你这条命运线，是我平生所见最不寻常的——这话的分量可不轻。”她说。
 
-「我想知道的是，」艾薇急切地开口道，「是——」
+“我想知道的是，”艾薇急切地开口道，“是——”
 
-「是不是你的生活将会有什么好转？」
+“是不是你的生活将会有什么好转？”
 
-算命太太略等了片刻，然后抬起头，朝主顾投去久久的、掂量似的目光。「是的，你的生活将有一场大变。至于这变是好是坏——？」
+算命太太略等了片刻，然后抬起头，朝主顾投去久久的、掂量似的目光。“是的，你的生活将有一场大变。至于这变是好是坏——？”
 
-索恩太太迟疑了很久，久得让对方觉得有些难熬。但末了她高声道：「依你的眼光看，我该说是『变好』，因为我看见钱——好大一笔钱——正朝你这边来了。」
+索恩太太迟疑了很久，久得让对方觉得有些难熬。但末了她高声道：“依你的眼光看，我该说是‘变好’，因为我看见钱——好大一笔钱——正朝你这边来了。”
 
 ===Original===
 Ivy turned crimson, so great were her surprise and joy.
@@ -526,13 +525,13 @@ Ivy turned crimson, so great were her surprise and joy.
 ===Chinese===
 艾薇的脸涨得通红，她是又惊又喜。
 
-「快了吗？」她急切地问。
+“快了吗？”她急切地问。
 
-「很快——就在几个钟头之内。」
+“很快——就在几个钟头之内。”
 
-「你确定吗？」
+“你确定吗？”
 
-「十分确定。」
+“十分确定。”
 
 ===Original===
 Mrs. Thrawn lifted her great head, and again she looked at her visitor fixedly.
@@ -546,11 +545,11 @@ Mrs. Thrawn lifted her great head, and again she looked at her visitor fixedly.
 ===Chinese===
 索恩太太昂起她那颗大脑袋，又目不转睛地端详起这位访客来。
 
-「我可以有话直说吗？待会儿我要说的话，请你尽量别见怪。」
+“我可以有话直说吗？待会儿我要说的话，请你尽量别见怪。”
 
-「你说什么也不会得罪我的。」艾薇拿出她最娇媚动人的态度嚷道，「你可不知道你让我有多高兴！」
+“你说什么也不会得罪我的。”艾薇拿出她最娇媚动人的态度嚷道，“你可不知道你让我有多高兴！”
 
-「我当然知道。不过呢——尽管我看你这辈子也不会信——钱并不是一切，太太——」
+“我当然知道。不过呢——尽管我看你这辈子也不会信——钱并不是一切，太太——”
 
 ===Original===
 “﻿—Lexton.”
@@ -562,11 +561,11 @@ The name slipped out. After all, why shouldn’t she tell Mrs. Thrawn her name?
 Once more Ivy’s face crimsoned under her clever makeup, but this time with fear and dismay. Her eyes fell before the other woman’s hard scrutiny.
 
 ===Chinese===
-「——莱克斯顿。」
+“——莱克斯顿。”
 
 姓氏就这么脱口而出。说到底，为什么不能告诉索恩太太自己的名字呢？可几分钟之后她就后悔了，因为那算命太太身子往前一探，厉声说道：
 
-「蜜饯吃过了，接着该上药粉了！我察觉到你正陷在一桩不正当的私情里，这桩私情给你、也给旁人，带来的是可怕的危险。」
+“蜜饯吃过了，接着该上药粉了！我察觉到你正陷在一桩不正当的私情里，这桩私情给你、也给旁人，带来的是可怕的危险。”
 
 艾薇那张精心妆扮的脸又一次涨红了，可这一回是因为恐惧和惶乱。在那女人冷硬的逼视之下，她的眼睛垂了下去。
 
@@ -580,11 +579,11 @@ The other said sharply, “You know nothing of the sort! You’ve not got what I
 Ivy did not know what to answer, and felt sorry indeed that she had let this censorious, disagreeable person know her name.
 
 ===Chinese===
-「说到罪过，那当然是良心上的事，我也知道你自问没有什么见不得人的地方。可是你正在把一个美好的灵魂引上邪路，种种邪恶的势力正在你四周聚拢。」
+“说到罪过，那当然是良心上的事，我也知道你自问没有什么见不得人的地方。可是你正在把一个美好的灵魂引上邪路，种种邪恶的势力正在你四周聚拢。”
 
-「我知道我做错了。」艾薇嗫嚅道。让她心惊意乱的，倒不是那番警告，而是索恩太太的神态。
+“我知道我做错了。”艾薇嗫嚅道。让她心惊意乱的，倒不是那番警告，而是索恩太太的神态。
 
-对方尖刻地说：「你根本不知道什么错不错的！你身上没有我所说的那种良心，莱克斯顿太太。不过呢，良心如今也是件老古董了。多少年轻女人，就算给了她一颗良心，她也未必知道拿它派什么用场！」
+对方尖刻地说：“你根本不知道什么错不错的！你身上没有我所说的那种良心，莱克斯顿太太。不过呢，良心如今也是件老古董了。多少年轻女人，就算给了她一颗良心，她也未必知道拿它派什么用场！”
 
 艾薇不知如何作答，心里实在懊悔，不该让这么个好苛责、讨人嫌的家伙知道了自己的姓名。
 
@@ -598,11 +597,11 @@ Ivy did not know what to answer, and felt sorry indeed that she had let this cen
 Mrs. Thrawn got up from her chair.
 
 ===Chinese===
-「为你自己着想，」索恩太太恳切地接着说，「跟这个爱你的男人断了吧。一来，『旧情未断，莫结新欢。』」
+“为你自己着想，”索恩太太恳切地接着说，“跟这个爱你的男人断了吧。一来，‘旧情未断，莫结新欢。’”
 
-「那么说，我的生活里还要再出现另一个男人？」艾薇急切地问。
+“那么说，我的生活里还要再出现另一个男人？”艾薇急切地问。
 
-「我看见一个陌生人，将在几个钟头之内走进你的生活。他那份于你弥足珍贵的情谊能否长久，全然取决于你自己。」
+“我看见一个陌生人，将在几个钟头之内走进你的生活。他那份于你弥足珍贵的情谊能否长久，全然取决于你自己。”
 
 索恩太太从椅子上站了起来。
 
@@ -618,11 +617,11 @@ Bending her head, she gazed into the crystal, and what seemed to Ivy Lexton a lo
 In reality, it might have been as long as two minutes before Mrs. Thrawn began speaking again, this time in a quick, muffled voice.
 
 ===Chinese===
-「时间不多了，我现在就来看水晶球。」
+“时间不多了，我现在就来看水晶球。”
 
 她放下屋里那扇独窗的百叶帘，走到写字台前，从上面捧起一只沉甸甸的圆玻璃球——那样子活像个镇纸，说不定当初就真是当镇纸卖出去的。然后她把一张小矮桌往前挪了挪，摆在客人和自己中间。
 
-「别出声。」她急急地说，「尽量把心里的一切念头都排空。」
+“别出声。”她急急地说，“尽量把心里的一切念头都排空。”
 
 她低下头，凝望进水晶球里；在艾薇·莱克斯顿看来，过去了好长一段时间。
 
@@ -638,7 +637,7 @@ The prediction of shame and misery to another meant very little, if indeed anyth
 Mrs. Thrawn looked up. All the brilliance had gone out of her curious, luminous eyes.
 
 ===Chinese===
-「现在我看见你们两个了，看见你，也看见那个黝黑的年轻人。你若不现在、就在今天跟他断绝，你将给他带来难以言说的痛苦和耻辱，而他也将带给你烦恼和失望。稳妥之路眼下还向你敞开着，莱克斯顿太太，可不久它就要关上了，你会发现自己置身于一座自己亲手筑成的牢狱里，被死死困住——像沉船上的一只老鼠那样被困住。」
+“现在我看见你们两个了，看见你，也看见那个黝黑的年轻人。你若不现在、就在今天跟他断绝，你将给他带来难以言说的痛苦和耻辱，而他也将带给你烦恼和失望。稳妥之路眼下还向你敞开着，莱克斯顿太太，可不久它就要关上了，你会发现自己置身于一座自己亲手筑成的牢狱里，被死死困住——像沉船上的一只老鼠那样被困住。”
 
 又是一阵长久而紧绷的沉默，艾薇又开始莫名地感到害怕。
 
@@ -656,13 +655,13 @@ Her voice softened and became low and pitiful, for the girl who was now gazing a
 “I will!” cried Ivy sincerely.
 
 ===Chinese===
-「恐怕你是不会走那条更好的路了。」她缓缓地说，「的确，我觉察到你正在打定主意不走，除非走那条路恰好合乎你别的盘算。我看见这个黝黑的年轻人的命运，正和你的生活紧紧纠缠在一起。你即将加在他身上的那些伤疤，他会带进坟墓里去——不管他只能再活几个月，还是活上漫长的一辈子。你已经不再——用你们的话说——爱他了。可是他爱你的那种爱，是你从来没有领受过的，也永远不会领受到的。」
+“恐怕你是不会走那条更好的路了。”她缓缓地说，“的确，我觉察到你正在打定主意不走，除非走那条路恰好合乎你别的盘算。我看见这个黝黑的年轻人的命运，正和你的生活紧紧纠缠在一起。你即将加在他身上的那些伤疤，他会带进坟墓里去——不管他只能再活几个月，还是活上漫长的一辈子。你已经不再——用你们的话说——爱他了。可是他爱你的那种爱，是你从来没有领受过的，也永远不会领受到的。”
 
 她的声音柔和下来，变得低沉而悲悯；因为此刻正睁着一双又惊又怕的眼睛望着她的这个姑娘，那张精致的小脸显得太年轻了，实在不像卜卦人心目中的那种人——也就是说，不像一个已经注定了厄运的人：除非她把整个生活方式改弦更张，否则可怕的劫难就要临头。
 
-「女人对女人，我送你一句忠告吧，莱克斯顿太太。为了你自己，请尽力照着做。」
+“女人对女人，我送你一句忠告吧，莱克斯顿太太。为了你自己，请尽力照着做。”
 
-「我一定照办！」艾薇诚心诚意地喊道。
+“我一定照办！”艾薇诚心诚意地喊道。
 
 ===Original===
 “Do not be afraid of poverty﻿—” And then, as she saw the other’s instinctive recoil, “Poverty does not touch the likes of you with its cold finger,” and Mrs. Thrawn gave an eerie laugh. “If you are wise, if you do what is still open to you to do, you will have ups and downs, but the ups will predominate, and there will always be some man, even when you become what I should call an old woman, who will be proud, yes, proud, to be your banker.”
@@ -674,9 +673,9 @@ She longed, secretly, to be told something more of the new man who was coming in
 Mrs. Thrawn bent over the cloudy crystal. Then she muttered:
 
 ===Chinese===
-「不要怕穷——」话没说完，她看见对方本能地一缩。「贫穷那根冰冷的手指，可碰不着你这样的人。」索恩太太发出一声怪异的笑。「你要是聪明，趁那条路还敞着就照着去做，你这一生会有起有落，但起的时候多；而且总会有那么一个男人——哪怕到了你成为我所说的老太婆的时候——会引以为荣，是的，引以为荣，来当你的银行家。」
+“不要怕穷——”话没说完，她看见对方本能地一缩。“贫穷那根冰冷的手指，可碰不着你这样的人。”索恩太太发出一声怪异的笑。“你要是聪明，趁那条路还敞着就照着去做，你这一生会有起有落，但起的时候多；而且总会有那么一个男人——哪怕到了你成为我所说的老太婆的时候——会引以为荣，是的，引以为荣，来当你的银行家。”
 
-「你在那玻璃球里，看见有什么好事快要临到我头上了吗？」艾薇忐忑地问。
+“你在那玻璃球里，看见有什么好事快要临到我头上了吗？”艾薇忐忑地问。
 
 她暗暗巴望着，能再多听几句关于那个将要走进她生活的新的男人的事。
 
@@ -692,13 +691,13 @@ Mrs. Thrawn rose and put her crystal back on the writing-table. Then she pulled
 “We’ve only a few moments left. But I’m going, for my own satisfaction,” she interjected in a singular tone, “to tell your fortune by the cards.”
 
 ===Chinese===
-「影像正在成形。它们来得又密又急。还有——不，我看见的东西不能告诉你，因为我此刻看见的，也许跟你毫不相干。它也许关系到此刻正站在我门前台阶上的那个女人的将来——」
+“影像正在成形。它们来得又密又急。还有——不，我看见的东西不能告诉你，因为我此刻看见的，也许跟你毫不相干。它也许关系到此刻正站在我门前台阶上的那个女人的将来——”
 
-正说到「门前台阶」这个词，那老式的门铃便叮铃铃地响彻了整所房子。
+正说到“门前台阶”这个词，那老式的门铃便叮铃铃地响彻了整所房子。
 
 索恩太太站起身，把水晶球放回写字台上。然后拉开了百叶帘。
 
-「我们只剩几分钟了。不过，为了让我自己称心，」她用一种异样的口吻插话说，「我再用纸牌给你算一卦。」
+“我们只剩几分钟了。不过，为了让我自己称心，”她用一种异样的口吻插话说，“我再用纸牌给你算一卦。”
 
 ===Original===
 As she spoke she took a pack of cards out of the drawer of her writing-table, and sank down again into her chair.
@@ -712,11 +711,11 @@ After Ivy had obeyed, the soothsayer rapidly dealt out the cards. Then she put d
 ===Chinese===
 她一面说，一面从写字台的抽屉里取出一副纸牌，重新坐回椅子里。
 
-「来，切牌。」
+“来，切牌。”
 
 艾薇依言切了牌，卜卦人飞快地把牌摊开。然后她把手指按在了红心王后上。
 
-「这张牌代表你。」她的手指顺势划过去。「这边是方块国王，那个将要进入你的生活的男人，他会给你钱，很多钱。尽管如此——」她摇了摇头，「你永远不能像信赖那个至今仍和你拴在一起的男人那样信赖他；而那个男人，我吩咐你立刻把他从你的生活里赶出去——立刻。」
+“这张牌代表你。”她的手指顺势划过去。“这边是方块国王，那个将要进入你的生活的男人，他会给你钱，很多钱。尽管如此——”她摇了摇头，“你永远不能像信赖那个至今仍和你拴在一起的男人那样信赖他；而那个男人，我吩咐你立刻把他从你的生活里赶出去——立刻。”
 
 ===Original===
 She swept the cards together and rose from her chair.
@@ -730,11 +729,11 @@ She swept the cards together and rose from her chair.
 ===Chinese===
 她把牌拢作一堆，从椅子里站起身来。
 
-「我在你手上看见了祸事；我在水晶球里看见了祸事；我在纸牌里看见了大祸。不过，莱克斯顿太太，你可不是那种祸事还没上门、就先自为祸事发愁的女人。话虽如此，除非你听从我对你眼下这位情人的忠告，我看见厄运正像一匹脱了缰的马，朝你飞奔而来。」
+“我在你手上看见了祸事；我在水晶球里看见了祸事；我在纸牌里看见了大祸。不过，莱克斯顿太太，你可不是那种祸事还没上门、就先自为祸事发愁的女人。话虽如此，除非你听从我对你眼下这位情人的忠告，我看见厄运正像一匹脱了缰的马，朝你飞奔而来。”
 
-「可是你确实还是相信，我会得到一大笔钱，对吗？」艾薇恳求似的问，「纸牌也这样对你说了吗？」
+“可是你确实还是相信，我会得到一大笔钱，对吗？”艾薇恳求似的问，“纸牌也这样对你说了吗？”
 
-「是的，纸牌也这样告诉我了。」
+“是的，纸牌也这样告诉我了。”
 
 ===Original===
 From outside the door came the sound of footsteps.
@@ -748,11 +747,11 @@ Ivy stared at her. What could Mrs. Thrawn mean? Of course she had been alone!
 ===Chinese===
 门外传来了脚步声。
 
-「最后一句——最后一次警告。你走进这间屋子的时候，并不是独自一人，莱克斯顿太太。」
+“最后一句——最后一次警告。你走进这间屋子的时候，并不是独自一人，莱克斯顿太太。”
 
 艾薇直愣愣地瞪着她。索恩太太这话是什么意思？她当然是一个人来的！
 
-「有一大群男女陪着你、围着你，你看不见他们，我却看得见。你是个演员吗？」
+“有一大群男女陪着你、围着你，你看不见他们，我却看得见。你是个演员吗？”
 
 ===Original===
 “I was an actress, for a little while, before I married,” said Ivy, smiling. “And I’d love to go back on the stage, but only as a leading lady, of course.”
@@ -764,13 +763,13 @@ Ivy smiled self-consciously. This last unexpected prediction gave her a thrill o
 “There is a woman already in your life﻿—I see her now standing behind you. She is a grey-haired, worn-looking old woman. If you fail to do what I advise you to do, she will play an overwhelming part in your destiny. Indeed it is she who may determine your fate.”
 
 ===Chinese===
-「结婚以前，我当过一阵子演员。」艾薇微笑着说，「我也乐意重返舞台，不过当然，只做女主角。」
+“结婚以前，我当过一阵子演员。”艾薇微笑着说，“我也乐意重返舞台，不过当然，只做女主角。”
 
-「倘若日后种种机缘凑合，你将变成千千万万人心头举足轻重、人人争睹的人物。男男女女将为你争执不下——报纸将记录你的一举一动。」
+“倘若日后种种机缘凑合，你将变成千千万万人心头举足轻重、人人争睹的人物。男男女女将为你争执不下——报纸将记录你的一举一动。”
 
 艾薇有些忸怩地笑了。这最后一个出人意料的预言，让她体验到一阵又愉快又兴奋的震颤。这不就是说，她将凯旋般重返舞台吗？迄今为止，她不过是舞台上一个无足轻重、转瞬即逝的小点缀而已。
 
-「你的生活里已经有了一个女人——我此刻就看见她站在你身后。她是个灰白头发、操劳憔悴的老妇人。你若不照我的忠告去做，她将在你的命运里扮演一个压倒一切的角色。说实在的，决定你命运的，很可能正是她。」
+“你的生活里已经有了一个女人——我此刻就看见她站在你身后。她是个灰白头发、操劳憔悴的老妇人。你若不照我的忠告去做，她将在你的命运里扮演一个压倒一切的角色。说实在的，决定你命运的，很可能正是她。”
 
 ===Original===
 Then she turned, and taking a tiny silver-gilt bell off the mantelpiece she rang it sharply.
@@ -782,7 +781,7 @@ As Mrs. Thrawn’s late visitor walked quickly down the Embankment towards the 
 ===Chinese===
 然后她转过身，从壁炉台上拿起一只小小的镀金银铃，急促地摇响了。
 
-门开了，女仆拉开那幅厚重的帷帘。楼梯口并没有什么生人等候。艾薇一脸的讶异，那女仆不由得笑了。「索恩太太不喜欢她的主顾们彼此打照面。刚才来的那位太太，在前面的屋子里候着呢。」
+门开了，女仆拉开那幅厚重的帷帘。楼梯口并没有什么生人等候。艾薇一脸的讶异，那女仆不由得笑了。“索恩太太不喜欢她的主顾们彼此打照面。刚才来的那位太太，在前面的屋子里候着呢。”
 
 索恩太太这位方才问过卦的访客，快步沿着河滨大道朝她要去的那个地方走去，心里觉得说不出的轻松，比多少日子以来——哎呀！——都要轻松。钱要来了，还有一个新的男人要进入她的生活？这便是艾薇·莱克斯顿对那场古怪会面真正记得的全部了。至于索恩太太给她的那些警告，她一股脑儿归之于算命人对世事的那套老生常谈。
 
@@ -814,11 +813,11 @@ Ivy’s husband was pleasantly aware that she was not only the prettiest, but al
 ===Chinese===
 “咦，那不是拉什沃思先生吗？快过去请他过来，跟我们一起喝杯咖啡。”
 
-艾薇·莱克斯顿（Ivy Lexton）正朝丈夫微笑——笑得俏皮，动人极了。丈夫回她一笑，心里颇带几分得意地想道：今晚在场的女客当中，自家这位小妻子实在是远远出众的美人。
+艾薇·莱克斯顿正朝丈夫微笑——笑得俏皮，动人极了。丈夫回她一笑，心里颇带几分得意地想道：今晚在场的女客当中，自家这位小妻子实在是远远出众的美人。
 
 她一头赤褐色的头发梳得溜光，向后紧紧拢起；肌肤雪白，眼睛是紫罗兰色，身段纤秾合度——她那少数几位熟稔罗姆尼（Romney）画艺的仰慕者，每每由她想起那幅画着纳尔逊的艾玛纺纱的肖像。
 
-今晚在萨伏伊饭店（Savoy）用宵夜的女客里，艾薇的丈夫满心欢喜地看得明白：她不但是最美的，也是仪容装扮最入时的几位之一。在老实的杰维斯·莱克斯顿（Jervis Lexton）看来，这就更加难能可贵，因为他们如今手头拮据得很——说白了，已经是彻底的穷光蛋。
+今晚在萨伏伊饭店用宵夜的女客里，艾薇的丈夫满心欢喜地看得明白：她不但是最美的，也是仪容装扮最入时的几位之一。在老实的杰维斯·莱克斯顿看来，这就更加难能可贵，因为他们如今手头拮据得很——说白了，已经是彻底的穷光蛋。
 
 ===Original===
 He generally did at once anything Ivy asked him to do, but now he waited for a few moments.
@@ -848,9 +847,9 @@ The host had hardly said a word during the whole evening, either at the theatre,
 ===Chinese===
 莱克斯顿终于起了身，心里多少有点不情愿。今晚他过得正惬意——一边听着妻子兴致勃勃地闲聊，聊的是同在这七月夜里来萨伏伊用宵夜的各路名人，一边把那些终究已逼到眉睫、火烧火燎的钱财烦忧暂且忘了个干净。
 
-比起有时要陪妻子去赴的那些闹哄哄的大型宵夜宴，这年轻人更喜欢区区三两知己的小聚。说来也有趣，今晚做东的竟会是他们的朋友——一位神情冷峻的年轻医生，名叫罗杰·格雷托雷克斯（Roger Gretorex）；因为连莱克斯顿自己也明白，他和格雷托雷克斯虽同为乡间长大，同属那个日渐消亡的旧日郡绅阶层，除此之外却再无半点共通之处。
+比起有时要陪妻子去赴的那些闹哄哄的大型宵夜宴，这年轻人更喜欢区区三两知己的小聚。说来也有趣，今晚做东的竟会是他们的朋友——一位神情冷峻的年轻医生，名叫罗杰·格雷托雷克斯；因为连莱克斯顿自己也明白，他和格雷托雷克斯虽同为乡间长大，同属那个日渐消亡的旧日郡绅阶层，除此之外却再无半点共通之处。
 
-一整晚，这位东道几乎没开过口，不论在戏院里，还是到了这里以后。他沉默寡言到了这般田地，莱克斯顿便猜想，这可怜的家伙之所以郁郁不乐，多半是因为原本约好同来凑成四人的那位漂亮寡妇阿伦德尔太太（Mrs. Arundell）临时失了约。他知道，艾薇疑心格雷托雷克斯对阿伦德尔太太颇有些意思。若真如此，这年轻人可就没了指望，因为他正是风韵撩人的寡妇最不可能瞧上眼的那种男人。
+一整晚，这位东道几乎没开过口，不论在戏院里，还是到了这里以后。他沉默寡言到了这般田地，莱克斯顿便猜想，这可怜的家伙之所以郁郁不乐，多半是因为原本约好同来凑成四人的那位漂亮寡妇阿伦德尔太太临时失了约。他知道，艾薇疑心格雷托雷克斯对阿伦德尔太太颇有些意思。若真如此，这年轻人可就没了指望，因为他正是风韵撩人的寡妇最不可能瞧上眼的那种男人。
 
 ===Original===
 As he threaded his way between the crowded round tables, there came over Jervis Lexton a queer and very definite feeling of unwillingness to obey his wife. He remembered that he and Ivy had met this man, Miles Rushworth, about three weeks ago at a weekend country house party, and that Ivy had taken quite a fancy to him. But he, Jervis, remembered that he himself had not taken to Rushworth. For one thing, he had thought the man too damn clever and pleased with himself.
@@ -860,7 +859,7 @@ Rushworth was, however, an enormously rich man, and Ivy had spent most of the Sa
 But Ivy’s husband, simple though he might be, had learnt a thing or two since they had joined the ranks of what some call “the new poor.” One was that, though his wife could twist most men round her little finger, it didn’t follow she could make them do much to help him. This time he had been so far wrong that on the Monday morning this chap Rushworth, after motoring them both back to town, when saying goodbye had muttered something to Ivy as to “setting your husband on his feet again.” But this had happened a good three weeks ago, and their new acquaintance had given no further sign of life.
 
 ===Chinese===
-在一张张拥挤的圆桌之间穿行时，杰维斯·莱克斯顿心头泛起一股古怪而又分明的情绪：不愿听妻子的差遣。他记得，他和艾薇约莫三个星期前在一次乡间宅邸的周末聚会上认识了这位迈尔斯·拉什沃思（Miles Rushworth），艾薇对他相当着迷。可他杰维斯记得，自己却没喜欢上拉什沃思。一则是，他觉得这人聪明得讨嫌，还自鸣得意。
+在一张张拥挤的圆桌之间穿行时，杰维斯·莱克斯顿心头泛起一股古怪而又分明的情绪：不愿听妻子的差遣。他记得，他和艾薇约莫三个星期前在一次乡间宅邸的周末聚会上认识了这位迈尔斯·拉什沃思，艾薇对他相当着迷。可他杰维斯记得，自己却没喜欢上拉什沃思。一则是，他觉得这人聪明得讨嫌，还自鸣得意。
 
 不过拉什沃思是个家赀巨万的阔人。那个长长的周末里，星期六晚上大半的时光，艾薇都是同他在月光下的花园里踱步度过的。当晚夜深时分，她兴奋地告诉丈夫，这位新朋友说，他寻摸得到莱克斯顿长久以来一直想找的那样东西——一份轻松体面、薪水优厚的差事。
 
@@ -956,7 +955,7 @@ He was not in, and did not care to be in, what to herself Ivy called “society.
 ===Chinese===
 迈尔斯·拉什沃思走在这一小队人的最前头——他天生就是那种永远领头的人。虽然此刻离她不过两三张桌子远，艾薇看出他还没瞧见她，于是得以送过去长长的一瞥，把他细细估量了一番。
 
-玛丽·汉普顿（Mary Hampton）——他们初次就是在她家相识的——说过，他是位百万富翁。“百万富翁”这个词，听得艾薇·莱克斯顿心痒难搔。跟着她忽然对自己说：闯进她生活里来的那个陌生人，就是拉什沃思——当然是他，一定不错。
+玛丽·汉普顿——他们初次就是在她家相识的——说过，他是位百万富翁。“百万富翁”这个词，听得艾薇·莱克斯顿心痒难搔。跟着她忽然对自己说：闯进她生活里来的那个陌生人，就是拉什沃思——当然是他，一定不错。
 
 迈尔斯·拉什沃思高挑个子，体格结实；不过若非一直勤于将养，他本会发福成个大胖子。他气色健康，近于红润；一双褐色眼睛；一只所谓端正的好鼻子；一张大而坚毅的嘴；一口无可挑剔的牙齿。他那剪得短短的褐色头发已经微微掺了灰白，虽然他不过三十六岁。
 
@@ -1098,7 +1097,7 @@ Ivy whispered those five words almost in his ear, for she was exceedingly anxiou
 
 “那可太美了——太美了！”
 
-这句五个词的话，艾薇几乎是贴着他的耳朵说的，因为她焦灼万分，生怕罗杰·格雷托雷克斯把这个美妙计划听去半点风声。她已经应承过这个年轻人：八月里，她要同他和他的母亲一起，在那座萨塞克斯（Sussex）庄园宅邸里单独住上一个星期——宅子至今仍归他名下，只是通到庄园大门为止的土地，都已卖光了。
+这句五个词的话，艾薇几乎是贴着他的耳朵说的，因为她焦灼万分，生怕罗杰·格雷托雷克斯把这个美妙计划听去半点风声。她已经应承过这个年轻人：八月里，她要同他和他的母亲一起，在那座萨塞克斯庄园宅邸里单独住上一个星期——宅子至今仍归他名下，只是通到庄园大门为止的土地，都已卖光了。
 
 ===Original===
 As she gave a quick surreptitious glance at the host who was her dangerously jealous lover﻿—even jealous, grotesque thought, of her husband, entirely unsuspicious Jervis﻿—a feeling of sharp irritation again swept over Ivy Lexton.
@@ -1238,7 +1237,7 @@ She ran into the next room, and excitedly told her husband the good news. But sh
 Jervis Lexton leapt out of bed. “How splendid!” he exclaimed. And then, seizing her in his arms, he pirouetted in the tiny space left in the middle of the garret. “You are the cleverest as well as the prettiest little woman in the whole world!” he cried.
 
 ===Chinese===
-艾薇从那只小信封里抽出一张未划线的支票，抬头开着“self”（本人），背面签有“迈尔斯·拉什沃思”的背书；喜悦的泪水顿时涌上了她的眼睛。
+艾薇从那只小信封里抽出一张未划线的支票，抬头开着“本人”（self），背面签有“迈尔斯·拉什沃思”的背书；喜悦的泪水顿时涌上了她的眼睛。
 
 她跑进隔壁房间，把这个好消息兴冲冲地告诉了丈夫。只是她说，他们那位慷慨的新朋友送来的这张“暂记垫付”的支票，是五十英镑。
 
@@ -1254,7 +1253,7 @@ The two speakers were standing on the deck of the *Dark Lady*, and three yards a
 ===Chinese===
 “快看莱克斯顿太太！她是不是美极了，迈尔斯？”
 
-“是啊，贝拉（Bella）——而且我真心相信，她人有多美，心肠就有多好。”回答里带着几分玩笑。
+“是啊，贝拉——而且我真心相信，她人有多美，心肠就有多好。”回答里带着几分玩笑。
 
 看她？打从艾薇今天早上走出舱房起，拉什沃思做的差不多就只有这一件事。
 
@@ -1273,7 +1272,7 @@ Bella Dale smiled and shook her head. “If you want me to make friends with her
 
 “你能不能跟她提一句，就说她天生丽质，不涂唇膏胭脂也够漂亮了？我倒希望你能告诉她，那些东西搁在游艇上，不知怎么总显得不像样。”
 
-贝拉·戴尔（Bella Dale）莞尔摇头。“你要是想让我跟她交朋友，拿这个开场可就太糟了——”
+贝拉·戴尔莞尔摇头。“你要是想让我跟她交朋友，拿这个开场可就太糟了——”
 
 ===Original===
 He said suddenly, “I am afraid Lady Dale doesn’t care for Mrs. Lexton?”
@@ -1282,13 +1281,13 @@ The colour deepened in his companion’s cheeks, and she looked embarrassed.
 Bella Dale was uncomfortably aware that her mother had taken an instant dislike to Ivy Lexton on the evening they had first met at the Savoy; and she knew that Lady Dale’s feeling had increased, rather than lessened, since the Lextons had joined Miles Rushworth’s yacht, for she had exclaimed to her daughter in the privacy of their stateroom: “It’s foolish to be too good-natured, Bella. That young woman is a regular little minx!”
 
 ===Chinese===
-他突然说：“我看，戴尔夫人（Lady Dale）是不喜欢莱克斯顿太太吧？”
+他突然说：“我看，戴尔夫人是不喜欢莱克斯顿太太吧？”
 
 他身旁这位同伴颊上的红晕更深了，神情颇为窘迫。
 
 “妈妈还没有多少机会同她说话呢。”
 
-贝拉·戴尔心里不安地明白，母女俩头一回在萨伏伊饭店（the Savoy）见到艾薇·莱克斯顿的那个晚上，母亲就当即对她生出了反感；她也知道，自打莱克斯顿夫妇登上迈尔斯·拉什沃思的游艇，戴尔夫人的这份情绪有增无减——因为她曾背着人、在母女俩的舱房里对女儿感叹：“心肠太软是愚蠢的，贝拉。那个年轻女人是个十足的小狐狸精！”
+贝拉·戴尔心里不安地明白，母女俩头一回在萨伏伊饭店见到艾薇·莱克斯顿的那个晚上，母亲就当即对她生出了反感；她也知道，自打莱克斯顿夫妇登上迈尔斯·拉什沃思的游艇，戴尔夫人的这份情绪有增无减——因为她曾背着人、在母女俩的舱房里对女儿感叹：“心肠太软是愚蠢的，贝拉。那个年轻女人是个十足的小狐狸精！”
 
 ===Original===
 But Bella Dale, at this time of her life, saw everything through Miles Rushworth’s eyes. She liked what he liked, admired what he admired, and at any rate tried to believe good what he believed good. He had asked her earnestly to make friends with Mrs. Lexton, and he had told her something of the struggle the poor, pretty, little thing had gone through. Also he had let her see how great was his contempt for Ivy’s worthless, extravagant, idle husband.﻿ ﻿…
@@ -1316,7 +1315,7 @@ During the three weeks that had elapsed since their memorable meeting at the Sav
 
 这三天里，贝拉·戴尔竭力顺着他的心意去做，可她发现，同迈尔斯·拉什沃思这位美丽的客人之间，实在难以越过淡淡的一面之缘再往前一步。夜总会、跳舞、赛马的那一套生活，她一无所知——而那正是莱克斯顿夫妇全部的学问、也是他们认为活着才值得的事。反过来，充实着贝拉·戴尔——哪怕像她这么娴静的姑娘——一生的种种社交与各方趣尚，艾薇也全然无知；就算知道了，也会嗤之以鼻。再者，贝拉并不是傻子，她多少有些不自在地意识到：莱克斯顿太太早已飞快地看出，戴尔夫人不喜欢她、也不认可她。
 
-那么艾薇自己呢？艾薇正掰着钟点数——叫她大大宽慰的是，如今数的是钟点而非日子——数到戴尔夫人母女在迪耶普（Dieppe）下船的时刻。
+那么艾薇自己呢？艾薇正掰着钟点数——叫她大大宽慰的是，如今数的是钟点而非日子——数到戴尔夫人母女在迪耶普下船的时刻。
 
 自从在萨伏伊饭店那次难忘的相逢，三个星期过去了，艾薇·莱克斯顿和迈尔斯·拉什沃思时时作伴。一切都摆在了明面上——的确，两人用午餐、吃晚饭、看戏，或者更惬意的，驱车去拉尼勒（Ranelagh）消磨一个迷人夜晚的时候，杰维斯·莱克斯顿倒也往往在场。
 
@@ -1327,15 +1326,14 @@ Miles Rushworth’s attitude to herself disconcerted her. She could not, to use 
 She had followed the fortune-teller’s advice with regard to Roger Gretorex. She had insisted that it would be better for them both neither to see nor to write to each other till she came back to London in September; and he had had perforce to agree to her conditions.
 
 ===Chinese===
+
 可是拉什沃思自有一套明确的人生哲学。一个女子，无论她生活的暗流如何，看上去婚姻美满，去追这样的女人，在他看来既是卑劣之举，也是残忍而有失丈夫气概的行径。再者，他颇为自负的一点是：只要他愿意，就能抵御诱惑；他深信，这个或许会变得微妙的局面，他不仅能应付得有分寸，甚至还能应付得安然自得。他能如此，还因为他把艾薇·莱克斯顿供在了神龛里。只有上帝知道他把她理想化到了什么地步，知道他何等完完全全地相信，她的灵魂配得上她那纤丽完美、飘飘若仙的身姿。
 
 艾薇一面兴冲冲地同同伴闲谈，一面却近乎痛苦地觉察着那并肩而立、谈得那样恳切而亲昵的两个人。她正体验着二十六年生命中从未体验过的滋味：对一个她认为愚笨、乏味、毫无吸引力的姑娘，生出刻毒而怨愤的嫉妒。
 
-迈尔斯·拉什沃思对她的态度弄得她心神不宁。用她自己的行话来说，她“摸不透”他这个人。他从来不向她求爱，这未免蹊跷，在某种意义上还令人不安。于是，她时不时会想起索恩太太（Mrs. Thrawn），想起索恩太太的种种预言。
+迈尔斯·拉什沃思对她的态度弄得她心神不宁。用她自己的行话来说，她“摸不透”他这个人。他从来不向她求爱，这未免蹊跷，在某种意义上还令人不安。于是，她时不时会想起索恩太太，想起索恩太太的种种预言。
 
-对罗杰·格雷托雷克斯（Roger Gretorex），她听从了算命女人的忠告。她执意主张，两人既不见面也不通信，直到她九月回伦敦为止，这样对彼此都好；他也只得被迫应承了她的条件。
-
----
+对罗杰·格雷托雷克斯，她听从了算命女人的忠告。她执意主张，两人既不见面也不通信，直到她九月回伦敦为止，这样对彼此都好；他也只得被迫应承了她的条件。
 
 ===Original===
 The yacht made Dieppe the next morning, and at breakfast there rose a discussion as to how the party could spend their time on shore to the best advantage. Rushworth at once observed that he would not be able to take part in any expedition ashore. He had received important business telegrams, and he had a number of letters to dictate to a stenographer whose services he had already secured.
@@ -1389,7 +1387,7 @@ Bella looked at him fixedly. Thank God, she hadn’t betrayed herself. But what 
 And then they heard Lady Dale’s voice.
 
 ===Chinese===
-“我是真心希望你和莱克斯顿太太结成真正的朋友——当然，我指的是等你和戴尔回到汉普顿宫（Hampton Court）、杰维斯·莱克斯顿到我伦敦的办事处上任之后。据我所知，他的妻子，那个可怜的小人儿，连一个真正的朋友都没有。”
+“我是真心希望你和莱克斯顿太太结成真正的朋友——当然，我指的是等你和戴尔夫人回到汉普顿宫（Hampton Court）、杰维斯·莱克斯顿到我伦敦的办事处上任之后。据我所知，他的妻子，那个可怜的小人儿，连一个真正的朋友都没有。”
 
 “可她认识的人好像不少啊，迈尔斯。昨天我们翻那些画报的时候，在古德伍德（Goodwood）被偷拍进镜头的，她几乎个个都认得！”
 
@@ -1403,13 +1401,12 @@ Rushworth wrung Bella’s hand. “I’m sorry you’ve had to leave the yacht s
 But his voice had become perceptibly colder. He was disappointed, even a little hurt. He had always thought his friend Bella not only kind, but full of sympathy and understanding. Yet she had spoken of his new friend with a curious lack even of liking, let alone sympathy.
 
 ===Chinese===
+
 “我看我们该动身了，贝拉。快十点半了，你知道的，城堡里午饭吃得早。”
 
 拉什沃思紧紧握了握贝拉的手。“真遗憾，你们这么早就得离船。”
 
 可他的嗓音分明冷了下来。他失望了，甚至有几分委屈。他一向以为他的朋友贝拉不但心地善良，而且极富同情、善解人意。可她谈起他的新朋友时，竟连一点好感都奇异地欠缺，更遑论同情了。
-
----
 
 ===Original===
 When Miles Rushworth came back from seeing the Dales off, he found Ivy Lexton sitting on the now deserted deck. There was a pile of newspapers on the little table which had been brought up close to her deck-chair, and she was pretending to read the Paris *New York Herald*. Convinced that Miles Rushworth intended to be with her the whole of the long sunny morning, she was not only surprised, but also very disappointed, when he said cheerfully:
@@ -1456,13 +1453,12 @@ She got up at last, and went into her luxurious stateroom to fetch a parasol. It
 She walked slowly along the deck, hoping against hope that Rushworth would see her and, leaving his work, join her; but as she passed his stateroom she heard his voice dictating.
 
 ===Chinese===
+
 同迈尔斯·拉什沃思这样一位真正的实干家朝夕相处，对她是一种全新的体验。他同那些游手好闲——往往还品行恶劣——而且多半没脑子的年轻男人毫无共通之处；那号人在她和杰维斯曾混迹的挥霍世界里进进出出，而当年只要钱还撑得住，两口子在那世界里都曾是风光的人物。
 
 她终于起身，走进自己那间豪华的舱房去取阳伞。那是一件可爱而昂贵的随身小玩意儿，同她身上那套蓝色衣裙正相配，伞面却也够大，足以遮住她的脸挡住日头。她那顶古雅的小水手帽——旧日风尚的回光——虽然戴着很好看，论遮阳却全然不管用。
 
 她沿甲板缓缓走去，明知无望仍存着一丝指望，盼拉什沃思能看见她、撂下工作出来陪她；可路过他的舱房时，她听见了他口授信件的声音。
-
----
 
 ===Original===
 The French of all ages and both sexes are lovers of beauty, so in a small way Ivy Lexton’s progress through the picturesque old town of Dieppe was a triumphal progress. Most of the people she passed turned and looked after her with unaffected admiration and one man﻿—she felt instinctively that he was some important person﻿—followed her for quite a long way. But it was very hot, and in time she grew weary of the crowded streets. Taking as her guides a couple who were carrying their bathing costumes and towels, she went after them up a shady byway and so through the old gateway leading to the wide lawns along the seafront, which are the great charm of Dieppe.
@@ -1501,6 +1497,7 @@ He added, a little quickly, “I felt rather a brute not asking them to lunch, b
 “I’d been looking forward to it, too,” she said in a low voice.
 
 ===Chinese===
+
 “当然不介意！”
 
 她心里失望得发苦；可她若知道，拉什沃思是特意请了这几位老朋友同行、好把诱惑从自己身边支开，那她就远不止是失望了。
@@ -1509,8 +1506,6 @@ He added, a little quickly, “I felt rather a brute not asking them to lunch, b
 
 “我也一直盼着呢。”她低声说。
 
-接着，他当真感到一阵尖锐而无济于事的懊悔，悔自己方才蠢兮兮地讲什么骑士风度；他随即打定主意，兜风决不超过两个钟头。说到底，他和艾薇都是正派人，还是亲爱的朋友；旁人回来之前，他们为什么不能回游艇上去，安安静静、快快活活地单独待上一两个钟头呢？
-
 ===Original===
 And then there did come across him a sharp, unavailing pang of regret that he had been so stupidly quixotic, and instantly he made up his mind that their drive should not last more than two hours. After all, he and Ivy were both decent people, and dear friends to boot; why shouldn’t they go back to the yacht to spend a quiet happy hour or two, alone together, before the others returned?
 They had a delicious lunch, the sort of lunch that Ivy enjoyed, in an airy room full of chattering, merry, prosperous-looking couples.
@@ -1518,13 +1513,14 @@ Then, after they had had coffee, they went out and slowly sauntered to the littl
 They sat down in silence. Rushworth was smoking a cigar, Ivy a cigarette. Suddenly he threw away his cigar, for there had come over him a wild, mad impulse to put his arms round her. But, instead, he moved a little farther away.
 
 ===Chinese===
+
+接着，他当真感到一阵尖锐而无济于事的懊悔，悔自己方才蠢兮兮地讲什么骑士风度；他随即打定主意，兜风决不超过两个钟头。说到底，他和艾薇都是正派人，还是亲爱的朋友；旁人回来之前，他们为什么不能回游艇上去，安安静静、快快活活地单独待上一两个钟头呢？
+
 他们吃了一顿可口的午餐——正是艾薇喜欢的那一种——在一间敞亮通风的房间里，四下里坐满了叽叽喳喳、喜气洋洋、看上去丰衣足食的一对对男女。
 
 喝过咖啡，他们出门缓步徜徉，走到一座巍峨崖脚下的小花园，崖顶矗立着一座古老的堡垒。园子里清凉而幽静，同他们共享这园子的只有一位老太太，正牵着链子遛她的波斯猫。
 
 两人默默坐下。拉什沃思抽着雪茄，艾薇抽着香烟。突然，他把雪茄扔掉了，因为一阵狂烈的冲动攫住了他，他想伸臂搂住她。然而他没有，反倒挪远了一点。
-
-她也突然掐掉香烟，转向他：“拉什沃思先生，我有时候琢磨，你知不知道，你为我做的一切——还有为杰维斯做的——我有多么多么感激。”
 
 ===Original===
 She, too, suddenly flung away her cigarette, and turned to him, “I sometimes wonder, Mr. Rushworth, if you know how awfully grateful I am to you for all you’ve done for me﻿—and for Jervis.”
@@ -1533,13 +1529,14 @@ He saw that tears were in her eyes, and he took her hand and clasped it closely.
 He sincerely believed that the woman to whom he was addressing those words fell within that rare category.
 
 ===Chinese===
+
+她也突然掐掉香烟，转向他：“拉什沃思先生，我有时候琢磨，你知不知道，你为我做的一切——还有为杰维斯做的——我有多么多么感激。”
+
 他看见她眼里含着泪，便握住她的手，紧紧攥着。他心里在说：“可怜的小亲亲，趁人之危利用她的感激，还有——还有她的孤单，那是下流胚的行径，是恶棍才干得出来的。”
 
 “你没有什么好感激的。”他平静地说，随即松开了握着的那只柔软的手。“能遇上一个真正配得上一点帮助的人，是莫大的荣幸。谁出了名地有钱，谁就是现成的靶子，”他略带冷峭地笑了笑，“号称‘值得救助的对象’多得很，一茬一茬地送到他眼前。真正的难处，是找出那些需要帮助、却又不肯开口求人的。”
 
 他真诚地相信，他这番话所对的那个女人，正属于这罕见的一类。
-
-他霍地站起身。“我看见阿克顿夫妇了，”他喊道，“我约的是三点钟，在赌场门前——他们来得稍稍早了些。”
 
 ===Original===
 Suddenly he got up. “I see the Actons,” he exclaimed. “I told them three o’clock in front of the Casino﻿—they’re a little before their time.”
@@ -1548,13 +1545,14 @@ Dismissing the car, they began walking towards the harbour. At last﻿—at last
 In the Grande Rue Ivy stopped, instinctively, before a minute shop, a branch of a famous house of the same name at Cannes and Deauville.
 
 ===Chinese===
+
+他霍地站起身。“我看见阿克顿夫妇了，”他喊道，“我约的是三点钟，在赌场门前——他们来得稍稍早了些。”
+
 去特雷波尔（Tréport）的一路兜得痛快极了，艾薇自己都有些意外，竟玩得尽兴。也许一半是因为，拉什沃思的老朋友詹姆斯·阿克顿（James Acton）一下子就拜倒在她的石榴裙下，惹得他那位脾气温和、聪明伶俐的中年太太直乐。归途他们在特里亚农饭店（Trianon Hotel）歇脚，早早用了茶点；饶是如此，回到迪耶普、让阿克顿夫妇下车时，也才五点钟。
 
 打发走汽车，两人便朝海港信步走去。终于——终于只剩他们俩了。
 
 走在大街（Grande Rue）上，艾薇身不由己地在一爿小店前停住了脚——那是一家名号响亮的商行的小小分号，同样的名号在戛纳（Cannes）和多维尔（Deauville）都开着铺子。
-
-橱窗里只摆着一件东西；在拉什沃思这样的男人眼里，那是个模样相当可笑的小玩意儿——一只女用化妆包，看上去像个小巧的珍珠母长枕，搭扣是一颗大祖母绿，四围镶着珍珠。
 
 ===Original===
 The window contained but one object, to Rushworth’s masculine eyes a rather absurd-looking trifle, for it consisted of a lady’s vanity bag which looked like a tiny bolster of mother-of-pearl. The clasp consisted of a large emerald set with pearls.
@@ -1563,13 +1561,14 @@ The window contained but one object, to Rushworth’s masculine eyes a rather ab
 “Like it? I adore it!”
 
 ===Chinese===
+
+橱窗里只摆着一件东西；在拉什沃思这样的男人眼里，那是个模样相当可笑的小玩意儿——一只女用化妆包，看上去像个小巧的珍珠母长枕，搭扣是一颗大祖母绿，四围镶着珍珠。
+
 “多可爱的小包啊！”艾薇心醉神迷地喊道。
 
 “你喜欢它？”拉什沃思心里涌起一种温存的笑意。她到底还是个孩子啊！
 
 “喜欢？我爱死它了！”
-
-“那我就把它送给你——就当是提前的圣诞礼物！”
 
 ===Original===
 “Then I’ll give it you﻿—for next Christmas!”
@@ -1578,13 +1577,14 @@ But he had already gone into the shop. With something like awe, she watched him 
 How rich, how enormously rich Miles Rushworth must be!
 
 ===Chinese===
+
+“那我就把它送给你——就当是提前的圣诞礼物！”
+
 “可不能这样！这一定贵得吓人。”她叫道。
 
 可他已经走进店里去了。她站在人行道上，近乎敬畏地望着他朝那窄窄的柜台上一捆一捆地掏出成沓的一千法郎大钞，柜台后站着一位白发妇人。
 
 迈尔斯·拉什沃思该多有钱，多得多么吓人啊！
-
-他回到她身边时，艾薇看见那只贵重的包已经装进了一只柔软的皮匣子，显然是专为保护它定制的。他把这件叫人心花怒放的礼物放进她急切伸来的手里，含笑说道：
 
 ===Original===
 As he joined her, Ivy saw that the precious bag was now enclosed in a soft leather case which had evidently been made for its protection. He put his delightful gift into her eager hands, and said, smiling:
@@ -1593,15 +1593,14 @@ As he joined her, Ivy saw that the precious bag was now enclosed in a soft leath
 He looked at her quizzically, “I said I hoped it wouldn’t bring you bad luck! She quite understood the allusion,” which was more than Ivy did.
 
 ===Chinese===
+
+他回到她身边时，艾薇看见那只贵重的包已经装进了一只柔软的皮匣子，显然是专为保护它定制的。他把这件叫人心花怒放的礼物放进她急切伸来的手里，含笑说道：
+
 “里头那位风致嫣然的老夫人——她那气度自己就像位侯爵夫人——一口咬定，这包上的搭扣原是朗巴勒公主（Princesse de Lamballe）的一枚胸针，就是玛丽·安托瓦内特（Marie Antoinette）的那位朋友的。”
 
 “多神奇呀！”
 
 他揶揄地看了她一眼。“我说了，但愿它不会给你带来厄运！她一听就懂了我的典故。”——这一点可比艾薇强，艾薇可没听懂。
-
-“看样子，这包是照一位太太的定单做的，搭扣上那颗宝石就是她自己的。她突然遭了丧事、穿起孝来，东西既是做出来了，店里便答应替她试着脱手。就在今天下午，它本来要发往多维尔分店的。在这儿搁了一个礼拜，老夫人承认，连一个问价的人都没有过！”
-
----
 
 ===Original===
 “It was made, it seems, to the order of a lady who supplied the jewel for the clasp. She’s suddenly gone into mourning, and as they had made it they consented to try and sell it for her. It was being sent on to their Deauville branch this very afternoon. It’s been here a week, and the old lady admitted that she hadn’t had a single inquiry for it!”
@@ -1609,7 +1608,10 @@ Ivy had now opened, the case and taken out the wonderful little bag, her eyes da
 There was a very practical, shrewd side to Mrs. Jervis Lexton. But it was a side of her nature which she was slow to reveal to her men friends.
 
 ===Chinese===
-这时艾薇已经打开皮匣，取出那件奇妙的小包，眼里闪着欢欣喜感激的光。她心满意足地盘算着：只要配上一件相称的衣裙，这包她白天也用得，晚上也用得。
+
+“看样子，这包是照一位太太的定单做的，搭扣上那颗宝石就是她自己的。她突然遭了丧事、穿起孝来，东西既是做出来了，店里便答应替她试着脱手。就在今天下午，它本来要发往多维尔分店的。在这儿搁了一个礼拜，老夫人承认，连一个问价的人都没有过！”
+
+这时艾薇已经打开皮匣，取出那件奇妙的小包，眼里闪着欢欣与感激的光。她心满意足地盘算着：只要配上一件相称的衣裙，这包她白天也用得，晚上也用得。
 
 杰维斯·莱克斯顿太太身上，还有十分精明务实的一面。只是她性子里的这一面，轻易不肯让她的男性朋友们瞧见。
 
@@ -1640,7 +1642,7 @@ Just as she was leaving him, she turned and said gently:
 
 “那太好了。”她轻声答道。
 
-“我还有好些工作要赶完，那咱们就定八点半吧？晚饭可以在我称之为‘海上书斋’的地方吃。船上只我一个人的时候，我总在那儿用晚餐。”
+“我还有好些工作要赶完，那咱们就定八点半吧？晚饭可以在我称之为‘海上书房’的地方吃。船上只我一个人的时候，我总在那儿用晚餐。”
 
 她正要离开他时，又回过头来，柔声说：
 
@@ -1662,7 +1664,7 @@ She turned away, and then, a moment later, she stayed her steps, and looked back
 Small wonder that during the three hours that followed that informal parting, Rushworth, while mechanically dictating business letters, was gazing inwardly at a lovely vision﻿—an exquisite flower-like face and beseeching, beckoning eyes.
 
 ===Chinese===
-一阵炽烈的、秘不示人的得意之情传遍了艾薇·莱克斯顿全身。她感到，迈尔斯·拉什沃思横亘在两人之间那道无门可越的屏障，终于开始瓦解了。今夜，她的机会想必必定要来了——好把她同他这段暧昧的关系，从友谊那层沉闷的层面，擢升到她所谓的爱情那个令人心荡神驰的层面。
+一阵炽烈的、秘不示人的得意之情传遍了艾薇·莱克斯顿全身。她感到，迈尔斯·拉什沃思横亘在两人之间那道无门可越的屏障，终于开始瓦解了。今夜，她的机会想必就要来了——好把她同他这段暧昧的关系，从友谊那层沉闷的层面，擢升到她所谓的爱情那个令人心荡神驰的层面。
 
 她转身走了；片刻之后，她又收住脚步，回头望了望他仍伫立的地方。……
 
@@ -1678,11 +1680,11 @@ He had been waiting for her﻿—he would have been ashamed to acknowledge to hi
 “I’m afraid you’ll think my sea-study rather austere!”
 
 ===Chinese===
-八点半，艾薇从她的舱房里走出来时，白日的酷热已经消退，古老的迪耶普（Dieppe）港浸在一片神秘而醉人的暮色里。今晚她穿了一条白色雪纺绸连衣裙，衬得人格外天真年轻；当她像幽魂般轻盈地飘过甲板朝他而去时，拉什沃思不觉屏住了呼吸。
+八点半，艾薇从她的舱房里走出来时，白日的酷热已经消退，古老的迪耶普港浸在一片神秘而醉人的暮色里。今晚她穿了一条白色雪纺绸连衣裙，衬得人格外天真年轻；当她像幽魂般轻盈地飘过甲板朝他而去时，拉什沃思不觉屏住了呼吸。
 
 他一直在等她——等了多久，他是不肯向自己承认的，虽然他明知她从不迟到。杰维斯毫无时间观念，而守时正是艾薇的美德之一。
 
-「只怕你会觉得我这间海上书房太素净了！」
+“只怕你会觉得我这间海上书房太素净了！”
 
 ===Original===
 “Austere?”
@@ -1692,11 +1694,11 @@ His lovely friend hardly knew the meaning of this, to her unusual, word. Eagerly
 “How delicious!” She clapped her hands. “Who would ever think we were on board a ship?”
 
 ===Chinese===
-「素净？」
+“素净？”
 
 他这位可爱的朋友几乎不懂这个字眼的意思——在她听来，这是个少见的字。她兴冲冲地走进去，走进这位大忙人的水上工作间；虽然今晚特意布置了一番，掩去了它的本来面目。写字台上摆着两大钵色彩缤纷的玫瑰；舱房正中摆着一张两人的小餐桌，桌子中央的一只意大利瓷盘里堆着精美的水果。
 
-「多好呀！」她拍起手来。「谁能想得到我们是在一艘船上呢？」
+“多好呀！”她拍起手来。“谁能想得到我们是在一艘船上呢？”
 
 ===Original===
 “You are the first guest of mine who has ever come through this door.”
@@ -1706,11 +1708,11 @@ He longed to tell her, he wanted her to know, that she held a place apart from a
 “How about Miss Chattle?”
 
 ===Chinese===
-「你是我有生以来头一位走进这扇门的客人。」
+“你是我有生以来头一位走进这扇门的客人。”
 
 他渴望告诉她，他要让她知道：在他的一生中，她占有一个不同于任何旁人的位置。
 
-「那查特尔小姐（Miss Chattle）呢？」
+“那查特尔小姐呢？”
 
 ===Original===
 “Charlotte least of all! Once she was free of this room, I should never be able to get her out.”
@@ -1724,13 +1726,13 @@ He pointed to a telephone instrument. “If the yacht catches fire, my skipper h
 The short dinner was served well and quickly by Rushworth’s own steward; but neither of the two felt in the mood for talking in the presence of even the most unobtrusive third. Each was longing, consciously longing, to be alone with the other.
 
 ===Chinese===
-「夏洛特（Charlotte）就更别提了！她只要进过这间屋子，我就再也休想把她请出去。」
+“夏洛特就更别提了！她只要进过这间屋子，我就再也休想把她请出去。”
 
-「连戴尔小姐（Miss Dale）也没有吗？」
+“连戴尔小姐也没有吗？”
 
-血色涌上拉什沃思那张晒得黝黑的脸，艾薇看在眼里，心头感到一阵醋意似的刺痛。他答得郑重了些：「没有，连贝拉（Bella）也没有。我早就打定了主意——我这个人是，主意一旦打定，呃，就一成不变——这间舱房既是我的书房，也是我的藏身之处（bolt-hole）。船上人人心里都有数：我待在这里头的时候，谁也不许来打扰。」
+血色涌上拉什沃思那张晒得黝黑的脸，艾薇看在眼里，心头感到一阵醋意似的刺痛。他答得郑重了些：“没有，连贝拉也没有。我早就打定了主意——我这个人是，主意一旦打定，呃，就一成不变——这间舱房既是我的书房，也是我的藏身之处（bolt-hole）。船上人人心里都有数：我待在这里头的时候，谁也不许来打扰。”
 
-他指了指电话机。「哪怕是游艇着了火，也得船长才获准给我打电话。」
+他指了指电话机。“哪怕是游艇着了火，也得船长才获准给我打电话。”
 
 简短的晚餐由拉什沃思自己的侍者侍候，菜上得又好又快；可是他们俩谁也没有心思讲话，即便旁边侍立的是再不惹眼的人，到底也是第三个在场的人。两人都在渴望着——心里明明白白地渴望着——能单独待在一起。
 
@@ -1742,13 +1744,12 @@ But his passion for another man’s wife﻿—so again and again he assured hims
 But since they had all come together on his yacht Rushworth had had a rude awakening. He knew now that Bella Dale was his dear, dear friend, but Ivy Lexton was the woman he loved.
 
 ===Chinese===
+
 在等她的那半个钟头里、苦苦盼她的那半个钟头里，迈尔斯·拉什沃思已经直面了一个事实：他疯狂地爱着艾薇·莱克斯顿，为了得到她，他甘愿舍弃这世上他最珍视的一切。
 
 可是他对这个有夫之妇的恋情——他一遍又一遍地这样向自己保证——是脱俗的、高贵的、纯乎精神的。他绝不容这份感情沦为尘俗之爱。他终于承认，单就自己心境的安宁而论，他在伦敦时那样频繁地与艾薇见面，实在有欠明智。可他曾经梦想——他那时多傻呀——一种在他另娶之后仍能延续下去的友谊。在那三个星期里，他也常常想起那个他打算娶来做妻子的姑娘。艾薇将做他的朋友、贝拉的朋友——他们亲爱的、亲爱的朋友。
 
-可是自从大家一同上了他的游艇，拉什沃思便被狠狠地惊醒了美梦。他如今明白了：贝拉·戴尔（Bella Dale）是他亲爱的、亲爱的朋友，而艾薇·莱克斯顿，才是他爱的女人。
-
----
+可是自从大家一同上了他的游艇，拉什沃思便被狠狠地惊醒了美梦。他如今明白了：贝拉·戴尔是他亲爱的、亲爱的朋友，而艾薇·莱克斯顿，才是他爱的女人。
 
 ===Original===
 At last dinner, which had seemed to them both intolerably long, was over.
@@ -1760,9 +1761,9 @@ But before Ivy could answer, the steward intervened. “It’s just begun to rai
 ===Chinese===
 那顿在两人看来都长得难以忍受的晚餐，总算结束了。
 
-「咖啡要不要端到甲板上去用？」拉什沃思问。
+“咖啡要不要端到甲板上去用？”拉什沃思问。
 
-艾薇还没来得及答话，侍者先开了口：「先生，刚开始下起雨来了。」他说出「雨」这个字时，一道闪电划过，紧接着响起一声炸雷。
+艾薇还没来得及答话，侍者先开了口：“先生，刚开始下起雨来了。”他说出“雨”这个字时，一道闪电划过，紧接着响起一声炸雷。
 
 ===Original===
 Ivy’s host turned to her. “We shall have to stay here, unless you’d rather go into the saloon?”
@@ -1772,11 +1773,11 @@ Ivy’s host turned to her. “We shall have to stay here, unless you’d rather
 “Shall I pull down the blind, sir?”
 
 ===Chinese===
-艾薇的东道主朝她转过身去。「我们只好待在这儿了——除非你想到大客厅去？」
+艾薇的东道主朝她转过身去。“我们只好待在这儿了——除非你想到大客厅去？”
 
-「我宁愿待在这儿。」她低声说。
+“我宁愿待在这儿。”她低声说。
 
-「要我把百叶窗放下来吗，先生？」
+“要我把百叶窗放下来吗，先生？”
 
 ===Original===
 “You may as well.”
@@ -1786,7 +1787,7 @@ In a minute the man brought in coffee, and then they heard him running along the
 Ivy’s hand lay on the table. She looked at it﻿—her fingers were twitching. She felt, with joy and triumph, the tenseness of the atmosphere between them, and, for the first time, something in her responded to Rushworth’s still voiceless passion.
 
 ===Chinese===
-「放下来也好。」
+“放下来也好。”
 
 不一会儿那人便端来了咖啡，随后他们听见他冒着倾盆大雨顺着甲板一路跑远的声音。
 
@@ -1800,11 +1801,11 @@ Ivy’s hand lay on the table. She looked at it﻿—her fingers were twitching.
 They both rose. He looked across at her. “You’ll find that sofa over there comfortable, I think.”
 
 ===Chinese===
-「我不想喝咖啡。」她轻声说。
+“我不想喝咖啡。”她轻声说。
 
-「我也不想。」
+“我也不想。”
 
-两人都站了起来。他隔着桌子望向她。「我想，那边那张沙发你坐起来会舒服的。」
+两人都站了起来。他隔着桌子望向她。“我想，那边那张沙发你坐起来会舒服的。”
 
 ===Original===
 He uttered the commonplace words in a strained, preoccupied tone. The summer storm outside seemed at one with him, shutting them off from the world.
@@ -1828,11 +1829,11 @@ For a moment he stood silently gazing down into her upturned face. Then he began
 “Plenty of room,” she said tremulously.
 
 ===Chinese===
-「你不在这儿坐下吗，就在我旁边？」她问，一双鸽子似的眼睛望着他。
+“你不在这儿坐下吗，就在我旁边？”她问，一双鸽子似的眼睛望着他。
 
-「我坐吗？坐得下吗？」
+“我坐吗？坐得下吗？”
 
-「坐得下，宽绰得很呢。」她声音发颤地说。
+“坐得下，宽绰得很呢。”她声音发颤地说。
 
 ===Original===
 As he sat down, there came another vivid flash of lightning, followed by a peal of thunder louder than the one before.
@@ -1844,9 +1845,9 @@ He turned quickly to her: “You’re not frightened, are you?”
 ===Chinese===
 他刚坐下，又是一道明晃晃的闪电，接着一声炸雷，比先前那一声更响。
 
-他急忙转向她：「你不害怕吧？」
+他急忙转向她：“你不害怕吧？”
 
-「怕——有一点儿。」
+“怕——有一点儿。”
 
 ===Original===
 And then all at once she was in his arms, and he was murmuring low, passionate words of endearment and of reassurance between each long, trembling, clinging kiss.
@@ -1870,11 +1871,11 @@ A moment later they were in darkness, though now and again a vivid flash of ligh
 He strode back to the little couch, and sank down again by her; but he resisted the aching longing to take her once more into his arms. Instead he took her soft hand in his, while he muttered in a broken voice, “I’ve been a brute! You must forgive me.”
 
 ===Chinese===
-「我要把百叶窗拉上去，把灯灭了。」他终于低声道。
+“我要把百叶窗拉上去，把灯灭了。”他终于低声道。
 
 片刻之后，两人便置身黑暗之中，只有一道道耀眼的闪电，不时穿过瓢泼大雨的茫茫雨幕，照亮港口。
 
-他大步走回小沙发，在她身旁重新坐了下来；但要把她再度拥入怀中的渴望那么锥心，他硬是忍住了。他只是把她柔软的手握在自己手里，声音断断续续地喃喃说：「我一直是个畜生！你一定得原谅我。」
+他大步走回小沙发，在她身旁重新坐了下来；但要把她再度拥入怀中的渴望那么锥心，他硬是忍住了。他只是把她柔软的手握在自己手里，声音断断续续地喃喃说：“我一直是个畜生！你一定得原谅我。”
 
 ===Original===
 She answered in a stifled voice, “There is nothing to forgive.”
@@ -1884,11 +1885,11 @@ She answered in a stifled voice, “There is nothing to forgive.”
 Then, in a tone he strove to lighten, “I ought to have labelled you ‘dangerous’ from the first moment I saw you.”
 
 ===Chinese===
-她闷声答道：「没有什么可原谅的。」
+她闷声答道：“没有什么可原谅的。”
 
-「从头到尾都是我的不是！」
+“从头到尾都是我的不是！”
 
-随后，他竭力换上轻松些的声调：「打见到你的头一眼起，我就该给你贴上『危险』的标签。」
+随后，他竭力换上轻松些的声调：“打见到你的头一眼起，我就该给你贴上‘危险’的标签。”
 
 ===Original===
 She melted into tears, and remorsefully he whispered, “Have I hurt you by saying that?”
@@ -1898,11 +1899,11 @@ She shook her head; but she pulled her hand away.
 “Listen, Ivy?”
 
 ===Chinese===
-她百感交集，化作眼泪扑簌簌落了下来；他懊悔地低声问：「我说这话，是不是伤着你了？」
+她百感交集，化作眼泪扑簌簌落了下来；他懊悔地低声问：“我说这话，是不是伤着你了？”
 
 她摇了摇头；可她把手抽了回去。
 
-「听我说，艾薇？」
+“听我说，艾薇？”
 
 ===Original===
 It was the first time Miles Rushworth had called her by her name, and for that, Jervis, poor fool, had thought him old-fashioned and over-formal.
@@ -1914,9 +1915,9 @@ It was the first time Miles Rushworth had called her by her name, and for that, 
 ===Chinese===
 这是迈尔斯·拉什沃思第一次直呼她的名字；还为着这个，杰维斯——可怜的傻瓜——曾觉得他老派、过分拘礼呢。
 
-「是。」她恭顺地低声应道。
+“是。”她恭顺地低声应道。
 
-「咱们得把这件事谈个明白——你和我。」
+“咱们得把这件事谈个明白——你和我。”
 
 ===Original===
 “Yes,” she said again, wondering what he meant by those strange words, and longing, consciously, even exultantly, longing, for him to take her again in his strong arms.
@@ -1926,9 +1927,9 @@ It was the first time Miles Rushworth had called her by her name, and for that, 
 He uttered those words in so serious a tone that Ivy felt a thrill of fear, of doubt, go through her. Had he a woman in his life whom he would not, or could not, give up?
 
 ===Chinese===
-「是。」她又说了一遍，一面纳罕他这些古怪的话究竟是什么意思，一面渴望着——清清楚楚地、甚至欢欣鼓舞地渴望着——他再用他那强壮的手臂把她搂进怀里。
+“是。”她又说了一遍，一面纳罕他这些古怪的话究竟是什么意思，一面渴望着——清清楚楚地、甚至欢欣鼓舞地渴望着——他再用他那强壮的手臂把她搂进怀里。
 
-「我先告诉你一件我从未对任何活人说过的事。」
+“我先告诉你一件我从未对任何活人说过的事。”
 
 他说这几句话时口气郑重已极，艾薇只觉得一阵恐惧、一阵疑虑穿过全身。难道他的生活里有一个他不愿、或者不能放弃的女人？
 
@@ -1940,11 +1941,11 @@ Rushworth stopped a moment. He was remembering what had been the most moving pas
 “At the time my promise seemed easy to keep. Indeed, I was surprised he thought it necessary to exact it.”
 
 ===Chinese===
-「我父亲去世那年，我二十岁；临终之前，我们父子俩作了一次长谈。谈到快结束时，他要我向他立下一个庄严的诺言。」
+“我父亲去世那年，我二十岁；临终之前，我们父子俩作了一次长谈。谈到快结束时，他要我向他立下一个庄严的诺言。”
 
 拉什沃思停了片刻。他在回想他三十五年人生迄今最动人心魄的一段经历。他仿佛又听见了父亲说话的声口——虚弱，然而坚定。
 
-「当时，那个诺言似乎不难遵守。说实话，他竟觉得有必要逼我立约，我还暗暗诧异呢。」
+“当时，那个诺言似乎不难遵守。说实话，他竟觉得有必要逼我立约，我还暗暗诧异呢。”
 
 ===Original===
 “What was your promise?” Ivy whispered, and she came a little, only a little, nearer to him.
@@ -1954,9 +1955,9 @@ Rushworth stopped a moment. He was remembering what had been the most moving pas
 Again he waited, and Ivy felt oppressed, bewildered. Many men had said that they adored her. But no man had made that delightful, exciting admission, without showing strong apparent emotion.
 
 ===Chinese===
-「你许的是什么诺言？」艾薇悄声问，同时朝他凑近了些——只凑近了一点点。
+“你许的是什么诺言？”艾薇悄声问，同时朝他凑近了些——只凑近了一点点。
 
-「我的诺言是：永远不容许自己爱上一个有夫之妇。虽说事情并不总像我想象的那么容易，可直到今日，我一直守着这个诺言。如今我破了戒，因为我爱你。爱你？唉，我是倾慕你啊，我的宝贝——」
+“我的诺言是：永远不容许自己爱上一个有夫之妇。虽说事情并不总像我想象的那么容易，可直到今日，我一直守着这个诺言。如今我破了戒，因为我爱你。爱你？唉，我是倾慕你啊，我的宝贝——”
 
 他又停住了，艾薇只觉得又压抑又慌乱。说过倾慕她的男人多得很。可是从没有哪个男人吐露这句令人愉悦、令人心荡神驰的表白时，不带一丝外露的强烈感情。
 
@@ -1970,9 +1971,9 @@ Rushworth had uttered the words calmly, collectedly, and staring straight before
 ===Chinese===
 拉什沃思方才说那几句话时，平平静静、镇定自若，眼睛直望着前方。
 
-「可我管不住自己——症结就在这里。」他接着说，用的还是那种就事论事的声调。「说实在的，恐怕我这一辈子都要爱你下去了。」他在包裹着两人的温柔黑暗中，绽出一丝苦笑。
+“可我管不住自己——症结就在这里。”他接着说，用的还是那种就事论事的声调。“说实在的，恐怕我这一辈子都要爱你下去了。”他在包裹着两人的温柔黑暗中，绽出一丝苦笑。
 
-「不过，当然，就连那时——我还是个二十岁的毛头小子的时候——我也明白父亲真正的用意。我对他许下的诺言，有一部分我是守得住的；不但如此——上帝在上，我打算守住它！」
+“不过，当然，就连那时——我还是个二十岁的毛头小子的时候——我也明白父亲真正的用意。我对他许下的诺言，有一部分我是守得住的；不但如此——上帝在上，我打算守住它！”
 
 ===Original===
 She was moved, thrown off her usual calculating balance, by the strength of his sincerity, and also made afraid.
@@ -1984,9 +1985,9 @@ She was moved, thrown off her usual calculating balance, by the strength of his 
 ===Chinese===
 他那份真诚的力量把她打动了，搅乱了她惯常那副工于算计的平衡，同时也叫她害怕。
 
-「你这话是什么意思？」她讷讷地说。
+“你这话是什么意思？”她讷讷地说。
 
-「我爱你是真的——艾薇，我从不知道世上能有我对你这样的爱。倘若我跳进外头那座港里淹死，能于你有半点好处，我立刻就去跳！可我要让我对你的爱保持圣洁；我不但要救我自己，还要救你，我的宝贝、宝贝的爱人。」
+“我爱你是真的——艾薇，我从不知道世上能有我对你这样的爱。倘若我跳进外头那座港里淹死，能于你有半点好处，我立刻就去跳！可我要让我对你的爱保持圣洁；我不但要救我自己，还要救你，我的宝贝、宝贝的爱人。”
 
 ===Original===
 He took her hand again, and this time he kissed it.
@@ -2000,7 +2001,7 @@ Ivy burst into bitter tears, and Rushworth put his arm around her.
 
 艾薇伤心得泪如泉涌，拉什沃思伸出臂膀搂住了她。
 
-「我知道你这会儿的心情。」他断断续续地低语。「我可怜的小宝贝！可是看在上帝分上，别哭了。我受不了。你没有什么可羞愧的——从头到尾都是我的错。」
+“我知道你这会儿的心情。”他断断续续地低语。“我可怜的小宝贝！可是看在上帝分上，别哭了。我受不了。你没有什么可羞愧的——从头到尾都是我的错。”
 
 ===Original===
 “Can’t we go on being friends? It’s been so wonderful having you for a friend!” she sobbed.
@@ -2010,9 +2011,9 @@ Ivy burst into bitter tears, and Rushworth put his arm around her.
 He was telling himself that of course she did not understand﻿—how could she, gentle and pure if yet passionate creature that she was?﻿—the strength of his temptation. She would never know, indeed, he must never allow her to know, what she meant to him, and all he was about to give up for her sake. A sweet, loving wife, children, in a word, a happy, normal life﻿—all that Bella Dale had stood for in the secret places of his heart.
 
 ===Chinese===
-「咱们不能继续做朋友吗？有你做朋友，一直是多么美好的事啊！」她抽抽噎噎地说。
+“咱们不能继续做朋友吗？有你做朋友，一直是多么美好的事啊！”她抽抽噎噎地说。
 
-「咱们当然是朋友——亲爱的、亲爱的朋友。可是做情人——不成！我就要远走了——只有这一条路可走。」
+“咱们当然是朋友——亲爱的、亲爱的朋友。可是做情人——不成！我就要远走了——只有这一条路可走。”
 
 他在心里对自己说，她当然不明白——她又怎么可能明白呢，像她这样温柔、纯洁、却也不乏热情的人儿？——他所受的诱惑有多强劲。她永远不会知道——的确，他也万万不能让她知道——她于他意味着什么，以及他为了她的缘故即将舍弃的一切。一位温柔恩爱的妻子，儿女，一句话，一种幸福而正常的生活——这一切，正是贝拉·戴尔在他心底最隐秘的角落里所代表的东西。
 
@@ -2024,11 +2025,11 @@ He waited a moment without answering her. A frightful struggle was going on in h
 “Do you remember my once telling you of my sister? Of how I longed for you to know her﻿—but that she was too ill for me to take you to her.”
 
 ===Chinese===
-她那激动而凄惶的一声「要走？你总不会现在就走吧？」把他唤回到了眼前。
+她那激动而凄惶的一声“要走？你总不会现在就走吧？”把他唤回到了眼前。
 
 他迟了片刻，没有回答她。一场可怕的斗争正在他的心里、他的良心里进行着。终于，他回答了这个在他听来凄楚可怜的问题。
 
-「你可记得我有一回跟你提起过我妹妹？提起我多么盼望你能见见她——只是她病得太重，我不好带你去。」
+“你可记得我有一回跟你提起过我妹妹？提起我多么盼望你能见见她——只是她病得太重，我不好带你去。”
 
 ===Original===
 “Yes,” she murmured, trying to remember.
@@ -2038,11 +2039,11 @@ She had not been really interested, only secretly glad that Rushworth’s widowe
 “My sister saw a new specialist this week, and he says she ought to winter in South Africa. She’s horribly lonely﻿—her husband was killed in the war, and﻿—and now I’ve made up my mind to go with her. You do agree that it’s the best thing﻿—indeed, the only thing for me to do?”
 
 ===Chinese===
-「记得。」她喃喃地说，努力回想着。
+“记得。”她喃喃地说，努力回想着。
 
 她当时并不怎么感兴趣，只是暗自庆幸拉什沃思那位寡居的妹妹身体不适，见不了她。艾薇·莱克斯顿可不喜欢同男性朋友的母亲或姊妹有什么来往。她们从来不喜欢她，她也从来不喜欢她们。
 
-「我妹妹这星期见了一位新来的专科医生，医生说她应当去南非过冬。她孤单得可怜——她丈夫阵亡在了战场上，于是——于是我打定了主意陪她同去。你总该同意，这是我最好的一步——实在说，也是我唯一可走的一步吧？」
+“我妹妹这星期见了一位新来的专科医生，医生说她应当去南非过冬。她孤单得可怜——她丈夫阵亡在了战场上，于是——于是我打定了主意陪她同去。你总该同意，这是我最好的一步——实在说，也是我唯一可走的一步吧？”
 
 ===Original===
 There was something in his tone as he uttered the question that made her feel that, for the moment, at any rate, no plea would move him.
@@ -2054,9 +2055,9 @@ There was something in his tone as he uttered the question that made her feel th
 ===Chinese===
 他发出这一问时，声调里有种东西使她感到，至少眼下一刻，无论怎么恳求都打动不了他。
 
-「我恨你走得这么远。」她哀声说。
+“我恨你走得这么远。”她哀声说。
 
-「只有这一条路可走。」他语气生硬地重说了一遍。
+“只有这一条路可走。”他语气生硬地重说了一遍。
 
 ===Original===
 “I’m afraid you despise me,” she said very low.
@@ -2066,9 +2067,9 @@ There was something in his tone as he uttered the question that made her feel th
 And then all at once she was again in his arms.
 
 ===Chinese===
-「恐怕你是瞧不起我。」她声音低低地说。
+“恐怕你是瞧不起我。”她声音低低地说。
 
-「瞧不起你？老天爷！我是敬重你——」
+“瞧不起你？老天爷！我是敬重你——”
 
 接着，冷不防地，她又一次投进了他的怀抱。
 
@@ -2080,7 +2081,7 @@ Surely, surely, he wouldn’t go away now?
 The door opened, and in the darkness they sprang apart.
 
 ===Chinese===
-他这份感情的真挚与力量，把她从她那虚伪自私的自我里拔了出来；她偎依着他，在吻与吻的间隙里喃喃地说：「我爱你。我会永远爱你。」并且相信这话字字出自真心。
+他这份感情的真挚与力量，把她从她那虚伪自私的自我里拔了出来；她偎依着他，在吻与吻的间隙里喃喃地说：“我爱你。我会永远爱你。”并且相信这话字字出自真心。
 
 他总不会、总不会现在就走了吧？
 
@@ -2094,9 +2095,9 @@ The door opened, and in the darkness they sprang apart.
 A feeling of surprise and despondency swept over Ivy.
 
 ===Chinese===
-「旅馆派车来接您了，先生。车这会儿已经停在码头上。」
+“旅馆派车来接您了，先生。车这会儿已经停在码头上。”
 
-「车？」
+“车？”
 
 一阵惊愕与沮丧掠过艾薇的心头。
 
@@ -2110,9 +2111,9 @@ Addressing his servant: “I’ll be coming in a minute. The storm’s over, isn
 ===Chinese===
 拉什沃思站起身来。有一两秒钟——于他恍如永恒——他发现自己开不了口。
 
-然后他说：「恐怕我现在必须走了，莱克斯顿太太。今晚我睡在皇家饭店（Hotel Royal）。我有位生意上的朋友下榻在那儿，我们打算就寝前谈一谈。他明天早上动身去巴黎。」
+然后他说：“恐怕我现在必须走了，莱克斯顿太太。今晚我睡在皇家饭店。我有位生意上的朋友下榻在那儿，我们打算就寝前谈一谈。他明天早上动身去巴黎。”
 
-他又对仆人说：「我这就出来。暴风雨已经过去了，是吧？」
+他又对仆人说：“我这就出来。暴风雨已经过去了，是吧？”
 
 ===Original===
 “I think it is, sir.”
@@ -2122,9 +2123,9 @@ Addressing his servant: “I’ll be coming in a minute. The storm’s over, isn
 Rushworth waited till the sounds of footsteps on the deck outside had grown faint. Then he came back to Ivy, but he had once more regained possession of himself.
 
 ===Chinese===
-「我想是过去了，先生。」
+“我想是过去了，先生。”
 
-「那么把灯重新点亮，把我写字台上那只公文箱搬到车上去。」
+“那么把灯重新点亮，把我写字台上那只公文箱搬到车上去。”
 
 拉什沃思一直等到外面甲板上的脚步声渐渐微弱下去。然后他回到艾薇身边，不过他已经重新控制住了自己。
 
@@ -2136,9 +2137,9 @@ Rushworth waited till the sounds of footsteps on the deck outside had grown fain
 She looked crushed, defeated, humiliated.
 
 ===Chinese===
-「我想现在就告诉你一件事，本来我打算到这趟旅行最后一天再说的。我有几位表亲在肯特公爵大厦（Duke of Kent Mansion）有一套很可爱的公寓，就在肯辛顿花园旁边。他们想把公寓租出去六个月，我刚把它租了下来，指望你和你的丈夫住进去，直到你们找到更合心意的房子为止。」
+“我想现在就告诉你一件事，本来我打算到这趟旅行最后一天再说的。我有几位表亲在肯特公爵大厦（Duke of Kent Mansion）有一套很可爱的公寓，就在肯辛顿花园旁边。他们想把公寓租出去六个月，我刚把它租了下来，指望你和你的丈夫住进去，直到你们找到更合心意的房子为止。”
 
-「你对我太好了。」
+“你对我太好了。”
 
 她看上去心力交瘁，一败涂地，羞惭无地。
 
@@ -2152,13 +2153,13 @@ He leapt forward, and she fell upon his breast. “Must you go away? I don’t k
 As at last he tore himself from her arms, “Oh God,” he exclaimed. “If only you were free!”
 
 ===Chinese===
-「艾薇！我珍贵的宝贝——」这声渴念的呼喊不由自主地挣脱而出。
+“艾薇！我珍贵的宝贝——”这声渴念的呼喊不由自主地挣脱而出。
 
 她缓缓抬起头；那双噙满泪水的眼睛，那渴望着他亲吻的颤抖的嘴唇，都在向他召唤。
 
-他一个箭步抢上前去，她扑倒在他胸前。「你一定得走吗？没有你，我不知道该怎么活。」她呜咽着说。
+他一个箭步抢上前去，她扑倒在他胸前。“你一定得走吗？没有你，我不知道该怎么活。”她呜咽着说。
 
-当他终于从她怀抱里挣脱出来时，「哦，上帝！」他喊道。「你若是个自由身该有多好！」
+当他终于从她怀抱里挣脱出来时，“哦，上帝！”他喊道。“你若是个自由身该有多好！”
 
 ## V / 五
 ===Original===
@@ -2177,7 +2178,7 @@ Olive Larnoch? Ivy gazed eagerly across at a couple sitting at right angles from
 
 “瞧瞧走运的奥莉芙·拉诺克（Olive Larnoch）吧。一个月前，她连六便士都没处张罗去！”
 
-艾薇·莱克斯顿（Ivy Lexton）正同她一位年轻的已婚女友珍妮特·霍利（Janet Horley）一起，在使馆俱乐部（Embassy Club）用午餐。
+艾薇·莱克斯顿正同她一位年轻的已婚女友珍妮特·霍利（Janet Horley）一起，在使馆俱乐部（Embassy Club）用午餐。
 
 大厅里座无虚席。邻桌上，一位美国外交官正受着一位年轻阁员的宴请；近旁，一位当红的演员兼剧院经理正在款待一位年轻貌美的公爵夫人。一对刚刚在音乐喜剧界声名鹊起的姐妹放开了嗓门大笑，招待她们的主人——一位凭谈吐的泼辣大胆讨了两代可爱女人欢心的年迈勋爵——正乐呵呵地打趣她们。
 
@@ -2217,11 +2218,11 @@ Again, with a sensation almost of despair, Ivy thought of Rushworth, and of all 
 
 ===Chinese===
 
-艾薇全神贯注地端详着这位苏格兰百万富翁的幸运新娘。想要什么就有什么，外带一位百般疼爱自己的丈夫，那该多美啊！她飞快地、苦涩地、暗自叹了口气。这个幸运的年轻女人让她想起了种种锥心的旧事，也让她猛然醒悟：几个星期前，她若是当上了迈尔斯·拉什沃思（Miles Rushworth）所说的那种“自由身”，如今的日子会是怎样一副光景。
+艾薇全神贯注地端详着这位苏格兰百万富翁的幸运新娘。想要什么就有什么，外带一位百般疼爱自己的丈夫，那该多美啊！她飞快地、苦涩地、暗自叹了口气。这个幸运的年轻女人让她想起了种种锥心的旧事，也让她猛然醒悟：几个星期前，她若是当上了迈尔斯·拉什沃思所说的那种“自由身”，如今的日子会是怎样一副光景。
 
 “那个相貌堂堂的男人是她丈夫吗？”
 
-“天哪，不是！那是鲍勃·克里克尔（Bob Crickle），音乐喜剧《特威-特威》（*T’wee-t’we*）的编剧。乔克·拉诺克每隔一个星期就得待在厂里；天底下再没有奥莉芙这么有福气的姑娘了！”
+“天哪，不是！那是鲍勃·克里克尔，音乐喜剧《特威-特威》的编剧。乔克·拉诺克每隔一个星期就得待在厂里；天底下再没有奥莉芙这么有福气的姑娘了！”
 
 艾薇又几乎带着绝望想起了拉什沃思，想起倘若不是他观念那样——那样古板、那样别扭，他此刻本可以在她生命里意味着的一切。
 
@@ -2239,9 +2240,9 @@ And yet, though the Lextons’ troubles seemed over, black care was again beginn
 
 莱克斯顿夫妇在伦敦安顿下来已近两个月，杰维斯每天早晨去拉什沃思在伦敦城的写字楼上班。至于艾薇，她又成了那个乐天随缘、大体上手头殷实的圈子里招人喜欢的成员——想当年她和丈夫还靠杰维斯那份家产的余烬过活时，就是同这班人跳舞、打桥牌、共进午餐和宵夜，一路厮混过来的。
 
-可是，女人并不能只靠寻欢作乐活着。艾薇需要被人爱着，于是她跟罗杰·格雷托雷克斯（Roger Gretorex）“言归于好”了。
+可是，女人并不能只靠寻欢作乐活着。艾薇需要被人爱着，于是她跟罗杰·格雷托雷克斯“言归于好”了。
 
-拉什沃思远在海外，虽说每班邮件都给她来信，可那些信，正如她有时赌气对自己说的，拿到查令十字（Charing Cross）当众念出来也使得。就这样，她虽说不折不扣地跟格雷托雷克斯了结了，却仍旧隔三差五地去费里街（Ferry Place），只是去得远不如当初她彻底倒霉、与命运失和的那些日子勤了。
+拉什沃思远在海外，虽说每班邮件都给她来信，可那些信，正如她有时赌气对自己说的，拿到查令十字（Charing Cross）当众念出来也使得。就这样，她虽说不折不扣地跟格雷托雷克斯了结了，却仍旧隔三差五地去费里街，只是去得远不如当初她彻底倒霉、与命运失和的那些日子勤了。
 
 然而莱克斯顿夫妇的麻烦看似了结，那黑色的忧愁却又开始悄悄缠上艾薇轻盈的脚步，因为她再度落入了她私下自认的境地：手头窘迫极了。
 
@@ -2255,7 +2256,7 @@ It was such fun to give lively little luncheon parties to her women friends﻿�
 
 ===Chinese===
 
-诚然，这对夫妇如今过着的日子，在艾薇丈夫看来已是舒适至极，甚至称得上奢华。他们那套公寓坐落在名为肯特公爵大厦（Duke of Kent Mansion）的堂堂大楼里，是楼中数一数二的好单元，陈设雅致悦目；迈尔斯·拉什沃思的表亲们还留下了一位手艺上乘的厨娘和一个不错的日班女仆。因此，莱克斯顿家的家庭生活，可以说运转得像上了轮子一样顺溜。
+诚然，这对夫妇如今过着的日子，在艾薇丈夫看来已是舒适至极，甚至称得上奢华。他们那套公寓坐落在名为肯特公爵大厦的堂堂大楼里，是楼中数一数二的好单元，陈设雅致悦目；迈尔斯·拉什沃思的表亲们还留下了一位手艺上乘的厨娘和一个不错的日班女仆。因此，莱克斯顿家的家庭生活，可以说运转得像上了轮子一样顺溜。
 
 然而，艾薇一回到伦敦，心里笃定丈夫如今一年挣一千英镑、按月支薪，便又养成了老习惯：凡是入眼的漂亮玩意儿，不论价钱多贵——一件合身的连衣裙也好，一顶帽子也好——说买就买，更妙的还是记账赊购。她还立刻开始请客宴饮起来，那规模在她自己看来还算是节制的。
 
@@ -2339,7 +2340,7 @@ At last she stepped lightly out of the omnibus, the conductor, and an old gentle
 
 拉什沃思家赀巨万——在她的想象里简直家财无限——这样一个男人爱着她、渴念着她，却由于他那过分敏感、荒唐地一丝不苟的良心，叫她永远够不着边；这份认知在艾薇·莱克斯顿心头撩起一股狂暴而炽烈的愤懑。
 
-终于她轻盈地跨下公共汽车，售票员，还有车上唯一同她一路的老先生，都殷勤地扶了她一把。她朝两人嫣然一笑。哪怕是最微不足道的殷勤，只要冲着她的美貌来，也总能给她一点真切的愉悦。今晚她穿一身迷人的连衣裙，出落得十分俏丽，手里拎着那只古雅的小长枕包——拉什沃思在迪耶普（Dieppe）给她买的。
+终于她轻盈地跨下公共汽车，售票员，还有车上唯一同她一路的老先生，都殷勤地扶了她一把。她朝两人嫣然一笑。哪怕是最微不足道的殷勤，只要冲着她的美貌来，也总能给她一点真切的愉悦。今晚她穿一身迷人的连衣裙，出落得十分俏丽，手里拎着那只古雅的小长枕包——拉什沃思在迪耶普给她买的。
 
 ===Original===
 
@@ -2401,9 +2402,9 @@ In some ways Ivy Lexton was very conventional. She would have disliked making pa
 
 格雷托雷克斯心里一缩，对这话却没接腔。有时候，这个被他当作整个生命的女人，会说出几句叫他猛然生出退缩之意的话来。
 
-说话间她已经站起身来，如释重负地戴上了帽子。时候还早，她忽然想起一个风趣的独身姑娘，叫朱迪·斯温斯顿（Judy Swinston），就住得离这儿不远，在女王安妮大厦（Queen Anne’s Mansions）。朱迪说过，每逢星期四晚饭后她一律在家，那么她艾薇这会儿何不就上那儿去？她可以先到公用电话亭挂个电话，问问围着朱迪·斯温斯顿转的那伙波希米亚朋友当真不拘衣着打扮的传闻，是真是假。
+说话间她已经站起身来，如释重负地戴上了帽子。时候还早，她忽然想起一个风趣的独身姑娘，叫朱迪·斯温斯顿，就住得离这儿不远，在女王安妮大厦。朱迪说过，每逢星期四晚饭后她一律在家，那么她艾薇这会儿何不就上那儿去？她可以先到公用电话亭挂个电话，问问围着朱迪·斯温斯顿转的那伙波希米亚朋友当真不拘衣着打扮的传闻，是真是假。
 
-在某些方面，艾薇·莱克斯顿拘泥得很。穿着此刻这身白天的连衣裙和走路鞋——衣裙也好，鞋子也好，都一样迷人——去混进任何一个称得上聚会的场合，她是不乐意的。这是个再好不过的圣马丁小阳春（St. Martin’s summer）之夜，与其说像十一月初，不如说像六月天。
+在某些方面，艾薇·莱克斯顿拘泥得很。穿着此刻这身白天的连衣裙和走路鞋——衣裙也好，鞋子也好，都一样迷人——去混进任何一个称得上聚会的场合，她是不乐意的。这是个再好不过的圣马丁小阳春之夜，与其说像十一月初，不如说像六月天。
 
 ===Original===
 
@@ -2681,9 +2682,9 @@ A famous case of secret poisoning was quoted, with every detail set out, and she
 
 她取下那本书，急匆匆翻到索引。
 
-找到了！正是她寻的那个词。相关条目有一大串——少说也有五六处——她翻到“砒霜的效用；第154页（page 154）”。
+找到了！正是她寻的那个词。相关条目有一大串——少说也有五六处——她翻到“砒霜的效用；第154页”。
 
-书里引了一件赫赫有名的密投毒案，桩桩细节罗列俱全，她读得如痴如醉、心无旁骛。它告诉了她那件她极想知道、又不敢问罗杰·格雷托雷克斯的事：一个暗中投毒的人是如何着手的，还有，这个过程要多久才——才——连对她自己，这个问题也没有问完。……
+书里引了一件赫赫有名的秘密投毒案，桩桩细节罗列俱全，她读得如痴如醉、心无旁骛。它告诉了她那件她极想知道、又不敢问罗杰·格雷托雷克斯的事：一个暗中投毒的人是如何着手的，还有，这个过程要多久才——才——连对她自己，这个问题也没有问完。……
 
 ===Original===
 
@@ -2941,7 +2942,7 @@ A moment later the day-maid opened the bedroom door.
 
 第二天早晨九点，她醒了。昨儿夜里出了什么事来着？接着她想起来了。
 
-她一跃下床，奔到梳妆台前——台上搁着昨晚随身带出去的那只珠母镶饰的长枕包。她打开包，取出手帕、粉扑和钱袋。然后她把包收进一只她父亲留下的旧公文箱里，此时包里已空空如也，只剩那衬白皮的小小内袋里盛着的白色粉末。
+她一跃下床，奔到梳妆台前——台上搁着昨晚随身带出去的那只珍珠母长枕包。她打开包，取出手帕、粉扑和钱袋。然后她把包收进一只她父亲留下的旧公文箱里，此时包里已空空如也，只剩那衬白皮的小小内袋里盛着的白色粉末。
 
 这是艾薇·莱克斯顿仅有的一件“上锁的家什”；她一生里从没有傻到把危险的情书留过很长时间。她把公文箱塞进那口庞大的维多利亚式嵌木衣柜的空半边，然后重新钻回床上，按铃叫人。
 
@@ -2967,7 +2968,7 @@ On the morning when she had first been told that Jervis had been taken ill in th
 
 杰维斯·莱克斯顿这个可怜人，正凭本能打着一场严酷的求生之仗。他出身于绵延数代的乡绅世家——世代是爱好运动、惯于户外生活的乡村士绅，配上各自娴静的妻子——生得一副极壮健的体格，吃苦耐劳，身子骨里蓄着雄厚的本钱，而眼下，他正一天比一天更大笔地从这本钱里支取。
 
-头一回听说杰维斯夜里病倒的那个上午，艾薇便赶到了拉什沃思在城里的办公处。事后她向病人讲起自己同詹姆斯先生（Mr. James）——就是杰维斯称作“老板”的那位——会面的情形时说，“人家给她铺上了红地毯”，而且对莱克斯顿告假不上班这件事，半点为难的意思都没有。
+头一回听说杰维斯夜里病倒的那个上午，艾薇便赶到了拉什沃思在城里的办公处。事后她向病人讲起自己同詹姆斯先生——就是杰维斯称作“老板”的那位——会面的情形时说，“人家给她铺上了红地毯”，而且对莱克斯顿告假不上班这件事，半点为难的意思都没有。
 
 ===Original===
 As a matter of fact, the young man had very soon been sized up as being, from a business point of view, hopeless. But his pleasant, easy manners, and his inexhaustible fund of small talk and of good stories, amused the boss. Also﻿—and that, naturally, was the one thing that mattered﻿—Jervis Lexton was a pet of Miles Rushworth.
@@ -2985,7 +2986,7 @@ On the second day Jervis had said he felt so queer that he would like to see the
 
 将来会有那么一天，詹姆斯先生会努力回想艾薇·莱克斯顿当初给他留下了怎样的印象；而他所能忆起的——想得真真切切——只是那份印象何等令人愉快，还有那位美丽的太太流露对丈夫的挚爱时，又是何等动人；她的丈夫，便是有福气的杰维斯·莱克斯顿。
 
-第二天，杰维斯便说自己难受得厉害，想见见他们的老朋友兰开斯特医生（Dr. Lancaster）。到如今已是第五天，这位和气的全科医生虽然对真相毫无疑心，却也渐渐为病势的缠绵感到隐隐不安了。
+第二天，杰维斯便说自己难受得厉害，想见见他们的老朋友兰开斯特医生。到如今已是第五天，这位和气的全科医生虽然对真相毫无疑心，却也渐渐为病势的缠绵感到隐隐不安了。
 
 ===Original===
 He had insisted, much against Ivy’s will, on sending in a nurse, a placid, kindly woman named Bradfield, who had often nursed for the doctor before.
@@ -2997,7 +2998,7 @@ Yet another fact added to Ivy Lexton’s discomfort during those long days of wa
 That fact, or rather problem, concerned Roger Gretorex. She found it increasingly difficult to prevent him from coming to the flat. When alone with her he made no secret of his dislike of meeting her husband on “Hail fellow, well met!” terms, and yet he longed to be with her every moment of his scanty leisure.
 
 ===Chinese===
-他不顾艾薇十分不愿意，坚持派来一名护士——一位性情平和、心地善良的女人，姓布拉德菲尔德（Bradfield），从前常在兰开斯特医生手下看护病人。
+他不顾艾薇十分不愿意，坚持派来一名护士——一位性情平和、心地善良的女人，姓布拉德菲尔德，从前常在兰开斯特医生手下看护病人。
 
 无怪乎病人的妻子也渐渐变得有些烦躁，而且不止有些焦虑了。她时常心神不定地暗自盘问：她这场劫难，究竟还要熬多久？
 
@@ -3021,10 +3022,7 @@ As a matter of fact Roger Gretorex had already completely forgotten that idle ta
 
 直到如今，艾薇总算把丈夫生病的事瞒住了格雷托雷克斯。至于那场蹊跷的病，她一直心怀惧怕的，是她的情人——而且单单只是她的情人。
 
-其实，罗杰·格雷托雷克斯早把他们那晚关于布兰克索姆投毒疑案（Branksome poisoning mystery）的闲谈忘得干干净净了。可是她在费里街吃晚饭那晚上说出口的每一句话、她在那间诊室里度过的每一刻，却鬼使神差地时时浮现在艾薇心头。
-
----
-
+其实，罗杰·格雷托雷克斯早把他们那晚关于布兰克瑟姆投毒疑案的闲谈忘得干干净净了。可是她在费里街吃晚饭那晚上说出口的每一句话、她在那间诊室里度过的每一刻，却鬼使神差地时时浮现在艾薇心头。
 ===Original===
 And now, on this eighth of November, she had been out for an hour, looking into the shop windows which line Kensington High Street. She had even gone into one famous emporium and bought a new, and very expensive, black model hat. Though quite unobtrusive in shape, it was at once as simple and as unusual as only a French model hat can be. She had felt that she might have cause to be really very much put out if that perfect little hat were bought, over her head so to speak, during the next few days.
 
@@ -3035,7 +3033,7 @@ As she went through the hall towards her charming bedroom, the door of her husba
 “Mr. Lexton doesn’t seem so well, and as we haven’t seen Dr. Lancaster for two days, I telephoned to say I’d like him to come now. But oh, Mrs. Lexton, such a dreadful thing has happened!”
 
 ===Chinese===
-而到了这十一月八日，她出门逛了一个钟头，一家家看肯辛顿大街（Kensington High Street）两旁的橱窗。她甚至走进一家有名的大商场，买了一顶崭新的、价格不菲的黑色时装原版帽（model hat）。帽形虽然毫不惹眼，却既透着简洁、又透着别致，唯有法国时装帽才有这等本事。她心里已觉出：倘若这顶十全十美的小帽子，在这几天里被人照俗话说“当面”抢了先买了去，她可真要大为懊恼了。
+而到了这十一月八日，她出门逛了一个钟头，一家家看肯辛顿大街两旁的橱窗。她甚至走进一家有名的大商场，买了一顶崭新的、价格不菲的黑色时装原版帽。帽形虽然毫不惹眼，却既透着简洁、又透着别致，唯有法国时装帽才有这等本事。她心里已觉出：倘若这顶十全十美的小帽子，在这几天里被人照俗话说“当面”抢了先买了去，她可真要大为懊恼了。
 
 终于，她觉得心头松快了些，便迈开轻快的步子走回肯特公爵大厦。那位说话客气的门房——天下的男人，连开电梯的侍者也不例外，对艾薇·莱克斯顿说话从来都是和和气气的——把她送上电梯。她自己用弹簧锁钥匙开了门进去，因为她一向喜欢独自一人悄悄进出公寓。
 
@@ -3059,7 +3057,7 @@ But even so, as the nurse went on speaking, there did come over her a slight fee
 
 “糟透的事？”她机械地重复了一遍。
 
-“可不是嘛！兰开斯特医生打高尔夫球，竟把腿摔断了！他原是到西福德（Seaford）他妹夫家做客，只住一夜的，如今却躺倒在那儿了，还不知道要躺多久呢。”
+“可不是嘛！兰开斯特医生打高尔夫球，竟把腿摔断了！他原是到西福德他妹夫家做客，只住一夜的，如今却躺倒在那儿了，还不知道要躺多久呢。”
 
 艾薇头一个感觉是松了口气。方才她是吓坏了，生怕“什么事”被发现了。
 
@@ -3077,7 +3075,7 @@ There came a curious look over the nurse’s face. She hesitated, and then made 
 “To tell you the truth, Mrs. Lexton, I don’t much like Dr. Berwick! But then I’m prejudiced, for I once had a nasty little scrap with him when I was nursing another case for Dr. Lancaster. I consider that Dr. Berwick was very rude to me.”
 
 ===Chinese===
-“不过，接替出诊的是伯威克医生（Dr. Berwick）——可以说，是同兰开斯特医生搭伙行医的那位！”布拉德菲尔德护士接着说。
+“不过，接替出诊的是伯威克医生——可以说，是同兰开斯特医生搭伙行医的那位！”布拉德菲尔德护士接着说。
 
 “但愿他是个好人。”艾薇恳切地说。
 
@@ -3104,9 +3102,6 @@ Ivy stared fearfully at the speaker, and again there swept over her a strong fee
 “不过，据说他非常高明，也比兰开斯特医生紧跟新学理。要是伯威克医生查出莱克斯顿先生到底得的是什么病，我一点儿也不奇怪！”
 
 艾薇惊恐地瞪着说话的人，一阵强烈的疑惧——若非恐惧——再度席卷了她全身。
-
----
-
 ===Original===
 Thus was effected the entrance of Dr. Berwick into the lives of Ivy Lexton and her husband.
 
@@ -3174,9 +3169,6 @@ Dr. Berwick interrupted harshly, “That’s quite untrue! Dr. Lancaster has h
 “你看兰开斯特医生要离开很久吗？”艾薇问，“他是我多年的老朋友了。”她嫣然一笑，一个娇俏的、令人解除戒心的小小微笑。“我知道你比他高明得多——”
 
 伯威克医生生硬地打断她：“这话全然不对！兰开斯特医生的经验十倍于我，我对他佩服得五体投地。不过恐怕他一时半会儿回不来。你要知道，他已不年轻了，这一病倒在外头、离开了家门，倒是天赐的休养良机，朋友们那些好心的殷勤——还有病家——也都够不着他了。”
-
----
-
 ===Original===
 The next day an untoward thing happened which, though it seemed at the time of very little account, was yet to prove of considerable moment.
 
@@ -3189,7 +3181,7 @@ The cook had opened the front door. She knew Gretorex quite well by sight, for i
 ===Chinese===
 第二天，出了一桩岔子。事情当时看似无关紧要，日后却要显得非同小可。
 
-罗杰·格雷托雷克斯撞见了霍利太太（Mrs. Horley）。在那如今已觉遥远的岁月里，他为了见艾薇一面、握一握她的手，天涯海角都肯去，那时节他常在艾薇身边遇见这位太太。霍利太太自然说起杰维斯·莱克斯顿的病，发觉他竟全然不知，显然十分诧异。除了对格雷托雷克斯，艾薇可是常常把丈夫的不幸病况挂在嘴边，还要发一番焦虑之词的。
+罗杰·格雷托雷克斯撞见了霍利太太。在那如今已觉遥远的岁月里，他为了见艾薇一面、握一握她的手，天涯海角都肯去，那时节他常在艾薇身边遇见这位太太。霍利太太自然说起杰维斯·莱克斯顿的病，发觉他竟全然不知，显然十分诧异。除了对格雷托雷克斯，艾薇可是常常把丈夫的不幸病况挂在嘴边，还要发一番焦虑之词的。
 
 霍利太太的话他只信了一半——或者说，他只当莱克斯顿害了点无关紧要的小病——格雷托雷克斯还是赶到了公寓，不料艾薇又照例出门去了。
 
@@ -3296,9 +3288,6 @@ Then he went out of the room, with just a cool nod to the other doctor.
 罗杰·格雷托雷克斯冷冷一笑：“可这都是历练。”
 
 说完他便出了房间，只朝另一位医生冷淡地点了点头。
-
----
-
 ===Original===
 It was a very different Dr. Berwick who at eight that same evening finished eating his well-cooked, daintily-served dinner. Janey Berwick was what her husband’s old friends called, with truth, a thoroughly nice woman. After their early marriage she and her husband had had a bitter struggle, but that had only made them come the closer to one another, and now that he was beginning to be really successful, she was determined to make him, so far as lay in her power, comfortable.
 
@@ -3541,7 +3530,7 @@ Nurse Bradfield would have been surprised indeed could she have looked into Ivy 
 Often the nurse would be touched and gratified by the consideration with which she was treated, and her comfort studied. It was no wonder that she, on her side, never even thought of insisting on her right to a certain amount of rest and exercise. She was no longer a young woman. She had few friends in London, and this day nursing job with a pleasant young couple was an agreeable interlude in her often anxious and hardworking life.
 
 ===Chinese===
-漫长、漫长的一个星期过去了，眼下已是 11 月 16 日的晚上。午饭后，布拉德菲尔德护士（Nurse Bradfield）出去了一个钟头，趁她不在，艾薇便「照看」了杰维斯一番。尽管她每天的日子总是排得满满当当，她总要在一天之中抽出某个时辰做成这件事。
+漫长、漫长的一个星期过去了，眼下已是 11 月 16 日的晚上。午饭后，布拉德菲尔德护士出去了一个钟头，趁她不在，艾薇便“照看”了杰维斯一番。尽管她每天的日子总是排得满满当当，她总要在一天之中抽出某个时辰做成这件事。
 
 布拉德菲尔德护士性情和气、心地又好，病人太太提出的任何安排，她都乐于顺从。她已非常喜欢杰维斯·莱克斯顿；虽然她也看得出艾薇·莱克斯顿自私，天性轻佻、浮浅，却仍不由自主地为这位年轻女子的美貌所吸引——为那份确乎出众罕见的仪态风韵所吸引，也为艾薇的某些朋友所称道的她那股快活劲儿所吸引。
 
@@ -3565,7 +3554,7 @@ Hurry was the word today. She was hurrying over her dressing as she never hurrie
 
 年轻的日班女佣怯生生地、满怀倾慕地在她身旁打转，莱克斯顿太太满脸戚容地向她表示遗憾：自己赶得太急，连见莱克斯顿先生一面——哪怕一分钟——都来不及了。
 
-今天，一个「赶」字当头。她梳妆打扮从未这样匆忙过；当她急急忙忙地上妆时，那张可爱的脸上带着一种异样的神情。她甚至察觉，镜中的自己看上去「不大对劲」，便试着对自己投去一个宽解的微笑——却徒劳无功。
+今天，一个“赶”字当头。她梳妆打扮从未这样匆忙过；当她急急忙忙地上妆时，那张可爱的脸上带着一种异样的神情。她甚至察觉，镜中的自己看上去“不大对劲”，便试着对自己投去一个宽解的微笑——却徒劳无功。
 
 ===Original===
 She had turned away from the dressing-table and had just slipped her frock over her head, when there was a knock at the bedroom door, and Nurse Bradfield came in.
@@ -3579,11 +3568,11 @@ She felt a spasm of terror shake her being. Also a sensation of abject fear of h
 ===Chinese===
 她从梳妆台前转过身去，刚把连衣裙往头上一套，卧室门上便响起敲门声，布拉德菲尔德护士走了进来。
 
-「我很担心莱克斯顿先生，」她忧心忡忡地说，「他的脸色不好。请您打电话请医生来，好吗，莱克斯顿太太？我不愿撇下莱克斯顿先生，哪怕一刻也不愿意！」
+“我很担心莱克斯顿先生，”她忧心忡忡地说，“他的脸色不好。请您打电话请医生来，好吗，莱克斯顿太太？我不愿撇下莱克斯顿先生，哪怕一刻也不愿意！”
 
 艾薇自然低声应了一句。随即，她的心仿佛在胸膛里猛地一跳。它终于来了么——她的开释令？
 
-她感到一阵恐怖的痉挛震彻全身；还有一阵卑怯的畏惧——对那个面色冷硬、举止冰冷的伯威克医生（Dr. Berwick）的畏惧。
+她感到一阵恐怖的痉挛震彻全身；还有一阵卑怯的畏惧——对那个面色冷硬、举止冰冷的伯威克医生的畏惧。
 
 ===Original===
 This morning she had discovered the envelope containing the prescriptions which she believed she had sent the doctor a few days ago. And as she stared at it, puzzled, she suddenly remembered﻿—remembered, with a sharp stab of dismay, thrusting Gretorex’s letter into an empty envelope which she herself, in the early days of Jervis’s illness, acting on Dr. Lancaster’s fussy advice, had marked “Prescriptions.” Fool, fool that she had been!
@@ -3593,11 +3582,11 @@ There was that in the lovely, sensitive face of her patient’s wife that caused
 “Don’t be so upset, Mrs. Lexton! We’ll have the doctor round in a few minutes. Though he’s not my sort, Dr. Berwick is very clever, and maybe he’ll think of something to bring him round﻿—quick! But do please now phone at once!” And she almost ran out of the room.
 
 ===Chinese===
-今天早上，她发现了那只装处方的信封——她原以为几天前就已寄给医生了。她纳闷地盯着它看，忽然想起来了——想起来自己是怎样把格雷托雷克斯那封信塞进了一只空信封；杰维斯刚生病的那些日子，她听信兰开斯特医生（Dr. Lancaster）絮絮叨叨的叮嘱，亲手在那信封上标了「处方」二字。她真是傻瓜，十足的傻瓜！
+今天早上，她发现了那只装处方的信封——她原以为几天前就已寄给医生了。她纳闷地盯着它看，忽然想起来了——想起来自己是怎样把格雷托雷克斯那封信塞进了一只空信封；杰维斯刚生病的那些日子，她听信兰开斯特医生絮絮叨叨的叮嘱，亲手在那信封上标了“处方”二字。她真是傻瓜，十足的傻瓜！
 
 病人的妻子那张敏感可爱的脸上颇有某种神色，引得护士抢步上前，伸出双臂搂住了她。
 
-「别这么难过，莱克斯顿太太！几分钟之内我们就能请医生过来。伯威克医生虽然不合我的脾气，人却非常精明，也许他能想出什么法子让他好起来——快！不过现在请千万马上打电话！」说着她几乎是跑着出了房门。
+“别这么难过，莱克斯顿太太！几分钟之内我们就能请医生过来。伯威克医生虽然不合我的脾气，人却非常精明，也许他能想出什么法子让他好起来——快！不过现在请千万马上打电话！”说着她几乎是跑着出了房门。
 
 ===Original===
 But Ivy did not go over to the side of the bed where stood the telephone. Instead, she went and sat down again in front of the pretty dressing-table. She shrank with terror from the thought of sending for Dr. Berwick “all in a hurry, like this.”
@@ -3609,9 +3598,9 @@ Again, why wasn’t Roger Gretorex in London? What a fool she had been to let hi
 At last, slowly, and with dragging steps, she went over to the telephone and rang up the doctor’s house.
 
 ===Chinese===
-可是艾薇没有走向摆放电话机的床边，反而走回去，在那张漂亮的梳妆台前重新坐下。一想到要「像这样急急忙忙地」去请伯威克医生，她便惊惧畏缩。
+可是艾薇没有走向摆放电话机的床边，反而走回去，在那张漂亮的梳妆台前重新坐下。一想到要“像这样急急忙忙地”去请伯威克医生，她便惊惧畏缩。
 
-哦！今天她究竟是中了什么邪，竟给杰维斯服下那么大、那么危险的一剂——那东西？他一直觉得虚弱，虚弱得——用他自己古怪的说法——「耗尽了」。于是她便给他调了一杯浓烈的白兰地苏打。而做这件事，似乎正好是个再好不过的机会，可以……这句话艾薇没有说完，连对自己也没有。
+哦！今天她究竟是中了什么邪，竟给杰维斯服下那么大、那么危险的一剂——那东西？他一直觉得虚弱，虚弱得——用他自己古怪的说法——“耗尽了”。于是她便给他调了一杯浓烈的白兰地苏打。而做这件事，似乎正好是个再好不过的机会，可以……这句话艾薇没有说完，连对自己也没有。
 
 再说，罗杰·格雷托雷克斯为什么不在伦敦？她真是糊涂，竟放他回萨塞克斯他那位烦人的母亲那儿，去度一个长长的周末。他那份不问缘由的爱情、那份崇拜般的痴心，是何等的依靠；尤其如今他已不再用恳求的、炽烈的、灼人的渴望之词，求她去费里街那所讨厌的小房子了。
 
@@ -3629,11 +3618,11 @@ Ivy waited for what seemed to the other a very long time.
 ===Chinese===
 使她宽慰的是，接电话的是一个女人声音，和蔼而温柔。
 
-「我丈夫外出了，要到明天早上才回来。莱克斯顿先生病得更重了？真遗憾。我马上派人送信给辛格尔顿医生（Dr. Singleton），他一向接管伯威克医生的诊务。他就住在隔两个门的地方，只是不巧他的电话出了故障。」
+“我丈夫外出了，要到明天早上才回来。莱克斯顿先生病得更重了？真遗憾。我马上派人送信给辛格尔顿医生，他一向接管伯威克医生的诊务。他就住在隔两个门的地方，只是不巧他的电话出了故障。”
 
 艾薇等了片刻——在对方听来，这片刻着实漫长。
 
-「您能肯定他马上就能来吗？」她问。
+“您能肯定他马上就能来吗？”她问。
 
 ===Original===
 There came the slightly impatient answer, “I can’t be sure of that, for Dr. Singleton may be out. But he’ll come as soon as he can.”
@@ -3647,13 +3636,13 @@ But what was this Mrs. Lexton was saying?
 Without waiting for Mrs. Berwick’s assent, Ivy hung up the receiver.
 
 ===Chinese===
-回答里带着些许不耐烦：「这我可说不准，辛格尔顿医生也许出门了。不过他会尽快赶来的。」
+回答里带着些许不耐烦：“这我可说不准，辛格尔顿医生也许出门了。不过他会尽快赶来的。”
 
-「我们马上就得有位医生，」那声音听上去如此悲戚、如此哀恸，以致电话另一端的伯威克太太（Mrs. Berwick）为自己心中久藏的疑心感到羞愧——自从那天夜里她读到罗杰·格雷托雷克斯的情书以来，她便对这位年轻的莱克斯顿太太怀着这份疑心。不过，这疑心她一直深藏心底。这两个人即便曾是一对情人，如今也不再是了。况且无论如何，这与她毫不相干。
+“我们马上就得有位医生，”那声音听上去如此悲戚、如此哀恸，以致电话另一端的伯威克太太为自己心中久藏的疑心感到羞愧——自从那天夜里她读到罗杰·格雷托雷克斯的情书以来，她便对这位年轻的莱克斯顿太太怀着这份疑心。不过，这疑心她一直深藏心底。这两个人即便曾是一对情人，如今也不再是了。况且无论如何，这与她毫不相干。
 
 可是这位莱克斯顿太太这是在说什么？
 
-「有一位医生就住在肯特公爵大厦里。我想我不如去请他来，您说呢？我丈夫病得这么重，护士都吓坏了！」
+“有一位医生就住在肯特公爵大厦里。我想我不如去请他来，您说呢？我丈夫病得这么重，护士都吓坏了！”
 
 没等伯威克太太表示同意，艾薇便挂上了听筒。
 
@@ -3671,7 +3660,7 @@ She was afraid to open Jervis’s bedroom door, for she was determined not to se
 
 她走到外面的门厅里侧耳细听。病人房里没有传出一点声息。
 
-她怯生生地喊了一声：「护士！」
+她怯生生地喊了一声：“护士！”
 
 她不敢推开杰维斯卧室的门，因为她打定了主意不去看他。她对自己说，那样做于他毫无益处，只会让她自己心里难受。
 
@@ -3687,11 +3676,11 @@ The kitchen door, situated some way off, at the end of the long corridor, swung 
 ===Chinese===
 厨房的门开在长廊尽头的老远处，这时一下推开了，护士走了出来，手里提着一壶滚沸的水。
 
-「我来了，」她扬声应道，「我来了，莱克斯顿先生。医生已经到了吗？」
+“我来了，”她扬声应道，“我来了，莱克斯顿先生。医生已经到了吗？”
 
-「伯威克医生外出了，要到明天早上才回来。我们不如去请住在楼下**1A**的那位医生，好不好？」
+“伯威克医生外出了，要到明天早上才回来。我们不如去请住在楼下**1A**的那位医生，好不好？”
 
-「哦，我看伯威克医生不会乐意我们这么做！为了那位挺好的格雷托雷克斯医生，他发的脾气还少吗。伯威克医生外出时，总该有人替他照看病人吧？医生撇下病人不管，这种事我还从来没听说过！不过我想出一样东西可以给莱克斯顿先生用，也许能缓一缓那可怕的疼痛。他现在似乎好一点儿了。」
+“哦，我看伯威克医生不会乐意我们这么做！为了那位挺好的格雷托雷克斯医生，他发的脾气还少吗。伯威克医生外出时，总该有人替他照看病人吧？医生撇下病人不管，这种事我还从来没听说过！不过我想出一样东西可以给莱克斯顿先生用，也许能缓一缓那可怕的疼痛。他现在似乎好一点儿了。”
 
 ===Original===
 “I’m glad of that,” said Ivy fervently. And she was glad. It hurt her, made her feel wretched, when she had time to remember it, to think of poor Jervis suffering.
@@ -3701,7 +3690,7 @@ As time had gone on, Nurse Bradfield had liked Dr. Berwick less and less. He ha
 Not only had the nurse become fond, in a way, of beautiful Mrs. Lexton, but for Jervis himself she had now almost a tender feeling. He was such a real gentleman, giving as little trouble as he could, and even when in sharp pain invariably patient and good-humoured.
 
 ===Chinese===
-「那我很高兴。」艾薇恳切地说。她也确实高兴。一想到可怜的杰维斯在受苦，她心里便觉刺痛，便觉难过——每当得空想起来的时候。
+“那我很高兴。”艾薇恳切地说。她也确实高兴。一想到可怜的杰维斯在受苦，她心里便觉刺痛，便觉难过——每当得空想起来的时候。
 
 随着时间一天天过去，布拉德菲尔德护士对伯威克医生的好感越来越少。他待人接物总是那么简慢生硬、不客气。再者，她经验太丰富了，不可能看不出：病人对他的治疗毫无反应，这既让他困惑，又让他恼怒。她曾有一两次就此旁敲侧击地探过口风，却被他近乎粗暴地顶了回来，却又对她下了严格的指示：绝不可让病人独处，一切饮食和处方药物必须由她亲手经管。这令她惊讶，甚至觉得受了冒犯。
 
@@ -3715,11 +3704,11 @@ Nurse Bradfield hesitated.
 “I don’t think you need, really. It isn’t as if you could do anything, Mrs. Lexton? I can manage quite well; and if I think it necessary I can always send cook for the doctor in the flat downstairs.”
 
 ===Chinese===
-「我想您大概愿意我今晚留在家里吧？」艾薇紧张地问。
+“我想您大概愿意我今晚留在家里吧？”艾薇紧张地问。
 
 布拉德菲尔德护士迟疑了一下。
 
-「我看不必，真的。反正您在这儿也帮不上什么忙，不是吗，莱克斯顿太太？我一个人完全照看得过来；倘若觉得有必要，我随时可以打发厨娘下楼去那套公寓请医生。」
+“我看不必，真的。反正您在这儿也帮不上什么忙，不是吗，莱克斯顿太太？我一个人完全照看得过来；倘若觉得有必要，我随时可以打发厨娘下楼去那套公寓请医生。”
 
 ===Original===
 So Ivy went off, with a sensation of intense relief, to a theatre-party, composed of a young married woman of much her own age and two men. Her own special escort was a good-looking bachelor whom she had met since her return to London, and with whom she spent a great deal of what she called her spare time.
@@ -3733,11 +3722,11 @@ Her new man friend drove her home at almost one in the morning, and she lingered
 ===Chinese===
 于是艾薇怀着如释重负的轻松，出门赴一场看戏的聚会去了；同行的有一位年纪与她相仿的年轻已婚妇女和两位男士。专门陪伴她的是一位相貌英俊的单身汉，她回伦敦后结识的；她自称闲暇时光的一大部分，便是同他一起消磨的。
 
-她打定主意把杰维斯从心里驱走，而且没过多久便如愿了。毕竟他已经「好一点儿了」，再说布拉德菲尔德护士又是天底下再好不过的人。
+她打定主意把杰维斯从心里驱走，而且没过多久便如愿了。毕竟他已经“好一点儿了”，再说布拉德菲尔德护士又是天底下再好不过的人。
 
-艾薇没有说明要去哪家剧院；这个夜晚过得有滋有味，一出真正逗笑的闹剧引得他们笑了又笑，随后四人又到卡尔顿饭店（the Carlton）去吃夜宵。
+艾薇没有说明要去哪家剧院；这个夜晚过得有滋有味，一出真正逗笑的闹剧引得他们笑了又笑，随后四人又到卡尔顿饭店去吃夜宵。
 
-将近凌晨一点，她那位新交的男友才开车送她回家；在肯特公爵大厦空寂的门厅里，她又流连了好一阵子才与他道别。等他终于走了，她觉得自己相当「乖」，因为她只容许了他一个吻。
+将近凌晨一点，她那位新交的男友才开车送她回家；在肯特公爵大厦空寂的门厅里，她又流连了好一阵子才与他道别。等他终于走了，她觉得自己相当“乖”，因为她只容许了他一个吻。
 
 ===Original===
 Lightly she ran up the stairs, for the lift stopped working at midnight. But when she reached the landing outside her front door, Ivy Lexton did not at once put her latchkey in the lock. Indeed, she waited for quite a long time. At last, however, she did put the key in the lock, and slowly she turned it.
@@ -3755,7 +3744,7 @@ There was a look of great distress, almost of shame, on the nurse’s kind face.
 
 护士那张善良的脸上带着极度悲戚、几乎是羞惭的神情。她站起身来，直直地望进这位夜游欢归者此刻惊恐万状的眼睛。
 
-「我有个坏消息要告诉您——非常坏的消息，莱克斯顿太太。」
+“我有个坏消息要告诉您——非常坏的消息，莱克斯顿太太。”
 
 ===Original===
 She waited, hoping the other would say something that would imply she understood what that bad news must be.
@@ -3771,9 +3760,9 @@ The tears came into her eyes. “Would you like to see him?”
 
 可是艾薇一言不发，睁着一双充满恐怖、瞳孔放大的眼睛，直瞪着布拉德菲尔德护士。
 
-「十点半左右，莱克斯顿先生的病情急剧恶化。我立即派人去请楼下那位医生，可他外出了；还有——还有——」她的话没有说完。「我想无论什么也救不了他了。他的心脏衰竭了——就是这么回事！他看上去那么年轻，那么孩子气，那么安详。」
+“十点半左右，莱克斯顿先生的病情急剧恶化。我立即派人去请楼下那位医生，可他外出了；还有——还有——”她的话没有说完。“我想无论什么也救不了他了。他的心脏衰竭了——就是这么回事！他看上去那么年轻，那么孩子气，那么安详。”
 
-泪水涌上了她的眼睛。「您想去看看他吗？」
+泪水涌上了她的眼睛。“您想去看看他吗？”
 
 ===Original===
 “Oh no! I﻿—I couldn’t!”
@@ -3785,16 +3774,13 @@ The newly-made widow burst into tears, and the older woman led her tenderly to h
 Nurse Bradfield was touched. She forgot how selfish she had secretly thought little Mrs. Lexton’s conduct had been, in practically insisting on going out this evening. She only remembered thenceforth her pretty ways, her sweet manner to her poor husband, and the easy good nature which always made her willing, when she happened to be at home, to arrange some little treat for her husband’s kind nurse.
 
 ===Chinese===
-「哦，不！我——我做不到！」
+“哦，不！我——我做不到！”
 
 这位新寡顿时泪如雨下；年长的女人温柔地把她领进卧室，服侍她脱衣就寝。
 
-「我永远忘不了您待我可怜的宝贝是多么好心——对我也是一样，护士。我希望有朝一日能报答您的恩情。」等对方替她掖好被角，艾薇悄声说。
+“我永远忘不了您待我可怜的宝贝是多么好心——对我也是一样，护士。我希望有朝一日能报答您的恩情。”等对方替她掖好被角，艾薇悄声说。
 
 布拉德菲尔德护士感动了。她忘记了自己曾暗自觉得，这位小小的莱克斯顿太太今晚执意非出门不可，是多么自私。此后她只记得她那些可人的姿态，她待可怜丈夫的温柔体贴，还有她那随和的好脾气——每逢碰巧在家，她总乐意为丈夫这位好心的护士安排些小小的款待。
-
----
-
 ===Original===
 That night Ivy lay for a long, long while with eyes wide open in the darkness. What had just happened filled her with a kind of awe. She had not known how easy and simple is the passage from life to death.
 
@@ -3823,7 +3809,7 @@ True, that disagreeable Dr. Berwick had been puzzled﻿—he had said as much t
 ===Chinese===
 回首往事，想到自己有时竟是那样担惊受怕，她不由得打了个寒噤。然而说到底，她如今知道了，本来就没有什么真正可怕的事。
 
-罗杰·格雷托雷克斯说的话是对的——就在她至今记得清清楚楚的那个晚上。当时她还觉得他竟会设想出那样一件事，实在可怖——他暗示的那件事，她就任它模模糊糊地悬着，不加落实。没有必要把它说成难听的字眼，哪怕对自己也罢。尽管如此，她还是让自己直面了那个宽慰人心的事实：这事虽然相当可怕，却千真万确。毫无疑问，被人「送出」人世的，要比那些愚蠢而缺乏想象力的人所设想的多得多。至于那些——嗯——帮人离开这个对他们再无用处的世界的人，正如罗杰所断言的，他们「侥幸脱身」了，而且往往成功得出奇。
+罗杰·格雷托雷克斯说的话是对的——就在她至今记得清清楚楚的那个晚上。当时她还觉得他竟会设想出那样一件事，实在可怖——他暗示的那件事，她就任它模模糊糊地悬着，不加落实。没有必要把它说成难听的字眼，哪怕对自己也罢。尽管如此，她还是让自己直面了那个宽慰人心的事实：这事虽然相当可怕，却千真万确。毫无疑问，被人“送出”人世的，要比那些愚蠢而缺乏想象力的人所设想的多得多。至于那些——嗯——帮人离开这个对他们再无用处的世界的人，正如罗杰所断言的，他们“侥幸脱身”了，而且往往成功得出奇。
 
 不错，那位讨人嫌的伯威克医生曾大惑不解——他或多或少对她这样说过。可最后这两天，她同他相处得好多了；因为事实上，他已看出她实在不忍目睹可怜的杰维斯所受的苦楚。……
 
@@ -3835,11 +3821,11 @@ In a way, she was forgetting it already as she turned to her cloudless, sunny fu
 Run straight? Of course she would run straight! For one thing, Rushworth wasn’t the sort of man with whom it would be safe to run crooked. For all his odd ideas, and to Ivy his ideas as to morality were indeed singular, she realised that he had his weather eye very much open. She would henceforth have to be what to herself she vaguely called “a good woman.” But then, how easy it is to be a good woman when one has a hundred thousand a year!
 
 ===Chinese===
-「死」这个字眼，对世间绝大多数男女意义重大，对艾薇·莱克斯顿却意义甚微。真的，躺在黑暗里，她觉得这个曾是她的情人兼伙伴的男人，不过是离开她的生活作一次长途旅行去了——只是这趟旅行，他是永远不会回来的。而这次旅行是她一手筹划的，他之所以离开这个他总体觉得相当惬意的人世，正是出于她的直接行动——这个事实必将也必须不仅始终隐藏，而且终将连她自己也一并忘却。
+“死”这个字眼，对世间绝大多数男女意义重大，对艾薇·莱克斯顿却意义甚微。真的，躺在黑暗里，她觉得这个曾是她的情人兼伙伴的男人，不过是离开她的生活作一次长途旅行去了——只是这趟旅行，他是永远不会回来的。而这次旅行是她一手筹划的，他之所以离开这个他总体觉得相当惬意的人世，正是出于她的直接行动——这个事实必将也必须不仅始终隐藏，而且终将连她自己也一并忘却。
 
 从某种意义上说，她已经正在把它忘掉，因为她已转向自己那万里无云、阳光灿烂的未来——转向她从此将要过的那种美妙生活：先做迈尔斯·拉什沃思的未婚妻，然后做他的妻子。
 
-走正路？她当然会走正路！首先，拉什沃思不是那种可以放心大胆同他耍歪的人。尽管他有些古怪的念头——在艾薇看来，他的道德观念确实别具一格——她明白他那只警戒的眼睛始终睁得大大的。她从此得做一个她自己含糊地称作「好女人」的女人。不过话说回来，一个人一年有十万进项，做个好女人又是何等容易啊！
+走正路？她当然会走正路！首先，拉什沃思不是那种可以放心大胆同他耍歪的人。尽管他有些古怪的念头——在艾薇看来，他的道德观念确实别具一格——她明白他那只警戒的眼睛始终睁得大大的。她从此得做一个她自己含糊地称作“好女人”的女人。不过话说回来，一个人一年有十万进项，做个好女人又是何等容易啊！
 
 ## VIII / 八
 
@@ -3861,7 +3847,7 @@ The kindly, fussy old cook came out of her kitchen, and when she saw the slender
 
 她从舒适暖和的床上溜下来，轻轻推开卧室的门，看见门厅里那座落地大座钟指着九点一刻。
 
-心地和善、爱瞎操心的老厨娘从厨房里出来，瞧见那纤瘦的身影——一身缀着花边的浅粉红尼农绸（ninon）薄衫，半在门里半在门外——便急急忙忙顺着走廊赶来，低声道：「快回床上去，太太！我这就去给您沏杯茶，一会儿就好。我一夜几乎没合眼，心里难过得不得了。莱克斯顿先生是多好的一个年轻先生啊。」
+心地和善、爱瞎操心的老厨娘从厨房里出来，瞧见那纤瘦的身影——一身缀着花边的浅粉红尼农绸（ninon）薄衫，半在门里半在门外——便急急忙忙顺着走廊赶来，低声道：“快回床上去，太太！我这就去给您沏杯茶，一会儿就好。我一夜几乎没合眼，心里难过得不得了。莱克斯顿先生是多好的一个年轻先生啊。”
 
 ===Original===
 
@@ -3875,9 +3861,9 @@ The newly-made widow hesitated as to what she should wear. Finally she decided o
 
 ===Chinese===
 
-「多谢，多谢你了，厨娘！」
+“多谢，多谢你了，厨娘！”
 
-泪水，真真切切的泪水，涌上了艾薇的眼眶。厨娘说的字字是实——杰维斯确是「多好的一个年轻先生」，尤其在这样一场痛苦的病中。想到他竟已离开人世，永远地离开了，而这世界待他总算宽厚，他又是那样一个安土乐居的居民，未免叫人觉得离奇。艾薇并没有把心头萦绕的念头照这样措辞，但那些念头的要旨便是如此。
+泪水，真真切切的泪水，涌上了艾薇的眼眶。厨娘说的字字是实——杰维斯确是“多好的一个年轻先生”，尤其在这样一场痛苦的病中。想到他竟已离开人世，永远地离开了，而这世界待他总算宽厚，他又是那样一个安土乐居的居民，未免叫人觉得离奇。艾薇并没有把心头萦绕的念头照这样措辞，但那些念头的要旨便是如此。
 
 吃过早餐，她开始感到一种说不出的烦乱不安，于是起了床、穿好衣裳——比她平素的时辰都早。布拉德菲尔德护士看样子还睡着。
 
@@ -3917,7 +3903,7 @@ Suddenly she told herself that she might as well sit down and write to Miles Rus
 
 她在房间里踱来踱去，只觉得有几分恍恍惚惚。要不要拍电报叫罗杰·格雷托雷克斯来？他母亲把电话给拆了，真是糊涂透顶。谁也不至于穷到那个地步；那不过是小气加做作！可她只要发个电报，就知道他准会立刻赶回来。她也知道，尽可以把一切烦心的、说不定还叫人难堪的安排，都托付给他，从自己肩上卸下去。
 
-然而她如今成了寡妇，这个身份必定会使罗杰变得「讨厌」。这一点不幸而何其确凿，以至于她觉得还是别去招惹他为妙，至少眼下如此。再说，这会儿她也有点怕见他。毕竟他是当医生的，对——对毒药，对毒药在人体上起的作用，有着那样一种叫人发毛的学问。
+然而她如今成了寡妇，这个身份必定会使罗杰变得“讨厌”。这一点不幸而何其确凿，以至于她觉得还是别去招惹他为妙，至少眼下如此。再说，这会儿她也有点怕见他。毕竟他是当医生的，对——对毒药，对毒药在人体上起的作用，有着那样一种叫人发毛的学问。
 
 她坐下；又站起来；最后她开始焦躁地走来走去。
 
@@ -3957,11 +3943,11 @@ The door opened, and the nurse came in. Ivy looked up.
 
 门开了，护士走了进来。艾薇抬起头。
 
-「我心里好难受！好难受啊！我都不知道该怎么办了！」
+“我心里好难受！好难受啊！我都不知道该怎么办了！”
 
-「您什么都别操心，莱克斯顿太太。伯威克医生很快就会过来。我刚才往他家里打了电话，留了话。伯威克太太听到我们的噩耗吓了一跳。她说医生眼看着随时就到家了。我想格雷托雷克斯医生今天什么时候也会来。要办的那些事，他准会一手料理的。」
+“您什么都别操心，莱克斯顿太太。伯威克医生很快就会过来。我刚才往他家里打了电话，留了话。伯威克太太听到我们的噩耗吓了一跳。她说医生眼看着随时就到家了。我想格雷托雷克斯医生今天什么时候也会来。要办的那些事，他准会一手料理的。”
 
-「那些事？」艾薇怯生生地望着布拉德菲尔德护士，打了个寒噤。
+“那些事？”艾薇怯生生地望着布拉德菲尔德护士，打了个寒噤。
 
 ===Original===
 
@@ -3975,13 +3961,13 @@ Ivy answered plaintively, “I lay awake all night. You see it was such a shock,
 
 ===Chinese===
 
-护士瞧见她那副惊惶的神色。「可怜的小人儿，」她暗自想道，「说到底，她也不过是个孩子。」
+护士瞧见她那副惊惶的神色。“可怜的小人儿，”她暗自想道，“说到底，她也不过是个孩子。”
 
-她出声说道：「我本想待会儿出去一趟。去不了多久」——恐惧在艾薇脸上一闪——「就那么几分钟。」
+她出声说道：“我本想待会儿出去一趟。去不了多久”——恐惧在艾薇脸上一闪——“就那么几分钟。”
 
-她又和善地添了一句：「我要是您，就不忙着写信，莱克斯顿太太。我就这么躺下歇一歇。您大概没怎么睡吧？」
+她又和善地添了一句：“我要是您，就不忙着写信，莱克斯顿太太。我就这么躺下歇一歇。您大概没怎么睡吧？”
 
-艾薇哀声答道：「我一夜都醒着没合眼。您知道，那太突然了，护士，太可怕的一个打击。」而她觉得自己说的句句是真。
+艾薇哀声答道：“我一夜都醒着没合眼。您知道，那太突然了，护士，太可怕的一个打击。”而她觉得自己说的句句是真。
 
 ===Original===
 
@@ -3997,7 +3983,7 @@ She had been lying down perhaps ten minutes when she heard the now familiar knoc
 
 从某种意义上说，那确是一个可怕的打击，因为艾薇从未与死亡打过照面。她父亲自尽的时候，她还是一所时髦学校里的学生。
 
-护士把她领到那张舒适的长榻前。「您就在这儿躺下。」
+护士把她领到那张舒适的长榻前。“您就在这儿躺下。”
 
 艾薇依言躺下，心里纳罕自己何以会这样——这样彻底地心烦意乱、浑身瘫软。
 
@@ -4017,11 +4003,11 @@ Ivy began to cry, and again he felt touched by her evident distress.
 
 门开了，医生大步走进这间遮暗了的屋子。他把一张皱着眉、心事重重的脸转向这位新寡的妇人。待目光落到那张泪痕斑斑的小脸上，他的神情缓和了下来。
 
-「昨天我偏偏一整天都不在，真是说不出的抱歉，莱克斯顿太太。我是今天早上才回来的。」
+“昨天我偏偏一整天都不在，真是说不出的抱歉，莱克斯顿太太。我是今天早上才回来的。”
 
 艾薇哭了起来，她那显而易见的悲痛又一次打动了他。
 
-「坐下吧，莱克斯顿太太。快坐下。恐怕您受了一场可怕的打击。」
+“坐下吧，莱克斯顿太太。快坐下。恐怕您受了一场可怕的打击。”
 
 ===Original===
 
@@ -4035,11 +4021,11 @@ She was trembling now, and though she was consciously playing a part, her emotio
 
 ===Chinese===
 
-「可怕，太可怕的打击！」她抽泣道，「我根本没想到杰维斯病得这么重。」
+“可怕，太可怕的打击！”她抽泣道，“我根本没想到杰维斯病得这么重。”
 
-「我上回来的时候，他确实见好。」他赶忙说，「您也觉得他好些了，是不是？」
+“我上回来的时候，他确实见好。”他赶忙说，“您也觉得他好些了，是不是？”
 
-「是的。我确实觉得。」
+“是的。我确实觉得。”
 
 她这时浑身发着抖；虽说心里明白自己是在做戏，她的激动却仍是真情实感。
 
@@ -4057,11 +4043,11 @@ He cut her short, brusquely. “I know she’s a good old thing. What I want to 
 
 她在长榻上坐下，医生也拉过一把椅子坐了下来，这倒有点出乎她的意料。
 
-「要是您撑得住，」他说，「我想问您几个问题。我是说，昨天都发生了些什么。」
+“要是您撑得住，”他说，“我想问您几个问题。我是说，昨天都发生了些什么。”
 
-她用手帕按了按眼睛。「我讲不出多少来，因为我昨天大部分时间都在外面。可护士一刻也没有离开过杰维斯，一分钟也没有。她好得没法说了，而且——」
+她用手帕按了按眼睛。“我讲不出多少来，因为我昨天大部分时间都在外面。可护士一刻也没有离开过杰维斯，一分钟也没有。她好得没法说了，而且——”
 
-他粗声粗气地打断了她。「我知道她是个好心的老好人。我想知道的是，莱克斯顿先生昨天有没有接待过来客？」
+他粗声粗气地打断了她。“我知道她是个好心的老好人。我想知道的是，莱克斯顿先生昨天有没有接待过来客？”
 
 ===Original===
 
@@ -4075,13 +4061,13 @@ The colour rushed into her face.
 
 ===Chinese===
 
-「来客？」她诧异地望着他。「据我所知没有。他病得实在太重了。」
+“来客？”她诧异地望着他。“据我所知没有。他病得实在太重了。”
 
-他用一种刻意显得轻描淡写的口气说道：「我还以为，您丈夫兴许见着格雷托雷克斯医生一小会儿了呢。」
+他用一种刻意显得轻描淡写的口气说道：“我还以为，您丈夫兴许见着格雷托雷克斯医生一小会儿了呢。”
 
 血色猛地涌上她的脸。
 
-「他不可能见着他。格雷托雷克斯医生到乡下去了。」随后她又有点慌乱地补了一句：「至少，我差不多可以肯定他在乡下。」
+“他不可能见着他。格雷托雷克斯医生到乡下去了。”随后她又有点慌乱地补了一句：“至少，我差不多可以肯定他在乡下。”
 
 ===Original===
 
@@ -4095,13 +4081,13 @@ Ivy welcomed her presence. Looking up into the kind face, now full of sympathy, 
 
 ===Chinese===
 
-「啊，好吧，那他当然就不可能进来过了。」
+“啊，好吧，那他当然就不可能进来过了。”
 
 门外响起叩门声，布拉德菲尔德护士走进屋来。
 
 艾薇巴不得她在跟前。她仰望着那张此刻满怀同情的和善面孔，叫道：
 
-「伯威克医生方才一直在问我，我丈夫昨天见过什么人没有？可我敢肯定，杰维斯的身体根本见不了客。」
+“伯威克医生方才一直在问我，我丈夫昨天见过什么人没有？可我敢肯定，杰维斯的身体根本见不了客。”
 
 ===Original===
 
@@ -4115,11 +4101,11 @@ There was no mistaking Ivy’s look of surprise. Not that she thought it mattere
 
 ===Chinese===
 
-「莱克斯顿先生只来过一位客人。」护士赶忙地、带着辩解的口气说，「那就是格雷托雷克斯医生。」
+“莱克斯顿先生只来过一位客人。”护士赶忙地、带着辩解的口气说，“那就是格雷托雷克斯医生。”
 
-「我记得，」医生倏地转身逼视艾薇，「你方才不是说，格雷托雷克斯医生到乡下去了吗？」
+“我记得，”医生倏地转身逼视艾薇，“你方才不是说，格雷托雷克斯医生到乡下去了吗？”
 
-「他本是该到乡下去的，要陪他母亲过一个长周末。」
+“他本是该到乡下去的，要陪他母亲过一个长周末。”
 
 艾薇脸上的惊愕做不得假。倒不是说她觉得罗杰·格雷托雷克斯昨天来没来过有什么要紧——无论来与不来，都无关紧要。
 
@@ -4135,13 +4121,13 @@ Nurse Bradfield went on, a little nervously: “He asked for Mrs. Lexton, and w
 
 ===Chinese===
 
-「他几点钟在这儿？」伯威克医生问。
+“他几点钟在这儿？”伯威克医生问。
 
-护士顿了一顿。「大概是四点钟光景吧。他本来没打算见莱克斯顿先生。」
+护士顿了一顿。“大概是四点钟光景吧。他本来没打算见莱克斯顿先生。”
 
-伯威克医生暗自狠狠地想：「哦，是没打算吗？」
+伯威克医生暗自狠狠地想：“哦，是没打算吗？”
 
-布拉德菲尔德接着说下去，有点局促不安：「他本是要找莱克斯顿太太的，听说她很快就回来——您是说过出去不了多久，」她转向艾薇——「他便说干脆进来等一等。他在客厅里坐了约莫十分钟，就按铃叫女佣，说要见我。我告诉他，我看莱克斯顿先生总体上见好，他便问莱克斯顿先生愿不愿意见他。他说自己待不了多久，因为要赶一班火车——」
+布拉德菲尔德接着说下去，有点局促不安：“他本是要找莱克斯顿太太的，听说她很快就回来——您是说过出去不了多久，”她转向艾薇——“他便说干脆进来等一等。他在客厅里坐了约莫十分钟，就按铃叫女佣，说要见我。我告诉他，我看莱克斯顿先生总体上见好，他便问莱克斯顿先生愿不愿意见他。他说自己待不了多久，因为要赶一班火车——”
 
 ===Original===
 
@@ -4155,13 +4141,13 @@ She replied quickly, “He told me that he thought him very far from well, and t
 
 ===Chinese===
 
-伯威克医生漫不经心地说：「你把他们俩单独留在了一起吗，护士？」
+伯威克医生漫不经心地说：“你把他们俩单独留在了一起吗，护士？”
 
-「是的，留下了，医生，因为我知道他们是极好的朋友。格雷托雷克斯医生觉得莱克斯顿先生比他上次见他时更不如了。说实在的，他看出变化很大。」
+“是的，留下了，医生，因为我知道他们是极好的朋友。格雷托雷克斯医生觉得莱克斯顿先生比他上次见他时更不如了。说实在的，他看出变化很大。”
 
-「他这么跟你说的？」
+“他这么跟你说的？”
 
-她赶忙回答：「他告诉我，他觉得他病得很重，还说眼见他变成这副样子，心里很难过。」
+她赶忙回答：“他告诉我，他觉得他病得很重，还说眼见他变成这副样子，心里很难过。”
 
 ===Original===
 
@@ -4175,11 +4161,11 @@ But as she made that commonplace remark, she flushed again, remembering Roger’
 
 ===Chinese===
 
-「这些你从来没有告诉过我。」艾薇哀声说。
+“这些你从来没有告诉过我。”艾薇哀声说。
 
-「我本该告诉您的，莱克斯顿太太。可实情是，莱克斯顿先生病势转危的时候，我心里乱得很，什么都记不得了。」
+“我本该告诉您的，莱克斯顿太太。可实情是，莱克斯顿先生病势转危的时候，我心里乱得很，什么都记不得了。”
 
-「我敢说，见罗杰·格雷托雷克斯那么一小会儿，不会对他有什么坏处。」艾薇温婉地说，「他们是极好的朋友。」
+“我敢说，见罗杰·格雷托雷克斯那么一小会儿，不会对他有什么坏处。”艾薇温婉地说，“他们是极好的朋友。”
 
 可说出这句平平常常的话时，她又脸红了，想起罗杰那封浮夸的信——当初没有立刻毁掉它，自己是何等愚蠢！
 
@@ -4195,13 +4181,13 @@ Meanwhile Nurse Bradfield, supposing that for the present the doctor had done wi
 
 ===Chinese===
 
-「那回格雷托雷克斯医生——在我看来失当之至——擅自给病人开起方子来，我便是那么领教的。」医生说这话的口气，连他自己听来都尖利得近乎讥诮。
+“那回格雷托雷克斯医生——在我看来失当之至——擅自给病人开起方子来，我便是那么领教的。”医生说这话的口气，连他自己听来都尖利得近乎讥诮。
 
 这时布拉德菲尔德护士以为医生眼下已用不着她了，便转身朝门口走去。
 
-「劳驾，护士，请你在饭厅里稍候片刻。我出去的时候有话要同你说。」
+“劳驾，护士，请你在饭厅里稍候片刻。我出去的时候有话要同你说。”
 
-「好的，伯威克医生。」
+“好的，伯威克医生。”
 
 ===Original===
 
@@ -4219,9 +4205,9 @@ As she shut the door, Dr. Berwick turned to his late patient’s widow.
 
 她关上门，伯威克医生转向他那位亡故病人的遗孀。
 
-「眼下的情形，」他以缓慢而郑重的口气说道，「恐怕，莱克斯顿太太，必须做一次验尸（postmortem）。」
+“眼下的情形，”他以缓慢而郑重的口气说道，“恐怕，莱克斯顿太太，必须做一次验尸。”
 
-「验尸？」艾薇结结巴巴地重复道，「验尸是什么意思，伯威克医生？」
+“验尸？”艾薇结结巴巴地重复道，“验尸是什么意思，伯威克医生？”
 
 ===Original===
 
@@ -4235,11 +4221,11 @@ Her look of innocent inquiry at once effaced from Dr. Berwick’s mind what mig
 
 ===Chinese===
 
-她竭力回想罗杰·格雷托雷克斯关于「验尸」究竟说过些什么。那场谈话于他不过尔尔，于她却重逾千钧；他说过的许多话，此刻仍近乎可怖地盘踞在她心头。唯独关于那个骇人字眼的记忆，已经模糊了。
+她竭力回想罗杰·格雷托雷克斯关于“验尸”究竟说过些什么。那场谈话于他不过尔尔，于她却重逾千钧；他说过的许多话，此刻仍近乎可怖地盘踞在她心头。唯独关于那个骇人字眼的记忆，已经模糊了。
 
 直到今天为止，艾薇·莱克斯顿始终舒舒服服地一无所知——对那些时时发生在她自己的小圈子、小利害之外的可怖、离奇、骇人的事，一概不知。
 
-报上那些真正耸动的「上流社会案件」的报道——那种能让她那伙特殊朋友觉得有趣、勾起好奇的案子——也让她觉得有趣、勾起好奇；不过前提是，当时她自己生活里没有紧要得多的大事在发生。至于那种常被叫错名头的「谋杀悬案」，她从来不曾有过半点兴趣。
+报上那些真正耸动的“上流社会案件”的报道——那种能让她那伙特殊朋友觉得有趣、勾起好奇的案子——也让她觉得有趣、勾起好奇；不过前提是，当时她自己生活里没有紧要得多的大事在发生。至于那种常被叫错名头的“谋杀悬案”，她从来不曾有过半点兴趣。
 
 她那一脸天真无辜的询问神色，顿时从伯威克医生心里抹去了那样一种东西——若要形容，可说是过去十天里他间或对病人太太怀有的一缕蛛丝般的疑心。
 
@@ -4255,11 +4241,11 @@ She realised at once that she had made a mistake in mentioning nurse.
 
 ===Chinese===
 
-他没有立刻回答她的问题，反而缓缓地问她：「我想，您总有一位男性亲眷，可以替您料理一切吧？不过我劝您，今天先不要作任何安排。」
+他没有立刻回答她的问题，反而缓缓地问她：“我想，您总有一位男性亲眷，可以替您料理一切吧？不过我劝您，今天先不要作任何安排。”
 
-「不作安排？」她惊讶地望着他。「您是说——」她顿了片刻，又接着说，「可怜的杰维斯的葬礼，不能像护士原先想的那么快办了吗？」
+“不作安排？”她惊讶地望着他。“您是说——”她顿了片刻，又接着说，“可怜的杰维斯的葬礼，不能像护士原先想的那么快办了吗？”
 
-「护士？护士说什么了？」他急急地问。
+“护士？护士说什么了？”他急急地问。
 
 她立刻明白，自己提起护士是说漏了嘴。
 
@@ -4277,9 +4263,9 @@ Ivy had moved away while he was speaking, and she was now standing by the writin
 
 艾薇的机灵，只用在那样一些男人身上——他们占了男人中的绝大多数——她凭本能就知道，他们已被她这可爱的人儿深深吸引。
 
-「护士好像觉得，葬礼可以定在星期四。」她低声答道。
+“护士好像觉得，葬礼可以定在星期四。”她低声答道。
 
-「验尸之前，什么也定不下来，莱克斯顿太太。死因一旦查明，葬礼自然可以立刻举行。」
+“验尸之前，什么也定不下来，莱克斯顿太太。死因一旦查明，葬礼自然可以立刻举行。”
 
 他说话的当口，艾薇已走开了，此刻正站在写字台旁，背对着窗户。
 
@@ -4295,11 +4281,11 @@ Though, unlike his wife, he felt quite sure that the attractive, silly young cre
 
 ===Chinese===
 
-她慢慢地、机械地重复道：「死因？」
+她慢慢地、机械地重复道：“死因？”
 
 这四个字她虽是用平常的嗓音说出的，一股强烈的恐怖却已蓦地席卷了她的全身。
 
-「我相信，您和我一样急切地想知道，究竟是什么使您丈夫走得这样突然、这样蹊跷，莱克斯顿太太。」伯威克医生恳切地说，「我没有瞒过您：这个病例，打从我接手莱克斯顿先生起，就不止一处透着费解。」
+“我相信，您和我一样急切地想知道，究竟是什么使您丈夫走得这样突然、这样蹊跷，莱克斯顿太太。”伯威克医生恳切地说，“我没有瞒过您：这个病例，打从我接手莱克斯顿先生起，就不止一处透着费解。”
 
 虽说与妻子不同，他确信眼前这个又迷人又愚蠢的年轻造物从不曾回报过罗杰·格雷托雷克斯的爱情，但她无疑愚蠢得过于轻率。他带着宽容的鄙夷暗想，她是那种女人——身边总喜欢有个痴心的仰慕者转来转去。
 
@@ -4315,11 +4301,11 @@ She stopped, and he supplied the end of her sentence,
 
 ===Chinese===
 
-「我想多半不至于，」他站起身来，口气比先前轻快了许多，「验尸会查出什么不祥的结果——顺便说一句，验尸无非就是做一番检查。不过，哪怕只求自己安心——我相信兰开斯特医生也会有同感——我希望写在那张证明书上的，是莱克斯顿先生死因的实情，而不是姑且一猜。」
+“我想多半不至于，”他站起身来，口气比先前轻快了许多，“验尸会查出什么不祥的结果——顺便说一句，验尸无非就是做一番检查。不过，哪怕只求自己安心——我相信兰开斯特医生也会有同感——我希望写在那张证明书上的，是莱克斯顿先生死因的实情，而不是姑且一猜。”
 
 他又说出了那几个可怕的字眼——*死……的因由*。
 
-她强自开口，脸上带着孩子气的恳求：「您准会觉得奇怪，伯威克医生，可这是我平生头一回，连待在一栋那样的宅子里都是头一回——那宅子里——」
+她强自开口，脸上带着孩子气的恳求：“您准会觉得奇怪，伯威克医生，可这是我平生头一回，连待在一栋那样的宅子里都是头一回——那宅子里——”
 
 她收住了口，他替她补全了话尾，
 
@@ -4335,9 +4321,9 @@ Her look of appeal, her tears, did touch the doctor. He asked himself idly what 
 
 ===Chinese===
 
-「——死过人？这可不像您想的那么稀奇，莱克斯顿太太。有的人一辈子活到老，连一场重病都没沾过边呢。」
+“——死过人？这可不像您想的那么稀奇，莱克斯顿太太。有的人一辈子活到老，连一场重病都没沾过边呢。”
 
-「正因为这样，这一切才这么可怕啊。」说着她又泣不成声了。
+“正因为这样，这一切才这么可怕啊。”说着她又泣不成声了。
 
 她心里在盘算：倘若他们真的从——那个古怪吓人的名堂叫什么来着？——验尸里查出点什么，那么这个板着脸站在跟前的男人，兴许就能让她，嗯，麻烦大不一样，说不定天差地别。
 
@@ -4357,11 +4343,11 @@ Ivy felt the wave of kindly feeling, and was reassured.
 
 艾薇感到这股善意涌来，心下安定了。
 
-「往后我可要多孤单哪。」她哀声说。
+“往后我可要多孤单哪。”她哀声说。
 
-「您就没有一位女友能来陪您住些日子吗，莱克斯顿太太？无论如何，您应当去联系您丈夫的律师。我想，莱克斯顿先生保过人寿险吧？」
+“您就没有一位女友能来陪您住些日子吗，莱克斯顿太太？无论如何，您应当去联系您丈夫的律师。我想，莱克斯顿先生保过人寿险吧？”
 
-「没有，杰维斯没有保险。」
+“没有，杰维斯没有保险。”
 
 ===Original===
 
@@ -4377,11 +4363,11 @@ She looked surprised at the question.
 
 这话问得她面露讶色。
 
-「他去年跟他的律师闹翻了。」她凄然又补了一句，「我们唯一真正的至交迈尔斯·拉什沃思，家住在利物浦，可他眼下正在南非。」
+“他去年跟他的律师闹翻了。”她凄然又补了一句，“我们唯一真正的至交迈尔斯·拉什沃思，家住在利物浦，可他眼下正在南非。”
 
-「您是说拉什沃思轮船公司（the Rushworth Line）的老板？」
+“您是说拉什沃思轮船公司（the Rushworth Line）的老板？”
 
-「是的，我丈夫就在他的伦敦办事处做事。我这就打算给拉什沃思先生发电报。觉得自己没有一个可以投靠的人，真是太可怕了。」
+“是的，我丈夫就在他的伦敦办事处做事。我这就打算给拉什沃思先生发电报。觉得自己没有一个可以投靠的人，真是太可怕了。”
 
 ===Original===
 
@@ -4395,13 +4381,13 @@ She turned to the writing-table, and began piling the papers which lay on it to 
 
 ===Chinese===
 
-「我想，格雷托雷克斯医生总该能帮上您的忙吧？」
+“我想，格雷托雷克斯医生总该能帮上您的忙吧？”
 
 这句寻常话，他说得尽量就事论事。饶是如此，他还是迅速瞟了她一眼，也的确察觉这半个问句搅得她心神不宁了。只是搅得她有多深，他永远无从知晓。
 
-她转身对着写字台，动手把台上的文件摞到一边去。随即，她心眼儿前倏地浮起一幅图景：罗杰·格雷托雷克斯那间诊室，那晚的模样——她曾被他的老女佣撞见，就那么一瞬。她又看见了那只立在松木桌上、贴着「**砒霜**」标签的罐子。
+她转身对着写字台，动手把台上的文件摞到一边去。随即，她心眼儿前倏地浮起一幅图景：罗杰·格雷托雷克斯那间诊室，那晚的模样——她曾被他的老女佣撞见，就那么一瞬。她又看见了那只立在松木桌上、贴着“**砒霜**”标签的罐子。
 
-「眼下格雷托雷克斯医生在哪儿，我不大清楚。再说，他忙得要命。」
+“眼下格雷托雷克斯医生在哪儿，我不大清楚。再说，他忙得要命。”
 
 ===Original===
 
@@ -4417,9 +4403,9 @@ True, she had been no more use in the sickroom than an officious, affectionate c
 
 伯威克医生提醒自己，这个可怜的小妇人无疑一直在想法子了断格雷托雷克斯的痴恋。格雷托雷克斯本人那封信便是明证。所以她眼下不叫人来请他，倒也得体。
 
-「我得走了，莱克斯顿太太，今天上午我还有一大堆事要料理。」
+“我得走了，莱克斯顿太太，今天上午我还有一大堆事要料理。”
 
-他把她的手握在自己手里，随即吃了一惊——那只手冰凉冰凉。可怜又可怜的漂亮小人儿！她受的打击，显然比他料想的更重。用她自己那种孩子气的方式，她必定是真喜欢过那个没出息、却并非不讨人喜欢的小伙子的。
+他把她的手握在自己手里，随即吃了一惊——那只手冰凉冰凉。可怜的漂亮小人儿！她受的打击，显然比他料想的更重。用她自己那种孩子气的方式，她必定是真喜欢过那个没出息、却并非不讨人喜欢的小伙子的。
 
 诚然，她在病室里派不上什么用场，充其量不过像个好管闲事、一片热肠的孩子！就在过去这一星期，他还觉得她天天几乎整日外出，心肠冷得出奇。可如今他明白了，她是从前从未沾染过重病的。……
 
@@ -4437,11 +4423,11 @@ She gave his strong hand an affectionate squeeze.
 
 不过，她的哀恸与失落是做不得假的。她那双睫毛长长、紫罗兰色的眼睛四周挂着黑晕；泪痕还斑斑地印在她那玫瑰花瓣色的脸颊上。而且——而且她实在这样可爱，以致这会儿道别的时候，他握着她的手，确实比必要的多留了那么一忽儿。
 
-「尽量多到户外去走走。」他恳切地说，「现在就去肯辛顿花园散散步，一直散到午饭时分。什么都别发愁！我答应您，但凡做得到，我一定替您省去一切麻烦和忧虑。」
+“尽量多到户外去走走。”他恳切地说，“现在就去肯辛顿花园散散步，一直散到午饭时分。什么都别发愁！我答应您，但凡做得到，我一定替您省去一切麻烦和忧虑。”
 
 她亲热地紧握了握他那只有力的手。
 
-「我对您真是感激不尽，医生。您待我这样好、这样好得不得了，我一辈子也忘不了。」
+“我对您真是感激不尽，医生。您待我这样好、这样好得不得了，我一辈子也忘不了。”
 
 ===Original===
 
@@ -4459,9 +4445,9 @@ As the doctor was going quickly through the hall, Nurse Bradfield came out of th
 
 医生正快步穿过门厅时，布拉德菲尔德护士从饭厅里走了出来。
 
-「您要见我，伯威克医生？」
+“您要见我，伯威克医生？”
 
-「我要见你吗？嗯，我想到底用不着麻烦你了，护士。不过且慢。我只想留下你的地址。你今天就要离开这儿了吧？」
+“我要见你吗？嗯，我想到底用不着麻烦你了，护士。不过且慢。我只想留下你的地址。你今天就要离开这儿了吧？”
 
 ===Original===
 
@@ -4477,11 +4463,11 @@ He nearly replied: “The greatest doubt! In fact, I don’t feel I can sign the
 
 布拉德菲尔德护士当真吃了一惊。她原以为医生把她看得很低；而她这方面，也无意再在他手底下当护理。不过，世事难料！她从手提包里取出一张名片，递给了他。
 
-「要作一次验尸。」他猝然说，随即紧紧盯住她。对事情有异，她竟没有起过半点疑心吗？
+“要作一次验尸。”他猝然说，随即紧紧盯住她。对事情有异，她竟没有起过半点疑心吗？
 
-她那显而易见的错愕，没等她开口便已回答了他未曾出口的疑问；随后她才用惊讶的语气说：「医生，您自己对莱克斯顿先生的死因，也有怀疑吗？」
+她那显而易见的错愕，没等她开口便已回答了他未曾出口的疑问；随后她才用惊讶的语气说：“医生，您自己对莱克斯顿先生的死因，也有怀疑吗？”
 
-他险些答出口：「怀疑极了！说实话，我觉得这张死亡证明我签不了。」
+他险些答出口：“怀疑极了！说实话，我觉得这张死亡证明我签不了。”
 
 ===Original===
 
@@ -4499,9 +4485,9 @@ And then it was her turn to astonish him.
 
 接着，反倒轮到她让他吃惊了。
 
-「但愿莱克斯顿太太别为这个破费太多。」她低声道，「别看这套公寓这么漂亮、她的衣裳那么讲究，我怕他们穷得很呢。说实在的，莱克斯顿先生这最后两天神志昏沉，翻来覆去说了许多钱的事，好像很怪自己。可要叫我说，挥霍的正是她！」
+“但愿莱克斯顿太太别为这个破费太多。”她低声道，“别看这套公寓这么漂亮、她的衣裳那么讲究，我怕他们穷得很呢。说实在的，莱克斯顿先生这最后两天神志昏沉，翻来覆去说了许多钱的事，好像很怪自己。可要叫我说，挥霍的正是她！”
 
-「挥霍？」医生诧异道，「莱克斯顿太太挥霍吗？我还当她的趣味挺简朴呢。」
+“挥霍？”医生诧异道，“莱克斯顿太太挥霍吗？我还当她的趣味挺简朴呢。”
 
 ===Original===
 
@@ -4513,14 +4499,11 @@ Then aloud she said: “Mrs. Lexton spends a great deal of money over her cloth
 
 ===Chinese===
 
-布拉德菲尔德护士暗自一笑。「一碰到漂亮脸蛋儿，男人就软了。」她宽厚地提醒自己。
+布拉德菲尔德护士暗自一笑。“一碰到漂亮脸蛋儿，男人就软了。”她宽厚地提醒自己。
 
-随后她出声说道：「莱克斯顿太太在衣裳上花的钱可不少——我知道她还欠着好一笔债呢。前天这儿来过一个男人，说不拿到钱就不走。可到头来他还是只好走了，因为她直到半夜才回家。我们只好指望莱克斯顿先生保险保得足了。」
+随后她出声说道：“莱克斯顿太太在衣裳上花的钱可不少——我知道她还欠着好一笔债呢。前天这儿来过一个男人，说不拿到钱就不走。可到头来他还是只好走了，因为她直到半夜才回家。我们只好指望莱克斯顿先生保险保得足了。”
 
-「他压根儿没保险。」医生简短地说，「我问过莱克斯顿太太了，倘若保过险，她本该立刻通知保险公司的。」
-
----
-
+“他压根儿没保险。”医生简短地说，“我问过莱克斯顿太太了，倘若保过险，她本该立刻通知保险公司的。”
 ===Original===
 
 For the first time in his professional life Dr. Berwick went home in what he himself described as “the middle of his round.”
@@ -4533,13 +4516,13 @@ Mrs. Berwick saw the motor draw up outside their little house, and running out 
 
 ===Chinese===
 
-行医生涯里头一遭，伯威克医生在照他自己说法「巡诊中途」的当口回了家。
+行医生涯里头一遭，伯威克医生在照他自己说法“巡诊中途”的当口回了家。
 
 伯威克太太瞧见汽车在他们那所小宅子外停了下来，便奔进门厅，拉开了前门。
 
-「亲爱的！」她喊道，「你落什么东西了吗？」
+“亲爱的！”她喊道，“你落什么东西了吗？”
 
-「没有，杰妮，我什么都没落。可我得安排一次验尸，所以我想还是回趟家好，省得去电话亭里打。」
+“没有，杰妮，我什么都没落。可我得安排一次验尸，所以我想还是回趟家好，省得去电话亭里打。”
 
 ===Original===
 
@@ -4555,11 +4538,11 @@ She saw that he was excited and disturbed, and, being a wise woman, she asked hi
 
 她看得出他心里激动、烦乱；她是个明白人，便一句也没问。他没有径直去打电话，而是拐进了他们的起居室，随手带上了门——对此她并不意外。
 
-「杰妮？」他缓缓地说，「你知道那个可怜的家伙莱克斯顿昨夜死了吗？莱克斯顿太太呢，照旧在外面。她回到家，发现他已经死了。」
+“杰妮？”他缓缓地说，“你知道那个可怜的家伙莱克斯顿昨夜死了吗？莱克斯顿太太呢，照旧在外面。她回到家，发现他已经死了。”
 
-「多可怕呀！」
+“多可怕呀！”
 
-「早上他好像见好了——好多了。随后罗杰·格雷托雷克斯来了，单独陪他坐了一阵子——至少我是从护士那儿听来的。」
+“早上他好像见好了——好多了。随后罗杰·格雷托雷克斯来了，单独陪他坐了一阵子——至少我是从护士那儿听来的。”
 
 ===Original===
 
@@ -4575,9 +4558,9 @@ She waited a moment, and her voice sank almost to a whisper.
 
 夫妻之间继而是长长一段意味深长的沉默。随即，伯威克太太脸上掠过一阵骇然的惊惶。
 
-「你是说，你疑心——？」她的嗓音里透着无穷的恐怖。
+“你是说，你疑心——？”她的嗓音里透着无穷的恐怖。
 
-「我什么也不疑心。」他厉声答道，「我也决计不要你往我嘴里塞话，甚至往我心里塞念头。反正要验尸了，不管怎样，我们很快就会知道一部分真相。」
+“我什么也不疑心。”他厉声答道，“我也决计不要你往我嘴里塞话，甚至往我心里塞念头。反正要验尸了，不管怎样，我们很快就会知道一部分真相。”
 
 她等了片刻，声音低得几乎成了耳语。
 
@@ -4593,13 +4576,13 @@ She waited a moment, and her voice sank almost to a whisper.
 
 ===Chinese===
 
-「那么，是莱克斯顿太太同意验尸的？」
+“那么，是莱克斯顿太太同意验尸的？”
 
-「没有征求过她的同意。」他生硬地说，「不过有一件事我可以告诉你，杰妮。倘若有人做了手脚，那里面也没有她的份。这一点我已经彻底查明白了。」
+“没有征求过她的同意。”他生硬地说，“不过有一件事我可以告诉你，杰妮。倘若有人做了手脚，那里面也没有她的份。这一点我已经彻底查明白了。”
 
-「可罗杰·格雷托雷克斯呢？一个医生？多可怕呀！」
+“可罗杰·格雷托雷克斯呢？一个医生？多可怕呀！”
 
-「我知道。」他喃喃道，「不过，杰妮？」
+“我知道。”他喃喃道，“不过，杰妮？”
 
 ===Original===
 
@@ -4613,11 +4596,11 @@ Indeed, she, Janey Berwick herself, felt strongly prejudiced against Roger Greto
 
 ===Chinese===
 
-「嗯，亲爱的？」
+“嗯，亲爱的？”
 
-「我想，我这半截子疑心成真的机会，是一比九十九。又是他放肆给我的病人开方子，又是他那封古怪的情书——唉，我对这家伙存了偏见。」
+“我想，我这半截子疑心成真的机会，是一比九十九。又是他放肆给我的病人开方子，又是他那封古怪的情书——唉，我对这家伙存了偏见。”
 
-「这我一点也不奇怪。」她低声说。
+“这我一点也不奇怪。”她低声说。
 
 确实，她，杰妮·伯威克自己，也对罗杰·格雷托雷克斯怀着强烈的偏见。
 
@@ -4655,7 +4638,7 @@ True, his mother was far too clever, too devoted to him, her only child, not to 
 
 他视若珍宝的爱人自由了——只等挨过一段合乎体统的时日，便能当着世人的面，成为他敬爱的、名正言顺的妻子！他感谢上帝，从未让母亲知晓他们往日关系的真相。他再度感谢上帝：婆媳二人唯一的一次见面，还是在早年间——那时他和艾薇不过是朋友，至少他自己当时以为，两人会永远止乎此。
 
-诚然，他母亲太聪明，也太疼他这个独子，即便在那时也不会猜不到他爱上了艾薇。她甚至壮着胆子提点过他一句，说同一个有夫之妇过从太密自有危险。而他当时怨愤得很。他记得她的话，也记得自己的回答：「您错了，母亲。艾薇·莱克斯顿是我平生所知最好、最纯洁的女人！」
+诚然，他母亲太聪明，也太疼他这个独子，即便在那时也不会猜不到他爱上了艾薇。她甚至壮着胆子提点过他一句，说同一个有夫之妇过从太密自有危险。而他当时怨愤得很。他记得她的话，也记得自己的回答：“您错了，母亲。艾薇·莱克斯顿是我平生所知最好、最纯洁的女人！”
 
 ===Original===
 
@@ -4711,11 +4694,11 @@ She had not called him “darling” once, since her return to London, and that 
 
 就在他转身朝门口走去时，电话铃响了。他心头一阵烦躁，拿起了听筒。
 
-「喂？」他不耐烦地应了一声。
+“喂？”他不耐烦地应了一声。
 
-随即，一阵强烈的喜悦贯穿全身——那个用颤抖的声调问「是你吗，亲爱的？」的声音，正是艾薇·莱克斯顿的声音。
+随即，一阵强烈的喜悦贯穿全身——那个用颤抖的声调问“是你吗，亲爱的？”的声音，正是艾薇·莱克斯顿的声音。
 
-自打她回到伦敦，一次也没叫过他「亲爱的」——尽管他知道，这爱称她常挂在嘴边，连女友们的爱犬她也这么叫。
+自打她回到伦敦，一次也没叫过他“亲爱的”——尽管他知道，这爱称她常挂在嘴边，连女友们的爱犬她也这么叫。
 
 ===Original===
 
@@ -4731,15 +4714,15 @@ He did not count Mrs. Huntley, the old woman who lived a door or two off, and w
 
 ===Chinese===
 
-「当然是我。」他柔声答道，「你好吗，最亲爱的？不那么累了，也不那么——」他硬逼着自己补出那个词——「难过了？」
+“当然是我。”他柔声答道，“你好吗，最亲爱的？不那么累了，也不那么——”他硬逼着自己补出那个词——“难过了？”
 
 接着他又听见了她的声音；可这一次，那声音里满是某种冷冰冰的急迫。
 
-「我有件要紧得不得了的事要对你说——屋里就你一个人吗？」
+“我有件要紧得不得了的事要对你说——屋里就你一个人吗？”
 
-「就我一个人。」他宽慰地回了一声。
+“就我一个人。”他宽慰地回了一声。
 
-他没有把亨特利太太算在内——那老太太住在隔一两个门的地方，替他「打杂」料理家务，在他眼里算不得什么人。
+他没有把亨特利太太算在内——那老太太住在隔一两个门的地方，替他“打杂”料理家务，在他眼里算不得什么人。
 
 ===Original===
 
@@ -4755,15 +4738,15 @@ There followed a long pause, and Gretorex suddenly felt filled with an unreasoni
 
 ===Chinese===
 
-「请别说出我的名字，我也不说你的。电话有时候会叫人窃听，我好怕——好害怕。」传来的是压得低低的话语。
+“请别说出我的名字，我也不说你的。电话有时候会叫人窃听，我好怕——好害怕。”传来的是压得低低的话语。
 
 接着是长长的静默，格雷托雷克斯骤然被一种莫可名状的尖锐忧惧攫住。艾薇那颤抖的声调里，有一样他从未听到过的东西——一丝骇人的惧意。
 
-「你在听吗？」那令他爱恋的声音终于又响起，此刻近得吓人。
+“你在听吗？”那令他爱恋的声音终于又响起，此刻近得吓人。
 
-「我听得清清楚楚。」
+“我听得清清楚楚。”
 
-「出了一件可怕透顶的事！我不知道怎么说出口。这事太——太蹊跷了。你怎么也猜不到是什么！」
+“出了一件可怕透顶的事！我不知道怎么说出口。这事太——太蹊跷了。你怎么也猜不到是什么！”
 
 ===Original===
 
@@ -4783,15 +4766,15 @@ Again there followed a long unnatural pause. Then, at last, Ivy Lexton breathed 
 
 他竭力按捺住自己的焦灼、悬念和急躁。
 
-「到底出了什么事？」他平静地问。
+“到底出了什么事？”他平静地问。
 
 又是一阵长长的、反常的沉默。末了，艾薇·莱克斯顿才吐出那几句话：
 
-「医生们昨天查出来了，可怜的——你知道我说的是谁——死得并不是他们所谓的那种自然死亡。」
+“医生们昨天查出来了，可怜的——你知道我说的是谁——死得并不是他们所谓的那种自然死亡。”
 
-「不是自然死亡？」他愕然重复道，「你这是什么意思，亲爱的？」
+“不是自然死亡？”他愕然重复道，“你这是什么意思，亲爱的？”
 
-「他们说他死于某种毒药。」
+“他们说他死于某种毒药。”
 
 ===Original===
 
@@ -4807,15 +4790,15 @@ Gretorex felt not only exceedingly surprised, but inexpressibly shocked as well.
 
 ===Chinese===
 
-「毒药！你是说他自寻短见了？」他难以置信地问。
+“毒药！你是说他自寻短见了？”他难以置信地问。
 
-「哦，不，他们不这么认为。」
+“哦，不，他们不这么认为。”
 
-随后她用大大松了口气似的声调补了一句：「不过我想，他倒也可能是自己寻了短见。」
+随后她用大大松了口气似的声调补了一句：“不过我想，他倒也可能是自己寻了短见。”
 
 格雷托雷克斯不仅万分诧异，更感到难以言表的震惊。
 
-「我很不愿意相信这种事。」他终于说道。
+“我很不愿意相信这种事。”他终于说道。
 
 ===Original===
 
@@ -4831,15 +4814,15 @@ Gretorex felt not only exceedingly surprised, but inexpressibly shocked as well.
 
 ===Chinese===
 
-「我真正要告诉你的是，今天上午有个可怕的男人来见过我。他走了才半个钟头左右。我不敢从自己的——」她顿了顿，才吐出「家里」二字。「我这是在公用电话亭（call office）打的电话。」
+“我真正要告诉你的是，今天上午有个可怕的男人来见过我。他走了才半个钟头左右。我不敢从自己的——”她顿了顿，才吐出“家里”二字。“我这是在公用电话亭（call office）打的电话。”
 
-「那人说了什么？他是什么人？」他问。
+“那人说了什么？他是什么人？”他问。
 
-「他是同警方打交道的人，他说一吃过东西就要来见你。我说你午饭通常都去俱乐部吃，三点之前回不来。」
+“他是同警方打交道的人，他说一吃过东西就要来见你。我说你午饭通常都去俱乐部吃，三点之前回不来。”
 
-「他为什么要见我？」格雷托雷克斯纳闷地说。
+“他为什么要见我？”格雷托雷克斯纳闷地说。
 
-「他好像知道你好多事。好多——」她的声音沉了下去，「关于*我们俩*的事。他问了我好些古怪的问题，亲爱的。我当然告诉他——我告诉他，」她的声音发起颤来，「说你只不过是我的一位要好朋友，还有——你知道是谁的朋友吧？」
+“他好像知道你好多事。好多——”她的声音沉了下去，“关于*我们俩*的事。他问了我好些古怪的问题，亲爱的。我当然告诉他——我告诉他，”她的声音发起颤来，“说你只不过是我的一位要好朋友，还有——你知道是谁的朋友吧？”
 
 ===Original===
 
@@ -4855,15 +4838,15 @@ He tried to make his voice sound confident and reassuring.
 
 ===Chinese===
 
-「我确实是。我向来是——」
+“我确实是。我向来是——”
 
 可罗杰·格雷托雷克斯不是傻子；这最后几分钟里，一种可怕的惊惶与不祥的预感，早已漫过了他的整个身心。
 
-「原原本本告诉我，那人问了些什么，你又怎么答的，我的小宝贝？」
+“原原本本告诉我，那人问了些什么，你又怎么答的，我的小宝贝？”
 
 他竭力让自己的嗓音听上去笃定，能宽慰人。
 
-「电话里没法把一切都告诉你，那说来话就长了。其实他倒不怎么讨人嫌。到后来我们简直成了好朋友。可他说，查明真相是他的职责，因为那个可恶的男人——你知道我指的是谁吧？」
+“电话里没法把一切都告诉你，那说来话就长了。其实他倒不怎么讨人嫌。到后来我们简直成了好朋友。可他说，查明真相是他的职责，因为那个可恶的男人——你知道我指的是谁吧？”
 
 ===Original===
 
@@ -4881,17 +4864,17 @@ And then she breathed the one name that she did breathe during that strange, to 
 
 ===Chinese===
 
-「不知道，」他相当生硬地回道，「我根本不知道你指谁！你就不能说明白些吗，亲爱的？总不会有人在线上偷听。」
+“不知道，”他相当生硬地回道，“我根本不知道你指谁！你就不能说明白些吗，亲爱的？总不会有人在线上偷听。”
 
 随后，她轻轻吐出了一个名字——在那场古怪的、在格雷托雷克斯听来可怖而不祥的电话里，她唯一吐出的一个名字。
 
-「我当然是指伯威克医生。我想，是他对他们讲了你的事。」
+“我当然是指伯威克医生。我想，是他对他们讲了你的事。”
 
-「你说的『他们』是谁？」
+“你说的‘他们’是谁？”
 
-「苏格兰场（Scotland Yard）的人。」
+“苏格兰场的人。”
 
-「可伯威克医生能对别人讲出我什么来？」
+“可伯威克医生能对别人讲出我什么来？”
 
 ===Original===
 
@@ -4907,13 +4890,13 @@ He felt a thrill of relief when she said, in a more natural tone:
 
 ===Chinese===
 
-「说你从前常到公寓来——说我们是朋友。」
+“说你从前常到公寓来——说我们是朋友。”
 
 随后，她用一种几乎听不见的恳求声低语道：
 
-「你不会出卖我的，对吧，亲爱的？你永远不会让任何人知道那件——」
+“你不会出卖我的，对吧，亲爱的？你永远不会让任何人知道那件——”
 
-他打断她，扬声道：「没什么可出卖的！你我不过是朋友——仅此而已。」
+他打断她，扬声道：“没什么可出卖的！你我不过是朋友——仅此而已。”
 
 待她用比较自然的口吻说出下面的话时，他感到一阵宽慰：
 
@@ -4931,15 +4914,15 @@ He felt a thrill of relief when she said, in a more natural tone:
 
 ===Chinese===
 
-「我正是这么说的。我是说，我就是这么告诉那个从苏格兰场来的人的。我想他最后确实信了我的话，可是——」
+“我正是这么说的。我是说，我就是这么告诉那个从苏格兰场来的人的。我想他最后确实信了我的话，可是——”
 
-「可是什么？」格雷托雷克斯焦急地问，「怎么了，亲爱的？」
+“可是什么？”格雷托雷克斯焦急地问，“怎么了，亲爱的？”
 
-「我傻乎乎地漏了口风，说你多少有些喜欢过我，有那么几分意思。」
+“我傻乎乎地漏了口风，说你多少有些喜欢过我，有那么几分意思。”
 
-「你这么说我很难过。恐怕这是个失着。我是说——」
+“你这么说我很难过。恐怕这是个失着。我是说——”
 
-「我知道你想说什么！话一出口我就明白自己铸成了大错！可他那口气，仿佛本来就知道好多，至少也知道一部分。」
+“我知道你想说什么！话一出口我就明白自己铸成了大错！可他那口气，仿佛本来就知道好多，至少也知道一部分。”
 
 ===Original===
 
@@ -4957,17 +4940,17 @@ Gretorex felt as if he were living through a hideous nightmare. What could, what
 
 ===Chinese===
 
-他耐着性子问：「哪一部分？」
+他耐着性子问：“哪一部分？”
 
-「就是说，纵然我无心于你，你却一直非常喜欢我。」
+“就是说，纵然我无心于你，你却一直非常喜欢我。”
 
-「我不明白，你我之间的私事，除了我们自己还与什么人相干。」他狠狠地说。
+“我不明白，你我之间的私事，除了我们自己还与什么人相干。”他狠狠地说。
 
-她绝望地答道：「我也不明白。可事情已经这样了！我知道他会在你面前议论我。」
+她绝望地答道：“我也不明白。可事情已经这样了！我知道他会在你面前议论我。”
 
 格雷托雷克斯只觉得自己正陷在一场狰狞的梦魇里。艾薇方才说过的、此刻正在说的这一切，能是什么意思？究竟是什么意思？
 
-「挂电话之前，我还有件事必须告诉你，提醒你。那人竟然问我，亲爱的，问我去没去见过你——我是说单独去。我当然说没有，说我从未单独去见过你。我为什么要去呢？不过我确实跟他提了那回我同罗丝·阿伦德尔一起去喝茶、奇切斯特上尉（Captain Chichester）也来了的事。苏格兰场那人准会问你这个——至少我怕是这样。」
+“挂电话之前，我还有件事必须告诉你，提醒你。那人竟然问我，亲爱的，问我去没去见过你——我是说单独去。我当然说没有，说我从未单独去见过你。我为什么要去呢？不过我确实跟他提了那回我同罗丝·阿伦德尔一起去喝茶、奇切斯特上尉（Captain Chichester）也来了的事。苏格兰场那人准会问你这个——至少我怕是这样。”
 
 ===Original===
 
@@ -4983,15 +4966,15 @@ Then, in a low tone, she uttered the words, “He’ll certainly ask you whether
 
 ===Chinese===
 
-「问我那次茶会？他为什么要问？」
+“问我那次茶会？他为什么要问？”
 
-「不，不是，」她尖声叫道。
+“不，不是，”她尖声叫道。
 
-随后她压低嗓音说：「他肯定会问你，我到底有没有单独去费里街见过你。你还不明白吗？」
+随后她压低嗓音说：“他肯定会问你，我到底有没有单独去费里街见过你。你还不明白吗？”
 
-「你的话我听见了。可我们认识的人谁都知道，我们是要好的朋友。这里面毫无秘密可言。」
+“你的话我听见了。可我们认识的人谁都知道，我们是要好的朋友。这里面毫无秘密可言。”
 
-「我也是这么说的。我还说，你那么喜欢——你知道的那位，而他也那么喜欢你。」
+“我也是这么说的。我还说，你那么喜欢——你知道的那位，而他也那么喜欢你。”
 
 ===Original===
 
@@ -5009,13 +4992,13 @@ She cried hysterically, “It’s a spiteful, cruel man! It’s Dr. Berwick﻿�
 
 这话格雷托雷克斯没有接茬。从某种意义上说，可怜的杰维斯·莱克斯顿确实变得相当喜欢他，而事实如此，也正让他感到痛苦而羞愧。
 
-「原谅我让你烦心了，亲爱的——」
+“原谅我让你烦心了，亲爱的——”
 
 她说出这句可怜巴巴的话时，语气里有种东西——连对他自己，他都不肯用出那两个字——卑屈，甚至是低声下气。
 
-他立刻答道：「你永远不会让我烦心，我亲爱的！我总不免觉得，这一切背后藏着你哪个古怪刁毒的冤家，哪个狠毒的女人？」
+他立刻答道：“你永远不会让我烦心，我亲爱的！我总不免觉得，这一切背后藏着你哪个古怪刁毒的冤家，哪个狠毒的女人？”
 
-她歇斯底里地叫道：「是个歹毒、狠心的男人！是伯威克医生——我知道就是他！」
+她歇斯底里地叫道：“是个歹毒、狠心的男人！是伯威克医生——我知道就是他！”
 
 ===Original===
 
@@ -5031,15 +5014,15 @@ She was so long in answering his question that, for a moment, he thought they ha
 
 ===Chinese===
 
-「可你为什么这么想呢，亲爱的？」
+“可你为什么这么想呢，亲爱的？”
 
-格雷托雷克斯等了片刻，然后近乎耳语地问：「他喜欢你吗？他向你求过爱吗？」
+格雷托雷克斯等了片刻，然后近乎耳语地问：“他喜欢你吗？他向你求过爱吗？”
 
-她迟迟不答，有一会儿工夫，他都以为线路断了。随后他听到那声闷闷的回答：「说不上，不过他当然喜欢过我。可是——可是他恨你！这个我确实知道。」
+她迟迟不答，有一会儿工夫，他都以为线路断了。随后他听到那声闷闷的回答：“说不上，不过他当然喜欢过我。可是——可是他恨你！这个我确实知道。”
 
-「我明白了。」而且他自认为的确明白了。
+“我明白了。”而且他自认为的确明白了。
 
-「伯威克医生不肯签一种什么证明书——护士说，人死了，医生总得签那么一张的，」她继续道，「你明白我的意思吧？」
+“伯威克医生不肯签一种什么证明书——护士说，人死了，医生总得签那么一张的，”她继续道，“你明白我的意思吧？”
 
 ===Original===
 
@@ -5055,15 +5038,15 @@ Again she waited a while then he heard her whispered, agitated, half-question:
 
 ===Chinese===
 
-「明白。」
+“明白。”
 
-「所以才做了那种叫验尸的检查，查出我可怜的心肝是——」她的声音颤了颤。
+“所以才做了那种叫验尸的检查，查出我可怜的心肝是——”她的声音颤了颤。
 
-直到此刻，听见艾薇管杰维斯叫「我可怜的心肝」，对格雷托雷克斯来说，仍像照着眉心挨了一记重击。
+直到此刻，听见艾薇管杰维斯叫“我可怜的心肝”，对格雷托雷克斯来说，仍像照着眉心挨了一记重击。
 
 她又停了片刻，随后他听见她那句低低的、心神不宁的半是问话：
 
-「我实在想知道那人会对你说些什么？我心里紧张得要命。」
+“我实在想知道那人会对你说些什么？我心里紧张得要命。”
 
 ===Original===
 
@@ -5079,15 +5062,15 @@ Then, with a painful feeling of self-rebuke and fear, he hastened to reassure he
 
 ===Chinese===
 
-他不耐烦地说：「我想他说不了什么。不过，但凡能为一桩离奇的死亡照亮一星半点的人，警方照例都要一一寻访。」
+他不耐烦地说：“我想他说不了什么。不过，但凡能为一桩离奇的死亡照亮一星半点的人，警方照例都要一一寻访。”
 
-「你会千万、千万小心的吧？」
+“你会千万、千万小心的吧？”
 
 一时之间，他竟想不明白她这话的意思。
 
-随即，带着一种痛切的自责与忧惧，他赶紧宽慰她：「我当然会小心！倒不是说真有什么要小心的。」
+随即，带着一种痛切的自责与忧惧，他赶紧宽慰她：“我当然会小心！倒不是说真有什么要小心的。”
 
-「我现在得回家了。」说着，他听见她给他飞了个吻。
+“我现在得回家了。”说着，他听见她给他飞了个吻。
 
 ===Original===
 
@@ -5133,13 +5116,13 @@ Taking a two-shilling piece out of his pocket, he handed it to her: “Will you 
 
 蓦地，他听见外面过道里传来扫帚的声响。
 
-他打开房门。「能进来待一会儿吗，亨特利太太？」
+他打开房门。“能进来待一会儿吗，亨特利太太？”
 
 老太太拖着脚步进了屋，他定定地望着她。
 
-「我今天累得很——累得不想出门了。」
+“我今天累得很——累得不想出门了。”
 
-他从口袋里摸出一枚两先令的硬币递给她：「能给我买点儿压制牛肉（pressed beef）或者火腿来吗？家里想必还有黄油面包吧？真不好意思麻烦您，我知道您急着回家。」
+他从口袋里摸出一枚两先令的硬币递给她：“能给我买点儿压制牛肉（pressed beef）或者火腿来吗？家里想必还有黄油面包吧？真不好意思麻烦您，我知道您急着回家。”
 
 ===Original===
 
@@ -5155,15 +5138,15 @@ He moved a little nearer to the old woman.
 
 ===Chinese===
 
-亨特利太太带着几分凄然的笑说：「为您，比这多得多的事我都肯做，大夫！嗐，为您什么麻烦我都不怕。」
+亨特利太太带着几分凄然的笑说：“为您，比这多得多的事我都肯做，大夫！嗐，为您什么麻烦我都不怕。”
 
-「亨特利太太？」
+“亨特利太太？”
 
 他朝老太太挪近了些。
 
-「您刚才说，为了我您什么麻烦都不怕——」
+“您刚才说，为了我您什么麻烦都不怕——”
 
-「是啊，我说到做到！我永远忘不了您对我那苦命的闺女有多好。嗐，多亏了您，她才走得安稳。这话我活多久就记多久，一辈子忘不了。」
+“是啊，我说到做到！我永远忘不了您对我那苦命的闺女有多好。嗐，多亏了您，她才走得安稳。这话我活多久就记多久，一辈子忘不了。”
 
 ===Original===
 
@@ -5181,15 +5164,15 @@ He waited a moment, feeling acutely uncomfortable at having to ask the old woman
 
 ===Chinese===
 
-「时候到了，您可以为我做一件事——一件顶要紧的事了。」他说着，心里却拿不准这一步是智是愚。
+“时候到了，您可以为我做一件事——一件顶要紧的事了。”他说着，心里却拿不准这一步是智是愚。
 
-「我能吗，先生？您只管吩咐是什么事。什么麻烦我都不在乎。」
+“我能吗，先生？您只管吩咐是什么事。什么麻烦我都不在乎。”
 
-「我把您，」他缓缓地说，「看作一个不同凡俗的人，也是一个极其可靠的人，亨特利太太。」
+“我把您，”他缓缓地说，“看作一个不同凡俗的人，也是一个极其可靠的人，亨特利太太。”
 
 听了这番善意奉承的话，她高兴得涨红了脸；格雷托雷克斯尽管满腹心事，一颗心也不由得向她倾了过去。
 
-「我要您做的只有一件事，」他接着说，「就是替我把嘴闭严。往后说不定会有人问，我搬来这儿住以后都接待过些什么样的访客。人家兴许还会问，有没有哪位太太小姐来看过我——」
+“我要您做的只有一件事，”他接着说，“就是替我把嘴闭严。往后说不定会有人问，我搬来这儿住以后都接待过些什么样的访客。人家兴许还会问，有没有哪位太太小姐来看过我——”
 
 他顿了顿，为不得不求这老太太替自己撒谎而感到万分难堪。
 
@@ -5207,13 +5190,13 @@ He took her withered, work-worn hand in his.
 
 ===Chinese===
 
-「要是人家问起，您就这么答：从不曾有朋友不经预约就来看我；还有，就您所知，您唯一一次在这儿见到哪位太太小姐，是前些时候我办茶会的那一回。您若这样回答，就是帮了我一个大忙，亨特利太太。我说得够清楚了吗？」
+“要是人家问起，您就这么答：从不曾有朋友不经预约就来看我；还有，就您所知，您唯一一次在这儿见到哪位太太小姐，是前些时候我办茶会的那一回。您若这样回答，就是帮了我一个大忙，亨特利太太。我说得够清楚了吗？”
 
-「清楚了，先生，够清楚的了。」
+“清楚了，先生，够清楚的了。”
 
-「您答应我了？」
+“您答应我了？”
 
-「答应了，先生，我向您保证。」
+“答应了，先生，我向您保证。”
 
 他把她那只枯瘦的、劳作磨损的手握进了自己手里。
 
@@ -5233,20 +5216,17 @@ Those who are called “the poor” are seldom deceived in a man’s or a woman�
 
 ===Chinese===
 
-「我非常感激您。这件事对我的干系之重，也许远不是您所能知道的。」
+“我非常感激您。这件事对我的干系之重，也许远不是您所能知道的。”
 
-「我这就去给您买午饭的东西，先生。」
+“我这就去给您买午饭的东西，先生。”
 
 她随手带上了门。片刻之后，望着她的身影从窗前经过，一股滚烫的屈辱潮水劈头盖顶地涌来，几乎将他吞没。他从她脸上的神情看出来：凡是可知的一切，她全知道了。
 
-至于亨特利太太，她认定格雷托雷克斯医生就要在一桩离婚案里以「共同被告」（corespondent）的身份出场了——她明知他手头远说不上宽裕，可在她那垂死的闺女身上，他费的心血和钱财从来不曾吝惜过。
+至于亨特利太太，她认定格雷托雷克斯医生就要在一桩离婚案里以“共同被告”（corespondent）的身份出场了——她明知他手头远说不上宽裕，可在她那垂死的闺女身上，他费的心血和钱财从来不曾吝惜过。
 
 嗐，只要帮得上他，她什么都肯做。为他撒谎？那还用说，她当然肯！疼一个人，若不肯为他出力，那份疼又算得什么疼？这便是亨特利太太朴素的人生哲学。她爱得真切，恨得也真切。她以她自己的方式爱着格雷托雷克斯，却恨透了艾薇·莱克斯顿。
 
-那些被称作「穷人」的人，在判断一个男人或女人的真实本性与人品时，很少看走眼。他们贴着生活的硬实底子过活，出不了多少岔子。渣滓与真金有什么分别，无需试金石来教他们。
-
----
-
+那些被称作“穷人”的人，在判断一个男人或女人的真实本性与人品时，很少看走眼。他们贴着生活的硬实底子过活，出不了多少岔子。渣滓与真金有什么分别，无需试金石来教他们。
 ===Original===
 
 About three o’clock the telephone bell rang again.
@@ -5261,11 +5241,11 @@ Gretorex hoped for a moment to hear Ivy’s voice again, but it was a man who as
 
 三点钟左右，电话铃又响了。
 
-格雷托雷克斯一时间指望再听到艾薇的声音，可发问的却是个男人：「请问我能同罗杰·格雷托雷克斯医生通话吗？」
+格雷托雷克斯一时间指望再听到艾薇的声音，可发问的却是个男人：“请问我能同罗杰·格雷托雷克斯医生通话吗？”
 
-「我就是罗杰·格雷托雷克斯。」
+“我就是罗杰·格雷托雷克斯。”
 
-「我有件公事要同您商谈，格雷托雷克斯医生；您既然在家，我打电话来问问，眼下是否可以登门。」
+“我有件公事要同您商谈，格雷托雷克斯医生；您既然在家，我打电话来问问，眼下是否可以登门。”
 
 ===Original===
 
@@ -5279,9 +5259,9 @@ His mother had managed to keep one conservatory going, and though he had given a
 
 ===Chinese===
 
-「请务必过来。不过可否请教尊姓大名？还有，可否见告您的来意？」他回道。
+“请务必过来。不过可否请教尊姓大名？还有，可否见告您的来意？”他回道。
 
-「我叫奥平顿（Orpington）。至于来意，说起来话长。不过几分钟后我就到您那儿了。」
+“我叫奥平顿（Orpington）。至于来意，说起来话长。不过几分钟后我就到您那儿了。”
 
 格雷托雷克斯木然动手整理起诊室来。他有生以来第一次感到骇人的恐惧，却不知恐惧的是什么；而这一点，反倒让他对行将到来的盘问愈发胆寒，愈发悬心。
 
@@ -5340,9 +5320,6 @@ Long experience had convinced Inspector Orpington that there are only two outsta
 然而，最叫天平彻底倒向艾薇全然无辜一边的，是这样一个事实：杰维斯·莱克斯顿生前并未投保寿险，而随着丈夫的死去，这位可怜的、娇俏的小妇人显然连唯一的生活来源也一并消失了。
 
 长期的阅历使奥平顿探长确信：暗中杀人，动机不出两个——钱财，与唤作爱情的情欲。他把这故事里里外外掂量一遍，便觉得一目了然：保全丈夫的性命，于艾薇·莱克斯顿的利益攸关至大；而这个年轻人罗杰·格雷托雷克斯，却无疑怀有谋害他性命的强烈动机。今天上午，莱克斯顿太太经过长时间的盘问与反盘问，已经招认——虽说不无勉强——罗杰·格雷托雷克斯不仅狂热地爱着她，还不止一次纠缠不休，向她献过她并不领情的殷勤。
-
----
-
 ===Original===
 
 Everyone interested in the detection of crime is aware that persons arrested on a charge of murder are always solemnly warned that anything said by them may be used in evidence against them. But probably few people know that the giving of any such warning is left to the discretion of the C.I.D. men who are engaged in those preliminary inquiries which, in the majority of cases, do end by bringing a murderer to justice. Certain rules are laid down for their guidance; but even so a great deal is left to the ordering of their own consciences, to what each individual considers it fair or unfair to ask of one who may be actually suspected of having committed the crime under investigation.
@@ -5369,7 +5346,7 @@ What a fine young chap! And what a haughty, sombre, defiant countenance!
 
 ===Chinese===
 
-他带着手下的警士，缓步走在这条此刻空无一人、密不透风的小街上。同那条宽阔的林荫大道相比，真是天壤之别——那座名叫肯特公爵大厦的漂亮公寓楼，便矗立在大道旁。今天上午，他在那间背阴的客厅里同一位妇人周旋了一个多钟头，那里的一切不仅透着舒适，更透着富足与奢华；要说这样一位妇人，竟同一个住在费里街的男人过从甚密，实在叫人难以相信。
+他带着手下的警佐，缓步走在这条此刻空无一人、密不透风的小街上。同那条宽阔的林荫大道相比，真是天壤之别——那座名叫肯特公爵大厦的漂亮公寓楼，便矗立在大道旁。今天上午，他在那间背阴的客厅里同一位妇人周旋了一个多钟头，那里的一切不仅透着舒适，更透着富足与奢华；要说这样一位妇人，竟同一个住在费里街的男人过从甚密，实在叫人难以相信。
 
 他还没来得及按铃，这座两层小宅那扇狭窄的前门便开了，他要找的那个人站在了他面前——他并且确信，此人终将被定罪，罪名是文明人类所知的最阴森、最残忍的一种谋杀。
 
@@ -5505,11 +5482,11 @@ Orpington got up and looked out of the window until he saw his sergeant in the s
 
 ===Chinese===
 
-奥平顿探长朝他带来的警士递了个几乎察觉不出的眼色，那人立刻悄悄退出了房间。
+奥平顿探长朝他带来的警佐递了个几乎察觉不出的眼色，那人立刻悄悄退出了房间。
 
-奥平顿站起身，望着窗外，直到瞧见他的警士已到了街上。他这才回过头来，对格雷托雷克斯说：
+奥平顿站起身，望着窗外，直到瞧见他的警佐已到了街上。他这才回过头来，对格雷托雷克斯说：
 
-“医生，我之所以让警士退出房去，是因为眼下不得不问您一个问题——我想，您会愿意这话只私下里对您一个人讲。据我了解，您既是她丈夫的朋友，也是莱克斯顿太太本人的朋友，对吗？”
+“医生，我之所以让警佐退出房去，是因为眼下不得不问您一个问题——我想，您会愿意这话只私下里对您一个人讲。据我了解，您既是她丈夫的朋友，也是莱克斯顿太太本人的朋友，对吗？”
 
 ===Original===
 
@@ -5741,9 +5718,9 @@ He rang the front door bell, and then he schooled himself to wait patiently for 
 
 ===Chinese===
 
-他在车站里买了一份晚报，展开一看，心头顿觉一阵气恼与厌恶的锐刺。头版正中印着艾薇的一幅动人肖像——照片上的艾薇，正是她最甜美、最勾人心魄的模样。照片上下排着一段段文字，讲这对小夫妇以往那种快活日子——以时髦夜总会的闲散人群为轴心的无忧无虑的生活。报上还写道，就在莱克斯顿先生猝然死去的那天夜里，莱克斯顿太太还正同「一场时髦的看戏聚会」在萨伏伊饭店吃夜宵。
+他在车站里买了一份晚报，展开一看，心头顿觉一阵气恼与厌恶的锐刺。头版正中印着艾薇的一幅动人肖像——照片上的艾薇，正是她最甜美、最勾人心魄的模样。照片上下排着一段段文字，讲这对小夫妇以往那种快活日子——以时髦夜总会的闲散人群为轴心的无忧无虑的生活。报上还写道，就在莱克斯顿先生猝然死去的那天夜里，莱克斯顿太太还正同“一场时髦的看戏聚会”在萨伏伊饭店吃夜宵。
 
-十一月末的下午，天色善意地黑了下来；罗杰·格雷托雷克斯从小站步行两英里，走到安克福德村。他在那里虽已几乎不名一寸土地，却总觉得这村子仍是他生命经纬的一部分。他父亲能守住的家业，只剩庄园的宅邸，和环抱着宅邸的一小片园子——打从《末日审判书》（Domesday Book）的年代起，安克福德历代主人的居所便坐落在这片园子的中央。
+十一月末的下午，天色善意地黑了下来；罗杰·格雷托雷克斯从小站步行两英里，走到安克福德村。他在那里虽已几乎不名一寸土地，却总觉得这村子仍是他生命经纬的一部分。他父亲能守住的家业，只剩庄园的宅邸，和环抱着宅邸的一小片园子——打从《末日审判书》的年代起，安克福德历代主人的居所便坐落在这片园子的中央。
 
 格雷托雷克斯匆匆穿过窄巷时，时不时告诉自己：缠绕着杰维斯·莱克斯顿中毒之死的这道难解之谜，终究会水落石出，而且多半会用某种再简单不过的方式了结——只是那种方式，他此刻太亢奋、太焦灼，自己想不出来罢了。
 
@@ -5751,7 +5728,7 @@ He rang the front door bell, and then he schooled himself to wait patiently for 
 
 终于，他拐进那条通向安克福德府的长车道；望见伊丽莎白时代风格的长长正面上灯火点点、灿然生辉，他的心猛地一跳。
 
-他按响正门的门铃，随即强使自己耐心等候老博尔顿（Bolton）——此人当年是他父亲的马夫长，如今算是府里的总管，什么零活都干。
+他按响正门的门铃，随即强使自己耐心等候老博尔顿——此人当年是他父亲的马夫长，如今算是府里的总管，什么零活都干。
 
 ===Original===
 
@@ -5769,13 +5746,13 @@ His face gave no answering smile. He looked very grave, and yet how young he see
 
 可是门倏地一下开了，站在那儿的是他母亲——身材高挑，腰背笔直，一头灰发，满脸热切的欢迎。
 
-「我就知道是你，我最亲爱的！我本不信什么预感，可今天一整天我都惦着你，比平常惦得还厉害。」
+“我就知道是你，我最亲爱的！我本不信什么预感，可今天一整天我都惦着你，比平常惦得还厉害。”
 
 他的脸上没有报以笑容。他神情非常凝重；然而在她眼里，站在那里的他显得多么年轻啊！那张此刻一本正经的脸，又是多么坚毅，线条多么清俊有力！
 
-「你要是拍个电报来就好了，罗杰。伊妮德要来吃夜宵；不过我可以把她推掉——」
+“你要是拍个电报来就好了，罗杰。伊妮德要来吃夜宵；不过我可以把她推掉——”
 
-「用不着，母亲。我确实是为一件刚落到我头上的不愉快的事下来的。不过讲起来用不了多久。请别推掉伊妮德。说实话，见到她我还高兴呢，说不定我还得赶末班车回城里去。」
+“用不着，母亲。我确实是为一件刚落到我头上的不愉快的事下来的。不过讲起来用不了多久。请别推掉伊妮德。说实话，见到她我还高兴呢，说不定我还得赶末班车回城里去。”
 
 ===Original===
 
@@ -5793,13 +5770,13 @@ As he said nothing, she went on quietly, in a matter-of-fact tone: “Whatever i
 
 他跟着她穿过构成老宅中心的宽阔大厅，走进一方门厅，由此通往那间雅致的起居室——在他心里，这间屋子从来就同母亲连在一起。两人在那里坐定。他却静待了片刻方才开口，而讲述的当口，他字斟句酌，用心良苦。
 
-「母亲，出了一桩很离奇的事，我觉得该马上告诉您。」
+“母亲，出了一桩很离奇的事，我觉得该马上告诉您。”
 
-「出了什么事，罗杰？」
+“出了什么事，罗杰？”
 
-他一言不发，她便平静地接着说下去，语气就事论事：「不管是什么事，我都很清楚，你无论如何是没有过错的。」
+他一言不发，她便平静地接着说下去，语气就事论事：“不管是什么事，我都很清楚，你无论如何是没有过错的。”
 
-「是啊，我也觉得自己没有过错。可是，唉，母亲，我一直不曾——」他猛地打住了。
+“是啊，我也觉得自己没有过错。可是，唉，母亲，我一直不曾——”他猛地打住了。
 
 ===Original===
 
@@ -5815,15 +5792,15 @@ As her son had uttered the name of the woman he called his friend, a feeling of 
 
 ===Chinese===
 
-他有生以来第一次感到了害怕。他下来要讲的那桩离奇故事，忽然间膨胀得庞大无比。直到今天为止，虽然同杰维斯·莱克斯顿相处时，他有时也觉过不安、觉过近乎羞惭的东西，可罗杰·格雷托雷克斯还从不曾与「恐惧」打过照面。
+他有生以来第一次感到了害怕。他下来要讲的那桩离奇故事，忽然间膨胀得庞大无比。直到今天为止，虽然同杰维斯·莱克斯顿相处时，他有时也觉过不安、觉过近乎羞惭的东西，可罗杰·格雷托雷克斯还从不曾与“恐惧”打过照面。
 
-「您还记得吧，」他终于开口，「我的朋友艾薇·莱克斯顿？去年冬天她来这儿度过了一个周末。」
+“您还记得吧，”他终于开口，“我的朋友艾薇·莱克斯顿？去年冬天她来这儿度过了一个周末。”
 
-「莱克斯顿太太我记得很清楚。」格雷托雷克斯太太答道，语气刻意地淡漠。
+“莱克斯顿太太我记得很清楚。”格雷托雷克斯太太答道，语气刻意地淡漠。
 
 儿子一说出那个他称作朋友的女人的名字，做母亲的心里便涌起一阵恐惧，夹着一种痛楚的嫉妒。记得那个美丽的女人？当年他连一个字都不曾说破，她就一眼看穿罗杰爱的是她！这几个月来，几乎没有一天她不想起妩媚动人的艾薇·莱克斯顿，而且每次想起，都伴着一阵说不出的不适。
 
-「艾薇的丈夫杰维斯·莱克斯顿，约莫三个礼拜前病倒了——」
+“艾薇的丈夫杰维斯·莱克斯顿，约莫三个礼拜前病倒了——”
 
 ===Original===
 
@@ -5841,13 +5818,13 @@ Holding the sheet right under her reading lamp, she read the ominous paragraphs 
 
 说到这里，格雷托雷克斯又觉得难以为继。
 
-「事情的经过，这上头写得一清二楚，比我能告诉您的还清楚！」他终于喊出声来，把那张印着艾薇照片的晚报递了过去。
+“事情的经过，这上头写得一清二楚，比我能告诉您的还清楚！”他终于喊出声来，把那张印着艾薇照片的晚报递了过去。
 
 她从儿子手里接过报纸，急着想看到儿子不敢亲口告诉她的究竟是什么，连眼镜都顾不上戴。
 
-她把报纸直凑在阅读灯下，把那篇题为「肯辛顿毒杀疑云」的不祥报道，从头到尾读了一遍。
+她把报纸直凑在阅读灯下，把那篇题为“肯辛顿毒杀疑云”的不祥报道，从头到尾读了一遍。
 
-「唔，」她终于开口，「罗杰，这件事同你有什么相干？你是给莱克斯顿先生当主治医生来着？」
+“唔，”她终于开口，“罗杰，这件事同你有什么相干？你是给莱克斯顿先生当主治医生来着？”
 
 ===Original===
 
@@ -5863,13 +5840,13 @@ Roger Gretorex leapt to his feet.
 
 ===Chinese===
 
-他马上回答：「幸好不是。其实他生病的整个期间，我统共只见过那可怜人两回。照看他的是一位很好的医生，姓伯威克。」
+他马上回答：“幸好不是。其实他生病的整个期间，我统共只见过那可怜人两回。照看他的是一位很好的医生，姓伯威克。”
 
-她又问：「那么，我亲爱的，这个可怕的故事究竟同你有什么相干呢？」
+她又问：“那么，我亲爱的，这个可怕的故事究竟同你有什么相干呢？”
 
 接着是长久的沉默，忽然间，某种猜疑猛地涌上格雷托雷克斯太太的心头。
 
-「会不会，」她终于开口，声音压得极低，「是你的朋友莱克斯顿太太，被人怀疑毒死了她的丈夫？」
+“会不会，”她终于开口，声音压得极低，“是你的朋友莱克斯顿太太，被人怀疑毒死了她的丈夫？”
 
 罗杰·格雷托雷克斯霍地跳了起来。
 
@@ -5889,17 +5866,17 @@ She faltered, “It was foolish of me.”
 
 ===Chinese===
 
-「天哪——不，母亲！您怎么会想到这种事上头去？」
+“天哪——不，母亲！您怎么会想到这种事上头去？”
 
-「我也不知道。原谅我，罗杰。」
+“我也不知道。原谅我，罗杰。”
 
 她有生以来第一次觉得，儿子望着她的眼神里含着某种近乎——哦不，不是憎恨，而是愤怒，是熊熊的怒火，在他灼灼的双眼里燃烧。
 
-他又把那句残酷的问话重复了一遍：「您脑子里怎么会生出这样荒唐的念头？」
+他又把那句残酷的问话重复了一遍：“您脑子里怎么会生出这样荒唐的念头？”
 
-她嗫嚅道：「是我糊涂。」
+她嗫嚅道：“是我糊涂。”
 
-「岂止是糊涂——母亲，这可太不像您了。」他声色俱厉地说。
+“岂止是糊涂——母亲，这可太不像您了。”他声色俱厉地说。
 
 ===Original===
 
@@ -5917,11 +5894,11 @@ She gazed across at him. His dark face, now convulsed with feeling, was partly i
 
 随后他把椅子挪到母亲跟前，伸出手去，握住了她的手。
 
-「艾薇对杰维斯·莱克斯顿，是再好不过的妻子，」他低声说，「莱克斯顿把一大份家产挥霍精光，之后非但不去谋个差事，反倒四处游荡，靠朋友养活。他是个十足的败家子。」
+“艾薇对杰维斯·莱克斯顿，是再好不过的妻子，”他低声说，“莱克斯顿把一大份家产挥霍精光，之后非但不去谋个差事，反倒四处游荡，靠朋友养活。他是个十足的败家子。”
 
-「那么报上说的不是真的了？」她茫然地问道，「我是说他进迈尔斯·拉什沃思公司做事那段。我还以为拉什沃思家是航运界的百万富翁呢？」
+“那么报上说的不是真的了？”她茫然地问道，“我是说他进迈尔斯·拉什沃思公司做事那段。我还以为拉什沃思家是航运界的百万富翁呢？”
 
-「他们是。莱克斯顿刚在拉什沃思轮船公司的伦敦办事处谋到差事，这也是真的。他人头熟，一帮好心的朋友总想给他找点事做。不过——」说到这里，他引了那句家喻户晓的拉丁古谚，说的正是对死者不可出恶言。
+“他们是。莱克斯顿刚在拉什沃思轮船公司的伦敦办事处谋到差事，这也是真的。他人头熟，一帮好心的朋友总想给他找点事做。不过——”说到这里，他引了那句家喻户晓的拉丁古谚，说的正是对死者不可出恶言。
 
 她凝望着他。他那张黝黑的脸因心绪激荡而微微抽搐，被立在两人之间一张矮桌上的灯照亮了一半。
 
@@ -5939,15 +5916,15 @@ His voice had suddenly become listless. He had dropped her hand, and was lying b
 
 ===Chinese===
 
-「这可能吗，我的孩子——」
+“这可能吗，我的孩子——”
 
 接着她同他一样戛然收声，不敢把要说的话说出口。
 
-「怎么，母亲？」
+“怎么，母亲？”
 
 他的声音突然变得恹恹的。他松开了她的手，仰靠在椅背上。他只觉得心力交瘁。
 
-「我的孩子，你有没有理由认为，你自己有被控毒杀杰维斯·莱克斯顿的危险？」
+“我的孩子，你有没有理由认为，你自己有被控毒杀杰维斯·莱克斯顿的危险？”
 
 ===Original===
 
@@ -5967,15 +5944,15 @@ She went on slowly, “I said a word to you the evening of the day you brought M
 
 他挺直身子，站了起来，俯视着她那张苍白却依旧镇定的脸；她看得出，他虽说露出惊讶之色，却有一种难以言喻的如释重负。
 
-「是的，母亲！我下来就是要告诉您这个。可您怎么一下就猜中了真相？」
+“是的，母亲！我下来就是要告诉您这个。可您怎么一下就猜中了真相？”
 
 要不要告诉他，那个可怕的念头为什么会钻进她心里？迟疑片刻之后，她认定还是应该说出来。
 
-「你猜不出那个可怕的疑心是怎么钻进我心里来的吗，罗杰？」
+“你猜不出那个可怕的疑心是怎么钻进我心里来的吗，罗杰？”
 
 在她哀伤、沉静、探询的目光注视下，他垂下了眼睛。
 
-她缓缓地说下去：「你带莱克斯顿太太来这儿的那天晚上，我劝过你一句话。看来，你没有听我的劝？」
+她缓缓地说下去：“你带莱克斯顿太太来这儿的那天晚上，我劝过你一句话。看来，你没有听我的劝？”
 
 ===Original===
 
@@ -5991,15 +5968,15 @@ He sat down again and covered his eyes with his right hand. The words he had jus
 
 ===Chinese===
 
-「有些事情，母亲，男人必须自己拿主意。至于我同莱克斯顿太太的交情，我就是自己拿的主意。」
+“有些事情，母亲，男人必须自己拿主意。至于我同莱克斯顿太太的交情，我就是自己拿的主意。”
 
 他重新坐下，右手掩住双眼。方才说出口的话，把艾薇活生生地带到了他眼前。
 
-「现在把一切都告诉我吧，罗杰。」
+“现在把一切都告诉我吧，罗杰。”
 
-「没什么可说的，」格雷托雷克斯抬起头说，「母亲，我深信，眼下显得如此神秘的事，自会有一个再自然不过的解释。」
+“没什么可说的，”格雷托雷克斯抬起头说，“母亲，我深信，眼下显得如此神秘的事，自会有一个再自然不过的解释。”
 
-「倘若如我所愿，你下来是要同我商量该怎么办才好，那么我相信，你会对我说出全部真相。归根到底，我是你的母亲啊，我的宝贝。」
+“倘若如我所愿，你下来是要同我商量该怎么办才好，那么我相信，你会对我说出全部真相。归根到底，我是你的母亲啊，我的宝贝。”
 
 ===Original===
 
@@ -6017,11 +5994,11 @@ And he did tell her almost everything. But he did not tell her, and he never tol
 
 她的声音带着恳求，高了起来。
 
-「你连我都不信，还能信谁呢？」
+“你连我都不信，还能信谁呢？”
 
 他大为动容，而令她惊讶的是，他竟走过来跪在了她身旁。
 
-她伸出双臂搂住他。「现在都告诉我吧。」她悄声说。
+她伸出双臂搂住他。“现在都告诉我吧。”她悄声说。
 
 于是他果真把几乎一切都告诉了她。只是他没有告诉她——他也从未告诉过任何人——他同艾薇·莱克斯顿通电话那件事。
 
@@ -6041,11 +6018,11 @@ He got up and went across to the chair where he had been sitting.
 
 母亲很快就看出了，他对那天早晨发生的一切所作的那份看似坦率的叙述里，有一处破绽。
 
-「你最初是怎么听说莱克斯顿先生的死讯的？」她问，「我从报上登的日期看出，他死的那天下午你就在伦敦。想必你是探望完那可怜人，就直接去了车站。」
+“你最初是怎么听说莱克斯顿先生的死讯的？”她问，“我从报上登的日期看出，他死的那天下午你就在伦敦。想必你是探望完那可怜人，就直接去了车站。”
 
-「是的，母亲。」
+“是的，母亲。”
 
-「那么，罗杰，你是几点、又是怎么听说的呢？」
+“那么，罗杰，你是几点、又是怎么听说的呢？”
 
 他起身走回方才坐的那把椅子。
 
@@ -6063,15 +6040,15 @@ He shook his head. “No, mother, I didn’t keep it. There was really nothing i
 
 ===Chinese===
 
-「今天早上我回到费里街时，发现了艾薇留的一张字条。她知道我不在城里，便把字条先送去，等我回来时看。看得出来，是几天前写的。」
+“今天早上我回到费里街时，发现了艾薇留的一张字条。她知道我不在城里，便把字条先送去，等我回来时看。看得出来，是几天前写的。”
 
-「但愿那张字条你留着。」
+“但愿那张字条你留着。”
 
-他摇了摇头。「没有，母亲，我没有留。那上面实在什么都没有——只有一句干巴巴的话，说杰维斯·莱克斯顿死了。她受了可怕的打击，说她谁也不想见。」
+他摇了摇头。“没有，母亲，我没有留。那上面实在什么都没有——只有一句干巴巴的话，说杰维斯·莱克斯顿死了。她受了可怕的打击，说她谁也不想见。”
 
-「那么她丈夫死后，你没再见过莱克斯顿太太？」
+“那么她丈夫死后，你没再见过莱克斯顿太太？”
 
-「没有，我没有见过她。」
+“没有，我没有见过她。”
 
 ===Original===
 
@@ -6087,15 +6064,15 @@ He said at once, “I’d give my soul to marry her, mother. I love her﻿—lov
 
 ===Chinese===
 
-一个更深的问题，在这位可怜母亲的唇边颤动——「也没有别的往来？」可她怕儿子会受引诱，对她说出谎话，终于忍住没有问出这个在她看来要紧的问题。
+一个更深的问题，在这位可怜母亲的唇边颤动——“也没有别的往来？”可她怕儿子会受引诱，对她说出谎话，终于忍住没有问出这个在她看来要紧的问题。
 
-她换了个说法：「虽然你没有明说，可你认定，苏格兰场来的人怀疑你毒杀了杰维斯·莱克斯顿，好让他的妻子得以嫁给你？」
+她换了个说法：“虽然你没有明说，可你认定，苏格兰场来的人怀疑你毒杀了杰维斯·莱克斯顿，好让他的妻子得以嫁给你？”
 
-「他盘问我同她的交往时，心里想的肯定就是这个。」
+“他盘问我同她的交往时，心里想的肯定就是这个。”
 
-「原谅我问你这个问题，罗杰。要是有机会，你是会娶莱克斯顿太太的吧？」
+“原谅我问你这个问题，罗杰。要是有机会，你是会娶莱克斯顿太太的吧？”
 
-他应声答道：「娶她？我情愿拿灵魂去换，母亲。我爱她——我想，男人爱女人，从来没有爱到像我这样的。」
+他应声答道：“娶她？我情愿拿灵魂去换，母亲。我爱她——我想，男人爱女人，从来没有爱到像我这样的。”
 
 ===Original===
 
@@ -6113,15 +6090,15 @@ Mrs. Gretorex was ashamed of the hatred﻿—she acknowledged to herself that i
 
 ===Chinese===
 
-她用锐利的目光打量他。「她爱你吗？」
+她用锐利的目光打量他。“她爱你吗？”
 
-他痛苦地迟疑着。「近来我很少见到她。我知道，她觉得我们那样频频相见是不对的。」
+他痛苦地迟疑着。“近来我很少见到她。我知道，她觉得我们那样频频相见是不对的。”
 
 随后他叹了口气，长长的一叹。
 
-「试着去爱她吧，母亲。她如今自由了，她是我生命的全部。求您了，求您看在我的份上，试着去爱她。」
+“试着去爱她吧，母亲。她如今自由了，她是我生命的全部。求您了，求您看在我的份上，试着去爱她。”
 
-「我会的，我亲爱的孩子。」
+“我会的，我亲爱的孩子。”
 
 格雷托雷克斯太太为充塞自己心头的那种对艾薇·莱克斯顿的憎恨——她向自己承认，那一直是憎恨——感到羞愧。如今她告诉自己，儿子奉为至宝的这个女人，身上总归有她的好处。
 
@@ -6143,7 +6120,7 @@ As for Enid Dent, she had loved Roger Gretorex with a silent, unswerving devotio
 
 传来前门开门的声音。
 
-「这想必是伊妮德·登特来了。」格雷托雷克斯太太失声道。
+“这想必是伊妮德·登特来了。”格雷托雷克斯太太失声道。
 
 罗杰从椅子上跳起来，迎上前去见那位姑娘——他在心底深处知道，她是爱着他的。
 
@@ -6171,13 +6148,13 @@ Mrs. Gretorex made a great effort over herself.
 
 此刻，她望望母亲又望望儿子，立刻明白母子俩都深陷烦恼。
 
-「恐怕我来得太早了。」她说。
+“恐怕我来得太早了。”她说。
 
-「你来得早我才高兴呢，亲爱的。几分钟以后我们就吃夜宵，罗杰今晚还得回城里去。」
+“你来得早我才高兴呢，亲爱的。几分钟以后我们就吃夜宵，罗杰今晚还得回城里去。”
 
 老博尔顿一瘸一拐地走进屋来。
 
-「罗西·霍尔特（Rosie Holt）说，您答应了今天什么时候见见她，太太。她这会儿在厨房里。要不要我把她让到客厅去？」
+“罗西·霍尔特说，您答应了今天什么时候见见她，太太。她这会儿在厨房里。要不要我把她让到客厅去？”
 
 格雷托雷克斯太太费了好大的劲，才按住自己的情绪。
 
@@ -6195,13 +6172,13 @@ They went into the hall, and she hurried on her hat and coat. It was fully a yea
 
 ===Chinese===
 
-「好的，请带她去吧，博尔顿，」她平静地说，「我这就去见她。」
+“好的，请带她去吧，博尔顿，”她平静地说，“我这就去见她。”
 
 罗杰转向伊妮德：
 
-「饭前你可肯同我稍稍走一走？我在伦敦的运动量实在少得可怜。」
+“饭前你可肯同我稍稍走一走？我在伦敦的运动量实在少得可怜。”
 
-「当然肯。」
+“当然肯。”
 
 两人走进大厅，她匆匆戴上帽子、披上外套。她同罗杰·格雷托雷克斯，连短短一次散步，也整整一年不曾有了。
 
@@ -6223,13 +6200,13 @@ And then at once, for though she was young she was no fool﻿—your country-bre
 
 一到户外，到了那善解人意的黑暗里，他便把她的手臂挽进自己臂弯。
 
-「伊妮德，我有件事要告诉你。」
+“伊妮德，我有件事要告诉你。”
 
 他说话几乎是耳语——仿佛怕被人偷听了去似的。
 
-「嗯，罗杰？」她轻轻握了握他的手臂。
+“嗯，罗杰？”她轻轻握了握他的手臂。
 
-「我遇到麻烦了，」他郁郁地说，「大麻烦，亲爱的。更糟的是，我知道这会让我母亲多么难过。」
+“我遇到麻烦了，”他郁郁地说，“大麻烦，亲爱的。更糟的是，我知道这会让我母亲多么难过。”
 
 伊妮德·登特当即对自己说——她虽年轻，却不是傻子；乡下长大的姑娘，比起城里长大的姑娘，往往更懂得真正的生活——罗杰的麻烦，同一个女人有关。
 
@@ -6249,17 +6226,17 @@ They were walking away from the house, down a broad path where they had often pl
 
 ===Chinese===
 
-「都讲给我听吧。」她平静地说，同时绷紧了身子，准备承受打击。
+“都讲给我听吧。”她平静地说，同时绷紧了身子，准备承受打击。
 
-「我会都讲给你听的。只怕你会大吃一惊。」
+“我会都讲给你听的。只怕你会大吃一惊。”
 
-对这话她没有作声。多半是哪个伦敦姑娘要对罗杰提起毁弃婚约（breach of promise）的诉讼了吧。伊妮德·登特心里设想的，就是那一类的麻烦。
+对这话她没有作声。多半是哪个伦敦姑娘要对罗杰提起毁弃婚约的诉讼了吧。伊妮德·登特心里设想的，就是那一类的麻烦。
 
-「事情说出来，总没有想的那么糟。」她说，还想在黑夜里笑一笑。「无论什么都改变不了我对你的看法，罗杰。你可是我最老的朋友了！」
+“事情说出来，总没有想的那么糟。”她说，还想在黑夜里笑一笑。“无论什么都改变不了我对你的看法，罗杰。你可是我最老的朋友了！”
 
 两人正朝背离宅子的方向走去，沿着一条宽阔的小径——他十二岁、她五岁那年，他们常在这条路上一起玩耍。
 
-「说什么也化解不了我的麻烦。」他的嗓音里透出一股粗粝。
+“说什么也化解不了我的麻烦。”他的嗓音里透出一股粗粝。
 
 ===Original===
 
@@ -6279,15 +6256,15 @@ He would have been surprised, indeed, if she had suddenly uttered aloud the word
 
 两人默默走了一程，随后他轻轻挣脱了她的手臂。
 
-「我有理由相信，往后几天里——」
+“我有理由相信，往后几天里——”
 
 他戛然收声。那可能落到他头上的羞辱与恐怖，把他压倒了。
 
-「嗯，罗杰？你觉得要出什么事？告诉我。」
+“嗯，罗杰？你觉得要出什么事？告诉我。”
 
-倘若她突然出声，说出她心里正说着的话，他准会大吃一惊：「你看不出我是在怎样的煎熬里吗？这样吊着我，太残忍了，太残忍了！」
+倘若她突然出声，说出她心里正说着的话，他准会大吃一惊：“你看不出我是在怎样的煎熬里吗？这样吊着我，太残忍了，太残忍了！”
 
-「我想有可能——或许我该说，多半是——往后几天之内，我会以谋杀的罪名被捕。」他说出这句可怕的话来，语气倒是够平静的。「而我向你保证，伊妮德，我是绝对清白的——」
+“我想有可能——或许我该说，多半是——往后几天之内，我会以谋杀的罪名被捕。”他说出这句可怕的话来，语气倒是够平静的。“而我向你保证，伊妮德，我是绝对清白的——”
 
 ===Original===
 
@@ -6305,17 +6282,17 @@ He went on: “You’ve always been like a daughter to her, haven’t you? And I
 
 ===Chinese===
 
-她打断了他的话：「罗杰，这你还用得着告诉我？」
+她打断了他的话：“罗杰，这你还用得着告诉我？”
 
-「虽然我绝对清白，」他重复道，「可我开始明白，种种表象对我大大不利。今天一下午，我都觉得自己像在经历一场骇人的噩梦，总盼着醒过来，发现这一切到头来不过是一场梦。」
+“虽然我绝对清白，”他重复道，“可我开始明白，种种表象对我大大不利。今天一下午，我都觉得自己像在经历一场骇人的噩梦，总盼着醒过来，发现这一切到头来不过是一场梦。”
 
 伊妮德知道，她所爱的这个人脾气暴烈。她猜想，他多半是同哪个男人起了那类口角，其中一方动了手。
 
-「刚才这一路，我一直在想，你能不能陪我母亲一道上伦敦来？倘若那件事真的发生了，知道你陪着她，我就宽心多了。」
+“刚才这一路，我一直在想，你能不能陪我母亲一道上伦敦来？倘若那件事真的发生了，知道你陪着她，我就宽心多了。”
 
-「我当然愿意！」她叫道。
+“我当然愿意！”她叫道。
 
-他接着说：「你一向就像她的亲生女儿，不是吗？我知道，这个世界上，除了我，她最爱的就是你。」
+他接着说：“你一向就像她的亲生女儿，不是吗？我知道，这个世界上，除了我，她最爱的就是你。”
 
 ===Original===
 
@@ -6333,17 +6310,17 @@ He went on: “You’ve always been like a daughter to her, haven’t you? And I
 
 ===Chinese===
 
-「我想是的。」她哽咽着低声说，因为这时她已几乎要落泪。「不过远远排在你后头，罗杰。」
+“我想是的。”她哽咽着低声说，因为这时她已几乎要落泪。“不过远远排在你后头，罗杰。”
 
-「哦，那自然，」他实事求是地答道，「无疑远远排在我后头。可她照样疼你，而且她完全信得过你，同我一样。」
+“哦，那自然，”他实事求是地答道，“无疑远远排在我后头。可她照样疼你，而且她完全信得过你，同我一样。”
 
-「这桩麻烦里——倘若麻烦当真来了——我会一直陪着她。我向你保证，罗杰。」
+“这桩麻烦里——倘若麻烦当真来了——我会一直陪着她。我向你保证，罗杰。”
 
-「倒不是我对结局有什么怀疑。那个人的死，我敢说，眼下正要算到我的账上，可他几乎可以肯定是自尽的。此外别无可能的解释。」
+“倒不是我对结局有什么怀疑。那个人的死，我敢说，眼下正要算到我的账上，可他几乎可以肯定是自尽的。此外别无可能的解释。”
 
-「那人是谁？」她怯怯地问。
+“那人是谁？”她怯怯地问。
 
-「与其说是朋友，不如说是我的一个熟人，叫杰维斯·莱克斯顿。他病倒了——这一点我不得不承认，是整件事里神秘的一环——约莫两个星期以前。他上礼拜去世了，死得相当突然，就在16日那天。验尸查明，死因是一种烈性毒药——砒霜。死前几个钟头，我单独见过他，而我的诊疗室里就放着一罐砒霜。事情的原委，就这么几句。」
+“与其说是朋友，不如说是我的一个熟人，叫杰维斯·莱克斯顿。他病倒了——这一点我不得不承认，是整件事里神秘的一环——约莫两个星期以前。他上礼拜去世了，死得相当突然，就在16日那天。验尸查明，死因是一种烈性毒药——砒霜。死前几个钟头，我单独见过他，而我的诊室里就放着一罐砒霜。事情的原委，就这么几句。”
 
 ===Original===
 
@@ -6361,13 +6338,13 @@ He spoke in an awkward, constrained tone.
 
 他说话的口气局促而拘谨。
 
-「你当真今夜就要回去？」她问，「不能待到明天早上吗？那对格雷托雷克斯太太该是多大的安慰啊。」
+“你当真今夜就要回去？”她问，“不能待到明天早上吗？那对格雷托雷克斯太太该是多大的安慰啊。”
 
-「恐怕我必须回去。你是知道的，我有一大群病人，把那些活儿全压到另一位医生身上，说不过去。」
+“恐怕我必须回去。你是知道的，我有一大群病人，把那些活儿全压到另一位医生身上，说不过去。”
 
-「我明白了。」
+“我明白了。”
 
-「你和我母亲明天能不能进城来？她要是留在这儿悬着心，等那件——说到底——也许永远不会发生的事的消息，会愁坏的。」
+“你和我母亲明天能不能进城来？她要是留在这儿悬着心，等那件——说到底——也许永远不会发生的事的消息，会愁坏的。”
 
 ===Original===
 
@@ -6385,11 +6362,11 @@ Mrs. Gretorex uttered the words in a matter-of-fact yet anxious tone, as if she
 
 这时两人正转身朝宅子走去；刚从树影底下钻出来，他们便都注意到前门敞着。一道明亮的光从门里泻到石板铺就的院子上，格雷托雷克斯蓦地觉察到，暗处停着一辆遮了车灯的汽车。
 
-「这个时辰还会是谁呢？」他诧异地说。
+“这个时辰还会是谁呢？”他诧异地说。
 
 两人快步穿过宽阔的草坪，踏上石板路。正当他们穿过敞开的大门时，听见大客厅里传来格雷托雷克斯太太的声音，还有一个陌生男人的声音。
 
-「我想是我儿子回来了。不管怎样，我向您担保，他去不了多久。」
+“我想是我儿子回来了。不管怎样，我向您担保，他去不了多久。”
 
 格雷托雷克斯太太说这话时，语气既像就事论事，又透着焦灼，仿佛生怕同她说话的那人不肯相信似的。
 
@@ -6407,13 +6384,13 @@ Gretorex turned right round and began rapidly walking towards the front door.
 
 ===Chinese===
 
-罗杰跟着伊妮德穿过隔在前门与大厅之间的门厅，随即看见母亲同一个瘦高个的男人站在一处——罗杰知道，那是邻近郡治林彻斯特（Lynchester）的警察探长。两个月前，为着本地一桩盗猎械斗（poaching affray），两人打过交道。
+罗杰跟着伊妮德穿过隔在前门与大厅之间的门厅，随即看见母亲同一个瘦高个的男人站在一处——罗杰知道，那是邻近郡治林彻斯特的警察探长。两个月前，为着本地一桩盗猎械斗，两人打过交道。
 
-「可否同您私下谈几分钟，格雷托雷克斯医生？」
+“可否同您私下谈几分钟，格雷托雷克斯医生？”
 
 探长脸上现出如释重负的神情；他知道格雷托雷克斯太太在这一带如何受人敬重。他也留意到刚进来的那位年轻小姐，认得她是本地一位治安官的独生女。于是他急于把他今夜到安克福德府来的这桩不愉快的差事，办得越安静、越利落越好。
 
-「我听凭您吩咐。我们去吸烟室谈吧，不过——」
+“我听凭您吩咐。我们去吸烟室谈吧，不过——”
 
 格雷托雷克斯倏地转过身，快步朝前门走去。
 
@@ -6441,7 +6418,7 @@ Gretorex wrenched himself free.
 
 他大步抢过格雷托雷克斯太太跟前，一把毫不客气地揪住罗杰的领口。
 
-「您竟想脱身，这倒叫我吃惊，先生！我可没有料到您会来这一手！」
+“您竟想脱身，这倒叫我吃惊，先生！我可没有料到您会来这一手！”
 
 格雷托雷克斯猛地挣脱开。
 
@@ -6461,17 +6438,17 @@ Then the inspector took a step forward, and laid his hand on the young man’s a
 
 ===Chinese===
 
-「我不明白您这是什么意思！」他怒气冲冲地喊道。
+“我不明白您这是什么意思！”他怒气冲冲地喊道。
 
-「哦，您明白。您方才直奔那扇门去。」
+“哦，您明白。您方才直奔那扇门去。”
 
-「我奔那扇门去，是去关门的。」
+“我奔那扇门去，是去关门的。”
 
 他气得发抖，两人默然对峙了片刻，怒目相向。
 
 随后探长跨前一步，把手按在年轻人的臂上。
 
-「你被捕了，」他说，声音也不大稳，「罪名是本月16日谋杀杰维斯·莱克斯顿。」
+“你被捕了，”他说，声音也不大稳，“罪名是本月16日谋杀杰维斯·莱克斯顿。”
 
 ===Original===
 
@@ -6491,15 +6468,15 @@ The older man hesitated.
 
 罗杰·格雷托雷克斯伫立不动。随后他问：
 
-「可否容我同母亲单独说几句话？」
+“可否容我同母亲单独说几句话？”
 
-「不行，」探长疾声道，「这个我不能准许，格雷托雷克斯医生。很抱歉，从现在起，你是我的囚犯了。」
+“不行，”探长疾声道，“这个我不能准许，格雷托雷克斯医生。很抱歉，从现在起，你是我的囚犯了。”
 
-「我现在可否向你作一项声明？我猜，我声明自己绝对清白，你该没有异议吧？」
+“我现在可否向你作一项声明？我猜，我声明自己绝对清白，你该没有异议吧？”
 
 年长的人迟疑了。
 
-「我劝你，」他的口气并不苛刻，「什么声明也别作。你当然清楚，你说出口的任何话，都可能被用作不利于你的证据。用不着我多说：一切便利都会给你，让你得以延请法律顾问。」
+“我劝你，”他的口气并不苛刻，“什么声明也别作。你当然清楚，你说出口的任何话，都可能被用作不利于你的证据。用不着我多说：一切便利都会给你，让你得以延请法律顾问。”
 
 ===Original===
 
@@ -6517,17 +6494,17 @@ What a fool he would look if, after having actually arrested him, this man effec
 
 ===Chinese===
 
-「那么我眼下会怎么样？」
+“那么我眼下会怎么样？”
 
-「你随我去林彻斯特，先关在警察局的牢房里，明天再解往伦敦。到了那边——你多半也知道，格雷托雷克斯医生——你会被押送到案发地段的警察局，到时候按程序对你正式提出指控。」
+“你随我去林彻斯特，先关在警察局的牢房里，明天再解往伦敦。到了那边——你多半也知道，格雷托雷克斯医生——你会被押送到案发地段的警察局，到时候按程序对你正式提出指控。”
 
 这其间，探长一直紧盯着他的囚犯。他记得，先前同苏格兰场那次简短的电话通话——正是那通电话引得他今夜到此——对方提醒过他，安克福德离海多么近，还警告过他，他这只鸟儿兴许已经飞了。
 
 倘若这人当真被捕之后，还能闹出一场哪怕暂时的脱逃，他这张脸可往哪儿搁！
 
-「可否容我同母亲握握手——还有——还有同我的朋友们握握手？」
+“可否容我同母亲握握手——还有——还有同我的朋友们握握手？”
 
-「这个我就自作主张准许了，格雷托雷克斯医生，」回答冷冷的。「那么，恕我直言，我们该动身了。」
+“这个我就自作主张准许了，格雷托雷克斯医生，”回答冷冷的。“那么，恕我直言，我们该动身了。”
 
 ===Original===
 
@@ -6543,15 +6520,15 @@ But for Roger Gretorex he was not at all sorry. He had been given to understand,
 
 ===Chinese===
 
-「带他走之前，能不能让我儿子吃口夜宵？」格雷托雷克斯太太问道。她的声音第一次不大稳了。「你们二位要不要也在这儿用些？都现成着呢。」
+“带他走之前，能不能让我儿子吃口夜宵？”格雷托雷克斯太太问道。她的声音第一次不大稳了。“你们二位要不要也在这儿用些？都现成着呢。”
 
-「不了，夫人，恕难从命。不过我答应您，到了林彻斯特，我给您儿子弄点吃的——夜里这个时辰，能弄到什么就算什么好的。」
+“不了，夫人，恕难从命。不过我答应您，到了林彻斯特，我给您儿子弄点吃的——夜里这个时辰，能弄到什么就算什么好的。”
 
 对囚徒的母亲，探长的口气变得和气了，甚至带着敬意。他实在为她难过。
 
 可是对罗杰·格雷托雷克斯，他一点也不同情。他得到过风声——当然，全然是非官方的——说案子里有个有夫之妇，而她提供的动机，足够把这个此刻站在他身边的出色年轻人，送上十几回绞架。
 
-「我劝您做的，夫人——我这是以私人身份进言——是明天一早上伦敦，去寻一位好律师。格雷托雷克斯医生将被允许在合理需要的范围内，单独会见他的律师。至少惯例是这样。」
+“我劝您做的，夫人——我这是以私人身份进言——是明天一早上伦敦，去寻一位好律师。格雷托雷克斯医生将被允许在合理需要的范围内，单独会见他的律师。至少惯例是这样。”
 
 ===Original===
 
@@ -6587,9 +6564,9 @@ During a brief visit to Paris, in the old days when she and Jervis still had ple
 
 同罗杰·格雷托雷克斯通完电话，艾薇从电话亭里跨出来，虽说松了几分心，却又心绪翻腾，仍怕得要命。她着实方寸大乱，连邻亭里一个男人投来的倾慕眼光都未曾察觉。
 
-那天上午，奥平顿探长（Inspector Orpington）带着下属——他还领了一名警佐（sergeant）同来——对她进行的那场问话，叫她怕得心里发呕。诚然，在以表面的坦率应付过头几记试探的提问之后，她生出了一种感觉，几乎每一次命运把她同一个男人短暂地抛在一处时她都会生出的那种感觉：这位探长开始喜欢她、怜惜她了。然而即便如此，今天上午她仍旧尝到了生平未尝过的滋味——不单是一股卑怯的恐惧，更仿佛正被一张可怕的大网缠住，网眼细密，愈收愈紧。
+那天上午，奥平顿探长带着下属——他还领了一名警佐同来——对她进行的那场问话，叫她怕得心里发呕。诚然，在以表面的坦率应付过头几记试探的提问之后，她生出了一种感觉，几乎每一次命运把她同一个男人短暂地抛在一处时她都会生出的那种感觉：这位探长开始喜欢她、怜惜她了。然而即便如此，今天上午她仍旧尝到了生平未尝过的滋味——不单是一股卑怯的恐惧，更仿佛正被一张可怕的大网缠住，网眼细密，愈收愈紧。
 
-早年间她和杰维斯还有的是大把可烧的钱，曾去巴黎小住，随一伙兴冲冲的游伴进过大木偶剧场（Grand Guignol）。在那里她看过一出骇人的小戏，演的是一间屋子的四壁步步向人合拢过来。今早那场她硬捱过来的漫长盘问与反复盘诘，给她的正是这么一种滋味。
+早年间她和杰维斯还有的是大把可烧的钱，曾去巴黎小住，随一伙兴冲冲的游伴进过大木偶剧场。在那里她看过一出骇人的小戏，演的是一间屋子的四壁步步向人合拢过来。今早那场她硬捱过来的漫长盘问与反复盘诘，给她的正是这么一种滋味。
 
 ===Original===
 
@@ -6633,7 +6610,7 @@ At last, when she was beginning to feel as if the meshes of the net were becomin
 
 他们认识格雷托雷克斯医生多久了？同他过从多吗？她本人同他是何种关系？比方说，杰维斯·莱克斯顿去世之前，她自己最后一次见他，又是在什么时候？
 
-到后来，她已开始觉得网眼缩得愈来愈小，这时他总算从她嘴里「掏出了」——艾薇在心里这般措辞——罗杰·格雷托雷克斯对她的情意，远不止一个单身汉对朋友之妻所该有的那一份。
+到后来，她已开始觉得网眼缩得愈来愈小，这时他总算从她嘴里“掏出了”——艾薇在心里这般措辞——罗杰·格雷托雷克斯对她的情意，远不止一个单身汉对朋友之妻所该有的那一份。
 
 ===Original===
 
@@ -6645,9 +6622,9 @@ At last had come the most alarming query of all﻿—had she ever been to see Dr
 
 ===Chinese===
 
-尽管如此，倘若问到这里为止，在艾薇看来，一切本已「妥妥当当」了。孰料她惊愕交加：奥平顿探长突然换上了一套全然不同的路数。
+尽管如此，倘若问到这里为止，在艾薇看来，一切本已“妥妥当当”了。孰料她惊愕交加：奥平顿探长突然换上了一套全然不同的路数。
 
-她曾愤然回绝格雷托雷克斯医生的示爱，这一点他向她担保是信以为真的；可尽管如此，他却道：这情形之下，她们夫妇同这年轻人的交情居然还延续了下去，未免蹊跷。他「想来」，莱克斯顿对格雷托雷克斯向莱克斯顿太太大献的那些不受欢迎的殷勤，是毫不知情的吧？艾薇勉勉强强承认了正是如此。而随着他一个接一个迅疾刺人的问题逼将上来，她以一种清明而惊骇的内视之眼看得分明：原打算只作一座小土丘的，正眼看着隆成一座大山。
+她曾愤然回绝格雷托雷克斯医生的示爱，这一点他向她担保是信以为真的；可尽管如此，他却道：这情形之下，她们夫妇同这年轻人的交情居然还延续了下去，未免蹊跷。他“想来”，莱克斯顿对格雷托雷克斯向莱克斯顿太太大献的那些不受欢迎的殷勤，是毫不知情的吧？艾薇勉勉强强承认了正是如此。而随着他一个接一个迅疾刺人的问题逼将上来，她以一种清明而惊骇的内视之眼看得分明：原打算只作一座小土丘的，正眼看着隆成一座大山。
 
 最后，来了那最叫人心惊胆战的一问——她可曾到费里街6号格雷托雷克斯医生的宅子里去见过他？
 
@@ -6679,7 +6656,7 @@ Did Ivy Lexton then realise the full import of what she had done? Most certainly
 
 接着，探长冷不丁说了一句什么话，用她自己的话说，那叫她的心都停摆了。
 
-「我猜，费里街那所宅子里附设着一间诊室吧？」他当时这样说，是有意把心里想的说出声来。而正是关于可能存在一间诊室的这几句话，蓦地替她拿定了主意：在罗杰·格雷托雷克斯以及两人关系这桩事上，她该取怎样的口径。
+“我猜，费里街那所宅子里附设着一间诊室吧？”他当时这样说，是有意把心里想的说出声来。而正是关于可能存在一间诊室的这几句话，蓦地替她拿定了主意：在罗杰·格雷托雷克斯以及两人关系这桩事上，她该取怎样的口径。
 
 那么，艾薇·莱克斯顿当时可曾意识到自己这一手全部的分量？千真万确没有。她只是下意识地明白：她的那些招供，她对他倾心于自己这可爱人儿的怯生生的招认，于格雷托雷克斯没有半点好处。可她唯一图的就是，不惜任何代价，把嫌疑从自己身上挪开。
 
@@ -6709,7 +6686,7 @@ Though in a sense Ivy had said nothing of any importance, apart from that fatal 
 
 ===Chinese===
 
-「你最好从头看一遍。」探长平静地说。
+“你最好从头看一遍。”探长平静地说。
 
 艾薇便从头看了一遍，几乎不知自己读的是些什么，却还存着那份心智，晓得这个苏格兰场来的人待她行事公道。
 
@@ -6729,11 +6706,11 @@ But as he had got up to leave, he had suddenly returned to the fact that Mrs. L
 
 可就在他起身告辞的当口，又突然绕回到那桩事实上：丈夫生命的最后一个下午，莱克斯顿太太曾同他单独在一起。探长显然对此节甚为看重，这一来，艾薇的种种恐怖又一齐涌了回来。但她那身出色的装假本领正帮上了忙，于是她把同丈夫最后相处的那几分钟，又凄楚动人地小小铺叙了一遍。
 
-「我说不太准待了多久。时间过得快，因为我觉得他见好；我们闲聊了一阵，商量定等他好利索了、可以换换空气的时候，我们到哪儿去。」
+“我说不太准待了多久。时间过得快，因为我觉得他见好；我们闲聊了一阵，商量定等他好利索了、可以换换空气的时候，我们到哪儿去。”
 
-「他可吃过喝过什么——你陪着的时候，服过一剂药吗，莱克斯顿太太？」
+“他可吃过喝过什么——你陪着的时候，服过一剂药吗，莱克斯顿太太？”
 
-「哦，没有！护士出去的时间没有那么长。」
+“哦，没有！护士出去的时间没有那么长。”
 
 ===Original===
 
@@ -6747,7 +6724,7 @@ See Roger? Roger, who was so truthful, so incapable of telling even a white lie?
 
 也正是在这儿，奥平顿犯了他唯一的一处错。虽说从长远看这丝毫无关大局，可他不知不觉间已被艾薇那温软的女人风韵，连同她那娇弱动人的姿色打动了。
 
-「等我的查问一了，我们自会把侦查结果奉告。至于格雷托雷克斯医生，我吃过点东西就马上去见他。」
+“等我的查问一了，我们自会把侦查结果奉告。至于格雷托雷克斯医生，我吃过点东西就马上去见他。”
 
 去见罗杰？罗杰，那个如此真诚无欺、连一句善意的谎话都不会说的人？
 
@@ -6777,9 +6754,9 @@ In her bedroom she tore open the buff envelope and looked first at the signature
 
 ===Chinese===
 
-末了她乘着肯特公爵大厦的电梯上楼时，听得楼梯上有轻快急促的脚步声一路奔上来，不由得心头疑惧，打了个寒噤。原来只是个电报投递员；两人一道到了公寓门口，她急急地问：「是不是莱克斯顿家的？」
+末了她乘着肯特公爵大厦的电梯上楼时，听得楼梯上有轻快急促的脚步声一路奔上来，不由得心头疑惧，打了个寒噤。原来只是个电报投递员；两人一道到了公寓门口，她急急地问：“是不是莱克斯顿家的？”
 
-「是的，太太，是『莱克斯顿太太』收。」说着他把电报递给了她。
+“是的，太太，是‘莱克斯顿太太’收。”说着他把电报递给了她。
 
 她回到卧室，撕开牛皮纸信封，头一眼先落在署名上：
 
@@ -6813,7 +6790,7 @@ She opened her eyes and smiled for the first time that day, a radiant, secretly 
 
 ===Chinese===
 
-她阖上双眼，存心重温起游艇上拉什沃思那最后一个悠长而炽烈的拥抱。恍然间，她又听见他脱口喊出那句炽烈而伤心的痴语：「*你要是自由之身，该有多好！*」
+她阖上双眼，存心重温起游艇上拉什沃思那最后一个悠长而炽烈的拥抱。恍然间，她又听见他脱口喊出那句炽烈而伤心的痴语：“*你要是自由之身，该有多好！*”
 
 怎么样？如今她自由了，纵使她开始意识到，这代价也许骇人。即便如此，她之成为拉什沃思的妻子，也不过是几个月、也许几个星期之内的事了。
 
@@ -6833,7 +6810,7 @@ Going into the hall, she called out, in almost a joyous voice, “Nurse? Here I 
 
 约翰·奥拉姆？好古怪的名字。他既是位律师，想必装着电话。午饭后她要立刻打给他，请他来见她。
 
-她走进门厅，用近乎欢快的声音喊道：「护士？我来了！真对不起，让您久等了。」
+她走进门厅，用近乎欢快的声音喊道：“护士？我来了！真对不起，让您久等了。”
 
 ===Original===
 
@@ -6861,11 +6838,11 @@ The nurse was the more secretly astonished at the newly made widow’s look of c
 
 ===Chinese===
 
-不过，如果说艾薇在不知不求之间有理由感激布拉德菲尔德护士，布拉德菲尔德护士眼下也有大大的理由感激艾薇。能继续留在这套豪华公寓里，过几天安静舒适的日子，而不必回到那所寄宿舍去——两桩看护差事之间，那是她唯一可称「家」的地方——这对她实在非同小可。
+不过，如果说艾薇在不知不觉之间有理由感激布拉德菲尔德护士，布拉德菲尔德护士眼下也有大大的理由感激艾薇。能继续留在这套豪华公寓里，过几天安静舒适的日子，而不必回到那所寄宿舍去——两桩看护差事之间，那是她唯一可称“家”的地方——这对她实在非同小可。
 
-她已经得知——而且为此惊惶不已——倘若这桩疑案能澄清到提起谋杀审判的地步，她将成为控方的重要证人（witness for the Crown）。
+她已经得知——而且为此惊惶不已——倘若这桩疑案能澄清到提起谋杀审判的地步，她将成为控方的重要证人。难怪今天她心烦意乱得食不下咽，望着艾薇显然津津有味地享用摆在面前的丰盛午餐，心中颇觉诧异。
 
-这位新居孀的妇人一脸快活气色，护士愈觉暗暗称奇，因为她深知「小莱克斯顿太太」手头拮据，拮据得够呛。
+这位新居孀的妇人一脸快活气色，护士愈觉暗暗称奇，因为她深知“小莱克斯顿太太”手头拮据，拮据得够呛。
 
 ===Original===
 
@@ -6877,11 +6854,11 @@ As if something of what she was thinking flashed from the nurse’s mind to hers
 
 ===Chinese===
 
-那天一整个上午，尤其是临近晌午那阵子，讨账的商家走马灯似的登门，要求立即清偿欠款。有的由厨娘出面应付了过去，有的则由布拉德菲尔德护士亲自接待。至于艾薇，他们中间随便哪一个，她都断然拒不接见。「我眼下当真是一文不名，」她曾黯然说道，「不过到时候，每一笔账自然都会付清。」
+那天一整个上午，尤其是临近晌午那阵子，讨账的商家走马灯似的登门，要求立即清偿欠款。有的由厨娘出面应付了过去，有的则由布拉德菲尔德护士亲自接待。至于艾薇，他们中间随便哪一个，她都断然拒不接见。“我眼下当真是一文不名，”她曾黯然说道，“不过到时候，每一笔账自然都会付清。”
 
 前几天她借给莱克斯顿太太的那十英镑，到底还要不要得回来，布拉德菲尔德护士甚至已经开始犯嘀咕了。不过这一点心事，还不至于像艾薇·莱克斯顿那些家境小康的朋友似的叫她烦恼。她甚至对自己说，不管怎样，她如今享着的这份安逸清静，早抵得过十个英镑了。
 
-仿佛护士心里正想的有几分闪进了她的脑子，艾薇突然开口：「我不久就会有大把的钱了，护士。手头一有进项，我马上就把您好心借给我的那笔钱还您。」
+仿佛护士心里正想的有几分闪进了她的脑子，艾薇突然开口：“我不久就会有大把的钱了，护士。手头一有进项，我马上就把您好心借给我的那笔钱还您。”
 
 ===Original===
 
@@ -6897,9 +6874,9 @@ Oh! what a difference to life Rushworth’s cable had made! She felt almost hyst
 
 她话音里透着实打实的诚恳，布拉德菲尔德护士宽了心。
 
-「这笔钱我只求，」她平静地说，「等你真正方便的时候再还我，莱克斯顿太太。十英镑在我自然不是小数目。不过如今我知道可怜的莱克斯顿先生没有投人寿险，也就明白您眼下必定十分艰难了。」
+“这笔钱我只求，”她平静地说，“等你真正方便的时候再还我，莱克斯顿太太。十英镑在我自然不是小数目。不过如今我知道可怜的莱克斯顿先生没有投人寿险，也就明白您眼下必定十分艰难了。”
 
-「一切都会好起来的！」艾薇脱口喊道。
+“一切都会好起来的！”艾薇脱口喊道。
 
 啊！拉什沃思这封电报，给生活带来了多大的改变啊！她心里那份欢喜与宽慰，几乎又要化作歇斯底里。
 
@@ -6913,9 +6890,9 @@ After a few moments spent by him in the hall, he was shown into the drawing-room
 
 ===Chinese===
 
-正说着，门铃响了，她急忙对侍立在桌旁布菜的女仆说：「不管来的是哪一位，务必告诉他，我不久就能把账全都付清——我希望就在这几天之内。」
+正说着，门铃响了，她急忙对侍立在桌旁布菜的女仆说：“不管来的是哪一位，务必告诉他，我不久就能把账全都付清——我希望就在这几天之内。”
 
-可这一回登门的并不是心焦的讨账商人。来客是个瘦高个子的上了年纪的男人，生着一张精明锐利的面孔，自报姓名是「奥拉姆先生」。
+可这一回登门的并不是心焦的讨账商人。来客是个瘦高个子的上了年纪的男人，生着一张精明锐利的面孔，自报姓名是“奥拉姆先生”。
 
 他在门厅里耽搁了片刻，便被引进客厅，在那里等候那位女主人——他早已对她起了强烈的好奇心。
 
@@ -6937,7 +6914,7 @@ After reading the cable, Mr. Oram had sent for his head clerk, an acute, clever
 
 拉什沃思发给约翰·奥拉姆的电报，差不多三倍于发给艾薇的那封；要旨便是：这位律师须竭尽所能，从方方面面帮助莱克斯顿太太。电报的末尾一句写道：“向莱克斯顿太太问明她开户银行的字号，将两千英镑存入她的名下。”
 
-读过电报，奥拉姆先生便叫人请来他的主任书记员——一个精明干练、名叫阿尔弗雷德·芬奇（Alfred Finch）的人，比自己年轻二十岁上下。
+读过电报，奥拉姆先生便叫人请来他的主任书记员——一个精明干练、名叫阿尔弗雷德·芬奇的人，比自己年轻二十岁上下。
 
 “你可知道住在肯特公爵大厦的姓莱克斯顿的那户人家的底细？我听说他们眼下正有什么官司缠身。”
 
@@ -6963,7 +6940,7 @@ Alfred Finch went on, speaking in a more serious tone:
 
 阿尔弗雷德·芬奇接着往下说，语气愈发郑重：
 
-“这位杰维斯·莱克斯顿先生想必是个有钱人，因为您也许记得，先生，大约十八个月前，他曾为拉什沃思小姐们（the Misses Rushworth）拟订过肯特公爵大厦一套公寓的租约。”
+“这位杰维斯·莱克斯顿先生想必是个有钱人，因为您也许记得，先生，大约十八个月前，他曾为拉什沃思小姐们拟订过肯特公爵大厦一套公寓的租约。”
 
 ===Original===
 
@@ -7085,7 +7062,7 @@ A kinder look came into the lawyer’s grave face.
 
 律师那张凝重的脸上，浮起了一丝较为温和的神色。
 
-“既然如此，莱克斯顿太太，我劝您在伯明翰银行（Birmingham Bank）的本地分行开个户。就在这附近，肯辛顿大街上。拉什沃思先生在电报里告知我，往后几个星期，您多半还要在这套公寓里住下去。”
+“既然如此，莱克斯顿太太，我劝您在伯明翰银行的本地分行开个户。就在这附近，肯辛顿大街上。拉什沃思先生在电报里告知我，往后几个星期，您多半还要在这套公寓里住下去。”
 
 “我很愿意。”她低声说。
 
@@ -7187,7 +7164,7 @@ Mr. Oram looked at her with scarce concealed contempt.
 
 ===Chinese===
 
-“我想，您必须授权我延请一位出庭律师（counsel），在据我所知即将开庭的死因研讯（inquest）上代表您。”
+“我想，您必须授权我延请一位出庭律师，在据我所知即将开庭的死因研讯上代表您。”
 
 “什么是出庭律师？”艾薇问。
 
@@ -7195,10 +7172,7 @@ Mr. Oram looked at her with scarce concealed contempt.
 
 奥拉姆先生望着她，几乎不加掩饰地露出轻蔑。
 
-“出庭律师，”他干巴巴地答道，“就是出庭律师界（the Bar）里的任何一位。不过自然有高下之分，如您俯允，我将为您延请一位在此类案件上阅历烂熟的先生。”
-
----
-
+“出庭律师，”他干巴巴地答道，“就是出庭律师界里的任何一位。不过自然有高下之分，如您俯允，我将为您延请一位在此类案件上阅历烂熟的先生。”
 ===Original===
 
 The next morning Mr. Oram arrived at his office early, and, after glancing over his letters, he had just made out a cheque for two thousand pounds to “the order of Mrs. Ivy Lexton,” when a card was brought into his private room. But before he looked at the card he had already fully made up his mind that he could see no one, however important their business might be, till his return from Kensington.
@@ -7215,7 +7189,7 @@ His feeling was not shared by his head clerk. Alfred Finch was already keenly in
 
 第二天一早，奥拉姆先生便到了事务所，翻过信件之后，刚开出一张两千英镑的支票，收款人为“艾薇·莱克斯顿太太”，一张名片就送进了他的私室。可还没去看那名片，他已完全拿定主意：从肯辛顿回来之前，无论来人的事务多么紧要，他一概不见。
 
-律师同他的主任书记员阿尔弗雷德·芬奇，早已商讨过由谁代表莱克斯顿太太出席死因研讯，以及围绕杰维斯·莱克斯顿离奇之死可能陆续进行的其他种种程序。俗话说得好，钱不成问题，他们已为她选定了一位出庭律师——据他们所知，办那类旁听代理（watching brief）的案子，再没有比他更稳妥的人选。
+律师同他的主任书记员阿尔弗雷德·芬奇，早已商讨过由谁代表莱克斯顿太太出席死因研讯，以及围绕杰维斯·莱克斯顿离奇之死可能陆续进行的其他种种程序。俗话说得好，钱不成问题，他们已为她选定了一位出庭律师——据他们所知，办那类旁听代理的案子，再没有比他更稳妥的人选。
 
 老律师着实懊恼，迈尔斯·拉什沃思竟让他同这桩他私下称作“极不痛快的事务”的案子沾上了关系。
 
@@ -7249,7 +7223,7 @@ Finch smiled, “They say it’s likely to be the most important case of the kin
 
 “哦，没有，先生，没有她什么把柄。恰恰相反，风闻是说，那个涉嫌的男人为她神魂颠倒，而她呢，可以说不过同他调调情罢了。莱克斯顿太太似乎是在全然不自觉的情形下，把他的底细捅给了主办此案的那位刑事调查部探长。”
 
-芬奇笑了：“他们说，这多半会是很久以来老贝利（Old Bailey）所审理的最重大的一桩同类案子。公众也正巴望着再来一桩谋杀疑案呢。”
+芬奇笑了：“他们说，这多半会是很久以来老贝利所审理的最重大的一桩同类案子。公众也正巴望着再来一桩谋杀疑案呢。”
 
 ===Original===
 
@@ -7267,7 +7241,7 @@ And now, just as he was reaching out for his hat and coat, feeling more perturbe
 
 “要是你的消息不差，芬奇，这案子可没什么离奇可言。”奥拉姆先生冷冷地说。
 
-“离奇就离奇在莱克斯顿太太身上，先生——都说她是位非常标致时髦的小个子太太——是她要给这案子添上离奇和轰动。她将出任控方（the Crown，即检察机关）的主要证人。”
+“离奇就离奇在莱克斯顿太太身上，先生——都说她是位非常标致时髦的小个子太太——是她要给这案子添上离奇和轰动。她将出任控方的主要证人。”
 
 听了这番话，奥拉姆先生心绪大为不宁。
 
@@ -7313,7 +7287,7 @@ He could see she was very much disturbed, and he drew forward a chair. After all
 
 ===Chinese===
 
-然而，独自穿过私室那扇呢绒门（baize door）进来的，只有奥拉姆先生的老朋友、老委托人。格雷托雷克斯太太把伊妮德留在了等候室里，因为有些话她知道自己非说不可，而她觉得，这些话只能同律师单独讲。
+然而，独自穿过私室那扇呢绒门进来的，只有奥拉姆先生的老朋友、老委托人。格雷托雷克斯太太把伊妮德留在了等候室里，因为有些话她知道自己非说不可，而她觉得，这些话只能同律师单独讲。
 
 她望着老律师那张严峻的脸——虽然脸上的神情比平日略见柔和——纵然她素来刚毅，此刻也不禁气短。
 
@@ -7551,7 +7525,7 @@ But the moments, the minutes, the quarters of an hour slipped by, and Mr. Oram 
 
 难怪她此刻坐立不安地等着老律师登门，带她去银行。两千镑？好大一笔钱哪！这么一笔款子，哪怕四分之一，能全然由她随意支配，艾薇也是生平头一遭。早年间杰维斯还是个有钱人的时候，她也从没有过一份固定的用度。她只管赊账，杰维斯便一面好脾气地嘟囔，一面把钱付清。
 
-可是时刻一分一分、一刻一刻地溜了过去，奥拉姆先生却迟迟不来。会出了什么事呢？昨天她已不安地觉察到，迈尔斯·拉什沃思的这位律师不喜欢她，而且觉得拉什沃思对她的那份兴趣莫名其妙、无从解释，于是她开始觉得自己——用她心里的话说——彻底「慌了神」。
+可是时刻一分一分、一刻一刻地溜了过去，奥拉姆先生却迟迟不来。会出了什么事呢？昨天她已不安地觉察到，迈尔斯·拉什沃思的这位律师不喜欢她，而且觉得拉什沃思对她的那份兴趣莫名其妙、无从解释，于是她开始觉得自己——用她心里的话说——彻底“慌了神”。
 
 ===Original===
 
@@ -7567,7 +7541,7 @@ Mr. Oram walked into the drawing-room, and then, very deliberately, he shut the
 
 终于，她听见电梯在公寓门外停住。这是兆着什么？是奥拉姆先生携着那张丰厚的支票，如她所盼地来了，还是她——可怜的小艾薇——又要添新的麻烦？
 
-跟着她倒抽了一口气——却是一声欢喜，因为她听见了律师那冷冰冰的嗓音，正问她在不在家。不等女仆开门，她已自己拉开了客厅的门，扬声喊道：「是奥拉姆先生吗？」
+跟着她倒抽了一口气——却是一声欢喜，因为她听见了律师那冷冰冰的嗓音，正问她在不在家。不等女仆开门，她已自己拉开了客厅的门，扬声喊道：“是奥拉姆先生吗？”
 
 同男人打交道时她天生满腹机变，这位律师虽说比约定时间晚了一个多钟头，她连一句轻轻的责备也不出口。
 
@@ -7587,9 +7561,9 @@ She looked at him, wondering what this really meant, and a tide of dismay welled
 
 一阵发呕的恐惧再次袭上艾薇心头。他神情严峻、冷面拒人，正像某一种男人捎来坏消息时的那副模样。
 
-「抱歉我来迟了，」他唐突地说，「可我实在没法子。支票我带来了，过几分钟咱们就去银行。不过在此之前，我想告诉您，莱克斯顿太太：事态有了变化，凡是牵涉您丈夫之死而可能引起的诉讼，我都不能再担任您的律师了。」
+“抱歉我来迟了，”他唐突地说，“可我实在没法子。支票我带来了，过几分钟咱们就去银行。不过在此之前，我想告诉您，莱克斯顿太太：事态有了变化，凡是牵涉您丈夫之死而可能引起的诉讼，我都不能再担任您的律师了。”
 
-他清了清嗓子，接着说：「我既不能为您办事，就会替您寻一位一流的人物，他花在您的事务上的工夫，多半会远比我所能抽出的多。」
+他清了清嗓子，接着说：“我既不能为您办事，就会替您寻一位一流的人物，他花在您的事务上的工夫，多半会远比我所能抽出的多。”
 
 她望着他，猜不透这话究竟是什么意思，一股惶乱的潮水从心底涌了上来。
 
@@ -7605,11 +7579,11 @@ He was wondering whether she was yet aware that Roger Gretorex had been arrested
 
 ===Chinese===
 
-「可是拉什沃思先生，」她结结巴巴地开口道，「就在今早我才收到的电报里，还重新对我说过，您会尽力帮我一切的，奥拉姆先生？」
+“可是拉什沃思先生，”她结结巴巴地开口道，“就在今早我才收到的电报里，还重新对我说过，您会尽力帮我一切的，奥拉姆先生？”
 
 那封措辞亲昵的长电报，她本没打算说给任何人听。那是头一回，拉什沃思容许了那么一点他那抑制不住的狂喜——因得知她如今自由了而生的狂喜——穿透那字斟句酌的电文透了出来。在她看来，谁也不能无视像迈尔斯·拉什沃思这样一位大人物、尤其是这样一位有钱人的意愿。在艾薇听来，金钱开口说话的声音，盖得过生活里其余的一切声响。可是叫她狼狈的是，约翰·奥拉姆偏偏不吃这一套。
 
-「这我知道，」这一回他语气和气了些，「拉什沃思先生自然盼着我能效劳，我办不到，也很抱歉。可是我发现——」说到这里他停住了，在她看来一停便停了许久。
+“这我知道，”这一回他语气和气了些，“拉什沃思先生自然盼着我能效劳，我办不到，也很抱歉。可是我发现——”说到这里他停住了，在她看来一停便停了许久。
 
 他正在盘算，她是否已经知道罗杰·格雷托雷克斯已被逮捕，罪名是谋害她的丈夫。这件事早已刊在今晚各报的所有早期版面上，满城招贴了。
 
@@ -7625,11 +7599,11 @@ Ivy looked so frightened that for a moment he thought she was going to faint.
 
 ===Chinese===
 
-「实情是，」他又开口了，声调更冷，「不单是我，先父在我之前，祖父又在先父之前，都是格雷托雷克斯家的法律代理人。」
+“实情是，”他又开口了，声调更冷，“不单是我，先父在我之前，祖父又在先父之前，都是格雷托雷克斯家的法律代理人。”
 
-血色涌上艾薇的脸。她分辩道：「可这有什么妨碍呢，奥拉姆先生？」
+血色涌上艾薇的脸。她分辩道：“可这有什么妨碍呢，奥拉姆先生？”
 
-「嗯，有的，很遗憾，确有妨碍，莱克斯顿太太。罗杰·格雷托雷克斯昨晚被捕，罪名是毒死杰维斯·莱克斯顿先生，这您想必已经知道。他已把自己的利益托付到我手里。您若雇用与这个被控谋杀您丈夫的人同一位律师，于您并无好处。我确信，」他清了清嗓子，「人们推测格雷托雷克斯医生的作案动机是什么，您是知道的——倘若他被控的罪名成立的话？」
+“嗯，有的，很遗憾，确有妨碍，莱克斯顿太太。罗杰·格雷托雷克斯昨晚被捕，罪名是毒死杰维斯·莱克斯顿先生，这您想必已经知道。他已把自己的利益托付到我手里。您若雇用与这个被控谋杀您丈夫的人同一位律师，于您并无好处。我确信，”他清了清嗓子，“人们推测格雷托雷克斯医生的作案动机是什么，您是知道的——倘若他被控的罪名成立的话？”
 
 艾薇显得那样惊惶，一时他竟以为她要晕过去了。
 
@@ -7649,9 +7623,9 @@ She sank down into a chair.
 
 她颓然跌坐进一把椅子里。
 
-「这太可怕了——太可怕了！」她呜咽道。
+“这太可怕了——太可怕了！”她呜咽道。
 
-「是可怕，莱克斯顿太太。您也顺便看清了我的处境了吧？昨天我来见您的时候，自然没有把我的朋友兼当事人罗杰·格雷托雷克斯医生，同您丈夫之死周围那些离奇神秘的情形联系起来。您似乎向苏格兰场来见您的那个探长作了陈述，我还没有见到副本；但我得知，您招认了几件事，对我的当事人十分不利。」
+“是可怕，莱克斯顿太太。您也顺便看清了我的处境了吧？昨天我来见您的时候，自然没有把我的朋友兼当事人罗杰·格雷托雷克斯医生，同您丈夫之死周围那些离奇神秘的情形联系起来。您似乎向苏格兰场来见您的那个探长作了陈述，我还没有见到副本；但我得知，您招认了几件事，对我的当事人十分不利。”
 
 ===Original===
 
@@ -7665,11 +7639,11 @@ It was strange what a feeling of repugnance, almost of horror, this beautiful gi
 
 ===Chinese===
 
-「那个人逼得我好紧！我并不想伤害罗杰啊，」她喊道，并且自以为说的全是实话。
+“那个人逼得我好紧！我并不想伤害罗杰啊，”她喊道，并且自以为说的全是实话。
 
 二十分钟后，两人从银行出来，奥拉姆先生平静地说：
 
-「如果您允许，莱克斯顿太太，我想把您托给我的一位老友——一位极干练的律师，名叫帕克斯顿-史密斯（Paxton-Smith）。他不但会一般性地照应您的利益，而且您尽可信赖他给您出最稳妥的主意。我若在您的位置，就一定对他坦诚相告：凡与您丈夫生前及死时相关的一切，无一隐瞒。」
+“如果您允许，莱克斯顿太太，我想把您托给我的一位老友——一位极干练的律师，名叫帕克斯顿-史密斯。他不但会一般性地照应您的利益，而且您尽可信赖他给您出最稳妥的主意。我若在您的位置，就一定对他坦诚相告：凡与您丈夫生前及死时相关的一切，无一隐瞒。”
 
 说来奇怪，这个美丽的姑娘——她看上去就像个姑娘——竟叫他生出一种近乎憎惧的厌恶之感。可他对自己说——他也力求存心公道——这多半是缘于那天早晨罗杰·格雷托雷克斯的母亲说起艾薇·莱克斯顿时的那番口吻。
 
@@ -7685,13 +7659,13 @@ She was gazing at him with affrighted eyes. Tell the truth, the whole truth, and
 
 ===Chinese===
 
-「把您所知的真相告诉帕克斯顿-史密斯先生——真相，全部真相，除真相外别无他言，」他接着说，「许多女士同法律顾问面谈时，总忍不住要瞒下点什么。再没有比这更错的了。帕克斯顿-史密斯先生的谨严您尽可百分百放心；他若不知道您能告诉他的一切，便无法给您出周全的主意。」
+“把您所知的真相告诉帕克斯顿-史密斯先生——真相，全部真相，除真相外别无他言，”他接着说，“许多女士同法律顾问面谈时，总忍不住要瞒下点什么。再没有比这更错的了。帕克斯顿-史密斯先生的谨严您尽可百分百放心；他若不知道您能告诉他的一切，便无法给您出周全的主意。”
 
 她睁着一双惊恐的眼睛直望着他。真相，全部真相，除真相外别无他言？哎呀，她连想一想都无从想起！可即便如此，老律师的话还是打动了她。唉，为什么，噢，为什么，她当时竟忍不住要对那个苏格兰场来的人，说出关于罗杰和他对她的爱情的那半真半假的话？到如今，她已明白谁也不曾疑心她，当初是着了什么魔才招出那句危险的话来，她几乎已经忘了。
 
-「我听说，您要做控方的头号证人了，」奥拉姆先生郑重地说。
+“我听说，您要做控方的头号证人了，”奥拉姆先生郑重地说。
 
-「我不知道这个！做那个是什么意思？」艾薇颤声问。
+“我不知道这个！做那个是什么意思？”艾薇颤声问。
 
 ===Original===
 
@@ -7705,13 +7679,13 @@ He looked down fixedly into her face. What lay hidden behind those lovely eyes, 
 
 ===Chinese===
 
-「这意味着，」他干巴巴地说，「控方正指望您助他们一臂之力，证明罗杰·格雷托雷克斯成了人类中最可鄙的那一种东西——一个下手缓慢、暗中进行投毒的毒物犯——好叫您得以脱身自由，去做他的妻子。」
+“这意味着，”他干巴巴地说，“控方正指望您助他们一臂之力，证明罗杰·格雷托雷克斯成了人类中最可鄙的那一种东西——一个下手缓慢、暗中进行投毒的毒物犯——好叫您得以脱身自由，去做他的妻子。”
 
 她不由自主地收住脚步，仰起眼直盯着他，仿佛被他的一席话摄住了魂。
 
 他低头定定地凝视她的脸。那双可爱的眼睛、那只精巧的小嘴后面，究竟藏着什么呢？——只是照他的眼光看来，那张小嘴如今已被一抹猩红的唇膏糟蹋了。
 
-「唯有上帝洞悉万人心中的隐秘，莱克斯顿太太。我未曾问过您，也不打算问您，是否相信那个不幸的年轻人犯下了他被控的那桩可怕罪行——他即将为此案出庭，生死在此一搏。但只要您心中有半点疑惑，尤其若您相信他是无辜的，我便恳切地求您，从今往后，斟酌掂量您说出的每一个字。」
+“唯有上帝洞悉万人心中的隐秘，莱克斯顿太太。我未曾问过您，也不打算问您，是否相信那个不幸的年轻人犯下了他被控的那桩可怕罪行——他即将为此案出庭，生死在此一搏。但只要您心中有半点疑惑，尤其若您相信他是无辜的，我便恳切地求您，从今往后，斟酌掂量您说出的每一个字。”
 
 ===Original===
 
@@ -7731,7 +7705,7 @@ Suddenly Ivy said something which very much surprised her companion, and made hi
 
 艾薇忽然说出一句叫同伴大出意外的话来，使他比先前已经不喜欢她的程度，愈发不喜欢她了。
 
-「发生的一切，您都要打电报告诉拉什沃思先生吗？」她问，声调里带着惊惶。
+“发生的一切，您都要打电报告诉拉什沃思先生吗？”她问，声调里带着惊惶。
 
 ===Original===
 
@@ -7747,18 +7721,15 @@ Though deep in her heart she was glad to be seeing the last of Mr. Oram, she kn
 
 ===Chinese===
 
-「拉什沃思先生会原原本本得知，开普敦（Cape Town）各报愿意刊登些什么，以及您愿意打给他些什么。他并没有要我同他通消息，我也不打算那样做。」
+“拉什沃思先生会原原本本得知，开普敦各报愿意刊登些什么，以及您愿意打给他些什么。他并没有要我同他通消息，我也不打算那样做。”
 
-他伸出手来。「现在我得告辞了，莱克斯顿太太。我设法让帕克斯顿-史密斯先生午饭前给您去电话，那时他再同您约时见面。如果允许，我想赠您一句忠告。就是：无论诱惑多大，一概拒绝向任何人吐露任何牵涉您丈夫之死的事——当然，帕克斯顿-史密斯先生除外。」
+他伸出手来。“现在我得告辞了，莱克斯顿太太。我设法让帕克斯顿-史密斯先生午饭前给您去电话，那时他再同您约时见面。如果允许，我想赠您一句忠告。就是：无论诱惑多大，一概拒绝向任何人吐露任何牵涉您丈夫之死的事——当然，帕克斯顿-史密斯先生除外。”
 
-「那我再也见不着您了？」她问。
+“那我再也见不着您了？”她问。
 
 虽然她心底深处巴不得就此送走奥拉姆先生、再不见他，可她也知道，在伦敦，他是她同迈尔斯·拉什沃思之间唯一的纽带。
 
-「倘若拉什沃思先生来电报吩咐，那么凡他愿意经我转交的钱款或口信，我自然一一转到您手上。但除此之外，很显然，为您自身的利益计，罗杰·格雷托雷克斯的法律顾问不该再与您有任何往来。」
-
----
-
+“倘若拉什沃思先生来电报吩咐，那么凡他愿意经我转交的钱款或口信，我自然一一转到您手上。但除此之外，很显然，为您自身的利益计，罗杰·格雷托雷克斯的法律顾问不该再与您有任何往来。”
 ===Original===
 
 That same afternoon Philip Paxton-Smith had his first interview with Ivy Lexton. Unlike John Oram, he took an instant fancy to the prettiest client and most attractive little woman, so he told himself, that a Providence which was apt to be kind in that way to the shrewd and popular solicitor had ever sent his way.
@@ -7771,11 +7742,11 @@ She also managed to convey to her new friend’s sympathetic ears what manner of
 
 ===Chinese===
 
-就在当天下午，菲利普·帕克斯顿-史密斯（Philip Paxton-Smith）同艾薇·莱克斯顿作了第一次面谈。同约翰·奥拉姆不同，他一见便喜欢上了这位当事人——照他心里的说法，老天爷一向惯用这类恩典照顾他这位精明而得人缘的律师，而这回送到他跟前的，是最漂亮的委托人、最动人的小女人。
+就在当天下午，菲利普·帕克斯顿-史密斯同艾薇·莱克斯顿作了第一次面谈。同约翰·奥拉姆不同，他一见便喜欢上了这位当事人——照他心里的说法，老天爷一向惯用这类恩典照顾他这位精明而得人缘的律师，而这回送到他跟前的，是最漂亮的委托人、最动人的小女人。
 
 于是不出几分钟，艾薇便发觉自己几乎快快活活地同他聊了起来。
 
-他毫不做作、简直入了神地听她动情地讲她同罗杰·格雷托雷克斯初识的经过——半真半假。讲那年轻人如何一眼便「迷上了她」，她又如何眼看着那番炽烈的爱情表白逼来，如何躲闪招架。
+他毫不做作、简直入了神地听她动情地讲她同罗杰·格雷托雷克斯初识的经过——半真半假。讲那年轻人如何一眼便“迷上了她”，她又如何眼看着那番炽烈的爱情表白逼来，如何躲闪招架。
 
 她还设法让这位新朋友那双富有同情的耳朵，听进了她此刻但愿世人相信杰维斯·莱克斯顿生前是怎样一种人：性情随和，脾气好，疼她爱她，却又彻头彻尾自私，挥霍得吓人；两人不一道出门寻欢作乐的时候，他便大把时光泡在俱乐部里。
 
@@ -7791,13 +7762,13 @@ Philip Paxton-Smith was both a clever man and a clever lawyer. But “this dear 
 
 ===Chinese===
 
-「可怜的孤单单的小女人，」律师心里说，「真正的奇迹倒在于，她居然还守身如玉到这个地步。」
+“可怜的孤单单的小女人，”律师心里说，“真正的奇迹倒在于，她居然还守身如玉到这个地步。”
 
-帕克斯顿-史密斯同他的合伙人做的生意，与约翰·奥拉姆如今身为高级合伙人的那家事务所大不相同。他们经手的多是些被宽泛地称作「社交界案件」的官司，而帕克斯顿-史密斯本人算得上个快活的单身汉，伦敦那个仿佛专为寻欢作乐而活的圈子里，常常见得着他的身影。男人们都喜欢他。至于女人么，唔，他喜欢女人——女人们也喜欢他。
+帕克斯顿-史密斯同他的合伙人做的生意，与约翰·奥拉姆如今身为高级合伙人的那家事务所大不相同。他们经手的多是些被宽泛地称作“社交界案件”的官司，而帕克斯顿-史密斯本人算得上个快活的单身汉，伦敦那个仿佛专为寻欢作乐而活的圈子里，常常见得着他的身影。男人们都喜欢他。至于女人么，唔，他喜欢女人——女人们也喜欢他。
 
 同艾薇·莱克斯顿的第一次面谈中，他自信已赢得了她的全部信任，便巧妙地引着她说出她同奥平顿探长那番谈话几乎一字不差的逐句汇报。虽然听到她招认的内容时，他有一两次摇了摇头，但他对她做成了一件事——一件他对自己偏偏做不到的事：使她相信，同那个主持她丈夫之死初步调查的人周旋，总的来说她做得明智，而非失策。
 
-菲利普·帕克斯顿-史密斯既是个聪明人，又是个精明的律师。可是这位他已经私底下唤作「亲爱的小女人」的当事人，却比他更胜一筹。那天下午他同艾薇·莱克斯顿一起消磨了两个半钟头，倘若有什么身外之物能在这时候让他明白：事实上她已把他骗得那么彻底，骗得他相信她具备她恰恰没有的一切品性——他该会何等惊愕啊！
+菲利普·帕克斯顿-史密斯既是个聪明人，又是个精明的律师。可是这位他已经私底下唤作“亲爱的小女人”的当事人，却比他更胜一筹。那天下午他同艾薇·莱克斯顿一起消磨了两个半钟头，倘若有什么身外之物能在这时候让他明白：事实上她已把他骗得那么彻底，骗得他相信她具备她恰恰没有的一切品性——他该会何等惊愕啊！
 
 ===Original===
 
@@ -7813,10 +7784,7 @@ Not only did the genial lawyer inspire her with confidence, but she was naturall
 
 至于艾薇，帕克斯顿-史密斯走后，她比奥平顿探长的名片初次递到她面前那可怕一刻以来的任何时候，都更快活。
 
-这位和蔼可亲的律师不仅令她生出信任，而且她说的什么他信什么，自然又叫她高兴又叫她宽心。感到他「喜欢」她、感到他必会竭尽全力帮她捱过这一段——连她自己也明白将要临头的——凶险忧煎的时日，是何等的安慰，何等的精神支柱啊。
-
----
-
+这位和蔼可亲的律师不仅令她生出信任，而且她说的什么他信什么，自然又叫她高兴又叫她宽心。感到他“喜欢”她、感到他必会竭尽全力帮她捱过这一段——连她自己也明白将要临头的——凶险忧煎的时日，是何等的安慰，何等的精神支柱啊。
 ===Original===
 
 By the morning following the day of Ivy’s first memorable interview with her lawyer, it was obvious to all those concerned with the case that what was already called “The Lexton Mystery” was going to develop into a cause célèbre.
@@ -7829,7 +7797,7 @@ Had she loved in secret the good-looking young doctor who had almost certainly s
 
 ===Chinese===
 
-艾薇同她的律师作了那第一次难忘的面谈，到第二天早晨，凡与本案有牵连的人都已看得明白：这件已经被人称作「莱克斯顿疑案」的案子，注定要闹成一桩轰动一时的名案（cause célèbre）。
+艾薇同她的律师作了那第一次难忘的面谈，到第二天早晨，凡与本案有牵连的人都已看得明白：这件已经被人称作“莱克斯顿疑案”的案子，注定要闹成一桩轰动一时的名案。
 
 杰维斯·莱克斯顿的年轻遗孀其人，已经在成千上万的报纸读者中间变得举足轻重起来——说实在的，成了人人瞩目的焦点。随着初冬那些昏暗的日子一天天过去，男男女女们唇枪舌剑地争个不休：她究竟是仰慕者们描绘的那种甜美、全然无辜、毫无城府的女人呢，还是那种典型的自私、无心肝、挥霍无度的小狐狸精——这等字眼，正是老派人物惯于拿来形容摩登女郎和新时代的年轻女性的。
 
@@ -7849,7 +7817,7 @@ Their new mission in life, so they pretended to themselves and others, was to tr
 
 ===Chinese===
 
-东一处西一处，也有些人凑在耳朵边嘀咕，说「艾薇」说不定「也有份儿」。但在关注这类故事的浩浩公众里，他们只占一小撮，而且多半把自家的看法闷在肚里。诽谤活人是桩危险的事——尤其是诽谤一个像杰维斯·莱克斯顿的遗孀这样拥有众多热烈卫护者的女人。
+东一处西一处，也有些人凑在耳朵边嘀咕，说“艾薇”说不定“也有份儿”。但在关注这类故事的浩浩公众里，他们只占一小撮，而且多半把自家的看法闷在肚里。诽谤活人是桩危险的事——尤其是诽谤一个像杰维斯·莱克斯顿的遗孀这样拥有众多热烈卫护者的女人。
 
 那么艾薇自己呢？有一小段日子，艾薇还不知道，世人已经对她过去的念头、过去的隐秘情感、过去的生活方式，生出了莫大的兴致。
 
@@ -7871,7 +7839,7 @@ The women who gathered round Ivy Lexton during those days were not all inspired 
 
 这些轻浮、好心、无心无肺的男男女女，全都把一件事视作理所当然：罗杰·格雷托雷克斯是为了爱艾薇·莱克斯顿而行的凶。她身边有些男人甚至还半含笑意地暗示，那可怜家伙的动机，他们太能理解了。
 
-其中一个——就是去年秋天长伴她出游的那位阔绰游闲的单身汉，杰维斯死的那晚在戏院和夜宴上给她充任护花使者的那一位——竟对她说：「换了我是他，我也不敢担保自己不干出同样的事来！说到底，『机会造罪行』嘛。」
+其中一个——就是去年秋天长伴她出游的那位阔绰游闲的单身汉，杰维斯死的那晚在戏院和夜宴上给她充任护花使者的那一位——竟对她说：“换了我是他，我也不敢担保自己不干出同样的事来！说到底，‘机会造罪行’嘛。”
 
 可是这句话虽让她得了安慰，也让她挨了蜇；因为这句老生常谈里裹着的可怕真理有多大分量，此刻普天之下，再没有第二个人比她知道得更清楚了。
 
@@ -7895,7 +7863,7 @@ But at last everything was “in order”; so Paxton-Smith put it to the woman t
 
 杰维斯·莱克斯顿太太留着伦敦不走的现成借口有的是：从格雷托雷克斯被捕到开审之间那段不算太长的日子里，种种拖拖拉拉的法律程序接踵而来，而公众对它们的所知，恰恰只到勾起好奇而永不能满足的地步。
 
-但终于一切都「就绪」了——帕克斯顿-史密斯如此对那位女子说。他发觉，自己在这位当事人身上费的心思和光阴，比他功成名就的律师生涯里任何一位当事人——无论多么迷人——都要多得多。
+但终于一切都“就绪”了——帕克斯顿-史密斯如此对那位女子说。他发觉，自己在这位当事人身上费的心思和光阴，比他功成名就的律师生涯里任何一位当事人——无论多么迷人——都要多得多。
 
 ===Original===
 
@@ -7912,9 +7880,6 @@ Of that passion of love which can assume so infinite a variety of shapes and dis
 倘若有什么促狭鬼附在他耳边报信，说每天早晨——有时晚上也有——艾薇都会收到一封长长的电报，满怀同情与支持，而且随着日子一天天过去，还裹着掩饰不住的如火情热！他该多么惊愕，多么恼火啊！
 
 爱情的这种热狂能变幻出无穷无尽的形貌与伪装，艾薇·莱克斯顿阅历过的刺激体验不可谓不多，却从没有一样像这样称心遂意——从千万里外、隔着一片朦胧传到她身边，来自那个男人；而为了这个男人，正如她如今隐约明白的，她至少是甘冒过一场身败名裂、死得凄惨的风险的。
-
----
-
 ===Original===
 
 Ivy, for once, was quite alone, lying down in the drawing-room, reading a magazine, one evening, when suddenly the door opened.
@@ -7929,11 +7894,11 @@ But it was a firm and very clear voice that exclaimed: “I did not write and as
 
 一天傍晚，艾薇难得独自一人，正躺在客厅里翻一本杂志，房门忽然开了。
 
-「格雷托雷克斯太太想见您，太太，」女仆说，声音里带着紧张。
+“格雷托雷克斯太太想见您，太太，”女仆说，声音里带着紧张。
 
 艾薇从沙发上跳起来。就着立在臂弯旁那盏阅读灯的罩光，她看见一个高高的、幽灵般的人影正往屋里走来。
 
-可开口的却是一副坚定而清朗的嗓音：「我没有写信求您接待我，莱克斯顿太太，因为怕您会回一个『不』字。我这样登门，并非奉奥拉姆先生之命，可我知道，他跟我一样存着疑心：您可真的明白，我儿子眼下正站在怎样的致命险境里？」
+可开口的却是一副坚定而清朗的嗓音：“我没有写信求您接待我，莱克斯顿太太，因为怕您会回一个‘不’字。我这样登门，并非奉奥拉姆先生之命，可我知道，他跟我一样存着疑心：您可真的明白，我儿子眼下正站在怎样的致命险境里？”
 
 ===Original===
 
@@ -7947,11 +7912,11 @@ These clear, passionless questions gave Ivy no opportunity for the display of he
 
 ===Chinese===
 
-「快请坐，」艾薇低声道。
+“快请坐，”艾薇低声道。
 
-她对罗杰·格雷托雷克斯的母亲涌起一阵又气又怕的情绪，可她已飞快打定主意，要用她所谓的「甜」来应付这位不受欢迎的来客。每当格雷托雷克斯的影子违拗她的意愿硬挤进脑海，随之而来的总有一种叫她胆寒的知觉：事到如今，他必定已经清清楚楚地知道，究竟是谁送了杰维斯·莱克斯顿的性命。
+她对罗杰·格雷托雷克斯的母亲涌起一阵又气又怕的情绪，可她已飞快打定主意，要用她所谓的“甜”来应付这位不受欢迎的来客。每当格雷托雷克斯的影子违拗她的意愿硬挤进脑海，随之而来的总有一种叫她胆寒的知觉：事到如今，他必定已经清清楚楚地知道，究竟是谁送了杰维斯·莱克斯顿的性命。
 
-「种种迹象，」格雷托雷克斯太太低声平静地说，「都对罗杰很不利。我们听说，他的出庭律师正盘算着提出一种说法，说您丈夫是自寻短见的。我来是想请问您：您可有什么能拿出来的，好给这说法添上哪怕一丝半毫的可信？莱克斯顿先生家里有没有人得过精神病？尤其是，他可曾——哪怕一回——说过，他兴许会禁不住寻了短见？」
+“种种迹象，”格雷托雷克斯太太低声平静地说，“都对罗杰很不利。我们听说，他的出庭律师正盘算着提出一种说法，说您丈夫是自寻短见的。我来是想请问您：您可有什么能拿出来的，好给这说法添上哪怕一丝半毫的可信？莱克斯顿先生家里有没有人得过精神病？尤其是，他可曾——哪怕一回——说过，他兴许会禁不住寻了短见？”
 
 这些清清楚楚、不动声色的问话，让艾薇没有机会施展她的特殊本领。她心里发慌地掂量着：面对这些明明白白的问题，究竟该怎样回答。
 
@@ -7969,11 +7934,11 @@ The older woman threw an imperceptible look round the luxurious room.
 
 让人以为她至少相信杰维斯可能自寻了短见——这样于她有利吗？她随即断定：不，划不来。凡同她丈夫打过交道的人，连同布拉德菲尔德护士和两位诊治他的医生，谁都知道那绝不可能，认下这桩事就等于自讨没趣。于是：
 
-「我从来没有听他说过这样的话，」她答道，语气里带着憾意，「当然，玩笑话是有的。」她又补了一句，像是事后想起来的，「可我知道杰维斯多么恨穷，格雷托雷克斯太太。」
+“我从来没有听他说过这样的话，”她答道，语气里带着憾意，“当然，玩笑话是有的。”她又补了一句，像是事后想起来的，“可我知道杰维斯多么恨穷，格雷托雷克斯太太。”
 
 年长的女人把这间奢华的客厅不着痕迹地扫了一眼。
 
-「可他并不穷啊，」她马上说，「他不是刚谋得一个体面的新职位么——至少我们听说如此。」
+“可他并不穷啊，”她马上说，“他不是刚谋得一个体面的新职位么——至少我们听说如此。”
 
 ===Original===
 
@@ -7987,11 +7952,11 @@ Ivy did not answer for what seemed to Mrs. Gretorex a long, long time. Then she
 
 ===Chinese===
 
-「我知道他谋得了。这正是叫这一切显得如此可怕的原因之一——」
+“我知道他谋得了。这正是叫这一切显得如此可怕的原因之一——”
 
 这时，格雷托雷克斯太太——她自己是个非常诚实的人——觉得不由得要问出一个也许危险的问题来。
 
-「我心里怎么想，何必再问您呢？不管真相怎样，您总归不相信，莱克斯顿太太，是我儿子毒死了您的丈夫吧？」
+“我心里怎么想，何必再问您呢？不管真相怎样，您总归不相信，莱克斯顿太太，是我儿子毒死了您的丈夫吧？”
 
 艾薇半晌没有作声——在格雷托雷克斯太太看来，那是很长很长的一阵子。然后她绞着手指，喊了起来：
 
@@ -8007,13 +7972,13 @@ Ivy let her eyes drop.
 
 ===Chinese===
 
-「这种事问我没用，因为我实实在在不知道该怎么想。这一切太蹊跷了！」
+“这种事问我没用，因为我实实在在不知道该怎么想。这一切太蹊跷了！”
 
-「可您总该知道罗杰是无辜的吧？」
+“可您总该知道罗杰是无辜的吧？”
 
 艾薇垂下了眼帘。
 
-「我当然愿意这么想，」她低声说。
+“我当然愿意这么想，”她低声说。
 
 ===Original===
 
@@ -8027,11 +7992,11 @@ Mrs. Gretorex got up.
 
 ===Chinese===
 
-「您愿意这么想，莱克斯顿太太？您是说，您对此还有怀疑？」
+“您愿意这么想，莱克斯顿太太？您是说，您对此还有怀疑？”
 
 艾薇又绞起了手指。
 
-「这一切太蹊跷了，」她结结巴巴地重复道。「偏偏又是格雷托雷克斯医生，是死的那天最后单独见我丈夫的人。真是不幸得很。」
+“这一切太蹊跷了，”她结结巴巴地重复道。“偏偏又是格雷托雷克斯医生，是死的那天最后单独见我丈夫的人。真是不幸得很。”
 
 格雷托雷克斯太太站起身来。
 
@@ -8047,11 +8012,11 @@ Oh, why had Mrs. Gretorex come here, just to torture her and frighten her? It w
 
 ===Chinese===
 
-「我明白了，」她声音喑哑地说。「那么您是有些倾向于相信，罗杰真的干下了这桩可怕的事——我想，是为了对您的爱？」
+“我明白了，”她声音喑哑地说。“那么您是有些倾向于相信，罗杰真的干下了这桩可怕的事——我想，是为了对您的爱？”
 
 母亲那张憔悴的脸上，倏地闪过一道可怕的谴责之色。
 
-「千万别这么说，格雷托雷克斯太太！我从没说过我觉得可怜的罗杰真干了那事！」艾薇歇斯底里地喊道。「也许杰维斯真是自尽的，可是照护士的说法，他要是自己服了毒，那毒药是从哪儿弄来的？再说罗杰又是那样死心塌地地迷着我。这一切实在太、太蹊跷了！」
+“千万别这么说，格雷托雷克斯太太！我从没说过我觉得可怜的罗杰真干了那事！”艾薇歇斯底里地喊道。“也许杰维斯真是自尽的，可是照护士的说法，他要是自己服了毒，那毒药是从哪儿弄来的？再说罗杰又是那样死心塌地地迷着我。这一切实在太、太蹊跷了！”
 
 啊，格雷托雷克斯太太为什么要上这里来，专门来折磨她、吓唬她？这太狠心了！
 
@@ -8069,11 +8034,11 @@ Ivy began to cry.
 
 于是，罗杰·格雷托雷克斯的母亲向站在她面前的这个女人——她儿子爱到身败名裂的这个女人——发出了一声绝望的哀恳，尽管她把要说的话说得相当平静。
 
-「我听说，在我儿子的审判庭上，您要做控方的头号证人？」
+“我听说，在我儿子的审判庭上，您要做控方的头号证人？”
 
 艾薇哭了起来。
 
-「是啊，」她抽噎着说。「这不可怕么——太可怕了？我受的罪仿佛还不够，竟还要再加上这一桩！」
+“是啊，”她抽噎着说。“这不可怕么——太可怕了？我受的罪仿佛还不够，竟还要再加上这一桩！”
 
 ===Original===
 
@@ -8087,13 +8052,13 @@ Ivy stopped crying. Then Roger hadn’t given her away, even to a very little ex
 
 ===Chinese===
 
-「罗杰是生是死，」格雷托雷克斯太太语气坚决地接着说，「也许就系在您说出口的话上。说到底，您和他到底是亲密的朋友呀？」
+“罗杰是生是死，”格雷托雷克斯太太语气坚决地接着说，“也许就系在您说出口的话上。说到底，您和他到底是亲密的朋友呀？”
 
 末了那句话，她说得竭力委婉，想求个缓和。
 
 艾薇止住了哭。这么说，罗杰并没有出卖她——哪怕对他母亲，也丝毫没有？知道了这一点，真叫她如释重负。
 
-「我恳求您，上了证人席（witness-box），千万看住您自己的舌头，」格雷托雷克斯太太继续说。
+“我恳求您，上了证人席，千万看住您自己的舌头，”格雷托雷克斯太太继续说。
 
 ===Original===
 
@@ -8109,18 +8074,15 @@ And then for the fourth time during this brief interview she uttered the words, 
 
 ===Chinese===
 
-「我会的！我真的会——」
+“我会的！我真的会——”
 
-「对这桩扑朔迷离到极点的事，您可想得出什么说得通的解释来么？」
+“对这桩扑朔迷离到极点的事，您可想得出什么说得通的解释来么？”
 
 她的眼睛恳求似的盯住这张美丽的小脸——这张轻浮的（格雷托雷克斯太太认定还是没脑子的）脸——这张脸的主人，罗杰至今还爱得那样死去活来。
 
-「我想了，想了，又想——」艾薇喃喃道。
+“我想了，想了，又想——”艾薇喃喃道。
 
-接着，在这场短短的会面里，她第四次说出了那句话：「这一切太蹊跷了。」
-
----
-
+接着，在这场短短的会面里，她第四次说出了那句话：“这一切太蹊跷了。”
 ===Original===
 
 As, a few minutes later, she walked down Kensington High Street, still full of bustling, happy people on shopping intent, Roger Gretorex’s mother was in an agony of doubt, wondering whether she had done well or ill in thus forcing herself on Mrs. Jervis Lexton.
@@ -8135,11 +8097,11 @@ She stepped up into a crowded omnibus at the corner of Chapel Street, and for a 
 
 几分钟后，她走在肯辛顿大街上。街上依然满是脚步匆匆、欢欢喜喜的购物人潮。罗杰·格雷托雷克斯的母亲心中疑虑如焚，不知自己这样硬闯到杰维斯·莱克斯顿太太面前，究竟是做对了还是做错了。
 
-「罗杰又是那样死心塌地地迷着我」——这句愚蠢而俗气的小话，在她耳中一遍又一遍地回响。
+“罗杰又是那样死心塌地地迷着我”——这句愚蠢而俗气的小话，在她耳中一遍又一遍地回响。
 
 迷着她？唉，这话从前不假，如今也还是不假，太不假了。直到现在，他念念不忘的好像仍是怎样免掉艾薇的痛苦，尤其是，免掉她的耻辱。
 
-在查珀尔街（Chapel Street）街角，她登上一辆拥挤的公共汽车，有一程只好站着。后来一个姑娘给她让了座，她才沉沉地坐了下去。
+在查珀尔街街角，她登上一辆拥挤的公共汽车，有一程只好站着。后来一个姑娘给她让了座，她才沉沉地坐了下去。
 
 ===Original===
 
@@ -8155,7 +8117,7 @@ Yet there can be little doubt that Roger Gretorex’s mother was the most misera
 
 然而几乎无可怀疑的是，那天夜里，在伦敦许许多多愁苦不幸的女人中间，罗杰·格雷托雷克斯的母亲是最愁苦、最不幸的一个。在她如今日日份内的煎熬之外，又添了一层感觉：她此番硬闯到莱克斯顿太太面前，若有何所得，所得的也只是害处。
 
-「我白跑了一趟！」她一走进伊伯里街（Ebury Street）那处租住寓所的起居室便喊道。她和伊妮德·登特先在一位好心的朋友家耽了两三天——虽则谁都没有明言，她们很快便觉察出，那位朋友认定罗杰几乎必是罪人——之后，才躲到这里安身。
+“我白跑了一趟！”她一走进伊伯里街那处租住寓所的起居室便喊道。她和伊妮德·登特先在一位好心的朋友家耽了两三天——虽则谁都没有明言，她们很快便觉察出，那位朋友认定罗杰几乎必是罪人——之后，才躲到这里安身。
 
 ===Original===
 
@@ -8189,9 +8151,9 @@ For the first time the widow of Jervis Lexton realised how insincere and how sha
 
 在艾薇·莱克斯顿将以控方头号证人身份出庭的前一夜，她一小时又一小时地睁眼躺着，怀着一种骇人的恐惧，惧怕着横在她面前的那场考验。
 
-她那一圈子叽叽喳喳、兴冲冲的朋友，无意之间把她吓了个不轻——他们绘声绘色地讲起格雷托雷克斯的出庭律师约瑟夫·莫洛伊爵士（Sir Joseph Molloy）对付证人惯使的手段。于是在长夜的无眠时分，艾薇打着寒噤，仿佛看见自己正面对着那个冷酷无情的盘问者。
+她那一圈子叽叽喳喳、兴冲冲的朋友，无意之间把她吓了个不轻——他们绘声绘色地讲起格雷托雷克斯的出庭律师约瑟夫·莫洛伊爵士对付证人惯使的手段。于是在长夜的无眠时分，艾薇打着寒噤，仿佛看见自己正面对着那个冷酷无情的盘问者。
 
-这位令人生畏的大律师会对她说些什么，又会从她嘴里逼出些什么——用的正是她的一个仰慕者戏称的「他的第三级审讯」（the Third Degree）？
+这位令人生畏的大律师会对她说些什么，又会从她嘴里逼出些什么——用的正是她的一个仰慕者戏称的“他的第三级审讯”？
 
 杰维斯·莱克斯顿的遗孀平生第一次认识到，如今将她团团围住的那份同情、那甜得发腻的奉承，是何等虚伪、何等浅薄。想到明天将落到她头上的事，真正觉得难过的，似乎只有两个人——弗洛拉·德斯蒙德小姐和菲利普·帕克斯顿-史密斯。
 
@@ -8207,7 +8169,7 @@ She knew Gretorex far too well to suppose, even for a moment, that he had given 
 
 ===Chinese===
 
-律师所流露的关切，使艾薇忧虑得心里发呕。他曾一连几个钟头和她在一起，力图教会她该说些什么；也就是说，在受交叉盘问（cross-examination）时，什么该承认，什么该否认。
+律师所流露的关切，使艾薇忧虑得心里发呕。他曾一连几个钟头和她在一起，力图教会她该说些什么；也就是说，在受交叉盘问时，什么该承认，什么该否认。
 
 她看得明明白白——明明白白得可怕——帕克斯顿-史密斯深怕那位了不得的约瑟夫·莫洛伊爵士一旦把她攥进掌心，不知会怎样作践她。
 
@@ -8251,7 +8213,7 @@ The nurse’s account of the ordeal she had been through filled Ivy with such fo
 
 在那无尽无休的黑夜时辰里，艾薇辗转反侧，心怀惧意，思来想去总离不了一个约瑟夫·莫洛伊爵士——这个人名，直到大约两星期之前，她还从来不曾听人说起过。
 
-布拉德菲尔德护士在证人席上捱过了一段可怕的时光。的确，昨天傍晚她向艾薇招认：约瑟夫爵士简直能叫她把黑说成白、把错说成对！他曾怀着阴森的执拗，死死咬住一点不放：在那致命的最后一个下午，她——莱克斯顿太太——被单独留下来与莱克斯顿先生相处的短短时刻；岂止如此，他几乎就要明说：倘若布拉德菲尔德护士恪尽职守、不曾出去那几分钟，杰维斯·莱克斯顿今天兴许还活着。他还唤她作「女人！」她甚至请求法官庇护她——不过那也没顶多大用。
+布拉德菲尔德护士在证人席上捱过了一段可怕的时光。的确，昨天傍晚她向艾薇招认：约瑟夫爵士简直能叫她把黑说成白、把错说成对！他曾怀着阴森的执拗，死死咬住一点不放：在那致命的最后一个下午，她——莱克斯顿太太——被单独留下来与莱克斯顿先生相处的短短时刻；岂止如此，他几乎就要明说：倘若布拉德菲尔德护士恪尽职守、不曾出去那几分钟，杰维斯·莱克斯顿今天兴许还活着。他还唤她作“女人！”她甚至请求法官庇护她——不过那也没顶多大用。
 
 护士讲述的这场磨难的经过，使艾薇满心生出不祥之兆。只要能把此后发生的一切一笔勾销，她什么都肯干，哪怕退回到从前那些暗无天日的日子——她和杰维斯挤在皮姆利科那几间寒酸公寓里度日的时候。
 
@@ -8269,7 +8231,7 @@ When passing the Piccadilly end of Bond Street, for the chauffeur, chauffeur-lik
 
 汽车穿行在拥挤的街头，一路漫漫，律师几乎始终一言不发。该说的、不该说的，他昨天已一一细心而和气地向她交代明白，又让她预演过一遍。
 
-车子经过邦德街（Bond Street）临皮卡迪利（Piccadilly）的一头——那司机一身司机的脾性，专拣最远的道走——艾薇不由得哽咽了一声。昔日夜夜欢歌的景象在她眼前浮起：就在此刻汽车被堵在车流里的那几码远的地方，她曾流连于舞池，过着老派人口中所说的花天酒地的生活。
+车子经过邦德街临皮卡迪利的一头——那司机一身司机的脾性，专拣最远的道走——艾薇不由得哽咽了一声。昔日夜夜欢歌的景象在她眼前浮起：就在此刻汽车被堵在车流里的那几码远的地方，她曾流连于舞池，过着老派人口中所说的花天酒地的生活。
 
 ===Original===
 
@@ -8295,12 +8257,9 @@ At last, after what seemed both to Paxton-Smith and to his client a long drive, 
 
 > 护士上证人席。
 
-艾薇这人虽毫无想象力，此刻也打了个寒噤。她对自己说：再过两个钟头，招贴上也许就会出现「莱克斯顿太太上证人席」的字样，或者，更糟得多的——「莱克斯顿太太受盘问」。
+艾薇这人虽毫无想象力，此刻也打了个寒噤。她对自己说：再过两个钟头，招贴上也许就会出现“莱克斯顿太太上证人席”的字样，或者，更糟得多的——“莱克斯顿太太受盘问”。
 
 这趟在帕克斯顿-史密斯和他当事人看来都漫长得可以的行程总算到了头，汽车在那座愁云满面、气象威严的巨厦一扇边门外停了下来——这座大厦的名字，老贝利，天下作恶之徒闻之无不胆寒。
-
----
-
 ===Original===
 
 What an awesome, and in some ways superb, spectacle is the scene presented by every British trial for murder! And if this is always true, even in the humblest country town Assize Court, how much more tense and awe-inspiring is what takes place in the courthouse of the Old Bailey, when the prisoner in the dock is the central figure in a murder mystery which has suddenly become world-famous. Especially is this true when the accused man is putting up a struggle, not only for his life, but what to some men really does mean more than life﻿—his honour.
@@ -8313,13 +8272,13 @@ Although the case was called the Lexton Mystery, none of the hundreds of thousan
 
 ===Chinese===
 
-英国每一场谋杀案审判，呈现出来的是何等慑人、又在某种意义上何等壮观的场面！即便在最不起眼的乡间小镇的巡回法院（Assize Court）里，这一点也总是不假；那么，当老贝利法庭的被告席上站着的，是一桩骤然间名闻全球的谋杀疑案的中心人物时，那里的情景又该何等紧张、何等震慑人心。尤其是当被告拼力相争的不只是性命，还有对某些男人来说的确重于性命的东西——他的名誉时，更是如此。
+英国每一场谋杀案审判，呈现出来的是何等慑人、又在某种意义上何等壮观的场面！即便在最不起眼的乡间小镇的巡回法院里，这一点也总是不假；那么，当老贝利法庭的被告席上站着的，是一桩骤然间名闻全球的谋杀疑案的中心人物时，那里的情景又该何等紧张、何等震慑人心。尤其是当被告拼力相争的不只是性命，还有对某些男人来说的确重于性命的东西——他的名誉时，更是如此。
 
-自战争以来，伦敦出现了一个由游手好闲、耽于逸乐之徒组成的新世界。这些人活着就是为了行乐；收入纵然起伏不定、朝不保夕，他们却总能神秘地手头宽裕，大把现钱随取随用，去挥霍在他们所谓的「寻欢作乐」上。
+自战争以来，伦敦出现了一个由游手好闲、耽于逸乐之徒组成的新世界。这些人活着就是为了行乐；收入纵然起伏不定、朝不保夕，他们却总能神秘地手头宽裕，大把现钱随取随用，去挥霍在他们所谓的“寻欢作乐”上。
 
 在组成这个新世界的人们眼里，美丽的艾薇·莱克斯顿，和和气讨喜、人缘极好的杰维斯·莱克斯顿，都是熟面孔——尤其是在他们夫妻俩欢天喜地坐吃山空的那些年头。这班人全都把罗杰·格雷托雷克斯的审判看作一出专为他们排演、供他们下注的好戏：其中更有闯劲、运气也更佳的，每天亲临老贝利，旁观那激动人心的审案进程；其余的人，则每天早晨津津有味地细读各家心爱的日报上恰好刊登的审判详报。
 
-这桩案子虽然名叫「莱克斯顿疑案」，可是千千万万追随着案情在法庭上逐日展开的罗杰·格雷托雷克斯的男女同胞，没有一个觉得它有多少「疑」可言。真正紧张有趣、构成真正谜团的，是永恒三角的最新变种——妻子、丈夫与情人三人关系的故事。
+这桩案子虽然名叫“莱克斯顿疑案”，可是千千万万追随着案情在法庭上逐日展开的罗杰·格雷托雷克斯的男女同胞，没有一个觉得它有多少“疑”可言。真正紧张有趣、构成真正谜团的，是永恒三角的最新变种——妻子、丈夫与情人三人关系的故事。
 
 ===Original===
 
@@ -8339,10 +8298,7 @@ There was yet another point which made this judicial drama appear, to use a phra
 
 老于世故的人们摇着头说，任凭浪漫的诗人与小说家如何断言，一个有头脑、受过教育的男人，绝不可能怀有这种全然单方面的痴情。像罗杰·格雷托雷克斯这样的人，在下手去干那桩可怕的事之前，无论如何总该有几分理由相信：艾薇·莱克斯顿一旦守寡，是会嫁给他的吧？
 
-还有一点，使这出司法大戏成了人们在此类场合偶尔用到的那句话所说的「一场大张旗鼓的审判」（a full-dress trial）。正义女神也许双目失明，却看得见金子的闪光。双方都不惜血本。单看辩护方延聘的出庭律师阵容，便可知供辩护支取的财力想必没有底。而在某种意义上，财力也确实没有底，因为格雷托雷克斯太太已把名下剩下的全部家财，都投进了这场为儿子性命而打的官司里。
-
----
-
+还有一点，使这出司法大戏成了人们在此类场合偶尔用到的那句话所说的“一场大张旗鼓的审判”。正义女神也许双目失明，却看得见金子的闪光。双方都不惜血本。单看辩护方延聘的出庭律师阵容，便可知供辩护支取的财力想必没有底。而在某种意义上，财力也确实没有底，因为格雷托雷克斯太太已把名下剩下的全部家财，都投进了这场为儿子性命而打的官司里。
 ===Original===
 
 And now, on the fourth day, was approaching the great moment of Roger Gretorex’s trial for murder. The highest peak of the fever chart of this drama, which was being watched not only by those who were present in Court, but by hundreds of thousands of English-speaking people all over the world, was now about to be reached.
@@ -8377,9 +8333,9 @@ As for Gretorex, he on his side crossed his arms and stared straight before him 
 
 这一点她显然尽力做到了。而每当她——这样的时候不止一次——朝那位讯问者投去近乎孩子气的、又惧又求的一瞥时，满庭屏息的听众里便掠过一阵同情的悸动。那位讯问者面容和善而不失庄重，一心只想查明真相，除真相之外别无他求。
 
-再者，当她那张无可挑剔的鹅蛋脸衬在那顶小小的套头黑帽之下，那双星子般的眼睛一时显出惊惶无措时，多少注视着她的男人都暗自思忖：凡是爱她的人——凡是怀着唯有情人才有的那种渴望、想把立在那儿如困兽般的妙人儿独占为私有的一切——无论为她犯下什么罪，他们都能充分理解，甚至几乎要为之动容。
+再者，当她那张无可挑剔的鹅蛋脸衬在那顶小小的套头黑帽之下，那双星子般的眼睛一时显出惊惶无措时，多少注视着她的男人都暗自思忖：凡是爱她的人——凡是怀着唯有情人才有的那种渴望、想把立在那儿如困兽般的妙人儿独占为己有的人——无论为她犯下什么罪，他们都能充分理解，甚至几乎要为之动容。
 
-但留意此等事情的人注意到了一桩怪事：在漫长的主讯问（examination-in-chief）过程中，艾薇·莱克斯顿一次也没有朝被告席上的囚犯望过一眼。
+但留意此等事情的人注意到了一桩怪事：在漫长的主讯问过程中，艾薇·莱克斯顿一次也没有朝被告席上的囚犯望过一眼。
 
 至于格雷托雷克斯，他那一方呢，在那位他曾爱得如此深情、如此信重的女子待在证人席里的全部时间里，始终抱着双臂，直勾勾地望着前方，仿佛双目失明一般。
 
@@ -8395,13 +8351,13 @@ But at once she responded with pathetic submission to the flick of the whip.
 
 ===Chinese===
 
-命运把艾薇·莱克斯顿派作控方首席出庭律师乔纳森·赖特爵士（Sir Jonathan Wright）的主证人。他待她非常温和，无疑是被她那明白可见的瑟缩惧意打动了。但在座众人都为她答话的清楚利落暗暗称奇——无论是答她早年的婚后生活、杰维斯家产的荡尽，还是他最后总算谋到一份差事的经过。
+命运把艾薇·莱克斯顿派作控方首席出庭律师乔纳森·赖特爵士的主证人。他待她非常温和，无疑是被她那明白可见的瑟缩惧意打动了。但在座众人都为她答话的清楚利落暗暗称奇——无论是答她早年的婚后生活、杰维斯家产的荡尽，还是他最后总算谋到一份差事的经过。
 
-直到被问到她与被告的关系——用律师的话说，她的「交情」——时，艾薇的声音才第一次低得听不见了，法官不得不提醒她说大声些。
+直到被问到她与被告的关系——用律师的话说，她的“交情”——时，艾薇的声音才第一次低得听不见了，法官不得不提醒她说大声些。
 
 但鞭梢轻轻一挥，她便立刻应声，顺从得叫人可怜。
 
-「很抱歉，我不得不追问这个问题，莱克斯顿太太。」——这位身负主持控方重任、深以为苦的名人，对眼前这个楚楚可怜的年轻尤物也确实由衷地觉得不忍——「但我还是要向你、且是最郑重地向你提出这个问题：你与格雷托雷克斯医生之间，究竟是怎样一种真实的关系？」
+“很抱歉，我不得不追问这个问题，莱克斯顿太太。”——这位身负主持控方重任、深以为苦的名人，对眼前这个楚楚可怜的年轻尤物也确实由衷地觉得不忍——“但我还是要向你、且是最郑重地向你提出这个问题：你与格雷托雷克斯医生之间，究竟是怎样一种真实的关系？”
 
 ===Original===
 
@@ -8417,15 +8373,15 @@ The Judge, Mr. Justice Mayhew, was old, but none the less keen and clear as reg
 
 ===Chinese===
 
-「我们是极要好的朋友。我们三个都是极要好的朋友。我丈夫也是。」她答道，声音虽清楚，却痛楚得发颤。
+“我们是极要好的朋友。我们三个都是极要好的朋友。我丈夫也是。”她答道，声音虽清楚，却痛楚得发颤。
 
-「在你认识格雷托雷克斯医生之前，你丈夫和他已经是朋友了吗？」
+“在你认识格雷托雷克斯医生之前，你丈夫和他已经是朋友了吗？”
 
-接着是一声耳语般的「我不知道」。
+接着是一声耳语般的“我不知道”。
 
-「呃，说什么？」
+“呃，说什么？”
 
-主审的梅休法官（Mr. Justice Mayhew）年事已高，头脑却依然敏锐清明，只是耳朵有些背。
+主审的梅休法官年事已高，头脑却依然敏锐清明，只是耳朵有些背。
 
 ===Original===
 
@@ -8439,13 +8395,13 @@ Then he turned back to his witness.
 
 ===Chinese===
 
-「她不知道，法官大人。」乔纳森爵士一字一顿地说。
+“她不知道，法官大人。”乔纳森爵士一字一顿地说。
 
 说罢，他回过身来，面对他的证人。
 
-「那你觉得，他们当时已经相识了吗？」
+“那你觉得，他们当时已经相识了吗？”
 
-「我实在不知道。」接着，也许是因为她察觉这个回答给人留下的印象不如先前那些好，她又坚决地补上一句：「我想并没有。」
+“我实在不知道。”接着，也许是因为她察觉这个回答给人留下的印象不如先前那些好，她又坚决地补上一句：“我想并没有。”
 
 ===Original===
 
@@ -8461,7 +8417,7 @@ And with every word she uttered, with every apparently spontaneous admission, Iv
 
 讯问继续下去，渐渐可以看清：艾薇·莱克斯顿一心急切得近乎痛苦地，想把罗杰·格雷托雷克斯的好话都说尽。不止一次，她设法在一个本可三言两语答完的回答里，塞进这么一层意思：他一向待她很好——非常非常好。
 
-人们屏息听着艾薇天真烂漫地讲述被告席上的囚犯如何爱上了她，听到她那份显而易见的惊讶与感激——惊讶感激他竟对她「那么好」——无不为之所动。
+人们屏息听着艾薇天真烂漫地讲述被告席上的囚犯如何爱上了她，听到她那份显而易见的惊讶与感激——惊讶感激他竟对她“那么好”——无不为之所动。
 
 那人一步步领着她回顾这几个月的始末，却毫不拦阻；她便嘴唇颤抖着，一遍又一遍地为这个如今落得悲剧下场的情人说好话。她与他的那种关系——何等奇特，可如今又是何等寻常！——一个美丽年轻的已婚妇人，欢欢喜喜地从一个男人那里攫取她能攫取的一切，却不肯拿出任何东西作为回报。
 
@@ -8498,9 +8454,6 @@ Many a woman there told herself that the witness now in the box had once loved t
 有些女人那天走进法庭时，本对艾薇·莱克斯顿怀着极强的成见，此刻也目不转睛地望着她。但她们被她那仿佛毫不费力的青春魅力征服了，也被她明显的痛苦征服了。而她为了替这个爱过她的男人多说好话所做的一次次楚楚可怜的小小努力，更让一些同性听得眼眶发热，落下泪来。
 
 在场的许多女人都在心里对自己说：证人席上这个女子，曾经爱过被告席上的囚犯——虽然她当年并不自知，虽然如今，毫无疑问，她连对自己也一定会矢口否认。
-
----
-
 ===Original===
 
 At last came the moment which Ivy had visualised hundreds of times in the last few days﻿—the moment, that is, when Sir Joseph Molloy rose to begin his cross-examination of the chief witness for the Crown.
@@ -8541,7 +8494,7 @@ The witness broke down, for the first time, over that probing question, and it w
 
 诚然，也有那么一刻，约瑟夫爵士——他发觉，要扮演自己向罗杰·格雷托雷克斯郑重允诺要扮演的那个角色，实在难乎其难——在追问被告最后一次向她求爱时用的究竟是何字眼上，把艾薇逼得略紧了些。
 
-这位证人被这道刨根问底的追问逼得头一回失声痛哭，呜咽着问道：「我必须回答吗？」
+这位证人被这道刨根问底的追问逼得头一回失声痛哭，呜咽着问道：“我必须回答吗？”
 
 ===Original===
 
@@ -8557,13 +8510,13 @@ And then, as Ivy again began sobbing, shrugging his great shoulders he signified
 
 ===Chinese===
 
-法官倒颇为和蔼地向她解释：「是的，被告的辩护律师有权得到这个问题的回答。但你若记不起当时所说的确切字句，你也有权如实说明。」
+法官倒颇为和蔼地向她解释：“是的，被告的辩护律师有权得到这个问题的回答。但你若记不起当时所说的确切字句，你也有权如实说明。”
 
-随后她作答，这一回字字清晰：「我只记得他说过他爱我，还说倘若我自由了，他希望我能做他的妻子。」
+随后她作答，这一回字字清晰：“我只记得他说过他爱我，还说倘若我自由了，他希望我能做他的妻子。”
 
 而那，恰恰是约瑟夫爵士最没打算让艾薇·莱克斯顿在回答他时说出口的话。此中情形一经众人会意，一阵低语——是觉得有趣吗？——掠过整座法庭。看旁听的人最爱瞧的，就是证人驳倒律师。
 
-「那么你当时是怎么回答的？」他厉声问。
+“那么你当时是怎么回答的？”他厉声问。
 
 随后，见艾薇又开始抽噎，他耸了耸宽肩，示意自己对控方头号证人的交叉盘问就此结束。
 
@@ -8585,7 +8538,7 @@ But as to that, his counsel had refused to be guided by the accused man’s wish
 
 但在这一层上，他的辩护律师拒绝听凭被告的意愿行事。
 
-「您莫非要我亲手把刽子手的绞索套上您的脖颈？」他当时冷硬地质问。
+“您莫非要我亲手把刽子手的绞索套上您的脖颈？”他当时冷硬地质问。
 
 ===Original===
 
@@ -8603,16 +8556,13 @@ That had been, roughly speaking, the line Sir Joseph had intended to take before
 
 即便如此，他也答应过待她会非常温和。他也确实温和了——或许还加倍温和，因为在那场痛苦而蹊跷的晤谈收尾时，格雷托雷克斯直直望进他的眼睛，对他说：
 
-「请您把莱克斯顿太太，当作您自己心爱的女人、或您疼爱的亲姐妹来对待——倘若站在证人席里的是她，而盘问她的是您。」
+“请您把莱克斯顿太太，当作您自己心爱的女人、或您疼爱的亲姐妹来对待——倘若站在证人席里的是她，而盘问她的是您。”
 
 就这样，令他痛悔莫名的是，约瑟夫·莫洛伊爵士对艾薇的做派，竟全然有悖他的天性。他本来巴不得把这个可爱的小东西里里外外翻个底朝天，以他自己那套独步无双、近乎温存却又猫戏猎物般的手法，对她施以那连无辜之人也要战栗的、可怕的第三级审讯。
 
 经过再三焦思苦虑，他打定了主意：替当事人申辩一时性精神失常。也就是说，他指望说服陪审团相信：由于某种异乎寻常的机缘凑合，杰维斯·莱克斯顿直到最后那天之前，千真万确一直患着某种平平常常的消化病症；而就在那一天，格雷托雷克斯被妒意与爱火逼得发了狂，才做下那桩可怕的事。也就是说，不是像慢性投毒者那样下手，而是像一个人拔出刀来、直刺情敌心口那样。
 
 大致说来，这本是约瑟夫爵士在见到当事人之前打算走的路数。可要走这条路，他就得像一只壮猫戏弄小老鼠那般摆弄艾薇·莱克斯顿，而这套路数，已被那个他如今信其清白的人断然禁止——纵然理智在他耳畔低语：此人必定有罪。
-
----
-
 ===Original===
 
 Then was it all over﻿—the ordeal she had so dreaded at an end? Ivy felt suddenly as if everything were whirling round her, and indeed she nearly fainted. But she made an effort to pull herself together, and to those who saw her leave the witness-box the expression on her white face appeared deeply pathetic.
@@ -8629,13 +8579,13 @@ For a moment she looked undecided, then, “I think I would like to stay,” she
 
 那么，这一切都完了么——她那样惧怕的一场酷刑就此了结了？艾薇霎时只觉万物都绕着她打旋，当真险些晕倒。可她奋力定了定神；在看她步出证人席的人们眼里，她那张白脸面上的神情，凄婉已极。
 
-「好极了！你答得漂亮极了！我为你骄傲。」帕克斯顿-史密斯低声道。
+“好极了！你答得漂亮极了！我为你骄傲。”帕克斯顿-史密斯低声道。
 
-接着他问：「你想留在庭上，还是我送你回家？」
+接着他问：“你想留在庭上，还是我送你回家？”
 
-他盼着她说「回家」。
+他盼着她说“回家”。
 
-她一时显得踌躇，随后喃喃道：「我想我还是留下吧。」
+她一时显得踌躇，随后喃喃道：“我想我还是留下吧。”
 
 ===Original===
 
@@ -8649,13 +8599,13 @@ There was a little tiff between him and counsel when he told the story of how he
 
 ===Chinese===
 
-如今她的戏份已经演完，法律顾问那一声「好极了！」还在她耳畔轰响，她觉得自己宁愿在这里待着，也不愿独自回到那套公寓。果然，等帕克斯顿-史密斯在朋友们中间替她觅得一个舒适的座位，她便开始生出一种古怪的抽离之感，仿佛眼前搬演的这出庭审大戏，同她本人全不相干似的。
+如今她的戏份已经演完，法律顾问那一声“好极了！”还在她耳畔轰响，她觉得自己宁愿在这里待着，也不愿独自回到那套公寓。果然，等帕克斯顿-史密斯在朋友们中间替她觅得一个舒适的座位，她便开始生出一种古怪的抽离之感，仿佛眼前搬演的这出庭审大戏，同她本人全不相干似的。
 
 这种奇怪的感觉，其实正是她如释重负之深的量度：人人都说那将是何等可怕的煎熬，而她，可以说，竟闯过了这场风暴。嗐，根本就算不上可怕！在她的受讯之中——不是交叉盘问——有那么几个片刻，艾薇几乎可说是受用的。她得以当着四周这一大群人，把自己装扮成她自以为是的那个人——一个性情温柔、无私忘我、人人疼爱的小女人……
 
 伯威克医生出现在证人席里，令她一时感到不安。他答得条理分明，不动声色，没有半分紧张。
 
-当他讲到自己某日进门、撞见被告正在给他的病人——他伯威克医生的病人——开方的经过时，他与辩护律师之间起了一点小小的口角。辩护方向他摆出一项事实：格雷托雷克斯并未开出任何形式的处方；而当他在表面上开药时被「撞破」，他写下的不过是一种普通含漱剂的名字，随便哪家药铺都有配好的。再者，写下那味专利成药名字的时候，格雷托雷克斯还以为兰开斯特医生遭了意外，病人已无人诊治——至少那一刻是如此。
+当他讲到自己某日进门、撞见被告正在给他的病人——他伯威克医生的病人——开方的经过时，他与辩护律师之间起了一点小小的口角。辩护方向他摆出一项事实：格雷托雷克斯并未开出任何形式的处方；而当他在表面上开药时被“撞破”，他写下的不过是一种普通含漱剂的名字，随便哪家药铺都有配好的。再者，写下那味专利成药名字的时候，格雷托雷克斯还以为兰开斯特医生遭了意外，病人已无人诊治——至少那一刻是如此。
 
 ===Original===
 
@@ -8673,7 +8623,7 @@ There ran an excited murmur through the, till now, still audience. Everyone had 
 
 接着，罗杰·格雷托雷克斯那位声名显赫的辩护律师，把整场庭审中最强烈的一次轰动掷到了法庭上。
 
-他以一种平静而无抑扬的嗓音，仿佛在陈述天下再自然不过的事情，说道：「我方不传召任何证据。」
+他以一种平静而无抑扬的嗓音，仿佛在陈述天下再自然不过的事情，说道：“我方不传召任何证据。”
 
 一阵激动的低语掠过此前一直静默的旁听席。人人都料定被告会亲自出庭作证；而在场的大多数人看来，格雷托雷克斯拒绝进入证人席这一事实，非但等于亲手签下自己的死刑执行令，而且明白无误地证明：约瑟夫爵士认定他的当事人有罪。
 
@@ -8697,7 +8647,7 @@ Ivy was not particularly interested in the closing speech for the Crown. And, tr
 
 在她自称的那颗心的深处，她想着的是迈尔斯·拉什沃思，念念不忘的正是他。当她被讯问、被盘问她与被告的关系时，满庭听众当中，唯有他一个，才是她真正在意的看客。
 
-「现在，」她背后有人低声道，「该控方作终结陈词了。」
+“现在，”她背后有人低声道，“该控方作终结陈词了。”
 
 控方的终结陈词，艾薇并不怎么感兴趣。说实话，庭上旁的人也没谁感兴趣——除了陪审团诸位，但愿如此。
 
@@ -8717,9 +8667,9 @@ More than once during the course of what was simply a noble panegyric of Roger G
 
 乔纳森爵士讲完落座——用了二十分钟呢，还是只一刻钟？
 
-短短片刻的喘息之后，众人纷纷备好全副注意力，听约瑟夫·莫洛伊爵士开始那篇日后被称做「他伟大的辩护词」的演说。
+短短片刻的喘息之后，众人纷纷备好全副注意力，听约瑟夫·莫洛伊爵士开始那篇日后被称做“他伟大的辩护词”的演说。
 
-不过，这篇演说纵使堪称伟大，却也短得很，因为这位大名鼎鼎的辩护律师心里明白：要救格雷托雷克斯脱离绞刑架，唯一的指望，就是向陪审团发出在法国总要针对所谓「激情犯罪」（crime passionnel）发出的那一类恳求。
+不过，这篇演说纵使堪称伟大，却也短得很，因为这位大名鼎鼎的辩护律师心里明白：要救格雷托雷克斯脱离绞刑架，唯一的指望，就是向陪审团发出在法国总要针对所谓“激情犯罪”发出的那一类恳求。
 
 约瑟夫爵士未传召任何证据这一事实——凡在场谙熟法律的人都心知肚明——把最后陈词的权利留给了他。这份特权，他也用到了十足。
 
@@ -8743,11 +8693,11 @@ But instead of saying “No,” she whispered, “Yes, I think I should like to 
 
 此刻，法官希望——说实在的，庭上人人都希望——当天就把本案了结。
 
-「你愿意留下听完总结陈词（summing-up）和裁决（verdict）吗？」帕克斯顿-史密斯低声问他的当事人。
+“你愿意留下听完总结陈词和裁决吗？”帕克斯顿-史密斯低声问他的当事人。
 
-他又一次盼着艾薇能——怎么说呢？——识趣地起身说：「不，我现在就回家。」
+他又一次盼着艾薇能——怎么说呢？——识趣地起身说：“不，我现在就回家。”
 
-可她没有说「不」，只低声道：「好的，我想我愿意留下。」
+可她没有说“不”，只低声道：“好的，我想我愿意留下。”
 
 ===Original===
 
@@ -8767,9 +8717,9 @@ And there was a murmur of disapproval when one of Ivy’s women friends gave a s
 
 梅休法官虽然看似费了相当工夫，他这篇对陪审团的陈词，已是老贝利重大谋杀审判中向陪审团所作的最简短的几篇之一。他须复述的这段故事，从某种意义上说，实在平常得很。它已由寥寥几名证人——当然包括其中最重要的那位、被害人的年轻妻子——以其赤裸裸的简单面目，铺陈得清清楚楚。
 
-即便如此，法官仍以令人心折的明晰，把这段如今已尽人皆知的故事一步一步重述过去。最后，法官大人指示陪审团：一个人被所谓爱情「逼疯」这一事实，并不等于他就无力统驭自己的心智。嗐，就在据信此事落到被告身上的那段时日里，他正掌管着一桩规模可观的诊务，并以令人赞叹的方式，履行着这般诊务所系的种种责任重大、忧劳交加的职守！
+即便如此，法官仍以令人心折的明晰，把这段如今已尽人皆知的故事一步一步重述过去。最后，法官大人指示陪审团：一个人被所谓爱情“逼疯”这一事实，并不等于他就无力统驭自己的心智。嗐，就在据信此事落到被告身上的那段时日里，他正掌管着一桩规模可观的诊务，并以令人赞叹的方式，履行着这般诊务所系的种种责任重大、忧劳交加的职守！
 
-「我们眼前这桩案子，无非是一个硬朗汉子迷恋上一位美人，而这位美人纵非全然、也几乎不曾给他半点鼓励——此等情形并不罕见。」他说道。
+“我们眼前这桩案子，无非是一个硬朗汉子迷恋上一位美人，而这位美人纵非全然、也几乎不曾给他半点鼓励——此等情形并不罕见。”他说道。
 
 这时，艾薇的一位女友突然发出一声短促的咯咯轻笑，满座为之愕然，四下里顿时响起一片不以为然的低哼。
 
@@ -8795,7 +8745,7 @@ Ivy Lexton gazed at the prisoner in the dock with a strange feeling at her heart
 
 她偷眼看了看罗杰·格雷托雷克斯。他正直视着法官，目光沉吟而有掂量。比起约瑟夫爵士向陪审团发出那番悲壮而无用的呼吁时，他此刻的样子更像他自己了——那个矜持、聪慧的自己。
 
-艾薇·莱克斯顿凝望着被告席上的囚犯，心头涌起一种奇异的感觉。在某种意义上，她仍为这个男人骄傲——他曾是她的虔敬而痴心的情人。他看上去那么无畏，那么镇定，那么全然的自持。那些不时瞟他一眼、看他如何「消受」这场审判的人，多半觉得他麻木得叫人憎恶。
+艾薇·莱克斯顿凝望着被告席上的囚犯，心头涌起一种奇异的感觉。在某种意义上，她仍为这个男人骄傲——他曾是她的虔敬而痴心的情人。他看上去那么无畏，那么镇定，那么全然的自持。那些不时瞟他一眼、看他如何“消受”这场审判的人，多半觉得他麻木得叫人憎恶。
 
 ===Original===
 
@@ -8839,11 +8789,11 @@ There was a pause, but at last the foreman of the jury, a nervous, intelligent-l
 
 法官向法庭一躬，随即落座；庭上其余的人看来也都坐下了，只有被告席里站着的三个人除外——被告和他的两名看守。
 
-接着，法庭书记官（Clerk of the Court）提出了那个定夺生死的问题：
+接着，法庭书记官提出了那个定夺生死的问题：
 
-「陪审团的诸位，你们是否已就裁决取得一致？」
+“陪审团的诸位，你们是否已就裁决取得一致？”
 
-静默片刻，陪审团团长终于开口。这是个神情紧张、面相聪慧的人，显然因肩负的重任此刻已了而大松了一口气。他语调清朗地答道：「已经一致。」
+静默片刻，陪审团团长终于开口。这是个神情紧张、面相聪慧的人，显然因肩负的重任此刻已了而大松了一口气。他语调清朗地答道：“已经一致。”
 
 ===Original===
 
@@ -8861,17 +8811,17 @@ All eyes were now fixed on the prisoner. He was standing far more stiffly to att
 
 ===Chinese===
 
-「你们认定被告罗杰·金斯顿·格雷托雷克斯（Roger Kingston Gretorex）蓄意谋杀杰维斯·莱克斯顿，是有罪还是无罪？」
+“你们认定被告罗杰·金斯顿·格雷托雷克斯蓄意谋杀杰维斯·莱克斯顿，是有罪还是无罪？”
 
-几乎难以察觉的停顿之后，一个词落了下来——「有罪。」
+几乎难以察觉的停顿之后，一个词落了下来——“有罪。”
 
 此时法庭里已亮起灯，仿佛有一声浩大的叹息席卷全场，紧接着骤然响起一片嗡嗡的议论。
 
-但庭警厉声喝出「肃静！」，议论当即被压了下去。
+但庭警厉声喝出“肃静！”，议论当即被压了下去。
 
 所有目光此刻都钉在被告身上。法庭书记官清朗的语声响起时，他立得远比刚才挺直，几如立正：
 
-「罗杰·金斯顿·格雷托雷克斯，你已被判定蓄意谋杀罪名成立。你可有话要说，说明本庭为何不应依法对你下判？」
+“罗杰·金斯顿·格雷托雷克斯，你已被判定蓄意谋杀罪名成立。你可有话要说，说明本庭为何不应依法对你下判？”
 
 ===Original===
 
@@ -8885,7 +8835,7 @@ Ivy felt better now, and she watched everything that went on with eager, excited
 
 ===Chinese===
 
-「我是无辜的。」
+“我是无辜的。”
 
 这五个字，以冷静而坚定的语调吐出。
 
@@ -8913,7 +8863,7 @@ As Ivy Lexton, supported by a number of her friends and acquaintances, left the 
 
 接着，那可怕的话音落了下来——
 
-「罗杰·金斯顿·格雷托雷克斯，陪审团经过细致而耐心的听审，认定你犯有蓄意谋杀杰维斯·莱克斯顿之罪。本庭对你的判决是：将你带离此处，押往一座合法监狱，再从那里押往刑场；你将在那里被施以绞刑，缢颈至死；你的遗体将于你定罪后最后羁押的监狱界墙之内掩埋。愿上帝怜悯你的灵魂。」
+“罗杰·金斯顿·格雷托雷克斯，陪审团经过细致而耐心的听审，认定你犯有蓄意谋杀杰维斯·莱克斯顿之罪。本庭对你的判决是：将你带离此处，押往一座合法监狱，再从那里押往刑场；你将在那里被施以绞刑，缢颈至死；你的遗体将于你定罪后最后羁押的监狱界墙之内掩埋。愿上帝怜悯你的灵魂。”
 
 艾薇·莱克斯顿由一群朋友故旧搀扶着，取后路离开老贝利时，在过道里恰与格雷托雷克斯太太迎面相遇。两个女人的目光交会了——一阵可怕的痛楚，闪过罗杰·格雷托雷克斯的母亲那张憔悴却依然平静的脸。
 
@@ -8933,11 +8883,11 @@ But Roger Gretorex’s mother was not dead, and hearing Enid’s footsteps, she 
 
 ===Chinese===
 
-「七点钟我给格雷托雷克斯太太端去了一杯热腾腾的好茶，因为还不到七点，我就听见她在屋里走动了。可这位可怜的太太只抿了那么一小口。她说嗓子眼儿像是肿了，咽东西咽不下去。不过她现在已经起来了，小姐，我求求您进去劝劝她，好歹吃一点儿早饭。我跟我们家那口子——唉——昨儿晚上一想到，要是换成咱们的儿子，要被人用绳子缢住脖子吊到死，我们两口子简直都忍不住哭了一场。」
+“七点钟我给格雷托雷克斯太太端去了一杯热腾腾的好茶，因为还不到七点，我就听见她在屋里走动了。可这位可怜的太太只抿了那么一小口。她说嗓子眼儿像是肿了，咽东西咽不下去。不过她现在已经起来了，小姐，我求求您进去劝劝她，好歹吃一点儿早饭。我跟我们家那口子——唉——昨儿晚上一想到，要是换成咱们的儿子，要被人用绳子缢住脖子吊到死，我们两口子简直都忍不住哭了一场。”
 
-「但愿她别总往那上头想。」伊妮德说。她望着格雷托雷克斯太太那位房东太太一双和善怜惜的眼睛，自己苍白的脸又白了一层。
+“但愿她别总往那上头想。”伊妮德说。她望着格雷托雷克斯太太那位房东太太一双和善怜惜的眼睛，自己苍白的脸又白了一层。
 
-「那些可怕的话在耳朵眼里嗡嗡响个不停，她怎么躲得开呢？可不是嘛，从昨天起，那些话也在我耳朵眼里直响！我真后悔自己待到了最后。有位朋友事先提醒过我，真的提醒过。她跟我说：『玛利亚，陪审团退席之前，你每一步都看得津津有味。可我要是你，就会趁法官还没戴上那顶黑帽（black cap，宣判死刑时戴的帽子），赶紧离开法庭。』如今我真后悔没听她的！」
+“那些可怕的话在耳朵眼里嗡嗡响个不停，她怎么躲得开呢？可不是嘛，从昨天起，那些话也在我耳朵眼里直响！我真后悔自己待到了最后。有位朋友事先提醒过我，真的提醒过。她跟我说：‘玛利亚，陪审团退席之前，你每一步都看得津津有味。可我要是你，就会趁法官还没戴上那顶黑帽，赶紧离开法庭。’如今我真后悔没听她的！”
 
 伊妮德走进起居室，看见格雷托雷克斯太太的身影仰靠在那把老式高背大扶手椅深处，有一刹那——于她简直是蒙福的一刹那——她以为这位亲爱的老朋友已经死了，以为她真真切切死于心碎：那孤零零的身影多么僵直，那张脸多么安详苍白，那两片嘴唇多么没有血色。
 
@@ -8957,15 +8907,15 @@ Enid came up a little closer to the big chair.
 
 ===Chinese===
 
-「您得吃点东西才行，格雷托雷克斯太太。奥拉姆先生昨天对我说，他觉得今天也许会准您见罗杰。您千万要撑住身子。」
+“您得吃点东西才行，格雷托雷克斯太太。奥拉姆先生昨天对我说，他觉得今天也许会准您见罗杰。您千万要撑住身子。”
 
-「我会的。」对方平静地说。「只是有桩怪事，伊妮德，今天早晨那位好心的太太把茶端进来，我竟发觉自己咽不下去。也许这会儿能咽了。无论如何，我总要试试。」
+“我会的。”对方平静地说。“只是有桩怪事，伊妮德，今天早晨那位好心的太太把茶端进来，我竟发觉自己咽不下去。也许这会儿能咽了。无论如何，我总要试试。”
 
 伊妮德朝那把大椅子又凑近了些。
 
-「不知您会不会觉得奇怪，要是我去找芬奇先生谈一谈？」她说得有些紧张。
+“不知您会不会觉得奇怪，要是我去找芬奇先生谈一谈？”她说得有些紧张。
 
-「找芬奇先生谈？」格雷托雷克斯太太面露诧异。
+“找芬奇先生谈？”格雷托雷克斯太太面露诧异。
 
 ===Original===
 
@@ -8981,7 +8931,7 @@ She got up from her chair, and came close up to Enid Dent.
 
 ===Chinese===
 
-「前几天他说话里透出一点口风，我听出来他心里存着一套想法，是奥拉姆先生不赞成的。我想知道那究竟是什么。不知怎么，我总觉得我们一定还能做点什么——」
+“前几天他说话里透出一点口风，我听出来他心里存着一套想法，是奥拉姆先生不赞成的。我想知道那究竟是什么。不知怎么，我总觉得我们一定还能做点什么——”
 
 那平稳的嗓音里，蕴含着那样一股抗争的热烈、那样一股悲怆的痛楚，刹那之间，年长的妇人竟忘却了自己的苦楚。
 
@@ -8989,7 +8939,7 @@ She got up from her chair, and came close up to Enid Dent.
 
 她从椅子里起身，走到伊妮德·登特近前。
 
-「我觉得已经没有什么可做的了——至少对我来说没有——除了忍受。」
+“我觉得已经没有什么可做的了——至少对我来说没有——除了忍受。”
 
 ===Original===
 
@@ -9003,16 +8953,13 @@ She got up from her chair, and came close up to Enid Dent.
 
 ===Chinese===
 
-「我觉得，」姑娘喊道，「还有好多事可做呢！奥拉姆先生上了年纪，格雷托雷克斯太太，虽说他对我们好得没话说，可我心里总有那么一种感觉——」说到这里，她收住了。
+“我觉得，”姑娘喊道，“还有好多事可做呢！奥拉姆先生上了年纪，格雷托雷克斯太太，虽说他对我们好得没话说，可我心里总有那么一种感觉——”说到这里，她收住了。
 
-「我知道，」格雷托雷克斯太太低声答道。「我也明白，他相信那件可怕的事是罗杰干的。」
+“我知道，”格雷托雷克斯太太低声答道。“我也明白，他相信那件可怕的事是罗杰干的。”
 
-「可是芬奇先生，」伊妮德急切地说，「知道罗杰是无辜的！您在意我去见他一面吗？他每天总是老早就到了事务所，比奥拉姆先生早得多。」
+“可是芬奇先生，”伊妮德急切地说，“知道罗杰是无辜的！您在意我去见他一面吗？他每天总是老早就到了事务所，比奥拉姆先生早得多。”
 
-「你觉得怎样最好，就怎样做吧。我完全信得过你；我知道，罗杰也信得过你。」
-
----
-
+“你觉得怎样最好，就怎样做吧。我完全信得过你；我知道，罗杰也信得过你。”
 ===Original===
 
 Twenty minutes later Enid Dent was sitting in the rather drab-looking waiting-room, lined with steel-bound boxes, where she had spent, during the last few weeks, many dreary, anxious minutes. But this time she had not long to wait, for Mr. Oram’s head clerk soon appeared, a look of surprise on his face.
@@ -9029,9 +8976,9 @@ Enid had a direct, honest nature, as have so many people who yet do not wear the
 
 二十分钟后，伊妮德·登特已经坐在那间灰扑扑的候客室里——四壁立着一排排包铁皮的箱柜——近几个星期来，她曾在这里熬过许多阴郁焦灼的时刻。不过这一回她没等多久，奥拉姆先生的主任书记员很快就出来了，一脸惊讶。
 
-「恐怕您会觉得我来得太早了，」她不安地说。「可实情是，芬奇先生，我想同您短短谈一谈。我急着要赶在今早奥拉姆先生到这儿之前见到您。」
+“恐怕您会觉得我来得太早了，”她不安地说。“可实情是，芬奇先生，我想同您短短谈一谈。我急着要赶在今早奥拉姆先生到这儿之前见到您。”
 
-「您这就上楼去，登特小姐，直接到奥拉姆先生的房间去。他今天压根儿不会来了。」
+“您这就上楼去，登特小姐，直接到奥拉姆先生的房间去。他今天压根儿不会来了。”
 
 一阵如释重负之感涌遍伊妮德·登特全身。她对奥拉姆先生心怀敬重，可也有几分怕他。而且有一桩事实，她一眼便看了出来，为此她愤懑难平——他相信自己的当事人有罪，纵然这信念是千不情万不愿才落下的。
 
@@ -9051,15 +8998,15 @@ Mr. Oram’s head clerk and the famous counsel had become friends over the Lext
 
 ===Chinese===
 
-「芬奇先生，从您前几天说的话里，我听出来您相信，杰维斯·莱克斯顿之死的背后，还藏着一层至今无人疑心的隐情。要是我没领会错，您可愿意告诉我，您心里究竟作何想法？还有，在……之前，还有没有办法叫真相大白——」说到这里，她又把那个词重复了一遍——「之前」。人的一生里，这个词有时意味着那么多，有时又意味着那么少。
+“芬奇先生，从您前几天说的话里，我听出来您相信，杰维斯·莱克斯顿之死的背后，还藏着一层至今无人疑心的隐情。要是我没领会错，您可愿意告诉我，您心里究竟作何想法？还有，在……之前，还有没有办法叫真相大白——”说到这里，她又把那个词重复了一遍——“之前”。人的一生里，这个词有时意味着那么多，有时又意味着那么少。
 
 阿尔弗雷德·芬奇只觉得浑身不自在，脸上也挂不住。随口说句闲话，与被人钉住了追问、非要你交代清楚那句话究竟作何解释，完全是两回事。可这姑娘正用那样焦灼、那样恳求的眼神望着他；再说了，他纵然是在犯傻，这傻也犯得有伴儿——陪他一道犯的，不是别人，正是大名鼎鼎的约瑟夫·莫洛伊爵士本人。
 
-奥拉姆先生的主任书记员与那位赫赫有名的出庭律师，是在莱克斯顿案里结下的交情。芬奇先生就要对伊妮德·登特阐发的这套「他自己的」理论，其实是约瑟夫·莫洛伊爵士的理论。而且——这也正是他打算小心说明的——这套理论说的并非确实发生了什么，而是不妨假定可能发生了什么，好替那看似无从解释的事寻出一个解释：也就是说，杰维斯·莱克斯顿究竟是怎么死的。
+奥拉姆先生的主任书记员与那位赫赫有名的出庭律师，是在莱克斯顿案里结下的交情。芬奇先生就要对伊妮德·登特阐发的这套“他自己的”理论，其实是约瑟夫·莫洛伊爵士的理论。而且——这也正是他打算小心说明的——这套理论说的并非确实发生了什么，而是不妨假定可能发生了什么，好替那看似无从解释的事寻出一个解释：也就是说，杰维斯·莱克斯顿究竟是怎么死的。
 
-「您也许有所耳闻，」他开腔时有点紧张，「有一部分公众——其中不乏我们不妨称作最负盛名的业余犯罪学家的人物——坚信不必再往旁人身上找，莱克斯顿太太本人就是。他们的看法是：除了罗杰先生，再没有别人，唯独如今做了他遗孀的那位太太，才可能有一丝一毫的动机，要除掉可怜的莱克斯顿。这种看法，我可是一点儿都不赞成！」
+“您也许有所耳闻，”他开腔时有点紧张，“有一部分公众——其中不乏我们不妨称作最负盛名的业余犯罪学家的人物——坚信不必再往旁人身上找，莱克斯顿太太本人就是。他们的看法是：除了罗杰先生，再没有别人，唯独如今做了他遗孀的那位太太，才可能有一丝一毫的动机，要除掉可怜的莱克斯顿。这种看法，我可是一点儿都不赞成！”
 
-「我也不赞成，」伊妮德应声说。「我们都清楚，莱克斯顿太太有的是理由，巴望她丈夫活下去。」
+“我也不赞成，”伊妮德应声说。“我们都清楚，莱克斯顿太太有的是理由，巴望她丈夫活下去。”
 
 ===Original===
 
@@ -9075,15 +9022,15 @@ And, as he saw she looked bewildered, he snapped out the one word, “Money! Wha
 
 ===Chinese===
 
-「可我所相信的是，」阿尔弗雷德·芬奇那张精明的脸上掠过一丝古怪的神情，「莱克斯顿太太知道的内情，远比她昨天在证人席上招认的多。我禁不住怀疑有这么一个男人——与本案素不相干，却与她相熟——他在谋害杰维斯·莱克斯顿的性命上，有着性命交关的利害。真实生活里发生的事，比任何小说家敢写进书里的都要离奇得多，登特小姐。男人，是啊，还有女人，都比寻常人想象的更不择手段。这一点，连奥拉姆先生也会点头。倘若我们能在莱克斯顿太太的仰慕者当中——她这样的人，仰慕者为数可着实不少——寻出某一个爱着她的阔男人，*而且能轻易弄到任何形态的砒霜*，那么等本案上诉的时候，我们或许就有点像样的新证据可提了。」
+“可我所相信的是，”阿尔弗雷德·芬奇那张精明的脸上掠过一丝古怪的神情，“莱克斯顿太太知道的内情，远比她昨天在证人席上招认的多。我禁不住怀疑有这么一个男人——与本案素不相干，却与她相熟——他在谋害杰维斯·莱克斯顿的性命上，有着性命交关的利害。真实生活里发生的事，比任何小说家敢写进书里的都要离奇得多，登特小姐。男人，是啊，还有女人，都比寻常人想象的更不择手段。这一点，连奥拉姆先生也会点头。倘若我们能在莱克斯顿太太的仰慕者当中——她这样的人，仰慕者为数可着实不少——寻出某一个爱着她的阔男人，*而且能轻易弄到任何形态的砒霜*，那么等本案上诉的时候，我们或许就有点像样的新证据可提了。”
 
-「可要是当真如此，」伊妮德马上说，「那护士必定知道，莱克斯顿先生死前几个钟头里还另有来客——还有那位作证说、在莱克斯顿先生死前那个下午放格雷托雷克斯医生进门的客厅女仆（parlourmaid），也必定知道。」
+“可要是当真如此，”伊妮德马上说，“那护士必定知道，莱克斯顿先生死前几个钟头里还另有来客——还有那位作证说、在莱克斯顿先生死前那个下午放格雷托雷克斯医生进门的客厅女仆，也必定知道。”
 
 阿尔弗雷德·芬奇直望着姑娘此刻涨红了、满是焦灼的脸。
 
-「是什么东西，」他郑重其事地问，「在主宰着今天的世界？」
+“是什么东西，”他郑重其事地问，“在主宰着今天的世界？”
 
-见她一脸茫然，他啪地甩出一个字：「钱！就是莱克斯顿太太和她们那号人嘴里的『现钱』。」
+见她一脸茫然，他啪地甩出一个字：“钱！就是莱克斯顿太太和她们那号人嘴里的‘现钱’。”
 
 ===Original===
 
@@ -9103,11 +9050,11 @@ His next words enlightened her.
 
 他接下来的一句话，让她恍然大悟。
 
-「如今这年头，钱什么都能办到，因为人人都要钱，人人花钱也从没有像今天这样阔气过。相信我，登特小姐，这年头没有一个人是收买不动的。」
+“如今这年头，钱什么都能办到，因为人人都要钱，人人花钱也从没有像今天这样阔气过。相信我，登特小姐，这年头没有一个人是收买不动的。”
 
-「这话多可怕——想想都可怕！」伊妮德喊道。
+“这话多可怕——想想都可怕！”伊妮德喊道。
 
-「也许可怕，可这是实情，登特小姐！尤其是把卷进这桩案子的那些人放在心里掂一掂，更是实情。您留意，全是女人，而且个个自己都穷。我绝没有半分意思说她们存心纵容杀人。依我看，她们的嘴，也许早在还不知道人家要她们对什么事『只字不提』之前，就叫金子给堵上了。可后来呢？唉，后来嘛，她们为着自己的利益，也就识相地接着把嘴闭紧！」
+“也许可怕，可这是实情，登特小姐！尤其是把卷进这桩案子的那些人放在心里掂一掂，更是实情。您留意，全是女人，而且个个自己都穷。我绝没有半分意思说她们存心纵容杀人。依我看，她们的嘴，也许早在还不知道人家要她们对什么事‘只字不提’之前，就叫金子给堵上了。可后来呢？唉，后来嘛，她们为着自己的利益，也就识相地接着把嘴闭紧！”
 
 ===Original===
 
@@ -9123,15 +9070,15 @@ His next words enlightened her.
 
 ===Chinese===
 
-「我明白了。」伊妮德慢慢地说。
+“我明白了。”伊妮德慢慢地说。
 
-「布拉德菲尔德护士在证人席上的那副光景，给我的印象太深了，」他越说越起劲。「约瑟夫爵士把她吓得语无伦次、魂飞魄散。这是为什么呢？您也许还记得，他怎样逼问她，除了罗杰先生还有谁来过那套公寓；她到最后又怎样只得承认，来过好几位太太和先生，而且她常常压根儿不知道人家是谁！您说，这不是一桩怪事吗？一家之主病倒在床——病得还不至于要请夜班护士，可到底也病得要请一位全天的护士了。可人们照样成群结队地来来去去——来吃午饭，来打桥牌，晚上还来接莱克斯顿太太出门！这在我听来实在蹊跷，简直可以说是可疑。」
+“布拉德菲尔德护士在证人席上的那副光景，给我的印象太深了，”他越说越起劲。“约瑟夫爵士把她吓得语无伦次、魂飞魄散。这是为什么呢？您也许还记得，他怎样逼问她，除了罗杰先生还有谁来过那套公寓；她到最后又怎样只得承认，来过好几位太太和先生，而且她常常压根儿不知道人家是谁！您说，这不是一桩怪事吗？一家之主病倒在床——病得还不至于要请夜班护士，可到底也病得要请一位全天的护士了。可人们照样成群结队地来来去去——来吃午饭，来打桥牌，晚上还来接莱克斯顿太太出门！这在我听来实在蹊跷，简直可以说是可疑。”
 
-「我完全同意，这看起来确实又古怪又狠心，」伊妮德忧心忡忡地说。「可是我喜欢布拉德菲尔德护士。我看她是个说实话的女人，尽管明摆着她把约瑟夫爵士怕得要命。」
+“我完全同意，这看起来确实又古怪又狠心，”伊妮德忧心忡忡地说。“可是我喜欢布拉德菲尔德护士。我看她是个说实话的女人，尽管明摆着她把约瑟夫爵士怕得要命。”
 
-「我就是弄不懂，一个诚实的证人上了证人席，有什么可害怕的。」芬奇先生喊道，语气里满是鄙夷。
+“我就是弄不懂，一个诚实的证人上了证人席，有什么可害怕的。”芬奇先生喊道，语气里满是鄙夷。
 
-「哦，我可太能懂了！」姑娘喊道。「我知道我准会吓坏了，尤其是要是约瑟夫爵士像盘问那可怜女人那样，来盘问我。」
+“哦，我可太能懂了！”姑娘喊道。“我知道我准会吓坏了，尤其是要是约瑟夫爵士像盘问那可怜女人那样，来盘问我。”
 
 ===Original===
 
@@ -9147,15 +9094,15 @@ Again he cut across her words: “She’s a thoroughly selfish woman, and only t
 
 ===Chinese===
 
-「好吧，就算如此，登特小姐，我的着眼点是：有一点已经摆得明明白白——有那么几个男人，全是那位俊俏的小太太的朋友兼仰慕者，在那可怜人生病期间，进进出出那套公寓。」
+“好吧，就算如此，登特小姐，我的着眼点是：有一点已经摆得明明白白——有那么几个男人，全是那位俊俏的小太太的朋友兼仰慕者，在那可怜人生病期间，进进出出那套公寓。”
 
-「那您竟当真以为，莱克斯顿太太她——」她正斟酌着措辞，他劈头打断：
+“那您竟当真以为，莱克斯顿太太她——”她正斟酌着措辞，他劈头打断：
 
-「倘若我的理论不错，我倒倾向于认为，干出那件可怕之事的男人是谁，莱克斯顿太太心里必定揣着一份透亮的疑猜——而且不等今年过完，她就结上一门世人所谓的好姻缘，我也一点儿不会吃惊！」
+“倘若我的理论不错，我倒倾向于认为，干出那件可怕之事的男人是谁，莱克斯顿太太心里必定揣着一份透亮的疑猜——而且不等今年过完，她就结上一门世人所谓的好姻缘，我也一点儿不会吃惊！”
 
-「可这是何等可怕的事——任凭一个无辜的人——」
+“可这是何等可怕的事——任凭一个无辜的人——”
 
-他又一次截断她的话：「她是个彻头彻尾自私的女人，心里只装得下她自己。可要说她下得去手杀人？」他摇了摇头。「哦，不会的，登特小姐！那些爱往这上头想她的人，对人性所知太少。莱克斯顿太太混迹的那个圈子，我不敢说自己比从报纸上——也许我还该说，从破产法院（Bankruptcy Court）的讼案里——能打听到得多知半分。不过这号人虽然为了钱几乎什么都干得出来，到了杀人的门槛前却会收步，相信我。」
+他又一次截断她的话：“她是个彻头彻尾自私的女人，心里只装得下她自己。可要说她下得去手杀人？”他摇了摇头。“哦，不会的，登特小姐！那些爱往这上头想她的人，对人性所知太少。莱克斯顿太太混迹的那个圈子，我不敢说自己比从报纸上——也许我还该说，从破产法院的讼案里——能打听到得多知半分。不过这号人虽然为了钱几乎什么都干得出来，到了杀人的门槛前却会收步，相信我。”
 
 ===Original===
 
@@ -9171,15 +9118,15 @@ Instinctively Mr. Finch lowered his voice.
 
 ===Chinese===
 
-「那么，您终究还是认为，莱克斯顿太太有可能在包庇一个杀人凶手？」
+“那么，您终究还是认为，莱克斯顿太太有可能在包庇一个杀人凶手？”
 
-芬奇先生迟疑了。「正是如此。我想她也许在包庇一个凶手。她在证人席上给您的观感如何？」
+芬奇先生迟疑了。“正是如此。我想她也许在包庇一个凶手。她在证人席上给您的观感如何？”
 
-「我觉得她非常聪明，」伊妮德·登特缓缓地说。「她唯一的目标，就是给人留下一个好印象，而她做到了。」
+“我觉得她非常聪明，”伊妮德·登特缓缓地说。“她唯一的目标，就是给人留下一个好印象，而她做到了。”
 
 芬奇先生不由自主地放低了声音。
 
-「她在证人席上的时候，我非常仔细地打量她，更加仔细地听她说话，我心里断定：她相信格雷托雷克斯医生是个无辜的人。我说了『相信』吗？我想她是知道他无辜。」
+“她在证人席上的时候，我非常仔细地打量她，更加仔细地听她说话，我心里断定：她相信格雷托雷克斯医生是个无辜的人。我说了‘相信’吗？我想她是知道他无辜。”
 
 ===Original===
 
@@ -9197,17 +9144,17 @@ Instinctively Mr. Finch lowered his voice.
 
 ===Chinese===
 
-「我还想到另一件事，」伊妮德说，她也放低了声音。
+“我还想到另一件事，”伊妮德说，她也放低了声音。
 
-「什么事，登特小姐？」芬奇先生俯身向前。
+“什么事，登特小姐？”芬奇先生俯身向前。
 
-「我敢断定，」——她苍白的脸倏地涨红了——「罗杰疑心到是谁干的了。我想，这正是他不肯出庭作证的原因。」
+“我敢断定，”——她苍白的脸倏地涨红了——“罗杰疑心到是谁干的了。我想，这正是他不肯出庭作证的原因。”
 
-「老天爷在上，」芬奇先生失声道，「我从来没往这上头想过！说到底，也许您是对的。可倘若当真如此，那么他就是——」
+“老天爷在上，”芬奇先生失声道，“我从来没往这上头想过！说到底，也许您是对的。可倘若当真如此，那么他就是——”
 
-「太过堂吉诃德了？」
+“太过堂吉诃德了？”
 
-「不，登特小姐。恕我直言，我本想说：他是个天大的傻瓜。」
+“不，登特小姐。恕我直言，我本想说：他是个天大的傻瓜。”
 
 ## XVIII / 十八
 ===Original===
@@ -9244,13 +9191,13 @@ And on the pink silk eiderdown the maid put down two picture papers, the one tha
 
 ===Chinese===
 
-艾薇觉得，经历了这一切之后，她正需要某些朋友所说的那种「休养疗法」（rest cure）。
+艾薇觉得，经历了这一切之后，她正需要某些朋友所说的那种“休养疗法”。
 
 冷不防传来一阵敲卧室门的声音——敲了门，门外还响起急促的窃窃私语，而且听来很像是咯咯的笑声。
 
-她厉声喊了句「进来」，日班女仆走了进来，年轻的脸上一副咧到耳根的笑。
+她厉声喊了句“进来”，日班女仆走了进来，年轻的脸上一副咧到耳根的笑。
 
-「太太，厨娘想着，她说不定您乐意看看她订的那份报。上头有您一张好漂亮的相片呢！」
+“太太，厨娘想着，她说不定您乐意看看她订的那份报。上头有您一张好漂亮的相片呢！”
 
 女仆把两份画报放在粉红色的丝绸鸭绒被上，一份是艾薇每天都要翻看一眼的那份，另一份是别家报纸。
 
@@ -9266,11 +9213,11 @@ And indeed this was the truth. As she had stood up there, the target of all eyes
 
 ===Chinese===
 
-呀，可不是么——相片就在那儿，而且照得真好。那是一位新闻摄影师抓拍的，正当艾薇站在肯特公爵大厦门阶上、上帕克斯顿-史密斯的汽车前的那一刻。她满心欢喜地端详着自己那身衬人的衣装的每一处细节。幸亏她在可怜的杰维斯去世前不久，买下了那顶娇俏的时装原版帽。她很快便发现，所谓「丧服帽饰」，往往格外不衬人。
+呀，可不是么——相片就在那儿，而且照得真好。那是一位新闻摄影师抓拍的，正当艾薇站在肯特公爵大厦门阶上、上帕克斯顿-史密斯的汽车前的那一刻。她满心欢喜地端详着自己那身衬人的衣装的每一处细节。幸亏她在可怜的杰维斯去世前不久，买下了那顶娇俏的时装原版帽。她很快便发现，所谓“丧服帽饰”，往往格外不衬人。
 
-「照得就是好看，太太，是不是？厨娘说，您作证的时候看着真叫人着迷呢。」女孩子壮着胆子说。
+“照得就是好看，太太，是不是？厨娘说，您作证的时候看着真叫人着迷呢。”女孩子壮着胆子说。
 
-「我当时可没心思琢磨自己看着是什么模样。」艾薇说。
+“我当时可没心思琢磨自己看着是什么模样。”艾薇说。
 
 这倒也是实情。她站在那儿、成为全场目光之的时，心里想的只有约瑟夫·莫洛伊爵士即将对她进行的那场交叉盘问。
 
@@ -9288,11 +9235,11 @@ For at once Ivy burst into tears﻿—angry, frightened tears. It was too bad, t
 
 接着女仆失言了，话一出口她自己便知道说错了。
 
-「可怜的格雷托雷克斯医生落得这个下场，也实在太惨了，是不是？」她冒出这么一句。
+“可怜的格雷托雷克斯医生落得这个下场，也实在太惨了，是不是？”她冒出这么一句。
 
 艾薇顿时泪如泉涌——又是愤怒、又是惊恐的眼泪。今天早晨她明明已经成功地把罗杰从心里驱赶得一干二净，他却偏又这样愚蠢地、残忍地被硬塞回她脑子里，这实在太狠了，太狠了。
 
-「哎呀，太太，真对不起！请您原谅我！」那个不会看脸色的小女人几乎是逃出了房间。
+“哎呀，太太，真对不起！请您原谅我！”那个不会看脸色的小女人几乎是逃出了房间。
 
 ===Original===
 
@@ -9308,7 +9255,7 @@ She sat down, now, on the bed, and put her arms round the slender figure, still 
 
 ===Chinese===
 
-布拉德菲尔德护士进来看出了什么事。她面色苍白，一脸倦容。和艾薇不同，她昨夜一夜没合眼；也和艾薇不同，罗杰·格雷托雷克斯的那张脸——尤其是他在回答那个可怕的问题时、说出「只是我是清白的」这句平静话语的神情——此刻仍萦回在她耳际。
+布拉德菲尔德护士进来看出了什么事。她面色苍白，一脸倦容。和艾薇不同，她昨夜一夜没合眼；也和艾薇不同，罗杰·格雷托雷克斯的那张脸——尤其是他在回答那个可怕的问题时、说出“唯有我是无辜的”这句平静话语的神情——此刻仍萦回在她耳际。
 
 那时她就怀有、如今依然怀有一种极痛苦的疑虑。
 
@@ -9332,15 +9279,15 @@ Ivy lifted her tear-stained eyes and gazed at the older woman.
 
 ===Chinese===
 
-「我知道您现在心里是什么滋味，莱克斯顿太太。」她低声说，「我也忘不掉格雷托雷克斯医生。不过您要知道，眼下还有一线希望，说不定还能查出点什么来。我是说，从现在到他上诉（appeal）之前。伯威克太太昨夜告诉我，她认得约瑟夫·莫洛伊爵士的几位至交，说他真心相信格雷托雷克斯医生是无辜的。她说约瑟夫爵士打算掀遍每一块石头，竭力证明他的清白。这一切弄得他心焦如焚，而格雷托雷克斯医生不肯为自己出庭作证，也让他非常痛心。」
+“我知道您现在心里是什么滋味，莱克斯顿太太。”她低声说，“我也忘不掉格雷托雷克斯医生。不过您要知道，眼下还有一线希望，说不定还能查出点什么来。我是说，从现在到他上诉之前。伯威克太太昨夜告诉我，她认得约瑟夫·莫洛伊爵士的几位至交，说他真心相信格雷托雷克斯医生是无辜的。她说约瑟夫爵士打算掀遍每一块石头，竭力证明他的清白。这一切弄得他心焦如焚，而格雷托雷克斯医生不肯为自己出庭作证，也让他非常痛心。”
 
-「可您还是认为是他干的，对不对，护士？」
+“可您还是认为是他干的，对不对，护士？”
 
 艾薇抬起泪痕斑斑的眼睛，凝视着这位年长的女人。
 
-「我原先是这样想的。」布拉德菲尔德护士喃喃道，「就是现在，我也看不出还有别的解释。你我都很清楚，莱克斯顿先生不是那种自寻短见的人。」
+“我原先是这样想的。”布拉德菲尔德护士喃喃道，“就是现在，我也看不出还有别的解释。你我都很清楚，莱克斯顿先生不是那种自寻短见的人。”
 
-「他当然不是！」艾薇叫了起来，语气里带着几分愤然。
+“他当然不是！”艾薇叫了起来，语气里带着几分愤然。
 
 ===Original===
 
@@ -9354,13 +9301,13 @@ She put the question in a careless tone, but she really wanted to know; indeed s
 
 ===Chinese===
 
-护士叹了口气。「人世间，稀奇古怪的事也真会有。」她说。
+护士叹了口气。“人世间，稀奇古怪的事也真会有。”她说。
 
-「约瑟夫·莫洛伊爵士觉得他能查出什么来呢？伯威克太太跟您说了吗？」艾薇问。
+“约瑟夫·莫洛伊爵士觉得他能查出什么来呢？伯威克太太跟您说了吗？”艾薇问。
 
 她问得漫不经心，心里却实在想知道；的确，她非常、非常急于探明约瑟夫·莫洛伊爵士究竟打算做什么。
 
-「照他自己的说法，他想要查明的，」护士说，「是这世上除了格雷托雷克斯医生之外，还有没有别人也有除掉莱克斯顿先生的动机。他隐隐觉得，一定还有另一个人——一个至今没人想到过的人——一个名字没有在案子里出现过的人。」
+“照他自己的说法，他想要查明的，”护士说，“是这世上除了格雷托雷克斯医生之外，还有没有别人也有除掉莱克斯顿先生的动机。他隐隐觉得，一定还有另一个人——一个至今没人想到过的人——一个名字没有在案子里出现过的人。”
 
 ===Original===
 
@@ -9394,13 +9341,13 @@ And then the speaker added, with considerable heat, “Some of the people there 
 
 ===Chinese===
 
-「庭上人人都佩服您作证的样子，莱克斯顿太太。帕克斯顿-史密斯先生告诉我，您是他这辈子遇到过的最好的证人。他还说，您简直是十全十美！不太羞怯，也不太大胆。口齿也那么清楚！您说的每一个字都听得见，连我坐的地方都听得清清楚楚。」
+“庭上人人都佩服您作证的样子，莱克斯顿太太。帕克斯顿-史密斯先生告诉我，您是他这辈子遇到过的最好的证人。他还说，您简直是十全十美！不太羞怯，也不太大胆。口齿也那么清楚！您说的每一个字都听得见，连我坐的地方都听得清清楚楚。”
 
-接着说话的人添了一句，火气不小：「那边有些人，在我看来就像一群鬣狗！血——血——血——他们要的就是这个，一群可恶的食尸鬼！嗐，我背后就坐着个男人，说他指望约瑟夫爵士把您剁成肉酱——」
+接着说话的人添了一句，火气不小：“那边有些人，在我看来就像一群鬣狗！血——血——血——他们要的就是这个，一群可恶的食尸鬼！嗐，我背后就坐着个男人，说他指望约瑟夫爵士把您剁成肉酱——”
 
-「我知道他们有些人巴不得这样。」艾薇低声道。
+“我知道他们有些人巴不得这样。”艾薇低声道。
 
-「外面有传闻，」布拉德菲尔德护士接着说，「说是格雷托雷克斯医生恳求过约瑟夫爵士，请他放过您。」
+“外面有传闻，”布拉德菲尔德护士接着说，“说是格雷托雷克斯医生恳求过约瑟夫爵士，请他放过您。”
 
 ===Original===
 
@@ -9414,7 +9361,7 @@ After Nurse Bradfield had left the room, and after Ivy’s light breakfast had b
 
 ===Chinese===
 
-「真不知他是不是这样做了？」
+“真不知他是不是这样做了？”
 
 艾薇此前倒没想到这一层。可现在她自然明白了，这几乎肯定就是约瑟夫爵士何以那般——那般大异于众人所料的缘由。
 
@@ -9441,9 +9388,6 @@ Unlocking the door, she rang for the maid to put on her bath, for she wanted to 
 她跳下床，锁上房门。然后走到壁炉边，看着那几页薄薄的电报纸在火焰里蜷曲起来，烧成又薄又黑的灰。打头一封之后，拉什沃思的每一封电报，她都是一读完便即刻烧掉。不知怎么，她总觉得这样更稳妥些。
 
 开了锁，她按铃叫女仆放洗澡水，因为她要出门去给迈尔斯·拉什沃思发电报。
-
----
-
 ===Original===
 
 It was half-past ten when Ivy came back to the flat.
@@ -9460,7 +9404,7 @@ Then all at once, with a feeling of sharp annoyance, she realised that this was 
 
 艾薇回到公寓时，已是十点半钟。
 
-「客厅里有位年轻小姐要见您，太太。」女仆说。
+“客厅里有位年轻小姐要见您，太太。”女仆说。
 
 艾薇满面笑容地走进客厅，因为她料想着等她的，必是她昔日那种闲散安逸生活里的众多女友中的一个。她们何不一起出门购物，再回来共进午餐呢？
 
@@ -9480,13 +9424,13 @@ And then Ivy did what all through her life she had often done, when in doubt. Sh
 
 ===Chinese===
 
-「我没有先问您愿不愿见我，就这样径直进来了，望您原谅。」伊妮德·登特说，「只是事情万分紧急，莱克斯顿太太，从现在到罗杰·格雷托雷克斯上诉，时间太仓促、太仓促了，不然我确信格雷托雷克斯太太一定会亲自来的。遗憾的是，她今天病倒了。」
+“我没有先问您愿不愿见我，就这样径直进来了，望您原谅。”伊妮德·登特说，“只是事情万分紧急，莱克斯顿太太，从现在到罗杰·格雷托雷克斯上诉，时间太仓促、太仓促了，不然我确信格雷托雷克斯太太一定会亲自来的。遗憾的是，她今天病倒了。”
 
-见艾薇仍一言不发，只拿那张可爱的脸望着她，脸上带着惧意——是的，还有厌恶——伊妮德绝望地脱口喊道：「您一定愿意尽一切力量帮助罗杰·格雷托雷克斯的，对吗，莱克斯顿太太？」
+见艾薇仍一言不发，只拿那张可爱的脸望着她，脸上带着惧意——是的，还有厌恶——伊妮德绝望地脱口喊道：“您一定愿意尽一切力量帮助罗杰·格雷托雷克斯的，对吗，莱克斯顿太太？”
 
 于是艾薇使出了她一辈子在拿不定主意时常使的那一手——放声大哭起来。
 
-「我当然愿意做任何事，」她抽抽噎噎地哭着，「凡我做得到的，什么都愿意！可我又能做什么呢？我受了多大的罪啊。没人知道我受了什么罪，也没人知道我有多苦。没有一个人想着我！」末了她歇斯底里地嚷道，「我觉得这世上我连一个朋友都没有——」
+“我当然愿意做任何事，”她抽抽噎噎地哭着，“凡我做得到的，什么都愿意！可我又能做什么呢？我受了多大的罪啊。没人知道我受了什么罪，也没人知道我有多苦。没有一个人想着我！”末了她歇斯底里地嚷道，“我觉得这世上我连一个朋友都没有——”
 
 ===Original===
 
@@ -9502,7 +9446,7 @@ Ivy saw that she had made a good impression, and she became gradually calm.
 
 伊妮德走到她跟前，碰了碰她的手臂。
 
-「我真难过。」她说，声调不安，「我知道昨天对您来说一定可怕极了。」
+“我真难过。”她说，声调不安，“我知道昨天对您来说一定可怕极了。”
 
 她为自己一小时前被阿尔弗雷德·芬奇引得相信的那套说法感到羞愧。在她看来，眼前这个此刻正激动得发抖的可怜小人儿，竟可能在扮演阿尔弗雷德·芬奇和约瑟夫爵士相信她扮演的那个残忍角色——包庇杀害她丈夫的真凶，把一个无辜的男人送上可怕的死路——这简直是不可思议的。
 
@@ -9524,13 +9468,13 @@ As the girl, who was struggling with her tears, answered nothing to this: “Of 
 
 她的唯一目的，就是不声不响地打发走这个讨厌的姑娘。女仆放一个陌生人进来等候、又不问清来意，实在愚蠢，太愚蠢了。说到底，这姑娘看上去丝毫不像她艾薇那些时髦朋友中的一员。在这位品评者的老练眼里，伊妮德活脱是个乡下丫头，穿一身素净的、绝说不上昂贵的上衣配裙——尽管剪裁还算合体。
 
-「我猜，」她客客气气地说，「您是可怜的格雷托雷克斯太太的陪伴女伴吧？」
+“我猜，”她客客气气地说，“您是可怜的格雷托雷克斯太太的陪伴女伴吧？”
 
-「是的，」伊妮德答道，「我是她的陪伴女伴。我打小就认识她；我非常、非常为她难过。」说到这里，她的嗓音也哽咽了。
+“是的，”伊妮德答道，“我是她的陪伴女伴。我打小就认识她；我非常、非常为她难过。”说到这里，她的嗓音也哽咽了。
 
-「格雷托雷克斯太太觉得，我能做些什么呢？」艾薇怯怯地问。
+“格雷托雷克斯太太觉得，我能做些什么呢？”艾薇怯怯地问。
 
-那姑娘正强忍着眼泪，没有作答，于是她又补上一句：「当然，只要我觉得真能有点用处，我什么都愿意做。」
+那姑娘正强忍着眼泪，没有作答，于是她又补上一句：“当然，只要我觉得真能有点用处，我什么都愿意做。”
 
 ===Original===
 
@@ -9548,13 +9492,13 @@ And then she moved a little farther away from the still fur-clad little figure, 
 
 跟着，她灵机一动。
 
-「大家好像把可怜的杰维斯忘得一干二净了。」她用委屈的口气说，「不管怎么说，他是我丈夫，我是很爱他的，小姐——您怎么称呼？」
+“大家好像把可怜的杰维斯忘得一干二净了。”她用委屈的口气说，“不管怎么说，他是我丈夫，我是很爱他的，小姐——您怎么称呼？”
 
-「登特。」对方平静地说，「我叫伊妮德·登特。」
+“登特。”对方平静地说，“我叫伊妮德·登特。”
 
 说完她便朝旁边挪开了些，离那具仍旧裹着皮裘的娇小身影远了些，因为那几句说得如此凄楚的话，忽然把罗杰带到了伊妮德·登特的眼前。罗杰——上帝保佑他——曾经爱过，也许至今还爱着这个女人。
 
-「您瞧，登特小姐，如今谁也不再想着可怜的杰维斯了，是不是？」
+“您瞧，登特小姐，如今谁也不再想着可怜的杰维斯了，是不是？”
 
 ===Original===
 
@@ -9572,7 +9516,7 @@ And then Ivy, whose nerves were on edge, suddenly made, in her own immediate int
 
 伊妮德感到一阵不安的颤栗，掠过她那颗不堪重负的心。的确，虽然他的离奇死亡曾是一场轰动一时、细究深查的研讯的主题，如今他们这些人里，却没有一个还想着杰维斯·莱克斯顿——这个不幸的青年，分明是被某个假扮朋友的人毒害的。
 
-「您心里的滋味，我完全明白。」她低声说，「可是格雷托雷克斯太太和罗杰·格雷托雷克斯的朋友们心里想的是他，而不是您丈夫，这也是人之常情，莱克斯顿太太。您知道，我们这些看着罗杰长大的人，都笃信他是无辜的。」
+“您心里的滋味，我完全明白。”她低声说，“可是格雷托雷克斯太太和罗杰·格雷托雷克斯的朋友们心里想的是他，而不是您丈夫，这也是人之常情，莱克斯顿太太。您知道，我们这些看着罗杰长大的人，都笃信他是无辜的。”
 
 这时艾薇本已神经紧绷，出于眼前的利害，突然犯了一个错误。
 
@@ -9590,11 +9534,11 @@ A tide of anger was rising up in her heart, making her what she seldom was, real
 
 ===Chinese===
 
-「我见到的每一个人，」她急急地、带着辩白的口气说，「都确信就是罗杰·格雷托雷克斯干的。这一点您肯定知道，登特小姐，虽然我当然不会当他母亲的面这么说。」
+“我见到的每一个人，”她急急地、带着辩白的口气说，“都确信就是罗杰·格雷托雷克斯干的。这一点您肯定知道，登特小姐，虽然我当然不会当他母亲的面这么说。”
 
-「那么，这话是不是说，您」——伊妮德·登特向前跨了一步，对方迎上姑娘眼中那谴责的目光，不由自主地退了一步——「您本人也确信他有罪呢，莱克斯顿太太？」
+“那么，这话是不是说，您”——伊妮德·登特向前跨了一步，对方迎上姑娘眼中那谴责的目光，不由自主地退了一步——“您本人也确信他有罪呢，莱克斯顿太太？”
 
-「我看您没有权利问我这样的问题！」这句责备，她轻轻吐出，带着愠怒。
+“我看您没有权利问我这样的问题！”这句责备，她轻轻吐出，带着愠怒。
 
 为什么，唉，为什么这个讨厌的、不识趣的姑娘还不走？她在这里毫无待着的道理。再说了，她不过是个拿薪水的陪伴女伴。艾薇素来鄙夷一切安分守己、按部就班自己谋生的女人。
 
@@ -9614,11 +9558,11 @@ So it was that, when she saw Ivy begin sidling towards the door, with a quick mo
 
 ===Chinese===
 
-「我认识罗杰·格雷托雷克斯，简直是我倒霉透顶的大祸事！」她嚷道，「可您也听见我在证人席上说的话了吧？我确实尽了力，真的尽了力，想帮格雷托雷克斯医生的忙。不但如此——」
+“我认识罗杰·格雷托雷克斯，简直是我倒霉透顶的大祸事！”她嚷道，“可您也听见我在证人席上说的话了吧？我确实尽了力，真的尽了力，想帮格雷托雷克斯医生的忙。不但如此——”
 
 伊妮德又挪开了些。此刻她一动不动地站着，脸上是一片绝望的神情。
 
-「——不但如此，帕克斯顿-史密斯先生叮嘱过我一个字也不该说，我也向他保证了，往后不管对谁我一个字也不说，除非他也在场！」
+“——不但如此，帕克斯顿-史密斯先生叮嘱过我一个字也不该说，我也向他保证了，往后不管对谁我一个字也不说，除非他也在场！”
 
 愤怒是极容易传染的，这我们大都知道；怒火也已经升上了伊妮德·登特的心头。明知夺走她——伊妮德——所爱的男人的，正是这个残忍、愚蠢、自私、糊涂的女人；而她心底相信，若不是某种恶毒的命运把这个男人掷到莱克斯顿太太的道上，他本是爱她的——这份明白，是何等的煎熬。
 
@@ -9638,13 +9582,13 @@ She stopped, ashamed of, and frightened at, her own emotion. She felt now, as if
 
 ===Chinese===
 
-「莱克斯顿太太？」
+“莱克斯顿太太？”
 
 她平静地唤出对方的名字，尽管她此刻浑身发抖。
 
-「什么事，登特小姐？我相信，我们再谈下去也不会有什么好结果——」
+“什么事，登特小姐？我相信，我们再谈下去也不会有什么好结果——”
 
-「不只是我相信，还有一些人——他们的见解，您无疑看得远比我的重——也同样相信，您明知罗杰·格雷托雷克斯是无辜的！」伊妮德喊道，「他们确信，是谁狡诈地、残忍地、暗中毒死了您丈夫，您心里一清二楚。我在此当面警告您：倘若真是这样，真相终究会被查个水落石出！」
+“不只是我相信，还有一些人——他们的见解，您无疑看得远比我的重——也同样相信，您明知罗杰·格雷托雷克斯是无辜的！”伊妮德喊道，“他们确信，是谁狡诈地、残忍地、暗中毒死了您丈夫，您心里一清二楚。我在此当面警告您：倘若真是这样，真相终究会被查个水落石出！”
 
 她停住了，为自己的激动既羞愧又心惊。此刻她觉得，方才喊出那句激愤警告的，仿佛是另一个人。
 
@@ -9670,7 +9614,7 @@ Enid Dent opened the door.
 
 伊妮德·登特打开了门。
 
-「恐怕，」她平静地对那个女仆说——那女仆分明一直待在门厅里，偷听着客厅里的动静，「莱克斯顿太太晕过去了。」
+“恐怕，”她平静地对那个女仆说——那女仆分明一直待在门厅里，偷听着客厅里的动静，“莱克斯顿太太晕过去了。”
 
 ===Original===
 
@@ -9692,13 +9636,13 @@ Enid hesitated for a moment, then she said in a low voice, “His wife.”
 
 她拦下一辆出租汽车，向司机报了伊伯里街的住址。她只觉异常亢奋，整个人像被抽离了自身。她一门心思盼着载她的这个人开快些——再快些！车子终于停了下来；她付了车钱，把弹簧锁钥匙插进锁孔，然后激动得浑身发抖，径直走进那个房间——格雷托雷克斯太太仍旧仰靠在那张大扶手椅里。
 
-「我想我现在知道了，」她声音哽塞地说，「是谁毒死了杰维斯·莱克斯顿。您和我，格雷托雷克斯太太，得想法子找出个法子，拿到证据，证据——证据！」
+“我想我现在知道了，”她声音哽塞地说，“是谁毒死了杰维斯·莱克斯顿。您和我，格雷托雷克斯太太，得想法子找出个法子，拿到证据，证据——证据！”
 
 格雷托雷克斯太太抬眼望着姑娘。
 
-「你如今疑心的是谁？」她缓缓问道，「疑心是谁毒死了杰维斯·莱克斯顿？」
+“你如今疑心的是谁？”她缓缓问道，“疑心是谁毒死了杰维斯·莱克斯顿？”
 
-伊妮德迟疑了片刻，然后低声说：「他的妻子。」
+伊妮德迟疑了片刻，然后低声说：“他的妻子。”
 
 ===Original===
 
@@ -9712,13 +9656,13 @@ Mrs. Gretorex took Enid’s hand.
 
 ===Chinese===
 
-「我从一开始就几乎笃定，是艾薇·莱克斯顿毒死了她的丈夫。」格雷托雷克斯太太平静地说。
+“我从一开始就几乎笃定，是艾薇·莱克斯顿毒死了她的丈夫。”格雷托雷克斯太太平静地说。
 
-说着她站起身来，走到离姑娘极近的地方，又道：「不但如此，我确信罗杰如今已经知道真相了。这才是他恳求约瑟夫·莫洛伊爵士、要他在交叉盘问莱克斯顿太太时务必谨慎择问的真正缘由。」
+说着她站起身来，走到离姑娘极近的地方，又道：“不但如此，我确信罗杰如今已经知道真相了。这才是他恳求约瑟夫·莫洛伊爵士、要他在交叉盘问莱克斯顿太太时务必谨慎择问的真正缘由。”
 
 格雷托雷克斯太太握住伊妮德的手。
 
-「你我都相信，艾薇·莱克斯顿干下了这桩可怕的事。可是把我们的想法说出去，对罗杰没有半点好处。甚至，多半还会害了他。」
+“你我都相信，艾薇·莱克斯顿干下了这桩可怕的事。可是把我们的想法说出去，对罗杰没有半点好处。甚至，多半还会害了他。”
 
 ===Original===
 
@@ -9732,16 +9676,13 @@ Mrs. Gretorex shook her head. “She certainly did not wish to marry Roger﻿�
 
 ===Chinese===
 
-「奥拉姆先生知道您认为她有罪吗？」
+“奥拉姆先生知道您认为她有罪吗？”
 
-「知道。」罗杰的母亲说，叹了口气，「开庭前不久我告诉了他。他极其恳切地求我把这类念头统统从脑子里赶出去，因为他笃信是我错了。他向我指出，用他的话说，连一丝一毫将莱克斯顿太太与罪行牵连起来的证据都没有。说实在的，我看得出，当我说出我不止是怀疑、而是笃信莱克斯顿太太必有什么压倒一切的动机、巴望她丈夫死掉的时候，我在他心目中作为一个明白事理的女人的分量，已经一落千丈了。」
+“知道。”罗杰的母亲说，叹了口气，“开庭前不久我告诉了他。他极其恳切地求我把这类念头统统从脑子里赶出去，因为他笃信是我错了。他向我指出，用他的话说，连一丝一毫将莱克斯顿太太与罪行牵连起来的证据都没有。说实在的，我看得出，当我说出我不止是怀疑、而是笃信莱克斯顿太太必有什么压倒一切的动机、巴望她丈夫死掉的时候，我在他心目中作为一个明白事理的女人的分量，已经一落千丈了。”
 
-「那动机究竟是什么，我们总归查得出来吧？」
+“那动机究竟是什么，我们总归查得出来吧？”
 
-格雷托雷克斯太太摇了摇头。「她肯定不是想要嫁给罗杰——这一点我很有把握。约瑟夫·莫洛伊爵士盘问她的时候，我曾抱着万一的指望，盼着能问出点什么来。可是，什么也没问出来，而且我笃信，伊妮德，往后也永远问不出来。」
-
----
-
+格雷托雷克斯太太摇了摇头。“她肯定不是想要嫁给罗杰——这一点我很有把握。约瑟夫·莫洛伊爵士盘问她的时候，我曾抱着万一的指望，盼着能问出点什么来。可是，什么也没问出来，而且我笃信，伊妮德，往后也永远问不出来。”
 ===Original===
 
 That same day the fact that Roger Gretorex had made up his mind not to appeal appeared in the late editions of the evening papers. “It will only prolong the agony for my mother,” he had said to Mr. Oram. “And as for me, I am sufficiently a coward to long for it to be all over.”
@@ -9750,7 +9691,7 @@ And so they all﻿—those who loved Roger, and she who feared him, together wit
 
 ===Chinese===
 
-就在同一天，罗杰·格雷托雷克斯已决意不再上诉的消息，登在了晚报的晚版上。「这只会延长我母亲的煎熬，」他对奥拉姆先生说，「至于我，我算得上够懦弱的了，只盼这一切早点了结。」
+就在同一天，罗杰·格雷托雷克斯已决意不再上诉的消息，登在了晚报的晚版上。“这只会延长我母亲的煎熬，”他对奥拉姆先生说，“至于我，我算得上够懦弱的了，只盼这一切早点了结。”
 
 于是他们所有人——那些爱着罗杰的人，和那个惧怕他的人，连同把他视为冷酷凶手、巴望他最终认罪的无数男男女女——都在等待着结局。
 
@@ -9772,20 +9713,17 @@ For one thing, Lady Molloy was deeply religious in a happy childlike way. Heaven
 
 ===Chinese===
 
-到了这时，距罗杰·格雷托雷克斯行刑的日子只剩两天——确切地说，只剩两夜了。凡与此事有重大干系的人，都已放弃了希望；而在这个至今仍扑朔迷离的故事里，那些堪称「外围中人」的相关者，见母子二人那般听天由命、克己自持，其中竟有一种坚忍恬淡的气度，人人心头都为之一宽。
+到了这时，距罗杰·格雷托雷克斯行刑的日子只剩两天——确切地说，只剩两夜了。凡与此事有重大干系的人，都已放弃了希望；而在这个至今仍扑朔迷离的故事里，那些堪称“外围中人”的相关者，见母子二人那般听天由命、克己自持，其中竟有一种坚忍恬淡的气度，人人心头都为之一宽。
 
-然而伊妮德·登特身上，处处显出她正承受着的煎熬与痛楚；约瑟夫·莫洛伊爵士也全然不似平素那副精力弥满、谈笑风生的样子。纵然违着自己的理性判断，他依旧坚信，一场可怕的冤狱即将坐实。他这份笃信，竟搅动了内政大臣爱德华·劳爵士（Sir Edward Law）的神经——不巧的是，这位大臣恰是约瑟夫爵士最老的朋友之一。
+然而伊妮德·登特身上，处处显出她正承受着的煎熬与痛楚；约瑟夫·莫洛伊爵士也全然不似平素那副精力弥满、谈笑风生的样子。纵然违着自己的理性判断，他依旧坚信，一场可怕的冤狱即将坐实。他这份笃信，竟搅动了内政大臣爱德华·劳爵士的神经——不巧的是，这位大臣恰是约瑟夫爵士最老的朋友之一。
 
 爱德华爵士满心恳切，只盼格雷托雷克斯能在最后关头招认。倒不是这位内政大臣当真怀疑这年轻人有罪。只是他体会到一种焦灼——凡是手握生杀大权（那实在是份沉重得可怕的赋予）、心思敏锐而良心未泯的人，只要得知一位自己深深信赖的朋友——他正是这样信赖着约瑟夫爵士那副强有力的头脑——竟认定一个待决之囚无辜，便必定会被这种焦灼攫住。
 
-行刑定在星期四。约瑟夫爵士有意安排星期三渡海去加来（Calais），去接他的妻子——她次日就要从法国南部回来了。
+行刑定在星期四。约瑟夫爵士有意安排星期三渡海去加来，去接他的妻子——她次日就要从法国南部回来了。
 
-莫洛伊夫人（Lady Molloy）虽是个久病之人，身量娇小纤弱，也不再年轻，丈夫却宠爱她至深；每逢与她——照他有时颇为古怪的说法，「那个拥有他的女人」——分开，他整个人便时有魂不守舍之态。他此刻对自己说，他的艾琳（Eileen）自会有法子抚平他心头的隐痛。
+莫洛伊夫人虽是个久病之人，身量娇小纤弱，也不再年轻，丈夫却宠爱她至深；每逢与她——照他有时颇为古怪的说法，“那个拥有他的女人”——分开，他整个人便时有魂不守舍之态。他此刻对自己说，他的艾琳自会有法子抚平他心头的隐痛。
 
 其一，莫洛伊夫人的信教虔诚，是那种快活而孩子气的虔诚。在她看来，天堂便是一个美丽的地方，近在咫尺；因此，罗杰·格雷托雷克斯那可怕的人生退场方式，在她眼里自然而然便是必经之门——通向一种比他在尘世间所能指望的更为幸福的存在。
-
----
-
 ===Original===
 
 “The day after tomorrow﻿—the day after tomorrow.”
@@ -9798,11 +9736,11 @@ Reluctantly, she at last turned her feet towards Ebury Street. She shrank from s
 
 ===Chinese===
 
-「后天——后天。」
+“后天——后天。”
 
-这四个字仿佛一下一下敲在伊妮德·登特的心上。有时又会变个花样——「还能做点什么？后天之前，总归还能做点什么吧？」
+这四个字仿佛一下一下敲在伊妮德·登特的心上。有时又会变个花样——“还能做点什么？后天之前，总归还能做点什么吧？”
 
-星期二一大早，她信步走出门去，在清寒空寂、尚无人迹的街上走了好几英里。最后她进威斯敏斯特大教堂（Westminster Abbey）待了一阵，又走进那座宏伟的天主教大教堂。可她发觉自己竟无法祈祷。她只觉得自己被上帝抛弃了，一如被人抛弃。
+星期二一大早，她信步走出门去，在清寒空寂、尚无人迹的街上走了好几英里。最后她进威斯敏斯特大教堂待了一阵，又走进那座宏伟的天主教大教堂。可她发觉自己竟无法祈祷。她只觉得自己被上帝抛弃了，一如被人抛弃。
 
 她百般不情愿，最后还是挪步往伊伯里街去了。她怕见格雷托雷克斯太太。在伊妮德看来，罗杰的母亲显露出的那份平静与貌似坚强，有一种令人心头发毛的不自然。姑娘知道，正是应罗杰明白表示的心愿，她们明天就要回萨塞克斯乡下去。也是依着他的意思，星期四九点钟敲响他命定之时，她们将待在教区教堂里——那教堂恰好嵌在仍归于他名下的宅邸园地之内，自成一方圣域。
 
@@ -9818,7 +9756,7 @@ Enid took the letter, and this is what she read:
 
 伊妮德走进她们的起居室时，格雷托雷克斯太太递过来一封已拆开的信。
 
-「这信刚到我手里——今早从奥拉姆先生的事务所转来的。是那位从前照料罗杰的老妇人写来的。」待对方从她手里接过信，她又道：「信写得颇动人，可我实在打不起精神去费里街，亲爱的。我去过那儿一回，跟罗杰度过了那么快活、那么快活的一天。就是这位亨特利太太伺候我们的。也许你替我去一趟？看看她说什么。」
+“这信刚到我手里——今早从奥拉姆先生的事务所转来的。是那位从前照料罗杰的老妇人写来的。”待对方从她手里接过信，她又道：“信写得颇动人，可我实在打不起精神去费里街，亲爱的。我去过那儿一回，跟罗杰度过了那么快活、那么快活的一天。就是这位亨特利太太伺候我们的。也许你替我去一趟？看看她说什么。”
 
 伊妮德接过信，读到的是这样一封：
 
@@ -9835,13 +9773,15 @@ Enid took the letter, and this is what she read:
 > Bertha Huntley.
 
 ===Chinese===
-
 > 尊敬的夫人：
+>
 > 医生留下的东西我不知道该怎么处置，您若能抽空来此一趟，我将很高兴。另外，我心里有一件事想告诉您，格雷托雷克斯太太。可我答应过医生，甚至还对他起过誓，不说出去。所以也许我不该说。
+>
 > 我一直尽力把每样东西都收拾整齐，可警察把东西翻得乱七八糟。
+>
 > 您恭敬的仆人，
-> 伯莎·亨特利（Bertha Huntley）。
-
+>
+> 伯莎·亨特利。
 ===Original===
 
 “I wonder what she wants to tell you?”
@@ -9858,17 +9798,17 @@ Then she hesitated, for Mrs. Gretorex was an old-fashioned gentlewoman, who con
 
 ===Chinese===
 
-「不知她想告诉你什么？」
+“不知她想告诉你什么？”
 
-「我心里能猜个八九不离十。」格雷托雷克斯太太低声说。
+“我心里能猜个八九不离十。”格雷托雷克斯太太低声说。
 
-姑娘热切地望着她。「那也许是天大了不得的大事。」她叫道。
+姑娘热切地望着她。“那也许是天大了不得的大事。”她叫道。
 
 年长的妇人摇了摇头。
 
-「开庭之前，它或许还有几分分量；如今已毫无干系了。亨特利太太想告诉我的，无疑就是——」
+“开庭之前，它或许还有几分分量；如今已毫无干系了。亨特利太太想告诉我的，无疑就是——”
 
-说到这里她迟疑了，因为格雷托雷克斯太太是位旧式的大家闺秀，认为生活中不幸确会发生的一些事情，「体面」女人不该萦怀于心，更不该宣之于口。
+说到这里她迟疑了，因为格雷托雷克斯太太是位旧式的大家闺秀，认为生活中不幸确会发生的一些事情，“体面”女人不该萦怀于心，更不该宣之于口。
 
 ===Original===
 
@@ -9886,20 +9826,17 @@ And then, with a slight break in her even voice, she quoted the fine line﻿—�
 
 ===Chinese===
 
-「您是什么意思，格雷托雷克斯太太？快告诉我吧！」
+“您是什么意思，格雷托雷克斯太太？快告诉我吧！”
 
 姑娘正用困惑而忧伤的眼睛望着她。说到底，还是把实话告诉她为好？实话或许能让她把罗杰忘得快些——不然的话，她是忘不掉的。
 
-「伊妮德，我几乎可以断定，莱克斯顿太太有一阵子常去费里街。罗杰自然要这老妇人守口如瓶。他甚至可能要她起过誓，永远不泄露这样一桩有损艾薇·莱克斯顿名声的事。我不晓得，法庭上若是知道了这个我确信是事实的真相，会不会有什么不同——不管往哪边偏。事到如今，横竖是不会有什么不同了。」
+“伊妮德，我几乎可以断定，莱克斯顿太太有一阵子常去费里街。罗杰自然要这老妇人守口如瓶。他甚至可能要她起过誓，永远不泄露这样一桩有损艾薇·莱克斯顿名声的事。我不晓得，法庭上若是知道了这个我确信是事实的真相，会不会有什么不同——不管往哪边偏。事到如今，横竖是不会有什么不同了。”
 
-「我现在可以去费里街一趟吗？」伊妮德急切地问。
+“我现在可以去费里街一趟吗？”伊妮德急切地问。
 
-「去吧，要是你愿意。可说话要留神，孩子。」她凝视着姑娘那张涨红的脸。「我想，凡是我们知道罗杰盼我们做的，就该去做；凡是知道他不盼我们做的，就不该做。」
+“去吧，要是你愿意。可说话要留神，孩子。”她凝视着姑娘那张涨红的脸。“我想，凡是我们知道罗杰盼我们做的，就该去做；凡是知道他不盼我们做的，就不该做。”
 
-随后，她那平和的嗓音微微一颤，引出那句佳句——「沉默至终，最为高贵。」
-
----
-
+随后，她那平和的嗓音微微一颤，引出那句佳句——“沉默至终，最为高贵。”
 ===Original===
 
 As Enid Dent walked with what, to one passing her, would have appeared to be the happy, eager steps of youth towards Ferry Place, she more than once felt strongly inclined to turn back.
@@ -9938,15 +9875,15 @@ And then the door, which had been nearly closed in her face, was opened widely.
 
 ===Chinese===
 
-她沿着街心缓缓走去，一直走到6号门前。这房子看上去只比左右邻舍整洁些、「上等些」。
+她沿着街心缓缓走去，一直走到6号门前。这房子看上去只比左右邻舍整洁些、“上等些”。
 
-她叩了门，门几乎应声而开，露出一位灰头发、愁容满面的老妇人；不等来客开口，她便没好气地说：「你走错门了。这儿现在没人住。」
+她叩了门，门几乎应声而开，露出一位灰头发、愁容满面的老妇人；不等来客开口，她便没好气地说：“你走错门了。这儿现在没人住。”
 
-「我是格雷托雷克斯太太打发来的。」伊妮德低声说。
+“我是格雷托雷克斯太太打发来的。”伊妮德低声说。
 
 那扇险些当面合上的门，随即敞开了。
 
-「进来吧，小姐。快请进来！」老妇人打开左手一扇门，把来客引进那间曾是罗杰·格雷托雷克斯诊察室（consulting-room）的屋子。屋内空落落的，一望便知清寒；可姑娘一阵锥心的痛楚，立刻认出一件小家具——那件家具，一向摆在安克福德府里至今仍被称作「日间育儿室」的那个房间里。
+“进来吧，小姐。快请进来！”老妇人打开左手一扇门，把来客引进那间曾是罗杰·格雷托雷克斯诊察室的屋子。屋内空落落的，一望便知清寒；可姑娘一阵锥心的痛楚，立刻认出一件小家具——那件家具，一向摆在安克福德府里至今仍被称作“日间育儿室”的那个房间里。
 
 ===Original===
 
@@ -9962,15 +9899,15 @@ Mrs. Huntley pushed the sobbing girl gently down into the worn leather armchair
 
 ===Chinese===
 
-「格雷托雷克斯太太病了，不然她就亲自来了。可她托我给你带了话，亨特利太太。她要我对你说，她是多么感激——多么感激——」
+“格雷托雷克斯太太病了，不然她就亲自来了。可她托我给你带了话，亨特利太太。她要我对你说，她是多么感激——多么感激——”
 
 说到这里，伊妮德·登特蓦地撑不住了，泪水滂沱而下。
 
-自罗杰·格雷托雷克斯一案审理结束以来，她还不曾这样「放开了哭」——至少白天不曾。可此刻，对着这么一个陌生人，她竟什么都顾不得了。痛痛快快哭一场原是莫大的宽慰；况且冥冥中似有什么告诉她，这位愁苦焦虑的老妇人会懂得她的悲伤，也会同情她的悲伤。
+自罗杰·格雷托雷克斯一案审理结束以来，她还不曾这样“放开了哭”——至少白天不曾。可此刻，对着这么一个陌生人，她竟什么都顾不得了。痛痛快快哭一场原是莫大的宽慰；况且冥冥中似有什么告诉她，这位愁苦焦虑的老妇人会懂得她的悲伤，也会同情她的悲伤。
 
 亨特利太太轻轻把啜泣的姑娘按进那把磨旧的皮扶手椅——格雷托雷克斯从前有时会让某位看去娇弱的女病人坐这把椅子，就是那种不情愿进诊室就诊的病人。
 
-「我琢磨着，」亨特利太太的声音里透着不安，「你从前就是大夫的那位心上人吧，小姐？」
+“我琢磨着，”亨特利太太的声音里透着不安，“你从前就是大夫的那位心上人吧，小姐？”
 
 ===Original===
 
@@ -9990,15 +9927,15 @@ Enid suddenly got up. She dabbed her eyes with her handkerchief.
 
 这几句朴素的话，用那样安静——纵然含着怜惜——的声调说出来，伊妮德听了，竟得了几分安慰。
 
-「我想是的。」她抽泣着说。「真的，我肯定是——虽说那是很久以前的事了，亨特利太太。」
+“我想是的。”她抽泣着说。“真的，我肯定是——虽说那是很久以前的事了，亨特利太太。”
 
-「我知道。」回答的声音低沉。这位老妇人也确实知道——也许比世上任何人都更清楚——罗杰·格雷托雷克斯为什么不再念着此刻坐在她面前、一副绝望模样的这位姑娘。
+“我知道。”回答的声音低沉。这位老妇人也确实知道——也许比世上任何人都更清楚——罗杰·格雷托雷克斯为什么不再念着此刻坐在她面前、一副绝望模样的这位姑娘。
 
 伊妮德霍地站起身，用手帕按了按眼睛。
 
-「好了，」她说，「让我把带来的话捎完吧，亨特利太太。格雷托雷克斯太太知道你待她儿子有多好，她要我对你说，过些时候她想请你到安克福德来一趟，因为她实在想见见你。」
+“好了，”她说，“让我把带来的话捎完吧，亨特利太太。格雷托雷克斯太太知道你待她儿子有多好，她要我对你说，过些时候她想请你到安克福德来一趟，因为她实在想见见你。”
 
-「过些时候？」老妇人应了一声，嗓音古怪。「那就太迟了，小姐。要顶用，我今儿个就得见着格雷托雷克斯太太。你不能带我去见她吗？倒不是我乐意把屋子撂下没人看。我从不离开这儿——自打奥拉姆先生捎话来、要我把自个儿当作看管人那天起，就没离开过。就是这么回事。」
+“过些时候？”老妇人应了一声，嗓音古怪。“那就太迟了，小姐。要顶用，我今儿个就得见着格雷托雷克斯太太。你不能带我去见她吗？倒不是我乐意把屋子撂下没人看。我从不离开这儿——自打奥拉姆先生捎话来、要我把自个儿当作看管人那天起，就没离开过。就是这么回事。”
 
 ===Original===
 
@@ -10014,15 +9951,15 @@ Enid suddenly got up. She dabbed her eyes with her handkerchief.
 
 ===Chinese===
 
-「恐怕你今天见不着格雷托雷克斯太太了。」伊妮德语气坚决。「不过有什么话，我都会捎给她；而且——而且你可以信得过我，亨特利太太，真的可以！」
+“恐怕你今天见不着格雷托雷克斯太太了。”伊妮德语气坚决。“不过有什么话，我都会捎给她；而且——而且你可以信得过我，亨特利太太，真的可以！”
 
-「也不知我能不能信？也不知我敢不敢信？」
+“也不知我能不能信？也不知我敢不敢信？”
 
-「你有什么要说的，是我们还不知道的吗？」她问。
+“你有什么要说的，是我们还不知道的吗？”她问。
 
-「有，小姐，我有。可说出来，我兴许是在作孽。」
+“有，小姐，我有。可说出来，我兴许是在作孽。”
 
-「你是说关于格雷托雷克斯医生的事？哪怕是现在，还可能扭转局面的事？」
+“你是说关于格雷托雷克斯医生的事？哪怕是现在，还可能扭转局面的事？”
 
 ===Original===
 
@@ -10036,16 +9973,13 @@ She had become quiet, collected, though she was filled with a feeling of suspens
 
 ===Chinese===
 
-「我不知道。我说不上。我只怕已经太迟了。」
+“我不知道。我说不上。我只怕已经太迟了。”
 
-「迟不迟，让我来判断。」伊妮德·登特说。
+“迟不迟，让我来判断。”伊妮德·登特说。
 
-她已归于安静、镇定，尽管满心悬悬；她不敢把那称作「希望」。
+她已归于安静、镇定，尽管满心悬悬；她不敢把那称作“希望”。
 
-「我说不说呢？」亨特利太太说，像是在问自己。跟着，她蓦地自己答了：「说，当然要说！」
-
----
-
+“我说不说呢？”亨特利太太说，像是在问自己。跟着，她蓦地自己答了：“说，当然要说！”
 ===Original===
 
 Alfred Finch was reading a copy of an old complicated will. But though he was trying to concentrate on the business in hand, he found his mind straying persistently to the prison cell where Roger Gretorex sat waiting for the morning of the day after tomorrow. For one thing, he had heard by a side wind that the warder who had Gretorex in his special charge believed him innocent, and this made a great impression on him. That warder had had charge of over thirty men condemned to death, and this was the first time he had ever believed one of them to have been innocent of the crime for which he was to suffer death.
@@ -10066,13 +10000,13 @@ And then he heard an eager, quivering voice, “Is that Mr. Finch? Can you come
 
 手边的电话铃响了。
 
-「登特小姐来电话，芬奇先生。您能接吗？她说十万火急。」
+“登特小姐来电话，芬奇先生。您能接吗？她说十万火急。”
 
-「马上接进来。」
+“马上接进来。”
 
-随后他听见一个急切发颤的声音：「是芬奇先生吗？您能马上来一趟吗，芬奇先生，到费里街6号？我相信我拿到了一些新证据。」
+随后他听见一个急切发颤的声音：“是芬奇先生吗？您能马上来一趟吗，芬奇先生，到费里街6号？我相信我拿到了一些新证据。”
 
-「新证据？」
+“新证据？”
 
 ===Original===
 
@@ -10090,7 +10024,7 @@ However, if only because he had come to like and respect Mrs. Gretorex’s youn
 
 芬奇先生虽是独自一人，还是摇了摇头。过去这三个星期，凡人力之所及，他哪一样没有做尽，去寻新证据？可他不是一败涂地了吗？
 
-「我不愿在电话里多说，可您能不能现在、马上就来，给格雷托雷克斯医生的日班女仆亨特利太太录一份证词？」
+“我不愿在电话里多说，可您能不能现在、马上就来，给格雷托雷克斯医生的日班女仆亨特利太太录一份证词？”
 
 亨特利太太？嗐，那不就是看管屋子的那个老妇人嘛！他清楚地记得，自己逐字读过奥平顿探长对她那次简短、平淡、无关紧要的问话笔录。
 
@@ -10110,13 +10044,13 @@ However, if only because he had come to like and respect Mrs. Gretorex’s youn
 
 ===Chinese===
 
-「二十分钟之内我就到。」他扬声道。
+“二十分钟之内我就到。”他扬声道。
 
-「越快越好。我怕得很，芬奇先生。」
+“越快越好。我怕得很，芬奇先生。”
 
-「怕？」他讶异地重复了一遍。
+“怕？”他讶异地重复了一遍。
 
-「嗯。」声音低了下去。「万一亨特利太太还没来得及说她要说的话，就突然死了呢？电话里我不敢说那是什么。可那非常重要——」
+“嗯。”声音低了下去。“万一亨特利太太还没来得及说她要说的话，就突然死了呢？电话里我不敢说那是什么。可那非常重要——”
 
 ===Original===
 
@@ -10136,9 +10070,9 @@ And then she opened the door of the consulting-room.
 
 伊妮德·登特站在小屋敞开的门口等他；他一眼便注意到她脸上那种绷紧而亢奋的神情。
 
-她若是个年轻人——年轻的男人，而非年轻的女人——阿尔弗雷德·芬奇准会嚷出声来：「得了，得了！这般慌慌张张，闹的哪一出？」可眼前既然不是，他便只朝她投去十分和善的目光，打定主意要把「让她失望」这件事，做得尽量温柔。
+她若是个年轻人——年轻的男人，而非年轻的女人——阿尔弗雷德·芬奇准会嚷出声来：“得了，得了！这般慌慌张张，闹的哪一出？”可眼前既然不是，他便只朝她投去十分和善的目光，打定主意要把“让她失望”这件事，做得尽量温柔。
 
-「但愿她会把告诉我的都告诉你。」他关上门时，伊妮德低声说。「莱克斯顿太太撒了谎——她说她只来过这儿一回，还是跟一位女朋友一起来的。亨特利太太向罗杰·格雷托雷克斯起过誓，对此只字不提；她如今觉得自己是在毁弃誓言。可她告诉我的另一件事有多可怕的要紧，我怀疑她自己都没意识到——那件事罗杰兴许猜得到，但真正亲眼见过的，只有她一个。」
+“但愿她会把告诉我的都告诉你。”他关上门时，伊妮德低声说。“莱克斯顿太太撒了谎——她说她只来过这儿一回，还是跟一位女朋友一起来的。亨特利太太向罗杰·格雷托雷克斯起过誓，对此只字不提；她如今觉得自己是在毁弃誓言。可她告诉我的另一件事有多可怕的要紧，我怀疑她自己都没意识到——那件事罗杰兴许猜得到，但真正亲眼见过的，只有她一个。”
 
 随后她推开了诊察室的门。
 
@@ -10158,11 +10092,11 @@ Alfred Finch, startled, looked hard at the old woman. Was she telling the truth,
 
 亨特利太太瘫坐在一把椅子里，直勾勾望着前方。两人进来时她抬起眼，却没有起身。
 
-「这位是芬奇先生。我要你把告诉我的话，原原本本告诉他。」
+“这位是芬奇先生。我要你把告诉我的话，原原本本告诉他。”
 
-「你替我说吧，小姐。」老妇人咕哝道。「我都告诉你了，可——可我心里乱得很。」
+“你替我说吧，小姐。”老妇人咕哝道。“我都告诉你了，可——可我心里乱得很。”
 
-「亨特利太太愿意起誓，」伊妮德平静地说，「她曾有一次撞见莱克斯顿太太独自待在这间诊室里，面前的桌上立着一只贴着砒霜标签的罐子。」
+“亨特利太太愿意起誓，”伊妮德平静地说，“她曾有一次撞见莱克斯顿太太独自待在这间诊室里，面前的桌上立着一只贴着砒霜标签的罐子。”
 
 阿尔弗雷德·芬奇吃了一惊，紧紧盯着老妇人。她说的是实话，还是凭空编出了这么一段巧妙的故事？
 
@@ -10180,13 +10114,13 @@ He felt suddenly convinced that she at least believed she was telling the truth.
 
 ===Chinese===
 
-「那是什么时候的事？」他平静地问。「有没有什么法子，能把那件事的日子确定下来，亨特利太太？」
+“那是什么时候的事？”他平静地问。“有没有什么法子，能把那件事的日子确定下来，亨特利太太？”
 
-她抬眼望他。「能。」她木然地说。「那是莱克斯顿太太末一回在这儿吃夜宵。大夫唤了个送信的信差少年（messenger boy），打发他去皮卡迪利一家高级铺子买冷鱼——我记得是鳎鱼——用新式花样装点过的。另外还有一只野味派，还有一道冰淇淋。」
+她抬眼望他。“能。”她木然地说。“那是莱克斯顿太太末一回在这儿吃夜宵。大夫唤了个送信的信差少年，打发他去皮卡迪利一家高级铺子买冷鱼——我记得是鳎鱼——用新式花样装点过的。另外还有一只野味派，还有一道冰淇淋。”
 
-「可这怎么就把日子定在你心里了？」阿尔弗雷德·芬奇问，颇有点不耐烦。
+“可这怎么就把日子定在你心里了？”阿尔弗雷德·芬奇问，颇有点不耐烦。
 
-「我定不了。可您能啊，先生——去那家信差行查。我听见其中一个孩子有回跟大夫说，他们那些单据都留着呢。那事儿出在去年初夏。」
+“我定不了。可您能啊，先生——去那家信差行查。我听见其中一个孩子有回跟大夫说，他们那些单据都留着呢。那事儿出在去年初夏。”
 
 他蓦地信了：至少她自己相信，说的句句是实话。
 
@@ -10204,13 +10138,13 @@ In his eagerness he came and flung himself across a chair, close to the old woma
 
 ===Chinese===
 
-「莱克斯顿太太末一回在这儿吃夜宵？」在某种意义上，打动他的正是这句话。他若是另一种人，必定会指出来：「可你自己签过一份书面声明，说莱克斯顿太太除了有一回来喝过茶，从不曾到过费里街6号这地方？」
+“莱克斯顿太太末一回在这儿吃夜宵？”在某种意义上，打动他的正是这句话。他若是另一种人，必定会指出来：“可你自己签过一份书面声明，说莱克斯顿太太除了有一回来喝过茶，从不曾到过费里街6号这地方？”
 
-可他没这么说，而是鼓励道：「现在听我说，亨特利太太。我注意到，你说的是『末一回』。照你说，莱克斯顿太太来这儿吃夜宵，总有——比方说——三四回吧？」
+可他没这么说，而是鼓励道：“现在听我说，亨特利太太。我注意到，你说的是‘末一回’。照你说，莱克斯顿太太来这儿吃夜宵，总有——比方说——三四回吧？”
 
-「哪止那么多！」老妇人打起精神叫道。「有一阵子，莱克斯顿太太来得可勤了。有时进来只待十分钟；隔一回呢，兴许待上两个钟头。她总先打电话，问问大夫在不在家。多半我想不知道都不成——虽说每回她来之前，大夫总要寻个由头把我支出门去。」
+“哪止那么多！”老妇人打起精神叫道。“有一阵子，莱克斯顿太太来得可勤了。有时进来只待十分钟；隔一回呢，兴许待上两个钟头。她总先打电话，问问大夫在不在家。多半我想不知道都不成——虽说每回她来之前，大夫总要寻个由头把我支出门去。”
 
-「那么末回那次，究竟出了什么事？你敢肯定那罐砒霜就摆在桌上、摆在莱克斯顿太太面前？」
+“那么末回那次，究竟出了什么事？你敢肯定那罐砒霜就摆在桌上、摆在莱克斯顿太太面前？”
 
 他一时心切，走过来横身坐上一把椅子，紧挨着老妇人。
 
@@ -10226,13 +10160,13 @@ In his eagerness he came and flung himself across a chair, close to the old woma
 
 ===Chinese===
 
-「我敢肯定罐子是在那儿，虽说我不晓得它怎么会搁在那儿——除非是大夫兴许要配点什么药。我是进来收拾屋子的；我把钥匙插进诊室门上——那是我们打后头进来的门，先生——她没听见。等她瞧见了，可是慌得不行。我给她赔了不是，就走开了。等我绕到房子前头，看见大夫正送一位先生出去。所以那会儿莱克斯顿太太才一个人在诊室里。她是在等大夫，兴许等他给她叫车。他常这么办的。」
+“我敢肯定罐子是在那儿，虽说我不晓得它怎么会搁在那儿——除非是大夫兴许要配点什么药。我是进来收拾屋子的；我把钥匙插进诊室门上——那是我们打后头进来的门，先生——她没听见。等她瞧见了，可是慌得不行。我给她赔了不是，就走开了。等我绕到房子前头，看见大夫正送一位先生出去。所以那会儿莱克斯顿太太才一个人在诊室里。她是在等大夫，兴许等他给她叫车。他常这么办的。”
 
-「我想，关于你方才所说的，你拿不出任何可以佐证的东西吧？我是说，能让人确知你如今说的是实话的东西？*我*是信你的，亨特利太太，可你知道，在这类事情上，空口相信顶不了多大事。人们要的是证据。」
+“我想，关于你方才所说的，你拿不出任何可以佐证的东西吧？我是说，能让人确知你如今说的是实话的东西？*我*是信你的，亨特利太太，可你知道，在这类事情上，空口相信顶不了多大事。人们要的是证据。”
 
-「这我知道。可除了说过的，我再说不出别的了。」
+“这我知道。可除了说过的，我再说不出别的了。”
 
-「当真没有了吗？想想，亨特利太太！」伊妮德·登特叫道。「你从没跟外头的任何人说过，你是在那样蹊跷的情形下撞见莱克斯顿太太在诊室里的吗？」
+“当真没有了吗？想想，亨特利太太！”伊妮德·登特叫道。“你从没跟外头的任何人说过，你是在那样蹊跷的情形下撞见莱克斯顿太太在诊室里的吗？”
 
 ===Original===
 
@@ -10248,15 +10182,15 @@ Mrs. Huntley blinked at him, and for the first time she looked uneasy and asham
 
 ===Chinese===
 
-「我向大夫发过话，永远不会告发他们俩当中的哪一个。他说，我这样做，等于帮了他天大的忙；我的话，我一直守到今天。」
+“我向大夫发过话，永远不会告发他们俩当中的哪一个。他说，我这样做，等于帮了他天大的忙；我的话，我一直守到今天。”
 
 就在这时，阿尔弗雷德·芬奇灵光一闪。
 
-「我当然知道，警察把这宅子里里外外搜了个遍。」他说。「可我自个儿纳闷，亨特利太太，他们有没有漏掉什么——*比如一封信，或者几封信之类的什么东西*？」说着他死死盯着老妇人。
+“我当然知道，警察把这宅子里里外外搜了个遍。”他说。“可我自个儿纳闷，亨特利太太，他们有没有漏掉什么——*比如一封信，或者几封信之类的什么东西*？”说着他死死盯着老妇人。
 
 亨特利太太朝他眨巴着眼，头一回露出了不安和羞愧的神色。
 
-「我藏着点东西。」她的声音低而勉强。「不该留的东西。是莱克斯顿太太写给大夫的两封情书。那位可怜的年轻老爷，照他惯来的做法，把信撕成了小碎片，后来——」
+“我藏着点东西。”她的声音低而勉强。“不该留的东西。是莱克斯顿太太写给大夫的两封情书。那位可怜的年轻老爷，照他惯来的做法，把信撕成了小碎片，后来——”
 
 ===Original===
 
@@ -10270,13 +10204,13 @@ Enid Dent gave a gasp, as he went on:
 
 ===Chinese===
 
-「你再把碎片拼了起来。」芬奇先生和悦地接了一句。
+“你再把碎片拼了起来。”芬奇先生和悦地接了一句。
 
 伊妮德·登特倒抽一口气，他继续说道：
 
-「你若能拿出那两封信，我想我可以向你担保，亨特利太太，格雷托雷克斯医生后天不会被绞死。那两封信，连同你在宣誓公证人（Commissioner of Oaths）面前立下的一份宣誓书，便构成了所谓的『新证据』。我现在要你跟我到诊室里去，确切告诉我，你惊动她时莱克斯顿太太站的位置。你肯定当时只有她一个人？」他又急急补了一句。
+“你若能拿出那两封信，我想我可以向你担保，亨特利太太，格雷托雷克斯医生后天不会被绞死。那两封信，连同你在宣誓公证人面前立下的一份宣誓书，便构成了所谓的‘新证据’。我现在要你跟我到诊室里去，确切告诉我，你惊动她时莱克斯顿太太站的位置。你肯定当时只有她一个人？”他又急急补了一句。
 
-「就她一个人，千真万确。」亨特利太太斩钉截铁地说。「我进去时轻手轻脚的，她就那么在那儿！她站的那个位置，我能一五一十指给你看。」
+“就她一个人，千真万确。”亨特利太太斩钉截铁地说。“我进去时轻手轻脚的，她就那么在那儿！她站的那个位置，我能一五一十指给你看。”
 
 ===Original===
 
@@ -10294,13 +10228,13 @@ He glanced up at the row of shabby volumes in the hanging bookcase, but made no 
 
 她站起身，领路走过过道，穿过那两道把诊室与住房隔开的门。
 
-「这里的东西都还是原样吗？」芬奇先生急问。
+“这里的东西都还是原样吗？”芬奇先生急问。
 
-「不是了，先生。橱柜里的东西他们都搬走了，书倒留下了。」
+“不是了，先生。橱柜里的东西他们都搬走了，书倒留下了。”
 
 他抬眼看了看悬挂书架上那一排寒碜的书，未置一词。
 
-「桌上立着砒霜罐的，就是这张桌子吗？」
+“桌上立着砒霜罐的，就是这张桌子吗？”
 
 ===Original===
 
@@ -10316,11 +10250,11 @@ And then she acted, or, rather, enacted, the scene with some spirit, making Enid
 
 亨特利太太把那双做活儿做粗了的手，按在松木桌的某一点上。
 
-「罐子就在这儿；灯光正正照着它，我看得真真切切。」
+“罐子就在这儿；灯光正正照着它，我看得真真切切。”
 
 随后她竟有模有样地把那一幕演了起来——也可以说是重演——让伊妮德·登特站到艾薇·莱克斯顿当年站过的确切位置上。
 
-「她那天穿什么衣裳，我特别留意了。」她兴致勃勃地说下去。「她穿得总是那么讲究，那些衣裳多好看哪！还有她那只提包，是我这辈子见过的最特别的。活脱脱像是珍珠母做的。可好看啦！她一转身我就瞧见了。她说：『哎哟，亨特利太太，你可把我吓了一大跳，』还是句什么类似的话，先生。」
+“她那天穿什么衣裳，我特别留意了。”她兴致勃勃地说下去。“她穿得总是那么讲究，那些衣裳多好看哪！还有她那只提包，是我这辈子见过的最特别的。活脱脱像是珍珠母做的。可好看啦！她一转身我就瞧见了。她说：‘哎哟，亨特利太太，你可把我吓了一大跳，’还是句什么类似的话，先生。”
 
 ===Original===
 
@@ -10338,13 +10272,13 @@ Finch noticed that Mrs. Huntley gave just an imperceptible glance towards the g
 
 阿尔弗雷德·芬奇正把她口中说出的每一个字都记录下来。他是那种从不放过任何机会的人，还给自己发明了一套速记法。自他进屋以来，这女人说过的一切，都已被他录在案了。
 
-「好了，」他平静地说，「麻烦你把那两封信拿给我看看。」
+“好了，”他平静地说，“麻烦你把那两封信拿给我看看。”
 
 芬奇注意到，亨特利太太朝姑娘那边飞快地、几乎察觉不到地瞥了一眼；姑娘略站开些，目光茫然望着虚空，仿佛心思远在他方——也确实如此：她的心思正与罗杰·格雷托雷克斯一道，在那间囚室里。
 
-「好，先生，我去把信取来。可我真盼着格雷托雷克斯医生永远不知道我干过这种事，先生？我打心眼里喜欢这位大夫，兴许就因为这个，才起了那份好奇心。我不该那样做，先生；我那时候也知道是在作孽。」
+“好，先生，我去把信取来。可我真盼着格雷托雷克斯医生永远不知道我干过这种事，先生？我打心眼里喜欢这位大夫，兴许就因为这个，才起了那份好奇心。我不该那样做，先生；我那时候也知道是在作孽。”
 
-「如今我只能说：谢天谢地，幸亏你作了这个恶，亨特利太太！不过你放心——我们绝不会让他知道你干过什么。再说，谁捡着那些碎片，都可能把它们拼起来，对吧？人们干吗不把招祸的文书烧掉，这一直让我纳闷！街口我备着一部车，我要你这会儿就跟我去见一位宣誓公证人。你跟我说的这一切，我都白纸黑字记下了。到那位先生面前，你只消把我记在这里的话一字一句重说一遍，然后起誓属实就成。」
+“如今我只能说：谢天谢地，幸亏你作了这个恶，亨特利太太！不过你放心——我们绝不会让他知道你干过什么。再说，谁捡着那些碎片，都可能把它们拼起来，对吧？人们干吗不把招祸的文书烧掉，这一直让我纳闷！街口我备着一部车，我要你这会儿就跟我去见一位宣誓公证人。你跟我说的这一切，我都白纸黑字记下了。到那位先生面前，你只消把我记在这里的话一字一句重说一遍，然后起誓属实就成。”
 
 ===Original===
 
@@ -10362,15 +10296,15 @@ Solemnly she had nodded her head. She had always known that such was the fact, t
 
 ===Chinese===
 
-「可您觉得我该离开这屋子吗，先生？」
+“可您觉得我该离开这屋子吗，先生？”
 
-「登特小姐可以留在这儿，我先上你屋里去取那两封信。」
+“登特小姐可以留在这儿，我先上你屋里去取那两封信。”
 
-一刻钟之内，三个人已站在一位宣誓公证人的怪模怪样的小办公室门外——这位公证人恰是阿尔弗雷德·芬奇的熟人。芬奇先生说了一句让伊妮德·登特吃惊的话。「我看你最好别跟我们一起进去。」他低声说。「你要知道，遇上这种事，让证人独自一个更好。省得她紧张。」
+一刻钟之内，三个人已站在一位宣誓公证人的怪模怪样的小办公室门外——这位公证人恰是阿尔弗雷德·芬奇的熟人。芬奇先生说了一句让伊妮德·登特吃惊的话。“我看你最好别跟我们一起进去。”他低声说。“你要知道，遇上这种事，让证人独自一个更好。省得她紧张。”
 
-她没有猜到实情：方才他与老妇人单独待着的那几分钟里，她说话比在那位被她视作格雷托雷克斯「心上人」的姑娘面前放得开多了。她那时告诉他的一些事情，阿尔弗雷德·芬奇打定主意，要写进她的法定声明（statutory declaration）里。芬奇先生对成见的分量，敏锐得很。他知道那位内政大臣是个道德原则严苛的人——有人甚至会说过于严苛。
+她没有猜到实情：方才他与老妇人单独待着的那几分钟里，她说话比在那位被她视作格雷托雷克斯“心上人”的姑娘面前放得开多了。她那时告诉他的一些事情，阿尔弗雷德·芬奇打定主意，要写进她的法定声明里。芬奇先生对成见的分量，敏锐得很。他知道那位内政大臣是个道德原则严苛的人——有人甚至会说过于严苛。
 
-于是，读完那两封信后，他心满意足地感叹道：「我的天！要说莱克斯顿太太嘛，照*我*看，可真是一杯滚烫的茶。嗯？亨特利太太？」
+于是，读完那两封信后，他心满意足地感叹道：“我的天！要说莱克斯顿太太嘛，照*我*看，可真是一杯滚烫的茶。嗯？亨特利太太？”
 
 她郑重地点了点头。事实如此，她心里一向有数——只是她自己多半不会用那样的话来讲，因为她是个教养有素、心性细致的老妇人。
 
@@ -10383,9 +10317,9 @@ Within a few moments from now he expected his door to open and three persons to 
 
 ===Chinese===
 
-这些事发生后的第二天早晨，内政大臣（Home Secretary）爱德华·劳爵士（Sir Edward Law）正在白厅（Whitehall）他那间雅致的房间里踱来踱去。他心神不定，浑身上下都不自在——尽管他是位以沉着冷静著称的政治家。
+这些事发生后的第二天早晨，内政大臣爱德华·劳爵士正在白厅他那间雅致的房间里踱来踱去。他心神不定，浑身上下都不自在——尽管他是位以沉着冷静著称的政治家。
 
-再过片刻，他就要听见房门打开、三个人被引进来了。头一位是位名叫约翰·奥拉姆的律师——这名字他隐约知道，是业内声望极高的人物，前一年还做过律师公会（Law Society）会长。奥拉姆先生是罗杰·格雷托雷克斯的法律顾问；此人已被判谋杀罪名成立，行刑定于次日早晨九点执行。然后是约瑟夫·莫洛伊爵士——当今最负盛名的出庭律师，被惯于冷眼看世的人谑称为「凶手之友」，曾在老贝利为罗杰·格雷托雷克斯辩护——他将陪同奥拉姆先生前来，尽管他的到场未免有些不合规矩。不过，约瑟夫爵士是内政大臣的至交老友，再三恳求今天上午容他同来。第三位要来的，是审理过罗杰·格雷托雷克斯一案的梅休法官；即将举行的这次会商，他理当到场，乃是万不可缺之事。
+再过片刻，他就要听见房门打开、三个人被引进来了。头一位是位名叫约翰·奥拉姆的律师——这名字他隐约知道，是业内声望极高的人物，前一年还做过律师公会会长。奥拉姆先生是罗杰·格雷托雷克斯的法律顾问；此人已被判谋杀罪名成立，行刑定于次日早晨九点执行。然后是约瑟夫·莫洛伊爵士——当今最负盛名的出庭律师，被惯于冷眼看世的人谑称为“凶手之友”，曾在老贝利为罗杰·格雷托雷克斯辩护——他将陪同奥拉姆先生前来，尽管他的到场未免有些不合规矩。不过，约瑟夫爵士是内政大臣的至交老友，再三恳求今天上午容他同来。第三位要来的，是审理过罗杰·格雷托雷克斯一案的梅休法官；即将举行的这次会商，他理当到场，乃是万不可缺之事。
 
 ===Original===
 
@@ -10395,7 +10329,7 @@ That touching, in its way noble, love-letter had much impressed him, and had add
 
 ===Chinese===
 
-就在前一天，这桩格雷托雷克斯案又出了一桩怪事。爱德华·劳爵士收到一只信封，上面标着「亲启」，里面装着一封署名「罗杰·格雷托雷克斯」的信。随信另附一页素笺，写着如下字句：「内附之信写于去年十一月，即杰维斯·莱克斯顿发病之后，收信人为莱克斯顿太太。此信读来，像是一个无辜之人所写。」
+就在前一天，这桩格雷托雷克斯案又出了一桩怪事。爱德华·劳爵士收到一只信封，上面标着“亲启”，里面装着一封署名“罗杰·格雷托雷克斯”的信。随信另附一页素笺，写着如下字句：“内附之信写于去年十一月，即杰维斯·莱克斯顿发病之后，收信人为莱克斯顿太太。此信读来，像是一个无辜之人所写。”
 
 那封情书动人，甚至有几分高贵，给他留下了极深的印象，也给这个故事添上了一笔真正的神秘色彩——而其中的种种细节，他如今已是痛苦地了然于胸了。
 
@@ -10423,12 +10357,9 @@ And yet? And yet, he could not imagine what new evidence could possibly be adduc
 
 ===Chinese===
 
-正因如此，直到前一天，内政大臣还一丝不苟地把全部文件——数量众多——凡是与那桩被称为「莱克斯顿疑案」的案子有关的，又从头至尾读了一遍。他觉得，如此为自己备好功课，以待对这桩新证据施行严格审读，是他义不容辞的责任。
+正因如此，直到前一天，内政大臣还一丝不苟地把全部文件——数量众多——凡是与那桩被称为“莱克斯顿疑案”的案子有关的，又从头至尾读了一遍。他觉得，如此为自己备好功课，以待对这桩新证据施行严格审读，是他义不容辞的责任。
 
 然而呢？然而，他想不出还能提出什么样的新证据，其分量足以推翻庭审时针对罗杰·格雷托雷克斯构筑起来的那套看似铁证如山的罪案。
-
----
-
 ===Original===
 
 The door opened, and Sir Edward’s principal private secretary came in.
@@ -10443,11 +10374,11 @@ Thus announced, Sir Joseph Molloy, who was followed by Alfred Finch, entered the
 
 房门开了，爱德华爵士的首席私人秘书走了进来。
 
-「约瑟夫·莫洛伊爵士按约前来见您，先生。与他同来的还有一位。」
+“约瑟夫·莫洛伊爵士按约前来见您，先生。与他同来的还有一位。”
 
 通报完毕，约瑟夫·莫洛伊爵士走了进来，身后跟着阿尔弗雷德·芬奇。他与老友内政大臣寒暄过后，立刻谈起了正事。
 
-「不巧奥拉姆先生病了，所以我冒昧代他带来了他的主任书记员芬奇先生——格雷托雷克斯案的一应头绪，全都捏在他手里。老实说，我相信正是多亏了芬奇先生，我们才拿到了这桩可怕冤案的证明。我希望他能让您信服，爱德华爵士，信服他那位最不幸的当事人罗杰·格雷托雷克斯的清白。『谋杀虽无舌，自会开口言！』」约瑟夫爵士又用戏剧腔添了一句。
+“不巧奥拉姆先生病了，所以我冒昧代他带来了他的主任书记员芬奇先生——格雷托雷克斯案的一应头绪，全都捏在他手里。老实说，我相信正是多亏了芬奇先生，我们才拿到了这桩可怕冤案的证明。我希望他能让您信服，爱德华爵士，信服他那位最不幸的当事人罗杰·格雷托雷克斯的清白。‘谋杀虽无舌，自会开口言！’”约瑟夫爵士又用戏剧腔添了一句。
 
 ===Original===
 
@@ -10463,7 +10394,7 @@ Mr. Justice Mayhew appeared outwardly his usual calm and dignified self. But wi
 
 内政大臣微微扬起了眉毛。约瑟夫爵士未免走得太快了，他有时就是这样，尤其周围有看客的时候。但这位大名鼎鼎的出庭律师也意识到自己这一套不大对路，赶紧换了口气：
 
-「爱德华爵士，我想，等您看过了由一位与格雷托雷克斯伦敦生活有密切牵连之人所作的法定声明（statutory declaration），再加上芬奇先生即将呈请您过目的其他新证据，您就会同意：无论如何，罗杰·格雷托雷克斯的行刑，有充分理由暂缓执行。」
+“爱德华爵士，我想，等您看过了由一位与格雷托雷克斯伦敦生活有密切牵连之人所作的法定声明，再加上芬奇先生即将呈请您过目的其他新证据，您就会同意：无论如何，罗杰·格雷托雷克斯的行刑，有充分理由暂缓执行。”
 
 这时房门又开了，审理莱克斯顿案的那位法官走了进来。
 
@@ -10497,13 +10428,13 @@ And then all at once Alfred Finch took a hand.
 
 ===Chinese===
 
-「昨天我又把全案的完整报道读了一遍。」内政大臣说。「当时在我看来，罗杰·格雷托雷克斯的罪行毫无疑义。可是这位亨特利太太，她宣誓声称亲眼所见之事，就发生在——如今查明——杰维斯·莱克斯顿初次发病的前一天；她这份证词，我承认，的确使全案的面貌为之彻底改观了。不过，倘若单单是这样一份证词——只凭一人之词，这人若如今讲的是实话，先前就必定撒过谎——我本不会十分看重；但我们手里还有这三封信。它们证明，莱克斯顿太太犯了严重的伪证罪。」
+“昨天我又把全案的完整报道读了一遍。”内政大臣说。“当时在我看来，罗杰·格雷托雷克斯的罪行毫无疑义。可是这位亨特利太太，她宣誓声称亲眼所见之事，就发生在——如今查明——杰维斯·莱克斯顿初次发病的前一天；她这份证词，我承认，的确使全案的面貌为之彻底改观了。不过，倘若单单是这样一份证词——只凭一人之词，这人若如今讲的是实话，先前就必定撒过谎——我本不会十分看重；但我们手里还有这三封信。它们证明，莱克斯顿太太犯了严重的伪证罪。”
 
-他面前的两人都沉默不语，他便接着说：「我想，警察总该把杰维斯·莱克斯顿殒命的那套公寓彻底搜查过一遍了吧？」
+他面前的两人都沉默不语，他便接着说：“我想，警察总该把杰维斯·莱克斯顿殒命的那套公寓彻底搜查过一遍了吧？”
 
 这时，阿尔弗雷德·芬奇突然插了话。
 
-「没有，爱德华爵士，公寓没有搜查过。」他恭恭敬敬地答道。
+“没有，爱德华爵士，公寓没有搜查过。”他恭恭敬敬地答道。
 
 ===Original===
 
@@ -10515,11 +10446,11 @@ The Home Secretary opened the bundle marked “I.” He read through first the n
 
 ===Chinese===
 
-「这一点您能肯定？」
+“这一点您能肯定？”
 
-「完全肯定。除非有理由怀疑实际住在凶案发生的宅子或公寓里的人，照例不会着手搜查。而负责初步调查的头一位刑事调查部人员，无疑已形成明确的看法：是罗杰·格雷托雷克斯毒死了杰维斯·莱克斯顿。在他看来，无须再查下去；更何况，向莱克斯顿太太录取口供之后，他与格雷托雷克斯本人的一番交谈，更使他认准了自己的看法。一两天后，探长又约谈了亨特利太太。她当时的第一份证词，就在我放在那边标着『I』字的那卷文件里，两位先生。亨特利太太那时发了假誓，显然是因为她曾对格雷托雷克斯医生郑重许诺，决不透露他与莱克斯顿太太的交往。她当时自然全然不知，自己是在给雇主造成何等可怕的伤害。」
+“完全肯定。除非有理由怀疑实际住在凶案发生的宅子或公寓里的人，照例不会着手搜查。而负责初步调查的头一位刑事调查部人员，无疑已形成明确的看法：是罗杰·格雷托雷克斯毒死了杰维斯·莱克斯顿。在他看来，无须再查下去；更何况，向莱克斯顿太太录取口供之后，他与格雷托雷克斯本人的一番交谈，更使他认准了自己的看法。一两天后，探长又约谈了亨特利太太。她当时的第一份证词，就在我放在那边标着‘I’字的那卷文件里，两位先生。亨特利太太那时发了假誓，显然是因为她曾对格雷托雷克斯医生郑重许诺，决不透露他与莱克斯顿太太的交往。她当时自然全然不知，自己是在给雇主造成何等可怕的伤害。”
 
-内政大臣打开了标着「I」字的那卷文件。他先通读了奥平顿探长第一次约谈艾薇·莱克斯顿时所做的笔录——正是在那次约谈中，她特意绕着弯子主动说出，罗杰·格雷托雷克斯对她怀有一段无望的、单恋的痴情。
+内政大臣打开了标着“I”字的那卷文件。他先通读了奥平顿探长第一次约谈艾薇·莱克斯顿时所做的笔录——正是在那次约谈中，她特意绕着弯子主动说出，罗杰·格雷托雷克斯对她怀有一段无望的、单恋的痴情。
 
 ===Original===
 
@@ -10535,11 +10466,11 @@ But “divil a bit,” as he said to himself, did Sir Joseph care for that.
 
 接着，爱德华爵士又极仔细地重读了莱克斯顿太太写给格雷托雷克斯的那两封信，以及昨天才匿名寄到他手里的那一封。
 
-「这位莱克斯顿太太，无论如何，看来都是个虚伪透顶、自甘堕落的女人。」他语带尖刻地说。
+“这位莱克斯顿太太，无论如何，看来都是个虚伪透顶、自甘堕落的女人。”他语带尖刻地说。
 
 约瑟夫·莫洛伊爵士发出一串快活、爽朗、孩子气的笑，梅休法官则回过头去看他，严峻的脸上带着震惊而厌恶的神情。
 
-可约瑟夫爵士呢——照他自己心里咕哝的那句土话，「一点儿也不」——满不在乎。
+可约瑟夫爵士呢——照他自己心里咕哝的那句土话，“一点儿也不”——满不在乎。
 
 ===Original===
 
@@ -10555,18 +10486,15 @@ The great advocate felt that he had now done all he could, and he was well aware
 
 ===Chinese===
 
-「您是否同意，」爱德华·劳爵士望着法官说，「这些各式文件，已为展开进一步查证提供了充分的理由？」
+“您是否同意，”爱德华·劳爵士望着法官说，“这些各式文件，已为展开进一步查证提供了充分的理由？”
 
 梅休法官沉吟了一阵——在约瑟夫爵士和阿尔弗雷德·芬奇两人听来，那真是漫长得可以。然后他才不甚情愿地答道：
 
-「是的。我想，我们确实有理由在此暂缓行刑，并展开进一步查证。」
+“是的。我想，我们确实有理由在此暂缓行刑，并展开进一步查证。”
 
-「既然我们如今已经走上了——恕我这么说——正轨，」约瑟夫爵士高声道，「我相信，我那位不幸的朋友罗杰·格雷托雷克斯，总不至于还要被摞在死囚牢房里，在绝对必要之外再多熬一刻吧？」
+“既然我们如今已经走上了——恕我这么说——正轨，”约瑟夫爵士高声道，“我相信，我那位不幸的朋友罗杰·格雷托雷克斯，总不至于还要被困在死囚牢房里，在绝对必要之外再多熬一刻吧？”
 
 这位大名鼎鼎的出庭律师感到自己已尽了全力，而且他心里清楚，自己能列席这次会商，不过是蒙了破例的情面。于是，他向老友道了一声谢，朝法官狡黠而得意地瞥了一眼，便带着阿尔弗雷德·芬奇告辞而去，把内政大臣和梅休法官单独留在了一起。
-
----
-
 ===Original===
 
 Inspector Orpington looked not only serious but also very grim, as, early that afternoon, and accompanied by the same colleague as had been with him here before, he rang the bell of Mrs. Lexton’s flat.
@@ -10603,13 +10531,13 @@ Orpington had already walked through into the hall.
 
 对站在门外的两个人来说，仿佛等了老半天，厨娘才来开了公寓的门。她看见探长站在那儿，面露诧异，随即又和和气气地笑了。
 
-「想见莱克斯顿太太？」她问道。见他点了头，又道：「那您可想也白想喽！她下乡去了，一时半会儿还回不来。」
+“想见莱克斯顿太太？”她问道。见他点了头，又道：“那您可想也白想喽！她下乡去了，一时半会儿还回不来。”
 
 奥平顿已经径直走进了门厅。
 
-「就您一个人在公寓里？」他随口问道。
+“就您一个人在公寓里？”他随口问道。
 
-「这会儿可不就我一个人。让个年轻姑娘成天待在这儿闲着没事干，似乎没什么道理。」那女人宽厚地说，「莱克斯顿太太在家的时候，她干活是挺卖力的，这话我得说句公道话。」
+“这会儿可不就我一个人。让个年轻姑娘成天待在这儿闲着没事干，似乎没什么道理。”那女人宽厚地说，“莱克斯顿太太在家的时候，她干活是挺卖力的，这话我得说句公道话。”
 
 ===Original===
 
@@ -10625,15 +10553,15 @@ As no answer was vouchsafed to that question, “I’ll just go and tidy my room
 
 ===Chinese===
 
-「莱克斯顿太太眼下住在哪儿？」
+“莱克斯顿太太眼下住在哪儿？”
 
-「我把它记在一张纸条上了。就在布莱顿附近。一个叫弗洛拉什么小姐的人的地方。我去取来。」
+“我把它记在一张纸条上了。就在布莱顿附近。一个叫弗洛拉什么小姐的人的地方。我去取来。”
 
-「稍等一下。我们来办的可不是什么美差，厨娘。我们得搜一搜你们这地方。」
+“稍等一下。我们来办的可不是什么美差，厨娘。我们得搜一搜你们这地方。”
 
-「搜这地方？」厨娘显出愕然的样子。「到底为个啥呀？」
+“搜这地方？”厨娘显出愕然的样子。“到底为个啥呀？”
 
-这个问题没人答理，她便嚷道：「那我就去拾掇我的屋子了。打莱克斯顿太太走了以后，我一直悠着干呢。你们打哪儿下手？就从这儿的饭厅开始，怎么样？」
+这个问题没人答理，她便嚷道：“那我就去拾掇我的屋子了。打莱克斯顿太太走了以后，我一直悠着干呢。你们打哪儿下手？就从这儿的饭厅开始，怎么样？”
 
 ===Original===
 
@@ -10651,17 +10579,17 @@ He added in a perfunctory tone, “No need to tell you to hide nothing, eh, cook
 
 ===Chinese===
 
-「好。我们就从饭厅开始，一路搜到厨房。」
+“好。我们就从饭厅开始，一路搜到厨房。”
 
-他又用敷衍的口气补了一句：「用不着嘱咐您什么也别藏吧，呃，厨娘？」
+他又用敷衍的口气补了一句：“用不着嘱咐您什么也别藏吧，呃，厨娘？”
 
-「没啥好藏的！」她带着几分火气嚷道，「样样东西从来都是敞着不锁的。莱克斯顿太太可不是那种把珠宝锁起来的太太，不像有些人那样。她信得过我们，我们也配得上这份信任——谁受了人家信任，谁就配得上，一个理儿。」
+“没啥好藏的！”她带着几分火气嚷道，“样样东西从来都是敞着不锁的。莱克斯顿太太可不是那种把珠宝锁起来的太太，不像有些人那样。她信得过我们，我们也配得上这份信任——谁受了人家信任，谁就配得上，一个理儿。”
 
-「要是这样，我们的事就好办了。这么说，压根儿就没有上锁的地方？」他目光相当严厉地盯着她。
+“要是这样，我们的事就好办了。这么说，压根儿就没有上锁的地方？”他目光相当严厉地盯着她。
 
-「我那口箱子是锁着的，可钥匙您只管拿去用！」
+“我那口箱子是锁着的，可钥匙您只管拿去用！”
 
-「您别怕。您那口箱子我们不动。我是说，公寓这一头就没有上锁的地方吗？」
+“您别怕。您那口箱子我们不动。我是说，公寓这一头就没有上锁的地方吗？”
 
 ===Original===
 
@@ -10675,11 +10603,11 @@ It takes a long time to search a room thoroughly, and by the time the two men ha
 
 ===Chinese===
 
-她顿了顿。「莱克斯顿太太卧室里那口大挂衣柜，有一半儿一直锁着——就因为里头啥也没有。她那些好衣裳都搁在一间没人用的小屋里，就在浴室隔壁——嗬，她那衣裳可多了去了，够摆满一间铺子的！」
+她顿了顿。“莱克斯顿太太卧室里那口大挂衣柜，有一半儿一直锁着——就因为里头啥也没有。她那些好衣裳都搁在一间没人用的小屋里，就在浴室隔壁——嗬，她那衣裳可多了去了，够摆满一间铺子的！”
 
-「挂衣柜锁着的那半边，钥匙在您手里吗？」
+“挂衣柜锁着的那半边，钥匙在您手里吗？”
 
-「我连见都没见过。不过我估摸着总在这屋里哪个地方。没准儿在梳妆台抽屉里。」
+“我连见都没见过。不过我估摸着总在这屋里哪个地方。没准儿在梳妆台抽屉里。”
 
 把一个房间搜个底朝天，是要花上老长时间的；等两人搜完饭厅和客厅，已经觉出乏了。
 
@@ -10697,7 +10625,7 @@ But suddenly Orpington exclaimed, “Why, this must be the room where, according
 
 ===Chinese===
 
-「接下来搜莱克斯顿太太的房间，是不是更好？倒不是我指望在那儿找到什么。那个可怜家伙死在里头的那间屋，已经搜过了，还搜得挺彻底——不过是验尸之后才搜的。」
+“接下来搜莱克斯顿太太的房间，是不是更好？倒不是我指望在那儿找到什么。那个可怜家伙死在里头的那间屋，已经搜过了，还搜得挺彻底——不过是验尸之后才搜的。”
 
 厨娘取来了那张艾薇写下乡下地址的纸条，然后又回她的厨房去了。
 
@@ -10705,7 +10633,7 @@ But suddenly Orpington exclaimed, “Why, this must be the room where, according
 
 在那儿，搜查的人手到擒来，毫不费事，因为样样东西都没上锁，正如厨娘先前所说。
 
-可是奥平顿忽然叫了起来：「哟，照那位好心老太太的说法，有上锁地方的，准就是这间屋了？我把这个给忘了！就是这口大柜子的一半。瞧见哪儿有钥匙吗？」
+可是奥平顿忽然叫了起来：“哟，照那位好心老太太的说法，有上锁地方的，准就是这间屋了？我把这个给忘了！就是这口大柜子的一半。瞧见哪儿有钥匙吗？”
 
 ===Original===
 
@@ -10725,9 +10653,9 @@ He went up to the cupboard. Then he did something to the lock with a bit of wire
 
 奥平顿退后一步，将信将疑地打量着这件气派的大镶嵌木器。这是早期维多利亚时代细木家具中的上品，原先是这屋子的主人家——拉什沃思小姐们——母亲的东西。虽说不合现代趣味，奥平顿探长却觉得它是件漂亮的物件。
 
-「不知我们有没有必要硬撬这把锁？」他喃喃自语，「我可不愿意这柜子受到半点损伤。这是件好东西——」
+“不知我们有没有必要硬撬这把锁？”他喃喃自语，“我可不愿意这柜子受到半点损伤。这是件好东西——”
 
-「我敢跟你打赌，我能把它打开，一点也伤不着它。」同伴信心十足地说。
+“我敢跟你打赌，我能把它打开，一点也伤不着它。”同伴信心十足地说。
 
 他走到柜子跟前，用口袋里恰好带着的一截铁丝对锁鼓捣了几下——柜门便豁然洞开。
 
@@ -10747,11 +10675,11 @@ Orpington shook the box. Though it was so light he could feel that there was som
 
 奥平顿赶紧上前，朝那桃花心木衬里的柜腔里张望。柜里空空如也，只有一只看着颇为寒酸的红皮公文箱，箱面上凸印着三个烫金字母，只是早已褪色，几乎辨认不出了。
 
-「这玩意儿瞧着可真古怪！真想不到莱克斯顿太太身边会有这么一件东西。」说着他把公文箱从柜子里搬了出来。
+“这玩意儿瞧着可真古怪！真想不到莱克斯顿太太身边会有这么一件东西。”说着他把公文箱从柜子里搬了出来。
 
 箱子轻得出奇。
 
-「没准儿她把格雷托雷克斯的情书都收在这箱子里呢。」同伴笑着说，「要是那样，咱们兴许能找到点有用的东西，呃？」
+“没准儿她把格雷托雷克斯的情书都收在这箱子里呢。”同伴笑着说，“要是那样，咱们兴许能找到点有用的东西，呃？”
 
 奥平顿摇了摇箱子。箱子虽然那么轻，他却觉出里头有什么东西在滚动。
 
@@ -10769,15 +10697,15 @@ A minute or two later the man came back. “She’s in her room tidying up,” h
 
 ===Chinese===
 
-「开这口箱子，可不像开那口柜子那么容易，」他说，「不过非开不可。」
+“开这口箱子，可不像开那口柜子那么容易，”他说，“不过非开不可。”
 
-「咱们能开这箱子的唯一法子，」警佐斩钉截铁地说，「就是用菜刀，除非他们家里有凿子。」
+“咱们能开这箱子的唯一法子，”警佐斩钉截铁地说，“就是用菜刀，除非他们家里有凿子。”
 
-「你到老太太那儿去，能拿什么拿什么。」
+“你到老太太那儿去，能拿什么拿什么。”
 
-一两分钟后那人回来了。「她在屋里拾掇呢，」他咧嘴一笑，「我就没打声招呼，顺手把这个拿来了。」说着举起一柄短粗的菜刀。
+一两分钟后那人回来了。“她在屋里拾掇呢，”他咧嘴一笑，“我就没打声招呼，顺手把这个拿来了。”说着举起一柄短粗的菜刀。
 
-「你先把门锁上。」奥平顿急急地说。
+“你先把门锁上。”奥平顿急急地说。
 
 ===Original===
 
@@ -10799,9 +10727,9 @@ And then, suddenly, he noticed, with a queer quickening of his pulse, that a few
 
 探长心头掠过一阵失望，因为磨旧的绿色丝绒衬里上，只孤零零躺着一只女士的精巧手袋。
 
-这时奥平顿猛然想起了亨特利太太的宣誓证词。那份证词里，恰恰描写过老太太发现艾薇独自待在诊室里、桌上摆着那罐砒霜时，她随身带着的那只手袋——一只「看着像珍珠母做的」长枕包。眼前这只，毫无疑问正是那一只。
+这时奥平顿猛然想起了亨特利太太的宣誓证词。那份证词里，恰恰描写过老太太发现艾薇独自待在诊室里、桌上摆着那罐砒霜时，她随身带着的那只手袋——一只“看着像珍珠母做的”长枕包。眼前这只，毫无疑问正是那一只。
 
-他把那只古怪的小包从公文箱里取出来，按了按那颗嵌珠宝的圆钮——里面除了一封南非来的电报，什么也没有。「拉什沃思」的署名对他来说并无意义，尽管那家大名鼎鼎的拉什沃思轮船公司，他自然是听说过的。
+他把那只古怪的小包从公文箱里取出来，按了按那颗嵌珠宝的圆钮——里面除了一封南非来的电报，什么也没有。“拉什沃思”的署名对他来说并无意义，尽管那家大名鼎鼎的拉什沃思轮船公司，他自然是听说过的。
 
 接着他打开了包里那个白色皮革衬里的小内袋。内袋也是空的，只飘出一缕淡淡的香气，是一种大众牌子的扑面粉的气味。
 
@@ -10823,11 +10751,11 @@ Carefully Orpington put the rather absurd-looking mother-of-pearl bolster into a
 
 他濡湿了手指，往那皮子上一按，几粒粉末沾上了湿指尖。扑面粉吗？不，不是扑面粉。他用舌尖碰了碰手指，血色顿时涌上了他整张脸。
 
-「我倒想让伯纳德爵士来瞧瞧这个！」他举起敞开的小包，喊了一声。
+“我倒想让伯纳德爵士来瞧瞧这个！”他举起敞开的小包，喊了一声。
 
-「你是说，你发现什么东西了？」同伴激动地喊道。
+“你是说，你发现什么东西了？”同伴激动地喊道。
 
-「嘘！」
+“嘘！”
 
 奥平顿小心翼翼地把那只模样颇为可笑的珍珠母长枕包，放进他随身带来的一只黑色大提包里，又把空了的公文箱放回柜中。
 
@@ -10847,17 +10775,17 @@ When they were safely out of the Duke of Kent Mansion, the inspector stayed his 
 
 ===Chinese===
 
-「趁老太太还没瞧见咱们，赶紧离开这儿。」他低声道，「你能像开的时候那样利索，把它再关上吗？」
+“趁老太太还没瞧见咱们，赶紧离开这儿。”他低声道，“你能像开的时候那样利索，把它再关上吗？”
 
-「我想行。」同伴说。果然，他真把柜子关上了，只是把那口早期维多利亚时代大柜的半边重新锁好，比开的时候费了更多的工夫。
+“我想行。”同伴说。果然，他真把柜子关上了，只是把那口早期维多利亚时代大柜的半边重新锁好，比开的时候费了更多的工夫。
 
-奥平顿从记事本里抽出一张卡片，在上面写道：「该看的我们都看过了。不再打扰您了。」把它端端正正留在门厅桌上显眼的地方。
+奥平顿从记事本里抽出一张卡片，在上面写道：“该看的我们都看过了。不再打扰您了。”把它端端正正留在门厅桌上显眼的地方。
 
 随后他颇响地带上了身后的前门，两个人一道顺着电梯旁的楼梯走了下去。
 
 等他们稳稳当当地出了肯特公爵大厦，探长收住了脚步。
 
-「这回可逮住她了！」他得意扬扬地说，「小艾薇糊弄了『鄙人』，往后有她后悔的日子呢，我的小伙子！」
+“这回可逮住她了！”他得意扬扬地说，“小艾薇糊弄了‘鄙人’，往后有她后悔的日子呢，我的小伙子！”
 
 ## XXI / 二十一
 
@@ -10875,15 +10803,15 @@ Those words were uttered in an appealing, broken tone, “Don’t hurt him! Plea
 
 ===Chinese===
 
-艾薇·莱克斯顿猛地发出一声惊恐的喊叫，从那张詹姆士一世时代的四柱床（Jacobean four-post bed）上坐起身来——这一夜她睡得断断续续。
+艾薇·莱克斯顿猛地发出一声惊恐的喊叫，从那张詹姆士一世时代的四柱床上坐起身来——这一夜她睡得断断续续。
 
 她其实仍沉在睡梦里，可是倘若有人——姑且这么说吧——站在这间古色古香、令人惬意的乡间卧室那扇宽大的半月形窗前，准会以为她是醒着的，因为她那双泛蓝的紫罗兰色眼睛睁得大大的，瞳孔涨开，像是吓坏了。
 
-她这副模样多么可爱；那纯净娇柔的面庞轮廓，那微微下垂的小巧红唇，又是多么孩子气。她那对生着笑靥的肩膀，从她自称「睡裙」（nightie）的肉色双绉（crêpe de Chine）寝衣里露出来。无袖的衣身镶着一道宽宽的真蕾丝滚边；在这伺候她的老派女仆眼里——女仆是在她这位朋友、弗洛拉·德斯蒙德小姐的乡间小别墅里当差的——这件寝衣与其说是件睡袍，看着倒更像个舞会礼服。
+她这副模样多么可爱；那纯净娇柔的面庞轮廓，那微微下垂的小巧红唇，又是多么孩子气。她那对生着笑靥的肩膀，从她自称“睡裙”的肉色双绉寝衣里露出来。无袖的衣身镶着一道宽宽的真蕾丝滚边；在这伺候她的老派女仆眼里——女仆是在她这位朋友、弗洛拉·德斯蒙德小姐的乡间小别墅里当差的——这件寝衣与其说是件睡袍，看着倒更像个舞会礼服。
 
 成千上万的人，倘若能有幸见到此刻的艾薇——就在今天早晨——准会为她心头一紧，生出深切的怜悯，因为他们认定，这个女人是一连串异乎寻常的、反讽意味十足的境遇的无辜牺牲品。还有成千上万别样的人，尽管对她在那段离奇故事里所扮演的角色起过重重的疑心，可只要能看一眼这张鲜花似的脸，听一听此刻从她半开的唇间逸出的那些话，也准会告诉自己：自己的怀疑未免太狠心、也太冤枉人了。
 
-那些话是用一种哀恳的、断断续续的声调吐出来的：「别伤害他！求求你们，别伤害他！」接着又是一句：「噢，罗杰，我真为你难过！」
+那些话是用一种哀恳的、断断续续的声调吐出来的：“别伤害他！求求你们，别伤害他！”接着又是一句：“噢，罗杰，我真为你难过！”
 
 ===Original===
 
@@ -10903,7 +10831,7 @@ This morning he looked strange indeed, for though dressed, he was collarless, an
 
 她仿佛正隔着房门，凝望一间狭小而空荡的屋子；她知道，屋子如今住着的，是一个当天早晨就要被执行死刑判决的人。
 
-那张窄小简陋的床边，立着一个瘦高精壮的身影——这个男人曾以一种炽烈而倾尽心魂的爱情爱着她，而她，也以她自己的方式爱过他。依照他的意愿，在他的庭审上，关于她口中的那段「交情」，不曾有一个字被提起，来为罗杰·格雷托雷克斯的所作所为、或所不为，作一丝一毫的开脱。
+那张窄小简陋的床边，立着一个瘦高精壮的身影——这个男人曾以一种炽烈而倾尽心魂的爱情爱着她，而她，也以她自己的方式爱过他。依照他的意愿，在他的庭审上，关于她口中的那段“交情”，不曾有一个字被提起，来为罗杰·格雷托雷克斯的所作所为、或所不为，作一丝一毫的开脱。
 
 他就站在那里——这个双臂曾无数次把她搂在怀里的男人，这个曾被她作过无限索取的男人；那样的索取，一个女人只肯对她所爱的男人去作。无论大事小事，他从不曾有一次辜负过她。
 
@@ -10925,7 +10853,7 @@ And then the woman in the bed gave a stifled shriek, for suddenly she saw the ga
 
 他站得笔直，头向后仰着——那本是他素来惯有的姿态。
 
-在艾薇的幻象里，两个男人正反剪着罗杰的双臂；方才她经历着这场骇人的噩梦，正是朝他们俩发出那声凄切的哀求。随后，监狱牧师（chaplain）同典狱长迈着缓慢的步子走了进来。……
+在艾薇的幻象里，两个男人正反剪着罗杰的双臂；方才她经历着这场骇人的噩梦，正是朝他们俩发出那声凄切的哀求。随后，监狱牧师同典狱长迈着缓慢的步子走了进来。……
 
 这一切的发生，同艾薇从前眼见过的某幕情景一模一样——约莫一年前在伦敦，当时的她，只当那是戏里一个惊心动魄的场面。
 
@@ -10953,9 +10881,9 @@ It was only eight o’clock. She sighed heavily, for that meant that there was a
 
 可是罗杰的脸上有那么一股无言的、可怕的责备，艾薇发出一声痛苦欲绝的抗议喊叫，惊醒了过来——醒回到有福的现实之中：此地离那出骇人的戏当天早晨即将开演的地方，足有六十英里。
 
-她伸出颤抖的手，在床边那张齐彭代尔小桌（Chippendale table）上摸索她那块镶着一圈钻石的怀表。摸到之后，她把它举起来，紧贴到眼前。
+她伸出颤抖的手，在床边那张齐彭代尔小桌上摸索她那块镶着一圈钻石的怀表。摸到之后，她把它举起来，紧贴到眼前。
 
-才八点钟。她重重地叹了一口气，因为这意味着还有一小时的煎熬和悬心要挨。不，说不定要挨上一个半小时——她那位心思病态的女友，打定主意要守在监狱大门口，直到处决告示贴出来才罢，还一口应承，说要从近旁一户人家打电话给她；她也掂量过，九点半之前恐怕接不通长途电话（trunk call）。
+才八点钟。她重重地叹了一口气，因为这意味着还有一小时的煎熬和悬心要挨。不，说不定要挨上一个半小时——她那位心思病态的女友，打定主意要守在监狱大门口，直到处决告示贴出来才罢，还一口应承，说要从近旁一户人家打电话给她；她也掂量过，九点半之前恐怕接不通长途电话。
 
 ===Original===
 
@@ -11007,7 +10935,7 @@ She listened with a feeling of indignation and pitiful dread to his voice utteri
 
 ===Chinese===
 
-她但愿那封信给了可怜的罗杰几分欢喜，更要紧的是，但愿他读出了字里行间的意思，看出她是真的、真的难过——看出事情竟落得这般下场，她是何等痛心。说实在的，「感激」这个词底下，她画了两道线。
+她但愿那封信给了可怜的罗杰几分欢喜，更要紧的是，但愿他读出了字里行间的意思，看出她是真的、真的难过——看出事情竟落得这般下场，她是何等痛心。说实在的，“感激”这个词底下，她画了两道线。
 
 接着，她忽然觉得自己再也想不下去了。太可怕了——太可怕了！于是她从小桌上拿起一只药瓶——她的怀表就搁在那张小桌上——往药杯里量出一小剂来。她知道，那道她暗自渴盼着的音信一到，弗洛拉小姐自会唤醒她。
 
@@ -11015,7 +10943,7 @@ She listened with a feeling of indignation and pitiful dread to his voice utteri
 
 她仿佛又被摄回了死囚牢房。只是这一回，除了看守、典狱长和监狱牧师，还有那个面目可憎、心肠冷酷的胖子——盘问过她的约瑟夫·莫洛伊爵士。不错，他对她算得温和客气，可那只是因为事先有人恳切叮嘱过他；而且，她记得清清楚楚，他那双爱尔兰人的蓝眼睛里，时时会闪出虎狼似的凶光。
 
-她又愤又惧，听他开口说出这样的话：「格雷托雷克斯，我恳求你，趁现在，看在你那可怜的母亲份上说出真话吧——她可是一向相信你清白的！」
+她又愤又惧，听他开口说出这样的话：“格雷托雷克斯，我恳求你，趁现在，看在你那可怜的母亲份上说出真话吧——她可是一向相信你清白的！”
 
 ===Original===
 
@@ -11029,16 +10957,13 @@ And, being the manner of woman she was, she offered up a silent prayer for the m
 
 ===Chinese===
 
-有一阵停顿。艾薇合拢双手，苦苦哀求。可那没戴领子的囚徒，已经把他深陷的眼睛从她哀恳的脸上转开了。他当真要听从约瑟夫·莫洛伊爵士了吗？是的！因为她听见罗杰低沉的嗓音答道：「事情正像您一向所认定的那样，约瑟夫爵士。我清白赴死。毒死我丈夫的，是艾薇·莱克斯顿。」
+有一阵停顿。艾薇合拢双手，苦苦哀求。可那没戴领子的囚徒，已经把他深陷的眼睛从她哀恳的脸上转开了。他当真要听从约瑟夫·莫洛伊爵士了吗？是的！因为她听见罗杰低沉的嗓音答道：“事情正像您一向所认定的那样，约瑟夫爵士。我清白赴死。毒死她丈夫的，是艾薇·莱克斯顿。”
 
-在那间静悄悄的卧室外，正下楼去用早餐的弗洛拉小姐听见一声可怕的喊叫：「不！不！*不！*——那不是真的！」
+在那间静悄悄的卧室外，正下楼去用早餐的弗洛拉小姐听见一声可怕的喊叫：“不！不！*不！*——那不是真的！”
 
-她推开卧室的门，看见艾薇还睡着。「可怜的孩子，」她喃喃道，「难怪她要说梦话。感谢上帝！那个不幸的人今天早晨就要上绞架了。」
+她推开卧室的门，看见艾薇还睡着。“可怜的孩子，”她喃喃道，“难怪她要说梦话。感谢上帝！那个不幸的人今天早晨就要上绞架了。”
 
 而后，以她那样一个性情的女人，她又为那个杀人凶手默默作了一回祷告，求他能在死前同上帝修好。
-
----
-
 ===Original===
 
 There came a sharp knock on the bedroom door, and Ivy woke with a stifled cry. She jumped straight out of bed and stood, her hands clasped together, waiting.
@@ -11055,11 +10980,11 @@ Ivy snatched up her periwinkle-blue satin dressing-gown and wrapped it about her
 
 卧室门上响起一记急促的敲门声，艾薇应声醒来，发出一声压抑的喊叫。她一跃下床，双手合握，站在那儿等着。
 
-又是一记敲门声，随后她尖声喊道：「进来！」进屋来的是弗洛拉小姐家的老客厅女仆。
+又是一记敲门声，随后她尖声喊道：“进来！”进屋来的是弗洛拉小姐家的老客厅女仆。
 
-艾薇素来不喜欢这个女人，这女人也素来不喜欢她。凡是同性之中被她视为比自己低一等的人，她既不能理解，也永远拿不准该怎么相待；然而最近这几个星期里，写给她的信当中，有几句最体贴的话，恰恰出自家仆女佣们的手笔——她们满腔热忱，同情着她们最爱读的那份星期日报（Sunday paper）上的女主人公。
+艾薇素来不喜欢这个女人，这女人也素来不喜欢她。凡是同性之中被她视为比自己低一等的人，她既不能理解，也永远拿不准该怎么相待；然而最近这几个星期里，写给她的信当中，有几句最体贴的话，恰恰出自家仆女佣们的手笔——她们满腔热忱，同情着她们最爱读的那份星期日报上的女主人公。
 
-「多格希尔太太（Mrs. Doghill）来电话了，太太。夫人一直占着线，等您来接呢。」
+“多格希尔太太来电话了，太太。夫人一直占着线，等您来接呢。”
 
 艾薇一把抓起她那件长春花蓝的缎面晨衣裹在身上，又把一双白嫩的小脚塞进同色的拖鞋里，跑下楼去；一面跑，一面暗自埋怨——这已经不是头一回了——把电话安在门厅这么个众目睽睽的地方，实在是蠢透了。
 
@@ -11079,11 +11004,11 @@ Ivy remained silent. She felt stunned. New evidence?
 
 弗洛拉小姐正站在那儿，听筒贴在耳边。可是一见艾薇，她便默默把听筒递给了她，自己转身进了餐厅，随手带上了门。
 
-「是你吗，米莉森特（Millicent）？是——是！我听得很清楚——」
+“是你吗，米莉森特？是——是！我听得很清楚——”
 
 她在希望与恐惧交织的煎熬中等待着，直到那些六十英里之外一字一顿说出的话，清晰得骇人地传了过来。
 
-「暂缓行刑（reprieve）了。据传，昨天有重大的新证据呈到了内政大臣面前。」
+“暂缓行刑了。据传，昨天有重大的新证据呈到了内政大臣面前。”
 
 艾薇默不作声。她只觉得整个人都懵了。新证据？
 
@@ -11099,13 +11024,13 @@ But instantly she heard a cross voice interject, “You’ve had six minutes﻿�
 
 ===Chinese===
 
-末了，她总算用一种低哑发紧的嗓音挤出一句话：「我——我有点儿不明白。」
+末了，她总算用一种低哑发紧的嗓音挤出一句话：“我——我有点儿不明白。”
 
-可她立刻听见一个气冲冲的声音插进来：「你们已经讲了六分钟——现在不能再多给了。」
+可她立刻听见一个气冲冲的声音插进来：“你们已经讲了六分钟——现在不能再多给了。”
 
-「我真的没有！我刚刚才走到电话跟前的。」她哀告道。
+“我真的没有！我刚刚才走到电话跟前的。”她哀告道。
 
-「那我管不着。电话是六分钟前接通的——」说罢，便无情地把她掐断了。
+“那我管不着。电话是六分钟前接通的——”说罢，便无情地把她掐断了。
 
 ===Original===
 
@@ -11119,7 +11044,7 @@ New evidence? What could that mean? Had Roger really failed her at last?
 
 ===Chinese===
 
-艾薇转身朝那间屋子走去——她知道，女主人正在里头满怀同情地等着她。她推开门，喊道：「他已经被——已经被——」不等她把「暂缓行刑」这个词说出口，她已经晕倒在那位女主人的脚边了。
+艾薇转身朝那间屋子走去——她知道，女主人正在里头满怀同情地等着她。她推开门，喊道：“他已经被——已经被——”不等她把“暂缓行刑”这个词说出口，她已经晕倒在那位女主人的脚边了。
 
 哪怕真有一位天使降临，亲口告诉弗洛拉小姐，说她亲爱的小朋友艾薇·莱克斯顿这一晕，并非因为如释重负，而是出于纯粹的、撕心裂肺的恐惧——她也决不会相信。
 
@@ -11157,11 +11082,11 @@ As she read the telegram over for the third time, Ivy told herself how noble, ho
 
 这封电报是前一天从巴黎发出的，在传递途中耽搁了。
 
-「不必回电。」莱克斯顿太太柔声说道。说完，她向后一躺，心里痛快了许多。
+“不必回电。”莱克斯顿太太柔声说道。说完，她向后一躺，心里痛快了许多。
 
 无论这桩神秘的暂缓行刑究竟兆示着什么，拉什沃思很快——事实上就是明天——就要到这里来了，来帮助她，来保护她。
 
-电报读到第三遍，艾薇在心里赞叹：发报的人证明了自己是多么高贵、多么慷慨、多么一往情深！还有，做他珍爱的、受他庇护的妻子，摆在她面前的将是何等美妙的生活！拉什沃思是无所不能的。新证据？不可能有什么「新证据」，道理再简单不过：从来不曾发生过什么，什么也没有，*什么也没有*——任何可能被人查出来的事，从来不曾发生过。
+电报读到第三遍，艾薇在心里赞叹：发报的人证明了自己是多么高贵、多么慷慨、多么一往情深！还有，做他珍爱的、受他庇护的妻子，摆在她面前的将是何等美妙的生活！拉什沃思是无所不能的。新证据？不可能有什么“新证据”，道理再简单不过：从来不曾发生过什么，什么也没有，*什么也没有*——任何可能被人查出来的事，从来不曾发生过。
 
 ## XXII / 二十二
 
@@ -11233,9 +11158,9 @@ And then﻿—for a moment he thought his ears had misled him﻿—he heard that
 
 可怜的、宝贝的心肝！她经历了一场怎样可怕的磨难啊！杰维斯·莱克斯顿离奇死去后的那几个星期，他竟远在她身旁千里之外——这一生，他们共度的一生里，他都将为此抱憾。
 
-接着——有一瞬他以为自己的耳朵骗了他——他听见「莱克斯顿」这个姓氏，被坐在隔他一个位子上的那个男人大声说了出来。
+接着——有一瞬他以为自己的耳朵骗了他——他听见“莱克斯顿”这个姓氏，被坐在隔他一个位子上的那个男人大声说了出来。
 
-「那桩莱克斯顿案？得了吧。你要真是把恩爱丈夫的信都读了——我有时疑心你压根儿没读，你这个小淘气——那我就没什么可告诉你的了！今天我本该去打猎，倒好，跑来接一个不知好歹的女人。」
+“那桩莱克斯顿案？得了吧。你要真是把恩爱丈夫的信都读了——我有时疑心你压根儿没读，你这个小淘气——那我就没什么可告诉你的了！今天我本该去打猎，倒好，跑来接一个不知好歹的女人。”
 
 ===Original===
 
@@ -11247,7 +11172,7 @@ If it was true that there had been a reprieve that morning, how had this strange
 
 ===Chinese===
 
-「我想知道眼下事情怎么样了，乔。还有，顶要紧的是，这人原定今天要被绞死，到底是什么缘故，偏偏在这一天颁下了那道出人意料的缓刑令（reprieve）？」
+“我想知道眼下事情怎么样了，乔。还有，顶要紧的是，这人原定今天要被绞死，到底是什么缘故，偏偏在这一天颁下了那道出人意料的缓刑令？”
 
 缓刑令？迈尔斯·拉什沃思心头猛地涌起一阵愤怒与惊愕。他当然知道，罗杰·格雷托雷克斯——这个他连名带人都憎恶的人，这个他自忖将终生怀有一种追想起来便觉剧烈的恐怖的人——本该就在今天上午被处以绞刑。巴黎出版的那两份英文日报，都登了这条消息。
 
@@ -11263,11 +11188,11 @@ If it was true that there had been a reprieve that morning, how had this strange
 
 ===Chinese===
 
-「你知道，艾琳，我早就告诉过你，那可怜的家伙拒绝上诉？」
+“你知道，艾琳，我早就告诉过你，那可怜的家伙拒绝上诉？”
 
-「记得，这个我记得。」她低声道。
+“记得，这个我记得。”她低声道。
 
-「唉，当时看是再无办法可想了！我都绝望了。谁知就在前天，靠——呃，我猜像你这样的老派人会管它叫天意的干预吧——一桩惊人的新证据给端了出来。而且还有一层：事实证明我是对的！」
+“唉，当时看是再无办法可想了！我都绝望了。谁知就在前天，靠——呃，我猜像你这样的老派人会管它叫天意的干预吧——一桩惊人的新证据给端了出来。而且还有一层：事实证明我是对的！”
 
 ===Original===
 
@@ -11281,7 +11206,7 @@ She had turned her head round, and was gazing up into her husband’s face.
 
 那此刻已压低下来的、风琴般的嗓音里，透着一股得胜的调子。
 
-「乔，你的意思是，你原先半信半疑的那件事，从头到尾都是真的？」
+“乔，你的意思是，你原先半信半疑的那件事，从头到尾都是真的？”
 
 她已回过头来，仰望着丈夫的脸。
 
@@ -11295,11 +11220,11 @@ A tremor ran through the lady. “What a horrible expression,” she murmured.
 
 ===Chinese===
 
-拉什沃思看见那大个子男人乐呵呵地低下头，扬声道：「天老爷！我看这回咱们是把她攥死在手心里了！」
+拉什沃思看见那大个子男人乐呵呵地低下头，扬声道：“天老爷！我看这回咱们是把她攥死在手心里了！”
 
-那位夫人浑身一颤。「这话多难听。」她喃喃道。
+那位夫人浑身一颤。“这话多难听。”她喃喃道。
 
-「不过，亲爱的，眼下还缺一样东西，这让我有点儿焦心。」
+“不过，亲爱的，眼下还缺一样东西，这让我有点儿焦心。”
 
 ===Original===
 
@@ -11311,11 +11236,11 @@ A tremor ran through the lady. “What a horrible expression,” she murmured.
 
 ===Chinese===
 
-「缺什么，乔？」
+“缺什么，乔？”
 
-「动机！」那男人脱口而出，嗓音霎时变得郑重。接着他往下说：「我不妨告诉你，凡是光明正大的手段——呃，也包括几桩险些擦着法律边的事——都使过了，为的是查一查咱们那位美丽的、缠人的艾薇身后是否还另拖着一个月人。她是个——」说话的人想另找一个词，来替换那个在他唇边打颤的《圣经》字眼，可他终于作罢，改口说道：
+“动机！”那男人脱口而出，嗓音霎时变得郑重。接着他往下说：“我不妨告诉你，凡是光明正大的手段——呃，也包括几桩险些擦着法律边的事——都使过了，为的是查一查咱们那位美丽的、缠人的艾薇身后是否还另拖着一个男人。她是个——”说话的人想另找一个词，来替换那个在他唇边打颤的《圣经》字眼，可他终于作罢，改口说道：
 
-「我们听说，去年秋天有个月子同她厮混得挺勤，跑肯特公爵大厦的趟数，比格雷托雷克斯任何时候都多得多。可我们虽然把他追了个水落石出，还让他——至少我希望如此——好生难堪了一场，事情却很清楚：他是决计不会娶她的，哪怕她自由上一百回也不会！再者，他虽是个快活的单身汉，也有本事让他的女朋友个个过得称心快活，他却不是个有钱人，而我们那位讲求实惠的小艾薇，要的是钱，钱，钱，时时刻刻都要。」
+“我们听说，去年秋天有个男子同她厮混得挺勤，跑肯特公爵大厦的趟数，比格雷托雷克斯任何时候都多得多。可我们虽然把他追了个水落石出，还让他——至少我希望如此——好生难堪了一场，事情却很清楚：他是决计不会娶她的，哪怕她自由上一百回也不会！再者，他虽是个快活的单身汉，也有本事让他的女朋友个个过得称心快活，他却不是个有钱人，而我们那位讲求实惠的小艾薇，要的是钱，钱，钱，时时刻刻都要。”
 
 ===Original===
 
@@ -11327,11 +11252,11 @@ A tremor ran through the lady. “What a horrible expression,” she murmured.
 
 ===Chinese===
 
-「那么现在打算怎么办？你要是当真觉得他无辜，总不至于愿意让他在牢里耗掉半辈子吧。」那位小个子夫人机敏地说。
+“那么现在打算怎么办？你要是当真觉得他无辜，总不至于愿意让他在牢里耗掉半辈子吧。”那位小个子夫人机敏地说。
 
-「我不愿意。」他用他那浑厚动人的爱尔兰嗓音答道。「而且，我还要把那根绞索挪个地方。只消她一进被告席，我担保连一句从轻发落的宽宥附议都不会有——这一点你信我！这女人是个彻头彻尾的女杀人犯。她毒死了自己的丈夫，还等于是亲手绞死了她的情人。」
+“我不愿意。”他用他那浑厚动人的爱尔兰嗓音答道。“而且，我还要把那根绞索挪个地方。只消她一进被告席，我担保连一句从轻发落的宽宥附议都不会有——这一点你信我！这女人是个彻头彻尾的女杀人犯。她毒死了自己的丈夫，还等于是亲手绞死了她的情人。”
 
-「你还没把她弄进被告席呢，兴许永远也弄不进去。」他的妻子平静地说。
+“你还没把她弄进被告席呢，兴许永远也弄不进去。”他的妻子平静地说。
 
 ===Original===
 
@@ -11343,11 +11268,11 @@ A tremor ran through the lady. “What a horrible expression,” she murmured.
 
 ===Chinese===
 
-「等着瞧！等着瞧！你几时见我放走过一心盯上的猎物？还有个女人的脖子我也想拧断——就是那个打杂老女佣，她要是当初格雷托雷克斯刚被捕时肯说真话，局面或许全然不同，因为那时还来得及再查出些东西。」
+“等着瞧！等着瞧！你几时见我放走过一心盯上的猎物？还有个女人的脖子我也想拧断——就是那个打杂老女佣，她要是当初格雷托雷克斯刚被捕时肯说真话，局面或许全然不同，因为那时还来得及再查出些东西。”
 
-「那个可怜的漂亮女人，可曾有机会替自己分辩过一句么？」他的妻子缓缓问道。
+“那个可怜的漂亮女人，可曾有机会替自己分辩过一句么？”他的妻子缓缓问道。
 
-「那个诡计多端的小耶洗别，眼下正住在乡下一位女友家里，警察这回打定了主意，事事都要办得妥妥帖帖。她这是一路奔地狱去呀——」说着他快活地哈哈一笑。「到如今，牌一直全攥在艾薇手里，可这一盘她要输掉了。」
+“那个诡计多端的小耶洗别，眼下正住在乡下一位女友家里，警察这回打定了主意，事事都要办得妥妥帖帖。她这是一路奔地狱去呀——”说着他快活地哈哈一笑。“到如今，牌一直全攥在艾薇手里，可这一盘她要输掉了。”
 
 ===Original===
 
@@ -11359,11 +11284,11 @@ For a few moments the speaker remained silent, then he said in a singular voice:
 
 ===Chinese===
 
-「我真纳闷，乔，她的动机究竟能是什么——她丈夫不是刚寻着一份好差事吗？」
+“我真纳闷，乔，她的动机究竟能是什么——她丈夫不是刚寻着一份好差事吗？”
 
 说话的人沉默了片刻，随后用一种异样的声调说：
 
-「要是格雷托雷克斯今早上了绞架，我敢拿一百对一打赌：不出一年，各家报纸就会登出一小段启事，说丈夫死得那样凄惨的美丽的莱克斯顿太太，就要悄悄嫁给某位某某先生（Mr. Dash）——一位豪富而地位显赫的绅士！」
+“要是格雷托雷克斯今早上了绞架，我敢拿一百对一打赌：不出一年，各家报纸就会登出一小段启事，说丈夫死得那样凄惨的美丽的莱克斯顿太太，就要悄悄嫁给某位某某先生——一位豪富而地位显赫的绅士！”
 
 ===Original===
 
@@ -11379,11 +11304,11 @@ Rushworth moved slightly in his seat. He felt as if, within the last few minutes
 
 拉什沃思在座位上微微动了动。他觉得，仿佛就在刚才几分钟里，整个世界——他的世界——已停止了转动；而等它再转起来时，他会发觉自己置身于一个全然不同的世界。
 
-「那么你认为，如今会真相大白：莱克斯顿太太一直爱着某个男人——？」
+“那么你认为，如今会真相大白：莱克斯顿太太一直爱着某个男人——？”
 
-「我才不这么想！依我看，不过是近一两年里向她求爱的无数年轻傻瓜当中，她相中了一个有钱的，把他记下备作丈夫的人选，*只消她一旦恢复自由*。有件事是我们前两天才知道的：两三年前，她曾千方百计劝那个无赖杰维斯·莱克斯顿同意协议离婚。他拒绝了——这对他自己来说真是不幸，因为尽管他是个可怜的笨蛋，却深爱他的妻子。她就是那种男人见了要为她疯魔的女人——」
+“我才不这么想！依我看，不过是近一两年里向她求爱的无数年轻傻瓜当中，她相中了一个有钱的，把他记下备作丈夫的人选，*只消她一旦恢复自由*。有件事是我们前两天才知道的：两三年前，她曾千方百计劝那个无赖杰维斯·莱克斯顿同意协议离婚。他拒绝了——这对他自己来说真是不幸，因为尽管他是个可怜的笨蛋，却深爱他的妻子。她就是那种男人见了要为她疯魔的女人——”
 
-「倒霉就倒霉在你没法给那位如意郎君安个名字，乔！呃，亲爱的？」
+“倒霉就倒霉在你没法给那位如意郎君安个名字，乔！呃，亲爱的？”
 
 ===Original===
 
@@ -11395,11 +11320,11 @@ Rushworth moved slightly in his seat. He felt as if, within the last few minutes
 
 ===Chinese===
 
-「倒霉？岂止是倒霉！不过，这几个星期里，一直有人在给漂亮的艾薇大把地供钱。」
+“倒霉？岂止是倒霉！不过，这几个星期里，一直有人在给漂亮的艾薇大把地供钱。”
 
-「说来奇怪，她竟没被人怀疑过。」
+“说来奇怪，她竟没被人怀疑过。”
 
-「她当然被怀疑过！只是没被该怀疑的人怀疑。我的天，艾琳，她可真是个聪明的小女人！你真该看看她坐在证人席上的样子！嘿，那模样，简直嘴里含着黄油都化不了。只是她的戏演过了头。我想不少人已经很难相信，她当真是她把自己装扮成的那种人——一尊石膏圣人。」
+“她当然被怀疑过！只是没被该怀疑的人怀疑。我的天，艾琳，她可真是个聪明的小女人！你真该看看她坐在证人席上的样子！嘿，那模样，简直嘴里含着黄油都化不了。只是她的戏演过了头。我想不少人已经很难相信，她当真是她把自己装扮成的那种人——一尊石膏圣人。”
 
 ===Original===
 
@@ -11411,11 +11336,11 @@ Half to himself, he added, “She wrote Gretorex two letters the poor chap’s s
 
 ===Chinese===
 
-「可有什么证据，能证明她并非那样的人吗？」莫洛伊夫人轻声问。
+“可有什么证据，能证明她并非那样的人吗？”莫洛伊夫人轻声问。
 
-「瞧你这话说的！凡是对女人的某种事，你就是不肯信！你真是个不折不扣的妇女参政论者。冷血的下毒犯，可以；可是不规矩？哎哟不，那个可万万不能，谢谢你的好意。」
+“瞧你这话说的！凡是对女人的某种事，你就是不肯信！你真是个不折不扣的妇女参政论者。冷血的下毒犯，可以；可是不规矩？哎哟不，那个可万万不能，谢谢你的好意。”
 
-他半是自语地补了一句：「她给格雷托雷克斯写过两封信，那可怜家伙的仆人从字纸篓里翻出来、又拼凑到了一起。这两封信我一读完，就知道准会有缓刑令！」
+他半是自语地补了一句：“她给格雷托雷克斯写过两封信，那可怜家伙的仆人从字纸篓里翻出来、又拼凑到了一起。这两封信我一读完，就知道准会有缓刑令！”
 
 ===Original===
 
@@ -11427,14 +11352,11 @@ As Rushworth walked down the gangway at Dover two or three of his fellow-passeng
 
 ===Chinese===
 
-「为什么？」
+“为什么？”
 
-「因为艾迪·劳（Eddie Law）是个道德至上的人。他最憎恶的，恰是自己不想去犯的那些罪。」约瑟夫爵士又坦率地加了一句：「我们大多数人都是这样，亲爱的。」
+“因为艾迪·劳是个道德至上的人。他最憎恶的，恰是自己不想去犯的那些罪。”约瑟夫爵士又坦率地加了一句：“我们大多数人都是这样，亲爱的。”
 
-拉什沃思走下多佛（Dover）的舷梯时，两三位同船的旅客彼此用胳膊肘碰了碰，相视而笑。他们以为他「喝了点酒」，因为他看上去简直不知道自己在做什么，也不知道自己要往哪里去。
-
----
-
+拉什沃思走下多佛的舷梯时，两三位同船的旅客彼此用胳膊肘碰了碰，相视而笑。他们以为他“喝了点酒”，因为他看上去简直不知道自己在做什么，也不知道自己要往哪里去。
 ===Original===
 
 The moment Mr. Oram received the wire informing him that the execution of Roger Gretorex had been postponed, he hurried back to London, full of surprise and curiosity.
@@ -11451,9 +11373,9 @@ And then at last, with some magnanimity, he observed, “Then you were right, Fi
 
 阿尔弗雷德·芬奇毕恭毕敬、条理分明而又不动声色地对他讲出的，是怎样一个惊人的——甚至此刻他还觉得简直难以置信的——故事啊。
 
-「我的老天爷！」他隔一会儿便念叨一遍。
+“我的老天爷！”他隔一会儿便念叨一遍。
 
-到后来，他总算颇有雅量地承认：「这么说，是你对了，芬奇，是我从头错到尾。尽管我原以为她不过是个虚荣而轻浮浅薄的小女人，谋杀却是我最不可能疑心到那位年轻女子头上的事。」
+到后来，他总算颇有雅量地承认：“这么说，是你对了，芬奇，是我从头错到尾。尽管我原以为她不过是个虚荣而轻浮浅薄的小女人，谋杀却是我最不可能疑心到那位年轻女子头上的事。”
 
 ===Original===
 
@@ -11465,11 +11387,11 @@ He gave the old solicitor a rather odd look. But that gentleman did not take up 
 
 ===Chinese===
 
-「我原先也没疑心她，先生。我找的是一个男人——在那位太太的芳心里接格雷托雷克斯医生的班的人。警察相信，他们已经追上了不妨称之为莱克斯顿太太的『动机』的线索。是个男人，错不了！奥平顿不肯告诉我他的名字。他只说他非常有钱，而且看样子为她神魂颠倒。」
+“我原先也没疑心她，先生。我找的是一个男人——在那位太太的芳心里接格雷托雷克斯医生的班的人。警察相信，他们已经追上了不妨称之为莱克斯顿太太的‘动机’的线索。是个男人，错不了！奥平顿不肯告诉我他的名字。他只说他非常有钱，而且看样子为她神魂颠倒。”
 
 他朝老律师投去颇为古怪的一瞥。但那位先生没有接这个话头，尽管拉什沃思发的一切电报——发给艾薇的，发给这位律师本人的——都已被人查了个底朝天。而奥拉姆先生也刚刚知晓了这一事实。
 
-「哦——哦——哦——」
+“哦——哦——哦——”
 
 ===Original===
 
@@ -11485,18 +11407,15 @@ And then, it might have seemed irrelevantly, he observed: “Mr. Rushworth will
 
 ===Chinese===
 
-「我建议，先生，您去恳请爱德华·劳爵士考虑将格雷托雷克斯医生假释。他写给莱克斯顿太太的那封信——您这儿有一份抄件——虽然严格说算不上证据，却足以让任何不偏不倚的头脑看清：我们这个人在这整桩事里完全无辜。莱克斯顿太太一着手行动，就想把他除掉。这是一清二楚的事。毕竟他是个医生，他本可能坏了她的好事。再者，他只要肯停下来想一想，就必定明白：她是碰到过那毒药的。」
+“我建议，先生，您去恳请爱德华·劳爵士考虑将格雷托雷克斯医生假释。他写给莱克斯顿太太的那封信——您这儿有一份抄件——不知是谁（我疑心是公寓里的一名女仆）匿名寄给了内政大臣，虽然严格说算不上证据，却足以让任何不偏不倚的头脑看清：我们这个人在这整桩事里完全无辜。莱克斯顿太太一着手行动，就想把他除掉。这是一清二楚的事。毕竟他是个医生，他本可能坏了她的好事。再者，他只要肯停下来想一想，就必定明白：她是碰到过那毒药的。”
 
-「他也真傻，最后那一天还跑到那套公寓去。」奥拉姆先生没好气地说。
+“他也真傻，最后那一天还跑到那套公寓去。”奥拉姆先生没好气地说。
 
 正是这个事实，他一得知，便仿佛把罪责铁定地钉在了格雷托雷克斯身上。
 
-「他对她迷得发昏！一个人到了那种境地，先生，就好像怎么也躲不开似的。」芬奇先生喃喃道。
+“他对她迷得发昏！一个人到了那种境地，先生，就好像怎么也躲不开似的。”芬奇先生喃喃道。
 
-接着，他似乎是没头没脑地插了一句：「拉什沃思先生一两天内就回伦敦了。要是他从马赛（Marseilles）走陆路，还会更早。」
-
----
-
+接着，他似乎是没头没脑地插了一句：“拉什沃思先生一两天内就回伦敦了。要是他从马赛走陆路，还会更早。”
 ===Original===
 
 But even Alfred Finch felt a thrill of surprise when that same afternoon he was told that Mr. Rushworth was closeted with Mr. Oram. Indeed, he made a quick mental calculation. Either this must mean that their important client had come to Mr. Oram’s office straight from Victoria Station, or that he had flown from Paris.
@@ -11507,7 +11426,7 @@ Mr. Oram’s head clerk had never much liked Miles Rushworth, and he could not 
 
 ===Chinese===
 
-然而当天下午，听说拉什沃思先生正与奥拉姆先生闭门密谈，连阿尔弗雷德·芬奇也感到一阵惊奇的震动。的确，他心里飞快地盘算了一番。这要么意味着他们这位重要客户从维多利亚车站（Victoria Station）一下车便直奔奥拉姆先生的事务所，要么意味着他是从巴黎飞回来的。
+然而当天下午，听说拉什沃思先生正与奥拉姆先生闭门密谈，连阿尔弗雷德·芬奇也感到一阵惊奇的震动。的确，他心里飞快地盘算了一番。这要么意味着他们这位重要客户从维多利亚车站一下车便直奔奥拉姆先生的事务所，要么意味着他是从巴黎飞回来的。
 
 那场会晤就在离他几码开外的地方进行着，他正埋头办一桩恼人的通行权案；若能到场旁听，芬奇先生情愿付出不小的代价。
 
@@ -11531,7 +11450,7 @@ Had Mr. Finch been able to look through a blank wall, he would have seen Mr. O
 
 倘若芬奇先生能看穿一堵实墙，他便会看见奥拉姆先生坐在写字台前，目光越过台面直直望着迈尔斯·拉什沃思。倘若他还听得见谈话，便会察觉他的东家说话的口吻，就他而言显得异乎寻常地迟疑不安。
 
-「说来遗憾，拉什沃思，如今我毫不怀疑：这案子已经铸成一桩可怕的冤狱。我想，你对杰维斯·莱克斯顿太太想必所知甚少吧——尽管她丈夫在你手下做事？」
+“说来遗憾，拉什沃思，如今我毫不怀疑：这案子已经铸成一桩可怕的冤狱。我想，你对杰维斯·莱克斯顿太太想必所知甚少吧——尽管她丈夫在你手下做事？”
 
 ===Original===
 
@@ -11545,7 +11464,7 @@ Mr. Oram began playing with a paper knife. He was wondering how much the man wh
 
 迈尔斯·拉什沃思竭力想装出平静淡漠的样子。但他没有做到，而且自己也知道没有做到。
 
-「他们两个我都算相当熟。」他终于答道。
+“他们两个我都算相当熟。”他终于答道。
 
 奥拉姆先生摆弄起一把裁纸刀。他暗自揣度，坐在那儿的这个人——面色阴沉、双眼焦灼地蹙着——同这件可憎的事到底有多深的干系。
 
@@ -11561,9 +11480,9 @@ Still, a glance at his client’s face, now filled with a painful expression of 
 
 ===Chinese===
 
-「下一步会怎么样，奥拉姆？我想你已经得到消息了？」
+“下一步会怎么样，奥拉姆？我想你已经得到消息了？”
 
-「哦，是的，得到消息了，不过完全是非正式的。当局——咳咳！——自然是惶惶不安。一个无辜的人险些被绞死。说实在的，只差几个钟头的事——」
+“哦，是的，得到消息了，不过完全是非正式的。当局——咳咳！——自然是惶惶不安。一个无辜的人险些被绞死。说实在的，只差几个钟头的事——”
 
 该不该把实情告诉这位老朋友、老主顾？约翰·奥拉姆一生行事谨慎，而如今按规矩他本有守口如瓶的义务。但他打定主意：他欠拉什沃思一个实话。直到此刻，这位律师仍丝毫没有疑心到，他如今认定是冷血女杀人犯的那个女人，与这个被她骗得如此彻底的男人之间，关系究竟有多近。他也深知拉什沃思出手大方是何等漫不经心，且习以为常。
 
@@ -11581,7 +11500,7 @@ Then he started on Gretorex’s letter; the letter acquiescing in Ivy’s decisi
 
 ===Chinese===
 
-「莱克斯顿太太，」他压低声音说，「据我所知，今夜或明早就要被捕了。苏格兰场刑事调查部正在收拢他们自认为针对她的极为坚实的证据链。我这儿有三封落入他们之手的信件的抄件。你最好过目一下，拉什沃思。」
+“莱克斯顿太太，”他压低声音说，“据我所知，今夜或明早就要被捕了。苏格兰场刑事调查部正在收拢他们自认为针对她的极为坚实的证据链。我这儿有三封落入他们之手的信件的抄件。你最好过目一下，拉什沃思。”
 
 他站起身，隔着桌子探过身来，把几页打字稿递给他的主顾。
 
@@ -11601,13 +11520,13 @@ He waited a moment, then he added: “They’ve unluckily traced all your cables
 
 ===Chinese===
 
-「那封信，」律师说道，「写于莱克斯顿的怪病已经发作了些时日之后。我想你会承认，写信的人分明对正在发生的事一无所知吧？」
+“那封信，”律师说道，“写于莱克斯顿的怪病已经发作了些时日之后。我想你会承认，写信的人分明对正在发生的事一无所知吧？”
 
-他顿了片刻，又接着说：「不幸的是，你发给那位太太的所有电报都被查到了，拉什沃思，你发给我的也一样。恐怕一旦莱克斯顿太太被移送受审——如今看来在所难免——你注定要被传为控方头号证人。」
+他顿了片刻，又接着说：“不幸的是，你发给那位太太的所有电报都被查到了，拉什沃思，你发给我的也一样。恐怕一旦莱克斯顿太太被移送受审——如今看来在所难免——你注定要被传为控方头号证人。”
 
-「那未免欺人太甚！我跟这案子有什么相干？」拉什沃思喊道，「难道我没有权利尽力帮助我自己一名下属的妻子吗？」
+“那未免欺人太甚！我跟这案子有什么相干？”拉什沃思喊道，“难道我没有权利尽力帮助我自己一名下属的妻子吗？”
 
-「他们传你，是为了证明莱克斯顿太太有除掉丈夫的强烈动机。」奥拉姆凄然答道。「但愿你忍住了没给她写信？若是写过，我指望她有那个头脑，把你的信都烧了。」
+“他们传你，是为了证明莱克斯顿太太有除掉丈夫的强烈动机。”奥拉姆凄然答道。“但愿你忍住了没给她写信？若是写过，我指望她有那个头脑，把你的信都烧了。”
 
 ===Original===
 
@@ -11621,11 +11540,11 @@ The other threw the typewritten sheets of paper back on the table. He rose, and 
 
 ===Chinese===
 
-「该被传的是格雷托雷克斯这个人，不是我——倘若真如你所想，他完全无辜的话。」拉什沃思冷硬地说。
+“该被传的是格雷托雷克斯这个人，不是我——倘若真如你所想，他完全无辜的话。”拉什沃思冷硬地说。
 
-「罗杰·格雷托雷克斯必定会拒绝作证指控她。他们会设法逼他开口。但不会得逞。他曾经把艾薇·莱克斯顿当神明一样崇拜，而且我怕他至今还爱着她。」
+“罗杰·格雷托雷克斯必定会拒绝作证指控她。他们会设法逼他开口。但不会得逞。他曾经把艾薇·莱克斯顿当神明一样崇拜，而且我怕他至今还爱着她。”
 
-随后老人叹了口气。「这是个可怕的故事，拉什沃思，」他说，「无论从哪一头看都是。」
+随后老人叹了口气。“这是个可怕的故事，拉什沃思，”他说，“无论从哪一头看都是。”
 
 对方把那几页打字稿丢回桌上。他站起身，有些茫然地摸索到自己的帽子和手杖。
 
@@ -11641,11 +11560,11 @@ He waited a moment in the hall, and in that moment he thought of a way out.
 
 ===Chinese===
 
-「我这就得走了。」他简短地说。「要是用得着我，你知道上哪儿找我，奥拉姆。」
+“我这就得走了。”他简短地说。“要是用得着我，你知道上哪儿找我，奥拉姆。”
 
 他感到自己沦肌浃髓地蒙受了羞辱。他对艾薇·莱克斯顿的痴情，已化为怨毒的仇恨。然而他知道，两人的命运已拴在一处；由于他对这女人那场疯狂的痴迷，一个举世皆知、备受敬重的名字，不仅将沦为笑柄，还将永远被玷污、被糟蹋。
 
-走下那座老宅气派的楼梯时，他心中无声地呐喊：「上帝作证，绝不容许这样！」
+走下那座老宅气派的楼梯时，他心中无声地呐喊：“上帝作证，绝不容许这样！”
 
 他在门厅里站了片刻，就在这片刻间，他想出了一条脱身之路。
 
@@ -11661,13 +11580,13 @@ Then he looked at his watch. If what old Oram had said was true with regard to t
 
 ===Chinese===
 
-这条路之所以走得通，是因为一九一四年（1914）八月初的一段不愉快经历，教会了他黄金的价值。自开战前的那个星期六起，他伦敦办事处的私人保险柜里，就一直存着一千镑金币，还有一千镑英格兰银行的十镑钞票。
+这条路之所以走得通，是因为1914年八月初的一段不愉快经历，教会了他黄金的价值。自开战前的那个星期六起，他伦敦办事处的私人保险柜里，就一直存着一千镑金币，还有一千镑英格兰银行的十镑钞票。
 
 他快步走到一条安静街巷的拐角——他的汽车停在那里——把一个地址丢给了司机。
 
 然后他看了看表。倘若老奥拉姆关于艾薇·莱克斯顿很可能被捕所说的话属实，那么要办成那件他仿佛只在一闪念间筹划好的事，时间刚刚来得及。
 
-「在最近的电话亭停一下。」他喊道。司机便把车停在了一座地铁车站旁。
+“在最近的电话亭停一下。”他喊道。司机便把车停在了一座地铁车站旁。
 
 ===Original===
 
@@ -11683,11 +11602,11 @@ He was well aware that he was inciting that lad to do, from pure gratitude, a ve
 
 拉什沃思在电话亭里待了很久，因为多少得靠打哑谜来说话。不过他打给的那个年轻人——运气好，正巧在家——终于完全明白了要他做什么。他是个飞行员，拉什沃思曾对他有过一次极为豪爽的慷慨相助。
 
-「好嘞！」电话那头传来年轻的声音。「我一定一切就绪。我明白了，您要我把太太也捎上，由您用汽车把她从城里送下来。她的护照一向是现成的。您尽管放心。害怕？才不呢！」
+“好嘞！”电话那头传来年轻的声音。“我一定一切就绪。我明白了，您要我把太太也捎上，由您用汽车把她从城里送下来。她的护照一向是现成的。您尽管放心。害怕？才不呢！”
 
 从电话亭里出来时，拉什沃思的脸紧绷着，煞白。
 
-他心里清楚，他这是在怂恿那小伙子纯粹出于感激，去做一件大错特错的事。那又如何？倘若事情「砸了」，他拉什沃思自然会把全部罪责揽下。但他相当有把握，自己定下的计划会成功，因为它具备拼出「成功」二字的两样要素：他的计划大胆，他的计划简单。
+他心里清楚，他这是在怂恿那小伙子纯粹出于感激，去做一件大错特错的事。那又如何？倘若事情“砸了”，他拉什沃思自然会把全部罪责揽下。但他相当有把握，自己定下的计划会成功，因为它具备拼出“成功”二字的两样要素：他的计划大胆，他的计划简单。
 
 ===Original===
 
@@ -11708,9 +11627,6 @@ When he was told that her ladyship was out, but that Miss Dale was in, and alone
 等司机给他拿来那只沉甸甸的小帆布袋，和装着一百张十镑钞票的信封，他又把一个地址丢给了他——皮卡迪利附近一条安静街上的几间寓所，他知道戴尔夫人和她的女儿此刻正住在那里。他妹妹生前要他答应，一到伦敦就去看贝拉，如今他正是在践约。
 
 听说夫人外出了，戴尔小姐倒在家，而且独自一个，他忽然觉得，自己的运气终究还站在他这边！
-
----
-
 ===Original===
 
 Ivy had insisted on coming back to London before luncheon.
@@ -11745,7 +11661,7 @@ Underneath the picture ran a long paragraph, stating that Dr. Gretorex, who was
 
 照片下面是一长段文字，说原定今天上午因谋害杰维斯·莱克斯顿而受绞刑的格雷托雷克斯医生，行刑已在执行前夕延期。这样的事，在英国已将近八十年未曾有过。但在最后关头，重要的新证据呈到了内政大臣面前。……
 
-「新证据」——艾薇在她那纷乱焦灼的心里，把这两个不祥的字眼翻来覆去。它们如今逼着她去做一件她原以为永远、永远不必再做的事——在想象中重过她生命中的某两个星期，去年十一月的头两个星期。……
+“新证据”——艾薇在她那纷乱焦灼的心里，把这两个不祥的字眼翻来覆去。它们如今逼着她去做一件她原以为永远、永远不必再做的事——在想象中重过她生命中的某两个星期，去年十一月的头两个星期。……
 
 ===Original===
 
@@ -11757,7 +11673,7 @@ And yet, as the train sped nearer and nearer to London, she became more and more
 
 ===Chinese===
 
-她发觉自己在想象、在疑心种种疯狂痴妄的事。比如，公寓里几个房间的天花板中，会不会凿有针尖大的窥孔？在她看来，连这种事都比「罗杰·格雷托雷克斯把她出卖了」更显可信——出卖的内容是：有一回，他曾把她单独留下，身边是他诊室桌上的一罐砒霜。
+她发觉自己在想象、在疑心种种疯狂痴妄的事。比如，公寓里几个房间的天花板中，会不会凿有针尖大的窥孔？在她看来，连这种事都比“罗杰·格雷托雷克斯把她出卖了”更显可信——出卖的内容是：有一回，他曾把她单独留下，身边是他诊室桌上的一罐砒霜。
 
 再说，即便他真做过这样残忍、这样卑劣的事，他所能揭发的也*证明*不了什么，而且永远证明不了什么。她知道自己不光非常聪明，还非常、非常小心。
 
@@ -11773,9 +11689,9 @@ This Ivy believed to be nothing but the truth, and yet the fact that the two men
 
 ===Chinese===
 
-老厨娘见到「太太」回来了挺高兴，滔滔不绝地讲起奥平顿探长和他那位警佐来造访的经过。
+老厨娘见到“太太”回来了挺高兴，滔滔不绝地讲起奥平顿探长和他那位警佐来造访的经过。
 
-「没，他们啥也没翻着。咋能翻着呢——那儿压根儿啥也没有？」
+“没，他们啥也没翻着。咋能翻着呢——那儿压根儿啥也没有？”
 
 这话艾薇相信句句是实；然而苏格兰场那两个人前来搜查公寓这件事，仍让她满心涌起可怕的预感。
 
@@ -11793,7 +11709,7 @@ Even so, all this was very frightening, as well as very annoying, if only becaus
 
 接着，她蓦地想起了亨特利太太！带着一阵令人作呕的恐惧，她回想起格雷托雷克斯家的那个仆人是怎样撞见她的——那一天，她如今才明白，是她此生最凶险的一天。
 
-恶毒、邪恶、狠心的老太婆！不过，亨特利太太蹑手蹑脚、悄悄从她身后溜进诊室的时候，她艾薇已经把那只标着「砒霜」的罐子盖好了。可那罐子方才确确实实摆在面前的桌上，毫无疑问，老狐狸是看在眼里了。
+恶毒、邪恶、狠心的老太婆！不过，亨特利太太蹑手蹑脚、悄悄从她身后溜进诊室的时候，她艾薇已经把那只标着“砒霜”的罐子盖好了。可那罐子方才确确实实摆在面前的桌上，毫无疑问，老狐狸是看在眼里了。
 
 是了！缓刑令也好，昨天苏格兰场探长到公寓里来也好，起因多半正是从格雷托雷克斯那个日班仆人身上追查出来的某种风言风语。可是，感谢上帝，没有什么——什么——*什么也*没有可以被查出来的，而且理由再充分不过：本来就没有东西可查。
 
@@ -11827,9 +11743,9 @@ And then her heart leapt with joy in her bosom, for, “Is Mrs. Lexton at home?
 
 隔了片刻，她听见厨娘摇摇摆摆地穿过过道去开门。她暗自揣想，来的多半是奥平顿探长，便在心里把那套说词又备了一遍——也就是对她与亨特利太太那番不幸相遇的解释。
 
-随后，她的心在胸口蓦地欢跳起来——因为「莱克斯顿太太在家吗？」这句话，是用迈尔斯·拉什沃思的嗓音说出来的。
+随后，她的心在胸口蓦地欢跳起来——因为“莱克斯顿太太在家吗？”这句话，是用迈尔斯·拉什沃思的嗓音说出来的。
 
-「我说不准莱克斯顿太太能不能见您，先生。」
+“我说不准莱克斯顿太太能不能见您，先生。”
 
 ===Original===
 
@@ -11843,7 +11759,7 @@ And then he took a step backwards, for alas! he knew all that had happened today
 
 ===Chinese===
 
-「我想她会见我的。麻烦你通报一声，就说拉什沃思先生来拜访她。」
+“我想她会见我的。麻烦你通报一声，就说拉什沃思先生来拜访她。”
 
 艾薇听见他进了客厅，便在梳妆台前花了几分钟上了上妆，随后跟了过去。
 
@@ -11865,9 +11781,9 @@ She had put down that terrible, stern, sorrow-laden expression on his face to gr
 
 她默默伸出手来，他只得在自己手里握了一握。
 
-「听到令妹的事，纵然我自己正身处烦恼，也觉得说不出的难过。」她低声道。
+“听到令妹的事，纵然我自己正身处烦恼，也觉得说不出的难过。”她低声道。
 
-「不要提她！」他厉声喝道。她不由自主地缩了缩身子。
+“不要提她！”他厉声喝道。她不由自主地缩了缩身子。
 
 她本把他脸上那可怕、冷峻、满含悲恸的神情，归因于丧妹之痛。可突然间她看见，他那张晒黑的脸正以一种陌生的目光凝视着她——铁面法官的目光。
 
@@ -11885,11 +11801,11 @@ She answered in a faltering voice, “The girl on the yacht? Of course I do.”
 
 他听到了什么？他知道些什么？当她迎上那道可怕的、谴责的光——一道轻蔑，而且是的，还有憎恶的光——一阵冰冷的绝望开始慢慢将她裹住。
 
-「你还记得贝拉·戴尔吗？」他突然问。
+“你还记得贝拉·戴尔吗？”他突然问。
 
-她声音发颤地答道：「游艇上的那位姑娘？我当然记得。」
+她声音发颤地答道：“游艇上的那位姑娘？我当然记得。”
 
-「她是我妹妹最要好的朋友。」他的声音低了下去。随即更坚定地说：「今天上午我去看她了，而且——而且如今我们订婚了。」
+“她是我妹妹最要好的朋友。”他的声音低了下去。随即更坚定地说：“今天上午我去看她了，而且——而且如今我们订婚了。”
 
 ===Original===
 
@@ -11905,9 +11821,9 @@ Quickly she told herself that he wasn’t married yet. The fact that he was so m
 
 这时他不由得不佩服她，只见艾薇扬起头，用一种干脆清亮的声调朗声说道：
 
-「祝您幸福，拉什沃思先生！也请容我从心底感谢您，感谢您为我所做的一切。」
+“祝您幸福，拉什沃思先生！也请容我从心底感谢您，感谢您为我所做的一切。”
 
-她现在明白他为什么显得「那样」了。他是害臊了，他理当害臊。
+她现在明白他为什么显得“那样”了。他是害臊了，他理当害臊。
 
 她飞快地宽慰自己：他还没结婚呢。他这般方寸大乱，恰恰显出她在他身上的威力。方才她一时竟以为他听到了什么于她不利的话，实在太傻——嗐，哪来得及呢！
 
@@ -11925,11 +11841,11 @@ His voice had become almost inaudible. She moved, timorously, a little nearer to
 
 可他这是在说什么？
 
-「我是来报凶信的，莱克斯顿太太。」
+“我是来报凶信的，莱克斯顿太太。”
 
 他的声音低得几乎听不见了。她怯生生地朝他挪近了些。
 
-「凶信？」她茫然地应了一声，恐惧再度灌满她那颗负重的、扑腾乱跳的心。
+“凶信？”她茫然地应了一声，恐惧再度灌满她那颗负重的、扑腾乱跳的心。
 
 ===Original===
 
@@ -11943,7 +11859,7 @@ Yet she made no sign, though she was staring at Rushworth with dilated eyes. But
 
 ===Chinese===
 
-「明天早晨，你就要以毒杀丈夫的罪名被捕。警方声称握有足以定罪的充分证据；所以你正处在可怕的危险之中。」
+“明天早晨，你就要以毒杀丈夫的罪名被捕。警方声称握有足以定罪的充分证据；所以你正处在可怕的危险之中。”
 
 被捕？电光石火间，她看见自己成了囚犯，站在罗杰·格雷托雷克斯曾站过的被告席里。她想象出法官、陪审团、法庭井坑里的律师们，甚至还有那群心肠冷酷的看客。黑帽被举起、戴到法官的假发上——他那些可怕的训诫之词——死囚牢房……绞刑架。……
 
@@ -11965,15 +11881,15 @@ He saw her lips, which were quivering under the dab of lipstick rouge, try to fo
 
 ===Chinese===
 
-「我想——不，我确信——我能救你。」他信心十足地说。
+“我想——不，我确信——我能救你。”他信心十足地说。
 
-接着他压低嗓音、语速飞快地说下去：「我已经跟一个有飞机的朋友安排好了——你记得游艇上的杰克·奎克（Jack Quirk）吧？——让他现在立刻带你飞往西班牙，今天就走。你将以他妻子的身份旅行，用她的护照。我给你带来了一千镑金币，还有一千镑钞票。从西班牙，你应当不难弄到去南美的舱位。奎克会替你把一切安排妥当，他还会给你一个地址，一旦你平安脱身、到了很远很远的地方，若需要帮助，可以往那里写信给我。」
+接着他压低嗓音、语速飞快地说下去：“我已经跟一个有飞机的朋友安排好了——你记得游艇上的杰克·奎克吧？——让他现在立刻带你飞往西班牙，今天就走。你将以他妻子的身份旅行，用她的护照。我给你带来了一千镑金币，还有一千镑钞票。从西班牙，你应当不难弄到去南美的舱位。奎克会替你把一切安排妥当，他还会给你一个地址，一旦你平安脱身、到了很远很远的地方，若需要帮助，可以往那里写信给我。”
 
 他的声音哽住了。他想起他们共同生活中的一个时刻——一个不朽的时刻——那时，艾薇确确实实地、以她自己的方式爱过他。
 
-他看见她的嘴唇——那涂着一抹口红的唇正在颤抖——竭力想凑出「谢谢」两个字。
+他看见她的嘴唇——那涂着一抹口红的唇正在颤抖——竭力想凑出“谢谢”两个字。
 
-「恐怕一刻也耽误不得。我们最好别让人看见一同离开公寓。我就在门厅里向你道别，你大约五分钟后再跟出来。我的车停在帕利斯罗街（Palace Row）。*身上什么东西也不要带。*前门也许有人盯守，不过我想没有——他们以为你还在乡下。」
+“恐怕一刻也耽误不得。我们最好别让人看见一同离开公寓。我就在门厅里向你道别，你大约五分钟后再跟出来。我的车停在帕利斯罗街。*身上什么东西也不要带。*前门也许有人盯守，不过我想没有——他们以为你还在乡下。”
 
 ## Epilogue / 尾声
 
@@ -12003,7 +11919,7 @@ The lift came up, and then, just as she was going to step into it, she remembere
 
 就这样，拉什沃思离开她还不到五分钟，她已站在公寓门外，头上是一顶黑色的小套头帽，身上裹着一件宽大的毛皮大衣。
 
-电梯升上来了。可就在她正要跨进去的当口，她突然想起拉什沃思在迪耶普给她买的那只长枕包。杰维斯死去的那天早晨，她曾把内袋里剩下的那两三撮——那点「东西」——抖进火里，然后，几乎不知道自己在做什么，又把它放回了那只红色公文箱。放在那儿是万无一失的，直到她脱下寡妇的丧服。
+电梯升上来了。可就在她正要跨进去的当口，她突然想起拉什沃思在迪耶普给她买的那只长枕包。杰维斯死去的那天早晨，她曾把内袋里剩下的那两三撮——那点“东西”——抖进火里，然后，几乎不知道自己在做什么，又把它放回了那只红色公文箱。放在那儿是万无一失的，直到她脱下寡妇的丧服。
 
 ===Original===
 
@@ -12023,13 +11939,13 @@ The bell was ringing continuously now, and with a shock the man remembered that 
 
 她可不能把*那个*落下。嗐，它还值好大一笔钱呢！再说，只要一到拉什沃思答应她的那个安全之地，她马上就可以不穿黑衣了。
 
-「等一下，」她对门房说，「我忘了一样东西。一转眼就回！」
+“等一下，”她对门房说，“我忘了一样东西。一转眼就回！”
 
 她把钥匙插进锁孔，奔回卧室去了。
 
 这时，大厦楼下门厅里，电梯井底响起了一阵急切不停的叫铃。
 
-门房深知漂亮的莱克斯顿太太的做派。他确信，她口中说「一转眼就回！」的时候，多半是指五分钟，说不定还要更久，尤其是她忘了带什么东西的时候。
+门房深知漂亮的莱克斯顿太太的做派。他确信，她口中说“一转眼就回！”的时候，多半是指五分钟，说不定还要更久，尤其是她忘了带什么东西的时候。
 
 此刻铃声连绵不绝，他蓦地心头一凛，想起肯特公爵大厦的房产代理今天下午正要来看屋顶的漏处。
 
@@ -12051,7 +11967,7 @@ She opened wide the lift gates. They were already ajar, and then﻿—her little
 
 他赶紧拉动缆索，电梯滑了下去。
 
-与此同时，艾薇已奔回卧室，进门便拧亮了电灯。她连忙从随身那只绣花的黑色小梳妆包（*vanité*）里取出常带的三把钥匙，打开大挂衣柜上锁的那半边，一把抓起公文箱。
+与此同时，艾薇已奔回卧室，进门便拧亮了电灯。她连忙从随身那只绣花的黑色小梳妆包里取出常带的三把钥匙，打开大挂衣柜上锁的那半边，一把抓起公文箱。
 
 箱盖朝错的一边翻落下去，样子怪诞。有人没能撬开那把锁，便把铰链撬开了，那只缀着漂亮祖母绿与珍珠搭扣的手袋不见了——不见了！
 
@@ -12079,8 +11995,8 @@ Poor, pretty, pleasant-spoken “Ivy,” as he, in the company of thousands of o
 
 他顿觉大祸临头般的惊惶，立刻明白自己干了什么。自打干上这份差事以来，这是他头一回忘了关上栅门。
 
-一则嘛，撇开房产代理要来那桩小事不谈，他自己也正激动着——他也在猜想接下来会发生什么。暂缓行刑的消息，使肯特公爵大厦里人人振奋不已。而正是在见到「莱克斯顿疑案」女主角的激动之中，在笃信自己不到一分钟便会再升上来的把握之中，他让电梯的栅门虚掩着。
+一则嘛，撇开房产代理要来那桩小事不谈，他自己也正激动着——他也在猜想接下来会发生什么。暂缓行刑的消息，使肯特公爵大厦里人人振奋不已。而正是在见到“莱克斯顿疑案”女主角的激动之中，在笃信自己不到一分钟便会再升上来的把握之中，他让电梯的栅门虚掩着。
 
 在奔往内线电话、要唤技师上来的那一瞬里，种种景象清晰得可怕地在他眼前一闪而过：验尸官法庭，陪审团加给他的申斥，他被这份好差事辞退，以及妻子随之而来的狂怒与绝望。
 
-可怜的、漂亮的、说话客气的「艾薇」——他同成千上万年纪各异、境况各异、形形色色的男人一样，早已惯于在心里这样悄悄唤她——她给每一个同她有过接触的人都带来了厄运。好了！如今她再也害不了任何人了——不论男人，还是女人。
+可怜的、漂亮的、说话客气的“艾薇”——他同成千上万年纪各异、境况各异、形形色色的男人一样，早已惯于在心里这样悄悄唤她——她给每一个同她有过接触的人都带来了厄运。好了！如今她再也害不了任何人了——不论男人，还是女人。

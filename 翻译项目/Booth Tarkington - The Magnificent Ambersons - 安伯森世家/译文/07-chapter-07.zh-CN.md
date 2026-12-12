@@ -280,11 +280,12 @@ Lucy looked puzzled. “What makes you have so much feeling about it? Have I off
 She demonstrated the completeness of her amiability by laughing. “I’ll know something about the North Pole before long,” she said, “if we keep going much farther in this direction!”
 
 ===Chinese===
+
 “是这样，”乔治说。“是这么回事。这个嘛，比方说，那房子——呃，它当时是照着城里街面上的房子盖的。”他用过去时态说它，因为他们此刻已经把它远远甩在身后了——人类一种意味深长的古怪习惯。“它是那种打算盖在城里街道旁的房子。稍有眼光的人，跑到这乡下地方盖那么个房子，像什么话？”
 
 “可是爸爸说，它就是存心那么盖的。这个方向上还正在盖好多别的房子呢，爸爸说城市正朝这边长过来；再过一两年，那房子就正当正地在城里了。”
 
-“不管怎么说，那是个蹩脚房子，”乔治没好气地说。“盖房子的人我连认都不认得。听说如今每年都有好些下三烂涌进城里来，另外还有一些下三烂从来就住在这儿，捞了几个钱，便俨然以地主自居。悉尼叔叔（Uncle Sydney）昨天还说起这个：他说他跟几个朋友正筹组一个乡村俱乐部，已经有下三烂往里钻了——他压根儿没听说过的人！反正，我看再明白不过，你对建筑懂不了多少。”
+“不管怎么说，那是个蹩脚房子，”乔治没好气地说。“盖房子的人我连认都不认得。听说如今每年都有好些下三烂涌进城里来，另外还有一些下三烂从来就住在这儿，捞了几个钱，便俨然以地主自居。悉尼舅舅（Uncle Sydney）昨天还说起这个：他说他跟几个朋友正筹组一个乡村俱乐部，已经有下三烂往里钻了——他压根儿没听说过的人！反正，我看再明白不过，你对建筑懂不了多少。”
 
 她以一笑表明自己的好脾气到家了。“再照这个方向跑下去，”她说，“我很快对北极也要有几分见识了！”
 
@@ -298,9 +299,10 @@ Having turned about, he kept his horse to a walk, and at this gait the sleighbel
 Lucy looked at this distant thickening reflection. “When we get this far out we can see there must be quite a little smoke hanging over the town,” she said. “I suppose that’s because it’s growing. As it grows bigger it seems to get ashamed of itself, so it makes this cloud and hides in it. Papa says it used to be a bit nicer when he lived here: he always speaks of it differently—he always has a gentle look, a particular tone of voice, I’ve noticed. He must have been very fond of it. It must have been a lovely place: everybody must have been so jolly. From the way he talks, you’d think life here then was just one long midsummer serenade. He declares it was always sunshine, that the air wasn’t like the air anywhere else—that, as he remembers it, there always seemed to be gold-dust in the air. I doubt it! I think it doesn’t seem to be duller air to him now just on account of having a little soot in it sometimes, but probably because he was twenty years younger then. It seems to me the gold-dust he thinks was here is just his being young that he remembers. I think it was just youth. It is pretty pleasant to be young, isn’t it?” She laughed absently, then appeared to become wistful. “I wonder if we really do enjoy it as much as we’ll look back and think we did! I don’t suppose so. Anyhow, for my part I feel as if I must be missing something about it, somehow, because I don’t ever seem to be thinking about what’s happening at the present moment; I’m always looking forward to something—thinking about things that will happen when I’m older.”
 
 ===Chinese===
+
 听了这个，他懊悔起来。“好吧，咱们掉头，朝南跑一阵，等你身上重新暖和过来。我想咱们顶着风也跑得够久了。真的，我很抱歉！”
 
-他这一句“真的，我很抱歉”，说得温柔妥帖；她想，他说这话的时候，模样英俊得耀眼。毫无疑问，天上为一个悔改的罪人所起的欢喜，胜过为所有始终圣洁的圣徒所起的欢喜；而傲慢的人偶发的一阵温柔，其效力也远非温厚的人绵延不断的温柔可比。傲软化开来，能把人心都融化；露西侧过脸，向同伴阳光似的轻轻点了点头，权作嘉许。她眼波流转的灼亮把乔治照得眼花缭乱，他一时竟找不出话来。
+他这一句“真的，我很抱歉”，说得温柔妥帖；她想，他说这话的时候，模样英俊得耀眼。毫无疑问，天上为一个悔改的罪人所起的欢喜，胜过为所有始终圣洁的圣徒所起的欢喜；而傲慢的人偶发的一阵温柔，其效力也远非温厚的人绵延不断的温柔可比。傲慢软化开来，能把人心都融化；露西侧过脸，向同伴阳光似的轻轻点了点头，权作嘉许。她眼波流转的灼亮把乔治照得眼花缭乱，他一时竟找不出话来。
 
 掉头之后，他把马收成步子；这样的慢步之下，雪橇铃只是零零落落地叮当。快步马的身上和两胁不断升腾起灰白的水汽，雪橇铃在雾气里幽幽泛光，像小小的雾钟，成了这隆冬一片大寂静里仅有的声响。白色的道路在冷清的木栅栏之间伸展；栅栏那边冻硬的场院里，时而见一张弃置生锈的耙，铁座里积了半座冻硬的雪，时而见一辆报废的旧轻马车，车轮仿佛永远嵌死在深深车辙的坚冰里。鸡群啄刨着铁硬的泥土，一副抗议的神气；一匹无主的瘦小马驹猛然被经过的温和铃声惊得抬起头来，朝雪橇喷出大团大团的怒气白雾。雪已经停了，前方远处，卧在地面上一片灰云之中的，就是那座城。
 

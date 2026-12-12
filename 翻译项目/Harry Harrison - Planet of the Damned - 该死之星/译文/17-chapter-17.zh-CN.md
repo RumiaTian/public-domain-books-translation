@@ -1,4 +1,4 @@
-## XVII
+## XVII / 第十七章
 
 ===Original===
 “Do you mean what you said, about giving up?” Lea asked. Brion realized that she had stopped talking to Ulv some time ago, and had been listening to his conversation with Krafft. He shrugged, trying to put his feeling into words.

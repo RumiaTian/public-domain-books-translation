@@ -33,7 +33,8 @@ She was not unsympathetic, that girl. She had civilization. She could talk of Ph
 
 And it was a fact that you never knew a man. Look at the case of Eleanor Dupont, who lived for ten years with Duchamp of the Sorbonne.﻿ ﻿… Eleanor would never attend scrupulously to her attire because her man wore blue spectacles and was a *savant*.﻿ ﻿… But what happened.﻿ ﻿… There came along a little piece with a hat as large as cartwheel covered with green-stuff and sleeves up above her ears﻿—as the mode was then.﻿ ﻿…
 ===Chinese===
-他们缺勤勉、缺节俭——尤其缺的是精气神！瞧瞧那个可怜的瓦伦丁，躲在楼上自己房里，只因为宅子附近有她疑心是那位英国勋爵宅上来的人。……按理说，那可怜的瓦伦丁该来帮她装瓶，在她家老爷出门采购更多破烂的时候，随时把那些阴沉沉的旧家具卖给来客。……而她呢，正为找不着几幅版画心神不宁。那几幅画上画的——玛丽·莱昂妮清楚得很，因为那原委她听过好几遍了——是多年前景伦敦街头叫卖杂货的小贩。如今只寻出八幅。另外四幅哪儿去了？买主是位英国贵妇人，正眼巴巴等着呢。要当贺婚礼送人的！小叔先生两天前在一场拍卖会上撞见了凑齐整套的那四幅。他还得意洋洋地讲过自己怎么在草地上捡到它们的。……想来他是把它们带回家了；可克兰普木匠家的仓库里没有，车上也没有遗落。哪个抽屉、哪口柜橱里都没有。……凭什么证明她那位小叔先生（*mon beau-frère*）把它们从拍卖会上带回了家？他人不在：走了一天半。偏偏最用得着他的时候，他准会走它一天半。……他把年轻太太撂在这么个心神不定的境地，自己上哪儿去了？一天半！他以前可从来没有走开过一天半。……这么说来，有什么事在酝酿；它在空气里；在她的骨头缝里。……就跟停战日那可怕的一天一个味道，那天这块悲惨的土地背叛了美丽的法兰西乡土（*pays de France*）！……就在那天，先生向她借走了四十镑。……看在老天的份上，他为什么不再多借四十——或者八十——或者一百，偏偏要自己心烦意乱，还搅得马克和他那不幸的姑娘也不得安生？……
+
+他们缺勤勉、缺节俭——尤其缺的是精气神！瞧瞧那个可怜的瓦伦丁，躲在楼上自己房里，只因为宅子附近有她疑心是那位英国勋爵宅上来的人。……按理说，那可怜的瓦伦丁该来帮她装瓶，在她家老爷出门采购更多破烂的时候，随时把那些阴沉沉的旧家具卖给来客。……而她呢，正为找不着几幅版画心神不宁。那几幅画上画的——玛丽·莱昂妮清楚得很，因为那原委她听过好几遍了——是多年前伦敦街头叫卖杂货的小贩。如今只寻出八幅。另外四幅哪儿去了？买主是位英国贵妇人，正眼巴巴等着呢。要当贺婚礼送人的！小叔先生两天前在一场拍卖会上撞见了凑齐整套的那四幅。他还得意洋洋地讲过自己怎么在草地上捡到它们的。……想来他是把它们带回家了；可克兰普木匠家的仓库里没有，车上也没有遗落。哪个抽屉、哪口柜橱里都没有。……凭什么证明她那位小叔先生（*mon beau-frère*）把它们从拍卖会上带回了家？他人不在：走了一天半。偏偏最用得着他的时候，他准会走它一天半。……他把年轻太太撂在这么个心神不定的境地，自己上哪儿去了？一天半！他以前可从来没有走开过一天半。……这么说来，有什么事在酝酿；它在空气里；在她的骨头缝里。……就跟停战日那可怕的一天一个味道，那天这块悲惨的土地背叛了美丽的法兰西乡土（*pays de France*）！……就在那天，先生向她借走了四十镑。……看在老天的份上，他为什么不再多借四十——或者八十——或者一百，偏偏要自己心烦意乱，还搅得马克和他那不幸的姑娘也不得安生？……
 
 那姑娘倒不是没有可亲之处。她有教养。她谈得来菲利蒙与鲍西丝（Philémon and Baucis）。她考过了中学会考（*bachot*），是那种人称良家闺秀（*fille de famille*）的姑娘。……可就是没有派头（*chic*）。……没有……没有……唉，她的学问露出来，够不上一个女学究（*blas bleu*，蓝袜子）——虽说学问她是够的！——那股派头又够不上一个轻佻女人（*femme légère*）——那种肯陪情郎寻欢作乐（*faire la noce*）的「野鸡」（*poule*）。小叔先生呢，也不是寻欢作乐的轻浮子弟。可男人这种事你永远说不准。……裙子的裁法；鬓发的一绺卷。……虽说如今不兴那种可卷的鬓发了：可总有对等的物事。
 
@@ -195,13 +196,14 @@ He had said:
 
 “Yes, you are afraid of suffering.﻿ ﻿… But England is necessary to the world.﻿ ﻿… To my world.﻿ ﻿… Well, make it your world and it may go to rack and ruin how it will. I am done with it. But then﻿ ﻿… you must accept the responsibility. A world with England presenting the spectacle of moral cowardice would be a world on a lower plane.﻿ ﻿… If you lower the record for the mile you lower the standard of bloodstock. Try to think of that. If Persimmon had not achieved what it did the French Grand Prix would be less of an event and the trainers at Maisons Laffitte would be less efficient. And the jockeys. And the stable lads. And the sporting writers.﻿ ﻿… A world profits by the example of a steadfast nation.﻿ ﻿…”
 ===Chinese===
+
 话虽如此，她看得出她的男人内里已经耗竭了，而那姑娘分明也熬到了极限。她说着话，耳朵却像在谛听远处的动静。……她翻来覆去回到那个意思：惩罚是现代心灵深恶痛绝的东西。马克咬定他的理：占领柏林算不得惩罚，不占领柏林倒是犯一桩理智上的罪。入侵的后果就是反入侵和象征性的占领，正如骄傲过头的后果就是羞辱。世界其余的地方，他不知道；对他自己的国家而言，这就是逻辑——英格兰靠它活到今天的逻辑。抛弃这个逻辑就是抛弃头脑的清明：那是心智上的怯懦。让世界看到柏林被占领、武器和军旗陈列在她的广场上，就是让世界看到英格兰尊重逻辑。不让世界看到这个，就是让世界看到英格兰心智怯懦。我们不敢让敌国吃苦头，只因为我们不敢往下想。
 
 瓦伦丁说过：「苦难已经太多了！」
 
 他说：
 
-「不错，你们是怕吃苦头。……可是这个世界少不了英格兰。……少不了我的那个世界。……好吧，把它接过去当你们的世界，它爱怎么败落就怎么败落。我已与它了结了。可是那样一来……你们就得担起这个责任。一个英格兰摆出道德怯懦样子的世界，将是一个层次更低的世界。……你把一英里赛的纪录拉低，马匹血统的标准也就拉低了。好好想想这个。倘若当年珀西芒（Persimmon）没有跑出它跑出的成绩，法国大奖赛就要减色几分，迈松拉菲特（Maisons Laffitte）的练马师就不会那么精干。骑师也是。马倌也是。跑马栏的撰稿人也是。……世界因有一个坚贞不移的民族作楷模而受益。……
+「不错，你们是怕吃苦头。……可是这个世界少不了英格兰。……少不了我的那个世界。……好吧，把它接过去当你们的世界，它爱怎么败落就怎么败落。我已与它了结了。可是那样一来……你们就得担起这个责任。一个英格兰摆出道德怯懦样子的世界，将是一个层次更低的世界。……你把一英里赛的纪录拉低，马匹血统的标准也就拉低了。好好想想这个。倘若当年珀西芒（Persimmon）没有跑出它跑出的成绩，法国大奖赛就要减色几分，迈松拉菲特（Maisons Laffitte）的练马师就不会那么精干。骑师也是。马倌也是。跑马栏的撰稿人也是。……世界因有一个坚贞不移的民族作楷模而受益。……」
 
 ===Original===
 Suddenly Valentine said:

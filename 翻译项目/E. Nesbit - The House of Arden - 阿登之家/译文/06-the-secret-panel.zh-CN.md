@@ -604,8 +604,6 @@ Of course, you are aware that after that, by all family laws, Elfrida was oblige
 
 当然，你们心里有数：事已至此，按家法的铁律，埃尔弗丽达就非摇他不可了。她也真摇了，跟着放声大哭。他望了她片刻，然后——不，不行——眼泪可不是男子汉的东西。我决不出卖我主人公的弱点。咱们还是垂一层纱幕吧，要不就绕着城堡兜一圈，过一会儿再回到他们这儿来。
 
----
-
 ===Original===
 
 It is just as well that we went away when we did, for we really turned our backs on a most unpleasant scene. And now that we come back to them, though crying is still going on, Elfrida is saying that she is very sorry, and is trying to find her handkerchief to lend to Edred, whose own is unexpectedly mislaid.

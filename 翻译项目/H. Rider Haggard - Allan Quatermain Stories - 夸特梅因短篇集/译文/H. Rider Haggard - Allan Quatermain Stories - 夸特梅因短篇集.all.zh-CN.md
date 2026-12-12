@@ -72,7 +72,7 @@ Whereat the young lady, who was pretty, looked appeased.
 
 猎人夸特梅因不安地环视满桌宾客；他似乎并不喜欢自己成为这么多好奇心的靶子。
 
-「女士们，先生们，」他终于开口，花白的头摇了摇，「很抱歉要让你们失望，我不能讲。事情是这样：应亨利爵士和古德船长之请，我已把所罗门王矿藏及其发现经过，原原本本写成了一篇平实的记事，那场奇险的全貌，诸位不久自可去读；但在那之前我一个字也不多说——倒不是有意辜负诸位的好奇，也不是拿架子，只因为这故事实在太不离奇了，我怕零零碎碎、匆匆忙忙地一讲，人家会把我归入我这一行里多得数不清的那类庸俗角色：那种人把没见过的事讲得眉飞色舞，甚至大讲特讲自己从没宰过的猛兽的奇闻，还不知羞耻。我想，与我共历奇险的伙伴亨利·柯蒂斯爵士和古德船长，会为我这话作证的。」
+「女士们，先生们，」他终于开口，花白的头摇了摇，「很抱歉要让你们失望，我不能讲。事情是这样：应亨利爵士和古德船长之请，我已把所罗门王矿藏及其发现经过，原原本本写成了一篇平实的记事，那场奇险的全貌，诸位不久自可去读；但在那之前我一个字也不多说——倒不是有意辜负诸位的好奇，也不是拿架子，只因为整个故事充满了太多离奇不可思议之处，我怕零零碎碎、匆匆忙忙地一讲，人家会把我归入我这一行里多得数不清的那类庸俗角色：那种人把没见过的事讲得眉飞色舞，甚至大讲特讲自己从没宰过的猛兽的奇闻，还不知羞耻。我想，与我共历奇险的伙伴亨利·柯蒂斯爵士和古德船长，会为我这话作证的。」
 
 「是啊，夸特梅因，我看你做得对。」亨利爵士说。「也正是出于同样的考虑，古德和我才闭口不言。我们不愿同——嗯，同另外那些大名鼎鼎的旅行家相提并论。」
 
@@ -100,7 +100,7 @@ The little man did as he was bid, took a sip of claret, and began:﻿—“About
 
 「好极了，夸特梅因！」亨利爵士说。「我们都乐意极了。开讲吧！先把杯子斟满。」
 
-小个子依言斟满了酒，抿了一口红葡萄酒，便讲了起来：——「大约十年前，我在非洲遥远的腹地打猎，在一个叫加特加拉（Gatgarra）的地方，离乔贝河（Chobe）不远。我带着四个土人仆役：一个赶车的和一个伏鲁普（voorlooper，前导），都是马塔贝莱兰（Matabeleland）人；一个名叫汉斯（Hans）的霍屯督人，从前给一个德兰士瓦布尔人当过奴隶；还有一个祖鲁猎手，随我出猎已五年，名叫马舒内（Mashune）。在加特加拉附近，我寻到一块很好的、园林般开阔的健沃乡野，虽是一年中的那个时节，草还算丰美；我就在那里扎了个小营，权作总部，从那儿四出搜寻猎物，尤其是大象。可是我运气不好，象牙收得极少。因此，当几个土人带来消息，说有一大群象正在约三十英里外的一条山谷里吃食时，我大为欢喜。起初我想连人带车整队赶去山谷，后来听说那里恶毒的采采蝇（tsetse）为患，便打消了主意——那种蝇对一切牲口都是必死无疑，只除了人、驴和野兽。于是我只好勉强决定，把车交给那两个马塔贝莱前导和车夫看管，只带着霍屯督人汉斯和马舒内，轻装进刺树丛生的乡野去走一趟。
+小个子依言斟满了酒，抿了一口红葡萄酒，便讲了起来：——「大约十年前，我在非洲遥远的腹地打猎，在一个叫加特加拉（Gatgarra）的地方，离乔贝河（Chobe）不远。我带着四个土人仆役：一个赶车的和一个前导（voorlooper），都是马塔贝莱兰（Matabeleland）人；一个名叫汉斯（Hans）的霍屯督人，从前给一个德兰士瓦布尔人当过奴隶；还有一个祖鲁猎手，随我出猎已五年，名叫马舒内（Mashune）。在加特加拉附近，我寻到一块很好的、园林般开阔的健沃乡野，虽是一年中的那个时节，草还算丰美；我就在那里扎了个小营，权作总部，从那儿四出搜寻猎物，尤其是大象。可是我运气不好，象牙收得极少。因此，当几个土人带来消息，说有一大群象正在约三十英里外的一条山谷里吃食时，我大为欢喜。起初我想连人带车整队赶去山谷，后来听说那里恶毒的采采蝇（tsetse）为患，便打消了主意——那种蝇对一切牲口都是必死无疑，只除了人、驴和野兽。于是我只好勉强决定，把车交给那两个马塔贝莱前导和车夫看管，只带着霍屯督人汉斯和马舒内，轻装进刺树丛生的乡野去走一趟。
 
 ===Original===
 “Accordingly on the following morning we started, and on the evening of the next day reached the spot where the elephants were reported to be. But here again we were met by ill luck. That the elephants had been there was evident enough, for their spoor was plentiful, and so were other traces of their presence in the shape of mimosa trees torn out of the ground, and placed topsy-turvy on their flat crowns, in order to enable the great beasts to feed on their sweet roots; but the elephants themselves were conspicuous by their absence. They had elected to move on. This being so, there was only one thing to do, and that was to move after them, which we did, and a pretty hunt they led us. For a fortnight or more we dodged about after those elephants, coming up with them on two occasions, and a splendid herd they were﻿—only, however, to lose them again. At length we came up with them a third time, and I managed to shoot one bull, and then they started off again, where it was useless to try and follow them. After this I gave it up in disgust, and we made the best of our way back to the camp, not in the sweetest of tempers, carrying the tusks of the elephant I had shot.
@@ -198,7 +198,7 @@ The little man did as he was bid, took a sip of claret, and began:﻿—“About
 
 『难道要我自己去么，你这蠢货？』我厉声说。
 
-『不，马库马赞，既然你的心像病中的女人一样馋这些怪东西，那我去，哪怕鬼魂把我吞了。』」
+『不，马库马赞，既然你的心像病中的女人一样馋这些怪东西，那我去，哪怕鬼魂把我吞了。』
 
 ===Original===
 “And accordingly he went, and soon returned with a large bundle of watercresses, of which I ate greedily.
@@ -274,7 +274,7 @@ The little man did as he was bid, took a sip of claret, and began:﻿—“About
 
 我虽虚弱成那样，却没法立刻听他的话。头一层，热病搅得我头痛欲裂；我又为霍屯督人汉斯的下落忧心如焚——也实在为我们自己的下落忧心：脚是烂的，肚子是空的，子弹只剩两发，却要走到四十英里外的巴曼瓦托去。再说，明知道有一头或几头饿狮在四下的黑暗里什么地方转悠，单是这一种感觉就够搅人的，任你见惯也不管用；它把人的心神吊得紧紧的，叫人睡不成。这些烦恼之外，我记得，我还猛然馋起烟斗来，馋得要命——只是眼下的情形，馋烟斗同馋月亮差不多。
 
-不过最后我还是坠入了不安的睡眠，梦里满是噩耗，密得像仙人掌满身的刺。其中有一个梦我记得：我把赤脚踩上了一条眼镜蛇，它竖起半身，冲着我耳朵嘶嘶地叫我的名字——『马库马赞』。说真的，那蛇嘶叫得这样锲而不舍，终于把我叫醒了。
+不过最后我还是坠入了不安的睡眠，梦里满是噩梦，密得像仙人掌满身的刺。其中有一个梦我记得：我把赤脚踩上了一条眼镜蛇，它竖起半身，冲着我耳朵嘶嘶地叫我的名字——『马库马赞』。说真的，那蛇嘶叫得这样锲而不舍，终于把我叫醒了。
 
 『马库马赞，南齐亚，南齐亚！（nanzia, nanzia，那儿，那儿！）』马舒内的声音对我昏沉的耳朵悄声道。我撑起身子，睁开眼，看见马舒内跪在我身旁，朝水那边指。顺着他伸直的手臂望过去，我一眼看见了叫我跳起来的景象——纵然在那些年月我也算个老猎人。离小围篱约二十步远，有一座大蚁冢；蚁冢顶上，站着一头大母狮厚重的身形，四脚并得颇拢，好腾出立足之地。她的头朝着围篱，朗朗月光里，我看见她低下头去舔爪子。
 
@@ -380,11 +380,11 @@ The little man did as he was bid, took a sip of claret, and began:﻿—“About
 
 『它逮住我了！』我丧胆狂呼。『瓜萨，马舒内，瓜萨！（Gwasa，刺，马舒内，刺！）』
 
-「那颗大脑袋往上一挑，我便出了洞，像海螺离了壳。可就在这当口，我瞥见马舒内魁伟的身影，高举着他的邦万（bangwan，宽刃刺矛）冲上前来。又过了四分之一秒，我已从角上跌落，听见矛头的击打，跟着是钢刃剖开血肉的那一声难以形容的响。我仰面摔倒，抬眼望去，只见英勇的马舒内已把刺矛捅进水牛的尸体一英尺开外，正转身要逃。
+「那颗大脑袋往上一挑，我便出了洞，像海螺离了壳。可就在这当口，我瞥见马舒内魁伟的身影，高举着他的邦万（bangwan，宽刃刺矛）冲上前来。又过了四分之一秒，我已从角上跌落，听见矛头的击打，跟着是钢刃剖开血肉的那一声难以形容的响。我仰面摔倒，抬眼望去，只见英勇的马舒内已把刺矛捅进水牛的身躯一英尺开外，正转身要逃。
 
 「唉！太迟了。那魔鬼似的畜生疯狂吼叫着，嘴里鼻孔里喷着血，已经扑到他身上，把他像根羽毛似的抛起，又在他倒下后连抵了两下。我挣扎着爬起来，怀着一丝援救的狂念，可是还没迈出一步，那水牛一声长长的哀鸣似的吼，滚倒在他那牺牲品的身旁，死了。
 
-「马舒内还有气，可只消看他一眼，我便知道他的时辰到了。水牛的角在他右肺上捅了个大洞，另添了几处别处的伤。
+「马舒内还有气，可只消看他一眼，我便知道他的时辰到了。水牛的角在他右肺上捅了个大洞，另添了几处别的伤。
 
 ===Original===
 “I knelt down beside him in the uttermost distress, and took his hand.
@@ -458,7 +458,7 @@ Dear old man! I can see him now, as he went limping up and down the vestibule, w
 Thus adjured, he filled his pipe from a jar of coarse-cut Boer tobacco that was always standing on the mantelpiece, and still walking up and down the room, began﻿—
 
 ===Chinese===
-亲爱的老人！此刻我仍能望见他，在门厅里一瘸一拐地踱来踱去，花白的头发像板刷一样直竖着，蜡黄的脸上满是皱缩，一双黑亮的大眼睛，锐利得赛过鹰隼，却又温软得像羚羊。整个房间挂满了他历年远征的战利品，每一件背后他都有段故事，只要有人引得他开口。平日他是肯不得的，因为他不大多讲自己的奇遇；可这一晚，波特酒使他打开了话匣子。
+亲爱的老人！此刻我仍能望见他，在门厅里一瘸一拐地踱来踱去，花白的头发像板刷一样直竖着，蜡黄的脸上满是皱缩，一双黑亮的大眼睛，锐利得赛过鹰隼，却又温软得像羚羊。整个房间挂满了他历年远征的战利品，每一件背后他都有段故事，只要有人引得他开口。平日他是不肯的，因为他不大爱讲自己的奇遇；可这一晚，波特酒使他打开了话匣子。
 
 「啊，你这畜生！」他停在一颗格外硕大的狮子头骨底下说道。那头骨就固定在壁炉上方、一长排枪支之下，双颚撑到了极限地大张着。「啊，你这畜生！这十来年你给了我多少苦头吃，我瞧着，怕是要叫我吃到咽气那一天了。」
 
@@ -490,7 +490,7 @@ Thus adjured, he filled his pipe from a jar of coarse-cut Boer tobacco that was 
 “Hastily I lit another match, and perceived that the eyes belonged to an old woman, wrapped up in a greasy leather garment. Taking her by the arm, I dragged her out, for she could not, or would not, come by herself, and the stench was overpowering me. Such a sight as she was﻿—a bag of bones, covered over with black, shrivelled parchment. The only white thing about her was her wool, and she seemed to be pretty well dead except for her eyes and her voice. She thought that I was a devil come to take her, and that is why she yelled so. Well, I got her down to the wagon, and gave her a tot of Cape smoke, and then, as soon as it was ready, poured about a pint of beef-tea down her throat, made from the flesh of a blue vilderbeeste I had killed the day before, and after that she brightened up wonderfully. She could talk Zulu﻿—indeed, it turned out that she had run away from Zululand in T’Chaka’s time﻿—and she told me that all the people whom I had seen had died of fever. When they had died the other inhabitants of the kraal had taken the cattle and gone away, leaving the poor old woman, who was helpless from age and infirmity, to perish of starvation or disease, as the case might be. She had been sitting there for three days among the bodies when I found her. I took her on to the next kraal, and gave the headman a blanket to look after her, promising him another if I found her well when I came back. I remember that he was much astonished at my parting with two blankets for the sake of such a worthless old creature. ‘Why did I not leave her in the bush?’ he asked. Those people carry the doctrine of the survival of the fittest to its extreme, you see.
 
 ===Chinese===
-「于是我进了村寨，走向最大的那间棚屋。屋前有个东西，盖着一张旧羊皮卡罗斯（kaross，皮毯）。我弯腰掀开毯子，随即惊得倒退一步——底下是一具年轻女子的尸身，死去未久。有一瞬间我想折回去，可好奇心占了上风；我从死人身旁过去，手脚着地爬进了棚屋。里面黑得什么也看不见，气味倒是闻了个饱，我便划了根火柴。那是一根『塘斯蒂克』（tandstickor，瑞典火柴），烧得又慢又暗；光渐渐亮起来，我辨认出像是一家人——男人、女人、孩子——正酣睡着。不多时火苗窜亮，我看清了：他们，一共五个，也全死透了。其中一个是婴孩。我慌忙丢掉火柴，正要夺路而出，忽然瞥见角落里有两只亮眼睛在瞪视。我当是野猫之类的畜生，脚下愈发加快，谁知眼睛近旁忽然响起一个声音，先是咕哝，继而迸出一连串骇人的嚎叫。
+「于是我进了村寨，走向最大的那间棚屋。屋前有个东西，盖着一张旧羊皮卡罗斯皮毯（kaross）。我弯腰掀开毯子，随即惊得倒退一步——底下是一具年轻女子的尸身，死去未久。有一瞬间我想折回去，可好奇心占了上风；我从死人身旁过去，手脚着地爬进了棚屋。里面黑得什么也看不见，气味倒是闻了个饱，我便划了根火柴。那是一根『塘斯蒂克』（tandstickor，瑞典火柴），烧得又慢又暗；光渐渐亮起来，我辨认出像是一家人——男人、女人、孩子——正酣睡着。不多时火苗窜亮，我看清了：他们，一共五个，也全死透了。其中一个是婴孩。我慌忙丢掉火柴，正要夺路而出，忽然瞥见角落里有两只亮眼睛在瞪视。我当是野猫之类的畜生，脚下愈发加快，谁知眼睛近旁忽然响起一个声音，先是咕哝，继而迸出一连串骇人的嚎叫。
 
 「我急忙又划着一根火柴，看清那双眼睛属于一个老妪，裹着一件油腻的皮衣。我抓住她的胳膊把她拖了出来，因为她自己走不动——或者不肯走——而那恶臭已熏得我受不了。她是怎样一副模样啊——一皮袋骨头，外面蒙着发黑起皱的羊皮纸。她周身唯一白的东西是那头绒发；除了眼睛和嗓音，她浑身差不多已经死了。她当我是来捉她的魔鬼，所以才那样嚎。后来我把她弄到车边，给她灌了一小盅开普烈酒（Cape smoke），等肉汤好了，又给她灌下约一品脱——用我前一天打的蓝牛羚的肉熬的——这之后她精神大振。她会说祖鲁语——原来她是从前恰卡（T’Chaka）年代从祖鲁兰逃出来的——她告诉我，我看见的那些人全死于热病。他们一死，寨里旁人便赶了牲口各自散去，把老弱无依的可怜老妪撂下，任她饿死病亡，随天由命。我找到她时，她已坐在尸首中间三天了。我把她带到下一座村寨，给寨主一条毯子托他照看她，许诺回来时见她安好，再给一条。我记得他大为惊讶，说我竟为这么个不值钱的老东西破费两条毯子。『干吗不把她扔在灌木丛里？』他问。你瞧，那些人把适者生存的道理贯彻到了极处。
 
@@ -584,7 +584,7 @@ Thus adjured, he filled his pipe from a jar of coarse-cut Boer tobacco that was 
 ===Chinese===
 「我们很快到了峡谷，它约三百码长，树木稀疏，好戏这就开场了。每丛灌木后面都可能卧着一头狮子——四头狮子肯定就在什么地方；微妙的问题是：在哪儿。我窥探、拨弄、朝四面八方张望，心都提到了嗓子眼，终于得了报偿：瞥见一团黄色的东西在一丛灌木后面移动。同一时刻，我对面另一丛灌木里窜出一只幼崽，撒腿往烧过的水盘那边跑。我霍地转身，信手一枪，把它打得倒栽了几个跟头，脊骨在离尾根两英寸处打断，它瘫在那儿动弹不得，只剩眼睛还在瞪。后来汤姆用长矛结果了它。我打开枪膛，急忙去抠旧弹壳——从后来的情形看，那弹壳准是炸裂了，一部分碎壳粘在了枪管上。总之，新子弹怎么也塞不进去，只进得一半；而且——你们信不信？——偏偏就在这个节骨眼上，那母狮露面了，无疑是被幼崽的惨叫引来的。她就站在离我二十步上下之处，甩着尾巴，那副凶相，凶到人所能够想象的极限。我慢慢地向后退，一面竭力往里塞新弹壳；我退一步，她就小跑着进一段，每跑一段便伏低一次。危险迫在眉睫，弹壳偏生塞不进。那一刻我竟古怪地想起了造这弹壳的厂家——名字我就不点了——只热切地盼望：狮子若是拿住了我，天谴也务必要降到他头上。塞不进，我便想拔出来。也拔不出来；枪合不上膛，另一根枪管便用不成，我等于没有枪。
 
-「我一面倒退，一面死盯住那母狮；她正贴着肚皮无声无息地匍匐逼来，尾巴甩着，眼睛也盯住我；从那眼睛里我看出来，再有几秒钟她就要到了。我把手段和掌根往弹壳的铜底缘上猛砸，砸得血直往外涌——瞧，疤到今天还在呢！」」
+「我一面倒退，一面死盯住那母狮；她正贴着肚皮无声无息地匍匐逼来，尾巴甩着，眼睛也盯住我；从那眼睛里我看出来，再有几秒钟她就要到了。我把手腕和掌根往弹壳的铜底缘上猛砸，砸得血直往外涌——瞧，疤到今天还在呢！」
 
 ===Original===
 Here Quatermain held up his right hand to the light and showed us four or five white cicatrices just where the wrist is set into the hand.
@@ -702,7 +702,7 @@ But while he was in England for those three years or so between his return from 
 “He smiled; to my excited nerves it seemed that he smiled ominously, as he answered me in a peculiar Yankee drawl: ‘I guess, stranger, as I ain’t the one to make a man quarrel with his food, more especial when there ain’t no more going of the rounds; and as for that there claim, well, she’s been a good nigger to me; but between you and me, stranger, speaking man to man, now that there ain’t any filthy lucre between us to obscure the features of the truth, I guess she’s about worked out!’
 
 ===Chinese===
-「呃，有几个月，我就在我那矿地上耐心地挖呀挖，挖到后来，一看见镐头或淘金槽就生厌。一天里总有百来次，我懊悔自己太蠢，把八百英镑——差不多是我当时的全部身家——投进这挖金子的营生。可是同我之前那些比我体面的人一样，我叫金虫子咬了一口，如今只好自食其果。我买下了一块别人已经发了财的矿地——少说挣了五六千英镑——我以为买得极便宜；也就是说，我当场付了他五百英镑。那是我花了整整一个苦年头的工夫、在赞比西河对岸猎象挣来的全部所得。眼看我那位交了好运的朋友——他是个美国佬——以一副发了财的大老爷气派，把一卷标准银行的钞票拢起来，塞进马裤口袋，我不由得深深地、颇有预感地叹了口气。『嗯，』我对他说——对这位快活的卖主——『了不得的产业啊，我只盼我的运气有你的一半好。』
+「呃，有几个月，我就在我那矿地上耐心地挖呀挖，挖到后来，一看见镐头或淘金槽就生厌。一天里总有百来次，我懊悔自己太蠢，把八百英镑——差不多是我当时的全部身家——投进这挖金子的营生。可是同我之前那些比我体面的人一样，我叫金虫子咬了一口，如今只好自食其果。我买下了一块别人已经发了财的矿地——少说挣了五六千英镑——我以为买得极便宜；也就是说，我当场付了他五百英镑。那是我花了整整一个苦年头的工夫、在赞比西河对岸猎象挣来的全部所得。眼看我那位交了好运的朋友——他是个美国佬——以一副发了财的大老爷气派，把一卷标准银行的钞票拢起来，塞进马裤口袋，我不由得深深地、颇有预感地叹了口气。『嗯，』我对他说——对这位快活的卖主——『了不得的产业啊，我只盼我的运气同你一样好。』
 
 「他微微一笑；在我烦躁的神经看来，那一笑颇不吉利。他用一种独特的美国腔懒洋洋地答我道：『我看哪，外乡人，俺不是那种叫人跟自己的饭食怄气的主儿，尤其是四下里再没别的进项的时候；至于那块矿地嘛，唉，她给俺当了好使的黑奴；可是你知我知，外乡人，男人跟男人说话，如今咱俩中间再没有那些脏钱挡着真相的脸面，俺看她呀，差不多采空啦！』
 
@@ -730,7 +730,7 @@ But while he was in England for those three years or so between his return from 
 ===Chinese===
 「于是我便带着我儿子哈里和六个卡菲尔人（Kaffirs），上那块老矿地干了起来——既然我几乎把全部身家都砸在了里面，这起码是该做的事。我们干得，老天，可真叫卖力——起早贪黑地猛干——可金子连一星也没见着；没有，连一块够做领针的天然金块都没见着。那位美国先生早把金子搜罗了个干净，只留给我们一些扫下来的残渣。
 
-「这样熬了三个月，到最后，那点小本钱的残余，也差不多全付了卡菲尔人和我们自己的工钱与伙食。我告诉你们，布尔人的玉米粉有时一袋贵到四英镑，你们就明白，我们的银行账户是撑不了多久的。
+「这样熬了三个月，到最后，那点小本钱的残余，也差不多全付了卡菲尔人和我们自己的工钱与伙食。我告诉你们，布尔粗面粉有时一袋贵到四英镑，你们就明白，我们的银行账户是撑不了多久的。
 
 「危机终于来了。一个星期六的夜里，我照例给工人们发了工钱，又花六十先令买了一莫伊德（muid，约三蒲式耳）玉米面让他们填肚子，然后我同儿子哈里一起，坐到我们在山坡上挖出的那个大坑的边上——那坑我们恨恨地挖苦它，取名『黄金国』（Eldorado）。我们就这样坐在月光里，两只脚悬在矿坑边缘上，愁闷得没个底。过了一会儿，我掏出钱袋，把里面的东西倒进手心。一枚半镑金币，两枚弗罗林，九便士银币，没有铜板——铜板在南非实际上是不流通的，这也是那边物价奇贵的原因之一——总共不多不少，十四先令九便士。
 
@@ -796,7 +796,7 @@ But while he was in England for those three years or so between his return from 
 
 他递了过来，我把那块褐色的石头搁在膝上，在它表面刮了几下。老天爷，是软的！
 
-再过一秒钟，谜底就揭开了：我们找到一大块纯金的天然金块，足有四磅多重。『是金子，孩子，』我说，『是金子，不叫我荷兰人！』
+再过一秒钟，谜底就揭开了：我们找到一大块纯金的天然金块，足有四磅多重。『是金子，孩子，』我说，『是金子，若不是我就是荷兰人！』
 
 哈里眼珠子都快瞪出来了，死死盯着我在这块未经亵渎的金属上划出的那道闪亮的黄痕，随即爆发出一声接一声的欢呼，那声音掠过寂静的矿地，活像有人被害时的凄厉叫喊。
 
@@ -890,7 +890,7 @@ But while he was in England for those three years or so between his return from 
 “Our bath was a little nook where the eddy of the stream had washed away a mass of soil, and on the edge of it there grew a most beautiful old mimosa thorn. Beneath the thorn was a large smooth slab of granite fringed all round with maidenhair and other ferns, that sloped gently down to a pool of the clearest sparkling water, which lay in a bowl of granite about ten feet wide by five feet deep in the centre. Here to this slab we went every morning to bathe, and that delightful bath is among the most pleasant of my hunting reminiscences, as it is also, for reasons which will presently appear, among the most painful.
 
 ===Chinese===
-「自从我丢了半镑金币、却在寻找它的当口捡到一千二百五十英镑的那一夜起，半个多星期又过去了。眼前铺展开的已不再是那个可憎的窟窿——说到底，『黄金国』这名字于它倒也算不得冤枉——而是一番迥然不同的景致，披着月光的银袍。我们扎了营——我、哈里、两个卡菲尔人、一辆苏格兰式轻便马车、六头牛——在一道灌木覆盖的土地大浪般隆起的坡面上。不过就在我们扎营的地方，灌木很稀疏，只一丛一丛地生长，间或立着几株孤零零的平顶金合欢树。右边有一道小溪，在山坡的胸怀里给自己割出一道深深的河床，在两岸之间淙淙流淌，岸上铁线蕨、野生芦笋和许多美丽的草类铺成一派青翠。这里的基岩是红色花岗岩，溪水经过几百年耐心的冲刷，把沿途几张巨大的石板淘出一个个大槽大盏，我们就拿它们当浴池。任何一位拥有斑岩或雪花石膏浴池的罗马贵妇，也找不到比这更妙的沐浴之所——它就在我们那道防兽围篱（skerm，用金合欢荆棘拖拢搭成的粗栅栏，围住马车以防狮子袭击）五十码之内。这一带确实有几头这样的畜生出没，我是从它们的足迹上知道的，虽然我们既没听见、也没见过它们。
+「自从我丢了半镑金币、却在寻找它的当口捡到一千二百五十英镑的那一夜起，两周多又过去了。眼前铺展开的已不再是那个可憎的窟窿——说到底，『黄金国』这名字于它倒也算不得冤枉——而是一番迥然不同的景致，披着月光的银袍。我们扎了营——我、哈里、两个卡菲尔人、一辆苏格兰式轻便马车、六头牛——在一道灌木覆盖的土地大浪般隆起的坡面上。不过就在我们扎营的地方，灌木很稀疏，只一丛一丛地生长，间或立着几株孤零零的平顶金合欢树。右边有一道小溪，在山坡的胸怀里给自己割出一道深深的河床，在两岸之间淙淙流淌，岸上铁线蕨、野生芦笋和许多美丽的草类铺成一派青翠。这里的基岩是红色花岗岩，溪水经过几百年耐心的冲刷，把沿途几张巨大的石板淘出一个个大槽大盏，我们就拿它们当浴池。任何一位拥有斑岩或雪花石膏浴池的罗马贵妇，也找不到比这更妙的沐浴之所——它就在我们那道防兽围篱（skerm，用金合欢荆棘拖拢搭成的粗栅栏，围住马车以防狮子袭击）五十码之内。这一带确实有几头这样的畜生出没，我是从它们的足迹上知道的，虽然我们既没听见、也没见过它们。
 
 「我们的浴场是一处小小的角落，溪水的回湾在那里冲走了一大块泥土，边上长着一株极美的老金合欢荆棘。荆棘底下是一大块光滑的花岗岩石板，四周围镶着铁线蕨和各种蕨草，缓缓斜向一泓最清澈闪亮的水潭；水潭卧在一只花岗岩的碗底，中央约有十英尺宽、五英尺深。每天早晨，我们就到这张石板上来洗澡。那次美妙的沐浴，在我打猎的回忆里属于最愉快的一类——由于诸位马上就会明白的原因，它也属于最惨痛的一类。
 
@@ -1008,7 +1008,7 @@ But while he was in England for those three years or so between his return from 
 “I heard the unfortunate lad shriek, and then almost instantly I saw his legs thrown into the air. The lioness had seized him by the neck, and with a sudden jerk thrown his body over her back so that his legs hung down upon the further side.3 Then, without the slightest hesitation, and apparently without any difficulty, she cleared the skerm face at a single bound, and bearing poor Jim-Jim with her vanished into the darkness beyond, in the direction of the bathing-place that I have already described. We jumped up perfectly mad with horror and fear, and rushed wildly after her, firing shots at haphazard on the chance that she would be frightened by them into dropping her prey, but nothing could we see, and nothing could we hear. The lioness had vanished into the darkness, taking Jim-Jim with her, and to attempt to follow her till daylight was madness. We should only expose ourselves to the risk of a like fate.
 
 ===Chinese===
-『狮子！狮子！』法老大喊。喊声未落，它——或者该说她，因为那是一头瘦骨嶙峋的大母狮，多半饿得半疯了——已不偏不倚落进围篱正中，立在烟腾腾的黑暗里，甩着尾巴大吼。我抓起步枪朝她开了一枪，可是又慌又乱、心惊肉跳，加上光线路暗不明，我打偏了，还差点打中法老。不过枪口的火光把整个场面照得纤毫毕现，那可真是一幅狂乱的图景——沸腾的牛群绕着马车绞成一团，绞得牛头看上去像从屁股上长出来似的，牛角仿佛从背上戳出来；冒烟的火堆，烟心里一点火苗；吉姆-吉姆在近景处，是牛群狂冲时把他甩在那里的，直挺挺躺着，吓呆了；而画面的正中央，是那头瘦大的母狮，瞪着一双饥饿的黄眼睛四下扫视，吼着、呜咽着，一边打定下一步的主意。
+『狮子！狮子！』法老大喊。喊声未落，它——或者该说她，因为那是一头瘦骨嶙峋的大母狮，多半饿得半疯了——已不偏不倚落进围篱正中，立在烟腾腾的黑暗里，甩着尾巴大吼。我抓起步枪朝她开了一枪，可是又慌又乱、心惊肉跳，加上光线昏暗不明，我打偏了，还差点打中法老。不过枪口的火光把整个场面照得纤毫毕现，那可真是一幅狂乱的图景——沸腾的牛群绕着马车绞成一团，绞得牛头看上去像从屁股上长出来似的，牛角仿佛从背上戳出来；冒烟的火堆，烟心里一点火苗；吉姆-吉姆在近景处，是牛群狂冲时把他甩在那里的，直挺挺躺着，吓呆了；而画面的正中央，是那头瘦大的母狮，瞪着一双饥饿的黄眼睛四下扫视，吼着、呜咽着，一边打定下一步的主意。
 
 她拿主意倒没费多少工夫，只一闪即逝的那么一瞬；因为不等我再开枪或做出任何动作，她已带着一声穷凶极恶的哼声，猛扑到可怜的吉姆-吉姆身上。
 
@@ -1020,9 +1020,9 @@ But while he was in England for those three years or so between his return from 
 “At length the faint dawn came stealing like a ghost up the long slope of bush, and glinted on the tangled oxen’s horns, and with white and frightened faces we got up and set to the task of disentangling the oxen, till such time as there should be light enough to enable us to follow the trail of the lioness which had gone off with Jim-Jim. And here a fresh trouble awaited us, for when at last with infinite difficulty we had disentangled the great helpless brutes, it was only to find that one of the best of them was very sick. There was no mistake about the way he stood with his legs slightly apart and his head hanging down. He had got the redwater, I was sure of it. Of all the difficulties connected with life and travelling in South Africa those connected with oxen are perhaps the worst. The ox is the most exasperating animal in the world, a negro excepted. He has absolutely no constitution, and never neglects an opportunity of falling sick of some mysterious disease. He will get thin upon the slightest provocation, and from mere maliciousness die of ‘poverty’; whereas it is his chief delight to turn round and refuse to pull whenever he finds himself well in the centre of a river, or the wagon-wheel nicely fast in a mud hole. Drive him a few miles over rough roads and you will find that he is footsore; turn him loose to feed and you will discover that he has run away, or if he has not run away he has of malice aforethought eaten ‘tulip’ and poisoned himself. There is always something with him. The ox is a brute. It was of a piece with his accustomed behaviour for the one in question to break out﻿—on purpose probably﻿—with redwater just when a lion had walked off with his herd. It was exactly what I should have expected, and I was therefore neither disappointed nor surprised.
 
 ===Chinese===
-「于是我们怀着受了惊又沉重的的心，缩回围篱里坐下，等天亮——这时离天亮也就一个多钟头了。在那之前，连去解那团牛也完全是白费劲，我们剩下的只有坐着，琢磨何以偏偏是这个被叼走、那个被留下，再就是抱着万一的指望，盼我们那可怜的仆人或许蒙上天垂怜，从狮口里逃得一命。
+「于是我们怀着受了惊又沉重的心，缩回围篱里坐下，等天亮——这时离天亮也就一个多钟头了。在那之前，连去解那团牛也完全是白费劲，我们剩下的只有坐着，琢磨何以偏偏是这个被叼走、那个被留下，再就是抱着万一的指望，盼我们那可怜的仆人或许蒙上天垂怜，从狮口里逃得一命。
 
-终于，熹微的黎明像幽灵似的，悄悄爬上长长的灌木山坡，在牛角纠缠的乱堆上闪出微光。我们脸色惨白、心有余悸地站起来，动手解牛，等到光亮够用了，好去追那头叼走吉姆-吉姆的母狮的踪迹。可这里又有新的麻烦等着我们：费了九牛二虎之力把那些无依无靠的大畜生解开之后，我们发现其中最好的一头病得不轻。看它四腿微微岔开、脑袋耷拉着的样子，错不了。它得的是红水病，我有十成把握。在南非，凡与生活行旅相关的难处，数牛的难处最磨人。牛是世上最叫人光火的牲口——黑人除外。它压根儿没有一点体质，得个莫名其妙的怪病的机会从来不肯放过。稍一招惹它就掉膘，纯粹出于恶意还能把自己瘦死，得了个『虚痨』；可是每逢自己正好站在河当心、或是车轮稳稳陷进泥坑，它最大的乐事便是拧过头去，说什么也不肯拉了。赶着它走几英里烂路，你就会发现它磨破了蹄；放它去吃草，你会发现它跑了；就算没跑，它也是存心吃了『郁金香』毒草，把自己毒个半死。它身上总有点什么事。牛就是这么个孽障。眼下这一头偏偏在狮子刚把它的伙伴叼走之后——多半是故意的——发起红水病来，正与它一贯的行径一脉相承。这完全在我意料之中，所以我既不失望，也不吃惊。
+终于，熹微的黎明像幽灵似的，悄悄爬上长长的灌木山坡，在牛角纠缠的乱堆上闪出微光。我们脸色惨白、心有余悸地站起来，动手解牛，等到光亮够用了，好去追那头叼走吉姆-吉姆的母狮的踪迹。可这里又有新的麻烦等着我们：费了九牛二虎之力把那些无依无靠的大畜生解开之后，我们发现其中最好的一头病得不轻。看它四腿微微岔开、脑袋耷拉着的样子，错不了。它得的是红水病，我有十成把握。在南非，凡与生活行旅相关的难处，数牛的难处最磨人。牛是世上最叫人光火的牲口——黑人除外。它压根儿没有一点体质，得个莫名其妙的怪病的机会从来不肯放过。稍一招惹它就掉膘，纯粹出于恶意还能把自己瘦死，得了个『虚痨』；可是每逢自己正好站在河当心、或是车轮稳稳陷进泥坑，它最大的乐事便是拧过头去，说什么也不肯拉了。赶着它走几英里烂路，你就会发现它磨破了蹄；放它去吃草，你会发现它跑了；就算没跑，它也是存心吃了『郁金香』毒草，把自己毒个半死。它身上总有点什么事。牛就是这么个孽障。眼下这一头偏偏在狮子刚把它的看牛人叼走之后——多半是故意的——发起红水病来，正与它一贯的行径一脉相承。这完全在我意料之中，所以我既不失望，也不吃惊。
 
 ===Original===
 “Well, it was no use crying as I should almost have liked to do, because if this ox had redwater it was probable that the rest of them had it too, although they had been sold to me as ‘salted,’ that is, proof against such diseases as redwater and lungsick. One gets hardened to this sort of thing in South Africa in course of time, for I suppose in no other country in the world is the waste of animal life so great.
@@ -1144,7 +1144,7 @@ But while he was in England for those three years or so between his return from 
 
 『老天爷！』我说，『怎么，你打中它了！它死了。』
 
-哈里什么也没说，只是脸色发白，这也难怪；这样一记神乎其技——不如说骇人听闻、鬼使神差的歪打正着——我有生以来从未亲眼见过。一个成年人，更别说一个孩子，这样的枪打上一千发也未必碰得着目标；别忘了，那目标在足足五百步开外的乱石间腾跃纵跳；而这小子——信手一记速射，全凭本能拿捏提前量和弹道高，因为他的表尺根本没竖——竟把那头公羚打得直挺挺死透了。好吧，我没再说什么，这场合庄重得不宜多话，只领着路朝扭角羚倒下的地方走去。它躺在那里，美丽而全然寂静；它的颈上高处、约在脖颈中段，有一个利落的圆洞。子弹截断了脊髓，穿过颈椎，从另一侧飞走了。
+哈里什么也没说，只是脸色发白，这也难怪；这样一记神乎其技——不如说骇人听闻、鬼使神差的歪打正着——我有生以来从未亲眼见过。一个成年人，更别说一个孩子，这样的枪打上一千发也未必碰得着目标；别忘了，那目标在足足五百码开外的乱石间腾跃纵跳；而这小子——信手一记速射，全凭本能拿捏提前量和弹道高，因为他的表尺根本没竖——竟把那头公羚打得直挺挺死透了。好吧，我没再说什么，这场合庄重得不宜多话，只领着路朝扭角羚倒下的地方走去。它躺在那里，美丽而全然寂静；它的颈上高处、约在脖颈中段，有一个利落的圆洞。子弹截断了脊髓，穿过颈椎，从另一侧飞走了。
 
 等我们从公羚身上割下扛得动的最好的肉，又在那对螺旋形犄角上系了一块红手帕和几束草——顺便说一句，那对角差不多有五英尺长——指望这样能挡开豺狗和秃鹫（aasvögels），终于回到营地时，天已经擦黑了。法老正为我们迟迟不归而着急，一见我们便奉上一条可喜的讯息：又有一头牛病了。可就连这条可怕的讯息也浇不灭哈里的兴头；实情是——说来难以置信，我千真万确地相信——他心底里把扭角羚之死记在了自己枪法的功劳簿上。这孩子枪法固然不算坏，但这当然荒唐，我也直截了当地这么对他说了。
 
@@ -1172,7 +1172,7 @@ But while he was in England for those three years or so between his return from 
 
 我叫醒哈里，他立刻问：『她在哪儿？她在哪儿？』一面端着枪四下乱指，那架势对我和牛群的威胁，比对哪头可能的母狮都大。
 
-『肃静！』我狠狠地低声道。话音未落，随着一声低沉狰狞的吼，一道黄光窜出那丛灌木，掠过病牛，进了对面相应的那一丛。那可怜的病畜呻吟了一声似的，踉跄着转了半圈，随即哆嗦起来。此刻月色极亮，我看得分明；眼看这不幸的牲口无疑正受着怎样的煎熬，我为自己把它拋出去遭这份罪，觉得自己真是个畜生。那正是母狮。她窜得飞快，我们连她的动作都辨不清，更别说开枪了。说真的，夜里除非目标极近又站得纹丝不动，开枪是全然无用的；即便那样，光线欺人，准星难辨，再好的枪手也是打空的多、打中的少。
+『肃静！』我狠狠地低声道。话音未落，随着一声低沉狰狞的吼，一道黄光窜出那丛灌木，掠过病牛，进了对面相应的那一丛。那可怜的病畜呻吟了一声似的，踉跄着转了半圈，随即哆嗦起来。此刻月色极亮，我看得分明；眼看这不幸的牲口无疑正受着怎样的煎熬，我为自己把它抛出去遭这份罪，觉得自己真是个畜生。那正是母狮。她窜得飞快，我们连她的动作都辨不清，更别说开枪了。说真的，夜里除非目标极近又站得纹丝不动，开枪是全然无用的；即便那样，光线欺人，准星难辨，再好的枪手也是打空的多、打中的少。
 
 ===Original===
 “ ‘She will be back again presently,’ I said; ‘look out, but for Heaven’s sake don’t fire unless I tell you to.’
@@ -1256,7 +1256,7 @@ But while he was in England for those three years or so between his return from 
 
 『是不错，』我说，『可别开枪；它们兴许一齐朝我们来。』
 
-哈里没吭声。到底是因为少年人天生的莽撞，还是兴奋得昏了头，还是纯粹的浑胆子加淘气，我实在说不上来——我后来也从他嘴里问出个满意的解释；但事实摆在那里：他一声不响、一个招呼也不打，全然不理会我的告诫，端起他那支韦斯特利·理查兹，朝黑鬃狮开了一枪，而且居然打中了它的胁腹，伤得不重。
+哈里没吭声。到底是因为少年人天生的莽撞，还是兴奋得昏了头，还是纯粹的浑胆子加淘气，我实在说不上来——我也始终没能从他嘴里问出个满意的解释；但事实摆在那里：他一声不响、一个招呼也不打，全然不理会我的告诫，端起他那支韦斯特利·理查兹，朝黑鬃狮开了一枪，而且居然打中了它的胁腹，伤得不重。
 
 下一秒钟，那受伤的狮子发出一声骇人的吼。它四下里怒目而视，痛吼不已——这一下可扎得不轻；随即，不等我拿定主意，那黑鬃巨兽——它显然不明白这痛是从何而来——便直扑它同伴的喉咙，显然是把自己遭的殃记在了同伴账上。另一头狮子遭此无缘无故的突袭，那副惊愕相看上去真叫稀奇。它怒吼一声翻滚在地，黑鬃恶魔扑到它身上，开始撕咬。这下黄鬃狮总算醒了神，我必须说，它应对得干脆利落。它也不知怎么竟挣起了身，一边发出怕人的吼叫和狞声，一边同那强大的敌手扭作一团。
 
@@ -1304,16 +1304,15 @@ But while he was in England for those three years or so between his return from 
 “Well, that is the story of the death of poor Jim-Jim and how we avenged it. It is rather interesting in its way, because of the fight between the two lions, of which I never saw the like in all my experience, and I know something of lions and their manners.”
 
 ===Chinese===
-「话音未落，我听见一声吼，霍然回身，只见那母狮正从一丛灌木的正中央钻出来——她原蜷在那里——位置就在法老身后。她用后腿人立而起；起身的当口，我看见她一只前爪在近肩处断了，软软地垂着。她直起身，高高压过法老的头顶，同时举起那只完好的爪子，就要把他打翻在地。就在这时——不等我转过枪口、不等我做任何动作去拦那迫在眉睫的灾祸——那祖鲁人干了一件又勇又妙的事。他意识到大难临头，纵身向旁一跃，抡起沉重的斧头绕过头顶，正正劈在母狮的脊背上，斩断脊椎，叫她当场毙命。眼看她整个人瘫作一堆，像一只空口袋，真是奇观。
+「话音未落，我听见一声吼，霍然回身，只见那母狮正从一丛灌木的正中央钻出来——她原蜷在那里——位置就在法老身后。她用后腿人立而起；起身的当口，我看见她一只前爪在近肩处断了，软软地垂着。她直起身，高高压过法老的头顶，同时举起那只完好的爪子，就要把他打翻在地。就在这时——不等我转过枪口、不等我做任何动作去拦那迫在眉睫的灾祸——那祖鲁人干了一件又勇又妙的事。他意识到大难临头，纵身向旁一跃，抡起沉重的斧头绕过头顶，正正劈在母狮的脊背上，斩断脊椎，叫她当场毙命。眼看她整个身躯瘫作一堆，像一只空口袋，真是奇观。
 
 『我的天，法老！』我说，『干得漂亮，就差那么一丁点。』
 
 『是啊，』他笑着答道，『这一斧头不赖，因库斯。吉姆-吉姆这下能睡安稳了。』
+
 「随后我们唤哈里过来，一同查验那头母狮。从她磨损的牙齿判断，她已年老，个头也不算大，却生得敦实；她中枪之后尚能撑到这时，生命力必是非凡——因为除了肩骨已断，我的大威力步枪子弹还在她腹中炸开了一个大洞，拳头都塞得进去。
 
 「好了，这就是可怜的吉姆-吉姆之死，以及我们如何为他报仇的始末。这故事自有其引人入胜之处，全因那两头狮子的一场恶斗——我一生阅历再未见过那样的场面，而狮子和它们的脾性，我也算略知一二。」
-
----
 
 ===Original===
 “And how did you get back to Pilgrims’ Rest?” I asked Hunter Quatermain when he had finished his yarn.
@@ -1403,7 +1402,7 @@ He brooded awhile, for, as I knew, this was a sore subject with him, one on whic
 
 『可是或迟或早，他总要伤我的。』王子走后，马盖帕说。『乌塞奇瓦约（U’Cetewayo）记性好得很，像落日里树投下的影子那么长。再者，他自己也知道得一清二楚：我是跑了，马库马赞，可那是等到一切已了、站着再无半点用处的时候。你记得，我们吃掉了塞奇瓦约的第一个团之后，第二个团又朝我们冲来，我们也把它吃了。就在那一仗里，我头上挨了一记克里短棒（kerry）。它正打在我刚戴上的成年发环上——我想我是那支老兵团里最年轻的战士。发环救了我；可有一阵我失了神，躺得像个死人。等我神志回来，仗已打完，塞奇瓦约的人正搜寻我们的伤者，好补上一刀。不多时他们发现了我，看见我身上没有伤。
 
-『「这儿有一个装死的，臭得像只臭猫。」一个大个子说着，举起了长矛。
+『「这儿有一个像臭猫似的装死的家伙。」一个大个子说着，举起了长矛。
 
 『于是我纵身而起，拔腿就跑——我新婚不久，还想活。他一矛刺来，我从矛上跳了过去；他们掷来的矛也都落了空。随后他们开始追捕我；可是马库马赞啊，我人称『雄鹿』，因为论脚程，祖鲁兰没有一个人快得过我——我把他们统统甩在了身后，安然脱身。』
 
@@ -1447,7 +1446,7 @@ He brooded awhile, for, as I knew, this was a sore subject with him, one on whic
 
 他是个瘦高个子，年纪说不清，约在六十与七十之间，眉目清秀，一撮灰须，眼神慈和，手足都生得极好，那双手指头不停地抽动，指头长得出奇。
 
-『致敬，马库马赞，』他说，『看来你不记得我了。那么，想想图盖拉之战，想想图尔瓦纳团的最后一搏，再想想在咱们已故父王寨中的那一席话』——他指的是潘达王——『想想如今坐在他位子上的那人』——他说的是塞奇瓦约——『如何告诉你，若随他做主，他定要寻一条皮索，正好套上某一个人的脖颈。』
+『致敬，马库马赞，』他说，『看来你不记得我了。那么，想想图盖拉河之战，想想图尔瓦纳团的最后一搏，再想想在咱们已故父王寨中的那一席话』——他指的是潘达王——『想想如今坐在他位子上的那人』——他说的是塞奇瓦约——『如何告诉你，若随他做主，他定要寻一条皮索，正好套上某一个人的脖颈。』
 
 『啊！』我说，『这会儿我认出你了，你是雄鹿马盖帕。这么说，快腿人还没有被追上。』
 
@@ -1529,7 +1528,7 @@ He brooded awhile, for, as I knew, this was a sore subject with him, one on whic
 
 『哦！你既这么想，』我笑道，『那还不如原地待着。』
 
-『再者，马库马赞，我寨里那些妇人的丈夫都被征去入伍了，她们的丈夫若发现妻子投了英国人，她们就没命了。还有，王已经把我们的牛差不多全收走了，说是「替我们保管」。他怕我们这些边境祖鲁人会投奔纳塔尔的族人，所以才把我们的牛「保管」起来。』
+『再者，马库马赞，我寨里那些妇人的丈夫都被征去入伍了，若是妻子逃去投了英国人，他们就没命了。还有，王已经把我们的牛差不多全收走了，说是「替我们保管」。他怕我们这些边境祖鲁人会投奔纳塔尔的族人，所以才把我们的牛「保管」起来。』
 
 『命总比牛要紧，马盖帕。至少你自己可以过来。』
 
@@ -1559,7 +1558,7 @@ He brooded awhile, for, as I knew, this was a sore subject with him, one on whic
 “Near the drift we parted, and I returned to our provisional camp and wrote a beautiful report of all that I had learned, of which report, I may add, no one took the slightest notice.
 
 ===Chinese===
-『你问的可是机密，』老家伙说着，朝渐浓的暮色里四下窥望。『不过，「以一矛换一矛，以一盾换一盾」，我们的俗话是这么说的。我没有说过谎。王确实要打，不是他想打，是各兵团赌咒说他们要把长矛洗一洗——自图盖拉那一仗、你我各扮了一个角色的那一仗之后，他们再没见过血；他若不许，好吧，他那一族里又不是没有别人！他打起来还会是这样打。』于是他给了我一些极有用的情报——所谓有用，是指倘若当权的诸位肯屈尊理会我呈上去的只言片语的话。
+『你问的可是机密，』老家伙说着，朝渐浓的暮色里四下窥望。『不过，「以一矛换一矛，以一盾换一盾」，我们的俗话是这么说的。我没有说过谎。王确实要打，不是他想打，是各兵团赌咒说他们要把长矛洗一洗——自图盖拉河那一仗、你我各扮了一个角色的那一仗之后，他们再没见过血；他若不许，好吧，他那一族里又不是没有别人！他打起来还会是这样打。』于是他给了我一些极有用的情报——所谓有用，是指倘若当权的诸位肯屈尊理会我呈上去的只言片语的话。
 
 他话音刚落，我仿佛听见身后那丛浓绿的灌木里有个响动。那声音像一个人竭力憋住咳嗽时的动静，叫我心惊。因为若是我们的话叫奸细听了去，马盖帕便等于死了，而我也是越早过河越好。
 
@@ -1595,7 +1594,7 @@ He brooded awhile, for, as I knew, this was a sore subject with him, one on whic
 ===Chinese===
 「我想，那是在我约定于渡口接吉塔和小男孩的那个日子的前一天早晨，天刚破晓，我下河去洗个澡。洗完，我爬上一块平坦的岩石穿衣，望着遮住水面的美丽的珍珠色雾浪，品味着——我几乎要说倾听着——那伟大的寂静；因为还没有一个活物走动。
 
-啊！我若知道这片至静的胜景里，不久便注定要响起那些骇人的声与景，那有多好！说真的，就在那一刻，事情便露了一点预兆或先声：突然间，彻骨的寂静里迸出一个女人令人毛骨悚然的哀号。跟着又是几声哀号与呼喊，远而分明。然后寂静重新落下。
+啊！倘若我那时便知道这片至静的胜景里，不久便注定要上演那些骇人的景象与声响！说真的，就在那一刻，事情便露了一点预兆或先声：突然间，彻骨的寂静里迸出一个女人令人毛骨悚然的哀号。跟着又是几声哀号与呼喊，远而分明。然后寂静重新落下。
 
 这时我心里想，那声响很可能出自老马盖帕的村寨；所幸雾里传声，最会骗人。
 

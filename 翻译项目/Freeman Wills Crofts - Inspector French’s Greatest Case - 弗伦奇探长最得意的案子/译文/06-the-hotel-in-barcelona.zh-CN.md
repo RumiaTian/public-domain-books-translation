@@ -286,9 +286,9 @@ He took an envelope from his pocketbook and passed it across. It contained a not
 他从皮夹里取出一个信封，递了过去。里面的便函，同斯霍夫斯先生收到的那封伪造信几乎一模一样：打字打在商行较廉价的便笺纸上，用的是同一副铅字、同色的色带。拿放大镜一验，字母 *n* 和 *g* 上有同样的缺陷；签名显然出自伪造；纸背也有下笔过重压出的印痕。两封信显然出自同一人之手，而且都是在哈顿花园那台打字机上打的。便函写道：
 
 > 「亲爱的范德肯普——继我致斯霍夫斯先生的便函，关于你本月 26 日（星期三）上午来访一事：我要同你面谈的事务，已比我当初所想的更为紧急，因此不得不请你把会面的钟点提前，并在会面之后立即离开伦敦前往巴黎——不是斯德哥尔摩（Stockholm）。我将于本月 25 日（星期二）晚饭后回到办公处，请你于当晚 8:30 前来，届时我当面向你交代任务。这样你还能赶上当晚 9:30 经南安普敦和勒阿弗尔（Havre）开往巴黎的火车。
-> 「此事非同寻常地机密，务请你对行程的改变守口如瓶，则感激不尽。
-> 「你的忠实的
-> 「R. A. Duke」
+> 此事非同寻常地机密，务请你对行程的改变守口如瓶，则感激不尽。
+> 你的忠实的
+> R·A·杜克（R. A. Duke）」
 
 ===Original===
 Inspector French was keenly interested, but he recognised with exasperation how inconclusive the letter was as evidence. Either it had been sent to Vanderkemp as he stated, in which case he might be innocent, or the man had written it himself, in which case he certainly was guilty. It was true that in this instance an envelope was forthcoming which bore a London EC postmark and the correct date, but here again there was no proof that this was really the covering in which the letter had come. These points passed through the Inspector’s mind, but he banished them as matters to be thought out later, and turned once more to his companion.
@@ -298,7 +298,7 @@ Inspector French was keenly interested, but he recognised with exasperation how 
 “I carried out the instructions in the letter,” Vanderkemp resumed. “The change of hours necessitated my leaving Amsterdam by the night train on the 24th, and I spent the following day at my hotel in London, and in doing a matinee. At 8:30, with my luggage, I reached Hatton Garden. I found the outer office was in darkness, but a light shone out of the doorway of the inner office. Mr. Gething was there alone. He told me to come in and shut the door, and I did so, and sat down in the clients’ armchair. Mr. Gething was seated at Mr. Duke’s desk, which was open.”
 
 ===Chinese===
-弗伦奇探长大感兴趣，可他也恼火地意识到，这封信作为证据，丝毫得不出结论。要么它确如范德肯普所言是寄给他的——那么他可能有清白之身；要么便是此人亲手伪造——那么他必定有罪。不错，这一回倒附了信封，盖着伦敦 EC 区的邮戳，日期也对，可这同样证明不了，信当真是装在这只信封里寄来的。这些念头在探长脑子里过了一遍，但他把它们按下不表，留待日后细想，重新转向同伴。
+弗伦奇探长大感兴趣，可他也恼火地意识到，这封信作为证据，丝毫得不出结论。要么它确如范德肯普所言是寄给他的——那么他可能有清白之身；要么便是此人亲手伪造——那么他必定有罪。不错，这一回倒附了信封，盖着伦敦东中区（EC）的邮戳，日期也对，可这同样证明不了，信当真是装在这只信封里寄来的。这些念头在探长脑子里过了一遍，但他把它们按下不表，留待日后细想，重新转向同伴。
 
 「这封信我要留下了，你不介意吧。」他说。「请继续讲。」
 

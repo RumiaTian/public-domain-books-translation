@@ -19,9 +19,6 @@ Roxhythe smiled.
 罗克斯海斯微微一笑。
 
 “陛下极得意这座园子。您瞧，他仿的正是荷兰式样。”
-
----
-
 ===Original===
 
 “It is very beautiful,” said William. “I am glad that you brought me here.”
@@ -40,10 +37,7 @@ Roxhythe smiled.
 
 “我乐意。”威廉头一回含着几分友意望向罗克斯海斯。
 
-“先生，您把我的趣味猜得一点不差！”
-
----
-
+“殿下，您把我的趣味猜得一点不差！”
 ===Original===
 
 “Why, I am satisfied then!” My lord led the Prince along the neat walk.
@@ -63,9 +57,6 @@ Roxhythe knew his man.
 “您带我来此，自然别有所图。我想想……猜得出来么？”
 
 罗克斯海斯深知这个人。
-
----
-
 ===Original===
 
 “I am quite sure you can, Sir. I pave the way for Danby.”
@@ -78,16 +69,13 @@ A smile flickered across William’s thin lips.
 
 ===Chinese===
 
-“先生，您准猜得着。我在替丹比（Danby）铺路。”
+“殿下，您准猜得着。我在替丹比（Danby）铺路。”
 
 威廉薄薄的唇际掠过一丝笑影。
 
 “这路还须铺么？”
 
 “他们似乎以为须得铺。再说丹比这个人太拙于圆通。”
-
----
-
 ===Original===
 
 “Tact﻿ ﻿… I am to be approached cautiously?”
@@ -107,9 +95,6 @@ They had come to an arbour. A stone seat presented itself to William’s notice.
 “殿下，咱们先前打过交道。我对您估价太高，不屑涂油滑舌。有一回涂了，便被您杀得片甲不留，步骑俱溃。”
 
 “这回带的口信不一样了，我猜。讲吧。”
-
----
-
 ===Original===
 
 “As Your Highness knows, I am to request you to marry the Lady Mary.”
@@ -126,12 +111,9 @@ The hazel eyes rested on his face.
 
 威廉点了点头。两眼定定望着远处一只孔雀。
 
-“无须赘言，这门联姻往后于您大为有利，先生。”
+“无须赘言，这门联姻往后于您大为有利，殿下。”
 
 那双淡褐色的眼睛落到他脸上。
-
----
-
 ===Original===
 
 “Will prove﻿ ﻿… ?”
@@ -146,14 +128,11 @@ The hazel eyes rested on his face.
 
 “往后定然……？”
 
-“有何不可，先生？”
+“有何不可，殿下？”
 
 “您太想当然了，米洛。”
 
 “不。殿下承认过，我不曾开口您便知道我的差使。想来您来英格兰之前就知道了。而您来了。”
-
----
-
 ===Original===
 
 “I see. There is really nothing to be said, is there?”
@@ -173,9 +152,6 @@ William continued to watch the peacock.
 威廉继续望着那只孔雀。
 
 “告诉我一件事，米洛。那位小姐信的哪一门教？”
-
----
-
 ===Original===
 
 “Of your own, Sir.”
@@ -188,16 +164,13 @@ William said nothing. The peacock strutted behind the tree.
 
 ===Chinese===
 
-“信您信的那一门，先生。”
+“信您信的那一门，殿下。”
 
 “哦？这是实话？”
 
 “我何苦要骗您？骗了也无用。”
 
 威廉没有作声。孔雀神气活现地踱到树后去了。
-
----
-
 ===Original===
 
 “What does King Charles want of me?” asked William at length.
@@ -212,14 +185,11 @@ William said nothing. The peacock strutted behind the tree.
 
 “查理王想要我怎样？”威廉终于问道。
 
-“除这桩盟好别无所图，先生。”
+“除这桩盟好别无所图，殿下。”
 
 “没有密约？没有条约？”
 
 “凡殿下不愿要的，一概没有。”
-
----
-
 ===Original===
 
 “Always the smooth answer. There are no conditions attached to the marriage?”
@@ -234,14 +204,11 @@ William said nothing. The peacock strutted behind the tree.
 
 “答话永远这样圆滑。这门亲事没有附带条件？”
 
-“没有，先生。”
+“没有，殿下。”
 
 “那么他是盼着我自觉欠了他的情。可我对这桩亲事并不怎么热衷。”
 
-“查理王以为此举于势为宜，先生。路易未免骄横得过火了。”
-
----
-
+“查理王以为此举于势为宜，殿下。路易未免骄横得过火了。”
 ===Original===
 
 “And the English too uneasy. Am I to understand that my uncle seeks to throw off the French yoke? Does he stand by me?”
@@ -256,14 +223,11 @@ The thin lips sneered.
 
 “英格兰人也未免太不安分。我是否该这样领会：我舅舅有意挣脱法兰西的轭？他肯为我撑腰么？”
 
-“陛下素来巴望能为您撑腰，先生。”
+“陛下素来巴望能为您撑腰，殿下。”
 
 薄薄的嘴唇讥诮地一撇。
 
 “他一会儿吹热气，一会儿吹冷气，”威廉说。“他能信到几成，我已经领教过了。”
-
----
-
 ===Original===
 
 Roxhythe snapped off a dried twig.
@@ -283,9 +247,6 @@ William raised his eyes. There was a disconcerting gleam in their depths.
 威廉抬起眼睛。眼底深处有一道令人不安的光。
 
 “米洛，您若这么想，那便是不认识我。”
-
----
-
 ===Original===
 
 Roxhythe bowed.
@@ -300,14 +261,11 @@ Roxhythe bowed.
 
 罗克斯海斯躬了躬身。
 
-“那么我还有要学的，先生。”
+“那么我还有要学的，殿下。”
 
 “我看您要学的东西还多着呢，米洛。其中一条便是：对谁都不肯以诚相待，算不得明智。”
 
 “殿下，我几时对您行过不诚？”
-
----
-
 ===Original===
 
 William smiled sadly.
@@ -326,10 +284,7 @@ My lord opened his comfit-box.
 
 爵爷打开了蜜饯盒。
 
-“先生，看来您并不认识我。罗克斯海斯不在乎旁人的毁誉。”
-
----
-
+“殿下，看来您并不认识我。罗克斯海斯不在乎旁人的毁誉。”
 ===Original===
 
 “It’s very bravely spoken, milor’, but there comes a time in every man’s life when the good opinion of others counts for much.”
@@ -346,12 +301,9 @@ My lord hesitated between a pink and a mauve sweetmeat. Finally he chose the pin
 
 爵爷在一枚粉色的与一枚淡紫的蜜饯之间迟疑。终于拣了粉色的那枚。
 
-“我还不乏自负，自信独自一人也立得住，先生。”
+“我还不乏自负，自信独自一人也立得住，殿下。”
 
 “您并非孑然自立，”威廉出人意料地说。“您身后有国王。可总有一天，您会巴不得自己不曾把众人对您的信心毁坏净尽。”
-
----
-
 ===Original===
 
 Roxhythe put away the comfit-box.
@@ -371,9 +323,6 @@ Roxhythe put away the comfit-box.
 “我不过知道人人皆知的事，米洛。您从不计代价。您为逞一时之快毁了法尔茅斯（Falmouth）；又照方抓药挫了卡文迪什。几年前您诓骗了乡村党。您为一个人牺牲了一切。”
 
 “一切？”
-
----
-
 ===Original===
 
 “Honour, friendship, loyalty. What will come of it, milor’?”
@@ -388,14 +337,11 @@ Roxhythe seemed to sigh.
 
 “名誉、交情、忠义。到头来会落个什么下场，米洛？”
 
-“尚待分晓，先生。您竟对区区一个堕落至此的人如此挂怀，我倒是意外。”
+“尚待分晓，殿下。您竟对区区一个堕落至此的人如此挂怀，我倒是意外。”
 
 “也许因为我敬重任何人的头脑。也许因为我明白您本可以成个什么样的人，米洛。若是为正大的事业，您原是无价之才。可您反复无常。像风一样，您的方针忽而掉向这边，忽而又掉向那边。我知道您对我舅舅握有绝大的影响，却从不曾把它往正道上使唤一分。真是可惜之至。人家还告诉我，您行伍出身呢。”
 
 罗克斯海斯像是叹了口气。
-
----
-
 ===Original===
 
 “That is long, long ago, Highness.”
@@ -415,9 +361,6 @@ William rose.
 威廉起身。
 
 “贵园令我叹赏不已，陛下。是米洛·罗克斯泰领我看的。”
-
----
-
 ===Original===
 
 The King cast a contented glance round.
@@ -437,9 +380,6 @@ The King cast a contented glance round.
 “可惜没有郁金香！”威廉含笑说。
 
 “花期已经过了。春天里开得可热闹。罗克斯海斯带你去看那方小湖了没有？”
-
----
-
 ===Original===
 
 “No, Sir. Not yet.”
@@ -459,9 +399,6 @@ Roxhythe was left with the Duchess. She sat down in William’s lately vacated s
 剩下罗克斯海斯陪着公爵夫人。她在威廉刚空出来的石凳上坐下。衬着凉亭里的玫瑰，她看着煞是美丽。
 
 “米洛，坐呀！”她同罗克斯海斯说话向来用法语。“是啊。瞧，咱们的小亲王驾到了。”
-
----
-
 ===Original===
 
 “Is it the first time you have seen him since he arrived, Madame?”
@@ -481,9 +418,6 @@ Roxhythe was left with the Duchess. She sat down in William’s lately vacated s
 “是么？我觉得巴里永这人叫人起腻。”
 
 “那还用说！”那缓缓的、撩人的笑容绽现出来。“他是那么一本正经。而且他不喜欢看见亲王待在英格兰。”
-
----
-
 ===Original===
 
 “If only he had told us sooner.﻿ ﻿…” deplored Roxhythe.
@@ -503,9 +437,6 @@ Roxhythe was left with the Duchess. She sat down in William’s lately vacated s
 “他一向不自在，”爵爷叹道。
 
 “平白无故地不自在，*hein*——嗯？这回他可有缘故了。谣言他两只耳朵一起听。”
-
----
-
 ===Original===
 
 “How unwise!”
@@ -525,9 +456,6 @@ Roxhythe was left with the Duchess. She sat down in William’s lately vacated s
 “您呢？”
 
 “我嘛，也这么想。我比*ce cher*——亲爱的——巴里永知道得多些。千真万确，有人向我担保过。国王也亲口这么说过。可路易王那头呢？”
-
----
-
 ===Original===
 
 Roxhythe fixed a rose in her hair. Its soft gold tint harmonized with her gown.
@@ -547,9 +475,6 @@ Roxhythe fixed a rose in her hair. Its soft gold tint harmonized with her gown.
 “啊哈！*C’est joli*——好看么？”
 
 “*C’est merveilleux*——妙极了。”
-
----
-
 ===Original===
 
 “Another here you think?” She touched her breast.
@@ -569,9 +494,6 @@ Roxhythe considered it.
 “好。这一朵恰到好处。”
 
 “唉，有面镜子就好了！”她叹道。
-
----
-
 ===Original===
 
 “You will never make me believe you have not one, madame.”
@@ -591,9 +513,6 @@ Roxhythe considered it.
 “要知道，我是有过阅历的，”爵爷说。
 
 “您顶会把咱们从正题上引开去；顶会叫咱们的心思丢开大事。*La-la*——哎呀呀！女人多么软弱！可是我，我是拉凯鲁阿勒。”
-
----
-
 ===Original===
 
 “And I am﻿—Roxhythe.”
@@ -613,9 +532,6 @@ Roxhythe considered it.
 “这问题由您作答最合适不过，夫人。”
 
 “我能回答，是的。等您先答了。”
-
----
-
 ===Original===
 
 “What is it you would have me say?”
@@ -635,9 +551,6 @@ Roxhythe considered it.
 “您承认有无知的地方了，夫人？”
 
 “一半的无知，罗克斯泰。”
-
----
-
 ===Original===
 
 “Then who am I to know more than you?”
@@ -657,9 +570,6 @@ Roxhythe considered it.
 “我原当您直言所欠的，凭您的机锋自能补足。”
 
 “有时补得上。有时我的揣测还须印证。查理会不会对路易背信？”
-
----
-
 ===Original===
 
 “Because of this marriage?”
@@ -679,9 +589,6 @@ She nodded, watching him.
 “这借口似乎单薄了些，”罗克斯海斯声色不动地说。
 
 “他还用得着借口么？”
-
----
-
 ===Original===
 
 “If Louis grew too arrogant he might be glad of one.”
@@ -701,9 +608,6 @@ She nodded, watching him.
 “那这桩婚事便是个太单薄的借口。”
 
 “我也是这么想的。这是个警示。”
-
----
-
 ===Original===
 
 “A concession to uneasy Puritan spirits.”
@@ -723,9 +627,6 @@ She nodded, watching him.
 “夫人，陛下心肠好得很，断不会盼着哪个不好。”
 
 “一味躲闪。好吧，米洛，有一件事我告诉您：路易王要为这桩婚事大动肝火的。”
-
----
-
 ===Original===
 
 “It is to be deplored.”
@@ -745,9 +646,6 @@ Roxhythe smiled.
 罗克斯海斯微笑。
 
 “不见得？”
-
----
-
 ===Original===
 
 “No. And you, milor’: Louis thought you at one with him. He trusts still to your influence. You said once that it would be exerted in his favour. On which side do you stand?”
@@ -767,9 +665,6 @@ Roxhythe smiled.
 “好大的胆量，罗克斯泰。您存心要开罪路易王？”
 
 “断无此意。我为查理办事。倘若同法兰西再结一盟有其可能，我自然拥护。”
-
----
-
 ===Original===
 
 “Safe words, Roxhyt’e. You are not privy to this marriage?”
@@ -789,9 +684,6 @@ Roxhythe smiled.
 “而主上的利益正在法兰西。您是要我这样领会？”
 
 “这话是您说的，夫人。”
-
----
-
 ===Original===
 
 “And I may say it to Louis? You work for him still?”
@@ -811,9 +703,6 @@ Roxhythe smiled.
 “您在您国王跟前为法兰西的事业出过力。我们对您的影响寄望极殷。”
 
 “看来是这样。您可以告诉路易王，我此心一如往昔。”
-
----
-
 ===Original===
 
 Madame bent her head to smell the rose at her breast.
@@ -833,9 +722,6 @@ The Duchess lifted her face to his.
 “大卫，你把我的路易丝勾走啦！”一个欢快的声音嚷道。国王朝这边走来，亲王伴在身侧。“还有，你发间那朵玫瑰是谁给簪的，宝贝儿？”
 
 公爵夫人仰起脸来对着他。
-
----
-
 ===Original===
 
 “You like it, Sir?”
@@ -859,9 +745,6 @@ The Duchess lifted her face to his.
 “是个无赖，”查理替她改了口。“威廉，这儿可有两个无赖！”
 
 “可有一位太美了，当不起这个名号，”亲王说。
-
----
-
 ===Original===
 
 Madame’s eyelids fluttered in momentary surprise. She threw out her hands.

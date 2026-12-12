@@ -140,7 +140,7 @@ Simon attempted no explanation, but flung Margaret up on to his horse. She clutc
 
 身后已传来追兵将至的声息，西蒙和拉诺十指发狂般拽开了门闩。栅门向外荡开，他们发觉自己已踏上草地。右边正是桑托伊（Santoy），带着他的人马。他望见了他们，立即催马向前，一手牵着西蒙的马，一面高声喝令部下跟上。
 
-西蒙不费话解释，把玛格丽特一举托上马背。她攥住马鬃，横坐鞍上，双膝死死夹紧马腹。
+西蒙不费话解释，把玛格丽特一举托上马背。她攥住马鬃，跨坐鞍上，双膝死死夹紧马腹。
 
 ===Original===
 Geoffrey seized his own mount, and swung himself up, setting Jeanne on her feet before he did so.
@@ -548,7 +548,7 @@ So they clasped hands, and Fulk sat down again with all three about him. The Che
 
 杰弗里优雅地屈下一膝。
 
-“能这样，我高兴还来不及，大人，”他说。“为了西蒙和艾伦，我与你是同心的一体。”
+“能这样，我高兴还来不及，大人，”他说。“因为西蒙、艾伦与我是一体的。”
 
 于是两人执手相握，富尔克重新坐下，三人围在他身边。弗勒里瓦尔骑士早些时已碎步离去，桑托伊则带走了负伤而又惊魂未定的拉诺去寻外科医士，厅中便只剩了他们。富尔克鼓起腮帮，目光自豪地从艾伦移到西蒙，望着西蒙那一身光华夺目的铠甲，微微而笑。
 
@@ -562,6 +562,6 @@ Simon rose, and glanced from one to the other of them. For a moment he was silen
 ===Chinese===
 “喂，你这鎏金铠甲我早有耳闻，小子，可直到今日才头一回见你穿上它。你这纨绔子！告诉我，小狮子，方才你抱在怀里的那位夫人是谁？”
 
-西蒙站起身，目光在两人脸上逐一掠过。他静默了片刻，随即一缕微光般的笑意浮上他那双蓝绿的眼睛。
+西蒙站起身，目光在众人脸上逐一掠过。他静默了片刻，随即一缕微光般的笑意浮上他那双蓝绿的眼睛。
 
 “大人，那位夫人，便是有朝一日我要娶作妻子的，”他一字一顿地说。

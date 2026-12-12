@@ -358,7 +358,7 @@ The man looked carefully at the card.
 A pale young man in spectacles appeared from a sort of dark cave at the back of the shop, took flowers and ticket, and was swallowed up again in the darkness of the cave.
 
 ===Chinese===
-「带着呢，」迪基说；「是我自个儿的叮铃，我爸爸临死给我的。我进医院的时候，被我婶婶米莎给『侵吞』了。」
+「带着呢，」迪基说；「是我自个儿的叮铃，我爸爸临死给我的。我进医院的时候，被我婶婶给『侵·吞』了。」
 
 那人把卡片仔细看了看。
 
@@ -422,7 +422,7 @@ When the pale young man came back with something wrapped in a bit of clean rag, 
 
 「可不是嘛！」迪基说，他那宝贝叮铃得到这样一句夸奖，心里热乎乎的。
 
-「我这几儿还有一样别的东西，上头的纹章跟你这摇铃上的是一个样。」
+「我这儿还有一样别的东西，上头的纹章跟你这摇铃上的是一个样。」
 
 ===Original===
 “Crest?” said Dickie; “isn’t that what you wear on your helmet in the heat and press of the Tower Nament?”
@@ -846,13 +846,13 @@ Now you see that Mr. Beale may be a cruel, wicked man who only wanted to get hol
 ===Chinese===
 ---
 
-「好——到了，」比尔先生在一条小街上的一扇敞开的门前停下，门里亲亲热热地淌出黄澄澄的灯光。「记着，我对人说什么，你都不许顶嘴。也别忘了你是我儿子，得管我叫爸爸。」
+「好——到了，」比尔先生在一条小街上的一扇敞开的门前停下，门里亲亲热热地淌出黄澄澄的灯光。「记着，我对人说什么，你都不许顶嘴。也别忘了你是我儿子，得管我叫爹爹。」
 
-「我管您叫爸爸，」迪基说。「您知道，我自己有个爸爸。」
+「我管您叫爸爸，」迪基说。「您知道，我自己有个爹爹。」
 
 「咦，」比尔先生猛地站住说，「你不是说他死了吗？」
 
-「是死了，」迪基说；「可他照样是我的爸爸。」
+「是死了，」迪基说；「可他照样是我的爹爹。」
 
 「哦，走吧，」比尔先生不耐烦地说。他们走了进去。
 
@@ -1634,7 +1634,7 @@ Then she put him into the soft, warm bed that was like a giant’s pillow, tucke
 
 「他在哪儿？不，这个明早再告诉我。把这杯牛奶喝光」——她已经把奶备好，盛在一只刻着花纹、晶晶发亮的玻璃杯里——「然后甜甜地睡吧。一切都会好好的，宝贝。」
 
-「愿上天，」迪基睡意蒙眬地说，「保佑您，慷慨的恩人婆婆！」
+「愿上天，」迪基睡意蒙眬地说，「保佑您，慷慨的『恩·主』夫人！」
 
 ===Original===
 ---
@@ -2234,7 +2234,7 @@ He went out into the street, and asked the first good-natured-looking loafer he 
 
 ===Chinese===
 
-「凯丝（Cath），」罗森贝格先生正说着——「凯丝，打发人送下去，『保证迅速送到』。」
+「现钱，」罗森贝格先生正说着——「现钱付清，才保证迅系送到。」
 
 那位小姐正说着——「非常抱歉，先生；这是一个误会。」
 
@@ -2341,7 +2341,7 @@ Outside the Marquis of Granby stood a van, and the horses’ heads were turned a
 
 ===Chinese===
 
-「谢谢您，太太，」迪基说，然后简简单单地上了路，要一步一步把那段路走完——将近三十英里。路顺着旧肯特路（the Old Kent Road）下去，不一会儿，迪基就置身在熟识的环境里了。因为旧肯特路通进纽克罗斯路（the New Cross Road），纽克罗斯路正穿过那片黄砖头的荒原，迪基的姨妈就住在那荒原里。他可不敢顺着大路穿过那些熟门熟路的地方。说不准哪一刻就会撞上姨妈。要是撞上了姨妈——他情愿不去想它。
+「谢谢您，太太，」迪基说，然后简简单单地上了路，要一步一步把那段路走完——将近三十英里。路顺着旧肯特路（the Old Kent Road）下去，不一会儿，迪基就置身在熟识的环境里了。因为旧肯特路通进纽克罗斯路（the New Cross Road），纽克罗斯路正穿过那片黄砖头的荒原，迪基的婶婶就住在那荒原里。他可不敢顺着大路穿过那些熟门熟路的地方。说不准哪一刻就会撞上婶婶。要是撞上了婶婶——他情愿不去想它。
 
 「格兰比侯爵」酒馆（the Marquis of Granby）门外停着一辆大篷车，马头背着伦敦的方向。要是能搭一段车呢？迪基焦急地左右前后张望。车上装着木箱，好大的一堆，篷车的帆布上用肥肥的白字漆着——
 
@@ -2366,7 +2366,7 @@ Dickie owned that it was, with the feeling of a trapped wild animal, and turned 
 
 「嘿，迪基！」一个声音出其不意地贴着他耳朵说；「是你吗？」
 
-迪基认下了是自己，心里像一头被堵进陷阱的野兽；一转身，面对的是个跟他同岁的男孩，一位同学——说起来，正是给他起「笃一步」（Dot-and-go-one）这个绰号的那一位。
+迪基认下了是自己，心里像一头被堵进陷阱的野兽；一转身，面对的是个跟他同岁的男孩，一位同学——说起来，正是给他起「一颠一颠」（Dot-and-go-one）这个绰号的那一位。
 
 ===Original===
 
@@ -2382,13 +2382,13 @@ Dickie owned that it was, with the feeling of a trapped wild animal, and turned 
 
 ===Chinese===
 
-「哦，你倒吓了我好一大跳！」他说；「我还当是我姨妈呢。你可别露口风，说你见过我。」
+「哦，你倒吓了我好一大跳！」他说；「我还当是我婶婶呢。你可别露口风，说你见过我。」
 
 「你上哪儿去了？」男孩好奇地问。
 
-「哦，到处走了走，」迪基含含糊糊地答。「别告诉我姨妈。」
+「哦，到处走了走，」迪基含含糊糊地答。「别告诉我婶婶。」
 
-「你姨妈？你不知道？」男孩见他连这都不知道，好生瞧不起他。
+「你婶婶？你不知道？」男孩见他连这都不知道，好生瞧不起他。
 
 「知道？不知道。知道什么？」
 
@@ -2408,7 +2408,7 @@ Dickie owned that it was, with the feeling of a trapped wild animal, and turned 
 
 「她来了个连夜开溜，房钱都没结——老赫尔（Hurle）把她撵走的；说是他自己也想不起来她搬去了哪儿。要我说呀，是她塞给他一品脱酒，才叫他记不起来的。」
 
-「如今谁住在那儿？」迪基问。他本来还惦着姨妈的去向，这会儿一股突然涌上来的、急得要命的焦灼把它整个儿吞没了。
+「如今谁住在那儿？」迪基问。他本来还惦着婶婶的去向，这会儿一股突然涌上来的、急得要命的焦灼把它整个儿吞没了。
 
 「谁也不在那儿住。房子锁了招租，要租去问百老汇街 796 号的罗伯茨（Roberts），」男孩说。「哎，你打算怎么办？」
 
@@ -2432,7 +2432,7 @@ No one noticed him as he came down the street, very close to the railings. There
 
 尽管如此，暮色还是看见他顺着那条老路，朝那座后院里搁过兔笼的房子溜溜地走去——他播过鹦鹉食（parrot food）的园子就在那儿，月光花就是从那园子里长出来的，长得又白又美。那是多久以前的事啦！其实不过一个月，可不管怎么说，多久啦！
 
-姨妈搬走的消息把一切全改变了。到格雷夫森德去、去找爸爸的那份铁定了的心愿，至少眼下这一时，已经让了位——让给对叮铃和白石头的那股火烧火燎的焦灼。姨妈是不是发现了它们、把它们拿走了？要是她没拿，东西还在那儿，立刻把它们取走，岂不是顶聪明的做法？因为当然啦，说不定别人就会住进这房子，把这些宝贝翻出来。对，今晚就去，那准是稳妥的：从前窗爬进去——那个插销从来就是坏的——把他的宝贝找回来，或者至少彻彻底底弄清楚，它们到底是丢了还是没丢。
+婶婶搬走的消息把一切全改变了。到格雷夫森德去、去找爸爸的那份铁定了的心愿，至少眼下这一时，已经让了位——让给对叮铃和白石头的那股火烧火燎的焦灼。婶婶是不是发现了它们、把它们拿走了？要是她没拿，东西还在那儿，立刻把它们取走，岂不是顶聪明的做法？因为当然啦，说不定别人就会住进这房子，把这些宝贝翻出来。对，今晚就去，那准是稳妥的：从前窗爬进去——那个插销从来就是坏的——把他的宝贝找回来，或者至少彻彻底底弄清楚，它们到底是丢了还是没丢。
 
 他贴着栏杆溜下街去，没有人留意他。在那片地界儿，街上的孩子多的是。前窗轻轻松松就推上去了。他拖着拐杖，爬了进去。
 
@@ -2652,7 +2652,7 @@ Dickie felt an odd sensation of fixedness. He had expected when he went to sleep
 
 「一点不错，」她答道。
 
-迪基心里起了一种奇怪的感觉，仿佛什么东西定了根。他本来以为，睡着以后，梦就会在睡眠里结束，醒来会发现自己独自待在纽克罗斯（New Cross）那座空房子里。可他一睁眼，又落进了同一个梦；于是他开始纳闷：自己是不是真的属于这里，是不是这才是真实的生活，而另一样——那又寒酸又肮脏的旧纽克罗斯生活——只是一场可怕的梦，是他害热害出来的结果。他躺着，一面想，一面看这间富丽宜人的屋子，看奶妈那张和善清朗的脸，看树上绿了又绿的枝叶，看挂毯和铺在地上的灯芯草。末了他开口了。
+迪基心里起了一种奇怪的感觉，仿佛什么东西定了根。他本来以为，睡着以后，梦就会在睡眠里结束，醒来会发现自己独自待在纽克罗斯（New Cross）那座空房子里。可他一睁眼，又落进了同一个梦；于是他开始纳闷：自己是不是真的属于这里，是不是这才是真实的生活，而另一样——那又寒酸又肮脏的旧纽克罗斯生活——只是一场可怕的梦，是他害热病害出来的结果。他躺着，一面想，一面看这间富丽宜人的屋子，看奶妈那张和善清朗的脸，看树上绿了又绿的枝叶，看挂毯和铺在地上的灯芯草。末了他开口了。
 
 ===Original===
 "Nurse," said he.
@@ -2749,7 +2749,7 @@ Quite soon came the day when the nurse dressed him in clothes strange, but stran
 ===Chinese===
 打那以后，又是更多的吃食，更多的睡眠，一夜连一夜，一天接一天，有说话的时候，也有静默的时候；迪基就这样一点一点地、却又快得很地，弄清了这个新的男孩的事——那既是、又不是他自己的男孩。他老老实实告诉奶妈，他自己的事什么都不记得；说定之后，她就能一连几个钟头坐在他身旁，给他讲那个他顶了位置的男孩短短一生里的事——那个名字*不*叫迪基·哈丁的男孩。她讲过一件事，迪基立刻就发现自己记起来了——不是像记住一个听来的故事那样，而是像记住一桩实实在在发生过的事那样。
 
-日子接着过，他越来越笃定：他真的就是这个理查德，先前那一切——跟姨妈在纽克罗斯过的旧日子，跟比尔先生在可爱的乡间大道上过的日子——不过是他做过的梦。他只是奇怪，自己怎么会梦见那些东西。
+日子接着过，他越来越笃定：他真的就是这个理查德，先前那一切——跟婶婶在纽克罗斯过的旧日子，跟比尔先生在可爱的乡间大道上过的日子——不过是他做过的梦。他只是奇怪，自己怎么会梦见那些东西。
 
 没过多久就到了那一天：奶妈给他换上一身陌生的衣裳，穿在身上却出奇地舒坦、出奇地体面，然后抱他到窗前。他坐在一把大橡木椅上，从窗口望出去，看见碧绿的田野一路斜到河边，看得见上上下下的船只的索具和桅杆。索具瞧着眼熟，船的样子却全然不同。它们比迪基·哈丁看惯的那些船又短又宽，而且大多数从水里拔出来高得多。
 
@@ -2992,7 +2992,7 @@ At last the boats came to a pretty little town among trees.
 
 「格雷夫森德？」迪基跟着念了一遍，声音全变了。
 
-「来吧，孩子们，」姑妈说——哦，这是多不一样的一位姑妈呀，不是那个在德普特福德掴迪基耳光、卖掉兔笼、赖掉房租半夜溜走的姨妈！——「男孩子们记得我教过你们怎么替我提裙裾。我的小姑娘也忘不了，国王和王后走下台阶的时候，怎么从镀金的花篮里撒花。」
+「来吧，孩子们，」姑妈说——哦，这是多不一样的一位姑妈呀，不是那个在德普特福德掴迪基耳光、卖掉兔笼、赖掉房租半夜溜走的婶婶！——「男孩子们记得我教过你们怎么替我提裙裾。我的小姑娘也忘不了，国王和王后走下台阶的时候，怎么从镀金的花篮里撒花。」
 
 ===Original===
 The grandfather's house and garden—the stately, white-haired grandfather, whom they called My Lord, and who was, it seemed, the aunt's father—the banquet, the picture-gallery, the gardens lit up by little colored oil lamps hung in festoons from tree to tree, the blazing torches, the music, the Masque—a sort of play without words in which everyone wore the most wonderful and beautiful dresses, and the Queen herself took a part dressed all in gauze and jewels and white swan's feathers—all these things were like a dream to Dickie, and through it all the words kept on saying themselves to him very gently, very quietly, and quite without stopping—
@@ -3101,10 +3101,10 @@ He did so. A thick, sweet smoke rose from the little fire in the silver plate, a
 That was all he heard, though he heard confusedly that there was more.
 
 ===Chinese===
-> "世人会死，
+> 「世人会死，
 > 人类不死。
 > 时日会飞，
-> 时间不飞。"
+> 时间不飞。」
 
 他听到的就这几句；不过他恍恍惚惚地听得出，后头还有。
 
@@ -3307,7 +3307,7 @@ So he came to Gravesend and the common lodging-house, and a weary, sad, and very
 "Then I'm glad I came," said Dickie. But in his heart he was not glad. In his heart he longed for that pleasant house where he was the young master, and was not lame any more. But in his soul he was glad, because the soul is greater than the heart, and knows greater things. And now Dickie loved Beale more than ever, because for him he had sacrificed his dream. So he had gained something. Because loving people is the best thing in the world—better even than being loved. Just think this out, will you, and see if I am not right.
 
 ===Chinese===
-「要我你来着？」比尔应道，把他搂得紧紧的，眼睛看着他，那样子就像人看着什么千金难买、寻了许久才寻到的宝物。「要我？那还用问！我*怎么会*不要呢，」说着把他拉进门，关上了门。
+「要你来着？」比尔应道，把他搂得紧紧的，眼睛看着他，那样子就像人看着什么千金难买、寻了许久才寻到的宝物。「要你来？那还用问！我*怎么会*不要呢，」说着把他拉进门，关上了门。
 
 「那我很高兴我来了，」迪基说。可在他心里，他并不高兴。他心里恋着那座可爱的宅子，那儿他是小主人，腿也不再瘸了。可在他的灵魂里，他是高兴的，因为灵魂比心大，懂得更大的事。如今迪基爱比尔，比从前更甚，因为他为比尔牺牲了自己的梦。这样，他也就得到了一点什么。因为爱人，是天底下最好的事——甚至比被爱还好。请你好好想一想这句话，看我说的对不对。
 
@@ -3759,7 +3759,7 @@ Beale, without more words, made room for him in the crowded perambulator, and th
 
 「还过得去，」那汉子说。
 
-「因为我想把那只好盒子送给一个我认得的人，他借给我上格雷夫森德来找你的火车钱。」
+「因为我想把那只小盒子送给一个我认得的人，他借给我上格雷夫森德来找你的火车钱。」
 
 「等咱们手头更宽绰些，改日再还他。」
 
@@ -4035,7 +4035,7 @@ Beale, on all fours, retrieved the boxes.
 “And she just touched me ’and and walks across me coat. And the people laughed and clapped﻿—silly apes! And the gent ’e tipped me a thick ’un, and I spotted the pups a month ago, and I knew I could have ’em for five bob, so I got ’em. And I’ll sell em for thribble the money, you see if I don’t. An’ I thought you’d be as pleased as pleased﻿—me actin’ so silly, like as if I was one of them yarns o’ yourn an’ all. And then first minute I gets ’ere, you sets on to me. But that’s always the way.”
 
 ===Chinese===
-「不是讨来的。这回我一句花言巧语也没使。是个办喜事的，我站住看了一眼，一辆洒水车也停住看了一眼，留下一汪茶盘那么大的水，整条小路都湿了。那位穿白裙子的太太看看小路，那位先生就看着她的白靴子——我就像你给我讲过的那位雷利绅士（Rally）似的，唰地脱下外套，啪地铺在那汪水当中，正铺在那位小姐脚前。她冲我一笑，笑得跟天使似的，伸出手来——还戴着白手套呢——你知道我这双手是什么模样，伙计。」
+「不是讨来的。这回我一句花言巧语也没使。是个办喜事的，我站住看了一眼，一辆洒水车也停住看了一眼，留下一汪茶盘那么大的水，整条小路都湿了。那位穿白裙子的太太看看小路，那位先生就看着她的白靴子——我就像你给我讲过的那位罗利绅士（Rally）似的，唰地脱下外套，啪地铺在那汪水当中，正铺在那位小姐脚前。她冲我一笑，笑得跟天使似的，伸出手来——还戴着白手套呢——你知道我这双手是什么模样，伙计。」
 
 「知道，」迪基说，「往下讲。」
 
@@ -4067,7 +4067,7 @@ It was the beginning of a new life. Dickie wrote out their accounts on a large f
 
 「一条卖给了一位坐马车的太太。我要了她两个金镑，面不改色，真真的。价钱她压根儿不在乎，老天保佑。说它是个顶可爱的小乖乖，她就要它。那位先生说，好的他还能给她弄到。不——她就要这一条。她还真把它买走了。我说呀，傻瓜跟他的钱，转眼就分家。另一条我贱卖了，十四先令，卖给一个黑人牧师——黑得跟你的帽子似的，是外国来的。这么着，咱们如今成了呱呱叫的阔佬，就在今儿这个呱呱叫的夜里，我就能置上一身现成衣裳。还有你先前说的那间屋子，如今要多少钱？」
 
-新的生活开始了。迪基拿了人家送的一小截擦球杆的粉，在『棋盘』（the "Chequers"）酒馆旁饮马槽边的一块大石板上，把他们的账目写了出来。
+新的生活开始了。迪基拿了人家送的一小截擦球杆的粉，在「棋盘」（the Chequers）酒馆旁饮马槽边的一块大石板上，把他们的账目写了出来。
 
 ===Original===
 It was like this:﻿—
@@ -4287,7 +4287,7 @@ They had supper at a coffee-shop in the Broadway.
 Dickie’s mug paused in air halfway to his mouth, which remained open.
 
 ===Chinese===
-他们在布罗德韦（the Broadway）的一家咖啡小吃店里吃了晚饭。
+他们在百老汇街（the Broadway）的一家咖啡小吃店里吃了晚饭。
 
 「两杯茶，四个台球，再来半打门台阶儿」，这是比尔先生的点法。换上你或我，说得会更客气些，只是没那么有声有色：「来两杯茶，四个鸡蛋，再来点儿厚厚的黄油面包。」这顿饭吃得挺痛快。只是到了末尾，事情忽然全变了样。那店是老式的，用隔板隔成一格一格，跟马厩里的格子间一样；就在隔板上头，忽然探出一个脑袋来。
 
@@ -4445,7 +4445,7 @@ He sprang out of bed and went leaping round the room, jumping on to chairs and o
 
 「是因为我不再瘸了，」迪基解释道，在窗前站定了，窗外是那座青翠宜人的园子。「你不知道，就在刚刚开头的时候，*不再瘸了*这件事，看起来有多奇妙。」
 
-## VI Buried Treasure / 六 埋藏的宝藏
+## VI Buried Treasure / 第六章 埋藏的宝藏
 
 ===Original===
 And then, as he stood there in the sunshine, he suddenly knew.
@@ -4551,11 +4551,11 @@ He fetched out from the shed the ribs of the little galleon that he and Dickie h
 And now the beautiful spacious life opened once more for Dickie, and he learned many things and found the days all good and happy and all the nights white and peaceful, in the big house and the beautiful garden on the slopes above Deptford. And the nights had no dreams in them, and in the days Dickie lived gaily and worthily, the life of the son of a great and noble house, and now he had no prickings of conscience about Beale, left alone in the little house in Deptford. Because one day he said to his nurse﻿—
 
 ===Chinese===
-「我该这么想吗？」塞巴斯蒂安反问；「我可是跟德雷克船长、雷利船长出过海的，亲眼见过绅士冒险家样样船上的活儿都得拿得起来。你要是学得欢喜，赛过塞巴斯蒂安教得欢喜，那他教起来就会同你学起来一样快。来，干活吧！」
+「我该这么想吗？」塞巴斯蒂安反问；「我可是跟德雷克船长、罗利船长出过海的，亲眼见过绅士冒险家样样船上的活儿都得拿得起来。你要是学得欢喜，赛过塞巴斯蒂安教得欢喜，那他教起来就会同你学起来一样快。来，干活吧！」
 
 他从棚子里搬出他和迪基已经动手拼装的那只小大帆船的肋骨，两人一齐干了起来。这是快活的一天。这一天一切别的快乐，同其中一样快乐相比，就像小星星衬着太阳——那一样快乐，就是自己又做回了一个用不着拄拐杖的小男孩。
 
-如今，这宽广美好的生活重新向迪基敞开了。他学着许多东西，只觉得日子天天又好又快乐，夜夜又洁白又安宁，住的是德普特福德上方山坡上的大宅和美丽的花园。夜里没有梦；白天，迪基过得又快活又堂堂正正，过的是伟大而高贵的世家的儿子该过的日子。而且他再不为比良心不安了——比尔孤零零地留在德普特福德那座小屋里。因为有一天，他对保姆说——
+如今，这宽广美好的生活重新向迪基敞开了。他学着许多东西，只觉得日子天天又好又快乐，夜夜又洁白又安宁，住的是德普特福德上方山坡上的大宅和美丽的花园。夜里没有梦；白天，迪基过得又快活又堂堂正正，过的是伟大而高贵的世家的儿子该过的日子。而且他再不为比尔良心不安了——比尔孤零零地留在德普特福德那座小屋里。因为有一天，他对保姆说——
 
 ===Original===
 “How long did it take me to dream that dream about making the boxes and earning the money in the ugly place I told you of?”
@@ -4815,7 +4815,7 @@ They found the lady-mother and her babe by a little fire in a wide hearth.
 “Our son comes to claim the guerdon of learning,” the father said. And the lady stood up with the babe in her arms.
 
 ===Chinese===
-「这个我敢担保——你是真没办法。来，这会儿找你母亲去。我的小儿啊！锡利伯爵（the Earl of Scilly）今年夏天还责备我心软，舍不得动戒尺，惯坏了孩子。可我在样样事情上的长进，都证明我当时答他的话不假。我说：『我那位大人，咱们家这一门的男孩儿自有这份志气：人家多少伯爵家的少爷得用戒尺赶着才肯学的东西，他们自家情愿就学了去。』他认了这话。他自己的儿子跟傻子也差不离，依我看，除了戒尺也怪不得别的。」
+「这个我敢担保——你是真没办法。来，这会儿找你母亲去。我的小儿啊！锡利伯爵（the Earl of Scilly）今年夏天还责备我心软，舍不得动戒尺，惯坏了孩子。可你在样样事情上的长进，都证明我当时答他的话不假。我说：『我那位大人，咱们家这一门的男孩儿自有这份志气：人家多少伯爵家的少爷得用戒尺赶着才肯学的东西，他们自家情愿就学了去。』他认了这话。他自己的儿子跟傻子也差不离，依我看，除了戒尺也怪不得别的。」
 
 他们找到夫人和她的小娃娃，就在宽大的壁炉边一小堆火旁。
 
@@ -4885,7 +4885,7 @@ It was the happiest moment of his life to Dickie. The little horse﻿—the gold
 ===Chinese===
 「我不会乱花的，」迪基说。「母亲，你可以放心，我不乱花。」
 
-对迪基来说，这是他一生最快活的时刻。小马——金币……不错，可更要紧的，是父亲、母亲和小弟弟忽然带来的那种安安稳稳的好感觉；是有了一个属于自己的地方，在那里他爱人，也被人爱。而且是同与他平等的人在一起。因为他觉得，就一个孩子所能同大人平等的程度而言，他同这些人正是平等的。而比尔却算不上同他平等——论身子的灵巧不算，论心思和心灵里头的宝藏也不算。在此以前，他爱过的只有比尔；爱过他的，就他所记得的，也只有比尔，还有那位影影绰绰的父亲，他的「爹地」——死在医院里，临死把那只摇铃留给了他，那便是他的叮铃（Tinkler），那便是哈丁的好运气。就在这最快活的时刻的心尖上，比尔这个念头像匕首尖一样刺了进来。有这二十五枚索维林金币，能为比尔做成多少好事啊！因为迪基把它们只当作索维林金币来想——而它们也的确是索维林。
+对迪基来说，这是他一生最快活的时刻。小马——金币……不错，可更要紧的，是父亲、母亲和小弟弟忽然带来的那种安安稳稳的好感觉；是有了一个属于自己的地方，在那里他爱人，也被人爱。而且是同与他平等的人在一起。因为他觉得，就一个孩子所能同大人平等的程度而言，他同这些人正是平等的。而比尔却算不上同他平等——论身子的灵巧不算，论心思和心灵里头的宝藏也不算。在此以前，他爱过的只有比尔；爱过他的，就他所记得的，也只有比尔，还有那位影影绰绰的父亲，他的「爹爹」——死在医院里，临死把那只摇铃留给了他，那便是他的叮铃（Tinkler），那便是哈丁的好运气。就在这最快活的时刻的心尖上，比尔这个念头像匕首尖一样刺了进来。有这二十五枚索维林金币，能为比尔做成多少好事啊！因为迪基把它们只当作索维林金币来想——而它们也的确是索维林。
 
 ===Original===
 And as these people who loved him, who were his own, drew nearer and nearer to his heart﻿—his heart, quickened by love of them, felt itself drawn more and more to Mr. Beale. Mr. Beale, the tramp, who had been kind to him when no one else was. Mr. Beale, the tramp and housebreaker.
@@ -4927,7 +4927,7 @@ He stared at her.
 “You *do* know things,” he said; “but I want to take things there and leave them there.”
 
 ===Chinese===
-「可以是可以，可你再来的时候，得把带去的带回来。从那边你也可以带东西过来。有几样东西：你的摇铃，你的月籽，你的图章。」
+「可以是可以，可你再来的时候，得把带去的带回来。从那边你也可以带东西过来。有几样东西：你的摇铃，你的月籽，你的印章。」
 
 他直瞪瞪地望着她。
 
@@ -5011,7 +5011,7 @@ Now she lifted the jar into the hole, and together they filled the hole with ear
 
 「我知道？」
 
-「照老样子摆好摇铃、图章和月籽，听那些声音。」
+「照老样子摆好摇铃、印章和月籽，听那些声音。」
 
 ===Original===
 And then Dickie lay down in the cloth cloak, and the nurse sat by him and held his hand till he fell asleep. It was June now, and the scent of the roses was very sweet, and the nightingales kept him awake awhile. But the sky overhead was an old friend of his, and as he lay he could see the shining of the dew among the grass blades of the lawn. It was pleasant to lie again in the bed with the green curtains.
@@ -5022,8 +5022,6 @@ When he awoke there was his old friend the starry sky, and for a moment he wonde
 于是迪基裹着布斗篷躺下，保姆坐在旁边，握着他的手，直到他睡着。这时候是六月，玫瑰的香气甜得很，夜莺叫他有一阵子睡不着。可头顶的天空是他的一位老朋友；他躺着，能望见草坪叶子上露水的闪光。很快又能躺回那张挂着绿帐幔的床上了，多好。
 
 他醒来，头顶上还是那位老朋友——满天星斗。一时间他有些发怔。随后他想起来了。他撑起一只胳膊肘。四下里全是房子——一些小房子，有几扇窗里亮着灯。一截破栅栏就在他跟前。近处没有草，只有踩得板结的粗土；四下里闻到的不是玫瑰，是垃圾桶的气味；夜莺也没有了——可是远远地，他听得见那永不停歇的轰鸣，那是伦敦的声音；近处，是一个从「猫与哨子」（Cat and Whistle）酒馆回家的人，胡乱哼着歌，深一脚浅一脚地走。他用一块碎瓷片在硬地上划了个十字，标明地方，爬起身，手脚并用地爬到房子跟前，翻了进去，找到比尔躺着睡觉的房间。
-
----
 
 ===Original===
 “Father,” said Dickie, next morning, as Mr. Beale stretched and grunted and rubbed sleepy eyes with his unwashed fists in the cold daylight that filled the front room of 15, Lavender Terrace, Rosemary Lane. “You got to take this house﻿—that’s what you got to do; you remember.”
@@ -5077,9 +5075,9 @@ Beale had not foreseen this difficulty, and had no story ready. So he tried the 
 ===Chinese===
 「你是他父亲？」房东尖刻地问。比尔又一次灵感来了——这一回是实实在在的一大篇实话。
 
-「不是，」他小心地说，「倒想是呢。是这样的，那孩子的姑妈不是什么正经人家。我碰见他四处流浪。我又没有自己的孩子，就等于是把他收养了。」
+「不是，」他小心地说，「倒想是呢。是这样的，那孩子的婶婶不是什么正经人家。我碰见他四处流浪。我又没有自己的孩子，就等于是把他收养了。」
 
-「跟戏园子里那出《流浪野兔》似的，」房东说。迪基的姑妈早对他讲过，那「忘恩负义的小畜生」跑掉了。「我明白了。」
+「跟戏园子里那出《流浪野兔》似的，」房东说。迪基的婶婶早对他讲过，那「忘恩负义的小畜生」跑掉了。「我明白了。」
 
 ===Original===
 “And ’e’s a jolly little chap,” said Beale, warming to his subject and forgetting his caution, “as knowing as a dog-ferret; and his patter﻿—enough to make a cat laugh, ’e is sometimes. And I’ll pay a week down if you like, mister﻿—and we’ll get our bits of sticks in today.”
@@ -5221,7 +5219,7 @@ After dark they carried the blankets and things in. Then one of the blankets was
 ===Chinese===
 「不会的。因为我有个朋友，他会替我兑换，往后咱们就有新衣裳，再添些家具，还有地毯，还有洗手洗脸用的瓷盆，不用那个旧锡盆了。还要有个澡盆。你再买几条小狗。我也要置几把像样的雕刀。咱们的日子就发达了。看见没？」
 
-「你这孩子，」比尔慢吞吞地、满心疼爱地说，「我一辈子干过的事里头，顶好的一件就是收留了你。你是正经人，你是——顶好里头的顶好。换了多少孩子，早一跑心了，把亮闪闪的金币也卷走了。可你跟着老比尔没跑，老比尔也一定跟着你。」
+「你这孩子，」比尔慢吞吞地、满心疼爱地说，「我一辈子干过的事里头，顶好的一件就是收留了你。你是正经人，你是——顶好里头的顶好。换了多少孩子，早一溜烟跑了，把亮闪闪的金币也卷走了。可你跟着老比尔没跑，老比尔也一定跟着你。」
 
 ===Original===
 “That’s all right,” said Dickie, beginning to put the bright coins back into the bag.
@@ -5271,8 +5269,6 @@ Mr. Beale dreamed that he was trying to drown Dickie in a pond full of stewed e
 
 比尔先生梦见自己要把迪基按进一个满是炖鳗鱼的池塘里淹死。迪基压根儿没做梦。
 
----
-
 ===Original===
 You may wonder why, since going to the beautiful other world took no time and was so easy, Dickie did not do it every night, or even at odd times during the day.
 
@@ -5281,7 +5277,7 @@ Well, the fact was he dared not. He loved the other life so much that he feared 
 ===Chinese===
 你也许要问，既然到那个美丽世界去不费时间、又那么容易，迪基为什么不夜夜都去，或者白天没事的时候也去。
 
-事实是，他不敢。他太爱那种生活了，怕的是一旦回去了，就鼓不起勇气再回到比尔先生身边、回到德普特福德、回到脏衣服的触感和垃圾桶的气味里来。从那边回到这边，可不是件轻省事。于是他下了个决心：在比尔先生有了正当营生、过上能让他快活的日子之前，他绝不再摆出叮铃、图章和月籽来行法。对一个孩子来说，这担子不轻吧？是的。可迪基本就不是个寻常孩子，不然这些奇遇也就一桩都不会落在他头上了。
+事实是，他不敢。他太爱那种生活了，怕的是一旦回去了，就鼓不起勇气再回到比尔先生身边、回到德普特福德、回到脏衣服的触感和垃圾桶的气味里来。从那边回到这边，可不是件轻省事。于是他下了个决心：在比尔先生有了正当营生、过上能让他快活的日子之前，他绝不再摆出叮铃、印章和月籽来行法。对一个孩子来说，这担子不轻吧？是的。可迪基本就不是个寻常孩子，不然这些奇遇也就一桩都不会落在他头上了。
 
 ===Original===
 The pawnbroker, always a good friend to Dickie, had the wit to see that the child was not lying when he said that the box and the bag and the gold pieces had been given to him.
@@ -5315,7 +5311,7 @@ I do not pretend that the idea did not occur to Dickie, “Now that Beale is fai
 ===Chinese===
 「可我一次只待一个月，」他对自己说，「这边一个月，那边一个月，两下才匀得平。因为要是那边待得比这边久，我在这边就不会长得像在那边那么快。样样都会错乱。要是我在那个世界里已经是个大人，回来却得当小孩，那多可笑！」
 
-我不敢说迪基心里没闪过这个念头：「比尔既然已经站稳了脚跟，没有我他也照样过。」可迪基心里明白得更。他把这念头打发了。再说，比尔待他好，他也爱比尔。
+我不敢说迪基心里没闪过这个念头：「比尔既然已经站稳了脚跟，没有我他也照样过。」可迪基心里明白得多。他把这念头打发了。再说，比尔待他好，他也爱比尔。
 
 ===Original===
 The white curtains had now no sordid secrets to keep﻿—and when the landlord called for the rent Mr. Beale was able to ask him to step in﻿—into a comfortable room with a horsehair sofa and a big, worn easy-chair, a carpet, four old mahogany chairs, and a table with a clean blue-and-red checked cloth on it. There was a bright clock on the mantelpiece, and vases with chrysanthemums in them, and there were red woollen curtains as well as the white lace ones.
@@ -5349,7 +5345,7 @@ He succeeded in selling the landlord a pup for ten shillings and came back to Di
 ===Chinese===
 「我愿意，」迪基说，「可狗怎么办？」
 
-「嗨！阿米莉亚会把它们伺候得好好的，只有范和弗莱得跟着咱们走。我也说不上来，」他说，「是什么叫我这么惦记上路。打小时候起我就这样。上学？逮不住我，他们逮不住——我老是掏鸟窝、追兔子什么的。不过话说回来，我长大的那地方，我也住得满自在。我跟你说过的吧，咱们睡在金雀花丛里那回，就从咱们老家旁边很近的地方过去了？我想我爹如今不在人世了。可他是个硬气的老家伙——他要是还撑着，我也不奇怪。」
+「嗨！阿米莉亚会把它们伺候得好好的，只有范和弗莱得跟着咱们走。我也说不上来，」他说，「是什么叫我这么惦记上路。打小时候起我就这样。上学？逮不住我，他们逮不住——我老是掏鸟窝、追兔子什么的。不过话说回来，我长大的那地方，我也住得满自在。我没跟你说过吧，咱们睡在荆豆丛里那回，就从咱们老家旁边很近的地方过去了？我想我爹如今不在人世了。可他是个硬气的老家伙——他要是还撑着，我也不奇怪。」
 
 ===Original===
 “Let’s go and see him some day,” said Dickie.
@@ -5691,7 +5687,7 @@ Dickie, feeling very small and bewildered among all these dangerous happenings, 
 “Well, then,” said Elfrida slowly, “we are﻿ ﻿… You listen hard and believe with both hands and with all your might, or you won’t be able to believe at all. We are not what we seem, Edred and I. We don’t really belong here at all. I don’t know what’s become of the *real* Elfrida and Edred who belong to this time. Haven’t we seemed odd to you at all? Different, I mean, from the Edred and Elfrida you’ve been used to?”
 
 ===Chinese===
-「好，那我就说，」埃尔弗里达突然改了主意。「不，埃德雷德，他有权利听。他是我们的人。他不会把我们供出来的。会不会供出来，亲爱的迪基？」
+「好，那我就说，」埃尔弗里达突然改了主意。「不，埃德雷德，他有权利听。他是我们的人。他不会把我们供出去的。你不会的，对吧，好迪基？」
 
 「你知道我不会，」迪基向她担保。
 
@@ -5975,7 +5971,7 @@ These terrible words kept Dickie silent till he and the nurse were safe in his r
 ===Chinese===
 「是不烧，」保姆说，「可是在他们那些丑陋的城镇里，他们叫人过的那种日子，倒叫我在这里过的日子——连同它全部的风险——远远更值得过。你知道你们的时代里，德普特福德的人是怎么活的：绿树全没有了，好活计全没有了，人们干着糟糕的活儿，挣的钱刚够把疲惫的身子骨和荒凉的魂儿勉强拢在一块儿。有时候他们就那么饿死了。只要你把嘴看紧，他们烧不着我。现在听着。」她在床沿坐下来，迪基挨着她硬挺挺的紧身胸衣偎了过去。
 
-「埃德雷德和埃尔弗里达当初到过去里去，本是为寻宝藏。那是一宗埋在海边阿登堡——他们的家——底下的宝藏。他们要那宝藏来重振古堡昔日的光华——在你们的时代，它已经倾颓朽败了——还要修缮佃户们的屋子，善待穷苦无告的人。可是你知道，如今他们已经把魔法用在找回父亲这件事上，再不能拿它寻宝藏了。可你的魔法还在。只要你把月籽照老样子摆开，把他们围在当中，同他们一起站在正当中，手里攥着你的叮铃和你的白印章，你们想到哪儿去，就能到哪儿去。」
+「埃德雷德和埃尔弗里达当初到过去里去，本是为寻宝藏。那是一宗埋在海边阿登城堡——他们的家——底下的宝藏。他们要那宝藏来重振古堡昔日的光华——在你们的时代，它已经倾颓朽败了——还要修缮佃户们的屋子，善待穷苦无告的人。可是你知道，如今他们已经把魔法用在找回父亲这件事上，再不能拿它寻宝藏了。可你的魔法还在。只要你把月籽照老样子摆开，把他们围在当中，同他们一起站在正当中，手里攥着你的叮铃和你的白印章，你们想到哪儿去，就能到哪儿去。」
 
 ===Original===
 “I shall choose to go straight to the treasure, of course,” said practical Dickie, swinging his feet in their rosetted shoes.
@@ -6205,7 +6201,7 @@ This took some time to settle, and some more time to write down. And then, when 
 “An’ I can’t go and leave the little beast till he knows ’imself a bit in ’is noo place,” said Mr. Beale, “an’ ’ave ’im boltin’ off gracious knows where, and being pinched or carted off to the Dogs’ Home, or that. Can I, now?”
 
 ===Chinese===
-「对我来说就是娃娃——反正一样金贵。这么着吧，你就搬来住在这儿，米莉娅——听见没？我们一礼拜给你五先令。再让那孩子拿铅笔把一切都给你写在纸上：它们该吃什么，该吃什么药，哪一只该吃什么。」
+「对我来说就是娃娃——反正一样金贵。这么着吧，你就搬来住在这儿，米莉亚——听见没？我们一礼拜给你五先令。再让那孩子拿铅笔把一切都给你写在纸上：它们该吃什么，该吃什么药，哪一只该吃什么。」
 
 这些事情商量了好一阵，写下来又花了好一阵。后来呢，等婴儿车上那一层新漆快要干透，他们的衬衫袜子也都洗好补好，摊在厨房窗台上只等打包裹扎，比尔先生却干出了什么事？一天早上出门去，回来时竟带回来一只素不相识的腊肠犬。
 
@@ -6279,7 +6275,7 @@ This admiration of the cleverness by which he himself had been cheated set Dicki
 
 「咱们这趟徒步远游。一路的花销都是自己掏的？没白吃白拿过人家的？」
 
-「我想你总该更明白我的为人，」比尔一脸正气地说；「打从办完那次『集会』、改行做起狗生意起，讨饭的那一套我就一句没沾过。」
+「我想你总该更明白我的为人，」比尔一脸正气地说；「打从学罗利那一回铺外套、改行做起狗生意起，讨饭的那一套我就一句没沾过。」
 
 ===Original===
 “Nor yet no dealings with that redheaded chap what I never see?”
@@ -6497,7 +6493,7 @@ Remembrance showed him the father who had leaned on his shoulder as they walked 
 
 「我的意思：*去吧*，」迪基说。「我敢打赌，他要是活着，见了你准像一礼拜里过三个礼拜天那么乐。你从前是他的小儿子，不是吗？」
 
-「是啊，」比尔说；「他给阿登勋爵（Lord Arden）手下的一个人当赶车帮手。他常让我骑在高头大拉车上。他当年是个又体面又精神的汉子。」
+「是啊，」比尔说；「他给阿登勋爵（Lord Arden）手下的一个人当赶车帮手。他常让我骑在高头大拉车马上。他当年是个又体面又精神的汉子。」
 
 ===Original===
 To hear the name of Arden on Beale’s lips gave Dickie a very odd, half-pleasant, half-frightened feeling. It seemed to bring certain things very near.
@@ -6637,7 +6633,7 @@ So then they had dinner, when the old man had set down the frying-pan expressly 
 
 他回去的时候，老人正对着灶火煎牛排，比尔在水槽边，用漏勺滤着夏天的卷心菜，仿佛他一辈子都住在这里，从没在别处待过。他也只穿着衬衫，外套和帽子挂在后门后头。
 
-老人特意放下煎锅，郑重其事地跟迪基握了手，说：「这就是你跟我说起的那个孩子。是啊，是啊。」然后他们才吃晚饭。晚饭好得很，除了牛排和蔬菜，还有凉的醋栗馅酥饼。厨房里舒适而暖和，只是有些暗，因为绕着窗户长了一丛白色的攀缘蔷薇。饭后，两个大人坐在太阳底下抽烟；迪基自得其乐，教那只猎犬和特鲁明白：它们俩谁也不是该挨咆哮的狗。迪基刚为着特鲁那副蔫头耷脑的臭脸、那四只直挺挺戳在地上的爪子仰头大笑，忽然觉得老人那只干枯多皱的手托到了自己下巴底下。
+老人特意放下煎锅，郑重其事地跟迪基握了手，说：「这就是你跟我说起的那个孩子。是啊，是啊。」然后他们才吃午饭。午饭好得很，除了牛排和蔬菜，还有凉的醋栗馅酥饼。厨房里舒适而暖和，只是有些暗，因为绕着窗户长了一丛白色的攀缘蔷薇。饭后，两个大人坐在太阳底下抽烟；迪基自得其乐，教那只猎犬和特鲁明白：它们俩谁也不是该挨咆哮的狗。迪基刚为着特鲁那副蔫头耷脑的臭脸、那四只直挺挺戳在地上的爪子仰头大笑，忽然觉得老人那只干枯多皱的手托到了自己下巴底下。
 
 ===Original===
 “Let’s ’ave a look at you,” he said, and peered closely at the child. “Where’d you get that face, eh? What did you say your name was?”
@@ -6740,7 +6736,7 @@ Elfrida hugged him again, and said no more about the foot. Instead, she said, �
 
 迪基脸红了。「我的脚一向就是这样的，」他说，「在当今（Nowadays）的时代里。咱们在魔法的岁月里见面的时候，我跟别人一样，不是吗？」
 
-埃尔弗里达又抱了抱他，脚的事就再没提。她改口说：「哦，真的真的在这儿找到了你，多叫人高兴啊！我们还当你不是真的呢，因为我们照你给我们的那张招贴上印的地址给你写了信，信却给退了回来，信皮上批着『查无此人』。」
+埃尔弗里达又抱了抱他，脚的事就再没提。她改口说：「哦，真的真的在这儿找到了你，多叫人高兴啊！我们还当你不是真的呢，因为我们照你给我们的那张账单上印的地址给你写了信，信却给退了回来，信皮上批着『查无此人』。」
 
 ===Original===
 “What address was it?” Dickie asked.
@@ -6762,7 +6758,7 @@ So they went up and sat among the furze bushes, and Dickie told them all his sto
 ===Chinese===
 「咱们上丘陵草地上去吧，」埃尔弗里达说，「坐下来，你把事事从头到尾都讲给我们听。」
 
-于是他们上了坡，在金雀花丛中坐下，迪基把自己的身世从头讲了一遍——讲的部分，恰是我已经讲给你们听的那些。这花了很长时间。随后他们又互相提醒起当初在魔法世界、也就是梦的世界里相识的经过，还有迪基怎样帮他们救回了父亲——这确实是真的，只是我一直没有工夫讲给你们听；不过这一切全都写在《阿登之家》（The House of Arden）里了。
+于是他们上了坡，在荆豆丛中坐下，迪基把自己的身世从头讲了一遍——讲的部分，恰是我已经讲给你们听的那些。这花了很长时间。随后他们又互相提醒起当初在魔法世界、也就是梦的世界里相识的经过，还有迪基怎样帮他们救回了父亲——这确实是真的，只是我一直没有工夫讲给你们听；不过这一切全都写在《阿登之家》（The House of Arden）里了。
 
 ===Original===
 “But our magic is all over now,” said Edred sadly. “We had to give up ever having any more magic, so as to get father back. And now we shall never find the treasure or be able to buy back the old lands and restore the Castle and bring the water back to the moat, and build nice, dry, warm, cozy cottages for the tenants. But we’ve got father.”
@@ -6784,9 +6780,9 @@ And in the middle of the explanation a shadow fell on the children and the Tinkl
 
 “Introduce your friend, Edred.”
 ===Chinese===
-「你的魔法是什么？」埃德雷德问。迪基掏出叮铃（Tinkler）、白图章和月籽（moonseeds），摆在草皮上，讲给他们听。
+「你的魔法是什么？」埃德雷德问。迪基掏出叮铃（Tinkler）、白印章（white seal）和月籽（moonseeds），摆在草皮上，讲给他们听。
 
-讲解讲到一半，一片影子罩住了孩子们、叮铃、月籽和白图章，一位高大英俊的绅士正低头望着他们，说道——
+讲解讲到一半，一片影子罩住了孩子们、叮铃、月籽和白印章，一位高大英俊的绅士正低头望着他们，说道——
 
 「介绍一下你的朋友，埃德雷德。」
 
@@ -6797,7 +6793,7 @@ And in the middle of the explanation a shadow fell on the children and the Tinkl
 
 “I am very well, I thank you,” said Lord Arden. “And where did you spring from? You are not a native of these parts, I think?”
 ===Chinese===
-「哦，迪基，这是我爸爸，」埃德雷德叫着，连爬带站地起来。迪基又飞快地补了一句：「我叫迪基·哈丁。」迪基因拄着拐杖，起身慢了些，阿登勋爵（Lord Arden）便俯下身来伸手搀他。这个衣衫寒碜的跛脚孩子站起身来，并不像穷人家孩子受过的教导那样抬手摸一摸前额行礼，反而伸出手来说——他心里想必微微吃了一惊——
+「哦，迪基，这是我爸爸，」埃德雷德叫着，连爬带站地起来。迪基又飞快地补了一句：「我叫迪基·哈丁。」迪基因拄着拐杖，起身慢了些，阿登勋爵（Lord Arden）便俯下身来伸手搀他。阿登勋爵心里想必微微吃了一惊——这个衣衫寒碜的跛脚孩子站起身来，并不像穷人家孩子受过的教导那样抬手摸一摸前额行礼，反而伸出手来说——
 
 「您好，阿登勋爵。」
 
@@ -6814,7 +6810,7 @@ Dickie answered honestly and straightforwardly. Only of course he did not tell a
 
 阿登勋爵在草皮上挨着他们坐下，问了迪基许多问题：生在什么地方，一向跟什么人过活，见过些什么，做过些什么，经历过些什么。
 
-迪基答得老老实实、直截了当。当然，魔法的事他只字未提，也没说在那个魔法世界里，他同阿登勋爵的孩子们是朋友，还是表亲。他们交谈的整个过程里，阿登勋爵的目光一直停在他脸上，只有视线偶尔飘到叮铃和白图章上去的时候例外。有一回他把这两样东西拿起来，端详上面的纹章。
+迪基答得老老实实、直截了当。当然，魔法的事他只字未提，也没说在那个魔法世界里，他同阿登勋爵的孩子们是朋友，还是表亲。他们交谈的整个过程里，阿登勋爵的目光一直停在他脸上，只有视线偶尔飘到叮铃和白印章上去的时候例外。有一回他把这两样东西拿起来，端详上面的纹章。
 
 ===Original===
 “Where did you get these?” he asked.
@@ -6825,7 +6821,7 @@ At last Elfrida put her arms round her father’s neck and whispered. “I know 
 ===Chinese===
 「这些东西你是从哪儿得来的？」他问。
 
-迪基讲了。然后阿登勋爵把图章和叮铃递还给他，又接着问他的话。
+迪基讲了。然后阿登勋爵把印章和叮铃递还给他，又接着问他的话。
 
 终于，埃尔弗里达搂住爸爸的脖子，跟他咬起耳朵来。「我知道这不合礼数，可迪基不会介意的，」她在咬耳朵之前先这么声明了一句。
 
@@ -7130,7 +7126,7 @@ And with that it vanished altogether, and the darkness with it; and there were t
 
 “I’ll tell you what,” said Dickie. And then the dinner bell rang, and they had to go without Dickie’s telling them what, and to eat roast mutton and plum-pie, and behave as though they were just ordinary children to whom no magic had ever happened. There was little chance of more talk that day.
 ===Chinese===
-话音一落，那形象整个儿消失了，黑暗也随之散去；塔楼那间屋子的地板上，只有三个孩子，和叮铃、白图章、月籽，还有一片阳光。
+话音一落，那形象整个儿消失了，黑暗也随之散去；塔楼那间屋子的地板上，只有三个孩子，和叮铃、白印章、月籽，还有一片阳光。
 
 「这可真管用，」埃德雷德讥诮地说。「说得倒轻巧，好像知道哪儿『不可能』，就比知道哪儿『可能』容易似的。」
 
@@ -7290,7 +7286,7 @@ They looked for Dickie to right and left and here and there under bushes, and by
 And so, when Edred and Elfrida came down to breakfast, Mrs. Honeysett met them with the news that Dickie was lost and their father still out looking for him.
 
 ===Chinese===
-他们左左右右、到处寻找迪基——灌木底下，栅门旁、树篱边，又提心吊胆地搜了那座小小的旧白垩采石场。白色的月亮很晚才升起来帮他们的忙。可他们没有找到他。他们叫醒了村里十几个人加入搜寻；老比尔自己熟悉方圆五英里内的每一寸地皮，也带着那条熟识方圆十英里每一寸地皮的猎犬出了门。特拉斯蒂（True）急得在屋里屋外、园子里乱窜，呜呜地哀叫，叫得那么凄惨，米莉亚只好把它拴了起来，它就一直被拴着。
+他们左左右右、到处寻找迪基——灌木底下，栅门旁、树篱边，又提心吊胆地搜了那座小小的旧白垩采石场。白色的月亮很晚才升起来帮他们的忙。可他们没有找到他。他们叫醒了村里十几个人加入搜寻；老比尔自己熟悉方圆五英里内的每一寸地皮，也带着那条熟识方圆十英里每一寸地皮的猎犬出了门。特鲁（True）急得在屋里屋外、园子里乱窜，呜呜地哀叫，叫得那么凄惨，米莉亚只好把它拴了起来，它就一直被拴着。
 
 就这样，埃德雷德和埃尔弗里达下楼来吃早饭时，哈尼塞特太太（Mrs. Honeysett）迎面带来的消息是：迪基失踪了，他们的父亲还在外面找他。
 
@@ -7826,7 +7822,7 @@ He pressed his thumb on the latch and opened the door very softly. Something mov
 ===Chinese===
 那天深夜，阿登勋爵为寻找失踪的迪基白白奔波了一整天，回到家倒头睡了；等大家都睡熟了，埃德雷德爬起来穿好衣裳。他把卧室的蜡烛和火柴装进口袋，蹑手蹑脚下了楼，出了家门，朝比尔家走去。这一路走得又慢又揪心。楼梯上，他不止一次觉得身后有级楼梯吱呀响了一声；走在路上，他一次又一次仿佛听见身后有轻轻的脚步声嚓嚓作响；当然，他回头看时，一个人影也没有。于是他很快拿定主意：老回头张望是胆小鬼的行径，再说，那样只会叫自己更害怕。所以他只管稳稳地往前走，对比尔家门前那丛野蔷薇旁边的一团黑影毫不理会——那团黑影活像有人蹲伏在暗处。
 
-他用拇指按住门闩，轻轻推开门。屋里有什么东西动了一下，铁链哗啦响。埃德雷德的心不自在地轻轻一跳。原来只是特拉斯蒂，站起来迎接客人呢。他看清了那团狗的白影，朝它走去，摸到铁链，从墙上的环钉上摘下来，又走出来随手带上门，特拉斯蒂心甘情愿地跟在后面。他又狐疑地看了看那丛大野蔷薇的影子，可狗一点不安的样子也没有，埃德雷德便知道没什么可怕的。说实话，特拉斯蒂是他最大的安慰。后来他告诉埃尔弗里达，这一切全亏了特拉斯蒂；他确信，若没有那位好伙伴，他绝走不下去。
+他用拇指按住门闩，轻轻推开门。屋里有什么东西动了一下，铁链哗啦响。埃德雷德的心不自在地轻轻一跳。原来只是特鲁，站起来迎接客人呢。他看清了那团狗的白影，朝它走去，摸到铁链，从墙上的环钉上摘下来，又走出来随手带上门，特鲁心甘情愿地跟在后面。他又狐疑地看了看那丛大野蔷薇的影子，可狗一点不安的样子也没有，埃德雷德便知道没什么可怕的。说实话，特鲁是他最大的安慰。后来他告诉埃尔弗里达，这一切全亏了特鲁；他确信，若没有那位好伙伴，他绝走不下去。
 
 ===Original===
 True followed at the slack chain’s end till they got to the milestone, and then suddenly he darted ahead and took the lead, the chain stretched taut, and the boy had all his work cut out to keep up with the dog. Up the hill they went on to the downs, and in and out among the furze bushes. The night was no longer dark to Edred. His eyes had got used to the gentle starlight, and he followed the dog among the gorse and brambles without stumbling and without hurting himself against the million sharp spears and thorns.
@@ -7834,9 +7830,9 @@ True followed at the slack chain’s end till they got to the milestone, and the
 Suddenly True paused, sniffed, sneezed, blew through his nose and began to dig.
 
 ===Chinese===
-特拉斯蒂松着链子在前面跟着，一直走到里程碑；到了那儿，它忽然蹿到前头领起路来，链子绷得笔直，小男孩得使足了劲才跟得上狗。他们上了山，走上丘陵地，在金雀花丛里钻进钻出。夜对埃德雷德来说不再黑了。他的眼睛已经适应了温柔的星光，跟着狗在荆棘和金雀花丛中穿行，没有跌一跤，也没有被千百万根尖矛和棘刺扎伤。
+特鲁松着链子在前面跟着，一直走到里程碑；到了那儿，它忽然蹿到前头领起路来，链子绷得笔直，小男孩得使足了劲才跟得上狗。他们上了山，走上丘陵地，在荆豆丛里钻进钻出。夜对埃德雷德来说不再黑了。他的眼睛已经适应了温柔的星光，跟着狗在荆棘和荆豆丛中穿行，没有跌一跤，也没有被千百万根尖矛和棘刺扎伤。
 
-忽然，特拉斯蒂停住了，嗅了嗅，打了个喷嚏，鼻子呼哧呼哧地喷气，接着刨起土来。
+忽然，特鲁停住了，嗅了嗅，打了个喷嚏，鼻子呼哧呼哧地喷气，接着刨起土来。
 
 ===Original===
 “Come on, come on, good dog,” said Edred, “come on, True,” for his fancy pictured Dickie a prisoner in some lonely cottage, and he longed to get to it and set him free and get safe back home with him. So he pulled at the chain. But True only shook himself and went on digging. The spot he had chosen was under a clump of furze bigger than any they had passed. The sharp furze-spikes pricked his nose and paws, but True was not the dog to be stopped by little things like that. He only stopped every now and then to sneeze and blow, and then went on digging.
@@ -7848,13 +7844,13 @@ Edred remembered the knife he had brought. It was the big pruning-knife out of t
 But no one answered. Only True sneezed and snuffed and blew and went on digging.
 
 ===Chinese===
-「快点，快点，好狗，」埃德雷德说，「快点，特拉斯蒂。」他满脑子想的是迪基被囚在一座荒僻的村舍里，一心盼着赶到那儿救他出来，再平平安安地同他一起回家。于是他拽了拽链子。可特拉斯蒂只是抖了抖身子，接着刨。它挑中的地方在一丛金雀花底下，比他们一路经过的哪一丛都大。尖利的金雀花刺扎着它的鼻子和爪子，可特拉斯蒂不是那种会被这点小玩意儿拦住的狗。它只是时不时停下来打喷嚏、呼哧两声，然后接着刨。
+「快点，快点，好狗，」埃德雷德说，「快点，特鲁。」他满脑子想的是迪基被囚在一座荒僻的村舍里，一心盼着赶到那儿救他出来，再平平安安地同他一起回家。于是他拽了拽链子。可特鲁只是抖了抖身子，接着刨。它挑中的地方在一丛荆豆底下，比他们一路经过的哪一丛都大。尖利的荆豆刺扎着它的鼻子和爪子，可特鲁不是那种会被这点小玩意儿拦住的狗。它只是时不时停下来打喷嚏、呼哧两声，然后接着刨。
 
-埃德雷德想起了他带来的刀。那是大厅抽屉里的大修枝刀。他把刀抽出来，想砍掉几根金雀花的枝子。说不定迪基正被捆着，藏在金雀花丛当中呢。
+埃德雷德想起了他带来的刀。那是大厅抽屉里的大修枝刀。他把刀抽出来，想砍掉几根荆豆的枝子。说不定迪基正被捆着，藏在荆豆丛当中呢。
 
 「迪基，」他轻轻地喊，「迪基。」
 
-可没有人应声。只有特拉斯蒂打着喷嚏、嗅着、喷着气，一个劲儿地刨。
+可没有人应声。只有特鲁打着喷嚏、嗅着、喷着气，一个劲儿地刨。
 
 ===Original===
 So then Edred took hold of a branch of furze to cut it, and it was loose and came away in his hand without any cutting. He tried another. That too was loose. He took off his jacket and threw it over his hands to protect them, and seizing an armful of furze pulled, and fell back, a great bundle of the prickly stuff on top of him. True was pulling like mad at the chain. Edred scrambled up; the furze he had pulled away disclosed a hole, and True was disappearing down it. Edred saw, as the dog dragged him close to the hole, that it was a large one, though only part of it had been uncovered. He stooped to peer in, his foot slipped on the edge, and he fell right into it, the dog dragging all the time.
@@ -7864,11 +7860,11 @@ So then Edred took hold of a branch of furze to cut it, and it was loose and cam
 Then Edred was glad of his bedroom candle. He pulled it out and lighted it and blinked, perceiving almost at once that he was in the beginning of an underground passage. He looked up; he could see above him the stars plain through a net of furze bushes. He stood up and True went on. Next moment he knew that he was in the old smugglers’ cave that he and Elfrida had so often tried to find.
 
 ===Chinese===
-于是埃德雷德抓住一根金雀花枝想砍断它，谁知那枝子是活的，没用刀就随手脱落下来。他又试一根，也是活的。他脱下外衣裹住两手护着，抱住一大捧金雀花用力一拽，整个人仰面摔倒，一大捆带刺的东西压在他身上。特拉斯蒂疯了似的拽着链子。埃德雷德爬起来；他拽掉的金雀花露出一个洞口，特拉斯蒂正往洞里钻。狗把他拖到洞口近旁时，他看清那是个大洞，虽然才扒开了一部分。他弯腰朝里张望，脚在洞边上滑了一下，整个人栽了进去——狗还在一个劲儿地拖。
+于是埃德雷德抓住一根荆豆枝想砍断它，谁知那枝子是活的，没用刀就随手脱落下来。他又试一根，也是活的。他脱下外衣裹住两手护着，抱住一大捧荆豆用力一拽，整个人仰面摔倒，一大捆带刺的东西压在他身上。特鲁疯了似的拽着链子。埃德雷德爬起来；他拽掉的荆豆露出一个洞口，特鲁正往洞里钻。狗把他拖到洞口近旁时，他看清那是个大洞，虽然才扒开了一部分。他弯腰朝里张望，脚在洞边上滑了一下，整个人栽了进去——狗还在一个劲儿地拖。
 
-「停下，特拉斯蒂；趴下，听话！」他说。狗停住了，虽然链子还绷得紧紧的。
+「停下，特鲁；趴下，听话！」他说。狗停住了，虽然链子还绷得紧紧的。
 
-这时埃德雷德庆幸自己带了卧室的蜡烛。他掏出来点上，眨着眼睛，几乎立刻就看出自己正处在一座地下通道的入口。他抬头望，头顶上能清清楚楚地看见星星，隔着一层金雀花织成的网。他站起身，特拉斯蒂继续往前走。转眼间他明白了，这就是那座走私贩子的老岩洞——他和埃尔弗里达找过多少回都没找到的那个。
+这时埃德雷德庆幸自己带了卧室的蜡烛。他掏出来点上，眨着眼睛，几乎立刻就看出自己正处在一座地下通道的入口。他抬头望，头顶上能清清楚楚地看见星星，隔着一层荆豆织成的网。他站起身，特鲁继续往前走。转眼间他明白了，这就是那座走私贩子的老岩洞——他和埃尔弗里达找过多少回都没找到的那个。
 
 ===Original===
 The dog and the boy went on, along a passage, down steps cut in the rock, through a rough, heavy door, and so into the smugglers’ cave itself, an enormous cavern as big as a church. Out of an opening at the upper end a stream of water fell, and ran along the cave clear between shores of smooth sand.
@@ -7886,9 +7882,9 @@ True gave a bound that jerked the chain out of Edred’s hand, and leaped upon t
 
 而在水边不远的沙地上，躺着一个黑黑的东西。
 
-特拉斯蒂猛地一蹿，链子从埃德雷德手里挣脱出去，它扑到那个黑黑的东西身上，又舔又呜咽，发出小狗满心挚爱与欢喜的细细哀鸣。原来那黑黑的东西就是迪基，睡得正香。他被绳索捆着，那只可怜的跛脚同另一只脚捆得紧紧的，两条胳膊也捆着。这会儿他醒了。
+特鲁猛地一蹿，链子从埃德雷德手里挣脱出去，它扑到那个黑黑的东西身上，又舔又呜咽，发出小狗满心挚爱与欢喜的细细哀鸣。原来那黑黑的东西就是迪基，睡得正香。他被绳索捆着，那只可怜的跛脚同另一只脚捆得紧紧的，两条胳膊也捆着。这会儿他醒了。
 
-「趴下，特拉斯蒂！」他说。「别出声！嘘！」
+「趴下，特鲁！」他说。「别出声！嘘！」
 
 「他们在哪儿——那一男一女？」埃德雷德悄声问。
 
@@ -7962,7 +7958,7 @@ The tale of Dickie’s rescue from the cave was the talk of the countryside. Tru
 
 迪基心里转了好些念头，紧紧地握了握对方的手。
 
-迪基从岩洞获救的故事成了乡里乡外的谈资。特拉斯蒂受尽称赞，埃德雷德受的称赞更多。怎么旁人就没想到放狗去循味追踪呢？埃德雷德说，这多半是特拉斯蒂的功劳。人们于是又夸他谦逊。可是那一夜，埃德雷德穿行在黑暗里去救他的堂兄，这要付出多大的代价——除了也许埃尔弗里达，谁也不明白。
+迪基从岩洞获救的故事成了乡里乡外的谈资。特鲁受尽称赞，埃德雷德受的称赞更多。怎么旁人就没想到放狗去循味追踪呢？埃德雷德说，这多半是特鲁的功劳。人们于是又夸他谦逊。可是那一夜，埃德雷德穿行在黑暗里去救他的堂兄，这要付出多大的代价——除了也许埃尔弗里达，谁也不明白。
 
 ===Original===
 Edred’s father and Mrs. Honeysett agreed that Edred had done it in the delirium of a fever, brought on by his anxiety about his friend and playmate. People do, you know, do odd things in fevers that they would never do at other times.
@@ -8018,7 +8014,7 @@ Once they went over to Talbot Court, and saw the secret place where Edward Talbo
 
 没有哪个孩子的天性会没完没了地惦念过去或未来。孩子活在当下。迪基住在阿登，爱着它，乐在其中；阿登勋爵还给他买了一匹小马，那条瘸腿便几乎不再是什么拖累。另外两个孩子有一辆驴车，三个人便做出种种有趣的远行来。
 
-有一回他们过河去了塔尔博特府（Talbot Court），见到了那处密藏的地方——三代之前，爱德华·塔尔博特（Edward Talbot）曾把自己偷走阿登家婴儿的供状藏在里面。他们也见到了塔尔博特夫人的画像，她未出嫁时原是位阿登家的小姐。画上她穿一件玫瑰红的织锦袍，配着绿绸衬裙，扑了粉的头发架在大大的垫托上高高挽起；可她的眼睛、她的嘴，分明就是德普特福德的迪基的眼睛。
+有一回他们去了塔尔博特府（Talbot Court），见到了那处密藏的地方——三代之前，爱德华·塔尔博特（Edward Talbot）曾把自己偷走阿登家婴儿的供状藏在里面。他们也见到了塔尔博特夫人的画像，她未出嫁时原是位阿登家的小姐。画上她穿一件玫瑰红的织锦袍，配着绿绸衬裙，扑了粉的头发架在大大的垫托上高高挽起；可她的眼睛、她的嘴，分明就是德普特福德的迪基的眼睛。
 
 ===Original===
 Lady Talbot was very charming to the children, played hide-and-seek with them, and gave them a delightful and varied tea in the yew arbor.
@@ -8178,11 +8174,11 @@ He paused a moment before he decided to answer her without reserve.
 They got there first. The stream, knowing its own mind better and better as it recognized its old road, reached the Castle, and by dinnertime all the grass round the Castle was under water. By teatime the water in the moat was a foot or more deep, and when they got up next morning the Castle was surrounded by a splendid moat fifty feet wide, and a stream ran from it, in a zigzag way it is true, but still it ran, to the lower arch under the mound, and disappeared there, to run underground into the sea. They enjoyed the moat for one whole day, and then the stream was dammed again and condemned to run underground till next spring, by which time the walls of the Castle would have been examined and concrete laid to their base, lest the water should creep through and sap the foundations.
 
 ===Chinese===
-「我相信迪基*就是*阿登勋爵，」埃尔弗里达开了头；她究竟还会不会接着讲出理由——连莫迪耶斯特瓦普（Mouldiestwarp）讲给迪基听的那整个故事都算上——我说不准；可就在那一刻，洞里响起一阵轰隆奔涌的吼声，一道亮银的闪光掠过山坡上那黑黢黢的豁口。囚禁了许久的光华迸发了出来。溪水一跃而出，漫过干草，左一股右一股，直到细小的波浪拍上他们脚下的小丘——「像沙堆城堡似的」，埃尔弗里达说。水摊开成一面湖，越摊越宽；可是不多时便又聚拢起来，开始往山下爬，在小丘间曲一曲、绕一绕，越流越深。
+「我相信迪基*就是*阿登勋爵，」埃尔弗里达开了头；她究竟还会不会接着讲出理由——连莫迪斯特瓦普（Mouldiestwarp）讲给迪基听的那整个故事都算上——我说不准；可就在那一刻，洞里响起一阵轰隆奔涌的吼声，一道亮银的闪光掠过山坡上那黑黢黢的豁口。囚禁了许久的光华迸发了出来。溪水一跃而出，漫过干草，左一股右一股，直到细小的波浪拍上他们脚下的小丘——「像沙堆城堡似的」，埃尔弗里达说。水摊开成一面湖，越摊越宽；可是不多时便又聚拢起来，开始往山下爬，在小丘间曲一曲、绕一绕，越流越深。
 
 「来，心肝儿，咱们往护城河那儿跑。拼足了劲儿跑，咱们准头一个到，」埃尔弗里达的父亲说。他牵着小女儿的手跑了起来。
 
-果真是他们头一个到。溪水认出了自己的故道，越来越有主见，一路奔到城堡；到吃正饭的时候，城堡四周的草场全都漫在水里了。到喝茶的时候，护城河里的水深了一英尺还多；第二天早晨起身，一座五十英尺宽的堂皇护城河已经把城堡团团围住，还有一道溪水从河里流出去，弯弯曲曲是真的，可到底是在流——流到土丘下那一道较低的拱洞口，消失在那里，往地底下奔海去了。他们痛痛快快玩了护城河一整天；随后溪水又被拦住，判了下去年春天以前都在地底流刑；到那时候，城堡的墙身都将查验过，墙基要铺上混凝土，免得水渗过去，掏空了根基。
+果真是他们头一个到。溪水认出了自己的故道，越来越有主见，一路奔到城堡；到吃正饭的时候，城堡四周的草场全都漫在水里了。到喝茶的时候，护城河里的水深了一英尺还多；第二天早晨起身，一座五十英尺宽的堂皇护城河已经把城堡团团围住，还有一道溪水从河里流出去，弯弯曲曲是真的，可到底是在流——流到土丘下那一道较低的拱洞口，消失在那里，往地底下奔海去了。他们痛痛快快玩了护城河一整天；随后溪水又被拦住，判了到明年春天以前都在地底流淌；到那时候，城堡的墙身都将查验过，墙基要铺上混凝土，免得水渗过去，掏空了根基。
 
 ===Original===
 “It’s going to be a very costly business, it seems,” Elfrida heard her father say to the engineer, “and I don’t know that I ought to do it. But I can’t resist the temptation. I shall have to economize in other directions, that’s all.”
@@ -8317,7 +8313,7 @@ He was not crying, however, but thinking, thinking, thinking, and trying to find
 
 是他把堂兄妹带到这儿来的——他必须把他们平安带回去。可是怎么带呢？路上一个清静的晚上，比尔教过他怎么解开反绑在背后的手。这会儿他记起了那一课，便动手解起来——只是解得很慢。他一边解，一边想呀想呀。他怎么出去呢？柴棚他是再熟不过的。门很结实，外头上着一根山毛榉的门闩。可这柴棚的顶子，不像城堡其他屋顶那样盖着瓦，也不包着铅，而是苫的草。苫草顶的门道，迪基是懂的。他在梅德韦河（the Medway）边看人给烘花屋（oast-house）苫顶，那不是白看的。两手一得空，他站起来，摸索着去寻那些钉草用的木钉。
 
-忽然他的两手垂落下来。就算出去了，他又上哪儿去找堂兄妹呢？他只会叫叛党发现，关得更严实。他躺倒在地板上，一动不动地躺着。这是绝望。他一身机灵，到此统统算数。他把埃德雷德和埃尔弗里达带进了险境，却再也没法子把他们带回去。是他的怒气引着他去顶撞圆颅党人；为着痛快一时、泄一泄对他们的恨，他把信任他的那两个孩子搭了进去。他在那儿躺了很久很久；就算他掉了几滴泪也不要紧，柴棚里黑得很，谁也看不见他。
+忽然他的两手垂落下来。就算出去了，他又上哪儿去找堂兄妹呢？他只会叫叛党发现，关得更严实。他躺倒在地板上，一动不动地躺着。这是绝望。他一身机灵，到此全算到头了。他把埃德雷德和埃尔弗里达带进了险境，却再也没法子把他们带回去。是他的怒气引着他去顶撞圆颅党人；为着痛快一时、泄一泄对他们的恨，他把信任他的那两个孩子搭了进去。他在那儿躺了很久很久；就算他掉了几滴泪也不要紧，柴棚里黑得很，谁也看不见他。
 
 其实他并没有哭，他是在想，想，想，想找出一条活路，这时候，他听见棚子角落里响起窸窸窣窣轻轻的搔刮。他坐起来听。搔刮声继续着。他屏住了呼吸。会不会有人正设法进来救他？胡说，当然不过是一只耗子。可就在下一刻，一个声音贴着他响起来，惊得他浑身一哆嗦，险些叫出声来。
 
@@ -8345,15 +8341,15 @@ The three children hugged each other, and then turned to the Mouldiwarp.
 “The old way,” he said; and from the sky above a swan carriage suddenly swooped. “In with you,” said the Mouldiwarp; “swan carriages can take you from one time to another just as well as one place to another. But we don’t often use ’em—’cause why? swans is dat contrary dey won’t go invisible not for no magic, dey won’t. So everybody can see ’em. Still we can’t pick nor choose when it’s danger like dis ’ere. In with you. Be off with you. This is the last you’ll see o’ me. Be off afore the soldiers sees you.”
 
 ===Chinese===
-「待在原地，孩子，待着别动；是我呢——阿登家的老莫迪瓦普（Mouldiwarp）。你是个有胆气的好小子，我对天说，你就是。阿登家数你顶好。一家人里数一数二。」
+「待在原地，孩子，待着别动；是我呢——阿登家的老莫德瓦普（Mouldiwarp）。你是个有胆气的好小子，我对天说，你就是。阿登家数你顶好。一家人里数一数二。」
 
-「哦，莫迪瓦普，亲爱的莫迪瓦普，快救救我！是我领他们闯进来的——帮我把他们平平安安带回去吧。求你，求你，求你！」
+「哦，莫德瓦普，亲爱的莫德瓦普，快救救我！是我领他们闯进来的——帮我把他们平平安安带回去吧。求你，求你，求你！」
 
 「我会的，那还用说——急得乱了方寸可没个道理。像你这样直面过死神的愣小子，犯不上失体统，」那声音说。「我给你掘了一条小地道——掘好了的——就在这个角落里——你猫着腰、贴着地皮摸过来，就能摸着它。你顺着它爬出去，外头保管太平无事。」
 
 迪基朝着声音摸过去；果然，一如那声音说的，地上有一个洞，大小恰够他手脚并用地钻下去。
 
-「我在前头走，」莫迪瓦普说，「你跟着来。没什么可害怕的，阿登勋爵。」
+「我在前头走，」莫德瓦普说，「你跟着来。没什么可害怕的，阿登勋爵。」
 
 「我果真是阿登勋爵吗？」迪基停住问。
 
@@ -8361,11 +8357,11 @@ The three children hugged each other, and then turned to the Mouldiwarp.
 
 于是迪基手脚并用，钻进那甜软芳香的泥土里鼹鼠掘出的地道，先往下爬，再往前走，然后往上爬——转眼他们已在庭院里了。埃德雷德和埃尔弗里达也在那儿。
 
-三个孩子抱作一团，随后一齐转向莫迪瓦普。
+三个孩子抱作一团，随后一齐转向莫德瓦普。
 
 「我们怎么回家呢？」
 
-「老法子，」他说；话音未落，天上忽然俯冲下一辆天鹅车。「进去吧，」莫迪瓦普说；「天鹅车送你们从一个时代到另一个时代，同从一个地方到另一个地方一样便当。只是我们不大常用它——为什么？天鹅性子忒别扭，任凭你什么魔法，它也不肯隐形，就是不肯。于是谁都能看得见它们。可是像这样的险境，由不得我们挑拣。进去吧。快去吧。这是我最后一回见你们了。趁士兵们还没瞧见，快走。」
+「老法子，」他说；话音未落，天上忽然俯冲下一辆天鹅车。「进去吧，」莫德瓦普说；「天鹅车送你们从一个时代到另一个时代，同从一个地方到另一个地方一样便当。只是我们不大常用它——为什么？天鹅性子忒别扭，任凭你什么魔法，它也不肯隐形，就是不肯。于是谁都能看得见它们。可是像这样的险境，由不得我们挑拣。进去吧。快去吧。这是我最后一回见你们了。趁士兵们还没瞧见，快走。」
 
 ===Original===
 They squeezed into the swan carriage, all three. The white wings spread and the whole equipage rose into the air unseen by anyone but a Roundhead sentinel, who with great presence of mind gave the alarm, and was kicked for his pains, because when the guard turned out there was nothing to be seen.
@@ -8387,7 +8383,7 @@ He got it, and when he came back Dickie was on his knees by the wall, and he had
 ===Chinese===
 三个人都挤进了天鹅车。白翼一张，整个车驾腾空而起，谁也没有瞧见——只除了一个圆颅党哨兵。那哨兵机灵得很，当即发出警报，却为此白吃了一脚：卫队闻声赶到，天上什么也没有。
 
-天鹅飞得太快，孩子们根本看不见正飞向哪里；后来天鹅扑翅慢了下来，孩子们本该看得见了，却又什么也看不见，因为天已黑透。空气又冷得厉害。可是不多时，前方现出一点光，转眼间他们已在洞里，下了车，落脚的地方不多不少，正是迪基摊开月籽、叮铃（Tinkler）和白图章的那一小块地。
+天鹅飞得太快，孩子们根本看不见正飞向哪里；后来天鹅扑翅慢了下来，孩子们本该看得见了，却又什么也看不见，因为天已黑透。空气又冷得厉害。可是不多时，前方现出一点光，转眼间他们已在洞里，下了车，落脚的地方不多不少，正是迪基摊开月籽、叮铃（Tinkler）和白印章的那一小块地。
 
 天鹅车扇着翅膀，飒飒作响，回身往洞穴深处去了；孩子们尽快往山下走——其实快不了，因为迪基那条可怜的瘸腿。方才用小剑杀了一个克伦威尔部下的那个男孩，是不瘸的。
 
@@ -8503,7 +8499,7 @@ The cheers went up, given with a good heart.
 ===Chinese===
 那位律师是骑脚踏车来的，这会儿蹬上车，赛跑似的飞驰而去，去叫克利夫维尔（Cliffville）的银行来把宝藏运走，并带上警察来看守，直到宝藏安然进了银行的地下金库。
 
-「我这个人呢，」他临走前说，「胆子比孩子大，心思倒也够缜密，我要求你们：我回来之前，一件也别往外搬；警察没到，谁也别离开进口去守着。」
+「我这个人呢，」他临走前说，「心里还留着几分孩子气，心思倒也够缜密，所以求你们：我回来之前，一件也别往外搬；警察没到，可千万别撤了洞口的守卫。」
 
 于是，宝藏重见天日的那一刻，围着看的，有警察，有银行的经理们，有全体仆人，有全家上下，有比尔一家（the Beales）和特鲁（True），还有半个村子的人——他们听说城堡里出了稀奇事，早已从那扇如今无人把守的大门蜂拥而入。
 
@@ -8627,8 +8623,8 @@ The boys kissed shyly and awkwardly.
 
 ===Chinese===
 「我受不了，」埃尔弗里达说，呜咽一下子涌了上来。「我受不了，我也不依。」
-「我又不是真死了，傻瓜，」理查德对她说。「我们总有一天一定要重逢的。彼此相爱的人，想不重逢都不成。老保姆就是这么跟我说的，她什么都知道。再见了，埃尔弗里达。」他吻了她。「再见，埃德雷德，老伙计。你若不介意，我也想亲亲你。我知道男孩儿们不兴这样，可在我要去的那种年代，男人跟男人是亲吻的。雷利和德雷克（Raleigh and Drake）就亲过，你知道的。」
-两个男孩儿又羞又怯、笨手笨脚地吻了他。
+「我又不是真死了，傻瓜，」理查德对她说。「我们总有一天一定要重逢的。彼此相爱的人，想不重逢都不成。老保姆就是这么跟我说的，她什么都知道。再见了，埃尔弗里达。」他吻了她。「再见，埃德雷德，老伙计。你若不介意，我也想亲亲你。我知道男孩儿们不兴这样，可在我要去的那种年代，男人跟男人是亲吻的。罗利和德雷克（Raleigh and Drake）就亲过，你知道的。」
+两个男孩儿又羞又怯、笨手笨脚地互相亲了亲。
 
 ===Original===
 “And now, goodbye,” said Richard, and stepped inside the crossed triangles of moonseeds.

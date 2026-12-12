@@ -1,4 +1,4 @@
-## To My Lord and Master / 致我的主（Lord）与夫子
+## To My Lord and Master / 致我的主与夫子
 ===Original===
 
 Imagination cannot rise above thee;

@@ -192,8 +192,6 @@ Ritter looked at him blankly for a half-second, then grinned ruefully.
 ===Chinese===
 「想过，很短暂；几乎立刻就撇开了，」兰德告诉她，「理由有两条。其一，倘若真是自杀，弗莱明太太断不愿让人往深里捅咕；顺水推舟当作意外了结，她求之不得。其二，我怀疑，一个像弗莱明那样自负于枪械学问的人，肯不肯让自己那一枪被认作意外。反正我敢打包票，我是不愿让朋友们满处念叨：『好个糊涂蛋，居然不知道枪里有子弹！』我甚至怀疑，他连指望旁人相信那是场意外，都不肯。」他摇了摇头。「不。我所能得出的唯一推断是：有人谋杀了弗莱明，然后伪造出证据，意在表明这是一场意外。」他站起身。「我去去就回；我不在的这阵子，你们俩好好琢磨琢磨。」
 
----
-
 ===Original===
 Carter Tipton had his law-office on the floor above the Tri-State Detective Agency. He handled all Rand’s not infrequent legal involvements, and Rand did all his investigating and witness-chasing; annually, they compared books to see who owed whom how much. Tipton was about five years Rand’s junior, and had been in the Navy during the war. He was frequently described as New Belfast’s leading younger attorney and most eligible bachelor. His dark, conservatively cut clothes fitted him as though they had been sprayed on, he wore gold-rimmed glasses, and he was so freshly barbered, manicured, valeted and scrubbed as to give the impression that he had been born in cellophane and just unwrapped. He leaned back in his chair and waved his visitor to a seat.
 

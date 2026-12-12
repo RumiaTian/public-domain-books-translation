@@ -246,9 +246,10 @@ We had observed that the water, like that of most streams that take their rise i
 "'Wat's de matter wid yer?' said de yuther man w'en Ben didn' 'spon'. 'Wat jedge er member er de legislater er hotelkeeper does you b'long ter dat you can't speak ter a man w'en he says hoddy ter yer?'
 
 ===Chinese===
+
 「可小皮特看了他一眼，就又哭又嚎，又踢又咬又抓。本惊得手都软了，抱他不住；孩子从他手里滑脱，撒开两条腿，能跑多快跑多快地朝家里奔去。
 
-「可怜的本越想越糊涂。他打死也想不明白到底出了什么岔子。谁都不肯认他。他垂头丧气地往前挪，一个黑人打路上过来，到了近前他都没觉察；人家道了声「你好哇」，他也没听见。
+「可怜的本越想越糊涂。他打死也想不明白到底出了什么岔子。谁都不肯认他。他垂头丧气地往前挪，一个黑人打路上过来，到了近前他都没觉察；人家道了声『你好哇』，他也没听见。
 
 「『你是怎么了？』见本不搭腔，那人说，『你是哪门子大人物——归哪位法官啊、州议会的议员啊，还是哪位客栈老板管着——人家道声好，你都不屑应一下？』
 
@@ -306,9 +307,10 @@ We had observed that the water, like that of most streams that take their rise i
 "Atter he got ober his grievin' spell he 'mence ter wonder w'at Mars Marrabo meant by callin' 'im yaller, an' ez long ez nobody didn' seem ter keer whuther dey seed 'im er not, he went down by de crick in broad daylight, an' kneel down by de water an' looked at his face. Fus' he didn' reco'nize hisse'f an' glanshed back ter see ef dey wa'n't somebody lookin' ober his shoulder—but dey wa'n't. An' w'en he looked back in de water he seed de same thing—he wa'n't black no mo', but had turnt ter a light yaller.
 
 ===Chinese===
+
 「马拉博老爷赶着车走了，把可怜的本撂在那里，半死不活。他爬回灌木丛，趴在地上，哭得像个娃娃。他没有了老婆，没有了孩子，没有了朋友，也没有了主人——有主人的时候，他倒是巴不得没有；可如今自家的主人不认他，把他这样一脚踢开，倒像是天大的罪过。在他看来，活着同死了没什么两样：他在这世上孤零零一个人，无处可去，谁见了都没有别的话，只有骂他、撵他。
 
-「悲伤的劲头过去之后，他开始琢磨：马拉博老爷说他「黄」，这话是什么意思呢？反正眼下似乎没人在意瞧不瞧他，他便在大白天走到溪边，跪在水旁，端详自己那张脸。起初他没认出那影子，还回头看是不是有谁趴在他肩膀上往下望——可身后并没有人。他再低头看水，水里还是那副模样——他不再是黑人了，已经变成了一身浅黄。
+「悲伤的劲头过去之后，他开始琢磨：马拉博老爷说他『黄』，这话是什么意思呢？反正眼下似乎没人在意瞧不瞧他，他便在大白天走到溪边，跪在水旁，端详自己那张脸。起初他没认出那影子，还回头看是不是有谁趴在他肩膀上往下望——可身后并没有人。他再低头看水，水里还是那副模样——他不再是黑人了，已经变成了一身浅黄。
 
 ===Original===
 "Ben didn' knowed w'at ter make er it fer a minute er so. Fus' he 'lowed he must hab de yaller fever, er de yaller janders, er sump'n lak dat! But he had knowed rale dark folks ter hab janders befo', an' it hadn' nebber 'fected 'em dat-a-way. But bimeby he got up o'ff'n 'is han's an' knees an' wuz stan'in' lookin' ober de crick at de clay-bank, an' wond'rin ef de clay he'd b'en eat'n' hadn' turnt 'im yaller w'en he heared sump'n say jes' ez plain ez wo'ds.

@@ -136,7 +136,8 @@ Samms thought for minutes. “No﻿ ﻿… not yet, at least. We don’t know 
 “Little enough,” Samms agreed. “Of the three main divisions, only the political aspect is at all clear. In the drug division, we know where thionite comes from and where it is processed, and Eridan may be﻿—probably is﻿—another link. On the other end, we know a lot of peddlers and a few middlemen﻿—nobody higher. We have no actual knowledge whatever as to who the higher-ups are or how they work; and it’s the bosses we want. Concerning the pirates, we know even less. ‘Murgatroyd’ may be no more a man’s name than ‘zwilnik’ is.﻿ ﻿…”
 
 ===Chinese===
-「是够少的，」萨姆斯承认。「三大板块里，只有政治这一块总算清楚。毒品这一块，我们知道塞奥尼特从哪里来、在哪里加工，而厄里丹可能——多半就是——又一环。在另一头，我们认识一大堆贩子和几个中间人——再往上就没有了。那些高层是谁、怎么运作，我们没有任何实际了解；可我们要的正是那帮头子。至于海盗，我们知道得更少。「默加特罗伊德」未必真是一个人名，正如「兹维尔尼克」也未必一样。……」
+
+「是够少的，」萨姆斯承认。「三大板块里，只有政治这一块总算清楚。毒品这一块，我们知道塞奥尼特从哪里来、在哪里加工，而厄里丹可能——多半就是——又一环。在另一头，我们认识一大堆贩子和几个中间人——再往上就没有了。那些高层是谁、怎么运作，我们没有任何实际了解；可我们要的正是那帮头子。至于海盗，我们知道得更少。『默加特罗伊德』未必真是一个人名，正如『兹维尔尼克』也未必一样。……」
 
 ===Original===
 “Before you get too far away from the subject, what are you going to do about Eridan?”
@@ -154,7 +155,8 @@ Samms thought for minutes. “No﻿ ﻿… not yet, at least. We don’t know 
 “Check. Particularly since it explains so beautifully the merry-go-round they have been on so long﻿—chasing the same packages of dope backwards and forwards so many times that the corners of the boxes got worn round. We’ve got to get the top men, and they’re smart. Which reminds me﻿—Morgan as Big Boss does not square up with the Morgan that you and Fairchild smacked down so easily when he tried to investigate the Hill. A loud-mouthed, chiseling politician might have a lockbox full of documentary evidence about party bosses and power deals and chorus girls and Martian tekkyl coats, but the man we’re after very definitely would not.”
 
 ===Chinese===
-「同意。尤其它还把他们哥俩这么久以来坐的这趟旋转木马解释得明明白白——同一批毒品包裹来回追了多少趟，连箱子的棱角都磨圆了。咱们必须抓到顶上的那些人，而他们精得很。这倒提醒我了——摩根当大老板，跟你和费尔柴尔德在他想调查「山丘」基地时轻轻松松就摁下去的那个摩根，对不上号。一个大嗓门、揩油水的政客，保险箱里也许塞满了关于党魁、权钱交易、歌舞队女郎和火星特基尔皮大衣的白纸黑字；可咱们要找的那个人，是绝对不会有的。」
+
+「同意。尤其它还把他们哥俩这么久以来坐的这趟旋转木马解释得明明白白——同一批毒品包裹来回追了多少趟，连箱子的棱角都磨圆了。咱们必须抓到顶上的那些人，而他们精得很。这倒提醒我了——摩根当大老板，跟你和费尔柴尔德在他想调查『山丘』基地时轻轻松松就摁下去的那个摩根，对不上号。一个大嗓门、揩油水的政客，保险箱里也许塞满了关于党魁、权钱交易、歌舞队女郎和火星特基尔皮大衣的白纸黑字；可咱们要找的那个人，是绝对不会有的。」
 
 ===Original===
 “You’re telling me?” This point was such a sore one that Samms relapsed into idiom. “The boys should have cracked that box a week ago, but they struck a knot. I’ll see if they know anything yet. Tune in, Rod. Ray!” He Lensed a thought at his cousin.
@@ -196,9 +198,8 @@ Samms thought for minutes. “No﻿ ﻿… not yet, at least. We don’t know 
 “Just that we have very little to go on, except for the kind of stuff they seem to like best, and the fact that even armed escorts have not been able to protect certain types of shipments of late. The escorts, too, have disappeared. But with these facts as bases, it seems to me that we could arrange something, perhaps like this.﻿ ﻿…”
 
 ===Chinese===
-「只是这么回事：我们手头的依据极少，只知道他们似乎最垂涎哪一类货物，还有近来连武装护航都保不住某些特定货运这一事实。连护航舰本身也失踪了。不过，以这些事实为基础，依我看我们完全可以布置一个局，也许像这样。……」
 
----
+「只是这么回事：我们手头的依据极少，只知道他们似乎最垂涎哪一类货物，还有近来连武装护航都保不住某些特定货运这一事实。连护航舰本身也失踪了。不过，以这些事实为基础，依我看我们完全可以布置一个局，也许像这样。……」
 
 ===Original===
 A fast, sleek freighter and a heavy battle-cruiser bored steadily through the interstellar void. The merchantman carried a fabulously valuable cargo: not bullion or jewels or plate of price, but things literally above price﻿—machine tools of highest precision, delicate optical and electrical instruments, fine watches and chronometers. She also carried First Lensman Virgil Samms.
@@ -366,7 +367,8 @@ He threw away two of his axes. The two empty arms reached out, each curling arou
 Dronvire tuned his mind to that of the pirate and probed. Although dying, the pirate captain offered fierce resistance, but the Rigellian was not alone. Attuned to his mind, working smoothly with it, giving it strengths and qualities which no Rigellian ever had had or ever would have, were the two strongest minds of Earth: that of Rod the Rock Kinnison, with the driving force, the indomitable will, the transcendent urge of all human heredity; and that of Virgil Samms, with all that had made him First Lensman.
 
 ===Chinese===
-德龙维尔把心智调谐到那海盗的频率，探了进去。海盗船长虽已垂死，抵抗却凶猛异常；但参宿七人并非孤军。与他心智相谐、运转如一、赋予他任何参宿七人从未拥有也永不会拥有的力量与特质的，是地球上两颗最强大的心智：一颗属于『磐石』罗德·金尼森，带着全部人类血统的驱动力、不屈意志与超拔冲劲；一颗属于维吉尔·萨姆斯，带着成就他首位透镜人的一切。
+
+德龙维尔把心智调谐到那海盗的频率，探了进去。海盗船长虽已垂死，抵抗却凶猛异常；但参宿七人并非孤军。与他心智相谐、运转如一、赋予他任何参宿七人从未拥有也永不会拥有的力量与特质的，是地球上两颗最强大的心智：一颗属于「磐石罗德」金尼森，带着全部人类血统的驱动力、不屈意志与超拔冲劲；一颗属于维吉尔·萨姆斯，带着成就他首位透镜人的一切。
 
 ===Original===
 “**Tell!**” that terrific triple mind demanded, with a force which simply could not be denied. “**Where are you from?** Resistance is useless; yours or that of those whom you serve. Your bases and powers are smaller and weaker than ours, since Spaceways is only a corporation and we are the Galactic Patrol. **Tell! Who are your bosses? Tell﻿—tell!**”

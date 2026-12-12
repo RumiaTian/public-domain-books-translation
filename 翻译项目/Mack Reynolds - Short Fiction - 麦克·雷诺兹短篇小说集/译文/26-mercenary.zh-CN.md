@@ -5,25 +5,7 @@
 
 ===Chinese===
 
-雇佣兵
-
 ### I / 一
-
-### I /
-
-### I /
-
-### I /
-
-### I /
-
-### I /
-
-### I /
-
-### I /
-
-### I / 
 ===Original===
 
 Joseph Mauser spotted the recruiting lineup from two or three blocks down the street, shortly after driving into Kingston. The local offices of Vacuum Tube Transport, undoubtedly. Baron Haer would be doing his recruiting for the fracas with Continental Hovercraft there if for no other reason than to save on rents. The Baron was watching pennies on this one and that was bad.
@@ -168,7 +150,7 @@ Which seemed to placate the kilted officer. He tapped his swagger stick against 
 
 乔说：“是，长官。”
 
-“真禅在上，这儿出什么事了？你们几个都超衔了是吧？”
+“真禅在上，这儿出什么事了？你们几个都镇定丸嗑过头了吧？”
 
 “没有，长官。”乔那位老兵对手咕哝道，眼睛盯着地面，活像校长面前的小学生。
 
@@ -386,19 +368,6 @@ Joe wet his lips carefully. “I think I know a way you can win.”
 
 ### II / 二
 
-### II /
-
-### II /
-
-### II /
-
-### II /
-
-### II /
-
-### II /
-
-### II / 
 ===Original===
 
 His permanent military rank the Haers had no way to alter, but they were short enough of competent officers that they gave him an acting rating and pay scale of major and command of a squadron of cavalry. Joe Mauser wasn’t interested in a cavalry command this fracas, but he said nothing. Immediately, he had to size up the situation; it wasn’t time as yet to reveal the big scheme. And, meanwhile, they could use him to whip the Rank Privates into shape.
@@ -685,17 +654,6 @@ Had she waited a few minutes he could have explained his Upper accent and his un
 
 ### III / 三
 
-### III /
-
-### III /
-
-### III /
-
-### III /
-
-### III /
-
-### III / 
 ===Original===
 
 By the time Joe Mauser called it a day and retired to his quarters he was exhausted to the point where his basic dissatisfaction with the trade he followed was heavily upon him.
@@ -962,15 +920,6 @@ Joe said flatly, “I’m going to fight my way to the top, and nothing is going
 
 ### IV / 四
 
-### IV /
-
-### IV /
-
-### IV /
-
-### IV /
-
-### IV / 
 ===Original===
 
 After routine morning duties, Joe Mauser returned to his billet and mystified Max Mainz by not only changing into mufti himself but having Max do the same.
@@ -995,7 +944,7 @@ Max Mainz was impressed. “You know,” he said. “I never been in one of thes
 
 例行的晨间勤务过后，乔·毛瑟回到驻地，自己换上便服不说，还叫马克斯·迈因茨照办，把小个子弄得一头雾水。
 
-实际上，新任勤务兵还微弱地抗议了一番。他还没从穿上自家短裙的荣耀里缓过劲来，正盼着穿着它到镇上游行炫耀呢。当然，他有他的道理。摩擦约定的日子越来越近，行家们已经开始涌入镇上，来泡在逼近的死亡的气氛里。人人都知道，卡茨基尔这样的摩擦保留地边缘的军事重镇，开战前夕是什么模样。绷紧了弦的欢快，酗酒，超衔，风气的松弛。连一个列兵军衔也能横着走。仰慕的平民买酒请你，字字句句挂在嘴上；更要紧的，眼神滢滢的娘们儿，脸上堆着压不住的欲情。这是个公认的景象，连马克斯·迈因茨也知道——女电视迷的这股心思：先跟一个男人约会，然后守在屏幕前看他杀人或者被杀。
+实际上，新任勤务兵还微弱地抗议了一番。他还没从穿上自家短裙的荣耀里缓过劲来，正盼着穿着它到镇上游行炫耀呢。当然，他有他的道理。摩擦约定的日子越来越近，行家们已经开始涌入镇上，来泡在逼近的死亡的气氛里。人人都知道，卡茨基尔这样的摩擦保留地边缘的军事重镇，开战前夕是什么模样。绷紧了弦的欢快，酗酒，镇定丸嗑过头，风气的松弛。连一个列兵军衔也能横着走。仰慕的平民买酒请你，字字句句挂在嘴上；更要紧的，眼神滢滢的娘们儿，脸上堆着压不住的欲情。这是个公认的景象，连马克斯·迈因茨也知道——女电视迷的这股心思：先跟一个男人约会，然后守在屏幕前看他杀人或者被杀。
 
 “有你穿神气军服的时候。”乔·毛瑟朝他吼。“而且明天是本地选举日。再加上全城涌进来的摩擦迷，你等着看一场你做梦没见过的狂欢吧。”
 
@@ -1133,7 +1082,7 @@ Joe Mauser flushed. Stonewall Cogswell knew what he was talking about. He’d be
 
 对方点点头，仿佛心里得出一个满意的结论。“黑尔男爵的关系，嗯？他多半许了替你活动种姓跳一级，是吧，乔？”
 
-乔·毛瑟脸上一热。“石墙”科格斯韦尔说的行话。他本人就生在中层，一路苦熬升成上等人。他的路没有乔要走的那么长，可也够长的，他清楚那攀爬有多硌脚。硌得多厉害。
+乔·毛瑟脸上一热。“石墙”科格斯韦尔深谙此道。他本人就生在中层，一路苦熬升成上等人。他的路没有乔要走的那么长，可也够长的，他清楚那攀爬有多硌脚。硌得多厉害。
 
 ===Original===
 
@@ -1197,15 +1146,6 @@ He had to cut it short. They were calling him on the address system. His aircraf
 
 ### V / 五
 
-### V /
-
-### V /
-
-### V /
-
-### V /
-
-### V / 
 ===Original===
 
 By the time they had returned to quarters, there was a message waiting for Captain Mauser. He was to report to the officer commanding reconnaissance.
@@ -1296,7 +1236,7 @@ Joe Mauser shrugged in resignation and followed him.
 
 ===Chinese===
 
-办公室里连他在内共有四个人：两个女职员在打字机前忙碌，另有巴尔特·黑尔的两个下级军官。他们对巴尔特和乔的对话似乎兴趣不大。
+办公室里另外还有四个人：两个女职员在打字机前忙碌，另有巴尔特·黑尔的两个下级军官。他们对巴尔特和乔的对话似乎兴趣不大。
 
 乔小心地舔了舔嘴唇。黑尔家的少东家是他的指挥官。他说：“长官，我心里想的是一种新花招。到这一步，我要是告诉任何人而走漏了风声，它就再也起不了效，连头一回也不行。”
 
@@ -1500,7 +1440,7 @@ Joe had figured on keeping out of the controversy with this firebrand, but now, 
 
 ===Chinese===
 
-巴尔特·黑尔冲她酸溜溜地笑。“如今的理论是，纳丁，老姑娘，像上尉这样的职业人士在攒经验，以防万一哪天同苏维埃方面真打一场大摩擦。与此同时，靠打我们私营企业社会里冒出来的公司对、工会对工会、工会对公司的摩擦，把他的训练保持得锋快。”
+巴尔特·黑尔冲她酸溜溜地笑。“如今的理论是，纳丁，老姑娘，像上尉这样的职业人士在攒经验，以防万一哪天同苏维埃方面真打一场大摩擦。与此同时，靠打我们私营企业社会里冒出来的公司对公司、工会对工会、工会对公司的摩擦，把他的训练保持得锋快。”
 
 她笑出她的轻蔑。“好一个理论！限用一九〇〇年以前盛行的武器。要是苏维埃世界同我们这边真有大战，谁当真相信两边会守着这样的军械？嗐，飞机，装甲车辆，不错，还有核武器和火箭，一夜之间全用上。”
 
@@ -1628,11 +1568,6 @@ Nadine Haer said, “Let’s look up that refreshment you were talking about. In
 
 ### VI / 六
 
-### VI /
-
-### VI /
-
-### VI / 
 ===Original===
 
 The following morning, hands on the pillow beneath his head, Joe Mauser stared up at the ceiling of his room and rehashed his session with Nadine Haer. It hadn’t taken him five minutes to come to the conclusion that he was in love with the girl, but it had taken him the rest of the evening to keep himself under rein and not let the fact get through to her.
@@ -1709,7 +1644,7 @@ Joe had put up mild argument. “I’ve heard the case made that the Lowers are 
 
 ===Chinese===
 
-纳丁·黑尔谈兴正酣，眼里闪着信念。“一套社会经济体制的反应像活物。它试图活下去，无休止地、痛苦地活下去，不管它变得多么陈腐。罗马的政治经济体制在早该被取代之后又延续了好几个世纪。格拉古兄弟那样的改革家不是被暗杀就是被排挤，好让盘根错节的势力自我延续；等到罗马终于倒下，黑暗在西进的路上降了一千年。”
+纳丁·黑尔谈兴正酣，眼里闪着信念。“一套社会经济体制的反应像活物。它试图活下去，无休止地、痛苦地活下去，不管它变得多么陈腐。罗马的政治经济体制在早该被取代之后又延续了好几个世纪。格拉古兄弟那样的改革家不是被暗杀就是被排挤，好让盘根错节的势力自我延续；等到罗马终于倒下，黑暗笼罩了西方的进步整整一千年。”
 
 乔从没把自己的思路推到这么远。此刻他多少有些不自在地说：“呃，那拿什么来替换我们现在的这套？要是把权力从你们上等人手里拿走，谁能管这个国家？下等人？那可不是开玩笑的事。把摩擦和镇定丸拿走，他们会发疯。他们*什么也不要*，别的。”
 
@@ -1783,11 +1718,6 @@ Joe laughed at him, even as he headed for the bathroom. As a matter of fact, he 
 
 ### VII / 七
 
-### VII /
-
-### VII /
-
-### VII / 
 ===Original===
 
 In a far away past, Kingston had once been the capital of the United States. For a short time, when Washington’s men were in flight after the debacle of their defeat in New York City, the government of the United Colonies had held session in this Hudson River town. It had been its one moment of historic glory, and afterward Kingston had slipped back into being a minor city on the edge of the Catskills, approximately halfway between New York and Albany.
@@ -1912,7 +1842,7 @@ Max was indignant. “Because I’m a Lower? It’s *election* day.”
 
 可这一回，小家伙想在上等人的酒吧喝酒。也好，今天是选举日。“走吧。”他对马克斯说。
 
-一身军事类列兵上尉的军服，几乎没有东西标示种姓层级，而且只要摆出恰当的满不在乎的气度，穿了军服的乔·毛瑟本可以走到哪儿都行，眉毛都不必抬一根——直到他出示标示种姓的信用卡。可马克斯是另一回事。他明显是个下等人，多半还是下下等。
+一身军事类上尉军衔的军服，几乎没有东西标示种姓层级，而且只要摆出恰当的满不在乎的气度，穿了军服的乔·毛瑟本可以走到哪儿都行，眉毛都不必抬一根——直到他出示标示种姓的信用卡。可马克斯是另一回事。他明显是个下等人，多半还是下下等。
 
 但酒吧里挤满选举日的欢庆者：忙着今天演说和投票的政客，休班的黑尔军中的高级军官，以及形形色色为即将到来的摩擦的刺激进城的两性上等人，还是给他们腾出了位子。
 
@@ -2072,9 +2002,9 @@ The Sov military observer clucked his tongue. “An indication of a declining so
 
 沃伦涨红了脸压住不快，坐了下来。他说：“我们也许该谈眼前的事务。要是令尊同意，摩擦三天后就能开始。”他转向苏维埃世界的代表。“你们已确信双方都没有违反裁军公约？”
 
-拉约什·阿尔帕德点头。“当然，我们希望在战场本体上派观察员。但初步观察令人满意。”方才这两位同那个低种姓军官之间的过招他看得起劲。此刻他说：“恕我冒昧。你们知道，这是我头一回访问，呃，*西方*。我着了迷。要是我理解得对刚才那一幕，我们的毛瑟上尉是个能干的下级军官，有志在你们的社会里爬军衔、爬地位。”他看着巴尔特·黑尔。“你为什么反对他这样上升？”
+拉约什·阿尔帕德点头。“当然，我们希望在战场实地派观察员。但初步观察令人满意。”方才这两位同那个低种姓军官之间的过招他看得起劲。此刻他说：“恕我冒昧。你们知道，这是我头一回访问，呃，*西方*。我着了迷。要是我理解得对刚才那一幕，我们的毛瑟上尉是个能干的下级军官，有志在你们的社会里爬军衔、爬地位。”他看着巴尔特·黑尔。“你为什么反对他这样上升？”
 
-小黑尔对整件事不耐烦。“上等种姓要是什么人汤姆、迪克、哈利都随随便便进得，那还成个什么上等种姓？”
+小黑尔对整件事不耐烦。“上等种姓要是随便哪个张三李四都进得，那还成个什么上等种姓？”
 
 沃伦看着乔和马克斯退出鸡尾酒吧的那扇门。他张嘴想说什么，又闭上，不作声了。
 
@@ -2098,9 +2028,6 @@ Lieutenant Colonel Warren said, “Gentlemen, let us not start World War Three a
 
 ### VIII / 八
 
-### VIII /
-
-### VIII / 
 ===Original===
 
 Baron Malcolm Haer’s field headquarters were in the ruins of a farmhouse in a town once known as Bearsville. His forces, and those of Marshal Stonewall Cogswell, were on the march but as yet their main bodies had not come in contact. Save for skirmishes between cavalry units, there had been no action. The ruined farmhouse had been a victim of an earlier fracas in this reservation which had seen in its comparatively brief time more combat than Belgium, that cockpit of Europe.
@@ -2255,7 +2182,6 @@ His father called wearily, “That’s enough, Balt. Mauser has evidently taken 
 
 ### IX / 九
 
-### IX / 
 ===Original===
 
 At the Kingston airport, Joe Mauser rejoined Max Mainz, his face drawn now.
@@ -2308,7 +2234,7 @@ The Hungarian said, “With what end in mind, captain?”
 
 “考核过。”乔说。“这架滑翔机我一年多以前就买下了，飞了差不多一千小时。好了，那架轻型飞机的飞行员在哪？”
 
-一架单引擎运动机用一根五十英尺的尼龙绳拴在滑翔机后面。乔话音未落，一个年轻人已从那架飞机的舷窗探出头来，冲他们咧嘴。“准备好了？”他喊。
+一架单引擎运动机用一根五十英尺的尼龙绳拴在滑翔机前面。乔话音未落，一个年轻人已从那架飞机的舷窗探出头来，冲他们咧嘴。“准备好了？”他喊。
 
 “来吧，马克斯。”乔说。“咱们把座舱盖卸了。你打旗语的时候别让它挡着。”
 
@@ -2416,7 +2342,7 @@ Joe Mauser, even while searching the ground below keenly, went into it further. 
 
 他们开始在场地里颠簸滑跑，起先缓慢，随即加速。滑翔机一有了速度，就有了风姿。拖出百来英尺后，乔带杆后拉，它轻巧地滑进空气里，离地四五英尺。拖曳的飞机还在滑跑，可它的拖索一上了天，速度立刻起来。再两百英尺，它也离了地，开始爬升。后面挂着滑翔机，它的速度被拖在六十英里上下。
 
-到一万英尺，飞机改平，飞行员的头转回来看他们。乔·毛瑟朝他挥手，扳下释放杆，把尼龙绳从滑翔机机鼻弹出去。飞机俯冲而去，绳子拖在后面。乔知道，飞机过后的飞行员会把绳子抛回机场上空，那里好回收。
+到一万英尺，飞机改平，飞行员的头转回来看他们。乔·毛瑟朝他挥手，扳下释放杆，把尼龙绳从滑翔机机鼻弹出去。飞机俯冲而去，绳子拖在后面。乔知道，飞行员过后会把绳子抛回机场上空，那里好回收。
 
 朝眺望山的方向，他能望见积云，望见意味着强上升气流的暗色湍动。他朝那个方向飞去。
 
@@ -2458,7 +2384,6 @@ With his knees gripping the stick, he went into a slow circle, as he stared down
 
 ### X / 十
 
-### X / 
 ===Original===
 
 Marshal Stonewall Cogswell directed his old fashioned telescope in the direction his chief of staff indicated.
@@ -2690,7 +2615,7 @@ Haer was bitter. “I assume I know why you are here, major. You have come for y
 
 乔·毛瑟看看他，又看看他妹妹，她又一次抓起了手帕。惊骇像涨潮一样漫过了他。他想说句什么，比如“哦，*不*”，可连这个他也说不出口。
 
-黑尔满心苦涩。“我知道你为什么来，少校。你无疑是为你那一磅肉来的。甚至在我们在悲痛的时刻——”
+黑尔满心苦涩。“我知道你为什么来，少校。你无疑是为你那一磅肉来的。甚至在我们悲痛的时刻——”
 
 “我……我不知道。请相信……”
 
@@ -2738,7 +2663,7 @@ She put a hand on his sleeve. “Let’s go somewhere and talk, Joe.”
 
 街上，在真空管运输纽约办事处门前，他转过身，仰头望了片刻这座大楼的恢弘。
 
-呃，至少公司的普通股在胜利之后一飞冲天。他的军衔升到了少校，老“石墙”科格斯韦尔还在他的参谋部里给了他一个统管空中作战的常任职位，声望不小。难处在于，那笔将源源而来的加薪他没兴趣，更高的军衔他也没兴趣——声望，说实在的，同样没兴趣。
+呃，至少公司的普通股在胜利之后一飞冲天。他的军衔升到了少校，老“石墙”科格斯韦尔还在他的参谋部里给了他一个统管空中作战的常任职位，声望不小。难处在于，那笔将源源而来的进账他没兴趣，更高的军衔他也没兴趣——声望，说实在的，同样没兴趣。
 
 他转身朝旅馆走去。
 

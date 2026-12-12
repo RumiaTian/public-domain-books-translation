@@ -76,7 +76,7 @@ In the summer of 1905 Dr. J. M. Greenwood, superintendent of schools at Kansas C
 In a few days the old chief came to see me and asked about “my father.” I said “you mean the old gentleman from Kansas City﻿—he has returned to his home.” “He is you father?” said Geronimo. “No,” I said, “my father died twenty-five years ago, Dr. Greenwood is only my friend.” After a moment’s silence the old Indian spoke again, this time in a tone of voice intended to carry conviction, or at least to allow no further discussion. “Your natural father is dead, this man has been your friend and adviser from youth. By adoption *he is your father*. Tell him he is welcome to come to my home at any time.” It was of no use to explain any more, for the old man had determined not to understand my relation to Dr. Greenwood except in accordance with Indian customs, and I let the matter drop.
 
 ===Chinese===
-几天后，老酋长来看我，问起「我的父亲」。我说：「您是指从堪萨斯城来的那位老先生——他已经回家了。」「他是你的父亲？」杰罗尼莫问。「不是，」我说，「我的父亲二十五前就去世了，格林伍德博士只是我的朋友。」老印第安人沉默了片刻，又开口说话，这一次语气斩钉截铁，至少是不容再讨论了。「你的生身父亲已经死了，这个人从小就是你的朋友和顾问。按收养的规矩，*他就是你的父亲*。告诉他，随时欢迎他到我家来。」再解释也是徒劳，因为这位老人已认定只能按印第安人的规矩来理解我与格林伍德博士的关系，我便任由这件事作罢。
+几天后，老酋长来看我，问起「我的父亲」。我说：「您是指从堪萨斯城来的那位老先生——他已经回家了。」「他是你的父亲？」杰罗尼莫问。「不是，」我说，「我的父亲二十五年前就去世了，格林伍德博士只是我的朋友。」老印第安人沉默了片刻，又开口说话，这一次语气斩钉截铁，至少是不容再讨论了。「你的生身父亲已经死了，这个人从小就是你的朋友和顾问。按收养的规矩，*他就是你的父亲*。告诉他，随时欢迎他到我家来。」再解释也是徒劳，因为这位老人已认定只能按印第安人的规矩来理解我与格林伍德博士的关系，我便任由这件事作罢。
 
 ===Original===
 In the latter part of that summer I asked the old chief to allow me to publish some of the things he had told me, but he objected, saying, however, that if I would pay him, and if the officers in charge did not object, he would tell me the whole story of his life. I immediately called at the fort (Fort Sill) and asked the officer in charge, Lieutenant Purington, for permission to write the life of Geronimo. I was promptly informed that the privilege would not be granted. Lieutenant Purington explained to me the many depredations committed by Geronimo and his warriors, and the enormous cost of subduing the Apaches, adding that the old Apache deserved to be hanged rather than spoiled by so much attention from civilians. A suggestion from me that our government had paid many soldiers and officers to go to Arizona and kill Geronimo and the Apaches, and that they did not seem to know how to do it, did not prove very gratifying to the pride of the regular army officer, and I decided to seek elsewhere for permission. Accordingly I wrote to President Roosevelt that here was an old Indian who had been held a prisoner of war for twenty years and had never been given a chance to tell his side of the story, and asked that Geronimo be granted permission to tell for publication, in his own way, the story of his life, and that he be guaranteed that the publication of his story would not affect unfavorably the Apache prisoners of war. By return mail I received word that the authority had been granted. In a few days I received word from Fort Sill that the President had ordered the officer in charge to grant permission as requested. An interview was requested that I might receive the instructions of the War Department. When I went to Fort Sill the officer in command handed me the following brief, which constituted my instructions:
@@ -472,7 +472,7 @@ The Indians knew what herbs to use for medicine, how to prepare them, and how to
 In gathering the herbs, in preparing them, and in administering the medicine, as much faith was held in prayer as in the actual effect of the medicine. Usually about eight persons worked together in making medicine, and there were forms of prayer and incantations to attend each stage of the process. Four attended to the incantations and four to the preparation of the herbs.
 
 ===Chinese===
-采集药草、炮制药草、施用药剂，每一个环节，人们对祈祷的信靠，不亚于对药石实效的信靠。制药通常由八人左右合力进行，过程的第一阶段都有相应的祷文和咒仪。四人司咒仪，四人司药草的炮制。
+采集药草、炮制药草、施用药剂，每一个环节，人们对祈祷的信靠，不亚于对药石实效的信靠。制药通常由八人左右合力进行，过程的每一阶段都有相应的祷文和咒仪。四人司咒仪，四人司药草的炮制。
 
 ===Original===
 Some of the Indians were skilled in cutting out bullets, arrowheads, and other missiles with which warriors were wounded. I myself have done much of this, using a common dirk or butcher knife.7
@@ -570,7 +570,7 @@ It required more skill to hunt the deer than any other animal. We never tried to
 In the forests and along the streams were many wild turkeys. These we would drive to the plains, then slowly ride up toward them until they were almost tired out. When they began to drop and hide we would ride in upon them and by swinging from the side of our horses, catch them. If one started to fly we would ride swiftly under him and kill him with a short stick, or hunting club. In this way we could usually get as many wild turkeys as we could carry home on a horse.
 
 ===Chinese===
-森林里和溪流边有许多野火鸡。我们把它们往平原上赶，然后骑马缓缓地逼过去，直到它们几乎跑不动。等它们开始伏地躲藏，我们便策马冲上前去，侧身悬在马旁，把它们捉住。若有哪只要飞，我们就疾驰到它下方，用短棍或猎棒把它打死。这样，我们往往能猎到满满一马驮也载得动的野火鸡。
+森林里和溪流边有许多野火鸡。我们把它们往平原上赶，然后骑马缓缓地逼过去，直到它们几乎跑不动。等它们开始伏地躲藏，我们便策马冲上前去，侧身悬在马旁，把它们捉住。若有哪只要飞，我们就疾驰到它下方，用短棍或猎棒把它打死。这样，我们往往能猎到足够一匹马驮回家的野火鸡。
 
 ===Original===
 There were many rabbits in our range, and we also hunted them on horseback. Our horses were trained to follow the rabbit at full speed, and as they approached them we would swing from one side of the horse and strike the rabbit with our hunting club. If he was too far away we would throw the stick and kill him. This was great sport when we were boys, but as warriors we seldom hunted small game.
@@ -822,13 +822,13 @@ In a few months after this last adventure I persuaded two other warriors to join
 Soon after this (in the summer of 1860) I was again able to take the warpath against the Mexicans, this time with twenty-five warriors. We followed the trail of the Mexican troops last mentioned and entered the Sierra de Sahuaripa Mountains. The second day in these mountains our scouts discovered mounted Mexican troops. There was only one company of cavalry in this command, and I thought that by properly surprising them we could defeat them. We ambushed the trail over which they were to come. This was at a place where the whole company must pass through a mountain defile. We reserved fire until all of the troops had passed through; then the signal was given. The Mexican troopers, seemingly without a word of command, dismounted, and placing their horses on the outside of the company, for breastworks, made a good fight against us. I saw that we could not dislodge them without using all our ammunition, so I led a charge. The warriors suddenly pressed in from all sides and we fought hand to hand. During this encounter I raised my spear to kill a Mexican soldier just as he leveled his gun at me; I was advancing rapidly, and my foot slipping in a pool of blood, I fell under the Mexican trooper. He struck me over the head with the butt of his gun, knocking me senseless. Just at that instant a warrior who followed in my footsteps killed the Mexican with a spear. In a few minutes not a Mexican soldier was left alive. When the Apache war-cry had died away, and their enemies had been scalped, they began to care for their dead and wounded. I was found lying unconscious where I had fallen. They bathed my head in cold water and restored me to consciousness. Then they bound up my wound and the next morning, although weak from loss of blood and suffering from a severe headache, I was able to march on the return to Arizona. I did not fully recover for months, and I still wear the scar given me by that musketeer. In this fight we had lost so heavily that there really was no glory in our victory, and we returned to Arizona. No one seemed to want to go on the warpath again that year.
 
 ===Chinese===
-此后不久（1860 年夏天），我又能出征讨伐墨西哥人了，这回带了二十五名武士。我们循着上一队墨西哥军的行迹，进了萨瓦里帕山脉（Sierra de Sahuaripa）。进山第二天，我们的侦察兵发现了一支骑马的墨西哥部队。这支队伍只有一个骑兵连，我心想只要出其不意，定能吃掉他们。我们在他们必经的路上设了埋伏。那地方是条山间隘口，全队人马非从中间过不可。我们按兵不动，等他们全部穿过隘口，才发出信号。那些墨西哥骑兵似乎没等口令就纷纷下马，把马牵到队伍外围当作胸墙，同我们打得有板有眼。我看出不用尽弹药赶不走他们，便率众冲锋。武士们从四面猛然压上，我们短兵相接。混战中，我正举矛要刺一个墨西哥士兵，恰在那人端枪向我瞄准；我进身太快，一脚踩进血泊滑倒，摔在那墨西哥骑兵身下。他抡起枪托砸在我的头上，把我砸得不省人事。就在那一瞬，紧随我身后的一名武士一矛结果了那墨西哥人。几分钟后，活着的墨西哥士兵一个不剩。等阿帕奇的战嚎止息、敌人的头皮被剥下之后，大家才开始照料自己死伤的人。我被人发现时，正倒在原地人事不省。他们用冷水浸洗我的头，把我救醒过来。随后他们替我包扎好伤口；第二天早晨，我虽因失血而虚弱、头疼得厉害，仍能随队启程返回亚利桑那。过了好几个月我才完全复原，那个火枪手留给我的伤疤，至今还在。这一仗我们损失惨重，胜了也实在说不上光彩，我们便回了亚利桑那。那一年，似乎谁也不想再出征了。
+此后不久（1860 年夏天），我又能出征讨伐墨西哥人了，这回带了二十五名武士。我们循着上一队墨西哥军的行迹，进了萨乌里帕山脉（Sierra de Sahuaripa）。进山第二天，我们的侦察兵发现了一支骑马的墨西哥部队。这支队伍只有一个骑兵连，我心想只要出其不意，定能吃掉他们。我们在他们必经的路上设了埋伏。那地方是条山间隘口，全队人马非从中间过不可。我们按兵不动，等他们全部穿过隘口，才发出信号。那些墨西哥骑兵似乎没等口令就纷纷下马，把马牵到队伍外围当作胸墙，同我们打得有板有眼。我看出不用尽弹药赶不走他们，便率众冲锋。武士们从四面猛然压上，我们短兵相接。混战中，我正举矛要刺一个墨西哥士兵，恰在那人端枪向我瞄准；我进身太快，一脚踩进血泊滑倒，摔在那墨西哥骑兵身下。他抡起枪托砸在我的头上，把我砸得不省人事。就在那一瞬，紧随我身后的一名武士一矛结果了那墨西哥人。几分钟后，活着的墨西哥士兵一个不剩。等阿帕奇的战嚎止息、敌人的头皮被剥下之后，大家才开始照料自己死伤的人。我被人发现时，正倒在原地人事不省。他们用冷水浸洗我的头，把我救醒过来。随后他们替我包扎好伤口；第二天早晨，我虽因失血而虚弱、头疼得厉害，仍能随队启程返回亚利桑那。过了好几个月我才完全复原，那个火枪手留给我的伤疤，至今还在。这一仗我们损失惨重，胜了也实在说不上光彩，我们便回了亚利桑那。那一年，似乎谁也不想再出征了。
 
 ===Original===
 In the summer (1861) with twelve warriors I again went into Mexico. We entered Chihuahua and followed south on the east side of the Sierra Madre Mountains four days’ journey; then crossed over to the Sierra de Sahuaripa range, not far east of Casa Grande. Here we rested one day, and sent out scouts to reconnoiter. They reported pack trains camped five miles west of us. The next morning just at daybreak, as these drivers were starting with their mule pack train, we attacked them. They rode away for their lives, leaving us the booty. The mules were loaded with provisions, most of which we took home. Two mules were loaded with side-meat or bacon;17 this we threw away. We started to take these pack trains home, going northward through Sonora, but when near Casita, Mexican troops overtook us. It was at daybreak and we were just finishing our breakfast. We had no idea that we had been pursued or that our enemies were near until they opened fire. At the first volley a bullet struck me a glancing lick just at the lower corner of the left eye and I fell unconscious. All the other Indians fled to cover. The Mexicans, thinking me dead, started in pursuit of the fleeing Indians. In a few moments I regained consciousness and had started at full speed for the woods when another company coming up opened fire on me. Then the soldiers who had been chasing the other Indians turned, and I stood between two hostile companies, but I did not stand long. Bullets whistled in every direction and at close range to me. One inflicted a slight flesh wound on my side, but I kept running, dodging, and fighting, until I got clear of my pursuers. I climbed up a steep canyon, where the cavalry could not follow. The troopers saw me, but did not dismount and try to follow. I think they were wise not to come on.
 
 ===Chinese===
-夏天（1861 年），我又带着十二名武士进入墨西哥。我们进入奇瓦瓦（Chihuahua），沿马德雷山脉东麓南行四天的路程；随后翻越到萨瓦里帕山系，在卡萨格兰德（Casa Grande）以东不远的地方。我们在这里歇了一天，派出侦察兵四下探查。他们回报说，西面五英里外驻着骡马驮队。第二天一早，天刚破晓，赶驮队的人正要驱骡启程，我们扑了上去。他们逃命要紧，把辎重全丢给了我们。骡子驮的多是粮食，大部分被我们运回了家。有两头骡子驮的是腌肋肉，也就是培根；17 这些我们扔了。我们赶着缴获的驮队北上，取道索诺拉回程，可是快到卡西塔（Casita）时，墨西哥部队追上了我们。那也是天刚亮，我们刚好吃完早饭。直到对方开火，我们才知道自己被追了、敌人就在眼前。第一排枪里，一颗子弹擦过我的左眼角下沿，我应声昏倒。其余的印第安人全都奔向掩蔽处。墨西哥人只当我死了，便去追那些奔逃的印第安人。片刻后我苏醒过来，正拔腿朝树林飞奔，另一支赶来的连队又朝我开火。先前追我同伴的士兵也回过头来，我夹在两股敌军之间，好在没有夹多久。子弹四下呼啸，贴着我的身子飞。有一颗在我胁边擦开一道轻伤，我却仍是又跑、又躲、又打，直到甩脱追兵。我爬上一条陡峭的峡谷，骑兵上不来。那些骑兵望见了我，却没有下马来追。我想他们不追是聪明的。
+夏天（1861 年），我又带着十二名武士进入墨西哥。我们进入奇瓦瓦（Chihuahua），沿马德雷山脉东麓南行四天的路程；随后翻越到萨乌里帕山系，在卡萨格兰德（Casa Grande）以东不远的地方。我们在这里歇了一天，派出侦察兵四下探查。他们回报说，西面五英里外驻着骡马驮队。第二天一早，天刚破晓，赶驮队的人正要驱骡启程，我们扑了上去。他们逃命要紧，把辎重全丢给了我们。骡子驮的多是粮食，大部分被我们运回了家。有两头骡子驮的是腌肋肉，也就是培根；17 这些我们扔了。我们赶着缴获的驮队北上，取道索诺拉回程，可是快到卡西塔（Casita）时，墨西哥部队追上了我们。那也是天刚亮，我们刚好吃完早饭。直到对方开火，我们才知道自己被追了、敌人就在眼前。第一排枪里，一颗子弹擦过我的左眼角下沿，我应声昏倒。其余的印第安人全都奔向掩蔽处。墨西哥人只当我死了，便去追那些奔逃的印第安人。片刻后我苏醒过来，正拔腿朝树林飞奔，另一支赶来的连队又朝我开火。先前追我同伴的士兵也回过头来，我夹在两股敌军之间，好在没有夹多久。子弹四下呼啸，贴着我的身子飞。有一颗在我胁边擦开一道轻伤，我却仍是又跑、又躲、又打，直到甩脱追兵。我爬上一条陡峭的峡谷，骑兵上不来。那些骑兵望见了我，却没有下马来追。我想他们不追是聪明的。
 
 ===Original===
 It had been understood that in case of surprise with this booty, our place of rendezvous should be the Santa Bita Mountains in Arizona. We did not reassemble in Mexico, but traveled separately and in three days we were encamped in our place of rendezvous. From this place we returned home empty-handed. We had not even a partial victory to report. I again returned wounded, but I was not yet discouraged. Again I was blamed by our people, and again I had no reply.
@@ -884,7 +884,7 @@ We never chained prisoners or kept them in confinement, but they seldom got away
 In the summer of 1862 I took eight men and invaded Mexican territory. We went south on the west side of the Sierra Madre Mountains for five days; then in the night crossed over to the southern part of the Sierra de Sahuaripa range. Here we again camped to watch for pack trains. About ten o’clock next morning four drivers, mounted, came past our camp with a pack-mule train. As soon as they saw us they rode for their lives, leaving us the booty. This was a long train, and packed with blankets, calico, saddles, tinware, and loaf sugar. We hurried home as fast as we could with these provisions, and on our return while passing through a canyon in the Santa Catilina range of mountains in Arizona, met a white man driving a mule pack train. When we first saw him he had already seen us, and was riding at full tilt up the canyon. We examined his train and found that his mules were all loaded with cheese. We put them in with the other train and resumed our journey. We did not attempt to trail the driver and I am sure he did not try to follow us.
 
 ===Chinese===
-1862 年夏天，我带八个人侵入墨西哥境内。我们沿马德雷山脉（Sierra Madre Mountains）西麓南行五天，然后趁夜翻到萨瓦里帕山脉（Sierra de Sahuaripa）的南段。我们在这里又扎下营，守候驮队。第二天上午十点来钟，四个赶骡人骑着马，赶着一队骡驮子经过我们营地。他们一看见我们，便没命地打马逃了，把辎重丢给了我们。这驮队很长，满载着毯子、印花布、马鞍、洋铁器皿和方糖。我们带着这批物资拼命往家赶；归途穿过亚利桑那（Arizona）圣卡蒂利纳山脉（Santa Catilina）的一道峡谷时，又遇上一个白人赶着一队骡驮子。我们刚看见他，他也早已看见我们，正没命地往峡谷上方逃。我们查看他的驮队，发现骡子驮的全是干酪。我们把这些骡子并进先前那队，继续赶路。我们没有去追那赶骡人，我敢说他也绝不敢来追我们。
+1862 年夏天，我带八个人侵入墨西哥境内。我们沿马德雷山脉（Sierra Madre Mountains）西麓南行五天，然后趁夜翻到萨乌里帕山脉（Sierra de Sahuaripa）的南段。我们在这里又扎下营，守候驮队。第二天上午十点来钟，四个赶骡人骑着马，赶着一队骡驮子经过我们营地。他们一看见我们，便没命地打马逃了，把辎重丢给了我们。这驮队很长，满载着毯子、印花布、马鞍、洋铁器皿和方糖。我们带着这批物资拼命往家赶；归途穿过亚利桑那（Arizona）圣卡蒂利纳山脉（Santa Catilina）的一道峡谷时，又遇上一个白人赶着一队骡驮子。我们刚看见他，他也早已看见我们，正没命地往峡谷上方逃。我们查看他的驮队，发现骡子驮的全是干酪。我们把这些骡子并进先前那队，继续赶路。我们没有去追那赶骡人，我敢说他也绝不敢来追我们。
 
 ===Original===
 In two days we arrived at home. Then Mangus-Colorado, our chief, assembled the tribe. We gave a feast, divided the spoils, and danced all night. Some of the pack mules were killed and eaten.
@@ -914,7 +914,7 @@ For a long time we had plenty of provisions, plenty of blankets, and plenty of c
 Another summer (1863) I selected three warriors and went on a raid into Mexico. We went south into Sonora, camping in the Sierra de Sahuaripa Mountains. About forty miles west of Casa Grande is a small village in the mountains, called by the Indians “Crassanas.” We camped near this place and concluded to make an attack. We had noticed that just at midday no one seemed to be stirring; so we planned to make our attack at the noon hour. The next day we stole into the town at noon. We had no guns, but were armed with spears and bows and arrows. When the war-whoop was given to open the attack the Mexicans fled in every direction; not one of them made any attempt to fight us.
 
 ===Chinese===
-又一个夏天（1863 年），我挑了三名武士，再次袭入墨西哥。我们南下进入索诺拉（Sonora），在萨瓦里帕山里扎营。卡萨格兰德（Casa Grande）以西约四十英里的山里，有一座小村，印第安人管它叫「克拉桑纳斯」（Crassanas）。我们在村子附近扎营，决意动手。我们留意到正午时分村里似乎没有人走动，便定在晌午进攻。第二天中午，我们悄悄摸进了村。我们没有枪，兵器是长矛和弓箭。进攻的战嚎一响，墨西哥人四散奔逃；没有一个人想同我们交手。
+又一个夏天（1863 年），我挑了三名武士，再次袭入墨西哥。我们南下进入索诺拉（Sonora），在萨乌里帕山里扎营。卡萨格兰德（Casa Grande）以西约四十英里的山里，有一座小村，印第安人管它叫「克拉桑纳斯」（Crassanas）。我们在村子附近扎营，决意动手。我们留意到正午时分村里似乎没有人走动，便定在晌午进攻。第二天中午，我们悄悄摸进了村。我们没有枪，兵器是长矛和弓箭。进攻的战嚎一响，墨西哥人四散奔逃；没有一个人想同我们交手。
 
 ===Original===
 We shot some arrows at the retreating Mexicans, but killed only one. Soon all was silent in the town and no Mexicans could be seen.
@@ -994,7 +994,7 @@ In the fall of 1865 with nine other warriors I went into Mexico on foot. We atta
 Early the next summer (1866) I took thirty mounted warriors and invaded Mexican territory. We went south through Chihuahua as far as Santa Cruz, Sonora, then crossed over the Sierra Madre Mountains, following the river course at the south end of the range. We kept on westward from the Sierra Madre Mountains to the Sierra de Sahuripa Mountains, and followed that range northward. We collected all the horses, mules, and cattle we wanted, and drove them northward through Sonora into Arizona. Mexicans saw us at many times and in many places, but they did not attack us at any time, nor did any troops attempt to follow us. When we arrived at our homes we gave presents to all, and the tribe feasted and danced. During this raid we had killed about fifty Mexicans.
 
 ===Chinese===
-第二年夏初（1866 年），我带了三十名骑马的武士侵入墨西哥境内。我们南下穿过奇瓦瓦（Chihuahua），直抵索诺拉的圣克鲁斯（Santa Cruz），然后翻过马德雷山脉，沿着山系南端的河道走。我们离开马德雷山脉继续向西，到萨瓦里帕山脉（Sierra de Sahuripa），再沿这条山系北行。我们收齐了想要的马、骡和牛，赶着它们取道索诺拉北上，进入亚利桑那。墨西哥人多次多处望见我们，却始终没有来攻，也没有部队试图追赶。到了家，我们给所有人分送了礼物，全族设宴跳舞。这次袭掠，我们总共杀了约五十个墨西哥人。
+第二年夏初（1866 年），我带了三十名骑马的武士侵入墨西哥境内。我们南下穿过奇瓦瓦（Chihuahua），直抵索诺拉的圣克鲁斯（Santa Cruz），然后翻过马德雷山脉，沿着山系南端的河道走。我们离开马德雷山脉继续向西，到萨乌里帕山脉（Sierra de Sahuripa），再沿这条山系北行。我们收齐了想要的马、骡和牛，赶着它们取道索诺拉北上，进入亚利桑那。墨西哥人多次多处望见我们，却始终没有来攻，也没有部队试图追赶。到了家，我们给所有人分送了礼物，全族设宴跳舞。这次袭掠，我们总共杀了约五十个墨西哥人。
 
 ===Original===
 Next year (1867) Mangus-Colorado led eight warriors on a raid into Mexico. I went as a warrior, for I was always glad to fight the Mexicans. We rode south from near Tombstone, Arizona, into Sonora, Mexico. We attacked some cowboys, and after a fight with them, in which two of their number were killed, we drove all their cattle northward. The second day we were driving the cattle, but had no scouts out. When we were not far from Arispe, Mexican troops rode upon us. They were well armed and well mounted, and when we first saw them they were not half a mile away from us. We left the cattle and rode as hard as we could toward the mountains, but they gained on us rapidly. Soon they opened fire, but were so far away from us that we were unable to reach them with our arrows; finally we reached some timber, and, leaving our ponies, fought from cover. Then the Mexicans halted, collected our ponies, and rode away across the plains toward Arispe, driving the cattle with them. We stood and watched them until they disappeared in the distance, and then took up our march for home.
@@ -1012,7 +1012,7 @@ We arrived home in five days with no victory to report, no spoils to divide, and
 The warriors who had been with Mangus-Colorado on this last expedition wanted to return to Mexico. They were not satisfied, besides they felt keenly the taunts of the other warriors. Mangus-Colorado would not lead them back, so I took command and we went on foot, directly toward Arispe in Sonora, and made our camp in the Sierra de Sahuripa Mountains. There were only six of us, but we raided several settlements (at night), captured many horses and mules, and loaded them with provisions, saddles and blankets. Then we returned to Arizona, traveling only at night. When we arrived at our camp we sent out scouts to prevent any surprise by Mexicans, assembled the tribe, feasted, danced, and divided the spoils. Mangus-Colorado would not receive any of this booty, but we did not care. No Mexican troops followed us to Arizona.
 
 ===Chinese===
-随曼加斯-科罗拉多走过这一趟的武士们想再回墨西哥去。他们心有不甘，又实在咽不下其他武士的讥嘲。曼加斯-科罗拉多不愿再领他们去，我便接了统领。我们徒步出发，直奔索诺拉的阿里斯佩，在萨瓦里帕山里扎营。我们只有六个人，却（在夜里）袭掠了好几处聚落，掳得许多马骡，给它们驮上粮食、马鞍和毯子。随后我们回亚利桑那，只在夜里赶路。回到营地，我们先放出侦察兵，防墨西哥人偷袭，然后召齐全族，设宴、跳舞、分战利品。曼加斯-科罗拉多不肯受分这批掳获，我们也不在意。墨西哥部队没有追进亚利桑那。
+随曼加斯-科罗拉多走过这一趟的武士们想再回墨西哥去。他们心有不甘，又实在咽不下其他武士的讥嘲。曼加斯-科罗拉多不愿再领他们去，我便接了统领。我们徒步出发，直奔索诺拉的阿里斯佩，在萨乌里帕山里扎营。我们只有六个人，却（在夜里）袭掠了好几处聚落，掳得许多马骡，给它们驮上粮食、马鞍和毯子。随后我们回亚利桑那，只在夜里赶路。回到营地，我们先放出侦察兵，防墨西哥人偷袭，然后召齐全族，设宴、跳舞、分战利品。曼加斯-科罗拉多不肯受分这批掳获，我们也不在意。墨西哥部队没有追进亚利桑那。
 
 ===Original===
 About a year after this (1868) Mexican troops rounded up all the horses and mules of the tribe not far from our settlement. No raids had been made into Mexico that year, and we were not expecting any attacks. We were all in camp, having just returned from hunting.
@@ -1122,7 +1122,7 @@ In none of the above-named instances were the bodies of the victims mutilated. H
 In 1884 two cowboys in the employment of the Sansimone Cattle Company were camped at Willow Springs, eighteen miles southwest of Skeleton Canyon, and not far from Old Mexico. Just at sundown their camp was surrounded by Apaches in war paint, who said that they had been at war with the Mexicans and wished to return to the United States. There were about seventy-five Indians in the whole tribe, the squaws and children coming up later. They had with them about one hundred and fifty Mexican horses. The Indians took possession of the camp and remained for about ten days, getting their supplies of meat by killing cattle of the company.
 
 ===Chinese===
-1884 年，受雇于桑西蒙畜牧公司的两名牧牛人在柳泉扎营，那里在骷髅峡谷西南十八英里处，离老墨西哥不远。日落时分，一群涂着战彩的阿帕奇人包围了他们的营地，说自己刚同墨西哥人打过仗，想返回美国。全族约七十五个印第安人，妇人和孩子随后赶到。他们带着约一百五十匹墨西哥马。印第安人占据了营地，盘桓了约十天，宰杀公司的牛充作肉食。
+1884 年，受雇于桑西蒙养牛公司的两名牧牛人在柳泉扎营，那里在骷髅峡谷西南十八英里处，离老墨西哥不远。日落时分，一群涂着战彩的阿帕奇人包围了他们的营地，说自己刚同墨西哥人打过仗，想返回美国。全族约七十五个印第安人，妇人和孩子随后赶到。他们带着约一百五十匹墨西哥马。印第安人占据了营地，盘桓了约十天，宰杀公司的牛充作肉食。
 
 ===Original===
 With this band of Indians was a white boy about fourteen years old, who had evidently been with them from infancy, for he could not speak a word of English, and did not understand much Spanish, but spoke the Apache language readily.
@@ -1492,7 +1492,7 @@ We went on toward Old Mexico, but on the second day after this United States sol
 Troops did not follow us any longer, so we went south almost to Casa Grande and camped in the Sierra de Sahuaripa Mountains. We ranged in the mountains of Old Mexico for about a year, then returned to San Carlos, taking with us a herd of cattle and horses.
 
 ===Chinese===
-部队不再追了，我们便南行，几乎到了卡萨格兰德（Casa Grande），在萨瓦里帕山脉（Sierra de Sahuaripa）扎了营。我们在老墨西哥的群山里往来盘桓了约一年，随后赶着一群牛马，回到圣卡洛斯。
+部队不再追了，我们便南行，几乎到了卡萨格兰德（Casa Grande），在萨乌里帕山脉（Sierra de Sahuaripa）扎了营。我们在老墨西哥的群山里往来盘桓了约一年，随后赶着一群牛马，回到圣卡洛斯。
 
 ===Original===
 Soon after we arrived at San Carlos the officer in charge, General Crook, took the horses and cattle away from us. I told him that these were not white men’s cattle, but belonged to us, for we had taken them from the Mexicans during our wars. I also told him that we did not intend to kill these animals, but that we wished to keep them and raise stock on our range. He would not listen to me, but took the stock. I went up near Fort Apache and General Crook ordered officers, soldiers, and scouts to see that I was arrested; if I offered resistance they were instructed to kill me.
@@ -1542,7 +1542,7 @@ It was hard for me to believe him at that time. Now I know that what he said was
 We started with all our tribe to go with General Crook back to the United States, but I feared treachery and decided to remain in Mexico. We were not under any guard at this time. The United States troops marched in front and the Indians followed, and when we became suspicious, we turned back. I do not know how far the United States army went after myself, and some warriors turned back before we were missed, and I do not care.
 
 ===Chinese===
-我们全部落的人起程，要随克鲁克将军（General Crook）回美国去，可我怕其中有诈，便决意留在墨西哥。这时并没有人看守我们。美国部队行在前面，印第安人跟在后面，待我们起了疑心，便折了回去。美国军队追了我多远，我不知道；有些武士趁人未察觉也折了回去；这些我都不放在心上。
+我们全部落的人起程，要随克鲁克将军（General Crook）回美国去，可我怕其中有诈，便决意留在墨西哥。这时并没有人看守我们。美国部队行在前面，印第安人跟在后面，待我们起了疑心，便折了回去。我和几名武士折回之后，美国军队又走了多远才发觉我们不见了，我不知道，也不在乎。
 
 ===Original===
 I have suffered much from such unjust orders as those of General Crook. Such acts have caused much distress to my people. I think that General Crook’s death35 was sent by the Almighty as a punishment for the many evil deeds he committed.
@@ -1824,7 +1824,7 @@ D. S. Stanley, Brigadier General, telegraphs from San Antonio, Texas, October 22
 > 在场的还有美国陆军的伍德医生（Dr. Wood）和第十步兵团的克莱中尉（Lieutenant Clay）。
 > 迈尔斯将军在地上画了一条线，说：「这代表大海。」又在线旁放上一块小石头，说：「这代表奇瓦瓦（Chihuahua）带着他的队伍所在的地方。」随后他拿起另一块石头，放在离第一块不远之处，说：「这代表你，杰罗尼莫。」接着他又拿起第三块石头，放在离其余两块稍远之处，说：「这代表阿帕奇营（Camp Apache）的印第安人。总统要把你们带走，同奇瓦瓦放到一处。」然后他拿起代表杰罗尼莫及其队伍的那块石头，放到那块代表身在马里恩堡的奇瓦瓦的石头旁边。做完这个，他又拿起代表阿帕奇营印第安人的那块石头，放在另外两块——代表身在马里恩堡的杰罗尼莫和奇瓦瓦——的石头旁边，说：「这就是总统想要做的事——把你们全都聚到一起。」
 > 他们抵达鲍伊堡之后，迈尔斯将军对他们说：「从今往后，我们要开始一种新的生活。」他举起一只手，掌心摊开、放平，用另一只手的手指在掌上划出一道道线，指着摊开的掌心说：「这代表过去；它满是坑洼和沟坎。」然后他用另一只手掌在上面摩挲，说：「这代表把过去抹去，今后它将被看作平坦的、被忘却的。」
-> 译员拉顿说，他当时在场，亲耳听到了这段谈话。印第安人说，第四骑兵队的汤普森上尉（Captain Thompson）当时也在场。
+> 译员拉顿说，他当时在场，亲耳听到了这段谈话。印第安人说，第四骑兵团的汤普森上尉（Captain Thompson）当时也在场。
 > 纳切说，汤普森上尉——时任亚利桑那军区代理副官长助理——在鲍伊堡他家里对他说：「不要怕；不会伤害你们的。你们会平平安安地到你们的朋友那里去。」他还告诉他们：「马里恩堡不是个很大的地方，恐怕未必容得下所有的人；大概过六个月左右，你们就会被安置到一个更大的地方，在那里你们可以过得更好。」他们乘火车离开鲍伊堡时，他又把同样的话说了一遍。
 > 本信所述他们对该投降条约所持的理解，是应他们的请求转呈的。我本不愿就此事置评，却又不能不说：凭我对印第安人性格的了解，凭我同各式印第安人打交道的经历，再凭本案中引起我注意的种种佐证情节与事实，我确信纳切和杰罗尼莫前面的陈述大体属实。
 
@@ -1866,15 +1866,15 @@ Extract from the annual report (1886) of the Division of the Pacific, commanded 
 > 与我接掌本师的同时，克鲁克准将的职务由迈尔斯准将接替；迈尔斯随即着手完成其前任已经开始的任务。
 > 杰罗尼莫及其队伍时而在美国、时而在墨西哥大肆劫掠；他们分成小股，轻易躲过部队，继续其杀戮暴行的勾当。
 > 5 月初，迈尔斯将军将对敌作战地域划分为若干区，每区配置一支部队，并授予明确训令：把守水源，派侦察队布满整个地面，使敌对者不得片刻安宁。
-> 另编成一支由第四骑兵队劳顿上尉统领的精干部队，专任长途追剿。
-> 5 月 3 日，第十骑兵队莱博上尉（Captain Lebo）在墨西哥圣克鲁斯（Santa Cruz）西南 12 英里处同杰罗尼莫的队伍交战，折损一名士兵阵亡、一名受伤。此战之后，印第安人向南退却，三个骑兵连随后追击。
+> 另编成一支由第四骑兵团劳顿上尉统领的精干部队，专任长途追剿。
+> 5 月 3 日，第十骑兵团莱博上尉（Captain Lebo）在墨西哥圣克鲁斯（Santa Cruz）西南 12 英里处同杰罗尼莫的队伍交战，折损一名士兵阵亡、一名受伤。此战之后，印第安人向南退却，三个骑兵连随后追击。
 > 5 月 12 日，墨西哥部队在墨西哥普兰乔斯（Planchos）附近同敌对者激战一场，以墨西哥人的部分失利告终。
 > 5 月 15 日，哈特菲尔德上尉（Captain Hatfield）所部在科罗纳山脉（Corrona Mountains）同杰罗尼莫的队伍交战，折损两人阵亡、三人受伤，还损失了几匹马骡；印第安人方面也折损数人。
-> 5 月 16 日，第四骑兵队布朗中尉（Lieutenant Brown）在墨西哥布埃纳维斯塔（Buena Vista）附近袭击敌对者，缴获数匹马、数支步枪和一批弹药。
+> 5 月 16 日，第四骑兵团布朗中尉（Lieutenant Brown）在墨西哥布埃纳维斯塔（Buena Vista）附近袭击敌对者，缴获数匹马、数支步枪和一批弹药。
 > 暴行照旧接连不断，部队疲于追击，一直持续到 6 月 21 日；是日，墨西哥人在墨西哥马格达莱纳（Magdalena）东南约 40 英里处同敌对者接战，经一场鏖战将其击退。……
 > 8 月中旬，杰罗尼莫及其队伍被士兵们不知疲倦的追剿折磨得元气大丧、穷蹙不堪，于是向墨西哥人表示愿意投降，但未谈成条件。
 > 他们的所在既已确知，部队便迅速作出部署，与墨西哥人协同行动，拦截杰罗尼莫，迫其投降。
-> 8 月 25 日，杰罗尼莫在墨西哥弗龙特拉斯（Fronteraz）附近，眼见自己已陷入重围，弹药粮食俱绝，遂通过第六骑兵队的盖特伍德中尉，向劳顿上尉提出投降之请。他要求若干条件，但被告知：除作为战俘投降外，别无接受之途。
+> 8 月 25 日，杰罗尼莫在墨西哥弗龙特拉斯（Fronteraz）附近，眼见自己已陷入重围，弹药粮食俱绝，遂通过第六骑兵团的盖特伍德中尉，向劳顿上尉提出投降之请。他要求若干条件，但被告知：除作为战俘投降外，别无接受之途。
 > 印第安人于是前往骷髅峡谷附近劳顿上尉部队的驻地，传话说他们愿意见迈尔斯将军。
 > 9 月 3 日，迈尔斯将军抵达劳顿营地；9 月 4 日，柯奇斯（Cochise）之子、阿帕奇人的世袭酋长纳切，会同杰罗尼莫，率全体敌对者投降，看来双方谅解的是：他们应被送出亚利桑那。
 > 此次投降的确切性质，我未获告知；它起初曾被认为是无条件的。……
@@ -2136,7 +2136,7 @@ Every summer we would gather the fruit of the yucca, grind and pulverize it and 
 After a council of the warriors had deliberated, and had prepared for the warpath, the dance would be started. In this dance there is the usual singing led by the warriors and accompanied with the beating of the *esadadene*, but the dancing is more violent, and yells and war whoops sometimes almost drown the music. Only warriors participated in this dance.
 
 ===Chinese===
-武士们的议事会商议停当、备好出征之后，舞蹈便开始了。这种舞照例由武士们领唱，伴着埃萨达德内鼓（*esadadene*）的敲击；但跳得更加狂烈，呐喊与战嚎有时几乎淹没了乐声。只有武士才参加这种舞。
+武士们的议事会商议停当、备好出征之后，舞蹈便开始了。这种舞照例由武士们领唱，伴着埃萨达代德内鼓（*esadadene*）的敲击；但跳得更加狂烈，呐喊与战嚎有时几乎淹没了乐声。只有武士才参加这种舞。
 
 ===Original===
 After a war party has returned, a modification of the war dance is held. The warriors who have brought scalps from the battles exhibit them to the tribe, and when the dance begins these scalps, elevated on poles or spears, are carried around the campfires while the dance is in progress. During this dance there is still some of the solemnity of the war dance. There are yells and war whoops, frequently accompanied by discharge of firearms, but there is always more levity than would be permitted at a war dance. After the scalp dance is over the scalps are thrown away. No Apache would keep them, for they are considered defiling.
@@ -2148,7 +2148,7 @@ After a war party has returned, a modification of the war dance is held. The war
 In the early part of September, 1905, I announced among the Apaches that my daughter, Eva, having attained womanhood, should now put away childish things and assume her station as a young lady. At a dance of the tribe she would make her début, and then, or thereafter, it would be proper for a warrior to seek her hand in marriage. Accordingly, invitations were issued to all Apaches, and many Comanches and Kiowas, to assemble for a grand dance on the green by the south bank of Medicine Creek, near the village of Naiche, former chief of the Chokonen Apaches, on the first night of full moon in September. The festivities were to continue for two days and nights. Nothing was omitted in the preparation that would contribute to the enjoyment of the guests or the perfection of the observance of the religious rite.
 
 ===Chinese===
-1905 年 9 月初，我在阿帕奇（Apache）人中宣布：我的女儿伊娃（Eva）已届成年，从此该收起孩童的玩意，取得少女的身份了。她将在全族的一场舞会上初次露面；从那时起，或在那之后，武士向她求婚便是合乎礼俗的了。于是，请帖发给了所有阿帕奇人，还有许多科曼奇人（Comanche）和基奥瓦人（Kiowa），请他们在 9 月第一个满月之夜，聚到梅迪辛河（Medicine Creek）南岸的草地上，举行一场盛大的舞会；那地方在乔科嫩阿帕奇人（Chokonen Apaches）故酋纳切（Naiche）的村子附近。欢庆要持续两天两夜。凡能使宾客尽兴、能使宗教仪节圆满的筹备，没有一样被疏漏。
+1905 年 9 月初，我在阿帕奇（Apache）人中宣布：我的女儿伊娃（Eva）已届成年，从此该收起孩童的玩意，取得少女的身份了。她将在全族的一场舞会上初次露面；从那时起，或在那之后，武士向她求婚便是合乎礼俗的了。于是，请帖发给了所有阿帕奇人，还有许多科曼奇人（Comanche）和基奥瓦人（Kiowa），请他们在 9 月第一个满月之夜，聚到梅迪辛河（Medicine Creek）南岸的草地上，举行一场盛大的舞会；那地方在乔科嫩阿帕奇人（Chokonen Apaches）前酋长纳切（Naiche）的村子附近。欢庆要持续两天两夜。凡能使宾客尽兴、能使宗教仪节圆满的筹备，没有一样被疏漏。
 
 ===Original===
 To make ready for the dancing the grass on a large circular space was closely mowed.
@@ -2428,7 +2428,7 @@ I know that if my people were placed in that mountainous region lying around the
  Geronimo is the fourth of a family of four boys and four girls. He has had four wives that were full-blood Bedonkohe Apaches, and four that were part Bedonkohe Apache and part other Apache blood. Four of his children have been killed by Mexicans and four have been held in bondage by the U.S. Government. He firmly believes in destiny and in the magic of the number four. Besides Geronimo, only four full-blood Bedonkohe Apaches are now living. They are Porico (White Horse), Nah-da-ste, Moh-ta-neal, and To-klon-nen. ↩︎
 
 ===Chinese===
-5. 四对于贝东科黑（Bedonkohe）阿帕奇人是一个具有魔力的数字。龙有四层鳞甲；它四次抢走小阿帕奇的肉；两者（龙与阿帕奇）互射了四箭——龙翻滚着跌下了四道峭壁。部落的赌戏卡戏（Kah）用四只莫卡辛鞋，能出的招数也只有四种。男孩必须随武士出征四次，方能进入议事会。
+5. 四对于贝东科黑（Bedonkohe）阿帕奇人是一个具有魔力的数字。龙有四层鳞甲；它四次抢走小阿帕奇的肉；两者（龙与阿帕奇）互射了四箭——龙翻滚着跌下了四道峭壁。部落的赌戏卡戏（Kah）用四只鹿皮鞋，能出的招数也只有四种。男孩必须随武士出征四次，方能进入议事会。
 
  杰罗尼莫在家中排行第四，家中原有四个男孩、四个女孩。他先后娶过四位纯血统的贝东科黑阿帕奇妻子，又娶过四位兼有贝东科黑与其他阿帕奇血统的妻子。他的孩子中，四个被墨西哥人杀害，四个被美国政府囚禁。他坚信命运，也坚信数字四的魔力。如今在世的纯血统贝东科黑阿帕奇人，除杰罗尼莫外仅剩四人：波里科（Porico，白马 White Horse）、纳达斯特（Nah-da-ste）、莫塔尼尔（Moh-ta-neal）和托克隆嫩（To-klon-nen）。 ↩︎
 
@@ -2593,7 +2593,7 @@ I know that if my people were placed in that mountainous region lying around the
 ===Chinese===
 29. 关于曼加斯-科罗拉多被杀一事，亚利桑那图森《星报》的 L. C. 休斯来信如下：
 
- 「那是 '63 年初，韦斯特（West）将军和他的部队驻扎在梅姆布拉斯（Membras）附近，他派侦察兵杰克·斯威林（Jack Swilling）去把曼加斯带来——自从鲍伊堡柯奇斯那桩事之后，曼加斯一直在征途上。老酋长向来主和，欣然应允了这一邀约；可他一到营地，韦斯特将军便下令把他关进禁闭室，那屋子后墙只有一个小开口，仅有一扇小窗。老酋长进门时说道：『我的末日到了。我再也不能在我人民的山岭和谷地间狩猎了。』他自觉将要被害。卫兵奉令，他若试图逃脱便开枪。他躺下想睡，夜里却有人扔来一块大石头，砸在他胸口。他猛地跳起，昏乱之中，卫兵以为他要逃跑，几人一齐向他开枪；曼加斯就这样终了。
+ 「那是 63 年初，韦斯特（West）将军和他的部队驻扎在梅姆布拉斯（Membras）附近，他派侦察兵杰克·斯威林（Jack Swilling）去把曼加斯带来——自从鲍伊堡柯奇斯那桩事之后，曼加斯一直在征途上。老酋长向来主和，欣然应允了这一邀约；可他一到营地，韦斯特将军便下令把他关进禁闭室，那屋子后墙只有一个小开口，仅有一扇小窗。老酋长进门时说道：『我的末日到了。我再也不能在我人民的山岭和谷地间狩猎了。』他自觉将要被害。卫兵奉令，他若试图逃脱便开枪。他躺下想睡，夜里却有人扔来一块大石头，砸在他胸口。他猛地跳起，昏乱之中，卫兵以为他要逃跑，几人一齐向他开枪；曼加斯就这样终了。
  「他的头由一名外科医生从躯体上切下，脑髓被取出称重。他的头颅量起来比丹尼尔·韦伯斯特（Daniel Webster）的还大，脑髓的重量也与之相称。头骨被送往华盛顿，现藏于史密森学会（Smithsonian Institution）展出。」
 
  ↩︎
@@ -2822,7 +2822,7 @@ I know that if my people were placed in that mountainous region lying around the
 17. 孤狼（Lone Wolf），基奥瓦（Kiowa）人酋长，与阿帕奇战酋杰罗尼莫。
 18. 夸纳·帕克（Quanna Parker），科曼奇印第安人酋长。
 19. 戈特博（Gotebo），基奥瓦印第安人战酋。
-20. 凯塔（Kaytah）和纳廷（Nahteen），曾随劳顿将军（Gen. Lawton）作战的阿帕奇侦察兵。
+20. 凯伊塔（Kaytah）和纳廷（Nahteen），曾随劳顿将军（Gen. Lawton）作战的阿帕奇侦察兵。
 
 ===Original===
 21. Emma Tuklonen

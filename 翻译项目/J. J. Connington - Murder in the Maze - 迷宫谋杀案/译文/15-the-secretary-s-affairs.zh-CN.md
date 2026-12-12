@@ -136,7 +136,8 @@ Stenness paid no attention to the interruption.
 “I suggested it as an hypothesis that some people might be inclined to put forward,” corrected Sir Clinton. “If you remember, I refrained from supporting it myself.”
 
 ===Chinese===
-“至于实际的手法，我不必赘述了；因为不出十分钟之前，你已经在相当程度上一语点破了。我伪造了他的签名，销毁了那张作废的支票，从支票簿上剪去了存根，然后把伪造的支票兑成了现款。没有任何人起过疑心。”
+
+“至于实际的手法，我不必赘述了；因为不出十分钟之前，你已经在相当程度上一语点破了。我伪造了他的签名，销毁了那张注销的支票，从支票簿上剪去了存根，然后把伪造的支票兑成了现款。没有任何人起过疑心。”
 
 “当时，他们也没有理由起疑。”
 

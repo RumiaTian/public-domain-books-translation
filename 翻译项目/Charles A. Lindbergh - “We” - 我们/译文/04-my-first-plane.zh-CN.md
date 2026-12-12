@@ -10,7 +10,8 @@ Since I had first started flying at Lincoln, the year before, I had held an ambi
 Consequently when April arrived, I left Miami and went to Americus, Georgia, where the Government had auctioned off a large number of "Jennies," as we called certain wartime training planes. I bought one of these ships with a new Curtiss OX-5 motor and full equipment for five hundred dollars. They had cost the Government nearly twice as many thousands, but at the close of the war the surplus planes were sold for what they would bring and the training fields were abandoned. Americus, Georgia, was a typical example of this. The planes had been auctioned for as little as fifty dollars apiece the year before. A few days after I arrived, the last officer left the post and it took its place among the phantom airports of the war.
 
 ===Chinese===
-于是，四月一到，我便离开迈阿密，前往佐治亚州的阿梅里库斯（Americus）——政府曾在那里拍卖大批"珍妮"（Jenny），我们对某些战时教练机就是这样称呼的。我以五百美元买了一架这样的飞机，带着崭新的柯蒂斯 OX-5（Curtiss OX-5）发动机和全套装备。当年政府购置它们时每架花了近万美元，但战争一结束，剩余飞机便贱价抛售，训练机场也被废弃。佐治亚的阿梅里库斯正是这种情形的典型例证：一年前，这些飞机曾以每架区区五十美元的价钱拍卖出去。我到达几天后，最后一名军官撤离了驻地，这座机场也就此跻身于大战留下的幽灵机场之列。
+
+于是，四月一到，我便离开迈阿密，前往佐治亚州的阿梅里库斯（Americus）——政府曾在那里拍卖大批“珍妮”（Jenny），我们对某些战时教练机就是这样称呼的。我以五百美元买了一架这样的飞机，带着崭新的柯蒂斯 OX-5（Curtiss OX-5）发动机和全套装备。当年政府购置它们时每架耗资数千美元，但战争一结束，剩余飞机便贱价抛售，训练机场也被废弃。佐治亚的阿梅里库斯正是这种情形的典型例证：一年前，这些飞机曾以每架区区五十美元的价钱拍卖出去。我到达几天后，最后一名军官撤离了驻地，这座机场也就此跻身于大战留下的幽灵机场之列。
 
 ===Original===
 I lived alone on the post during the two weeks my plane was being assembled, sometimes sleeping in one of the twelve remaining hangars and sometimes in one of the barracks buildings. One afternoon a visiting plane arrived and Reese stepped out of the cockpit. I had not heard from him since we had traded planes in Montana, and he stayed with me on the post that night while we exchanged experiences of the previous year.
@@ -22,25 +23,29 @@ I lived alone on the post during the two weeks my plane was being assembled, som
 One of the interesting facts bearing on the life of aviators is that they rarely lose track of one another permanently. Distance means little to the pilot, and there is always someone dropping in from somewhere who knows all the various flyers in his section of the country, and who is willing to sit down and do a little "ground flying" with the local pilots. In this way intimate contact is continually established throughout the clan. ("Ground flying" is the term used to designate the exchange of flying experiences among airmen.)
 
 ===Chinese===
-关于飞行员的生活，有一个有趣的事实：他们彼此之间很少永久失去联系。对飞行员来说，距离算不了什么，总有人从某个地方顺道来访，他认识那一带所有的飞行员，也愿意坐下来与当地飞行员来一番"地面飞行"（ground flying，指飞行员之间交流飞行经历的行话）。整个飞行家族就这样始终保持着密切的联系。
+
+关于飞行员的生活，有一个有趣的事实：他们彼此之间很少永久失去联系。对飞行员来说，距离算不了什么，总有人从某个地方顺道来访，他认识那一带所有的飞行员，也愿意坐下来与当地飞行员来一番“地面飞行”（ground flying，指飞行员之间交流飞行经历的行话）。整个飞行家族就这样始终保持着密切的联系。
 
 ===Original===
 I had not soloed up to the time I bought my Jenny at Americus, although at that time the fact was strictly confidential.
 
 ===Chinese===
-直到在阿梅里库斯买下这架"珍妮"时，我还没有单飞过，不过这个事实在当时是严格保密的。
+
+直到在阿梅里库斯买下这架“珍妮”时，我还没有单飞过，不过这个事实在当时是严格保密的。
 
 ===Original===
 After my training at Lincoln I had not been able to furnish the required bond and, although I had done a little flying on cross country trips with Bahl and Lynch, I had never been up in a plane alone. Therefore when my Jenny was completely assembled and ready to fly I was undecided as to the best method of procedure. No one on the field knew that I had never soloed. I had not been in a plane for six months; but I did not have sufficient money to pay for more instruction, so one day I taxied to one end of the field, opened the throttle and started to take off. When the plane was about four feet off the ground, the right wing began to drop, so I decided that it was time to make a landing. I accomplished this on one wheel and one wing skid but without doing any damage to the ship. I noticed that the wind was blowing hard and suddenly decided that I would wait for calmer weather before making any more flights and taxied back to the hangar.
 
 ===Chinese===
-在林肯受训后，我一直交不起那笔必需的保证金；虽然跟巴尔和林奇在长途转场中飞过一些，我却从未独自驾机升过空。因此，当我的"珍妮"全部装配完毕、可以飞行时，我一时拿不准该怎样着手才最稳妥。机场上没有人知道我没单飞过。我已有六个月没碰过飞机，但又拿不出足够的钱付更多的训练费，于是有一天，我把飞机滑到机场一端，推开油门，开始起飞。飞机离地约四英尺时，右翼开始下坠，我便断定该降落了。我用一个机轮和一根翼橇完成了这次降落，飞机毫发无损。我注意到风刮得正紧，便突然决定等天气平静些再飞，于是滑回了机库。
+
+在林肯受训后，我一直交不起那笔必需的保证金；虽然跟巴尔和林奇在长途转场中飞过一些，我却从未独自驾机升过空。因此，当我的“珍妮”全部装配完毕、可以飞行时，我一时拿不准该怎样着手才最稳妥。机场上没有人知道我没单飞过。我已有六个月没碰过飞机，但又拿不出足够的钱付更多的训练费，于是有一天，我把飞机滑到机场一端，推开油门，开始起飞。飞机离地约四英尺时，右翼开始下坠，我便断定该降落了。我用一个机轮和一根翼橇完成了这次降落，飞机毫发无损。我注意到风刮得正紧，便突然决定等天气平静些再飞，于是滑回了机库。
 
 ===Original===
 A pilot who was waiting for delivery on one of the Jennies offered to give me a little dual instruction, and I flew around with him for thirty minutes and made several landings. At the end of this time he taxied up to the line and told me that I would have no trouble and was only a little rusty from not flying recently. He advised me to wait until evening when the air was smooth and then to make a few solo flights.
 
 ===Chinese===
-一位正等待提货"珍妮"的飞行员主动提出给我做一点双座带飞，我跟他飞了三十分钟，做了几次降落。结束后他把飞机滑回停机线，告诉我说我不会有问题，只是近来没飞、手生了些。他建议我等到傍晚气流平稳时再飞几个单飞起落。
+
+一位正等待提货“珍妮”的飞行员主动提出给我做一点双座带飞，我跟他飞了三十分钟，做了几次降落。结束后他把飞机滑回停机线，告诉我说我不会有问题，只是近来没飞、手生了些。他建议我等到傍晚气流平稳时再飞几个单飞起落。
 
 ===Original===
 When evening came I taxied out from the line, took one last look at the instruments and took off on my first solo.
@@ -82,7 +87,8 @@ The first hop was from Americus to Montgomery, Alabama, and passed over some fai
 I had been warned before leaving the field, that the airline course to Texas was over some of the "worst flying country in the south" and had been advised to take either a northern course directly to Minnesota or to follow the Gulf of Mexico. This advice served to create a desire to find out what the "worst flying country in the south" looked like. I had a great deal of confidence in my Jenny with its powerful OX-5 engine, and it seemed absurd to me at that time to detour by airplane. Consequently I laid my route in the most direct line possible to conform with my limited cruising range with forty gallons of fuel.
 
 ===Chinese===
-起飞离场前就有人告诫过我，通往得克萨斯的航线要飞越"南方最恶劣的飞行乡野"，并劝我或者取道北路直飞明尼苏达，或者沿着墨西哥湾绕行。这番劝告反倒勾起了我的好奇心，想看看"南方最恶劣的飞行乡野"究竟是什么模样。我对我的"珍妮"和它那台有力的 OX-5 发动机信心十足，况且在我看来，坐飞机还要绕道，未免可笑。于是我按最直接的直线规划航线，只要不超出四十加仑燃料所限的续航半径就行。
+
+起飞离场前就有人告诫过我，通往得克萨斯的航线要飞越“南方最恶劣的飞行乡野”，并劝我或者取道北路直飞明尼苏达，或者沿着墨西哥湾绕行。这番劝告反倒勾起了我的好奇心，想看看“南方最恶劣的飞行乡野”究竟是什么模样。我对我的“珍妮”和它那台有力的 OX-5 发动机信心十足，况且在我看来，坐飞机还要绕道，未免可笑。于是我按最直接的直线规划航线，只要不超出四十加仑燃料所限的续航半径就行。
 
 ===Original===
 The flight to Montgomery was uneventful. I landed at the army field there before noon, filled the fuel tanks and took off again for Meridian, Mississippi.
@@ -112,13 +118,15 @@ An amateur, on the other hand, has not overcome the strangeness of altitude, and
 There was no regular airport in Meridian in 1923, and a few fields available for a reasonably safe landing. After a half hour's search I decided on the largest pasture I could see, made the best kind of a short field landing I knew how by coming down just over the treetops, with the engine wide open, to the edge of the field, then cutting the gun and allowing the ship to slow down to its landing speed. This method brings the plane in with tremendous velocity and requires a much larger landing field than is necessary, but until the pilot has flown long enough to have the "feel" of his ship it is far safer to come in fast than too slow.
 
 ===Chinese===
-1923年的梅里迪安没有正规机场，只有几块可供较为安全降落的场地。搜寻半小时后，我选定了目力所及最大的一块牧场，用我所会的最稳妥的小场地降落法：开着全油门、贴着树梢下到场边，然后收油门，让飞机减速到降落速度。这种方法使飞机进场速度极大，需要的场地也比实际必要的大得多，但在飞行员尚未飞到足够时长、尚未摸透座机"脾性"之前，进场宁可偏快，也远比偏慢安全。
+
+1923年的梅里迪安没有正规机场，只有几块可供较为安全降落的场地。搜寻半小时后，我选定了目力所及最大的一块牧场，用我所会的最稳妥的小场地降落法：开着全油门、贴着树梢下到场边，然后收油门，让飞机减速到降落速度。这种方法使飞机进场速度极大，需要的场地也比实际必要的大得多，但在飞行员尚未飞到足够时长、尚未摸透座机“脾性”之前，进场宁可偏快，也远比偏慢安全。
 
 ===Original===
 It had been raining at Meridian and the field was a little soft, so that when my "Jenny" finally did settle to the ground it had a very short roll and there was still some clear ground in front.
 
 ===Chinese===
-梅里迪安此前一直在下雨，场地有些松软，因此我的"珍妮"最终触地后滑跑距离很短，前方还留着一截空地。
+
+梅里迪安此前一直在下雨，场地有些松软，因此我的“珍妮”最终触地后滑跑距离很短，前方还留着一截空地。
 
 ===Original===
 I taxied up to a fence corner alongside of a small house and proceeded to tie down for the night. I had gained considerable respect for the wind in Kansas and Nebraska, so after turning off the gasoline and letting the motor stop by running the carburetor dry, (a safety expedient to keep the ever-present person who stands directly under the propeller while he wiggles it up and down, from becoming an aeronautical fatality) I pushed the nose of the plane up to a fence and after blocking the wheels securely, tied each wing tip to a fence post and covered the motor and cockpit with a canvas in case of rain.
@@ -154,13 +162,15 @@ The next morning I telephoned for a gas truck to come out to the field and spent
 While I was working, one of the local inhabitants came up and volunteered the information that he had been a pilot during the war but had not flown since and "wouldn't mind takin' a ride again." I assured him that much as I would enjoy taking him up, flying was very expensive and that I did not have a large fund available to buy gasoline. I added that if he would pay operating costs, which would be five dollars for a short ride, I would be glad to accommodate him. He produced a five dollar bill and after warming up the motor I put him in the cockpit and taxied through the mud to the farthest corner of the field. This was to be my first passenger.
 
 ===Chinese===
-我干活时，一个当地人走上前来，主动告诉我他大战期间当过飞行员，此后再没飞过，"不介意再兜一趟风"。我向他保证，尽管我很乐意带他上天，可飞行开销很大，我手头并没有多少买汽油的余钱。我又说，如果他肯付飞行成本——短途兜一圈五美元——我很乐意效劳。他掏出一张五美元钞票，我暖机之后便把他让进座舱，驾着飞机碾过泥泞，滑到场地最远的角落。这将是我的第一位乘客。
+
+我干活时，一个当地人走上前来，主动告诉我他大战期间当过飞行员，此后再没飞过，“不介意再兜一趟风”。我向他保证，尽管我很乐意带他上天，可飞行开销很大，我手头并没有多少买汽油的余钱。我又说，如果他肯付飞行成本——短途兜一圈五美元——我很乐意效劳。他掏出一张五美元钞票，我暖机之后便把他让进座舱，驾着飞机碾过泥泞，滑到场地最远的角落。这将是我的第一位乘客。
 
 ===Original===
 The field was soft and the man was heavy; we stalled over the fence by three feet and the nearest tree by five. I found myself heading up a thickly wooded slope, which was sloping upward at least as fast as I was climbing in that direction and for three minutes my Jenny and the slope fought it out over the fifteen feet of air between them. Eventually, however, in the true Jenny style we skimmed over the hilltop and obtained a little reserve altitude. I had passed through one of those almost-but-not-quite accidents for which Jennies are so famous and which so greatly retarded the growth of commercial flying during the postwar period.
 
 ===Chinese===
-场地松软，这位先生又富态；我们越过栅栏时余量只有三英尺，越过最近的树只有五英尺。我发现自己正朝一道林木茂密的坡地冲去，而那道坡向上抬升的速度至少不亚于我爬升的速度，足足三分钟里，我的"珍妮"和那道山坡就在它们之间那十五英尺的空气中殊死较量。最终，凭着"珍妮"一贯的本色，我们擦着坡顶掠了过去，还挣得了一点备用高度。我闯过了那种"差点儿就出事"的事故——"珍妮"正因此闻名，而这种事故也大大拖累了战后商业飞行的发展。
+
+场地松软，这位先生又富态；我们越过栅栏时余量只有三英尺，越过最近的树只有五英尺。我发现自己正朝一道林木茂密的坡地冲去，而那道坡向上抬升的速度至少不亚于我爬升的速度，足足三分钟里，我的“珍妮”和那道山坡就在它们之间那十五英尺的空气中殊死较量。最终，凭着“珍妮”一贯的本色，我们擦着坡顶掠了过去，还挣得了一点备用高度。我闯过了那种“差点儿就出事”的事故——“珍妮”正因此闻名，而这种事故也大大拖累了战后商业飞行的发展。
 
 ===Original===
 I decided that my passenger was entitled to a good ride after that takeoff and kept him up chasing a buzzard for twenty minutes. After we landed he commented on the wonderful takeoff and how much he enjoyed flying low over the treetops; again assured me that he had flown a great deal in the war; and rushed off to tell his friends all about his first airplane ride.
@@ -190,13 +200,15 @@ I left Meridian and started in the direction of Texas, cutting across country wi
 A storm was approaching rapidly and I taxied back towards the fence corner at rather high speed. Suddenly I saw a ditch directly in front of me and an instant later heard the crash of splintering wood as the landing gear dropped down and the propeller came in contact with the ground. The tail of the plane rose up in the air, turned almost completely over, then settled back to about a forty-five degree angle. My first "crack-up"!
 
 ===Chinese===
-一场雷雨正迅速逼近，我以相当高的速度朝栅栏角滑回去。突然，我看到正前方横着一条沟，转瞬间便听到木片崩裂的巨响——起落架陷了下去，螺旋桨打到了地面。机尾猛地翘向空中，机身几乎完全立起，随后回落到约四十五度角。我的第一次"摔机"！
+
+一场雷雨正迅速逼近，我以相当高的速度朝栅栏角滑回去。突然，我看到正前方横着一条沟，转瞬间便听到木片崩裂的巨响——起落架陷了下去，螺旋桨打到了地面。机尾猛地翘向空中，机身几乎完全立起，随后回落到约四十五度角。我的第一次“摔机”！
 
 ===Original===
 I climbed out of the cockpit and surveyed the machine. Actually the only damage done was to the propeller, and although the wings and fuselage were covered with mud, no other part of the plane showed any marked signs of strain. I had taxied back about thirty feet east of the landing tracks and had struck the end of a grass-covered ditch. Had I been ten feet farther over, the accident would never have happened. The usual crowd was assembling, as the impact of the "prop" with the ground had been heard in all of the neighboring fields and an airplane was a rare sight in those parts.
 
 ===Chinese===
-我爬出座舱，检视飞机。实际上唯一损毁的只是螺旋桨，机翼和机身虽然糊满了泥，其余部件却没有明显的受力痕迹。我滑回时偏在降落轨迹以东约三十英尺，撞上了一条被荒草掩盖的沟的尽头。倘若再偏过十英尺，这场事故根本就不会发生。惯常的人群又聚拢过来，因为"螺旋桨"撞击地面的声音四邻八舍的田里都听得见，况且在那一带，飞机可是稀罕物。
+
+我爬出座舱，检视飞机。实际上唯一损毁的只是螺旋桨，机翼和机身虽然糊满了泥，其余部件却没有明显的受力痕迹。我滑回时偏在降落轨迹以东约三十英尺，撞上了一条被荒草掩盖的沟的尽头。倘若再偏过十英尺，这场事故根本就不会发生。惯常的人群又聚拢过来，因为“螺旋桨”撞击地面的声音四邻八舍的田里都听得见，况且在那一带，飞机可是稀罕物。
 
 ===Original===
 They informed me that I was halfway between Maben and Mathiston, Mississippi, and that I had flown one hundred and twenty-five miles north instead of west.
@@ -220,7 +232,8 @@ I wired Wyche at Americus to ship me one of the two propellers I had purchased b
 While waiting for the propeller I had extracted promises from half a dozen citizens to ride at five dollars each. This would about cover the cost of the "prop," as well as my expenses while waiting for it to arrive. When it did come I put it on the shaft between showers, with the assistance of most of Maben and Mathiston. I gave the plane a test flight and announced that I was ready to carry passengers when it was not raining too hard.
 
 ===Chinese===
-等螺旋桨的日子里，我说动了六位镇民，答应每人花五美元上天兜一圈。这大致够付"桨"钱，也够抵我候件期间的食宿开支。螺旋桨到货后，我趁着阵雨间歇，在马本和马西斯顿两镇大半人力协助下把它装上了轴。我试飞了一次，宣布只要雨不太大，随时可以载客。
+
+等螺旋桨的日子里，我说动了六位镇民，答应每人花五美元上天兜一圈。这大致够付“桨”钱，也够抵我候件期间的食宿开支。螺旋桨到货后，我趁着阵雨间歇，在马本和马西斯顿两镇大半人力协助下把它装上了轴。我试飞了一次，宣布只要雨不太大，随时可以载客。
 
 ===Original===
 The Mississippians who were so anxious to fly when the propeller was broken immediately started a contest in etiquette. Each and every one was quite willing to let someone else be first and it required psychology, diplomacy, and ridicule before the first passenger climbed into the cockpit. I taxied over to the far corner of the field, instructed my passenger how to hold the throttle back to keep the ship from taking off, and lifted the tail around in order to gain every available foot of space for the takeoff.
@@ -238,19 +251,22 @@ The first man was so audibly pleased with his ride that the others forgot their 
 That afternoon a group of whites chipped in fifty cents apiece to give one of the negroes a hop, provided, as they put it, I would do a few "flip flops" with him. The negro decided upon was perfectly willing and confident up to the time when he was instructed to get in; even then he gamely climbed into the cockpit, assuring all of his clan that he would wave his red bandana handkerchief over the side of the cockpit during the entire flight in order to show them that he was still unafraid.
 
 ===Chinese===
-那天下午，一群白人每人凑了五十美分，要送其中一个黑人上天兜一圈，条件是——按他们的说法——我得带他做几个"翻跟头"（flip flops）。被选中的那位黑人起先满口乐意、信心十足，直到叫他登机时也没露怯；他还硬着头皮爬进座舱，向全族老小保证，整个飞行途中他都会在座舱边挥舞他那块红印花大手帕，好让大家看见他依然毫不畏惧。
+
+那天下午，一群白人每人凑了五十美分，要送其中一个黑人上天兜一圈，条件是——按他们的说法——我得带他做几个“翻跟头”（flip flops）。被选中的那位黑人起先满口乐意、信心十足，直到叫他登机时也没露怯；他还硬着头皮爬进座舱，向全族老小保证，整个飞行途中他都会在座舱边挥舞他那块红印花大手帕，好让大家看见他依然毫不畏惧。
 
 ===Original===
 After reaching the corner of the field I instructed him, as I had the previous passengers, to hold the throttle back while I was lifting the tail around. When I climbed back in my cockpit I told him to let go and opened the throttle to take off. We had gone about fifty yards when it suddenly occurred to him that the ship was moving and that the handle he was to hold on to was not where it should be. He had apparently forgotten everything but that throttle, and with a death grip he hauled it back to the closed position. We had not gone far enough to prevent stopping before reaching the other end of the field and the only loss was the time required to taxi back over the rough ground to our starting point. Before taking off the next time, however, I gave very implicit instructions regarding that throttle.
 
 ===Chinese===
-到了场地角落，我像嘱咐前几位乘客那样，叫他在我抬尾转向时按住油门。等我回到自己的座舱，便叫他松手，推开油门起飞。我们前进了约五十码，他突然意识到飞机在动，而他要抓的那个把手不在该在的地方。显然他什么都忘了，只记得那根油门，于是使出攸关性命的死劲，把它拉回到了关闭位置。好在我们走得还不算远，来得及在抵达场地另一头之前停下，唯一损失的只是沿崎岖地面滑回起点的那点时间。不过，下一次起飞之前，我把关于那根油门的嘱咐说得再明白不过了。
+
+到了场地角落，我像嘱咐前几位乘客那样，叫他在我抬尾转向时按住油门。等我回到自己的座舱，便叫他松手，推开油门起飞。我们前进了约五十码，他突然意识到飞机在动，而他要抓的那个把手不在该在的地方。显然他什么都忘了，只记得那根油门，便拼命地死死把它拉回到了关闭位置。好在我们走得还不算远，来得及在抵达场地另一头之前停下，唯一损失的只是沿崎岖地面滑回起点的那点时间。不过，下一次起飞之前，我把关于那根油门的嘱咐说得再明白不过了。
 
 ===Original===
 I had promised to give this negro a stunt ride yet I had never had any instruction in aerobatics. I had, however, been in a plane with Bahl during two loops and one tailspin. I had also been carefully instructed in the art of looping by Reese who, forgetting that I was not flying a Hisso standard with twice the power of my Jenny, advised me that it was not necessary to dive excessively before a loop but rather to fly along with the motor full on until the plane gathered speed, then to start the loop from a level flying position.
 
 ===Chinese===
-我答应过给这位黑人做一次特技飞行，可我从未受过任何特技训练。不过，我随巴尔坐飞机经历过两个筋斗和一次螺旋俯冲，还得到过里斯的悉心指点，学过筋斗的门道——他忘了我开的不是功率比"珍妮"大一倍的"希索"标准式（Hisso standard），告诫我做筋斗前不必俯冲过猛，只需开着全油门平飞，待飞机攒足速度，再从平飞姿态进入筋斗。
+
+我答应过给这位黑人做一次特技飞行，可我从未受过任何特技训练。不过，我随巴尔坐飞机经历过两个筋斗和一次螺旋俯冲，还得到过里斯的悉心指点，学过筋斗的门道——他忘了我开的不是功率比“珍妮”大一倍的“希索”标准式（Hisso standard），告诫我做筋斗前不必俯冲过猛，只需开着全油门平飞，待飞机攒足速度，再从平飞姿态进入筋斗。
 
 ===Original===
 I climbed up to three thousand feet and started in to fulfill my agreement by doing a few airsplashes, steep spirals and dives. With the first deviation from straight flight my passenger had his head down on the floor of the cockpit but continued to wave the red handkerchief with one hand while he was holding on to everything available with the other, although he was held in securely with the safety belt.
@@ -268,7 +284,8 @@ Finally, remembering my ground instructions, I leveled the plane off and with wi
 The Negro meanwhile decided that the "flip flops" were over and poked his head over the side of the cockpit looking for mother earth. At that instant we whipped. The ship gathered speed as it slid backwards towards the ground, the air caught the tail surfaces, jerked them around past the heavier nose and we were in a vertical dive; again in full control, but with no red handkerchief waving over the cockpit. I tried another loop in the same manner but just before reaching the stalling point in the next one I kicked the ship over on one wing and evaded a whipstall. After the second failure I decided that there must be something wrong with my method of looping and gave up any further attempt for that afternoon. But it was not until we were almost touching the ground that the bandana again appeared above the cowling.
 
 ===Chinese===
-那名黑人此时断定"翻跟头"已经结束，把脑袋探出座舱舷边寻找大地母亲。就在那一瞬，我们甩坠了。飞机倒退着向地面滑落、越滑越快，气流兜住尾翼面，把它们猛地甩过较重的机头，我们随即进入了垂直俯冲；操纵又完全有效了，只是座舱上再也不见那块挥舞的红手帕。我以同样的方式又试了一个筋斗，但快到失速点时，我一脚把飞机蹬向一侧机翼，躲开了鞭式失速。两度失败之后，我认定自己做筋斗的方法必有差池，那天下午便放弃了进一步尝试。可是直到我们几乎要擦到地面，那块印花大手帕才重新出现在整流罩上方。
+
+那名黑人此时断定“翻跟头”已经结束，把脑袋探出座舱舷边寻找大地母亲。就在那一瞬，我们甩坠了。飞机倒退着向地面滑落、越滑越快，气流兜住尾翼面，把它们猛地甩过较重的机头，我们随即进入了垂直俯冲；操纵又完全有效了，只是座舱上再也不见那块挥舞的红手帕。我以同样的方式又试了一个筋斗，但快到失速点时，我一脚把飞机蹬向一侧机翼，躲开了鞭式失速。两度失败之后，我认定自己做筋斗的方法必有差池，那天下午便放弃了进一步尝试。可是直到我们几乎要擦到地面，那块印花大手帕才重新出现在整流罩上方。
 
 ===Original===
 I remained in Maben for two weeks carrying over sixty passengers in all or about three hundred dollars worth. People flocked in from all over the surrounding country, some travelling for fifteen miles in oxcarts just to see the plane fly.
@@ -286,7 +303,8 @@ One old negro woman came up and asked—
 "Boss! How much you all charge foah take me up to Heaben and leave me dah?"
 
 ===Chinese===
-"老板！你们要收多少钱，才肯把我带上天堂、把我撂在那儿呀？"
+
+“老板！你们要收多少钱，才肯把我带上天堂、把我撂在那儿呀？”
 
 ===Original===
 I could have carried many more passengers but it rained nearly every day and each flight rutted the field badly. When I landed it was necessary to pass over a soft spot between two hillsides, and before taking off I had to taxi back over this soft place on the way to the far corner of the field. During the last few days several men were required on each wing to push the plane through the mud to the hillside beyond. Another difficulty was that the old black wartime rubber shock absorber cord had deteriorated to such an extent that I replaced it with hemp rope and taxiing over the harder parts of the field was a very rough procedure, especially since the ground had been plowed in years gone by and allowed to grow sod without being harrowed.

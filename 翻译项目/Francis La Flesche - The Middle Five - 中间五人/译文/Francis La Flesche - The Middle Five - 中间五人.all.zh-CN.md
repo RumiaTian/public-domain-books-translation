@@ -144,13 +144,14 @@ Under Graybeard’s rooms was the schoolroom where we struggled with arithmetic,
 The dining-hall, where on my arrival I had taken fright and stampeded head foremost into the cellar, was in the middle of the first story. It was very large and held, beside the three long tables, a big stove in the middle between two large posts. I remember these posts very well, I kept close company with one of them, on my return from a runaway expedition; and it was on this occasion that I had my first love adventure﻿—but I must not anticipate.
 
 ===Chinese===
+
 阁楼底下是男生宿舍。床一张挨一张摆着，有几张宽得够睡三个男孩。屋子很大，正中立着一根柱子。这柱子我有理由记得清清楚楚：一天夜里我梦中起身，撒腿朝它全力撞去，闹出的动静把灰胡子和校监都惊醒了，两人手里举着蜡烛匆匆赶上楼来。这场壮举之后我躺了好几天，可从此再没有梦游跑过。
 
 宿舍再往下是客厅和灰胡子——我们的教师兼训导——的卧室。这名字不是他承袭来的，也不是他自己挑的；是男孩们给他起的，因为他的胡子是铁灰色，印第安人又从男孩们嘴里把它接了过去。夜里他在自己屋里，兴许能听见头顶宿舍里小天使们古怪的动静；事实上他也常上去，手里拎着戒尺，提醒大家：这种声响叫人没法睡觉。
 
 灰胡子的房间底下是教室，我们在那儿同算术、地理、历史和字母表搏斗，一直搏斗到《第五读本》。这屋子跟宿舍一般大，只是中间没有柱子。
 
-饭厅在二楼正中——就是我初来那天受了惊、一头冲进地窖的那间。屋子很大，除了三张长桌，中间两根大柱子之间还立着一只大火炉。这几根柱子我记得真真切切：我从逃学远征回来之后，同一根柱子亲近了好一阵；也正是那一回，我有了头一场恋爱奇遇——可我不能提前说破。
+饭厅在一层正中——就是我初来那天受了惊、一头冲进地窖的那间。屋子很大，除了三张长桌，中间两根大柱子之间还立着一只大火炉。这几根柱子我记得真真切切：我从逃学远征回来之后，同一根柱子亲近了好一阵；也正是那一回，我有了头一场恋爱奇遇——可我不能提前说破。
 
 ===Original===
 The rooms on the two stories above the dining-hall were occupied, one as playroom for the girls, the others by the various employees.
@@ -278,6 +279,7 @@ I could see the man with my naked eyes as he stood on the topmost point against 
 “I don’t care what the Big Seven do, I want you to go home with me.”
 
 ===Chinese===
+
 我用肉眼也望得见那个人，他站在最高处，衬着湛蓝明净的天空。
 
 “拿望远镜看看他，”布拉什接着说，像是有意岔开我的问题。
@@ -288,7 +290,7 @@ I could see the man with my naked eyes as he stood on the topmost point against 
 
 “没——问过，从来没有，兴许哪天会问，我不知道。”
 
-“我看会问的，所以我要告诉你我是谁，这样他们就知道了，”布拉什正色道。顿了顿，他又说下去：“我父亲母亲在我很小的时候就死了，不过我记得我祖父。他是个很老很老的老人。他常去你父亲家；也许你见过他，可我估摸你记不得了。他是一位酋长，名叫 Tae-son’。有一回我们去奥马哈城（Omaha）买好多东西，回家时就在城这边一点的地方扎营；他就在那儿去世了。他是我最后一个亲人。如今我没有母亲，没有父亲，没有姐妹，什么都没有——没有家。”说最后一个词时他说得很慢，像在思索。“这就是大七人（Big Seven）……那个人不见了，你拿望远镜找找他。”
+“我看会问的，所以我要告诉你我是谁，这样他们就知道了，”布拉什正色道。顿了顿，他又说下去：“我父亲母亲在我很小的时候就死了，不过我记得我祖父。他是个很老很老的老人。他常去你父亲家；也许你见过他，可我估摸你记不得了。他是一位酋长，名叫 Tae-son’。有一回我们去奥马哈城（Omaha）买好多东西，回家时就在城这边一点的地方扎营；他就在那儿去世了。他是我最后一个亲人。如今我没有母亲，没有父亲，没有姐妹，什么都没有——没有家。”说最后一个词时他说得很慢，像在思索。“这就是为什么大七人——那个人不见了，你拿望远镜找找他。”
 
 “既然你没有家，干吗不跟我回家呢？”我一面用望远镜瞭望，一面问。“我知道我父亲母亲会像我一样喜欢你。”
 
@@ -466,6 +468,7 @@ We did as we were told, and while the superintendent was busy fitting the boys, 
 Brush and I soon became much attached to Lester and Warren, as the newcomers were named, and we lost no time in helping them along in their English. By our assistance and persistent use of the language with them, the two boys made rapid progress, and it was not long before they were chattering in broken English, like the rest of us.
 
 ===Chinese===
+
 “别哭，妈妈，”大一点的男孩说；“我们会好好的。我们常回家看您。”
 
 我们目送那位母亲牵着马和马驹下坡而去，直到她在谷底平川的一个拐弯处消失。
@@ -474,7 +477,7 @@ Brush and I soon became much attached to Lester and Warren, as the newcomers wer
 
 我们照吩咐办了；校监忙着给男孩们试衣裳时，布拉什和我进了一个大房间，给他们挑了一张床架。我们把它拼在我们床旁边，开始给床绷绳。
 
-“布拉什，奥马哈人干吗管传教士叫‘白胸’？”我一面从床脚往床头压绳绷紧，一面问。
+“布拉什，奥马哈人干吗管传教士叫‘白胸人’？”我一面从床脚往床头压绳绷紧，一面问。
 
 “因为那些男人穿硬挺的白衬衫，胸口露着一白片，就这么叫起来的呗，”他一面把褥子扔到床上，一面答道。
 
@@ -700,11 +703,12 @@ Toward morning I was awakened by strange sounds on the stairs leading up to our 
 It was nearly morning, and we went right off to sleep. Suddenly we were aroused by a furious barking. Brush, Edwin, and I sprang out of bed, and rushed for the dog that with legs spread was defending the top of the stairs.
 
 ===Chinese===
+
 “是你吗，Oo-maʻ-a-be？”我问。
 
-“是我，我去追我的狗了，”他答道，和衣钻进被窝。
+“是我，我去接我的狗了，”他答道，和衣钻进被窝。
 
-“起来把衣裳脱了；哪能穿着衣裳睡！你干吗去追狗？”
+“起来把衣裳脱了；哪能穿着衣裳睡！你干吗去接狗？”
 
 “我想让你看看他，还想着咱们把他养在这儿。他是条好狗；还会凫水呢！”
 
@@ -860,11 +864,12 @@ Jim turned away, looked up into a tree, threw a stone at a bird, and then slowly
 We sat down again to resume our talk about Brush’s little plough, but our minds seemed to turn in another direction.
 
 ===Chinese===
+
 “你去告诉吉德，”沃伦一跃而起，“像他那样的我一个能揍俩，他什么时候想领教，我随时奉陪。”
 
 挑事的人对沃伦的脾气摸得透透的，果然套出了他想要的回答。
 
-我们接着看那具犁，以为同这搬嘴弄舌的家伙的交道到此为止了。吉姆双手插兜，心神不定地走来走去；他踱到小鲍勃坐着的地方，抽出一只长满疣的手，指头点着孩子的脸，齿缝里嘶嘶作响。吉姆从来不放过作践小男孩的机会。鲍勃捂住脸哭起来。我们全都站起；埃德温摆出威胁的架势逼上前去，说：“吉姆，离那孩子远点。你惹他干什么？”
+我们接着看那具犁，以为同这搬嘴弄舌的家伙的交道到此为止了。吉姆双手插兜，心神不定地走来走去；他踱到小鲍勃坐着的地方，抽出一只长满疣的手，指头点着孩子的脸，齿缝里嘶嘶作响。吉姆从来不放过作践小男孩的机会。小鲍勃捂住脸哭起来。我们全都站起；埃德温摆出威胁的架势逼上前去，说：“吉姆，离那孩子远点。你惹他干什么？”
 
 吉姆转过脸，仰头望着一棵树，朝一只鸟扔了块石头，然后慢慢悠悠荡开了。
 
@@ -962,11 +967,12 @@ Isaac, a blustering little chap and one of Gid’s gang overheard me; stepping f
 Warren had heard my words, and acted on them at once, and so released himself from Gideon’s dangerous grasp. Then they went to sparring again. In making a thrust Warren stumbled on a round stone and fell on one knee, before he could rise Gid put in a blow that cut Warren’s under lip. “*Choo-ie!*” exclaimed the friends of Gid. It seemed for a moment as though the victory would be against us. The struggle now became desperate. Gid was blowing hard, but there was still considerable reserve of strength in Warren. Gid repeatedly tried to grasp his antagonist’s waist, but was every time cleverly brought about again to fists.
 
 ===Chinese===
+
 接下来是一场好戏。基甸扑向沃伦，一拳一拳照他脸上招呼，可我们这男孩灵巧地挡开了每一击。两个男孩在圈子里转来转去地厮打，谁也占不到上风。有一阵谁都没挨着要紧的拳头，末了，一个疏忽，沃伦左肋重重挨了一记，打得他直抽气；吉德那伙人齐声欢呼：“Choo-ie！”6 得了这一手，基甸胆子放大，抡得没了章法；沃伦又太急着没到火候就还上一记好拳。吉德又朝对手肋部来了一下，拳够不着；沃伦直取吉德的脸；他一闪，却慢了半拍，耳朵上结结实实蹭了沃伦一记指节。“Choo-ie！”莱斯特和我们大伙儿为这一手叫好；可吉德下一招让我们心里一沉——他趁沃伦双臂扬起，忽然拦腰把他抱住了。吉德下巴抵住沃伦胸口，往回坐劲。沃伦想拧他的脖子；可不顶用，沃伦在慢慢吃不住。他要是一倒，这一仗就是基甸赢了。
 
 “胳膊从他胳膊底下穿上去，往外撑！”我低声对沃伦说。我忍不住。
 
-艾萨克（Isaac），一个咋咋呼呼的小家伙、吉德一伙的，偷听了我的话；他跨上一步，指头点着我说：“弗兰克，你知道这不公平，我们不兴这样。”
+以撒（Isaac），一个咋咋呼呼的小家伙、吉德一伙的，偷听了我的话；他跨上一步，指头点着我说：“弗兰克，你知道这不公平，我们不兴这样。”
 
 “你们干的比这过分，”我回敬。“你们四个在教室里一齐扑过我；那公平吗？可我把你们揍了！等沃伦和吉德分出胜负，再轮到收拾你！”
 
@@ -1050,13 +1056,14 @@ Graybeard, following the eyes of the lad, looked out of the window, “Quick, bo
 We leaped over desks, and tumbled over each other as we rushed with impetuous haste to the dining-room. Brush caught up an enormous tin pan, Edwin a milk pail, and I the school triangle; the rest of the boys took tin pans and plates, or whatever they could lay their hands on, and we all ran out into the yard. Warren was already following the humming black cloud, ringing the school-bell with all his might. We caught up with him, and began beating on the tin pans with our knuckles, keeping up a constant yelling like a lot of savages. The noise we made was enough to drive the bees and ourselves insane. It was bedlam let loose. On we went through the barnyard, up the hill, and into the woods, closely following the flying black mass. Three boys carrying small mirrors kept throwing flashes of light into the swarm.
 
 ===Chinese===
+
 灰胡子在椅子里转过身，目光落在那还在呆望窗外的男孩身上。他随即起身，轻步走到沃伦跟前，一把攥住他的肩膀狠狠摇晃，说：“你睡着了？”
 
 “分群！”沃伦憋足了劲要说出的那句话，最后这个词脱口而出。
 
 灰胡子顺着男孩的目光望向窗外，“快，孩子们，去饭厅，能弄响的家伙什么都拿上！”他喊着一跃而起，砰地推开门，人已经不见了。
 
-我们跨过课桌，跌跌撞撞、争先恐后地冲进饭厅。布拉什抓起一只大得吓人的锡盆，埃德温拎了一只奶桶，我拿了学校的报时铁板；其余男孩拿锡盆锡盘，逮着什么拿什么，我们全都跑进院子。沃伦已经跟着那片嗡嗡的黑云去了，正拼命摇着校铃。我们赶上他，开始用指节敲锡盆，不住地嚎叫，活像一群野人。我们闹出的动静足以把蜜蜂和我们自己统统逼疯。简直是打开了疯人院。我们一路穿过牲口院、上山、钻进树林，紧追着那团飞动的黑云。三个男孩拿着小镜子，不停朝蜂群晃出闪光。
+我们跨过课桌，跌跌撞撞、争先恐后地冲进饭厅。布拉什抓起一只大得吓人的锡盆，埃德温拎了一只奶桶，我拿了学校的报时三角铁；其余男孩拿锡盆锡盘，逮着什么拿什么，我们全都跑进院子。沃伦已经跟着那片嗡嗡的黑云去了，正拼命摇着校铃。我们赶上他，开始用指节敲锡盆，不住地嚎叫，活像一群野人。我们闹出的动静足以把蜜蜂和我们自己统统逼疯。简直是打开了疯人院。我们一路穿过牲口院、上山、钻进树林，紧追着那团飞动的黑云。三个男孩拿着小镜子，不停朝蜂群晃出闪光。
 
 ===Original===
 The bees made a straight line for a tall oak, hovered over the end of a high branch, and then settled on it. We gathered around the tree, and continued our unearthly noise until Graybeard, with a box and a saw on his shoulder, and a coil of rope on his arm, came up puffing and all in a perspiration.
@@ -1458,7 +1465,8 @@ Whack! whack! whack! Quick as a flash the boys put their feet against the footbo
 We all agreed that it did.
 
 ===Chinese===
-“老早老早以前，地上住着四兄弟。都是好猎手，箭射得直，打的着鹿、野牛、麋鹿，什么兽都打得着。他们有的是肉和皮子。一天夜里，最小的那个男人一瘸一拐回了家；脚肿得老高；只好拄着弓当拐棍，一路哼哼唧唧个不停。他躺下了，病得不轻，一天，两天，三天。别的男人出去打猎。他们一走，最小的男人就爬起来，拿刀割开脚趾，取出一根大刺，一根老大的——”
+
+“老早老早以前，地上住着四兄弟。都是好猎手，箭射得直，打得着鹿、野牛、麋鹿，什么兽都打得着。他们有的是肉和皮子。一天夜里，最小的那个男人一瘸一拐回了家；脚肿得老高；只好拄着弓当拐棍，一路哼哼唧唧个不停。他躺下了，病得不轻，一天，两天，三天。别的男人出去打猎。他们一走，最小的男人就爬起来，拿刀割开脚趾，取出一根大刺，一根老大的——”
 
 啪！啪！啪！说时迟那时快，男孩们齐齐把脚蹬住床尾板，把被子绷得紧紧的，后面落下来的几下都打不到我们身上。我们被灰胡子打了个措手不及。埃德温讲得入神，又坚信外国话喊得越响越听得懂，把嗓门放得连灰胡子都被吵醒了。老头子告诫我们不许大声说话之后，又像来时那样蹑手蹑脚地下楼去了。
 
@@ -1500,7 +1508,8 @@ We all agreed that it did.
 “Did He whittle that rib bone just like you whittle a piece of wood and make men, and horses, and dogs, and other things?” asked Lester.
 
 ===Chinese===
-“后来呀，那几个哥哥打猎回来了，一个个欢喜得很。他们抱着小女娃挨个传看。大哥说：‘她要做我们的妹妹。真盼她快点长大，能绕着帐篷跑。’他把女娃举起来举了四回，女娃一下子就长大了，绕着帐篷跑，还会说话。二哥说：‘盼着我妹妹快长大，大到能去打水。’他把小姑娘举了四回，她就长到能去打水了。三哥说：‘盼着我妹妹长得会做鹿皮鞋、会做饭、会做好多好多东西。’他把她举了四回，姑娘一下子就长大了，会做好多好多东西。最小的男人说：‘盼着我妹妹这会儿长成大女人。’他把她举了四回，她当场就成了个大女人。就这样，一夜之间，那个刺变的娃娃女娃长大了，她就是世上第一个女人。”
+
+“后来呀，那几个哥哥打猎回来了，一个个欢喜得很。他们抱着小女娃挨个传看。大哥说：‘她要做我们的妹妹。真盼她快点长大，能绕着帐篷跑。’他把女娃举起来举了四回，女娃一下子就长大了，绕着帐篷跑，还会说话。二哥说：‘盼着我妹妹快长大，大到能去打水。’他把小姑娘举了四回，她就长到能去打水了。三哥说：‘盼着我妹妹长得会做鹿皮鞋、会做饭、会做好多好多东西。’他把她举了四回，姑娘一下子就长大了，会做好多好多东西。最小的男人说：‘盼着我妹妹这会儿长成大女人。’他把她举了四回，她当场就成了个大女人。就这样，一夜之间，那个刺变的小女娃长大了，她就是世上第一个女人。”
 
 “哎呀！”布拉什说，“这跟圣经里亚当夏娃的故事一模一样。你们记得那上面说，亚当是上帝造的头一个男人，上帝把他安置在一座开满花、长满树的大园子里。告诉他那里样样都能吃，只有一棵树的果子不能碰，还指给他看了那棵树。上帝叫亚当睡着，然后剖开他的肋旁，取出一根肋骨，用那根骨头造了个女人，给她起名叫夏娃。”
 
@@ -1678,7 +1687,8 @@ The boy put his index finger on the first word, and slid it along as he read, in
 “Read that over again,” said Graybeard. “Read it loud, as though you were out of doors at play.”
 
 ===Chinese===
-“三级读本，”灰胡子喊道，十来个男孩女孩列队走到背诵处，脚尖抵住地板上一道笔直的裂缝。阅读课的课文是几行咏“夏天”的诗，还配着一幅好看的插图：一个男孩和一条狗，男孩奔过草场，狗在他身边欢跳。
+
+“《第三读本》，”灰胡子喊道，十来个男孩女孩列队走到背诵处，脚尖抵住地板上一道笔直的裂缝。阅读课的课文是几行咏“夏天”的诗，还配着一幅好看的插图：一个男孩和一条狗，男孩奔过草场，狗在他身边欢跳。
 
 “现在，罗伯特（Robert），开始！”灰胡子对小鲍勃（Bob）说——他不知怎么竟排到了全班头名。
 
@@ -1698,11 +1708,12 @@ Bob began, but in the same lifeless tone, never taking his finger from the words
 The boy addressed straightened himself up and shouted out:
 
 ===Chinese===
-鲍勃又念了一遍，还是那副腔调，一行没念到一半，灰胡子的戒尺啪的一声敲在课桌上，把我们全都吓了一跳。
+
+小鲍勃又念了一遍，还是那副腔调，一行没念到一半，灰胡子的戒尺啪的一声敲在课桌上，把我们全都吓了一跳。
 
 “不是这么念的！”他有些不耐烦地喊道；他把那几行诗示范了一遍，好让他们知道该念成什么样。“现在，重新开始。”
 
-鲍勃开始了，还是那副死气沉沉的调子，手指头没离开过字。
+小鲍勃开始了，还是那副死气沉沉的调子，手指头没离开过字。
 
 “下一个！”灰胡子打断他。“还是这一节；念得像你完全醒着、在喊你的玩伴那样，别像要睡着似的。”
 
@@ -1878,6 +1889,7 @@ The teacher looked serious, then we became scared. After a moment his face relax
 A number of hands went up and as many historic names were offered and rejected. Finally it was determined to call him William T. Sherman and that name was entered upon the Register.
 
 ===Chinese===
+
 “新来的男孩叫什么名字？”他问。
 
 “Thinʻ-je-zhin-ga。”一个男孩答。
@@ -1886,7 +1898,7 @@ A number of hands went up and as many historic names were offered and rejected. 
 
 老师神色一沉，我们跟着害怕起来。过了一会儿他的脸缓和下来，用愉快的声调说：“学籍簿上得有新同学的名字，可没法登记一个念不出来的名字。我们得给他起个英文名。你们提议一个吧。”
 
-好几只手举了起来，好几历史名人的名字报上来又被否掉。最后议定叫他威廉·T·谢尔曼（William T. Sherman），这名字登上了学籍簿。
+好几只手举了起来，好几个历史名人的名字报上来又被否掉。最后议定叫他威廉·T·谢尔曼（William T. Sherman），这名字登上了学籍簿。
 
 ===Original===
 After school a few boys were detailed to wash and dress the new arrival; so, with arms full of clothing, towels, and other bathing appliances, the lad was taken up to the boys’ dormitory. The first thing to be done was to cut his long hair. A towel was put around his neck, and soon the shears were singing a tune about his ears. He seemed to enjoy it, and laughed at the jokes made by the boys; but when by some chance he caught sight of his scalp-lock lying on the floor like a little black snake, he put his fists into his eyes and fell to sobbing as though his heart would break.
@@ -1900,9 +1912,10 @@ When the bath was over, William T. Sherman was dressed. He was delighted with hi
 William T. Sherman was quick to learn, and by the time winter was over he was speaking the peculiar English used by the boys of the school; he said, “fool bird,” for quail; “first time,” for long ago, and other Indian expressions turned into English. He was fond of arithmetic, and spent much time ciphering on his slate; he would write down the figure 1, 2, or 3, add to it a string of aughts, and then try to read them off. Grammar he abhorred, and in the spelling class, he held a permanent place at the foot. In outdoor sports he excelled; he could beat any boy of his size in leaping and running, and we had yet to learn other things in which he was expert.
 
 ===Chinese===
+
 放学后，派了几个男孩给新来的洗身换装；于是小伙子被带上男生宿舍，大家怀里抱满了衣裳、毛巾和别的洗浴家什。头一件事是剪掉他的长发。一条毛巾围上脖子，剪刀很快在他耳朵周围唱起歌来。他好像挺受用，男孩们的玩笑他也跟着笑；可无意间瞥见自己的头皮辫像条小黑蛇躺在地上，他登时把拳头塞进眼睛，抽抽噎噎哭得心都要碎了。
 
-“呸！”小艾萨克摩着自家剪得精光的脑袋说，“剪的时候我的比你的长呢，我可没哭！”
+“呸！”小以撒摩着自家剪得精光的脑袋说，“剪的时候我的比你的长呢，我可没哭！”
 
 “我也没哭！”亚伯拉罕喊，拾起那条辫好的发辫，摆到自己的后脑勺上；其余男孩全笑了。
 
@@ -2052,9 +2065,10 @@ While we were talking, William came and sat down with us. Every now and then a q
 “I don’t want to say it; I said it enough.” After a pause he asked, “What is swear?”
 
 ===Chinese===
+
 “我打赌准是那个长舌的埃德森（Edson）；该捶他一顿！”我猜。
 
-我们正说着，威廉来了，挨着我们坐下。他不时从胸腔里漏出一声颤抖的叹息，尽管他竭力不叫人看出哭过。小鲍勃和我们一样，认定威廉挨了鞭子，想表示同情，便问：“哎，疼不疼？”威廉不答；谁也从来不答鲍勃的话。
+我们正说着，威廉来了，挨着我们坐下。他不时从胸腔里漏出一声颤抖的叹息，尽管他竭力不叫人看出哭过。小鲍勃和我们一样，认定威廉挨了鞭子，想表示同情，便问：“哎，疼不疼？”威廉不答；谁也从来不答小鲍勃的话。
 
 “灰胡子把你怎么样了？”我转向威廉问。
 
@@ -2180,7 +2194,8 @@ We stopped a moment when passing to take a look at the village. Silence prevaile
 “The ghosts have entered the village,” said Lester, in our own language, and in a melancholy tone; “they always do that as soon as the living leave their houses!”
 
 ===Chinese===
-“哎，伙计们，我要去打猎了！”莱斯特说，这突然的宣布让我们吃了一惊；“我听说食木者（Wood-eaters）村有两家人还要过两天才走得开，我这就下去，好跟他们一路。奥马哈人总要等着 Wa-tae8，等那些落在最后的人。”
+
+“哎，伙计们，我要去打猎了！”莱斯特说，这突然的宣布让我们吃了一惊；“我听说食木者（Wood-eaters）村有两家人还要过两天才走得开，我这就下去，好跟他们一路。奥马哈人总要在 Wa-tae8 等候那些落在最后的人。”
 
 “你要去，我也去，”沃伦脱口而出，“我不想留在这儿。”
 
@@ -2690,11 +2705,12 @@ The boys were convulsed at this reply, and so were the boys in the schoolroom; b
 All at once a Ponka boy shouted, “I’ve found something! Come, come!” and the crowd moved away, leaving the two to finish their wrestling.
 
 ===Chinese===
+
 小野蛮人回到窗前，吵吵嚷嚷说开了。忽然，他们中有几个站成一排，学历史班的样子，一个大男孩站到他们前头，模仿灰胡子的动作和腔调，把自己讲的印第安话套上英语特有的节奏。
 
 “Ahʻ-bru-zhe-dae！”他问；“你洗不洗脸？”那装模作样的班级笑得东倒西歪。
 
-“十个睡之前，”被问的男孩怒冲冲回嘴，“你偷了蜂蜜，那脏印子这会儿还在你脸上呢！”
+“十宿之前，”被问的男孩怒冲冲回嘴，“你偷了蜂蜜，那脏印子这会儿还在你脸上呢！”
 
 这句回敬让窗外的男孩们笑瘫了，教室里的男孩也笑瘫了；可那位假老师对这事另有看法，扑向他那无礼的学生，左右开弓扇耳光，两人随即扭作一团，打得热闹。我们伸长脖子看这场角力，灰胡子也望着这一幕。
 
@@ -2748,7 +2764,8 @@ The Ponkas made a determined resistance. I cannot very well relate what happened
 We were a bruised lot when we came back to the school; but we had our sleds.
 
 ===Chinese===
-蓬卡人抵抗得极顽强。我身边的事我说不太清；因为我正跟一个鬼精灵模样的小家伙斗得不可开交，我对他突如其来、毫无来由地起了狠劲。够着他不容易，他动作快得像野猫，我还没沾着他的边，先挨了他好几记狠的。我注意到他更怕我的厚头靴，不及怕我的拳头；我就钻这个空子，装作抬脚要狠命一踹；他向后一蹦，身子却朝我这边一俯。说时迟那时快，我一把攥住他的两条辫子，把他的头拽下来，右膝顶着猛力一撞，他扑通摔进雪里，四脚朝天。
+
+蓬卡人抵抗得极顽强。我身边的事我说不太清；因为我正跟一个鬼精灵模样的小家伙斗得不可开交，我对他突如其来、毫无来由地起了狠劲。够着他不容易，他动作快得像野猫，我还没沾着他的边，先挨了他好几记狠的。我注意到比起我的拳头，他更怕我的厚头靴；我就钻这个空子，装作抬脚要狠命一踹；他向后一蹦，身子却朝我这边一俯。说时迟那时快，我一把攥住他的两条辫子，把他的头拽下来，右膝顶着猛力一撞，他扑通摔进雪里，四脚朝天。
 
 “弗兰克，弗兰克，快过来！”是布拉什在喊。我回头，他正被两个蓬卡人压在底下，挨着沉重的拳头。转瞬我拖开一个，布拉什又站稳了。有人喊：“跑了！他们跑了！”跟我们缠斗的男孩们挣脱跑开。于是我们全校男孩一起追，把他们直赶回营地。
 
@@ -2838,13 +2855,14 @@ There was a pause, and we all waited in suspense. Just then the wind rattled the
 “The Word of Command is before you two,” continued Aleck, “the Leader;” “and it is, that soon after Graybeard has gone to bed you are to go to the village and enter the house of Haeʻ-sha-ra-gae, where you will see a woman making pemmican. You will say to her, ‘Woman! we are the commanded and the bearers of the word of Command. Of you we demand a bag of pemmican. Give willingly, and you shall go beyond the four hills of life without stumbling; there shall be no weariness in the pathway of life to hinder your feet, and your grandchildren shall be many and their succession endless!’ Fail not in your mission. Your way out of the house shall be through one of the windows in our dormitory, and by a rope.”
 
 ===Chinese===
+
 “到！”乔治用英语应声答道，就像应灰胡子的点名。男孩们中间漾起一阵强忍的笑。亚历克，我毫不怀疑，正在肚子里乐呢。
 
 “埃德温！”头领用同样的调子接着点。
 
 “啊嗬！”埃德温应道，学着大人才有的、郑重其事的武士腔。
 
-“号令降临你们二人面前，”亚历克接着说，“内容是：灰胡子睡下之后不久，你们要进村，走进 Haeʻsha-ra-gae 的家，会看见一个女人在做干肉饼。你们对她说：‘女人！我们是奉命者，是号令的传递者。我们向你讨一袋干肉饼。甘愿地给吧，你便可以走过人生的四座山冈而不绊跌；人生之路再没有困顿拦你的脚，你的孙辈将多不胜数、代代无穷！’切勿误了使命。你们出屋的路，要走我们宿舍的一扇窗，用一根绳。”
+“号令降临你们二人面前，”亚历克接着说，“内容是：灰胡子睡下之后不久，你们要进村，走进 Haeʻ-sha-ra-gae 的家，会看见一个女人在做干肉饼。你们对她说：‘女人！我们是奉命者，是号令的传递者。我们向你讨一袋干肉饼。甘愿地给吧，你便可以走过人生的四座山冈而不绊跌；人生之路再没有困顿拦你的脚，你的孙辈将多不胜数、代代无穷！’切勿误了使命。你们出屋的路，要走我们宿舍的一扇窗，用一根绳。”
 
 ===Original===
 “It is bedtime, boys, come right up,” called Graybeard, from the head of the stairs. “See that the large doors are bolted.”
@@ -3198,13 +3216,14 @@ The brown bodies of these partly nude little savages glistened against the sun a
 “Ho! Little White-chest!” exclaimed Ga-imʻ-ba-zhe. “Have you come home?”
 
 ===Chinese===
+
 “哟！吓我一跳！”她说，“你叔叔跟别的男孩上马棚去了；他留了话，你来了就到那儿找他。”
 
 她话音未落，我已一阵风似的跑掉了。火堆旁的地上坐着 Ga-imʻ-ba-zhe 和男孩们，都在忙着做游戏棒——它的印第安名字，我们传教所的男孩们把它译成英文，叫“滑骨”（bone slides）。这些游戏棒用柳树苗做成。把棒砍到合适的长度后，剥去外皮，再取一条窄窄的树皮缠在去皮的棒上，然后把棒举在火苗上燎，直到裸露的部分烤焦。解去缠皮之后，游戏棒便现出斑驳的花纹，有点像一条蛇。
 
 这些半裸的棕色小野蛮人干着活，棕色的身体在太阳底下发亮，微风拂弄着他们乌黑的、依图腾留出的发绺。直到我把一块玉米芯扔进他们中间，他们才发觉我来了，全都抬起头看是谁来了。
 
-“嗬！小白胸（White-chest）！”Ga-imʻ-ba-zhe 喊道，“你回家啦？”
+“嗬！小白胸人（White-chest）！”Ga-imʻ-ba-zhe 喊道，“你回家啦？”
 
 ===Original===
 “Yes, I have come home,” I replied; “but I don’t want you to call me White-chest.”
@@ -3218,11 +3237,12 @@ I was familiar with the game, and by practice had acquired some skill in throwin
 “Woo-hoo!” exclaimed the boys, “he has beaten us all; he’s won all our sticks!”
 
 ===Chinese===
-“是的，我回家了，”我答道，“可我不许你再叫我白胸。”
+
+“是的，我回家了，”我答道，“可我不许你再叫我白胸人。”
 
 “坐下吧，”一个棕色小家伙说，“等我们做完了，分你几根，你就能跟我们一块儿玩了。”
 
-棒做好后，分了我五六根。个子最高的男孩开局面。他右手攥住游戏棒的细端，用一根手指抵住顶端，接着侧身疾跨两三步，使出他能调动起来的全部力气把棒朝地上掷去；棒弹起来，像箭一样穿过空中。下一个男孩以同样的姿势、在同一位置掷出他的一根棒。其余的人依次各掷一回。然后一个男孩喊道：“该你了，小白胸。使劲掷！”
+棒做好后，分了我五六根。个子最高的男孩开局面。他右手攥住游戏棒的细端，用一根手指抵住顶端，接着侧身疾跨两三步，使出他能调动起来的全部力气把棒朝地上掷去；棒弹起来，像箭一样穿过空中。下一个男孩以同样的姿势、在同一位置掷出他的一根棒。其余的人依次各掷一回。然后一个男孩喊道：“该你了，小白胸人。使劲掷！”
 
 这游戏我熟，练习中也练出了几分掷棒的功夫。我挑了一根分量和手感都合适的，摆好惯常的姿势，身子几乎蹲到地上，使出我能集聚的全部力气把棒掷了出去。我们望着它飞行，直到它落地又滑出去老远，把所有掷过的棒都远远甩在后面。
 
@@ -3292,9 +3312,10 @@ I winced at this accusation. He could accuse me of almost anything; but of this 
 Those at the door made way for me; I passed out and entered my mother’s room. She looked up at me with a kindly smile; but I flung myself down on her bed, buried my face in the pillows, sobbing. My mother did not speak, but went on with her work. When I had regained my composure, she bade me come and sit beside her. I did so. She put an arm around me, and said in a caressing tone, “What is it that makes my little boy cry?” I told her. She sat in silence for a while, and then spoke:
 
 ===Chinese===
+
 “就在今天，有一个被饥饿驱赶到我家门前的穷孩子；我吩咐人给了他饭食。他一时填饱了辘辘饥肠，欢欢喜喜地走了。可他刚出村子，一群暴徒就围上去迫害他。他们朝他扔泥，用手指着他讥笑，粗暴地嘲笑他的贫穷；而你，E-staʻ-ma-za 的儿子，竟然加入了这些折磨他的人，对着穷孩子的眼泪微笑。”
 
-听到这指控，我浑身一缩。他几乎可以指控我任何事；唯独这件事我是无辜的。门口一个犹犹豫豫的细小声音说：“他没有加入他们！”说话的是平时跟着我的那个小男孩。我很感激这番辩白，可父亲像没有听见似的，继续说道：
+听到这指控，我浑身一缩。他几乎可以指控我任何事；唯独这件事我是无辜的。门口一个犹犹豫豫的细小声音说：“他没有加入他们！”说话的是刚才来叫我的那个小男孩。我很感激这番辩白，可父亲像没有听见似的，继续说道：
 
 “你在场，就是给那些恶少帮腔壮胆。眼见恶行发生而不抬手阻止的人，与作恶者同罪。迫害穷人、讥笑其贫穷，是怎样的罪过——对它再重的惩罚也不为过。我说完了。去吧，好好想想我的话。”
 
@@ -3356,11 +3377,12 @@ It was a pitiful scene﻿—there, sitting on the green grass, was a crippled ol
 “Don’t cry! my little grandson,” she was saying; “don’t cry! These White-chests are kind; they will clothe and feed you. I can no longer take care of you, so I must give you to them. See these boys, what nice caps and coats and pants they have! You will have these things, too, and you will have plenty to eat. The White-chests will be good to you; I will come and see you very often. Don’t cry!”
 
 ===Chinese===
+
 那是课间休息。男孩们互相追逐、扭打，笑声喊声与学校四周树林里鹪鹩和其他鸟儿的歌唱交织在一起。女孩们的欢笑呼喊也不见得少些、静些，虽然她们的游玩地盘有限，还用栅栏围了起来，免得她们同粗野的异性过于自由地往来。功课和活计都被忘到脑后，男孩女孩个个在太阳底下撒欢，四周的空气仿佛都活了，满是快活。
 
 忽然，男孩们开始好奇地围向地上的两个身影。女孩们见这异常的骚动，跑到栅栏边，爬到不敢再爬的高度，问最近的男孩，是什么引来了这么大一群人。
 
-那是一幅凄惨的景象——青草地上坐着一个七十来岁的瘸腿老妇，用最慈爱最温和的声调说着话，那语气的抑扬难以描摹，却叫人想起母鸟对雏鸟的啁啾；她弯曲的手指、起皱的手，摩挲着一个可怜的、光着身子的小男孩的棕色脊背，那孩子正把胖乎乎的拳头往眼睛里塞，想把流个不停的眼泪挤回去。
+那是一幅凄惨的景象——青草地上坐着一个七八十岁的瘸腿老妇，用最慈爱最温和的声调说着话，那语气的抑扬难以描摹，却叫人想起母鸟对雏鸟的啁啾；她弯曲的手指、起皱的手，摩挲着一个可怜的、光着身子的小男孩的棕色脊背，那孩子正把胖乎乎的拳头往眼睛里塞，想把流个不停的眼泪挤回去。
 
 “别哭！我的小孙子，”她正说着；“别哭！这些白胸人心肠好；他们会给你穿衣、给你饭吃。我照看不动你了，只好把你交给他们。瞧这些男孩，他们的帽子、上衣和裤子多好看！你也会有的，还会有好多吃的。白胸人会待你好；我会常来看你。别哭！”
 
@@ -3434,11 +3456,12 @@ A crow was flying lazily over head, croaking as he went. I sent a stone whizzing
 “I’m goin’ to make one too!” said Joe, suddenly rising and hunting around for materials.
 
 ===Chinese===
-一个闷热的下午，我正坐在校门前的核桃树荫里，忙着用一只旧鞋给鲍勃做弹弓，乔朝我们这边过来，手膝着地趴下。他兴致十足地看我把皮子剪成菱形；过了一会儿他壮着胆问：“你做啥呢？”
 
-“等着瞧，”我答道，接着干活。弹弓兜做好后，我从鹿皮鞋的鞋耳上剪下两条皮绳，一条头上做个套环，再把两条绳都拴到弹弓兜上。虽然我嘴上没说，心里已经打定主意，等教会鲍勃用弹弓，就给乔也做一个。他缠着鲍勃打听我在做什么；可那小家伙不肯理他。
+一个闷热的下午，我正坐在校门前的核桃树荫里，忙着用一只旧鞋给小鲍勃做弹弓，乔朝我们这边过来，手膝着地趴下。他兴致十足地看我把皮子剪成菱形；过了一会儿他壮着胆问：“你做啥呢？”
 
-弹弓做好了，我叫鲍勃去捡些生锈的钉子和石子。他一蹦而起，没多大工夫就捡回来一大把。乔还坐在那儿，眼睛嘴巴张得老大。我把一颗钉子放进弹弓兜，为了给鲍勃示范，抡了三四圈，然后猛地甩出胳膊，松开一端的绳，钉子呼啸着穿过空中飞去。鲍勃乐得直拍手。
+“等着瞧，”我答道，接着干活。弹弓兜做好后，我从鹿皮鞋的鞋耳上剪下两条皮绳，一条头上做个套环，再把两条绳都拴到弹弓兜上。虽然我嘴上没说，心里已经打定主意，等教会小鲍勃用弹弓，就给乔也做一个。他缠着小鲍勃打听我在做什么；可那小家伙不肯理他。
+
+弹弓做好了，我叫小鲍勃去捡些生锈的钉子和石子。他一蹦而起，没多大工夫就捡回来一大把。乔还坐在那儿，眼睛嘴巴张得老大。我把一颗钉子放进弹弓兜，为了给小鲍勃示范，抡了三四圈，然后猛地甩出胳膊，松开一端的绳，钉子呼啸着穿过空中飞去。小鲍勃乐得直拍手。
 
 一只乌鸦懒洋洋地从头顶飞过，一路呀呀地叫。我把一颗石子嗖地朝它甩上去；差一点擦着它的头，它在空中翻了个完整的筋斗，把我们乐坏了。
 
@@ -3456,13 +3479,14 @@ He paid no heed to my words, but went on trying to balance stones in the old pie
 “Look now, look!” cried Joe. I turned to see what he was doing. He had succeeded in balancing a clod of earth nearly as large as his head in the rag sling, and was about to swing it.
 
 ===Chinese===
-我没理会他，继续教鲍勃用弹弓扔石头，万万没想到我们正滑向一场事故——它让乔一时吃了大苦头，也在我未定形的心里留下对白胸人的坏印象，许多许多年都消不掉。
+
+我没理会他，继续教小鲍勃用弹弓扔石头，万万没想到我们正滑向一场事故——它让乔一时吃了大苦头，也在我未定形的心里留下对白胸人的坏印象，许多许多年都消不掉。
 
 “我的做好啦！”乔喊道，举起一把用烂布条做的弹弓。
 
 “别用那个，”我赶紧说，“我给你做个好的。”
 
-他把我的话当耳旁风，继续试着在破布片上放稳石子。还没等他抡起来扔，石子就掉了。鲍勃不停让我替他扔，因为山坡近旁有男孩在玩捉人，他怕砸着他们，也怕把石子甩过栅栏——女孩们正在那头唱着、聊着她们的游戏呢。
+他把我的话当耳旁风，继续试着在破布片上放稳石子。还没等他抡起来扔，石子就掉了。小鲍勃不停让我替他扔，因为山坡近旁有男孩在玩捉人，他怕砸着他们，也怕把石子甩过栅栏——女孩们正在那头唱着、聊着她们的游戏呢。
 
 “快看，快看！”乔喊。我转身看他干什么。他居然把一块几乎有他脑袋大的土坷垃在破布弹弓上放稳了，正要抡起来。
 
@@ -3514,6 +3538,7 @@ The day was spoiled for me; I partly blamed myself for it, though my plans had b
 All the boys had come together in the yard, and someone called out, “Let’s play pull.” So they divided into two groups, grading each according to the size of the boys. Two of the strongest were selected, one from each side; they held a stout stick between them, then on each side the boys grasped each other around the waist. When all were ready, they began to pull, every boy crying, “Hue! Hue!” as he tugged and strained. In the dusk the contending lines looked like two great dark beasts tearing at each other and lashing their tails from side to side. Bob and Joe were at the very end of one side; Bob had tied a bit of rope around his waist, and Joe had hold of that with his only serviceable hand. The pulling lasted for quite a while; finally one side drew the other over the mark; the game ended, and the boys noisily disbanded.
 
 ===Chinese===
+
 那情景可怕极了。老妇人把光身的小男孩初次带进教室的那一幕浮上眼前；我听见老祖母把孩子交给灰胡子时说的话：“求你好好待他；我只求这一件事！”她可是告诉过孩子，白胸人会待他好的。
 
 可怜的乔——我做了件换作同龄男孩揍他一顿我也绝不会做的事：我拉起他的手，想法子安慰他，照料他的伤。
@@ -3522,7 +3547,7 @@ All the boys had come together in the yard, and someone called out, “Let’s p
 
 这一天算让我给毁了；我多少怪自己，虽然我的本意是让两个小男孩快活，来的却是苦痛。晚饭后我悄悄离开同伴，独自躺在草地上望着星星，想那天下午的事。我想把灰胡子的行为同传教士们的教诲调和起来，可无论从哪个角度看都调和不了。
 
-男孩们都聚到院子里，有人喊：“玩拔河吧。”于是分成两拨，按男孩个头大小搭配。两边各选一个最壮的；两人中间攥住一根粗棍，然后每边的男孩彼此搂住腰。一切就绪便开始拔，每个男孩一边使劲一边喊：“嘿！嘿！”暮色里，对峙的两条长队像两头互相撕咬的大黑兽，尾巴左右直甩。鲍勃和乔在一边的末尾；鲍勃腰上拴了截绳子，乔用他那只还能使的手攥着。拔了好一阵；最后一边把另一边拉过了界；游戏结束，男孩们闹哄哄地散了。
+男孩们都聚到院子里，有人喊：“玩拔河吧。”于是分成两拨，按男孩个头大小搭配。两边各选一个最壮的；两人中间攥住一根粗棍，然后每边的男孩彼此搂住腰。一切就绪便开始拔，每个男孩一边使劲一边喊：“嘿！嘿！”暮色里，对峙的两条长队像两头互相撕咬的大黑兽，尾巴左右直甩。小鲍勃和乔在一边的末尾；小鲍勃腰上拴了截绳子，乔用他那只还能使的手攥着。拔了好一阵；最后一边把另一边拉过了界；游戏结束，男孩们闹哄哄地散了。
 
 ===Original===
 “Frank! Frank!” I heard; it was Edwin and the rest of the gang.
@@ -3536,11 +3561,12 @@ All the boys had come together in the yard, and someone called out, “Let’s p
 “Graybeard beat Joe’s hand like everything; he was so mad I thought he’d kill the boy.” Then I recounted the scene, adding, “I can’t think of anything else; it was awful!”
 
 ===Chinese===
+
 “弗兰克！弗兰克！”我听见有人喊；是埃德温和那伙人。
 
 “我在这儿，”我应了一声，他们围拢过来。
 
-“乔的手肿得吓人，”鲍勃说着，一屁股躺倒在草地上。
+“乔的手肿得吓人，”小鲍勃说着，一屁股躺倒在草地上。
 
 “他怎么了？”沃伦问。
 
@@ -3724,13 +3750,14 @@ I went away reproaching myself for not coming back from the village soon, as I t
 In the evening, after the small boys had gone to bed, the doctor came, a tall gray-haired man. At the gate he was met by the superintendent, and the two walked slowly up the steps, talking earnestly. We four had been watching for the doctor on the porch; as he came along we caught now and then a word, but we did not understand its meaning. We judged by the shaking of the doctor’s head that he thought Brush’s case was serious.
 
 ===Chinese===
-“不行，弗兰克，你不能见他，”她答道。“他病得很重。校监正陪着他，想法子减轻他的痛苦。快走吧，”女士说着，用她小小的手抚了抚我的光头。“别弄出声响，也告诉其他男孩们要非常安静。”
+
+“不行，弗兰克，你不能见他，”她答道。“他病得很重。校监正陪着他，想法子减轻他的痛苦。快走吧，”女士说着，用她小小的手抚了抚我没戴帽子的头。“别弄出声响，也告诉其他男孩们要非常安静。”
 
 我走开了，一路责怪自己没有照对布拉什说过的那样早点从村里回来。我回到男孩们那里，他们焦急地打量我的脸，埃德温问：“你见着他了吗？”
 
 “没有，他们不让我见。”顿了顿，我问：“他什么时候病的？当时谁跟他在一起？”
 
-“就在核桃树底下，”莱斯特说；“他正给我们念约瑟的故事，用他总带在身边的那本小黑圣经。他突然咳嗽、气噎；书掉在地上，溅满了血，他一把抓住我哥哥的胳膊。我跑去告诉校监。他们把布拉什抬进屋的时候，埃德温刚回来，我们把这事告诉了他。”
+“就在核桃树底下，”莱斯特说；“他正给我们念约瑟的故事，用他总带在身边的那本小黑圣经。他突然咳嗽、气噎；书掉在地上，溅满了血，他一把抓住我弟弟的胳膊。我跑去告诉校监。他们把布拉什抬进屋的时候，埃德温刚回来，我们把这事告诉了他。”
 
 晚上，小男孩们睡下之后，大夫来了，是个高个子灰白头发的人。校监在大门口迎住他，两人一面恳谈一面慢慢走上台阶。我们四个一直在廊子上盼着大夫；他走过时，我们断断续续听见几个词，可不懂什么意思。从大夫摇头的样子判断，我们认为布拉什的病不轻。
 
@@ -3746,9 +3773,10 @@ We looked at him inquiringly. “Let’s go get plums for Brush!” he continued
 Edwin ran to the kitchen and borrowed from one of the cooks a small tin pail. We hurried to our orchard, where we saw no signs of trespass; the bushes were laden with beautiful ripe fruit. We filled the little pail with the choicest, then each one picked for himself. It was nearly suppertime when we appeared at Brush’s door. The three boys looked at me; so I tapped very gently, and the teacher who was nursing the sick boy opened the door.
 
 ===Chinese===
+
 一天天过去；大夫来了又走；布拉什的门始终对我们关着，也没有关于他的好消息。我们想他想得慌；想他削木头的声响，想他那不伤人的数落；玩也玩得无精打采。
 
-来学校办事的印第安人，也都惦记不上他那一声热心的“我来帮忙”了。没人顶得上他的缺；没人能像他那样给他们传话。每个人临走，都给这少年留下一句话打气，盼他早日康复。
+来学校办事的印第安人，也都无比想念他那一声热心的“我来帮忙”。没人顶得上他的缺；没人能像他那样给他们传话。每个人临走，都给这少年留下一句话打气，盼他早日康复。
 
 一天下午放学时，教师特意叮嘱学生们，出门时、在楼里走动时都不要出声，免得打扰那病中的男孩。我们四个信步走向泉水。霜降了，树叶开始转红转黄。野雁吵吵嚷嚷从头顶飞过，逃离将至的冬天，去晒更暖的太阳。我们正像往常那样数着那些灰鸟——它们像一个大大的 V 字浮在空中——沃伦忽然喊道：“哎，伙计们，李子！”
 

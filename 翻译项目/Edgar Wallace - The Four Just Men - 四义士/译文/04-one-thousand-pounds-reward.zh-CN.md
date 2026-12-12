@@ -50,21 +50,18 @@ Heavy, black-looking posters stared down from blank walls, and filled the breadt
 
 ===Chinese===
 > **鉴于** 8 月 18 日下午 4 时 30 分许，有来历不明之一人或数人，将一枚爆炸装置置入议员吸烟室；
-
-> **又鉴于** 有理由相信，与置放上述装置有关之一人或数人，隶属于自称「四义士」的有组织犯罪团伙；对彼等已在伦敦、巴黎、纽约、新奥尔良、萨特尔（美国）、巴塞罗那、托木斯克、贝尔格莱德、克里斯蒂安尼亚、开普敦及加拉加斯各地，以蓄意谋杀罪名签发逮捕令；
-
+> **又鉴于** 有理由相信，与置放上述装置有关之一人或数人，隶属于自称「四义士」的有组织犯罪团伙；对彼等已在伦敦、巴黎、纽约、新奥尔良、萨特尔（美国；原文 Sattle，疑为西雅图 Seattle 之误）、巴塞罗那、托木斯克、贝尔格莱德、克里斯蒂安尼亚、开普敦及加拉加斯各地，以蓄意谋杀罪名签发逮捕令；
 > **为此**，国王陛下政府愿将上述赏金，付与任何提供情报、致使自称「四义士」且与前述团伙为同一人等之一人或全体落网之人；
-
 > **此外**，该团伙任何成员提供此类情报者，亦获特赦并得赏金，惟其人须未曾犯下列任何谋杀罪行，亦未于案前案后为从犯。
-
 > （签名）里迪·蒙哥马利（Ryday Montgomery）
 
- 国王陛下内政大臣
+ 国王陛下
+
+ 内政大臣
 
  J. B. 卡尔福特（J. B. Calfort）
 
  警察总监
-
 > ［此处继列指控这四人十六宗罪案之清单。］
 > 上帝保佑吾王
 
@@ -180,7 +177,7 @@ But if there was sorrow at Scotland Yard, Fleet Street itself was all a-twitter 
 
 「就在今晚，我还在公园里跟一个人聊过——瞧那派头是个工匠师傅，想必不糊涂。『这四义士的事，您怎么看？』我问。『怪得很呐，』他说，『您说这里头有门道吗？』——」这位倒足胃口的警官下了结论，「公众的想法，尽在于此了。」
 
-苏格兰场若是愁云惨雾，舰队街可正是喜滋滋地闹翻了天。这真是了不起的大新闻：可以通栏双柱地预告、大标题地呐喊、招贴画地叫卖、配上插图、画成图解、再用统计数字照得雪亮的新调。
+苏格兰场若是愁云惨雾，舰队街可正是喜滋滋地闹翻了天。这真是了不起的大新闻：可以通栏双柱地预告、大标题地呐喊、招贴画地叫卖、配上插图、画成图解、再用统计数字照得雪亮的新闻。
 
 ===Original===
 “Is it the Mafia?” asked the *Comet* noisily, and went on to prove that it was.
@@ -302,7 +299,6 @@ At Notice time, with a house sparsely filled, Sir Philip rose in his place and g
 
 到了质询时刻，议院里人影稀疏，菲利普爵士起立发言，预告他将于下周星期二——确切说，十日之后——动议《外侨引渡（政治罪）法案》的二读。
 
----
 ===Original===
 That evening Manfred met Gonsalez in North Tower Gardens and remarked on the fairy-like splendour of the Crystal Palace grounds by night.
 

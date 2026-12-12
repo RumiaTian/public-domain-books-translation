@@ -8,7 +8,7 @@ Michael liked the greater freedom of a public school. There were no home-books t
 
 ===Chinese===
 
-迈克尔觉得圣詹姆斯的三年级丙班是个快活的班。他年纪特别小，得了个外号叫「娃娃」；可那称呼里带着显见的疼爱，叫这个可疑的诨名反倒成了恭维。诚然，布拉克斯斯特德先生常拿他的年纪哑着嗓门格格地开玩笑；迈克尔一念错长短音，他便嘟囔说，学校雇他做的是教员，不是奶妈。不过布拉克斯斯特德先生那样花哨，裤子熨得刀刻似的笔挺、绷得紧紧的，人又挺拔又齐整，全班很为他这份整洁得意，常对三年级乙班宣讲：狐仙布拉克斯斯特德好歹看着像位绅士——这是三年级乙班难为他们自己那位班主任挣来的一项殊荣。
+迈克尔觉得圣詹姆斯的三年级丙班是个快活的班。他年纪特别小，得了个外号叫「娃娃」；可那称呼里带着显见的疼爱，叫这个可疑的诨名反倒成了恭维。诚然，布拉克斯特德先生常拿他的年纪哑着嗓门格格地开玩笑；迈克尔一念错长短音，他便嘟囔说，学校雇他做的是教员，不是奶妈。不过布拉克斯特德先生那样花哨，裤子熨得刀刻似的笔挺、绷得紧紧的，人又挺拔又齐整，全班很为他这份整洁得意，常对三年级乙班宣讲：狐仙布拉克斯特德好歹看着像位绅士——这是三年级乙班难为他们自己那位班主任挣来的一项殊荣。
 迈克尔喜欢公学里大得多的自由。没有要家庭教师签字的家校册了；教名的走漏也不再是禁忌。在圣詹姆斯这大得多的社会里，个人癖好没人计较。高年级的男生不理会低年级的，轻蔑地擦身而过，仿佛一群不值得费脚踩的蛆。私立学校那种小奸小坏的兴致，这里没有了。择友自由得多；迈克尔不再觉得交心只许限于麦卡利斯特家那对孪生子同诺顿。有时在「小息」（课间如今这样叫）里，迈克尔会站在那道从红色大楼通下操场的台阶顶上。从这一点上，他俯瞰那片绿茵的大场同场上群岛似的数不清的男孩。他想：他们的名字自己知道几个；他们有多少人，每天早晨从多远的地方赶来上学。他可以独个儿在他们中间游荡，没有一个人会好奇地回头。他甚至可以放肆地盯着几位大人物——运动的本事已给他们镀上了传奇的神光，小同学们中间流传着他们如何了得，他们的不朽渐渐织进了圣詹姆斯的民间传说。有时十五人队的一位会为运动上的公事同迈克尔讲话。
 「你叫什么？」
 「费恩。」迈克尔答，一面巴望恰好有同级的人路过，看见这一场人与神之间的交谈。
@@ -139,7 +139,7 @@ The Special form at St. James’ never consisted of more than fourteen or fifte
 ===Chinese===
 
 第二学期，迈克尔安分地待在名次单忠厚的中游，没有升班；他正乐意，因为带三年级乙班的那位，名声是个乏味的赶车匠，全无狐仙布拉克斯斯特德给塾中生涯调味的那些妙处。
-一天早晨，狐仙正拿一个男孩开涮，涑得全班笑作一团——那男孩刚把新南威尔士的首都大胆猜成纽约，接着又把 Hebrides（赫布里底）念成了两个音节——教室门忽然开了，校长布朗约翰博士驾到。
+一天早晨，狐仙正拿一个男孩开涮，逗得全班笑作一团——那男孩刚把新南威尔士的首都大胆猜成纽约，接着又把 Hebrides（赫布里底）念成了两个音节——教室门忽然开了，校长布朗约翰博士驾到。
 「这个班有没有一个叫费恩的？」他沉沉地问。
 布朗约翰博士的鼻尖在门边一露，笑声便死了；死一般的寂静里，迈克尔觉得自己在一寸寸枯萎。
 「哦，有。」布拉克斯斯特德先生说，愉快地用长食指点了点迈克尔。
@@ -216,7 +216,6 @@ Mr. Neech was a dried-up, snuff-coloured man, with a long thin nose and stringy
 「哦，先生——」贝壳班齐声抗议。
 「哦先生！」尼奇先生学舌。「哦先生！好，这回饶了你们；可下回，下回，老天爷啊，谁错一个字我就抽谁。」
 尼奇先生是个干瘪的、鼻烟色的男人，长瘦鼻子、筋脖颈、一双黑亮的钻眼。他永远穿一件绿得年深日久的长礼服、一顶极旧的礼帽、一条极亮的长裤。他上学一路只读西班牙报纸同旧书目录；从没人见他同哪位先生或哪个男孩同行过。他主要的两大恨是牛津运动派同戏子；可流传着两桩传闻——一桩说他被看见夹着一份《教会时报》上了一等车厢，另一桩说他被看见在阿尔罕布拉剧院正厅抽一支大雪茄——所以他那两大恨究竟有传闻中喊的那样深，颇可怀疑。据传他拥有英国除大英博物馆外最大的藏书，还养着七条腊肠狗。他是那种动辄暴怒的人：发作起来把男孩往死里抽，抽完又悔，把手杖扔出窗外。他布置长得空前的罚抄，又痛骂自己毁了受害者的字。他把全班留堂一个钟头，又嘟囔自己是傻瓜——把自己也一并留了堂。
-有一次，他把一个男孩一点钟锁在教室里；孩子的母亲写来长信控诉，说儿子被逼得没吃上饭。传说尼奇先生为此挨了布朗约翰博士的训；这便解释了他那句挂在嘴边的挖苦：他不过轻轻说了最坏的孩子一句，就「等着收家长四页纸的控诉」。
 
 ===Original===
 
@@ -224,6 +223,8 @@ Once, he locked a boy in at one o’clock, and the boy’s mother wrote a long l
 Michael enjoyed Mr. Neech’s eccentricities after the drabness of the Special. He was lucky enough to be in Mr. Neech’s good graces, because he was almost the only boy who could say in what novel of Dickens or Scott some famous character occurred. Mr. Neech had a conception of education quite apart from the mere instilling of declensions and genders and *num* and *nonne* and *quin* and *εἱ* and *ἑἁν*. He taught Geography and English History and English Literature, so far as the school curriculum allowed him. Divinity and English meant more to Mr. Neech than a mere hour of Greek Testament and a pedant’s fiddling with the text of *Lycidas*. Michael had a dim appreciation of his excellence, even in the Shell: he identified him in some way with *Tom Brown’s Schooldays*, with prints of Eton and Westminster, with Miss Carthew’s tales of her brother on the Britannia. Michael recognized him as a character in those old calf-bound books he loved to read at home. Once Mr. Neech called a boy a dog-eared Rocinante, and Michael laughed aloud and when fiercely Mr. Neech challenged him, denying he had ever heard of Rocinante, Michael soon showed that he had read *Don Quixote* with some absorption. After that Mr. Neech put Michael in one of the favoured desks by the window and would talk to him, while he warmed his parchment-covered hands upon the hot-water pipes. Mr. Neech was probably the first person to impress Michael with the beauty of the past or rather to give him an impetus to arrange his own opinions. Mr. Neech, lamenting the old days long gone, thundering against modernity and denouncing the whole system of education that St. James’ fostered, was almost the only schoolmaster with a positive personality whom Michael ever encountered. Michael had scarcely realized, until he reached the Shell, in what shadowy dates of history St. James’ was already a famous school.
 
 ===Chinese===
+
+有一次，他把一个男孩一点钟锁在教室里；孩子的母亲写来长信控诉，说儿子被逼得没吃上饭。传说尼奇先生为此挨了布朗约翰博士的训；这便解释了他那句挂在嘴边的挖苦：他不过轻轻说了最坏的孩子一句，就「等着收家长四页纸的控诉」。
 
 熬过特班的灰暗，迈克尔很受用尼奇先生的古怪。他运气好，得了尼奇先生的欢心，因为他几乎是全班唯一说得出某个著名人物出在狄更斯或司各特哪部小说里的男孩。尼奇先生的教育观，远不止灌输变格、性属同 num、nonne、quin 同 εἱ、ἑἁν。只要课程容许，他还教地理、英国史同英国文学。神学同英文，在尼奇先生那里，远重于一小时希腊文《新约》加一个学究对《利西达斯》文本的摆弄。即使在贝壳班，迈克尔也隐约领会到他的卓越：他不知怎么把他同《汤姆·布朗的求学时代》联在一起，同伊顿、威斯敏斯特的版画联在一起，同卡斯休小姐讲她哥哥在「不列颠尼亚号」上的故事联在一起。迈克尔认出，他是他爱在家里读的那些旧小牛皮书里的人物。有一回尼奇先生骂一个男孩是「卷了角的罗西南特」，迈克尔笑出了声；尼奇先生凶巴巴地质问他，一口咬定他从没听说过罗西南特；迈克尔随即就证明，他读《堂吉诃德》读得相当入迷。自那以后，尼奇先生把迈克尔安排在窗边那些受宠的座位里，常在羊皮纸似的双手捂着热水管取暖时同他闲谈。多半是尼奇先生头一个叫迈克尔感到了往昔之美——或者说，头一个推了他一把，叫他去整理自己的见解。尼奇先生哀悼久逝的旧日、痛斥摩登、抨击圣詹姆斯奉行的整套教育制度，几乎是迈克尔平生遇到的唯一一位个性鲜明的教师。直到进了贝壳班，迈克尔才约略明白：圣詹姆斯早在历史里哪些幽暗的年代，就已经是名校了。
 
@@ -238,7 +239,6 @@ Summer suns shone down upon the green playground of St. James’ rippling with 
 如今，看着它那俗艳的红砖，看着它对布尔乔亚理想的奴颜婢膝，看着它礼拜的那种毫无想象力的实用，迈克尔隐约觉出一颗灵魂的失落。他会在走廊里流连，读历代名詹姆斯党人的名录；晨祷时，他会怀着新的兴味端详那些柳叶窗同它们的彩纹章玻璃，直到心里隐隐长出一种比足球得胜之欢更深的爱国心——一种淹没了哈默史密斯同肯辛顿的爱国心，叫他自豪：自己实实在在是个詹姆斯党人。他仍旧一样急切地盼圣詹姆斯在板球上打败达尔福德，一样自豪地读到圣詹姆斯在两所大学赢得的公开奖学金多过某所北部文法学校；可同时，纵使败了，他也能从学校历经英国史这么多年代的坚忍里得着安慰。
 大约这时，迈克尔在一家旧货铺里看见一幅版画：牛津圣玛丽学院的钟塔。是幅老画；塔基周围蚁群似的小人，穿的是一种深得迈克尔欢心的旧式衣装。这幅画给他的震颤，同听尼奇先生忆旧、同读《堂吉诃德》、同细读名詹姆斯党人墓铭时的一模一样。迈克尔早把「有一天要上牛津」当作公理了；如今他拿定主意：要上就上圣玛丽学院。此刻，人们正匆匆走过那座塔下，正如他们在这幅灰色版画里匆匆、正如将来的某一天迈克尔自己要匆匆。其间，他正享受着贝壳班、尼奇先生的古怪，同摘取低年级板球盾的指望——那一胜里，迈克尔将以贝壳班记分员的身份参与。
 夏日的太阳照着圣詹姆斯绿色的操场，法兰绒的身影粼粼。明亮的空气里满是快活的呼喊、球板同球的声响、少年的奔跑。学校红色大楼上，金色的时钟走过每天板球的一小时屏息。盾杯叫贝壳班夺来了；得胜的骄子们同尼奇先生死缠活缠了一场，居然说动他在纪念合影里坐了一个位置。
-放假了，暑假开始了。
 
 ===Original===
 

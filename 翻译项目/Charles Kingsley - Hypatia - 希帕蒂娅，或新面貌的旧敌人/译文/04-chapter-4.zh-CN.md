@@ -20,9 +20,10 @@ Miriam came in, and advancing to the proud beauty, who remained seated, made an 
 Her countenance was haggard and bony, with broad sharp-cut lips, stamped with a strangely mingled expression of strength and sensuality. Put the feature about her which instantly fixed Hypatia’s attention, and from which she could not in spite of herself withdraw it, was the dry, glittering, coal-black eye which glared out from underneath the gray fringe of her swarthy brows, between black locks covered with gold coins. Hypatia could look at nothing but those eyes; and she reddened, and grew all but unphilosophically angry, as she saw that the old woman intended her to look at them, and feel the strange power which she evidently wished them to exercise.
 
 ===Chinese===
+
 同一周里的一天早晨，希帕蒂娅（Hypatia）最得意的侍女走进她的卧房，脸上带着几分惊惶。
 
-「那个犹太老婆子，夫人——就是近来老在对面的墙根底下窥伺的那个。昨儿傍晚她探头探脑地往里张望，把我们个个吓得魂飞魄散。我们都说，若世上真有什么人不长着恶眼，便是她了——」
+「那个犹太老婆子，夫人——就是近来老在对面的墙根底下窥伺的那个。昨儿傍晚她探头探脑地往里张望，把我们个个吓得魂飞魄散。我们都说，若世上真有什么人长着恶眼，便是她了——」
 
 「嗯，她怎么了？」
 
@@ -180,13 +181,14 @@ And she began to write her answer.
 And she clapped her hands again for the maidservant, gave her the letter silently, shut the doors of her chamber, and tried to resume her Commentary on Plotinus. Alas! what were all the wire-drawn dreams of metaphysics to her in that real and human struggle of the heart? What availed it to define the process by which individual souls emanated from the universal one, while her own soul had, singly and on its own responsibility, to decide so terrible an act of will? or to write fine words with pen and ink about the immutability of the supreme Reason, while her own reason was left there to struggle for its life amid a roaring shoreless waste of doubts and darkness? Oh, how grand, and clear, and logical it had all looked half an hour ago! And how irrefragably she had been deducing from it all, syllogism after syllogism, the nonexistence of evil!—how it was but a lower form of good, one of the countless products of the one great all-pervading mind which could not err or change, only so strange and recondite in its form as to excite antipathy in all minds but that of the philosopher, who learnt to see the stem which connected the apparently bitter fruit with the perfect root from whence it sprang. Could she see the stem there?—the connection between the pure and supreme Reason, and the hideous caresses of the debauched and cowardly Orestes? was not that evil pure, unadulterate with any vein of good, past, present, or future?…
 
 ===Chinese===
+
 「我答应了他——是有条件地答应。至于他有没有胆子去履行那条件——就不要问我是什么条件了。区利罗（Cyril）如今既是那班基督徒暴民的领袖，那么您——我的父亲——若能全然否认对我的回信知情，于您或许更安全。您便知足罢。我所能说的只是——他若肯照我所愿的去做，我便照您所愿的去做。」
 
 「你不是太莽撞了么？你向他开的，岂不是那样一个条件——碍于舆论，他不敢公然应允，可一旦——一旦如何，他或可容你自己去做？」
 
 「我便是。我若要做祭品，那行祭的祭司至少得是个男人，不可是个懦夫与骑墙之徒。他若信这基督的道，便叫他来向我辩一辩罢；因为不是这道亡、便是我亡。他若不信——他确实不信——便叫他别再活在一个谎言里，别再口里说着那亵渎众神的话，而他的心与理智却对那些话厌恶至极！」
 
-她又拍了拍手唤来侍女，默默地把信交给她，关上卧房的门，试着接着写她那部《波菲利（Plotinus）注疏》。可叹！在这般真实而属乎人心的交战之中，那些形而上学的玄想梦呓，于她又算得了什么？去界定个别灵魂如何从那太一之中流溢而出，于她又有什么用处——当她自己的灵魂，正独自一人、独自担起全责，要去定夺这样一桩可怕的意志之举？或是用笔墨去写那些关于『至高理性之不变』的漂亮字眼，于她又有什么用——当她自己的理性正被抛在那儿、在一片咆哮的无涯的疑虑与黑暗之海里为求活命而苦挣？唉，半个时辰之前，这一切显得何等恢宏、何等澄明、何等合乎逻辑！而她又何等坚不可摧地从这一切之中，一个三段论接一个三段论地，推出『恶之不存在』的结论！——推出恶不过是善的较低形式，是那一个伟大、无所不在、不能出错也不能改变的心智所生出的无数产物之一，只不过其形式太过古怪、太过深奥，故而除哲学家之外、一切心智见之皆生反感；而那哲学家却学着去看那根茎——它把那看来苦涩的果子，连到它所由生的那完美的根上。这一回她能看见那根茎么？——能看见那纯粹至高的理性，与那荒淫懦弱的俄瑞斯忒斯那可憎的爱抚之间，有什么相连之处？那岂不是纯粹的恶——不掺一丝善的脉络，过去、现在、将来都不掺？……
+她又拍了拍手唤来侍女，默默地把信交给她，关上卧房的门，试着接着写她那部《普罗提诺（Plotinus）注疏》。可叹！在这般真实而属乎人心的交战之中，那些形而上学的玄想梦呓，于她又算得了什么？去界定个别灵魂如何从那太一之中流溢而出，于她又有什么用处——当她自己的灵魂，正独自一人、独自担起全责，要去定夺这样一桩可怕的意志之举？或是用笔墨去写那些关于『至高理性之不变』的漂亮字眼，于她又有什么用——当她自己的理性正被抛在那儿、在一片咆哮的无涯的疑虑与黑暗之海里为求活命而苦挣？唉，半个时辰之前，这一切显得何等恢宏、何等澄明、何等合乎逻辑！而她又何等坚不可摧地从这一切之中，一个三段论接一个三段论地，推出『恶之不存在』的结论！——推出恶不过是善的较低形式，是那一个伟大、无所不在、不能出错也不能改变的心智所生出的无数产物之一，只不过其形式太过古怪、太过深奥，故而除哲学家之外、一切心智见之皆生反感；而那哲学家却学着去看那根茎——它把那看来苦涩的果子，连到它所由生的那完美的根上。这一回她能看见那根茎么？——能看见那纯粹至高的理性，与那荒淫懦弱的俄瑞斯忒斯那可憎的爱抚之间，有什么相连之处？那岂不是纯粹的恶——不掺一丝善的脉络，过去、现在、将来都不掺？……
 
 ===Original===
 True;—she might keep her spirit pure amid it all; she might sacrifice the base body, and ennoble the soul by the self-sacrifice.… And yet, would not that increase the horror, the agony, the evil of it—to her, at least, most real evil, not to be explained away—and yet the gods required it? Were they just, merciful in that? Was it like them, to torture her, their last unshaken votary? Did they require it? Was it not required of them by some higher power, of whom they were only the emanations, the tools, the puppets?—and required of that higher power by some still higher one—some nameless, absolute destiny of which Orestes and she, and all heaven and earth, were but the victims, dragged along in an inevitable vortex, helpless, hopeless, toward that for which each was meant?—And she was meant for this! The thought was unbearable; it turned her giddy. No! she would not! She would rebel! Like Prometheus, she would dare destiny, and brave its worst! And she sprang up to recall the letter.… Miriam was gone; and she threw herself on the floor, and wept bitterly.
@@ -496,6 +498,7 @@ The old hag chuckled to herself a while; and then suddenly turning to Raphael—
 And the old woman vanished down a by-lane, leaving Raphael utterly bewildered.
 
 ===Chinese===
+
 老婆子独自咯咯笑了好一会儿；然后忽然转向拉斐尔——「看这儿！我有一件礼物送你；」她掏出一枚极华丽的戒指。
 
 「怎么啦，母亲，您总在送我东西。不过一个月前您才送了我那把毒匕首。」
@@ -512,7 +515,7 @@ And the old woman vanished down a by-lane, leaving Raphael utterly bewildered.
 
 「上天不容！」拉斐尔笑道。
 
-「别笑。昨夜我替你算了星命，我知道你没有可笑的缘由。一桩大险正悬在你头上，还有一桩深重的诱惑。你若能熬过这一场风暴，你便可做内侍长、首相、皇帝，随你所欲。而你也必将成为——凭四大天使起誓，你必将成为！」
+「别笑。昨夜我替你算了星命，我知道你没有可笑的缘由。一桩大险正悬在你头上，还有一桩深重的诱惑。你若能熬过这一场风暴，你便可做内侍长、首相、皇帝，随你所欲。而你也必将成为——凭四位天使起誓，你必将成为！」
 
 老婆子说着便消失在一条小巷里，撇下拉斐尔一头雾水。
 

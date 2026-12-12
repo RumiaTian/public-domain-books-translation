@@ -64,7 +64,7 @@ He suddenly became silent.
 
 "这我不告诉你。你得自己去研习鸟类学，自己瞧出是哪一只。而且，还有个做投机买卖的商人辛迪加找上过我，要我拿标本去把冰岛北面某座尚未勘察过的礁岩小岛（skerries）填满。也许有一天我会干的。不过眼下我手里还捏着一桩小买卖。你听说过恐鸟（dinornis）吗？
 
-"那是新西兰近来灭绝了的一种大鸟。'Moa'（莫阿）是它的俗名，之所以这么叫，正是因为它已经绝了迹：现在已经没有moa了。明白吗？嗯，他们手里有几块这鸟的骨头，有些泥沼里甚至还找得到羽毛和干掉的皮屑。如今我打算——也罢，这事用不着拐弯抹角——打算伪造一只完整的、填充好的恐鸟标本。我在那边认得一个人，他会假装在某种带防腐性质的沼泽里把它'发现'出来，并说因为这东西眼看就要散架，他当场就把它填制好了。那羽毛是有几分特别，不过我有一种绝妙的法子，能拿烧焦的鸵鸟翎毛碎片来糊凑。对，这就是你方才闻见的那股新味儿。他们只有借助显微镜，才能识破这场骗局，而为了这点就把一件好好的标本拆散成碎片，他们多半舍不得。
+"那是新西兰近来灭绝了的一种大鸟。"莫阿"（Moa）是它的俗名，之所以这么叫，正是因为它已经绝了迹：如今再没有"莫阿"（no moa，谐音"不再有"）了。明白吗？嗯，他们手里有几块这鸟的骨头，有些泥沼里甚至还找得到羽毛和干掉的皮屑。如今我打算——也罢，这事用不着拐弯抹角——打算伪造一只完整的、填充好的恐鸟标本。我在那边认得一个人，他会假装在某种带防腐性质的沼泽里把它'发现'出来，并说因为这东西眼看就要散架，他当场就把它填制好了。那羽毛是有几分特别，不过我有一种绝妙的法子，能拿烧焦的鸵鸟翎毛碎片来糊凑。对，这就是你方才闻见的那股新味儿。他们只有借助显微镜，才能识破这场骗局，而为了这点就把一件好好的标本拆散成碎片，他们多半舍不得。
 
 ===Original===
 “In this way, you see, I give my little push in the advancement of science.
@@ -88,7 +88,7 @@ He resumed his attitude during an impressive silence.
 “Enrich the universe; *rath*-er. Some of the birds I made were new kinds of humming birds, and very beautiful little things, but some of them were simply rum. The rummest, I think, was the *Anomalopteryx Jejuna*. *Jejunus-a-um*—empty—so called because there was really nothing in it; a thoroughly empty bird—except for stuffing. Old Javvers has the thing now, and I suppose he is almost as proud of it as I am. It is a masterpiece, Bellows. It has all the silly clumsiness of your pelican, all the solemn want of dignity of your parrot, all the gaunt ungainliness of a flamingo, with all the extravagant chromatic conflict of a mandarin duck. *Such* a bird. I made it out of the skeletons of a stork and a toucan and a job lot of feathers. Taxidermy of that kind is just pure joy, Bellows, to a real artist in the art.
 
 ===Chinese===
-"为宇宙添彩；那是当然。我做的那些鸟里头，有几种是新品种的蜂鸟，非常漂亮的小东西；可也有一些，简直古怪至极。最古怪的，我看要数那只 Anomalopteryx Jejuna（异翼鸟·空腹种）。*Jejunus-a-um*——空——之所以取这么个名，是因为它肚子里实在是空空如也；一只彻头彻尾空空的鸟——除了填料之外。这东西如今在老贾弗斯（Old Javvers）手里，我想他差不多跟我一样为它得意。那是一件杰作，贝洛斯。它集合了鹈鹕那种傻乎乎的笨拙、鹦鹉那种煞有介事的不成体统、火烈鸟那种瘦骨嶙峋的别扭，再加上鸳鸯那种铺张挥霍的色彩冲突。就是这么一只鸟。我拿一副鹳的骨架、一副巨嘴鸟的骨架，外加一堆杂凑的羽毛，把它做出来的。对一个这门艺术的真正艺术家来说，贝洛斯，这种标本制作简直就是纯粹的快乐。
+"为宇宙添彩；那是当然。我做的那些鸟里头，有几种是新品种的蜂鸟，非常漂亮的小东西；可也有一些，简直古怪至极。最古怪的，我看要数那只异翼鸟·空腹种（*Anomalopteryx Jejuna*）。拉丁文词根"空"（*Jejunus-a-um*）——之所以取这么个名，是因为它肚子里实在是空空如也；一只彻头彻尾空空的鸟——除了填料之外。这东西如今在老贾弗斯（Old Javvers）手里，我想他差不多跟我一样为它得意。那是一件杰作，贝洛斯。它集合了鹈鹕那种傻乎乎的笨拙、鹦鹉那种煞有介事的不成体统、火烈鸟那种瘦骨嶙峋的别扭，再加上鸳鸯那种铺张挥霍的色彩冲突。就是这么一只鸟。我拿一副鹳的骨架、一副巨嘴鸟的骨架，外加一堆杂凑的羽毛，把它做出来的。对一个这门艺术的真正艺术家来说，贝洛斯，这种标本制作简直就是纯粹的快乐。
 
 ===Original===
 “How did I come to make it? Simple enough, as all great inventions are. One of those young genii who write us Science Notes in the papers got hold of a German pamphlet about the birds of New Zealand, and translated some of it by means of a dictionary and his mother-wit—he must have been one of a very large family with a small mother—and he got mixed between the living *apteryx* and the extinct *anomalopteryx*; talked about a bird five feet high, living in the jungles of the North Island, rare, shy, specimens difficult to obtain, and so on. Javvers, who even for a collector, is a miraculously ignorant man, read these paragraphs, and swore he would have the thing at any price. Raided the dealers with enquiries. It shows what a man can do by persistence—willpower. Here was a bird-collector swearing he would have a specimen of a bird that did not exist, that never had existed, and which for very shame of its own profane ungainliness, probably would not exist now if it could help itself. And he got it. *He got it.*”

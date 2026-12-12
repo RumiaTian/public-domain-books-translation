@@ -63,7 +63,7 @@ Elfrida hugged him again, and said no more about the foot. Instead, she said, �
 
 迪基脸红了。「我的脚一向就是这样的，」他说，「在当今（Nowadays）的时代里。咱们在魔法的岁月里见面的时候，我跟别人一样，不是吗？」
 
-埃尔弗里达又抱了抱他，脚的事就再没提。她改口说：「哦，真的真的在这儿找到了你，多叫人高兴啊！我们还当你不是真的呢，因为我们照你给我们的那张招贴上印的地址给你写了信，信却给退了回来，信皮上批着『查无此人』。」
+埃尔弗里达又抱了抱他，脚的事就再没提。她改口说：「哦，真的真的在这儿找到了你，多叫人高兴啊！我们还当你不是真的呢，因为我们照你给我们的那张账单上印的地址给你写了信，信却给退了回来，信皮上批着『查无此人』。」
 
 ===Original===
 “What address was it?” Dickie asked.
@@ -85,7 +85,7 @@ So they went up and sat among the furze bushes, and Dickie told them all his sto
 ===Chinese===
 「咱们上丘陵草地上去吧，」埃尔弗里达说，「坐下来，你把事事从头到尾都讲给我们听。」
 
-于是他们上了坡，在金雀花丛中坐下，迪基把自己的身世从头讲了一遍——讲的部分，恰是我已经讲给你们听的那些。这花了很长时间。随后他们又互相提醒起当初在魔法世界、也就是梦的世界里相识的经过，还有迪基怎样帮他们救回了父亲——这确实是真的，只是我一直没有工夫讲给你们听；不过这一切全都写在《阿登之家》（The House of Arden）里了。
+于是他们上了坡，在荆豆丛中坐下，迪基把自己的身世从头讲了一遍——讲的部分，恰是我已经讲给你们听的那些。这花了很长时间。随后他们又互相提醒起当初在魔法世界、也就是梦的世界里相识的经过，还有迪基怎样帮他们救回了父亲——这确实是真的，只是我一直没有工夫讲给你们听；不过这一切全都写在《阿登之家》（The House of Arden）里了。
 
 ===Original===
 “But our magic is all over now,” said Edred sadly. “We had to give up ever having any more magic, so as to get father back. And now we shall never find the treasure or be able to buy back the old lands and restore the Castle and bring the water back to the moat, and build nice, dry, warm, cozy cottages for the tenants. But we’ve got father.”
@@ -107,9 +107,9 @@ And in the middle of the explanation a shadow fell on the children and the Tinkl
 
 “Introduce your friend, Edred.”
 ===Chinese===
-「你的魔法是什么？」埃德雷德问。迪基掏出叮铃（Tinkler）、白图章和月籽（moonseeds），摆在草皮上，讲给他们听。
+「你的魔法是什么？」埃德雷德问。迪基掏出叮铃（Tinkler）、白印章（white seal）和月籽（moonseeds），摆在草皮上，讲给他们听。
 
-讲解讲到一半，一片影子罩住了孩子们、叮铃、月籽和白图章，一位高大英俊的绅士正低头望着他们，说道——
+讲解讲到一半，一片影子罩住了孩子们、叮铃、月籽和白印章，一位高大英俊的绅士正低头望着他们，说道——
 
 「介绍一下你的朋友，埃德雷德。」
 
@@ -120,7 +120,7 @@ And in the middle of the explanation a shadow fell on the children and the Tinkl
 
 “I am very well, I thank you,” said Lord Arden. “And where did you spring from? You are not a native of these parts, I think?”
 ===Chinese===
-「哦，迪基，这是我爸爸，」埃德雷德叫着，连爬带站地起来。迪基又飞快地补了一句：「我叫迪基·哈丁。」迪基因拄着拐杖，起身慢了些，阿登勋爵（Lord Arden）便俯下身来伸手搀他。这个衣衫寒碜的跛脚孩子站起身来，并不像穷人家孩子受过的教导那样抬手摸一摸前额行礼，反而伸出手来说——他心里想必微微吃了一惊——
+「哦，迪基，这是我爸爸，」埃德雷德叫着，连爬带站地起来。迪基又飞快地补了一句：「我叫迪基·哈丁。」迪基因拄着拐杖，起身慢了些，阿登勋爵（Lord Arden）便俯下身来伸手搀他。阿登勋爵心里想必微微吃了一惊——这个衣衫寒碜的跛脚孩子站起身来，并不像穷人家孩子受过的教导那样抬手摸一摸前额行礼，反而伸出手来说——
 
 「您好，阿登勋爵。」
 
@@ -137,7 +137,7 @@ Dickie answered honestly and straightforwardly. Only of course he did not tell a
 
 阿登勋爵在草皮上挨着他们坐下，问了迪基许多问题：生在什么地方，一向跟什么人过活，见过些什么，做过些什么，经历过些什么。
 
-迪基答得老老实实、直截了当。当然，魔法的事他只字未提，也没说在那个魔法世界里，他同阿登勋爵的孩子们是朋友，还是表亲。他们交谈的整个过程里，阿登勋爵的目光一直停在他脸上，只有视线偶尔飘到叮铃和白图章上去的时候例外。有一回他把这两样东西拿起来，端详上面的纹章。
+迪基答得老老实实、直截了当。当然，魔法的事他只字未提，也没说在那个魔法世界里，他同阿登勋爵的孩子们是朋友，还是表亲。他们交谈的整个过程里，阿登勋爵的目光一直停在他脸上，只有视线偶尔飘到叮铃和白印章上去的时候例外。有一回他把这两样东西拿起来，端详上面的纹章。
 
 ===Original===
 “Where did you get these?” he asked.
@@ -148,7 +148,7 @@ At last Elfrida put her arms round her father’s neck and whispered. “I know 
 ===Chinese===
 「这些东西你是从哪儿得来的？」他问。
 
-迪基讲了。然后阿登勋爵把图章和叮铃递还给他，又接着问他的话。
+迪基讲了。然后阿登勋爵把印章和叮铃递还给他，又接着问他的话。
 
 终于，埃尔弗里达搂住爸爸的脖子，跟他咬起耳朵来。「我知道这不合礼数，可迪基不会介意的，」她在咬耳朵之前先这么声明了一句。
 
@@ -453,7 +453,7 @@ And with that it vanished altogether, and the darkness with it; and there were t
 
 “I’ll tell you what,” said Dickie. And then the dinner bell rang, and they had to go without Dickie’s telling them what, and to eat roast mutton and plum-pie, and behave as though they were just ordinary children to whom no magic had ever happened. There was little chance of more talk that day.
 ===Chinese===
-话音一落，那形象整个儿消失了，黑暗也随之散去；塔楼那间屋子的地板上，只有三个孩子，和叮铃、白图章、月籽，还有一片阳光。
+话音一落，那形象整个儿消失了，黑暗也随之散去；塔楼那间屋子的地板上，只有三个孩子，和叮铃、白印章、月籽，还有一片阳光。
 
 「这可真管用，」埃德雷德讥诮地说。「说得倒轻巧，好像知道哪儿『不可能』，就比知道哪儿『可能』容易似的。」
 

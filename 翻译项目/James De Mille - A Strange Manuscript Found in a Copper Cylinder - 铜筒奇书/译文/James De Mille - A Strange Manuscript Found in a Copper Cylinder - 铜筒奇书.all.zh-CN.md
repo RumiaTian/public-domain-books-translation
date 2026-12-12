@@ -535,8 +535,8 @@ As I said this I felt something in the breast-pocket of his jacket, and drew it 
 ===Chinese===
 > 「布里斯托尔 1820 年 4 月 20 日
 > 「俺心爱的汤姆
-> 「俺匆匆给你写这几行字 俺不愿意你去捕鲸 去南边那片海里 别去 亲爱的汤姆 要不俺兴许再也见不着你了 因为俺总做关于你的噩梦 亲爱的汤姆 俺心里害怕 所以别去 俺亲爱的汤姆 你回来吧 另找条船去美国 孩子还是老样子好好的 就是想他爹 又长了颗新牙 俺想你可不该去捕鲸 哦 亲爱的汤姆 * * * 出海的工钱总比俺在纽约挣的多 还是上那边去好 俺想干脆去那边过日子 因为美国给的工钱多 哦 回来吧俺亲爱的汤姆 带上俺和孩子去美国 咱们一家在一块儿活着 相亲相爱 死也死在一块儿
-> 「爱你的妻子 波莉·里德（Polley Reed）
+> 「俺匆匆给你写这几行字 俺不愿意你去捕鲸 去南边那片海里 别去 亲爱的汤姆 要不俺兴许再也见不着你了 因为俺总做关于你的噩梦 亲爱的汤姆 俺心里害怕 所以别去 俺亲爱的汤姆 你回来吧 另找条船去美国 孩子还是老样子好好的 就是想他爹 又长了颗新牙 俺想你可不该去捕鲸 哦 亲爱的汤姆 * * * 海里 因为纽约的工钱高 还是上那边去好 俺想干脆去那边过日子 因为美国给的工钱多 哦 回来吧俺亲爱的汤姆 带上俺和孩子去美国 咱们一家在一块儿活着 相亲相爱 死也死在一块儿
+> 「爱你的妻子 波莉·里德（Polley Reed）」
 
 ===Original===
 I began to read this, but there came a lump in my throat, and I had to stop. Agnew leaned on my shoulder, and we both read it in silence. He rubbed the back of his hand over his eyes and drew a long breath. Then he walked away for a little distance, and I put the letter carefully away in my own pocketbook. After a little while Agnew came back.
@@ -846,7 +846,7 @@ The repast being finished, we both felt greatly strengthened and refreshed. Agne
 “More, old fellow, these good people give me to understand that there is another place better than this, and want me to go with them. Will you go?”
 
 ===Chinese===
-终于，一股喷香的气味在洞里漫了开来，一顿饭食在我们面前铺开。那是几只大禽，样子像鹅，却比我平生见过的最大的火鸡还要大一倍。滋味像野鹅，只是有点鱼腥气。可是在我们吃来已算美味——连年生嚼海豹肉的伙食，早叫我们见了任何别的吃食都要眼馋；况且这种禽肉，不管它是什么鸟，对任何一个饿汉都不会不受欢迎。显然，这些人的食粮便是各式各样的禽鸟。我们四下里望见的鸟皮，都带着羽毛风干，用来做衣裳、铺垫和饰物。
+终于，一股喷香的气味在洞里漫了开来，一顿饭食在我们面前铺开。那是几只大禽，样子像鹅，却比我平生见过的最大的火鸡还要大一倍。滋味像野鹅，只是有点鱼腥气。可是在我们吃来已算美味——连日生嚼海豹肉的伙食，早叫我们见了任何别的吃食都要眼馋；况且这种禽肉，不管它是什么鸟，对任何一个饿汉都不会不受欢迎。显然，这些人的食粮便是各式各样的禽鸟。我们四下里望见的鸟皮，都带着羽毛风干，用来做衣裳、铺垫和饰物。
 
 一顿饭吃完，我们两人都觉得气力大增，精神一爽。阿格纽继续与他新交的朋友们周旋；见我缩在一边不出声，他便说：
 
@@ -910,7 +910,7 @@ I could not begin hostilities, for I had to wait for Agnew; so I stood and looke
 While standing there looking, listening, waiting for Agnew, I noticed many things. Far away the volcanoes blazed, and the northern sky was red with a lurid light. There, too, higher up, the moon was shining overhead, the sky was gleaming with stars; and all over the heavens there shone the lustre of the Aurora Australis, brighter than any I had ever seen﻿—surpassing the moon and illuminating all. It lighted up the haggard faces of the devils around me, and it again seemed to me as though I had died and gone to the land of woe﻿—an iron land, a land of despair, with lurid fires all aglow and faces of fear.
 
 ===Chinese===
-阿格纽不在，我的处境便格外为难。若不是为着他，我早一冲而出，逃到艇上去了；可他既然不在，我便觉得非等不可；我虽恨不得插翅飞走，却不能不为他的缘故留下来。小艇像是一处安宁的港湾。我渴望再回到她那怀抱里，随波漂去，哪怕是漂向死亡。在这里，天地自然竟不如人心可怕；与其在这般恐怖中间苟活，倒不如溺死在水里、葬身礁石漩涡来得干净。这些人不像人类。我平生见过的最早贱、最低下的野蛮人，也没有他们这样可憎。一群猴子还要比他们可亲，一窝豺狼还没有他们可怖。他们的形貌是人形的讽刺画；他们是人类的最低一等；他们的言语是对语言的嘲弄；他们的面孔狰狞如魔，他们的殷勤是奸诈的假面；而其中最丑恶的，莫过于那操办人肉筵席的梦魇老妪。
+阿格纽不在，我的处境便格外为难。若不是为着他，我早一冲而出，逃到艇上去了；可他既然不在，我便觉得非等不可；我虽恨不得插翅飞走，却不能不为他的缘故留下来。小艇像是一处安宁的港湾。我渴望再回到她那怀抱里，随波漂去，哪怕是漂向死亡。在这里，天地自然竟不如人心可怕；与其在这般恐怖中间苟活，倒不如溺死在水里、葬身礁石漩涡来得干净。这些人不像人类。我平生见过的最卑贱、最低下的野蛮人，也没有他们这样可憎。一群猴子还要比他们可亲，一窝豺狼还没有他们可怖。他们的形貌是人形的讽刺画；他们是人类的最低一等；他们的言语是对语言的嘲弄；他们的面孔狰狞如魔，他们的殷勤是奸诈的假面；而其中最丑恶的，莫过于那操办人肉筵席的梦魇老妪。
 
 我不能先动干戈，因为我得等阿格纽；于是我站着观望了一阵，又走开几步。他们紧紧跟着，急切地说着话、打着手势，虽然还没有人碰我，也没有人吓唬我。听那口气，倒更像是在劝诱。走了几步我便站住了，他们把我团团围在中间。那席可怕的筵席，已明明白白道出了等着我们的是什么。他们好意接待我们、饱饭款待我们，只为把我们送上最可憎的死路。阿格纽凭着那疯狂的自信，正一步步把自己往绝路上送。他这是把自己全然交到一群魔鬼手里——这伙魔鬼不懂怜悯，与人性素不相识。同这样的魔怪交朋友，是万万办不到的；我认定，我们唯一的办法就是以恐怖服人——擒住他们，杀退他们，征服他们。可我仍旧不得不等他，他不在跟前，我不敢轻启干戈；于是我等着，任野蛮人围拢过来。他们只管看守着我，既不碰我，也不吓唬我。而这一晌工夫，那老妪始终忙个不停，一心张罗着她那席可怕的筵席。
 
@@ -966,7 +966,7 @@ I paused for a moment. Even though Agnew was dead, I could not bear to leave him
 But before I fled I turned in fury to wreak vengeance upon them for their crimes. Full of rage and despair, I discharged my remaining rifle-barrel into the midst of the crowd. Then I fled toward the boat. On the way I had a frightful thought that she might have been sent adrift; but, on approaching the place, I found her there just as I had left her. The savages, with their usual fearlessness, still pursued. For a moment I stood on the shore, with the grapple in my hand and the boat close by, and as they came near I discharged my pistol into the midst of them. Then I sprang into the boat; the swift current bore me away, and in a few minutes the crowd of pursuing demons disappeared from view.
 
 ===Chinese===
-我的处境，如今已真相毕露，一清二楚。他们把阿格纽诱开；他们袭击了他。他搏斗过，然后被制伏了。他曾竭力向我示警。他最后的话是叫我逃——快逃：是的，因为他深知，我冲进怒涛激流里去送死，也远比落得他的下场强。对他来说，如今再没有希望了。他完了，这是明摆着的。他若还活着，必会呼唤我；可他的声音早已沉寂多时。一切都完了；那颗高贵的心——曾在风暴的严威之下、在我们亡命航程的恐怖之中那样勇敢而乐观地撑持过来的心——竟被最早劣的匪徒永远止息了。
+我的处境，如今已真相毕露，一清二楚。他们把阿格纽诱开；他们袭击了他。他搏斗过，然后被制伏了。他曾竭力向我示警。他最后的话是叫我逃——快逃：是的，因为他深知，我冲进怒涛激流里去送死，也远比落得他的下场强。对他来说，如今再没有希望了。他完了，这是明摆着的。他若还活着，必会呼唤我；可他的声音早已沉寂多时。一切都完了；那颗高贵的心——曾在风暴的严威之下、在我们亡命航程的恐怖之中那样勇敢而乐观地撑持过来的心——竟被最卑劣的匪徒永远止息了。
 
 我怔了一怔。阿格纽纵然死了，我也不忍舍他而去，只觉得理该同他共命。野蛮人逼近了。他们一到，我再不迟疑。那样的命运太可怕了：我必须逃。
 
@@ -1076,7 +1076,7 @@ The subterranean channel had rushed through the mountains and had carried me her
 But I had no time for such speculations as these. After the first emotions of wonder and admiration had somewhat subsided, I began to experience other sensations. I began to remember that I had eaten nothing for a length of time that I had no means of calculating, and to look around to see if there was any way of satisfying my hunger. The question arose now, What was to be done? After my recent terrible experience I naturally shrank from again committing myself to the tender mercies of strange tribes; yet further thought and examination showed me that the people of this strange land must be very different from those frightful savages on the other side of the mountains. Everywhere I beheld the manifest signs of cultivation and civilization. Still, I knew that even civilized people would not necessarily be any kinder than savages, and that I might be seized and flung into hopeless imprisonment or slavery.
 
 ===Chinese===
-那条地底水道穿山而过，把我送到了这里。北方大洋的众水尽数涌来，灌注进这片浩瀚的极地海洋，或许又从某条类似的水道倾泻而出。原来这里便是南极——一个自成一体的世界：与山那边那片可怖的、铁一般的土地，是何等不同啊！——这不是冰雪霜冻的世界，而是美与光的世界，气候温暖得近乎热带，大地覆满了蓬勃蔓生、丰饶茂密的草木。我已经从外面那个世界来到了里面这个世界，这一番穿越，是由死入生，是从痛苦绝望走进阳光、辉煌与欢乐。而此刻四围给我印象最深的，莫过于那丰沛旺盛、洋溢欲溢的生机，和那令人想起印度的暖热空气。这是一桩惊人而不可解的事情，我只能把它归因于两极的扁平——扁平使地表更接近地球假想的中心之火，从而造成不亚于赤道地带的炎热。我在这里遇见的是一种热带气候——一片不是靠太阳、而是靠地球本身烘暖的土地。要不然，成因也许在于温暖的洋流。无论真相如何，我全然无从揣想。
+那条地底水道穿山而过，把我送到了这里。北方大洋的众水尽数涌来，灌注进这片浩瀚的极地海洋，或许又从某条类似的水道倾泻而出。原来这里便是南极——一个自成一体的世界：与山那边那片可怖的、铁一般的土地，是何等不同啊！——这不是冰雪霜冻的世界，而是美与光的世界，气候温暖得近乎热带，大地覆满了蓬勃蔓生、丰饶茂密的草木。我已经从外面那个世界来到了里面这个世界，这一番穿越，是由死入生，是从痛苦绝望走进阳光、辉煌与欢乐。而此刻四围给我印象最深的，莫过于那丰沛旺盛、充盈欲溢的生机，和那令人想起印度的暖热空气。这是一桩惊人而不可解的事情，我只能把它归因于两极的扁平——扁平使地表更接近地球假想的中心之火，从而造成不亚于赤道地带的炎热。我在这里遇见的是一种热带气候——一片不是靠太阳、而是靠地球本身烘暖的土地。要不然，成因也许在于温暖的洋流。无论真相如何，我全然无从揣想。
 
 可我没有工夫作这些玄想。惊叹与赞美最初的一阵激动稍稍平息之后，别的知觉便开始苏醒。我想起自己已有一段无从计算的长久时日不曾进食，便四下张望，看看有什么办法可以果腹。眼下的问题是：怎么办？经过近来那场可怕的经历，我自然畏缩，不敢再把自己交到陌生部族的「仁慈」手里发落；然而进一步的思量与观察告诉我，这片奇土上的居民，必定与山那边那些可怖的野蛮人大不相同。我处处目睹开化与文明的明显迹象。话虽如此，我也知道文明人未必就比野蛮人仁慈到哪里去，我照样可能被抓住，掷进无望的监禁或奴役之中。
 
@@ -1240,7 +1240,7 @@ The doctor smiled. “See here, Melick,” said he, “you’ve a very vivid ima
 “No.”
 
 ===Chinese===
-「洋流！」医生重复道。「这说法未免太空泛了。你究竟是什么意思？它当然是洋流送来的，这还用说。
+「洋流！」医生重复道。「这说法未免太空泛了。你究竟是什么意思？它当然是洋流送来的，这还用说。」
 
 「嗨，要是把它从英国海岸抛进海里，照着常规，它自会被海水带走，说不定还会环游世界一周呢。」
 
@@ -1902,7 +1902,7 @@ Almah shook her head. “These birds,” said she, “cannot go over the sea, or
 But in the midst of this conversation a sound arrested our attention﻿—heavy, puffing, snorting sound, as of some living thing. Hastily I started up, rifle in hand, and looked; and as I looked I felt my nerves thrill with horror. There, close by the shore, I saw a vast form﻿—a living thing﻿—full sixty feet in length. It had a body like that of an elephant, the head of a crocodile, and enormous glaring eyes. Its immense body was covered with impenetrable armor, and was supported on legs long enough to allow it to run with great speed. It differed in many respects from the monster of the swamp﻿—the legs being longer, the tail shorter and thinner, and its head and jaws larger and longer. I shrank back, thinking of seizing Almah and hiding. But I saw that she had already taken the alarm, and with more presence of mind than I had she had hurried to the birds, who were standing near, and had made them lie down. As I turned, she beckoned to me without a word. I hurried to her. She told me to mount. I did so at once; she did the same. Scarce had we mounted than the monster perceived us, and with a terrible bellow came rushing toward us. Almah drove her goad deep into her bird, which at once rose and went off like the wind, and mine started to follow. The vast monster came on. His roar sounded close behind, and I heard the clash of his tremendous jaws; but the swift bird with a bound snatched me from his grasp, and bore me far away out of his reach. Away I went like the wind. Almah was ahead, looking back from time to time, and waving her hand joyously. So we went on, returning on our course at a speed almost as great as that with which we had come. By this time the novelty had in part worn away, and the easy motion gave me confidence. I noticed that we were travelling a wild, uninhabited, and rocky district by the seaside. Before me the country spread far away, interspersed with groves, terminating in forests, and bounded in the far distance by mountains. The country here was so rough that it seemed as if nothing could pass over it except such creatures as these﻿—the *opmaheras*.
 
 ===Chinese===
-可正说话间，一阵声响攫住了我们的注意——沉重的、呼哧呼哧直喷鼻息的声响，像是出自什么活物。我急忙跳起身来，提着步枪张望；这一望，只觉周身的神经都因恐怖而震颤。就在近岸之处，我看见一个庞然的形影——一件活物——足有六十英尺长。它身躯似象，头颅似鳄，一双巨眼灼灼逼人。庞大的躯体覆着一身坚不可透的甲胄，底下撑着四条长腿，长到足以教它疾奔如飞。它与那沼泽巨怪在许多地方都不同——腿更长，尾更短更细，头颅与巨口则更大更长。我缩身后退，心里想着拉住阿尔玛寻处躲藏。却见她早已觉察动静，且比我镇定，已经抢步奔到立在近旁的坐鸟跟前，教它们卧伏下了。我转身时，她一言不发，只朝我招手。我急忙奔到她那里。她叫我上鸟。我立刻跨了上去；她也上了她的鸟。我们才刚坐稳，那巨怪便已察觉，发一声可怕的吼啸，直冲过来。阿尔玛将刺棒深深戳进她的鸟身，那鸟立刻起身，如风般窜出，我的鸟也起步追赶。那庞然的巨怪直通过来。它的吼声就在脑后震响，我听得到那巨口开阖磕碰的铿锵；但那迅捷的飞鸟一记腾跃，便将我从它爪牙之下夺出，驮着我远远遁出它够得着的范围。我如风般疾驰。阿尔玛在前，不时回头顾盼，欢欣地向我扬手。我们就这样一路循原路折返，脚程之疾，几乎不逊来时。到这时，新奇之感已消去了几分，那安缓的步态也给了我胆气。我留意到，我们正行经一片滨海的荒野，无人烟，多岩石。眼前国土迤逦铺展，间有小树林点缀，尽头接以森林，极远处则以群山为界。这一带的地面嶙峋已极，仿佛除了这般造物——奥普玛赫拉——再没有什么能够通行。
+可正说话间，一阵声响攫住了我们的注意——沉重的、呼哧呼哧直喷鼻息的声响，像是出自什么活物。我急忙跳起身来，提着步枪张望；这一望，只觉周身的神经都因恐怖而震颤。就在近岸之处，我看见一个庞然的形影——一件活物——足有六十英尺长。它身躯似象，头颅似鳄，一双巨眼灼灼逼人。庞大的躯体覆着一身坚不可透的甲胄，底下撑着四条长腿，长到足以教它疾奔如飞。它与那沼泽巨怪在许多地方都不同——腿更长，尾更短更细，头颅与巨口则更大更长。我缩身后退，心里想着拉住阿尔玛寻处躲藏。却见她早已觉察动静，且比我镇定，已经抢步奔到立在近旁的坐鸟跟前，教它们卧伏下了。我转身时，她一言不发，只朝我招手。我急忙奔到她那里。她叫我上鸟。我立刻跨了上去；她也上了她的鸟。我们才刚坐稳，那巨怪便已察觉，发一声可怕的吼啸，直冲过来。阿尔玛将刺棒深深戳进她的鸟身，那鸟立刻起身，如风般窜出，我的鸟也起步追赶。那庞然的巨怪直逼过来。它的吼声就在脑后震响，我听得到那巨口开阖磕碰的铿锵；但那迅捷的飞鸟一记腾跃，便将我从它爪牙之下夺出，驮着我远远遁出它够得着的范围。我如风般疾驰。阿尔玛在前，不时回头顾盼，欢欣地向我扬手。我们就这样一路循原路折返，脚程之疾，几乎不逊来时。到这时，新奇之感已消去了几分，那安缓的步态也给了我胆气。我留意到，我们正行经一片滨海的荒野，无人烟，多岩石。眼前国土迤逦铺展，间有小树林点缀，尽头接以森林，极远处则以群山为界。这一带的地面嶙峋已极，仿佛除了这般造物——奥普玛赫拉——再没有什么能够通行。
 
 ===Original===
 At length we arrived at the spot which we had left﻿—the scene of the hunt. We could see it from afar, for the *opmaheras* stood quietly around, and the men were busy elsewhere. As we drew nearer I saw the vast body of the monster. They had succeeded in killing it, yet﻿—oh heavens, at what a cost! One half of all the party lay dead. The rest were unharmed, and among these was the Kohen. He greeted me with a melancholy smile. That melancholy smile, however, was not caused by the sad fate of his brave companions, but, as I afterward learned, simply and solely because he himself had not gained his death. When I saw that there were no wounded, a dark suspicion came over me that the wounded had again been put to death. I did not care to ask. The truth was too terrible to hear, and I felt glad that accident had drawn me away. It was all a dark and dreadful mystery. These people were the most gentle, the most self-sacrificing, and the most generous in the world; yet their strange and unnatural love of death made them capable of endless atrocities. Life and light seemed to them as actual evils, and death and darkness the only things worthy of regard.
@@ -2024,7 +2024,7 @@ To me, however, the arrival of the dark season brought only additional gloom. I 
 The only consolation was Almah. The manners of these people were such that we were still left as unconstrained as ever in our movements, and always, wherever we went, we encountered nothing but amiable smiles and courteous offices. Everyone was always eager to do anything for us﻿—to give, to go, to act, to speak, as though we were the most honored of guests, the pride of the city. The Kohen was untiring in his efforts to please. He was in the habit of making presents every time he came to see me, and on each occasion the present was of a different kind; at one time it was a new robe of curiously wrought feathers, at another some beautiful gem, at another some rare fruit. He also made incessant efforts to render my situation pleasant, and was delighted at my rapid progress in acquiring the language.
 
 ===Chinese===
-那场可怖的献祭，标志着光明季就此终了。黑暗季如今开始了，往后要延续来年的半年。从此再看不见日光，只在起初的几个约姆（jom）里，某些时辰还望得见炫亮的光芒，从群山冰雪的峰巅后迸射上来。这时，人们纷纷迁出洞穴，搬进梯台另一侧的石屋，熙攘的人潮连人带营生，一并挪到了露天里。在这些人，这正是百事兴作的季候，一切最重大的事务都在这时兴办、这时完成；也是行乐的季候，一切主要的竞技与节庆都在这时举行。外面的世界于是一齐苏醒过来：街市上人头攒动，成队的桨帆船解缆出港，劳作与欢乐、辛苦与宴饮的声浪，升入昏暗的天空。这座城于是一座生人之城，不再阒寂无声，而是熙熙攘攘，洞穴里反倒少有人迹了。这种穴居生活，唯有光明季里日光灼照大地时才勉强可耐；而如今，当那造福万物、令人感戴的黑暗弥漫于一切时，外面的世界便有说不出的惬意。
+那场可怖的献祭，标志着光明季就此终了。黑暗季如今开始了，往后要延续来年的半年。从此再看不见日光，只在起初的几个约姆（jom）里，某些时辰还望得见炫亮的光芒，从群山冰雪的峰巅后迸射上来。这时，人们纷纷迁出洞穴，搬进梯台另一侧的石屋，熙攘的人潮连人带营生，一并挪到了露天里。在这些人，这正是百事兴作的季候，一切最重大的事务都在这时兴办、这时完成；也是行乐的季候，一切主要的竞技与节庆都在这时举行。外面的世界于是一齐苏醒过来：街市上人头攒动，成队的桨帆船解缆出港，劳作与欢乐、辛苦与宴饮的声浪，升入昏暗的天空。这座城于是成了一座生人之城，不再阒寂无声，而是熙熙攘攘，洞穴里反倒少有人迹了。这种穴居生活，唯有光明季里日光灼照大地时才勉强可耐；而如今，当那造福万物、令人感戴的黑暗弥漫于一切时，外面的世界便有说不出的惬意。
 
 然而在我，黑暗季的到来不过又添一层阴翳。我总摆脱不了一个念头：我是被留下来供某种可怖的命运发落的，而阿尔玛说不定也要牵连在内。我们两个在此地都是异乡之人，寄身于一个善良和蔼的恶徒之邦——一群慷慨、文雅、克己到极处的魔鬼；一群文明程度极高、却在嗜血的残虐上执迷不悟、无可救药的人。血罪的污痕笼盖着整个国土。我算什么人，竟指望得免？这指望无异于痴狂，我也犯不着假意沉溺其中。
 
@@ -2571,7 +2571,7 @@ He spoke these words just as if he had said, “the lowest, meanest, poorest, an
 
 「惩罚！」我说，「什么！你还会受惩罚？」
 
-「受罚！」科恩说，「那自然免不了。我会被众人看做悖逆天性的怪物、罪人之首。我如今的境遇已经够苦的了；可这一来，惩罚便要把我卷进无穷无尽的祸殃。财富会泼水一般浇到我头上来；我会被擢升到科恩·加多尔（大祭司）的高位；我会被挪得离赤贫者阶层愈来愈远——远到一生的指望就此断绝。我会成为全国首屈一指、最高贵、最富有的人。」
+「受罚！」科恩说，「那自然免不了。我会被众人看做悖逆天性的怪物、罪人之首。我如今的境遇已经够苦的了；可这一来，惩罚便要把我卷进无穷无尽的祸殃。财富会泼水一般浇到我头上来；我会被擢升到大祭司（科恩·加多尔）的高位；我会被挪得离赤贫者阶层愈来愈远——远到一生的指望就此断绝。我会成为全国首屈一指、最高贵、最富有的人。」
 
 他说这些话时的那口气，就仿佛说的是「最低贱、最卑污、最赤贫、最不齿于人」。听来又是一番新的嘲弄，我不能不信他是在拿我开心。
 
@@ -2635,7 +2635,7 @@ He seemed deeply in earnest and much moved. I could not understand him, but coul
 
 「哦，神圣的洞府幽暗！哦，神性的黑暗！哦，深不可测的夜之渊薮！这是什么，哦，这是什么！阿塔莫尔啊，你莫非疯了？唉！必是如此。欢乐转昏了你的头脑；你全然神志失常了。你把善唤作恶，把恶唤作善；我们的光是你的暗，我们的暗是你的光。不过你总不至于疯到十足。来，来，我们再往深里看一看。这是怎么说的！且试着召回你的理智。长寿——一条命，还要长长久久！凡是天性健全之人，断没有一个想延年益寿的；至于财富，世上果真会有人真心实意渴求财富么？绝无此事！还有两情相悦的爱！哦，阿塔莫尔，你今天是疯了！你素来古怪，如今可全然失了心智。我不能不爱你，却永远无法懂得你。告诉我，老老实实告诉我：你方才举的这些若还算不得顶坏的，那么在你们眼里，什么才算灾祸？」
 
-他看去全然是一片至诚，且深为动容。我无从懂得他，只能以简截了当的话回答他的问题。
+他看去全然是一片至诚，且深为动容。我无从懂得他，只能以简明扼要的话回答他的问题。
 
 ===Original===
 “Poverty, sickness, and death,” said I, “are evils; but the worst of all evils is unrequited love.”
@@ -2949,7 +2949,7 @@ The doctor was here interrupted by Featherstone, who, with a yawn, informed him 
 ===Chinese===
 「至于你那段描述，医生，」梅利克接着说，「我回敬你一段，一个顶你一打：
 
-> 「那是一只雄壮的大鸟；那双有力的短腿，向来稳当，从不打晃，
+> 那是一只雄壮的大鸟；那双有力的短腿，向来稳当，从不打晃，
  
 
  它一想起自己那条小尾巴，胸中便涌起一片荣光，
@@ -3077,7 +3077,7 @@ Oxenden laughed.
 ===Chinese===
 「这又是场老官司了，」梅利克说。「正像诗人唱的：
 
-> 「『先有蛋呢，还是先有鸡？
+> 『先有蛋呢，还是先有鸡？
  
 
  列位鸿儒，请来解惑释疑！』」
@@ -3312,7 +3312,7 @@ The Kosekin smiled joyously.
 
 「甘愿，甘愿！」我喊道。
 
-「正是，」他说，「你所有的全部——你都乐于尽数倾注到她身上，甘心为她那可爱人的缘故沦为赤贫者，还满心欢喜。为了她，你同样乐于舍却性命。可不是这样么？」
+「正是，」他说，「你所有的全部——你都乐于尽数倾注到她身上，甘心为她那可爱之人的缘故沦为赤贫者，还满心欢喜。为了她，你同样乐于舍却性命。可不是这样么？」
 
 「正是这样。」我说。
 
@@ -3547,7 +3547,7 @@ As for Almah, she seemed quite beneath the notice of the aspiring Layelah. She n
 ===Chinese===
 我不久便看清：莱拉对父亲握着全然的主导之权；她不但是阿米尔的玛尔卡，更是整个科塞金民族的主持之魂与行政奇才。她仿佛是一位新出的塞米拉米斯（Semiramis）——那种足以倾覆一个帝国、开出新局面的人物。这确乎正是她的宏愿，她也向我坦然自认；更有甚者，她直截了当地告诉我：她把我看作上天遣来的老师——在这黑暗之中，唯有我能对她讲说光明的诸国——能把别的、更伟大族类的智慧教给她，助她成就宏图。
 
-至于阿尔玛，在这位志存高远的莱拉眼里，似乎全然不值一顾。她从不理睬阿尔玛，也从不起提她；她的来访，总在阿尔玛离去之后。
+至于阿尔玛，在这位志存高远的莱拉眼里，似乎全然不值一顾。她从不理睬阿尔玛，也从不提起她；她的来访，总在阿尔玛离去之后。
 
 ## XX The Dark Maiden Layelah / 二十、黑眸少女莱拉
 
@@ -4621,7 +4621,7 @@ The aurora light was shining with unusual brilliancy, and disclosed everything�
 I was too bewildered to say a word, and stood mute as before, looking first at her and then at Almah.
 
 ===Chinese===
-“阿特斯姆佐里·阿隆拉（Atæsmzori alonla）。”她面带甜甜的微笑说道，向我致了科塞金人平日的见面问候。
+「阿特斯姆佐里·阿隆拉（Atæsmzori alonla）。」她面带甜甜的微笑说道，向我致了科塞金人平日的见面问候。
 
 我心神恍惚，一句话也说不出，只像先前一样哑然立着，看看她，又看看阿尔玛。
 
@@ -4635,9 +4635,9 @@ The sight of Almah a prisoner once more, surrounded by the Kosekin, excited me t
 ===Chinese===
 眼见阿尔玛再度沦为囚徒，被科塞金人团团围住，我登时怒不可遏。我抓起步枪，举起来作势瞄准；阿尔玛明白这一举动的意思，朝我喊道：
 
-“放下你的塞佩特-拉姆，阿塔莫尔！你救不了我。科塞金人太多了。”
+「放下你的塞佩特-拉姆，阿塔莫尔！你救不了我。科塞金人太多了。」
 
-“塞佩特-拉姆！”莱拉道，“你说这话是什么意思？倘若你的塞佩特-拉姆当真有什么威力，也千万别动用它，阿塔莫尔，不然我只得吩咐随从们，把死亡的福分赐给阿尔玛了。”
+「塞佩特-拉姆！」莱拉道，「你说这话是什么意思？倘若你的塞佩特-拉姆当真有什么威力，也千万别动用它，阿塔莫尔，不然我只得吩咐随从们，把死亡的福分赐给阿尔玛了。」
 
 ===Original===
 At this my rifle was lowered: the whole truth flashed upon me, and I saw, too, the madness of resistance. I might kill one or two, but the rest would do as Layelah said, and I should speedily be disarmed. Well I knew how powerless were the thunders of my firearms to terrify these Kosekin; for the prospect of death would only rouse them to a mad enthusiasm, and they would all rush upon me as they would rush upon a *jantannin*﻿—to slay and be slain. The odds were too great. A crowd of Europeans could be held in check far more easily than these death-loving Kosekin. The whole truth was thus plain: we were prisoners, and were at their mercy.
@@ -4653,7 +4653,7 @@ Layelah showed no excitement or anger whatever. She looked and spoke in her usua
 “We knew,” said she, “that you would be in distress in this desolate place, and that you would not know where to go from Magones; and so we have come, full of the most eager desire to relieve your wants. We have brought with us food and drink, and are ready to do everything for you that you may desire. We have had great trouble in finding you, and have coursed over the shores for vast distances, and far over the interior, but our athalebs found you at last by their scent. And we rejoice to have found you in time, and that you are both so well, for we have been afraid that you had been suffering. Nay, Atam-or, do not thank us; thanks are distasteful to the Kosekin: these brave followers of mine will all be amply rewarded for this, for they will all be made paupers; but as for myself, I want no higher reward than the delightful thought that I have saved you from suffering.”
 
 ===Chinese===
-“我们早知道，”她说道，“你们在这荒凉地方必定困顿不堪，离开马戈内斯之后也不知道该往哪里去；所以我们便来了，怀着最热切的心愿，要解你们的匮乏。我们带来了吃的喝的，你们想要什么，我们都乐于照办。寻找你们着实费了事，沿海岸来回搜了不知多少路，内地的远处也搜遍了，最后还是我们的阿塔莱布循着气味把你们寻着了。能及时寻到你们，见你们二位安然无恙，我们都欢喜得很，先前还只怕你们受了苦呢。不必谢我，阿塔莫尔，千万别谢；谢意是科塞金人最不受用的东西：我这班勇敢的随从，这一趟人人都要得一份厚赏，个个都会被封为赤贫者；至于我自己，一想到我把你们从苦难里解救了出来，这份快意便是给我多高的赏格我也不换。”
+「我们早知道，」她说道，「你们在这荒凉地方必定困顿不堪，离开马戈内斯之后也不知道该往哪里去；所以我们便来了，怀着最热切的心愿，要解你们的匮乏。我们带来了吃的喝的，你们想要什么，我们都乐于照办。寻找你们着实费了事，沿海岸来回搜了不知多少路，内地的远处也搜遍了，最后还是我们的阿塔莱布循着气味把你们寻着了。能及时寻到你们，见你们二位安然无恙，我们都欢喜得很，先前还只怕你们受了苦呢。不必谢我，阿塔莫尔，千万别谢；谢意是科塞金人最不受用的东西：我这班勇敢的随从，这一趟人人都要得一份厚赏，个个都会被封为赤贫者；至于我自己，一想到我把你们从苦难里解救了出来，这份快意便是给我多高的赏格我也不换。」
 
 ===Original===
 The beautiful, smiling Layelah, who addressed me in this way with her sweet voice, was certainly not to be treated as an enemy. Against her a rifle could not be levelled; she would have looked at me with the same sweet smile, and that smile would have melted all my resolution. Nor could I even persist in my determination to remain. Remain! For what? For utter despair! And yet where else could we go?
@@ -4663,7 +4663,7 @@ The beautiful, smiling Layelah, who addressed me in this way with her sweet voic
 ===Chinese===
 这位美丽的、笑吟吟的莱拉，用这样甜蜜的声音对我说话，实在没法把她当作敌人看待。枪口是不能对准她的；她只会照样朝我甜甜一笑，而那一笑就会把我全部的决心都融化掉。我连留在此地的决心也坚持不下去了。留下！为什么留下？为了彻底的绝望么！可除此之外，我们还能到哪里去呢？
 
-“你并不知道奥林人的国度在哪里，”莱拉道，“阿塔莱布也不知道。就算你知道，你也驾驭不了它。你在它背上全然无能为力。驾驭阿塔莱布是一门难功夫，不经年深日久的苦练是学不会的。我先前担心的，正是阿塔莱布挣脱你们自己飞回去，撇下你们死在这里。你们若真想离开此地，它也只会把你们驮回阿米尔去。”
+「你并不知道奥林人的国度在哪里，」莱拉道，「阿塔莱布也不知道。就算你知道，你也驾驭不了它。你在它背上全然无能为力。驾驭阿塔莱布是一门难功夫，不经年深日久的苦练是学不会的。我先前担心的，正是阿塔莱布挣脱你们自己飞回去，撇下你们死在这里。你们若真想离开此地，它也只会把你们驮回阿米尔去。」
 
 ===Original===
 To this I said nothing﻿—partly because it was so true that I had no answer to make, and partly also out of deep mortification and dejection. My pride was wounded at being thus so easily baffled by a girl like Layelah, and all my grief was stirred by the sadness of Almah. In her eyes there seemed even now the look of one who sees death inevitable, and the glance she gave to me was like an eternal farewell.
@@ -4677,7 +4677,7 @@ Almah now spoke, addressing herself to Layelah.
 
 这时阿尔玛开口了，向着莱拉说道。
 
-“死，”她说，声音里有一种难以言传的悲怆，“在这里死，也强似回去死在你们中间。我们宁死在这里，也不回去。求求你，就让我们在此地领受死亡的福分吧。让我们做赤贫者、做流亡者，死在马戈内斯。”
+「死，」她说，声音里有一种难以言传的悲怆，「在这里死，也强似回去死在你们中间。我们宁死在这里，也不回去。求求你，就让我们在此地领受死亡的福分吧。让我们做赤贫者、做流亡者，死在马戈内斯。」
 
 ===Original===
 Layelah heard this, and stood for a moment in deep thought.
@@ -4687,7 +4687,7 @@ Layelah heard this, and stood for a moment in deep thought.
 ===Chinese===
 莱拉听了这话，伫立片刻，深深思索着。
 
-“除了外乡人，”她终于开口，“谁也不会讨这样的恩典。你难道不知道，你所求的正是科塞金人至高的荣典之一么？我算什么人，怎敢贸然应允这样的请求？凡是我力所能及的，你只管求，我都乐意应允。我已经安排定了，要把你同阿塔莫尔分开；这不用说，是一重极高的恩宠。我还可以答应把你手脚捆缚，比照那些更尊贵的阿西林（Asirin）的体例；你若愿意，还可以蒙上眼睛。我甚至可以许诺，回到阿米尔之后，把你囚在十足的黑暗里，只给一点苟延性命的口粮，一直养到献祭的日子；总而言之，但凡科塞金人知道的福分，只要在我权内，没有一样我不肯给你的。所以，亲爱的阿尔玛，”莱拉接着说道，“你满有欢喜的理由了；科塞金人知道的至高福分，你已样样齐备：与爱人分离、赤贫、匮乏、黑暗；末了还有那无可回避的死亡，永远悬在眼前，作你这命数加冕的荣光。”
+「除了外乡人，」她终于开口，「谁也不会讨这样的恩典。你难道不知道，你所求的正是科塞金人至高的荣典之一么？我算什么人，怎敢贸然应允这样的请求？凡是我力所能及的，你只管求，我都乐意应允。我已经安排定了，要把你同阿塔莫尔分开；这不用说，是一重极高的恩宠。我还可以答应把你手脚捆缚，比照那些更尊贵的阿西林（Asirin）的体例；你若愿意，还可以蒙上眼睛。我甚至可以许诺，回到阿米尔之后，把你囚在十足的黑暗里，只给一点苟延性命的口粮，一直养到献祭的日子；总而言之，但凡科塞金人知道的福分，只要在我权内，没有一样我不肯给你的。所以，亲爱的阿尔玛，」莱拉接着说道，「你满有欢喜的理由了；科塞金人知道的至高福分，你已样样齐备：与爱人分离、赤贫、匮乏、黑暗；末了还有那无可回避的死亡，永远悬在眼前，作你这命数加冕的荣光。」
 
 ===Original===
 These words seemed to the Kosekin the very excess of magnanimity, and involuntary murmurs of admiration escaped them; although it is just possible that they murmured at the greatness of the favor that was offered. But to me it sounded like fiendish mockery, and to Almah it sounded the same; for a groan escaped her, her fortitude gave way, she sank on her knees, buried her head in her hands, and wept.
@@ -4703,13 +4703,13 @@ At this Almah started up.
 ===Chinese===
 这些话在科塞金人听来，实在是宽宏大量的极致，不由得啧啧称羡；不过他们的啧啧之声，或许也正为着这份恩典太过浩大。可在我听来，这无异于魔鬼的嘲弄，在阿尔玛听来也是一样；只听她一声呜咽，强撑的坚毅溃散了，双膝跪倒，把头埋进手里，哭了。
 
-“阿尔玛！”我狂怒地喊道，“我们不回去——我们决不分开！我要把这些阿塔莱布统统杀死，大家一起死在这里。至少，你我是决不分开了。”
+「阿尔玛！」我狂怒地喊道，「我们不回去——我们决不分开！我要把这些阿塔莱布统统杀死，大家一起死在这里。至少，你我是决不分开了。」
 
 阿尔玛闻声跳了起来。
 
-“不，不，”她说，“不；我们回去吧。在这里，我们只有死路一条。”
+「不，不，」她说，「不；我们回去吧。在这里，我们只有死路一条。」
 
-“可是回到阿米尔，等着我们的也是死，而且是更可怕的死。”我说。
+「可是回到阿米尔，等着我们的也是死，而且是更可怕的死。」我说。
 
 ===Original===
 “If you kill the athalebs,” said Layelah, “I will give Almah the blessing of death.”
@@ -4721,13 +4721,13 @@ At this I recoiled in horror, and my resolution again gave way.
 “Do not!” cried Almah﻿—“do not! There is no hope. We are their prisoners, and our only hope is in submission.”
 
 ===Chinese===
-“你若杀死阿塔莱布，”莱拉道，“我就把死亡的福分赐给阿尔玛。”
+「你若杀死阿塔莱布，」莱拉道，「我就把死亡的福分赐给阿尔玛。」
 
 我吓得倒退一步，决心又动摇了。
 
-“你手里确有一种致人死命的神秘力量，”莱拉接着说，“就是阿尔玛所谓的你的塞佩特-拉姆；可别杀阿塔莱布，杀了于你并无好处。阿尔玛立时便会领受死亡的福分。我的随从们，这些高贵的科塞金人，正可欢欢喜喜得一场流放，死在马戈内斯。至于我自己，能同你单独留在这里，便是我至高的幸福了。同你在一起，我还可以活上几个甜美的约姆，然后同你一道死；所以动手吧——你若愿意，就把阿塔莱布杀掉。”
+「你手里确有一种致人死命的神秘力量，」莱拉接着说，「就是阿尔玛所谓的你的塞佩特-拉姆；可别杀阿塔莱布，杀了于你并无好处。阿尔玛立时便会领受死亡的福分。我的随从们，这些高贵的科塞金人，正可欢欢喜喜得一场流放，死在马戈内斯。至于我自己，能同你单独留在这里，便是我至高的幸福了。同你在一起，我还可以活上几个甜美的约姆，然后同你一道死；所以动手吧——你若愿意，就把阿塔莱布杀掉。」
 
-“别动手！”阿尔玛喊道，“别动手！没有指望了。我们已是他们的囚徒，唯一的指望就是顺从。”
+「别动手！」阿尔玛喊道，「别动手！没有指望了。我们已是他们的囚徒，唯一的指望就是顺从。」
 
 ===Original===
 Upon this all further thought of resistance left me, and I stood in silence, stolidly waiting for their action. As I looked around I noticed a movement near the *jantannin*, and saw several athalebs there, which were devouring its flesh. I now went over to Almah and spoke with her. We were both full of despair. It seemed as though we might never meet again. We were to be separated now; but who could say whether we should be permitted to see each other after leaving this place? We had but little to say. I held her in my arms, regardless of the presence of others; and these, seeing our emotion, at once moved away, with the usual delicacy of the Kosekin, and followed Layelah to the *jantannin* to see about the athalebs.
@@ -4763,15 +4763,15 @@ She acquiesced with a sweet smile, and taking the reins again, she sat around so
 ===Chinese===
 她带着甜甜的微笑默认了，重新接过缰绳，转过身来面对着我，说道：
 
-“你真机灵。想瞒你是瞒不住了，阿塔莫尔：我是故意要落后的。”
+「你真机灵。想瞒你是瞒不住了，阿塔莫尔：我是故意要落后的。」
 
-“为什么？”
+「为什么？」
 
-“为救你。”
+「为救你。」
 
-“救我？”
+「救我？」
 
-“是的。我能带你到奥林人的国度去。眼下正是逃出死路的时机。你若回去，必死无疑；可现在，你只要听我引导，我便能把你带到奥林人的国度。那里的人个个厌弃死亡，热爱生命，生活在光明之中。在那里你会遇到与你同族同类的人；在那里你可以去爱，可以得到幸福。”
+「是的。我能带你到奥林人的国度去。眼下正是逃出死路的时机。你若回去，必死无疑；可现在，你只要听我引导，我便能把你带到奥林人的国度。那里的人个个厌弃死亡，热爱生命，生活在光明之中。在那里你会遇到与你同族同类的人；在那里你可以去爱，可以得到幸福。」
 
 ===Original===
 “But what of Almah?” I asked.
@@ -4787,17 +4787,17 @@ Layelah sighed.
 “I can never, never, never,” said she, “get from you the least little bit of a kind word﻿—even after all that I have done for you, and when you know that I would lie down and let you trample me under your feet if it gave you any pleasure.”
 
 ===Chinese===
-“那阿尔玛怎么办？”我问。
+「那阿尔玛怎么办？」我问。
 
 莱拉作了一个楚楚动人的绝望手势。
 
-“你开口闭口总是阿尔玛，”她说，“阿尔玛于你算得了什么？她冷冰冰、闷沉沉、愁眉苦脸！她连话都不肯多说一句。随她去吧。”
+「你开口闭口总是阿尔玛，」她说，「阿尔玛于你算得了什么？她冷冰冰、闷沉沉、愁眉苦脸！她连话都不肯多说一句。随她去吧。」
 
-“绝不！”我说，“阿尔玛在我心里，比整个世界还贵重。”
+「绝不！」我说，「阿尔玛在我心里，比整个世界还贵重。」
 
 莱拉叹了口气。
 
-“我从你这里，永远、永远、永远，”她说，“得不到半句温存的话——哪怕我为你做了这一切，哪怕你明知道，只要能让你高兴，我情愿躺下来，让你从我身上踩过去。”
+「我从你这里，永远、永远、永远，」她说，「得不到半句温存的话——哪怕我为你做了这一切，哪怕你明知道，只要能让你高兴，我情愿躺下来，让你从我身上踩过去。」
 
 ===Original===
 “Oh, that is not the question at all,” said I. “You are asking me to leave Almah﻿—to be false to her﻿—and I cannot.”
@@ -4813,23 +4813,23 @@ At this Layelah laughed merrily.
 “What do you mean?”
 
 ===Chinese===
-“唉，问题根本不在这里，”我说，“你要我离开阿尔玛——要我对她负心——这我做不到。”
+「唉，问题根本不在这里，」我说，「你要我离开阿尔玛——要我对她负心——这我做不到。」
 
-“在科塞金人中间，”莱拉道，“情人们彼此相让，才是至高的幸福。”
+「在科塞金人中间，」莱拉道，「情人们彼此相让，才是至高的幸福。」
 
-“我不是科塞金人，”我说，“我不能让她走——不能让她独自回阿米尔去——独自赴死。她若是死，也必看见我在她身边，陪她一同去死。”
+「我不是科塞金人，」我说，「我不能让她走——不能让她独自回阿米尔去——独自赴死。她若是死，也必看见我在她身边，陪她一同去死。」
 
 听了这话，莱拉快活地笑起来。
 
-“难道说，”她道，“你真信这个？你不知道么，阿尔玛若是独自回去，她反倒死不成？”
+「难道说，」她道，「你真信这个？你不知道么，阿尔玛若是独自回去，她反倒死不成？」
 
-“你这话是什么意思？”
+「你这话是什么意思？」
 
 ===Original===
 “Why, she can only die when you are in her company. She has lived for years among us, and we have waited for someone to appear whom she might love, so that we might give them both the blessing of death. If that one should leave her, Almah could not receive the blessing. She would be compelled to live longer, until some other lover should appear. Now, by going with me to the land of the Orin, you will save Almah’s life﻿—and as for Almah, why, she will be happy﻿—and dear papa is quite willing to marry her. You must see, therefore, dear Atam-or, that my plan is the very best that can be thought of for all of us, and above all for Almah.”
 
 ===Chinese===
-“这还不明白么？她只有同你在一起，才死得成。她在我们中间住了这许多年，我们一直在等一个她能爱上的人出现，好把死亡的福分一并赐给你们两个。那人若是离了她，阿尔玛便领受不着这份福分了。她就不得不继续活下去，直等到另一个情人出现。所以，你随我到奥林人的国度去，便是救了阿尔玛的性命——至于阿尔玛么，她呀，她会快活的——亲爱的爸爸还满心乐意娶她呢。所以你总该看出来了，亲爱的阿塔莫尔，我这个打算，对我们大家、尤其是对阿尔玛，实在是再好不过的了。”
+「这还不明白么？她只有同你在一起，才死得成。她在我们中间住了这许多年，我们一直在等一个她能爱上的人出现，好把死亡的福分一并赐给你们两个。那人若是离了她，阿尔玛便领受不着这份福分了。她就不得不继续活下去，直等到另一个情人出现。所以，你随我到奥林人的国度去，便是救了阿尔玛的性命——至于阿尔玛么，她呀，她会快活的——亲爱的爸爸还满心乐意娶她呢。所以你总该看出来了，亲爱的阿塔莫尔，我这个打算，对我们大家、尤其是对阿尔玛，实在是再好不过的了。」
 
 ===Original===
 This, however, was intolerable; and I could not consent to desert Almah, even if by doing so I should save her life. My own nature revolted from it. Still it was not a thing which I could dismiss on the instant. The safety of Almah’s life, indeed, required consideration; but then the thought came of her wonder at my desertion. Would she not think me false? Would not the thought of my falsity be worse than death?
@@ -4849,17 +4849,17 @@ This, however, was intolerable; and I could not consent to desert Almah, even if
 ===Chinese===
 然而，这实在是忍无可忍；纵然抛下阿尔玛便能救她的性命，我也不能应允背弃她。我的天性对此深恶痛绝。但这又不是可以转念撇开的事。阿尔玛的性命安危，确实要掂量；可继而又想到，她见我弃她而去，会作何感想。她岂不会当我负心？念及我的负心，岂不比死还难受？
 
-“不行，”我说，“我不离开她——哪怕能救她的命也不离开。即便在我们那里，也有比死更可怕的事。阿尔玛宁可死在献祭刀下，也不愿抱着破碎的心苟延残喘。”
+「不行，」我说，「我不离开她——哪怕能救她的命也不离开。即便在我们那里，也有比死更可怕的事。阿尔玛宁可死在献祭刀下，也不愿抱着破碎的心苟延残喘。」
 
-“哦，不会的，”莱拉甜甜地说，“她见你安然脱险，只会欢喜。你不明白么？你们在一起，死亡便无可逃避；你们一旦分开，倒可以双双活命，各自幸福。”
+「哦，不会的，」莱拉甜甜地说，「她见你安然脱险，只会欢喜。你不明白么？你们在一起，死亡便无可逃避；你们一旦分开，倒可以双双活命，各自幸福。」
 
-“可她会当我死了，”我说，这时心头生出一个新的念头，“她会当我遭了什么不测。”
+「可她会当我死了，」我说，这时心头生出一个新的念头，「她会当我遭了什么不测。」
 
-“哦，不会的，”莱拉道，“她只会当你是随我跑掉了。”
+「哦，不会的，」莱拉道，「她只会当你是随我跑掉了。」
 
-“那可就更糟了。我宁可死，宁可她同我一道死，也不愿独自活着，让她当我是个负心人。”
+「那可就更糟了。我宁可死，宁可她同我一道死，也不愿独自活着，让她当我是个负心人。」
 
-“你呀，真是固执得不能再固执了。”莱拉甜甜地说。
+「你呀，真是固执得不能再固执了。」莱拉甜甜地说。
 
 ===Original===
 I made no reply. During this conversation I had been too intent upon Layelah’s words to notice the athalebs before me; but now as I looked up I saw that we had fallen far behind, and that Layelah had headed our athaleb in a new direction. Upon this I once more snatched the reins from her, and tried to return to our former course. This, however, I was utterly unable to do.
@@ -4873,7 +4873,7 @@ Layelah laughed.
 
 莱拉笑了。
 
-“你只好让我来掌管航向了，”她说，“你什么也做不成。这头阿塔莱布如今要笔直飞往奥林人的国度了。”
+「你只好让我来掌管航向了，」她说，「你什么也做不成。这头阿塔莱布如今要笔直飞往奥林人的国度了。」
 
 ===Original===
 Upon this I started up in wild excitement.
@@ -4891,13 +4891,13 @@ Upon this Layelah dropped the reins, stood up, and looked at me with a smile.
 ===Chinese===
 一听这话，我狂乱地跳起身来。
 
-“绝不，绝不，绝不！”我狂怒地喊道，“我不去；我要杀了这头阿塔莱布，一同葬身大海！”
+「绝不，绝不，绝不！」我狂怒地喊道，「我不去；我要杀了这头阿塔莱布，一同葬身大海！」
 
 说话间，我端起了步枪。
 
-“你要干什么？”莱拉喊道，声音里透着恐惧。
+「你要干什么？」莱拉喊道，声音里透着恐惧。
 
-“掉头回去，”我喊道，“不然我就杀了这头阿塔莱布！”
+「掉头回去，」我喊道，「不然我就杀了这头阿塔莱布！」
 
 莱拉闻言丢开缰绳，站起身来，含笑望着我。
 
@@ -4909,11 +4909,11 @@ Upon this Layelah dropped the reins, stood up, and looked at me with a smile.
 “Oh no,” said Layelah; “you cannot kill the athaleb. You are no more than an insect; your rod is a weak thing, and will break on his iron frame.”
 
 ===Chinese===
-“哎呀，阿塔莫尔，”她说，“你这要求多么为难人！我们已经朝奥林人的国度起飞了，如今教我怎么回头？”
+「哎呀，阿塔莫尔，」她说，「你这要求多么为难人！我们已经朝奥林人的国度起飞了，如今教我怎么回头？」
 
-“我们永远到不了什么奥林人的国度，”我喊道，“我们要葬身大海了！”
+「我们永远到不了什么奥林人的国度，」我喊道，「我们要葬身大海了！」
 
-“哦，不会的，”莱拉道，“你杀不了阿塔莱布。你不过是一只小虫子；你那根杖子软弱无力，砸在他铁打的骨架上，只会自己折断。”
+「哦，不会的，」莱拉道，「你杀不了阿塔莱布。你不过是一只小虫子；你那根杖子软弱无力，砸在他铁打的骨架上，只会自己折断。」
 
 ===Original===
 It was evident that Layelah had not the slightest idea of the powers of my rifle. There was no hesitation on my part. I took aim with the rifle. At that moment I was desperate. I thought of nothing but the swift flight of the athaleb, which was bearing me away forever from Almah. I could not endure that thought, and still less could I endure the thought that she should believe me false. It was therefore in a wild passion of rage and despair that I levelled my rifle, taking aim as well as I could at what seemed a vital part under the wing. The motion of the wing rendered this difficult, however, and I hesitated a moment, so as to make sure. All this time Layelah stood looking at me with a smile on her rosy lips and a merry twinkle in her eyes﻿—evidently regarding my words as empty threats and my act as a vain pretence, and utterly unprepared for what was to follow.
@@ -4939,7 +4939,7 @@ Suddenly I heard a cry behind me:
 
 忽然，我听见身后一声呼喊：
 
-“阿塔莫尔！啊，阿塔莫尔！”
+「阿塔莫尔！啊，阿塔莫尔！」
 
 ===Original===
 I looked around and saw Layelah. She was swimming in the water, and seemed exhausted. In the agitation of the past few moments I had lost sight of her, and had thought that she was drowned; but now the sight of her roused me from my stupor and brought me back to myself. She was swimming, yet her strokes were weak and her face was full of despair. In an instant I had flung off my coat, rolled up the rifle and pistol in its folds, and sprung into the water. A few strokes brought me to Layelah. A moment more and I should have been too late. I held her head out of water, told her not to struggle, and then struck out to go back. It would have been impossible for me to do this, encumbered with such a load, had I not fortunately perceived the floating wing of the athaleb close beside me. This I seized, and by means of it drew myself with Layelah alongside; after which I succeeded in putting her on the back of the animal, and soon followed myself.
@@ -4959,11 +4959,11 @@ Then tears came to her eyes, and I found tears coming to my own, so that I had t
 ===Chinese===
 步枪的恐怖把她吓破了胆，这场大祸又来得如此骤然，几乎要了她的命。她在水里挣扎了许久，呼喊我也无回应。这时她已气力全无，躺在我怀里瑟瑟发抖，呜呜咽咽。我温言宽慰她，拿外衣把她裹住，揉搓她的手脚，直到她渐渐缓过来。然后她低声哭了很久；哭劲过去了，她抬眼一笑，脸上写满了难以言宣的感激。
 
-“阿塔莫尔，”她说，“我从来不曾像其余科塞金人那样爱慕死亡；可是现在——可是现在——我觉得，同你一道死，会是甜蜜的。”
+「阿塔莫尔，」她说，「我从来不曾像其余科塞金人那样爱慕死亡；可是现在——可是现在——我觉得，同你一道死，会是甜蜜的。」
 
 说着她眼中涌出泪来，我发觉自己的眼眶也湿了，只得俯下身去，吻去莱拉的泪。我俯身之际，她双臂缠住我的脖颈，把我紧紧搂向她，轻轻叹了一口气。
 
-“啊，阿塔莫尔，同你一道死是甜蜜的！这下你可再不能怪我了——这一切是你自己亲手做下的，用着你那可怕的威力；你救了我的性命，正是要让我同你一道死。这么说，你并不恨我，是么，阿塔莫尔？只求你对一个可怜的小姑娘开一次口，说你并不恨她！”
+「啊，阿塔莫尔，同你一道死是甜蜜的！这下你可再不能怪我了——这一切是你自己亲手做下的，用着你那可怕的威力；你救了我的性命，正是要让我同你一道死。这么说，你并不恨我，是么，阿塔莫尔？只求你对一个可怜的小姑娘开一次口，说你并不恨她！」
 
 ===Original===
 All this was very pitiable. What man that had a heart in his breast could listen unmoved to words like these, or look without emotion upon one so beautiful, so gentle, and so tender? It was no longer Layelah in triumph with whom I had to do, but Layelah in distress: the light banter, the teasing, mocking smile, the kindling eye, the ready laugh﻿—all were gone. There was nothing now but mournful tenderness﻿—the timid appeal of one who dreaded a repulse, the glance of deep affection, the abandonment of love.
@@ -5009,7 +5009,7 @@ In an instant Layelah revived from her gloom. She looked around, clapped her lit
 
 莱拉霎时间便从愁云惨雾里活了过来。她四下张望，拍着一双小手，放声大笑，欢喜得手舞足蹈。
 
-“哦，阿塔莫尔，”她喊道，“看哪——看这些树，这青草，这些灌木！这是一片奇境。至于吃食，你尽可以用你的塞佩特-拉姆把它从天上召下来，不然我们在礁石上也寻得着。哦，阿塔莫尔！活着终究比死了好，我们可以在这里过活，可以快快活活的。这地方于我们，比奥林人的国度还要好，因为只有你我两个，你我便是彼此的一切。”
+「哦，阿塔莫尔，」她喊道，「看哪——看这些树，这青草，这些灌木！这是一片奇境。至于吃食，你尽可以用你的塞佩特-拉姆把它从天上召下来，不然我们在礁石上也寻得着。哦，阿塔莫尔！活着终究比死了好，我们可以在这里过活，可以快快活活的。这地方于我们，比奥林人的国度还要好，因为只有你我两个，你我便是彼此的一切。」
 
 ===Original===
 I could not help laughing, and I said:
@@ -5021,9 +5021,9 @@ I could not help laughing, and I said:
 ===Chinese===
 我不由得笑了，说道：
 
-“莱拉，这可不是科塞金人的言语。你该即刻到岛的那一头去，坐下来等死才是。”
+「莱拉，这可不是科塞金人的言语。你该即刻到岛的那一头去，坐下来等死才是。」
 
-“决不，”莱拉说，“你是我的，阿塔莫尔，我决不离开你。你若要我为你死，我甘愿舍了这条性命；可我不离开你。我爱你，阿塔莫尔；如今是生是死，全都一样，只要我有你。”
+「决不，」莱拉说，「你是我的，阿塔莫尔，我决不离开你。你若要我为你死，我甘愿舍了这条性命；可我不离开你。我爱你，阿塔莫尔；如今是生是死，全都一样，只要我有你。」
 
 ===Original===
 Our submersion in the sea and our long exposure afterward had chilled both of us, but Layelah felt it most. She was shivering in her wet clothes in spite of my coat which I insisted on her wearing, and I determined, if possible, to kindle a fire. Fortunately my powder was dry, for I had thrown off my flask with my coat before jumping into the sea, and thus I had the means of creating fire. I rubbed wet powder over my handkerchief, and then gathered some dried sticks and moss. After this I found some dead trees, the boughs of which were dry and brittle, and in the exercise I soon grew warm, and had the satisfaction of seeing a great heap of fagots accumulating. I fired my pistol into the handkerchief, which, being saturated with powder, caught the fire, and this I blew into a flame among the dried moss. A bright fire now sprang up and blazed high in the air; while I, in order to have an ample supply of fuel, continued to gather it for a long time. At length, as I came back, I saw Layelah lying on the sand in front of the fire, sound asleep. I was glad of this, for she was weary, and had seemed so weak and tremulous that I had felt anxious; so now I arranged my coat over her carefully, and then sat down for a time to think over this new turn which my fortune had taken.
@@ -5047,7 +5047,7 @@ With these words she clung sobbing to me. For my part I do not remember what I s
 ===Chinese===
 莱拉的一声喊叫把我惊醒。我一跃而起，见她立在那里仰望天空，激动已极。她一见我，便扑奔过来，泪如泉涌；我则满心诧异，只能呆呆望着上空。
 
-“哦！”莱拉喊道，“他们折回来了——他们找着我们了！我们就要离开这亲爱的、可爱的岛了。哦，阿塔莫尔，我这就要失去你了；因为你对你的可怜的莱拉，永远、永远、永远不会再有一丝一毫爱的念头了！”
+「哦！」莱拉喊道，「他们折回来了——他们找着我们了！我们就要离开这亲爱的、可爱的岛了。哦，阿塔莫尔，我这就要失去你了；因为你对你的可怜的莱拉，永远、永远、永远不会再有一丝一毫爱的念头了！」
 
 说着，她便偎在我身上呜呜咽咽哭个不住。至于我，已记不得当时说了些什么话去宽慰她，因为头顶的景象太过惊人，把我整个的心神都占了去。极光明亮，我望见天上有两个庞然巨物盘旋回转，像是要降落。我一眼便认出那是两头阿塔莱布；只是它们的脊背被巨大的翅膀遮蔽不见，我分辨不出它们是自行择地而降的游荡者，还是被骑者驱策至此——兴许正是那班与我们离散了的科塞金人。
 
@@ -5061,7 +5061,7 @@ There was no time for conversation or discussion. The athalebs drew swiftly near
 ===Chinese===
 至少这一点我记得。我对莱拉说，这几头阿塔莱布是野的，因为望见或嗅着我们这头受伤的，才寻到这里来；莱拉却摇了摇头，那神情凄然，大有深意。
 
-“哦，不，”她说，“是阿尔玛回来寻你了。是这火光引着他们来的。你若不生这火，他们永远、永远、永远也寻不着我们；可如今什么都完了。”
+「哦，不，」她说，「是阿尔玛回来寻你了。是这火光引着他们来的。你若不生这火，他们永远、永远、永远也寻不着我们；可如今什么都完了。」
 
 已没有工夫攀谈细论。那两头阿塔莱布盘着长长的圈子急遽下降，越降越近，末了在不远处宽阔的沙滩上落了地。这时我们看见它们背上有人，其中就有阿尔玛。我们急忙迎上前去，阿尔玛一头扑进我的怀抱，惹得莱拉怨愤已极——她就在我身旁，把这一切尽收眼底。她发出一声悲苦绝望的呼喊，匆匆走开了。
 
@@ -5093,15 +5093,15 @@ Dinner was now announced, and Oxenden laid the manuscript aside; whereupon they 
 ===Chinese===
 这时开饭的通报传来，奥克森登便把手稿搁在一旁；于是众人移步舱厅，把菜肴与手稿一并加以品评。
 
-“那么，”费瑟斯通说，“莫尔的故事看样子是渐近紧要关头了。梅利克，你如今作何感想？还当它是一部轰动小说么？”
+「那么，」费瑟斯通说，「莫尔的故事看样子是渐近紧要关头了。梅利克，你如今作何感想？还当它是一部轰动小说么？」
 
-“算是，也不尽然，”梅利克道，“不过，叫它讽刺传奇倒更切题些。”
+「算是，也不尽然，」梅利克道，「不过，叫它讽刺传奇倒更切题些。」
 
-“为何不是科学传奇呢？”
+「为何不是科学传奇呢？」
 
-“因为里头的科学少得可怜，不动声色的讽刺倒有的是。”
+「因为里头的科学少得可怜，不动声色的讽刺倒有的是。」
 
-“讽刺什么？”费瑟斯通问，“我反正是死活瞧不出来。”
+「讽刺什么？」费瑟斯通问，「我反正是死活瞧不出来。」
 
 ===Original===
 “Oh, well,” said Melick, “on things in general. The satire is directed against the restlessness of humanity; its impulses, feelings, hopes, and fears﻿—all that men do and feel and suffer. It mocks us by exhibiting a new race of men, animated by passions and impulses which are directly the opposite of ours, and yet no nearer happiness than we are. It shows us a world where our evil is made a good, and our good an evil; there all that we consider a blessing is had in abundance﻿—prolonged and perpetual sunlight, riches, power, fame﻿—and yet these things are despised, and the people, turning away from them, imagine that they can find happiness in poverty, darkness, death, and unrequited love. The writer thus mocks at all our dearest passions and strongest desires; and his general aim is to show that the mere search for happiness per se is a vulgar thing, and must always result in utter nothingness. The writer also teaches the great lesson that the happiness of man consists not in external surroundings, but in the internal feelings, and that heaven itself is not a place, but a state. It is the old lesson which Milton extorted from Satan:
@@ -5116,16 +5116,16 @@ Dinner was now announced, and Oxenden laid the manuscript aside; whereupon they 
  Can make a heaven of hell, a hell of heaven﻿—’ ”
 
 ===Chinese===
-“哦，好吧，”梅利克说，“讽刺的是世间万般事物。这讽刺直指人类的躁动不息——他们的冲动、情感、希望与恐惧，人们的一切作为、感受与苦难。它向我们展示一族新的人类，其激情冲动与我们的恰恰相反，却也不见得比我们更接近幸福，以此嘲弄我们。它让我们看到一个世界：在那里，我们的恶成了善，我们的善成了恶；凡我们奉为福祉的东西，那里都充盈丰足——绵长而永驻不逝的阳光，财富、权力、声名——然而这些东西尽遭鄙弃，那里的人背转过身去，自以为能在贫穷、黑暗、死亡与单相思之中觅得幸福。作者就这样把我们最珍贵的激情、最强烈的欲望嘲弄了个遍；他的总旨，是要表明单单追求幸福本身乃是一桩俗事，到头来必定落得一场空。作者还教给我们一个大教训：人的幸福不在于外在的境遇，而在于内心的感受；天堂本身也并非一个处所，而是一种心境。这正是当年弥尔顿从撒但口中逼出来的旧训：
+「哦，好吧，」梅利克说，「讽刺的是世间万般事物。这讽刺直指人类的躁动不息——他们的冲动、情感、希望与恐惧，人们的一切作为、感受与苦难。它向我们展示一族新的人类，其激情冲动与我们的恰恰相反，却也不见得比我们更接近幸福，以此嘲弄我们。它让我们看到一个世界：在那里，我们的恶成了善，我们的善成了恶；凡我们奉为福祉的东西，那里都充盈丰足——绵长而永驻不逝的阳光，财富、权力、声名——然而这些东西尽遭鄙弃，那里的人背转过身去，自以为能在贫穷、黑暗、死亡与单相思之中觅得幸福。作者就这样把我们最珍贵的激情、最强烈的欲望嘲弄了个遍；他的总旨，是要表明单单追求幸福本身乃是一桩俗事，到头来必定落得一场空。作者还教给我们一个大教训：人的幸福不在于外在的境遇，而在于内心的感受；天堂本身也并非一个处所，而是一种心境。这正是当年弥尔顿从撒但口中逼出来的旧训：
 
-> “‘我若依然故我，身在何处又有何妨——’”
+> 『我若依然故我，身在何处又有何妨——』」
 
-“又如：
+「又如：
 
-> “‘心灵自有其境地，全凭它自身
+> 『心灵自有其境地，全凭它自身
  
 
- 便能化地狱为天堂，化天堂为地狱——’”
+ 便能化地狱为天堂，化天堂为地狱——』」
 
 ===Original===
 “That’s good too,” cried Oxenden. “That reminds me of the German commentators who find in the *Agamemnon* of Aeschylus or the *Oedipus* of Sophocles or the *Hamlet* of Shakespeare motives and purposes of which the authors could never have dreamed, and give us a metaphysical, beer-and-tobacco, High-Dutch Clytemnestra or Antigone or Lady Macbeth. No, my boy, More was a simple sailor, and had no idea of satirizing anything.”
@@ -5139,15 +5139,15 @@ Dinner was now announced, and Oxenden laid the manuscript aside; whereupon they 
 “By no means,” said Oxenden; “I merely asserted that in one respect they were analogous. You forced on the allusion to the *Germania* by calling this ‘rot and rubbish’ a satirical romance.”
 
 ===Chinese===
-“这话说得倒也漂亮，”奥克森登嚷道，“这教我想起那些德国注释家来。他们在埃斯库罗斯的《阿伽门农》、索福克勒斯的《俄狄浦斯》或者莎士比亚的《哈姆雷特》里，挖掘出种种作者本人做梦也想不到的命意与宗旨，于是端给我们一个形而上学气、啤酒加烟草味的高地德语版的克吕泰涅斯特拉、安提戈涅或麦克白夫人。不，老兄，莫尔不过是个朴实的水手，压根没想到要讽刺什么。”
+「这话说得倒也漂亮，」奥克森登嚷道，「这教我想起那些德国注释家来。他们在埃斯库罗斯的《阿伽门农》、索福克勒斯的《俄狄浦斯》或者莎士比亚的《哈姆雷特》里，挖掘出种种作者本人做梦也想不到的命意与宗旨，于是端给我们一个形而上学气、啤酒加烟草味的高地德语版的克吕泰涅斯特拉、安提戈涅或麦克白夫人。不，老兄，莫尔不过是个朴实的水手，压根没想到要讽刺什么。」
 
-“那么，字里行间处处寻得见的那股绵延不断的言外之意与影射讥刺，你又作何解释？”
+「那么，字里行间处处寻得见的那股绵延不断的言外之意与影射讥刺，你又作何解释？」
 
-“我根本否认有那一类名堂，”奥克森登说，“这是一篇平铺直叙的纪事；只是这些事实本身，便给我们自己生活里的事实染上了一层新的色彩。它们与欧陆的风习背反得如此深切，以致我们只当它们是特意写来点明这种差异的。这就像塔西佗的《日耳曼尼亚志》，至今仍有许多批评家认定它是对罗马风俗的讽刺，而实则它不过是记叙日耳曼人的风气习俗罢了。”
+「我根本否认有那一类名堂，」奥克森登说，「这是一篇平铺直叙的纪事；只是这些事实本身，便给我们自己生活里的事实染上了一层新的色彩。它们与欧陆的风习背反得如此深切，以致我们只当它们是特意写来点明这种差异的。这就像塔西佗的《日耳曼尼亚志》，至今仍有许多批评家认定它是对罗马风俗的讽刺，而实则它不过是记叙日耳曼人的风气习俗罢了。」
 
-“我倒要希望，”梅利克嚷道，“你总不是存心拿这堆可怕的烂糟废话，去比塔西佗的《日耳曼尼亚志》吧？”
+「我倒要希望，」梅利克嚷道，「你总不是存心拿这堆可怕的烂糟废话，去比塔西佗的《日耳曼尼亚志》吧？」
 
-“绝无此意，”奥克森登道，“我只是断言两者在某一点上相似。是你先管这‘烂糟废话’叫讽刺传奇，才逼得我抬出《日耳曼尼亚志》来。”
+「绝无此意，」奥克森登道，「我只是断言两者在某一点上相似。是你先管这『烂糟废话』叫讽刺传奇，才逼得我抬出《日耳曼尼亚志》来。」
 
 ===Original===
 “Oh, well,” said Melick, “I only referred to the intention of the writer. His plan is one thing and his execution quite another. His plan is not bad, but he fails utterly in his execution. The style is detestable. If he had written in the style of a plain seaman, and told a simple unvarnished tale, it would have been all right. In order to carry out properly such a plan as this the writer should take Defoe as his model, or, still better, Dean Swift. *Gulliver’s Travels* and *Robinson Crusoe* show what can be done in this way, and form a standard by which all other attempts must be judged. But this writer is tawdry; he has the worst vices of the sensational school﻿—he shows everywhere marks of haste, gross carelessness, and universal feebleness. When he gets hold of a good fancy, he lacks the patience that is necessary in order to work it up in an effective way. He is a gross plagiarist, and over and over again violates in the most glaring manner all the ordinary proprieties of style. What can be more absurd, for instance, than the language which he puts into the mouth of Layelah? Not content with making her talk like a sentimental boarding-school, bread-and-butter English miss, he actually forgets himself so far as to put in her mouth a threadbare joke, which everyone has heard since childhood.”
@@ -5157,11 +5157,11 @@ Dinner was now announced, and Oxenden laid the manuscript aside; whereupon they 
 “Oh, that silly speech about the athaleb swallowing its victuals whole.”
 
 ===Chinese===
-“哦，好吧，”梅利克说，“我说的只是作者的用意。他的构思是一回事，落笔成文又是另一回事。构思不算坏，可一到笔头便一败涂地。文笔糟不可言。他若用朴实水手的笔调来写，讲一个不加雕饰的简单故事，那倒也罢了。要把这样一个构思做得妥帖，作者当以笛福为楷模，或者更上一层，以斯威夫特教长为楷模。《格列佛游记》与《鲁滨逊漂流记》昭示了这条路子所能抵达的境地，也立下了评判一切后来尝试的标尺。可是这一位俗艳得很，把轰动小说派的种种恶习集于一身——处处露出仓促的痕迹、粗疏的大意和通体的孱弱。他偶有一二妙想到手，又缺少把妙想经营见效所必需的耐心。他还是个恬不知耻的剽窃老手，一而再、再而三地以最刺眼的方式践踏一切行文的常法。譬如，还有比他塞进莱拉口中的言语更荒唐的么？先叫她满口多愁善感的寄宿学校腔、一副吃黄油面包长大的英国小妞儿做派犹嫌不足，居然忘形到往她嘴里塞了一个磨穿了嘴皮的旧笑话——人人自打童年便听熟了的那一个。”
+「哦，好吧，」梅利克说，「我说的只是作者的用意。他的构思是一回事，落笔成文又是另一回事。构思不算坏，可一到笔头便一败涂地。文笔糟不可言。他若用朴实水手的笔调来写，讲一个不加雕饰的简单故事，那倒也罢了。要把这样一个构思做得妥帖，作者当以笛福为楷模，或者更上一层，以斯威夫特教长为楷模。《格列佛游记》与《鲁滨逊漂流记》昭示了这条路子所能抵达的境地，也立下了评判一切后来尝试的标尺。可是这一位俗艳得很，把轰动小说派的种种恶习集于一身——处处露出仓促的痕迹、粗疏的大意和通体的孱弱。他偶有一二妙想到手，又缺少把妙想经营见效所必需的耐心。他还是个恬不知耻的剽窃老手，一而再、再而三地以最刺眼的方式践踏一切行文的常法。譬如，还有比他塞进莱拉口中的言语更荒唐的么？先叫她满口多愁善感的寄宿学校腔、一副吃黄油面包长大的英国小妞儿做派犹嫌不足，居然忘形到往她嘴里塞了一个磨穿了嘴皮的旧笑话——人人自打童年便听熟了的那一个。」
 
-“是哪一个？”
+「是哪一个？」
 
-“哦，就是阿塔莱布把吃食囫囵个吞下去的那句蠢话呗。”
+「哦，就是阿塔莱布把吃食囫囵个吞下去的那句蠢话呗。」
 
 ===Original===
 “What’s the matter with that?” asked Oxenden. “It’s merely a chance resemblance. In translating her words into English they fell by accident into that shape. No one but you would find fault with them. Would it have been better if he had translated her words into the scientific phraseology which the doctor made use of with regard to the Ichthyosaurus? He might have made it this way: ‘Does it bite?’ ‘No; it swallows its food without mastication.’ Would that have been better? Besides, it’s all very well to talk of imitating Defoe and Swift; but suppose he couldn’t do it?”
@@ -5177,15 +5177,15 @@ Dinner was now announced, and Oxenden laid the manuscript aside; whereupon they 
 At this each looked at the other; Melick elevated his eyebrows, and Oxenden shrugged his shoulders, but each seemed unable to find words to express his amazement at the other’s stupidity, and so they took refuge in silence.
 
 ===Chinese===
-“那有什么不妥？”奥克森登问，“不过是碰巧相像罢了。把她的原话译成英文的时候，无巧不巧落进了那个模子。除了你，谁也不会去挑这种错。难道他把她的译成医生谈论鱼龙时用的那套科学术语，就更好了？他大可以这么写：‘它咬人么？’‘不；它吞食食物，不加咀嚼。’那样就更好么？再说，侈谈模仿笛福与斯威夫特固然轻巧，可假使他学不来呢？”
+「那有什么不妥？」奥克森登问，「不过是碰巧相像罢了。把她的原话译成英文的时候，无巧不巧落进了那个模子。除了你，谁也不会去挑这种错。难道他把她的话译成医生谈论鱼龙时用的那套科学术语，就更好了？他大可以这么写：『它咬人么？』『不；它吞食食物，不加咀嚼。』那样就更好么？再说，侈谈模仿笛福与斯威夫特固然轻巧，可假使他学不来呢？」
 
-“那他就不该写这部书。”
+「那他就不该写这部书。」
 
-“那样的话，他父亲又怎能听闻他的这些奇遇呢？”
+「那样的话，他父亲又怎能听闻他的这些奇遇呢？」
 
-“他父亲！”梅利克失声喊道，“难道你是说，你至今仍把这一切当作千真万确的实录？”
+「他父亲！」梅利克失声喊道，「难道你是说，你至今仍把这一切当作千真万确的实录？」
 
-“难道你是说，”奥克森登反唇相讥，“你至今还对这部非同寻常的手稿的真伪心存半点怀疑么？”
+「难道你是说，」奥克森登反唇相讥，「你至今还对这部非同寻常的手稿的真伪心存半点怀疑么？」
 
 这一来两人面面相觑：梅利克扬起了眉毛，奥克森登耸了耸肩膀；可两人似乎都寻不出话来，表达各自对对方愚不可及的惊诧，于是只好躲进沉默里去。
 
@@ -5201,15 +5201,15 @@ At this each looked at the other; Melick elevated his eyebrows, and Oxenden shru
 “Nonsense,” said Featherstone; “let the doctor tell us about the athaleb.”
 
 ===Chinese===
-“医生，你对这阿塔莱布作何解？”费瑟斯通问。
+「医生，你对这阿塔莱布作何解？」费瑟斯通问。
 
-“阿塔莱布？”医生道，“嗐，这分明就是翼手龙（Pterodactyl）嘛。”
+「阿塔莱布？」医生道，「嗐，这分明就是翼手龙（Pterodactyl）嘛。」
 
-“顺便说一句，”奥克森登插言道，“请务必留意这个名字。它又给‘格林律’添了一条例证。希伯来语的原词是阿塔莱夫（ataleph），义为蝙蝠；科塞金语的词是阿塔莱布（athaleb）。你们看，希伯来语的清音字母，在这里由科塞金语的送气音字母来充任；而希伯来语的送气音字母，则由科塞金语的浊音字母来充任。”
+「顺便说一句，」奥克森登插言道，「请务必留意这个名字。它又给『格林律』添了一条例证。希伯来语的原词是阿塔莱夫（ataleph），义为蝙蝠；科塞金语的词是阿塔莱布（athaleb）。你们看，希伯来语的清音字母，在这里由科塞金语的送气音字母来充任；而希伯来语的送气音字母，则由科塞金语的浊音字母来充任。」
 
-“千真万确，”梅利克高声叹道，那口气深信不疑，“那么，奥克森登，现在何不给我们唱支歌？”
+「千真万确，」梅利克高声叹道，那口气深信不疑，「那么，奥克森登，现在何不给我们唱支歌？」
 
-“胡闹，”费瑟斯通道，“且让医生给我们讲讲阿塔莱布。”
+「胡闹，」费瑟斯通道，「且让医生给我们讲讲阿塔莱布。」
 
 ===Original===
 “Well,” resumed the doctor, “as I was saying, it must be undoubtedly the Pterodactyl. It is a most extraordinary animal, and is a species of flying lizard, although differing from the lizard in many respects. It has the head and neck of a bird, the trunk and tail of an ordinary mammal, the jaws and teeth of a reptile, and the wings of a bat. Owen describes one whose sweep of wings exceeded twenty feet, and many have been found of every gradation of size down to that of a bat. There is no reason why they should not be as large as More says; and I for my part do not suspect him of exaggeration. Some have supposed that a late, lingering individual may have suggested the idea of the fabulous dragon﻿—an idea which seems to be in the minds of nearly all the human race, for in the early records of many nations we find the destruction of dragons assigned to their gods and heroes. The figure of the Pterodactyl represents pretty closely that which is given to the dragons. It is not impossible that they may have existed into the period which we call prehistoric, and that monsters far larger than any which we have yet discovered may have lingered until the time when man began to increase upon the Earth, to spread over its surface, and to carve upon wood and stone representations of the most striking objects around him. When the living Pterodactyls had disappeared the memory of them was preserved; some new features were added, and the imagination went so far as to endow them with the power of belching forth smoke and flames. Thus the dragon idea pervaded the minds of men, and instead of a natural animal it became a fabulous one.
@@ -5219,11 +5219,11 @@ At this each looked at the other; Melick elevated his eyebrows, and Oxenden shru
 “Some think that they were covered with scales, but I am of the opinion that they had a horny hide, with a ridge of hair running down their backs﻿—in which opinion I am sustained by More’s account. The smaller kinds were undoubtedly insectivorous, but the larger ones must have been carnivorous, and probably fed largely on fish.”
 
 ===Chinese===
-“好吧，”医生接着讲下去，“方才我说到，它无疑必是翼手龙。这是一种极不寻常的动物，属会飞的蜥蜴一类，虽然在许多方面又与蜥蜴不同。它生着鸟的头颅与颈项，寻常兽类的躯干与尾巴，爬虫的颚与牙齿，还有蝙蝠的双翼。欧文描述过一只两翼展开逾二十英尺的；已经发现的标本大小俱全、等差相递，一路小到蝙蝠那么大。它们没有理由不能长得同莫尔说的那样大；至少我个人毫不疑心他夸张。有人推测，或许正是一只迟迟不肯绝灭、苟延残喘的零星个体，启发了传说巨龙的构想——这一构想似乎盘踞在几乎全体人类的心头，因为在许多民族的早期记载里，我们都见到屠龙之功被归在他们的神祇与英雄名下。翼手龙的形貌，与人们赋给巨龙的形貌颇为吻合。它们未必不可能一直存续到我们所谓的史前时期，而远比我们迄今所发现的任何一种更为巨大的怪物，也可能逗留到人类开始在地球上繁衍、散布到地表各处、并把周遭最触目的物象镌刻上木头与石头的时代。待到活的翼手龙绝迹之后，人们对它们的记忆仍得以保存；又添上若干新的特征，想象力索性走得更远，竟赋予它们喷吐烟焰的本领。于是巨龙的观念弥漫人心，一种自然的动物就此变成了传说的动物。”
+「好吧，」医生接着讲下去，「方才我说到，它无疑必是翼手龙。这是一种极不寻常的动物，属会飞的蜥蜴一类，虽然在许多方面又与蜥蜴不同。它生着鸟的头颅与颈项，寻常兽类的躯干与尾巴，爬虫的颚与牙齿，还有蝙蝠的双翼。欧文描述过一只两翼展开逾二十英尺的；已经发现的标本大小俱全、等差相递，一路小到蝙蝠那么大。它们没有理由不能长得同莫尔说的那样大；至少我个人毫不疑心他夸张。有人推测，或许正是一只迟迟不肯绝灭、苟延残喘的零星个体，启发了传说巨龙的构想——这一构想似乎盘踞在几乎全体人类的心头，因为在许多民族的早期记载里，我们都见到屠龙之功被归在他们的神祇与英雄名下。翼手龙的形貌，与人们赋给巨龙的形貌颇为吻合。它们未必不可能一直存续到我们所谓的史前时期，而远比我们迄今所发现的任何一种更为巨大的怪物，也可能逗留到人类开始在地球上繁衍、散布到地表各处、并把周遭最触目的物象镌刻上木头与石头的时代。待到活的翼手龙绝迹之后，人们对它们的记忆仍得以保存；又添上若干新的特征，想象力索性走得更远，竟赋予它们喷吐烟焰的本领。于是巨龙的观念弥漫人心，一种自然的动物就此变成了传说的动物。」
 
-“它们前肢的指头尺寸如常，末端生着弯钩般的爪，多半便是用来把自己悬吊在树上的。歇息时，它像鸟一样以两条后腿立地，把脖颈向后弯成弓形，好教那颗庞大的头颅不致坏了身体的均衡。足爪、小腿与大腿的大小形状表明，它们能够收拢双翼、稳稳地直立，并能以这副姿态像鸟一般四处走动——正与莫尔描写的情状一样。它们也能像鸟一般栖于树上，还能像蝙蝠与蜥蜴那样，沿着岩石与峭壁攀爬。”
+「它们前肢的指头尺寸如常，末端生着弯钩般的爪，多半便是用来把自己悬吊在树上的。歇息时，它像鸟一样以两条后腿立地，把脖颈向后弯成弓形，好教那颗庞大的头颅不致坏了身体的均衡。足爪、小腿与大腿的大小形状表明，它们能够收拢双翼、稳稳地直立，并能以这副姿态像鸟一般四处走动——正与莫尔描写的情状一样。它们也能像鸟一般栖于树上，还能像蝙蝠与蜥蜴那样，沿着岩石与峭壁攀爬。」
 
-“有人认为它们遍体覆鳞；我却以为它们长着角质的外皮，脊背上还贯着一条毛脊——在这一见解上，莫尔的记述正好给我作证。小型的种类无疑食虫，大型的则必属食肉，而且多半大量以鱼为食。”
+「有人认为它们遍体覆鳞；我却以为它们长着角质的外皮，脊背上还贯着一条毛脊——在这一见解上，莫尔的记述正好给我作证。小型的种类无疑食虫，大型的则必属食肉，而且多半大量以鱼为食。」
 
 ===Original===
 “Well, at any rate,” said Melick, gravely, “this athaleb solves the difficult question as to how the Troglodytes emigrated to the South Pole.”
@@ -5233,11 +5233,11 @@ At this each looked at the other; Melick elevated his eyebrows, and Oxenden shru
 “Why, they must have gone there on athalebs! Your friends the Pterodactyls probably lingered longest among the Troglodytes, who, seeing that they were rapidly dying out, concluded to depart to another and a better world. One beauty of this theory is that it cannot possibly be disproved; another is that it satisfies all the requirements of the case; a third is that it accounts for the disappearance of the Pterodactyls in our world, and their appearance at the South Pole; and there are forty or fifty other facts, all included in this theory, which I have not time just now to enumerate, but will try to do so after we have finished reading the manuscript. I will only add that the athaleb must be regarded as another link which binds the Kosekin to the Semitic race.”
 
 ===Chinese===
-“也好，无论如何，”梅利克一本正经地说，“这阿塔莱布总算解决了特罗格洛迪特人如何移居南极这道难题。”
+「也好，无论如何，」梅利克一本正经地说，「这阿塔莱布总算解决了特罗格洛迪特人如何移居南极这道难题。」
 
-“怎么讲？”医生问。
+「怎么讲？」医生问。
 
-“嗐，他们准是骑着阿塔莱布去的呗！你那些翼手龙朋友，多半就在特罗格洛迪特人中间存留得最久；后者眼见它们日渐凋零、眼看要死绝了，便拿定主意动身前往另一个更好的世界。这套理论有一桩妙处：它根本无从驳倒；第二桩妙处：它满足此案的一切要求；第三桩妙处：它既说通了翼手龙在我们这个世界的绝迹，又说通了它们在南极的现身；此外还有四五十条事实，尽收于此理论的涵盖之下，眼下我无暇一一列举，且等手稿读毕之后再设法补齐。我只想再添一句：这阿塔莱布，必须视为把科塞金人系于闪米特人种的又一条链环。”
+「嗐，他们准是骑着阿塔莱布去的呗！你那些翼手龙朋友，多半就在特罗格洛迪特人中间存留得最久；后者眼见它们日渐凋零、眼看要死绝了，便拿定主意动身前往另一个更好的世界。这套理论有一桩妙处：它根本无从驳倒；第二桩妙处：它满足此案的一切要求；第三桩妙处：它既说通了翼手龙在我们这个世界的绝迹，又说通了它们在南极的现身；此外还有四五十条事实，尽收于此理论的涵盖之下，眼下我无暇一一列举，且等手稿读毕之后再设法补齐。我只想再添一句：这阿塔莱布，必须视为把科塞金人系于闪米特人种的又一条链环。」
 
 ===Original===
 “Another link?” said Oxenden. “That I already have; and it is one that carries conviction with it.”
@@ -5251,15 +5251,15 @@ At this each looked at the other; Melick elevated his eyebrows, and Oxenden shru
 “I can’t see how you can make anything out of that,” said the doctor.
 
 ===Chinese===
-“又一条链环？”奥克森登说，“我手上早有一条了；而且那一条，是叫人不能不服的。”
+「又一条链环？」奥克森登说，「我手上早有一条了；而且那一条，是叫人不能不服的。」
 
-“亲爱的伙计，你的论证向来条条如此。”
+「亲爱的伙计，你的论证向来条条如此。」
 
-“是哪一条？”医生问。
+「是哪一条？」医生问。
 
-“科塞金字母，”奥克森登说。
+「科塞金字母，」奥克森登说。
 
-“我看不出你从那上头能弄出什么名堂来。”医生说。
+「我看不出你从那上头能弄出什么名堂来。」医生说。
 
 ===Original===
 “Very well, I can easily explain,” replied Oxenden. “In the first place we must take the old Hebrew alphabet. I will write down the letters in their order first.”
@@ -5275,17 +5275,17 @@ Saying this he hastily jotted down some letters on a piece of paper, and showed 
 “I should like to know how.”
 
 ===Chinese===
-“好说，不难解释，”奥克森登答道，“首先，我们得取古希伯来字母。我先把字母按着次序写下来。”
+「好说，不难解释，」奥克森登答道，「首先，我们得取古希伯来字母。我先把字母按着次序写下来。」
 
 说罢，他匆匆在一张纸上写下若干字母，递给医生看——写的是如下的东西：
 
-“这，”他说，“大体上便是古希伯来字母的次序。”
+「这，」他说，「大体上便是古希伯来字母的次序。」
 
-“可是，”医生说，“科塞金字母的次序与它全然不同啊。”
+「可是，」医生说，「科塞金字母的次序与它全然不同啊。」
 
-“恰恰是这一差异，恰恰可以证明两者之间的关联愈发确凿。”奥克森登说。
+「恰恰是这一差异，正可以证明两者之间的关联愈发确凿。」奥克森登说。
 
-“我倒要请教是如何证明的。”
+「我倒要请教是如何证明的。」
 
 ===Original===
 “The fact is,” said Oxenden, “these letters are represented differently in the two languages in exact accordance with Grimm’s Law.”
@@ -5295,17 +5295,17 @@ Saying this he hastily jotted down some letters on a piece of paper, and showed 
 “According to that law,” continued Oxenden, “the letters of the alphabet ought to change their order. Now let us leave out the vowels and linguals, and deal only with the mutes. First, we have in the Hebrew alphabet the medials *B*, *G*, and *D*. Very well; in the Kosekin we have standing first the thin letters, or ‘tenues,’ according to Grimm’s Law, namely, *P*, *K*, *T*. Next we have in the Hebrew the aspirates *F*, *Ch*, *Dh*. In the Kosekin alphabet we have corresponding to them the medials *B*, *G*, *D*. Next we have in the Hebrew the tenues, or thin letters *P*, *K*, *T*. In the Kosekin we have the corresponding aspirates *F*, *Ch*, *Th*. The vowels, liquids, and sibilants need not be regarded just here, for the proof from the mutes is sufficient to satisfy any reasonable man.”
 
 ===Chinese===
-“实情是，”奥克森登说，“这些字母在两种语言里的呈现各不相同，而其不同，恰恰严格遵照格林律。”
+「实情是，」奥克森登说，「这些字母在两种语言里的呈现各不相同，而其不同，恰恰严格遵照格林律。」
 
-“天哪！”费瑟斯通喊道，“又是格林律！”
+「天哪！」费瑟斯通喊道，「又是格林律！」
 
-“依照那条定律，”奥克森登接着说，“字母的次序本就该发生变换。现在，且撇开元音与舌音，单论塞音。首先，希伯来字母里有浊音字母 B、G、D。很好；在科塞金字母里，依照格林律，居首的恰是清音字母，即所谓‘tenues’，亦即 P、K、T。其次，希伯来语里有送气音字母 F、Ch、Dh；科塞金字母里与之对应的，是浊音字母 B、G、D。再次，希伯来语里有清音字母、即薄音字母 P、K、T；科塞金语里与之对应的，便是送气音 F、Ch、Th。元音、流音与咝音在此不必挂怀，因为单凭塞音得来的证明，已足以折服任何一个讲道理的人。”
+「依照那条定律，」奥克森登接着说，「字母的次序本就该发生变换。现在，且撇开元音与舌音，单论塞音。首先，希伯来字母里有浊音字母 B、G、D。很好；在科塞金字母里，依照格林律，居首的恰是清音字母，即所谓『tenues』，亦即 P、K、T。其次，希伯来语里有送气音字母 F、Ch、Dh；科塞金字母里与之对应的，是浊音字母 B、G、D。再次，希伯来语里有清音字母、即薄音字母 P、K、T；科塞金语里与之对应的，便是送气音 F、Ch、Th。元音、流音与咝音在此不必挂怀，因为单凭塞音得来的证明，已足以折服任何一个讲道理的人。」
 
 ===Original===
 “Well,” said Melick, “I for one am thoroughly satisfied, and don’t need another single word. The fact is, I never knew before the all-sufficient nature of Grimm’s Law. Why, it can unlock any mystery! When I get home I must buy one﻿—a tame one, if possible﻿—and keep him with me always. It is more useful to a literary man than to any other. It is said that with a knowledge of Grimm’s Law a man may wander through the world from Iceland to Ceylon, and converse pleasantly in all the Indo-European languages. More must have had Grimm’s Law stowed away somewhere about him; and that’s the reason why he escaped the icebergs, the volcanoes, the cannibals, the subterranean channel monster, and arrived at last safe and sound in the land of the Kosekin. What I want is Grimm’s Law﻿—a nice tidy one, well trained, in good working order, and kind in harness; and the moment I get one I intend to go to the land of the Kosekin myself.”
 
 ===Chinese===
-“好吧，”梅利克说，“我本人算是彻底心服了，再添半个字也不需要。实不相瞒，我从前来竟不知道格林律这万能的品性。嗐，天底下还有什么谜团它解不开！等回了家，我定要买上一条——最好买条驯熟的——永远随身带着。它于文人要比于任何其他人都更有用处。据说只要通晓格林律，一个人便可从冰岛一路游历到锡兰，用各种印欧语言与人谈笑风生。莫尔身上准在什么角落窝藏着一条格林律；所以他才逃过了冰山、火山、食人生番和地下海道里的巨怪，末了安然无恙地抵达科塞金人的国土。我所要的就是一条格林律——一条齐齐整整、干净利落的，调教纯熟，运转灵光，套上轭具也肯乖乖出力；一旦到手，我自己便要动身，到科塞金人的国土去。”
+「好吧，」梅利克说，「我本人算是彻底心服了，再添半个字也不需要。实不相瞒，我从前竟不知道格林律这万能的品性。嗐，天底下还有什么谜团它解不开！等回了家，我定要买上一条——最好买条驯熟的——永远随身带着。它于文人要比于任何其他人都更有用处。据说只要通晓格林律，一个人便可从冰岛一路游历到锡兰，用各种印欧语言与人谈笑风生。莫尔身上准在什么角落窝藏着一条格林律；所以他才逃过了冰山、火山、食人生番和地下海道里的巨怪，末了安然无恙地抵达科塞金人的国土。我所要的就是一条格林律——一条齐齐整整、干净利落的，调教纯熟，运转灵光，套上轭具也肯乖乖出力；一旦到手，我自己便要动身，到科塞金人的国土去。」
 
 ## XXVII Oxenden Preaches a Sermon / 二十七、奥克森登布道
 
@@ -5318,17 +5318,17 @@ Saying this he hastily jotted down some letters on a piece of paper, and showed 
 “The coral islands are called ‘atolls.’ They are nearly always circular, with a depression in the centre. They are originally made ring-shaped, but the action of the ocean serves to throw fragments of rock into the inner depression, which thus fills up; firm land appears; the rock crumbles into soil; the winds and birds and currents bring seeds here, and soon the new island is covered with verdure. These little creatures have played a part in the past quite as important as in the present. All Germany rests upon a bank of coral; and they seem to have been most active during the Oolitic Period.”
 
 ===Chinese===
-“马戈内斯，”医生说，“显然是一座火山岛；再联系四周其他的火山来看，足见南极地底的火该是何等活跃。依我看，科塞金人那许许多多的洞窟，原本多半是山中的裂隙，由大自然的剧变造成；而那些经人工开凿之处，想必尽是松软的火山岩，例如浮石，或者不如说凝灰岩，易于开凿，又能长久保持塑成的任何形状。至于马戈内斯，它简直是又一座冰岛：那里有同样荒蛮可憎的凄凉，同样不可通行的莽原，同样满目疮痍的景象，只是都被凶险而骇人的火山烈火映照得通明。”
+「马戈内斯，」医生说，「显然是一座火山岛；再联系四周其他的火山来看，足见南极地底的火该是何等活跃。依我看，科塞金人那许许多多的洞窟，原本多半是山中的裂隙，由大自然的剧变造成；而那些经人工开凿之处，想必尽是松软的火山岩，例如浮石，或者不如说凝灰岩，易于开凿，又能长久保持塑成的任何形状。至于马戈内斯，它简直是又一座冰岛：那里有同样荒蛮可憎的凄凉，同样不可通行的莽原，同样满目疮痍的景象，只是都被凶险而骇人的火山烈火映照得通明。」
 
-“可他们落脚的那座小岛又怎么说呢？”费瑟斯通问，“那座总归不是火山岛吧。”
+「可他们落脚的那座小岛又怎么说呢？」费瑟斯通问，「那座总归不是火山岛吧。」
 
-“不是，”医生说，“那想必是一座珊瑚岛。”
+「不是，」医生说，「那想必是一座珊瑚岛。」
 
-“对了，说起来，”费瑟斯通问，“这些珊瑚岛当真是小虫子们的造物吗？”
+「对了，说起来，」费瑟斯通问，「这些珊瑚岛当真是小虫子们的造物吗？」
 
-“嗯，把它们叫作虫子也未尝不可，”医生答道，“它们是身量极其细微的植虫（zoophyte），却以多得不可思议的数量弥补了形体的渺小。它们虽小，其成就却无穷无尽地超过鱼龙、蛇颈龙、翼手龙，以及昔日充塞大地的整个巨怪族类全部业绩的总和。辽阔的地带、整座整座的山峦，都是这些微末的生灵堆造起来的。它们已经营作了亿万斯年，如今仍在劳作不息。它们的工程主要在南太平洋诸海域进行。在马尔代夫群岛附近，它们堆起了一座体量堪与阿尔卑斯山相埒的庞大礁体。在新喀里多尼亚周围，它们筑起一道长四百英里的礁堤；沿澳大利亚东北海岸，又筑起另一道长一千英里的。在太平洋里，更有数不清的岛屿、礁脉与礁屿出自它们之手，绵延至极其辽远的地方。
+「嗯，把它们叫作虫子也未尝不可，」医生答道，「它们是身量极其细微的植虫（zoophyte），却以多得不可思议的数量弥补了形体的渺小。它们虽小，其成就却无穷无尽地超过鱼龙、蛇颈龙、翼手龙，以及昔日充塞大地的整个巨怪族类全部业绩的总和。辽阔的地带、整座整座的山峦，都是这些微末的生灵堆造起来的。它们已经营作了亿万斯年，如今仍在劳作不息。它们的工程主要在南太平洋诸海域进行。在马尔代夫群岛附近，它们堆起了一座体量堪与阿尔卑斯山相埒的庞大礁体。在新喀里多尼亚周围，它们筑起一道长四百英里的礁堤；沿澳大利亚东北海岸，又筑起另一道长一千英里的。在太平洋里，更有数不清的岛屿、礁脉与礁屿出自它们之手，绵延至极其辽远的地方。」
 
-“珊瑚岛称作‘环礁’（atoll）。它们几乎总呈圆形，中央洼陷一片。它们起初便生成环形，但海浪的作用把岩石碎块抛进中间的洼地里，洼地便渐渐填满；坚实的陆地出现了；岩石碎解为土壤；风、鸟与海流把种子带到此处，不久，新岛便披上一层青翠。这些小生灵在过去所扮演的角色，与今日同等重要。整个德意志都坐落在一片珊瑚礁盘之上；而它们最活跃的时代，似乎是在鲕状岩纪（Oolitic Period，即侏罗纪旧称）。
+「珊瑚岛称作『环礁』（atoll）。它们几乎总呈圆形，中央洼陷一片。它们起初便生成环形，但海浪的作用把岩石碎块抛进中间的洼地里，洼地便渐渐填满；坚实的陆地出现了；岩石碎解为土壤；风、鸟与海流把种子带到此处，不久，新岛便披上一层青翠。这些小生灵在过去所扮演的角色，与今日同等重要。整个德意志都坐落在一片珊瑚礁盘之上；而它们最活跃的时代，似乎是在鲕状岩纪（Oolitic Period，即侏罗纪旧称）。」
 
 ===Original===
 “How do the creatures act?” asked Featherstone.
@@ -5339,23 +5339,23 @@ A silence now followed, which was at last broken by Oxenden.
 “Yes, it’s easy to answer it from your point of view; yet from my point of view it is more difficult. I sometimes think that it may be the strong spirituality of the Semitic race, carried out under exceptionally favorable circumstances to the ultimate results; for the Semitic race more than all others thought little of this life, and turned their affections to the life that lives beyond this. The Kosekin may thus have had a spiritual development of their own, which ended in this.
 
 ===Chinese===
-“这些小生灵是怎么营作的？”费瑟斯通问。
+「这些小生灵是怎么营作的？」费瑟斯通问。
 
-“这没人知道。”医生答道。
+「这没人知道。」医生答道。
 
 随后是一阵沉默，末了还是奥克森登打破了它。
 
-“说到底，”他说，“这些自然的巨怪与奇观，在科塞金人的国度里实在是最不足观的部分。在我看来，那里的人民本身才是最耐人寻味的题目。他们从哪里得来那种奇特的、弥漫一切的尚死之情？它在他们心中之强烈，一如爱生之情在我们心中。”
+「说到底，」他说，「这些自然的巨怪与奇观，在科塞金人的国度里实在是最不足观的部分。在我看来，那里的人民本身才是最耐人寻味的题目。他们从哪里得来那种奇特的、弥漫一切的尚死之情？它在他们心中之强烈，一如爱生之情在我们心中。」
 
-“嗐，那还不是从手稿作者的想象里得来的。”梅利克插嘴道。
+「嗐，那还不是从手稿作者的想象里得来的。」梅利克插嘴道。
 
-“是呀，从你的立足点上作答，自然容易；从我的立足点上，可就难了。我有时想，那或许是闪米特种族强烈的灵性，在格外顺遂的境遇中推演到底的终极结果；因为闪米特种族比一切别的种族都更看轻今生，而把情爱转向今生之外的彼世。科塞金人也许正因如此，走过了一段他们自己的灵性发展，而以这般地步收场。”
+「是呀，从你的立足点上作答，自然容易；从我的立足点上，可就难了。我有时想，那或许是闪米特种族强烈的灵性，在格外顺遂的境遇中推演到底的终极结果；因为闪米特种族比一切别的种族都更看轻今生，而把情爱转向今生之外的彼世。科塞金人也许正因如此，走过了一段他们自己的灵性发展，而以这般地步收场。」
 
 ===Original===
 “Yet there may be another reason for it, and I sometimes think that the Kosekin may be nearer to the truth than we are. We have by nature a strong love of life﻿—it is our dominant feeling﻿—but yet there is in the minds of all men a deep underlying conviction of the vanity of life, and the worthlessness. In all ages and among all races the best, the purest, and the wisest have taught this truth﻿—that human life is not a blessing; that the evil predominates over the good; and that our best hope is to gain a spirit of acquiescence with its inevitable ills. All philosophy and all religions teach us this one solemn truth, that in this life the evil surpasses the good. It has always been so. Suffering has been the lot of all living things, from the giant of the primeval swamps down to the smallest zoophyte. It is far more so with man. Some favored classes in every age may furnish forth a few individuals who may perhaps lead lives of self-indulgence and luxury; but to the mass of mankind life has ever been, and must ever be, a prolonged scene of labor intermingled with suffering. The great Indian religions, whether Brahmanic or Buddhistic, teach as their cardinal doctrine that life is an evil. Buddhism is more pronounced in this, for it teaches more emphatically than even the Kosekin that the chief end of man is to get rid of the curse of life and gain the bliss of Nirvana, or annihilation. True, it does not take so practical a form as among the Kosekin, yet it is believed by one-third of the human race as the foundation of the religion in which they live and die. We need not go to the Kosekin, however, for such maxims as these. The intelligent Hindus, the Chinese, the Japanese, with many other nations, all cling firmly to this belief. Sakyamoum Gautama Buddha, the son and heir of a mighty monarch, penetrated with the conviction of the misery of life, left his throne, embraced a life of voluntary poverty, want, and misery, so that he might find his way to a better state﻿—the end before him being this, that he might ultimately escape from the curse of existence. He lived till old age, gained innumerable followers, and left to them as a solemn legacy the maxim that not to exist is better than to exist; that death is better than life. Since his day millions of his followers have upheld his principles and lived his life. Even among the joyous Greeks we find this feeling at times bursting forth it comes when we least expect it, and not even a Kosekin poet could express this view more forcibly than Sophocles in the *Oedipus at Colonus*:
 
 ===Chinese===
-“然而，其中或许另有缘故；我有时想，科塞金人没准儿比我们更接近真理。我们天生怀有强烈的爱生之情——那是我们占支配地位的情感——然而在所有人的心底，都深藏着一个信念：人生虚妄，一无可取。历代各族之中，最优秀、最纯粹、最睿智的人士，无不宣示这一真理——人世并非福祉；恶盖过了善；我们最好的指望，便是修得一颗甘顺之心，去承受人生无可回避的诸般苦难。一切哲学与一切宗教，都教给我们这同一个庄严的真理：在此生之中，恶逾于善。从来如此。受苦是一切生灵的定命，从太古泽国中的巨物，直到最小的植虫，概莫能外；于人更何止百倍。每个时代，若干得天独厚的阶级或可供养出寥寥几个耽于逸乐、穷奢极侈的个体；可对人类的大众而言，生活从来是、也永远将是一幅劳苦与磨难交织不尽的长卷。印度的大宗教，无论婆罗门教还是佛教，皆以‘人生是恶’为根本教义。佛教在这一点上走得更为决绝，因为它比科塞金人还斩钉截铁地教导说：人的至高目的，便是摆脱生之诅咒，证得涅槃——亦即寂灭——的至福。诚然，它并不取科塞金人那样切实的形式，却为人类的三分之一所信奉，奉为他们生死以之的宗教根基。其实，这样的箴言我们不必远求于科塞金人。聪慧的印度人、中国人、日本人，连同其他许多民族，都坚守此信。释迦牟尼·乔达摩佛陀，一位强盛君主的子嗣与储君，满怀人生悲苦的信念，抛却王位，甘愿以身践履自愿的贫困、匮乏与苦难，只为觅得一条通往更好境界的路——他眼前的归宿便是：终得脱离存在的诅咒。他活到高龄，收得无数信众，并给他们留下一份庄严的遗训：不生胜于生，死胜于生。自他之后，千百万信众恪守其道、践履其生。即便在欢愉的希腊人中间，这种情感也时而迸发而出——它总在我们最料想不到的时候到来；而论表达之力，纵是科塞金的诗人，也不能胜过《俄狄浦斯在科洛诺斯》中的索福克勒斯：”
+「然而，其中或许另有缘故；我有时想，科塞金人没准儿比我们更接近真理。我们天生怀有强烈的爱生之情——那是我们占支配地位的情感——然而在所有人的心底，都深藏着一个信念：人生虚妄，一无可取。历代各族之中，最优秀、最纯粹、最睿智的人士，无不宣示这一真理——人世并非福祉；恶盖过了善；我们最好的指望，便是修得一颗甘顺之心，去承受人生无可回避的诸般苦难。一切哲学与一切宗教，都教给我们这同一个庄严的真理：在此生之中，恶逾于善。从来如此。受苦是一切生灵的定命，从太古泽国中的巨物，直到最小的植虫，概莫能外；于人更何止百倍。每个时代，若干得天独厚的阶级或可供养出寥寥几个耽于逸乐、穷奢极侈的个体；可对人类的大众而言，生活从来是、也永远将是一幅劳苦与磨难交织不尽的长卷。印度的大宗教，无论婆罗门教还是佛教，皆以『人生是恶』为根本教义。佛教在这一点上走得更为决绝，因为它比科塞金人还斩钉截铁地教导说：人的至高目的，便是摆脱生之诅咒，证得涅槃——亦即寂灭——的至福。诚然，它并不取科塞金人那样切实的形式，却为人类的三分之一所信奉，奉为他们生死以之的宗教根基。其实，这样的箴言我们不必远求于科塞金人。聪慧的印度人、中国人、日本人，连同其他许多民族，都坚守此信。释迦牟尼·乔达摩佛陀，一位强盛君主的子嗣与储君，满怀人生悲苦的信念，抛却王位，甘愿以身践履自愿的贫困、匮乏与苦难，只为觅得一条通往更好境界的路——他眼前的归宿便是：终得脱离存在的诅咒。他活到高龄，收得无数信众，并给他们留下一份庄严的遗训：不生胜于生，死胜于生。自他之后，千百万信众恪守其道、践履其生。即便在欢愉的希腊人中间，这种情感也时而迸发而出——它总在我们最料想不到的时候到来；而论表达之力，纵是科塞金的诗人，也不能胜过《俄狄浦斯在科洛诺斯》中的索福克勒斯：」
 
 ===Original===
 > “ ‘Not to be born surpasses every lot;
@@ -5385,7 +5385,7 @@ A silence now followed, which was at last broken by Oxenden.
  Where all evils upon evils dwell together.’ ”
 
 ===Chinese===
-> “‘不曾出生，胜过一切的命数；
+> 「『不曾出生，胜过一切的命数；
  
 
  而既已出生，其次最好的命数，
@@ -5409,7 +5409,7 @@ A silence now followed, which was at last broken by Oxenden.
  老年，乏力、孤僻、无友，
  
 
- 万恶叠着万恶，都在那里聚居。’”
+ 万恶叠着万恶，都在那里聚居。』」
 
 ===Original===
 “I’ll give you the words of a later poet,” said Melick, “who takes a different view of the case. I think I’ll sing them, with your permission.”
@@ -5439,11 +5439,11 @@ Melick swallowed a glass of wine and then sang the following:
  But this Earth is the planet for you, love, and me.’
 
 ===Chinese===
-“我来给你引一位后世诗人的词句吧，”梅利克说，“他对这桩公案持的是另一种见解。诸位若肯俯允，我想把它们唱出来。”
+「我来给你引一位后世诗人的词句吧，」梅利克说，「他对这桩公案持的是另一种见解。诸位若肯俯允，我想把它们唱出来。」
 
 梅利克灌下一杯葡萄酒，随即唱道：
 
-> “‘任凭世人贬斥此生：自我踏上它的时辰起，
+> 「『任凭世人贬斥此生：自我踏上它的时辰起，
  
 
  我便发觉此生满是温情与至乐；
@@ -5464,7 +5464,7 @@ Melick swallowed a glass of wine and then sang the following:
  随他们去夸赞天上的那些星辰，
  
 
- 但这地球才是你、亲爱的、和我的行星。’”
+ 但这地球才是你、亲爱的、和我的行星。』」
 
 ===Original===
 “What a pity it is,” continued Melick, “that the writer of this manuscript had not the philological, theological, sociological, geological, palaeological, ontological, ornithological, and all the other logical attainments of yourself and the doctor! He could then have given us a complete view of the nature of the Kosekin, morally and physically; he could have treated of the geology of the soil, the ethnology of the people, and could have unfolded before us a full and comprehensive view of their philosophy and religion, and could have crammed his manuscript with statistics. I wonder why he didn’t do it even as it was. It must have been a strong temptation.”
@@ -5474,22 +5474,22 @@ Melick swallowed a glass of wine and then sang the following:
 “Why, he had only to step into the British Museum, and in a couple of hours he could have crammed up on all those points in science, philosophy, ethnology, and theology, about which you are so anxious to know.”
 
 ===Chinese===
-“真遗憾，”梅利克接着说，“这位手稿的作者竟不曾具备您和医生两位于语言学、神学、社会学、地质学、古生物学、本体论、鸟类学，以及其余一切种种‘学’上的造诣！否则他本可以就科塞金人的本性，从道德到体格，给我们一个完整的概观；他本可以论述那片土地的地质、那个民族的人种源流，本可以在我们面前铺陈出一幅全备而宏富的图景，展现他们的哲学与宗教，还可以往手稿里塞满统计数字。我不明白，即便在当时的情形之下，他怎么竟没有这么做。那必定是个不小的诱惑。”
+「真遗憾，」梅利克接着说，「这位手稿的作者竟不曾具备您和医生两位于语言学、神学、社会学、地质学、古生物学、本体论、鸟类学，以及其余一切种种『学』上的造诣！否则他本可以就科塞金人的本性，从道德到体格，给我们一个完整的概观；他本可以论述那片土地的地质、那个民族的人种源流，本可以在我们面前铺陈出一幅全备而宏富的图景，展现他们的哲学与宗教，还可以往手稿里塞满统计数字。我不明白，即便在当时的情形之下，他怎么竟没有这么做。那必定是个不小的诱惑。」
 
-“莫尔，”奥克森登语气深沉恳切地说，“是个心思单纯、略带感伤的水手，他写作不过是存着一念之望：盼他的故事有朝一日能落入他父亲的眼中。我自然也希望能读到关于科塞金人的科学、哲学与宗教的更精确的陈述；可是说到底，这类东西本就不能指望。”
+「莫尔，」奥克森登语气深沉恳切地说，「是个心思单纯、略带感伤的水手，他写作不过是存着一念之望：盼他的故事有朝一日能落入他父亲的眼中。我自然也希望能读到关于科塞金人的科学、哲学与宗教的更精确的陈述；可是说到底，这类东西本就不能指望。」
 
-“为什么不能？”梅利克说，“这对他容易得很。”
+「为什么不能？」梅利克说，「这对他容易得很。」
 
-“怎么讲？”奥克森登问。
+「怎么讲？」奥克森登问。
 
-“嗐，他只消迈进大英博物馆，花上几个钟头，就能把你急于知晓的科学、哲学、人种学、神学种种方面，统统突击个通透。”
+「嗐，他只消迈进大英博物馆，花上几个钟头，就能把你急于知晓的科学、哲学、人种学、神学种种方面，统统突击个通透。」
 
 ===Original===
 “Well,” said Featherstone, “suppose we continue our reading? I believe it is my turn now. I shan’t be able to hold out so long as you did, Oxenden, but I’ll do what I can.”
 Saying this, Featherstone took the manuscript and went on to read.
 
 ===Chinese===
-“好了，”费瑟斯通说，“我们接着往下读如何？我想现在该轮到我了。我撑不了你那么久，奥克森登，不过我尽力而为。”
+「好了，」费瑟斯通说，「我们接着往下读如何？我想现在该轮到我了。我撑不了你那么久，奥克森登，不过我尽力而为。」
 
 说着，费瑟斯通取过手稿，继续读了下去。
 
@@ -5511,11 +5511,11 @@ We were now left to our own conjectures.
 
 这一下，只剩我们自己去胡乱揣度了。
 
-“不知道他们会怎么处置我们？”我说。
+「不知道他们会怎么处置我们？」我说。
 
-“这无从料想。”阿尔玛说。
+「这无从料想。」阿尔玛说。
 
-“我猜，”我说，“他们总要想法子惩罚我们；可在科塞金人中间算是惩罚的，在我看来无宁是荣耀与犒赏。说不定他们会饶下我们的性命，因为在他们眼里，这该是想得到的最重的刑罚、最深的耻辱了。”
+「我猜，」我说，「他们总要想法子惩罚我们；可在科塞金人中间算是惩罚的，在我看来无宁是荣耀与犒赏。说不定他们会饶下我们的性命，因为在他们眼里，这该是想得到的最重的刑罚、最深的耻辱了。」
 
 ===Original===
 Almah sighed.
@@ -5531,9 +5531,9 @@ We learned that much gratification was felt by the council, and also expressed, 
 ===Chinese===
 阿尔玛叹了口气。
 
-“科塞金人在这上头行事，未必如人所想，”她说，“他们很可能唯恐我们再逃，索性议定即刻把我们献祭了。”
+「科塞金人在这上头行事，未必如人所想，」她说，「他们很可能唯恐我们再逃，索性议定即刻把我们献祭了。」
 
-到了下一个约姆（jom），大祭司来探访我。他告知我，赤贫者们开了一回国务会议，专门查究了我们新近的这场出走。他和莱拉都受了盘问，追我们去的那些科塞金人也都受了盘问；只是莱拉的证词，分量远比谁都重。
+到了下一个约姆，大祭司来探访我。他告知我，赤贫者们开了一回国务会议，专门查究了我们新近的这场出走。他和莱拉都受了盘问，追我们去的那些科塞金人也都受了盘问；只是莱拉的证词，分量远比谁都重。
 
 国务会议从莱拉的呈报里得出结论：我们逃往马戈内斯，专是为求取那至为蒙福的死；她则是为着国家的利益追踪我们；而她一到，我们又慨然舍了一己的私愿，当即随她折返。
 
@@ -5561,11 +5561,11 @@ I asked her why she had made such a report of us.
 ===Chinese===
 我问她，为什么把我们的事报成那般。
 
-“为讨他们的好感，”莱拉说，“他们若当真以为你因为贪恋生命而逃避死亡，就会鄙夷你到那个地步，只怕要闯出大祸来。”
+「为讨他们的好感，」莱拉说，「他们若当真以为你因为贪恋生命而逃避死亡，就会鄙夷你到那个地步，只怕要闯出大祸来。」
 
-“是啊，”我说，“可在科塞金人中间，你所称的祸事，多半恰恰是我求之不得的。我倒情愿受人鄙夷，被看作不配死亡、不配米斯塔·科塞克、不配这一类荣耀的人。”
+「是啊，」我说，「可在科塞金人中间，你所称的祸事，多半恰恰是我求之不得的。我倒情愿受人鄙夷，被看作不配死亡、不配米斯塔·科塞克、不配这一类荣耀的人。」
 
-“哦，是啊，”莱拉说，“可事情不会那样顺当；你要明白，赤贫者们爱死亡爱得太深切，巴不得把它赐给所有人；他们若知道你怕死，就会按捺不住，当即把死亡赐到你身上，好教你知道这是多么甘美的一件事。而我竭力要防的，恰恰就是这一条。”
+「哦，是啊，」莱拉说，「可事情不会那样顺当；你要明白，赤贫者们爱死亡爱得太深切，巴不得把它赐给所有人；他们若知道你怕死，就会按捺不住，当即把死亡赐到你身上，好教你知道这是多么甘美的一件事。而我竭力要防的，恰恰就是这一条。」
 
 ===Original===
 “Well,” said I, “and what is the result? Do you know what their decision is?”
@@ -5581,17 +5581,17 @@ Layelah hesitated.
 “I’m afraid it will not sound very pleasant to you,” said Layelah, “but at any rate your life is spared for the present. They have decided to give you what they call the greatest possible honors and distinctions.”
 
 ===Chinese===
-“那么，”我说，“结果怎样？你可知道他们的裁决么？”
+「那么，」我说，「结果怎样？你可知道他们的裁决么？」
 
-“知道。”莱拉说。
+「知道。」莱拉说。
 
-“是什么？”我急切地问。
+「是什么？」我急切地问。
 
 莱拉迟疑着。
 
-“到底是什么？”我又喊道，满心不耐。
+「到底是什么？」我又喊道，满心不耐。
 
-“我怕说出口来，你听着不会痛快，”莱拉说，“不过无论如何，眼下你的性命是保住了。他们决意要授给你他们所谓的至高无上的尊荣与殊恩。”
+「我怕说出口来，你听着不会痛快，」莱拉说，「不过无论如何，眼下你的性命是保住了。他们决意要授给你他们所谓的至高无上的尊荣与殊恩。」
 
 ===Original===
 Layelah paused, and looked at me earnestly. For my part these words sounded ominous, and were full of the darkest meaning.
@@ -5603,9 +5603,9 @@ Layelah paused, and looked at me earnestly. For my part these words sounded omin
 ===Chinese===
 莱拉停了停，恳切地望着我。在我这方面，这些话听来字字凶险，浸透了最黑暗的意味。
 
-“全都告诉我，”我说，“别叫我悬着心。”
+「全都告诉我，」我说，「别叫我悬着心。」
 
-“好吧，”莱拉说，“我怕你会觉得难以消受；可我必须告诉你。那么，我就尽量简括、尽量照着官样来讲。
+「好吧，」莱拉说，「我怕你会觉得难以消受；可我必须告诉你。那么，我就尽量简括、尽量照着官样来讲。」
 
 ===Original===
 “First, then, they have decreed the blessing of separation. You and Almah must now be parted, since this is regarded as the highest bliss of lovers.
@@ -5619,15 +5619,15 @@ Layelah paused, and looked at me earnestly. For my part these words sounded omin
 “Fifthly, you are to associate with the greatest of the paupers, the class that is the most honored and influential. You will be present at all their highest councils, and will have the privilege of perpetual intercourse with those reverend men. They will tell you of the joys of poverty, the happiness of darkness, and the bliss of death.”
 
 ===Chinese===
-“第一，他们颁下了分离的福分。你同阿尔玛从此必须分开，因为这在他们看来是情人们的至福。
+「第一，他们颁下了分离的福分。你同阿尔玛从此必须分开，因为这在他们看来是情人们的至福。」
 
-“第二，他们颁下了贫穷的福分。这一切奢华都要撤去，你在这一节上要擢升到与头等赤贫者平等的地位。
+「第二，他们颁下了贫穷的福分。这一切奢华都要撤去，你在这一节上要擢升到与头等赤贫者平等的地位。」
 
-“第三，你要领受黑暗的福分。你要从这道烦扰硌人的亮光里挪出去——亮光在此地被看作一种咒诅——从此生活在无光之中。
+「第三，你要领受黑暗的福分。你要从这道烦扰硌人的亮光里挪出去——亮光在此地被看作一种咒诅——从此生活在无光之中。」
 
-“第四，下一道敕令，是监禁的重赏。你要从自由的种种祸害里被解救出来，关进一处黑洞洞的窟穴，从那里既逃不脱，也休想同外面任何人通个消息。
+「第四，下一道敕令，是监禁的重赏。你要从自由的种种祸害里被解救出来，关进一处黑洞洞的窟穴，从那里既逃不脱，也休想同外面任何人通个消息。」
 
-“第五，你要同最尊贵的赤贫者们过从——那是最受尊崇、最有权势的一等人。他们最高的各项议事你都要列席，并且有幸同那些可敬的人永远周旋。他们会对你讲贫穷之乐、黑暗之福与死亡之至乐。”
+「第五，你要同最尊贵的赤贫者们过从——那是最受尊崇、最有权势的一等人。他们最高的各项议事你都要列席，并且有幸同那些可敬的人永远周旋。他们会对你讲贫穷之乐、黑暗之福与死亡之至乐。」
 
 ===Original===
 Layelah paused, and looked at me earnestly.
@@ -5641,9 +5641,9 @@ Layelah’s words sounded like the words of a mocking demon. Yet she did not wis
 ===Chinese===
 莱拉停了停，恳切地望着我。
 
-“还有么？”我喘着气问。
+「还有么？」我喘着气问。
 
-“没有了，”她说，“这还不够么？有几位本主张当即赐死，却被其余的人投票压倒了。这个你总不至于懊悔吧。”
+「没有了，」她说，「这还不够么？有几位本主张当即赐死，却被其余的人投票压倒了。这个你总不至于懊悔吧。」
 
 莱拉这些话，听来像是一个揶揄的恶魔所说的话。然而她并非有意折磨我；她不过用官样的言语宣示了我的判决，毫不设法缓及其可怕的分量。至于我，早已被绝望压倒。心里只剩一个念头——不是为我自己，而是为阿尔玛。
 
@@ -5655,9 +5655,9 @@ Layelah’s words sounded like the words of a mocking demon. Yet she did not wis
 At this a groan burst from me. Horror overwhelmed me. I threw myself down upon the floor and covered my face with my hands. All was lost! Our fate﻿—Almah’s fate﻿—was darkness, imprisonment, and death. Could anything be imagined that might mitigate such woes as these? Could anything be conceived of as more horrible? Yes; there remained something more, and this was announced by Layelah.
 
 ===Chinese===
-“那阿尔玛呢？”我喊道。
+「那阿尔玛呢？」我喊道。
 
-“阿尔玛，”莱拉说——“她的处分一模一样；你们两个同在这一纸判决之内。”
+「阿尔玛，」莱拉说——「她的处分一模一样；你们两个同在这一纸判决之内。」
 
 听了这话，我迸出一声呻吟。恐怖将我整个吞没。我扑倒在地，双手掩面。一切都完了！我们的命运——阿尔玛的命运——是黑暗、监禁与死亡。还能想出什么来纾解这样的苦难么？还能设想什么比这更可怕么？能的；还有更甚的在后头，而这正是莱拉接下来要宣布的。
 
@@ -5667,7 +5667,7 @@ At this a groan burst from me. Horror overwhelmed me. I threw myself down upon t
 To this I had nothing to say; I was stupefied with horror. To such words what answer could be made? At that moment I could think of nothing but this tremendous sentence﻿—this infliction of appalling woes under the miserable name of blessings! I could not think of Layelah; nor did I try to conjecture what her motives might be in thus coming to me as the messenger of evil. I could not find space amid my despair for speculations as to her own part in this, or stop to consider whether she was acting the part of a mere messenger, or was influenced by resentment or revenge. All this was far away from my thoughts; for all my mind was filled with the dread sentence of the Council of Paupers and the baleful prospect of the woes that awaited us.
 
 ===Chinese===
-“最后，”她说，“敕令已定：你不惟要领受死亡的福分，还要享有一项罕有的殊荣——跻身于那班蒙拣选、留待米斯塔·科塞克之用的少数人之中。这恩典此前从不曾颁给外人；那素来被看作外邦人受之有愧的过高尊荣；可是如今，赤贫者大议会施展了旷古未有的宽宏，把这一项作为末后的至善，追加进他们为你和阿尔玛颁定的种种尊荣与恩赏之中。”
+「最后，」她说，「敕令已定：你不惟要领受死亡的福分，还要享有一项罕有的殊荣——跻身于那班蒙拣选、留待米斯塔·科塞克之用的少数人之中。这恩典此前从不曾颁给外人；那素来被看作外邦人受之有愧的过高尊荣；可是如今，赤贫者大议会施展了旷古未有的宽宏，把这一项作为末后的至善，追加进他们为你和阿尔玛颁定的种种尊荣与恩赏之中。」
 
 对此我无话可说；我已被恐怖震得呆了。这样的话，还能拿什么作答？那一刻，我满心只有这道骇人的判决——这顶着福分这一凄惨名目施加的骇人祸殃！我顾不上想莱拉，也不去揣测她这样跑来充当报凶的信使，用意究竟何在。绝望之中，我已无余地推究她在里头的干系，也无心细辨她是纯然做一个传话的差役，还是出于怀恨与报复。这一切都远远离开我的心头；因为我全部的心神，都被赤贫者议会那可怕的判决，同那等候着我们的祸殃的不祥前景塞满了。
 
@@ -5715,9 +5715,9 @@ He assured me that he had all his life cultivated the loftiest feelings of love 
 ===Chinese===
 有一回，我忍不住问他，何不干脆自杀了事。
 
-“那，”他说，“是不容许的。自杀的诱惑，是人性能经验的最强烈的诱惑之一，可我们当然必须同它搏斗，因为它违犯一切法律。至大的福分不可以强取。它必须由自然或者他人赐下。亵渎死亡这蒙福奥秘的人，声名扫地。”
+「那，」他说，「是不容许的。自杀的诱惑，是人性能经验的最强烈的诱惑之一，可我们当然必须同它搏斗，因为它违犯一切法律。至大的福分不可以强取。它必须由自然或者他人赐下。亵渎死亡这蒙福奥秘的人，声名扫地。」
 
-他向我保证，他一生都在涵养对他人最崇高的仁爱之情。他最大的幸福在于为他人行善，尤其是杀死他们。死亡的福分既是万福之最，自然也是他最喜欢颁给旁人的一桩；他爱同类爱得越深，便越想把这份福分赐给他们。“你，”他说，“于我尤其亲爱；把死亡的福分赐给你，比赐给世上任何别人都更叫我情愿。我爱你，阿塔莫尔，此时此刻我就渴望杀死你。”
+他向我保证，他一生都在涵养对他人最崇高的仁爱之情。他最大的幸福在于为他人行善，尤其是杀死他们。死亡的福分既是万福之最，自然也是他最喜欢颁给旁人的一桩；他爱同类爱得越深，便越想把这份福分赐给他们。「你，」他说，「于我尤其亲爱；把死亡的福分赐给你，比赐给世上任何别人都更叫我情愿。我爱你，阿塔莫尔，此时此刻我就渴望杀死你。」
 
 ===Original===
 “You had better not try it,” said I, grimly.
@@ -5731,15 +5731,15 @@ He shook his head despondingly.
 “It is my pleasing and glorious office,” he replied, “to kill more than any other; for, you must know, I am the *Sar Tabakin*” (chief of the executioners).
 
 ===Chinese===
-“那你最好别试。”我狠声说。
+「那你最好别试。」我狠声说。
 
 他沮丧地摇了摇头。
 
-“哦，不，”他说，“那是犯法的。时辰不到，我千万动不得手。”
+「哦，不，」他说，「那是犯法的。时辰不到，我千万动不得手。」
 
-“你杀的人多么？”我问。
+「你杀的人多么？」我问。
 
-“我这桩差使，”他答道，“又可喜又光荣，杀的人比谁都多；因为，你必须知道，我就是萨尔·塔巴金（Sar Tabakin）”（刽子手之首）。
+「我这桩差使，」他答道，「又可喜又光荣，杀的人比谁都多；因为，你必须知道，我就是萨尔·塔巴金（Sar Tabakin）」（刽子手之首）。
 
 ===Original===
 The Chief Pauper’s love of death had grown to be an all-absorbing passion. He longed to give death to all. As with us there are certain philanthropists who have a mania for doing good, so here the pauper class had a mania for doing what they considered good in this way. The Chief Pauper was a sort of Kosekin Howard or Peabody, and was regarded by all with boundless reverence. To me, however, he was an object of never-ending hate, abhorrence, and loathing; and, added to this, was the thought that there might be here some equally hideous female﻿—someone like the nightmare hag of the outer sea﻿—a torment and a horror to Almah.
@@ -5768,11 +5768,11 @@ To this strange speech I had nothing to say.
 To this I had no answer ready; but by way of saying something, I offered to kill him on the spot.
 
 ===Chinese===
-“人心里想望的东西，我样样都有了，”首席赤贫者有一回对我说。“你看我，阿塔莫尔，瞧瞧我站在这里的这副样子：我有贫穷、腌臜、寒冷、无尽的黑暗，有杀人的特权，有近在眼前的死亡，还有米斯塔·科塞克的万无一失——这些我全有了，可是，阿塔莫尔，说到底，我并不快活。”
+「人心里想望的东西，我样样都有了，」首席赤贫者有一回对我说。「你看我，阿塔莫尔，瞧瞧我站在这里的这副样子：我有贫穷、腌臜、寒冷、无尽的黑暗，有杀人的特权，有近在眼前的死亡，还有米斯塔·科塞克的万无一失——这些我全有了，可是，阿塔莫尔，说到底，我并不快活。」
 
 对这番怪话，我无话可答。
 
-“是啊，”首席赤贫者接着说，语调郁郁若有所思，“二十个季度了，我在此地做科塞金人的首领。我的洞窟是全国最冷、最腌臜、最黑的。我的衣裳是最粗的破布。我同所有的亲友都分离了。我害过许多病。我受着最严密的拘禁。死亡、黑暗、贫穷、匮乏——世人最宝爱渴慕的一切——我都饱享到了餍足；可是，当我回首把一生的约姆逐一数过，要看看究竟有多少个约姆里我尝到过快活，我发现统统加起来，恰恰只有七个！唉，阿塔莫尔，人生之虚妄，这是何等的一则注脚啊！”
+「是啊，」首席赤贫者接着说，语调郁郁若有所思，「二十个季度了，我在此地做科塞金人的首领。我的洞窟是全国最冷、最腌臜、最黑的。我的衣裳是最粗的破布。我同所有的亲友都分离了。我害过许多病。我受着最严密的拘禁。死亡、黑暗、贫穷、匮乏——世人最宝爱渴慕的一切——我都饱享到了餍足；可是，当我回首把一生的约姆逐一数过，要看看究竟有多少个约姆里我尝到过快活，我发现统统加起来，恰恰只有七个！唉，阿塔莫尔，人生之虚妄，这是何等的一则注脚啊！」
 
 这话我一时也无从答起；但为了不至于哑口无言，我便提出，不妨当场就把他杀死。
 
@@ -5788,13 +5788,13 @@ The Chief Pauper stared at me in horror.
 I turned away in despair.
 
 ===Chinese===
-“不，不，阿塔莫尔，”他说，带着凄凉的微笑，“不要引诱我。由我独自去同诱惑搏斗，不要想法子叫我在职分上动摇。是啊，阿塔莫尔，你在我身上看见的，是野心之愚的一个凄凉的榜样；因为我从这高高的地位俯望下来时常常想，说到底，安分守着生来所处的卑微境地，倒也罢了；因为倘若把底细揭穿，只怕那班富贵华美之人——阿通们和美勒克们——中间，真正的快活也一样的多。”
+「不，不，阿塔莫尔，」他说，带着凄凉的微笑，「不要引诱我。由我独自去同诱惑搏斗，不要想法子叫我在职分上动摇。是啊，阿塔莫尔，你在我身上看见的，是野心之愚的一个凄凉的榜样；因为我从这高高的地位俯望下来时常常想，说到底，安分守着生来所处的卑微境地，倒也罢了；因为倘若把底细揭穿，只怕那班富贵华美之人——阿通们和美勒克们——中间，真正的快活也一样的多。」
 
 这一回，我趁首席赤贫者心肠较软，便恳切地苦苦哀求他救阿尔玛的性命，或者至少减轻她的苦难。唉！他偏偏不肯通融。这就像基督教世界里某个疯癫的囚徒，向某位心慈的典狱长苦苦哀告，求他把某个狱友处死，或者至少把他的监禁弄得更严些。
 
 首席赤贫者骇然瞪着我。
 
-“你真是个奇怪的人，阿塔莫尔，”他温和地说，“有时我觉得你疯了。我只能说，这样的请求，在我看来可怕得无以复加。对温良贤淑的阿尔玛施加这样的糟践与残忍，是伤天害理，万世不能；不，她如今享有的那些福分，我们一样也不容她缺少。”
+「你真是个奇怪的人，阿塔莫尔，」他温和地说，「有时我觉得你疯了。我只能说，这样的请求，在我看来可怕得无以复加。对温良贤淑的阿尔玛施加这样的糟践与残忍，是伤天害理，万世不能；不，她如今享有的那些福分，我们一样也不容她缺少。」
 
 我绝望地掉过身去。
 
@@ -5812,17 +5812,17 @@ At length one *jom* the Chief Pauper came to me with a smile and said,
 “Yes,” said he. “Almah has given notice to us. She has announced her intention of giving you up, and separating from you. With us the woman always gives the announcement in such cases. We have fixed the ceremony for the third *jom* from this, and I hope you will not think it too soon.”
 
 ===Chinese===
-末了，有一个约姆，首席赤贫者含着笑到我这里来，说道，
+末了，有一个约姆，首席赤贫者含着笑到我这里来，说道：
 
-“阿塔莫尔，在这大喜的日子里，请容我向你道贺。”
+「阿塔莫尔，在这大喜的日子里，请容我向你道贺。」
 
-“你这话是什么意思？”我问。
+「你这话是什么意思？」我问。
 
-“你的分离仪式就要举行了。”
+「你的分离仪式就要举行了。」
 
-“分离！”我重复了一遍。
+「分离！」我重复了一遍。
 
-“是啊，”他说，“阿尔玛已经知会了我们。她宣布有意舍掉你，同你分离。在我们这里，这类事总由女方出面宣告。仪式已定在即日起第三个约姆举行，望你不要嫌太仓促。”
+「是啊，」他说，「阿尔玛已经知会了我们。她宣布有意舍掉你，同你分离。在我们这里，这类事总由女方出面宣告。仪式已定在即日起第三个约姆举行，望你不要嫌太仓促。」
 
 ===Original===
 This strange intelligence moved me greatly. I did not like the idea of a ceremony of separation; but behind this there rose the prospect of seeing Almah, and I felt convinced that she had devised this as a mode of holding communication with me, or at least of seeing me again. The thought of Layelah was the only thing that interfered with this belief, for it might be her doings after all; yet the fact remained that I was to see Almah, and in this I rejoiced with exceeding great joy.
@@ -5848,15 +5848,15 @@ I pressed her closer in my arms.
 We were now interrupted.
 
 ===Chinese===
-“这件事是我做的，”阿尔玛低声说，“为的是见你，为的是救你。”
+「这件事是我做的，」阿尔玛低声说，「为的是见你，为的是救你。」
 
-“救我！”我重复道。
+「救我！」我重复道。
 
-“是啊，”她说，“我见到莱拉了。她告诉我，救你的机会唯有这一个，再无别路。我决意试上一试。一想到你在献祭上——为了对我的爱而赴死——我就受不住；因为为救你，我是甘愿赴死的，阿塔莫尔。”
+「是啊，」她说，「我见到莱拉了。她告诉我，救你的机会唯有这一个，再无别路。我决意试上一试。一想到你在献祭上——为了对我的爱而赴死——我就受不住；因为为救你，我是甘愿赴死的，阿塔莫尔。」
 
 我把她搂得更紧了些。
 
-“唉，阿尔玛，”我说，“为救你，我也是甘愿赴死的！这仪式若能救你，我便把它行完，无论等着我的命运是什么，我都领受。”
+「唉，阿尔玛，」我说，「为救你，我也是甘愿赴死的！这仪式若能救你，我便把它行完，无论等着我的命运是什么，我都领受。」
 
 这时我们被人打断了。
 
@@ -5882,7 +5882,7 @@ At length the chant ceased. The nightmare hag looked fixedly at us, and spoke th
 
 末了诵唱止息。梦魇老妪定定地望着我们，说出下面这些话：
 
-“你们最后一回的相拥，已经拥过了。从此你们的爱情里再没有哀伤。如今你们可以快活了——永远地离散，并且确知永恒分离的至福。黑暗既胜于光明，死亡既胜于生命，愿你们也由此悟得：分离胜于结合。”
+「你们最后一回的相拥，已经拥过了。从此你们的爱情里再没有哀伤。如今你们可以快活了——永远地离散，并且确知永恒分离的至福。黑暗既胜于光明，死亡既胜于生命，愿你们也由此悟得：分离胜于结合。」
 
 ===Original===
 She now gave a blow with her club at the lamp, which broke it to atoms and extinguished the flame. She continued:
@@ -5896,11 +5896,11 @@ I was right. The ceremony was over. We had to part, and we parted with tears of 
 ===Chinese===
 说着她抡起棍棒朝灯打去，把灯击得粉碎，火焰应声而灭。她接着说道：
 
-“凶险的光既被蒙福的黑暗接替，愿你们也见结合之光随之熄灭，没入分离的蒙福黑暗。”
+「凶险的光既被蒙福的黑暗接替，愿你们也见结合之光随之熄灭，没入分离的蒙福黑暗。」
 
 于是，在深深的黑暗中，我们相拥而立；四周，从老妪们那可怕的一圈里，又起了另一支诵唱，同前一支一样粗厉乖刺；可是它同前一支一样，至少还能教我们多厮守片刻。为此，它听来竟比最甜美的音乐还甜美；也因此，当那可憎的聒噪终于停歇时，我心头一阵剧痛，因为我知道，如今我必须永远舍掉阿尔玛了。
 
-我所料不差。仪式完了。我们必须分手，我们便含着绝望的泪分了手。我被人带走，走时听得见阿尔玛的呜咽。我挣脱出来，想回去再拥她一抱；可是黑暗里寻她不见，只听见她的呜咽已在更远处，可见她也在被人带走了。我在身后呼喊她，
+我所料不差。仪式完了。我们必须分手，我们便含着绝望的泪分了手。我被人带走，走时听得见阿尔玛的呜咽。我挣脱出来，想回去再拥她一抱；可是黑暗里寻她不见，只听见她的呜咽已在更远处，可见她也在被人带走了。我在身后呼喊她：
 
 ===Original===
 “Farewell, Almah!”
@@ -5912,11 +5912,11 @@ Her reply came back broken with sobs.
 I was once more led away, and again traversed the dark passages, and again came back to my den, which now seemed dark with the blackness of despair.
 
 ===Chinese===
-“别了，阿尔玛！”
+「别了，阿尔玛！」
 
 她回答的声音传来，泣不成声。
 
-“永别了，阿塔莫尔！”
+「永别了，阿塔莫尔！」
 
 我再度被带走，重新穿过那些黑暗的通道，回到我的巢穴；此刻它似乎黑得同绝望一个颜色了。
 
@@ -5932,7 +5932,7 @@ On the following *jom* I determined to ask the Chief Pauper himself directly; an
 
 到了下一个约姆，我决计直接去问首席赤贫者本人；于是略作了几句引子之后，我便开门见山地问道：
 
-“我们的分离仪式，会不会对我们的献祭有什么影响？”
+「我们的分离仪式，会不会对我们的献祭有什么影响？」
 
 ===Original===
 “What?” he asked, with a puzzled expression.
@@ -5946,15 +5946,15 @@ Upon this I once more repeated it.
 “How can that be?” said he at length; “how can the ceremony of separation have any effect upon your sacrifice? The ceremony of separation stands by itself as the sign and symbol of an additional blessing. This new happiness of separation is a great favor, and will make you the object of new envy and admiration; for few have been so fortunate as you in all the history of the Kosekin. But you are the favorite of the Kosekin now, and there is nothing that they will not do for you.”
 
 ===Chinese===
-“什么？”他问，一脸茫然。
+「什么？」他问，一脸茫然。
 
 我把问题重复了一遍。
 
-“我不明白。”他说，仍是满脸茫然。
+「我不明白。」他说，仍是满脸茫然。
 
 于是我又重复了一遍。
 
-“那怎么可能呢？”他终于说道；“分离仪式怎么能对你们的献祭有什么影响？分离仪式自成一事，是一项额外福分的表记与象征。这份分离的新幸福是莫大的恩宠，将使你成为新的艳羡与钦仰之的；因为在科塞金人的全部历史上，像你这般有福的寥寥无几。如今你是科塞金人的宠儿，只要是他们力所能及的，没有一样不肯为你做。”
+「那怎么可能呢？」他终于说道；「分离仪式怎么能对你们的献祭有什么影响？分离仪式自成一事，是一项额外福分的表记与象征。这份分离的新幸福是莫大的恩宠，将使你成为新的艳羡与钦仰之的；因为在科塞金人的全部历史上，像你这般有福的寥寥无几。如今你是科塞金人的宠儿，只要是他们力所能及的，没有一样不肯为你做。」
 
 ===Original===
 “But we were separate before,” said I, indignantly.
@@ -5966,11 +5966,11 @@ Upon this I once more repeated it.
 At this question the Chief Pauper looked at me with one of those hungry glances of his, which showed how he thirsted for my blood, and he smiled the smile of an evil fiend.
 
 ===Chinese===
-“可是我们本来就分开着呀。”我愤然说。
+「可是我们本来就分开着呀。」我愤然说。
 
-“那是实情，”他说，“就事实而言是如此；可这仪式使你们的分离成为合法之事，赋予它法律与宗教的庄严认可。在科塞金人中间，非到分离仪式公开行过，一个人不得算是已分离的人。”
+「那是实情，」他说，「就事实而言是如此；可这仪式使你们的分离成为合法之事，赋予它法律与宗教的庄严认可。在科塞金人中间，非到分离仪式公开行过，一个人不得算是已分离的人。」
 
-“我原以为，”我说，“我们是因为是情人，才被拣选同受献祭的；如今你们既不再把我们看作情人了，为什么还要献祭我们？”
+「我原以为，」我说，「我们是因为是情人，才被拣选同受献祭的；如今你们既不再把我们看作情人了，为什么还要献祭我们？」
 
 听了这一问，首席赤贫者拿他那饿狼般的一眼望着我——那一眼流露出他如何渴着我的血——并且咧开嘴，笑出一个邪恶魔鬼的笑。
 
@@ -5988,15 +5988,15 @@ At this question the Chief Pauper looked at me with one of those hungry glances 
 At this I groaned aloud and turned away in despair.
 
 ===Chinese===
-“我们为什么献祭你们，阿塔莫尔？”他答道，“嗨，因为我们敬重你们两位，深爱你们两位，爱得急切，恨不得把至大的福分赐给你们，只要我们力所能及，没有一样舍不得给的。”
+「我们为什么献祭你们，阿塔莫尔？」他答道，「嗨，因为我们敬重你们两位，深爱你们两位，爱得急切，恨不得把至大的福分赐给你们，只要我们力所能及，没有一样舍不得给的。」
 
-“你是说，我们两个都要献祭？”我倒抽一口气。
+「你是说，我们两个都要献祭？」我倒抽一口气。
 
-“当然。”
+「当然。」
 
-“什么！阿尔玛也是？”
+「什么！阿尔玛也是？」
 
-“自然是。这样亲爱的一个孩子，我们何忍那样狠心，剥夺她这么大的恩惠呢？”
+「自然是。这样亲爱的一个孩子，我们何忍那样狠心，剥夺她这么大的恩惠呢？」
 
 听得这话，我不禁出声呻吟，绝望地掉过身去。
 
@@ -6063,13 +6063,13 @@ He repeated the gesture and said, “Lie down here.”
 ===Chinese===
 我伫立不动。
 
-他又比了一遍手势，说道：“躺到这里来。”
+他又比了一遍手势，说道：「躺到这里来。」
 
-“我不躺。”我说。
+「我不躺。」我说。
 
-“可正是在这块石头上，”他说，“你将领受死亡的福分。”
+「可正是在这块石头上，」他说，「你将领受死亡的福分。」
 
-“先杀了我！”我声色俱厉地说，端起了步枪。
+「先杀了我！」我声色俱厉地说，端起了步枪。
 
 ===Original===
 The Chief Pauper was puzzled at this. The others looked on quietly, thinking it probably a debate about some punctilio. Suddenly he seemed struck with an idea.
@@ -6082,7 +6082,7 @@ At this the chief of them﻿—namely, the nightmare hag﻿—led Almah to the n
 ===Chinese===
 首席赤贫者对此大惑不解。其余的人静观不动，只道这多半是在争执什么礼数细节。
 
-“是了，是了，”他说，“先来女的。这样更好。”
+「是了，是了，」他说，「先来女的。这样更好。」
 
 说着他便向阿尔玛走去，对那些老妪吩咐了几句。
 
@@ -6099,7 +6099,7 @@ All this was the work of but a few moments. And now as I stood there holding Alm
 
 枪响之后，先是片刻深沉的寂静，随后五十万民众爆发出一阵狂乱而骤起的呼号——那整片人海从千万张口中迸出辨不清字句的咆哮，积聚起来，汇成一声浩大的霹雳，訇然震发，沿着一层层梯台街滚出回声，又远远滚荡开去，余音不绝。那像大瀑布的怒吼，像众水的轰鸣；那一大群人的声浪令我一时畏缩。畏缩间我朝下一望，目睹了一幅同那震慑我的声浪同样可怖的景象。在那数不清的人海之中，没有一个人不在动；所有人都朝金字塔挤来，仿佛朝着一个共同的中心。四面八方都是仰起的面孔汇成的茫茫人海，一直铺到目力尽头。人人都在剧烈的骚动里，仿佛全被同一个冲动附了体，这冲动驱赶他们向我涌来。眼见这幅光景，我只想到一件事：我便是他们怒火所集的目标，他们正怀着同一种狂怒向我扑来，要为梦魇老妪的被杀，向我、也向阿尔玛复仇泄恨。
 
-这一切都不过是一瞬之间的事。此时我抱着阿尔玛立在那里——惊骇、绝望，却又决绝而镇定——又察觉到一重更为迫近的危险。步枪一响，坛顶上的人全都扑倒，脸贴了地，我正是从他们身上冲过去，到了阿尔玛身边。可这时他们渐渐爬起来了，老妪们抬起那具尸首，赤贫者们围拢过来，喊着“穆特！穆特！”（Mut！mut！——死了！死了！），连声惊叹。随后他们一齐把那双双污浊昏花的眼睛转向我，呆立在那里，仿佛惊得僵住了。终于，人群中猛冲出一个非要挨近我不可的人。正是首席赤贫者。他手里仍握着那柄修长的献祭之刀。他一言不发，径直朝我扑来；他来势之中，我看见他眼里的杀机。我没有等他，端起步枪，把第二筒的弹药整个轰在他脸上。他倒下去，成了一堆血肉狼藉、焦黑的东西，死了。
+这一切都不过是一瞬之间的事。此时我抱着阿尔玛立在那里——惊骇、绝望，却又决绝而镇定——又察觉到一重更为迫近的危险。步枪一响，坛顶上的人全都扑倒，脸贴了地，我正是从他们身上冲过去，到了阿尔玛身边。可这时他们渐渐爬起来了，老妪们抬起那具尸首，赤贫者们围拢过来，喊着「穆特！穆特！」（Mut！mut！——死了！死了！），连声惊叹。随后他们一齐把那双双污浊昏花的眼睛转向我，呆立在那里，仿佛惊得僵住了。终于，人群中猛冲出一个非要挨近我不可的人。正是首席赤贫者。他手里仍握着那柄修长的献祭之刀。他一言不发，径直朝我扑来；他来势之中，我看见他眼里的杀机。我没有等他，端起步枪，把第二筒的弹药整个轰在他脸上。他倒下去，成了一堆血肉狼藉、焦黑的东西，死了。
 ===Original===
 As the second report thundered out it drowned all other sounds, and was again followed by an awful silence. I looked around. Those on the pyramid﻿—paupers and hags﻿—had again flung themselves on their faces. On the square below the whole multitude were on their knees, with their heads bowed down low. The silence was more oppressive than before; it was appalling﻿—it was tremendous! It seemed like the dread silence that precedes the more awful outburst of the hurricane when the storm is gathering up all its strength to burst with accumulated fury upon its doomed victim.
 
@@ -6118,7 +6118,7 @@ Now those on the pyramid began to rise, and soon all were on their feet. Cries b
 
 At this it suddenly became plain to me that the danger of death had passed away; that these people no longer regarded me as a victim, but rather as some mighty being﻿—some superior, perhaps supernatural power, who was to be almost worshipped. Hence these prostrations, these words, these cries, these looks. All these told me that the bitterness of death had passed away. At this discovery there was, for a moment, a feeling of aversion and horror within me at filling such a position; that I, a weak mortal, should dare to receive adoration like this; and I recoiled at the thought: yet this feeling soon passed; for life was at stake﻿—not my own merely, but that of Almah; and I was ready now to go through anything if only I might save her: so, instead of shrinking from this new part, I eagerly seized upon it, and at once determined to take advantage of the popular superstition to the utmost.
 ===Chinese===
-这时坛上的人渐渐起身，不多时全都站起来了。呼喊从他们中间迸发出来。人人都望着我们，却绝无半点敌意；那册宁像是敬畏与崇拜，这些情愫在呼喊中表露无遗；在那些呼喊里，我能清楚分辨出这样一些字眼：“阿普·拉姆！”（Ap Ram，雷霆之父！）“莫塞尔·阿南·瓦科塞克！”（Mosel anan wacosek，云与黑暗之主！）“索佩特·穆特！”（Sopet Mut，死亡之判官！）这些呼喊传给了下面的人。争斗停止了。所有人站着加入呼喊，最近的先接上，随即传遍那万千大众，带着雷鸣般的回响，远远近近反复震荡。
+这时坛上的人渐渐起身，不多时全都站起来了。呼喊从他们中间迸发出来。人人都望着我们，却绝无半点敌意；那毋宁像是敬畏与崇拜，这些情愫在呼喊中表露无遗；在那些呼喊里，我能清楚分辨出这样一些字眼：「阿普·拉姆！」（Ap Ram，雷霆之父！）「莫塞尔·阿南·瓦科塞克！」（Mosel anan wacosek，云与黑暗之主！）「索佩特·穆特！」（Sopet Mut，死亡之判官！）这些呼喊传给了下面的人。争斗停止了。所有人站着加入呼喊，最近的先接上，随即传遍那万千大众，带着雷鸣般的回响，远远近近反复震荡。
 
 这一来我恍然大悟：死亡的危局已经过去了；这些人不再拿我当祭品，而是把我当作某种威严的存在——某种高超的、或许超自然的力量，几乎要加以崇拜了。因此才有这些匍匐，这些言辞，这些呼喊，这些目光。这一切都告诉我，死亡的苦味已经过去了。悟出这一点时，我心中一度生出反感与恐怖，恶心于身居这样一个位置——我，一个软弱的凡人，竟敢领受这样的崇拜；这念头令我畏缩。可这感觉随即消散；因为性命交关——不只是我自己的，更是阿尔玛的；如今只要能救她，无论什么我都甘愿做去：于是我非但不规避这个新角色，反而热切地一把抓住它，当即打定主意，要把民众的迷信利用到极处。
 ===Original===
@@ -6130,14 +6130,14 @@ At this the paupers all fell prostrate, and cried out to me to give them the ble
 ===Chinese===
 远处，在群山峰脊之上，我望见了太阳那轮金色的边沿，光明从那里沛然流泻，放出长长的荣耀光芒，如一道明亮的光涛漫过整个国土。我指着那轮辉煌的天体，向赤贫者们、向所有离得最近的人高声喊道：
 
-“我是阿塔莫尔，光明之人！我来自光明之地！我是雷霆之父，云与黑暗之主；是死亡之判官！”
+「我是阿塔莫尔，光明之人！我来自光明之地！我是雷霆之父，云与黑暗之主；是死亡之判官！」
 
 这话一出，赤贫者们尽数拜伏在地，喊叫着求我把死亡的福分赐给他们。
 
 ===Original===
 I made no answer, but leading Almah to the edge of the pyramid, told her to fire the pistol. A million eyes were fixed on us. She held up the pistol and fired. Immediately after, I fired both barrels of the rifle; and as the reports rang out and the smoke cleared away, I heard a mighty murmur, and once more beheld all prostrate. Upon this I hurriedly loaded again, and waited for further revelations. All the time I could not help wondering at the effect produced by the rifle now, in comparison with the indifference with which it had been regarded at my first arrival in the country. I could not account for it, but supposed that the excitement of a great religious festival and the sudden death of the Chief Pauper and the Chief Hag had probably deeply impressed them. In the midst of these thoughts the whole multitude arose; and once more there came to my ears the universal uproar of innumerable cries, in the midst of which I could hear the words, “*Ap Ram!*” “*Mosel anan wacosek!*” “*Sopet Mut!*”
 ===Chinese===
-我不作回答，只把阿尔玛领到金字塔的坛边，叫她开枪。百万双眼睛注视着我们。她举起手枪，开了火。紧接着，我把步枪两筒齐发；枪声鸣响、硝烟散尽之际，我听见一阵宏大的嗡喃，又见众人尽皆拜伏。于是我急忙再度装弹，静候进一步的启示。这中间我始终不免暗暗称奇：当初我初到此地之时，他们对这步枪何等漠然处之，如今它所生的效验却一至于此。我解释不来，只能猜想，盛大宗教节典的亢奋，加上首席赤贫者与首席老妪的暴死，多半给了他们极深的震动。正自思量，整个人群站了起来；又一次，无数呼喊汇成的鼎沸声浪传入我耳中，其中我能听见那些字眼：“阿普·拉姆！”“莫塞尔·阿南·瓦科塞克！”“索佩特·穆特！”
+我不作回答，只把阿尔玛领到金字塔的坛边，叫她开枪。百万双眼睛注视着我们。她举起手枪，开了火。紧接着，我把步枪两筒齐发；枪声鸣响、硝烟散尽之际，我听见一阵宏大的嗡喃，又见众人尽皆拜伏。于是我急忙再度装弹，静候进一步的启示。这中间我始终不免暗暗称奇：当初我初到此地之时，他们对这步枪何等漠然处之，如今它所生的效验却一至于此。我解释不来，只能猜想，盛大宗教节典的亢奋，加上首席赤贫者与首席老妪的暴死，多半给了他们极深的震动。正自思量，整个人群站了起来；又一次，无数呼喊汇成的鼎沸声浪传入我耳中，其中我能听见那些字眼：「阿普·拉姆！」「莫塞尔·阿南·瓦科塞克！」「索佩特·穆特！」
 
 ## XXXI Conclusion / 三十一、结语
 
@@ -6153,7 +6153,7 @@ The hag spoke first, addressing Almah, in accordance with the Kosekin custom, wh
 
 那老妪先行开口，向阿尔玛致辞——这是循着科塞金的习俗；他们的规矩，许多事情上都须女子占先。
 
-“这刀你收下，”她说，“哦，阿尔玛，阿塔莫尔之配、云与黑暗之共主。从今以后，你便是科塞金众女子的死亡之判官（Judge of Death）。”
+「这刀你收下，」她说，「哦，阿尔玛，阿塔莫尔之配、云与黑暗之共主。从今以后，你便是科塞金众女子的死亡之判官（Judge of Death）。」
 
 ===Original===
 She then handed Almah the sacrificial knife of the Chief Hag, which Almah took in silence.
@@ -6169,7 +6169,7 @@ I received the knife in silence, for I had nothing to say; but now Almah spoke, 
 
 随后，那赤贫者也把首席赤贫者的献祭刀呈给我，致辞如下：
 
-“这刀你收下，哦，阿塔莫尔，雷霆之父，云与黑暗之主。从今以后，你将是科塞金众男子的死亡之判官，并任全族的萨尔·塔巴金。”
+「这刀你收下，哦，阿塔莫尔，雷霆之父，云与黑暗之主。从今以后，你将是科塞金众男子的死亡之判官，并任全族的萨尔·塔巴金。」
 
 我默然接刀，因为我无话可说；但这时阿尔玛开口了——这也合乎她的身份，因为在科塞金人中间，女子凡事必须占先；此刻众人也正指望她代表我们两人作答。
 
@@ -6185,9 +6185,9 @@ At this the hags and paupers gave a horrible yell of applause.
 ===Chinese===
 于是阿尔玛手持献祭刀，仪态庄严地环视众人，开口说道：
 
-“这刀我们收下了，哦，科塞金人，我们也要赏赐你们全体。我们要以种种难忘的仁慈之举，开启对科塞金人的统治。今季的米斯塔·科塞克，有这两位大祭牲便尽够了。原定为这场献祭备下的祭牲，将不得不自行舍却死亡的福分，但他们必以别的方式受赏；而全国上下，从至高到至低，都将有缘由为我们的统治而欢欣。
+「这刀我们收下了，哦，科塞金人，我们也要赏赐你们全体。我们要以种种难忘的仁慈之举，开启对科塞金人的统治。今季的米斯塔·科塞克，有这两位大祭牲便尽够了。原定为这场献祭备下的祭牲，将不得不自行舍却死亡的福分，但他们必以别的方式受赏；而全国上下，从至高到至低，都将有缘由为我们的统治而欢欣。」
 
-“至于你们众老妪与众赤贫者，我们赐你们流放马戈内斯之恩——一份辉煌无两、旷古未有的福赐。在那边，你们尽可以领受心所能愿的一切苦难，还有那必至无疑的死亡。至于全国各阶级、各品级，我们应许将众人的财富削减四分之一。我等仁慈浩荡，甘愿亲自承担为此所需的一切供献的重负。举国之人，即可将全部财富的四分之一献纳于我们。”
+「至于你们众老妪与众赤贫者，我们赐你们流放马戈内斯之恩——一份辉煌无两、旷古未有的福赐。在那边，你们尽可以领受心所能愿的一切苦难，还有那必至无疑的死亡。至于全国各阶级、各品级，我们应许将众人的财富削减四分之一。我等仁慈浩荡，甘愿亲自承担为此所需的一切供献的重负。举国之人，即可将全部财富的四分之一献纳于我们。」
 
 此言一出，老妪们与赤贫者们迸出一声骇人的欢呼。
 
@@ -6199,11 +6199,11 @@ Another outburst of applause followed.
 “In three *joms*,” continued Almah, “all you hags and paupers shall be sent to exile and death on Magones. As for the rest of the Kosekin, hear our words. Tell them from us that the laborers shall all be elevated to the rank of paupers, the artisans shall be made laborers, the tradesmen artisans, the soldiers tradesmen, the Athons soldiers, the Kohens Athons, and the Meleks Kohens. There shall be no Meleks in all the land. We, in our love for the Kosekin, will henceforth be the only Meleks. Then all the misery of that low station will rest on us; and in our low estate as Meleks we shall govern this nation in love and self-denial. Tell them that we will forego the sacrifice and consent to live; that we will give up darkness and cavern gloom and live in light. Tell them to prepare for us the splendid palaces of the Meleks, for we will take the most sumptuous and magnificent of them all. Tell all the people to present their offerings. Tell them that we consent to have endless retinues of servants, soldiers, followers, and attendants. Tell them that with the advent of Almah and Atam-or a new era begins for the Kosekin, in which every man may be as poor as he likes, and riches shall be unknown in the land.”
 
 ===Chinese===
-“身为光明与黑暗的统治者，从今以后，我们要在光明中治理这国家，一如在黑暗中。为了公众的福祉，我们不惜自我牺牲到这般地步：要住在光明里，住在敞亮的宫殿中。我们甘愿领受光明与辉煌的痛楚，甘愿忍受奢华、壮丽与无涯财富的诸般祸害，只为科塞金民族的好处。我们甘愿放弃分离的权利，应允同居共处——纵然我们彼此相爱。尤其是，我们要谢绝死亡，甘愿活下去。天下的统治者，还能为子民的福祉做得比这更多么？”
+「身为光明与黑暗的统治者，从今以后，我们要在光明中治理这国家，一如在黑暗中。为了公众的福祉，我们不惜自我牺牲到这般地步：要住在光明里，住在敞亮的宫殿中。我们甘愿领受光明与辉煌的痛楚，甘愿忍受奢华、壮丽与无涯财富的诸般祸害，只为科塞金民族的好处。我们甘愿放弃分离的权利，应允同居共处——纵然我们彼此相爱。尤其是，我们要谢绝死亡，甘愿活下去。天下的统治者，还能为子民的福祉做得比这更多么？」
 
 接着又是一阵欢呼迸发。
 
-“三个约姆之后，”阿尔玛继续道，“你们众老妪与众赤贫者，都将被遣往马戈内斯，去就流放与死亡。至于其余的科塞金人，且听我们传谕。你们替我们告诉他们：劳作者将尽皆擢升为赤贫者；匠人为劳作者；店铺商人为匠人；兵卒为店铺商人；阿通为兵卒；科恩为阿通；美勒克为科恩。全国境内，将不复有美勒克。我们，出于对科塞金人的爱，从此将是唯一的美勒克。那卑下地位的万般凄惨，便都落在我们身上；我们既居美勒克的卑位，就要以爱与克己治理这个国家。告诉他们，我们愿舍却献祭、甘愿存活；我们要抛开黑暗与洞窟的幽冥，住在光明里。告诉他们，为我们备下美勒克的华丽宫殿，因为我们要拣最豪奢、最壮丽的一座。告诉全体民众，把他们的供献呈上来。告诉他们，我们甘愿拥有仆役、兵卒、侍从与随员的无尽扈从。告诉他们，随着阿尔玛与阿塔莫尔的降临，科塞金人的新纪元开始了——从此人人都可以随心所欲地贫穷，而财富将在这片土地上湮没无闻。”
+「三个约姆之后，」阿尔玛继续道，「你们众老妪与众赤贫者，都将被遣往马戈内斯，去就流放与死亡。至于其余的科塞金人，且听我们传谕。你们替我们告诉他们：劳作者将尽皆擢升为赤贫者；匠人为劳作者；店铺商人为匠人；兵卒为店铺商人；阿通为兵卒；科恩为阿通；美勒克为科恩。全国境内，将不复有美勒克。我们，出于对科塞金人的爱，从此将是唯一的美勒克。那卑下地位的万般凄惨，便都落在我们身上；我们既居美勒克的卑位，就要以爱与克己治理这个国家。告诉他们，我们愿舍却献祭、甘愿存活；我们要抛开黑暗与洞窟的幽冥，住在光明里。告诉他们，为我们备下美勒克的华丽宫殿，因为我们要拣最豪奢、最壮丽的一座。告诉全体民众，把他们的供献呈上来。告诉他们，我们甘愿拥有仆役、兵卒、侍从与随员的无尽扈从。告诉他们，随着阿尔玛与阿塔莫尔的降临，科塞金人的新纪元开始了——从此人人都可以随心所欲地贫穷，而财富将在这片土地上湮没无闻。」
 
 ===Original===
 These extraordinary words seemed to fill the paupers with rapture. Exclamations of joy burst from them; they prostrated themselves in an irrepressible impulse of grateful admiration, as though such promises could only come from superior beings. Then most of them hurried down to communicate to the people below the glorious intelligence. Soon it spread from mouth to mouth, and all the people were filled with the wildest excitement.
@@ -6221,7 +6221,7 @@ And now the sun, rolling along behind the icy mountain crest, rose higher and hi
 
 在这片声浪中，两具尸身被从金字塔上抬了下来，由一支绵长而肃穆的队伍送往米斯塔·科塞克，一路伴着粗野阴惨的诵唱。
 
-这时，太阳沿着冰封山脊的背后滚动，一刻高过一刻，漫长白昼的明亮光辉开始照亮这个世界。远处海面波光潋滟，像一堵水墙般远远高涌，地平线悬在天际高处；环形巨峰拔地而起，绵延开去，直到与地平线融为一体；阿米尔的层层梯台尽沐阳光，灼灼生辉——连同那数不清的屋舍、通向洞窟的门户、交拱成荫的树木与尖耸入云的金字塔。头顶是天穹，不再漆黑，不再缀满星辰，不再闪着南极光明灭不定的微芒，而是通体辉耀着灿烂的阳光，展露出无穷碧色的万千壮丽。一见这景象，一阵欢喜的震颤流遍我的全身。漫漫的长夜终于熬到了头；黑暗像一场狰狞的噩梦般消散了；白昼已至——那漫长的、不知阴影、不知衰减的白昼——整个世界都将被这环行不辍的太阳照亮——一个不跑完数月长程决不沉落的太阳。我的心中涨满狂喜，眼中噙满泪水。“哦，光明！”我呼喊道，“哦，闪烁的金色阳光！哦，天国的光明！——给人类带来生命与希望的光啊！”我几乎要跪倒在地，去膜拜那初升的太阳。
+这时，太阳沿着冰封山脊的背后滚动，一刻高过一刻，漫长白昼的明亮光辉开始照亮这个世界。远处海面波光潋滟，像一堵水墙般远远高涌，地平线悬在天际高处；环形巨峰拔地而起，绵延开去，直到与地平线融为一体；阿米尔的层层梯台尽沐阳光，灼灼生辉——连同那数不清的屋舍、通向洞窟的门户、交拱成荫的树木与尖耸入云的金字塔。头顶是天穹，不再漆黑，不再缀满星辰，不再闪着南极光明灭不定的微芒，而是通体辉耀着灿烂的阳光，展露出无穷碧色的万千壮丽。一见这景象，一阵欢喜的震颤流遍我的全身。漫漫的长夜终于熬到了头；黑暗像一场狰狞的噩梦般消散了；白昼已至——那漫长的、不知阴影、不知衰减的白昼——整个世界都将被这环行不辍的太阳照亮——一个不跑完数月长程决不沉落的太阳。我的心中涨满狂喜，眼中噙满泪水。「哦，光明！」我呼喊道，「哦，闪烁的金色阳光！哦，天国的光明！——给人类带来生命与希望的光啊！」我几乎要跪倒在地，去膜拜那初升的太阳。
 
 ===Original===
 But the light which was so glorious to us was painful and distressing to the Kosekin. On the top of the pyramid the paupers crouched, shading their eyes. The crowd below began to disperse in all directions, so as to betake themselves to their coverts and to the caverns, where they might live in the dark. Soon nearly all were gone except the paupers at the foot of the pyramid, who were awaiting our commands, and a crowd of Meleks and Athons at a distance. At a gesture from me the few paupers near us descended and joined those below.
@@ -6239,7 +6239,7 @@ I caught her in my arms in a rapture of joy. This revulsion from the lowest desp
 
 我在狂喜中把她拥进怀里。这从绝望渊底的大逆转——从黑暗与死亡，折回希望、光明与生命——几乎叫人承受不住。我们两人都落了泪，但那是幸福的泪水。
 
-“如今你完完全全是我的人了，”我说，“我们可以飞离这可憎的国度。我们可以结合——我们可以成婚——就在这儿，趁还没动身——你总不至于狠心拒绝。在我们飞离科塞金人之前，你肯做我的妻子，肯不肯？”
+「如今你完完全全是我的人了，」我说，「我们可以飞离这可憎的国度。我们可以结合——我们可以成婚——就在这儿，趁还没动身——你总不至于狠心拒绝。在我们飞离科塞金人之前，你肯做我的妻子，肯不肯？」
 
 ===Original===
 At this Almah’s face became suffused with smiles and blushes. Her arms were about me, and she did not draw away, but looked up in sweet confusion and said,
@@ -6253,9 +6253,9 @@ Her eyes dropped again, and she whispered:
 ===Chinese===
 听了这话，阿尔玛脸上漾满笑意与红晕。她的手臂环着我，并不抽回，只带着甜美的羞乱仰起脸来，说道：
 
-“哎呀，说到这个——我——我不能比现在更算是你的——你的妻子了。”
+「哎呀，说到这个——我——我不能比现在更算是你的——你的妻子了。」
 
-“你这是什么意思？”我惊呼道，“我的妻子！”
+「你这是什么意思？」我惊呼道，「我的妻子！」
 
 她的眼帘又垂了下去，低声道：
 
@@ -6267,13 +6267,11 @@ This was unintelligible, nor did I try to understand it. It was enough to hear t
 “As to flight,” continued Almah, who had quite adopted the Kosekin fashion, which makes women take the lead﻿—“as to flight, we need not hurry. We are all-powerful now, and there is no more danger. We must wait until we send embassies to my people, and when they are ready to receive us, we will go. But now let us leave this, for our servants are waiting for us, and the light is distressing to them. Let us go to the nearest of our palaces and obtain rest and food.”
 
 ===Chinese===
-“分离仪式，在科塞金人那里正是最神圣的婚姻形式。那是宗教的形式；另一种，不过是世俗的形式罢了。”
+「分离仪式，在科塞金人那里正是最神圣的婚姻形式。那是宗教的形式；另一种，不过是世俗的形式罢了。」
 
 这话无从索解，我也不想去弄明白。单是从她自己那甜蜜的唇间听到这一句，于我已是足够；但这感觉委实奇妙，而且我想，自亚当以来，结了婚而不自知的男人，怕是唯我一个。
 
-“至于出逃，”阿尔玛继续道——她已全然改从科塞金的风气，凡事由女子领头——“至于出逃，我们尽可从容。如今我们大权在握，再没有危险了。我们须先遣使团到我的族人那里去，等他们准备停当、迎候我们，我们就动身。不过眼下且撇开这个吧，我们的仆役还候着呢，这光亮也叫他们难受。我们且去最近的宫殿，歇息歇息，用些饮食。”
-
----
+「至于出逃，」阿尔玛继续道——她已全然改从科塞金的风气，凡事由女子领头——「至于出逃，我们尽可从容。如今我们大权在握，再没有危险了。我们须先遣使团到我的族人那里去，等他们准备停当、迎候我们，我们就动身。不过眼下且撇开这个吧，我们的仆役还候着呢，这光亮也叫他们难受。我们且去最近的宫殿，歇息歇息，用些饮食。」
 
 ===Original===
 Here Featherstone stopped, yawned, and laid down the manuscript.
@@ -6283,4 +6281,4 @@ Here Featherstone stopped, yawned, and laid down the manuscript.
 ===Chinese===
 读到这里，费瑟斯通停住了，打个哈欠，放下了手稿。
 
-“今天就读到这儿，”他说，“我累了，再也读不动了。该吃晚饭了。”
+「今天就读到这儿，」他说，「我累了，再也读不动了。该吃晚饭了。」

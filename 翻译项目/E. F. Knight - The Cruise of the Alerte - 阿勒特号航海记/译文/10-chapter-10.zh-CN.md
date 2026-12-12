@@ -142,13 +142,15 @@ The following account of this wood is taken from the *Cruise of the Falcon*, and
 Some time after the publication of the *Cruise of the Falcon* I came across an excellent description of Trinidad in Captain Marryat’s novel, *Frank Mildmay*. It is obvious from the following passage, which I quote from that work, that the trees had been long dead at the date of its publication, 1829:﻿—
 
 ===Chinese===
-《猎鹰号巡航记》出版之后过了些时日，我偶然在马里亚特船长（Captain Marryat）的小说《弗兰克·米尔徳梅》（Frank Mildmay）里读到一段对特林达迪的出色描写。从下面引自该书的一段文字可以明白看出：在该书出版的 1829 年，这些树便已枯死多年了：——
+
+《猎鹰号巡航记》出版之后过了些时日，我偶然在马里亚特船长（Captain Marryat）的小说《弗兰克·米尔德梅》（Frank Mildmay）里读到一段对特林达迪的出色描写。从下面引自该书的一段文字可以明白看出：在该书出版的 1829 年，这些树便已枯死多年了：——
 
 ===Original===
 “Here a wonderful and most melancholy phenomenon arrested our attention. Thousands and thousands of trees covered the valley, each of them about thirty feet high; but every tree was dead, and extended its leafless boughs to another﻿—a forest of desolation, as if nature had at some particular moment ceased to vegetate! There was no underwood or grass. On the lowest of the dead boughs, the gannets, and other seabirds, had built their nests, in numbers uncountable. Their tameness, as Cowper says, ‘was shocking to me.’ So unaccustomed did they seem to man that the mothers brooding over their young only opened their beaks, in a menacing attitude, at us as we passed by them. How to account satisfactorily for the simultaneous destruction of this vast forest of trees was very difficult; there was no want of rich earth for nourishment of the roots. The most probable cause appeared to me a sudden and continued eruption of sulphuric effluvia from the volcano; or else by some unusually heavy gale of wind or hurricane the trees had been drenched with salt water to the roots. One or the other of these causes must have produced the effect. The philosopher or the geologist must decide.”
 
 ===Chinese===
-「这里有一桩奇妙而极其凄凉的现象攫住了我们的注意。千千万万棵树覆盖着山谷，每棵约三十英尺高；然而每一棵都是死的，光秃秃的枝桠伸向彼此——一片荒凉的森林，仿佛大自然在某个特定的时刻骤然停止了生发！没有下木，也没有青草。在最低的那些枯枝上，塘鹅和别的海鸟筑了巢，数目不可胜数。正如柯珀（Cowper）所说，它们不怕人的样子『真叫我惊骇』。它们似乎太不习惯于人，以致伏在幼鸟身上的母鸟只朝我们张开嘴，摆出一副恫吓的姿态，任我们从旁走过。要圆满解释这片浩大森林为何同时毁灭，颇为困难；滋养树根的沃土并不匮乏。依我看，最可能的缘故，一是火山突然而持续的硫磺喷气；不然便是一场异常猛烈的大风或飓风，把咸澀的海水一直浇到树根。二者必居其一，其因不出于此。这该留待哲学家或地质学家来裁断。」
+
+「这里有一桩奇妙而极其凄凉的现象攫住了我们的注意。千千万万棵树覆盖着山谷，每棵约三十英尺高；然而每一棵都是死的，光秃秃的枝桠伸向彼此——一片荒凉的森林，仿佛大自然在某个特定的时刻骤然停止了生发！没有下木，也没有青草。在最低的那些枯枝上，塘鹅和别的海鸟筑了巢，数目不可胜数。正如柯珀（Cowper）所说，它们不怕人的样子『真叫我惊骇』。它们似乎太不习惯于人，以致伏在幼鸟身上的母鸟只朝我们张开嘴，摆出一副恫吓的姿态，任我们从旁走过。要圆满解释这片浩大森林为何同时毁灭，颇为困难；滋养树根的沃土并不匮乏。依我看，最可能的缘故，一是火山突然而持续的硫磺喷气；不然便是一场异常猛烈的大风或飓风，把咸涩的海水一直浇到树根。二者必居其一，其因不出于此。这该留待哲学家或地质学家来裁断。」
 
 ===Original===
 Captain Marryat was evidently unaware that these dead trees are to be found on the heights 3,000 feet above the sea-level as well as in the valleys, or he would not have suggested salt water as the cause of their destruction.
@@ -202,7 +204,8 @@ The plateau we were on was covered with a luxuriant vegetation, for in addition 
 It seemed strange to find so beautiful a garden, high up, almost unapproachable for the perils that surround it, throned as it is on a wilderness of rock rising up to it in chaotic masses and sheer precipices from the shore far below. The sailors under Frank Mildmay discovered this grove before me. In all his descriptions of places and scenery Captain Marryat is singularly faithful to the truth, even in the minutest details. In this respect indeed he is more conscientious in his works of fiction than are most travellers in their presumedly true narratives. The most minute and accurate description of Trinidad that I have come across is in *Frank Mildmay*, and it is easy to identify every spot mentioned in that book. The author must himself have visited this strange place, and his imagination was strongly stirred by it. He gives us graphic pictures of “the iron-bound coast with high and pointed rocks, frowning defiance over the unappeasable and furious waves which break incessantly at their feet.” His hero also experiences the usual difficulty in landing; men and boat are nearly lost, and in all his thrilling narrative there is not the least exaggeration. All the events described might well have happened, and probably did happen.
 
 ===Chinese===
-在这样高的地方竟有如此美丽的一座花园，四围险象环生，几乎无从企及——它端坐在一片荒岩的宝座之上，那片荒岩从底下远远的海滩拔起，乱石成堆、绝壁直上，一路拥到它的脚下。弗兰克·米尔徳梅手下的水手们比我更早发现了这片树丛。马里亚特船长描写地方与景色时极其忠于真实，连最细枝末节之处也不含糊。在这一点上，他写虚构小说确实比大多数旅行家写号称纪实的游记更加诚实。我读到过的对特林达迪最细致、最准确的描述，就数《弗兰克·米尔徳梅》里那段，书中提到的每一处地点都容易对号入座。作者必定亲自到过这个奇异之地，他的想象力也为此深深激荡。他为我们绘声绘色地描画出「铁岸森然，高岩尖耸，对着脚下永不平息、狂怒不止、频频拍击的巨浪怒目相抗」。他笔下的主人公登岸时也尝了寻常的那份艰难，人与小艇几乎俱遭不测；而他通篇惊心动魄的叙述里，没有丝毫夸张。所写的一切事件都完全可能发生过，多半也确实发生过。
+
+在这样高的地方竟有如此美丽的一座花园，四围险象环生，几乎无从企及——它端坐在一片荒岩的宝座之上，那片荒岩从底下远远的海滩拔起，乱石成堆、绝壁直上，一路拥到它的脚下。弗兰克·米尔德梅手下的水手们比我更早发现了这片树丛。马里亚特船长描写地方与景色时极其忠于真实，连最细枝末节之处也不含糊。在这一点上，他写虚构小说确实比大多数旅行家写号称纪实的游记更加诚实。我读到过的对特林达迪最细致、最准确的描述，就数《弗兰克·米尔德梅》里那段，书中提到的每一处地点都容易对号入座。作者必定亲自到过这个奇异之地，他的想象力也为此深深激荡。他为我们绘声绘色地描画出「铁岸森然，高岩尖耸，对着脚下永不平息、狂怒不止、频频拍击的巨浪怒目相抗」。他笔下的主人公登岸时也尝了寻常的那份艰难，人与小艇几乎俱遭不测；而他通篇惊心动魄的叙述里，没有丝毫夸张。所写的一切事件都完全可能发生过，多半也确实发生过。
 
 ===Original===
 Of the grove he says:﻿—“The men reported that they had gained the summit of the mountain, where they had discovered a large plain, skirted by a species of fern-tree from twelve to eighteen feet high﻿—that on this plain they had seen a herd of goats; and among them could distinguish one of enormous size which appeared to be their leader. They also found many wild hogs.”

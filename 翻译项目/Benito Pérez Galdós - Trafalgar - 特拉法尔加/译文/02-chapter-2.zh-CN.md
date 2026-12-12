@@ -1,4 +1,4 @@
-## II
+## II / 第二章
 
 ===Original===
 It was on one of the early days of October in that fatal year, 1805, that my worthy master called me into his room and looked at me with the severity that was habitual to him﻿—a severity that was only on the surface for his nature was gentleness itself﻿—he said:
@@ -70,13 +70,14 @@ Don Alonso clenched his fists at this bitter reminiscence, and it was only out o
 “Gabriel will go with me,” said Don Alonso, with a look at me which filled me with valor.
 
 ===Chinese===
+
 听到这段辛酸的旧事，堂阿隆索攥紧了拳头，全出于对妻子的顾念——他对她向来敬重之至——才硬生生咽下一句痛快淋漓的咒骂。
 
 “你非要参加舰队这个荒唐主意，我全都怪在那个恶棍马西亚尔头上，”夫人接着说，自己的雄辩越说越让她浑身来劲，“那个海上的疯子，早该淹死一百回都不止，偏生一百回都逃了性命，来折磨我这辈子。他要去，就让他拖着那条木头腿、那条断过的胳膊、那只独眼，揣着他那五十处伤去——尽管去，上帝保佑他再也别回这个家——可你不能去，阿隆索，你早已过了服役的年纪，为国王效的力也够多了，而凭良心说，他给你的酬报也够刻薄的了。我要是你，就把这十年戴在肩上的海军上校肩章，一把摔到陆海军大元帅（Generalissimo）脸上去。老天作证！他们至少也该升你当海军上将（admiral）；当年你远征非洲，给我带回那串蓝珠子——我把它连同印第安项链一起，拿去装饰供奉卡门圣母（Virgin del Cármen）的还愿龛了——单凭这份功劳你就当得起。”
 
 “当不当上将，参加舰队总是我的本分，帕基塔，”主人说，“这一仗我不能缺席。我觉得，我欠英国人的旧账，总得清偿几笔。”
 
-“亏你还说清账！”我的女主人嚷道，“你——又老又弱，半个残废。……
+“亏你还说清账！”我的女主人嚷道，“你——又老又弱，半个残废。……”
 
 “加布里埃尔跟我一同去，”堂阿隆索说着，朝我看了一眼，那一眼让我浑身是胆。
 

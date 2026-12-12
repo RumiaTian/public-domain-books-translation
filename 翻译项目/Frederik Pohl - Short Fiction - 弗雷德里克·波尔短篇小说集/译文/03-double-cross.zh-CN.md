@@ -63,9 +63,6 @@ The Executive Officer nodded gloomily. He said, “You see!”
 一句话说半截被打断，洛里猛地回头，难以置信地瞪着信号器旁边的指示灯。千真万确，它正红着——没准已经红了好几分钟。他一把抓起挂在墙上的话筒，冲着它喊：“升起屏蔽！通知代表团！警报登陆队！”可他命令还没下完，警示灯忽然一闪，灭了。洛里呆住，转向副长。
 
 副长阴郁地点头。他说：“看见了吧！”
-
----
-
 ===Original===
 “You see?”
 
@@ -156,7 +153,7 @@ No answer. Svan jerked his head. “Good,” he said. “Ingra, bring me that bo
 Silently the girl picked up an opaque glass bowl from the broad arm of her chair. It had held Venus-tobacco cigarettes; there were a few left. She shook them out and handed the bowl to Svan, who was rapidly creasing the six fatal slips. He dropped them in the bowl, stirred it with his hand, offered it to the girl. “You first, Ingra,” he said.
 
 ===Chinese===
-“就让运气决定谁来干这活，”他怒气冲冲地说，“这儿有谁害怕吗？我想，会有危险的。……
+“就让运气决定谁来干这活，”他怒气冲冲地说，“这儿有谁害怕吗？我想，会有危险的。……”
 
 无人应声。斯万猛一扬头。“很好，”他说，“英格拉，把那只钵给我。”
 
@@ -203,9 +200,6 @@ In the palm of his hand, Svan held up the slip he had just marked in secret. His
 斯万这辈子从没转得这么快过。要是真有个懦夫，揭穿他也没有用。人人都动摇，谁都可能摸到了那张夺命阄。他可以坚持挨个检查——可万一那懦夫被逼急了反抗呢？不到一秒的工夫，斯万掂量完了所有证据，拿定了主意。桌子掩着，他的手仍握着铅笔，在桌面下飞快一动，给自己那张阄画上了记号。
 
 斯万摊开手掌，举起方才偷偷画好的纸阄。他的声音疲惫已极：“炸弹由我去安。”
-
----
-
 ===Original===
 The six conspirators in Svan’s old ground car moved slowly along the main street of the native town. Two Earth-ship sailors, unarmed except for deceptively flimsy-looking pistols at their hips, stood before the entrance to the town’s Hall of Justice.
 
@@ -220,7 +214,7 @@ The right answer leaped up at him. They all are, he thought. Not one of them und
 
 “好，”斯万望着他们说，“代表团还在。时间充裕。”
 
-他在司机旁宽大的前座里侧过半个身子，搜打车里其余几张脸。懦夫是哪一个？他寻思。英格拉？她姨妈？还是哪个男人？
+他在司机旁宽大的前座里侧过半个身子，扫视车里其余几张脸。懦夫是哪一个？他寻思。英格拉？她姨妈？还是哪个男人？
 
 正确的答案自己蹦了出来。全都是，他想。没有一个明白这意味着什么。他们怕。
 
@@ -275,9 +269,6 @@ Svan strode back to the car. “Hurry up,” he gasped to the girl. “Now there
 斯万喘着爬起来，四下张望。视野里再无别人，只有吓僵了的五个同伴和地面车。斯万轻蔑地扫了他们一眼，随即弯腰拖起卫兵不省人事的躯体。尸身翻过路肩，落进丛林湿漉漉的沼地。斯万眼看着它开始下沉。不会留一点痕迹。
 
 斯万大步走回车边。“快点，”他冲姑娘喘道，“要是他们发现他失踪，咱们全都有危险。留神别的卫兵。”
-
----
-
 ===Original===
 Venus has no moon, and no star can shine through its vast cloud layer. Ensign Lowry, staring anxiously out through the astrodome in the bow of the Earth-ship, cursed the blackness.
 
@@ -306,10 +297,7 @@ Lowry, stung, looked to see if the Exec was smiling, but found no answer in his 
 
 “并不是所有土著，”洛里说，“看看他们把咱们周围的岗加了多少倍。当局在竭尽所知地配合。代表团在通话器里的报告你也听了。是那个叫委员会的秘密团体。”
 
-“你怎么知道那些卫兵自己就不是委员会的人？”副长反唇相讥，“在我看来他们一路货。……瞧，你那盏灯灭了。八成是卫兵弄的。反正，从方位看，那灯不是从城里方向来的人。…”
-
----
-
+“你怎么知道那些卫兵自己就不是委员会的人？”副长反唇相讥，“在我看来他们一路货。……瞧，你那盏灯灭了。八成是卫兵弄的。反正，从方位看，那灯也不是从城里方向来的。……”
 ===Original===
 Svan hesitated only a fraction of a second after the girl turned the lights out and stopped the car. Then he reached in the compartment under the seat. If he took a little longer than seemed necessary to get the atomite bomb out of the compartment, none of the others noticed. Certainly it did not occur to them that there had been *two* bombs in the compartment, though Svan’s hand emerged with only one.
 

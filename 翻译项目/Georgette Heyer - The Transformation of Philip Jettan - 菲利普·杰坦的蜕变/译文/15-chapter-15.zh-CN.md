@@ -1,4 +1,4 @@
-## XV / 十五
+## XV / 第十五章
 
 ===Original===
 Lady Malmerstoke on Husbands
@@ -280,9 +280,10 @@ Lady Malmerstoke chose that moment at which to billow into the room. She leaned 
 The two men bowed.
 
 ===Chinese===
+
 马尔默斯托克夫人偏挑中这个当口，像鼓满的风帆一样涌进屋来。她挽着“某位杰坦先生”的手臂。
 
-“菲利普，你这家伙真叫人伤心！你说的话没一个字当真！哦，老天！我可撞上一场招待会了。道声晚安，我亲爱的珍妮。咦，德里克爵士？这么一大早就来了？我想您二位认识杰坦先生吧？”
+“菲利普，你这家伙真叫人伤心！你说的话没一个字当真！哦，老天！我可撞上一场招待会了。你好哇，珍妮，亲爱的。咦，德里克爵士？这么一大早就来了？我想您二位认识杰坦先生吧？”
 
 两位先生相互鞠了一躬。
 
@@ -372,7 +373,8 @@ Cleone clapped her hands.
 “Oh, Aunt Sally! You are going to wed Mr. Jettan?”
 
 ===Chinese===
-“*Eh bien!*（好嘛！）谁叫你暗示我不想听您说话来着。”
+
+“*Eh bien!*（好嘛！）谁叫您暗示我不想听您说话来着。”
 
 “等我真做了你的婶婶，我要好好同你谈谈奉承老女人的事。”她板着脸说。
 
@@ -580,6 +582,7 @@ Her ladyship held up her hands.
 “Well”—my lady bit her finger—“I’ve been asking her that question, or one like it, myself.”
 
 ===Chinese===
+
 “天哪！出什么事了？”
 
 “要说谁能帮我，那就只有你了。”他开口道。
@@ -588,7 +591,7 @@ Her ladyship held up her hands.
 
 “不，莫里斯，不！你太老啦！”
 
-“你这话荒唐的女人！”他微微一笑。“她到底心里有没有菲利普？”
+“你这个荒唐的女人！”他微微一笑。“她到底心里有没有菲利普？”
 
 “这个嘛”——夫人咬着手指——“这个问题，或者差不多的问题，我自己方才也问过她。”
 

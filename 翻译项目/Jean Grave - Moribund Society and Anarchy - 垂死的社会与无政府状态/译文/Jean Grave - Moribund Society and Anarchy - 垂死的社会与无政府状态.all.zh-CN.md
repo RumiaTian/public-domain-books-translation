@@ -56,9 +56,9 @@ Further on we shall see that certain lovers of the quintessence of abstraction h
 
 无政府主义（Anarchy）意味着对权威（authority）的否定。而权威却声称，保卫种种社会制度——家庭、宗教、财产等等——实属必要，并以此为自己的存在辩护；它还制造出大批工具，来保障自己行使职能、行使制裁特权。其中最主要者，是法律、司法当局、军队、立法权与行政权等等。于是，不得不对这一切作出回应的无政府主义思想，便不得不向一切社会偏见发起攻击，穷究全部人类知识的根底，以证明其种种观念既契合人的生理与心理本性，又能遵从自然规律；而我们现今的社会组织违背一切逻辑与常识而建立，致使我们的社会动荡不定、屡遭革命的倾覆——这些革命本身，又正是被这些专断制度碾碎的人们积聚的仇恨所引发。
 
-因此，无政府主义者（Anarchists）在与权威作斗争时，不得不攻击权力自命为其捍卫者的一切制度——权力力图证明这些制度的必要，借以证明自身的存在。无政府主义思想的视野由此得以拓宽。无政府主义者出发时只怀有一种单纯的政治否定，随后却不得不进而攻击经济偏见与社会偏见，以求找到一个方案：它一方面否定作为现今经济秩序之基础的私有制（private property），另一方面又申明我们对未来组织的种种向往。于是，「共产主义」（Communism）一词自然而然地与「无政府主义」一词结合到了一起。
+因此，无政府主义者（Anarchists）在与权威作斗争时，不得不攻击权力自命为其捍卫者的一切制度——权力力图证明这些制度的必要，借以证明自身的存在。无政府主义思想的视野由此得以拓宽。无政府主义者出发时只怀有一种单纯的政治否定，随后却不得不进而攻击经济偏见与社会偏见，以求找到一个方案：它一方面否定作为现今经济秩序之基础的私有制（private property），另一方面又申明我们对未来组织的种种向往。于是，“共产主义”（Communism）一词自然而然地与“无政府主义”一词结合到了一起。
 
-后文我们将看到，某些醉心于抽象之精粹的人士力图宣称：既然无政府主义意味着个性的完全舒展，「无政府主义」与「共产主义」二词便理当抗议这样的结合。针对这一暗指，我们将证明：个性唯有在共同体中才能发展；共同体唯有在个性自由展开时才能存在；二者彼此补足、互相成全。
+后文我们将看到，某些醉心于抽象之精粹的人士力图宣称：既然无政府主义意味着个性的完全舒展，“无政府主义”与“共产主义”二词便理当抗议这样的结合。针对这一暗指，我们将证明：个性唯有在共同体中才能发展；共同体唯有在个性自由展开时才能存在；二者彼此补足、互相成全。
 
 ===Original===
 It is this diversity of problems to attack and to solve which has made the success of Anarchistic ideas, and contributed to their rapid growth; so much so that, launched forth by a group of unknown persons without means of propaganda, they today more or less invade art, science, and literature. Hatred of authority, social demands, date far back; they arise as soon as man is able to recognize that he is oppressed. But through how many phases and systems was it necessary that the idea should pass, before it could assume its present form!
@@ -72,7 +72,7 @@ In 1793 the Anarchists were much talked of. Jacques Roux and “the madmen” ap
 
 在这一思想的直觉阶段，最早将其表述出来的人中，便有拉伯雷（Rabelais），他描绘了德廉美修道院（Abbey of Thelemes）中的生活。然而这思想当时何等朦胧！他何等不相信它能适用于整个社会——须知，进入那个共同体的资格，只保留给少数特权者，而这些特权者身后还跟着一批依附于其人的家仆！
 
-1793 年，无政府主义者曾广为时人谈论。在我们看来，雅克·鲁（Jacques Roux）和「疯子们」（“the madmen”）正是大革命期间看得最清楚的人，也正是最着力寻找使大革命造福于人民的最佳手段的人。因此，资产阶级（bourgeois）历史学家把他们弃置在阴影之中。他们的历史尚有待书写；深埋在档案馆和图书馆中的文献，仍在等待那个有时间和勇气把它们发掘出来、公之于世、并揭示历史上那个悲剧时期中至今仍极令我们费解之事的隐秘的人。因此，我们几乎无法对他们的纲领作出任何评价。要一直下溯到蒲鲁东（Proudhon），人们才看到无政府主义以权威与权力的敌手自任，并开始具备确定的形态。但此时它还只是一个理论上的敌人；实际上，蒲鲁东在他的社会组织方案里，只是改换名目，便把那套构成政府之本质的行政机器保留了下来。直到帝国终结，无政府主义都以一种含糊的互助主义（mutualism）的形态出现；在法国，公社（the Commune）之后的最初几年间，这种互助主义在生产与消费合作协会那场既受人蒙蔽又蒙蔽他人的运动中归于失败。但在走到这个软弱无力的解决方案之前，一株新芽已经从那棵拔节而上的大树分离了出去。在瑞士，国际（the International）孕育出了「汝拉联合会」（“Jurassian Federation”），巴枯宁（Bakunin）在其中传播蒲鲁东的思想——无政府主义，权威之敌——只是对它加以发展、扩充，并使它体现于种种社会诉求之中。当今无政府主义运动的真正黎明，正是从那个时代开始的。
+1793 年，无政府主义者曾广为时人谈论。在我们看来，雅克·鲁（Jacques Roux）和“疯子们”（“the madmen”）正是大革命期间看得最清楚的人，也正是最着力寻找使大革命造福于人民的最佳手段的人。因此，资产阶级（bourgeois）历史学家把他们弃置在阴影之中。他们的历史尚有待书写；深埋在档案馆和图书馆中的文献，仍在等待那个有时间和勇气把它们发掘出来、公之于世、并揭示历史上那个悲剧时期中至今仍极令我们费解之事的隐秘的人。因此，我们几乎无法对他们的纲领作出任何评价。要一直下溯到蒲鲁东（Proudhon），人们才看到无政府主义以权威与权力的敌手自任，并开始具备确定的形态。但此时它还只是一个理论上的敌人；实际上，蒲鲁东在他的社会组织方案里，只是改换名目，便把那套构成政府之本质的行政机器保留了下来。直到帝国终结，无政府主义都以一种含糊的互助主义（mutualism）的形态出现；在法国，公社（the Commune）之后的最初几年间，这种互助主义在生产与消费合作协会那场既受人蒙蔽又蒙蔽他人的运动中归于失败。但在走到这个软弱无力的解决方案之前，一株新芽已经从那棵拔节而上的大树分离了出去。在瑞士，国际（the International）孕育出了“汝拉联合会”（“Jurassian Federation”），巴枯宁（Bakunin）在其中传播蒲鲁东的思想——无政府主义，权威之敌——只是对它加以发展、扩充，并使它体现于种种社会诉求之中。当今无政府主义运动的真正黎明，正是从那个时代开始的。
 
 ===Original===
 Certainly many prejudices still existed, many illogical notions appeared in the ideas promulgated. The propagandist organization still contained many of the germs of authoritarianism; many of the elements of the authoritarian conception still survived. But what of it? The movement was launched; the idea grew, purified itself, and became more and more defined. And when, not quite thirteen years ago, Anarchy was affirmed at the Congres du Centre, in France, though still very feeble, though the act of a very weak minority (having against it not only those satisfied with the present social order, but also those pseudo-revolutionaries who only see in popular demands a means of grasping at power) the idea contained sufficient expansive force to take root without any other means of propaganda than the fervor of its adherents. It had sufficient vigor to induce the supporters of the capitalistic regime to injure and persecute it, and men of good faith to discuss it﻿—a proof of strength and vitality. Hence, in spite of the crusade of those who could consider themselves, in some degree, leaders of any of the divers divisions of public opinion, in spite of calumnies, excommunications, condemnations, in spite of the prison, the idea of Anarchy has made headway. Groups have been founded, propagandist organs have been created in France, Belgium, Italy, Spain, Portugal, Holland, England, Norway, America, Australia, in the Slavic tongue, in German, Jewish, Czech, Armenian﻿—a little everywhere and in all idioms. But what is more important, from the little group of malcontents by whom they were formulated, Anarchistic ideas have radiated through all classes of society. Wherever man displays his cerebral activity they have infiltrated. Art, science, literature, are impregnated with the new ideas and serve as vehicles for them. These ideas commenced at first in unconscious formulas, in illy-defined aspirations, more often caprices than real convictions. Today not only are Anarchistic aspirations formulated, but men know that it is Anarchy they are spreading, and boldly place the label on it.
@@ -84,7 +84,7 @@ That Anarchistic ideas have been able to develop with this energy and rapidity, 
 ===Chinese===
 诚然，那时还存在许多偏见，所传播的观念中也出现许多不合逻辑的见解。宣传组织内部仍带着许多权威主义（authoritarianism）的胚芽；权威主义观念的许多要素依然存留。可这又有什么要紧？运动已然发动；思想在生长，在自我纯化，并且日益明确。而当将近十三年前无政府主义在法国的中央大会（Congres du Centre）上得到公开申明之时，它虽然仍十分孱弱，虽然只是极少数弱小者的作为（与它为敌的，不仅有满足于现存社会秩序的人，还有那些只把民众的诉求当作攫取权力之手段的伪革命者），这一思想却蕴含着足够的扩张力量，除信奉者的热忱之外再无别的宣传手段，便扎下了根。它有足够的力量，促使资本主义制度（capitalistic regime）的拥护者去伤害它、迫害它，也促使心怀诚意的人去讨论它——这正是力量与生命力的明证。因此，尽管那些自认为在某种程度上统领着舆论各派的人发动了讨伐，尽管有诽谤、逐出教门、判罪，尽管有监狱，无政府主义思想仍旧节节推进。在法国、比利时、意大利、西班牙、葡萄牙、荷兰、英国、挪威、美国、澳大利亚，在斯拉夫语中，在德语、犹太语、捷克语、亚美尼亚语中，团体纷纷建立，宣传刊物纷纷创办——几乎无处不在，无一种语言不有。而更重要的是，无政府主义思想已经从当初阐述它们的那个小小的不平者群体，辐射到社会的各个阶级。凡有人施展脑力活动之处，它们便已渗入。艺术、科学、文学都浸染了这些新思想，并成为它们的载体。这些思想起初表现为无意识的公式、轮廓模糊的向往，与其说是真正的信念，不如说是一时兴致。今天，无政府主义的向往不仅得到了明确的阐述，而且人们知道自己传播的正是无政府主义，并大胆地给它贴上了这个标签。
 
-可见，发现世道败坏并渴望变革的，并非只有无政府主义者。这等怨诉、这等向往，恰恰出自那些自命为资本主义秩序捍卫者的人之口。更有甚者，人们开始感到，不应把自己局限于无所结果的愿望，而应为自己所要求的东西的实现而工作。他们开始理解并宣扬行动，宣扬「行动宣传」（propaganda by deed）；这就是说，当人们在按己意行事的满足所带来的快意，与违反一条社会法律必须忍受的种种烦扰之间作了权衡之后，便愈来愈力求——视各自的气质对社会追究的骚扰所能提供的抵抗力而定——使自己的生活契合于自己对事物的见解。
+可见，发现世道败坏并渴望变革的，并非只有无政府主义者。这等怨诉、这等向往，恰恰出自那些自命为资本主义秩序捍卫者的人之口。更有甚者，人们开始感到，不应把自己局限于无所结果的愿望，而应为自己所要求的东西的实现而工作。他们开始理解并宣扬行动，宣扬“行动宣传”（propaganda by deed）；这就是说，当人们在按己意行事的满足所带来的快意，与违反一条社会法律必须忍受的种种烦扰之间作了权衡之后，便愈来愈力求——视各自的气质对社会追究的骚扰所能提供的抵抗力而定——使自己的生活契合于自己对事物的见解。
 
 无政府主义思想之所以能以这样的力量和速度发展，是因为：它们虽然逆公认的意见和既成的偏见而行，虽然在初次陈述时令其受众惊惧，但另一方面，它们恰恰是对人们隐秘的情感、模糊的向往的回答。它们以具体的形式，向人类提供了那个它在满怀希望的梦境中几乎不敢勾画的福祉与自由的理想。起初它们令对手们惧怕，因为它们鼓吹憎恨或蔑视若干被公认为社会生存所必需的制度；因为它们与流行的观念相反，证明了这些制度就其本质而言即是恶的，而并非只因落入软弱或邪恶的个人之手才变成这样。它们教导人民：人民不仅不应满足于更换当权的人物、局部修改统治自己的制度，而且首先必须摧毁那使人变坏的东西，摧毁那使少数人得以利用社会力量压迫多数人的东西；它们教导说，迄今为止被当作人类所受种种祸害之原因的东西，其实只是一种更深刻的祸害的结果，必须攻击的恰恰是社会的根基本身。而我们在开篇已经看到，社会的根基就是私有制。权威的存在只有一个借口：保卫资本。官僚体制、家庭、军队、司法当局，皆直接源出于私有制。因此，无政府主义者所做的工作，便是揭露一个游手好闲的少数人对土地以及对以往各代人的劳动果实的垄断（monopoly）是何等不义；便是通过揭示权威有损于人类的发展、揭露其充当特权者保护者的角色、证明其借以使种种制度正当化的原则之空洞，来掘毁权威的根基。
 
@@ -96,9 +96,9 @@ What reply, indeed, can be made to those who prove to you that if you want a thi
 Ideas strong enough to inspire men with a conviction which makes them fight and suffer for the propagation thereof, without expecting anything directly from those ideas, were, in the eyes of sincere men, worth being studied; and that is what has happened. Hence without heeding the clamors of some, the rancor of others, the attempts of governments, the idea grows and progresses without cessation, proving to the bourgeoisie that the truth can neither be suppressed nor silenced. Sooner or later it will be reckoned with.
 
 ===Chinese===
-使野心家和钻营之徒疏远无政府主义学说的那个原因，恰恰正是促使思想者去研究它、叩问其讯息的原因，那就是：这些学说不给个人的盘算和卑微的野心留任何位置，绝不能充当踏脚石，供那些把工人的诉求仅仅看作在剥削者中间为自己谋一个位置的手段的人所用。政治场上的蝴蝶们在无政府主义者的行列里无事可做。这里几乎没有让渺小的个人虚荣心施展的机会，没有一连串的候选提名向各式各样的希望、各式各样的改宗变节敞开生涯之门。在各政治的、权威主义的社会主义政党里，野心家可以不知不觉地分几步完成自己的「改宗」；直到改宗完成许久之后，才有人察觉他已经变了。在无政府主义者中间，这是不可能的：因为谁若在证明了凡在职者唯有变成现存制度的捍卫者才能留任之后，竟还同意在现今社会中接受任何职位，他就会在那一刻背上变节者的骂名，因为他再也找不出一丝一毫貌似有理的借口来为这种「演变」辩护。于是，激起钻营者之仇恨的东西，同时唤醒了诚实的人的探究精神；这便解释了无政府主义思想的迅速进展。
+使野心家和钻营之徒疏远无政府主义学说的那个原因，恰恰正是促使思想者去研究它、叩问其讯息的原因，那就是：这些学说不给个人的盘算和卑微的野心留任何位置，绝不能充当踏脚石，供那些把工人的诉求仅仅看作在剥削者中间为自己谋一个位置的手段的人所用。政治场上的蝴蝶们在无政府主义者的行列里无事可做。这里几乎没有让渺小的个人虚荣心施展的机会，没有一连串的候选提名向各式各样的希望、各式各样的改宗变节敞开生涯之门。在各政治的、权威主义的社会主义政党里，野心家可以不知不觉地分几步完成自己的“改宗”；直到改宗完成许久之后，才有人察觉他已经变了。在无政府主义者中间，这是不可能的：因为谁若在证明了凡在职者唯有变成现存制度的捍卫者才能留任之后，竟还同意在现今社会中接受任何职位，他就会在那一刻背上变节者的骂名，因为他再也找不出一丝一毫貌似有理的借口来为这种“演变”辩护。于是，激起钻营者之仇恨的东西，同时唤醒了诚实的人的探究精神；这便解释了无政府主义思想的迅速进展。
 
-确实，对于那些向你证明「要想把一件事做好，就必须亲自去做、不委托任何人」的人，能作出什么回答呢？对于那些使你看到「你若想自由，就不得委托任何人来『指挥』你」的人，又能拿什么去指摘呢？对于那些向你指出你所受苦难的种种原因、为你指明疗救之方、却并不让自己充当药方分发者的人——相反，还悉心使人明白，唯有个人自己才能理解自己的需要、才能裁断何者当避——又有什么答案可给呢？
+确实，对于那些向你证明“要想把一件事做好，就必须亲自去做、不委托任何人”的人，能作出什么回答呢？对于那些使你看到“你若想自由，就不得委托任何人来‘指挥’你”的人，又能拿什么去指摘呢？对于那些向你指出你所受苦难的种种原因、为你指明疗救之方、却并不让自己充当药方分发者的人——相反，还悉心使人明白，唯有个人自己才能理解自己的需要、才能裁断何者当避——又有什么答案可给呢？
 
 一种思想若强大到足以唤起人的信念，使人肯为它的传播而战斗、而受苦，却不指望从这些思想中直接得到任何东西，那么在真诚的人看来，它便值得研究——事情也正是如此发生的。于是，不顾某些人的鼓噪、另一些人的怨毒、各国政府的种种企图，这一思想不停息地生长着、进展着，向资产阶级证明：真理既压制不住，也封锁不了。或迟或早，人们将不得不认真对待它。
 
@@ -130,7 +130,7 @@ No Anarchist, therefore, thinks of subordinating the existence of the individual
 ===Chinese===
 个人主义与团结
 
-「无政府主义（Anarchy）与共产主义（Communism）抗议被人相提并论」，某些不诚实的论敌如此宣称，他们全无意于把问题弄个明白。「共产主义是一种组织；组织妨碍个性的发展；——我们不要这种东西！」「我们是个人主义者（individualists），我们是无政府主义者（Anarchists）；仅此而已！」随后另有一些人跟着叫嚷，这些人所谓真诚，是说他们一心想显得比所有同志都更先进，自己却毫无独创之见。他们陷在夸张里，把种种观念推向荒谬；而聚拢在他们周围的，则是统治阶级为了分裂或迷惑其反对者、而有兴趣往反对者中间安插的那些人。
+“无政府主义（Anarchy）与共产主义（Communism）抗议被人相提并论”，某些不诚实的论敌如此宣称，他们全无意于把问题弄个明白。“共产主义是一种组织；组织妨碍个性的发展；——我们不要这种东西！”“我们是个人主义者（individualists），我们是无政府主义者（Anarchists）；仅此而已！”随后另有一些人跟着叫嚷，这些人所谓真诚，是说他们一心想显得比所有同志都更先进，自己却毫无独创之见。他们陷在夸张里，把种种观念推向荒谬；而聚拢在他们周围的，则是统治阶级为了分裂或迷惑其反对者、而有兴趣往反对者中间安插的那些人。
 
 于是，看哪，那些无政府主义者一头扎进了种种讨论：无政府主义、共产主义、主动性（initiative）、组织；团体的有害或有益的影响；利己主义（egoism）与利他主义（altruism）；总之，一大堆一个比一个荒唐的东西。因为这些题目一经诚实论者的彻底讨论，结局无非是：人人想要的都是同一件东西，只是叫法不同罢了。事实上，主张共产主义的无政府主义者最先承认：个人并不是为了社会才被安置到世上来的；恰恰相反，社会的形成仅仅是为了给个人提供更大的进化便利。十分显然，当一定数目的人结成群体、联合其力量时，他们心目中所图的，是以较少的精力支出换取较大总量的享受。他们绝无意思为了一个在其联合之前并不存在、又将随其离散而消失的实体，去牺牲自己的主动性、自己的意志、自己的个性。一面继续向自然攫取生存所必需、而唯有集中努力才能取得的东西，一面节省自身的力量——这肯定就是引导最初开始结群的人们的那种动机；或者说，至少是他们在原始联合中纵使未曾充分推究、也必定默然认作如此的动机；那些联合尽可以是、甚至必定是临时性的，以努力持续的期间为限，结果一旦取得便告解体。
 
@@ -144,7 +144,7 @@ The individual has a right to his entire liberty, to the satisfaction of all his
 What tends greatly to befog our ideas is that this adulterate society which governs us, based upon the antagonism of interests, has made people prey upon one another, and forces them to tear each other to pieces in order to secure to themselves the possibility of living. In the existing society one must be either robber or robbed; there is no middle way. Today the one who helps a neighbor runs great risk of being duped; hence the belief, among those who do not reason, that men cannot live without fighting each other. The Anarchists, however, say that society should be based on the strictest solidarity. In that society which they wish to realize, it must not be that individual happiness, were it only in its very least important division, be attained at the expense of another individual. Personal well-being must flow from the general well-being; when an individual feels himself injured in his autonomy or in his belongings, all other individuals must feel the same injury in order that they may remedy it. So long as this ideal is not realized, so long as this goal is not reached, societies will be but arbitrary organizations, against which persons who feel themselves wronged will have the right to revolt.
 
 ===Chinese===
-我们现今的社会里就陈列着若干这类完美的利己主义者：德洛贝尔们（Delobelles）、雅尔马·艾克达尔们（Hjalmar Eikdals）并不罕见，他们并非只出现在小说里。这种人我们遇不到多少，但有时也有缘撞见这一类型：他们只想着自己，一生中除了自身什么都看不见。桌上有一块诱人的美味，他们便毫无顾忌地据为己有。他们大半在外过活，家里的人却在挨饿。他们把周围一切人的牺牲——父亲、母亲、妻子、儿女——当作自己应得之分收下，一面还厚颜无耻地摆出体面架子、安享清福。只要自己的日子过得顺遂，旁人的痛苦一概不计较。更糟的是，他们甚至觉察不到别人正为他们、因他们而受苦。他们吃饱了、心情舒泰了，人类也就餍足而畅快了！看哪，这就是字面绝对意义上的完美利己主义者的典型！但我们还可以补一句：这也是一种非常可悲的个人。连最令人厌恶的资产者（bourgeois）都远远够不上这种典型；他有时到底还爱自己的亲人，或者至少还有一种近似之物顶替着爱的位置。我们不相信，最夸张的个人主义的真诚信徒曾有意把这个典型当作未来人类的理想捧给我们；正如无政府共产主义者（Communist-Anarchists）并不曾打算在他们所预期的社会中向个人布讲自我克弃与弃绝。他们既拒斥「社会」这一实体，也同样拒斥另一个实体——「个人」，即那些把理论推到荒谬地步的人所倾向于制造出来的那个「个人」。
+我们现今的社会里就陈列着若干这类完美的利己主义者：德洛贝尔们（Delobelles）、雅尔马·艾克达尔们（Hjalmar Eikdals）并不罕见，他们并非只出现在小说里。这种人我们遇不到多少，但有时也有缘撞见这一类型：他们只想着自己，一生中除了自身什么都看不见。桌上有一块诱人的美味，他们便毫无顾忌地据为己有。他们在外面过着阔绰日子，家里的人却在挨饿。他们把周围一切人的牺牲——父亲、母亲、妻子、儿女——当作自己应得之分收下，一面还厚颜无耻地摆出体面架子、安享清福。只要自己的日子过得顺遂，旁人的痛苦一概不计较。更糟的是，他们甚至觉察不到别人正为他们、因他们而受苦。他们吃饱了、心情舒泰了，人类也就餍足而畅快了！看哪，这就是字面绝对意义上的完美利己主义者的典型！但我们还可以补一句：这也是一种非常可悲的个人。连最令人厌恶的资产者（bourgeois）都远远够不上这种典型；他有时到底还爱自己的亲人，或者至少还有一种近似之物顶替着爱的位置。我们不相信，最夸张的个人主义的真诚信徒曾有意把这个典型当作未来人类的理想捧给我们；正如无政府共产主义者（Communist-Anarchists）并不曾打算在他们所预期的社会中向个人布讲自我克弃与弃绝。他们既拒斥“社会”这一实体，也同样拒斥另一个实体——“个人”，即那些把理论推到荒谬地步的人所倾向于制造出来的那个“个人”。
 
 个人有权享有其全部自由，有权满足其一切需要；这是不言而喻的。只是，既然地球上存在着十多亿个人，需要纵不相等，权利却彼此平等，那么随之而来的便是：所有这些权利都必须在互不侵越的条件下得到满足；否则那就是压迫，而压迫将使革命的胜利归于徒劳。
 
@@ -158,7 +158,7 @@ It is thus that authority and property have succeeded in establishing themselves
 It may be that among those calling themselves Anarchists there are some who regard the question from this standpoint. This would explain to us the defections and recantations of persons who, after having been most ardent, have deserted their principles to range themselves among the defenders of the existing society, because it offered them compensations. Certainly we do combat this society because it does not afford us satisfaction for all our aspirations; but we also comprehend that our own interests, rightly understood, would have this satisfaction of our needs extended to all the members of society. Man is always egoistic, he always tends to make of his ego the centre of the universe. But with the development of his intelligence he comes to understand that if his ego wishes to be satisfied there are other egos that equally wish to be satisfied, (those that have not been have made it understood that they had a right to be) whence sentimentalists and mystics have come to preach renunciation, sacrifice, devotion to one’s neighbor.
 
 ===Chinese===
-倘若人能够离群索居地生活，倘若人能够退回自然状态（state of nature），那么关于人应当怎样生活，本不会有任何争论：各人爱怎么活就怎么活。地球大得很，容得下所有的人。可是，地球若任其自然，能否供给人人以生活之资？这就没有那么确定了。那多半意味着个人之间的凶残战争，意味着远古时代那种狂态毕露的「生存斗争」（struggle for existence）。那将是已经走完一遍又重新开始的演化循环——强者压迫弱者，直到被狡黠者取而代之，直到金钱价值取代强力价值。我们之所以不得不穿过这段名为人类历史的血污、苦难与剥削的时期，是因为人向来是绝对字义上的利己者，没有任何矫正，没有任何缓和。在他一切联合的起点上，他所悬的目标无非是眼前欲望的满足。每当他能够奴役一个较弱小的同类，他都毫无顾忌地做了，眼里只看见能从受害者身上榨出的劳动量，却不曾想到：监视的必要、他日后必须镇压的暴动，终将逼他付出同样繁重的劳动，而肩并肩地劳作、彼此互助（mutual aid）本来要好得多。
+倘若人能够离群索居地生活，倘若人能够退回自然状态（state of nature），那么关于人应当怎样生活，本不会有任何争论：各人爱怎么活就怎么活。地球大得很，容得下所有的人。可是，地球若任其自然，能否供给人人以生活之资？这就没有那么确定了。那多半意味着个人之间的凶残战争，意味着远古时代那种狂态毕露的“生存斗争”（struggle for existence）。那将是已经走完一遍又重新开始的演化循环——强者压迫弱者，直到被狡黠者取而代之，直到金钱价值取代强力价值。我们之所以不得不穿过这段名为人类历史的血污、苦难与剥削的时期，是因为人向来是绝对字义上的利己者，没有任何矫正，没有任何缓和。在他一切联合的起点上，他所悬的目标无非是眼前欲望的满足。每当他能够奴役一个较弱小的同类，他都毫无顾忌地做了，眼里只看见能从受害者身上榨出的劳动量，却不曾想到：监视的必要、他日后必须镇压的暴动，终将逼他付出同样繁重的劳动，而肩并肩地劳作、彼此互助（mutual aid）本来要好得多。
 
 权威（authority）与私有制（property）正是这样确立起来的。如今我们若想推翻它们，却不能靠把我们过去的演化从头再走一遍。倘若承认这样一条理论——个人的动机应当是纯而又纯的利己主义，即对自我的崇拜与培植——那就必然等于宣告：个人应当投身混战，为攫取自我满足的手段而卖力，全然不顾是否把身旁的人踩在脚下。肯定这一点，就等于承认：行将到来的革命应当由强人为强人而做，新社会必须是个人之间的永恒冲突。倘若当真如此，我们便再没有理由宣告普遍解放（general enfranchisement）的思想了；我们反抗现存社会，便只是因为它的资本主义组织不曾容我们同样地去占有了。
 
@@ -190,7 +190,7 @@ If the next revolution were to confine its objects to the sole problem of materi
 
 然而，随着人变得精致，他也就开始不仅为自己、不仅在自己之中活着。发展完备的仁厚的利己主义者，其典型便是：与周围人的痛苦同其痛苦，因想到别人——由于我们所生活的这一邪恶的社会组织——可能由此受苦，而使自己的享乐败了味。资产阶级（bourgeoisie）中间确有感受性高度发达的人；当环境、教育或遗传的影响给他们留下闲暇去思索社会的苦难与卑污时；当他们盘点自己的生存时，他们便尽力用慈善来补救苦难。于是有了种种慈善事业！然而，相信社会建制正常的习惯，把贫困视为永恒、视为劳动者品行不端之结果的习惯，养成了一种冷漠无情的性格，一种在其慈善中带着宗教裁判所气息的性格。因为，对于在财富与奢侈的温室里出生、受教育、长大的人来说，除非处于例外的境遇，要怀疑自己所占据地位的合法性是非常困难的，甚至是不可能的。对暴发户（parvenu）来说就更加困难，因为他相信自己的地位应归功于自己的才能与劳动。宗教、自负与经济学家们如此翻来覆去地断言：劳动是一种惩罚，贫困是身受其苦者不事远虑的结果——你又怎能指望一个从未同逆境搏斗过的人不相信自己属于更高等的本质呢！从他开始怀疑这一点的那个日子起，他便着手研究社会组织；倘若他的天赋足以理解其邪恶之处，他的种种享乐便会在源头处中毒。这个人对自己说，他的奢侈必然以一大批工人的贫困为代价，他的每一件财物都是以那些为生产它们而被牺牲的人的痛苦为代价买来的，这时他便会痛苦。倘若此人的斗志与其感受性同样发达，他便将成为反抗社会秩序的又一名叛逆者——这个秩序甚至连道德与智力的满足也不曾保障给他。因为不可忘记：社会问题并不限于单纯的物质问题。我们确实主张——而且首先主张——人人都有饭吃。但我们的要求不止于此；我们同样主张，每个人都应当能够依其禀赋发展自己，都能够获取其头脑的需要所催生的那些智力上的满足。诚然，对许多无政府主义者来说，问题到此为止；也正因为如此，才引起了关于利己主义、利他主义等等的种种解释与讨论。没有什么比肚子问题更紧迫的了！只是，在这个问题上止步不前，对革命的成功将是危险的，因为那样一来，人们尽可以接受社会主义国家（Socialistic State）——它能够、也愿意保障一切人的物质需要得到满足。
 
-倘若下一次革命把目标局限于物质生活这唯一的问题，它便大有中途受挫之虞，堕落为一场大规模的暴食狂欢；狂欢既散，不出多久，它便会把起义者拱手交到资本主义反动势力的打击之下。所幸，正如我们所承认的，这个今日对工人至关紧要的问题——他们的前途因愈拖愈长的失业期而变得渺茫——并不是下一次革命中将要解决的唯一问题。毫无疑问，无政府主义者为使革命成功而要做的第一件事，便是夺取社会财富，号召被剥夺者（the disinherited）占有仓库、机器和土地；迁入有益健康的地段，捣毁他们今日被迫栖身的那些鼠窟。革命者应当销毁一切保证私有制运转的旧契据；执达吏、公证人、土地测量登记处、契约登记处，连同整个文职官僚班子，都应当被一一「光顾」并「清洗一空」。然而，要完成这一切工作，光有饥肠辘辘的人群是不够的——所需要的是这样的个人：意识到自己的个性，珍视自己的全部权利，决意去赢得这些权利，并且在赢得之后有能力保卫它们。正因为如此，单凭一个生存问题是无力于完成这样一场变革的；也正因为如此，与无政府主义者所要求的生存权一道，才兴起了艺术、科学、哲学的种种问题——他们不得不去研究、去穷究、去阐明的问题；而正是这些问题，造成了无政府主义思想囊括人类科学每一分支的局面。处处都找到了有利于这些思想的论据，处处都站出了以各自的诉求充实其份额、以其专门知识巩固原则的拥护者。人类知识的总和如此浩大，最得天独厚的头脑也只能占有其中一部分；同样，无政府主义（Anarchism）的构想虽然经某些勾勒其基础、描画其纲领的头脑加以凝练，却唯有靠众人的协作、靠每一个人凭其知识的助力，才能得到阐明。而正是这一点赋予它力量，因为正是众人的协作，使它得以总括人类的一切抱负。
+倘若下一次革命把目标局限于物质生活这唯一的问题，它便大有中途受挫之虞，堕落为一场大规模的暴食狂欢；狂欢既散，不出多久，它便会把起义者拱手交到资本主义反动势力的打击之下。所幸，正如我们所承认的，这个今日对工人至关紧要的问题——他们的前途因愈拖愈长的失业期而变得渺茫——并不是下一次革命中将要解决的唯一问题。毫无疑问，无政府主义者为使革命成功而要做的第一件事，便是夺取社会财富，号召被剥夺者（the disinherited）占有仓库、机器和土地；迁入有益健康的地段，捣毁他们今日被迫栖身的那些鼠窟。革命者应当销毁一切保证私有制运转的旧契据；执达吏、公证人、土地测量登记处、契约登记处，连同整个文职官僚班子，都应当被一一“光顾”并“清洗一空”。然而，要完成这一切工作，光有饥肠辘辘的人群是不够的——所需要的是这样的个人：意识到自己的个性，珍视自己的全部权利，决意去赢得这些权利，并且在赢得之后有能力保卫它们。正因为如此，单凭一个生存问题是无力于完成这样一场变革的；也正因为如此，与无政府主义者所要求的生存权一道，才兴起了艺术、科学、哲学的种种问题——他们不得不去研究、去穷究、去阐明的问题；而正是这些问题，造成了无政府主义思想囊括人类科学每一分支的局面。处处都找到了有利于这些思想的论据，处处都站出了以各自的诉求充实其份额、以其专门知识巩固原则的拥护者。人类知识的总和如此浩大，最得天独厚的头脑也只能占有其中一部分；同样，无政府主义（Anarchism）的构想虽然经某些勾勒其基础、描画其纲领的头脑加以凝练，却唯有靠众人的协作、靠每一个人凭其知识的助力，才能得到阐明。而正是这一点赋予它力量，因为正是众人的协作，使它得以总括人类的一切抱负。
 
 ## III Too Abstract / III 过于抽象
 
@@ -357,9 +357,13 @@ Now, the workman, who is paid right along for his labor and consequently runs no
 ===Chinese===
 资产阶级社会（bourgeois society）既以资本为根基，而资本又以货币为代表，经济学家们为了掩盖资本在生产与交换的作业中所扮演的特殊角色，便把一切都化约为资本。男子使妻子受孕、生儿育女，是支出资本；但他也创造资本，因为孩子长大成人之后便是——资本！工人在生产中耗费的肌肉力量——资本！（顺便请注意，工人无论从事何种工作，除了双臂之外，所投入的智力往往还高于承包人；但倘若这样就得为工人算两份资本，而那会使经济学家们的计算陷入窘境，所以他们对此缄口不提。）然而，把人类活动尽数化约为资本，终究解释不了货币资本（money-capital）的来历，于是经济学家们又发现：“货币资本乃是勤勉而节俭之人未曾即刻消费、而留存下来以备将来之需的那一部分劳动。”恰在这里，这笔计算变得有趣起来。凡投入使用的资本，经济学家们斩钉截铁地断言：——
 
-- 它应当产出一笔与其自身价值相等的金额，以便彻底地自我重置；
+-
 
-- 这笔投入使用的资本既然冒着风险，就应当产出一笔剩余价值（surplus value），它代表着弥补上述风险的一笔保险费（insurance-premium）。
+它应当产出一笔与其自身价值相等的金额，以便彻底地自我重置；
+
+-
+
+这笔投入使用的资本既然冒着风险，就应当产出一笔剩余价值（surplus value），它代表着弥补上述风险的一笔保险费（insurance-premium）。
 
 至于工人，他既随时领取劳动报酬、因而不冒任何风险，便仅有权主张第一项要求：所得恰足以补偿他耗费的资本；也就是说，恰足以吃饭、穿衣、安身，并最终修复他耗损的气力。他抚养的孩子，也不该多于其工资盈余所允许的数目。
 
@@ -379,7 +383,7 @@ Would the gentlemen economists, who talk to us of the greater intelligence of th
 Now, let us suppose that the well-situated workman, instead of continuing to invest his savings in values of any kind, sets himself up in business on his own account after he has gathered together a certain amount. This is becoming more and more impossible, thanks to machinery, which requires the concentration of enormous capital and leaves no room for the isolated workman; but we will assume its possibility and suppose that this workman-employer works alone. If the postulate of political economy be true, that every faculty of man is employed capital, and that it produces a fortune for him who puts it into use, here is an individual who invests money-capital, force-capital, and intelligence-capital; having to divide with nobody it will not be long till he sees his money-capital increase tenfold in his hands, and becomes in his turn a millionaire.
 
 ===Chinese===
-经济学家先生们向我们侈谈资本家的智力何等高超，他们可敢断言：那些凭交易所里的一击、凭股票投机与垄断而卷走数百万的人，所耗费的智力也高出百万倍——且不说高于那个在本行堪称艺匠的工人，甚至高于最低贱行当里最卑微的工人？试取一名工人，姑且设他属于最受眷顾之列：与最不受眷顾者相比工资优厚，没有被迫赋闲的时期，也没有疾病。这名工人可过得上那种更宽广的生活——那种本应确保给生产者的生活，好让他在劳动的同时满足身体与智力的需要？废话！他的需要纵然再有限，他也满足不了其中的百分之一。他若想为晚年攒下几个铜板，还必须把需要压缩得更小。而无论他何等吝俭，他永远攒不够足以不再劳动而生活的钱财。他在生产年期里积攒的储蓄，几乎抵不上年老所带来的亏空，除非他继承一笔遗产，或碰上什么与劳动全不相干的意外之财。而每有这样一名受眷顾的工人，又有多少悲惨的人连充饥的东西都没有！机器的发展使剥削者得以裁减人手；失业者愈来愈多，压低了工资，也使被迫赋闲（enforced idleness）的时期成倍增加；疾病又使他们进一步减少，以致“境况宽裕的工资劳动者”（“the wage-earner in good circumstances”）越来越沦为神话；工人非但别指望摆脱苦难，倘若资本主义社会再延续得更久，他只能预期自己陷得更深。
+经济学家先生们向我们侈谈资本家的智力何等高超，他们可敢断言：那些凭交易所里的一击、凭股票投机与垄断而卷走数百万的人，所耗费的智力也高出百万倍——且不说高于那个在本行堪称艺匠的工人，甚至高于最低贱行当里最卑微的工人？试取一名工人，姑且设他属于最受眷顾之列：与最不受眷顾者相比工资优厚，没有被迫赋闲的时期，也没有疾病。这名工人可过得上那种更宽广的生活——那种本应确保给生产者的生活，好让他在劳动的同时满足身体与智力的需要？废话！他的需要纵然再有限，他也满足不了其中的百分之一。他若想为晚年攒下几个铜板，还必须把需要压缩得更小。而无论他何等吝俭，他永远攒不够足以不再劳动而生活的钱财。他在生产年期里积攒的储蓄，几乎抵不上年老所带来的亏空，除非他继承一笔遗产，或碰上什么与劳动全不相干的意外之财。而每有这样一名受眷顾的工人，又有多少悲惨的人连充饥的东西都没有！机器的发展使剥削者得以裁减人手；失业者愈来愈多，压低了工资，也使被迫赋闲（enforced idleness）的时期成倍增加；疾病又使工资进一步减少，以致“境况宽裕的工资劳动者”（“the wage-earner in good circumstances”）越来越沦为神话；工人非但别指望摆脱苦难，倘若资本主义社会再延续得更久，他只能预期自己陷得更深。
 
 现在，姑且假设这位处境优裕的工人不再把积蓄继续投于任何形式的资产，而是在攒起一定数额之后，独立开业，自任其主。由于机器要求巨额资本的集中、再不容孤立的工人立足，这种可能正变得愈来愈小；但我们姑且承认其可能，并假设这位工人兼雇主独自经营。倘若政治经济学的公设当真成立——人的每一种官能都是投入使用之资本，都会为运用它的人产出一笔财富——那么这里就有一个人，同时投入了货币资本、力量资本与智力资本；既然无需与任何人分肥，那么用不了多久，他就会眼见自己的货币资本在手里增至十倍，进而自己也成了百万富翁。
 
@@ -608,13 +612,21 @@ Tattooing.
 ===Chinese===
 此后我们将有机会来解释这一矛盾。眼下且让我们检视一下犯罪学家（criminologists）指定为犯罪性之特征的几种主要异常：
 
-- 旧伤；
+-
 
-- 皮肤的异常；
+旧伤；
 
-- 耳朵与鼻子的异常；
+-
 
-- 文身。
+皮肤的异常；
+
+-
+
+耳朵与鼻子的异常；
+
+-
+
+文身。
 
 ===Original===
 There are many others which seem to us to have no more relation to a person’s mentality than the foregoing, but our ignorance of anatomy does not permit us to discuss them thoroughly. Let us rest content with those we have just enumerated. Wounds:﻿—It is quite evident that a person who bears the marks of old wounds may be something else than a regular criminal, especially if he received those wounds in an accident, while at work, or in risking his life to save one of his fellows. Until now we had believed that criminality consisted rather in giving blows than receiving them; it appears that the contrary is the case for science﻿—that it is he who gets wounded! Brothers, let us bow! As to anomalies of the nose and ears, we have sought in vain for what relation they could have to the brain; we have not found it. But there is better to follow. Lombroso concedes that many cases which he instances as anomalies are frequently found among those whom he calls honest people. These, then, are anomalies tending to become generalities! Till now we had been inclined to believe that an anomaly was a case of departure from the generality. Lombroso’s science tends to prove the contrary. Sad inconsequence, which proves, more than anything else, that men who have gotten astride a hobbyhorse, shut themselves in one corner of science, finish by losing a proper conception of things in their entirety, and have but one object: to include all things under those particular studies which they have embraced.
@@ -646,7 +658,7 @@ For that matter, some few more enlightened savants themselves have not been slow
 Drawn on by the truth of his argument the doctor did not, moreover, hesitate to acknowledge that, very often, it is difficult to distinguish the alleged criminal from the alleged honest man; and that many an individual out of prison ought to be in it, and vice versa. And after having, with the other savants, admitted that man is but the sport of circumstances, according to the sum total of which he acts at any given moment; after having denied free will; after having recognized that justice is but a figment, and is, in fact, nothing but revenge exercised by society, which substitutes itself for the individual wronged, the doctor unfortunately, stops short; after having given utterance to perceptions which bring him very nearly in touch with the Anarchists, he thence comes to the conclusion that present penalties are not severe enough and that they must be increased. He entrenches himself, it is true, behind social preservation. Those acts reputed criminal, he says, shake society; society has the right to defend itself, by substituting itself for individual revenge, and smiting those who trouble it with a penalty severe enough to take away from them any desire to continue. Whence comes this flagrant contradiction between perceptions so broad and conclusions so narrow, since the latter demand the maintenance of what is shown by the premises to be absurd? This contradiction, alas, is not to be ascribed to their authors; it is essentially in the nature of human imperfection. Man cannot be universal. The savant who devotes himself passionately to a study attains prodigies of sagacity in that particular groove of science which he has hollowed out. By deduction after deduction he succeeds in solving the most arduous problems coming under that domain, which he has undertaken the task of cultivating; but as he has not been able to keep abreast in the study of all the sciences, of all social phenomena, the result is that he remains behind the progress of the other sciences; therefore, when he seeks to apply the admirable discoveries which he has made to other human conceptions, it follows that he most frequently applies them wrongly and draws an erroneous conclusion from a truth which he has demonstrated. In fact if the anthropologists who have studied man, analyzed him, and reached some comprehension of his true nature, had studied sociology with equal success, passed all the social institutions which govern us through the sieve of reason, no doubt their conclusions would have been different. Since they have admitted that man acts under the impulse of external influences, they should be led to seek what these influences are. In considering the reputed criminal and his acts, the study of the nature of these acts should necessarily force itself upon their minds and make them seek to find out why they are in antagonism to the laws of society. Here it is that the influence of environment, the prejudices of education, comparative ignorance of scientific questions which they have not studied, unknown to themselves combine to dictate to them conclusions so favorable to the existing order of things. These make it impossible for them, though they recognize that order as bad, though they demand some ameliorations in favor of the disinherited, to conceive anything better outside of authority. Accustomed to stir only with the chain around their necks and under the stings of the whip of power, it seems the more independent ones should certainly like to be rid of these themselves, or that a small minority should; but their conceptions cannot allow that humanity is able to go forward without leading-strings, dungeons, and chains.
 
 ===Chinese===
-话说回来，少数较为开明的学者自己，也并不迟于对刑事学派那些过于异想天开的理论提出批评，并且大获全胜地证明了：硬要加给那些被贴上罪犯标签的人的所谓犯罪性格，是站不住脚的。其中，马努弗里耶（Manouvrier）博士于 1890、1891 年间在人类学学会（Anthropological Society）讲授“犯罪人类学”课程，以令人赞叹的方式驳斥了龙勃罗梭和刑事学派关于所谓天生罪犯的理论。他先证明了那位意大利学者及其模仿者在创立犯罪类型时所依据的观察之虚假——他们取作观察对象的，只是一些早已被监狱生活或反常生存弄走了形的人——随后马努弗里耶指出：人可能具备这样那样的禀性，使之适于这样那样的行为，但凭其头脑或骨骼的构造，他们并非预先注定要去干出那些行为、沦为所谓罪犯的人。某一类禀性依境况之不同，既可以促使人去干一件被目为体面的行为，也同样可以促使人去干一件被目为犯罪的行为。譬如，一副强有力的肌肉组织，在狂怒的一刻可以使一条壮汉变成扼杀者；但它也同样轻易地可以造就出逮捕罪犯的那班警官中的一员。暴烈的禀性、对危险的蔑视、对死亡的毫不在乎——无论是叫人死还是自己去死——既无差别地是罪犯的恶德，也无差别地是对士兵的要求的美德。一种刁猾的天性，倾向于欺诈、狡黠而善钻营，可以造出那个一门心思只想劫掠诈骗的骗子；但这些也正是造就一名出色的警探或预审法官所要求的品质。
+话说回来，少数较为开明的学者自己，也并不迟于对刑事学派那些过于异想天开的理论提出批评，并且大获全胜地证明了：硬要加给那些被贴上罪犯标签的人的所谓犯罪性格，是站不住脚的。其中，马努弗里耶（Manouvrier）博士于 1890、1891 年间在人类学学会（Anthropological Society）讲授“犯罪人类学”课程，以令人赞叹的方式驳斥了龙勃罗梭和刑事学派关于所谓天生罪犯的理论。他先证明了那位意大利学者及其模仿者在创立犯罪类型时所依据的观察之虚假——他们取作观察对象的，只是一些早已被监狱生活或反常生存弄走了形的人——随后马努弗里耶指出：人可能具备这样那样的禀性，使之适于这样那样的行为，但凭其头脑或骨骼的构造，他们并非预先注定要去干出那些行为、沦为所谓罪犯的人。某一类禀性依境况之不同，既可以促使人去干一件被目为体面的行为，也同样可以促使人去干一件被目为犯罪的行为。譬如，一副强有力的肌肉组织，在狂怒的一刻可以使一条壮汉变成扼杀者；但它也同样轻易地可以造就出逮捕罪犯的那班警官中的一员。暴烈的禀性、对危险的蔑视、对死亡的毫不在乎——无论是叫人死还是自己去死——既无差别地是罪犯的恶德，也无差别地是要求于士兵的美德。一种刁猾的天性，倾向于欺诈、狡黠而善钻营，可以造出那个一门心思只想劫掠诈骗的骗子；但这些也正是造就一名出色的警探或预审法官所要求的品质。
 
 这位博士被自己论证的真理带着往前走，于是索性毫不犹豫地承认：所谓罪犯与所谓正派人，往往难以区分；许多身在狱外的人本该蹲进狱里，而有些蹲在狱里的本该在外面。而在与其他学者一同承认了人不过是环境的玩物、随时都依这些环境的总和而行动之后；在否定了自由意志之后；在认识到正义不过是一种虚构、实际上无非是社会取被侵害的个人而代之、代行报复之后——这位博士不幸却到此止步；在道出了这些几乎使他同无政府主义者站到一起的见解之后，他由此得出的结论竟是：现今的刑罚还不够严厉，必须加重。诚然，他躲到了“社会自卫”的背后。他说，那些被目为犯罪的行为动摇着社会；社会有权保卫自己，其方式是取代个人的报复，用一种严厉得足以夺去他们继续为恶之念的刑罚，打击那些搅扰社会的人。见识如此阔大而结论如此狭隘——后者所要求维持的，恰恰是前提已表明为荒谬的东西——这触目的矛盾从何而来？唉，这一矛盾不能归咎于其作者；它本质上植根于人类的不完善之中。人不可能是无所不通的。热忱献身于某一门研究的学者，在他亲手开凿出来的那条科学沟槽之内，能达到敏识的极致。经过一重又一重的演绎，他得以解开他所耕耘的那个领域之内最艰深的难题；但由于他无力在一切科学、一切社会现象的研究上齐头并进，结果便是在其余科学的进展面前落了后；于是，当他试图把自己做出的那些可观的发现应用到别的人类观念上去时，多半就应用错了，从一条他已证明的真理里引出了错误的结论。事实上，倘若那些研究过人、剖析过人、对其真实本性得到了几分理解的学者，也曾以同样的成功研究过社会学，把治理着我们的所有社会制度统统放到理性的筛子上筛过一遍，他们的结论无疑会是另一个样子。他们既已承认人是在外来影响的推动之下行动的，就理应被引着去追问这些影响究竟是什么。在考察所谓的罪犯及其行为时，对这些行为之性质的研究本该自然而然地盘踞他们的头脑，促使他们去查明：这些行为为什么同社会的法律处于对立之中。正是在这里，环境的影响、教育的成见、对他们未曾研究过的那些科学问题的相对无知，在他们自己不知不觉间汇合起来，向他们口授了对现存秩序如此有利的结论。正是这些东西，使他们纵然认识到那个秩序之坏，纵然要求若干有利于被剥夺者（the disinherited）的改良，也无法设想在权威之外还有更好的东西。他们习惯了只有脖子上套着链子、在权力的鞭笞之下才肯动弹；看来，其中较为独立的人自己一定巴不得摆脱这些，或者巴不得让一小撮人摆脱；但他们的观念容不得承认：人类没有学步牵带、没有地牢与锁链也能前进。
 
@@ -658,7 +670,7 @@ You say you make war upon thieves and assassins; but what is a thief, or an assa
 ===Chinese===
 倘若研究一下哪些犯罪最危害社会、最常见、法典主要针对的是哪些，我们很快便会发现：撇开十分罕见、且法官与医生一致认为应当从宽的情欲犯罪不谈，侵犯财产的行为构成了罪案与轻罪中最大的一支。由此便产生了这样一个问题，唯有研究过社会的本质与效应的人才能回答它：“私有制（property）是公正的吗？一种制造出如此众多犯罪的组织，还辩护得住吗？”倘若这一制度作为不可避免的反弹竟牵涉如此众多的犯罪，那它必定非常不合逻辑，必定碾碎了许许多多的利益；而社会契约（social compact）也绝非出自自由而一致的同意，必定已被专横与压迫扭曲。这正是我们在本书中着手要证明的；而一旦社会组织的根本弊病得到承认，我们将以事实证明：要消灭罪犯，就必须消灭滋生他们的社会条件。只要把社会安排成这样：每个个人都确保能满足自己的一切需要；没有什么东西束缚他的自由发展；社会组织中不再有任何可供他利用来奴役其同伴的制度——你们就会看到犯罪销声匿迹。倘若那时还剩下几个孤立的本性，被我们现今的社会腐蚀、败坏到除疯狂之外给不出任何别的原因去犯罪的地步，那么，这样的个案将交由科学来接手，而不是交由刽子手——那资本主义与权威主义社会雇下的刺客——来接手。
 
-你们说你们在向窃贼与杀人犯开战；可是，什么是窃贼，什么是杀人犯？你们会说：是那些自命有权不干有用之事而靠社会供养的人。可是，往你们的社会上扫一眼，你们便会发现它遍地都是窃贼，而且你们的法律非但不去惩罚他们，恰恰是专为保护他们而制定的。社会非但不惩罚懒惰，反而把懒惰奉为理想，把无所事事的快乐颁赏给那些无论用什么手段、只要能不干有用之事却活得优哉游哉便算成功的人。你们把那不幸者当窃贼惩办，他因为没有活干，才冒坐牢之险去抓一块面包平一平饥火；可对那位百万富翁垄断者，你们却脱帽躬身——他倚仗自己的资本，贱价囤购了众人消费所必需的一切，好再以惊人的利润卖还给他们！你们争先恐后、又卑又顺地跑到那位金融家的前厅里去递名帖，而他靠着交易所里的一记操作，毁掉了数以百计的家庭，从这份掠获里养肥了自己！你们惩办那为满足懒惰放纵之嗜好而加害于人的罪犯；可是，若不是你们的社会，又是谁把这懒惰与放纵灌输到他身上的？你们惩罚小打小闹地作案的人，却豢养着整军整师的军队，好把他们派到海外，去对无力自卫的各族人民大规模地作案。至于那些剥削者，他们杀死的不是区区几个人，而是耗尽整整几代人，用过度的劳作把他们压垮，一天一天削减他们的工资，用最早贱的贫困把他们逼进死角——噢，对这样的剥削者，你们却留着你们的敬意，必要时还甘愿把你们社会的全部力量交给他们驱使。还有法律——你们做着它战战兢兢的守卫——当被剥削者苦受够了、抬起头来要求多一点面包、多一点歇息的时候，你们便使这法律俯首去做特权者的恭顺仆人，去对付赤脚贱民那些“不合时宜”的要求。你们惩罚落进你们罗网里的低能者，可那强悍得足以挣破网眼的冒险家——你们却太太平平地放他过去！你们把路过时偷了一只苹果的流浪汉关进监狱，却把你们法律的全套机器交到有产者（proprietor）手里任他支配，好让他能够掠夺那可怜虫——后者不过在那件东西上欠了他几个铜子，而那件东西花去了他成百的劳力，代表着他的部分生命！你们的司法对付衣衫褴褛的窃贼，再严酷也不为过；可它保护的，却是那些对整个阶级、对整个民族作案的人！你们的一切制度，难道不都是为了保障占有者们不受争议地占有他们从被剥夺者手里夺来的东西而设立的？
+你们说你们在向窃贼与杀人犯开战；可是，什么是窃贼，什么是杀人犯？你们会说：是那些自命有权不干有用之事而靠社会供养的人。可是，往你们的社会上扫一眼，你们便会发现它遍地都是窃贼，而且你们的法律非但不去惩罚他们，恰恰是专为保护他们而制定的。社会非但不惩罚懒惰，反而把懒惰奉为理想，把无所事事的快乐颁赏给那些无论用什么手段、只要能不干有用之事却活得优哉游哉便算成功的人。你们把那不幸者当窃贼惩办，他因为没有活干，才冒坐牢之险去抓一块面包平一平饥火；可对那位百万富翁垄断者，你们却脱帽躬身——他倚仗自己的资本，贱价囤购了众人消费所必需的一切，好再以惊人的利润卖还给他们！你们争先恐后、又卑又顺地跑到那位金融家的前厅里去递名帖，而他靠着交易所里的一记操作，毁掉了数以百计的家庭，从这份掠获里养肥了自己！你们惩办那为满足懒惰放纵之嗜好而加害于人的罪犯；可是，若不是你们的社会，又是谁把这懒惰与放纵灌输到他身上的？你们惩罚小打小闹地作案的人，却豢养着整军整师的军队，好把他们派到海外，去对无力自卫的各族人民大规模地作案。至于那些剥削者，他们杀死的不是区区几个人，而是耗尽整整几代人，用过度的劳作把他们压垮，一天一天削减他们的工资，用最卑贱的贫困把他们逼进死角——噢，对这样的剥削者，你们却留着你们的敬意，必要时还甘愿把你们社会的全部力量交给他们驱使。还有法律——你们做着它战战兢兢的守卫——当被剥削者苦受够了、抬起头来要求多一点面包、多一点歇息的时候，你们便使这法律俯首去做特权者的恭顺仆人，去对付赤脚贱民那些“不合时宜”的要求。你们惩罚落进你们罗网里的低能者，可那强悍得足以挣破网眼的冒险家——你们却太太平平地放他过去！你们把路过时偷了一只苹果的流浪汉关进监狱，却把你们法律的全套机器交到有产者（proprietor）手里任他支配，好让他能够掠夺那可怜虫——后者不过在那件东西上欠了他几个铜子，而那件东西花去了他成百的劳力，代表着他的部分生命！你们的司法对付衣衫褴褛的窃贼，再严酷也不为过；可它保护的，却是那些对整个阶级、对整个民族作案的人！你们的一切制度，难道不都是为了保障占有者们不受争议地占有他们从被剥夺者手里夺来的东西而设立的？
 
 ===Original===
 But still more revolting to us are all these hypocritical forms employed to make us consider sacred the theatrical buffooneries, with which the bourgeoisie surround their sinister motives, and which they have not the courage to avow frankly. And what is most revolting to us is the attitude of all these mountebanks who, under pretense of attacking the existing regime, attack only the men who apply its texts and the manner in which they apply them, but take good care to respect the essence itself, making believe that there may be a number of methods of applying the law and that among that number there is but one good one; that among the men who climb into power some may be found honest enough, broad enough in their views, men, in short, the like of whom does not exist, who will be able to disentangle this one good method and make use of it to the satisfaction of all. Truly, we know not which to admire most: the knavery of those who utter these stupidities, or the naivete of those who continue to look up to this farce, the entire weight of which they alone support. It is hard to understand that, amongst the countless number of persons who have undergone the examinations of “justice,” not one has yet been found sufficiently free from prejudice to go and lift up the robes of those who had struck him and show the public that all these togs serve but to mask men subject to the same weaknesses and errors as the rest of humanity, not counting the crimes inspired by their class interests.
@@ -666,7 +678,7 @@ But still more revolting to us are all these hypocritical forms employed to make
 Hence for us Anarchists, who attack authority, legality is one of those hypocritical forms which we must most energetically assail, in order to tear off the tinsel which serves to hide the recantations and the shames of those who govern us. Too long have these mummeries been respected; too long have the people believed that these institutions emanated from some superior essence which, causing them to float in an ethereal sphere, enabled them to soar above human passions. Too long have people believed in men distinct from their fellows, men of a special mould, charged with distributing here below﻿—“from each according to his necessities, to each according to his needs”﻿—that ideal justice which each regards from his own point of view, according to the condition in which he is placed; justice which these men filled as they are with the most backward and superannuated ideas, have codified in order to defend the exploitation and enslavement of the weak by those who have managed to create and force upon others their own predominance. It is time to break with these absurdities and openly attack these worm-eaten institutions whose aim is to lessen human personality; the free man does not admit this claim of individuals arrogating to themselves the right to judge and condemn other individuals. The idea of justice, such as existing institutions imply, has fallen with that of divinity; the one involved the other. The idea of God’s inspiring magistrates with the verdict to be pronounced caused the infallibility of man’s justice to be accepted, as long as the masses were backward enough to believe in a super-terrestrial existence, in some benevolent being existing outside of the material world, busying itself with what went on on our planet, and regulating the actions of all the people who inhabited it. But the belief in God being destroyed, faith in the supernatural having disappeared, human personality alone remaining with all its defects and passions, this inviolability and supreme character which are the essence of divinity, and with which the magistracy re-invested itself in order to keep itself above society, must likewise disappear, and allow those whose eyes have been opened to see what is really hidden by these﻿—oppression and exploitation of one class by another, fraud and violence elevated into a principle and transformed into “social institutions.”
 
 ===Chinese===
-但对我们来说，更为可憎的还是所有这些被用来使我们把那一台台戏台滑稽戏奉为神圣的虚伪形式——资产阶级正是用这些滑稽戏，包裹他们那些不敢坦率承认的阴暗动机。而其中最令我们憎恶的，是这一班江湖骗子的态度：他们装作攻击现存制度，攻击的却只是适用法律条文的人以及他们适用条文的方式，而对制度的本质本身，则小心翼翼地敬而远之；他们假装相信法律可以有好些种适用的办法，而这么多办法里头只有一种是好的；又假装相信在爬上权力的人中间，或许找得到几个足够诚实、见识足够阔大的人——总而言之，是些世上再无第二副模子的人物——能够把那唯一的好办法梳理出来，运用得叫人人满意。说真的，我们不知道更该佩服哪一头：是抛出这些蠢话的人的刁滑，还是继续仰望这出闹剧的人的天真——这闹剧的全部分量，可是单单压在他们自己肩上的。难于理解的是，在受过“正义”审问的数不清的人当中，至今竟没有冒出一个成见洗刷得足够干净的人，肯走过去掀起那些打过他的人的长袍，向公众指明：这一身行头遮掩着的，不过是一群同人类其余部分一样身负重弱与谬误的人，更不必说再加上由他们的阶级利益所怂恿的种种罪行。
+但对我们来说，更为可憎的还是所有这些被用来使我们把那一台台戏台滑稽戏奉为神圣的虚伪形式——资产阶级正是用这些滑稽戏，包裹他们那些不敢坦率承认的阴暗动机。而其中最令我们憎恶的，是这一班江湖骗子的态度：他们装作攻击现存制度，攻击的却只是适用法律条文的人以及他们适用条文的方式，而对制度的本质本身，则小心翼翼地敬而远之；他们假装相信法律可以有好些种适用的办法，而这么多办法里头只有一种是好的；又假装相信在爬上权力的人中间，或许找得到几个足够诚实、见识足够阔大的人——总而言之，是些世上再无第二副模子的人物——能够把那唯一的好办法梳理出来，运用得叫人人满意。说真的，我们不知道更该佩服哪一头：是抛出这些蠢话的人的刁滑，还是继续仰望这出闹剧的人的天真——这闹剧的全部分量，可是单单压在他们自己肩上的。难于理解的是，在受过“正义”审问的数不清的人当中，至今竟没有冒出一个成见洗刷得足够干净的人，肯走过去掀起那些打过他的人的长袍，向公众指明：这一身行头遮掩着的，不过是一群同人类其余部分一样身负软弱与谬误的人，更不必说再加上由他们的阶级利益所怂恿的种种罪行。
 
 因此，对我们这些攻击权威的无政府主义者来说，合法性（legality）正是我们必须最猛烈攻击的那些虚伪形式之一，好撕下那层用来遮掩治理我们者的变节与耻辱的假金箔。这些假面戏被敬奉得太久了；人民相信这些制度发源于某种更高的本质、这本质使它们飘浮在以太之境、从而凌驾于人类情欲之上，也相信得太久了。人们相信有超然于侪辈之外的人、有特殊模子铸出来的人，受命在尘世间分发——“取之于人以其所须，予之于人以其所需”——那种理想正义，也相信得太久了；而对这种正义，人人都是依其所处的境况、从自己的观点来看待的。这种正义，这班满脑子尽是最落后、最陈腐观念的人已把它编纂成典，为的是捍卫那些设法造出自身优势并强加于他人的人对弱者的剥削与奴役。是同这些荒唐东西决裂的时候了，是公开攻击这些以贬损人格为宗旨的蛀空了的机构的时候了；自由的人不承认这样一种僭妄：几个个人擅自把审判并惩罚其他个人的权利抓到自己手里。现存制度所蕴含的那种正义观念，已同神性观念一道倒塌；一方牵动着另一方。只要大众还落后得足以相信超尘世的存在，相信在物质世界之外另有某个乐善的神明，它操心着我们这颗星球上发生的一切，调度着栖居其上的所有人的行动，那么，“上帝把应宣之判词启示给司法官”这一观念，便一直使人接受着人的司法之绝无谬误。可是，对上帝的信仰既已摧毁，对超自然的信心既已消失，只剩下了带着全部缺陷与情欲的人类人格，那么，那种作为神性之本质的不可侵犯性与至高无上性——司法当局（the magistracy）曾重新给自己披上它，好凌驾于社会之上——也必当随之消失，好让睁开了眼睛的人看清这些东西底下真正藏着的是什么：一个阶级对另一个阶级的压迫与剥削，被抬升为原则、被改制成“社会制度”的欺诈与暴力。
 
@@ -675,7 +687,7 @@ Science has helped us to lift the veil; it has furnished us with the weapons whi
 
 
 ===Chinese===
-科学帮助我们揭起了这重帷幕；它向我们提供了武器，帮助我们把这尊巨像剥了个精光。如今它再想有效地掉头后退、企图以形而上学实体「社会」的名义，重建它已从形而上学实体「神」手里夺走的东西，已经太迟了。学者们必须设法把自己所受的资产阶级教育从身上彻底清除干净，以他们研究任何一门专门科学时那样的严格与无私，去研究社会现象。到那时，当他们不再受那些外在于科学的考量或成见的影响时，他们就将不再作出有利于惩办罪犯的结论，而是像我们一样，作出有利于摧毁这样一种社会状态的结论——正是凭着它自身恶劣的组织，在它的怀抱之内，才既有一些人被目为正派，又有另一些人被目为罪犯。
+科学帮助我们揭起了这重帷幕；它向我们提供了武器，帮助我们把这尊巨像剥了个精光。如今它再想有效地掉头后退、企图以形而上学实体“社会”的名义，重建它已从形而上学实体“神”手里夺走的东西，已经太迟了。学者们必须设法把自己所受的资产阶级教育从身上彻底清除干净，以他们研究任何一门专门科学时那样的严格与无私，去研究社会现象。到那时，当他们不再受那些外在于科学的考量或成见的影响时，他们就将不再作出有利于惩办罪犯的结论，而是像我们一样，作出有利于摧毁这样一种社会状态的结论——正是凭着它自身恶劣的组织，在它的怀抱之内，才既有一些人被目为正派，又有另一些人被目为罪犯。
 
 ## X The Influence of Environment / X 环境的影响
 
@@ -873,7 +885,7 @@ Ostensibly it is to punish a band of imaginary marauders and secure our national
 
 向“小利”开战！向一切假“祖国”或“文明”之名发动的战争开战！！须知如今爱国主义既已开始衰颓，这新的诓骗——“文明”——便被大量用来驱使工人，去讨伐那些并无冒犯之心的各族人民——资本家想要剥削的正是他们，而他们唯一的罪过，不过是迟迟未能达到我们业已约定称作当今文明的那种发展程度而已。
 
-像远征突尼斯（Tunis）一类的战争，名义上是为了惩办一伙子虚乌有的流寇、保住我们的国族优势，真正的目标却是为几个来路可疑的阴谋家的腐朽金融勾当开辟一片新的疆土；正是为了给这些吮吸社会收入的寄生虫让出一片自由天地，用捐税从工人身上榨出来的钱才被挥霍在军备上；正是为了从被征服国家里新设的官职中捞取“小利”，这些能让资本家出清积压陈货的新市场才被炮火轰开，健壮的青年一代才被弄得贫弱，一大群年轻人才被送往异乡，死于不适应的气候，或被那些毕竟是在自己家里、只是在保卫属于自己之物的人们屠戮！9
+像远征突尼斯（Tunis）一类的战争，名义上是为了惩办一伙子虚乌有的流寇、保住我们的国族优势，真正的目标却是为几个来路可疑的阴谋家的腐朽金融勾当开辟一片新的疆土；正是为了给这些吮吸社会收入的寄生虫让出一片自由天地，用捐税从工人身上榨出来的钱才被挥霍在军备上；正是为了从被征服国家里新设的官职中捞取“小利”，这些能让资本家出清积压陈货的新市场才被炮火轰开，健壮的青年一代才被弄得贫弱，一大群年轻人才被送往异乡，死于不适应的气候，或被那些毕竟是在自己家里、只是在保卫属于自己之物的人们屠戮！
 
 ===Original===
 War upon these “small profits,” these expeditions to Senegal, Tonkin, the Congo, Madagascar, forever being undertaken in the name of “civilization,” which has nothing to do with such expeditions, that are brigandage, pure and simple! We exalt patriotism at home, and shoot or decapitate, as brigands or pirates, those who are guilty of nothing but defending the soil on which they live, or of having revolted against those who have imposed their rulership upon them in order to exploit and enslave them!9
@@ -882,7 +894,7 @@ But we shall have to return to this question in a special chapter upon colonizat
 
 What did you do in 1871, in the Franco-Prussian war, which terminated for us, as everybody knows, in paying an indemnity of five billion francs? To whose interest was it to pay this indemnity, if not to that of the bourgeoisie alone in order to remain sole master of the power to exploit the “country”? Now, in order to pay this indemnity upon whom did they “draw at sight”? Upon the workers! A loan was made, reimbursement for which was guaranteed by the taxes which had to be levied, and which the workers alone have to pay since they alone work, and since work alone is productive of wealth. Let us pause to admire this sleight-of-hand trick. The bourgeoisie, having to pay the war indemnity, in order to get the Prussians out of power and pocket the taxes themselves, had to borrow the money necessary to pay it; but as this money was not immediately in the pockets of the famishing workers, the capitalists alone subscribed to the loan, thus lending to themselves the money which they needed. But the workers alone will have to toil for ninety-nine years to repay this loan, principal and interest, which never entered their pockets. Behold capitalistic “patriotism” in all its splendor!
 ===Chinese===
-向这些“小利”开战！向这些永远假“文明”之名发动、通往塞内加尔、东京（Tonkin）、刚果、马达加斯加的远征开战——“文明”与这类远征毫无干系，它们是匪行，不折不扣的匪行！我们在国内把爱国主义捧上了天，却把那些其全部罪过不过是保卫自己生息的土地、不过是反抗那些为了剥削他们、奴役他们而把统治强加于他们的人，当作匪徒或海盗枪毙、斩首！
+向这些“小利”开战！向这些永远假“文明”之名发动、通往塞内加尔、东京（Tonkin）、刚果、马达加斯加的远征开战——“文明”与这类远征毫无干系，它们是匪行，不折不扣的匪行！我们在国内把爱国主义捧上了天，却把那些其全部罪过不过是保卫自己生息的土地、不过是反抗那些为了剥削他们、奴役他们而把统治强加于他们的人，当作匪徒或海盗枪毙、斩首！9
 
 不过，这个问题我们还得留待专论殖民的一章再回头来谈；眼下且限于统治阶级的爱国主义。最近的一些事件已把它那全部狰狞的真相揭了个底朝天。我们的军备与防务机密遭人出卖，靠的是陆军部长（minister of war）官署职员的串通；还有最不体面的种种阴谋，就在这数十亿的漩涡里运作，坑的是纳税人的钱袋，害的是国家的安全！政府不去缉拿罪人，反倒设法为他们遮盖，往最无耻的卑劣行径上罩一重遮羞布！10 我们还眼见那些制造业的大冶金商——大半是议员，名单之首还尽是些老军官——当上了卖给外国枪械、大炮、装甲舰、火药及其他爆炸物的军火供应商，把最新式的毁灭性武器交付给他们，全不放在心上：这些东西有朝一日也许会用来打击我们的军队，会助成对我们同胞的屠杀——而这些同胞，正是他们以治理者的身份送上国界去挨枪弹的。拥有我们的铁路、握着我们兵工厂的钥匙、垄断着我们的军需供应的，难道不正是那个犹太银行家与基督教银行家合办的大国际诈骗协会（the Grand International Swindling Association of Jewish and Christian Bankers）吗？噢，资产阶级！从今往后，休要再谈你们的爱国主义了！倘若你们能把你们的“祖国”切成股份零卖，你们是会毫不迟疑地立刻动手的！
 
@@ -931,7 +943,7 @@ But what exasperates you most are the thousand and one minutiae of the trade, th
 And the inspections! No end to these, either. Saturdays the inspection of arms, always with the same observations and epithets of “Dirty soldier”! “Pig”! and similar amenities. For a variation you have examinations as to your cleanliness, when your captain assures himself that your hands and feet are clean! Every month there is something still better﻿—the so-called “hospital inspection;”12 then the pork-butcher of the regiment examines your most private parts! Have delicacy of feeling, and they will make it a laughing stock in the army; your delicacy will soon be crushed under the ignoble paw of your commanders. “The army is the school of equality;” so say the hirelings of the bourgeoisie. Equality in brutalization﻿—yes! But that is not the equality we want.
 
 ===Chinese===
-但最使你恼火的，是这门行当里千千万万的琐节，是种种的干预、种种规程的烦扰。而对那个记恨你的下级军官——或者那个虽不记恨、却本就是个没头脑的畜生的下级军官——来说，每天有的是数不清的机会来挑你的错，叫你忍受种种刁难，他的兽性正以施加这些刁难为乐。点名时，一条背带没有调整好，一颗纽扣比别的多暗了一点，八成是忘了系吊裤带，等等——你就得挨一顿臭骂，外加关禁闭，还有无休无止吹毛求疵的检查！你衣服的每一条缝都要被查看；甚至还要你解开衣裳，让他们检查你的内衣。11
+但最使你恼火的，是这门行当里千千万万的琐节，是种种的干预、种种规程的烦扰。而对那个记恨你的下级军官——或者那个虽不记恨、却本就是个没头脑的畜生的下级军官——来说，每天有的是数不清的机会来挑你的错，叫你忍受种种刁难，他的兽性正以施加这些刁难为乐。点名时，一条背带没有调整好，一颗纽扣比别的多暗了一点，八成是忘了系吊裤带，等等——你就得挨一顿臭骂，外加关禁闭，还有无休无止吹毛求疵的检查！你衣服的每一条缝都要被查看；甚至还要你解开衣裳，让他们检查你的内衣。11 寝室里还有更多花样等着你：床铺没放平——挨一顿臭骂！“床要方正得像台球桌！”这句令人作呕的口头禅成天在你耳边轰响，凡进过兵营的人无不耳熟。你的物品在地板上摆得不够整齐——又是一顿臭骂！而这门艺术的登峰造极，则是让你给挂在床头墙上的那双备用靴的鞋底打蜡，而且还要求钉头上面一点蜡渍也不能沾！
 
 还有那些检查！同样没有个完。星期六检查枪械，总是那几句话、那几个称呼：“脏兵！”“猪！”以及诸如此类的雅意。换个花样，还有清洁检查，届时你的上尉要亲自确认你的手脚是否干净！每个月还有更妙的——所谓“医院检查”12：届时团里的那位杀猪匠要检查你最私密的部位！你若有细腻的羞恶之情，他们就会让它在军队里沦为笑柄；你的细腻，很快就会被上司们卑劣的爪子碾碎。“军队是平等的学堂”——资产阶级的雇仆们如是说。兽化之中的平等——不错！可那不是我们要的平等。
 
@@ -951,7 +963,7 @@ Between times, while there is no inspection in view﻿—usually on Saturday aft
 And when in the evenings, after days thus spent, you feel a desire to chat with your companions in slavery, their conversation is not of a nature to uplift your morals or inspire you with ennobling thoughts. You perceive a group convulsed with laughter; you approach imagining you will hear something instructive: it is some idiot rehashing smutty jokes, neither new nor wittily told. You turn away and fall in with another group of imbruted creatures, who appear to have no pleasures except in recalling the gluttonies they have been indulging in, or in anticipation of the feast they are going to bury themselves in when the paltry bet they have made, (the amount for which was received from their parents) shall have brought in a few cents. Vulgar gluttony and debauchery! Do not try to go beyond these for they will not understand you! Nothing any longer exists outside of these two pleasures. After this are you astonished that, at the end of three years of this regime, so many men come out of the barracks fit for nothing but policemen and detectives? The army is nothing but a school for demoralization; it can produce nothing but spies, drones, and drunkards. Small indeed is the number of those who are unaffected by those three years of brutalization, and even they retain some traces of it for a long time after they have left the army.
 
 ===Chinese===
-间隙里，当没有检查在望的时候——通常在星期六下午——为了给你提提神，营区里还要征调杂役（fatigue-duty）；这活计就是让你在营院里走来走去，把院里能找到的石头石子都捡拢成堆。这桩惬意的消遣做了一个钟头之后，你再回到寝室；那些小石子堆又会被值周的兵扒散，于是下个星期六你再从头来过。军事这门行当，这类妙趣横生的小消遣还多着呢。
+间隙里，当没有检查在望的时候——通常在星期六下午——为了给你提提神，营区里还要征调杂役（fatigue-duty）；这活计就是让你在营院里走来走去，把院里能找到的石头石子都捡拢成堆。这桩惬意的消遣做了一个钟头之后，你再回到寝室；那些小石子堆又会被这一周来来往往的人踩散，于是下个星期六你再从头来过。军事这门行当，这类妙趣横生的小消遣还多着呢。
 
 白天就这样打发过去之后，到了晚上，你想同奴役中的伙伴们聊聊，可他们的谈吐却不是那种能提升你的道德、激发你高尚思想的东西。你看见一群人笑得前仰后合；你凑上前去，以为会听到什么有教益的东西：原来是某个蠢货在翻炒猥亵的笑话，既不新鲜，讲得也不俏皮。你转身走开，又遇上一伙兽化了的生灵，他们似乎除了回味自己纵情大嚼的往事，或盼着那点微不足道的赌注——赌本是从父母那里领来的——赢进几个铜子之后将要埋头鲸吞的那顿酒席之外，再没有别的乐趣。庸俗的饕餮与纵欲！别想超出这两样去谈别的，因为他们听不懂你！在这两种享乐之外，再也不存在任何东西。经过这些，你们还惊讶吗：这样的日子过上三年，这么多人走出兵营，除了当警察和警探（detectives），什么也做不了？军队不过是一所败坏道德的学校；它所能产出的，无非密探、懒汉与酒徒。能不受这三年兽化影响的人确实寥寥无几；就连他们，离开军队之后很久，身上也还留着这段生活的某些痕迹。
 
@@ -1185,7 +1197,7 @@ The bourgeoisie alone is interested in having this transformation take place wit
 ===Chinese===
 我们的社会也是同样的情形：社会组织，以及为捍卫这一组织而创立的各种制度，代表着与进步相对抗的堤障。而另一方面，社会中的一切又都趋向于推翻这些堤障。观念被修正，习惯被改造，逐渐侵蚀着人们对旧日制度的敬畏——这些制度自我维系着，还企图继续支配社会与个人。这种缓慢的离解之功，有时对整整一代人是不可察觉的。风俗的确在消亡，或者某种偏见被磨灭；但这些消亡来得如此缓慢，以至于发生时无人自觉；唯有那些把自己青年时代的风俗同此后一代代青年的风俗加以比较的老者，才察知世道人情已然改变。然而，尽管世道人情已经改变，制度与社会组织却依然如故；它们继续把自己的堤障横在向它们冲击的洪流面前；洪流在堤脚徒然破碎，只满足于从这里或那里卷走一块石头。狂怒的洪流或许能掀出成千上万块这样的石头；可比起堤障那巍峨的躯体，一块石头又算得了什么？什么也算不上——只是，这块石头，波浪把它卷走了，到下一次进攻时，便把它朝它原先被掀下的那堵墙掷去，拿它当攻城槌（battering ram）使，去掀出别的石头，而那些石头又转而化为攻击的工具。这场斗争可以延续数千年；峭壁似乎毫发未损，直到有一天，被掏空了根基的它们在新一波猛攻面前倒塌下来，给得胜的波涛让出一条畅行的通道。
 
-千真万确，我们求之不得的，正是我们社会的演化能以缓慢而连续的方式完成；我们巴不得它毫无震荡地进行；但这并不取决于我们。我们履行我们的宣传（propaganda）职责，播下我们革新思想；这思想就是那滴渗入的水：它溶解矿物质，凿出一条通路，从山脚下涌出。我们能阻止这座山崩塌、能阻止它压断你们指望借此使它更加牢固的那些支柱吗？
+千真万确，我们求之不得的，正是我们社会的演化能以缓慢而连续的方式完成；我们巴不得它毫无震荡地进行；但这并不取决于我们。我们履行我们的宣传（propaganda）职责，播下我们的革新思想；这思想就是那滴渗入的水：它溶解矿物质，凿出一条通路，从山脚下涌出。我们能阻止这座山崩塌、能阻止它压断你们指望借此使它更加牢固的那些支柱吗？
 
 唯独资产阶级（bourgeoisie）一个，才有利害关系要让这场转变毫无颠簸地完成。那么，与其设法让山维持原样、为此给它支上撑柱，他们为什么不帮我们把山铲平，让水得以缓缓流向平原，把无用或有害的物质带走，冲到可以垫高地面的地方，直到地表终于填得齐平呢？愚妄的蠢物啊！他们连一丁点特权也不肯出让。他们同峭壁一样，自以为任凭巨浪冲击也刀枪不入。一个世纪里被人从他们手中硬夺去的那几项让步，于他们又何足挂齿？他们的特权如此浩大，那点亏空几乎感觉不出来。可是波涛已经冲开了缺口；它以从剥削者身上撕下的物质本身重新发起攻击，由此铸成一件武器，来彻底了结他们。我们推动的是演化；倘若演化转变为革命，那就让他们自己、让他们那昏聩的顽抗去承担罪责吧！
 
@@ -1364,11 +1376,19 @@ Increase of taxes upon inheritances and abolition of collateral heirships;
 If we make an additional note of the formation of syndicates and their transformation into cooperative societies for production we shall have listed all the reform baggage of those who seek to transform society by evolution. In quantity it is meager; let us have a look at the quality.
 
 ===Chinese===
-- 所得税；
+-
 
-- 缩短劳动时间并规定最低工资；
+所得税；
 
-- 提高遗产税并废除旁系继承；
+-
+
+缩短劳动时间并规定最低工资；
+
+-
+
+提高遗产税并废除旁系继承；
+
+-
 
 若再补记工团的组建及其向生产合作社的转变，我们便已把那些指望借演化改造社会的人们的全部改革行装开列无遗。论数量，寥寥可数；再来看看成色如何。
 
@@ -1606,7 +1626,7 @@ The great objection which remains consists, then, in assertion that as Anarchism
 ===Original===
 We want to be free: so much the worse for the slaves who, trembling at the idea of losing their chains, rally around their masters; we need not listen to their lamentations, for after all they will be with us when we have become the stronger. We want to be free: so much the worse for those who still want masters, and the more so that the masters usually want none of them except to pit them against others. Yes; the empiricists are those who want to destroy the effects, leaving the causes in existence, those who propose emollients when the operator’s scalpel is needed, those who seek to put the patient asleep, hoping that nature alone will act, while a small operation would relieve the patient immediately. It is surprising how people cheat themselves with words, how aphorisms seem to acquire weight when it is a question of preaching routine and fear of innovation. “One must go forward by carefully feeling one’s way,” they tell us; “humanity never advances by sudden leaps.” They forget that here it is three or four thousand years, for the Latin races only, that these experiments and step-by-step policies have been going on, that the exploited have awaited the realization of the promises made to them, have waxed passionate and struggled to obtain the same reforms forever promised though their situation has in nowise altered. We always suffer from the same evils, and now they propose to apply the same old poultices under the name of “the rational method.” Intelligence has grown, science has broadened, industry has widened to an immeasurable scope; pleasures have been refined and multiplied; but who profits by this progress?﻿—Always the idle, possessing minority! Who famishes in order to produce without profiting thereby?﻿—Always the spoliated masses! Ever since humanity has formed itself into societies, the exploited have made their complaints and lamentations heard; they have struggled without pause or relaxation to obtain concessions from their masters, which might soften their lot; they have prostrated themselves like flunkeys or again stood proudly erect, importuned at times like beggars or again recovered strength when the measure of poverty and oppression, being full, forced them to revolt, making death preferable to their existing condition. And yet this condition has always remained the same. Often their masters have been compelled to make room for them in legislative halls; often they have had to grant the reforms demanded; very often they themselves have been compelled to put restrictions upon their exploitations and authority. Have the governed been less oppressed, the exploited less squeezed? Has not poverty been as intense as ever, wealth concentrated in the hands of a privileged few, day by day becoming fewer?
 ===Chinese===
-我们要自由：那些一想到失去锁链便发抖、因而聚集到主人周围的奴隶，就活该倒霉；我们不必听他们哀叹，因为等到我们成了强者，他们终究会站到我们这边来。我们要自由：那些还想要主人的人也活该倒霉，何况主人们通常要他们，也无非是为了拿他们去跟别人相斗。是的；经验主义者正是那些要摧毁症状、却留着病因的人，那些明明需要操刀者的手术刀、却只肯开缓和剂的人，那些想哄病人入睡、指望自然独自发挥作用的人——其实一场小手术立刻就能让病人解脱。真令人惊讶，人们竟这样用词语自欺：一到了宣讲因循、宣扬畏惧革新的时候，格言警句似乎就平添了分量。“得小心摸索着往前走，”他们告诫我们；“人类从不靠突然的跃进前行。”他们忘了：单就拉丁诸种族而论，这类实验、这类一步一步走的策略，已经进行了三四千年；被剥削者一直在等待兑现许给他们的诺言，为一再许诺的同一些改良激情澎湃、奋起斗争，而他们的处境却毫无改变。我们始终受着同样的祸害，如今他们又提出照旧敷上那些老泥敷剂，名之曰“理性方法”。智力增长了，科学拓宽了，工业扩展到不可限量的地步；享乐变得精致而繁多；可谁从这进步中得了好处？——永远是游手好闲的、占有的少数！谁为了生产而挨饿、自己却一无所得？——永远是被掠夺的大众！自人类结成社会以来，被剥削者的怨诉与哀号就不绝于耳；他们不曾停歇、不曾松劲地斗争，以求主人作出减轻其命运的让步；他们有时像奴颜婢膝之徒一样匍匐在地，有时又傲然挺立；有时像乞丐一样苦苦哀告，有时又在贫困与压迫满溢、迫使他们起义、使他们觉得死胜于现状之际重新恢复了力量。然而这境况始终一如既往。他们的主人常常不得不在立法议事厅里给他们让出席位；常常不得不答应所要求的改良；又常常不得不自己对剥削和权威加以限制。被治者受的压榨少了一些吗？被剥削者被榨取的轻了一些吗？贫困何尝不依旧深重，财富何尝不依旧集中在特权者——一天比一天更少的一小撮——手中？
+我们要自由：那些一想到失去锁链便发抖、因而聚集到主人周围的奴隶，就活该倒霉；我们不必听他们哀叹，因为等到我们成了强者，他们终究会站到我们这边来。我们要自由：那些还想要主人的人也活该倒霉，何况主人们通常要他们，也无非是为了拿他们去跟别人相斗。是的；经验主义者正是那些要摧毁症状、却留着病因的人，那些明明需要操刀者的手术刀、却只肯开缓和剂的人，那些想哄病人入睡、指望自然独自发挥作用的人——其实一场小手术立刻就能让病人解脱。真令人惊讶，人们竟这样用词语自欺：一到了宣讲因循、宣扬畏惧革新的时候，格言警句似乎就平添了分量。“得小心摸索着往前走，”他们告诫我们；“人类从不靠突然的跃进前行。”他们忘了：单就拉丁诸种族而论，这类实验、这类一步一步走的策略，已经进行了三四千年；被剥削者一直在等待兑现许给他们的诺言，为一再许诺的同一些改良激情澎湃、奋起斗争，而他们的处境却毫无改变。我们始终受着同样的祸害，如今他们又提出照旧敷上那些老泥敷剂，名之曰“理性方法”。智力增长了，科学拓宽了，工业扩展到不可限量的地步；享乐变得精致而繁多；可谁从这进步中得了好处？——永远是游手好闲的、占有的少数！谁为了生产而挨饿、自己却一无所得？——永远是被掠夺的大众！自人类结成社会以来，被剥削者的怨诉与哀号就不绝于耳；他们不曾停歇、不曾松劲地斗争，以求主人作出减轻其命运的让步；他们有时像奴颜婢膝之徒一样匍匐在地，有时又傲然挺立；有时像乞丐一样苦苦哀告，有时又在贫困与压迫满溢、迫使他们起义、使他们觉得死胜于现状之际重新恢复了力量。然而这境况始终一如既往。他们的主人常常不得不在立法议事厅里给他们让出席位；常常不得不答应所要求的改良；又常常不得不自己对剥削和权威加以限制。被治者受的压榨少了一些吗？被剥削者被榨取得轻了一些吗？贫困何尝不依旧深重，财富何尝不依旧集中在特权者——一天比一天更少的一小撮——手中？
 ===Original===
 Well, then, to propose to poor wretches to keep on with the experimental method, confining demands to new reforms just as empirical, (since those which would be likely to destroy the generating cause must be renounced for fear of the revolution) is to ask the mass of the workers to consent to be exploited indefinitely, seeing that the experience of the past proves to us that so long as the organic bases of society are unchanged these so-called reforms will always turn to the profit of those who hold wealth and power.
 
@@ -1707,7 +1727,7 @@ For us workers the situation is clear: On one side we have the existing society 
 
 ===Chinese===
 
-我们将是征服者还是被征服者？谁能预见？倘若我们非得等到稳操胜券才去要求我们的权利，我们的解放也许要等上几个世纪。况且，并非我们支配情势；远为常见的是情势裹挟着我们走；我们至多能做到的，是预见它们，以免被洪流吞没。一旦卷入混战，无政府主义者的责任，便是把他们力所能及的全部精力用于把群众带动起来、随他们一同前进。——未来的革命中会有私人复仇之举，会有屠杀与野蛮之行，这是很可能的。不但谁也阻止不了这一点，而且谁也*不应当*去阻止它。倘若宣传者被群众甩在了后面，那就更好。让他们枪毙一切想把革命变成感伤情调的人吧！因为，倘若他们为保全几个受害者而容忍了反动措施，那么他们或许也会容忍另一些措施——那些旨在遏止革命爆发、以防必须消失的制度受到攻击、从而使本该摧毁之物得以幸免的措施。斗争一经开始，感伤情调便再无立足之地；群众应当不理会一切空谈家，毫不留情地碾碎一切拦路的东西。我们所能做的，是从现在起就声明：除掉个别的人，对劳动者意义甚微；他们必须攻击的是种种制度；必须加以挖空、推翻、摧毁的正是这些制度，不留半点残余，以防它们换上别的名目重建。资本主义社会全凭其制度才有力量，也因为它已成功地使工人们相信：保存这些制度与他们利害攸关；因为它已成功地——一半出于工人们自己的意愿，一半出于强力——使他们成了这些制度的捍卫者。单凭自身孤立无援之力，资本家阶级是抵挡不住革命的；他们中间又有多少人会有丝毫抵抗的意志呢？所以，就个人而论，个人并不危险。但倘若革命之日有人成为障碍，那就让暴风雨把他们扫除！倘若私人复仇果真发作，那些使得这种复仇死而复生的人就更倒霉了！他们的恶行必定多到这种地步——毁了他们的等级、废了他们的特权，仍平息不了对他们本人的仇恨；那些留下来捍卫他们的人就更倒霉了！群众永远不会走得太远；只有领袖们才这样想，因为他们畏避道德上或实践上的责任。不要愚蠢的感伤主义，哪怕群众的狂怒失了准头，砸在多少多少无辜者的头上！要压下我们的怜悯，只需想一想今天这个社会的弥诺陶洛斯为了资产阶级那条全能的肚皮每天吞下的成千上万的牺牲品。而这些人当中若有人被吊上路灯柱、在某个街角被敲破脑袋、或被沉进河里，他们不过是收割了他们的阶级所播下的庄稼。他们就更倒霉了！谁不站在人民一边，谁就是与人民为敌。
+我们将是征服者还是被征服者？谁能预见？倘若我们非得等到稳操胜券才去要求我们的权利，我们的解放也许要等上几个世纪。况且，并非我们支配情势；远为常见的是情势裹挟着我们走；我们至多能做到的，是预见它们，以免被洪流吞没。一旦卷入混战，无政府主义者的责任，便是把他们力所能及的全部精力用于把群众带动起来、随他们一同前进。——未来的革命中会有私人复仇之举，会有屠杀与野蛮之行，这是很可能的。不但谁也阻止不了这一点，而且谁也*不应当*去阻止它。倘若宣传者被群众甩在了后面，那就更好。让他们枪毙一切想把革命变成感伤情调的人吧！因为，倘若他们为保全几个受害者而容忍了反动措施，那么他们或许也会容忍另一些措施——那些旨在遏止革命爆发、以防必须消失的制度受到攻击、从而使本该摧毁之物得以幸免的措施。斗争一经开始，感伤情调便再无立足之地；群众应当不理会一切空谈家，毫不留情地碾碎一切拦路的东西。我们所能做的，是从现在起就声明：除掉个别的人，对劳动者意义甚微；他们必须攻击的是种种制度；必须加以挖空、推翻、摧毁的正是这些制度，不留半点残余，以防它们换上别的名目重建。资本主义社会全凭其制度才有力量，也因为它已成功地使工人们相信：保存这些制度与他们利害攸关；因为它已成功地——一半出于工人们自己的意愿，一半出于强力——使他们成了这些制度的捍卫者。单凭自身孤立无援之力，资本家阶级是抵挡不住革命的；他们中间又有多少人会有丝毫抵抗的意志呢？所以，就个人而论，个人并不危险。但倘若革命之日有人成为障碍，那就让暴风雨把他们扫除！倘若私人复仇果真发作，那些使得这种复仇死而复生的人就更倒霉了！他们的恶行必定多到这种地步——毁了他们的等级、废了他们的特权，仍平息不了对他们本人的仇恨；那些留下来捍卫他们的人就更倒霉了！群众永远不会走得太远；只有领袖们才这样想，因为他们畏避道德上或实践上的责任。不要愚蠢的感伤主义，哪怕群众的狂怒失了准头，砸在或多或少无辜者的头上！要压下我们的怜悯，只需想一想今天这个社会的弥诺陶洛斯为了资产阶级那条全能的肚皮每天吞下的成千上万的牺牲品。而这些人当中若有人被吊上路灯柱、在某个街角被敲破脑袋、或被沉进河里，他们不过是收割了他们的阶级所播下的庄稼。他们就更倒霉了！谁不站在人民一边，谁就是与人民为敌。
 
 对我们劳动者来说，局势是一清二楚的：一边是现存社会，连同它那一长串贫困、对明日的悬望、无望纾解的匮乏与苦难——一个令我们窒息的社会：我们的头脑在其中因缺乏光明而病变；在其中，我们不得不把心中一切对美、善、正义与爱的情感，深深压进我们存在的幽暗里；——另一边，是未来！——一个自由、幸福、智识与体魄皆得满足、我们的个性得以完全舒展的理想！我们的选择已经做出。未来的革命无论生出什么来，我们无论遭遇什么，对我们而言都不可能比现今的境况更糟。变革于我们无所可失，而有一切可得。社会束缚着我们；好，那就让我们推翻它。那些在倒塌中被压垮的人就更倒霉了；那是因为他们曾试图躲进它的墙垣之下避身，或死抱着它朽烂的支柱不放。他们本该站到废除主义者（abolitionists）一边的。
 
@@ -1757,7 +1777,7 @@ We proclaim this material fact, that there can be no enfranchisement of humanity
 
 我们自认已经证明改良行不通，既然如此，再向工人们推荐改良，便是有意的欺骗。再者，我们知道情势的力量必将把工人驱向革命：危机、被迫赋闲、机器的发展、政治纠葛，这一切都在合谋把工人抛上街头，迫使他们起而反抗，以申明自己的生存权。既然革命不可避免而一切改良尽属虚妄，那么除了备战这场斗争之外别无他途；我们正是这样做的：径直朝我们的目标进发，而把从他们佯称要纾解的苦难中为自己谋取职位与肥缺的营生，留给那些野心家。
 
-然而就在这里，我们预想到一个反对意见。人们会说：“你们既然承认自己的思想尚未准备好付诸实践，那么，你们要求这一代人为后代诸代去追求一个你们无法向他们保证其立时实现的理想，岂不是在向这一代人宣讲自我克弃吗？”我们绝非宣讲自我克弃；我们只是拒绝在事实面前自欺，也不愿怂恿热心者们自欺。我们把事实如其所是地拿来，加以分析，如此陈述：——一边是一个占有了一切而不肯放弃任何东西的阶级；另一边是一个生产了一切、却一无所有的阶级，它除了下列二者别无出路：要么怯懦地匍匐于剥削者脚下，奴性地等待他们丢一根骨头来啃，把尊严、自豪以及一切足以提振人格的品质丧失净尽；要么起而反抗，斩钉截铁地索要它千跪万拜都讨不到的东西。对于那些只想着一己人格的人、那些不惜任何代价不择手段也要行乐的人，这二者择一并无惬意可言。我们奉劝这些人去屈从现今社会的勒索，去为自己凿出一小块壁龛，走路不必看脚下，压碎挡道的人也不必心惊；这种人与我们毫无共通之处。但对另一些人——他们认为，只有当自己的自由不再妨及最弱小的同伴的自由时，自己才算真正自由；他们要知道自己所沉醉的欢愉并未让某个被剥夺者付出眼泪，才能够感到幸福——我们要对他们说：凡认识到人必须斗争才能获得自由的人，就没有谁是在自我克弃。
+然而就在这里，我们预想到一个反对意见。人们会说：“你们既然承认自己的思想尚未准备好付诸实践，那么，你们要求这一代人为子孙后代去追求一个你们无法向他们保证其立时实现的理想，岂不是在向这一代人宣讲自我克弃吗？”我们绝非宣讲自我克弃；我们只是拒绝在事实面前自欺，也不愿怂恿热心者们自欺。我们把事实如其所是地拿来，加以分析，如此陈述：——一边是一个占有了一切而不肯放弃任何东西的阶级；另一边是一个生产了一切、却一无所有的阶级，它除了下列二者别无出路：要么怯懦地匍匐于剥削者脚下，奴性地等待他们丢一根骨头来啃，把尊严、自豪以及一切足以提振人格的品质丧失净尽；要么起而反抗，斩钉截铁地索要它千跪万拜都讨不到的东西。对于那些只想着一己人格的人、那些不惜任何代价不择手段也要行乐的人，这二者择一并无惬意可言。我们奉劝这些人去屈从现今社会的勒索，去为自己凿出一小块壁龛，走路不必看脚下，压碎挡道的人也不必心惊；这种人与我们毫无共通之处。但对另一些人——他们认为，只有当自己的自由不再妨及最弱小的同伴的自由时，自己才算真正自由；他们要知道自己所沉醉的欢愉并未让某个被剥夺者付出眼泪，才能够感到幸福——我们要对他们说：凡认识到人必须斗争才能获得自由的人，就没有谁是在自我克弃。
 
 我们宣告这一确凿的事实：人类的解放，唯有通过运用我们的诸原则方能实现；究竟是由人类一鼓作气彻底解放自己，还是永远存在一个特权少数，靠牺牲那些为他人生产而死于匮乏者的利益、坐收一切进步之利，这要由人类自己来决定。见到曙光乍现的，会是我们吗？会是这一代人，是紧随其后的一代，还是更晚的一代？我们不知道，也不计较；那必将是胸中怀有足够的精力与勇气、一心想要自由的人——他们自会找到获得自由的道路。
 
@@ -1830,11 +1850,17 @@ Logically, the explanation of the manner of raising children in future society a
 I do not know whether Jean Grave had seen Prof. Lombroso’s article on the “Physiognomy of the Chicago Anarchists,” one of a series on “Criminal Anthropology,” published in the *Monist*, Chicago, April, 1891, wherein he admits in a footnote that his analysis was based upon portraits in Capt. Schaack’s book, which, as he had learned later, were incorrect! —﻿Translator ↩︎
 
 ===Chinese===
-- 我们在此不拟征引所论的事实，因为无意对它们作一番概述，而是更想着重阐明我们所理解的未来家庭。凡愿更深入研究这一问题的读者，可参看勒图尔诺（Letourneau）的《社会学》（*Sociology*）与《家庭的演化》（*Evolution of the Family*）两部著作，以及埃利·雷克吕（Elie Reclus）的《原始民族》（*Primitive Folk*）——书中并载有这几位作者取材来源的引证。 ↩︎
+-
 
-- 按理说，对我们所理解的未来社会中如何养育子女的阐述，本应插在此处；但由于这一问题已在《革命翌日的社会》（*Society on the Morrow of the Revolution*）中论及，我们请读者参看《新社会中的儿童》（“Children in the New Society”）一文。 ↩︎
+我们在此不拟征引所论的事实，因为无意对它们作一番概述，而是更想着重阐明我们所理解的未来家庭。凡愿更深入研究这一问题的读者，可参看勒图尔诺（Letourneau）的《社会学》（*Sociology*）与《家庭的演化》（*Evolution of the Family*）两部著作，以及埃利·雷克吕（Elie Reclus）的《原始民族》（*Primitive Folk*）——书中并载有这几位作者取材来源的引证。 ↩︎
 
-- 我不知道让·格拉弗（Jean Grave）是否见过龙勃罗梭教授的《芝加哥无政府主义者的面相》（“Physiognomy of the Chicago Anarchists”）一文——它是“犯罪人类学”系列文章之一，刊于芝加哥《一元论者》（*Monist*）杂志 1891 年 4 月号；他在文中一条脚注里承认，自己的分析所依据的是沙克（Schaack）上尉书中的画像，而他后来才得知，那些画像并不正确！——译者 ↩︎
+-
+
+按理说，对我们所理解的未来社会中如何养育子女的阐述，本应插在此处；但由于这一问题已在《革命翌日的社会》（*Society on the Morrow of the Revolution*）中论及，我们请读者参看《新社会中的儿童》（“Children in the New Society”）一文。 ↩︎
+
+-
+
+我不知道让·格拉弗（Jean Grave）是否见过龙勃罗梭教授的《芝加哥无政府主义者的面相》（“Physiognomy of the Chicago Anarchists”）一文——它是“犯罪人类学”系列文章之一，刊于芝加哥《一元论者》（*Monist*）杂志 1891 年 4 月号；他在文中一条脚注里承认，自己的分析所依据的是沙克（Schaack）上尉书中的画像，而他后来才得知，那些画像并不正确！——译者 ↩︎
 
 ===Original===
 - 
@@ -1863,15 +1889,25 @@ G. de Molinari, *Political Evolution in the Nineteenth Century*, page 68. ↩︎
 G. de Molinari, *Political Evolution in the Nineteenth Century*, page 68. ↩︎
 
 ===Chinese===
-- 德·莫利纳里（G. de Molinari），《十九世纪的政治演化》（*Political Evolution in the Nineteenth Century*）。此书自在《经济学家杂志》（*Journal des Économistes*）刊布以来，想必已以单行本形式问世。 ↩︎
+-
 
-- 德·莫利纳里，《十九世纪的政治演化》，第 70 页。 ↩︎
+德·莫利纳里（G. de Molinari），《十九世纪的政治演化》（*Political Evolution in the Nineteenth Century*）。此书自在《经济学家杂志》（*Journal des Économistes*）刊布以来，想必已以单行本形式问世。 ↩︎
 
-- 德·莫利纳里，《十九世纪的政治演化》，第 63 页。 ↩︎
+-
 
-- 德·莫利纳里，《十九世纪的政治演化》，第 68 页。 ↩︎
+德·莫利纳里，《十九世纪的政治演化》，第 70 页。 ↩︎
 
-- 德·莫利纳里，《十九世纪的政治演化》，第 68 页。 ↩︎
+-
+
+德·莫利纳里，《十九世纪的政治演化》，第 63 页。 ↩︎
+
+-
+
+德·莫利纳里，《十九世纪的政治演化》，第 68 页。 ↩︎
+
+-
+
+德·莫利纳里，《十九世纪的政治演化》，第 68 页。 ↩︎
 
 ===Original===
 - 
@@ -1895,13 +1931,21 @@ In the United States army this pleasing little ceremony does not take place at r
 The hospital inspection has been abolished in the United States army. —﻿Translator ↩︎
 
 ===Chinese===
-- 这些行径，在当今美国人对菲律宾人的这场残酷战争中，有着足堪匹敌的对应。——校对者 ↩︎
+-
 
-- 自上文写成以来，著名的左拉审判又进一步表明了政府的意图：要让德雷福斯充当其身居高位的一班犹大的替罪羊。——译者 ↩︎
+这些行径，在当今美国人对菲律宾人的这场残酷战争中，有着足堪匹敌的对应。——校对者 ↩︎
 
-- 在美国军队里，这项可爱的小仪式不在点名时举行，而在“检查”时举行；倘若有人因“着装违规”被送进禁闭室，便会被上尉课以罚款，或被处以若干天监禁。——译者 ↩︎
+-
 
-- 医院检查在美国军队中已经废除。——译者 ↩︎
+自上文写成以来，著名的左拉审判又进一步表明了政府的意图：要让德雷福斯充当其身居高位的一班犹大的替罪羊。——译者 ↩︎
+
+-
+
+在美国军队里，这项可爱的小仪式不在点名时举行，而在“检查”时举行；倘若有人因“着装违规”被送进禁闭室，便会被上尉课以罚款，或被处以若干天监禁。——译者 ↩︎
+
+-
+
+医院检查在美国军队中已经废除。——译者 ↩︎
 
 ===Original===
 - 
@@ -1925,13 +1969,21 @@ Wax plays a great role in the army. This reminds us of an officer of a company o
 The sort of paralysis here alluded to is especially prevalent in France, and is technically called *Landry’s Paralysis*. The patient loses control of the urinary organs. —﻿Translator ↩︎
 
 ===Chinese===
-- 我想，这位军官最接近于美国军队中的卫兵军士（sergeant of the guard），不过后者的任期仅有二十四小时。——译者 ↩︎
+-
 
-- 我在此处用美国军队的用语替换了法文原词的译名，因为它们更切合美国士兵。——译者 ↩︎
+我想，这位军官最接近于美国军队中的卫兵军士（sergeant of the guard），不过后者的任期仅有二十四小时。——译者 ↩︎
 
-- 蜡在军队里扮演着重要角色。这使我们想起海军陆战队某连的一位军官，他向部下宣布：军需处既有了盈余，口粮将从次日起增加，而他的职责，就是看着他们拿——*蜡和瓷漆*——给它们添彩！ ↩︎
+-
 
-- 此处暗指的那一类瘫痪症在法国尤为多见，学名称作*兰德里氏瘫痪*（Landry’s Paralysis）。患者会失去对泌尿器官的控制。——译者 ↩︎
+我在此处用美国军队的用语替换了法文原词的译名，因为它们更切合美国士兵。——译者 ↩︎
+
+-
+
+蜡在军队里扮演着重要角色。这使我们想起海军陆战队某连的一位军官，他向部下宣布：军需处既有了盈余，口粮将从次日起增加，而他的职责，就是看着他们拿——*蜡和瓷漆*——给它们添彩！ ↩︎
+
+-
+
+此处暗指的那一类瘫痪症在法国尤为多见，学名称作*兰德里氏瘫痪*（Landry’s Paralysis）。患者会失去对泌尿器官的控制。——译者 ↩︎
 
 ===Original===
 - 
@@ -1960,12 +2012,22 @@ See Chas. Letourneau’s *Origin of Property*. ↩︎
 Readers of Victor Hugo will recollect Cambronne’s answer at Waterloo; those who do not know *Les Misérables* may be informed that Anthony Comstock would not allow me to print it. —﻿Translator ↩︎
 
 ===Chinese===
-- 遗憾的是，作者并未举出这一庞大估计的依据。美国古生物学家柯普（Cope）教授曾当着我的面说过：就目前所知，人类在地球上存在的大致时间为三万二千年。——译者 ↩︎
+-
 
-- 这句谚语多少带着些厨师之国的气味；用我们较为粗豪的盎格鲁-撒克逊话来说，便是：“你替我挠挠背，我也替你挠挠背。”——译者 ↩︎
+遗憾的是，作者并未举出这一庞大估计的依据。美国古生物学家柯普（Cope）教授曾当着我的面说过：就目前所知，人类在地球上存在的大致时间为三万二千年。——译者 ↩︎
 
-- 作者拒斥耶稣会士教义的这种方式，使我想起尤斯图斯·施瓦布（Justus Schwab）对“目的证明手段正当吗？”这一问话的答复。他答道：“*那要看是什么样的目的。*”——译者 ↩︎
+-
 
-- 参见夏尔·勒图尔诺（Chas. Letourneau）的《私有制的起源》（*Origin of Property*）。 ↩︎
+这句谚语多少带着些厨师之国的气味；用我们较为粗豪的盎格鲁-撒克逊话来说，便是：“你替我挠挠背，我也替你挠挠背。”——译者 ↩︎
 
-- 维克多·雨果的读者当会记得康布罗纳在滑铁卢的那句回答；至于不了解《悲惨世界》（*Les Misérables*）的读者，不妨奉告一句：安东尼·康斯托克（Anthony Comstock）是不会允许我把它印出来的。——译者 ↩︎
+-
+
+作者拒斥耶稣会士教义的这种方式，使我想起尤斯图斯·施瓦布（Justus Schwab）对“目的证明手段正当吗？”这一问话的答复。他答道：“*那要看是什么样的目的。*”——译者 ↩︎
+
+-
+
+参见夏尔·勒图尔诺（Chas. Letourneau）的《私有制的起源》（*Origin of Property*）。 ↩︎
+
+-
+
+维克多·雨果的读者当会记得康布罗纳在滑铁卢的那句回答；至于不了解《悲惨世界》（*Les Misérables*）的读者，不妨奉告一句：安东尼·康斯托克（Anthony Comstock）是不会允许我把它印出来的。——译者 ↩︎

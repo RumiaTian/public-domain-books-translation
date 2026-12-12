@@ -22,7 +22,7 @@ They galloped along the face of the tavern, between the door and the soldiers wh
 ===Chinese===
 「哈！」总督尖声叫道。「我明白了！南国各家名门望族的年轻公子，全都到齐了。他们是来捉拿这个卡皮斯特拉诺的诅咒（the Curse of Capistrano），好表一表忠心的！多谢诸位绅士（caballeros）了！只是我可不愿你们当中有哪一位折在这个家伙手里。他不配各位出剑，诸位先生（señores）！
 
-「请诸位退往一侧，赏光压阵，让我的骑兵来收拾这恶棍。再度多谢诸位这一番忠忱的表示，多谢诸位昭示天下：你们拥护法律与秩序及其全部要义，拥护合法的当权当局——」
+「请诸位退往一侧，赏光压阵，让我的骑兵来收拾这恶棍。再度多谢诸位这一番忠忱的表示，多谢诸位昭示天下：你们拥护法律与秩序及其全部要义，拥护合法当局——」
 
 ===Original===
 “Peace!” their leader cried. “Your excellency, we represent power in this section, do we not?”
@@ -36,7 +36,7 @@ They galloped along the face of the tavern, between the door and the soldiers wh
 
 「正是，诸位绅士，」总督说。
 
-「由谁当权、什么样的法律称得上公正，都由我们的各家族说了算，不是么？」
+「由谁当权、什么样的法律称得上公正，都由我们各家族说了算，不是么？」
 
 ===Original===
 “They have great influence,” the governor said.
@@ -216,7 +216,7 @@ There was a moment’s hesitation, and then the battered door was unbarred and o
 “By the saints, he is a caballero!” Gonzales cried.
 
 ===Chinese===
-迟疑了一瞬，那扇伤痕累累的门便下了闩、打了开，佐罗先生挽着小姐走了出来。他在紧贴门口的地方站定，摘下宽边帽（sombrero），向众人深深一躬。
+迟疑了一瞬，那扇伤痕累累的门便下了闩、打了开来，佐罗先生挽着小姐走了出来。他在紧贴门口的地方站定，摘下宽边帽（sombrero），向众人深深一躬。
 
 「诸位绅士，日安！」他朗声喊道。「中士，你错失了那笔赏金，我深以为憾；不过我会关照客栈的老板，把那笔赏金的数目记到你和你手下人的名下。」
 

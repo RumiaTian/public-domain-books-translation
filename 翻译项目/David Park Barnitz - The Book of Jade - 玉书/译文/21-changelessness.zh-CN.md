@@ -28,13 +28,14 @@ When that thou liest quietly inurn’d
  For love of whose white face all men have burn’d;
 
 ===Chinese===
+
 当你安然入殓，静卧于
 
  神圣大地的幽暗怀抱，
 
  化作一堆细腻的灰烬，
 
- 曾为那素白容颜倾倒的众生皆已燃尽；
+ 凡人都曾为爱慕那素白容颜而心如火焚；
 
 ===Original===
 Then in the earth, O beautiful white love,

@@ -106,13 +106,14 @@ This reception of the old man’s statement reduced him to silence, and it requi
 “W’en I wuz a young man,” began Julius, when I had finally prevailed upon him to tell us the story, “dat club-footed nigger﻿—his name is Primus﻿—use’ ter b’long ter ole Mars Jim McGee ober on de Lumbe’ton plank-road. I use’ ter go ober dere ter see a ’oman w’at libbed on de plantation; dat’s how I come ter know all erbout it. Dis yer Primus wuz de livelies’ han’ on de place, alluz a-dancin’, en drinkin’, en runnin’ roun’, en singin’, en pickin’ de banjo; ’cep’n’ once in a w’ile, w’en he’d ’low he wa’n’t treated right ’bout sump’n ernudder, he’d git so sulky en stubborn dat de w’ite folks couldn’ ha’dly do nuffin wid ’im.
 
 ===Chinese===
+
 「不肯，」我答道，「我看你很难让我们相信这种事。」
 
 「哎呀，朱利叶斯大叔！」安妮正色道，「多么可笑的胡话！」
 
 老人的话落得这般对待，顿时哑口无言；我费了好一番外交手腕，才劝得他肯赐予一番解释。眼看一个漫长而乏味的下午横在面前，实在没什么吸引力，能有一段种植园传说来解一解安息日的沉闷，我正求之不得。
 
-「俺年轻那会儿，」朱利叶斯终于被我们劝动，讲起故事来，「那个拐脚的黑人——他名叫普里默斯（Primus）——从前往在伦伯顿木板路那头的老吉姆·麦吉（Jim McGee）老爷家。俺那时候常上那边去看住在庄上的一个女人；这些事俺就是这样得知的。这位普里默斯是庄上最活泛的劳力，成天又跳舞，又喝酒，又到处串门子，又唱歌，又拨班卓琴；只是隔三差五，赶上他觉得什么事上头没受着公道对待，就会闷头犟脑，闹得白人们几乎拿他没办法。
+「俺年轻那会儿，」朱利叶斯终于被我们劝动，讲起故事来，「那个拐脚的黑人——他名叫普里默斯（Primus）——从前归住在伦伯顿木板路那头的老吉姆·麦吉（Jim McGee）老爷所有。俺那时候常上那边去看住在庄上的一个女人；这些事俺就是这样得知的。这位普里默斯是庄上最活泛的劳力，成天又跳舞，又喝酒，又到处串门子，又唱歌，又拨班卓琴；只是隔三差五，赶上他觉得什么事上头没受着公道对待，就会闷头犟脑，闹得白人们几乎拿他没办法。
 
 ===Original===
 “It wuz ’gin’ de rules fer any er de han’s ter go ’way fum de plantation at night; but Primus didn’ min’ de rules, en went w’en he felt lack it; en de w’ite folks purten’ lack dey didn’ know it, fer Primus was dange’ous w’en he got in dem stubborn spells, en dey’d ruther not fool wid ’im.
@@ -258,7 +259,8 @@ This reception of the old man’s statement reduced him to silence, and it requi
 “De cunjuh man hadn’ mo’ d’n come th’oo good, befo’ he wuz tuk sick wid a col’ w’at he kotch kneelin’ on de groun’ so long at de mou’ners’ bench. He kep’ gittin’ wusser en wusser, en bimeby de rheumatiz tuk holt er ’im, en drawed him all up, ’tel one day he sont word up ter Mars Jim McGee’s plantation, en ax’ Pete, de nigger w’at tuk keer er de mules, fer ter come down dere dat night en fetch dat mule w’at his marster had bought fum de po’ w’ite man dyoin’ er de summer.
 
 ===Chinese===
-「巫师的好日子还没过几天，就病倒了，得的是风寒——因为在悔罪凳前跪得太久，跪出来的。他的病一天重似一天，不久风湿又缠上身，把他整个人抽缩作一团；终于有一天，他捎话到吉姆·麦吉老爷的庄园上，请求皮特（Pete）——就是照料骡马的那个黑人——当天夜里下他那儿去一趟，把他主人夏天从穷白人手里买来的那头骡子也一并牵来。
+
+「巫师刚信教得救没几天，就病倒了，得的是风寒——因为在悔罪凳前跪得太久，跪出来的。他的病一天重似一天，不久风湿又缠上身，把他整个人抽缩作一团；终于有一天，他捎话到吉姆·麦吉老爷的庄园上，请求皮特（Pete）——就是照料骡马的那个黑人——当天夜里下他那儿去一趟，把他主人夏天从穷白人手里买来的那头骡子也一并牵来。
 
 ===Original===
 “Pete didn’ know w’at de cunjuh man wuz dribin’ at, but he didn’ daster stay way; en so dat night, w’en he’d done eat his bacon en his hoe-cake, en drunk his ’lasses-en-water, he put a bridle on de mule, en rid ’im down ter de cunjuh man’s cabin. W’en he got ter de do’, he lit en hitch’ de mule, en den knock’ at de do’. He felt mighty jubous ’bout gwine in, but he was bleedst ter do it; he knowed he couldn’ he’p ’isse’f.

@@ -12,7 +12,8 @@ There was no escape for Hypatia; pride forbade her to follow her own maidenly in
 "May Athene befriend you this day, Hypatia!" said Pelagia with her sweetest smile. "I have brought my guards to hear somewhat of your wisdom this afternoon. I am anxious to know whether you can teach them anything more worth listening to than the foolish little songs which Aphrodite taught me, when she raised me from the sea-foam, as she rose herself, and named me Pelagia."
 
 ===Chinese===
-那天午后，希帕蒂娅正穿过院落往讲学堂去，半道上便被一队人马拦住了去路——约莫二十来个哥特男女，为首的正是佩拉吉娅本人，浑身上下珠光宝气，肩披丽纱，骑着一头雪白的骡子，好不风光；她身旁骑着的是阿玛尔，他那两条长腿，活像北欧人「群·罗尔夫」（Gang-Rolf）一样，几乎要蹭着地面，把他那一身沉甸甸的分量压在一匹娇小的柏柏尔马上——这已是亚历山大城里所能寻觅到的、最差强人意的坐骑，聊以替代他故土那些高大的黑色战马。
+
+那天午后，希帕蒂娅正穿过院落往讲学堂去，半道上便被一队人马拦住了去路——约莫二十来个哥特男女，为首的正是佩拉吉娅本人，浑身上下珠光宝气，肩披丽纱，骑着一头雪白的骡子，好不风光；她身旁骑着的是阿玛尔，他那两条长腿，活像北欧人「步行者罗尔夫」（Gang-Rolf）一样，几乎要蹭着地面，把他那一身沉甸甸的分量压在一匹娇小的柏柏尔马上——这已是亚历山大城里所能寻觅到的、最差强人意的坐骑，聊以替代他故土那些高大的黑色战马。
 
 一行人径直而来，身后跟着一群又惊又羡的闲汉，一直簇拥到博物院门前，方才停步下马，由随行的奴仆牵过骡马去照管。
 
@@ -78,13 +79,14 @@ In an instant every Goth had followed his example: more than one following it up
 "If I take in gold I pay in iron," answered Wulf, drawing half out of its sheath the huge broad blade, at the ominous brown stains of which the studentry recoiled; and the whole party swept into the empty lecture-room, and seated themselves at their ease in the front ranks.
 
 ===Chinese===
+
 转眼之间，每个哥特人都依样而为：不止一人顺手又把手镯、项链摔到某个倒霉的「假哲学家」脸上。
 
 「我没有夫人，年轻的朋友们，」老沃尔夫用一口颇为不错的希腊语说道，「也不欠你们什么：所以我的钱我自己留着，正如你们本也可以留着你们的钱一样；你也是一样啊，老斯密德，你要是跟我一样精明，也该如此。」
 
 「别小气呀，亲王，为了哥特人的体面嘛，」斯密德笑道。
 
-「我要收金子，就用铁来偿还，」沃尔夫答道，一面把那柄宽阔的大刀从鞘里抽出半截——刀上那 ominous 的褐色斑痕令学子们纷纷倒退；于是这一行人便长驱直入空荡荡的讲堂，大模大样地在最前排落了座。
+「我要收金子，就用铁来偿还，」沃尔夫答道，一面把那柄宽阔的大刀从鞘里抽出半截——刀上那不祥的褐色斑痕令学子们纷纷倒退；于是这一行人便长驱直入空荡荡的讲堂，大模大样地在最前排落了座。
 
 ===Original===
 Poor Hypatia! At first she determined not to lecture—then to send for Orestes—then to call on her students to defend the sanctity of the Museum; but pride, as well as prudence, advised her better; to retreat would be to confess herself conquered—to disgrace philosophy—to lose her hold on the minds of all waverers. No! she would go on and brave everything, insults, even violence; and with trembling limbs and a pale cheek, she mounted the tribune and began.
@@ -244,6 +246,7 @@ Philammon, after the fashion of young men in fear, rushed desperately into the s
 "No. So we may as well change the subject for the present,"—and he began overwhelming the old man with inquiries about himself, Pambo, and each and all of the inhabitants of the Laura to which Arsenius, to the boy's infinite relief, answered cordially and minutely, and even vouchsafed a smile at some jest of Philammon's on the contrast between the monks of Nitria and those of Scetis.
 
 ===Chinese===
+
 菲拉蒙依照那些心中有惧的少年的脾气，自己孤注一掷地闯到这话题上去，正因为他怕阿尔塞尼乌斯不慌不忙地先提起它。
 
 「是的，那异教女子的讲学堂。您来此之前，自然已经见过区利罗了？」
@@ -254,7 +257,7 @@ Philammon, after the fashion of young men in fear, rushed desperately into the s
 
 「我可曾说过，我信了我可能听来的那些话？」
 
-「没有——那么，既然那些话全是些单纯的、彻头彻尾的谎话，这话题也就不必再提了。这并不是说，我 dearest 的父亲，您若有任何问题要问我，我不会乐意回答——」
+「没有——那么，既然那些话全是些单纯的、彻头彻尾的谎话，这话题也就不必再提了。这并不是说，我最亲爱的父亲，您若有任何问题要问我，我不会乐意回答——」
 
 「我可曾问过一句么，我的孩子？」
 
@@ -376,13 +379,14 @@ The little porter turned very red, and Philammon did so likewise; but he remembe
 Both stood silent.
 
 ===Chinese===
+
 「是了，是了。……唉！」老人自言自语道，「这世上的掌权者，何曾知道自己手中的权力！他们漫不经心地动一动指头，便忘了那指头可能碾死几百个他们从未听过名字的人——而他们每一个人的灵魂，在上帝眼中都与区利罗本人一般宝贵。」
 
 「怎么了，父亲？」菲拉蒙问道。「您似乎为这女子动了很深的情。……」
 
 「她是米利暗的奴婢？」
 
-「这四年以来，是她的 freedwoman，已获释放的释奴，」看门人说。「那位好夫人——自有她一番绝妙的道理，虽然这些道理在哲学的头脑看来不甚明了——认为把她放到亚历山大这个共和国里去自谋生路，倒也不错。」
+「这四年以来，是她已获释的释奴（freedwoman），」看门人说。「那位好夫人——自有她一番绝妙的道理，虽然这些道理在哲学的头脑看来不甚明了——认为把她放到亚历山大这个共和国里去自谋生路，倒也不错。」
 
 「上帝可怜她！那么你们确信米利暗已不在亚历山大城了？」
 
@@ -750,6 +754,7 @@ In vain the hapless shepherd of the people attempted to drive on. The apparitors
 "Do you fancy we have forgotten Hieracas?" cried a voice from the rear; and at that name, yell upon yell arose, till the mob, gaining courage from its own noise, burst out into open threats. "Revenge for the blessed martyr Hieracas!" "Revenge for the wrongs of the Church!" "Down with the friend of Heathens, Jews, and Barbarians!" "Down with the favourite of Hypatia!" "Tyrant!" "Butcher!" And the last epithet so smote the delicate fancy of the crowd, that a general cry arose of "Kill the butcher!" and one furious monk attempted to clamber into the chariot. An apparitor tore him down, and was dragged to the ground in his turn. The monks closed in. The guards, finding the enemy number ten to their one, threw down their weapons in a panic, and vanished; and in another minute the hopes of Hypatia and the gods would have been lost forever, and Alexandria robbed of the blessing of being ruled by the most finished gentleman south of the Mediterranean, had it not been for unexpected succour; of which it will be time enough, considering who and what is in danger, to speak in a future chapter.
 
 ===Chinese===
+
 「你们若不许我前行，众位圣洁的弟兄，」俄瑞斯忒斯强作镇定地说道，「那么，我掉头回去，大约也不算有违教会的法规吧。别揪着马头不放。究竟，看在上帝份上，你们要怎样？」
 
-「你以为我们忘了希拉克斯么？」后面有人喊了一声；一提起这名字，叫骂之声便此起彼伏地响了起来，直至暴民们从自己的喧嚣里壮起了胆，公然发出了威胁。「为蒙福的殉道者希拉克斯报仇！」「为教会所受的冤屈报仇！」「打倒异教徒、犹太人和蛮子的朋友！」「打倒希帕蒂娅的宠臣！」「暴君！」「屠夫！」这最后一个称呼如此切中了人群的妙想，以至于众人齐声高呼「杀了那屠夫！」一个狂怒的修士竟试图爬上车主。一个扈卫把他扯了下来，自己却也跟着被拖倒在地。修士们围拢上来。扈卫们见敌人十倍于己，惊慌失措地抛下兵器，四散逃命；若不是意外之援及时赶到，再过一分钟，希帕蒂娅和众神的指望便要永永远远地断送，亚历山大城也要失去那项福分——受地中海以南最风雅的君子所治理——然而鉴于此刻身陷险境的是何等人物、何等大事，这桩救援之事，留待下一章再表，也为时不迟。
+「你以为我们忘了希拉克斯么？」后面有人喊了一声；一提起这名字，叫骂之声便此起彼伏地响了起来，直至暴民们从自己的喧嚣里壮起了胆，公然发出了威胁。「为蒙福的殉道者希拉克斯报仇！」「为教会所受的冤屈报仇！」「打倒异教徒、犹太人和蛮子的朋友！」「打倒希帕蒂娅的宠臣！」「暴君！」「屠夫！」这最后一个称呼如此切中了人群的妙想，以至于众人齐声高呼「杀了那屠夫！」一个狂怒的修士竟试图爬上车驾。一个扈卫把他扯了下来，自己却也跟着被拖倒在地。修士们围拢上来。扈卫们见敌人十倍于己，惊慌失措地抛下兵器，四散逃命；若不是意外之援及时赶到，再过一分钟，希帕蒂娅和众神的指望便要永永远远地断送，亚历山大城也要失去那项福分——受地中海以南最风雅的君子所治理——然而鉴于此刻身陷险境的是何等人物、何等大事，这桩救援之事，留待下一章再表，也为时不迟。

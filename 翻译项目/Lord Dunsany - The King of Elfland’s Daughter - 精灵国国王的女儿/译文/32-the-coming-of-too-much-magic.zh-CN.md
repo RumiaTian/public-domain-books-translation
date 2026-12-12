@@ -54,7 +54,7 @@ Then Guhic rose slowly up and stood by that table. And trolls were gibbering lik
 ===Chinese===
 于是古希克缓缓站起身来，立在那张桌旁。远处的阁楼里，巨怪们像蝙蝠一般叽叽咕咕，苍白的沼泽灯火闪烁不定，有影子在黑暗中潜行：它们那细碎的足音一阵阵传入坐在内室里的那十二个人的耳中。古希克说道：「我们当初所求的，不过是一点点魔法。」一阵叽咕声清清楚楚地从巨怪那边涌了过来。接着他们争论了一阵，当年——奥利安的祖父尚为厄尔领主之时——他们究竟想要多少魔法。待他们终于议出一策时，这便是古希克的计策。
 
-「倘若我们无法让我们的奥利安领主回心转意，」他说，「既然他的双目已转向精灵国，那就让我们整个议会上山，到女巫齐龙德尔泽尔（Ziroonderel）那里去，把我们的苦衷向她陈明，求她赐一道咒，用来对付这过多的魔法。」
+「倘若我们无法让我们的奥利安领主回心转意，」他说，「既然他的双目已转向精灵国，那就让我们整个议会上山，到女巫齐龙德尔泽尔那里去，把我们的苦衷向她陈明，求她赐一道咒，用来对付这过多的魔法。」
 
 ===Original===
 And at the name of Ziroonderel the twelve took heart again; for they knew that her magic was greater than the magic of flickering lights, and knew there was not a troll or thing of the night but went in fear of her broom. They took heart again and quaffed Narl’s heavy mead, and refilled their mugs and praised Guhic.
@@ -132,7 +132,7 @@ She eyed him silently with a catlike glow increasing in her eyes. And when she n
 
 「哦，女巫婆婆，」他说，「您难道不肯赐我们一道咒，来护佑我们的家宅、抵御魔法么？」
 
-「偏不！」她嘶声道。「偏不！凭扫帚、凭星辰、凭夜骑起誓！你们要夺走大地那自古承袭的传家之宝么？你们要取走她的珍藏，让她赤条条地去受她那些同侪星球的嗤笑么？我们若没有魔法，实在可怜得很；而我们所藏甚丰，连黑暗与太虚都妒羡我们。」她从坐着的地方探身向前，把手杖往地上一顿，以她那凶悍而凝定不瞬的双目仰视着纳尔的脸。「我宁可，」她说，「给你们一道对抗水的咒，叫全世界都口渴，也不愿给你们一道对抗溪流之歌的咒——那溪流的歌，黄昏在山脊之上隐约可闻，对清醒之耳太过微茫，是一缕穿行于梦境之中的歌，借它我们得知河灵（spirits of rivers）们往昔的战争与失落之爱。我宁可给你们一道对抗面包的咒，叫全世界都挨饿，也不愿给你们一道对抗麦之魔法的咒——那魔法盘桓于七月月光之下的金色洼地，在那些温暖的短夜之中，不知有多少人所一无所知的生灵在其中游荡。我可以给你们对抗安逸与衣裳、食物、居所与温暖的咒，我当真愿意这么做，也不愿从大地这些可怜的田亩之上撕去那魔法——那对他们是一道足以抵御太虚之寒的宽大斗篷，是一件足以抵挡虚无之嗤笑的华美衣裳。
+「偏不！」她嘶声道。「偏不！凭扫帚、凭星辰、凭夜骑起誓！你们要夺走大地那自古承袭的传家之宝么？你们要取走她的珍藏，让她赤条条地去受她那些同侪星球的嗤笑么？我们若没有魔法，实在可怜得很；而我们所藏甚丰，连黑暗与太虚都妒羡我们。」她从坐着的地方探身向前，把手杖往地上一顿，以她那凶悍而凝定不瞬的双目仰视着纳尔的脸。「我宁可，」她说，「给你们一道对抗水的咒，叫全世界都口渴，也不愿给你们一道对抗溪流之歌的咒——那溪流的歌，黄昏在山脊之上隐约可闻，对清醒之耳太过微茫，是一缕穿行于梦境之中的歌，借它我们得知河灵们往昔的战争与失落之爱。我宁可给你们一道对抗面包的咒，叫全世界都挨饿，也不愿给你们一道对抗麦之魔法的咒——那魔法盘桓于七月月光之下的金色洼地，在那些温暖的短夜之中，不知有多少人所一无所知的生灵在其中游荡。我可以给你们对抗安逸与衣裳、食物、居所与温暖的咒，我当真愿意这么做，也不愿从大地这些可怜的田亩之上撕去那魔法——那对它们是一道足以抵御太虚之寒的宽大斗篷，是一件足以抵挡虚无之嗤笑的华美衣裳。
 
 ===Original===
 “Go hence. To your village go. And you that sought for magic in your youth but desire it not in your age, know that there is a blindness of spirit which comes from age, more black than the blindness of eye, making a darkness about you across which nothing may be seen, or felt, or known, or in any way apprehended. And no voice out of that darkness shall conjure me to grant a spell against magic. Hence!”

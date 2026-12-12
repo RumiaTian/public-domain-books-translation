@@ -24,7 +24,8 @@ Sir Maurice swept in. He gave his cloak and hat to Moggat and walked to the libr
 Sir Maurice opened the door and disappeared.
 
 ===Chinese===
-一位高个绅士颇用力地按响了托马·杰坦先生宅门的门铃。开门的照旧是那个蔫头耷脑的莫加特。
+
+一位高个绅士颇用力地按响了托马斯·杰坦先生宅门的门铃。开门的照旧是那个蔫头耷脑的莫加特。
 
 “你家主人呢，莫加特？”来客劈头就问。
 
@@ -39,8 +40,6 @@ Sir Maurice opened the door and disappeared.
 “是，老爷。”
 
 莫里斯爵士推门而入，人影消失在门后。
-
----
 
 ===Original===
 Thomas was seated at his desk, but at the sound of the opening door he turned.
@@ -96,7 +95,8 @@ he read aloud.
 “ ‘I do trust that you are enjoying your Customary Good Health and that these fogs and bitter winds have not permeated so far as to Little Fittledean. As you will observe by the above written address, I have returned to this most barbarous land. For how long I shall allow myself to be persuaded to remain I cannot tell you, but after the affinity of Paris and the charm of the Parisians, London is quite insupportable. But for the present I remain, *malgré tout*. You will forgive me, I know, that I do not come to visit you at the Pride. The mere thought of the country at this season fills me with incalculable dismay. So I suggest, dear Father, that you honour me by enlivening with your presence this house that I have acquired from Sir Humphrey Grandcourt. Some small entertainment I can promise you, and my friends assure me that the culinary efforts of my *chef* are beyond compare. An exaggeration, believe me, which one who has tasted the wonders of a Paris *cuisine* will easily descry. I have to convey to you the compliments of M. de Château-Banvau and others. I would write more but that I am in labour with an ode. Believe me, Dear Father, thy most devoted, humble, and obedient son﻿—Philippe.’ ”
 
 ===Chinese===
-“‘我至爱的父亲大人：’
+
+“‘我至爱的父亲大人：’”
 
 他高声念道。
 

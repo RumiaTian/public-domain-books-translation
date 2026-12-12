@@ -1,4 +1,4 @@
-## XXII
+## XXII / 第二十二章
 
 ===Original===
 My story draws towards its close, and of mystery or of sudden peril it has little more to tell. Upon one point, the most vital to me, let me not give the reader a moment’s suspense. My wife did not die of poison, had not been poisoned, had not been ill, had not sent that telegram. What had happened was this: on one single occasion she had not despatched her own message herself; through the misunderstanding or too prompt courtesy of her host’s butler, the telegram which she had written had been taken by a messenger, and it had fallen into the hands of the enemy’s watchful emissary. It had revealed to him the password which my wife used to me; and in its place there had gone over the wires a message which would indeed have called me back at any stage of the pursuit, but which was fated to arrive neither sooner nor later than the moment when it must destroy Vane-Cartwright’s last hope of escape.

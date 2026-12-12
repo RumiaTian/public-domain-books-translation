@@ -12,9 +12,10 @@ The changes of fortune and vicissitudes of war made you my conqueror. When my la
 The story of my life is told in the following pages: it is intimately connected, and in some measure, identified, with a part of the history of your own: I have, therefore, dedicated it to you.
 
 ===Chinese===
+
 译文。
 
-致阿特金森将军：
+致 H·阿特金森准将：
 
 先生——
 

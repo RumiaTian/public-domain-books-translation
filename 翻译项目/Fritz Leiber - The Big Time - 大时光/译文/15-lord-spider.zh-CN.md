@@ -10,8 +10,6 @@
 > 黑腿的蜘蛛们，
 > 心是地狱的红。
 
----
-
 ===Original===
 “Jesu!” I turned and Sid’s face was sticking through the screen like a tinted bas-relief hanging on a gray wall and I got the impression he had peered unexpectedly through a slit in an arras into Queen Elizabeth’s bedroom.
 
@@ -48,9 +46,7 @@ At first I couldn’t figure out who he could be talking to, but I swear I never
 
 起初我猜不出他可能在跟谁讲话，可我发誓，我从没听他用过这般宫廷式的谄媚嗓音，那么洪亮，却又盛满敬畏，底下还压着一层——没错——赤裸裸的恐惧。
 
-「大人，您这般光临鄙所，我上上下下涨满了惶恐，」他说。「我说『鄙』，也说我自己：我一直为您尽心梳妆，做梦也不敢想您竟肯屈尊......却也明知您的眼睛确实始终看顾着我......虽然我不过是漂泊在群阳之间的一撮可怜尘土......我自贬自抑。求您示下：小人何以效劳，老爷？我甚至不知该怎样称呼您才最合体统，大人......大王......蜘蛛皇帝！」
-
----
+「大人，您这般光临鄙所，我上上下下涨满了惶恐，」他说。「我说『鄙』，也说我自己：我一直为您尽心梳妆，做梦也不敢想您竟肯屈尊……却也明知您的眼睛确实始终看顾着我……虽然我不过是漂泊在群阳之间的一撮可怜尘土……我自贬自抑。求您示下：小人何以效劳，老爷？我甚至不知该怎样称呼您才最合体统，大人……大王……蜘蛛皇帝！」
 
 ===Original===
 I felt like I was getting very small, but not a bit less visible, worse luck, and even with the Change Winds inside me to give me courage, I thought this was really too much, coming on top of everything else; it was simply unfair.
@@ -86,17 +82,15 @@ I walked through the screen with Lili beside me.
 ===Chinese===
 随后，屏风那边传来了就当时情形而言我这辈子听过的最糟的声响：一阵听似无语词、像是从远处传来的嗥叫哀嚎，带着一股叫我发抖的威胁，虽说其中又有一种讨厌的耳熟，我一时对不上号。西德的声音插了进去，又响、又急、又怕。
 
-「您恕罪，大人，我没有想到......确实，那重力......我这就去料理。」他把手和半个脑袋唰地抽回屏风这侧，头也不回地打了个响指，我还没眨完眼，副维持器已经进了他的手心。
+「您恕罪，大人，我没有想到……确实，那重力……我这就去料理。」他把手和半个脑袋唰地抽回屏风这侧，头也不回地打了个响指，我还没眨完眼，副维持器已经进了他的手心。
 
 西德随即整个人没了影，嗥叫也停了，我心想：倘若蜘蛛大人受了不合规格的重力、要这样表达不快，那但愿头目们别来找我搭话。
 
-埃里希抿了抿唇，朝其他士兵一点头，四人齐步穿过屏风，仿佛为这一刻操练了一辈子。我闪过一个妄想：埃里希没准会让我挽他的胳膊，可他大步从我身边走过，仿佛我是......一个招待员。
+埃里希抿了抿唇，朝其他士兵一点头，四人齐步穿过屏风，仿佛为这一刻操练了一辈子。我闪过一个妄想：埃里希没准会让我挽他的胳膊，可他大步从我身边走过，仿佛我是……一个招待员。
 
 我犹豫了一下，可外面在发生什么，我非看不可，哪怕被一口吞了。再说，我还捏着一点念头：这套仪礼再拖长些，连蜘蛛大人也要亲自发现，他对密闭空间里的原子爆炸免疫到什么程度了。
 
 我穿过屏风，莉莉走在我旁边。
-
----
 
 ===Original===
 The Soldiers had stopped a few feet in front of it. I looked around ahead for whatever it was going to turn out to be, prepared to drop a curtsy or whatever else, bar nothing, that seemed expected of me.
@@ -134,15 +128,13 @@ I could see there was going to have to be a little explaining.
 
 西德不但让我们信了真蜘蛛驾到，先前还让我们信了库房区边缘的重力比实际重得多。他把那几位士兵骗了个通透，包括我那位翘尾巴的胜利者小指挥官，而那记背身伸手、响指不停顿的时机功夫，我默默收进了档案——实在漂亮。
 
-「博雷加德！」西德喊。「到主维持器那儿去，呼叫总部。但别走门区，皇天在上，绕盥洗区走。在这个区里，一个魔鬼我信不过，跟你同处更不行——在更多东西亮出来、说清楚之前。」
+「博雷加德！」西德喊。「到主维持器那儿去，呼叫总部。但别走门区，皇天在上，绕盥洗区走。在这个区里，你们这些魔鬼我一个也信不过，谁都不许跟我待在同一区——在更多真相亮出来、说清楚之前。」
 
 「西迪，你太了不起了，」我说着朝他走去。「我刚把维持器解出来，一抬眼就看见你那张可亲的老脸——」
 
-「退下，刁钻的小贱人！不许再近我一枚红指甲盖的宽度，你这诡计女王、欺瞒大祭司！」他咆哮。「我最信不过的就是你。你为何藏起维持器，说真的我不知道，可回头你得不把真相吐给我，不然我挖你的杂碎。」
+「退下，刁钻的小贱人！不许再近我一枚红指甲盖的宽度，你这诡计女王、欺瞒大祭司！」他咆哮。「我最信不过的就是你。你为何藏起维持器，说真的我不知道，可回头你得把真相吐给我，不然我挖你的杂碎。」
 
 我看得出来，回头免不了要解释几句。
-
----
 
 ===Original===
 Doc, touched off, I guess, by Sid waving his hand at me, threw back his head and let off one of those shuddery Siberian wolf-howls he does so blamed well. Sid waved toward him sharply and he shut up, beaming toothily, but at least I knew who was responsible for the Spider wail of displeasure that Sid had either called for or more likely got as a gift of the gods and used in his act.
@@ -187,8 +179,6 @@ Then Bruce once more shot Erich that look of challenge and he spun and grabbed S
 我没听懂。随后布鲁斯朝埃里希投去一个满不在乎的挑战，又望向莉莉，仿佛在为什么事求她原谅。她的表情我读不出来；她喉咙上的淤伤青着，脸颊肿着。
 
 随后布鲁斯再一次朝埃里希抛去那记挑衅，随即一转身，攥住七观一只手腕，伸出一脚——半马人对近身缠斗大约就是不灵，再说这半人羊就算跟我一样晕头转向也全在情理——把他搡得跌进莫德怀里，两个滚倒在地板上，毛腿和珠灰小裙缠作一堆。布鲁斯直奔炸弹箱。
-
----
 
 ===Original===
 Most of us yelled, “Stop him, Sid, pin him down,” or something like that—I know I did because I was suddenly sure that he’d been asking Lili’s pardon for blowing the two of them up—and all the rest of us too, the love-blinded stinker.

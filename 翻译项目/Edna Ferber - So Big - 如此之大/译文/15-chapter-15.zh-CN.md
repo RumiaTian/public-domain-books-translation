@@ -4,7 +4,7 @@
 “Run along!” said Selina, when he called her on the farm telephone. “It’ll do you good. You’ve been as grumpy as a gander for weeks. How about shirts? And you left one pair of flannel tennis pants out here last fall﻿—clean ones. Won’t you need﻿ ﻿…”
 
 ===Chinese===
-「快去吧！」他打电话到农场来时，塞莉娜说。「去了对你有好处。你这几个星期火气大得像只公鹅。衬衫怎么办？还有，去年秋天你有一条法兰绒网球裤落在这儿——倒是干净的。你不需要……
+「快去吧！」他打电话到农场来时，塞莉娜说。「去了对你有好处。你这几个星期火气大得像只公鹅。衬衫怎么办？还有，去年秋天你有一条法兰绒网球裤落在这儿——倒是干净的。你不需要……」
 
 ===Original===
 In town he lived in a large front room and alcove on the third floor of a handsome old-fashioned three-story-and-basement house in Deming Place. He used the front room as a living room, the alcove as a bedroom. He and Selina had furnished it together, discarding all of the room’s original belongings except the bed, a table, and one fat comfortable faded old armchair whose brocade surface hinted a past grandeur. When he had got his books ranged in open shelves along one wall, soft-shaded lamps on table and desk, the place looked more than livable; lived in. During the process of furnishing Selina got into the way of coming into town for a day or two to prowl the auction rooms and the secondhand stores. She had a genius for this sort of thing; hated the spick-and-span varnish and veneer of the new furniture to be got in the regular way.
@@ -340,7 +340,7 @@ After he had gone: “He likes you,” said Paula.
 “But it is important. He can help you a lot.”
 
 ===Chinese===
-「可它就是属实。他能帮你大忙。」
+「可它确实要紧。他能帮你大忙。」
 
 ===Original===
 “Help me how? I don’t want﻿—”
@@ -478,7 +478,7 @@ As he undressed that night in his rose and satin room he thought, “Now what’
 As he lay in the soft bed with the satin coverlet over him he thought, “Now what’s her lit‑tle game!”
 
 ===Chinese===
-他躺在软床上，身上盖着玫瑰缎床罩，心里想：「这会儿她又打的是什么小‑算盘！」
+他躺在软床上，身上盖着玫瑰缎床罩，心里想：「这会儿她又打的是什么小——算盘！」
 
 ===Original===
 He awoke at eight, enormously hungry. He wondered, uneasily, just how he was going to get his breakfast. She had said his breakfast would be brought him in his room. He stretched luxuriously, sprang up, turned on his bath water, bathed. When he emerged in dressing gown and slippers his breakfast tray had been brought him mysteriously and its contents lay appetizingly on a little portable table. There were flocks of small covered dishes and a charming individual coffee service. The morning papers, folded and virgin, lay next this. A little note from Paula: “Would you like to take a walk at about half-past nine? Stroll down to the stables. I want to show you my new horse.”

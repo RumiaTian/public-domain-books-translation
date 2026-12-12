@@ -80,21 +80,23 @@ Leave her alone. Why, that, naturally, was the logical conclusion; it was only t
 He heard a movement as though the farmer were about to shut the window and played his last card. “There’s a reward out for these men,” he said and added quickly, “They are on the run. They’ve lost their ship.”
 
 ===Chinese===
+
 安德鲁斯沉不住气动了怒，实在失策。“你个该死的撒谎精，”他喊道。
 
 上面的人动了动，带着一股睡意未消的躁火。“喂，”他嚷道，“快滚开。搅人家吃晚饭。你怎么不自个儿去帮她？”
 
-这一问正扎在安德鲁斯不安的良心上。是啊，为什么呢？这回声里带着绝望的悲恸。她信过我，他想，可随即记起她最后的样子——她催着他匆匆奔下通往水井的小路——他又疑惑起来。他又听见那一声隐约回响的‘快了’，是哀恳，不错，却并不相信。她急着把我打发走，急得要命，他想。直到此刻，恐惧一直没给他留出思索的余地。蜡烛没熄、门还大敞，他曾为此恼火她的不小心。这会儿他才头一回对那不小心起了疑。他猛地害怕起自己的思路正引向的那个结论，赶紧打断了它。“您自己不肯出力，”他哀求道，“那至少借我一匹马。我骑进镇里，把缉私官员叫来。”
+这一问正扎在安德鲁斯不安的良心上。是啊，为什么呢？这回声里带着绝望的悲恸。她信过我，他想，可随即记起她最后的样子——她催着他匆匆奔下通往水井的小路——他又疑惑起来。他又听见那一声隐约回响的“很快”，是哀恳，不错，却并不相信。她急着把我打发走，急得要命，他想。直到此刻，恐惧一直没给他留出思索的余地。蜡烛没熄、门还大敞，他曾为此恼火她的不小心。这会儿他才头一回对那不小心起了疑。他猛地害怕起自己的思路正引向的那个结论，赶紧打断了它。“您自己不肯出力，”他哀求道，“那至少借我一匹马。我骑进镇里，把缉私官员叫来。”
 
 “哼，那可真是顺理成章，是不是？”懒洋洋的声音讥诮他。“马借出去，我几时能再见着，呃？你怎么不自个儿去帮她？”
 
 “我不过一个人，手里又没家伙。”
 
-“那凭什么要我为了那臭婊子吃枪子儿？”那人顶了回来，满腹委屈。“别去管她。他们不会伤她。一伙和气人——『绅士』嘛。”
+“那凭什么要我为了那臭婊子吃枪子儿？”那人顶了回来，满腹委屈。“别去管她。他们不会伤她。一伙和气人——‘绅士’嘛。”
 
-别去管她。可不是，这自然是最合乎逻辑的结论；只是这盲目、躁动、永不餍足的爱，才逼得他走上一条更大胆的路。别去管她——灵光一闪之间，他明白了：这正是她有意留给他去做的事。她看见了乔走来，便把他打发走了。她那份不耐烦、那声低语‘快了’里的不信，缘由都在这里。他记起她对他说过的话：“我本没有权利让你去冒险。”一个念头像鞭子的皮条一样抽上他的脸——她把赌注押在了我的怯懦上。而她押对了，对了，对了。她的牺牲交在他手里，稳稳当当。可同时，想起那声‘快了’，他又明白她毕竟盼过他回来，哪怕盼得多么微弱；但她盼的是他自己甘愿回来，以情人的身份，自愿去担那份危险。他攥紧双手，朝上面的人说：“我现在就回去。”话出了口，他的身子还在为自己这句话惊惶退缩。
+别去管她。可不是，这自然是最合乎逻辑的结论；只是这盲目、躁动、永不餍足的爱，才逼得他走上一条更大胆的路。别去管她——灵光一闪之间，他明白了：这正是她有意留给他去做的事。她看见了乔走来，便把他打发走了。她那份不耐烦、那声低语“很快”里的不信，缘由都在这里。他记起她对他说过的话：“我本没有权利让你去冒险。”一个念头像鞭子的皮条一样抽上他的脸——她把赌注押在了我的怯懦上。而她押对了，对了，对了。她的牺牲交在他手里，稳稳当当。可同时，想起那声“很快”，他又明白她毕竟盼过他回来，哪怕盼得多么微弱；但她盼的是他自己甘愿回来，以情人的身份，自愿去担那份危险。他攥紧双手，朝上面的人说：“我现在就回去。”话出了口，他的身子还在为自己这句话惊惶退缩。
 
 他听见一阵响动，像是农夫就要关窗，便打出了他最后一张牌。“这伙人身上悬着赏格呢，”他说，随即又赶忙补上一句：“他们正通缉在逃。船已经丢了。”
+
 ===Original===
 The voice, less sluggish now, said, “Money’s not worth a skin.”
 
@@ -295,11 +297,12 @@ Dropping his hands but with eyes lowered so that he should not see her face he k
 His own knife. He had left it to guard her and with it she had taken her life. What depth of terror and disillusionment must have led her to that sacrifice. He thought of her frightened, despairing, afraid of betraying him. She had whispered “soon” in unbelief, but she must have hoped, until it was too late for hope and she knew that he would not return.
 
 ===Chinese===
+
 他同爱人的尸身单独在一起了，却不敢把手从脸上放下来。倘若他们再多相处一些时日，他或许会渐渐相信不朽，相信复活；可如今心与脑一齐否认了这种可能。春、夏、冬可以在绵绵的世纪里来了又去，但他们各人的身体却再不会相遇。他才刚刚开始听见她的声音，才刚刚触到她的身体，而从今往后，听也听不成了，触也触不成了。他此刻才知道一秒钟可以爬得多么慢；而想到空茫岁月的流逝，他已经承受不住。
 
 他放下手，垂着眼，免得看见她的脸，跪在伊丽莎白的椅边。“你知道吗，”他低声问，“杀死你的人，是我。”因为他身上可还有哪一点不是父亲的呢？父亲就是他的肉欲，他的怯懦也出自父亲的手笔。他会查明白的。他有了一个计划，却不敢把它想得太细，唯恐父亲惧怕败亡，作最后一搏，重新占了上风。
 
-他自己那把刀。他留下它保护她，她却用它结果了自己的性命。她必是坠入了何等深的恐怖、何等深的幻灭，才会走到那一步，作出那样的牺牲。他想见她惊惶的样子，绝望，又怕连累了他。她低声说过那声‘快了’，声音里并没有信；但她必定还是盼过他的，直到盼也来不及了，直到她明白他不会回来了。
+他自己那把刀。他留下它保护她，她却用它结果了自己的性命。她必是坠入了何等深的恐怖、何等深的幻灭，才会走到那一步，作出那样的牺牲。他想见她惊惶的样子，绝望，又怕连累了他。她低声说过那声“很快”，声音里并没有信；但她必定还是盼过他的，直到盼也来不及了，直到她明白他不会回来了。
 
 ===Original===
 He lifted her hand and put it on his mouth. “Why were you so wise?” he whispered. “My love, my love, if you had waited Carlyon would have come.” Spring, summer, autumn, winter. “Did you think I loved you so little that I could go on forever and ever without you?” He began to weep not freely but with dry, lacerating, interrupted sobs which left him breathless and exhausted. His brain felt wearied out and yet he could not rest. Sights and sounds, disconnected, many of them meaningless, trod on each other’s heels, trampled across his brain till it felt aching and bleeding. A sprig of blackberries in a muddy lane, a shrill voice talking, talking in a crowded bar, a man with scrubby beard, a wheel that turned endlessly with gathering speed, a shock of stars that plunged across a great dark gap of space, voices raised in shouts, the whistle of wind in spars, the sound of water, a red face plunged at him shrieking questions, and then silence, a white face lit by candles, and darkness and an aching heart.
@@ -371,10 +374,11 @@ Andrews did not look back upon the cottage. Regret had gone, even remembrance of
 It was the men around him who seemed overweighted with a kind of despair for the dead. They walked heavily and nervously, forgetting the prisoner in their horror of his act. They did not know how close they were treading to another deed. Aware of his safe presence in their midst they kept their eyes away from him in a kind of shame that any man could be so callous. To Andrews’s sense now there were two stars or it might be two yellow candles in the night around him. One was the sole companion of the moon, the other glimmered more brightly still in the belt of the old officer in front of him and bore his own name. Slowly his hand stole out unnoticed on an errand of supreme importance, for between the two candles there was a white set face that regarded him without pity and without disapproval, with wisdom and with sanity.
 
 ===Chinese===
+
 “我跟你们安静地走，”安德鲁斯说。“不是我派人去请你们来的吗？”他们困惑、狐疑、全然不能理解地望着他，却没有一个人来捆他的手。
 
-“再没有什么可停留的了，”安德鲁斯说罢，向门口走去。他们跟在他身后，倒像他才是他们的头儿，到了门外又一言不发地在他四周围拢起来。夜已经很黑，但月亮像陆地环抱的湖上的一条船，正航行在云间一道深蓝的隙缝里，把淡淡的光洒在他们皱巴巴的威仪上。一颗星与她作伴。
+“再没有什么可停留的了，”安德鲁斯说罢，向门口走去。他们跟在他身后，倒像他才是他们的头儿，到了门外又一言不发地在他四周围拢起来。夜已经很黑，但月亮像陆地环抱的湖上的一条船，正航行在云间一道深蓝的隙缝里，把淡淡的光洒在云朵褶皱般的华彩上。一颗星与她作伴。
 
 安德鲁斯没有回头看那座小屋。悔恨已经去了，连抛在那里的那具不具风姿的身体，也不再记起。连他自己都吃惊的是，他感到幸福而安宁，因为父亲已经被杀死了，而仍有一个自我存留了下来——一个不知肉欲、不知渎神、也不知怯懦的自我，只知道安宁，和对那正在他四周愈来愈深的黑暗的好奇。你向来是对的，他说，怀着盼望——还不是信仰——盼着这夜里有什么会听见他：第四次终于带来了安宁。父亲的魂灵原是个执拗的鬼，但如今终于给镇住了，他不必再被撕裂成两半，一边是那魂灵，一边是那个惯于出声的、冷峻而不肯休歇的批评者。我就是那批评者，他说，带着一种发现的快意与振奋。
 
-倒是他四周的这些人，像被一种为死者而生的绝望压得抬不起头。他们脚步沉重而神经紧张，被这桩行径的恐怖攫住，把囚犯都忘了。他们不知道，自己离另一桩行径已何等切近。他们觉察到他安安稳稳就在自己中间，都把眼睛从他身上挪开，怀着一种羞耻：世上竟有人能这样冷酷。此刻在安德鲁斯的感觉里，围绕他的夜色中有两颗星，或者毋宁说两支黄蜡烛。一颗是月亮唯一的侣伴，另一支在他前面那老军官的腰带扣上闪烁得更亮，上面刻着他自己的名字。他的手慢慢地、不为人察觉地伸了出去，去办一桩至高无上的差事，因为在那两支烛光之间，有一张苍白而凝定的脸，正望着他，没有怜悯，也没有非难，有的是智慧，与清明。
+倒是他四周的这些人，像被一种为死者而生的绝望压得抬不起头。他们脚步沉重而神经紧张，被这桩行径的恐怖攫住，把囚犯都忘了。他们不知道，自己离另一桩行径已何等切近。他们觉察到他安安稳稳就在自己中间，都把眼睛从他身上挪开，怀着一种羞耻：世上竟有人能这样冷酷。此刻在安德鲁斯的感觉里，围绕他的夜色中有两颗星，或者毋宁说两支黄蜡烛。一颗是月亮唯一的侣伴，另一支在他前面那位年长的缉私官员的腰带间闪烁得更亮，上面刻着他自己的名字。他的手慢慢地、不为人察觉地伸了出去，去办一桩至高无上的差事，因为在那两支烛光之间，有一张苍白而凝定的脸，正望着他，没有怜悯，也没有非难，有的是智慧，与清明。

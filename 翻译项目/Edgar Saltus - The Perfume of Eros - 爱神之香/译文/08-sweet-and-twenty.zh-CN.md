@@ -32,7 +32,7 @@ After the dip, other diversions. Primarily flirtations on the lawns; later, polo
 八月来临、乌合之众随之而来之前，纳拉甘西特是迷人的。一英里空荡的旅馆，一片细如脂粉的沙滩，一片起伏荡漾的蓝色天堂般的荒漠，还有那饱含臭氧与欲望的空气。
 八月里旅馆爆满。那片沙滩成了舞台。每日都上演一出芭蕾。群舞的姑娘是世上最美的姑娘——巴尔的摩（Baltimore）来的、费城（Philadelphia）来的、四海来的姑娘，眼里带着西方，唇上说「饮我」。
 正午时分，从更衣室的后台，双十佳人飘然而下，在竖琴的嗡鸣里把大海拥入怀中，在铜管的笑声里迎浪而前，又在号角声中重新浮现。
-洗浴之后，另有消遣。先是草坪上的调情；随后是乡村俱乐部（Country Club）的马球；夜里是舞厅里的舞蹈，赌场（Casino）回廊里更多的调情，以及下面露台上的夜宵。
+洗浴之后，另有消遣。先是草坪上的调情；随后是乡村俱乐部（Country Club）的马球；夜里是舞厅里的舞蹈，卡西诺（Casino）回廊里更多的调情，以及下面露台上的夜宵。
 
 ===Original===
 The terrace resembles, or, more exactly, on this particular summer did resemble, a roof garden on the ground floor. From a kiosk a band of Hungarians distributed selections of popular rot, sometimes their own delirious czardas. There, circled by variegated lights, fanned by the violins, girls and men sat beneath the high, wide, flowerful umbrellas of Japan.
@@ -50,7 +50,7 @@ In these uncertainties he loitered, annoyed but sober. Since the visit from Orr 
 
 ===Chinese===
 然而尚无任何信号。取而代之的，是时髦倒影的一股涌入。这股涌入叫安南代尔直骂娘。他恨被人瞧见郁郁地踱来踱去。他更恨自己婚约破裂一事被人议论。沙滩上那出芭蕾惹恼他。他对自己说，他走错了门。一日他想，不如去加拿大找朋友。次日他想，不如去找那些出了国的朋友。又过了一日他想，也许还是会有信号的。
-在这些不定里他游荡着，烦躁却清醒。自奥尔那次来访之后，他未再沾一滴酒。后来，事情偏偏如此凑巧，一天傍晚他顺脚进了赌场的一场舞会。空气里弥漫着疯狂。海的气息、洗浴的提神、秋分圆月的凝视，都叫人上头、搅动人心、激动脉搏，其方式真可谓薄伽丘式（Boccaccian）。
+在这些不定里他游荡着，烦躁却清醒。自奥尔那次来访之后，他未再沾一滴酒。后来，事情偏偏如此凑巧，一天傍晚他顺脚进了卡西诺的一场舞会。空气里弥漫着疯狂。海的气息、洗浴的提神、秋分圆月的凝视，都叫人上头、搅动人心、激动脉搏，其方式真可谓薄伽丘式（Boccaccian）。
 
 ===Original===
 Madness is contagious. It seemed particularly catching that night. The hall was filled, the gallery flushed. On a stage, at the end of the ballroom, musicians were tossing out in trailing rhythm the sorcery of “Il Bacio,” the invitation of the Cent Vierges, the muffled riot of El Capitan.
@@ -115,14 +115,14 @@ Fanny laughed. “Drink delights you not; no, nor woman either.”
 But now the man appeared with the squash. Fanny looked at it. “Only two raspberries,” she cried. “And such little ones.”
 
 ===Chinese===
-「可不是。你和西尔维娅彼此全不相宜。她是世上最好、最亲爱的姑娘。可是——服务员来了。你叫他去给我拿一杯柠檬苏打来好么？」
+「可不是。你和西尔维娅彼此全不相宜。她是世上最好、最亲爱的姑娘。可是——服务员来了。你叫他去给我拿一杯柠檬汽水来好么？」
 安南代尔下了单。
 「加覆盆子的。」范妮朝那退去的背影叫道。「你什么也不要？」
 安南代尔在深深的沮丧里摇摇头。
 范妮笑了。「酒不能悦你；唉，女人也不能。」
 「你瞧——」
 「是、是、是。我当然瞧见了。可你为何瞧不见呢？为何你瞧不见，你和西尔维娅相处得来的指望，跟你们各说各话差不了多少？分手是注定要来的。」
-可这时那人端来了苏打。范妮看着它。「才两颗覆盆子，」她叫道，「还这么小。」
+可这时那人端来了柠檬汽水。范妮看着它。「才两颗覆盆子，」她叫道，「还这么小。」
 
 ===Original===
 “Bring a dish of them,” said Annandale. “I suppose,” he resumed as the waiter again retreated, “I suppose she will find somebody with whom she can hit it off.”
@@ -139,7 +139,7 @@ Fanny did not answer. She was drinking the squash. When she put it down she put 
 「来一碟。」安南代尔说。「我想，」服务员再退去时他续道，「我想她会找到一个相处得来的人的。」
 「自然。有我，还有别的姑娘。可男人会少。会是上了年纪的，我想，而且我想，也会温驯得任她摆在手心里。」
 「那么你觉得我已经出局了？」
-范妮没答。她正喝着苏打。放下杯子，她也把这一话题放下了。它叫她腻烦。
+范妮没答。她正喝着柠檬汽水。放下杯子，她也把这一话题放下了。它叫她腻烦。
 「你要在这儿久留么？」她问。方才安南代尔还在犹豫。可此刻他主意已定。或者说，他以为已定。
 「不。我明日便走。」
 「去哪儿？」

@@ -28,7 +28,8 @@ Lord Ravenspur turned over the leaves of the manuscript, more or less languidly.
 “I am not going to contest the point,” he said. “Beyond question, this is my unfortunate friend’s handwriting; though the letters are quite plain, the writing could not be easily forged. Indeed, to forge such an amount as that would be the work of half a lifetime. But what do you want me to do?”
 
 ===Chinese===
-“这一点我不打算争辩，”他说。“毫无疑问，这是我那位不幸的朋友的笔迹；虽说那些字母写得一清二楚，这手笔迹却不是轻易伪造得来的。说真的，要伪造出这么一大本，非得搭上半辈子的工夫不可。不过，您要我做什么呢？”
+
+“这一点我不打算争辩，”他说。“毫无疑问，这是我那位不幸的朋友的笔迹；虽说那些字母写得一清二楚，这手笔迹却不是轻易伪造得来的。说真的，要伪造出这么一大本，非得搭上半辈子的工夫不可。不过，你要我做什么呢？”
 
 ===Original===
 Walter signified that he would like his uncle to read the whole of the volume, but Lord Ravenspur shook his head.
@@ -40,7 +41,8 @@ Walter signified that he would like his uncle to read the whole of the volume, b
 “I am afraid I cannot,” he said. “I can speak Italian fairly enough, as you know, but that is merely colloquial, and I had never time really to master the language. But, seeing that you spent three years of your life there, don’t you think that you had better read it out to me. I suppose it is interesting?”
 
 ===Chinese===
-“恐怕我读不了，”他说。“您知道，我的意大利语讲得还算可以，但那只是口头上的话，我一直抽不出工夫真正精通这门语言。不过，您既然在意大利生活过三年，不觉得还是由您念给我听更好吗？我想，这东西一定很有意思吧？”
+
+“恐怕我读不了，”他说。“你知道，我的意大利语讲得还算可以，但那只是口头上的话，我一直抽不出工夫真正精通这门语言。不过，你既然在意大利生活过三年，不觉得还是由你念给我听更好吗？我想，这东西一定很有意思吧？”
 
 ===Original===
 “I never read anything that fascinated me more,” Walter said. “Mind you, this is the secret diary of Count Flavio. He had no idea that anybody would ever read it. I have gone through the volume from start to finish, and I am forced to the conclusion that your friend was the poisonous scoundrel that Silva declares him to be. I tell you, if this book was published, it would cause a great sensation from one end of Europe to the other. It is the work of a brilliant man with a fine style and an imaginative mind﻿—the history of an attempt to deprive a woman of her will, and of her reason. For the three years during which the Count and Countess Flavio lived together the woman’s life was one long, incessant torture. Mind you, there was no actual violence, but the tortures were exquisite and cruel all the same. And here we have them in the Count’s own words. It is absolutely necessary that you should listen to some extracts from this amazing work.”
@@ -106,7 +108,8 @@ Walter stopped for a moment, his voice was full of loathing and disgust. An hone
 “No, no,” Ravenspur cried, as he rose to his feet. “I have heard enough and more than enough. Flavio must have been a madman; and yet I regarded him as one of the best and noblest of men. I never dreamt he had an enemy. I never knew anybody say a word against him. And to think that a man of the world like myself should be deceived in this way! Everything is now growing wonderfully clear before my eyes, Walter. I can even understand why the Countess left her daughter behind her. Fancy suffering all that trouble and humiliation to find, later on, that the child you had done so much for was likely to turn out as her father had done! In the last ten minutes you have proved that I was wrong, and the Countess was right; and yet it seemed to me that I was justified in my actions. I don’t know what I am going to do. I don’t know what steps I can take to convince that unhappy woman that I acted for the best. At any rate, I must make a beginning before I go to bed tonight.”
 
 ===Chinese===
-“不必了，不必了，”拉文斯珀起身喊道。“我听得够多，多得不能再多了。弗拉维奥准是个疯子；可我竟把他看作最善良、最高贵的人之一。我做梦也不曾想到他会有仇家。我从未听人讲过他一句坏话。想想吧，像我这样久历世事的人，竟会被骗到这个地步！如今一切都在我眼前豁然清朗起来，沃尔特。我甚至能明白，伯爵夫人当年为什么把女儿留在身后了。想想吧，她受了那么多苦、那么多屈辱，到头来却发现，自己倾尽心血疼爱的孩子，眼看竟要走上她父亲那条老路！方才十分钟里，您已证明是我错了，伯爵夫人对了；可我当初还只道自己行事理直气壮呢。我不知道该怎么办。我不知道还能用什么法子，让那位不幸的夫人相信，我当年那样做全是出于好意。无论如何，今夜上床之前，我总得先开个头。”
+
+“不必了，不必了，”拉文斯珀起身喊道。“我听得够多，多得不能再多了。弗拉维奥准是个疯子；可我竟把他看作最善良、最高贵的人之一。我做梦也不曾想到他会有仇家。我从未听人讲过他一句坏话。想想吧，像我这样久历世事的人，竟会被骗到这个地步！如今一切都在我眼前豁然清朗起来，沃尔特。我甚至能明白，伯爵夫人当年为什么把女儿留在身后了。想想吧，她受了那么多苦、那么多屈辱，到头来却发现，自己倾尽心血疼爱的孩子，眼看竟要走上她父亲那条老路！方才十分钟里，你已证明是我错了，伯爵夫人对了；可我当初还只道自己行事理直气壮呢。我不知道该怎么办。我不知道还能用什么法子，让那位不幸的夫人相信，我当年那样做全是出于好意。无论如何，今夜上床之前，我总得先开个头。”
 
 ===Original===
 Ravenspur took up the volume and went down the stairs. In the drawing-room, the Countess, Mrs. Delahay, and Vera were still seated, talking earnestly together. Ravenspur crossed the room to the Countess’s side and held out the book.
@@ -202,7 +205,8 @@ Silva nodded quite coolly. There was an upward heave of his shoulders that was v
 “I understand,” the Countess resumed. “It was a misunderstanding. You had traced Lord Ravenspur to the studio. You were going to kill him there. Only Mr. Delahay and myself interrupted you. You were probably hiding somewhere outside, waiting for your opportunity, when we arrived. You did not see us, you were not aware of anything till the lights were out. I may make errors in details, but in the main I am quite correct. No, don’t try and talk﻿—a nod is sufficient. When Mr. Delahay returned to the studio, after Lord Ravenspur was driven away, and after I had gone, you were in the studio. You mistook Mr. Delahay for Lord Ravenspur, and killed him with a glass Corsican dagger. You did not know till you saw the papers the next day that you had made a mistake?”
 
 ===Chinese===
-“我明白了，”伯爵夫人接着说。“那是一场误会。您把拉文斯珀勋爵一路追到了那间画室。您本打算就在那里结果他的性命。偏偏德拉海先生和我搅了您的事。我们到的时候，您多半正藏在外头什么地方，静候您的时机。您没有看见我们，直到灯火熄灭，您才察觉出一点动静。细节上我或许有出入，但大体上我是不差的。不，别勉强开口——点一点头就够了。拉文斯珀勋爵被赶走、我也走了之后，德拉海先生回到画室里来，那时您正在画室之中。您把德拉海先生错认成了拉文斯珀勋爵，用一把科西嘉玻璃匕首结果了他。直到第二天看见报纸，您才知道自己弄错了人？”
+
+“我明白了，”伯爵夫人接着说。“那是一场误会。你把拉文斯珀勋爵一路追到了那间画室。你本打算就在那里结果他的性命。偏偏德拉海先生和我搅了你的事。我们到的时候，你多半正藏在外头什么地方，静候你的时机。你没有看见我们，直到灯火熄灭，你才察觉出一点动静。细节上我或许有出入，但大体上我是不差的。不，别勉强开口——点一点头就够了。拉文斯珀勋爵被赶走、我也走了之后，德拉海先生回到画室里来，那时你正在画室之中。你把德拉海先生错认成了拉文斯珀勋爵，用一把科西嘉玻璃匕首结果了他。直到第二天看见报纸，你才知道自己弄错了人？”
 
 ===Original===
 Silva nodded again. He did not appear to feel the least remorse, but his hungry eyes testified how he regretted that he had so signally failed. The old wild spirit was still there, even the approach of death could not quench it. Ravenspur turned away, filled with disgust and sadness.

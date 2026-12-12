@@ -41,7 +41,7 @@ An approving murmur went round the table.
 The premier shrugged his shoulders.
 
 ===Chinese===
-「不，不！」外交大臣一拳砸在桌上，砰然作响。「它必须通过，我意已决。我们这是在对西班牙议会失信，对法国失信，对联盟里每一个国家失信。我许诺过要让这项措施通过——我们就必须办到底，哪怕有一千个『义士』，一千道威胁。」
+「不，不！」外交大臣一拳砸在桌上，砰然作响。「它必须通过，我意已决。我们这是在对西班牙议会（Cortes）失信，对法国失信，对联盟里每一个国家失信。我许诺过要让这项措施通过——我们就必须办到底，哪怕有一千个『义士』，一千道威胁。」
 
 首相耸了耸肩。
 
@@ -241,7 +241,6 @@ Yes, there was something, a square black something, and the crowd of legislators
 
 不错，那里有样东西，一个四四方方的黑色物事，一群立法者齐齐退缩。有那么一刻他们呆立当场——随即便是夺门而逃的疯狂奔涌。
 
----
 ===Original===
 “Was it a hoax?” asked the prime minister anxiously, but the hastily summoned expert from Scotland Yard shook his head.
 
@@ -330,7 +329,6 @@ On the terrace Aldgate East and the oratorical member divided honours.
 
 「唔，反正是一句极其中肯的话。」阿尔德盖特东区承认，「我读了——这个，诸位自然明白，可以说未能领会其要义。总之——」
 
----
 ===Original===
 The three stalls reserved at the Star Music Hall in Oxford Street were occupied one by one. At half-past seven prompt came Manfred, dressed quietly; at eight came Poiccart, a fairly prosperous middle-aged gentleman; at half-past eight came Gonsalez, asking in perfect English for a program. He seated himself between the two others.
 

@@ -52,8 +52,6 @@ Styrbiorn came a step nearer to her, his gaze fixed, like a sleepwalker, saying,
 
 斯蒂尔比约恩朝她又近了一步，目光凝定，如同梦游之人，声音低得几乎不成声息：“西格丽德。”她不言不动，仿佛中了定身之法。如月光移动的影子，他无声无息地向她挨近，又像那些灰色命运女神的某种动作，像被她们盲目牵引之物。此刻他已跪在她脚前，双臂环锁住她的双膝之上。王后一动不动，只是他觉出，他面颊偎贴之处，华贵大氅之下她的腰侧在微微颤动。斯蒂尔比约恩抬眼看她的脸；这时过去与将来的一切都从他心里干干净净地褪去了，他再觉察不到任何别的事物，只有她：她周身袭人的香气，她微微张开的嘴唇，她低头望他时又黑又大的眼睛。他的双手向上探去，仿佛生怕这一动之间一切都要化作空气散去，停在那里，几乎不曾碰到她的双肩。她呢，仍从眼底那深不可测的幽暗里凝望着斯蒂尔比约恩，忽然以一种高贵而神圣的优雅，任那件猩红大氅从身上滑落，把她洁白的可爱赤呈在他面前。
 
----
-
 ===Original===
 The night wore now, and the stars moved on, and those unseen powers which weave the web of destiny threw the shuttle yet again, and Styrbiorn, with his wits now awake again, looked and beheld in the lamplight stretched at his side there Sigrid the Queen, and, in his mind’s eye, that which he had this night accomplished. He leaped from the bed.
 
@@ -98,7 +96,7 @@ Eric the King came now, roused by that great cry, cloaked and with bare sword in
 Like a great tower and big the King stood over her. He said nothing: only lifted up his jaw a little and so stood looking steadily before him over her head, with set face. Sigrid, frighted with his coldness, rose up, clinging her arms now about his neck, shivering and weeping with her face hidden on the King’s breast. Stone still he stood. His face looked drawn and hard, awful to look on, unsearchable as the brow of night, and sad like the sea under a winter dawn. At length, coming out of that study, he looked down at her again, gently loosed her hands from about his neck and without word said went from the chamber. Sigrid, looking at his face, deemed it wholesomer to speak no word but let him go.
 
 ===Chinese===
-这回她让开了路：可他出门也快不过她的那些侍女，她们听见了这阵惊叫，还有旁人也跑了来。斯蒂尔比约恩从她们中间直撞过去，像个失了心窍的人，一出王后寝房三门之外，一头撞在老松格尼尔身上。他侧身闪过老人，海尔吉又赶来抓他。他一巴掌狠狠掴在海尔吉耳上，把他掴得人事不省。斯蒂尔比约恩这样回到自己房中，只是没能干净脱身：松格尼尔、海尔吉，还有王后的四五个侍女，都看见他这般模样从王后寝房里冲了出来。
+这回她让开了路：可他出门也快不过她的那些侍女，她们听见了这阵惊叫，还有旁人也跑了来。斯蒂尔比约恩从她们中间直撞过去，像个失了心窍的人，一出王后寝房门三步之外，一头撞在老松格尼尔身上。他侧身闪过老人，海尔吉又赶来抓他。他一巴掌狠狠掴在海尔吉耳上，把他掴得人事不省。斯蒂尔比约恩这样回到自己房中，只是没能干净脱身：松格尼尔、海尔吉，还有王后的四五个侍女，都看见他这般模样从王后寝房里冲了出来。
 
 埃里克王被那声大叫惊起，披着大氅，一手仗着出鞘的剑，一手提着灯，沿走廊来到王后房中。众人纷纷向他左右退开：没有一个人，松格尼尔也罢，旁人也罢，胆敢跟他说一句话，只是退开让路。他走进去，看了她一瞬，随手把门关上。西格丽德扑倒在他脚下，抱住他的双膝，泪如泉涌。王由她哭去。她哭着噎着，一点一点让他明白：他那位心肝内侄如何欲火焚身、酒气冲脑，竟用强暴把她作践了。王从头听完，沉默着，无一丝声息动静，只低头看着她那颗随呜咽颤抖垂伏的头，看着她颈后初生的细发如何以可爱的鬈曲在雪白肌肤上铺下浅浅的影，看着她大氅在喉口敞开之处，那处甜美的幽暗里，她的一双乳房相互偎依，如并栖在檐头的两只鸽子。她讲完了，抬头看他脸，哭道：“主上，你为何丢下我？”
 

@@ -10,10 +10,7 @@ October 6, 1519
 ===Chinese===
 1519年10月6日
 
-（中古英语）
-“Therefore, like as May month flowereth and flourisheth in many gardens, so in likewise let every man of worship flourish his heart in his world; first unto God, and next unto the joy of them that he promiseth his faith unto.”
-（意译）
-「因此，正如五月时节在诸多园圃中开花繁盛，同样，愿每一位有身份的君子，也在他的世间使心中花开繁盛：首先归于上帝，其次归于他誓言相许之人所应得的欢愉。」
+「*Therefore, like as May month flowereth and flourisheth in many gardens, so in likewise let every man of worship flourish his heart in his world; first unto God, and next unto the joy of them that he promiseth his faith unto.*」（中古英语：因此，正如五月时节在诸多园圃中开花繁盛，同样，愿每一位有身份的君子，也在他的世间使心中花开繁盛：首先归于上帝，其次归于他誓言相许之人所应得的欢愉。）
 
 ===Original===
 The quondam Raoul de Prison stood high in the graces of the Lady Regent of France, Anne de Beaujeu, who was, indeed, tolerably notorious for her partiality to well-built young men. Courtiers whispered more than there is any need here to rehearse. In any event, when in 1485 the daughter of Louis XI fitted out an expedition to press the Earl of Richmond’s claim to the English crown, de Puysange sailed from Havre as commander of the French fleet. He fought at Bosworth, not discreditably, and a year afterward, when England had for the most part accepted Henry VII, Matthiette rejoined her husband.
@@ -35,7 +32,7 @@ The following is from a manuscript of doubtful authenticity still to be seen at 
 
 ### I / I
 
-I Glimpse the Castle / 我窥见那城堡
+#### I Glimpse the Castle / 我窥见那城堡
 
 ===Original===
 “And so, dearie,” she ended, “you may seize the revenues of Allonby with unwashed hands.”
@@ -141,7 +138,7 @@ I no longer cast a cautious eye toward the whip (ah, familiar unkindly whip!) th
 
 ### II / II
 
-At the Ladder’s Foot / 梯脚之下
+#### At the Ladder’s Foot / 梯脚之下
 
 ===Original===
 I came to Tiverton Manor through a darkness black as the lining of Baalzebub’s oldest cloak. The storm had passed, but clouds yet hung heavy as featherbeds between mankind and the stars; as I crossed the bridge the swollen Exe was but dimly visible, though it roared beneath me, and shook the frail timbers hungrily. The bridge had long been unsafe: Monsieur de Puysange had planned one stronger and less hazardous than the former edifice, of which the arches yet remained, and this was now in the making, as diverse piles of unhewn lumber and stone attested: meanwhile, the roadway was a makeshift of half-rotten wood that even in this abating wind shook villainously. I stood for a moment and heard the waters lapping and splashing and laughing, as though they would hold it rare and desirable mirth to swallow and spew forth a powerful marquis, and grind his body among the battered timber and tree-boles and dead sheep swept from the hills, and at last vomit him into the sea, that a corpse, wide-eyed and livid, might bob up and down the beach, in quest of a quiet grave where the name of Allonby was scarcely known. The imagination was so vivid that it frightened me as I picked my way cat-footed through the dark.
@@ -202,7 +199,7 @@ She said only “You﻿—!” Then she desisted, incredulous laughter breaking 
 
 她说：「是你么，威尔·萨默斯？」
 
-「圣母般的小姐，」我答道，「猫头鹰还能同谁议事呢？两极相逢，本是一句古话。眼前您便可看到例证，好比美食家与鸵鸟碰头开会：只是这一回，智慧竟斗胆坐到了痴愚的上首。」
+「小姐，」我答道，「猫头鹰还能同谁议事呢？两极相逢，本是一句古话。眼前您便可看到例证，好比美食家与鸵鸟碰头开会：只是这一回，智慧竟斗胆坐到了痴愚的上首。」
 
 「那么，你方才是唱给蒂弗顿的猫头鹰听的？」她问。
 
@@ -262,7 +259,7 @@ The Lady Adeliza said: “Be bold. Be bold, and know that a woman loves once and
 
 ### III / III
 
-Night, and a Stormed Castle / 夜，与一座被攻破的城堡
+#### Night, and a Stormed Castle / 夜，与一座被攻破的城堡
 
 ===Original===
 I went forth into the woods that stand thick about Tiverton Manor, where I lay flat on my back among the fallen leaves, dreaming many dreams to myself﻿—dreams that were frolic songs of happiness, to which the papers in my jerkin rustled a reassuring chorus.
@@ -462,7 +459,7 @@ He said, “You will be secret?”
 
 「贝亚特丽丝（Beatris）发过誓守口如瓶。」
 
-「这意思是，她此刻已在去皮桑日先生那里的路上了。她是被胁迫的；她发现得太迟；再哭够一场、敬虔诚地表白一通，便足以证明她的清白。横竖是一回事。」我极其老成地眨了眨一只眼。
+「这意思是，她此刻已在去皮桑日先生那里的路上了。她是被胁迫的；她发现得太迟；再哭够一场、虔诚地表白一通，便足以证明她的清白。横竖是一回事。」我极其老成地眨了眨一只眼。
 
 「你这些玩笑真乏味，」我堂弟说，「走吧，阿德莉扎！」
 
@@ -510,7 +507,7 @@ Blaise, my lord marquis’ French servant, held three horses in the shadow, so c
 
 ### IV / IV
 
-All Ends in a Puff of Smoke / 万事终归一缕青烟
+#### All Ends in a Puff of Smoke / 万事终归一缕青烟
 
 ===Original===
 They rode leisurely enough along the winding highway that lay in the moonlight like a white ribbon in a peddler’s box; and staying as I did some hundred yards behind, they thought me no other than Blaise, being, indeed, too much engrossed with each other to regard the outer world very strictly. So we rode a matter of three miles in the whispering, moonlit woods, they prattling and laughing as though there were no such monster in all the universe as a thrifty-minded father, and I brooding upon many things beside my marquisate, and keeping an ear cocked backward for possible pursuit.

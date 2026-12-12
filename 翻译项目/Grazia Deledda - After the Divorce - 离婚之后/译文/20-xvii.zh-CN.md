@@ -213,7 +213,8 @@ He flushed, and then a heartsick feeling came over him.
 “Why should I lay a trap for you? I’m sorry for you, that’s all. I swear by the memory of my dead, that if you go there this evening you’ll run no risk whatever.”
 
 ===Chinese===
-“我干吗要给你设圈套？我可怜你，就这么回事。我拿我亡故的亲人起誓，你今儿晚上那儿去，一点风险也不会有。”
+
+“我干吗要给你设圈套？我可怜你，就这么回事。我拿我亡故的亲人起誓，你今儿晚上上那儿去，一点风险也不会有。”
 
 ===Original===
 “Who can believe you, woman, when you don’t respect even the dead?”

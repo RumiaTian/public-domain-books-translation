@@ -14,7 +14,7 @@ This is why—because in Corsica your dead will not leave you alone—Dominic’
 
 “我绝不敢把他带上你的巴朗瑟勒帆船（balancelle），”他曾向我致歉。“但我有什么办法呢？他的母亲去世了，而我的兄弟进了丛林。”
 
-由此我得知，我们的多米尼克还有一个兄弟。至于“进了丛林”，这仅仅意味着一个人成功地履行了追讨世仇的职责。切沃尼（Cervoni）与布鲁纳斯基（Brunaschi）两大家族间存续了数个世纪的世仇，久远到似乎终于渐渐平息了。一天傍晚，皮埃特罗·布鲁纳斯基（Pietro Brunaschi）在橄榄园劳作了一整天后，背靠着自家的墙坐在椅子上，膝上放着一碗肉汤，手里拿着一块面包。多米尼克的兄弟扛着枪回家，看到这幅满足与安歇的画面——它显然旨在唤醒仇恨与复仇的情感——顿时心生冒犯。他和皮埃特罗素无个人恩怨；但是，正如多米尼克解释的那样，“我们所有的死者都在向他呼喊。”他从一堵石墙后喊道：“噢，皮埃特罗！看哪，什么来了！”当对方天真地抬起头时，他瞄准额头，漂亮地清算了那笔旧日的仇账，以至于，据多米尼克说，那死者继续坐在那里，膝上放着那碗肉汤，手里拿着那块面包。
+由此我得知，我们的多米尼克还有一个兄弟。至于“进了丛林”，这仅仅意味着一个人成功地履行了追讨世仇的职责。切尔沃尼（Cervoni）与布鲁纳斯基（Brunaschi）两大家族间存续了数个世纪的世仇，久远到似乎终于渐渐平息了。一天傍晚，皮埃特罗·布鲁纳斯基（Pietro Brunaschi）在橄榄园劳作了一整天后，背靠着自家的墙坐在椅子上，膝上放着一碗肉汤，手里拿着一块面包。多米尼克的兄弟扛着枪回家，看到这幅满足与安歇的画面——它显然旨在唤醒仇恨与复仇的情感——顿时心生冒犯。他和皮埃特罗素无个人恩怨；但是，正如多米尼克解释的那样，“我们所有的死者都在向他呼喊。”他从一堵石墙后喊道：“噢，皮埃特罗！看哪，什么来了！”当对方天真地抬起头时，他瞄准额头，漂亮地清算了那笔旧日的仇账，以至于，据多米尼克说，那死者继续坐在那里，膝上放着那碗肉汤，手里拿着那块面包。
 
 这就是为什么——因为在科西嘉（Corsica），你的死者不会让你安宁——多米尼克的兄弟不得不躲进灌木丛（maquis），躲进荒山野岭的丛林里，为余下那微不足道的生命躲避宪兵，而多米尼克则担起了照管侄子的责任，使命是将他培养成一个男子汉。
 
@@ -28,7 +28,7 @@ To look at Cesar was not pleasant. His parchment skin, showing dead white on his
 It was for this venomous performance rather than for his lies, impudence, and laziness that his uncle used to knock him down. It must not be imagined that it was anything in the nature of a brutal assault. Dominic’s brawny arm would be seen describing deliberately an ample horizontal gesture, a dignified sweep, and Cesar would go over suddenly like a ninepin—which was funny to see. But, once down, he would writhe on the deck, gnashing his teeth in impotent rage—which was pretty horrible to behold. And it also happened more than once that he would disappear completely—which was startling to observe. This is the exact truth. Before some of these majestic cuffs Cesar would go down and vanish. He would vanish heels overhead into open hatchways, into scuttles, behind upended casks, according to the place where he happened to come into contact with his uncle’s mighty arm.
 
 ===Chinese===
-再没有比这更没有指望的事业了。完成这项任务所需的材料似乎都付之阙如。切沃尼家族的人，即便算不上英俊，也都是结实健壮的血肉之躯。但这个异常消瘦、面色青灰的年轻人，体内的血液似乎还不如一只蜗牛多。
+再没有比这更没有指望的事业了。完成这项任务所需的材料似乎都付之阙如。切尔沃尼家族的人，即便算不上英俊，也都是结实健壮的血肉之躯。但这个异常消瘦、面色青灰的年轻人，体内的血液似乎还不如一只蜗牛多。
 
 “某个该死的巫婆一定从摇篮里偷走了我兄弟的孩子，把一个饿瘪了的恶魔崽子塞了进去，”多米尼克会这样对我说。“看看他！你看看他！”
 
@@ -54,7 +54,7 @@ He approached me to resume the interrupted conversation.
 ===Chinese===
 有一次——就在老港口，特雷莫利诺号（*Tremolino*）最后一次航行前——他这样从船上消失了，让我无比惊骇。多米尼克和我正在艉部谈生意，切萨尔则偷偷溜到我们身后偷听，因为，在他其他的“优点”之外，他还是个彻头彻尾的偷听者和密探。听到船边那沉重的扑通声，恐惧让我僵在原地；但多米尼克平静地走到船舷边，俯身等待，等着他侄子那可怜的脑袋第一次冒出来。
 
-“喂，切萨尔！”他轻蔑地朝那呛水的可怜虫喊道。“抓住那根系泊缆——*charogne*（贱种）！”
+“喂，切萨尔！”他轻蔑地朝那呛水的可怜虫喊道。“抓住那根系泊缆——*charogne*（臭尸）！”
 
 他走近我，继续被打断的谈话。
 
@@ -82,11 +82,11 @@ This voyage, of which the details need not be given, we had to range far afield 
 ===Chinese===
 我忍住了那句显然的反驳，即他这样下去有风险，用不朽的曼塔里尼先生（Mr. Mantalini）的话说，会“把他弄成一具该死的、湿漉漉的、令人不快的尸体”。
 
-“他想当个锁匠！”切沃尼脱口而出。“我想，是想学怎么撬锁吧，”他带着辛辣的苦涩补充道。
+“他想当个锁匠！”切尔沃尼脱口而出。“我想，是想学怎么撬锁吧，”他带着辛辣的苦涩补充道。
 
 “为什么不让他当锁匠呢？”我试探着问。
 
-“谁会教他？”他喊道。“我能把他托付给谁？”他问道，声音低了下去；我第一次瞥见了他真正的绝望。“他偷东西，你知道的，唉！*Par ta Madonne!*（以你圣母之名！）我相信他会把毒药放进你我的食物里——那条毒蛇！”
+“谁会教他？”他喊道。“我能把他托付给谁？”他问道，声音低了下去；我第一次瞥见了他真正的绝望。“他偷东西，你知道的，唉！*Par ta Madonne!*（看在圣母份上！）我相信他会把毒药放进你我的食物里——那条毒蛇！”
 
 他慢慢抬起脸和紧握的双拳，指向天空。然而，切萨尔从未在我们的杯中下过毒。谁也无法确定，但我猜想他另有行事之道。
 

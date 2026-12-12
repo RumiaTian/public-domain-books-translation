@@ -118,13 +118,14 @@ Lo, from my body all my might is fled,
  I am made as a man already dead.
 
 ===Chinese===
+
 看啊，我的气力已尽数逃离身躯，
 
  我眼中的光已全部熄灭；
 
  我的耳朵只听得见可悲的哀号，
 
- 无眼的之物环绕在我的头颅四周；
+ 无眼之物环绕在我的头颅四周；
 
  我已如同一个缓缓死去的人；
 

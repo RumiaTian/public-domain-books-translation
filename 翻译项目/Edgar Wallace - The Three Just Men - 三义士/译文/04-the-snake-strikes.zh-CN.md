@@ -71,8 +71,6 @@ Half an hour later the inquisitive chauffeur put his foot on the starter and sen
 ===Chinese===
 半小时后，那个好奇心重的司机一脚踩下启动器，驱车尾上了那辆劳斯莱斯的踪迹，心里纳闷米拉贝尔·莱斯特同琼·艾丽斯·墨菲（Joan Alice Murphy）能有什么相干——这位墨菲小姐曾把那么多有钱的年轻人引到牛顿上尉那间漂亮客厅的绿呢赌台前，那里注下得大，上尉的手气又好得出奇。
 
----
-
 ===Original===
 “And there you are,” said Gonsalez complacently. “I’ve done a very good day’s work. Oberzohn has gone back to his rabbit-hutch to think up new revolutions—Miss Mirabelle Leicester is to be found at 307, Chester Square. Now the point is, what do we do to save the valuable life of Mr. Sam Barberton?”
 

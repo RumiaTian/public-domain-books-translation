@@ -64,7 +64,8 @@ Sir Clinton smiled, apparently at the thought of Aird’s discomfiture.
 “But there was one thing that seemed to lead on to something fresh﻿—the silver we found in Peter Hay’s drawer. That silver was the murderers’ mistake﻿—the silly thing that gives them away. No sensible person would ever have tried to throw a suspicion of breach of trust on Peter Hay. The thing was absurd on the face of it, from what we learned of his character. But these fellows weren’t looking at it objectively. They would have abused their trust in Hay’s shoes; and naturally they saw nothing outré in faking a petty theft and trying to throw it on his shoulders. That made me think.
 
 ===Chinese===
-“不过有一件事，似乎牵出了新的线头——我们在彼得·海抽屉里发现的那批银器。那批银器是凶手们的失着——正是这件蠢事出卖了他们。随便哪个明白人，都不会想到往彼得·海身上泼监守自嫌的疑水。就我们对他为人的了解，这事一望而知荒唐。可这几位不肯客观地看问题。换了他们处在海的位子上，人家托付的东西早叫他们糟蹋了；于是伪造一桩小偷小摸、往海肩上一推，他们自然不觉得有什么出格。这就让我动起脑子来。
+
+“不过有一件事，似乎牵出了新的线头——我们在彼得·海抽屉里发现的那批银器。那批银器是凶手们的失着——正是这件蠢事出卖了他们。随便哪个明白人，都不会想到往彼得·海身上泼监守自盗的脏水。就我们对他为人的了解，这事一望而知荒唐。可这几位不肯客观地看问题。换了他们处在海的位子上，人家托付的东西早叫他们糟蹋了；于是伪造一桩小偷小摸、往海肩上一推，他们自然不觉得有什么出格。这就让我动起脑子来。
 
 ===Original===
 “Why suggest a robbery at Foxhills? For that was what they evidently intended the police to swallow. As a matter of fact, they’d have been much better to have left the thing alone. It was a mistake to fake evidence; it always is. However, they’d done it, and I wanted to know why they’d done it. So, when the Fordingbridges arrived, we went off to Foxhills.
@@ -130,7 +131,8 @@ Sir Clinton smiled, apparently at the thought of Aird’s discomfiture.
 “Now go back a stage. The thing was a two-man job at Peter Hay’s. Therefore, whether the claimant or Fordingbridge was our man, we had to find a second fellow for the accomplice’s part. The claimant we knew nothing about at that stage; and I proposed to look into his affairs later. If Paul Fordingbridge was one of the murderers, on the other hand, then, who was his accomplice? ‘Cui bono?’ again. If the claimant could be kept out of the succession, who was next on the list? Stanley Fleetwood’s wife.”
 
 ===Chinese===
-“现在退回一个阶段。彼得·海那桩事，是两个人的活计。所以，不管正主是认亲者还是福丁布里奇，我们都得找出第二个人来充当帮凶。认亲者其人，我们那时一无所知；我打算回头再查他的底。反过来，倘若保罗·福丁布里奇是凶手之一，那他的帮凶是谁？再问一声：‘利于谁？’认亲者若能被摈在继承序列之外，名单上下一个是谁？斯坦利·弗利特伍德的太太。
+
+“现在退回一个阶段。彼得·海那桩事，是两个人的活计。所以，不管正主是认亲者还是福丁布里奇，我们都得找出第二个人来充当帮凶。认亲者其人，我们那时一无所知；我打算回头再查他的底。反过来，倘若保罗·福丁布里奇是凶手之一，那他的帮凶是谁？再问一声：‘利于谁？’认亲者若能被摈在继承序列之外，名单上下一个是谁？斯坦利·弗利特伍德的太太。”
 
 ===Original===
 Careless of the inspector’s feelings, Wendover broke out at this point:
@@ -286,7 +288,8 @@ Careless of the inspector’s feelings, Wendover broke out at this point:
 “Now, by this time friend Cargill had made his second error. He’d been keeping his eye on things at the hotel, and he’d got hold of that envelope which Mme. Laurent-Desrousseaux addressed to Staveley and dropped in the wastepaper basket. He thought he could give me a fresh scent to follow up, and he was just going to produce it when he realised that Mme. Laurent-Desrousseaux herself was with us; so he suppressed it then and handed it over later on. All it did was to confirm me in the idea that he was one of the gang.
 
 ===Chinese===
-“好，到这时，卡吉尔朋友犯了第二个错。他一直盯着旅馆里的动静，把洛朗-德鲁索夫人写给斯塔夫利、又丢进度纸篓的那个信封弄到了手。他自以为能给我一条新鲜气味让我循线去追，正要掏出来，忽然发觉洛朗-德鲁索夫人本人正同我们在一起；于是他当时把它按住，过后才交了上来。它起的全部作用，就是叫我愈发认定，他是那伙人里的一个。
+
+“好，到这时，卡吉尔朋友犯了第二个错。他一直盯着旅馆里的动静，把洛朗-德鲁索夫人写给斯塔夫利、又丢进废纸篓的那个信封弄到了手。他自以为能给我一条新鲜气味让我循线去追，正要掏出来，忽然发觉洛朗-德鲁索夫人本人正同我们在一起；于是他当时把它按住，过后才交了上来。它起的全部作用，就是叫我愈发认定，他是那伙人里的一个。
 
 ===Original===
 “Up to that point everything seemed plain sailing. I had, as I believed﻿—and as it turned out in the end﻿—got the thing cut and dried against the gang at the cottage. The case wasn’t complete; but, short of getting some direct evidence from one of the two actual murderers, I didn’t see how I was to make it absolutely watertight. They’d been a bit too clever for a jury, I feared. And, of course, the Peter Hay case was getting clearer also, once you could assume that these fellows would stick at nothing.
@@ -340,7 +343,8 @@ The last two words give you the key to friend Paul’s feelings about them. One 
 “Probably the claimant met him at the Blowhole and suggested a walk over the open sands as a good way of avoiding eavesdroppers. Paul would feel safer in the open. By the time they reached the old wreck the claimant would have got him interested, or else his natural fears would be dissipated. At the hulk the claimant obviously turned, as though to go back across the sands, and Paul turned with him. Then, from behind the hull, Aird stole out and did *le coup du Père François*.”
 
 ===Chinese===
-“多半是认亲者在喷水洞同他碰了头，提议到开阔的沙滩上走走，说这最能躲开偷听的耳朵。保罗在开阔地里会觉得安全些。等他们走到那艘旧沉船跟前，认亲者或者已经勾起了他的兴致，或者他本能的戒心已经散尽。到了破船那儿，认亲者分明转过身来，像是要折回沙滩那头，保罗便随着他转身。就在这时，艾尔德从船壳背后悄没声地溜出来，使出了弗朗索瓦神父的那一手（le coup du Père François）。
+
+“多半是认亲者在喷水洞同他碰了头，提议到开阔的沙滩上走走，说这最能躲开偷听的耳朵。保罗在开阔地里会觉得安全些。等他们走到那艘旧沉船跟前，认亲者或者已经勾起了他的兴致，或者他本能的戒心已经散尽。到了破船那儿，认亲者分明转过身来，像是要折回沙滩那头，保罗便随着他转身。就在这时，艾尔德从船壳背后悄没声地溜出来，使出了弗朗索瓦神父的那一手（le coup du Père François）。”
 
 ===Original===
 “What’s that?” Wendover demanded. “You talked a lot about Père François and Sam Lloyd’s ‘Get off the Earth’ puzzle, I remember.”

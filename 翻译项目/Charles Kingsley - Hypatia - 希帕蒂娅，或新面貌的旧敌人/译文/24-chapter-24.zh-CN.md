@@ -96,9 +96,10 @@ The veil fell from her beautiful forehead. She gazed into his eyes one moment wi
 Many a minute passed in silent joy.﻿… Philammon dare not speak; he dare not ask her what brought her thither﻿—dare not wake her to recollect the frightful present by questions of the past, of his long forgotten parents, their home, her history.﻿… And, after all, was it not enough for him that he held her at last?﻿—her, there by her own will﻿—the lost lamb returned to him?﻿—and their tears mingled as their cheeks were pressed together.
 
 ===Chinese===
+
 「你是谁？这里不是你该来的地方！」停了一刻，他喊道。她只是浑身一颤，抽泣了一声作答。……他在面纱的褶裥下瞥见了一方太熟悉不过的橘黄色披肩，便如狮子扑向羔羊一般扑上前去，把姐姐紧紧搂进怀里。
 
-面纱从她美丽的额头上滑落。她凝视他的眼睛，目光里是惊恐的探问，只看了一瞬，便看见其中唯有爱。……兄妹二人紧紧相拥，心贴着心，交换着圣洁的亲吻，越抱越紧，仿佛要以此打消彼此心头最后一丝犹疑，确证彼此的血亲。
+面纱从她美丽的额头上滑落。她凝视他的眼睛，目光里是惊恐的探问，只看了一瞬，便看见其中唯有爱。……姐弟二人紧紧相拥，心贴着心，交换着圣洁的亲吻，越抱越紧，仿佛要以此打消彼此心头最后一丝犹疑，确证彼此的血亲。
 
 许多分钟在无言的喜悦中过去。……菲拉蒙不敢开口；他不敢问她是什么使她来到这里——不敢用关于往昔的发问——关于他那早已被遗忘的父母、他们的家、她的身世——把她唤醒、令她回想起方才那可怖的一幕而毁掉眼前这一刻。……再说，他终于抱住了她，这岂不就够了么？——是她在她自己意愿的驱使下来到这里——那只迷失的羔羊回到了他身边？——他们的脸颊紧紧相贴，泪水也交融在一起。
 
@@ -118,9 +119,10 @@ Philammon had not the heart to answer her; but he made an involuntary gesture of
 “Struck you? The curse of God be on him!”
 
 ===Chinese===
+
 终于，她开口了。
 
-「我本该认出你的——我想，从第一天起我就认出你了！当他们说起你与我长得相像，我的心在胸中猛地一跳；有一个声音在耳畔低语……可我不肯听！我羞愧——羞愧认自己的哥哥，我寻他、盼他，寻了这么多年……一想到自己还有个哥哥，便觉得羞愧。……啊，上帝！我怎能不羞愧呢？」
+「我本该认出你的——我想，从第一天起我就认出你了！当他们说起你与我长得相像，我的心在胸中猛地一跳；有一个声音在耳畔低语……可我不肯听！我羞愧——羞愧认自己的弟弟，我寻他、盼他，寻了这么多年……一想到自己还有个弟弟，便觉得羞愧。……啊，上帝！我怎能不羞愧呢？」
 
 她又从他怀里挣脱出来，扑倒在地上。
 
@@ -142,11 +144,12 @@ Philammon had not the heart to answer her; but he made an involuntary gesture of
 “He was right,” sobbed Philammon.
 
 ===Chinese===
+
 「啊，别咒他！——别咒他！那不算打，真的！——不过是推一下——碰一下——那都是我的错——全是我不好。我惹恼了他——我数落他；——我发了疯。……唉，他为什么要骗我？为什么让我去跳那舞？——还命令我去跳？」
 
 「命令你？」
 
-「他说我们不能说话不算话。我对他说，我们大可抵赖说根本没应承过，他却不听。我说席间酒醉时许下的诺言本来就不必当真。谁听说过这种应承还得算数的？何况俄瑞斯忒斯当时也醉了。可他说，他倒可以教一个哥特人做我乐意的任何一种人，唯独不能做说谎的人。……这话不是很怪么？……而沃尔夫也怂恿他硬起心肠，还为他祝福。」
+「他说我们不能说话不算话。我对他说，我们大可抵赖说根本没应承过，他却不听。我说席间酒醉时许下的诺言本来就不必当真。谁听说过这种应承还得算数的？何况俄瑞斯忒斯当时也醉了。可他说，我可以教一个哥特人做我乐意的任何一种人，唯独不能教他做说谎的人。……这话不是很怪么？……而沃尔夫也怂恿他硬起心肠，还为他祝福。」
 
 「他做得对，」菲拉蒙抽泣着说。
 
@@ -158,9 +161,10 @@ Philammon sobbed again, as the poor civilised savage artlessly opened to him all
 “Then you did hate the﻿—the﻿—” said he, at last, catching at some gleam of light.
 
 ===Chinese===
+
 「我那时想，他既叫我顺从他，便会因此爱我，虽然我心里厌烦透了！——噢，上帝，我是多么厌烦啊！……可我怎么会以为他不喜欢我那样做呢？谁听说过有人甘心情愿去做自己不喜欢的事呢？」
 
-菲拉蒙又抽泣起来，这个可怜的、半开化的文明人，天真地向他把内心的道德黑暗和盘托出。他能说什么呢？……他其实知道该说什么。这病征已是如此昭然，区利罗主日学里任何一个孩童都能开出救药。可这话怎么说出口？——怎样首先告诉她——他多么想这么做——她要嫁给阿玛尔已毫无指望，因此，她非离开他便无安宁可言。
+菲拉蒙又抽泣起来，这个可怜的、半开化的文明人，天真地向他把内心的道德黑暗和盘托出。他能说什么呢？……他其实知道该说什么。这病征已是如此昭然，区利罗学堂里任何一个孩童都能开出救药。可这话怎么说出口？——怎样首先告诉她——他多么想这么做——她要嫁给阿玛尔已毫无指望，因此，她非离开他便无安宁可言。
 
 「那么，你确实是厌恶那——那——」终于，他抓住一线光亮，说道。
 
@@ -172,7 +176,8 @@ Philammon sobbed again, as the poor civilised savage artlessly opened to him all
 Pelagia looked up, with something of a tender smile. “Poor darling! Little do you know of love!”
 
 ===Chinese===
-「厌恶？我岂不是身心都属他——只属他一个人么？……然而。……噢，我得把什么都告诉你！当我和那些姑娘开始排练时，往日的一切心情都回来了——那种被人艳羡、被人喝彩、被人欢呼的滋味；而跳舞又是那么美妙！——那种感到自己把一件美好的事做得尽善尽美、做得比谁都好的滋味，多么美妙！……他看出了我喜欢，便因此瞧不起我。……而我呢，他这糊涂人！他哪里猜得到，我下的那些功夫里有多少是为讨他欢心，为在他跟前尽我所能，为赢得艳羡，好让我把这一切带回家、尽数抛在他那双亲爱的脚下，让世人再说一遍：『全亚历山大城的人都来拜倒在她脚下，她却只把那一个哥特人看得比——更重』——可他却骗了我，这个一本正经的人！他要享受我的笑靥到最后一刻，再等我一旦给了他借口便把我一脚踢开。……他没有胆量当面斥责我，便由我自毁，省得他亲自动手来毁我。唉，男人，男人！全都一个样！他们为着自私而爱我们，我们却为爱本身而爱他们。我们靠爱而活，为爱而死，可到头来却总寻不着爱，寻着的不过是戴着爱之面具的私心。……于是我们这些可怜的、痴心的、自欺欺人的生灵便认了命！——纵然四围尽是中了毒的心，我们还是劝自己说：我们最新孵化的那一枚蝮蛇之卵，总该能孵出一只鸽子来；纵然天下的男人都薄情，我们自己那个暴君却永远不会变，因为他不是凡人！」
+
+「厌恶？我岂不是身心都属他——只属他一个人么？……然而。……噢，我得把什么都告诉你！当我和那些姑娘开始排练时，往日的一切心情都回来了——那种被人艳羡、被人喝彩、被人欢呼的滋味；而跳舞又是那么美妙！——那种感到自己把一件美好的事做得尽善尽美、做得比谁都好的滋味，多么美妙！……他看出了我喜欢，便因此瞧不起我。……而这虚伪的人！他哪里猜得到，我下的那些功夫里有多少是为讨他欢心，为在他跟前尽我所能，为赢得艳羡，好让我把这一切带回家、尽数抛在他那双亲爱的脚下，让世人再说一遍：『全亚历山大城的人都来拜倒在她脚下，她却只把那一个哥特人看得比——更重』——可他却骗了我，这个一本正经的人！他要享受我的笑靥到最后一刻，再等我一旦给了他借口便把我一脚踢开。……他没有胆量当面斥责我，便由我自毁，省得他亲自动手来毁我。唉，男人，男人！全都一个样！他们为着自私而爱我们，我们却为爱本身而爱他们。我们靠爱而活，为爱而死，可到头来却总寻不着爱，寻着的不过是戴着爱之面具的私心。……于是我们这些可怜的、痴心的、自欺欺人的生灵便认了命！——纵然四围尽是中了毒的心，我们还是劝自己说：我们最新孵化的那一枚蝮蛇之卵，总该能孵出一只鸽子来；纵然天下的男人都薄情，我们自己那个暴君却永远不会变，因为他不是凡人！」
 
 「可他骗了你！你已看清了自己的错。那就离开他，让他罪有应得！」
 
@@ -218,6 +223,7 @@ There was but one thing to be done.
 “Yes. But you must be quick! If he finds out that I am away, he may fancy.… Ah, heaven! let him kill me, but never let him be jealous of me! Go now! this moment! Take this as an earnest﻿—the cestus which I wore there. Horrid thing! I hate the sight of it! But I brought it with me on purpose, or I would have thrown it into the canal. There; say it is an earnest﻿—only an earnest﻿—of what I will give her!”
 
 ===Chinese===
+
 菲拉蒙犹豫了。他心里有什么在警告他——正如昔日那个精灵常用以警告苏格拉底那般——他这趟差必是徒劳。他想起剧院里那抿得紧紧的、坚定的嘴唇；他对那个自己近来奉若神明的偶像满心愤恨，竟忘了与那嘴唇相伴的，还有那一双因苦痛而深陷的眼睛。
 
 「噢，去吧！去吧！我告诉你，那都是违背她意愿的。她是同情我的——我看得出来——噢，上帝！那时我自己尚未对自己生出同情！而我恨她，因为在我那愚蠢的得意之时，她仿佛瞧不起我！可如今我落到这般田地，她总不能再瞧不起我了。……去吧！去吧！否则你就要逼得我亲自去承受那番苦楚了。」
@@ -226,7 +232,7 @@ There was but one thing to be done.
 
 「那么，你在这里等着我？你不会再离开我？」
 
-「好。可你得快点！要是他发觉我不在，他可能会以为……啊，老天！让他杀了我都行，可千万别让他对我起疑！现在就去！此刻就去！把这个当作定金——我方才戴在身上的那条爱神腰带（cestus）。可憎的东西！我看都不忍看它一眼！可我故意把它带来了，否则我早就把它扔进运河里了。拿去；就说这是定金——不过是定金——我还要给她的，远不止于此！」
+「好。可你得快点！要是他发觉我不在，他可能会以为……啊，老天！让他杀了我都行，可千万别让他对我吃醋！现在就去！此刻就去！把这个当作定金——我方才戴在身上的那条爱神腰带（cestus）。可憎的东西！我看都不忍看它一眼！可我故意把它带来了，否则我早就把它扔进运河里了。拿去；就说这是定金——不过是定金——我还要给她的，远不止于此！」
 
 ===Original===
 In ten minutes more Philammon was in Hypatia’s hall. The household seemed full of terror and disturbance; the hall was full of soldiers. At last Hypatia’s favourite maid passed, and knew him. Her mistress could not speak with anyone. Where was Theon, then? He, too, had shut himself up. Never mind. Philammon must, would speak with him. And he pleaded so passionately and so sweetly, that the softhearted damsel, unable to resist so handsome a suppliant, undertook his errand, and led him up to the library, where Theon, pale as death, was pacing to and fro, apparently half beside himself with terror.
@@ -284,9 +290,10 @@ The old man halted in his walk. The emeralds and pearls shone like the galaxy. H
 The old man had not heard the latter part of Philammon’s speech. He had seized his bait as greedily as a crocodile, and hurried off with it into Hypatia’s chamber, while Philammon stood expectant; possessed with a new and fearful doubt. “Degrade herself!” “Contaminate her purity!” If that notion were to be the fruit of all her philosophy? If selfishness, pride, Pharisaism, were all its outcome? Why﻿—had they not been its outcome already? When had he seen her helping, even pitying, the poor, the outcast? When had he heard from her one word of real sympathy for the sorrowing; for the sinful?﻿… He was still lost in thought when Theon reentered, bringing a letter.
 
 ===Chinese===
+
 「倘若我女儿——我有理由这么指望——竟拒绝了呢？——」
 
-「这些珠宝就归她。它们的主人，感谢上帝，已经学会鄙夷它们、憎恶它们了！让她留着那些珠宝——还有我的咒诅吧！上帝若这样待我、并且加重地待我，若我再见她的面！」
+「这些珠宝就归她。它们的主人，感谢上帝，已经学会鄙夷它们、憎恶它们了！让她留着那些珠宝——还有我的咒诅吧！我若再见她的面，愿上帝重重降罚于我！」
 
 老人并未听见菲拉蒙后半截的话。他像鳄鱼一般贪馋地一口吞下了那诱饵，急急忙忙捧着它钻进了希帕蒂娅的房间；菲拉蒙在外面等候，心中却兴起一种新的、可怖的疑虑。「堕落到这般地步！」「玷污她的贞洁！」倘若她的全部哲学，所结的果子就是这一套呢？倘若自私、骄傲、法利赛人的自义，便是它全部的结局呢？咦——这结局岂不是早已显出来了么？他何曾见她去帮扶、乃至怜悯过那些穷人、那些沦落之人？他何曾听她为受苦的、为有罪的人说过一句真心同情的话？……他正出神想着，提昂又走进来，拿着一封信。
 
@@ -348,6 +355,7 @@ Pelagia sprang towards her brother.
 “Yes, but not here.﻿… We must escape﻿—Nay, hear me, one moment! dearest sister, hear me! Are you so happy here that you can conceive of no better place? And﻿—and, oh, God! that it may not be true after all!﻿—but is there not a hell hereafter?”
 
 ===Chinese===
+
 「她还在里面么？」
 
 「在又怎样？」
@@ -358,7 +366,7 @@ Pelagia sprang towards her brother.
 
 可菲拉蒙凶狠地把她推开，老太太只好让路，阴恻恻地笑着，跟他走进了房间。
 
-佩拉吉娅朝哥哥扑了过来。
+佩拉吉娅朝弟弟扑了过来。
 
 「她肯么？——她肯见我么？」
 
@@ -446,7 +454,8 @@ Philammon recoiled with a groan.
 “Better end them here, at once!” said Pelagia, with a gesture of despair, and dashed herself down on the floor.
 
 ===Chinese===
-「可我不知道啊！我并没求着要受洗！残忍、残忍的父母，把我领去做这事！还有上帝！噢，祂为什么要那么早饶恕我？还要进到沙漠里去！我不敢！我不能！你看看我，我是这般娇嫩柔弱！我会冻死饿死的！我会在恐惧与孤独里发疯的！噢！哥哥、哥哥，这难道就是基督徒的福音么？我来找你，是要你教我怎样变得有智慧、善良、受人敬重，可你告诉我的，竟是我所能做的，不过是在此地过这种可怕的苦日子，指望也许能逃避永远的刑罚罢了！可我怎知道自己逃得掉呢？我怎知道自己会不会把自己折磨得够惨呢？我怎知道祂到头来会不会饶恕我呢？米利暗，这是真的么？告诉我，不然我要发疯了！」
+
+「可我不知道啊！我并没求着要受洗！残忍、残忍的父母，把我领去做这事！还有上帝！噢，祂为什么要那么早饶恕我？还要进到沙漠里去！我不敢！我不能！你看看我，我是这般娇嫩柔弱！我会冻死饿死的！我会在恐惧与孤独里发疯的！噢！弟弟、弟弟，这难道就是基督徒的福音么？我来找你，是要你教我怎样变得有智慧、善良、受人敬重，可你告诉我的，竟是我所能做的，不过是在此地过这种可怕的苦日子，指望也许能逃避永远的刑罚罢了！可我怎知道自己逃得掉呢？我怎知道自己会不会把自己折磨得够惨呢？我怎知道祂到头来会不会饶恕我呢？米利暗，这是真的么？告诉我，不然我要发疯了！」
 
 「是真的，」米利暗带着平静的冷笑说道，「这便是拿撒勒人一派的教义里，所谓得救的福音与佳音。」
 
@@ -466,6 +475,7 @@ Philammon was about to lift her up, when Miriam caught him by the arm, and in a 
 “So much the better for her, if the recollection of it is to make her no happier than it does already. Better to wake unexpectedly in Gehenna when you die, than to endure over and above the dread of it here. And as for leaving her untaught, on your own showing she has been taught too much already. Wiser it would be in you to curse your parents for having had her baptized, than me for giving her ten years’ pleasure before she goes to the pit of Tophet. Come now, don’t be angry with me. The old Jewess is your friend, revile her as you will. She shall marry this Goth.”
 
 ===Chinese===
+
 菲拉蒙正要扶她起来，米利暗一把抓住他的胳膊，急匆匆地低声说道——「你疯了？你要毁掉你自己的事？你为什么告诉她这些？你为什么不等等——给她希望——给她时间定一定神——给她时间慢慢从情人那里回过味来，而非要像你方才那样，一开头就把她吓坏、惹她厌恶？你胸膛里可有颗男子汉的心么？对那可怜的人儿，没有一句安慰的话，只有地狱、地狱、地狱——先看看你自己下地狱的机会吧！那比你想象的要大得多！」
 
 「再大也不会比我想象的更大！」
@@ -474,7 +484,7 @@ Philammon was about to lift her up, when Miriam caught him by the arm, and in a 
 
 「她为什么没人教导？你这恶人。是你教养她的！你把她带大在罪与耻辱之中！你把她受洗时所领的信仰，从她记忆里赶尽杀绝了！」
 
-「倘若那记忆只会使她比方才更不快乐，那对她倒更好些。死时毫无防备地在欣嫩子谷里醒来，总好过在世上还要额外担惊受怕。至于说她没人教导，照你自己所说，她所学到的已经太多了。你倒不如咒你父母不该给她施洗，倒不该咒我给了她十年快活日子，再送她下陀斐特的坑。来吧，别生我的气。这老犹太女人是你的朋友，随你怎么骂她。她会让这桩哥特人的婚事成。」
+「倘若那记忆只会使她比方才更不快乐，那对她倒更好些。死时毫无防备地在欣嫩子谷里醒来，总好过在世上还要额外担惊受怕。至于说她没人教导，照你自己所说，她所学到的已经太多了。你倒不如咒你父母不该给她施洗，倒不该咒我给了她十年快活日子，再送她下陀斐特的坑。来吧，别生我的气。这老犹太女人是你的朋友，随你怎么骂她。她会嫁给这个哥特人。」
 
 ===Original===
 “An Arian heretic!”
@@ -490,9 +500,10 @@ Philammon was about to lift her up, when Miriam caught him by the arm, and in a 
 “One as mad as the other!” cried Miriam, in utter perplexity. “Hist! what is that tramp upon the stairs?”
 
 ===Chinese===
+
 「一个阿里乌派的异端！」
 
-「她可以感化他，叫他做个天主教徒，只要你愿意。无论如何，你要赢得她，就得照我的法子来赢。你的机会你已经糟蹋掉了。让我来试我的。佩拉吉娅，宝贝！起来，做个有骨气的女人！我们到楼下去找一剂媚药，给那负心汉灌下去，不出一日，便要叫他为你疯得比你为他疯得还厉害。」
+「她可以感化他，叫他做个大公教会信徒，只要你愿意。无论如何，你要赢得她，就得照我的法子来赢。你的机会你已经糟蹋掉了。让我来试我的。佩拉吉娅，宝贝！起来，做个有骨气的女人！我们到楼下去找一剂媚药，给那负心汉灌下去，不出一日，便要叫他为你疯得比你为他疯得还厉害。」
 
 「不！」佩拉吉娅抬起头来说，「不要春药！不要毒药！」
 
@@ -616,6 +627,7 @@ Philammon hesitated one moment.
 “Be there, with a dozen stout monks, tomorrow, an hour after sundown, and take what we give you. After that, the concern is yours, not ours.”
 
 ===Chinese===
+
 「你那些哲学家的疑虑，你自己去理清吧。我已开了口。我想，一个神志清醒的人只能有一个答话，更别说一个疯修士了。」
 
 「王爷，您忘了钱的事，」斯密德笑着说。
@@ -634,7 +646,7 @@ Philammon hesitated one moment.
 
 「认得。」
 
-「明日日落之后一个时辰，你带一打壮健的修士到那里去，把我们交给你的接走。此后，这事便是你的，与我们无关了。」
+「明日日落之后一个钟头，你带一打壮健的修士到那里去，把我们交给你的接走。此后，这事便是你的，与我们无关了。」
 
 ===Original===
 “Monks?” said Philammon. “I am at open feud with the whole order.”

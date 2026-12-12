@@ -1,4 +1,4 @@
-## XXXI
+## XXXI / 第三十一章
 
 ===Original===
 Johnny Gray came to consciousness with a violent headache and a sense of suffocating restriction, which he discovered was due to his wing collar holding tightly in spite of the rough usage that had been his. This fact would have been pleasing to Parker, but was intensely discomforting to the wearer, and in a minute he had stripped the offending collar from his throat and had risen unsteadily to his feet.
@@ -26,7 +26,7 @@ The sound of voices came faintly up to him, and he heard a door bang and the cli
 Above his bed was a window with scarcely a whole pane. But there was no escape that way. A thought struck him, and, leaning down, he tapped a Morse message on the floor. If it was Peter, he could understand. He heard the answering tap which came feebly, and when he signalled again he knew that whoever was in the cell below had no knowledge of the Morse code. He searched his pockets and found a tiny scrap of pencil, but could find no paper, except a bundle of five-pound notes, which his captors had not troubled to remove. Here was both stationery and the means of writing, but how could he communicate with the occupant of the cell below? Presently a plan suggested itself, and he tore off the lapel of his dinner-jacket and unravelled the silk. Tying the pencil to the end to give it weight, he slowly lowered his message, hoping, though it seemed unlikely, that his fellow-prisoner would be able to see the paper.
 
 ===Chinese===
-微弱的说话声从上面传来，他听到一扇门砰地关上，还有锁头咔嗒作响；那声音让他想起了今晚发生的事。一定是彼得：他们也把他抓来了。尽管处境狼狈，尽管深知自己身处极大的危险之中，他还是轻轻地笑了一声。
+微弱的说话声从下面隐约传来，他听到一扇门砰地关上，还有锁头咔嗒作响；那声音让他想起了今晚发生的事。一定是彼得：他们也把他抓来了。尽管处境狼狈，尽管深知自己身处极大的危险之中，他还是轻轻地笑了一声。
 
 他床上方有一扇窗户，几乎没有一块完整的玻璃。但那条路走不通。他突然想到一个办法，俯身在地板上敲出一段摩尔斯电码。如果是彼得，他应该能懂。他听到回应的敲击声传来，但很微弱。他再次发信号，便知道牢房下面的人不懂摩尔斯电码。他翻遍口袋，找到一小截铅笔，却找不到纸，只有一捆五英镑的钞票——抓他的人懒得拿走。文具和书写工具都有了，但怎么跟下面牢房里的人联系呢？很快他想到了一个办法，撕下晚礼服的翻领，拆开缝线。他把铅笔绑在丝绸末端增加重量，慢慢把信息放了下去，尽管希望渺茫，他仍期待他的难友能看到那张纸。
 
@@ -52,11 +52,11 @@ The man who brought in the tray was a stranger to him, as also was the man who s
 ===Chinese===
 端餐盘进来的人他不认识，门口守卫的那人他也不认识，那人手里握着一把左轮手枪。
 
-"这出戏是什么意思？"约翰尼冷静地问道，坐在床上晃着腿。"杰夫买了座监狱来练手？翻越阿尔卑斯山不是更便宜吗？"
+「这出戏是什么意思？」约翰尼冷静地问道，坐在床上晃着腿。「杰夫买了座监狱来练手？翻越阿尔卑斯山不是更便宜吗？」
 
-"你闭嘴，约翰尼·格雷，"那人吼道。"等你出了这里，有你后悔的。"
+「你闭嘴，约翰尼·格雷，」那人吼道。「等你出了这里，有你后悔的。」
 
-"谁不后悔呢？"约翰尼问道。"彼得怎么样了？"
+「谁不后悔呢？」约翰尼问道。「彼得怎么样了？」
 
 ===Original===
 "You know damned well Peter has escaped," said the other before he could check himself.
@@ -66,11 +66,11 @@ The man who brought in the tray was a stranger to him, as also was the man who s
 "Never mind what I mean," growled the man, realising he had said too much. "You keep a civil tongue in your head, Gray, and you'll be treated square. If you don't, there are plenty of men on the spot to make Dartmoor a paradise compared with Keytown."
 
 ===Chinese===
-"你他妈的清楚得很，彼得已经逃了，"那人脱口而出，还没来得及收住。
+「你他妈的清楚得很，彼得已经逃了，」那人脱口而出，还没来得及收住。
 
-"逃了！"约翰尼高兴地说。"你是说真的？"
+「逃了！」约翰尼高兴地说。「你是说真的？」
 
-"我什么意思你别管，"那人吼道，意识到自己说多了。"你说话放尊重点，格雷，我们会公事公办。你要是不识相，这里有的是人手，能把达特穆尔（Dartmoor）变成跟基镇比起来的天堂。"
+「我什么意思你别管，」那人吼道，意识到自己说多了。「你说话放尊重点，格雷，我们会公事公办。你要是不识相，这里有的是人手，能把达特穆尔（Dartmoor）变成跟基镇比起来的天堂。」
 
 ===Original===
 The door slammed in Johnny Gray's face, but he was so absorbed in the news which the man had unwillingly given to him that he had to force himself to eat.
@@ -90,11 +90,11 @@ The door slammed in his face. He had further time to consider his plans. They ha
 
 不久那人又来收走餐盘。
 
-"对了，你叫什么名字，伙计？"约翰尼漫不经心地问。"我讨厌叫你'脸'——太低俗了。"
+「对了，你叫什么名字，伙计？」约翰尼漫不经心地问。「我讨厌叫你『脸』——太低俗了。」
 
-"我叫比尔（Bill），"那人说，"你也不必叫我比尔。你得叫我'先生'。"
+「我叫比尔（Bill），」那人说，「你也不必叫我比尔。你得叫我『先生』。」
 
-"好家伙！"约翰尼赞叹道。"你说话真像个正经狱警（screw）！"
+「好家伙！」约翰尼赞叹道。「你说话真像个正经狱警（screw）！」
 
 门又砰地关上了。他有更多时间考虑他的计划。他们拿走了他的手表和表链、金质烟盒和他随身携带的小折刀，但这些损失他一点都不在乎。他最想知道的是基镇监狱的确切情况。他决定一有机会就去摸清。
 
@@ -112,13 +112,13 @@ It was late in the afternoon; he guessed it was somewhere in the neighbourhood o
 ===Chinese===
 已经是下午很晚了；他猜大约四点左右午饭送来了，他完全准备好吃，虽然对食物可能被动了手脚有些疑虑。
 
-"这里面没下毒吧，比尔？"他愉快地问道，从那人手里接过面包和奶酪。
+「这里面没下毒吧，比尔？」他愉快地问道，从那人手里接过面包和奶酪。
 
-"没必要毒死你；我们可以饿你，不是吗？"那人说。"要是杰夫在这儿，我给你吃东西说不定还要挨骂呢。"
+「没必要毒死你；我们可以饿你，不是吗？」那人说。「要是杰夫在这儿，我给你吃东西说不定还要挨骂呢。」
 
-"他走了？嗯，典狱长不在的时候监狱总是舒服些。我说得对吧，比尔？那么，你对两百块真钞票怎么看？"
+「他走了？嗯，典狱长不在的时候监狱总是舒服些。我说得对吧，比尔？那么，你对两百英镑真钞怎么看？」
 
-"买什么？"那人停下脚步问道。"你要是想让我放你逃跑，那你是痴心妄想！你得在这儿待到杰夫处置你。"
+「买什么？」那人停下脚步问道。「你要是想让我放你逃跑，那你是痴心妄想！你得在这儿待到杰夫处置你。」
 
 ===Original===
 All the day Johnny had heard, or rather felt, a peculiar whirr of sound coming from some remote quarter of the prison.
@@ -136,15 +136,15 @@ He saw the man's face twitch.
 ===Chinese===
 一整天约翰尼都在听到——或者说感觉到——从监狱某个远处传来的奇特嗡嗡声。
 
-"这里有电灯吗，比尔？"他闲聊似的问道。
+「这里有电灯吗，比尔？」他闲聊似的问道。
 
-"有，"那人说。"这是模范监狱（boob），这个。"
+「有，」那人说。「这是模范监狱（boob），这个。」
 
-"我敢打赌是的，"约翰尼阴沉地说。"今晚你在我牢房里开电暖器吗，还是把所有的电都给印刷机了？"
+「我敢打赌是的，」约翰尼阴沉地说。「今晚你在我牢房里开电暖器吗，还是把所有的电都给印刷机了？」
 
 他看到那人的脸抽搐了一下。
 
-"当然，你们在这里开伪钞（slush）工厂——谁都知道。听我一句劝，比尔——趁早走人。否则警察（bulls）会把你塞进你见过的最货真价实的监狱里。"
+「当然，你们在这里开伪钞（slush）工厂——谁都知道。听我一句劝，比尔——趁早走人。否则警察（bulls）会把你塞进你见过的最货真价实的监狱里。」
 
 ===Original===
 He had made the guard more than a little uncomfortable, as he saw, and sought to press home the impression he had created.
@@ -156,9 +156,9 @@ He had made the guard more than a little uncomfortable, as he saw, and sought to
 ===Chinese===
 他看到自己让那个守卫相当不自在，便趁热打铁，把印象再加深几分。
 
-"杰弗里迟早会出卖（shop）你，因为他天生就是个出卖人的人。他有钱跑路，比尔，有机动车和飞机。你没有。你只能靠自己的脚跑。而且警察会在半路上就把你抓住。"
+「杰弗里迟早会出卖（shop）你，因为他天生就是个出卖人的人。他有钱跑路，比尔，有机动车和飞机。你没有。你只能靠自己的脚跑。而且警察会在半路上就把你抓住。」
 
-"哦，闭嘴！"那人不舒服地说。谈话就此结束，跟早上一样，以摔门告终。
+「哦，闭嘴！」那人不舒服地说。谈话就此结束，跟早上一样，以摔门告终。
 
 ===Original===
 Presently a little spyhole in the cell door opened.
@@ -174,9 +174,9 @@ Jeffrey was away; that was all to the good. If he remained away for the whole of
 ===Chinese===
 不一会儿，牢房门上的小窥视孔打开了。
 
-"你怎么想到这是个印刷作坊的？"比尔的声音问道。
+「你怎么想到这是个印刷作坊的？」比尔的声音问道。
 
-"我不是想到的；我知道，"约翰尼断然说道。"你要是今晚来找我，我可以告诉你这里每个工人的名字、每台印刷机的位置，还有你将被判处的刑期。"
+「我不是想到的；我知道，」约翰尼断然说道。「你要是今晚来找我，我可以告诉你这里每个工人的名字、每台印刷机的位置，还有你将被判处的刑期。」
 
 窥视孔的盖子落下了。
 
@@ -198,15 +198,15 @@ The man was taken aback for a moment.
 ===Chinese===
 一小时后比尔回来了，这次他没有带守卫，只身一人，但出于安全考虑，他通过门上的小铁栅栏进行对话。
 
-"你在虚张声势，约翰尼·格雷。我们这儿有个跟你一起蹲过监狱的伙计，他说你是有史以来最大的虚张声势者。你什么都不知道。"
+「你在虚张声势，约翰尼·格雷。我们这儿有个跟你一起蹲过监狱的伙计，他说你是有史以来最大的虚张声势者。你什么都不知道。」
 
-"我几乎什么都知道，"约翰尼毫不谦虚地说。"比如我知道你们在下面的牢房里关了一位年轻女士。她怎么样？"
+「我几乎什么都知道，」约翰尼毫不谦虚地说。「比如我知道你们在下面的牢房里关了一位年轻女士。她怎么样？」
 
 那人一时愣住了。
 
-"谁告诉你的？"他疑心重重地问。"没有别人来过，对吧？"
+「谁告诉你的？」他疑心重重地问。「没有别人来过，对吧？」
 
-"一个人都没有。这是我的常识。现在听好了，比尔。你对那位女士怎么样？你的命就悬在你的回答上——别忘了。"
+「一个人都没有。这是我的常识。现在听好了，比尔。你对那位女士怎么样？你的命就悬在你的回答上——别忘了。」
 
 ===Original===
 "She's all right," said Bill casually. "They've given her the condemned cell, with a bathroom and all, and a proper bed﻿—not like yours. And you can't scare me, Gray."
@@ -216,11 +216,11 @@ The man was taken aback for a moment.
 But the water was not forthcoming, and it was dark before the man made his reappearance. Johnny listened at the door; he was coming alone. Johnny pulled up the leg of his trousers and showed those suspenders which were Parker's pride. But they were not ordinary suspenders. Strapped to the inside of the calf was a small holster. The automatic it carried was less than four inches in length, but its little blunt-nosed bullets were man-stoppers of a particularly deadly kind.
 
 ===Chinese===
-"她很好，"比尔漫不经心地说。"他们给她安排了死囚牢，带浴室什么的，还有张像样的床——不像你的。你吓不住我的，格雷。"
+「她很好，」比尔漫不经心地说。「他们给她安排了死囚牢，带浴室什么的，还有张像样的床——不像你的。你吓不住我的，格雷。」
 
-"我敢打赌吓不住，"约翰尼说。"给我拿点水来。"
+「我敢打赌吓不住，」约翰尼说。「给我拿点水来。」
 
-但水没有送来，那人再次出现时天已经黑了。约翰尼在门边听着；他一个人来的。约翰尼卷起裤腿，露出那条让帕克引以为豪的吊带裤。但那不是普通的吊带裤。绑在小腿内侧的是一个小枪套。里面那把自动手枪不到四英寸长，但它的钝头小子弹是特别致命的止人弹。
+但水没有送来，那人再次出现时天已经黑了。约翰尼在门边听着；他一个人来的。约翰尼卷起裤腿，露出那副让帕克引以为豪的袜子吊带。但那不是普通的袜子吊带。绑在小腿内侧的是一个小枪套。里面那把自动手枪不到四英寸长，但它的钝头小子弹是特别致命的止人弹。
 
 ===Original===
 The door swung open, and Bill stepped in.
@@ -244,21 +244,21 @@ With a turn of his wrist he wrenched the revolver from the man's grasp.
 ===Chinese===
 门开了，比尔走了进来。
 
-"杰夫回来了——"他刚开口，紧接着：
+「杰夫回来了——」他刚开口，紧接着：
 
-"进来，动作快点，"约翰尼说。
+「进来，动作快点，」约翰尼说。
 
 他的手臂闪电般伸出，狱警握枪的手被紧紧按在他身侧。
 
-"这把枪看起来可能很不起眼，但它能在你的心脏上轰出一平方英寸的洞，那足够让你短暂的余生非常不舒服了。"
+「这把枪看起来可能很不起眼，但它能在你的心脏上轰出一平方英寸的洞，那足够让你短暂的余生非常不舒服了。」
 
 他手腕一拧，把左轮手枪从那人手里夺了过来。
 
-"坐那边去，"他说。"大厅里有人吗？"
+「坐那边去，」他说。「大厅里有人吗？」
 
-"看在上帝的份上，别让杰夫看见你。他会杀了我的，"那个惊慌失措的囚犯哀求道。
+「看在上帝的份上，别让杰夫看见你。他会杀了我的，」那个惊慌失措的囚犯哀求道。
 
-"我可不想让他那么做，"约翰尼说。
+「我可不想让他那么做，」约翰尼说。
 
 ===Original===
 He peeped out into the hall: it was empty, and he went back to his prisoner. "Stand against the wall. I'm going to give you the twice-over."
@@ -270,11 +270,11 @@ His hands searched quickly but effectively. The key he was putting in his pocket
 He stepped out of the cell, snapped the lock of the door, and, keeping in the shadow, walked swiftly along the gallery until he came to the open stairway on to the floor below.
 
 ===Chinese===
-他朝大厅里窥了一眼：空无一人，他回到囚犯面前。"靠墙站着。我要搜你的身。"
+他朝大厅里窥了一眼：空无一人，他回到囚犯面前。「靠墙站着。我要搜你的身。」
 
 他的双手迅速而有效地搜了一遍。他把钥匙放进口袋时，注意到了钥匙齿的形状。
 
-"万能钥匙，我猜。好了，别闹了，比尔，因为你明天一早就会被放出来，而且也许我还会在牛津巡回法庭（Oxford Assizes）上替你说句好话。你这人有我喜欢的地方。我就喜欢老实的罪犯，上帝知道你够老实的了！"
+「万能钥匙，我猜。好了，别闹了，比尔，因为你明天一早就会被放出来，而且也许我还会在牛津巡回法庭（Oxford Assizes）上替你说句好话。你这人有我喜欢的地方。我就喜欢老实的罪犯，上帝知道你够老实的了！」
 
 他走出牢房，咔嗒一声锁上门，沿着走廊贴着阴影快步走去，直到来到通往下一层的楼梯口。
 
@@ -308,16 +308,16 @@ And Jeffrey came. As the grip of strong hands closed on his throat, and the hate
 ===Chinese===
 大厅的门在杰弗里·莱格身后关上，约翰尼迅速向4号牢房移动。门一打开，那女孩就缩回墙角。
 
-"别碰我！"她喊道。
+「别碰我！」她喊道。
 
-"玛妮！"
+「玛妮！」
 
 听到他的声音，她愣在原地。下一秒，她便在他怀里又哭又笑。
 
-"可是，约翰尼，你怎么到这儿来的？……你之前在哪儿？……你不会离开我吧？"
+「可是，约翰尼，你怎么到这儿来的？……你之前在哪儿？……你不会离开我吧？」
 
 他像只有约翰尼·格雷能做到的那样安慰她、让她平静下来。
 
-"我会留下……我觉得那个家伙会回来的。他要是回来，他会后悔的！"
+「我会留下……我觉得那个家伙会回来的。他要是回来，他会后悔的！」
 
 杰弗里果然来了。当一双有力的手掐住他的喉咙，当他敌人的声音传入耳中时，约翰尼的预言应验了。

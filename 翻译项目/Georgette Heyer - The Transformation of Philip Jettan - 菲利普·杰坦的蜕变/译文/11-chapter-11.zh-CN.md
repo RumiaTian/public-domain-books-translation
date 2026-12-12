@@ -18,7 +18,8 @@ But a quick tread came across the hall and the door of the library was swept ope
 “God ha’ mercy, it’s Philip!” gasped Tom. “I never expected you for another week, lad!”
 
 ===Chinese===
-托马正埋头读最新一期《漫步者》（Rambler），门外车轮轧轧停下的声响惊动了他。他起身伸了个懒腰，纳闷这种天气还有谁来登门。他踱到窗前，朝雾蒙蒙的街上望去，不由一怔：来的不是轻便的城里马车，而是一辆大型旅行马车，行李压得车顶摇摇欲坠，拉车的四匹马冒着腾腾白气。正看着，车门豁然推开，一位身形轻巧的绅士一跃而下，等也不等踏板放下。他裹着一件巴黎式样的多层披肩大衣，脚上靴子锃亮。汤姆犯起了嘀咕。接着车上又下来两个人，一望便知是仆役，一个矮小精悍，一个瘦长干瘪，两人都蔫头耷脑。那位大衣剪裁考究的先生朝他们挥着手，噼里啪啦甩出一串吩咐。矮个子被手里的帽盒埋得几乎看不见人，点了点头，打了个寒噤，回身冲瘦高个发作起来。随后大衣先生转过身，蹬蹬蹬跑上台阶，直奔汤姆家大门。一声长长的门铃贯穿了整座房子。
+
+托马斯正埋头读最新一期《漫步者》（Rambler），门外车轮轧轧停下的声响惊动了他。他起身伸了个懒腰，纳闷这种天气还有谁来登门。他踱到窗前，朝雾蒙蒙的街上望去，不由一怔：来的不是轻便的城里马车，而是一辆大型旅行马车，行李压得车顶摇摇欲坠，拉车的四匹马冒着腾腾白气。正看着，车门豁然推开，一位身形轻巧的绅士一跃而下，等也不等踏板放下。他裹着一件巴黎式样的多层披肩大衣，脚上靴子锃亮。汤姆犯起了嘀咕。接着车上又下来两个人，一望便知是仆役，一个矮小精悍，一个瘦长干瘪，两人都蔫头耷脑。那位大衣剪裁考究的先生朝他们挥着手，噼里啪啦甩出一串吩咐。矮个子被手里的帽盒埋得几乎看不见人，点了点头，打了个寒噤，回身冲瘦高个发作起来。随后大衣先生转过身，蹬蹬蹬跑上台阶，直奔汤姆家大门。一声长长的门铃贯穿了整座房子。
 
 汤姆踱到壁炉前，背炉而立。来的兴许是朋友梅因沃林登门拜访，可他带这么多行李做什么？汤姆倒宁愿这位不速之客是走错了门，错把自家当成了别家。
 
@@ -264,6 +265,7 @@ Tom considered him.
 “It did not entice me. I am *le petit sans repos*, and *le petit Philippe au Cœur Perdu*, and *petit original*. *Hé, hé*, I shall be homesick! It is inevitable.”
 
 ===Chinese===
+
 “谁都不喜欢。回来了，往后打算做什么？”
 
 “谁知道呢？先到伦敦社交界正式亮相，自娱自乐一番——啊对！再置办一座宅子。”
@@ -282,7 +284,7 @@ Tom considered him.
 
 “那当然是最时髦的做派。你没沾染上？”
 
-“勾不住我。我是“闲不住的小家伙”，是“心碎的小菲利普”，是“独一份的小怪胎”。嘿，嘿，我会想家的！无可避免。”
+“勾不住我。我是‘闲不住的小家伙’，是‘心碎的小菲利普’，是‘独一份的小怪胎’。嘿，嘿，我会想家的！无可避免。”
 
 ===Original===
 “Are you so much at home in Paris?” asked Tom, rather surprised. “You liked the Frenchies?”
@@ -338,6 +340,7 @@ Tom considered him.
 “Merciful heaven!” gasped Tom. “A *rondeau*! Philip﻿—poet! *Sacr-ré mille petits cochons!*”
 
 ===Chinese===
+
 “什么什么？”汤姆失声叫道，惊得坐直了。
 
 “一首回旋诗：《致她耳畔轻颤的珍珠》。可惜你没能见着它。”
@@ -347,8 +350,6 @@ Tom considered him.
 “是珍珠，老兄！回旋诗你横竖看得到。”
 
 “老天爷慈悲！”汤姆倒吸一口气。“回旋诗！菲利普——诗人！该死的——一千头小猪崽！”
-
----
 
 ===Original===
 “Monsieur dines at home this evening?” asked François.
@@ -408,6 +409,7 @@ In answer to his frenzied call came the cadaverous one, shivering. François sei
 “*Sacré nom de Dieu!* Am I to be disturbed by your shrieking?” Philip had flung down the haresfoot. He slewed round in his chair. “Shut the door! Is it that you wish to annoy my uncle that you shout and scream in his house?” His voice was thunderous.
 
 ===Chinese===
+
 应着他这声狂喊来的，是那个瘦长干瘪的家伙，哆哆嗦嗦。弗朗索瓦一把揪住他胳膊摇晃。
 
 “你这癞蛤蟆生的杂种！”他咆哮道。“我叫你拿命看住的那只小盒子呢？我问你，在哪儿。你——”
@@ -420,7 +422,7 @@ In answer to his frenzied call came the cadaverous one, shivering. François sei
 
 “我说你没给！我的老天爷，我是忘了事的傻瓜么？听听你干的好事！你把先生的长袜弄丢了！凭你那没边儿的蠢，猪一样的蠢，驴一样的蠢——”
 
-“老天爷在上！你们要拿这尖叫吵死我不成？”菲利普把兔脚粉扑往桌上一摔，就着椅子猛地转过来。“把门关上！你们是非要搅得我叔叔不安生，才在他家里这么又嚷又叫的么？”他声若炸雷。
+“老天爷在上！你们要拿这尖叫吵死我不成？”菲利普把兔脚刷往桌上一摔，就着椅子猛地转过来。“把门关上！你们是非要搅得我叔叔不安生，才在他家里这么又嚷又叫的么？”他声若炸雷。
 
 ===Original===
 François spread out his hands.
@@ -536,7 +538,8 @@ Presently, kneeling before his master and adjusting his stockings, he volunteere
 “Ah, bah! Would I so demean myself, m’sieur? It is I who am of a peaceable nature, *n’est-ce pas*? But Jacques﻿—*voyons, c’est autre chose*! He is possessed of the hot temper, *ce pauvre* Jacques. I fear for that Moggat if he enrages our Jacques.” He shook his head solemnly, and picked up the grey satin coat. “If m’sieur would find it convenient to rise? Ah, *bien*!” He coaxed Philip into the coat, bit by bit. “I say to you, m’sieur, I am consumed of an anxiety. Jacques, he is a veritable fire-eater when he is roused, not like me, who am always *doux comme un enfant*. I think, perhaps, he will refuse to remain in the house with this pig of a Moggat.”
 
 ===Chinese===
-“我呀，早先来过这个国家。这儿的一套我熟得很。我懂英国人，哦，从里到外懂个透！总而言之，我认准他们是个蠢民族——先生当然除外，先生的法国气比英国气重——可我从来没有、从来没有倒霉到碰上这么可怕的英国人，就是先生叔叔家的这个仆人，这个莫加特。又倔，又没规矩！他拿怀疑的眼光瞧我！他那份粗鲁无礼，我都无法向先生诉说明白！他八成想着，我要去偷他外套。呸！我啐他那一套！我照先生的嘱咐跟他说话——客客气气。他偏装作听不懂我的话！我，英语说得跟法语一样好的人！请先生屈尊钻进这双鞋里试试！我告诉他，我瞧不起他！他鼻子里哼一声，嘴里嘟囔什么“该死的小吃青蛙佬”！我的老天，我真恨不得掴他耳光，那不知检点的家伙！”
+
+“我呀，早先来过这个国家。这儿的一套我熟得很。我懂英国人，哦，从里到外懂个透！总而言之，我认准他们是个蠢民族——先生当然除外，先生的法国气比英国气重——可我从来没有、从来没有倒霉到碰上这么可怕的英国人，就是先生叔叔家的这个仆人，这个莫加特。又倔，又没规矩！他拿怀疑的眼光瞧我！他那份粗鲁无礼，我都无法向先生诉说明白！他八成想着，我要去偷他外套。呸！我啐他那一套！我照先生的嘱咐跟他说话——客客气气。他偏装作听不懂我的话！我，英语说得跟法语一样好的人！请先生屈尊钻进这双鞋里试试！我告诉他，我瞧不起他！他鼻子里哼一声，嘴里嘟囔什么‘该死的小吃青蛙佬’！我的老天，我真恨不得掴他耳光，那不知检点的家伙！”
 
 “但愿你没动手？”菲利普焦急地问。
 
@@ -598,6 +601,7 @@ Philip glanced down at him. At the sight of François’ anxious, naive expressi
 François broke into responsive smiles at once.
 
 ===Chinese===
+
 “是，先生，”弗朗索瓦臊了。“都怪我这舌头自己会跑。”
 
 “最好给它上个岗，”菲利普简短地答。
@@ -609,8 +613,6 @@ François broke into responsive smiles at once.
 “你真是滑稽透了，”他说。
 
 弗朗索瓦立刻绽开一脸呼应的笑。
-
----
 
 ===Original===
 But when Philip had rustled away to join his uncle, the little valet nodded shrewdly to himself and clicked his tongue against the roof of his mouth.

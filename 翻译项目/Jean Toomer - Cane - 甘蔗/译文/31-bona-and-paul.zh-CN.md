@@ -33,9 +33,10 @@ She swings away from him to the girl captain.
 “Helen, I want to play, and you must let me. This is the first time I’ve asked and I dont see why﻿—”
 
 ===Chinese===
+
 「可是，黑尔小姐，你请过假了——」
 「是请过，博因顿先生，可是——」
-——你能打篮球，却病得操练不了。」
+「——你能打篮球，却病得操练不了。」
 「您要这么说也行。」
 她一转身，甩开他，走向姑娘队长。
 「海伦，我要打球，你得让我上。这是我头一回开口，我不明白为什么——」

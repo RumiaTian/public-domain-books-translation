@@ -4,7 +4,7 @@
 In the summer of 1862 I took eight men and invaded Mexican territory. We went south on the west side of the Sierra Madre Mountains for five days; then in the night crossed over to the southern part of the Sierra de Sahuaripa range. Here we again camped to watch for pack trains. About ten o’clock next morning four drivers, mounted, came past our camp with a pack-mule train. As soon as they saw us they rode for their lives, leaving us the booty. This was a long train, and packed with blankets, calico, saddles, tinware, and loaf sugar. We hurried home as fast as we could with these provisions, and on our return while passing through a canyon in the Santa Catilina range of mountains in Arizona, met a white man driving a mule pack train. When we first saw him he had already seen us, and was riding at full tilt up the canyon. We examined his train and found that his mules were all loaded with cheese. We put them in with the other train and resumed our journey. We did not attempt to trail the driver and I am sure he did not try to follow us.
 
 ===Chinese===
-1862 年夏天，我带八个人侵入墨西哥境内。我们沿马德雷山脉（Sierra Madre Mountains）西麓南行五天，然后趁夜翻到萨瓦里帕山脉（Sierra de Sahuaripa）的南段。我们在这里又扎下营，守候驮队。第二天上午十点来钟，四个赶骡人骑着马，赶着一队骡驮子经过我们营地。他们一看见我们，便没命地打马逃了，把辎重丢给了我们。这驮队很长，满载着毯子、印花布、马鞍、洋铁器皿和方糖。我们带着这批物资拼命往家赶；归途穿过亚利桑那（Arizona）圣卡蒂利纳山脉（Santa Catilina）的一道峡谷时，又遇上一个白人赶着一队骡驮子。我们刚看见他，他也早已看见我们，正没命地往峡谷上方逃。我们查看他的驮队，发现骡子驮的全是干酪。我们把这些骡子并进先前那队，继续赶路。我们没有去追那赶骡人，我敢说他也绝不敢来追我们。
+1862 年夏天，我带八个人侵入墨西哥境内。我们沿马德雷山脉（Sierra Madre Mountains）西麓南行五天，然后趁夜翻到萨乌里帕山脉（Sierra de Sahuaripa）的南段。我们在这里又扎下营，守候驮队。第二天上午十点来钟，四个赶骡人骑着马，赶着一队骡驮子经过我们营地。他们一看见我们，便没命地打马逃了，把辎重丢给了我们。这驮队很长，满载着毯子、印花布、马鞍、洋铁器皿和方糖。我们带着这批物资拼命往家赶；归途穿过亚利桑那（Arizona）圣卡蒂利纳山脉（Santa Catilina）的一道峡谷时，又遇上一个白人赶着一队骡驮子。我们刚看见他，他也早已看见我们，正没命地往峡谷上方逃。我们查看他的驮队，发现骡子驮的全是干酪。我们把这些骡子并进先前那队，继续赶路。我们没有去追那赶骡人，我敢说他也绝不敢来追我们。
 
 ===Original===
 In two days we arrived at home. Then Mangus-Colorado, our chief, assembled the tribe. We gave a feast, divided the spoils, and danced all night. Some of the pack mules were killed and eaten.
@@ -34,7 +34,7 @@ For a long time we had plenty of provisions, plenty of blankets, and plenty of c
 Another summer (1863) I selected three warriors and went on a raid into Mexico. We went south into Sonora, camping in the Sierra de Sahuaripa Mountains. About forty miles west of Casa Grande is a small village in the mountains, called by the Indians “Crassanas.” We camped near this place and concluded to make an attack. We had noticed that just at midday no one seemed to be stirring; so we planned to make our attack at the noon hour. The next day we stole into the town at noon. We had no guns, but were armed with spears and bows and arrows. When the war-whoop was given to open the attack the Mexicans fled in every direction; not one of them made any attempt to fight us.
 
 ===Chinese===
-又一个夏天（1863 年），我挑了三名武士，再次袭入墨西哥。我们南下进入索诺拉（Sonora），在萨瓦里帕山里扎营。卡萨格兰德（Casa Grande）以西约四十英里的山里，有一座小村，印第安人管它叫「克拉桑纳斯」（Crassanas）。我们在村子附近扎营，决意动手。我们留意到正午时分村里似乎没有人走动，便定在晌午进攻。第二天中午，我们悄悄摸进了村。我们没有枪，兵器是长矛和弓箭。进攻的战嚎一响，墨西哥人四散奔逃；没有一个人想同我们交手。
+又一个夏天（1863 年），我挑了三名武士，再次袭入墨西哥。我们南下进入索诺拉（Sonora），在萨乌里帕山里扎营。卡萨格兰德（Casa Grande）以西约四十英里的山里，有一座小村，印第安人管它叫「克拉桑纳斯」（Crassanas）。我们在村子附近扎营，决意动手。我们留意到正午时分村里似乎没有人走动，便定在晌午进攻。第二天中午，我们悄悄摸进了村。我们没有枪，兵器是长矛和弓箭。进攻的战嚎一响，墨西哥人四散奔逃；没有一个人想同我们交手。
 
 ===Original===
 We shot some arrows at the retreating Mexicans, but killed only one. Soon all was silent in the town and no Mexicans could be seen.

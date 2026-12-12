@@ -52,7 +52,7 @@ The man before them bowed.
 
 「这话是什么意思？」
 
-「你在这儿，是不是？你进了这家客栈，是不是？众圣徒在上，你一头钻进了圈套，我俊俏的拦路强盗！」
+「你在这儿，是不是？你进了这家客栈，是不是？众圣徒在上，你一头钻进了圈套，我俊俏的剪径大盗！」
 
 ===Original===
 “Will the señor please explain?” Señor Zorro asked. His voice was deep and held a peculiar ring.
@@ -104,7 +104,7 @@ Señor Zorro laughed not unpleasantly, but he did not take his eyes from Gonzale
 
 「四天之前，先生，你凶残地毒打了一个惹你不快的原住民。那件事就出在此地通往圣加布里埃尔（San Gabriel）传教区的大路上。」
 
-「那是个恶犬般的粗坯，挡了我的道！这又与你何干，我俊俏的拦路强盗？」
+「那是个恶犬般的粗坯，挡了我的道！这又与你何干，我俊俏的剪径大盗？」
 
 「我是受压迫者的朋友，先生，我此来是要惩罚你。」
 
@@ -197,6 +197,6 @@ Gonzales shrugged his shoulders and turned his back. In an instant he heard the 
 
 「我说出的话便是，先生！」佐罗答道，话音铮然，透着威吓。
 
-冈萨雷斯耸了耸肩，转过背去。刹那间，那强盗的声音又响了起来。
+冈萨雷斯耸了耸肩，转过背去。刹那间，那剪径大盗的声音又响了起来。
 
 「防守，先生！」

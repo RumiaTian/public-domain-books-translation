@@ -10,7 +10,7 @@ He was under no delusions was the hunchback. This mysterious man who signed all 
 ===Chinese===
 摆在扎多瓦伯爵（Count Zadowa）——化名阿特金森先生——面前的前景，实在不大美妙；他越想越觉得不妙。要么钻石已被炸成齑粉，要么落到了官方手里。前一种情形，他得对付西奥多修斯牧师；后一种情形，他得对付警察。两下里挑，他宁可对付警察，那赢得可轻松了。
 
-这位驼背可不打什么糊涂主意。这个神秘人物在所有的往来文书上只签一个令人费解的字母「X」，又因他的化装术千变万化、精妙绝伦，他的真实面目大概只有那个寸步不离他的少女才知道——这样一个人，可容不得谁对他抱有幻想。活儿干得漂亮，他出手阔绰，甚至一掷千金；可一旦失手，他什么借口都不听。纵使交情深厚，也不足以免去罪过。扎多瓦伯爵战栗着回想起过去几个熟识之人的下场，那些人也曾受雇于他们的首领，干着他此刻正在干的那桩差事，参与的不过是首领无数计谋中的一项。从复辟一个王朝到扳倒一个企业财团，没有什么计划对这个如今自称西奥多修斯·朗穆尔牧师（Reverend Theodosius Longmoor）的人来说是太大了。唯一的要紧处，只在于其中是否有钱可赚。他为何要插手在英国传播共产主义，这轮不到扎多瓦伯爵来追问，尽管他自己正是这一摊子事的首脑。想来是另有人为此付钱给他；这与扎多瓦伯爵毫无干系。
+这位驼背可不打什么糊涂主意。这个神秘人物在所有的往来文书上只签一个令人费解的字母「X」，又因他的化装术千变万化、精妙绝伦，他的真实面目大概只有那个寸步不离他的姑娘才知道——这样一个人，可容不得谁对他抱有幻想。活儿干得漂亮，他出手阔绰，甚至一掷千金；可一旦失手，他什么借口都不听。纵使交情深厚，也不足以免去罪过。扎多瓦伯爵战栗着回想起过去几个熟识之人的下场，那些人也曾受雇于他们的首领，干着他此刻正在干的那桩差事，参与的不过是首领无数计谋中的一项。从复辟一个王朝到扳倒一个企业财团，没有什么计划对这个如今自称西奥多修斯·朗摩尔牧师（Reverend Theodosius Longmoor）的人来说是太大了。唯一的要紧处，只在于其中是否有钱可赚。他为何要插手在英国传播共产主义，这轮不到扎多瓦伯爵来追问，尽管他自己正是这一摊子事的首脑。想来是另有人为此付钱给他；这与扎多瓦伯爵毫无干系。
 
 ===Original===
 And as he undressed that night in the quiet hotel in Bloomsbury, where he lived, the hunchback cursed bitterly under his breath. It was such a cruel stroke of luck. How much he had dreaded that first interview with his chief he had hardly admitted even to himself. And then had come the heaven-sent opportunity of killing the leader of the Black Gang in perfect safety; of making it appear that the three men inside the room, and who had no business to be inside the room, had blown themselves up by mistake. How was he to know about the diamonds: how could he possibly be expected to know? And once again he cursed, while the sweat glistened on his forehead as he realized his predicament.
@@ -18,7 +18,7 @@ And as he undressed that night in the quiet hotel in Bloomsbury, where he lived,
 He had already decided that his only method lay in going down to the office next morning as usual. He would find it, of course, in the possession of the police, and would be told what had happened. And then he would have to trust to luck to discover what he could. Perhaps﻿—and at the thought of it he almost started to dress again﻿—perhaps the desk was not utterly ruined. Perhaps the diamonds were there, even now, in the secret drawer. And then he realised that if he went to his office at two o’clock in the morning, it must look suspicious. No; waiting was the only possibility, and Count Zadowa waited. He even went so far as to get into bed, but Count Zadowa did not sleep.
 
 ===Chinese===
-那天夜里，他在自己所住的布卢姆斯伯里（Bloomsbury）那家清静的旅馆里宽衣就寝时，这位驼背在唇齿间恨恨地咒骂。这运气实在太过残忍。头一回见首领之前他心里究竟有多发怵，这一点他几乎连自己都不肯承认。而后便天赐良机，让他能万无一失地除掉黑帮的头目；让这一切看起来，仿佛是那三个本不该在屋里、却偏偏在屋里的家伙自己不慎把自己炸上了天。他哪里知道钻石的事：他又怎么可能知道呢？他再次咒骂起来，一想到自己的处境，额上便沁出亮晶晶的冷汗。
+那天夜里，他在自己所住的布卢姆斯伯里（Bloomsbury）那家清静的旅馆里宽衣就寝时，这位驼背在唇齿间恨恨地咒骂。这运气实在太过残忍。头一回见首领之前他心里究竟有多发怵，这一点他几乎连自己都不肯承认。而后便天赐良机，让他能万无一失地除掉黑帮的首领；让这一切看起来，仿佛是那三个本不该在屋里、却偏偏在屋里的家伙自己不慎把自己炸上了天。他哪里知道钻石的事：他又怎么可能知道呢？他再次咒骂起来，一想到自己的处境，额上便沁出亮晶晶的冷汗。
 
 他早已拿定主意，唯一的法子便是第二天早晨照旧到办事处去。他当然会发现那里已被警方接管，也会被告知昨夜发生了什么事。接下来只好凭运气，能探出多少算多少。也许——一念及此他险些又要爬起来穿衣服——也许那张书桌并未彻底毁掉。也许钻石此刻还在，就放在那个暗抽屉里。可他随即明白，倘若凌晨两点就跑到办事处去，未免惹人起疑。不行；等是唯一的办法，于是扎多瓦伯爵等着。他甚至都躺到了床上，可扎多瓦伯爵睡不着。
 
@@ -112,7 +112,7 @@ They had been in there﻿—the leader of the Black Gang and one of his pals. Th
 ===Chinese===
 「这正是怪事所在，先生，」督察答道，「我只能这么想：虽说有三个人进了楼下的办事处，爆炸的那一刻在这屋里的，只有马丁一个。」他掀开那条血迹斑斑的地毯，阿特金森先生战栗着打量底下的东西。他认出了那张脸；果然正是那个发觉自己被困之后绕着屋子乱窜的家伙。但此外再无他人的踪迹。那些血肉模糊的残骸只拼得成一个、且仅仅是一个人。那么，他又一次暗想——另外两个人究竟怎么了？他明知爆炸的那一刻他们是待在这屋里的，于是他一边心不在焉地听着督察说话，一边脑子里忙着琢磨这桩新变故。
 
-他们确实在里头——黑帮的头目和他的一个同伙。此刻却毫无他们的踪影。由此可见，他们必定是靠着什么办法，以某种不可思议的法术逃了出去，扎多瓦伯爵的心里一阵阵发寒。这一整桩事不但徒劳无功、全无必要；他不但招来了自家首领的雷霆之怒，又惹来了警方不受欢迎的瞩目，更何况，他原以为已被自己除掉的这个神秘人物非但没死，反而活蹦乱跳得很。他如今是两头受敌，一时也拿不准这两头他更怕哪一头。
+他们确实在里头——黑帮的首领和他的一个同伙。此刻却毫无他们的踪影。由此可见，他们必定是靠着什么办法，以某种不可思议的法术逃了出去，扎多瓦伯爵的心里一阵阵发寒。这一整桩事不但徒劳无功、全无必要；他不但招来了自家首领的雷霆之怒，又惹来了警方不受欢迎的瞩目，更何况，他原以为已被自己除掉的这个神秘人物非但没死，反而活蹦乱跳得很。他如今是两头受敌，一时也拿不准这两头他更怕哪一头。
 
 ===Original===
 Suddenly he became aware that the Inspector was asking him a question.
@@ -134,7 +134,7 @@ In the hands of the other two men! The idea was a new one, which had not yet com
 
 「您自己瞧瞧这屋子吧，先生。不过，这倒也许为我们提供了此案的作案动机。恐怕您的钻石不是被炸成了碎片，就是落到了另外那两个人手里，而那两个人我有把握不久就能抓到。这儿可没有钻石的踪影。」
 
-落到另外那两个人手里！这是个新念头，此前尚未进入他的盘算——他原以为三个人都死了。忽然间他心头涌起一种近乎刺目的确信：督察虽然对案情的真相一无所知，这一推断却恰恰说对了。钻石不会被一场爆炸炸成碎片；四散飞溅也许有可能——粉碎，则不会。他觉得必须先脱身出去，好琢磨这桩新变故。倘若钻石当真落到了黑帮手里，他自己的处境又如何？面对那位在里茨饭店（Ritz）里铁面无情的人物，这事对他是有利，还是有弊？
+落到另外那两个人手里！这是个新念头，此前尚未进入他的盘算——他原以为三个人都死了。忽然间他心头涌起一种近乎刺目的确信：督察虽然对案情的真相一无所知，这一推断却恰恰说对了。钻石不会被一场爆炸炸成碎片；四散飞溅也许有可能——粉碎，则不会。他觉得必须先脱身出去，好琢磨这桩新变故。倘若钻石当真落到了黑帮手里，他自己的处境又如何？面对那位在丽兹饭店（the Ritz）里铁面无情的人物，这事对他是有利，还是有弊？
 
 ===Original===
 He crossed over to the jagged hole in the wall and looked out.
@@ -170,11 +170,11 @@ And it would, indeed, have been a shrewd observer who would have identified the 
 ===Chinese===
 「梅费尔（Mayfair）一二三四。」他等候接通，一边用硬币在电话亭上嗒嗒地敲着鼓点。那天上午诸事顺遂——顺遂得很。
 
-「喂，是你吗，休？是我，彼得。那个叫阿特金森的人就是那个驼背。住在布卢姆斯伯里的南萨里饭店。他刚上了一辆出租车，往里茨饭店去了。我看他那样子挺恼火……对，他还满怀关切地打听了一通那玩意儿……什么？你要亲自到里茨去转一圈。好嘞！我也来。鸡尾酒的时候见。到时候把详情一股脑儿告诉你。」
+「喂，是你吗，休？是我，彼得。那个叫阿特金森的人就是那个驼背。住在布卢姆斯伯里的南萨里饭店。他刚上了一辆出租车，往丽兹饭店去了。我看他那样子挺恼火……对，他还满怀关切地打听了一通那玩意儿……什么？你要亲自到丽兹去转一圈。好嘞！我也来。鸡尾酒的时候见。到时候把详情一股脑儿告诉你。」
 
-那闲汉走出电话亭，带上了门。接着，他嘴里仍衔着那根肮脏的陶土烟斗，拖着脚步朝最近的地铁站走去。在上里茨饭店露面之前，看来得稍微换一身行头。
+那闲汉走出电话亭，带上了门。接着，他嘴里仍衔着那根肮脏的陶土烟斗，拖着脚步朝最近的地铁站走去。在上丽兹饭店露面之前，看来得稍微换一身行头。
 
-说实在的，非得是个眼光锐利的观察者，才能认出将近十二点踱进里茨饭店的那位衣着一丝不苟的年轻绅士，就是几小时前在霍克斯顿（Hoxton）惹得警察勃然大怒的那个落魄相的货色。他第一眼便瞧见休·德拉蒙德正怡然自得地瘫坐在一张安乐椅里，对方扬了扬手杖向他致意。
+说实在的，非得是个眼光锐利的观察者，才能认出将近十二点踱进丽兹饭店的那位衣着一丝不苟的年轻绅士，就是几小时前在霍克斯顿（Hoxton）惹得警察勃然大怒的那个落魄相的货色。他第一眼便瞧见休·德拉蒙德正怡然自得地瘫坐在一张安乐椅里，对方扬了扬手杖向他致意。
 
 ===Original===
 “Draw up Peter, old lad,” he boomed, “and put your nose inside a wet.”
@@ -192,7 +192,7 @@ Peter Darrell took the next chair, and his eyes glanced quickly round the lounge
 
 「你瞧见他了吗，休？」他压低了嗓门说，「我可没见这地方长着什么像那只鸟儿的人物。」
 
-「没有，」休答道，「不过我朝那边那张疙瘩脸老伙计那儿不动声色地打听过，得知他大约十点钟到的。当即就被领上楼去了，进了一位自称西奥多修斯·朗穆尔牧师的客人的房间，据我所知，自那以后他就一直待在那儿没出来过。反正，我没见他 hall 里上上下下地溜达、招唤雏鸟儿；门口那两个门房也没哪一个通报过他离去。所以我就像只荒野里的孤鸟，乖乖守在这儿，直等到那位老兄和他的牧师伙计从窝里出来。我要见一见这位西奥多修斯·朗穆尔牧师，彼得。」
+「没有，」休答道，「不过我朝那边那张疙瘩脸老伙计那儿不动声色地打听过，得知他大约十点钟到的。当即就被领上楼去了，进了一位自称西奥多修斯·朗摩尔牧师的客人的房间，据我所知，自那以后他就一直待在那儿没出来过。反正，我没见他在门厅里上上下下地溜达、招唤雏鸟儿；门口那两个门房也没哪一个通报过他离去。所以我就像只荒野里的孤鸟，乖乖守在这儿，直等到那位老兄和他的牧师伙计从窝里出来。我要见一见这位西奥多修斯·朗摩尔牧师，彼得。」
 
 ===Original===
 A ball of wool rolled to his feet, and Hugh stooped to pick it up. The owner was a girl sitting close by, busily engaged in knitting some obscure garment, and Hugh handed her the wool with a bow.
@@ -252,7 +252,7 @@ Completely exhausted he drained his cocktail, and leaned back in his chair, whil
 A slight snore was his only answer, and Hugh continued to ponder on the obscurity of the situation in silence. That several rays of light might have been thrown on it by a conversation then proceeding upstairs was of no help to him: nor could he have been expected to know that the fog of war was about to lift in a most unpleasantly drastic manner.
 
 ===Chinese===
-「我该找张纸，把这些全记下来才对，彼得，」他终于开口道，「本来我理得挺清楚的，偏叫那位甜妞儿又把我搅得一团糟。其实，我正要把整桩事跟你捋一遍，可又不得不满伦敦追着毛线球跑。咱们眼下到哪一步了，彼得？这才是问题所在。第一点：钻石在咱们手里——多半是运气，不是本事。第二点：那位体格强健到能住布卢姆斯伯里的南萨里饭店的驼背先生，手里没有钻石。第三点：他此刻正和楼上那位西奥多修斯·朗穆尔牧师关在一处。第四点：我们马上就要在楼下再干一杯鸡尾酒了。那么——把这堆事儿记在心里，等大家伙儿全碰了头，会怎么样？」
+「我该找张纸，把这些全记下来才对，彼得，」他终于开口道，「本来我理得挺清楚的，偏叫那位甜妞儿又把我搅得一团糟。其实，我正要把整桩事跟你捋一遍，可又不得不满伦敦追着毛线球跑。咱们眼下到哪一步了，彼得？这才是问题所在。第一点：钻石在咱们手里——多半是运气，不是本事。第二点：那位体格强健到能住布卢姆斯伯里的南萨里饭店的驼背先生，手里没有钻石。第三点：他此刻正和楼上那位西奥多修斯·朗摩尔牧师关在一处。第四点：我们马上就要在楼下再干一杯鸡尾酒了。那么——把这堆事儿记在心里，等大家伙儿全碰了头，会怎么样？」
 
 「是啊，会怎么样！」彼得说着，从一小觉里醒过来。
 
@@ -326,7 +326,7 @@ With a short chuckle he left the room, and a minute or two later a benevolent cl
 
 「既如此，那你最好留在这儿，」西奥多修斯牧师说，「我多半会上来吃午饭，但也许就在餐厅里吃了。我也许——」他在门口停了一停——「我说不定还会跟德拉蒙德和他的朋友一道吃呢。」
 
-他短促地轻笑一声，离开了房间。一两分钟之后，一位慈眉善目的牧师，手里捧着《教会时报》（Church Times），已在休息厅里休他们对面坐下了。透过半阖的眼帘，休打量着他，漫不经心地猜想着这是否就是那位西奥多修斯·朗穆尔牧师。若果真是他，那么在牧师这一行里，再没有比这更慈眉善目的人能想象得出来了。过了几分钟，那牧师从烟盒里取出一支烟，接着便开始在口袋里摸索，显然是忘了带火柴，休便起身递了一根给他。
+他短促地轻笑一声，离开了房间。一两分钟之后，一位慈眉善目的牧师，手里捧着《教会时报》（Church Times），已在休息厅里休他们对面坐下了。透过半阖的眼帘，休打量着他，漫不经心地猜想着这是否就是那位西奥多修斯·朗摩尔牧师。若果真是他，那么在牧师这一行里，再没有比这更慈眉善目的人能想象得出来了。过了几分钟，那牧师从烟盒里取出一支烟，接着便开始在口袋里摸索，显然是忘了带火柴，休便起身递了一根给他。
 
 「请用，先生，」他把火柴递过去，低声说。
 
@@ -350,7 +350,7 @@ The clergyman took off his spectacles and wiped them, and Drummond stole a light
 
 「他所有的文件——样样东西——全没了。这事也连累了我。一笔相当可观的款项——一百多英镑——是我为重修敝堂那座老橡木圣坛募集来的——被这个不知名的歹人炸了个粉碎。太狠了，先生，太狠了。可这位可怜人损失比我更大，我也不便抱怨。我已尽我菲薄的能力，帮助他以坚毅和力量承受他的不幸。」
 
-牧师取下眼镜擦拭着，德拉蒙德飞快地朝达雷尔偷瞥了一眼。后者最细微不过地耸了耸肩，表示他听见了，可也和休一样如坠五里雾中。此人便是西奥多修斯·朗穆尔牧师，这已是昭然若揭的了，可这是多么和蔼可亲、彬彬有礼的一位老先生啊！要把罪恶与这么一位讨人喜欢的人联系在一起，似乎绝无可能，若真如此，那他们就犯了个大错。扔炸弹的不是那驼背；他们又走进了一条死胡同。
+牧师取下眼镜擦拭着，德拉蒙德飞快地朝达雷尔偷瞥了一眼。后者最细微不过地耸了耸肩，表示他听见了，可也和休一样如坠五里雾中。此人便是西奥多修斯·朗摩尔牧师，这已是昭然若揭的了，可这是多么和蔼可亲、彬彬有礼的一位老先生啊！要把罪恶与这么一位讨人喜欢的人联系在一起，似乎绝无可能，若真如此，那他们就犯了个大错。扔炸弹的不是那驼背；他们又走进了一条死胡同。
 
 ===Original===
 For a while Hugh chatted with him about the outrage, then he glanced at his watch.

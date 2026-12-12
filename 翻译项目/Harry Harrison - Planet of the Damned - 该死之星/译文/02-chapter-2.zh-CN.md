@@ -1,4 +1,4 @@
-## II
+## II / 第二章
 
 ===Original===
 Ihjel gave the doctors exactly one day before he went to the hospital. Brion wasn’t dead, though there had been some doubt about that the night before. Now, a full day later, he was on the mend and that was all Ihjel wanted to know. He bullied and strong-armed his way to the new Winner’s room, meeting his first stiff resistance at the door.

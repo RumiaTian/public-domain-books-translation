@@ -158,7 +158,7 @@ But after an interval, wit returned, and I found myself on a bed of leaves in a 
 
 ===Chinese===
 
-「尤卡坦已经没有了。据说一大族多毛小人（little hairy men）从西边过来，把那地方踏平了。他们唯一的兵器是装着石尖的木棒，但人数才是他们主要的武器。他们不图劫掠，不掳奴隶，也不屑攻城。吃亚特兰蒂斯人的肉是他们唯一的贪欲，而他们把这贪欲发挥得淋漓尽致。他们的数目，密得像结成一团的蜂群。
+「尤卡坦已经没有了。据说一大族多毛小人（little hairy men）从西边过来，把那地方踏平了。他们唯一的兵器是装着石尖的木棒，但人数才是他们主要的武器。他们不图劫掠，不掳奴隶，也不屑攻城。吃亚特兰蒂斯人的肉是他们唯一的贪欲，而他们把这贪欲发挥得淋漓尽致。他们的数目，密得像结成一团的蜂群。」
 
 ===Original===
 
@@ -334,7 +334,7 @@ He was a lower priest whom I knew, and held in little esteem; his name was Ro, a
 
 ===Chinese===
 
-「可泽蒙那里是说驳回就驳回的。他勃然发作起他那种阴黑的狂怒，冲着我说话的当口，我告诉你，我觉得自己跟死人已经差不离了。你知道他的本领么？」
+「可泽蒙哪里是说驳回就能驳回的。他勃然发作起他那种阴黑的狂怒，冲着我说话的当口，我告诉你，我觉得自己跟死人已经差不离了。你知道他的本领么？」
 
 ===Original===
 
@@ -366,7 +366,7 @@ He was a lower priest whom I knew, and held in little esteem; his name was Ro, a
 
 ===Chinese===
 
-「我上有妻室靠我养活，还能有别的拣择么？我问他有何吩咐。便是要我在你从国中远处进来时寻到你，把他口信带到。
+「我上有妻室靠我养活，还能有别的拣择么？我问他有何吩咐。便是要我在你从国中远处进来时寻到你，把他口信带到。」
 
 ===Original===
 
@@ -374,7 +374,7 @@ He was a lower priest whom I knew, and held in little esteem; his name was Ro, a
 
 ===Chinese===
 
-「『那么请告诉我相会的地点，』我说，『还有时日。』
+「『那么请告诉我相会的地点，』我说，『还有时日。』」
 
 ===Original===
 
@@ -422,7 +422,7 @@ He was a lower priest whom I knew, and held in little esteem; his name was Ro, a
 
 ===Chinese===
 
-「她找到了那个？」我喊道，当真吃了一惊。「怎么找的？告诉我，怎么找的？那只有三人知道。连七人之中都有谁，也在我们所能知晓的范围之外。」
+「她找到了那个？」我喊道，当真吃了一惊。「怎么找的？告诉我，怎么找的？那只有三人知道。连我们这些身为七人成员之辈，对此亦无从知晓。」
 
 ===Original===
 

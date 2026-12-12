@@ -80,7 +80,7 @@ Markfield considered for a moment.
 “Then she must have swallowed ten or twelve times the maximum dose,” Sir Clinton calculated, after a moment or two of mental arithmetic.
 He paused for a space, then turned again to Markfield.
 ===Chinese===
-“氢溴酸东莨菪碱的极量，书上载明为零点六毫克——按药衡制（apothecaries' weights）约合百分之一格令（grain，药衡单位）。”
+“氢溴酸东莨菪碱的极量，书上载明为零点六毫克——按药衡制（apothecaries’ weights）约合百分之一格令（grain，药衡单位）。”
 “那么她吞下的必定有极量的十倍乃至十二倍，”克林顿爵士心算了片刻，得出这个数。
 他顿了片刻，又转向马克菲尔德。
 
@@ -149,7 +149,7 @@ It was evident from Markfield’s expression that he was as much puzzled as the 
 Sir Clinton turned over the leaves idly, examining an entry here and there. The last one seemed to satisfy him, and he put an end to his inspection. Flamborough bent over the table and was mystified to find only the following entry on the exposed leaf:
 “By the way,” said Sir Clinton casually, “do you happen to have one of your own notebooks at hand—something with the same sort of thing in them?”
 ===Chinese===
-克林顿爵士懒懒地翻动纸页，这里那里察看一两笔。最后一条似乎让他满意了，他便不再检视。弗拉姆伯勒俯身桌上，见摊开的那页上仅有如下一条记录，不由大惑不解：
+克林顿爵士懒懒地翻动纸页，这里那里察看一两笔。最后一条似乎让他满意了，他便不再检视。弗拉姆伯勒俯身桌上，见摊开的那页上仅有如下一条记录，不由大惑不解：【钾碱球重量 = 50.7789 grs.（格令）；钾碱球 + CO₂ 重量 = 50.9825 grs.（格令）；CO₂ 重量 = 0.2046 grs.（格令）】
 “对了，”克林顿爵士漫不经心地说，“你手边可有你自己的一本笔记簿——上头记着同类名堂的那种？”
 
 ===Original===
@@ -157,7 +157,7 @@ Markfield, obviously puzzled, went over to a drawer and pulled out a notebook wh
 “Damned if I see what he’s driving at,” the Inspector said savagely to himself. “It’s Greek to me.”
 “A careless young fellow,” the Chief Constable pronounced acidly. “My eye caught three blunders in plain arithmetic as I glanced through these notes. There’s one on this page here,” he indicated the open book. “He seems to have been a very slapdash sort of person.”
 ===Chinese===
-马克菲尔德显然一头雾水，走到一只抽屉跟前，抽出一本笔记簿递给郡警察局长。克林顿爵士又把纸页溜了一遍，看样子是随手乱翻，随后把第二本摊开在第一本旁边。弗拉姆伯勒决意不放过丝毫，细看马克菲尔德那本摊开的一页，得到的犒赏如下：——
+马克菲尔德显然一头雾水，走到一只抽屉跟前，抽出一本笔记簿递给郡警察局长。克林顿爵士又把纸页溜了一遍，看样子是随手乱翻，随后把第二本摊开在第一本旁边。弗拉姆伯勒决意不放过丝毫，细看马克菲尔德那本摊开的一页，得到的犒赏如下：——【U型管重量 = 24.7792 gms.（克）；U型管 + H₂O 重量 = 24.9047 gms.（克）；H₂O 重量 = 0.1255 gms.（克）】
 “见鬼，我真看不出他这是打的什么主意，”探长狠狠地自语道。“对我简直如读天书。”
 “毛手毛脚的年轻人，”郡警察局长刻薄地下了断语。“我扫过这些记录，一眼就撞见三处初等算术的低级错误。这一页上就有一处，”他指了指摊开的那本簿子。“瞧这架势，他是个做事极其马虎草率的人。”
 
@@ -165,7 +165,7 @@ Markfield, obviously puzzled, went over to a drawer and pulled out a notebook wh
 “An unreliable young hound!” was Markfield’s slightly intensified description. “It was pure influence that kept him here for more than a week. Old Thornton, who put up most of the money for building this place, was interested in him—knew his father, I think—and so we had to keep the young pup here for fear of rasping old Thornton’s feelings. Otherwise. …”
 The gesture accompanying the aposiopesis expressed Markfield’s idea of the fate which would at once have befallen young Hassendean had his protector’s influence been withdrawn.
 ===Chinese===
-“一头靠不住的年轻畜生！”马克菲尔德的形容又加重了几分。“他能在这儿待过一个星期，全凭人情的力量。老索顿（Old Thornton）出的钱盖起了这座所的大半，对他青眼有加——我想是认得他父亲——于是我们只好把这小崽子留在所里，生怕惹老索顿不痛快。要不然。……
+“一头靠不住的年轻畜生！”马克菲尔德的形容又加重了几分。“他能在这儿待过一个星期，全凭人情的力量。老索顿（Old Thornton）出的钱盖起了这座所的大半，对他青眼有加——我想是认得他父亲——于是我们只好把这小崽子留在所里，生怕惹老索顿不痛快。要不然……”
 伴随这半截话的手势，已把马克菲尔德的心思表露无遗：倘若那层庇护的人情一朝撤去，小哈森丁立时会落得个怎样的下场。
 
 ===Original===

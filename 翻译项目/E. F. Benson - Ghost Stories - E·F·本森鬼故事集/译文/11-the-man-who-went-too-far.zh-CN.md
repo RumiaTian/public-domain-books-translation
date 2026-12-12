@@ -10,8 +10,6 @@ Yet, oddly enough, though one would have thought that these benign and cheerful 
 
 然而，说来也奇——尽管人们原会以为，这清新的空气与森林的旷阔所带来的那些温煦、欣然的影响，对人而言该是极为有益的伙伴；且不论大自然果真能影响这奇妙的人种到何种程度，须知这物种在多少个世纪里已学会在他那稳固的宅子里抵挡她最狂暴的风雨，驯服她的急流并使之照亮他的街衢，凿通她的山岳、犁开她的海洋——然而，圣费斯的居民天黑之后却绝不肯轻易走进那片林子。因为，尽管蒙着头盖的黑夜静寂而空旷，一个人却说不准自己会突然撞见什么样的同伴；虽说很难从这些村民嘴里掏出什么关于灵异显形的清楚说法，可这种心有余悸的感觉却是普遍的。的确有一个故事，我听得相当确切——说有一只硕大无朋的山羊，有人看见它带着地狱般的欢腾，在林间和阴翳之处蹦跳；这传说也许与我这里试图缀合的这桩故事不无关联。这桩故事于他们同样耳熟能详；因为所有人都还记得那位不久前死在这里的年轻画家，一个青年男子——至少观者所得的印象是如此——容貌极其俊美，周身带着某种东西，教人一见他，脸上便不由自主地绽出笑容、焕发出光彩。他们会告诉你，他的鬼魂常在那溪边、在那他如此钟爱的林中「出没」，尤其是某一栋房子——村里最末一栋——他生前所居、及其花园，即他被活活弄死之处，更是频频闹鬼。就我而言，我倒倾向于认为，那林子的恐怖主要是从那一日起的。故而，这故事无论好坏，我已将其缀连成篇，述之于下。它一部分取自村民们的种种说法，但主要取自我的朋友达西（Darcy）的叙述——他既是我的朋友，也是与这些事件关系最深的那位主人公的朋友。
 
----
-
 ===Original===
 The day had been one of untarnished midsummer splendour, and as the sun drew near to its setting, the glory of the evening grew every moment more crystalline, more miraculous. Westward from St. Faith’s the beechwood which stretched for some miles toward the heathery upland beyond already cast its veil of clear shadow over the red roofs of the village, but the spire of the grey church, overtopping all, still pointed a flaming orange finger into the sky. The river Fawn, which runs below, lay in sheets of sky-reflected blue, and wound its dreamy devious course round the edge of this wood, where a rough two-planked bridge crossed from the bottom of the garden of the last house in the village, and communicated by means of a little wicker gate with the wood itself. Then once out of the shadow of the wood the stream lay in flaming pools of the molten crimson of the sunset, and lost itself in the haze of woodland distances.
 
@@ -55,8 +53,6 @@ He was dressed as became the season and the heat, and wore only a shirt open at 
 他穿得与季节和酷暑相称，只着一件敞开领口的衬衫，一条法兰绒长裤。他穿过草坪朝下方的浴场走去时，没戴帽子，那一头浓密、多少有些桀骜的短卷发尽沐在日光里。随后片刻的寂静，接着是水被劈开溅起的声音，紧接着，是一声心醉神迷的大喊——他逆流而游，泛起白沫的水在他颈间立成一道褶边。又与水流奋力搏击了约莫五分钟，他翻过身来仰面朝天，双臂大张，顺流漂浮而下，被涟漪轻轻摇曳着，身子一动不动。他双眼阖着，在半开的唇间，轻声地自言自语。
 
 「我与它是一体的，」他对自己说，「河水与我，我与河水。它的清凉、它飞溅的水花，便是我；那在水中摇曳的水草，也是我。我的气力、我的四肢，不是我的，是河水的。全是一体的，全是一体的，亲爱的福恩。」
-
----
 
 ===Original===
 A quarter of an hour later he appeared again at the bottom of the lawn, dressed as before, his wet hair already drying into its crisp short curls again. There he paused a moment, looking back at the stream with the smile with which men look on the face of a friend, then turned towards the house. Simultaneously his servant came to the door leading on to the terrace, followed by a man who appeared to be some halfway through the fourth decade of his years. Frank and he saw each other across the bushes and garden-beds, and each quickening his step, they met suddenly face to face round an angle of the garden walk, in the fragrance of syringa.
@@ -163,8 +159,6 @@ He paused on the margin of the stream and whistled softly. Next moment a moorhen
 「这鸟真够驯的。」达西说，有点发懵。
 
 「是挺驯的。」弗兰克说，目光追着它飞远了。
-
----
 
 ===Original===
 During dinner Frank chiefly occupied himself in bringing himself up-to-date in the movements and achievements of this old friend whom he had not seen for six years. Those six years, it now appeared, had been full of incident and success for Darcy; he had made a name for himself as a portrait painter which bade fair to outlast the vogue of a couple of seasons, and his leisure time had been brief. Then some four months previously he had been through a severe attack of typhoid, the result of which as concerns this story was that he had come down to this sequestered place to recruit.
@@ -516,8 +510,6 @@ Darcy looked at him closely. In the morning light Frank looked even fresher, you
 
 「问吧。」弗兰克说。
 
----
-
 ===Original===
 For the next day or two Darcy plied his friend with many questions, objections and criticisms on the theory of life and gradually got out of him a coherent and complete account of his experience. In brief then, Frank believed that “by lying naked,” as he put it, to the force which controls the passage of the stars, the breaking of a wave, the budding of a tree, the love of a youth and maiden, he had succeeded in a way hitherto undreamed of in possessing himself of the essential principle of life. Day by day, so he thought, he was getting nearer to, and in closer union with the great power itself which caused all life to be, the spirit of nature, of force, or the spirit of God. For himself, he confessed to what others would call paganism; it was sufficient for him that there existed a principle of life. He did not worship it, he did not pray to it, he did not praise it. Some of it existed in all human beings, just as it existed in trees and animals, to realise and make living to himself the fact that it was all one, was his sole aim and object.
 
@@ -628,8 +620,6 @@ Very slowly, as if a sudden movement might interrupt the melody, he raised himse
 
 「啊，真好，」他说，「你怎么会听不见？哦，你这可怜的人！你当真什么也没听见么？」
 
----
-
 ===Original===
 A week of this outdoor and stimulating life did wonders in restoring to Darcy the vigour and health which his weeks of fever had filched from him, and as his normal activity and higher pressure of vitality returned, he seemed to himself to fall even more under the spell which the miracle of Frank’s youth cast over him. Twenty times a day he found himself saying to himself suddenly at the end of some ten minutes’ silent resistance to the absurdity of Frank’s idea: “But it isn’t possible; it can’t be possible,” and from the fact of his having to assure himself so frequently of this, he knew that he was struggling and arguing with a conclusion which already had taken root in his mind. For in any case a visible living miracle confronted him, since it was equally impossible that this youth, this boy, trembling on the verge of manhood, was thirty-five. Yet such was the fact.
 
@@ -662,7 +652,7 @@ Somehow that little touch, his obvious effort to recall where he had slept, brou
 
 说罢便吹着口哨上了楼。
 
-不知怎的，这一个小小的细节——他那回想自己睡过何处的明显努力——竟异常真切地把达西所目睹、却仍半信半疑的那场瑰奇传奇，推到了他的心头。睡在吊床里直到将近天明，然后在那刮着风、下着雨的天穹之下，一路跋涉——多半是一路奔跑——到堰边那片偏僻而孤寂的草甸子去！别的一些这样的夜，在他眼前浮现出来：弗兰克也许睡在浴场边上，头顶着被星子滤过的幽微的天光，或者是月亮白晃晃的清辉；在某个死寂的时辰翻身醒来，也许睁着眼默默想了一会儿心事；然后穿过寂静的林子，到另一个寝室去，独自带着他的幸福，独自带着那充盈他、裹住他的快乐与生命，除了与时时刻刻、永不间断地与自然的快乐交通之外，别无他念、别无他欲、别无他求。
+不知怎的，这一个小小的细节——他那回想自己睡过何处的明显努力——竟异常真切地把达西所目睹、却仍半信半疑的那场瑰奇传奇，推到了他的心头。睡在吊床里直到将近天明，然后在那刮着风、下着雨的天穹之下，一路跋涉——多半是一路奔跑——到堰边那片偏僻而孤寂的草甸子去！别的一些这样的夜，在他眼前浮现出来：弗兰克也许睡在浴场边上，头顶着被星子滤过的幽微的天光，或者是月亮白晃晃的清辉；在某个死寂的时辰翻身醒来，也许睁着眼默默想了一会儿心事；然后穿过寂静的林子，到另一个寝室去，独自带着他的幸福，独自带着那充盈他、裹住他的快乐与生命，除了时时刻刻、永不间断地与自然的快乐交通之外，别无他念、别无他欲、别无他求。
 
 ===Original===
 They were in the middle of dinner that night, talking on indifferent subjects, when Darcy suddenly broke off in the middle of a sentence.
@@ -726,8 +716,6 @@ He took a turn up to the window and back again.
 
 「是的，苦难贯穿始终，」他说，「而我在我的追寻里把它整个儿遗漏了。也许如你所说，那启示便是这个。若真如此，那便要告别了。我只走了一条路。我将沿着一条路走得太远，却不曾探寻过另一条。可我现在已不能回头。即便能，我也不愿；我绝不退回一步！无论如何，那启示是什么，它都将是对上帝的启示。这一点我确信。」
 
----
-
 ===Original===
 The rainy weather soon passed, and with the return of the sun Darcy again joined Frank in long rambling days. It grew extraordinarily hotter, and with the fresh bursting of life, after the rain, Frank’s vitality seemed to blaze higher and higher. Then, as is the habit of the English weather, one evening clouds began to bank themselves up in the west, the sun went down in a glare of coppery thunder-rack, and the whole earth broiling under an unspeakable oppression and sultriness paused and panted for the storm. After sunset the remote fires of lightning began to wink and flicker on the horizon, but when bedtime came the storm seemed to have moved no nearer, though a very low unceasing noise of thunder was audible. Weary and oppressed by the stress of the day, Darcy fell at once into a heavy uncomforting sleep.
 
@@ -761,8 +749,6 @@ The man’s face was bleached to a dull shining whiteness.
 那人的脸已白得发暗、白得发亮。
 
 「是的，先生，」他说，「那是主人的声音。」
-
----
 
 ===Original===
 Together they hurried down the stairs, and through the dining-room where an orderly table for breakfast had already been laid, and out on to the terrace. The rain for the moment had been utterly stayed, as if the tap of the heavens had been turned off, and under the lowering black sky, not quite dark, since the moon rode somewhere serene behind the conglomerated thunderclouds, Darcy stumbled into the garden, followed by the servant with the candle. The monstrous leaping shadow of himself was cast before him on the lawn; lost and wandering odours of rose and lily and damp earth were thick about him, but more pungent was some sharp and acrid smell that suddenly reminded him of a certain chalet in which he had once taken refuge in the Alps. In the blackness of the hazy light from the sky, and the vague tossing of the candle behind him, he saw that the hammock in which Frank so often lay was tenanted. A gleam of white shirt was there, as if a man sitting up in it, but across that there was an obscure dark shadow, and as he approached the acrid odour grew more intense.

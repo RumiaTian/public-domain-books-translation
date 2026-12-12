@@ -32,7 +32,7 @@ It would be merely the instinctive voicing of an ever-present thought associated
 Thus would the mate’s voice repeat the thought of the master, both gazing ahead, while under their feet the ship rushes at some twelve knots in the direction of the lee shore; and only a couple of miles in front of her swinging and dripping jibboom, carried naked with an upward slant like a spear, a grey horizon closes the view with a multitude of waves surging upwards violently as if to strike at the stooping clouds.
 
 ===Chinese===
-西南天气是“坏天气”的典范。它并非雾的浓重；而更像是地平线的收缩，云层神秘地遮蔽了海岸，仿佛在疾驰的船只四周筑起一个低矮的穹顶地牢。它不是失明；而是视线的缩短。西风并未对水手说：“你将失明”；它仅仅是限制了他的视野范围，却在他心中唤起了对陆地的恐惧。它使人丧失了一半的力量，一半的效能。我一生中许多次，穿着长筒海靴和滴水的油布雨衣，站在一艘驶向海峡的返航船只的艉楼甲板上，在指挥官身旁，凝望着前方那灰暗而翻腾的荒原，曾听到一声疲惫的叹息，化作一句刻意装作随意的评论：
+西南天气是“浓浊天气”（thick weather）的典范。它并非雾的浓重；而更像是地平线的收缩，云层神秘地遮蔽了海岸，仿佛在疾驰的船只四周筑起一个低矮的穹顶地牢。它不是失明；而是视线的缩短。西风并未对水手说：“你将失明”；它仅仅是限制了他的视野范围，却在他心中唤起了对陆地的恐惧。它使人丧失了一半的力量，一半的效能。我一生中许多次，穿着长筒海靴和滴水的油布雨衣，站在一艘驶向海峡的返航船只的艉楼甲板上，在指挥官身旁，凝望着前方那灰暗而翻腾的荒原，曾听到一声疲惫的叹息，化作一句刻意装作随意的评论：
 
 “这天气看不远。”
 

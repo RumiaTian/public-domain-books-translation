@@ -112,7 +112,7 @@ For some minutes silence reigned in the gloomy cell. To Daunt it had seemed as i
 “This news you have brought makes a tremendous difference to me,” he said. “From my point of view there is no longer any reason why the events of that tragic night should not be known. I have remained silent for two reasons. First, because of my mother. The thought of her learning that she was still the wife of that drunken scoundrel was more than I could bear. You’ll understand my feelings﻿—the whole thing is so painful I hate to speak of it. Then there was another reason. I made the unforgivable blunder of being afraid to tell Miss Drew. I have paid for that already, and every bit of that payment I deserve ten times over. I distrusted her. I thought if the circumstances of my birth came out she might have nothing more to do with me. And I just couldn’t risk that. You see, it was not as if there had been any deliberate evil on my parents’ part. Both were utterly innocent, and even ignorant that anything was wrong. Therefore I could not see that I was called upon to chance the wrecking of my happiness on what was after all a mere technical matter only. God forgive me, I did not intend to tell that angel. I feared the stigma would remain. Well, I have suffered for it. As I ought to have known, she was above a petty feeling of that sort. I should have told her the moment I knew of the matter myself. I should have told Tanner everything at the start. Much trouble would have been saved. And now it may be too late. I may not be believed.”
 
 ===Chinese===
-「您带来的这个消息，对我事关重大，」他说，「依我看，如今再没有理由不让那个悲惨之夜的经过为人所知。我之所以缄口，原因有二。第一，是为了我母亲。一想到她将知道自己仍然是那个醉鬼无赖的妻子，我就承受不住。您会理解我的心情——这整件事太叫人痛心，我连讲都不愿讲。此外还有一层原因。我犯了一个不可原谅的错误：我不敢把实情告诉德鲁小姐。这个错我已经付了代价，而且我受的每一点苦都还轻了，实打实该受上十倍。我当时不信任她。我心想，倘若我出身的情形传扬出去，她也许就再不跟我来往了。这个险我实在冒不起。您想，这又不是我父母存心作恶。他们两位全然无辜，甚至根本不知道事情有什么不妥。所以我想不明白，凭什么要我为了一桩说到底只算手续问题的区区小事，拿自己一生的幸福去撞运气。上帝饶恕我，我原是打算把这件事瞒着那位天使的。我怕污名洗不掉。唉，我到底为此吃了苦头。其实我早该如何道，她岂是那种小心眼的人。我自己一得知这件事，就该立刻告诉她；一开始就该把一切原原本本告诉坦纳。那样能省去多少麻烦。可如今也许太迟了。人家也许不肯相信我。」
+「您带来的这个消息，对我事关重大，」他说，「依我看，如今再没有理由不让那个悲惨之夜的经过为人所知。我之所以缄口，原因有二。第一，是为了我母亲。一想到她将知道自己仍然是那个醉鬼无赖的妻子，我就承受不住。您会理解我的心情——这整件事太叫人痛心，我连讲都不愿讲。此外还有一层原因。我犯了一个不可原谅的错误：我不敢把实情告诉德鲁小姐。这个错我已经付了代价，而且我受的每一点苦都还轻了，实打实该受上十倍。我当时不信任她。我心想，倘若我出身的情形传扬出去，她也许就再不跟我来往了。这个险我实在冒不起。您想，这又不是我父母存心作恶。他们两位全然无辜，甚至根本不知道事情有什么不妥。所以我想不明白，凭什么要我为了一桩说到底只算手续问题的区区小事，拿自己一生的幸福去撞运气。上帝饶恕我，我原是打算把这件事瞒着那位天使的。我怕污名洗不掉。唉，我到底为此吃了苦头。其实我早该知道，她岂是那种小心眼的人。我自己一得知这件事，就该立刻告诉她；一开始就该把一切原原本本告诉坦纳。那样能省去多少麻烦。可如今也许太迟了。人家也许不肯相信我。」
 
 ===Original===
 “I don’t know, of course, what you propose to tell,” said Daunt as the other paused, “but as your legal adviser I should warn you to be very careful of what you say to anyone. If you care to tell your story to me, I shall be pleased to advise you as to what, if any of it, should be made public.”
@@ -238,7 +238,7 @@ He paused, settled himself more comfortably in his chair, and went on:
 “The only thing I should like to ask is whether my cousin, Cosgrove, has been told that I am going to make this statement?”
 
 ===Chinese===
-「我唯一想问的是：我表哥科斯格罗夫可已得知我要作这份陈述？」
+「我唯一想问的是：我堂哥科斯格罗夫可已得知我要作这份陈述？」
 
 ===Original===
 “He has been told,” Tanner answered.
@@ -430,7 +430,7 @@ Austin considered.
 “He continued that he felt that as Cosgrove and I were also interested in the affair, the time had now come to take us into his confidence, in order to see if some joint action could not be taken to bring the matter to an end. He had not yet spoken to Cosgrove, but he suggested that on the following day, Monday, we should both go to town and have an interview with my cousin, after which he could go on and see Dale. We decided to travel separately, to meet at a little French restaurant in Soho, and to keep the matter perfectly private.”
 
 ===Chinese===
-「他继续说，他觉得既然科斯格罗夫和我也利益攸关，如今该让我们知情了，看看能否同心协力，把这件事做个了断。他还没有跟科斯格罗夫开过口，但他提议，第二天、也就是星期一，我们父子一起进城，先同我表哥谈，之后他再接着去见戴尔。我们决定分头前往，在索霍区一家小法国餐馆碰头，事情绝对保密。」
+「他继续说，他觉得既然科斯格罗夫和我也利益攸关，如今该让我们知情了，看看能否同心协力，把这件事做个了断。他还没有跟科斯格罗夫开过口，但他提议，第二天、也就是星期一，我们父子一起进城，先同我堂哥谈，之后他再接着去见戴尔。我们决定分头前往，在索霍区一家小法国餐馆碰头，事情绝对保密。」
 
 ===Original===
 Austin once again paused and glanced round the little group. He was speaking quietly, but there was a ring of truth in his voice. Tanner, who sat checking his every statement in the light of what he had himself learnt, and watching like a lynx for discrepancies, had to admit to himself that the story they were hearing was consistent with the facts. If Austin could explain away all the damaging points in an equally convincing manner, the Inspector felt that the case against him might easily collapse.
@@ -520,13 +520,13 @@ Austin once again paused and glanced round the little group. He was speaking qui
 “ ‘Why not?’ my father queried, and set himself to overcome our scruples. He argued that if our objection was to making the man sign a false statement, we must remember it was only a bluff, and said that for the sake of my mother and sister we must be willing to do what we might otherwise reasonably object to. If, on the other hand, we were considering Dale’s feelings, we should not forget we were suggesting no harm to him﻿—on the contrary we were about to offer him a large sum of money. The intention was not to injure him, but to prevent him injuring us.
 
 ===Chinese===
-「『为什么不能？』父亲问，随即着手化解我们的顾忌。他辩说：倘若我们反对的是叫那人签一份假供状，那就得记住，这不过是唬人；为了母亲和妹妹，平日里理应反对的事，我们也须肯做。倘若我们顾念的是戴尔的感受，那也不该忘记：我们并不想伤害他——恰恰相反，我们要奉他一大笔钱。用意不在害他，而在拦住他害我们。』」
+「『为什么不能？』父亲问，随即着手化解我们的顾忌。他辩说：倘若我们反对的是叫那人签一份假供状，那就得记住，这不过是唬人；为了母亲和妹妹，平日里理应反对的事，我们也须肯做。倘若我们顾念的是戴尔的感受，那也不该忘记：我们并不想伤害他——恰恰相反，我们要奉他一大笔钱。用意不在害他，而在拦住他害我们。
 
 ===Original===
 “ ‘It’s not that,’ said Cosgrove. ‘I don’t give a fig for the false statement, nor the man’s feelings either. As you say, he more than deserves far worse treatment than what you suggest. Nor do I care if the thing brings us within reach of the law﻿—I would risk that for my aunt, and so would we all. But I don’t like your plan because it will not work.’
 
 ===Chinese===
-「『不是那回事，』科斯格罗夫说，『假供状我才不在乎，那人的感受我也不在乎。正像你说的，他受多重的报应都不过分。这事就算把咱们捎进法律的边儿，我也不在乎——为姑妈我肯冒这个险，咱们谁都肯。我不喜欢你的计划，是因为它行不通。』」
+「『不是那回事，』科斯格罗夫说，『假供状我才不在乎，那人的感受我也不在乎。正像你说的，他受多重的报应都不过分。这事就算把咱们捎进法律的边儿，我也不在乎——为伯母我肯冒这个险，咱们谁都肯。我不喜欢你的计划，是因为它行不通。』」
 
 ===Original===
 “ ‘Why not?’ asked my father.

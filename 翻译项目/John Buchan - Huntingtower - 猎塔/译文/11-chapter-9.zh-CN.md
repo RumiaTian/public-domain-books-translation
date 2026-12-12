@@ -93,7 +93,8 @@ A council in whispers was held in the garden room.
 When they were alone, Heritage’s voice took a different key. “We’re in for it, Dogson, old man. There’s no doubt these three scoundrels expect reinforcements at any moment, and with them will be one who is the devil incarnate. He’s the only thing on earth that that brave girl fears. It seems he is in love with her and has pestered her for years. She hated the sight of him, but he wouldn’t take no, and being a powerful man﻿—rich and wellborn and all the rest of it﻿—she had a desperate time. I gather he was pretty high in favour with the old Court. Then when the Bolsheviks started he went over to them, like plenty of other grandees, and now he’s one of their chief brains﻿—none of your callow revolutionaries, but a man of the world, a kind of genius, she says, who can hold his own anywhere. She believes him to be in this country, and only waiting the right moment to turn up. Oh, it sounds ridiculous, I know, in Britain in the twentieth century, but I learned in the war that civilisation anywhere is a very thin crust. There are a hundred ways by which that kind of fellow could bamboozle all our law and police and spirit her away. That’s the kind of crowd we have to face.”
 
 ===Chinese===
-只剩他们两人的时候，赫里蒂奇的声调换了一个调门。“咱们这回上了贼船了，狗逊老兄。毫无疑问，这三个恶棍时时刻刻都在等增援，而且随增援一起到的，还有一个魔鬼的化身。他是这世上那位勇敢的姑娘唯一害怕的东西。据说是他爱上了她，死缠了她好些年。她见了他就憎恶，可他不肯接受一个“不”字，加上他是个有势力的人物——有钱，出身好，诸如此类——她过了一段苦不堪言的日子。我揣摩，他在旧日的宫廷里相当得宠。后来布尔什维克一起事，他就投了过去，像许多别的大贵人一样，如今成了他们的头号智囊之一——不是那种乳臭未干的革命娃娃，而是个阅尽世故的人物，她说，某种天才，到哪儿都立得住脚。她相信他就在这个国家，只等一个合适的时机露面。唉，我知道，这在二十世纪的英国听着荒唐透顶，可我在大战里学到过：不论哪里的文明，都只是一层很薄的壳。那一路人有一百种法子，把我们全部的法律和警察哄得团团转，把她悄没声地劫走。我们要对付的，就是这么一伙人。”
+
+只剩他们两人的时候，赫里蒂奇的声调换了一个调门。“咱们这回上了贼船了，狗逊老兄。毫无疑问，这三个恶棍时时刻刻都在等增援，而且随增援一起到的，还有一个魔鬼的化身。他是这世上那位勇敢的姑娘唯一害怕的东西。据说是他爱上了她，死缠了她好些年。她见了他就憎恶，可他不肯接受一个‘不’字，加上他是个有势力的人物——有钱，出身好，诸如此类——她过了一段苦不堪言的日子。我揣摩，他在旧日的宫廷里相当得宠。后来布尔什维克一起事，他就投了过去，像许多别的大贵人一样，如今成了他们的头号智囊之一——不是那种乳臭未干的革命娃娃，而是个阅尽世故的人物，她说，某种天才，到哪儿都立得住脚。她相信他就在这个国家，只等一个合适的时机露面。唉，我知道，这在二十世纪的英国听着荒唐透顶，可我在大战里学到过：不论哪里的文明，都只是一层很薄的壳。那一路人有一百种法子，把我们全部的法律和警察哄得团团转，把她悄没声地劫走。我们要对付的，就是这么一伙人。”
 
 ===Original===
 “Did she say what he was like in appearance?”
@@ -345,7 +346,8 @@ The sound of his feet died in the kitchen passage and then rung again on the sto
 For a minute or two there was no sound but the wind, which had found a loose chimney cowl on the roof and screwed out of it an odd sound like the drone of a bagpipe. Dickson, unable to remain any longer in one place, moved into the centre of the hall, believing that Léon had gone to the smoking-room. It was a dangerous thing to do, for suddenly a match was lit a yard from him. He had the sense to drop low, and so was out of the main glare of the light. The man with the match apparently had no more, judging by his execrations. Dickson stood stock still, longing for the wind to fall so that he might hear the sound of the fellow’s boots on the stone floor. He gathered that they were moving towards the smoking-room.
 
 ===Chinese===
-有一两分钟光景，除了风声再无别的动静——风在屋顶上寻着了一只松脱的烟囱风帽，从里面拧出一股怪响，像风笛的嗡鸣。迪克森再也按捺不住待在原地，挪到了大厅中央，他以为莱昂到吸烟室去了。这一步险得很，因为忽然间，离他一码远的地方划亮了一根火柴。他还算机灵，立刻蹲低，避开了火光的主要照面。听那咒骂声，划火柴的人手里的火柴显然用尽了。迪克森钉在原地一动不动，只巴望风势歇一歇，好让他听见那家伙的靴子蹭过石地板的声响。他听出他们正朝吸烟室挪动。
+
+有一两分钟光景，除了风声再无别的动静——风在屋顶上寻着了一只松脱的烟囱风帽，从里面拧出一股怪响，像风笛的嗡鸣。迪克森再也按捺不住待在原地，挪到了大厅中央，他以为莱昂到吸烟室去了。这一步险得很，因为忽然间，离他一码远的地方划亮了一根火柴。他还算机灵，立刻蹲低，避开了火光的主要照面。听那咒骂声，划火柴的人手里的火柴显然用尽了。迪克森钉在原地一动不动，只巴望风势歇一歇，好让他听见那家伙的靴子蹭过石地板的声响。他听出那双靴子正朝吸烟室挪动。
 
 ===Original===
 “Heritage,” he whispered as loud as he dared, but there was no answer.

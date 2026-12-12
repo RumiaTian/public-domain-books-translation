@@ -238,7 +238,7 @@ But long after the house was quiet, Wully lay talking to his father and mother, 
 
 陌生客还算识趣，不多时就上床去了。那张床也并不坏。况且他累了。赶着一支新马队、踩着根本没有路的地，把那士兵一路送回家来，原是一时心血来潮。可他高兴自己来了。他早想看看这片地方。新马一路小跑得很好。再说，他在苏格兰人中间交上了朋友，而他是个搞政治的。他想起跟着谢尔曼（Sherman）大军打仗的儿子。他想起那士兵的母亲，那样叫人肃然。他想起孩子们的数目，不觉笑了。他睡了。
 
-可房子静下来好久之后，伍利还躺着同父亲母亲说话，两位老人坐在他那厨房的床沿上。他给他们讲行军，讲打仗，讲打摆子，讲遭遇战，这些自然一样也不曾真正危及过他；讲溪下游扬基人定居点的小伙子们中间的那份交情；讲如今四下里人人都盼着仗快打完了。后来，静默渐渐落在他们身上，一种心照不宣的静默，各人都知道各人在想什么。他们都在想他头一次那样可怕的还乡，想那件事的前前后后。他记得，那一下“弟兄们”正在营里吃早饭，命令下来了，意味着他们的第一仗。他一直在恐惧里煎熬，怕自己会胆怯。唯一的好处是，他哥哥艾伦（Allen）不到一个钟头前被调去办差了。他上阵用不着惦记哥哥。往前推进时他浑身发抖，那不是害怕，只是寒热病来得太凶，若他情愿，本可以留下的。可他同大家一道推进了；仗打完后，他在黑暗里想睡睡不着的时候，就知道自己再不必怕做懦夫了。他们打赢了那一天，欢腾得同厮杀时一样凶狠。他们的团队，不正是没接到撤退命令、硬挺到生力军赶来救场的三个团之一吗！可第二天早上的差事，却可怕地嘲弄了他们的胜利。那一桩，他本可以推说打摆子躲过去的。……积雪的山坡上，一些人挖着大壕沟，一些人把一具又一具尸体抛进去，一些人往上面铲土。他弯下腰，去拽一个半埋在雪里的僵硬的东西，把它翻了过来：一颗脑袋怪异地扭向背后，脖颈上糊着泥，可怕，血污。他大叫一声，栽倒在地。那个下半边脸被打掉的东西，是艾伦！战友们四下寻找，把那一小队火速召回的人里其余几个的尸首也找着了。
+可房子静下来好久之后，伍利还躺着同父亲母亲说话，两位老人坐在他那厨房的床沿上。他给他们讲行军，讲打仗，讲打摆子，讲遭遇战，这些自然一样也不曾真正危及过他；讲溪下游北方佬定居点的小伙子们中间的那份交情；讲如今四下里人人都盼着仗快打完了。后来，静默渐渐落在他们身上，一种心照不宣的静默，各人都知道各人在想什么。他们都在想他头一次那样可怕的还乡，想那件事的前前后后。他记得，那一下“弟兄们”正在营里吃早饭，命令下来了，意味着他们的第一仗。他一直在恐惧里煎熬，怕自己会胆怯。唯一的好处是，他弟弟艾伦（Allen）不到一个钟头前被调去办差了。他上阵用不着惦记弟弟。往前推进时他浑身发抖，那不是害怕，只是寒热病来得太凶，若他情愿，本可以留下的。可他同大家一道推进了；仗打完后，他在黑暗里想睡睡不着的时候，就知道自己再不必怕做懦夫了。他们打赢了那一天，欢腾得同厮杀时一样凶狠。他们的团，不正是没接到撤退命令、硬挺到生力军赶来救场的三个团之一吗！可第二天早上的差事，却可怕地嘲弄了他们的胜利。那一桩，他本可以推说打摆子躲过去的。……积雪的山坡上，一些人挖着大壕沟，一些人把一具又一具尸体抛进去，一些人往上面铲土。他弯下腰，去拽一个半埋在雪里的僵硬的东西，把它翻了过来：一颗脑袋怪异地扭向背后，脖颈上糊着泥，可怕，血污。他大叫一声，栽倒在地。那个下半边脸被打掉的东西，是艾伦！战友们四下寻找，把那一小队火速召回的人里其余几个的尸首也找着了。
 
 ===Original===
 
@@ -248,7 +248,7 @@ For Wully, no homecoming could ever again be so terrible as that one. But his fa
 
 ===Chinese===
 
-那天夜里，伍利本打算开小差。来他身边坐下的中尉，听他亲口说了这个打算。他们爱把他当逃兵撵出军营，随他们的便。他在明明白白告诉他们他要干什么。他再也不打了。可还没等他能下地走动，战友们已经给他弄到了一张休假证。他们太明白他的烧和他的谵妄了，他们记得他是怎样打完那一仗的：一面呕吐，一面让疟寒抖得站不住，用一只弱得瞄不准的手放枪，又吐，又抖，又放枪。回家的路上，他一路盘算着怎么向母亲开口。可一见到她，那先前无处倾泻的悲痛猛地决了口，以致她刚一开口问，他已经呜呜咽咽，全都对她倒了出来。至于艾伦那张甜甜的、爱唱歌的嘴是怎样被毁掉的，他自然从来没有告诉她。因为艾伦原是个快活的小伙子，会拉小提琴，会唱好多歌，有时还边唱边现编些可疼的小曲儿，唱南瓜，唱老公鸡红的，唱一切能哄小孩子们高兴的东西。
+那天夜里，伍利本打算开小差。来他身边坐下的中尉，听他亲口说了这个打算。他们爱把他当逃兵撵出军营，随他们的便。他在明明白白告诉他们他要干什么。他再也不打了。可还没等他能下地走动，战友们已经给他弄到了一张休假证。他们太明白他的烧和他的谵妄了，他们记得他是怎样打完那一仗的：一面呕吐，一面让疟寒抖得站不住，用一只弱得瞄不准的手放枪，又吐，又抖，又放枪。回家的路上，他一路盘算着怎么向母亲开口。可一见到她，那先前无处倾泻的悲痛猛地决了口，以致她刚一开口问，他已经呜呜咽咽，全都对她倒了出来。至于艾伦那张甜甜的、爱唱歌的嘴是怎样被毁掉的，他自然从来没有告诉她。因为艾伦原是个快活的小伙子，会拉小提琴，会唱好多歌，有时还边唱边现编些可疼的小曲儿，唱南瓜，唱老红公鸡，唱一切能哄小孩子们高兴的东西。
 
 对伍利来说，还乡再不会有一次比那一次更可怕的了。可坐在他身旁的父亲母亲，正强逼着自己不要去想：这一次，这个必须回到死地去的人，说不定什么时候也会带来同样一份消息。伍利躺着，讲那些最后的日子里他记得的小事。他讲没讲过那一回，上尉躲在灌木后面，瞒着艾伦，听他学连里军官们的腔调？没有哪一天，艾伦不被弟兄们拉去逗乐的。笑声在他心里咕嘟咕嘟直冒，哪怕在最严酷的日子里也往外涌。他的胡闹，没有哪一桩细节，在听着的两位听来不是珍宝。夜深了，他们才离开他，他很快睡着了。快到天亮，母亲才睡着。
 
@@ -342,7 +342,7 @@ Wully chuckled. He knew the world. He had seen cities. He had marched across sta
 Wully slept the whole afternoon, and that evening the aunts and uncles and cousins began coming to see him. He and Allen, being among the oldest of the clan’s young fry, had been the first to enlist, though since then two of the McNairs, a Stevenson, and a McElhiney had grown old enough to fight. Allen’s death and Wully’s spectacular career had endeared him to the neighbors. They had suffered with him, they thought. Two years before, when they had gathered to offer their consolation to the family because he was reported dead, they had found his mother rejecting sympathy with as much decision as was civil. The United States government might be a powerful organization, but it could never make her believe that Wully had been shot in the back, running away from duty. The Stowes doubtless did well to array themselves in mourning for Harvey, but she knew her son was alive. And sure enough, after three weeks a letter came, no larger than the palm of her hand. She knew it had come when she saw a nephew running towards the house to give it to her. On one side, the little paper had said that Wully was alive and well in a prison in Texas, and on the other, crowded together, were ten names of comrades imprisoned with him, and Harvey Stowe’s name was written first and largest. That minute she had buttoned the bit of paper into Andy’s shirt pocket, and sent him fifteen miles down the creek to tell the Stowes to take off their mourning, and the clan, hearing the news from the mad-riding Andy had gathered to rejoice with her. And now that the exciting Wully was home again, they brought him wild turkeys, and the choice of the wild plums, an apple or two, first fruit of their new orchards, and whatever else their poverty afforded. Mrs. Stowe came to see him, bringing a package of sugar. But the Stowes were well-to-do. The others were exclusively what Allen had dubbed “the ragged lairds of the Waupsipinnikon.”
 
 ===Chinese===
-伍利（Wully）睡了一整个下午。到了傍晚，姑姨婶娘、叔伯和堂表亲们便陆续上门来看他。他和艾伦（Allen）原是族里小一辈中数得着的长兄，头一批应征入伍；打那以后，麦克奈尔（McNair）家又有两个，外加一个史蒂文森（Stevenson）家的、一个麦克尔海尼（McElhiney）家的，长到了能上阵的年纪。艾伦的阵亡和伍利的赫赫战功，叫乡邻们格外疼他。他们觉得自己是陪着他一同受过难的。两年前，报说他死了，众人齐集他家吊唁，却发现他母亲回绝怜悯时那份斩钉截铁——虽还不失礼数。美国政府或许是个威风八面的机构，可它休想叫她相信，她的伍利会是在逃离职责时被人从背后打死的。斯托（Stowe）家为哈维披麻戴孝，无疑做得对；可她知道儿子还活着。果然，三个星期后一封信到了，小得只有她一只手掌那么大。她远远看见一个侄子朝屋子奔来送信，心里就明白了。那小纸片一面写着：伍利活着，人很好，关押在得克萨斯（Texas）一座战俘营里；另一面密密麻麻挤着十个同他一道坐牢的伙伴的名字，哈维·斯托的名字写在最前头，也写得最大。她当即把那纸片扣进安迪（Andy）的衬衫口袋，打发他沿溪而下十五英里，去叫斯托家摘了孝；族里人听着纵马狂奔的安迪带来的消息，也都聚拢来与她同喜。如今那了不起的伍利又回到了家，他们给他捎来野火鸡、精挑的野李子、一两个苹果——自家新果园头一茬的果子——还有穷家底拿得出手的各样东西。斯托太太也来看他，带来一包糖。不过斯托家手头宽裕；其余人家，清一色都是艾伦戏称的“沃普西平尼康（Waupsipinnikon）的破衣领主”。
+伍利（Wully）睡了一整个下午。到了傍晚，姑姨婶娘、叔伯和堂表亲们便陆续上门来看他。他和艾伦（Allen）原是族里小一辈中数得着的长兄，头一批应征入伍；打那以后，麦克奈尔（McNair）家又有两个，外加一个史蒂文森（Stevenson）家的、一个麦克尔海尼（McElhiney）家的，长到了能上阵的年纪。艾伦的阵亡和伍利的赫赫战功，叫乡邻们格外疼他。他们觉得自己是陪着他一同受过难的。两年前，报说他死了，众人齐集他家吊唁，却发现他母亲回绝怜悯时那份斩钉截铁——虽还不失礼数。美国政府或许是个威风八面的机构，可它休想叫她相信，她的伍利会是在逃离职责时被人从背后打死的。斯托（Stowe）家为哈维披麻戴孝，无疑做得对；可她知道儿子还活着。果然，三个星期后一封信到了，小得只有她一只手掌那么大。她远远看见一个侄子朝屋子奔来送信，心里就明白了。那小纸片一面写着：伍利活着，人很好，关押在得克萨斯（Texas）一座战俘营里；另一面密密麻麻挤着十个同他一道坐牢的伙伴的名字，哈维·斯托的名字写在最前头，也写得最大。她当即把那纸片扣进安迪（Andy）的衬衫口袋，打发他沿溪而下十五英里，去叫斯托家摘了孝；族里人听着纵马狂奔的安迪带来的消息，也都聚拢来与她同喜。如今那了不起的伍利又回到了家，他们给他捎来野火鸡、精挑的野李子、一两个苹果——自家新果园头一茬的果子——还有穷家底拿得出手的各样东西。斯托太太也来看他，带来一包糖。不过斯托家手头宽裕；其余人家，清一色都是艾伦戏称的“沃普西平尼康（Waupsipinnikon）的破衣大老爷们”。
 
 ===Original===
 Not that their creek was really the Waupsipinnikon. Allen had only crossed that chuckling stream on his first journey with his father, but he had delighted in a name so whimsical, so rollicking, and had used it largely. Pigs and chickens of his christening bore it unharmed. And he put it into the song he used to sing sometimes, when the prairie’s youth and beauty were tired of dancing to his fiddle. All the neighbors were mentioned in it:
@@ -360,7 +360,7 @@ Not that their creek was really the Waupsipinnikon. Allen had only crossed that 
 
 > 麦克威家、麦克纳布家、麦克诺克尔家，
  
- 吉利卡迪家、麦克尔海尼家、麦克道尔家，
+ 吉利卡迪家、麦克尔海尼家、麦克道威尔家，
  
  惠南尔家、麦克塔格特家、斯特拉瑟斯家，
  
@@ -371,8 +371,8 @@ In his pronunciation the meter was perfect, and Sprouls and McDowells rhymed per
 Between the visits of the ragged lairds and their offspring, Wully got so much sleep that on the fourth day he announced himself able to help with the fall plowing. His mother refused to have such a suggestion considered, and they compromised on his digging carrots in the garden. At that task she found him doggedly working away after an hour, white and trembling. For a week he recovered from the fever that came on, sleeping by day and by night. The twelfth day he was so well that he rode to look over the “eighty” his father had bought for him with the two hundred dollars that had accrued to him during the fourteen months he lay in prison, trying to carve enough wooden combs to earn what would keep him from starving. His father explained that he might have brought land further on at a dollar and a half an acre. But this was the choice bit of land, and, moreover, it joined the home farm. And this bit of ground, rising just here was obviously the place for the house to be built. Wully smiled indulgently at the idea of his building a house. But he wasn’t to smile about it, his father protested. Indeed, they would some way get an acre broken this fall yet in time to plant maple seed, and poplar, for the first windbreak, so that the little trees would be ready for their duty.
 
 ===Chinese===
-在他念来，节奏天衣无缝；斯普劳尔（Sprouls）和麦克道尔（McDowells）两个姓，都同“洞”（holes）押韵押得严丝合缝。每逢听众喊着再来一个，他便演给这班捧场的看客看，歌里点到的各家家长是怎样“谢饭祝祷”的；他总是客客气气又执拗到底，偏不肯学当晚那家正欢聚作乐的主人——至少非等主人退了场才学。
-破衣领主们带着各家小辈轮番来访，其间伍利觉睡了个够，到第四天，他宣称自己能帮着秋耕了。他母亲不许把这个提议拿上台面，两边妥协的结果，是让他在园子里刨胡萝卜。一个钟头后她再去看，他还在那儿咬着牙一个劲地刨，脸色煞白，浑身发抖。跟着热病来袭，他昏昏沉沉睡了七天，白天黑夜都睡。到第十二天，他大好了，便骑马去巡视父亲替他买下的那块“八十英亩地”；那两百美元，是他坐牢的十四个月里归到他名下攒下的——那阵子他拼命多刻木梳，好挣出一口不至饿死的饭食。父亲解释说，再往远处些的地，一英亩一块半美元也买得着；可这一块是顶中意的地，况且又与老农场连成一片。而且这小块地偏偏在这儿隆起，明摆着正是盖房的地方。伍利一想到自己要盖房子，只宽厚地付之一笑。可这上头由不得他笑，父亲正色道。真的，今年秋天无论如何得想个法子开出一英亩生荒地，赶得及播下枫树籽和白杨，做头一道防风林，好叫小树苗到时候尽它们的职分。
+在他念来，节奏天衣无缝；斯普劳尔（Sprouls）和麦克道威尔（McDowells）两个姓，都同“洞”（holes）押韵押得严丝合缝。每逢听众喊着再来一个，他便演给这班捧场的看客看，歌里点到的各家家长是怎样“谢饭祝祷”的；他总是客客气气又执拗到底，偏不肯学当晚那家正欢聚作乐的主人——至少非等主人退了场才学。
+破衣大老爷们带着各家小辈轮番来访，其间伍利觉睡了个够，到第四天，他宣称自己能帮着秋耕了。他母亲不许把这个提议拿上台面，两边妥协的结果，是让他在园子里刨胡萝卜。一个钟头后她再去看，他还在那儿咬着牙一个劲地刨，脸色煞白，浑身发抖。跟着热病来袭，他昏昏沉沉睡了七天，白天黑夜都睡。到第十二天，他大好了，便骑马去巡视父亲替他买下的那块“八十英亩地”；那两百美元，是他坐牢的十四个月里归到他名下攒下的——那阵子他拼命多刻木梳，好挣出一口不至饿死的饭食。父亲解释说，再往远处些的地，一英亩一块半美元也买得着；可这一块是顶中意的地，况且又与老农场连成一片。而且这小块地偏偏在这儿隆起，明摆着正是盖房的地方。伍利一想到自己要盖房子，只宽厚地付之一笑。可这上头由不得他笑，父亲正色道。真的，今年秋天无论如何得想个法子开出一英亩生荒地，赶得及播下枫树籽和白杨，做头一道防风林，好叫小树苗到时候尽它们的职分。
 
 ===Original===
 The elder McLaughlin sighed with satisfaction as he talked. Even yet he had scarcely recovered from that shock of incredulous delight at his first glimpse of the incredible prairies; acres from which no frontiersman need ever cut a tree; acres in which a man might plow a furrow of rich black earth a mile long without striking a stump or a stone; a state how much larger than all of Scotland in which there was no record of a battle ever having been fought—what a home for a man who in his childhood had walked to school down a path between the graves of his martyred ancestors—whose fathers had farmed a rented sandpile enriched by the blood of battle among the rock of the Bay of Luce. Even yet he could scarcely believe that there existed such an expanse of eager virgin soil waiting for whoever would husband it. Ten years of storm-bound winters, and fever-shaken, marketless summers before the war, had not chilled his passion for it—nor poverty so great that sometimes it took the combined efforts of the clan to buy a twenty-five cent stamp to write to Scotland of the measureless wealth upon which they had fallen. From the time he was ten years old, he had dreamed of America. He had had to wait to realize his dream till his landlord had sold him out for rent overdue. What Wully remembered gallingly about that sale was that his grandmother had been present at it, and her neighbors, thinking she bought the poor household stuff to give back to her son, refused to bid for it against her. Then, having got it all cheap, she sold it at considerable profit, and pocketed the money. That was why, taught by his father, he despised everything that suggested Scottish stinginess. Nor had he wept a tear when the old woman died, soon after, and his father, taking his share of her hoardings, had departed for his Utopia. Some of the immigrants had long since lost their illusions. But not John McLaughlin. He loved his land like a blind and passionate lover. Really there was nothing glorious that one was not justified in imagining about a nation to be born to such an inheritance. And he told Wully that he might at least console himself with the thought that those months in prison had made him possessor of such land, that with the possible exception of the fabled Nile valley, there was probably in the world no richer. And the McLaughlins prided themselves on the fact that they were no American “soil-scratchers,” exhausting debauchers of virgin possibilities. Their rich soil, they promised themselves, was to be richer by far for every crop it yielded.
@@ -408,7 +408,7 @@ She watched him riding away, the fondness of her face ministering to the joyous 
 He came presently in sight of the McNairs’ cabin. Though every other man of the neighborhood had been able, thanks to the wartime price of wheat, to build for his family a more decent shelter than the first one, that Alex McNair, fairly crazy with land-hunger, added acre to acre, regardless of his family’s needs. Such a man Wully scorned with all the arrogance of youth. He had, moreover, understood and shared something of his mother’s pity for her beloved friend, McNair’s wife. He remembered distinctly that when his parents had been leaving the Ayrshire home for America, Jeannie had put into his hand a poke of sweeties to be divided by him among the other children during the journey. That had been a happy farewell, because Jeannie and her five were soon to follow. But when the ten flourishing McLaughlins again saw Jeannie on this side of the water, of her five there remained only her little Chirstie, and a baby boy. The bodies of the other three she had seen thrown out of the smallpox-smitten ship which the feasting sharks were following. Since then she had been a silent woman, though Wully’s mother spoke of her sometimes, sighing, as a girl of high spirits and wit. Now, however much other Ayrshire women might rejoice in a dawning nation, the memory of those bloody mouths stood always between her and hope. She endured the new solitude without comment or complaint. Homesick for a hint of old-country decency, she hung the walls of her cabin with the linen sheets of her dowry, sheets that must have come out of the poisonous ship. Wully’s mother admired that immaculate room without one sigh of envy. White sheets would keep clean a long time in that cabin, with only the two bairns. But she thanked God that in her crowded cabin there was not room for one sheet on the wall. Moreover, in the new land, Jeannie had lost two babies, so that now for her labor and travail, she had only the Scottish two, and a baby girl. With another baby imminent, her husband had “trapassed” away to Scotland! He was too “close” to have taken her with him. But not for the wealth of Iowa would she have exposed her children again to sea. She would stay and save them on dry land. She wouldn’t be left altogether alone. Her brother’s family lived but two miles away.
 
 ===Chinese===
-不多时，麦克奈尔家的木屋已在望。战后麦价看涨，左近人家个个都盖起了比先前像样些的住处，唯独那个亚历克斯·麦克奈尔，求田问舍求得失了心窍，一英亩一英亩只管添置，全不顾自家人过活的需用。这样的人，伍利拿少年人全部的倨傲看不起他。况且，对于母亲的挚友——麦克奈尔的妻子——他也多少懂得、多少分有母亲对她的怜惜。他记得清清楚楚：当年父母撇下艾尔郡（Ayrshire）老家动身去美洲，珍妮往他手里塞了一小袋糖果，让他路上分给别家孩子。那原是一场欢欢喜喜的道别，因为珍妮和她的五个孩子眼看就要随后跟来。可是，当十口人丁兴旺的麦克劳克林家在大洋这边再见到珍妮时，她的五个只剩下了小小的克丽丝蒂和一个吃奶的男娃。另外三个孩子的尸身，她是亲眼看着被人从天花肆虐的船上抛出去的，那船后头跟着成群饱食的鲨鱼。打那以后，她成了个沉默的女人，虽然伍利的母亲有时说起她，还要叹息：她当年原是个意气飞扬、伶牙俐齿的姑娘。如今，别管旁的艾尔郡女人怎样为一个初露曙色的国度欢欣，那些血淋淋的嘴的记忆，永远横在她与希望之间。她受着这新的孤寂，不置一词，也无半句怨言。乡愁里想的不过是故国的一点体面，她把陪嫁的亚麻床单挂满木屋四壁——那些床单，必定也是打那条害人的船上带出来的。伍利的母亲望着那一屋子洁白无瑕，没叹半丝艳羡的气。那木屋里统共两个孩子，白床单能保许久的干净。可她谢天谢地，自家拥挤的小屋里，墙上连挂一张床单的地方都没有。况且在这新地方，珍妮又夭折了两个奶娃娃，如今她劳碌生养一场，手里只剩从苏格兰带来的那两个，外加一个小女婴。眼看又有一个要降生，她丈夫竟“越了界”跑回苏格兰去了！他这人太“抠”，出门没带上她。可就是拿整个艾奥瓦（Iowa）的家财来换，她也不肯再让孩子们沾一滴海水。她要留下，在旱地上保住他们。她也不至于全然孤单——她娘家兄弟一家就住在两英里外。
+不多时，麦克奈尔家的木屋已在望。战后麦价看涨，左近人家个个都盖起了比先前像样些的住处，唯独那个亚历克斯·麦克奈尔，求田问舍求得失了心窍，一英亩一英亩只管添置，全不顾自家人过活的需用。这样的人，伍利拿少年人全部的倨傲看不起他。况且，对于母亲的挚友——麦克奈尔的妻子——他也多少懂得、多少分有母亲对她的怜惜。他记得清清楚楚：当年父母撇下艾尔郡（Ayrshire）老家动身去美洲，珍妮往他手里塞了一小袋糖果，让他路上分给别家孩子。那原是一场欢欢喜喜的道别，因为珍妮和她的五个孩子眼看就要随后跟来。可是，当十口人丁兴旺的麦克劳克林家在大洋这边再见到珍妮时，她的五个只剩下了小小的克丽丝蒂和一个吃奶的男娃。另外三个孩子的尸身，她是亲眼看着被人从天花肆虐的船上抛出去的，那船后头跟着成群饱食的鲨鱼。打那以后，她成了个沉默的女人，虽然伍利的母亲有时说起她，还要叹息：她当年原是个意气飞扬、伶牙俐齿的姑娘。如今，别管旁的艾尔郡女人怎样为一个初露曙色的国度欢欣，那些血淋淋的嘴的记忆，永远横在她与希望之间。她受着这新的孤寂，不置一词，也无半句怨言。乡愁里想的不过是故国的一点体面，她把陪嫁的亚麻床单挂满木屋四壁——那些床单，必定也是打那条害人的船上带出来的。伍利的母亲望着那一屋子洁白无瑕，没叹半丝艳羡的气。那木屋里统共两个孩子，白床单能保许久的干净。可她谢天谢地，自家拥挤的小屋里，墙上连挂一张床单的地方都没有。况且在这新地方，珍妮又夭折了两个奶娃娃，如今她劳碌生养一场，手里只剩从苏格兰带来的那两个，外加一个小女婴。眼看又有一个要降生，她丈夫竟“溜”回苏格兰去了！他这人太“抠”，出门没带上她。可就是拿整个艾奥瓦（Iowa）的家财来换，她也不肯再让孩子们沾一滴海水。她要留下，在旱地上保住他们。她也不至于全然孤单——她娘家兄弟一家就住在两英里外。
 
 ===Original===
 Wully rode up to the house unperceived, though not one tree, not one kindly bush protected it against the immensity of the solitude around it. He tied his horse, and was at the door before Jeannie saw him. Then she exclaimed:
@@ -540,7 +540,7 @@ He had so many things to tell them that he forgot how weary he was. Now that his
 Young Peter had torn his coat half off his back at play that day, and it must be mended before schooltime next morning. It was a piece of patching not long or difficult, but his mother laid it down to look at her Wully—she laid it down and took it again a dozen times before it was done. She couldn't deny her eyes the sight of his white, thin, beautiful face. He ought to go to bed. She could see that. She urged him to again and again, as they sat around the stove. But he had always one more thing to tell as he started to go. He had never written in full about getting back to his regiment after his last visit home, had he? Well, when he got back, there was not an officer left whom he had known. And the one to whom he had to tell his tale of escaping from his guard—oh, he was a new man, most hated by the boys—he had put Wully and two others in prison in the loft of a barn, on bread and water. And every night the guard, who knew them, used to hand up on the end of bayonets all the food they could desire. And the officer heard of it, and was more angry. He was a man who raged. And he changed the guard, and yet the men who hated his being there, in place of the colonel they had liked, Wully's friends, managed some way to feed the prisoners, so that really in the loft they had nothing to do but to sleep well-fed, and rest. And presently the new colonel waxed more raging and swearing, and sent the three away to another place to be disciplined, sent them—guess where, of all places—to Colonel Ingersoll for punishment!
 
 ===Chinese===
-他有那么多话要讲给他们听，竟忘了自己有多么困乏。如今险难已经过去，他再不必为了顾念母亲，把自己受的那些苦处往轻里说了。他动情地数落那个政府：从爱荷华一个士兵的家里，往新奥尔良的一所军医院送封信，它都办不到。若能有家里的音信，那场热病他本不至于那么难熬；而他若再壮实些，对收不着信这件事，多半也会想得更开些。在他看来，自己简直是被关在一座专为折磨他而设的疯人院里。他宁可爱打上几个月的仗，也不想过那些没完没了、无可奈何、神思错乱的日子。如今只要他活着，那段日子他不愿再提，也不愿再听人提起。
+他有那么多话要讲给他们听，竟忘了自己有多么困乏。如今险难已经过去，他再不必为了顾念母亲，把自己受的那些苦处往轻里说了。他动情地数落那个政府：从艾奥瓦一个士兵的家里，往新奥尔良的一所军医院送封信，它都办不到。若能有家里的音信，那场热病他本不至于那么难熬；而他若再壮实些，对收不着信这件事，多半也会想得更开些。在他看来，自己简直是被关在一座专为折磨他而设的疯人院里。他宁可爱打上几个月的仗，也不想过那些没完没了、无可奈何、神思错乱的日子。如今只要他活着，那段日子他不愿再提，也不愿再听人提起。
 
 小彼得（Young Peter）那天玩耍时把褂子从背上撕掉了半边，第二天上学前非补好不可。这原是件不长也不难的针线活，可他母亲一放下手里的活计去看她的伍利——放下，又拿起，这样反反复复十几回，活儿才补完。她没法不让自己的眼睛去看他那张苍白、清瘦、好看的脸。他该上床去了，这她看得出来。一家人围着炉子坐着，她一遍又一遍地催他。可他每回起身要走，总还有一件事没讲完。上回探家归队的事，他信里没有细写过，是不是？唔，他归队的时候，认识的军官一个也不剩了。他得向其中一个人报告自己如何从看守手里逃回来——哦，那人是个新来的，弟兄们顶恨他——他把伍利和另外两个人关了禁闭，关在谷仓的草楼里，只给面包清水。好在夜夜都有认得他们的哨兵，用刺刀尖把各样吃食挑上来，要多少有多少。军官得了信，越发恼怒。他是个一点就着的暴性子。他换了岗哨，可那些恨他来顶替他们喜欢的上校的弟兄——伍利的朋友们——总有法子给囚犯们弄吃的，于是他们在草楼里实在无事可做，只有吃饱睡足，安安静静地歇着。不久，新上校愈发暴跳如雷、骂不绝口，把这三个人打发到别处去受整顿，打发到哪儿你猜猜看，天底下那么多地方，偏偏打发到英格索尔上校（Colonel Ingersoll）那儿去受罚！
 
@@ -648,7 +648,7 @@ Bad enough to be taken for her Peter at any time! And she had to stand there stu
 "Is it you, Wully?" As if she couldn't see that it was! Standing there filling the door, hiding the room from him! "Whatever is the matter?"
 
 ===Chinese===
-房门开了，站在门口的——哦，该死，还有其余一切的咒骂！苏格兰人的、军营的，一齐骂尽吧！——竟是克丽丝蒂的*舅妈*，莉比·基思（Libby Keith）。她也是伍利的姑妈，就是他父亲那个嫁给了珍妮·麦克奈尔的兄弟约翰·基思（John Keith）的妹妹！伍利还是头一回真心想咒骂一位姑妈，虽说他对这一位，也不过出于本分地喜欢罢了。她一见是他，声音里顿时满是懊丧。
+房门开了，站在门口的——哦，该死，还有其余一切的咒骂！苏格兰人的、军营的，一齐骂尽吧！——竟是克丽丝蒂的*舅妈*，莉比·基思（Libby Keith）。她也是伍利的姑姑，就是他父亲那个嫁给了珍妮·麦克奈尔的兄弟约翰·基思的妹妹！伍利还是头一回真心想咒骂一位姑姑，虽说他对这一位，也不过出于本分地喜欢罢了。她一见是他，声音里顿时满是懊丧。
 
 “我的老天爷呀！”她哀声叹道。“我还当是我家彼得呢！”
 
@@ -668,7 +668,7 @@ Not only had she not an impulse of welcome, she shrank away from him! She gave h
 "Are you back?" she asked. She pulled her hand away in a panic. "It's a fine day," he heard her murmur.
 
 ===Chinese===
-姑娘在哪儿呢？莫非他舅妈要在门口久堵不放？他迈开大步朝她走去，催着她那慢吞吞的殷勤劲儿。她在那儿！克丽丝蒂在那儿！她看见他了。他朝她走去——
+姑娘在哪儿呢？莫非他姑姑要在门口久堵不放？他迈开大步朝她走去，催着她那慢吞吞的殷勤劲儿。她在那儿！克丽丝蒂在那儿！她看见他了。他朝她走去——
 
 她却从他跟前缩了回去！
 
@@ -686,7 +686,7 @@ It was the bitterest day of his life! He sat down weakly. Men stagger down helpl
 She put a shawl over her head, and went to the door, and closed it after her. Wully jumped to his feet, and went to bend down over his sweetheart.
 
 ===Chinese===
-这是他一生里顶苦的一天！他软软地坐了下去。人只有叫子弹穿过了身子，才会那样无可奈何地瘫倒。那可咒的舅妈这时却亲亲热热地招呼起他来。他不知道自己都答了她些什么。这总不会是真的吧——克丽丝蒂竟不愿意看见他？她拣了个屋里离他顶远的地方坐了下来，埋头勤勤恳恳地织着毛线。有时她抬起眼来望望炉火，却从不曾抬起眼来望一望，好解一解伍利的饥渴。他的热切，她的拒斥，到头来连那个迟钝的舅妈也看出来了。她明白了：伍利是昨儿夜里才到的家，今天一早，冒着那样的大雨，骑马过来看这个不愿意见他的姑娘。他这气色，当真病得不轻。啧，啧！要真有这么一门亲事，伊莎贝尔·麦克劳克林该“得意”坏了。要不是克丽丝蒂是彼得的亲表妹，莉比·基思求之不得要让这姑娘做自己的儿媳妇。她有时觉得，儿子心里也动过这个念头。她心里是同情那个当兵的。其实不过坐了几分钟，她便沉重地站起身来，说：
+这是他一生里顶苦的一天！他软软地坐了下去。人只有叫子弹穿过了身子，才会那样无可奈何地瘫倒。那可咒的姑姑这时却亲亲热热地招呼起他来。他不知道自己都答了她些什么。这总不会是真的吧——克丽丝蒂竟不愿意看见他？她拣了个屋里离他顶远的地方坐了下来，埋头勤勤恳恳地织着毛线。有时她抬起眼来望望炉火，却从不曾抬起眼来望一望，好解一解伍利的饥渴。他的热切，她的拒斥，到头来连那个迟钝的姑姑也看出来了。她明白了：伍利是昨儿夜里才到的家，今天一早，冒着那样的大雨，骑马过来看这个不愿意见他的姑娘。他这气色，当真病得不轻。啧，啧！要真有这么一门亲事，伊莎贝尔·麦克劳克林该“得意”坏了。要不是克丽丝蒂是彼得的亲表妹，莉比·基思求之不得要让这姑娘做自己的儿媳妇。她有时觉得，儿子心里也动过这个念头。她心里是同情那个当兵的。其实不过坐了几分钟，她便沉重地站起身来，说：
 
 “我看哪，那些抱窝的母鸡该离窝了吧，克丽丝蒂。”
 
@@ -756,11 +756,11 @@ Turning back, he saw, through tears, that the girl was looking after him. He wou
 
 “舅妈！伍利要走啦！你要不要见他一面？”
 
-莉比舅妈迈着沉重的步子走了进来。她劝他留下吃口饭，至少也要给他弄点热乎的。瞧，骑这一路马，他浑身都湿透了！
+莉比姑姑迈着沉重的步子走了进来。她劝他留下吃口饭，至少也要给他弄点热乎的。瞧，骑这一路马，他浑身都湿透了！
 
-“不用为我费心！”他气冲冲地说，连自己的声音都快认不出来了。“我不过骑马过来看看史蒂文森（Stevenson）家的一头牛犊。我这就上路！”他冲出屋去，留下舅妈在背后琢磨她那些心思。
+“不用为我费心！”他气冲冲地说，连自己的声音都快认不出来了。“我不过骑马过来看看史蒂文森（Stevenson）家的一头牛犊。我这就上路！”他冲出屋去，留下姑姑在背后琢磨她那些心思。
 
-回头一望，他泪眼模糊里看见那姑娘正望着他的背影。他偏不往史蒂文森家去。他就径直骑回家去，让她自己明白他是为什么来的。这时他寒得厉害，为她的回绝而惊心，也为愤怒、羞辱和悲伤所侵袭。脸上淌的是泪还是雨，他已分不清。“傻瓜！”他一个劲儿对自己说。他先前是何等的一个*傻瓜*呀！他怎么竟把那么多的事都当成了想当然？她给他的信，他统共只得到过一封短短的，一封羞怯怯的信。可他从不怀疑她常给他写信，那些信同他母亲的信一样，从没有送到他的手里。当然，她从来没有真的说过她会等他。她从没许诺过。可那个下午在他心里就是这个意思。准是别的什么人赢得了她。他们准是人人都想要她。当他躺在那所医院里，单靠回味他们相爱的光景做梦度日的时候，另一个人已经顶了他的位置，偎上她的脸庞。还是说，她母亲的惨死叫她的心冷了？这么想也是白想，这一带随便哪个没叫人亲过的寻常姑娘，还不都会给他一个体体面面的归家欢迎？就是个泛泛之交，见他还乡，也会比她高兴些。高兴！她何止是不高兴。她是怀着惊怕、惶恐，甚至是厌恶，从他跟前缩了回去。她若只是在哀悼母亲，本会到他身边来的。他若伤心绝望，也自知道该去哪里寻安慰！他以为自己赢得了她，实在是十足的傻瓜。可话又说回来，毕竟还有那个下午，他的指望总还有个凭据。难道那个下午于她竟毫无意义？难道他能相信，那样的事她已经习以为常？只要她的面容为他绽开过一丝光彩，哪怕一丝，他也就别无所求了。他本可以等着，敬重她的丧亲之痛。可那退缩，那惊怕——他该怎么解说？他这个傻瓜，还一直以为她对他的情意，多少同他对她的一样呢！她对他一无所求，只求他走开。他这趟登门的事，莉比舅妈这下全要知道，讲给全家听了。这他原也不在乎，只要她欢迎他来！可这创伤直叫他作呕难当。
+回头一望，他泪眼模糊里看见那姑娘正望着他的背影。他偏不往史蒂文森家去。他就径直骑回家去，让她自己明白他是为什么来的。这时他寒得厉害，为她的回绝而惊心，也为愤怒、羞辱和悲伤所侵袭。脸上淌的是泪还是雨，他已分不清。“傻瓜！”他一个劲儿对自己说。他先前是何等的一个*傻瓜*呀！他怎么竟把那么多的事都当成了想当然？她给他的信，他统共只得到过一封短短的，一封羞怯怯的信。可他从不怀疑她常给他写信，那些信同他母亲的信一样，从没有送到他的手里。当然，她从来没有真的说过她会等他。她从没许诺过。可那个下午在他心里就是这个意思。准是别的什么人赢得了她。他们准是人人都想要她。当他躺在那所医院里，单靠回味他们相爱的光景做梦度日的时候，另一个人已经顶了他的位置，偎上她的脸庞。还是说，她母亲的惨死叫她的心冷了？这么想也是白想，这一带随便哪个没叫人亲过的寻常姑娘，还不都会给他一个体体面面的归家欢迎？就是个泛泛之交，见他还乡，也会比她高兴些。高兴！她何止是不高兴。她是怀着惊怕、惶恐，甚至是厌恶，从他跟前缩了回去。她若只是在哀悼母亲，本会到他身边来的。他若伤心绝望，也自知道该去哪里寻安慰！他以为自己赢得了她，实在是十足的傻瓜。可话又说回来，毕竟还有那个下午，他的指望总还有个凭据。难道那个下午于她竟毫无意义？难道他能相信，那样的事她已经习以为常？只要她的面容为他绽开过一丝光彩，哪怕一丝，他也就别无所求了。他本可以等着，敬重她的丧亲之痛。可那退缩，那惊怕——他该怎么解说？他这个傻瓜，还一直以为她对他的情意，多少同他对她的一样呢！她对他一无所求，只求他走开。他这趟登门的事，莉比姑姑这下全要知道，讲给全家听了。这他原也不在乎，只要她欢迎他来！可这创伤直叫他作呕难当。
 
 ## IV / 第四章
 
@@ -810,7 +810,7 @@ The congregation sang their Psalms out of books now. No more lining-out of numbe
 
 ===Chinese===
 
-下一个礼拜天，他同兄弟们走着上教堂去；沃普西平尼康（Waupsipinnikon）的领主们——衣衫破旧却干干净净——就在那里敬拜他们列祖的上帝。那座小教堂是他们凭着战时的好光景盖起来的，坐落在吉布·麦克威（Gib McWhee）的农场上一座青翠的土冈上。走进去，那时的人看见的、如今的人看见的，都是同一间宽大朴素、方方正正的屋子，只有一处美，而那美气派极了，世上随便哪座教堂都尽可以眼红。它有八扇又高又窄的窗子，尖尖地拱起，嵌着明净的白玻璃。任凭你怎么议论这种把人的心思从布道上引到草原上去的教堂建筑风格，那八扇窗里裱着的一幅幅画，是翻涌起伏、云影浮动的迢迢绿色，明理的眼睛在里头怎样饱览也是流连不尽的。
+下一个礼拜天，他同兄弟们走着上教堂去；沃普西平尼康（Waupsipinnikon）的大老爷们——衣衫破旧却干干净净——就在那里敬拜他们列祖的上帝。那座小教堂是他们凭着战时的好光景盖起来的，坐落在吉布·麦克威（Gib McWhee）的农场上一座青翠的土冈上。走进去，那时的人看见的、如今的人看见的，都是同一间宽大朴素、方方正正的屋子，只有一处美，而那美气派极了，世上随便哪座教堂都尽可以眼红。它有八扇又高又窄的窗子，尖尖地拱起，嵌着明净的白玻璃。任凭你怎么议论这种把人的心思从布道上引到草原上去的教堂建筑风格，那八扇窗里裱着的一幅幅画，是翻涌起伏、云影浮动的迢迢绿色，明理的眼睛在里头怎样饱览也是流连不尽的。
 
 那天早晨，一户又一户人家规规矩矩地鱼贯走上擦洗得干干净净的过道，坐进漆出黄色水波纹的长椅：怀抱婴儿的母亲们，还有壮实的男人们——在那个世界里，还没有老人。伍利坐进了自家的长椅。战前，他通常专拣那些半大小子挤坐的位子，离赐福的源头越远越好。麦克劳克林家的长椅只容得下十二个人，坐满了还嫌挤。可孩子们一齐上教堂，从来也不曾超过十二个，因为小萨拉（Sarah）是在她哥哥们入伍之后才生下来的。
 
@@ -830,7 +830,7 @@ After dinner, he said he was going down to the swimming hole, where the assembly
 
 伍利却睁着眼毫无睡意，专等最后那场祷告。祷告文那么短，可是一刻也耽误不得。他一扭头——啊，克丽丝蒂正在看他！头低垂着，眼睛却睁得大大的，她*在*看他！饥渴地、温柔地、怜惜地，正是他盼望她望他的那种眼神！四目相接，她的脸腾地涨红了。她慌忙把头扭了过去。让她扭过去吧！让她祷告吧！他如今*明白*了！这就够了！出于某种缘故，她本不想让他明白。可他已经弄明白了！这就好了。他等得起。只要她肯再用那种眼神望他一眼，他等多久都成！会众已经起立，开始唱诗篇了。他要就在这时、就在此地告诉她，他多高兴，他多明白！他放开了嗓子唱起来，唱得比谁都响。艾伦从前就是这么干的，碰上礼拜叫他听得腻烦的时候。他会把末一篇诗唱得比全会众都响亮、都清楚，脸上摆出一副恳切谦卑的天使神情，长辈们瞧着他心里赞许，同辈们则千方百计憋住笑。克丽丝蒂会知道，伍利这是在给她递一个欢欢喜喜、耐着性子的回音。散场出去的时候，她连头也不朝他回一回，那又有什么要紧？女人家兴许就是这么个路数。她们不会把心里的话一股脑儿都对你说了。那也挺好。他知道她在想什么。
 
-吃过午饭，他说要下到水潭那儿去游泳——表兄弟们一礼拜接一礼拜地在那儿聚会，证明暑热到底压过了《小教理问答》。可他其实急切而又小心，一路直奔克丽丝蒂去了。他知道礼拜天她身边说不定有人，就把马留在相隔一段路的地方，打算要是看见那儿有旁人，就退回来等着。他蹑手蹑脚地凑近，什么声音也听不见，虽然他停住脚，侧耳听了听。他迟疑了一下，又挨近了些。然后他看见了她。她坐在小屋遮下的那一小片荫凉里，坐在门阶上，头埋在胳膊上。地上一小块碎布拼的地毯上，她的小妹妹睡着。克丽丝蒂没有听见他。他又小心地靠近了些，不想惊着她。他站着不动，简直不知道怎样才能算最不惹人嫌。他看见的是什么？这是什么？她在哭！他站着不动，仔细端详着她。她正哭得一抽一抽地发抖。
+吃过午饭，他说要下到水潭那儿去游泳——表兄弟们一礼拜接一礼拜地在那儿聚会，证明暑热到底压过了《小教义问答》。可他其实急切而又小心，一路直奔克丽丝蒂去了。他知道礼拜天她身边说不定有人，就把马留在相隔一段路的地方，打算要是看见那儿有旁人，就退回来等着。他蹑手蹑脚地凑近，什么声音也听不见，虽然他停住脚，侧耳听了听。他迟疑了一下，又挨近了些。然后他看见了她。她坐在小屋遮下的那一小片荫凉里，坐在门阶上，头埋在胳膊上。地上一小块碎布拼的地毯上，她的小妹妹睡着。克丽丝蒂没有听见他。他又小心地靠近了些，不想惊着她。他站着不动，简直不知道怎样才能算最不惹人嫌。他看见的是什么？这是什么？她在哭！他站着不动，仔细端详着她。她正哭得一抽一抽地发抖。
 
 ## V / 第五章
 
@@ -844,7 +844,7 @@ How preposterous! How outrageous! If she didn’t want him as a lover, she might
 
 他一时冲动，真想跑过去把她搂进怀里，可他如今明白，他必须小心。看来，对女人家是急躁不得的，至少对那一个是急躁不得的。那样的事他试过一回，得了教训了。他悄悄闪到谷仓后面，站在那儿琢磨该怎么办。过了几秒钟，他小心地探头张望。她还坐在那儿，哭得一抽一抽的。他徒劳地猜想着缘故。兴许是叔叔在抱怨，说把她和孩子们撂在这儿，自己一个人担这份担子。兴许她真的缺什么用度，兴许缺吃的。兴许别的姑娘们正谈着出门去念书，她伤心欲绝，是因为她母亲为她受教养盘算的那番打算实现不了了。兴许她刚看见了一条蛇。他记得母亲说过，珍妮·麦克奈尔不得已打死一条蛇之后，总要坐下来哭一场。他知道，有些女人就爱来这一套——他母亲和姐妹们不会，可有些会。他又探头望她，浑身不自在。她那抽泣的样子，看着叫人难受。他觉得自己像个奸细。他忍住没有过去，因为有什么在警告他：方才她尚且不肯容他，这会儿满脸泪水扭歪了脸，就更不肯了。可他怀着灼热的渴念，回想那祷告似的眼神。
 他站着犹豫。过了一会儿他又望。她正抬起头来擦鼻子，看见了他。她低低叫了一声，跳起身跑进小屋，砰地关上身后的门。倒好像他是个强盗！接着她更加羞辱人地、也更加惊恐地又出来了，抱起熟睡的小娃娃，把她抱到安全的地方去。她犯不着这样紧闭门户来防他吧？伍利忿忿地想。随后他想起她在教堂里的那张脸。他要坐下来等一等。他要等多德回家，看能从这小子嘴里探出什么来。可他再朝房子一望，她就在那儿，坐在门里面，手里握着她父亲那杆旧枪！
-荒唐！岂有此理！她就算不肯要他做情人，至少也该记得他是伍利·麦克劳克林，一个正派、无害的人！竟拿着枪等他！莫非这姑娘失心疯了？她母亲自遭那场打击，一直没有缓过来。莫非母亲的死把克丽丝蒂的心智也震乱了！他不肯往这上头想！那是背弃。可总得有人——他母亲，他们的姨妈——总得有人硬闯到她跟前，把她从这个孤零零的地方带走。谁知道一个姑娘拿着枪会干出什么来！有一点他知道：他不会走，不会把她一个人撂在这儿，疯疯癫癫地拿着枪，哭着。
+荒唐！岂有此理！她就算不肯要他做情人，至少也该记得他是伍利·麦克劳克林，一个正派、无害的人！竟拿着枪等他！莫非这姑娘失心疯了？她母亲自遭那场打击，一直没有缓过来。莫非母亲的死把克丽丝蒂的心智也震乱了！他不肯往这上头想！那是背弃。可总得有人——他母亲，他们的姑姑——总得有人硬闯到她跟前，把她从这个孤零零的地方带走。谁知道一个姑娘拿着枪会干出什么来！有一点他知道：他不会走，不会把她一个人撂在这儿，疯疯癫癫地拿着枪，哭着。
 
 ===Original===
 
@@ -926,7 +926,7 @@ But in the morning he felt so certain that she loved him, in spite of everything
 
 ===Chinese===
 
-他怀着满心的疑惧走了。他该把这里的情形告诉母亲。那姑娘端着枪坐在那儿，好像认不出他来——这成什么话！要不，也许还是去找他的姨妈莉比·基思的好。她应当知道。他不愿意去找任何人。这是他自己的事。他没法向任何人暗示，说这姑娘——呃，脑子不十分清楚。他必须十分小心。
+他怀着满心的疑惧走了。他该把这里的情形告诉母亲。那姑娘端着枪坐在那儿，好像认不出他来——这成什么话！要不，也许还是去找他的姑姑莉比·基思的好。她应当知道。他不愿意去找任何人。这是他自己的事。他没法向任何人暗示，说这姑娘——呃，脑子不十分清楚。他必须十分小心。
 接着她那张爱着他的脸浮现在他眼前。说到底，这不过是他和她两个人的事。她必定有什么缘故，不得不等。可她爱他！他一心想着这个，不去想那莫名其妙的一再拒斥。他拿定主意，明早骑马去基思家，转弯抹角地打听打听，克丽丝蒂到底有什么难处。
 可是到了早上，他满心笃定她无论如何是爱他的，便向父亲宣布，他要到自己那八十英亩地去割沼泽草，好苫他的新谷仓——去基思家，他已改定晚上去，不那么招眼。整个夏天，这还是他头一回提起自己那份产业。父亲高兴，母亲却反对。夏天顶热的早上，他又压根儿没帮上晒草的忙，干吗偏挑这时候开工？照他眼下这身子骨，中暑是容易的。可伍利，看来到底觉得自己跟从前一样结实了。他游手好闲得太久了。他自己的地上总得干出点活来。
 
@@ -939,7 +939,7 @@ The two of them made themselves a shade in the grass, and talked away intimately
 ===Chinese===
 
 于是他下到自己那片洼地里，拼命干起来；如今他心头轻快，热也退净了，使得出的气力决不可小觑。到他热得、汗透得不得不坐下歇口气的时候，他看见一个人骑马朝他来了。而子孙数代的命运，正悬在那一场相遇上。
-他看清来的是谁，笑了。彼得·基思（Peter Keith）是克丽丝蒂的也是他的表兄弟，莉比姨妈和约翰·基思叔叔唯一在世的儿子，在伍利七十一个表兄弟姊妹中间，他是个子最矮的大人，身高不过五英尺七英寸。他又是他们中间顶没出息的一个。晒草等着收尾，麦子白花花沉甸甸正待开镰，彼得倒自然要在半上午悠悠闲闲骑马去取邮件。他今年不干活的托词，是一只脚残了。他说他一枪失手打进了自己的脚。彼得·基思就是这么一种人：他讲这故事的时候，听的人脸上便现出精明深思的神气，捉摸他究竟是不是真懒到了家，肯把自己的脚打伤，好躲开活计。在一个人只靠苦干才能活命的世界上，懒惰没有存身之地。懒惰就像临敌的慢性怯懦，是一路货色。诚然，彼得的母亲说他身子弱。许多人说，正是莉比·基思那副围着他转的样子——连他咳那么两声平平常常的嗽也要凑上去听——那股没完没了把他当娃娃娇惯的劲头，把彼得惯坏了。伍利一向比某些表兄弟宽容他，因为他怎么也无法想象，一个男子汉会装出身体孱弱这样可耻的事来。他的道理是，彼得若是不想种地，何必强求。他要是想上西部去，改行干点别的，就让他去。他*说不定*在什么地方还能有点用处。可他那溺爱成性的母亲，听也不肯听这样狠心的话。
+他看清来的是谁，笑了。彼得·基思（Peter Keith）是克丽丝蒂的也是他的表兄弟，莉比姑姑和约翰·基思叔叔唯一在世的儿子，在伍利七十一个表兄弟姊妹中间，他是个子最矮的大人，身高不过五英尺七英寸。他又是他们中间顶没出息的一个。晒草等着收尾，麦子白花花沉甸甸正待开镰，彼得倒自然要在半上午悠悠闲闲骑马去取邮件。他今年不干活的托词，是一只脚残了。他说他一枪失手打进了自己的脚。彼得·基思就是这么一种人：他讲这故事的时候，听的人脸上便现出精明深思的神气，捉摸他究竟是不是真懒到了家，肯把自己的脚打伤，好躲开活计。在一个人只靠苦干才能活命的世界上，懒惰没有存身之地。懒惰就像临敌的慢性怯懦，是一路货色。诚然，彼得的母亲说他身子弱。许多人说，正是莉比·基思那副围着他转的样子——连他咳那么两声平平常常的嗽也要凑上去听——那股没完没了把他当娃娃娇惯的劲头，把彼得惯坏了。伍利一向比某些表兄弟宽容他，因为他怎么也无法想象，一个男子汉会装出身体孱弱这样可耻的事来。他的道理是，彼得若是不想种地，何必强求。他要是想上西部去，改行干点别的，就让他去。他*说不定*在什么地方还能有点用处。可他那溺爱成性的母亲，听也不肯听这样狠心的话。
 两个人在草里凑出一片荫凉，亲亲热热地聊起来。伍利比平日和气，因为打一眼看见彼得，他就拿定了主意要从他嘴里探出点什么。彼得向来满肚子街坊新闻。塔姆·麦克威（Tam McWhee）又添买了十英亩林地，斯普劳尔家动工开垦他们远处那四十英亩生地了，等等，等等。伍利鼓足了勇气，想找个随便的话头，把心里惦着的事引出来。谈论克丽丝蒂，他顶不愿意找的人就是彼得。可偏偏又数他最可能知道点有价值的事。他磨蹭着，问话已经到了舌尖，一直磨蹭到连懒散的彼得都觉得该上马赶路了，起身要走。他的脚其实伤得不重，可那一瘸一拐他不肯舍弃。对伍利来说，此时不说，更待何时，便竭力装出一副漠不关心的样子说：
 
 ===Original===
@@ -1086,7 +1086,7 @@ The McLaughlin house shone ready for the guests the next evening. The light that
 
 ===Chinese===
 
-第二天傍晚，麦克劳克林家已经收拾得灯火通明，单等客人上门。暮色里透出来的那点光亮，来自凡能从邻居家借来的新煤油灯——有多少盏，点多少盏。屋里，床都挪了出去，好腾出跳舞的地方；只是伊莎贝尔·麦克劳克林（Isobel McLaughlin）叹息着想，顶好也不过是个拉小提琴拉得平平常常的提琴手，断不会再有一个一举一动都合着舞曲节拍的人——像她的艾伦那样。屋里，蚊子在灯光和灯油的气味里嗡嗡打转；屋外，谁要是转身离开那几堆烟熏火，就要挨蚊子咬——房子和谷仓之间的这几堆烟是小伙子们堆起来的，他们小心地守着，不让它们烧出明火。天一擦黑，一辆辆坐满道贺之人的马车赶到了；每来一家，卧房里椅子上那摞拼布被子就高出一截，前院里的结婚礼物也越发闹腾起来，挣脱了绊索，撒腿就跑，被聚在一处的半大小子们喊叫着追来追去。有的客人送来鸭子，有的送来带着雏鸡的母鸡。有的送来哭哭咧咧的鹅，有的送来惊慌失措、直着嗓门抗议的小猪。乡绅（Squire）送来一头小母牛犊。基思家——可怜的心慌意乱的莉比姑妈（Aunt Libby）和约翰·基思姑父（Uncle John Keith）——送来两把沉甸甸的椅子，是他去年冬天用胡桃木打的。
+第二天傍晚，麦克劳克林家已经收拾得灯火通明，单等客人上门。暮色里透出来的那点光亮，来自凡能从邻居家借来的新煤油灯——有多少盏，点多少盏。屋里，床都挪了出去，好腾出跳舞的地方；只是伊莎贝尔·麦克劳克林（Isobel McLaughlin）叹息着想，顶好也不过是个拉小提琴拉得平平常常的提琴手，断不会再有一个一举一动都合着舞曲节拍的人——像她的艾伦那样。屋里，蚊子在灯光和灯油的气味里嗡嗡打转；屋外，谁要是转身离开那几堆烟熏火，就要挨蚊子咬——房子和谷仓之间的这几堆烟是小伙子们堆起来的，他们小心地守着，不让它们烧出明火。天一擦黑，一辆辆坐满道贺之人的马车赶到了；每来一家，卧房里椅子上那摞拼布被子就高出一截，前院里的结婚礼物也越发闹腾起来，挣脱了绊索，撒腿就跑，被聚在一处的半大小子们喊叫着追来追去。有的客人送来鸭子，有的送来带着雏鸡的母鸡。有的送来哭哭咧咧的鹅，有的送来惊慌失措、直着嗓门抗议的小猪。乡绅（Squire）送来一头小母牛犊。基思家——可怜的心慌意乱的莉比姑姑（Aunt Libby）和约翰·基思叔叔（Uncle John Keith）——送来两把沉甸甸的椅子，是他去年冬天用胡桃木打的。
 
 ===Original===
 
@@ -1162,7 +1162,7 @@ Chirstie’s hand stirred nervously within his, and he held it more firmly.
 
 ===Chinese===
 
-有一回，他们两个凑巧得着片刻独处，莉比姑妈又凑了过来。
+有一回，他们两个凑巧得着片刻独处，莉比姑姑又凑了过来。
 
 “再给我说说彼得说了什么来着，伍利！”她央求道。
 
@@ -1192,7 +1192,7 @@ Finally the wedding was over. Time, however it drags, must eventually pass. They
 
 “他字条上也就写了这么一句！”她伤心欲绝地叹了口气。“他竟不肯听你的话，伍利，真是怪事！”
 
-伍利咬紧了牙关。“那一回他可是听足了我的话！”他心里狠狠地想。那些严丝合缝、互相咬合的谎话，他已经对姑妈说了六遍了，每一遍，他都觉出它们在把他妻子压碎。他巴望姑妈走开去，让他们清静清静。说到底，她家那个该死的彼得，还没尝着他该受的报应呢！
+伍利咬紧了牙关。“那一回他可是听足了我的话！”他心里狠狠地想。那些严丝合缝、互相咬合的谎话，他已经对姑姑说了六遍了，每一遍，他都觉出它们在把他妻子压碎。他巴望姑姑走开去，让他们清静清静。说到底，她家那个该死的彼得，还没尝着他该受的报应呢！
 
 婚事总算完了。时间这东西，不管拖得多磨蹭，到头来总得过完。他脱下约翰那身好衣裳，换上一件干净的条纹粗布衬衫和粗斜纹布裤子，两人一道赶车走了，把多德（Dod）留在麦克劳克林家。他们已经享了二十四个钟头那种深不见底的奢侈福气——无人搅扰的两情缱绻。小妹妹已经睡着了。又到睡觉的时候了。
 
@@ -1564,7 +1564,7 @@ Some Americans might have smiled to know that this immigrant family never for a 
 
 ===Chinese===
 
-若是知道这个移民人家从来没有一刻把美国人大众当作自己的对等，也从不把自己当作庸常之辈，有些美国人也许会发笑。他们是太不列颠了，断乎不肯。直到不久以前，他们从来不曾想到，别人居然也有法子变得同苏格兰人对等。直到打仗——家里哪个小麦克劳克林露出不可容忍的堕落苗头，他父亲就把烟斗从那张俭省的嘴里拿下来，说一句：“别学得像个北方佬！”这一声申斥真正有枯萎草木的威力，什么罪过也活不过它。如今，北方佬里的头号北方佬哈维·斯托（Harvey Stowe），经过行军，经过坐牢，同伍利处得亲兄弟一般，这顿斥责自然是再听不见了。可是，伊莎贝尔·麦克劳克林呻吟着说，她和她丈夫总不至于让孩子们觉得自家是庸常之辈吧。那种为卑贱生活张目的民主，她不恨透了么？它的谬误，她不是忠忠实实地指给孩子们看过么？她记得头一回领他们全体去扬基人定居点看独立日（Fourth of July）庆典，当天那位演说家赤着脚，喷着烟草沫子，一头红发，吹嘘夸口了整整一个钟头，末了扯着嗓子喊出他的高潮，说什么在这片自由的土地上，我们人人都是国王和王后。“好一个老国王啊，那家伙！”她一次又一次地笑着，把她那窝孩子领着看他的糊涂。那样的人压根儿不知道国王是什么！他多半连一位绅士都没见过呢！
+若是知道这个移民人家从来没有一刻把美国人大众当作自己的对等，也从不把自己当作庸常之辈，有些美国人也许会发笑。他们是太不列颠了，断乎不肯。直到不久以前，他们从来不曾想到，别人居然也有法子变得同苏格兰人对等。直到打仗——家里哪个小麦克劳克林露出不可容忍的堕落苗头，他父亲就把烟斗从那张俭省的嘴里拿下来，说一句：“别学得像个北方佬！”这一声申斥真正有枯萎草木的威力，什么罪过也活不过它。如今，北方佬里的头号北方佬哈维·斯托（Harvey Stowe），经过行军，经过坐牢，同伍利处得亲兄弟一般，这顿斥责自然是再听不见了。可是，伊莎贝尔·麦克劳克林呻吟着说，她和她丈夫总不至于让孩子们觉得自家是庸常之辈吧。那种为卑贱生活张目的民主，她不恨透了么？它的谬误，她不是忠忠实实地指给孩子们看过么？她记得头一回领他们全体去北方佬定居点看独立日（Fourth of July）庆典，当天那位演说家赤着脚，喷着烟草沫子，一头红发，吹嘘夸口了整整一个钟头，末了扯着嗓子喊出他的高潮，说什么在这片自由的土地上，我们人人都是国王和王后。“好一个老国王啊，那家伙！”她一次又一次地笑着，把她那窝孩子领着看他的糊涂。那样的人压根儿不知道国王是什么！他多半连一位绅士都没见过呢！
 
 ===Original===
 
@@ -1718,7 +1718,7 @@ Then the elder McLaughlin came in and the greetings were all gone over again, wi
 
 “得了，伊莎贝尔！你今晚不能把克丽丝蒂带走！”听伊莎贝尔这样说话，人家几乎要当克丽丝蒂才是麦克劳克林家的闺女呢！这位摆布世情的老手，把涌到嘴边的回嘴硬生生咽了下去，只装无辜，细说伍利天天从这儿往自己家跑有多么不便，路那么远。麦克奈尔懂这个道理，可不管怎样，今晚他们一步也不挪。伍利朝他媳妇偷偷挤了挤眼。他母亲究竟怎样把事情摆布成这样，他不大清楚；可听着岳父开口求他留下作伴——他原以为要跟这人费多大周折呢！——心里着实受用。伊莎贝尔末后有风度地让了步。他们可以在亚历克斯这儿过一夜，可不许多待。她两个大闺女都在外头念书，她想克丽丝蒂想得那个苦哇！
 
-随后老麦克劳克林也进了门，见面的礼数又全走过一遍；不同的是，约翰·麦克劳克林领会上妻子的眼色，没有他儿子那样快，对麦克奈尔流露出的那点儿冷淡，刚刚够叫他明白，伊莎贝尔说的族里人对他的看法，并不夸张。那可敬的麦克劳克林一家动身走了，拿出来的旧日热乎气竟这样少；这以后，亚历克斯自然越发急于讨好伍利；而伍利猜得到克丽丝蒂怕她父亲冲她发作，便十足端起了架子，一个颇叫人望而生畏的女婿。
+随后老麦克劳克林也进了门，见面的礼数又全走过一遍；不同的是，约翰·麦克劳克林领会妻子的眼色，没有他儿子那样快，对麦克奈尔流露出的那点儿冷淡，刚刚够叫他明白，伊莎贝尔说的族里人对他的看法，并不夸张。那可敬的麦克劳克林一家动身走了，拿出来的旧日热乎气竟这样少；这以后，亚历克斯自然越发急于讨好伍利；而伍利猜得到克丽丝蒂怕她父亲冲她发作，便十足端起了架子，一个颇叫人望而生畏的女婿。
 
 ===Original===
 
@@ -1736,11 +1736,11 @@ He answered;
 
 ===Chinese===
 
-那天夜里，两个年轻人单独待在厨房里，克丽丝蒂说。白天的紧张折腾，加上头一回在人跟前尝到羞臊的滋味，她累极了；
+那天夜里，两个年轻人单独待在厨房里，克丽丝蒂累极了——白天的紧张折腾，加上头一回在人跟前尝到羞臊的滋味——她说：
 
 “明儿早上你不在跟前，她该说什么呀，伍利？”
 
-他答道；
+他答道：
 
 “她说什么碍你什么事？再说了，瞧她那个样儿，也不像敢说什么的。你只管把头抬得高高的，她就不敢！”
 
@@ -1764,7 +1764,7 @@ So they planned, little knowing how useless it was to fear the wee body. In the 
 
 ===Chinese===
 
-他们这样商量着，哪晓得怕那位小妇人，怕得多么白搭。隔壁屋里，她正对她丈夫说；
+他们这样商量着，哪晓得怕那位小妇人，怕得多么白搭。隔壁屋里，她正对她丈夫说：
 
 “你从来没跟我讲过，你住的是个猪圈！”
 
@@ -1818,7 +1818,7 @@ Thereupon Libby Keith had gone to Chicago. And now she was futilely home again. 
 
 ===Chinese===
 
-离她临盆只剩几天了。一天下午，她坐着打毛线；在那座男孩们无所不拆的房子里，就连一双怀着身孕的手也不许闲着。她方才正同婆母说起莉比姑妈，她们随时都指望着她来。左邻右舍全在谈论莉比·基思（Libby Keith）。她又出门找彼得去了——这一回是在芝加哥，凭的线索那么细弱、那么糊涂，连最歹毒的舌头也只得叹着气才摇得动。她丈夫为了叫她安心，替她去找儿子，找到艾奥瓦城（Iowa City），在那里遇见一个人，那人说，有一天在芝加哥，他在一家车马行里见过一个小伙子，后来想想，兴许就是彼得。他当时没有认出那孩子来，不过同他相识不深罢了。车马行究竟在哪儿，他也记不确了。他只是打一扇气味冲鼻的门前过，有人正从那门里往外扬冒着热气的粪。
+离她临盆只剩几天了。一天下午，她坐着打毛线；在那座男孩们无所不拆的房子里，就连一双怀着身孕的手也不许闲着。她方才正同婆母说起莉比姑姑，她们随时都指望着她来。左邻右舍全在谈论莉比·基思（Libby Keith）。她又出门找彼得去了——这一回是在芝加哥，凭的线索那么细弱、那么糊涂，连最歹毒的舌头也只得叹着气才摇得动。她丈夫为了叫她安心，替她去找儿子，找到艾奥瓦城（Iowa City），在那里遇见一个人，那人说，有一天在芝加哥，他在一家车马行里见过一个小伙子，后来想想，兴许就是彼得。他当时没有认出那孩子来，不过同他相识不深罢了。车马行究竟在哪儿，他也记不确了。他只是打一扇气味冲鼻的门前过，有人正从那门里往外扬冒着热气的粪。
 
 于是莉比·基思就去了芝加哥。如今她又回到了家里，白走一遭。于是她要来找伊莎贝尔·麦克劳克林，把心里那份安顿不下来倒一倒。连冬天的天气也拴不住她待在家里。她挨家挨户地走，向那些同样给不出准信的人讨安慰。儿子没有信来，这就向她证明，他准是病倒在什么地方，动笔不得了。邻居们几乎不敢向她点破，彼得兴许是——呃，多少有点儿马虎。小伙子们有时是那样的，写信不上心。可她怎么也不肯相信她的孩子是那路人。那不像他。他只要能动笔，就会给她写信，这个她知道，因为他从来都是那么个好小子——好到这样地步，碍于体面，大家似乎也不能不同意她。不论谁进城去，都背着她交代下的一套打听差事。到处都得问一问：有没有人听说一个害病的小伙子，正在想法子回家去。
 
@@ -1832,7 +1832,7 @@ She had had three children there in Scotland when her brother John’s letters f
 
 邻居们心里盘算：可不是个安生的女人。不是个体面女人。为了儿子，她是不惮把整个世界搅翻的。他们中间有人回想起，伍利的死讯传到伊莎贝尔·麦克劳克林那儿时她的样子。他们带着安慰话登门，她抬手一挡就回绝了，轻手轻脚照旧做她的活计，那张脸，他们谁也没能忘掉。可莉比·基思呢，把他们省给她的一点儿安慰的面包屑，感激不尽地收下，还求再添一些。她放低身段，求他们将信将疑地帮衬一把。她的骄傲一点儿不剩了。除了对那个不成器的彼得的焦心，她什么都不剩了。
 
-她兄弟约翰从新大陆寄来的信，开始在亲人们心里搅动的时候，她在苏格兰已经有了三个孩子。她卧在床上读那些信。约翰动身的时候，她已经两个月没离过床了。医生说，她往后也再离不了床了。她的二哥乡绅麦克劳克林（Squire McLaughlin）临去美洲之前来向她道诀别的话时，她还躺在那儿受着罪。随后她的姐妹们一个接一个来同她作别，还有她的表亲，她的朋友。她说她不久也要上那边去同他们团聚，人家心好，也就觉得说说“但愿如此”没什么妨碍。整整两年，她躺在床上挣扎，疼得喊叫，订着她那些荒唐透顶的计划。邻居们想拿嘲笑把她的心思从那样的狂念上引开。他们厌恶地朝她起哄。没有房子——也没有医生——连张床都没有，她怎么去得了那样的新地方！她的兄弟们来信，严词不许她存这种念头。可是，难道别人家的孩子该到新世界的乌托邦田亩上去当主人，她的孩子，只因为她嫁得寒碜了些，就该在旧世界里做牛做马——去给哪个半饥半饱的匠人当学徒？她丈夫拼死抵挡。他不是种田人。拓荒的苦楚，他一点儿也提不起兴致。可他不提兴致也是白搭。她起了床，带上丈夫和三个孩子，壮壮实实地一路投到艾奥瓦她兄弟家来；兄弟接待她时那份敬畏，若是他早知道她要到九十二岁上相当老成的年纪才咽气，还会更重几分。
+她兄弟约翰从新大陆寄来的信，开始在亲人们心里搅动的时候，她在苏格兰已经有了三个孩子。她卧在床上读那些信。约翰动身的时候，她已经两个月没离过床了。医生说，她往后也再离不了床了。她的二哥乡绅麦克劳克林（Squire McLaughlin）临去美洲之前来向她道诀别的话时，她还躺在那儿受着罪。随后她的姐妹们一个接一个来同她作别，还有她的表亲，她的朋友。她说她不久也要上那边去同他们团聚，人家心好，也就觉得说说“但愿如此”没什么妨碍。整整两年，她躺在床上挣扎，疼得喊叫，订着她那些荒唐透顶的计划。邻居们想拿嘲笑把她的心思从那样的狂念上引开。他们厌恶地朝她起哄。没有房子——也没有医生——连张床都没有，她怎么去得了那样的新地方！她的兄弟们来信，严词不许她存这种念头。可是，难道别人家的孩子该到新世界的乌托邦田亩上去当主人，她的孩子，只因为她嫁得寒碜了些，就该在旧世界里做牛做马——去给哪个半饥半饱的匠人当学徒？她丈夫拼死抵挡。他不是种田人。拓荒的苦楚，他一点儿也提不起兴致。可他不提兴致也是白搭。她起了床，带上丈夫和三个孩子，壮壮实实地一路投到艾奥瓦她兄弟家来；兄弟接待她时那份敬畏，若是他早知道她要活到九十二岁的高龄才咽气，还会更重几分。
 
 ===Original===
 
@@ -1932,7 +1932,7 @@ They sat silent. Chirstie bestirred herself guiltily to offer her bit of hope. S
 
 “这话是真的，莉比。这个我懂得透。知道艾伦死了的时候，我也是这样。那一来就有——安生。不用再怕了。”
 
-她们默默坐着。克丽丝蒂问心有亏似的振作起来，献出她那一点儿指望。彼得出走这件事，她总觉得多少怪她自己，任凭伍利怎样把这想法嗤之以鼻。伍利没有叫他不许给他那傻乎乎的母亲写信，对不对？彼得不是从来都哼哼唧唧闹着要去西部吗？有没有克丽丝蒂，他反正都是要走的。伍利告诉她，出了什么事她都自然而然往自己身上揽。她也承认，有些心境底下，她当真觉得，她眼前看见的苦楚多半是她招来的。这会儿她说起邮政的靠不住。姨妈难道不知道，打仗那些年寄给伍利的信，他收到的不过寥寥几封？克丽丝蒂的意见是，彼得写过家信的，说不定写了好几封，全寄丢了。说不定他信里还写了活儿的地方多么好，挣着多少工钱。她们把这层可能从四面八方掂量了一遍。
+她们默默坐着。克丽丝蒂问心有亏似的振作起来，献出她那一点儿指望。彼得出走这件事，她总觉得多少怪她自己，任凭伍利怎样把这想法嗤之以鼻。伍利没有叫他不许给他那傻乎乎的母亲写信，对不对？彼得不是从来都哼哼唧唧闹着要去西部吗？有没有克丽丝蒂，他反正都是要走的。伍利告诉她，出了什么事她都自然而然往自己身上揽。她也承认，有些心境底下，她当真觉得，她眼前看见的苦楚多半是她招来的。这会儿她说起邮政的靠不住。舅妈难道不知道，打仗那些年寄给伍利的信，他收到的不过寥寥几封？克丽丝蒂的意见是，彼得写过家信的，说不定写了好几封，全寄丢了。说不定他信里还写了活儿的地方多么好，挣着多少工钱。她们把这层可能从四面八方掂量了一遍。
 
 ===Original===
 
@@ -1976,7 +1976,7 @@ Isobel was putting cobs into the fire when at last Chirstie lifted her red face 
 
 ===Chinese===
 
-她开始安慰她。那个可怜的疯癫身子说的话，克丽丝蒂可不能往心里去！说真的，莉比姑妈几乎不知道自己在说什么。克丽丝蒂哪儿会死，不怕的。她好得很！跟哪个女人比也不差。可是克丽丝蒂哭个不住。她抽抽噎噎哭了老半天。
+她开始安慰她。那个可怜的疯癫身子说的话，克丽丝蒂可不能往心里去！说真的，莉比姑姑几乎不知道自己在说什么。克丽丝蒂哪儿会死，不怕的。她好得很！跟哪个女人比也不差。可是克丽丝蒂哭个不住。她抽抽噎噎哭了老半天。
 
 伊莎贝尔正往火里添玉米芯，克丽丝蒂才终于从胳膊上抬起通红的脸，直起身子，想说话。
 
@@ -2134,7 +2134,7 @@ Then, as Wully started hastily for the house, she drew close to her husband. He 
 
 一个钟头以后，约翰·麦克劳克林（John McLaughlin）拉着一车木柴赶进院子，伍利同他在一起。伊莎贝尔往头上甩了条披巾，穿过冬日的暮色迎出去。
 
-“莉比姑妈来过了，伍利，跟克丽丝蒂讲弗洛拉的事，讲得她大哭了一场。你不用吓着。她躺在床上呢，可她没有什么不好。”
+“莉比姑姑来过了，伍利，跟克丽丝蒂讲弗洛拉的事，讲得她大哭了一场。你不用吓着。她躺在床上呢，可她没有什么不好。”
 
 伍利急急地朝屋子走去，这时她挨近她丈夫。他已经开始卸马。她说，
 
@@ -2192,7 +2192,7 @@ He peered at her through the blue half-darkness that rose from the snow.
 
 “不是他的！感谢上帝！那是谁的呢？”
 
-“是彼得·基思（Peter Keith）的。还能是谁的呢？她大半个冬天都住在莉比家里呀！再说彼得恰恰是在他们成亲那一天跑的！莉比就是那么懵懂，还把那天使似的看待他呢！”
+“是彼得·基思（Peter Keith）的。还能是谁的呢？她大半个冬天都住在莉比家里呀！再说彼得恰恰是在他们成亲那一天跑的！莉比就是那么懵懂，还把他当天使似的看待呢！”
 
 “这是她告诉你的？”
 
@@ -2276,7 +2276,7 @@ He said anxiously;
 
 ===Chinese===
 
-“你不用担心。不过是莉比姑妈搅得她哭了一场。她身上没有什么不好。”
+“你不用担心。不过是莉比姑姑搅得她哭了一场。她身上没有什么不好。”
 
 他急急地问，
 
@@ -2310,7 +2310,7 @@ Barbara started from her chair. That moment her face showed she had forgotten th
 
 不大一会儿，屋里的寂静让一声小小的抽泣打破了。她抬起头来。克丽丝蒂的小妹妹正站在窗边，刚从窗口转过身去。她方才一直想望一望克丽丝蒂的影儿。她觉得给撇下了。大颗大颗的泪珠正顺着她的脸慢慢往下淌。她那模样，活像个没人疼、衣衫褴褛、心都碎了的小流浪儿。
 
-芭芭拉从椅子上一下子站起来。那一刻她脸上的神色表明，四外的荒凉她已经忘得一干二净。她跑过去，把孩子搂进怀里，又坐下，让孩子坐在膝头。小珍妮（Jeannie）发觉自己得了疼爱，放声大哭起来。新妈妈吻她，抚爱她，哄她安静下来。她给她讲小故事，唱小曲儿，一面若有所思地细看她身上那几件寒碜的小衣裳。两人坐着彼此安慰，暮色渐渐罩下来。这时芭芭拉才向孩子讨帮手。珍妮得指给她看，做晚饭要用的东西都收在哪儿。她们还要一块儿做几块小糕饼呢。珍妮顿时觉得自己了不得，快活起来。
+芭芭拉从椅子上一下子站起来。那一刻她脸上的神色表明，四外的荒凉她已经忘得一干二净。她跑过去，把孩子搂进怀里，又坐下，让孩子坐在膝头。小珍妮（Jeannie）发觉自己得了疼爱，放声大哭起来。新妈妈吻她，抚爱她，哄她安静下来。她给她讲小故事，唱小曲儿，一面若有所思地细看她身上那几件寒碜的小衣裳。两人坐着彼此安慰，暮色渐渐罩下来。这时芭芭拉才向孩子讨帮手。小珍妮得指给她看，做晚饭要用的东西都收在哪儿。她们还要一块儿做几块小糕饼呢。小珍妮顿时觉得自己了不得，快活起来。
 
 ===Original===
 
@@ -2332,7 +2332,7 @@ She said apologetically;
 
 “这么些糕饼，我可不喜欢！”他板起脸说。对这些女人，就得一开始就立下规矩——他心里像是在这样想。他显然忘了，他的新娘正是从糕饼之乡来的；虽说往后，人家也不会容他常常忘记这一点。
 
-她道歉似的说；
+她道歉似的说：
 
 “怕是不顶好。家里葡萄干没寻着。等置办上了葡萄干，你就爱吃了。”
 
@@ -2374,7 +2374,7 @@ From the day that Wully took Chirstie home, until the first week of January, Bar
 
 她的活计一早就做完了，趁男人们还在炉边化雪饮牲口的当儿——就是说，凡她高兴做的活，统做完了。为了降服那些又长又黑的时辰，她一针一针赶做那件娃娃袍。全都做好了——唉，对一个有无限光阴要消磨的人，还是快得可惜——她心满意足地端详它。上头的每一针都出自她的手工。袍子一码半长，裙摆一圈缀着七簇细裥，一簇七道，有几行之间是手绣的花，有几行之间是织补的网纱。它有荷叶边，有碎褶，有烟褶绣，有羽毛绣，有抽纱花缝，还开着气眼，滚着边，打着裥。配它的一顶小小的织补网纱软帽，也当得起它。完工足足用了好几个星期。每当摇曳的烛光里细密的针线扎得她眼睛发乏，她就改去烤糕饼，换一换手：白糖省着用，省得一副高贵的节俭气派，只用红糖；鸡蛋有几只没冻的用几只，鲜黄油、稠奶油，葡萄干、小葡萄干，也都是有多少用多少。
 
-从伍利把克丽丝蒂娶回家那天起，直到一月的头一个星期，芭芭拉·麦克奈尔这座监牢里统共只来过一位客人，就是她夫家的姻亲姐妹莉比·基思（Libby Keith）。她只得靠多德作伴——对这样一座糕饼从不断绝的泉源，哪个孩子也小气不了这份陪伴。这孩子对严寒那副斯巴达式的蔑视，多少回叫她眼泪都快下来了。一天早晨，他正往冻伤的耳朵上抹油，她心疼得叫出声来，他却满不在乎地说，这算不了什么。去年他妈妈死的那一回，那才该看看呢。如今她听这故事，该能体味得多么切肤。她毫不犹豫地问；
+从伍利把克丽丝蒂娶回家那天起，直到一月的头一个星期，芭芭拉·麦克奈尔这座监牢里统共只来过一位客人，就是她夫家的姻亲姐妹莉比·基思（Libby Keith）。她只得靠多德作伴——对这样一座糕饼从不断绝的泉源，哪个孩子也小气不了这份陪伴。这孩子对严寒那副斯巴达式的蔑视，多少回叫她眼泪都快下来了。一天早晨，他正往冻伤的耳朵上抹油，她心疼得叫出声来，他却满不在乎地说，这算不了什么。去年他妈妈死的那一回，那才该看看呢。如今她听这故事，该能体味得多么切肤。她毫不犹豫地问：
 
 ===Original===
 
@@ -2506,7 +2506,7 @@ So February passed, tantalized by new houses, and March got away, maddened by li
 
 ===Chinese===
 
-他这一吼，又顶了什么用！她好像根本没听见他抗议似的。“我没法住在猪圈里，”她解释道，第一千遍地说，新房子新房子，说个不停，不慌不忙，也不歇气，白天说，夜里说，他提起什么，她都能就着什么说到新房子，直说得他起疑：自己这个敬畏上帝的长老会教徒，心里怎么窝着这样的杀机。他到底下不去手打一个女人——一个小小的女人——不管她多么该受责罚。这个他几乎做不来。可他有时候不免琢磨，除了这个，还有没有旁的解脱的法子。他苦苦地想念克丽丝蒂母亲的那种沉默。他记起一桩又一桩男人打老婆的故事，对他们生出一种切肤的同情。男人干出这样绝望的事来，想必总有充分的缘由——他常常这样寻思。他一筹莫展。他陷于绝望。只要依了她的请求，他自己就能安生自在——这层道理他从来想不到。他正盘算着几块他打算买下的地呢。
+他这一吼，又顶了什么用！她好像根本没听见他抗议似的。“我没法在猪圈里过日子，”她解释道，第一千遍地说，新房子新房子，说个不停，不慌不忙，也不歇气，白天说，夜里说，他提起什么，她都能就着什么说到新房子，直说得他起疑：自己这个敬畏上帝的长老会教徒，心里怎么窝着这样的杀机。他到底下不去手打一个女人——一个小小的女人——不管她多么该受责罚。这个他几乎做不来。可他有时候不免琢磨，除了这个，还有没有旁的解脱的法子。他苦苦地想念克丽丝蒂母亲的那种沉默。他记起一桩又一桩男人打老婆的故事，对他们生出一种切肤的同情。男人干出这样绝望的事来，想必总有充分的缘由——他常常这样寻思。他一筹莫展。他陷于绝望。只要依了她的请求，他自己就能安生自在——这层道理他从来想不到。他正盘算着几块他打算买下的地呢。
 
 而且那女人好像没法相信他当真要买更多的地。他一提起，她只朝窗外望，望着窗外的冬天，然后满腹疑团地转过脸来看他，像是要探明白，怎么会有人还想多要这样的地方。
 
@@ -2524,7 +2524,7 @@ She was so happy that she almost regretted that Wully came for her so soon. Mrs.
 
 克丽丝蒂是揣着忐忑来的，多少疑心自己不受欢迎。可进屋头一个钟头她就看出，她的继母孤单到了那份上，就是顶不名誉、顶邪恶的女人上门，也会受到欢迎。她有时疑心自己是在做梦。经过那许多事之后，竟能坐在父亲家里受着敬重，让这个无害的陌生女人娇宠着、伺候着、宝贝着——她做出叫人吃惊的好菜来给她受用，又正给她缝她这辈子见过的最漂亮的裙子——这多么奇怪啊。
 
-她快活到那份上，伍利这么快来接她，她倒几乎有些舍不得了。麦克奈尔太太拿定主意，她非得把新裙子穿上试给伍利看不可。起初她不许他朝她们那边看，他便背对着她们坐在炉火边，让他的小姨子坐在膝上。别针别了又拔，疏缝缝了又拆，警告了一声又一声，惊呼了一阵又一阵，这才准他转过身来看。克丽丝蒂正站在那扇窗前，站在阳光里——他头一回看见她的地方。此刻他朝她转过身去，不由得轻轻欢喜得倒抽一口气——这比他说得出的任何话都更叫她得意。他从前从没见她穿过这样柔软华贵的衣裳。不得已，她从前只能穿灰的或棕的印花布衣裳。如今那灼灼的绯红料子，衬得她的脖颈更白，头发更黑，双颊的颜色更柔和，他真心诚意地喊道；
+她快活到那份上，伍利这么快来接她，她倒几乎有些舍不得了。麦克奈尔太太拿定主意，她非得把新裙子穿上试给伍利看不可。起初她不许他朝她们那边看，他便背对着她们坐在炉火边，让他的小姨子坐在膝上。别针别了又拔，疏缝缝了又拆，警告了一声又一声，惊呼了一阵又一阵，这才准他转过身来看。克丽丝蒂正站在那扇窗前，站在阳光里——他头一回看见她的地方。此刻他朝她转过身去，不由得轻轻欢喜得倒抽一口气——这比他说得出的任何话都更叫她得意。他从前从没见她穿过这样柔软华贵的衣裳。不得已，她从前只能穿灰的或棕的印花布衣裳。如今那灼灼的绯红料子，衬得她的脖颈更白，头发更黑，双颊的颜色更柔和，他真心诚意地喊道：
 
 “哎呀，克丽丝蒂！你这*王后*！转个身！”
 
@@ -2558,7 +2558,7 @@ That evening Alex McNair gave vent to a great, wicked, bloodcurdling oath, most 
 
 到末了，这一对兴致高高的年轻人走了，把她一个人留在那里。她是个满心疑惑的女人。这样一个男人，配着那样一桩丑闻！叫人没法明白。一个欢欢喜喜给妻子盖新房子的男人，四周围还要扎一道小栅栏！
 
-那天晚上，亚历克斯·麦克奈尔爆出一句大大的、恶毒的、叫人毛骨悚然的咒骂，出人意外，不成体统——无缘无故——跟什么都不沾边。他那位无辜的妻子，不过说了一句她没法住在猪圈里罢了。
+那天晚上，亚历克斯·麦克奈尔爆出一句大大的、恶毒的、叫人毛骨悚然的咒骂，出人意外，不成体统——无缘无故——跟什么都不沾边。他那位无辜的妻子，不过说了一句她没法在猪圈里过日子罢了。
 
 ## XI / 第十一章
 
@@ -2640,7 +2640,7 @@ So the terrible days passed away. His wife became altogether his. And wee Johnni
 
 娃娃落地，伍利喜得不知怎么才好，倒不是像有些人猜想的那个缘故，只因克丽丝蒂平平安安熬过了她那一关。压在心上的那副为她悬着的重担一卸，他变得那样快活，那样轻松，看上去十足就是个欢欢喜喜的年轻父亲。眼看着她的产期无可逃避地一天天逼近，那滋味对他真是熬人。那些日子如今回想起来，像一场噩梦。他盘算好了，等他把她的娃娃认作自己的孩子，要跟妻子说什么话。他要兴冲冲走进去，快快活活朝她喊：“我的儿子呢，克丽丝蒂？”这孩子就是他的了。他是这么盘算的。可事情全不是那样。母亲打发他去请大夫之前，他听见她那一声抑不住的呻吟，搅得他一整夜在外头咒骂。咒骂那个男人——他的名字伍利连回想都嫌；咒骂一切随随便便就把这样的时辰强加给任何一个女人的男人——更不必说强加给克丽丝蒂这样可疼的女人。他想杀了这样的男人，把他们捶成齑粉。可是话说回来，不管轻率不轻率，他对她的这份爱，到头来除了把她带进这样的时辰，还能把她带到哪里去！那是个地狱般的夜晚。后来他进去看她，没有兴冲冲，而是全然另一副样子。他见她躺在那儿，眼窝深陷，筋疲力尽，力气全叫抽干了，那份圆润也褪尽了，整个人仿佛精简到只剩最本色的女儿之躯。跟着，眼泪烧着他的眼睛，他忽然什么也看不见了。他在她身边跪下来，把脸凑近她的脸，眼睛朦朦胧胧，以致她尖声叫起来：“别！小心！”他弄疼了她！可她的手在寻他的手。她把娃娃抱给他看——他清清楚楚记得，她从没为自己的可怜讨过他一句怜惜。可这会儿她的眼睛在祷告：“我的娃娃！爱我的娃娃吧，伍利！”她躺在那儿，连他熟惯的那双手都显得单薄，头发倦倦地贴在枕上；这光景里，她就是要他去爱一只小狗崽，他难道不会俯下身去亲它！后来他看她带着孩子，心里暗暗称奇。他是个农夫，连自家的雌畜也要看它们护犊的本能有多可靠来评定；他对自己说，他总不至于想要一个缺少母性的妻子。没多久他就明白，他疼这孩子并非做戏；凡是妻子的妆饰，他无一不爱。
 
-可怕的日月就这样过去了。他的妻子整个儿成了他的。小约翰尼睡得香甜，长得壮实，两只小手攥成拳头抵在红扑扑的小脸旁，睡的是那口先后伺候过麦克劳克林家五个小的的摇篮。他睁开那双好看的蓝眼睛，看见的只有一片崇拜俯向自己；感到的只有欣喜而虔敬的手把自己捧起来。他的祖母——就是那位“屋里没个娃娃就受不了”的祖母——偶尔会开恩，让她的一个孩子抱他一小会儿，算是一份殊荣；那孩子得规规矩矩坐在指定的一把椅子上。倘若约翰尼是这一家的耻辱，他起码是个逗人喜爱、喂得饱饱的耻辱；倘若他是桩丢脸的事，他准是桩有趣却挨饿的丢脸事。
+可怕的日月就这样过去了。他的妻子整个儿成了他的。小约翰尼睡得香甜，长得壮实，两只小手攥成拳头抵在红扑扑的小脸旁，睡的是那口先后伺候过麦克劳克林家五个小的的摇篮。他睁开那双好看的蓝眼睛，看见的只有一片崇拜俯向自己；感到的只有欣喜而虔敬的手把自己捧起来。他的祖母——就是那位“屋里没个娃娃就受不了”的祖母——偶尔会开恩，让她的一个孩子抱他一小会儿，算是一份殊荣；那孩子得规规矩矩坐在指定的一把椅子上。倘若约翰尼是这一家的耻辱，他起码是个逗人喜爱、喂得饱饱的耻辱；倘若他是桩丢脸的事，他准是桩有趣又好胃口的丢脸事。
 
 ===Original===
 
@@ -2672,7 +2672,7 @@ The girl was so sensitive, Isobel started to say—But Barbara called after her 
 
 “哎呀！”克丽丝蒂怯怯地喊了一声，眼睛向婆婆求助。“我们的娃娃——”她刚要说不给他施洗，却不得不扭过头去。她朝自己屋里走去，要把衣裳脱下来。
 
-“这姑娘脸皮太嫩——”伊莎贝尔才要开口——芭芭拉却喊她回来，满口迸出最浓重的格拉斯哥（Glasgow）腔。她们可别当她不明白！她早就一清二楚。那个天真的小伙子自己不知不觉告诉她的。（她要是知道后来的事，兴许会添上一句：那时候的他比如今还要天真些。）她还当真认为，克丽丝蒂大有理由羞愧，不过羞愧的不是她那可疼的小约翰尼，而是她自己那异教徒似的忘恩负义。克丽丝蒂听见这话，从擦脸的毛巾上抬起脸来，麦克奈尔太太当场就逼问：她莫非要上帝一年到头坐着翻历书，专拣她方便的日子不成？她拿准，换了她在克丽丝蒂的位置，上帝赐给她一个儿子，她才不会赌气呢，管它是哪个月份。什么时候有一个，总比一个没有强，是不是？她逼问道，那份痛惜自己无儿的激切，叫克丽丝蒂哑口无言。她从没想过有人会这样口气说话。她望望婆婆，婆婆倒像有点儿觉得有趣。一想到自己竟敢取笑上帝安排的时辰，她那样柔嫩的良心，单这一点就够她清醒过来了。那位给她所有好衣裳的人一路数落下去，直到她答应，至少在洗礼过后的那个礼拜天把新衣裳穿出去。
+“这姑娘脸皮太嫩——”伊莎贝尔才要开口——芭芭拉却喊她回来，满口迸出最浓重的格拉斯哥（Glasgow）腔。她们可别当她不明白！她早就一清二楚。那个天真的小伙子自己不知不觉告诉她的。（她要是知道后来的事，兴许会添上一句：那时候的他比如今还要天真些。）她还当真认为，克丽丝蒂大有理由羞愧，不过羞愧的不是她那漂亮的小约翰尼，而是她自己那异教徒似的忘恩负义。克丽丝蒂听见这话，从擦脸的毛巾上抬起脸来，麦克奈尔太太当场就逼问：她莫非要上帝一年到头坐着翻历书，专拣她方便的日子不成？她拿准，换了她在克丽丝蒂的位置，上帝赐给她一个儿子，她才不会赌气呢，管它是哪个月份。什么时候有一个，总比一个没有强，是不是？她逼问道，那份痛惜自己无儿的激切，叫克丽丝蒂哑口无言。她从没想过有人会这样口气说话。她望望婆婆，婆婆倒像有点儿觉得有趣。一想到自己竟敢取笑上帝安排的时辰，她那样柔嫩的良心，单这一点就够她清醒过来了。那位给她所有好衣裳的人一路数落下去，直到她答应，至少在洗礼过后的那个礼拜天把新衣裳穿出去。
 
 ===Original===
 
@@ -2782,7 +2782,7 @@ McNair didn’t like that. She might have told them where she was going. She oug
 
 可那挂马确实不在了。谷仓空得跟屋子一个样。多德在壁炉里生了火，把水壶坐上。随后，父亲也发现了一桩儿子早些时候已经发现过的事。碗柜里空空如也。一口吃的都没有。连一星蛋糕渣都没有。
 
-这可不是麦克奈尔乐意的。她要去哪儿，总该说一声。她也该赶回来做晚饭。他见不得家里冷冷清清。他去拿他的烟盒。那东西至少对一个饿汉子是随时现成的。他打开来，里头躺着一张陌生的白纸。是他老婆的字条。好一张字条！“我没法在猪圈里过日子，”上面写着，“我回苏格兰去了。珍妮（Jeannie）在克丽丝蒂那儿。芭芭拉·弗格森（Ferguson）。”
+这可不是麦克奈尔乐意的。她要去哪儿，总该说一声。她也该赶回来做晚饭。他见不得家里冷冷清清。他去拿他的烟盒。那东西至少对一个饿汉子是随时现成的。他打开来，里头躺着一张陌生的白纸。是他老婆的字条。好一张字条！“我没法在猪圈里过日子，”上面写着，“我回苏格兰去了。小珍妮（Jeannie）在克丽丝蒂那儿。芭芭拉·弗格森（Ferguson）。”
 
 ===Original===
 
@@ -2834,7 +2834,7 @@ He found her the next afternoon, in the hall of one of those long, shanty-like h
 
 只有一样事情可做。他要早早起身，天不亮就走，去追她，赶在什么人醒来瞧见他路过之前出了这一带。她赶着他那几匹好马在镇上，兴许连走完这一程要给马饮水都不懂呢！她要是想过他会掏一个子儿给她做回去的盘缠，那她可是大错特错了。他定要叫她看个明白，这儿究竟谁是一家之主。
 
-第二天下午他找到了她，在镇上那几座细长的、棚屋似的旅馆中一座的大堂里，正撞见她在跟一个男人讲价钱，要打几口新箱子，好顶替她那么大手大脚扔下的那几口。两人在她那间客房里面对面站定：他，高挑，瘦削，黑眼睛，衣衫褴褛；她，小巧，秀气，红头发，浑身穿戴。她那副平静劲儿照例先缴了他的械。他开了口；
+第二天下午他找到了她，在镇上那几座细长的、棚屋似的旅馆中一座的大堂里，正撞见她在跟一个男人讲价钱，要打几口新箱子，好顶替她那么大手大脚扔下的那几口。两人在她那间客房里面对面站定：他，高挑，瘦削，黑眼睛，衣衫褴褛；她，小巧，秀气，红头发，浑身穿戴。她那副平静劲儿照例先缴了他的械。他开了口：
 
 “你不能回苏格兰去！你疯了吗？”
 
@@ -2852,7 +2852,7 @@ That woman had come thinking she might not stay! He, Alex McNair, had been, as i
 
 ===Chinese===
 
-于是两人就辩开了。他搬出体统，道德，节俭，诚实，志气，宗族，格拉斯哥日渐暗淡的名声。每听完一条道理，她只简简单单回一句，像个天生愚笨的人；
+于是两人就辩开了。他搬出体统，道德，节俭，诚实，志气，宗族，格拉斯哥日渐暗淡的名声。每听完一条道理，她只简简单单回一句，像个天生愚笨的人：
 
 “我没法在猪圈里过日子。”
 
@@ -2916,7 +2916,7 @@ What could a man do in the face of that? Where in the name of the shorter catech
 
 ===Chinese===
 
-第二天黄昏，两人一道赶车进了伍利（Wully）家的院子，拉着一辆形状古怪的大车，那副怪样子，就是顶沉稳的哲学家见了也免不了纳闷：车上又载着那条长长的、坑坑洼洼的东西，用毯子盖得严严实实、掖得整整齐齐——这样一副载，从来没有哪个男人拉过，分明也正是她前一天带走的那件东西。麦克奈尔显而易见情绪恶劣。出来迎接他们进屋的夫妻俩，哪里知道，他离家越近，越发害怕到时候要怎么解释他老婆的出走。可他还不知道那只小雀儿（lintie）的心机有多深呢！她难为情吗？她才不！她立刻就报起新闻来，还是那副吞吞吐吐、曲意讨好的腔调。他们要盖新房子了！木料马上就运。她欢喜得了不得，没能等亚历克斯，先自进城张罗去了。一切都定妥了。房子就照伍利家的盖。只是稍大一点。带一道白篱笆。还有一座小白鸡舍。连油漆都买好了。还有，趁着得空的工夫，她给小娃娃相中了这双小鞋。不行，他们不进屋坐了。就请伍利把小约翰尼（Johnnie）竖着抱起来，她好比一比尺寸合不合适。那双鞋就从那只恼人的手筒里掏了出来。正合脚。好了，麦克奈尔家这就带上他们的小珍妮，接着赶路了。她一心想叫他们听听她的好消息。她希望珍妮没有怎么麻烦克丽丝蒂。还有，小约翰尼不是一天长得比一天俊吗！
+第二天黄昏，两人一道赶车进了伍利（Wully）家的院子，拉着一辆形状古怪的大车，那副怪样子，就是顶沉稳的哲学家见了也免不了纳闷：车上又载着那条长长的、坑坑洼洼的东西，用毯子盖得严严实实、掖得整整齐齐——这样一副载，从来没有哪个男人拉过，分明也正是她前一天带走的那件东西。麦克奈尔显而易见情绪恶劣。出来迎接他们进屋的夫妻俩，哪里知道，他离家越近，越发害怕到时候要怎么解释他老婆的出走。可他还不知道那只小雀儿（lintie）的心机有多深呢！她难为情吗？她才不！她立刻就报起新闻来，还是那副吞吞吐吐、曲意讨好的腔调。他们要盖新房子了！木料马上就运。她欢喜得了不得，没能等亚历克斯，先自进城张罗去了。一切都定妥了。房子就照伍利家的盖。只是稍大一点。带一道白篱笆。还有一座小白鸡舍。连油漆都买好了。还有，趁着得空的工夫，她给小娃娃相中了这双小鞋。不行，他们不进屋坐了。就请伍利把小约翰尼（Johnnie）竖着抱起来，她好比一比尺寸合不合适。那双鞋就从那只恼人的手筒里掏了出来。正合脚。好了，麦克奈尔家这就带上他们的小珍妮，接着赶路了。她一心想叫他们听听她的好消息。她希望小珍妮没有怎么麻烦克丽丝蒂。还有，小约翰尼不是一天长得比一天俊吗！
 
 面对着这个，一个大男人还能怎样？那女人凭《小教义问答》（the shorter catechism）起誓，到底是打哪儿、又是什么时候弄来那双鞋的——她那天为房子糟蹋了那么多钱之后？麦克奈尔干脆认了输。就像示巴女王（Queen of Sheba）站在所罗门跟前，他一点脾气也没有了。只是打这以后，他对女人的惧怕，积攒下叫人很不自在的一大份。
 
@@ -2940,7 +2940,7 @@ It came over her with such delight that it never occurred to her to hesitate. Sh
 
 ===Chinese===
 
-她那座房子正在邻里间惹起又眼红又佩服的议论和哧哧的笑声，芭芭拉·麦克奈尔对此一概不知，一个月后，她又同丈夫进了城。那时溪边林子里的蓝铃花已经谢了，野蔷薇正待开放，草原上蜘蛛百合开得一片蓝。她一路坐车前去，装扮得像那些百合——更不必说像那一年一位达特茅斯（Dartsmouth）的植物学家记下他在那里找到的二十八种颜色的野生福禄考。她终于望见了那座曾叫伊莎贝尔·麦克劳克林（Isobel McLaughlin）大动投机心思的镇子，她对它却不曾动过半点心思。一座开着十一家地产行、十九家旅馆，居民里隔一个就是一个土地投机商的镇子，在她眼里没有一点了不得。她离开大街，没赏它一个念头，转向头一条住人的街——一条烂泥巷子，配不上‘街’这个称呼。越往里走，她越想家：那条巷子那样光秃，那样赤裸，一间棚屋挨着一间没人经管的棚屋——她放眼望去，没有园圃，没有花，没有树，哪怕正当一年里枝叶最茂、花开最闹的时节。她走了一巷又一巷。后来，在远远一条巷子的尽头——哦，在那里她看见一座小小的、没上漆、爬满藤蔓的棚屋，有颜色，有香气：鸢尾开着花，一畦畦的香石竹，三色堇，一丛黄玫瑰，一丛红的，开花正闹的葡萄藤，一架忍冬，含苞的芍药！
+她那座房子正在邻里间惹起又眼红又佩服的议论和哧哧的笑声，芭芭拉·麦克奈尔对此一概不知，一个月后，她又同丈夫进了城。那时溪边林子里的蓝铃花已经谢了，野蔷薇正待开放，草原上蜘蛛百合开得一片蓝。她一路坐车前去，装扮得像那些百合——更不必说像那一年一位达特茅斯（Dartsmouth）的植物学家记下他在那里找到的二十八种颜色的野生福禄考。她终于望见了那座曾叫伊莎贝尔·麦克劳克林（Isobel McLaughlin）大动投机心思的镇子，她对它却不曾动过半点心思。一座开着十一家地产行、十九家旅馆，居民里隔一个就是一个土地投机商的镇子，在她眼里没有一点了不得。她离开大街，没赏它一个念头，转向头一条住人的街——一条烂泥巷子，配不上“街”这个称呼。越往里走，她越想家：那条巷子那样光秃，那样赤裸，一间棚屋挨着一间没人经管的棚屋——她放眼望去，没有园圃，没有花，没有树，哪怕正当一年里枝叶最茂、花开最闹的时节。她走了一巷又一巷。后来，在远远一条巷子的尽头——哦，在那里她看见一座小小的、没上漆、爬满藤蔓的棚屋，有颜色，有香气：鸢尾开着花，一畦畦的香石竹，三色堇，一丛黄玫瑰，一丛红的，开花正闹的葡萄藤，一架忍冬，含苞的芍药！
 
 一阵大欢喜向她涌来，她压根儿没想到要踌躇。她推开院门，顺着香石竹夹道的小径绕到房子跟前。荫凉里，一个女人正俯在洗衣盆上，好大一个胖身量，不束胸衣，从热气腾腾的活计里抬起一张红脸。
 
@@ -2960,7 +2960,7 @@ The woman wiped her well-soaked hands on a limp apron, and replied in perfect Pe
 
 “我来看您的花来了！”
 
-那女人在一条软塌塌的围裙上擦了擦湿透的手，用一口地道的宾夕法尼亚德语（Pennsylvania Dutch）答道；
+那女人在一条软塌塌的围裙上擦了擦湿透的手，用一口地道的宾夕法尼亚德语（Pennsylvania Dutch）答道：
 
 “我不懂你的话。”可她咧开一张出奇大的嘴笑了。
 
@@ -2982,9 +2982,9 @@ She was standing by a yellow rosebush when she asked that, first, and its owner,
 
 ===Chinese===
 
-她们来到一座方方正正的大房子前，房子起在高高的地基上，院里栽着树——可不是些细枝条，门前一条小径，两边宽宽的花境开着花，芭芭拉恨不得停下细看一番。可她的向导一摇一摆，执意走上前去敲门。开门的是一位太太，五十上下，灰印花布衣裳，领口端端正正用一枚椭圆胸针别住。她面容愁苦，头发灰白，德国妇人同她絮叨的时候，她转过脸，朝芭芭拉庄重而和善地笑了笑，请她们进屋。可这样的早晨，德国人不肯坐在屋里。那位太太戴上宽檐帽和手套，出来到了花境边。她用她的‘外语’——其实不过是新英格兰英语（New England English）——谈起她心爱的花草，一朵一朵指给人看。她的三色堇从来比不过那德国女人的。可是瞧她芍药上的花苞！数一数都叫人等不及了。麦克奈尔太太跟在她身边转，舌尖上顶着一个大问题，就是：在这个地方，这些东西上哪儿弄去？
+她们来到一座方方正正的大房子前，房子起在高高的地基上，院里栽着树——可不是些细枝条，门前一条小径，两边宽宽的花境开着花，芭芭拉恨不得停下细看一番。可她的向导一摇一摆，执意走上前去敲门。开门的是一位太太，五十上下，灰印花布衣裳，领口端端正正用一枚椭圆胸针别住。她面容愁苦，头发灰白，德国妇人同她絮叨的时候，她转过脸，朝芭芭拉庄重而和善地笑了笑，请她们进屋。可这样的早晨，德国人不肯坐在屋里。那位太太戴上宽檐帽和手套，出来到了花境边。她用她的“外语”——其实不过是新英格兰英语（New England English）——谈起她心爱的花草，一朵一朵指给人看。她的三色堇从来比不过那德国女人的。可是瞧她芍药上的花苞！数一数都叫人等不及了。麦克奈尔太太跟在她身边转，舌尖上顶着一个大问题，就是：在这个地方，这些东西上哪儿弄去？
 
-她头一回问这话的时候，正站在一丛黄玫瑰旁边，花的主人俯下身去，说；
+她头一回问这话的时候，正站在一丛黄玫瑰旁边，花的主人俯下身去，说：
 
 “这儿正好有一棵新栽的好苗。这棵你可以拿去。你有地方栽它吗？你住在哪儿？”
 
@@ -3022,7 +3022,7 @@ That rose, the lady explained, she had brought with her from Davenport, in a lit
 
 那位太太又叹了一口气，去拿她的铁锹。她又问了一遍，芭芭拉有没有地方栽那棵玫瑰。那话的意思仿佛她不会把这棵花疼爱到死，芭芭拉觉得受了冒犯。这儿上哪儿买得着这些花？她又问了一遍。
 
-那棵玫瑰，那位太太解释道，是她从达文波特（Davenport）带来的，装在一个小匣子里，同葡萄插条和那棵芍药作伴，那时候通镇上的铁路还早着呢，她是坐在帆布篷大车里把它们抱在膝上运来的。她刚结婚不久，顺俄亥俄河（Ohio）而下、溯密西西比河（Mississippi）而上，把它带到了达文波特。花是一位妇人送给她的，那时她正离开俄亥俄往西部去。那棵芍药，是她母亲许多年前从俄亥俄东部带到俄亥俄西部的；母亲去世的时候，女儿把芍药挑去，作自己名下分得的那份家产。她母亲又是从外祖母手里得来的；外祖母当年做新娘从纽约西部来到俄亥俄，一路把它紧紧搂在扑扑跳动的心口上，躲着大水——她丈夫牵着马蹚水驮她过的那些没有桥的河——它比那些不得不丢在无路荒林里的家什，受着更坚决的呵护。再往前，是她的曾祖父在纽约州把它往西带，装在鞍囊里，那时华盛顿就任总统不久，他正从纽约城回来。她想，再往前，兴许是荷兰人把它从荷兰带到了长岛。郁金香也是带了的，可在俄亥俄让猪给吃掉了。她有时纳闷，芍药的命，是不是就该让孤单的妇人们一路抱到大平洋边去。至少，她分一枝给麦克奈尔太太，它离目的地就又往西近了一程；至于那目的地，就拿她自己来说，是盼着它早日到达的，好叫妇人们也有个安息的日子。请麦克奈尔太太记着，秋天篱笆扎好了来分一段根。没有篱笆，想护住花是白搭。她母亲在俄亥俄的时候，曾叫人用带刺的枝条在小花园四围扎起一种高高的栅栏，人得走近，从顶上探头张望，才看得到里头的花。可那些年猪饿得很。猪毁掉那座园子、芍药又如何被抢救出来，她听母亲讲过；事隔二十年讲起来，母亲眼里还含着泪。那是她一生的隐痛之一。
+那棵玫瑰，那位太太解释道，是她从达文波特（Davenport）带来的，装在一个小匣子里，同葡萄插条和那棵芍药作伴，那时候通镇上的铁路还早着呢，她是坐在帆布篷大车里把它们抱在膝上运来的。她刚结婚不久，顺俄亥俄河（Ohio）而下、溯密西西比河（Mississippi）而上，把它带到了达文波特。花是一位妇人送给她的，那时她正离开俄亥俄往西部去。那棵芍药，是她母亲许多年前从俄亥俄东部带到俄亥俄西部的；母亲去世的时候，女儿把芍药挑去，作自己名下分得的那份家产。她母亲又是从外祖母手里得来的；外祖母当年做新娘从纽约西部来到俄亥俄，一路把它紧紧搂在扑扑跳动的心口上，躲着大水——她丈夫牵着马蹚水驮她过的那些没有桥的河——它比那些不得不丢在无路荒林里的家什，受着更坚决的呵护。再往前，是她的曾祖父在纽约州把它往西带，装在鞍囊里，那时华盛顿就任总统不久，他正从纽约城回来。她想，再往前，兴许是荷兰人把它从荷兰带到了长岛。郁金香也是带了的，可在俄亥俄让猪给吃掉了。她有时纳闷，芍药的命，是不是就该让孤单的妇人们一路抱到太平洋边去。至少，她分一枝给麦克奈尔太太，它离目的地就又往西近了一程；至于那目的地，就拿她自己来说，是盼着它早日到达的，好叫妇人们也有个安息的日子。请麦克奈尔太太记着，秋天篱笆扎好了来分一段根。没有篱笆，想护住花是白搭。她母亲在俄亥俄的时候，曾叫人用带刺的枝条在小花园四围扎起一种高高的栅栏，人得走近，从顶上探头张望，才看得到里头的花。可那些年猪饿得很。猪毁掉那座园子、芍药又如何被抢救出来，她听母亲讲过；事隔二十年讲起来，母亲眼里还含着泪。那是她一生的隐痛之一。
 
 ===Original===
 
@@ -3030,7 +3030,7 @@ When Mrs. McNair went home that day, she had with her the roots of all transpla
 
 ===Chinese===
 
-麦克奈尔太太那天回家的时候，带走了各样能移栽的花木的根：丁香，白的紫的；玫瑰，粉的红的黄的；石竹，还有小蜀葵；葡萄插条，还有雪球花。她还带着一摞从那位太太书房里借来的旧《园艺顾问》（Horticultural Advisers），满纸是栽防风林的门道，边疆园艺师们的信里说，他们叫牵牛花爬满自家的小松树，蜀葵长得像十二英尺高的花墙。那位太太再三留她吃了饭，德国女人又叫她许下愿，往后进城一定回她那儿喝咖啡。一路上道上车辙纵横、泥沼处处，没有弹簧的大车还没到家，她的骨头早颠疼了。可她的花草没受一下颠簸，因为她一直小心地把它们抱在膝上。那是她来到美利坚合众国以后头一天开口唱歌。这就是她的‘美国化’。不过，她的歌声她丈夫压根儿没有留意。他正为玻璃窗的价钱痛心疾首呢。
+麦克奈尔太太那天回家的时候，带走了各样能移栽的花木的根：丁香，白的紫的；玫瑰，粉的红的黄的；石竹，还有小蜀葵；葡萄插条，还有雪球花。她还带着一摞从那位太太书房里借来的旧《园艺顾问》（Horticultural Advisers），满纸是栽防风林的门道，边疆园艺师们的信里说，他们叫牵牛花爬满自家的小松树，蜀葵长得像十二英尺高的花墙。那位太太再三留她吃了饭，德国女人又叫她许下愿，往后进城一定回她那儿喝咖啡。一路上道上车辙纵横、泥沼处处，没有弹簧的大车还没到家，她的骨头早颠疼了。可她的花草没受一下颠簸，因为她一直小心地把它们抱在膝上。那是她来到美利坚合众国以后头一天开口唱歌。这就是她的“美国化”。不过，她的歌声她丈夫压根儿没有留意。他正为玻璃窗的价钱痛心疾首呢。
 
 ## XIII / 第十三章
 
@@ -3146,7 +3146,7 @@ The child was by this time the joyous little husky heart of the family. John had
 
 第二年，约翰（John）放了三个月的假回来，又给伍利（Wully）帮工。那年夏天他们种了好几英亩草皮玉米（sod corn），麦子长得能让吝啬鬼都笑出声来。兄弟俩，加上能雇到的随便哪个顺路帮忙的街坊，一天接一天地干，直干到两腿打晃。天光还分得清下一垄玉米就歇手，那是耍滑；腰还能直起来、不带一阵扯痛就回去吃晚饭，那是偷懒。可约翰再累，也不忘挑一种跟四下里听见的差得越远越好的说法。自打去过芝加哥，他对自己族人的话音越来越瞧不上，伍利见了回回觉得好笑。他们那算说的什么话？他一边在草棵里狠狠抡着锄头，一边轻蔑地追问。那不再是苏格兰话。不是英国话。自然更不是美国话。只是一种——他试了一整个夏天，想找出一个字眼来把它说贴切。有一回他管它叫“口不能言的直筒子们的哼哧”（the gruntings of the inarticulate forthright）。依他说，只有麦克奈尔太太一个人，说什么都还纯净地道。说来也怪，约翰似乎挺喜欢那个女人。伍利估摸，他肯听她说话，是叫她的发音迷住了；可在伍利家里，谁要露出一点苏格兰腔的苗头，他就受不了。伍利和克丽丝蒂（Chirstie）的吐字，他时时刻刻督着，语法措辞一样不放过。不许他们当着约翰说“她不肯能帮点儿”（She won’t can some）或“我从前能”（I used to could）这样的话。换一个不像伍利这样有福气的人，怕要恼弟弟来纠正自己。伍利却领情感激，觉得自己这样得来的，给被迫错过的学业当替代，并不算寒碜。见了母亲，他还要兴致勃勃把约翰的新说法学给她听。“可不是！”有一回她嚷道。“‘口不能言的直筒……’——什么来着，伍利？我的老天爷！亏你记住了这个！”“是啊，”伍利喊道，“可不是约翰记住的，妈。是他现编的！”克丽丝蒂有时本要让约翰那副派头惹恼的，好在她的宝贝儿子跟叔叔亲热得没治。小约翰尼（Johnnie）晚上不在门槛上跟约翰每日胡闹一场，死也不肯睡。就算约翰待她像待个无关紧要的小妹妹，她也得喜欢她娃娃的玩伴。
 
-到这时候，这孩子已是全家那颗欢欢喜喜、小嗓子沙沙的心肝。约翰起初留意他，不过是尽本分，因为他是伍利的娃；可不多久，就为他自己那股逗人的可爱劲儿真心疼起他来。将近两年前有个晚上，他走进他跟妹妹做饭吃的小屋，见她直挺挺躺在床上哭。她递给他一封信说明原委，他读了。信是母亲写的，写着那个眼看要来的、见不得人的娃娃。约翰没有忘掉自己当时那阵惊愕，也没有忘掉他那不屑的高人一等的心上挨的那记利伤，只是如今这两样他都很少先想起了。那桩糗事他竟懂得这样透，这有悖他心里的是非分寸；有时他还不得不认下：天下人的情欲，从来不曾比他被迫思量的这一桩更肆无忌惮、更难管束。这份底细，助长了他心里才冒头的愤世嫉俗。若换个人，不是伍利——哪怕艾伦——他倒还能想得通些。他读完那封信，站着看了半天。随后一言不发走出去，在暮色的街上转来转去。兄妹之间，这事从此再没提过一个字。后来他回了家，见到伍利——当那份兄弟的、老实的、坦坦荡荡的亲热朝他朴朴实实照过来的时候——他就想不起那桩事了。伍利这个人一在眼前，就把它否认了，抹掉了。如此而已。小约翰尼也就自证其身了。
+到这时候，这孩子已是全家那颗欢欢喜喜、结实壮实的心肝。约翰起初留意他，不过是尽本分，因为他是伍利的娃；可不多久，就为他自己那股逗人的可爱劲儿真心疼起他来。将近两年前有个晚上，他走进他跟姐姐做饭吃的小屋，见她直挺挺躺在床上哭。她递给他一封信说明原委，他读了。信是母亲写的，写着那个眼看要来的、见不得人的娃娃。约翰没有忘掉自己当时那阵惊愕，也没有忘掉他那不屑的高人一等的心上挨的那记利伤，只是如今这两样他都很少再想起了。那桩糗事他竟懂得这样透，这有悖他心里的是非分寸；有时他还不得不认下：天下人的情欲，从来不曾比他被迫思量的这一桩更肆无忌惮、更难管束。这份底细，助长了他心里才冒头的愤世嫉俗。若换个人，不是伍利——哪怕艾伦——他倒还能想得通些。他读完那封信，站着看了半天。随后一言不发走出去，在暮色的街上转来转去。姐弟之间，这事从此再没提过一个字。后来他回了家，见到伍利——当那份兄弟的、老实的、坦坦荡荡的亲热朝他朴朴实实照过来的时候——他就想不起那桩事了。伍利这个人一在眼前，就把它否认了，抹掉了。如此而已。小约翰尼也就自证其身了。
 
 ===Original===
 
@@ -3160,7 +3160,7 @@ June came and went. The corn began hiding the black soil at its roots entirely f
 
 约翰自然巴望侄儿说一口不受糟蹋的英国话，游戏中间，总耐心哄他说“约翰叔叔”。可这小的欢欢喜喜一次次躲懒溜号，几个钟头下来，离那指望的音儿还是差着老远，只肯叫“迪豆（Diddle）！”他有一套娇憨闪忽的把戏来搪塞教导：一低头，卷发耷拉下来，若有所思地把小脑袋歪到一边，小嘴唇一抿，那模样倒像能说出满肚子话来。可是远远望见叔叔朝房子走来，他就欢天喜地喊出那声荒唐的“迪豆”，等着人家夸他发音漂亮。奶奶把他抱进怀里，求他叫“奶奶”。他也叫，叫得他自己心满意足。只是他把这个词叫成“噗（Pooh）！”这份荒唐他也咬定不改。“妈妈”他会说，还有“爸爸”“小鸡”“迪豆”“噗”，统统加起来就这些。怎么哄，也哄不出更多的来了。听见别家女人夸自家孩子开口多早、吐字多清楚，克丽丝蒂有时就窝火。她巴望约翰尼能在说话上给人亮眼。有一阵她几乎疑心这娃是不是“憨”。婆婆便拿她自家的约翰来宽慰她：他到三岁还几乎不说一个字，她真急得不行了，忽然间他就插进了全家人的谈话，字儿句子学得飞快。
 
-他那声问话是傻乎乎的“安恩？（Ayn?）”，点头应允也是一声“安恩”，漂漂亮亮的小约翰尼就这样继续当他的小天下之主。男人们套上车下地，从没有哪回不让这小的在老母马背上坐那么几步。谁犁地犁出一个鸟窝，没有不留下一个蛋给娃娃瞧的。谁撞见一根长长的、花里胡哨的野鸡毛，没有不留下给约翰尼那双小软手摸的。晌午，约翰抱他出去，拍拍小马驹的鼻子，或是看小猪崽们你挤我攘、拱着道儿去吃妈妈的奶。这娃娃自然而然成了伍利的孩子。彼得·基思（Peter Keith）这个人，伍利连想都不忍想。他断然把他关在脑子外头。他不能不这样。一想起来他就往后缩，那退缩劲儿，是他面对敌人时从来不曾有过的。把这娃娃当成自己的娃，好帮他忘却。芭芭拉·麦克奈尔（Barbara McNair）对伊莎贝尔·麦克劳克林（Isobel McLaughlin）说，她从没见过哪个男人带娃娃有伍利带那孩子的两下子。伊莎贝尔·麦克劳克林答道，伍利会带娃娃，一点儿不奇怪，他从三岁起就怀里抱着一个了。一个月一个月过去，在那片望不到边的草原上的人眼里，伍利做克丽丝蒂儿子的父亲，越发像个榜样，也越发没人起疑。
+他那声问话是傻乎乎的“安恩？（Ayn?）”，点头应允也是一声“安恩”，漂亮的小约翰尼就这样继续当他的小天下之主。男人们套上车下地，从没有哪回不让这小的在老母马背上坐那么几步。谁犁地犁出一个鸟窝，没有不留下一个蛋给娃娃瞧的。谁撞见一根长长的、花里胡哨的野鸡毛，没有不留下给约翰尼那双小软手摸的。晌午，约翰抱他出去，拍拍小马驹的鼻子，或是看小猪崽们你挤我攘、拱着道儿去吃妈妈的奶。这娃娃自然而然成了伍利的孩子。彼得·基思（Peter Keith）这个人，伍利连想都不忍想。他断然把他关在脑子外头。他不能不这样。一想起来他就往后缩，那退缩劲儿，是他面对敌人时从来不曾有过的。把这娃娃当成自己的娃，好帮他忘却。芭芭拉·麦克奈尔（Barbara McNair）对伊莎贝尔·麦克劳克林（Isobel McLaughlin）说，她从没见过哪个男人带娃娃有伍利带那孩子的两下子。伊莎贝尔·麦克劳克林答道，伍利会带娃娃，一点儿不奇怪，他从三岁起就怀里抱着一个了。一个月一个月过去，在那片望不到边的草原上的人眼里，伍利做克丽丝蒂儿子的父亲，越发像个榜样，也越发没人起疑。
 
 六月来了又去了。玉米开始把根边的黑土整个儿遮得看不见了。照“经文”上的说法，玉米到独立日就“齐膝高”了。那年伍尔西（Woolsey）家树林里要办一场大庆典，伍利自然早盘算好带全家去赶野餐会。他部队上的老战友都会到场，方圆三十英里的街坊也要来，谈谈收成和价钱，谈谈华盛顿那位总统的烦心事。这原该是锄地之余一个求之不得的变换。
 
@@ -3184,7 +3184,7 @@ Wully lay playing with the baby, who liked tickling his face with a long spear o
 
 ===Chinese===
 
-克丽丝蒂望着小菜园篱笆上开的牵牛花。所剩没有几朵了。先前母鸡钻进园子，把它们几乎扒了个精光。为着几朵牵牛花就宰掉自己辛辛苦苦养大的母鸡，她下不去手。她继母，她寻思，可没有这份犹疑。哪只莽撞的母鸡飞进芭芭拉·麦克奈尔的园子，她捉住就剪翅膀上的翎毛；再犯，就下滚水锅。到头来她家的母鸡所剩无几。那座出了名的白色小鸡舍，说穿了不过一件摆设。可克丽丝蒂一为牵牛花叹气，伍利立刻说，来年开春之前，他要给一个大些的园子围一圈更好的篱笆。他心里想的也是麦克奈尔家那块地方。那年夏天，人人想着那块地方，盘算着把自己家拾掇得不那么荒相。麦克奈尔家如今是四乡八村头一号的样板。赶车到那儿去的人，若没听人说过，简直不敢相信自己的眼睛。没有猪圈了！没有瘦骨嶙峋的母牛在没膝的烂泥里乱踩了！入眼是一座齐整的白房子，圈在体面的白篱笆里，立在一个神气的土岗子上，屋后一座鲜亮的白色鸡舍，前院里——开拓者的眼睛几时见过这个！深红的蜀葵才刚开始绽口，几乎齐着披屋高，半掩着门廊。一架葡萄藤爬过了正屋的半面墙。牵牛花攀在暗埋铁丝的巧妙阵势上。猩红的罂粟、洋红的矮牵牛，一路撒欢儿滚过门前的走道，朝着串通一气的老天欢笑，在那些活得像奴隶的人眼前轻薄地炫耀自己的无用——这些花朵背后有《圣经》替它们撑腰：不出工，不纺线，装扮起来胜过帝王的荣华——可谈不上节俭。这座园子把勤劳人的信条、把那些一心要“出头”的人的信条，统统踩在脚下。它冲着节俭高声嗤笑。芭芭拉·麦克奈尔养了一只羊羔，自然，全无实用的打算。她养它是替她剪草坪。等它饿得把四下的草啃秃了，她就把它拴的那根桩挪到别处。母鸡她也养，有气无力地养着，或许只为给那件多余的奢侈——白色鸡舍——撑一点艺术上的门面。不过那些鸡最好当心，别朝她的园子多看，免得给自己发现一件要命的事：她对它们和它们那一类，是个什么心肠。那种派不上用场、又不会替她锄园子的孤儿牛犊，她才不当妈。丧了娘的小猪崽，也没有哪头欠她一条命。她只做她乐意做的事。那时候密西西比河以西几乎雇不着一个使唤丫头，芭芭拉·麦克奈尔却几乎从不缺哪个邻家姑娘替她干活，作为回报，她教姑娘们针线，或是给她们做件好看衣裳。这会儿伍利的妹妹玛丽（Mary）——她那年秋天要嫁给一位扬基牧师——正在麦克奈尔家帮工，芭芭拉不顾伊莎贝尔·麦克劳克林直摆手，正给她赶做那条出名的蓝绸裙，那份气派，只有克丽丝蒂那件红呢裙可比。总是有这个那个姑娘，吃着那个没辙的麦克奈尔家的好面包；他妻子呢，织着椅背巾，浇着她那些不值钱的小花——水打厨房门外那台漆得漂漂亮亮、伸手就够得着的水泵里抽——过着太太一样的日子，四邻的女人个个眼红，男人家却几乎没有不犯疑的。
+克丽丝蒂望着小菜园篱笆上开的牵牛花。所剩没有几朵了。先前母鸡钻进园子，把它们几乎扒了个精光。为着几朵牵牛花就宰掉自己辛辛苦苦养大的母鸡，她下不去手。她继母，她寻思，可没有这份犹疑。哪只莽撞的母鸡飞进芭芭拉·麦克奈尔的园子，她捉住就剪翅膀上的翎毛；再犯，就下滚水锅。到头来她家的母鸡所剩无几。那座出了名的白色小鸡舍，说穿了不过一件摆设。可克丽丝蒂一为牵牛花叹气，伍利立刻说，来年开春之前，他要给一个大些的园子围一圈更好的篱笆。他心里想的也是麦克奈尔家那块地方。那年夏天，人人想着那块地方，盘算着把自己家拾掇得不那么荒相。麦克奈尔家如今是四乡八村头一号的样板。赶车到那儿去的人，若没听人说过，简直不敢相信自己的眼睛。没有猪圈了！没有瘦骨嶙峋的母牛在没膝的烂泥里乱踩了！入眼是一座齐整的白房子，圈在体面的白篱笆里，立在一个神气的土岗子上，屋后一座鲜亮的白色鸡舍，前院里——开拓者的眼睛几时见过这个！深红的蜀葵才刚开始绽口，几乎齐着披屋高，半掩着门廊。一架葡萄藤爬过了正屋的半面墙。牵牛花攀在暗埋铁丝的巧妙阵势上。猩红的罂粟、洋红的矮牵牛，一路撒欢儿滚过门前的走道，朝着串通一气的老天欢笑，在那些活得像奴隶的人眼前轻薄地炫耀自己的无用——这些花朵背后有《圣经》替它们撑腰：不出工，不纺线，装扮起来胜过帝王的荣华——可谈不上节俭。这座园子把勤劳人的信条、把那些一心要“出头”的人的信条，统统踩在脚下。它冲着节俭高声嗤笑。芭芭拉·麦克奈尔养了一只羊羔，自然，全无实用的打算。她养它是替她剪草坪。等它饿得把四下的草啃秃了，她就把它拴的那根桩挪到别处。母鸡她也养，有气无力地养着，或许只为给那件多余的奢侈——白色鸡舍——撑一点艺术上的门面。不过那些鸡最好当心，别朝她的园子多看，免得给自己发现一件要命的事：她对它们和它们那一类，是个什么心肠。那种派不上用场、又不会替她锄园子的孤儿牛犊，她才不当妈。丧了娘的小猪崽，也没有哪头欠她一条命。她只做她乐意做的事。那时候密西西比河以西几乎雇不着一个使唤丫头，芭芭拉·麦克奈尔却几乎从不缺哪个邻家姑娘替她干活，作为回报，她教姑娘们针线，或是给她们做件好看衣裳。这会儿伍利的妹妹玛丽（Mary）——她那年秋天要嫁给一位北方佬牧师——正在麦克奈尔家帮工，芭芭拉不顾伊莎贝尔·麦克劳克林直摆手，正给她赶做那条出名的蓝绸裙，那份气派，只有克丽丝蒂那件红呢裙可比。总是有这个那个姑娘，吃着那个没辙的麦克奈尔家的好面包；他妻子呢，织着椅背巾，浇着她那些不值钱的小花——水打厨房门外那台漆得漂漂亮亮、伸手就够得着的水泵里抽——过着太太一样的日子，四邻的女人个个眼红，男人家却几乎没有不犯疑的。
 
 伍利躺着逗娃娃——那小的喜欢拿一根长长的草茎搔他的脸——心里盘算那圈篱笆究竟怎么个围法，有时自己对自己咧嘴笑。上个安息日他带克丽丝蒂回家吃饭，她一见那边花开得那个欢势，就把自家牵牛花的遭遇气呼呼学说了一遍。当时伍利正陪着岳父和女人们在那些小花中间走，克丽丝蒂是回答芭芭拉·麦克奈尔的问话，才说起那桩祸事的。亚历克斯竟转身冲着伍利数落起来，怪他没给克丽丝蒂围个好篱笆！当男人的就该让女人家有这样的东西，麦克奈尔一本正经向他担保。这话，是他好长时间以来能讲给母亲听的顶得意的事情之一！亚历克斯·麦克奈尔，居然指点他伍利·麦克劳克林怎么待媳妇！麦克奈尔神气活现地转来转去，把那园子的功劳全揽在自己身上，为方圆几英里数他家的地方体面，得意得了不得。倒像那园子是他自己弄得起来的！这一节，伍利没对克丽丝蒂提。总不好回回都笑话她父亲。这会儿她接着跟他讲芭芭拉给小珍妮做的那件新衣裳。街坊们眼红芭芭拉·麦克奈尔，随他们怎么嚼舌，有一条却得凭良心认账：她待丈夫前妻的儿女，是个顶好的继母。她疼小珍妮和多德（Dod），孩子们也拿疼还她，这叫克丽丝蒂心里踏实得很。于是她心满意足、与人为善地把街坊的事闲扯下去，娃娃乐颠颠地朝直哼哼抗议的伍利肋上蹬腿。乡下人爱国的、赶野餐的，都走空了，这份感觉把他们舒舒服服圈在他们自己中间。伍利东晃西荡，快到十一点了。有一小片割下的草，他要翻一翻。他说，饭点儿前就回来。
 
@@ -3314,7 +3314,7 @@ In his excitement details came rushing back to his mind to which he had long and
 
 “他就是搅扰我！”她不敢接那个腔。伍利喉咙哽住，转过身去，又朝草原上望。那条汉子是条响尾蛇，藏在草里，一条该死的毒蛇，就该照毒蛇的规矩发落。若是无风的天，人还能顺着草痕把他踪出来。可这会儿风一秒就把他的一切踪迹扫个精光。一条好狗兴许能把他嗅着。可手边没有狗。多少地方，就在伍利眼皮底下，一个人——一条蛇——可以直立着走来走去，谁也瞧不见。屋里，克丽丝蒂发着烧躺着呻吟。屋外，伍利在自己的地界上来回巡逻，一筹莫展，满腔怒火。
 
-激动之下，一桩桩细节朝他心里涌回来——那些细节，他早先又倔又狠，一直拒之于门外。他记起头一晚克丽丝蒂对他招认的零零碎碎——那晚他知道了她的难处，前去娶她。彼得爱过她，想把她占为己有，她对他说过。可她不肯听他的，因为她心里想着伍利。她把自己看成伍利的人。那是她母亲死后，她住在姑姑家的时节。有一回，莉比姑姑去照顾她那生孩子的妹妹。那个女人瞎着眼、痴心疼爱地信自己那个无赖儿子，伍利想起来就要咒她的名字。她哪怕把多德留在妹妹家也好啊！可克丽丝蒂不怕。彼得不是她表哥吗？她一点儿也不怕。那天夜里，一英里之内无依无靠，她衣衫单薄，光着脚，跑出屋子，奔过雪地——直到彼得逮住她，把她拽了回去。那一节，伍利不常去想，因为他一想就活不成。如今它却不饶他。那桩事朝他放声喊叫，在他脑子里尖叫。他要杀了那个人，然后到治安官那里自首。他会站起来，把那桩事讲给县里随便哪十二个人听，然后无罪还家。只要他能找着那个人！他在草丛里一路劈打着朝他逼近——那徒劳无功的感觉逼得他发疯。西边，奸诈的草浪朝他挥手嘲笑；东边也是。南边北边，它们一齐奚落他。
+激动之下，一桩桩细节朝他心里涌回来——那些细节，他早先又倔又狠，一直拒之于门外。他记起头一晚克丽丝蒂对他招认的零零碎碎——那晚他知道了她的难处，前去娶她。彼得爱过她，想把她占为己有，她对他说过。可她不肯听他的，因为她心里想着伍利。她把自己看成伍利的人。那是她母亲死后，她住在姑姑家的时节。有一回，莉比姑姑去照顾她那生孩子的妹妹。那个女人瞎着眼、痴心疼爱地信自己那个无赖儿子，伍利想起来就要咒她的名字。她哪怕把多德留下来陪姐姐也好啊！可克丽丝蒂不怕。彼得不是她表哥吗？她一点儿也不怕。那天夜里，一英里之内无依无靠，她衣衫单薄，光着脚，跑出屋子，奔过雪地——直到彼得逮住她，把她拽了回去。那一节，伍利不常去想，因为他一想就活不成。如今它却不饶他。那桩事朝他放声喊叫，在他脑子里尖叫。他要杀了那个人，然后到治安官那里自首。他会站起来，把那桩事讲给县里随便哪十二个人听，然后无罪还家。只要他能找着那个人！他在草丛里一路劈打着朝他逼近——那徒劳无功的感觉逼得他发疯。西边，奸诈的草浪朝他挥手嘲笑；东边也是。南边北边，它们一齐奚落他。
 
 ===Original===
 
@@ -3346,7 +3346,7 @@ Wully had risen with John, to follow him into the house, but at the sound of tha
 
 ===Chinese===
 
-约翰在台阶上坐下，伍利挨着他坐下，打定主意不叫约翰知道出了事。那位演说家，约翰开了头，曾在南方一路游历，见过的怪事可多了。他说约翰逊（Johnson）该受弹劾。伍利对哥哥的话只有个模模糊糊的印象。他丝毫不想惹起他的疑心。他打起精神，问斯托去了没有。约翰见过斯托，斯托还问伍利怎么没去。好多朋友都问起伍利。约翰说个不停。雷声更响了。雨开始落，大颗大颗的雨点。两人都起身要进屋。起身时约翰说：
+约翰在台阶上坐下，伍利挨着他坐下，打定主意不叫约翰知道出了事。那位演说家，约翰开了头，曾在南方一路游历，见过的怪事可多了。他说约翰逊（Johnson）该受弹劾。伍利对弟弟的话只有个模模糊糊的印象。他丝毫不想惹起他的疑心。他打起精神，问斯托去了没有。约翰见过斯托，斯托还问伍利怎么没去。好多朋友都问起伍利。约翰说个不停。雷声更响了。雨开始落，大颗大颗的雨点。两人都起身要进屋。起身时约翰说：
 
 “可不是！我回家的道上，猜我碰见了谁，伍利！咱们那位可敬的亲戚，彼得·基思！我顺脚进了奥布赖恩（O’Brien）的酒馆，他正在那儿，照老样子灌个不停。这消息，咱们听着可有意思，啊？莉比姑姑照老样子跑了一整天，逢人便问有没有见着她那个可怜的、病病歪歪的宝贝小子。我把他捎到家，捎到麦克塔格特家那个路口。也许姑姑这回能清醒过来了——至少是相对的清醒！”
 
@@ -3418,7 +3418,7 @@ Trying to hide that skunk, was she!
 
 “她好些了。在妈那儿。人都上哪儿去了？”
 
-“你姑父上麦克奈尔家去了。”
+“你基思叔叔上麦克奈尔家去了。”
 
 想把那个臭坯子藏起来，是吧！
 
@@ -3576,13 +3576,13 @@ Wully had followed them. McCreath turned to him, and got a nod in confirmation. 
 
 ===Chinese===
 
-“他在哪儿？”她转过身来，对着他又喊。这下麦克雷思明白了。她疯了，这可怜人。他和和气气地说；
+“他在哪儿？”她转过身来，对着他又喊。这下麦克雷思明白了。她疯了，这可怜人。他和和气气地说：
 
 “他没来这儿，你知道的，莉比。彼得没来这儿。”
 
 “他就是在！”她喊道。“他回来了！有人看见他了！”
 
-伍利跟了上来。麦克雷思转向他，得了个点头的证实。这会儿他们已到了门口，麦克雷思太太也走到了院里这么远，来看出了什么乱子。麦克雷思兴冲冲地对妻子喊道；
+伍利跟了上来。麦克雷思转向他，得了个点头的证实。这会儿他们已到了门口，麦克雷思太太也走到了院里这么远，来看出了什么乱子。麦克雷思兴冲冲地对妻子喊道：
 
 “彼得到家了，阿吉（Aggie）！”
 
@@ -3746,7 +3746,7 @@ They organized the search. They divided into parties. Some were to venture out i
 
 ===Chinese===
 
-搜寻就这么组织起来了。人们分成几队。一队人要冒险探进几处最可能出事的洼地深水里去。一队往奥布赖恩那面的树林里搜——彼得见了酒总想再来一口，醉眼昏花之中，说不定就拐向了那个方向。还有一队去搜溪边的矮树丛。伍利挑了往溪去的那一队，一半因为那条道会打他父亲家门前过，他急于叮嘱克丽丝蒂，无论受什么撩拨，眼下都不许说出她知道的事；一半因为这样走，他能离他姑妈最远。他觉得，脚下那片坚实忠厚的土地整个儿塌了下去，他想攀住的——只是个空。那个女人，他姑妈，抢在他前头，把他本该得的同情收割了个干净。如今他杀了彼得，乡邻心里就只装得下她的悲伤了。谁也不会想到，那个被逼到杀人这一步的人，自有他站得住的道理。这一切，不知怎么，透着一股叫人咽不下的不公。乡绅对搜寻这样不上心，倒叫伍利闷声得了些安慰。他一路走，一路咕哝抱怨非来不可。伍利对他是心里发热的，却不知道乡绅的声色之欲，同天下男人的欲念一样，总得同母性交战不休——而那母性，便是莉比·基思。伍利得着空私下盘问过约翰，可没问出更多的东西。连克丽丝蒂也说不出个所以然。“他看上去病了吗？”伍利焦急地逼问她。“他醉了，不是吗？”她避开了这个问题。“哦，别问我！”她喃喃道。“他就是看着我——看着我！”
+搜寻就这么组织起来了。人们分成几队。一队人要冒险探进几处最可能出事的洼地深水里去。一队往奥布赖恩那面的树林里搜——彼得见了酒总想再来一口，醉眼昏花之中，说不定就拐向了那个方向。还有一队去搜溪边的矮树丛。伍利挑了往溪去的那一队，一半因为那条道会打他父亲家门前过，他急于叮嘱克丽丝蒂，无论受什么撩拨，眼下都不许说出她知道的事；一半因为这样走，他能离他姑姑最远。他觉得，脚下那片坚实忠厚的土地整个儿塌了下去，他想攀住的——只是个空。那个女人，他姑姑，抢在他前头，把他本该得的同情收割了个干净。如今他杀了彼得，乡邻心里就只装得下她的悲伤了。谁也不会想到，那个被逼到杀人这一步的人，自有他站得住的道理。这一切，不知怎么，透着一股叫人咽不下的不公。乡绅对搜寻这样不上心，倒叫伍利闷声得了些安慰。他一路走，一路咕哝抱怨非来不可。伍利对他是心里发热的，却不知道乡绅的声色之欲，同天下男人的欲念一样，总得同母性交战不休——而那母性，便是莉比·基思。伍利得着空私下盘问过约翰，可没问出更多的东西。连克丽丝蒂也说不出个所以然。“他看上去病了吗？”伍利焦急地逼问她。“他醉了，不是吗？”她避开了这个问题。“哦，别问我！”她喃喃道。“他就是看着我——看着我！”
 
 ===Original===
 
@@ -3800,7 +3800,7 @@ Libby was groping about for her shoes which she had left in the kitchen.
 
 “我还记得小珍妮·普莱斯（Jennie Price）。”莉比说。
 
-“哎，莉比！”伊莎贝尔抗声道，这样锥心的话，她连听都不敢听。珍妮·普莱斯就是那个六岁的小姑娘，一两年前在深草里走失，从家里出来，顺着溪往下游去了约莫二十英里。这一整天，女人们心里翻来覆去想着的，嘴上躲着不敢提的，不正是这件事么。
+“哎，莉比！”伊莎贝尔抗声道，这样锥心的话，她连听都不敢听。珍妮·普莱斯就是那个六岁的小姑娘，她家住在溪下游约二十英里处，一两年前从家里出来在深草里走失。这一整天，女人们心里翻来覆去想着的，嘴上躲着不敢提的，不正是这件事么。
 
 莉比正伸手四下里摸她的鞋——鞋落在厨房里了。
 
@@ -3862,13 +3862,13 @@ There was not a woman in the neighborhood who would not have been glad to set di
 
 ===Chinese===
 
-从清早到晌午，他们一直在那堵密不透风的绿色荆棘墙里奋力开路，只在到了水边才停下喘口气，一个个被抓得一道道口子，咬得满是蚊子包，泄气，精疲力竭。有一回，约翰和伍利恰巧同一刻到了岸边，约翰俯下身去洗脸，小心地压低了嗓音对兄弟说；
+从清早到晌午，他们一直在那堵密不透风的绿色荆棘墙里奋力开路，只在到了水边才停下喘口气，一个个被抓得一道道口子，咬得满是蚊子包，泄气，精疲力竭。有一回，约翰和伍利恰巧同一刻到了岸边，约翰俯下身去洗脸，小心地压低了嗓音对兄弟说：
 
 “要说你是对的，我一点儿也不会意外，伍利。彼得这个人，本来就有可能忽然从什么地方拔腿开溜，闹出什么乱子来。我倒觉得，说到底很可能是他匆匆忙忙就动身往西去了，打奥布赖恩酒馆门前过，那个味儿他顶不住。就是离家不到半英里，他也不见得有那份脸面进去看看他娘！”
 
 对这话伍利什么也没说，可知道了约翰把彼得看得这样低，他心里踏实了些。那之后他干活又有了新的劲头。晌午，他们十个人在最近的一户人家停下吃午饭。
 
-邻里没有哪个女人，是不乐意把一顿饭端到一队搜寻人面前的。也没有哪个女人不曾把自家小的吓唬得更严实些，叫他们别往深草里乱跑——那样毫无招架之力的小人儿，那高高的凶险就守在近旁等着他们。玛格特·麦克道威尔（Marget McDowell）一上午不时朝大路那头望，盼着看见一个骑马的人带来好消息。可是没有消息来。她伺候男人们吃了饭。他们闷声不响，吃得又急。吃完了，他们出去躺在房子的荫凉里。多数人睡着了。戴维·麦克道威尔（Davie McDowell）挨着伍利坐，用一只老派严肃的旧烟斗抽着劣质的自种烟草。再过去，乔迪·斯普劳尔（Geordie Sproul）用一副催眠曲似的嗓音继续讲他的道理。伍利自己也是睡意朦胧了，听见他说；
+邻里没有哪个女人，是不乐意把一顿饭端到一队搜寻人面前的。也没有哪个女人不曾把自家小的吓唬得更严实些，叫他们别往深草里乱跑——那样毫无招架之力的小人儿，那高高的凶险就守在近旁等着他们。玛格特·麦克道威尔（Marget McDowell）一上午不时朝大路那头望，盼着看见一个骑马的人带来好消息。可是没有消息来。她伺候男人们吃了饭。他们闷声不响，吃得又急。吃完了，他们出去躺在房子的荫凉里。多数人睡着了。戴维·麦克道威尔（Davie McDowell）挨着伍利坐，用一只老派严肃的旧烟斗抽着劣质的自种烟草。再过去，乔迪·斯普劳尔（Geordie Sproul）用一副催眠曲似的嗓音继续讲他的道理。伍利自己也是睡意朦胧了，听见他说：
 
 ===Original===
 
@@ -3970,9 +3970,9 @@ Now what could he mean by that? Wully was getting excited. Why had the boy so gr
 
 ===Chinese===
 
-这话他究竟是什么意思？伍利激动起来。在这样的情形下，这男孩对彼得的怨气怎么这样大，倒不冲着他伍利来？多德突然明白地表露出的对伍利的偏袒，顿时叫他厌恶起来。那天早上是多德自己拣着同伍利一伙干活的。他一向总拣着同他一伙。为什么？他从前从来没有提防过这小子，如今想来简直说不通。伍利不敢对他说；
+这话他究竟是什么意思？伍利激动起来。在这样的情形下，这男孩对彼得的怨气怎么这样大，倒不冲着他伍利来？多德突然明白地表露出的对伍利的偏袒，顿时叫他厌恶起来。那天早上是多德自己拣着同伍利一伙干活的。他一向总拣着同他一伙。为什么？他从前从来没有提防过这小子，如今想来简直说不通。伍利不敢对他说：
 
-“这么说，他没特别害过你，是不是？”万一多德把知道的事脱口说了出来呢！他慌乱地说；
+“这么说，他没特别害过你，是不是？”万一多德把知道的事脱口说了出来呢！他慌乱地说：
 
 “听着，多德。你不该这样说话！我是说，在这个当口——你知道，人死了，不能说死人的坏话。”
 
@@ -3996,7 +3996,7 @@ Dod went away, unsolved and uncomforting. Hour by hour the seekers, conquered by
 
 “你该回家去，眼睛上弄点药敷敷！”他赶忙开了口。“明儿早上要是还想干活，就再跟我一块儿来！”
 
-多德走了，疑团没解开，也没得着安慰。一个钟头又一个钟头，搜寻的人叫疲乏和越来越拿得准的徒劳征服了，停下来喘气的次数越来越多。他们有的是工夫去采越来越多的黑莓——那些灌木丛分明藏着没有哪个垂死的人。他们越来越勤地跳进水里去凉快——那水里也分明没有哪个淹死的人浮着。当晚他们大多数人赶回家去做那些耽误下的杂活，一个个灰心，绝望。
+多德走了，疑团没解开，也没得着安慰。一个钟头又一个钟头，搜寻的人叫疲乏和越来越拿得准的徒劳征服了，停下来喘气的次数越来越多。他们有的是工夫去采越来越多的黑莓——那些灌木丛分明分明没有藏着哪个垂死的人。他们越来越勤地跳进水里去凉快——那水里也分明没有哪个淹死的人浮着。当晚他们大多数人赶回家去做那些耽误下的杂活，一个个灰心，绝望。
 
 ===Original===
 
@@ -4004,7 +4004,7 @@ Isobel McLaughlin was still at the Keiths’, detained by Libby’s need of her.
 
 ===Chinese===
 
-伊莎贝尔·麦克劳克林还留在基思家，莉比离不得她，把她绊住了。莉比虽说使唤男人为她的事出力很是顺手，却不是个肯倚靠男人的女人。她那位温和的老丈夫，在她遭难的当口给不了她足够的撑持。他从来没当过母亲。他只是个男人，叫生活和婚姻撂在那里直眨巴眼，好歹咽下他对自己在天地间无足轻重的自知。莉比要伊莎贝尔陪着她。于是克丽丝蒂在婆母的家里，把麦克劳克林家的小的们和小宝贝约翰尼（Bonnie Wee Johnnie）一个个安顿上床，出来坐在门槛上，挨着她那又累又愤懑的丈夫。过了一会儿，她怅然问道；
+伊莎贝尔·麦克劳克林还留在基思家，莉比离不得她，把她绊住了。莉比虽说使唤男人为她的事出力很是顺手，却不是个肯倚靠男人的女人。她那位温和的老丈夫，在她遭难的当口给不了她足够的撑持。他从来没当过母亲。他只是个男人，叫生活和婚姻撂在那里直眨巴眼，好歹咽下他对自己在天地间无足轻重的自知。莉比要伊莎贝尔陪着她。于是克丽丝蒂在婆母的家里，把麦克劳克林家的小的们和漂亮的小约翰尼（Bonnie Wee Johnnie）一个个安顿上床，出来坐在门槛上，挨着她那又累又愤懑的丈夫。过了一会儿，她怅然问道：
 
 ===Original===
 
@@ -4092,7 +4092,7 @@ He was too tired to listen to that.
 
 “倒成了咱们俩的错！”他尖利地答。“咱们可没叫他偷偷摸摸溜回来再走丢，是不是！也没叫他不给他娘写信。”
 
-“我没说是你的错。我说的是我的！真的，姑姑的苦头好像桩桩件件都打我这里来。有时候我好像就是叫人人都受苦。”她一直在琢磨：彼得的死要是叫伍利那句谎成了永久，她可怎么办。
+“我没说是你的错。我说的是我的！真的，舅妈的苦头好像桩桩件件都打我这里来。有时候我好像就是叫人人都受苦。”她一直在琢磨：彼得的死要是叫伍利那句谎成了永久，她可怎么办。
 
 ===Original===
 
@@ -4160,7 +4160,7 @@ Wully, fearing the sight of his aunt’s grief, hadn’t wanted to come that mor
 
 伍利怕见姑姑伤心的样子，那天早上本不愿意到这遭了咒的屋里来。可他父亲要他来；看他时的那副眼神，伍利觉得，锐利得异乎寻常，他只好慌忙应承下来，免得惹人起疑。这趟差事他心里直发怵。可眼前这一幕，他万万没有料到。他记不得从前见过母亲哭，连他兄弟阵亡的时候也没有，虽说那时候她必定也哭过。而如今——唉，熬过了这样四十八小时的噩梦，她垮了下来，原也怪不得她。可这情景让他心神俱裂。他站起身，在屋里大步踱来踱去，一筹莫展。日子整个翻了个个儿。克丽丝蒂待在他母亲那里，惊魂未定，神经脆弱；他姑姑疯了似的说胡话；他母亲哭得呜呜咽咽。……
 
-“你觉得他还活着，是不是，伍利？”她抽噎着、吸着鼻子问他。“你不觉得他死了，对吧？”他吃惊地看到，她把姑姑的伤心分受得这样彻底。哪怕彼得是她亲生的儿子，她盼他回来，也不会盼得更切了。他斩钉截铁地答道；
+“你觉得他还活着，是不是，伍利？”她抽噎着、吸着鼻子问他。“你不觉得他死了，对吧？”他吃惊地看到，她把姑姑的伤心分受得这样彻底。哪怕彼得是她亲生的儿子，她盼他回来，也不会盼得更切了。他斩钉截铁地答道：
 
 “没有！他当然没有死，妈妈！七月的天气，在外头睡上两夜，哪能睡死人！”
 
@@ -4192,7 +4192,7 @@ Suddenly she added, with a greater sob, lifting her head;
 
 ===Chinese===
 
-忽然她抬起头来，抽噎得更加厉害，又添了一句；
+忽然她抬起头来，抽噎得更加厉害，又添了一句：
 
 “伍利，彼得要是活着，存心叫他母亲当他丢了，那找着他以后就该抽他！每一个为他搜寻过一天的男人，都该揍他一顿——狠狠地揍！伍利，他绝不会那样干！我想他是——他是死了！”
 
@@ -4212,13 +4212,13 @@ If Chirstie had been there to see that face, she would have thought that now, at
 
 ===Chinese===
 
-那一刻涌上伍利心头的确信，他简直想喊出声来：“咱们要是真把他活着找着了，又叫我逮住了他，你才会疯呢！”他开了口，倒像小孩子央告似的；
+那一刻涌上伍利心头的确信，他简直想喊出声来：“咱们要是真把他活着找着了，又叫我逮住了他，你才会疯呢！”他开了口，倒像小孩子央告似的：
 
 “妈妈，你别待在这儿了！跟我回家去！跟姑姑在这儿守着，能把人熬死！叫别人来守一阵吧。今天怎么不能叫弗洛拉姑姑（Aunt Flora）来陪她？你跟我回家去吧！”
 
 “我守得住。她要我在。只要能找着他，什么我都受得住。伍利！”她哭喊着，朝他仰起一张让泪水扭歪了的脸，“你不知道他在哪儿吗？”
 
-克丽丝蒂要是当时在场，看见那张脸，准会以为伊莎贝尔·麦克劳克林这一下终于泄露了自己的秘密——那几个不敢出口的问题在她舌尖上颤动，看得再清楚不过。伍利只是温言细语、百般包容地说；
+克丽丝蒂要是当时在场，看见那张脸，准会以为伊莎贝尔·麦克劳克林这一下终于泄露了自己的秘密——那几个不敢出口的问题在她舌尖上颤动，看得再清楚不过。伍利只是温言细语、百般包容地说：
 
 ===Original===
 
@@ -4252,13 +4252,13 @@ First those from the farther and less concerned settlements went back to their w
 
 ===Chinese===
 
-他骑马追赶搜寻的队伍去了。可在他一声声寒暄底下，在他对当天搜寻前景那些短促干巴的议论底下，始终压着一种对母亲的烦乱的怜惜。她老了。而他待她很不好。有时他甚至觉得，在那桩事上他待她坏到了极点，尽管那桩事如今已经了结。那些时辰，前些天里那些杀气腾腾的时辰，他从来没有想起过她。他恨个不休，不曾停下一刻想一想，他即将给她的创伤有多么深、多么可怕。倘若他撞见彼得，杀了他——他非杀不可——他母亲会怎么样？瞧她如今为莉比姑姑伤心，都断断续续不成个样子了！到那时她的伤心又该是什么模样？这念头让他恶心。他苦涩地对自己说，他太累、太乱，若是独自撞上那条该死的蛇，八成会跟他握握手，放他走！他简直不知道自己在干什么。
+他骑马追赶搜寻的队伍去了。可在他一声声寒暄底下，在他对当天搜寻前景那些短促干巴的议论底下，始终压着一种对母亲的烦乱的怜惜。她老了。而他待她很不好。有时他甚至觉得，在那桩事上他待她坏到了极点，尽管那桩事如今已经了结。那些时辰，前些天里那些杀气腾腾的时辰，他从来没有想起过她。他恨个不休，不曾停下一刻想一想，他即将给她的创伤有多么深、多么可怕。倘若他撞见彼得，杀了他——他非杀不可——他母亲会怎么样？瞧她如今为莉比姑姑伤心，都已经肝肠寸断了！到那时她的伤心又该是什么模样？这念头让他恶心。他苦涩地对自己说，他太累、太乱，若是独自撞上那条该死的蛇，八成会跟他握握手，放他走！他简直不知道自己在干什么。
 
 那一天，各路人马全都换了地方。人要是一遍又一遍在同一片地方打起精神搜寻，似乎断不可能。那是一场十五个钟头的噩梦。除了越来越沉的徒劳感、挫败感、浑身的筋疲力尽和暑热的重压，伍利心里还压着对母亲的那份不安，来来回回地耙着他的心。那天，他跟着搜他自己地界的那一队人，走过那片低洼地——他曾多么虔诚地盼着把敌人埋在那里。而且他几乎从来不被许独自四下搜寻。总有什么人守在他近旁，这样，哪怕他真撞上了那个——那个——人，也断没有机会又快又稳地遂了自己的心愿。
 
 第四天，他们重新聚拢，把几条眼看无望的路线又走了一遍。彼得，不论死活，方圆几英里之内压根不在任何地方。如今连一颗小石子都没有翻不过来的了。上了年纪的人多多少少还算清醒地靠烈酒撑着，年轻后生们可就醉得厉害多了。惊变头一天，对那些过惯了独自锄地的没心没肺的小伙子来说，多少还算一回野餐；对那些过惯了从天亮独自犁到天黑的人来说，多少还算一回调剂。可这股兴奋劲儿正在消散。小径踩成了路，路踩成了宽阔的大道。多少英里人迹未到的沼泽走熟了，多少亩幽秘的矮树丛也踏成了单调。沼泽吞下去的东西，它必扣住不放。高草里若真埋着宝贝，也只有冬天能把高草压倒。人越聚越少了。
 
-先是那些住得远、利害也淡些的村子里的人回去干活了，一再说他们会人人守望，会一直放眼望到又远又长，不放过任何一点消息的影儿。他们抱歉说家里的收成逼得紧。他们走了。随后，族里的人也一天一天回到荒疏了的田里。约翰·麦克劳克林仍叫他的儿女们继续搜寻；至于乡绅，他发誓绝不停手。他那股狩猎的血性全上来了。此后又有九天，伍利和他父亲从一条条不可能的线索追到一个个愚蠢的猜想，来来回回，没个完。伍利越来越确信，彼得不过是回他来的那个地方去了。可是在那条一个过路人就能叫一天显得不寻常的路上，他是怎么走脱的，他想像不出来。这透着一种魔鬼般的狡猾，一种不容小觑的深沉心机，一种叫正派人血液发烫的死缠不放。对他那祷告着的母亲，他一口咬定彼得活着；对他那担惊受怕的妻子，他一口咬定彼得准死了。他这辈子的全部心愿，就是想知道这两句话哪一句是真的。
+先是那些住得远、利害也淡些的村子里的人回去干活了，一再说他们会人人守望，会一直放眼望到又远又长，不放过任何一点消息的影儿。他们抱歉说家里的收成逼得紧。他们走了。随后，族里的人也一天一天回到荒疏了的田里。约翰·麦克劳克林仍叫他的儿女们继续搜寻；至于乡绅，他发誓绝不停手。他那股狩猎的血性全上来了。此后又有九天，伍利和他父亲从一条条不可能的线索追到一个个愚蠢的猜想，来来回回，没个完。伍利越来越确信，彼得不过是回他来的那个地方去了。可是在那条一个过路人就能叫一天显得不寻常的路上，他是怎么走脱的，他想象不出来。这透着一种魔鬼般的狡猾，一种不容小觑的深沉心机，一种叫正派人血液发烫的死缠不放。对他那祷告着的母亲，他一口咬定彼得活着；对他那担惊受怕的妻子，他一口咬定彼得准死了。他这辈子的全部心愿，就是想知道这两句话哪一句是真的。
 
 ===Original===
 
@@ -4292,7 +4292,7 @@ It happened that one morning Squire McLaughlin, riding past, saw a flock of wild
 
 ===Chinese===
 
-这一年色彩的门历差不多翻到了尽头；如今留给它的，只剩下白色。田野曾经黑过。它们渐渐绿起来，怯生生的，轻悄悄的。它们放开了胆子，把自己交给浓浓的绿。它们达到了金黄的成熟。它们在金色里纵情狂欢，又被金色照得眼花缭乱。它们黯淡下去，褪成种种褐色。它们死了，枯萎着躺在那里。白雪不久就要来给它们下葬了。早晨的白霜已是这样应许的。
+这一年色彩的年历差不多翻到了尽头；如今留给它的，只剩下白色。田野曾经黑过。它们渐渐绿起来，怯生生的，轻悄悄的。它们放开了胆子，把自己交给浓浓的绿。它们达到了金黄的成熟。它们在金色里纵情狂欢，又被金色照得眼花缭乱。它们黯淡下去，褪成种种褐色。它们死了，枯萎着躺在那里。白雪不久就要来给它们下葬了。早晨的白霜已是这样应许的。
 
 如今为了娃娃的缘故，克丽丝蒂不得不把门关上。门一关，房子就像个陷阱，一个她得不住地从窗口朝外张望、好叫自己安心的陷阱。到了户外，她觉得更安全，更自在。于是她说，娃娃得多透些空气，便一天又一天，把他抱到伍利剥玉米的那块地里去。蚊子如今不馋了，娃娃的脸几个月来头一回没有红斑。他在玉米地里长得越来越红润。他气色这样好，克丽丝蒂说她简直非带他出门串门子不可，好叫邻居们都瞧一瞧他。这又是一个不独自待在家里的借口，又一个伍利假装信以为真的借口。
 
@@ -4376,7 +4376,7 @@ The Keiths came driving in, and the men joined the women in the kitchen to welco
 
 基思家赶着车进来了，男人们进厨房去同女人们一道迎他们。连在门口玩耍的孩子们也跟了进来。莉比·基思摘下帽子，解下披肩，交给一个侄女。她如今比先前更灰败、更松垮了，眼睛黯淡，郁郁沉思。可就在她要坐下的时候，漂亮的小约翰尼进来了，她一眼看见他，脸上顿时漾起柔软温暖的怜爱，眼睛也亮了。她跑过去，跪在地板上，张开双臂把他搂住。
 
-“哦，俊俏的小小子儿！”她吻着他，喃喃地说。“哦，快活的小乖乖！”然后，就那么跪着，她仰起脸，朝她的老丈夫嚷道，
+“哦，俊俏的小小子儿！”她吻着他，喃喃地说。“哦，快活的小乖乖！”然后，就那么跪着，她仰起脸，朝她的老丈夫嚷道：
 
 ===Original===
 
@@ -4438,7 +4438,7 @@ Wully looked up from the picture to her, and wondered if it would have comforted
 
 “‘凡有的，还要加给他。’有儿子的，就有孙子。”
 
-伍利从相片上抬起眼来看她，心里盘算：要是让她知道，这个来得那样强横的孩子当真是她的亲孙子，不知能不能叫她得些安慰。当然，这本来也显不出什么两样。他说什么也不会告诉她。他恨那张小相片。它藏着一些他没法招架的可能。女人们正逗着娃娃，
+伍利从相片上抬起眼来看她，心里盘算：要是让她知道，这个来得那样强横的孩子当真是她的亲孙子，不知能不能叫她得些安慰。当然，这本来也显不出什么两样。他说什么也不会告诉她。他恨那张小相片。它藏着一些他没法招架的可能。女人们正逗着娃娃：
 
 “说‘莉比姑姑’，约翰尼。来嘛，快说！说‘莉比姑姑’。说呀，小宝贝！瞧，他要说啦！”
 
@@ -4516,9 +4516,9 @@ She sighed and began undoing it. She would look at some others, she said. The ma
 
 “太讲究了，我穿不配。十六块钱！”她说。
 
-“它*不是*太讲究。它衬你，克丽丝蒂！”
+“它哪里太讲究。它衬你，克丽丝蒂！”
 
-“可是*十六块钱*呀！”她嚷道，仿佛这一句就把事情敲定了。
+“可是十六块钱呀！”她嚷道，仿佛这一句就把事情敲定了。
 
 ===Original===
 
@@ -4536,11 +4536,11 @@ She sighed and began undoing it. She would look at some others, she said. The ma
 
 “嗐，十六块钱又不会把咱们吃穷！”伍利执意相劝。“多体面的一件大衣。真神气。”他找不到话来表达自己对这件衣裳的倾心。他只是模模糊糊地觉得，它看上去就像格拉斯哥。
 
-“可是十六块钱，伍利！*亏你想得出*！”
+“可是十六块钱，伍利！亏你想得出！”
 
 “反正这大衣你买定了。”
 
-“我*才不*！”她气恼了。“真是的，伍利，你的大衣，你的外套，去年冬天才花了十块！”
+“我才不！”她气恼了。“真是的，伍利，你的大衣，你的外套，去年冬天才花了十块！”
 
 “可我没有红裙子来配它。也没有羽毛！”
 
@@ -4928,7 +4928,7 @@ He gave her no encouragement.
 
 她看着他。他避开她那双惶乱的眼睛。
 
-过了一阵，
+过了一阵：
 
 “你听我说呀，伍利！”她讷讷地说。
 
@@ -5212,10 +5212,10 @@ He pulled the horses up suddenly, and gave his wife the lines. He climbed back t
 
 ===Chinese===
 
-伍利还没来得及回她一个笑，就收住了。他回过头去。他觉得自己听见车上那件重负呻吟了一声。那个人没准正窥探着他们，他连朝她笑笑都不成了。他一看——车斗那一头，那个人已经稍稍抬起了头，像一条蛇，看见了克丽丝蒂转向她丈夫的那个笑。伍利——一看见那张脸——那是天底下他最不打算做的事——可不知怎么，他由不得自己，竟做到了宽厚——那兴许是祖辈争斗留下的一份战利品。一见那张可怕的脸，他竟怜悯起自己的仇人来。那个懦夫，用他那种该死的方式，也曾爱过克丽丝蒂。而在他受尽煎熬、一路沉下去的垂死之中，他看见了那全部甜蜜的亲昵——他自己一直被摈在外头的那些——便颓然倒了回去，叫这一层看清当头击倒。伍利已经舍了复仇。他忍住了，不曾朝那倒下的仇人再捅进一剑——那剑纵然锋利，也锋利不过克丽丝蒂那为人妻的一笑。一瞬间，伍利看见自己就坐在那个女人身旁，被爱着，活着，不是垂死，浑身是力气，浑身是子子孙孙；而那个人，被嫌恶，被拒斥，已经在地狱里受着火烧了。
+伍利还没来得及回她一个笑，就收住了。他回过头去。他觉得自己听见车上那件重负呻吟了一声。那个人没准正窥探着他们，他连朝她笑笑都不成了。他一看——车斗那一头，那个人已经稍稍抬起了头，像一条蛇，看见了克丽丝蒂转向她丈夫的那个笑。伍利——一看见那张脸——那是天底下他最不打算做的事——可不知怎么，他由不得自己，竟做到了宽厚——那兴许是祖辈争斗留下的一份战利品。一见那张可怕的脸，他竟怜悯起自己的仇人来。那个懦夫，用他那种该死的方式，也曾爱过克丽丝蒂。而在他受尽煎熬、一路沉下去的垂死之中，他看见了那全部甜蜜的亲昵——他自己一直被摈在外头的那些——便颓然倒了回去，被这一真相的当头一击彻底打垮。伍利已经舍了复仇。他忍住了，不曾朝那倒下的仇人再捅进一剑——那剑纵然锋利，也锋利不过克丽丝蒂那为人妻的一笑。一瞬间，伍利看见自己就坐在那个女人身旁，被爱着，活着，不是垂死，浑身是力气，浑身是子子孙孙；而那个人，被嫌恶，被拒斥，已经在地狱里受着火烧了。
 
 可怜的家伙！
 
-他猛地勒住马，把缰绳交给妻子。他爬回车斗，把他的表弟抱起来，给他换了个不那么疼的姿势。旧毯子的破洞里，从底下戳上来的麦秸正扎着那张灰败骇人的脸。顺这条路再往前走不远，有一户农家。
+他猛地勒住马，把缰绳交给妻子。他爬回车斗，把他的表亲抱起来，给他换了个不那么疼的姿势。旧毯子的破洞里，从底下戳上来的麦秸正扎着那张灰败骇人的脸。顺这条路再往前走不远，有一户农家。
 
 “到那儿我停一停，给他买个枕头。”伍利拿定了主意。

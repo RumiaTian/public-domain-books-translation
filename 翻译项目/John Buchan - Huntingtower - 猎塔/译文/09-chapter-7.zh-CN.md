@@ -4,7 +4,8 @@
 From Kirkmichael on the train stopped at every station, but no passenger seemed to leave or arrive at the little platforms white in the moon. At Dalquharter the case of provisions was safely transferred to the porter with instructions to take charge of it till it was sent for. During the next ten minutes Dickson’s mind began to work upon his problem with a certain briskness. It was all nonsense that the law of Scotland could not be summoned to the defence. The jewels had been safely got rid of, and who was to dispute their possession? Not Dobson and his crew, who had no sort of title, and were out for naked robbery. The girl had spoken of greater dangers from new enemies﻿—kidnapping perhaps. Well, that was felony, and the police must be brought in. Probably if all were known the three watchers had criminal records, pages long, filed at Scotland Yard. The man to deal with that side of the business was Loudon the factor, and to him he was bound in the first place. He had made a clear picture in his head of this Loudon﻿—a derelict old country writer, formal, pedantic, lazy, anxious only to get an unprofitable business off his hands with the least possible trouble, never going near the place himself, and ably supported in his lethargy by conceited Edinburgh Writers to the Signet. “Sich notions of business!” he murmured. “I wonder that there’s a single county family in Scotland no’ in the bankruptcy court!” It was his mission to wake up Mr. James Loudon.
 
 ===Chinese===
-过了柯克迈克尔，火车站站都停，可月光照得雪亮的小站台上，不见有旅客下车，也不见有旅客上车。到了达尔夸特，那箱吃食安然移交给了搬运工，并叮嘱他妥为看管，等有人来取。此后十分钟里，迪克森的脑筋开始带着几分爽利，运转起他的难题来。说什么苏格兰的法律请不动来保驾护航，全是胡扯。珠宝已经安然脱手，谁还能来争夺它们的归属？总不会是多布森那一伙——他们没有任何名分，摆明了是赤裸裸的抢劫。姑娘说过，新的敌人会带来更大的危险——多半是绑架。好啊，那可是重罪，非把警察请出来不可。倘若一切底细都被挖出来，那三个望风的八成在苏格兰场都存着长长几卷的犯罪档案。料理这一头的正主儿，该是代管人劳登，而且头一个要找的也必须是他。他脑子里早给这位劳登画好像了——一个荒废潦倒的乡村老文书律师，刻板，迂腐，懒怠，一心只想把这桩无利可图的差事尽量省事地脱手，自己从不肯到那宅子跟前走一遭，再加上爱丁堡那帮自命不凡的 Writer to the Signet 殷勤地扶持着他的怠惰。“瞧这样的生意经！”他喃喃道，“俺真纳闷，苏格兰居然还有哪家乡绅人家没进破产法院！”他的使命，就是把詹姆斯·劳登先生唤醒。
+
+过了柯克迈克尔，火车站站都停，可月光照得雪亮的小站台上，不见有旅客下车，也不见有旅客上车。到了达尔夸特，那箱吃食安然移交给了搬运工，并叮嘱他妥为看管，等有人来取。此后十分钟里，迪克森的脑筋开始带着几分爽利，运转起他的难题来。说什么苏格兰的法律请不动来保驾护航，全是胡扯。珠宝已经安然脱手，谁还能来争夺它们的归属？总不会是多布森那一伙——他们没有任何名分，摆明了是赤裸裸的抢劫。姑娘说过，新的敌人会带来更大的危险——多半是绑架。好啊，那可是重罪，非把警察请出来不可。倘若一切底细都被挖出来，那三个望风的八成在苏格兰场都存着长长几卷的犯罪档案。料理这一头的正主儿，该是代管人劳登，而且头一个要找的也必须是他。他脑子里早给这位劳登画好像了——一个荒废潦倒的乡村老文书律师，刻板，迂腐，懒怠，一心只想把这桩无利可图的差事尽量省事地脱手，自己从不肯到那宅子跟前走一遭，再加上爱丁堡那帮自命不凡的苏格兰事务律师（Writers to the Signet）殷勤地扶持着他的怠惰。“瞧这样的生意经！”他喃喃道，“俺真纳闷，苏格兰居然还有哪家乡绅人家没进破产法院！”他的使命，就是把詹姆斯·劳登先生唤醒。
 
 ===Original===
 Arrived at Auchenlochan he went first to the Salutation Hotel, a pretentious place sacred to golfers. There he engaged a bedroom for the night and, having certain scruples, paid for it in advance. He also had some sandwiches prepared which he stowed in his pack, and filled his flask with whisky. “I’m going home to Glasgow by the first train tomorrow,” he told the landlady, “and now I’ve got to see a friend. I’ll not be back till late.” He was assured that there would be no difficulty about his admittance at any hour, and directed how to find Mr. Loudon’s dwelling.
@@ -388,7 +389,8 @@ He spat fiercely, and the light of war burned in his eyes.
 “It was the tinklers from the Garple Dean. They yokit on us about seven o’clock, just at the darkenin’. First they tried to bounce us. We weren’t wanted here, they said, so we’d better clear. I telled them that it was them that wasn’t wanted. ‘Awa’ to Finnick,’ says I. ‘D’ye think we take our orders from dirty ne’er-do-weels like you?’ ‘By God,’ says they, ‘we’ll cut your lights out,’ and then the battle started.”
 
 ===Chinese===
-“是对峡谷里那帮补锅匠。约莫七点钟，天刚擦黑，他们就朝我们扑上来了。起先他们想吓唬咱们，说这地方用不着咱们，识相的趁早滚蛋。我回敬说，要滚的是他们。‘滚你们的蛋去吧，’我说，‘你们当咱们这号正经人，会听你们这种下三滥的号令？’‘老天作证，’他们说，‘非剜了你们的眼睛不可。’这一仗就这么开了张。”
+
+“是峡谷里那帮补锅匠。约莫七点钟，天刚擦黑，他们就朝我们扑上来了。起先他们想吓唬咱们，说这地方用不着咱们，识相的趁早滚蛋。我回敬说，要滚的是他们。‘滚你们的蛋去吧，’我说，‘你们当咱们这号正经人，会听你们这种下三滥的号令？’‘老天作证，’他们说，‘非剜了你们的眼睛不可。’这一仗就这么开了张。”
 
 ===Original===
 “What happened?” Dickson asked excitedly.

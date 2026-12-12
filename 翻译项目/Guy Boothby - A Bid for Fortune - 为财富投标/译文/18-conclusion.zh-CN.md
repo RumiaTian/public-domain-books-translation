@@ -21,10 +21,11 @@ If I live to be a hundred I shall never forget that rush up the hill. In and out
 “Where is Mr. Wetherell?”
 We looked round upon each other, and surely enough the old gentleman was missing. Discovering this, Phyllis nearly gave way and implored us to go back at once to find him. But having rescued her with so much difficulty I did not wish to run any risk of letting her fall into her enemies’ hands again; so selecting four volunteers from the party, I bade the rest pull the boat out to the yacht and give Miss Wetherell into the captain’s charge, while the balance accompanied me ashore again in search of her father. Having done this the boat was to return and wait for us.
 ===Chinese===
+
 “是谁？你想干什么？”一个声音问道。这声音我在任何地方都能听出来。
 作为回答，我把菲莉斯搂进怀里，低声说出自己的名字，一遍又一遍地吻她。她发出一声又惊又喜的轻呼。随后我嘱咐她放轻脚步，领着她走出小屋，来到星光之下。我们正要朝我下来的那条小径走去，贝肯汉姆迎上前来；与此同时，方才同我搏斗的那个男人醒了过来，高声示警。顷刻间，四下响起杂沓奔跑的脚步声和大声传呼号令的喊叫。
 “朝小艇跑！”我扯开嗓门大喊，随即牵起菲莉斯的手，沿着小径拼命向上奔去，贝肯汉姆在另一侧搀扶着她。
-哪怕活到一百岁，我也忘不了那一趟冲上山冈的狂奔。我们在树木和灌木丛间钻进钻出，身上刮得生疼，衣服也扯破了，心里只意识到一个“快”字。还没下到另一侧的半坡，菲莉斯的气力便耗尽了，于是我把她抱在怀里，抱着她走完剩下的路。终于我们奔到小艇前，跳了上去。其余的人早已到齐，一声令下，我们准备划回游艇。可还没等撑艇离岸，一桩令人心痛的意外正等着我们。一直在清点人数的侯爵失声喊道：——
+哪怕活到一百岁，我也忘不了那一趟冲上山冈的狂奔。我们在树木和灌木丛间钻进钻出，身上刮得生疼，衣服也扯破了，心里只意识到一个“快”字。还没下到另一侧的半坡，菲莉斯的气力便耗尽了，于是我把她抱在怀里，抱着她走完剩下的路。终于我们奔到小艇前，跳了上去。其余的人早已到齐，一声令下，我们准备划回游艇。可还没等撑艇离岸，一桩令人心痛的意外正等着我们。一直在清点人数的侯爵失声喊道：
 “韦瑟雷尔先生在哪儿？”
 我们面面相觑，老先生果然不见了。菲莉斯一发觉这情形，险些支撑不住，恳求我们立刻回去找他。可我好不容易才把她救出来，不愿再冒半点让她重落敌手的风险；于是我从队伍里挑了四名志愿者，命其余的人把艇划回游艇，把韦瑟雷尔小姐交托给船长照管，余下的随我再登岸搜寻她的父亲。这趟差事办完之后，小艇再回来接应我们。
 
@@ -36,12 +37,13 @@ By the time we had thoroughly explored the plateau and its surroundings it was n
 About six o’clock, thoroughly worn out, we returned to the spot where the boat was waiting for us. What was to be done? We could not for obvious reasons leave the island and abandon the old gentleman to his fate, and yet it seemed useless to remain there looking for him, when he might have been spirited away elsewhere.
 Suddenly one of the crew, who had been loitering behind, came into view waving something in his hand. As he approached we could see that it was a sheet of paper, and when he gave it into my hands I read as follows:﻿—
 ===Chinese===
+
 我们蹚着水花很快折回海滩，随即一头扎进灌木丛，开始搜寻失踪的人。由于不知该往哪里找，这无异于大水捞针，但不一会儿一名水手记起曾看见他下山，我们便把注意力集中到那一侧。将近两个钟头，我们在山坡上来回搜寻，累得筋疲力尽，却一无所获。老先生连一点踪影也见不到。莫非他走错了路，此刻正在另一处海滩上找我们？为查明这一点，我们动身把他最可能走的方向上的两处海湾彻底搜了一遍，仍旧毫无结果。或许他已被俘，被押回那些小屋去了？若是那样，我们最好赶往那里设法救他。然而这可是严重得多的一桩举动，可以想见，我们再度逼近高地时，是何等小心翼翼。
 到达那里时，那些小屋静得一如我初来结识它们的时候。除了崖脚棕榈间飒飒的风声，再没有一丝声息传上小崖顶来。很难相信，片刻之前这里还闹过那样一场骚乱。
 我们再次以百般的小心潜到那几座屋子跟前，这一回却没有碰见一个人。第一座是空的，第二座也是空的，第三座还是空的。这结果全然出人意料，使局面变得比先前更加扑朔迷离。
 等我们把高地和四周彻底搜遍，天已近破晓，我们仍未发现失踪者的半点踪迹。太阳刚升出海平线，我们便再次下山，沿着海滩开始第二轮搜寻，然而运气并不比上一轮好。韦瑟雷尔和袭击我们的人仿佛都已从岛上消失得无影无踪。
 六点钟光景，我们精疲力竭地回到小艇候着我们的地方。该怎么办呢？出于显而易见的理由，我们不能离岛而去，任老先生自生自灭；可他也许早已被神不知鬼不觉地弄去了别处，留在这里找他又似乎全然无用。
-忽然，一名落在后头的水手出现在视野里，手里挥着一样东西。他走近时，我们看清那是一张纸。他把纸交到我手上，只见上面写道：——
+忽然，一名落在后头的水手出现在视野里，手里挥着一样东西。他走近时，我们看清那是一张纸。他把纸交到我手上，只见上面写道：
 
 ===Original===
 > If you cross the island to the north beach you will find a small cliff in which is a large cave, a little above high-water mark. There you will discover the man for whom you are searching.
@@ -145,3 +147,71 @@ She had scarcely done so before her father and Beckenham came along the deck.
 “‘爸爸病了！’我叫道，‘噢，我必须马上回家看他。’
 “‘我已斗胆把这件事替您办妥了。’巴克斯特先生说，‘我吩咐仆人去唤您的马车，此刻车已候在门口。您若允许，我送您上去？’
 “我向舞伴道歉，说不得不失陪，随后去衣帽间取衣裳。我一收拾停当，便由巴克斯特先生送到门口，四轮轿式马车正候在那里。我没有看车夫一眼便上了车，一面感谢护送我的人一番好意。他关上车门，朝车夫喊了一声‘回家’。转瞬间，马车已沿着车道辘辘疾驰而去。
+
+===Original===
+“As I was far too much occupied thinking of you, papa, I did not notice the direction we were taking, and it was not until the carriage stopped before a house in a back street that I realized that something was wrong. Then the door was opened and a gentleman in evening dress begged me to alight. I did so, almost without thinking what I was doing.
+“ ‘I am sorry to say your father is not at all well, Miss Wetherell,’ said the person who helped me out. ‘If you will be good enough to step into my house I will let the nurse take you to him.’
+“Like a person in a dream I followed him into the dwelling, and, as soon as I was inside, the door was shut upon me.
+“ ‘Where is my father? and how is it that he is here?’ I cried, beginning to get frightened.
+“ ‘You will know all when you see him,’ said my companion, throwing open the door of a bedroom. I went in, and that door was also shut upon me. Then I turned and faced the man.”
+“What was he like?” cried Wetherell.
+===Chinese===
+“爸爸，我当时一心挂念着您，根本没有留意马车开往哪个方向，直到车在一条背街的一所房子前停下，我才发觉不对劲。这时车门开了，一位身着晚礼服的绅士请我下车。我几乎没多想，便照办了。
+“‘很遗憾，韦瑟雷尔小姐，令尊病得不轻，’扶我下车的那人说，‘您若肯移步寒舍，我这就让看护领您去见他。’
+“我像在梦里一样跟着他进了那所宅子，刚一跨进去，门便在我身后关上了。
+“‘我父亲在哪儿？他怎么会在这里？’我喊道，心里开始害怕起来。
+“‘见到他您就全明白了，’那人说着，猛地推开一间卧室的门。我走了进去，那扇门也在我身后关上了。随后我转过身，面对着屋里的男人。”
+“他是什么模样？”韦瑟雷尔喊道。
+
+===Original===
+“He was the man you were telling us about at dinner﻿—Dr. Nikola.”
+“Ah! And then?”
+“He politely but firmly informed me that I was his prisoner, and that until you gave up something he had for years been trying to obtain he would be compelled to detain me. I threatened, entreated, and finally wept, but he was not to be moved. He promised that no effort should be spared to make me comfortable, but he could not let me go until you had complied with his request. So I was kept there until late one night, when I was informed that I must be ready to leave the house. A brougham was at the door, and in this, securely guarded, I was conducted to the harbour, where a boat was in waiting. In this we were rowed out to a schooner, and I was placed on board her. A comfortably furnished cabin was allotted to me, and everything I could possibly want was given me. But though the greatest consideration in all other matters was shown me I could gather nothing of where we were going or what my fate was to be, nor could I discover any means of communicating with the shore. About midnight we got underway and commenced our voyage. Our destination was the island where you found me.”
+“And how did Nikola treat you during the voyage and your stay on Pipa Lannu?” I asked.
+“With invariable courtesy,” she replied. “A more admirable host no one could desire. I had but to express a wish and it was instantly gratified. When we were clear of the land I was allowed on deck; my meals were served to me in a cabin adjoining my own, and a stewardess had been specially engaged to wait upon me. As far as my own personal treatment went I have nothing to complain of. But oh, you can’t tell how thankful I was to get away; I had begun to imagine all sorts of horrors.”
+“Well, God be thanked, it’s all done with now,” I said earnestly.
+“And what is more,” said Wetherell, “you have won one of the best husbands in the world. Mr. Hatteras, your hand, sir; Phyllis, my darling, yours! God bless you both.”
+===Chinese===
+“就是您在晚饭时同我们讲起过的那个人——尼古拉博士。”
+“啊！然后呢？”
+“他彬彬有礼却又斩钉截铁地告知我，我是他的阶下囚；在您交出他多年来一直设法谋取的那件东西之前，他不得不扣留我。我威胁过，哀求过，最后哭了起来，他却丝毫不为所动。他答应定会竭尽全力让我起居舒适，但在您应允他的要求之前，他决不能放我走。我就这样一直被关在那里，直到一天深夜，有人通知我必须准备离开那所房子。门口停着一辆四轮轿式马车，我在严密看守下乘车来到海港，那里有一条小艇候着。我们乘小艇划到一艘纵帆船旁，我被带上了船。他们分给我一间陈设舒适的舱房，凡是我可能需要的东西一应俱全。可尽管在其他一切事情上他们都体贴入微，我却完全打听不到我们要去哪里、我将面临怎样的命运，也找不到任何与岸上联络的办法。午夜时分，船起锚开航。我们的目的地，就是你们找到我的那座岛。”
+“航行途中和在皮帕兰努岛上，尼古拉是怎么待你的？”我问道。
+“始终礼遇有加，”她答道，“再也找不到比他更周到的主人了。我只要提个念头，立刻就能如愿。船一驶离陆地，我就获准上甲板散步；一日三餐都在我隔壁的舱房里伺候，还专门雇了一名女侍应照料我。单论个人待遇，我实在没什么可抱怨的。可天哪，你们想象不出我能逃出来有多庆幸；我原本已经开始胡思乱想各种可怕的念头了。”
+“好了，感谢上帝，这一切如今都过去了。”我诚挚地说。
+“不仅如此，”韦瑟雷尔说，“你还赢得了世上最好的丈夫之一。哈特拉斯先生，把手给我；菲莉斯，我的乖女儿，把你的手也给我！愿上帝保佑你们俩。”
+
+===Original===
+Now what more is there to tell? A week later the eventful voyage was over and we were back in Sydney again.
+Then came our marriage. But, with your kind permission, I will only give you a very bare description of that. It took place at the cathedral, the Primate officiating. The Marquis of Beckenham was kind enough to act as my best man, while the Colonial Secretary, of course, gave his daughter away.
+But now I come to think of it, there is one point I must touch upon in connection with that happy occasion, and that was the arrival of an important present on the evening prior to the event.
+We were sitting in the drawing-room when the butler brought in a square parcel on a salver and handed it to Phyllis.
+“Another present, I expect,” she said, and began to untie the string that bound it.
+When the first cover was removed a layer of tissue paper revealed itself, and after that a large Russia leather case came into view. On pressing the spring the cover lifted and revealed a superb collet﻿—as I believe it is called﻿—of diamonds, and resting against the lid a small card bearing this inscription:
+
+> With heartiest congratulations and best wishes to Lady Hatteras, in memory of an unfortunate detention and a voyage to the Southern Seas,
+> From her sincere admirer,
+> Dr. Nikola.
+
+What do you think of that?
+===Chinese===
+如今还有什么可说的呢？一周后，这段波澜起伏的航程画上了句号，我们又回到了悉尼。
+接着便是我们的婚礼。不过，请容我只略作勾勒。婚礼在大教堂举行，由大主教亲自主持。贝肯汉姆侯爵盛情担任了我的男傧相，而把新娘交到我手上的，自然是殖民地秘书本人。
+不过仔细一想，关于那桩喜事，有一件事我非提不可，那就是婚礼前夜收到的一份非同寻常的贺礼。
+我们正坐在客厅里，管家端着银盘进来，上面放着一只方形包裹，递给了菲莉斯。
+“多半又是一份贺礼，”她说，随即解起捆扎的绳子。
+揭开外层包装，里面是一层薄绵纸，再往里便露出一只硕大的俄罗斯鞣革礼盒。按下弹簧，盒盖弹开，里面赫然是一条华美绝伦的钻石项链，靠在盒盖内侧有一张小卡片，上面写着：
+
+> 谨向哈特拉斯爵士夫人致以最诚挚的祝贺与最美好的祝愿，以纪念那次不幸的羁留与南海之行。
+> 您真诚的仰慕者
+> 尼古拉博士
+
+诸位觉得如何？
+
+===Original===
+---
+Well, to bring my long story to a close, the Great Event passed off with much éclat. We spent our honeymoon in the Blue Mountains, and a fortnight later sailed once more for England in the *Onzaba*. Both Mr. Wetherell﻿—who has now resigned office﻿—and the Marquis of Beckenham, who is as manly a fellow as you would meet anywhere in England, accompanied us home, and it was to the latter’s seaside residence that we went immediately on our arrival in the mother country. My own New Forest residence is being thoroughly renovated, and will be ready for occupation in the spring.
+And now as to the other persons who have figured most prominently in my narrative. Of Nikola, Baxter, Eastover, or Prendergast I have never heard since. What gigantic coup the first-named intends to accomplish with the little Chinese stick, the possession of which proved so fatal to Wetherell, is beyond my power to tell. I am only too thankful, however, that I am able to say that I am not in the least concerned in it. I am afraid of Nikola and I confess it. And with this honest expression of my feelings, and my thanks for your attention and forbearance, I will beg your permission to ring the curtain down upon the narrative of my **bid for fortune**.
+===Chinese===
+---
+好了，让我给这段漫长的故事收个尾吧。那场大喜之日办得风光无限。我们在蓝山（Blue Mountains）度过了蜜月，两周后再度登上“奥里萨巴”号启程返回英国。业已辞官的韦瑟雷尔先生，以及贝肯汉姆侯爵——全英格兰最磊落豪爽的好男儿——都随我们一同归国；一抵达祖国，我们便径直住进了侯爵的海滨宅邸。我自己在新森林的那座府邸眼下正在彻底修葺，开春便可入住。
+至于我这篇故事里其他几位举足轻重的人物：尼古拉、巴克斯特、伊斯特弗和普伦德加斯特，此后我便再未听闻他们的音讯。头一位究竟打算凭借那根曾给韦瑟雷尔带来如此大祸的中国小木棒成就怎样一番惊天动地的大事，我无从得知。不过，我只能庆幸自己与此事毫无瓜葛。我怕尼古拉，这一点我坦然承认。谨以这番肺腑之言，并致谢诸位的垂听与包涵，请允许我为这段“为财富投标”的经历拉下帷幕。

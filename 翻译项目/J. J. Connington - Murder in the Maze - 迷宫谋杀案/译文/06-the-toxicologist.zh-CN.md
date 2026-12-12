@@ -276,10 +276,11 @@ As the car moved off, the Chief Constable glanced along the street and then, wit
 The ironmonger, it seemed, kept such things in stock.
 
 ===Chinese===
+
 他下了车。
 “好了，走吧。一刻也别耽搁！”
 汽车开走后，郡警察局长沿着街面扫了一眼，随即带着刻意的收敛，慢悠悠地踱到本地那家五金铺门口。匆忙的痕迹一扫而空。他看上去只是个随便逛逛的买主。
-“晚上好。”他和气地对柜台后的人说，“看贵店的橱窗，货色似乎相当齐全。我想买一支小钻头，不知店里有沒有。能让我看一两支吗？”
+“晚上好。”他和气地对柜台后的人说，“看贵店的橱窗，货色似乎相当齐全。我想买一支小钻头，不知店里没有。能让我看一两支吗？”
 五金铺老板看来，确实备着这类货。
 
 ===Original===
@@ -321,11 +322,12 @@ He made his way to the police station, where the sergeant-in-charge, recognising
 “Yes, Sir Clinton. This way.”
 
 ===Chinese===
+
 碰巧，这些药剂师全都备着。
 “今晚就这些了，先生？”克林顿爵士接过纸包、付了钱时，他问道。
 “暂时就这些。”郡警察局长心不在焉地说；道过晚安，便出了店门。
-他一路走到警察站，值班巡佐认出他，立刻迎上前来。
-“这儿有没有一间房，能让我单独用十来分钟，巡佐？”
+他一路走到警察局，值班警佐认出他，立刻迎上前来。
+“这儿有没有一间房，能让我单独用十来分钟，警佐？”
 “有，克林顿爵士。这边请。”
 
 ===Original===
@@ -336,11 +338,12 @@ When this was brought, he shut the door again. Some minutes later he came out an
 “Here’s your Navy Cut, sergeant. I’m sorry I can’t give you the tins.”
 
 ===Chinese===
-“这间就挺好。”郡警察局长扫了一眼屋子，说道，“对了，巡佐，马上派个人去五金铺，替我买一只小台钳来——就是那种便携式的。我路过时在橱窗里见过。再等等——你抽 Navy Cut 吗？好。那就再捎两小罐来。”
-巡佐满腹狐疑地执行了命令；各色物件置办齐后，克林顿爵士关上门，动手干了起来。这活儿花去的时间比他预想的长，但末了总算办得称心。他又把下属唤了进来。
-“麻烦来一杯水，巡佐。”
-水送来后，他又关上了门。几分钟后，他出来唤巡佐。
-“这是你的 Navy Cut，巡佐。很抱歉，那两只罐子不能给你了。”
+
+“这间就挺好。”郡警察局长扫了一眼屋子，说道，“对了，警佐，马上派个人去五金铺，替我买一只小台钳来——就是那种便携式的。我路过时在橱窗里见过。再等等——你抽 Navy Cut 吗？好。那就再捎两小罐来。”
+警佐满腹狐疑地执行了命令；各色物件置办齐后，克林顿爵士关上门，动手干了起来。这活儿花去的时间比他预想的长，但末了总算办得称心。他又把下属唤了进来。
+“麻烦来一杯水，警佐。”
+水送来后，他又关上了门。几分钟后，他出来唤警佐。
+“这是你的 Navy Cut，警佐。很抱歉，那两只罐子不能给你了。”
 
 ===Original===
 The sergeant, completely at a loss to understand these proceedings, thanked him in a dazed fashion and began to sweep the tobacco from the table into his pouch.
@@ -350,11 +353,12 @@ On learning the distance he borrowed a bicycle from one of the constables.
 And with that the Chief Constable mounted the machine and rode off. The sergeant watched him out of sight and then returned into the police-station. He entered the room which Sir Clinton had been using and looked at the debris of the unknown experiment.
 
 ===Chinese===
-巡佐对这一连串作为全然摸不着头脑，晕晕乎乎地道了谢，动手把桌上的烟丝扫进自己的烟袋。
+
+警佐对这一连串作为全然摸不着头脑，晕晕乎乎地道了谢，动手把桌上的烟丝扫进自己的烟袋。
 “到惠斯特菲尔德有多远？”克林顿爵士问。
 问明距离后，他向一名警员借了辆自行车。
 “明天派人去惠斯特菲尔德取车——愿意的话，一个钟头后也行。我会留话，叫他们把车还你。”
-说罢，郡警察局长跨上车，骑走了。巡佐目送他消失，才转回警察站。他走进克林顿爵士方才用的那间房，望着那场不明实验留下的残局。
+说罢，郡警察局长跨上车，骑走了。警佐目送他消失，才转回警察局。他走进克林顿爵士方才用的那间房，望着那场不明实验留下的残局。
 
 ===Original===
 “He’s had something clipped in that vice, I suppose. And there’s a drill; I wonder where he picked that up. And he’s got some pinky stuff in that glass of water, too. And he takes away the tins and he leaves the tobacco to me. This is a rum kind of Chief Constable to have, for sure. What’s he getting at?”

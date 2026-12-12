@@ -118,17 +118,16 @@ Then it was over, and the skies were clear once more as Arcot lowered the proton
 "Let us go then," said Arcot.
 
 ===Chinese===
+
 “*没有了！*”托洛斯（Torlos）喘息道。他原是料到了的——然而，一个世界的消失——
 
 “我们不必再动手了。没有任何飞船来得及逃脱，而我们再去冒险，代价也太大，”莫里缓缓说道，“从那个世界逸出的能量，会把本星系其余的世界毁灭得同样彻底，多半还会叫那颗恒星本身炸开——或许就此炸出新的行星来，于是这个循环再度重演。只是维诺恩（Venone）如今看明白了，他们的罪犯也再不能去充实更多的世界。
 
 “我们也可以走了——回家。回到我们那些小小的尘埃微粒上去。”
 
-“可对地球人来说，那些尘埃微粒却是无比可亲的，而且是至关重要之物，”泽兹登·阿夫森（Zezdon Afthen）提醒道。
+“可对我们来说，那些尘埃微粒却是无比可亲、至关重要之物，地球人，”泽兹登·阿夫森（Zezdon Afthen）提醒道。
 
 “那么，走吧，”阿科特说。
-
----
 
 ===Original===
 It was dusk, and the rose tints of the recently-set sun still hung on the clouds that floated like white bits of cotton in the darkening blue sky. The dark waters of the little lake, and the shadowy tree-clad hills seemed very beautiful. And there was a little group of buildings down there, and a broad cleared field. On the field rested a shining, slim shape, seventy-five feet long, ten feet in diameter.

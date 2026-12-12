@@ -124,7 +124,7 @@ He leaned a little backward against a giant boulder, clasping his thin, brown ha
 “Meanwhile, far up the Capilano the banished chief had built his solitary home; for who can tell what fatal trick of sound, what current of air, what faltering note in the voice of the medicine-man had deceived his alert Indian ears? But some unhappy fate had led him to understand that his solitude must be of ten years’ duration, not ten days, and he had accepted the mandate with the heroism of a stoic. For if he had refused to do so his belief was that, although the threatened disaster would be spared him, the evil would fall upon his tribe. Thus was one more added to the long list of self-forgetting souls whose creed has been, ‘It is fitting that one should suffer for the people.’ It was the world-old heroism of vicarious sacrifice.
 
 ===Chinese===
-“‘他死了。’母亲对着她两个男孩婴孩的耳朵哭道。‘他斗不过那逼来的凶邪；它比他强——他，那么强壮、那么骄傲、那么勇敢的人。’
+“‘他死了。’母亲对着她两个男婴的耳朵哭道。‘他斗不过那逼来的凶邪；它比他强——他，那么强壮、那么骄傲、那么勇敢的人。’
 
 “‘他死了。’部族的男人们和女人们应声说。‘我们强壮勇敢的酋长，他死了。’他们就这样哀悼了长长的一年，可歌哭只添新悲；他没有回到他们中间。
 
@@ -156,7 +156,7 @@ He leaned a little backward against a giant boulder, clasping his thin, brown ha
 “But some strange filial intuition told the boys that their sire would some day return. Often they voiced this feeling to their mother, but she would only weep and say that not even the witchcraft of the great medicine-man could bring him to them. But when they were ten years old the two children came to their mother, hand within hand. They were armed with their little hunting-knives, their salmon-spears, their tiny bows and arrows.
 
 ===Chinese===
-“他听见雷鸟翅膀最后的一拍在岩壑间缓缓地、轻轻地、轻轻地消逝，便知道那鸟也在死去，因为它的灵魂正在离开它那庞大的黑躯体，不多时那灵魂便显现于天空。他望得见它在他头顶弯成弓形，随后才启程踏上通往幸福猎场（Happy Hunting Grounds）的迢迢长路，因为雷鸟的灵魂是一道绚烂的半圆虹彩，从一座峰顶跨到另一座峰顶。于是他抬起头来，因为他知道，这正是那年迈的巫医叮嘱他等候的征兆——他漫长放逐已经终结的征兆。
+“他听见雷鸟翅膀最后的一拍在岩壑间缓缓地、轻轻地、轻轻地消逝，便知道那鸟也在死去，因为它的灵魂正在离开它那庞大的黑躯体，不多时那灵魂便显现于天空。他望得见它在他头顶弯成弓形，随后才启程踏上通往极乐猎场的迢迢长路，因为雷鸟的灵魂是一道绚烂的半圆虹彩，从一座峰顶跨到另一座峰顶。于是他抬起头来，因为他知道，这正是那年迈的巫医叮嘱他等候的征兆——他漫长放逐已经终结的征兆。
 
 “而在这许多年里，在下面的潮水之乡，两个棕色小脸的双生子总在孩子气地问：‘我们的父亲在哪里？为什么别的男孩有父亲，我们却没有？’得到的只有那句重复了千百遍的回答：‘你们的父亲不在了。你们的父亲，那位大酋长，死了。’
 

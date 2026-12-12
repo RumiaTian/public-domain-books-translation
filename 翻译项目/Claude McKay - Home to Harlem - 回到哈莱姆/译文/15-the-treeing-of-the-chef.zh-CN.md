@@ -158,7 +158,8 @@ The sight of the chef grew more and more unbearable each day to the pantryman. H
 But the chef was hard to “get.” He had made and kept his place by being a perfect brutal machine, with that advantage that all mechanical creatures have over sensitive human beings. One day the pantryman thought he almost had his man. The chef had fed the steward, but kept the boys waiting for their luncheon. The waiters thought that he had one of his ornery spells on and was intentionally punishing them. They were all standing in the pantry, except Ray.
 
 ===Chinese===
-「杂种捞钢镚儿的」这句话，在配膳员心里长成了癌。它扎得深，就因为他是个货真价实的「私生子」，还因为他打心底痛恨他伺候的白人（他把他们一概叫做「白皮老粗」，crackers），痛恨他捞的那些小费。他知道他爹是某一个红脖子的白人，鄙夷他母亲的种族，没为他出过一文、尽过一分力。
+
+「杂种捞钢镚儿的」这句话，在配膳员心里长成了癌。它扎得深，就因为他是个货真价实的「私生子」，还因为他打心底痛恨他伺候的白人（他把他们一概叫做「白佬痞子」，crackers），痛恨他捞的那些小费。他知道他爹是某一个红脖子的白人，鄙夷他母亲的种族，没为他出过一文、尽过一分力。
 
 配膳员眼看厨师长，一天比一天难以忍受。他想过哪天夜里捅了他，或者一枪撂了他。他把怨气养到了发狂的地步，什么事都干得出来。可是黑地里结果了他，仇还不算报。配膳员要这尊活宝活着，好叫他想出一个法子，把他从高枝上羞辱地拽下来。
 
@@ -360,11 +361,12 @@ Luncheon was over, all the work was done, everything in order, and the entire cr
 ---
 
 ===Chinese===
+
 一天早晨在华盛顿，送冰的忘了给餐车供冰。班里有个人把一个小铜陀螺带上了餐车，侍者们玩一种叫做「放进拿出」（put-and-take）的简单新玩法，玩得正起劲。配膳员把自己的正事忘了个干净。厨师长到另一节餐车去，给厨房弄到了冰。配膳员再想起冰来，火车已经开出老远，在去纽约的路上了。他想起来，是因为冰激凌正在变软。他从洞口探进头去，向杰克要一块冰。厨师长说不行，冰只够厨房用的。
 
 厨师长带着一种叫人发怵的餍足神情，把恶毒的恨意盯进配膳员那张黄脸。配膳员回瞪着那张奸邪的黑脸，恨得一甩脑袋。冰激凌变得更软了。……
 
-午餐收了场，活计全完，事事齐整，火车到纽约时，全班人马都准备回家了。膳务员想直接回家，可他不得不等着，拿了钥匙去年场去，好让配膳员把冰补上。配膳员在华盛顿的疏忽，还挨了狠狠一顿申斥。……
+午餐收了场，活计全完，事事齐整，火车到纽约时，全班人马都准备回家了。膳务员想直接回家，可他不得不等着，拿了钥匙去车场去，好让配膳员把冰补上。配膳员在华盛顿的疏忽，还挨了狠狠一顿申斥。……
 
 ---
 
@@ -386,11 +388,12 @@ The chef and the pantryman returned together with the large baskets of provision
 A yellow girl passed by and waved a smile at the chef. He grinned, his teeth champing his cigar. The chef hated yellow men with “cracker” hatred, but he loved yellow women with “cracker” love. His other love was gin. But he never carried a liquor flask on the diner, because it was against regulations. And he never drank with any of the crew. He drank alone. And he did other things alone. In Philadelphia or Washington he never went to a buffet flat with any of the men.
 
 ===Chinese===
+
 一天早晨，二厨和四厨双双「撂了挑子」，都没来上工。膳务员向补给站监督订了两名厨子。杰克留在厨房里干活，厨师长和配膳员去仓库领全趟的货。……
 
 厨师长和配膳员提着全趟吃用的大筐子一块儿回来了。鸡蛋是厨师长亲手拎的，装在一只齐整的箱子里。他想起忘拿咖啡，就打发杰克回仓库去取。然后他开始归置厨房里的东西。配膳员归置配膳间里的。……
 
-一个黄皮姑娘打窗前走过，朝厨师长抛来一个笑。他咧嘴一乐，牙齿咬得雪茄咯咯响。厨师长怀着「白皮老粗」式的恨厌恶黄皮男人，却怀着「白皮老粗」式的热爱恋黄皮女人。他的另一宗爱是杜松子酒。可他从不在餐车上带酒瓶，因为违犯规章。他也从不跟班里人喝酒。他一个人喝。别的事他也一个人干。在费城或华盛顿，他从不跟班里的爷们儿一道上私酒公寓。
+一个黄皮姑娘打窗前走过，朝厨师长抛来一个笑。他咧嘴一乐，牙齿咬得雪茄咯咯响。厨师长怀着「白佬痞子」式的恨厌恶黄皮男人，却怀着「白佬痞子」式的热爱恋黄皮女人。他的另一宗爱是杜松子酒。可他从不在餐车上带酒瓶，因为违犯规章。他也从不跟班里人喝酒。他一个人喝。别的事他也一个人干。在费城或华盛顿，他从不跟班里的爷们儿一道上私酒公寓。
 
 ===Original===
 The girls working in the yards were always flirting with him. He fascinated them, perhaps because he was so Congo mask-like in aspect and so duty-strict. They could often wheedle something nice out of other chefs, but nothing out of *the* chef. He would rather give them his money than a piece of the company’s raw meat. The chef was generous in his way; Richmond Pete, who owned the saloon near the yards in Queensborough, could attest to that. He had often gossiped about the chef. How he “blowed them gals that he had a crush on in the family room and danced an elephant jig while the gals were pulling his leg.”
@@ -402,7 +405,8 @@ In that moment the pantryman made a lightning-bolt move; and shut down the littl
 ---
 
 ===Chinese===
-车场里做工的姑娘们总爱跟他打情骂俏。他迷得住她们，也许因为他那张脸活像刚果面具，人又铁面守职。她们常常能从别的厨师长那儿磨到点好东西，却从*这位*厨师长身上什么也磨不着。他宁可把自己的钱给她们，也不给公司一块生肉。厨师长自有他的大方；昆斯区车场附近开酒馆的里士满·皮特（Richmond Pete）可以作证。他常常讲起这位厨师长的闲话，说他怎样「在里屋里跟他迷上的那几个姑娘吹嘘，姑娘们一边拉扯着他的腿逗弄，他一边跳大象快步舞」。
+
+车场里做工的姑娘们总爱跟他打情骂俏。他迷得住她们，也许因为他那张脸活像刚果面具，人又铁面守职。她们常常能从别的厨师长那儿磨到点好东西，却从*这位*厨师长身上什么也磨不着。他宁可把自己的钱给她们，也不给公司一块生肉。厨师长自有他的大方；昆斯区车场附近开酒馆的里士满·皮特（Richmond Pete）可以作证。他常常讲起这位厨师长的闲话，说他怎样「在里屋里阔绰地请他迷上的那几个姑娘吃喝，姑娘们一边拿他开涮，他一边跳大象快步舞」。
 
 从窗口朝厨师长招手的那个黄皮姑娘长得俏。她那一下招手，把他那张脸变成了一件咧着大嘴傻笑的东西。他跨出厨房一步，去跟她腻歪几句。
 
@@ -422,7 +426,8 @@ The chef’s lower lip had flopped low down, dripping, and the cigar had fallen 
 “Hell!” The steward dashed out of the pantry to cut all the egg dishes off the bill. The passengers were getting clamorous. The waiters were asking those who had ordered eggs to change to something else. …
 
 ===Chinese===
-列车向西飞驰。晚餐的头一遍吆喝已经喊过，餐室里已经坐得满满当当。各式各样鸡蛋的吆喝喊出去六七遍还不止，厨师长才发现那一篮鸡蛋不见了。厨师长叫配膳员去请膳务员。配膳员心神古怪地恍惚着，连膳务员红得像根小萝卜把头探进来时，配膳间和厨房里正闹得天翻地覆这回事都忘了。
+
+列车向西飞驰。晚餐的头一遍吆喝已经喊过，餐室里已经坐得满满当当。各式各样鸡蛋的吆喝喊出去六七遍还不止，厨师长才发现那一篮鸡蛋不见了。厨师长叫配膳员去请膳务员。配膳员心神古怪地恍惚着，把这事忘了。等膳务员红得像根小萝卜把头探进来时，配膳间和厨房里早已乱作一团。
 
 厨师长的下嘴唇耷拉得低低的，往下滴着水，雪茄掉到什么地方去了。「把那些蛋从账上划掉吧，法雷尔先生。老天爷！」他呻吟道，「那些蛋千真万确是俺亲手拎上车的，眼下俺却不知道它们哪儿去了。」
 
@@ -444,9 +449,10 @@ Only Jake was keeping his head in the kitchen. He was acting second cook, for th
 “And he’ll break his black hide getting down,” the pantryman replied, bitterly.
 
 ===Chinese===
+
 膳务员提议搜一搜配膳间。配膳间翻了个底朝天。「它们不在那儿，除非长了脚自己走了。天上的老天爷哟！」厨师长呻吟道。「这事儿又深又邪，俺知道，因为俺就没出过这间厨房。」他同黄皮姑娘那一小段调笑，从他记忆里抹得干干净净。
 
-只有杰克在厨房里还保持着清醒。他在代理二厨，因为膳务员没能补上一个。他补来的那个四厨是新入这一行的，站在那里，眼见得精明，一张嘴却张得老大。
+只有杰克在厨房里还保持着清醒。他在代理二厨，因为膳务员没能补上一个。他补来的那个四厨是新入这一行的，站在那里，脑袋显眼地窄长，一张嘴张得老大。
 
 「你到底是见的哪门子鬼，就不干点活儿，黑鬼？」厨师长吼道，嘴角泛着白沫。
 

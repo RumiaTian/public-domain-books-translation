@@ -6,7 +6,8 @@ I got little sleep that night. My officers were constantly coming to me with rep
 “Arm these,” I directed, “and place all others below deck until after we have taken the *Sovong*. How about the *klangan*? They took no part in the mutiny. Are they for us or against us?”
 
 ===Chinese===
-那一夜我没怎么合眼。手下的军官们不停地来向我禀报。我从这些禀报中得知了船员们的心思——这是我最要紧的事。夺取『索翁号』无人反对，可事成之后该怎么办，众说纷纭。少数人想被送上索拉人的土地，好各自回家；多数人对劫掠商船兴致勃勃；至于探查阿姆托未知水域一事，多半闻之色变；有人不愿把韦帕贾囚犯送还故国；另有一伙活跃而极善鼓噪的少数，坚持船上指挥权应交到索拉人手里。这背后我已看出柯季的手笔，不待他们告诉我此议出自他那一伙小圈子，我已了然。
+
+那一夜我没怎么合眼。手下的军官们不停地来向我禀报。我从这些禀报中得知了船员们的心思——这是我最要紧的事。夺取「索翁号」无人反对，可事成之后该怎么办，众说纷纭。少数人想被送上索拉人的土地，好各自回家；多数人对劫掠商船兴致勃勃；至于探查阿姆托未知水域一事，多半闻之色变；有人不愿把韦帕贾囚犯送还故国；另有一伙活跃而极善鼓噪的少数，坚持船上指挥权应交到索拉人手里。这背后我已看出柯季的手笔，不待他们告诉我此议出自他那一伙小圈子，我已了然。
 「可有整整一百人，」甘福尔说，「他们的忠心靠得住。他们已认你为首领，会追随你、听你的号令。」
 「给这些人发兵器，」我吩咐，「把其余的人统统关到底舱，待拿下『索翁号』之后再放出来。克兰甘（klangan）怎么说？他们没参与哗变。他们是向着我们，还是向着对方？」
 
@@ -17,10 +18,11 @@ Kiron laughed. “They received no orders one way or the other,” he explained.
 As there were only five of the birdmen aboard the *Sofal*, I had not been greatly exercised about their stand; but I was glad to learn that they would not be antagonistic.
 
 ===Chinese===
+
 基隆笑起来。「他们两边的命令都没接到，」他解释，「他们没半点主见。除非受了饥饿、情爱、仇恨这类原始本能的驱使，否则没有上峰的命令他们便一动不动。」
 「而且他们才不在乎主子是谁。」佐格插嘴，「他们伺候得相当忠心——直到主子死了，或卖了他们，或把他们送了人，或被推翻；那时他们便把同样的忠心转给新主子。」
 「已有人告诉他们，你是他们的新主子了，」卡姆洛特说，「他们会听你的。」
-『索法尔号』上只有五个鸟人，他们的立场我本不甚挂怀；可得知他们不会与我为敌，我仍觉欣慰。
+「索法尔号」上只有五个鸟人，他们的立场我本不甚挂怀；可得知他们不会与我为敌，我仍觉欣慰。
 
 ===Original===
 At the twentieth hour I ordered the hundred upon whom we could depend assembled and held in the lower deck house, the others having all been confined below earlier in the night, in the accomplishment of which a second mutiny was averted only by the fact that all the men had been previously disarmed except the loyal Soldiers of Liberty.
@@ -28,9 +30,10 @@ All during the night we had been gradually gaining upon the unsuspecting *Sovong
 Closer and closer the *Sofal* crept toward her prey. A Soldier of Liberty, who had once been an officer in the Thoran navy, was at the wheel; no one was on deck but the members of the watch; in the lower deck house a hundred men were huddled waiting for the command to board; I stood beside Honan in the chart room (he was to command the *Sofal* while I led the boarding party), my eyes upon the strange Amtorian chronometer. I spoke a word to him and he moved a lever. The *Sofal* crept a little closer to the *Sovong*. Then Honan whispered an order to the helmsman and we closed in upon our prey.
 
 ===Chinese===
+
 到第二十个时辰，我下令将那靠得住的一百人集合、留在下层舱房里；其余的人早在入夜不久便已被关到底下去——办这事时险些又起一场哗变，全靠所有人事先都已被缴了械，只忠心的「自由之兵」例外，这才弭平。
-整整一夜，我们一点点追近那毫无觉察的『索翁号』，到如今我们已在她船尾偏左舷、不足百码之处。从我船右舷船首望去，我可见她在阿姆托无月之夜那神秘夜辉中黑黝黝地矗立，她的灯笼是白色与彩色的光点，她甲板上的值更者隐约可见。
-『索法尔号』一点一点向她的猎物挨近。掌舵的是一位「自由之兵」——他从前在索拉海军里当过军官；甲板上除了值更的几人之外别无他人；下层舱房里挤着一百号人，等候登船的号令；我站在海图室里霍南身旁（我率队登船时，由他指挥『索法尔号』），眼睛盯着那奇特的阿姆托计时器。我对他说了句话，他推上一根操纵杆。『索法尔号』又向『索翁号』挨近了些。随后霍南向舵手低声发令，我们便朝猎物合围过去。
+整整一夜，我们一点点追近那毫无觉察的「索翁号」，到如今我们已在她船尾偏左舷、不足百码之处。从我船右舷船首望去，我可见她在阿姆托无月之夜那神秘夜辉中黑黝黝地矗立，她的灯笼是白色与彩色的光点，她甲板上的值更者隐约可见。
+「索法尔号」一点一点向她的猎物挨近。掌舵的是一位「自由之兵」——他从前在索拉海军里当过军官；甲板上除了值更的几人之外别无他人；下层舱房里挤着一百号人，等候登船的号令；我站在海图室里霍南身旁（我率队登船时，由他指挥「索法尔号」），眼睛盯着那奇特的阿姆托计时器。我对他说了句话，他推上一根操纵杆。「索法尔号」又向「索翁号」挨近了些。随后霍南向舵手低声发令，我们便朝猎物合围过去。
 
 ===Original===
 I hastened down the companionway to the main deck and gave the signal to Kamlot standing in the doorway of the deck house. The two ships were close now and almost abreast. The sea was calm; only a gentle swell raised and lowered the softly gliding ships. Now we were so close that a man could step across the intervening space from the deck of one ship to that of the other.
@@ -39,10 +42,11 @@ For answer I ran across the deck of the *Sofal* and leaped aboard the other ship
 Behind us the grappling hooks were thrown over the rail of the *Sovong*. Every man had been instructed as to the part he was to play. Leaving Kamlot in command on the main deck, I ran to the tower deck with a dozen men, while Kiron led a score of fighting men to the second deck where most of the officers were quartered.
 
 ===Chinese===
+
 我急忙沿升降口下到主甲板，向站在舱房门口的卡姆洛特发出信号。两船此刻已靠得很近，几乎并肩。海面平静，只有轻柔的涌浪把悄然滑行的两船一抬一落。此时我们已近得一个人都能从一船甲板跨过中间的空当踏上另一船了。
-『索翁号』上的值更军官朝我们喝问。「你们要做什么？」他喝道，「让开！」
-作为回答，我冲过『索法尔号』的甲板，跃上那条船，一百个默不作声的人紧随我身后。无人喊叫，声响也极少——只有草鞋的窸窣与兵器的轻碰。
-我们身后，抓钩被抛过了『索翁号』的栏杆。每个人都受过自己所扮角色的叮嘱。我把主甲板交给卡姆洛特指挥，自己带着十几个人冲向塔台甲板，基隆则领着二十名战士扑向第二层甲板——那里住着大部分军官。
+「索翁号」上的值更军官朝我们喝问。「你们要做什么？」他喝道，「让开！」
+作为回答，我冲过「索法尔号」的甲板，跃上那条船，一百个默不作声的人紧随我身后。无人喊叫，声响也极少——只有草鞋的窸窣与兵器的轻碰。
+我们身后，抓钩被抛过了「索翁号」的栏杆。每个人都受过自己所扮角色的叮嘱。我把主甲板交给卡姆洛特指挥，自己带着十几个人冲向塔台甲板，基隆则领着二十名战士扑向第二层甲板——那里住着大部分军官。
 
 ===Original===
 Before the officer of the watch could gather his scattered wits, I had him covered with a pistol. “Keep quiet,” I whispered, “and you will not be harmed.” My plan was to take as many of them as possible before a general alarm could be sounded and thus minimize the necessity for bloodshed; therefore, the need for silence. I turned him over to one of my men after disarming him; and then I sought the captain, while two of my detachment attended to the helmsman.
@@ -90,9 +94,10 @@ I wondered what had become of the men who had accompanied me; but pride would no
 The teeth of my antagonist were bared in a grim and ferocious smile, as he battered relentlessly at my guard, as though he already sensed victory and was gloating in anticipation. The clanging of steel on steel now drowned all sounds from beyond the four walls of the cabin where we fought; I could not tell if fighting were continuing in other parts of the ship, nor, if it were, whether it were going in our favor or against us. I realized that I *must* know these things, that I was responsible for whatever took place aboard the *Sovong*, and that I must get out of that cabin and lead my men either in victory or defeat.
 
 ===Chinese===
+
 他把我逼得节节后退，绕着屋子转，直到他立于我与门之间；如此一来，我再无逃路，他便下手要麻利地了结我。这一场决斗，于我而言尽在防守。他攻势又快又绵密，我只能招架，交手头两分钟里我竟没还过一击。
 我纳罕随我同来的那几个人哪里去了；可自尊不许我唤他们相助——况且我后来才知，唤也无益，因为他们正自顾不暇，忙着抵挡几个紧随其后从下层冲上来的军官的攻击。
-我对手的牙咬得呲着，一副狰狞的笑，毫不留情地朝我的守势猛劈，仿佛已嗅到胜利的气味，正为将得手而暗自得意。钢与钢相击的铿锵声，此刻已盖过了我们交手这舱房四壁之外的一切声响；我分辨不出船上别处是否还在打，若在打，又是否对我方有利。我意识到自己 *必须* 知道这些事——『索翁号』上所发生的一切都由我负责，我必须冲出这间舱房，无论胜败，去引领我的人。
+我对手的牙咬得呲着，一副狰狞的笑，毫不留情地朝我的守势猛劈，仿佛已嗅到胜利的气味，正为将得手而暗自得意。钢与钢相击的铿锵声，此刻已盖过了我们交手这舱房四壁之外的一切声响；我分辨不出船上别处是否还在打，若在打，又是否对我方有利。我意识到自己 *必须* 知道这些事——「索翁号」上所发生的一切都由我负责，我必须冲出这间舱房，无论胜败，去引领我的人。
 
 ===Original===
 Such thoughts made my position even more impossible than as though only my life were at stake and drove me to attempt heroic measures for releasing myself from my predicament and my peril. I must destroy my adversary, and I must do so at once!
@@ -100,38 +105,43 @@ He had me now with my back almost against the wall. Already his point had touche
 As he sagged to the floor, I jerked my sword from his body and ran from his cabin. The entire episode had required but a few minutes, though it had seemed much longer to me, yet in that brief time much had occurred on the decks and in the cabins of the *Sovong*. The upper decks were cleared of living enemies; one of my own men was at the wheel, another at the controls; there was still fighting on the main deck where some of the *Sovong*’s officers were making a desperate last stand with a handful of their men. But by the time I reached the scene of the battle, it was over; the officers, assured by Kamlot that their lives would be spared, had surrendered—the *Sovong* was ours. The *Sofal* had taken her first prize!
 
 ===Chinese===
+
 这些念头叫我处境愈发艰难——仿佛不仅是我一条命悬于一线，更逼我使出拼命的法子来摆脱这困局与险境。我必须除掉对手，而且必须立即！
 此时他已逼得我背几乎贴到墙上。他的剑尖已在我脸颊上点过一下、身上点过两下，伤口虽不过擦破，我却已浑身是血。此刻他一阵癫狂地朝我扑来，定要立时了结我，可这一回我没退。我格开他的劈砍，使他的剑从我身子右边滑过——此刻我身子已贴近他；随即我收回剑尖，趁他未及回防，一剑捅进他的心窝。
-他瘫倒在地，我猛地抽出剑，冲出他的舱房。整桩事不过几分钟，我却觉得漫长得多；可就在这短短时间里，『索翁号』的甲板上与舱房中已发生许多变故。上层甲板的活敌已扫清；我的人有一个在舵轮旁，另一个在操纵器旁；主甲板上仍在打，几个『索翁号』军官带着一伙部下在做殊死的最后抵抗。可等我赶到战场，事已了结；军官们得了卡姆洛特保他们性命的承诺，已投降——『索翁号』是我们的了。『索法尔号』得了她的头一件战利品！
+他瘫倒在地，我猛地抽出剑，冲出他的舱房。整桩事不过几分钟，我却觉得漫长得多；可就在这短短时间里，「索翁号」的甲板上与舱房中已发生许多变故。上层甲板的活敌已扫清；我的人有一个在舵轮旁，另一个在操纵器旁；主甲板上仍在打，几个「索翁号」军官带着一伙部下在做殊死的最后抵抗。可等我赶到战场，事已了结；军官们得了卡姆洛特保他们性命的承诺，已投降——「索翁号」是我们的了。「索法尔号」得了她的头一件战利品！
 
 ===Original===
 As I sprang into the midst of the excited warriors on the main deck, I must have presented a sorry spectacle, bleeding, as I was, from my three wounds; but my men greeted me with loud cheers. I learned later that my absence from the fighting on the main deck had been noticed and had made a poor impression on my men, but when they saw me return bearing the scars of combat, my place in their esteem was secured. Those three little scratches proved of great value to me, but they were as nothing in comparison with the psychological effect produced by the wholly disproportionate amount of blood they had spilled upon my naked hide.
 We now quickly rounded up our prisoners and disarmed them. Kamlot took a detachment of men and released the Vepajan captives whom he transferred at once to the *Sofal*. They were nearly all women, but I did not see them as they were taken from the ship, being engaged with other matters. I could imagine, though, the joy in the hearts of Kamlot and Duare at this reunion, which the latter at least had probably never even dared to hope for.
 
 ===Chinese===
+
 我带着三处伤口、浑身是血地跃入主甲板上那群激昂的战士中间，模样想必颇为狼狈；可我的人以高声欢呼迎我。后来我才知道，我不在主甲板参战一事被人察觉，在我的人心里留了个不佳的印象，可当他们见我带着交锋的伤痕回来，我在他们心中的地位便稳了。那三道小擦伤对我价值连城，而比起它们溅在我赤裸皮肉上那全然不成比例的血量所产生的心理效用，又算不得什么了。
-我们随即把俘虏收拢、缴械。卡姆洛特带了一队人去放出韦帕贾俘虏，立刻把他们转移到『索法尔号』上。他们几乎全是女子，可她们被带下船时我并没看见，因我正忙着别的事。然而，卡姆洛特与杜阿雷重逢时心中的欢喜，我是想得见的——至少后者恐怕做梦也不敢奢望这一日。
+我们随即把俘虏收拢、缴械。卡姆洛特带了一队人去放出韦帕贾俘虏，立刻把他们转移到「索法尔号」上。他们几乎全是女子，可她们被带下船时我并没看见，因我正忙着别的事。然而，卡姆洛特与杜阿雷重逢时心中的欢喜，我是想得见的——至少后者恐怕做梦也不敢奢望这一日。
 
 ===Original===
 Rapidly we transferred all of the small arms of the *Sovong* to the *Sofal*, leaving only sufficient to equip the officers of the ill-starred vessel. This work was entrusted to Kiron and was carried out by our own men, while Gamfor, with a contingent of our new-made prisoners, carried all of the *Sovong*’s surplus provisions aboard our own ship. This done, I ordered all the *Sovong*’s guns thrown overboard—by that much at least I would cripple the power of Thora. The last act in this drama of the sea was to march our one hundred imprisoned malcontents from the *Sofal* to the *Sovong* and present them to the latters’ new commander with my compliments. He did not seem greatly pleased, however, nor could I blame him. Neither were the prisoners pleased. Many of them begged me to take them back aboard the *Sofal*; but I already had more men than I felt were needed to navigate and defend the ship; and each of the prisoners had been reported as having expressed disapproval of some part or all of our plan; so that I, who must have absolute loyalty and cooperation, considered them valueless to me.
 
 ===Chinese===
-我们飞快地把『索翁号』所有轻兵器搬到『索法尔号』上，只留下足够装备这条倒霉船的军官的份。这事交由基隆负责，由我们自己的人执行；甘福尔则带着一队新降的俘虏，把『索翁号』多余的口粮尽数搬到我们船上。办完这事，我下令把『索翁号』所有火炮抛进海里——至少借此削弱索拉的力量一分。这出海上大戏的最后一幕，是把我们囚禁的一百名心怀不满者从『索法尔号』押到『索翁号』上，连同我的问候一起移交给该船的新指挥官。他却似乎并不大高兴，我也怨不得他。囚犯们也不乐意。他们中有许多求我把他们带回『索法尔号』；可我手上的人手已多于驾船与守船所需；况且每个囚犯都曾被报上来过，说他们对我们的计划或部分、或全部地表示过反对；而我须要的是绝对的忠诚与合作，故而视他们于我无益。
+
+我们飞快地把「索翁号」所有轻兵器搬到「索法尔号」上，只留下足够装备这条倒霉船的军官的份。这事交由基隆负责，由我们自己的人执行；甘福尔则带着一队新降的俘虏，把「索翁号」多余的口粮尽数搬到我们船上。办完这事，我下令把「索翁号」所有火炮抛进海里——至少借此削弱索拉的力量一分。这出海上大戏的最后一幕，是把我们囚禁的一百名心怀不满者从「索法尔号」押到「索翁号」上，连同我的问候一起移交给该船的新指挥官。他却似乎并不大高兴，我也怨不得他。囚犯们也不乐意。他们中有许多求我把他们带回「索法尔号」；可我手上的人手已多于驾船与守船所需；况且每个囚犯都曾被报上来过，说他们对我们的计划或部分、或全部地表示过反对；而我须要的是绝对的忠诚与合作，故而视他们于我无益。
 
 ===Original===
 Kodj, strange to say, was the most persistent. He almost went on his knees as he pleaded with me to permit him to remain with the *Sofal*, and he promised me such loyalty as man had never known before; but I had had enough of Kodj and told him so. Then, when he found that I could not be moved, he turned upon me, swearing by all his ancestors that he would get even with me yet, even though it took a thousand years.
 Returning to the deck of the *Sofal*, I ordered the grappling hooks cast off; and presently the two ships were under way again, the *Sovong* proceeding toward the Thoran port that was her destination, the *Sofal* back toward Vepaja. Now, for the first time, I had opportunity to inquire into our losses and found that we had suffered four killed and twenty-one wounded, the casualties among the crew of the *Sovong* having been much higher.
 
 ===Chinese===
-说来奇怪，柯季最为执拗。他几乎要跪下来求我准他留在『索法尔号』上，并许我以人所未见的忠心；可我已受够了柯季，便照直告诉他。待他见我铁了心，便翻脸咒我，拿他历代祖先起誓，定要与我算这笔账，哪怕耗上一千年。
-回到『索法尔号』甲板，我下令解开抓钩；不多时两船又启航了，『索翁号』驶向她原定的索拉港口，『索法尔号』折回韦帕贾。此时我才头一回有空查问损失，得知我方阵亡四人、伤二十一人，而『索翁号』船员的伤亡要惨重得多。
+
+说来奇怪，柯季最为执拗。他几乎要跪下来求我准他留在「索法尔号」上，并许我以人所未见的忠心；可我已受够了柯季，便照直告诉他。待他见我铁了心，便翻脸咒我，拿他历代祖先起誓，定要与我算这笔账，哪怕耗上一千年。
+回到「索法尔号」甲板，我下令解开抓钩；不多时两船又启航了，「索翁号」驶向她原定的索拉港口，「索法尔号」折回韦帕贾。此时我才头一回有空查问损失，得知我方阵亡四人、伤二十一人，而「索翁号」船员的伤亡要惨重得多。
 
 ===Original===
 For the greater part of the remainder of the day I was busy with my officers organizing the personnel of the *Sofal* and systematizing the activities of this new and unfamiliar venture, in which work Kiron and Gamfor were of inestimable value; and it was not until late in the afternoon that I had an opportunity to inquire into the welfare of the rescued Vepajan captives. When I asked Kamlot about them, he said that they were none the worse for their captivity aboard the *Sovong*.
 “You see, these raiding parties have orders to bring the women to Thora unharmed and in good condition,” he explained. “They are destined for more important persons than ships’ officers, and that is their safeguard.
 
 ===Chinese===
-当日剩下的时间大半都花在与军官们一起整顿『索法尔号』的人手、理顺这桩生疏新营生的事务上——其中基隆与甘福尔帮了大忙，其功难估；直到傍晚时分，我才得空过问被救韦帕贾俘虏的安危。我问起卡姆洛特，他说她们在『索翁号』上囚了一段，倒也并无大碍。
+
+当日剩下的时间大半都花在与军官们一起整顿「索法尔号」的人手、理顺这桩生疏新营生的事务上——其中基隆与甘福尔帮了大忙，其功难估；直到傍晚时分，我才得空过问被救韦帕贾俘虏的安危。我问起卡姆洛特，他说她们在「索翁号」上囚了一段，倒也并无大碍。
 「你要知道，这些劫掠队奉命把女子毫发无损、养得好端端地带到索拉，」他解释，「她们是留给比船上军官更要紧的人物的，这便是她们的护身符。
 
 ===Original===
@@ -154,7 +164,8 @@ I thought that he took the matter rather seriously and was placing too much impo
 At that he looked horrified. “My sweetheart!” he exclaimed. “In the name of the ancestors of all the *jongs*! Do you mean to tell me that you do not know who Duare is?”
 
 ===Chinese===
-我觉得他把这事看得太重，把『索翁号』船长之举看得太严重——那毕竟未对姑娘造成实际伤害；可转念我又想，爱情对人的心智向来会耍些古怪把戏，对情人的一桩冒犯在他心里怕是会被放大成国难一般。
+
+我觉得他把这事看得太重，把「索翁号」船长之举看得太严重——那毕竟未对姑娘造成实际伤害；可转念我又想，爱情对人的心智向来会耍些古怪把戏，对情人的一桩冒犯在他心里怕是会被放大成国难一般。
 「罢了，如今都过去了，」我说，「你的心上人也已毫发无损地回到你身边。」
 他闻言一脸惊骇。「我的心上人！」他叫起来，「以历代所有『君』（jongs）的祖先之名！你莫不是要告诉我，你不知杜阿雷是谁？」
 
@@ -196,6 +207,7 @@ In response to my signal a soft, feminine voice bade me enter. I stepped into th
 I was equally dumbfounded—she was the girl from the garden of the *jong*!
 
 ===Chinese===
+
 我的口哨很简单，两个短而低的音，接一个较高较长的音；当我立在杜阿雷门前吹响它时，心却不在屋里那位公主身上，而落在远在韦帕贾库阿德（Kooaad）树城里的另一个姑娘身上。她常在我心头——那个我只惊鸿一瞥见过两次、只说过一次话的姑娘，而那一次，我向她倾诉了一份爱——那份爱将我攫住，正如未来某一日死亡将攫住我一样，完满、不由自主、无可挽回。
 回应我的口哨，一个柔和的女声请我进去。我踏入屋内，面对杜阿雷。一见我，她的眼睛睁得大大的，双颊飞起一阵红。「是你！」她叫道。
-我同样惊得说不出话——她便是『君』花园里那个姑娘！
+我同样惊得说不出话——她便是「君」花园里那个姑娘！

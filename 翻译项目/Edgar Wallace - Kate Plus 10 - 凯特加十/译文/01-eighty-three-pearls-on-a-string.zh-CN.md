@@ -8,11 +8,12 @@ Sibble did not reply, knowing by experience that, even as silence was insolence,
 Lord Flanborough was slightly over middle age, thin, bald and dyspeptic. His face was mean and insignificant and if you looked for any resemblance to the somewhat pleasant faces of the Feltons and Flanboroughs of past generations which stared mildly or fiercely, or (as in the case of the first Baron Felton and Flanborough, a poet and contemporary of Lovelace) with gentle melancholy from their massive frames in the long hall, you looked in vain. For George Percy Allington Felton, Earl of Flanborough, Baron Felton and Baron Sedgely of Waybrook, was only remotely related to the illustrious line of Feltons and had inherited the title and the heavily mortgaged estates of his great-uncle by sheer bad luck. This was the uncharitable view of truer Feltons who stood, however, more remotely in the line of succession.
 
 ===Chinese===
+
 弗兰伯勒伯爵按了按书房桌边的电铃，隔了恰好三秒钟，又按了一遍——其实男仆候班的门厅离书房少说也有五十码，而天生能三秒钟冲刺完这段路的侍者，还没有生出来过呢。
 然而那天早晨，勋爵大人威风所慑，男女仆役乃至府里的一切，无不畏服：一等男仆西布尔居然五秒钟就赶完了这段路。
 “喂，我按了铃，你怎么敢不来应？”伯爵厉声呵斥，瞪着那张红脸的仆人。
 西布尔不作声——经验告诉他：沉默固然无礼，开口更是放肆。
-弗兰伯勒勋爵年过半百还多一些，干瘦，秃顶，有胃病。他那张脸刻薄而无关紧要；长廊里那一辈辈费尔顿家与弗兰伯勒家先人的面容——或温和或威严地、或（如第一位费尔顿-弗兰伯勒男爵、诗人洛夫莱斯的同时代人那样）带着温柔的忧郁——从巨大的画框里望着你，你若想在他脸上寻出半点相似，那是白费工夫。因为这位乔治·珀西·阿灵顿·费尔顿——弗兰伯勒伯爵、费尔顿男爵兼韦布鲁克的塞奇利男爵——同显赫的费尔顿世系只有一点远亲关系，全凭十足的坏运气，继承了叔祖的爵位和负债累累的田产。这是血脉更正的费尔顿们刻薄的说法——不过论继承顺位，他们确实排得更远。
+弗兰伯勒勋爵年过半百还多一些，干瘦，秃顶，有胃病。他那张脸寒碜而不起眼；长廊里那一辈辈费尔顿家与弗兰伯勒家先人的面容——或温和或威严地、或（如第一位费尔顿-弗兰伯勒男爵、诗人洛夫莱斯的同时代人那样）带着温柔的忧郁——从巨大的画框里望着你，你若想在他脸上寻出半点相似，那是白费工夫。因为这位乔治·珀西·阿灵顿·费尔顿——弗兰伯勒伯爵、费尔顿男爵兼韦布鲁克的塞奇利男爵——同显赫的费尔顿世系只有一点远亲关系，全凭十足的坏运气，继承了叔祖的爵位和负债累累的田产。这是血脉更正的费尔顿们刻薄的说法——不过论继承顺位，他们确实排得更远。
 
 ===Original===
 Lord Flanborough had been Mr. George Felton of Felton, Heinrich and Somes, a firm which controlled extensive mining properties in various parts of the world, and the one bright spot in his succession to the peerage lay in the fact that he brought some two millions sterling to the task of freeing the estates of their encumbrances.
@@ -162,9 +163,10 @@ Moya laughed softly and saved what might have been a most embarrassing situation
 “Extraordinary,” murmured Lord Flanborough, and added humorously, “and an anarchist, too.”
 
 ===Chinese===
+
 老了一点，俊了一点，果断了一点——但终究是迈克尔，依旧那么风风火火，依旧那么没个正经。
 “他把我出场的好戏搅了，莫亚。”他大笑着说，快步向姑娘走来，“这些年不见，你可好——还是那么漂亮，真可恨。啊，弗兰伯勒勋爵，你保养得不错——上院那次航运法案的演说我拜读了——好演说；是你自己写的吗？”
-莫亚轻轻一笑，把一场极可能难堪的局面圆了过去——勋爵大人正组织一篇堂皇的抗议，抗议对方暗示那篇演出的著作权还有他一份。
+莫亚轻轻一笑，把一场极可能难堪的局面圆了过去——勋爵大人正组织一篇堂皇的抗议，抗议对方暗示那篇演说并非出自他一人手笔。
 “你倒是一点没变，迈克尔。”她说，毫不掩饰地欣赏着他，欣赏里却又隔着一层，“可你到底怎么进了警察队伍？”
 “真是奇了。”弗兰伯勒勋爵喃喃道，又打趣地补一句，“还是个无政府主义者呢。”
 
@@ -245,9 +247,10 @@ He lifted the cloak down very carefully and opened it to show the silk lining an
 Michael did not reply. He turned to the frightened waiting-woman with a kindly smile.
 
 ===Chinese===
+
 “不过，今冬时兴的这种皮斗篷，我要是还懂一点的话，”迈克尔老成地说，“我敢说，这件奢侈玩意儿同这桩失窃案大有干系。说实在的，亲爱的莫亚，”他说，“你这笔糊涂账，今年已经是第三起、第四起了。两起报了警，另一起的主人有本事，不用人帮就把失物找着了。”
 他小心翼翼地把斗篷取下来，翻开亮出绸里子——那串珠链正挂在一枚长长的扁平衣钩上，滴溜溜地晃。姑娘欢呼一声，把珠链从钩子上捋了下来。
-“神了吧？”迈克尔干巴巴地说，“打这种扁钩子问世以来，出这种事的没有三起也有半打了。你一赌气脱斗篷，钩子挂住链子，扯断了，你把斗篷往衣橱里一团——一桩大珠宝疑案就此开了场。”
+“神了吧？”迈克尔干巴巴地说，“打这种扁钩子问世以来，出这种事的何止三起，足有半打了。你一赌气脱斗篷，钩子挂住链子，扯断了，你把斗篷往衣橱里一团——一桩大珠宝疑案就此开了场。”
 “你不知道我多高兴。”姑娘说，“迈克尔，你真神了！”
 迈克尔没答话。他转向吓坏了的贴身女仆，和蔼地一笑。
 
@@ -273,7 +276,8 @@ He left the woman, overwhelmed, and returned with a very ruffled Lord Flanboroug
 “Beastly bad taste,” said Lord Flanborough, “and really, Pretherston, you came here as an officer of the law and not as an old acquaintance and I think that you exceed your duties, if you don’t mind my saying so.”
 
 ===Chinese===
-“所以你瞧，马丁太太，”迈克尔带着他那副温吞吞的神气说——那底下藏着的讥诮，勋爵大人一看就火——“你慷慨的东家为了你的舒坦，是不惜血本、无微不至的。等你到了西汉普顿，马丁太太（但愿你别把免费票的回程联弄丢了），你就可以同贵族老爷太太们平起平坐，在海滨大道上溜达，呼吸那平日专为你上等人制造的臭氧。你可以坐免费的长椅，看人生的游行从你面前走过，一面感念你上等人的慷慨，一面体味你这份好福气——它让你时时刻刻同英国的贵族为伍。礼拜天呢，马丁太太，你还可以上教堂，那儿的座位也有不少是免费的，没准还能同一位尊贵人物共用一本圣歌集——他的社会地位高出你十万八千里，往后是再不会认得你的。到那时，我信托你会以崭新的热忱祈祷，愿上院的各项审议蒙受神启。”
+
+“所以你瞧，马丁太太，”迈克尔带着他那副温吞吞的神气说——那底下藏着的讥诮，勋爵大人一看就火——“你慷慨的东家为了你的舒坦，是不惜血本、无微不至的。等你到了西汉普顿，马丁太太（但愿你别把免费票的回程联弄丢了），你就可以同贵族老爷太太们平起平坐，在海滨大道上溜达，呼吸那平日专为你上等人制造的臭氧。你可以坐免费的长椅，看人生的游行从你面前走过，一面感念你上等人的慷慨，一面体味你这份好福气——它让你时时刻刻同英国的贵族为伍。礼拜天呢，马丁太太，你还可以上教堂，那儿的座位也有不少是免费的，没准还能同一位尊贵人物共用一本圣歌集——他的社会地位高出你十万八千里，往后是再不会认得你的。到那时，我相信你会以崭新的热忱祈祷，愿上院的各项审议蒙受神启。”
 “哦，我一定，先生。”马丁太太说，几乎被他的口才震住了。
 他撇下那位晕头转向的妇人，同火冒三丈的弗兰伯勒勋爵和愤愤然的莫亚回到书房。
 “你这些鬼话，迈克尔。”姑娘怒道，“想挑拨我的仆人反对我，我看这可不厚道。”

@@ -71,7 +71,8 @@ During this reminiscence, the man on the ground had contrived to clear his mind 
 The Kid was inspired to further reminiscence. “Guess he’s feeling pretty poor,” he said. “It’s no good him trying to run for a while after he’s put his chin in the way of a real live one. I remember when Joe Peterson put me out, way back when I was new to the game—it was the same year I fought Martin Kelly. He had an awful punch, had old Joe, and he put me down and out in the eighth round. After the fight they found me on the fire escape outside my dressing room. ‘Come in, Kid,’ says they. ‘It’s all right, chaps,’ I says, ‘I’m dying.’ Like that. ‘It’s all right, chaps, I’m dying.’ Same with this guy. See what I mean?”
 
 ===Chinese===
-这段忆旧讲完之前，地上那位已经设法从小子上勾针造成的迷雾中缓过了神。他智力恢复的第一个迹象，是猛地窜上路去逃命。可他没跑出五码，就一屁股瘫坐了下去。
+
+这段忆旧讲完之前，地上那位已经设法从小子上勾拳造成的迷雾中缓过了神。他智力恢复的第一个迹象，是猛地窜上路去逃命。可他没跑出五码，就一屁股瘫坐了下去。
 
 小子受了触动，继续忆旧。「我看他是难受得很。」他说。「下巴颏送上去吃了一记真家伙，这一阵子他想跑也是白搭。我记得乔·彼得森（Joe Peterson）把我打出局那回——早在我还是新手的年月，就是跟马丁·凯利交手的那一年。老乔的拳头可吓人了，第八回合把我打得倒地不起。赛后他们在更衣室外的太平梯上找到了我。『进来吧，小子。』他们说。『没事的，哥们儿，』我说，『我快死了。』就是那样。『没事的，哥们儿，我快死了。』这家伙也一样。明白我的意思吗？」
 

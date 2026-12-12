@@ -66,7 +66,7 @@ Pauline regretted very much that she had no wine in the house; neither had they 
 ===Chinese===
 波琳深为懊恼，家里没有酒，啤酒也没有。他们父女并非滴酒不沾的人，只是那只小小的储藏柜里从不备这一类东西。
 
-「哦，多谢；不必费心。」他从壁炉台上拿起一瓶嗅盐来嗅了嗅。谈话有些冷场。波琳坐在窗边，托马斯先生坐在桌旁。末了他开言道。
+「哦，多谢；不必费心。」他从壁炉台上拿起一瓶嗅盐来嗅了嗅。谈话有些冷场。波琳坐在窗边，托马斯先生坐在桌旁。末了他开言道：
 
 「您整天都一个人在家吗？」
 
@@ -88,7 +88,7 @@ Pauline became impatient. She rose. “When you come again,” she said, “I ho
 
 「哦，这个嘛，」他嗤嗤地笑道，「闷——呃，年轻小姐们，您知道，通常是爱交际的。至少，」他为自己的俏皮话发出一声油腻腻的笑，「我们爱慕她们的交际。再说——害怕——唔，倘若我妹妹生得这样动人」——他瞟了一眼，看这句漂亮的恭维是否奏效——「我就不愿意让她独自一人守着屋子。」
 
-波琳不耐烦起来。她站起身。「您下回来的时候，」她说，「望我父亲能在家里。」
+波琳不耐烦起来。她站起身。「您下回来的时候，」她说，「但愿我父亲能在家里。」
 
 ===Original===
 Mr. Thomas rose too. He had begun to feel awkward. For want of something better to say, he asked whose was the portrait over the mantelpiece.
@@ -108,7 +108,7 @@ Pauline returned, opened the window and door for ten minutes, and went upstairs.
 
 「卡特赖特少校。」
 
-「卡特赖特少校！哎呀，这就是卡特赖特少校么？」他从未听说过这个人，却又不肯在一位于少校面前自认无知。
+「卡特赖特少校！哎呀，这就是卡特赖特少校么？」他从未听说过这个人，却又不肯在一位少校面前自认无知。
 
 「那么这位年轻绅士的肖像呢？」他侧眼觑着波琳，唇边挂着一抹可憎的傻笑，问道，「想来总不是我认得的人吧？」
 
@@ -208,7 +208,7 @@ A sudden thought struck her. He was shaky, and was holding on by the table. “I
 He was so amazed and terrified, not only at the sight of the blood, but at her extraordinary behaviour, that he turned ghastly white. The pain, however, recalled him to his senses; he rolled the handkerchief over the wound, twisted his own round it too, for the red stain came through Pauline’s cambric, and departed. The account current in the college was, that he had torn himself against a nail in a fence. The accident was a little inconvenient on the following Sunday, when he had to preach at Hogsbridge Corner; but as he reproduced the sermon on the carnal mind, which he knew pretty well by heart, he was not nervous. He had made it much simpler, in accordance with the advice given on a former occasion. He had struck out the metaphysics and had put in a new head—“Neither indeed *can* be.” “The apostle did not merely state a fact that the carnal mind was not subject to the law of God; he said, ‘Neither indeed *can* be.’ Mark, my brethren, the force of the neither can.”
 
 ===Chinese===
-「哦，求求您，科尔曼小姐，千万别声张，千万别向我父亲提起；我不知道会有什么后果；我真的没有别的意思；真的没有」——这话倒完完全全是真的。
+「哦，求求您，科尔曼小姐，千万别声张，千万别向您父亲提起；我不知道会有什么后果；我真的没有别的意思；真的没有」——这话倒完完全全是真的。
 
 「你这样的人，竟还打算教导世人宗教！我本该拦住你；可是不，我不愿被拖进泥潭里去。」
 

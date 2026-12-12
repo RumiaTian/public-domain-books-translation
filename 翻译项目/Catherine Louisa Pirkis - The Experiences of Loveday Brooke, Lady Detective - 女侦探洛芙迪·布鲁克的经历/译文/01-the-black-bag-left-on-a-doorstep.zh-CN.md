@@ -26,9 +26,10 @@
 “Undoubtedly; and it is in the servants’ hall that your services will be required. The thieves, whoever they were, were perfectly cognizant of the ways of the house. Lady Cathrow’s jewellery was kept in a safe in her dressing-room, and as the dressing-room was over the dining-room, Sir George was in the habit of saying that it was the ‘safest’ room in the house. (Note the pun, please; Sir George is rather proud of it.) By his orders the window of the dining-room immediately under the dressing-room window was always left unshuttered and without blind during dinner, and as a full stream of light thus fell through it on to the outside terrace, it would have been impossible for anyone to have placed a ladder there unseen.”
 
 ===Chinese===
+
 “那么，您的疑心是落在仆人们身上了？”
 
-“毫无疑问；而要借重的，正是您在仆人饭厅里头的那番本事。无论窃贼是谁，他们对这宅子的情形都了如指掌。卡斯罗夫人的珠宝，平日收在她更衣室内的一只保险箱里；由于更衣室正位于餐厅楼上，乔治·卡斯罗爵士惯常说，那是全宅“最保险（safest）”的一间屋子。（请注意这个双关，爵士对它颇为得意。）按他的吩咐，就在更衣室窗子正下方的那扇餐厅窗户，每逢用餐时总不落百叶、不拉窗帘，于是一整束灯光便由此倾泻到外面的露台上，谁也不可能在那里架起梯子而不被发觉。”
+“毫无疑问；而要借重的，正是您在仆人饭厅里头的那番本事。无论窃贼是谁，他们对这宅子的情形都了如指掌。卡斯罗夫人的珠宝，平日收在她更衣室内的一只保险箱里；由于更衣室正位于餐厅楼上，乔治·卡斯罗爵士惯常说，那是全宅‘最保险（safest）’的一间屋子。（请注意这个双关，爵士对它颇为得意。）按他的吩咐，就在更衣室窗子正下方的那扇餐厅窗户，每逢用餐时总不落百叶、不拉窗帘，于是一整束灯光便由此倾泻到外面的露台上，谁也不可能在那里架起梯子而不被发觉。”
 
 ===Original===
 “I see from the newspapers that it was Sir George’s invariable custom to fill his house and give a large dinner on Christmas Eve.”
@@ -90,11 +91,12 @@ Ebenezer Dyer was not, as a rule, given to enthusiasm; but he would at times wax
 “Too much of a lady, do you say?” he would say to anyone who chanced to call in question those qualifications. “I don’t care twopence-halfpenny whether she is or is not a lady. I only know she is the most sensible and practical woman I ever met. In the first place, she has the faculty﻿—so rare among women﻿—of carrying out orders to the very letter: in the second place, she has a clear, shrewd brain, unhampered by any hard-and-fast theories; thirdly, and most important item of all, she has so much common sense that it amounts to genius﻿—positively to genius, sir.”
 
 ===Chinese===
+
 大约五六年前，命运之轮猛地一转，洛芙迪被抛到了世上，身无分文，几乎举目无亲。她发觉自己没有任何可拿来谋生的才艺，索性不顾世俗成规，为自己择了一门职业，这门职业把她与从前的交游、与她原有的社会地位，一刀两断。五六年间，她在自己这一行的底层耐着性子苦苦熬着；后来，机缘——说得更确切些，是一桩错综复杂的刑事案件——使她得以接近林奇大院那家蒸蒸日上的侦探事务所那位经验丰富的所长。他很快就看出了她是块什么材料，于是把更高一等的差事派到她手里——那些差事，既给他也给洛芙迪，同样带来了报酬与声名的双丰收。
 
 埃比尼泽·戴尔照例不是个容易激动的人；可一谈起布鲁克小姐对她所选这门行当的资质，他有时也会滔滔不绝、赞不绝口。
 
-“您说她太像个上流女士了？”遇到有人碰巧质疑起这些资质，他便会对那人说道，“她是不是女士，我半个两便士都不在乎。我只知道，她是我所见过的最明白事理、最讲求实际的女人。其一，她有一种在女人中间殊为罕见的天赋——能够一字不差地照命令办事；其二，她头脑清醒、精明，不受任何僵化成见的束缚；其三，也是最重要的一点，她的常识丰富到了近乎天才的地步——货真价实的天才，先生。”
+“您说她太像个上流女士了？”遇到有人碰巧质疑起这些资质，他便会对那人说道，“她是不是女士，我连两便士半都不在乎。我只知道，她是我所见过的最明白事理、最讲求实际的女人。其一，她有一种在女人中间殊为罕见的天赋——能够一字不差地照命令办事；其二，她头脑清醒、精明，不受任何僵化成见的束缚；其三，也是最重要的一点，她的常识丰富到了近乎天才的地步——货真价实的天才，先生。”
 
 ===Original===
 But although Loveday and her chief as a rule, worked together upon an easy and friendly footing, there were occasions on which they were wont, so to speak, to snarl at each other.
@@ -586,9 +588,10 @@ Loveday was stirring early the next morning, and the eight o’clock train for W
 “Cracker fired. Am just starting for Wreford. Will wire to you from there. L. B.”
 
 ===Chinese===
+
 那一夜，全宅上下熬到很晚，却从四面八方都未得到斯特凡妮的半点消息。贝茨先生已向乔治爵士力陈，为这姑娘大张旗鼓地四处搜捕未免失策，搜捕之声万一传到她耳中，反倒会把她吓住，不敢去同他乐于一口认定的那个“同伙”会合。
 
-“我们要悄悄地跟住她，乔治爵士，像影子跟住人那样悄无声息，”他曾慷慨激昂地说，“这样我们便能撞见这两人，我深信还能撞见他们那批赃物。”乔治爵士这边，也把贝茨先生的这番意思转告给了全宅上下；若不是洛芙迪一早黄昏时分派人给小霍尔特送了口信，宅子外面怕是没有一个人会知道斯特凡妮失踪的事。
+“我们要悄悄地跟住她，乔治爵士，像影子跟住人那样悄无声息，”他曾慷慨激昂地说，“这样我们便能撞见这两人，我深信还能撞见他们那批赃物。”乔治爵士这边，也把贝茨先生的这番意思转告给了全宅上下；若不是洛芙迪傍晚时分便派人给小霍尔特送了口信，宅子外面怕是没有一个人会知道斯特凡妮失踪的事。
 
 第二天清早，洛芙迪便起身了，八点钟开往雷福德的那班火车上，便有了她这个乘客。动身之前，她给林奇大院的所长发了一封电报。电文读起来颇为古怪，如下：——
 

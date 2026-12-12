@@ -94,11 +94,12 @@ And thereafter Manuel talked with Freydis, confessing that the appearance of the
 “The answer is perhaps no, and not impossibly yes,” replied Freydis. “For by the ancient Tuyla mystery they extract that which is best in them to inform their images, and this is apt to leave them empty of virtue. But I would have you consider that their best endures, whereas that which is best in other persons is obliterated on some battlefield or mattress or gallows That is why I have been thinking that this afternoon﻿—”
 
 ===Chinese===
+
 「唔，唔，这件事我们且缓一缓，」曼努埃尔说。
 
 此后曼努埃尔便同弗蕾迪丝谈起了这事，承认这些施法者的模样叫他心里不安。他说，他原以为造出活生生的像是一桩可羡的事，直到他亲眼看到、又细心思量了这些惯于造像之辈的模样。他们是一族又丑又孱弱、动辄动火的生灵，曼努埃尔说：他们好逸恶劳、心怀怨毒、满口谎话，料理起日常事务来同白痴相去无几：他们明明白白地蔑视一切不会造像的人，又分明憎恶一切会造像的人。对曼努埃尔他们格外地居高临下，一口咬定他不过是个走运而做作的冒牌魔法师，还说这位自封的奇术师闯下的祸害，往往着实不小。那么，让一个高挑的小伙子去追摹的，竟是这群疯疯癫癫、捏泥塑像的独居胡蜂么？倘若曼努埃尔学来了他们的手艺（他末了这样问），会不会也沾上他们的德性？
 
-「答案么，或许是『不会』，也未尝不会还是『会』，」弗蕾迪丝答道。「因为凭着古老的图伊拉秘法，他们把自己身上最好的东西提炼出来，灌注进他们的造像里去，而这一来，他们自己往往就被掏空了德性。不过我要你想一想：他们最好的那部分得以长存，而旁人身上最好的那部分，却是在哪一处战场上、哪一张床垫上或哪一座绞架上被抹掉的。所以我今天下午一直在想——」
+「答案么，或许是『不会』，也未尝不是『会』，」弗蕾迪丝答道。「因为凭着古老的图伊拉秘法，他们把自己身上最好的东西提炼出来，灌注进他们的造像里去，而这一来，他们自己往往就被掏空了德性。不过我要你想一想：他们最好的那部分得以长存，而旁人身上最好的那部分，却是在哪一处战场上、哪一张床垫上或哪一座绞架上被抹掉的。所以我今天下午一直在想——」
 
 ===Original===
 “No, we will let that wait a bit, for I must turn this over in my mind,” said Manuel, “and my mature opinion about this matter must be expressed later.”

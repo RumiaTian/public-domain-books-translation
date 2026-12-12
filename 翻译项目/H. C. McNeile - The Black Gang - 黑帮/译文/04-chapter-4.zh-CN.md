@@ -8,7 +8,7 @@ Number 5, Green Street, Hoxton, was not a prepossessing abode. A notice on one o
 The second and third floors were apparently occupied by his staff, which seemed unduly large considering the locality and quality of his business. Hoxton is hardly in that part of London where large sums of money might be expected to change hands, and yet there was no doubt that Mr. William Atkinson’s staff was both large and busy. So busy indeed were his clerks that frequently ten and eleven o’clock at night found them still working hard, though the actual business of the day downstairs concluded at six o’clock﻿—eight Saturdays.
 
 ===Chinese===
-霍克斯顿（Hoxton）格林街（Green Street）五号，可不是一处招人喜欢的好住处。楼下那几扇肮脏的窗户中，有一扇贴着告示，称威廉·阿特金森先生（Mr. William Atkinson）愿以合适的抵押品放款：营业时间登门一瞧，便知此言不虚——只不过阿特金森先生那位伙计的长相，倒叫有心借钱的人纳闷，他这副咄咄逼人的英国名字究竟是怎么来的。
+霍克斯顿（Hoxton）格林街（Green Street）五号，可不是一处招人喜欢的好住处。楼下那几扇肮脏的窗户中，有一扇贴着告示，称威廉·阿特金森先生（Mr. William Atkinson）愿以合适的抵押品放款：营业时间登门一瞧，便知此言不虚——只不过阿特金森先生那位伙计的长相，倒叫有心借钱的人纳闷，他这个醒目得扎眼的英国名字究竟是怎么来的。
 
 二楼和三楼显然住着他手下的办事人员，以那一带的地段和他那档子买卖而论，这班人马未免太多。霍克斯顿算不上伦敦那种会有大笔银钱易手的地段，可威廉·阿特金森先生的部下又多又忙，却是千真万确的事。他的职员们忙到这般田地，夜里十点、十一点钟还常见他们伏案苦干，尽管楼下白天那摊正经买卖六点钟就收了——星期六开到八点。
 
@@ -85,8 +85,6 @@ He opened it cautiously, and the subdued hum of voices from above came a little 
 「一帆风顺，」他喃喃道，「完全是按老规矩来的。这会儿，老伙计，该办节目单上的第二桩了。我要找的，准是这扇门。」
 
 他小心翼翼地把门推开一条缝，楼上隐隐的人声嗡嗡，听得更清楚了些。随即，他像一道黑影，悄无声息地没入了楼上那半明半暗的屋子。
-
----
 
 ===Original===
 It was undoubtedly a house of surprises, was Number 5, Green Street. A stranger passing through the dingy office on the ground floor where Mr. Atkinson’s assistant was wont to sit at the receipt of custom, and then ascending the stairs to the first storey would have found it hard to believe that he was in the same house. But then, strangers were not encouraged to do anything of the sort.
@@ -216,7 +214,7 @@ Mr. Latter was breathing heavily.
 
 「那你要我做什么，伯爵？」
 
-「什么也不用做，照你原先打算的那样做就是，」对方答道。他瞥了一眼书桌上的记事本。「我看，你原是要去谢菲尔德（Sheffield）那边的曼顿夫人（Lady Manton）府上的。计划不变——去就是了。十之八九，事情就会在她家里发生。」他鄙夷地瞟了瞟对方那张有些发青的脸，随即神色陡然一变。「你明白吗，拉特先生，」他的嗓音平静得叫人发寒，「你明白我的话，是吗？你按原定计划去曼顿夫人府上，照旧行事，就当从未收到过这张字条。因为，你若不照办——你若想跟我耍花招——那不论黑帮会还是会对你怎么样，不论警察是保得住你还是保不住你——你都要应付我们这一关。而这一关意味着什么，你是清楚的。」
+「什么也不用做，照你原先打算的那样做就是，」对方答道。他瞥了一眼书桌上的记事本。「我看，你原是要去谢菲尔德（Sheffield）那边的曼顿夫人（Lady Manton）府上的。计划不变——去就是了。十之八九，事情就会在她家里发生。」他鄙夷地瞟了瞟对方那张有些发青的脸，随即神色陡然一变。「你明白吗，拉特先生，」他的嗓音平静得叫人发寒，「你明白我的话，是吗？你按原定计划去曼顿夫人府上，照旧行事，就当从未收到过这张字条。因为，你若不照办——你若想跟我耍花招——那不论黑帮会不会对你怎么样，不论警察是保得住你还是保不住你——你都要应付我们这一关。而这一关意味着什么，你是清楚的。」
 
 ===Original===
 “Supposing the gang gets me and foils the police,” muttered Latter through dry lips. “What then?”
@@ -232,13 +230,13 @@ There was something so supremely confident in the tone of the Count’s voice, t
 ===Chinese===
 「万一那帮人得了手，避开了警察，把我弄了去呢，」拉特干着嗓子嘟囔道，「那怎么办？」
 
-「我亲自对付他们。他们搅了我的局。」
+「我亲自对付他们。他们惹恼了我。」
 
 伯爵的口气里有一种凛然的自信，叫对方忍不住飞快地瞥了他一眼。
 
 「可你心里有数他们是什么人吗？」他急切地问。
 
-「没有——眼下还没有。他们的头儿是个聪明人——可我也是。他们存心要和我较量，我也忍够了。倘若警察替我把他们一网打尽，省事不少；要是不然……」
+「没有——眼下还没有。他们的首领是个聪明人——可我也是。他们存心要和我较量，我也忍够了。倘若警察替我把他们一网打尽，省事不少；要是不然……」
 
 ===Original===
 The Count shrugged his shoulders, and with a gesture of his hand dismissed the matter. Then he picked up a piece of paper from the desk and glanced at it.

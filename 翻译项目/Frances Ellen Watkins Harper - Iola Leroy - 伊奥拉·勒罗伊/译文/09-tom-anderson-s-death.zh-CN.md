@@ -96,11 +96,12 @@ A gleam of grateful recognition passed over the drawn features of Tom, as the wa
 Robert followed his friend into the hospital, tenderly and carefully helped to lay him down, and remained awhile, gazing in silent grief upon the sufferer. Then he turned to go, leaving him in the hands of Iola, but hoping against hope that his wounds would not be fatal.
 
 ===Chinese===
+
 “上尉，”一名年轻士兵上前一步，向长官行了军礼，“我们全都在船上，船一头撞上了泥滩，我们几个人的力气加在一处，也不够把它推回水里去。就在那时，叛军朝我们开了火。有一阵子我们趴在船里，可他们还是一个劲儿地打。汤姆把整个局面看在眼里，说：‘总得有一个人死，我们才出得去。死谁不是死，我去也一样。你们是当兵的，还能打仗。他们就是打死俺，也不算个啥。’于是汤姆跳出去，把船往水里推。就在那时，叛军的子弹雨点般落在他四周。他中了七八颗，我怕是没有指望了。”
 
 “哦，汤姆，你要是没去就好了。哦，汤姆！汤姆！”罗伯特喊道，声调里满是绞痛。
 
-朋友的哀声一落进汤姆的耳朵，他那张扭曲的脸上便掠过一丝感激的认出了的神情。他想说话，可话到了唇边就断了，人也昏死过去。
+朋友的哀声一落进汤姆的耳朵，他那张扭曲的脸上便掠过一丝认出他来的感激神情。他想说话，可话到了唇边就断了，人也昏死过去。
 
 “这样吧，”西比尔上尉说，“把他安置到最好的病房里去。交给勒罗伊小姐（Miss Leroy）照护。只要好好的看护能把他从死路上拉回来，她拿得出的看护和心力，一样也不会短了他的。马上派人去请格雷沙姆医生（Dr. Gresham）。”
 

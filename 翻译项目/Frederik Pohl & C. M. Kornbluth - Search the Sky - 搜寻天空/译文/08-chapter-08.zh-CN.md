@@ -339,7 +339,7 @@ The planet of the graybeard had gone to seed; nothing new, nothing not hallowed 
 
 His home, Halsey’s Planet, was rapidly, calmly, inevitably depopulating itself.
 ===Chinese===
-这当然说通了。罗斯郁郁地对自己说，这解释了一切——只除了一点：为什么在格姆瑟、克莱德、塞尔纳斯一号、拉根斯世界、天仓五二号、五车二那八颗行星，也许还有一百来颗别的行星上，F.T.L. 秘密显然陷入了同样深重甚至更糟的荒废。
+这当然说通了。罗斯郁郁地对自己说，这解释了一切——只除了一点：为什么在格姆瑟、克莱德、瑟努斯一号、拉根斯世界、鲸鱼座τ二、五车二那八颗行星，也许还有一百来颗别的行星上，F.T.L. 秘密显然陷入了同样深重甚至更糟的荒废。
 
 拉根斯世界整个没了，淹死在一片行星状星云里。
 
@@ -516,6 +516,6 @@ The rest of the courtroom scene was kaleidoscopic in Ross’s recollection. The 
 
 And they were hustled out as the judge, even more wrathful than before, turned to pronounce sentence on Helena.
 ===Chinese===
-法庭上的其余部分在罗斯的回忆里像万花筒。他唯一清楚记得的，是法官对他和伯尼宣读的声音：「——终身，只要全能的上帝以她无限的智慧容许你们一息尚存，即予放逐出阿佐尔及其所有盟邦世界，投入『「密涅瓦」轨道』上的囚船。」
+法庭上的其余部分在罗斯的回忆里像万花筒。他唯一清楚记得的，是法官对他和伯尼宣读的声音：「——终身，只要全能的上帝以她无限的智慧容许你们一息尚存，即予放逐出阿佐尔及其所有盟邦世界，投入『密涅瓦轨道』上的囚船。」
 
 他们被推了出去，而法官则转向海伦娜，比先前更加怒不可遏地准备宣判。

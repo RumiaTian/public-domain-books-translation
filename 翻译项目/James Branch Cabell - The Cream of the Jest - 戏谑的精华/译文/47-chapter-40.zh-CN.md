@@ -48,10 +48,6 @@ He showed me the sigil of Scoteia, having told this tale.﻿ ﻿…
 
 讲完这段故事，他把斯科泰亚（Scoteia）的符印拿给我看。……
 
----
-
-			
-
 ===Original===
 
 I had thought from the first there would prove to be supernal double-dealing back of all this. The Wardens of Earth sometimes unbar strange windows, I suspect﻿—windows which face on other worlds than ours; and They permit this-or-that man to peer out fleetingly, perhaps, just for the joke’s sake; since always They humorously contrive matters so this man shall never be able to convince his fellows of what he has seen, or of the fact that he was granted any peep at all. The Wardens without fail arrange what we call﻿—gravely, too﻿—“some natural explanation.”
@@ -96,13 +92,9 @@ But there is the faith that moves mountains, as we glibly acknowledge with uncon
 
 因为肯纳斯顿拿给我看的，原来是一只冷霜罐的金属盖。这一点我拿得准，因为哈罗比「埃及艳后面霜」（Crême Cleopatre）正是本公司制造的最畅销的产品之一。有多少千名丈夫，能在他们妻子的物件里随手翻出一件恰如肯纳斯顿所发现的护符，我真不好意思告诉你数目。当初这东西首次投放市场时，罐盖上那图样还是我亲自选定的。你也许记得，盖子是用灰蜡封上的，为的是坐实那个笼统的观感：我们卖的乃是古埃及的美容秘辛。而罐盖上的图样——这一点我后来特意费心查证过——不属于任何已知的字母。P. N. 弗莱厄蒂（P. N. Flaherty，受牵连的美术师）告诉我，那是他「凭脑袋现编的」——用一只漫不经心的手，把毫无意义的花体涡卷、圆点和圈圈搅在一起，又在整体正中画上一道裂纹，「好让它看着古旧些」。当初肯纳斯顿捡起的第一片盖子，正是顺着这道形似裂缝的纹路断开的——因为脆薄的金属恰恰在那里最薄。他拿给我看的那个盖子，自然已是完好的一片。……弗莱厄蒂先生在这桩事里的分儿，不过如此；至于圣书体的学问，或者除了从电影里拾得的皮毛之外的任何异教知识，我是世上最后一个会疑心到他头上的人。
 
-肯纳斯顿太太惯用哈罗比的埃及艳后面霜，本在情理之中；说实在的，正如我妻子时常指出的，肯纳斯顿太太用的化妆用品数量可观。至于阿拉代斯太太（Mrs. Allardyce）的手提包里恰有一罐埃及艳后面霜，那几乎是势所必然：火车旅途中蒙了一路尘土之后，再没有比它更好的养颜清面之品了——这一点，哈罗比父子公司的广告是众口一辞予以承认的。
+肯纳斯顿太太惯用哈罗比的埃及艳后面霜，本在情理之中；说实在的，正如我妻子时常指出的，肯纳斯顿太太用的化妆用品数量可观。至于阿拉代斯太太（Mrs. Allardyce）的手提包里恰有一罐埃及艳后面霜，那几乎是势所必然：火车旅途中蒙了一路尘土之后，再没有比它更好的养颜清面之品了——这一点，哈罗比父子公司的广告是众口一词予以承认的。
 
 然而，世上自有那移山的信心——这话我们说得溜顺，却全不理会这话里骇人的真实；而费利克斯·肯纳斯顿从最初一刻起，便对这件护符深信不疑。就这样，凭着他的信心，也凭着天知道是怎样的一种灵魂的饥渴，他这血肉之躯的生命里，那么多个漫长的钟头——而且，讥诮之处正在于此——那么多心满意足、艺事上大有收成的钟头，都献给了对一座蜃楼的凝望。他不止一次在妻子眼中撞见怜悯与讶异，这无足诧异：的确，她几乎不可能不疑心他的头脑出了毛病；只是因为爱他，她便设法护着他——这正是女人的做法。……我发觉这整桩事情滑稽得很，又实在令人心碎。但就我所能证明的而言，尘世的看守者依旧全身而退。无论那些窗曾不曾开启过，总之没有留下任何证据。……
-
----
-
-			
 
 ===Original===
 

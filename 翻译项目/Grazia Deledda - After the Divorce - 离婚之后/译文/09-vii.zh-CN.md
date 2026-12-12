@@ -93,7 +93,8 @@ Giovanna was sewing at the door, as round and fresh and rosy as though no misfor
 At this Giovanna became suddenly grave, replying with an air of mystery that they had had news of the prisoner only a short time before.
 
 ===Chinese===
-听了这话，乔凡娜的神色忽然庄重起来，带着一脸神秘的气气回答说，就在不久之前，她们才得到过那囚犯的消息。
+
+听了这话，乔凡娜的神色忽然庄重起来，带着一脸神秘的神气回答说，就在不久之前，她们才得到过那囚犯的消息。
 
 ===Original===
 “Ah!” said the man, without pressing the matter further. “Can you tell me if Isidoro Pane is anywhere about? I want to see him.”
@@ -123,7 +124,8 @@ The fisherman, in justice to whom it should be said that he fished for trout and
 The sun was sinking after a day of intense heat. Not a leaf stirred in the row of dusty trees along the scorched, deserted village street. Far off, the yellow uplands, furrowed by long, slanting shadows, were immersed in floods of crimson light; and beyond them rose the rugged line of purplish mountains﻿—a row of huge red sphinxes covered with a veil of violet gauze. The all-pervading stillness was pierced by the distant note of a blackbird. Wild figs with coarse, dark foliage, and a hedge of wild robinia, among whose branches hairy nettles and the whitish-leaved henbane had wound and interlaced themselves, surrounded the hut; and from the doorway could be seen a wide expanse of country, lonely and vapourous as the sea. The atmosphere was filled with the acrid odour of stubble and dried asphodel, and the ground was so thickly covered with dead leaves, and twigs, and bits of straw that Giacobbe had got quite close to the old fisherman before the latter perceived him.
 
 ===Chinese===
-一天酷热之后，太阳正在西沉。村街灼热而空寂，一路蒙尘的树木没有一片叶子摇动。远处，黄色的高原被一道道长长的斜影犁出沟痕，浸在一片殷红的光海里；高原再往上，耸起紫色群山嶙峋的山脊——一排巨大的红色斯芬克斯，罩着一层紫罗兰色的轻纱。无所不在的寂静，被远处一声乌鸫的啼鸣划破了。野无花果树张着粗砺的深色叶子，还有一堵野刺槐的树篱——枝条间缠绕纠结着毛茸茸的荨麻和叶子发白的天仙子——环围着小屋；从门口望出去，是一片辽阔的原野，像大海一样空旷苍茫、烟水氤氲。空气里弥漫着茬地和干枯日影兰的辛烈气味；地上密密覆着枯叶、细枝和碎草，因此贾科贝一直走到老渔人跟前，对方才察觉他来。
+
+一天酷热之后，太阳正在西沉。村街灼热而空寂，一路蒙尘的树木没有一片叶子摇动。远处，黄色的高原被一道道长长的斜影犁出沟痕，浸在一片殷红的光海里；高原再往上，耸起紫色群山嶙峋的山脊——一排巨大的红色斯芬克斯，罩着一层紫罗兰色的轻纱。无所不在的寂静，被远处一声乌鸫的啼鸣划破了。野无花果树张着粗砺的深色叶子，还有一堵野刺槐的树篱——枝条间缠绕纠结着毛茸茸的荨麻和叶子发白的天仙子——环围着小屋；从门口望出去，是一片辽阔的原野，像大海一样空旷苍茫、烟水氤氲。空气里弥漫着茬地和干枯日光兰的辛烈气味；地上密密覆着枯叶、细枝和碎草，因此贾科贝一直走到老渔人跟前，对方才察觉他来。
 
 ===Original===
 “What are we about now?” cried the herdsman gaily.
@@ -152,7 +154,8 @@ Dropping cross-legged on the ground, Giacobbe watched him as he mended the net w
 “Then let them come and go at their pleasure, little spring bird,” said the fisherman, mimicking Giacobbe’s favourite mode of address. “What are you doing here? Have you left your place?”
 
 ===Chinese===
-“那就让它们照自己的心意进出好了，小春鸟，”渔人学着他惯用的那句称呼说。“你上这儿来干什么？辞了你的差事啦？”
+
+“那就让它们照自己的心意进出好了，小春鸟，”渔人学着贾科贝惯用的那句称呼说。“你上这儿来干什么？辞了你的差事啦？”
 
 ===Original===
 “No; on the contrary, I have just made a new contract with those black-beetles of rich relations. But I want to speak to you about something serious, Uncle ’Sidore. First, though, tell me how your legs are? And is it long since you last saw San Costantino on the riverbank?”
@@ -271,7 +274,8 @@ On such an evening as this, when a long, violet-coloured cloud hung in the easte
 In one of the *tancas* two peasants, farm hands of the Dejases, were burning brush preparatory to ploughing for the wheat and barley crops. The flames crackled as the wind blew them hither and thither, pale yet, in the evening light, and transparent as yellow glass, the smoke hanging over them in low, light clouds, like fragrant incense, then melting away. Along the tops of the hedges enclosing the sheepfolds, each bare, thorny twig seemed to stand out separately in the crystal atmosphere, like a tracery of amethyst-coloured lace. The animals had all been herded for the night, except a few horses which could be seen here and there, with noses to the ground, cropping the short grass.
 
 ===Chinese===
-在其中一片*tanca*里，两个德亚斯家的雇农正在烧荒，预备犁地种小麦和大麦。风把火苗吹得东倒西歪，火苗噼啪作响，在暮色里还显得淡淡的，透明得像黄玻璃；烟在火上聚成一团团低低的轻云，像芬芳的香，随后又消散开去。圈着羊栏的树篱顶上，光秃秃的刺枝在水晶般澄澈的大气里根根分明，像紫水晶色花边的细纹。牲口都已归了栏，只有几匹马还散在各处，鼻尖贴着地，啃着短短的草。
+
+在其中一片*tanca*里，两个德亚斯家的雇农正在烧荒，预备犁地种小麦和大麦。风把火苗吹得东倒西歪，火苗噼啪作响，在暮色里还显得淡淡的，透明得像黄玻璃；烟在火上聚成一团团低低的轻云，像芬芳的香，随后又消散开去。圈着羊圈的树篱顶上，光秃秃的刺枝在水晶般澄澈的大气里根根分明，像紫水晶色花边的细纹。牲口都已归了栏，只有几匹马还散在各处，鼻尖贴着地，啃着短短的草。
 
 ===Original===
 From without the hut came the sound of Giacobbe’s voice, then the faint tinkle of a cowbell; the prolonged, far-away howl of a dog; the harsh screaming of a crow.
@@ -342,7 +346,8 @@ The woman flew towards him, closely followed by the herdsman. “Ah, Brontu, my 
 Patient! With his whole being in such a state of turmoil that he could hardly keep back the tears! Taking her by the hand he led her inside the hut, while Giacobbe, seeing that he was to have no part in the interview, went around to the back and listened with all his ears, raging meanwhile, inwardly, like a wild bull. Not a word, however, reached him. The conference was extremely short, Aunt Bachissia refusing even to sit down. She said that she had lost her way looking for Brontu’s sheepfolds, and that Giovanna would be getting very anxious, as she thought she had merely gone into the fields to look for greens. Yes, it was quite true, they had to depend largely upon greens for their food, so bitter was their poverty: and what had brought her now was nothing less than to ask Brontu for some money. Oh, a loan! yes, thank Heaven, only a loan! If they should not be able to repay it, then she and Giovanna would work it off. For months they had not paid any rent﻿—rent﻿—! for their own house﻿—! Now, the lawyer was threatening to evict them. “And where would we go, Brontu Dejas?” concluded Aunt Bachissia, clasping her gnarled and yellow hands. “Tell me where we would go, Brontu, my soul!”
 
 ===Chinese===
-稍忍一忍！他这会儿五内如焚，差点儿连眼泪都憋不住！他牵起她的手，把她领进小屋；贾科贝见这场谈话没自己的份儿，便绕到屋后竖起耳朵偷听，心里同时像头野牛似的暗暗冒火。可他一个字也没听清。这场会面短极了，巴奇西娅婶婶连坐都不肯坐。她说她一路找布龙图的羊栏，迷了路；又说乔凡娜这会儿准急坏了，因为她只当她下地采野菜去了。是的，千真万确，她们家的饭食大半都得靠野菜撑着，她们穷到了那个地步：而她这趟来，不为别的，正是要向布龙图讨几个钱。哦，是借！是的，谢天谢地，不过是借一笔！要是还不上，她跟乔凡娜就来做工抵。她们自己那座房子的房租——房租啊！——已经好几个月分文没付了！这会儿，律师正撵着要赶她们走呢。“我们能上哪儿去呢，布龙图·德亚斯？”巴奇西娅婶婶攥着那双疙疙瘩瘩的蜡黄的手，把话说到了头。“你倒是说说，我们能上哪儿去，布龙图，我的心肝！”
+
+稍忍一忍！他这会儿五内如焚，差点儿连眼泪都憋不住！他牵起她的手，把她领进小屋；贾科贝见这场谈话没自己的份儿，便绕到屋后竖起耳朵偷听，心里同时像头野牛似的暗暗冒火。可他一个字也没听清。这场会面短极了，巴奇西娅婶婶连坐都不肯坐。她说她一路找布龙图的羊圈，迷了路；又说乔凡娜这会儿准急坏了，因为她只当她下地采野菜去了。是的，千真万确，她们家的饭食大半都得靠野菜撑着，她们穷到了那个地步：而她这趟来，不为别的，正是要向布龙图讨几个钱。哦，是借！是的，谢天谢地，不过是借一笔！要是还不上，她跟乔凡娜就来做工抵。她们自己那座房子的房租——房租啊！——已经好几个月分文没付了！这会儿，律师正撵着要赶她们走呢。“我们能上哪儿去呢，布龙图·德亚斯？”巴奇西娅婶婶攥着那双疙疙瘩瘩的蜡黄的手，把话说到了头。“你倒是说说，我们能上哪儿去，布龙图，我的心肝！”
 
 ===Original===
 His breast heaved; he wanted to seize the old woman in his arms, and shout: “Why, to my house; that is where you would go!” But he did not dare.
@@ -466,7 +471,8 @@ Giacobbe could not get to sleep again; he turned and twisted from one side to th
 Getting up, he seized the brandy-flask, saying to himself that if Brontu should display any curiosity as to who had drunk his brandy, why so much the worse for him. “I’ll tell him it was the spirits! Ha, ha!” He laughed again, took a deep draught, and, throwing himself down, quickly fell into a heavy sleep, and dreamed that he was telling a sister of his all about his other dream of Costantino, and the yellow dog, and the chain.
 
 ===Chinese===
-他爬起来，抓过白兰地酒瓶，心想布龙图要是起意追究是谁喝了他的白兰地，那对他来说就更加糟糕好了。“我就跟他说，是精灵们喝的！哈哈！”他又笑了一声，深深灌了一大口，往下一倒，很快便沉沉睡去，梦见自己正把先前那个梦——科斯坦蒂诺、黄狗和铁链的梦——原原本本讲给他的一个妹妹听。
+
+他爬起来，抓过白兰地酒瓶，心想布龙图要是起意追究是谁喝了他的白兰地，那对他来说就更加糟糕好了。“我就跟他说，是精灵们喝的！哈哈！”他又笑了一声，深深灌了一大口，往下一倒，很快便沉沉睡去，梦见自己正把先前那个梦——科斯坦蒂诺、黄狗和铁链的梦——原原本本讲给他的一个姐姐听。
 
 ===Original===
 When he awoke the sun was already above the horizon, pushing through a bank of bluish cloud. The morning was cold, with light, drifting clouds, and the thickets, bushes, stubble, every spear of grass, sparkled with dew in the slanting rays of the sun. Once more the birds bustled in and out among the bushes, burst into song, rushed together in little groups, or poised gracefully in the misty air. Now and then the chorus of chirps and twitters would swell into something so acute and piercing that it was almost like the patter of metal raindrops: sometimes a shrill whistle, or the strident note of a crow, would break into this silvery harmony; then all would die away, swallowed up in the vast silence of the uplands.
@@ -484,13 +490,16 @@ Giacobbe came out of the hut yawning and stretching. He yawned so violently that
 He threw open the folds; a ram with curved horns came out, snuffing the ground, closely followed by a yellowish bunch of sheep, all trying to tread in his tracks, and all likewise snuffing the ground; others came, and still others; the folds were empty; still Giacobbe stood close to the enclosure﻿—motionless﻿—buried in thought.
 
 ===Chinese===
-他敞开羊栏；一只盘着弯角的公羊走了出来，鼻子嗅着地面，后面紧跟着一群黄乎乎的羊，只只都想踩着它的蹄印走，也只只嗅着地面；又出来一些，再出来一些；栏里空了；贾科贝却仍旧紧挨着围栏站着——一动不动——想心思想得入了神。
+
+他敞开羊圈；一只盘着弯角的公羊走了出来，鼻子嗅着地面，后面紧跟着一群黄乎乎的羊，只只都想踩着它的蹄印走，也只只嗅着地面；又出来一些，再出来一些；圈里空了；贾科贝却仍旧紧挨着围栏站着——一动不动——想心思想得入了神。
 
 ===Original===
 “Yes, last evening I had nothing to eat. I drank the little master’s brandy, and then I had dreams. Yes, yes, that was it﻿—Costantino﻿—and the dog﻿—and my sister Anna-Rosa. Well, damn him! Why didn’t he come back, the little toad? I got drunk, just like a beast. Yes,”﻿—he moralised, walking towards the hut﻿—“a drunken man is like a beast; he does not know what he is doing, and brays out everything in his mind. A dangerous thing that, Giacobbe Dejas, you bald-pate! Get that well into your head; it’s dangerous. No, no, I’ll never get drunk again; may the Lord punish me if I do.”
 
 ===Chinese===
-“对了，昨晚我什么也没吃。我喝了小东家的白兰地，后来就做起梦来。对了，对了，就是这么回事——科斯坦蒂诺——还有那条狗——还有我妹妹安娜-罗莎。嗐，该死的！他干吗不回来呢，那只小癞蛤蟆？我喝醉了，简直像头畜生。是啊，”——他一面朝小屋走去，一面给自己讲起道理来——“喝醉的人就跟畜生一样；他不知道自己在干什么，心里想的全都嚷嚷出来。这可是件危险事，贾科贝·德亚斯，你这秃脑壳！好好给我记住了；危险的。不，不，我再也不喝醉了；再喝醉，就让主罚我。”
+
+“对了，昨晚我什么也没吃。我喝了小东家的白兰地，后来就做起梦来。对了，对了，就是这么回事——科斯坦蒂诺——还有那条狗——还有我姐姐安娜-罗莎。嗐，该死的！他干吗不回来呢，那只小癞蛤蟆？我喝醉了，简直像头畜生。是啊，”——他一面朝小屋走去，一面给自己讲起道理来——“喝醉的人就跟畜生一样；他不知道自己在干什么，心里想的全都嚷嚷出来。这可是件危险事，贾科贝·德亚斯，你这秃脑壳！好好给我记住了；危险的。不，不，我再也不喝醉了；再喝醉，就让主罚我。”
+
 ===Original===
 A little later the young master returned. Giacobbe, intent and smiling, watched him closely. “Ah!” said he, stepping forward solicitously, “you look like a man who has had a whipping; what has happened?”
 

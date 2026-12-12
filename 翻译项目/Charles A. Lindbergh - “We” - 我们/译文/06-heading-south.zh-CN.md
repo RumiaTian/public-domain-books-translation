@@ -4,7 +4,8 @@
 When the period of instruction was completed I flew the old Jenny up to my student's home in Iowa and, after watching him make a few solo flights from his home field, I left on a train for Lincoln. My last sight of the old Jenny was as it passed two hundred feet over the station near the center of town—and my parting instruction had been to keep a safe gliding angle when over the city and under no circumstances to come below fifteen hundred feet.
 
 ===Chinese===
-教学期一结束，我就把那架老"珍妮"飞到艾奥瓦我学员的家，看着他自家的场子上作了几个单飞之后，我便乘火车去林肯市。我最后一眼看到那架老"珍妮"，是它从镇中心附近的车站上空两百英尺处掠过——而我临别的叮嘱是：在城市上空要保持安全的滑翔角，无论如何不得低于一千五百英尺。
+
+教学期一结束，我就把那架老“珍妮”飞到艾奥瓦我学员的家，看着他在自家的场子上作了几个单飞之后，我便乘火车去林肯市。我最后一眼看到那架老“珍妮”，是它从镇中心附近的车站上空两百英尺处掠过——而我临别的叮嘱是：在城市上空要保持安全的滑翔角，无论如何不得低于一千五百英尺。
 
 ===Original===
 I went to Lincoln to get an S.V.A., which is a two-place Italian pursuit plane, and fly it back to St. Louis. But on arriving I learned that it was in the old Pulitzer Field near Omaha and in questionable condition. It was reported that some cows had eaten all the fabric off the rudder. Cows and mules are fond of the fabric covering, and it is not uncommon to hear of a plane being completely stripped by these animals in a few minutes. On the other hand, I have left a machine unguarded in the same pasture with cattle for days without having them touch it. And during the two weeks I spent at Maben, Mississippi, there had been a number of mules in the same pasture with my ship yet they apparently never came near it.
@@ -40,7 +41,8 @@ I passed the month of December barnstorming in Illinois, and in January went to 
 On one occasion while at Lambert Field I had made a short flight into the Ozark foothills with Leon Klink, an automobile dealer who had bought a Canuck that fall and was just learning to fly it. After I returned from Chanute Field and was waiting for the results of my examinations, we decided to make a pleasure flight through the south, barnstorming only enough to make current expenses, if possible. Klink wanted to learn to fly, and at the same time take a vacation, while my only objective was to keep flying and at the same time be ready to enter the next class at Brooks Field which commenced in March, providing my examinations had been passed satisfactorily.
 
 ===Chinese===
-在兰伯特机场时，我曾与利昂·克林克（Leon Klink）作过一次短途飞行，飞到奥扎克山麓。克林克是个汽车商人，那年秋天买了一架"加拿大佬"式（Canuck），刚开始学飞。从沙努特机场回来等待考试结果期间，我们决定作一次穿越南方的逍遥飞行，如果可能，只接特技巡飞的活儿挣够日常开销。克林克想学飞行，同时度个假；而我唯一的目标是不间断地飞行，同时准备进布鲁克斯机场三月开课的下一期学员班——前提是我的考试顺利通过。
+
+在兰伯特机场时，我曾与利昂·克林克（Leon Klink）作过一次短途飞行，飞到奥扎克山麓。克林克是个汽车商人，那年秋天买了一架“加拿大佬”式（Canuck），刚开始学飞。从沙努特机场回来等待考试结果期间，我们决定作一次穿越南方的逍遥飞行，如果可能，只接特技巡飞的活儿挣够日常开销。克林克想学飞行，同时度个假；而我唯一的目标是不间断地飞行，同时准备进布鲁克斯机场三月开课的下一期学员班——前提是我的考试顺利通过。
 
 ===Original===
 Accordingly on the twenty-third of January we took off from Lambert Field in five below zero weather and headed for the Sunny South.
@@ -58,7 +60,8 @@ Our first stop was at Perryville, Missouri, where we visited with some of Klink'
 I picked out a hayfield a little further from town, which appeared to be a little more solid than the first, and landed. By that time it was too late to make another hop before dusk, and as even the new field was too soft to make it advisable to carry any passengers, we left the Canuck tied to a fence and went into Hickman for the night.
 
 ===Chinese===
-我挑了块离镇稍远的干草地，看上去比第一块结实些，降了下去。那时天色已晚，来不及在黄昏前再飞一趟；而新场地也还是太软，不宜载客，我们便把"加拿大佬"拴在栅栏上，进希克曼镇过夜。
+
+我挑了块离镇稍远的干草地，看上去比第一块结实些，降了下去。那时天色已晚，来不及在黄昏前再飞一趟；而新场地也还是太软，不宜载客，我们便把“加拿大佬”拴在栅栏上，进希克曼镇过夜。
 
 ===Original===
 The first effort to take off the following morning was unsuccessful, also the second. We could not gain a speed of over five miles an hour over the soft ground. Finally, with the assistance of several men pushing on each wing, we got the ship to the top of a gentle rise which gave us enough of a start to take off without serious difficulty. We stopped once in Tennessee for fuel; then at Friar Point, Mississippi, where we landed in an old cotton field and tied down for the night.
@@ -70,13 +73,15 @@ The first effort to take off the following morning was unsuccessful, also the se
 The Canuck had only one fuel tank with a capacity of twenty-three gallons or enough to last for two and a half hours. By leaving half an hour for locating a landing field, which was quite difficult at times, we had enough gasoline remaining for about one hundred and twenty-five miles in still air. If we were bucking a head wind it would be just that much less.
 
 ===Chinese===
-"加拿大佬"只有一个油箱，容量二十三加仑，够飞两个半小时。留出半小时寻找降落场地——这件事有时相当不易——剩下的汽油在无风时约够飞一百二十五英里。若是顶着逆风，航程便相应再打折扣。
+
+“加拿大佬”只有一个油箱，容量二十三加仑，够飞两个半小时。留出半小时寻找降落场地——这件事有时相当不易——剩下的汽油在无风时约够飞一百二十五英里。若是顶着逆风，航程便相应再打折扣。
 
 ===Original===
 We spent the night with one of the plantation hands near the field and the next day in seeing the country and carrying a handful of passengers. In the evening we visited a "hanted" house with a party of the younger residents but were unable to find any "hants."
 
 ===Chinese===
-我们在田边一名种植园雇工家里过了夜，第二天看看乡景、载上几名乘客。晚上，我们同当地一群年轻人去探访一栋"闹鬼"的房子，却连个鬼影子也没找着。
+
+我们在田边一名种植园雇工家里过了夜，第二天看看乡景、载上几名乘客。晚上，我们同当地一群年轻人去探访一栋“闹鬼”的房子，却连个鬼影子也没找着。
 
 ===Original===
 Our next stop was at Hollandale, then Vicksburg, where we landed in a little field six miles north of town by slipping in down the side of a small mountain and ground-looping before striking a stump. After a day seeing Vicksburg we flew to Clinton where the passenger trade was quite lively and another day passed making sightseeing flights.
@@ -130,7 +135,8 @@ When we were not working on the ship we made several trips to the old Spanish fo
 In all we spent about a week repairing the plane and when it was ready to fly once more I tested it with an Irving parachute borrowed from one of the officers of the station. That was the first service type of chute I had ever worn and I experienced the unique feeling of not caring particularly whether the ship held together during the tests or not. I put that Canuck through maneuvers which I would never have dreamed of doing with it before, yet with the confidence of absolute safety.
 
 ===Chinese===
-修这架飞机前后花了约一个星期。等它重新可以飞行时，我借了站上一名军官的一具欧文座式降落伞（Irving）作试验。那是我头一回穿上军用型降落伞，体验到一种奇特的心情：试飞中飞机散不散架，我并不特别在意。我让那架"加拿大佬"做遍了从前做梦也不敢对它做的机动，心里却怀着绝对的安全感。
+
+修这架飞机前后花了约一个星期。等它重新可以飞行时，我借了站上一名军官的一具欧文座式降落伞（Irving）作试验。那是我头一回穿上军用型降落伞，体验到一种奇特的心情：试飞中飞机散不散架，我并不特别在意。我让那架“加拿大佬”做遍了从前做梦也不敢对它做的机动，心里却怀着绝对的安全感。
 
 ===Original===
 The advent of the service parachute was a tremendous step forward in the advance of aviation. It gave the test pilot a safe means of escape in most cases when all else had failed. It permitted formations to fly closer in comparative safety and in short allowed flyers to learn more about their planes than ever before. All this contributed to the ever-increasing knowledge of practical flying which makes possible the safety of present air commerce.
@@ -148,7 +154,8 @@ The airplane parachute has developed with the rapidity of the planes themselves.
 The test flight over, we lashed a five gallon can of gasoline on each wing and followed along the Gulf of Mexico to Pascagoula, Mississippi. There was a small crack halfway down the back of the Canuck's gasoline tank and when the gas no longer oozed out through the crack we knew that the tank was half empty. By carrying the two gas cans we obtained an extra hour's cruising range, and when the main tank became low I would pour their contents into it through a short length of steam hose. In this way we expected to make longer flights between landing fields and partially make up for the time lost at Pensacola.
 
 ===Chinese===
-试验飞行结束后，我们在每侧机翼上各绑一只五加仑汽油桶，沿墨西哥湾飞往密西西比州帕斯卡古拉（Pascagoula）。"加拿大佬"油箱背面半腰有一道小裂缝，等汽油不再从裂缝里渗出来，我们就知道油箱用空一半了。带上这两只油桶，我们多出一小时的巡航里程；主油箱一少，我就用一截短蒸汽软管把桶里的油灌进去。这样我们指望在降落场之间飞更远的距离，多少补回在彭萨科拉损失的时间。
+
+试验飞行结束后，我们在每侧机翼上各绑一只五加仑汽油桶，沿墨西哥湾飞往密西西比州帕斯卡古拉（Pascagoula）。“加拿大佬”油箱背面半腰有一道小裂缝，等汽油不再从裂缝里渗出来，我们就知道油箱用空一半了。带上这两只油桶，我们多出一小时的巡航里程；主油箱一少，我就用一截短蒸汽软管把桶里的油灌进去。这样我们指望在降落场之间飞更远的距离，多少补回在彭萨科拉损失的时间。
 
 ===Original===
 From Pascagoula we went to New Orleans, landing in the race track north of the city. Then to Lake Charles and from there to Rice Field at Houston, Texas. At Rice Field we installed three fuel tanks under the top wing and center section, which gave us twenty-seven gallons extra capacity, or, in addition to the five gallon cans lashed on the wings, a cruising range of about four hundred miles.
@@ -190,7 +197,8 @@ We had no more trouble in attaining several hundred feet of altitude with the le
 Sometime later we came to the West Nueces River and, mistaking it for the Rio Grande, turned north. We had been cutting across country but had hardly flown long enough to have reached the Rio Grande. The Rio Grande was the only river, according to my map, with a railroad running along the northeast bank. We followed the West Nueces to Camp Wood where the rails ended. By that time I knew that the map was in error and we were on the wrong course, but as there was insufficient fuel remaining to warrant our cutting across the mountains to the west, we landed in a small sheep pasture near Barksdale. This pasture was not large enough for us both to take off together so I flew the ship over to Camp Wood alone and landed in the town square. With the wind blowing from the right direction, and by taking off under two telephone lines and over one road, the square afforded a long enough runway, provided the wind was blowing from the proper direction.
 
 ===Chinese===
-过了一阵，我们来到西纽埃西斯河（West Nueces River），错把它当成格兰德河（Rio Grande），便转向北飞。我们一路斜穿旷野，其实并没飞到足以抵达格兰德河的时间。按我的地图，格兰德河是唯一一条东北岸沿河铺着铁路的河。我们顺着西纽埃西斯河飞到坎普伍德（Camp Wood），铁轨到那里就到了头。那时我已明白地图有误、我们飞错了方向，但剩余的燃料不足以让我们冒险向西横穿群山，便降落在巴克斯代尔（Barksdale）附近一块小牧羊场上。这块牧场不够我们俩一起满载起飞，我便独自把飞机飞到坎普伍德，降落在镇广场上。只要风从对的方向吹，从两条电话线下方、一条道路上掠过起飞，这广场倒也提供了一条够长的跑道——当然，前提还是风得对向。
+
+过了一阵，我们来到西纽埃西斯河（West Nueces River），错把它当成格兰德河（Rio Grande），便转向北飞。我们一路斜穿旷野，其实并没飞到足以抵达格兰德河的时间。按我的地图，格兰德河是唯一一条东北岸沿河铺着铁路的河。我们顺着西纽埃西斯河飞到坎普伍德（Camp Wood），铁轨到那里就到了头。那时我已明白地图有误、我们飞错了方向，但剩余的燃料不足以让我们冒险向西横穿群山，便降落在巴克斯代尔（Barksdale）附近一块小牧羊场上。这块牧场不够我们俩一起满载起飞，我便独自把飞机飞到坎普伍德，降落在镇广场上。只要风从对的方向吹，从两条电话线下方穿出、越过一条道路起飞，这广场倒也提供了一条够长的跑道——当然，前提还是风得对向。
 
 ===Original===
 The next day conditions were ideal but Klink wanted to go to a dance that evening, and the day after, the wind was blowing from the opposite direction. Our remaining time was passing rapidly and we were both anxious to get to California before my return to Brooks Field. If we could get the plane to a larger field six miles south of Camp Wood we would have room to take off with a full load of gasoline.
@@ -214,13 +222,15 @@ The merchant and his son thought that an earthquake was in progress and came run
 The greatest damage to the plane was a broken propeller, although from that time on it always carried left rudder. We wired for a new propeller and a can of dope from Houston and in a few days were hedgehopping the mountain tops in true Canuck fashion on our way west.
 
 ===Chinese===
-飞机最大的损失是一支断掉的螺旋桨——虽然从那以后，它总是带着向左偏的方向舵。我们发电报到休斯敦要来新螺旋桨和一罐涂布油，几天之后，便以纯正的"加拿大佬"做派掠着山顶树梢，一路向西飞去。
+
+飞机最大的损失是一支断掉的螺旋桨——虽然从那以后，它总是带着向左偏的方向舵。我们发电报到休斯敦要来新螺旋桨和一罐涂布油，几天之后，便以纯正的“加拿大佬”做派掠着山顶树梢，一路向西飞去。
 
 ===Original===
 A Canuck, or JN-4C is nothing more or less than a Canadian Jenny and while it is lighter and performs a little better than a Jenny, it is subject to the same characteristic of being able to just miss most everything it passes over.
 
 ===Chinese===
-所谓"加拿大佬"，即JN-4C，说白了就是加拿大版"珍妮"。它比"珍妮"轻、性能略好，却同样有一样本事：从什么东西上空飞过，都总能差之毫厘地擦不着。
+
+所谓“加拿大佬”，即JN-4C，说白了就是加拿大版“珍妮”。它比“珍妮”轻、性能略好，却同样有一样本事：从什么东西上空飞过，都总能差之毫厘地擦不着。
 
 ===Original===
 We passed over the Rio Grande and cut through a corner of Mexico, then landed on one of the Army emergency fields at Pumpville and induced the section boss to sell us enough gasoline to continue our flight.
@@ -232,13 +242,15 @@ We passed over the Rio Grande and cut through a corner of Mexico, then landed on
 Dusk overtook us near Maxon, Texas, and we landed between the cactus and Spanish dagger west of the town, which consisted of a section house and three old box cars of the type used throughout the Southwest for housing the Mexican section hands.
 
 ===Chinese===
-暮色在得克萨斯州马克森（Maxon）附近追上了我们，我们降落在镇西的仙人掌与"西班牙匕首"刺丛之间。那镇子统共只有一栋工段房和三节旧棚车——就是西南各地用来安置墨西哥养路工的那种棚车。
+
+暮色在得克萨斯州马克森（Maxon）附近追上了我们，我们降落在镇西的仙人掌与“西班牙匕首”刺丛之间。那镇子统共只有一栋工段房和三节旧棚车——就是西南各地用来安置墨西哥养路工的那种棚车。
 
 ===Original===
 The section boss was living alone. He was soon to be relieved and stationed in some more populated locality. We spent the night with him and in the morning cleared a runway for the ship. Maxon was quite a distance above sea level and as the air was less dense, an airplane required a longer distance to take off in. There was a small mountain on the east end of the field and the land sloped upwards towards the west. We worked until midday cutting sagebrush and cactus. There was a light breeze from the west and the air was hot and rough. After using three-quarters of the runway the Canuck rose about four feet above the ground but stopped there, and when the end of the runway was passed the wings and landing gear scraped along on the sagebrush. As soon as we picked up a little extra flying speed, another clump of sagebrush would slow the ship down again until, after we had gone about two hundred yards, a large Spanish dagger plant passed through the front spar of the lower left wing. After being cut off by the internal brace wires, it remained firmly planted in the center of the outer bay. We landed immediately and found the plane to be undamaged except for a fourteen inch gap in the spar and a number of rips in the wing fabric.
 
 ===Chinese===
-工段长独自一人住着，不久就要换防，调往人烟稠密些的地方。我们在他那儿过了一夜，早晨为飞机清出一条跑道。马克森海拔相当高，空气稀薄，飞机起飞需要更长的滑跑。场地东头有座小山，地势向西抬升。我们砍山艾和仙人掌一直干到正午。西边吹着微风，空气又热又颠。跑道用掉四分之三时，"加拿大佬"离地约四英尺，却停在了那儿；跑完跑道尽头，机翼和起落架只好擦着山艾丛往前蹭。刚多攒起一点速度，又是一丛山艾把飞机拖慢；这样跑了约两百码后，一大棵"西班牙匕首"穿透了左下翼前梁。它的上半截被翼内张线削断，剩下的牢牢插在外侧翼段的正中。我们立刻降落查看，发现飞机除了翼梁上一道十四英寸的豁口和几处蒙皮撕裂外，并无大碍。
+
+工段长独自一人住着，不久就要换防，调往人烟稠密些的地方。我们在他那儿过了一夜，早晨为飞机清出一条跑道。马克森海拔相当高，空气稀薄，飞机起飞需要更长的滑跑。场地东头有座小山，地势向西抬升。我们砍山艾和仙人掌一直干到正午。西边吹着微风，空气又热又颠。跑道用掉四分之三时，“加拿大佬”离地约四英尺，却停在了那儿；跑完跑道尽头，机翼和起落架只好擦着山艾丛往前蹭。刚多攒起一点速度，又是一丛山艾把飞机拖慢；这样跑了约两百码后，一大棵“西班牙匕首”穿透了左下翼前梁。它的上半截被翼内张线削断，剩下的牢牢插在外侧翼段的正中。我们立刻降落查看，发现飞机除了翼梁上一道十四英寸的豁口和几处蒙皮撕裂外，并无大碍。
 
 ===Original===
 The engineer on a passing freight train had seen us go down and stopped long enough for Klink to climb on board. It was agreed that Klink would go to the nearest place where he could get the material to make repairs, while I remained with the plane. We were thirty-two miles from the nearest store and as the section boss was leaving that day for his new location, I walked a mile and a half to a ranch house, where I arranged for accommodations until we were ready to fly again.
@@ -256,7 +268,8 @@ Klink went all the way to El Paso before he could get any dope and wing fabric. 
 Klink returned with a can of pigmented dope, two lengths of crating board, some nails and screws, a can of glue, several balls of chalkline, and enough fabric to replace the torn wing covering. We borrowed a butcher knife, a needle and thread, and an axe from the rancher, and set in to make the Canuck airworthy once more. We hewed the crating down roughly to size, cut it into proper lengths with an old hacksaw blade from our toolkit, and finished it off with the butcher knife. In a short time we had constructed a second box splice similar to the one at Pensacola, but a few feet farther out on the spar.
 
 ===Chinese===
-克林克带回来一罐带颜料的涂布油、两块板条箱板材、一些钉子和螺钉、一罐胶水、几团粉线，还有足够更换破损翼面的一块蒙皮。我们向牧场主借了屠刀、针线和一把斧头，着手让"加拿大佬"重返蓝天。我们用斧头把板材大致劈成毛坯，用工具箱里那截旧钢锯条锯出合适的长度，再用屠刀削光。不多时，第二个箱形接梁便告成型，同彭萨科拉那个如出一辙，只是位置在翼梁上更靠外几英尺。
+
+克林克带回来一罐带颜料的涂布油、两块板条箱板材、一些钉子和螺钉、一罐胶水、几团粉线，还有足够更换破损翼面的一块蒙皮。我们向牧场主借了屠刀、针线和一把斧头，着手让“加拿大佬”重返蓝天。我们用斧头把板材大致劈成毛坯，用工具箱里那截旧钢锯条锯出合适的长度，再用屠刀削光。不多时，第二个箱形接梁便告成型，同彭萨科拉那个如出一辙，只是位置在翼梁上更靠外几英尺。
 
 ===Original===
 We had just enough dope to cover the splice, so the fabric in the outer bay was left undoped; and after we had sewed up the longer rents caused by the sagebrush, we were once more ready to take the air.
@@ -268,4 +281,5 @@ We had just enough dope to cover the splice, so the fabric in the outer bay was 
 It was too near the fifteenth of March to continue west, so we decided to take the Canuck back to San Antonio where we would finish off the repairs and Klink would continue on to California alone.
 
 ===Chinese===
-离三月十五日太近了，来不及再往西飞，我们便决定把"加拿大佬"飞回圣安东尼奥，在那里收完修理的尾工，然后克林克独自继续飞往加利福尼亚。
+
+离三月十五日太近了，来不及再往西飞，我们便决定把“加拿大佬”飞回圣安东尼奥，在那里收完修理的尾工，然后克林克独自继续飞往加利福尼亚。

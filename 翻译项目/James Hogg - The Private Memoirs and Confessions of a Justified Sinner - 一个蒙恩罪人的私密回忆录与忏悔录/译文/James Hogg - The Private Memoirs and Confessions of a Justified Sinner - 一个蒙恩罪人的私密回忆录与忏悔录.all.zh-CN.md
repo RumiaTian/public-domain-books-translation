@@ -14,7 +14,7 @@ The contrary, however, happened to be the case. The laird was what his country n
 ===Chinese===
 这位乔治是个富人，或者至少被认为是个富人，到了年纪不小的时候，才娶了格拉斯哥（Glasgow）一位市政官贝尔·奥德（Baillie Orde）的独养女儿兼假定继承人为妻。这桩姻缘对缔约双方而言，可说毫不称心。众所周知，宗教改革（the Reformation）的原则早在彼时之前，就已牢牢攫住了苏格兰民众的心灵与情感，尽管这种情绪绝非普遍，程度上也参差不齐；偏偏这一对夫妇在这个问题上南辕北辙。姑且承认情况如此，人们本以为，那位领主身居乡野偏僻之地，理当更倾向于改革者那严苛的教义；而那位从城里来的年轻活泼的太太，倒会拥护宫廷派所珍视的自由原则——那些原则在他们严厉而挑剔的同时代人面前被推向了近乎极端的地步。
 
-然而事实恰恰相反。这位领主在乡邻口中是个"古怪的、大大咧咧的家伙"，心中敬畏上帝的成分微乎其微，畏惧旁人的成分也几乎同样稀少。领主并未有意冒犯或亏待过任何一方，也看不出有向谁低头求饶的必要。他一直以为，自己与世上大多数人、尤其是与天上的权能之主，相处得最为融洽：但他若不赶快认清这种要命的安全感不过是虚妄，那可就要遭殃了！因为他的夫人是宗教改革原则之下最严厉、最阴沉的偏执者。她信奉的并非那些伟大改革者的信条，而是将他们的教义极力拉长、扭曲之后的产物。他们的膏药本已难以下咽，她的那一服却更把膏药熬苦、烧烫，直熬到天性再也无法忍受。她的种种见解全是从一位言辞激烈的预定论者（predestinarian）神牧的讲道中汲取来的；那些教义严苛到了这般地步，竟成了许多同道的绊脚石，也成了敌对一派借以将国家机器转来对付他们的有力把柄。
+然而事实恰恰相反。这位领主在乡邻口中是个"古怪的、大大咧咧的家伙"，心中敬畏上帝的成分微乎其微，畏惧旁人的成分也几乎同样稀少。领主并未有意冒犯或亏待过任何一方，也看不出有向谁低头求饶的必要。他一直以为，自己与世上大多数人、尤其是与天上的权能之主，相处得最为融洽：但他若不赶快认清这种要命的安全感不过是虚妄，那可就要遭殃了！因为他的夫人是宗教改革原则之下最严厉、最阴沉的偏执者。她信奉的并非那些伟大改革者的信条，而是将他们的教义极力拉长、扭曲之后的产物。他们的膏药本已难以下咽，她的那一服却更把膏药熬苦、烧烫，直熬到天性再也无法忍受。她的种种见解全是从一位言辞激烈的预定论者（predestinarian）神学家的教义中汲取来的；那些教义严苛到了这般地步，竟成了许多同道的绊脚石，也成了敌对一派借以将国家机器转来对付他们的有力把柄。
 
 ===Original===
 The wedding festivities at Dalcastle partook of all the gaiety, not of that stern age, but of one previous to it. There was feasting, dancing, piping, and singing: the liquors were handed around in great fullness, the ale in large wooden bickers, and the brandy in capacious horns of oxen. The laird gave full scope to his homely glee. He danced—he snapped his fingers to the music—clapped his hands and shouted at the turn of the tune. He saluted every girl in the hall whose appearance was anything tolerable, and requested of their sweethearts to take the same freedom with his bride, by way of retaliation. But there she sat at the head of the hall in still and blooming beauty, absolutely refusing to tread a single measure with any gentleman there. The only enjoyment in which she appeared to partake was in now and then stealing a word of sweet conversation with her favourite pastor about divine things; for he had accompanied her home after marrying her to her husband, to see her fairly settled in her new dwelling. He addressed her several times by her new name, Mrs. Colwan; but she turned away her head disgusted, and looked with pity and contempt towards the old inadvertent sinner, capering away in the height of his unregenerated mirth. The minister perceived the workings of her pious mind, and thenceforward addressed her by the courteous title of Lady Dalcastle, which sounded somewhat better, as not coupling her name with one of the wicked: and there is too great reason to believe that, for all the solemn vows she had come under, and these were of no ordinary binding, particularly on the laird’s part, she at that time despised, if not abhorred him, in her heart.
@@ -60,7 +60,7 @@ The meek mind of Lady Dalcastle was somewhat disarranged by this sudden evolutio
 The laird did not awake in any reasonable time; for, he being overcome with fatigue and wassail, his sleep became sounder, and his Morphean measures more intense. These varied a little in their structure; but the general run of the bars sounded something in this way: “Hic-hoc-wheew!” It was most profoundly ludicrous; and could not have missed exciting risibility in anyone save a pious, a disappointed, and humbled bride.
 
 ===Chinese===
-然而，对着偏执者或伪君子的那一套辞令，再讲什么道理都是白费。你就是跟他辩到咽气，那位绝无谬误的人也必定永远是对的。领主的情形正是如此。一段经文接着一段经文，彼此全不连贯；又有一句林金先生（Mr. Wringhim）那高深的讲道辞，紧接着又一句，来论证家庭礼拜乃是本分，直磨到领主再没了耐性，翻身钻进被窝，随口说他权且把这个本分撂在她肩上，担待一夜。
+然而，对着偏执者或伪君子的那一套辞令，再讲什么道理都是白费。你就是跟他辩到咽气，那位绝无谬误的人也必定永远是对的。领主的情形正是如此。一段经文接着一段经文，彼此全不连贯；又有一句林金牧师（Mr. Wringhim）那高深的讲道辞，紧接着又一句，来论证家庭礼拜乃是本分，直磨到领主再没了耐性，翻身钻进被窝，随口说他权且把这个本分撂在她肩上，担待一夜。
 
 达尔卡斯尔夫人那柔顺的心性，被这突如其来的变故搅得颇为慌乱。她觉得自己落到了一个相当尴尬的境地。然而，为了向她那位不可理喻的丈夫表明她坚要持守清正，她跪下来祷告，措辞之铿锵有力，使她自以为必能在他心上留下深刻印象。她确实做到了；因为不多时，领主便开始发出一阵如此热烈的应和声，直把她惊得目瞪口呆，祷告的思路也被彻底打断了。说实在的，他吹起了一把非同寻常的"鼻音号角"——那音色简直不亚于军号的声响。夫人想要继续祷告，可床上每一记回响传入她耳中，都更响亮、更绵长，直到这一"和谐乐章"变得如此真真切切地令人心酸，这位夫人柔顺的心性再也承受不住；于是她泪如雨下，从膝上起身，抱着她的《圣经》退到壁炉角落，打算在那里以圣洁的默想消磨时辰，直等到那位醉醺醺的号手醒悟过来，知道什么叫规矩。
 
@@ -72,7 +72,7 @@ The good dame wept bitterly. She could not for her life go and awaken the monste
 He sprung up and opened the casement: the daylight was beginning to streak the east, for it was spring, and the nights were short, and the mornings very long. The laird half dressed himself in an instant, and strode through every room in the house, opening the windows as he went, and scrutinizing every bed and every corner. He came into the hall where the wedding festival had been held; and as he opened the various window boards, loving couples flew off like hares surprised too late in the morning among the early braird. “Hoo-boo! Fie, be frightened!” cried the laird. “Fie, rin like fools, as if ye were caught in an ill-turn!” His bride was not among them; so he was obliged to betake himself to further search. “She will be praying in some corner, poor woman,” said he to himself. “It is an unlucky thing this praying. But, for my part, I fear I have behaved very ill; and I must endeavour to make amends.”
 
 ===Chinese===
-这位好夫人哭得好不伤心。她怎么也没法子去叫醒那头怪物，求他腾出点儿地方来给她：可她总归是退到别处去了，因为领主次日清晨醒来时，发觉自己仍是孤身一人躺着。他的睡眠是那种最深、最货真价实的酣眠；在睡眠持续的整个时间里，他一次也没有想起过妻子、儿女或情人——除非是在梦里梦见她们；但当他的精神又渐渐地、一点一点地向着理智的边界靠拢时，由于深眠的作用，它变得越发轻灵、越发飞扬，他的梦也随之飞扬起来，简直飞扬到了难以言喻的地步。他梦见了里尔舞、吉格舞、斯特拉斯佩舞和库兰特舞；他身手矫健得像要从姑娘们的头顶上腾跃而过，让双脚在房梁上擦得嗖嗖作响，同时享受着如醉如痴的快感。这快感越来越炽烈，终于不是睡神的镣铐所能约束的了。鼻音号角霎时间收了它绵长的声响，取而代之的是一阵近乎癫狂的笑声。"接着奏——给劲儿拉呀，你们这群魔鬼！"领主冲着枕头喊道，连姿势都没换一下。可他这一使劲儿要叫琴师们卖力干活，倒把这位快活的做梦人彻底弄醒了；他虽忍不住还在笑，到底在理出一条合乎逻辑的事实链条之后，意识到了自己的真实处境。"拉宾娜，你在哪儿？你怎么了，我的亲爱的？"领主喊道。可是没有人应声，也没有人理会他。他一把掀开帐子，以为还能看见她跪在那里——正如他先前所见——可她不在那儿，无论睡着还是醒着。"拉宾娜！科尔万夫人！"他用尽气力大喊，紧接着又喘着气补了一句："上帝保佑国王——我把老婆弄丢啦！"
+这位好夫人哭得好不伤心。她怎么也没法子去叫醒那头怪物，求他腾出点儿地方来给她：可她总归是退到别处去了，因为领主次日清晨醒来时，发觉自己仍是孤身一人躺着。他的睡眠是那种最深、最货真价实的酣眠；在睡眠持续的整个时间里，他一次也没有想起过妻子、儿女或情人——除非是在梦里梦见她们；但当他的精神又渐渐地、一点一点地向着理智的边界靠拢时，由于深眠的作用，它变得越发轻灵、越发飞扬，他的梦也随之飞扬起来，简直飞扬到了难以言喻的地步。他梦见了里尔舞、吉格舞、斯特拉斯佩舞和库兰特舞；他身手矫健得像要从姑娘们的头顶上腾跃而过，让双脚在天花板上擦得嗖嗖作响，同时享受着如醉如痴的快感。这快感越来越炽烈，终于不是睡神的镣铐所能约束的了。鼻音号角霎时间收了它绵长的声响，取而代之的是一阵近乎癫狂的笑声。"接着奏——给劲儿拉呀，你们这群魔鬼！"领主冲着枕头喊道，连姿势都没换一下。可他这一使劲儿要叫琴师们卖力干活，倒把这位快活的做梦人彻底弄醒了；他虽忍不住还在笑，到底在理出一条合乎逻辑的事实链条之后，意识到了自己的真实处境。"拉宾娜，你在哪儿？你怎么了，我的亲爱的？"领主喊道。可是没有人应声，也没有人理会他。他一把掀开帐子，以为还能看见她跪在那里——正如他先前所见——可她不在那儿，无论睡着还是醒着。"拉宾娜！科尔万夫人！"他用尽气力大喊，紧接着又喘着气补了一句："上帝保佑国王——我把老婆弄丢啦！"
 
 他一跃而起，推开窗扉：天光已开始在东方抹出一道道亮色，因为正是春天，夜短而晨长。领主霎时间胡乱套上衣裳，大步流星地穿过宅子里每一间屋子，一边走一边推开窗户，细细审视每一张床、每一个角落。他走进举行婚宴的厅堂；他一扇扇推开窗板，只见一对对野鸳鸯像大清早在嫩苗地里被惊扰太迟的野兔一样四散奔逃。"嗬——嘘！去你的，吓成那样！"领主嚷道。"跑得跟傻瓜似的，好像做贼被抓住了似的！"新娘并不在其中；于是他只得继续搜寻。"她准是在哪个角落祷告呢，可怜的女人，"他自言自语道。"祷告这事儿，真是倒霉。不过，就我这方面说，我怕是做得太不像话了；我得设法补救才是。"
 
@@ -136,7 +136,7 @@ That hero, after a considerable lapse of time, at length made his appearance. Ma
 ===Chinese===
 说罢，这位市政官便动手惩罚这个逃家的妻子起来。他下手其实并不怎么重，可他摆出的架势十分唬人，假装满腔怒火全是对着达尔卡斯尔领主一个人发的。"他这个恶棍！"他嚷道，"我倒要教教他，竟敢这样对待我的孩子，管她变成什么模样；既然我够不着他本人，我就拿离他最近的人出气。吃这个，还有这个，科尔万夫人，这都是替你丈夫的无礼挨的！"
 
-那可怜的受苦女人又哭又祷告，可市政官一点也不肯减轻他的严厉。他又嚷又打，抽了她好多鞭子——鞭子甩得老远，落下来却轻轻的——然后把她带到五层楼高的阁楼房间里，锁了起来，只给她面包和水吃，全是为了向那个放肆的达尔卡斯尔领主报仇；可是，每当这位市政官从给女儿送饭的楼梯上走下来，他总对自己说："我要让他看见领主的那一天，成为她这辈子最高兴的一天。"
+那可怜的受苦女人又哭又祷告，可市政官一点也不肯减轻他的严厉。他又嚷又打，抽了她好多鞭子——鞭子甩得老远，落下来却轻轻的——然后把她带到五层楼高的阁楼房间里，锁了起来，只给她面包和水吃，全是为了向那个放肆的达尔卡斯尔领主报仇；可是，每当这位市政官从给女儿送饭的楼梯上走下来，他总对自己说："我要让她看见领主的那一天，成为她这辈子最高兴的一天。"
 
 达尔卡斯尔夫人有的是时间读书、祷告、冥想；可她最苦恼的，是找不到一个能跟她辩论教义的人；因为她发觉，若没有这一项好处——而这在当时正是一种人人狂热追求的事——那么诵读和背诵经文、研习晦涩的教义句子，全都是白费功夫；于是她常常不得不坐在窗前，眼巴巴地盼着那个异教徒似的达尔卡斯尔领主到来。
 
@@ -182,7 +182,7 @@ The minister was struck dumb. He leaned him back on his chair, stroked his beard
 
 "哈！很好！"夫人说，"很好，玛莎！不过，你下次再去盯着这位体面的夫人，看她来拜访领主时的举止和做派——再下一次来也照旧盯着。我看你不会缺机会的。"
 
-玛莎带回的消息是那等性质的，于是达尔卡斯尔宅子最高层每晚每早都为那个迦南女子（the Canaanitish woman）祷告开了；那里怨声四起，甚至到了咒诅和流泪的地步。一封接一封信发往格拉斯哥；终于，令夫人十分宽慰的是，可敬的林金牧师（the Rev. Mr. Wringhim）平安而虔诚地来到了她那高高的圣所。这两个天赋异禀之人的谈话可谓精妙绝伦。林金的教义中曾主张有八种不同的**信心**，各自在运作和功效上判然有别。但夫人独居期间又发现了五种，合计共十二种：这五种信心之有无真伪的辨析，便足以构成一场长达十七小时之久的、极有启发的讨论；在讨论过程中，两人越争越热，而他们的热度，总是与他们背离自然、实用和常识的程度成正比的。林金终于在一桩涉及某种信心与**信靠**的争点上激起了异乎寻常的热忱：夫人见他的热心将要越过惯常的界限，便突然打断他那激昂的断言，来了这么一句猝不及防的反问："可是，先生，据我所记得的，这一桩公然的不义之行，您打算怎么处置？"
+玛莎带回的消息是那等性质的，于是达尔卡斯尔宅子最高层每晚每早都做起针对那个迦南女子（the Canaanitish woman）的咒诅祷告；那里怨声四起，甚至到了咒诅和流泪的地步。一封接一封信发往格拉斯哥；终于，令夫人十分宽慰的是，可敬的林金牧师（the Rev. Mr. Wringhim）平安而虔诚地来到了她那高高的圣所。这两个天赋异禀之人的谈话可谓精妙绝伦。林金的教义中曾主张有八种不同的**信心**，各自在运作和功效上判然有别。但夫人独居期间又发现了五种，合计共十二种：这五种信心之有无真伪的辨析，便足以构成一场长达十七小时之久的、极有启发的讨论；在讨论过程中，两人越争越热，而他们的热度，总是与他们背离自然、实用和常识的程度成正比的。林金终于在一桩涉及某种信心与**信靠**的争点上激起了异乎寻常的热忱：夫人见他的热心将要越过惯常的界限，便突然打断他那激昂的断言，来了这么一句猝不及防的反问："可是，先生，据我所记得的，这一桩公然的不义之行，您打算怎么处置？"
 
 牧师一下子哑口无言。他往椅背上一靠，捋着胡须，咳了一声——想了想，又咳了一声，然后用一种缓和了的语调说道："这个嘛，那是次要的事；你说的是你丈夫和洛根小姐之间的事？"
 
@@ -190,7 +190,7 @@ The minister was struck dumb. He leaned him back on his chair, stroked his beard
 
 "罪恶，夫人，有主动的，也有被动的。对他们是罪恶，对咱们却不是。咱们与这里那些恶人和未归信之人的罪，并不比与一个不信神的土耳其人的罪更有干系；因为一切属世的联结和情谊，都已吸收并淹没在改革教会的圣洁团契之中了。不过，你若有这意思，我可去敲打敲打他，训斥他、折辱他，让他*自惭形秽*于自己的所作所为，从此永远弃绝这类行径——哪怕纯粹出于自尊，纵然他的心和他的行为一样并未成圣。对恶人而言，万事皆恶；但对义人而言，万事皆义、皆正。"
 
-"啊，这话真甘甜、真叫人得安慰，林金先生！想想看，一个已称义的人竟然不会犯错，这是何等可喜的事！谁能不羡慕我们所享有的、叫我们得以自由的那个自由呢？去我丈夫那里吧，去开导那个不幸的、蒙了眼的人，让他睁开眼看看自己堕落而有罪的境地；这件事您最在行了。"
+"啊，这话真甘甜、真叫人得安慰，林金牧师！想想看，一个已称义的人竟然不会犯错，这是何等可喜的事！谁能不羡慕我们所享有的、叫我们得以自由的那个自由呢？去我丈夫那里吧，去开导那个不幸的、蒙了眼的人，让他睁开眼看看自己堕落而有罪的境地；这件事您最在行了。"
 
 "是，我要进到他那里去，叫他哑口无言。我要把罪恶与撒但的坚固营垒，夷为平地，夷平得像我面前摊开来肥田的粪土一般。"
 
@@ -274,15 +274,15 @@ But, to countervail this grievous offence, our saintly and afflicted dame, in du
 George was brought up with his father, and educated partly at the parish school, and partly at home, by a tutor hired for the purpose. He was a generous and kindhearted youth; always ready to oblige, and hardly ever dissatisfied with anybody. Robert was brought up with Mr. Wringhim, the laird paying a certain allowance for him yearly; and there the boy was early inured to all the sternness and severity of his pastor’s arbitrary and unyielding creed. He was taught to pray twice every day, and seven times on Sabbath days; but he was only to pray for the elect, and, like Devil of old, doom all that were aliens from God to destruction. He had never, in that family into which he had been as it were adopted, heard aught but evil spoken of his reputed father and brother; consequently he held them in utter abhorrence, and prayed against them every day, often “that the old hoary sinner might be cut off in the full flush of his iniquity, and be carried quick into hell; and that the young stem of the corrupt trunk might also be taken from a world that he disgraced, but that his sins might be pardoned, because he knew no better.”
 
 ===Chinese===
-不过，作为这桩滔天罪行的补偿，我们这位圣洁而苦恼的夫人在适当的时候平安地生下了一个漂亮的男孩，领主承认这孩子是自己的儿子和继承人，以自己的名字给他行了洗礼，并在自己宅子里抚养。他允许奶娘在夫人想要见孩子时把他抱去；可说来也怪，从孩子出生那天起，她竟一次也没有想要见过他。男孩长大了，是个健康快活的孩子；又过了一年，夫人又给他添了一个弟弟。在法律眼里，这当然是他的兄弟，而且十之八九，他在事实上也是他的兄弟。可领主另有想法；他虽知道并承认自己有义务抚养和供给这孩子，却拒绝在其他方面承认他。他既不肯出席庆贺的酒席，也不肯以孩子的名义领受洗礼的誓约；于是，这可怜的孩子只好活着，做那有形教会之外的人，做了一年零一天；直到那时，林金先生出于怜悯和善意，让夫人自己做了这孩子的代父，并以罗伯特·林金（Robert Wringhim）之名给他施洗——因为那正是这位著名的神学家自己的名字。
+不过，作为这桩滔天罪行的补偿，我们这位圣洁而苦恼的夫人在适当的时候平安地生下了一个漂亮的男孩，领主承认这孩子是自己的儿子和继承人，以自己的名字给他行了洗礼，并在自己宅子里抚养。他允许奶娘在夫人想要见孩子时把他抱去；可说来也怪，从孩子出生那天起，她竟一次也没有想要见过他。男孩长大了，是个健康快活的孩子；又过了一年，夫人又给他添了一个弟弟。在法律眼里，这当然是他的兄弟，而且十之八九，他在事实上也是他的兄弟。可领主另有想法；他虽知道并承认自己有义务抚养和供给这孩子，却拒绝在其他方面承认他。他既不肯出席庆贺的酒席，也不肯以孩子的名义领受洗礼的誓约；于是，这可怜的孩子只好活着，做那有形教会之外的人，做了一年零一天；直到那时，林金牧师出于怜悯和善意，让夫人自己做了这孩子的代母，并以罗伯特·林金（Robert Wringhim）之名给他施洗——因为那正是这位著名的神学家自己的名字。
 
-乔治跟着父亲长大，一部分在教区学校读书，一部分在家里由专门请的家庭教师教导。他是个慷慨厚道的少年；总是乐于助人，几乎从不与人交恶。罗伯特则跟着林金先生长大，领主每年付一笔抚养费；在那里，这孩子早早地习惯了牧师那独断而毫不通融的信条所带来的一切严厉与苛刻。他被教导每天祷告两次，安息日则七次；但他只可为蒙拣选者（the elect）祷告，并且像古时的魔鬼一样，将一切与神无分的外人判为灭亡。在他那仿佛被收纳进去的家里，他从没听过一句关于他名义上的父亲和哥哥的好话；于是他对他们深恶痛绝，每天祷告攻击他们，常常祈求"愿那白发老罪人趁他恶贯满盈之时被剪除，活生生地被投入地狱；愿那朽木上长出的嫩枝条也从他所玷污的世上被取去，但愿他的罪可得赦免，因为他不知道自己做的什么。"
+乔治跟着父亲长大，一部分在教区学校读书，一部分在家里由专门请的家庭教师教导。他是个慷慨厚道的少年；总是乐于助人，几乎从不与人交恶。罗伯特则跟着林金牧师长大，领主每年付一笔抚养费；在那里，这孩子早早地习惯了牧师那独断而毫不通融的信条所带来的一切严厉与苛刻。他被教导每天祷告两次，安息日则七次；但他只可为蒙拣选者（the elect）祷告，并且像古时的魔鬼一样，将一切与神无分的外人判为灭亡。在他那仿佛被收纳进去的家里，他从没听过一句关于他名义上的父亲和哥哥的好话；于是他对他们深恶痛绝，每天祷告攻击他们，常常祈求"愿那白发老罪人趁他恶贯满盈之时被剪除，活生生地被投入地狱；愿那朽木上长出的嫩枝条也从他所玷污的世上被取去，但愿他的罪可得赦免，因为他不知道自己做的什么。"
 
 ===Original===
 Such were the tenets in which it would appear young Robert was bred. He was an acute boy, an excellent learner, had ardent and ungovernable passions, and, withal, a sternness of demeanour from which other boys shrunk. He was the best grammarian, the best reader, writer, and accountant in the various classes that he attended, and was fond of writing essays on controverted points of theology, for which he got prizes, and great praise from his guardian and mother. George was much behind him in scholastic acquirements, but greatly his superior in personal prowess, form, feature, and all that constitutes gentility in the deportment and appearance. The laird had often manifested to Miss Logan an earnest wish that the two young men should never meet, or at all events that they should be as little conversant as possible; and Miss Logan, who was as much attached to George as if he had been her own son, took every precaution, while he was a boy, that he should never meet with his brother; but, as they advanced towards manhood, this became impracticable. The lady was removed from her apartments in her husband’s house to Glasgow, to her great content; and all to prevent the young laird being tainted with the company of her and her second son; for the laird had felt the effects of the principles they professed, and dreaded them more than persecution, fire, and sword. During all the dreadful times that had overpast, though the laird had been a moderate man, he had still leaned to the side of kingly prerogative, and had escaped confiscation and fines, without ever taking any active hand in suppressing the Covenanters. But, after experiencing a specimen of their tenets and manner in his wife, from a secret favourer of them and their doctrines, he grew alarmed at the prevalence of such stern and factious principles, now that there was no check or restraint upon them; and from that time he began to set himself against them; and from that time he began to set himself against them, joining with the Cavalier party of that day in all their proceedings.
 
 ===Chinese===
-小罗伯特所受的教养，似乎便是这样一套信条。他是个机敏的孩子，极好的学生，性情热烈而不可节制，且有一种令别的孩子望而生畏的冷峻气度。在他所上的各个班级里，他是最好的文法家，最好的朗读者、书法家和算术家，还喜欢就争辩的教义问题写论文，为此得到了奖品，以及监护人和母亲的盛赞。乔治在学业上远不及他，但在武艺、身形、相貌，以及一切构成仪表与举止之优雅的方面，则大大胜过他。领主曾不止一次向洛根小姐表示，他殷切希望这两个年轻人永远不要碰面，或者至少尽量少来往；洛根小姐爱乔治犹如己出，在他还是孩子的时候，处处留心，不让他与他的兄弟见面；但随着两人渐渐长大成人，这已越来越行不通了。夫人被从丈夫宅子里的住所迁到了格拉斯哥，这倒正合她的心意；这一切都是为了免得小领主沾染上她和她的次子的习气；因为领主已经尝过他们所信奉的那一套原则的厉害，对之畏惧更甚于迫害、烈火和刀剑。在已过去的那些恐怖岁月里，领主虽是个温和派，却一向偏袒王权一方，他既没有遭到没收财产和罚金，也从未积极参与镇压盟约派（the Covenanters）的行动。可是，在亲身领教了他妻子——这个他们及其教义的暗藏袒护者——所奉的一套信条和做派之后，如今这些信条既已没有了任何遏制和约束，他不禁对如此严酷而好闹事的原则之蔓延大为惊恐；从那时起他开始与他们为敌；从那时起他开始与他们为敌，加入了当时保王党（the Cavalier party）的一切行动。
+小罗伯特所受的教养，似乎便是这样一套信条。他是个机敏的孩子，极好的学生，性情热烈而不可节制，且有一种令别的孩子望而生畏的冷峻气度。在他所上的各个班级里，他是最好的文法家，最好的朗读者、书法家和算术家，还喜欢就争辩的教义问题写论文，为此得到了奖品，以及监护人和母亲的盛赞。乔治在学业上远不及他，但在武艺、身形、相貌，以及一切构成仪表与举止之优雅的方面，则大大胜过他。领主曾不止一次向洛根小姐表示，他殷切希望这两个年轻人永远不要碰面，或者至少尽量少来往；洛根小姐爱乔治犹如己出，在他还是孩子的时候，处处留心，不让他与他的兄弟见面；但随着两人渐渐长大成人，这已越来越行不通了。夫人被从丈夫宅子里的住所迁到了格拉斯哥，这倒正合她的心意；这一切都是为了免得小领主沾染上她和她的次子的习气；因为领主已经尝过他们所信奉的那一套原则的厉害，对之畏惧更甚于迫害、烈火和刀剑。在已过去的那些恐怖岁月里，领主虽是个温和派，却一向偏袒王权一方，他既没有遭到没收财产和罚金，也从未积极参与镇压盟约派（the Covenanters）的行动。可是，在亲身领教了他妻子所奉的一套信条和做派之后，他便从他们及其教义的暗中同情者，转而对如此严酷而好闹事的原则之蔓延大为惊恐——如今这些信条既已没有了任何遏制和约束；从那时起他开始与他们为敌；从那时起他开始与他们为敌，加入了当时保王党（the Cavalier party）的一切行动。
 
 ===Original===
 It so happened that, under the influence of the Earls of Seafield and Tullibardine, he was returned for a Member of Parliament in the famous session that sat at Edinburgh when the Duke of Queensberry was commissioner, and in which party spirit ran to such an extremity. The young laird went with his father to the court, and remained in town all the time that the session lasted; and, as all interested people of both factions flocked to the town at that period, so the important Mr. Wringhim was there among the rest, during the greater part of the time, blowing the coal of revolutionary principles with all his might, in every society to which he could obtain admission. He was a great favourite with some of the west country gentlemen of that faction, by reason of his unbending impudence. No opposition could for a moment cause him either to blush, or retract one item that he had advanced. Therefore the Duke of Argyle and his friends made such use of him as sportsmen often do of terriers, to start the game, and make a great yelping noise to let them know whither the chase is proceeding. They often did this out of sport, in order to tease their opponent; for of all pesterers that ever fastened on man he was the most insufferable: knowing that his coat protected him from manual chastisement, he spared no acrimony, and delighted in the chagrin and anger of those with whom he contended. But he was sometimes likewise *of real use* to the heads of the Presbyterian faction, and therefore was admitted to their tables, and of course conceived himself a very great man.
@@ -290,9 +290,9 @@ It so happened that, under the influence of the Earls of Seafield and Tullibardi
 His ward accompanied him; and, very shortly after their arrival in Edinburgh, Robert, for the first time, met with the young laird his brother, in a match at tennis. The prowess and agility of the young squire drew forth the loudest plaudits of approval from his associates, and his own exertion alone carried the game every time on the one side, and that so far as all I along to count three for their one. The hero’s name soon ran round the circle, and when his brother Robert, who was an onlooker, learned who it was that was gaining so much applause, he came and stood close beside him all the time that the game lasted, always now and then putting in a cutting remark by way of mockery.
 
 ===Chinese===
-恰巧在西菲尔德伯爵（Earl of Seafield）和图利巴尔丁伯爵（Earl of Tullibardine）的影响之下，他被选为议员，参加了昆斯伯里公爵（Duke of Queensberry）任专员的、在爱丁堡（Edinburgh）召开的、党争趋于极端的那一届著名议会会议。小领主随父亲到了宫廷，会议持续的整段时间都留在城里；由于彼时两派有利害关系的人都涌到城里来，所以那位举足轻重的林金先生也在其中，大部分时间都在场，使出浑身解数，在每一个他能挤进去的社交圈里煽动革命原则的余烬。因为他的厚颜无耻绝不退缩，他在该党派的几位西部乡绅中颇受青睐。任何反对意见都不能令他有半点脸红，或收回他所讲过的任何一个字。因此阿盖尔公爵（Duke of Argyle）和他的朋友们利用他，正如猎人们常常利用㹴犬那样——让它去惊起猎物，大声汪汪叫，好让他们知道追猎往哪个方向进行。他们常常拿这事当消遣，借以撩拨对手；因为在所有缠磨过人的家伙里，他是最叫人受不了的一个：他明知自己的教士外衣可使他免受拳脚之苦，便口不留情，并以与他争辩之人的恼怒和难堪为乐。但他有时对长老会一派的首脑们也*确有用处*，因此被请上他们的餐桌，自然也就自以为是个了不起的大人物了。
+恰巧在西菲尔德伯爵（Earl of Seafield）和图利巴尔丁伯爵（Earl of Tullibardine）的影响之下，他被选为议员，参加了昆斯伯里公爵（Duke of Queensberry）任专员的、在爱丁堡（Edinburgh）召开的、党争趋于极端的那一届著名议会会议。小领主随父亲到了宫廷，会议持续的整段时间都留在城里；由于彼时两派有利害关系的人都涌到城里来，所以那位举足轻重的林金牧师也在其中，大部分时间都在场，使出浑身解数，在每一个他能挤进去的社交圈里煽动革命原则的余烬。因为他的厚颜无耻绝不退缩，他在该党派的几位西部乡绅中颇受青睐。任何反对意见都不能令他有半点脸红，或收回他所讲过的任何一个字。因此阿盖尔公爵（Duke of Argyle）和他的朋友们利用他，正如猎人们常常利用㹴犬那样——让它去惊起猎物，大声汪汪叫，好让他们知道追猎往哪个方向进行。他们常常拿这事当消遣，借以撩拨对手；因为在所有缠磨过人的家伙里，他是最叫人受不了的一个：他明知自己的教士外衣可使他免受拳脚之苦，便口不留情，并以与他争辩之人的恼怒和难堪为乐。但他有时对长老会一派的首脑们也*确有用处*，因此被请上他们的餐桌，自然也就自以为是个了不起的大人物了。
 
-他的被监护人随他同行；他们到达爱丁堡后不久，罗伯特便第一次碰见了他兄弟小领主，是在一场网球赛上。这位年轻乡绅的勇武和矫健博得了同伴们最热烈的喝彩，他一人的努力便使我方每一次都赢得比赛，而且每每以我方三比对方一的优势取胜。这位英雄的名字很快传遍了四周，而当时在一旁观战的兄弟罗伯特得知赢得这么多喝彩的究竟是谁之后，便走上前来，紧挨着他站着，整场比赛都是如此，时不时插进一句尖刻的话来嘲弄。
+他的被监护人随他同行；他们到达爱丁堡后不久，罗伯特便第一次碰见了他兄弟小领主，是在一场网球赛上。这位年轻乡绅的勇武和矫健博得了同伴们最热烈的喝彩，他一人的努力便使他那一方每一次都赢得比赛，而且每每以三比一的优势取胜。这位英雄的名字很快传遍了四周，而当时在一旁观战的兄弟罗伯特得知赢得这么多喝彩的究竟是谁之后，便走上前来，紧挨着他站着，整场比赛都是如此，时不时插进一句尖刻的话来嘲弄。
 
 ===Original===
 George could not help perceiving him, not only on account of his impertinent remarks, but he, moreover, stood so near him that he several times impeded him in his rapid evolutions, and of course got himself shoved aside in no very ceremonious way. Instead of making him keep his distance, these rude shocks and pushes, accompanied sometimes with hasty curses, only made him cling the closer to this king of the game. He seemed determined to maintain his right to his place as an onlooker, as well as any of those engaged in the game, and, if they had tried him at an argument, he would have carried his point; or perhaps he wished to quarrel with this spark of his jealousy and aversion, and draw the attention of the gay crowd to himself by these means; for, like his guardian, he knew no other pleasure but what consisted in opposition. George took him for some impertinent student of divinity, rather set upon a joke than anything else. He perceived a lad with black clothes, and a methodistical face, whose countenance and eye he disliked exceedingly, several times in his way, and that was all the notice he took of him the first time they two met. But the next day, and every succeeding one, the same devilish-looking youth attended him as constantly as his shadow; was always in his way as with intention to impede him and ever and anon his deep and malignant eye met those of his elder brother with a glance so fierce that it sometimes startled him.
@@ -324,7 +324,7 @@ But matters at length came to a crisis that put them beyond sport. George, in fl
 “No, certainly not,” repeated George. “My mother’s son you may be—but *not a Colwan*! There you are right.” Then, turning around to his informer, he said: “Mercy be about us, Sir! Is this the crazy minister’s son from Glasgow?”
 
 ===Chinese===
-他说这话时，一股怒火的红潮涌上他俊美的脸庞，从他那闪亮的蓝眼睛里射出光来；但这股怒气对这脸、对这眼都是生客，转眼便消失了。那黑衣少年把帽子往前一拉，浓眉压在深陷的黑眼睛上，双手插进黑绒布马裤的口袋里，朝半圆场内、正好在他兄弟右手边的地方，又往前迈了一步——这是他从前不曾胆敢越过的界线。他双腿稳稳地站定，脸上板得像死神一样，似乎铁了心要守住阵地。他假装眼睛跟着球走；可一刻不停地，那双眼总往乔治身上瞟。有一个参赛者一时得意忘形，冒失地嚷了一句："打得好极了，乔治！"那闯入者便抓住了这个字眼，当作参赛者们的特征，每击一下球就重复一遍，把它用得如此滑稽，引得好几个旁观者忍不住大笑起来；可参赛者们却给气坏了，因为他竟设法夹进几个教士用语，把参赛者和他们的比赛都弄得滑稽可笑。
+他说这话时，一股怒火的红潮涌上他俊美的脸庞，从他那闪亮的蓝眼睛里射出光来；但这股怒气对这脸、对这眼都是生客，转眼便消失了。那黑衣少年把帽子往前一拉，浓眉压在深陷的黑眼睛上，双手插进黑绒布马裤的口袋里，朝半圆场内、正好在他兄弟右手边的地方，又往前迈了一步——这是他从前不曾胆敢越过的界线。他双腿稳稳地站定，脸上板得像死神一样，似乎铁了心要守住阵地。他假装眼睛跟着球走；可一刻不停地，那双眼总往乔治身上瞟。有一个参赛者一时得意忘形，冒失地嚷了一句："该死的，打得好极了，乔治！"那闯入者便抓住了这个字眼，当作参赛者们的特征，每击一下球就重复一遍，把它用得如此滑稽，引得好几个旁观者忍不住大笑起来；可参赛者们却给气坏了，因为他竟设法夹进几个教士用语，把参赛者和他们的比赛都弄得滑稽可笑。
 
 可事情终于到了一个再也不能当作笑闹的地步。乔治往后飞身去抢球将要落下的位置，无意间和这个聒噪的闯入者狠狠撞了个正着，不仅把他撞翻在地，自己也被他的腿绊了一大跤；等他爬起来时，对方朝他踢了一脚，这一脚要是踢中了，毫无疑问就结束了达尔卡斯尔和巴尔格雷南的小领主的一生。乔治被激怒到了无以复加的地步，这是可想而知的，尤其是对方竟朝他下了这样的毒手；他拿起球拍朝那个袭击者打去，下手不重，却打得他口鼻鲜血直流；同时他转头对同伴们说："你们有谁知道这该死的小狗崽子是谁吗？"
 
@@ -346,11 +346,11 @@ As he said this, he held out his hand towards his polluted brother; but the frow
 ===Chinese===
 这句话是他在气头上说出来的，未免太粗鲁，也太不合时宜，没有一个人屑于回答他。他感到了这种责备，而且深感惭愧；似乎急于要找个机会表示歉意，或作出某种补偿。
 
-与此同时，小林金成了众人眼中极其厌恶的对象。他口鼻里流出的血，他一点也不去止，连擦都不擦一下；于是那血流满了两颊和前胸，甚至淌到了脚尖。他就以这副模样站到了参赛者中间；他这回倒不站在原地了，而是跑来跑去，妨碍每一个想要击球的人。他们用咒骂劈头盖脸地砸他，可毫无用处；他似乎在自讨迫害和拳脚，嘴里顽固地念叨着他那句"打得好极了"的老调，把比赛搅得一塌糊涂，以至无论参赛者们怎样努力，他到底逼得他们不得不停赛作罢。他浑身是血，一副凄惨相，他们谁也下不去脚踢他——尽管那似乎正是他唯一想要的；至于乔治，无论是发怒还是责备，再没对他说过一句话。
+与此同时，小林金成了众人眼中极其厌恶的对象。他口鼻里流出的血，他一点也不去止，连擦都不擦一下；于是那血流满了两颊和前胸，甚至淌到了脚尖。他就以这副模样站到了参赛者中间；他这回倒不站在原地了，而是跑来跑去，妨碍每一个想要击球的人。他们用咒骂劈头盖脸地砸他，可毫无用处；他似乎在自讨迫害和拳脚，嘴里顽固地念叨着他那句带"该死的"的咒骂老调，把比赛搅得一塌糊涂，以至无论参赛者们怎样努力，他到底逼得他们不得不停赛作罢。他浑身是血，一副凄惨相，他们谁也下不去脚踢他——尽管那似乎正是他唯一想要的；至于乔治，无论是发怒还是责备，再没对他说过一句话。
 
 比赛彻底作罢之后，一行人在石水盆里洗手，有人劝罗伯特·林金也把自己洗一洗；可他嘲笑他们，说自己这样挺好的。乔治终于不好意思地走到他跟前，说道："我太不应该了，罗伯特，我为我所做的事十分抱歉。不过，头一回我犯错是出于不知，不知道你是我的兄弟——而你确实是的；第二回则是一时的恼怒，对此我深感惭愧。所以我求你原谅我，跟我握个手吧。"
 
-他说着，便把手伸向他那个满身血污的兄弟；可这个倔强的预定论者并不把手从马裤口袋里拿出来，反而抬起脚，朝他兄弟的手踢了一下。"我给你一样比我的手更适合这只手的东西，"他冷笑着说。然后轻巧地一转身，又补了一句："先生们，再也没有那些'打得好极了'了吗？真不害臊，竟然放弃这么有益、这么造就人的比赛！"
+他说着，便把手伸向他那个满身血污的兄弟；可这个倔强的预定论者并不把手从马裤口袋里拿出来，反而抬起脚，朝他兄弟的手踢了一下。"我给你一样比我的手更适合这只手的东西，"他冷笑着说。然后轻巧地一转身，又补了一句："先生们，再也没有那些'该死的打得好极了'了吗？真不害臊，竟然放弃这么有益、这么造就人的比赛！"
 
 ===Original===
 “This is too bad,” said George. “But, since it is thus, I have the less to regret.” And, having made this general remark, he took no more note of the uncouth aggressor. But the persecution of the latter terminated not on the playground: he ranked up among them, bloody and disgusting as he was, and, keeping close by his brother’s side, he marched along with the party all the way to the Black Bull. Before they got there, a great number of boys and idle people had surrounded them, hooting and incommoding them exceedingly, so that they were glad to get into the inn; and the unaccountable monster actually tried to get in alongst with them, to make one of the party at dinner. But the innkeeper and his men, getting the hint, by force prevented him from entering, although he attempted it again and again, both by telling lies and offering a bribe. Finding he could not prevail, he set to exciting the mob at the door to acts of violence; in which he had like to have succeeded. The landlord had no other shift, at last, but to send privately for two officers, and have him carried to the guardhouse; and the hilarity and joy of the party of young gentlemen, for the evening, was quite spoiled by the inauspicious termination of their game.
@@ -384,7 +384,7 @@ A mob is like a spring tide in an eastern storm, that retires only to return wit
 ===Chinese===
 于是，老板刚一把这鼓动人心的消息讲出来，每个人便如出于本能，骂出了各自惯用的那一句脏话，抄起了各自最趁手的家伙。几个地位最高的佩着剑，他们大胆地拔剑出鞘；地位低些的则立即扑向屋子、厨房和洗碗间里所能找到的种种家伙——诸如火钳、拨火棍、烤肉铁叉、烤架和铲子；嘴里咒骂着圣公会派，骂他们是敌基督的儿女、该下地狱的嗣子！是出卖本国自由的奸商、最神圣信托的背叛者——就这样壮着胆子、这样武装起来，以正义、公正和自由的名义，我们的英雄们冲上了街头，以那样猛烈的势头攻击暴民，霎时间便打散了他们的人墙，把他们数以千计的人像风前的糠秕一样吹散了。另一伙年轻的詹姆斯党人坐在离临街更远的一间屋子里，暴民的怒火本来是对准他们的，可他们对这第二场骚乱一无所知，直到辉格党人冲出去的声浪传到他们耳中；随即有人告诉他们，暴民之所以攻击这家酒馆，是因为他们对敌对一派的一位年轻绅士有所冒犯，而另一伙寻欢作乐的人已从酒馆里冲出去替他们打抱不平，此刻正陷入一场众寡悬殊的战斗——这些血气方刚的小伙子也飞奔而出，不顾那人是谁，拼着全身武艺也要去支援他们的护卫者。
 
-暴民就像东风暴中的春潮，退去只是为以更猛烈的力量卷土重来。当这一支如此强悍、如此武装齐全的人马以如此猛烈的气势从酒馆里冲出来、把挡路的统统打翻在地时，人群猝不及防。那些离门最近、自然最先受到迫在眉睫的危险冲击的人，拼尽全身力气往人群里倒退。黑牛酒馆坐落在大街（the High Street）和牛门（the Cowgate）之间 halfway 的一处小广场上，入口有两条巷子，向外挤压的力量同时涌向这两条巷子，成千的人身不由己地奔逃起来，自己也不知道为什么。
+暴民就像东风暴中的春潮，退去只是为以更猛烈的力量卷土重来。当这一支如此强悍、如此武装齐全的人马以如此猛烈的气势从酒馆里冲出来、把挡路的统统打翻在地时，人群猝不及防。那些离门最近、自然最先受到迫在眉睫的危险冲击的人，拼尽全身力气往人群里倒退。黑牛酒馆坐落在大街（the High Street）和牛门（the Cowgate）之间半途处的一处小广场上，入口有两条巷子，向外挤压的力量同时涌向这两条巷子，成千的人身不由己地奔逃起来，自己也不知道为什么。
 
 ===Original===
 But the High Street of Edinburgh, which they soon reached, is a dangerous place in which to make an open attack upon a mob. And it appears that the entrances to the tavern had been somewhere near to the Cross, on the south side of the street; for the crowd fled with great expedition, both to the east and west, and the conquerors, separating themselves as chance directed, pursued impetuously, wounding and maiming as they flew. But it so chanced that, before either of the wings had followed the flying squadrons of their enemies for the space of a hundred yards each way, the devil an enemy they had to pursue! the multitude had vanished like so many thousands of phantoms! What could our heroes do? Why, they faced about to return towards their citadel, the Black Bull. But that feat was not so easily, nor so readily accomplished as they divined. The unnumbered alleys on each side of the street had swallowed up the multitude in a few seconds; but from these they were busy reconnoitring; and perceiving the deficiency in the number of their assailants, the rush from both sides of the street was as rapid, and as wonderful, as the disappearance of the crowd had been a few minutes before. Each close vomited out its levies, and these better armed with missiles than when they sought it for a temporary retreat. Woe then to our two columns of victorious Whigs! The mob actually closed around them as they would have swallowed them up; and, in the meanwhile, shower after shower of the most abominable weapons of offence were rained in upon them. If the gentlemen were irritated before, this inflamed them still further; but their danger was now so apparent they could not shut their eyes on it; therefore, both parties, as if actuated by the same spirit, made a desperate effort to join, and the greater part effected it; but some were knocked down, and others were separated from their friends, and blithe to become silent members of the mob.
@@ -422,7 +422,7 @@ But, filled as his heart was with some portion of these bad feelings, to which a
 
 至于林金本人，他回到住处，满腔怨恨与毒恨，全对着小领主，因为他被人引导相信小领主才是挑衅者，而且是蓄意的。但他最最愤恨的还是那位父亲，他向来憎恶此人，并把这桩对他那心爱的被监护人、同名者和养子的粗暴攻击，全归咎于他一人；还有那当众加在他尊师头上的罪名——竟叫那小子为*他的*儿子——这就等于控告他犯了一桩罪，而众所周知，他曾毫不留情地把教会一切惩戒的箭矢都对准了这罪。
 
-可是，尽管他心中也怀着几分这些不好的情绪——这是凡肉体都难免的——他却始终把敬畏耶和华放在眼前，至少在外表的宗教本分上绝不疏忽；再往里去，人便无权窥探了。他寄宿在米勒先生（Mr. Miller）家里，米勒夫人本是格拉斯哥人，从前是林金先生的听众，自然也是他的崇拜者。在这家里他每晚都举行公开礼拜；那天夜里，他在施恩宝座前的祈求中，求主把那么多忿怒之碗倾倒在某一个特定罪人的头上，直吓得听众们浑身发抖，捂住了耳朵。可他为了不致在没有正当的圣经依据的情况下便采取如此激烈的措施——这无异于逐出教会——便在当晚的功课开始之前，先唱了以下几节诗篇；这些诗句竟曾被纳入基督教的赞美诗，实为憾事，因为它们与基督教一切温和仁慈的原则如此相悖：
+可是，尽管他心中也怀着几分这些不好的情绪——这是凡肉体都难免的——他却始终把敬畏耶和华放在眼前，至少在外表的宗教本分上绝不疏忽；再往里去，人便无权窥探了。他寄宿在米勒先生（Mr. Miller）家里，米勒夫人本是格拉斯哥人，从前是林金牧师的听众，自然也是他的崇拜者。在这家里他每晚都举行公开礼拜；那天夜里，他在施恩宝座前的祈求中，求主把那么多忿怒之碗倾倒在某一个特定罪人的头上，直吓得听众们浑身发抖，捂住了耳朵。可他为了不致在没有正当的圣经依据的情况下便采取如此激烈的措施——这无异于逐出教会——便在当晚的功课开始之前，先唱了以下几节诗篇；这些诗句竟曾被纳入基督教的赞美诗，实为憾事，因为它们与基督教一切温和仁慈的原则如此相悖：
 
 ===Original===
 Set thou the wicked over him,
@@ -478,9 +478,11 @@ Young Wringhim only knew the full purport of this spiritual song; and went to hi
 ===Chinese===
 愿你派恶人辖制他，
 
-又派他的大仇敌，
+又在他右边
 
-就是撒但，站在他右边。
+容他最大的仇敌，
+
+就是撒但，站立其间。
 
 愿你审判他的时候，
 
@@ -522,7 +524,7 @@ Young Wringhim only knew the full purport of this spiritual song; and went to hi
 
 如油一般。
 
-只有小林金懂得这首属灵之歌的全部含义；他上了床，比以往任何时候都更加确信：他的父亲和兄弟是被弃绝者（castaways）、沉沦者（reprobates），是教会和真信仰之外的人，在今世和永恒里都受了咒诅。
+只有小林金懂得这首属灵之歌的全部含义；他上了床，比以往任何时候都更加确信：他的父亲和兄弟是沉沦者（castaways）、被弃绝者（reprobates），是教会和真信仰之外的人，在今世和永恒里都受了咒诅。
 
 ===Original===
 The next day George and his companions met as usual—all who were not seriously wounded of them. But, as they strolled about the city, the rancorous eye and the finger of scorn was pointed against them. None of them was at first aware of the reason; but it threw a damp over their spirits and enjoyments, which they could not master. They went to take a forenoon game at their old play of tennis, not on a match, but by way of improving themselves; but they had not well taken their places till young Wringhim appeared in his old station, at his brother’s right hand, with looks more demure and determined than ever. His lips were primmed so close that his mouth was hardly discernible, and his dark deep eye flashed gleams of holy indignation on the godless set, but particularly on his brother. His presence acted as a mildew on all social intercourse or enjoyment; the game was marred, and ended ere ever it was well begun. There were whisperings apart—the party separated, and, in order to shake off the blighting influence of this dogged persecutor, they entered sundry houses of their acquaintances, with an understanding that they were to meet on the Links for a game at cricket.
@@ -786,7 +788,7 @@ A conversation then took place between the judge and the Lord Advocate; and, in 
 
 他回答说，从他们初次不幸的碰面以来，他的兄弟便始终如一地、莫名其妙地跟踪他，使他确信这背后必有某种超乎寻常的意图；而如果，正如法官大人所推测的，他在雾中所见的确实是他兄弟的影子，那么从它那蜷缩而谨慎的逼近方式来看，他兄弟的图谋无外乎是想在那天早上把他从悬崖上推下去，这一点已无可置疑。
 
-法官和检察总长（the Lord Advocate）随即交谈了几句；与此同时，大厅里出现了一阵骚动；于是门被命令把守起来，只见那位宝贝的 R. 林金先生正试图逃出法庭，被当场拿下。最终结果是：乔治被光荣地宣告无罪，小林金则被勒令具结保证今后遵守安宁，并附以重罚和担保人。
+法官和检察总长（the Lord Advocate）随即交谈了几句；与此同时，大厅里出现了一阵骚动；于是门被命令把守起来，只见那位宝贝的 R.（罗伯特）林金先生正试图逃出法庭，被当场拿下。最终结果是：乔治被光荣地宣告无罪，小林金则被勒令具结保证今后遵守安宁，并附以重罚和担保人。
 
 ===Original===
 That was a day of high exultation to George and his youthful associates, all of whom abhorred Wringhim; and, the evening being spent in great glee, it was agreed between Mr. Adam Gordon and George that their visit to the Highlands, though thus long delayed, was not to be abandoned; and though they had, through the machinations of an incendiary, lost the season of delight, they would still find plenty of sport in deer-shooting. Accordingly, the day was set a second time for their departure; and, on the day preceding that, all the party were invited by George to dine with him once more at the sign of the Black Bull of Norway. Everyone promised to attend, anticipating nothing but festivity and joy. Alas, what shortsighted improvident creatures we are, all of us; and how often does the evening cup of joy lead to sorrow in the morning!
@@ -798,7 +800,7 @@ They did so; and it appears from what follows that the house to which they retir
 ===Chinese===
 那一天是乔治和他那些年轻同伴们扬眉吐气的日子——他们个个都厌恶林金；那天晚上过得十分尽兴，亚当·戈登先生和乔治商定，他们去高地的那趟旅行，虽然耽搁了这么久，却不能取消；虽说他们因为一个纵火者的诡计，错过了最好的季节，但打鹿还是能找到不少乐子的。于是出发的日子第二次定了下来；在出发的前一天，乔治邀请全体同伴再来"挪威黑牛"酒馆与他共进一次晚餐。人人都答应出席，满心以为那不过是一场欢宴和喜乐。唉，我们这些人，一个个都是目光短浅、不知深浅的造物；那夜晚的欢乐之杯，何其频繁地引来了清晨的哀愁！
 
-那一天到了——那群年轻的贵族和绅士们聚在一起，欢天喜地，其乐融融。乔治从来没有像那天那样神采飞扬、兴致勃勃；他看见身边围着那么多英勇的年轻族长和绅士，个个都以同样的忠诚原则为荣（也许这个字本该写成"不忠诚"），便得意洋洋地发表演说、举杯祝酒、引吭高歌，字字句句都暗暗地偏向同一边，一直到很晚。到那时，他已把酒瓶推了那么久、那么慷慨，酒气已占据了每一个人的头脑，到了这般地步，他们简直把"理性夫人"逼到了棍子的尽头，压倒了她所有的忠告和规劝；于是一个撒野的醉鬼冒失地提议，由多数票通过，全体转移到一家妓馆里去消磨后半夜。
+那一天到了——那群年轻的贵族和绅士们聚在一起，欢天喜地，其乐融融。乔治从来没有像那天那样神采飞扬、兴致勃勃；他看见身边围着那么多英勇的年轻族长和绅士，个个都以同样的忠诚原则为荣（也许这个字本该写成"不忠诚"），便得意洋洋地发表演说、举杯祝酒、引吭高歌，字字句句都暗暗地偏向同一边，一直到很晚。到那时，他已把酒瓶推了那么久、那么慷慨，酒气已占据了每一个人的头脑，到了这般地步，他们简直把"理性夫人"逼得无计可施，压倒了她所有的忠告和规劝；于是一个撒野的醉鬼冒失地提议，由多数票通过，全体转移到一家妓馆里去消磨后半夜。
 
 他们照做了；从下文看来，他们去的那家馆子，大约就在黑牛酒馆的街对面，稍稍偏东一点。他们进了那馆子还不到一个钟头，乔治·科尔万和一位德拉蒙德先生（Mr. Drummond）——一位显贵贵族的幼子——之间便发生了口角。这口角完全是偶然的，从那以后直到今天，谁也说不清到底是为了什么，如果不是为了某一方说出的某个字眼或术语而产生的误会的话。不管怎样，两人之间有了一些激烈的言语；接着是威胁；从口角开始不到两分钟，德拉蒙德便面带不悦地离开了那馆子，向对方暗示，他们俩应当找一个更方便的地方来解决此事。
 
@@ -848,7 +850,7 @@ After the funeral of this promising and excellent young man, his father never mo
 But the ways of heaven are altogether inscrutable, and soar as far above and beyond the works and the comprehensions of man as the sun, flaming in majesty, is above the tiny boy’s evening rocket. It is the controller of Nature alone that can bring light out of darkness, and order out of confusion. Who is he that causeth the mole, from his secret path of darkness, to throw up the gem, the gold, and the precious ore? The same that from the mouths of babes and sucklings can extract the perfection of praise, and who can make the most abject of his creatures instrumental in bringing the most hidden truths to light.
 
 ===Chinese===
-这位前途无量的优秀青年下葬之后，他的父亲便再也没有振作起来。洛根小姐用尽了一切手段，也无法让他过问任何世事，也无法让他对家业作出任何安排，只除了把身边能动用的现款赠与她而已。至于他的领地，每逢有人向他提起，他便巴不得那些领地连同他自己一起沉到海底去。可是，每当她提起托马斯·德拉蒙德（Thomas Drummond）是杀害他儿子的凶手这件事，他便摇摇头，有一次还说了这样的话："这全是搞错了，一个又大又致命的错误；可是，那位容许了如此昭彰罪行的上帝，必在他自己的时间和方式中使之大白于天下。"过了几个星期，他也跟着儿子进了坟墓，而那个臭名昭著的罗伯特·林金便作为已故领主的婚生子、在父亲屋檐下出生的合法儿子，接管了他的领地。授封仪式以祷告、唱诗和宗教争辩来庆祝。从前的监护人和养父，以及新领主的母亲，在这一盛大场合主持大局，在当天的一切活动中大出风头；虽说那年轻人自己喝得比人们从前所见到的任何时候都更放开些，但在场众人一致认为，达尔卡斯尔的大厅里从来没有过如此圣洁的庆典。然后，在 duly 答谢之后，他们欢欢喜喜地散了；这答谢，顺便说一句，其内容无非是告诉全能者他是什么；并以极其精确的方式，禀明祷告他的*那些人*是什么人；因为林金的整套大众布辞，看来无非就是这一套——把所有的男女都判为灭亡，然后向他的追随者暗示，他们才是那蒙拣选的少数人，被包含在应许之中，永远不会堕落。看来，这种法利赛人式的教义是一道极可口的菜，在所有坏人看来比什么都合胃口。
+这位前途无量的优秀青年下葬之后，他的父亲便再也没有振作起来。洛根小姐用尽了一切手段，也无法让他过问任何世事，也无法让他对家业作出任何安排，只除了把身边能动用的现款赠与她而已。至于他的领地，每逢有人向他提起，他便巴不得那些领地连同他自己一起沉到海底去。可是，每当她提起托马斯·德拉蒙德（Thomas Drummond）是杀害他儿子的凶手这件事，他便摇摇头，有一次还说了这样的话："这全是搞错了，一个又大又致命的错误；可是，那位容许了如此昭彰罪行的上帝，必在他自己的时间和方式中使之大白于天下。"过了几个星期，他也跟着儿子进了坟墓，而那个臭名昭著的罗伯特·林金便作为已故领主的婚生子、在父亲屋檐下出生的合法儿子，接管了他的领地。授封仪式以祷告、唱诗和宗教争辩来庆祝。从前的监护人和养父，以及新领主的母亲，在这一盛大场合主持大局，在当天的一切活动中大出风头；虽说那年轻人自己喝得比人们从前所见到的任何时候都更放开些，但在场众人一致认为，达尔卡斯尔的大厅里从来没有过如此圣洁的庆典。然后，在应有的答谢过后，他们欢欢喜喜地散了；这答谢，顺便说一句，其内容无非是告诉全能者他是什么；并以极其精确的方式，禀明祷告他的*那些人*是什么人；因为林金的整套大众布辞，看来无非就是这一套——把所有的男女都判为灭亡，然后向他的追随者暗示，他们才是那蒙拣选的少数人，被包含在应许之中，永远不会堕落。看来，这种法利赛人式的教义是一道极可口的菜，在所有坏人看来比什么都合胃口。
 
 可是上天的作为全然不可思议，它高飞在人的作为和人的理解之上，高得就像在威严中燃烧的太阳高于小男孩傍晚放的烟花一样。唯有自然的主宰才能从黑暗中造出光明，从混乱中造出秩序。是谁使那鼹鼠从它幽暗的秘密小径里拱出宝石、黄金和珍贵的矿石？正是那位能从婴孩和吃奶的口中萃取出完全的赞美，能叫他那最卑微的受造物成为揭露最隐秘之真理的工具的主。
 
@@ -1244,7 +1246,7 @@ The tale that she told of her misfortunes was of the most distressing nature, an
 
 "我也从来没觉得是他。可是请问，你是怎么知道这些的？"
 
-"您听着。我在约克（York）被一个阴险而炉火纯青的恶魔抛弃了；被判为一些最骇人听闻的暴行的同谋共犯，替他受了刑——那些苦我至今想起来还发抖。我被驱逐出境，带着我那可怜的、无家可归的孩子一路讨饭到了爱丁堡；在那里，我有生以来第二次不得不以最下贱的方式谋生，来养活两条可怜的命。我租了一件衣裳，哆哆嗦嗦地来到大街上，太清楚我自己的身段和模样在那个议会期间、人潮拥挤而又酩酊大醉的时节，很快就能引来足够的恩客。我头一回踏到街上，就有一伙年轻绅士走过。我从他们闹出的动静和说话的腔调听出来，他们已喝得半醉了，于是我决定紧跟着他们，好歹从他们中钓上一个来。可是，就在他们中一个人开始打量我的时候，我被一个卫兵粗鲁地推进了一条窄巷子里。我听见了他们要去哪家馆子，因为那些人说话嗓门大极了，毫不避讳：于是我赶紧顺着巷子走下去，绕到下面他们要去的那个聚会场所的那条巷子；可是我来迟了，他们全都进了屋，门也拴上了。我决定等等，心想他们总不会都待很久；可我饿得要死，快要倒下去了。月光亮得像白天一样，我从巷子口的一块招牌看出，上两层楼梯有一家某种性质的小酒馆。我上去敲门，把我的打算告诉了那家的女主人。她大体上赞成，把她最好的房间让给我，只要我能把这群贵人中的一个带来陪她。她把那伙人所在酒馆的老板娘萨兹婆子（Lucky Sudds）骂了一顿——无疑是嫉妒她赚得盆满钵满——过后又给我弄了点喝的，我在困窘之中着实感激她。我下楼去守着。我刚下到楼下，萨兹婆子家的门开了又关上，可敬的托马斯·德拉蒙德便走了出来，脚步急促而激奋，剑在脚后跟处叮当作响。我用温柔而抚慰的语调招呼他。他被我的谈吐打动了；因为他当即站住，目不转睛地端详我，又看看这地方，再看看我。我招手让他跟我走，他毫不迟疑地跟了上来，我们很快便一起来到了那家破烂馆子里最好的房间。他仍打量着四周，又打量我；可这一路上他一个字也没说过。终于，我问他要不要吃点什么？'麻烦您，'他说。我问他要什么，他只答道：'随您的便，夫人。'如果说他被我的谈吐打动了，那我更被他的风度打动了；因为他是个十足的绅士，而绅士行事永远像个绅士。终于，他这样开口了：
+"您听着。我在约克（York）被一个阴险而炉火纯青的恶魔抛弃了；被判为一些最骇人听闻的暴行的同谋共犯，替他受了刑——那些苦我至今想起来还发抖。我被驱逐出境，带着我那可怜的、无家可归的孩子一路讨饭到了爱丁堡；在那里，我有生以来第二次不得不以最下贱的方式谋生，来养活两条可怜的命。我租了一件衣裳，哆哆嗦嗦地来到大街上，太清楚我自己的身段和模样在那个议会期间、人潮拥挤而又酩酊大醉的时节，很快就能引来足够的恩客。我头一回踏到街上，就有一伙年轻绅士走过。我从他们闹出的动静和说话的腔调听出来，他们已喝得半醉了，于是我决定紧跟着他们，好歹从他们中钓上一个来。可是，就在他们中一个人开始打量我的时候，我被一个卫兵粗鲁地推进了一条窄巷子里。我听见了他们要去哪家馆子，因为那些人说话嗓门大极了，毫不避讳：于是我赶紧顺着巷子走下去，绕到下面他们要去的那个聚会场所的那条巷子；可是我来迟了，他们全都进了屋，门也拴上了。我决定等等，心想他们总不会都待很久；可我饿得要死，快要倒下去了。月光亮得像白天一样，我从巷子口的一块招牌看出，上两层楼梯有一家某种性质的小酒馆。我上去敲门，把我的打算告诉了那家的女主人。她大体上赞成，把她最好的房间让给我，只要我能把这群贵人中的一个带来陪我。她把那伙人所在酒馆的老板娘萨兹婆子（Lucky Sudds）骂了一顿——无疑是嫉妒她赚得盆满钵满——过后又给我弄了点喝的，我在困窘之中着实感激她。我下楼去守着。我刚下到楼下，萨兹婆子家的门开了又关上，可敬的托马斯·德拉蒙德便走了出来，脚步急促而激奋，剑在脚后跟处叮当作响。我用温柔而抚慰的语调招呼他。他被我的谈吐打动了；因为他当即站住，目不转睛地端详我，又看看这地方，再看看我。我招手让他跟我走，他毫不迟疑地跟了上来，我们很快便一起来到了那家破烂馆子里最好的房间。他仍打量着四周，又打量我；可这一路上他一个字也没说过。终于，我问他要不要吃点什么？'麻烦您，'他说。我问他要什么，他只答道：'随您的便，夫人。'如果说他被我的谈吐打动了，那我更被他的风度打动了；因为他是个十足的绅士，而绅士行事永远像个绅士。终于，他这样开口了：
 
 "'夫人，我完全没法解释这次奇遇。这在我看来简直像中了魔法，我几乎不敢相信自己的感官。我判断您是位英格兰太太，而且从您的举止和风度来看，应当出身上流社会，可您却出现在这样一个地方，实在令我诧异。在爱丁堡一条巷子的尽头！又是在这个时辰！必定是非同寻常的命运逆转，才把您沦落到这步田地吧？'我哭了，或者装作哭了；于是他又说：'夫人，请振作起来。告诉我您遭遇了什么；如果我能为您做些什么，帮您回到您的祖国或您的朋友身边，您尽可差遣我效力。'
 
@@ -1288,7 +1290,7 @@ The tale that she told of her misfortunes was of the most distressing nature, an
 
 "'他绝不是，'我斩钉截铁地说，'这一点我可以发誓。'
 
-"他笑了笑，摇了摇头，又说：'那我可就从前见过一个人、过后却认不出来了——尤其如果他是最后一个我见过的人的话。可管他是不是呢？既然跟咱们不相干，那就坐下享乐吧。'
+"他笑了笑，摇了摇头，又说：'那我可就头一回见到一个人、过后却认不出来了——尤其还是我刚见过的最后一个人。可管他是不是呢？既然跟咱们不相干，那就坐下享乐吧。'
 
 "'可这跟我是*大大*相干的，先生，'我说。'天哪，我头晕——气都喘不上来了，我觉得自己好像被一群魔鬼包围着。先生，您是谁？'
 
@@ -1330,7 +1332,7 @@ The tale that she told of her misfortunes was of the most distressing nature, an
 
 "达尔卡斯尔没有改变姿势，便拔出了剑；可他说得更激烈了，因为我们听见了他的话：'你以为我怕你吗，汤姆？你放心，先生，你们家族最好的十条好汉背靠着背我也不怕：我唯一想要的是有朋友在场看着公道，因为你若跟我贴身肉搏，你便是个死人。'
 
-"对方听了这话勃然大怒。'你是个吹牛皮的，先生，'他嚷道，'一个恶棍——大自然脸颊上的一块污斑——基督教世界的一场枯萎病——一个被弃绝者（a reprobate）——我要你的灵魂，先生。你非要打网球，非要把明天就要到另一个世界去的蒙拣选的弟兄们打趴下不可。'他说着，挥舞着他的剑，激怒达尔卡斯尔进攻。他达到了目的。后者本已拔了剑，便向这个虚张声势、放荡不羁的对手逼近，一场激烈的搏斗随之展开。我的同伴高兴坏了，我怎么也拦不住他叫出声来——叫得那样响，足可以被人听见：'精彩！太棒了！'至于我，我的心像白杨叶子一样哆嗦。小达尔卡斯尔要么对他的对手占据着明显的优势，要么是对方有意让他占上风；因为对方躲闪着、咒骂着，像影子一样从达尔卡斯尔的剑锋下飘来飘去，还不时发出讥讽的笑声，似乎要把对方激怒到忍无可忍。有时他会一下子弹开很远，然后又以闪电般的速度向小达尔卡斯尔扑来。可那位年轻的英雄始终岿然不动，击退了进攻：他一步不退，虽然他们围着那块漂白草坪打了将近两圈——您知道那可不是一块小地方。最后他们打到了那条暗巷的巷口——那个黑衣家伙一直藏在那里——这时那个穿格呢裙的斗士贴上了他的对手，或者假装要贴上；可就在他们开始缠斗的那一刻，他猛一转身，把科尔万的背转向巷口，然后大喊道：'啊，见鬼了！我的朋友，我的朋友！'
+"对方听了这话勃然大怒。'你是个吹牛皮的，先生，'他嚷道，'一个恶棍——大自然脸颊上的一块污斑——基督教世界的一场枯萎病——一个被弃绝者（a reprobate）——我要你的灵魂，先生。你明天就去另一个世界打网球、欺负蒙拣选的弟兄们吧。'他说着，挥舞着他的剑，激怒达尔卡斯尔进攻。他达到了目的。后者本已拔了剑，便向这个虚张声势、放荡不羁的对手逼近，一场激烈的搏斗随之展开。我的同伴高兴坏了，我怎么也拦不住他叫出声来——叫得那样响，足可以被人听见：'精彩！太棒了！'至于我，我的心像白杨叶子一样哆嗦。小达尔卡斯尔要么对他的对手占据着明显的优势，要么是对方有意让他占上风；因为对方躲闪着、咒骂着，像影子一样从达尔卡斯尔的剑锋下飘来飘去，还不时发出讥讽的笑声，似乎要把对方激怒到忍无可忍。有时他会一下子弹开很远，然后又以闪电般的速度向小达尔卡斯尔扑来。可那位年轻的英雄始终岿然不动，击退了进攻：他一步不退，虽然他们围着那块漂白草坪打了将近两圈——您知道那可不是一块小地方。最后他们打到了那条暗巷的巷口——那个黑衣家伙一直藏在那里——这时那个穿格呢裙的斗士贴上了他的对手，或者假装要贴上；可就在他们开始缠斗的那一刻，他猛一转身，把科尔万的背转向巷口，然后大喊道：'啊，见鬼了！我的朋友，我的朋友！'
 
 "就在那一刻，那个黑衣家伙从藏身处冲了出来，举着拔出的剑，朝英勇的小达尔卡斯尔背上连刺两记致命的伤口，快得手臂能多快就多快——这两剑我以为都刺穿了他的身体。他倒下了，翻过身来，看清了是谁这样卑鄙地杀了他，便以一种我从未听人比得上的临终的强调说道：'噢，地狱的恶狗，原来是你干的！'
 
@@ -1472,7 +1474,7 @@ The two dames had a restless and hideous night. Sleep came not to their relief; 
 
 两位夫人度过了不安而可怖的一夜。睡眠没有来解救她们；因为她们的谈话全是关于那个似乎还活着的死人，她们的思绪在一个神秘的混沌中游荡、摸索。"你可照料过他的遗体，确知他确确实实死了、下葬了？"卡尔弗特夫人说。
 
-"噢，是的，从他那张清秀却血肉模糊的遗体被抬回家那一刻起，我一直守着，直到他被用螺丝钉封进棺材。我从他无生命的躯体两侧，洗去一道道长长的血痕。我擦洗那穿过他那慷慨而温柔的心脏的青紫伤口。他左侧也有一处贯穿皮肉的伤，那一处流血最多。我都擦洗了，用蜡和香膏把它们包扎起来，可血还是从一切地方渗出来，以至他躺在棺材里的时候，还像一个刚被谋杀的人。我那英勇的、慷慨的少东家！他对我一向如同儿子，没有哪个儿子对母亲比他更和善、更恭敬的了。可他被屠杀了——他还未及长大成人便被从这世上割去了——被最野蛮、最不义地杀害了。可我们怎么会、怎么可能在这里又看见他，和他自己的杀人凶手挽臂同行呢？"
+"噢，是的，从他那具清秀却血肉模糊的遗体被抬回家那一刻起，我一直守着，直到他被用螺丝钉封进棺材。我从他无生命的躯体两侧，洗去一道道长长的血痕。我擦洗那穿过他那慷慨而温柔的心脏的青紫伤口。他左侧也有一处贯穿皮肉的伤，那一处流血最多。我都擦洗了，用蜡和香膏把它们包扎起来，可血还是从一切地方渗出来，以至他躺在棺材里的时候，还像一个刚被谋杀的人。我那英勇的、慷慨的少东家！他对我一向如同儿子，没有哪个儿子对母亲比他更和善、更恭敬的了。可他被屠杀了——他还未及长大成人便被从这世上割去了——被最野蛮、最不义地杀害了。可我们怎么会、怎么可能在这里又看见他，和他自己的杀人凶手挽臂同行呢？"
 
 ===Original===
 “The thing cannot be, Mrs. Logan. It is a fantasy of our disturbed imaginations, therefore let us compose ourselves till we investigate this matter farther.”
@@ -1558,7 +1560,7 @@ Wringhim came rushing through the thicket impetuously, to the very spot where Mr
 
 "这一个钟头里我听见你一遍又一遍地招认了，"洛根夫人说。
 
-"可不是嘛，我也听见了，"她的同伴说，"谋杀总会败露，哪怕全能者把听觉借给柳树的耳朵，把话语借给啄木鸟的七条舌头。"
+"可不是嘛，我也听见了，"她的同伴说，"谋杀总会败露，哪怕全能者把听觉借给柳树的耳朵，把话语借给车叶草的七条舌头。"
 
 "你们是骗子、是女巫！"他口吐白沫地嚷道，"是从一开始就被注定要永远沉沦的造物。我要把你们的骨头和血祭祀在你们那可咒的祭坛上！噢，吉尔-马丁（Gil-Martin）！吉尔-马丁！你现在在哪儿？这儿，这儿正是蒙福的复仇该有的上好祭品！喂！"
 
@@ -1768,7 +1770,7 @@ My reverend father turned about in great wrath and indignation, and went away in
 
 「老爷，这帽子谁戴着合式，就尽请拿去戴，俺不拦着。」
 
-「约翰，我不喜欢你这些含沙射影。你卖弄你那些格言，一副促狭促狭的样子，世上的人最容易往歪里读，因为你那些阴阳怪气的暗示，必有一个很坏的意思。」
+「约翰，我不喜欢你这些含沙射影。你卖弄你那些格言，一副促狭刻薄的样子，世上的人最容易往歪里读，因为你那些阴阳怪气的暗示，必有一个很坏的意思。」
 
 「嗐，哪能呢，老爷，只有歹人才会那般想。他们只觉俺那些小刺儿一句句扎到心坎里，疼得直抽气哩。」
 
@@ -1856,7 +1858,7 @@ My reverend father turned about in great wrath and indignation, and went away in
 
 「俺说过许多回，他像您，老爷。这个谁也不会看走眼。」
 
-「可是约翰，约翰，这种相似，除了血亲之外，还有许多自然的成因。这多半系于母亲的心念与情感；这孩子的母亲既被她那无赖的丈夫抛弃，便将心思转到我身上，指望我做她的庇护者，这或可造成这般惊人的相似。」
+「可是，约翰，这种相似，除了血亲之外，还有许多自然的成因。这多半系于母亲的心念与情感；这孩子的母亲既被她那无赖的丈夫抛弃，便将心思转到我身上，指望我做她的庇护者，这或可造成这般惊人的相似。」
 
 「嗳，兴许是吧，老爷。俺说不好。」
 
@@ -1896,7 +1898,7 @@ It was about this time that my reverend father preached a sermon, one sentence o
 On the whole, I remember that I got into great confusion relating to my sins and repentances, and knew neither where to begin nor how to proceed, and often had great fears that I was wholly without Christ, and that I would find God a consuming fire to me. I could not help running into new sins continually; but then I was mercifully dealt with, for I was often made to repent of them most heartily, by reason of bodily chastisements received on these delinquencies being discovered. I was particularly prone to lying, and I cannot but admire the mercy that has freely forgiven me all these juvenile sins. Now that I know them all to be blotted out, and that I am an accepted person, I may the more freely confess them: the truth is, that one lie always paved the way for another, from hour to hour, from day to day, and from year to year; so that I found myself constantly involved in a labyrinth of deceit, from which it was impossible to extricate myself. If I knew a person to be a godly one, I could almost have kissed his feet; but, against the carnal portion of mankind, I set my face continually. I esteemed the true ministers of the gospel; but the prelatic party, and the preachers up of good works I abhorred, and to this hour I account them the worst and most heinous of all transgressors.
 
 ===Chinese===
-总而言之，我记得我在自己的罪与悔改之间陷入了极大的混乱，既不知从何下手，又不知如何进行，又常大为恐惧，怕自己全然无基督，终将见神于我如烈火。我不由得不断陷入新的罪中；但我所蒙的待怜悯不薄，因这些过犯一经发觉，我便常受肉身的责罚，借此便极其由衷地悔改了。我尤其惯于说谎，我不能不赞叹那白白赦免我这许多少年之罪的怜悯。如今我既知这些罪尽都涂抹了，又知我是个蒙悦纳的人，便更可坦然承认了：实情是，一个谎总为下一个谎铺路，一个钟头接一个钟头，一日接一日，一年接一年；于是我便发觉自己常陷在诡诈的迷宫之中，无从自拔。我若知某人是个敬虔人，我几乎要亲他的脚；但对于属血气的那部分人类，我则始终板着脸相对。我尊重福音的真使者；但主教派那一党，以及那些鼓吹善功的人，我则深恶痛绝，直到此刻我仍当他们是最坏、最穷凶极恶的罪人。
+总而言之，我记得我在自己的罪与悔改之间陷入了极大的混乱，既不知从何下手，又不知如何进行，又常大为恐惧，怕自己全然无基督，终将见神于我如烈火。我不由得不断陷入新的罪中；但我所蒙的怜悯不薄，因这些过犯一经发觉，我便常受肉身的责罚，借此便极其由衷地悔改了。我尤其惯于说谎，我不能不赞叹那白白赦免我这许多少年之罪的怜悯。如今我既知这些罪尽都涂抹了，又知我是个蒙悦纳的人，便更可坦然承认了：实情是，一个谎总为下一个谎铺路，一个钟头接一个钟头，一日接一日，一年接一年；于是我便发觉自己常陷在诡诈的迷宫之中，无从自拔。我若知某人是个敬虔人，我几乎要亲他的脚；但对于属血气的那部分人类，我则始终板着脸相对。我尊重福音的真使者；但主教派那一党，以及那些鼓吹善功的人，我则深恶痛绝，直到此刻我仍当他们是最坏、最穷凶极恶的罪人。
 
 ===Original===
 There was only one boy at Mr. Wilson’s class who kept always the upper hand of me in every part of education. I strove against him from year to year, but it was all in vain; for he was a very wicked boy, and I was convinced he had dealings with the Devil. Indeed, it was believed all over the country that his mother was a witch; and I was at length convinced that it was no human ingenuity that beat me with so much ease in the Latin, after I had often sat up a whole night with my reverend father, studying my lesson in all its bearings. I often read as well and sometimes better than he; but, the moment Mr. Wilson began to examine us, my opponent popped up above me. I determined (as I knew him for a wicked person, and one of the Devil’s handfasted children) to be revenged on him, and to humble him by some means or other. Accordingly I lost no opportunity of setting the master against him, and succeeded several times in getting him severely beaten for faults of which he was innocent. I can hardly describe the joy that it gave to my heart to see a wicked creature suffering, for, though he deserved it not for one thing, he richly deserved it for others. This may be by some people accounted a great sin in me; but I deny it, for I did it as a duty, and what a man or boy does for the right will never be put into the sum of his transgressions.
@@ -1978,7 +1980,7 @@ That strange youth and I approached each other in silence, and slowly, with our 
 ===Chinese===
 那奇异的少年与我默然相向，缓缓趋近，彼此目不转睛地对视。我们走到相去不过一码之遥，便站定端详，从头到脚打量彼此。我一发觉他竟与我同为一体，何等骇异！衣裳连最小的细节都一样。身形一样；表观的年纪一样；发色一样；眼睛一样；就我照镜自鉴容貌的记忆所能及，连五官也一般无二。我起初以为见着了异象，以为我的守护天使在这紧要关头向我显现了；然而这奇异的生灵却从我神色中读出我的心念，抢先说出我正要出口的话。
 
-「你以为我是你的兄弟，」他说，「又或以为我是你的另一半。我确是你的兄弟，不是按着血气，而是按着我对同一真理的信仰，并我对同一救法简直据——除它之外，我以为地上再无更伟大、更荣耀的事。」
+「你以为我是你的兄弟，」他说，「又或以为我是你的另一半。我确是你的兄弟，不是按着血气，而是按着我对同一真理的信仰，并我对同一救法的确据——除它之外，我以为地上再无更伟大、更荣耀的事。」
 
 「那么你正是一位与我此刻境地相宜的同伴，」我说。「因这于我是灵里大大欢喜的时辰。我正要去向至高者感恩，谢他将我从罪与苦的捆绑中救赎出来。你若愿与我同心同手，献上少年的感恩，我们二人便同去敬拜；若不然，你走你的，我走我的。」
 
@@ -2318,9 +2320,9 @@ Great was the confusion that day in Glasgow. The most popular of all their preac
 ===Chinese===
 我僵立如石像，我的同伴却似欣喜逾常。「起来吧，你这懦夫，我们走，」他说，「你这回干得不差；可在这般事业中为何踌躇？这不过是洁净基督教世界这样大工一个小小的开端。但头一个祭品是配得的，这样的明灯还须立即多熄几盏。」
 
-我们没有碰那死者，也没有碰任何属他之物，唯恐手上沾了他的血；铳声引得三个男人进了视野、正朝这边赶来，我那无畏的同伴便把两支铳都收了，向前走去，似要迎他们，叫我各自逃命。我朝相反方向跑去，直跑到皮尔曼溪（Pearman Sike）脚下，再沿那溪谷跑上去，便在岸顶上露了面，仿佛是另一个被这等处的铳声引来的人。发生之事我能尽收眼底的部分虽非全部，却也算全。我见我同伴径直去迎那几人，两手似各执一铳，漫不经心地挥着。他们似不甚情愿与他相遇，他便径直向前，从他们中间穿过。他们目送他，又继续前行；可待他们走到那老人血泊之中躺卧之处，便转身去追我同伴，却不如本可的那样快；我听说他们自始便再没见到他。
+我们没有碰那死者，也没有碰任何属他之物，唯恐手上沾了他的血；铳声引得三个男人进了视野、正朝这边赶来，我那无畏的同伴便把两支铳都收了，向前走去，似要迎他们，叫我各自逃命。我朝相反方向跑去，直跑到皮尔曼溪（Pearman Sike）脚下，再沿那溪谷跑上去，便在岸顶上露了面，仿佛是另一个被这等处的铳声引来的人。我虽未能尽见，却看清了所发生之事的一部分。我见我同伴径直去迎那几人，两手似各执一铳，漫不经心地挥着。他们似不甚情愿与他相遇，他便径直向前，从他们中间穿过。他们目送他，又继续前行；可待他们走到那老人血泊之中躺卧之处，便转身去追我同伴，却不如本可的那样快；我听说他们自始便再没见到他。
 
-那一日格拉斯哥大乱。他们最受欢迎的道德派讲道者，被（他们所谓的）冷血谋害了，于是严密的、大规模的搜捕刺客之举展开。然两个同党都未被寻获，这是肯定的，也根本未受怀疑；倒是另一个人在足以引疑的情势下被捕了。这是我一生素来不解的几件事之一，无疑是我恩主最巧的手腕之一，因我仍须说，我从一开始便这么想——造出他这样的人，再无第二。被捕的年轻人是个讲道者；有人证明他在城里买了火器，那日清晨带着出了门。但全案最大的谜，乃是遇见我同伴的那三人中有两人起誓说，那不幸的讲道者，便是他们所遇的、双手各执一铳、刚从老神仆之死中脱身之人。那可怜人自辩时语无伦次，所说无疑句句属实；却被人嗤之以鼻，一片惊怖之声传遍听者与陪审团。我听了全案的审讯，吉尔-马丁也听了；我们却任那雇工讲道者去受他的命，自那以后我便不再信刑事审判的公义。人一旦偏于一边，便会为支撑这偏见起任何的誓。我曾试图就任这年轻人为我们之事抵命的可怖不义，与我那神秘的朋友理论，那王储却比先前更洋洋得意，说后者才是两人中更危险的。
+那一日格拉斯哥大乱。他们最受欢迎的道德派讲道者，被（他们所谓的）冷血谋害了，于是严密的、大规模的搜捕刺客之举展开。然两个同党都未被寻获，这是肯定的，也根本未受怀疑；倒是另一个人在足以引疑的情势下被捕了。这是我一生素来不解的几件事之一，无疑是我恩主最巧的手腕之一，因我仍须说，我从一开始便这么想——造出他这样的人，再无第二。被捕的年轻人是个讲道者；有人证明他在城里买了火器，那日清晨带着出了门。但全案最大的谜，乃是遇见我同伴的那三人中有两人起誓说，那不幸的讲道者，便是他们所遇的、双手各执一铳、刚从老神仆之死中脱身之人。那可怜人自辩时语无伦次，所说无疑句句属实；却被人嗤之以鼻，一片惊怖之声传遍听者与陪审团。我听了全案的审讯，吉尔-马丁也听了；我们却任那雇工讲道者去受他的命，自那以后我便不再信刑事审判的公义。人一旦偏于一边，便会为支撑这偏见起任何的誓。我曾试图就任这年轻人为我们之事抵命的可怖不义，与我那神秘的朋友理论，那王储却比我更洋洋得意，说后者才是两人中更危险的。
 
 ===Original===
 The alarm in and about Glasgow was prodigious. The country being divided into two political parties, the court and the country party, the former held meetings, issued proclamations, and offered rewards, ascribing all to the violence of party spirit, and deprecating the infernal measures of their opponents. I did not understand their political differences; but it was easy to see that the true Gospel preachers joined all on one side, and the upholders of pure morality and a blameless life on the other, so that this division proved a test to us, and it was forthwith resolved that we two should pick out some of the leading men of this unsaintly and heterodox cabal, and cut them off one by one, as occasion should suit.
@@ -2472,7 +2474,7 @@ My heart was lifted up on hearing this, and again I strode into the midst of the
 
 「我一直在窥那放荡之徒的脚步动静，」他说，「看哪，我带你直去他跟前。你的心当如狮子的心，你的臂当强壮如铜的舍客勒，迅于复仇如自天而降的雷霆，因义人与善人之血流在苏格兰已久。然而为他们复仇之日已经开始；那要使一切仇恨真教会、或倚靠己功之人归于陀斐特（Tophet）的英雄，终已兴起！」
 
-我既受此鼓励，便随了我的朋友，他径直领我到前一日我责罚那恶徒的同一个场子；看哪，又是同一伙人聚在那里。他们看我走到他们中间，以不以为然与责备的目光看他们，眼中尽是惊惶；我看出，一个蒙拣选者向这些比利的儿女（children of Belial）一抬眼，便足以叫他们丧胆溃逃。我走到我朋友跟前——他站在远处看着——他对我说：「你如今怎么想？」我便以那受雇先知的话答道：「看哪，我手中若有剑，便要将他杀了。」
+我既受此鼓励，便随了我的朋友，他径直领我到前一日我责罚那恶徒的同一个场子；看哪，又是同一伙人聚在那里。他们看我走到他们中间，以不以为然与责备的目光看他们，眼中尽是惊惶；我看出，一个蒙拣选者向这些彼列的儿女（children of Belial）一抬眼，便足以叫他们丧胆溃逃。我走到我朋友跟前——他站在远处看着——他对我说：「你如今怎么想？」我便以那受雇先知的话答道：「看哪，我手中若有剑，便要将他杀了。」
 
 「你为何没有呢？」他说。「你岂不见他们在你跟前发抖，知道报血仇的正在他们中间。」
 
@@ -2678,11 +2680,11 @@ It was some days before he mentioned my brother’s meditated death to me again,
 
 「信，」我说，「因我看你言出必行。我信，虽不理解你。」
 
-「那么你何不立刻向我兄弟下荣誉之战的战书？你如今既可无险而行，岂不也能无惧而行？」
+「那么你何不立刻向你兄弟下荣誉之战的战书？你如今既可无险而行，岂不也能无惧而行？」
 
 「那不是惧怕，」我答道，「请信我。我几乎不知惧怕为何物。每逢这样的紧要关头，常盘踞我心头的是一个疑虑：行这样那样的事，我或会从我正直的境地堕落。这就使弒兄成为一桩可畏的任务！」
 
-「这简直就是孱弱本身，」他说。「这一点我们已议定、说妥了一百回。所以我劝你向我兄弟下一对一决斗之书。我必保你安全，他也不能不给你个交代。」
+「这简直就是孱弱本身，」他说。「这一点我们已议定、说妥了一百回。所以我劝你向你兄弟下一对一决斗之书。我必保你安全，他也不能不给你个交代。」
 
 「可罚金呢？」我说。
 
@@ -2716,7 +2718,7 @@ His lip curled with a smile of contempt, which I could hardly brook; and I began
 
 「两种做法，功德相同，」他说。「可我们要等几年才得一个机会也未可知。我劝你下书与他，要多私密便多私密，就在那里把他剪除。」
 
-「那就这样吧，」我说。「月圆之时，我叫人传他出来，说有人要与他说活，我便在那里击杀他、灭了他，他再不能搅扰义人。」
+「那就这样吧，」我说。「月圆之时，我叫人传他出来，说有人要与他说话，我便在那里击杀他、灭了他，他再不能搅扰义人。」
 
 「那么就是今夜，」他说。「月近圆，今夜你兄弟与他那罪伴正纵酒狂饮；因明日他们要出行。那夸胜的浪子要离城，我们却必须留到我从这里动身之时；那时他便安全了，必活着亵渎神，不仅毁自己的灵魂，更毁许多别人的。哀哉，我有祸了！他与他的友人今夜便要犯的罪，必向天呼号，控告我们可耻的拖延！我们若以这般孱弱的步调进行，洁净圣所的大工何时才了？」
 
@@ -2806,7 +2808,7 @@ My friend shook his head three times during this short sentence, while the woman
 
 「这是尽人皆知、不须复述的，」我说。「不过寥寥几日，虽我此刻说不出确数；约莫三十到四十日吧。可那些时日里，诚然，我从没见过你，也没见过你所说的两个女儿。你对此必是十分明白。」
 
-我这位短短一句之间摇了三次头，那妇人则惊异厌恶地举手，嚷道：「瞧这自以为义（self-righteous）的人！瞧这不会错的献身少年！先生，你知道，世人也将知道，这最公义、最敬虔、最宗教的恶徒里头，是怎样的信！你能否认你在此地已住了四个月零七日么？能否认这段时日里你被我家撵了二十次么？能否认你锲而不舍地要成就那最卑鄙、最无情的图谋么？能否认你已成就了？你这伪君子、骗人之徒！是的，先生；我说，你敢否认你对一个年轻、无辜、不疑的活物，已成就了你那卑鄙、自私、下流的目的，因而毁了可怜寡妇在这世上唯一的指望？你不能，你不敢看着我的脸否认其中半点。」
+我这位朋友在短短一句之间摇了三次头，那妇人则惊异厌恶地举手，嚷道：「瞧这自以为义（self-righteous）的人！瞧这不会错的献身少年！先生，你知道，世人也将知道，这最公义、最敬虔、最宗教的恶徒里头，是怎样的信！你能否认你在此地已住了四个月零七日么？能否认这段时日里你被我家撵了二十次么？能否认你锲而不舍地要成就那最卑鄙、最无情的图谋么？能否认你已成就了？你这伪君子、骗人之徒！是的，先生；我说，你敢否认你对一个年轻、无辜、不疑的活物，已成就了你那卑鄙、自私、下流的目的，因而毁了可怜寡妇在这世上唯一的指望？你不能，你不敢看着我的脸否认其中半点。」
 
 「这妇人疯言疯语！」我说。「显赫的先生，您知道，首先，我在此地尚未住满一个月。」我朋友又摇头，答我道：「我亲爱的朋友，你错了；你错了。自你来到此地——我也随你来——确是那位夫人所说的时日，一日不差；我很遗憾确知你屡屡出入她家，且常与其中一位小姐私下书信往来。其性质如何，我不敢妄知。」
 
@@ -2928,7 +2930,7 @@ I was now glad to retire with my friend, and ask seriously for some explanation 
 This was to me wholly incomprehensible. I could have freely made oath to the contrary of every particular. Yet the evidences were against me, and of a nature not to be denied. Here I must confess that, highly as I disapproved of the love of women, and all intimacies and connections with the sex, I felt a sort of indefinite pleasure, an ungracious delight in having a beautiful woman solely at my disposal. But I thought of her spiritual good in the meantime. My friend spoke of my backslidings with concern; requesting me to make sure of my forgiveness, and to forsake them; and then he added some words of sweet comfort. But from this time forth I began to be sick at times of my existence. I had heart-burnings, longings, and, yearnings that would not be satisfied; and I seemed hardly to be an accountable creature; being thus in the habit of executing transactions of the utmost moment without being sensible that I did them. I was a being incomprehensible to myself. Either I had a second self, who transacted business in my likeness, or else my body was at times possessed by a spirit over which it had no control, and of whose actions my own soul was wholly unconscious. This was an anomaly not to be accounted for by any philosophy of mine, and I was many times, in contemplating it, excited to terrors and mental torments hardly describable. To be in a state of consciousness and unconsciousness, at the same time, in the same body and same spirit, was impossible. I was under the greatest anxiety, dreading some change would take place momently in my nature; for of dates I could make nothing: one-half, or two-thirds of my time, seemed to me totally lost. I often, about this time, prayed with great fervour, and lamented my hopeless condition, especially in being liable to the commission of crimes which I was not sensible of and could not eschew. And I confess, notwithstanding the promises on which I had been taught to rely, I began to have secret terrors that the great enemy of man’s salvation was exercising powers over me that might eventually lead to my ruin. These were but temporary and sinful fears, but they added greatly to my unhappiness.
 
 ===Chinese===
-我如今乐得与我朋友退下，郑重求他对这一切作个解释。那解释最不令人满意。他向我证实了所告知我的一切；保证我不但殷勤地诱拐了一位极美的少女——这事看来我已成了——而且我已献计，把这份所谓的、古老的、伪造的、伪造的地契翻出来、如今签了字，好彻底毁掉那少女的家，使她全然仰我庇护，全然任我摆布。
+我如今乐得与我朋友退下，郑重求他对这一切作个解释。那解释最不令人满意。他向我证实了所告知我的一切；保证我不但殷勤地诱拐了一位极美的少女——这事看来我已成了——而且我已献计，把这份所谓的、古老的、虚假伪造的地契翻出来、如今签了字，好彻底毁掉那少女的家，使她全然仰我庇护，全然任我摆布。
 
 这于我全然不可解。每一桩的相反情形，我都能欣然起誓。然而证据却对我不利，且属无可否认之性质。此处我须承认，我虽极其不赞成女色，及与该性别的种种亲密瓜葛，我仍感到一种说不清的快意，一种在有一个美貌女子全凭我处置上的不雅之乐。可我同时顾念她属灵的益处。我朋友带着忧念说起我的退后；请我务要求得赦免、弃绝它们；随后又添了几句甘甜安慰的话。可自此时起，我有时便开始厌弃我的存在。我有心如焚的灼热、渴慕、企望，难以满足；我几乎不似一个当负责任的活物；竟这般习惯于做成最关紧要的事，却浑然不觉。我于自己是个不可解的活物。要么我有一个第二自我，以我的模样办事，要么我的身体有时被一个它无从统辖的灵所附，而那灵所行之举，我自己的灵魂全然不知。这是一种我的任何哲学都无从解释的异常，我屡屡思量它，便被激发到几乎无可言状的恐惧与心灵的折磨。要同时处于既知觉又不知觉的状态，在同一身体、同一灵里，是不可能的。我焦虑到极点，唯恐我的天性每时每刻都要发生什么变化；因我对日子毫无所知：我一半、或三分之二的时间，在我看来全然失落了。约莫这时我屡屡火热祷告，哀叹我无望的光景，尤其是易于犯那些我不自觉、又无从避免的罪。我且承认，虽受了那当倚靠的应许的教训，我却开始暗暗恐惧，怕人类救恩的大仇敌正在我身上运用可能导致我灭亡的权能。这些都不过是暂时的、罪的恐惧，却大大加重了我的不乐。
 
@@ -3040,7 +3042,7 @@ I can in nowise describe the effect this appalling speech had on me. It was like
 
 「这是不可容忍、骇人听闻的谎言！」我打断他喊道。「我从未向一个女人下过手夺其命，且自幼便远避她们的交游。我母亲的下落我一无所知；你所提的那少女，我也一无所知。毫无所知。」
 
-「但愿如此，」他说。「可看来有些强有力的推定性证据对我不利，我今日来警告你：一项预审正在进行，除非你不仅确信自己无辜，且确信自己有能力证明，否则最稳妥的法子便是潜逃，让审判在你不到案的情况下进行。」
+「但愿如此，」他说。「可看来有些强有力的推定性证据对你不利，我今日来警告你：一项预审正在进行，除非你不仅确信自己无辜，且确信自己有能力证明，否则最稳妥的法子便是潜逃，让审判在你不到案的情况下进行。」
 
 ===Original===
 “Never shall it be said that I shrunk from such a trial as this,” said I. “It would give grounds for suspicions of guilt that never had existence, even in thought. I will go and show myself in every public place, that no slanderous tongue may wag against me. I have shed the blood of sinners, but of these deaths I am guiltless; therefore I will face every tribunal, and put all my accusers down.”
@@ -3130,13 +3132,13 @@ I confess, to my shame, that I was so overcome by this jumble of nonsense that a
 “Weel, you see, sir, I says to them, ‘It will be lang afore the deil intermeddle wi’ as serious a professor, and as fervent a prayer as my master, for, gin he gets the upper hand o’ sickan men, wha’s to be safe?’ An’, what think ye they said, sir? There was ane Lucky Shaw set up her lang lantern chafts, an’ answered me, an’ a’ the rest shanned and noddit in assent an’ approbation: ‘Ye silly, sauchless, Cameronian cuif!’ quo she, ‘is that a’ that ye ken about the wiles and doings o’ the Prince o’ the Air, that rules an’ works in the bairns of disobedience? Gin ever he observes a proud professor, wha has mae than ordinary pretensions to a divine calling, and that reards and prays till the very howlets learn his preambles, *that*’s the man Auld Simmie fixes on to mak a dishclout o’. He canna get rest in Hell, if he sees a man, or a set of men o’ this stamp, an’, when he sets fairly to work, it is seldom that he disna bring them round till his ain measures by hook or by crook. Then, Oh! it is a grand prize for him, an’ a proud Deil he is, when he gangs hame to his ain ha’, wi’ a batch o’ the souls o’ sic strenuous professors on his back. Aye, I trow, auld Ingleby, the Liverpool packman, never came up Glasco street wi’ prouder pomp when he had ten horse-laids afore him o’ Flanders lace, an’ Hollin lawn, an’ silks an’ satins frae the eastern Indians, than Satan wad strodge into Hell with a packlaid o’ the souls o’ proud professors on his braid shoulders. Ha, ha, ha! I think I see how the auld thief wad be gaun through his gizened dominions, crying his wares, in derision, “Wha will buy a fresh, cauler divine, a bouzy bishop, a fasting zealot, or a piping priest?” For a’ their prayers an’ their praises, their aumuses, an’ their penances, their whinings, their howlings, their rantings, an’ their ravings, here they come at last! Behold the end! Here go the rare and precious wares! A fat professor for a bodle, an’ a lean ane for half a merk!’ I declare I trembled at the auld hag’s ravings, but the lave o’ the kimmers applauded the sayings as sacred truths. An’ then Lucky went on:
 
 ===Chinese===
-「您瞧，老爷，俺对她们说：『魔鬼要插手俺家老爷这般恳切的信徒、这般火热的祷告人，还早着哩，因他若制了这样的人，谁还能安全？』您猜她们怎么说，老爷？有个拉琪·肖（Lucky Shaw）撅起她那长灯笼似的下巴答俺，其余的都点头称是：『你这傻、这没见识的卡梅隆派呆子！』她说，『难道你所知那空中之君——在悖逆之子心中运行掌权的——的诡计行径，就这点么？他每见一个骄傲的信徒，又有超乎寻常的神圣呼召之冒称，嚷着祷告到连猫头鹰都学会了她的开场白，老西米（Auld Simmie）所盯上作抹布的，就是这种人。他一见这种人、或一伙这种人，在地狱里就不得安生；他一旦当真动手，很少有不把他们哄到自己套路上来的，或软或硬。那时，嗳！这于他是大收获，他得意洋洋地回自家厅堂，背上一批这般卖力信徒的灵魂。嗳，俺敢说，当年利物浦（Liverpool）的货郎老英格尔比（Ingleby），赶着十驮法兰德斯花边、荷兰细麻、东印度来的绫罗绸缎走在格拉斯哥街上，那神气也断不及撒但肩上一宽背卖力信徒的灵魂、大摇大摆走进地狱那般神气。哈，哈，哈！俺仿佛看见那老贼走过他那干瘪的国，讥诮地叫卖他的货：『谁来买一个新鲜热辣的神学家、一个油嘴的主教、一个禁食的狂徒，或一个吹笛的祭司？』任凭他们祷告赞美、施舍苦行、哼哼哀号、叫嚷胡闹，到底还是来啦！看这结局！珍奇宝货来啦！一个胖信徒一个铜板，一个瘦的半个马克！』俺声明，俺为这老妖婆的疯话发抖，可其余的婆子却把这些话当神圣真理称是。拉琪又接着说：
+「您瞧，老爷，俺对她们说：『魔鬼要插手俺家老爷这般恳切的信徒、这般火热的祷告人，还早着哩，因他若制了这样的人，谁还能安全？』您猜她们怎么说，老爷？有个拉琪·肖（Lucky Shaw）撅起她那长灯笼似的下巴答俺，其余的都点头称是：『你这傻、这没见识的卡梅隆派呆子！』她说，『难道你所知那空中之君——在悖逆之子心中运行掌权的——的诡计行径，就这点么？他每见一个骄傲的信徒，又有超乎寻常的神圣呼召之冒称，嚷着祷告到连猫头鹰都学会了他的开场白，老西米（Auld Simmie）所盯上作抹布的，就是这种人。他一见这种人、或一伙这种人，在地狱里就不得安生；他一旦当真动手，很少有不把他们哄到自己套路上来的，或软或硬。那时，嗳！这于他是大收获，他得意洋洋地回自家厅堂，背上一批这般卖力信徒的灵魂。嗳，俺敢说，当年利物浦（Liverpool）的货郎老英格尔比（Ingleby），赶着十驮法兰德斯花边、荷兰细麻、东印度来的绫罗绸缎走在格拉斯哥街上，那神气也断不及撒但肩上一宽背卖力信徒的灵魂、大摇大摆走进地狱那般神气。哈，哈，哈！俺仿佛看见那老贼走过他那干瘪的国，讥诮地叫卖他的货：『谁来买一个新鲜热辣的神学家、一个油嘴的主教、一个禁食的狂徒，或一个吹笛的祭司？』任凭他们祷告赞美、施舍苦行、哼哼哀号、叫嚷胡闹，到底还是来啦！看这结局！珍奇宝货来啦！一个胖信徒一个铜板，一个瘦的半个马克！』俺声明，俺为这老妖婆的疯话发抖，可其余的婆子却把这些话当神圣真理称是。拉琪又接着说：
 
 ===Original===
 “There are many wolves in sheep’s claithing, among us, my man; mony deils aneath the masks o’ zealous professors, roaming about in kirks and meetinghouses o’ the land. It was but the year afore the last that the people o’ the town o’ Auchtermuchty grew so rigidly righteous that the meanest hind among them became a shining light in ither towns an’ parishes. There was naught to be heard, neither night nor day, but preaching, praying, argumentation, an’ catechising in a’ the famous town o’ Auchtermuchty. The young men wooed their sweethearts out o’ the Song o’ Solomon, an’ the girls returned answers in strings o’ verses out o’ the Psalms. At the lint-swinglings, they said questions round; and read chapters, and sang hymns at bridals; auld and young prayed in their dreams, an’ prophesied in their sleep, till the deils in the farrest nooks o’ Hell were alarmed, and moved to commotion. Gin it hadna been an auld carl, Robin Ruthven, Auchtermuchty wad at that time hae been ruined and lost forever. But Robin was a cunning man, an’ had rather mae wits than his ain, for he had been in the hands o’ the fairies when he was young, an’ a’ kinds o’ spirits were visible to his een, an’ their language as familiar to him as his ain mother tongue. Robin was sitting on the side o’ the West Lowmond, ae still gloomy night in September, when he saw a bridal o’ corbie craws coming east the lift, just on the edge o’ the gloaming. The moment that Robin saw them, he kenned, by their movements, that they were craws o’ some ither warld than this; so he signed himself, and crap into the middle o’ his bourock. The corbie craws came a’ an’ sat down round about him, an’ they poukit their black sooty wings, an’ spread them out to the breeze to cool; and Robin heard ae corbie speaking, an’ another answering him; and the tane said to the tither: ‘Where will the ravens find a prey the night?’ ‘On the lean crazy souls o’ Auchtermuchty,’ quo the tither. ‘I fear they will be o’er weel wrappit up in the warm flannens o’ faith, an clouted wi’ the dirty duds o’ repentance, for us to mak a meal o’,’ quo the first. ‘Whaten vile sounds are these that I hear coming bumming up the hill?’ ‘Oh, these are the hymns and praises o’ the auld wives and creeshy louns o’ Auchtermuchty, wha are gaun crooning their way to Heaven; an’, gin it warna for the shame o’ being beat, we might let our great enemy tak them. For sic a prize as he will hae! Heaven, forsooth! What shall we think o’ Heaven, if it is to be filled wi’ vermin like thae, amang whom there is mair poverty and pollution than I can name.’ ‘No matter for that,’ said the first, ‘we cannot have our power set at defiance; though we should put them on the thief’s hole, we must catch them, and catch them with their own bait, too. Come all to church tomorrow, and I’ll let you hear how I’ll gull the saints of Auchtermuchty. In the meantime, there is a feast on the Sidlaw hills tonight, below the hill of Macbeth﻿—Mount, Diabolus, and fly.’ Then, with loud croaking and crowing, the bridal of corbies again scaled the dusky air, and left Robin Ruthven in the middle of his cairn.
 
 ===Chinese===
-「孩子，我们中间有许多披着羊皮的狼；有许多魔鬼戴着热心信徒的面具，在各地的教会与礼拜堂里游荡。不过是前年，奥赫特蒙蒂（Auchtermuchty）镇的人变得那样地拘谨虔诚，连其中最卑的雇工也成了别镇别堂的明灯。那有名的奥赫特蒙蒂镇，无论昼夜，所听见的无非讲道、祷告、辩论与问答。少年人向情人求爱，用的是《雅歌》的话；姑娘们回话，用《诗篇》的一串串诗句。亚麻梳理会上，他们围坐轮答教理；婚礼上读经唱诗；老老少少梦中祷告，睡中预言，直闹得地狱最偏角里的魔鬼也警觉骚动起来。若不是有个老汉罗宾·鲁思文（Robin Ruthven），奥赫特蒙蒂那时必已毁了，永世沉沦。可罗宾是个机灵人，心智比常人多出几分——他年轻时落在仙人的手里，各样的灵都现于他眼前，他们的言语他如母语般熟。一个九月里寂静阴沉的夜里，罗宾坐在西洛蒙德（West Lowmond）山坡上，便见一群乌鸦结队自西而来，正擦着暮色的边。罗宾一见它们，从其动静便认出，这是另一世界的乌鸦；他便画了个十字，缩进他那石堆当中。乌鸦们都来围着他坐下，啄理它们乌黑油腻的翅膀，摊开来在风里晾凉；罗宾听见一只乌鸦说话，另一只答它；这一只对那一只说：『今夜乌鸦们在哪里能找着猎物？』『在奥赫特蒙蒂那些又瘦又疯的灵魂身上，』那一只说。『我只怕它们被信心的暖法兰绒裹得太好，又被悔悔的脏破布补得太牢，我们吃不成，』头一只说。『这嗡嗡上山来的，是什么可憎的声？』『哦，那是奥赫特蒙蒂那些老婆子和油腻懒汉的圣诗与赞美，他们哼哼唧唧地往天堂走；若不是怕丢脸被击败，我们原可让咱们的大仇敌收了他们。他可要得着这样一份大赏哩！天堂，哼！天堂若被这般害虫填满——他们里头的贫与污我叫都叫不过来——我们该把天堂想成什么？』『那倒不打紧，』头一只说，『我们不能任我们的权能被挑衅；纵然要把他们关进贼牢，我们也必抓住他们，而且要用他们自己的饵抓住他们。明日都到教堂来，我让你们听听我要怎么哄骗奥赫特蒙蒂的圣徒们。眼下，今夜锡德劳丘陵（Sidlaw hills）上，麦克白山（hill of Macbeth）之下，有筵席——魔鬼，上马，飞吧。』于是，伴着响亮的呱呱啼叫，那群乌鸦又腾入昏暗的空中，撇下罗宾·鲁思文在他石堆当中。
+「孩子，我们中间有许多披着羊皮的狼；有许多魔鬼戴着热心信徒的面具，在各地的教会与礼拜堂里游荡。不过是前年，奥赫特蒙蒂（Auchtermuchty）镇的人变得那样地拘谨虔诚，连其中最卑的雇工也成了别镇别堂的明灯。那有名的奥赫特蒙蒂镇，无论昼夜，所听见的无非讲道、祷告、辩论与问答。少年人向情人求爱，用的是《雅歌》的话；姑娘们回话，用《诗篇》的一串串诗句。亚麻梳理会上，他们围坐轮答教理；婚礼上读经唱诗；老老少少梦中祷告，睡中预言，直闹得地狱最偏角里的魔鬼也警觉骚动起来。若不是有个老汉罗宾·鲁思文（Robin Ruthven），奥赫特蒙蒂那时必已毁了，永世沉沦。可罗宾是个机灵人，心智比常人多出几分——他年轻时落在仙人的手里，各样的灵都现于他眼前，他们的言语他如母语般熟。一个九月里寂静阴沉的夜里，罗宾坐在西洛蒙德（West Lowmond）山坡上，便见一群乌鸦结队自西而来，正擦着暮色的边。罗宾一见它们，从其动静便认出，这是另一世界的乌鸦；他便画了个十字，缩进他那石堆当中。乌鸦们都来围着他坐下，啄理它们乌黑油腻的翅膀，摊开来在风里晾凉；罗宾听见一只乌鸦说话，另一只答它；这一只对那一只说：『今夜乌鸦们在哪里能找着猎物？』『在奥赫特蒙蒂那些又瘦又疯的灵魂身上，』那一只说。『我只怕它们被信心的暖法兰绒裹得太好，又被悔改的脏破布补得太牢，我们吃不成，』头一只说。『这嗡嗡上山来的，是什么可憎的声？』『哦，那是奥赫特蒙蒂那些老婆子和油腻懒汉的圣诗与赞美，他们哼哼唧唧地往天堂走；若不是怕丢脸被击败，我们原可让咱们的大仇敌收了他们。他可要得着这样一份大赏哩！天堂，哼！天堂若被这般害虫填满——他们里头的贫与污我叫都叫不过来——我们该把天堂想成什么？』『那倒不打紧，』头一只说，『我们不能任我们的权能被挑衅；纵然要把他们关进贼牢，我们也必抓住他们，而且要用他们自己的饵抓住他们。明日都到教堂来，我让你们听听我要怎么哄骗奥赫特蒙蒂的圣徒们。眼下，今夜锡德劳丘陵（Sidlaw hills）上，麦克白山（hill of Macbeth）之下，有筵席——魔鬼，上马，飞吧。』于是，伴着响亮的呱呱啼叫，那群乌鸦又腾入昏暗的空中，撇下罗宾·鲁思文在他石堆当中。
 
 ===Original===
 ‘The next day the congregation met in the kirk of Auchtermuchty, but the minister made not his appearance. The elder ran out and in making inquiries; but they could learn nothing, save that the minister was missing. They ordered the clerk to sing a part of the 119th Psalm, until they saw if the minister would cast up. The clerk did as he was ordered, and, by the time he reached the 77th verse, a strange divine entered the church, by the *western door*, and advanced solemnly up to the pulpit. The eyes of all the congregation were riveted on the sublime stranger, who was clothed in a robe of black sackcloth, that flowed all around him, and trailed far behind, and they weened him an angel, come to exhort them, in disguise. He read out his text from the Prophecies of Ezekiel, which consisted of these singular words: “I will overturn, overturn, overturn it; and it shall be no more, until he come, whose right it is, and I will give it him.”
@@ -3168,11 +3170,11 @@ I confess, to my shame, that I was so overcome by this jumble of nonsense that a
 The truth is, that the clown’s absurd story, with the still more ridiculous application, made me sick at heart a second time. It was not because I thought my illustrious friend was the Devil, or that I took a fool’s idle tale as a counterbalance to Divine revelation that had assured me of my justification in the sight of God before the existence of time. But, in short, it gave me a view of my own state, at which I shuddered, as indeed I now always did when the image of my devoted friend and ruler presented itself to my mind. I often communed, with my heart on this, and wondered how a connection, that had the well-being of mankind solely in view, could be productive of fruits so bitter. I then went to try my works by the Saviour’s golden rule, as my servant had put it into my head to do; and, behold, not one of them would stand the test. I had shed blood on a ground on which I could not admit that any man had a right to shed mine; and I began to doubt the motives of my adviser once more, not that they were intentionally bad, but that his was some great mind led astray by enthusiasm or some overpowering passion.
 
 ===Chinese===
-『众人都对罗宾发出一片怒吼，把他从帐子里拖出来，长老们责备他，众人威胁要用更狠的手段；虽他给他们讲了一个关于黑乌鸦的明白朴实的故事，却只被人嗤笑。那大传道人又出现了，以更足的劲头与赞许讲完他那两篇道。凡听的都惊异，其中许多人大发癫痫，在最可怖的激动中扭曲口吐白沫。罗宾·鲁思文坐在大会的边上，与其他人一同听着，看出他们——在其热心之顶——所看不出者：那般崇高谆谆教导的要理所引向的灭亡之势。罗宾又认出他朋友乌鸦的声音，确信自己不会错：于是，礼拜一完，众长老与众绅士都拥到那大传道人跟前——他站在青坡上，全会众都看得见——人人都急于向他致敬。罗宾·鲁思文挤进人丛，要成就他所应许的；他便以最大的爽利与朴实，抓住那宽袍的一边，当着众人的面，把它撩起到传道人的膝盖，看哪，那儿有一双分叉的蹄！那老贼正在他那骄傲征服的顶点被当场拿住，被一个老汉扳倒了。他再也装不下去了，向罗宾咬牙，如一条火龙腾入空中，在洛蒙德诸峰（Lowmonds）之上投下一道虹。
+『众人都对罗宾发出一片怒吼，把他从帐子里拖出来，长老们责备他，众人威胁要用更狠的手段；虽他给他们讲了一个关于黑乌鸦的明白朴实的故事，却只被人嗤笑。那大传道人又出现了，以更足的劲头与赞许讲完他那两篇道。凡听的都惊异，其中许多人大发癫痫，在最可怖的激动中扭曲口吐白沫。罗宾·鲁思文坐在大会的边上，与其他人一同听着，看出他们——在其热心之顶——所看不出者：那般崇高谆谆教导的要理所引向的灭亡之势。罗宾又认出他朋友乌鸦的声音，确信自己不会错：于是，礼拜一完，众长老与众绅士都拥到那大传道人跟前——他站在青坡上，全会众都看得见——人人都急于向他致敬。罗宾·鲁思文挤进人丛，要成就他所应许的；他便以最大的爽利与朴实，抓住那宽袍的一边，当着众人的面，把它撩起到传道人的膝盖，看哪，那儿有一双分叉的蹄！那老贼正在他那骄傲征服的顶点被当场拿住，被一个老汉扳倒了。他再也装不下去了，向罗宾咬牙，如一条火龙腾入空中，在洛蒙德诸峰（Lowmonds）之上投下一道红虹。
 
 『奥赫特蒙蒂所有的老婆子和织工都惊得平趴在地，又重新祷告起来，因他们看见了自己所逃脱的可怖危险；从那日到今，要叫一个奥赫特蒙蒂人听一篇道都难，要叫他称赞一篇更难，因他总以为每句话底下都露出那分叉的蹄来。
 
-『孩子，这是个真故事，』那老婆子说，『你几时拿不准一个人，便学老罗宾·鲁思文的法子，去找那分叉的蹄，因那东西藏不住；有时在你意想不到处露出来。它会从牧师的袍下、律师的假发下、卡梅隆派的蓝帽下探出来；但仍有一条金科玉律可把它识破，那一条永远、永远不失灵。』那老巫没把那法则告诉我，虽俺常听人说起，俺可羞也认它不出！可你必定熟知，不妨拿它在你几位朋友身上试试，或者；因他们说，有时有人见一位先生与你同行，他所踏之处，草便枯萎，如被烙铁烫过一般。愿他的同在不临到我们！老爷，你怎么啦。你莫不是又要犯了胃里的不适？」
+『孩子，这是个真故事，』那老婆子说，『你几时拿不准一个人，便学老罗宾·鲁思文的法子，去找那分叉的蹄，因那东西藏不住；有时在你意想不到处露出来。它会从牧师的袍下、律师的假发下、卡梅隆派的蓝帽下探出来；但仍有一条金科玉律可把它识破，那一条永远、永远不失灵。』那老巫没把那法则告诉我，虽俺常听人说起，俺可羞也认它不出！可你必定熟知，不妨拿它在你几位朋友身上试试，或者；因他们说，有时有人见一位先生与你同行，他所踏之处，草便枯萎，如被烙铁烫过一般。愿主的同在护佑我们！老爷，你怎么啦？你莫不是又要犯了胃里的不适？」
 
 实情是，这庄稼汉荒唐的故事，加上那更荒唐的套用，叫我第二次心里作呕。这并非因我以为我那位显赫的朋友便是魔鬼，也非因我拿一个蠢人的闲谈，去抵消那在时间未有之先便向我确证我在神眼前称义的神圣启示。简言之，它给了我一个关于自己光景的图景，叫我战栗——其实如今每逢我那位矢志的朋友兼主宰的形象现于我心，我无不战栗。我常在心里就此自省，纳罕一份只以人类福祉为念的瓜葛，怎会结出这般苦的果子。我便去照我仆人塞进我脑里的法子，以救主的金律试验我的诸般作为；看哪，没有一件经得起试验。我在一个我不容许任何人有权流我血的理由上流了血；我又开始怀疑我谋士的动机——并非有意为恶，而是他那伟大的心智被热心或某种压倒一切的激情引入了歧途。
 
@@ -3252,7 +3254,7 @@ I never was apt to be taken with the simplicity of nature; in general I despised
 ===Chinese===
 这些便是我沿路南行时用以自慰的几样念头，我避开城镇村落，钻进从东西两条大路彼此相通的岔道。头一夜我寄宿在一个乡间织工家里，我深夜踏进去，饥疲交加，已走了不下三十里，从我那新近的家中。那汉子毫不客气地接待我，告诉我近处有绅士之家，再远些有客栈；我却说，我宁可与像他这样的人作伴，胜过本国任何一位绅士，因我所关切的是这世上的穷人——骆驼穿过针的眼，比财主进神的国还容易呢。那织工的妻子抱着孩子坐在膝上，先前一直不开口，听我以这般严肃敬虔的口吻说话，便用一只手拨旺了火；随后拉一把椅子靠近火，说道：「诚实的小伙子，进来这边吧；既你属乎那赐我们一切所有的主，你理当分享一份。你确是客旅，但那不肯接待客旅的，总不能不小心接待了天使。」
 
-我向来不易为天然之质朴所动；我向来鄙夷它；可因那时的境遇，这可怜妇人欢迎的方式深深打动了我。织工整晚粗鲁乖戾，显然不满妻子款待我，对她说话那样粗暴，我以为当责备他，因那妇人人品端庄，谈吐贞洁；可她丈夫那织工，体格粗大、面目可憎、讨人嫌；我便严严地就其行径训他；可那汉子顽梗，以冷嘲热讽粗鲁地答我，且在他那乖张的顶点，对妻子说：「老婆子，人既这般热衷于有机会款待天使，倒也值得留神是什么样 的天使。你今夜款待了你那位魔鬼朋友，我可一点也不奇怪，因我总觉得我闻到他一身硫磺火燎味。他可不是顶好的天使，人款待他也没多少光彩。」
+我向来不易为天然之质朴所动；我向来鄙夷它；可因那时的境遇，这可怜妇人欢迎的方式深深打动了我。织工整晚粗鲁乖戾，显然不满妻子款待我，对她说话那样粗暴，我以为当责备他，因那妇人人品端庄，谈吐贞洁；可她丈夫那织工，体格粗大、面目可憎、讨人嫌；我便严严地就其行径训他；可那汉子顽梗，以冷嘲热讽粗鲁地答我，且在他那乖张的顶点，对妻子说：「老婆子，人既这般热衷于有机会款待天使，倒也值得留神是什么样的天使。你今夜款待了你那位魔鬼朋友，我可一点也不奇怪，因我总觉得我闻到他一身硫磺火燎味。他可不是顶好的天使，人款待他也没多少光彩。」
 
 ===Original===
 Certainly, in the assured state I was in, I had as little reason to be alarmed at mention being made of the Devil as any person on earth: of late, however, I felt that the reverse was the case, and that any allusion to my great enemy moved me exceedingly. The weaver’s speech had such an effect on me that both he and his wife were alarmed at my looks. The latter thought I was angry, and chided her husband gently for his rudeness; but the weaver himself rather seemed to be confirmed in his opinion that I was the Devil, for he looked round like a startled roebuck, and immediately betook him to the family Bible.
@@ -3342,7 +3344,7 @@ The wife went to seek my poniard, trembling so excessively that she could hardly
 ===Chinese===
 「朋友，恕我冒犯，」我说。「我要到光亮处，却不幸缠进了你布的乱里，不大大损伤你便脱不出。求你借你那老练的手，把我解出来。」
 
-「愿地狱的珠子都落你这蠢鼻子上，俺还解你不够好哩！你这痴头呆脑、魔鬼的鸟儿！你钻那里头去挖，作一个穷人的祸害，做什么？出来，你这贱兮兮的破衣烂衫，不然俺叫你出来时，更多羞辱，更少囫囵骨头。」
+「愿地狱的灾祸都落你这蠢鼻子上，俺还解你不够好哩！你这痴头呆脑、魔鬼的鸟儿！你钻那里头去挖，作一个穷人的祸害，做什么？出来，你这贱兮兮的破衣烂衫，不然俺叫你出来时，更多羞辱，更少囫囵骨头。」
 
 我的脚从一匹布的双层经线下滑了下去，又够不着地（底下有个小坑），我便骑在几根有弹性的线上，此外什么也够不着，要脱身断无可能。我全然无力；况且那纱与绳又极硌我。纵然如此，那毁坏性的织工仍抓起一根织机辐条，毫不留情地打起我来，而我缠在那里，什么也做不了，只能高声呼救，或呼怜悯，看哪个近在可闻。后者终于以织工之妻的模样出现，与他一般半披半挂，她立即为我干预，且极其卖力。可她到之前，我已作了一番拼死的努力，要把我自己从缠绊里挣出去；因织工不住地重复敲打咒骂我，我决意无论如何也要从他的网里出去。结果更糟；因我的脚缠在下层的线里，我从我那鞍上向上层的线一扑，脚便把下层的带上来穿过上层，我便头朝下吊着，脚却像夹在老虎钳里那般牢。布的困境因此加重，织工的怒气加倍，毫不留情地打。
 
@@ -3358,7 +3360,7 @@ The wife went to seek my poniard, trembling so excessively that she could hardly
 
 「嗐！这些衣裳？我放的衣裳！」他惊得张口结舌，用食指尖碰了碰那衣裳。「我这辈子没见过它们，正如我未见死一般：神助我！」
 
-他大步走进我睡的那间工房，好让自己信我的衣裳不在那里，回来时惊得面无人色。「两道门都锁得牢牢，」他说。「我敢说一只鼠也进不来出不去。我的梦是真的！我的梦是真的！主啊，求你在我与他之间判断；但我奉你的名，吩咐你离开这屋子；你若愿意，别把那宽边带走，只要你面朝前、安安静静地从门里出去。老婆子，这术士的东西，一针一线也别留在屋里，免得作我们的咒诅与罗网；去把他的镀金家伙拿来，愿主护佑自己一切所有，免受它那地狱般致命的尖！」
+他大步走进我睡的那间工房，好让自己信我的衣裳不在那里，回来时惊得面无人色。「两道门都锁得牢牢，」他说。「我敢说一只鼠也进不来出不去。我的梦是真的！我的梦是真的！主啊，求你在我与他之间判断；但我奉你的名，吩咐你离开这屋子；你若愿意，别把屋子的整面侧墙带走，只要你面朝前、安安静静地从门里出去。老婆子，这术士的东西，一针一线也别留在屋里，免得作我们的咒诅与罗网；去把他的镀金家伙拿来，愿主护佑自己一切所有，免受它那地狱般致命的尖！」
 
 妻子去寻我的匕首，抖得几乎走不动，不久我们便听见储藏室里一声微弱的尖叫。那兵器与衣裳一同消失了，虽在双锁之下；那好夫妇的恐惧已到了可憎的极点，我以为宜骤然撤退，身后跟着织工的咒诅。
 
@@ -3370,7 +3372,7 @@ Miserable, forlorn, and dreading every person that I saw, either behind or befor
 My fellow lodger came home in the evening, and was glad at my coming. His name was Linton, and I changed mine to Elliot. He was a flippant unstable being, one on whom nothing appeared a difficulty, in his own estimation, but who could effect very little after all. He was what is called by some a compositor, in the Queen’s printing house, then conducted by a Mr. James Watson. In the course of our conversation that night, I told him I was a first-rate classical scholar, and would gladly turn my attention to some business wherein my education might avail me something; and that there was nothing would delight me so much as an engagement in the Queen’s printing office. Linton made no difficulty in bringing about that arrangement. His answer was: “Oo, gud sir, you are the very man we want. Gud bless your breast and your buttons, sir! Aye, that’s neither here nor there. That’s all ver well. Ha, ha, ha. A byword in the house, sir. But, as I was saying, you are the very *man* we want. You will get any money you like to ask, sir. *Any* money you like, sir. God bless your buttons!﻿—That’s settled﻿—All done﻿—Settled, settled﻿—I’ll do it, I’ll do it﻿—No more about it; no more about it. Settled, settled.”
 
 ===Chinese===
-我如今身心的状态真是可悲。我饥饿、受伤、跛足，是社会的弃儿与流民；我的命被人热切地追索，而这一切，皆因我行了我被那预定凡事者所预定当行之事。我不知当投何处。我本有意入英格兰，在那里用我所受的古典教育做点事，可我的跛足使眼下不可行。我只得转向爱丁堡——我在那里少为人知——藏匿比在乡间东躲西闪更为可行，我又可把心转向伟大善良之事。我手头有一点钱，苏格兰与英格兰的都有，可全世界再没有一个我可倚靠的朋友。矢志的朋友我确有一个，可他已成了我最大的恐惧。为逃避他，我如今觉得我甘愿走到天涯海角，受一切剥夺；可昨夜的既成之事——我走了三十里秘路岔道之后——之后，我看不出如何能逃得了他。
+我如今身心的状态真是可悲。我饥饿、受伤、跛足，是社会的弃儿与流民；我的命被人热切地追索，而这一切，皆因我行了我被那预定凡事者所预定当行之事。我不知当投何处。我本有意入英格兰，在那里用我所受的古典教育做点事，可我的跛足使眼下不可行。我只得转向爱丁堡——我在那里少为人知——藏匿比在乡间东躲西闪更为可行，我又可把心转向伟大善良之事。我手头有一点钱，苏格兰与英格兰的都有，可全世界再没有一个我可倚靠的朋友。矢志的朋友我确有一个，可他已成了我最大的恐惧。为逃避他，我如今觉得我甘愿走到天涯海角，受一切剥夺；可昨夜既已发生了那样的事——还是在我走了三十里秘路岔道之后——我看不出如何能逃得了他。
 
 悲惨、孤独、前前后后见人都怕，我匆匆赶向爱丁堡，尽走偏僻人稀的小径；离开织工家第三夜，我到了西港（West Port），未遇什么特别之事。我极其疲惫跛足，便在进的第一家屋里租了寓所，每周付两格罗特，与一个想找个伴分担房租的青年同膳同寝。我乐于如此；因我从经验得知，那个依附于我、如今成了我许多环绕之恶中最大恐惧的大人物，一般在我独自一人、远避一切别的交游之时，便来缠我。
 
@@ -3388,7 +3390,7 @@ I attended the office some hours every day, but got not much encouragement, thou
 ===Chinese===
 次日我随他到所里，他把我作为空前未有的奇才与学者介绍给沃森先生。他的推荐于沃森先生无多分量，后者只对林顿的浮夸一笑，如人对婴孩的咿呀一笑。我在印刷所里闲荡了两三个钟头，其间沃森戴着绿眼镜忙来忙去，全不睬我。可他见我仍逗留，终于以文雅君子之姿向我搭话，探问我的来意。我的答都叫他满意，尤其关于拉丁文希腊文的那些；可他问到我的品行与学养的保荐信，见我拿不出，便以猜忌之眼看我，说他怕我是个不成器的东西，从父母或监护人那里跑出来的，他不愿雇这种人。我说我双亲俱亡；既因此断了求学的门路，我便不得不就某种我可借学养派上用场的行当。他说他可收我入所，按我所作的工与我行事的态度付酬；但他不能以正式聘约收一个拿不出最体面的品行保荐之人入女王印刷所。
 
-我不得不在心里鄙夷这个如此看重道德、却把恩典抛在一边的人；视之为人性败坏与自负的可悲实例；可纵然如此，我仍不得不接受他的条件，因我内里有一种渴慕，要在宗教的大事业上显姓扬名，我又想，我一旦能印自己的著作，将何等地使世人震惊，搅乱他们的自作聪明与他们所看重的道德——把倚靠善功、倚靠道德、哼、的念头一风吹散！我又想我或可由此得名，甚至高过我若作了彼得沙皇征讨异教徒军中一将。
+我不得不在心里鄙夷这个如此看重道德、却把恩典抛在一边的人；视之为人性败坏与自负的可悲实例；可纵然如此，我仍不得不接受他的条件，因我内里有一种渴慕，要在宗教的大事业上显姓扬名，我又想，我一旦能印自己的著作，将何等地使世人震惊，搅乱他们的自作聪明与他们所看重的道德——把倚靠善功、倚靠所谓「道德」的念头一风吹散！我又想我或可由此得名，甚至高过我若作了彼得沙皇征讨异教徒军中一将。
 
 我每日到所里几个钟头，却不得多少鼓励，虽我热心学一切，不久便能排得相当不错。正是在这里，我初次萌生了写这本日记、并把它印出来的念头，便请沃森先生为我付印，告诉他这是一则宗教寓言，如《天路历程》（Pilgrim's Progress）那般。他劝我排得密些，作一本小册子，那样若卖不出去，所费也无多；又道宗教小册子，尤其若带几分寓言之色，正是当世之风。我把稿子付印，早晚地写；又怂恿我的同伴在零碎时辰与礼拜日做工，第二张付印之前，我们已把全书排好字、校过，并打出一份清样以便再审。第一张已印出；我永不能忘这一日在印刷所里，我见我有那么多的著作将要在人间流传，我的心是何等夸胜，我暗自决意，不在书上署我所假托的边区姓氏埃利奥特。
 
@@ -3508,7 +3510,7 @@ After crossing the Tweed, I saw no more of my persecutor that day, and had hopes
 I said my education wanted finishing; but he remarked that the Oxford arts were a bad finish for a religious man’s education. Finally, I requested him to sleep with me, or in my room all the night, as I wanted some serious and religious conversation with him, and likewise to convince him that the study of the fine arts, though not absolutely necessary, were not incompatible with the character of a Christian divine. He shook his head, and wondered how I could call them *fine arts*﻿—hoped I did not mean to convince him by any ocular demonstration, and at length reluctantly condescended to sleep with me, and let the lass and wife sleep together for one night. I believe he would have declined it had it not been some hints from his wife, stating that it was a good arrangement, by which I understood there were only two beds in the house, and that when I was preferred to the lass’s bed, she had one to shift for.
 
 ===Chinese===
-渡过特威德后，那日我再没见我的逼迫者，便存望他暂且撇下了我；可哀哉，在我才听见的那番宣告之后，我解脱之望何在！那夜我在安克鲁姆（Ancrum）村一家破败的小客栈投宿，那里的人似都既穷又愚。临睡之前，我问他们晚間可有家庭礼拜之习。那汉子答他们为世事所迫，常常腾不出工夫，我若肯好意主领，他们必感激。我接受了这邀请，因怕去睡，唯恐前夜的骚动重演，便尽体面所容地久作礼拜。那可怜的人谢我，盼我的祷告为他们也为我蒙垂听，又似颇为我的才能所动，纳罕一个有我这般雄辩之力的人怎会落得这般凄凉地四处流浪。我说我是个穷神学学生，正往牛津（Oxford）去。他们面面相觑，神情惊奇、失望而惧怕。我后来才知，「神学」（theology）一词被他们大大误解，他们有些粗陋的想法，以为牛津所教的不过是黑术（black arts），这可笑的念头盛行于整个苏格兰南部。眼下我不懂这些人什么意思，更不懂那汉子为何深为关切地问我：「我当真要去牛津？他盼不是，盼我受较好的指引。」
+渡过特威德后，那日我再没见我的逼迫者，便存望他暂且撇下了我；可哀哉，在我才听见的那番宣告之后，我解脱之望何在！那夜我在安克鲁姆（Ancrum）村一家破败的小客栈投宿，那里的人似都既穷又愚。临睡之前，我问他们晚间可有家庭礼拜之习。那汉子答他们为世事所迫，常常腾不出工夫，我若肯好意主领，他们必感激。我接受了这邀请，因怕去睡，唯恐前夜的骚动重演，便尽体面所容地久作礼拜。那可怜的人谢我，盼我的祷告为他们也为我蒙垂听，又似颇为我的才能所动，纳罕一个有我这般雄辩之力的人怎会落得这般凄凉地四处流浪。我说我是个穷神学学生，正往牛津（Oxford）去。他们面面相觑，神情惊奇、失望而惧怕。我后来才知，「神学」（theology）一词被他们大大误解，他们有些粗陋的想法，以为牛津所教的不过是黑术（black arts），这可笑的念头盛行于整个苏格兰南部。眼下我不懂这些人什么意思，更不懂那汉子为何深为关切地问我：「我当真要去牛津？他盼不是，盼我受较好的指引。」
 
 我说我的学业尚待完成；他却道牛津的邪术于一个宗教人之学业而言，是糟糕的完成。末了我请他与我同寝、或整夜在我房里，因我要与他作些郑重敬虔的交谈，又要叫他信，研究美术虽非绝对必要，却与基督教神仆之性不相悖。他摇头，纳罕我怎能称之为美术（fine arts）——盼我无意以亲眼演示来叫他信——终于勉强俯允与我同睡，让那丫头与妻子同寝一夜。我相信若非他妻子暗示说这样安排甚好，他必不肯；我由此明白，屋里只有两张床，我既被让到丫头的床，她便有一张可将就。
 
@@ -3536,7 +3538,7 @@ Her master and mistress applauding the deed, I was obliged to attempt dressing m
 
 我躺着发抖，浸在冷汗里，却不久便不得不挣扎起身，屋里人一个接一个来攻我。
 
-「哦，塔姆·道格拉斯！塔姆·道格拉斯！快起来，把那个肉身魔鬼赶出去！」妻子喊。「你这比老魔鬼本人还甚，因咱们丫头蒂比昨夜看见了他的分叉蹄。」
+「哦，塔姆·道格拉斯！塔姆·道格拉斯！快从那肉身魔鬼身旁起来！」妻子喊。「你正挨着老魔鬼本人睡呢，因咱们丫头蒂比昨夜看见了他的分叉蹄。」
 
 「主不容！」塔姆·道格拉斯吼道，如飞鱼般跃过床。随即听见包围他的那非尘世的骚动，便转向床边，隔着长长而可怖的间隔，如此对我说：
 
@@ -3568,7 +3570,7 @@ I said I was still contented to be that coward; and all that I begged of him was
 Involuntarily did I turn at the request, and caught a half glance of his features. May no eye destined to reflect the beauties of the New Jerusalem inward upon the beatific soul behold such a sight as mine then beheld! My immortal spirit, blood and bones, were all withered at the blasting sight; and I arose and withdrew, with groanings which the pangs of death shall never wring from me.
 
 ===Chinese===
-我见了这可怖的抉择便战栗，却不得不承认，以我目前的境况，存在已不可忍。我论这行的罪、论其致灭亡之性，皆属徒然；他容许称义之恩的绝对性、并选民永无可能从信仰或其所蒙召之荣耀终局堕落，借此叫我自口中定自己罪；随后他说，既如此，自毁乃是英雄之举，唯有懦夫才会退缩，宁可日复一日、夜复一夜地受百倍的苦。
+我见了这可怖的抉择便战栗，却不得不承认，以我目前的境况，存在已不可忍。我论这行的罪、论其致灭亡之性，皆属徒然；他叫我承认称义之恩的绝对性、并选民永无可能从信仰或其所蒙召之荣耀终局堕落，借此叫我自口中定自己罪；随后他说，既如此，自毁乃是英雄之举，唯有懦夫才会退缩，宁可日复一日、夜复一夜地受百倍的苦。
 
 我说我仍甘愿作那懦夫；我所求于他的，只是暂且将我交与我的命，并我造物主之公义审判；他却说他的话与名誉已为我而许，在这种事上，不容违背。「你若不怜自己，便怜我，」他接道。「把眼转过来，看我落到何等地步。」
 
@@ -3696,8 +3698,6 @@ His broad blue bonnet was sent to Edinburgh several weeks ago, to the great regr
 ===Chinese===
 他那顶蓝色阔边帽，几周前已被人送到爱丁堡去了，倒叫几位与这片乡土有渊源的先生大为惋惜——他们本想留下它做个纪念。至于我自己，虽说我素来喜爱蓝帽子，尤爱阔边的，可这一顶我断断不敢戴在头上。据我所闻，那把银餐刀餐叉并无下落，这也本在意料之中；不过看样子他当时几乎已囊空如洗，我想这正是他彻底绝望的缘由——因为搜检他的口袋时，除三枚旧时的苏格兰半便士铜板外，一无所获。这几个青年后来又遇见另一个牧羊人，那人的好奇心被勾了起来，于是他们竟又去把这具奇异的遗骸掘出了一遍——这实在可惜，因为几番暴露于空气中，又再不可能像先前那样严丝合缝地重新埋好，那血肉如今怕是要化作尘土了。
 
----
-
 ===Original===
 The letter from which the above is an extract, is signed **James Hogg**, and dated from Altrive Lake, August 1st, 1823. It bears the stamp of authenticity in every line; yet so often had I been hoaxed by the ingenious fancies displayed in that Magazine, that when this relation met my eye I did not believe it; but, from the moment that I perused it, I half formed the resolution of investigating these wonderful remains personally, if any such existed; for, in the immediate vicinity of the scene, as I supposed, I knew of more attractive metal than the dilapidated remains of mouldering suicides.
 
@@ -3802,7 +3802,7 @@ The Private Memoirs
 
 			
 
-			*Fideli certa merces*.
+			*Fideli certa merces*.（拉丁语：忠实者必有奖赏）
 
 ===Original===
 And, alongst the head, it is the same as given in the present edition of the work. I altered the title to *A Self-Justified Sinner*, but my booksellers did not approve of it; and, there being a curse pronounced by the writer on him that should dare to alter or amend, I have let it stand as it is. Should it be thought to attach discredit to any received principle of our Church, I am blameless. The printed part ends at page 201 and the rest is in a fine old hand, extremely small and close. I have ordered the printer to procure a facsimile of it, to be bound in with the volume.
@@ -3814,4 +3814,4 @@ And, alongst the head, it is the same as given in the present edition of the wor
 With regard to the work itself, I dare not venture a judgment, for I do not understand it. I believe no person, man or woman, will ever peruse it with the same attention that I have done, and yet I confess that I do not comprehend the writer’s drift. It is certainly impossible that these scenes could ever have occurred that he describes as having himself transacted. I think it *may* be possible that he had some hand in the death of his brother, and yet I am disposed greatly to doubt it; and the numerous traditions, etc. which remain of that event may be attributable to the work having been printed and burnt, and of course the story known to all the printers, with their families and gossips. That the young Laird of Dalcastle came by a violent death, there remains no doubt; but that this wretch slew him, there is to me a good deal. However, allowing this to have been the case, I account all the rest either dreaming or madness; or, as he says to Mr. Watson, a religious parable, on purpose to illustrate something scarcely tangible, but to which he seems to have attached great weight. Were the relation at all consistent with reason, it corresponds so minutely with traditionary facts that it could scarcely have missed to have been received as authentic; but in this day, and with the present generation, it will not go down that a man should be daily tempted by the Devil, in the semblance of a fellow-creature; and at length lured to self-destruction, in the hopes that this same fiend and tormentor was to suffer and fall along with him. It was a bold theme for an allegory, and would have suited that age well had it been taken up by one fully qualified for the task, which this writer was not. In short, we must either conceive him not only the greatest fool, but the greatest wretch, on whom was ever stamped the form of humanity; or, that he was a religious maniac, who wrote and wrote about a deluded creature, till he arrived at that height of madness that he believed himself the very object whom he had been all along describing. And, in order to escape from an ideal tormentor, committed that act for which, according to the tenets he embraced, there was no remission, and which consigned his memory and his name to everlasting detestation.
 
 ===Chinese===
-至于这部作品本身，我倒不敢妄下断语，因为我自己也读不懂它。我相信世上无论男女，都不会有人比我读得更用心了；然而我承认，我仍摸不透作者的意旨。他所描写、又声称是亲历的种种场景，自然绝无发生之可能。我想，他*或许*在他兄弟之死一事上插过手——可我又十分倾向于怀疑这一点；而关于那桩事的诸多传说之类，或许当归因于这书曾经付梓又被焚毁，故事自然便传遍了所有印刷匠及其家眷、闲话搭子们的耳朵。年轻的达尔卡斯尔领主死于横死，此事毫无疑问；可要说这恶徒便是凶手，依我看则大有可疑之处。然而，纵令果真如此，其余的一切在我看来，不是梦呓便是疯癫；或者如他自己对华生先生所言，是一则宗教寓言（parable），意在阐发某种几乎无从捉摸的东西——而他似乎又对此看得极重。这番叙述若是尚有半分合理之处，它与传统所传的事实贴合得如此纤毫不差，本该顺理成章地被当作信史；可是在今时今日、在这代人当中，下列说法已断断不能叫人相信：一个人竟日日受魔鬼诱惑，而那魔鬼化作同胞人形；末了又被诱至自我毁灭，指望着那同一个恶魔、那折磨他的人，会与他一同受苦、一同陨灭。作为一则寓言，这是个大胆的题材，倘若由一位完全够格胜任此道的人来执笔，倒正合那个时代的口味——可惜这位作者并无此能耐。简而言之，我们要么得设想他不仅是世间最大的蠢人，更是曾印有人形的生灵中最大的恶徒；要么就得设想，他是一个宗教狂徒，写啊写啊，尽写一个受惑的人，直写到癫狂的顶点，竟相信自己便是那个他一路描摹下来的对象；于是，为了摆脱一个虚构的折磨者，他犯下了那一桩罪行——依他所奉的教义，此罪无可宽宥，并将他的名声与姓氏，永远交付于万世的唾骂。
+至于这部作品本身，我倒不敢妄下断语，因为我自己也读不懂它。我相信世上无论男女，都不会有人比我读得更用心了；然而我承认，我仍摸不透作者的意旨。他所描写、又声称是亲历的种种场景，自然绝无发生之可能。我想，他*或许*在他兄弟之死一事上插过手——可我又十分倾向于怀疑这一点；而关于那桩事的诸多传说之类，或许当归因于这书曾经付梓又被焚毁，故事自然便传遍了所有印刷匠及其家眷、闲话搭子们的耳朵。年轻的达尔卡斯尔领主死于横死，此事毫无疑问；可要说这恶徒便是凶手，依我看则大有可疑之处。然而，纵令果真如此，其余的一切在我看来，不是梦呓便是疯癫；或者如他自己对沃森先生所言，是一则宗教寓言（parable），意在阐发某种几乎无从捉摸的东西——而他似乎又对此看得极重。这番叙述若是尚有半分合理之处，它与传统所传的事实贴合得如此纤毫不差，本该顺理成章地被当作信史；可是在今时今日、在这代人当中，下列说法已断断不能叫人相信：一个人竟日日受魔鬼诱惑，而那魔鬼化作同胞人形；末了又被诱至自我毁灭，指望着那同一个恶魔、那折磨他的人，会与他一同受苦、一同陨灭。作为一则寓言，这是个大胆的题材，倘若由一位完全够格胜任此道的人来执笔，倒正合那个时代的口味——可惜这位作者并无此能耐。简而言之，我们要么得设想他不仅是世间最大的蠢人，更是曾印有人形的生灵中最大的恶徒；要么就得设想，他是一个宗教狂徒，写啊写啊，尽写一个受惑的人，直写到癫狂的顶点，竟相信自己便是那个他一路描摹下来的对象；于是，为了摆脱一个虚构的折磨者，他犯下了那一桩罪行——依他所奉的教义，此罪无可宽宥，并将他的名声与姓氏，永远交付于万世的唾骂。

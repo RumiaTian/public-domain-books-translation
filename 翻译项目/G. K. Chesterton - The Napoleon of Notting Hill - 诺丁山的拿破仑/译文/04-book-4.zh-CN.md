@@ -400,7 +400,7 @@ The Editor’s name was Hoskins, but the King called him Pally, which was an abb
 
 "这个，陛下，"霍斯金斯慢吞吞地说（他是个满面愁容、看着颇有绅士派头的人，生着一把乱蓬蓬的棕胡子）——"这个，陛下，我确是听到了些颇为古怪的事，可是我——"
 
-"你还会听到更多，"国王说，跳了几步一种黑人曳步舞。'你还会听到更多，我那位血肉横飞的保民官。你可知道我要为你做什么？"
+"你还会听到更多，"国王说，跳了几步一种黑人曳步舞。"你还会听到更多，我那位血肉横飞的保民官。你可知道我要为你做什么？"
 
 "不知道，陛下，"那位"帕拉第昂"茫然答道。
 
@@ -476,7 +476,7 @@ He contemplated it for some time, with his head on one side, and got up, with a 
 
 "韦恩的辉煌大捷。"
 
-"我看，"他抬起头，央求似的望着，一边吮着铅笔——"我看我们能不能写成'辉皇大捷'——'韦恩的辉皇大捷'（原文明为 alliteration 头韵 'Wayne's wonderful wictory'，故意把 victory 儿化作 wictory）？不，不成。要雅致，帕利，要雅致。有了。"
+"我看，"他抬起头，央求似的望着，一边吮着铅笔——"我看我们能不能写成'辉皇大捷'——'韦恩的辉皇大捷'（原文用头韵 'Wayne's wonderful wictory'，故意以伦敦土腔把 victory 写成 wictory）？不，不成。要雅致，帕利，要雅致。有了。"
 
 "韦恩获胜。
 
@@ -484,7 +484,7 @@ He contemplated it for some time, with his head on one side, and got up, with a 
 
 					路灯循其轨道，与巴克争战。"
 
-（这出自《旧约·士师记》"星宿从其轨道，与西西拉争战"的戏仿——到底还是我们那部优美的古英文《圣经》译本好啊。）我们还能说点什么？嗯，凡是叫老巴克窝火的都行；"他一边若有所思地用更小的字添道——
+"（这出自《旧约·士师记》'星宿从其轨道，与西西拉争战'的戏仿——到底还是我们那部优美的古英文《圣经》译本好啊。）我们还能说点什么？嗯，凡是叫老巴克窝火的都行；"他一边若有所思地用更小的字添道——
 
 "传闻将对巴克将军进行军法审判。"
 
@@ -558,7 +558,7 @@ The King made a note on his paper—
 
 "威尔逊先生之浪漫行径。"
 
-"可不是，"巴克说，"这叫人对自己说话咬字那点体面，多少没那么得意了。"（原文明为"对自己的 h 音（表示教养的吐字）没那么得意"，因威尔逊操伦敦土腔，把 h 音略去。）
+"可不是，"巴克说，"这叫人对自己说话咬字那点体面，多少没那么得意了。"（原文为"对自己的 h 音（表示教养的吐字）没那么得意"，因威尔逊操伦敦土腔，把 h 音略去。）
 
 ===Original===
 The King suddenly folded or crumpled up the paper, and put it in his pocket.
@@ -608,7 +608,7 @@ There was a silence for a few moments, and Barker lay back wearily in a chair. T
 
 巴克先生冷酷地一笑。
 
-"我亲爱的巴克，能告诉你这一点，颇令我快慰：我们已经丝毫不差地料到了你的建议。我们尽可能早地出动，去侦察那九个入口。不幸的是，当我们像一帮喝醉的苦力似的在黑暗里自相残杀之时，韦恩先生的朋友们却干得极卖力。离泵街三百码处，每一个入口都筑起了一道几乎与房屋齐高的街垒。我们赶到时，他们正在彭布里奇路那一段修最后的一道路障。"我们的错误，"他痛心地喊，把香烟摔在地上，"学到东西的，并不是我们。"
+"我亲爱的巴克，能告诉你这一点，颇令我快慰：我们已经丝毫不差地料到了你的建议。我们尽可能早地出动，去侦察那九个入口。不幸的是，当我们像一帮喝醉的苦力似的在黑暗里自相残杀之时，韦恩先生的朋友们却干得极卖力。离泵街三百码处，每一个入口都筑起了一道几乎与房屋齐高的街垒。我们赶到时，他们正在彭布里奇路那一段修最后的一道路障。我们的错误，"他痛心地喊，把香烟摔在地上，"学到东西的，并不是我们。"
 
 沉默了一会儿，巴克先生疲惫地向后靠在椅子里。编辑部那只钟在寂静中嘀嗒作响，走得一丝不苟。
 
@@ -710,7 +710,7 @@ Auberon put up his hand with indescribable grandeur.
 
 "那么，请您这边走，好吗？"O 连的连长说。
 
-"我一向很好，"平克先生说，"带路吧。
+"我一向很好，"平克先生说，"带路吧。"
 
 ## III. The Great Army of South Kensington / 第三章 南肯辛顿的大军
 
@@ -746,7 +746,7 @@ This also stopped abruptly. The next annotation at the side was almost undeciphe
 “As I passed them and came over the curve of Silver Street, I saw the blue cloudy masses of Barker’s men blocking the entrance to the high road like a sapphire smoke (good). The disposition of the allied troops, under the general management of Mr. Wilson, appears to be as follows: The Yellow army (if I may so describe the West Kensingtonians) lies, as I have said, in a strip along the ridge, its furthest point westward being the west side of Campden Hill Road, its furthest point eastward the beginning of Kensington Gardens. The Green army of Wilson lines the Notting Hill High Road itself from Queen’s Road to the corner of Pembridge Road, curving round the latter, and extending some three hundred yards up towards Westbourne Grove. Westbourne Grove itself is occupied by Barker of South Kensington. The fourth side of this rough square, the Queen’s Road side, is held by some of Buck’s Purple warriors.
 
 ===Chinese===
-"晨光在坎普登山（Campden Hill）那截峭立的边缘及其房屋锐利的阴影之上，略带倦意地向我眨了眨眼。在那一片突兀的黑纸板似的轮廓之下，要辨出颜色颇费了些工夫；但终于，我看见一抹褐黄色在昏暗里移动，我便知道，那是斯温登的西肯辛顿军的哨兵。他们被留作后备，沿着贝斯沃特路（Bayswater Road）上方那整道山脊排开。他们的营地与主力，驻在坎普登山那座大水塔（Waterworks Tower）之下。忘了说一句，那座水塔瞧着黑黝黝的。
+"晨光在坎普登山（Campden Hill）那截峭立的边缘及其房屋锐利的阴影之上，略带倦意地向我眨了眨眼。在那一片突兀的黑纸板似的轮廓之下，要辨出颜色颇费了些工夫；但终于，我看见一抹褐黄色在昏暗里移动，我便知道，那是斯温登的西肯辛顿军的守备队。他们被留作后备，沿着贝斯沃特路（Bayswater Road）上方那整道山脊排开。他们的营地与主力，驻在坎普登山那座大水塔（Waterworks Tower）之下。忘了说一句，那座水塔瞧着黑黝黝的。
 
 "我从他们身边经过，越过银街（Silver Street）的弯道，便看见巴克先生那些蓝莹莹的人马，像一团蓝宝石色的烟雾似的堵住了大路的入口（好）。盟军的部署，据我看是在威尔逊先生总揽之下，情形如下：黄军（姑且这样称呼西肯辛顿人罢）如我方才所言，呈一条带状沿山脊铺开，其最西端抵坎普登山公路（Campden Hill Road）西侧，最东端抵肯辛顿花园（Kensington Gardens）入口。威尔逊的绿军，则沿诺丁山高街本身一字排开，从王后街直到彭布里奇路拐角，再绕过后者，朝韦斯特伯恩格罗夫方向延伸约三百码。韦斯特伯恩格罗夫那一道，由南肯辛顿的巴克先生占据。这个大致方阵的第四边，即王后街那一边，由巴克的一部分紫衣武士把守。
 
@@ -754,7 +754,7 @@ This also stopped abruptly. The next annotation at the side was almost undeciphe
 “The whole resembles some ancient and dainty Dutch flowerbed. Along the crest of Campden Hill lie the golden crocuses of West Kensington. They are, as it were, the first fiery fringe of the whole. Northward lies our hyacinth Barker, with all his blue hyacinths. Round to the southwest run the green rushes of Wilson of Bayswater, and a line of violet irises (aptly symbolised by Mr. Buck) complete the whole. The argent exterior… (I am losing the style. I should have said ‘Curving with a whisk’ instead of merely ‘Curving.’ Also I should have called the hyacinths ‘sudden.’ I cannot keep this up. War is too rapid for this style of writing. Please ask office-boy to insert mots justes.)
 
 ===Chinese===
-"整个布阵，恰似一方古雅而精致的荷兰花圃。沿坎普登山山脊一字排开的，是西肯辛顿那些金黄色的番红花。它们可以说是全阵最外缘那一圈火热的镶边。北面是我们那位风信子巴克先生，带着他全部蓝色的风信子。向西南逶迤而去的，是贝斯沃特的威尔逊那一丛绿色的灯芯草，而一排紫罗兰色的鸢尾花（恰恰由巴克先生来象征，再贴切不过）为全阵收了尾。那银白的外缘……（我这股笔劲撑不住了。我方才应当写'嗖地一弯'，而不光是'一弯'。还有，我本该把那些风信子称作'猝然绽放的'。我撑不下去了。这种笔法跟不上打仗的速度。请叫茶房把'恰当的词'替我填上。）
+"整个布阵，恰似一方古雅而精致的荷兰花圃。沿坎普登山山脊一字排开的，是西肯辛顿那些金黄色的番红花。它们可以说是全阵最外缘那一圈火热的镶边。北面是我们那位风信子巴克先生，带着他全部蓝色的风信子。向西南逶迤而去的，是贝斯沃特的威尔逊那一丛绿色的灯芯草，而一排紫罗兰色的鸢尾花（恰恰由巴克来象征，再贴切不过）为全阵收了尾。那银白的外缘……（我这股笔劲撑不住了。我方才应当写'嗖地一弯'，而不光是'一弯'。还有，我本该把那些风信子称作'猝然绽放的'。我撑不下去了。这种笔法跟不上打仗的速度。请叫听差把'恰当的词'替我填上。）
 
 ===Original===
 “The truth is that there is nothing to report. That commonplace element which is always ready to devour all beautiful things (as the Black Pig in the Irish Mythology will finally devour the stars and gods); that commonplace element, as I say, has in its Black Piggish way devoured finally the chances of any romance in this affair; that which once consisted of absurd but thrilling combats in the streets, has degenerated into something which is the very prose of warfare—it has degenerated into a siege. A siege may be defined as a peace plus the inconvenience of war. Of course Wayne cannot hold out. There is no more chance of help from anywhere else than of ships from the moon. And if old Wayne had stocked his street with tinned meats till all his garrison had to sit on them, he couldn’t hold out for more than a month or two. As a matter of melancholy fact, he has done something rather like this. He has stocked his street with food until there must be uncommonly little room to turn round. But what is the good? To hold out for all that time and then to give in of necessity, what does it mean? It means waiting until your victories are forgotten, and then taking the trouble to be defeated. I cannot understand how Wayne can be so inartistic.
@@ -858,7 +858,7 @@ This also stopped abruptly. The next annotation at the side was almost undeciphe
 ===Chinese===
 "'兰伯特！'我说，'莫不是年轻的威尔弗里德·兰伯特（Wilfrid Lambert）——我的老朋友。'
 
-"'威尔弗里德·兰伯特正是他，'将军说，'从前是个"花花公子"；大鼻子、傻里傻气的家伙。这种人总会自告奋勇去参加这个那个的战争；而更妙的是，他往往干得还不赖。兰伯特就干得相当漂亮。西肯辛顿那帮黄衣兵，我一向看作全军最弱的一环；可他把他们出奇地拧成了一股绳，尽管他得听命于斯温登——那是一头驴。前两天夜里从彭布里奇路发起进攻时，他表现得极有胆量。'
+"'威尔弗里德·兰伯特正是他，'将军说，'从前是个"混迹城中的男人"；大鼻子、傻里傻气的家伙。这种人总会自告奋勇去参加这个那个的战争；而更妙的是，他往往干得还不赖。兰伯特就干得相当漂亮。西肯辛顿那帮黄衣兵，我一向看作全军最弱的一环；可他把他们出奇地拧成了一股绳，尽管他得听命于斯温登——那是一头驴。前两天夜里从彭布里奇路发起进攻时，他表现得极有胆量。'
 
 "'他表现的胆量比这还大，'我说，'他批评过我的幽默感。那才是他第一次上阵。'
 
@@ -884,7 +884,7 @@ This also stopped abruptly. The next annotation at the side was almost undeciphe
 “I don’t know why I have talked so much about this silly old Waterworks Tower, which at the very best was only a tremendous background. It was that, certainly, a sombre and awful landscape, against which our figures were relieved. But I think the real reason was, that there was in my own mind so sharp a transition from the tower of stone to the man of flesh. For what I saw first when I had shaken off, as it were, the shadow of the tower, was a man, and a man I knew.
 
 ===Chinese===
-"请恕我略带一点自吹自擂，可好？人人都喜欢一点自吹自擂——尤其当它像我这回这样，以一种丢脸的忏悔形式出现。这件事还真有一点意思，因为它显出：纯粹的艺术习惯，已怎样咬进了像我这样的人骨里。这是我有生以来最最叫人血脉偾张的一桩遭遇；我也确乎为它血脉偾张。然而，就在我们拐过那个弯的当口，我头一个得到的印象，竟是一桩与这场厮杀毫不相干的事。我像被雷霆当头劈下似的，被坎普登山上那座水塔的高度震慑住了。我不知道伦敦人通常是否意识到，当一个人这样几乎是径直走到它的脚下时，它看上去有多高。有那么一秒钟，我觉得在它的脚下，连人类的战争都成了一桩微不足道的小事。有那么一秒钟，我觉得自己仿佛刚为某场无谓的狂欢醉倒，而那道阴影的冲击把我泼醒了。片刻之后，我才意识到，在它脚下正进行着的，是某种比石头更持久的东西，某种比最高的高处更狂放的东西——人的 agony、人的剧痛。而我知道，与之相比，这座压顶之塔本身也不过是一件微不足道的小事；它不过是一根石头的茎梗，人类大可像折一根棍子似的把它折断。
+"请恕我略带一点自吹自擂，可好？人人都喜欢一点自吹自擂——尤其当它像我这回这样，以一种丢脸的忏悔形式出现。这件事还真有一点意思，因为它显出：纯粹的艺术习惯，已怎样咬进了像我这样的人骨里。这是我有生以来最最叫人血脉偾张的一桩遭遇；我也确乎为它血脉偾张。然而，就在我们拐过那个弯的当口，我头一个得到的印象，竟是一桩与这场厮杀毫不相干的事。我像被雷霆当头劈下似的，被坎普登山上那座水塔的高度震慑住了。我不知道伦敦人通常是否意识到，当一个人这样几乎是径直走到它的脚下时，它看上去有多高。有那么一秒钟，我觉得在它的脚下，连人类的战争都成了一桩微不足道的小事。有那么一秒钟，我觉得自己仿佛刚为某场无谓的狂欢醉倒，而那道阴影的冲击把我泼醒了。片刻之后，我才意识到，在它脚下正进行着的，是某种比石头更持久的东西，某种比最高的高处更狂放的东西——人的剧痛。而我知道，与之相比，这座压顶之塔本身也不过是一件微不足道的小事；它不过是一根石头的茎梗，人类大可像折一根棍子似的把它折断。
 
 "我不知道自己为什么对这座傻乎乎的旧水塔唠叨了这么久——它充其量不过是一块惊人的背景罢了。它确是一块背景，一幅阴沉而骇人的风景，我们的人影就映衬在它之上。可我想，真正的原因是：在我自己心里，从那座石塔到那个血肉之躯的人，转换得太突兀了。因为，当我把那塔的阴影——可以这样讲——从心头抖落之后，我头一眼看见的，是一个人，一个我认识的人。
 
@@ -990,7 +990,7 @@ This also stopped abruptly. The next annotation at the side was almost undeciphe
 ===Chinese===
 "我待不下去了。这里的一切，都把这出戏弄得比它本来的更难堪。比方说，黎明已经在坎普登山四周破开；一片片辉煌的银光，镶着金边，从天上撕扯出来。更糟的是，韦恩和他的人感觉到了黎明；他们的脸虽浴着血、虽惨白，却奇异地满含希望……令人难以忍受地令人心酸。最糟的是，眼下他们正在赢。要不是有巴克和那支新军，他们说不定，勉强地，刚好能赢。
 
-"我再说一遍，我受不了。这就像看老梅特林克（Maeterlinck）那出绝妙的戏（你知道我对十九世纪那些健康、快活的老作家是有偏爱的）——在那戏里，你不得不看着客厅里几个人安安静静地举止谈笑，而心里却明白：门外站着的，正是那开口一句便能以悲剧毁灭一切的人。而眼前这出更糟，因为这些人不是在谈笑，而是在扭动、在流血、在一具具倒下死去——为了一桩早已定局的事，而且定局对她们不利。一大片灰色的人群，仍在那座灰色的大塔四周劳苦、拉扯、摇来摆去；而那座塔仍纹丝不动，正如它将永远纹丝不动。这些人，不等日落就要被碾碎；而新的人又会起来，又被碾碎，新的冤屈又会发生，暴政总会像太阳一样重新升起，不义总会像春天的花朵一样新鲜。而那座石塔，将永远俯瞰着这一切。物质，以它那蛮荒之美，将永远俯瞰着那些疯狂到甘愿赴死的人——更疯狂，因为他们还甘愿活着。"
+"我再说一遍，我受不了。这就像看老梅特林克（Maeterlinck）那出绝妙的戏（你知道我对十九世纪那些健康、快活的老作家是有偏爱的）——在那戏里，你不得不看着客厅里几个人安安静静地举止谈笑，而心里却明白：门外站着的，正是那开口一句便能以悲剧毁灭一切的人。而眼前这出更糟，因为这些人不是在谈笑，而是在扭动、在流血、在一具具倒下死去——为了一桩早已定局的事，而且定局对他们不利。一大片灰色的人群，仍在那座灰色的大塔四周劳苦、拉扯、摇来摆去；而那座塔仍纹丝不动，正如它将永远纹丝不动。这些人，不等日落就要被碾碎；而新的人又会起来，又被碾碎，新的冤屈又会发生，暴政总会像太阳一样重新升起，不义总会像春天的花朵一样新鲜。而那座石塔，将永远俯瞰着这一切。物质，以它那蛮荒之美，将永远俯瞰着那些疯狂到甘愿赴死的人——更疯狂，因为他们还甘愿活着。"
 
 ===Original===
 Thus ended abruptly the first and last contribution of the Special Correspondent of the Court Journal to that valued periodical.
@@ -1178,4 +1178,4 @@ In this way the vast army of South Kensington surrendered and the Empire of Nott
 
 "我们只能投降，"他说，"十分钟后，五万吨水顺着陡坡冲下来，谁也挡不住。我们只能投降。我们这四千人，跟四个也差不多。*Vicisti Galilaee!*（加利利人啊，你胜了！）珀金斯（Perkins），你也替我再弄一杯酒来吧。"
 
-南肯辛顿这支庞大的军队，就这样投降了；诺丁山的帝国，就此肇始。关于这一节，还有一桩事或许值得一提——那就是：亚当·韦恩得胜之后，下令把坎普登山上的那座大塔镀了金，又刻上一段长长的墓志铭，说它是威尔弗里德·兰伯特——此地的英勇保卫者——的纪念碑；塔顶还安了一座雕像，只是雕像上那只大鼻子，对他未免有失公道。"
+南肯辛顿这支庞大的军队，就这样投降了；诺丁山的帝国，就此肇始。关于这一节，还有一桩事或许值得一提——那就是：亚当·韦恩得胜之后，下令把坎普登山上的那座大塔镀了金，又刻上一段长长的墓志铭，说它是威尔弗里德·兰伯特——此地的英勇保卫者——的纪念碑；塔顶还安了一座雕像，只是雕像上那只大鼻子，对他未免有失公道。

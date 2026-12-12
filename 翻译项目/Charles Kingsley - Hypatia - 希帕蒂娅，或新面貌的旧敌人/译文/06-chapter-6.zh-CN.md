@@ -8,9 +8,10 @@ About five o'clock the next morning, Raphael Aben-Ezra was lying in bed, alterna
 "Alas! poor me! Here I am, back again—just at the point from which I started!﻿ … How am I to get free from that heathen Siren? Plagues on her! I shall end by falling in love with her.﻿ … I don't know that I have not got a barb of the blind boy in me already. I felt absurdly glad the other day when that fool told me he dare not accept her modest offer. Ha! ha! A delicious joke it would have been to have seen Orestes bowing down to stocks and stones, and Hypatia installed in the ruins of the Serapeium, as High Priestess of the Abomination of Desolation!﻿ … And now﻿ … Well I call all heaven and earth to witness, that I have fought valiantly. I have faced naughty little Eros like a man, rod in hand. What could a poor human being do more than try to marry her to someone else, in hopes of sickening himself of the whole matter? Well, every moth has its candle, and every man his destiny. But the daring of the little fool! What huge imaginations she has! She might be another Zenobia, now, with Orestes as Odenatus, and Raphael Aben-Ezra to play the part of Longinus, and receive Longinus's salary of axe or poison. She don't care for me; she would sacrifice me, or a thousand of me, the cold-blooded fanatical archangel that she is, to water with our blood the foundation of some new temple of cast rags and broken dolls.﻿ … Oh, Raphael Aben-Ezra, what a fool you are!﻿ … You know you are going off as usual to her lecture, this very morning!"
 
 ===Chinese===
+
 次日清晨约莫五点钟，拉斐尔·阿本-以斯拉（Raphael Aben-Ezra）还躺在床上，一会儿对着一部犹太人斐洛（Philo Judaeus）的手稿打呵欠，一会儿揪着他那只英国大獒犬的耳朵，一会儿望着庭院外喷泉溅起的水光，心里嘀咕那懒小子到底什么时候才来禀报浴水已热，一边半出声地自思自忖。……
 
-「唉！可怜的我呀！我又回来了——恰恰回到我动身的那一点上！……我怎样才能摆脱那个异教的海妖呢？该死的她！我终归要爱上她的。……我不敢说那瞎眼小儿的箭簇还没有射进我心里。前些日子那个蠢货告诉我，他不敢接受她那番谦逊的提议，我竟荒唐地高兴起来。哈！哈！倘若能亲眼看见俄瑞斯忒斯（Orestes）向木石叩首，亲眼看见希帕蒂娅（Hypatia）端坐在塞拉匹斯神庙（Serapeium）的废墟上、作那「可憎之物」的大祭司，那该是何等绝妙的一桩笑谈！……可如今呢……好吧，我请天上地下一切作证：我已经奋勇地抗争过了。我手执戒尺，像条汉子似的直面那顽劣的小爱神厄洛斯（Eros）。一个可怜的凡人除了设法把她嫁给旁人、好教自己厌弃这桩心事之外，还能再做什么呢？也罢，飞蛾各有其烛，人各有其命。可是那小傻瓜的胆量！她胸怀何等宏大的想象！她如今简直可以做个帕尔米拉的芝诺比娅（Zenobia），让俄瑞斯忒斯当她的奥登纳图斯（Odenatus），再由拉斐尔·阿本-以斯拉来扮演朗基努斯（Longinus）那一角——领取朗基努斯那份斧钺或鸩毒的酬劳。她并不在乎我；她肯牺牲我，或牺牲一千个我——那个冷酷狂热的天使长——拿我们的血去浇灌某座由破布烂偶搭成的新庙宇的地基。……噢，拉斐尔·阿本-以斯拉，你是何等的一个傻瓜！……你心里明白，今早你又照例要赴她的讲席去了！」
+「唉！可怜的我呀！我又回来了——恰恰回到我动身的那一点上！……我怎样才能摆脱那个异教的海妖呢？该死的她！我终归要爱上她的。……我不敢说那瞎眼小儿的箭簇还没有射进我心里。前些日子那个蠢货告诉我，他不敢接受她那番谦逊的提议，我竟荒唐地高兴起来。哈！哈！倘若能亲眼看见俄瑞斯忒斯（Orestes）向木石叩首，亲眼看见希帕蒂娅（Hypatia）端坐在塞拉匹斯神庙（Serapeium）的废墟上、作那『可憎之物』的大祭司，那该是何等绝妙的一桩笑谈！……可如今呢……好吧，我请天上地下一切作证：我已经奋勇地抗争过了。我手执戒尺，像条汉子似的直面那顽劣的小爱神厄洛斯（Eros）。一个可怜的凡人除了设法把她嫁给旁人、好教自己厌弃这桩心事之外，还能再做什么呢？也罢，飞蛾各有其烛，人各有其命。可是那小傻瓜的胆量！她胸怀何等宏大的想象！她如今简直可以做个帕尔米拉的芝诺比娅（Zenobia），让俄瑞斯忒斯当她的奥登纳图斯（Odenatus），再由拉斐尔·阿本-以斯拉来扮演朗基努斯（Longinus）那一角——领取朗基努斯那份斧钺或鸩毒的酬劳。她并不在乎我；她肯牺牲我，或牺牲一千个我——那个冷酷狂热的天使长——拿我们的血去浇灌某座由破布烂偶搭成的新庙宇的地基。……噢，拉斐尔·阿本-以斯拉，你是何等的一个傻瓜！……你心里明白，今早你又照例要赴她的讲席去了！」
 
 ===Original===
 At this crisis of his confessions the page entered, and announced, not the bath, but Miriam.
@@ -62,13 +63,14 @@ The old woman, unable to restrain her impatience, literally ran at him, gnashing
 "Do you suppose that I would not have gone if I could? Do you fancy me a sluggard like yourself? At the risk of my life I have got hither in time, if there be time to save you."
 
 ===Chinese===
+
 老妇人按捺不住性子，竟直冲他奔来，咬牙切齿，趁他不防，硬把他从床上拖到地板上；他温顺地站在那里，纳闷接下来还会发生什么。
 
 「多谢您，妈妈，替我省去了人生每日唯一的一场酷刑——靠自己力气爬下床。」
 
 「拉斐尔·阿本-以斯拉！你已经被你的哲学、你的异教、你的懒惰、你对神对人的轻蔑糊住了心窍，竟要眼睁睁看着你的同胞任人宰割、看着你的财物被异教恶狗劫掠么？我告诉你，区利罗（Cyril）已经起誓，愿上帝如此待他、并且更甚——倘若明日此时亚历山大城还剩下一个犹太人。」
 
-「那对犹太人倒是大好事，只要他们有一半像我这样厌倦了这个喧闹的魔窟。可我有什么办法？难道我是王后以斯帖（Esther），能到总督府里去见那位亚哈随鲁（Ahasuerus），求他把金杖伸向我么？」
+「那对犹太人倒是大好事，只要他们有一半像我这样厌倦了这个喧闹的群魔之窟。可我有什么办法？难道我是王后以斯帖（Esther），能到总督府里去见那位亚哈随鲁（Ahasuerus），求他把金杖伸向我么？」
 
 「蠢材！你昨夜若读了那短信，便可以赶去救我们大家，你的名字也会世世代代传颂下去，被当作第二个末底改（Mordecai）。」
 
@@ -184,6 +186,7 @@ Raphael relapsed into silence for a few minutes, and watched the tumult below.
 "Why not? Don't argue. These scoundrels will make me one, whether I like or not; so forth I go. There will be few leave-takings. This brute of a dog is the only friend I have on earth; and I love her, because she has the true old, dogged, spiteful, cunning, obstinate Maccabee spirit in her﻿—of which if we had a spark left in us just now, there would be no little Exodus; eh, Bran, my beauty?"
 
 ===Chinese===
+
 拉斐尔又沉默了几分钟，望着楼下的骚乱。
 
 「那些基督教的教士约束部下，约束得真好！天命是不可违抗的。他们毕竟是这时代的强者，这场小小的出埃及也势必要走完它的全程。米利暗，约拿单（Jonathan）的女儿——」
@@ -198,7 +201,7 @@ Raphael relapsed into silence for a few minutes, and watched the tumult below.
 
 「叫花子？」
 
-「有何不可？别争了。这帮恶棍无论我情愿与否，都要把我变成叫花子；所以我这就走。告别的场面不会多。这只畜生般的狗是我在世上唯一的朋友；我爱她，因为她身上有那种真正的、古旧的、倔强、阴毒、狡黠、顽固的马加比（Maccabee）精神——我们此刻若还剩一星半点那种精神，这场小小的出埃及也就不会有了；对不对，布兰（Bran），我的美人？」
+「有何不可？别争了。这帮恶棍无论我情愿与否，都要把我变成叫花子；所以我这就走。告别的场面不会多。这只畜生般的狗是我在世上唯一的朋友；我爱她，因为她身上有那种真正的、古旧的、倔强、阴毒、狡黠、顽固的马加比（Maccabee）精神——我们此刻若还剩一星半点那种精神，这场小小的出埃及也就不会有了；对不对，布朗（Bran），我的美人？」
 
 ===Original===
 "You can escape with me to the prefect's, and save the mass of your wealth."
@@ -220,6 +223,7 @@ Miriam greedily tore out of the closet diamonds and pearls, rubies and emeralds,
 "The same, the same. He will give me your letter, and I swear to you, I will cross the mountains of Kaf, to deliver you!﻿—I will pay you all back. By Abraham, Isaac, and Jacob I swear! May my tongue cleave to the roof of my mouth, if I do not account to you for the last penny!"
 
 ===Chinese===
+
 「你可以随我逃到总督府去，保住你的大半家财。」
 
 「那恰恰是我不愿做的。我恨那总督，一如我恨一匹死骆驼，或恨那啄食它的秃鹫。而且说句实话，我越来越迷恋那边那位异教女子了——」
@@ -232,7 +236,7 @@ Miriam greedily tore out of the closet diamonds and pearls, rubies and emeralds,
 
 「好哇，藏起来吧，正如大地母亲把万物藏进她那无所不容的怀抱。等我们再见面时，你多半已经把它们翻倍了。再会，妈妈！」
 
-「可别说是永别，拉斐尔！别说是永别！以四大天使长之名，你答应我，你若身陷困境或危难，一定要写信给我，送到欧代蒙（Eudaimon）家里。」
+「可别说是永别，拉斐尔！别说是永别！以四位天使之名，你答应我，你若身陷困境或危难，一定要写信给我，送到欧代蒙（Eudaimon）家里。」
 
 「就是那个在希帕蒂娅讲学堂门口转悠的小个子看门人哲学家？」
 
@@ -260,6 +264,7 @@ Miriam clapped her hands together wildly. "Lost! lost! lost! Not I will have it,
 Miriam looked at him, her large black eyes widening and kindling. For an instant she felt for her poniard﻿—and then burst into an agony of tears, hid her face in her withered hands, and rushed from the room, as a crash and shout below announced the bursting of the door.
 
 ===Chinese===
+
 「我亲爱的夫人，别轻易许下冒失的诺言。我若穷得无聊，大可以向某个拉比借几个金币，挑担子做小贩去。我其实并不信您会还我钱，所以您就是不还，我也不会失望。我又何失望之有呢？」
 
 「因为——因为——噢，上帝！不——别问了！你会全部拿回去的。以利亚（Elias）的灵啊！那块黑玛瑙在哪儿？怎么不在这些里头？——那半截断了的黑玛瑙护符！」
@@ -268,7 +273,7 @@ Miriam looked at him, her large black eyes widening and kindling. For an instant
 
 「我怎么知道？我怎么不知道？」她叫道，一把攥住他的胳膊。「它在哪儿？一切都系于它一身！蠢材！」她又道，一阵骤起的疑心刺痛了她，便一臂之长地把他推开——「你莫非把它给了那异教女子？」
 
-「那么，凭我列祖的灵魂起誓，您这无所不知的神秘老巫婆，我恰恰就是把给了她。」
+「那么，凭我列祖的灵魂起誓，您这无所不知的神秘老巫婆，我恰恰就是把它给了她。」
 
 米利暗狂乱地拍着手。「丢了！丢了！丢了！我非要不可，便是从她心里撕也要撕出来！我要向她复仇——那用言语谄媚人的外女，愚蒙人转入她家，却不知亡魂在那里，她的客旅已在阴间的深处！愿上帝如此待我，并且更甚——若她与她的巫术十二个月后还在世上！」
 
@@ -292,7 +297,8 @@ Philammon, who was the person addressed, tried to push by him contemptuously.
 "Allow me, sir. I lead the way. This dagger is poisoned﻿—a scratch and you are dead. This dog is of the true British breed; if she seizes you, red-hot iron will not loose her, till she hears the bone crack. If anyone will change clothes with me, all I have is at your service. If not, the first that stirs is a dead man."
 
 ===Chinese===
-「她带着我的珠宝走了。而我的客人们也到了，那位年轻修士领着头。——一个升起来，另一个便落下去。真是一对体面的狄俄斯库里（Dioscuri）！来吧，布兰！……小子们！奴才们！你们在哪儿？你们各人顺手的都拿上，从后门逃命去吧。」
+
+「她带着我的珠宝走了。而我的客人们也到了，那位年轻修士领着头。——一个升起来，另一个便落下去。真是一对体面的狄俄斯库里（Dioscuri）！来吧，布朗！……小子们！奴才们！你们在哪儿？你们各人顺手的都拿上，从后门逃命去吧。」
 
 奴仆们早已照办了。他含笑下楼，穿过一片死寂，在前厅迎面撞见了那群修士、小贩、码头工人、鱼婆和乞丐，他们正蜂拥着挤上那条狭窄的过道，左一间右一间地撞开门闯进去；领头的，哎呀！正是方才把金项链踩进泥里的那个年轻修士……其实不是别人，正是菲拉蒙（Philammon）。
 
@@ -312,11 +318,12 @@ There was no mistaking the quiet, high-bred determination of the speaker. Had he
 Philammon, who had had from the first no mind to plunder, stood watching Raphael with dumb wonder; and a shudder of regret, he knew not why, passed through him, as he saw the mob tearing down pictures, and dashing statues to the ground. Heathen they were, doubtless; but still, the Nymphs and Venuses looked too lovely to be so brutally destroyed﻿ … There was something almost humanly pitiful in their poor broken arms and legs, as they lay about upon the pavement.﻿ … He laughed at himself for the notion; but he could not laugh it away.
 
 ===Chinese===
+
 说话人那从容、教养良好的决心是错不了的。他若暴跳如雷、大呼小叫，菲拉蒙大可在他自己的地盘上与他较量：可他那种从容自若的轻蔑，却叫这年轻修士窘迫万分，也窘住了他身后那一整群无赖。
 
 「我跟你换，你这犹太狗！」人群里一个脏兮兮的家伙吼道。
 
-「我做你永远的债主了。我们到这间偏房里去。诸位朋友，请上楼。当心啊，先生！——那件瓷器，囫囵着值三千金币；打碎了，三个铜板都不值。该怎样待它，我交由诸位的好见识去定夺。这就来吧，我的朋友！」于是，在劫掠者们咆哮的漩涡正中——他们抓得起的一切都抢走，抓不起的一切都砸碎——他从容地脱下身上华美的衣裳，换上那家伙递过来的一件破棉布短衣、一顶瘪了的草帽。
+「我是你永远的负债者。我们到这间偏房里去。诸位朋友，请上楼。当心啊，先生！——那件瓷器，囫囵着值三千金币；打碎了，三个铜板都不值。该怎样待它，我交由诸位的好见识去定夺。这就来吧，我的朋友！」于是，在劫掠者们咆哮的漩涡正中——他们抓得起的一切都抢走，抓不起的一切都砸碎——他从容地脱下身上华美的衣裳，换上那家伙递过来的一件破棉布短衣、一顶瘪了的草帽。
 
 菲拉蒙打一开始便无意劫掠，此刻默然站着，哑然称奇地看着拉斐尔；他看见暴民撕扯画像、把雕像摔到地上，一阵不知其故的懊憾颤栗掠过全身。这些诚然是异教的；可是那些山林水泽的仙女、那些维纳斯（Venuses）看起来太美了，不该这样被粗暴地毁掉……她们那可怜的断臂残肢，散落在路面上，带着一种近乎人性的可怜。……他为自己的念头发笑；却笑不去这念头。
 
@@ -339,11 +346,13 @@ Raphael seemed to think that he ought not to laugh it away; for he pointed to th
 And he disappeared among the crowd, who made way respectfully enough for his dagger and his brindled companion.
 
 ===Chinese===
+
 拉斐尔似乎也觉得这念头不该笑去；因为他指着那些碎片，朝年轻修士古怪地看了一眼——
 
 「我们的奶娘常对我们说，
 
-「『你既不会造它，便不该毁它。』」
+「『你既不会造它，
+便不该毁它。』」
 
 「我没有奶娘，」菲拉蒙说。
 

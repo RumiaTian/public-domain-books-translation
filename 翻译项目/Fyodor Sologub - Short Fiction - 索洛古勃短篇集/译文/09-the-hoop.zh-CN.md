@@ -5,9 +5,6 @@
 
 ===Chinese===
 
-铁环
-
-### I / 一
 ===Original===
 
 A woman was taking her morning stroll in a lonely suburban street; a boy of four was with her. She was young and smart and she was smiling brightly; she was casting affectionate glances at her son, whose red cheeks beamed with happiness. The boy was bowling a hoop; a large, new, bright yellow hoop. He ran after his hoop awkwardly, laughed uproariously with joy, thrust forward his plump little legs, bare at the knee, and flourished his stick. He needn’t have raised his stick so high above his head﻿—but what of that?
@@ -38,7 +35,7 @@ All day long, amid the din of the factory wheels, the boy with the hoop appeared
 
 ===Chinese===
 
-一个衣衫槛褛的老人，一双手粗粗拉拉，站在街口上。他紧贴着墙，让女人和男孩过去。老人用迟钝的眼睛看男孩，傻傻地笑。他那几乎光秃的脑袋里，迟缓粘滞的念头挣扎着。
+一个衣衫褴褛的老人，一双手粗粗拉拉，站在街口上。他紧贴着墙，让女人和男孩过去。老人用迟钝的眼睛看男孩，傻傻地笑。他那几乎光秃的脑袋里，迟缓粘滞的念头挣扎着。
 「一位小少爷！」他自言自语。「小小的一点儿个儿。简直叫欢喜涨破了。瞧他迈那步子！」
 他有点明白不过来。不知怎么，他觉得怪。
 这是一个孩子——一个该揪着头发拽的东西！玩耍就是淘气。孩子嘛，谁不知道，都是捣蛋鬼。
@@ -98,7 +95,7 @@ His goat-like, dust-grey beard, that harmonized with his sallow face, trembled, 
 
 ===Chinese===
 
-一个晴暖的早晨，城里的疹病树上，鸟儿叫得比平日欢了些。老人起个早，带上桶箍，出城走了一小段路。
+一个晴暖的早晨，城里的痨病树上，鸟儿叫得比平日欢了些。老人起个早，带上桶箍，出城走了一小段路。
 他在林子里的老树和多刺的灌木间走着，一路咳嗽。那些树，披着干黑迸裂的树皮，在他眼里显出一种难解的、严厉的沉默。气味陌生，虫子惊人，蕨长得高得出奇。这儿没有尘土也没有轰响，轻柔精美的晨雾卧在树后。一双老脚在干叶子上滑，绊过一根根虬结的老根。
 老人折下一根干枝，把桶箍挑在上头。
 他走到一片空地上，满是天光和安宁。新割的草的绿叶上，无数露珠闪着蛋白石的光。

@@ -12,12 +12,9 @@ There was very little preliminary. Roderick inquired after his health, and after
 
 克里斯托弗很快就安顿回了他往日的生活。
 英格兰时局动荡。翌年二月，议会复会。举国人心鼎沸，已有呼声直指国王。哈考特告诉克里斯托弗，查理正设法干脆连议会也不要了。克里斯托弗只觉有趣。
-罗克斯海斯新近同白金汉公爵大人闹翻——那是他素来的对头——公爵大人便起而对他开战，编了些朗朗上口的打油诗，在各家咖啡馆里传抄流通，一有机会便讥诮这位宠臣。罗克斯海斯抱怨说，人家已把他当成眼中钉。后来，公爵大人玩火玩过了头。在休会这桩事上，他嚷嚷得最凶，附和沙夫茨伯里，随众鼓噪，说休会期拖得这般长，议会实际已不复存在。他把满腹刻薄的才智尽数泼在这桩事上，自己也越闹越亢奋。他那一派表决落败，他与沙夫茨伯里、沃顿（Wharton）一并被送进了伦敦塔（the Tower）。流言起初窃窃私语，渐渐嚷得沸反盈天：说他身为这场风潮的祸首之一之所以下狱，全出于罗克斯海斯爵爷的运筹。克里斯托弗听着，觑着爵爷，信了流言。爵爷微笑不语。
+罗克斯海斯新近同白金汉公爵大人闹翻——那是他素来的对头——公爵大人便起而对他开战，编了些朗朗上口的打油诗，在各家咖啡馆里传抄流通，一有机会便讥诮这位宠臣。罗克斯海斯抱怨说，这人简直越来越讨厌了。后来，公爵大人玩火玩过了头。在休会这桩事上，他嚷嚷得最凶，附和沙夫茨伯里，随众鼓噪，说休会期拖得这般长，议会实际已不复存在。他把满腹刻薄的才智尽数泼在这桩事上，自己也越闹越亢奋。他那一派表决落败，他与沙夫茨伯里、沃顿（Wharton）一并被送进了伦敦塔（the Tower）。流言起初窃窃私语，渐渐嚷得沸反盈天：说他身为这场风潮的祸首之一之所以下狱，全出于罗克斯海斯爵爷的运筹。克里斯托弗听着，觑着爵爷，信了流言。爵爷微笑不语。
 三月里，克里斯托弗收到罗德里克一封难得的来信。到他手里的竟是一个鼓鼓囊囊的大包裹，他不由一怔。罗德里克素来不动辄修书长谈。他把椅子挪得舒服些，把信笺在面前摊开。
-开场白寥寥无几。罗德里克问过了安，随即再不耽搁，一古脑儿倾吐起胸中块垒。
-
----
-
+开场白寥寥无几。罗德里克问过了安，随即再不耽搁，一股脑儿倾吐起胸中块垒。
 ===Original===
 
 > “… Ye knowe, my dear Chris, how I Do long to See You out of Roxhythe His Service. Once more I Implore You to quit him. With him Ye Breathe the Air of Intrigue, of all thatt is Vile. It is in no Peevish Spirit thatt I Warn You, but in my Zeal for Yr. Welfare, which I have ever to Heart. Ye are Young: it may be thatt Ye are Ignorant of the Machinations of This Man for his Infamous Master. We in Holland have learnt by Bitter Experience never to Trust to Charles His Word. Ye in England must Surely knowe By Now the Truth concerning thatt most Disgraceful Affair in 1670. We knew, very soone after, thatt Charles had sold himself to France in a Shameful Treaty made Secretly with Louis. We sawe how he contrived to Trick his Parliament into wishing for War on Us. We knowe, for the Prince has Zealous Agents, what Partt my Lord Roxhythe played in thatt Treaty. He did haggle with Louis on Charles his Behalf, and did arrange a Secret Meeting for Both Parties. Were Ye not so Blinded by Yr. Love for him, Ye would have seen the Truth from the first. A Doubt Assails me thatt Ye did knowe, and did Connive at the Deed. I tell my self thatt ye are too good a Patriot, but the Doubt remains.
@@ -33,9 +30,6 @@ There was very little preliminary. Roderick inquired after his health, and after
 > “去岁吾等便已察觉，彼急欲得钱，以充挥霍于后宫粉黛与声色之娱，盖彼遣罗克斯海斯爵爷再赴殿下处通款曲，以美言相诱，为其主上索贡。殿下分毫不与，盖殿下深悉查理王如何背信弃义。吾等彼时便料英军将再度加兵于吾等，果不吾欺。吾等亦察觉，查理再度卖身于路易。英格兰瞒着她的政府，已然与吾等为敌。殿下密探深疑查理与路易之间密札往还不绝。彼等确知，去岁巴里永先生屡屡与国王闭门密谈。
 > “于是吾言归正题。彼等在英格兰为殿下效力之同一班密探，已悉去岁有一人潜赴英军大营。此人非他，正是汝，克里斯托弗。
 > “吾惟祈上苍，保佑汝此行清白；实言之，吾等亦无凭据断其不清白。吾等所知者，不过汝往大营之时，罗克斯海斯爵爷正负伤卧床。或汝此行与前人无异，并无他意；然念汝身在罗克斯海斯门下，吾等深恐不然。自彼时起未及一月，英军即密移，与法军会合。
-
----
-
 ===Original===
 
 > “Oh, my deare Brother, I do Implore You to have no Dealings with King Charles! If Ye tell me Yr. Journey to Holland was Innocent I do Believe you, but a Grate Fear hath me in its Grip thatt Ye have been won to Roxhythe his Machinations by Yr. Infatuation for him. Christopher, pray consider what it is thatt Ye do! Think of Our Father his Grief were he Alive and knew thatt Ye were Working against the Country her Good, behind her Back, for a King who hath Neither Honour nor Decency; who does not Scruple to Betray his Country her Honour for a few Pounds!
@@ -49,9 +43,6 @@ There was very little preliminary. Roderick inquired after his health, and after
 > “罗克斯海斯爵爷其人不可信，汝历来拒不肯信；其人之背信弃义，汝闭目不视，所见者惟其魅力而已。然汝须知，彼行事不计代价，胸中更无丝毫道德之念。为遂其私利，或为其主图谋，正道邪径，彼皆无所不用。彼对查理王之爱自诩如何如何，汝亦深知；至于国家，在彼眼中一钱不值。彼置爱一人于爱一国之上。
 > “克里斯托弗，吾深恐汝亦重一人而轻国家，轻正道。吾于当世之恶阅之已多，愿汝听吾一言，切勿如此。须知汝乃吾父之子！无论为罗克斯海斯抑或为国王，密室之谋，一概莫预！行事务以坦诚，切勿与汝之国家为敌，吾至诚告汝：当此多难之秋，国家重于一切。国家之需忠贞之士，从未如今日之切；彼等不肖英格兰人之行伍，国王居其一，罗克斯海斯居其二，汝万勿跻身其间！吾求汝，勿轻掷吾之告诫，勿如对旁人一般嗤之以鼻。吾于罗克斯海斯并无私怨；吾所以告诫汝者，因吾深知其为何等人；因吾不忍见吾弟受其牢笼。此事有百害而无一利；吾拜恳汝，以吾言为鉴！
 > “殿下虽屡遭变故，其勇气未尝稍挫。彼遏制法王，用兵日益精熟，体魄日益强健。吾亦愿汝终能幡然来归，与此世间独一无二之诚正君子同其行伍。……”
-
----
-
 ===Original===
 
 Christopher read the letter through deliberately. When he came to the end he laid it down with fingers that trembled slightly. Every word rang true. At first his mind refused to grasp all that was set down before him; then, when the first numbness had passed he argued hotly with himself. Roderick had evidently believed the rumours of 1670. How often had he, Christopher, laughed at these rumours? But Roderick seemed to have proofs.﻿ ﻿… Bah! Were the Dutch spies wiser than all others? They too had listened to rumour, and, because Roxhythe had travelled frequently to the Louvre, had jumped to conclusions. It was not possible that the gracious King who had allowed him to kiss his hand, whom he believed in so implicitly, had descended to trafficking secretly with France! And Roxhythe, the lazy courtier, in very sooth an intriguer? Impossible! Yet.﻿ ﻿… How many times had he been warned? How many people had questioned him concerning my lord’s movements?
@@ -65,9 +56,6 @@ He referred again to the letter.
 他又拿起了那封信。
 
 > “……盖彼遣罗克斯海斯爵爷再赴殿下处通款曲。……”
-
----
-
 ===Original===
 
 Last year.﻿ ﻿… That must have been when Roxhythe went, ostensibly, to Paris. Christopher had not known that he had gone to Holland. He had been left in the dark.﻿ ﻿… Well! Why not? Was my lord bound to confide in his secretary?﻿ ﻿… But how many more times had he been left in the dark? If my lord could play the emissary to Holland, why not to France? Why had he never thought of that before? Supposing the ’70 rumours were true? Had my lord indeed haggled with Louis for the King’s private ends? Had he been instrumental in selling England?
@@ -85,9 +73,6 @@ He read it through carefully. *Peste!* Roderick was morbidly suspicious!
 > “……于是吾言归正题。……”
 
 他把那段细细又读了一遍。*Peste*——见鬼！罗德里克疑心得病态了！
-
----
-
 ===Original===
 
 > “… Hardly a month from thatt Date the English Army had Moved, Secretly, to Join the French.﻿ ﻿…”
@@ -105,9 +90,6 @@ De Staal.﻿ ﻿… And de Staal had loved Roxhythe.﻿ ﻿… The grave wor
 “……你不肯信我的话。你以为他这个人无私心，人品又顶好。哼，我提醒你，事情不是这样的。你把这个总记在心里，就不会受到伤害。……”
 斯塔尔。……而斯塔尔原是疼爱罗克斯海斯的。……那些郑重的话犹在耳畔萦绕——那一幕幕他历历如在眼前。那是九年前的旧事了。那条街何等安静！斯塔尔何等平和；他对罗克斯海斯的爱又何等可哀！……
 “我——喜欢你，克里斯。我——不愿你受到伤害。”
-
----
-
 ===Original===
 
 Lady Frances.﻿ ﻿… She had warned him repeatedly. What was it she had said?
@@ -123,9 +105,6 @@ Realisation was dawning on Christopher; doubts pulled him this way and that. He 
 他当真被自己对罗克斯海斯的爱蒙住了眼？爵爷当真是他们人人认定的那个无情谋士？连阿什利也警诫过他。
 “……只怕他不似他装给我们看的那般疏懒。……我不信任他。我从来就没有信任过他。……”
 克里斯托弗渐渐省悟过来；疑心把他扯来扯去。他不肯信——他不信……可是——哦，上帝，倘若果真如此呢！……
-
----
-
 ===Original===
 
 Roxhythe came into the room in his usual leisurely fashion. Christopher ever afterwards remembered his appearance on that day. He was dressed in pearl grey velvet, with soft pink facings and sword-knot. The rosettes on his shoes were of pink satin; rubies sparkled in his cravat and on his fingers. He was carrying a ruby-studded comfit-box, given him by the King.
@@ -141,9 +120,6 @@ Roxhythe sat down on the table-edge. He read the letter through in silence. Then
 克里斯托弗把罗德里克的信递给他。
 “请您——读读这个，先生——驳一驳——里头写的那些话！我——它搅得我心神不宁。”
 罗克斯海斯在桌沿坐下。他把信默默读完，随即递还克里斯托弗。
-
----
-
 ===Original===
 
 “May I ask why such nonsense should disquiet you?”
@@ -159,9 +135,6 @@ Roxhythe shrugged.
 “是没影的事么，先生？里头一个字的真话也没有？”他如释重负，声音发颤。“可是，先生——”
 罗克斯海斯耸耸肩。
 “里头确乎织进了几分真话，这个我承认。其余的——呸！”
-
----
-
 ===Original===
 
 “Sir, this secret treaty with France that he writes of﻿—it is a lie?”
@@ -175,13 +148,10 @@ Roxhythe shrugged.
 
 “先生，他信里写的那桩同法国的密约——那是撒谎？”
 “我亲爱的克里斯，这顶好去问陛下。”
-“啊，别躲着我！罗德里克说你也是同谋！哈考特就怕这个；阿什利也一样。”
+“啊，别躲着我！罗德里克说您也是同谋！哈考特就怕这个；阿什利也一样。”
 “你的记性可不算长，克里斯。这个问题咱们当时不是议过？”
 “是啊，先生。当时您对我说，那是撒谎。”
 “难道我如今反倒会对你说那是真的？”
-
----
-
 ===Original===
 
 “Tell me again, sir! You are not intriguing?”
@@ -197,9 +167,6 @@ Roxhythe shrugged.
 “我就知道！我就知道！可是——”
 “可是什么？”
 “罗德里克说，去年您去给奥兰治亲王当过密使。罗德里克决不会对我撒谎！”
-
----
-
 ===Original===
 
 Roxhythe seemed to consider.
@@ -217,9 +184,6 @@ Roxhythe seemed to consider.
 “令兄的想象力，我着实佩服，克里斯。”
 “但愿我能认定仅仅是想象力！可他写得那样恳切。”
 “是啊。我也注意到他似乎很挂心，”爵爷点头。
-
----
-
 ===Original===
 
 “He is concerned. And, sir, if you can intrigue with the Stadtholder for the King, I suppose you can intrigue for him with Louis. You told me naught of your journey to Holland; I cannot help wondering how many times you have plotted without my knowledge.”
@@ -235,9 +199,6 @@ Christopher ignored him. He was controlling himself with difficulty.
 克里斯托弗没有理会。他在竭力自持。
 “如今我倒疑心，那封信我送去的当真是蒙茅斯么。当时我就觉得——古怪——怎么交到了切里伍德手里。我——哦，爵爷，爵爷！告诉我，我的疑心全无根据！你断不会拿我当工具使！你做不出这种事！你不至于的！”
 “我亲爱的克里斯，激动什么？我做不出。我也不肯！*Voilà*——就是这样！”
-
----
-
 ===Original===
 
 “I wish﻿—oh, how I wish that I could believe you!” cried Christopher.
@@ -255,9 +216,6 @@ Christopher ignored him. He was controlling himself with difficulty.
 “兴许正是傻子。”
 “您的意思是？”他话音里压着一股急切。
 “呃，我是说，我不曾害过你，往后也不会。”
-
----
-
 ===Original===
 
 “It was in truth a letter to Monmouth?”
@@ -275,9 +233,6 @@ Roxhythe stiffened. His eyes expressed blank amazement.
 “但愿我能信得过！可您瞧罗德里克写的话！大军如今又同荷兰对垒。桩桩件件全回到我心头！米尔沃德那些我听不懂的怪话；大营里出没的那么多法国人。哦，爵爷，别回避我！要不——”他住了口。“莫非连您也是在暗中被人使唤？您当真一无所知？”
 罗克斯海斯身子一僵。他眼中是一片茫然的惊愕。
 “我？*Cordieu*——上帝在上，克里斯托弗，你拿我当爪牙么？”
-
----
-
 ===Original===
 
 Christopher took an uneasy pace across the room.
@@ -295,9 +250,6 @@ Christopher sank into the nearest chair.
 “看来我非解释不可了。坐下。”
 克里斯托弗跌坐在就近的椅子里。
 “首先，”爵爷正色道，“我要你记起你对陛下立过的誓。”
-
----
-
 ===Original===
 
 “Never to divulge by word or sign﻿—oh, ay! I see it all now!”
@@ -313,9 +265,6 @@ Christopher sank into the nearest chair.
 “而这，”克里斯托弗道，“便是荣誉！”
 “这是一场游戏，克里斯托弗，名唤政治。你休想指望看懂这游戏的门道；非得自幼浸在里头不可。看不懂的东西，你还轮不到去给它定罪。”
 “我宁可不懂，”克里斯托弗答。“这太黑了，太不名誉了！”他怪笑一声。“政治！对谁都不守信用！一门心思算计同伙！”
-
----
-
 ===Original===
 
 “It is the law of life, my child.”
@@ -331,9 +280,6 @@ Christopher sank into the nearest chair.
 “国家待我们这班流亡之人，可没好到叫我们非感念不可，”爵爷答道。
 “在每一个英格兰人心里，国家都该摆在头一位！”
 “你从国家那里得的净是好处，自然这么说。”
-
----
-
 ===Original===
 
 “Nothing would make me alter my opinions!”
@@ -351,9 +297,6 @@ Christopher sank into the nearest chair.
 “你当国王是超凡入圣。他与旁人无异，只不过脑子比你那些爱国的笨蛋捆作一堆还要多。你口中的爱国，说穿了是爱那套跌跌撞撞、懵懂无知、根本配不上‘政策’二字的章程。你那班诚实的政治家会把国家败落得比查理国王更惨。你以为我不曾经历过你这一切心绪？我年轻时候同你想的一模一样。可我比你明白。我看清了该追随的是查理国王，不是什么‘国家’。我也曾不得不拣选自己要走哪条路。我拣了侍奉国王。我这辈子见得多了，克里斯托弗，却从没见国王坑害过国家。我学会了把信义托在他身上。这一课你也须学着些。你若想在今日的政坛上有所作为，就得追随国王，不然便去追随你当他们是‘国家’的那一路人。”
 “我倒宁愿追随他们！至少他们还诚实！”
 “顶得了什么用？在这个邪恶的世界上，诚实有什么用处？路易诚实么？你知道他不诚实。同他较量，不用他的兵器，又用什么？”
-
----
-
 ===Original===
 
 “You do not fight him! You play into his hands!”
@@ -369,9 +312,6 @@ Christopher clasped and unclasped his hands.
 “只落他自己的手心！”
 罗克斯海斯不言语了。
 克里斯托弗两手攥紧又松开。
-
----
-
 ===Original===
 
 “I can understand that having chosen to follow the King you should speak in this vein. I can understand that you would do aught for him. But to trick me! to make me instrumental in selling England to France!﻿—ay, my lord, you may say what you will, but that is what has been done!﻿—I﻿—it﻿—oh, my lord, I trusted you so!”
@@ -389,9 +329,6 @@ A little hardness crept into my lord’s voice.
 “我早该如此！我一开头就该听罗德里克的话！可我把你想得那么好！那么光明磊落！原来你从头至尾都在哄骗我，对我撒谎，就像 70 年我问你在巴黎干的是什么营生时那样！爵爷，你若当初直说，倒还仁慈些！”
 爵爷的嗓音里渗进一丝冷硬。
 “也许吧。可你于我有用。你那份浑然无知，恰恰替我挡了猜疑。”
-
----
-
 ===Original===
 
 “I﻿—thought you cared﻿—for me﻿—a little! I loved you﻿—so greatly! I would have done﻿—anything in the world for you! And you﻿—tricked me.”
@@ -409,9 +346,6 @@ Roxhythe shrugged and opened his comfit-box.
 罗克斯海斯耸耸肩，打开蜜饯盒。
 “你把芝麻说成了西瓜，”他说。“再者，你议论的这些事，原本远在你头顶之上。”
 “在您看来或许是小事，先生。国家也罢，爱国也罢，您一概不放在心上。可我，我自幼受的教养，眼里就只认这个！您是知道的！您清楚，倘若早知真相，我必定抵死不肯沾手这桩差事。”
-
----
-
 ===Original===
 
 The brown eyes narrowed. Still colder became that passionless voice.
@@ -429,9 +363,6 @@ Roxhythe ate another comfit.
 “你的洞察力实在令人叹服，”罗克斯海斯道。
 “还有国王——蒙他拣中我办这桩差事，我好生得意；得吻他的手，我好生得意；我把信义交托给他，交托得那样彻底。结果他竟伙着你一道哄骗我！”
 罗克斯海斯又拈了一粒蜜饯。
-
----
-
 ===Original===
 
 Slowly Christopher picked up his brother’s letter. His mouth was very set, his eyes bewildered, terribly hurt.
@@ -447,9 +378,6 @@ Slowly Christopher picked up his brother’s letter. His mouth was very set, his
 “等你细细思量过了，自会另作别想，”罗克斯海斯答着，啪地合上蜜饯盒。“又没伤着什么；不过震了震你对国家那份近乎狂热的痴爱罢了。”
 “我不会另作别想。我——我得想想自己该怎么办。我的——脑子像麻了。我——没法相信，你，我这样爱过敬过的人，竟做出了这种事。”
 “‘这种事’——说得好不凄婉动人，”爵爷品评道。
-
----
-
 ===Original===
 
 Christopher walked to the door. His hand trembled as he pulled back the curtain.

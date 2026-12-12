@@ -1,4 +1,4 @@
-## XIII
+## XIII / 第十三章
 
 ===Original===
 The boat moved on﻿—but whither? Not Marcial himself knew where he was steering her to. The darkness was so complete that we lost sight of the other boats and the lights on board the *Prince* were as invisible through the fog, as though a gust of wind had extinguished them. The waves ran so high and the squalls were so violent that our frail barque made very little way, but thanks to skilful steering she only once shipped water. We all sat silent, most of us fixing a melancholy gaze on the spot where we supposed our deserted comrades were at this moment engaged in an agonizing death-struggle. In the course of this passage I could not fail to make, as was my habit, certain reflections which I may venture to call philosophical. Some may laugh at a philosopher of fourteen; but I will not heed their laughter; I will try to write down the thoughts that occupied me at this juncture. Children too can think great thoughts and at such a moment, in face of such a spectacle, what brain but an idiot’s could remain unmoved.
@@ -8,11 +8,12 @@ There were both English and Spaniards in our boat﻿—though most Spaniards﻿�
 But the idea of nationality suddenly occurred to me to cut short these speculations, and my geographical theory of islands. “To be sure,” said I to myself, “the islands must need want to rob each other of some portion of the land, and that is what spoils everything. And indeed there must be a great many bad men there who make wars for their own advantage, because they are ambitious and wish for power, or are avaricious and wish for wealth. It is these bad men who deceive the rest﻿—all the miserable creatures who do the fighting for them; and to make the fraud complete, they set them against other nations, sow discord and foment envy﻿—and here you see the consequences. I am certain”﻿—added I to myself, “that this can never go on; I will bet two to one that before long the inhabitants of the different islands will be convinced that they are committing a great folly in making such tremendous wars, and that a day will come when they will embrace each other and all agree to be like one family.” So I thought then; and now, after sixty years of life, I have not seen that day dawn.
 
 ===Chinese===
+
 小船继续前行——可是驶向何方？连马西亚尔自己也说不清，他究竟把船往哪里掌。夜黑得严严实实，其余的小船早望不见了；*王子号*上的灯火隔着浓雾，就像被一阵狂风吹熄了似的，全无踪影。浪头那么高，风头那么猛，我们这条脆弱的小艇几乎挪不动步；多亏掌舵的手艺高明，她只有一回灌进了海水。我们都默然坐着，大半的人把忧郁的目光，钉在我们揣想的那片海面上——我们撇下的伙伴，此刻正在那里作垂死的挣扎。在这段航程中，我照老习惯，免不了生出些感想——我斗胆称之为哲学的感想。有人要笑话一位十四岁的哲学家了；可我不理会这笑声；我要把这当口盘踞我心头的念头写下来。孩子也照样能想大事；而在这样的时刻、面对这样的景象，除非是白痴的脑袋，谁的脑子能无动于衷？
 
 我们船上英国人和西班牙人都有——不过多半是西班牙人——眼看着他们亲如手足：同在危难之中，你帮我扶、彼此打气，全然忘了就在前一天，他们还在恶战中互相残杀，那模样与其说像人，不如说像野兽，真叫人称奇。我瞧着那些英国人，他们划桨同我们自家水手一样尽心出力；我看见他们脸上同样流露出恐惧或希望的神色，而尤其难得的，是同样有一种仁爱与同袍之情的表情——那是人性中神圣的东西，是全船人共同的心念。我把这一切看在眼里，暗自说道：“老天爷！为什么要有战争？这些人同处险境时能做朋友，为什么在人生的一切境遇里就做不成？眼前这一幕，难道还不足以证明天下人都是兄弟吗？”
 
-可是「国籍」这个念头忽然浮上心来，打断了这番玄想，也打断了我那套关于岛屿的地理学理论。“可不是，”我对自己说，“各个岛子必定总想抢别家的一块地皮，坏事就坏在这里面。再说，那些岛上一定有许多坏人，为自家的好处制造战争——他们或者野心勃勃，想要权势；或者贪得无厌，想要财富。正是这些坏人欺骗了其余的人——欺骗了那些替他们打仗的可怜虫；为把骗局做圆，他们又挑动这些人去敌视别的国家，播弄不和，煽起嫉妒——喏，后果你这就瞧见了。我敢肯定，”我又对自己说，“这绝长不了；我敢拿二赔一打赌，用不了多久，各岛的居民便会醒悟：这样大动干戈地打仗，是天大的蠢事；总有一天，他们会彼此拥抱，全都愿意亲如一家。”我当时是这么想的；而如今，活了六十年，我还没见那一天露出一丝曙光。
+可是“国籍”这个念头忽然浮上心来，打断了这番玄想，也打断了我那套关于岛屿的地理学理论。“可不是，”我对自己说，“各个岛子必定总想抢别家的一块地皮，坏事就坏在这里面。再说，那些岛上一定有许多坏人，为自家的好处制造战争——他们或者野心勃勃，想要权势；或者贪得无厌，想要财富。正是这些坏人欺骗了其余的人——欺骗了那些替他们打仗的可怜虫；为把骗局做圆，他们又挑动这些人去敌视别的国家，播弄不和，煽起嫉妒——喏，后果你这就瞧见了。我敢肯定，”我又对自己说，“这绝长不了；我敢拿二赔一打赌，用不了多久，各岛的居民便会醒悟：这样大动干戈地打仗，是天大的蠢事；总有一天，他们会彼此拥抱，全都愿意亲如一家。”我当时是这么想的；而如今，活了六十年，我还没见那一天露出一丝曙光。
 
 ===Original===
 The launch labored on through the heavy sea. I believe that if only my master would have consented Marcial would have been quite ready to pitch the English overboard and steer the boat to Cádiz or the nearest coast, even at the imminent risk of foundering on the way. I fancy he had suggested something of the kind to Don Alonso, speaking in a low voice, and that my master wished to give him a lesson in honor, for I heard him say:
@@ -36,11 +37,12 @@ The worst of it was that no vessel came in sight. The *Prince* had moved off, an
 The *Santa Ana*, 112 guns, had suffered severely, though not to such an extent as the *Santísima Trinidad*; for, though she had lost all her masts and her rudder, the hull was fairly sound. The *Santa Ana* survived the battle of Trafalgar eleven years, and would have lived much longer if she had not gone to the bottom for want of repairs in the bay of Havana, in 1816. She had behaved splendidly in the fight. She was commanded, as I have said, by Vice-admiral Álava leader of the van which, as the order of battle was altered, became the rear. As the reader knows, the line of English ships led by Collingwood attacked the Spanish rear while Nelson took the centre. The *Santa Ana*, only supported by the *Fougueux*, a Frenchman, had to fight the *Royal Sovereign* and four other English ships; and in spite of their unequal strength one side suffered as much as the other, for Collingwood’s ship was the first to retire and the *Euryalus* took her place. By all accounts the fighting was terrific, and the two great ships, whose masts were almost entangled, fired into each other for six hours until Álava and Gardoqui, both being wounded (Álava subsequently died), five officers and ninety-seven sailors being killed, besides more than 150 wounded, the *Santa Ana* was forced to surrender. The English took possession of her, but it was impossible to work her on account of her shattered condition, and the dreadful storm that rose during the night of the 21st; so when we went on board she was in a very critical, though not a desperate situation, floating at the mercy of the wind and waves and unable to make any course. From that moment I was greatly comforted by seeing that every face on board betrayed a dread of approaching death. They were all very sad and quiet, enduring with a solemn mien the disgrace of defeat and the sense of being prisoners. One circumstance I could not help observing, and that was that the English officers in charge of the ship were not by a great deal so polite or so kind as those sent on board the *Trinidad*; on the contrary, among those on the *Santa Ana* were some who were both stern and repellent, doing all they could to mortify us, exaggerating their own dignity and authority, and interfering in everything with the rudest impertinence. This greatly annoyed the captured crew, particularly the sailors; and I fancied I overheard many alarming murmurs of rebellion which would have been highly disquieting to the English if they had come to their ears.
 
 ===Chinese===
+
 “是*圣阿古斯丁号*。”马西亚尔说。
 
 “*圣阿古斯丁号*沉了，”堂阿隆索说，“依我看，这是*圣安娜号*——它也被俘了。”果然，等靠得近了，我们都认出了*圣安娜号*，它正是在阿拉瓦指挥下投入战斗的那条船。负责该舰的英国军官们立刻张罗着接我们上船，不多时，我们便都安然无恙地站上了甲板。
 
-*圣安娜号*是一百一十二门炮的战舰，受创惨重，只是还不及*圣特立尼达号*那步田地；她虽失去了全部桅杆和舵，船壳却还算完好。特拉法尔加海战之后，*圣安娜号*又存续了十一年；若不是1816年因无人修理而沉没在哈瓦那湾，她本还可以再撑许多年。那一仗，她打得漂亮极了。如前所述，舰上的指挥是海军中将阿拉瓦——他原本统领前卫，只因战列次序一变，前卫成了后卫。读者已经知道，科林伍德率领的英国战列攻打的是西班牙后卫，纳尔逊则直取中军。*圣安娜号*只得到法国船*富盖号*（Fougueux）一舰支援，却要迎战*皇家主权号*和另外四艘英舰；尽管强弱悬殊，双方吃的亏却不相上下——科林伍德的座舰头一个退出战团，换*尤里亚勒斯号*（Euryalus）顶上。据各方所述，那场恶斗凶猛绝伦：两艘巨舰的桅杆几乎绞缠在一处，你轰我、我轰你对轰了六个钟头，直到阿拉瓦和加尔多基（Gardoqui）双双负伤（阿拉瓦后来伤重身亡），五名军官、九十七名水兵阵亡，伤者更在一百五十人以上，*圣安娜号*才被迫投降。英国人接管了她，只因她伤势太重，操驾不动，加之二十一日夜里又刮起那场可怕的风暴；所以等我们上船时，她处境虽危急，却尚未到绝境，只听凭风浪摆布，什么航向也走不成。从那一刻起，看到船上每一张脸都掩不住对逼近的死亡的恐惧，我心里竟大得安慰。众人都凄凄默默，以庄严的神情，忍受着战败的耻辱与身为俘虏的况味。有一桩情形我不能不留意到：管舰的这些英国军官，远不如派到*特立尼达号*上去的那批人客气、和善；恰恰相反，*圣安娜号*上这些人里，有几位既严厉又面目可憎，千方百计折辱我们，把自家的威严权柄摆弄得十足，事事插手，粗横无礼之至。这大大激怒了被俘的船员，尤其是水手们；我恍惚偷听得许多不祥的窃窃私语，声声怀着反意——这些话若传进英国人耳朵里，准叫他们惶惶不安。
+*圣安娜号*是一百一十二门炮的战舰，受创惨重，只是还不及*圣特立尼达号*那步田地；她虽失去了全部桅杆和舵，船壳却还算完好。特拉法尔加海战之后，*圣安娜号*又存续了十一年；若不是1816年因无人修理而沉没在哈瓦那湾，她本还可以再撑许多年。那一仗，她打得漂亮极了。如前所述，舰上的指挥是海军中将阿拉瓦——他原本统领前卫，只因战列次序一变，前卫成了后卫。读者已经知道，科林伍德率领的英国战列攻打的是西班牙后卫，纳尔逊则直取中军。*圣安娜号*只得到法国船*富盖号*（Fougueux）一舰支援，却要迎战*皇家主权号*和另外四艘英舰；尽管强弱悬殊，双方吃的亏却不相上下——科林伍德的座舰头一个退出战团，换*尤里亚勒斯号*（Euryalus）顶上。据各方所述，那场恶斗凶猛绝伦：两艘巨舰的桅杆几乎绞缠在一处，你轰我、我轰你对轰了六个钟头，直到阿拉瓦和加尔多基（Gardoqui）双双负伤（阿拉瓦后来伤重身亡），五名军官、九十七名水兵阵亡，伤者更在一百五十人以上，*圣安娜号*才被迫投降。英国人接管了她，只因她伤势太重，操驾不动，加之二十一日夜里又刮起那场可怕的风暴；所以等我们上船时，她处境虽危急，却尚未到绝境，只听凭风浪摆布，什么航向也走不成。从那一刻起，看到船上每一张脸都掩不住对逼近的死亡的恐惧，我心里竟大得安慰。众人都凄凄默默，以庄严的神情，忍受着战败的耻辱与身为俘虏的况味。有一桩情形我不能不留意到：管舰的这些英国军官，远不如派到*圣特立尼达号*上去的那批人客气、和善；恰恰相反，*圣安娜号*上这些人里，有几位既严厉又面目可憎，千方百计折辱我们，把自家的威严权柄摆弄得十足，事事插手，粗横无礼之至。这大大激怒了被俘的船员，尤其是水手们；我恍惚偷听得许多不祥的窃窃私语，声声怀着反意——这些话若传进英国人耳朵里，准叫他们惶惶不安。
 
 ===Original===
 Beyond this there is nothing to tell of our progress that night﻿—if progress it can be called when we were driven at the will of the wind and waves, sailless and rudderless. Nor do I wish to weary the reader with a repetition of the scenes we had witnessed on board the *Trinidad*, so I will go on to other and newer incidents which will surprise him as much as they did me.
@@ -52,7 +54,8 @@ My master embraced him affectionately and he sat down by us. He had been wounded
 After this brief mental struggle I could look at Malespina, glad that he was alive and sorry that he was hurt; and I remember, not without pride, that I did all I could to show him my feelings. Poor little mistress! How terrible must her anguish have been all this time. My heart overflowed with pitiful kindness at the thought﻿—I could have run all the way to Vejer to say: “Señorita Doña Rosa, your Don Rafael is safe and sound.”
 
 ===Chinese===
-除此以外，那一夜的「行程」再没有什么可讲——无帆无舵、任凭风浪驱遣，这若也算得行程的话。我也不愿拿我们在*特立尼达号*上已见识过的场面，再来絮絮叨叨搅扰读者，所以这就接着讲些别样新鲜的事：它们当初怎样令我惊异，也便会怎样令读者惊异。
+
+除此以外，那一夜的“行程”再没有什么可讲——无帆无舵、任凭风浪驱遣，这若也算得行程的话。我也不愿拿我们在*圣特立尼达号*上已见识过的场面，再来絮絮叨叨搅扰读者，所以这就接着讲些别样新鲜的事：它们当初怎样令我惊异，也便会怎样令读者惊异。
 
 我早没了在甲板和艉楼上闲逛的兴头，一上*圣安娜号*，便随主人躲进舱房，指望弄点吃食、歇息歇息——两样我都急缺。谁知舱里尽是伤员，时刻离不得人照应；这份差事我干得心甘情愿，却害得我那困乏已极的身子捞不着觉睡。我正给堂阿隆索的胳膊上绷带，一只手落在我肩上。我回头一看，是位高个子的年轻军官，裹一件蓝色大氅，一时没认出来；盯着瞧了几秒钟，我惊呼出声——竟是堂拉斐尔·马莱斯皮纳，我那位小女主人的心上人。
 
@@ -68,7 +71,8 @@ The luckless Malespina had been brought on board the *Santa Ana* from the *Nepom
 “But tell us what happened on board the *Nepomuceno*,” said my master, deeply interested. “I can hardly believe that Churruca can be dead; and, though everyone tells me that he is, I cannot help fancying that that wonderful man must still be alive somewhere on earth.”
 
 ===Chinese===
-倒霉的马莱斯皮纳，是从*圣胡安·内波穆塞诺号*上转到*圣安娜号*来的——那条船也被俘了，船上伤员多得照应不过来，据我们后来得知，只得把伤员分送各船，不然他们必会因无人照管而丧命。做父亲的同女儿的这位未婚夫寒暄过头几句，又说了说岸上挂念的人，话题便转到这一仗的种种细节上。我主人讲了*特立尼达号*上的全部遭遇，接着又添上一句：“可谁也没有确切告诉我，格拉维纳后来怎么样了。他是被俘了，还是脱身回了加的斯？”
+
+倒霉的马莱斯皮纳，是从*圣胡安·内波穆塞诺号*上转到*圣安娜号*来的——那条船也被俘了，船上伤员多得照应不过来，据我们后来得知，只得把伤员分送各船，不然他们必会因无人照管而丧命。做父亲的同女儿的这位未婚夫寒暄过头几句，又说了说岸上挂念的人，话题便转到这一仗的种种细节上。我主人讲了*圣特立尼达号*上的全部遭遇，接着又添上一句：“可谁也没有确切告诉我，格拉维纳后来怎么样了。他是被俘了，还是脱身回了加的斯？”
 
 “海军上将，”马莱斯皮纳说，“顶住了*迪法恩斯号*（Defiance）和*复仇号*（Revenge）一场惊天动地的炮火。法国船*尼普顿号*带着*圣伊尔德丰索号*和*圣胡斯托号*（San Justo）赶来救援；可敌人那边又添了*无畏号*（Dreadnought）、*雷鸣号*（Thunderer）和*波吕斐摩斯号*（Polyphemus），抵抗便全无指望了。眼见*阿斯图里亚斯亲王号*索具尽数砍断、桅杆落水、船身被炮弹打得百孔千疮，而格拉维纳本人和他的副手埃斯卡尼奥又都负了伤，众人只得罢手——再打也是枉然，败局已定。格拉维纳在一截桅桩上升起撤退信号，扬帆驶回加的斯，*圣胡斯托号*、*圣莱安德罗号*（San Leandro）、*蒙塔涅斯号*（Montañes）和另外三条船跟在后头；只可惜*圣伊尔德丰索号*已落入敌手，救它不得，众人引为憾事。”
 
@@ -106,9 +110,10 @@ But Malespina told him that it had been his misfortune to see Churruca killed an
 “They were in fact forced to get assistance and bring up no less than six against one. The two ships that had at first sailed past now returned, and the *Dreadnought* came alongside of us, with not more than half a pistol-shot between her and our stern. You may imagine the fire of these six giants pouring balls and small shot into a vessel of 74 guns. But our ship seemed positively to grow bigger in proportion to the desperate bravery of her defenders. They themselves seemed to grow in strength as their courage mounted, and seeing the dismay we created in an enemy six times as strong, we could have believed ourselves something more than men.”
 
 ===Chinese===
+
 “*圣胡安·内波穆塞诺号*排在战列末尾。*皇家主权号*和*圣安娜号*率先开火，随后各舰依次投入战斗。科林伍德麾下有五艘英舰攻打我们这条船；不过其中两艘径直开了过去，丘鲁卡要对付的只有三艘。
 
-“我们顶着这样的众寡之势，英勇支撑到下午两点，自己受创惨重，给敌人造成的杀伤却加倍。我们这位上将，仿佛把他英豪的气概灌注进了全体水兵和士兵身上：船操得灵，齐放射得又快又准，煞是骇人。新兵们只消两个钟头的‘学徒期’，便把勇敢这一课学到了家；我们的抵抗，叫英国人不只是胆寒，简直是惊异。
+“我们顶着这样的众寡之势，英勇支撑到下午两点，自己受创惨重，给敌人造成的杀伤却加倍。我们这位上将，仿佛把他英豪的气概灌注进了全体水兵和士兵身上：船操得灵，齐射放得又快又准，煞是骇人。新兵们只消两个钟头的‘学徒期’，便把勇敢这一课学到了家；我们的抵抗，叫英国人不只是胆寒，简直是惊异。
 
 “他们果然不得不搬取援手，竟至驱六敌一。起先开过去的那两艘，这时折了回来，*无畏号*更贴到我们旁边，同我们舰尾相距不过半个手枪射程。六艘巨人战舰，朝一条七十四门炮的船倾泻实心弹与霰弹，那阵炮火您可想而知。可我们的船，竟像是随着守卫者们拼死的英勇水涨船高，越变越大。他们自己的膂力，也仿佛随着勇气的升腾而增长；眼见六倍于己的敌人被我们搅得心惊胆战，我们简直要相信，自己已是超乎凡人的存在了。”
 
@@ -154,8 +159,9 @@ But Malespina told him that it had been his misfortune to see Churruca killed an
 Thus ended Malespina’s narrative which was attentively listened to as being that of an eyewitness. From what I heard I understood that a tragedy just as fearful as that I myself had seen had been enacted on board every ship of the fleet. “Good God!” said I to myself, “what infinite misery! and all brought about by the obstinacy of a single man!” And child as I was, I remember thinking: “One man, however mad he may be, can never commit such extravagant follies as whole nations sometimes plunge into at the bidding of a hundred wise ones.”
 
 ===Chinese===
+
 “英国人怀着真挚的哀情，凝视不幸的丘鲁卡的遗体——他的勇武与才略之名，他们早有耳闻；其中一位说了大意如此的话：‘这样一位才华盖世的人，本不该拿来冒战争的凶险；理当让他活着，为科学与航海的事业效力。’随后，他们准备将他交付海葬：英国的海军陆战队员与水手，同西班牙人并肩排成荣誉的仪仗；他们自始至终的举动，都像一派心地高尚、气度宽宏的绅士。
 
-“我们的伤员人数极多，被分送到其他英国船和被俘的船上。我命定被分到这一条——它受的创比多数船都重；不过如今他们丢了*特立尼达号*——我们舰队里最精美、最惹人艳羡的一条船——便把弄进直布罗陀的指望，寄托在这条船上，比哪条都多。”
+“我们的伤员人数极多，被分送到其他英国船和被俘的船上。我命定被分到这一条——它受的创比多数船都重；不过如今他们丢了*圣特立尼达号*——我们舰队里最精美、最惹人艳羡的一条船——便把弄进直布罗陀的指望，寄托在这条船上，比哪条都多。”
 
 马莱斯皮纳的讲述到此完结；因为出自亲历者之口，众人都听得聚精会神。从这番话里我明白了：舰队每一条船上，都上演过一场同我亲眼所见同样可怕的悲剧。“老天爷！”我对自己说，“何等无边的苦难！而这一切，竟是一个人的刚愎自用惹出来的！”我记得，尽管还是个孩子，我当时便想：“一个人无论疯成什么地步，也闯不出整族整国的人有时听凭一百个聪明人撺掇、一头扎进去的那等倾国之祸。”

@@ -31,6 +31,8 @@ The unpopularity of the Bolsheviks, which is primarily due to the collapse of in
 
 包括运输在内的国家经济整个工业层面的失败，是苏维埃政府其他一切失败的根源。首先，它是共产党人在城市和乡村都不得人心的主要原因：在城市是因为人们在挨饿；在农村是因为粮食被拿走却换不来任何东西唯有纸币。如果工业繁荣，农民就可以得到衣物和农业机械，为此他们本会乐意交出足够满足城市需求的粮食。城市人口本可以生活在尚能忍受的舒适之中；疾病本可以得到控制，整体生命活力的衰落亦可避免。从事科学或艺术才能的人也就没有必要像在许多情况下那样，被迫放弃自己擅长的志业去从事非熟练的体力劳动。共产主义共和国本可以成为一个宜居之所——至少对于那些以前极度贫困的人来说是如此。
 
+布尔什维克的不得人心主要源于工业的崩溃，而工业崩溃迫使政府采取的种种措施又反过来加剧了这种不得人心。
+
 ===Original===
 
 In view of the fact that it was impossible to give adequate food to the ordinary population of Petrograd and Moscow, the Government decided that at any rate the men employed on important public work should be sufficiently nourished to preserve their efficiency. It is a gross libel to say that the Communists, or even the leading People’s Commissaries, live luxurious lives according to our standards; but it is a fact that they are not exposed, like their subjects, to acute hunger and the weakening of energy that accompanies it. No tone can blame them for this, since the work of government must be carried on; but it is one of the ways in which class distinctions have reappeared where it was intended that they should be banished. I talked to an obviously hungry working man in Moscow, who pointed to the Kremlin and remarked: “In there they have enough to eat.” He was expressing a widespread feeling which is fatal to the idealistic appeal that Communism attempts to make.

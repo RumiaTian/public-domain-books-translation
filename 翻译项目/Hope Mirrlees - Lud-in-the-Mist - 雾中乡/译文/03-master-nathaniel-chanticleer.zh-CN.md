@@ -6,8 +6,6 @@ The Free State of Dorimare was a very small country, but, seeing that it was bou
 ===Chinese===
 多里梅尔自由邦是个很小的国家，但它南临大海，北面与东面环山，中部是一片由两条河灌溉的富饶平原，因此国境之内景物与植被颇为多样。确实，在西边，与中部平原的田园素朴恰成对照，乡野的面貌即便算不上热带，至少也明显带着异域色彩。这或许不足为奇；因为争议山丘（多里梅尔西面的边界）之外，便是仙境之地。只是两国之间已有许多个世纪不相往来。
 
----
-
 ===Original===
 The social and commercial centre of Dorimare was its capital, Lud-in-the-Mist, which was situated at the confluence of two rivers about ten miles from the sea and fifty from the Elfin Hills.
 
@@ -25,8 +23,6 @@ Also, it was plentifully planted with trees.
 
 ===Chinese===
 此外，城里还种满了树木。
-
----
 
 ===Original===
 One of the handsomest houses of Lud-in-the-Mist had belonged for generations to the family of Chanticleer. It was of red brick, and the front, which looked on to a quiet lane leading into the High Street, was covered with stucco, on which flowers and fruit and shells were delicately modelled, while over the door was emblazoned a fine, stylized cock﻿—the badge of the family. Behind, it had a spacious garden, which stretched down to the river Dapple. Though it had no lack of flowers, they did not immediately meet the eye, but were imprisoned in a walled kitchen-garden, where they were planted in neat ribbons, edging the plots of vegetables. Here, too, in spring was to be found the pleasantest of all garden conjunctions﻿—thick yew hedges and fruit trees in blossom. Outside this kitchen-garden there was no need of flowers, for they had many substitutes. Let a thing be but a sort of punctual surprise, like the first cache of violets in March, let it be delicate, painted and gratuitous, hinting that the Creator is solely preoccupied with *aesthetic* considerations, and combines disparate objects simply because they *look* so well together, and that thing will admirably fill the role of a flower.
@@ -46,8 +42,6 @@ There was also a pleached alley of hornbeams. To the imaginative, it is always s
 ===Chinese===
 园里还有一条鹅耳枥编成的高棚绿廊。在富于想象的人看来，走进一条绿廊总归是场冒险。你起先大着胆子走进去，可很快就后悔没留在外面——你呼吸到的不是空气，而是寂静，树木那几乎可以触摸的寂静。远处那个小圆洞，是唯一的出口吗？哎呀，那样的小洞你可永远挤不过去！你只好往回走……太迟了！你进来的那道宽敞的门户，也已经缩成了一个小圆洞。
 
----
-
 ===Original===
 Master Nathaniel Chanticleer, the actual head of the family, was a typical Dorimarite in appearance; rotund, rubicund, red-haired, with hazel eyes in which the jokes, before he uttered them, twinkled like a trout in a burn. Spiritually, too, he passed for a typical Dorimarite; though, indeed, it is never safe to classify the souls of one’s neighbors; one is apt, in the long run, to be proved a fool. You should regard each meeting with a friend as a sitting he is unwittingly giving you for a portrait﻿—a portrait that, probably, when you or he die, will still be unfinished. And, though this is an absorbing pursuit, nevertheless, the painters are apt to end pessimists. For however handsome and merry may be the face, however rich may be the background, in the first rough sketch of each portrait, yet with every added stroke of the brush, with every tiny readjustment of the “values,” with every modification of the chiaroscuro, the eyes looking out at you grow more disquieting. And, finally, it is your *own* face that you are staring at in terror, as in a mirror by candlelight, when all the house is still.
 
@@ -58,7 +52,7 @@ Master Nathaniel Chanticleer, the actual head of the family, was a typical Dorim
 All who knew Master Nathaniel would have been not only surprised, but incredulous, had they been told he was not a happy man. Yet such was the case. His life was poisoned at its springs by a small, nameless fear; a fear not always active, for during considerable periods it would lie almost dormant﻿—*almost*, but never entirely.
 
 ===Chinese===
-倘若有人告诉认识纳撒尼尔老爷的人，说他并不幸福，他们不但会惊讶，还会不肯相信。然而事实如此。他的生命在一源头处就被一种细小而无名的恐惧下了毒；这恐惧并非时时发作，有相当长的时期它几乎蛰伏不动——是几乎，却从不曾全然。
+倘若有人告诉认识纳撒尼尔老爷的人，说他并不幸福，他们不但会惊讶，还会不肯相信。然而事实如此。他的生命在源头处就被一种细小而无名的恐惧下了毒；这恐惧并非时时发作，有相当长的时期它几乎蛰伏不动——是几乎，却从不曾全然。
 
 ===Original===
 He knew the exact date of its genesis. One evening, many years ago, when he was still but a lad, he and some friends decided as a frolic to dress up as the ghosts of their ancestors and frighten the servants. There was no lack of properties; for the attics of the Chanticleers were filled with the lumber of the past: grotesque wooden masks, old weapons and musical instruments, and old costumes﻿—tragic, hierophantic robes that looked little suited to the uses of daily life. There were whole chests, too, filled with pieces of silk, embroidered or painted with curious scenes. Who has not wondered in what mysterious forests our ancestors discovered the models for the beasts and birds upon their tapestries; and on what planet were enacted the scenes they have portrayed? It is in vain that the dead fingers have stitched beneath them﻿—and we can picture the mocking smile with which these crafty cozeners of posterity accompanied the action﻿—the words *February*, or *Hawking*, or *Harvest*, having us believe that they are but illustrations of the activities proper to the different months. We know better. These are not the normal activities of mortal men. What kind of beings peopled the earth four or five centuries ago, what strange lore they had acquired, and what were their sinister doings, we shall never know. Our ancestors keep their secret well.
@@ -158,7 +152,7 @@ The only outward expression of this secret fear was a sudden, unaccountable iras
 This fear, too, had awakened in him a wistful craving for other men’s shoes that caused him to take a passionate interest in the lives of his neighbors; that is to say if these lives moved in a different sphere from his own. From this he had gained the reputation﻿—not quite deserved﻿—of being a very warmhearted, sympathetic man, and he had won the heart of many a sea-captain, of many a farmer, of many an old working-woman by the unfeigned interest he showed in their conversation. Their long, meandering tales of humble normal lives were like the proverbial glimpse of a snug, lamp-lit parlour to a traveller belated after nightfall.
 
 ===Chinese===
-这恐惧还在他心里唤醒了对别人鞋子的艳羡，使他对邻居们的生活怀有炽烈的兴趣；不过得有一个条件：这些生活的圈子须与他自己的一致不同。由此他博得了一个并不十分名副其实的名声——说他是个热心肠、富于同情心的人；多少位船长、多少位农夫、多少位老女工，都因为他倾听他们谈话时那份真诚的兴趣而对他倾心。他们那些絮絮叨叨、漫无头绪的卑微寻常生活的长谈，对一个天黑后误了宿头的旅人来说，就像谚语里说的，是灯火可亲的小客厅里的一瞥。
+这恐惧还在他心里唤醒了对别人鞋子的艳羡，使他对邻居们的生活怀有炽烈的兴趣；不过得有一个条件：这些生活的圈子须与他自己的截然不同。由此他博得了一个并不十分名副其实的名声——说他是个热心肠、富于同情心的人；多少位船长、多少位农夫、多少位老女工，都因为他倾听他们谈话时那份真诚的兴趣而对他倾心。他们那些絮絮叨叨、漫无头绪的卑微寻常生活的长谈，对一个天黑后误了宿头的旅人来说，就像谚语里说的，是灯火可亲的小客厅里的一瞥。
 
 ===Original===
 He even coveted *dead* men’s shoes, and he would loiter by the hour in the ancient burying-ground of Lud-in-the-Mist, known from time immemorial as the Fields of Grammary. He could justify this habit by pointing out the charming view that one got thence of both Lud and the surrounding country. But though he sincerely loved the view, what really brought him there were such epitaphs as this:

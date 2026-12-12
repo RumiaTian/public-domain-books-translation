@@ -8,7 +8,7 @@
 
 ===Chinese===
 > ［文中提到的资本家、亦即工业寡头罗杰·范德沃特，已经考定是范德沃特世家第九代；这个世家垄断南方各棉纺厂数百年。这位罗杰·范德沃特显达于基督纪元二十六世纪末叶，那正是可怕的工业寡头政治的第五个世纪——这一寡头政治，建立在那早期共和国的废墟之上。
-> 依据内在证据，我们确信下面这篇记事直到二十九世纪才落成文字。在那个时期，书写或印刷此类文字不但违法，而且工人阶级目不识丁，其成员能读会写的百中无一。那是"超人"的黑暗统治，在他们的言谈里，黎民百姓被唤作"群畜"。一切识字都遭白眼，遭扑灭。当时的法典里可以举出那样一条黑色法律：无论何等出身，凡把哪怕字母表教给工人阶级一员的，一律处死。要把教育如此严苛地圈禁在统治阶级之内，那个阶级要继续统治，就非这样不可。
+> 依据内在证据，我们确信下面这篇记事直到二十九世纪才落成文字。在那个时期，书写或印刷此类文字不但违法，而且工人阶级目不识丁，其成员能读会写的百中无一。那是“监工寡头”（overman）的黑暗统治，在他们的言谈里，黎民百姓被唤作“群畜”。一切识字都遭白眼，遭扑灭。当时的法典里可以举出那样一条黑色法律：无论何等出身，凡把哪怕字母表教给工人阶级一员的，一律处死。要把教育如此严苛地圈禁在统治阶级之内，那个阶级要继续统治，就非这样不可。
 > 上述情形的一个结果，是职业说书人的兴盛。这些说书人受寡头豢养，所讲的故事不是传说、神话，便是风月闲篇，于人无害。然而自由的精神从未死绝，鼓动家们借着说书人的幌子，向奴隶阶级传布造反。下面这个故事曾遭寡头查禁，我们有阿什伯里刑事法庭的档案为证：2734 年 1 月 27 日，约翰·图尔尼被查明在劳工酒窟（boozing-ken）讲说此篇，判处五年苦役，发往亚利桑那沙漠的硼砂矿。］
 > ——编者按
 
@@ -18,7 +18,7 @@ Kingsbury, my brothers, is in the old State of Alabama. For three hundred years 
 The first Vanderwater’s name was not Vanderwater; it was Vange﻿—Bill Vange, the son of Yergis Vange, the machinist, and Laura Carnly, the washerwoman. Young Bill Vange was strong. He might have remained with the slaves and led them to freedom; instead, however, he served the masters and was well rewarded. He began his service, when yet a small child, as a spy in his home slave pen. He is known to have informed on his own father for seditious utterance. This is fact. I have read it with my own eyes in the records. He was too good a slave for the slave pen. Alexander Burrell took him out, while yet a child, and he was taught to read and write. He was taught many things, and he was entered in the secret service of the Government. Of course, he no longer wore the slave dress, except for disguise at such times when he sought to penetrate the secrets and plots of the slaves. It was he, when but eighteen years of age, who brought that great hero and comrade, Ralph Jacobus, to trial and execution in the electric chair. Of course, you have all heard the sacred name of Ralph Jacobus, but it is news to you that he was brought to his death by the first Vanderwater, whose name was Vange. I know. I have read it in the books. There are many interesting things like that in the books.
 
 ===Chinese===
-听着，弟兄们，我给你们讲一条胳膊的故事。那是汤姆·迪克逊的胳膊。汤姆·迪克逊是头等织工，在一座工场里给那个地狱恶鬼、那个主子罗杰·范德沃特做活。那座工场叫"地狱底"……这么叫它的，正是在里头做牛做马的奴隶们，我想他们最有资格知道；它坐落在金斯伯里，同范德沃特的夏宫隔着整整一座城。你们不知道金斯伯里在哪儿？弟兄们，你们不知道的事多着呢，这就可悲。正因为你们不知道，你们才是奴隶。等我把这故事讲完，我想在你们中间开个班，教大家学手写和印刷的文字。咱们的主子们识文断字，坐拥许多书，正因为这个，他们才是咱们的主子，住宫殿，不干活。做工的人等全都识字了——一个不落——就会强大起来；到那时他们会拿这力气挣断枷锁，世上就再没有主人，也再没有奴隶。
+听着，弟兄们，我给你们讲一条胳膊的故事。那是汤姆·迪克逊的胳膊。汤姆·迪克逊是头等织工，在一座工场里给那个地狱恶鬼、那个主子罗杰·范德沃特做活。那座工场叫“地狱底”……这么叫它的，正是在里头做牛做马的奴隶们，我想他们最有资格知道；它坐落在金斯伯里，同范德沃特的夏宫隔着整整一座城。你们不知道金斯伯里在哪儿？弟兄们，你们不知道的事多着呢，这就可悲。正因为你们不知道，你们才是奴隶。等我把这故事讲完，我想在你们中间开个班，教大家学手写和印刷的文字。咱们的主子们识文断字，坐拥许多书，正因为这个，他们才是咱们的主子，住宫殿，不干活。做工的人等全都识字了——一个不落——就会强大起来；到那时他们会拿这力气挣断枷锁，世上就再没有主人，也再没有奴隶。
 金斯伯里，弟兄们，在古老的亚拉巴马州。三百年了，范德沃特家占着金斯伯里，占着它的奴隶营和工场，还占着别处许多地方许多州的奴隶营和工场。范德沃特家你们听说过——谁没听说过？——可让我来讲点你们不知道的。头一个范德沃特是个奴隶，同你我一样。听清了么？他是个奴隶，那是三百多年前的事。他爹是奴隶营里的机器匠，给亚历山大·伯勒尔干活；他娘是同一座奴隶营里的洗衣妇。这毫无疑问。我讲的是真话。这是历史。一字一句都印着，印在咱们主子们的历史书里——那些书你们读不了，因为主子们不许你们学认字。书里存着这样的东西，你们就明白他们为什么不许你们认字了。他们心里有数，他们精明得很。你们要是读了这样的东西，对主子们只怕就欠缺恭敬了，那可是桩危险的事……对主子们危险。可我知道，因为我识字，主子们历史书里的话，我是亲眼读过的，如今讲给你们听。
 头一个范德沃特，本来不姓范德沃特；他姓范奇——比尔·范奇，机器匠耶吉斯·范奇和洗衣妇劳拉·坎利的儿子。小比尔·范奇身强力壮。他本可以留在奴隶们中间，领着他们奔自由；可他没有，他投靠了主子们，得了厚赏。他还是个小娃娃，就开始给主子当差，在自家的奴隶营里做坐探。有案可查，他曾告发自己的亲爹出言犯上。这是事实。档案里写着，我亲眼读过。做奴隶，他做得太出色了。亚历山大·伯勒尔把他从奴隶营里挑出来，从小教他读书写字。他学了一身本事，进了政府的特务机构。当然，他从此不穿奴隶的衣裳了，只有化装混进奴隶堆里、刺探秘密阴谋的时候才穿。正是他，在十八岁上，把那位大英雄、好同志拉尔夫·雅各布斯送上法庭，送进了电椅。拉尔夫·雅各布斯这个神圣的名字你们都听说过，可置他于死地的，正是头一个范德沃特，那时他姓范奇——这一层你们就不知道了。我知道。我在书里读到过。书里这样有意思的事多着呢。
 
@@ -28,9 +28,9 @@ Bloody Vange lived to a ripe old age, and always, to the last, was he received i
 But with his children it was different. They had not been born in the slave pen, and by the special ruling of the Chief Oligarch of that time, John Morrison, they were elevated to the master class. And it was then that the name of Vange disappears from the page of history. It becomes Vanderwater, and Jason Vange, the son of Bloody Vange, becomes Jason Vanderwater, the founder of the Vanderwater line. But that was three hundred years ago, and the Vanderwaters of today forget their beginnings and imagine that somehow the clay of their bodies is different stuff from the clay in your body and mine and in the bodies of all slaves. And I ask you, Why should a slave become the master of another slave? And why should the son of a slave become the master of many slaves? I leave these questions for you to answer for yourselves, but do not forget that in the beginning the Vanderwaters were slaves.
 
 ===Chinese===
-拉尔夫·雅各布斯蒙羞而死之后，比尔·范奇的名字就开始了它此后的几番更改。他得名"狡范奇"，名扬四方。他在特务机构里步步高升，赏赐丰厚，可他仍旧算不得统治阶级。男人们倒愿意收他进去；是统治阶级的女人们不肯让"狡范奇"厕身其间。"狡范奇"给主子们办的差事，办得漂亮。他当过奴隶，奴隶的路数他一清二楚。糊弄不了他。那个年月，奴隶们比现在有血性，时时刻刻图谋自由。而"狡范奇"无处不在，钻进他们的一切计谋筹划，把计谋筹划搅成泡影，把领头的送进电椅。到 2255 年，他的名字又替他改了一回。就在那一年，大暴动爆发了。落基山脉以西，一千七百万奴隶奋起，要推翻他们的主人。谁说得准呢，倘若没有"狡范奇"，他们岂不就成了？可"狡范奇"活得好好的。主子们授予他全权，主持大局。八个月的战斗，一百三十五万奴隶被杀。范奇，比尔·范奇，"狡范奇"，杀了他们，也把大暴动扑灭了。他得了重赏，他那双手叫奴隶的血染得那样红，从此人称"血范奇"。弟兄们，你们瞧瞧，识了字，书里有多少有意思的东西。信我的话，书里还有更有意思的呢。只要肯跟我学，一年工夫，你们就能自己读那些书了——嗐，用不了，你们中间有人六个月就能自己读那些书了。
-"血范奇"活到高寿，到末了，主子们的议事厅里始终有他一座。可他始终没做成主子。你们想，他睁开眼看见的头一眼，是奴隶营。可他得的赏赐真厚！他有一打宫殿好住。他这个算不得主子的人，占有几千奴隶。他在海上有一艘大游艇，一座浮动的宫殿；还占着海里一整座岛，岛上一万奴隶在他的咖啡种植园里做苦工。可是到了晚年他孤单了。他离群索居，奴隶兄弟们恨他，他效过力的人家看不起他，不肯认他做兄弟。主子们看不起他，因为他生在奴隶营。他死的时候富可敌国，可死得可怕，受着良心的煎熬，悔着生前的一切，悔着名字上那摊洗不掉的血渍。
-轮到他的儿女就不同了。他们不是生在奴隶营里的；凭着当时大寡头约翰·莫里森的特旨，他们被擢入了统治阶级。也正是在那时，范奇这个姓氏从史册上消失了。它变成了范德沃特，"血范奇"之子杰森·范奇，变成了杰森·范德沃特，范德沃特世家的开山鼻祖。可那是三百年前的事了，如今的范德沃特们忘了自己的来历，只当自家身上的泥，同你我身上的泥、同一切奴隶身上的泥，是两样东西。我倒要问你们：一个奴隶，凭什么去做另一个奴隶的主子？一个奴隶的儿子，凭什么去做千千万万奴隶的主子？这两个问题，留给你们自己去答，只是别忘了，当初起头的时候，范德沃特家也是奴隶。
+拉尔夫·雅各布斯蒙羞而死之后，比尔·范奇的名字就开始了它此后的几番更改。他得名“狡范奇”，名扬四方。他在特务机构里步步高升，赏赐丰厚，可他仍旧算不得统治阶级。男人们倒愿意收他进去；是统治阶级的女人们不肯让“狡范奇”厕身其间。“狡范奇”给主子们办的差事，办得漂亮。他当过奴隶，奴隶的路数他一清二楚。糊弄不了他。那个年月，奴隶们比现在有血性，时时刻刻图谋自由。而“狡范奇”无处不在，钻进他们的一切计谋筹划，把计谋筹划搅成泡影，把领头的送进电椅。到 2255 年，他的名字又替他改了一回。就在那一年，大暴动爆发了。落基山脉以西，一千七百万奴隶奋起，要推翻他们的主人。谁说得准呢，倘若没有“狡范奇”，他们岂不就成了？可“狡范奇”活得好好的。主子们授予他全权，主持大局。八个月的战斗，一百三十五万奴隶被杀。范奇，比尔·范奇，“狡范奇”，杀了他们，也把大暴动扑灭了。他得了重赏，他那双手叫奴隶的血染得那样红，从此人称“血范奇”。弟兄们，你们瞧瞧，识了字，书里有多少有意思的东西。信我的话，书里还有更有意思的呢。只要肯跟我学，一年工夫，你们就能自己读那些书了——嗐，用不了，你们中间有人六个月就能自己读那些书了。
+“血范奇”活到高寿，到末了，主子们的议事厅里始终有他一座。可他始终没做成主子。你们想，他睁开眼看见的头一眼，是奴隶营。可他得的赏赐真厚！他有一打宫殿好住。他这个算不得主子的人，占有几千奴隶。他在海上有一艘大游艇，一座浮动的宫殿；还占着海里一整座岛，岛上一万奴隶在他的咖啡种植园里做苦工。可是到了晚年他孤单了。他离群索居，奴隶兄弟们恨他，他效过力的人家看不起他，不肯认他做兄弟。主子们看不起他，因为他生在奴隶营。他死的时候富可敌国，可死得可怕，受着良心的煎熬，悔着生前的一切，悔着名字上那摊洗不掉的血渍。
+轮到他的儿女就不同了。他们不是生在奴隶营里的；凭着当时大寡头约翰·莫里森的特旨，他们被擢入了统治阶级。也正是在那时，范奇这个姓氏从史册上消失了。它变成了范德沃特，“血范奇”之子杰森·范奇，变成了杰森·范德沃特，范德沃特世家的开山鼻祖。可那是三百年前的事了，如今的范德沃特们忘了自己的来历，只当自家身上的泥，同你我身上的泥、同一切奴隶身上的泥，是两样东西。我倒要问你们：一个奴隶，凭什么去做另一个奴隶的主子？一个奴隶的儿子，凭什么去做千千万万奴隶的主子？这两个问题，留给你们自己去答，只是别忘了，当初起头的时候，范德沃特家也是奴隶。
 
 ===Original===
 And now, my brothers, I come back to the beginning of my tale to tell you of Tom Dixon’s arm. Roger Vanderwater’s factory in Kingsbury was rightly named “Hell’s Bottom,” but the men who toiled in it were men, as you shall see. Women toiled there, too, and children, little children. All that toiled there had the regular slave rights under the law, but only under the law, for they were deprived of many of their rights by the two overseers of Hell’s Bottom, Joseph Clancy and Adolph Munster.
@@ -38,8 +38,8 @@ It is a long story, but I shall not tell all of it to you. I shall tell only abo
 Now, Clancy and Munster took this fund for their own use. When accidents happened to the workmen, their fellows, as was the custom, made grants from the fund; but the overseers refused to pay over the grants. What could the slaves do? They had their rights under the law, but they had no access to the law. Those that complained to the overseers were punished. You know yourselves what form such punishment takes﻿—the fines for faulty work that is not faulty; the overcharging of accounts in the Company’s store; the vile treatment of one’s women and children; and the allotment to bad machines whereon, work as one will, he starves.
 
 ===Chinese===
-如今，弟兄们，我回到故事的开头，来讲汤姆·迪克逊那条胳膊。罗杰·范德沃特在金斯伯里的工场，起"地狱底"这个名字，起得名副其实；可在里头做活的，是人，你们往下就知道了。在那里做活的还有女人，还有孩子，小小的孩子。照法律，在那里做活的都享有正规的奴隶权利——也只是照法律罢了，因为他们许多的权利，都叫"地狱底"那两个监工，约瑟夫·克兰西和阿道夫·芒斯特，剥夺得干干净净。
-说来话长，我不全讲了。我只讲那条胳膊。事情是这样的：照法律，奴隶们那点饿不死的工钱，每月要扣下一部分，存进一笔基金。这笔基金，原是为着救济那些不幸遭了工伤、染了疾病的工友。你们自己也知道，这些基金全攥在监工手里。这是法律；"地狱底"的这笔基金，也就攥在那两个万人唾骂的监工手里。
+如今，弟兄们，我回到故事的开头，来讲汤姆·迪克逊那条胳膊。罗杰·范德沃特在金斯伯里的工场，起“地狱底”这个名字，起得名副其实；可在里头做活的，是人，你们往下就知道了。在那里做活的还有女人，还有孩子，小小的孩子。照法律，在那里做活的都享有正规的奴隶权利——也只是照法律罢了，因为他们许多的权利，都叫“地狱底”那两个监工，约瑟夫·克兰西和阿道夫·芒斯特，剥夺得干干净净。
+说来话长，我不全讲了。我只讲那条胳膊。事情是这样的：照法律，奴隶们那点饿不死的工钱，每月要扣下一部分，存进一笔基金。这笔基金，原是为着救济那些不幸遭了工伤、染了疾病的工友。你们自己也知道，这些基金全攥在监工手里。这是法律；“地狱底”的这笔基金，也就攥在那两个万人唾骂的监工手里。
 克兰西和芒斯特呢，把这笔基金挪去自己享用。工友出了工伤，照老规矩，工友们从基金里拨给补助；可监工不肯从基金里发放。奴隶们有什么法子？法律上他们有权利，可他们够不着法律。到监工面前诉苦的，都要受罚。那是什么性质的惩罚，你们自己知道——活计挑不出毛病，偏罚你做工有毛病；公司商店里的账，抬高了价钱坑你；你家女人孩子受尽糟践；还有把你派到坏机器上，任你拼死拼活地做，也只有饿死一条路。
 
 ===Original===
@@ -48,8 +48,8 @@ Four or five weeks afterward, Tom Dixon, a slave, had his arm torn off by a belt
 Now it chanced that Roger Vanderwater was lying ill in his palace at the other end of Kingsbury﻿—not the dire illness that strikes down you and me, brothers; just a bit of biliousness, mayhap, or no more than a bad headache because he had eaten too heartily or drunk too deeply. But it was enough for him, being tender and soft from careful rearing. Such men, packed in cotton wool all their lives, are exceeding tender and soft. Believe me, brothers, Roger Vanderwater felt as badly with his aching head, or *thought* he felt as badly, as Tom Dixon really felt with his arm torn out by the roots.
 
 ===Chinese===
-有一回，"地狱底"的奴隶们向范德沃特告了状。那时节，他一年里要在金斯伯里住上几个月。奴隶里有一个识字的——他娘恰好识字，悄悄教了他，如同她娘当年悄悄教她。于是这个奴隶写了一封联名信，把大家的冤屈都写在里头，全体奴隶画了押。信封上贴足了邮票，寄给了罗杰·范德沃特。罗杰·范德沃特什么也没做，只把联名信转给了那两个监工。克兰西和芒斯特动了怒。他们半夜里放开看守，叫看守们打进奴隶营。看守们手里是镐把。据说第二天，"地狱底"里只有一半奴隶做得动工。他们挨了好一顿打。那个识字的奴隶，打得只剩一口气，熬了三个月。可咽气之前，他又写了一回；写来做何用场，你们往下听。
-四五个星期之后，奴隶汤姆·迪克逊在"地狱底"里叫皮带绞掉了一条胳膊。工友们照老规矩，从基金里拨给他补助；克兰西和芒斯特照老规矩，拒绝从基金里发放。那个识字的、眼看只剩一口气的奴隶，又把众人的冤屈写成了一纸陈情。这份文书，就塞进了那条从汤姆·迪克逊身上绞下来的胳膊的手里。
+有一回，“地狱底”的奴隶们向范德沃特告了状。那时节，他一年里要在金斯伯里住上几个月。奴隶里有一个识字的——他娘恰好识字，悄悄教了他，如同她娘当年悄悄教她。于是这个奴隶写了一封联名信，把大家的冤屈都写在里头，全体奴隶画了押。信封上贴足了邮票，寄给了罗杰·范德沃特。罗杰·范德沃特什么也没做，只把联名信转给了那两个监工。克兰西和芒斯特动了怒。他们半夜里放开看守，叫看守们打进奴隶营。看守们手里是镐把。据说第二天，“地狱底”里只有一半奴隶做得动工。他们挨了好一顿打。那个识字的奴隶，打得只剩一口气，熬了三个月。可咽气之前，他又写了一回；写来做何用场，你们往下听。
+四五个星期之后，奴隶汤姆·迪克逊在“地狱底”里叫皮带绞掉了一条胳膊。工友们照老规矩，从基金里拨给他补助；克兰西和芒斯特照老规矩，拒绝从基金里发放。那个识字的、眼看只剩一口气的奴隶，又把众人的冤屈写成了一纸陈情。这份文书，就塞进了那条从汤姆·迪克逊身上绞下来的胳膊的手里。
 偏巧这时候，罗杰·范德沃特正躺在金斯伯里另一头的府里养病——弟兄们，不是你我害的那种凶险大病；多半是胆汁闹了点乱子，再不就是贪嘴贪杯，害了一场偏头痛。可这对他也就够了，他娇生惯养，细皮嫩肉。这种人一辈子裹在棉花胎里，细嫩得了不得。信我的话，弟兄们，罗杰·范德沃特害着他那头疼——或者只是*以为*自己害得难受——那份难受，同汤姆·迪克逊连根绞掉一条胳膊的难受，不相上下。
 
 ===Original===
@@ -58,8 +58,8 @@ The slave who could write, and who was sick and dying from the pick-handle beati
 In the meantime, Roger Vanderwater lay waiting for the berries in his wonderful bedroom﻿—such wonders and such comforts were there that they would have blinded the eyes of you and me who have never seen such things. The slave who could write said afterward that it was like a glimpse of Paradise! And why not? The labour and the lives of ten thousand slaves had gone to the making of that bedchamber, while they themselves slept in vile lairs like wild beasts. The slave who could write brought in the berries on a silver tray or platter﻿—you see, Roger Vanderwater wanted to speak with him in person about the berries.
 
 ===Chinese===
-偏巧罗杰·范德沃特喜好科学种田，在金斯伯里城外三英里的农庄上，他培植出了一种新草莓。他宝贝那新草莓，要不是害着病，早亲自去摘头一茬熟的了。因为害着病，他吩咐老园圃奴隶，头一匣草莓务必亲自送进城来。这些都是府里一个洗碗小厮传出来的闲话，他每夜回奴隶营睡。本该种植园的管事送草莓进来，可他试一匹小马驹，摔断了腿，正躺着起不来。小厮夜里捎来了信，都知道第二天草莓进城。"地狱底"奴隶营里的汉子们是汉子，不是懦夫，连夜开了会。
-那个识字的、叫镐把打得半死不活的奴隶说，汤姆·迪克逊的胳膊由他来抱；他还说，横竖是个死，早死几天晚死几天，算不得什么。于是当夜，看守查完最后一遍岗，五个奴隶溜出了营。其中一个，就是那识字的。他们在路边的草丛里伏到后半晌，等老园圃奴隶赶着车、载着献给主子的时鲜果子进城来。那园圃奴隶年迈风湿，识字的奴隶挨了打，周身僵痛，两个人走起路来，扭动身子的架势竟一模一样。识字的奴隶换上对方的衣裳，把宽檐帽压到眼皮上，爬上马车座，赶车进了城。老园圃奴隶被拴在灌木丛里困了一整天，到晚上才由同伙解开，其余的人回奴隶营收惩罚去了——谁叫他们越了界。
+偏巧罗杰·范德沃特喜好科学种田，在金斯伯里城外三英里的农庄上，他培植出了一种新草莓。他宝贝那新草莓，要不是害着病，早亲自去摘头一茬熟的了。因为害着病，他吩咐老园圃奴隶，头一匣草莓务必亲自送进城来。这些都是府里一个洗碗小厮传出来的闲话，他每夜回奴隶营睡。本该种植园的管事送草莓进来，可他试一匹小马驹，摔断了腿，正躺着起不来。小厮夜里捎来了信，都知道第二天草莓进城。“地狱底”奴隶营里的汉子们是汉子，不是懦夫，连夜开了会。
+那个识字的、叫镐把打得半死不活的奴隶说，汤姆·迪克逊的胳膊由他来抱；他还说，横竖是个死，早死几天晚死几天，算不得什么。于是当夜，看守查完最后一遍岗，五个奴隶溜出了营。其中一个，就是那识字的。他们在路边的草丛里伏到将近晌午，等老园圃奴隶赶着车、载着献给主子的时鲜果子进城来。那园圃奴隶年迈风湿，识字的奴隶挨了打，周身僵痛，两个人走起路来，扭动身子的架势竟一模一样。识字的奴隶换上对方的衣裳，把宽檐帽压到眼皮上，爬上马车座，赶车进了城。老园圃奴隶被拴在灌木丛里困了一整天，到晚上才由同伙解开，其余的人回奴隶营收惩罚去了——谁叫他们越了界。
 这时候，罗杰·范德沃特正躺在那间妙不可言的卧房里等草莓——那房间里的种种妙处、种种安逸，你我这样没见过世面的人，看一眼要晃瞎眼睛。那识字的奴隶后来说，那就像望见了天堂一角！为什么不呢？一万奴隶的劳力、一万条性命，堆成了那一间卧房，他们自己却睡在野兽窝一样的臭窟里。识字的奴隶用银托盘——或者银盘子——把草莓端了进来。你们看，罗杰·范德沃特要亲自就草莓的事问他的话。
 
 ===Original===
@@ -68,9 +68,9 @@ The slave who could write tottered his dying body across the wonderful room and 
 “He shall be flung alive to the hounds!” the body-servant was crying in great wrath. “He shall be flung alive to the hounds!”
 
 ===Chinese===
-识字的奴隶拖着将死的身子，一路摇晃着穿过那间妙房，跪在范德沃特的卧榻边，把托盘举在身前。大片绿叶盖满盘面，立在一旁的贴身仆人一把掀开，好叫范德沃特看。罗杰·范德沃特用胳膊肘撑起身子，看见了。他看见鲜灵灵的奇珍果子摆在那里，像一匣宝石；果子当中，是汤姆·迪克逊那条胳膊，同它从身上绞下来时一个样子——当然洗干净了，弟兄们——衬着血红的果子，白得刺眼。他还看见，那条胳膊僵死的指头紧攥着的，是他"地狱底"众奴隶的陈情书。
-"拿去念罢，"识字的奴隶说。主子刚接过陈情书，那直到方才还惊得发怔的贴身仆人，一拳打在跪着的奴隶嘴上。那奴隶横竖是死的人了，虚弱得很，也不在意。他没有出声，侧身倒下去，静静地躺在那里，嘴上的伤口淌着血。跑去叫府卫的医生领着卫兵回来了，奴隶被拖起来架直。可拖他起来的时候，他的手一把攥住了汤姆·迪克逊那条胳膊——它方才掉在了地板上。
-"要把他活活扔给猎狗！"贴身仆人怒气冲冲地嚎。"要把他活生生扔给猎狗！"
+识字的奴隶拖着将死的身子，一路摇晃着穿过那间妙房，跪在范德沃特的卧榻边，把托盘举在身前。大片绿叶盖满盘面，立在一旁的贴身仆人一把掀开，好叫范德沃特看。罗杰·范德沃特用胳膊肘撑起身子，看见了。他看见鲜灵灵的奇珍果子摆在那里，像一匣宝石；果子当中，是汤姆·迪克逊那条胳膊，同它从身上绞下来时一个样子——当然洗干净了，弟兄们——衬着血红的果子，白得刺眼。他还看见，那条胳膊僵死的指头紧攥着的，是他“地狱底”众奴隶的陈情书。
+“拿去念罢，”识字的奴隶说。主子刚接过陈情书，那直到方才还惊得发怔的贴身仆人，一拳打在跪着的奴隶嘴上。那奴隶横竖是死的人了，虚弱得很，也不在意。他没有出声，侧身倒下去，静静地躺在那里，嘴上的伤口淌着血。跑去叫府卫的医生领着卫兵回来了，奴隶被拖起来架直。可拖他起来的时候，他的手一把攥住了汤姆·迪克逊那条胳膊——它方才掉在了地板上。
+“要把他活活扔给猎狗！”贴身仆人怒气冲冲地嚎。“要把他活生生扔给猎狗！”
 
 ===Original===
 But Roger Vanderwater, forgetting his headache, still leaning on his elbow, commanded silence, and went on reading the petition. And while he read, there was silence, all standing upright, the wrathful body-servant, the physician, the palace guards, and in their midst the slave, bleeding at the mouth and still holding Tom Dixon’s arm. And when Roger Vanderwater had done, he turned upon the slave, saying﻿—
@@ -80,8 +80,8 @@ Roger Vanderwater looked at him closely, and the slave said﻿—
 
 ===Chinese===
 可罗杰·范德沃特忘了他的头痛，仍旧撑着胳膊肘，喝令肃静，接着念陈情书。他念的时候，满屋寂静，人人直挺挺站着：狂怒的贴身仆人、医生、府卫，还有他们当中的那个奴隶，嘴角淌着血，手里仍旧抱着汤姆·迪克逊的胳膊。罗杰·范德沃特念完了，转向那奴隶，说道——
-"这纸里倘若有一句假话，叫你悔恨爹娘生下你来。"
-那奴隶说："我悔了一辈子了。"
+“这纸里倘若有一句假话，叫你悔恨爹娘生下你来。”
+那奴隶说：“我悔了一辈子了。”
 罗杰·范德沃特凑近端详他，那奴隶说——
 
 ===Original===
@@ -90,9 +90,9 @@ Roger Vanderwater looked at him closely, and the slave said﻿—
 “I take it back to the pen to give it burial. Tom Dixon was my friend. We worked beside each other at our looms.”
 
 ===Chinese===
-"你顶毒的手段，都使到我身上了。我如今是死定了。不出一个星期就是死；这会儿杀不杀我，没什么两样。"
-"你抱着那个做什么？"主子指着那条胳膊问；那奴隶答道——
-"我抱它回营去，好生安葬。汤姆·迪克逊是我的朋友。我们织机挨着织机，并排做活。"
+“你顶毒的手段，都使到我身上了。我如今是死定了。不出一个星期就是死；这会儿杀不杀我，没什么两样。”
+“你抱着那个做什么？”主子指着那条胳膊问；那奴隶答道——
+“我抱它回营去，好生安葬。汤姆·迪克逊是我的朋友。我们织机挨着织机，并排做活。”
 
 ===Original===
 There is little more to my tale, brothers. The slave and the arm were sent back in a cart to the pen. Nor were any of the slaves punished for what they had done. Indeed, Roger Vanderwater made investigation and punished the two overseers, Joseph Clancy and Adolph Munster. Their freeholds were taken from them. They were branded, each upon the forehead, their right hands were cut off, and they were turned loose upon the highway to wander and beg until they died. And the fund was managed rightfully thereafter for a time﻿—for a time only, my brothers; for after Roger Vanderwater came his son, Albert, who was a cruel master and half mad.
@@ -101,5 +101,5 @@ Brothers, that slave who carried the arm into the presence of the master was my 
 
 ===Chinese===
 弟兄们，我的故事没剩多少了。那奴隶和那条胳膊，用板车送回了奴隶营。奴隶们也没有为这件事受罚。非但没受罚，罗杰·范德沃特还查办了那两个监工，约瑟夫·克兰西和阿道夫·芒斯特。他们的世袭产业充了公。两人额头烙了印，右手砍掉，撵上大路，任他们流浪讨饭到死。此后有一阵子，那笔基金管得还像话——只一阵子，弟兄们；罗杰·范德沃特之后，是他儿子阿尔伯特，那是个心狠的、半疯的主子。
-弟兄们，那条抱着胳膊站到主子面前的奴隶，是我的父亲。他是条硬汉。他娘悄悄教了他认字，他又悄悄教了我。因为他不久就死于镐把下的伤，罗杰·范德沃特把我从奴隶营里领出来，想把我调教成各式各样的上等材料。我本可以做"地狱底"的监工，可我宁愿做说书人，走州过县，到处挨近我的奴隶弟兄们。我偷偷给你们讲这样的故事，因为知道你们不会出卖我；真要出卖，你们同我一样明白，我的舌头要被拔掉，从此再没故事可讲。而我要传的话，弟兄们，是这世上好日子快来了，到那时天下太平，再没有主人，也再没有奴隶。可先得预备下那好日子——学认字。印出来的字里，藏着力量。我就在这儿教你们认字；我走后，自有人照应，叫你们拿到书——那些历史书，你们要在里面认得你们的主子们，也学着像他们一样强壮起来。
+弟兄们，那个抱着胳膊站到主子面前的奴隶，是我的父亲。他是条硬汉。他娘悄悄教了他认字，他又悄悄教了我。因为他不久就死于镐把下的伤，罗杰·范德沃特把我从奴隶营里领出来，想把我调教成各式各样的上等材料。我本可以做“地狱底”的监工，可我宁愿做说书人，走州过县，到处挨近我的奴隶弟兄们。我偷偷给你们讲这样的故事，因为知道你们不会出卖我；真要出卖，你们同我一样明白，我的舌头要被拔掉，从此再没故事可讲。而我要传的话，弟兄们，是这世上好日子快来了，到那时天下太平，再没有主人，也再没有奴隶。可先得预备下那好日子——学认字。印出来的字里，藏着力量。我就在这儿教你们认字；我走后，自有人照应，叫你们拿到书——那些历史书，你们要在里面认得你们的主子们，也学着像他们一样强壮起来。
 *［编者按——原载《历史残稿与杂录》，该书于 4427 年初版，凡五十卷；历时二百年，今以其翔实珍贵，由国家历史研究委员会校订重印。］*

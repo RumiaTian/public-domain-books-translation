@@ -346,7 +346,7 @@ The place was disorderly, comfortable, shabby. A battered grand piano stood in o
 “Oh,” said Dallas in that deep restful leisurely voice of hers, “there are always between twenty and thirty”﻿—she slapped a quick scarlet line on the board, rubbed it out at once﻿—“thousand people in and out of here every hour, just about. I like it. Friends around me while I’m slaving.”
 
 ===Chinese===
-「哦，」达拉斯用她那深沉、安逸、从容的嗓音说，「这儿每个钟头进进出出的，总有二十到三十——」她啪地往画板上甩上一道猩红，随即抹掉——「——千把人吧。我喜欢这样。我卖着苦力，朋友们围在身边。」
+「哦，」达拉斯用她那深沉、安逸、从容的嗓音说，「这儿每个钟头进进出出的，总有两三——」她啪地往画板上甩上一道猩红，随即抹掉——「——万人吧。我喜欢这样。我卖着苦力，朋友们围在身边。」
 
 ===Original===
 “Gosh!” he thought, “she’s﻿—I don’t know﻿—she’s﻿—”
@@ -562,7 +562,7 @@ Her dinner gown was very smart, but the pink ribbon strap of an undergarment sho
 “Some oysters?” he suggested. “They’re perfectly safe here. Or fruit cocktail? Then breast of guinea hen under glass and an artichoke﻿—”
 
 ===Chinese===
-「来点牡蛎？」他提议。「这儿的保管吃不出事。或者来个水果杯？然后是玻璃罩珍珠鸡胸，配一只朝鲜蓟——」
+「来点牡蛎？」他提议。「这儿的保管吃不出事。或者来个水果杯？然后是玻璃罩珍珠鸡胸，配一只洋蓟——」
 
 ===Original===
 She looked a little worried. “If you﻿—suppose you take that. Me, I’d like a steak and some potatoes au gratin and a salad with Russian﻿—”
@@ -904,5 +904,5 @@ Straight ahead the hut of the Adams Street L station in midair was a Venetian br
 They had sandwiches and coffee at an all-night one-arm lunch room because Dallas said her face was too dirty for a restaurant and she didn’t want to bother to wash it. She was more than ordinarily companionable that night; a little tired; less buoyant and independent than usual. This gave her a little air of helplessness﻿—of fatigue﻿—that aroused all his tenderness. Her smile gave him a warm rush of pure happiness﻿—until he saw her smile in exactly the same way at the pimply young man who lorded it over the shining nickel coffee container, as she told him that his coffee was grand.
 
 ===Chinese===
-他们在一家通宵营业的独臂午餐柜（one-arm lunch，立食柜台）吃了三明治、喝了咖啡，因为达拉斯说，她这张脸脏得进不得馆子，她又犯不着费事去洗。那天夜里她比往常更随和可亲；有点倦；不如平日那么轻快、那么自立。这给她添了一点可怜见的神气——一点乏力的神气——把他满腔的柔情都激起来了。她的微笑给了他一阵纯粹幸福的暖流——直到她朝那个满脸粉刺、对着一擦得锃亮的镍制咖啡罐称王称霸的年轻人，也分毫不差地这样一笑，夸他的咖啡好极了。
+他们在一家通宵营业的独臂午餐柜（one-arm lunch，立食柜台）吃了三明治、喝了咖啡，因为达拉斯说，她这张脸脏得进不得馆子，她又犯不着费事去洗。那天夜里她比往常更随和可亲；有点倦；不如平日那么轻快、那么自立。这给她添了一点可怜见的神气——一点乏力的神气——把他满腔的柔情都激起来了。她的微笑给了他一阵纯粹幸福的暖流——直到她朝那个满脸粉刺、对着一台擦得锃亮的镍制咖啡罐称王称霸的年轻人，也分毫不差地这样一笑，夸他的咖啡好极了。
 

@@ -16,7 +16,7 @@ Up the river and well in sight of the hippopotami, a number of little buff-colou
 Their elders were hidden from the wallowing hippopotami by the crest of the knoll. The human squatting-place was a trampled area among the dead brown fronds of Royal Fern, through which the crosiers of this year’s growth were unrolling to the light and warmth. The fire was a smouldering heap of char, light grey and black, replenished by the old women from time to time with brown leaves. Most of the men were asleep—they slept sitting with their foreheads on their knees. They had killed that morning a good quarry, enough for all, a deer that had been wounded by hunting dogs; so that there had been no quarrelling among them, and some of the women were still gnawing the bones that lay scattered about. Others were making a heap of leaves and sticks to feed Brother Fire when the darkness came again, that he might grow strong and tall therewith, and guard them against the beasts. And two were piling flints that they brought, an armful at a time, from the bend of the river where the children were at play.
 
 ===Chinese===
-在河的上游、离河马们视野不远的地方，有几只浅黄褐色的小兽在水里戏水。它们与河马之间既无恐惧，也无争竞，更无敌意。当那些硕大的身躯哗啦哗啦地撞穿芦苇、把水面的镜子击碎成银光闪闪的水花时，这些小生灵便欢叫着、比划着，雀跃不已。这是暮春时节最确凿的征兆。“波卢！”他们喊，“巴雅。波卢！”他们是男人族的孩子们，他们营地的炊烟从河弯处的小丘上升起。他们是些眼睛野野的小家伙，头发纠结，长着宽鼻子的小精怪似的脸，身上覆着一层细细的绒毛（如今有些孩子也是如此）。他们腰身窄、胳膊长。耳朵没有耳垂，尖端略尖——这种特征至今偶尔仍能见到。赤条条、活灵活现的小野人，像猴子一样好动，一样爱聒噪，只是词汇还少了些。
+在河的上游、离河马们视野不远的地方，有几只浅黄褐色的小兽在水里戏水。它们与河马之间既无恐惧，也无争竞，更无敌意。当那些硕大的身躯哗啦哗啦地撞穿芦苇、把水面的镜子击碎成银光闪闪的水花时，这些小生灵便欢叫着、比划着，雀跃不已。这是暮春时节最确凿的征兆。“波卢！”他们喊，“巴雅。波卢！”他们是人类族群的孩子们，他们营地的炊烟从河弯处的小丘上升起。他们是些眼睛野野的小家伙，头发纠结，长着宽鼻子的小精怪似的脸，身上覆着一层细细的绒毛（如今有些孩子也是如此）。他们腰身窄、胳膊长。耳朵没有耳垂，尖端略尖——这种特征至今偶尔仍能见到。赤条条、活灵活现的小野人，像猴子一样好动，一样爱聒噪，只是词汇还少了些。
 
 小丘的脊背把他们的长辈与那些打滚的河马隔开，彼此看不见。人类的栖息地是一片被踩平的空地，散落在王紫萁（Royal Fern）枯褐的旧叶之间，今春新生的卷头正舒展开来，迎向光与热。火是一堆闷烧的焦炭，浅灰色与黑色相间，老妇人们时时添些褐叶进去。多数男人在睡觉——他们坐着睡，额头抵着膝盖。那天早晨他们猎到了好猎物，够众人吃的——一头被猎狗咬伤的鹿；因此他们之间没有争吵，有些女人还在啃散落一地的骨头。另一些在堆叶子和树枝，等天再黑下来时喂给火兄弟（Brother Fire），好让它由此长得又高又旺，为他们驱赶野兽。还有两人在码燧石，他们一趟一趟抱着，从孩子们玩耍的河弯处运来。
 
@@ -60,7 +60,7 @@ And then, so suddenly it made her grip on the branch tighten involuntarily, a fa
 ===Chinese===
 那是一阵急促的吧嗒吧嗒声，越来越响，朝她逼近，不一会儿她便听见呼噜声和折断树枝的声响。是一群瘦骨嶙峋、毛色灰暗的野猪。她转过身——公猪可不是好惹的家伙，不能靠得太近，它的獠牙斜着一挑便能伤人——便斜穿过树林逃开。可那吧嗒声越来越近，它们并非边走边吃，而是飞快地赶路——否则也追不上她——她一把抓住一根树枝，荡上去，以几分猴子的矫健攀上了树干。
 
-她往下看时，那些猪背锋刚鬃如刺，已从下面掠过。她知道它们发出那种又短又尖的呼噜声，是表示恐惧。它们怕什么？怕人？为了一个人，它们犯不着这么狼狈。
+她往下看时，那些猪背上刚鬃如刺，已从下面掠过。她知道它们发出那种又短又尖的呼噜声，是表示恐惧。它们怕什么？怕人？为了一个人，它们犯不着这么狼狈。
 
 紧接着，一只小鹿从灌木丛中惊起，追着野猪的方向逃去——这突如其来的一幕让她不由自主地握紧了树枝。随后又有什么东西低低地、灰灰地掠过，身子长长的；她不知道那是什么，事实上她只是透过嫩叶的缝隙瞥了它一瞬；接着便是一阵静默。
 
@@ -230,7 +230,7 @@ The other men who trailed after—they were none of them very mighty men (for Uy
 He knew what there was behind him. A broad stretch of grass, and then a thicket, and in that Eudena could hide. That was clear in his mind, though his thinking powers were too feeble to see what should happen thereafter. Uya stood knee-deep, undecided and unarmed. His heavy mouth hung open, showing his canine teeth, and he panted heavily. His side was flushed and bruised under the hair. The other man beside him carried a sharpened stick. The rest of the hunters came up one by one to the top of the bank, hairy, long-armed men clutching flints and sticks. Two ran off along the bank down stream, and then clambered to the water, where Wau had come to the surface struggling weakly. Before they could reach him he went under again. Two others threatened Ugh-lomi from the bank.
 
 ===Chinese===
-于是沃攀上沿、抓住笔直的柳枝时，看见乌格-洛米高耸在他头顶，衬着蓝天显得巨大；他看见他整个身子转了过来，看见他双手握住鹿角。鹿角的锋刃横扫过空中——他便什么也看不见了。柳树下的河水打着旋儿，泛起涡流，朝下游六英尺都被染成了殷红。跟在后面的乌雅在齐膝的河水中停下，那个正在泅水的人也转过身来。
+于是沃攀上岸沿、抓住笔直的柳枝时，看见乌格-洛米高耸在他头顶，衬着蓝天显得巨大；他看见他整个身子转了过来，看见他双手握住鹿角。鹿角的锋刃横扫过空中——他便什么也看不见了。柳树下的河水打着旋儿，泛起涡流，朝下游六英尺都被染成了殷红。跟在后面的乌雅在齐膝的河水中停下，那个正在泅水的人也转过身来。
 
 其余跟在后头的人——他们没有一个是多么强悍的汉子（因为乌雅智胜于力，容不得健壮的对手）——见乌格-洛米立在柳树之上，浑身血污、可怖可畏，挡在他们和那个跛行的少女之间，手里挥着那巨大的鹿角，都不由得迟疑了一瞬。仿佛他下水时还是个少年，出水时已是个成年的汉子。
 

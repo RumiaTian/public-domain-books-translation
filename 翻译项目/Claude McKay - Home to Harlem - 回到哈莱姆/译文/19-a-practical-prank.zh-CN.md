@@ -103,9 +103,11 @@ Billy Biasse heard of it from the boy dancer of the Congo. When Billy went again
 Yaller Prince had always admired Jake, in the way a common-bred admires a thoroughbred, and hearing from Billy that he was ill, he had brought him fruit, cake, and ice cream and six packets of Camels. Yaller Prince was more intimate with Jake’s world than Billy, who swerved off at a different angle and was always absorbed in the games and winnings of men.
 Jake and Yaller had many loose threads to pick up again and follow for a while. Were the gin parties going on still at Susy’s? What had become of Miss Curdy? Yaller didn’t know. He had dropped Myrtle Avenue before Zeddy did.
 ===Chinese===
-这事传到比利·比亚斯耳朵里，是从「刚果」的一个舞男口中。比利再去看杰克的时候，他那个赌场的一位常客也跟了去。就是那个黄皮小伙子——头一个邀泽迪去贪杯苏西家的，正是此人。他是黑人区里一切日间乐子窟、夜间销金窝里的王子。迪克西·雷德（Dixie Red）台球房里所有的高手，都把输他一局引为体面；在「刚果」，堂倌们舞着步子团团转，抢着接他的点单。因为「黄皮王子」（Yaller Prince）——大伙儿都亲热地这样叫他——日子过得又安逸又甜美。据说有三个姑娘，专司把他供养得像王子一般——一个巧克力色透到骨头里，一个撩人的棕色，一个黄皮。他永远衣着体面，一身考究的黑棕色或瓶绿色西服，裤线熨得笔挺，脚上套着鞋罩。人也乐天随和，出手大方。只是他身上总有点儿黏滑的东西。
+
+这事传到比利·比亚斯耳朵里，是从「刚果」的一个舞男口中。比利再去看杰克的时候，他那个赌场的一位常客也跟了去。就是那个黄皮小伙子——头一个邀泽迪去贪杯苏西家的，正是此人。他是黑人区里一切日间乐子窟、夜间销金窝里的王子。「迪克西·雷德」弹子房里所有的高手，都把输他一局引为体面；在「刚果」，堂倌们舞着步子团团转，抢着接他的点单。因为「黄皮王子」（Yaller Prince）——大伙儿都亲热地这样叫他——日子过得又安逸又甜美。据说有三个姑娘，专司把他供养得像王子一般——一个巧克力色透到骨头里，一个撩人的棕色，一个黄皮。他永远衣着体面，一身考究的黑棕色或瓶绿色西服，裤线熨得笔挺，脚上套着鞋罩。人也乐天随和，出手大方。只是他身上总有点儿黏滑的东西。
 「黄皮王子」向来仰慕杰克，好比杂牌马仰慕纯种马；听比利说他病了，便送来水果、蛋糕、冰淇淋，还有六包骆驼牌香烟。「黄皮王子」比比利更贴近杰克那个世界；比利拐向了另一个方向，成天沉在男人们的赌局和输赢里。
 杰克和「黄皮」有许多松脱的线头要重新拾起，扯上一阵子。苏西家的杜松子酒聚会还办着么？柯迪小姐后来怎么样了？「黄皮」不知道。他撂下默特尔大道，比泽迪还早。
+
 ===Original===
 “Susy was free with the gin all right, but, gee whizzard! She was sure black and ugly, buddy,” remarked Yaller.
 “You said it, boh,” agreed Jake. “They was some pair all right, them two womens. Black and ugly is exactly Susy, and that there other Curdy creachur all streaky yaller and ugly. I couldn’t love them theah kind.”
@@ -147,11 +149,13 @@ Billy and Yaller Prince left.
 “What does he work at?” asked Ray.
 “Nothing menial. He’s a p.i.”…
 ===Chinese===
+
 比利和「黄皮王子」走了。
 「那个浑身阔气、走路带响的家伙是谁？」雷的朋友问。
 「嗯！……俺在哈莱姆认得他多年了，」杰克说。「人是好人。方才那些吃的抽的，全是他送来的。」
 「他干什么活儿？」雷问。
-「不下贱的活儿。他是个 p.i.。」……
+「不下贱的活儿。他是个拉皮条的（p.i.）。」……
+
 ===Original===
 “Low-down yaller swine,” said Ray’s friend, “Harlem is stinking with them.”
 “Oh, Yaller is all right, though,” said Jake. “A real good-hearted scout.”
@@ -166,10 +170,12 @@ Grant was slightly embarrassed. He was yellow-skinned and his voice was hard and
 “Not all, chappie, I know some with sweet voice.”
 “Mulattress, mon ami.” Ray lifted a finger. “That’s an exception. And now, James, let us forget Jake’s kind friend.”
 ===Chinese===
+
 「这可把我问住了！」雷淡淡一笑。「你还不如去问，为什么黑白混血儿个个嗓音都不中听。」
 格兰特微微一窘。他正是黄皮肤，嗓音又硬又糙。杰克呵呵地干笑起来。
 「那也不尽然，老伙计，俺就认得几个嗓子甜的。」
-「Mulattress（混血女郎），mon ami（我的朋友）。」雷竖起一根手指。「那是例外。好了，詹姆斯，咱们把杰克那位好心朋友撂开吧。」
+「混血女郎（Mulattress），我的朋友（mon ami）。」雷竖起一根手指。「那是例外。好了，詹姆斯，咱们把杰克那位好心朋友撂开吧。」
+
 ===Original===
 “Oh, I don’t mind him talking,” said Jake. “I don’t approve of Yaller’s trade mahself, but ef he can do it, well—It’s because you don’t know how many womens am running after the fellahs jest begging them to do that. They been after me moh time I can remember. There’s lots o’ folks living easy and living sweet, but…”
 “There are as many forms of parasitism as there are ways of earning a living,” said Ray.

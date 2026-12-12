@@ -84,7 +84,7 @@ But she did come. She was very much surprised to see me.
 ===Original===
 She reached for it. Our hands touched, with the usual result to my pulses. Also, there were the customary manual tinglings.
 ===Chinese===
-她伸手来接。我们的手碰到了一处，我的脉搏照例起了照例的动静。此外，指掌之间，也照例窜过那一阵熟悉的酥麻。
+她伸手来接。我们的手碰到了一处，我的脉搏照例起了惯常的动静。此外，指掌之间，也照例窜过那一阵熟悉的酥麻。
 
 ===Original===
 “You are very kind,” was her observation, “for I am wondering which one of the two he will marry.”
@@ -109,7 +109,7 @@ Afterward she opened the book, and turned over its pages expectantly, and flushe
 ===Original===
 And then, and not till then, my heart consented to resume its normal functions. And then, also, “These iron spikes—” said its owner.
 ===Chinese===
-直到这时，也直到这时，我那颗心才肯重新履行它正常的职能。也是到这时，「这些铁刺——」它的主人开口了。
+直到这时，也只有到这时，我那颗心才肯重新履行它正常的职能。也是到这时，「这些铁刺——」它的主人开口了。
 
 ===Original===
 “Yes?” she queried, innocently.

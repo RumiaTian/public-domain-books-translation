@@ -359,7 +359,6 @@ Falmouth looked at his watch.
 
 「四十分钟。」他的话简短到吝啬。
 
----
 ===Original===
 In the dark stood the Four Men.
 
@@ -434,7 +433,6 @@ Manfred was at Thery’s side fumbling at his shirt.
 
 「且看，且看。」曼弗雷德说，手指仍搭在倒地之人的心口。
 
----
 ===Original===
 That forty minutes was the longest that Falmouth ever remembered spending. He had tried to pass it pleasantly by recounting some of the famous criminal cases in which he had played a leading role. But he found his tongue wandering after his mind. He grew incoherent, almost hysterical. The word had been passed round that there was to be no talking in tones above a whisper, and absolute silence reigned, save an occasional sibilant murmur as a necessary question was asked or answered.
 

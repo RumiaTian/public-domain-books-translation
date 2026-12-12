@@ -32,11 +32,12 @@ And she came. I rose. She laid herself down. I pulled off my coat—it was all I
 “Ah! that must be what makes the day so strange to me too.”
 
 ===Chinese===
+
 “邓肯，你这儿怎么没生火呢？我得吩咐下人去管管这事。准是老叮当蹄（old Clankshoe）耍的什么花招。”
 
 “亲爱的爱丽丝，千万别向任何人提起我一个字。我跟希尔顿勋爵闹翻了。他把我辞退了，我本不该再在这宅子里逗留。”
 
-“噢！”她应道，带着一种仿佛在费力回忆的迟疑。“那一定就是你如今再也不到那间闹鬼的房间里来的缘故了。每天太阳一落山，我就到那里去。”
+“噢！”她应道，带着一种仿佛在费力回忆的迟疑。“那一定就是你如今再也不到那间幽灵之室来的缘故了。每天太阳一落山，我就到那里去。”
 
 “是的，正是为此，爱丽丝。”
 

@@ -146,11 +146,12 @@ The Earl of Clincham and Lord Hyssops calmly replied the earl gently nudging Mr.
 Then the portles divided and their names were shouted in chorus by countless domesticks. The sumshious room was packed with men of a noble nature dressed like the earl in satin knickerboccers etc and with ladies of every hue with long trains and jewels by the dozen. You could hardly moove in the gay throng. Dukes were as nought as there were a good lot of princes and Arch Dukes as it was a very superier levie indeed. The earl and Mr. Salteena struggled through the crowd till they came to a platform draped with white velvit. Here on a golden chair was seated the prince of Wales in a lovely ermine cloak and a small but costly crown. He was chatting quite genially with some of the crowd.
 
 ===Chinese===
+
 那我就放心了，索尔蒂纳先生说，我不比从前灵便了，袜带也勒得有点紧。
 
 有时我们也谈谈法律和政治，伯爵说，要是女王陛下有那个兴致的话。
 
-正这时，那座富丽堂皇的建筑映入眼帘，一见黑压压的人群，索尔蒂纳先生舔了舔发干的嘴唇。四周尽是满载达官显贵的马车，栏杆外站着高大的近卫骑兵，拦住那些专程来看贵族车马喧腾的平头百姓。克林查姆勋爵开始左顾右盼地点头致意，向朋友们举一举三角帽。马车终于停在大门前，四下里一片欢声笑语。两名高大的近卫骑兵利落地拉开车门，其中一位还好心替车夫收了车钱。索尔蒂纳先生跟着伯爵大人走上宏伟的台阶，极力想让自己觉得像回了家一样自在。这时，一个穿红色束腰军衣、戴一顶黑色天鹅绒苏格兰软帽的威武家伙从人群中抢上一步，高声通报：请问尊姓大名。
+正这时，那座富丽堂皇的建筑映入眼帘，一见黑压压的人群，索尔蒂纳先生舔了舔发干的嘴唇。四周尽是满载达官显贵的马车，栏杆外站着高大的近卫骑兵，拦住那些专程来看贵族车马喧腾的平头百姓。克林查姆勋爵开始左顾右盼地点头致意，向朋友们举一举三角帽。马车终于停在大门前，四下里一片欢声笑语。两名高大的近卫骑兵利落地拉开车门，其中一位还好心地给车夫打了赏。索尔蒂纳先生跟着伯爵大人走上宏伟的台阶，极力想让自己觉得像回了家一样自在。这时，一个穿红色束腰军衣、戴一顶黑色天鹅绒苏格兰软帽的威武家伙从人群中抢上一步，高声通报：请问尊姓大名。
 
 克林查姆伯爵和海索普斯勋爵，伯爵从容应道，轻轻推了推索尔蒂纳先生，示意他要拿得住派头。索尔蒂纳先生点了点头，朝那侍从眨了眨眼，仿佛是说一切妥帖，随后他和伯爵把三角帽挂上两个衣帽钩。这边走，一个低沉的声音喊道，又出来一名仆役，穿着浆硬的白色马裤、长筒靴，绿天鹅绒上衣扎一条皮带，头上还是一顶锃亮的大礼帽。他们跟着这位老兄穿过数不清的走廊，最后来到一扇对开的大门前。伯爵捻着小胡子，用白手套拍着腿，镇定自若。索尔蒂纳先生汗出如浆，又紧了紧袜带，以防万一。
 
@@ -274,6 +275,7 @@ Well now I must get along back to the levie announced the prince putting on his 
 The earl was soon mingling gaily in a set of lancers but Mr. Salteena dare not because of his trousers. However he sat on a velvit chair and quite enjoyed over hearing the intelligent conversation of the prime minister. And now we will leave our hero enjoying his glimpse of high life and return to Ethel Monticue.
 
 ===Chinese===
+
 哦是嘛，亲王眨眨眼睛说，那我可以留意留意。
 
 我提议，若是有空缺，他不妨去试那份跟在王家四轮马车后面小跑的差事，伯爵说。
@@ -284,4 +286,4 @@ The earl was soon mingling gaily in a set of lancers but Mr. Salteena dare not b
 
 好了，现在我得回朝会上去了，亲王宣布道，重新戴上王冠，我已经约好和格林尼治大公夫人（Arch Duchess of Greenwich）跳一支圆舞曲，这正是她最爱的调子。说罢他们便折回大厅，只见贵族们正欢快地旋转起舞，而较为严肃的人士，比如首相和海军上将们，正一面吃着冰品，一面低声热烈地谈论着法律。
 
-伯爵很快便欢畅地汇入一组兰西舞中，索尔蒂纳先生却因为裤子的缘故不敢下场。不过他坐在一把天鹅绒椅子上，偷听首相充满智慧的谈话，倒也自得其乐。现在，我们就把主人公留在这里，让他继续领略上流生活的风光，回头再说埃塞尔·蒙蒂丘。
+伯爵很快便欢畅地汇入一组兰谢舞中，索尔蒂纳先生却因为裤子的缘故不敢下场。不过他坐在一把天鹅绒椅子上，偷听首相充满智慧的谈话，倒也自得其乐。现在，我们就把主人公留在这里，让他继续领略上流生活的风光，回头再说埃塞尔·蒙蒂丘。

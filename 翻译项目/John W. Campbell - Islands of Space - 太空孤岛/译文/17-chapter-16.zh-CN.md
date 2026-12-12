@@ -92,7 +92,7 @@ Arcot nodded. "Of course, the bones must be pure iron; their bones evidently don
 "We seem to be here," Morey interrupted. "Let's continue the discussion later."
 
 ===Chinese===
-"我猜对了，莫里！"阿科特惊呼道，"这些人长着*铁骨头*！难怪他能轻松弯弯撬棍！对他来说，就像你我折断一根人类臂骨一样容易！"
+"我猜对了，莫里！"阿科特惊呼道，"这些人长着*铁骨头*！难怪他能轻松弄弯撬棍！对他来说，就像你我折断一根人类臂骨一样容易！"
 
 "但是，等一下！"莫里反驳道，"铁怎么能长出来？"
 

@@ -64,8 +64,6 @@ She paused a moment while I lit a cigarette, and then began in her very clear, p
 「我相信这一定够分量。」我说。
 她略停了片刻，等我点上一支烟，随后便以她那极清朗、悦耳的嗓音讲了起来。她的嗓音是我所知最为澄澈的；对坐在那浓重暮色里的我而言，那些字句仿佛便是清明本身的化身，因为它们一滴滴落进黑夜那寂静的静谧之中，不因触及其他感官的印象而有半分搅扰。
 
----
-
 ===Original===
 “We are only just beginning to conjecture,” she said, “how inextricable is the interweaving between mind, soul, life, call it what you will—and the purely material part of the created world. That such interweaving existed has, of course, been known for centuries; doctors, for instance, knew that a cheerful optimistic spirit on the part of their patients conduced towards recovery; that fear, the mere emotion, had a definite effect on the beat of the heart, that anger produced chemical changes in the blood, that anxiety led to indigestion, that under the influence of strong passion a man can do things which in his normal state he is physically incapable of performing. Here we have mind, in a simple and familiar manner, producing changes and effects in tissue, in that which is purely material. By an extension of this—though, indeed, it is scarcely an extension—we may expect to find that mind can have an effect, not only on what we call living tissue, but on dead things, on pieces of wood or stone. At least it is hard to see why that should not be so.”
 
@@ -126,9 +124,7 @@ Mrs. Aldwych paused again, and then began the story which was to illustrate her
 
 ===Chinese===
 「我仍躺在那里，狼狈而心悸。这时我听见房门外、就在我所说的通往楼上一层的那段楼梯上，传来一个声响，那声响再寻常不过，绝不会听错。一双在黑暗中摸索着下楼的脚，正朝我这条走廊走来：我还能听见那只在扶手上摸索的手一路滑过、溜过的声音。那脚步沿着楼梯脚下到我房门之间那几码长的走廊走来，接着，我的房门上便拂过衣料的窸窣声，门板上响起手指漫无目的的乱摸。那只手经过门把手时，把手咯咯地响了起来，我的恐惧也几乎升到了要尖叫的地步。
-「这时，一个还算有几分道理的希望闪过我的心头。这半夜的游荡者也许不过是哪一个仆人——病了，或者想要什么东西——然而，那拖着脚的步子和那只摸索的手又是怎么回事？可是就在这希望初露的一瞬（因为我心里明白，我所害怕的，正是那脚步和那在黑暗走廊里移动着的东西），我同时拧开了床头的灯，也拧开了外头走廊的灯，推开房门向外张望。走廊从这头到那头亮堂堂的，却空无一人。然而我张望着，那走路的人虽看不见，那声音我却仍然听得见。在那亮堂堂的木地板上，我听见那拖着脚的脚步声越走越远、渐渐微弱下去，直到——凭耳朵判断——它在尽头拐进了那条长廊，随之消逝。随着它的消逝，我所有的恐惧也都一并消逝了。我方才所怕的，正是「它」：如今「它」既已过去，我的恐惧也随之过去。我便回到床上，一觉睡到天明。」
-
----
+「这时，一个还算有几分道理的希望闪过我的心头。这半夜的游荡者也许不过是哪一个仆人——病了，或者想要什么东西——然而，那拖着脚的步子和那只摸索的手又是怎么回事？可是就在这希望初露的一瞬（因为我心里明白，我所害怕的，正是那脚步和那在黑暗走廊里移动着的东西），我同时拧开了床头的灯，也拧开了外头走廊的灯，推开房门向外张望。走廊从这头到那头亮堂堂的，却空无一人。然而我张望着，那走路的人虽看不见，那声音我却仍然听得见。在那亮堂堂的木地板上，我听见那拖着脚的脚步声越走越远、渐渐微弱下去，直到——凭耳朵判断——它在尽头拐进了那条长廊，随之消逝。随着它的消逝，我所有的恐惧也都一并消逝了。我方才所怕的，正是『它』：如今『它』既已过去，我的恐惧也随之过去。我便回到床上，一觉睡到天明。」
 
 ===Original===
 Again Mrs. Aldwych paused, and I was silent. Somehow it was in the extreme simplicity of her experience that the horror lay. She went on almost immediately.

@@ -1,4 +1,4 @@
-## I The Fifteenth Place / 一、第十五个名额
+## I The Fifteenth Place / 第一章 第十五个名额
 
 ===Original===
 “Outside!”
@@ -100,7 +100,8 @@ Clephane summed up.
 “All the same,” said Clephane, pursuing his subject, “if they don’t play him, I don’t see who they’re going to get. He’s the best of the second three-quarters, as far as I can see.”
 
 ===Chinese===
-既然学校进攻的毛病既不在前卫、前锋，也不在中锋身上，那么多半只能归咎于翼锋了。又由于大家一致判定左路的克劳斯（Clowes）打得不错，薄弱点的搜寻范围进一步收窄。一队更衣室里的六个人以漂亮的全体一致得出结论：那天拖累全队的，是右路那位——也就是西摩宿舍（Seymour’s）的兰德-布朗（Rand-Brown）。
+
+既然学校进攻的毛病既不在前卫、前锋，也不在中锋身上，那么多半只能归咎于翼锋了。又由于大家一致判定左路的克劳斯（Clowes）打得不错，薄弱点的搜寻范围进一步收窄。一队更衣室里的六个人以漂亮的全体一致得出结论：那天拖累全队的，是右路那位——也就是西摩宿舍（Seymour』s）的兰德-布朗（Rand-Brown）。
 
 「我打赌他在一队待不长，」克莱芬说——此刻他已接替卸任的奥特韦，进了浴缸。「我猜他们不得不试用他一下，谁让他是二队资历最老的翼锋呢，可他实在一无是处。」
 
@@ -130,7 +131,8 @@ It was this very problem that was puzzling Trevor, as he walked off the field wi
 “Let’s hope so,” Paget observed, “or we might as well scratch to Ripton at once. There’s a jolly sight too much of the mince-pie and Christmas pudding about their play at present.” There was a pause. Then Paget brought out the question towards which he had been moving all the time.
 
 ===Chinese===
-而特雷弗此刻为之伤脑筋的，正是这个难题。赛后换上运动夹克，他和佩吉特、克劳斯一起走出球场。克劳斯和特雷弗同宿舍——唐纳森宿舍（Donaldson’s）——佩吉特眼下也寄住那儿。到圣诞为止，他一直是唐纳森宿舍的舍长。
+
+而特雷弗此刻为之伤脑筋的，正是这个难题。赛后换上运动夹克，他和佩吉特、克劳斯一起走出球场。克劳斯和特雷弗同宿舍——唐纳森宿舍（Donaldson』s）——佩吉特眼下也寄住那儿。到圣诞为止，他一直是唐纳森宿舍的舍长。
 
 「要我说，」佩吉特道，「全校还没从假期里缓过劲儿来呢。我从没见过这么一帮懒骨头。今天对面那种水平的队，你们本该拿下三十分的。」
 
@@ -244,7 +246,7 @@ But the experts, as we have shown, were of a different opinion.
 
 但正如前文所示，行家们的看法另是一样。
 
-## II The Gold Bat / 二、金色球棒
+## II The Gold Bat / 第二章 金色球棒
 
 ===Original===
 Trevor did not take long to resume a garb of civilisation. He never wasted much time over anything. He was gifted with a boundless energy, which might possibly have made him unpopular had he not justified it by results. The football of the school had never been in such a flourishing condition as it had attained to on his succeeding to the captaincy. It was not only that the first fifteen was good. The excellence of a first fifteen does not always depend on the captain. But the games, even down to the very humblest junior game, had woken up one morning—at the beginning of the previous term—to find themselves, much to their surprise, organised going concerns. Like the immortal Captain Pott, Trevor was “a terror to the shirker and the lubber.” And the resemblance was further increased by the fact that he was “a toughish lot,” who was “little, but steel and india-rubber.” At first sight his appearance was not imposing. Paterfamilias, who had heard his son’s eulogies on Trevor’s performances during the holidays, and came down to watch the school play a match, was generally rather disappointed on seeing five feet six where he had looked for at least six foot one, and ten stone where he had expected thirteen. But then, what there was of Trevor was, as previously remarked, steel and india-rubber, and he certainly played football like a miniature Stoddart. It was characteristic of him that, though this was the first match of the term, his condition seemed to be as good as possible. He had done all his own work on the field and most of Rand-Brown’s, and apparently had not turned a hair. He was one of those conscientious people who train in the holidays.
@@ -268,13 +270,14 @@ When he had changed, he went down the passage to Clowes’ study. Clowes was in 
 In the winter term the baths were always boarded over and converted into a sort of extra gymnasium where you could go and box or fence when there was no room to do it in the real gymnasium. Socker and stump-cricket were also largely played there, the floor being admirably suited to such games, though the light was always rather tricky, and prevented heavy scoring.
 
 ===Chinese===
+
 换好衣服，他顺着走廊去克劳斯的书房。克劳斯正摆着天气好时惯摆的姿势——以坐姿嵌在窗框里，一条腿在书房内，另一条悬在窗外的半空。室内那条腿没穿靴子，可见其主人至少还有力气开始换衣服。至于换了这一半便筋疲力尽、就此作罢，那正是克劳斯意料中事。他本可以成为一名出色的演员：他太擅长休息了。
 
 「快点穿上衣服，」特雷弗说，「我要你陪我去趟浴场。」
 
 「你去浴场干什么？」
 
-「我要见奥哈拉（O’Hara）。」
+「我要见奥哈拉（O』Hara）。」
 
 「哦，对，我想起来了。德克斯特宿舍的人正扎营住那儿呢，是不是？我听说是。怎么回事？」
 
@@ -294,13 +297,14 @@ When Dexter’s won the final for the cricket cup in the summer term of two year
 That sort of thing definitely stamps a master.
 
 ===Chinese===
+
 「照我对德克斯特那帮宝贝的观察，」克劳斯说，「德克斯特巴不得他们一年到头扎营在浴场池底。他们要是全淹死了，对他倒是愉快的解脱。而倘若非挑一个横死不可，我猜他会挑奥哈拉。奥哈拉对舍监来说真是份厚礼。我见过有人一时兴起犯规的，可全天候犯规、一直犯到深夜、纯粹当消遣的，我只见过他一个。我常想为这事给防止虐待动物协会（S.P.C.A.）写信。德克斯特总归可以算一头动物吧？」
 
 「奥哈拉其实不坏。德克斯特那种人换谁来都得逼疯。再说奥哈拉先就是个爱尔兰人，这就不一样了。」
 
 每所学校通常总有一个害群之马式的宿舍，而追根究底，你多半会发现毛病出在那个宿舍的舍监身上。一位舍监若能融入宿舍的生活，是运动员便指导各项比赛，不是运动员便到场观赛，板球赛当裁判、橄榄球赛做执法，他从不会觉得维持秩序有多难。可以当作定论的是：一个宿舍的低年级生绝不会自愿守规矩，可低年级活动室的骚乱并不等于宿舍无纪律。标准在级长。倘若你发现他们也跟着起哄捣乱，甚至自作主张另开新局，那你尽可断言：这位舍监该从这行退休，改行养鸡去了。德克斯特宿舍正是这副光景。它是各宿舍中最无法无天的一个。德克斯特先生属于公学里几乎绝迹的一类教员——私塾助教型。在私立预备学校他也许还过得去，在里金他纯属错位。在他看来，舍监的全部天职，就是同自己的宿舍开战。
 
-两年前的夏季学期，德克斯特宿舍打进板球杯决赛并最终捧杯，那场球打了四个下午——整整四个下午辉煌拉锯、跌宕起伏的板球。德克斯特先生却连一个投出的球都没看着。他正在界外的幽僻小巷和破败谷仓间巡行，指望侥幸逮住他宿舍的某个人在那儿抽烟。仿佛当时全宿舍从舍长到最小的跑腿生不是都在球场上，看戴氏宿舍（Day’s）的最佳击球手在亨德森（Henderson）的投球面前土崩瓦解，看莫里亚蒂（Moriarty）在第二局末尾敲出那记惊天动地、出人意料的五十三分似的！
+两年前的夏季学期，德克斯特宿舍打进板球杯决赛并最终捧杯，那场球打了四个下午——整整四个下午辉煌拉锯、跌宕起伏的板球。德克斯特先生却连一个投出的球都没看着。他正在界外的幽僻小巷和破败谷仓间巡行，指望侥幸逮住他宿舍的某个人在那儿抽烟。仿佛当时全宿舍从舍长到最小的跑腿生不是都在球场上，看戴氏宿舍（Day』s）的最佳击球手在亨德森（Henderson）的投球面前土崩瓦解，看莫里亚蒂（Moriarty）在第二局末尾敲出那记惊天动地、出人意料的五十三分似的！
 
 这号做派，足以给一位教员定性。
 
@@ -402,13 +406,14 @@ The fag promised to make a point of it.
 
 那跑腿生保证一定牢记在心。
 
-## III The Mayor’s Statue / 三、市长的雕像
+## III The Mayor’s Statue / 第三章 市长的雕像
 
 ===Original===
 One of the rules that governed the life of Donough O’Hara, the lighthearted descendant of the O’Haras of Castle Taterfields, Co. Clare, Ireland, was “Never refuse the offer of a free tea.” So, on receipt—per the Dexter’s fag referred to—of Trevor’s invitation, he scratched one engagement (with his mathematical master—not wholly unconnected with the working-out of Examples 200 to 206 in Hall and Knight’s Algebra), postponed another (with his friend and ally Moriarty, of Dexter’s, who wished to box with him in the gymnasium), and made his way at a leisurely pace towards Donaldson’s. He was feeling particularly pleased with himself today, for several reasons. He had begun the day well by scoring brilliantly off Mr. Dexter across the matutinal rasher and coffee. In morning school he had been put on to translate the one passage which he happened to have prepared—the first ten lines, in fact, of the hundred which formed the morning’s lesson. And in the final hour of afternoon school, which was devoted to French, he had discovered and exploited with great success an entirely new and original form of ragging. This, he felt, was the strenuous life; this was living one’s life as one’s life should be lived.
 
 ===Chinese===
-支配着多诺·奥哈拉（Donough O’Hara）——爱尔兰克莱尔郡塔特菲尔德堡奥哈拉家的乐天后裔——人生的原则之一，是「白给的茶局，永远别推」。于是，经由前述那位德克斯特宿舍跑腿生之手收到特雷弗的邀约之后，他勾掉了一桩约会（同他的数学教员——与演算霍尔与奈特《代数》（Hall and Knight’s Algebra）第 200 至 206 题并非全无干系），又推迟了另一桩（同他的朋友兼战友、德克斯特宿舍的莫里亚蒂，后者想同他在体育馆练拳），然后优哉游哉地朝唐纳森宿舍踱去。他今天自我感觉格外良好，理由有好几条。这一天开局开得好：晨间熏肉和咖啡之间，他把德克斯特先生抢白得体无完肤。上午课上，他被叫起来翻译的恰好是他备了课的那一段——那天功课共一百行，他备的正是头十行。而下午最后一节是法语课，他在课上发现并成功地运用了一种全新的、原创的捣乱形式。他觉得，这才叫奋发的生活；这才叫把日子过成日子本来该有的样子。
+
+支配着多诺·奥哈拉（Donough O』Hara）——爱尔兰克莱尔郡塔特菲尔德堡奥哈拉家的乐天后裔——人生的原则之一，是「白给的茶局，永远别推」。于是，经由前述那位德克斯特宿舍跑腿生之手收到特雷弗的邀约之后，他勾掉了一桩约会（同他的数学教员——与演算霍尔与奈特《代数》（Hall and Knight』s Algebra）第 200 至 206 题并非全无干系），又推迟了另一桩（同他的朋友兼战友、德克斯特宿舍的莫里亚蒂，后者想同他在体育馆练拳），然后优哉游哉地朝唐纳森宿舍踱去。他今天自我感觉格外良好，理由有好几条。这一天开局开得好：晨间熏肉和咖啡之间，他把德克斯特先生抢白得体无完肤。上午课上，他被叫起来翻译的恰好是他备了课的那一段——那天功课共一百行，他备的正是头十行。而下午最后一节是法语课，他在课上发现并成功地运用了一种全新的、原创的捣乱形式。他觉得，这才叫奋发的生活；这才叫把日子过成日子本来该有的样子。
 
 ===Original===
 He met Trevor at the gate. As they were going in, a carriage and pair dashed past. Its cargo consisted of two people, the headmaster, looking bored, and a small, dapper man, with a very red face, who looked excited, and was talking volubly. Trevor and O’Hara raised their caps as the chariot swept by, but the salute passed unnoticed. The Head appeared to be wrapped in thought.
@@ -628,7 +633,7 @@ O’Hara said he hoped so too.
 
 奥哈拉说他但愿如此。
 
-## IV The League’s Warning / 四、联盟的警告
+## IV The League’s Warning / 第四章 联盟的警告
 
 ===Original===
 The team to play in any match was always put upon the notice-board at the foot of the stairs in the senior block a day before the date of the fixture. Both first and second fifteens had matches on the Thursday of this week. The second were playing a team brought down by an old Wrykinian. The first had a scratch game.
@@ -930,7 +935,8 @@ Clowes was reading the paper.
 Trevor sprang at the paper, and tore it away from him. After which he sat on the fragments.
 
 ===Chinese===
-特雷弗（Trevor）的第一个念头是，这封信是有人开玩笑寄来的——首选嫌疑人是克劳斯（Clowes）。
+
+特雷弗的第一个念头是，这封信是有人开玩笑寄来的——首选嫌疑人是克劳斯。
 
 早饭后他就此试探了他一番。
 
@@ -938,7 +944,7 @@ Trevor sprang at the paper, and tore it away from him. After which he sat on the
 
 「什么信？明天的出场名单你送到体育用品店去了吗？不知道镇队这次会拉来一支什么货色。」
 
-「就是那封说别给巴里（Barry）发橄榄球队色的？」
+「就是那封说别给巴里发橄榄球队色的？」
 
 克劳斯正在看报。
 
@@ -1028,13 +1034,14 @@ Trevor felt in his pocket for the note, and flung it at him. Clowes picked it up
 “I should,” said Clowes, encouragingly. “Keep moving.”
 
 ===Chinese===
+
 「我要是知道，早就告诉米尔，赚他一声祝福了。倒也不是稀罕那个。」
 
 「这么说，」特雷弗嗤了一声，「你的高见是，凭着这封信，我最好把巴里从名单里划掉？」
 
 「括号里注明：此话系讽刺。」克劳斯评点道。
 
-「你也犯不着冲*我*来，」他补充道，「我什么也没干。我的全部建议不过是，你最好多多少少留点神。这个联盟要是跟从前那个有几分相像，你就会发现他们整治不喜欢的人，花样多得很。我可不想哪天早上下楼去洗澡，发现你已经捷足先登，被人捆成罗宾逊（Robinson）那样。当年人们找到罗宾逊的时候，他的脸色和话语都发青了。他说话已经不利索，可勉强听得清的那些，字字值钱。我奉劝你睡觉时枕头底下压一把上了膛的左轮枪。」
+「你也犯不着冲*我*来，」他补充道，「我什么也没干。我的全部建议不过是，你最好多多少少留点神。这个联盟要是跟从前那个有几分相像，你就会发现他们整治不喜欢的人，花样多得很。我可不想哪天早上下楼去洗澡，发现你已经捷足先登，被人捆成罗宾逊那样。当年人们找到罗宾逊的时候，他的脸色和话语都发青了。他说话已经不利索，可勉强听得清的那些，字字值钱。我奉劝你睡觉时枕头底下压一把上了膛的左轮枪。」
 
 「我要办的头一件事，就是查出这封信是谁写的。」
 
@@ -1044,7 +1051,8 @@ Trevor felt in his pocket for the note, and flung it at him. Clowes picked it up
 In Seymour’s house the Mill’s study incident formed the only theme of conversation that morning. Previously the sudden elevation to the first fifteen of Barry, who was popular in the house, at the expense of Rand-Brown, who was unpopular, had given Seymour’s something to talk about. But the ragging of the study put this topic entirely in the shade. The study was still on view in almost its original condition of disorder, and all day comparative strangers flocked to see Mill in his den, in order to inspect things. Mill was a youth with few friends, and it is probable that more of his fellow-Seymourites crossed the threshold of his study on the day after the occurrence than had visited him in the entire course of his school career. Brown would come in to borrow a knife, would sweep the room with one comprehensive glance, and depart, to be followed at brief intervals by Smith, Robinson, and Jones, who came respectively to learn the right time, to borrow a book, and to ask him if he had seen a pencil anywhere. Towards the end of the day, Mill would seem to have wearied somewhat of the proceedings, as was proved when Master Thomas Renford, aged fourteen (who fagged for Milton, the head of the house), burst in on the thin pretence that he had mistaken the study for that of his rightful master, and gave vent to a prolonged whistle of surprise and satisfaction at the sight of the ruins. On that occasion, the incensed owner of the dismantled study, taking a mean advantage of the fact that he was a prefect, and so entitled to wield the rod, produced a handy swagger-stick from an adjacent corner, and, inviting Master Renford to bend over, gave him six of the best to remember him by. Which ceremony being concluded, he kicked him out into the passage, and Renford went down to the junior day-room to tell his friend Harvey about it.
 
 ===Chinese===
-在西摩宿舍（Seymour’s），米尔书房事件成了那天早上唯一的话题。此前，人缘好的巴里顶替了不得人心的兰德-布朗（Rand-Brown）骤然升入一队十五人，已经够西摩宿舍议论一阵的了。可书房被捣一事一出，这话题顿时黯然失色。书房还几乎保持着最初那副狼藉原状对外开放，一整天里，八竿子打不着的陌路人也蜂拥着到米尔的巢穴里来参观。米尔是个朋友寥寥的少年，事发第二天跨进他书房门槛的西摩同窗，多半比他整个学生生涯里来访过的加起来还多。布朗进来借把小刀，目光把屋子一扫无余，转身就走；随后不多时，史密斯、罗宾逊和琼斯接踵而至，分别是来对表、借书、问他有没有在哪儿见过一支铅笔的。临近傍晚，米尔对这套把戏似乎有些腻了，这一点得到证明：十四岁的托马斯·伦福德少爷（他给舍长弥尔顿（Milton）跑腿）闯了进来，借口稀薄得很——说是走错了书房，认错了正主儿——一见废墟便吹起一声悠长的口哨，又惊又喜。这一次，这位被捣了书房的愤懑主人，卑劣地利用了自己身为级长、有权动用戒尺的便宜，从近旁墙角抄起一根顺手的短杖，请伦福德少爷弯下腰去，结结实实赏了他六下好叫他长记性。这套仪式完结，他又把他一脚踢出门外，伦福德便下楼到低年级活动室，把这事讲给他的朋友哈维（Harvey）听。
+
+在西摩宿舍（Seymour』s），米尔书房事件成了那天早上唯一的话题。此前，人缘好的巴里顶替了不得人心的兰德-布朗骤然升入一队十五人，已经够西摩宿舍议论一阵的了。可书房被捣一事一出，这话题顿时黯然失色。书房还几乎保持着最初那副狼藉原状对外开放，一整天里，八竿子打不着的陌路人也蜂拥着到米尔的巢穴里来参观。米尔是个朋友寥寥的少年，事发第二天跨进他书房门槛的西摩同窗，多半比他整个学生生涯里来访过的加起来还多。布朗进来借把小刀，目光把屋子一扫无余，转身就走；随后不多时，史密斯、罗宾逊和琼斯接踵而至，分别是来对表、借书、问他有没有在哪儿见过一支铅笔的。临近傍晚，米尔对这套把戏似乎有些腻了，这一点得到证明：十四岁的托马斯·伦福德少爷（他给舍长弥尔顿（Milton）跑腿）闯了进来，借口稀薄得很——说是走错了书房，认错了正主儿——一见废墟便吹起一声悠长的口哨，又惊又喜。这一次，这位被捣了书房的愤懑主人，卑劣地利用了自己身为级长、有权动用戒尺的便宜，从近旁墙角抄起一根顺手的短杖，请伦福德少爷弯下腰去，结结实实赏了他六下好叫他长记性。这套仪式完结，他又把他一脚踢出门外，伦福德便下楼到低年级活动室，把这事讲给他的朋友哈维（Harvey）听。
 
 ===Original===
 “Gave me six, the cad,” said he, “just because I had a look at his beastly study. Why shouldn’t I look at his study if I like? I’ve a jolly good mind to go up and have another squint.”
@@ -1120,11 +1128,12 @@ Barry’s friend Drummond was one of those who had visited the scene of the disa
 Bertie grinned politely. He always grinned when he was not quite equal to the intellectual pressure of the conversation. As a consequence of which, he was generally, like Mrs. Fezziwig, one vast, substantial smile.
 
 ===Chinese===
+
 巴里的朋友德拉蒙德（Drummond）属于赶早探访过灾难现场的一批人——那时米尔那只勤快的手尚未修复损失——因此他的叙述颇有些供不应求。
 
 「那地方真是乱得天翻地覆，」他说，「除了桌子，样样都砸了；墨水泼得满处都是。干这事的不管是哪位，准是恨他恨得不轻，不然才犯不着下这么细的功夫。把东西搅了个稀巴烂，是不是，伯蒂（Bertie）？」
 
-「伯蒂」是全校给德·贝尔蒂尼这个名字指定的上桌形式。拉乌尔·德·贝尔蒂尼（Raoul de Bertini）是个法国男孩，上学期来到里金（Wrykyn）。德拉蒙德的父亲在巴黎结识了他父亲，照顾伯蒂的差事便算在了德拉蒙德头上。两人合用一间书房。伯蒂说不了几句英语，而他说出口的那几句，也跟米尔的家具一样，破损得厉害。
+「伯蒂」是全校给德·贝尔蒂尼这个名字指定的上桌形式。拉乌尔·德·贝尔蒂尼（Raoul de Bertini）是个法国男孩，上学期来到里金。德拉蒙德的父亲在巴黎结识了他父亲，照顾伯蒂的差事便算在了德拉蒙德头上。两人合用一间书房。伯蒂说不了几句英语，而他说出口的那几句，也跟米尔的家具一样，破损得厉害。
 
 「请再说一遍？」他说。
 
@@ -1146,9 +1155,10 @@ McTodd said they had not.
 Nobody present liked Rand-Brown, and they looked at him rather inquiringly, as if to ask what he had come for. A friend may drop in for a chat. An acquaintance must justify his intrusion.
 
 ===Chinese===
+
 「我一向不大喜欢米尔，」巴里说，「可这事实在是够他倒霉的。」
 
-「有一回，」麦克托德（McTodd）郑重宣布，「他踢过我——就因为我在走廊里吵闹。」显然这段旧恨至今刺痛着他。
+「有一回，」麦克托德郑重宣布，「他踢过我——就因为我在走廊里吵闹。」显然这段旧恨至今刺痛着他。
 
 巴里多半正要指出，米尔那一脚踢得何等英明、何等值得称颂，这时兰德-布朗进来了。
 
@@ -1212,7 +1222,7 @@ Bertie grinned politely.
 
 伯蒂客气地咧嘴一笑。
 
-## VI Trevor Remains Firm / 特雷弗立场坚定
+## VI Trevor Remains Firm / 第六章 特雷弗立场坚定
 
 ===Original===
 The most immediate effect of telling anybody not to do a thing is to make him do it, in order to assert his independence. Trevor’s first act on receipt of the letter was to include Barry in the team against the Town. It was what he would have done in any case, but, under the circumstances, he felt a peculiar pleasure in doing it. The incident also had the effect of recalling to his mind the fact that he had tried Barry in the first instance on his own responsibility, without consulting the committee. The committee of the first fifteen consisted of the two old colours who came immediately after the captain on the list. The powers of a committee varied according to the determination and truculence of the members of it. On any definite and important step, affecting the welfare of the fifteen, the captain theoretically could not move without their approval. But if the captain happened to be strong-minded and the committee weak, they were apt to be slightly out of it, and the captain would develop a habit of consulting them a day or so after he had done a thing. He would give a man his colours, and inform the committee of it on the following afternoon, when the thing was done and could not be repealed.
@@ -1240,15 +1250,16 @@ The fag, appealed to on this important point, pondered darkly for a moment.
 “There *was* some cake,” he said.
 
 ===Chinese===
-“来喝点茶吧，特雷弗。”弥尔顿说。
 
-“谢谢。要是还有的话。”
+「来喝点茶吧，特雷弗。」弥尔顿说。
 
-“多着呢。有吃的没有，伦福德？”
+「谢谢。要是还有的话。」
+
+「多着呢。有吃的没有，伦福德？」
 
 那跑腿生（fag）在这重大问题上被咨询，阴沉着脸盘算片刻。
 
-“蛋糕*本来*是有的。”他说。
+「蛋糕*本来*是有的。」他说。
 
 ===Original===
 “That’s all right,” interrupted Milton, cheerfully. “Scratch the cake. I ate it before the match. Isn’t there anything else?”
@@ -1260,13 +1271,14 @@ Milton had a healthy appetite.
 “Biscuits are off. I finished ’em yesterday. Look here, young Renford, what you’d better do is cut across to the shop and get some more cake and some more biscuits, and tell ’em to put it down to me. And don’t be long.”
 
 ===Chinese===
-“那就好办，”弥尔顿欢快地打断，“蛋糕作废。赛前我给吃了。还有别的没有？”
+
+「那就好办，」弥尔顿欢快地打断，「蛋糕作废。赛前我给吃了。还有别的没有？」
 
 弥尔顿胃口极佳。
 
-“那饼干*本来*也是有的。”
+「那饼干*本来*也是有的。」
 
-“饼干也免了。昨天我就报销了。听我说，小伦福德，你最好跑一趟铺子，再买点蛋糕、再买点饼干，让他们记我账上。别磨蹭。”
+「饼干也免了。昨天我就报销了。听我说，小伦福德，你最好跑一趟铺子，再买点蛋糕、再买点饼干，让他们记我账上。别磨蹭。」
 
 ===Original===
 “A miles better idea would be to send him over to Donaldson’s to fetch something from my study,” suggested Trevor. “It isn’t nearly so far, and I’ve got heaps of stuff.”
@@ -1274,9 +1286,10 @@ Milton had a healthy appetite.
 “Ripping. Cut over to Donaldson’s, young Renford. As a matter of fact,” he added, confidentially, when the emissary had vanished, “I’m not half sure that the other dodge would have worked. They seem to think at the shop that I’ve had about enough things on tick lately. I haven’t settled up for last term yet. I’ve spent all I’ve got on this study. What do you think of those photographs?”
 
 ===Chinese===
-“高明一万倍的主意是派他去唐纳森宿舍，从我院子里取点吃的，”特雷弗建议，“路近得多，我那儿存货堆积如山。”
 
-“妙极。跑去唐纳森宿舍吧，小伦福德。”待这位特使消失后，他压低声音补了一句：“说实话，前一个法子灵不灵，我心里一点底都没有。铺子那边好像觉得，我近来赊的东西已经够多了。上学期的账我还没结呢。我所有的钱都砸进这间书房了。你觉得那些照片怎么样？”
+「高明一万倍的主意是派他去唐纳森宿舍，从我院子里取点吃的，」特雷弗建议，「路近得多，我那儿存货堆积如山。」
+
+「妙极。跑去唐纳森宿舍吧，小伦福德。」待这位特使消失后，他压低声音补了一句：「说实话，前一个法子灵不灵，我心里一点底都没有。铺子那边好像觉得，我近来赊的东西已经够多了。上学期的账我还没结呢。我所有的钱都砸进这间书房了。你觉得那些照片怎么样？」
 
 ===Original===
 Trevor got up and inspected them. They filled the mantelpiece and most of the wall above it. They were exclusively theatrical photographs, and of a variety to suit all tastes. For the earnest student of the drama there was Sir Henry Irving in *The Bells*, and Mr. Martin Harvey in *The Only Way*. For the admirers of the merely beautiful there were Messrs. Dan Leno and Herbert Campbell.
@@ -1288,13 +1301,14 @@ Trevor got up and inspected them. They filled the mantelpiece and most of the wa
 “Rot, I call it,” said Trevor. “If you want to collect something, why don’t you collect something worth having?”
 
 ===Chinese===
+
 特雷弗起身端详。照片摆满了壁炉台，连上方大半面墙也占了。清一色是剧照，品类丰富，雅俗咸宜。供严肃的戏剧研习者，有亨利·欧文爵士（Sir Henry Irving）的《钟声》剧照，马丁·哈维先生（Mr. Martin Harvey）的《唯一之路》；供纯粹爱美之士，有丹·利诺（Dan Leno）与赫伯特·坎贝尔（Herbert Campbell）二位先生的玉照。
 
-“不错，”特雷弗说，“钱糟蹋得够呛。”
+「不错，」特雷弗说，「钱糟蹋得够呛。」
 
-“糟蹋钱！”弥尔顿对这句批评又惊又痛，“哎，人总得把钱花在*点什么*上头吧。”
+「糟蹋钱！」弥尔顿对这句批评又惊又痛，「哎，人总得把钱花在*点什么*上头吧。」
 
-“我看是犯傻，”特雷弗说，“想收藏，干吗不收藏点值得收藏的？”
+「我看是犯傻，」特雷弗说，「想收藏，干吗不收藏点值得收藏的？」
 
 ===Original===
 Just then Renford came back with the supplies.
@@ -1306,13 +1320,14 @@ Renford asked for explanatory notes.
 “You’re a bit of an ass at times, aren’t you?” said Milton, kindly. “What I meant was, is the tea ready? If it is, you can scoot. If it isn’t, buck up with it.”
 
 ===Chinese===
+
 正在这时，伦福德带着补给回来了。
 
-“谢谢，”弥尔顿说，“搁下吧。水开了没有，小伦福德？”
+「谢谢，」弥尔顿说，「搁下吧。水开了没有，小伦福德？」
 
 伦福德请求进一步说明。
 
-“你有时候真有点犯蠢，是不是？”弥尔顿和气地说，“我是问，茶好了没有？好了你就撒腿跑吧。没好就抓紧。”
+「你有时候真有点犯蠢，是不是？」弥尔顿和气地说，「我是问，茶好了没有？好了你就撒腿跑吧。没好就抓紧。」
 
 ===Original===
 A sound of bubbling and a rush of steam from the spout of the kettle proclaimed that the billy did boil. Renford extinguished the Etna, and left the room, while Milton, murmuring vague formulae about “one spoonful for each person and one for the pot,” got out of his chair with a groan﻿—for the Town match had been an energetic one﻿—and began to prepare tea.
@@ -1324,11 +1339,12 @@ A sound of bubbling and a rush of steam from the spout of the kettle proclaimed 
 He went to the door, and shouted for Renford. On that overworked youth’s appearance, the following dialogue took place.
 
 ===Chinese===
+
 水壶咕嘟作响，壶嘴蒸汽直冲，宣告水确实开了。伦福德熄了那座「埃特纳」小炉子，退出房间。弥尔顿一面咕哝着「每人一勺、壶再加一勺」之类的含糊口诀，一面呻吟着从椅子里起身——对镇队那一战实在耗人体力——动手备茶。
 
-“我这次来，其实是想说——”特雷弗开口。
+「我这次来，其实是想说——」特雷弗开口。
 
-“稍等。牛奶找不着了。”
+「稍等。牛奶找不着了。」
 
 他走到门口，喊伦福德。这位超负荷服役的少年露面后，发生了如下对话。
 
@@ -1342,13 +1358,14 @@ He went to the door, and shouted for Renford. On that overworked youth’s appea
 “There isn’t any.” This in a tone not untinged with triumph, as if the speaker realised that here was a distinct score to him.
 
 ===Chinese===
-“牛奶呢？”
 
-“什么牛奶？”
+「牛奶呢？」
 
-“我的牛奶。”
+「什么牛奶？」
 
-“没有牛奶。”这话的口气不无得意，仿佛说话人意识到自己稳稳得了一分。
+「我的牛奶。」
+
+「没有牛奶。」这话的口气不无得意，仿佛说话人意识到自己稳稳得了一分。
 
 ===Original===
 “No milk?”
@@ -1360,13 +1377,14 @@ He went to the door, and shouted for Renford. On that overworked youth’s appea
 “You never had any.”
 
 ===Chinese===
-“没牛奶？”
 
-“没。”
+「没牛奶？」
 
-“怎么会没？”
+「没。」
 
-“压根就没有过。”
+「怎么会没？」
+
+「压根就没有过。」
 
 ===Original===
 “Well, just cut across﻿—no, half a second. What are you doing downstairs?”
@@ -1382,15 +1400,16 @@ He went to the door, and shouted for Renford. On that overworked youth’s appea
 Disgusted retirement of Master Renford.
 
 ===Chinese===
-“那你快去跑一趟——不，且慢。你在楼下干什么？”
 
-“喝茶。”
+「那你快去跑一趟——不，且慢。你在楼下干什么？」
 
-“那你有牛奶。”
+「喝茶。」
 
-“就一丁点儿。”这话带着忧色。
+「那你有牛奶。」
 
-“拿上来。剩下的归你们。”
+「就一丁点儿。」这话带着忧色。
+
+「拿上来。剩下的归你们。」
 
 伦福德少爷厌恶地退场。
 
@@ -1402,11 +1421,12 @@ Disgusted retirement of Master Renford.
 “Yes. I think we might give Alexander and Parker their third.”
 
 ===Chinese===
-“我这次来，其实是正事。”特雷弗又说。
 
-“队色？”弥尔顿问，一边在饼干筒里翻找带糖霜的饼干，“你这饼干牌子不错啊，特雷弗。”
+「我这次来，其实是正事。」特雷弗又说。
 
-“是不错。我想咱们可以给亚历山大（Alexander）和帕克（Parker）授三队队色。”
+「队色？」弥尔顿问，一边在饼干筒里翻找带糖霜的饼干，「你这饼干牌子不错啊，特雷弗。」
+
+「是不错。我想咱们可以给亚历山大（Alexander）和帕克（Parker）授三队队色。」
 
 ===Original===
 “All right. Any others?”
@@ -1418,13 +1438,14 @@ Disgusted retirement of Master Renford.
 “Glad you think so. I was wondering whether it was the right thing to do, chucking Rand-Brown out after one trial like that. But still, if you think Barry’s better﻿—”
 
 ===Chinese===
-“行。还有谁？”
 
-“给巴里授二队队色，你看呢？”
+「行。还有谁？」
 
-“当然。他今天打了一场好球。比兰德-布朗强。”
+「给巴里授二队队色，你看呢？」
 
-“你这么想我就高兴了。我一直在琢磨，像这样试用一次就把兰德-布朗踢出去，是否妥当。不过，既然你觉得巴里更好——”
+「当然。他今天打了一场好球。比兰德-布朗强。」
+
+「你这么想我就高兴了。我一直在琢磨，像这样试用一次就把兰德-布朗踢出去，是否妥当。不过，既然你觉得巴里更好——」
 
 ===Original===
 “Streets better. I’ve had heaps of chances of watching them and comparing them, when they’ve been playing for the house. It isn’t only that Rand-Brown can’t tackle, and Barry can. Barry takes his passes much better, and doesn’t lose his head when he’s pressed.”
@@ -1434,11 +1455,12 @@ Disgusted retirement of Master Renford.
 “Rather. He’ll get better every game, you’ll see, as he gets more used to playing in the first three-quarter line. And he’s as keen as anything on getting into the team. Practises taking passes and that sort of thing every day.”
 
 ===Chinese===
-“好出一截。他们替宿舍打球时，我观察比较的机会多得很。不光是兰德-布朗不会擒抱、巴里会。巴里接传球好得多，被逼急了也不乱阵脚。”
 
-“正合我意，”特雷弗说，“那你就主张让他继续打一队？”
+「好出一截。他们替宿舍打球时，我观察比较的机会多得很。不光是兰德-布朗不会擒抱、巴里会。巴里接传球好得多，被逼急了也不乱阵脚。」
 
-“当然。他会一场比一场好，你瞧着吧，等他打惯了一队的三分卫线。而且他进队的心气高得很。天天练接传球什么的。”
+「正合我意，」特雷弗说，「那你就主张让他继续打一队？」
+
+「当然。他会一场比一场好，你瞧着吧，等他打惯了一队的三分卫线。而且他进队的心气高得很。天天练接传球什么的。」
 
 ===Original===
 “Well, he’ll get his colours if we lick Ripton.”
@@ -1448,11 +1470,12 @@ Disgusted retirement of Master Renford.
 “I suppose I ought to go and see Allardyce about these colours, now. Goodbye.”
 
 ===Chinese===
-“那咱们要是赢了里普顿，他就能拿队色。”
 
-“咱们理应赢。他们折了个前锋，克利福德（Clifford），红头发的家伙，边线附近打得好。不知道你还记得他不。”
+「那咱们要是赢了里普顿，他就能拿队色。」
 
-“这些队色的事，我想我该去找阿拉代斯商量一下了。再见。”
+「咱们理应赢。他们折了个前锋，克利福德（Clifford），红头发的家伙，边线附近打得好。不知道你还记得他不。」
+
+「这些队色的事，我想我该去找阿拉代斯商量一下了。再见。」
 
 ===Original===
 There was running and passing on the Monday for everyone in the three teams. Trevor and Clowes met Mr. Seymour as they were returning. Mr. Seymour was the football master at Wrykyn.
@@ -1466,15 +1489,16 @@ There was running and passing on the Monday for everyone in the three teams. Tre
 “I’m glad Seymour thinks Barry good,” said Trevor, as they walked on. “I shall go on playing him now.”
 
 ===Chinese===
+
 星期一，三支队全员练了跑动与传球。归途中，特雷弗和克劳斯遇见了西摩先生。西摩先生是里金的橄榄球教师。
 
-“我看你们给巴里授了二队队色，特雷弗。”
+「我看你们给巴里授了二队队色，特雷弗。」
 
-“是的，先生。”
+「是的，先生。」
 
-“你让他打一队，我认为是明智的。他懂球，这是最要紧的，而且多练还会进步。”西摩先生说，恰好印证了弥尔顿上星期六的话。
+「你让他打一队，我认为是明智的。他懂球，这是最要紧的，而且多练还会进步。」西摩先生说，恰好印证了弥尔顿上星期六的话。
 
-“西摩也认为巴里好，我高兴，”往前走时特雷弗说，“这下我要继续用他了。”
+「西摩也认为巴里好，我高兴，」往前走时特雷弗说，「这下我要继续用他了。」
 
 ===Original===
 “Found out who wrote that letter yet?”
@@ -1498,27 +1522,28 @@ Ruthven seemed excited.
 “You’d better go and look.”
 
 ===Chinese===
-“那封信查出是谁写的没有？”
+
+「那封信查出是谁写的没有？」
 
 特雷弗笑了。
 
-“还没有。”他说。
+「还没有。」他说。
 
-“多半是兰德-布朗，”克劳斯猜测，“巴里不上场，得利最大的就是他。听说就在他的书房被捣乱之前不久，他还跟米尔吵过一架。”
+「多半是兰德-布朗，」克劳斯猜测，「巴里不上场，得利最大的就是他。听说就在他的书房被捣乱之前不久，他还跟米尔吵过一架。」
 
-“西摩宿舍的人，谁没在什么时候跟米尔吵过架。”特雷弗说。
+「西摩宿舍的人，谁没在什么时候跟米尔吵过架。」特雷弗说。
 
-克劳斯在低年级活动室门口停下，去找他的跑腿生。特雷弗上楼继续走。在过道里，他遇见了拉思文（Ruthven）。
+克劳斯在低年级活动室门口停下，去找他的跑腿生。特雷弗上楼继续走。在过道里，他遇见了拉思文。
 
 拉思文显得很激动。
 
-“我说，特雷弗，”他嚷道，“你看过你的书房了吗？”
+「我说，特雷弗，」他嚷道，「你看过你的书房了吗？」
 
-“怎么，书房怎么了？”
+「怎么，书房怎么了？」
 
-“你最好去看看。”
+「你最好去看看。」
 
-## VII “With the Compliments of the League” / “联盟敬赠”
+## VII “With the Compliments of the League” / 第七章 「联盟敬赠」
 
 ===Original===
 Trevor went and looked.
@@ -1526,9 +1551,10 @@ Trevor went and looked.
 It was rather an interesting sight. An earthquake or a cyclone might have made it a little more picturesque, but not much more. The general effect was not unlike that of an American saloon, after a visit from Mrs. Carrie Nation (with hatchet). As in the case of Mill’s study, the only thing that did not seem to have suffered any great damage was the table. Everything else looked rather off colour. The mantelpiece had been swept as bare as a bone, and its contents littered the floor. Trevor dived among the debris and retrieved the latest addition to his art gallery, the photograph of this year’s first fifteen. It was a wreck. The glass was broken and the photograph itself slashed with a knife till most of the faces were unrecognisable. He picked up another treasure, last year’s first eleven. Smashed glass again. Faces cut about with knife as before. His collection of snapshots was torn into a thousand fragments, though, as Mr. Jerome said of the papier-mâché trout, there may only have been nine hundred. He did not count them. His bookshelf was empty. The books had gone to swell the contents of the floor. There was a Shakespeare with its cover off. Pages twenty-two to thirty-one of *Vice Versa* had parted from the parent establishment, and were lying by themselves near the door. *The Rogues’ March* lay just beyond them, and the look of the cover suggested that somebody had either been biting it or jumping on it with heavy boots.
 
 ===Chinese===
+
 特雷弗去看了。
 
-景象相当可观。地震或旋风或许能让它再添几分画意，但也添不了多少。总体效果，颇似卡丽·纳逊夫人（Mrs. Carrie Nation）提着斧头光顾之后的美国酒馆。跟米尔的书房一样，唯一似乎未遭重创的是桌子。其余一切看上去都有些蔫头耷脑。壁炉台被扫得像骨头一样精光，台上的物件撒了一地。特雷弗一头扎进废墟，抢救出他画廊的最新藏品——今年一队的合影。已是废品一张。玻璃碎了，照片本身叫刀子划得多数面孔无法辨认。他又拾起另一件珍藏：去年板球一队的合影。玻璃照碎。面孔照旧被刀划花。他的快照集被撕成一千块碎片——不过，正如杰罗姆先生（Mr. Jerome）议论那只纸模鳟鱼时所说，也可能只有九百块。他没有数。书架空了。书本全去给地板添堵了。一本莎士比亚掉了封皮。《正相反》（*Vice Versa*）的第二十二页到三十一页与母体机构分了家，独自躺在门边。《流氓进行曲》（*The Rogues’ March*）躺在再过去一点的地方，封面的惨状表明，有人要么啃过它，要么穿着重靴子在上面蹦跶过。
+景象相当可观。地震或旋风或许能让它再添几分画意，但也添不了多少。总体效果，颇似卡丽·纳逊夫人（Mrs. Carrie Nation）提着斧头光顾之后的美国酒馆。跟米尔的书房一样，唯一似乎未遭重创的是桌子。其余一切看上去都有些蔫头耷脑。壁炉台被扫得像骨头一样精光，台上的物件撒了一地。特雷弗一头扎进废墟，抢救出他画廊的最新藏品——今年一队的合影。已是废品一张。玻璃碎了，照片本身叫刀子划得多数面孔无法辨认。他又拾起另一件珍藏：去年板球一队的合影。玻璃照碎。面孔照旧被刀划花。他的快照集被撕成一千块碎片——不过，正如杰罗姆先生（Mr. Jerome）议论那只纸模鳟鱼时所说，也可能只有九百块。他没有数。书架空了。书本全去给地板添堵了。一本莎士比亚掉了封皮。《正相反》（*Vice Versa*）的第二十二页到三十一页与母体机构分了家，独自躺在门边。《流氓进行曲》（*The Rogues』 March*）躺在再过去一点的地方，封面的惨状表明，有人要么啃过它，要么穿着重靴子在上面蹦跶过。
 
 ===Original===
 There was other damage. Over the mantelpiece in happier days had hung a dozen sea gulls’ eggs, threaded on a string. The string was still there, as good as new, but of the eggs nothing was to be seen, save a fine parti-coloured powder﻿—on the floor, like everything else in the study. And a good deal of ink had been upset in one place and another.
@@ -1540,11 +1566,12 @@ Trevor had been staring at the ruins for some time, when he looked up to see Clo
 Trevor made a few hasty comments on the situation. Clowes listened approvingly.
 
 ===Chinese===
+
 还有别的损失。往昔的好日子里，壁炉台上方曾悬挂着一打海鸥蛋，串在一根绳上。绳子还在，完好如新，海鸥蛋却踪影全无，只见一摊斑驳的细粉——也在地板上，跟书房里其余一切作伴。还有相当多的墨水，这儿那儿地泼洒了一地。
 
 特雷弗对着这片废墟凝望了半晌，一抬头，看见克劳斯站在门口。
 
-“咦，”克劳斯说，“在收拾屋子呢？”
+「咦，」克劳斯说，「在收拾屋子呢？」
 
 特雷弗就当前局势发表了几句仓促的评论。克劳斯听得连连赞许。
 
@@ -1560,15 +1587,16 @@ Clowes advanced into the room and proceeded to pick up various misplaced article
 “I thought so,” he said presently, “come and look here.”
 
 ===Chinese===
-“你不觉得吗，”他继续说，用挑剔的目光打量着书房，“地板上的东西太多，别处的东西太少？换了是我，就把那些书挪几本上架去。”
+
+「你不觉得吗，」他继续说，用挑剔的目光打量着书房，「地板上的东西太多，别处的东西太少？换了是我，就把那些书挪几本上架去。」
 
 特雷弗重重地喘着气。
 
-“我真想找出干这事的家伙。”他轻声说。
+「我真想找出干这事的家伙。」他轻声说。
 
 克劳斯走进屋来，热心地把几件放错了位置的家具一一扶起。
 
-“我料到了，”过了片刻他说，“过来看看这个。”
+「我料到了，」过了片刻他说，「过来看看这个。」
 
 ===Original===
 Tied to a chair, exactly as it had been in the case of Mill, was a neat white card, and on it were the words, “With the Compliments of the League.”
@@ -1580,13 +1608,14 @@ Tied to a chair, exactly as it had been in the case of Mill, was a neat white ca
 “I will never desert Mr. Micawber,” said Clowes. “Friend, my place is by your side. Shut the door and let’s get to work.”
 
 ===Chinese===
-拴在椅子上——跟米尔那次分毫不差——是一张精致的白卡片，上书一行字：“联盟敬赠。”
 
-“这事你打算怎么办？”克劳斯问，“到我屋里来商量商量。”
+拴在椅子上——跟米尔那次分毫不差——是一张精致的白卡片，上书一行字：「联盟敬赠。」
 
-“我先把这儿收拾干净，”特雷弗说。他觉得这活儿干起来倒是种解脱。“我不想让人看见。绝不能传出去。我可不要我的书房变成米尔的那种杂耍摊。你去换衣服吧。我很快完事。”
+「这事你打算怎么办？」克劳斯问，「到我屋里来商量商量。」
 
-“我永远不会抛弃米考伯先生（Mr. Micawber），”克劳斯说，“朋友，我的岗位在你身边。关门，动手吧。”
+「我先把这儿收拾干净，」特雷弗说。他觉得这活儿干起来倒是种解脱。「我不想让人看见。绝不能传出去。我可不要我的书房变成米尔的那种杂耍摊。你去换衣服吧。我很快完事。」
+
+「我永远不会抛弃米考伯先生（Mr. Micawber），」克劳斯说，「朋友，我的岗位在你身边。关门，动手吧。」
 
 ===Original===
 Ten minutes later the room had resumed a more or less﻿—though principally less﻿—normal appearance. The books and chairs were back in their places. The ink was sopped up. The broken photographs were stacked in a neat pile in one corner, with a rug over them. The mantelpiece was still empty, but, as Clowes pointed out, it now merely looked as if Trevor had been pawning some of his household gods. There was no sign that a devastating secret society had raged through the study.
@@ -1610,15 +1639,16 @@ Then they adjourned to Clowes’ study, where Trevor sank into Clowes’ second-
 “You know,” said Trevor, “this is getting serious.”
 
 ===Chinese===
-“现在看上去不那么糟了，”他想着刚才那间屋子说，“对了，那张卡片你怎么处置的？”
 
-“在这儿呢。要吗？”
+「现在看上去不那么糟了，」他想着刚才那间屋子说，「对了，那张卡片你怎么处置的？」
 
-“你留着吧。我不要。”
+「在这儿呢。要吗？」
 
-“多谢。这要再来上几桩，这些卡片我就能攒出相当漂亮的一批了。哪天开个收藏册。”
+「你留着吧。我不要。」
 
-“你知道，”特雷弗说，“事情闹大了。”
+「多谢。这要再来上几桩，这些卡片我就能攒出相当漂亮的一批了。哪天开个收藏册。」
+
+「你知道，」特雷弗说，「事情闹大了。」
 
 ===Original===
 “It always does get serious when anything bad happens to one’s self. It always strikes one as rather funny when things happen to other people. When Mill’s study was wrecked, I bet you regarded it as an amusing and original ‘turn.’ What do you think of the present effort?”
@@ -1632,15 +1662,16 @@ Then they adjourned to Clowes’ study, where Trevor sank into Clowes’ second-
 “Nay, children, you have me there,” quoted Clowes. “I’ll tell you one thing, though. You remember what I said about it’s probably being Rand-Brown. He can’t have done this, that’s certain, because he was out in the fields the whole time. Though I don’t see who else could have anything to gain by Barry not getting his colours.”
 
 ===Chinese===
-“坏事落到自己头上，事情总会闹大。落到别人头上，就总显得颇为滑稽。米尔的书房被砸那会儿，我敢说你把它当作一出新鲜别致的‘压轴戏’。那这一回的活儿，你又作何评价？”
 
-“到底能是谁干的？”
+「坏事落到自己头上，事情总会闹大。落到别人头上，就总显得颇为滑稽。米尔的书房被砸那会儿，我敢说你把它当作一出新鲜别致的『压轴戏』。那这一回的活儿，你又作何评价？」
 
-“是会——”
+「到底能是谁干的？」
 
-“哦，闭嘴。当然是它干的。可他见鬼的到底是谁？”
+「是会——」
 
-“不，孩子们，这可问倒我了。”克劳斯引经据典地说。“不过有一件事我可以告诉你。记得我说过，很可能是兰德-布朗。这件事不可能是他干的，这点千真万确，因为整个那段时间他都在外面的场子上。可要说还有谁能让巴里拿不到队色而从中得利，我也想不出。”
+「哦，闭嘴。当然是它干的。可他见鬼的到底是谁？」
+
+「不，孩子们，这可问倒我了。」克劳斯引经据典地说。「不过有一件事我可以告诉你。记得我说过，很可能是兰德-布朗。这件事不可能是他干的，这点千真万确，因为整个那段时间他都在外面的场子上。可要说还有谁能让巴里拿不到队色而从中得利，我也想不出。」
 
 ===Original===
 “There’s no reason to suspect him at all, as far as I can see. I don’t know much about him, bar the fact that he can’t play footer for nuts, but I’ve never heard anything against him. Have you?”
@@ -1656,19 +1687,18 @@ Then they adjourned to Clowes’ study, where Trevor sank into Clowes’ second-
 “It wouldn’t be a bad idea,” said Clowes.
 
 ===Chinese===
-“依我看，根本没理由怀疑他。我对他了解不多，只知道他橄榄球打得稀烂，可从没听说过他有什么劣迹。你听说过吗？”
 
-“我自己也几乎不认识他。听说他在西摩宿舍人缘不好。”
+「依我看，根本没理由怀疑他。我对他了解不多，只知道他橄榄球打得稀烂，可从没听说过他有什么劣迹。你听说过吗？」
 
-“嗯，反正这不可能是他干的。”
+「我自己也几乎不认识他。听说他在西摩宿舍人缘不好。」
 
-“我正是这么说的。”
+「嗯，反正这不可能是他干的。」
 
-“说不定联盟出于某种缘故跟巴里结了仇。你说过，他们从前就爱这么记恨人。总之，我打算查出捣我院子的是谁。”
+「我正是这么说的。」
 
-“这主意不坏。”克劳斯说。
+「说不定联盟出于某种缘故跟巴里结了仇。你说过，他们从前就爱这么记恨人。总之，我打算查出捣我书房的是谁。」
 
----
+「这主意不坏。」克劳斯说。
 
 ===Original===
 O’Hara came round to Donaldson’s before morning school next day to tell Trevor that he had not yet succeeded in finding the lost bat. He found Trevor and Clowes in the former’s den, trying to put a few finishing touches to the same.
@@ -1686,13 +1716,14 @@ O’Hara came round to Donaldson’s before morning school next day to tell Trev
 “Can you keep a thing dark?” inquired Trevor.
 
 ===Chinese===
-“咦，你的书房怎么了？”他问道。他观察事物素来敏锐。特雷弗面露愠色。克劳斯问来客，是否觉得这间书房呈现出一副整洁而有绅士风度的面貌。
 
-“你的照片都哪儿去了，特雷弗？”这位爱尔兰国王的后裔锲而不舍。
+「咦，你的书房怎么了？」他问道。他观察事物素来敏锐。特雷弗面露愠色。克劳斯问来客，是否觉得这间书房呈现出一副整洁而有绅士风度的面貌。
 
-“想瞒过这小子是不行的，”克劳斯操起一口假爱尔兰腔说，“坐下，奥哈拉——当心那把椅子，晃得厉害——俺来给你讲这段故事。”
+「你的照片都哪儿去了，特雷弗？」这位爱尔兰国王的后裔锲而不舍。
 
-“你能守秘密吗？”特雷弗问。
+「想瞒过这小子是不行的，」克劳斯操起一口假爱尔兰腔说，「坐下，奥哈拉——当心那把椅子，晃得厉害——俺来给你讲这段故事。」
+
+「你能守秘密吗？」特雷弗问。
 
 ===Original===
 O’Hara protested that tombs were not in it.
@@ -1702,9 +1733,10 @@ O’Hara protested that tombs were not in it.
 O’Hara nearly fell off his chair with surprise. That some philanthropist should rag Mill’s study was only to be expected. Mill was one of the worst. A worm without a saving grace. But Trevor! Captain of football! In the first eleven! The thing was unthinkable.
 
 ===Chinese===
+
 奥哈拉表示抗议：论守口如瓶，坟墓也得甘拜下风。
 
-“那么，你还记得米尔的书房遭了什么吗？这儿发生的就是那一出。”
+「那么，你还记得米尔的书房遭了什么吗？这儿发生的就是那一出。」
 
 奥哈拉惊得险些从椅子上跌下去。哪位慈善家去捣毁米尔的书房，只属意料之中。米尔属于最不堪的那一类。一条毫无可取之处的可怜虫。可特雷弗！橄榄球队长！还进了板球一队！这种事，想都不敢想。
 
@@ -1722,17 +1754,18 @@ O’Hara made a rapid calculation. His fingers twiddled in the air as he worked 
 “Then you must remember the League?”
 
 ===Chinese===
-“可到底是谁——”他开口。
 
-“这正是我想知道的。”特雷弗简短地说。他不愿意多谈这件事。
+「可到底是谁——」他开口。
 
-“你在里金待了几年了，奥哈拉？”克劳斯说。
+「这正是我想知道的。」特雷弗简短地说。他不愿意多谈这件事。
+
+「你在里金待了几年了，奥哈拉？」克劳斯说。
 
 奥哈拉飞速心算起来。他解题时，手指在空中扒拉个不停。
 
-“六年。”他终于说，脑子累坏了，向后一仰。
+「六年。」他终于说，脑子累坏了，向后一仰。
 
-“那你准记得联盟？”
+「那你准记得联盟？」
 
 ===Original===
 “Remember the League? Rather.”
@@ -1752,21 +1785,22 @@ O’Hara whistled.
 “I won’t tell a soul.”
 
 ===Chinese===
-“记得联盟？太记得了。”
 
-“嗯，它复活了。”
+「记得联盟？太记得了。」
+
+「嗯，它复活了。」
 
 奥哈拉吹了声口哨。
 
-“这下老地方要热闹了，”他说，“俺自个儿还常想着把它复活呢。莫里亚蒂也想过。要是跟老联盟一个路数，收场之前准得闹出一台唐尼布鲁克大戏。不知道这一回是谁在主持。”
+「这下老地方要热闹了，」他说，「俺自个儿还常想着把它复活呢。莫里亚蒂也想过。要是跟老联盟一个路数，收场之前准得闹出一台唐尼布鲁克大戏。不知道这一回是谁在主持。」
 
-“我们也想知道。你要查出来了，不妨告诉我们。”
+「我们也想知道。你要查出来了，不妨告诉我们。」
 
-“会的。”
+「会的。」
 
-“别告诉任何别人，”特雷弗说，“这事必须捂住。我院子被捣乱的事，千万保密。”
+「别告诉任何别人，」特雷弗说，「这事必须捂住。我院子被捣乱的事，千万保密。」
 
-“我谁也不告诉。”
+「我谁也不告诉。」
 
 ===Original===
 “Not even Moriarty.”
@@ -1778,11 +1812,12 @@ O’Hara whistled.
 O’Hara promised that Moriarty should receive the news exclusively.
 
 ===Chinese===
-“连莫里亚蒂也不告诉。”
 
-“哦，行了，老兄，”克劳斯插嘴，“你总不想把这可怜的小子逼死吧？总得准他告诉一个人。”
+「连莫里亚蒂也不告诉。」
 
-“好吧，”特雷弗说，“可以告诉莫里亚蒂。但除他以外谁也不行，记住。”
+「哦，行了，老兄，」克劳斯插嘴，「你总不想把这可怜的小子逼死吧？总得准他告诉一个人。」
+
+「好吧，」特雷弗说，「可以告诉莫里亚蒂。但除他以外谁也不行，记住。」
 
 奥哈拉承诺，这条新闻将由莫里亚蒂独家接收。
 
@@ -1804,21 +1839,22 @@ It was from the local paper, and ran as follows:﻿—
 > “*Hooligan Outrage*﻿—A painful sensation has been caused in the town by a deplorable ebullition of local Hooliganism, which has resulted in the wanton disfigurement of the splendid statue of Sir Eustace Briggs which stands in the New Recreation Grounds. Our readers will recollect that the statue was erected to commemorate the return of Sir Eustace as member for the borough of Wrykyn, by an overwhelming majority, at the last election. Last Tuesday some youths of the town, passing through the Recreation Grounds early in the morning, noticed that the face and body of the statue were completely covered with leaves and some black substance, which on examination proved to be tar. They speedily lodged information at the police station. Everything seems to point to party spite as the motive for the outrage. In view of the forthcoming election, such an act is highly significant, and will serve sufficiently to indicate the tactics employed by our opponents. The search for the perpetrator (or perpetrators) of the dastardly act is being vigorously prosecuted, and we learn with satisfaction that the police have already several clues.”
 
 ===Chinese===
-“可联盟为什么要冲你下手？”
 
-“他们恰好跟我过不去。为什么无所谓。反正过不去。”
+「可联盟为什么要冲你下手？」
 
-“明白，”奥哈拉说，“哦，”他补充道，“关于那根球棒。搜查正在‘大力推进’——这是句报纸引语——”
+「他们恰好跟我过不去。为什么无所谓。反正过不去。」
 
-“《泰晤士报》？”克劳斯问。
+「明白，」奥哈拉说，「哦，」他补充道，「关于那根球棒。搜查正在『大力推进』——这是句报纸引语——」
 
-“《里金爱国者报》（*Wrykyn Patriot*）。”奥哈拉说着，掏出一沓信。他把信封挨个检视一遍，从第五封里抽出一份剪报。
+「《泰晤士报》？」克劳斯问。
 
-“看看这个。”他说。
+「《里金爱国者报》（*Wrykyn Patriot*）。」奥哈拉说着，掏出一沓信。他把信封挨个检视一遍，从第五封里抽出一份剪报。
+
+「看看这个。」他说。
 
 剪自当地报纸，全文如下：——
 
-> “*流氓无赖暴行*——镇上一桩可叹的无赖行径肆意发作，造成了痛心的轰动：坐落于休闲广场的尤斯塔斯·布里格斯爵士的雄伟雕像，遭到了肆意的污损。读者谅必记得，这座雕像是为纪念尤斯塔斯爵士在上次选举中以压倒性多数连任里金选区议员而建。上周二清晨，镇上几名少年途经休闲广场，发现雕像的面部与躯体完全被树叶和某种黑色物质覆盖，经查验，该物质系柏油。他们随即向警局报案。一切迹象均指明，此暴行的动机乃党派怨毒。鉴于选举在即，此举意味深长，足以昭示我方对手所用的伎俩。对这一卑劣行径之肇事者（一名或数名）的搜查正大力推进，我们满意地获悉，警方已握有数条线索。”
+> 「*流氓无赖暴行*——镇上一桩可叹的无赖行径肆意发作，造成了痛心的轰动：坐落于休闲广场的尤斯塔斯·布里格斯爵士的雄伟雕像，遭到了肆意的污损。读者谅必记得，这座雕像是为纪念尤斯塔斯爵士在上次选举中以压倒性多数连任里金选区议员而建。上周二清晨，镇上几名少年途经休闲广场，发现雕像的面部与躯体完全被树叶和某种黑色物质覆盖，经查验，该物质系柏油。他们随即向警局报案。一切迹象均指明，此暴行的动机乃党派怨毒。鉴于选举在即，此举意味深长，足以昭示我方对手所用的伎俩。对这一卑劣行径之肇事者（一名或数名）的搜查正大力推进，我们满意地获悉，警方已握有数条线索。」
 
 ===Original===
 “Clues!” said Clowes, handing back the paper, “that means *the bat*. That gas about ‘our opponents’ is all a blind to put you off your guard. You wait. There’ll be more painful sensations before you’ve finished with this business.”
@@ -1838,21 +1874,22 @@ It was from the local paper, and ran as follows:﻿—
 Either of you chaps coming over to school?”
 
 ===Chinese===
-“线索！”克劳斯说着，把剪报递了回去，“那意思就是*球棒*。那通关于‘我方对手’的空话，全是障眼法，好让你放松警惕。等着吧。这摊子事了结之前，痛心的轰动还会有的是。”
 
-“他们不可能找到了球棒，不然为什么不说？”奥哈拉评论道。
+「线索！」克劳斯说着，把剪报递了回去，「那意思就是*球棒*。那通关于『我方对手』的空话，全是障眼法，好让你放松警惕。等着吧。这摊子事了结之前，痛心的轰动还会有的是。」
 
-“狡计，”克劳斯说，“纯粹的狡计。换了是我，趁现在能跑就跑。试试卡亚俄（Callao）。那儿不引渡。
+「他们不可能找到了球棒，不然为什么不说？」奥哈拉评论道。
 
-> “任凭什么请愿，
+「狡计，」克劳斯说，「纯粹的狡计。换了是我，趁现在能跑就跑。试试卡亚俄（Callao）。那儿不引渡。
+
+> 『任凭什么请愿，
 
 > 也休想在
 
-> 卡亚俄办引渡。”
+> 卡亚俄办引渡。」
 
 你们俩有谁要去学校吗？
 
-## VIII O’Hara on the Track / 八、奥哈拉循迹追查
+## VIII O’Hara on the Track / 第八章 奥哈拉循迹追查
 
 ===Original===
 Tuesday mornings at Wrykyn were devoted—up to the quarter to eleven interval—to the study of mathematics. That is to say, instead of going to their form-rooms, the various forms visited the out-of-the-way nooks and dens at the top of the buildings where the mathematical masters were wont to lurk, and spent a pleasant two hours there playing round games or reading fiction under the desk. Mathematics being one of the few branches of school learning which are of any use in after life, nobody ever dreamed of doing any work in that direction, least of all O’Hara. It was a theory of O’Hara’s that he came to school to enjoy himself. To have done any work during a mathematics lesson would have struck him as a positive waste of time, especially as he was in Mr. Banks’ class. Mr. Banks was a master who simply cried out to be ragged. Everything he did and said seemed to invite the members of his class to amuse themselves, and they amused themselves accordingly. One of the advantages of being under him was that it was possible to predict to a nicety the moment when one would be sent out of the room. This was found very convenient.
@@ -1864,13 +1901,14 @@ In one corner of the room stood a gigantic globe. The problem—how did it get i
 Moriarty had arranged with O’Hara to set the globe rolling at ten sharp on this particular morning. O’Hara would then so arrange matters with Mr. Banks that they could meet in the passage at that hour, when O’Hara wished to impart to his friend his information concerning the League.
 
 ===Chinese===
-在里金（Wrykyn），星期二上午——直到十点三刻课间休息为止——都奉献给了数学。也就是说，各个班级不去本班教室，而是去登门拜访教学楼顶上那些犄角旮旯——数学教员们惯常潜伏的巢穴——在那儿愉快地消磨两个钟头，或者玩团体游戏，或者在课桌底下看小说。数学既是学校功课中少数几门日后人生还用得着的学问，自然谁也做梦想不到要往那个方向用功，奥哈拉（O’Hara）更是想都不想。奥哈拉有一个理论：他上学校是来享乐的。要在数学课上做功课，在他看来简直是明摆着糟蹋光阴，何况他还在班克斯先生（Mr. Banks）的班上。班克斯先生是那种天生招人捉弄的教员。他的一举一动、一言一语，仿佛都在邀请班上同学自寻其乐，同学们也就当仁不让。在他门下读书的好处之一，是可以分毫不差地预料自己什么时候会被轰出教室。这一点大家觉得非常方便。
 
-奥哈拉的盟友莫里亚蒂（Moriarty），上数学课照例归摩根先生（Mr. Morgan）管教，他的教室正对着班克斯先生的。在摩根先生手下，寻常情形下，单凭一上午功课的正常损耗，还不容易掐算出自己哪一刻被逐出教室，但有一个特定动作永远可靠，必定能收到预期的效果。
+在里金，星期二上午——直到十点三刻课间休息为止——都奉献给了数学。也就是说，各个班级不去本班教室，而是去登门拜访教学楼顶上那些犄角旮旯——数学教员们惯常潜伏的巢穴——在那儿愉快地消磨两个钟头，或者玩团体游戏，或者在课桌底下看小说。数学既是学校功课中少数几门日后人生还用得着的学问，自然谁也做梦想不到要往那个方向用功，奥哈拉（O』Hara）更是想都不想。奥哈拉有一个理论：他上学校是来享乐的。要在数学课上做功课，在他看来简直是明摆着糟蹋光阴，何况他还在班克斯先生（Mr. Banks）的班上。班克斯先生是那种天生招人捉弄的教员。他的一举一动、一言一语，仿佛都在邀请班上同学自寻其乐，同学们也就当仁不让。在他门下读书的好处之一，是可以分毫不差地预料自己什么时候会被轰出教室。这一点大家觉得非常方便。
+
+奥哈拉的盟友莫里亚蒂，上数学课照例归摩根先生（Mr. Morgan）管教，他的教室正对着班克斯先生的。在摩根先生手下，寻常情形下，单凭一上午功课的正常损耗，还不容易掐算出自己哪一刻被逐出教室，但有一个特定动作永远可靠，必定能收到预期的效果。
 
 教室一角立着一个硕大无朋的地球仪。它是怎么进到屋里来的——这个难题耗费了一代又一代里金人的心血。它太大了，绝不可能从门里进来。有人认为整座教学楼是绕着它盖起来的，也有人认为它尚在幼年就被安置在屋里，后来才长大的。把这个问题拿去请教摩根先生，十次有六次意味着立刻离开教室。但若要此事万无一失，还须双手抓紧地球仪，推着它绕轴旋转。这一招向来灵验。摩根先生会从讲台上直冲下来，慷慨激昂地把肇事者训斥一番，随即毫不拖泥带水地勒令他滚蛋。
 
-莫里亚蒂已经和奥哈拉约好，就在这天上午十点整把地球仪转起来。奥哈拉届时再和班克斯先生把事情安排妥当，好让两人能在那个钟点到走廊上碰头——奥哈拉有关于联盟（the League）的消息要透露给朋友。
+莫里亚蒂已经和奥哈拉约好，就在这天上午十点整把地球仪转起来。奥哈拉届时再和班克斯先生把事情安排妥当，好让两人能在那个钟点到走廊上碰头——奥哈拉有关于联盟的消息要透露给朋友。
 
 ===Original===
 O’Hara promised to be at the trysting-place at the hour mentioned.
@@ -2022,13 +2060,14 @@ There was a large cupboard in the passage, the top of which made a very comforta
 O’Hara related what he had learned from Trevor that morning.
 
 ===Chinese===
+
 楼塔那边越过砾石场地传来悦耳的钟乐。学院大钟开始敲十点。他刚进走廊、带上门，对面教室里便响起一声仿佛丧亲孤魂的咆哮，紧跟着一串字句，其中唯一听得清的是一个名词——「地球仪」，下一刻房门开处，莫里亚蒂走了出来。十点的最后一响正从大钟里嗡嗡传出。
 
 走廊里有一口大橱柜，柜顶是个很舒服的座位。两人爬上去，开始谈正事。
 
 「你到底要告诉俺什么呀？」莫里亚蒂问。
 
-奥哈拉把当天早晨从特雷弗（Trevor）那里听来的消息讲了一遍。
+奥哈拉把当天早晨从特雷弗那里听来的消息讲了一遍。
 
 ===Original===
 “An’ do ye know,” said Moriarty, when he had finished, “I half suspected, when I heard that Mill’s study had been ragged, that it might be the League that had done it. If ye remember, it was what they enjoyed doing, breaking up a man’s happy home. They did it frequently.”
@@ -2042,7 +2081,8 @@ O’Hara related what he had learned from Trevor that morning.
 “We must catch ’em,” said Moriarty. Like O’Hara, he revelled in the prospect of a disturbance. O’Hara and he were going up to Aldershot at the end of the term, to try and bring back the light and middleweight medals respectively. Moriarty had won the lightweight in the previous year, but, by reason of putting on a stone since the competition, was now no longer eligible for that class. O’Hara had not been up before, but the Wrykyn instructor, a good judge of pugilistic form, was of opinion that he ought to stand an excellent chance. As the prizefighter in *Rodney Stone* says, “When you get a good Irishman, you can’t better ’em, but they’re dreadful ’asty.” O’Hara was attending the gymnasium every night, in order to learn to curb his “dreadful ’astiness,” and acquire skill in its place.
 
 ===Chinese===
-「你晓得不，」他讲完后莫里亚蒂说，「俺一听说米尔（Mill）的书房被人抄了，就猜到八成是联盟干的。你要是还记得，拆散人家的安乐窝正是他们最爱干的赏心乐事。他们常干这个。」
+
+「你晓得不，」他讲完后莫里亚蒂说，「俺一听说米尔的书房被人抄了，就猜到八成是联盟干的。你要是还记得，拆散人家的安乐窝正是他们最爱干的赏心乐事。他们常干这个。」
 
 「可俺实在想不通他们干吗对特雷弗下手。」
 
@@ -2082,9 +2122,10 @@ It seemed hours before anything happened. He was, indeed, almost giving up the t
 O’Hara could hear them groping their way past him. He waited no longer. It is difficult to tell where sound comes from in the dark. He plunged forward at a venture. His hand, swinging round in a semicircle, met something which felt like a shoulder. He slipped his grasp down to the arm, and clutched it with all the force at his disposal.
 
 ===Chinese===
-一连三个下午，奥哈拉和莫里亚蒂把丘原梳了个遍，回回空手而归。第四天，快到锁门时分，奥哈拉在戴氏宿舍（Day’s）的格雷格森（Gregson）那儿喝过茶，正要去体育馆赴与莫里亚蒂的拳击之约，忽然有人飞快地从他身边跑过，朝寄宿宿舍的方向去了。天几乎黑透了——白昼还短着呢——他没认出那个奔跑的人。可那人究竟是从哪儿冒出来的，倒叫他有点纳闷。奥哈拉走得离学院大楼的墙根很近，那人正是从墙和他之间穿过去的。而他竟没听见脚步声。随即他明白了，只觉脉搏一紧：他踩上线索了。楼底下有一个大地窖般的地下室，用作储藏椅子的库房，除了颁奖日或类似场合要用椅子，从不开启。照理其余时候都该上着锁，实际从来没锁过。那扇门就在他站的地方旁边。他正站在那儿，又有六条影影绰绰的人影结成一簇，从他身边飞掠而过，其中一个几乎擦着他的身子。有一瞬他想拦住那人，但还是决定不拦。他等得起。
 
-第二天下午，一下课他就溜进了地下室。地窖里漆黑如沥青。他在门边占了个位置。
+一连三个下午，奥哈拉和莫里亚蒂把丘原梳了个遍，回回空手而归。第四天，快到锁门时分，奥哈拉在戴氏宿舍（Day』s）的格雷格森（Gregson）那儿喝过茶，正要去体育馆赴与莫里亚蒂的拳击之约，忽然有人飞快地从他身边跑过，朝寄宿宿舍的方向去了。天几乎黑透了——白昼还短着呢——他没认出那个奔跑的人。可那人究竟是从哪儿冒出来的，倒叫他有点纳闷。奥哈拉走得离学院大楼的墙根很近，那人正是从墙和他之间穿过去的。而他竟没听见脚步声。随即他明白了，只觉脉搏一紧：他踩上线索了。楼底下有一个大地窖，用作储藏椅子的库房，除了颁奖日或类似场合要用椅子，从不开启。照理其余时候都该上着锁，实际从来没锁过。那扇门就在他站的地方旁边。他正站在那儿，又有六条影影绰绰的人影结成一簇，从他身边飞掠而过，其中一个几乎擦着他的身子。有一瞬他想拦住那人，但还是决定不拦。他等得起。
+
+第二天下午，一下课他就溜进了地窖。里面漆黑如沥青。他在门边占了个位置。
 
 仿佛过了几个钟头也没动静。他确实都快要认栽放弃这桩买卖了，忽有一线亮光刺破他面前的黑暗，一个人影从门里闪了进来。紧接着第二条人影影影绰绰地出现，随后光又被关上了。
 
@@ -2102,11 +2143,12 @@ The voice was a treble voice. This surprised O’Hara. It looked very much as if
 Before the threat could be put into execution, O’Hara, who had been fumbling all this while in his pocket for a match, found one loose, and struck a light. The features of the owner of the arm﻿—he was still holding it﻿—were lit up for a moment.
 
 ===Chinese===
+
 「嗷！」被擒者嗓音绝不含糊地叫道，「撒手，你这蠢驴，弄疼我了。」
 
-那是一副童声高音。这让奥哈拉（O’Hara）吃了一惊。看样子他八成是捉错了鸟儿。从手里攥着的那条胳膊的尺寸判断，他的俘虏年纪尚幼。
+那是一副童声高音。这让奥哈拉（O』Hara）吃了一惊。看样子他八成是捉错了鸟儿。从手里攥着的那条胳膊的尺寸判断，他的俘虏年纪尚幼。
 
-「撒手啊，哈维（Harvey），你这个呆子。我要踢人了。」
+「撒手啊，哈维，你这个呆子。我要踢人了。」
 
 威胁还没来得及付诸实行，奥哈拉——他这一路一直在口袋里摸索火柴——摸到了一根散装的，划亮了火。那条胳膊的主人的五官——他还攥着那条胳膊呢——被照亮了一瞬。
 
@@ -2128,7 +2170,8 @@ Renford, however, continued to pursue the topic of his arm, and the effect that 
 At this point a soft yellow light lit up the more immediate neighbourhood. Harvey had brought a bicycle lamp into action.
 
 ===Chinese===
-「咦，这不是小伦福德（Renford）吗！」他叫道，「你们到这儿底下干什么来了？」
+
+「咦，这不是小伦福德吗！」他叫道，「你们到这儿底下干什么来了？」
 
 伦福德却继续揪住他胳膊这个话题不放，细究那位爱尔兰人老虎钳般的手劲在上面造成的效果。
 
@@ -2230,13 +2273,14 @@ At this point a soft yellow light lit up the more immediate neighbourhood. Harve
 “Cats-s-s﻿—s!!” said O’Hara. He had a sort of idea that that was the right thing to say to any animal that could chase and bite.
 
 ===Chinese===
+
 「你们在这儿底下见过人吗？」奥哈拉问。
 
 「见过一回，」伦福德说，「有半打家伙下来过一回，赶上我们正喂雪貂。我们等他们进得深了，就悄悄溜了出去。他们没瞧见我们。」
 
 「看清他们是谁了吗？」
 
-「没有。太黑了。它们在这儿呢。这破地方够古怪的吧？当心椅子磕了胫骨。开灯，哈维。瞧，它们是不是*宝贝蛋*？还特别温驯。它们跟我们熟得很。也知道要开饭了。喂，奈杰尔爵士（Sir Nigel）！这位就是奈杰尔爵士。《白衣伙伴》（‘White Company’）里出来的，你知道的。别让它咬了手指头。这另一只是夏洛克·福尔摩斯（Sherlock Holmes）。」
+「没有。太黑了。它们在这儿呢。这破地方够古怪的吧？当心椅子磕了胫骨。开灯，哈维。瞧，它们是不是*宝贝蛋*？还特别温驯。它们跟我们熟得很。也知道要开饭了。喂，奈杰尔爵士（Sir Nigel）！这位就是奈杰尔爵士。《白衣伙伴》（*The White Company*）里出来的，你知道的。别让它咬了手指头。这另一只是夏洛克·福尔摩斯（Sherlock Holmes）。」
 
 「猫咪——咪！！」奥哈拉说。他模模糊糊地觉得，对任何能追能咬的动物，说这句准没错。
 
@@ -2278,9 +2322,10 @@ Harvey went more deeply into the question.
 “Not all night?” asked Harvey. He had a great respect for O’Hara, whose reputation in the school for out-of-the-way doings was considerable. In the bright lexicon of O’Hara he believed there to be no such word as “impossible.”
 
 ===Chinese===
+
 「你凭什么认为他们在这底下碰头？」他问。
 
-「俺昨儿晚上看见几个家伙从这儿溜出去。你们也说在这儿见过他们。他们要不是联盟（the League）开会，跑这底下来能有什么图头。俺想不出一个小子还能在这儿干什么别的。」
+「俺昨儿晚上看见几个家伙从这儿溜出去。你们也说在这儿见过他们。他们要不是联盟开会，跑这底下来能有什么图头。俺想不出一个小子还能在这儿干什么别的。」
 
 「兴许是养雪貂呢。」伦福德试探着说。
 
@@ -2328,9 +2373,10 @@ O’Hara waited where he was till six struck from the clock-tower, followed by t
 It was a pity, as it happened, that O’Hara left the vault when he did. Five minutes after he had gone, six shadowy forms made their way silently and in single file through the doorway of the vault, which they closed carefully behind them. The fact that it was after lockup was of small consequence. A good deal of latitude in that way was allowed at Wrykyn. It was the custom to go out, after the bell had sounded, to visit the gymnasium. In the winter and Easter terms, the gymnasium became a sort of social club. People went there with a very small intention of doing gymnastics. They went to lounge about, talking to cronies, in front of the two huge stoves which warmed the place. Occasionally, as a concession to the look of the thing, they would do an easy exercise or two on the horse or parallels, but, for the most part, they preferred the role of spectator. There was plenty to see. In one corner O’Hara and Moriarty would be sparring their nightly six rounds (in two batches of three rounds each). In another, Drummond, who was going up to Aldershot as a featherweight, would be putting in a little practice with the instructor. On the apparatus, the members of the gymnastic six, including the two experts who were to carry the school colours to Aldershot in the spring, would be performing their usual marvels. It was worth dropping into the gymnasium of an evening. In no other place in the school were so many sights to be seen.
 
 ===Chinese===
-奥哈拉在原地守到钟楼敲响六点，接着锁门的钟声响起。然后他小心翼翼地穿过椅子的丛林，小腿时不时磕在椅腿外翻处，推开那扇门，走进露天里。比起地窖供应的那款空气，外头的新鲜空气闻来分外清爽宜人。随后他跑往体育馆去会莫里亚蒂（Moriarty），心下对自己迄今侦探努力的一无所获颇感丧气。到目前为止单说辛苦，他拿得出手的成果只有衣裳上一层厚灰和一条脏领子，但他斗志满满。持久战他打得起。
 
-可惜的是，奥哈拉偏偏挑那个时候离开了地窖。他走后五分钟，六条黑影排成一路纵队，悄无声息地穿过地窖的门洞，又小心地随手把门关上。此时已过锁门时刻，这一点无关紧要。在里金（Wrykyn），这方面得到的宽纵着实不小。钟声敲过之后再出门去体育馆，是这里的惯例。冬天学期和复活节学期，体育馆便俨然成了一个社交俱乐部。人们去那儿，练体操的心思极小。他们是去闲逛的，在给这地方供暖的两只大炉子跟前跟好友闲聊。偶尔，为了照顾一下场面，他们也会在木马或双杠上做一两个轻松的动作，但多数时候，他们更乐意当看客。可看的东西有的是。一角，是奥哈拉和莫里亚蒂每晚照例的六回合对练（分两场，每场三回合）。另一角，是以羽量级身份即将赴奥尔德肖特（Aldershot）的德拉蒙德（Drummond），正跟教练加练一阵。器械上，体操六人队的队员们——包括来年春天要为学校把校队荣誉扛到奥尔德肖特去的那两位高手——正照常施展他们的绝活。傍晚时分到体育馆串个门，值。全校再没有哪个地方，能看到这么多名堂。
+奥哈拉在原地守到钟楼敲响六点，接着锁门的钟声响起。然后他小心翼翼地穿过椅子的丛林，小腿时不时磕在椅腿外翻处，推开那扇门，走进露天里。比起地窖供应的那款空气，外头的新鲜空气闻来分外清爽宜人。随后他跑往体育馆去会莫里亚蒂，心下对自己迄今侦探努力的一无所获颇感丧气。到目前为止单说辛苦，他拿得出手的成果只有衣裳上一层厚灰和一条脏领子，但他斗志满满。持久战他打得起。
+
+可惜的是，奥哈拉偏偏挑那个时候离开了地窖。他走后五分钟，六条黑影排成一路纵队，悄无声息地穿过地窖的门洞，又小心地随手把门关上。此时已过锁门时刻，这一点无关紧要。在里金，这方面得到的宽纵着实不小。钟声敲过之后再出门去体育馆，是这里的惯例。冬天学期和复活节学期，体育馆便俨然成了一个社交俱乐部。人们去那儿，练体操的心思极小。他们是去闲逛的，在给这地方供暖的两只大炉子跟前跟好友闲聊。偶尔，为了照顾一下场面，他们也会在木马或双杠上做一两个轻松的动作，但多数时候，他们更乐意当看客。可看的东西有的是。一角，是奥哈拉和莫里亚蒂每晚照例的六回合对练（分两场，每场三回合）。另一角，是以羽量级身份即将赴奥尔德肖特的德拉蒙德，正跟教练加练一阵。器械上，体操六人队的队员们——包括来年春天要为学校把校队荣誉扛到奥尔德肖特去的那两位高手——正照常施展他们的绝活。傍晚时分到体育馆串个门，值。全校再没有哪个地方，能看到这么多名堂。
 
 ===Original===
 When you were surfeited with sightseeing, you went off to your house. And this was where the peculiar beauty of the gymnasium system came in. You went up to any master who happened to be there﻿—there was always one at least﻿—and observed in suave accents, “Please, sir, can I have a paper?” Whereupon, he, taking a scrap of paper, would write upon it, “J. O. Jones (or A. B. Smith or C. D. Robinson) left gymnasium at such-and-such a time.” And, by presenting this to the menial who opened the door to you at your house, you went in rejoicing, and all was peace.
@@ -2366,7 +2412,8 @@ O’Hara had forgotten this custom, with the result that he was not at the vault
 On the evening following O’Hara’s adventure in the vaults, Barry and McTodd were in their study, getting out the tea-things. Most Wrykinians brewed in the winter and Easter terms, when the days were short and lockup early. In the summer term there were other things to do﻿—nets, which lasted till a quarter to seven (when lockup was), and the baths﻿—and brewing practically ceased. But just now it was at its height, and every evening, at a quarter past five, there might be heard in the houses the sizzling of the succulent sausage and other rare delicacies. As a rule, one or two studies would club together to brew, instead of preparing solitary banquets. This was found both more convivial and more economical. At Seymour’s, studies numbers five, six, and seven had always combined from time immemorial, and Barry, on obtaining study six, had carried on the tradition. In study five were Drummond and his friend De Bertini. In study seven, which was a smaller room and only capable of holding one person with any comfort, one James Rupert Leather-Twigg (that was his singular name, as Mr. Gilbert has it) had taken up his abode. The name of Leather-Twigg having proved, at an early date in his career, too great a mouthful for Wrykyn, he was known to his friends and acquaintances by the euphonious title of Shoeblossom. The charm about the genial Shoeblossom was that you could never tell what he was going to do next. All that you could rely on with any certainty was that it would be something which would have been better left undone.
 
 ===Chinese===
-奥哈拉在地窖里历险的第二天晚上，巴里（Barry）和麦克托德（McTodd）正在书房里往外拿茶具。冬天学期和复活节学期白昼短、锁门早，多数里金人（Wrykinians）都要烧茶。到了夏天学期，另有别的事可忙——网练要练到六点三刻（正是锁门时间），还有浴室——烧茶便几乎绝迹。可眼下正是烧茶的最旺季，每天傍晚五点一刻，各宿舍里都能听见滋滋作响的香肠和别的好些珍馐美馔。按惯例，烧茶总是三两个书房拼伙，不兴各自单开筵席。这样既热闹，又省钱，两全其美。在西摩宿舍（Seymour’s），五号、六号、七号书房自古以来就联合烧茶，巴里一住进六号书房，便把传统延续了下来。五号书房里住着德拉蒙德（Drummond）和他的朋友德·贝尔蒂尼（De Bertini）。七号书房是间小屋，舒舒服服只容得下一个人，被一位詹姆斯·鲁珀特·莱瑟-特威格（James Rupert Leather-Twigg）占了（用吉尔伯特先生（Mr. Gilbert）的话说，这便是他那独一无二的大名）。莱瑟-特威格这个姓氏，在他学生生涯早期就被证明对里金来说过于拗口，于是亲朋故旧都管他叫那个响亮动听的称号——休布洛瑟姆（Shoeblossom）。这位好性儿的休布洛瑟姆身上的妙处在于，你永远说不准他下一步要干什么。你唯一能打包票的是，那准是件不做为妙的事。
+
+奥哈拉在地窖里历险的第二天晚上，巴里和麦克托德正在书房里往外拿茶具。冬天学期和复活节学期白昼短、锁门早，多数里金人（Wrykinians）都要烧茶。到了夏天学期，另有别的事可忙——网练要练到六点三刻（正是锁门时间），还有浴室——烧茶便几乎绝迹。可眼下正是烧茶的最旺季，每天傍晚五点一刻，各宿舍里都能听见滋滋作响的香肠和别的好些珍馐美馔。按惯例，烧茶总是三两个书房拼伙，不兴各自单开筵席。这样既热闹，又省钱，两全其美。在西摩宿舍（Seymour』s），五号、六号、七号书房自古以来就联合烧茶，巴里一住进六号书房，便把传统延续了下来。五号书房里住着德拉蒙德和他的朋友德·贝尔蒂尼（De Bertini）。七号书房是间小屋，舒舒服服只容得下一个人，被一位詹姆斯·鲁珀特·莱瑟-特威格（James Rupert Leather-Twigg）占了（用吉尔伯特先生（Mr. Gilbert）的话说，这便是他那独一无二的大名）。莱瑟-特威格这个姓氏，在他学生生涯早期就被证明对里金来说过于拗口，于是亲朋故旧都管他叫那个响亮动听的称号——休布洛瑟姆（Shoeblossom）。这位好性儿的休布洛瑟姆身上的妙处在于，你永远说不准他下一步要干什么。你唯一能打包票的是，那准是件不做为妙的事。
 
 ===Original===
 It was just five o’clock when Barry and McTodd started to get things ready. They were not high enough up in the school to have fags, so that they had to do this for themselves.
@@ -2388,11 +2435,12 @@ Barry was still in football clothes. He had been out running and passing with th
 “Now construe,” said Barry, looking at the linguist with a bewildered expression. It was a source of no little inconvenience to his friends that De Bertini was so very fixed in his determination to speak English. He was a trier all the way, was De Bertini. You rarely caught him helping out his remarks with the language of his native land. It was English or nothing with him. To most of his circle it might as well have been Zulu.
 
 ===Chinese===
+
 「喂，」德拉蒙德说，「茶好了吗？」
 
 「好什么好，」巴里苦涩地答道，「照这个速度，也别指望能好了。水壶刚烧上，麦克托德那头蠢驴就一头撞上桌子，把一壶全泼在我裤子上。幸好那该死的东西还没开。我浑身都湿透了。」
 
-「趁我们等——香肠——对吧？——好主意——麦克托德，他在楼下——可是要等？不，不。让我们来。好不好？是不是这样？对吧？」伯蒂（Bertie）发表了一通明白晓畅的见解。
+「趁我们等——香肠——对吧？——好主意——麦克托德，他在楼下——可是要等？不，不。让我们来。好不好？是不是这样？对吧？」伯蒂发表了一通明白晓畅的见解。
 
 「来来，翻译翻译。」巴里说，一脸茫然地望着这位语言大师。德·贝尔蒂尼铁了心非说英语不可，这给他的朋友们添了数不清的麻烦。他可是一路死磕到底的人，这位德·贝尔蒂尼。你难得逮住他用祖国的语言给自己的话搭个台阶。在他这儿，不是英语就干脆不言语。对交游圈子里的多数人来说，那英语跟祖鲁语也差不了多少。
 
@@ -2472,11 +2520,12 @@ By the time Drummond had extinguished the mantelpiece, Barry had also done good 
 “Go up on to the roof and heave water down,” said Drummond, the strategist. “You can get out from Milton’s dormitory window. And take care not to chuck it down the wrong chimney.”
 
 ===Chinese===
+
 万物皆热而他独冷，德拉蒙德一言不发，走到壁炉台边，用一件橄榄球衫把火扑打熄灭。伯蒂正用法语飞快地自言自语。没人听得懂他在说什么，这兴许是件幸事。
 
 德拉蒙德把壁炉台的火扑灭时，巴里也战果颇丰，用火钩把火捣进了炉膛。麦克托德此前一直站在屋子最远的角落里，茫然地对着万物张嘴呆看，这时也行动起来了。多半是习惯的力量提醒他，打翻水壶的时候到了。反正他是打翻了——大半泼进炉膛里那团烧得正旺的火堆，剩下的泼在巴里身上。书房有史以来不得不忍受的最大、最可憎的一股气味，登时直冲众人的鼻孔。书房里的火这下灭了，烟囱里的火却还在欢快地烧着。
 
-「上屋顶，往烟囱里灌水，」战略家德拉蒙德说，「可以从弥尔顿（Milton）宿舍的寝室窗户爬出去。留神别浇错了烟囱。」
+「上屋顶，往烟囱里灌水，」战略家德拉蒙德说，「可以从弥尔顿宿舍的寝室窗户爬出去。留神别浇错了烟囱。」
 
 ===Original===
 Barry was starting for the door to carry out these excellent instructions, when it flew open.
@@ -2510,6 +2559,7 @@ The silence was broken by a hollow, sepulchral voice with a strong Cockney accen
 Shoeblossom collapsed into a chair, and began to sob feebly.
 
 ===Chinese===
+
 巴里去了。不一会儿，炉膛里哗啦一响，宣告无畏的赫伯特正干得热火朝天。接着又是一下，又一下。随后停顿了。西摩先生想抬头看看火灭了没有。他俯身朝黑暗里张望，就在他凝望的当口，第四桶水哗啦浇了下来，还带着一路搭伴而下的旅伴——煤烟。西摩先生踉跄后退，浑身乌黑，滴滴答答淌着水。书房里死一般沉寂。休布洛瑟姆的脸抽搐个不停，有目共睹。
 
 打破沉寂的是一个空洞洞、坟腔儿一般的声音，带着浓重的伦敦土腔。
@@ -2517,8 +2567,6 @@ Shoeblossom collapsed into a chair, and began to sob feebly.
 「您瞧见有没有水下来吗，先生？」那声音说。
 
 休布洛瑟姆瘫进椅子里，开始有气无力地抽噎。
-
----
 
 ===Original===
 “﻿—disgraceful﻿ ﻿… scandalous﻿ ﻿… get *up*, Leather-Twigg﻿ ﻿… not to be trusted﻿ ﻿… *babies﻿*… three hundred lines, Leather-Twigg﻿ ﻿… abominable﻿ ﻿… surprised﻿ ﻿… ought to be ashamed of yourselves﻿ ﻿… *double*, Leather-Twigg﻿ ﻿… not fit to have studies﻿ ﻿… atrocious﻿ ﻿… —”
@@ -2548,13 +2596,14 @@ It is this indomitable gift of looking on the bright side that makes us Englishm
 
 正是这种专往好处想的不屈天赋，造就了我们英国人的今天。
 
-## XI The House-Matches / 十一、宿舍联赛
+## XI The House-Matches / 第十一章 宿舍联赛
 
 ===Original===
 It was something of a consolation to Barry and his friends—at any rate, to Barry and Drummond—that directly after they had been evicted from their study, the house-matches began. Except for the Ripton match, the house-matches were the most important event of the Easter term. Even the sports at the beginning of April were productive of less excitement. There were twelve houses at Wrykyn, and they played on the “knocking-out” system. To be beaten once meant that a house was no longer eligible for the competition. It could play “friendlies” as much as it liked, but, play it never so wisely, it could not lift the cup. Thus it often happened that a weak house, by fluking a victory over a strong rival, found itself, much to its surprise, in the semifinal, or sometimes even in the final. This was rarer at football than at cricket, for at football the better team generally wins.
 
 ===Chinese===
-对巴里和他的朋友们——至少对巴里和德拉蒙德（Drummond）来说——多少是种安慰：他们刚被逐出书房，宿舍联赛就开始了。除里普顿一战外，宿舍联赛是复活节学期最要紧的大事，连四月初的运动会都不及它热闹。里金有十二个宿舍，打的是淘汰制。输掉一场，那个宿舍便失去了竞逐资格。往后尽可以爱打多少「友谊赛」打多少，可任凭打得再精明，也举不起奖杯了。于是常有这样的事：一个弱队侥幸赢了个强敌，惊愕地发现自己已站进半决赛，有时甚至进了决赛。这种事橄榄球比板球少见，因为橄榄球总是较强的队赢。
+
+对巴里和他的朋友们——至少对巴里和德拉蒙德来说——多少是种安慰：他们刚被逐出书房，宿舍联赛就开始了。除里普顿一战外，宿舍联赛是复活节学期最要紧的大事，连四月初的运动会都不及它热闹。里金有十二个宿舍，打的是淘汰制。输掉一场，那个宿舍便失去了竞逐资格。往后尽可以爱打多少「友谊赛」打多少，可任凭打得再精明，也举不起奖杯了。于是常有这样的事：一个弱队侥幸赢了个强敌，惊愕地发现自己已站进半决赛，有时甚至进了决赛。这种事橄榄球比板球少见，因为橄榄球总是较强的队赢。
 
 ===Original===
 The favourites this year were Donaldson’s, though some fancied Seymour’s. Donaldson’s had Trevor, whose leadership was worth almost more than his play. In no other house was training so rigid. You could tell a Donaldson’s man, if he was in his house-team, at a glance. If you saw a man eating oatmeal biscuits in the shop, and eyeing wistfully the while the stacks of buns and pastry, you could put him down as a Donaldsonite without further evidence. The captains of the other houses used to prescribe a certain amount of self-abnegation in the matter of food, but Trevor left his men barely enough to support life—enough, that is, of the things that are really worth eating. The consequence was that Donaldson’s would turn out for an important match all muscle and bone, and on such occasions it was bad for those of their opponents who had been taking life more easily. Besides Trevor they had Clowes, and had had bad luck in not having Paget. Had Paget stopped, no other house could have looked at them. But by his departure, the strength of the team had become more nearly on a level with that of Seymour’s.
@@ -2582,11 +2631,12 @@ They were watching Seymour’s pile up an immense score against a scratch team g
 The game continued. Barry scored a third try.
 
 ===Chinese===
+
 特雷弗早早就得出了这个结论。「只要能赢西摩，我们就能捧杯。」他对克劳斯说。
 
 「咱们得把看家本领全使出来。」克劳斯答道。
 
-两人正看西摩宿舍对一支由某位教员拼凑的临时队大把捞分。第一轮已经打完。唐纳森赢了坦普勒宿舍（Templar’s），西摩赢了学校宿舍。坦普勒比校舍略强，唐纳森赢他们的比分也比西摩那场刷出来的更大。但特雷弗和克劳斯都不愿由此占卜什么。西摩下半场踢得松；唐纳森则从头到尾咬牙硬打。
+两人正看西摩宿舍对一支由某位教员拼凑的临时队大把捞分。第一轮已经打完。唐纳森赢了坦普勒宿舍（Templar』s），西摩赢了学校宿舍。坦普勒比校舍略强，唐纳森赢他们的比分也比西摩那场刷出来的更大。但特雷弗和克劳斯都不愿由此占卜什么。西摩下半场踢得松；唐纳森则从头到尾咬牙硬打。
 
 「这已是兰德-布朗的第四次达阵了。」克劳斯说。这时二队的那位翼锋绕过人群，在角旗处得分。
 
@@ -2612,7 +2662,8 @@ The game continued. Barry scored a third try.
 “Oh, we ought to be all right, whichever wins.”
 
 ===Chinese===
-「下一轮我们抽到对阿普尔比宿舍（Appleby’s），」特雷弗说，「对付他们不在话下。」
+
+「下一轮我们抽到对阿普尔比宿舍（Appleby』s），」特雷弗说，「对付他们不在话下。」
 
 「什么时候？」
 
@@ -2746,9 +2797,10 @@ Shoeblossom sat disconsolately on the table in the senior day-room. He was not h
 He felt very lonely and dismal. He was not a man with many friends. In fact, Barry and the other three were almost the only members of the house with whom he was on speaking-terms. And of these four he saw very little. Drummond and Barry were always out of doors or over at the gymnasium, and as for McTodd and De Bertini, it was not worth while talking to the one, and impossible to talk to the other. No wonder Shoeblossom felt dull. Once Barry and Drummond had taken him over to the gymnasium with them, but this had bored him worse than ever. They had been hard at it all the time﻿—for, unlike a good many of the school, they went to the gymnasium for business, not to lounge﻿—and he had had to sit about watching them. And watching gymnastics was one of the things he most loathed. Since then he had refused to go.
 
 ===Chinese===
-休布洛瑟姆（Shoeblossom）郁郁寡欢地坐在高年级活动室的桌子上。流放的日子不好过。在高年级活动室里烧茶，纯属一场庸俗的混战，全无书房里那种种教化人心的妙处。你得为一个炉边位置搏杀，抢到手了还未必守得住；没有半点清静可言；那帮家伙永远在扭打混战，你想安安静静连读十分钟书都不可能，保准有哪个蠢驴朝你扔坐垫，或者把煤气灯拧灭。总之，休布洛瑟姆渴念着自己书房里的安宁，衷心盼着西摩先生（Mr. Seymour）收回那道放逐令。他最反对的首先是没法读书。五号、六号、七号书房的原主人们如今改换了门庭，烧茶改成去学校小卖部。这更费钱，也远不如从前舒坦——书房茶会自有一股别处再也寻不着的诗意——但也凑合用了，而他抱怨最多的倒还不在这上头。他恨的是不得不活在一座斗熊场里。因为休布洛瑟姆是个情绪起落的人。给他两三个投缘的伙伴撑腰，他也能以布尔蒂丘德先生（Mr. Bultitude）（变回原形之后）那般的*放纵*统领狂欢。可他喜欢自己挑选同伙，而高年级活动室里那些活宝对他没有吸引力。他们的智力不够格。在他神志清明的间歇里，他习惯摆出近乎过分的庄重体面。不策划什么伤天害理的胡闹时，休布洛瑟姆俨然一位好学的老绅士。他喜欢窝在一张舒服的椅子里读书。正是在高年级活动室里做不成这件事，才引得他动脑筋另觅一处可以安身的港湾。若是夏天，他会带上一本书上板球场或丘原，就着一袋樱桃，稳稳当当读上一阵。可寒暑表正低，那可行不通。
 
-他感到说不出的孤单凄凉。他这人朋友不多。事实上，巴里（Barry）和另外三个几乎是他在这宿舍里仅有的说得上话的人。而这四位他又难得见到。德拉蒙德（Drummond）和巴里总在户外，或者泡在体育馆那边；至于麦克托德（McTodd）和德·贝尔蒂尼，一个不值得跟他说话，一个没法跟他说话。也难怪休布洛瑟姆觉得无聊。巴里和德拉蒙德有一回带他去过体育馆，可那次把他闷得更凶。两人从头到尾练得热火朝天——他们跟学校里不少人不一样，去体育馆是办公事，不是去闲逛的——他只得干坐在一旁看。而观看体操恰恰是他最痛恨的事情之一。打那以后他就不肯去了。
+休布洛瑟姆郁郁寡欢地坐在高年级活动室的桌子上。流放的日子不好过。在高年级活动室里烧茶，纯属一场庸俗的混战，全无书房里那种种教化人心的妙处。你得为一个炉边位置搏杀，抢到手了还未必守得住；没有半点清静可言；那帮家伙永远在扭打混战，你想安安静静连读十分钟书都不可能，保准有哪个蠢驴朝你扔坐垫，或者把煤气灯拧灭。总之，休布洛瑟姆渴念着自己书房里的安宁，衷心盼着西摩先生收回那道放逐令。他最反对的首先是没法读书。五号、六号、七号书房的原主人们如今改换了门庭，烧茶改成去学校小卖部。这更费钱，也远不如从前舒坦——书房茶会自有一股别处再也寻不着的诗意——但也凑合用了，而他抱怨最多的倒还不在这上头。他恨的是不得不活在一座斗熊场里。因为休布洛瑟姆是个情绪起落的人。给他两三个投缘的伙伴撑腰，他也能以布尔蒂丘德先生（Mr. Bultitude）（变回原形之后）那般的*放纵*统领狂欢。可他喜欢自己挑选同伙，而高年级活动室里那些活宝对他没有吸引力。他们的智力不够格。在他神志清明的间歇里，他习惯摆出近乎过分的庄重体面。不策划什么伤天害理的胡闹时，休布洛瑟姆俨然一位好学的老绅士。他喜欢窝在一张舒服的椅子里读书。正是在高年级活动室里做不成这件事，才引得他动脑筋另觅一处可以安身的港湾。若是夏天，他会带上一本书上板球场或丘原，就着一袋樱桃，稳稳当当读上一阵。可寒暑表正低，那可行不通。
+
+他感到说不出的孤单凄凉。他这人朋友不多。事实上，巴里和另外三个几乎是他在这宿舍里仅有的说得上话的人。而这四位他又难得见到。德拉蒙德和巴里总在户外，或者泡在体育馆那边；至于麦克托德和德·贝尔蒂尼，一个不值得跟他说话，一个没法跟他说话。也难怪休布洛瑟姆觉得无聊。巴里和德拉蒙德有一回带他去过体育馆，可那次把他闷得更凶。两人从头到尾练得热火朝天——他们跟学校里不少人不一样，去体育馆是办公事，不是去闲逛的——他只得干坐在一旁看。而观看体操恰恰是他最痛恨的事情之一。打那以后他就不肯去了。
 
 ===Original===
 That night matters came to a head. Just as he had settled down to read, somebody, in flinging a cushion across the room, brought down the gas apparatus with a run, and before light was once more restored it was teatime. After that there was preparation, which lasted for two hours, and by the time he had to go to bed he had not been able to read a single page of the enthralling work with which he was at present occupied.
@@ -2766,9 +2818,10 @@ Then he was struck with another brilliant idea. It is a curious thing about idea
 He had brought his book up with him on coming to bed, on the chance that he might have time to read a page or two if he woke up early. (He had always been doubtful about that man Jasper. For one thing, he had been seen pawning the old gentleman’s watch on the afternoon of the murder, which was a suspicious circumstance, and then he was not a nice character at all, and just the sort of man who would be likely to murder old gentlemen in woods.) He waited till Mr. Seymour had paid his nightly visit﻿—he went the round of the dormitories at about eleven﻿—and then he chuckled gently. If Mill, the dormitory prefect, was awake, the chuckle would make him speak, for Mill was of a suspicious nature, and believed that it was only his unintermitted vigilance which prevented the dormitory ragging all night.
 
 ===Chinese===
+
 紧接着他又被第二个妙主意砸中了。主意这东西真是奇妙。一个多月也逮不着一个，然后忽啦一大群涌来，个个精彩。他想，干吗不打上一盏遮光提灯，到自己书房里去读？他有遮光提灯。那是假期最后一天在家里四处乱放着的东西里捡的，顺手带来了学校。每逢假期将尽，他照例要在家里转上一圈，顺手收些无主的小物件，日后未必用得着，也未必用不着。这学期他带回来一只古怪的金属花瓶（看着像印度货，多半是前年在伯明翰造的）、两枚旧钱币（对世上任何人——包括他自己——都毫无用处），还有这盏遮光提灯。它此刻正安卧在他书房里最靠窗的那口柜子里。
 
-上床时他把书随身带了上来，碰运气想着万一醒得早，兴许能读上一两页。（他对贾斯珀这个人一直疑心重重。一来，案发当天下午有人瞧见他典当了老绅士的表，这情形可疑得很；二来，这人也压根不是个好角色，正是那种会在林子里谋害老绅士的料。）他等西摩先生查完夜——他十一点光景挨个儿巡视寝室——然后轻轻咯咯笑了一声。要是寝室级长米尔（Mill）醒着，这一声笑准会叫他出声，因为米尔生性多疑，坚信全靠自己时刻不懈的警惕，才镇得这间寝室没闹个通宵。
+上床时他把书随身带了上来，碰运气想着万一醒得早，兴许能读上一两页。（他对贾斯珀这个人一直疑心重重。一来，案发当天下午有人瞧见他典当了老绅士的表，这情形可疑得很；二来，这人也压根不是个好角色，正是那种会在林子里谋害老绅士的料。）他等西摩先生查完夜——他十一点光景挨个儿巡视寝室——然后轻轻咯咯笑了一声。要是寝室级长米尔醒着，这一声笑准会叫他出声，因为米尔生性多疑，坚信全靠自己时刻不懈的警惕，才镇得这间寝室没闹个通宵。
 
 ===Original===
 Mill *was* awake.
@@ -2826,13 +2879,12 @@ The figure passed quite close to him as he stood glued against the wall, and he 
 He jumped into bed and lay down, having first plunged the lantern bodily into his jug to extinguish it. Its indignant hiss had scarcely died away when Mr. Seymour appeared at the door. It had occurred to Mr. Seymour that he had smelt something very much out of the ordinary in Shoeblossom’s study, a smell uncommonly like that of hot tin. And a suspicion dawned on him that Shoeblossom had been in there with a dark lantern. He had come to the dormitory to confirm his suspicions. But a glance showed him how unjust they had been. There was Shoeblossom fast asleep. Mr. Seymour therefore followed the excellent example of my Lord Tomnoddy on a celebrated occasion, and went off to bed.
 
 ===Chinese===
-路过弥尔顿（Milton）的书房时，一条白影从里面滑了出来。休布洛瑟姆那吓僵的脑子里，霎时涌进了平生读过听过的一切鬼怪传说。他巴望自己安稳躺在床上。他巴望自己从没下过床。他巴望自己这一辈子活得更端正更高尚。他巴望自己压根没生下来过。
+
+路过弥尔顿的书房时，一条白影从里面滑了出来。休布洛瑟姆那吓僵的脑子里，霎时涌进了平生读过听过的一切鬼怪传说。他巴望自己安稳躺在床上。他巴望自己从没下过床。他巴望自己这一辈子活得更端正更高尚。他巴望自己压根没生下来过。
 
 他贴墙钉在那儿，那白影擦身而过，他眼看着它隐没进对面那间寝室——里格比（Rigby）是那间的级长。想到自己方才那副惊惶，他脸上发烧。不过是有人跟他玩着同一套把戏罢了。
 
 他先把提灯整个按进水罐里灭掉，然后跳上床躺下。铁皮发出的愤怒嘶声还没完全消停，西摩先生已出现在门口。西摩先生忽然想起，休布洛瑟姆书房里有股很不寻常的气味，一股酷似烧热的铁皮的味儿。他心头升起一丝怀疑：休布洛瑟姆一直待在里头，就着遮光提灯。他是来寝室验证疑心的。可一眼望去，疑心显得多么不公道。休布洛瑟姆正酣睡着呢。西摩先生于是效法汤诺迪勋爵（my Lord Tomnoddy）在著名一幕中的光辉榜样，径自睡觉去了。
-
----
 
 ===Original===
 It was the custom for the captain of football at Wrykyn to select and publish the team for the Ripton match a week before the day on which it was to be played. On the evening after the Nomads’ match, Trevor was sitting in his study writing out the names, when there came a knock at the door, and his fag entered with a letter.
@@ -2848,19 +2900,20 @@ It was.
 He read it, and gasped. The worst had happened. The gold bat was in the hands of the enemy.
 
 ===Chinese===
-里金（Wrykyn）的惯例是：橄榄球队长要在里普顿（Ripton）比赛开打前一个星期选定并公布出场名单。游牧人队（the Nomads）一战的那个晚上，特雷弗（Trevor）正坐在书房里誊写名单，忽听有人敲门，他的跑腿生拿着一封信进来了。
+
+里金的惯例是：橄榄球队长要在里普顿比赛开打前一个星期选定并公布出场名单。游牧人队（the Nomads）一战的那个晚上，特雷弗正坐在书房里誊写名单，忽听有人敲门，他的跑腿生拿着一封信进来了。
 
 「刚到的，特雷弗。」他说。
 
 「好。搁下吧。」
 
-跑腿生出了屋。特雷弗拾起信。这手迹他眼生。字是印出来的。他猛然想起，从前他也收到过一封这样写的信——联盟（the League）寄来的关于巴里的那封。这封，莫非也出自同一处？他拆开了。
+跑腿生出了屋。特雷弗拾起信。这手迹他眼生。字是印出来的。他猛然想起，从前他也收到过一封这样写的信——联盟寄来的关于巴里的那封。这封，莫非也出自同一处？他拆开了。
 
 果然。
 
 他读完，倒抽一口冷气。最坏的情形发生了。金色球棒落入了敌手。
 
-## XIII Victim Number Three / 第三号受害者
+## XIII Victim Number Three / 第十三章 第三号受害者
 
 ===Original===
 “With reference to our last communication,” ran the letter﻿—the writer evidently believed in the commercial style﻿—“it may interest you to know that the bat you lost by the statue on the night of the 26th of January has come into our possession. *We observe that Barry is still playing for the first fifteen.*”
@@ -2870,9 +2923,10 @@ He read it, and gasped. The worst had happened. The gold bat was in the hands of
 He went on writing the names for the Ripton match. The last name on the list was Barry’s.
 
 ===Chinese===
-“续我方上次函告，”信上写道——写信人显然信奉商业书信体——“您或许乐于知悉：您一月二十六日夜间在雕像旁遗失的球棒，现已归入我方手中。*我们注意到，巴里仍在一队出赛。*”
 
-“而且还要继续打下去，打得漂亮着呢。”特雷弗咕哝道，恶狠狠地把信纸揉成一团。
+「续我方上次函告，」信上写道——写信人显然信奉商业书信体——「您或许乐于知悉：您一月二十六日夜间在雕像旁遗失的球棒，现已归入我方手中。*我们注意到，巴里仍在一队出赛。*」
+
+「而且还要继续打下去，打得漂亮着呢。」特雷弗咕哝道，恶狠狠地把信纸揉成一团。
 
 他接着写对里普顿一战的名单。名单上最后一个名字，是巴里。
 
@@ -2896,13 +2950,14 @@ Clowes remarked somewhat tritely that business was business.
 “Besides,” he went on, “you’re assuming that the thing this letter hints at will really come off. I don’t think it will. A man would have to be such an awful blackguard to go as low as that. The least grain of decency in him would stop him. I can imagine a man threatening to do it as a piece of bluff﻿—by the way, the letter doesn’t actually say anything of the sort, though I suppose it hints at it﻿—but I can’t imagine anybody out of a melodrama doing it.”
 
 ===Chinese===
+
 克劳斯听完全部原委、看过那封信，毫不犹豫地投票赞成正确的路线。哪怕要开除五十个疯疯癫癫的爱尔兰人，对里普顿这一战也必须上巴里。他是最合适的人，非上不可。
 
-“我也是这么想的，”特雷弗说，“不过对奥哈拉可够呛。”
+「我也是这么想的，」特雷弗说，「不过对奥哈拉可够呛。」
 
 克劳斯说了句略显老套的话：公事是公事。
 
-“再说了，”他接着讲，“你这等于认定信里暗示的事真会发生。我看不会。一个人得坏到什么份上，才堕落到那一步。只要他身上还剩一星半点的体面，就不会干。我能想象有人拿这个当恐吓使——顺带说一句，信里其实并没明说，顶多是暗示——可我想象不出哪个现实中的人会真干，那得是情节剧里的角色。”
+「再说了，」他接着讲，「你这等于认定信里暗示的事真会发生。我看不会。一个人得坏到什么份上，才堕落到那一步。只要他身上还剩一星半点的体面，就不会干。我能想象有人拿这个当恐吓使——顺带说一句，信里其实并没明说，顶多是暗示——可我想象不出哪个现实中的人会真干，那得是情节剧里的角色。」
 
 ===Original===
 “You can never tell,” said Trevor. He felt that this was but an outside chance. The forbearance of one’s antagonist is but a poor thing to trust to at the best of times.
@@ -2918,17 +2973,18 @@ Clowes remarked somewhat tritely that business was business.
 “Certainly. He’s the best man.”
 
 ===Chinese===
-“这可说不准。”特雷弗说。他觉得那终归只是个万一。对手的克制，往好里说也是靠不住的东西。
 
-“你打算告诉奥哈拉吗？”克劳斯问。
+「这可说不准。」特雷弗说。他觉得那终归只是个万一。对手的克制，往好里说也是靠不住的东西。
 
-“我看没好处。你会吗？”
+「你打算告诉奥哈拉吗？」克劳斯问。
 
-“不会。他无能为力，只会让他煎熬。要我说，比这更难受的事不多：一天天提心吊胆，不知道未来十二个小时内会不会被开除。别告诉他。”
+「我看没好处。你会吗？」
 
-“我不告诉。巴里照样打里普顿。”
+「不会。他无能为力，只会让他煎熬。要我说，比这更难受的事不多：一天天提心吊胆，不知道未来十二个小时内会不会被开除。别告诉他。」
 
-“当然。他是最合适的人。”
+「我不告诉。巴里照样打里普顿。」
+
+「当然。他是最合适的人。」
 
 ===Original===
 “I’m going over to Seymour’s now,” said Trevor, after a pause, “to see Milton. We’ve drawn Seymour’s in the next round of the house-matches. I suppose you knew. I want to get it over before the Ripton match, for several reasons. About half the fifteen are playing on one side or the other, and it’ll give them a good chance of getting fit. Running and passing is all right, but a good, hard game’s the thing for putting you into form. And then I was thinking that, as the side that loses, whichever it is﻿—”
@@ -2944,17 +3000,18 @@ Clowes remarked somewhat tritely that business was business.
 “It would do splendidly. It’ll be a good match. For all practical purposes, of course, it’s the final. If we beat Seymour’s, I don’t think the others will trouble us much.”
 
 ===Chinese===
-“我现在就去西摩宿舍，”略停了停，特雷弗说，“去见弥尔顿。宿舍赛下一轮咱们抽到了西摩。你大概知道了。我想赶在里普顿比赛之前把这场打完，理由有好几条。一队里约有一半人分在这两边参赛，正好让他们把状态练出来。跑动传球固然要紧，可要进入竞技状态，还得靠一场硬碰硬的好球。另外我又想，输的那一方，不管是哪边——”
 
-“自然是西摩输。”
+「我现在就去西摩宿舍，」略停了停，特雷弗说，「去见弥尔顿。宿舍赛下一轮咱们抽到了西摩。你大概知道了。我想赶在里普顿比赛之前把这场打完，理由有好几条。一队里约有一半人分在这两边参赛，正好让他们把状态练出来。跑动传球固然要紧，可要进入竞技状态，还得靠一场硬碰硬的好球。另外我又想，输的那一方，不管是哪边——」
 
-“但愿如此。嗯，输了球他们准会窝一肚子火，到了星期六必定加倍卖力，好安慰自己丢掉银杯的创伤。”
+「自然是西摩输。」
 
-“好家伙，好深的心机！”克劳斯说，“你什么都算到了。那打算哪天打？”
+「但愿如此。嗯，输了球他们准会窝一肚子火，到了星期六必定加倍卖力，好安慰自己丢掉银杯的创伤。」
 
-“星期三我看不错。你说呢？”
+「好家伙，好深的心机！」克劳斯说，「你什么都算到了。那打算哪天打？」
 
-“再好不过。会是一场好球。实际上，这就是决赛了。咱们要是赢了西摩，别的宿舍我看都构不成威胁。”
+「星期三我看不错。你说呢？」
+
+「再好不过。会是一场好球。实际上，这就是决赛了。咱们要是赢了西摩，别的宿舍我看都构不成威胁。」
 
 ===Original===
 There was just time to see Milton before lockup. Trevor ran across to Seymour’s, and went up to his study.
@@ -2968,15 +3025,16 @@ Trevor recognised the symptoms. He had had experience.
 “You don’t mean to say they’ve been at you, too!” he cried.
 
 ===Chinese===
+
 锁门前刚好还来得及见弥尔顿一面。特雷弗一路小跑奔向西摩宿舍，上楼进了他的书房。
 
-“进来。”弥尔顿应着敲门声说。
+「进来。」弥尔顿应着敲门声说。
 
 特雷弗走进去，惊讶地呆立当场：自上次来访，这地方的模样已面目全非。原本挂满照片的墙壁，光秃秃的。弥尔顿坐在炉火前，哀伤地凝视着一堆形同废纸板的东西。
 
 特雷弗认出了这些症状。他有过来人的经验。
 
-“你可别说，连你也让他们光顾了！”他喊道。
+「你可别说，连你也让他们光顾了！」他喊道。
 
 ===Original===
 Milton’s normally cheerful face was thunderous and gloomy.
@@ -2990,15 +3048,16 @@ Milton looked surprised.
 “*Again?*” he said, “where did *you* hear of the League? This is the first time I’ve heard of its existence, whatever it is. What is the confounded thing, and why on earth have they played the fool here? What’s the meaning of this bally rot?”
 
 ===Chinese===
+
 弥尔顿平日乐呵呵的脸，此刻乌云密布。
 
-“可不是。我正在想，该怎么收拾捣乱的那家伙。”
+「可不是。我正在想，该怎么收拾捣乱的那家伙。」
 
-“我猜又是联盟干的？”
+「我猜又是联盟干的？」
 
 弥尔顿一脸诧异。
 
-“*又*？”他说，“你*打哪儿*听说联盟的？这玩意儿到底是个啥，我头一回听说它存在。这该死的东西究竟是什么，他们跑我这里撒什么疯？这堆破烂玩意儿是什么意思？”
+「*又*？」他说，「你*打哪儿*听说联盟的？这玩意儿到底是个啥，我头一回听说它存在。这该死的东西究竟是什么，他们跑我这里撒什么疯？这堆破烂玩意儿是什么意思？」
 
 ===Original===
 He exhibited one of the variety of cards of which Trevor had already seen two specimens. Trevor explained briefly the style and nature of the League, and mentioned that his study also had been wrecked.
@@ -3014,17 +3073,18 @@ He exhibited one of the variety of cards of which Trevor had already seen two sp
 “I tell you what it is, Trevor, old chap,” said Milton, with great solemnity, “there’s a lunatic in the school. That’s what I make of it. A lunatic whose form of madness is wrecking studies.”
 
 ===Chinese===
+
 他亮出一张卡片——这类东西，特雷弗已经见过两张样品。特雷弗简略说明了联盟的风格与性质，并提到自己的书房也遭了洗劫。
 
-“你的书房？奇了，他们跟你有什么仇？”
+「你的书房？奇了，他们跟你有什么仇？」
 
-“不知道。”特雷弗说。提起自己收到的那些信，不会有任何好处。
+「不知道。」特雷弗说。提起自己收到的那些信，不会有任何好处。
 
-“他们撕你的照片了吗？”
+「他们撕你的照片了吗？」
 
-“一张不剩。”
+「一张不剩。」
 
-“我跟你讲，特雷弗，老伙计，”弥尔顿极为郑重地说，“学校里出了个疯子。这就是我的结论。一个以捣毁书房为疯病形式的疯子。”
+「我跟你讲，特雷弗，老伙计，」弥尔顿极为郑重地说，「学校里出了个疯子。这就是我的结论。一个以捣毁书房为疯病形式的疯子。」
 
 ===Original===
 “But the same chap couldn’t have done yours and mine. It must have been a Donaldson’s fellow who did mine, and one of your chaps who did yours and Mill’s.”
@@ -3034,11 +3094,12 @@ He exhibited one of the variety of cards of which Trevor had already seen two sp
 “Yes. One of those cards was tied to a chair, but Clowes took it away before anybody saw it.”
 
 ===Chinese===
-“可干你我两家的不可能是同一个家伙。洗劫我院子的必是唐纳森的人，干你和米尔这票的必是你们自己人。”
 
-“米尔的？天哪，可不是嘛。我竟没想到。那也是联盟干的喽？”
+「可干你我两家的不可能是同一个家伙。洗劫我院子的必是唐纳森的人，干你和米尔这票的必是你们自己人。」
 
-“是。有一张卡片就拴在椅子上，不过克劳斯赶在别人看见之前把它拿走了。”
+「米尔的？天哪，可不是嘛。我竟没想到。那也是联盟干的喽？」
+
+「是。有一张卡片就拴在椅子上，不过克劳斯赶在别人看见之前把它拿走了。」
 
 ===Original===
 Milton returned to the details of the disaster.
@@ -3050,13 +3111,14 @@ Milton returned to the details of the disaster.
 “So there was here,” said Milton, mournfully. “Gallons.”
 
 ===Chinese===
+
 弥尔顿重新回到这场灾难的细节上来。
 
-“你屋里洒墨水了吗？”
+「你屋里洒墨水了吗？」
 
-“论品脱。”特雷弗简短地说。这话题令人痛心。
+「论品脱。」特雷弗简短地说。这话题令人痛心。
 
-“这儿也是。”弥尔顿悲切地说，“论加仑。”
+「这儿也是。」弥尔顿悲切地说，「论加仑。」
 
 ===Original===
 There was silence for a while, each pondering over his wrongs.
@@ -3066,9 +3128,10 @@ There was silence for a while, each pondering over his wrongs.
 Trevor said he had seen one similar spectacle.
 
 ===Chinese===
+
 一时沉默，两人各自咀嚼着自己的血泪账。
 
-“论加仑。”弥尔顿又说了一遍，“我这蠢货，竟然在这儿存了满满一大罐，让他们用了个精光，一滴不剩。你没见过那阵仗。”
+「论加仑。」弥尔顿又说了一遍，「我这蠢货，竟然在这儿存了满满一大罐，让他们用了个精光，一滴不剩。你没见过那阵仗。」
 
 特雷弗说自己也见过一场类似的景观。
 
@@ -3080,11 +3143,12 @@ Trevor said he wished so, too.
 “There was one of Mrs. Patrick Campbell,” Milton continued in heartrending tones, “which was torn into sixteen pieces. I counted them. There they are on the mantelpiece. And there was one of Little Tich” (here he almost broke down), “which was so covered with ink that for half an hour I couldn’t recognise it. Fact.”
 
 ===Chinese===
-“还有我的照片！记得我给你看的那些吗？全毁了。叫刀子划的。有几张撕成两半。我多想知道是谁干的。”
+
+「还有我的照片！记得我给你看的那些吗？全毁了。叫刀子划的。有几张撕成两半。我多想知道是谁干的。」
 
 特雷弗说他也很想知道。
 
-“有一张帕特里克·坎贝尔夫人（Mrs. Patrick Campbell）的，”弥尔顿用摧人心肝的声调继续说，“被撕成了十六片。我数过。就搁在壁炉台上。还有一张小蒂奇的——说到这里他几乎崩溃——整个糊满墨水，我足足认了半个钟头才认出来。真的。”
+「有一张帕特里克·坎贝尔夫人（Mrs. Patrick Campbell）的，」弥尔顿用摧人心肝的声调继续说，「被撕成了十六片。我数过。就搁在壁炉台上。还有一张小蒂奇的——说到这里他几乎崩溃——整个糊满墨水，我足足认了半个钟头才认出来。真的。」
 
 ===Original===
 Trevor nodded sympathetically.
@@ -3098,15 +3162,16 @@ There was another silence. Trevor felt it would be almost an outrage to discuss 
 “I feel as if I could never play again,” interrupted Milton. “You’d hardly believe the amount of blotting-paper I’ve used today. It must have been a lunatic, Dick, old man.”
 
 ===Chinese===
+
 特雷弗同情地点头。
 
-“是啊，”弥尔顿说，“泡透了。”
+「是啊，」弥尔顿说，「泡透了。」
 
 又是一阵沉默。同一位伤心至此的人讨论宿舍赛日期这种乏味题目，特雷弗觉得近乎残忍。可时间在飞逝，锁门将近。
 
-“你愿不愿意打——”他开口。
+「你愿不愿意打——」他开口。
 
-“我觉得我这辈子再也打不了球了。”弥尔顿打断他，“你简直没法相信我今天用掉了多少吸墨纸。准是个疯子干的，迪克，老伙计。”
+「我觉得我这辈子再也打不了球了。」弥尔顿打断他，「你简直没法相信我今天用掉了多少吸墨纸。准是个疯子干的，迪克，老伙计。」
 
 ===Original===
 When Milton called Trevor “Dick,” it was a sign that he was moved. When he called him “Dick, old man,” it gave evidence of an internal upheaval without parallel.
@@ -3116,11 +3181,12 @@ When Milton called Trevor “Dick,” it was a sign that he was moved. When he c
 “How do you account for the printed card from the League?”
 
 ===Chinese===
-弥尔顿管特雷弗叫“迪克”，就是他心绪激动的标志。管他叫“迪克，老伙计”，则证明他内里正经历着一场史无前例的大动荡。
 
-“你想啊，不是疯子，谁会半夜爬起来去捣毁别人的书房？这一切都发生在昨夜十一点到今早七点之间。我十一点上床，七点再下来，这儿已成了一片废墟。准是个疯子。”
+弥尔顿管特雷弗叫「迪克」，就是他心绪激动的标志。管他叫「迪克，老伙计」，则证明他内里正经历着一场史无前例的大动荡。
 
-“那联盟的油印卡片，你怎么解释？”
+「你想啊，不是疯子，谁会半夜爬起来去捣毁别人的书房？这一切都发生在昨夜十一点到今早七点之间。我十一点上床，七点再下来，这儿已成了一片废墟。准是个疯子。」
+
+「那联盟的油印卡片，你怎么解释？」
 
 ===Original===
 Milton murmured something about madmen’s cunning and diverting suspicion, and relapsed into silence. Trevor seized the opportunity to make the proposal he had come to make, that Donaldson’s v. Seymour’s should be played on the following Wednesday.
@@ -3130,11 +3196,12 @@ Milton agreed listlessly.
 “Just where you’re standing,” he said, “I found a photograph of Sir Henry Irving so slashed about that I thought at first it was Huntley Wright in *San Toy*.”
 
 ===Chinese===
+
 弥尔顿咕哝了几句疯子的狡诈与转移嫌疑之类，重新陷入沉默。特雷弗抓住时机，提出了他此行要提的动议：唐纳森对西摩之战定在下周三。
 
 弥尔顿无精打采地同意了。
 
-“就在你现在站的地方，我捡到一张亨利·欧文爵士的照片，被划得稀烂，我起初还以为是亨特利·赖特（Huntley Wright）在《圣童》（*San Toy*）里的剧照。”
+「就在你现在站的地方，我捡到一张亨利·欧文爵士的照片，被划得稀烂，我起初还以为是亨特利·赖特（Huntley Wright）在《圣童》（*San Toy*）里的剧照。」
 
 ===Original===
 “Start at two-thirty sharp,” said Trevor.
@@ -3148,23 +3215,25 @@ Milton agreed listlessly.
 Trevor departed.
 
 ===Chinese===
-“两点半准时开球。”特雷弗说。
 
-“我本来有十七张埃德娜·梅的，”这位痛遭打击的西摩人平板地继续道，“各种姿势。全毁了。”
+「两点半准时开球。」特雷弗说。
 
-“当然用一队球场。”特雷弗说，“我请奥尔德里奇做裁判。你没意见吧？”
+「我本来有十七张埃德娜·梅的，」这位痛遭打击的西摩人平板地继续道，「各种姿势。全毁了。」
 
-“行。随你便。就在壁炉旁边，我发现了阿瑟·罗伯茨（Arthur Roberts）在《皇家“不负责任号”》（*H.M.S. Irresponsible*）里的残骸。还有半张西摩·希克斯（Seymour Hicks）。桌子底下——”
+「当然用一队球场。」特雷弗说，「我请奥尔德里奇做裁判。你没意见吧？」
+
+「行。随你便。就在壁炉旁边，我发现了阿瑟·罗伯茨（Arthur Roberts）在《皇家『不负责任号」》（*H.M.S. Irresponsible*）里的残骸。还有半张西摩·希克斯（Seymour Hicks）。桌子底下——」
 
 特雷弗抽身走了。
 
-## XIV The White Figure / 白色人影
+## XIV The White Figure / 第十四章 白色人影
 
 ===Original===
 “Suppose,” said Shoeblossom to Barry, as they were walking over to school on the morning following the day on which Milton’s study had passed through the hands of the League, “suppose you thought somebody had done something, but you weren’t quite certain who, but you knew it was someone, what would you do?”
 
 ===Chinese===
-“假设，”休布洛瑟姆对巴里说——这是弥尔顿的书房经由联盟之手洗礼之后的第二天早晨，两人正往学校走，“假设你认为有人干了某件事，可你不太确定是谁，只知道是某个人，你会怎么办？”
+
+「假设，」休布洛瑟姆对巴里说——这是弥尔顿的书房经由联盟之手洗礼之后的第二天早晨，两人正往学校走，「假设你认为有人干了某件事，可你不太确定是谁，只知道是某个人，你会怎么办？」
 
 ===Original===
 “What on *earth* do you mean?” inquired Barry.
@@ -3176,13 +3245,14 @@ Trevor departed.
 “I don’t know,” admitted Shoeblossom, frankly. “But it comes in a book of Stevenson’s. I think it must mean a sort of case where you call everyone A. and B. and don’t tell their names.”
 
 ===Chinese===
-“你到底*什么*意思？”巴里问。
 
-“我正想把它弄成个甲乙案（A.B. case）。”休布洛瑟姆解释道。
+「你到底*什么*意思？」巴里问。
 
-“什么是甲乙案？”
+「我正想把它弄成个甲乙案（A.B. case）。」休布洛瑟姆解释道。
 
-“我也不知道，”休布洛瑟姆坦白承认，“不过斯蒂文森（Stevenson）的一本书里有这说法。我想它大概是说一种案子，把人都称做甲先生、乙先生，而不说他们的名字。”
+「什么是甲乙案？」
+
+「我也不知道，」休布洛瑟姆坦白承认，「不过斯蒂文森（Stevenson）的一本书里有这说法。我想它大概是说一种案子，把人都称做甲先生、乙先生，而不说他们的名字。」
 
 ===Original===
 “Well, go ahead.”
@@ -3196,15 +3266,16 @@ Trevor departed.
 “What!”
 
 ===Chinese===
-“好吧，说下去。”
 
-“是关于弥尔顿书房的事。”
+「好吧，说下去。」
 
-“什么！书房怎么了？”
+「是关于弥尔顿书房的事。」
 
-“呃，是这样的，书房被捣乱那晚，我正提着一盏遮光提灯坐在自己书房里——”
+「什么！书房怎么了？」
 
-“什么！”
+「呃，是这样的，书房被捣乱那晚，我正提着一盏遮光提灯坐在自己书房里——」
+
+「什么！」
 
 ===Original===
 Shoeblossom proceeded to relate the moving narrative of his night-walking adventure. He dwelt movingly on his state of mind when standing behind the door, waiting for Mr. Seymour to come in and find him. He related with appropriate force the hair-raising episode of the weird white figure. And then he came to the conclusions he had since drawn (in calmer moments) from that apparition’s movements.
@@ -3214,9 +3285,10 @@ Shoeblossom proceeded to relate the moving narrative of his night-walking advent
 Shoeblossom was quite clever at rare intervals. Even Barry, whose belief in his sanity was of the smallest, was compelled to admit that here, at any rate, he was talking sense.
 
 ===Chinese===
-休布洛瑟姆接着讲述了他夜游历险的动人故事。讲到自己躲在门后、等着西摩先生（Mr. Seymour）进来撞见他时的心情，他说得哀婉动人。讲到那个怪异白色人影的骇人一幕，他用了相称的力度。最后才说到他（在心平气和的时刻）从那幽灵的行踪得出的结论。
 
-“你明白，”他说，“我看见它是从弥尔顿书房里出来的，那准是书房被捣乱的当口。然后它进了里格比（Rigby）的寝室。所以干这事的，准是那间寝室里的哪个家伙。”
+休布洛瑟姆接着讲述了他夜游历险的动人故事。讲到自己躲在门后、等着西摩先生进来撞见他时的心情，他说得哀婉动人。讲到那个怪异白色人影的骇人一幕，他用了相称的力度。最后才说到他（在心平气和的时刻）从那幽灵的行踪得出的结论。
+
+「你明白，」他说，「我看见它是从弥尔顿书房里出来的，那准是书房被捣乱的当口。然后它进了里格比的寝室。所以干这事的，准是那间寝室里的哪个家伙。」
 
 休布洛瑟姆隔三差五也能聪明一回。就连巴里——他对休布洛瑟姆神志健全的信心微乎其微——也不得不承认，这话至少说得在理。
 
@@ -3230,11 +3302,12 @@ Shoeblossom was quite clever at rare intervals. Even Barry, whose belief in his 
 This was a distinct point to be considered. The attitude of Barry towards Milton was different from that of Shoeblossom. Barry regarded him﻿—through having played with him in important matches﻿—as a good sort of fellow who had always behaved decently to him. Leather-Twigg, on the other hand, looked on him with undisguised apprehension, as one in authority who would give him lines the first time he came into contact with him, and cane him if he ever did it again. He had a decided disinclination to see Milton on any pretext whatever.
 
 ===Chinese===
-“换你怎么办？”休布洛瑟姆问。
 
-“告诉弥尔顿呗。”巴里说。
+「换你怎么办？」休布洛瑟姆问。
 
-“可他会因为我熄灯后溜出寝室狠收拾我的。”
+「告诉弥尔顿呗。」巴里说。
+
+「可他会因为我熄灯后溜出寝室狠收拾我的。」
 
 这倒是个不容小觑的问题。巴里对弥尔顿的态度，与休布洛瑟姆的不同。巴里——因为在大赛中同场打过球——把他看作一个正派人，待自己一向不坏。而「莱瑟-特威格」（Leather-Twigg）——休布洛瑟姆的诨名——看待他则带着毫不掩饰的畏惧，视他为一个掌权的角色：头一回打交道就罚你抄书，再犯就用藤条抽你。无论借什么由头，他都打心底里不愿见弥尔顿。
 
@@ -3248,9 +3321,10 @@ Barry said he would make an A.B. case of it.
 After school he went to Milton’s study, and found him still brooding over its departed glories.
 
 ===Chinese===
-“我去转告他，如何？”巴里提议。
 
-“你可要替我保密姓名？”休布洛瑟姆惊慌地说。
+「我去转告他，如何？」巴里提议。
+
+「你可要替我保密姓名？」休布洛瑟姆惊慌地说。
 
 巴里说，他会把这办成一桩甲乙案。
 
@@ -3266,13 +3340,14 @@ Barry came in.
 “I had forty-three photographs,” began Milton, without preamble. “All destroyed. And I’ve no money to buy any more. I had seventeen of Edna May.”
 
 ===Chinese===
-“喂，弥尔顿，能跟你说句话吗？”
 
-“你好，巴里。进来。”
+「喂，弥尔顿，能跟你说句话吗？」
+
+「你好，巴里。进来。」
 
 巴里走了进来。
 
-“我本来有四十三张照片，”弥尔顿开门见山，“全毁了。我又没钱再买。其中埃德娜·梅（Edna May）的就有十七张。”
+「我本来有四十三张照片，」弥尔顿开门见山，「全毁了。我又没钱再买。其中埃德娜·梅（Edna May）的就有十七张。」
 
 ===Original===
 Barry, feeling that he was expected to say something, said, “By Jove! Really?”
@@ -3284,13 +3359,14 @@ Barry, feeling that he was expected to say something, said, “By Jove! Really?�
 “There was one of Little Tich﻿—”
 
 ===Chinese===
-巴里觉得该说点什么，便说：“天哪！真的？”
 
-“各种姿势都有，”弥尔顿接着说，“全毁了。”
+巴里觉得该说点什么，便说：「天哪！真的？」
 
-“不会吧？”巴里说。
+「各种姿势都有，」弥尔顿接着说，「全毁了。」
 
-“还有一张小蒂奇（Little Tich）的——”
+「不会吧？」巴里说。
+
+「还有一张小蒂奇（Little Tich）的——」
 
 ===Original===
 But Barry felt unequal to playing the part of chorus any longer. It was all very thrilling, but, if Milton was going to run through the entire list of his destroyed photographs, life would be too short for conversation on any other topic.
@@ -3304,15 +3380,16 @@ Milton sat up.
 “No, no,” said Barry, hastily.
 
 ===Chinese===
+
 可巴里自觉无力再扮演合唱队了。这一切固然扣人心弦，但要是弥尔顿打算把被毁照片的清单逐一过完，这辈子就别想谈别的题目了。
 
-“我说，弥尔顿，”他说，“我就是为这事来的。很遗憾——”
+「我说，弥尔顿，」他说，「我就是为这事来的。很遗憾——」
 
 弥尔顿坐直了身子。
 
-“干这事的不至于是你吧？”
+「干这事的不至于是你吧？」
 
-“不，不，”巴里连忙说。
+「不，不，」巴里连忙说。
 
 ===Original===
 “Oh, I thought from your saying you were sorry﻿—”
@@ -3326,15 +3403,16 @@ For the second time since the interview began Milton sat up.
 “﻿—But I’m sorry I can’t give you the name of the fellow who told me about it.”
 
 ===Chinese===
-“哦，听你说很遗憾，我还以为——”
 
-“我是想说，我想我能帮你摸到干这事那家伙的行踪——”
+「哦，听你说很遗憾，我还以为——」
+
+「我是想说，我想我能帮你摸到干这事那家伙的行踪——」
 
 这是谈话开始以来，弥尔顿第二次坐直身子。
 
-“说下去。”他说。
+「说下去。」他说。
 
-“——不过很遗憾，告诉我这事的那家伙的名字，我不能给你。”
+「——不过很遗憾，告诉我这事的那家伙的名字，我不能给你。」
 
 ===Original===
 “That doesn’t matter,” said Milton. “Tell me the name of the fellow who did it. That’ll satisfy me.”
@@ -3348,15 +3426,16 @@ For the second time since the interview began Milton sat up.
 “That’ll do for a start. Well?”
 
 ===Chinese===
-“那不要紧，”弥尔顿说，“把干事那家伙的名字告诉我就成。那我才满意。”
 
-“恐怕那个我也给不了。”
+「那不要紧，」弥尔顿说，「把干事那家伙的名字告诉我就成。那我才满意。」
 
-“那你知道自己*能*做什么吗？”弥尔顿讥讽地问。
+「恐怕那个我也给不了。」
 
-“我能告诉你一件也许能引上正路的事。”
+「那你知道自己*能*做什么吗？」弥尔顿讥讽地问。
 
-“开场总算有了。说吧？”
+「我能告诉你一件也许能引上正路的事。」
+
+「开场总算有了。说吧？」
 
 ===Original===
 “Well, the chap who told me﻿—I’ll call him A.; I’m going to make an A.B. case of it﻿—was coming out of his study at about one o’clock in the morning﻿—”
@@ -3370,15 +3449,16 @@ For the second time since the interview began Milton sat up.
 “As he was going past your study, a white figure emerged﻿—”
 
 ===Chinese===
-“是这样的，告诉我这事的那家伙——我管他叫甲先生；我要把这办成甲乙案——凌晨一点来钟正从他书房里出来——”
 
-“他深更半夜出来干什么？”
+「是这样的，告诉我这事的那家伙——我管他叫甲先生；我要把这办成甲乙案——凌晨一点来钟正从他书房里出来——」
 
-“因为他想回床上去。”巴里说。
+「他深更半夜出来干什么？」
 
-“也差不多该回了。后来呢？”
+「因为他想回床上去。」巴里说。
 
-“他路过你书房时，一个白色人影冒了出来——”
+「也差不多该回了。后来呢？」
+
+「他路过你书房时，一个白色人影冒了出来——」
 
 ===Original===
 “I should strongly advise you, young Barry,” said Milton, gravely, “not to try and rot me in any way. You’re a jolly good wing three-quarters, but you shouldn’t presume on it. I’d slay the Old Man himself if he rotted me about this business.”
@@ -3388,11 +3468,12 @@ Barry was quite pained at this sceptical attitude in one whom he was going out o
 “I’m not rotting,” he protested. “This is all quite true.”
 
 ===Chinese===
-“小巴里，我郑重奉劝你，”弥尔顿板着脸说，“别想拿任何方式涮我。你是个呱呱叫的翼锋三分卫，可也别仗着这个放肆。这事儿谁敢涮我，老头子亲自来我也照宰不误。”
+
+「小巴里，我郑重奉劝你，」弥尔顿板着脸说，「别想拿任何方式涮我。你是个呱呱叫的翼锋三分卫，可也别仗着这个放肆。这事儿谁敢涮我，老头子亲自来我也照宰不误。」
 
 巴里专门绕路来帮忙，对方却持这种怀疑态度，他心里相当不是滋味。
 
-“我没涮你，”他抗议道，“句句是真。”
+「我没涮你，」他抗议道，「句句是真。」
 
 ===Original===
 “Well, go on. You were saying something about white figures emerging.”
@@ -3406,15 +3487,16 @@ Barry was quite pained at this sceptical attitude in one whom he was going out o
 “Did it, by Jove!” said Milton, interested at last. “Are you sure the chap who told you wasn’t pulling your leg? Who was it told you?”
 
 ===Chinese===
-“好吧，说下去。你刚说到什么白色人影冒出来。”
 
-“不是什么人影们。是一个人影，”巴里纠正道，“它从你书房里出来——”
+「好吧，说下去。你刚说到什么白色人影冒出来。」
 
-“——然后穿墙消失了？”
+「不是什么人影们。是一个人影，」巴里纠正道，「它从你书房里出来——」
 
-“它进了里格比的寝室。”巴里闷闷地说。独家的猛料竟受这般对待，真是叫人火大。
+「——然后穿墙消失了？」
 
-“真有这事，天哪！”弥尔顿说，总算来了兴趣，“你确定告诉你的人不是逗你玩？是谁告诉你的？”
+「它进了里格比的寝室。」巴里闷闷地说。独家的猛料竟受这般对待，真是叫人火大。
+
+「真有这事，天哪！」弥尔顿说，总算来了兴趣，「你确定告诉你的人不是逗你玩？是谁告诉你的？」
 
 ===Original===
 “I promised him not to say.”
@@ -3428,15 +3510,16 @@ Barry was quite pained at this sceptical attitude in one whom he was going out o
 “No.”
 
 ===Chinese===
-“我答应过他不说。”
 
-“招了吧，小巴里。”
+「我答应过他不说。」
 
-“不招。”巴里说。
+「招了吧，小巴里。」
 
-“你不打算告诉我？”
+「不招。」巴里说。
 
-“不打算。”
+「你不打算告诉我？」
+
+「不打算。」
 
 ===Original===
 Milton gave up the point with much cheerfulness. He liked Barry, and he realised that he had no right to try and make him break his promise.
@@ -3450,15 +3533,16 @@ Milton gave up the point with much cheerfulness. He liked Barry, and he realised
 “Oh, there was one thing I forgot. It was a biggish chap the fellow saw.”
 
 ===Chinese===
+
 弥尔顿痛痛快快地放弃了这个话题。他喜欢巴里，也明白自己无权逼人毁约。
 
-“这样也好，”他说，“多谢了，巴里。这情报没准有用。”
+「这样也好，」他说，「多谢了，巴里。这情报没准有用。」
 
-“要不是答应了，我准会告诉你名字的，你晓得，弥尔顿。”
+「要不是答应了，我准会告诉你名字的，你晓得，弥尔顿。」
 
-“不要紧，”弥尔顿说，“不重要。”
+「不要紧，」弥尔顿说，「不重要。」
 
-“哦，有件事我忘了说。那家伙看见的是个块头挺大的家伙。”
+「哦，有件事我忘了说。那家伙看见的是个块头挺大的家伙。」
 
 ===Original===
 “How big! My size?”
@@ -3470,11 +3554,12 @@ Milton gave up the point with much cheerfulness. He liked Barry, and he realised
 When his visitor had gone, Milton proceeded to unearth one of the printed lists of the house which were used for purposes of roll-call. He meant to find out who were in Rigby’s dormitory. He put a tick against the names. There were eighteen of them. The next thing was to find out which of them was about the same height as Mr. Seymour. It was a somewhat vague description, for the housemaster stood about five feet nine or eight, and a good many of the dormitory were that height, or near it. At last, after much brain-work, he reduced the number of “possibles” to seven. These seven were Rigby himself, Linton, Rand-Brown, Griffith, Hunt, Kershaw, and Chapple. Rigby might be scratched off the list at once. He was one of Milton’s greatest friends. Exeunt also Griffith, Hunt, and Kershaw. They were mild youths, quite incapable of any deed of devilry. There remained, therefore, Chapple, Linton, and Rand-Brown. Chapple was a boy who was invariably late for breakfast. The inference was that he was not likely to forego his sleep for the purpose of wrecking studies. Chapple might disappear from the list. Now there were only Linton and Rand-Brown to be considered. His suspicions fell on Rand-Brown. Linton was the last person, he thought, to do such a low thing. He was a cheerful, rollicking individual, who was popular with everyone and seemed to like everyone. He was not an orderly member of the house, certainly, and on several occasions Milton had found it necessary to drop on him heavily for creating disturbances. But he was not the sort that bears malice. He took it all in the way of business, and came up smiling after it was over. No, everything pointed to Rand-Brown. He and Milton had never got on well together, and quite recently they had quarrelled openly over the former’s play in the Day’s match. Rand-Brown must be the man. But Milton was sensible enough to feel that so far he had no real evidence whatever. He must wait.
 
 ===Chinese===
-“多大？跟我一般大？”
 
-“没那么高，我看。他说差不多是西摩先生的个头。”
+「多大？跟我一般大？」
 
-“谢谢。这值得知道。多谢了，巴里。”
+「没那么高，我看。他说差不多是西摩先生的个头。」
+
+「谢谢。这值得知道。多谢了，巴里。」
 
 客人走后，弥尔顿翻出一张宿舍的油印名单——本来是点名用的。他打算查清里格比寝室里都有谁。他在那些名字上打了勾，一共十八个人。下一步是查明其中谁的身高与西摩先生相仿。这描述相当含糊，因为这位舍监身高约莫五英尺九或八英寸，寝室里达到或接近这个个头的着实不少。经过一番苦思，他终于把「可能分子」压缩到七个：里格比本人、林顿、兰德-布朗、格里菲思（Griffith）、亨特（Hunt）、克肖（Kershaw）和查普尔（Chapple）。里格比可以立刻从名单上划掉，他是弥尔顿最好的朋友之一。格里菲思、亨特和克肖同样可以「退场」。他们都是温和少年，干不出任何伤天害理的勾当。于是剩下查普尔、林顿和兰德-布朗。查普尔这孩子吃早饭永远迟到。由此推断，他不大可能为了捣毁书房而牺牲睡眠。查普尔也可以从名单上消失。如今需要考虑的只剩林顿和兰德-布朗。他的怀疑落在兰德-布朗头上。林顿在他看来是最不可能干这种下作事的人。他是个乐呵呵、闹嚷嚷的家伙，人缘极好，看上去也喜欢所有人。他确实不是宿舍里的安分分子，有几次弥尔顿还不得不因为他捣乱而重罚他。但他不是那种记仇的人。他把受罚全当公事，罚完照旧笑嘻嘻地凑上来。不，一切迹象都指向兰德-布朗。他和弥尔顿素来不睦，就在不久前，还因兰德-布朗在戴氏宿舍那场球里的表现公开吵了一架。兰德-布朗必是那人无疑。但弥尔顿还不失清醒，觉得自己至今没有半点真凭实据。只能等。
 
@@ -3510,15 +3595,16 @@ For Barry seemed to be in trouble.
 “You might give us a hand up,” said the latter. “I believe I’ve twisted my beastly ankle or something.”
 
 ===Chinese===
-“终场。”担任裁判的奥尔德里奇先生（Mr. Aldridge）说。
+
+「终场。」担任裁判的奥尔德里奇先生（Mr. Aldridge）说。
 
 克劳斯爬了起来。
 
-“结束了，”他说，“好一场痛快的球。咦，怎么了？”
+「结束了，」他说，「好一场痛快的球。咦，怎么了？」
 
 原来巴里似乎遇上了麻烦。
 
-“拉我一把，”后者说，“我看我把这该死的脚踝扭了，还是怎么的。”
+「拉我一把，」后者说，「我看我把这该死的脚踝扭了，还是怎么的。」
 
 ## XV A Sprain and a Vacant Place / 第十五章 扭伤与空缺
 
@@ -3532,9 +3618,10 @@ Barry was engaged in making various attempts at standing on the injured leg. The
 “If you’d help me over to the house, I could manage all right. What a beastly nuisance! It wasn’t your fault a bit. Only you tackled me when I was just trying to swerve, and my ankle was all twisted.”
 
 ===Chinese===
-「哎呀，」克劳斯（Clowes）扶他起来，说，「真是对不住。是我弄的吗？怎么弄的？」
 
-巴里（Barry）正一次次试着用那条伤腿站立。这过程看上去颇为痛苦。
+「哎呀，」克劳斯扶他起来，说，「真是对不住。是我弄的吗？怎么弄的？」
+
+巴里正一次次试着用那条伤腿站立。这过程看上去颇为痛苦。
 
 「要不要我去弄副担架什么的？你还能走吗？」
 
@@ -3550,13 +3637,14 @@ Drummond came up, carrying Barry’s blazer and sweater.
 Clowes asked a Donaldson’s junior, who was lurking near at hand, to fetch his blazer and carry it over to the house, and then made his way with Drummond and the disabled Barry to Seymour’s. Having arrived at the senior day-room, they deposited the injured three-quarter in a chair, and sent McTodd, who came in at the moment, to fetch the doctor.
 
 ===Chinese===
-德拉蒙德（Drummond）抱着巴里的运动夹克和毛衣走了过来。
+
+德拉蒙德抱着巴里的运动夹克和毛衣走了过来。
 
 「喂，巴里，」他说，「怎么了？没摔坏吧？」
 
 「脚踝出了点毛病。那是我的夹克吗？谢谢。要回宿舍去吗？克劳斯正要扶我过去呢。」
 
-克劳斯叫一个正好在附近晃悠的唐纳森宿舍（Donaldson’s）低年级生去把他的夹克取来送到宿舍，然后同德拉蒙德一起，扶着伤残的巴里往西摩宿舍（Seymour’s）去。到了高年级活动室，他们把这位受伤的三分卫安置在椅子上，又打发恰好进来的麦克托德（McTodd）去请医生。
+克劳斯叫一个正好在附近晃悠的唐纳森宿舍（Donaldson』s）低年级生去把他的夹克取来送到宿舍，然后同德拉蒙德一起，扶着伤残的巴里往西摩宿舍（Seymour』s）去。到了高年级活动室，他们把这位受伤的三分卫安置在椅子上，又打发恰好进来的麦克托德去请医生。
 
 ===Original===
 Dr. Oakes was a big man with a breezy manner, the sort of doctor who hits you with the force of a sledgehammer in the small ribs, and asks you if you felt anything *then*. It was on this principle that he acted with regard to Barry’s ankle. He seized it in both hands and gave it a wrench.
@@ -3616,7 +3704,8 @@ It was not altogether his fault that he treated the matter with such brutal levi
 Barry said nothing. He was too sore for words.
 
 ===Chinese===
-他把这事说得这么没心没肺，倒也不能全怪他。他离校多年，实在体会不到打不了里普顿（Ripton）那场比赛对巴里意味着什么。至于巴里，他觉得自己这辈子从没有像此刻这样，把一个人恨得如此彻骨——这个人就是奥克斯医生。
+
+他把这事说得这么没心没肺，倒也不能全怪他。他离校多年，实在体会不到打不了里普顿那场比赛对巴里意味着什么。至于巴里，他觉得自己这辈子从没有像此刻这样，把一个人恨得如此彻骨——这个人就是奥克斯医生。
 
 「我看不出这有什么好笑的，」医生走后，克劳斯说，「这人我看不顺眼。」
 
@@ -3630,9 +3719,10 @@ What Dr. Oakes said to his wife that evening was: “Over at the school, my dear
 “I’m sure you did, dear,” said Mrs. Oakes. Which shows how differently the same thing may strike different people. Barry certainly did not look as if he had been cheered up when Clowes left the study and went over to tell Trevor that he would have to find a substitute for his right wing three-quarter against Ripton.
 
 ===Chinese===
+
 那天晚上，奥克斯医生对太太是这么说的：「今天下午在学校，亲爱的。今天下午。一个脚踝扭了的男孩。不错的年轻人。我告诉他两个星期不能打橄榄球，他懊丧得很。可我跟他打了打趣，一转眼就把他逗高兴了。一转眼就把他逗高兴了，亲爱的。」
 
-「你准是的，亲爱的。」奥克斯太太说。这说明同一件事落在不同人眼里，观感可以相差多远。克劳斯离开书房，过去告诉特雷弗（Trevor），对里普顿一战得另找一名右翼三分卫的时候，巴里可一点儿也不像被人逗高兴了的样子。
+「你准是的，亲爱的。」奥克斯太太说。这说明同一件事落在不同人眼里，观感可以相差多远。克劳斯离开书房，过去告诉特雷弗，对里普顿一战得另找一名右翼三分卫的时候，巴里可一点儿也不像被人逗高兴了的样子。
 
 ===Original===
 Trevor had left the field without noticing Barry’s accident, and he was tremendously pleased at the result of the game.
@@ -3650,6 +3740,7 @@ Trevor had left the field without noticing Barry’s accident, and he was tremen
 “Why not move Strachan up to the wing, and put somebody else back instead of him? Strachan is a good wing.”
 
 ===Chinese===
+
 特雷弗离场时没注意到巴里受伤，对比赛结果则是心花怒放。
 
 「好样的，」克劳斯进来时他说，「这场比赛是你保住的。」
@@ -3662,7 +3753,7 @@ Trevor had left the field without noticing Barry’s accident, and he was tremen
 
 「天哪！」特雷弗茫然道，「这可怎么办？」
 
-「何不把斯特拉坎（Strachan）顶到翼锋，再找别人补他的最后卫？斯特拉坎是个好翼锋。」
+「何不把斯特拉坎顶到翼锋，再找别人补他的最后卫？斯特拉坎是个好翼锋。」
 
 ===Original===
 Trevor shook his head.
@@ -3680,17 +3771,18 @@ Trevor shook his head.
 “I shouldn’t go to Milton today,” said Clowes. “I fancy he’ll want a night’s rest before he’s fit to talk to. He must be a bit sick about this match. I know he expected Seymour’s to win.”
 
 ===Chinese===
+
 特雷弗摇了摇头。
 
 「不行。能为一队打最后卫的人一个都没有。咱们冒不起这个险。」
 
-「那就只好用兰德-布朗（Rand-Brown）了？」
+「那就只好用兰德-布朗了？」
 
 「恐怕是。」
 
 「他也许会比咱们想的打得好。他今天那场就打得不赖。他达阵的那一下相当不坏。」
 
-「他要是不怯场就没事。不过对里普顿他兴许不会怯。那样的比赛，谁都会拼的。我去问问弥尔顿（Milton）和阿拉代斯（Allardyce）。」
+「他要是不怯场就没事。不过对里普顿他兴许不会怯。那样的比赛，谁都会拼的。我去问问弥尔顿和阿拉代斯。」
 
 「今天可别去找弥尔顿，」克劳斯说，「我看他得歇上一晚，才有精神跟人说话。这场比赛他准有点窝火。我知道他原本指望西摩宿舍赢的。」
 
@@ -3708,9 +3800,10 @@ Next day, having given him time to get over the bitterness of defeat in accordan
 “I suppose so,” said Milton. “He’d better play, I suppose. There’s no one else.”
 
 ===Chinese===
+
 他出了门，可几乎立刻又折了回来。
 
-「我说，」他说，「我刚想起一件事。这下联盟（the League）该高兴了。我是说，巴里这脚踝的事。」
+「我说，」他说，「我刚想起一件事。这下联盟该高兴了。我是说，巴里这脚踝的事。」
 
 特雷弗也想到了这一层。这确实是个喘息之机。但他心里还是惋惜。他要的是打败里普顿，而巴里缺阵会削弱全队。不过就其本身而言也算好事，一时之间让空气清朗了些。巴里还挂在病号名单上的时候，联盟多半不会动手兑现他们的威胁。
 
@@ -3818,7 +3911,8 @@ Milton told him the story of Shoeblossom, as Barry had told it to him. The only 
 “Ten.”
 
 ===Chinese===
-弥尔顿把休布洛瑟姆（Shoeblossom）的事讲给他听，正像巴里当初讲给自己听的那样。唯一的不同是，特雷弗听着，全无弥尔顿当初听说时的那种怀疑。他渐渐兴奋起来。这一切扣得太严丝合缝了。要是世上真有什么旁证能落到一个人头上，如今就落在兰德-布朗头上了。看这两桩案子吧。弥尔顿跟他吵过架。弥尔顿的书房被捣了，「联盟敬赠」。特雷弗把他从一队十五人里刷了下去。特雷弗的书房被捣了，「联盟敬赠」。正如克劳斯指出的，最不愿让巴里代表学校出赛的人当中，动机最明显的就是兰德-布朗。看来罪名成立。
+
+弥尔顿把休布洛瑟姆的事讲给他听，正像巴里当初讲给自己听的那样。唯一的不同是，特雷弗听着，全无弥尔顿当初听说时的那种怀疑。他渐渐兴奋起来。这一切扣得太严丝合缝了。要是世上真有什么旁证能落到一个人头上，如今就落在兰德-布朗头上了。看这两桩案子吧。弥尔顿跟他吵过架。弥尔顿的书房被捣了，「联盟敬赠」。特雷弗把他从一队十五人里刷了下去。特雷弗的书房被捣了，「联盟敬赠」。正如克劳斯指出的，最不愿让巴里代表学校出赛的人当中，动机最明显的就是兰德-布朗。看来罪名成立。
 
 「你要是说对了，我一点不奇怪，」他说，「不过眼下当然还不能动手。还需要多得多的证据。不管怎样，对里普顿还得让他上场，我看。他的书房是哪间？我现在就去告诉他。」
 
@@ -3950,7 +4044,7 @@ And he went, with the very unpleasant feeling that he had been badly scored off.
 
 他走了，心里怀着一种极不痛快的感觉：这回可是被对方占尽了上风。
 
-## XVI The Ripton Match / 里普顿之战
+## XVI The Ripton Match / 第十六章 里普顿之战
 
 ===Original===
 It was a curious thing in connection with the matches between Ripton and Wrykyn, that Ripton always seemed to be the bigger team. They always had a gigantic pack of forwards, who looked capable of shoving a hole through one of the pyramids. Possibly they looked bigger to the Wrykinians than they really were. Strangers always look big on the football field. When you have grown accustomed to a person’s appearance, he does not look nearly so large. Milton, for instance, never struck anybody at Wrykyn as being particularly big for a school forward, and yet today he was the heaviest man on the field by a quarter of a stone. But, taken in the mass, the Ripton pack were far heavier than their rivals. There was a legend current among the lower forms at Wrykyn that fellows were allowed to stop on at Ripton till they were twenty-five, simply to play football. This is scarcely likely to have been based on fact. Few lower form legends are.
@@ -3958,7 +4052,8 @@ It was a curious thing in connection with the matches between Ripton and Wrykyn,
 Jevons, the Ripton captain, through having played opposite Trevor for three seasons﻿—he was the Ripton left centre-three-quarter﻿—had come to be quite an intimate of his. Trevor had gone down with Milton and Allardyce to meet the team at the station, and conduct them up to the school.
 
 ===Chinese===
-说起里普顿（Ripton）和里金之间的比赛，有桩怪事：里普顿的队伍看上去总似乎块头更大。他们总有一大群巨人般的前锋，瞧那架势，简直能把金字塔顶出个窟窿。也许在里金人眼里，他们比实际个头显得大。球场上，生面孔看着总显大。等你看惯了一个人的模样，他就远不那么魁梧了。就拿弥尔顿来说，在里金从没人觉得他这个校队前锋块头格外惊人，可今天他却是全场最重的人，还多出四分之一英石。不过就整体而论，里普顿的前锋集团确实远比对手沉重。里金低年级中流传着一个传说，说里普顿允许家伙们留校读到二十五岁，专门为了踢球。这话恐怕不大可能有什么事实根据。低年级的传说，本就少有根据。
+
+说起里普顿和里金之间的比赛，有桩怪事：里普顿的队伍看上去总似乎块头更大。他们总有一大群巨人般的前锋，瞧那架势，简直能把金字塔顶出个窟窿。也许在里金人眼里，他们比实际个头显得大。球场上，生面孔看着总显大。等你看惯了一个人的模样，他就远不那么魁梧了。就拿弥尔顿来说，在里金从没人觉得他这个校队前锋块头格外惊人，可今天他却是全场最重的人，还多出四分之一英石。不过就整体而论，里普顿的前锋集团确实远比对手沉重。里金低年级中流传着一个传说，说里普顿允许家伙们留校读到二十五岁，专门为了踢球。这话恐怕不大可能有什么事实根据。低年级的传说，本就少有根据。
 
 杰维斯（Jevons）是里普顿队长，因为连续三个赛季与特雷弗对位交锋——他打的是里普顿的左中锋——两人已相当熟稔。特雷弗同弥尔顿和阿拉代斯一起到车站迎接客队，再领他们上学校去。
 
@@ -3972,13 +4067,14 @@ Jevons, the Ripton captain, through having played opposite Trevor for three seas
 “Yes.”
 
 ===Chinese===
-“圣诞以来过得怎么样？”杰维斯问。
 
-“还不错。我们丢了佩吉特，你大概听说了吧？”
+「圣诞以来过得怎么样？」杰维斯问。
 
-“就是翼锋线上那个快家伙，对吧？”
+「还不错。我们丢了佩吉特，你大概听说了吧？」
 
-“对。”
+「就是翼锋线上那个快家伙，对吧？」
+
+「对。」
 
 ===Original===
 “Well, we’ve lost a man, too.”
@@ -3990,13 +4086,14 @@ Jevons, the Ripton captain, through having played opposite Trevor for three seas
 “Bit greasy, I should think. We had some rain late last night.”
 
 ===Chinese===
-“嗯，我们也折了一员。”
 
-“哦，对，那个红头发前锋。我记得他。”
+「嗯，我们也折了一员。」
 
-“这样一来咱们就算半斤八两了。场地怎么样？”
+「哦，对，那个红头发前锋。我记得他。」
 
-“有点滑，我看是。昨天后半夜下了点雨。”
+「这样一来咱们就算半斤八两了。场地怎么样？」
+
+「有点滑，我看是。昨天后半夜下了点雨。」
 
 ===Original===
 The ground *was* a bit greasy. So was the ball. When Milton kicked off up the hill with what wind there was in his favour, the outsides of both teams found it difficult to hold the ball. Jevons caught it on his twenty-five line, and promptly handed it forward. The first scrum was formed in the heart of the enemy’s country.
@@ -4006,9 +4103,10 @@ A deep, swelling roar from either touchline greeted the school’s advantage. A 
 The scrum was a long one. For two minutes the forwards heaved and strained, now one side, now the other, gaining a few inches. The Wrykyn pack were doing all they knew to heel, but their opponents’ superior weight was telling. Ripton had got the ball, and were keeping it. Their game was to break through with it and rush. Then suddenly one of their forwards kicked it on, and just at that moment the opposition of the Wrykyn pack gave way, and the scrum broke up. The ball came out on the Wrykyn side, and Allardyce whipped it out to Deacon, who was playing half with him.
 
 ===Chinese===
+
 场地*确实*有点滑。球也一样。弥尔顿趁着那点顺风朝坡上开球之后，两队翼锋都觉得球不好拿。杰维斯在自家二十五码线上接住球，二话不说往前方递了一手。第一个并列争球，在敌方腹地结成了。
 
-两侧边线同时响起一阵深沉而渐涨的吼声，庆贺学校占了上风。大赛的一大特色，向来是呐喊。整场比赛它难得停歇——五百条嗓子齐吼同一个词，单调却气势逼人。这声音值得一听。有时，校队某个三分卫突围而出，或校队最后卫以一记漂亮的防守化解攻势，那均匀的声浪便会陡然转为激动的渐强。有时，校队被围攻、有人一记长踢将球开出边线解围，呐喊又会让位于掌声。但更多的时候，被逼到围绳边挨打的那一方，只是平稳地、一刻不停地、用足肺活量吼着那个词：“*里金*！”
+两侧边线同时响起一阵深沉而渐涨的吼声，庆贺学校占了上风。大赛的一大特色，向来是呐喊。整场比赛它难得停歇——五百条嗓子齐吼同一个词，单调却气势逼人。这声音值得一听。有时，校队某个三分卫突围而出，或校队最后卫以一记漂亮的防守化解攻势，那均匀的声浪便会陡然转为激动的渐强。有时，校队被围攻、有人一记长踢将球开出边线解围，呐喊又会让位于掌声。但更多的时候，被逼到围绳边挨打的那一方，只是平稳地、一刻不停地、用足肺活量吼着那个词：「*里金*！」
 
 这个并列争球持续了很久。整整两分钟，前锋们你推我挤、较劲发力，一会儿这边、一会儿那边，各推进几寸。里金前锋们想尽法子要把球往回勾，可对手的体重优势渐渐占了上风。里普顿得了球，并且把它牢牢控住。他们的打法是带球突破、集团冲锋。忽然，他们一个前锋把球往前一踢，正在这时，里金前锋集团的对抗垮了下来，争球散了。球从里金一侧出来，阿拉代斯一把将它甩给与他搭档打前卫的迪肯（Deacon）。
 
@@ -4018,7 +4116,8 @@ The scrum was a long one. For two minutes the forwards heaved and strained, now 
 And his colleague on the left darted across to stop Trevor, who had taken Deacon’s pass, and was running through on the right.
 
 ===Chinese===
-“球出来了，”参与争球的里普顿前卫喊道，“散开。出来了。”
+
+「球出来了，」参与争球的里普顿前卫喊道，「散开。出来了。」
 
 他在左侧的队友一个箭步横蹿过来拦特雷弗——特雷弗已接过迪肯的传球，正从右路突进。
 
@@ -4040,11 +4139,12 @@ The touch-judge ran up with his flag waving in the air, but the referee had othe
 “Here” was, Trevor saw with unspeakable disgust, some three yards from the goal-line. Rand-Brown had only had to take the pass, and he must have scored.
 
 ===Chinese===
+
 巡边员挥着旗子跑了上来，裁判却另有见解。
 
-“阵线之内前掉球，”他说，“在这儿争球。”
+「阵线之内前掉球，」他说，「在这儿争球。」
 
-特雷弗怀着难以言表的厌恶看到，“这儿”离球门线只有三码左右。兰德-布朗原本只需接住那记传球，就必得分无疑。
+特雷弗怀着难以言表的厌恶看到，「这儿」离球门线只有三码左右。兰德-布朗原本只需接住那记传球，就必得分无疑。
 
 ===Original===
 The Ripton forwards were beginning to find their feet better now, and they carried the scrum. A truculent-looking warrior in one of those ear-guards which are tied on by strings underneath the chin, and which add fifty percent to the ferocity of a forward’s appearance, broke away with the ball at his feet, and swept down the field with the rest of the pack at his heels. Trevor arrived too late to pull up the rush, which had gone straight down the right touchline, and it was not till Strachan fell on the ball on the Wrykyn twenty-five line that the danger ceased to threaten.
@@ -4056,13 +4156,14 @@ He was just getting round for the tenth time to bottle his opponent as before, w
 This was the man Rand-Brown was supposed to be marking, and once again did Barry’s substitute prove of what stuff his tackling powers were made. After his customary moment of hesitation, he had at the Riptonian’s neck. The Riptonian handed him off in a manner that recalled the palmy days of the old Prize Ring﻿—handing off was always slightly vigorous in the Ripton v. Wrykyn match﻿—and dashed over the line in the extreme corner.
 
 ===Chinese===
-此刻里普顿前锋们渐渐找到状态，把争球压着打。一个面目凶悍的武士——头上戴着那种用带子在下巴底下系牢的护耳，凭这物件，一个前锋的凶相能添上五成——带球突围，沿球场直冲而下，其余的前锋集团紧随其后。特雷弗赶到时已经太迟，没能拦住这波冲锋；它顺着右边边线一路碾压，直到斯特拉坎（Strachan）在里金二十五码线上扑住球，险情才算解除。
+
+此刻里普顿前锋们渐渐找到状态，把争球压着打。一个面目凶悍的武士——头上戴着那种用带子在下巴底下系牢的护耳，凭这物件，一个前锋的凶相能添上五成——带球突围，沿球场直冲而下，其余的前锋集团紧随其后。特雷弗赶到时已经太迟，没能拦住这波冲锋；它顺着右边边线一路碾压，直到斯特拉坎在里金二十五码线上扑住球，险情才算解除。
 
 即便此刻，学校的处境也不妙。对方攻势正猛，他们的三分卫只要来一回像样的配合，就极可能以一次达阵收场。所幸阿拉代斯和迪肯这对前卫，比他们对位盯防的那两个高出一筹。再者，里普顿前锋勾球迟缓，往往球还没传出去，阿拉代斯已把他盯的人妥妥地按进了泥里。
 
 他正第十度绕过去、打算照旧把他那对手罩在原地，脚下一滑。球出来的时候，他正四肢着地，而那位里普顿好手发现自己居然没人盯防，大喜过望，抡起球就往左边甩，那边正有本方一个翼锋三分卫游弋接应。
 
-这正是兰德-布朗本该盯住的人；而巴里（Barry）的替补再一次向世人展示了他擒抱功夫是何等材质。照例先迟疑了那么一瞬，他才朝那里普顿人的脖颈扑去。那一位一记推挡把他搡开，那手法直叫人想起旧日裸拳拳坛的全盛岁月——里普顿对里金一战里，推挡从来格外用力——随即从最远的边角处一跃冲过了阵线。
+这正是兰德-布朗本该盯住的人；而巴里的替补再一次向世人展示了他擒抱功夫是何等材质。照例先迟疑了那么一瞬，他才朝那里普顿人的脖颈扑去。那一位一记推挡把他搡开，那手法直叫人想起旧日裸拳拳坛的全盛岁月——里普顿对里金一战里，推挡从来格外用力——随即从最远的边角处一跃冲过了阵线。
 
 ===Original===
 There was anguish on the two touchlines. Trevor looked savage, but made no comment. The team lined up in silence.
@@ -4112,13 +4213,14 @@ Barry joined in the revels as well as his ankle would let him, but he was not fe
 At about eight, when things were beginning to grow really lively, and the noise seemed likely to crack the window at any moment, the door was flung open and Milton stalked in.
 
 ===Chinese===
+
 这一回，斯特拉坎轻而易举地补上了追加的两分。
 
 里普顿在剩下的几分钟里拼尽了全力，却毫无结果。比赛结束，里金领先一次攻门——一次攻门加一次达阵，对一次达阵。一个赛季里第二次，对里普顿之战以胜利告终——这种事，它可不习惯常有。
 
 ---
 
-当晚，西摩宿舍的高年级活动室欢腾了很久。满屋坐垫乱飞，天昏地暗；偶尔更暗——每当那位照例出面的活宝把煤气灯拧灭的时候。弥尔顿不在，他去参加里普顿之战后的晚宴了，代管宿舍的是米尔（Mill）。而高年级活动室对米尔没有半点敬意。
+当晚，西摩宿舍的高年级活动室欢腾了很久。满屋坐垫乱飞，天昏地暗；偶尔更暗——每当那位照例出面的活宝把煤气灯拧灭的时候。弥尔顿不在，他去参加里普顿之战后的晚宴了，代管宿舍的是米尔。而高年级活动室对米尔没有半点敬意。
 
 巴里也随着脚踝许可的程度加入了狂欢，但他心里并不痛快。无缘一队的失落，仍沉甸甸地压在心头。
 
@@ -4136,17 +4238,18 @@ As a matter of fact, the row *had* stopped﻿—directly he came in.
 “Congratulate you on your first, Barry. We’ve just had a meeting and given you your colours. Trevor told me to tell you.”
 
 ===Chinese===
-“这是闹的哪出？”他质问道，“立刻给我停下。”
+
+「这是闹的哪出？」他质问道，「立刻给我停下。」
 
 事实上，喧闹*确实*停了——就在他进门的那一刻。
 
-“巴里在这儿吗？”他问。
+「巴里在这儿吗？」他问。
 
-“在。”那位少年说。
+「在。」那位少年说。
 
-“恭喜你进了一队，巴里。我们刚开了会，决定授你队色。特雷弗让我来告诉你。”
+「恭喜你进了一队，巴里。我们刚开了会，决定授你队色。特雷弗让我来告诉你。」
 
-## XVII The Watchers in the Vault / 地窖里的守望者
+## XVII The Watchers in the Vault / 第十七章 地窖里的守望者
 
 ===Original===
 For the next three seconds you could have heard a cannonball drop. And that was equivalent, in the senior day-room at Seymour’s, to a dead silence. Barry stood in the middle of the room leaning on the stick on which he supported life, now that his ankle had been injured, and turned red and white in regular rotation, as the magnificence of the news came home to him.
@@ -4158,11 +4261,12 @@ Then the small voice of Linton was heard.
 A great shout went up from every corner of the room. Barry was one of the most popular members of the house, and everyone had been sorry for him when his sprained ankle had apparently put him out of the running for the last cap.
 
 ===Chinese===
+
 接下来三秒钟，连炮弹落地都听得见。在西摩宿舍的高年级活动室，这就等于死一般的寂静。巴里站在屋子中央，拄着那根自脚踝受伤以来赖以支撑生命的文明棍，红一阵白一阵有规律地变换着脸色，渐渐咂摸出这消息的分量。
 
 随后响起了林顿（Linton）细细的嗓音。
 
-“小萨米，麻烦你付我六个便士。”林顿说。原来他跟塞缪尔·门齐斯（Samuel Menzies）少爷对赌了六便士，赌巴里本学期能拿到一队队帽，而巴里拿到了。
+「小萨米，麻烦你付我六个便士。」林顿说。原来他跟塞缪尔·门齐斯（Samuel Menzies）少爷对赌了六便士，赌巴里本学期能拿到一队队帽，而巴里拿到了。
 
 屋子四角同时爆发出一阵大喊。巴里是宿舍里最受欢迎的人物之一，他那扭伤的脚踝眼看断送了最后一个队帽名额时，人人都替他惋惜。
 
@@ -4174,11 +4278,12 @@ Everyone crowded in to shake his hand. Barry thanked then all in a dazed way.
 And then the senior day-room, in spite of the fact that Milton had returned, gave itself up to celebrating the occasion with one of the most deafening uproars that had ever been heard even in that factory of noise. A babel of voices discussed the match of the afternoon, each trying to outshout the other. In one corner Linton was beating wildly on a biscuit-tin with part of a broken chair. Shoeblossom was busy in the opposite corner executing an intricate step-dance on somebody else’s box. McTodd had got hold of the red-hot poker, and was burning his initials in huge letters on the seat of a chair. Everyone, in short, was enjoying himself, and it was not until an advanced hour that comparative quiet was restored. It was a great evening for Barry, the best he had ever experienced.
 
 ===Chinese===
-“好样儿的巴里。”德拉蒙德（Drummond）喜滋滋地说。巴里晕晕乎乎地谢了他。
+
+「好样儿的巴里。」德拉蒙德喜滋滋地说。巴里晕晕乎乎地谢了他。
 
 大家涌上来跟他握手。巴里晕晕乎乎地把众人一一谢过。
 
-于是，高年级活动室——尽管弥尔顿已经回来——一头扎进了庆典，闹出即便在那座噪音工厂里也罕有其匹的震天喧嚣。七嘴八舌议论着下午的比赛，一个个都想压过别人。一个角落里，林顿正拿半把破椅子猛敲饼干筒。对面的角落里，休布洛瑟姆（Shoeblossom）忙着在别人的箱子上表演一套繁复的踢踏舞。麦克托德（McTodd）搞到了那根烧红的火钳，正用大号字母把姓名缩写烙在一把椅子的椅面上。总之，人人都玩得尽兴，直到夜深时分才恢复了相对的安静。对巴里来说，这是个盛大的夜晚，是他有生以来最好的一个。
+于是，高年级活动室——尽管弥尔顿已经回来——一头扎进了庆典，闹出即便在那座噪音工厂里也罕有其匹的震天喧嚣。七嘴八舌议论着下午的比赛，一个个都想压过别人。一个角落里，林顿正拿半把破椅子猛敲饼干筒。对面的角落里，休布洛瑟姆忙着在别人的箱子上表演一套繁复的踢踏舞。麦克托德搞到了那根烧红的火钳，正用大号字母把姓名缩写烙在一把椅子的椅面上。总之，人人都玩得尽兴，直到夜深时分才恢复了相对的安静。对巴里来说，这是个盛大的夜晚，是他有生以来最好的一个。
 
 ===Original===
 Clowes did not learn the news till he saw it on the notice-board, on the following Monday. When he saw it he whistled softly.
@@ -4190,13 +4295,14 @@ Clowes did not learn the news till he saw it on the notice-board, on the followi
 “That’s all right,” said Clowes. “He deserves it right enough, and I’m jolly glad you’ve given it him. But things will begin to move now, don’t you think? The League ought to have a word to say about the business. It’ll be a facer for them.”
 
 ===Chinese===
+
 直到下星期一在布告栏上看见，克劳斯才得知这消息。一看之下，他轻轻吹了声口哨。
 
-“我看你们把一队名额给巴里了，”碰到特雷弗时他说，“相当轰动。”
+「我看你们把一队名额给巴里了，」碰到特雷弗时他说，「相当轰动。」
 
-“弥尔顿和阿拉代斯都觉得他配得上。要是上场的是他而不是兰德-布朗，他们多半一分都得不到，我们还能多拿一次达阵。”
+「弥尔顿和阿拉代斯都觉得他配得上。要是上场的是他而不是兰德-布朗，他们多半一分都得不到，我们还能多拿一次达阵。」
 
-“这就对了，”克劳斯说，“他完全配得上，你们给了他，我高兴得很。不过这下事情要开始动了，你说是不是？联盟对这桩事总该有句话要说。对他们可是当头一棒。”
+「这就对了，」克劳斯说，「他完全配得上，你们给了他，我高兴得很。不过这下事情要开始动了，你说是不是？联盟对这桩事总该有句话要说。对他们可是当头一棒。」
 
 ===Original===
 “Do you remember,” asked Trevor, “saying that you thought it must be Rand-Brown who wrote those letters?”
@@ -4208,13 +4314,14 @@ Clowes did not learn the news till he saw it on the notice-board, on the followi
 “What made him think that?”
 
 ===Chinese===
-“你还记得不，”特雷弗问，“你说过，写那些信的必定是兰德-布朗？”
 
-“记得。怎么？”
+「你还记得不，」特雷弗问，「你说过，写那些信的必定是兰德-布朗？」
 
-“嗯，弥尔顿有个想法，把他书房翻个底朝天的也是兰德-布朗。”
+「记得。怎么？」
 
-“他怎么会这么想？”
+「嗯，弥尔顿有个想法，把他书房翻个底朝天的也是兰德-布朗。」
+
+「他怎么会这么想？」
 
 ===Original===
 Trevor related the Shoeblossom incident.
@@ -4226,13 +4333,14 @@ Clowes became quite excited.
 “It’s not in his study,” said Trevor, “because I looked everywhere for it, and got him to turn out his pockets, too. And yet I’ll swear he knows something about it. One thing struck me as a bit suspicious. I went straight into his study and showed him that last letter﻿—about the bat, you know, and accused him of writing it. Now, if he hadn’t been in the business somehow, he wouldn’t have understood what was meant by their saying ‘the bat you lost.’ It might have been an ordinary cricket-bat for all he knew. But he offered to let me search the study. It didn’t strike me as rum till afterwards. Then it seemed fishy. What do you think?”
 
 ===Chinese===
+
 特雷弗把休布洛瑟姆那件事讲了一遍。
 
 克劳斯顿时兴奋起来。
 
-“那兰德-布朗肯定就是那家伙，”他说，“你干吗不去会会他？没准球棒就藏在他书房里。”
+「那兰德-布朗肯定就是那家伙，」他说，「你干吗不去会会他？没准球棒就藏在他书房里。」
 
-“不在他书房，”特雷弗说，“因为我到处翻遍了，还让他把口袋也掏给我看过。可我还是敢发誓，他知道些内情。有件事我觉得有点可疑。我径直进他书房，把最后一封信拿给他看——就是关于球棒的那封，你晓得——并且指控是他写的。你想想，他要是跟这事毫无瓜葛，就不会明白信里说『你丢的那根球棒』是什么意思。在他听来，那没准就是根普普通通的板球棒。可他倒主动提出让我搜查书房。当时我没觉得不对劲，事后才咂摸出味儿来，太蹊跷了。你怎么看？”
+「不在他书房，」特雷弗说，「因为我到处翻遍了，还让他把口袋也掏给我看过。可我还是敢发誓，他知道些内情。有件事我觉得有点可疑。我径直进他书房，把最后一封信拿给他看——就是关于球棒的那封，你晓得——并且指控是他写的。你想想，他要是跟这事毫无瓜葛，就不会明白信里说『你丢的那根球棒』是什么意思。在他听来，那没准就是根普普通通的板球棒。可他倒主动提出让我搜查书房。当时我没觉得不对劲，事后才咂摸出味儿来，太蹊跷了。你怎么看？」
 
 ===Original===
 Clowes thought so too, but admitted that he did not see of what use the suspicion was going to be. Whether Rand-Brown knew anything about the affair or not, it was quite certain that the bat was not with him.
@@ -4248,7 +4356,8 @@ Lockup was still at six, so at a quarter to that hour they slipped down into the
 A quarter of an hour passed. The lockup bell sounded faintly. Moriarty began to grow tired.
 
 ===Chinese===
-与此同时，奥哈拉（O’Hara）认定重操侦探旧业的时机到了。莫里亚蒂（Moriarty）深表赞同，两人决定当晚不去体育馆，改去光顾地窖，拳击方面放自己一天假。离奥尔德肖特（Aldershot）比赛还早着呢。
+
+与此同时，奥哈拉（O』Hara）认定重操侦探旧业的时机到了。莫里亚蒂深表赞同，两人决定当晚不去体育馆，改去光顾地窖，拳击方面放自己一天假。离奥尔德肖特比赛还早着呢。
 
 锁门仍是六点，于是差一刻六点时，两人溜进地窖，各就各位。
 
@@ -4264,11 +4373,12 @@ A quarter of an hour passed. The lockup bell sounded faintly. Moriarty began to 
 The door had opened. They could see a figure dimly outlined in the semidarkness. Footsteps passed down into the vault, and there came a sound as if the unknown had cannoned into a chair, followed by a sharp intake of breath, expressive of pain. A scraping sound, and a flash of light, and part of the vault was lit by a candle. O’Hara caught a glimpse of the unknown’s face as he rose from lighting the candle, but it was not enough to enable him to recognise him. The candle was standing on a chair, and the light it gave was too feeble to reach the face of anyone not on a level with it.
 
 ===Chinese===
-“这值得吗？”他说，“他们要真打算来，不早就来了？”
 
-“再给他们一刻钟，”奥哈拉说，“过了这村——”
+「这值得吗？」他说，「他们要真打算来，不早就来了？」
 
-“*嘘！*”莫里亚蒂低声道。
+「再给他们一刻钟，」奥哈拉说，「过了这村——」
+
+「*嘘！*」莫里亚蒂低声道。
 
 门开了。昏暗中隐约可见一个人影。脚步声往地窖深处下去，接着传来一声闷响，仿佛那陌生人撞上了椅子，随后是猛地吸进一口冷气、显然是疼的动静。一阵刮擦声，一道光闪过，蜡烛照亮了地窖的一角。陌生人俯身点完蜡烛直起身时，奥哈拉瞥见了他的脸，可还不足以认出是谁。蜡烛立在椅子上，光线太弱，照不到与它不在同一高度上的任何人的脸。
 
@@ -4300,15 +4410,16 @@ Moriarty nudged O’Hara.
 A strong smell of tobacco showed that the diagnosis had been a true one. Each of the figures in turn lit his pipe at the candle, and sat back, still in silence. It could not have been very pleasant, smoking in almost pitch darkness, but it was breaking rules, which was probably the main consideration that swayed the smokers. They puffed away steadily, till the two Irishmen were wrapped about in invisible clouds.
 
 ===Chinese===
+
 烛光暗了一瞬，黑暗中传来吸烟吐气的声音。
 
 奥哈拉又碰了碰莫里亚蒂。
 
-这一碰是说：“抽烟呢！”
+这一碰是说：「抽烟呢！」
 
 莫里亚蒂碰了碰奥哈拉。
 
-这一碰的意思是：“正是抽烟！”
+这一碰的意思是：「正是抽烟！」
 
 浓烈的烟草味证明这一诊断准确无误。那几个人影挨个就着蜡烛点燃烟斗，靠回椅背，依旧一言不发。在近乎漆黑的地方抽烟，想必不怎么舒服，但这是在违反校规，而这多半才是左右烟客们的主要考量。他们不紧不慢地吞云吐雾，直到把两个爱尔兰人裹进了看不见的云雾里。
 
@@ -4322,11 +4433,12 @@ A rasping voice shattered the silence.
 It was the well-known voice of Mr. Robert Dexter, O’Hara and Moriarty’s beloved housemaster.
 
 ===Chinese===
+
 接着，一件怪事发生了。我知道这么说侵犯版权，但这句话跟这桩事实在太贴切，里德·哈格德先生（Rider Haggard）想必不会见怪。发生的*确实*是件怪事。
 
 一个刺耳的嗓音击碎了寂静。
 
-“下面那些小子，”那嗓音说，“立刻上来。我说，立刻上来。”
+「下面那些小子，」那嗓音说，「立刻上来。我说，立刻上来。」
 
 那是罗伯特·德克斯特先生（Mr. Robert Dexter）——奥哈拉和莫里亚蒂敬爱的舍监——人尽皆知的嗓音。
 
@@ -4350,13 +4462,14 @@ A hurried whispering was in progress among the unknowns. Apparently they saw tha
 As each came up the steps and passed him, Mr. Dexter observed “Ha!” and appeared to make a note of his name. The last of the six was just leaving him after this process had been completed, when Mr. Dexter called him back.
 
 ===Chinese===
-“立刻上来。”他又说了一遍。
+
+「立刻上来。」他又说了一遍。
 
 一股烟草烟雾劈头从黑暗中朝他涌来。蜡烛在第一声警报时就已被吹灭，他虽然有所怀疑，却没意识到此前一直在抽烟。
 
 那几个陌生人正低声急促地交换意见。显然他们明白大势已去，便择着路朝门口走去。
 
-每上来一个、走过他身边，德克斯特先生便哼一声“哈！”，似乎把名字记下了一笔。六人中的最后一个刚走完这道工序要离开，德克斯特先生又把他叫了回来。
+每上来一个、走过他身边，德克斯特先生便哼一声「哈！」，似乎把名字记下了一笔。六人中的最后一个刚走完这道工序要离开，德克斯特先生又把他叫了回来。
 
 ===Original===
 “That is not all,” he said, suspiciously.
@@ -4372,17 +4485,18 @@ Neither of the Irishmen recognised the voice. Its owner was a stranger to them.
 “I have no doubt,” said the housemaster, “that you imagine that you are doing a very chivalrous thing by trying to hide them, but you will gain nothing by it. You may go.”
 
 ===Chinese===
-“还没完。”他狐疑地说。
 
-“完了，先生。”最后那位陌生人说。
+「还没完。」他狐疑地说。
+
+「完了，先生。」最后那位陌生人说。
 
 两个爱尔兰人谁都没听出这嗓音。它的主人对他们来说是个陌生人。
 
-“我告诉你，没完，”德克斯特先生厉声道，“你在向我隐瞒实情。奥哈拉和莫里亚蒂就在下面——我自己宿舍的两个学生。我亲眼看见他们下去的。”
+「我告诉你，没完，」德克斯特先生厉声道，「你在向我隐瞒实情。奥哈拉和莫里亚蒂就在下面——我自己宿舍的两个学生。我亲眼看见他们下去的。」
 
-“他们跟我们没关系，先生。我们根本没见到他们。”
+「他们跟我们没关系，先生。我们根本没见到他们。」
 
-“我不怀疑，”舍监说，“你们自以为包庇同伴是件很有骑士风度的事，可这样你们什么好处也捞不着。走吧。”
+「我不怀疑，」舍监说，「你们自以为包庇同伴是件很有骑士风度的事，可这样你们什么好处也捞不着。走吧。」
 
 ===Original===
 He came to the top of the steps, and it seemed as if he intended to plunge into the darkness in search of the suspects. But, probably realising the futility of such a course, he changed his mind, and delivered an ultimatum from the top step.
@@ -4394,13 +4508,14 @@ No reply.
 “O’Hara and Moriarty, I know perfectly well that you are down there. Come up immediately.”
 
 ===Chinese===
+
 他走到台阶顶上，看那架势，是要一头扎进黑暗里去搜捕嫌犯了。但多半是意识到此举徒劳，他改了主意，站在最高一级台阶上发表最后通牒。
 
-“奥哈拉，莫里亚蒂。”
+「奥哈拉，莫里亚蒂。」
 
 无人应答。
 
-“奥哈拉，莫里亚蒂，我心里一清二楚，你们就在下面。立刻上来。”
+「奥哈拉，莫里亚蒂，我心里一清二楚，你们就在下面。立刻上来。」
 
 ===Original===
 Dignified silence from the vault.
@@ -4414,15 +4529,16 @@ He turned, and the door slammed behind him.
 “Wait,” said O’Hara, “I’m thinking.”
 
 ===Chinese===
+
 地窖方面以庄严的沉默相对。
 
-“好，我就在这儿等，等你们自愿上来。识相的马上就上来。我警告你们，休想把我耗垮。”
+「好，我就在这儿等，等你们自愿上来。识相的马上就上来。我警告你们，休想把我耗垮。」
 
 他一转身，门在他身后砰地关上了。
 
-“咱们怎么办？”莫里亚蒂低声问。现在低语总算安全了。
+「咱们怎么办？」莫里亚蒂低声问。现在低语总算安全了。
 
-“等等，”奥哈拉说，“我在想。”
+「等等，」奥哈拉说，「我在想。」
 
 ===Original===
 O’Hara thought. For many minutes he thought in vain. At last there came flooding back into his mind a memory of the days of his faghood. It was after that that he had been groping all the time. He remembered now. Once in those days there had been an unexpected function in the middle of term. There were needed for that function certain chairs. He could recall even now his furious disgust when he and a select body of fellow fags had been pounced upon by their form-master, and coerced into forming a line from the junior block to the cloisters, for the purpose of handing chairs. True, his form-master had stood ginger-beer after the event, with princely liberality, but the labour was of the sort that gallons of ginger-beer will not make pleasant. But he ceased to regret the episode now. He had been at the extreme end of the chair-handling chain. He had stood in a passage in the junior block, just by the door that led to the masters’ garden, and which﻿—he remembered﻿—was never locked till late at night. And while he stood there, a pair of hands﻿—apparently without a body﻿—had heaved up chair after chair through a black opening in the floor. In other words, a trapdoor connected with the vault in which he now was.
@@ -4444,11 +4560,12 @@ He imparted these reminiscences of childhood to Moriarty. They set off to search
 This was a problem that wanted some solving. Eventually they managed it, O’Hara leaning over and fishing for it, while Moriarty held his legs.
 
 ===Chinese===
-“乖乖！”莫里亚蒂忽然叫了一声。
 
-“怎么？”
+「乖乖！」莫里亚蒂忽然叫了一声。
 
-“哎，咱们怎么把门关上？”
+「怎么？」
+
+「哎，咱们怎么把门关上？」
 
 这可是个需要好好解决的问题。最后他们成功了：奥哈拉探身下去够那门，莫里亚蒂抱住他的双腿。
 
@@ -4462,9 +4579,10 @@ Moriarty did not care to suppose anything so unpleasant.
 Mr. Dexter was still prowling about on the junior gravel, when the two Irishmen ran round and across the senior gravel to the gymnasium. Here they put in a few minutes’ gentle sparring, and then marched boldly up to Mr. Day (who happened to have looked in five minutes after their arrival) and got their paper.
 
 ===Chinese===
+
 也是运气使然——这一晚运气始终眷顾他们——活板门上面也有一道闩，和下面一样。
 
-“要是那道闩先插上了，可怎么好！”他们把门固定归位时，奥哈拉说。
+「要是那道闩先插上了，可怎么好！」他们把门固定归位时，奥哈拉说。
 
 莫里亚蒂不愿设想如此不愉快的情形。
 
@@ -4478,9 +4596,10 @@ Mr. Dexter was still prowling about on the junior gravel, when the two Irishmen
 That profound thinker, Mr. Tony Weller, was never so correct as in his views respecting the value of an alibi. There are few better things in an emergency.
 
 ===Chinese===
-“奥哈拉和莫里亚蒂是几点到体育馆的？”第二天早晨，德克斯特先生问戴先生。
 
-“奥哈拉和莫里亚蒂？真不巧，记不得了。我只知道他们*离开*大约是在差一刻七点。”
+「奥哈拉和莫里亚蒂是几点到体育馆的？」第二天早晨，德克斯特先生问戴先生。
+
+「奥哈拉和莫里亚蒂？真不巧，记不得了。我只知道他们*离开*大约是在差一刻七点。」
 
 那位深刻的思想家托尼·威勒先生（Tony Weller），他关于不在场证明之价值的见解从未如此正确过。危急关头，鲜有比这更好用的东西。
 
@@ -4496,7 +4615,8 @@ A feeling of blank despair seized upon him. He thought of the dismay of the ferr
 There was nobody about. Perhaps he might break in somehow. But then there was nothing to get to work with. He could not kick the door down. No, he must give it up, and the ferrets’ breakfast-hour must be postponed. Possibly Harvey might be able to think of something.
 
 ===Chinese===
-第二天早晨轮到伦福德（Renford）早起喂雪貂。前一天是哈维（Harvey）喂的。
+
+第二天早晨轮到伦福德早起喂雪貂。前一天是哈维喂的。
 
 伦福德不是个爱早起的少年，但为了雪貂的事业，什么他都肯忍受。于是六点整，他从床上溜下来，轻手轻脚穿好衣服，免得搅扰寝室里其他人，一路跑向地窖。他大吃一惊：地窖竟上了锁。以他全部阅历而论，这种事还从未有过。他拽住门把手死命拉，门却一分一毫也不肯让步。「门户开放」政策已经失宠，不再得当权者的青睐了。
 
@@ -4548,13 +4668,14 @@ Harvey went, and, waiting till the coast was clear, attached himself to the hand
 Renford and he went over to school that morning with long faces and a general air of acute depression. It was perhaps fortunate for their purpose that they did, for had their appearance been normal it might not have attracted O’Hara’s attention. As it was, the Irishman, meeting them on the junior gravel, stopped and asked them what was wrong. Since the adventure in the vault, he had felt an interest in Renford and Harvey.
 
 ===Chinese===
+
 「你肯定他们是上了锁？不会只是卡住了什么的？」
 
 「那把手我拽了老半天。不信你自己去看看。」
 
 哈维去了，等到四下无人，用一只灵长类才有的手劲攀住把手，铆足全身力气猛拉了一把。果如伦福德所言。门上了锁，毫无疑问。
 
-那天早晨，两人拉长着脸去上学，周身笼着一股深重的愁云惨雾。于他们的大事而言，这倒是件幸事，因为倘若神色如常，也许引不起奥哈拉（O’Hara）的注意。而眼下，这位爱尔兰人在低年级砾石道上迎面碰上他们，便停下问出了什么事。自地窖一役之后，他对伦福德和哈维就一直怀有一份关注。
+那天早晨，两人拉长着脸去上学，周身笼着一股深重的愁云惨雾。于他们的大事而言，这倒是件幸事，因为倘若神色如常，也许引不起奥哈拉（O』Hara）的注意。而眼下，这位爱尔兰人在低年级砾石道上迎面碰上他们，便停下问出了什么事。自地窖一役之后，他对伦福德和哈维就一直怀有一份关注。
 
 ===Original===
 The two told their story in alternate sentences like the Strophe and Antistrophe of a Greek chorus. (“Steichomuthics,” your Greek scholar calls it, I fancy. Ha, yes! Just so.)
@@ -4616,9 +4737,10 @@ He prepared for fresh efforts.
 So desperate was he, that he even resorted to crude methods like the throwing of paper balls and the dropping of books. And when your really scientific ragger sinks to this, he is nearing the end of his tether. O’Hara hated to be rude, but there seemed no help for it.
 
 ===Chinese===
+
 奥哈拉主动请缨，心里没有半点迟疑。他确信自己能兑现承诺。因为他没有忘记：今天是星期二——换言之，到十点三刻课间为止是个数学早晨。如前文所释，这意味着全校都坐在教室里的时候，只要他乐意，他可以待在外面走廊上。他要干的事，不会有目击者。
 
-可是，命运那常有的乖张脾气又发作了：班克斯先生（Mr. Banks）今天早晨的心绪温顺得出奇，隐忍得出奇。换作别的日子，奥哈拉干下这些勾当早被逐出教室、永不准回返，今天却只换来一句温和的「别那样，奥哈拉，劳驾」，甚至只是那句可笑地不相称的「奥哈拉！」这实在叫人灰心。奥哈拉开始愤愤自问：捣乱要是落得这般待遇，捣乱还有什么意思。而时间正在飞逝，他对伦福德和哈维的承诺仍未兑现。
+可是，命运那常有的乖张脾气又发作了：班克斯先生今天早晨的心绪温顺得出奇，隐忍得出奇。换作别的日子，奥哈拉干下这些勾当早被逐出教室、永不准回返，今天却只换来一句温和的「别那样，奥哈拉，劳驾」，甚至只是那句可笑地不相称的「奥哈拉！」这实在叫人灰心。奥哈拉开始愤愤自问：捣乱要是落得这般待遇，捣乱还有什么意思。而时间正在飞逝，他对伦福德和哈维的承诺仍未兑现。
 
 他准备发起新一轮攻势。
 
@@ -4702,7 +4824,7 @@ When the bell rang for the quarter to eleven interval the ferrets were in their 
 
 十点三刻课间的铃声响起时，雪貂们已在新居里美滋滋地分食一块肉——伦福德的贡献，从早晨那顿里省下的——而奥哈拉呢，一副从未离开过走廊半步的模样，正穿过散场的数学班，去大大方方地向班克斯先生赔礼——这是他雷打不动的惯例——为的是他上午课堂上的可耻行径。
 
-## XIX The Mayor’s Visit / 市长的来访
+## XIX The Mayor’s Visit / 第十九章 市长的来访
 
 ===Original===
 School prefects at Wrykyn did weekly essays for the headmaster. Those who had got their scholarships at the ’Varsity, or who were going up in the following year, used to take their essays to him after school and read them to him﻿—an unpopular and nerve-destroying practice, akin to suicide. Trevor had got his scholarship in the previous November. He was due at the headmaster’s private house at six o’clock on the present Tuesday. He was looking forward to the ordeal not without apprehension. The essay subject this week had been “One man’s meat is another man’s poison,” and Clowes, whose idea of English Essay was that it should be a medium for *intempestive* frivolity, had insisted on his beginning with, “While I cannot conscientiously go so far as to say that one man’s meat is another man’s poison, yet I am certainly of opinion that what is highly beneficial to one man may, on the other hand, to another man, differently constituted, be extremely deleterious, and, indeed, absolutely fatal.”
@@ -4712,11 +4834,12 @@ Trevor was not at all sure how the headmaster would take it. But Clowes had seem
 He was putting the final polish on this gem of English literature at half-past five, when Milton came in.
 
 ===Chinese===
-里金（Wrykyn）的级长每周都要给校长写一篇议论文。凡是已经在大学拿到奖学金的，或是来年就要上大学的，照例要在放学后把文章带到校长私宅去，当面读给他听——这可是桩不得人心、摧残神经的苦役，与自杀无异。特雷弗（Trevor）去年十一月拿到了奖学金。本周二下午六点，他就该到校长私宅报到。他怀着不小的忐忑期待着这场酷刑。这星期的题目是「甲之美食，乙之砒霜」，而克劳斯（Clowes）——在他看来，英语议论文这东西，就该是*不合时宜的*插科打诨的载体——硬是让他以下面这句开场：「吾虽凭良心不敢遽然断言，甲之美食即乙之砒霜，然吾确实以为，于一人大有补益之物，反观之于另一禀赋迥异之人，或可极端有害，且诚然，绝对致命。」
+
+里金的级长每周都要给校长写一篇议论文。凡是已经在大学拿到奖学金的，或是来年就要上大学的，照例要在放学后把文章带到校长私宅去，当面读给他听——这可是桩不得人心、摧残神经的苦役，与自杀无异。特雷弗去年十一月拿到了奖学金。本周二下午六点，他就该到校长私宅报到。他怀着不小的忐忑期待着这场酷刑。这星期的题目是「甲之美食，乙之砒霜」，而克劳斯——在他看来，英语议论文这东西，就该是*不合时宜的*插科打诨的载体——硬是让他以下面这句开场：「吾虽凭良心不敢遽然断言，甲之美食即乙之砒霜，然吾确实以为，于一人大有补益之物，反观之于另一禀赋迥异之人，或可极端有害，且诚然，绝对致命。」
 
 特雷弗完全拿不准校长会作何感想。可当初他提议把这句删掉时，克劳斯那副伤心欲绝的模样让他于心不忍，只好由它留着。
 
-五点半，他正在给这件英国文学的瑰宝做最后的抛光，弥尔顿（Milton）走了进来。
+五点半，他正在给这件英国文学的瑰宝做最后的抛光，弥尔顿走了进来。
 
 ===Original===
 “Busy?” said Milton.
@@ -4730,7 +4853,8 @@ Trevor scratched out two words and substituted two others, made a couple of pict
 “What’s up?” he said.
 
 ===Chinese===
-“忙吗？”弥尔顿说。
+
+「忙吗？」弥尔顿说。
 
 特雷弗说再有一分钟就好。
 
@@ -4738,7 +4862,7 @@ Trevor scratched out two words and substituted two others, made a couple of pict
 
 特雷弗划掉两个字，换上另外两个字，又点上两朵颇具观赏性的墨渍，然后搁下笔，宣布大功告成。
 
-“什么事？”他说。
+「什么事？」他说。
 
 ===Original===
 “It’s about the League,” said Milton.
@@ -4754,17 +4878,18 @@ Trevor nodded. This had happened on the Sunday of that week.
 “By Jove, I never thought of that.”
 
 ===Chinese===
-“是联盟（League）的事。”弥尔顿说。
 
-“查出什么了？”
+「是联盟（League）的事。」弥尔顿说。
 
-“没查出什么大不了的东西。不过我一直在打听。记得我请你把那几封信给我看看吗？”
+「查出什么了？」
+
+「没查出什么大不了的东西。不过我一直在打听。记得我请你把那几封信给我看看吗？」
 
 特雷弗点点头。那是本周星期天的事。
 
-“嗯，我想看看邮戳。”
+「嗯，我想看看邮戳。」
 
-“天哪，我压根没想到这一层。”
+「天哪，我压根没想到这一层。」
 
 ===Original===
 Milton continued with the businesslike air of the detective who explains in the last chapter of the book how he did it.
@@ -4780,17 +4905,18 @@ Trevor pulled out the letters in question. “So they do,” he said, “Chester
 “It’s a small hamlet about two miles from here across the downs. There’s only one shop in the place, which acts as post-office and tobacconist and everything else. I thought that if I went there and asked about those letters, they might remember who it was that sent them, if I showed them a photograph.”
 
 ===Chinese===
+
 弥尔顿摆出一副干练的架势，活像侦探小说最后一章里向读者解说破案经过的大侦探。
 
-“我果然发现，两封信是从同一个地方寄出的。”
+「我果然发现，两封信是从同一个地方寄出的。」
 
-特雷弗掏出那两封信。“还真是，”他说，“切斯特顿（Chesterton）。”
+特雷弗掏出那两封信。「还真是，」他说，「切斯特顿（Chesterton）。」
 
-“你了解切斯特顿吗？”弥尔顿问。
+「你了解切斯特顿吗？」弥尔顿问。
 
-“只闻其名。”
+「只闻其名。」
 
-“那是个小村子，离这儿两英里，翻过丘原就到。全村只有一家铺子，邮政、烟草，还有别的什么营生，一概由它兼营。我想，要是我去那儿打听打听那两封信，再给他们看几张照片，他们说不定还记得信是谁寄的。”
+「那是个小村子，离这儿两英里，翻过丘原就到。全村只有一家铺子，邮政、烟草，还有别的什么营生，一概由它兼营。我想，要是我去那儿打听打听那两封信，再给他们看几张照片，他们说不定还记得信是谁寄的。」
 
 ===Original===
 “By Jove,” said Trevor, “of course! Did you? What happened?”
@@ -4804,15 +4930,16 @@ Trevor pulled out the letters in question. “So they do,” he said, “Chester
 “Well?”
 
 ===Chinese===
-“天哪，”特雷弗说，“当然！你去了？结果怎么样？”
 
-“昨天下午去的。我带了六张左右各个家伙的照片，其中有兰德-布朗（Rand-Brown）的。”
+「天哪，」特雷弗说，「当然！你去了？结果怎么样？」
 
-“且慢。切斯特顿既然在两英里外，兰德-布朗就不可能寄这些信。放学后他没那工夫。我收到信之前的两个下午，他都在球场上。”
+「昨天下午去的。我带了六张左右各个家伙的照片，其中有兰德-布朗的。」
 
-“我知道，”弥尔顿说，“我当时没想到这一点。”
+「且慢。切斯特顿既然在两英里外，兰德-布朗就不可能寄这些信。放学后他没那工夫。我收到信之前的两个下午，他都在球场上。」
 
-“后来呢？”
+「我知道，」弥尔顿说，「我当时没想到这一点。」
+
+「后来呢？」
 
 ===Original===
 “One of the points about the Chesterton post-office is that there’s no letter-box outside. You have to go into the shop and hand anything you want to post across the counter. I thought this was a tremendous score for me. I thought they would be bound to remember who handed in the letters. There can’t be many at a place like that.”
@@ -4826,15 +4953,16 @@ Trevor pulled out the letters in question. “So they do,” he said, “Chester
 “My dear chap, she identified them all, one after the other. The first was one of Clowes. She was prepared to swear on oath that that was the chap who had sent the letters. Then I shot a photograph of you across the counter, and doubts began to creep in. She said she was certain it was one of those two ‘la-ads,’ but couldn’t quite say which. To keep her amused I fired in photograph number three﻿—Allardyce’s. She identified that, too. At the end of ten minutes she was pretty sure that it was one of the six﻿—the other three were Paget, Clephane, and Rand-Brown﻿—but she was not going to bind herself down to any particular one. As I had come to the end of my stock of photographs, and was getting a bit sick of the game, I got up to go, when in came another ornament of Chesterton from a room at the back of the shop. He was quite a kid, not more than a hundred and fifty at the outside, so, as a last chance, I tackled him on the subject. He looked at the photographs for about half an hour, mumbling something about it not being ‘thiccy ’un’ or ‘that ’un,’ or ‘that ’ere tother ’un,’ until I began to feel I’d had enough of it. Then it came out that the real chap who had sent the letters was a ‘la-ad’ with light hair, not so big as me﻿—”
 
 ===Chinese===
-“切斯特顿那家邮政所有一个特点：门外没有信箱。要寄什么，都得走进店里，隔着柜台亲手递交。我原先以为这是我的一大胜算。我想他们必定记得信是谁交的。那种地方来往的人不会多。”
 
-“他们记得吗？”
+「切斯特顿那家邮政所有一个特点：门外没有信箱。要寄什么，都得走进店里，隔着柜台亲手递交。我原先以为这是我的一大胜算。我想他们必定记得信是谁交的。那种地方来往的人不会多。」
 
-“信确凿是交进来了，这个他们记得清清楚楚，可除了这一点，他们简直一无是处。店里有个老太太，我看年纪约莫三百一十岁。且不说她当年可曾聪明过，如今她只会咿咿呀呀。我开场先花一先令，买了一包看着就有毒的糖果。出门后我把整包都给了村里一个小孩子。但愿没把他毒死。就这样撒完了打窝的饵料，我掏出照片，报上那两封信和寄出的日期，请她出手指认寄信人。”
+「他们记得吗？」
 
-“她认了吗？”
+「信确凿是交进来了，这个他们记得清清楚楚，可除了这一点，他们简直一无是处。店里有个老太太，我看年纪约莫三百一十岁。且不说她当年可曾聪明过，如今她只会咿咿呀呀。我开场先花一先令，买了一包看着就有毒的糖果。出门后我把整包都给了村里一个小孩子。但愿没把他毒死。就这样撒完了打窝的饵料，我掏出照片，报上那两封信和寄出的日期，请她出手指认寄信人。」
 
-“老兄，她挨个儿全认了。头一张是克劳斯的。她已备好对天发誓，寄信的正是这位仁兄。接着我把你的一张照片隔着柜台推过去，她的疑心开始冒头。她说确信是那两个「伢子」之一，只是说不准是哪个。为了逗她继续玩下去，我又甩过去第三张——阿拉代斯（Allardyce）的。那张她也认了。十分钟下来，她已经相当有把握是六个人之一——另外三张是佩吉特（Paget）、克莱芬（Clephane）和兰德-布朗——但她不打算把自己拴死在哪一个上。我照片库存告罄，对这游戏也腻味起来了，正起身要走，铺子后头的屋里又进来一位切斯特顿的俊彦。他完全是个小不点儿，往多里说不超过一百五十岁，于是作为最后一线希望，我拿这个话题向他发起进攻。他对着照片端详了约莫半个钟头，嘴里咕哝着不是「这伢」就是「那伢」，再不然就是「那边的那个伢」，直到我开始觉得实在受够了。最后总算问出，真正寄信的是个「伢子」，浅色头发，个子没我大——”
+「她认了吗？」
+
+「老兄，她挨个儿全认了。头一张是克劳斯的。她已备好对天发誓，寄信的正是这位仁兄。接着我把你的一张照片隔着柜台推过去，她的疑心开始冒头。她说确信是那两个「伢子」之一，只是说不准是哪个。为了逗她继续玩下去，我又甩过去第三张——阿拉代斯的。那张她也认了。十分钟下来，她已经相当有把握是六个人之一——另外三张是佩吉特、克莱芬和兰德-布朗——但她不打算把自己拴死在哪一个上。我照片库存告罄，对这游戏也腻味起来了，正起身要走，铺子后头的屋里又进来一位切斯特顿的俊彦。他完全是个小不点儿，往多里说不超过一百五十岁，于是作为最后一线希望，我拿这个话题向他发起进攻。他对着照片端详了约莫半个钟头，嘴里咕哝着不是「这伢」就是「那伢」，再不然就是「那边的那个伢」，直到我开始觉得实在受够了。最后总算问出，真正寄信的是个「伢子」，浅色头发，个子没我大——」
 
 ===Original===
 “That doesn’t help us much,” said Trevor.
@@ -4850,17 +4978,18 @@ Trevor pulled out the letters in question. “So they do,” he said, “Chester
 “No. Bareheaded. You wouldn’t expect him to give himself away by wearing a house-cap?”
 
 ===Chinese===
-“这帮不上什么忙。”特雷弗说。
 
-“——而且是个「像模像样的小绅士」。所以咱们只消去找某位谈吐仪表都打磨得溜光水滑的年轻公爵，再配一头浅色茅草顶就行了。”
+「这帮不上什么忙。」特雷弗说。
 
-“全校总共有三百六十七个浅头发的家伙。”特雷弗心平气和地说。
+「——而且是个「像模像样的小绅士」。所以咱们只消去找某位谈吐仪表都打磨得溜光水滑的年轻公爵，再配一头浅色茅草顶就行了。」
 
-“我自己数的是三百六十八，”弥尔顿说，“不过我可能数错了。总之，我的调查结果就摆在这儿。你要能从中琢磨出什么名堂，尽管拿去用。再见。”
+「全校总共有三百六十七个浅头发的家伙。」特雷弗心平气和地说。
 
-“慢着，”特雷弗起身说，“那家伙头上戴没戴什么帽子？”
+「我自己数的是三百六十八，」弥尔顿说，「不过我可能数错了。总之，我的调查结果就摆在这儿。你要能从中琢磨出什么名堂，尽管拿去用。再见。」
 
-“没有。光着脑袋。总不能指望他戴着宿舍帽自己把自己供出来吧？”
+「慢着，」特雷弗起身说，「那家伙头上戴没戴什么帽子？」
+
+「没有。光着脑袋。总不能指望他戴着宿舍帽自己把自己供出来吧？」
 
 ===Original===
 Trevor went over to the headmaster’s revolving this discovery in his mind. It was not much of a clue, but the smallest clue is better than nothing. To find out that the sender of the League letters had fair hair narrowed the search down a little. It cleared the more raven-locked members of the school, at any rate. Besides, by combining his information with Milton’s, the search might be still further narrowed down. He knew that the polite letter-writer must be either in Seymour’s or in Donaldson’s. The number of fair-haired youths in the two houses was not excessive. Indeed, at the moment he could not recall any; which rather complicated matters.
@@ -4874,11 +5003,12 @@ Trevor went into the room, which was a sort of spare study, and sat down, wonder
 A quarter of an hour later the sound of voices broke in upon his peace. The headmaster was coming down the hall with the intention of showing his visitor out. The door of Trevor’s room was ajar, and he could hear distinctly what was being said. He had no particular desire to play the eavesdropper, but the part was forced upon him.
 
 ===Chinese===
-特雷弗朝校长宅邸走去，一路上把这一发现翻来覆去地盘算。线索算不上什么，可再小的线索也聊胜于无。查明联盟信件的寄信人长着浅色头发，多少把搜索范围缩小了一点。至少，全校那些一头鸦羽黑发的成员可以排除嫌疑了。再者，把他的情报和弥尔顿的合在一起，范围还能进一步收窄。他知道，那位彬彬有礼的写信人必定在西摩宿舍（Seymour’s）或唐纳森宿舍（Donaldson’s）二者之一。这两栋宿舍里的浅发少年并不算多。说实在的，眼下他一个都想不起来；这就把事情弄得更棘手了。
+
+特雷弗朝校长宅邸走去，一路上把这一发现翻来覆去地盘算。线索算不上什么，可再小的线索也聊胜于无。查明联盟信件的寄信人长着浅色头发，多少把搜索范围缩小了一点。至少，全校那些一头鸦羽黑发的成员可以排除嫌疑了。再者，把他的情报和弥尔顿的合在一起，范围还能进一步收窄。他知道，那位彬彬有礼的写信人必定在西摩宿舍（Seymour』s）或唐纳森宿舍（Donaldson』s）二者之一。这两栋宿舍里的浅发少年并不算多。说实在的，眼下他一个都想不起来；这就把事情弄得更棘手了。
 
 他到了校长宅邸门前，敲了敲门，被引进门厅侧面、靠近大门的一个房间。管家告诉他，校长此刻正有事。特雷弗因为常为公干从前门去见校长，跟这位管家有几分点头之交，便问来的是谁。
 
-“尤斯塔斯·布里格斯爵士（Sir Eustace Briggs）。”管家说着，便朝门厅尽头绿呢隔墙后面他自己的老窝方向遁去了。
+「尤斯塔斯·布里格斯爵士。」管家说着，便朝门厅尽头绿呢隔墙后面他自己的老窝方向遁去了。
 
 特雷弗走进那个房间——那是间备用书房——坐下来纳闷，里金市长这么晚的钟点跑来见校长，究竟所为何来。
 
@@ -4894,13 +5024,14 @@ Sir Eustace seemed excited.
 “I will make a thorough inquiry, Sir Eustace,” said the bass voice of the headmaster.
 
 ===Chinese===
+
 尤斯塔斯爵士似乎很激动。
 
-“这万万不合乎我的习惯，”他正说着，“就阁下所管教诸生之操行，提出不必要的申诉。”（尤斯塔斯·布里格斯爵士对简短口语化的表达方式一向没有好感。宁可性命不保，他也不肯拿“抱怨你们的学生”来替换他方才使用的那句威严的公式。他说话的派头，仿佛很享受挑选字眼的过程。每个词出口之前，他似乎都要停顿斟酌一番。刻薄的人——都是嫉妒他显赫仕途的家伙——常说，他这样做，是因为生怕稍一放松警惕，就吞掉一个词头的 h 音。）
+「这万万不合乎我的习惯，」他正说着，「就阁下所管教诸生之操行，提出不必要的申诉。」（尤斯塔斯·布里格斯爵士对简短口语化的表达方式一向没有好感。宁可性命不保，他也不肯拿「抱怨你们的学生」来替换他方才使用的那句威严的公式。他说话的派头，仿佛很享受挑选字眼的过程。每个词出口之前，他似乎都要停顿斟酌一番。刻薄的人——都是嫉妒他显赫仕途的家伙——常说，他这样做，是因为生怕稍一放松警惕，就吞掉一个词头的 h 音。）
 
-“但是，”他接着说，“我却被迫痛心得出一个不愉快的结论：我本人与本城报界均已提请阁下留意的那个卑劣暴行，当出自“俺”——*我*（说到这里猛然一顿）所指的那批少年中的一位之手。”
+「但是，」他接着说，「我却被迫痛心得出一个不愉快的结论：我本人与本城报界均已提请阁下留意的那个卑劣暴行，当出自『咱』——*我*（说到这里猛然一顿）所指的那批少年中的一位之手。」
 
-“我将进行一次彻查，尤斯塔斯爵士。”校长低沉的嗓音说道。
+「我将进行一次彻查，尤斯塔斯爵士。」校长低沉的嗓音说道。
 
 ===Original===
 “I thank you,” said the mayor. “It would, under the circumstances, be nothing more, I think, than what is distinctly advisable. The man Samuel Wapshott, of whose narrative I have recently afforded you a brief synopsis, stated in no uncertain terms that he found at the foot of the statue on which the dastardly outrage was perpetrated a diminutive ornament, in shape like the bats that are used in the game of cricket. This ornament, he avers (with what truth I know not), was handed by him to a youth of an age coeval with that of the lads in the upper division of this school. The youth claimed it as his property, I was given to understand.”
@@ -4912,15 +5043,16 @@ Sir Eustace seemed excited.
 And then the door shut, and the conversation ceased.
 
 ===Chinese===
-“我谢谢你，”市长说，“在此情形之下，我想这也无非是确属明智之举。塞缪尔·沃普肖特（Samuel Wapshott）——其叙述我方才已向阁下略陈梗概——以毫不含糊的措辞声明：他在那尊惨遭卑劣暴行的雕像脚下，发现了一件小小的饰物，其形制近似板球戏中所用的球棒。他坚称（真伪若何，我不得而知），他已将此物交予一位少年，其年纪与贵校高年级部诸生不相上下。据我所闻，那位少年声称此物归他所有。”
 
-“必将进行一次彻查，尤斯塔斯爵士。”
+「我谢谢你，」市长说，「在此情形之下，我想这也无非是确属明智之举。塞缪尔·沃普肖特（Samuel Wapshott）——其叙述我方才已向阁下略陈梗概——以毫不含糊的措辞声明：他在那尊惨遭卑劣暴行的雕像脚下，发现了一件小小的饰物，其形制近似板球戏中所用的球棒。他坚称（真伪若何，我不得而知），他已将此物交予一位少年，其年纪与贵校高年级部诸生不相上下。据我所闻，那位少年声称此物归他所有。」
 
-“我谢谢你。”
+「必将进行一次彻查，尤斯塔斯爵士。」
+
+「我谢谢你。」
 
 随后大门关上，谈话声戛然而止。
 
-## XX The Finding of the Bat / 二十、球棒重见天日
+## XX The Finding of the Bat / 第二十章 球棒重见天日
 
 ===Original===
 Trevor waited till the headmaster had gone back to his library, gave him five minutes to settle down, and then went in.
@@ -5020,6 +5152,7 @@ Was this his beastly sarcasm? Trevor asked himself. But he came to the conclusio
 “You will understand that I am leaving this matter to you to be dealt with by you. I shall not require you to make any report to me. But if you should find tobacco in any boy’s room, you must punish him well, Trevor. Punish him well.”
 
 ===Chinese===
+
 「这事你自然毫不知情——」
 
 「不知道，先生。」
@@ -5032,7 +5165,7 @@ Was this his beastly sarcasm? Trevor asked himself. But he came to the conclusio
 
 「今晚吗，先生？」干这种乐子事，这钟点似乎太晚了。
 
-「今晚。不过回宿舍之前，先到西摩宿舍跑一趟，告诉弥尔顿（Milton）我要见他。还有，特雷弗。」
+「今晚。不过回宿舍之前，先到西摩宿舍跑一趟，告诉弥尔顿我要见他。还有，特雷弗。」
 
 「什么事，先生？」
 
@@ -5074,6 +5207,7 @@ Clowes became quite animated at the prospect of a real row.
 “That brings us to Dixon.”
 
 ===Chinese===
+
 「这下咱们可以看看他们柜子里的骷髅了，」他发表见解，「人人柜里都有一具骷髅，走到哪儿跟到哪儿。先上哪间书房？」
 
 「咱们？」特雷弗说。
@@ -5082,7 +5216,7 @@ Clowes became quite animated at the prospect of a real row.
 
 「我看不出这差事有什么可乐的，」特雷弗阴郁地说，「我个人最烦这种事。等咱们办完，宿舍里就没有一个我还搭腔的人了。」
 
-「除了我，亲爱的，」克劳斯说，「我永远不会抛弃你。求也没用，我绝不干这事。米考伯先生（Mr. Micawber）纵有千般不是，我*永远*不会抛弃米考伯先生。」
+「除了我，亲爱的，」克劳斯说，「我永远不会抛弃你。求也没用，我绝不干这事。米考伯先生纵有千般不是，我*永远*不会抛弃米考伯先生。」
 
 「你愿意来就来，」特雷弗说，「咱们按顺序查书房。级长们的就不用查了吧？」
 
@@ -5120,7 +5254,8 @@ Trevor cut into the conversation again.
 “It’s like this, Ruthven,” he said. “I’m awfully sorry, but the Old Man’s just told me to search the studies in case any of the fellows have got baccy.”
 
 ===Chinese===
-下一间书房是拉思文（Ruthven）的。这一事实多少收敛了克劳斯举止中的兴高采烈。一个人特别讨厌谁的时候，就会生出一种古怪的忌讳：不愿在那人面前显得兴头头的。总觉得对方也许会引为某种恭维，至少也会自己凑上来咧嘴而笑，那就可恨了。走进书房时，克劳斯和特雷弗一样面色沉重。
+
+下一间书房是拉思文的。这一事实多少收敛了克劳斯举止中的兴高采烈。一个人特别讨厌谁的时候，就会生出一种古怪的忌讳：不愿在那人面前显得兴头头的。总觉得对方也许会引为某种恭维，至少也会自己凑上来咧嘴而笑，那就可恨了。走进书房时，克劳斯和特雷弗一样面色沉重。
 
 拉思文的书房跟他本人一个样：打扮过头，华而不实。屋里泛滥着大批小瓷摆设，与其说是学生书房，不如说是一间客厅。
 
@@ -5224,7 +5359,7 @@ Trevor caught it neatly in one hand, and stood staring at it as if he had never 
 
 特雷弗单手利落地接住，站在那儿直勾勾盯着它，仿佛生平从未见过这样的东西。可他见过——还不止一次。因为他接住的，是一只小小的金色球棒，约一英寸长、八分之一英寸宽。
 
-## XXI The League Revealed / 二十一、联盟现形
+## XXI The League Revealed / 第二十一章 联盟现形
 
 ===Original===
 “What do you think of that?” said Clowes.
@@ -5542,13 +5677,14 @@ This point O’Hara endeavoured to press upon him as soon as he had explained wh
 The Irishman was in the gymnasium, punching the ball, when Trevor found him. He generally put in a quarter of an hour with the punching-ball every evening, before Moriarty turned up for the customary six rounds.
 
 ===Chinese===
-换了别人处在特雷弗（Trevor）的位置，多半会立刻抓住机会去找兰德-布朗（Rand-Brown）当面对质，好把手里这桩事尽快了结。特雷弗也想过这么做，但最后还是决定先搁上一天，等摸清了自己的胜算再作道理。
 
-于是第二天下午四点以后，他在书房里喝过了茶，便往浴室那边去找奥哈拉（O’Hara）。他打算在天黑之前，让这位爱尔兰人把自己手上的一些本事传授给他。他并不知道，对一个拳头全无章法的人来说，临战前夜学拳击是最致命的事。一知半解是件危险的东西。他很可能会丢掉自己那股不管不顾的猛劲——那原本也许能帮上大忙——换来一点全无用处的花架子。到头来他两头不靠：既算不上天生的斗士，也当不成有章法的拳手。
+换了别人处在特雷弗的位置，多半会立刻抓住机会去找兰德-布朗当面对质，好把手里这桩事尽快了结。特雷弗也想过这么做，但最后还是决定先搁上一天，等摸清了自己的胜算再作道理。
+
+于是第二天下午四点以后，他在书房里喝过了茶，便往浴室那边去找奥哈拉（O』Hara）。他打算在天黑之前，让这位爱尔兰人把自己手上的一些本事传授给他。他并不知道，对一个拳头全无章法的人来说，临战前夜学拳击是最致命的事。一知半解是件危险的东西。他很可能会丢掉自己那股不管不顾的猛劲——那原本也许能帮上大忙——换来一点全无用处的花架子。到头来他两头不靠：既算不上天生的斗士，也当不成有章法的拳手。
 
 特雷弗刚说明了自己为什么偏在这个下午求人指点，奥哈拉就急着把这一点讲给他听。
 
-特雷弗找到他时，这位爱尔兰人正在体育馆里打吊球。他每天傍晚照例要练上一刻钟吊球，然后莫里亚蒂（Moriarty）才来跟他进行雷打不动的六个回合。
+特雷弗找到他时，这位爱尔兰人正在体育馆里打吊球。他每天傍晚照例要练上一刻钟吊球，然后莫里亚蒂才来跟他进行雷打不动的六个回合。
 
 ===Original===
 “Want me to teach ye a few tricks?” he said. “What’s that for?”
@@ -5568,6 +5704,7 @@ The Irishman was in the gymnasium, punching the ball, when Trevor found him. He 
 “Time,” said Trevor.
 
 ===Chinese===
+
 「要俺教你几手？」他说，「这是图什么？」
 
 「我不久要打一场架，」特雷弗解释道，尽力把这话说得稀松平常，仿佛一个身为级长、橄榄球队长、宿舍舍长又入了板球校队的人，近期约了一场打斗，是天底下再寻常不过的事。
@@ -5580,7 +5717,7 @@ The Irishman was in the gymnasium, punching the ball, when Trevor found him. He 
 
 「带着。」
 
-「那你给俺计时。俺打四轮，每轮三分钟，中间歇一分钟。到了奥尔德肖特（Aldershot），俺还打不了这么多呢，可这能让俺练出状态。预备？」
+「那你给俺计时。俺打四轮，每轮三分钟，中间歇一分钟。到了奥尔德肖特，俺还打不了这么多呢，可这能让俺练出状态。预备？」
 
 「开始。」特雷弗喊道。
 
@@ -5590,7 +5727,8 @@ He watched O’Hara assailing the swinging ball with considerable envy. Why, he 
 But he wished he had learned to box. If only he could hit that dancing, jumping ball with a fifth of the skill that O’Hara was displaying, his wiriness and pluck might see him through. O’Hara finished his fourth round with his leathern opponent, and sat down, panting.
 
 ===Chinese===
-他望着奥哈拉向那只来回晃荡的吊球发起猛攻，心里好生羡慕。他想，自己当初怎么就没去练拳击呢？人人都该学学拳击，早晚总有派上用场的时候。就拿他自己眼下的事来说吧。他很怕——不，「怕」字用得不对，他并不是怕。他心里非常肯定，等到两人碰面的时候，兰德-布朗准会痛痛快快地享受一番。而宿舍决赛下周一就要开打。倘若事情真朝他不由自主预感的那个方向演变，到时候他会被打得爬不起来，上不了场。不管他上不上场，唐纳森宿舍（Donaldson’s）多半都会赢，可偏偏在这种节骨眼上躺着养伤，滋味实在难受。话又说回来，这一架他非打不可。他素来不赞成让别人插手替自己了结私怨。
+
+他望着奥哈拉向那只来回晃荡的吊球发起猛攻，心里好生羡慕。他想，自己当初怎么就没去练拳击呢？人人都该学学拳击，早晚总有派上用场的时候。就拿他自己眼下的事来说吧。他很怕——不，「怕」字用得不对，他并不是怕。他心里非常肯定，等到两人碰面的时候，兰德-布朗准会痛痛快快地享受一番。而宿舍决赛下周一就要开打。倘若事情真朝他不由自主预感的那个方向演变，到时候他会被打得爬不起来，上不了场。不管他上不上场，唐纳森宿舍（Donaldson』s）多半都会赢，可偏偏在这种节骨眼上躺着养伤，滋味实在难受。话又说回来，这一架他非打不可。他素来不赞成让别人插手替自己了结私怨。
 
 但他还是恨不得自己学过拳击。哪怕他打那只蹦蹦跳跳的球时，能有奥哈拉所显露功夫的两成，凭他一身韧劲和胆气，说不定也能撑过去。奥哈拉跟那个皮革对手打完第四轮，坐下来直喘气。
 
@@ -5628,7 +5766,8 @@ Trevor gave a rather annoyed laugh. “I must say I’ve got a nice, cheery, com
 “Never. I used to scrap when I was a kid, though.”
 
 ===Chinese===
-特雷弗笑得有几分恼火。「不得不说，我交的这一伙朋友，可真会宽心鼓劲。」他说，「克劳斯（Clowes）跟我掰扯的也是这么一套。」
+
+特雷弗笑得有几分恼火。「不得不说，我交的这一伙朋友，可真会宽心鼓劲。」他说，「克劳斯跟我掰扯的也是这么一套。」
 
 「克劳斯说得一点不错，」奥哈拉正色道，「事情已经闹到没法抽身的地步了吗？当然，俺指的是不低头服软的那种抽身，」他补了一句。
 
@@ -5648,13 +5787,14 @@ Trevor gave a rather annoyed laugh. “I must say I’ve got a nice, cheery, com
 Whereupon Trevor gave him a very full and exact account of what had happened. He showed him the two letters from the League, touched on Milton’s connection with the affair, traced the gradual development of his suspicions, and described with some approach to excitement the scene in Ruthven’s study, and the explanations that had followed it.
 
 ===Chinese===
+
 「那顶不了用，」奥哈拉断然说道，「可你还没说，你跟兰德-布朗之间到底有什么过节。是什么？」
 
 「我看没什么不能对你说的。这件事你也有份。说实在的，要不是那根球棒冒了出来，你卷进去的分量比我深得多。」
 
 「什么！」奥哈拉叫道，「你们在哪儿找到它的？是在操场上吗？是什么时候找到的？」
 
-于是特雷弗把前后经过原原本本、一五一十地讲给他听。他给他看了联盟（the League）的两封来信，提到弥尔顿（Milton）与此事的牵连，细数了自己的怀疑如何一步步加深，还带着几分激动，描绘了拉思文（Ruthven）书房里那一幕，以及随之而来的种种解释。
+于是特雷弗把前后经过原原本本、一五一十地讲给他听。他给他看了联盟的两封来信，提到弥尔顿与此事的牵连，细数了自己的怀疑如何一步步加深，还带着几分激动，描绘了拉思文书房里那一幕，以及随之而来的种种解释。
 
 ===Original===
 “Now do you wonder,” he concluded, “that I feel as if a few rounds with Rand-Brown would do me good.”
@@ -5742,7 +5882,7 @@ And with this poor encouragement from his trainer and sparring-partner, Trevor w
 
 从教练兼陪练那里领了这么一句可怜巴巴的鼓励，特雷弗也只好知足了。
 
-## XXIII What Renford Saw / 伦福德的所见
+## XXIII What Renford Saw / 第二十三章 伦福德的所见
 
 ===Original===
 The health of Master Harvey of Seymour’s was so delicately constituted that it was an absolute necessity that he should consume one or more hot buns during the quarter of an hour’s interval which split up morning school. He was tearing across the junior gravel towards the shop on the morning following Trevor’s sparring practice with O’Hara, when a melodious treble voice called his name. It was Renford. He stopped, to allow his friend to come up with him, and then made as if to resume his way to the shop. But Renford proposed an amendment. “Don’t go to the shop,” he said, “I want to talk.”
@@ -5754,11 +5894,12 @@ The health of Master Harvey of Seymour’s was so delicately constituted that it
 Harvey hesitated. There were few things he enjoyed so much as exclusive items of school gossip (scandal preferably), but hot new buns were among those few things. However, he decided on this occasion to feed the mind at the expense of the body. He accepted Renford’s invitation.
 
 ===Chinese===
-西摩宿舍的哈维（Harvey）少爷，体质娇贵到这般地步：上午课程中间那一刻钟的间歇里，他非得享用一个或数个热面包不可，此乃绝对必需。特雷弗与奥哈拉练拳之后的第二天早晨，他正飞奔着横穿低年级砾石场奔向小卖部，一个悦耳的童声高音喊出了他的名字。是伦福德。他停住脚，等朋友赶上来，然后作出继续赶路的姿态。可伦福德提出了修正案。“别去小卖部，”他说，“我要跟你谈谈。”
 
-“哦，在小卖部就不能谈？”
+西摩宿舍的哈维少爷，体质娇贵到这般地步：上午课程中间那一刻钟的间歇里，他非得享用一个或数个热面包不可，此乃绝对必需。特雷弗与奥哈拉练拳之后的第二天早晨，他正飞奔着横穿低年级砾石场奔向小卖部，一个悦耳的童声高音喊出了他的名字。是伦福德。他停住脚，等朋友赶上来，然后作出继续赶路的姿态。可伦福德提出了修正案。「别去小卖部，」他说，「我要跟你谈谈。」
 
-“我要说的不一样。是机密。来散个步。”
+「哦，在小卖部就不能谈？」
+
+「我要说的不一样。是机密。来散个步。」
 
 哈维犹豫了。天下他最爱的东西不多，校内秘闻独一份（丑闻尤佳）算一样，刚出炉的热面包也是为数不多的几样之一。不过这一次，他决定牺牲口腹，喂养精神。他接受了伦福德的邀请。
 
@@ -5776,17 +5917,18 @@ Harvey hesitated. There were few things he enjoyed so much as exclusive items of
 “Well, then, there’s been a big fight, and I’m one of the only chaps who know about it so far.”
 
 ===Chinese===
-“什么事？”两人朝球场走去时他问，“出什么事了？”
 
-“刺激极了。”伦福德说。
+「什么事？」两人朝球场走去时他问，「出什么事了？」
 
-“到底怎么了？”
+「刺激极了。」伦福德说。
 
-“你可不能告诉任何人。”
+「到底怎么了？」
 
-“行。当然不告诉。”
+「你可不能告诉任何人。」
 
-“那好，打了一场大架，到目前为止，知道的人里头数得上我的没几个。”
+「行。当然不告诉。」
+
+「那好，打了一场大架，到目前为止，知道的人里头数得上我的没几个。」
 
 ===Original===
 “A fight?” Harvey became excited. “Who between?”
@@ -5798,13 +5940,14 @@ Renford paused before delivering his news, to emphasise the importance of it.
 “*By Jove!*” said Harvey. Then a suspicion crept into his mind.
 
 ===Chinese===
-“打架？”哈维兴奋起来，“谁跟谁？”
+
+「打架？」哈维兴奋起来，「谁跟谁？」
 
 伦福德发布新闻前先顿了顿，以示其分量。
 
-“奥哈拉和兰德-布朗。”他终于说。
+「奥哈拉和兰德-布朗。」他终于说。
 
-“*天哪！*”哈维说。随即一丝疑心爬上心头。
+「*天哪！*」哈维说。随即一丝疑心爬上心头。
 
 ===Original===
 “Look here, Renford,” he said, “if you’re trying to green me﻿—”
@@ -5816,13 +5959,14 @@ Renford paused before delivering his news, to emphasise the importance of it.
 “It was the best one I’ve ever seen.”
 
 ===Chinese===
-“我说，伦福德，”他说，“你要是想涮我——”
 
-“才没有，你这蠢货，”伦福德愤然答道，“千真万确。我亲眼看见的。”
+「我说，伦福德，」他说，「你要是想涮我——」
 
-“天哪，真的？在哪儿打的？什么时候？打得好不好？谁赢了？”
+「才没有，你这蠢货，」伦福德愤然答道，「千真万确。我亲眼看见的。」
 
-“是我看过的最精彩的一场。”
+「天哪，真的？在哪儿打的？什么时候？打得好不好？谁赢了？」
+
+「是我看过的最精彩的一场。」
 
 ===Original===
 “Did O’Hara beat him? I hope he did. O’Hara’s a jolly good sort.”
@@ -5836,21 +5980,23 @@ Renford paused before delivering his news, to emphasise the importance of it.
 “Tell us about it,” said Harvey, and Renford told.
 
 ===Chinese===
-“奥哈拉赢了他？但愿如此。奥哈拉是个好样儿的。”
 
-“赢了。他们打了六个回合。第六回合打到一半，兰德-布朗被击倒了。”
+「奥哈拉赢了他？但愿如此。奥哈拉是个好样儿的。」
 
-“什么，是真被打倒的，还是他自己撂挑子？”
+「赢了。他们打了六个回合。第六回合打到一半，兰德-布朗被击倒了。」
 
-“不。是真被击倒了。在地上躺了好一阵呢。天哪，你真该看看。第六回合奥哈拉神勇极了。完全压着他打。”
+「什么，是真被打倒的，还是他自己撂挑子？」
 
-“细说一遍。”哈维说。于是伦福德细说起来。
+「不。是真被击倒了。在地上躺了好一阵呢。天哪，你真该看看。第六回合奥哈拉神勇极了。完全压着他打。」
+
+「细说一遍。」哈维说。于是伦福德细说起来。
 
 ===Original===
 “I’d got up early,” he said, “to feed the ferrets, and I was just cutting over to the fives-courts with their grub, when, just as I got across the senior gravel, I saw O’Hara and Moriarty standing waiting near the second court. O’Hara knows all about the ferrets, so I didn’t try and cut or anything. I went up and began talking to him. I noticed he didn’t look particularly keen on seeing me at first. I asked him if he was going to play fives. Then he said no, and told me what he’d really come for. He said he and Rand-Brown had had a row, and they’d agreed to have it out that morning in one of the fives-courts. Of course, when I heard that, I was all on to see it, so I said I’d wait, if he didn’t mind. He said he didn’t care, so long as I didn’t tell everybody, so I said I wouldn’t tell anybody except you, so he said all right, then, I could stop if I wanted to. So that was how I saw it. Well, after we’d been waiting a few minutes, Rand-Brown came in sight, with that beast Merrett in our house, who’d come to second him. It was just like one of those duels you read about, you know. Then O’Hara said that as I was the only one there with a watch﻿—he and Rand-Brown were in footer clothes, and Merrett and Moriarty hadn’t got their tickers on them﻿—I’d better act as timekeeper. So I said all right, I would, and we went to the second fives-court. It’s the biggest of them, you know. I stood outside on the bench, looking through the wire netting over the door, so as not to be in the way when they started scrapping. O’Hara and Rand-Brown took off their blazers and sweaters, and chucked them to Moriarty and Merrett, and then Moriarty and Merrett went and stood in two corners, and O’Hara and Rand-Brown walked into the middle and stood up to one another. Rand-Brown was miles the heaviest﻿—by a stone, I should think﻿—and he was taller and had a longer reach. But O’Hara looked much fitter. Rand-Brown looked rather flabby.
 
 ===Chinese===
-“我起了个大早，”他说，“去喂雪貂，正拎着它们的口粮抄路去墙手球场（fives-courts），刚穿过高年级砾石场，就看见奥哈拉和莫里亚蒂站在第二球场边上等着。奥哈拉对雪貂的事一清二楚，所以我也不想绕道躲开什么的。我走过去跟他搭话，注意到他起初看上去不太乐意见到我。我问他是不是要打墙手球。他说不是，接着讲了他们真正的来意。他说他跟兰德-布朗吵了一架，两人说好当天早上在墙手球场里的一间解决。当然，一听这话我特别想看，便说要是他不介意，我就等在这儿。他说不介意，只要我不四处声张，我回答除了你我谁也不告诉，他说那行，我想留就留着吧。事情就是这样让我赶上的。呃，我们等了几分钟，兰德-布朗出现了，同来的还有我们宿舍那个讨厌鬼梅雷特（Merrett），来给他当副手。你知道，活脱脱像书里读到的那些决斗。这时奥哈拉说，既然在场只有我一个人有表——他和兰德-布朗穿着橄榄球衣，梅雷特和莫里亚蒂身上也没带表——我不如来当计时员。我说行，我来，于是我们走向第二墙手球场。那是几座里最大的一座，你知道。我站在门外的长凳上，隔着门上方的铁丝网往里看，免得他们开打时碍事。奥哈拉和兰德-布朗脱下运动夹克和毛衣，扔给莫里亚蒂和梅雷特，然后莫里亚蒂和梅雷特各站一个角落，奥哈拉和兰德-布朗走进场中央，面对面站定。兰德-布朗重得多——我看重了一英石——个子也高，臂展也长。可奥哈拉看上去状态好得多。兰德-布朗看着相当松垮。
+
+「我起了个大早，」他说，「去喂雪貂，正拎着它们的口粮抄路去墙手球场（fives-courts），刚穿过高年级砾石场，就看见奥哈拉和莫里亚蒂站在第二球场边上等着。奥哈拉对雪貂的事一清二楚，所以我也不想绕道躲开什么的。我走过去跟他搭话，注意到他起初看上去不太乐意见到我。我问他是不是要打墙手球。他说不是，接着讲了他们真正的来意。他说他跟兰德-布朗吵了一架，两人说好当天早上在墙手球场里的一间解决。当然，一听这话我特别想看，便说要是他不介意，我就等在这儿。他说不介意，只要我不四处声张，我回答除了你我谁也不告诉，他说那行，我想留就留着吧。事情就是这样让我赶上的。呃，我们等了几分钟，兰德-布朗出现了，同来的还有我们宿舍那个讨厌鬼梅雷特（Merrett），来给他当副手。你知道，活脱脱像书里读到的那些决斗。这时奥哈拉说，既然在场只有我一个人有表——他和兰德-布朗穿着橄榄球衣，梅雷特和莫里亚蒂身上也没带表——我不如来当计时员。我说行，我来，于是我们走向第二墙手球场。那是几座里最大的一座，你知道。我站在门外的长凳上，隔着门上方的铁丝网往里看，免得他们开打时碍事。奥哈拉和兰德-布朗脱下运动夹克和毛衣，扔给莫里亚蒂和梅雷特，然后莫里亚蒂和梅雷特各站一个角落，奥哈拉和兰德-布朗走进场中央，面对面站定。兰德-布朗重得多——我看重了一英石——个子也高，臂展也长。可奥哈拉看上去状态好得多。兰德-布朗看着相当松垮。
 
 ===Original===
 “I sang out ‘Time’ through the wire netting, and they started off at once. O’Hara offered to shake hands, but Rand-Brown wouldn’t. So they began without it.
@@ -5858,21 +6004,24 @@ Renford paused before delivering his news, to emphasise the importance of it.
 “The first round was awfully fast. They kept having long rallies all over the place. O’Hara was a jolly sight quicker, and Rand-Brown didn’t seem able to guard his hits at all. But he hit frightfully hard himself, great, heavy slogs, and O’Hara kept getting them in the face. At last he got one bang in the mouth which knocked him down flat. He was up again in a second, and was starting to rush, when I looked at the watch, and found that I’d given them nearly half a minute too much already. So I shouted ‘Time,’ and made up my mind I’d keep more of an eye on the watch next round. I’d got so jolly excited, watching them, that I’d forgot I was supposed to be keeping time for them. They had only asked for a minute between the rounds, but as I’d given them half a minute too long in the first round, I chucked in a bit extra in the rest, so that they were both pretty fit by the time I started them again.
 
 ===Chinese===
-“我隔着铁丝网喊了声『Time』，他们立刻交上了手。奥哈拉提议握手，兰德-布朗不肯。于是免了这一套就开打了。
 
-“第一回合快得吓人。他们在场上四处游走，对攻个不停。奥哈拉快得多，兰德-布朗似乎完全防不住他的拳。可他自己的拳头打得出奇的重，又沉又猛的大抡拳，奥哈拉的脸上挨了好几下。终于有一记正中嘴巴，把他打了个仰面朝天。他一秒钟就爬起来，正要猛冲，我一看表，发现已经多给了他们将近半分钟。于是我喊『Time』，并打定主意下一回合要盯紧表。刚才看他们打架看得太兴奋，忘了自己还兼着计时。他们每回合之间只要求休息一分钟，可第一回合既然拖长了半分钟，后面每回休息我便都额外多给一点，好让我重新开打时，两个人都缓得差不多了。
+「我隔着铁丝网喊了声『开打！』（Time），他们立刻交上了手。奥哈拉提议握手，兰德-布朗不肯。于是免了这一套就开打了。
+
+『第一回合快得吓人。他们在场上四处游走，对攻个不停。奥哈拉快得多，兰德-布朗似乎完全防不住他的拳。可他自己的拳头打得出奇的重，又沉又猛的大抡拳，奥哈拉的脸上挨了好几下。终于有一记正中嘴巴，把他打了个仰面朝天。他一秒钟就爬起来，正要猛冲，我一看表，发现已经多给了他们将近半分钟。于是我喊『停！』，并打定主意下一回合要盯紧表。刚才看他们打架看得太兴奋，忘了自己还兼着计时。他们每回合之间只要求休息一分钟，可第一回合既然拖长了半分钟，后面每回休息我便都额外多给一点，好让我重新开打时，两个人都缓得差不多了。
 
 ===Original===
 “The second round was just like the first, and so was the third. O’Hara kept getting the worst of it. He was knocked down three or four times more, and once, when he’d rushed Rand-Brown against one of the walls, he hit out and missed, and barked his knuckles jolly badly against the wall. That was in the middle of the third round, and Rand-Brown had it all his own way for the rest of the round﻿—for about two minutes, that is to say. He hit O’Hara about all over the shop. I was so jolly keen on O’Hara’s winning, that I had half a mind to call time early, so as to give him time to recover. But I thought it would be a low thing to do, so I gave them their full three minutes.
 
 ===Chinese===
-“第二回合跟第一回合一个样，第三回合也是。奥哈拉一直吃亏。他又被打倒三四次，有一回他把兰德-布朗逼到墙边，出拳打空，指关节狠狠磕在了墙上。那是在第三回合中段，余下的时间里——大约两分钟吧——兰德-布朗随心所欲地称王称霸，把奥哈拉满场追着打。我一心盼着奥哈拉赢，一度想提前喊停，好让他缓口气。可转念一想这未免下作，便足量给了他们整整三分钟。
+
+「第二回合跟第一回合一个样，第三回合也是。奥哈拉一直吃亏。他又被打倒三四次，有一回他把兰德-布朗逼到墙边，出拳打空，指关节狠狠磕在了墙上。那是在第三回合中段，余下的时间里——大约两分钟吧——兰德-布朗随心所欲地称王称霸，把奥哈拉满场追着打。我一心盼着奥哈拉赢，一度想提前喊停，好让他缓口气。可转念一想这未免下作，便足量给了他们整整三分钟。
 
 ===Original===
 “Directly they began the fourth round, I noticed that things were going to change a bit. O’Hara had given up his rushing game, and was waiting for his man, and when he came at him he’d put in a hot counter, nearly always at the body. After a bit Rand-Brown began to get cautious, and wouldn’t rush, so the fourth round was the quietest there had been. In the last minute they didn’t hit each other at all. They simply sparred for openings. It was in the fifth round that O’Hara began to forge ahead. About halfway through he got in a ripper, right in the wind, which almost doubled Rand-Brown up, and then he started rushing again. Rand-Brown looked awfully bad at the end of the round. Round six was ripping. I never saw two chaps go for each other so. It was one long rally. Then﻿—how it happened I couldn’t see, they were so quick﻿—just as they had been at it a minute and a half, there was a crack, and the next thing I saw was Rand-Brown on the ground, looking beastly. He went down absolutely flat; his heels and head touched the ground at the same time.
 
 ===Chinese===
-“第四回合一开始，我就看出局势要变了。奥哈拉放弃了猛冲猛打的战术，改为守株待兔，等对方扑上来，便还一记狠辣的反击，几乎全打在躯干上。过了一阵兰德-布朗也谨慎起来，不肯冲了，于是第四回合是迄今最安静的一回。最后一分钟两人干脆谁也没碰到谁，光顾着游斗找破绽。到第五回合，奥哈拉开始后来居上。打到一半，他结结实实捅进一记狠拳，正中心口窝，打得兰德-布朗几乎折成两截，随后他又开始了冲锋。这一回合结束时，兰德-布朗的脸色难看极了。第六回合精彩纷呈。我从没见过两个家伙这么拼命互殴。对攻从头贯到尾。然后——怎么回事我没看清，他们太快了——打到一分半钟的时候，咔嚓一声，我接下来看到的，就是兰德-布朗躺在地上，狼狈不堪。他是彻底平拍在地上的；脚跟和后脑同时着地。
+
+「第四回合一开始，我就看出局势要变了。奥哈拉放弃了猛冲猛打的战术，改为守株待兔，等对方扑上来，便还一记狠辣的反击，几乎全打在躯干上。过了一阵兰德-布朗也谨慎起来，不肯冲了，于是第四回合是迄今最安静的一回。最后一分钟两人干脆谁也没碰到谁，光顾着游斗找破绽。到第五回合，奥哈拉开始后来居上。打到一半，他结结实实捅进一记狠拳，正中心口窝，打得兰德-布朗几乎折成两截，随后他又开始了冲锋。这一回合结束时，兰德-布朗的脸色难看极了。第六回合精彩纷呈。我从没见过两个家伙这么拼命互殴。对攻从头贯到尾。然后——怎么回事我没看清，他们太快了——打到一分半钟的时候，咔嚓一声，我接下来看到的，就是兰德-布朗躺在地上，狼狈不堪。他是彻底平拍在地上的；脚跟和后脑同时着地。
 
 ===Original===
 “I counted ten out loud in the professional way like they do at the National Sporting Club, you know, and then said ‘O’Hara wins.’ I felt an awful swell. After about another half-minute, Rand-Brown was all right again, and he got up and went back to the house with Merrett, and O’Hara and Moriarty went off to Dexter’s, and I gave the ferrets their grub, and cut back to breakfast.”
@@ -5890,19 +6039,20 @@ Renford paused before delivering his news, to emphasise the importance of it.
 “I don’t,” said Renford cheerfully. “I wouldn’t have missed that mill for something. Hullo, there’s the bell. We’d better run.”
 
 ===Chinese===
-“我照国家体育俱乐部（National Sporting Club）的那套职业派头，出声数满了十下，然后宣布『奥哈拉胜』。我感觉自己威风极了。又过了约莫半分钟，兰德-布朗缓过来了，爬起来跟梅雷特回宿舍去了，奥哈拉和莫里亚蒂动身去德克斯特那儿，我给雪貂喂了食，撒腿回去吃早饭。”
 
-“兰德-布朗没来吃早饭。”哈维说。
+「我照国家体育俱乐部（National Sporting Club）的那套职业派头，出声数满了十下，然后宣布『奥哈拉胜』。我感觉自己威风极了。又过了约莫半分钟，兰德-布朗缓过来了，爬起来跟梅雷特回宿舍去了，奥哈拉和莫里亚蒂动身去德克斯特那儿，我给雪貂喂了食，撒腿回去吃早饭。」
 
-“嗯。他上床躺着去了。不知道会怎么样。你说会不会闹出乱子？”
+「兰德-布朗没来吃早饭。」哈维说。
 
-“我看不会，”哈维说，“打架这种事从来没人追究，他们俩又都不是级长，所以就算真打了，我看也没什么要紧。不过，我说——”
+「嗯。他上床躺着去了。不知道会怎么样。你说会不会闹出乱子？」
 
-“怎么？”
+「我看不会，」哈维说，「打架这种事从来没人追究，他们俩又都不是级长，所以就算真打了，我看也没什么要紧。不过，我说——」
 
-“真可惜，”哈维说，声音里满是深切的遗憾，那天喂雪貂的要是轮到我就好了。
+「怎么？」
 
-“我可不觉得可惜，”伦福德乐呵呵地说，“那场架给我什么都不换。咦，铃响了。咱们快跑。”
+「真可惜，」哈维说，声音里满是深切的遗憾，那天喂雪貂的要是轮到我就好了。
+
+「我可不觉得可惜，」伦福德乐呵呵地说，「那场架给我什么都不换。咦，铃响了。咱们快跑。」
 
 ===Original===
 When Trevor called at Seymour’s that afternoon to see Rand-Brown, with a view to challenging him to deadly combat, and found that O’Hara had been before him, he ought to have felt relieved. His actual feeling was one of acute annoyance. It seemed to him that O’Hara had exceeded the limits of friendship. It was all very well for him to take over the Rand-Brown contract, and settle it himself, in order to save Trevor from a very bad quarter of an hour, but Trevor was one of those people who object strongly to the interference of other people in their private business. He sought out O’Hara and complained. Within two minutes O’Hara’s golden eloquence had soothed him and made him view the matter in quite a different light. What O’Hara pointed out was that it was not Trevor’s affair at all, but his own. Who, he asked, had been likely to be damaged most by Rand-Brown’s manoeuvres in connection with the lost bat? Trevor was bound to admit that O’Hara was that person. Very well, then, said O’Hara, then who had a better right to fight Rand-Brown? And Trevor confessed that no one else had a better.
@@ -5920,13 +6070,14 @@ When Trevor called at Seymour’s that afternoon to see Rand-Brown, with a view 
 “He’s leaving at the end of the week,” said O’Hara. “He was one of the fellows Dexter caught in the vault that evening. You won’t see much more of Rand-Brown.”
 
 ===Chinese===
-“那我猜，”他说，“我就什么也不用干了？”
 
-“正是。”奥哈拉说。
+「那我猜，」他说，「我就什么也不用干了？」
 
-“今后见了这人，可够别扭的，”过了一会儿特雷弗说，“你看他有没有可能学期末就走？”
+「正是。」奥哈拉说。
 
-“他本周末就走，”奥哈拉说，“那天晚上德克斯特在地窖里逮住的人里头，就有他。兰德-布朗你见不了几面了。”
+「今后见了这人，可够别扭的，」过了一会儿特雷弗说，「你看他有没有可能学期末就走？」
+
+「他本周末就走，」奥哈拉说，「那天晚上德克斯特在地窖里逮住的人里头，就有他。兰德-布朗你见不了几面了。」
 
 ===Original===
 “I’ll try and put up with that,” said Trevor.
@@ -5936,11 +6087,12 @@ When Trevor called at Seymour’s that afternoon to see Rand-Brown, with a view 
 “No,” said Trevor. “I tell you what will make him sick, though, and that is your having milled with Rand-Brown. It’s a job he’d have liked to have taken on himself.”
 
 ===Chinese===
-“我尽量忍着。”特雷弗说。
 
-“我也是，”奥哈拉答道，“再说我看弥尔顿也不会太伤心。”
+「我尽量忍着。」特雷弗说。
 
-“是啊，”特雷弗说，“不过有一件事准让他吐血：就是你跟兰德-布朗干的这一架。这活儿他原本巴不得自己揽下来呢。”
+「我也是，」奥哈拉答道，「再说我看弥尔顿也不会太伤心。」
+
+「是啊，」特雷弗说，「不过有一件事准让他吐血：就是你跟兰德-布朗干的这一架。这活儿他原本巴不得自己揽下来呢。」
 
 ## XXIV Conclusion / 第二十四章 结局
 
@@ -5990,9 +6142,10 @@ Next day, while the form was wrestling with the moderately exciting account of C
 There was a good deal more to the effect that now was the time for all good men to come to the aid of the party, and that the constituents of Sir Eustace Briggs must look to it that they failed not in the hour of need, and so on. That was what the *Wrykyn Patriot* had to say on the subject.
 
 ===Chinese===
+
 第二天，全班正跟凯撒在高卢的事迹这篇还算有点意思的课文搏斗时，库克少爷从口袋里掏出一角剪报。他先用胳膊肘在朋友肋上狠命一顶，唤起对方的注意，随即将剪报递给奈特，并以哑剧手势请他一览。凯撒在高卢的事迹本就叫奈特兴味索然，手上因此闲出大把工夫，便照办了。剪报的标题是「可耻斗殴」，用的是《里金爱国者报》一贯以来那标志性的典雅文笔。
 
-报纸写道：「我们沉痛地报道，本地流氓行径又一次恶性发作，此类事件此前已多次令我们痛心提及。昨日，休闲广场沦为一场残暴兽性的展演之地，其恶劣程度，为本镇清誉所仅见。读者诸君当还记得，先前那尊精美的尤斯塔斯·布里格斯爵士（Sir Eustace Briggs）雕像被发现涂满柏油之时，我们即断定此乃本地激进派一党的恶意所为。事态的发展证明我们无误。昨日，一伙属于对立党派的青年被人当场发现，正欲重演故技。厚厚一层柏油刚刚涂就，对立派数名成员即行现身。一场火药味格外浓烈的大混战当即爆发，结果在警察赶到干涉之前，多名斗殴者已受重创。所幸警察随即抵达现场，费尽九牛二虎之力方才平息这场斗殴。已有数人被捕。
+报纸写道：「我们沉痛地报道，本地流氓行径又一次恶性发作，此类事件此前已多次令我们痛心提及。昨日，休闲广场沦为一场残暴兽性的展演之地，其恶劣程度，为本镇清誉所仅见。读者诸君当还记得，先前那尊精美的尤斯塔斯·布里格斯爵士雕像被发现涂满柏油之时，我们即断定此乃本地激进派一党的恶意所为。事态的发展证明我们无误。昨日，一伙属于对立党派的青年被人当场发现，正欲重演故技。厚厚一层柏油刚刚涂就，对立派数名成员即行现身。一场火药味格外浓烈的大混战当即爆发，结果在警察赶到干涉之前，多名斗殴者已受重创。所幸警察随即抵达现场，费尽九牛二虎之力方才平息这场斗殴。已有数人被捕。
 
 我们无意打击正当的党派竞逐，但对此类前述之卑劣伎俩，我们深感有理由严正抗议。我们可以向对手保证，此等行径于彼毫无益处。」
 
@@ -6018,7 +6171,8 @@ Clowes said gravely that it only showed the force of good example.
 “Well, ’myes,” replied O’Hara thoughtfully, “perhaps we have, I suppose.”
 
 ===Chinese===
-奥哈拉（O’Hara）设法弄到了一份报纸，拿给克劳斯（Clowes）和特雷弗（Trevor）看。
+
+奥哈拉（O』Hara）设法弄到了一份报纸，拿给克劳斯和特雷弗看。
 
 「这下好了，」他说，「没事了，你瞧。谁也不会怀疑两回给雕像涂柏油的不是同一伙人。球棒也回到你们手里了，所以没事了，你瞧。」
 
@@ -6026,7 +6180,7 @@ Clowes said gravely that it only showed the force of good example.
 
 奥哈拉表示，他可以试着忍一忍。
 
-「不过这运气不是好得很吗，」他说，「俺和莫里亚蒂（Moriarty）刚给尤斯塔斯爵士涂完，他们这么快就又去涂了一回？」
+「不过这运气不是好得很吗，」他说，「俺和莫里亚蒂刚给尤斯塔斯爵士涂完，他们这么快就又去涂了一回？」
 
 克劳斯正色道，这无非显示了榜样的力量。
 
@@ -6036,17 +6190,16 @@ Clowes said gravely that it only showed the force of good example.
 
 「呃—是啊，」奥哈拉若有所思地答道，「兴许是够多了，俺想。」
 
----
-
 ===Original===
 The term wore on. Donaldson’s won the final house-match by a matter of twenty-six points. It was, as they had expected, one of the easiest games they had had to play in the competition. Bryant’s, who were their opponents, were not strong, and had only managed to get into the final owing to their luck in drawing weak opponents for the trial heats. The real final, that had decided the ownership of the cup, had been Donaldson’s v. Seymour’s.
 
 Aldershot arrived, and the sports. Drummond and O’Hara covered themselves with glory, and brought home silver medals. But Moriarty, to the disappointment of the school, which had counted on his pulling off the middles, met a strenuous gentleman from St. Paul’s in the final, and was prematurely outed in the first minute of the third round. To him, therefore, there fell but a medal of bronze.
 
 ===Chinese===
-学期一天天过去。宿舍决赛，唐纳森宿舍（Donaldson’s）以二十六分之差夺魁。正如他们所预料的，这是整个锦标赛里他们打过的最轻松的比赛之一。对手布赖恩特宿舍（Bryant’s）实力不济，之所以能挤进决赛，全靠预赛抽签时运气好，净抽到弱旅。真正决定奖杯归属的决赛，是唐纳森宿舍对西摩宿舍（Seymour’s）那一战。
 
-奥尔德肖特（Aldershot）之行连同运动会接踵而至。德拉蒙德（Drummond）和奥哈拉双双载誉而归，捧回了银质奖章。而莫里亚蒂，全校原指望他拿下中量级，却令大家失望了：决赛中他撞上一位来自圣保罗中学（St. Paul’s）的剽悍君子，第三回合头一分钟便过早出局。于是落到他手里的，只有一枚铜章。
+学期一天天过去。宿舍决赛，唐纳森宿舍（Donaldson』s）以二十六分之差夺魁。正如他们所预料的，这是整个锦标赛里他们打过的最轻松的比赛之一。对手布赖恩特宿舍（Bryant』s）实力不济，之所以能挤进决赛，全靠预赛抽签时运气好，净抽到弱旅。真正决定奖杯归属的决赛，是唐纳森宿舍对西摩宿舍（Seymour』s）那一战。
+
+奥尔德肖特之行连同运动会接踵而至。德拉蒙德和奥哈拉双双载誉而归，捧回了银质奖章。而莫里亚蒂，全校原指望他拿下中量级，却令大家失望了：决赛中他撞上一位来自圣保罗中学（St. Paul』s）的剽悍君子，第三回合头一分钟便过早出局。于是落到他手里的，只有一枚铜章。
 
 ===Original===
 It was on the Sunday after the sports that Trevor’s connection with the bat ceased﻿—as far, that is to say, as concerned its unpleasant character (as a piece of evidence that might be used to his disadvantage). He had gone to supper with the headmaster, accompanied by Clowes and Milton. The headmaster nearly always invited a few of the house prefects to Sunday supper during the term. Sir Eustace Briggs happened to be there. He had withdrawn his insinuations concerning the part supposedly played by a member of the school in the matter of the tarred statue, and the headmaster had sealed the entente cordiale by asking him to supper.
@@ -6054,7 +6207,8 @@ It was on the Sunday after the sports that Trevor’s connection with the bat ce
 An ordinary man might have considered it best to keep off the delicate subject. Not so Sir Eustace Briggs. He was on to it like glue. He talked of little else throughout the whole course of the meal.
 
 ===Chinese===
-运动会后的那个星期日，特雷弗与球棒的瓜葛才算终结——也就是说，就其不愉快的性质而言（作为一件可能被用来不利于他的证物）。那天他跟克劳斯和弥尔顿（Milton）一起去校长家吃晚饭。学期里，校长几乎总要请几位宿舍级长去吃星期日晚餐。尤斯塔斯·布里格斯爵士恰好在座。他已撤回了先前那些含沙射影的话——影射涂柏油事件中有学校学生参与——校长便以请他共进晚餐的方式，缔结了诚挚友好之谊。
+
+运动会后的那个星期日，特雷弗与球棒的瓜葛才算终结——也就是说，就其不愉快的性质而言（作为一件可能被用来不利于他的证物）。那天他跟克劳斯和弥尔顿一起去校长家吃晚饭。学期里，校长几乎总要请几位宿舍级长去吃星期日晚餐。尤斯塔斯·布里格斯爵士恰好在座。他已撤回了先前那些含沙射影的话——影射涂柏油事件中有学校学生参与——校长便以请他共进晚餐的方式，缔结了诚挚友好之谊。
 
 寻常人也许会觉得，这等微妙话题还是不碰为妙。尤斯塔斯·布里格斯爵士却不。他粘上这话题就跟抹了胶似的。整顿饭从头到尾，他谈的几乎别无他事。
 
@@ -6066,7 +6220,8 @@ Nobody present showed the slightest desire to learn what the man Samuel Wapshott
 “The man Samuel Wapshott,” he said, “distinctly asserted that a small gold ornament, shaped like a bat, was handed by him to a lad of age coeval with these lads here.”
 
 ===Chinese===
-「本人的疑心，」宴会接近尾声时，他嗡声嗡气地说道，「诚可欣幸，业已证实全然无凭无据、无关宏旨。如前所述，此疑心最初系由塞缪尔·沃普肖特（Samuel Wapshott）其人的叙述所引发。」
+
+「本人的疑心，」宴会接近尾声时，他嗡声嗡气地说道，「诚可欣幸，业已证实全然无凭无据、无关宏旨。如前所述，此疑心最初系由塞缪尔·沃普肖特其人的叙述所引发。」
 
 在座没有一个人对流露出丝毫想知道塞缪尔·沃普肖特其人说过什么的意思，但尤斯塔斯爵士毫不气馁，继续讲下去，仿佛满桌人都屏息等着他的下文。
 

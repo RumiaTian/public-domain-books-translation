@@ -58,7 +58,7 @@ Six cents for his bed, six for his breakfast of bread and coffee, and six for hi
 I tried one night, not with the best of success I confess, to photograph the boys in their washroom, while they were cleaning up for supper. They were quite turbulent, to the disgust of one of their number who assumed, unasked, the office of general manager of the show, and expressed his mortification to me in very polite language. “If they would only behave, sir!” he complained, “you could make a good picture.”
 
 ===Chinese===
-一天晚上，我试着给盥洗室里的男孩们拍照——他们正洗收拾干净准备吃晚饭——我承认，成绩不算理想。他们闹腾得厉害，惹得他们当中一位大倒胃口；这位没人请、自己揽下「演出总管」差事的男孩，用非常有礼貌的语言向我表达了他的懊恼。「要是他们肯守点规矩，先生！」他抱怨道，「您本可以拍到一幅好照片的。」
+一天晚上，我试着给盥洗室里的男孩们拍照——他们正洗漱收拾干净准备吃晚饭——我承认，成绩不算理想。他们闹腾得厉害，惹得他们当中一位大倒胃口；这位没人请、自己揽下「演出总管」差事的男孩，用非常有礼貌的语言向我表达了他的懊恼。「要是他们肯守点规矩，先生！」他抱怨道，「您本可以拍到一幅好照片的。」
 
 ===Original===
 “Yes,” I said, “but it isn’t in them, I suppose.”

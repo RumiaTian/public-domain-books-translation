@@ -1,4 +1,4 @@
-## XIX John Jones, Jun. / XIX 小约翰·琼斯
+## XIX John Jones, Jun. / XIX 小琼斯
 
 ===Original===
 My agonized shout as I saw Bobsey swept away by the swollen current of the Moodna Creek was no more prompt than his own shrill scream. It so happened, or else a kind Providence so ordered it, that Junior was further down the stream, tapping a maple that had been overlooked the previous day. He sprang to his feet, whirled around in the direction of the little boy’s cry, with the quickness of thought rushed to the bank and plunged in with a headlong leap like a Newfoundland dog. I paused, spellbound, to watch him, knowing that I was much too far away to be of aid, and that all now depended on the hardy country lad. He disappeared for a second beneath the tide, and then his swift strokes proved that he was a good swimmer. In a moment or two he caught up with Bobsey, for the current was too swift to permit the child to sink. Then, with a wisdom resulting from experience, he let the torrent carry him in a long slant toward the shore, for it would have been hopeless to try to stem the tide. Running as I never ran before, I followed, reached the bank where there was an eddy in the stream, sprang in up to my waist, seized them both as they approached and dragged them to solid ground. Merton and Winnie meanwhile stood near with white, scared faces.
@@ -8,7 +8,7 @@ Bobsey was conscious, although he had swallowed some water, and I was soon able 
 Instead of punishing him, which he evidently expected, I clasped him to my heart with a nervous force that almost made him cry out with pain.
 
 ===Chinese===
-眼看鲍勃西（Bobsey）被穆德纳溪（Moodna Creek）暴涨的水流卷走，我失声惨叫；这一声惨叫，并不比他自己那声尖利的呼救来得更快。也真是凑巧——要不然就是仁慈的上天有意如此安排——小琼斯（Junior）正在下游不远处，给前一天漏掉的一棵枫树钻眼取汁。他一跃而起，朝着小男孩喊声的方向霍地转过身来，快得如同思想一闪，便冲到了岸边，像一条纽芬兰犬（Newfoundland dog）似的纵身一个猛子扎进水里。我像被定住了似的立在原地望着他，心里明白自己相距太远，帮不上手，此刻一切都系在这个健壮的乡下少年身上了。他有一秒钟工夫没入水下，随即那双迅疾划动的手臂证明他水性极好。不过一两分钟，他便追上了鲍勃西——水流太急，孩子想沉也沉不下去。接着，凭着经验教给他的道理，他索性听凭激流带着自己，斜斜地朝岸边冲出长长的一道——要同水流硬顶，那是全然无望的。我一路飞奔，平生从没跑得那样快，赶到溪水现出回旋的岸边，一脚踏进水里，深及腰部，趁两人漂近时一把抓住，把他们拖上了坚实的地面。这工夫，默顿（Merton）和温妮（Winnie）就站在近旁，一个个脸色煞白，吓得不轻。
+眼看鲍勃西被穆德纳溪暴涨的水流卷走，我失声惨叫；这一声惨叫，并不比他自己那声尖利的呼救来得更快。也真是凑巧——要不然就是仁慈的上天有意如此安排——小琼斯正在下游不远处，给前一天漏掉的一棵枫树钻眼取汁。他一跃而起，朝着小男孩喊声的方向霍地转过身来，快得如同思想一闪，便冲到了岸边，像一条纽芬兰犬（Newfoundland dog）似的纵身一个猛子扎进水里。我像被定住了似的立在原地望着他，心里明白自己相距太远，帮不上手，此刻一切都系在这个健壮的乡下少年身上了。他有一秒钟工夫没入水下，随即那双迅疾划动的手臂证明他水性极好。不过一两分钟，他便追上了鲍勃西——水流太急，孩子想沉也沉不下去。接着，凭着经验教给他的道理，他索性听凭激流带着自己，斜斜地朝岸边冲出长长的一道——要同水流硬顶，那是全然无望的。我一路飞奔，平生从没跑得那样快，赶到溪水现出回旋的岸边，一脚踏进水里，深及腰部，趁两人漂近时一把抓住，把他们拖上了坚实的地面。这工夫，默顿和温妮就站在近旁，一个个脸色煞白，吓得不轻。
 
 鲍勃西神志还清醒，虽呛了几口水；我很快便让他缓了过来，他能自己站住脚了，哭道：“我——我——我以——以后再——再也不敢了。”
 
@@ -26,7 +26,7 @@ Mrs. Jones came over, and we made her rubicund face beam and grow more round, if
 
 我抱着鲍勃西回家；他母亲问长问短，连声感恩称谢，给小家伙脱掉湿衣，用绒布裹起来，放上床去，不多时他便安安稳稳地睡熟了，仿佛什么都不曾发生过。
 
-琼斯太太（Mrs. Jones）也过来了；我们大家夸她的儿子，夸得她那张红扑扑的脸乐开了花，那脸盘看去仿佛也更圆了几分。我随她一道回去，因为我觉得自己要把小琼斯谢了又谢才好。可他一见我来，便从后门溜走了。真的，这个又勇敢又怕臊的孩子，一连好几天见了我们都躲躲闪闪。末了我妻子总算逮住了他，用做母亲的人惯有的那种口吻同他谈，他却把整件事满不在乎地轻轻撇开了。
+琼斯太太也过来了；我们大家夸她的儿子，夸得她那张红扑扑的脸乐开了花，那脸盘看去仿佛也更圆了几分。我随她一道回去，因为我觉得自己要把小琼斯谢了又谢才好。可他一见我来，便从后门溜走了。真的，这个又勇敢又怕臊的孩子，一连好几天见了我们都躲躲闪闪。末了我妻子总算逮住了他，用做母亲的人惯有的那种口吻同他谈，他却把整件事满不在乎地轻轻撇开了。
 
 ===Original===
 “I’ve swum in that crick so often that it was nothin’ to me. I only had to keep cool, and that was easy enough in snow water, and the swift current would keep us both up. I wish you wouldn’t say anything more about it. It kinder makes me feel—I don’t know how—all over, you know.”
@@ -68,7 +68,7 @@ Mousie sometimes aided her mother, and again watched us from the window with gre
 
 就这样，在教给他们克制这一课的同时，也给了他们一份对奇景的盼望。开头好一阵子，他们还觉得这活儿新鲜有趣，过后就想去做点别的了。我说：“不行，不行；你们如今是园丁了，我是总园丁。你们俩都得帮我干到开饭。那以后你们可以做别的，愿意玩也随你们；可是每天，连鲍勃西在内，都得干点踏实的活儿，来挣他那份饭。我告诉你们，我们到乡下来可不是来野餐的。人人都得尽力，帮着把这个家维持下去；”于是我便心安理得地让我这支小小的队伍一直忙个不停——活儿原是轻省的，只是渐渐变得单调了。
 
-小耗子（Mousie）有时帮母亲做事，有时又凭着窗户，兴致十足地望我们干活。我在独轮车上架了个架子，远处捡拢的垃圾就用它推运；等到妻子圆润的嗓音喊出“来吃饭吧”——在三月的寒风里劳作了大半天之后，这嗓音、这呼唤是多么甜美！——我们那堆枯枝已经比我的头顶还高出一大截，那地方也开始显出整洁的模样了。
+小耗子有时帮母亲做事，有时又凭着窗户，兴致十足地望我们干活。我在独轮车上架了个架子，远处捡拢的垃圾就用它推运；等到妻子圆润的嗓音喊出“来吃饭吧”——在三月的寒风里劳作了大半天之后，这嗓音、这呼唤是多么甜美！——我们那堆枯枝已经比我的头顶还高出一大截，那地方也开始显出整洁的模样了。
 
 ===Original===
 Such appetites, such red cheeks and rosy noses as the outdoor workers brought to that plain meal! Mousie was much pleased with the promise that the bonfire should not be lighted until some still, mild day when she could go out and stand with me beside it.

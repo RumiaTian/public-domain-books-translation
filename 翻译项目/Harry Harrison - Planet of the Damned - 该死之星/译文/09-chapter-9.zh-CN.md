@@ -1,4 +1,4 @@
-## IX
+## IX / 第九章
 ===Original===
 The guard inside the front entrance of the Foundation building jumped at the thunderous noise and reached for his gun. He dropped his hand sheepishly when he realized it was only a sneeze﻿—though a gargantuan one. Brion came up, sniffling, huddling down into his coat. “I’m going out before I catch pneumonia,” he said. The guard saluted dumbly, and after checking his proximity detector screens he slipped out and the heavy portal thudded shut behind him. The street was still warm from the heat of the day and he sighed happily and opened his coat.
 

@@ -52,7 +52,8 @@ Later in the evening after the ship was again securely staked to the ground and 
 The next morning I was again heading towards Texas against a strong westerly wind which retarded the speed of the Jenny so greatly that even with my double fuel capacity it was necessary to land at Farmerville, Louisiana, to replenish my supply. From there I flew to Texarkana and landed between the stumps of the 1923 airport.
 
 ===Chinese===
-第二天早晨，我再次朝得克萨斯飞去，顶着强劲的西风。顶风大大拖慢了"珍妮"的速度，以致尽管我备了双倍燃油，仍不得不在路易斯安那州的法默维尔（Farmerville）降落补给。从那里我飞到特克萨卡纳，降落在1923年那座机场的树桩之间。
+
+第二天早晨，我再次朝得克萨斯飞去，顶着强劲的西风。顶风大大拖慢了“珍妮”的速度，以致尽管我备了双倍燃油，仍不得不在路易斯安那州的法默维尔（Farmerville）降落补给。从那里我飞到特克萨卡纳，降落在1923年那座机场的树桩之间。
 
 ===Original===
 On the following morning I left Texarkana with a strong tail wind and after crossing the western end of the Ozark mountains, landed near a small town in north eastern Oklahoma where I took on a fresh supply of fuel and again headed north towards Lincoln, Nebraska.
@@ -82,13 +83,15 @@ I tied the corners of this hammock to the upper strut fittings and crawled into 
 When I arrived over Lincoln the next day I circled over the Lincoln Standard factory, and after landing on the old flying field south of town, waited for the car which was sent out to bring in visiting airmen.
 
 ===Chinese===
-第二天飞临林肯市上空时，我绕着"林肯·标准式"工厂盘旋了一圈，降落在城南的老飞行场，等候机场派来接飞行来客的汽车。
+
+第二天飞临林肯市上空时，我绕着“林肯·标准式”工厂盘旋了一圈，降落在城南的老飞行场，等候机场派来接飞行来客的汽车。
 
 ===Original===
 The remainder of the day was spent in "ground flying" with my friends in the factory. We had not been together for seven months and the usual exchange of experiences was necessary.
 
 ===Chinese===
-当天余下的时间都用来和厂里的朋友们"地面飞行"。我们已七个月未见，照例需要好好交换一番各自的经历。
+
+当天余下的时间都用来和厂里的朋友们“地面飞行”。我们已七个月未见，照例需要好好交换一番各自的经历。
 
 ===Original===
 I soon learned that Bud Gurney had made a parachute for himself and was intending to test it by the simple method of going up to an altitude of fifteen hundred or two thousand feet and cutting loose from the plane. If the chute opened it was successful.
@@ -106,7 +109,8 @@ After a great deal of persuasion I prevailed upon him to let me take him up in m
 The tanks had just been filled with fuel but I had unlimited confidence in my Jenny and we lashed the parachute and a sandbag on the right wing. Bud, who weighed one hundred and sixty-five pounds himself, climbed into the front cockpit and we started to take off with a total load of about six hundred pounds, to say nothing of the resistance of the parachute and sandbag which were directly in the slipstream from the propeller.
 
 ===Chinese===
-油箱刚刚加满，而我对我的"珍妮"怀有无穷的信心。我们把降落伞和沙袋捆在右翼上。巴德本人体重一百六十五磅，他爬进前座舱后，我们带着约六百磅的总载荷开始起飞——这还没算正处在螺旋桨滑流之中的降落伞和沙袋的阻力。
+
+油箱刚刚加满，而我对我的“珍妮”怀有无穷的信心。我们把降落伞和沙袋捆在右翼上。巴德本人体重一百六十五磅，他爬进前座舱后，我们带着约六百磅的总载荷开始起飞——这还没算正处在螺旋桨滑流之中的降落伞和沙袋的阻力。
 
 ===Original===
 Even with this load we cleared the nearest obstacle by a safe margin and finally attained an altitude of about two hundred feet. Then we were caught by a descending current of air which carried the plane down to within ten feet of the ground, and try as I would I could not get any higher. A wooded hill was directly in front, and to avoid striking the trees I turned down wind. A railroad trestle was then in front of us and we stalled over it by inches. For five minutes we dodged hills, trees, and houses. I signaled Bud to cut the sandbag, but when he started to climb out of the cockpit to reach it, the added resistance brought the plane down still lower. Then in front of us appeared a row of trees, much higher than the rest, which I knew it would not be possible to get over. We were then passing over a grain field and I cut the gun and landed down wind. The grain was high enough to keep the ship from rolling far and we unloaded the sandbag before taking off again. With the weight of the bag and its resistance gone, we had no trouble in getting out of the grain and back to the flying field.
@@ -160,7 +164,8 @@ The next morning was overcast with local showers which were visible in every dir
 I found Shakopee covered by a cloudburst and in flying around waiting for the storm to pass so that I could land I got into a heavy shower near Savage. One of the cylinders cut out, and I was circling preparatory to landing in a clover field when two more stopped firing. I was flying at less than a two hundred foot altitude and loosing that rapidly. It was necessary to land immediately but the only choice of landing places lay between a swamp and high trees. I took the swamp and cut the throttle. When the wheels touched earth they rolled about twenty feet, sank into the spreader bar and we nosed over.
 
 ===Chinese===
-我发现沙科皮正被一场倾盆暴雨罩住，只得盘旋等候雨过天晴再行降落，却在萨维奇（Savage）附近闯进了一场大雨。一个汽缸熄了火，我正盘旋准备降落在一片三叶草地上，又有两个汽缸停止了工作。我的飞行高度不足二百英尺，而且还在急剧丧失。必须立即降落，可可供选择的落点不是沼泽便是大树。我选了沼泽，收了油门。机轮触地后滚了约二十英尺便陷了下去，撑杆插进地里，我们机头朝前翻了过去。
+
+我发现沙科皮正被一场倾盆暴雨罩住，只得盘旋等候雨过天晴再行降落，却在萨维奇（Savage）附近闯进了一场大雨。一个汽缸熄了火，我正盘旋准备降落在一片三叶草地上，又有两个汽缸停止了工作。我的飞行高度不足二百英尺，而且还在急剧丧失。必须立即降落，可选择的落点不是沼泽便是大树。我选了沼泽，收了油门。机轮触地后滚了约二十英尺便陷了下去，撑杆插进地里，我们机头朝前翻了过去。
 
 ===Original===
 The rudder did not quite touch the swamp grass and the plane stopped after passing through three-quarters of a semicircle, with the radiator cap and top wing resting on the ground. I was hanging on the safety belt but when I tried to open the clasp with one hand, holding on with the other to keep from falling out on my head, I found it to be jammed. After several futile attempts to open it I reverted to the two strap buckles at the end of the belt to release myself from the cockpit.
@@ -196,7 +201,8 @@ The farmer had seen the plane pass over in the rain and was on his way down towa
 Meanwhile it seems that two boys had seen me land, and when I did not emerge from the cockpit immediately, had run to Savage with the news that "an aviator had landed upside down in the swamp" and that they had "gone up and felt of his neck and that it was stiff and he was stone dead."
 
 ===Chinese===
-与此同时，似乎有两个男孩看见了我降落，见我没有立刻从座舱里出来，便一路跑到萨维奇报信，说"一个飞行员倒栽在沼泽里"，还说他们"上前摸过他的脖子，已经硬了，人死透了"。
+
+与此同时，似乎有两个男孩看见了我降落，见我没有立刻从座舱里出来，便一路跑到萨维奇报信，说“一个飞行员倒栽在沼泽里”，还说他们“上前摸过他的脖子，已经硬了，人死透了”。
 
 ===Original===
 I had flown over the town in the rain only a few minutes before, and as in those days it was not difficult for anyone to believe anything about an airplane, the town promptly locked its doors and came crawling and wading through the swamp. The older inhabitants followed the railroad track around its edge and by the time I returned with the farmer and a rope there were enough townspeople to solve my problem by carrying the ship back onto solid ground.
@@ -226,7 +232,8 @@ The next edition of one of the Minneapolis papers carried the following item whi
 After reading this and similar accounts of equally minor accidents of flight, it is little wonder that the average man would far rather watch someone else fly and read of the narrow escapes from death when some pilot has had a forced landing or a blowout, than to ride himself. Even in the postwar days of now obsolete equipment, nearly all of the serious accidents were caused by inexperienced pilots who were then allowed to fly or to attempt to fly—without license or restriction about anything they could coax into the air—and to carry anyone who might be beguiled into riding with them.
 
 ===Chinese===
-读过这篇以及诸如此类同样轻描淡写的事故报道，也就难怪普通人宁可看别人飞行、读飞行员迫降或爆胎时死里逃生的故事，也不肯亲自上天一试。即便在装备已然落伍的战后岁月，几乎全部重大事故也都是由那些当时被允许飞行或企图飞行的人造成的——他们无照无约束，凡能哄上天的东西都敢飞——还捎带任何可能被哄上飞机同乘的人。
+
+读过这篇以及诸如此类关于同样轻微飞行事故的报道，也就难怪普通人宁可看别人飞行、读飞行员迫降或爆胎时死里逃生的故事，也不肯亲自上天一试。即便在装备已然落伍的战后岁月，几乎全部重大事故也都是由那些当时被允许飞行或企图飞行的人造成的——他们无照无约束，凡能哄上天的东西都敢飞——还捎带任何可能被哄上飞机同乘的人。
 
 ===Original===
 My next move was to wire to Little Falls for a propeller which Wyche had expressed from Americus and two days later joined my father in his campaign at Marshall.
@@ -250,7 +257,8 @@ After the campaign was over I spent the remainder of the summer barnstorming thr
 We had been together constantly up to the start of my flying career and had both looked forward to flying around together. Consequently when the opportunity presented itself I wired her to meet me at Janesville.
 
 ===Chinese===
-在我开始飞行生涯之前，我们母子始终相伴，也都盼着能一起飞来飞去。因此机会一来，我便拍电报销她到简斯维尔与我会合。
+
+在我开始飞行生涯之前，我们母子始终相伴，也都盼着能一起飞来飞去。因此机会一来，我便拍电报请她到简斯维尔与我会合。
 
 ===Original===
 My mother enjoyed flying from the first and has made a number of flights with me; including a round trip between Chicago and St. Louis in the mail compartment of my plane.
@@ -274,7 +282,8 @@ One evening while I was waiting for chance passengers at a field in southern Min
 I had always wanted to fly modern and powerful planes. Ever since I had watched a group of fourteen De Havilands with their four hundred horsepower Liberty motors come into the field at Lincoln in my flying school days, I had longed to fly one of them. The Army offered the only opportunity, for there were no Liberty engines flying around barnstorming. Consequently at the hotel that night I wrote my letter to the Chief of Air Service, and a few days later when I received my next mail forwarded from Minneapolis, a letter from Washington with the enrollment blanks was included. The letter informed me that a candidate must be between twenty and twenty-seven years of age inclusive, unmarried, of good physical condition, and must have a high school education or its equivalent.
 
 ===Chinese===
-我一直渴望驾驶现代化的大功率飞机。早在飞行学校时代，我目睹十四架德·哈维兰（De Haviland）带着四百马力的"自由"式发动机飞进林肯机场，就渴望能驾一驾那样的飞机。只有军队提供这种机会，因为特技巡飞的行当里可没有装"自由"式发动机的飞机在飞。于是当晚在旅馆里，我给航空队长官写了信。几天后，下一批邮件从明尼阿波利斯转来，其中就有华盛顿寄来的附报名表的复函。信中告知：报考者须年在二十至二十七岁之间（含），未婚，体格良好，并须具有高中或同等学历。
+
+我一直渴望驾驶现代化的大功率飞机。早在飞行学校时代，我目睹十四架德·哈维兰（De Haviland）带着四百马力的“自由”式发动机飞进林肯机场，就渴望能驾一驾那样的飞机。只有军队提供这种机会，因为特技巡飞的行当里可没有装“自由”式发动机的飞机在飞。于是当晚在旅馆里，我给航空队长官写了信。几天后，下一批邮件从明尼阿波利斯转来，其中就有华盛顿寄来的附报名表的复函。信中告知：报考者须年在二十至二十七岁之间（含），未婚，体格良好，并须具有高中或同等学历。
 
 ===Original===
 I completed and returned the forms, and a short time later received another message authorizing me to appear before an examining board at Chanute Field, Rantoul, Illinois, in January, 1924.
@@ -310,13 +319,15 @@ A large number of my old friends were attending the races and soon after landing
 In the evening, after the races were over for the day, I carried a few passengers and looked over the different types of planes. I would have given the summer's barnstorming profits gladly in return for authority to fly some of the newer types, and I determined to let nothing interfere with my chance of being appointed a Flying Cadet in the Army. This appeared to be my only opportunity to fly planes which would roar up into the sky when they were pointed in that direction, instead of having to be wished up over low trees at the end of a landing field.
 
 ===Chinese===
-傍晚，当天赛程结束后，我载了几位乘客，顺便把各式飞机端详了个遍。只要获准驾驶几种新式飞机，我甘愿拿整个夏天特技巡飞的利润去换。我下定决心，绝不让任何事情妨碍我当上陆军飞行学员的机会。这似乎是我唯一的机会，去驾驶那种机头朝上便能咆哮着直冲云霄的飞机，而不用在降落场尽头对着低矮的树丛"祈祷着"蹭上天去。
+
+傍晚，当天赛程结束后，我载了几位乘客，顺便把各式飞机端详了个遍。只要获准驾驶几种新式飞机，我甘愿拿整个夏天特技巡飞的利润去换。我下定决心，绝不让任何事情妨碍我当上陆军飞行学员的机会。这似乎是我唯一的机会，去驾驶那种机头朝上便能咆哮着直冲云霄的飞机，而不用在降落场尽头对着低矮的树丛“祈祷着”蹭上天去。
 
 ===Original===
 When I went to St. Louis it was with the expectation of pressing on still farther south when the races were over, but with Bud's assistance I sold my Jenny to his friend, flying instruction included. Marvin Northrop who had flown a Standard down from Minneapolis had sold his ship in St. Louis also; together with a course in flying. Since it was necessary for him to return home immediately, I agreed to instruct his student while mine was learning on the Jenny.
 
 ===Chinese===
-来圣路易斯时，我本打算赛期一结束就继续南飞，但在巴德撮合下，我把"珍妮"连同一套飞行教学卖给了他的朋友。从明尼阿波利斯驾"标准式"南来的马文·诺思罗普（Marvin Northrop）也在圣路易斯卖掉了他的飞机，同样连带飞行课程。由于他必须立即返乡，我便答应替他带学员，而我自己的学员正好用那架"珍妮"练手。
+
+来圣路易斯时，我本打算赛期一结束就继续南飞，但在巴德撮合下，我把“珍妮”连同一套飞行教学卖给了他的朋友。从明尼阿波利斯驾“标准式”南来的马文·诺思罗普（Marvin Northrop）也在圣路易斯卖掉了他的飞机，同样连带飞行课程。由于他必须立即返乡，我便答应替他带学员，而我自己的学员正好用那架“珍妮”练手。
 
 ===Original===
 I had promised to carry Bud for his last jump, and towards evening on the final day of the races he packed his two chutes and tied them together with the only rope he could find. It was rather old but we decided that it would hold and if it did not the only consequence would be a little longer fall before the second chute opened.
@@ -328,7 +339,8 @@ I had promised to carry Bud for his last jump, and towards evening on the final 
 I coaxed the old Jenny up to seventeen hundred feet and as we passed to the windward of the field Bud cut loose. The first chute opened at once, but in opening, the strain on the old rope was too great and it snapped releasing the second chute which fell another two hundred feet before opening.
 
 ===Chinese===
-我把老"珍妮"好话说尽，哄到一千七百英尺，我们从场地的上风侧飞过时，巴德纵身脱钩。第一具伞应声张开，可就在张开的当口，旧绳子吃不住劲，绷断了，第二具伞脱开，又坠了二百英尺才张开。
+
+我把老“珍妮”好话说尽，哄到一千七百英尺，我们从场地的上风侧飞过时，巴德纵身脱钩。第一具伞应声张开，可就在张开的当口，旧绳子吃不住劲，绷断了，第二具伞脱开，又坠了二百英尺才张开。
 
 ===Original===
 Planes were circling all around the parachute and flying in every direction without apparent regard for one another. The air was kept in constant motion by their propellers, and the chute swung from side to side in the rough currents with the result that Bud broke an arm as he landed among the crowd on the side of a ditch. This was the only accident in which anyone was injured during the entire meet.

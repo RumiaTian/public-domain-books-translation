@@ -1,4 +1,4 @@
-## XXIII On the Threshold of Darker Miseries / XXIII 更深重的苦难在门口
+## XXIII On the Threshold of Darker Miseries / 二十三 更深重的苦难在门口
 ===Original===
 
 John went straight to his own apartment to look for his wife; but he found the guns put back in their usual places, and the room empty. Aurora’s maid, a smartly dressed girl, came tripping out of the servants’ hall, where the rattling of knives and forks announced that a very substantial dinner was being done substantial justice to, to answer John’s eager inquiries. She told him that Mrs. Mellish had complained of a headache, and had gone to her room to lie down. John went upstairs, and crept cautiously along the carpeted corridor, fearful of every footfall which might break the repose of his wife. The door of her dressing-room was ajar: he pushed it softly open, and went in. Aurora was lying upon the sofa, wrapped in a loose white dressing-gown, her masses of ebon hair uncoiled and falling about her shoulders in serpentine tresses, that looked like shining blue-black snakes released from poor Medusa’s head to make their escape amid the folds of her garments. Heaven knows what a stranger sleep may have been for many a night to Mrs. Mellish’s pillow; but she had fallen into a heavy slumber on this hot summer’s day. Her cheeks were flushed with a feverish crimson, and one small hand lay under her head twisted in the tangled masses of her glorious hair.
@@ -30,7 +30,7 @@ He rose in his passionate excitement, but Aurora laid her hand softly upon his a
 
 ===Chinese===
 
-他将来更可能死于中风，而不是优雅地痨病消瘦，或在一阵激越中迸裂血管。他睡得安稳，七月的暖风从敞开的窗口飘进来，用温软的气息抚他，他实实在享受着这份身心的歇息。可在安稳的酣睡里，仍有一缕说不清的东西，某种苦涩记忆的残影——睡眠只把它暂且搁开了——满满地压在他胸上，一因沉钝的痛，一因胸口的滞重，抖也抖不脱。他一觉睡到这座七拐八绕的老宅里六座钟表达成一致、宣布下午五点；猛然惊醒，发现妻子正望着他——天知道望得多么专注——黑眼睛里盛满庄严的思虑，脸上有一种异样的郑重。
+他将来更可能死于中风，而不是优雅地痨病消瘦，或在一阵激越中迸裂血管。他睡得安稳，七月的暖风从敞开的窗口飘进来，用温软的气息抚他，他实实在享受着这份身心的歇息。可在安稳的酣睡里，仍有一缕说不清的东西，某种苦涩记忆的残影——睡眠只把它暂且搁开了——满满地压在他胸上，一阵沉钝的痛，一阵胸口的滞重，抖也抖不脱。他一觉睡到这座七拐八绕的老宅里六座钟表达成一致、宣布下午五点；猛然惊醒，发现妻子正望着他——天知道望得多么专注——黑眼睛里盛满庄严的思虑，脸上有一种异样的郑重。
 「我可怜的约翰！」她说，垂下美丽的头，滚烫的额头抵在他手上，「你该多乏呀，大天白日睡得这样沉！我醒了快一个钟头了，一直看着你——」
 「看着我，洛莉！——为什么？」
 「想着你对我多好。哦，约翰，约翰！我怎样才能——怎样才能补偿你这——」
@@ -76,7 +76,7 @@ The dinner went off pleasantly enough. Colonel Maddison attacked the side-dishes
 ===Chinese===
 
 她是麦迪森上校的小女儿，「论出身，你知道，亲爱的，比可怜的梅利什太太高出不知多少——她再有钱，也不过是个」云云云云，玛格丽特·洛夫特豪斯逢她的女相识就这样说。她轻易忘不了父亲是一位从男爵的胞弟，忘不了他老人家在蛮荒遥远的东方，以血腥屠戮锡克人立过怎样的赫赫战功；她总觉得不服气：奥罗拉那几个格拉斯哥祖宗懂点锱铢商术，凭什么就挣下这般叫人切齿的优势。
-可老笑人同奥罗拉相处而不爱她，是办不到的；洛夫特豪斯太太由衷恕了她那五万镑，宣称她是天下顶可亲的宝贝；梅利什太太也坦然回她以亲热，疼那位小妇人，同她疼露西·布尔斯特罗德一样，带着一种高贵而多情的屈尊——克莉奥佩特拉待她的侍女们，想必就是这般。
+可老实人同奥罗拉相处而不爱她，是办不到的；洛夫特豪斯太太由衷恕了她那五万镑，宣称她是天下顶可亲的宝贝；梅利什太太也坦然回她以亲热，疼那位小妇人，同她疼露西·布尔斯特罗德一样，带着一种高贵而多情的屈尊——克莉奥佩特拉待她的侍女们，想必就是这般。
 这顿饭吃得颇为尽兴。麦迪森上校专攻为他特备的旁碟，夸梅利什庄园的厨子。洛夫特豪斯先生向奥罗拉讲一座新校舍的图样——她打算为造福约翰的本教区而建。她耐心听那相当闷人的细节：一座烤面包房、一座洗衣房和一根都铎式烟囱，似乎占了主导。这些她早听得烂熟；晚近这世上耸起的每一座教堂、医院、模范公寓、救苦救难的收容所，几乎没有银行家女儿没出过钱的。可她的心装得下这一切，烤面包房、洗衣房和都铎烟囱，再听一遍她也高兴。只是这一回她的心思比往常少了些；洛夫特豪斯先生倒没察觉她走神——以他那副老实热肠，压根想不到校舍这样的话题会不有趣。天下最难的事，莫过于叫人明白：你对他们情有独钟的东西毫无兴趣。约翰·梅利什就不能相信，大伊博赛的报名名单竟会引不起洛——
 
 ===Original===
@@ -94,7 +94,7 @@ John looked anxiously after his wife, as he stood with the door in his hand, whi
 夫特豪斯先生的兴致；而这位乡下牧师也满心以为，他那套教区复兴的慈善宏图，细讲给东道主听，只能是桩乐事。可梅利什庄园的主人格外沉闷，手里捏着酒杯，隔着饭桌、越过洛夫特豪斯太太的头，望向草坪与北门房之间那些沐着夕阳的树梢。奥罗拉从桌子那头看见那阴沉的一瞥，脸上掠过一道决绝的暗影——那是心底深藏的某个扎根的意图又硬了一分的表情。吃果点时她坐得那样久，眼睛盯着盘中一只杏，脸上的暗影一刻深似一刻，苦得洛夫特豪斯太太绝望已极，等不来那一记意义深长的眼色——那眼色本是放她脱身的令牌，免得再听父亲那打虎猎猪的故事第二三百遍。若非鲍威尔太太意味深长地「哼！」了一声，就落日发表了一通议论，那位女眷的信号只怕永远等不来。
 这位旗官遗孀属于那样一路人：六月二十三、四号便宣告白昼的长短已见分晓，然后一路宣布下去，直到十二月二十一日长夜来临，再反过来宣布相反的高见。正是这样一句闲话把梅利什太太从沉思里惊起，她霍地站起来，全忘了照规矩朝客人浅浅一笑打个手势。
 「过八点了！」她说，「不会吧，不至于这么晚？」
-「至于，洛莉。」约翰·梅利什看看表答道，「一刻过八分。」
+「至于，洛莉。」约翰·梅利什看看表答道，「八点一刻。」
 「当真！失陪了，洛夫特豪斯太太；咱们进客厅好不好？」
 「好，亲爱的，快走，」牧师太太说，「咱们好好聊聊。爸爸一讲猎猪的故事就要灌太多红葡萄酒。」她附耳密语般补一句。「叫你那位好心的丈夫拦着点，别让他多喝；明儿他肝准难受，又要说洛夫特豪斯不该由着他。他总说，全怪可怜的雷金纳德不拦他。」
 约翰替三位太太拉着门，目光不安地追着妻子的背影。

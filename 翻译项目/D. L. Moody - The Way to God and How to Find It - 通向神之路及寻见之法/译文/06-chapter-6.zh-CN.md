@@ -140,9 +140,10 @@ I remember preaching in one of our large cities, when a fine-looking man came up
 His burden became so heavy that it got to be insupportable. He handed me the money—950 dollars and some cents—and asked me to take it back to his employers. The next evening the two employers and myself met in a side room of the church. I laid the money down, and informed them it was from one of their employees. I told them the story, and said he wanted mercy from them, not justice. The tears trickled down the cheeks of these two men, and they said, “Forgive him! Yes, we will be glad to forgive him.” I went downstairs and brought him up. After he had confessed his guilt and been forgiven, we all got down on our knees and had a blessed prayer-meeting. God met us and blessed us there.
 
 ===Chinese===
+
 我记得在一座大城市讲道，散会时一个相貌体面的人走到我跟前。他心里极其痛苦。「实情是，」他说，「我是个亏空公款的人。我拿了属于我雇主的钱。我若不归还，怎能作基督徒呢？」「那笔钱你还在吗？」他告诉我，不全在了。他拿了约 $1,500，手头还剩约 $900。他说：「我能不能拿那笔钱去做生意，赚够了再还他们？」我告诉他，那是撒但的欺哄；他休想靠偷来的钱兴旺；他应当把所有的都归还，再去求他的雇主向他施怜悯、赦免他。「可他们要把我下在监里，」他说：「你不能帮帮我吗？」「不能，你必须先把钱还清，才能指望从神那里得着任何帮助。」「这太难了，」他说。「是的，这难；可最大的错误，是一开始作了那错事。」
 
-他的担子越来越重，重到他承受不住了。他把那笔钱——$950 零几角几分——交给我，请我送还他的雇主。第二天晚上，那两位雇主和我在教堂的一间侧室相会。我把钱放下，告诉他们这是他们一个雇员送来的。我把经过告诉他们，说他要的是他们的怜悯，而不是公道。泪珠顺着这两个人的面颊滚下来，他们说：「赦免他！是的，我们乐意赦免他。」我下楼把他领上来。他认了罪、得了赦免之后，我们大家都跪下来，有了一次有福的祷告会。神在那里遇见我们、赐福给我们。
+他的担子越来越重，重到他承受不住了。他把那笔钱——$950 零几角几分——交给我，请我送还他的雇主。第二天晚上，那两位雇主和我在教堂的一间偏室相会。我把钱放下，告诉他们这是他们一个雇员送来的。我把经过告诉他们，说他要的是他们的怜悯，而不是公道。泪珠顺着这两个人的面颊滚下来，他们说：「赦免他！是的，我们乐意赦免他。」我下楼把他领上来。他认了罪、得了赦免之后，我们大家都跪下来，有了一次有福的祷告会。神在那里遇见我们、赐福给我们。
 
 ===Original===
 There was a friend of mine who some time ago had come to Christ and wished to consecrate himself and his wealth to God. He had formerly had transactions with the government, and had taken advantage of them. This thing came up when he was converted, and his conscience troubled him. He said, “I want to consecrate my wealth, but it seems as if God will not take it.” He had a terrible struggle; his conscience kept rising up and smiting him. At last he drew a check for $1,500 and sent it to the United States Treasury. He told me he received such a blessing when he had done it. That was bringing forth “fruits meet for repentance.” I believe a great many men are crying to God for light; and they are not getting it because they are not honest.

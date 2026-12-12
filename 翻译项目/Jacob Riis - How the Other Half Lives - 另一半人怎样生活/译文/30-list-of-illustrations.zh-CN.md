@@ -94,7 +94,7 @@
 16. In a Chinese joint.
 
 ===Chinese===
-16. 在一家华人馆子里。
+16. 在一家华人烟馆里。
 
 ===Original===
 17. “The official organ of Chinatown.”

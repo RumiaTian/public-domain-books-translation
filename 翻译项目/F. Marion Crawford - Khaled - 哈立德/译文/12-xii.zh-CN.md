@@ -82,13 +82,14 @@ Khaled turned away his head, smiling bitterly, for he desired not to see the sat
 “You believed it yesterday, you believe it today, and you will believe it tomorrow when you are free to make choice of some other man﻿—whom you will doubtless love.”
 
 ===Chinese===
+
 “这个玩笑开得可怜，”她低声答道，巴尔巴特琴从她膝上滚落，掉在身旁的地毯上。
 
 “我不是说笑，我不想叫你失望，摆脱了我，你自然要高兴的。不过你若肯唱歌给我听，我是欢喜的，这夜实在太长了。”
 
 “你以为我会信你这话么？”过了半晌，泽霍瓦问道。
 
-“你昨天信，今天信，等你自由了，另拣了一个男人﻿——你无疑会爱的那个男人——明天你还是会信。”
+“你昨天信，今天信，等你自由了，另拣了一个男人——你无疑会爱的那个男人——明天你还是会信。”
 
 ===Original===
 “Yet I know that it is not true,” she said suddenly.
@@ -100,9 +101,10 @@ Khaled turned away his head, smiling bitterly, for he desired not to see the sat
 “Will you sing to me again, Zehowah?” he repeated. “I like your sad music.”
 
 ===Chinese===
+
 “可我知道这不是真的。”她忽然说。
 
-“太迟了，”哈立德答道，“我越爱你，越看清你对我何等少信﻿——我也越难信你。再为我唱一支好么？”
+“太迟了，”哈立德答道，“我越爱你，越看清你对我何等少信——我也越难信你。再为我唱一支好么？”
 
 “这话说得太狠、太苦了。”泽霍瓦叹了口气，望着他。
 
@@ -172,13 +174,14 @@ He looked towards the door as though he would say nothing further. Zehowah sighe
 Then Zehowah took up the *barbat* and began to sing a careless song not like any which Khaled had ever heard. This is the song﻿—
 
 ===Chinese===
+
 他朝门口望去，仿佛再没有什么可说的了。泽霍瓦叹了口气，她不懂他，却在心口那层娇嫩的薄膜上受了伤——那膜隔开外面骄傲的荒漠和里面爱的园圃，两不相属，却像一面帷幕把两者分开。帷幕一旦裂开一道口子，骄傲便俯视着爱，狠狠讥诮；爱便仰望着骄傲，流下火一样的泪。
 
 “你恨我，我很难过。”她说，可这话在她口中苦涩难当，像一眼被仇人投了苦艾的泉水，从此叫谁也无法再饮。
 
 “安拉是伟大的！”哈立德想道，“这已经是一步进展了。”
 
-泽霍瓦重新拿起巴尔巴特琴，唱起一支散漫无羁的歌，哈立德从未听过这样的调子。歌是这样唱的﻿——
+泽霍瓦重新拿起巴尔巴特琴，唱起一支散漫无羁的歌，哈立德从未听过这样的调子。歌是这样唱的——
 
 ===Original===
 > “The fisherman of Oman tied the halter under his arms,
@@ -298,6 +301,7 @@ Then Zehowah took up the *barbat* and began to sing a careless song not like any
  When the sky was as blue as the sea in winter.”
 
 ===Chinese===
+
 > “阿曼的渔夫把绳套系在腋下，
 
 > 天空蓝得像冬日的海。
@@ -314,7 +318,7 @@ Then Zehowah took up the *barbat* and began to sing a careless song not like any
 
 > 渔夫瞧见黑暗里两只螃蟹之间躺着一只粗糙的贝壳，
 
-> “那壳里必定有一颗大珍珠，”他说。
+> ‘那壳里必定有一颗大珍珠，’他说。
 
 > 可他刚要伸手，两只螃蟹一齐扑来，钳住了他的手。
 
@@ -330,19 +334,19 @@ Then Zehowah took up the *barbat* and began to sing a careless song not like any
 
 > 风掠过蓝得像冬日之天的海面。
 
-> “这片海里没有珍珠，”他对同伴们说，
+> ‘这片海里没有珍珠，’他对同伴们说，
 
-> “谁想潜水，这里有的是螃蟹。”
+> ‘谁想潜水，这里有的是螃蟹。’
 
 > 一个同伴瞧见螃蟹腿间夹着的贝壳，
 
 > 他掰开它，找到一颗价值一个王国的珍珠。
 
-> “珍珠归我，螃蟹赏你吃，”他对渔夫说，
+> ‘珍珠归我，螃蟹赏你吃，’他对渔夫说，
 
-> “既然你说这片海里没有珍珠，
+> ‘既然你说这片海里没有珍珠，
 
-> 这片蓝得像冬日之天的海。”
+> 这片蓝得像冬日之天的海。’
 
 > 渔夫一拳打去，要抢那颗珍珠，
 
@@ -350,11 +354,11 @@ Then Zehowah took up the *barbat* and began to sing a careless song not like any
 
 > 沉进那蓝得像冬日之天的海里。
 
-> “我要绑上重物淹死你，”渔夫说，“你抢了我的财运。”
+> ‘我要绑上重物淹死你，’渔夫说，‘你抢了我的财运。’
 
-> “我没有抢你，兄弟啊，珍珠又回到了你找到它的地方，
+> ‘我没有抢你，兄弟啊，珍珠又回到了你找到它的地方，
 
-> 就在这蓝得像冬日之天的海里。”
+> 就在这蓝得像冬日之天的海里。’
 
 > 于是渔夫一次次徒劳地潜下去，
 
@@ -612,7 +616,8 @@ He would have passed by her, but still she held him and kept before him.
 “You shall not go!” she cried. “I will prevent you with my body. Pity, you say? Oh, Khaled! Is pity fierce? Is pity strong? Does pity burn like fire? You shall not go, I say!”
 
 ===Chinese===
-“有什么相干？凭安拉起誓，那就是我整条的命﻿——我决不放你走！”她用她柔弱的女人的双手抓住他的手腕，想把他推回去。
+
+“有什么相干？凭安拉起誓，那就是我整条的命——我决不放你走！”她用她柔弱的女人的双手抓住他的手腕，想把他推回去。
 
 “去吧，泽霍瓦，”他答道，轻轻把她从身前推开，“这就去吧，让我独自去会他们，只要知道你平安。因为你此刻觉出的纵然是怜悯，我知道也就仅止于此了。”
 
@@ -628,11 +633,12 @@ Then her hands grew cold upon his wrists, her cheeks burned and in her eyes ther
 “Not love? Khaled, Khaled﻿—my life, my breath, my soul﻿—breath of my life, life of my spirit﻿—oh, Khaled, you have never loved as I love you now!”
 
 ===Chinese===
+
 这时她搭在他腕上的双手渐渐变凉，脸颊却烧得通红，眼里燃着深深的、灼灼的光。外面的群情鼎沸声中，这一切哈立德都觉出了，都看见了。他的视线又模糊起来。凉气第三次拂上他的脸。
 
 “可这不可能是爱。”他迟疑地说。她却听见了。
 
-“不是爱？哈立德，哈立德﻿——我的命，我的呼吸，我的灵魂﻿——我生命的呼吸，我性灵的生命﻿——哦，哈立德，你从来不像我现在这样爱过你！”
+“不是爱？哈立德，哈立德——我的命，我的呼吸，我的灵魂——我生命的呼吸，我性灵的生命——哦，哈立德，你从来不曾像我现在爱你这样爱过！”
 
 ===Original===
 Her hands let go his wrists and clasped about his neck, and her face was hidden upon his shoulder while her breath came and went like the gusts of the burning storm in summer.
@@ -690,11 +696,12 @@ And so he would have stooped to take up his sword which had fallen upon the floo
 “The Angel was indeed here, for he brought me the soul that was promised, if you loved me. And now all is changed, for if we live, we get the victory and if we die we shall inherit paradise.”
 
 ===Chinese===
-“你原说要在这里等的，”她央求道，“若是非死不可，就让我们死在这里﻿——这样我们的命还能长上一点。”
+
+“你原说要在这里等的，”她央求道，“若是非死不可，就让我们死在这里——这样我们的命还能长上一点。”
 
 “我说过这话吗？那时我以为你不爱我，我原只打算为着自己杀几个，好叫我的血不至于白白流了。可现在，为了你，我要把他们统统杀尽，让死人的尸首给你垒成一道壁垒。”
 
-“哦，别去！”她又喊道，“我知道宫里有一条秘道，直通到城墙外头﻿——快来，还来得及，我们能逃出去﻿——安拉必保佑我们。真的，我昏倒在你怀里的时候，听见了一个天使的声音﻿——那天使一定还在我们身边，会一路照亮我们走的路。”
+“哦，别去！”她又喊道，“我知道宫里有一条秘道，直通到城墙外头——快来，还来得及，我们能逃出去——安拉必保佑我们。真的，我昏倒在你怀里的时候，听见了一个天使的声音——那天使一定还在我们身边，会一路照亮我们走的路。”
 
 “天使确实来过，因为你爱了我，他便把许下的灵魂给我带来了。如今一切都变了：我们若活，便得胜利；我们若死，便承受乐园。”
 
@@ -706,9 +713,10 @@ And Zehowah looked into his eyes and saw the living soul flaming within, and she
 Then he kissed her once more, and she kissed him, and putting one arm about her, he led her swiftly out by the passage towards the great gate. It was now broad dawn and the light was coming in by the narrow windows.
 
 ===Chinese===
+
 泽霍瓦望进他的眼睛，看见活的灵魂在里头灼灼燃烧，她信了他的话。
 
-“你要是从来都像现在这样，我早就一直爱你了。”她轻声说，一面俯身拾起他的剑，抽出来放进他手里。“方才你没看见的时候，我试过抡剑，”她说，“可它伤了我的手腕。来，哈立德﻿——我们一同去。”
+“你要是从来都像现在这样，我早就一直爱你了。”她轻声说，一面俯身拾起他的剑，抽出来放进他手里。“方才你没看见的时候，我试过抡剑，”她说，“可它伤了我的手腕。来，哈立德——我们一同去。”
 
 他又吻了她，她也吻了他。他一手揽住她，领着她沿过道疾步朝大门走去。这时天已大亮，晨光从窄窗里照了进来。
 
@@ -734,7 +742,8 @@ Then Khaled and Zehowah paused for a moment near the gate.
 So he went up to the gate, and Zehowah stood a little behind him so as to be free of the first sweep of his sword.
 
 ===Chinese===
-“我不离开你﻿——活着不离开，死了也不离开。”她答道。
+
+“我不离开你——活着不离开，死了也不离开。”她答道。
 
 “那就这样吧，”哈立德说，“我必尽力。如今就是一百个人也拦不住我的去路，我想五百个人里，我也能杀掉许多。”
 

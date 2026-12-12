@@ -132,11 +132,12 @@ Loveday expressed her satisfaction with the programme that Mr. Griffiths had ske
 “The footing on which he and Sandy stood towards each other, and the terrible scene that occurred between them only the day before the murder,” answered Griffiths, promptly. “Nothing of this, however, was elicited at the inquest, where a very fair face was put on Sandy’s relations with the whole of the Craven family. I have subsequently unearthed a good deal respecting the private life of Mr. Harry Craven, and, among other things, I have found out that on the night of the murder he left the house shortly after ten o’clock, and no one, so far as I have been able to ascertain, knows at what hour he returned. Now I must draw your attention, Miss Brooke, to the fact that at the inquest the medical evidence went to prove that the murder had been committed between ten and eleven at night.”
 
 ===Chinese===
+
 洛芙迪对格里菲思先生替她筹划的这番安排表示满意，随后她也有几个问题要问。
 
 “告诉我，”她说，“当初是什么让你头一个疑心到小克雷文头上的？”
 
-“他和桑迪之间彼此相处的 footing，以及就在凶案前一天两人之间那场大闹，”格里菲思干脆利落地答道，“不过这些在死因研讯上半点都没有问出来——在那儿，桑迪和克雷文一家上下的关系，被粉饰得相当体面。我后来又挖出不少关于哈里·克雷文（Harry Craven）私生活的底细，其中有一条：凶案当晚他十点刚过便出了宅子，而据我所能查证的，没有一个人知道他几时回来的。布鲁克小姐，现在我得提醒你注意一个事实：研讯上的医学证词表明，凶案发生在夜里十点至十一点之间。”
+“他和桑迪之间彼此相处的那种关系，以及就在凶案前一天两人之间那场大闹，”格里菲思干脆利落地答道，“不过这些在死因研讯上半点都没有问出来——在那儿，桑迪和克雷文一家上下的关系，被粉饰得相当体面。我后来又挖出不少关于哈里·克雷文（Harry Craven）私生活的底细，其中有一条：凶案当晚他十点刚过便出了宅子，而据我所能查证的，没有一个人知道他几时回来的。布鲁克小姐，现在我得提醒你注意一个事实：研讯上的医学证词表明，凶案发生在夜里十点至十一点之间。”
 
 ===Original===
 “Do you surmise, then, that the murder was a planned thing on the part of this young man?”
@@ -166,11 +167,14 @@ Loveday expressed her satisfaction with the programme that Mr. Griffiths had ske
 “Undoubtedly. And, as if to give colour to the gravity of the case, Mrs. Craven sent a message down to the servants, that if any of them were afraid of the infection they could at once go to their homes. Several of the maids, I believe, took advantage of her permission, and packed their boxes. Miss Craven, who is a delicate girl, was sent away with her maid to stay with friends at Newcastle, and Mrs. Craven isolated herself with her patient in one of the disused wings of the house.”
 
 ===Chinese===
+
 “替他看病的大夫是谁？”
 
-“一个叫沃特斯（Waters）的；据传医术平平，无疑他也觉得能被请到特罗伊特山是莫大的荣幸。克雷文家似乎并没有家庭医生。克雷文夫人凭她那点传教的阅历，自己就半个是大夫了，除非遇到万分危急的关头，否则从不请医。那证明书，想必是合乎规矩的吧？
+“一个叫沃特斯（Waters）的；据传医术平平，无疑他也觉得能被请到特罗伊特山是莫大的荣幸。克雷文家似乎并没有家庭医生。克雷文夫人凭她那点传教的阅历，自己就半个是大夫了，除非遇到万分危急的关头，否则从不请医。”
 
-那是自然。而且，像是为了给这病的凶险添几分可信的颜色，克雷文夫人还传话下去给仆人们，说她们谁要是怕染上病，大可立刻回家去。我相信好几个女仆都借了她这个恩准，收拾箱笼走了。克雷文小姐本是个娇弱的姑娘，带着她的贴身女仆被送去纽卡斯尔（Newcastle）的朋友家借住，而克雷文夫人则与她的病人一同隔绝在宅子一处闲置不用的侧厢里。”
+“那证明书，想必是合乎规矩的吧？”
+
+“那是自然。而且，像是为了给这病的凶险添几分可信的颜色，克雷文夫人还传话下去给仆人们，说她们谁要是怕染上病，大可立刻回家去。我相信好几个女仆都借了她这个恩准，收拾箱笼走了。克雷文小姐本是个娇弱的姑娘，带着她的贴身女仆被送去纽卡斯尔（Newcastle）的朋友家借住，而克雷文夫人则与她的病人一同隔绝在宅子一处闲置不用的侧厢里。”
 
 ===Original===
 “Has anyone ascertained whether Miss Craven arrived at her destination at Newcastle?”
@@ -258,9 +262,10 @@ It was about three o’clock in the afternoon when Loveday drove in through the 
 The park and pleasure-grounds of Troyte’s Hill were extensive, and the house itself was a somewhat imposing red brick structure, built, possibly, at the time when Dutch William’s taste had grown popular in the country. Its frontage presented a somewhat forlorn appearance, its centre windows—a square of eight—alone seeming to show signs of occupation. With the exception of two windows at the extreme end of the bedroom floor of the north wing, where, possibly, the invalid and his mother were located, and two windows at the extreme end of the ground floor of the south wing, which Loveday ascertained subsequently were those of Mr. Craven’s study, not a single window in either wing owned blind or curtain. The wings were extensive, and it was easy to understand that at the extreme end of the one the fever patient would be isolated from the rest of the household, and that at the extreme end of the other Mr. Craven could secure the quiet and freedom from interruption which, no doubt, were essential to the due prosecution of his philological studies.
 
 ===Chinese===
+
 下午三点钟光景，洛芙迪乘车从特罗伊特山的园门驶入，经过老桑迪丢了性命的那间门房。那是一栋小巧玲珑的村舍，爬满了五叶地锦和野生的忍冬，外表看不出丝毫曾在其中上演过的惨剧的痕迹。
 
-特罗伊特山的园林和游乐场地极为开阔，宅子本身是一座颇为气派的红砖建筑，大约是荷兰裔的威廉王那种格调在本国风行时所建。它的正面看上去颇为凄凉，唯有正中的窗户——一排八扇——似乎透出些有人居住的迹象。北厢卧室层最顶端有两扇窗子，病人和他的母亲可能就安置在那里；南厢底层最顶端也有两扇窗子，洛芙迪后来才弄清那是克雷文先生书房的窗子——除此之外，两厢竟没有一扇窗子挂着帘子或帷幔。两边的厢房都很长，不难想见，在这一头的尽头，那个发热病人得以与家中其余人隔绝开来；而在另一头的尽头，克雷文先生则可获得那份清静和不受打扰——这无疑是他安心治学、推进语文学研究所必不可少的。
+特罗伊特山的园林和游乐场地极为开阔，宅子本身是一座颇为气派的红砖建筑，大约是荷兰裔的威廉王那种格调在本国风行时所建。它的正面看上去颇为凄凉，唯有正中的窗户——八扇成一方阵——似乎透出些有人居住的迹象。北厢卧室层最顶端有两扇窗子，病人和他的母亲可能就安置在那里；南厢底层最顶端也有两扇窗子，洛芙迪后来才弄清那是克雷文先生书房的窗子——除此之外，两厢竟没有一扇窗子挂着帘子或帷幔。两边的厢房都很长，不难想见，在这一头的尽头，那个发热病人得以与家中其余人隔绝开来；而在另一头的尽头，克雷文先生则可获得那份清静和不受打扰——这无疑是他安心治学、推进语文学研究所必不可少的。
 
 ===Original===
 Alike on the house and ill-kept grounds were present the stamp of the smallness of the income of the master and owner of the place. The terrace, which ran the length of the house in front, and on to which every window on the ground floor opened, was miserably out of repair: not a lintel or doorpost, window-ledge or balcony but what seemed to cry aloud for the touch of the painter. “Pity me! I have seen better days,” Loveday could fancy written as a legend across the redbrick porch that gave entrance to the old house.
@@ -546,11 +551,12 @@ To this missive Loveday received, in reply, the following somewhat lengthy dispa
 “S. G.”
 
 ===Chinese===
-“我从沃特斯家出来、问出这等重要情报之后，便被一个人拦住了话头——此人在本地开着一家下等客栈，名叫麦克奎恩（McQueen）。他说有要事相告。长话短说吧，这麦克奎恩交代说，六号那天夜里，十一点刚过，哈里·克雷文便上了他的门，随身带着一件贵重的银器——一座气派的餐桌装饰架——求他据此借一百镑钱，因为他口袋里一个子儿也没有。麦克奎恩只借了他十个索维林（sovereign），如今却在一阵神经质的恐惧中跑来找我，自首说自己收了赃物，要充一回老实人！他说他留意到那位小少爷开口借钱时神色极为焦躁，还恳求他莫向任何人提起这趟造访。现在倒叫我很想知道，哈里少爷打算如何自圆其说：在最可能行凶的那个时辰，他恰恰经过了那间门房；他又打算如何摆脱这个进退两难的窘境——他在回宅子的路上再次经过门房时，竟没注意到那扇大敞的窗户，一轮满月正照在上面？
+
+“我从沃特斯家出来、问出这等重要情报之后，便被一个人拦住了话头——此人在本地开着一家下等客栈，名叫麦克奎恩（McQueen）。他说有要事相告。长话短说吧，这麦克奎恩交代说，六号那天夜里，十一点刚过，哈里·克雷文便上了他的门，随身带着一件贵重的银器——一座气派的银质花果架——求他据此借一百镑钱，因为他口袋里一个子儿也没有。麦克奎恩只借了他十个索维林（sovereign），如今却在一阵神经质的恐惧中跑来找我，自首说自己收了赃物，要充一回老实人！他说他留意到那位小少爷开口借钱时神色极为焦躁，还恳求他莫向任何人提起这趟造访。现在倒叫我很想知道，哈里少爷打算如何自圆其说：在最可能行凶的那个时辰，他恰恰经过了那间门房；他又打算如何摆脱这个进退两难的窘境——他在回宅子的路上再次经过门房时，竟没注意到那扇大敞的窗户，一轮满月正照在上面？
 
 “再附上一句！下午两三点之间我到宅子里送达逮捕令时，你务必要躲开。我不愿叫人嗅出你的职业身份，因为往后在宅子里，你说不定还能派上大用场。
 
-塞·格（S. G.）”
+“塞·格（S. G.）”
 
 ===Original===
 Loveday read this note, seated at Mr. Craven’s writing-table, with the old gentleman himself reclining motionless beside her in his easy-chair. A little smile played about the corners of her mouth as she read over again the words—“for you will most likely yet be of some use to us in the house.”
@@ -730,7 +736,8 @@ Loveday let him alone for a minute or so; then she had another question to ask.
 “What, old Sandy—the brute? he fell back—Ah, I remember, you said you would like to see the hammer that stopped his babbling old tongue—now didn’t you?”
 
 ===Chinese===
-“嗨，他发出了一声又长又响、凄厉可怖的吠叫，就跟一条杂种狗没两样。我倒不如不费这番事了；这一来反倒惹得那个畜生推开窗户、探出头来窥伺我，用他破锣似的嗓音说：‘老爷，这么晚了您在外头做什么？’”
+
+“嗨，它发出了一声又长又响、凄厉可怖的吠叫，就跟一条杂种狗没两样。我倒不如不费这番事了；这一来反倒惹得那个畜生推开窗户、探出头来窥伺我，用他破锣似的嗓音说：‘老爷，这么晚了您在外头做什么？’”
 
 他又瘫回椅子里，半阖着眼，语无伦次地嘟囔着。
 

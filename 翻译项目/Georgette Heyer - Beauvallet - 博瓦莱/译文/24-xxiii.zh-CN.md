@@ -162,7 +162,7 @@ She leaned against the door, sobbing and laughing at once. Might she not have kn
 
 他听见了她的声音，猛然昂首。“欢畅些，我的小鸟儿，欢畅些！”他扬声喊道。“我一会儿就来会你！”
 
-她倚着门，一时抽泣一时笑。她本该如何道的呀——他必定会来，而且来得不早不晚正是时候！
+她倚着门，一时抽泣一时笑。她本该知道的呀——他必定会来，而且来得不早不晚正是时候！
 
 ===Original===
 Downstairs in the hall Don Diego had recovered from his first daze of horror. The colour came back into his cheeks. He tore his dagger from its sheath, and crouched, facing Beauvallet. “Dog of a pirate! You shall speed to hell this night!”
@@ -272,7 +272,7 @@ She let him lift her on to the window-ledge, but her hands clung to him. Downsta
 
 他转过身。“来，心肝儿！放心，我稳稳当当送你下去。”
 
-她由他抱上窗台，双手却紧紧攀住他不放。楼下关门上正挨着雨点般的捶打。“可你呢？你怎么办？”
+她由他抱上窗台，双手却紧紧攀住他不放。楼下关着的门上正挨着雨点般的捶打。“可你呢？你怎么办？”
 
 “别怕。”他说。声音沉着，令人心安。“把床单在手上绕两圈，就这样，抓牢了，孩子。好个勇敢的姑娘！准备好了么？”
 

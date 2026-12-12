@@ -90,11 +90,10 @@ Kennedy always enjoyed going home, but, as he travelled back to Eckleton on the 
 All the well-known stations were flashing by now. In a few minutes he would be at the junction, and in another half-hour back at Blackburn’s. He began to collect his baggage from the rack.
 
 ===Chinese===
-肯尼迪一向喜欢回家，可这年暑假的最后一天，在返回埃克尔顿的火车上，他不禁觉得，开学也有开学的一大套好处。他心情格外舒畅。车厢归他独享，读的吃的又管够。火车以每小时四十英里的速度前行。而假期后的头一晚更有种种乐趣可期：你从这位朋友的书房窜到那位朋友的书房，交换情报，五六个人同时开讲，各自假期待得如何惬意。这在布莱克本宿舍一向是桩愉快的仪式——那里的级长个个是知交，个个是好汉，绝无大杂烩似的软骨头的、怂包的、外路货的掺和，而正是这类掺和败坏了多数其他宿舍的级长名单。比如凯氏！把布莱克本的格局同凯氏的现状一对照，肯尼迪免不了暗自得意片刻。随即这股得意又化作对芬恩苦命处境的怜悯。他该多恨开学啊，肯尼迪想。
+
+肯尼迪一向喜欢回家，可这年暑假的最后一天，在返回埃克尔顿的火车上，他由衷觉得，开学也有开学的一大套好处。他心情格外舒畅。车厢归他独享，读的吃的又管够。火车以每小时四十英里的速度前行。而假期后的头一晚更有种种乐趣可期：你从这位朋友的书房窜到那位朋友的书房，交换情报，五六个人同时开讲，各自假期待得如何惬意。这在布莱克本宿舍一向是桩愉快的仪式——那里的级长个个是知交，个个是好汉，绝无大杂烩似的软骨头的、怂包的、外路货的掺和，而正是这类掺和败坏了多数其他宿舍的级长名单。比如凯氏！把布莱克本的格局同凯氏的现状一对照，肯尼迪免不了暗自得意片刻。随即这股得意又化作对芬恩苦命处境的怜悯。他该多恨开学啊，肯尼迪想。
 
 熟识的车站一座座闪过。几分钟后就到枢纽站，再过半小时便回到布莱克本。他开始从行李架上收拾行装。
-
----
 
 ===Original===
 Nobody he knew was at the junction. This was the late train that he had come down by. Most of the school had returned earlier in the afternoon.

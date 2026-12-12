@@ -92,8 +92,6 @@ The two bulky men turned towards the school of the Fianna.
 ===Chinese===
 两条魁梧大汉转过身，朝芬尼亚勇士团（Fianna）的学校走去。
 
----
-
 ===Original===
 It happened that Fionn mac Uail had summoned the gentlemen of the Fianna and their wives to a banquet. Everybody came, for a banquet given by Fionn was not a thing to be missed. There was Goll mor mac Morna and his people; Fionn’s son Oisín and his grandson Oscar. There was Dermod of the Gay Face, Caelte mac Ronán﻿—but indeed there were too many to be told of, for all the pillars of war and battle-torches of the Gael were there.
 
@@ -818,8 +816,6 @@ Goll and Fionn then kissed each other, and thus peace was made. For, notwithstan
 ===Chinese===
 随后戈尔与芬恩相互亲吻，和平就此缔成。因为，尽管这两位英雄拌嘴没有个完，他们彼此却相亲相爱得紧。
 
----
-
 ===Original===
 Yet, now that the years have gone by, I think the fault lay with Goll and not with Fionn, and that the judgement given did not consider everything. For at that table Goll should not have given greater gifts than his master and host did. And it was not right of Goll to take by force the position of greatest gift-giver of the Fianna, for there was never in the world one greater at giving gifts, or giving battle, or making poems than Fionn was.
 
@@ -837,4 +833,3 @@ There is, however, this to be added and remembered, that whenever Fionn was in a
 
 ===Chinese===
 不过，还有一笔要补上、要记牢：每逢芬恩身陷绝境，把他从中拽出来的，总是戈尔。还有后来——当时光对他们所有人下最狠的手、勇士团因不信神被打入地狱的时候——是戈尔·麦克·莫尔纳攻打了地狱：巨拳里攥着一条铁链，链上三颗铁球乱舞；是他冲杀向大魔鬼的大军，把芬恩和芬尼亚勇士团一并带出了地狱。
-

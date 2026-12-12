@@ -23,9 +23,6 @@ Roxhythe showed signs of interest.
 “什么时候？怎么得胜？”
 
 “罗素死的时候，埃塞克斯自戕的时候。”
-
----
-
 ===Original===
 
 Roxhythe relapsed into boredom.
@@ -53,9 +50,6 @@ Roxhythe relapsed into boredom.
 “自然。可也是你的凯旋。”
 
 “我当然得意。可为什么也算我的凯旋？”
-
----
-
 ===Original===
 
 “Roxhythe, am I a fool?”
@@ -79,9 +73,6 @@ She made a little grimace.
 “您真是太客气了！哼，我可不是傻子。你从来不曾骗得过我，如今更是休想。为什么一提起你的名字，哈利法克斯就变成一块石头？为什么桑德兰咬牙切齿？为什么霍华德（Howard）面颊涨红？”
 
 “是么？”罗克斯海斯问。“多有趣！”
-
----
-
 ===Original===
 
 “No. Why do all these things happen?”
@@ -105,9 +96,6 @@ She made a little grimace.
 “梗，还不止一根。”
 
 “你帮着扳倒了沙夫茨伯里，你掀翻了排斥案，你毁了蒙茅斯。”
-
----
-
 ===Original===
 
 “It seems I am omnipotent. But I did not ruin Monmouth.”
@@ -131,9 +119,6 @@ She made a little grimace.
 “罗克斯海斯，跟我明说吧：蒙茅斯那伙人里，有你一个么？”
 
 “你瞧可能么？”
-
----
-
 ===Original===
 
 “It is more than likely that you counterfeited the better to undo him.”
@@ -161,9 +146,6 @@ She made a little grimace.
 “你认了？”
 
 “我什么也不认。”
-
----
-
 ===Original===
 
 “Neither do you deny. That tells me all I want to know. I am fearful for you, David.”
@@ -187,9 +169,6 @@ Lady Fanny did not smile.
 “瞧我像是需要人扶持的么？”
 
 芬妮夫人没有笑。
-
----
-
 ===Original===
 
 “I think so. Roxhythe, you have sacrificed all for Charles. It was weak.”
@@ -213,9 +192,6 @@ My lord was genuinely astonished.
 “我知道这念头叫人吃惊。克里斯托弗就比你坚强。”
 
 “*Cordieu*——上帝在上，我怎么就软弱了？”
-
----
-
 ===Original===
 
 “David, when you were young, and I was a child, you were a soldier. You fought at Worcester. You were honest then, and you played one game alone. Gradually you dabbled in intrigue; at last you quitted the army. From that moment you changed. You forgot the soldier in yourself, overcome by your love for Charles. You put honour and good faith behind you. You sank yourself for Charles.”
@@ -239,9 +215,6 @@ My lord was genuinely astonished.
 “且慢！我的棋可是一贯到底的。”
 
 “一贯，一贯在从头到尾只为一个人。从来不曾堂堂正正。你同路易串通——引他相信你在替他办事。卢浮宫如今容不得你进门了，因为路易看穿你的甜言蜜语尽是空话，看穿你这人信不过。你出卖了沙夫茨伯里；你出卖了蒙茅斯、罗素和那一干人。全是为了一个人。我承认，你自始至终确是替查理卖力，单为这一层，日后想必会得到宽宥。可是，大卫！你为一个人牺牲了真理、荣誉和爱国之心。随你从哪个光去看它，它终归是一场软弱——一桩耻辱！”
-
----
-
 ===Original===
 
 “Will it?” said Roxhythe, unperturbed. “It is very sad.”
@@ -265,9 +238,6 @@ She shrugged.
 她耸了耸肩。
 
 “兴许是。叫那些清白无辜的人送了命——只为遂你主上一时的兴致——这事难道不夜夜啮咬你的心么？”
-
----
-
 ===Original===
 
 “Not in the least. Who are these innocent men?”
@@ -295,9 +265,6 @@ She shrugged again.
 “兴许不能。可罗素你就救不得么？”
 
 “兴许。”
-
----
-
 ===Original===
 
 “And yet you did not. I can find it in my heart to pity you, David.”
@@ -320,10 +287,7 @@ She shrugged again.
 
 “那他如今算什么？”
 
-“他是个清白人。他同失去荣誉、失去丈夫气概的苦仗打过一场，跟你在许久许久以前必然也打过的一样。你向自己的私情让了步；克里斯打赢了他的仗。他不肯为一个人牺牲一切正当与真实。别以为离开他是件容易事！那场挣扎我是亲眼看着的，我知道。如今他寻到了幸福。他在他的团里；他公开地、清白地做事。我不说他可曾重新赢回他从前所识的那份至乐，可他心里平安，因为他知道自己拣对了。他或许不曾赢得权势，可他有朋友——有信任。你有权势，可还能撑多久？没有一个人信你。”
-
----
-
+“他是个清白人。他同失去荣誉、失去丈夫气概的苦仗打过一场，跟你在许久许久以前必然也打过的一样。你向自己的私情让了步；克里斯打赢了他的仗。他不肯为一个人牺牲一切正当与真实。别以为离开你是件容易事！那场挣扎我是亲眼看着的，我知道。如今他寻到了幸福。他在他的团里；他公开地、清白地做事。我不说他可曾重新赢回他从前所识的那份至乐，可他心里平安，因为他知道自己拣对了。他或许不曾赢得权势，可他有朋友——有信任。你有权势，可还能撑多久？没有一个人信你。”
 ===Original===
 
 Roxhythe turned his head to look at her. He was faintly amused.
@@ -338,7 +302,7 @@ Roxhythe turned his head to look at her. He was faintly amused.
 
 ===Chinese===
 
-罗克斯海斯特过头来看她。他觉出几分好笑。
+罗克斯海斯转过头来看她。他觉出几分好笑。
 
 “好长一篇布道。不过若再叫我挑一回，我挑的还是同一条路。”
 
@@ -347,9 +311,6 @@ Roxhythe turned his head to look at her. He was faintly amused.
 “不觉得。”
 
 “那我没得说了。你八成嫌我太好管闲事。”
-
----
-
 ===Original===
 
 “My dear, you are at liberty to say what you will to me, but don’t seek to reform my ways. Do you expect me to repent my evil life and weep?”
@@ -373,9 +334,6 @@ At last she smiled.
 “而你会把我鄙夷到十分。”
 
 “想必是。我没法不喜欢你——或许因为我自己也在阴谋里泡过。说真的，大卫，咱们是又老又坏了。”
-
----
-
 ===Original===
 
 “My sweet Fanny, I am not yet fifty, and you﻿—”
@@ -399,9 +357,6 @@ At last she smiled.
 “是么？罗克斯海斯，克里斯可还有信来？”
 
 “难得偶一有之。咱们两下里所图的不是一路。”
-
----
-
 ===Original===
 
 “Do﻿—you ever﻿—miss him?”
@@ -421,9 +376,6 @@ The door flew open. An agitated gentleman came in. He did not heed Lady Frances 
 “没有，”她说。“不过我看得出，你留意过了。”
 
 门倏地敞开。一位神色慌张的绅士闯了进来。弗朗西丝夫人倨傲地瞪着他，他全不理会。他径直奔到罗克斯海斯跟前，气喘吁吁。
-
----
-
 ===Original===
 
 “My lord﻿—I have searched for you everywhere!” He paused, and spoke lower. “You must come to the palace at once!”
@@ -443,9 +395,6 @@ Lady Frances drew nearer.
 “什么事，奇芬奇？”
 
 弗朗西丝夫人走近了些。
-
----
-
 ===Original===
 
 “What is the matter? Why is my lord so instantly required?”
@@ -469,9 +418,6 @@ Roxhythe picked up his hat.
 罗克斯海斯拿起帽子。
 
 “恕我失陪，弗朗西丝。我就来，奇芬奇。”
-
----
-
 ===Original===
 
 “Make haste, sir! They﻿—they fear﻿—he cannot﻿—live!” He turned away, hiding his grief.
@@ -487,9 +433,6 @@ Lady Frances went very white.
 弗朗西丝夫人的脸色霎时惨白。
 
 “哦——！奇芬奇先生！罗克斯海斯，快去！”她转身对他，却发现面前空无一人。罗克斯海斯已经走了。
-
----
-
 ===Original===
 
 The room was full of people. The physicians were consulting together by the window; James stood by the fireplace with the Earl of Feversham. When Roxhythe entered he turned, frowning. My lord did not glance in his direction. He went quietly to the great bed where lay his master. Charles’ eyes were closed; his face was ghastly; one hand lay on the sheet. Roxhythe lifted that hand tenderly and kissed it.
@@ -505,9 +448,6 @@ The King’s eyes opened. With an effort he smiled.
 国王睁开眼睛。他很费力地笑了笑。
 
 “这是尽头了，达维。”他说得微弱，勉强高出耳语。
-
----
-
 ===Original===
 
 “Have courage, Sir. This is not the end.”
@@ -531,9 +471,6 @@ Several divines sat with him during the night; the Duke of York scarcely left th
 一天缓缓过去。外科大夫们挨个来诊治他。他不省人事，但傍晚时分醒了转来，像是好些了。
 
 夜里有好几位神职人员陪坐；约克公爵几乎没有离开寝宫。罗克斯海斯坐在床边，警醒着，一动不动。
-
----
-
 ===Original===
 
 Charles hardly opened his eyes. He was suffering great pain, but no complaint passed his lips.
@@ -557,9 +494,6 @@ When the news came that the King was dying, the Duchess of Portsmouth had an int
 王后一见丈夫这般受罪，早晕了过去，只得退了出去。
 
 国王将死的消息传来，朴茨茅斯公爵夫人便去见了巴里永先生，打这以后，巴里永先生便同约克公爵郑重其事地谈了很久。
-
----
-
 ===Original===
 
 The Archbishop of Canterbury had urged the King to receive the Sacrament. Charles seemed sunk in apathy.
@@ -583,9 +517,6 @@ The Duke whispered again. The King’s answer could not be heard.
 “好——好！我全心愿意！”查理喘着气说。
 
 公爵又耳语了一番。国王的答话无人听得见。
-
----
-
 ===Original===
 
 My Lord Roxhythe was speaking to M. Barillon when James approached. He turned to the Duke.
@@ -605,9 +536,6 @@ James frowned.
 詹姆斯皱了皱眉。
 
 “总该有个英国人才是。”
-
----
-
 ===Original===
 
 “There is not!” interposed Barillon eagerly. “The Count will find a confessor.”
@@ -631,9 +559,6 @@ The Count promised to find a confessor, but not one was forthcoming who could sp
 詹姆斯匆匆出去了。罗克斯海斯也走了出去。
 
 伯爵应承去找一位告解神父，可一时竟寻不出一个英语、法语都够用的来。詹姆斯心乱如麻。这时罗克斯海斯来了。
-
----
-
 ===Original===
 
 “Do you remember Huddleston, sir?”
@@ -657,9 +582,6 @@ Roxhythe looked his scorn.
 “我没有谜给你。我说的是伍斯特战后救过国王性命的那个人。”
 
 “那个人！”詹姆斯一怔。“他是神父？”
-
----
-
 ===Original===
 
 “Something approaching it. I have taken him to Castel Melhor who will see that he is well instructed. He is willing to shrive the King.” He went back to the bedside.
@@ -679,9 +601,6 @@ Later the room was cleared, only Feversham and Granville remaining, and Chiffinc
 “谢天谢地，咱们还不个个都像罗克斯海斯，”詹姆斯生硬地答道。他离屋而去。
 
 后来屋里的人都被遣散了，只留费弗沙姆与格兰维尔（Granville），奇芬奇领着化了装的哈德尔斯顿，从一条僻径进来。
-
----
-
 ===Original===
 
 For nearly an hour the door to the King’s chamber remained inexorably closed. Glances were exchanged in the outer room, full of significance. Then again the door was opened and everyone was allowed to enter.
@@ -701,9 +620,6 @@ The dawn came. Roxhythe was kneeling by the bed, the King’s hand in his. His f
 夜里，查理寻回了几分旧日的温文风趣。他给王后捎了话，又把好几个人荐给他的兄弟照看。他甚至还想方设法逗了个笑儿。
 
 天亮了。罗克斯海斯跪在床边，手里握着国王的手。他的脸像一副面具；满屋的人，他似乎谁也没有瞧见，只瞧见他的主上。夜里查理用断断续续、艰难的低语同他说过话。谁也不知道他说了什么。那微弱的声音只传进宠臣的耳朵，连在一旁猜忌盯梢的詹姆斯也捉不到一个音节。他只看见罗克斯海斯一遍又一遍地亲吻国王的手。
-
----
-
 ===Original===
 
 The light crept in at the windows. Charles ordered that the curtains should be drawn apart that he might see the day once more. Very shortly after, speech left him.
@@ -727,9 +643,6 @@ Drearily the moments ticked away. Except for the whispering of the men by the fi
 约克公爵来来去去；医生们不时给国王诊脉。再没有法子可想了。
 
 时辰凄清地滴滴答答挨过去。除了壁炉边那几个人的低语，四下再无声息。
-
----
-
 ===Original===
 
 M. Barillon jerked his head towards the still, kneeling figure by the bed.
@@ -753,9 +666,6 @@ Feversham sneered.
 “跟他对世上万事都有的感觉一样多。这可是他倒台的先兆。”
 
 “也许吧，”巴里永说。“也许。”
-
----
-
 ===Original===
 
 It was nearly noon. Dr. Shortt drew near the bed, bending over the King. He straightened himself and looked across at the other surgeons. They came to his side.﻿ ﻿…
@@ -779,9 +689,6 @@ Everyone turned anxiously. The Duke was with the other physicians.
 人人惶然转过身来。公爵正同其他几位医生在一处。
 
 “诸位，国王驾崩了。”肖特擤着鼻子走开，到窗口去了。
-
----
-
 ===Original===
 
 There was a long silence. The Duke came away from the great four-poster, his face set. He went out quickly.
@@ -805,9 +712,6 @@ Roxhythe looked up. His face was drawn and grey.
 罗克斯海斯抬起头。他的脸枯瘦灰败。
 
 “米洛……您听见了？”
-
----
-
 ===Original===
 
 Roxhythe stared before him.
@@ -827,9 +731,6 @@ Once more my lord bent over the lifeless hand, raising it to his lips. There was
 “*Eh, bien*——好嘛！”这份冷淡面前，巴里永先生的温存霎时散尽。他退开了。
 
 爵爷又一次俯向那只再无生息的手，把它举到唇边。如今已没有回应的按握了。他把那只手久久地举在那里，作最后的诀别。随后他站起身，凝望那张心爱的、安详的面容。
-
----
-
 ===Original===
 
 He turned, and faced the room. No one spoke. Even Feversham could not sneer.

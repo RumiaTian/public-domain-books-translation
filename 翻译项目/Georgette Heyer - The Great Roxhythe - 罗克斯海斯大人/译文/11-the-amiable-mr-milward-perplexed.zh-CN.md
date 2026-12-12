@@ -18,8 +18,6 @@ Roxhythe swung gracefully up. He climbed over the sill into the room, and threw 
 
 罗克斯海斯身姿曼妙地荡了上来。他翻过窗台进了屋，甩掉帽子和斗篷。克里斯托弗收回绳子，望着爵爷朝炉火走去。他看得分明，爵爷嘴边的线条绷得何等冷峻。
 
----
-
 ===Original===
 “You’d no trouble, sir? No mishaps?”
 
@@ -34,8 +32,6 @@ Roxhythe swung gracefully up. He climbed over the sill into the room, and threw 
 
 “一切都顺顺当当，只是恐怕那些探子渐渐沉不住气了。您走后第二天，他们就搬到了马路对面的那家客栈。”他斟了一杯酒，递给爵爷。
 
----
-
 ===Original===
 “You saw the Prince, sir?”
 
@@ -49,8 +45,6 @@ Roxhythe sank into the nearest chair. He gave vent to a prodigious yawn.
 罗克斯海斯深深陷进手边最近的椅子里，打了个惊天动地的哈欠。
 
 “是啊，见到了。”他不肯再多吐露一个字，克里斯托弗也不便追问，转而把这几日的经过一五一十讲给他听。
-
----
 
 ===Original===
 “… So Mynheer de Staal gave it out today that you were better, and he thought it possible that you might be up tomorrow.”
@@ -70,8 +64,6 @@ Roxhythe sank into the nearest chair. He gave vent to a prodigious yawn.
 
 “你真是无价之宝，”爵爷喟叹。
 
----
-
 ===Original===
 Presently Christopher felt that he could no longer curb his curiosity.
 
@@ -86,8 +78,6 @@ Presently Christopher felt that he could no longer curb his curiosity.
 
 “砸了，”罗克斯海斯答。“倒是桩新鲜的经历。我睡觉去了。”
 
----
-
 ===Original===
 He appeared downstairs next morning for a short space and spent the rest of the day, sleeping in his chair. He complained that he was bored.
 
@@ -101,8 +91,6 @@ Christopher was surprised.
 过了三天，他宣称自己已经厌倦了鹿特丹，要动身去海牙。
 
 克里斯托弗很是意外。
-
----
 
 ===Original===
 “I had imagined that we were to return to London,” he said.
@@ -122,8 +110,6 @@ Christopher was surprised.
 
 “他自己可不这么想，”爵爷说，再不肯多吐露半个字。
 
----
-
 ===Original===
 They said farewell to de Staal that afternoon. The old man was distressed. Christopher left him alone with Roxhythe.
 
@@ -141,8 +127,6 @@ En route for the Hague he spoke of him to my lord.
 “斯塔尔先生对您极为敬重，先生。”
 
 “是啊，”罗克斯海斯答，不动声色。
-
----
 
 ===Original===
 They found Mr. Milward at the Poisson d’Or. He seemed relieved to see them. Roxhythe invited him to dinner and Christopher went forth to meet his brother.
@@ -162,8 +146,6 @@ He and Roderick dined at a little inn not far from the Palace. They had not met 
 
 “那个人？”克里斯托弗挑起眉毛反问。
 
----
-
 ===Original===
 “Lord Roxhythe.”
 
@@ -181,8 +163,6 @@ He and Roderick dined at a little inn not far from the Palace. They had not met 
 “比他体面、用得着秘书的主顾，少说也有二十个！”
 
 “哦？”
-
----
 
 ===Original===
 “Don’t speak like that, child! You should have consulted me. I might have known you would act foolishly when my father died.”
@@ -202,8 +182,6 @@ Roderick ignored this.
 
 “父亲若还在世，见你混在这号人里头，决不止是不悦。”
 
----
-
 ===Original===
 “Roderick, what do you mean? What have you against my lord?”
 
@@ -221,8 +199,6 @@ Roderick ignored this.
 “你怎么敢这么说？同白厅里那班人比，他半点不见得更荒唐！至于荣誉！——你说的尽是你不知道的事！”
 
 “是么？就算你说的当真——其实并不——就算他同那帮荒淫圈子里其余的人相比不见得更荒唐，那也构不成你去给他当差的理由。我决不容我弟弟同他们中间的任何一个为伍。”
-
----
 
 ===Original===
 Christopher essayed a sneer.
@@ -242,8 +218,6 @@ Christopher essayed a sneer.
 
 “我告诉你，你拦不住！罗克斯海斯勋爵是位极重荣誉、极有胆魄的绅士，我为他当差，与有荣焉！”
 
----
-
 ===Original===
 “A patriotic gentleman also, I suppose?”
 
@@ -261,8 +235,6 @@ Christopher essayed a sneer.
 “你这是鬼迷了心窍。”
 
 “那你也是！你又怎么会去给奥兰治亲王当差？我可不给外国人做活！”
-
----
 
 ===Original===
 Roderick gripped his wrist, shaking him.
@@ -282,8 +254,6 @@ Roderick gripped his wrist, shaking him.
 
 “你当荷兰人里没有一个听得懂英语么，竟在客栈的堂屋里嚷嚷那些足以叫我身败名裂的话？”
 
----
-
 ===Original===
 “Your pardon!” … Christopher rolled the words out caressingly. “I had forgot you played a double part. Odds-life, Roderick! I would not serve two men as you do. To my mind it is no gentlemanly thing to do.”
 
@@ -302,8 +272,6 @@ Roderick coloured angrily.
 
 “如今是谁口没遮拦了？”克里斯托弗讥诮道。“我记得你从前不是伺候过德·维特么？你这对奥兰治的忠心，多少有点两面三刀的味道。”
 
----
-
 ===Original===
 “I am not going to quarrel with you, Christopher.”
 
@@ -317,8 +285,6 @@ Roderick coloured angrily.
 “那就别想在我面前毁谤我家主人！我了解他，你不了解，我告诉你，他是荣誉的化身！”
 
 “你这傻瓜，”达特不动声色地说。“你信这个？我警告你，总有一天你会大梦初醒。罗克斯海斯只为他自己打算。一旦需要，他会把你当傻子耍，或者一脚把你踩在脚下。你当他是个有顾忌的人，可我告诉你——我知道底细——他既无心肝，也无荣誉。克里斯，你还年轻，听我一句劝，离开他吧。他要你，无非当件使唤的工具。”
-
----
 
 ===Original===
 “’Tis you who are the fool! My Lord wants me for a secretary! There is no question of duping, or tools.”
@@ -337,8 +303,6 @@ Christopher was silent.
 克里斯托弗沉默了。
 
 “罗克斯海斯心里盘算的，是要在他替他家主上搞的种种诡谋里使唤你。你若顾忌太多、碍手碍脚，他就会设局诓你。谨防着些吧，克里斯，我求你！”
-
----
 
 ===Original===
 “You are undoubtedly mad,” said Christopher with conviction. “If I were required to work for His Majesty there would be no need of trickery. I would die for His Majesty and the Country.”
@@ -366,8 +330,6 @@ Christopher was silent.
 
 “唉，是啊！”
 
----
-
 ===Original===
 Christopher betrayed anxiety.
 
@@ -386,8 +348,6 @@ Christopher betrayed anxiety.
 
 “你变得偏执了，迪克（Dick），也变得冷酷了。你说的话全然是歪理。难道你当真把你的主子看作那唯一的诚实之人？哎呀，连我——被你张口傻瓜闭口傻瓜地叫着的这位——也还没有疯到那个地步！”
 
----
-
 ===Original===
 Roderick sighed.
 
@@ -401,8 +361,6 @@ Christopher leaned his head in his hands and gave way to helpless laughter. When
 “我看你是一意孤行到底了，克里斯。你已做了罗克斯海斯那出了名的魅力的俘虏，我猜你会跟着他一头栽向毁灭。”
 
 克里斯托弗双手抱头，止不住哈哈大笑。待他笑够了，罗德里克才转了话头，谈起别的事。那晚他们再没提罗克斯海斯。
-
----
 
 ===Original===
 My lord was in his dressing-gown when Christopher came back to the inn. He gave his secretary one shrewd, calculating glance.
@@ -422,8 +380,6 @@ My lord was in his dressing-gown when Christopher came back to the inn. He gave 
 
 “合着他对罗克斯海斯勋爵是诚心诚意地看不入眼喽，”爵爷颔首。“他可是想把你从我这份坏影响底下解救出去？”
 
----
-
 ===Original===
 “Oh, yes, sir! I think he seeks to put me in a glass case, for he avows that there is but one honest man alive today, and he will not have me serve under any other!”
 
@@ -441,8 +397,6 @@ My lord was in his dressing-gown when Christopher came back to the inn. He gave 
 “我才不去呢，先生！”克里斯托弗油嘴滑舌地说。“要走那条毁灭之路，我宁可由您作伴。”
 
 “嚯嗬！”罗克斯海斯对着镜中的影子说。他正坐在梳妆台前。“原来风是这么个刮法？留神吧，克里斯！我可是个寡廉鲜耻的家伙。”
-
----
 
 ===Original===
 “I know,” said Christopher, smiling. “He told me so.”
@@ -462,8 +416,6 @@ My lord was in his dressing-gown when Christopher came back to the inn. He gave 
 
 “看来如此，”罗克斯海斯说。
 
----
-
 ===Original===
 Three days later my lord entered their private parlour, and sat down at the table. He dipped a quill in the ink, and drew a sheet of parchment towards him.
 
@@ -481,8 +433,6 @@ The quill scratched tranquilly along. Presently Roxhythe sat back, and dusted th
 克里斯托弗含混地应了一声。
 
 鹅毛笔安然地沙沙游走。不多时，罗克斯海斯向后一靠，掸了掸纸面，折好信，题上名址，封缄停当。
-
----
 
 ===Original===
 “That will go by special courier. It should interest Mynheer Spy.”
@@ -502,8 +452,6 @@ The quill scratched tranquilly along. Presently Roxhythe sat back, and dusted th
 
 “可他总不见得敢偷您呈给陛下的信吧，先生！”
 
----
-
 ===Original===
 “No,” agreed Roxhythe. “He would very easily dare to borrow it for some few minutes, however.”
 
@@ -522,8 +470,6 @@ The quill scratched tranquilly along. Presently Roxhythe sat back, and dusted th
 
 “明白了，”克里斯托弗意味深长地说。“可他怎么敢破火漆印呢？”
 
----
-
 ===Original===
 “You do not realize that I have been so considerate as to place the seal on the wafer,” said Roxhythe, pained. “He will not break it.”
 
@@ -538,15 +484,11 @@ The quill scratched tranquilly along. Presently Roxhythe sat back, and dusted th
 
 “想必是的，”爵爷说。
 
----
-
 ===Original===
 Thus it came to pass that when the not incorruptible courier slept off his doctored potations at Delft, his late host, accredited agent to his Most Christian Majesty, removed a certain document from his wallet, and in the deserted coffee-room, carefully slit open the wafer that sealed it. He was well versed in ciphers but he found a cipher unnecessary. The letter was short, and was written in English.
 
 ===Chinese===
 于是便有了这样一幕：那位未必廉洁的信使正在代尔夫特酣睡，以消解他腹中那份被动过手脚的酒力；他方才的东道主人——最虔诚的国王陛下的正式密使——从他的行囊里抽出某份文书，在空无一人的咖啡室里，小心翼翼地挑开了封缄的薄饼。密码之学他本烂熟于胸，此番却发觉密码全然多余。信很短，以英文写成。
-
----
 
 ===Original===
 > “**Yr. Majesty**—Has Yr. Majesty punished His Servant enough, or must Roxhythe Remain a Wanderer? If he might Crave Yr. Pardon againe, he Does so, Still more Humbly and Contritely than Before. Yet more earnestly Does he Implore Yr. Majesty to Allow him to Return, when he will Endeavoure To Showe Yr. Majesty How Great is his Remorse for that Unpardonable Offence which he Committed.
@@ -555,8 +497,6 @@ Thus it came to pass that when the not incorruptible courier slept off his docto
 ===Chinese===
 > “**陛下**——陛下对臣仆的惩戒可已足够，抑或仍须教罗克斯海斯漂泊在外？臣仆若可再度恳乞陛下垂怜宽宥，臣仆谨再拜恳乞，较之先前愈加谦卑，愈加痛悔。臣仆更切切吁请陛下俯允臣仆归返；届时臣仆必当竭诚上达，使陛下知悉：彼次臣仆所犯那桩不可饶恕的罪过，臣仆如今悔恨何其深重。
 > “臣仆谨为陛下最忠顺、最谦卑的仆人，**罗克斯海斯**。”
-
----
 
 ===Original===
 His Most Christian Majesty’s accredited agent was annoyed and perplexed. Deftly he re-stuck the wafer, and restored the packet to the courier’s wallet. Then he rode back to the Hague.
@@ -580,8 +520,6 @@ The amiable Mr. Milward when apprised of the contents of the letter wrinkled his
 
 “他是个没脑子的宫廷宠儿。可是。……他败落得这般突然，委实蹊跷。我原当他是位太完美的廷臣，断不至于像那回那样开罪圣上。我承认自己摸不着头脑。他没同亲王通过话，也没同亲王手下的任何仆从打照面——除非算上达特先生，而那是德·维特的人。我一路钉他的梢，他浑然不觉！”他轻蔑地嗤笑一声。“我看咱们这是在办一桩傻子的差事！”
 
----
-
 ===Original===
 “Maybe, m’sieu’. But I do not think that milor’ is quite the brainless nincompoop he pretends to be. I would I had been at Rotterdam in place of Grant. I am uneasy.”
 
@@ -595,8 +533,6 @@ The amiable Mr. Milward when apprised of the contents of the letter wrinkled his
 “他不是傻子，就是个精明绝伦的人物。无论怎样，咱们还能做什么呢？”
 
 “无可再做了，”杜邦怏怏道。“可我信不过他。”
-
----
 
 ===Original===
 In due time came a letter for Roxhythe. It was brought to him as he sat at dinner with Christopher and Mr. Milward.
@@ -612,8 +548,6 @@ In due time came a letter for Roxhythe. It was brought to him as he sat at dinne
 
 “陛下开恩，饶恕我了！那就上马备鞍吧，克里斯，愈快愈好。”
 
----
-
 ===Original===
 King Charles’ letter ran:
 
@@ -623,8 +557,6 @@ King Charles’ letter ran:
 查理国王的信是这样写的：
 
 > **我的小达维**——朕这个陛下嘛，是非饶恕你不可的，因为没有你，朕活不下去。朕被一帮蠢才和马屁精团团围困；朕非有我的罗克斯海斯不可。即刻回来。——**查理王**
-
----
 
 ===Original===
 Mr. Milward tried to drown his fears.
@@ -644,8 +576,6 @@ Before they left the Hague, Roderick had speech with Roxhythe again.
 
 “这就是他的最后回话？”
 
----
-
 ===Original===
 Roderick bowed.
 
@@ -663,8 +593,6 @@ Mr. Milward bade the travellers a touching farewell. Roxhythe addressed him mour
 兄弟俩辞别时倒也颇为亲睦。罗德里克见多说无益，便不再催克里斯托弗离开爵爷门下。
 
 米尔沃德先生同两位旅人道别，情辞恳切，煞是动人。罗克斯海斯凄凄然对他讲话。
-
----
 
 ===Original===
 “I shall miss your pleasant companionship, Mr. Milward. We have seen much of each other of late.”
@@ -684,8 +612,6 @@ Mr. Milward watched the little cavalcade depart. He became aware of Dupont at hi
 
 “胡说！”米尔沃德不安地说。“他到海牙以来，我几乎寸步没离开过他身边！”
 
----
-
 ===Original===
 “It would not worry him. I tell you, he is a devil. You might be bound to him with chains, and he would give you the slip. He is not a man. He is a devil.” He walked away, depressed.
 
@@ -704,8 +630,6 @@ Christopher looked at him.
 
 克里斯托弗望着他。
 
----
-
 ===Original===
 “You will be no longer in need of a secretary, sir?”
 
@@ -723,8 +647,6 @@ Christopher became still more crestfallen.
 克里斯托弗愈发垂头丧气了。
 
 “我——您——就是说，您这是要我这就走么，先生？”
-
----
 
 ===Original===
 “No. But I think you would be wise to be counselled by that excellent brother of yours.”

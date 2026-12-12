@@ -118,11 +118,12 @@ An olive-skinned woman in a transparent white uniform came into the reception ro
 “Doctor will see you now.”
 
 ===Chinese===
+
 “我——我真的非去不可吗？”
 
 “别犯傻了，玛丽。你跟我说了那些吓人的话，*当然*非去不可。”
 
-一个穿透明白色制服、橄榄色皮肤的女人走进接待室。
+一个身穿透明白色制服、橄榄色皮肤的女人走进接待室。
 
 “库伯勒。泽娜·库伯勒（Zena Cuberle）太太？”
 
@@ -140,6 +141,7 @@ A man who seemed in his middle twenties looked up from a desk. He smiled and ges
 “Doctor Hortel, I﻿—”
 
 ===Chinese===
+
 库伯勒太太牵起玛丽的手，两人跟着护士走下一条长廊。
 
 一个看上去二十五六岁的男人从写字台后抬起头来。他微微一笑，朝并排的两把椅子做了个手势。
@@ -147,8 +149,6 @@ A man who seemed in his middle twenties looked up from a desk. He smiled and ges
 “好——好。”
 
 “霍特尔医生（Dr. Hortel），我——”
-
----
 
 ===Original===
 The doctor snapped his fingers.
@@ -290,6 +290,7 @@ Mary nodded negatively.
 “See, doctor. What can it be?” Mrs. Cuberle rose and began to pace.
 
 ===Chinese===
+
 医生满腹狐疑地打量玛丽。
 
 “可这不可能！我从没听说过这种事。小姑娘，你是在开玩笑吧！”
@@ -297,8 +298,6 @@ Mary nodded negatively.
 玛丽摇了摇头。
 
 “您看，医生。这可到底是怎么回事？”库伯勒太太站起身，开始来回踱步。
-
----
 
 ===Original===
 The Doctor clucked his tongue and took from a small cupboard a black box covered with buttons and dials and wire.
@@ -340,6 +339,7 @@ Mary pushed her foot in a circle on the floor. When the doctor put his hands to 
 “I like it. It’s﻿—hard to explain, but it’s me and that’s what I like. Not the looks, maybe, but the *me*.”
 
 ===Chinese===
+
 又是测试。又是机器，又是阴性的结果。
 
 玛丽的脚在地板上画着圈。医生把双手搭上她的肩时，她愉快地抬起头来。
@@ -348,7 +348,7 @@ Mary pushed her foot in a circle on the floor. When the doctor put his hands to 
 
 “是的，先生。”
 
-“能问问为什么吗。”
+“能问问为什么吗？”
 
 “我喜欢它。这——很难解释，可它就是我，我就喜欢这一点。也许不是长相，而是这个*我*。”
 
@@ -482,13 +482,12 @@ The doctor turned and sat down in a large chair and folded his hands. Mary watch
 The man’s legs were being blown off again as they left the reception room.
 
 ===Chinese===
+
 医生转过身，在一张大椅子里坐下，交叠起双手。玛丽望着他，不明白这几句简单的话怎么就把一切改变了。而医生再没有从椅子里动过。
 
 “好吧！”库伯勒太太说着，快步走出了房间。
 
 她们离开接待室时，那个男人的双腿又一次被炸飞了。
-
----
 
 ===Original===
 Mary considered the reflection in the mirrored wall. She sat on the floor and looked at different angles of herself: profile, full-face, full length, naked, clothed. Then she took up the magazine and studied it. She sighed.
@@ -580,6 +579,7 @@ Mary stuck out her lower lip.
 “And that’s where you got this idiotic notion that you don’t want the Transformation, isn’t it? Of course it is. Well, we’ll see to that!”
 
 ===Chinese===
+
 玛丽噘起了下嘴唇。
 
 “一点儿意思都没有。全是讲大战啦、殖民啦。”
@@ -589,8 +589,6 @@ Mary stuck out her lower lip.
 “对。有意思。”
 
 “你就是从那儿得来这个蠢念头，说什么不要蜕变的，对不对？当然是了。好，这事我来解决！”
-
----
 
 ===Original===
 Mrs. Cuberle rose quickly and took the books from the corner and from the closet and filled her arms with them. She looked everywhere in the room and gathered the old rotten volumes.
@@ -684,9 +682,10 @@ Mrs. Cuberle put a satin handkerchief to her eyes and began to weep.
 A bulb flickered in the bathroom and Mrs. Cuberle walked uncertainly to the cabinet. She took out a little cardboard box.
 
 ===Chinese===
+
 “嗐，真是的，亲爱的。你*不是*长着眼睛吗。”
 
-“爸爸说，真正的美只是皮相。他说过好多这样的话，我读书的时候也有同感。我想我不过是长得不想跟别人一个模样，就这样。”不，不是这个。根本不是。
+“爸爸说，真正的美只是皮相。他说过好多这样的话，我读书的时候也有同感。我想我不过是不想长得跟别人一个模样，就这样。”不，不是这个。根本不是。
 
 “那个人对你的影响太深了。可你注意到没有，他自己倒做了*他*的蜕变！”
 
@@ -706,6 +705,7 @@ Mary nodded. That was another thing the books talked about, which the tapes did 
 “Yes, Mother.”
 
 ===Chinese===
+
 “该吃午饭了。”
 
 玛丽点点头。这是书里讲到、而录带里没有的另一件事。午饭在很久以前似乎是很特别的，至少是不一样的。书里讲到种种古怪的办法，把一堆东西放进嘴里，嚼这些东西。而且津津有味。古怪，却不知怎的美好。
@@ -713,8 +713,6 @@ Mary nodded. That was another thing the books talked about, which the tapes did 
 “你最好也准备准备上班去。”
 
 “是，妈妈。”
-
----
 
 ===Original===
 The office was quiet and without shadows. The walls gave off a steady luminescence, distributed the light evenly upon all the desks and tables. And it was neither hot nor cold.
@@ -730,7 +728,8 @@ Mary looked around.
 “Thank you, Mr. Willmes.”
 
 ===Chinese===
-办公室安静而无形影。墙面发出稳定的光，均匀地铺洒在所有的写字台和桌子上。屋里不冷也不热。
+
+办公室安静而没有阴影。墙面发出稳定的光，均匀地铺洒在所有的写字台和桌子上。屋里不冷也不热。
 
 玛丽紧握直尺，让笔沿着金属尺边毫不费力地滑下去。新画出的黑线细小而精确。她侧了侧头，把手边的说明与正在绘制的图纸核对。她注意到，那些美丽的人们比先前更偷偷摸摸地打量她，她一边画线一边琢磨这件事。
 
@@ -856,6 +855,7 @@ Mary walked back down the aisle, past the rows of desks. Past the men and women.
 She sat down again and took up her ruler and pen.
 
 ===Chinese===
+
 “不伤和气。”
 
 “那就这么定了。你的期限到三月。咱俩私下说说，我盼着到时候你能改了主意。”
@@ -863,8 +863,6 @@ She sat down again and took up her ruler and pen.
 玛丽顺着过道往回走，走过一排排的桌子。走过那些男人和女人。英俊的、模特般的男人和美丽的、完美的女人，完美，人人完美，人人一个模样。长得一模一样。
 
 她重新坐下，拿起直尺和笔。
-
----
 
 ===Original===
 Mary stepped into the elevator and descended several hundred feet. At the Second Level she pressed a button and the elevator stopped. The doors opened with another button and the doors to her Unit with still another.
@@ -958,6 +956,7 @@ She read until her eyes burned and her eyes burned until she could read no more.
 But the sleep was not peaceful.
 
 ===Chinese===
+
 玛丽任那页纸飘落到地上。她悄悄走向升降梯，把它定到第三层。升降梯一停，她哭着从里面跑出来，跑进自己的房间。
 
 她想着，记着，努力把一切理清、拼拢。爸爸说过，爷爷说过，书里也写着。是的，书里写着。
@@ -965,8 +964,6 @@ But the sleep was not peaceful.
 她一直读到双眼发烫，双眼烫得再也读不下去。然后，玛丽睡着了，轻轻的，不知不觉的，这是头一回。
 
 可这睡眠并不安宁。
-
----
 
 ===Original===
 “Ladies and gentlemen,” said the young-looking, well groomed man, “this problem does not resolve easily. Dr. Hortel here, testifies that Mary Cuberle is definitely not insane. Drs. Monagh, Prinn and Fedders all verify this judgment. Dr. Prinn asserts that the human organism is no longer so constructed as to create and sustain such an attitude through deliberate falsehood. Further, there is positively nothing in the structure of Mary Cuberle which might suggest difficulties in Transformation. There is evidence for all these statements. And yet we are faced with this refusal. What, may I ask, is to be done?”
@@ -1008,13 +1005,14 @@ The man in the high stool raised his hand. “None of that, now. We must conform
 The man shrugged his shoulders. “Very well, then. I have here a petition, signed by two thousand individuals and representing all the Stations of Earth. They have been made aware of all the facts and have submitted the petition voluntarily. It’s all so unusual and I’d hoped we wouldn’t have to﻿—but the petition urges drastic measures.”
 
 ===Chinese===
+
 美丽的人们望着玛丽，哄笑起来。有几个摇着头。
 
 那男人双手一摊。“小姑娘，你可知道自己惹出了多大的乱子？这些骚动，这些浪费的光阴？你完全明白自己干了什么吗？星际间的大事悬而未决，你却坐在那儿翻来覆去就一句话。你母亲的幸福对你难道毫无意义？”
 
 后排一个苗条柔韧的女人喊道：“我们要行动。*拿出*办法来！”
 
-高凳上的男人举起手。“别这样。我们必须依规矩来，哪怕这件事不同寻常。”他翻检桌上的一叠文件，俯身对一个金发壮汉耳语了几句，然后又转向玛丽。“孩子，最后一次。你改变主意吗？你接受蜕变吗？”
+高凳上的男人举起手。“别这样。我们必须照规矩来，哪怕这件事不同寻常。”他翻检桌上的一叠文件，俯身对一个金发壮汉耳语了几句，然后又转向玛丽。“孩子，最后一次。你改变主意吗？你接受蜕变吗？”
 
 “不。”
 
@@ -1082,11 +1080,12 @@ The mumbling began anew.
 And the voices cried “Yes” loudly until the man took up a pen and signed the papers on his desk.
 
 ===Chinese===
+
 “也许人家自己并不觉得自己丑呢。”
 
 窃窃私语重新响起。
 
-“那不是重点，”那人喊道。“你*必须*随大流！”
+“那不是重点，”那人喊道。“你*必须*顺从规矩！”
 
 众人的声音高喊着“对”，直到那人拿起笔，在桌上的文件上签了字。
 
@@ -1098,13 +1097,12 @@ Mrs. Cuberle patted Mary on the top of her head.
 “There, now!” she said, happily, “Everything will be all right now. You’ll see, Mary.”
 
 ===Chinese===
+
 欢呼，鼓掌，喊叫。
 
 库伯勒太太拍了拍玛丽的头顶。
 
 “这就对了！”她快活地说，“现在一切都会好起来的。你等着瞧，玛丽。”
-
----
 
 ===Original===
 The Transformation Parlor Covered the entire Level, sprawling with its departments. It was always filled and there was nothing to sign and no money to pay and people were always waiting in line.
@@ -1120,6 +1118,7 @@ Mary walked slowly, despite the prodding. In her eyes, in *her* eyes, was a moun
 The reason was becoming less vague; the fuzzed edges were falling away now. Through all the horrible months and all the horrible moments, the edges fell away. Now it was almost clear.
 
 ===Chinese===
+
 蜕变馆占据了整整一层，各部门铺展开去。这里总是人满为患，不用签字，不用付钱，人们永远排着队。
 
 可今天人们都退让开来。还有更多的人从门口向里张望，各个角落的录带机旁架着电视摄像机。馆里满满的，却不复往常的喧腾。
@@ -1130,7 +1129,7 @@ The reason was becoming less vague; the fuzzed edges were falling away now. Thro
 
 尽管有人催促，玛丽走得很慢。她的眼睛里，*她自己*的眼睛里，是愈积愈重的困惑；是茫茫无际的惊异。
 
-那个理由渐渐不那么模糊了；毛茸茸的边缘正在剥落。经过所有这些可怕的月份、所有可怕的时刻，边缘层层剥落。现在，它几乎清晰了。
+那个理由渐渐不那么模糊了；朦胧的边缘正在剥落。经过所有这些可怕的月份、所有可怕的时刻，边缘层层剥落。现在，它几乎清晰了。
 
 ===Original===
 She looked down at her own body, then at the walls which reflected it. Flesh of her flesh, bone of her bone, all hers, made by no one, built by herself or someone she did not know. Uneven kneecaps, making two grinning cherubs when they bent, and the old familiar rubbing together of fat inner thighs. Fat, unshapely, unsystematic Mary. But *Mary*.
@@ -1272,6 +1271,7 @@ The handsome man put his hands in his pockets.
 “I want me!” Mary cried. “Not that!” She pointed at the screen.
 
 ===Chinese===
+
 “都跟你说清楚了呀。”
 
 “不，不，是*我*，*我*怎么办！”
@@ -1279,8 +1279,6 @@ The handsome man put his hands in his pockets.
 “哦，你是说那些淘汰下来的东西。老规矩。具体我也不清楚。自有专人处理。”
 
 “我要我自己！”玛丽喊道。“不要那个！”她指着屏幕。
-
----
 
 ===Original===
 Her chair was wheeled into a semi-dark room. She was naked now, and the men lifted her to a table. The surface was like glass, black, filmed. A big machine hung above.
@@ -1294,9 +1292,10 @@ Mary began to cry above the hum of the mechanical things.
 The big machine hurtling downward.
 
 ===Chinese===
+
 她的椅子被推进一间半暗的房间。她此刻赤裸着，男人们把她抬上一张台子。台面如同黑色的玻璃，蒙着一层膜。一台大机器悬在上方。
 
-皮带。夹钳拉开、撑四肢。载着图像的屏幕推了进来。男人们和那女人，如今女人更多了。霍特尔医生坐在一角，翘着腿，摇着头。
+皮带。夹钳拉扯着、撑开四肢。载着图像的屏幕推了进来。男人们和那女人，如今女人更多了。霍特尔医生坐在一角，翘着腿，摇着头。
 
 玛丽在机械之物低沉的嗡嗡声中哭了起来。
 
@@ -1410,6 +1409,7 @@ Captain Webber looked for a long moment at Mr. Friden and began to pace nervous
 “I believe, Friden, that before we do any more talking I’ll see this city for myself.”
 
 ===Chinese===
+
 “是，长官，在一颗小行星上。”
 
 韦伯船长久久地注视着弗里登先生，随即焦躁地踱起步来。
@@ -1419,8 +1419,6 @@ Captain Webber looked for a long moment at Mr. Friden and began to pace nervous
 “是，长官，我知道。所以我才让彼得森中尉来禀报您。”
 
 “我看这样，弗里登，话说到这儿，我得亲眼去瞧瞧这座城。”
-
----
 
 ===Original===
 Captain Webber, Lieutenant Peterson and Mr. Friden walked from the room down a long corridor and into a smaller room. Captain Webber put his eye to a circular glass and tapped his foot.
@@ -1658,6 +1656,7 @@ Captain Webber saluted tiredly and walked back down the long corridor. He paused
 “Cows,” said Captain Webber bracing himself.
 
 ===Chinese===
+
 年轻人淡淡一笑，走了出去。
 
 “我心里有点发慌，弗里登；我想回舱里去。你来负责，让大家待命，等我的命令。”
@@ -1665,8 +1664,6 @@ Captain Webber saluted tiredly and walked back down the long corridor. He paused
 韦伯船长疲惫地敬了个礼，沿长廊往回走。机器陡然轰鸣得更响时，他停了停，蹭蹭面颊，走进了那间小屋。
 
 “奶牛。”韦伯船长说，绷紧了身子。
-
----
 
 ===Original===
 The fiery leg fell into the cool air, heating it, causing it to smoke; it burnt into the green grass and licked a craterous hole. There were fireflags and firesparks, hisses and explosions and the weary groaning sound of a great beast suddenly roused from sleep.
@@ -1734,11 +1731,12 @@ Distant and near, houses of stone and brick and wood, painted all colors, small,
 “Strange but familiar,” said Lieutenant Peterson, picking up a rock.
 
 ===Chinese===
+
 “还有那儿，右边！”
 
 一座三十层高的钢楼，楼顶近旁悬着一朵粉色的云。隔着一道树篱，是一顶棕色帐篷，帐篷前有个烧烤坑，烟囱里的烟直挺挺地升起一条带子。
 
-奇特威克先生眨眨眼，眯缝起来。“你们看见了吗？”
+奇特威克先生眨眨眼，眯缝起来。“你们看见什么了？”
 
 远处和近处，石头、砖头、木头的房子，漆成各式颜色，有小的，有大的；更远处，金色的麦田，每一块被不同的风朝不同的方向吹拂。
 
@@ -1812,13 +1810,14 @@ Captain Webber shifted uncomfortably. He glanced around the room at the lace cur
 “Mr. Greypoole, I’d like to ask some questions.”
 
 ===Chinese===
+
 “那么您*也*是从地球来的？”
 
 “老天，正是！不过现在，咱们找个地方，舒舒服服地聊聊吧。”格雷普尔先生顺着一条小径大步走去，经过烧焦的树木和下层灌木。“您知道吗，船长，上回交付之后，我的日历就出了毛病。我干自己这行是称职的，可我不是技师，确实不是：再说，您或者您的哪位部下，无疑准能把那小玩意儿修好，嗯？到了。”
 
 他们走上一座木门廊，穿过一扇装着铁丝纱网的门；彼得森中尉在前，然后是韦伯船长、弗里登先生和其余船员。格雷普尔先生跟在后面。
 
-“诸位多多包涵——好久没客人了。请坐，那儿，那儿。那么，有什么消息——关于『老家』，我可以这么说吗？”小个子男人凝视着。
+“诸位多多包涵——好久没客人了。请坐，那儿，那儿。那么，有什么消息——关于‘老家’，我可以这么说吗？”小个子男人凝视着。
 
 韦伯船长不自在地动了动。他环视屋里的花边窗帘、针刺挂毯和薰衣草色的墙纸。
 
@@ -1836,6 +1835,7 @@ Captain Webber exhaled and rose.
 The men left the room.
 
 ===Chinese===
+
 “当然，当然。不过首先，值此良机——”小个子男人细细端详每一个人，然后摇摇头，“——啊，你们都喜欢酒吧？好酒？”
 
 他低头钻过一扇小门。
@@ -1845,8 +1845,6 @@ The men left the room.
 “先别急着七嘴八舌，”他低声说。“谁有主意？没有？那就快，四处探探——弗里登，你留在这儿；其他人，去看看能发现什么。我不大喜欢这儿的样子。”
 
 众人离开了房间。
-
----
 
 ===Original===
 Mr. Chitterwick made his way along a hedgerow, feeling cautiously and maintaining a delicate balance. When he came to a doorway he stopped, squinted and entered.
@@ -1858,6 +1856,7 @@ Mr. Chitterwick began to tremble and he blinked furiously, reaching out and fin
 When he stepped upon the toe of a large man with a walrus mustache, he wheeled, located the sunlight and ran from the butcher shop.﻿ ﻿…
 
 ===Chinese===
+
 奇特威克先生沿着一道树篱摸索前行，小心翼翼地保持着微妙的平衡。走到一个门口时，他停下，眯了眯眼，走了进去。
 
 屋里又黑又静，气味刺鼻。奇特威克先生摸着走了几步，伸出手，碰到了像是生肉的东西；他飞快地缩回手。“对不起。”他说，接着，脸撞上一大块湿漉漉的红肉时，又“哦！”了一声。“我的天！”
@@ -1865,8 +1864,6 @@ When he stepped upon the toe of a large man with a walrus mustache, he wheeled, 
 奇特威克先生开始发抖，拼命眨着眼，伸手摸到的都是肉，又冷又硬，辨不出是什么。
 
 等他一脚踩上一个蓄着海象胡须的大个子的脚趾，他猛地转身，找准阳光的方向，从肉铺里逃了出去。……
-
----
 
 ===Original===
 The door of the temple opened with difficulty, which caused Mr. Milton to breathe unnaturally. Then, once inside, he gasped.
@@ -1880,6 +1877,7 @@ Even the air hung suspended, stationary.
 Mr. Milton left the temple.﻿ ﻿…
 
 ===Chinese===
+
 神庙的门艰难地开了，米尔顿先生的呼吸因此乱了节奏。而一走进去，他便倒抽一口气。
 
 一排又一排的人，手指伸展，嘴唇张开却僵住无声，身体匍匐在地板上。在一座奇异的黑色祭坛上，是一个满头银发的娇小女子，右手握着一支长长的酒神杖。
@@ -1889,8 +1887,6 @@ Mr. Milton left the temple.﻿ ﻿…
 连空气也悬停着，一动不动。
 
 米尔顿先生离开了神庙。……
-
----
 
 ===Original===
 There was a table and a woman on the table and people all around the woman on the table. Mr. Goeblin did not go a great distance from the doorway: he rubbed his eyes and stared.
@@ -1904,6 +1900,7 @@ A large man stood over the recumbent figure, his lusterless eyes regarding the c
 Mr. Goeblin moved.﻿ ﻿…
 
 ===Chinese===
+
 有一张台子，台子上有一个女人，女人周围围满了人。戈布林先生没敢离门口太远：他揉了揉眼睛，直盯盯地望着。
 
 那是间手术室。器械一应俱全，有些旧，多数都很旧，还有戴面罩的男男女女，手里握着锃亮的剪刀和寒光闪闪的锯子。上方是学生们的观摩窗：座位满员，过道满员。
@@ -1913,8 +1910,6 @@ Mr. Goeblin moved.﻿ ﻿…
 一个大个子男人俯身对着那仰卧的身影，无神的眼睛盯着那道紫红的切口，但他一动不动。护士们不动，学生们也不动。没有人动，尤其是台子上那个微笑着的中年女子。
 
 戈布林先生动了。……
-
----
 
 ===Original===
 “Hello!” said Lieutenant Peterson, after he had searched through eight long aisles of books, “Hello!”
@@ -1948,6 +1943,7 @@ Lieutenant Peterson climbed up the ladder, scowling; he reached the man and jabb
 Lieutenant Peterson looked into the eyes of the reading man and descended hastily and did not say goodbye.﻿ ﻿…
 
 ===Chinese===
+
 “下来——我要跟你说话！”
 
 梯子上的男人没有任何异常的举动：他保持着原来的样子，分毫未变。
@@ -1955,8 +1951,6 @@ Lieutenant Peterson looked into the eyes of the reading man and descended hastil
 彼得森中尉皱着眉爬上梯子；他够到那男人，伸指戳了一下。
 
 彼得森中尉看了看那读书人的眼睛，匆匆爬下梯子，连再见也没说。……
-
----
 
 ===Original===
 Mr. Greypoole reentered the living room with a tray of glasses. “This is apricot wine,” he announced, distributing the glasses, “But﻿—where are the others? Out for a walk? Ah well, they can drink theirs later. Incidentally, Captain, how many Guests did you bring? Last time it was only twelve. Not an extraordinary shipment, either: they all preferred the ordinary things. All but Mrs. Dominguez﻿—dear me, she was worth the carload herself. Wanted a zoo, can you imagine﻿—a regular zoo, with her put right in the birdhouse. Oh, they had a time putting that one up!”
@@ -1970,6 +1964,7 @@ Captain Webber shook his head and tossed down his drink.
 Mr. Greypoole leaned back in his chair and crossed a leg. “Ah,” he continued, “you have no idea how good this is. Once in a while it does get lonely for me here﻿—no man is an island, or how does it go? Why, I can remember when Mr. Waldmeyer first told me of this idea. ‘A grave responsibility,’ he said, ‘a *grave* responsibility.’ Mr. Waldmeyer has a keen sense of humor, needless to say.”
 
 ===Chinese===
+
 格雷普尔先生端着一托盘酒杯回到客厅。“这是杏子酒，”他一面分酒杯一面宣布，“可是——其他几位呢？散步去了？也好，他们那份回头再喝。对了，船长，这次您运来了几位贵宾？上回只有十二位。也不是什么特别的批次：他们全都偏爱平平常常的东西。只有多明格斯太太（Mrs. Dominguez）例外——天哪，她一个人就顶得上整整一车。想要一座动物园，您能想象吗——一座像模像样的动物园，还把她自己安置在鸟舍正当中。哦，为了安那个，他们可费了大劲了！”
 
 格雷普尔先生咯咯笑了，呷了一口酒。
@@ -1978,7 +1973,7 @@ Mr. Greypoole leaned back in his chair and crossed a leg. “Ah,” he continue
 
 韦伯船长摇摇头，一仰脖把酒干了。
 
-格雷普尔先生往椅背上一靠，跷起二郎腿。“啊，”他接着说，“您不知道这有多舒坦。我在这儿偶尔也确实孤单——谁都不是一座孤岛，是不是这么说的？嗨，我还记得瓦尔德迈耶先生（Mr. Waldmeyer）头一回跟我讲起这个主意的时候。『一份重大的责任，』他说，『一份*重如坟墓*的责任。』不用说，瓦尔德迈耶先生有着敏锐的幽默感。”
+格雷普尔先生往椅背上一靠，跷起二郎腿。“啊，”他接着说，“您不知道这有多舒坦。我在这儿偶尔也确实孤单——谁都不是一座孤岛，是不是这么说的？嗨，我还记得瓦尔德迈耶先生（Mr. Waldmeyer）头一回跟我讲起这个主意的时候。‘一份重大的责任，’他说，‘一份*重如坟墓*的责任。’不用说，瓦尔德迈耶先生有着敏锐的幽默感。”
 
 ===Original===
 Captain Webber looked out the window. A small child on roller skates stood still on the sidewalk. Mr. Greypoole laughed.
@@ -1990,6 +1985,7 @@ Captain Webber looked out the window. A small child on roller skates stood still
 Mr. Friden drummed his fingers upon the arm of a chair, surveyed his empty glass and hiccuped softly.
 
 ===Chinese===
+
 韦伯船长望向窗外。一个穿旱冰鞋的小孩一动不动地立在人行道上。格雷普尔先生笑了。
 
 “酒喝完了？好。该解释解释了，不过在那之前，或许您愿意陪我在这园子里稍稍转一圈？”
@@ -1997,8 +1993,6 @@ Mr. Friden drummed his fingers upon the arm of a chair, surveyed his empty glas
 “好。弗里登，你留在这儿等他们回来。”韦伯船长连眨了好几下眼，又短促地皱了皱眉，然后和格雷普尔先生走上门廊，下了台阶。
 
 弗里登先生的手指在椅子扶手上敲着，端详着空杯子，轻轻打了个嗝。
-
----
 
 ===Original===
 “I do wish you’d landed your ship elsewhere, Captain. Mr. Bellefont was quite particular and, as you can see, his park is hopelessly disfigured.”
@@ -2040,6 +2034,7 @@ Mr. Greypoole shrugged and pointed and they went into an office building which 
 Mr. Greypoole nodded his head slowly, somehow, sadder than before.
 
 ===Chinese===
+
 “格雷普尔先生，我们*必须*谈一谈。”
 
 格雷普尔先生耸耸肩，指了指，他们便走进一座办公楼，楼里挤满了纹丝不动的男人、女人和孩子。
@@ -2048,7 +2043,7 @@ Mr. Greypoole nodded his head slowly, somehow, sadder than before.
 
 “我当然以为你们是林苑那边来的人。”
 
-“我完全不知道您在说什么。我们来自地球。他们要打另一场战争，说是『最后一战』，我们乘那艘火箭逃出来，朝火星去。可半路出了岔子——一个叫阿普尔顿的家伙拔了枪，还有人对火星人看不顺眼——这个就不细说了；人家容不下我们，火星去不成。接着又出了别的岔子，很快就迷了航，只剩下一点点燃料和给养。后来弗里登先生发现了这座城，不管它到底是什么，我们的燃料还够降落，就降下来了。”
+“我完全不知道您在说什么。我们来自地球。他们要打另一场战争，说是‘最后一战’，我们乘那艘火箭逃出来，朝火星去。可半路出了岔子——一个叫阿普尔顿的家伙拔了枪，还有人对火星人看不顺眼——这个就不细说了；人家容不下我们，火星去不成。接着又出了别的岔子，很快就迷了航，只剩下一点点燃料和给养。后来弗里登先生发现了这座城，不管它到底是什么，我们的燃料还够降落，就降下来了。”
 
 格雷普尔先生缓缓点头，不知怎的，比先前更黯然了。
 
@@ -2080,6 +2075,7 @@ Mr. Greypoole smiled.
 “Captain, you are in a cemetery.”
 
 ===Chinese===
+
 “不，不——请您试着明白。你们不可能，万万不可能跟我们这儿的生活合拍。”
 
 韦伯船长瞥了瞥那些一动不动的人们。“为什么不能？”接着他吼了起来，“这是什么地方？*我到底在哪儿？*”
@@ -2087,8 +2083,6 @@ Mr. Greypoole smiled.
 格雷普尔先生微微一笑。
 
 “船长，您在一座墓园里。”
-
----
 
 ===Original===
 “Good work, Peterson!”
@@ -2188,6 +2182,7 @@ Mr. Milton said, “It doesn’t make any sense! There haven’t been cemeterie
 For a few moments there was complete and utter silence in the lobby of the building.
 
 ===Chinese===
+
 米尔顿先生说：“这根本讲不通！墓园早就绝迹多少年了。就算这是真的，为什么非要大老远穿过太空，跑到一颗小行星上来？这些东西建在地球上不是一样嘛。”
 
 “再说，人死了，谁还要这一切呢？”
@@ -2195,8 +2190,6 @@ For a few moments there was complete and utter silence in the lobby of the build
 “你是说，这些人全都死了？”
 
 有那么片刻，楼房门厅里一片彻底的死寂。
-
----
 
 ===Original===
 “Are those things true, that we read in your booklet?” asked Captain Webber after Lieutenant Peterson had brought in the prisoner.
@@ -2238,13 +2231,14 @@ Mr. Goeblin shuddered.
 “Then too, Mr. Waldmeyer worried about those new societies with their dreadful ideas about cremation﻿—you can see what that sort of thing could do to the undertaking business? His plan caught on, however, and soon we were having to turn away Guests.”
 
 ===Chinese===
+
 “*然后呢？*”
 
 “这个，诸位，正如你们所知，极乐林苑是地球上首屈一指的殡葬机构。而且，简而言之，随着对行星、卫星等等的持续勘探，我们的瓦尔德迈耶先生想出了这个方案：为了把理想的来世奉献给各位贵宾，我们买下了这颗小行星。凭着巨大的业务量和惊人的周转量，可以说，我们把科学家班子聚在一起，他们拿出了这个计划——复制贵宾生前最热爱的确切环境，保证他享有清静、永恒（如各位所见，这是*非常*要紧的一条），以及一切在地球上办不到的小事。”
 
 “为什么在这儿？同样的东西在地球上就能办，干吗要跑到一百万英里外？”
 
-“我的通讯系统坏了，恐怕有些日子没收到办事处的消息了——不过，我倒是听说要打仗了？这就是个例子，船长；地面上新式炸弹啦什么的层出不穷，在那底下，谁也保不准自己的身子骨。”
+“我的通讯系统坏了，恐怕有些日子没收到办事处的消息了——不过，我倒是听说要打仗了？*正是*这个道理，船长；地面上新式炸弹啦什么的层出不穷，在那底下，谁也保不准自己安不安全。”
 
 “嗯。”韦伯船长说。
 
@@ -2260,6 +2254,7 @@ The little man seemed to blush; he lowered his eyes. “I was head caretaker, yo
 “The covering that seals in the conditioning. Nothing can get out, nothing get in﻿—except things like rockets. Then, it’s self-sealing, needless to say. But to get on, Captain. With all the technical advancements, it soon got to where there was no real work to be done here; they threw up the film and coated us with their preservative or, as they put it, Eternifier, and﻿—well, with the exception of my calendar and the communications system, everything’s worked perfectly, including myself.”
 
 ===Chinese===
+
 “那么您在这儿是什么角色，格雷普尔先生？”
 
 小个子男人像是脸红了；他垂下眼睛。“我原是总看管人，您瞧。可我身子骨不好——胃病、肝、心悸，这么那样的一大堆；于是，我决定让他们……*改变*我。他们对我全身开动了各式各样的机器，往我体内灌满了液体，等我到了这儿，嘿，可以说，我自己差不多就是一台机器了！不过幸好，他们还留下了不少格雷普尔的成分。我只知道，每当那层膜被穿破，我就醒来，变成一台机器，按部就班又千头万绪地履行我分内的职责，然后——”
@@ -2267,8 +2262,6 @@ The little man seemed to blush; he lowered his eyes. “I was head caretaker, yo
 “膜？”
 
 “就是把种种调控封在里头的那层外膜。什么都出不去，什么都进不来——火箭之类的东西除外。那种时候，膜自会愈合，这不必说。言归正传，船长。随着种种技术进步，很快就到了这一步：这儿没有真正的活儿可干了；他们张起那层膜，给我们涂上他们的防腐剂，或者按他们的叫法，永生剂（Eternifier），于是——除了我的日历和通讯系统，一切都运转完美，包括我自己。”
-
----
 
 ===Original===
 No one said anything for a while. Then Captain Webber said, with great slowness, “You’re lying. This is all a crazy, hideous plot.” The little man chuckled at the word plot.
@@ -2284,11 +2277,12 @@ Mr. Greypoole winced.
 “And furthermore,” continued the captain, “this whole concept is ridiculous.”
 
 ===Chinese===
+
 有一阵子谁都没作声。然后韦伯船长极缓慢地说：“你在撒谎。这一切是个疯狂的、阴森的阴谋。”听到“阴谋”二字，小个子男人咯咯笑了。
 
 “首先，地球上早已没有任何墓园或任何形式的墓园——有多少年了，弗里登？”
 
-弗里登先生盯着自己的手指。“多少年了。”
+弗里登先生盯着自己的手指。“很多很多年了。”
 
 “正是。现在只有公共焚化炉。”
 
@@ -2310,9 +2304,10 @@ The little man waved his hand, offendedly.
 “There are lakes and farms and all we need to make a new start﻿—more than we’d hoped for, much more.”
 
 ===Chinese===
+
 奇特威克先生把册子扔在地上，发起抖来。“我们本该待在家里的。”他对一个年轻女子说，那女子没有回答。
 
-“格雷普尔先生，”韦伯说，“我想你知道的比你说的多。听说我们不是你等的人时，你好像并不怎么吃惊；现在我告诉你，你的『极乐林苑』和与之相关的所有人早就死了不知多少年，你好像也不怎么吃惊。那么，何必装出对我们的来历那么感兴趣的样子，何必——”
+“格雷普尔先生，”韦伯说，“我想你知道的比你说的多。听说我们不是你等的人时，你好像并不怎么吃惊；现在我告诉你，你的‘极乐林苑’和与之相关的所有人早就死了不知多少年，你好像也不怎么吃惊。那么，何必装出对我们的来历那么感兴趣的样子，何必——”
 
 从格雷普尔先生那里传来一阵微弱的低语：“好机器就是要查了又查。”除此之外他什么也没说。
 
@@ -2350,6 +2345,7 @@ Mr. Greypoole clucked his tongue. “Mr. Waldmeyer certainly did look ahead,�
 Captain Webber signaled. They left the building and walked by the foot of a white mountain.
 
 ===Chinese===
+
 格雷普尔先生啧了啧舌。“瓦尔德迈耶先生确实深谋远虑，”他咕哝道，“确实*深谋远虑*。”
 
 “现在咱们能开诚布公了吗？你愿意帮我们吗？”
@@ -2357,8 +2353,6 @@ Captain Webber signaled. They left the building and walked by the foot of a whit
 “愿意，船长，我愿意帮你们。咱们回你们的火箭去吧。”格雷普尔先生笑了。“到了那儿，事情会好办些。”
 
 韦伯船长打了个手势。众人离开那座楼，沿着一座白山的山脚走去。
-
----
 
 ===Original===
 They passed a garden with little spotted trees and flowers, a brown desert of shifting sands and a striped tent; they walked by strawberry fields and airplane hangars and coal mines; tiny yellow cottages, cramped apartments, fluted houses and Tudor houses and houses without description.﻿ ﻿…
@@ -2400,13 +2394,14 @@ Cross-breezes ruffled the men’s hair.
 “To *begin*, when from the moment of your departure you had wars of your own, and killed, and hurled mocking prejudice against a race of people not like you, a race who rejected and cast you out into space again! From your own account! No gentlemen, I am truly sorry. It may be that I misjudged those of you who are left, or rather, that Happy Glades misjudged you. You may mean well, after all﻿—and, of course, the location of this asteroid was so planned by the Board as to be uncharted forever. But﻿—oh, I am sorry.” Mr. Greypoole sighed.
 
 ===Chinese===
+
 “我不明白。”他说。
 
 “可你们都看到了，你们每一位，这里的圆满，说明书里所说的那种永恒幸福的品质？”
 
 “是的……我们看到了。”
 
-“这里有幸福，有手足之情，这里从未有过战争、仇恨或偏见。而你们呢，当初人多势众，为躲避战争和仇恨离开地球，亲口说是三十个人，如今只剩六个，却想*在这里*开始生活？”
+“这里有幸福，有手足之情，这里从未有过战争、仇恨或偏见。而你们呢，当初人多势众，为躲避战争和仇恨离开地球，照你们自己说原本人数众多，如今只剩六个，却想*在这里*开始生活？”
 
 穿堂风拂乱了众人的头发。
 
@@ -2426,11 +2421,12 @@ Captain Webber was gazing at a herd of cows in the distance.
 “Yes, yes?”
 
 ===Chinese===
+
 “他这话什么意思？”弗里登先生和彼得森中尉齐声问。
 
 韦伯船长正望着远处的一群奶牛出神。
 
-“你说『抱歉』，是什么意思？”弗里登先生追问。
+“你说‘抱歉’，是什么意思？”弗里登先生追问。
 
 “这个嘛。……”
 
@@ -2464,13 +2460,12 @@ Captain Webber looked back at the fields, then at Mr. Greypoole. His mouth twit
 “I’m sorry, gentlemen. Follow me to your ship, quickly.” Mr. Greypoole motioned curiously with his hands and began to step briskly.
 
 ===Chinese===
+
 韦伯船长回头看看田野，又看看格雷普尔先生。他的嘴角因突然的疼痛抽搐了一下。
 
 “我们难受极了，船长！”
 
 “对不起，诸位。跟我来，快回你们的船上去。”格雷普尔先生怪模怪样地朝他们打着手势，脚步轻快地走起来。
-
----
 
 ===Original===
 They circled a small pond where a motionless boy strained toe-high on an extended board. And the day once again turned to night as they hurried past a shadowed cathedral.
@@ -2590,9 +2585,10 @@ His eyes stared in waxen contentment at the homely interior, with its lavender w
 He did not move.
 
 ===Chinese===
+
 韦伯船长的头点到了一半，便停住不动；他的眼睛永远冻结在那座城上。
 
-“可惜。……” 
+“可惜。……”
 
 头发稀疏的小个子男人在各个舱房和隔间里走动，理一理，掸一掸；他爬下梯子，摇了摇头，踏上通往那座木屋的小径。
 
@@ -2618,6 +2614,7 @@ At the sound, Henry Ritchie’s hand jerked. Most of the martini sloshed out ove
 “All right, all *right*,” Mrs. Ritchie said. “You don’t have to make a production out of it.”
 
 ===Chinese===
+
 那声音一响，亨利·里奇（Henry Ritchie）的手猛地一抖。大半杯马提尼泼在了睡袍上。他跳起来，气急败坏地擦着污渍。“该死！”
 
 “汉克！”他妻子啪地合上书。
@@ -2626,7 +2623,7 @@ At the sound, Henry Ritchie’s hand jerked. Most of the martini sloshed out ove
 
 “——是个再正常不过的普通门铃。你只是太紧张了，亲爱的。”
 
-“不，”里奇先生说，“我*不是*『只是太紧张了，亲爱的』——七年来，每逢有人要进来，我就得听那报丧女妖的嚎叫。好了，我受够了。要么它滚——”
+“不，”里奇先生说，“我*不是*‘只是太紧张了，亲爱的’——七年来，每逢有人要进来，我就得听那报丧女妖的嚎叫。好了，我受够了。要么它滚——”
 
 “行，*行了*，”里奇太太说。“犯不着小题大做。”
 
@@ -2644,13 +2641,14 @@ Mr. Ritchie opened the door. “Max﻿—what the devil are you doing up at thi
 A large man, well built, in his forties, walked in, smiling. “I could ask you the same question,” he said, flinging his hat and scarf in the direction of a chair, “but I’m far too thoughtful.”
 
 ===Chinese===
+
 “怎么着？”
 
 “怎么着什么？”
 
 里奇先生沉重地叹了口气，瞪了妻子一眼，把剩下的马提尼搁在桌上，朝门口走去。他解开门链。
 
-“小的敢问，这位可是『半路居』的老爷？”
+“小的敢问，这位可是‘半路居’的老爷？”
 
 里奇先生打开门。“马克斯——这么晚了，你跑来干什么？”
 
@@ -2696,7 +2694,8 @@ Max Kaplan turned to face his hosts. He looked quite a bit older than usual: the
 “Never mind,” Mrs. Ritchie said. “Sit down. I’ve had a stomach full of this wake. If you two insist on sitting up until X-hour like a couple of ghouls, well, that’s your business. I’m going to bed. And to sleep.”
 
 ===Chinese===
-“见夫人赏脸发笑，不胜荣幸。”卡普兰顺着里奇先生的目光看去。“嘀嗒嘀嗒咚，老鼠抬头看时钟。……” 
+
+“见夫人赏脸发笑，不胜荣幸。”卡普兰顺着里奇先生的目光看去。“嘀嗒嘀嗒咚，老鼠抬头看时钟。……”
 
 “哦，闭嘴。”
 
@@ -2720,7 +2719,8 @@ Then Max Kaplan giggled. “Yeah, a real good sleep.”
 Mrs. Ritchie left the room.
 
 ===Chinese===
-“好一个奇女子，”卡普兰咕哝着，把马提尼喝干。“一副冷若冰霜的钢筋神经。”
+
+“好一个奇女子，”卡普兰咕哝着，把马提尼喝干。“一副冷硬如钢的神经。”
 
 里奇太太看了丈夫片刻。然后她说：“晚安，亲爱的。”朝门口走去。
 
@@ -2729,8 +2729,6 @@ Mrs. Ritchie left the room.
 这时马克斯·卡普兰吃吃笑了。“是啊，好好睡一觉。”
 
 里奇太太离开了房间。
-
----
 
 ===Original===
 The big man fumbled for a cigarette. He glanced at the clock. “Hank, for Chrissake﻿—”
@@ -2772,13 +2770,14 @@ Ritchie shrugged. “They’re hungry, Max. You forget, there hasn’t been an e
 “Well, get that accusatory look off your face. Murder and rape﻿—those are stiff raps to beat, pal.”
 
 ===Chinese===
+
 “一群讨厌的秃鹫。”
 
 里奇耸耸肩。“他们饿了，马克斯。你忘了，这个州两年多没处决过人了。他们饿了。”
 
-“于是一个可怜的傻孩子就得活活被电焦，好让他们过瘾。……” 
+“于是一个可怜的傻孩子就得活活被电焦，好让他们过瘾。……”
 
-“先等等。别上头。就是这个可怜的傻孩子，不久之前冷血地杀了乔治·桑德森（George Sanderson），还强奸了他的妻子。要是我没记错，你当时给他的定性是『残暴的凶手』。”
+“先等等。别上头。就是这个可怜的傻孩子，不久之前冷血地杀了乔治·桑德森（George Sanderson），还强奸了他的妻子。要是我没记错，你当时给他的定性是‘残暴的凶手’。”
 
 “那是报纸说的话。现在是你和我。”
 
@@ -2824,11 +2823,12 @@ Kaplan puffed on his cigarette nervously, kept his eyes on the clock. “He was 
 “He carrying the same line?”
 
 ===Chinese===
+
 卡普兰紧张地抽着烟，眼睛始终盯着挂钟。“我进去时他躺着，身子蜷得紧紧的。想睡觉。”
 
 “说下去。”
 
-“听见我进去，他醒了过来。『卡普兰先生，』他说，『您得让他们相信我，您得让他们明白——』他的眼睛一下子瞪得老大，还有——汉克，我怕。”
+“听见我进去，他醒了过来。‘卡普兰先生，’他说，‘您得让他们相信我，您得让他们明白——’他的眼睛一下子瞪得老大，还有——汉克，我怕。”
 
 “怕什么？”
 
@@ -2850,11 +2850,12 @@ Because, Ritchie remembered, you don’t exist, any of you, except in my mind. D
 Kaplan shook his head.
 
 ===Chinese===
-“是。可这回更邪乎，不知怎的更激烈了。……” 
+
+“是。可这回更邪乎，不知怎的更激烈了。……”
 
 里奇强忍着笑意。他记得，太记得了。记得再清楚不过。那套说辞疯透了，照常理足够让这孩子以精神失常论，免于一死，在疯人监区蹲个无期。可它疯得*过于*离谱，精神科医生们反而不买账。
 
-“他的话在我脑子里赶不走，”卡普兰说。他闭着眼。“『先生，告诉他们，告诉他们。你们要是杀了我，你们所有人就得死。你们的这整个世界都会死。……』”
+“他的话在我脑子里赶不走，”卡普兰说。他闭着眼。“‘先生，告诉他们，告诉他们。你们要是杀了我，你们所有人就得死。你们的这整个世界都会死。……’”
 
 因为——里奇记得——你们并不存在，你们谁都不存在，只存在于我的头脑里。你们不明白吗？我睡着了，这一切都是我的梦。你们，你们的妻子，你们的孩子，全是我梦的一部分——等你们杀了我，我就会醒来，那就是你们的末日。……
 
@@ -2876,6 +2877,7 @@ My home﻿ ﻿… a world of eternities, an eternity of worlds.﻿ ﻿… I 
 “So he’s odd! I never met a murderer that wasn’t!” Ritchie recalled the lean hairless face, the expressionless eyes, the slender youthful body that moved in strange hesitant jerks, the halting voice.
 
 ===Chinese===
+
 “得了，马克斯，振作点儿。你搞得像从没听过疯子说话似的。打元年起，就不断有人预言世界末日。”
 
 “当然，我知道。用不着居高临下地教育我。只是——这个疯子*到底*是谁？从他被抓那天起，咱们对他的了解就没多过一分。连名字都是咱们给编的。他是谁，从哪儿来，家在何处？”
@@ -2887,8 +2889,6 @@ My home﻿ ﻿… a world of eternities, an eternity of worlds.﻿ ﻿… I 
 “照这么说，他一点儿也不显得古怪，是吗？你是要告诉我这个？”
 
 “古怪是古怪！我见过的杀人犯没一个不古怪的！”里奇回想起那张瘦削无毛的脸，那双没有表情的眼睛，那具年轻纤瘦、动起来一顿一顿、迟疑古怪的身体，还有那口结结巴巴的嗓音。
-
----
 
 ===Original===
 The clock bonged the quarter hour. Fifteen to twelve. Max Kaplan wiped the perspiration from his forehead.
@@ -2930,19 +2930,18 @@ Ritchie was silent.
 “Have another drink, Max. You’re slipping.”
 
 ===Chinese===
+
 “好吧，就算他们是你潜意识的投射——还是叫什么鬼名堂来着——他们也是完整的，不是吗？有自己去的地方，有自己干的事，全凭自己？”
 
 里奇沉默了。
 
-“他们要去哪儿，在干什么？明白了吗？这孩子说，每一个梦，连我们的梦都算上，都会搭起自己的一整个世界——完完整整，有过去，还有——只要你睡得够久——未来。”
+“他们要去哪儿，在干什么？明白了吗？这孩子说，每一个梦，连我们的梦都算上，都会搭起自己的一整个世界——完完整整，有过去，还有——只要你还睡着——未来。”
 
 “胡扯！那*我们*呢，*我们*睡着做梦的时候算什么？还是说，我们失去知觉的那段时间，正是*他*起来活动的时候？别忘了，并不是所有人都在同一时刻睡觉——”
 
 “你没抓住要点，汉克。我说了它是完整的，不是吗？再说了，睡觉不也是这格局的一部分？”
 
 “再喝一杯吧，马克斯。你的口才滑坡了。”
-
----
 
 ===Original===
 “*What will you wake up to?*”
@@ -2972,6 +2971,7 @@ Ritchie was silent.
 “*In my world I committed a crime; it is the punishment of my world, this destiny.﻿ ﻿…*”
 
 ===Chinese===
+
 “*你为什么杀死乔治·桑德森？*”
 
 “*杀戮并承受惩罚，是我永恒的宿命。*”
@@ -2979,8 +2979,6 @@ Ritchie was silent.
 “*为什么？*为什么？”
 
 “*在我的世界里我犯了罪；这是我们世界的惩罚，这宿命。……*”
-
----
 
 ===Original===
 “Then try this on for size,” Ritchie said. “That kid’s frozen stiff with fear. Since he’s going to have to wake up no matter what, then why not sit back and enjoy it?”
@@ -3020,13 +3018,14 @@ Ritchie pulled at his drink.
 Kaplan stopped talking. The two men sat quietly watching the clock’s invisible progress. Then Ritchie leaped up and stalked over to the bar again. “Doggone you, Max,” he called. “You’re getting *me* fidgety now.”
 
 ===Chinese===
+
 里奇抿了口酒。
 
 “你肯定赶上过。”卡普兰目不转睛地盯着挂钟。快到午夜了。“那就好好回想。在那种梦里，你感到的快活——或者疼痛——是不是几乎跟真事儿一样真切？我记得有一回我梦见我老头子。他在地下室逮着我抽烟——那年我大概八九岁。他扒下我的裤子，抡起皮带追着我打。汉克——真疼，疼极了。实实在在的疼。”
 
 “那你想说什么？”
 
-“在梦里我拼命想躲开老头子。他追着我在地下室里满处跑。喏，那孩子也是一样——只不过他的梦鲜活一百倍，就这么点差别。他知道他会感觉到那把电椅，感觉到电流一记记炸进身体，感觉到死亡在喉咙里沸腾翻涌，跟他实实在在坐在那儿一模一样。……” 
+“在梦里我拼命想躲开老头子。他追着我在地下室里满处跑。喏，那孩子也是一样——只不过他的梦鲜活一百倍，就这么点差别。他知道他会感觉到那把电椅，感觉到电流一记记炸进身体，感觉到死亡在喉咙里沸腾翻涌，跟他实实在在坐在那儿一模一样。……”
 
 卡普兰不说了。两个人静静坐着，看挂钟无声地走。随后里奇跳起来，又大步走向吧台。“你这个害人精，马克斯，”他喊道，“这会儿连*我*都给你弄得心里发毛了。”
 
@@ -3044,6 +3043,7 @@ Ritchie fought away the sudden picture of steak, rare steak, with the blood sput
 The clock began to strike. Henry Ritchie and Max Kaplan stood very still.
 
 ===Chinese===
+
 “别哄我了，”卡普兰说。“你自己心里发毛也有些日子了。真不知道你这刑事律师是怎么混出来的——你撒谎连门都没入。”
 
 里奇没答话。他慢慢斟着酒。
@@ -3055,8 +3055,6 @@ The clock began to strike. Henry Ritchie and Max Kaplan stood very still.
 里奇用力驱散脑中陡然浮现的画面：牛排，半生的牛排，血沫噼啪直冒，在电炉上滋滋作响。
 
 挂钟开始报时。亨利·里奇和马克斯·卡普兰一动不动地站着。
-
----
 
 ===Original===
 He uncoiled. The dry pop of hardened joints jabbed wakefulness into him until finally the twenty-foot long shell lay straight upon the steaming rocks. He opened his eyes, all of them, one by one.
@@ -3072,13 +3070,14 @@ They took the prisoner to the precipice, lingered a moment to give him a view of
 He did not wake for a long time.
 
 ===Chinese===
+
 他舒展开蜷曲的身体。僵硬关节发出干巴巴的爆响，一下下把清醒扎进他的知觉，直到那条二十英尺长的甲壳终于在蒸腾的岩石上摊直。他睁开眼睛，把所有的眼睛一只一只睁开。
 
 越过咕嘟冒泡的水潭，在远处，在白石间歇泉的那一边，他看见他们来了。来了很多，迅疾无比，是生着许多臂许多腿的、蜿蜒滑行的巨物。
 
 他想动，但岩石已经长到了他身上，动不得。环顾四周，他能看见崖沿，也想起底下那千百个无底深渊。渐渐地，其余的一切成形了，他全都想了起来。
 
-他转向最大的那个生物。“是你们告诉他们的吗？”他知道这将是可怕的惩罚，比上一次更甚，比火刑更甚，远远更甚。手指开始撬开厚厚的甲壳，把它从他身上剥下来，把黏湿白嫩的软肉裸露给灼热与疼痛。“告诉他们，让他们明白，这不过是我做的一个梦——”
+他转向最大的那个生物。“你告诉他们了吗？”他知道这将是可怕的惩罚，比上一次更甚，比火刑更甚，远远更甚。手指开始撬开厚厚的甲壳，把它从他身上剥下来，把黏湿白嫩的软肉裸露给灼热与疼痛。“告诉他们，让他们明白，这不过是我做的一个梦——”
 
 他们把囚徒带到绝壁边上，停留了片刻，让他看一眼那令人晕眩的深处和底下远远的吮吸之物。然后，紧张的手把他向前推进了虚空。
 

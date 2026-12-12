@@ -6,7 +6,7 @@ Joanna stood on the steps of the New York Public Library, gazing at the paralysi
 Joanna had spent the morning shopping. In one of the more exclusive stores on Forty-fourth Street she had asked to look at coats. The saleswoman had been very pleasant, but she had seated Joanna well in the rear of the store quite away from the lighted front windows and the mirrors which were so adjusted as to give all possible views of the figure.
 
 ===Chinese===
-乔安娜站在纽约公共图书馆（New York Public Library）的台阶上，凝望着车流的瘫痪：一位专断的交通警察一声令下，密密匝匝排列的车马便齐齐僵在了那里。潜意识里，她想起一篇德国小说《格尔梅尔斯豪森》（Germelshausen）：村里的一切生机骤然停歇，人们成了血肉之躯的雕像。第五大道重又活了过来，她也清清楚楚地琢磨起该到哪儿去吃一顿好饭。她四周餐馆的灯火了闪烁烁，可她拿不准它们会怎样接待有色人种顾客；她这会儿心境有些烦躁，有心避免任何可能更叫人窝火的接触。附近那两家药店里，她本可以轻易弄到一杯巧克力、一份三明治，可她要的不止这些。当然，在巍然耸立在不远处的那座车站里，她也买得到价钱贵些却叫人满意的东西。只是近来，那座车站里的餐馆管理方显出一种倾向，爱把有色人种顾客安置到偏远冷清的角落里去。
+乔安娜站在纽约公共图书馆（New York Public Library）的台阶上，凝望着车流的瘫痪：一位专断的交通警察一声令下，密密匝匝排列的车马便齐齐僵在了那里。潜意识里，她想起一篇德国小说《格尔梅尔斯豪森》（Germelshausen）：村里的一切生机骤然停歇，人们成了血肉之躯的雕像。第五大道重又活了过来，她也清清楚楚地琢磨起该到哪儿去吃一顿好饭。她四周餐馆的灯火闪闪烁烁，可她拿不准它们会怎样接待有色人种顾客；她这会儿心境有些烦躁，有心避免任何可能更叫人窝火的接触。附近那两家药店里，她本可以轻易弄到一杯巧克力、一份三明治，可她要的不止这些。当然，在巍然耸立在不远处的那座车站里，她也买得到价钱贵些却叫人满意的东西。只是近来，那座车站里的餐馆管理方显出一种倾向，爱把有色人种顾客安置到偏远冷清的角落里去。
 
 乔安娜一上午都在逛街购物。在四十四街（Forty-fourth Street）一家颇为高档的铺子里，她开口要看外套。女店员态度很和气，却把乔安娜安置在店铺很靠后的地方，离灯光通明的前窗和那几面特意调校过、能照出人影各个角度的穿衣镜都远远的。
 
@@ -72,7 +72,7 @@ Vera agreed smilingly that it couldn’t. “There’s a place over on Forty-sec
 
 「听我说，小乔，我不妨跟你挑明了——咱们从前可是一起长大的孩子，说起来是不是像隔世了？你知道我从来不想糊弄你。可实情是，我常跟办公室里那几个姑娘上那家馆子，馆子里的人自然当我是——是白人。明白吗？我不知道他们要是瞧见我跟你在一起——跟一个一看便知是有色人种的人——会怎么想，也不知道会惹出什么事来。你不至于觉得我是个自私鬼吧，乔安娜？」
 
-「我要真这么想，那我自己才是个自私鬼，」乔安娜由衷地说。「走，陪我到宾夕法尼亚车站吃晚饭去。咱们也好好好聊聊。」
+「我要真这么想，那我自己才是个自私鬼，」乔安娜由衷地说。「走，陪我到宾夕法尼亚车站吃晚饭去。咱们也好好聊聊。」
 
 ===Original===
 The two girls moved down Fortieth Street in the direction of Seventh Avenue.

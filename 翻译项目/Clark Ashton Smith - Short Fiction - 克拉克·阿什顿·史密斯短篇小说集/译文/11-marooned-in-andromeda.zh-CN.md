@@ -12,7 +12,8 @@ The three mutineers looked sullenly at each other and at the captain, but said n
 For five years he had driven the great vessel further and further away from the earth and the solar system, which had long ago dwindled into points of telescopic light—for five years he had hurled it onward at more than the speed of cosmic rays, through the shoreless, bottomless night, among the shifting stars and nebulae. The configuration of the skies had changed beyond all recognition; the Signs were no longer those that are known to terrestrial astronomers; far-off stars had leapt into blazing suns and had faded back to stars; and there had been a flying glimpse of stranger planets. And year by year the cold terror of the endless deeps, the vertiginous horror of untold infinitude, had crept like a slow paralysis upon the souls of the three men; and a nostalgia for the distant earth had swept them with unutterable sickness; till they could bear it no longer, and had made their hasty, ill-planned attempt to secure control of the vessel and turn it homeward.
 
 ===Chinese===
-"我要把你们这几个家伙扔到我们遇上头一个行星系里的头一颗世界上去。"
+
+“我要把你们这几个家伙扔到我们遇上头一个行星系里的头一颗世界上去。”
 
 沃尔马船长（Captain Volmar）那冰冷而从容的语调，比任何愤怒的发作都更为可怖。他的眼神冷峻锐利，一如积雪中折射的蓝宝石之光；在那几句简短的话语之后，他紧抿双唇，神情间透着一种近乎狂热的严苛。
 
@@ -48,7 +49,8 @@ One day, they heard the voice of Volmar addressing them through the speaking-tub
 The mutineers felt a sense of comparative relief. Anything, even sudden death from the inhalation of some irrespirable atmosphere, would be better than the long confinement. Stoically, like condemned criminals, they prepared themselves for the fatal plunge into the unknown.
 
 ===Chinese===
-"还有一件事，"沃尔马那冰冷的声音继续说道，"我要把你们扔下去时，不给武器、不给口粮、也不给氧气罐。你们得自己想法子活命——当然，倘若那里有大气的话，十之八九也不适合人类呼吸。贾斯珀这就来把你们捆起来，免得再有什么蠢动。"
+
+“还有一件事，”沃尔马那冰冷的声音继续说道，“我要把你们扔下去时，不给武器、不给口粮、也不给氧气罐。你们得自己想法子活命——当然，倘若那里有大气的话，十之八九也不适合人类呼吸。贾斯珀这就来把你们捆起来，免得再有什么蠢动。”
 
 阿尔顿·贾斯珀（Alton Jasper），一位知名的天文学家，也是飞船的大副，走上前来，用绳索将叛变者的双手反绑在身后。随后他们被锁进飞船底层的一间舱室，正好位于供人出入的舱口之上。这间舱室与其余各处完全隔绝；而那舱口可借由一种电气装置，从上层房间开启。叛变者们便躺在绝对的黑暗之中，唯有有人送来少得可怜的一点饮食时，才见到光亮。
 
@@ -56,7 +58,7 @@ The mutineers felt a sense of comparative relief. Anything, even sudden death fr
 
 有一日，他们听见沃尔马的声音从传话筒里传来。那声音又远又高又细，恍如来自某处星辰般的高渺。
 
-"我们正驶近仙女座δ（Delta Andromedae），"1那声音宣布道。"它有一套行星系，因为已经观测到了两颗世界。我们即将着陆，把你们放到最近的那一颗上，约莫两小时之后。"
+“我们正驶近仙女座δ（Delta Andromedae），”那声音宣布道。“它有一套行星系，因为已经观测到了两颗世界。我们即将着陆，把你们放到最近的那一颗上，约莫两小时之后。”
 
 叛变者们感到了一丝相对的宽慰。无论什么，即便是吸入某种不可呼吸的大气而骤然暴毙，也好过这漫长的囚禁。他们以斯多葛式的镇定，犹如待决的死囚，为那纵身跃入未知的致命一跳，做好了准备。
 
@@ -72,15 +74,20 @@ The manhole opened with a harsh, metallic screech, and there was a faint glimmer
 Holding his breath, Roverton approached the manhole, crawled through, and climbed down the steel ladder that ran along the outer side of the flier. The others followed him in turn. They could see little, for apparently it was night in the new world on which they were being landed. They seemed to hang over an indefinite abyss with no bottom, but on reaching the end of the ladder, they found solid earth beneath their feet. The air, though sharp and unpleasant to the nostrils, was apparently breathable. They took a few careful steps, keeping close together, on a surface that was smooth and level to their tread. While they were trying to adjust their senses to the dim surrounding, they saw the vague bulk of the flier begin to move, and then heard the prodigious roar of its ascent to the skies.
 
 ===Chinese===
+
 黑色的分分秒秒一点点流逝，随后电灯亮了起来。门开了，贾斯珀走进来。他一言不发地解开三人的绑缚；随后退了出去，门最后一次在他们身后落了锁。
 
 不知怎的，他们觉察到飞船已减缓了速度。他们试着以僵硬的四肢站起身来，却发现很难保持平衡，因为他们早已习惯了远胜任何天体的运动速率。接着，他们又觉察到飞船停了下来：一阵突如其来的颠撞将他们摔向墙壁，引擎那永恒的轰鸣也随之停息。那一片寂静十分古怪，因为那些巨大的电磁马达的搏动，早已如同他们自身血液的搏动一般为他们所熟悉。
 
 舱口伴随一声刺耳的金属尖叫打开了，外面透进来一缕幽幽的蓝绿色微光。随即涌进一股辛辣刺鼻的空气，还夹着一阵难以形容的气味，与世间任何气味都全然不同。叛变者们再次听见沃尔马的声音：
 
-"出去吧——动作快点。我没工夫再在废物身上浪费时间。"
+“出去吧——动作快点。我没工夫再在废物身上浪费时间。”
 
 罗弗顿屏住呼吸，走近舱口，爬了过去，沿着飞船外侧那道钢梯攀援而下。其余二人也依次跟上。他们几乎什么也看不见，因为显然，他们被放落的这个新世界正值黑夜。他们仿佛悬在一片无底的、无定的深渊之上，可一旦攀到梯子的尽头，脚下却是坚实的土地。那空气虽则对鼻孔辛辣而不适，却显然可以呼吸。他们紧紧挨在一起，小心翼翼地迈出几步，踩在一片平整光滑的地面上。当他们正竭力使自己的感官去适应那昏暗的环境时，只见飞船那模糊的庞然身躯开始移动，紧接着便听见了它拔地冲天时那惊天动地的轰响。
+
+### II / II
+
+#### Marooned! / 流落荒星！
 
 ### II / II
 
@@ -94,7 +101,8 @@ The three men peered about, straining their eyes in an effort to penetrate the b
 The skies above were faint and vaporous, with a few stars glowing dully in their depths. Some of the stars were momentarily obscured then disclosed, as if there were some movement or change in the occluding medium. Everywhere there was the sense of abysmal and immeasurable distance; and the mutineers were conscious of an odd, terrific vertigo, as if the horizontal spaces on all sides might draw them in like some unfathomable gulf.
 
 ===Chinese===
-"流落荒星！"罗弗顿短笑一声道。"嗳，有一点倒是可以打包票——我们是头一批被扔到仙女座（Andromeda）里来的叛变者。我提议，咱们就把这番经历尽情享受一番。这空气还没要了咱们的命，可见其中氢和氧的比例，与地球大气相去并不太远。既有这样的空气，便大有希望找到能供食用物质的植物，甚至动物。"
+
+“流落荒星！”罗弗顿短笑一声道。“嗳，有一点倒是可以打包票——我们是头一批被扔到仙女座（Andromeda）里来的叛变者。我提议，咱们就把这番经历尽情享受一番。这空气还没要了咱们的命，可见其中氢和氧的比例，与地球大气相去并不太远。既有这样的空气，便大有希望找到能供食用物质的植物，甚至动物。”
 
 三人环顾四周，竭力睁大双眼，想要看穿那蓝绿色的黑暗。他们没有一个是缺乏想象力的人；他们感受到一种无与伦比的诡异战栗，一种压倒性的陌生，正以百万种关于人所从未设想的、未曾显露、未有定形之物的暗示，蚕食着他们的神经。他们的处境荒凉得难以想象；可在那荒凉的背后，似乎蛰伏着异世生命那繁密而又万态千形的涌动。然而除了几团隐约不动、形似巨石的庞然之物，他们什么实在的东西也看不见。空气略带寒意，那辛辣的特质愈发分明，与一种奇异的黑暗相伴而至。
 
@@ -112,15 +120,16 @@ He seated himself on the dark mass, which was almost circular in form and was pe
 "This is luxury," exclaimed Roverton. "I'd like to take a nap." Neither he nor any of the others, however, was in any state to permit of slumber. All were ungovernably excited by the novelty of their position, and were aware of a terrible disquietude, a wild nervousness due to the shock of being plunged among alien atmospheric and geologic forces, the magnetic emanations of a soil untrod by human foot. Of this soil itself they could determine nothing, except that it was moist and was apparently devoid of grass or plant-forms.
 
 ===Chinese===
+
 罗弗顿朝其中一团巨石般的物事走去，一路留心体察地面所施的重力牵引。他不太敢肯定，却觉得自己所感到的体重、所感到的举步之艰，似乎比在地球上略重一些。
 
-"我想这个世界比我们的地球要稍大些，或稍重些，"他断言道。其余二人跟了上去，也有同感。他们踌躇着停下脚步，不知下一步该做什么。
+“我想这个世界比我们的地球要稍大些，或稍重些，”他断言道。其余二人跟了上去，也有同感。他们踌躇着停下脚步，不知下一步该做什么。
 
-"我想太阳总会在什么时候升起来吧，"戴明说道。"仙女座δ是个不小的家伙，它所给予的温暖，看起来也与我们太阳相仿。它所发的光想必也差不多。眼下嘛，我们倒不妨坐下来等一等——倘若这真是块货真价实的巨石的话。"
+“我想太阳总会在什么时候升起来吧，”戴明说道。“仙女座δ是个不小的家伙，它所给予的温暖，看起来也与我们太阳相仿。它所发的光想必也差不多。眼下嘛，我们倒不妨坐下来等一等——倘若这真是块货真价实的巨石的话。”
 
 他在那团幽暗之物上坐了下来。那东西近乎圆形，直径约八英尺，高约三英尺，顶上微微隆起呈圆弧。其余二人也依样坐下。这物事似乎覆盖着一层厚厚的、粗毛丛生的、富有弹性的苔藓。
 
-"这可真是奢侈，"罗弗顿感叹道，"我真想打个盹儿。"然而无论是他还是其余任何人，都无心入睡。所有人的情绪都被处境之新奇撩拨得难以自抑，又都意识到一种可怕的惶乱，一种因骤然置身于异星的大气与地质之力、置身于人类从未踏足的土壤所散发的磁气之中而生的狂躁不安。至于这土壤本身，除了湿润、且显然不生寸草、不存任何植物形态之外，他们判断不出别的什么。
+“这可真是奢侈，”罗弗顿感叹道，“我真想打个盹儿。”然而无论是他还是其余任何人，都无心入睡。所有人的情绪都被处境之新奇撩拨得难以自抑，又都意识到一种可怕的惶乱，一种因骤然置身于异星的大气与地质之力、置身于人类从未踏足的土壤所散发的磁气之中而生的狂躁不安。至于这土壤本身，除了湿润、且显然不生寸草、不存任何植物形态之外，他们判断不出别的什么。
 
 ===Original===
 They waited. The darkness was like the slow oozing of a cold, glaucous eternity. The mutineers carried watches, which perforce had run down during their period of incarceration. They wound and set these watches going, and struck a match occasionally to note the passage of time—a proceeding which struck them all with its absurdity, since there was no means of knowing whether or not the twenty-four hours of the terrestrial day would correspond in any manner to the diurnal period of this new world.
@@ -148,11 +157,12 @@ He stooped down and peered closely at the trembling waves of iridescence. He gav
 "Animaculae of some unknown kind," decided Roverton. "Evidently their bodies are highly luminescent—one could almost read a book by this light." He took out his watch and found that the figures were clearly distinguishable.
 
 ===Chinese===
-叛变者们对这道光大惑不解。"这是某种放射性吗？"罗弗顿问道，"是磷光吗？还是某种发光微生物造成的——一种夜光虫（Noctiluca）？"2
+
+叛变者们对这道光大惑不解。“这是某种放射性吗？”罗弗顿问道，“是磷光吗？还是某种发光微生物造成的——一种夜光虫（Noctiluca）？”
 
 他俯下身，凑近去细看那颤动的虹彩之波。他惊呼一声。那光升起来时，似乎满是无穷无尽的细小微尘，最高时悬浮在离地约一英尺之处。它们以亿万之数，源源不断地涌到这一高度。
 
-"是某种未知的微小生物，"罗弗顿断定道。"显然它们的身体高度发光——凭这光几乎能读书了。"他掏出表来，发现上面的字码确是清晰可辨。
+“是某种未知的微小生物，”罗弗顿断定道。“显然它们的身体高度发光——凭这光几乎能读书了。”他掏出表来，发现上面的字码确是清晰可辨。
 
 ===Original===
 After awhile the weird luminosity began to subside, and ebbed along the soil as it had come. The reestablished darkness, however, was not of long duration. Soon the landscape declared its outlines again; and this time the illumination came in a normal manner, like the twilight of a misty dawn. A plain with barely perceptible undulations, and having scores of the boulder-forms scattered about it, was now visible for some distance, till it was lost among the streamers of curling vapor that rose all about. A sluggish, leaden-colored stream ran through the plain, about two hundred feet from where Roverton and his fellows were sitting, and vanished in the mist. Soon the vapors, hueless at first, were tinged with deepening colors—pink and saffron and heliotrope and purple—as if an aurora were rising behind them. There was a brightening in the center of this prismatic display; and it was surmised that the solar body, Delta Andromedae, had now ascended above the horizon. The air grew rapidly warmer. Seeing the nearby stream, the men all realized that they were excessively thirsty. Of course, the water might not be drinkable; but they decided to chance it. The fluid was peculiarly thick, milky and opaque. The taste was a trifle brackish; but nevertheless, it allayed their thirst; and they felt no immediate ill-effects.
@@ -162,11 +172,12 @@ After awhile the weird luminosity began to subside, and ebbed along the soil as 
 "I can't see that we'll find any by staying where we are," observed Adams. "Of all the desolate holes! Let's go." A discussion arose as to which direction they should take. They all sat down again on one of the mossy purple masses, to decide the momentous problem. The landscape was equally barren and dreary on all sides; but at last they agreed to follow the flowing of the leaden stream, which ran toward the auroral display. They were about to rise, when the boulder-form on which they were sitting seemed to heave upward suddenly. Adams found himself sprawling on the ground, but the other two were quick enough to save themselves from a like fate. Startled, they leapt away; and turning back, they saw that the great mass had opened, as if cloven through the center, revealing an immense hollow lined with a whitish material that resembled the interior of an animal's stomach. The material trembled incessantly, and a glutinous liquid welled from within it, like saliva or digestive fluid.
 
 ===Chinese===
+
 过了一会儿，那诡异的辉光开始退落，又沿着土壤退了回去，一如它来时那般。然而重新降临的黑暗，并未持续太久。很快，那片景物又显露了轮廓；这一次，光照是以寻常的方式到来的，如同雾蒙蒙的黎明的熹微晨光。一片仅有极轻微起伏的平原展现在眼前，上面散布着数十团巨石之物，望出去一段距离，便消失在四面升起的袅袅水汽之中。一条迟缓的、铅色的小溪从平原上流过，离罗弗顿他们坐着的地方约两百英尺，便隐没进了雾里。不久，那些起初无色的水汽染上了愈来愈深的色彩——粉红、橘黄、雪青、紫罗兰——仿佛有一道极光正在其后升起。在这斑斓的辉彩正中，有一处渐渐亮起来；众人揣测，那颗恒星——仙女座δ——此刻已升上了地平线。空气很快暖了起来。一见近旁那条溪流，几人都意识到自己渴得厉害。当然，那水未必能喝；但他们决定碰碰运气。那液体稠得出奇，乳白而不透明。味道略带咸涩；不过到底解了渴；他们也没有感到什么立时的不适。
 
-"现在该吃早饭了——要是找得到的话，"罗弗顿说，"我们什么都不缺，就缺食物、用具和燃料。"
+“现在该吃早饭了——要是找得到的话，”罗弗顿说，“我们什么都不缺，就缺食物、用具和燃料。”
 
-"我可不觉得待在原地能找到什么，"亚当斯说，"这么些个鬼地方，荒凉透了！走吧。"于是众人议论起该往哪个方向走。他们又在一团紫色苔藓之物上坐下，来决定这个重大问题。四面八方的景物都一样荒芜、一样凄凉；但最后他们决定沿着那条铅色溪流的水向走——它正是朝着那极光的方向流去。他们正要起身，屁股底下那团巨石之物竟忽然向上拱起。亚当斯一个跟头摔在地上，另外两人却够机灵，没遭同样的下场。他们惊跳着躲开；回头一看，只见那团庞然大物已从中裂开，仿佛被劈作两半，露出一个巨大的空腔，内壁覆着一层发白的物质，活像动物的胃的内壁。那物质不停地颤动，从中渗出一种黏稠的液体，像唾液，又像消化液。
+“我可不觉得待在原地能找到什么，”亚当斯说，“这么些个鬼地方，荒凉透了！走吧。”于是众人议论起该往哪个方向走。他们又在一团紫色苔藓之物上坐下，来决定这个重大问题。四面八方的景物都一样荒芜、一样凄凉；但最后他们决定沿着那条铅色溪流的水向走——它正是朝着那极光的方向流去。他们正要起身，屁股底下那团巨石之物竟忽然向上拱起。亚当斯一个跟头摔在地上，另外两人却够机灵，没遭同样的下场。他们惊跳着躲开；回头一看，只见那团庞然大物已从中裂开，仿佛被劈作两半，露出一个巨大的空腔，内壁覆着一层发白的物质，活像动物的胃的内壁。那物质不停地颤动，从中渗出一种黏稠的液体，像唾液，又像消化液。
 
 ===Original===
 "Heavens!" ejaculated Roverton. "Who ever dreamt of anything like that? Is it plant, animal, or both?"
@@ -176,7 +187,8 @@ He approached the mass, which gave no sign of movement apart from the trembling.
 A sharp stridulation, similar to the noises heard during the night, was now audible. Turning, the mutineers saw a most singular creature flying toward them. It was large as a Chinese teal, but presented the general appearance of an insect rather than a bird. It had four large, pointed, membranous wings, a fat grub-like body marked off into segments, a thin head with two black periscope-like attachments rising above it, a dozen long intricate antennae, and a greenish-yellow beak shaped like that of a parrot. The body and head were a loathsome verminous gray. The thing flew past Roverton and lit on the substance he had been inspecting. Crouching down on four short, rudimentary legs, it started to sip the fluid with its beak, trailing its wings as it did so. The fluid welled as if in waves, and the wings and body of the creature were soon glistening with slime. Presently it ceased to sip, its head sank in the fluid, it struggled feebly to free itself, and then lay still.
 
 ===Chinese===
-"老天！"罗弗顿脱口惊呼，"谁做梦梦见过这种东西？它到底是植物、动物，还是两者兼是？"
+
+“老天！”罗弗顿脱口惊呼，“谁做梦梦见过这种东西？它到底是植物、动物，还是两者兼是？”
 
 他朝那团物事走去，那东西除了颤动之外，没有任何动静的迹象。它显然是生了根，或是深深嵌在土里。他一靠近，那黏稠液体渗出得更猛了。
 
@@ -196,17 +208,18 @@ He led the way along the sluggish stream. As they went, they saw many more of th
 "Shall we go on?" Roverton had lowered his voice cautiously. "We're without weapons; and hell knows what we'll get into. We may find intelligent beings; but there's no means of knowing beforehand whether or not they will prove hostile."
 
 ===Chinese===
-"呃！"戴明说，"原来是这么回事。一种仙女座版的猪笼草，或者说捕蝇草。要是那些'苍蝇'都是这副模样，咱们可得拿网球拍来当蝇拍了。"
+
+“呃！”戴明说，“原来是这么回事。一种仙女座版的猪笼草，或者说捕蝇草。要是那些‘苍蝇’都是这副模样，咱们可得拿网球拍来当蝇拍了。”
 
 他正说着，又有三只那样的虫豸生物飞过，开始重演它们前者的举动与命运。它们一被牢牢困住，那毛茸茸的庞然之物便合拢起来，直到那白色的内壁再也看不见。它裂开的那道缝几乎看不出来；那东西又成了一团长着苔藓的巨石。叛变者们四下一看，只见其余几团紫色的物事也都裂开了，正等着它们的猎物。
 
-"那些东西要吞下一个人，可太容易了，"罗弗顿沉吟道，"我可不想被它们哪一个逮住。要是有路可走，咱们赶紧离开这儿。"
+“那些东西要吞下一个人，可太容易了，”罗弗顿沉吟道，“我可不想被它们哪一个逮住。要是有路可走，咱们赶紧离开这儿。”
 
 他领着众人沿着那条迟缓的溪流走去。一路行去，他们又看见许多那种巨大的飞虫，那些虫子显然并不把他们放在眼里。走出几百码后，罗弗顿差点踩在一条黑色的生物上——它形如一条巨大的盲蛇蜥，正从溪边爬开去。它足有三英尺长。它的动作迟钝至极，几人怀着厌恶的战栗从它身旁经过，因为这东西比蛇和虫都更为可憎。
 
-"那是什么？"罗弗顿停下脚步，侧耳倾听。其余两人也停下，凝神细听。他们都听见了沉闷的、被捂住了似的敲击声，来自雾中不可测的远处。那声音重复得颇有节奏，但时断时续。它一停下，便有一阵尖锐的、尖细的、嘈杂的啁啾。
+“那是什么？”罗弗顿停下脚步，侧耳倾听。其余两人也停下，凝神细听。他们都听见了沉闷的、被捂住了似的敲击声，来自雾中不可测的远处。那声音重复得颇有节奏，但时断时续。它一停下，便有一阵尖锐的、尖细的、嘈杂的啁啾。
 
-"还要往前走吗？"罗弗顿谨慎地压低了嗓门，"咱们手无寸铁；天知道会撞上什么。我们也许会遇上智慧的生灵；但事先无从知道他们是否会怀有敌意。"
+“还要往前走吗？”罗弗顿谨慎地压低了嗓门，“咱们手无寸铁；天知道会撞上什么。我们也许会遇上智慧的生灵；但事先无从知道他们是否会怀有敌意。”
 
 ===Original===
 Before his companions could answer, the fog parted and revealed a singular spectacle. No more than a hundred yards down the stream, a dozen pygmy-like beings, about two feet in height, were gathered around one of the purple masses. With instruments whose general form suggested knives and axes, they were cutting away the moss-like integument from the mass and hewing great slabs of the white fleshy material within. Even at that distance, it could be seen that the mass was quivering convulsively, as if it felt their blows.
@@ -246,17 +259,18 @@ The pygmies seemed to have arrived at a definite decision. They waved their weap
 "They're herding us like cattle!" Roverton cried.
 
 ===Chinese===
-"老天！"罗弗顿喊道，"我们要是有象枪和自动手枪就好了！"
+
+“老天！”罗弗顿喊道，“我们要是有象枪和自动手枪就好了！”
 
 那些侏儒勒住了坐骑，一面用他们那圆滚滚的眼珠盯着这几个地上来的生灵，一面兴奋地叽里呱啦。他们所发的声音，几乎非人的声带所能模仿。
 
-"姆拉！姆拉！克努尔普！昂克拉！赫卡！尔凯！尔普艾！"他们彼此喋喋不休。
+“姆拉！姆拉！克努尔普！昂克拉！赫卡！尔凯！尔普艾！”他们彼此喋喋不休。
 
-"我猜，我们之于他们的新奇劲儿，恐怕不下于他们之于我们，"亚当斯说道。
+“我猜，我们之于他们的新奇劲儿，恐怕不下于他们之于我们，”亚当斯说道。
 
 那些侏儒似乎已拿定了主意。他们挥动武器，啁啾了几声，他们的蜥蜴坐骑便兜了个半圆，转到叛变者的上游一方。它们逼上前去，侏儒们用加重过的刀和戟朝前指点，仿佛在命令这些人走在前面。除了服从，别无他法，因为那些蜥蜴怪物一凑近，便张开如钟乳石与石笋之穴那般獠牙密布的大嘴。罗弗顿他们不得不以马拉松般的步速赶路，才能走在它们前头。
 
-"他们把我们当牲口赶呢！"罗弗顿喊道。
+“他们把我们当牲口赶呢！”罗弗顿喊道。
 
 ===Original===
 When they came abreast of the purple-covered mass which the pygmies had been hewing into slabs, a halt was made and the slabs were loaded into large panniers which were then attached to the backs of the monsters by means of a curious harness that looked as if it were wrought of animal intestines. The men were herded in the center of the cavalcade while this work was going on. There was no possible escape; and they resigned themselves with as much scientific calm as they could muster.
@@ -266,11 +280,12 @@ After the loading had been accomplished, the pygmies resumed their advance along
 The landscape grew barer and even more desert-like in its character as Roverton and his companions stumbled onward before the gaping maws of the monsters. There were no more of the insect-devouring shaggy masses, nor even insects themselves nor any other forms of life. The plain was like a vast level of dried primordial ooze, or the bed of some vanished ocean.
 
 ===Chinese===
+
 走到与那团紫色之物齐平之处——侏儒们先前正是在其上劈砍成块的——队伍停下，那些肉块被装进大驮篮，再用一种看着像是用动物肠子编成的古怪挽具，系到怪物的背上。装货的时候，几人被赶在队伍中央圈着。逃跑是不可能的了；他们便以所能装出的科学家式的镇定，听天由命。
 
 装载完毕，那些侏儒沿溪继续前进，把俘虏赶在前头。雾此时已开始升起、消散，在一带锯齿状远峰的地平线之上的低空，露出一轮昏黄的恒星，比我们的太阳略大。走出约莫一英里，河流骤然拐弯，蜿蜒穿过那片荒凉的平原，朝一片大湖或大海流去——那片水域以一片朦胧的紫色，铺满了远方的天际。在此，队伍离开了溪流，押着俘虏朝远山行去。
 
-罗弗顿与同伴在怪物们大张的巨口之前踉跄前行，景物愈来愈荒秃，愈发像一片不毛的沙漠。再不见那些吞噬虫豸的毛茸茸之物，连虫豸本身也见不着了，更无其他生命的形迹。这片平原理如一片干涸的太古软泥的广阔平地，又或是某片业已消失的汪洋的海床。
+罗弗顿与同伴在怪物们大张的巨口之前踉跄前行，景物愈来愈荒秃，愈发像一片不毛的沙漠。再不见那些吞噬虫豸的毛茸茸之物，连虫豸本身也见不着了，更无其他生命的形迹。这片平原宛如一片干涸的太古软泥的广阔平地，又或是某片业已消失的汪洋的海床。
 
 ===Original===
 Hunger and weariness assailed the men. They were driven ever onward at a merciless, unremitting pace, till they panted for breath and their muscles grew leaden with fatigue. Hours seemed to pass; but the dim sun rose no higher above the horizon. It swung in a low arc, like the sun of sub-polar lands. The mountains drew no nearer, but receded on the vast vague skies.
@@ -292,9 +307,10 @@ Now they were driven along a ravine in which ran a rapid stream. The ravine grew
 The members of the cavalcade dismounted and proceeded to unload the panniers with the assistance of the others. The slabs of fleshy white substance were piled on the ground beside several large flat mortars of stone. When the unloading was completed, the pygmies laid some of the slabs in these mortars and began pounding them with heavy pestles. They made signs to the men, enjoining them to do likewise.
 
 ===Chinese===
+
 此刻他们被赶着沿一道沟壑前行，沟中淌着一条湍急的溪流。沟壑愈来愈深；陡直的崖壁，高达百英尺乃至更高，从两侧将它夹峙。绕过一个急弯，几人看见前方有一片宽阔的平滩，滩上方的崖壁上，排着好几层洞穴的洞口，以及凿在石上的小阶。数十名与他们俘获者同种的侏儒，聚在下层洞穴的入口之前。一见这支队伍及其俘虏，他们中间便响起一阵热闹的叽喳声。
 
-"穴居人，"罗弗顿喊道，顾不得一身疲惫，仍感到一个科学家那份热切的兴味。他和同伴旋即被侏儒们围住，其中几个，凑近细看，似乎与先前所遇者是不同的性别。还有几个婴孩，最小的比豚鼠大不了多少。
+“穴居人，”罗弗顿喊道，顾不得一身疲惫，仍感到一个科学家那份热切的兴味。他和同伴旋即被侏儒们围住，其中几个，凑近细看，似乎与先前所遇者是不同的性别。还有几个婴孩，最小的比豚鼠大不了多少。
 
 队伍里的人翻身下坐骑，在旁人协助下卸下驮篮。那白色的肉质物一块块码在几副巨大的石制平底臼旁的地上。卸完之后，侏儒们把几块肉料放进这些臼里，用沉重的杵捣了起来。他们朝几人打手势，示意他们也照样做。
 
@@ -306,7 +322,8 @@ When all the mortars were full of paste, the pygmies began to devour it without 
 The paste had a saline flavor and vaguely resembled a mixture of sea-fish with some nutritious root-vegetable. It was quite palatable on the whole; and it served to allay the pangs of hunger in a fairly satisfactory manner. At the end of the meal a sort of fermented beverage, yellow-green in color, was brought out in shallow vessels of earthenware. The taste was disagreeable and very acrid; but all fatigue disappeared after a few sips; and the mutineers were able to survey their situation with new hopefulness and courage.
 
 ===Chinese===
-"我猜这东西是用来吃的，"亚当斯推测道，"没准是这些生灵赖以为生的口粮。"他与同伴们各拣了一根杵，开始捣起其中一块肉料。那物质很容易便被捣成了细腻的、乳脂般的糊。它散发一股辛辣的气味，倒远谈不上难闻；尽管勾起某些极为可憎的回忆，三人还是意识到自己饿得厉害。
+
+“我猜这东西是用来吃的，”亚当斯推测道，“没准是这些生灵赖以为生的口粮。”他与同伴们各拣了一根杵，开始捣起其中一块肉料。那物质很容易便被捣成了细腻的、乳脂般的糊。它散发一股辛辣的气味，倒远谈不上难闻；尽管勾起某些极为可憎的回忆，三人还是意识到自己饿得厉害。
 
 所有的臼都盛满了糊，那些侏儒便不再讲究什么礼数，动手吃了起来——不仅用带蹼的手，还用那能抓握的长鼻，把那东西送进他们那两张嘴里。他们朝几人打手势，示意他们也吃。
 
@@ -336,11 +353,12 @@ They awoke with the sound of myriad cheepings and chatterings outside their cave
 Apparently at a word of command, the guards approached the cavern-mouth and motioned the men to come forth. They obeyed. Platters full of the white paste and cups of a sweetish ebon-black beverage were set before them; and while they ate and drank, the whole assemblage looked on in silence. Somehow, there seemed to be a change in the attitude of the pygmies; but the nature of the change, or what it might portend, was beyond surmise. The whole proceeding was extremely mysterious and had almost the air of some sinister sacrament. The black beverage must have been mildly narcotic, for the men began to feel as if they were drugged. There was a slight deadening of all their senses, though their brain-centers remained alert.
 
 ===Chinese===
+
 他们是被窟外黎明的苍白雾气里、成千上万的啁啾与叽喳之声吵醒的。
 
-"听着像开大会，"罗弗顿一边朝洞口爬去，一边揣测。他往外一瞧，只见百来个侏儒——其中半数想必来自另一个聚落——聚在溪岸上，似在进行一场热烈的辩论。他们全都用那圆滚滚的眼珠，朝叛变者们所住的那口洞望着。他们的言语、神情、手势，都与人类所熟悉的一切相去甚远，无从揣度他们辩论的走向或要旨，也无从知晓他们正要达成的决定究竟是友善，还是怀有敌意。
+“听着像开大会，”罗弗顿一边朝洞口爬去，一边揣测。他往外一瞧，只见百来个侏儒——其中半数想必来自另一个聚落——聚在溪岸上，似在进行一场热烈的辩论。他们全都用那圆滚滚的眼珠，朝叛变者们所住的那口洞望着。他们的言语、神情、手势，都与人类所熟悉的一切相去甚远，无从揣度他们辩论的走向或要旨，也无从知晓他们正要达成的决定究竟是友善，还是怀有敌意。
 
-"他们让我浑身发毛，"戴明说，"我们根本不知道他们是要吃了我们，还是要选我们当部落的神。"
+“他们让我浑身发毛，”戴明说，“我们根本不知道他们是要吃了我们，还是要选我们当部落的神。”
 
 仿佛奉了一声号令，守卫们走到洞口，示意几人出来。他们照办了。一盘盘盛满白色糊状物的盘子、一杯杯甜兮兮的乌黑饮料，摆在他们面前；在他们吃喝之际，全体人众都默不作声地看着。不知怎的，那些侏儒的态度似乎有所改变；可这改变的性质，或它所预示的究竟是什么，却无从揣度。整个过程极为诡秘，几乎有一种不祥的圣礼的意味。那黑色的饮料想必带一点麻醉性，因为几人开始觉得自己像是被下了药。他们所有的感官都微微迟钝下来，脑中的中枢却仍保持着警觉。
 
@@ -352,11 +370,16 @@ Soon the bank grew narrower and the walls above more precipitous. The foothold n
 The three hesitated as they neared the cavern. What fate was before them they could not conjecture; but their sense of alarm and disquietude increased. They looked back and saw that the foremost lizard-thing was close upon them, yawning more horribly than the black cave in front. They thought of leaping into the stream; but the headlong torrent was full of sharp rocks; and a roaring from beyond the cliff betokened the nearness of a waterfall. The walls above the path were impossible to climb; so they entered the cavern.
 
 ===Chinese===
-"我不喜欢这光景，"罗弗顿喃喃道。他和其余人都感到一种愈来愈甚的不安，却说不出什么确切的缘故。当那三头蜥蜴怪物——后面又跟了两头同类的——重新出现在溪岸上时，他们更不得安心了。怪物身上都有持械的侏儒骑着，他们一逼近，便打手势要这几人在他们行进的队伍之前领路。叛变者们朝下游走去，骑马的守卫和全体人众都跟在后头。
+
+“我不喜欢这光景，”罗弗顿喃喃道。他和其余人都感到一种愈来愈甚的不安，却说不出什么确切的缘故。当那三头蜥蜴怪物——后面又跟了两头同类的——重新出现在溪岸上时，他们更不得安心了。怪物身上都有持械的侏儒骑着，他们一逼近，便打手势要这几人在他们行进的队伍之前领路。叛变者们朝下游走去，骑乘怪兽的守卫和全体人众都跟在后头。
 
 不久溪岸变窄，头顶的崖壁愈发陡峭。落脚之处窄成一条仅一码宽的小径，一旁的溪水以阴沉的凶猛奔涌而下，一连串湍急的险滩泛着金黄的泡沫。绕过崖壁一处拐弯，几人看见溪岸尽头是一口巨大的洞口。再往前，崖壁便从激流之上笔直拔起。
 
 三人走到洞口附近，迟疑起来。前方等着他们的是什么命运，他们无从揣测；但警觉与不安却愈来愈甚。他们回头一望，只见最前头那头蜥蜴怪物已逼到近前，张着的巨口比前面那黑洞还更可怖。他们想跳进溪里；可那飞泻的激流满是尖石；崖壁那一边传来的轰响，表明一道瀑布就在近处。小径上方的崖壁又是无法攀援的；于是他们走进了那口洞穴。
+
+### IV / IV
+
+#### The Brink of Doom / 厄运之渊
 
 ### IV / IV
 
@@ -374,13 +397,14 @@ The draft of dank, mephitic air grew stronger. The smell of stagnant, sunless wa
 The floor of the cavern began to slope downward. Step by step the descent steepened like some infernal chute, till the mutineers could hardly keep their footing in the dark.
 
 ===Chinese===
+
 这地方与侏儒们所居的洞穴截然不同，相当宽敞，几人无须时时弯腰。可他们被方才的日光晃得眼盲，在一片漆黑中摸索前行，绊在石头上，撞上蜿蜒的洞壁。一股阴寒、秽浊的气息，如地底的阴风，从洞穴深处扑来；其中一头怪物正贴在他们脚后喘息。他们什么也看不见，什么也拿不准；却不得不往前走，不知下一步会不会把他们送进某个可怖的深坑或无底的深渊。一种诡异的凶险之感，一种怪诞的、非人的恐怖，一分一厘地向他们逼来。
 
-"这地方黑得跟冥府的煤窖似的，"罗弗顿打趣道。其余几人强自笑了笑，尽管他们的神经早已被阴森的预感与不测绷得紧紧的。
+“这地方黑得跟冥府的煤窖似的，”罗弗顿打趣道。其余几人强自笑了笑，尽管他们的神经早已被阴森的预感与不测绷得紧紧的。
 
 那股阴湿、瘴疠的气流愈发强劲。积滞的、终年不见天日的、躺在某处不可测的深处的死水之臭，与一股令人作呕的恶臭——如同蝙蝠盘踞的地下墓穴，或是肮脏的兽穴——在几人鼻中搅在一起。
 
-"呸！"戴明嘟囔道，"这比戈贡佐拉奶酪和狐狸肠子凑一块儿还糟。"
+“呸！”戴明嘟囔道，“这比戈贡佐拉奶酪和狐狸肠子凑一块儿还糟。”
 
 洞穴的地面开始向下倾斜。一级一级地，那下行如同一道通往地狱的滑槽，愈来愈陡，叛变者在黑暗里几乎立不住脚。
 
@@ -404,9 +428,10 @@ The three men stood on the brink above the pool and looked about hem. They could
 "Good Lord! What is that?" Roverton had noticed a change in the waters, an odd glimmer that came from beneath their surface as if a drowned moon were rising within them. Then the dead calm of the pool was broken with a million spreading ripples, and a vast head, dripping with loathsome luminescence, upreared from the waters. The thing was seven or eight feet wide, it was hideously round and formless and seemed to consist mainly of gaping mouths and glaring eyes all strewn together in a mad chaos of malignity and horror. There were at least five mouths, each of them large enough to devour a man at one swallow. They were fangless, and elastically distensible. Scattered among them, the eyes burned like satanic embers.
 
 ===Chinese===
-"看来这是最后一章的最后一页了。"罗弗顿此刻正俯视着潭水。其余几人顺着他的目光望去。在洞壁幽蓝的辉光之下，那水昏暗、死寂、呆滞、毫无光泽，像是已经沉睡或死去数千年之物；水面升腾的恶臭，更暗示着漫长的、缓缓腐烂的岁月。
 
-"老天爷！那是什么？"罗弗顿发觉潭水起了变化——一种古怪的微光从水面之下透出，仿佛一轮溺水的月亮正自水底升起。随即，那死寂的潭面被百万圈扩散的涟漪打破，一颗硕大的头颅——淌着可憎的荧光——自水中矗起。那东西足有七八英尺宽，圆得骇人，没有定形，似乎主要便由一张张豁开的大嘴和一只只怒瞪的眼睛构成，全乱糟糟地堆在一起，是一团恶意与恐怖的疯狂混沌。那上面至少有五张嘴，每张都大得足以一口吞下一个人。它们无牙，却极富弹性地能撑开。眼睛零落其间，如撒旦的余烬般灼灼燃烧。
+“看来这是最后一章的最后一页了。”罗弗顿此刻正俯视着潭水。其余几人顺着他的目光望去。在洞壁幽蓝的辉光之下，那水昏暗、死寂、呆滞、毫无光泽，像是已经沉睡或死去数千年之物；水面升腾的恶臭，更暗示着漫长的、缓缓腐烂的岁月。
+
+“老天爷！那是什么？”罗弗顿发觉潭水起了变化——一种古怪的微光从水面之下透出，仿佛一轮溺水的月亮正自水底升起。随即，那死寂的潭面被百万圈扩散的涟漪打破，一颗硕大的头颅——淌着可憎的荧光——自水中矗起。那东西足有七八英尺宽，圆得骇人，没有定形，似乎主要便由一张张豁开的大嘴和一只只怒瞪的眼睛构成，全乱糟糟地堆在一起，是一团恶意与恐怖的疯狂混沌。那上面至少有五张嘴，每张都大得足以一口吞下一个人。它们无牙，却极富弹性地能撑开。眼睛零落其间，如撒旦的余烬般灼灼燃烧。
 
 ===Original===
 One of the lizard-monsters had crawled forth on the shelf. Scores of the pygmies were crowding beside and behind it, and some of them now advanced till they were abreast of the men. They stared down at the fearsome thing in the pool and made uncouth gestures and genuflections with heads, hands and long prehensile trunks, as if they were invoking or worshiping it. Their shrill voices rose in a rhythmically wavering chant.
@@ -420,11 +445,12 @@ The ledge was not thronged with pygmies; and the lizard-monster had pushed forwa
 The ceremony performed by the pygmies came to an end, their genuflections and chantings ceased, and all turned their eyes in a simultaneous unwinking stare on the mutineers. The four who were mounted upon the lizard-creature gave vent in unison to a single word of command.
 
 ===Chinese===
+
 其中一头蜥蜴怪物已爬上了石台。数十个侏儒挤在它身旁和身后，其中几个这时走上前来，直走到与几人齐平。他们俯视着潭中那可怖之物，用头颅、双手和能抓握的长鼻做着粗陋的手势与屈膝礼，仿佛在向它祝祷、膜拜。他们尖厉的嗓音升起，化作一种有节奏地起伏的吟唱。
 
 几人几乎被恐怖惊得呆住了。那渊中的生物，远非地上的任何传说或噩梦所能企及。而侏儒们所献上的那套膜拜之礼，更是令人难以置信地可憎。
 
-"那东西是他们的神，"罗弗顿喊道，"他们多半是要拿我们去祭它。"
+“那东西是他们的神，”罗弗顿喊道，“他们多半是要拿我们去祭它。”
 
 石台上挤满了侏儒；那蜥蜴怪物更逼上前来，逼得三人只能挤在渊边它身子弯成的新月般的弧形里，再无转身之地。
 
@@ -432,11 +458,14 @@ The ceremony performed by the pygmies came to an end, their genuflections and ch
 
 #### Into the Stream! / 投入急流！
 
+#### Into the Stream! / 投入急流！
+
 ===Original===
 "*Ptrahsai!*" The monster opened its maw and pushed forward with its squat jowl. Its horrible teeth were like a moving portcullis. Its breath was like a fetid wind. There was no time for terror, and no chance to resist: the men tottered and slipped on the narrowing verge, and toppled simultaneously into space. In his fall Roverton clutched automatically at the nearest of the pygmies, caught the creature by its trunk, and bore it along as he hurtled through the air. He and his companions plunged with a huge splash into the pool and sank far below the surface. With a concerted presence of mind they all came up as dose to the cavern-wall as they could and began to look for possible footholds. Roverton had not lost his grip on the pygmy. The creature howled ferociously when its head came above the water, and tried to claw him with its long toenails.
 
 ===Chinese===
-"普特拉赛！"那怪物张开大口，以矮胖的下巴往前一拱。它那可怖的獠牙，如同一道移动的铁闸。它的气息如一阵秽臭的风。惊恐都来不及，反抗更无机会：几人在那愈收愈窄的边沿上摇晃、打滑，同时跌进了半空。罗弗顿在坠落中本能地一把抓住最近的那个侏儒，攥住了那生物的长鼻，连同它一起朝下坠落。他与同伴们"扑通"一声巨响栽进潭里，没入水下深处。凭着一种不约而同的镇定，他们一齐尽量贴近洞壁浮上来，开始寻找可能落脚之处。罗弗顿仍紧攥着那侏儒没放。那生物的头一露出水面，便凶狠地嚎叫，想用长长的脚爪抓他。
+
+“普特拉赛！”那怪物张开大口，以矮胖的下巴往前一拱。它那可怖的獠牙，如同一道移动的铁闸。它的气息如一阵秽臭的风。惊恐都来不及，反抗更无机会：几人在那愈收愈窄的边沿上摇晃、打滑，同时跌进了半空。罗弗顿在坠落中本能地一把抓住最近的那个侏儒，攥住了那生物的长鼻，连同它一起朝下坠落。他与同伴们“扑通”一声巨响栽进潭里，没入水下深处。凭着一种不约而同的镇定，他们一齐尽量贴近洞壁浮上来，开始寻找可能落脚之处。罗弗顿仍紧攥着那侏儒没放。那生物的头一露出水面，便凶狠地嚎叫，想用长长的脚爪抓他。
 
 ===Original===
 The precipice was bare and sheer from the water's edge, with no visible break anywhere. The men swam desperately along it, searching for an aperture or a ledge. The thing of mouths and eyes had begun to move toward them, and they felt sick with terror and repulsion at the sight of its slow, phosphorescent gliding. There was a damnable deliberation, a dreadful leisureliness in its motion, as if it knew that there was no way in which its victims could evade the elastic yawning of those five abominable mouths. It approached, till the cavern-wall beside the swimmers grew brighter with the foul effulgence of its looming head. They could see beneath and behind the head the distorting glowing of a long, formless body submerged in the black abysses of the pool.
@@ -498,15 +527,16 @@ A faint laughter greeted the jest.
 "Well," put in Deming, "we're getting a free ride, anyhow—for once we're not having to walk, run or swim."
 
 ===Chinese===
+
 他们完全被震懵了，在那皮囊秽臭的黑暗里胡乱摸索，又感到那怪物拔起身子冲向云霄，便一个一个被摔作一堆，趴倒在地。身下有些鳗鱼般的东西在蠕动；他们呼吸着一团令人窒息的恶臭。他们什么也看不见；可他们所卧的幽暗并非全然的漆黑，因为那囊壁颇为透光，透出一种血色的黄昏。他们听得见皮革之翼响亮的扑打，感觉得到它有节奏的搏动；当他们正竭力让自己习惯这独一无二的处境时，他们感到自己正被载着，在高空作天旋地转的飞行。头一个开口的是罗弗顿。
 
-"这真是没法说的窘境！连写小说的也不敢这么想象。我猜这怪物在哪儿有个窝，正把我们叼回家，给它的小崽子或是配偶当口粮。"
+“这真是没法说的窘境！连写小说的也不敢这么想象。我猜这怪物在哪儿有个窝，正把我们叼回家，给它的小崽子或是配偶当口粮。”
 
-"要不，"亚当斯提议道，"是攒了一堆活肉，要找个地方去补它的维生素。"
+“要不，”亚当斯提议道，“是攒了一堆活肉，要找个地方去补它的维生素。”
 
 一声微弱的笑声回应了这玩笑。
 
-"嘿，"戴明插嘴道，"好歹是搭了趟免费车——这一回，咱们总算不用走、不用跑、也不用游了。"
+“嘿，”戴明插嘴道，“好歹是搭了趟免费车——这一回，咱们总算不用走、不用跑、也不用游了。”
 
 ===Original===
 Time passed in a doubtful, confused way. The beating of the wings had died to a swish of rushing air as about the unflapping level of flight of some giant vulture or bird of prey. Still there was the sense of prodigious speed, of horizon on horizon left behind, of plains and waters and mountains slipping away beneath in a swift recession.
@@ -572,15 +602,16 @@ They were dimly aware of multiform mouths that gaped or puckered in the air besi
 At length the light grew stronger and the men perceived that they were approaching the jungle's edge. The last of the plant-krakens gave them a vehement fling with its great arms, and the steaming soil of a flat, treeless plain hovered and reeled before them as they fell unconscious in the open sunlight.
 
 ===Chinese===
+
 两人不敢去看他们昔日同伴的尸体。他们又恶心、又因疲惫与恐怖而筋疲力尽，趴在地上动弹不得。过了一会儿，他们感到那些触手又把他们缠住了；可这一回他们没有被拖向正中那张嘴，而是被举起、拖走，朝着那植物克拉肯身后那一片异形之物而去。在那里，别的活生生的草木用它们柔韧的蛇形肢体抓住了他们，把他们一路拖过丛林。
 
 他们朦胧地感觉到身旁空中那些豁开或噘起的、形形色色的嘴，感觉到那些触须般的卷须在摇曳、摸索，看见那些张着镖枪般尖刺的、蓄势待发的枝条，看见那些朱红的、约一厄尔宽的、裂着舌头、滴下毒蜜的花。四面八方，他们都听见被这些魔性草木所困的动物的哀号、嘶叫或嘶嘶，看见那些张开着整个吞下猎物的嘴，或是像吸血鬼的嘴唇那样附着上去的吸盘。然而在这一片跨恒星草木的恐怖与可怖之中，两人却安然无恙、毫发无伤地通过，被从一圈致命的缠绕拖向又一圈致命的缠绕，从一张死网拖向又一张死网，穿过这难以想象的树林。仿佛所有这些食肉的、致命之物，都已得到告诫，知道他们不可食，于是把他们推开。
 
 终于，光线强了起来，两人发觉自己正接近丛林的边缘。最后一棵植物克拉肯用它的巨臂把他们狠狠一摔，一片平坦无树的平原上那蒸腾的泥土，在他们眼前摇晃、打转，他们便在这敞亮的阳光里失去了知觉。
 
-## VI / VI
+### VI / VI
 
-The Great Plain / 广袤平原
+#### The Great Plain / 广袤平原
 
 ===Original===
 Roverton was the first to recover his senses. Feeling very weak and dizzy, with blurred thoughts and vision, he tried to sit up, and fell back helplessly. Then as his eyes and brain began to clear, a little strength returned to him, and a second effort was more successful. His first thought was of his comrade, for whom he now looked. Deming still lay where he had fallen, in a prone and sprawling posture.
@@ -600,11 +631,12 @@ Roverton managed to stand up. He tottered like a fever-patient, and could scarce
 "Damned if I know," shrugged Roverton. "But I move that we get as far as possible from that beastly jungle." Neither he nor Deming could bear to think of Adams' fate or the abominable things they had seen and heard and felt. The whole experience was unendurable to human nerves, and revulsion sickened the two men as the memory of it arose on the threshold of their brains. Resolutely they turned their backs to the carnivorous forest, and staggered away toward the dim and fuming horizon with its banners of rainbow splendor.
 
 ===Chinese===
+
 罗弗顿总算站了起来。他像个发高烧的病人似的踉踉跄跄，几乎立不住脚。他嘴里干得冒火，被一种吞噬一切的渴所煎熬；脑袋也如一面被擂响的鼓那样突突直跳。他看见不远处有一汪水，便朝它走去，可走到最后只好手脚并用爬完。他喝了一通，那黑色、微苦的液体竟让他精神一振，清爽得出奇。他把帽子（过去两天历尽种种变故，他不知怎的竟还留着它）装满水，回到同伴身边——这一回他直着身子走——把水洒了些在戴明脸上。戴明动了动，睁开了眼。不多时他便把帽里剩下的水喝了，又勉强站起来走了几步。
 
-"嗳，节目单上下一项是什么？"他问道。嗓音沙哑而虚弱，却有种不屈的豪迈。
+“嗳，节目单上下一项是什么？”他问道。嗓音沙哑而虚弱，却有种不屈的豪迈。
 
-"我要是知道才见鬼了，"罗弗顿耸耸肩，"不过我提议，咱们离那片可恶的丛林越远越好。"无论是他还是戴明，都不忍去想亚当斯的下场，也不忍去想他们所看见、听见、感到的那些可憎之事。这整番经历，对人的神经而言已不可承受，当它的记忆在脑际浮现，一阵反胃便让两人作呕。他们决然背对那食肉的森林，朝着那朦胧、冒着烟气、飘扬着彩虹般灿烂旌旗的地平线，踉跄而去。
+“我要是知道才见鬼了，”罗弗顿耸耸肩，“不过我提议，咱们离那片可恶的丛林越远越好。”无论是他还是戴明，都不忍去想亚当斯的下场，也不忍去想他们所看见、听见、感到的那些可憎之事。这整番经历，对人的神经而言已不可承受，当它的记忆在脑际浮现，一阵反胃便让两人作呕。他们决然背对那食肉的森林，朝着那朦胧、冒着烟气、飘扬着彩虹般灿烂旌旗的地平线，踉跄而去。
 
 ===Original===
 The landscape through which they now wandered was like the bottom of a newly dried ocean. It was one vast level of reeking clay, of a peculiar consistency, which yielded a little like rubber or some resilient fabric beneath their feet, without breaking through. The sensation afforded by treading upon it was uncanny and disconcerting. At every step they fully expected to sink down in some bog or quicksand. They realized why they had not suffered any contusions or broken bones when the living trees had hurled them forth with such irresistible violence.
@@ -626,11 +658,12 @@ The vapors parted in the oblique rays of the sun. Not far ahead, Roverton and De
 Both of them peered with considerable caution and trepidation at the foremost trees and plants. These were similar in type to the monstrosities of the jungle; but they were more sparse and scattered; and somehow there was a difference. When Deming and Roverton approached them the nature of the difference became manifest. The ophidian branches dropped and trailed on the ground, and were strangely still and unmoving. Seen closer at hand, they were withered and mummified. It was evident to these scientists that the trees had long been dead.
 
 ===Chinese===
+
 水汽在斜阳里散开。前方不远处，罗弗顿和戴明此时看见一处低矮的、桌面般的高地。乍看之下，它便像一座岛屿；待他们走近，它所显露的特征更表明它确曾是一座岛，而它周围的平原，在不很久远的年代，曾是一片浅海的海床。它山脚的土里有波浪的印痕；与平原的一毛不拔截然不同，它那长长的、起伏的坡上散布着巨石和树形之物；在它宽阔平坦的顶上，还看得见几段倾颓的墙垣和独石柱，属一种异界的建筑。
 
-"且看一些仙女座的考古，"罗弗顿指着废墟评论道。
+“且看一些仙女座的考古，”罗弗顿指着废墟评论道。
 
-"还不止，还有更多植物学，"戴明补了一句。
+“还不止，还有更多植物学，”戴明补了一句。
 
 两人都怀着相当的小心与不安，打量着最前面的那些树木与草木。它们与丛林里的那些怪物同类；可更为稀疏、更为零落；而且，总有些不一样。待戴明和罗弗顿走近，那不一样的性质便显了出来。那些蛇形的枝条垂落到地上拖曳着，出奇地静止不动。凑近一看，它们都干枯了，皱缩如木乃伊。这两位科学家一看便知，这些树早已死去多时。
 
@@ -642,7 +675,8 @@ The soil of the hill, a sort of grey and purple marl, was firm beneath their fee
 Circled about with rows of the dead plant-monsters, there stood in the center of the summit the strange ruins that Roverton and Deming had descried from below. They gleamed in the light with a dull luster, and appeared to be made of some foreign stone that was heavily impregnated with metal. They were apparently the remnants of several immense buildings, and bore the marks of some awful cataclysm that had carried away their superstructures and even much of the floor-work and foundations. One of the walls retained a doorway that was oddly high and narrow and was wider at top than at bottom. Also, there were some queer windows close to the ground. The men wondered at the physical characteristics of the race that had reared such edifices. From a human standpoint everything about the ruins was architecturally abnormal.
 
 ===Chinese===
-罗弗顿怀着厌恶，折断了其中一条下垂触手的末端。它很容易便"啪"地一声断了；他发觉自己能用手指把它捻成细粉。明白这里没什么可惧的了，他和戴明便朝那一片奇异的废墟爬上坡去。
+
+罗弗顿怀着厌恶，折断了其中一条下垂触手的末端。它很容易便“啪”地一声断了；他发觉自己能用手指把它捻成细粉。明白这里没什么可惧的了，他和戴明便朝那一片奇异的废墟爬上坡去。
 
 那山的土，是一种灰紫色的泥灰岩，踩在脚下十分坚实。他们登上山顶时，那轮将沉的太阳，正开始隐到一线远崖之后——那一线远崖，如同一片大陆的脊梁，从平原上升起。
 
@@ -654,13 +688,14 @@ Roverton approached one of the monoliths. It was square in shape, was forty feet
 The men were too worn out with their herculean ordeals to devote much time and energy to speculation of this order. They found a sheltered place in the angle of one of the walls, and sat down. Perforce they had eaten nothing since the food provided by the pygmies at early dawn; and seemingly there was no immediate prospect of finding any. They were desperate and there seemed no hope to lighten the depression that closed in about these doomed men.
 
 ===Chinese===
+
 罗弗顿走到其中一根独石柱前。它呈方形，高四十英尺，直径七英尺，先前显然更高，因为顶端在骤然折断之处，断裂参差、犬牙交错。它是用与那些墙垣相同的材料所造。柱身上绕着一系列浮雕，其间夹杂着一栏栏象形文字的字形。浮雕所刻的，是一种形貌古怪的生物，生着又长又细的躯干，两端各以许多多节的肢体作结。这些生物的头——或貌似头之物——长在躯干的下端，生着两张嘴，位于一双成排的眼睛之上。耳状的附肢从下巴垂下。下肢末端是鸟爪，上肢末端则是宽宽的、伞形的蹼膜，其用途无从揣测。罗弗顿招呼戴明注意这些图形，惊叹不已。这些生物究竟代表一个业已灭绝的种族，还是它们原型仍可在这一古怪的世界里寻得，自是一个无解的问题。可几人觉得，这一谜团也很快就会解开。它会被解开——不管他们乐不乐意。
 
 几人被那些九死一生的磨难折腾得太疲乏了，已无多少时间与精力来作这等推测。他们在一堵墙的拐角处寻得一个避风之处，坐了下来。自黎明时分侏儒所给的食物之后，他们便没吃过东西；而眼前，似乎也没有立即找到食物的希望。他们绝望了，那笼罩着这几个在劫难逃之人的沮丧，仿佛再也无望驱散。
 
-## VII / VII
+### VII / VII
 
-Volmar Again! / 沃尔马重现！
+#### Volmar Again! / 沃尔马重现！
 
 ===Original===
 The sun had gone down, leaving an erubescent twilight that stained the soil, the ruins and the dead trees as with a deepening tide of blood. A preternatural silence prevailed—a silence fraught with the sense of foreign mystery, the burden of ultramundane antiquity that clung to those strange ruins. The men lay down and began to doze.
@@ -676,6 +711,7 @@ Roverton sprang to his feet and broke off a bough from one of the trees. This he
 While Deming waved his ineffectual weapon at the hesitating army Roverton broke off more of the dead, tentacle-like boughs, piled them, and crushed others into a heap of fine dust with his heel. Then, in the twilight, he found two small fragments of the metallic stone from which the buildings had been wrought; and striking the fragments together, he obtained a spark which fell into the dust-pile and ignited it. The stuff was highly combustible, for in less than a minute the heap of boughs was burning brightly. Terrified by the blaze, the insects fell back; and their stridulation soon diminished and sank away in the distance.
 
 ===Chinese===
+
 太阳已经落了下去，留下一抹赤红的暮光，把土壤、废墟和枯死的树木都染了，如同一片愈染愈深的血潮。一片超乎寻常的寂静弥漫着——那寂静里满是一种异域的神秘之感，满是一种超乎尘世的古老，那古老附着在这一片奇异的废墟之上。几人躺下，开始打起盹来。
 
 他们同时醒了过来，一时间竟不知是什么把他们惊醒的。暮光已转为浓郁的紫罗兰色，可墙垣和树木仍清晰可辨。在这片暮光里某处，有一阵尖厉刺耳的嗡嗡声，一刻比一刻响。
@@ -684,7 +720,7 @@ While Deming waved his ineffectual weapon at the hesitating army Roverton broke 
 
 罗弗顿一跃而起，从一棵树上折下一根树枝。他把树枝朝那虫群挥舞，虫群退开了一点，却并未散去。他心生一计，把树枝塞到戴明手里，说道：
 
-"你要是能挡住它们，我就设法生一堆火。"
+“你要是能挡住它们，我就设法生一堆火。”
 
 戴明挥着那根无济于事的武器，对着那支踟蹰的大军；罗弗顿则又折下更多枯死的、触手似的枝条，堆成一堆，又用脚跟把另一些碾成一堆细粉。随后，在暮光里，他寻得两小块金属质的石片——那些建筑便是用这种石头所造；他把两片石片一击，便得了一点火星，落进粉堆，把它引燃了。那东西极易燃，不出一分钟，那堆枝条便熊熊烧了起来。虫群被火光吓退；它们的嗡鸣很快便小了下去，消失在远方。
 
@@ -702,17 +738,18 @@ As he spoke, there was a far-off droning in the crepuscular sky. For a moment, t
 "My God! Is that the space-flier?" cried Deming.
 
 ===Chinese===
+
 戴明挨蜇的那只手，此刻又肿又痛，突突地跳。
 
-"那些畜生要是胆子够大、一齐扑上来，咱们早完了，"他说。
+“那些畜生要是胆子够大、一齐扑上来，咱们早完了，”他说。
 
 罗弗顿往火里又添了些柴，以防那虫群卷土重来。
 
-"这是什么鬼世道！"他脱口叹道，"沃尔马要是在这儿就好了，可恶！"
+“这是什么鬼世道！”他脱口叹道，“沃尔马要是在这儿就好了，可恶！”
 
 他正说着，暮色苍茫的天空中传来一阵遥远的嗡鸣。一时间，几人还以为那虫群又回来袭击他们了。随即那嗡鸣加深，化作一片巨大的轰响。那轰响竟有些耳熟，可两人一时间都辨不清它唤起的是什么记忆。随后，在群星开始穿透苍茫天穹之处，他们看见一个模糊的庞然身躯朝他们降落下来。
 
-"老天！那是飞船吗？"戴明喊道。
+“老天！那是飞船吗？”戴明喊道。
 
 ===Original===
 With a final roaring and screeching of its propellers, the bulk came to rest within fifty feet of the fire. The light flickered on its metal sides and revealed the well-known ladder down which the three mutineers had climbed in an alien darkness.
@@ -722,11 +759,12 @@ A figure descended the ladder and came toward the fire. It was Captain Volmar. H
 "I'm certainly glad to have located you," he announced, without waiting for Roverton or Deming to return too his salutation. "I've been flying around this damn planet all day, hoping there was one chance in a trillion of finding you again. I didn't take any bearings when I put you off in the night, so of course I had no idea where to look. I was about to give it up, when I saw the fire and decided to investigate."
 
 ===Chinese===
+
 随着螺旋桨最后一声轰鸣与尖叫，那庞然大物在离火堆不到五十英尺之处停了下来。火光在它金属的两侧闪动，照出了那道三人熟悉的梯子——他们当初便是在一片异界的黑暗里，顺着它爬下来的。
 
 一个人影下了梯子，朝火堆走来。那是沃尔马船长。他在火光中面容憔悴、青惨，看上去比两人记忆中更为苍老。他生硬地同他们打了招呼，举止间带着一丝古怪的尴尬。
 
-"能找到你们，我确实很高兴，"他不等罗弗顿或戴明回礼便说道，"我在这该死的行星上飞了一整天，只盼着能有亿万分之一的机会再找到你们。我夜里把你们扔下去时没记下方位，自然也就不知该往哪儿找。我正打算放弃，却看见了火光，便决定过来看看。"
+“能找到你们，我确实很高兴，”他不等罗弗顿或戴明回礼便说道，“我在这该死的行星上飞了一整天，只盼着能有亿万分之一的机会再找到你们。我夜里把你们扔下去时没记下方位，自然也就不知该往哪儿找。我正打算放弃，却看见了火光，便决定过来看看。”
 
 ===Original===
 "If you'll come back with me," he continued, "we'll let bygones be bygones. I'm short-handed now, and am going to give up the trip and start back for the solar system. We began to develop engine-trouble not long after we put you off; and two of the men were electrocuted by a short-circuit before the trouble was remedied. Their bodies are floating somewhere in mid-ether now—I gave them a space-burial. Then Jasper fell ill, and I've been running the flier single-handed for the past twenty-four hours. I'm sorry I was so hasty with you—I certainly put you off on an impossible sort of world. I've been all over it today, and there's nothing anywhere but seas, deserts, marshes, mud-flats, jungles of crazy-looking vegetation, a lot of equally desolate ruins, and no life except overgrown insects, reptiles, and a few cliff-dwelling pygmies in the sub-polar regions. It's a wonder that even two of you have managed to survive. Come on—you can tell me your story when we're aboard the flier."
@@ -734,6 +772,7 @@ A figure descended the ladder and came toward the fire. It was Captain Volmar. H
 Roverton and Deming followed him as he turned and re-ascended the ladder. The manhole closed behind them with a clang that was more grateful to their ears than music. A minute more, and the flier was climbing the heavens along the crepuscular curve of the planet, till it soared into the daylight of Delta Andromedae. Then it rushed on through the sidereal gulfs, till the great sun became a star and began to resume its wonted place in an ever-receding constellation.
 
 ===Chinese===
-"要是你们肯跟我回去，"他接着说，"过去的事就既往不咎了。我眼下人手短缺，打算放弃这次远航，掉头返回太阳系。把你们扔下去之后不久，我们的引擎就出了毛病；毛病修好之前，有两个船员被短路电死了。他们的尸体此刻正漂浮在以太之中某处——我给他们行了太空葬。后来贾斯珀又病倒了，过去二十四小时一直是我一个人操持着飞船。对不起，我对你们太急躁了——我把你们扔到的，确是个没法待的世界。我今天把它跑了个遍，到处只有海洋、沙漠、沼泽、泥滩、一片片形如疯癫的草木丛林，还有许多同样荒凉的废墟，除了些过分硕大的虫豸、爬虫，以及亚极地一带少数穴居崖洞的侏儒之外，再无生命。你们两个竟能活下来，已是奇迹。来吧——上了飞船，你们再把你们的故事讲给我听。"
 
-沃尔马转身重新攀上梯子，罗弗顿和戴明跟在他身后。舱口在他们身后"哐"地一声合上，那声响在他们耳中，比任何乐声都更悦耳。又过了一分钟，飞船便沿着这行星暮色苍茫的弧线，攀上苍穹，直冲进仙女座δ的日光之中。随后它一头扎进星辰的深渊，向前飞驰，直到那轮巨日化作一颗星，在一片不断退远的星座之中，重新归到它素来的位置。
+“要是你们肯跟我回去，”他接着说，“过去的事就既往不咎了。我眼下人手短缺，打算放弃这次远航，掉头返回太阳系。把你们扔下去之后不久，我们的引擎就出了毛病；毛病修好之前，有两个船员被短路电死了。他们的尸体此刻正漂浮在以太之中某处——我给他们行了太空葬。后来贾斯珀又病倒了，过去二十四小时一直是我一个人操持着飞船。对不起，我对你们太急躁了——我把你们扔到的，确是个没法待的世界。我今天把它跑了个遍，到处只有海洋、沙漠、沼泽、泥滩、一片片形如疯癫的草木丛林，还有许多同样荒凉的废墟，除了些过分硕大的虫豸、爬虫，以及亚极地一带少数穴居崖洞的侏儒之外，再无生命。你们两个竟能活下来，已是奇迹。来吧——上了飞船，你们再把你们的故事讲给我听。”
+
+沃尔马转身重新攀上梯子，罗弗顿和戴明跟在他身后。舱口在他们身后“哐”地一声合上，那声响在他们耳中，比任何乐声都更悦耳。又过了一分钟，飞船便沿着这行星暮色苍茫的弧线，攀上苍穹，直冲进仙女座δ的日光之中。随后它一头扎进星辰的深渊，向前飞驰，直到那轮巨日化作一颗星，在一片不断退远的星座之中，重新归到它素来的位置。

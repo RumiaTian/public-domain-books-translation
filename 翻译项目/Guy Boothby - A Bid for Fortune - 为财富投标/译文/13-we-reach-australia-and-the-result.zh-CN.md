@@ -7,7 +7,8 @@ He looked into my face rather anxiously, I thought, and then said:
 “Oh, that’s all fancy!” I cried. “Why on earth should you be frightened of him? Nikola, in spite of his demoniacal cleverness, is only a man, and even then you may consider that we’ve seen the last of him. So cheer up, take as much exercise as you possibly can, and believe me, you’ll soon forget all about him.”
 But it was no use arguing with him. Nikola had had an effect upon the youth that was little short of marvellous, and it was not until we had well turned the Lenwin, and were safely in Australian waters, that he in any way recovered his former spirits.
 ===Chinese===
-*「佩斯卡多尔」号*（Pescadore）虽说慢，却着实稳当。于是，如前一章所记，我们离开塞得港后的第三十六天，它平平安安地把我们送上了威廉斯敦（Williamstown）——那是几大铁路枢纽站之一，距墨尔本（Melbourne）不过一小时车程，这一点澳洲人士人人皆知。整个航程中没有什么值得记叙的事，只是贝肯汉姆侯爵的举动颇为古怪，须除外一提：头一个星期左右，他仿佛沉入一种深度的委顿之中，打趣也好，怜恤也好，都唤他不醒。他从早到晚在甲板上无精打采地闲荡，人家向他问句话，他还得明显地攒一把精神才答得上来，从来没有一次能把谈话维持到三言两语之外。他这种消沉最后到了这般地步，以致离开亚丁（Aden）后的第二天，我觉得自己有责任说他一顿，设法连唬带哄地把他拽出来。当时我们正站在舰桥下面、海图室稍前一点的地方。“我说，”我开口道，“我想知道你到底是怎么回事。这些天你一直愁眉苦脸，闹得大家都不痛快，瞧你这会儿的脸色，我怕这情形还要继续下去。快说出来吧！你是想家了，还是这趟航程太过单调，把你闷坏了？”
+
+“佩斯卡多尔”号（*Pescadore*）虽说慢，却着实稳当。于是，如前一章所记，我们离开塞得港后的第三十六天，它平平安安地把我们送上了威廉斯敦（Williamstown）——那是几大铁路枢纽站之一，距墨尔本（Melbourne）不过一小时车程，这一点澳洲人士人人皆知。整个航程中没有什么值得记叙的事，只是贝肯汉姆侯爵的举动颇为古怪，须除外一提：头一个星期左右，他仿佛沉入一种深度的委顿之中，打趣也好，怜恤也好，都唤他不醒。他从早到晚在甲板上无精打采地闲荡，人家向他问句话，他还得明显地攒一把精神才答得上来，从来没有一次能把谈话维持到三言两语之外。他这种消沉最后到了这般地步，以致离开亚丁（Aden）后的第二天，我觉得自己有责任说他一顿，设法连唬带哄地把他拽出来。当时我们正站在舰桥下面、海图室稍前一点的地方。“我说，”我开口道，“我想知道你到底是怎么回事。这些天你一直愁眉苦脸，闹得大家都不痛快，瞧你这会儿的脸色，我怕这情形还要继续下去。快说出来吧！你是想家了，还是这趟航程太过单调，把你闷坏了？”
 我觉得他颇为不安地端详着我的脸，然后说道：
 “哈特拉斯先生，恐怕我一说出来，您就会当我是个天大的傻瓜。可实情是，尼古拉博士的那张脸已经印进了我的脑子，任凭我怎么努力都摆脱不掉。我们在那间可怕的屋子里见到的那双巨大的、锐利逼人的眼睛，已经缠住了我的神经，除此之外我什么也想不了。它们日日夜夜纠缠着我！”
 “哦，那全是胡思乱想！”我喊道，“你究竟为什么要怕他？尼古拉尽管有魔鬼般的聪明，终究只是个人。你甚至不妨认为，我们已经见了他最后一面，往后不会再遇上他了。所以振作起来，尽量多活动活动，相信我，你很快就会把他忘个一干二净。”
@@ -18,9 +19,10 @@ And here, lest you should give me credit for a bravery I did not possess, I must
 Arriving in Melbourne we caught the afternoon express for Sydney, reaching that city the following morning a little after breakfast. By the time we arrived at our destination we had held many consultations over our future, and the result was a decision to look for a quiet hotel on the outskirts of the city, and then to attempt to discover what the mystery, in which we had been so deeply involved, might mean. The merits of all the various suburbs were severally discussed, though I knew but little about them, and the Marquis less. Paramatta, Penrith, Woolahra, Balmain, and even many of the bays and harbours, received attention, until we decided on the last named as the most likely place to answer our purpose.
 This settled, we crossed Darling harbour, and, after a little hunting about, discovered a small but comfortable hotel situated in a side street, called the “General Officer.” Here we booked rooms, deposited our meagre baggage, and having installed ourselves, sat down and discussed the situation.
 ===Chinese===
-说到这里，为了免得你把我当成一位我并不具备的勇士，我必须承认，我自己也十分害怕再同尼古拉照面。我曾有过四次机会领教他的手段——一次在牛津街附近的那家餐厅，一次在东印度码头路的「绿衣水手」酒馆，一次在英格兰西部快车上，最后一次是在塞得港的那座宅子里。因此，我丝毫不想再同他短兵相接。
+
+说到这里，为了免得你把我当成一位我并不具备的勇士，我必须承认，我自己也十分害怕再同尼古拉照面。我曾有过四次机会领教他的手段——一次在牛津街附近的那家餐厅，一次在东印度码头路的“绿衣水手”酒馆，一次在英格兰西部快车上，最后一次是在塞得港的那座宅子里。因此，我丝毫不想再同他短兵相接。
 到了墨尔本，我们赶上开往悉尼的午后快车，第二天早晨刚过早饭便抵达该城。抵达目的地之前，我们已就今后的行止反复计议多次，结果是决定先在市郊找一家清静的旅馆住下，然后再设法查明我们深陷其中的这桩谜案究竟有何含义。城郊各处的长短被逐一掂量——尽管我对它们知之甚少，侯爵更是一无所知。帕拉马塔（Paramatta）、彭里斯（Penrith）、伍拉拉（Woolahra）、巴尔曼（Balmain），乃至诸多海湾港汊，都考虑到了，直到我们最终选定最后点到的巴尔曼，认为它最合我们的用途。
-此事一定，我们便渡过达令港（Darling Harbour），稍事寻访，就在一条横街里发现了一家小而舒适的旅馆，名叫「将军」（General Officer）。我们在这里订下房间，安放好寥寥几件行李，安顿停当，便坐下来商讨局势。
+此事一定，我们便渡过达令港（Darling Harbour），稍事寻访，就在一条横街里发现了一家小而舒适的旅馆，名叫“将军”（General Officer）。我们在这里订下房间，安放好寥寥几件行李，安顿停当，便坐下来商讨局势。
 
 ===Original===
 “So this is Sydney,” said Beckenham, stretching himself out comfortably upon the sofa by the window as he spoke. “And now that we’ve got here, what’s to be done first?”
@@ -68,10 +70,11 @@ When we entered it the building was crowded, and the arrival of the Government H
 Here I must stop to chronicle one circumstance that throughout the day had struck me as peculiar. When our vessel arrived at Williamstown it so happened that we had travelled up in the train to Melbourne with a tall, handsome, well-dressed man of about thirty years of age. Whether he, like ourselves, was a new arrival in the Colony, and only passing through Melbourne, I cannot say; at any rate he went on to Sydney in the mail train with us. Then we lost sight of him, only to find him standing near the public library when we had emerged from it that afternoon, and now here he was sitting in the stalls of the theatre not half a dozen chairs from us. Whether this continual companionship was designed or only accidental, I could not of course say, but I must own that I did not like the look of it. Could it be possible, I asked myself, that Nikola, learning our departure for Australia in the *Pescadore*, had cabled from Port Said to this man to watch us? It seemed hardly likely, and yet we had had sufficient experience of Nikola to teach us not to consider anything impossible for him to do.
 The performance over, we left the theatre and set off for the ferry, only reaching it just as the boat was casting off. As it was I had to jump for it, and on reaching the deck should have fallen in a heap but for a helping hand that was stretched out to me. I looked up to tender my thanks, when to my surprise I discovered that my benefactor was none other than the man to whom I have just been referring. His surprise was even greater than mine, and muttering something about “a close shave,” he turned and walked quickly aft. My mind was now made up, and I accordingly reported my discovery to Beckenham, pointing out the man and warning him to watch for him when he was abroad without me. This he promised to do.
 ===Chinese===
+
 “找着了。”我朝离我不远的同伴喊道。“这场我们当然要去。贝肯汉姆侯爵到底还是要屈尊莅临、亲自捧场的。”
 记下剧院的名称和地址，我们回旅馆吃晚饭，一吃完便返回城里去寻那家剧院。
 我们走进剧院时，里面已经挤满了人，总督府一行的到来随时可期。片刻之后，全场肃静，接着乐队和观众纷纷起立，奏起了《天佑女王》，总督偕一队华服熠熠的随从走进总督包厢。你可以相信，满场济济一堂的人里，再没有谁瞪眼瞪得比贝肯汉姆和我更出力的了。这也确实足以让任何人瞠目结舌，因为就在伯爵夫人的右手边，坐着一位衣着无可挑剔的人，同我身边的年轻人一模一样，毫厘不爽。这相像太惊人了，有一瞬间我几乎不能相信，贝肯汉姆不是撇下我上楼坐进那个座位去了。倘若说这相像令我震动，你可以相信，他所受的震动更要大上十二倍。的确，他那种茫然失措的样子滑稽极了，准会让周围那些留意他的人觉得非同寻常。我又看了一眼，刚能认出前排后面家庭教师巴克斯特那张洋洋自得的面孔。随后好戏开场，我们只得转过身去，把注意力放到戏上。
-这里我必须停笔记下一件整天都让我觉得蹊跷的事。我们的船到威廉斯敦时，碰巧同我们一起搭火车去墨尔本的，有一位三十岁上下、身材高大、相貌英俊、衣着讲究的男子。他是否同我们一样初来殖民地，只是取道墨尔本，我说不上；总之他又同我们一起乘邮政列车到了悉尼。此后我们便没再见到他，谁知那天下午我们走出公共图书馆时，却见他站在近旁；而现在，他又坐进了剧院的正厅前排，离我们不过六把椅子远。这种寸步不离究竟是蓄意还是偶然，我当然说不好，但我必须承认，我不喜欢这光景。我心里自问：会不会是尼古拉得知我们乘*「佩斯卡多尔」号*赴澳，便从塞得港拍电报给这个人，叫他盯住我们？这看来几乎不大可能，然而我们对尼古拉的阅历，已足以教训我们：不要把任何事当成他办不到的。
+这里我必须停笔记下一件整天都让我觉得蹊跷的事。我们的船到威廉斯敦时，碰巧同我们一起搭火车去墨尔本的，有一位三十岁上下、身材高大、相貌英俊、衣着讲究的男子。他是否同我们一样初来殖民地，只是取道墨尔本，我说不上；总之他又同我们一起乘邮政列车到了悉尼。此后我们便没再见到他，谁知那天下午我们走出公共图书馆时，却见他站在近旁；而现在，他又坐进了剧院的正厅前排，离我们不过六把椅子远。这种寸步不离究竟是蓄意还是偶然，我当然说不好，但我必须承认，我不喜欢这光景。我心里自问：会不会是尼古拉得知我们乘“佩斯卡多尔”号赴澳，便从塞得港拍电报给这个人，叫他盯住我们？这看来几乎不大可能，然而我们对尼古拉的阅历，已足以教训我们：不要把任何事当成他办不到的。
 演出结束后，我们离开剧院，动身去渡口，赶到时渡船正要解缆。我只得纵身一跳上船，落到甲板上时，若不是一只援手及时伸来，险些摔作一堆。我抬头道谢，却吃惊地发现，我的这位恩人不是别人，正是我方才说到的那个人。他比我还吃惊，咕哝了一句什么“好险”，便转身快步朝船尾去了。至此我拿定了主意，于是把这一发现报告贝肯汉姆，指给他看那个人，并叮嘱他独自外出时务必留心提防此人。他答应照办。
 
 ===Original===
@@ -92,10 +95,11 @@ When we had become rational again I led her to a sofa, and, seating myself besid
 “Because an alliance with you, sir, is distasteful to me in every possible way. I have other views for my daughter, you must learn.” Here Phyllis could keep silence no longer, and broke in with﻿—
 “If you mean by that that you will force me into this hateful marriage with a man I despise, papa, you are mistaken. I will marry no one but Mr. Hatteras, and so I warn you.”
 ===Chinese===
+
 “怎么啦！出什么事了，菲莉斯，我亲爱的？”我真心着慌地喊道，“什么事让你这么难过？”
 “唉，我好难过，”她答道，“迪克，如今悉尼有一位先生，爸爸对他喜欢得了不得，正使出他全部的影响力，逼我嫁给他。”
 “见鬼，他倒会挑人，请问那位可能是谁——”可我的盘问没能再问下去，因为就在这时，我听见门厅里响起脚步声，紧接着韦瑟雷尔先生推开了门。他一言不发，把我们两个来回打量了片刻，然后走上前来，说道：“哈特拉斯先生，劳您大驾，可否告诉我，这番纠缠几时才能罢休？难道我连在自己家里都摆脱不了您吗？血肉之躯受不了这个，我告诉您，先生——受不了！您用一种极不光彩的方式，一路追我女儿追到英国，如今又跟着她追到这里来了。”
-“正如我这后半辈子还要继续追随她一样，韦瑟雷尔先生，”我激动地答道，“无论您带她到哪里。几个月前，在‘*奥里萨巴*’号上我就对您说过，我爱她；如今，我对她的爱更胜当初一万倍。她也爱我——您不愿听她亲口对您说吗？既然如此，您又何必想方设法拆散我们？”
+“正如我这后半辈子还要继续追随她一样，韦瑟雷尔先生，”我激动地答道，“无论您带她到哪里。几个月前，在‘奥里萨巴’号上我就对您说过，我爱她；如今，我对她的爱更胜当初一万倍。她也爱我——您不愿听她亲口对您说吗？既然如此，您又何必想方设法拆散我们？”
 “因为同您结亲，先生，无论从哪个方面看都让我厌恶。您必须明白，我对女儿另有打算。”说到这里，菲莉斯再也沉默不住，插嘴道——
 “爸爸，如果您这话的意思是，您要逼我嫁给我所鄙视的人、结这门可恨的亲事，那您就错了。除了哈特拉斯先生，我谁也不嫁，这话我先说在前面。”
 
@@ -146,8 +150,9 @@ Could this be the solution of the whole mystery? Could it be that the engagement
 There must be no delay now, I told myself, in revealing all I knew. The villains must be unmasked this very night. Wetherell should know all as soon as I could tell him.
 As I came to this conclusion I crushed my paper into my pocket and set off, without a moment’s delay, for Potts Point. The night was dark, and now a thick drizzle was falling.
 ===Chinese===
+
 > 我们自最可靠的方面获悉：一位现正造访本城的显赫年轻贵族，与悉尼一位最显要的政治家的美丽千金——她不久前刚访英归来——之间，即将宣布订婚。《晚间信使报》谨向这对年轻眷侣致以最诚挚的祝贺。
-这会不会就是整个谜团的谜底？会不会是——巴克斯特操办的那门亲事、那封电报、旅行的提议、麻醉药、塞得港的囚禁、假侯爵的顶替——这一切全是为着这个目的？这个冒用贵族名号招摇撞骗的人，难道真要娶菲莉斯（因为那一段文字所指是谁，不可能有半点疑问）？这样的事，光是想想也叫人无法容忍。
+这会不会就是整个谜团的谜底？会不会是——巴克斯特的受雇、那封电报、旅行的提议、麻醉药、塞得港的囚禁、假侯爵的顶替——这一切全是为着这个目的？这个冒用贵族名号招摇撞骗的人，难道真要娶菲莉斯（因为那一段文字所指是谁，不可能有半点疑问）？这样的事，光是想想也叫人无法容忍。
 我对自己说，如今再不容拖延，必须把我所知道的一切和盘托出。必须就在今夜揭穿这伙恶棍。韦瑟雷尔应当尽快从我口中得知全部真相。
 一得出这个结论，我便把报纸揉进口袋，一刻也不耽搁地动身前往波茨角。夜色漆黑，这时又下起了浓密的毛毛细雨。
 

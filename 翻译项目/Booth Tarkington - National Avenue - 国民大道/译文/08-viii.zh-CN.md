@@ -82,13 +82,14 @@ But Lena did not respond right away. Instead, she allowed a fortnight to elapse,
 “No, you don’t,” he said. “You keep yourself woozy with it. You go on music debauches, Lena. You don’t take it as an art; you take it as an excitement. You keep your emotions frothing with it, and that’s why you can’t get along without it. If you hadn’t been in the habit of getting yourself woozy with music, that Venable affair would never have happened.”
 
 ===Chinese===
+
 “什么！”
 
 “兴许就是，”他一口咬定。“你给自己营造的那个纽约，脚步够轻快的，莉娜。在雪莉饭店（Sherry’s）吃茶，落到你嘴里的可远不止是茶，亲爱的。前几天有位先生对我说，他从来没见过一个人，下午灌得下你那么些本笃会利口酒（Benedictine）还能囫囵着活。除此以外，你的音乐也太多了。”
 
 “你疯了！”莉娜嚷道。“我*就靠*音乐活着！”
 
-“不，你不是，”他说。“你是拿它把自己灌得晕晕乎乎。你是到音乐里去放纵的，莉娜。你不把音乐当艺术；你把它当刺激。你靠它叫自己的感情一个劲儿地起沫，所以离了它就过不下去。你若不是惯于拿音乐把自己灌晕，维纳布尔（Venable）那桩事根本就出不了门。”
+“不，你不是，”他说。“你是拿它把自己灌得晕晕乎乎。你是到音乐里去放纵的，莉娜。你不把音乐当艺术；你把它当刺激。你靠它叫自己的感情一个劲儿地起沫，所以离了它就过不下去。你若不是惯于拿音乐把自己灌晕，维纳布尔（Venable）那桩事根本就不会发生。”
 
 ===Original===
 “George!” she said sharply, and her eyes, already angry, grew more brilliant with increased emotion. “Shame on you!”

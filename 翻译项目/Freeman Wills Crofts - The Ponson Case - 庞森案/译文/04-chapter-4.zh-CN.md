@@ -646,7 +646,7 @@ The two children were very different in disposition. While Enid, sweet-tempered 
 “Cosgrove is the only child of Sir William’s brother John, consequently he and Austin are first cousins. Cosgrove is the least estimable member of the family. He was, I am afraid, a bit of a waster from the first. He did badly at school, and was all but sent down from college. His father kept some kind of control over him during his life, but on his death he inherited a large sum of money, and I fear it had the usual result. He now lives in bachelor quarters in Knightsbridge, and is reported to be in a rather fast set. I happen to know he has run through most of his money, and is now considerably pinched. But he always got on well with Sir William. The old man liked him, and passed over his follies as mere youthful indiscretions. I think his disappointment in Austin rather drove him to make a friend of Cosgrove, but of that of course I can’t be sure. He left Cosgrove a good slice of his fortune at all events.”
 
 ===Chinese===
-「科斯格罗夫是威廉爵士兄弟约翰的独子，因此他同奥斯汀是嫡亲的表兄弟。科斯格罗夫是庞森家最不足称道的一个。恐怕他从一开头就有点儿浪荡子的做派。他念书不成，上大学也险些被开除。他父亲在世时还能管束他几分；父亲一死，他继承了一大笔钱，我怕后果也就是老一套。他如今住在骑士桥的单身寓所里，据说混在相当放荡的一伙人里。我恰好知道，他的钱已挥霍掉大半，眼下相当拮据。不过他同威廉爵士一向处得很好。老头子喜欢他，把他的荒唐都当作年轻人的失检，轻轻放过。我想，对奥斯汀的失望，倒使得老头子把科斯格罗夫当成了朋友，不过这层我当然不敢断言。无论如何，他分给了科斯格罗夫一份可观的家产。」
+「科斯格罗夫是威廉爵士兄弟约翰的独子，因此他同奥斯汀是嫡亲的堂兄弟。科斯格罗夫是庞森家最不足称道的一个。恐怕他从一开头就有点儿浪荡子的做派。他念书不成，上大学也险些被开除。他父亲在世时还能管束他几分；父亲一死，他继承了一大笔钱，我怕后果也就是老一套。他如今住在骑士桥的单身寓所里，据说混在相当放荡的一伙人里。我恰好知道，他的钱已挥霍掉大半，眼下相当拮据。不过他同威廉爵士一向处得很好。老头子喜欢他，把他的荒唐都当作年轻人的失检，轻轻放过。我想，对奥斯汀的失望，倒使得老头子把科斯格罗夫当成了朋友，不过这层我当然不敢断言。无论如何，他分给了科斯格罗夫一份可观的家产。」
 
 ===Original===
 “That was the next thing, Mr. Arbuthnot, I wished to ask you﻿—about the financial position of the various members of the family.”

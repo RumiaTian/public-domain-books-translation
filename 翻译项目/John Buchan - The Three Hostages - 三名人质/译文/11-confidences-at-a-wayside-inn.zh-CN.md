@@ -414,7 +414,7 @@ I ransacked my memory and remembered about Odell. He wrote down the name of the 
 He shook his head. “It is far subtler than that. Did no one ever tell you that the best way of hiding a person is to strip him of his memory? Why is it that when a man loses his memory he is so hard to find? You see it constantly in the newspapers. Even a well-known figure, if he loses his memory and wanders away, is only discovered by accident. The reason is that the human personality is identified far less by appearance than by its habits and mind. Loss of memory means the loss of all true marks of identification, and the physical look alters to correspond. Medina has stolen these three poor souls’ memories and set them adrift like waifs. David Warcliff may at this moment be playing in a London gutter along with a dozen guttersnipes and his own father could scarcely pick him out from the rest. Mercot may be a dock labourer or a deck hand, whom you wouldn’t recognise if you met him, though you had sat opposite him in a college hall every night for a year. And Miss Victor may be in a gaiety chorus or a milliner’s assistant or a girl in a dancing saloon.﻿ ﻿… Wait a minute. You saw Odell at a dance-club? There may be something in that.” I could see his eyes abstracted in thought.
 
 ===Chinese===
-他摇了摇头。“这事情远比那微妙。可曾有人告诉过你，藏匿一个人最好的法子，就是剥掉他的记忆？为什么一个人失了记忆，就那么难找？报上这类事屡见不鲜。就连名人，一旦失忆走失，也多半靠偶然才被寻见。道理在于：人的身份，靠容貌来辨认的少，靠习性与心智来辨认的多。失去了记忆，就失去了全部真正的辨识标记，连相貌也会随之改变。梅迪纳偷走了这三个可怜灵魂的记忆，把他们像弃儿一样放漂出去。戴维·沃克利夫此刻也许正同十来个街头野孩子在伦敦的一条阴沟边玩耍，他亲生父亲也未必能从人堆里把他挑出来。默科特也许做了码头工人或舱面水手，哪怕你曾在学院饭厅里同他夜夜对坐了一年，迎面遇上也认他不出。维克托小姐也许进了歌舞剧团的合唱队，也许做了女帽店的店员，或是跳舞场里的姑娘。……慢着。你是在一家舞蹈俱乐部见到奥德尔的？这里头兴许有名堂。”我看得出他两眼出神，正沉在思索里。
+他摇了摇头。“这事情远比那微妙。可曾有人告诉过你，藏匿一个人最好的法子，就是剥掉他的记忆？为什么一个人失了记忆，就那么难找？报上这类事屡见不鲜。就连名人，一旦失忆走失，也多半靠偶然才被寻见。道理在于：人的身份，靠容貌来辨认的少，靠习性与心智来辨认的多。失去了记忆，就失去了全部真正的辨识标记，连相貌也会随之改变。梅迪纳偷走了这三个可怜灵魂的记忆，把他们像弃儿一样放漂出去。戴维·沃克利夫此刻也许正同十来个街头野孩子在伦敦的一条阴沟边玩耍，他亲生父亲也未必能从人堆里把他挑出来。默科特也许做了码头工人或舱面水手，哪怕你曾在学院饭厅里同他夜夜对坐了一年，迎面遇上也认他不出。维克多小姐也许进了歌舞剧团的合唱队，也许做了女帽店的店员，或是跳舞场里的姑娘。……慢着。你是在一家舞蹈俱乐部见到奥德尔的？这里头兴许有名堂。”我看得出他两眼出神，正沉在思索里。
 
 ===Original===
 “There’s another thing I forgot to mention,” I said. “Miss Victor’s fiancé is over here, staying in Carlton House Terrace. He is old Turpin, who used to be with the division﻿—the Marquis de la Tour du Pin.”
@@ -424,7 +424,7 @@ Sandy wrote the name down. “Her fiancé. He may come in useful. What sort of f
 “Brave as a lion, but he’ll want watching, for he’s a bit of a Gascon.”
 
 ===Chinese===
-“还有一件事我忘了提，”我说。“维克托小姐的未婚夫到了英国，住在卡尔顿府台街。就是老特平，从前在师里干过的那个——拉图尔·迪潘侯爵。”
+“还有一件事我忘了提，”我说。“维克多小姐的未婚夫到了英国，住在卡尔顿府台街。就是老特平，从前在师里干过的那个——拉图尔·迪潘侯爵。”
 
 桑迪把名字记下。“她的未婚夫。兴许用得着。是个什么样的人？”
 
@@ -456,7 +456,7 @@ I asked whom he was talking about, and he said “Medina.”
 ===Chinese===
 “记得吗，你有一回对我说他没有虚荣心？你这话错得厉害。他的虚荣，已烈到谵妄的程度。
 
-“我是这样解读他的，”他接着说。首先，他身上有一缕遥远的拉丁血统，但主体是爱尔兰人，而这种杂交从来育不出好种。他是无根的（*déraciné*）爱尔兰人，就是你在美洲见到的那一类。依我看，他是从那个可怕的老妇人身上——我从未见过她，可我清清楚楚看得见她，也知道她可怕——从她身上，吮足了那种对臆想之物的毒恨：一个臆想的英格兰，一个臆想的文明，他们管这叫爱国。这里头没有一点爱。他们以为有，还对着一种古老的纯朴多愁善感——纺车呀，泥炭火呀，还有一种粗陋的语言呀——可这全是空壳。爱尔兰有的是正派的平民百姓，可他这一类无根的人，是一场骇人的返祖，退回到你在历史的黎明时分才见得到的那种东西，空洞而残忍，正像他们自己神话里那些怪诞的神。喏，你便从这股根深蒂固的恨出发。
+“我是这样解读他的，”他接着说。“首先，他身上有一缕遥远的拉丁血统，但主体是爱尔兰人，而这种杂交从来育不出好种。他是无根的（*déraciné*）爱尔兰人，就是你在美洲见到的那一类。依我看，他是从那个可怕的老妇人身上——我从未见过她，可我清清楚楚看得见她，也知道她可怕——从她身上，吮足了那种对臆想之物的毒恨：一个臆想的英格兰，一个臆想的文明，他们管这叫爱国。这里头没有一点爱。他们以为有，还对着一种古老的纯朴多愁善感——纺车呀，泥炭火呀，还有一种粗陋的语言呀——可这全是空壳。爱尔兰有的是正派的平民百姓，可他这一类无根的人，是一场骇人的返祖，退回到你在历史的黎明时分才见得到的那种东西，空洞而残忍，正像他们自己神话里那些怪诞的神。喏，你便从这股根深蒂固的恨出发。”
 
 ===Original===
 “I agree about the old lady. She looked like Lady Macbeth.”
@@ -468,7 +468,7 @@ I asked whom he was talking about, and he said “Medina.”
 “But hate soon becomes conceit. If you hate, you despise, and when you despise you esteem inordinately the self which despises. This is how I look at it, but remember, I’m still in the dark and only feeling my way to an understanding. I see Medina growing up﻿—I don’t know in what environment﻿—conscious of great talents and immense good looks, flattered by those around him till he thinks himself a god. His hatred does not die, but it is transformed into a colossal egotism and vanity, which, of course, is a form of hate. He discovers quite early that he has this remarkable hypnotic power﻿—Oh, you may laugh at it, because you happen to be immune from it, but it is a big thing in the world for all that. He discovers another thing﻿—that he has an extraordinary gift of attracting people and making them believe in him. Some of the worst scoundrels in history have had it. Now, remember his vanity. It makes him want to play the biggest game. He does not want to be a king among pariahs; he wants to be the ruler of what is most strange to him, what he hates and in an unwilling bitter way admires. So he aims at conquering the very heart, the very soundest part of our society. Above all he wants to be admired by men and admitted into the innermost circle.”
 
 ===Chinese===
-“可是恨很快会变成自负。恨，就必轻蔑；而一旦轻蔑，你便把那个轻蔑旁人的自我，抬举到无以复加。我是这么看的；不过记住，我仍在黑暗里，只是朝理解一步步摸索。我看见梅迪纳长大成人——不知在什么环境里——自知天纵之才、仪表非凡，受尽左右奉承，直到自视为神。他的恨没有死，只是转化成一种狂妄的自我中心与虚荣，而那当然也是恨的一种形态。他很早就发现，自己身上有这种异乎寻常的催眠之力——哦，你尽可以笑话它，因为你恰好免疫，可它在世上终究是件了不得的东西。他还发现了另一件事——他有一种异禀，能吸引人，让人信他。历史上若干最坏的恶棍就有这种本事。现在，记住他的虚荣。这虚荣驱使他去玩最大的一局。他不屑做贱民堆里的王；他要统治的，恰恰是对他最陌生的东西，是他所恨、又在一种不情愿的苦涩里暗自佩服的东西。于是他立志征服的，正是咱们社会的心脏、最健全的内核。尤其是，他渴望受人仰慕，渴望被接引进最内层的圈子。
+“可是恨很快会变成自负。恨，就必轻蔑；而一旦轻蔑，你便把那个轻蔑旁人的自我，抬举到无以复加。我是这么看的；不过记住，我仍在黑暗里，只是朝理解一步步摸索。我看见梅迪纳长大成人——不知在什么环境里——自知天纵之才、仪表非凡，受尽左右奉承，直到自视为神。他的恨没有死，只是转化成一种狂妄的自我中心与虚荣，而那当然也是恨的一种形态。他很早就发现，自己身上有这种异乎寻常的催眠之力——哦，你尽可以笑话它，因为你恰好免疫，可它在世上终究是件了不得的东西。他还发现了另一件事——他有一种异禀，能吸引人，让人信他。历史上若干最坏的恶棍就有这种本事。现在，记住他的虚荣。这虚荣驱使他去玩最大的一局。他不屑做贱民堆里的王；他要统治的，恰恰是对他最陌生的东西，是他所恨、又在一种不情愿的苦涩里暗自佩服的东西。于是他立志征服的，正是咱们社会的心脏、最健全的内核。尤其是，他渴望受人仰慕，渴望被接引进最内层的圈子。”
 
 ===Original===
 “He has succeeded all right,” I said.

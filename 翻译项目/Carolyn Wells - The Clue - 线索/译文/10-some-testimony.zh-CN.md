@@ -118,7 +118,8 @@ Cicely pondered a moment, then she said, “I have nothing to conceal, I will te
 “But he thought she had, and he thought that paper proved it.”
 
 ===Chinese===
-“您字条上的那个 S. 指的是谁。”
+
+“您字条上的那个 S. 指的是谁？”
 
 “这个我至死也不会说。”她话音里的决绝使验尸官明白，在这一节上再强逼也是徒劳，于是他接着问下去。
 
@@ -366,11 +367,12 @@ This seemed indeed plausible, and the most casual observer would know that Miss 
 “Will you tell us why Miss Van Norman chose to leave you so large a bequest, when she had known you so slightly?” asked Mr. Benson.
 
 ===Chinese===
+
 “然而，昨晚惨案发生之际，您立刻摆出了宅子女主人的架势。您向仆人发号施令，执掌起管理的缰绳，仿佛早已料到这座宅子终将归您所有。”
 
 莫顿小姐登时面如土色。要是有人存心这么想，她那模样就像谎话被当场拆穿。她环顾四周，只见基蒂·弗伦奇和女仆玛丽的眼睛都紧紧盯在自己身上。这似乎叫她心慌意乱，她用断断续续、发颤的声音——近于一种哀鸣——说道：
 
-“我若是那样做了，也纯粹出于一片想帮忙的心意。马卡姆太太方才受的那场惊吓太重，整个人都垮了，实在发不出号施令。我若是那样做了，也只是存心想尽一份力罢了。”
+“我若是那样做了，也纯粹出于一片想帮忙的心意。马卡姆太太方才受的那场惊吓太重，整个人都垮了，实在无法发号施令。我若是那样做了，也只是存心想尽一份力罢了。”
 
 这话听来确也近情近理；而最漫不经心的旁观者也看得出，莫顿小姐这份“帮忙”，只有用颐指气使、独断专行的方式才行得通。
 

@@ -37,7 +37,8 @@ The girl had worked herself up to the highest pitch of obscene frenzy and was si
 
 “She was. But I heard she done beat up anether gal of hisn—a fair-brown that useta hand over moh change than her and Yaller turn' her loose foh it.”…
 ===Chinese===
-杰克和比利·比亚斯（Billy Biasse）一道出了迪克西·雷德（Dixie Red）弹子房，蹭进了第五大道和第 133 街街角上一大圈情绪激动的人堆里。圈子当中，三个凶横的角色正在上演一出粗野的戏——一个黄皮小伙子，一个巧克力色的小伙子，一个棕肤姑娘。
+
+杰克和比利·比亚斯（Billy Biasse）一道出了「迪克西·雷德」弹子房，蹭进了第五大道和第 133 街街角上一大圈情绪激动的人堆里。圈子当中，三个凶横的角色正在上演一出粗野的戏——一个黄皮小伙子，一个巧克力色的小伙子，一个棕肤姑娘。
 
 那姑娘已经把自己煽到了淫狂的顶点，正把她肚子里最腌臜的字眼一股脑儿倒出来，撺掇那招摇的黑小子去咬那黄皮的。两个小伙子蹦蹦跶跶地转着圈，用滑稽的手势互相威吓。
 
@@ -47,7 +48,7 @@ The girl had worked herself up to the highest pitch of obscene frenzy and was si
 
 「她是他名下替他生利的一份好货么？」
 
-「从前是。可俺听说，她把他还手底下另一个妞儿给揍了——一个浅棕的，从前交的钱比她多，黄皮王子就为这个把她撵了。」……
+「从前是。可俺听说，她把他手底下另一个妞儿给揍了——一个浅棕的，从前交的钱比她多，黄皮王子就为这个把她撵了。」……
 
 ===Original===
 “You lowest-down face-artist!” the girl shrieked at Yaller Prince. “I'll bawl it out so all a Harlem kain know what you is.” And ravished by the fact that she was humiliating her onetime lover, she gesticulated wildly.
@@ -136,7 +137,8 @@ In the late afternoon he lingered along Seventh Avenue in a new nigger-brown sui
 
 Except for that, Jake had learned to prefer the English cut of clothes. Such first-rate tweed stuff, and so cheap and durable compared with American clothes! Jake knew nothing of tariff laws and naively wondered why the English did not spread their fine cloth all over the American clothes market.… He worked up his shoulders in his nigger-brown coat. It didn't feel right, didn't hang so well. There was something a little too chic in American clothes. Not nearly as awful as French, though, Jake horse-laughed, vividly remembering the popular French styles. Broad-pleated, long-waisted, tight-bottomed pants and close-waisted coats whose breast pockets stick out their little comic signs of color.… Better color as a savage wears it, or none at all, instead of the Frenchman's peeking bit. The French must consider the average bantam male killing handsome, and so they make clothes to emphasize all the angular elevated rounded and pendulated parts of the anatomy.…
 ===Chinese===
-杰克独自回家，心境已经不同了——不再是蒲公英丛里烧得他浑身发热的那种诗一样的心绪。「黑鬼们磨着刀，要割彼此的喉咙。总在打架。是男人就得打。倒不是因为『黄皮王子』是个 p.i.……换成俺，换成随便哪个，都一样。咱们在哈莱姆挨得太近、挤得太稠。咱们中间，得来点儿新鲜空气。……冲一个安分守己、一个字也没说的受过教育的黑鬼下死手。……俺琢磨，比利成天揣着他那条不叫的狗，是有道理的。不过他开着赌场，不揣也不行。话虽这么说，俺自己也赌，黑鬼们哪阵子发疯发狂，你永远料不准。俺琢磨，就把比利那条小狗接过来吧，行。反正也不花俺一个钱。」……
+
+杰克独自回家，心境已经不同了——不再是蒲公英丛里烧得他浑身发热的那种诗一样的心绪。「黑鬼们磨着刀，要割彼此的喉咙。总在打架。是男人就得打。倒不是因为『黄皮王子』是个拉皮条的（p.i.）……换成俺，换成随便哪个，都一样。咱们在哈莱姆挨得太近、挤得太稠。咱们中间，得来点儿新鲜空气。……冲一个安分守己、一个字也没说的受过教育的黑鬼下死手。……俺琢磨，比利成天揣着他那条不叫的狗，是有道理的。不过他开着赌场，不揣也不行。话虽这么说，俺自己也赌，黑鬼们哪阵子发疯发狂，你永远料不准。俺琢磨，就把比利那条小狗接过来吧，行。反正也不花俺一个钱。」……
 
 傍晚时分，他一身崭新的黑棕色西服，在第七大道上流连。那套上好的灰色英国西服，已经不配再招摇过市了。美国西服上身却没那么合体。杰克看得出来，也感觉得出来。……美国西服唯一叫他更受用的一点，是那配皮带穿的裤子，还有那两只胯上的口袋。倘若你沾了美国的习惯，擦脸巾不掖在胸前口袋里像件滑稽的装饰品，而是掖在胯上；倘若你又像比利·比亚斯一样，惯于随身揣一件钢硬的家什，那还有比两只胯兜更便当的吗？
 
@@ -344,6 +346,7 @@ Rose had stepped up a little higher in her profession and had been engaged to to
 “All the same, I don't feel like the Congo tonight,” said Jake. “Le's go to Sheba Palace and jazz around a little.”
 ---
 ===Chinese===
+
 「想到『刚果』转一圈去么？」比利问。
 
 「啊，不去。」
@@ -352,7 +355,7 @@ Rose had stepped up a little higher in her profession and had been engaged to to
 
 罗丝（Rose）在行当里又高升了一步，受聘随一个黑人剧团去西部巡演了。
 
-「话虽这么说，今儿夜里俺也不想去『刚果』，」杰克说。「咱们出示巴宫去，爵士它一小会儿。」
+「话虽这么说，今儿夜里俺也不想去『刚果』，」杰克说。「咱们去示巴宫，爵士它一小会儿。」
 ---
 
 ===Original===

@@ -18,8 +18,6 @@ Roxhythe kissed his hand.
 
 罗克斯海斯吻了吻手指。
 
----
-
 ===Original===
 “I have, Sir. I wished to acquaint you with it before I returned to France, so I begged this audience.”
 
@@ -37,8 +35,6 @@ Charles nodded.
 “事情总算有进展了？”
 
 “很有起色，陛下。不过我想，您别指望今年便能有结局。”
-
----
 
 ===Original===
 “*Mort de ma vie!* How much longer am I to wait? It is December now and we have been negotiating for over a year!”
@@ -58,8 +54,6 @@ Charles nodded.
 
 “断然不敢，陛下。我劝您且等。我想这事至迟开春便有了结。”
 
----
-
 ===Original===
 “I suppose I must be patient then. But have you discovered the price?”
 
@@ -77,8 +71,6 @@ Roxhythe watched the Duke move angrily and scowl.
 “夫人（Madame，奥尔良夫人）向来含糊其辞。显然，路易是想先瞧清楚自己究竟须出多少。”
 
 “是啊，他手紧。我妹妹怎么说？”
-
----
 
 ===Original===
 “She’s hinted at sixty thousand pounds yearly, Sir.”
@@ -98,8 +90,6 @@ James flushed and stirred again. The King laughed.
 
 詹姆斯涨红了脸，又不自在地扭动起来。国王笑了。
 
----
-
 ===Original===
 “Incomparable Roxhythe! What said she to that?”
 
@@ -117,8 +107,6 @@ Charles played with one of his thick curls. He was frowning slightly.
 查理把弄着自己一绺浓密的鬈发，眉头微微蹙起。
 
 “罗克斯海斯，你绕着话头兜圈子。我究竟能稳稳当当地要多大一笔？”
-
----
 
 ===Original===
 My lord studied his polished fingernails. For a moment he did not speak; the King’s frown was reflected on his face.
@@ -138,8 +126,6 @@ The Duke straightened in his chair.
 
 “简直是笑话！”他声音沙哑地说道。“二十万镑！您准是疯了，大人！”
 
----
-
 ===Original===
 Roxhythe said nothing. Charles who had been fondling one of his dogs put it down. He was all attention.
 
@@ -157,8 +143,6 @@ Roxhythe said nothing. Charles who had been fondling one of his dogs put it down
 “我知道如此，陛下。”
 
 “何以见得？”
-
----
 
 ===Original===
 Roxhythe twisted one of his rings round.
@@ -178,8 +162,6 @@ Roxhythe twisted one of his rings round.
 
 “我还说过，陛下，她是位极明白事的居间人。这话我如今还是这么说。要她公开站在您这一边，断无可能；可她依旧帮得上忙。”
 
----
-
 ===Original===
 “She told you that Louis would go to that figure?”
 
@@ -197,8 +179,6 @@ Charles ignored him.
 “罗克斯海斯勋爵大人接受印象倒真够快的！”公爵讥笑道。
 
 查理没有理会他。
-
----
 
 ===Original===
 “You are sure of this, David?”
@@ -218,8 +198,6 @@ This seemed to satisfy the King. He sat with his chin in his hand, thinking.
 
 这话似乎让国王满意了。他手托下巴坐着，思忖起来。
 
----
-
 ===Original===
 “Louis would never pay me such a sum without a struggle,” he mused. “If I stand too firm, I may lose all. …”
 
@@ -237,8 +215,6 @@ This seemed to satisfy the King. He sat with his chin in his hand, thinking.
 “——可话又说回来，正如你方才所言，高明得很：我若要被人买，价钱就得高。”
 
 “罗克斯海斯勋爵大人说得倒轻巧！”詹姆斯抢白道。“这样的事态他未必有十分把握。路易决计出不到那个数目。这可能吗？”
-
----
 
 ===Original===
 Roxhythe’s calm eyes surveyed him.
@@ -258,8 +234,6 @@ Roxhythe’s calm eyes surveyed him.
 
 “不费一番争夺便到手的东西，也就不值得要，陛下。”
 
----
-
 ===Original===
 “A King does not haggle!” retorted James.
 
@@ -277,8 +251,6 @@ James brought his fist down on the table with some force.
 “罗克斯海斯说得对，”国王附和道。“我的信条，就是把法王给得起的东西榨个干净。”
 
 詹姆斯一拳擂在桌上，颇用了几分力气。
-
----
 
 ===Original===
 “The whole business is degrading and un-Kinglike! I mislike secret negotiations. We show ourselves afraid of the Government by trafficking with France behind its back. Why not do the thing openly and Royally?”
@@ -298,8 +270,6 @@ James brought his fist down on the table with some force.
 
 “不必怕？詹米，我原还当你更有见识。你要看英格兰再洒一遍血么？要把我们两颗脑袋一齐置于险地么？”
 
----
-
 ===Original===
 “I would have straight dealings, and the Faith at all costs.”
 
@@ -317,8 +287,6 @@ Charles grimaced.
 “什么都比这桩偷偷摸摸的条约强！”
 
 查理做了个怪相。
-
----
 
 ===Original===
 “Even exile? No, no Jamie! This is an easier way.”
@@ -338,8 +306,6 @@ Charles grimaced.
 
 “条约一旦败露，您的人望也就完了，”公爵回嘴道。
 
----
-
 ===Original===
 A little chuckle escaped the King.
 
@@ -357,8 +323,6 @@ A little chuckle escaped the King.
 “会失掉某几个派系的人望，”罗克斯海斯一本正经地回答。
 
 “至多一时罢了。”
-
----
 
 ===Original===
 “That depends, Sir, on how far you play into Louis’ hands.”
@@ -378,8 +342,6 @@ The Duke rose and went over to the window. For some moments he stood staring out
 
 “他尽管要求，我可不见得会照办，”查理微笑道。
 
----
-
 ===Original===
 “You will have to,” said James, tersely. “Oh, there are many points against this alliance!” He paced up and down the floor, his hands linked behind his back. Suddenly he stopped, and faced the King. “Sir, I implore you, have the matter put before the Cabinet! Enforce your will upon them, but make an honourable and a safe treaty! No one wants the alliance more than do I, but I do not want to play the part of catspaw to Louis, as we must if we make these secret terms. We show Louis that we stand in fear of Parliament. Oh, ’tis madness, Sir! I have thought well on it, and I know ’tis madness.”
 
@@ -397,8 +359,6 @@ James stared.
 “詹姆斯，你错了。你难道看不出，给路易当爪牙的不会是我？”
 
 詹姆斯瞪大了眼睛。
-
----
 
 ===Original===
 “Who then?”
@@ -418,8 +378,6 @@ James shook off his hand.
 
 詹姆斯甩开了他的手。
 
----
-
 ===Original===
 “The suspense has turned your brain! You must indeed be mad if you think that!”
 
@@ -437,8 +395,6 @@ James shook off his hand.
 “呸！他们炮制出来的这纸密约，您一旦签了字，路易就把您攥在手心里了！您若有一处没能照办，他就会向政府告发您！而且您的报酬，他也会一个子儿不付！”
 
 “告发我？您当真这么想？”
-
----
 
 ===Original===
 “Assuredly!”
@@ -458,8 +414,6 @@ James shook off his hand.
 
 “你可真反复无常，”查理叹道。“方才还是你在逞那不怕死的好汉，这会儿你怯得连我从来不曾怯过。你就这么疼爱那政府？”
 
----
-
 ===Original===
 “No, by heaven!”
 
@@ -477,8 +431,6 @@ James shook off his hand.
 “我非难的并不是这个。……”
 
 “你怕的是到头来轮到我被路易诓骗。我不会。你怕的是套上法兰西的轭。也决计不会叫你去扛。”
-
----
 
 ===Original===
 “I fear you will sell England to France!” said James, impetuously.
@@ -498,8 +450,6 @@ James shook off his hand.
 
 “你尽可以信。”
 
----
-
 ===Original===
 “And that is your last word? You’ll not lay the matter before the Cabinet?”
 
@@ -517,8 +467,6 @@ James shook his head wearily.
 “詹姆斯，三国同盟的盟约摆在眼前，我怎么能提交？”
 
 詹姆斯倦怠地摇了摇头。
-
----
 
 ===Original===
 “I know not. Ye seem able to do most things.” He paused. “Well, there’s naught to be gained by argument. I’ll leave you.”

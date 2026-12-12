@@ -10,13 +10,14 @@ Gonsalez had left that morning for Paris, Poiccart went by the afternoon train, 
 The strain of the fight had told on them, all three. Financially, the cost of the war had been heavy, but that strain they could stand better than any other, for had they not the fortune of—Courlander; in case of need they knew their man.
 
 ===Chinese===
+
 曼弗雷德
 
 曼弗雷德独自坐在刘易舍姆的宅子里——替他看宅的老太太只当他是「一位搞音乐的外国绅士」——罩灯的光线幽暗柔和，他一脸倦容。手边的桌上摊着一本书，他身旁的矮凳上摆着一套银质咖啡具和一只空咖啡杯。他感到一阵战后的虚脱。这个奇特的人给自己派定了一件永无止境的任务。摧毁红色百人团的力量，只是一场战斗的终结，而这终结又为下一场战斗扫清了场地——只是他的肉体已经疲惫了。
 
-冈萨雷斯那天早晨已动身去巴黎，普瓦卡尔乘午后的火车走了，明天他也将与他们会合。
+冈萨雷斯那天早晨已动身去巴黎，普瓦卡乘午后的火车走了，明天他也将与他们会合。
 
-战斗的紧张在三个人身上都留下了印痕。财政上，这场战争的耗费颇为沉重，但这种压力他们比谁都扛得住，因为他们不是握有——库尔兰的家财么；真到急需之时，他们知道该找谁。
+战斗的紧张在三个人身上都留下了印痕。财政上，这场战争的耗费颇为沉重，但这种压力他们比谁都扛得住，因为他们不是握有——考特兰德的家财么；真到急需之时，他们知道该找谁。
 
 ===Original===
 All the world had been searched before they—the first Four—had come together—Manfred, Gonsalez, Poiccart, and the man who slept eternally in the flower-grown grave at Bordeaux. As men taking the oaths of priesthood they lived down the passions and frets of life. Each man was an open book to the other, speaking his most secret thought in the faith of sympathy, one dominating thought controlling them all.
@@ -26,7 +27,8 @@ They had made the name of the Four Just Men famous or infamous (according to you
 There was no gradation of punishment: a warning, a second warning—then death.
 
 ===Chinese===
-他们——最初的四人——走到一起之前，找遍了整个世界：曼弗雷德、冈萨雷斯、普瓦卡尔，还有那位长眠在波尔多花冢之中的人。他们如同立下神职誓愿的僧侣，磨平了生命中的种种欲念与烦忧。彼此之间人人都是一本摊开的书，凭着心心相印的信任道出最隐秘的念头，而一个共同的信念统摄着他们所有人。
+
+他们——最初的四人——走到一起之前，找遍了整个世界：曼弗雷德、冈萨雷斯、普瓦卡，还有那位长眠在波尔多花冢之中的人。他们如同立下神职誓愿的僧侣，磨平了生命中的种种欲念与烦忧。彼此之间人人都是一本摊开的书，凭着心心相印的信任道出最隐秘的念头，而一个共同的信念统摄着他们所有人。
 
 他们使「四义人」之名响彻整个文明世界——是流芳还是遗臭，全看你从哪个立场衡量。他们作为一股新力量进入了公众生活与私人生活。有那么一些人，逍遥于法律之外，坑害自己的同类；有人形的恶鬼，靠啃食无辜无助者的血肉与灵魂养肥自己；有大亨巨擘，时而在需要时搬出法律助威，时而又视情势把法律一脚踢开。这些人都得听命于一种新的法律、一座新的法庭。世上已经长出了无法矫正的体制、无从惩处的公司；有人受到精心起草的法律条文的庇护，也有人把世人的容忍限度拿捏得分毫不差。以正义之名，这几个人出手迅疾、冷静、无情。大骗子、皮条客、教唆伪证者、贿赂陪审团者——一律处死。
 

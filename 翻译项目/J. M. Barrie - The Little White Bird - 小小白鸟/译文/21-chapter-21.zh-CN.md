@@ -10,13 +10,13 @@ We had been together, we three, in my rooms, David telling me about the fairy la
 Fairy me tribber is what you say to the fairies when you want them to give you a cup of tea, but it is not so easy as it looks, for all the *r*'s should be pronounced as *w*'s, and I forget this so often that David believes I should find difficulty in making myself understood.
 
 ===Chinese===
-"Fairy me tribber"是你想让仙人给你端杯茶时说的话，但做起来并不像看上去那么容易，因为所有的 *r* 都要发成 *w* 的音，而我总是忘记这一点，以至于大卫觉得我根本没法让人听懂。
+"Fairy me tribber"是你想让仙子给你端杯茶时说的话，但做起来并不像看上去那么容易，因为所有的 *r* 都要发成 *w* 的音，而我总是忘记这一点，以至于大卫觉得我根本没法让人听懂。
 
 ===Original===
 "What would you say," he asked me, "if you wanted them to turn you into a hollyhock?" He thinks the ease with which they can turn you into things is their most engaging quality.
 
 ===Chinese===
-"如果你想要他们把你变成一株蜀葵（hollyhock），你会怎么说？"他问我。他认为仙人能轻而易举地把人变成各种东西，这是他们最迷人的本事。
+"如果你想要他们把你变成一株蜀葵（hollyhock），你会怎么说？"他问我。他认为仙子能轻而易举地把人变成各种东西，这是他们最迷人的本事。
 
 ===Original===
 The answer is Fairy me lukka, but though he had often told me this I again forgot the lukka.
@@ -40,7 +40,7 @@ He himself had provided me with this objection not long before, but now he seeme
 Fairy me bola means "Turn me back again," and David's discovery made me uncomfortable, for I knew he had hitherto kept his distance of the fairies mainly because of a feeling that their conversions are permanent.
 
 ===Chinese===
-"Fairy me bola"的意思是"再把我变回来"。大卫的这个发现让我不安起来，因为我知道他之前一直对仙人敬而远之，主要就是因为觉得他们一旦把你变过去就变不回来了。
+"Fairy me bola"的意思是"再把我变回来"。大卫的这个发现让我不安起来，因为我知道他之前一直对仙子敬而远之，主要就是因为觉得他们一旦把你变过去就变不回来了。
 
 ===Original===
 So I returned him to his home. I send him home from my rooms under the care of Porthos. I may walk on the other side unknown to them, but they have no need of me, for at such times nothing would induce Porthos to depart from the care of David. If anyone addresses them he growls softly and shows the teeth that crunch bones as if they were biscuits. Thus amicably the two pass on to Mary's house, where Porthos barks his knock-and-ring bark till the door is opened. Sometimes he goes in with David, but on this occasion he said goodbye on the step. Nothing remarkable in this, but he did not return to me, not that day nor next day nor in weeks and months. I was a man distraught; and David wore his knuckles in his eyes. Conceive it, we had lost our dear Porthos—at least—well—something disquieting happened. I don't quite know what to think of it even now. I know what David thinks. However, you shall think as you choose.
@@ -52,7 +52,7 @@ So I returned him to his home. I send him home from my rooms under the care of P
 My first hope was that Porthos had strolled to the Gardens and got locked in for the night, and almost as soon as Lockout was over I was there to make inquiries. But there was no news of Porthos, though I learned that someone was believed to have spent the night in the Gardens, a young gentleman who walked out hastily the moment the gates were opened. He had said nothing, however, of having seen a dog. I feared an accident now, for I knew no thief could steal him, yet even an accident seemed incredible, he was always so cautious at crossings; also there could not possibly have been an accident to Porthos without there being an accident to something else.
 
 ===Chinese===
-我最初指望的是波托斯逛到了花园里，被锁在里面过夜了，所以闭园刚一结束我就赶去打听。但没有关于波托斯的任何消息，不过我听说有人据说在花园里过了一夜——一位年轻的先生，园门一开就匆匆走了出来。但他没有提到见过一只狗。这时我开始担心出了事故，因为我知道没有小偷能偷走它，然而即便是事故似乎也不太可能，它在路口总是那么小心翼翼的；况且波托斯要是出了什么事，不可能不牵连到别的什么东西。
+我最初指望的是波托斯逛到了花园里，被锁在里面过夜了，所以禁园时间刚一结束我就赶去打听。但没有关于波托斯的任何消息，不过我听说有人据说在花园里过了一夜——一位年轻的先生，园门一开就匆匆走了出来。但他没有提到见过一只狗。这时我开始担心出了事故，因为我知道没有小偷能偷走它，然而即便是事故似乎也不太可能，它在路口总是那么小心翼翼的；况且波托斯要是出了什么事，不可能不牵连到别的什么东西。
 
 ===Original===
 David in the middle of his games would suddenly remember the great blank and step aside to cry. It was one of his qualities that when he knew he was about to cry he turned aside to do it and I always respected his privacy and waited for him. Of course being but a little boy he was soon playing again, but his sudden floods of feeling, of which we never spoke, were dear to me in those desolate days.

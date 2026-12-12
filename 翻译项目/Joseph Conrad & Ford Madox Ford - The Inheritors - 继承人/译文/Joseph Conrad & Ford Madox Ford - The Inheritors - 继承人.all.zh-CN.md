@@ -88,7 +88,7 @@ She shook her head. No. She was not an Australian either, she came from none of 
 “You are not English,” I affirmed. “You speak too well.” I was piqued. She did not answer. She smiled again and I grew angry. In the cathedral she had smiled at the verger’s commendation of particularly abominable restorations, and that smile had drawn me toward her, had emboldened me to offer deferential and condemnatory remarks as to the plaster-of-Paris mouldings. You know how one addresses a young lady who is obviously capable of taking care of herself. That was how I had come across her. She had smiled at the gabble of the cathedral guide as he showed the obsessed troop, of which we had formed units, the place of martyrdom of Blessed Thomas, and her smile had had just that quality of superseder’s contempt. It had pleased me then; but, now that she smiled thus past me﻿—it was not quite at me﻿—in the crooked highways of the town, I was irritated. After all, I was somebody; I was not a cathedral verger. I had a fancy for myself in those days﻿—a fancy that solitude and brooding had crystallised into a habit of mind. I was a writer with high﻿—with the highest﻿—ideals. I had withdrawn myself from the world, lived isolated, hidden in the countryside, lived as hermits do, on the hope of one day doing something﻿—of putting greatness on paper. She suddenly fathomed my thoughts: “You write,” she affirmed. I asked how she knew, wondered what she had read of mine﻿—there was so little.
 
 ===Chinese===
-“你不是英国人，”我断言道，“你的英文说得太好了。”我有点着恼。她不回答，又是一笑，我便生了气。在大教堂里，司事对几处特别不堪入目的修复工程大加赞颂，她当时冲那话微微一笑，正是那一笑把我引到她跟前，壮了我的胆，叫我就那些熟石膏线脚发了一通既谦恭又痛加贬斥的议论。你知道，对一位明摆着自己照管得了自己的年轻姑娘，人是怎么开口搭话的。我就是这样遇上她的。教堂导游领着一队听得入魔的游客——我和她也在队里各占一席——去看真福托马斯（Blessed Thomas）的殉难之地，一路上絮絮叨叨，她冲那絮叨微笑，那微笑里恰是那么一种取而代之者的轻蔑。那时我觉得有趣；可是此刻，在城里弯弯曲曲的大街上，她这样从我们身边笑过去——并不完全是冲我笑——我就恼了。毕竟我不是无名之辈；我可不是教堂司事。那些日子里我对自己颇有几分自许——孤寂与苦思又把这自许结晶成了一种心性上的积习。我是个有着高远的——有着至高——理想的作家。我退出了尘世，离群索居，遁迹乡野，像隐士那样活着，全指望有朝一日做成一件什么——把伟大落到纸上。
+“你不是英国人，”我断言道，“你的英文说得太好了。”我有点着恼。她不回答，又是一笑，我便生了气。在大教堂里，司事对几处特别不堪入目的修复工程大加赞颂，她当时冲那话微微一笑，正是那一笑把我引到她跟前，壮了我的胆，叫我就那些熟石膏线脚发了一通既谦恭又痛加贬斥的议论。你知道，对一位明摆着自己照管得了自己的年轻姑娘，人是怎么开口搭话的。我就是这样遇上她的。教堂导游领着一队听得入魔的游客——我和她也在队里各占一席——去看真福托马斯（Blessed Thomas）的殉难之地，一路上絮絮叨叨，她冲那絮叨微笑，那微笑里恰是那么一种取而代之者的轻蔑。那时我觉得有趣；可是此刻，在城里弯弯曲曲的大街上，她这样从我身边笑过去——并不完全是冲我笑——我就恼了。毕竟我不是无名之辈；我可不是教堂司事。那些日子里我对自己颇有几分自许——孤寂与苦思又把这自许结晶成了一种心性上的积习。我是个有着高远的——有着至高——理想的作家。我退出了尘世，离群索居，遁迹乡野，像隐士那样活着，全指望有朝一日做成一件什么——把伟大落到纸上。她忽然看透了我的心思：“你写东西。”她断言道。我问她怎么知道，暗自猜度她读过我些什么——我写的东西实在太少了。
 
 ===Original===
 “Are you a popular author?” she asked.
@@ -1791,7 +1791,7 @@ Lea, it appeared, had advised him to publish a manuscript by a man called Howden
 The man was an original. He had no idea that I might feel insulted; indeed, he really wanted to be pleasant, and condescending, and forgiving. I didn’t feel insulted. He was too big for his clothes, gave that impression at least, and he wore black kid gloves. Moreover, his eyes never left the cornice of the room. I saw him rather often after that night, but never without his gloves and never with his eyes lowered.
 
 ===Chinese===
-此人是个怪杰。他压根想不到我可能会觉得受了侮辱；的确，他是真心想显得和气、屈尊又宽厚。我并不觉得受辱。他的身量大得衣服盛不下——至少给人那个印象——我还戴着一双黑色小山羊皮手套。再者，他的眼睛从不离开屋子的檐口线。那晚以后我相当常见他，但从不曾见他脱下手套，也从不曾见他垂下眼睛。
+此人是个怪杰。他压根想不到我可能会觉得受了侮辱；的确，他是真心想显得和气、屈尊又宽厚。我并不觉得受辱。他的身量大得衣服盛不下——至少给人那个印象——他还戴着一双黑色小山羊皮手套。再者，他的眼睛从不离开屋子的檐口线。那晚以后我相当常见他，但从不曾见他脱下手套，也从不曾见他垂下眼睛。
 
 ===Original===
 “And﻿ ﻿… eh﻿ ﻿…” he asked, “what are you doing now, Mr. Granger?”
@@ -1991,7 +1991,7 @@ Miss Churchill turned swiftly, almost apprehensively, toward him. She uttered my
 “Oh, ah﻿ ﻿… Mrs. Granger’s son, I presume.﻿ ﻿… I wasn’t aware.﻿ ﻿…” The hesitation of his manner made me feel as if we never should get anywhere﻿—not for years and years.
 
 ===Chinese===
-“哦，啊……想必是格兰杰太太（Mrs. Granger）的公子了。……失敬，我先前不晓得。……”
+“哦，啊……想必是格兰杰太太（Mrs. Granger）的公子了。……失敬，我先前不晓得。……”他那种吞吞吐吐的态度，让我觉得我们永远也谈不到正题上去——哪怕耗上好多年也谈不到。
 
 ===Original===
 “No,” I said, rather brusquely, “I’m only from the *Hour*.”
@@ -2439,7 +2439,7 @@ Churchill smiled pleasantly.
 “Oh, you know,” she said, with a fine affectation of aloofness, “we shall have to be rather hard upon you; we shall crumple you up like﻿—” Churchill had been moving his stick absentmindedly in the dust of the road, he had produced a big *C* *H* *U*. She had erased it with the point of her foot﻿—“like that,” she concluded.
 
 ===Chinese===
-“哦，您知道的，”她说，精致地装出一副超然物外，“我们将不得不对你们相当不容气；我们会把您揉成一团，像——”丘吉尔一直在路边尘土里心不在焉地划着手杖，已经划出了一个大大的 C、H、U。她用鞋尖把它抹掉了——“就像这样。”她收束道。
+“哦，您知道的，”她说，精致地装出一副超然物外，“我们将不得不对你们相当不客气；我们会把您揉成一团，像——”丘吉尔一直在路边尘土里心不在焉地划着手杖，已经划出了一个大大的 C、H、U。她用鞋尖把它抹掉了——“就像这样。”她收束道。
 
 ===Original===
 He laid his head back and laughed almost heartily.
@@ -3079,7 +3079,7 @@ We were on the best of terms﻿—we two. She mothered me, as she mothered every
 “Oh,” I answered, “I’m not indiscreet﻿—not essentially.”
 
 ===Chinese===
-“哦，”我答道，“我并非口风不严——本质上不严。”
+“哦，”我答道，“我并非口风不严——本质上不算。”
 
 ===Original===
 The other three were somewhat tardy in making their drawing-room appearance. I had a sense of them, leaning their heads together over the edges of the table. In the interim a rather fierce political dowager convoyed two well-controlled, blond daughters into the room. There was a continual coming and going of such people in the house; they did with Miss Churchill social business of some kind, arranged electoral rarée-shows, and whatnot; troubled me very little. On this occasion the blond daughters were types of the sixties’ survivals﻿—the type that unemotionally inspected albums. I was convoying them through a volume of views of Switzerland, the dowager was saying to Miss Churchill:
@@ -3509,7 +3509,7 @@ A door behind me must have opened, for I heard the sounds of a concluding tirade
 “*Gr-r-rangeur﻿—Eschingan﻿—eh bien﻿—il entend. Et moi, j’entends, moi aussi. Tu veux me jouer contre elle. La Grangeur﻿—pah! Consoles-toi avec elle, mon vieux. Je ne veux plus de toi. Tu m’as donné de tes sales rentes Groenlandoises, et je n’ai pas pu les vendre. Ah, vieux farceur, tu vas voir ce que j’en vais faire.*”
 
 ===Chinese===
-“Gr-r-rangeur—Eschingan—eh bien—il entend. Et moi, j’entends, moi aussi. Tu veux me jouer contre elle. La Grangeur—pah! Consoles-toi avec elle, mon vieux. Je ne veux plus de toi. Tu m’as donné de tes sales rentes Groenlandoises, et je n’ai pas pu les vendre. Ah, vieux farceur, tu vas voir ce que j’en vais faire.（格兰——若——埃辛冈——好嘛——他听得见。我呢，我也听得见。你想拿我当筹码去对付她。勒·格兰若——呸！老东西，你找她去彼此安慰吧。我不要再要你了。你把你那些臭格陵兰债券塞给我，我一张都脱不了手。啊，老滑头，你等着瞧我拿它们怎么办。）”
+“Gr-r-rangeur—Eschingan—eh bien—il entend. Et moi, j’entends, moi aussi. Tu veux me jouer contre elle. La Grangeur—pah! Consoles-toi avec elle, mon vieux. Je ne veux plus de toi. Tu m’as donné de tes sales rentes Groenlandoises, et je n’ai pas pu les vendre. Ah, vieux farceur, tu vas voir ce que j’en vais faire.（格兰——若——埃辛冈——好嘛——他听得见。我呢，我也听得见。你想拿我当筹码去对付她。拉·格兰若——呸！老东西，你找她去彼此安慰吧。我再也不要你了。你把你那些臭格陵兰债券塞给我，我一张都脱不了手。啊，老滑头，你等着瞧我拿它们怎么办。）”
 
 ===Original===
 A glorious creature﻿—a really glorious creature﻿—came out of an adjoining room. She was as frail, as swaying as a garden lily. Her great blue eyes turned irefully upon me, her bowed lips parted, her nostrils quivered.
@@ -3839,7 +3839,7 @@ We reached the Opera in time for the end of the first act﻿—it was Aïda, I t
 But the closing notes of each scene found him out in the cool of the corridors, talking, and being talked to by anyone that would vouchsafe him a word.
 
 ===Chinese===
-可每一幕落幕的乐音一起，他人准已到了走廊的凉快地方，正同人说这话；不论谁肯赏他一句话，他也听人家同他说。
+可每一幕落幕的乐音一起，他人准已到了走廊的凉快地方，正同人说着话；不论谁肯赏他一句话，他也听人家同他说。
 
 ===Original===
 “Pick up a lot here,” he explained.
@@ -4165,7 +4165,7 @@ The Duc turned from me to her, smiled and bowed. His smile was inane, but he bow
 A hubbub of angry voices raised itself behind my back. It was one of the contretemps that made the Salon Grangeur famous throughout the city.
 
 ===Chinese===
-一阵怒气冲冲的人声在我背后掀起。这正是那一类意外风波，叫“格兰热沙龙”（Salon Grangeur）名闻全城。
+一阵怒气冲冲的人声在我背后掀起。这正是那一类意外风波，叫“格兰若沙龙”（Salon Grangeur）名闻全城。
 
 ===Original===
 “You forced yourself upon me. Did I say anywhere that you were responsible? If it resembles your particular hell upon earth, what is that to me? You do worse things; you, yourself, monsieur. Haven’t I seen﻿ ﻿… haven’t I seen it?”
@@ -4341,7 +4341,7 @@ She was leaning against the window, playing with the strings of the blinds, and 
 “But,” I said, irresolutely. I could not speak to her; to this new conception of her, in the way I had planned; in the way one would talk to a brilliant, limpid﻿—oh, to a woman of sorts. But I had to take something of my old line. “How would flirting with that man help you?”
 
 ===Chinese===
-“可是，”我说，迟疑不决。我没法照原先打算的那样对她说话；对这个新的她，没法照我盘算的方式说；没法像同比一个光彩焕发、澄澈见底——哦，同比一个好歹算是女人的女人——那样去说。可我又不得不捡回几分我的老套子。“同那个男人调情，对你能有什么帮助？”
+“可是，”我说，迟疑不决。我没法照原先打算的那样对她说话；对这个新的她，没法照我盘算的方式说；没法像同一个光彩焕发、澄澈见底——哦，同一个好歹算是女人的女人——那样去说。可我又不得不捡回几分我的老套子。“同那个男人调情，对你能有什么帮助？”
 
 ===Original===
 “It’s quite simple,” she answered, “he’s to show Callan all Greenland, and Callan is to write﻿ ﻿… Callan has immense influence over a great class, and he will have some of the prestige of﻿—of a Commissioner.”
@@ -4690,7 +4690,7 @@ The panels of the room seemed to act as a sounding-board, the belly of an immens
 That was the general tone of that space of time, but, of course, it was not always that. I used to emerge now and then to breakfast sympathetically with my aunt, sometimes to sit through a meal with the two of them. I danced attendance on them singly; paid depressing calls with my aunt; calls on the people in the Faubourg; people without any individuality other than a kind of desiccation, the shrivelled appearance and point of view of a dried pippin. In revenge, they had names that startled one, names that recalled the generals and flaneurs of an impossibly distant time; names that could hardly have had any existence outside the memoirs of Madame de Sévigné, the names of people that could hardly have been fitted to do anything more vigorous than be reflected in the mirrors of the *Salle des Glaces*. I was so absolutely depressed, so absolutely in a state of suspended animation, that I seemed to conform exactly to my aunt’s ideas of what was desirable in me as an attendant on her at these functions. I used to stand behind chairs and talk, like a good young man, to the assorted *Pères* and *Abbés* who were generally present.
 
 ===Chinese===
-那段时期大体上就是这个调子，当然，也不尽然。我偶尔露一露面，满怀同情地陪老姑母进早餐，有时也同她们两个一起坐完一顿饭。我分别随侍着她们两位；陪老姑母出去作些叫人丧气的拜访——拜访圣日耳曼区那些人家；那些人除了一种干缩之外再无个性，外貌和见解都像一颗干瘪起皱的皮平苹果（pippin）。作为补偿，他们的名字倒叫人一惊，让人想起一个遥远得不可想象的时代里的将军们和浪荡子（flaneurs）；那些名字几乎不可能在塞维涅夫人（Madame de Sévigné）的书简之外存在，那些名字的主人，几乎安派不上任何比映在镜厅（Salle des Glaces）的镜子里去更费力气的用场。我是那么彻底地意气消沉，那么彻底地处于一种假死状态，以至于竟似乎恰恰合乎老姑母的心意——在她眼里，我随她出席这类场合，要的正是这么一个随侍。我惯常站在椅子背后，像个好青年似的，同通常在场的那些形形色色的神父（Pères）、司铎（Abbés）攀谈。
+那段时期大体上就是这个调子，当然，也不尽然。我偶尔露一露面，满怀同情地陪老姑母进早餐，有时也同她们两个一起坐完一顿饭。我分别随侍着她们两位；陪老姑母出去作些叫人丧气的拜访——拜访圣日耳曼区那些人家；那些人除了一种干缩之外再无个性，外貌和见解都像一颗干瘪起皱的皮平苹果（pippin）。作为补偿，他们的名字倒叫人一惊，让人想起一个遥远得不可想象的时代里的将军们和浪荡子（flaneurs）；那些名字几乎不可能在塞维涅夫人（Madame de Sévigné）的书简之外存在，那些名字的主人，几乎派不上任何比映在镜厅（Salle des Glaces）的镜子里去更费力气的用场。我是那么彻底地意气消沉，那么彻底地处于一种假死状态，以至于竟似乎恰恰合乎老姑母的心意——在她眼里，我随她出席这类场合，要的正是这么一个随侍。我惯常站在椅子背后，像个好青年似的，同通常在场的那些形形色色的神父（Pères）、司铎（Abbés）攀谈。
 
 ===Original===
 And then I used to go home and get the atmospheres of these people. I must have done it abominably badly, for the notes that brought Polehampton’s cheques were accompanied by the bravos of that gentleman and the assurances that Miss Polehampton liked my work﻿—liked it very much.
@@ -5220,8 +5220,6 @@ I thought we had seen the last of him, but as in the twilight of the dawn we wai
 
 ===Chinese===
 “哦，政府是不会丢开它的，”她说，在“丢开”二字上轻轻加了重音。他退后一步，避开车轮，我们转进门去，把他一个人留在那里站着。
-
----
 
 ===Original===
 In the great room which was usually given up to the political plotters stood a table covered with eatables and lit by a pair of candles in tall silver sticks. I was conscious of a raging hunger and of a fierce excitement that made the thought of sleep part of a past of phantoms. I began to eat unconsciously, pacing up and down the while. She was standing beside the table in the glow of the transparent light. Pallid blue lines showed in the long windows. It was very cold and hideously late; away in those endless small hours when the pulse drags, when the clock-beat drags, when time is effaced.
@@ -5787,13 +5785,13 @@ He spoke very gently, as if he did not wish to offend me by this closing of the 
 He looked up at me and smiled. “Thank you,” he said. “I believe you think it’s a losing game,” he added, with a touch of gray humour that was like a genial hour of sunlight on a wintry day. I did not answer. A little way down the road Miss Churchill’s carriage whirled into sight, sparkling in the sunlight, and sending up an attendant cloud of dust that melted like smoke through the dog-roses of the leeward hedge.
 
 ===Chinese===
-他抬眼望我，微笑了。“谢谢你，”他说。“我相信，你当这是一场输定了的牌局，”他补上一句，带着一丝灰色的幽默，像冬日里一时和煦的阳光。我没有作声。
+他抬眼望我，微笑了。“谢谢你，”他说。“我相信，你当这是一场输定了的牌局，”他补上一句，带着一丝灰色的幽默，像冬日里一时和煦的阳光。我没有作声。路的前方，丘吉尔小姐的马车疾驰而至，在日光里熠熠生辉，卷起一路随行的尘雾，如轻烟般散入背风树篱的犬蔷薇丛中。
 
 ===Original===
 “So you don’t think much of me as a politician,” Churchill suddenly deduced smilingly. “You had better not tell that to my aunt.”
 
 ===Chinese===
-路的前方，丘吉尔小姐的马车疾驰而至，在日光里熠熠生辉，卷起一路随行的尘雾，如轻烟般散入背风树篱的犬蔷薇丛中。“这么说，你并不怎么把我当政治家看，”丘吉尔忽然含笑推断道，“这话你顶好别让我姑母知道。”
+“这么说，你并不怎么把我当政治家看，”丘吉尔忽然含笑推断道，“这话你顶好别让我姑母知道。”
 
 ===Original===
 I went up to town with Churchill that evening. There was nothing waiting for me there, but I did not want to think. I wanted to be among men, among crowds of men, to be dazed, to be stupefied, to hear nothing for the din of life, to be blinded by the blaze of lights.
@@ -5975,7 +5973,7 @@ I was in the mood for this stability, for the excellent household article that w
 I rang bell after bell of that gloomy central London district. You know what happens. One pulls the knob under the name of the person one seeks﻿—pulls it three, or, it may be, four times in vain. One rings the housekeeper’s bell; it reverberates, growing fainter and fainter, gradually stifled by a cavernous subterranean atmosphere. After an age a head peeps round the opening door, the head of a hopeless anachronism, the head of a widow of early Victorian merit, or of an orphan of incredible age. One asks for So-and-so﻿—he’s out; for Williams﻿—he’s expecting an increase of family, and has gone into the country with madame. And Waring? Oh, he’s gone no one knows where, and Johnson who used to live at Number 44 only comes up to town on Tuesdays now. I exhausted the possibilities of that part of Bloomsbury, the possibilities of variety in the types of housekeepers. The rest of London divided itself into bands﻿—into zones. Between here and Kensington the people that I knew could not be called on after dinner, those who lived at Chiswick and beyond were hyperborean﻿—one was bound by the exigencies of time. It was ten o’clock as I stood reflecting on a doorstep﻿—on Johnson’s doorstep. I must see somebody, must talk to somebody, before I went to bed in the cheerless room at the club. It was true I might find a political stalwart in the smoking-room﻿—but that was a last resort, a desperate and ignominious pis aller.
 
 ===Chinese===
-我在伦敦中心那片阴郁的地段，一家接一家地按铃。你知道那是怎么回事。人在要找的那人名牌底下拉铃钮——拉上三回，或者兴许四回，白拉。人去按管家的铃；铃声空空地回荡，一阵弱似一阵，渐渐被一种地窖般的地下气氛闷熄。过了一个纪元，才有一颗脑袋从开缝的门后探出来——一颗无可救药的时代错乱者的脑袋，一颗维多利亚早期贤德的寡妇的脑袋，或者一颗年纪大得难以置信的孤儿的脑袋。人找某某——他出去了；找威廉斯（Williams）——他家就要添丁，带着太太下乡去了；那么沃林（Waring）呢？哦，他去了个谁也不知道的地方；还有约翰逊（Johnson），从前住在四十四号的，如今只有礼拜二才进城一趟。我把布卢姆斯伯里那一角的可能性用尽了——把管家婆类型的花样用尽了。伦敦的其余部分自分成带——分成地带。从这里到肯辛顿，我认识的人晚饭后便不便再去拜望；住在奇斯威克（Chiswick）及更远的，就属于极北边地了——人被时间的急务捆住了。我在一道门阶上站着出神——在约翰逊的门阶上——已是十点钟了。上床之前——到俱乐部那间凄清的房间里去睡之前——我必须见一见什么人，同一同什么人说话。不错，吸烟室里或许找得到一位政界老将——可那是最后一招，一记孤注一掷、有失体面的下策（pis aller）。
+我在伦敦中心那片阴郁的地段，一家接一家地按铃。你知道那是怎么回事。人在要找的那人名牌底下拉铃钮——拉上三回，或者兴许四回，白拉。人去按管家的铃；铃声空空地回荡，一阵弱似一阵，渐渐被一种地窖般的地下气氛闷熄。过了一个纪元，才有一颗脑袋从开缝的门后探出来——一颗无可救药的时代错乱者的脑袋，一颗维多利亚早期贤德的寡妇的脑袋，或者一颗年纪大得难以置信的孤儿的脑袋。人找某某——他出去了；找威廉斯（Williams）——他家就要添丁，带着太太下乡去了；那么沃林（Waring）呢？哦，他去了个谁也不知道的地方；还有约翰逊（Johnson），从前住在四十四号的，如今只有礼拜二才进城一趟。我把布卢姆斯伯里那一角的可能性用尽了——把管家婆类型的花样用尽了。伦敦的其余部分自分成带——分成地带。从这里到肯辛顿，我认识的人晚饭后便不便再去拜望；住在奇斯威克（Chiswick）及更远的，就属于极北边地了——人被时间的急务捆住了。我在一道门阶上站着出神——在约翰逊的门阶上——已是十点钟了。上床之前——到俱乐部那间凄清的房间里去睡之前——我必须见一见什么人，同什么人说话。不错，吸烟室里或许找得到一位政界老将——可那是最后一招，一记孤注一掷、有失体面的下策（pis aller）。
 
 ===Original===
 There was Fox, I should find him at the office. But it needed a change of tone before I could contemplate with equanimity the meeting of that individual. I had been preparing myself to confront all the ethically excellent young men and Fox was, ethically speaking, far from excellent, middle-aged, rubicund, leery﻿—a free lance of genius. I made the necessary change in my tone of mind and ran him to earth.
@@ -5993,7 +5991,7 @@ The Watteau room was further enlivened by the introduction of a scarlet plush co
 “Hullo, you old country hawbuck,” he said, with spasmodic jocularity; “I’m uncommon glad to see you.” He came to a jerky close, with an indrawing of his breath. “I’m about done,” he went on. “Same old thing﻿—sciatica. Took me just after I got here this afternoon; sent out one of the messengers to buy me a sofa, and here I’ve been ever since. Well, and what’s brought you up﻿—don’t answer, I know all about it. I’ve got to keep on talking until this particular spasm’s over, or else I shall scream and disturb the flow of Soane’s leader. Well, and now you’ve come, you’ll stop and help me to put the *Hour* to bed, won’t you? And then you can come and put me to bed.”
 
 ===Chinese===
-“喂，你这老庄稼汉，”他说，带着一阵阵发作似的诙谐；“见到你我高兴得很。”他猛地刹住话头，倒吸了一口气。“我差不多垮了，”他接着说。“还是老毛病——坐骨神经痛。今天下午我刚到这儿它就把我放倒了；我派了个报馆听差出去给我买了张沙发，打那以后就一直待在这儿。唔，你上城来干什么——别回答，我全知道。我得不停地说话，说到这阵痉挛过去为止，不然我就要喊出声来，搅了索恩那篇社论的文气。好啦，你既来了，就留下来帮我把我这份《时辰报》付印，好不好？然后你再过来把我送上床。”
+“喂，你这老庄稼汉，”他说，带着一阵阵发作似的诙谐；“见到你我高兴得很。”他猛地刹住话头，倒吸了一口气。“我差不多垮了，”他接着说。“还是老毛病——坐骨神经痛。今天下午我刚到这儿它就把我放倒了；我派了个报馆听差出去给我买了张沙发，打那以后就一直待在这儿。唔，你上城来干什么——别回答，我全知道。我得不停地说话，说到这阵痉挛过去为止，不然我就要喊出声来，搅了索恩那篇社论的文气。好啦，你既来了，就留下来帮我把这份《时辰报》付印，好不好？然后你再过来把我送上床。”
 
 ===Original===
 He went on talking at high pressure, exaggerating his expressions, heightening his humorous touches with punctuations of rather wild laughter. At last he came to a stop with a half suppressed “Ah!” and a long indrawing of the breath.
@@ -6091,7 +6089,7 @@ I expressed in my manner general contempt for Evans, and was taking my leave.
 “Oh, yes,” he answered; “but tell him to keep strictly to old Cal’s lines﻿—rub that into him. If he were to get drunk and run in some of his own tips it’d be awkward. People are expecting Cal’s stuff. Tell you what: you take him out to lunch, eh? Keep an eye on the supplies, and ram it into him that he’s got to stick to Cal’s line of argument.”
 
 ===Chinese===
-“哦，是的，”他答道，“不过要告诉他，严格照老卡尔的路线来——把这一点给他死死擦进去。他要是一喝醉，掺进几条他自己的独家消息，那可就难办了。大家盼的是卡尔的东西。这么着吧：你带他出去吃顿午饭，嗯？盯紧酒水，再给他狠狠敲进脑子里去：他必须紧扣卡尔的论证路线。”
+“哦，是的，”他答道，“不过要告诉他，严格照老卡尔的路线来——把这一点给他反复叮嘱透。他要是一喝醉，掺进几条他自己的独家消息，那可就难办了。大家盼的是卡尔的东西。这么着吧：你带他出去吃顿午饭，嗯？盯紧酒水，再给他狠狠敲进脑子里去：他必须紧扣卡尔的论证路线。”
 
 ===Original===
 “Soane’s as bad as ever, then?” I asked.
@@ -6223,7 +6221,7 @@ When I returned, Soane, from his sofa, said something that I did not catch﻿—
 “Oh, for God’s sake,” I answered, “don’t worry me. Have some more coffee and stick to Cal’s line of argument. That’s what Fox said. I’m not responsible.”
 
 ===Chinese===
-“哦，看在上帝份上，”我答道，“别来烦我。再喝点咖啡，紧扣卡尔的论证路线。这是福克斯说的。出了岔子概不负责。”
+“哦，看在上帝份上，”我答道，“别来烦我。再喝点咖啡，紧扣卡尔的论证路线。这是福克斯说的。出了岔子我可不负责。”
 
 ===Original===
 “Deuced queer,” Soane muttered. He began to scribble with a pencil. From the tone of his voice I knew that he had reached the precise stage at which something brilliant﻿—the real thing of its kind﻿—might be expected.
@@ -6355,13 +6353,13 @@ Soane had got hold of a couple of long-stalked glasses. They clinked together wh
 But that was precisely it﻿—it would “shake out some of the supporters,” and give Gurnard his patent excuse. Churchill, I knew, would stick to his line, the saner policy. But so many of the men who had stuck to Churchill would fall away now, and Gurnard, of course, would lead them to his own triumph.
 
 ===Chinese===
-可偏偏就是这个——它正要“抖落掉一批支持者”，正好给格纳德送上一个现成的借口。我知道，丘吉尔会守住他的路线，那更稳妥的政策。可是那么多一直拥附丘吉尔的人，如今要溃散了，而格纳德，当然，会率领他们去成就他自己的凯旋。
+可偏偏就是这个——它正要“抖落掉一批支持者”，正好给格纳德送上一个现成的借口。我知道，丘吉尔会守住他的路线，那更明智的政策。可是那么多一直拥附丘吉尔的人，如今要溃散了，而格纳德，当然，会率领他们去成就他自己的凯旋。
 
 ===Original===
 It was a criminal verdict. Callan had gone out as a commissioner﻿—with a good deal of drum-beating. And this was his report, this shriek. If it sounded across the housetops﻿—if I let it﻿—goodbye to the saner policy and to Churchill. It did not make any difference that Churchill’s *was* the saner policy, because there was no one in the nation sane enough to see it. They wanted purity in high places, and here was a definite, criminal indictment against de Mersch. And de Mersch would﻿—in a manner of speaking, have to be lynched, policy or no policy.
 
 ===Chinese===
-这是一纸刑事判词。卡伦当初是作为特派员出去的——一路锣鼓喧天。这便是他的报告，这一声尖啸。它若响彻各家的屋顶——若我放它响——那就永别了，更稳妥的政策，永别了，丘吉尔。丘吉尔的政策纵然真的更稳妥，也无济于事，因为全国再没有一个头脑够清醒的人看得见这一点。他们要的是高位的清白，而这里正好有一纸明白确凿的刑事控状，控的是德·默施。于是德·默施就——不妨这么说吧——非被私刑处死不可，还讲什么政策不政策。
+这是一纸刑事判词。卡伦当初是作为特派员出去的——一路锣鼓喧天。这便是他的报告，这一声尖啸。它若响彻各家的屋顶——若我放它响——那就永别了，更明智的政策，永别了，丘吉尔。丘吉尔的政策纵然真的更明智，也无济于事，因为全国再没有一个头脑够清醒的人看得见这一点。他们要的是高位的清白，而这里正好有一纸明白确凿的刑事控状，控的是德·默施。于是德·默施就——不妨这么说吧——非被私刑处死不可，还讲什么政策不政策。
 
 ===Original===
 She wanted this, and in all the earth she was the only desirable thing. If I thwarted her﻿—she would﻿ ﻿… what would she do now? I looked at Soane.
@@ -6434,8 +6432,6 @@ I understood that they were loading the carts for the newspaper mails. There was
 
 ===Chinese===
 我明白过来，他们是在往车上装报纸，好发邮班。还来得及叫他们停住。我霍地起身，疾步走向窗前。我正要喊他们别装了。我一把推开窗扉。
-
----
 
 ===Original===
 Of course, I did not stop them. The solution flashed on me with the breath of the raw air. It was ridiculously simple. If I thwarted her, well, she would respect me. But her business in life was the inheritance of the earth, and, however much she might respect me﻿—or by so much the more﻿—she would recognise that I was a force to deflect her from the right line﻿—“a disease for me,” she had said.
@@ -6746,8 +6742,6 @@ I got on to my hands and knees to pick up the paper, of course. What I did not u
 ===Chinese===
 我自然是以双手双膝着地，去拾那份报纸的。我不明白的只是，那水是从哪儿来的。除此之外都相当清楚。像是有人发了病。不，他不是喝醉了；瞧他的牙齿。他们要瞧他的牙齿做什么？他是匹马吗？
 
----
-
 ===Original===
 It must have been I that was in the fit. There were a lot of men round me, the front row on their knees﻿—holding me, some of them. A man in a red coat and plush breeches﻿—a waiter﻿—was holding a glass of water; another had a small bottle. They were talking about me under their breaths. At one end of the horseshoe someone said:
 ===Chinese===
@@ -6992,7 +6986,7 @@ I remembered that day. It was on the downland, under the immense sky, amid the s
 “Well, yes! I’ve hurt you. You have suffered and in your pain you think me vile, but remember that for ages the virtue of tomorrow has been the vileness of today. That which outstrips one, one calls vile. My virtue lies in gaining my end. Pity for you would have been a crime for me. You have suffered. And then? What are you to me? As I came among you I am today; that is where I am triumphant and virtuous. I have succeeded. When I came here I came into a world of﻿—of shadows of men. What were their passions, their joys, their fears, their despair, their outcry, to me? If I had ears, my virtue was to close them to the cries. There was no other way. There was one of us﻿—your friend Fox, I mean. He came into the world, but had not the virtue to hold himself aloof. He has told you, ‘One goes blind down here.’ He began to feel a little like the people round him. He contracted likings and dislikings. He liked you﻿ ﻿… and you betrayed him. So he went under. He grew blind down here. I have not grown blind. I see as I saw. I move as I did in a world of﻿ ﻿… of the pictures of men. They despair. I hear groans﻿ ﻿… well, they are the groans of the dead to me. This to you, down near it, is a mass of tortuous intrigue; vile in its pettiest detail. But come further off; stand beside me, and what does it look like? It is a mighty engine of disintegration. It has crushed out a whole fabric, a whole plane of society. It has done that. I guided it. I had to have my eyes on every little strand of it; to be forever on the watch.
 
 ===Chinese===
-“好吧，是的！我伤害了你。你受了苦，在苦痛之中你觉得我卑劣；可是要记住，多少世代以来，明日的德性一向就是今日的卑劣。凡是把人甩在后头的东西，人就叫它卑劣。我的德性就在于达到我的目的。怜悯你，对我就会是一桩罪。你受了苦。那又怎样？你于我算什么？我今天仍同当初降临到你们中间时一样；我的得胜与有德，正在于此。我成功了。我来到这里的时候，走进的是一个——一个男人的影子的世界。他们的情欲、他们的欢乐、他们的恐惧、他们的绝望、他们的哀号，于我算得了什么？我若有耳朵，我的德性便是把它们向那些呼号闭上。此外没有别的路。我们中间有过一个——我是说你的朋友福克斯。他来到了这个世界，却没有那份超然置身事外的德性。他对你说过的：‘人在下面是会变瞎的。’他开始觉出一点儿像他周围的人了。他沾染上了种种好恶。他喜欢你……而你出卖了他。于是他沉了下去。他在下面变瞎了。我没有变瞎。我还照我当初那样看。我照我当初那样行动，在一个……一个男人们的画像的世界里。他们绝望。我听得见呻吟……好吧，那些于我是死人的呻吟。这东西，在你——贴近它的你——看来，是一团曲折的阴谋；连最琐细的枝节也无不卑劣。可是站远一点；站到我身边来，它看上去像什么？它是一台巨大的瓦解机器。它碾碎了一整个构造，社会的整整一层。这是它做成的。驾驭它的是我。我不得不盯住它的每一缕细线；不得不永远警戒着。
+“好吧，是的！我伤害了你。你受了苦，在苦痛之中你觉得我卑劣；可是要记住，多少世代以来，明日的德性一向就是今日的卑劣。凡是把人甩在后头的东西，人就叫它卑劣。我的德性就在于达到我的目的。怜悯你，对我就会是一桩罪。你受了苦。那又怎样？你于我算什么？我今天仍同当初降临到你们中间时一样；我的得胜与有德，正在于此。我成功了。我来到这里的时候，走进的是一个——一个人们的影子的世界。他们的情欲、他们的欢乐、他们的恐惧、他们的绝望、他们的哀号，于我算得了什么？我若有耳朵，我的德性便是把它们向那些呼号闭上。此外没有别的路。我们中间有过一个——我是说你的朋友福克斯。他来到了这个世界，却没有那份超然置身事外的德性。他对你说过的：‘人在下面是会变瞎的。’他开始觉出一点儿像他周围的人了。他沾染上了种种好恶。他喜欢你……而你出卖了他。于是他沉了下去。他在下面变瞎了。我没有变瞎。我还照我当初那样看。我照我当初那样行动，在一个……一个人们的画像的世界里。他们绝望。我听得见呻吟……好吧，那些于我是死人的呻吟。这东西，在你——贴近它的你——看来，是一团曲折的阴谋；连最琐细的枝节也无不卑劣。可是站远一点；站到我身边来，它看上去像什么？它是一台巨大的瓦解机器。它碾碎了一整个构造，社会的整整一层。这是它做成的。驾驭它的是我。我不得不盯住它的每一缕细线；不得不永远警戒着。
 
 ===Original===
 “And now I stand alone. Yesterday that fabric was everything to you; it seemed solid enough. And where is it today? What is it to you more than to me? There stood Virtue﻿ ﻿… and Probity﻿ ﻿… and all the things that all those people stood for. Well, today they are gone; the very belief in them is gone. Who will believe in them, now that it is proved that their tools were people﻿ ﻿… like de Mersch? And it was I that did it. That, too, is to be accounted to me for virtue.
@@ -7059,8 +7053,6 @@ I had not looked at her; but stood with my eyes averted, very conscious of her s
 
 ===Chinese===
 我不曾看她；只是站在那里，眼望别处，而分明意识到她立在我面前；意识到她那了不起的美，她那了不起的光华。
-
----
 
 ===Original===
 After a long time I went away. I never saw her again. I never saw any one of them all again. Fox was dead and Churchill I have never had the heart to face. That was the end of all that part of my life. It passed away and left me only a consciousness of weakness and﻿ ﻿… and regrets. She remains. One recognises her hand in the trend of events. Well, it is not a very gay world. Gurnard, they say, is the type of the age﻿—of its spirit. And they say that I, the Granger of Etchingham, am not on terms with my brother-in-law.

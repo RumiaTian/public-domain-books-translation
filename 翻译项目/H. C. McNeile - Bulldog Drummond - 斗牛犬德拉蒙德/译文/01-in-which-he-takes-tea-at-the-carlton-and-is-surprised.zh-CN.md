@@ -32,11 +32,12 @@ Her eyes fell on the table, and she advanced into the room wiping her hands on h
 “Demobilised officer,” she read slowly, “finding peace incredibly tedious, would welcome diversion. Legitimate, if possible; but crime, if of a comparatively humorous description, no objection. Excitement essential. Would be prepared to consider permanent job if suitably impressed by applicant for his services. Reply at once Box X10.”
 
 ===Chinese===
+
 「四十五封，」她丈夫板着脸答道，「而且还有的来呢。」他拿起椅子旁边的报纸，把它抖开。
 
 「这就是那东西招来的，」他故作玄虚地接着说，用方方的手指点着一段文字，把报纸直杵到他妻子鼻子底下。
 
-「『退役军官，』她慢吞吞地念道，『觉和平日子烦闷得无以复加，愿觅消遣。可能则求正当；但若系颇含妙趣之犯罪，亦无异议。刺激为第一要义。应征者如能令本人心悦诚服，愿考虑接受长期职位。请即刻函复信箱X10（Box X10）。』
+「退役军官，」她慢吞吞地念道，「觉和平日子烦闷得无以复加，愿觅消遣。可能则求正当；但若系颇含妙趣之犯罪，亦无异议。刺激为第一要义。应征者如能令本人心悦诚服，愿考虑接受长期职位。请即刻函复信箱X10（Box X10）。」
 
 ===Original===
 She put down the paper on a chair and stared first at her husband and then at the rows of letters neatly arranged on the table.
@@ -290,9 +291,10 @@ The girl, who had been glancing round the restaurant, shrugged her shoulders. �
 “Fortunate Aunt Kate.” With a bow Lakington turned away, and through the glass Drummond watched him get his hat and stick from the cloakroom. Then he looked at the girl, and noticed that she had gone a little white.
 
 ===Chinese===
+
 姑娘本来正朝餐厅四下里张望，这时耸了耸肩。「多半吧，」她答道。「我还没完全拿定主意。也许在凯特姨妈家过夜。」
 
-「幸运的凯特姨妈。」拉金顿鞠了一躬，转身走开；隔着玻璃，德拉蒙德望着他从衣帽间取了大衣和手杖。然后他看向姑娘，注意到她的脸色微微发白。
+「幸运的凯特姨妈。」拉金顿鞠了一躬，转身走开；隔着玻璃，德拉蒙德望着他从衣帽间取了帽子和手杖。然后他看向姑娘，注意到她的脸色微微发白。
 
 ===Original===
 “What’s the matter, old thing?” he asked quickly. “Are you feeling faint?”
@@ -474,9 +476,11 @@ Drummond did not answer immediately. Against his saner judgment he was beginning
 The girl laughed scornfully. “Oh! the name is sound enough, if it was his real one. As it is, it’s about as real as his daughter.”
 
 ===Chinese===
+
 「关于他，我能告诉你的很少，」她答道。「他是三个月前到榆园（The Elms）来的——那是拉金顿宅邸的名字。他中等个子，身材敦实；脸刮得干干净净，一头浓密的棕发里微微夹着银丝。他额头宽阔，眼睛是一种冷冷的灰蓝色。可是叫我胆寒的，是他那双手。那双手又大又白，冷酷得不留余地。」她恳求似的转向他。「哦！别以为我在信口开河，」她央求道。「那人吓得我要死——那个人：比拉金顿可怕得多，可怕得多。为了达到目的，他什么事都干得出来，连拉金顿自己都知道，彼得森先生（Mr. Peterson）是他的主子。」
 
 「彼得森，」德拉蒙德喃喃道。「听上去倒是个挺地道的英国老姓。」
+姑娘讥诮地笑了。「哦！姓倒是够地道的——如果那真是他的姓的话。可眼下的情形是，它跟他的女儿一样真。」
 
 ===Original===
 “There is a lady in the case, then?”
@@ -484,7 +488,6 @@ The girl laughed scornfully. “Oh! the name is sound enough, if it was his real
 A faint smile flickered over her companion’s face; he had formed a fairly vivid mental picture of Irma. Then he grew serious again.
 
 ===Chinese===
-姑娘讥诮地笑了。「哦！姓倒是够地道的——如果那真是他的姓的话。可眼下的情形是，它跟他的女儿一样真。」
 
 「这么说，案子里还有一位女士？」
 

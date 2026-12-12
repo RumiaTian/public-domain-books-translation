@@ -76,11 +76,12 @@ The waiter smiled. He was very friendly. Jake half-sprawled over the table. “W
 “What’s it all about?” Jake demanded, flattening down the book on the table with his friendly paw. The waiter was reading the scene between Fanny and Jean when the lover discovers the letters of his mistress’s former woman friend and exclaims: “Ah *Oui… Sapho… toute la lyre.*…”
 
 ===Chinese===
+
 杰克收场时赢了五块钱。他还了侍者的钱，说：「你这家伙够义气。往后在那个洞口，俺总归照应你。」
 
 侍者微微一笑。他待人很亲热。杰克半个身子趴在桌上。「你念的这是啥玩意儿？俺瞅着就像希腊文。」他一个字母一个字母拼那书名：「*S*-*A*-*P*-*H*-*O*，《萨福》（*Sapho*）。」
 
-「这书讲的啥？」杰克追问，用他那只亲热的大手把书按平在桌上。侍者正读到法妮（Fanny）与让（Jean）之间的一场戏：那做情人的发现了情妇旧日女友的书信，失声惊叹：「Ah *oui… Sapho… toute la lyre*（啊，是的……萨福……整架里拉琴都为她鸣响）……」
+「这书讲的啥？」杰克追问，用他那只亲热的大手把书按平在桌上。侍者正读到法妮（Fanny）与让（Jean）之间的一场戏：那做情人的发现了情妇旧日女友的书信，失声惊叹：「啊，是的……萨福……整架里拉琴都为她鸣响（Ah *oui… Sapho… toute la lyre*）……」
 
 ===Original===
 “It’s a story,” he told Jake, “by a French writer named Alphonse Daudet. It’s about a sporting woman who was beautiful like a rose and had the soul of a wandering cat. Her lovers called her Sapho. I like the story, but I hate the use of Sapho for its title.”
@@ -118,13 +119,14 @@ And he told Jake the story of Sappho, of her poetry, of her loves and her passio
 “… Lovely word, eh?”
 
 ===Chinese===
+
 于是他给杰克讲起萨福的故事：讲她的诗，讲她的几段情爱和她对美貌少年法翁（Phaon）的痴恋；还讲她因为爱他，从琉卡狄亚的悬崖纵身跳进了大海。
 
 「她的故事给近代语言留下了两个可爱的词，」侍者说。
 
 「哪两个？」杰克问。
 
-「一个是 Sapphic（萨福体的），一个是 Lesbian（莱斯博斯的）……两个美好的词。」
+「一个是萨福体的（Sapphic），一个是莱斯博斯的（Lesbian）……两个美好的词。」
 
 「那个『莱斯比安』是个啥？」
 
@@ -166,9 +168,10 @@ Charmingly, like a child that does not know its letters, Jake turned the pages o
 “You know French?” the waiter asked.
 
 ===Chinese===
+
 「邦波（Bumbole）！这上头印的语言，跟他们嘴里说的差得可老远了。」
 
-「邦波」如今成了杰克爱用的骂语，顶替了从前那些「胡扯」「见鬼」之类的惊叹。自从在「刚果」的那一夜，他听见那个好斗的西印度群岛姑娘尖声叫嚷「俺抽你这个邦波」，他就一直用这个词。朋友们问他是什么意思，他咧嘴一笑：「去问和尚。」
+「邦波」如今成了杰克爱用的骂语，顶替了从前那些「胡扯」「见鬼」之类的惊叹。自从在「刚果」的那一夜，他听见那个好斗的西印度群岛姑娘尖声叫嚷「俺抽你这个邦波」，他就一直用这个词。朋友们问他是什么意思，他咧嘴一笑：「去问那帮追猴子的。」
 
 「你懂法语？」侍者问。
 
@@ -184,15 +187,16 @@ Charmingly, like a child that does not know its letters, Jake turned the pages o
 “Hm!” Jake made a face and scratched his head. “*Comprendre pas*, chappie. Tell me in straight United States.”
 
 ===Chinese===
-「*Parlee-vous? Mademoiselle, un baiser, s’il vous plait. Voilà!*（会讲法语么？小姐，赏个吻，劳驾。瞧好！）就会这么几句，还是跟那帮法国佬捡来的。」
+
+「会讲法语么？小姐，赏个吻，劳驾。瞧好！（*Parlee-vous? Mademoiselle, un baiser, s』il vous plait. Voilà!*）就会这么几句，还是跟那帮法国佬捡来的。」
 
 「这么说，你也在那边待过？」
 
-「*Au oui, camarade*（是喽，同志），」杰克满面红光。「俺老远老远跑过大洋那边，去追民主，去追那帮德国佬；到头来两样一样也寻不着，俺就把黑屁股一扭，开小差脱离了美国远征军（A.E.F.）……可你呢！你怎么能把这种玩意儿囫囵个儿啃得下去？那些印出来的字儿，俺从来一丝儿亮也瞅不见，老伙计。*Eh bien. Mais vous compris beaucoup*（呃，好家伙。你可真懂得多）。」
+「是喽，同志（*Au oui, camarade*），」杰克满面红光。「俺老远老远跑过大洋那边，去追民主，去追那帮德国佬；到头来两样一样也寻不着，俺就把黑屁股一扭，开小差脱离了美国远征军（A.E.F.）……可你呢！你怎么能把这种玩意儿囫囵个儿啃得下去？那些印出来的字儿，俺从来一丝儿亮也瞅不见，老伙计。呃，好家伙。你可真懂得多（*Eh bien. Mais vous compris beaucoup*）。」
 
-「*C’est ma langue maternelle*（这是我的母语）。」
+「这是我的母语（*C』est ma langue maternelle*）。」
 
-「嗯？」杰克做了个鬼脸，挠挠头皮。「*Comprendre pas*（俺听不懂），老伙计。跟俺说地道的美利坚话吧。」
+「嗯？」杰克做了个鬼脸，挠挠头皮。「俺听不懂（*Comprendre pas*），老伙计。跟俺说地道的美利坚话吧。」
 
 ===Original===
 “French is my native language. I—”
@@ -224,9 +228,10 @@ For the first time he heard the name Toussaint L’Ouverture, the black slave an
 “A black man! A black man! Oh, I wish I’d been a soldier under sich a man!” Jake said, simply.
 
 ===Chinese===
-杰克像个求知若渴的大孩子似的坐着，火车到匹兹堡以前，他学到了许多关于海地的事。他得知法国大革命那股普世的精神，曾远播到那座天涯孤岛，把那里的奴隶托举了起来；得知黑海地的独立，比合众国的独立更富戏剧性、更多姿多彩；得知那是人类「*Liberté, Egalité, Fraternité*（自由、平等、博爱）」的美好理念一次奇异的、几乎无从想象的迸发，撼动过那个浪漫时代的根基。
 
-他头一回听见杜桑·卢维杜尔（Toussaint L’Ouverture）这个名字——一个黑奴，海地奴隶众人的领袖。听见他如何奋战、降服了奴隶主，随后又保护了他们；如何为海地颁定的法令，比《拿破仑法典》含着更多的人间智慧与高贵；如何捍卫他襁褓中的革命，抵御西班牙和英国那两帮秃鹫；如何击溃拿破仑的惩戒远征军；又是如何悲惨地中了文明人的奸计被擒，被解往法国，由拿破仑发落，在一座阴冷的地牢里忧伤而死。
+杰克像个求知若渴的大孩子似的坐着，火车到匹兹堡以前，他学到了许多关于海地的事。他得知法国大革命那股普世的精神，曾远播到那座天涯孤岛，把那里的奴隶托举了起来；得知黑海地的独立，比合众国的独立更富戏剧性、更多姿多彩；得知那是人类「自由、平等、博爱（*Liberté, Egalité, Fraternité*）」的美好理念一次奇异的、几乎无从想象的迸发，撼动过那个浪漫时代的根基。
+
+他头一回听见杜桑·卢维杜尔（Toussaint L』Ouverture）这个名字——一个黑奴，海地奴隶众人的领袖。听见他如何奋战、降服了奴隶主，随后又保护了他们；如何为海地颁定的法令，比《拿破仑法典》含着更多的人间智慧与高贵；如何捍卫他襁褓中的革命，抵御西班牙和英国那两帮秃鹫；如何击溃拿破仑的惩戒远征军；又是如何悲惨地中了文明人的奸计被擒，被解往法国，由拿破仑发落，在一座阴冷的地牢里忧伤而死。
 
 「一个黑人！一个黑人！唉，俺要是当过这号人手底下的兵该有多好！」杰克朴实地说。
 
@@ -350,13 +355,14 @@ Jake listened, rapt, without a word of interruption.
 “Never going to stop. I study now all the same when I get a little time. Every free day I have in New York I spend at the library downtown. I read there and I write.”
 
 ===Chinese===
+
 「那你凭俺神圣的护身兔脚的名义说说，你跑来这白佬的哐哐车上干啥？这可不是学生娃待的地方。依俺看，你那边下头那地方，听着比这儿强老鼻子了。」
 
 「山姆大叔把我安在这儿的。」
 
 「你说的山姆大叔是个啥意思？」杰克嚷起来。「别拿这套屁话搪塞俺。」
 
-「我讲给你听吧，」侍者说。「也许你不知道，世界大战那阵子，山姆大叔一把攫住了海地。我父亲在那边做官员。他不愿山姆大叔待在海地，他说了，而且说得响亮。他们叫他闭嘴，他不肯，他们就把他关进了监牢。我哥哥也出了声，美国海军陆战队把他在大街上打死了。大学里再没有人替我付钱，我只好出来做工。Voilà（瞧，就是这样）！」
+「我讲给你听吧，」侍者说。「也许你不知道，世界大战那阵子，山姆大叔一把攫住了海地。我父亲在那边做官员。他不愿山姆大叔待在海地，他说了，而且说得响亮。他们叫他闭嘴，他不肯，他们就把他关进了监牢。我哥哥也出了声，美国海军陆战队把他在大街上打死了。大学里再没有人替我付钱，我只好出来做工。瞧，就是这样（Voilà）！」
 
 「那你就再不念书了？」
 

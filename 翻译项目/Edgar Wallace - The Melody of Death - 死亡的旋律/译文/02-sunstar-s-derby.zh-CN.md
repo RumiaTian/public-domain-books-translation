@@ -52,7 +52,7 @@ Yet as he looked around it was not the murky clouds banking up over Banstead tha
 
 「是吗？」他问着，抹了抹额头。
 
-可他环顾四周时，抓住他眼睛的并不是班斯特德上空越积越厚的阴云，而是这挤挤挨挨的一大群男男女女，是那些高声颂扬「老字号」信誉与招牌的鲜艳广告牌，是山坡上的一排排棚摊，是为某家威士忌做广告而竖起的一长列帆布围屏，是赛道对面那些看似单薄薄弱的看台——这浩浩荡荡、数不清的人潮里那股喧嚣、鼎沸与生气，让六月里的雷雨这类小事显得无足轻重。
+可他环顾四周时，抓住他眼睛的并不是班斯特德上空越积越厚的阴云，而是这挤挤挨挨的一大群男男女女，是那些高声颂扬「老字号」信誉与招牌的鲜艳广告牌，是山坡上的一排排棚摊，是为某家威士忌做广告而竖起的一长列帆布围屏，是赛道对面那些看似单薄的看台——这浩浩荡荡、数不清的人潮里那股喧嚣、鼎沸与生气，让六月里的雷雨这类小事显得无足轻重。
 
 ===Original===
 "If you only knew how the low brows are pitying you," said Leslie Frankfort, with good-natured annoyance, "you would not be posing for a picture of 'The Ruined Gambler.' My dear chap, you look for all the world, sitting up here with your long, ugly mug adroop, like a model for the coloured plate to be issued with the Christmas Number of the *Anti-Gambling Gazette*. I suppose they have a gazette."

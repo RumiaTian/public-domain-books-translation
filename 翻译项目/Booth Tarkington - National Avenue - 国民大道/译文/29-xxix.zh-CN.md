@@ -10,11 +10,12 @@ So, descending early to the dining-room he had a cup of strong coffee, and left 
 He had a hard day of it; the shells of the shellbacks were tough and seasoned casings, tough as old hickory, and about as penetrable to mere argument. The morning began ominously, and the afternoon came to a close, in the office of Sam Kohn, Junior, in something not far from complete disaster; though Sam insisted, when he and Dan were finally left alone together there, that it was not complete.
 
 ===Chinese===
+
 丹尽其所能宽慰了母亲。“只是一阵神经紧张；——想是音乐听得太多了，”他说；随后回到儿子的房门口，见门锁着，亨利同那扇门一样不应声。做父亲的敲了一遍又一遍，却敲得不重，一面要求开门，一面只得到一片深沉的寂静作答。后来，他听见奥利芬特太太缓步上楼，去睡她那耽搁下的觉，便决定先避开她，等自己定一定神；退回自己房里，却发现牙齿在格格打颤。
 
 他脱下冰凉湿透的衣裳；可床铺似乎同衣裳一样凉；于是他起了身，睡衣外面罩上一件晨袍，再度试着入睡。床还是显得凉——凉得他的牙齿兀自直要打颤。然而他对自己说，他“要操心的事，可比着一点儿凉要紧多了”；在寒战与更要紧的心事之间，他睡得断断续续。细雨蒙蒙的早晨来临时，他浑身发热——热过了头——他复又同自己合计了一通这桩身体上的烦扰，以达观的口吻把发烧打发掉，认为它不配劳自己的神。“打过寒战，有点儿热度再自然不过，”他想。“一会儿就会过去的，*这个*日子我还有别的事要想呢！”
 
-于是他一早便下楼到膳厅，喝了一杯浓浓的咖啡，除了厨娘和他的司机，谁也没见就出了门。同儿子的那场谈话，推迟到了晚上；——丹觉得，等他把老甲壳们收拾服帖，又在科恩父子和另外几位的帮衬下，让第一国民银行瞧瞧，‘催逼’他是使不得的，那时候他说起话来才有威严。
+于是他一早便下楼到膳厅，喝了一杯浓浓的咖啡，除了厨娘和他的司机，谁也没见就出了门。同儿子的那场谈话，推迟到了晚上；——丹觉得，等他把老甲壳们收拾服帖，又在科恩父子和另外几位的帮衬下，让第一国民银行瞧瞧，“催逼”他是使不得的，那时候他说起话来才有威严。
 
 这一天他过得够呛；老甲壳们的壳子，是又硬又见惯风霜的旧壳，硬得跟老山核桃木一个样，光凭讲道理，差不多同样啃不动。上午开得便不吉利；下午收场时——在小萨姆·科恩的写字间里——已离全盘皆输相去不远；只不过，等到屋里终于只剩下他和丹两个人，萨姆还一口咬定，说“全盘”二字，倒也未必。
 

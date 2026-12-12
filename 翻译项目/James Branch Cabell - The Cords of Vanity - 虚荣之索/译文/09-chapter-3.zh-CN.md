@@ -90,7 +90,7 @@ Stella promised to place my name upon her waiting list, and to take up the matte
 ===Chinese===
 于是在随后的整个夏天里，我追随着斯特拉·马斯格罗夫，从一处避暑胜地辗转到另一处，对自己的欲求抱着一种讨人喜欢的、彻头彻尾的坦白。我眼看就要届临成年——按家父遗嘱的条款，届时我将继承他那笔祖产中他没来得及挥霍掉的零星残余。此后我打算在这一行或那一行里大放异彩——究竟哪一行尚未板上钉钉，但首选是做一位不朽的诗人；而在这个时期，我惯于极其动情、极其频繁地大发议论，谈婚姻对一个怀有艺术气质的人所施加的约束是何等有益。
 
-斯特拉答应把我的名字排上她的候补名单，并说到了适当的时节自会着手处理此事；她带着一个细小的、预先排演过的呵欠叹道：身为制度之仆，她不得不把『那些小小的情人与求婚者按字母顺序登记造册，汤森先生。再说，不出一年你多半就会把我掐死的。』
+斯特拉答应把我的名字排上她的候补名单，并说到了适当的时节自会着手处理此事；她带着一个细小的、预先排演过的呵欠叹道：身为制度之仆，她不得不把「那些小小的情人与求婚者按字母顺序登记造册，汤森先生。再说，不出一年你多半就会把我掐死的。」
 
 「我会非常乐意干的，」我狠狠地说，「现在就动手。」
 
@@ -102,11 +102,11 @@ And I began to plead. It does not matter what I said. It never mattered.
 And persons more sensible than I found then far more important things to talk about, such as General Alger’s inefficiency, and General Shafter’s hammock, and “embalmed beef,” and the folly of taking over the Philippines, and Admiral von Diedrich’s behavior, and the yellow fever in our camps and the comparative claims of Messrs. Sampson and Schley to be made rear-admiral; and everybody more or less was demanding “an investigation,” as the natural aftermath of a war.
 
 ===Chinese===
-她端详了我半晌。「你真干得出来，」她终于说道，带着一种不相称的郑重，「这正是为什么——哦，亲爱的罗宾，你超出了我的维度。我有点怕你。我是个可怜的、晕头转向的三角形，竟被一个立方体追求着！」姑娘哀叹道——只有一半是在说笑。
+她端详了我半晌。「你真干得出来，」她终于说道，带着一种不相称的郑重，「这正是为什么——哦，亲爱的罗布，你超出了我的维度。我有点怕你。我是个可怜的、晕头转向的三角形，竟被一个立方体追求着！」姑娘哀叹道——只有一半是在说笑。
 
 于是我开口恳求起来。我说了些什么，无关紧要。从来都无关紧要。
 
-而那些比我明白事理的人，当时自有重要得多的话题可谈，例如：阿尔杰（Alger）将军的庸碌无能，沙夫特（Shafter）将军的吊床，「防腐牛肉」的公案，接管菲律宾是何等愚蠢，冯·迪德里希（von Diedrich）海军上将的行止，我们军营里的黄热病，还有桑普森先生与施莱先生孰先晋衔海军少将之争；总之，人人都在或多或少地嚷着要『来一场调查』，仿佛这是每场战争顺理成章的余波。
+而那些比我明白事理的人，当时自有重要得多的话题可谈，例如：阿尔杰（Alger）将军的庸碌无能，沙夫特（Shafter）将军的吊床，「防腐牛肉」的公案，接管菲律宾是何等愚蠢，冯·迪德里希（von Diedrich）海军上将的行止，我们军营里的黄热病，还有桑普森先生与施莱先生孰先晋衔海军少将之争；总之，人人都在或多或少地嚷着要「来一场调查」，仿佛这是每场战争顺理成章的余波。
 
 ### V / 五
 
@@ -118,11 +118,11 @@ But I suppose I had never any real chance against Peter Blagden. To begin with�
 Besides Peter was eminently likeable. At times I almost liked him myself, for all my fervent envy of his recognized depravity and of the hateful ease with which he thought of something to say in those uncomfortable moments when he and I and Stella were together. At most other times I could talk glibly enough, but before this seasoned scapegrace I was dumb, and felt my reputation to be hopelessly immaculate … If only Stella would believe me to be just the tiniest bit depraved! I blush to think of the dark hints I dropped as to entirely fictitious women who “had been too kind to me. But then”—as I would feelingly lament—“we could never let women alone, we Townsends, you know—”
 
 ===Chinese===
-不过，斯特拉的母亲已经把贝尔米德（Bellemeade）的宅子封了整年，她们要在利奇菲尔德（Lichfield）过冬；于是斯特拉——容我照搬她的原话——答应要『非常非常认真地考虑考虑』。
+不过，斯特拉的母亲已经把贝尔米德（Bellemeade）的宅子封了整年，她们要在利奇菲尔德（Lichfield）过冬；于是斯特拉——容我照搬她的原话——答应要「非常非常认真地考虑考虑」。
 
-但我想，对着彼得·布拉格登（Peter Blagden），我从来就没有过什么真正的机会。首先——虽说斯特拉本人日后自然也会从她母亲名下继承大笔钱财——彼得却是一位膝下无子的伯父独一无二的侄儿，而这位伯父据传正『在钱堆里打滚』；其次，彼得比我年长七岁，又是有名的荒唐阔少。随便哪个二十岁的姑娘，在我们两个之间犹豫，也绝没有斯特拉这么久的。她足足犹豫了一整个冬天；即便到今天，「斯特拉曾经犹豫过」这个事实，仍是一种古怪而微薄的安慰。……
+但我想，对着彼得·布拉格登（Peter Blagden），我从来就没有过什么真正的机会。首先——虽说斯特拉本人日后自然也会从她母亲名下继承大笔钱财——彼得却是一位膝下无子的伯父独一无二的侄儿，而这位伯父据传正「在钱堆里打滚」；其次，彼得比我年长七岁，又是有名的荒唐阔少。随便哪个二十岁的姑娘，在我们两个之间犹豫，也绝没有斯特拉这么久的。她足足犹豫了一整个冬天；即便到今天，「斯特拉曾经犹豫过」这个事实，仍是一种古怪而微薄的安慰。……
 
-再说，彼得这人委实讨人喜欢。有几次连我自己也几乎喜欢上他了——尽管我火热地妒羡他那公认的荒唐败行，也妒羡他那可恨的本事：每当他、我和斯特拉三人同处、冷场难堪的当口，他总能毫不费力地想出一句什么话来。在大多数别的场合，我本也能言善辩，可在这个老练的浪荡子面前，我就哑口无言，只觉得自己那清白无瑕的名声无可救药……要是斯特拉肯相信我也有那么一丁点儿堕落就好了！一想起我那些含沙射影的暗示，我至今还脸红——我影射的是一些全然子虚乌有的女人，说她们『对我实在太好了。不过话说回来』——我总要情深意切地哀叹一声——『我们汤森家的男人，你是知道的，从来丢不下女人——』
+再说，彼得这人委实讨人喜欢。有几次连我自己也几乎喜欢上他了——尽管我火热地妒羡他那公认的荒唐败行，也妒羡他那可恨的本事：每当他、我和斯特拉三人同处、冷场难堪的当口，他总能毫不费力地想出一句什么话来。在大多数别的场合，我本也能言善辩，可在这个老练的浪荡子面前，我就哑口无言，只觉得自己那清白无瑕的名声无可救药……要是斯特拉肯相信我也有那么一丁点儿堕落就好了！一想起我那些含沙射影的暗示，我至今还脸红——我影射的是一些全然子虚乌有的女人，说她们「对我实在太好了。不过话说回来」——我总要情深意切地哀叹一声——「我们汤森家的男人，你是知道的，从来丢不下女人——」
 
 ### VI / 六
 
@@ -140,7 +140,7 @@ One woman at least I was beginning to “let alone,” in that I was writing Bet
 So I wrote to Bettie Hamlyn on the seventh of every month—because that was her birthday—and again on the twenty-third, because that was mine. The rest of my time I gave wholeheartedly to Stella. …
 
 ===Chinese===
-至少有一个女人，我开始学着『丢得下』了——我写给贝蒂·哈姆林的信，一封比一封短。……我离开大学后不久，她母亲病倒了；如今母女俩远在科罗拉多，老太太在那边拖着一口气慢慢咽，那份磨蹭劲儿自私透顶，害得我陷入没完没了的通信。……至少，我给贝蒂写信从没误过日子，虽说写得短——自那个月亮又红又大、凶邪非常的夜晚之后，我再没见过她。我非写不可，因为她坚持要我写。
+至少有一个女人，我开始学着「丢得下」了——我写给贝蒂·哈姆林的信，一封比一封短。……我离开大学后不久，她母亲病倒了；如今母女俩远在科罗拉多，老太太在那边拖着一口气慢慢咽，那份磨蹭劲儿自私透顶，害得我陷入没完没了的通信。……至少，我给贝蒂写信从没误过日子，虽说写得短——自那个月亮又红又大、凶邪非常的夜晚之后，我再没见过她。我非写不可，因为她坚持要我写。
 
 「可是信说明不了什么呀，贝蒂。再说，我讨厌写信。」
 
@@ -234,4 +234,4 @@ And subsequently they were Mendelssohned out of church to the satisfaction of a 
 Yes, it was quite like other weddings. I only wonder for what conceivable reason I remember its least detail, and so vividly. For it all happened a great while ago, when—of such flimsy stuff is glory woven—Emilio Aguinaldo and Captain Coghlan were the persons most talked of in America; and when the Mazet committee was “investigating” I forget what, but with column after column about it in the papers every day; and when “Me und Gott” was a famous poem, and “to hobsonize” was the most popular verb; and when I was twenty-one. Sic transit gloria mundi, as it says in the back of the dictionary.
 
 ===Chinese===
-是的，那场婚礼同别的婚礼毫无二致。我只是纳闷，究竟为了哪门子想得出来的缘故，我竟连它最微末的细节都记得，还如此鲜活。因为这一切都发生在很久很久以前，那时候——世间的荣耀原来就是用这种薄纱货色织成的——埃米利奥·阿吉纳尔多（Emilio Aguinaldo）和科格伦舰长（Captain Coghlan）正是美洲大地上谈得最热闹的人物；那时候马泽特委员会（the Mazet committee）正『调查』着一桩什么案子——我已忘了是什么——只是报上天天连篇累牍；那时候《Me und Gott》还是一首名诗，『霍布森化』（to hobsonize，谓争相亲吻战斗英雄霍布森）还是最风行的动词；那时候，我二十一岁。尘世荣耀，转瞬即逝（Sic transit gloria mundi）——正如字典末页上印着的那句话。
+是的，那场婚礼同别的婚礼毫无二致。我只是纳闷，究竟为了哪门子想得出来的缘故，我竟连它最微末的细节都记得，还如此鲜活。因为这一切都发生在很久很久以前，那时候——世间的荣耀原来就是用这种薄纱货色织成的——埃米利奥·阿吉纳尔多（Emilio Aguinaldo）和科格伦舰长（Captain Coghlan）正是美洲大地上谈得最热闹的人物；那时候马泽特委员会（the Mazet committee）正「调查」着一桩什么案子——我已忘了是什么——只是报上天天连篇累牍；那时候《我与上帝》（Me und Gott）还是一首名诗，「霍布森化」（to hobsonize，谓争相亲吻战斗英雄霍布森）还是最风行的动词；那时候，我二十一岁。尘世荣耀，转瞬即逝（Sic transit gloria mundi）——正如字典末页上印着的那句话。

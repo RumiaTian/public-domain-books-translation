@@ -207,7 +207,7 @@ As I was putting on my coat, Sandy came up. “Come to the Club, Dick,” he sai
 I wasn’t feeling very pleased with Sandy, especially as Medina was near enough to hear what he said. So I told him rather coldly that I didn’t intend to go back on my arrangement. He turned and marched out, cannoning at the doorway into Burminster, to whom he did not apologise. That nobleman rubbed his shoulder ruefully. “Old Sandy hasn’t got used to his corn yet,” he laughed. “Looks as if the madeira had touched up his liver.”
 
 ===Chinese===
-我对桑迪正有气，何况梅迪纳站得不远，他说的话全听得见。于是我冷冷地告诉他，我不打算食言。他一转身大步走了出去，在门口同伯明斯特撞了个满怀，也不道歉。那位贵族懊恼地揉着肩膀。“老桑迪脚上的鸡眼还没长好呢，踩不得，”他笑道。“看样子是马德拉酒冲了他的肝火。”
+我对桑迪正有气，何况梅迪纳站得不远，他说的话全听得见。于是我冷冷地告诉他，我不打算食言。他一转身大步走了出去，在门口同伯明斯特撞了个满怀，也不道歉。那位贵族懊恼地揉着肩膀。“老桑迪骤享厚遇，那股躁劲儿还没磨平稳呢，”他笑道。“看样子是马德拉酒冲了他的肝火。”
 
 ===Original===
 It was a fine still March night with a good moon, and as we walked along Piccadilly I was feeling cheerful. The good dinner I had eaten and the good wine I had drunk played their part in this mood, and there was also the satisfaction of having dined with good fellows and having been admitted into pretty select company. I felt my liking for Medina enormously increase, and I had the unworthy sense of superiority which a man gets from seeing an old friend whom he greatly admires behave rather badly. I was considering what had ailed Sandy when Medina raised the subject.
@@ -407,8 +407,6 @@ I think I must have slept for a little, for my last recollection of that queer s
 ===Chinese===
 我想我必定是打了一会儿盹，因为对那场古怪的夜坐（sederunt），我最后的记忆是：那难忍的光已不复存在，屋里寻常的灯全亮了。梅迪纳站在熄透的炉火旁，身边另有一个人——一个背驼的瘦子，一张灰白的瘦脸。第二个人只在场一瞬，但他把我细细打量了一番，我记得梅迪纳对他说了句什么，还笑了。……随后梅迪纳帮我穿上外套，引我下楼。街上有两盏刺眼的灯，叫我想在路缘上躺下就睡。……
 
----
-
 ===Original===
 I woke about ten o’clock next morning in my bedroom at the Club, feeling like nothing on earth. I had a bad headache, my eyes seemed to be backed with white fire, and my legs were full of weak pains as if I had influenza. It took me several minutes to realise where I was, and when I wondered what had brought me to such a state I could remember nothing. Only a preposterous litany ran in my brain﻿—the name “Dr. Newhover,” and an address in Wimpole Street. I concluded glumly that that for a man in my condition was a useful recollection, but where I had got it I hadn’t an idea.
 
@@ -503,7 +501,7 @@ I fancy that the fact that I had resisted the influence brought to bear on me wi
 I had got thus far in my reflections, when I recollected that which put a different complexion on the business. Suddenly I remembered the circumstances in which I had made Medina’s acquaintance. From him Tom Greenslade had heard the three facts which fitted in with the jingle which was the key to the mystery that I was sworn to unravel. Hitherto I had never thought of this dazzling figure except as an ally. Was it possible that he might be an enemy? The turnabout was too violent for my mind to achieve it in one movement. I swore to myself that Medina was straight, that it was sheer mania to believe that a gentleman and a sportsman could ever come within hailing distance of the hideous underworld which Macgillivray had revealed to me.﻿ ﻿… But Sandy had not quite taken to him.﻿ ﻿… I thanked my stars that anyhow I had said nothing to him about my job. I did not really believe that there was any doubt about him, but I realised that I must walk very carefully.
 
 ===Chinese===
-我正想到这一步，忽然记起了一件让整桩事改换颜色的事。我猛然想起自己结识梅迪纳的那些情形。汤姆·格林斯莱德听来的那三件事实，正是出自他口，而那三件事恰好扣上了那首童谣——我起誓要解开的谜的钥匙。在此之前，我从未把这个耀眼的人物当作过别的，只当他是盟友。他有没有可能是敌人？这个掉头太猛，我的心智没法一步转过来。我对自己赌咒，梅迪纳是正派的；相信一位绅士、一位运动家竟能同麦吉利夫雷向我揭示的那个狰狞的地下世界搭上界，纯属失心疯。……可桑迪又偏偏没有同他投缘。……我谢天谢地，好歹没向他透露过我的差事。我并非当真疑心他，但我明白，自己脚下必须走得极稳。
+我正想到这一步，忽然记起了一件让整桩事改换颜色的事。我猛然想起自己结识梅迪纳的那些情形。汤姆·格林斯莱德听来的那三件事实，正是出自他口，而那三件事恰好扣上了那首押韵歪诗——我起誓要解开的谜的钥匙。在此之前，我从未把这个耀眼的人物当作过别的，只当他是盟友。他有没有可能是敌人？这个掉头太猛，我的心智没法一步转过来。我对自己赌咒，梅迪纳是正派的；相信一位绅士、一位运动家竟能同麦吉利夫雷向我揭示的那个狰狞的地下世界搭上界，纯属失心疯。……可桑迪又偏偏没有同他投缘。……我谢天谢地，好歹没向他透露过我的差事。我并非当真疑心他，但我明白，自己脚下必须走得极稳。
 
 ===Original===
 And then another idea came to me. Hypnotism had been tried on me, and it had failed. But those who tried it must believe from my behaviour that it had succeeded. If so, somehow and somewhere they would act on that belief. It was my business to encourage it. I was sure enough of myself to think that, now I was forewarned, no further hypnotic experiments could seriously affect me. But let them show their game, let me pretend to be helpless wax in their hands. Who “they” were I had still to find out.

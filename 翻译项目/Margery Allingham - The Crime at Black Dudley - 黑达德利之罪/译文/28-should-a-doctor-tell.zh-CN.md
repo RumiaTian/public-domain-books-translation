@@ -176,7 +176,7 @@ The three were silent, the stupendousness of the scheme suddenly brought home to
 “It’s not Colonel Coombe’s life, Doctor Whitby, which interests us so particularly,” cut in Martin suddenly. “It’s his death. You know as well as we do that he was murdered.”
 
 ===Chinese===
-“那不是我的秘密，”他说，“不过自然而然，我也免不了听到一星半点。据我所知，冯·法贝尔（von Faber）的目标，是那座存放偿还美国债务之金银的国库。
+“那不是我的秘密，”他说，“不过自然而然，我也免不了听到一星半点。据我所知，冯·法贝尔的目标，是那座存放偿还美国债务之金银的国库。”
 
 三个人都沉默了，这项计划的惊人体量猛然间压上了他们的心头。
 
@@ -392,7 +392,7 @@ He paused and beamed on them.
 
 在吞没他们的怒火与惊愕交叠的波涛中，惠特比那细谨工整的小嗓音清晰地传来。
 
-“我注意到机上载着一挺机关枪，”他说，“这就是我喜欢这些德国人的地方——办起事来真利落。鉴于我那位易激动的同事多半已经对飞行员说了些什么，我实在认为自己不宜再靠近了。诸位回去时，劳驾把车头灯关掉吧，它们的使命已经当完了。愿意的话，把那辆车也一并拿去好了。”
+“我注意到机上载着一挺机关枪，”他说，“这就是我喜欢这些德国人的地方——办起事来真利落。鉴于我那位易激动的同事多半已经对飞行员说了些什么，我实在认为诸位不宜再靠近了。诸位回去时，劳驾把车头灯关掉吧，它们的使命已经当完了。愿意的话，把那辆车也一并拿去好了。”
 
 他顿了顿，满面春风地朝他们微笑。
 
@@ -418,7 +418,7 @@ They stood there watching the machine with the gun trained upon them from its co
 
 马丁点了点头，说了一句对谁都谈不上光彩的话。
 
-他们站在那儿，望着那架飞机——机关枪从座舱里瞄着他们——直到它重新动了起来；随后他们转身向赖利车走去。
+他们站在那儿，望着那架飞机——机关枪从座舱里瞄着他们——直到它重新动了起来；随后他们转身向莱利车走去。
 
 ===Original===
 “Right up the garden,” said Martin bitterly. “Fooled, done brown, put it how you like. There goes Coombe’s murderer and here are we poor mutts who listened trustingly while he told us fairy stories to pass the time away until his pals turned up for him. I wish we’d risked that machine-gun.”

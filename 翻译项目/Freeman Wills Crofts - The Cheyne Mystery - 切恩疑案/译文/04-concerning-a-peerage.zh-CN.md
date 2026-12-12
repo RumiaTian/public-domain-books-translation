@@ -293,7 +293,7 @@ As Price finished speaking he unlocked and threw open the cabin door, motioning 
 ===Original===
 “I thought you were going to take me to Johnson’s jetty,” he remarked.
 ===Chinese===
-“我记得你们原说要把我在约翰逊栈桥送上岸的，”他说。
+“我记得你们原说要把我在约翰逊码头送上岸的，”他说。
 
 ===Original===
 “An obvious precaution,” the other returned smoothly. “I trust you won’t mind.”
@@ -328,4 +328,4 @@ As he spoke he threw the end of the painter into the dinghy and, the launch’s 
 ===Original===
 Full of an idea which had just flashed into his mind, the latter seized the oars and began pulling with all his might not for Johnson’s jetty, but for the shore immediately opposite. But try as he would, he did not reach it before the launch *Enid* had become a mere dot on the seaward horizon.
 ===Chinese===
-切恩心里翻腾着一个刚刚闪现的念头，抓起双桨，奋力划去——不是划向约翰逊栈桥，而是直朝对岸的岸滩划去。可任凭他怎样拼命，还没等他靠岸，*伊尼德*号已在朝海的天边缩成了一个小点。
+切恩心里翻腾着一个刚刚闪现的念头，抓起双桨，奋力划去——不是划向约翰逊码头，而是直朝对岸的岸滩划去。可任凭他怎样拼命，还没等他靠岸，*伊尼德*号已在朝海的天边缩成了一个小点。

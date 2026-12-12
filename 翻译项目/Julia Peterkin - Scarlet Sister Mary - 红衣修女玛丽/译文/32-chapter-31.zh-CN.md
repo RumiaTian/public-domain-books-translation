@@ -168,8 +168,6 @@ The grave melted, Unex was gone. Mary and the bloody white cloth were left alone
 
 坟化掉了，小意外不见了。只剩下玛丽和那块血淋淋的白布。
 
----
-
 			
 
 ===Original===

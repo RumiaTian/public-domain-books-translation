@@ -4,13 +4,15 @@
 In accordance with his undeniable capacity for contriving and scheming, Bryce had made due and careful preparations for his visit to the tomb of Richard Jenkins. Even in the momentary confusion following upon his discovery of Collishaw’s dead body, he had been sufficiently alive to his own immediate purposes to notice that the tomb﻿—a very ancient and dilapidated structure﻿—stood in the midst of a small expanse of stone pavement between the yew-trees and the wall of the nave; he had noticed also that the pavement consisted of small squares of stone, some of which bore initials and dates. A sharp glance at the presumed whereabouts of the particular spot which he wanted, as indicated in the scrap of paper taken from Braden’s purse, showed him that he would have to raise one of those small squares﻿—possibly two or three of them. And so he had furnished himself with a short crowbar of tempered steel, specially purchased at the ironmonger’s, and with a small bull’s-eye lantern. Had he been arrested and searched as he made his way towards the cathedral precincts he might reasonably have been suspected of a design to break into the treasury and appropriate the various ornaments for which Wrychester was famous. But Bryce feared neither arrest nor observation. During his residence in Wrychester he had done a good deal of prowling about the old city at night, and he knew that Paradise, at any time after dark, was a deserted place. Folk might cross from the close archway to the wicket-gate by the outer path, but no one would penetrate within the thick screen of yew and cypress when night had fallen. And now, in early summer, the screen of trees and bushes was so thick in leaf, that once within it, foliage on one side, the great walls of the nave on the other, there was little likelihood of any person overlooking his doings while he made his investigation. He anticipated a swift and quiet job, to be done in a few minutes.
 
 ===Chinese===
-凭着那不容否认的筹谋算计的本事，布赖斯为这一趟前往理查德·詹金斯墓地的查探，作了周密而细致的准备。即便在发现科利肖尸体后那一阵短暂的慌乱里，他也仍惦记着自己眼下的目的，留意到那座墓——一座极为古老、破败不堪的建筑——坐落于紫杉树与中殿高墙之间一片不大的石板铺地上；他还留意到，那片铺地是由一方一方的小石板拼成的，其中几块上面刻着姓名首字母和年月。他从布雷登钱袋里拿走的那张纸片上标明了所要找的那个具体方位；他对着那大概的位置利落一瞥，便看出自己得撬起其中一块小石板——也许要撬两三块。于是他给自己备好了一根淬火钢的短撬棍——是特地在五金店里买来的——还有一盏小小的牛眼灯。倘若他在前往大教堂辖地的路上被捕遭搜身，人家满有理由怀疑他意图闯入宝库，把赖彻斯特素负盛名的各色教堂珍宝据为己有。可布赖斯既不怕被捕，也不怕被人撞见。在赖彻斯特居住的这段日子，他夜里常在这座古城里四处逡巡，深知「乐园」一入夜便是个无人问津的荒寂去处。行人也许会沿着外头那条小径，从教堂区的拱门穿到便门那一头去，可天一黑，便再无一人肯钻进那道紫杉与丝柏织成的厚厚屏障里去。而眼下正值初夏，那一带树木灌丛枝叶正密，一旦钻进去，一侧是层层叠叠的树叶，另一侧是中殿高大的石墙，他尽可放手查探，几乎不必担心有人窥见。他预计这活儿干起来又快又静，几分钟便可了事。
+
+凭着那不容否认的筹谋算计的本事，布赖斯为这一趟前往理查德·詹金斯墓地的查探，作了周密而细致的准备。即便在发现科利肖尸体后那一阵短暂的慌乱里，他也仍惦记着自己眼下的目的，留意到那座墓——一座极为古老、破败不堪的建筑——坐落于紫杉树与中殿高墙之间一片不大的石板铺地上；他还留意到，那片铺地是由一方一方的小石板拼成的，其中几块上面刻着姓名首字母和年月。他从布雷登钱袋里拿走的那张纸片上标明了所要找的那个具体方位；他对着那大概的位置利落一瞥，便看出自己得撬起其中一块小石板——也许要撬两三块。于是他给自己备好了一根淬火钢的短撬棍——是特地在五金店里买来的——还有一盏小小的牛眼灯。倘若他在前往大教堂辖地的路上被捕遭搜身，人家满有理由怀疑他意图闯入宝库，把赖彻斯特素负盛名的各色教堂珍宝据为己有。可布赖斯既不怕被捕，也不怕被人撞见。在赖彻斯特居住的这段日子，他夜里常在这座古城里四处逡巡，深知“乐园”一入夜便是个无人问津的荒寂去处。行人也许会沿着外头那条小径，从教堂区的拱门穿到便门那一头去，可天一黑，便再无一人肯钻进那道紫杉与丝柏织成的厚厚屏障里去。而眼下正值初夏，那一带树木灌丛枝叶正密，一旦钻进去，一侧是层层叠叠的树叶，另一侧是中殿高大的石墙，他尽可放手查探，几乎不必担心有人窥见。他预计这活儿干起来又快又静，几分钟便可了事。
 
 ===Original===
 But there was another individual in Wrychester who knew just as much of the geography of Paradise as Pemberton Bryce knew. Dick Bewery and Betty Campany had of late progressed out of the schoolboy and schoolgirl hail-fellow-well-met stage to the first dawnings of love, and in spite of their frequent meetings had begun a romantic correspondence between each other, the joy and mystery of which was increased a hundredfold by a secret method of exchange of these missives. Just within the wicket-gate entrance of Paradise there was an old monument wherein was a convenient cavity﻿—Dick Bewery’s ready wits transformed this into love’s post-office. In it he regularly placed letters for Betty: Betty stuffed into it letters for him. And on this particular evening Dick had gone to Paradise to collect a possible mail, and as Bryce walked leisurely up the narrow path, enclosed by trees and old masonry which led from Friary Lane to the ancient enclosure, Dick turned a corner and ran full into him. In the light of the single lamp which illumined the path, the two recovered themselves and looked at each other.
 
 ===Chinese===
-可在赖彻斯特，还有另一个人，对「乐园」的地形了如指掌，丝毫不亚于彭伯顿·布赖斯。迪克·比尤里和贝蒂·坎帕尼（Betty Campany）近来已从少男少女那种嘻嘻哈哈、不分彼此的阶段，走到了情窦初开的边上；两人虽然时时见面，却彼此开始了一种罗曼蒂克的通信，而借由一套秘密传递信件的法子，这通信的甜蜜与神秘更增了百倍。「乐园」便门入口的内侧立着一座古老的纪念碑，碑上有一个现成的小洞——迪克·比尤里脑子一转，便把它改造成了爱情的邮局。他按时把写给贝蒂的信放进去：贝蒂也把写给他的信塞进去。就在这个特别的傍晚，迪克到「乐园」来看看有没有信可取；布赖斯正慢悠悠地沿着一条窄窄的小径走着——那条小径两侧夹着树木与古老的砖石建筑，从弗里亚里巷一路通向那片古老的围地——这时迪克拐过一个弯，一头撞进了他怀里。在照亮小径的唯一一盏路灯的光下，两人各自站稳，对视了一眼。
+
+可在赖彻斯特，还有另一个人，对“乐园”的地形了如指掌，丝毫不亚于彭伯顿·布赖斯。迪克·比尤里和贝蒂·坎帕尼近来已从少男少女那种嘻嘻哈哈、不分彼此的阶段，走到了情窦初开的边上；两人虽然时时见面，却彼此开始了一种罗曼蒂克的通信，而借由一套秘密传递信件的法子，这通信的甜蜜与神秘更增了百倍。“乐园”便门入口的内侧立着一座古老的纪念碑，碑上有一个现成的小洞——迪克·比尤里脑子一转，便把它改造成了爱情的邮局。他按时把写给贝蒂的信放进去：贝蒂也把写给他的信塞进去。就在这个特别的傍晚，迪克到“乐园”来看看有没有信可取；布赖斯正慢悠悠地沿着一条窄窄的小径走着——那条小径两侧夹着树木与古老的砖石建筑，从弗里亚里巷一路通向那片古老的围地——这时迪克拐过一个弯，一头撞进了他怀里。在照亮小径的唯一一盏路灯的光下，两人各自站稳，对视了一眼。
 
 ===Original===
 “Hullo!” said Bryce. “What’s your hurry, young Bewery?”
@@ -26,6 +28,7 @@ Dick, who was panting for breath, more from excitement than haste, drew back and
 “In﻿—there!” exclaimed Bryce. “Good Lord, no!﻿—dreary enough in the daytime! What should I be going in there for?”
 
 ===Chinese===
+
 “喂！”布赖斯说，“你这么急着赶路，小比尤里？”
 
 迪克正喘着粗气——倒多半是激动，而非赶路所致——他退后一步，望着布赖斯。在此之前，他并不觉得布赖斯有什么不好，反而挺喜欢他，正像男孩子有时会喜欢自己的年长一辈那样；他倒并不排斥对他推心置腹。
@@ -34,7 +37,7 @@ Dick, who was panting for breath, more from excitement than haste, drew back and
 
 “哪儿也不去！——随便逛逛，”布赖斯答道，“没特别的事，怎么啦？”
 
-“你该不是要进去——到那里面去？”迪克问，朝「乐园」那边竖了竖大拇指。
+“你该不是要进去——到那里面去？”迪克问，朝“乐园”那边竖了竖大拇指。
 
 “到——那里面去！”布赖斯失声叫道，“老天爷，才不呢！——那地方大白天就够阴森了！我进去做什么？”
 
@@ -186,7 +189,8 @@ He led Harker back to Paradise and to the place where he had left Dick Bewery, w
 Bryce started for the third time. Glassdale!﻿—the man whom Harker had seen in Wrychester within an hour or so of Braden’s death: the ex-convict, the forger, who had forged the Duke of Saxonsteade’s name! And there! standing, apparently quite at his ease, by the Duke’s side. What did it all mean?
 
 ===Chinese===
-他领着哈克回到「乐园」，回到他留下迪克·比尤里的那个地方。两人走得极轻，布赖斯已到了少年身边，迪克才察觉他回来了。哈克只朝围成一圈的那几张脸瞥了一眼，便把布赖斯拉到一边，嘴唇凑近他的耳朵，用一个几不可闻却清晰分明的气声，吐出了一个名字。
+
+他领着哈克回到“乐园”，回到他留下迪克·比尤里的那个地方。两人走得极轻，布赖斯已到了少年身边，迪克才察觉他回来了。哈克只朝围成一圈的那几张脸瞥了一眼，便把布赖斯拉到一边，嘴唇凑近他的耳朵，用一个几不可闻却清晰分明的气声，吐出了一个名字。
 
 “格拉斯代尔！”
 

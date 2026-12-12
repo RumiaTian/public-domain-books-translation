@@ -19,7 +19,7 @@
 > 就像《仲夏夜之梦》（*A Midsummer Night’s Dream*）里的彼得·昆斯（Peter Quince）那样，我这篇开场白也如一匹未驯的劣马驹，撒开蹄子不知收束。但愿我的读者们能像忒修斯公爵（Duke Theseus）那样，由此确信我的诚意。
 > 谨此署名，
 
- **吉尔伯特·康纳特（Gilbert Connatt）**
+ 吉尔伯特·康纳特（Gilbert Connatt）
 > 纽约市
 
  1938 年 8 月 1 日
@@ -38,8 +38,8 @@
 > 我们，以下署名诸人，已读毕吉尔伯特·康纳特所附的陈述，兹声明其所记实质属实。
 > 谨此署名，
 
- **西格丽德·霍尔加（Sigrid Holgar）**
+ 西格丽德·霍尔加（Sigrid Holgar）
 
- **基思·希拉里·普瑟文特（Keith Hilary Pursuivant）**
+ 基思·希拉里·普瑟文特（Keith Hilary Pursuivant）
 
- **雅各布·A·斯威茨（Jacob A. Switz）**
+ 雅各布·A·斯威茨（Jacob A. Switz）

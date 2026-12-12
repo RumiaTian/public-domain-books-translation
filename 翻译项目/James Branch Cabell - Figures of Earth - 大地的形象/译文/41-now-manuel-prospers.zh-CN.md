@@ -126,9 +126,10 @@ Said Manuel:
 “Of all my failures this is bitterest to bear, that out of so much grieving and aspiring I have gained no assured knowledge of the woman herself, but must perforce become lachrymose over such perished tinsels as her quivering red lips and shining hair! Of youth and love is there no more, then, to be won than virginal breasts and a small white belly yielded to the will of the lover, and brief drunkenness, and afterward such puzzled yearning as now dies into acquiescence, very much as the long low sobbing of that violin yonder dies into stillness now the song is done?”
 
 ===Chinese===
+
 曼努埃尔道：
 
-「是啊，可是小提琴那悠长的低泣，正像那个时节所孕育的朦胧思绪一般扰人——那个时节里，夏天还不曾从大地上消亡，只在夏天残破的圣祠间苍白地流连——它诉说着既有之事，也诉说着本可有而未有事。一种盲目的欲望，正是它，曾在温暖的月夜里，像热病似的在一个我记得的男孩血管里战栗，如今正徒劳地折磨着一个灰色的人，用无数旧日悲哀的灰色幽灵，用久已死灭的欢愉那细小而刺人的记忆。这样的渴念，于持重的、上了年纪的人滋生不出半点好处；可我的唇仍渴慕着一双唇，那唇的美好已不复存在于血肉之中；我渴求一段死去的时光连同它死去的炽热重新活转过来，好教年轻的曼努埃尔得以再爱一次。
+「是啊，可是小提琴那悠长的低泣，正像那个时节所孕育的朦胧思绪一般扰人——那个时节里，夏天还不曾从大地上消亡，只在夏天残破的圣祠间苍白地流连——它诉说着既有之事，也诉说着本可有而未有之事。一种盲目的欲望，正是它，曾在温暖的月夜里，像热病似的在一个我记得的男孩血管里战栗，如今正徒劳地折磨着一个灰色的人，用无数旧日悲哀的灰色幽灵，用久已死灭的欢愉那细小而刺人的记忆。这样的渴念，于持重的、上了年纪的人滋生不出半点好处；可我的唇仍渴慕着一双唇，那唇的美好已不复存在于血肉之中；我渴求一段死去的时光连同它死去的炽热重新活转过来，好教年轻的曼努埃尔得以再爱一次。
 
 「今夜此时，确凿无疑，在某处，当这音乐把犹疑而探询的手指按上早已愈合的创口时，有一个上了年纪的女人——她在一切方面都于我是陌生人——正同样这般徒劳地受着煎熬，她也在记起她半已忘却的事。『往昔我们本是一体，心贴着心地战栗，我们年轻的唇、连我们的灵魂也曾熔铸得不可分』——她此刻这样想着，如我这样想着——『生活竟任我们拿半吊子的营生瞎混，任凭两下割离的生命各自远远枯萎、终无所成——生活如此待人，可算得坦诚？』是啊，她今夜或许同我一样悲伤，这大有可能；可我不能断然确信这一点，因为年轻的爱里有一种光荣，炫目得叫恋爱的人看不清与他一同礼拜的伴侣；所以在那段我们一同侍奉爱神的亲爱时光里，我对她所知，并不比她对我所知更多。
 

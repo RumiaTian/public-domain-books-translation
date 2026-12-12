@@ -136,7 +136,7 @@ The family had decided to spend the summer on Cape Ann. They settled in a farm h
 
 ===Chinese===
 
-全家决定去安角（Cape Ann）消夏。他们在一座极老式的农舍里落了脚，那地方是个小到不能再小的去处，名叫福利湾（Folly Cove）。农场相当大，一路铺展开去，直抵岩石嶙峋的海岸。它有饱经风霜的果园，有草甸和田野，有谷仓和附属的棚屋，有场院，场院里一口井，配着滑轮、铁链和亮闪闪的马口铁吊桶。还有农场主，一个典型的鼻音格外浓重的扬基人；他那褪了色、干瘪瘪、操劳到枯竭的妻子；照例的一打或者更多的孩子；外加一个雇工。草甸上还有一口井，没有井栏。不一会儿，这孩子就逛进了这片草甸，摘着亮闪闪的野花，摸着丰茂的青草，在露天旷野里欢欣鼓舞。在他这场百花行军中，顺带便一脚走进了那口井。井相当深，在尖叫声中，他觉得他那条蓝色法兰绒小裙子仿佛在他周身漂浮。父母钓鱼去了；农场主在远处忙着。雇工飞跑而来；一口气的下，一口气的上，攀过井壁的顽石，孩子得救了。他躺那人怀里，被急急送进农舍，交给了女眷们。雇工回去干他的活了。孩子们很快围拢来。女眷们三下两下剥光这冻得冰凉的孩子，用粗硬的毛巾把他周身擦遍，让他赤条条站着，背对着巨大壁炉里的火光。孩子们——个个都比他大——好奇地看着，指指点点，咯咯地笑。他头一回觉出一种隐隐的敏感。他不自在地感到，空气里除了大气，还有些别的东西。他扭过身去。一个新世界正在深处孕育。
+全家决定去安角（Cape Ann）消夏。他们在一座极老式的农舍里落了脚，那地方是个小到不能再小的去处，名叫福利湾（Folly Cove）。农场相当大，一路铺展开去，直抵岩石嶙峋的海岸。它有饱经风霜的果园，有草甸和田野，有谷仓和附属的棚屋，有场院，场院里一口井，配着滑轮、铁链和亮闪闪的马口铁吊桶。还有农场主，一个典型的鼻音格外浓重的扬基人；他那褪了色、干瘪瘪、操劳到枯竭的妻子；照例的一打或者更多的孩子；外加一个雇工。草甸上还有一口井，没有井栏。不一会儿，这孩子就逛进了这片草甸，摘着亮闪闪的野花，摸着丰茂的青草，在露天旷野里欢欣鼓舞。在他这场百花行军中，顺带便一脚走进了那口井。井相当深，在尖叫声中，他觉得他那条蓝色法兰绒小裙子仿佛在他周身漂浮。父母钓鱼去了；农场主在远处忙着。雇工飞跑而来；一口气的下，一口气的上，攀过井壁的顽石，孩子得救了。他躺在那人怀里，被急急送进农舍，交给了女眷们。雇工回去干他的活了。孩子们很快围拢来。女眷们三下两下剥光这冻得冰凉的孩子，用粗硬的毛巾把他周身擦遍，让他赤条条站着，背对着巨大壁炉里的火光。孩子们——个个都比他大——好奇地看着，指指点点，咯咯地笑。他头一回觉出一种隐隐的敏感。他不自在地感到，空气里除了大气，还有些别的东西。他扭过身去。一个新世界正在深处孕育。
 
 ===Original===
 
@@ -258,7 +258,7 @@ While his name was Louis, he had other names﻿—interesting ones, too. He had 
 ===Chinese===
 > 这些成了那个天天向前走的孩子的一部分；他如今还在走，并且将永远天天向前走。
 
-而这些，也成了此时在此细细捧读它们的他、或她的一部分。
+> 而这些，也成了此时在此细细捧读它们的他、或她的一部分。
 > ——惠特曼
 
 ## III And Then Came Spring! / 三　春天就这样来了！
@@ -290,8 +290,6 @@ He learned little by little. He was now abundantly freckled, and in a measure to
 春天缓缓前行，万物确然在动。花瓣落了，原处结出一颗颗小小的圆粒。树木正长成满树的繁叶，枝条摇曳，叶片在微风中翻飞。犁地、耙地、播种都结束了。大花园里分给了他一小块完全属于他自己的地，他用玩具工具松土、播下花种。有几粒旱金莲（nasturtium）种子迟迟不肯露头，他等得不耐烦，便用手指把它们挖了出来，却惊讶地发现它们果真已经扎了根。他把它们按回土里。令他伤心的是，这就是它们的下场。不过作为第一次尝试，他干得相当不错。
 
 他一点一点地学习着。这时他满脸雀斑，密密麻麻，牙也掉了几颗。他那头浓密蓬乱的黑发似乎从来不曾认识过梳子。他的手是脏的，衣服是脏的。不戴帽子，光着脚，短裤卷到膝盖以上，因终日活动而不修边幅——他俨然被装扮成了一个土地的儿子。在过路人眼里，他是一个结结实实、矮墩墩的小小恶棍，被放出来横行于一个毫无办法的世界。眼光较锐利的人则能注意到一双好看的眼睛，清澈而明亮。他看见万事万物本来的样子。穿透表面的时候还没有到来。他感情极其充沛——虽然自己并不知道——心灵的种种悸动、转瞬即逝的出神、大梦里忽然套着的小梦，都搅得他不得安宁。
-
----
 
 ===Original===
 He wished to know about these; he wished to know what it was that enthralled him time after time. And in this he failed also; he could not interpret—few can. For that which perturbed him lay far deeper than his thoughts—a living mystic presence within the selfsame open that was his. *Per contra*, he was generally regarded as a practical little fellow who liked to work. Casually speaking the family was “without the pale.” The father had some nondescript notions, without form, and void. He was attracted by the artistic, especially by the painter’s art. He was well posted as to the names and works of contemporaries, and was a fairly good judge of landscape and still-life; also he admired a fine orchestra. He had tried church after church seeking what he wanted. What he wanted was not priest or preacher, but a thinker and orator. At last he found, in Theodore Parker, the satisfaction of his quest. Going alone, he attended regularly. From this it may be inferred that he leaned toward Unitarianism. Nothing of the sort—he leaned toward oratory. If Unitarianism went with it, well and good. It was of no moment. He praised Parker highly.
@@ -375,7 +373,7 @@ He greatly admired the way the minister shouted, waved his arms terrifically, po
 To the child, however, as a first violent experience, the total effect was one of confusion, perturbation, and perplexity. One particular point puzzled him most: Why did the minister, when he prayed, clasp his hands closely together and so continue to hold them? Why did he close his eyes? Why did he bow his head and at times turn sightless face upward toward the ceiling? Why did he speak in whining tones? Why was he now so familiar with God, and then so groveling? Why did he not shout his prayers as he had shouted and roared through his sermon? Why did he not stand erect with flashing eyes, wave his arms, clinch his fists and pound the big Bible, and walk first this way and then that way, and otherwise conduct himself like a man? He seemed afraid of something. What could it be? What was there to be afraid of? And then this matter of the Papists. Why so bitter, why so violent, why so cruel as to wish these people, whoever they were, to be burned throughout all eternity in the flames of awful hell? And the minister had said he was sure they would be. The boy asked at home what Papists were. Grandma said they were Catholics. Grandpa said they were imbeciles. Then he asked what were Catholics, and Grandma said, simply, they were not Protestants. And what were Protestants? And Grandma said, as simply, but with a touch of detail, that they were not Catholics, to which Grandpa added that they, also, were imbeciles. But at the end of the next sermon the minister explained it all. He declared in his wrath that they, the Papists, were pagans, heathen, infidels, idolators, worshippers of saints, low beasts, vile savages, ignorant, depraved, the very scum and slime of earth whom God in his mercy had segregated from the elect, in this world, in order that he might damn them totally to Hell in the next.
 
 ===Chinese===
-然而，对孩子来说，作为头一次剧烈的冲击，总体效果是一片混乱、惶惑与迷惘。有一点尤其让他想不通：牧师祷告的时候，为什么把双手紧紧合在一起，还一直那样捧着？为什么闭上眼睛？为什么垂着头，有时还把一张看不见的脸转向天花板？为什么用哼哼唧唧的声调说话？为什么他这一刻对上帝如此亲昵，下一刻又那般卑躬屈膝？他为什么不像方才布道时那样叫喊咆哮着祷告？为什么不目光炯炯地直立，挥舞手臂，攥紧拳头捶打那部大《圣经》，先朝这边走走再朝那边走走，总之像一条汉子那样行事？他像是害怕着什么。能是什么呢？有什么可怕的呢？还有教皇派这桩事。为什么这样刻毒，为什么这样暴烈，为什么这样残忍，竟盼望这些人——管他们是谁——在可怕地狱的烈焰里焚烧，烧尽千秋万代？牧师还说过，他确信他们必如此。男孩在家里问，教皇派是什么。外祖母说，是天主教徒。外祖父说，是低能儿。他又问天主教徒是什么，外祖母简单地回答说，不是新教徒的人。那新教徒又是什么？外祖母同样简单地、但添了一点细节地回答说，不是天主教徒的人；外祖父则补充说，他们也是低能儿。可到下一次布道的末尾，牧师把这一切讲了个明白。他在震怒中宣布：他们，那些教皇派，是异教徒、野蛮人、不信神者、拜偶像者、崇拜圣徒的人、下等的畜生、卑污的野人、愚昧、堕落，是地面上十足的渣滓和黏泥；上帝发慈悲，在今生把他们从选民中隔出来，好教祂在来世把他们统统打入地狱。
+然而，对孩子来说，作为头一次剧烈的冲击，总体效果是一片混乱、惶惑与迷惘。有一点尤其让他想不通：牧师祷告的时候，为什么把双手紧紧合在一起，还一直那样捧着？为什么闭上眼睛？为什么垂着头，有时还把一张双目紧闭的脸转向天花板？为什么用哼哼唧唧的声调说话？为什么他这一刻对上帝如此亲昵，下一刻又那般卑躬屈膝？他为什么不像方才布道时那样叫喊咆哮着祷告？为什么不目光炯炯地直立，挥舞手臂，攥紧拳头捶打那部大《圣经》，先朝这边走走再朝那边走走，总之像一条汉子那样行事？他像是害怕着什么。能是什么呢？有什么可怕的呢？还有教皇派这桩事。为什么这样刻毒，为什么这样暴烈，为什么这样残忍，竟盼望这些人——管他们是谁——在可怕地狱的烈焰里焚烧，烧尽千秋万代？牧师还说过，他确信他们必如此。男孩在家里问，教皇派是什么。外祖母说，是天主教徒。外祖父说，是低能儿。他又问天主教徒是什么，外祖母简单地回答说，不是新教徒的人。那新教徒又是什么？外祖母同样简单地、但添了一点细节地回答说，不是天主教徒的人；外祖父则补充说，他们也是低能儿。可到下一次布道的末尾，牧师把这一切讲了个明白。他在震怒中宣布：他们，那些教皇派，是异教徒、野蛮人、不信神者、拜偶像者、崇拜圣徒的人、下等的畜生、卑污的野人、愚昧、堕落，是地面上十足的渣滓和黏泥；上帝发慈悲，在今生把他们从选民中隔出来，好教祂在来世把他们统统打入地狱。
 
 ===Original===
 The minister made it quite clear that no Papist could by any chance enter the Kingdom of Heaven, and equally clear that a good, strict Baptist could and surely would. As to other denominations, he felt dubious, indeed plainly doubtful, almost certain. Still, he said, grace was infinite, and the wisdom of the Father beyond the grasp of mortal man. On the other hand, he acknowledged himself a sinner, and frequently proclaimed, as with a sort of pride, that his entire congregation, individually and collectively, were miserable sinners; and they agreed. He told them, moreover, the wages of sin was death. He told them also, with unction, of the bloody source whence came the wages of purity in redemption. The child appealed to Grandpa, who said the minister was an idiot full of wind and nonsense. The child suffered. Nothing in this new world agreed with his own world. It was all upside down, all distorted, cruel and sugary. It was not like his beautiful springtime, it was not even like his beautiful winter. There was no laughter, no joy as he knew these things. He appealed to Grandma, but his questions were too persistently direct, too embarrassing to her placidity. She explained perfunctorily; he got no satisfaction there.
@@ -475,7 +473,7 @@ One day he saw a man in a wagon. The wagon was going without a horse. Also he vi
 ===Chinese===
 就这样，整整一个月飞驰而过，他至高无上地君临着。没有一个人来打搅他：兔子、松鼠、鸟和蛇，已是足够的陪伴。想和别的男孩玩的时候，他就走到他们那里，加入他们的游戏。他的心虽然锚定在一个地方，勘探之旅却做了许多回；他拜访了许多农夫和鞋匠。有一天他甚至一路走进了车站（depot）附近、铁轨旁边的那家火炉铸造厂（stove foundry）。他大大方方走到一个工人跟前，看了一会儿，告诉那人他喜欢看他干活。那位铸工（molder）觉得很有意思，说要把整套门道演示给他看。路易斯在那里待了一整个下午；铸工把每一道大大小小的工序都细细讲解给他听。孩子惊呆了；一个新世界向他敞开——手工技艺（handicraft）的世界，那座伟大的艺术世界的前厅，有朝一日他将走进那世界去探险。他离开时，对这位铸工师傅怀有特殊的敬意，尽管此人并不很高大，也并不很强壮。他甚至参观了藤器厂（rattan works），却不喜欢那里的粉尘和噪音。他只看见一根细长的藤条从一台机器里钻出来。
 
-有一天，他看见一个人坐在一辆马车里。那辆马车没有马拉，自己在走。他还拜访了一位名叫博德曼（Boardman）的鞋匠，此人住在他家附近，是他熟识的：一个黝黑的小个子男人，黑胡须，黑亮如豆的眼睛，干活和嚼烟草都一样拼命。在那里，他学到了制作钉钉鞋（pegged shoes）与缝线鞋（sewed shoes）的每一处细节；他看着鞋子从头到尾被*打造*出来。他常常在这位鞋匠那里一待几个钟头——鞋匠天天做鞋，而农夫们只在冬天做鞋。这人喜欢他在跟前；时不时地，他会搁下手里的活，为了逗这孩子，用一口烟草汁百发百中地射灭对面墙上一只苍蝇的性命。路易斯乐得手舞足蹈。能把口水吐成那样，多了不起的人物啊。他自己也照那样吐——落得丢人现眼。那人告诉他，得咬紧牙关使劲吐；路易斯便咬紧牙关使劲吐；依然徒劳。随后这位博德曼会用手抓苍蝇，把它们吃掉，或者假装吃掉。路易斯相信他是真吃了。然后鞋匠便回到他那狂热的活计里去，路易斯满怀钦佩地踱开去。邻居们说，这个叫博德曼的家伙是个下流的赌棍，他保持清醒、拼命干活，只为攒钱到赛马场上去押注——管那是什么意思。不过，迄今为止路易斯还没分过什么社会的高下。只是在某个时节，看到博德曼浑身盛装、花枝招展，跳上他的四轮敞篷马车（surrey），坐在一匹神经过敏、昂蹄阔步的骏马身后，一阵腾跃疾冲着出发，消失在斯托纳姆路尽头、隐没在拖在车后的一长溜烟尘里，他倒是真心欢喜。这件事之后，有很长一段时间，这一带再见不到博德曼的踪影。
+有一天，他看见一个人坐在一辆马车里。那辆马车没有马拉，自己在走。他还拜访了一位名叫博德曼（Boardman）的鞋匠，此人住在他家附近，是他熟识的：一个黝黑的小个子男人，黑胡须，黑亮如豆的眼睛，干活和嚼烟草都一样拼命。在那里，他学到了制作钉钉鞋（pegged shoes）与缝线鞋（sewed shoes）的每一处细节；他看着鞋子从头到尾被*打造*出来。他常常在这位鞋匠那里一待几个钟头——鞋匠天天做鞋，而农夫们只在冬天做鞋。这人喜欢他在跟前；时不时地，他会搁下手里的活，为了逗这孩子，用一口烟草汁百发百中地射灭对面墙上一只苍蝇的性命。路易斯乐得手舞足蹈。能把口水吐成那样，多了不起的人物啊。他自己也照那样吐——落得丢人现眼。那人告诉他，得从牙缝间使劲啐出来；路易斯便从牙缝间使劲啐；依然徒劳。随后这位博德曼会用手抓苍蝇，把它们吃掉，或者假装吃掉。路易斯相信他是真吃了。然后鞋匠便回到他那狂热的活计里去，路易斯满怀钦佩地踱开去。邻居们说，这个叫博德曼的家伙是个下流的赌棍，他保持清醒、拼命干活，只为攒钱到赛马场上去押注——管那是什么意思。不过，迄今为止路易斯还没分过什么社会的高下。只是在某个时节，看到博德曼浑身盛装、花枝招展，跳上他的四轮敞篷马车（surrey），坐在一匹神经过敏、昂蹄阔步的骏马身后，一阵腾跃疾冲着出发，消失在斯托纳姆路尽头、隐没在拖在车后的一长溜烟尘里，他倒是真心欢喜。这件事之后，有很长一段时间，这一带再见不到博德曼的踪影。
 
 ===Original===
 Also he would visit Farmer Hopkins to watch him break a fallow field with his monstrous team of oxen, swaying and heaving heavily against the yoke, with low-bending heads and foaming mouths, as the man, with one booted foot in the furrow, guided the plowshare as it turned up the beautiful black soil of the bottom land, while the man said, “gee-haw”; “haw”; “haw-gee.” Many such trips he made, always starting from his secret domain. Evenings he would tease Julia to tell him Irish fairy tales. How lovely, how beautiful they were, with fairies, elves, gnomes and a great company, weaving spells of enchantment in the moonlight. He lived them all. Julia was a robust Irish peasant who remained with the family for nine long years. Fiery was her hair; brilliant her white perfect teeth of which same she was very proud. And had she a temper? Sure! She had a temper that came and went like a storm. She was not long since come to America. Many evenings her Irish women friends called and they talked Irish together. He had never heard anything so sweet, so fluid, except the rivulet. He could listen by the hour; and Julia taught him a few words.
@@ -509,8 +507,6 @@ Then began the technical inquisition: Why did the wires move up and down all the
 
 接着开始了技术性的审讯：电线为什么老是上下动个不停？电线是做什么用的？电线杆为什么嗖嗖地掠过去？「电报」（telegraph）是什么意思？那种古怪的响声又是哪里来的，成天*咔-嗒-哩-咔-咔*、*咔-嗒-哩-咔-咔-咔*响个不停？如此等等，不一而足。司闸员知道的东西叫他惊叹。他知道得那么多，真是*了不起*。随后一声汽笛，报知下一站将到；司闸员甩开车门，吼出一嗓子，把孩子吓了一跳，让他想起了南雷丁那位浸信会牧师；随即便使出全身力气拧起手闸来。隔着敞开的车门，孩子把这一切尽收眼底。一个人竟能有这样的膂力，把跑得这么飞快的一节车生生刹停，何等奇妙！看一个大丈夫临事当行，何等壮丽！他当即把「路加」这个名字安在了新朋友头上。到了站，路加扶他下了踏级，他便着手核实若干论断。因为路加不过是*讲*给他听；他要*看*。于是他查验了连接环与车钩插销、车轮上的轮缘、铁轨——他发现轨身磨耗得绽了毛边——还有豁开的轨缝、鱼尾板、道钉、枕木；他正往车底下爬、要去察看转向架，一个陌生的汉子把他猛拽出来，问他是不是疯了。车铃响了；司闸员把他提溜上车，他还来不及赶到前头去，问问司机尊姓大名、问问司炉尊姓大名，问问要烧多少木柴、又是什么弄出了那*突突*声。不错，司闸员确是把这一切都讲给他听了，可讲不等于看；再说他还想亲身结识司机和司炉，因为他们必定是伟人——照司闸员的说法，能把机车稳稳保持在轨道上、驾着它拐过那么多道弯的，必定是一位了不起的人物。司闸员还说，司炉盼望有朝一日当上司机，可他自己并不打算一辈子净给车皮踩闸——冬天里那日子简直是地狱；接着他讲起了自己的抱负，说要是再替旁人干多久，他就见鬼了；他要攒下一笔钱，要让别的人来替*他*做工，他还要从*他们*身上赚更多的钱。他要驱使他们，他说；等他们替他做工了，他要好好教教他们什么叫做一天的工，他一定是要教的；如此等等，说得慷慨激昂。孩子对这个毫无兴趣，便荡回母亲身边去；母亲见他一直在稳妥的手里，也就不曾费心。他开始对她讲起他的新朋友的一切：他是何等伟大的人物，冬天要穿三件羊毛内衣，认得每一站的名字，还懂得连接环和插销、机车和电报，以及一切的一切——讲着讲着，妈妈倦怠地朝他转过脸来，喘着气说：「路易斯！路易斯！！*Mon dieu*——我的天哪，你可真是个磨人精！」路易斯觉得奇怪，他的妈妈竟对他兴致勃勃的东西毫无兴致；却不曾想一想，司闸员那套发财的罗曼史早把他听得腻烦了。火车就这样一路前行：摇荡，哐啷，哐当，铿锵，猛然一沉，又猛然一升，转过弯道时发出地狱般的尖啸，裹在煤烟、尘土和一片排山倒海的轰鸣之中。不多时，便有狼狈不堪的母子两个，汗涔涔地并排睡着了；而对其中一个来说，从那轰鸣里展开了一场梦，梦里搅作一团的，是司闸员啊、车轮啊、司机啊、电报啊、木柴啊、连接环啊、插销啊、司炉啊、转向架啊——唯独没有列车员；列车员不曾引起过他的兴趣，因为那人大腹便便，肚皮上横着一条粗金表链，下巴一把花白的络腮胡，鼻梁上架着眼镜，什么事也不做，只管走来走去，剪剪车票，往人们的帽子上插些小纸片儿。刹车轮幽幽地吱呀了一响；一个遥远的声音仿佛在报一个站名——「**纽伯里波特！！**」
 
----
-
 ===Original===
 
 The town, in, by, and of itself, made no first impression on him, other than one of quiet commonplace. It was not very different from the village of South Reading, only it was larger and had more streets and houses.
@@ -525,7 +521,7 @@ The family had taken quarters in an old-looking building called a “hotel”﻿
 
 ===Chinese===
 
-一家人在一座样子古旧、唤作「旅馆」的建筑里落了脚——这个词对孩子来说是新鲜的。旅馆面朝一个广场，广场上种着树；广场另一侧——但并不正对旅馆——是镇公所，镇公所前面立着镇上的水泵——这个，后文还有话说。于是这家人便在旅馆里「搭伙」。饭厅是一大间阴惨惨的洞穴，摆着一张长桌，搭伙的客人们隔桌对坐。坐在中段，望不见两排空落落的蜡黄面孔的尽头。一家的座位在中段——路易斯挨着妈妈坐。他饿了——总是饿。这是他们母子头一回并肩抗击消化不良。有一阵子谁也不大说话；随后路易斯用一种推心置腹、颇有牧师布道派头的语气，发表了他的贤明判词：「妈妈；这个肉汁不像外祖母的肉汁；这个就只是一点点面粉兑水！」妈妈瞪圆了眼睛，一把抓住他的胳膊；对面那一排人里荡开一阵窃笑，餐巾纷纷掩上面孔，耳语四下交换，几个失礼的家伙笑出了声，还有人喊了一声「好哇！」幸亏外祖父不在场——不然天花板也要塌下来。人人都叫这孩子的胆大包天惊呆了，可是赞许的光彩灼灼照人。说不定，他们自己还馋外祖母的那种肉汁呢；为什么不呢？他们要是知道就好了！孩子诧异地望着对面那一排面孔。这都是怎么了？肉汁既然只是一点点面粉兑水，为什么不说出来？再说，他反正不过是同妈妈说话呀。何况，他压根儿看不出这里头有什么好笑的。面粉兑水，这是一件严肃的事。
+一家人在一座样子古旧、唤作「旅馆」的建筑里落了脚——这个词对孩子来说是新鲜的。旅馆面朝一个广场，广场上种着树；广场另一侧——但并不正对旅馆——是镇公所，镇公所前面立着镇上的水泵——这个，后文还有话说。于是这家人便在旅馆里「搭伙」。饭厅是一大间阴惨惨的洞穴，摆着一张长桌，搭伙的客人们隔桌对坐。坐在中段，望不见两排空落落的蜡黄面孔的尽头。一家的座位在中段——路易斯挨着妈妈坐。他饿了——总是饿。这是他们母子头一回并肩抗击消化不良。有一阵子谁也不大说话；随后路易斯用一种自以为推心置腹、实则适合在牧场大喊的调门，发表了他的贤明判词：「妈妈；这个肉汁不像外祖母的肉汁；这个就只是一点点面粉兑水！」妈妈瞪圆了眼睛，一把抓住他的胳膊；对面那一排人里荡开一阵窃笑，餐巾纷纷掩上面孔，耳语四下交换，几个失礼的家伙笑出了声，还有人喊了一声「好哇！」幸亏外祖父不在场——不然天花板也要塌下来。人人都叫这孩子的胆大包天惊呆了，可是赞许的光彩灼灼照人。说不定，他们自己还馋外祖母的那种肉汁呢；为什么不呢？他们要是知道就好了！孩子诧异地望着对面那一排面孔。这都是怎么了？肉汁既然只是一点点面粉兑水，为什么不说出来？再说，他反正不过是同妈妈说话呀。何况，他压根儿看不出这里头有什么好笑的。面粉兑水，这是一件严肃的事。
 
 ===Original===
 
@@ -631,8 +627,6 @@ The child’s anxious heart hurt him. What could this monster mean? He tried to 
 
 孩子那颗焦灼的心隐隐作痛。这个怪物能有什么来头？他想喊爸爸，却找不着声音。他想喊，喊不出。他看见巨大的铁链悬在半空。铁链怎么能悬在半空？他想起朱莉娅（Julia）的童话，想起巨人们干下的那些事。近旁的林子里会不会藏着一位仙女？随后他看见铁链底下有一件长长的扁平的东西；这件东西似乎也浮在空中；随后他看见两座高过树木的大石塔。这些莫非就是巨人？随后，冷不防地，神秘中的神秘，他看见一个山妖（troll），个头比人大不了多少，从仙林里赶着一队仙马走了出来。
 
----
-
 ===Original===
 
 The troll went right across on the flat thing that floated in the air, and vanished. This must be the land of enchantment that Julia told about. A wicked wizard has done this thing. A giant will come soon to eat up a little boy. And the trees murmured: “Yes; a wicked wizard has done this thing﻿—a giant will come to eat up a little boy﻿—goodbye, little boy”﻿—and the river said: “Goodbye little boy”﻿—and the great iron chains said: “Goodbye little boy.” The child shrieked: “Papa! Papa! Papa!” Instanter Papa appeared﻿—ah, the good fairy had waved her wand in the enchanted wood! Papa had become concerned at the child’s long absence, and was angry that his son should have gone away without asking permission. He had intended to spank the child; but one look at that upturned face, at those eyes glazed with approaching madness halted him in alarm. “What’s the matter, Sonny? Did something frighten you?” “Oh, Papa, Papa, see the big iron chains hanging in the air, see the two giants turned to stone, see the flat thing floating in the air. A troll just came over it with horses and wagon. I am to be eaten up by a giant. The troll with the magic wagon is coming to get me now. I am to be eaten by a giant, Papa; the trees have just said goodbye, little boy; the river has said goodbye, little boy; Oh, Papa, did the good fairy send you to save me?” Papa, thoroughly alarmed, impulsively said: “Yes, dear”; then, soothingly: “Sonny, you must not listen any more in memory to Julia’s Irish tales. They are not true, now. There are not any giants or goblins, or trolls or elves or even fairies any more anywhere. They lived only in people’s fancy long ago, when Ireland was young. It is only the *tales* that are told today﻿—for the Irish have ever loved romance. Their heads are filled with queer notions. They imagine things that are not so. Papa lived in Ireland once; he knows what is true. Now we will go to the bridge and see it all.”
@@ -683,7 +677,7 @@ Now they are at the shipyards, father and son. Four or five ships are in progres
 
 ===Chinese===
 
-如今父子俩到了船厂。船台上有四五条船正在建造；另几条泊在船槽里装配索具。一条还只是副骨架，另一条已快待下水。到处人声鼎沸；人们来来往往。捻缝铁锤尖利的歌声锯着空气；柏油的气味四处弥漫；港口尽收眼底，各式船只来来去去——有的泊在锚地。船厂里是一群一群的人在做工，做着种种活计，一齐动作——一齐朝着一个伟大的终点奋进。孩子欢喜得上了七重天；这里有他心爱的壮汉，那些劳动者——他的偶像们。这是怎样一个伟大的世界啊，他就这样被投了进来——大河，奇桥，海港，满帆的船只那么英姿飒爽地行驶。还有那些新词——循环、健身体操、悬链线（catenary）、饮食法（dietary）、悬索桥，还有别的，个个显得很长很长，实在古怪得很。莫非他也在进到一个词语的世界里去？这样的词还有许许多多么？
+如今父子俩到了船厂。船台上有四五条船正在建造；另几条泊在船槽里装配索具。一条还只是副骨架，另一条已快待下水。到处人声鼎沸；人们来来往往。捻缝铁凿尖利的歌声锯着空气；柏油的气味四处弥漫；港口尽收眼底，各式船只来来去去——有的泊在锚地。船厂里是一群一群的人在做工，做着种种活计，一齐动作——一齐朝着一个伟大的终点奋进。孩子欢喜得上了七重天；这里有他心爱的壮汉，那些劳动者——他的偶像们。这是怎样一个伟大的世界啊，他就这样被投了进来——大河，奇桥，海港，满帆的船只那么英姿飒爽地行驶。还有那些新词——循环、健身体操、悬链线（catenary）、饮食法（dietary）、悬索桥，还有别的，个个显得很长很长，实在古怪得很。莫非他也在进到一个词语的世界里去？这样的词还有许许多多么？
 
 ===Original===
 
@@ -752,8 +746,6 @@ As one in tranquillity gazes into the crystal depths called Memory, in search of
 ===Chinese===
 当人在静谧中凝望那被唤作记忆（Memory）的水晶深处，去寻找那些早已从寻常所谓记忆中实体地消逝了的景象、声音与色彩；当他一心所求的不是回想，而是重新进入，他便发觉一种双重运动开始了。这时，从那想当然认作遗忘的灰色表层晦暗里，仿佛透过一层渐渐稀薄的雾霭，一片辽阔的景象浮现到眼前，渐次带上了一段曾经活过的生命、一个曾经亲见并感到其真实的世界的色彩与律动；与此同时，那深彻的灵魂也热切地迎向前去，穿越层叠的大气深处，向这迎面而来的、时间与地点的坚实真实沉降而去——这真实越来越清晰，越来越多彩，越来越震颤，越来越魅人，越来越令人信服——把眼睛、把耳朵灌满了声音、色彩与运动，灌满了辽阔的广延与细微的末节，灌满了村庄与城市、农庄与作坊，男男女女或密密攒聚，或零落四散，还有孩子们，小小的孩子们，无时不在，无处不在。就这样行进着，那两场宏大的幻梦，那同一个梦者的两场梦，不断加速，疾奔向前，双双没入一段仅是一场梦的生命；——过去之梦包裹着、占据着今日的梦者；今日的梦者拥抱着、进入着、占据着过去的梦之真实；这一切都笼盖在一种不可究诘的寂静之中，一种未知的力量的寂静之中，我们连同自己的一切漂浮于其间，并且相信我们自身真实不虚。我们相信自己的真实，在我们奋励的时辰里，在我们的实务里，在我们慷慨陈词的时刻里，甚至在我们静默的时辰里。
 
----
-
 ===Original===
 In sleep there come images before us, floating by, irretrievable, or steadfastly convincing; and these we speak of casually as dreams. We are willing even to extend the idea of dream to man’s ambition. We say such or such a man had or has dreams of empire, of dominion, of achievement, of fulfilment of this or that sort. And occasionally we acknowledge, upon information, that such dream had taken full possession not of a man we read about, or see in the plenitude of his power, but that the dream arose within a child, in broad daylight—as night-dreams do in their way—and aroused in him a passionate desire.
 
@@ -780,8 +772,6 @@ With this image in view the narrator has laid extended stress upon an authentic 
 
 眼中带着这幅图景，叙述者便对儿童生活的真实考察再三致意。岁月的成熟使他再清楚不过地看到：唯有在这样的根基之上——深深奠基于本能（Instinct）与理智（Intellect）那浩浩流转、无始无终的遗产之中——才能把一座可靠的上层建筑，树立进我们时代的日光里。人们在愚妄之中相信，是他们让自己的复制品由女人所生；相信他们为自己造出了酷肖自己的孩子。他们成群结队地、煞是好看地浑然不觉：通常，他们不过充当一件工具，助产出一个个他们或许永远见不到的成年男女——而这些人，注定如此，在出生之时便与他们本质同源，又与他们各各有别。于是便有了那不息的儿童人格的洪流，在一个他们未曾参与营造的环境里，接受或拒斥着种种影响。在历史上、在总体上，他们是命运的受害者，而非天命的主宰。因为天命与命运一样，都诞生于孩子的接受与拒斥之中。
 
----
-
 ===Original===
 With this digression as a commentary we may now resume in its natural course the story of a growing child well known to us, and proceed to extend that series of rejections and acceptances—beginning in his infancy—into an ever enlarging world of fact and fiction until we may perchance obtain a glimpse of what they really were, and of their significance in determining his onward drift—a drift that as yet has developed no self-defined momentum.
 ===Chinese===
@@ -791,8 +781,6 @@ With this digression as a commentary we may now resume in its natural course the
 Shortly after their return to Boston from Newburyport, the father, for reasons of his own, whatever they were, decided to move his family to Halifax, Nova Scotia. They were away six months.
 ===Chinese===
 他们从纽伯里波特回到波士顿后不久，父亲——出于他自己的一番理由，不管那究竟是什么——决定举家迁往新斯科舍（Nova Scotia）的哈利法克斯（Halifax）。他们一去半年。
-
----
 
 ===Original===
 A small boy stood on the dock at Eastport, Maine, holding in his hand a huge greengage plum. The same small boy suffered and saw the agonies of those who cross the Bay of Fundy. He saw and lived in a hotel in Halifax, where an Academy was opened. Later he endured in patience the terrible discipline of his father, who in below zero weather walked him for miles along the bleak “Northwest Arm,” to return with white cheeks and nose, only to be told to wash his face in snow—the father doing the like. He saw his gods blasting a deep trench for water pipe through the solid slate ledge, and again he marvelled at what men could do. He saw the great citadel crowning the heights, and from it, he viewed the harbor. Then came calamity. Mamma was taken down with diphtheria; and he saw the great and grand Newfoundland dog, that had welcomed them effusively on their arrival and had adopted them at once, lying day after day, night after night, faithfully guarding her chamber door. Mamma recovered; but her illness was prophetic of change.
@@ -1033,9 +1021,6 @@ And thus Julia grumbled on to the kitchen door and Louis did the chores. But his
 
 ===Chinese===
 朱莉娅就这样一路咕哝着到厨房门口去了，路易斯便去做杂活。可他的心不在活计上。朱莉娅讲那个故事，是带着嘲弄讲的。她似乎在故事里的什么地方留了一根刺，他感觉得到，却捉摸不透；他寻思着，这个彻头彻尾的爱尔兰女人朱莉娅的背后，兴许藏着些什么。她在一个看不见的力量的暗示之下拨响了他，使他震颤；他于是横下一条心，定要钻透她所讲的故事背后仿佛横陈着的那桩秘密。
-
-
----
 ===Original===
 Later on, say about the age of twelve, this same boy, to his own surprise, became aware that he had become interested in buildings; and over one building in particular he began to rave, as he detached it from the rest and placed it in his wonder-world. It stood at the northeast corner of Tremont and Boylston Streets. It was a Masonic Temple built of hewn granite, light gray in tone and joyous of aspect.
 
@@ -1046,16 +1031,13 @@ Later on, say about the age of twelve, this same boy, to his own surprise, becam
 Boston, as a conglomerate of buildings, had depressed Louis Sullivan continuously since he became engulfed in it. These structures uttered to him as in chorus a stifling negation, a vast No!﻿—to his yea-cry for the lighthearted. In their varied utterance, they were to him unanimous in that they denied the flowers of the field. Some were austere, some gave forth an offensive effluvium of respectability, some fronted the crowded street as though they had always been there and the streets had come later; some seemed to thank God that they were not as other buildings, while others sighed: “I am aweary, aweary.” Most of them were old and some very new; and individually they impressed Louis, in their special ways, as of an uncanny particularity. He seemed to feel them as physiognomies, as presences, sometimes even as personalities; thus the State House with its golden dome seemed to him a thin, mean, stingy old woman; while Park Street Church seemed to tower as a loyal guardian above its ancient graveyard, and as friendly monitor of the crowds below. And one day as they looked at Faneuil Hall, Grandpa said of it: “The Wild Ass of the City stamps above its head but cannot break its sleep.” This sounded thrilling and imaginary to Louis, like a wild thing out of Julia’s land of enchantment; but Grandpa said he got it out of a book and that its meaning was too deep for the boy﻿—that he was talking to himself.
 
 ===Chinese===
-作为一个建筑的集合体，波士顿自打路易斯·沙利文陷身其中以来，就一直叫他消沉。这些构筑物齐声向他发出一种令人窒息的否定，一声浩大的「不！」——否掉他为轻快生灵发出的那一声欢呼。它们的言辞尽管五花八门，在这一点上却众口一词：它们否定野地的花。有的严峻，有的散发出一股叫人反胃的体面气味，有的面对拥挤的街道摆出老资格的架子，仿佛它们自古便在此地，街道倒是后来的；有的似乎感谢上帝，庆幸自己不像别的房子；有的则叹息：「我倦了，倦了。」它们多半老旧，也有一些崭新；而每一座都以其独特的方式，给路易斯留下一种诡异的个殊之感。他仿佛把它们感受成一张张面相，一个个临场，有时甚至是人格：于是那金顶的州议会大厦（State House），在他眼里像一个瘦削、刻薄、小气的老太婆；而公园街教堂（Park Street Church）却像一位忠实的守护者，耸峙在它古老的墓园之上，又像下方人海的一位友善的班长。有一天，两人望着法纳尔大厅（Faneuil Hall），外祖父这样评说道：「城中的野驴在它头顶上跺蹄，却惊不破它的酣眠。」这话在路易斯听来惊心动魄、惝恍迷离，像朱莉娅的魔境里跑出来的一头野物；可外祖父说，他是从一本书里得来的，这话的意思对孩子太深了——说他是在自言自语。
+作为一个建筑的集合体，波士顿自打路易斯·沙利文陷身其中以来，就一直叫他消沉。这些构筑物齐声向他发出一种令人窒息的否定，一声浩大的「不！」——否掉他为轻快生灵发出的那一声欢呼。它们的言辞尽管五花八门，在这一点上却众口一词：它们否定野地的花。有的严峻，有的散发出一股叫人反胃的体面气味，有的面对拥挤的街道摆出老资格的架子，仿佛它们自古便在此地，街道倒是后来的；有的似乎感谢上帝，庆幸自己不像别的房子；有的则叹息：「我倦了，倦了。」它们多半老旧，也有一些崭新；而每一座都以其独特的方式，给路易斯留下一种诡异的个殊之感。他仿佛把它们感受成一张张面相，一个个临场，有时甚至是人格：于是那金顶的州议会大厦（State House），在他眼里像一个瘦削、刻薄、小气的老太婆；而公园街教堂（Park Street Church）却像一位忠实的守护者，耸峙在它古老的墓园之上，又像下方人海的一位友善的守望者。有一天，两人望着法纳尔大厅（Faneuil Hall），外祖父这样评说道：「城中的野驴在它头顶上跺蹄，却惊不破它的酣眠。」这话在路易斯听来惊心动魄、惝恍迷离，像朱莉娅的魔境里跑出来的一头野物；可外祖父说，他是从一本书里得来的，这话的意思对孩子太深了——说他是在自言自语。
 
 ===Original===
 Thus buildings had come to speak to Louis Sullivan in their many jargons. Some said vile things, some said prudent things, some said pompous things, but none said noble things. His history book told him that certain buildings were to be revered, but the buildings themselves did not tell him so, for he saw them with a fresh eye, an ignorant eye, an eye unprepared for sophistries, and a mind empty of dishonesty. Nevertheless, a vague sense of doleful community among buildings slowly suffused him. They began to appear within his consciousness as a separate world in their way; a world of separated things seemed, in unison, to pass on to him a message from an unseen power. Thus immersed, he returned again and again to his wonder-building, the single one that welcomed him, the solitary one that gave out a perfume of romance, that radiated joy, that seemed fresh and full of laughter. How it gleamed and glistened in the afternoon sunlight. How beautiful were its arches, how dainty its pinnacles; how graceful the tourelle on the corner, rising as if by itself, higher and higher, like a lily stem, to burst at last into a wondrous cluster of flowering pinnacles and a lovely, pointed finial. Thus Louis raved. It has been often said that love is blind! If Louis chose to liken this new idol of his heart unto a certain graceful elm tree, the pulchritudinous virgin of an earlier day, surely that was his affair, not ours; for he who says that love is blind may be himself the blind﻿—and love clairvoyant.
 
 ===Chinese===
 就这样，众建筑开始用它们五花八门的行话，对路易斯·沙利文说起话来。有的说下流话，有的说精明话，有的说浮夸话，却没有一座说高贵话。他的历史书告诉他，有些建筑当受敬畏；可这些建筑本身并没有对他这样说；因为他看它们，用的是一双新鲜的眼睛，一双无知的眼睛，一双未预备好接受诡辩的眼睛，和一颗不藏奸诈的心。尽管如此，一种众建筑之间悲戚的共同体之感，慢慢地浸透了他。它们开始在他的意识里显现为一个自成一格的世界；一个由彼此隔绝的事物组成的世界，似乎齐声向他递来一个出自无形力量的口信。他就这样浸在其中，一回又一回地回到他那座奇境之楼——唯一欢迎他的一座，唯一散发浪漫芬芳的一座；它焕发着欢乐，显得清新，满蕴笑声。午后的阳光里，它是何等熠熠生辉。它的拱何等美，它的尖顶何等精巧；转角上那座小塔楼（tourelle）何等优雅，仿佛自行拔地而起，愈升愈高，像一茎百合的花梗，终于迸发成一簇华美的开花尖塔，和一枚可爱的、挺秀的塔尖饰。路易斯就这样神魂颠倒。常言道，爱情是盲目的！倘若路易斯偏要把他心尖上这尊新偶像，比作某棵婀娜的榆树，比作早年间那位秀色动人的少女，那毕竟是他自家的事，与我们无干；因为说爱情盲目的人，自己说不定才是瞎子——而爱情却明察千里。
-
-
----
 ===Original===
 One day, on Commonwealth Avenue, as Louis was strolling, he saw a large man of dignified bearing, with beard, top hat, frock coat, come out of a nearby building, enter his carriage and signal the coachman to drive on. The dignity was unmistakable, all men of station in Boston were dignified; sometimes insistently so, but Louis wished to know who and what was behind the dignity. So he asked one of the workmen, who said:
 
@@ -1109,9 +1091,6 @@ How could a man make so beautiful a building out of his head? What a great man h
 「供得起；他说只要我愿意，他供我念到二十一岁。」
 
 「唔，要是这样，你说不定还有指望出头；不过老实说，我看你的脑子不是那块料。你眼睛里那种望得远远的出神劲儿，叫我觉得你务实不起来，可你*非*务实不可。我是个工头，这辈子也就到这步了；我给好些个『阿基提克』做过工；他们里头有些人挺务实，别的不敢恭维。还有些人马马虎虎算得上务实，书念得太多，讲究得吓人，不好相处。」这段独白的后半截，路易斯听得兴味寥寥，因为他主意已定了。他谢过工头；工头临别说：「嗐，说不准——兴许吧。」
-
-
----
 ===Original===
 Shortly before his father left Boston for Chicago, Louis confided to him his heart’s desire. The father seemed pleased, greatly pleased, that his son’s ambition was centering on something definite. He “allowed,” as they used to say in New England, that Architecture was a great art, the mother of all the arts, and its practice a noble profession, adding a word or two about Michelangelo. Then he offered a counter proposal that made Louis gasp. It was none other than this: That Louis was fond of the farm and the open, that he had shown himself a natural farmer with ready mastery of detail of common farming. Why not go further. After proper preparation he would send Louis to an agricultural college, he said, and thus Louis would be equipped as a *scientific farmer*. Louis was dazzled. The word *scientific* was electrical. Before him arose the woods, the fields, the cattle, the crops, the great grand open world as a narcotic phantom of delight. The father was eloquent concerning blooded stock, plant cross-fertilization, the chemistry of soils and fertilizers, underdrainage, and so forth; Louis wavered. He sat long in silence, on his father’s knee, lost to the world. Then he said: “**No:** *I have made up my mind.*”
 
@@ -1123,9 +1102,6 @@ And thus it was agreed that Louis should remain in Boston to complete his Genera
 
 ===Chinese===
 于是就这样讲定了：路易斯应留在波士顿完成他的普通学业（General Education）；此后进一所技术学校；而有朝一日——出国。
-
-
----
 ===Original===
 During the years preceding his decision, Louis, in practice, was essentially scatterbrained. His many and varied activities and preoccupations, physical, mental, emotional, his keen power of observation, his insatiable hunger for knowledge at first hand, his temperamental responses to externals, his fleeting mystic trances, his utterly childlike flashes of intuition, his welcoming of new worlds, opening upon him one after another, his perception that they must grow larger and larger, his imagination, unknown to him as such; all these things, impenetrable to him in their vast significance within the gigantic and diverse world of men and things and thoughts and acts, a world as yet sealed tight to him; all these things seemed to exist within him formless, aimless, a disconnected miscellany rich in impulse but devoid of order, of form, of intention.
 
@@ -1294,7 +1270,7 @@ Louis turned to Grandpa, whom he found dozing. The hills were coming together; a
 Grandpa was an incorrigible tease. With inward chuckle, with sweet, succulent sinfulness, he gazed his fill upon a crestfallen face, knowing the while how quickly and how well he could restore its color; then, having gloated long enough, he, as always, relented﻿—but slowly, for effect, he began: “Louis, what good does the study of your stupid geography do you? Suppose you *can* bound all the states, you haven’t an idea of what the states are. You see a crooked black line on your map and it is marked such or such a river; what do you know about that river? Have your teachers ever told you anything of value about a river? Any river? Have they ever told you that there are rivers and rivers each with its special character? Have they ever given you a word-picture of a river, so that you might at least summon up an image of it, however short of reality? They have not. They can not. They are not inspired. They are victims of routine, wearied on the daily treadmill until they can no longer see into the heart of a child. Now, I have watched you since you were a babe in arms, and I have mostly let you alone for fear of meddling with nature’s work; for you were started right by my daughter, the mother who carried you and yearned for you. She is sound to the core. She alone of my children might fittingly wear the red cap of liberty. Yet you do not know your own mother. *I* know *you*. I know your abominable selfishness﻿—come from your father; and your generosity and courage﻿—come from my proud daughter. You have a God-given eye and a dull heart. You are at one and the same time incredibly industrious and practical, and a dreamer of morbid dreams, of mystic dreams, sometimes clean, brilliant dreams, but these are too rare.
 
 ===Chinese===
-外祖父是个无可救药的促狭鬼。他心里咯咯直笑，怀着一种甜滋滋、水淋淋的罪愆，把一张垂头丧气的脸看了个够，同时心里有数：只要他愿意，多快好省地便能把血色召回到那张脸上去；随后，把这份得意受用够了，他照例软下心来——不过慢慢地，为的是效果——他开口了：「路易斯，研习你那本愚蠢的地理书，于你有什么益处？就算你*能*画出所有各州的边界，你也全然不知各州究竟是什么。你在地图上看见一条弯弯曲曲的黑线，标注着某某河；对那条河，你知道些什么？你的老师们可曾就一条河、任何一条河，讲过一句有价值的话？他们可曾告诉过你，河与河各有不同，每一条都有它独特的品格？他们可曾给你描画过一条河的文字图像，好让你至少能唤起它的一个影像，哪怕远远不及真实？他们没有。他们也不能。他们没有灵感。他们是例行公事的牺牲品，在日复一日的踏车上磨得疲惫不堪，直到再也看不进一个孩子的心。我呢，打你还在襁褓里就一直看着你，而且多半放任你自流，唯恐搅扰了天性自己的功课；因为你起头起得端正——是我女儿，那个怀了你、盼望着你的母亲，把你带好的。她通体健全。我的儿女里，唯独她配得上戴自由的红帽（red cap of liberty）。可你并不认识你自己的母亲。*我*可认识*你*。我认得你那可憎的自私——得自你父亲；也认得你的慷慨与勇气——得自我那骄傲的女儿。你有一双上帝赋予的眼睛，和一颗迟钝的心。你同时是不可思议地勤勉而务实，又是一个做着病态之梦、神秘之梦的梦者——偶尔也做些干净明亮的梦，可惜太少了。
+外祖父是个无可救药的促狭鬼。他心里咯咯直笑，怀着一种甜滋滋、水淋淋的罪愆，把一张垂头丧气的脸看了个够，同时心里有数：只要他愿意，多快好省地便能把血色召回到那张脸上去；随后，把这份得意受用够了，他照例软下心来——不过慢慢地，为的是效果——他开口了：「路易斯，研习你那本愚蠢的地理书，于你有什么益处？就算你*能*画出所有各州的边界，你也全然不知各州究竟是什么。你在地图上看见一条弯弯曲曲的黑线，标注着某某河；对那条河，你知道些什么？你的老师们可曾就一条河、任何一条河，讲过一句有价值的话？他们可曾告诉过你，河与河各有不同，每一条都有它独特的品格？他们可曾给你描画过一条河的文字图像，好让你至少能唤起它的一个影像，哪怕远远不及真实？他们没有。他们也不能。他们没有灵感。他们是例行公事的牺牲品，在日复一日的踏车上磨得疲惫不堪，直到再也看不进一个孩子的心。我呢，打你还在襁褓里就一直看着你，而且多半放任你自流，唯恐搅扰了天性自己的功课；因为你起头起得端正——是我女儿，那个怀了你、盼望着你的母亲，把你带好的。她通体健全。我的儿女里，唯独她配得上戴自由的红帽（red cap of liberty）。可你并不认识你自己的母亲。*我*可认识*你*。我认得你那可憎的自私——得自你父亲；也认得你的慷慨与勇气——得自我那骄傲的女儿。你有一双上帝赋予的眼睛，和一颗迟钝的心。你同时是不可思议地勤勉而务实，又是一个做着病态之梦、神秘之梦的梦者——偶尔也做些干净明亮的梦，可惜太少了。」
 
 ===Original===
 “What you have said, from time to time, concerning man’s power to do, has astounded and frightened me, coming from you. *That idea* you never got from any of us. *There* shines the light of the seer, of the prophet, leading where?﻿—to salvation or destruction? I dare not think how that flame may grow into conflagration, or mellow into a world-glow of wisdom. But I know, worst of all, that adolescence is at hand; that you are in grave danger of a shakeup. Hard work and clear straight thinking may pull you through; that is my sincere hope. I regret, now, having spoken harshly: I did not intend to, but one thought led to another as a river flows. Now let us return to earth and I will tell you about the Hudson.”
@@ -1313,8 +1289,6 @@ They soon arived at Utica; and Grandpa, who had begun to feel the fatigue of the
 
 ===Chinese===
 不久他们便到了尤蒂卡；外祖父已开始觉出旅途的劳顿，宣布两人当晚在此过夜，好教明日精神焕发。路易斯仍安顿不下来，趁着黄昏出去遛了一大圈。尤蒂卡没有给他留下什么印象。这座城显得沉滞而昏昏欲睡，散发出一种年深日久、安之若素的自得之气——只是其种类与质地，与新英格兰的那一套不同。他就这样信步走着；心思回到外祖父和他那番异乎寻常的长篇独白上；而且，自从他开始想这一类念头以来，他头一次问自己：外祖父的背后，究竟藏着什么？
-
----
 
 ===Original===
 The Black River at that time flowed irregularly northward, as presumably it does today. Originating in hills not far northeast of Utica, it finally, after much argument with the lay of the land, debouched into Lake Ontario, not far beyond Watertown. About midway in its course it picked up the Moose River, and a short distance beyond their junction broke into a rough and tumble waterfall of perhaps forty feet descent, beyond which, its surface at first much ruffled, it went smoothly on its way as far as the eye could comfortably follow. The water-tumult was named Lyons Falls. Near the falls, on a narrow flat, close to the west bank of the river, sat dismally, in true American style, in the prevailing genius of ugliness, a hamlet or village, also called Lyons Falls. It was occupied at the time by what were then known as human beings and was the terminus of a canal, already in decay, that had somehow found its way from the city of Rome. At a level higher than the village flat, ran, substantially north and south, a railway, named, if memory serves, the Rome, Carthage & Watertown. During what time the village had served as the terminus of the railway, it flourished; when the line moved on, the village drooped and withered into what has eminently been set forth as a state of innocuous desuetude. At the station was a dirt road at right angles to the railroad, that quickly fell around a curve down to the village. To the westward, however, it ran straight as a section line over the hills and vanished.
@@ -1362,7 +1336,7 @@ The three walked leisurely up the road, to the white house with green blinds whe
 As the trio mounted the steps leading to the veranda, Louis in his rough and ready way casually noticed, not far from the doorway, a young lady reclining in an easy chair, quietly rocking, deeply absorbed in a book. Scarcely had he entered the open door but she had affirmed: “I’m going like that boy.”
 
 ===Chinese===
-三人登上通向游廊的台阶时，路易斯以他那毛毛躁躁、随随便便的做派，顺带瞥见门边不远处一位年轻小姐斜倚在安乐椅里，轻轻地摇着，整个人浸在一本书里。他前脚刚跨进敞开的门，她便已然断言：「我要像那个男孩一样向前走去。」
+三人登上通向游廊的台阶时，路易斯以他那毛毛躁躁、随随便便的做派，顺带瞥见门边不远处一位年轻小姐斜倚在安乐椅里，轻轻地摇着，整个人浸在一本书里。他前脚刚跨进敞开的门，她便已然断言：「我会喜欢那个男孩的。」
 
 ===Original===
 Within the “spare room” of the house, Grandpa folded his daughter in fervent arms, kissed her with the profound affection of an ageing father, and wept. Auntie did not weep; she amiably returned her father’s greeting, and said something in very pure French that seemed to satisfy. Louis went through the performance, awkwardly, and as hastily as possible. Auntie gave him the dry kiss of superculture and assured him in very pure English of her gratification at his arrival within her home.
@@ -1394,7 +1368,7 @@ And Louis, taken thus unawares, and thus caressed with words, dared at last to l
 
 「十四。」
 
-「哦，这个我知道。我问过你姨妈了。可这不是妙极了吗，十四和十八；十四和十八！——想想看，我为你死过一遭，又为你还了魂！
+「哦，这个我知道。我问过你姨妈了。可这不是妙极了吗，十四和十八；十四和十八！——想想看，我为你死过一遭，又为你还了魂！」
 
 ===Original===
 “Tomorrow we’ll go to church. The new minister’s a rather nice chap. I like to hear him pray, he’s so genteel about it; and he’s sound in doctrine, so your auntie says, and you know she’s a blue Presbyterian.” And Minnie immediately took Louis under her wing.
@@ -1479,8 +1453,6 @@ An aching in her guarded heart was soothed by him; and he became for her a luxur
 明妮既世故又不世故。面对自然，她如梦如幻；可一涉及到人，她便成了一架活的显微镜，那颗锋利的头脑里空无幻象，因为她真正的世界是人的世界——她就活在那里——正如路易斯的世界一直是一片辽阔的旷野——一个浪漫的世界。因此，她对路易斯永远温存，尽管她拎着他晃来晃去，活像拎着一只玩具气球。
 
 她那颗设防的心里的一处隐痛，被他熨平了；他成了她的一件奢侈品——一样能暂且留驻、化作珍贵记忆的事物。就这样，明妮让满空气都是笑声，都是温文尔雅的欢愉——同时把蜂蜜一滴一滴地喂过去——只为在一张人脸上，看见崇拜之光那稀有、珍贵而醉人的模样。
-
----
 
 ===Original===
 So came a day when Minnie, on the pulpit, talked of things pertaining to herself. Among other words she said the young men of her set were grossly stupid; incapable of thought above the level of the sty. Their outlook upon life she said was vapid, coarse and vain. That they held women to be property, their appendage, their vehicle of display. They were all rich, she said, and this made matters worse. To be anchored to such brutes, scarcely decent in their evening clothes, she said, was horror. She would be owned, she said, by no man rich or poor. She must be free, she said; free as air. Knowing all this now, she had marked her course in life, and she said that never would she marry﻿—the risk of sorrow was too great. All this she said as lightly as a swallow on the wing.
@@ -1569,8 +1541,6 @@ Of New York Louis saw but little; and when Grandpa said it was here they landed 
 
 ===Chinese===
 纽约，路易斯所见无几；当外祖父说，当年他携全家从日内瓦（Geneva）来美，就是在纽约上的岸，路易斯对这讯息充耳不闻，甚至没有问一句他们究竟是何时、又为何迁往波士顿。外祖父为这份冷漠感到刺痛。眼前是这孩子，他珍爱的外孙，十四年的生命已被鲜活的际遇、活跃的思绪、梦想、谜团、预言式的直觉和粗拙而勤勉的实务填得满满溢出，一切交织混杂；眼前是这孩子，懵懂无知，天真得近乎愚钝，对沸腾人世的沧桑与愚行漠不关心。他为横亘在两人之间的鸿沟打了个寒噤。因为外祖父深知，一个人的生命，若能被旁人知晓并记录，从摇篮到迟暮原原本本、一气呵成地讲述出来，那样一个全然真实的故事蕴含着何等深远的意义。他知道，人类命运与际遇之谜的钥匙，就包裹着、失落在这一个个活过却未被记录的故事里。他也知道，路易斯此刻正以无知偿付着受庇护生活的代价。随后他告诉路易斯另一个秘密：他们将乘一艘法尔里弗（Fall River）航线的船走，纵贯长岛海峡（Long Island Sound）。就这样，路易斯在重焕的欢欣与狂喜中，完成了他生平第一次在咸海上的长途航行。而后如期而至的，是波士顿、韦克菲尔德（Wakefield），和这段罗曼蒂克旅程的终点。
-
----
 
 ===Original===
 Louis still had time to brush up rapidly for the high school examinations. He had chosen the English High rather than the Latin High. He was accustomed to thinking and acting for himself, seldom asking advice. His thoughts in mass were directed ever toward his chosen career; and he believed that the study of Latin would be a waste of time for him; the time element was present always as a concomitant of his ambitions. He wished always to advance in the shortest time compatible with sure results. He had no objection to Latin as such, but believed its study suitable only to those who might have use for it in afterlife. He had a keen gift for separating out what he deemed essential for himself.
@@ -1726,8 +1696,6 @@ Thus with great skill he made of Louis a compacted personality, ready to act on 
 
 就这样，他以高超的手段把路易斯锤炼成一个凝实的性格，随时能够凭自己的主动，以聪明而有目的的方式行动。路易斯吸纳的容量、器重纪律的程度，恰如摩西·伍尔森传授的容量与程度；而路易斯并不是一个光芒四射、锋芒外露的学生。他在班里名次靠前，这就够了。他的目的不是输出，而是领受，是获取。他娴于倾听的艺术，因而心绪颇为沉静。他的目标是把摩西·伍尔森身上的宝物一盎司不剩地全数汲取。然而对摩西·伍尔森——对这位教习、这个人——他既不觉得爱，也不觉得亲昵；而教习对他的感觉，多半也相差无几。他对这个人怀有的是浩大的仰慕，他感觉得到他那炽烈而挥霍的个性的力量与活力。教习多半并不真正知道，他从头到尾为这男孩所做的一切意味着什么，可路易斯知道；于是一种日渐累积的回馈渐渐涌上他心头，到最后，当他充分认识到这份馈赠的性质时，它迸发为一股义务感与感激之情，那样由衷，那样深刻，以至经年累月始终不渝地留驻在他身上。天下的教师或许有过一位又一位，但对路易斯·沙利文来说，有过、也可能只有一位。而此刻，他以这过分孱弱的言语，献上这一枚凭证、这一份纪念，献给那位早已逝去的**唯一**。
 
----
-
 ===Original===
 Meanwhile a cloud no bigger than a man’s hand arose into the clear blue above the horizon of Henri List’s placid life. Early in 1871 Anna List, his wife, his prop, his anchor, his life’s mainstay, was taken with her first and last illness. Louis was forbidden her room. All was quiet; furtive comings and goings; whispered anxious words. The cloud arose, darkened the world and passed on. One morning, it was told that he, Louis, might see her. He went directly to her room, opened the door, and entered. The white shades were down and all was light within. On the bed he saw extended an object fully covered by a sheet. He advanced, drew aside the sheet, rashly pressed his lips upon the cold forehead, drew back as though stung.
 
@@ -1810,8 +1778,6 @@ Never before had Louis seen what Death, the cloud no bigger than a man’s hand,
 ===Chinese===
 路易斯从未见过死亡——那朵不过手掌大小的云——从头顶掠过并消逝之后，留下的东西。
 
----
-
 ===Original===
 An upright white marble slab, in the cemetery, at the point of the promontory that juts into Lake Quannapowitt, says to the stranger wandering therein, that **Anna**, wife of Henri List died 2 April, 1871, aged sixty-six years.
 
@@ -1829,8 +1795,6 @@ Thus near the peach tree in full bloom, Louis’s tortured mind was stilled. He 
 
 ===Chinese===
 就这样，在那株盛开的桃树旁，路易斯受折磨的心安静了下来。他把死亡当作一场消散来接受，把生命当作万力之力来接受。的确，当他站在他的朋友近旁，深情地环顾四周、透过那看不见的苍穹仰望时，仿佛这伟大的力量——生命——正借着春之歌，以姿态与言说，把一道灼灼的虹安放在那朵行将逝去的云里，作为一纸圣约的信物，唯有目光纯净的人方能看见。而他也确实觉得一清二楚：这朵心里燃着灼灼彩虹的云，尽可以永远矗立着，作为生命、人的骄傲的精神与大地之间一纸圣约之信物的象征。路易斯就这样做着梦。这时仿佛有一个细小的声音自远方传来，说道：「人若非做梦不可，就让这梦是一场幸福的梦吧。」
-
----
 
 ===Original===
 For the second time the house of Henri List had collapsed and gone down. This time in fragments. Soon the farm was sold. Julia, she of flaming hair, bewitching fairy tales, and temper of Iseult, cook and companion for nine long years, vanished in turn; Julius, the son, now twenty-five, offered a place, “in Philadelphia,” went there; his father followed.
@@ -1899,7 +1863,7 @@ Nevertheless he had now definitely entered the cultural world, within which were
 ===Original===
 The living relationship of Intellect and Instinct has far too long been overlooked. For Intellect is recent, and neuter, and unstable in itself, while Instinct is primordial and procreant: It is a power so vast, so fathomless, so omnipresent, that we ignore it; for it is the vast power of all time that sleeps and dreams; it is that power within whose dream we dream—even as in our practical aspect, our hard headed, cold-blooded, shrewd, calculating suspicious caution we are most obviously dreamers of turbid dreams, for we have pinned our faith to Intellect; we gaze in lethal adoration upon a reed shaken by the wind.
 ===Chinese===
-理智与本能（Instinct）之间这活的关联，被忽视得太久了。因为理智晚出、中性、自身不定；而本能太初而有化育之力：它是一种如此浩大、如此不可测度、如此无处不在的力量，以致我们对它视而不见；因为它是那个睡着并且梦着的、历一切时间而常在的浩大力量；我们正是在它的梦里做我们的梦——正如在我们的实务面相里，在我们那头脑冷静、冷血、精明、工于算计而多疑审慎的模样里，我们分明是浑浊之梦的梦者，因为我们已把信仰针在理智上了；我们怀着致命的崇拜，凝望一根随风摇动的芦苇。
+理智与本能（Instinct）之间这活的关联，被忽视得太久了。因为理智晚出、中性、自身不定；而本能太初而有化育之力：它是一种如此浩大、如此不可测度、如此无处不在的力量，以致我们对它视而不见；因为它是那个睡着并且梦着的、历一切时间而常在的浩大力量；我们正是在它的梦里做我们的梦——正如在我们的实务面相里，在我们那头脑冷静、冷血、精明、工于算计而多疑审慎的模样里，我们分明是浑浊之梦的梦者，因为我们已把信仰钉在理智上了；我们怀着致命的崇拜，凝望一根随风摇动的芦苇。
 
 ===Original===
 About this time flamboyantly arose Patrick Gilmore with his band and his World Jubilee. Then Louis discovered there had been in existence music quite other than oratorio, hymn, sentimental songs of the hoi polloi and burnt-cork minstrels, or the classic grindings of the hurdy-gurdy.
@@ -1915,14 +1879,10 @@ This blossoming of music exotic to all he had known hitherto, made him glad, mad
 ===Chinese===
 这丛音乐之花，于他此前所知的一切都是异域的；它令他欢喜，令他轻快，松开了他的持重，焕新了他对人生的展望。它使他满怀着一种新的美的意识；那美仿佛自由而洒脱，像池中的天鹅，像屋上的雨，像花园墙头的玫瑰，还有小树林，还有绿松色的天空；像雄壮欢腾的骏马，喊着哈！哈！——又像林间溪畔那些隐秘温存的小兽，像近旁翻卷而来的浪花，像劲风里树木的欢腾摇掷。
 
----
-
 ===Original===
 More excitement: Came the great conflagration of 9 and 10 November, 1872. Louis saw this terror from its trifling beginning—a small flame curling from the wooden cornice of a building on the north side of Summer street. There were perhaps a half dozen persons present at the time. The street was night-still. It was early. No fire engine came. Horses were sick, “epizootic” was raging. Engines must be drawn by hand. All was quiet as the small flame grew into a whorl and sparks shot upward from a glow behind; the windows became lighted from within. A few more people gathered, but no engine came. Then began a gentle purring roar. The few became a crowd but no engine came. Glass crackled and crashed, flames burst forth madly from all windows, and the lambent dark flames behind them soared high, casting multitudes of sparks and embers abroad, as they cracked and wheezed. The roof fell, the floors collapsed. A hand-drawn engine came, but too late. The front wall tottered, swayed and crumbled to the pavement, exposing to view a roaring furnace. It was too late. The city seemed doomed. With this prelude began the great historic fire. Louis followed its ravages all night long.
 ===Chinese===
 更多的兴奋事：1872 年 11 月 9 日与 10 日的大火灾来了。路易斯从它微不足道的开端便目睹了这场恐怖——一星小火苗，从萨默街（Summer Street）北侧一座建筑的木檐口里蜷曲着探出。当时在场的约莫只有五六个人。街上静得像深夜。时候还早。没有消防车来。马匹病了，「马瘟」（epizootic）正肆虐。消防车须由人力拖曳。一切都静悄悄的，只见那小火苗长成一团旋涡，后头的火光里蹿出火星；窗子从里面亮了。又聚拢了几个人，消防车还是没有来。随后响起一阵低低的呼呼轰鸣。寥寥数人变成了一群人，消防车还是没有来。玻璃噼啪炸裂，火焰从所有的窗口疯狂喷出，它们背后幽幽的暗焰高高腾起，一面噼啪、一面喘息，把成群的火星与余烬抛洒四方。屋顶塌了，楼板陷了。一辆人力拖曳的消防车来了，但为时已迟。临街的前墙晃了晃、倾侧、崩碎在人行道上，露出一座轰鸣的熔炉。太迟了。全城似乎命定难逃。这场历史性的大火便以这一段前奏开了场。路易斯追踪着它的肆虐，彻夜不休。
-
----
 
 ===Original===
 It was a magnificent but terrible pageant of wrathful fire before whose onslaught row after row of regimented buildings melted away. As far as the eye could reach all was consuming fire, and dire devastation; an inferno, terrible and wonderful to look upon. Louis went here and there; retreating as the holocaust advanced ever northward. All the city seemed doomed, but it was not. All hope seemed lost, but it was not. The end came at last; courageous, weary and worn men triumphed, after agonies of hope and despair. What a terror, what a holocaust, what ruin of men, what downfall, what instant collapses of fortune, what a heavy load to meet and bear, what a trial and a test. Yet a proud spirit, the eternal spirit of man rose to the height of the call of calamity. The city was rebuilt. For Louis it was a terrifying experience; so sudden, so overwhelming, so fatalistic, so cruel.
@@ -1937,8 +1897,6 @@ When the ruins cooled Louis found it difficult to locate the streets. They seeme
 He had liked military drill; he had had two years of it at “High.” He liked the exercise, the sense of order and precision, the neat evolutions and the compact team work of the many cadets. But he considered it as discipline in play. He had no thought of war other than to loathe it, as the wild dream of madmen who stood safely behind the evil. For Louis long since had begun to sense and to discern what lay behind the veil of appearances. Social strata had become visible and clear, as also that hypocrisy of caste and cant and “eminence” against which his mother, time and time again, had spoken so clearly, so vehemently in anger and contempt. Her ideal she averred was a righteous man, sound of head, clean of heart, a truthful man too natural to lie or to evade. These outbursts of his mother sank deep into the being of her son; and in looking back adown the years, he has reason justly to appraise in reverence and love a nature so transparent, so pure, so vehement, so sound, so filled with a yearning for the joy of life, so innocent-ecstatic in contemplation of beauty anywhere, as was that of the one who bore him forth, truly in fidelity, to be and to remain life of her life. Thus the curtain of memory ever lifts and falls and lifts again, on one to whom this prayer is addressed. If Louis is not his mother’s spirit in the flesh, then words fail, and memory is vain.
 ===Chinese===
 他喜欢军训；在「英语中学」他操练过两年。他喜欢那运动，那秩序感与精确感，喜欢众学员利落的队形变换与紧凑的协同。但他把它看作游戏中的操练。对于战争，他除憎恶之外别无念头——憎恶它是狂人们的狂想，而那些狂人安然躲藏在邪恶的后面。因为路易斯早已开始感觉、开始辨察表象之幕后面的东西了。社会的层次已变得分明可见，同样分明可见的，还有种姓、伪善与「名位」的虚伪——对此，他的母亲曾一次又一次，怀着愤怒与轻蔑，说得那样清楚，那样激烈。她声称她的理想是一个正直的人：头脑健全，心地干净，一个真实得撒不来谎、躲闪不来的人。母亲的这些激愤之言深深沉入了她儿子的生命；在回望来路之时，他有理由怀着敬意与爱，公正地珍视这样一种天性——如此透明，如此纯净，如此激烈，如此健全，如此满怀着对生命之欢愉的渴望，在凝望无论何处的美时都那样天真而入迷——这正是那个生下他的人的天性；她以真正的忠贞，把他生出来，让他做、并且永远做她生命中的生命。记忆之幕就这样在一个被这篇祷告所祈念的人身上，揭起又落下，落下又揭起。倘若路易斯不是他母亲血肉中的精神，那么言语无能，记忆徒然。
-
----
 
 ===Original===
 Upon his entry into Tech Louis felt a marked change in atmosphere from that of “High.” It was now an atmosphere of laissez faire, of a new sort of freedom. Tuition paid, the rest he found was up to him. There was no special regularity of hours or of attendance. He might exert himself or not as he saw fit. He might learn as much or little as he chose. There was no discipline further than this: That one was expected to conduct himself with decorum and with a reasonable degree of application. It was broadly assumed that the student was there in his own interest and would apply himself accordingly.
@@ -2005,7 +1963,7 @@ He made up his mind that next day he would enter the employ of said Furness & H
 
 As the smoke blew away he said: “Of course you don’t know anything and are full of damnable conceit.”
 ===Chinese===
-他拿定主意：第二天就进上述富内斯与休伊特事务所做雇员，由不得他们置喙，因为他主意已定。于是第二天他便站到弗兰克·富内斯（Frank Furness）面前，告知对方：他已前来受雇。弗兰克·富内斯是个奇特的人物。他凡事仿效英国气派做派。他穿花哨的格呢衣裳，一脸怒容，面孔上垂下来一面扇子似的奇妙红胡子，色泽之美，每一根都从头到尾精致地打着卷儿。何况他的脸皱眉瞪眼、其貌不扬，活像一条英国斗牛犬。路易斯的目光痴痴地钉在那把胡子上，听着一长串好几码长的咒骂。因为似乎在他发布完开场白之后，富内斯半是茫然、半是震怒地看着他，像看一条不知怎么从门缝里溜进来的异种狗。富内斯的第一个问题问的是路易斯的经历，路易斯的回答足够谦逊：他刚从波士顿的麻省理工学院出来。这个回答便是引爆雷管的撞针，轰然炸开了地雷，把全国的学校炸得粉碎，把诸位教授炸得缺头少肢，四散炸飞到大地上和地狱的四面八方。他说，路易斯是个傻瓜。他说路易斯是个白痴，竟把光阴虚掷在一个把人塞满锯末、变成玩偶、又变成自命不凡的道学先生、势利眼和蠢驴的地方。
+他拿定主意：第二天就进上述富内斯与休伊特事务所做雇员，由不得他们置喙，因为他主意已定。于是第二天他便站到弗兰克·富内斯（Frank Furness）面前，告知对方：他已前来受雇。弗兰克·富内斯是个奇特的人物。他凡事仿效英国做派。他穿花哨的格呢衣裳，一脸怒容，面孔上垂下来一面扇子似的奇妙红胡子，色泽之美，每一根都从头到尾精致地打着卷儿。何况他的脸皱眉瞪眼、其貌不扬，活像一条英国斗牛犬。路易斯的目光痴痴地钉在那把胡子上，听着一长串好几码长的咒骂。因为似乎在他发布完开场白之后，富内斯半是茫然、半是震怒地看着他，像看一条不知怎么从门缝里溜进来的异种狗。富内斯的第一个问题问的是路易斯的经历，路易斯的回答足够谦逊：他刚从波士顿的麻省理工学院出来。这个回答便是引爆雷管的撞针，轰然炸开了地雷，把全国的学校炸得粉碎，把诸位教授炸得缺头少肢，四散炸飞到大地上和地狱的四面八方。他说，路易斯是个傻瓜。他说路易斯是个白痴，竟把光阴虚掷在一个把人塞满锯末、变成玩偶、又变成自命不凡的道学先生、势利眼和蠢驴的地方。
 
 硝烟散去后他说：「当然咯，你什么都不懂，还满肚子该死的自负。」
 
@@ -2040,8 +1998,6 @@ Louis worked very hard day and night. At first he had lived with his grandpa and
 在回顾那段岁月时，路易斯·沙利文心怀感谢：他的大运气，是走进实务世界的头一步，便跨进了这样一间标准高企的事务所——在那里，才干被如此显豁地视为理所当然，气氛则是一个真正作坊的自由自在，带着行会的风味，手工技艺至上，而且全然关乎个人。他又回到了摩西·伍尔森和他的训练的那些日子。我们可以确切地说：是摩西·伍尔森把他放到那里去的。因为若没有那种富有弹性的机敏与勇气，那种摩西·伍尔森灌输给他的冷峻，路易斯定然闯不过头一次面谈中那道轻蔑的壁垒。
 
 路易斯日夜苦干。起初他同外祖父和舅舅住在西费城（West Philadelphia）。但不久他便决定搬进城去，好离事务所近些，也好多几分自由读书到深夜。星期日的消遣，是费尔芒特公园（Fair-mount Park）和沿着维萨希肯谷（Wissahickon）的崎岖小路走上一程——那样一条狭窄而美丽的荒野溪谷，路易斯从未见过，也为之心醉神驰。他爱那片幽寂，维萨希肯溪一路淙淙流过其间。荒野的陪伴使他平静。那份孤寂给他安慰与止息。一个炎热的夏天就这样过去了。
-
----
 
 ===Original===
 The offices of Furness & Hewitt occupied the entire top floor of a new, brick, four-story building at the northeast corner of Third street and Chestnut.
@@ -2193,7 +2149,7 @@ There was work enough in the office to keep five men busy and a boy, provided th
 On the stool next to Louis sat patient Martin Roche, now, and for many years, of Holabird & Roche. There was a tall, fleshy, mild-voiced American-German who had taught school; and a rachitic, sharp-faced, droll, nasal Yankee, who drawled comic cynicisms and did the engineering. “The old man,” he would say, “is some engineer.﻿ ﻿… Like the Almighty, he watches the ‘sparrow’s fall,’ but when it comes to the *tons* he’s a l-e-e-t-l-e shy now and then, and sometimes then and now. You fellows work for glory, but I just work for coin.” And then he rasped in song: “And as I said be-f-o-o-o-r, don’t fall in love with a groceryman what keeps a grocery store,” and thus he cackled on, as he figured strains; this time, he said, on a basis of three sparrows, while Louis hummed: “And as I said before, don’t fall in love with a groceryman what keeps a grocery store.”
 
 ===Chinese===
-路易斯旁边的凳子上，坐着耐心的马丁·罗奇（Martin Roche）——如今，而且多年来，一直是霍拉伯德与罗奇事务所（Holabird & Roche）的人。还有一位高个子、肉乎乎、嗓音温和、教过书的美籍德裔；另有一个佝偻病似的、尖脸、滑稽、鼻音浓重的扬基佬，拖着腔调说些逗笑的挖苦话，兼做工程计算。老头子，他常说，也算得上是个工程师。……跟全能的上帝一样，「麻雀坠落」他都看在眼里，可一说到*吨*，他时不时就要差那么一丁——点儿，偶尔又时不时地不差。你们这帮家伙为荣耀干活，我只为钱干活。随后他沙着嗓子唱起来：「正像我以——前——说——过的，可别爱上一个开杂货铺的杂货郎」，就这样一边算着应变一边咯咯地念叨；这一回，他说，是按三只麻雀的基数算的；而路易斯则哼着：「正像我以前说过的，可别爱上一个开杂货铺的杂货郎。」
+路易斯旁边的凳子上，坐着耐心的马丁·罗奇（Martin Roche）——如今，而且多年来，一直是霍拉伯德与罗奇事务所（Holabird & Roche）的人。还有一位高个子、肉乎乎、嗓音温和、教过书的美籍德裔；另有一个佝偻病似的、尖脸、滑稽、鼻音浓重的扬基佬，拖着腔调说些逗笑的挖苦话，兼做工程计算。「老头子，」他常说，「也算得上是个工程师。……跟全能的上帝一样，『麻雀坠落』他都看在眼里，可一说到*吨*，他时不时就要差那么一丁——点儿，偶尔又时不时地不差。你们这帮家伙为荣耀干活，我只为钱干活。」随后他沙着嗓子唱起来：「正像我以——前——说——过的，可别爱上一个开杂货铺的杂货郎」，就这样一边算着应变一边咯咯地念叨；这一回，他说，是按三只麻雀的基数算的；而路易斯则哼着：「正像我以前说过的，可别爱上一个开杂货铺的杂货郎。」
 
 ===Original===
 John was the foreman. By nature indolent, by vanity and practice very rapid. He laughed to scorn and scattered to dust those that were slow; and would illustrate, in roseate tales, how fast he had done this and that. It speedily became evident that John was a hero-worshipper, as John blandly worshipped John in the presence of all; and Louis casually remarked that John’s unconsciousness of his own personality was remarkable to the point of the fabulous and the legendary, whereupon they became fast friends.
@@ -2261,15 +2217,13 @@ So in the spring the two went to live in John’s boathouse. There were three ot
 By a strange paradox he detested display. He had no vanity. He had a quizzical sense of humor which he displayed when he said the club was no club, because there were no dues, no entrance fees, no bylaws. All that was needed in an applicant was a sound constitution and a paper shell. And yet he said he had named the Club the Lotus because of his love of flowers, and the nearby presence of the lotus field. His brain was remarkably well stocked with varied information of the so-called higher sort, but he seldom talked of such, except briefly in derision. He was the exact opposite of John, but with an equal egoism which he kept under cover, and which passed as modesty﻿—although he cared not in the least. All this interested Louis, who was beginning to observe men as individuals, and to study personalities; to observe in particular the working of men’s brains; for he had begun to notice, with keen and growing interest, that the thoughts of a man corresponded exactly to his real nature. So Louis discerned in Bill a highly trained mind, self-centered and selfish in its nature. Louis guessed that the man had a past; that at least there was something hidden. So he spoke to John, who said: “You are right. Bill is not in athletics for fun, but for his health. Medals interest him only as tokens of condition. When he was a young man he was attacked by consumption. The doctors gave him up. Bill took to open air exercise. With his scientific brain you can imagine how systematically he went about it. He effected a cure; but now he has only one lung﻿—would you guess it?” Briefly to complete the story of this man, the most remarkable that has ever appeared in the field of amateur athletics﻿—he became editor of *Wilkes Spirit of the Times* and remained such for years. At the age of sixty-three he, with a companion, was making the ascent of Mt. Washington when a blizzard overtook them near the summit. The bodies were found a quarter of a mile apart.
 
 ===Chinese===
-出奇的是，他偏偏厌恶炫耀。他没有虚荣心。他有一种揶揄式的幽默感，这在他声称本俱乐部根本算不上俱乐部时表露无遗——因为不收会费，不收入门费，也没有章程。申请人所需要的，不过是一副健全的体格，外加一层纸壳。可他又说，他之所以给俱乐部起名「莲花」，是因为他爱花，也因为莲花田就在近旁。他的头脑里囤积着丰富的所谓高等门类的杂学，却绝少谈起，除非简短地讥诮几句。他与约翰恰恰相反，自我主义却不相上下，只是掖着藏着，旁人便当它是谦逊——虽然他毫不在乎。这一切都让路易斯兴味盎然，他正开始把人当作个体来观察，研究种种个性；尤其爱观察人的头脑如何运转；因为他已开始怀着敏锐而与日俱增的兴趣注意到：一个人的思想，与他真实的本性分毫不差地相合。于是路易斯在比尔身上辨出一副训练有素的头脑，本性以自我为中心、自私自利。路易斯猜此人有一段过往；至少有些隐情。他便去问约翰，约翰说：「你说对了。比尔搞体育不是为了好玩，是为了他的健康。奖牌之于他，只是身体状态的凭证。他年轻的时候染上了肺痨。医生放弃了他。比尔开始做户外锻炼。凭他那颗科学的头脑，你可以想象他进行得多么有条不紊。他把自己治好了；可如今他只剩一叶肺——你猜得到吗？」简短补完此人的故事——业余体育领域出现过的最非凡的人物——他后来成了《威尔克斯〈时代精神〉报》（Wilkes Spirit of the Times）的主编，一干多年。六十三岁那年，他偕一位同伴攀登华盛顿山（Mt. Washington），在接近峰顶处遭遇暴风雪。两人的遗体在相距四分之一英里的地方被找到。
+出奇的是，他偏偏厌恶炫耀。他没有虚荣心。他有一种揶揄式的幽默感，这在他声称本俱乐部根本算不上俱乐部时表露无遗——因为不收会费，不收入门费，也没有章程。申请人所需要的，不过是一副健全的体格，外加一条纸壳赛艇。可他又说，他之所以给俱乐部起名「莲花」，是因为他爱花，也因为莲花田就在近旁。他的头脑里囤积着丰富的所谓高等门类的杂学，却绝少谈起，除非简短地讥诮几句。他与约翰恰恰相反，自我主义却不相上下，只是掖着藏着，旁人便当它是谦逊——虽然他毫不在乎。这一切都让路易斯兴味盎然，他正开始把人当作个体来观察，研究种种个性；尤其爱观察人的头脑如何运转；因为他已开始怀着敏锐而与日俱增的兴趣注意到：一个人的思想，与他真实的本性分毫不差地相合。于是路易斯在比尔身上辨出一副训练有素的头脑，本性以自我为中心、自私自利。路易斯猜此人有一段过往；至少有些隐情。他便去问约翰，约翰说：「你说对了。比尔搞体育不是为了好玩，是为了他的健康。奖牌之于他，只是身体状态的凭证。他年轻的时候染上了肺痨。医生放弃了他。比尔开始做户外锻炼。凭他那颗科学的头脑，你可以想象他进行得多么有条不紊。他把自己治好了；可如今他只剩一叶肺——你猜得到吗？」简短补完此人的故事——业余体育领域出现过的最非凡的人物——他后来成了《威尔克斯〈时代精神〉报》（Wilkes Spirit of the Times）的主编，一干多年。六十三岁那年，他偕一位同伴攀登华盛顿山（Mt. Washington），在接近峰顶处遭遇暴风雪。两人的遗体在相距四分之一英里的地方被找到。
 
 ===Original===
 The effect of Bill Curtis upon Louis was not merely that of a magnificent athlete and man of brains, but primarily, and most valuably that of exemplar in the use of the imagination and the will, doggedly to carry out a program. That a consumptive should have risen to become a great athlete, was enough for him. The living fact profoundly and permanently strengthened Louis’s courage in carrying out his own program. Though Louis did not especially warm up to the man, because their natures were not sufficiently alike, he has never forgotten what he then owed to the force of example of a clear brain. So Louis added “Bill” to his growing collection of personalities.
 
 ===Chinese===
 比尔·柯蒂斯对路易斯的影响，不只是一位杰出的运动员与有头脑的人，而首先是、也最可贵的是一位榜样：示范了如何运用想象力与意志力，百折不回地执行一套方案。一个痨病之人竟能崛起而成为伟大的运动员，这一件事对他来说已经足够。这个活生生的事实，深切而永久地增强了路易斯执行自己方案的勇气。虽然路易斯对这个人并未特别亲近起来——两人的本性不够相近——他却从未忘记自己当时受惠于一颗清明头脑的榜样之力。就这样，路易斯把他日渐充盈的个性收藏又添了一位：「比尔」。
-
----
 
 ===Original===
 In the carrying out of his own program Louis’s thoughts turned definitely towards France; which meant, specifically, the École des Beaux Arts. He wished now to go to the fountain head of theory. Of practice he had enough for present purpose.
@@ -2361,7 +2315,7 @@ Arrived in Paris after nightfall, Louis saw the streets aglow. He boarded a fiac
 ===Chinese===
 夜幕降临后抵达巴黎（Paris），路易斯看见满街灯火。他跳上一辆菲亚克出租马车（fiacre），冲车夫（cocher）喊道：
 
-圣奥诺雷旅馆（Hotel Saint Honoré）！
+「圣奥诺雷旅馆（Hotel Saint Honoré）！」
 
 ## XII Paris / 十二　巴黎
 
@@ -2395,7 +2349,7 @@ Louis replied: “Books I was told at the American legation I would need.”
 
 路易斯答道：「是在美国公使馆人家吩咐我要用的书。」
 
-「啊，好，给我瞧瞧。」他接过书，挑出一部大部头的画法几何（Descriptive Geometry），翻起页来。「你瞧：这道题带着五个例外或特例；这条定理，三个特例；另一条九个，如此一路下去，一整列的例外与特例。我建议你把这本书搁进字纸篓；我们在这儿用不着它；*因为在这里，我们的证明要广博到不容**任何例外**！*
+「啊，好，给我瞧瞧。」他接过书，挑出一部大部头的画法几何（Descriptive Geometry），翻起页来。「你瞧：这道题带着五个例外或特例；这条定理，三个特例；另一条九个，如此一路下去，一整列的例外与特例。我建议你把这本书搁进字纸篓；我们在这儿用不着它；*因为在这里，我们的证明要广博到不容**任何例外**！*」
 
 ===Original===
 At these amazing words Louis stood as one whose body had turned to hot stone, while his brain was raging. Instantly the words had flashed, there arose a vision and a fixed resolve; an instantaneous inquiry and an instant answer. The inquiry: If this can be done in Mathematics, why not in Architecture? The instant answer: It can, and it shall be! *no one has﻿—I will!* It may mean a long struggle; longer and harder than the tramp through the forest of Brown’s Tract. It may be years from now, before I find what I seek, but I shall find it, if otherwhere and otherwise, with or without guide other than my *flair*, my will and my apprehension. It shall be done! I shall live for that!﻿—no one, no thing, no thousand shall deter me. The world of men, of thoughts, of things, shall be mine. Firmly I believe that if I can but interpret it, that world is filled with evidence. I shall explore that world to seek, to find. I shall weigh that world in a balance. I shall question it, I shall examine and cross-examine, I shall finally interpret﻿—I shall not be withheld, I shall prevail!
@@ -2443,7 +2397,7 @@ For Louis all this was exhilarating. He soon felt he was making sure headway. Hi
 Swiftly fled the days; thus moved the work; nightly Louis sat in his room on the seventh, at his small desk, a candle at each side, black coffee and wet towel as aids. He codified the Clopet notes, arranged his French vocabulary, read history by the hour, for he knew this latter would be highly important; and so it went day and night﻿—work, work, work. About midway in the game Louis’s brain seemed to be overcome by a fog. Everything was blurred as in a mist, his memory lost its grip. His knowledge of athletics told him he had overtrained and run stale. A three days’ change of scene and complete diversion put him right; memory returned, the mist lifted; after that, no trouble.
 
 ===Chinese===
-日子飞也似的逝去；功课就这样推进；每夜路易斯坐在七层的房间里，伏在他那张小书桌前，两侧各燃一支蜡烛，以黑咖啡和湿毛巾为辅佐。他把克洛佩的笔记整理成编，编排法语词汇，一小时内一小时地读史，因为他知道后者将至关重要；就这样日以继夜——用功，用功，用功。大约进行到中途，路易斯的脑子似乎被一场大雾笼罩了。一切像隔着雾似的模糊起来，记性失了把握。他的体育知识告诉他：他训练过度、疲钝了。三天换换环境、彻底的分神散心便把他调理过来；记忆回来了，雾散了；此后再无麻烦。
+日子飞也似的逝去；功课就这样推进；每夜路易斯坐在七层的房间里，伏在他那张小书桌前，两侧各燃一支蜡烛，以黑咖啡和湿毛巾为辅佐。他把克洛佩的笔记整理成编，编排法语词汇，一小时接一小时地读史，因为他知道后者将至关重要；就这样日以继夜——用功，用功，用功。大约进行到中途，路易斯的脑子似乎被一场大雾笼罩了。一切像隔着雾似的模糊起来，记性失了把握。他的体育知识告诉他：他训练过度、疲钝了。三天换换环境、彻底的分神散心便把他调理过来；记忆回来了，雾散了；此后再无麻烦。
 
 ===Original===
 The great day of the Examinations was now near at hand. Louis’s French tutor had cautioned him to be careful not to use slang when addressing the professors; and Monsieur Clopet had said in open class, “I don’t know as to the rest of you, but there is one among you who will pass brilliantly in his mathematics, and he is an American.”
@@ -2565,8 +2519,6 @@ Now was he in that veritable dreamed-of Presence. Here was that great and glorio
 ===Chinese===
 > 「有一个孩子天天向前走去。」
 
----
-
 ===Original===
 Louis saw Florence and does not know how he came to break the golden chains that bound him there, a too willing captive. It needed full six weeks to part a net that seemed but of gossamer; or was it the fragrance of Lotus Land?
 
@@ -2586,8 +2538,6 @@ He went back to his old quarters on the seventh, with its northward spreading vi
 
 ===Chinese===
 他回到了七层的老住处，带着那向北铺展的视野。每夜他在书桌前久坐，两侧各燃一支蜡烛，缓缓地摩挲他的史书，劝诱往昔的诸民族上前相迎，直到他们仿佛与他同处一个时代，他也与他们同处一个时代——处在一个戏剧性的流动的当下，一场大观，诸种族与诸民族的巡游行列；他们各自的功业，仿佛从他们各自的思想中流出；而他们的思想与功业，随着他自身向他们趋近，仿佛聚结成人类的一场群体运动，负荷着单一思想的重量。那思想是什么？他不知道。他看不见。但他知道它在那里，他能在诸世纪的大气深处感到它——一个单一的、无时不在的思想，自太初以来便是往昔之人的指路星（Lodestar）。就这样，一个影像渐渐显出轮廓：人，是一个浩大的人格，其中汇聚着一切的伟力、诸种族的一切思想、诸文明的一切兴衰——一个仿佛沉稳而无声地跨越深处、行进到现代的临在，朦胧而真实，随历书一页一页的翻动而前行。这被他召唤出来的奇怪临在，路易斯驱之不去；它仿佛浩大，就在万象之幕的紧后方蠢动。他说，总有一天，他要找到这幻影的下落，与它真实相会；因为在那里面，他说，藏着人们称作真理的那个秘密。就这样，历史对路易斯成了一出动着的大戏，而他是唯一的看客。也正是在这个意义上，他研习建筑的历史——不只是作为此时此地、彼时彼地的一处处凝定，而是作为一场永不终止的连续倾泻，出自人类想象力的无限丰饶，由人变化不息的需求所唤起。这些，是最深沉的静观时辰，他的自我教育由此发端。
-
----
 
 ===Original===
 The Atelier Vaudremer gave on a courtyard, reached by a passageway leading from the Rue de Bac, about a mile west of where Louis lived. It was at the ground level, a rough affair, like a carpenter’s shop, large enough to accommodate about twenty young ruffians. Here it was the work was done amid a cross fire of insults, and it was also here that Monsieur Emil Vaudremer came to make his “criticisms.” He was one of the dark Frenchmen, of medium size, who carried a fine air of native distinction; a man toward whom one’s heart instantly went out in respectful esteem bordering on pride and affection. His personality was calm, deliberate yet magnetic, a sustained, quiet dignity bespeaking a finished product. His “criticisms” were, therefore, just what one might expect them to be, clear, clean-cut, constructive, and personal to each student, in each case, with that peculiar sympathy with the young which comes from remembrance of one’s own youth. Always, however, he was disciplinarian, and one felt the steady pressure. Louis thought the exigent condition that one hold to the original sketch in its essentials, to be discipline, of an inspired sort, in that it held one firmly to a thesis.
@@ -2671,7 +2621,7 @@ In a while the pulse of industry began the slow feeble beat of revival, and the 
 
 ===Chinese===
 
-过了一些时候，工业的脉搏开始缓慢而微弱地搏动复苏，那中断了的想象力与意志的故事，又以深沉的复歌，在唤醒中的精力里重新唱起。花园城市连同它活生生的故事一同消失了。那个故事无法再讲第二遍；那份临在无法召回。它已随烈焰永逝。因此必须讲一个新的故事。除了新故事，别的也无从讲起。这座城再不会是从前的它了。它不可能是从前的它——如今的人也做不回从前的人了。正是这个新故事的临近令路易斯兴奋；他愿意静候时机。他如今只是间歇性地、短期地在这一位或那一位建筑师的事务所里做一做，直到把这一行几乎踏遍。这些人多半属于老一辈，他们那些可敬的老主顾念着旧日情分（Auld Lang Syne），死死跟定了他们。他们是一些家常做派、家常路数的人。路易斯觉得他们非常有人味儿，也喜欢听他们的行话——那是出师木匠的行话。他并不因为他们不是巴黎美术学院的*科班毕业生*（diplômés）而心存芥蒂。他倒喜欢他们本来的样子；他们那些古灵精怪的智慧，许多都粘在了他身上。他们是属于那个迟迟不肯谢幕的时代的人。在他们眼里，路易斯是个速度上的奇迹。他们中较年轻的一位确实——就是那个笑起来像山羊的——对合伙人说道：「那个爱尔兰*家伙*倒有点子！」
+过了一些时候，工业的脉搏开始缓慢而微弱地搏动复苏，那中断了的想象力与意志的故事，又以深沉的复歌，在唤醒中的精力里重新唱起。花园城市连同它活生生的故事一同消失了。那个故事无法再讲第二遍；那份临在无法召回。它已随烈焰永逝。因此必须讲一个新的故事。除了新故事，别的也无从讲起。这座城再不会是从前的它了。它不可能是从前的它——如今的人也做不回从前的人了。正是这个新故事的临近令路易斯兴奋；他愿意静候时机。他如今只是间歇性地、短期地在这一位或那一位建筑师的事务所里做一做，直到把这一行几乎踏遍。这些人多半属于老一辈，他们那些可敬的老主顾念着旧日情分（Auld Lang Syne），死死跟定了他们。他们是一些家常做派、家常路数的人。路易斯觉得他们非常有人味儿，也喜欢听他们的行话——那是出师木匠的行话。他并不因为他们不是巴黎美术学院的*科班毕业生*（diplômés）而心存芥蒂。他倒喜欢他们本来的样子；他们那些古灵精怪的智慧，许多都粘在了他身上。他们是属于那个迟迟不肯谢幕的时代的人。在他们眼里，路易斯是个速度上的奇迹。他们中较年轻的一位——就是那个笑起来像山羊的——确实对合伙人说道：「那个爱尔兰*家伙*倒有点子！」
 
 ===Original===
 
@@ -2728,8 +2678,6 @@ What Louis noted as uppermost in the scientific mind, was its honest search for 
 ===Chinese===
 
 路易斯在科学头脑里注意到的头等大事，是它对真理中之稳定的诚实求索。在此之前，他一直把自己的数学看作一门艺术；他追随得还不够远，还没把它看作一门科学。的确，他直到那时还把人的一切建设性努力都看作艺术，而这一看法，他是经由那个主理念的一贯展开而持守的。这一看法日后注定还要回来；经由科学自身的渠道回来。因为那立刻给路易斯留下印象、令他觉得既新鲜又攸关性命的东西，就是所谓的「科学方法」（The Scientific Method）。他在其中看见了一种求解之力——他长久徒劳寻求的那种。他通向一处眼界的钥匙，在科学的进路里成了形：循着它去抵达表象背后之物；一种不留情面的法门，以不懈的追索抵达真理。他如今手里有了他想要的器械。他还须学会以匠人的手艺来运用它。因为科学方法以精确的观察为基础，由此借助归纳推理体系，引出一个推断，立起一个假设，先暂且悬在「暂悬判断」（suspended judgment）里，待到进一步资料的集聚，把它提升到理论的尊位；而这个理论，倘若经得起更严格的检验，便会缓缓汇入那片井然而公认的知识疆域——我们满心相信那就是真理（Truth）。然而他也预见到：若没有想象力的灼灼光与热，科学走不快，也走不远。它天性刻板而无诗意——而路易斯早就注意到，这个领域里的自由精神，都是有远见的人——想象力的宗师，有勇气的人，大冒险家——心怀一个大写的、统御性理念的人。
-
----
 
 ===Original===
 
@@ -2795,8 +2743,6 @@ In Darwin he found much food. The Theory of Evolution seemed stupendous. Spencer
 
 在达尔文那里他找到了大量的食粮。演化论（Theory of Evolution）看来恢弘无比。斯宾塞的定义——从无组织的简单，经生长与分化的诸阶段，进到高度组织的复杂——似乎正合他自己的情形：因为他正是从一个简单而无组织的*仁善力量*（beneficent power）理念起步的，而且正开始看见从它里面生长出的巨大复杂性，看见它如何丰富着这一理念的意义，同时又执意索要进一步生长的空间与滋养，直到它抵达那种清澈的阶段——穿过清澈的深处，最初的理念得以重新看清，它太初的力量得以更充分地领悟。就这样，路易斯虽然还在雾里，却有了继续走下去的勇气。他一直在读那些思想成熟而有力、远超他年纪的人物的著作；但凡能抓住的，他都紧紧抓住不放。他感到一种正在路上的人的热情——那种感觉到自己目标真实存在的人的热情。
 
----
-
 ===Original===
 
 One day John Edelmann, who meanwhile had entered into partnership with a man named Johnson, who did school work, sent for Louis to come over that evening﻿—said he had something to say. And this was his story: That Adler had cut loose from Burling, set up independently, and, in collaboration with George A. Carpenter, a resourceful promoter, had put through the New Central Music Hall, now nearing completion, and had other work on hand. The time was early in 1879. John urged that this was Louis’s opportunity. That Adler had all the strong points, but was feeble in design and knew it. That he had talked the matter over several times with Adler, that Adler was cautiously and eagerly interested, but timid in making advances.
@@ -2804,8 +2750,6 @@ One day John Edelmann, who meanwhile had entered into partnership with a man nam
 ===Chinese===
 
 一天，约翰·埃德尔曼——他这时已与一位名叫约翰逊（Johnson）、做校舍营生的人合了伙——捎话叫路易斯当晚过去一趟，说他有话要讲。他讲的是这么一回事：阿德勒已同伯林分了手，自立了门户，又同一位精明强干的发起人乔治·A·卡彭特（George A. Carpenter）携手，把新中央音乐厅（New Central Music Hall）办成了——如今已近落成——手上还有别的工程。时间是 1879 年初。约翰力劝说，这正是路易斯的机会。阿德勒样样都强，唯独设计孱弱，而且自己心里有数。他说他同阿德勒把这件事反复谈过几回，阿德勒审慎而热切地动了心，只是不好意思先开这个口。
-
----
 
 ===Original===
 
@@ -2929,8 +2873,6 @@ Indeed, until we come as pioneers, to seek out and know imagination as such, to 
 ===Chinese===
 诚然，除非我们像拓荒者一样前来，把想象力本身探寻出来、认识清楚，把它明明白白地看作一种需要加以约束的飘忽而危险的力量；除非我们以写实的明澈，观察过它种种五花八门的作为——从黑巫术一路向上，直到手、头脑与心灵的伟业——我们将始终远离人的实在，远离人天赋力量的光辉。
 
----
-
 ===Original===
 One who has made the rough pilgrimage through the jungled infirmities of philosophy, of theology, and through the wilderness of turbid dream-words uttered by the practical man who deals in cold, hard facts; one who as pioneer worked his troubled way through the undergrowth of culture with its acceptances, its preconceptions and precious finalities; one who, led on by a faith unfaltering, at last arrives at the rendezvous with Life, here testifies the natural man as sound to the core and kindly, yet innocent of himself as the seat of genius, as container of limitless creative powers of beneficence.
 
@@ -2942,8 +2884,6 @@ Solely on the strength of this faith was begun the story of a child-dream of pow
 
 ===Chinese===
 正是单凭着这份信念的力量，才开始了那个孩童之力之梦的故事。
-
----
 
 ===Original===
 Wherefore we may now inquire: What are these powers, and what is the reality we affirm to be man?
@@ -2966,8 +2906,6 @@ We may be shocked at first, retreat, and disclaim; for denial of the power of li
 
 ===Chinese===
 起初我们或许会震惊、退缩、抵赖；因为否认生命之力是我们积习已久的老习惯。我们还有别的积习，编织成种种怪诞的奇形。这些也都在我们的层层包裹之列。
-
----
 
 ===Original===
 Inasmuch as man has been affirmed herein as sound and kindly, let us examine him. Rest assured we shall find naught in him that is not truly in ourselves and was not there in latency at birth.
@@ -3019,15 +2957,11 @@ In reactive consequence of age-long self-repression and self-beguilement the wor
 
 作为亘古自我压抑与自我蒙骗的反激后果，人类的世界此刻正在为第三次大倒转（Third Inversion）铺路。心与头脑的世界正隐隐约约地觉出：人在其力量之中，是自由精神——是创造者。倒置的自我的长梦已近尾声。从神秘的无意识与幻想的遗产中浮出，人类的世界正在骚动。人的行迹即将成为公开的、有意识的作为。当人走向人，认出了他，便为他欢欣、与他同欢——同为力量所生——过去的美、过去的激情、过去的荣光，将汇入一种新的美、新的激情、新的荣光。
 
----
-
 ===Original===
 Never in man’s time has there been such sound warrant for an attitude of Optimism as in our own, the very present day. Yet to him who in myopic fear looks but at the troubled surface, there appears equal warrant in the fantasy of Pessimism. What a price man shall have paid for freedom! For freedom from the thrall of his parlous imagination! For freedom from the strangle hold of his own phantasmal self!
 
 ===Chinese===
 自有人的时代以来，还从不曾有过像我们自己的时代、像今日此时这样，对一种乐观主义（Optimism）的姿态有如此扎实的凭据。然而，对于那怀着近视的恐惧、只看扰攘表面的人，悲观主义（Pessimism）的幻想中似乎也有同等的凭据。人为了自由，将付出何等的代价！为了挣脱他那凶险想象力的奴役！为了挣脱他自己那幻影自我的扼杀之握！
-
----
 
 ===Original===
 He who has lived, alive, during the past fifty years has viewed an extraordinary drama. He who starting young, shall live through the coming fifty years will move within the action and scene shifting of a greater drama.
@@ -3038,8 +2972,6 @@ The gravitation of world thought and dream is shifting. Out of the serial collap
 在过去五十年里真正活过、生活过的人，已经看过一出非凡的戏剧。而从年轻时就启程、将活过未来五十年的人，将置身于一出更伟大的戏剧的行动与换景之中。
 
 世界思想与梦想的引力重心正在转移。从亘古封建制度（feudalism）一次次接连的崩塌之中，一种新的人观正在升起。因为人的力量，就其确凿而言，已逼近无限。它们令人目眩——其纷繁多样令人惊叹。当我们坚定不移地持守那个写实的人之概念——人是自由精神，是创造者——它们便将其内在的繁复向我们展开为一种同样惊人的团结一致；而与此同时，封建思想运作中那浩大的繁复，也正简化为一个自我蒙骗与自我恐惧的基本概念。
-
----
 
 ===Original===
 Our portrayal is not yet wholly clear. Let us go on. There lies another power in man. That power is **moral**: Its name is **choice**! Within this one word, Choice, lies the story of man’s world. It stands for the secret poise within him. It reveals as a flashlight all his imagings, his fantasies, his wilful thoughts, his deeds, from the greatest to the least, even in this gliding hour we call today. *This one word, Choice, stands for the sole and single power; it is the name of the mystery that lies behind the veil of all human appearances.* A word that dissolves the enigma of men’s deeds. A word, a light that not only illuminates all his obvious works, all the inner springs and motives of his civilizations, but a light whose rays reach within the sanctuary of the secret thought of each and all, thus revealing the man of the past and the man of today, starkly in personal status as a social factor of beneficence or woe. Need we know man’s thoughts? View his works, his deeds; they tell his choice.
@@ -3053,15 +2985,11 @@ Implicit in true freedom of spirit lies a proud and virile will. Such glorious p
 ===Chinese===
 在真正的精神自由之中，隐含着一种骄傲而雄健的意志。这样一种自由意志去抉择的光荣力量，把仁善的社会责任设想为显见的、受欢迎的。此刻，人挺立着，自觉为一个道德力量，全然立在亮光之中。抉择得当的意志，把他提升到社会视野的峰顶，从那里他可以预告新的、真实的处境。
 
----
-
 ===Original===
 The Free Spirit is the spirit of Joy. It delights to create in beauty. It is unafraid, it knows not fear. It declares the Earth to be its home, and the fragrance of Earth to be its inspiration. It is strong, it is mighty in beneficence. It views its powers with emotions of adventure. Humility it knows not. It dreams a civilization like unto itself. It would create such a world for mankind. It has the strength. It sees the strength of the fertile earth, the strength of the mountains, the valleys, the far spreading plains, the vast seas, the rivers and the rivulets, the great sky as a wondrous dome, the sun in its rising, its zenith, and its setting, and the night. It glories in these powers of earth and sky as in its own. It affirms itself integral with them all. It sees Life at work everywhere—Life, the mysterious, the companionable, the ineffable, the immensest and gentlest of powers, clothing the earth in a pattern of radiant sublimity, of tenderness, of fairy delicacy—ceaselessly at work. Thus the free spirit feels itself to be likewise clothed as with a flowing shoulder-garment, symbol of power akin to the fluent mystery and fecundity of Life. Thus it moves in the open with vision clear. Thus is man the wonder-worker bound up in friendship with the wonder-worker—Life.
 
 ===Chinese===
 自由精神（Free Spirit）是欢乐的精神。它乐于在美之中创造。它无所畏惧，它不知恐惧为何物。它宣告大地（Earth）是它的家，大地的芬芳是它的灵感。它强壮，它在仁善中浩大有力。它怀着冒险的激情看待自己的种种力量。谦卑，它一无所知。它梦想一个与它自身相像的文明。它要为人类创造这样一个世界。它有这份力量。它看见丰饶大地的力量，群山的力量，山谷的力量，漫远铺展的平原的力量，浩瀚海洋的力量，江河与小溪（rivulet）的力量，伟大的天空如一座奇妙的穹顶，太阳的升起、中天与沉落，还有夜晚。它以这些天地之力为荣，如以其自身之力为荣。它确证自己与它们全体浑然一体。它看见生命在处处劳作——生命，那神秘的、可亲的、不可言说的力量，诸力之中最浩大者也最温柔者，为大地披上一袭绚丽崇高、温情脉脉、仙灵精致的织纹——无休无止地劳作着。于是，自由精神觉得自己也同样披上了一袭流动的肩衣，那是力量的象征，与生命那流变的神秘和丰饶同源相似。于是它视野澄澈，在旷朗之中行动。于是，人这奇迹工人，与那奇迹工人——生命——结成了友谊。
-
----
 
 ===Original===
 Now the real man begins to shape within our vision. Consider his primary powers: He, the *worker*, the *inquirer*, the *chooser*. Add to these the wealth of his emotions—also powers. Think how manifold they are, how colorful; how with them he may dramatize his works, his thoughts, his choosings; how he may beautify his choice. Think of his power to *receive*; to receive through the channels of his senses, to receive through his mystic power of sympathy which brings understanding to illumine Knowledge. Think of what eyesight means as a power, the sense of touch, the power to hear, to listen; and the power of contemplation. Add these to his cumulating interblending power; then think again of his enlarging power to act. Deep down within him lies that power we call Imagination, the power instantly or slowly to picture forth, the power to act in advance of action; the power that knows no limitations, no boundaries, that renders vivid both giving and receiving; the inscrutable dynamic power that energizes all other powers. Think of man as Imagination! Then think of him as Will! Now enrich the story of his prior-mentioned powers with the flow of imagination and the steadiness of will. Think anew of his power to act; of the quantity and quality of this power.
@@ -3107,8 +3035,6 @@ It is the richness of the soul-life of the multitudes that inspires and at times
 
 正是民众灵魂生活的丰厚，激励着观察者，有时也令他骇然。因为民众是由一个个人密密聚合而成——一道浩瀚不息的个人之流，每一个都是做梦者，每一个都潜藏着力量，这群体无声地穿越时间移动——在它绵延不绝的更新之中缓缓变化。
 
----
-
 ===Original===
 Thus though Man now appears before us in glamor as a maze of powers, we have not yet made his image clear in full, and in diversity.
 
@@ -3128,8 +3054,6 @@ Now see unfold the power of the *only one* in multiple, and the *One* become a v
 *此刻，民主远景（Democratic Vista）向我们敞开！*
 
 现在看吧，*唯一者*的力量成倍地展开，而那*一*（One）化作一个独特力量的浩大复合体，受其自由精神与其仁善之力的感发——它的作品如今坚实奠立在勇气的完全涌现之上——恐惧的消散！
-
----
 
 ===Original===
 Alas, the world has never known a sound social fabric, a fabric sound and clean to the core and kindly. For it has ever turned its back on Man. Through time immemorial it has, in overt and secret fear of self, been impotent to recognize the only one, the unique. Hence wars and more wars, pestilence, famine and desolation; the rise and crumbling of immense fabrics.
@@ -3171,8 +3095,6 @@ Toward this new truth, this inversion, the world of mankind slowly turning, vagu
 ===Chinese===
 朝着这个新的真理，这新的倒转，人类的世界缓缓转身，意识蒙眬，竭力要言说那对它的话语而言还太深、太远、太新的东西。但对它的渴慕而言，它并不太深、不太远、也不太新。
 
----
-
 ===Original===
 Thus in portrayal stands *Man the Reality*: Container of self-powers: A moving center of radiant energy: Awaiting his time to create anew in his proper image.
 
@@ -3195,21 +3117,17 @@ What shall *our* dream be?
 
 *我们*的梦，又该是什么？
 
----
-
 ===Original===
 Our dream shall be of a civilization founded upon ideas thrillingly sane, a civilization, a social fabric squarely resting on man’s quality of virtue as a human being; created by man, the real, in the image of his fruitful powers of beneficence; created in the likeness of his aspirant emotions, in response to the power and glory of his true imagination, the power of his intelligence, his ability to inquire, to do, to make new situations befitting his needs. A civilization that shall reflect man sound to the core and kindly in the exercise of his will to choose aright. A civilization that shall be the living voice, the spring song, the saga of the power of his Ego to banish fear and fate, and in the courage of adventure and of mastership to shape his destiny.
 
 ===Chinese===
-我们的梦，将是一个奠立在令人心颤地健全的观念之上的文明；一个文明，一个方方正正安放在人之为人 的德性品质之上的社会织体；由真实的人创造，依照他那丰饶多产的仁善之力的形象；依照他那些渴慕向上的情感的模样创造，回应他真想象力的力量与荣光，回应他智性的力量，回应他探究、实干、创造合乎自身所需之新处境的能力。一个映照出核心健全而仁善之人的文明，在他抉择得当的意志的行使之中。一个将成为活的声音、春之歌的文明，将成为他的自我之力——驱逐恐惧与命运之力——的萨迦（saga），并凭着冒险的勇气与主掌的勇气，塑造他的命运。
+我们的梦，将是一个奠立在令人心颤地健全的观念之上的文明；一个文明，一个方方正正安放在人之为人的德性品质之上的社会织体；由真实的人创造，依照他那丰饶多产的仁善之力的形象；依照他那些渴慕向上的情感的模样创造，回应他真想象力的力量与荣光，回应他智性的力量，回应他探究、实干、创造合乎自身所需之新处境的能力。一个映照出核心健全而仁善之人的文明，在他抉择得当的意志的行使之中。一个将成为活的声音、春之歌的文明，将成为他的自我之力——驱逐恐惧与命运之力——的萨迦（saga），并凭着冒险的勇气与主掌的勇气，塑造他的命运。
 
 ===Original===
 Such dream is the vigorous daylight dream of man’s abounding power, that he may establish in beauty and in joy, on the earth, a dwelling place devoid of fear. That in the so doing he shall establish an anchorage within his universe, in courage, in the mighty spirit of adventure, of masterful craftsmanship, as he rises to the heights of the new art of all arts—the art of upbuilding for the race a new, a stable home.
 
 ===Chinese===
 这样的梦，是人那丰沛力量的朝气蓬勃的白日之梦：他可以在美之中、在欢乐之中，在大地之上，建立一个没有恐惧的居所。而在这样做的过程中，他将在自己的宇宙中确立一处锚地（anchorage）——以勇气，以冒险的雄伟精神，以精湛的匠艺——当他升上众艺之艺的那门新艺术的高处：为种族建起一个崭新的、安稳家园的艺术。
-
----
 
 ===Original===
 Plainly the outworking of so sublime a conception as that of rearing the fabric of a worthwhile civilization upon the basic truth of man’s reality as a sure foundation, implies the inversion of a host of fixed ideas “consecrated by the wisdom of the ages.” The time has come to place the wisdom of the ages in the balance of inquiry; to ascertain, when weighed, wherein it may be found wanting in the human sense. One sure test is sanity, for to be unkind is to be dangerously unbalanced.
@@ -3232,8 +3150,6 @@ Glancing at our modern civilization we find on the surface crust essentially the
 
 ===Chinese===
 瞥一眼我们的现代文明，我们会发现表层地壳上起作用的，基本上还是贯穿过去的同一个观念。然而，倘若我们在表面之下探查，便辨认出民众的一种新力量正在处处运作。那是一个变动中的梦、一次变动中的抉择的力量；是生命把人的自由精神向上推向开阔——那精神在「历代祝圣的智慧」及其愚行的死重之下，自行压抑了如此之久。
-
----
 
 ===Original===
 The fabricating of a virile, a proud and kindly civilization, rich in its faith in man, is surely to constitute the absorbing interest of the coming generations. It will begin to take on its functional form out of the resolve of choice, and the liberation of those instincts within us which are akin to the dreams of childhood, and which, continuing on through the children and the children of the children, shall be a guide evermore. For who shall say the child is not the unsullied wellspring of power!
@@ -3269,21 +3185,17 @@ And let it be well understood that such creative energy cannot arise from a welt
 ===Chinese===
 *民主远景，就这样开阔起来！*
 
----
-
 ===Original===
 The historic Feudal thought sought and found its form in a series of civilizations resting upon a denial of man by the multitudes themselves, who sought cohesion in mutual fear of life, and out of the culture of fear they created their tyrants. Their unsafe anchorage lay in the idea of force, in its convincing outward show of domination, splendor and glory.
 
 ===Chinese===
-历史上的封建思想，在一系列文明中寻找并找到了它的形式；这些文明奠基于民众自身对人的否认——民众在对生命的相互恐惧中求取凝聚，又从恐惧的文化里造出了他们的暴君。他们那不安全的锚地，在于力量的观念，在于力量那令人信服的外表排场：统治、辉赫与荣光。
+历史上的封建思想，在一系列文明中寻找并找到了它的形式；这些文明奠基于民众自身对人的否认——民众在对生命的相互恐惧中求取凝聚，又从恐惧的文化里造出了他们的暴君。他们那不安全的锚地，在于强力的观念，在于强力那令人信服的外表排场：统治、辉赫与荣光。
 
 ===Original===
 In terror of the unknown, in appeal for mediation, the multitudes passed their immense unconscious power to those they raised aloft—gods or men, and as value received they created and accepted the status of servitude. Those thus raised aloft became enormously parasitic, capping and sapping the strength of the multitudes. As the latter grew in self-sacrifice and poverty, they became luxurious in that they gave their all in the name of glory that their children, the great, might flourish. They staggered beneath the weight of the mighty they upheld aloft and who came to know them not—other than as beasts to toil or fight. Thus has the feudal super-power ever undermined its own foundation, ever, in recurring cycle, collapsing and renewing—renewing and collapsing. Times, places, names, local colors, mechanisms, countenances, change. The idea, the thought, the fear, persists through the ages.
 
 ===Chinese===
 出于对未知的恐惧，出于祈求调停，民众把他们浩大的无意识力量移交给他们高高捧起的那些存在——诸神或众人；而作为收到的回报，他们创造并接受了奴仆的身份。那些被高高捧起的存在变得寄生成性，高踞其上、吮吸着民众的气力。民众愈是自我牺牲、愈是贫乏，那些存在便愈是奢靡——因为民众以荣光之名献出自己的一切，好让他们的孩子——那些大人物——得以昌盛。他们被自己高举在上的强者压得踉跄，而那些强者渐渐不再认识他们——只把他们当作劳作或打仗的牲口。就这样，封建强权从来都在掏空自己的根基，永远在一轮轮循环里崩塌又重建——重建又崩塌。时代、地点、名字、地方色彩、机制、面孔，都在变。观念、思想、恐惧，却亘古长存。
-
----
 
 ===Original===
 For us the chief impress of the self-revealing story of mankind lies in the perception that all sanctioning power comes from below. From the vast human plenum we have called the multitudes, it arises gently, massively, step by step, stage by stage, height upon height; all of which but signifies the peoples’ dreams of glory taking shape vicariously in their times and places. The spectacular and imposing groups and summits of the feudal superstructure have no other base, no other sanction. Like towering cumulus clouds they float upon thin air.
@@ -3300,8 +3212,6 @@ As truths one by one appear above the surface, ever more powerful, farther reach
 正如真理之中还嵌着真理，梦之中也还嵌着梦。最古老的那个梦，确确实实就嵌在封建之梦的里面。这个梦不是别的，正是人之实在的梦。
 
 随着真理一个接一个浮出表面——来自生命越深的层次，便越有力、越及远——人这自由精神的浩大深梦，也一直在穿过封建之梦向上移动。他的力量的那种直觉锐敏，如今正在今日之人的思想中感应着。
-
----
 
 ===Original===
 With the great inversion of the Earth and the Sun, brought definitely about by so small an object as a telescope which man in his curiosity invented—created—to extend his power of eyesight and the daring thought—the dream—it stood for; with this shock of inversion definitely began the greatest of man’s adventures upon his Earth.
@@ -3357,8 +3267,6 @@ To envisage Democracy as a mechanical, political system merely, to place faith i
 ===Chinese===
 把民主仅仅设想为一套机械的政治制度，对它——或对任何抽象物——抱持信心，便是豢养一场幻觉，便是加入死亡之舞；便是把以扫的手与雅各的声音混为一谈。世界抬起它的眼睑——这才是民主的意义。
 
----
-
 ===Original===
 The implications of the Democratic Idea branch into endless ramification of science, of art, of all industrial and social activities of human well-being, through which shall flow the wholesome sap of its urge of self-preservation through beneficence, drawn up from roots running ever deeper and spreading ever finer within the rich soil of human kindness and intelligence. For kindness is the sanest of powers, and by its fruits shall Democracy be known. It is of the antitheses that Feudalism has prepared the way for kindness. Kindness, seemingly so weak, is in fact the name of a great adventure which mankind thus far has lacked the courage, the intelligence, the grit to undertake. Its manly, its heroic aspect has been unknown, by reasons of inverted notions of reality. This form of myopia is of the feudal view.
 
@@ -3374,8 +3282,6 @@ In this sense of sound thinking and clean action all sciences, all arts, all act
 民主的现代思想不用近视的观念，而用清晰的远见。清晰的远见引出端直的思考，健全的思考引出神志健全的行动，健全的行动引出能够持久的仁善之果。
 
 本着这种健全思考与洁净行动的意识，一切科学、一切艺术、一切活动，都在情感上、情绪上、戏剧性地、建设性地浸透了民主理念那激荡的、自驱的冲动。因此，它们将共同持有一个思想，其不竭之力将塑成一个共同的目的——这目的将以其逻辑的坚实，意味着大地上丰饶的和平与欢乐，也同样意味着对世人善意的那份浪漫。
-
----
 
 ===Original===
 Now that we have a clarifying idea of the nature of man and his powers; now that we behold in him that which lies deepest and surest in ourselves, we may suggest the nature of a democratic education.
@@ -3581,7 +3487,7 @@ Burnham was not pleased; nor was John Root precisely entranced. It is said the a
 The unremitting strain of this work doubtless shortened Adler’s life. He did not collapse at the end as Louis did; rather the effect was deadly and constitutional. Louis’s case was one of utter weariness. He went to central California. The climate irritated him. Then he moved to Southern California﻿—the climate irritated him. This was during January and February, 1890. He had friends in San Diego and stayed there awhile. There he learned, at four o’clock one morning, what a “slight” earthquake shock is like. Then on to New Orleans. That filthy town, as it then was, disillusioned him. Here he met Chicago friends. They persuaded him to go with them to Ocean Springs, Mississippi, eighty odd miles to the eastward on the eastern shore of Biloxi Bay. He was delighted and soothed by the novel journey through cypress swamp, wide placid marsh with the sails of ships mysteriously moving through the green, and the piney woods; Bay St. Louis, so brilliant; more piney woods, then Biloxi Bay’s wide crossing; then, as dusk neared, the little frame depot with its motley platform crowd; the crippled hacks, the drive to the old hotel, pigs and cows wandering familiarly in the streets, all passing into silhouette, for night comes fast. Ah, what delight, what luxury of peace within the velvety caressing air, the odor of the waters and the pines.
 
 ===Chinese===
-这项工程连绵不断的重负，无疑折损了阿德勒的寿数。他没有像路易斯那样在结尾处垮下来；那效果是致命的、体质性的。路易斯的情形则是一种彻底的倦怠。他去了加利福尼亚中部。那里的气候刺激他。他又迁到南加利福尼亚——气候照样刺激他。这是 1890 年一二月间。他在圣迭戈有朋友，便在那里盘桓了一阵。在那里，一天凌晨四点，他领教了何谓「轻微」地震。随后再去新奥尔良。那座当时肮脏不堪的城，让他幻灭。在那里他遇见了芝加哥的朋友。朋友们劝他同他们一起去密西西比州的欧申斯普林斯（Ocean Springs）——在比洛克西湾（Biloxi Bay）东岸，往东八十多英里。穿过柏树沼泽的崭新旅程令他心旷神怡：宽阔平静的沼泽上，船帆神秘地在绿意中移动；还有松林；圣路易斯湾（Bay St. Louis）那样明媚；又是松林，然后横渡比洛克西湾宽阔的水面；随后，暮色四合之际，小小的木板车站和站台上杂沓的人群；跛脚的出租马车，驶向老旅馆的路，猪和牛在街上熟门熟路地闲逛——这一切都正没入剪影，因为夜来得快。啊，何等的欢愉，何等奢侈的安宁，在这天鹅绒般抚人的空气里，在这湖水与松树的气息里。
+这项工程连绵不断的重负，无疑折损了阿德勒的寿数。他没有像路易斯那样在结尾处垮下来；那效果是致命的、体质性的。路易斯的情形则是一种彻底的倦怠。他去了加利福尼亚中部。那里的气候刺激他。他又迁到南加利福尼亚——气候照样刺激他。这是 1890 年一二月间。他在圣迭戈有朋友，便在那里盘桓了一阵。在那里，一天凌晨四点，他领教了何谓「轻微」地震。随后再去新奥尔良。那座当时肮脏不堪的城，让他幻灭。在那里他遇见了芝加哥的朋友。朋友们劝他同他们一起去密西西比州的欧申斯普林斯（Ocean Springs）——在比洛克西湾（Biloxi Bay）东岸，往东八十多英里。穿过柏树沼泽的崭新旅程令他心旷神怡：宽阔平静的沼泽上，船帆神秘地在绿意中移动；还有松林；圣路易斯湾（Bay St. Louis）那样明媚；又是松林，然后横渡比洛克西湾宽阔的水面；随后，暮色四合之际，小小的木板车站和站台上杂沓的人群；跛脚的出租马车，驶向老旅馆的路，猪和牛在街上熟门熟路地闲逛——这一切都正没入剪影，因为夜来得快。啊，何等的欢愉，何等奢侈的安宁，在这天鹅绒般抚人的空气里，在这海水与松树的气息里。
 
 ===Original===
 With daylight there revealed itself an undulating village all in bloom in softest sunshine, the gentle sparkle of the waters of a bay landlocked by Deer Island; a village sleeping as it had slept for generations with untroubled surface; a people soft-voiced, unconcerned, easy going, indolent; the general store, the post office, the barber shop, the meat market, on Main Street, sheltered by ancient live oaks; the saloon near the depot, the one-man jail in the middle of the street back of the depot; shell roads in the village, wagon trails leading away into the hummock land; no “enterprise,” no “progress,” no booming for a “Greater Ocean Springs,” no factories, no anxious faces, no glare of the dollar hunter, no land agents, no hustlers, no drummers, no white-staked lonely subdivisions. Peace, peace, and the joy of comrades, the lovely nights of sea breeze, black pool of the sky oversprinkled with stars brilliant and uncountable.
@@ -3605,7 +3511,7 @@ Us folks certainly would like to see it right away. The trail wound up and down,
 Louis clasped his hand to his heart in an ecstasy of pain. What he saw was not merely woodland, but a stately forest, of amazing beauty, utterly wild. Noncommercial, it had remained for years untouched by the hand of man. Louis, breathless, worked his way as best he could through the dense undergrowth. He nearly lost his wits at what he discovered; immense rugged short-leaved pines, sheer eighty feet to their stiff gnarled crowns, graceful swamp pines, very tall, delicately plumed; slender vertical Loblolly pines in dense masses; patriarchal sweet gums and black gums with their younger broods; maples, hickories, myrtles; in the undergrowth, dogwoods, Halesias, sloe plums, buckeyes and azaleas, all in a riot of bloom; a giant *magnolia grandiflora* near the front﻿—all grouped and arranged as though by the hand of an unseen poet. Louis saw the strategy. He knew what he could do. He planned for two shacks or bungalows, 300 feet apart, with stables far back; also a system of development requiring years for fulfillment.
 
 ===Chinese===
-我们几位当然想立刻就去。小径高高低低地蜿蜒，跨过一条河汊，沿着湖岸走，登上一道低崖，贴着崖缘行，左侧掠过一片次生林，林木渐渐变了品性，高了、密了。路易斯的心提了起来。最后上校停住车，在他的轻便马车上站起身，做一个大开大阖的手势，仿佛正向议院致辞：「这就是我的地。」
+我们几位当然想立刻就去。小径高高低低地蜿蜒，跨过一条河汊，沿着海岸走，登上一道低崖，贴着崖缘行，左侧掠过一片次生林，林木渐渐变了品性，高了、密了。路易斯的心提了起来。最后上校停住车，在他的轻便马车上站起身，做一个大开大阖的手势，仿佛正向议院致辞：「这就是我的地。」
 
 路易斯把一只手按在心口，一阵痛楚的狂喜。他看见的不只是林地，而是一座庄严的森林，美得惊人，彻底荒野。它不涉交易，多年来未经人手触碰。路易斯屏着息，尽力在密林下木间开出路来。他的发现险些让他失了神：高大粗砺的短叶松，笔直八十英尺，直上到它们虬劲僵直的树冠；秀美的沼泽松，极高，羽叶纤细；成片密植、修长笔直的火炬松；老祖父辈的美国枫香与蓝果树，带着各自的幼小一辈；枫树、山核桃、香桃木；下木之间，多花狗木、银钟花、黑刺李、七叶树与杜鹃，开成一片烂漫；近前处一株巨大的荷花玉兰（*magnolia grandiflora*）——这一切的分组与布置，仿佛出自一位看不见的诗人之手。路易斯看出了其中的章法。他知道自己能做什么。他计划了两座简易小屋，相距 300 英尺，马厩远远退在后头；还计划了一套需要多年才能实现的营建方略。
 
@@ -3623,7 +3529,7 @@ This reverie is written in memoriam. After eighteen years of tender care, the pa
 ’Twas here Louis did his finest, purest thinking. ’Twas here he saw the flow of life, that all life became a flowing for him, and so the thoughts the works of man. ’Twas here he saw the witchery of nature’s fleeting moods﻿—those dramas gauged in seconds. ’Twas here he gazed into the depths of that flowing, as the mystery of countless living functions moved silently into the mystery of palpable or imponderable form. ’Twas here Louis underwent that morphosis which is all there is of him, that spiritual illumination which knows no why and nowherefor, no hither and no hence, that peace which is life’s sublimation, timeless and spaceless. Yet he never lost his footing on the earth; never came the sense of immortality: One life surely is enough if lived and fulfilled: That we have yet to learn the true significance of man; to realize the destruction we have wrought; to come to a consciousness of our moral instability: For man is godlike enough did he but know it﻿—did he but choose, did he but remove his wrappings and his blinders, and say goodbye to his superstitions and his fear.
 
 ===Chinese===
-正是在这里，路易斯做着他最精纯的思考。正是在这里，他看见了生命之流，一切生命对他都成了流动，人的作品亦然。正是在这里，他看见了自然倏忽情绪的魅惑——那些以秒计的戏剧。正是在这里，他凝望那流动的深处，看无数生命功能的奥秘，无声地移入可触的或不可称量的形式的奥秘。正是在这里，路易斯经历了那场形变（morphosis）——那场形变便是他之所以为他的一切；经历了那不知有何所以、也不知有何所往，没有来处、也没有去处的灵性启明；经历了那种作为生命之升华的安宁，无时亦无空。然而他从未在土地上失过脚；不朽之感从未袭来：一生若真活过、成全过，便确然足够：我们尚须学习人的真义；须认清我们已造成的毁坏；须来意识到我们道德上的不稳：因为人本足够近似神明，只要他知道——只要他抉择，只要他卸下他的层层包裹与他的眼罩，向他的迷信与他的恐惧道别。
+正是在这里，路易斯做着他最精纯的思考。正是在这里，他看见了生命之流，一切生命对他都成了流动，人的思想与作品亦然。正是在这里，他看见了自然倏忽情绪的魅惑——那些以秒计的戏剧。正是在这里，他凝望那流动的深处，看无数生命功能的奥秘，无声地移入可触的或不可称量的形式的奥秘。正是在这里，路易斯经历了那场形变（morphosis）——那场形变便是他之所以为他的一切；经历了那不知有何所以、也不知有何所往，没有来处、也没有去处的灵性启明；经历了那种作为生命之升华的安宁，无时亦无空。然而他从未在土地上失过脚；不朽之感从未袭来：一生若真活过、成全过，便确然足够：我们尚须学习人的真义；须认清我们已造成的毁坏；须来意识到我们道德上的不稳：因为人本足够近似神明，只要他知道——只要他抉择，只要他卸下他的层层包裹与他的眼罩，向他的迷信与他的恐惧道别。
 
 ===Original===
 Arrived in Chicago, Louis at once went to work with his old-time vim. Important work was at hand in other cities as well as in Chicago. The steel-frame form of construction had come into use. It was first applied by Holabird & Roche in the Tacoma Office Building, Chicago; and in St. Louis, it was given first authentic recognition and expression in the exterior treatment of the Wainwright Building, a nine-story office structure, by Louis Sullivan’s own hand. He felt at once that the new form of engineering was revolutionary, demanding an equally revolutionary architectural mode. That masonry construction, in so far as tall buildings were concerned, was a thing of the past, to be forgotten, that the mind might be free to face and solve new problems in new functional forms. That the old ideas of superimposition must give way before the sense of vertical continuity.
@@ -3653,7 +3559,7 @@ In its wake follows sober Summer, ripening the procreative ecstasy of Spring﻿�
 ===Chinese===
 于是，他把大地与四季戏剧化了。
 
-他看见，如一幅浩大的活动画面：春天，从墨西哥湾来，温柔地向北移动，它的先锋唤醒沉睡之物；它欢欣的小号吹响返老还童的号令，引出树木、灌木与草草本本斑斓的花，翠色的纤细枝网长成丰茂；它催动犁铧下地，催动播种；它浩大的战线向北扫去，永远向北，向着北极。
+他看见，如一幅浩大的活动画面：春天，从墨西哥湾来，温柔地向北移动，它的先锋唤醒沉睡之物；它欢欣的小号吹响返老还童的号令，引出树木、灌木与草本植物斑斓的花，翠色的纤细枝网长成丰茂；它催动犁铧下地，催动播种；它浩大的战线向北扫去，永远向北，向着北极。
 
 在它身后，跟随而来的是沉稳的夏天，催熟春日繁衍的迷狂——不久便是翻滚的麦浪、压弯的枝头，大自然给人的丰厚馈赠成熟的时辰。
 
@@ -3831,7 +3737,7 @@ The passion to *sell* is the impelling power in American life. Manufacturing is 
 The architects of Chicago welcomed the steel frame and did something with it. The architects of the East were appalled by it and could make no contribution to it. In fact, the tall office buildings fronting the narrow streets and lanes of lower New York were provincialisms, gross departures from the law of common sense. For the tall office building loses its validity when the surroundings are uncongenial to its nature; and when such buildings are crowded together upon narrow streets or lanes they become mutually destructive. The social significance of the tall building is in finality its most important phase. In and by itself, considered *solus* so to speak, the lofty steel frame makes a powerful appeal to the architectural imagination where there is any. Where imagination is absent and its place usurped by timid pedantry the case is hopeless. The appeal and the inspiration lie, of course, in the element of loftiness, in the suggestion of slenderness and aspiration, the soaring quality as of a thing rising from the earth as a unitary utterance, Dionysian in beauty. The failure to perceive this simple truth has resulted in a throng of monstrosities, snobbish and maudlin or brashly insolent and thick lipped in speech; in either case a defamation and denial of man’s finest powers.
 
 ===Chinese===
-芝加哥的建筑师们欢迎钢框架，并拿它做出了东西。东部的建筑师们被它吓坏了，对它拿不出任何贡献。事实上，挤在纽约下城窄街陋巷前的高层办公楼，都是乡土气，是对常识法则的粗暴背离。因为高层办公楼一旦置身于与其本性不契的环境中，便失去了它的效力；这类建筑若拥挤在窄街陋巷之上，便彼此倾轧、互相毁灭。高层建筑的社会意义，终究是它最重要的一个面向。就其自身而论——可以说孤立地（*solus*）看——巍峨的钢框架对建筑想象力自有强烈的感染力，只要那想象力还在。想象力缺席、由怯懦的书生气僭居其位之处，事情便无望。那感染与那灵感，自然在于高这一元素，在于纤秾与向上之暗示，在于那一飞冲天的气质——如一件从大地上升起的东西，作为一句单一的吐诉，带着酒神气质的美。看不破这条简单的真理，结果便是一群怪物：或势利而伤感，或莽横无礼、出言粗鄙——无论哪种，都是对人最美好力量的诽谤与否认。
+芝加哥的建筑师们欢迎钢框架，并拿它做出了东西。东部的建筑师们被它吓坏了，对它拿不出任何贡献。事实上，挤在纽约下城窄街陋巷前的高层办公楼，都是乡土气，是对常识法则的粗暴背离。因为高层办公楼一旦置身于与其本性不契的环境中，便失去了它的效力；这类建筑若拥挤在窄街陋巷之上，便彼此倾轧、互相毁灭。高层建筑的社会意义，终究是它最重要的一个面向。就其自身而论——可以说孤立地（*solus*）看——巍峨的钢框架对建筑想象力自有强烈的感染力，只要那想象力还在。想象力缺席、由怯懦的书生气僭居其位之处，事情便无望。那感染与那灵感，自然在于高这一元素，在于修长与向上之暗示，在于那一飞冲天的气质——如一件从大地上升起的东西，作为一句单一的吐诉，带着酒神气质的美。看不破这条简单的真理，结果便是一群怪物：或势利而伤感，或莽横无礼、出言粗鄙——无论哪种，都是对人最美好力量的诽谤与否认。
 
 ===Original===
 In Chicago the tall office building would seem to have arisen spontaneously, in response to favoring physical conditions, and the economic pressure as then sanctified, combined with the daring of promoters.
@@ -3911,7 +3817,7 @@ Later, with the kindly assistance of Edward T. Jefferey, Chairman of the Committ
 A gathering of these architects took place in February, 1891. After an examination of the site, which by this time was dreary enough in its state of raw upheaval, the company retired for active conference. John Root was not there. In faith he could not come. He had made his rendezvous the month before. Grace-land was now his home. Soon above him would be reared a Celtic cross. Louis missed him sadly. Who now would take up the foils he had dropped on his way, from hands that were once so strong? There was none! The shadow of the white cloud had already fallen.
 
 ===Chinese===
-这批建筑师于 1891 年 2 月聚齐。察看过场地——此时它在生翻腾掘的粗陋状态，委实够凄凉——一行人退下来，进入实质的会谈。约翰·鲁特不在。他实在来不了。一个月前，他已赴了他的约会。格雷斯兰（Graceland）如今是他的家。不久，他上将竖起一具凯尔特式十字架。路易斯深深想念他。如今谁来接起他在路上撂下的那些花剑——从那双曾经何等有力的手里？没有了！白云的阴影，已经落下来了。
+这批建筑师于 1891 年 2 月聚齐。察看过场地——此时它在生翻腾掘的粗陋状态，委实够凄凉——一行人退下来，进入实质的会谈。约翰·鲁特不在。他实在来不了。一个月前，他已赴了他的约会。格雷斯兰（Graceland）如今是他的家。不久，他墓上将竖起一座凯尔特式十字架。路易斯深深想念他。如今谁来接起他在路上撂下的那些花剑——从那双曾经何等有力的手里？没有了！白云的阴影，已经落下来了。
 
 ===Original===
 The meeting came to order. Richard Hunt, acknowledged dean of his profession, in the chair, Louis Sullivan acting as secretary. Burnham arose to make his address of welcome. He was not facile on his feet, but it soon became noticeable that he was progressively and grossly apologizing to the Eastern men for the presence of their benighted brethren of the West.

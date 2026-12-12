@@ -8,7 +8,8 @@ Sibyl was under Gurney’s care. Roscoe had sent for him on Sunday night, not lo
 Sibyl was not delirious﻿—she was a thin little ego writhing and shrieking in pain. Life had hurt her, and had driven her into hurting herself; her condition was only the adult’s terrible exaggeration of that of a child after a bad bruise﻿—there must be screaming and telling mother all about the hurt and how it happened. Sibyl babbled herself hoarse when Gurney withheld morphine. She went from the beginning to the end in a breath. No protest stopped her; nothing stopped her.
 
 ===Chinese===
-比布斯照旧活在他那场梦的荫庇底下。他曾试着替伊迪丝的事情出一份力，没有成功；过后他告诉过她，他认定自己是“家里的一分子”；可经过那一次参预的尝试，他似乎又退回了闲居者的名册——如今他离开家里一分子的地位已经远得很了。这些天新宅里风潮迭起，比布斯却与这风潮丝毫无涉——他像个心不在焉的陌生客，碰巧在场，又不十分知道自己是在场。伊迪丝同她父亲鏖战方酣的时候，或是谢里丹把一篇接一篇的哀史倾泻到阴沉沉的罗斯科头上——罗斯科便狂喝猛灌，好熬过那些哀史——每逢这种时候，他就那么坐着，对着自己的甜想象和亲回忆淡淡含笑。这位快乐的梦游人像梦游病患者一般踱进风暴区，又踱了出来，还没有醒。他替父亲难过，替罗斯科难过，也替伊迪丝和西比尔难过；可他们的苦楚和号叫都像在很远的地方。
+
+比布斯照旧活在他那场梦的荫庇底下。他曾试着替伊迪丝的事情出一份力，没有成功；过后他告诉过她，他认定自己是“家里的一分子”；可经过那一次参与的尝试，他似乎又退回了闲居者的名册——如今他离开家里一分子的地位已经远得很了。这些天新宅里风潮迭起，比布斯却与这风潮丝毫无涉——他像个心不在焉的陌生客，碰巧在场，又不十分知道自己是在场。伊迪丝同她父亲鏖战方酣的时候，或是谢里丹把一篇接一篇的哀史倾泻到阴沉沉的罗斯科头上——罗斯科便狂喝猛灌，好熬过那些哀史——每逢这种时候，他就那么坐着，对着自己的甜想象和亲回忆淡淡含笑。这位快乐的梦游人像梦游病患者一般踱进风暴区，又踱了出来，还没有醒。他替父亲难过，替罗斯科难过，也替伊迪丝和西比尔难过；可他们的苦楚和号叫都像在很远的地方。
 
 西比尔由格尼诊治。罗斯科是星期天夜里派人去请他的，那时比布斯把那几件撂下的外套送了回去还不很久；西比尔病倒的头几天，医生觉得必须时常守在她跟前，还须安置一个膀大腰圆的看护。格尼不管愿不愿意，从他这位歇斯底里的病人嘴里，领教了五花八门、辛辣刺耳的内情，换了旁人早给震住了，唯独家庭医生久经锻炼，岿然不动。此外，他还得以明了比布斯身上的变化，也明白了为什么老吞锌的家伙不再像往日那样，叫那位操盘手的砂囊里结疙瘩了。
 

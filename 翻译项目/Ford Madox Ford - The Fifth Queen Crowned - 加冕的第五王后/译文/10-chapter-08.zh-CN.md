@@ -1,4 +1,4 @@
-### VIII
+### VIII / 第八章
 
 ===Original===
 There came in the shaven Lascelles and fell upon his knees, holding up the sheets of the letter he had copied.
@@ -144,6 +144,7 @@ He bent himself half double, in the then newest courtly way, and still bent, piv
 “Y’had best forget it,” the Lady Mary answered.
 
 ===Chinese===
+
 他站直了身子。
 
 「也许，」他说，「我姊妹乡气粗陋，不堪选用。我已多年不曾见她。因此，我不为她求太高的位置，只求她与我彼此间或能够相近相见，只求她有屋住、有饭吃、有衣穿。」
@@ -155,8 +156,6 @@ He bent himself half double, in the then newest courtly way, and still bent, piv
 「唉，」她说，「如今想来，我做小孩子的时候过得实在很苦；可那时却只当是小事一桩。」
 
 「你顶好忘了它，」玛丽公主答道。
-
----
 
 ===Original===
 She was thinking of the maids’ dormitory at her grandmother’s, the old Duchess.

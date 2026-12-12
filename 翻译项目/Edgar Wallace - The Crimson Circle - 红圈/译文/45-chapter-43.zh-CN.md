@@ -96,7 +96,7 @@ Detective-Inspector Parr chuckled.
 
 “瞧瞧他这一番经营何等高明！”帕尔赞叹道，“他挤进了私家侦探的头排座位，各类情报自然送上门来——对他这个红圈来说，件件都是无价之宝。他后来被延请进了警察总部——这是我的主意——在那里，最紧要的文件都落进了他的眼里。有些文件其实没有他想的那样要紧，但有一桩却救了比德莫尔先生的命：耶尔抢先经手了一张照片——照片上是他本人，摄于那场未遂处决开始前的几分钟。
 
-“好了，诸位，还有别的疑点要解开吗？有一个我来解开，尽管它恐怕算不得什么疑点。两天前我对耶尔说，大奸大恶之徒，通常都栽在荒唐的疏失上。耶尔竟有那份厚脸皮告诉我：他是在自己告辞之后又登门造访了威林斯先生的宅子，从仆人嘴里问到塔莉娅和威林斯去了哪里。单凭这一句，便足以定他的罪——因为那天早上以后，他根本不曾挨近威林斯的宅子，而他赶到那座乡间小宅，比仆人们到场至少早了一个钟头。”
+“好了，诸位，还有别的疑点要解开吗？有一个我来解开，尽管它恐怕算不得什么疑点。两天前我对耶尔说，大奸大恶之徒，通常都栽在荒唐的疏失上。耶尔竟有那份厚脸皮告诉我：他是在威林斯先生离开之后登门造访了他的宅子，从仆人嘴里问到塔莉娅和威林斯去了哪里。单凭这一句，便足以定他的罪——因为那天早上以后，他根本不曾挨近威林斯的宅子，而他赶到那座乡间小宅，比仆人们到场至少早了一个钟头。”
 
 ===Original===
 “The question that disturbs me for the moment,” said the Prime Minister, “is what reward we can give to your daughter, Mr. Parr? Your promotion is of course an easy matter to arrange, for there is an assistant-commissionership vacant at this moment; but I don’t exactly see what we can do for Miss Drummond, except of course to give her the monetary reward which is due for having brought about the capture of this dangerous criminal.”
@@ -137,8 +137,6 @@ She shook her head.
 她摇了摇头。
 
 “没有，”她说，“我也没告诉过他我愿意嫁给他。不过我早有一种预感，这样的事迟早会发生。”
-
----
 
 ===Original===
 Lightman, or Yale, as he was best known, was an exemplary prisoner. His only complaint against the authorities was that they would not let him smoke on his way to his execution.

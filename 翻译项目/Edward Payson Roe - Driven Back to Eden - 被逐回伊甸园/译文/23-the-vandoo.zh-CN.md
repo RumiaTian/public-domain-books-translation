@@ -10,9 +10,9 @@ The solemnity with which Winnie and Bobsey promised to obey orders gave some hop
 The farmhouse in question was about two miles away. By the time we arrived, all sorts of vehicles were converging to it on the muddy roads, for the weather had become mild again. Stylish-looking people drove up in top buggies, and there were many heavy, springless wagons driven by rusty-looking countrymen, whose trousers were thrust into the top of their cowhide boots. I strolled through the house before the sale began, thinking that I might find something there which would please Mousie and my wife. The rooms were already half filled with the housewives from the vicinity; red-faced Irish women, who stalked about and examined everything with great freedom; placid, peach-cheeked dames in Quaker bonnets, who softly cooed together, and took every chance they could to say pleasant words to the flurried, nervous family that was being thrust out into the world, as it were, while still at their own hearth.
 
 ===Chinese===
-第二天早晨八点钟光景，琼斯先生（Mr. Jones）赶着一辆装了弹簧的长身农用马车来了，车上只安着一个座位；小琼斯（Junior）却已在车斗里垫了半车稻草，还对默顿（Merton）说：“我琢磨着，兴许你们爷儿几个都能去，铺着稻草坐车，该挺乐呵的。”
+第二天早晨八点钟光景，琼斯先生赶着一辆装了弹簧的长身农用马车来了，车上只安着一个座位；小琼斯却已在车斗里垫了半车稻草，还对默顿说：“我琢磨着，兴许你们爷儿几个都能去，铺着稻草坐车，该挺乐呵的。”
 
-温妮（Winnie）和鲍勃西（Bobsey）保证听话时那副一本正经的架势，倒叫人有几分指望他们真能做到；于是我把他们俩扔进稻草里，我们一行人欢欢喜喜地上路了，留下小耗子（Mousie）守在家里——好在她还盼着能从拍卖会上得点什么回来，心里也就得了安慰。
+温妮和鲍勃西保证听话时那副一本正经的架势，倒叫人有几分指望他们真能做到；于是我把他们俩扔进稻草里，我们一行人欢欢喜喜地上路了，留下小耗子守在家里——好在她还盼着能从拍卖会上得点什么回来，心里也就得了安慰。
 
 “开春嘛，总免不了些变动、散伙的事儿，”琼斯先生赶着车说；“这一家子要上西部去了。屋里屋外，样样都要卖掉。”
 
@@ -128,7 +128,7 @@ This plan was carried out, and it worked pretty well, although it was evident th
 ===Chinese===
 我接过他的位子坐下，发觉花斑儿（Brindle）朝我翻起一个凶巴巴的眼色。无疑，我手法笨拙，也把它弄疼了一点；冷不防眨眼之间，奶桶飞上了半空，我四仰八叉摔在地上，花斑儿哞哞叫着满院子乱转，尾巴甩个不停，小琼斯和默顿在旁边笑得直打滚。我爬起来，满肚子的和气荡然无存，粗声粗气地对两个男孩喝道：“别胡闹了。”
 
-可能们实在憋不住，到头来我只得自己也跟着大笑一场。
+可他们实在憋不住，到头来我只得自己也跟着大笑一场。
 
 “唉，它凶得要命，”小琼斯说。“我给你出个主意。这会儿先让它带着小牛犊，明儿一早，我们把它赶下谷仓地下室的一格牛栏里，把头拴牢。那样挤奶就没有风险了。等小牛犊一离手，它还会温驯得多。”
 

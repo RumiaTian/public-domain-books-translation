@@ -6,7 +6,7 @@ The stone walls were crumbling and the light streaming through﻿—but only for
 He had suddenly a keen desire to show Chan that he could not be left behind like that. If only he could, by some inspirational flash of deductive reasoning, arrive at the solution of the mystery simultaneously with the detective. For the honor of Boston and the Winterslips.
 
 ===Chinese===
-石墙在崩塌，光在透了进来——可这只是对陈查理而言。约翰·昆西仍在黑暗中摸索，他回到怀基基的宅子时，心里泛着一丝苦涩。他和陈查理本是并肩做事的，可如今眼看努力就要到见分晓的关头，这位侦探却显然宁可独自奋进，把同伴撇在后头，能跟上便跟上。好吧，随他去——只是约翰·昆西的自尊心被刺痛了。
+石墙在崩塌，光透了进来——可这只是对陈查理而言。约翰·昆西仍在黑暗中摸索，他回到怀基基的宅子时，心里泛着一丝苦涩。他和陈查理本是并肩做事的，可如今眼看努力就要到见分晓的关头，这位侦探却显然宁可独自奋进，把同伴撇在后头，能跟上便跟上。好吧，随他去——只是约翰·昆西的自尊心被刺痛了。
 
 他陡然生出一股强烈的欲望，要向陈查理证明，自己可不是能这样随随便便被甩下的人。但愿他能凭推理演绎的一道灵光，与这位侦探同时抵达谜底。为了波士顿的荣誉，为了温特斯利普家的荣誉。
 
@@ -28,7 +28,7 @@ Barbara was due to arrive at ten o’clock from Kauai, and taking the small car,
 ===Chinese===
 那个星期二的整个晚上，小伙子都在苦苦思索，一言不发，神思恍惚，米纳瓦小姐终于不再理会他，拿了本书回自己房里去了。星期三早晨醒来，那难题离解决仍不见近上半分。
 
-芭芭拉定于十点钟从考爱岛（Kauai）回来，约翰·昆西开出那辆小车，进城去接她。在银行停下来兑支票的当口，他撞见了泰勒总统号上的老同船旅伴——精神矍铄的梅纳德夫人。
+芭芭拉定于十点钟从考艾岛（Kauai）回来，约翰·昆西开出那辆小车，进城去接她。在银行停下来兑支票的当口，他撞见了泰勒总统号上的老同船旅伴——精神矍铄的梅纳德夫人。
 
 ===Original===
 “I really shouldn’t speak to you,” she said. “You never come to see me.”
@@ -46,7 +46,7 @@ Barbara was due to arrive at ten o’clock from Kauai, and taking the small car,
 
 「我知道，」他答道。「可我实在太忙了。」
 
-「我也听说了。整天同警察还有他们的受害人间逛。毫无疑问，你回到波士顿就会汇报说，我们这儿的人净是罪犯和凶手。」
+「我也听说了。整天同警察还有他们的受害人闲逛。毫无疑问，你回到波士顿就会汇报说，我们这儿的人净是罪犯和凶手。」
 
 「哦，那倒不至于。」
 
@@ -132,9 +132,9 @@ Bowker was evidently quite sober. “Just got in, I take it,” John Quincy rema
 He nodded to Willie Chan, and they went on down the street. John Quincy stood staring after them, a puzzled expression on his face.
 
 ===Chinese===
-「什么？您*pau*（完事儿）啦？」
+「什么？您帕乌（*pau*，完事儿）啦？」
 
-「*Pau*定了。今晚九点我搭上老『P.T.』出港，就永远不干这一行了。你凑巧不知道哪家像样的乡下报纸肯卖——嗯，比方说，一万美元？」
+「帕乌（*Pau*）定了。今晚九点我搭上老『P.T.』出港，就永远不干这一行了。你凑巧不知道哪家像样的乡下报纸肯卖——嗯，比方说，一万美元？」
 
 「这可有点突然，不是吗？」约翰·昆西问道。
 
@@ -212,7 +212,7 @@ Mrs. Maynard’s big house was a particularly unlovely type of New England arch
 They insisted that he take an enormous chair, pressed cigarettes upon him, showered him with hospitable attentions. As he sat down and the chatter was resumed, he reflected that here was as civilized a company as Boston itself could offer. And why not? Most of these families came originally from New England, and had kept in their exile the old ideals of culture and caste.
 
 ===Chinese===
-「我是硬把他拖来的，」老妇人解释道。「我觉得这是欠夏威夷的份内事。他同那帮乌七八糟的人厮混得也够久了。」
+「我是硬把他拖来的，」老妇人解释道。「我觉得这是欠夏威夷的分内事。他同那帮乌七八糟的人厮混得也够久了。」
 
 众人执意让他坐进一把硕大无朋的椅子，把香烟一递再递，殷勤的款待如雨点般落在他身上。他落了座，谈笑声重新扬起，他心想，这样文雅的一个社交圈子，波士顿本地也未必拿得出来。何况有什么不能的？这些人家的祖上多半打新英格兰迁来，在流放一般的海外岁月里，仍守着旧日的教养与门第理想。
 
@@ -310,7 +310,7 @@ She laughed. “I’ll look for you,” she agreed.
 
 「我全知道，」他答道。「可那是你答应给海军的周末。想把一个周末一直拉长到下一个星期三夜里的人，落得什么下场都是活该。」
 
-她笑了。「我等你。」她应承道。
+她笑了。「我会去找你。」她应承道。
 
 ===Original===
 He donned his bathing suit hastily in a room filled with flying clothes and great waving brown arms. Lieutenant Booth, he noted with satisfaction, was proceeding at a leisurely pace. Hurrying through a door that opened directly on the beach, he waited under a nearby hau tree. Presently Carlota came, slender and fragile-looking in the moonlight.
@@ -322,7 +322,7 @@ He donned his bathing suit hastily in a room filled with flying clothes and grea
 They dashed into the warm silvery water and swam gaily off. Five minutes later they sat on the float together. The light on Diamond Head was winking; the lanterns of sampans twinkled out beyond the reef; the shore line of Honolulu was outlined by a procession of blinking stars controlled by dynamos. In the bright heavens hung a lunar rainbow, one colorful end in the Pacific and the other tumbling into the foliage ashore.
 
 ===Chinese===
-他在一间满是飞舞的衣裳和挥动的棕色臂膀的屋子里，匆匆换上游泳衣。他满意地注意到，布思中尉正不紧不慢地磨蹭着。他赶紧钻出那扇直通海滩的门，在近旁一棵哈乌树（hau tree）下等候。不多时卡洛塔来了，月光里显得纤细柔弱。
+他在一间满是飞舞的衣裳和挥动的棕色臂膀的屋子里，匆匆换上游泳衣。他满意地注意到，布思中尉正不紧不慢地磨蹭着。他赶紧钻出那扇直通海滩的门，在近旁一棵桐棉树（hau tree）下等候。不多时卡洛塔来了，月光里显得纤细柔弱。
 
 「啊，你来了。」约翰·昆西喊道。「最远的那只浮台。」
 
@@ -452,7 +452,7 @@ On the bench under the hau tree he found Barbara sitting alone. He stood panting
 
 「最后一眼瞧见是在海滩上——」吓了一跳的哈库开口道。
 
-在哈乌树下那条长椅上，他找到了独自坐着的芭芭拉。他气喘吁吁地立在她跟前。
+在桐棉树下那条长椅上，他找到了独自坐着的芭芭拉。他气喘吁吁地立在她跟前。
 
 ===Original===
 “My dear,” he said. “I know at last who killed your father﻿—”

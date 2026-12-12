@@ -244,9 +244,8 @@ Herkimer refrained tactfully from answering the savage question. Morgan drummed 
 “That’s a nice hunk of understatement, boss. But notice one beautiful thing about this story?” Herkimer grinned maliciously. “It lets us pass the buck to Big Jim Towne. We can be﻿—and will be﻿—sore as hell because he picks such weak-sister characters to do his killings!”
 
 ===Chinese===
-「好一记轻描淡写，老板。不过注意到这套说辞里的一桩妙处没有？」赫基默不怀好意地咧嘴一笑。「它让咱们把皮球踢给大吉姆·汤恩（Big Jim Towne）。咱们可以——而且一定会——火冒三丈，怪他挑了这么些怂包软蛋，来干他杀人的营生！」
 
----
+「好一记轻描淡写，老板。不过注意到这套说辞里的一桩妙处没有？」赫基默不怀好意地咧嘴一笑。「它让咱们把皮球踢给大吉姆·汤恩（Big Jim Towne）。咱们可以——而且一定会——火冒三丈，怪他挑了这么些怂包软蛋，来干他杀人的营生！」
 
 ===Original===
 In the heavily armored improvised ambulance, Virgil Samms sat up and directed a thought at his friend Kinnison, finding his mind a turmoil of confusion.
@@ -486,7 +485,8 @@ The thought was never finished, for Samms had already gone ahead. Simultaneously
 “The Galactic Council is now assembled. Do you, Roderick K. Kinnison, promise to uphold, in as much as you conscientiously can and with all that in you lies, the authority of this Council throughout all space?”
 
 ===Chinese===
-「银河委员会现已集会。罗德里克·金·金尼森，你可愿承诺——凭良知竭尽所能、倾你全部所有——在全太空之内维护本委员会的权威？」
+
+「银河委员会现已集会。罗德里克·K·金尼森，你可愿承诺——凭良知竭尽所能、倾你全部所有——在全太空之内维护本委员会的权威？」
 
 ===Original===
 “I promise.”
@@ -894,9 +894,8 @@ And as he stared, chilled and shaken, at that indescribably terrific spectacle, 
 “I was afraid so, from that shape. Rodebush was about the only one who saw it coming﻿ ﻿… well, we’ll have to redesign and rebuild﻿ ﻿…”
 
 ===Chinese===
-「我一瞧那外形，就有这份担心。当初看出这一手来的，差不多只有罗德布什一个……好吧，咱们只好重新设计、重新建造……」
 
----
+「我一瞧那外形，就有这份担心。当初看出这一手来的，差不多只有罗德布什一个……好吧，咱们只好重新设计、重新建造……」
 
 ===Original===
 Port Admiral Kinnison, shortly after directing the foregoing thought, leaned back in his chair and smiled. The battle was practically over. The Hill had come through. The Rodebush-Bergenholm fields had held her together through the most God-awful session of saturation atomic bombing that any world had ever seen or that the mind of man had ever conceived. And the counter-forces had kept the interior rock from flowing like water. So far, so good.

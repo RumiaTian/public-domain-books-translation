@@ -8,7 +8,8 @@ Georgie had carried out his rehearsed projects with precision, he had given Miss
 An unbearable soreness accumulated in his chest: his dislike of the girl and her conduct increased until he thought of leaving this sickening Assembly and going home to bed. *That* would show her! But just then he heard her laughing, and decided that it wouldn't show her. So he remained.
 
 ===Chinese===
-乔治·安伯森阁下（Honourable George Amberson）是位国会议员，兼做科蒂永舞（cotillion）的领舞——安伯森家的人当议员，当的自然就是这么一种议员。今晚他跳得漫不经心，手上却灵巧得万无一失，还不时幽默地瞟一眼旁观的人们——那些都是与他同辈的人。他们坐在厅堂一头的热带树丛里；科蒂永舞一开场，他们便退到了那里，把整场舞拱手让给二十来岁和十七八岁的年轻人。同那对雍容的夫妇——悉尼和阿米莉亚·安伯森（Sydney and Amelia Amberson）——聚坐在此处的，还有伊莎贝尔（Isabel）和范妮（Fanny）；而尤金·摩根（Eugene Morgan）呢，仿佛把一份和善的殷勤不偏不倚地平分给了这三位妯娌。范妮热切地盯着他的脸，他说什么她都笑；阿米莉亚温和地微笑，与其说出于兴致，不如说出于礼貌；伊莎贝尔呢，一面望着场中的舞客，手里一柄蓝色鸵鸟羽的大扇子按着节拍摇动，一面若有所思地听着尤金说话，那双明亮的眼睛却自始至终停在小乔治身上。
+
+乔治·安伯森阁下（Honourable George Amberson）是位国会议员，兼做科蒂永舞（cotillion）的领舞——安伯森家的人当议员，当的自然就是这么一种议员。今晚他跳得漫不经心，手上却灵巧得万无一失，还不时幽默地瞟一眼旁观的人们——那些都是与他同辈的人。他们坐在厅堂一头的热带树丛里；科蒂永舞一开场，他们便退到了那里，把整场舞拱手让给二十来岁和十七八岁的年轻人。同那对雍容的夫妇——悉尼和阿米莉亚·安伯森（Sydney and Amelia Amberson）——聚坐在此处的，还有伊莎贝尔（Isabel）和范妮（Fanny）；而尤金·摩根（Eugene Morgan）呢，仿佛把一份和善的殷勤不偏不倚地平分给了这三位姑嫂。范妮热切地盯着他的脸，他说什么她都笑；阿米莉亚温和地微笑，与其说出于兴致，不如说出于礼貌；伊莎贝尔呢，一面望着场中的舞客，手里一柄蓝色鸵鸟羽的大扇子按着节拍摇动，一面若有所思地听着尤金说话，那双明亮的眼睛却自始至终停在小乔治身上。
 
 小乔治一丝不苟地执行了演练好的方略：赴晚宴前对着妆镜琢磨了老半天的那个点头，被他送给了摩根小姐，火候拿捏得恰到好处。这点头仿佛在说：“哦，不错，我好像还真记起来有这么个古怪的小外人！”此后，对她的知觉便统统蒸发干净了：那个古怪的小外人，不配有进一步存在的价值——犯不上为她费神。然而，她闪进他眼角余光的次数还是太多了。他觉察到她跳舞时端凝娴静，觉察到她那可恶的卖弄风情的老习气：从不上眼看舞伴，只把目光藏在一副垂下的睫毛底下；两支舞之间的空当，他更是对她敏感到过分——尽管这种时候，就算他肯朝她那个方向放胆直视，也望不见她：她隐没在一片年轻男人的燕尾服的密林里。那片黑色密林随她挪动，她的方位可恨地一清二楚，哪怕他没有听见她的笑声从密林里传出来。恼人的是，她的嗓音虽从不喧哗，却紧追着他不放。四周旁人的声音再喧腾，他也好像总管不住自己，时时认出她的那一个。那嗓音里带一点儿颤，不似哀婉——倒近乎滑稽多过哀婉——正是这股子劲儿把他恼得几乎动怒，因为它实在太难躲开。她看起来过得“快活极了”！
 
@@ -56,7 +57,8 @@ The figure proceeded to its conclusion, and George was given other sleighbells, 
 "But you ought—" She stopped and laughed, waving her fan to direct his attention behind him. "Look! Over your shoulder!"
 
 ===Chinese===
-那一舞段继续进行，直到收场；小乔治又得了几只雪橇铃，这一回他倒满不在乎地答应别在翻领上了。可下一舞段一起头，他便摆出一副百无聊赖的模样，踱到长辈们坐的热带树丛，挨着悉尼叔叔（Uncle Sydney）坐下。他的母亲隔着范妮小姐俯过身来，拔高嗓门压过乐声，同他说话。
+
+那一舞段继续进行，直到收场；小乔治又得了几只雪橇铃，这一回他倒满不在乎地答应别在翻领上了。可下一舞段一起头，他便摆出一副百无聊赖的模样，踱到长辈们坐的热带树丛，挨着悉尼舅舅（Uncle Sydney）坐下。他的母亲隔着范妮小姐俯过身来，拔高嗓门压过乐声，同他说话。
 
 “小乔治，你坐在这儿谁也瞧不见你。没人会给你彩头的。你该坐在能上场跳舞的地方。”
 
@@ -76,13 +78,14 @@ George was startled. "Well—" he said.
 "No," he said, rising. "It would be better to dance." His tone was solemn, and solemnly he departed with her from the grove. Solemnly he danced with her.
 
 ===Chinese===
+
 他一转身，正撞见露西·摩根（Lucy Morgan）小姐递过来一只紫色玩具气球。
 
 “我找着你了！”她笑道。
 
 小乔治吃了一惊。“这个——”他说。
 
-“还是说，你宁可'坐着不跳'？”见他没动弹，露西赶忙问。“你不跳的话，我也不想跳了——”
+“还是说，你宁可‘坐着不跳’？”见他没动弹，露西赶忙问。“你不跳的话，我也不想跳了——”
 
 “不，”他说着站起身。“还是跳舞的好。”他语气郑重，也郑重其事地随她走出了树丛。郑重其事地同她跳起舞来。
 
@@ -150,6 +153,7 @@ He followed her.
 He put his arm about her almost tremulously, and they began to waltz. It was a happy dance for both of them.
 
 ===Chinese===
+
 “来呀！”她喊道。“咱们跳舞！”
 
 他跟了上去。
@@ -159,8 +163,6 @@ He put his arm about her almost tremulously, and they began to waltz. It was a h
 “不，不！”她笑道。“咱们跳舞！”
 
 他几乎有些颤抖地伸出胳膊搂住她，两人跳起了华尔兹。这一支，对两个人都是快活的舞。
-
----
 
 ===Original===
 Christmas day is the children's, but the holidays are youth's dancing-time. The holidays belong to the early twenties and the teens, home from school and college. These years possess the holidays for a little while, then possess them only in smiling, wistful memories of holly and twinkling lights and dance-music, and charming faces all aglow. It is the liveliest time in life, the happiest of the irresponsible times in life. Mothers echo its happiness—nothing is like a mother who has a son home from college, except another mother with a son home from college. Bloom does actually come upon these mothers; it is a visible thing; and they run like girls, walk like athletes, laugh like sycophants. Yet they give up their sons to the daughters of other mothers, and find it proud rapture enough to be allowed to sit and watch.
@@ -202,9 +204,10 @@ Miss Fanny echoed her sister-in-law's laugh, but it was a rueful echo, and not s
 But here Eugene came for her to dance, and she left the sentence uncompleted. Holiday dances can be happy for youth renewed as well as for youth in bud—and yet it was not with the air of a rival that Miss Fanny watched her brother's wife dancing with the widower. Miss Fanny's eyes narrowed a little, but only as if her mind engaged in a hopeful calculation. She looked pleased.
 
 ===Chinese===
+
 “哦，小乔治的事，我不跟你争！”范妮小姐说。“况且我也够喜欢他的。他*的确*能讨人喜欢，*模样*又实在俊得出众，只要——”
 
-“'只要'那一茬就免了吧，亲爱的，”伊莎贝尔和和气气地提议。“咱们谈谈你提议我该办的那顿饭——”
+“‘只要’那一茬就免了吧，亲爱的，”伊莎贝尔和和气气地提议。“咱们谈谈你提议我该办的那顿饭——”
 
 “我？”范妮小姐赶忙截住话头。“难道那顿饭不是你自己要请的？”
 

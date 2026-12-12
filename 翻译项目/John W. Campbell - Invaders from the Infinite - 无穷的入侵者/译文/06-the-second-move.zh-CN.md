@@ -128,9 +128,10 @@ Wade was silent for a while, absorbing this. But he could not contain his curios
 “They learned to fly through space and nearly populated three worlds; two were fully populated, one was still under colonization when the great war broke out. An interplanetary war is not a long drawn out struggle. The science of any people so far advanced as to have interplanetary lines is too far developed to permit any long duration of war. Selto declared war, and made the first move. They attacked and destroyed the largest city of Ortol of that time. Ortolian ships drove them off, and in turn attacked Selto’s largest city. Twenty million intelligences, twenty million lives, each with its aims, its hopes, its loves and its strivings—gone in four days.
 
 ===Chinese===
+
 “远古先民（Ancient Ones），”泽兹登·阿夫森缓缓开了口，“原本是同你们一样的人。他们源自一种原始的杂食性哺乳动物，与你们的种族血缘极近。看来，只要条件相当，任何一颗行星上演化的趋向都大体相同。
 
-“在发展出任何值得一提的文化之前，这个种族作为一个独立的分支，已存在了约 1,500,000 个你们的年头；此后又绵延了共 1,525,000 年，方才灭绝。伴随着文化与学识，他们发明了种种奇妙无比的自相残杀之法，以致只用了两万五千年，便大功告成。一万年的野蛮文化——其中情状不必向你细述；然后是五千年的中世纪文化，再是五千年的科学昌明文化。
+“在发展出任何值得一提的文化之前，这个种族作为一个独立的分支，已存在了约 1,500,000 个你们的年头；随后前后总共只存在了 1,525,000 年，便告灭绝。伴随着文化与学识，他们发明了种种奇妙无比的自相残杀之法，以致只用了两万五千年，便大功告成。一万年的野蛮文化——其中情状不必向你细述；然后是五千年的中世纪文化，再是五千年的科学昌明文化。
 
 “他们学会了在太空中飞行，几乎住满了三个世界；大战爆发之时，两个已经人烟充盈，第三个还在开拓之中。行星际战争绝不是一场旷日持久的消耗。凡是进步到拥有行星际航线的人民，其科学都发达得容不下任何旷日持久之战。塞尔托（Selto）宣了战，先出了手。他们进攻并摧毁了当时奥托尔最大的城市。奥托尔人的战舰把他们逐退，转而攻打塞尔托最大的城市。两千万个智慧，两千万条性命，每一条都有自己的目标、希望、热爱与奋斗——四天之内，同归寂灭。
 

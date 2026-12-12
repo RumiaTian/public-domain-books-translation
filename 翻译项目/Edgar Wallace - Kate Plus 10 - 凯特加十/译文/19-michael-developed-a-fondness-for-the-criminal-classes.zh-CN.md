@@ -134,8 +134,9 @@ He recalled the uncanny sound which had then excited his curiosity.
 “But I haven’t a criminal mind,” she protested; “it is a game, a sort of highly complicated jigsaw puzzle. Do you ever read detective stories?”
 
 ===Chinese===
+
 “没错。”她点头。
-“火车只开进隧道，没有再往前，随后退到一条侧线上。格雷戈里先生的意大利工人早已候着，把摔落的缓冲器装了回去——其余的你都知道了。缓冲器后面的窟窿和那层绿色的浮垢——我猜是你的主意吧。”
+“火车只开进隧道，没有再往前，随后退到一条侧线上。格雷戈里先生的意大利工人早已候着，把先前撤下的车挡装了回去——其余的你都知道了。车挡后面的窟窿和那层绿色的浮垢——我猜是你的主意吧。”
 “够妙的吧？你看见我做的铁锈没有？”
 “幸好你年纪轻轻就要死了，凯特，”他说，“你天生一副犯罪头脑。”
 “我才没有犯罪头脑，”她抗议道，“这是游戏，一种复杂透顶的拼图。你读侦探小说吗？”
@@ -162,11 +163,12 @@ Her thoughts had gone back to the approaching end.
 “It was Gregori’s idea,” she said; “he had the hole filled in today and the buffer taken down. He thought it might be useful to let the engine run on to the main line and block it. That is, if we had word that they were sending a lot of police down to search this part of the country.”
 
 ===Chinese===
+
 她犹豫了。
 “我不知道那是什么，”她摇着头说，“是我在这个世界上遇见一个男人时生出的一种怪感觉。一种让我心头结冰、浑身发抖的感觉。就这么回事，迈克——你说他们会怎么下手？”
 她的思绪又转回了那步步逼近的结局。
 “天知道，”迈克尔说，“我没工夫想这个。我在想别的事。他们为什么让那台机车一直烧着汽？”他问。
-“那是格雷戈里先生的主意，”她说，“他今天叫人把窟窿填平了，把缓冲器也拆了下来。他想，要是得到风声，说他们要派大批警察下来搜这一带，就让机车冲上正线把铁路堵住，兴许派得上用场。”
+“那是格雷戈里先生的主意，”她说，“他今天叫人把窟窿填平了，把车挡也拆了下来。他想，要是得到风声，说他们要派大批警察下来搜这一带，就让机车冲上正线把铁路堵住，兴许派得上用场。”
 
 ===Original===
 “Here they are,” said Michael; “help me to sit up.”
@@ -239,8 +241,9 @@ The man slipped a weapon into his hand. They made their way softly back through 
 “Open, in the name of the law,” said Michael.
 
 ===Chinese===
+
 “你带左轮枪了吗？”上司问。
-那人把一支枪塞进他手里。两人轻手轻脚地折回机车仍在冒烟的机棚，穿过办公室的小铁门。屋里空荡荡的，只有桌子底下躺着一具蒙布的身形。屋里还有第二道门。迈克尔试了试，锁着。他听见人声，便敲了敲门。
+那人把一支枪塞进他手里。他们轻手轻脚地折回机车仍在冒烟的机棚，穿过办公室的小铁门。屋里空荡荡的，只有桌子底下躺着一具蒙布的身形。屋里还有第二道门。迈克尔试了试，锁着。他听见人声，便敲了敲门。
 “谁在那儿？”格雷戈里先生问。
 “开门。”迈克尔说。
 “谁在那儿？”格雷戈里先生又厉声喝问。
@@ -255,11 +258,12 @@ As his feet crossed the foothold a bullet struck the steel door and ricochetted 
 Michael flew the length of the shed and arrived at the outer gates in time to see the engine disappearing round the edge of the bluff. Barr was at his side and the two men stood helpless, as their enemies gradually receded into the grey dusk.
 
 ===Chinese===
+
 他听见一阵脚步拖沓声和一句咒骂，便端着手枪站在门口等，可门没有开。陡然间，一片死寂。
 “这儿还有别的出口吗？”
 “有一道门通到停机车的那间机棚。”姑娘说。她脸色煞白，浑身发抖……桌子底下那具蒙布的尸身，成了压垮她的最后一根稻草。
 迈克尔冲进机棚，但已经太迟了。
-他刚跨过立足处，一颗子弹就打在铁门上，弹上屋顶。借着油炬昏暗的光，他看见马尔伯里先生和斯托克马尔正把不省人事的加龙医生往机车驾驶室里拖。他连开两枪，坎宁安先生打了个趔趄，还是被拽进了驾驶室。紧接着，机车发出一声震彻整座厂房的巨大“嚓呼！”，朝紧闭的大门开动起来。它在仅有的十几码路上越跑越快，随即轰然撞上大门，门板碎裂，四散横飞。
+他刚跨过门槛，一颗子弹就打在铁门上，弹上屋顶。借着油炬昏暗的光，他看见马尔伯里先生和斯托克马尔正把不省人事的加龙医生往机车驾驶室里拖。他连开两枪，坎宁安先生打了个趔趄，还是被拽进了驾驶室。紧接着，机车发出一声震彻整座厂房的巨大“嚓呼！”，朝紧闭的大门开动起来。它在仅有的十几码路上越跑越快，随即轰然撞上大门，门板碎裂，四散横飞。
 迈克尔一路飞奔穿过机棚，赶到外头大门时，恰好看见机车绕着峭壁边缘消失不见。巴尔已到他身旁，两人束手无策地站着，眼睁睁看着敌人渐渐退入灰蒙蒙的暮色。
 
 ===Original===
@@ -298,8 +302,9 @@ He did not know till an hour later that running at full speed the Atlantic had d
 “Kate Westhanger is no more,” said Michael gravely, and he spoke the truth for Kate Pretherston was at that moment on her way to France, where her husband intended joining her just as soon as his resignation was accepted.
 
 ===Chinese===
+
 “机车出事了。”他说。
-直到一小时后他才知道：全速行驶的“大西洋”号一头撞上了一列下行货车，他望见的那片烈焰，是倾覆的“大西洋”号在垂死挣扎中撞破的油罐燃起的大火。
+直到一小时后他才知道：全速行驶的“大西洋”式机车一头撞上了一列下行货车，他望见的那片烈焰，是倾覆的“大西洋”式机车在垂死挣扎中撞破的油罐燃起的大火。
 ---
 “我们连一个人都没认出来，”T. B. 说，“你觉得凯特·韦斯特汉杰跟他们在一块儿吗？”
 “凯特·韦斯特汉杰已经不存在了。”迈克尔正色道。他说的是实话，因为凯特·普雷瑟斯顿此刻正在赴法途中，只等辞呈一获批准，她丈夫就去与她会合。

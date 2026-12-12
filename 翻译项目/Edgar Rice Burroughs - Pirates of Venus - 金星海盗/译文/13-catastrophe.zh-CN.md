@@ -5,8 +5,9 @@ At the same moment that the ongyan, Moosko, ordered his soldiers to repel any at
 The *Yan*, whose name was now discernible across her stern, was much faster than Kiron had led me to believe; but the *Sofal* was exceptionally speedy, and it soon became obvious to all that the other ship could not escape her. Slowly we regained the distance that we had lost in the first, unexpected spurt of the *Yan*; slowly but surely we were closing up on her. Then the captain of the *Yan* did just what I should have done had I been in his place; he kept the *Sofal* always directly astern of him and opened fire on us with his after tower gun and with a gun similarly placed in the stern on the lower deck. The maneuver was tactically faultless, since it greatly reduced the number of guns that we could bring into play without changing our course, and was the only one that might offer him any hope of escape.
 
 ===Chinese===
+
 翁扬穆斯科下令兵丁击退任何登船之举的同一刻，那船船长下令全速前进、舵打右舷。船身一偏，冲了出去要逃。我当然可以将它击沉，可它沉在海底对我毫无用处；于是我吩咐身边的号手向塔上的军官吹响全速前进的号令，追击便开始了。
-那艘『扬号』（Yan）——此刻隔着它的船尾已能辨出它的名字——比基隆让我以为的要快得多；可『索法尔号』也是出奇地迅捷，众人很快便看清对方逃不掉。我们慢慢追回了『扬号』起初那一下出其不意的猛冲所拉开的距离；缓慢而稳妥地，我们正逼近它。随后『扬号』船长所做的，正是我若处在他的位置也会做的：他让『索法尔号』始终正对自己船尾，用其后塔炮与下层甲板船尾一尊同样的炮朝我们开火。这一招在战术上无懈可击，因为它大大减少了我方在不改航向的前提下能投入的火炮数量，也是唯一一招或许能给他一线逃生之望的。
+那艘「扬号」（Yan）——此刻隔着它的船尾已能辨出它的名字——比基隆让我以为的要快得多；可「索法尔号」也是出奇地迅捷，众人很快便看清对方逃不掉。我们慢慢追回了「扬号」起初那一下出其不意的猛冲所拉开的距离；缓慢而稳妥地，我们正逼近它。随后「扬号」船长所做的，正是我若处在他的位置也会做的：他让「索法尔号」始终正对自己船尾，用其后塔炮与下层甲板船尾一尊同样的炮朝我们开火。这一招在战术上无懈可击，因为它大大减少了我方在不改航向的前提下能投入的火炮数量，也是唯一一招或许能给他一线逃生之望的。
 
 ===Original===
 There was something eery in the sound of that first heavy Amtorian gun that I had heard. I saw nothing, neither smoke nor flame; there was only a loud staccato roar more reminiscent of machine gun fire than of any other sound. At first there was no other effect; then I saw a piece of our starboard rail go and two of my men fall to the deck.
@@ -14,17 +15,19 @@ By this time our bow gun was in action. We were in the swell of the *Yan*’s wa
 I ran to the bow to direct the fire of the gun there, and a moment later we had the satisfaction of seeing the crew of one of the *Yan*’s guns crumple to the deck man by man, as our gunner got his sights on them and mowed them down.
 
 ===Chinese===
+
 我所听到的头一记阿姆托重型火炮的声响，颇有几分诡异。我什么也看不见，既无烟也无焰；只有一声响亮的短促轰鸣，比起别的声音，更像机枪的连发。起初并无别的后果；随后我见我船右舷栏杆被打飞一段，两个手下栽倒在甲板上。
-此时我船的船首炮也已开火。我们正处在『扬号』尾流的涌浪中，难以瞄准。两船以全速竞驶；『索法尔号』的船首向两侧远远溅起白浪与水沫；『扬号』尾流处海水沸腾，一股我们斜迎着的重涌使两船不住颠簸。追击与厮杀的激荡在众人血里燃烧，盖过一切的，是那大炮毒蛇般的嘎嘎声。
-我奔到船首去指挥那里的炮位，片刻之后，我们便得了那满意的一幕——我方炮手瞄准了『扬号』一尊炮的炮手，把他们一个接一个地扫倒在甲板上。
+此时我船的船首炮也已开火。我们正处在「扬号」尾流的涌浪中，难以瞄准。两船以全速竞驶；「索法尔号」的船首向两侧远远溅起白浪与水沫；「扬号」尾流处海水沸腾，一股我们斜迎着的重涌使两船不住颠簸。追击与厮杀的激荡在众人血里燃烧，盖过一切的，是那大炮毒蛇般的嘎嘎声。
+我奔到船首去指挥那里的炮位，片刻之后，我们便得了那满意的一幕——我方炮手瞄准了「扬号」一尊炮的炮手，把他们一个接一个地扫倒在甲板上。
 
 ===Original===
 The *Sofal* was gaining rapidly upon the *Yan*, and our guns were concentrating on the tower gun and the tower of the enemy. The ongyan had long since disappeared from the upper deck, having doubtlessly sought safety in a less exposed part of the ship, and in fact there were only two men left alive upon the tower deck where he had stood beside the captain; these were two of the crew of the gun that was giving us most trouble.
 I did not understand at the time why the guns of neither ship were more effective. I knew that the T-ray was supposedly highly destructive, and so I could not understand why neither ship had been demolished or sunk; but that was because I had not yet learned that all the vital parts of the ships were protected by a thin armor of the same metal of which the large guns were composed, the only substance at all impervious to the T-ray. Had this not been true, our fire would have long since put the *Yan* out of commission, as our T-rays, directed upon her after tower gun, would have passed on through the tower, killing the men at the controls and destroying the controls themselves. Eventually this would have happened, but it would have been necessary first to have destroyed the protective armor of the tower.
 
 ===Chinese===
-『索法尔号』正迅速追近『扬号』，我们的炮火集中于敌方的塔炮与塔楼。那翁扬早从上层甲板消失了，想必是到船上不那么暴露之处求安全去了；事实上，他曾立于船长身侧的那座塔台上，活人只剩下两个——他们是给我们添麻烦最大的那门炮的炮手，仅余的两个。
-当时我不明白，为何两船的炮火都不见多大成效。我知 T 射线（T-ray）按理该是极具破坏力的，故而不明白为何两船都未被击毁或击沉；可那是因为我尚不知，两船所有要害之处都覆有一层薄甲，由与大炮相同的那种金属制成——那是唯一一种 T 射线无法穿透的物质。若非如此，我方的炮火早已令『扬号』瘫痪，因为我们射向其后塔炮的 T 射线，会一路穿过塔楼，杀死操纵器旁的人、毁掉操纵器本身。这事终究会发生，但须得先毁掉塔楼那层防护甲才行。
+
+「索法尔号」正迅速追近「扬号」，我们的炮火集中于敌方的塔炮与塔楼。那翁扬早从上层甲板消失了，想必是到船上不那么暴露之处求安全去了；事实上，他曾立于船长身侧的那座塔台上，活人只剩下两个——他们是给我们添麻烦最大的那门炮的炮手，仅余的两个。
+当时我不明白，为何两船的炮火都不见多大成效。我知 T 射线（T-ray）按理该是极具破坏力的，故而不明白为何两船都未被击毁或击沉；可那是因为我尚不知，两船所有要害之处都覆有一层薄甲，由与大炮相同的那种金属制成——那是唯一一种 T 射线无法穿透的物质。若非如此，我方的炮火早已令「扬号」瘫痪，因为我们射向其后塔炮的 T 射线，会一路穿过塔楼，杀死操纵器旁的人、毁掉操纵器本身。这事终究会发生，但须得先毁掉塔楼那层防护甲才行。
 
 ===Original===
 At last we succeeded in silencing the remaining gun, but if we were to draw up alongside the *Yan* we must expose ourselves to the fire of other guns located on her main deck and the forward end of the tower. We had already suffered some losses, and I knew that we must certainly expect a great many more if we put ourselves in range of those other guns; but there seemed no other alternative than to abandon the chase entirely, and that I had no mind to do.
@@ -32,9 +35,10 @@ Giving orders to draw up along her port side, I directed the fire of the bow gun
 We had suffered a number of casualties, but our losses were nothing compared to those of the *Yan*, whose decks were now strewn with dead and dying men. Her plight was hopeless, and her commander must at last have realized it, for now he gave the signal of surrender and stopped his engines. A few minutes later we were alongside and our boarding party had clambered over her rail.
 
 ===Chinese===
-我们终于压制了剩下那门炮，可若要驶到与『扬号』并肩之处，便须将自己暴露于它主甲板及塔楼前端的其余炮火之下。我方已有损失，我知一旦进入那些炮的射程，必还要折损许多；可除了彻底放弃追击，似无别的选择，而这我无心去做。
-我下令沿它左舷靠近，指挥船首炮沿着它的栏杆射击——我们靠近时，便可逐一扫过它左舷的各炮；又下令我方右舷各炮依次在进入『扬号』炮火射程时照样开火。于是，我们一边靠拢、缩短两船距离，一边对这条倒霉的船倾泻着稳定而连绵的炮火。
-我们已折损了一些人，但与『扬号』相比简直不值一提——它甲板上此刻横七竖八尽是死的与将死之人。它处境无望，其指挥官到底也必明白了这一点，因为此刻他发出了投降的信号，停了机。几分钟后我们便靠到它身侧，登船队翻过了它的栏杆。
+
+我们终于压制了剩下那门炮，可若要驶到与「扬号」并肩之处，便须将自己暴露于它主甲板及塔楼前端的其余炮火之下。我方已有损失，我知一旦进入那些炮的射程，必还要折损许多；可除了彻底放弃追击，似无别的选择，而这我无心去做。
+我下令沿它左舷靠近，指挥船首炮沿着它的栏杆射击——我们靠近时，便可逐一扫过它左舷的各炮；又下令我方右舷各炮依次在进入「扬号」炮火射程时照样开火。于是，我们一边靠拢、缩短两船距离，一边对这条倒霉的船倾泻着稳定而连绵的炮火。
+我们已折损了一些人，但与「扬号」相比简直不值一提——它甲板上此刻横七竖八尽是死的与将死之人。它处境无望，其指挥官到底也必明白了这一点，因为此刻他发出了投降的信号，停了机。几分钟后我们便靠到它身侧，登船队翻过了它的栏杆。
 
 ===Original===
 As Kamlot and I stood watching these men who were being led by Kiron to take possession of the prize and bring certain prisoners aboard the *Sofal*, I could not but speculate upon what their answer was to be to my challenge for leadership. I knew that their freedom from the constant menace of their tyrannical masters was so new to them that they might well be expected to commit excesses, and I dreaded the result, for I had determined to make an example of any men who disobeyed me, though I fell in the attempt. I saw the majority of them spread over the deck under the command of the great Zog, while Kiron led a smaller detachment to the upper decks in search of the captain and the ongyan.
@@ -42,9 +46,10 @@ Fully five minutes must have elapsed before I saw my lieutenant emerge from the 
 Kamlot breathed a sigh of relief as the two men clambered over the rail of the *Sofal* and approached us. “I think that our lives hung in the balance then, quite as much as theirs,” he said, and I agreed with him, for if my men had started killing aboard the *Yan* in defiance of my orders, they would have had to kill me and those loyal to me to protect their own lives.
 
 ===Chinese===
-卡姆洛特和我站着看这些人——由基隆领着，去接收战利品、并把若干俘虏带上『索法尔号』——我不禁揣度，他们对我夺首领之位的挑战将作何应答。我知他们摆脱暴虐主子的持续威胁才不久，难保不会做出过分之事，而我对后果忧心忡忡，因我已铁了心：谁违我令，便拿谁儆百，纵我因此殒命亦在所不惜。我见他们大半在魁伟的佐格率领下散布甲板各处，基隆则领一小队往上层去寻船长与那翁扬。
-足有五分钟，我才看见我的副手从『扬号』塔楼里押着两个俘虏出来。他沿升降口下、穿过主甲板朝『索法尔号』走来，我那一百号海盗默默地望着他们。他们经过时，无一只手朝他们抬起。
-那两人翻过『索法尔号』栏杆朝我们走来，卡姆洛特松了一口气。「我想方才我们性命悬于一线，与他们也并无二致。」他说，我赞同他——因我的人若违我之命在『扬号』上动手杀人，便须连我、连同忠于我的人一并杀了，才能保住他们自己的性命。
+
+卡姆洛特和我站着看这些人——由基隆领着，去接收战利品、并把若干俘虏带上「索法尔号」——我不禁揣度，他们对我夺首领之位的挑战将作何应答。我知他们摆脱暴虐主子的持续威胁才不久，难保不会做出过分之事，而我对后果忧心忡忡，因我已铁了心：谁违我令，便拿谁儆百，纵我因此殒命亦在所不惜。我见他们大半在魁伟的佐格率领下散布甲板各处，基隆则领一小队往上层去寻船长与那翁扬。
+足有五分钟，我才看见我的副手从「扬号」塔楼里押着两个俘虏出来。他沿升降口下、穿过主甲板朝「索法尔号」走来，我那一百号海盗默默地望着他们。他们经过时，无一只手朝他们抬起。
+那两人翻过「索法尔号」栏杆朝我们走来，卡姆洛特松了一口气。「我想方才我们性命悬于一线，与他们也并无二致。」他说，我赞同他——因我的人若违我之命在「扬号」上动手杀人，便须连我、连同忠于我的人一并杀了，才能保住他们自己的性命。
 
 ===Original===
 The *ongyan* was still blustering when they were halted in front of me, but the captain was awed. There was something about the whole incident that mystified him, and when he got close enough to me to see the color of my hair and eyes, I could see that he was dumbfounded.
@@ -64,19 +69,21 @@ Moosko I retained as a hostage in the event that we should ever need one; he was
 The Vepajan women captives we had rescued from the *Sovong*, together with our own officers who were also quartered on the second deck, left me no vacant cabin in which to put Moosko, and I did not wish to confine him below deck in the hole reserved for common prisoners.
 
 ===Chinese===
+
 「可否见告，」他问，「你是何人，挂的何旗？」
 「眼下我是韦帕贾人，」我答，「但我们挂的是自家的旗。我们所为，无一国担其责；我们也对任何一国不负其责。」
-征用『扬号』船员为劳力，卡姆洛特、基隆、甘福尔与佐格在天黑前把它所有兵器、我们要的口粮、以及货物中最值钱又不甚笨重的部分，尽数搬到了『索法尔号』上。我们随即将它的火炮抛进海里，放它自去。
+征用「扬号」船员为劳力，卡姆洛特、基隆、甘福尔与佐格在天黑前把它所有兵器、我们要的口粮、以及货物中最值钱又不甚笨重的部分，尽数搬到了「索法尔号」上。我们随即将它的火炮抛进海里，放它自去。
 穆斯科我留作人质，以备日后或有所需；他暂被看守在主甲板上，待我定夺如何处置。
-我们从『索翁号』救回的韦帕贾女俘，连同我方军官——他们也住在第二层甲板——使我再无一间空舱可安置穆斯科，而我又不愿把他关到底舱那专留寻常囚犯的黑洞里去。
+我们从「索翁号」救回的韦帕贾女俘，连同我方军官——他们也住在第二层甲板——使我再无一间空舱可安置穆斯科，而我又不愿把他关到底舱那专留寻常囚犯的黑洞里去。
 
 ===Original===
 I chanced to mention the matter to Kamlot in the presence of Vilor, when the latter immediately suggested that he would share his own small cabin with Moosko and be responsible for him. As this seemed an easy solution of the problem, I ordered Moosko turned over to Vilor, who took him at once to his cabin.
 The pursuit of the *Yan* had taken us off our course, and now, as we headed once more toward Vepaja, a dark land mass was dimly visible to starboard. I could not but wonder what mysteries lay beyond that shadowy coast line, what strange beasts and men inhabited that terra incognita that stretched away into Strabol and the unexplored equatorial regions of Venus. To partially satisfy my curiosity, I went to the chart room, and after determining our position as accurately as I could by dead reckoning, I discovered that we were off the shore of Noobol. I remembered having heard Danus mention this country, but I could not recall what he had told me about it.
 
 ===Chinese===
+
 我恰在维洛尔面前对卡姆洛特提起这事，维洛尔立时自请与他那间小舱分给穆斯科同住，并负责看管他。这看来是个轻易的解决办法，我便命把穆斯科交给维洛尔，维洛尔即刻把他带回自己舱中。
-追击『扬号』使我们偏离了航向，如今我们重又驶向韦帕贾，右舷方向隐约可见一团黝黑陆地。我不禁纳罕，那片朦胧海岸之外藏着怎样的奥秘，那片一直延伸进斯特拉博尔、延伸进金星未探赤道地带的未知之地，又栖居着何等怪异的兽与人。为稍餍我的好奇，我进了海图室，凭航迹推算尽可能准确地定了我们的位置，发觉我们正驶在努博尔（Noobol）的海岸外。我记得听达努斯提过这个国度，却记不起他说了些什么。
+追击「扬号」使我们偏离了航向，如今我们重又驶向韦帕贾，右舷方向隐约可见一团黝黑陆地。我不禁纳罕，那片朦胧海岸之外藏着怎样的奥秘，那片一直延伸进斯特拉博尔、延伸进金星未探赤道地带的未知之地，又栖居着何等怪异的兽与人。为稍餍我的好奇，我进了海图室，凭航迹推算尽可能准确地定了我们的位置，发觉我们正驶在努博尔（Noobol）的海岸外。我记得听达努斯提过这个国度，却记不起他说了些什么。
 
 ===Original===
 Lured by imaginings, I went out onto the tower deck and stood alone, looking out across the faintly illuminated nocturnal waters of Amtor toward mysterious Noobol. The wind had risen to almost the proportions of a gale, the first that I had encountered since my coming to the Shepherd’s Star; heavy seas were commencing to run, but I had every confidence in the ship and in the ability of my officers to navigate her under any circumstances; so I was not perturbed by the increasing violence of the storm. It occurred to me though that the women aboard might be frightened, and my thoughts, which were seldom absent from her for long, returned to Duare. Perhaps she was frightened!
@@ -91,7 +98,8 @@ There was a moment’s silence following my signal, and then Vilor bade me enter
 “Your quarters are forward,” I said to the *angan*; “you do not belong here.”
 
 ===Chinese===
-我的口哨之后是一阵短暂的静默，随后维洛尔请我进去。我一踏进舱房，便惊见一个安甘（angan）与穆斯科、维洛尔同坐。维洛尔的窘态是明摆着的；穆斯科显得局促，那鸟人则一脸惊惶。他们的失措并不叫我意外，因优等种族之成员与克兰甘（klangan）社交往来，本非习俗所容。可他们若窘，我却不窘，我更倾向于一腔怒火。韦帕贾人在『索法尔号』上的地位微妙。我们人数寥寥，我们的尊位全仗在索拉人心中唤起并维系那份敬意——他们是我们这一伙的多数，又视韦帕贾人为上等人，尽管他们的头领极力向他们灌输人人平等之说。
+
+我的口哨之后是一阵短暂的静默，随后维洛尔请我进去。我一踏进舱房，便惊见一个安甘（angan）与穆斯科、维洛尔同坐。维洛尔的窘态是明摆着的；穆斯科显得局促，那鸟人则一脸惊惶。他们的失措并不叫我意外，因优等种族之成员与克兰甘（klangan）社交往来，本非习俗所容。可他们若窘，我却不窘，我更倾向于一腔怒火。韦帕贾人在「索法尔号」上的地位微妙。我们人数寥寥，我们的尊位全仗在索拉人心中唤起并维系那份敬意——他们是我们这一伙的多数，又视韦帕贾人为上等人，尽管他们的头领极力向他们灌输人人平等之说。
 「你的住处在前面，」我对那安甘说，「你不属于这里。」
 
 ===Original===
@@ -145,8 +153,9 @@ I lay awake for a long time after I went to bed, thinking of Duare, recalling al
 The storm increased to such terrific fury during the night that the screeching of the wind and the wild plunging of the *Sofal* awakened me just before dawn. Arising immediately, I went on deck, where the wind almost carried me away. Great waves lifted the *Sofal* on high, only to plunge her the next moment into watery abysses. The ship was pitching violently; occasionally a huge wave broke across her bow and flooded the main deck; across her starboard quarter loomed a great land mass that seemed perilously close. The situation appeared fraught with danger.
 
 ===Chinese===
+
 上床之后我睁着眼躺了许久，想着杜阿雷，回想你我之间曾发生的一切。我在她那句「我不可听！」的喊声里，听出了隐微之意。我为这样的事实而欣喜：她曾一次拒绝把我交付旁人取我性命，又一次拒绝亲手杀我。她那句「我下不了手」在我耳畔回响，几乎像是一份爱的剖白。我的理智告诉我，我已彻底疯了，可我把这疯狂拥在怀里，竟觉其乐无穷。
-夜里风暴愈演愈烈，到了骇人的地步，风的尖啸与『索法尔号』的疯狂颠簸在黎明前将我惊醒。我立即起身上了甲板，那风几乎要把我卷走。巨浪把『索法尔号』高高托起，下一刻又把它掼入水的深渊。船剧烈地颠簸着；偶有一道巨浪越过船首、漫过主甲板；右舷后方矗立着一大片陆地，近得令人心惊。这局面看来危机四伏。
+夜里风暴愈演愈烈，到了骇人的地步，风的尖啸与「索法尔号」的疯狂颠簸在黎明前将我惊醒。我立即起身上了甲板，那风几乎要把我卷走。巨浪把「索法尔号」高高托起，下一刻又把它掼入水的深渊。船剧烈地颠簸着；偶有一道巨浪越过船首、漫过主甲板；右舷后方矗立着一大片陆地，近得令人心惊。这局面看来危机四伏。
 
 ===Original===
 I entered the control room and found both Honan and Gamfor with the helmsman. They were worried because of our proximity to land. Should either the engines or the steering device fail, we must inevitably be driven ashore. I told them to remain where they were, and then I went down to the second deck house to arouse Kiron, Kamlot, and Zog.
@@ -154,8 +163,9 @@ As I turned aft from the foot of the companionway on the second deck, I noticed 
 Something, I do not know what, aroused my suspicion that all was not right far more definitely than the rather unimportant fact that the door to her outer cabin was unlatched. Stepping quickly inside, I uncovered the light and glanced quickly about the room. There was nothing amiss except, perhaps, the fact that the door to the inner cabin where she slept was also open and swinging on its hinges. I was sure that no one could be sleeping in there while both those doors were swinging and banging. It was possible, of course, that Duare was too frightened to get up and close them.
 
 ===Chinese===
+
 我进了操纵室，见霍南与甘福尔都在舵手身边。他们因离陆地太近而忧心。机器或舵装置只要失灵一件，我们必被冲上岸去无疑。我让他们守在原地，便下到第二层舱房去叫基隆、卡姆洛特和佐格。
-我在第二层升降口脚下转身朝后走时，注意到维洛尔舱门随船的每一次摇晃而开合；可我当时未把这事故在心上，便过去唤醒其他副手。唤醒之后，我继续朝杜阿雷的舱房去，怕她若已醒，会被船的颠簸与风的尖啸吓到。出乎我意料，她的门也正在合页上晃荡。
+我在第二层升降口脚下转身朝后走时，注意到维洛尔舱门随船的每一次摇晃而开合；可我当时未把这事放在心上，便过去唤醒其他副手。唤醒之后，我继续朝杜阿雷的舱房去，怕她若已醒，会被船的颠簸与风的尖啸吓到。出乎我意料，她的门也正在合页上晃荡。
 某种东西——我不知是什么——叫我疑心大事不妙，比她外舱门未闩这一无关紧要的事实更为确定地唤起了我的疑心。我快步踏入，点亮灯，飞快环视屋内。一切都无异样，只除开——也许——她睡觉的内间那扇门也开着、也在合页上晃。我确信这两扇门晃着、砰砰作响之时，无人能在里头安睡。当然，杜阿雷也许吓得太厉害，起不来关门。
 
 ===Original===
@@ -176,9 +186,10 @@ Zog and Kiron were emerging from their cabins as I came from Kamlot’s. I told 
 As the men left to obey my instructions, I recalled the coincidence of the two cabin doors swinging wide—Duare’s and Vilor’s. I could not imagine what relation either fact had to the other, but I was investigating everything, whether it was of a suspicious nature or not; so I ran quickly to Vilor’s cabin, and the moment that I uncovered the light I saw that both Vilor and Moosko were missing. But where were they? No man could have left the *Sofal* in that storm and lived, even could he have launched a boat, which would have been impossible of accomplishment, even in fair weather, without detection.
 
 ===Chinese===
+
 我从卡姆洛特舱里出来时，佐格与基隆正从自己舱里现身。我把发现告诉他们，下令开始搜寻；随后我唤住一名值更的，派他上桅斗去问瞭望。我要知道瞭望在值更期间可曾见船上发生什么异事——因从他那高处，他能俯瞰整条船。
 「把所有人都召集起来，」我对卡姆洛特说，「核点船上每一个人；搜遍船上每一寸。」
-众人离去执行命令之时，我想起两扇舱门同时大敞这桩巧合——杜阿雷的与维洛尔的。我想象不出这两件事彼此有何干系，可我什么都查，不论其是否可疑；于是我快步奔到维洛尔舱中，点亮灯的那一刻，我便看见维洛尔与穆斯科都不见了。可他们在哪里？这样的大风暴中，无人能离了『索法尔号』还活得了，即便他能放得下一只小艇——而放小艇这事，即便在好天气里也休想不被人察觉。
+众人离去执行命令之时，我想起两扇舱门同时大敞这桩巧合——杜阿雷的与维洛尔的。我想象不出这两件事彼此有何干系，可我什么都查，不论其是否可疑；于是我快步奔到维洛尔舱中，点亮灯的那一刻，我便看见维洛尔与穆斯科都不见了。可他们在哪里？这样的大风暴中，无人能离了「索法尔号」还活得了，即便他能放得下一只小艇——而放小艇这事，即便在好天气里也休想不被人察觉。
 
 ===Original===
 Coming from Vilor’s cabin, I summoned a sailor and dispatched him to inform Kamlot that Vilor and Moosko were missing from their cabin and direct him to send them to me as soon as he located them; then I returned to the quarters of the Vepajan women for the purpose of questioning them more carefully.

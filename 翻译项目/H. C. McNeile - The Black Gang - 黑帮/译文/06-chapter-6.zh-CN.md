@@ -86,7 +86,7 @@ And once more the journalist passed on.
 
 他朝格雷斯顿那几座巨大炼钢炉的赤红橙黄的火光一指，那火光在傍晚的天空映衬下烧得正凶。
 
-「嘿，要是我跟我这帮兄弟哪天逮住那帮人的头目，或者跟他们沾边的什么人，他们就活着进那些炉子里去。」
+「嘿，要是我跟我这帮兄弟哪天逮住那帮人的首领，或者跟他们沾边的什么人，他们就活着进那些炉子里去。」
 
 「闭嘴，你这该死的蠢货！」另外有一个叫道。
 
@@ -138,7 +138,7 @@ The document ran as follows:
 
 （签名）
 
-					**帮主。**」
+					**黑帮首领。**」
 
 ===Original===
 The reception of this remarkable document was mixed. On the strength of the first sentence Mr. Day’s price rose to two pints; but it was the rest of the communication which aroused public interest. For the first time some tangible reason had been advanced to account for the presence of the three bound men and their masked captors in the power-station at Greystones. Inquiries revealed the fact that all three of them were men educated above the average, and of very advanced Socialistic views. And to that extent the document seemed credible. But it was the concluding sentences that baffled the public.

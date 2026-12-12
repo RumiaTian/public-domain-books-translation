@@ -4,7 +4,7 @@
 While Byner was pursuing his investigations in the neighbourhood of the Green Man, Collingwood was out at Normandale Grange, discussing certain matters with Nesta Mallathorpe. He had not only thought long and deeply over his conversation with Cobcroft the previous evening, but had begun to think about the crucial point of the clerk’s story as soon as he spoke in the morning, and the result of his meditations was that he rose early, intercepted Cobcroft before he started for Mallathorpe’s Mill and asked his permission to retell the story to Miss Mallathorpe. Cobcroft raised no objection, and when Collingwood had been to his chambers and seen his letters, he chartered a car and rode out to Normandale where he told Nesta of what he had learned and of his own conclusions. And Nesta, having listened carefully to all he had to tell, put a direct question to him.
 
 ===Chinese===
-拜纳在‘绿人’酒馆左近一路查访的当口，科林伍德则出了城，在诺曼代尔庄园同妮斯塔·马拉索普商谈几桩事情。头天傍晚同科布克罗夫特的那番谈话，他不但想了很久、想得很深；而且那位职员第二天清早刚一开口，他就开始琢磨起这故事的关键一节来了。反复思量的结果是：他一早起身，赶在科布克罗夫特动身去马拉索普工厂之前把他截住，求他应允，把这段故事转述给马拉索普小姐听。科布克罗夫特没有异议。科林伍德先去自己的事务室看过信件，便雇了一辆汽车，乘车出城到了诺曼代尔，把自己探听得来的事、连同自家的结论，一五一十讲给妮斯塔听。妮斯塔仔仔细细听罢他要讲的一切，向他提了一个直截了当的问题。
+拜纳在“绿人”酒馆左近一路查访的当口，科林伍德则出了城，在诺曼代尔庄园同妮斯塔·马拉索普商谈几桩事情。头天傍晚同科布克罗夫特的那番谈话，他不但想了很久、想得很深；而且那位职员第二天清早刚一开口，他就开始琢磨起这故事的关键一节来了。反复思量的结果是：他一早起身，赶在科布克罗夫特动身去马拉索普工厂之前把他截住，求他应允，把这段故事转述给马拉索普小姐听。科布克罗夫特没有异议。科林伍德先去自己的事务室看过信件，便雇了一辆汽车，乘车出城到了诺曼代尔，把自己探听得来的事、连同自家的结论，一五一十讲给妮斯塔听。妮斯塔仔仔细细听罢他要讲的一切，向他提了一个直截了当的问题。
 
 ===Original===
 “You think this document which Pratt told me he holds is my late uncle’s will?” she said. “What do you suppose its terms to be?”
@@ -88,7 +88,7 @@ Collingwood knew what she was thinking of﻿—her mind was still uneasy about P
 Eldrick was already waiting when Collingwood reached his chambers: Byner came there a few moments later. Within half an hour the barrister had told his story of Cobcroft, and the inquiry agent his of his visit to the Green Man and the quarries. And the solicitor listened quietly and attentively to both, and in the end turned to Collingwood.
 
 ===Chinese===
-科林伍德回到事务室时，埃尔德里克已在候着；不多几分钟，拜纳也到了。不到半个钟头，出庭律师讲完了科布克罗夫特那段事，征信代理人也讲完了走访‘绿人’酒馆和采石场的经过。这位事务律师静静细细听罢两人所讲，末了转向科林伍德。
+科林伍德回到事务室时，埃尔德里克已在候着；不多几分钟，拜纳也到了。不到半个钟头，出庭律师讲完了科布克罗夫特那段事，征信代理人也讲完了走访“绿人”酒馆和采石场的经过。这位事务律师静静细细听罢两人所讲，末了转向科林伍德。
 
 ===Original===
 “I’ll withdraw my opinion about the nature of the document which Pratt got hold of,” he said. “What he’s got is what you think﻿—John Mallathorpe’s will!”

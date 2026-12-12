@@ -1,3 +1,5 @@
+## XXV / 第二十五章
+
 ===Original===
 On Thursday afternoon, Emanuel Legge came out of the elevator at the Highlow Club, and, with a curt nod to Stevens, walked up the heavily carpeted corridor, unlocked the door of his tiny office and went in. For half an hour he sat before his desk, his hands clasped on the blotting-pad before him, motionless, his mind completely occupied by his thoughts. At last he opened his desk, pressed a bell by his side, and he had hardly taken his fingers from the push when the head waiter of the establishment, a tall, unpleasant-looking Italian, came in.
 
@@ -14,19 +16,19 @@ He peered at the waiter, his teeth showing in a smile.
 "The lady is not coming?" asked Fernando.
 
 ===Chinese===
-"费尔南多（Fernando），今晚晚餐的安排都妥当了吗？"
-"妥当了，"那人说。
-"最好的酒，嗯？店里最好的？"
+「费尔南多（Fernando），今晚晚餐的安排都妥当了吗？」
+「妥当了，」那人说。
+「最好的酒，嗯？店里最好的？」
 他眯着眼睛打量着侍者，咧嘴一笑露出牙齿。
-"最好的，"费尔南多干脆地答道。
-"一共四个人：我、弗洛伊德少校（Major Floyd）、约翰尼·格雷先生（Johnny Gray）和彼得·凯恩（Peter Kane）。"
-"那位女士不来吗？"费尔南多问道。
+「最好的，」费尔南多干脆地答道。
+「一共四个人：我、弗洛伊德少校（Major Floyd）、约翰尼·格雷先生（Johnny Gray）和彼得·凯恩（Peter Kane）。」
+「那位女士不来吗？」费尔南多问道。
 
 ===Original===
 "No, I don't think she'll be dining with us tonight," said Emanuel carefully.
 
 ===Chinese===
-"不，我想她今晚不会和我们一起用餐，"伊曼纽尔谨慎地说。
+「不，我想她今晚不会和我们一起用餐，」伊曼纽尔谨慎地说。
 
 ===Original===
 When the waiter had gone, he rose and bolted the door and returned to an idle examination of the desk. He found extraordinary pleasure in opening the drawers and looking through the little works of reference which filled a niche beneath the pigeonholes. This was Jeffrey's desk, and Jeff was the apple of his eye.
@@ -58,9 +60,9 @@ Pietro grunted something and, picking up an iron bar, lifted open the big door o
 "Shut it, shut it!" he said testily, and when this was done, he went nearer to the furnace.
 
 ===Chinese===
-"炉子点着了，嗯，彼得罗（Pietro）？"伊曼纽尔温和地说，摘下眼镜擦去镜片上凝结的水汽。
+「炉子点着了，嗯，彼得罗（Pietro）？」伊曼纽尔温和地说，摘下眼镜擦去镜片上凝结的水汽。
 彼得罗咕哝了一声，抄起一根铁棍，撬开了炉子的大门。伊曼纽尔举起双手护住脸，挡住扑面而来的热浪。
-"关上，关上！"他不耐烦地说。门关上后，他凑近了些。
+「关上，关上！」他不耐烦地说。门关上后，他凑近了些。
 
 ===Original===
 Two feet away there ran a boxlike projection, extending from two feet above the floor to the ceiling. A stranger might have imagined that this was an air shaft, introduced to regulate the ventilation. Emanuel was not a stranger. He knew that the shaft ran to the roof, and that it had a very simple explanation.
@@ -69,8 +71,8 @@ Two feet away there ran a boxlike projection, extending from two feet above the 
 
 ===Chinese===
 两英尺外有一个箱状的突出物，从离地两英尺处一直延伸到天花板。外人可能会以为这是个通风井，用来调节空气流通。但伊曼纽尔不是外人。他知道这竖井通向屋顶，它的用途再简单不过了。
-"火生得挺旺，嗯，彼得罗？能把人烧成灰吧？"
-"什么都烧得掉，"那人咆哮道，"就是不能烧人。"
+「火生得挺旺，嗯，彼得罗？能把人烧成灰吧？」
+「什么都烧得掉，」那人咆哮道，「就是不能烧人。」
 
 ===Original===
 Emanuel chuckled.
@@ -80,9 +82,9 @@ Emanuel chuckled.
 
 ===Chinese===
 伊曼纽尔轻声笑了。
-"怕我给你安个谋杀罪名是吧？用不着怕，"他说。"不过热得够熔铜了吧，嗯，彼得罗？"
-"能烧得什么都不剩。"
-"最近烧过吗？"
+「怕我给你安个谋杀罪名是吧？用不着怕，」他说。「不过热得够熔铜了吧，嗯，彼得罗？」
+「能烧得什么都不剩。」
+「最近烧过吗？」
 
 ===Original===
 The man nodded, rubbing his enormous arms caressingly.
@@ -90,7 +92,7 @@ The man nodded, rubbing his enormous arms caressingly.
 
 ===Chinese===
 那人点点头，爱惜地揉了揉自己粗壮的胳膊。
-"上上个星期一来的，就在老板被枪杀之后，"那人说。他说话有些奇怪的结巴，声音粗嘎而含混。"楼上的人知道它们要来，所以没什么好看的。炉子当时快灭了。"
+「上上个星期一来的，就在老板被枪杀之后，」那人说。他说话有些奇怪的结巴，声音粗嘎而含混。「楼上的人知道他们要来，所以没什么好看的。炉子当时快灭了。」
 
 ===Original===
 Emanuel nodded.
@@ -99,8 +101,8 @@ Emanuel nodded.
 
 ===Chinese===
 伊曼纽尔点了点头。
-"老板说炉子得烧一个礼拜，"彼得罗抱怨道。"这可够我受的了，莱格先生。有时候热得我快要死掉。"
-"你晚上不用干活，"伊曼纽尔说，"有时候一连几个星期都没活干。今晚我要你……杰夫先生跟你说过了吧？"
+「老板说炉子得烧一个礼拜，」彼得罗抱怨道。「这可够我受的了，莱格先生。有时候热得我快要死掉。」
+「你晚上不用干活，」伊曼纽尔说，「有时候一连几个星期都没活干。今晚我要你……杰夫先生跟你说过了吧？」
 
 ===Original===
 The dwarf nodded. Emanuel passed through the door, closing it behind him; and, contrasted with the heat of the room, it seemed that he had walked into an ice wall. His collar was limp, his clothes were sticking to him, as he made his way up the stairs, and, passing the open door of his office, continued until he reached the tiny landing which scarcely gave him foothold. He knocked twice on the door, for of this he had no key. After a pause came an answering knock, a small spyhole opened and an inquiring and suspicious eye examined him.
@@ -131,8 +133,8 @@ In the centre of the room was a big table littered with paraphernalia, ranging f
 "The new fives," said the other. "Jeff wants a big printing. Jeff's got brains. Anybody else would have said, 'Work from a photographic plate'—you know what that means. After a run of a hundred, the impression goes wrong, and before you know where you are, there's a squeak. But engraving is engraving," he said with pride. "You can get all the new changes without photography. I never did hold with this new method—'boobs' are full of fellows who think they can make slush with a camera and a zinc plate!"
 
 ===Chinese===
-"早上好，莱西（Lacey）。现在在忙什么？"伊曼纽尔问道，语气里带着老板对得力干将的那种恩威并施的亲切。
-"新面额的，"对方说。"杰夫要大批量印。杰夫有脑子。换别人就会说，'用照相底片制版'——你知道那是什么意思。印上一百张，印模就走样了，还没等你反应过来，麻烦就来了。不过雕版就是雕版，"他骄傲地说。"不用照相就能做出所有新变化。我一直就不信那套新法子——'监狱（boob）'里多的是自以为靠照相机和锌版就能印伪钞（slush）的家伙！"
+「早上好，莱西（Lacey）。现在在忙什么？」伊曼纽尔问道，语气里带着老板对得力干将的那种恩威并施的亲切。
+「新版五英镑的，」对方说。「杰夫要大批量印。杰夫有脑子。换别人就会说，『用照相底片制版』——你知道那是什么意思。印上一百张，印模就走样了，还没等你反应过来，麻烦就来了。不过雕版就是雕版，」他骄傲地说。「不用照相就能做出所有新变化。我一直就不信那套新法子——『监狱（boob）』里多的是自以为靠照相机和锌版就能印伪钞（slush）的家伙！」
 
 ===Original===
 It was good to hear praise of Jeffrey, and Emanuel Legge purred. He examined the half-finished plate through his powerful glasses, and though the art of the engraver was one with which he was not well acquainted, he could admire the fine work which this expert forger was doing.
@@ -151,8 +153,8 @@ Jeffrey's idea. "What a mind!" said the admiring Lacey. "It reduces risk to what
 "I suppose Pietro is always on the spot?"
 
 ===Chinese===
-这是杰弗里的主意。"多有头脑！"满心佩服的莱西说。"它把风险降到了可以说微乎其微的地步。为杰夫干活是种享受，莱格先生。他从不冒险。"
-"我想彼得罗总是在场的吧？"
+这是杰弗里的主意。「多有头脑！」满心佩服的莱西说。「它把风险降到了可以说微乎其微的地步。为杰夫干活是种享受，莱格先生。他从不冒险。」
+「我想彼得罗总是在场的吧？」
 
 ===Original===
 Mr. Lacey smiled. He took up a plate from the table and examined it back and front.
@@ -162,9 +164,9 @@ He went to the opening, put in his hand, and evidently pressed a bell, for a fai
 
 ===Chinese===
 莱西先生笑了笑。他从桌上拿起一块铜板，翻来覆去地检查。
-"这是今早弄坏的一块，"他说。"滴了点酸上去。你看！"
+「这是今早弄坏的一块，」他说。「滴了点酸上去。你看！」
 他走到洞口前，把手伸进去，显然按了一下铃，因为从竖井口传来一声微弱的叮当声。当他抽回手时，手里的铜板已经不见了。桌子底下传来一阵铃声的嗡鸣。
-"那块板现在早就化成水了，"他说。"只要彼得罗没问题，就不会有麻烦。'眼线'（Wide）！这就是杰弗里的风格！跟宽阔街（Broad Street）一样宽！哎，莱格先生，你信不信，直到今天我都不知道那东西是在哪儿印的？我敢打赌，印刷工也完全不知道印模是在哪儿做的。这栋楼里，连一个闻到点风声的人都没有。"
+「那块板现在早就化成水了，」他说。「只要彼得罗没问题，就不会有麻烦。机警（Wide）！这就是杰弗里！机警得跟布罗德街（Broad Street）一样宽！哎，莱格先生，你信不信，直到今天我都不知道那东西是在哪儿印的？我敢打赌，印刷工也完全不知道印模是在哪儿做的。这栋楼里，连一个闻到点风声的人都没有。」
 
 ===Original===
 Emanuel passed down to his own office, a gratified father, and, securely closing the pigeonhole door, he went out into the club premises to look at Room 13. The table was already laid. A big rose-bowl, overflowing with the choicest blooms, filled the centre; an array of rare glass, the like of which the habitués of the club had never seen on their tables, stood before each plate.
@@ -177,7 +179,7 @@ His brief inspection of the room satisfied him, and he returned, not to his offi
 ===Chinese===
 伊曼纽尔心满意足地回到自己的办公室，把鸽笼门严严实实地关好，然后走出俱乐部去查看13号房（Room 13）。餐桌已经布置好了。一个大玫瑰碗，插满了最上等的鲜花，摆在桌子中央；每个餐盘前都摆着一套罕见的水晶杯，俱乐部的老主顾们从未在自己的桌上见过这等排场。
 他匆匆巡视了一遍房间，颇为满意，然后离开办公室，走向门房史蒂文斯。
-"跟会员们说今晚所有房间都订出去了，打的什么主意？"史蒂文斯问道。"我不得不把卢·布雷迪（Lew Brady）推掉了，他可是付了钱的。"
-"我们要开个派对，史蒂文斯，"伊曼纽尔说，"不想被打扰。约翰尼·格雷要来。把你那副表情收起来；要是我觉着他是你的狐朋狗友，你在这俱乐部一分钟也待不下去。彼得·凯恩也要来。"
-"我看是要大闹一场，"史蒂文斯说。"那我该干嘛？"他讥讽地问道。"一有动静就报警？"
-"把你多伦多那个朋友叫来，"伊曼纽尔厉声说道，然后回家换衣服去了。
+「跟会员们说今晚所有房间都订出去了，打的什么主意？」史蒂文斯问道。「我不得不把卢·布雷迪（Lew Brady）推掉了，他可是付了钱的。」
+「我们要开个派对，史蒂文斯，」伊曼纽尔说，「不想被打扰。约翰尼·格雷要来。把你那副表情收起来；要是我觉着他是你的狐朋狗友，你在这俱乐部一分钟也待不下去。彼得·凯恩也要来。」
+「我看是要大闹一场，」史蒂文斯说。「那我该干嘛？」他讥讽地问道。「一有动静就报警？」
+「把你多伦多那个朋友叫来，」伊曼纽尔厉声说道，然后回家换衣服去了。

@@ -7,7 +7,8 @@ And then some big-brained person suggested the club idea, which stands alone as 
 Kid Brady, the chosen of *Cosy Moments*, was billed for a “ten-round exhibition contest,” to be the main event of the evening’s entertainment. No decisions are permitted at these clubs. Unless a regrettable accident occurs, and one of the sparrers is knocked out, the verdict is left to the newspapers next day. It is not uncommon to find a man win easily in the *World*, draw in the *American*, and be badly beaten in the *Evening Mail*. The system leads to a certain amount of confusion, but it has the merit of offering consolation to a much-smitten warrior.
 
 ===Chinese===
-在岛的最另一头，哈莱姆河（Harlem River）畔，矗立着一座老仓库，现代文明的进步已把它改造成了海菲尔德（Highfield）体育体操俱乐部。受了这名号的启发，想象中会浮现出一家国家体育俱乐部（National Sporting Club）式的场所：墙上挂着画，椅子上蒙着软垫，从屋顶到地板是一片白色衬衫前襟的海洋。但海菲尔德与这幅空中楼阁在某些方面有所不同。确切说，要想找出一个它没有不同的方面，倒真得费上一番功夫。这类名号就是这么骗人。直到几年前，海菲尔德还顶着另一个名号：「快手鲍勃」（Swifty Bob’s）。那是个堂堂正正的老实名号。你心里有数该指望什么；要是上快手鲍勃家去赴会，你就会把金怀表和小小的积蓄留在家里。可后来一股反拳击的浪潮席卷了纽约当局。拳击赛事的推广人们苦恼地发现，自己屡屡被警方突袭。这一行当开始萧条。人们避开了那些场所——在那里，庆典随时可能被一群身穿蓝制服、手持槐木警棍的大汉冲进来搅了局。
+
+在岛的最另一头，哈莱姆河（Harlem River）畔，矗立着一座老仓库，现代文明的进步已把它改造成了海菲尔德（Highfield）体育体操俱乐部。受了这名号的启发，想象中会浮现出一家国家体育俱乐部（National Sporting Club）式的场所：墙上挂着画，椅子上蒙着软垫，从屋顶到地板是一片白色衬衫前襟的海洋。但海菲尔德与这幅空中楼阁在某些方面有所不同。确切说，要想找出一个它没有不同的方面，倒真得费上一番功夫。这类名号就是这么骗人。直到几年前，海菲尔德还顶着另一个名号：「快手鲍勃」（Swifty Bob』s）。那是个堂堂正正的老实名号。你心里有数该指望什么；要是上快手鲍勃家去赴会，你就会把金怀表和小小的积蓄留在家里。可后来一股反拳击的浪潮席卷了纽约当局。拳击赛事的推广人们苦恼地发现，自己屡屡被警方突袭。这一行当开始萧条。人们避开了那些场所——在那里，庆典随时可能被一群身穿蓝制服、手持槐木警棍的大汉冲进来搅了局。
 
 后来某位大脑发达的人士想出了俱乐部这个点子，堪称美式冷幽默的独一号范例。如今纽约再没有拳击比赛了。快手鲍勃和他的同行们要是听说还有这种事，非吓一大跳不可。现在这里举行的，不过是俱乐部会员之间的表演性拳击切磋。诚然，第二天的报纸极不识趣，会把那场友谊表演赛报道得煞有介事，仿佛真刀真枪，可这不能怪快手鲍勃。
 

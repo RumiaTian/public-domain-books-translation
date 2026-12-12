@@ -16,8 +16,6 @@
 > 等这阵甚嚣尘上散了场，
 > 胜败输赢已见分晓。
 
----
-
 ===Original===
 My name is Greta Forzane. Twenty-nine and a party girl would describe me. I was born in Chicago, of Scandinavian parents, but now I operate chiefly outside space and time—not in Heaven or Hell, if there are such places, but not in the cosmos or universe you know either.
 
@@ -44,8 +42,6 @@ How I got recruited into the Change War, how it’s conducted, what the two side
 ===Chinese===
 我是怎么被招募（Recruited）进变更战争的，这场战争怎么打，交战双方都是谁，你们为什么对它没有自觉的认识，还有我心里对它的真实想法——到时候你自会知道。
 
----
-
 ===Original===
 The place outside the cosmos where I and my pals do our nursing job I simply call the Place. A lot of my nursing consists of amusing and humanizing Soldiers fresh back from raids into time. In fact, my formal title is Entertainer and I’ve got my silly side, as you’ll find out.
 
@@ -60,7 +56,7 @@ My pals are two other gals and three guys from quite an assortment of times and 
 When it started, I had been on the Big Time for a thousand sleeps and two thousand nightmares, and working in the Place for five hundred-one thousand. This two-nightmares routine every time you lay down your dizzy little head is rough, but you pretend to get used to it because being on the Big Time is supposed to be worth it.
 
 ===Chinese===
-事情开张那会儿，我已经在大时光里熬过一千次入眠、两千场噩梦，这一千次入眠里有五百次是在场所里当的班。每回把你那颗发晕的小脑袋一搁下，就雷打不动来上两场噩梦，这滋味够呛，可你还得装作习以为常，因为据说身处大时光，是值当的。
+事情开张那会儿，我已经在大时光里熬过一千次入眠、两千场噩梦，其中在场所里当班的占了五百次入眠、一千场噩梦。每回把你那颗发晕的小脑袋一搁下，就雷打不动来上两场噩梦，这滋味够呛，可你还得装作习以为常，因为据说身处大时光，是值当的。
 
 ===Original===
 The Place is midway in size and atmosphere between a large nightclub where the Entertainers sleep in and a small zeppelin hangar decorated for a party, though a zeppelin is one thing we haven’t had yet. You go out of the Place, but not often if you have any sense and if you are an Entertainer like me, into the cold light of a morning filled with anything from the earlier dinosaurs to the later spacemen, who look strangely similar except for size.
@@ -82,13 +78,11 @@ Ha! Now the kind of recuperation Soldiers get when they come to the Place is a h
 
 哈！士兵们上场所来享受的这种疗养，可就是另一匹毛色鲜亮得多的马了（译注：a horse of a far brighter color，戏仿英语成语 a horse of a different color「截然不同的另一码事」），两相对照简直晃眼。娱乐便是我们的本行，我们让他们痛快个够，再让他们乐得踉踉跄跄重返战场——只是偶尔偶尔，也会出点什么事，往这场派对上投下一小片阴影。
 
----
-
 ===Original===
 I am dead in some ways, but don’t let that bother you—I am lively enough in others. If you met me in the cosmos, you would be more apt to yak with me or try to pick me up than to ask a cop to do same or a father to douse me with holy water, unless you are one of those hard-boiled reformer types. But you are not likely to meet me in the cosmos, because (bar Basin Street and the Prater) 15th Century Italy and Augustan Rome—until they spoiled it—are my favorite (Ha!) vacation spots and, as I have said, I stick as close to the Place as I can. It is really the nicest Place in the whole Change World. (Crisis! I even *think* of it capitalized!)
 
 ===Chinese===
-从某些方面讲，我已经死了，可你别让这个绊着——在别的方面，我鲜活得很。你要是在宇宙里撞见我，多半更想同我闲扯两句，或者干脆把我搭讪上手，而不至于去喊警察来办我，或者请你老爸拿圣水浇我——除非你是那种心肠铁硬的改良派。不过你多半不会在宇宙里撞见我，因为（撇开贝森街和普拉特游乐场不谈）15 世纪的意大利和奥古斯都时代的罗马——在他们把后者糟蹋掉之前——是我顶顶中意的（哈！）度假去处，再说我也讲过了，我能贴着场所多近就贴多近。放眼整个变更世界（Change World），它实在是顶惬意的一处。（了不得！我连*想*它，想的都是大写！）
+从某些方面讲，我已经死了，可你别让这个绊着——在别的方面，我鲜活得很。你要是在宇宙里撞见我，多半更想同我闲扯两句，或者干脆把我搭讪上手，而不至于去喊警察来办我，或者请神父拿圣水浇我——除非你是那种心肠铁硬的改良派。不过你多半不会在宇宙里撞见我，因为（撇开贝森街和普拉特游乐场不谈）15 世纪的意大利和奥古斯都时代的罗马——在他们把后者糟蹋掉之前——是我顶顶中意的（哈！）度假去处，再说我也讲过了，我能贴着场所多近就贴多近。放眼整个变更世界（Change World），它实在是顶惬意的一处。（了不得！我连*想*它，想的都是大写！）
 
 ===Original===
 Anyhoo, when this thing started, I was twiddling my thumbs on the couch nearest the piano and thinking it was too late to do my fingernails and whoever came in probably wouldn’t notice them anyway.
@@ -127,8 +121,6 @@ Then the red telltale on the Major Maintainer went out and the Door began to dar
 你可以说，我们这帮招待员个个都有点紧张兮兮；当了魔鬼，并不自动附带胆量。
 
 接着，主维持器上的红色指示灯熄了，西德和博对面的虚空里，门（the Door）开始转暗，我觉出变更之风刮得正凶，心口漏跳了两拍，再一眨眼，三名士兵已经从宇宙跨进了场所，头三步踏得地板咚咚作响——他们身上的时代和体重正跟着换挡。
-
----
 
 ===Original===
 They were dressed as officers of hussars, as we’d been advised, and—praise the Bonny Dew!—I saw that the first of them was Erich, my own dear little commandant, the pride of the von Hohenwalds and the Terror of the Snakes. Behind him was some hard-faced Roman or other, and beside Erich and shouldering into him as they stamped forward was a new boy, blond, with a face like a Greek god who’s just been touring a Christian hell.
@@ -202,15 +194,11 @@ The blond lad knew enough German to understand that last crack. He threw back hi
 
 「两位先生，你们失态了，」他厉声喝道，自己却站了个趔趄，撑在新小子扬起的手臂上。「此处是悉尼·莱辛厄姆（Sidney Lessingham）的娱乐疗养之所。此处还有女士——」
 
----
-
 ===Original===
 With a contemptuous snarl, the New Boy shoved him off and snatched with his bare hand for his saber. Beau reeled against the divan, it caught him in the shins and he fell toward the Maintainers. Sid whisked them out of the way as if they were a couple of beach radios—simply nothing in the Place is nailed down—and had them back on the coffee table before Beau hit the floor. Meanwhile, Erich had his saber out and had parried the New Boy’s first wild slash and lunged in return, and I heard the scream of steel and the rutch of his boot on the diamond-studded pavement.
 
 ===Chinese===
 新小子轻蔑地嗥了一声，把他搡开，光着手就去抓佩剑。博一个趔趄撞上躺椅，躺椅磕了他的小腿，他朝维持器栽过去。西德把两台维持器一把掂开，仿佛它们不过是两台海滩收音机——场所里简直没有一件东西是钉死的——又在博扑到地板上之前把它们放回了咖啡桌。与此同时，埃里希已经拔剑出鞘，格开新小子劈头第一记乱斩，回敬一记突刺，我听见钢铁的啸叫，还有他的靴子碾上钻石缀饰地面时那一声刮响。
-
----
 
 ===Original===
 Beau rolled over and came up pulling from the ruffles of his shirt bosom a derringer I knew was some other weapon in disguise—a stun gun or even an Atropos. Besides scaring me damp for Erich and everybody, that brought me up short: us Entertainers’ nerves must be getting as naked as the Soldiers’, probably starting when the Spiders canceled all cosmic leaves twenty sleeps back.
@@ -241,8 +229,6 @@ For a second or so, the two black hussars drifted and contorted. Erich laughed h
 西德在场地正中发话，口气够和软，却半点不容胡闹：「行了，小伙子们，乐子也乐够了。这就把剑入鞘。」
 
 有那么一两秒，两名黑衣骠骑兵在半空漂着、拧着。埃里希刺耳地笑了一声，干脆利落地照办——指挥官是惯了自由落体的。金发小子不拧了，倒悬着朝埃里希瞪了一眼，犹豫片刻，竟把剑捅回了鞘，尽管为此慢悠悠翻了一个筋斗。随后西德把他们那片的重力重新拧开，拧得够慢，免得他们落地崴了脚。
-
----
 
 ===Original===
 Erich laughed, lightly this time, and stepped out briskly toward us. He stopped to clap the New Boy firmly on the shoulder and look him in the face.
@@ -287,8 +273,6 @@ Our side in the Change War is the Spiders, the other side is the Snakes, though 
 
 ===Chinese===
 在变更战争里，我们这一方是蜘蛛（the Spiders），另一方是蛇（the Snakes），不过我们大伙儿——蜘蛛也好，蛇也好——也个个都是二重身兼魔鬼，因为我们都是从宇宙里自己的生命线上剜出来的。你的生命线，就是你打出生到断气的全部。我们是二重身，因为我们既能在宇宙里，也能在宇宙外头活动；是魔鬼，因为我们这么干的时候还显得有几分生气——幽灵们可办不到。招待员和士兵，不论替哪边卖命，一律是魔鬼兼二重身——虽说人们讲，蛇方的场所简直是恶梦成了精。僵尸呢，是生命线摊在所谓「过去」里的死人。
-
----
 
 ===Original===
 “What were you doing in Saint Petersburg before the ambush?” I asked Erich. “That is, if you can talk about it.”
@@ -362,8 +346,6 @@ Maud and Beau were supporting the Roman to a couch, Maud taking most of his weig
 
 「……你还肯管这叫活。」我尽本分地接了下茬。
 
----
-
 ===Original===
 He was right. Maud had fifty-odd years of psychomedical experience, 23rd Century at that. It should have been Doc’s job, but that was fifty drunks back.
 
@@ -425,8 +407,6 @@ He scowled around at me suspiciously, as if he were wondering whether I had all 
 「连指手套？」他说。「什么意思？我可一双也没戴。你是不是想影射布鲁斯那副手套——顺带一提，那东西好像不知怎么正招他烦。不，说正经的，格蕾塔，你们招待员要连指手套干什么？」
 
 「因为咱们有时脚底发凉（译注：英语 cold feet，兼有『临阵胆怯』之意）。至少我是这样。所以说，连指手套是拿到了的。」
-
----
 
 ===Original===
 A sickly light dawned in his Prussian puss. He muttered, “Got mittens … *Gott mit uns* … God with us,” and roared softly, “Greta, I don’t know how I put up with you, the way you murder a great language for cheap laughs.”

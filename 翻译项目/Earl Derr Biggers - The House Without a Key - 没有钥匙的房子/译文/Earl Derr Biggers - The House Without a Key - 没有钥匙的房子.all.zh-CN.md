@@ -34,11 +34,11 @@ Miss Minerva glanced at the face of the man who walked beside her. But Amos Wint
 “That’s kind of you,” she answered, in her sharp crisp way. “But I really must go home. Grace is worried about me. Of course, she can’t understand. And my conduct *is* scandalous, I admit. I came over to Honolulu for six weeks, and I’ve been wandering about these islands for ten months.”
 
 ===Chinese===
-“还是回去吧，阿莫斯，”米纳瓦小姐提议道，“你的晚饭正等着呢。多谢你送我这一程。”
+「还是回去吧，阿莫斯，」米纳瓦小姐提议道，「你的晚饭正等着呢。多谢你送我这一程。」
 
-“我送到栅栏那儿，”他说，“哪天你受够了丹跟他那些名堂，就再回我们这边来住。我们都很乐意有你做伴。”
+「我送到栅栏那儿，」他说，「哪天你受够了丹跟他那些名堂，就再回我们这边来住。我们都很乐意有你做伴。」
 
-“多谢好意，”她以干脆利落的口吻答道，“可我实在该回家了。格蕾丝都在为我担心呢。当然，她是无法理解的。而且我的行径*确实*出格，这我承认。我本来只打算到檀香山（Honolulu）待六个星期，结果在这片群岛上流连了十个月。”
+「多谢好意，」她以干脆利落的口吻答道，「可我实在该回家了。格蕾丝都在为我担心呢。当然，她是无法理解的。而且我的行径*确实*出格，这我承认。我本来只打算到檀香山（Honolulu）待六个星期，结果在这片群岛上流连了十个月。」
 
 ===Original===
 “As long as that?”
@@ -48,11 +48,11 @@ She nodded. “I can’t explain it. Every day I make a solemn vow I’ll start 
 “And tomorrow never comes,” said Amos. “You’ve been taken in by the tropics. Some people are.”
 
 ===Chinese===
-“有那么久了？”
+「有那么久了？」
 
-她点点头。“我自己也说不清。每天我都郑重发誓，明天就开始收拾行李——”
+她点点头。「我自己也说不清。每天我都郑重发誓，明天就开始收拾行李——」
 
-“可明天永远不会来，”阿莫斯说，“你叫热带给迷住了。有些人就是这样。”
+「可明天永远不会来，」阿莫斯说，「你叫热带给迷住了。有些人就是这样。」
 
 ===Original===
 “Weak people, I presume you mean,” snapped Miss Minerva. “Well, I’ve never been weak. Ask anybody on Beacon Street.”
@@ -62,11 +62,11 @@ He smiled wanly. “It’s a strain in the Winterslips,” he said. “Supposed 
 “I know,” answered Miss Minerva, her eyes on that exotic shore line. “It’s what sent so many of them adventuring out of Salem harbor. Those who stayed behind felt that the travelers were seeing things no Winterslip should look at. But they envied them just the same﻿—or maybe for that very reason.” She nodded. “A sort of gypsy strain. It’s what sent your father over here to set up as a whaler, and got you born so far from home. You know you don’t belong here, Amos. You should be living in Milton or Roxbury, carrying a little green bag and popping into a Boston office every morning.”
 
 ===Chinese===
-“你是说意志薄弱的人吧，”米纳瓦小姐不客气地回敬，“哼，我从来不是意志薄弱的人。不信去问问灯塔街（Beacon Street）上随便哪一位。”
+「你是说意志薄弱的人吧，」米纳瓦小姐不客气地回敬，「哼，我从来不是意志薄弱的人。不信去问问灯塔街（Beacon Street）上随便哪一位。」
 
-他淡淡地苦笑了一下。“这是温特斯利普家血脉里的一股怪劲，”他说，“照理说是清教徒，心里却总向往着那些懒洋洋的低纬度地方。”
+他淡淡地苦笑了一下。「这是温特斯利普家血脉里的一股怪劲，」他说，「照理说是清教徒，心里却总向往着那些懒洋洋的低纬度地方。」
 
-“我知道，”米纳瓦小姐答道，眼睛望着那异域情调的海岸线。“正是这股劲头，当年把那么多温特斯利普家的人送出塞勒姆（Salem）港去闯荡。留下来的人觉得，那些远行者看到的东西是温特斯利普家的人不该看的。可他们照样眼红——说不定恰恰因为这一点才眼红。”她点点头。“某种吉普赛血统。当年就是它把你父亲支到这儿来干捕鲸的营生，也害你生在离家这么远的地方。你自己明白，你本不属于这里，阿莫斯。你本该住在米尔顿或罗克斯伯里，拎个小绿包，每天早晨钻进波士顿的哪间办公室。”
+「我知道，」米纳瓦小姐答道，眼睛望着那异域情调的海岸线。「正是这股劲头，当年把那么多温特斯利普家的人送出塞勒姆（Salem）港去闯荡。留下来的人觉得，那些远行者看到的东西是温特斯利普家的人不该看的。可他们照样眼红——说不定恰恰因为这一点才眼红。」她点点头。「某种吉普赛血统。当年就是它把你父亲支到这儿来干捕鲸的营生，也害你生在离家这么远的地方。你自己明白，你本不属于这里，阿莫斯。你本该住在米尔顿或罗克斯伯里，拎个小绿包，每天早晨钻进波士顿的哪间办公室。」
 
 ===Original===
 “I’ve often thought it,” he admitted. “And who knows﻿—I might have made something of my life﻿—”
@@ -76,11 +76,11 @@ They had come to a barbed-wire fence, an unaccustomed barrier on that friendly s
 Miss Minerva smiled. “Well, this is where Amos leaves off and Dan begins,” she said. “I’ll watch my chance and run around the end. Lucky you couldn’t build it so it moved with the tide.”
 
 ===Chinese===
-“我常这么想，”他承认道，“谁知道呢——说不定我也能干出一番名堂来——”
+「我常这么想，」他承认道，「谁知道呢——说不定我也能干出一番名堂来——」
 
 两人来到一道带刺铁丝网栅栏前——在那片亲善无间的海岸上，这是个不同寻常的障碍。栅栏一直延伸到海滩低处；一道浪涌上来，舔过最末一根桩柱，又退了回去。
 
-米纳瓦小姐笑了。“好了，这儿就是阿莫斯的地界到头、丹的地界开头的地方，”她说，“我瞧准浪头的空当，从栅栏尽头绕过去。幸好你们没法把它造成会随潮水移动的。”
+米纳瓦小姐笑了。「好了，这儿就是阿莫斯的地界到头、丹的地界开头的地方，」她说，「我瞧准浪头的空当，从栅栏尽头绕过去。幸好你们没法把它造成会随潮水移动的。」
 
 ===Original===
 “You’ll find your luggage in your room at Dan’s, I guess,” Amos told her. “Remember what I said about﻿—” He broke off suddenly. A stocky, white-clad man had appeared in the garden beyond the barrier, and was moving rapidly toward them. Amos Winterslip stood rigid for a moment, an angry light flaming in his usually dull eyes. “Goodbye,” he said, and turned.
@@ -90,11 +90,11 @@ Miss Minerva smiled. “Well, this is where Amos leaves off and Dan begins,” s
 He paused under an algaroba tree. “Thirty-one years,” he said. “Thirty-one years the tenth of last August.”
 
 ===Chinese===
-“我想，你的行李已经放在丹家你那间屋里了，”阿莫斯对她说，“记住我说过的关于——”他猛地收住话头。栅栏那头的花园里出现了一个矮壮的白衣男人，正快步朝他们走来。阿莫斯·温特斯利普僵立了片刻，平日晦暗的眼睛里燃起怒火。“再见。”他说完，转身便走。
+「我想，你的行李已经放在丹家你那间屋里了，」阿莫斯对她说，「记住我说过的关于——」他猛地收住话头。栅栏那头的花园里出现了一个矮壮的白衣男人，正快步朝他们走来。阿莫斯·温特斯利普僵立了片刻，平日晦暗的眼睛里燃起怒火。「再见。」他说完，转身便走。
 
-“阿莫斯！”米纳瓦小姐厉声喊道。他只顾往前走，她跟了上去。“阿莫斯，这多荒唐！你有多少年没跟丹说过话了？”
+「阿莫斯！」米纳瓦小姐厉声喊道。他只顾往前走，她跟了上去。「阿莫斯，这多荒唐！你有多少年没跟丹说过话了？」
 
-他在一棵牧豆树下停住脚步。“三十一年，”他说，“到上个八月十号，就满三十一年了。”
+他在一棵牧豆树下停住脚步。「三十一年，」他说，「到上个八月十号，就满三十一年了。」
 
 ===Original===
 “That’s long enough,” she told him. “Now, come around that foolish fence of yours, and hold out your hand to him.”
@@ -106,13 +106,13 @@ He paused under an algaroba tree. “Thirty-one years,” he said. “Thirty-one
 “And rich,” added Amos bitterly. “And I’m poor. Yes, that’s the way it often goes in this world. But there’s a world to come, and over there I reckon Dan’s going to get his.”
 
 ===Chinese===
-“够久了，”她对他说，“行了，绕过你那道愚蠢的栅栏，把手伸给他吧。”
+「够久了，」她对他说，「行了，绕过你那道愚蠢的栅栏，把手伸给他吧。」
 
-“我才不呢，”阿莫斯说，“米纳瓦，我看你不了解丹，也不了解他过的是种什么日子。他一次又一次地让全家蒙羞——”
+「我才不呢，」阿莫斯说，「米纳瓦，我看你不了解丹，也不了解他过的是种什么日子。他一次又一次地让全家蒙羞——」
 
-“咦，丹可被人们当作大人物呢，”她反驳道，“他很受敬重——”
+「咦，丹可被人们当作大人物呢，」她反驳道，「他很受敬重——」
 
-“还有钱，”阿莫斯刻薄地补了一句，“而我穷。是啊，这世上往往就是这样。不过人还有来世，我算准了，到了那边，丹是要遭报应的。”
+「还有钱，」阿莫斯刻薄地补了一句，「而我穷。是啊，这世上往往就是这样。不过人还有来世，我算准了，到了那边，丹是要遭报应的。」
 
 ===Original===
 Hardy soul though she was, Miss Minerva was somewhat frightened by the look of hate on his thin face. She saw the uselessness of further argument. “Goodbye, Amos,” she said. “I wish I might persuade you to come East some day﻿—” He gave no sign of hearing, but hurried along the white stretch of sand.
@@ -122,11 +122,11 @@ When Miss Minerva turned, Dan Winterslip was smiling at her from beyond the fenc
 “How are you, Dan?” She watched her chance with the waves and joined him. He took both her hands in his.
 
 ===Chinese===
-米纳瓦小姐人虽硬朗，也不由得被他瘦脸上那副仇恨的神情吓了一跳。她明白再争下去也是徒劳。“再见，阿莫斯，”她说，“真希望哪天能劝你去东部看看——”他毫无听见的样子，只顾沿着那片白沙滩匆匆走了。
+米纳瓦小姐人虽硬朗，也不由得被他瘦脸上那副仇恨的神情吓了一跳。她明白再争下去也是徒劳。「再见，阿莫斯，」她说，「真希望哪天能劝你去东部看看——」他毫无听见的样子，只顾沿着那片白沙滩匆匆走了。
 
-米纳瓦小姐转过身时，丹·温特斯利普（Dan Winterslip）正隔着栅栏朝她微笑。“嘿，你好啊，”他喊道，“到铁丝网这边来，重新享受生活吧。热烈欢迎。”
+米纳瓦小姐转过身时，丹·温特斯利普（Dan Winterslip）正隔着栅栏朝她微笑。「嘿，你好啊，」他喊道，「到铁丝网这边来，重新享受生活吧。热烈欢迎。」
 
-“你好吗，丹？”她瞅准浪头的空当，过去与他相会。他用双手握住了她的双手。
+「你好吗，丹？」她瞅准浪头的空当，过去与他相会。他用双手握住了她的双手。
 
 ===Original===
 “Glad to see you,” he said, and his eyes backed him up. Yes, he did have a way with women. “It’s a bit lonely at the old homestead these days. Need a young girl about to brighten things up.”
@@ -136,11 +136,11 @@ Miss Minerva sniffed. “I’ve tramped Boston in galoshes too many winters,” 
 “Forget Boston,” he urged. “We’re all young in Hawaii. Look at me.”
 
 ===Chinese===
-“见到你真高兴，”他说，他的眼神也这么作证。是啊，他对女人确实有一套。“这几天老宅子里有点冷清。正需要个年轻姑娘来给日子添点亮色。”
+「见到你真高兴，」他说，他的眼神也这么作证。是啊，他对女人确实有一套。「这几天老宅子里有点冷清。正需要个年轻姑娘来给日子添点亮色。」
 
-米纳瓦小姐嗤了一声。“我在波士顿穿了太多冬天的套鞋蹚雪，”她提醒他，“才不会为这种话晕头转向。”
+米纳瓦小姐嗤了一声。「我在波士顿穿了太多冬天的套鞋蹚雪，」她提醒他，「才不会为这种话晕头转向。」
 
-“忘掉波士顿吧，”他劝道，“在夏威夷，我们人人都年轻。瞧瞧我。”
+「忘掉波士顿吧，」他劝道，「在夏威夷，我们人人都年轻。瞧瞧我。」
 
 ===Original===
 She did look at him, wonderingly. He was sixty-three, she knew, but only the mass of wavy white hair overhanging his temples betrayed his age. His face, burned to the deepest bronze by long years of wandering under the Polynesian sun, was without a line or wrinkle. Deep-chested and muscular, he could have passed on the mainland for a man of forty.
@@ -154,11 +154,11 @@ Dan Winterslip laughed. “Don’t deprive poor Amos of his hate for me,” he u
 ===Chinese===
 她当真惊讶地打量起他来。她知道他六十三岁了，可只有垂覆在鬓角的那一大绺波浪状白发泄露了他的年纪。他的脸经过波利尼西亚骄阳下多年漂泊，晒成了最深的古铜色，没有一丝线条与皱纹。胸膛厚实，筋骨强健，在美国本土让人当作四十岁的人也绰绰有余。
 
-“我瞧见我那位宝贝弟弟把你一直送到分界线，”两人穿过花园往前走时他说道，“想必他托你向我问好了？”
+「我瞧见我那位宝贝弟弟把你一直送到分界线，」两人穿过花园往前走时他说道，「想必他托你向我问好了？」
 
-“我本想劝他过来跟你握手言和，”米纳瓦小姐说。
+「我本想劝他过来跟你握手言和，」米纳瓦小姐说。
 
-丹·温特斯利普哈哈大笑。“可别剥夺了可怜的阿莫斯对我的恨，”他劝道，“那差不多是他如今活下去的全部指望了。他每天晚上都过来，站在他那棵牧豆树下，抽着烟，瞪着我的房子。知道他在等什么吗？他在等上帝因我的罪孽把我劈倒。唉，论等人，他可真有耐性，这一点我得替他说句公道话。”
+丹·温特斯利普哈哈大笑。「可别剥夺了可怜的阿莫斯对我的恨，」他劝道，「那差不多是他如今活下去的全部指望了。他每天晚上都过来，站在他那棵牧豆树下，抽着烟，瞪着我的房子。知道他在等什么吗？他在等上帝因我的罪孽把我劈倒。唉，论等人，他可真有耐性，这一点我得替他说句公道话。」
 
 ===Original===
 Miss Minerva did not reply. Dan’s great rambling house of many rooms was set in beauty almost too poignant to be borne. She stood, drinking it all in again, the poinciana trees like big crimson umbrellas, the stately golden glow, the gigantic banyans casting purple shadows, her favorite hau tree, seemingly old as time itself, covered with a profusion of yellow blossoms. Loveliest of all were the flowering vines, the bougainvillea burying everything it touched in brick-red splendor. Miss Minerva wondered what her friends who every spring went into sedate ecstasies over the Boston Public Gardens would say if they could see what she saw now. They would be a bit shocked, perhaps, for this was too lurid to be quite respectable. A scarlet background﻿—and a fitting one, no doubt, for Cousin Dan.
@@ -180,13 +180,13 @@ They reached the door at the side of the house that led directly into the living
 “I’ll not keep you long,” she answered, and hurried up the stairs.
 
 ===Chinese===
-“嘿，卡迈库伊（Kamaikui），我回来了，”米纳瓦小姐笑道。
+「嘿，卡迈库伊（Kamaikui），我回来了，」米纳瓦小姐笑道。
 
-“欢迎你回来，”那女人说。她不过是个仆人，说话却带着女主人的雍容气度。
+「欢迎你回来，」那女人说。她不过是个仆人，说话却带着女主人的雍容气度。
 
-“还是你头一回来时住的那间屋，米纳瓦，”丹·温特斯利普说道，“你的行李在那儿——还有今早随船到的一点邮件。我没劳神送去阿莫斯家。你什么时候准备好，咱们什么时候开饭。”
+「还是你头一回来时住的那间屋，米纳瓦，」丹·温特斯利普说道，「你的行李在那儿——还有今早随船到的一点邮件。我没劳神送去阿莫斯家。你什么时候准备好，咱们什么时候开饭。」
 
-“不会让你久等的，”她答道，匆匆上了楼。
+「不会让你久等的，」她答道，匆匆上了楼。
 
 ===Original===
 Dan Winterslip strolled back to his living-room. He sat down in a rattan chair that had been made especially for him in Hong-Kong, and glanced complacently about at the many evidences of his prosperity. His butler entered, bearing a tray with cocktails.
@@ -198,9 +198,9 @@ Dan Winterslip strolled back to his living-room. He sat down in a rattan chair t
 ===Chinese===
 丹·温特斯利普踱回起居室。他在一把香港特意为他定做的藤椅里坐下，志得意满地环顾四周诸多兴旺的气象。他的管家端着一个盛着鸡尾酒的托盘走了进来。
 
-“两杯，哈库（Haku）？”温特斯利普微笑道，“这位女士可是波士顿来的。”
+「两杯，哈库（Haku）？」温特斯利普微笑道，「这位女士可是波士顿来的。」
 
-“是——”哈库嘶声应道，悄没声儿地退了出去。
+「是——」哈库嘶声应道，悄没声儿地退了出去。
 
 ===Original===
 In a moment Miss Minerva came again into the room. She carried a letter in her hand, and she was laughing.
@@ -212,9 +212,9 @@ In a moment Miss Minerva came again into the room. She carried a letter in her h
 ===Chinese===
 不一会儿，米纳瓦小姐又回到房里。她手里拿着一封信，正笑着。
 
-“丹，这事太可笑了，”她说。
+「丹，这事太可笑了，」她说。
 
-“什么事？”
+「什么事？」
 
 ===Original===
 “I may have told you that they were getting worried about me at home. Because I haven’t been able to tear myself away from Honolulu, I mean. Well, they’re sending a policeman for me.”
@@ -224,11 +224,11 @@ In a moment Miss Minerva came again into the room. She carried a letter in her h
 “Yes, it amounts to that. It’s not being done openly, of course. Grace writes that John Quincy has six weeks’ vacation from the banking house, and has decided to make the trip out here. ‘It will give you someone to come home with, my dear,’ says Grace. Isn’t she subtle?”
 
 ===Chinese===
-“我也许跟你说过，家里人开始为我担心了。我是说，因为我一直没法从檀香山脱身。这不，他们要派个警察来押我了。”
+「我也许跟你说过，家里人开始为我担心了。我是说，因为我一直没法从檀香山脱身。这不，他们要派个警察来押我了。」
 
-“警察？”他扬起了浓眉。
+「警察？」他扬起了浓眉。
 
-“是啊，实质上就是这么回事。当然，不会做得那么露骨。格蕾丝来信说，约翰·昆西（John Quincy）从银行得了六个星期的假，决定到这边来一趟。『亲爱的，这样你回来就有人做伴了。』格蕾丝说。她可真够含蓄的。”
+「是啊，实质上就是这么回事。当然，不会做得那么露骨。格蕾丝来信说，约翰·昆西（John Quincy）从银行得了六个星期的假，决定到这边来一趟。『亲爱的，这样你回来就有人做伴了。』格蕾丝说。她可真够含蓄的。」
 
 ===Original===
 “John Quincy Winterslip? That would be Grace’s son.”
@@ -240,13 +240,13 @@ Miss Minerva nodded. “You never met him, did you, Dan? Well, you will, shortly
 “Because he’s proper. He’s a dear boy, but oh, so proper. This journey is going to be a great cross for him. He’ll start disapproving as he passes Albany, and think of the long weary miles of disapproval he’ll have to endure after that.”
 
 ===Chinese===
-“约翰·昆西·温特斯利普（John Quincy Winterslip）？那就是格蕾丝的儿子了。”
+「约翰·昆西·温特斯利普（John Quincy Winterslip）？那就是格蕾丝的儿子了。」
 
-米纳瓦小姐点点头。“你没见过他，对吧，丹？嗯，你很快就会见到了。而且他八成不会赞成你。”
+米纳瓦小姐点点头。「你没见过他，对吧，丹？嗯，你很快就会见到了。而且他八成不会赞成你。」
 
-“为什么不？”丹·温特斯利普登时恼了。
+「为什么不？」丹·温特斯利普登时恼了。
 
-“因为他规行矩步。他是个可爱的孩子，可是哎呀，太规行矩步了。这趟旅行对他来说将是一副沉重的十字架。火车一过奥尔巴尼（Albany）他就要开始看不惯了，再想想此后千山万水的看不惯，他都得一一忍受。”
+「因为他规行矩步。他是个可爱的孩子，可是哎呀，太规行矩步了。这趟旅行对他来说将是一副沉重的十字架。火车一过奥尔巴尼（Albany）他就要开始看不惯了，再想想此后千山万水的看不惯，他都得一一忍受。」
 
 ===Original===
 “Oh, I don’t know. He’s a Winterslip, isn’t he?”
@@ -260,15 +260,15 @@ Miss Minerva nodded. “You never met him, did you, Dan? Well, you will, shortly
 “Not at all. I like youth around me﻿—even the Puritan brand. Now that you’re going to be apprehended and taken back to civilization, you’d better have one of these cocktails.”
 
 ===Chinese===
-“哦，那可未必。他不也姓温特斯利普吗？”
+「哦，那可未必。他不也姓温特斯利普吗？」
 
-“姓是姓温特斯利普。可吉普赛血统一点儿也没沾上他。他是十足的清教徒。”
+「姓是姓温特斯利普。可吉普赛血统一点儿也没沾上他。他是十足的清教徒。」
 
-“可怜的孩子。”丹·温特斯利普朝摆着琥珀色酒饮的托盘走去。“我想他会在旧金山罗杰（Roger）那儿停留。你写信寄到那儿，告诉他，他在檀香山期间，我要让这座宅子成为他自己的家。”
+「可怜的孩子。」丹·温特斯利普朝摆着琥珀色酒饮的托盘走去。「我想他会在旧金山罗杰（Roger）那儿停留。你写信寄到那儿，告诉他，他在檀香山期间，我要让这座宅子成为他自己的家。」
 
-“你真客气，丹。”
+「你真客气，丹。」
 
-“哪儿的话。我喜欢身边有年轻人——哪怕是清教徒牌的。既然你就要被缉拿归案、押回文明社会了，最好先来上一杯这种鸡尾酒。”
+「哪儿的话。我喜欢身边有年轻人——哪怕是清教徒牌的。既然你就要被缉拿归案、押回文明社会了，最好先来上一杯这种鸡尾酒。」
 
 ===Original===
 “Well,” said his guest, “I’m about to exhibit what my brother used to call true Harvard indifference.”
@@ -280,13 +280,13 @@ Miss Minerva nodded. “You never met him, did you, Dan? Well, you will, shortly
 Dan Winterslip beamed upon her. “You’re a good sport, Minerva,” he remarked, as he escorted her across the hall.
 
 ===Chinese===
-“好吧，”他的客人说，“我这就来展示一下我兄弟从前所谓的真正的哈佛式淡漠。”
+「好吧，」他的客人说，「我这就来展示一下我兄弟从前所谓的真正的哈佛式淡漠。」
 
-“此话怎讲？”温特斯利普问。
+「此话怎讲？」温特斯利普问。
 
-“那我就却之不恭了，”米纳瓦小姐目光灼灼地打趣道，端起一杯鸡尾酒。
+「那我就却之不恭了，」米纳瓦小姐目光灼灼地打趣道，端起一杯鸡尾酒。
 
-丹·温特斯利普对她笑逐颜开。“你真有雅量，米纳瓦，”他陪她穿过大厅时说道。
+丹·温特斯利普对她笑逐颜开。「你真有雅量，米纳瓦，」他陪她穿过大厅时说道。
 
 ===Original===
 “When in Rome,” she answered, “I make it a point not to do as the Bostonians do. I fear it would prove a rather thorny path to popularity.”
@@ -296,11 +296,11 @@ Dan Winterslip beamed upon her. “You’re a good sport, Minerva,” he remarke
 “Besides, I shall be back in Boston soon. Tramping about to art exhibits and Lowell Lectures, and gradually congealing into senility.”
 
 ===Chinese===
-“入乡随俗嘛，”她答道，“我的守则是，绝不照波士顿人的那一套行事。我怕照那套行事，想讨人喜欢未免是条荆棘路。”
+「入乡随俗嘛，」她答道，「我的守则是，绝不照波士顿人的那一套行事。我怕照那套行事，想讨人喜欢未免是条荆棘路。」
 
-“正是如此。”
+「正是如此。」
 
-“再说了，我不久就要回波士顿了。四处奔走看美术展览、听洛厄尔讲座，然后渐渐凝固成老糊涂。”
+「再说了，我不久就要回波士顿了。四处奔走看美术展览、听洛厄尔讲座，然后渐渐凝固成老糊涂。」
 
 ===Original===
 But she was not in Boston now, she reflected, as she sat down at the gleaming table in the dining-room. Before her, properly iced, was a generous slice of papaya, golden yellow and inviting. Somewhere beyond the foliage outside the screens, the ocean murmured restlessly. The dinner would be perfect, she knew, the Island beef dry and stringy, perhaps, but the fruits and the salad more than atoning.
@@ -312,9 +312,9 @@ Dan Winterslip’s face lighted like the beach at sunrise. “Yes, Barbara has g
 ===Chinese===
 可是此刻她并不在波士顿，她一面在餐厅晶亮的餐桌旁落座一面想。她面前冰镇得恰到好处的，是一大块木瓜，金黄诱人。纱网外的葱茏草木之外的某处，海水在不安地低语。晚餐将是完美的，她知道——岛上的牛肉或许又干又柴，可水果和沙拉足以补偿有余。
 
-“芭芭拉快回来了吧？”过了一会儿她问道。
+「芭芭拉快回来了吧？」过了一会儿她问道。
 
-丹·温特斯利普的脸豁然亮了，像日出时的海滩。“是啊，芭芭拉毕业了。这几天说不上哪天就回来。她要是跟你那位十全十美的侄子碰巧搭上同一条船，那才妙呢。”
+丹·温特斯利普的脸豁然亮了，像日出时的海滩。「是啊，芭芭拉毕业了。这几天说不上哪天就回来。她要是跟你那位十全十美的侄子碰巧搭上同一条船，那才妙呢。」
 
 ===Original===
 “Nice for John Quincy, at any rate,” Miss Minerva replied. “We thought Barbara a lively charming girl when she visited us in the East.”
@@ -324,11 +324,11 @@ Dan Winterslip’s face lighted like the beach at sunrise. “Yes, Barbara has g
 Miss Minerva gave him a shrewd look. “Yes, I’ve heard rumors,” she remarked, “about how lonesome you’ve been.”
 
 ===Chinese===
-“不管怎么说，对约翰·昆西是妙事，”米纳瓦小姐答道，“她到东部做客那会儿，我们都觉得芭芭拉是个活泼迷人的姑娘。”
+「不管怎么说，对约翰·昆西是妙事，」米纳瓦小姐答道，「她到东部做客那会儿，我们都觉得芭芭拉是个活泼迷人的姑娘。」
 
-“她何止如此，”他自豪地表示赞同。女儿是他的心头至宝。“跟你说吧，我想她想得厉害。我一直孤寂得很。”
+「她何止如此，」他自豪地表示赞同。女儿是他的心头至宝。「跟你说吧，我想她想得厉害。我一直孤寂得很。」
 
-米纳瓦小姐精明地看了他一眼。“是啊，我听到过些风言风语，”她说，“说的正是你孤寂得很的事。”
+米纳瓦小姐精明地看了他一眼。「是啊，我听到过些风言风语，」她说，「说的正是你孤寂得很的事。」
 
 ===Original===
 He flushed under his tan. “Amos, I suppose?”
@@ -338,11 +338,11 @@ He flushed under his tan. “Amos, I suppose?”
 “What do you mean, my age? I told you we’re all young out here.” He ate in silence for a moment. “You’re a good sport﻿—I said it and I meant it. You must understand that here in the Islands a man may behave a﻿—a bit differently than he would in the Back Bay.”
 
 ===Chinese===
-他古铜色的脸底下泛起了红。“是阿莫斯说的吧，我猜？”
+他古铜色的脸底下泛起了红。「是阿莫斯说的吧，我猜？」
 
-“哦，可不光是阿莫斯。闲话多了去了，丹。说真的，都你这把年纪了——”
+「哦，可不光是阿莫斯。闲话多了去了，丹。说真的，都你这把年纪了——」
 
-“我这把年纪怎么了？我跟你说过了，我们这儿人人年轻。”他默默吃了一会儿。“你是有雅量的人——我说这话是当真的。你必须明白，在这群岛上，一个男人行事可以比在后湾区（Back Bay）稍微——稍微随便那么一点儿。”
+「我这把年纪怎么了？我跟你说过了，我们这儿人人年轻。」他默默吃了一会儿。「你是有雅量的人——我说这话是当真的。你必须明白，在这群岛上，一个男人行事可以比在后湾区（Back Bay）稍微——稍微随便那么一点儿。」
 
 ===Original===
 “At that,” she smiled, “all men in the Back Bay are not to be trusted. I’m not presuming to rebuke you, Dan. But﻿—for Barbara’s sake﻿—why not select as the object of your devotion a woman you could marry?”
@@ -352,11 +352,11 @@ He flushed under his tan. “Amos, I suppose?”
 “The one I refer to,” Miss Minerva replied, “is known, rather widely, as the Widow of Waikiki.”
 
 ===Chinese===
-“说到这个，”她微笑道，“后湾区的男人也并非个个靠得住。我并不是要教训你，丹。可是——为了芭芭拉——何不给你倾心的对象挑一个你娶得了的女人呢？”
+「说到这个，」她微笑道，「后湾区的男人也并非个个靠得住。我并不是要教训你，丹。可是——为了芭芭拉——何不给你倾心的对象挑一个你娶得了的女人呢？」
 
-“这一个我就娶得了——如果咱们说的是同一位的话。”
+「这一个我就娶得了——如果咱们说的是同一位的话。」
 
-“我说的这一位，”米纳瓦小姐答道，“人家送了她个名号，叫怀基基寡妇，叫得还挺普遍。”
+「我说的这一位，」米纳瓦小姐答道，「人家送了她个名号，叫怀基基寡妇，叫得还挺普遍。」
 
 ===Original===
 “This place is a hotbed of gossip. Arlene Compton is perfectly respectable.”
@@ -368,13 +368,13 @@ He flushed under his tan. “Amos, I suppose?”
 “And a self-made widow.”
 
 ===Chinese===
-“这地方就是谣言的温床。阿琳·康普顿（Arlene Compton）完全是正派人家。”
+「这地方就是谣言的温床。阿琳·康普顿（Arlene Compton）完全是正派人家。」
 
-“从前是个合唱队歌女，我没记错的话。”
+「从前是个合唱队歌女，我没记错的话。」
 
-“不很确切。是个演员——演些小角色——在嫁给康普顿中尉之前。”
+「不很确切。是个演员——演些小角色——在嫁给康普顿中尉之前。」
 
-“还是个自造的寡妇。”
+「还是个自造的寡妇。」
 
 ===Original===
 “Just what do you mean by that?” he flared. His gray eyes glittered.
@@ -384,11 +384,11 @@ He flushed under his tan. “Amos, I suppose?”
 “Lies, all lies!” Dan Winterslip cried. “Pardon me, Minerva, but you mustn’t believe all you hear on the beach.” He was silent for a moment. “What would you say if I told you I proposed to marry this woman?”
 
 ===Chinese===
-“这话究竟什么意思？”他发作了。灰色的眼睛闪闪发亮。
+「这话究竟什么意思？」他发作了。灰色的眼睛闪闪发亮。
 
-“我了解到，她丈夫的飞机在钻石头山上坠毁，是因为他自己情愿那样。是她把他逼上那条路的。”
+「我了解到，她丈夫的飞机在钻石头山上坠毁，是因为他自己情愿那样。是她把他逼上那条路的。」
 
-“谎话，全是谎话！”丹·温特斯利普嚷道，“恕我直言，米纳瓦，海滩上听来的话你可不能全信。”他沉默了片刻。“要是我告诉你，我打算娶这个女人，你会怎么说？”
+「谎话，全是谎话！」丹·温特斯利普嚷道，「恕我直言，米纳瓦，海滩上听来的话你可不能全信。」他沉默了片刻。「要是我告诉你，我打算娶这个女人，你会怎么说？」
 
 ===Original===
 “I’m afraid I’d become rather bromidic,” she answered gently, “and remind you that there’s no fool like an old fool.” He did not speak. “Forgive me, Dan. I’m your first cousin, but a distant relative for all that. It’s really none of my business. I wouldn’t care﻿—but I like you. And I’m thinking of Barbara﻿—”
@@ -398,11 +398,11 @@ He bowed his head. “I know,” he said, “Barbara. Well, there’s no need to
 Miss Minerva smiled. “You know, as I get on in years,” she remarked, “so many wise old saws begin to strike me as utter nonsense. Particularly that one I just quoted.” He looked at her, his eyes friendly again. “This is the best avocado I ever tasted,” she added. “But tell me, Dan, are you sure the mango is a food? Seems more like a spring tonic to me.”
 
 ===Chinese===
-“我怕自己要落俗套了，”她温和地答道，“要提醒你一句：天下傻瓜，老糊涂为最。”他没有作声。“原谅我，丹。我是你的嫡堂妹，可说到底终究隔了一层。这本不关我的事。我原不会多管——可我喜欢你。而且我惦着芭芭拉——”
+「我怕自己要落俗套了，」她温和地答道，「要提醒你一句：天下傻瓜，老糊涂为最。」他没有作声。「原谅我，丹。我是你的嫡堂妹，可说到底终究隔了一层。这本不关我的事。我原不会多管——可我喜欢你。而且我惦着芭芭拉——」
 
-他低下了头。“我知道，”他说，“芭芭拉。唉，用不着激动。我还没对阿琳提过结婚的事。还没有。”
+他低下了头。「我知道，」他说，「芭芭拉。唉，用不着激动。我还没对阿琳提过结婚的事。还没有。」
 
-米纳瓦小姐笑了。“你知道，人上了年纪，”她说，“那么多睿智的老话就开始让我觉得全是胡扯了。尤其是我刚引用的那一句。”他望着她，眼色又友善起来。“这是我吃过的最好的鳄梨，”她补了一句，“不过告诉我，丹，你确定芒果算得上食物吗？在我看来，它更像一味春季的补药。”
+米纳瓦小姐笑了。「你知道，人上了年纪，」她说，「那么多睿智的老话就开始让我觉得全是胡扯了。尤其是我刚引用的那一句。」他望着她，眼色又友善起来。「这是我吃过的最好的鳄梨，」她补了一句，「不过告诉我，丹，你确定芒果算得上食物吗？在我看来，它更像一味春季的补药。」
 
 ===Original===
 By the time they finished dinner the topic of Arlene Compton was forgotten and Dan had completely regained his good nature. They had coffee on his veranda﻿—or, in Island parlance, lanai﻿—which opened off one end of the living-room. This was of generous size, screened on three sides and stretching far down on to the white beach. Outside the brief tropic dusk dimmed the bright colors of Waikiki.
@@ -414,9 +414,9 @@ By the time they finished dinner the topic of Arlene Compton was forgotten and D
 ===Chinese===
 到晚餐结束时，阿琳·康普顿的话题已被抛诸脑后，丹也完全恢复了往日的好脾气。他们在他的游廊上喝咖啡——用岛上的话讲，露台（lanai）——露台从起居室一头开门出去，十分宽敞，三面装着纱网，一直伸展到白沙滩低处。外面，短暂的热带暮色正让怀基基的明艳色彩黯淡下去。
 
-“一丝风也没有，”米纳瓦小姐说。
+「一丝风也没有，」米纳瓦小姐说。
 
-“信风停了，”丹答道。他指的是那种慈惠的风——除了偶有令人不适的间歇之外——从凉爽的东北方吹遍群岛。“恐怕我们要赶上一段科纳天气（Kona weather）了。”
+「信风停了，」丹答道。他指的是那种慈惠的风——除了偶有令人不适的间歇之外——从凉爽的东北方吹遍群岛。「恐怕我们要赶上一段科纳天气（Kona weather）了。」
 
 ===Original===
 “I hope not,” Miss Minerva said.
@@ -426,11 +426,11 @@ By the time they finished dinner the topic of Arlene Compton was forgotten and D
 She smiled gently. “Even youth finds the Kona hard to endure,” she comforted. “I remember when I was here before﻿—in the ’eighties. I was only nineteen, but the memory of the sick wind lingers still.”
 
 ===Chinese===
-“但愿不会，”米纳瓦小姐说。
+「但愿不会，」米纳瓦小姐说。
 
-“如今这天气能把我的精气神整个抽干，”他对她说，颓然坐进椅子里。“年轻什么的，米纳瓦——那不过是我爱说的一句唬人的场面话。”
+「如今这天气能把我的精气神整个抽干，」他对她说，颓然坐进椅子里。「年轻什么的，米纳瓦——那不过是我爱说的一句唬人的场面话。」
 
-她温和地笑了。“连年轻人也觉得科纳风难熬呢，”她宽慰道，“我记得上一回我来这儿——十九世纪八十年代。那时我才十九岁，可那病风的记忆至今萦绕不散。”
+她温和地笑了。「连年轻人也觉得科纳风难熬呢，」她宽慰道，「我记得上一回我来这儿——十九世纪八十年代。那时我才十九岁，可那病风的记忆至今萦绕不散。」
 
 ===Original===
 “I missed you then, Minerva.”
@@ -440,11 +440,11 @@ She smiled gently. “Even youth finds the Kona hard to endure,” she comforted
 “But I heard about you when I came back. That you were tall and blonde and lovely, and nowhere near so prim as they feared you were going to be. A wonderful figure, they said﻿—but you’ve got that yet.”
 
 ===Chinese===
-“那时候我可想你了，米纳瓦。”
+「那时候我错过了你，米纳瓦。」
 
-“可不是。你那时在南太平洋的什么地方闯荡。”
+「可不是。你那时在南太平洋的什么地方闯荡。」
 
-“可我回来以后听说了你的事。说你个子高高的、金发、可爱，一点也不像他们原先担心的那么古板。还说身段好极了——这一点你如今还留着呢。”
+「可我回来以后听说了你的事。说你个子高高的、金发、可爱，一点也不像他们原先担心的那么古板。还说身段好极了——这一点你如今还留着呢。」
 
 ===Original===
 She flushed, but smiled still. “Hush, Dan. We don’t talk that way where I come from.”
@@ -454,11 +454,11 @@ She flushed, but smiled still. “Hush, Dan. We don’t talk that way where I co
 “I remember him,” Miss Minerva said. “Grand parties at the palace. And the afternoons when he sat with his disreputable friends on the royal lanai, and the Royal Hawaiian Band played at his feet, and he haughtily tossed them royal pennies. It was such a colorful, naive spot then, Dan.”
 
 ===Chinese===
-她脸红了，但仍笑着。“少来，丹。在我来的地方，人们不这么说话。”
+她脸红了，但仍笑着。「少来，丹。在我来的地方，人们不这么说话。」
 
-“八十年代啊，”他叹道，“那时的夏威夷才是夏威夷。未受糟蹋，一片轻歌剧般的乐土，老卡拉卡瓦（Kalakaua）坐在他的黄金御座上。”
+「八十年代啊，」他叹道，「那时的夏威夷才是夏威夷。未受糟蹋，一片轻歌剧般的乐土，老卡拉卡瓦（Kalakaua）坐在他的黄金御座上。」
 
-“我记得他，”米纳瓦小姐说，“王宫里的盛大宴会。还有那些下午，他和他那班声名狼藉的朋友坐在王家的露台上，皇家夏威夷乐队在他脚下演奏，他傲然地向他们抛去一枚枚王家的便士。那时的这里，多么绚丽，多么天真啊，丹。”
+「我记得他，」米纳瓦小姐说，「王宫里的盛大宴会。还有那些下午，他和他那班声名狼藉的朋友坐在王家的露台上，皇家夏威夷乐队在他脚下演奏，他傲然地向他们抛去一枚枚王家的便士。那时的这里，多么绚丽，多么天真啊，丹。」
 
 ===Original===
 “It’s been ruined,” he complained sadly. “Too much aping of the mainland. Too much of your damned mechanical civilization﻿—automobiles, phonographs, radios﻿—bah! And yet﻿—and yet, Minerva﻿—away down underneath there are deep dark waters flowing still.”
@@ -468,11 +468,11 @@ She nodded, and they sat for a moment busy with their memories. Presently Dan Wi
 “Oh, do,” urged Miss Minerva.
 
 ===Chinese===
-“全给毁了，”他哀伤地抱怨道，“太过模仿美国本土。太多你们那该死的机械文明——汽车、留声机、收音机——呸！然而——然而，米纳瓦——在那底下深处，幽暗的深水依然在流淌。”
+「全给毁了，」他哀伤地抱怨道，「太过模仿美国本土。太多你们那该死的机械文明——汽车、留声机、收音机——呸！然而——然而，米纳瓦——在那底下深处，幽暗的深水依然在流淌。」
 
-她点点头，两人坐了片刻，各自沉浸在回忆里。过了一会儿，丹·温特斯利普啪地拧亮身边一盏小小的阅读灯。“不介意的话，我翻一眼晚报。”
+她点点头，两人坐了片刻，各自沉浸在回忆里。过了一会儿，丹·温特斯利普啪地拧亮身边一盏小小的阅读灯。「不介意的话，我翻一眼晚报。」
 
-“请便请便，”米纳瓦小姐催促道。
+「请便请便，」米纳瓦小姐催促道。
 
 ===Original===
 She was glad of a moment without talk. For this, after all, was the time she loved Waikiki best. So brief, this tropic dusk, so quick the coming of the soft alluring night. The carpet of the waters, apple-green by day, crimson and gold at sunset, was a deep purple now. On top of that extinct volcano called Diamond Head a yellow eye was winking, as though to hint there might still be fire beneath. Three miles down, the harbor lights began to twinkle, and out toward the reef the lanterns of Japanese sampans glowed intermittently. Beyond, in the roadstead, loomed the battered hulk of an old brig slowly moving toward the channel entrance. Always, out there, a ship or two, in from the East with a cargo of spice or tea or ivory, or eastward bound with a load of tractor salesmen. Ships of all sorts, the spic and span liner and the rakish tramp, ships from Melbourne and Seattle, New York and Yokohama, Tahiti and Rio, any port on the seven seas. For this was Honolulu, the Crossroads of the Pacific﻿—the glamourous crossroads where, they said, in time all paths crossed again. Miss Minerva sighed.
@@ -490,9 +490,9 @@ She was conscious of a quick movement on Dan’s part. She turned and looked at 
 ===Chinese===
 她觉察到丹急促地动了一下。她转过脸看他。他已把报纸放在膝上，直勾勾地望着前方。什么年轻的场面话——眼下全不顶用了。因为他的脸苍老了，苍老了。
 
-“怎么了，丹——”她说。
+「怎么了，丹——」她说。
 
-“我——我在想，米纳瓦，”他缓缓开口道，“再跟我说说你说起的那个侄子吧。”
+「我——我在想，米纳瓦，」他缓缓开口道，「再跟我说说你说起的那个侄子吧。」
 
 ===Original===
 She was surprised, but hid it. “John Quincy?” she said. “He’s just the usual thing, for Boston. Conventional. His whole life has been planned for him, from the cradle to the grave. So far he’s walked the line. The inevitable preparatory school, Harvard, the proper clubs, the family banking house﻿—even gone and got himself engaged to the very girl his mother would have picked for him. There have been times when I hoped he might kick over﻿—the war﻿—but no, he came back and got meekly into the old rut.”
@@ -506,15 +506,15 @@ Miss Minerva smiled. “Dan, compared with that boy, Gibraltar wabbles occasiona
 “He invented discretion. That’s what I’m telling you. I love him﻿—but a little bit of recklessness now and then﻿—However, I’m afraid it’s too late now. John Quincy is nearly thirty.”
 
 ===Chinese===
-她吃了一惊，但掩饰住了。“约翰·昆西？”她说，“照波士顿的标准，他就是个再寻常不过的人。因循守旧。他这一生，从摇篮到坟墓都替他规划好了。到目前为止他一直严守规矩。该上的预科学校，哈佛，该进的俱乐部，家族银行——甚至连订婚，都自己去订了母亲会替他挑的那位姑娘。有好几次我盼着他能闹出点越轨的事来——大战那阵子——可是不，他回来了，乖乖地又落回旧辙里去了。”
+她吃了一惊，但掩饰住了。「约翰·昆西？」她说，「照波士顿的标准，他就是个再寻常不过的人。因循守旧。他这一生，从摇篮到坟墓都替他规划好了。到目前为止他一直严守规矩。该上的预科学校，哈佛，该进的俱乐部，家族银行——甚至连订婚，都自己去订了母亲会替他挑的那位姑娘。有好几次我盼着他能闹出点越轨的事来——大战那阵子——可是不，他回来了，乖乖地又落回旧辙里去了。」
 
-“那么他可靠——稳当？”
+「那么他可靠——稳当？」
 
-米纳瓦小姐笑了。“丹，跟那孩子一比，直布罗陀岩都要偶尔晃上两晃。”
+米纳瓦小姐笑了。「丹，跟那孩子一比，直布罗陀岩都要偶尔晃上两晃。」
 
-“口风紧，我猜是？”
+「口风紧，我猜是？」
 
-“谨慎就是他发明的。我说的就是这个意思。我爱他——可偶尔来那么一点点不管不顾——唉，恐怕现在已经太迟了。约翰·昆西快三十了。”
+「谨慎就是他发明的。我说的就是这个意思。我爱他——可偶尔来那么一点点不管不顾——唉，恐怕现在已经太迟了。约翰·昆西快三十了。」
 
 ===Original===
 Dan Winterslip was on his feet, his manner that of a man who had made an important decision. Beyond the bamboo curtain that hung in the door leading to the living-room a light appeared. “Haku!” Winterslip called. The Jap came swiftly.
@@ -522,9 +522,9 @@ Dan Winterslip was on his feet, his manner that of a man who had made an importa
 “Haku, tell the chauffeur﻿—quick﻿—the big car! I must get to the dock before the *President Tyler* sails for San Francisco. Wikiwiki!”
 
 ===Chinese===
-丹·温特斯利普站起身来，那副神气，俨然一个做出了重大决定的人。通往起居室的门上悬着的竹帘后面亮起了一盏灯。“哈库！”温特斯利普喊道。那日本仆人快步走了过来。
+丹·温特斯利普站起身来，那副神气，俨然一个做出了重大决定的人。通往起居室的门上悬着的竹帘后面亮起了一盏灯。「哈库！」温特斯利普喊道。那日本仆人快步走了过来。
 
-“哈库，告诉司机——快——开那辆大车！我得在泰勒总统号（*President Tyler*）起航去旧金山之前赶到码头。快！快！”
+「哈库，告诉司机——快——开那辆大车！我得在泰勒总统号（*President Tyler*）起航去旧金山之前赶到码头。快！快！」
 
 ===Original===
 The servant disappeared into the living-room, and Winterslip followed. Somewhat puzzled, Miss Minerva sat for a moment, then rose and pushed aside the curtain. “Are you sailing, Dan?” she asked.
@@ -534,11 +534,11 @@ He was seated at his desk, writing hurriedly. “No, no﻿—just a note﻿—I 
 There was an air of suppressed excitement about him. Miss Minerva stepped over the threshold into the living-room. In another moment Haku appeared with an announcement that was unnecessary, for the engine of an automobile was humming in the drive. Dan Winterslip took his hat from the Jap. “Make yourself at home, Minerva﻿—I’ll be back shortly,” he cried, and rushed out.
 
 ===Chinese===
-仆人消失在起居室里，温特斯利普跟了进去。米纳瓦小姐有些纳闷，坐了片刻，随即起身掀开竹帘。“你是要坐船走吗，丹？”她问。
+仆人消失在起居室里，温特斯利普跟了进去。米纳瓦小姐有些纳闷，坐了片刻，随即起身掀开竹帘。「你是要坐船走吗，丹？」她问。
 
-他已坐在书桌前，匆匆写着什么。“不是，不是——一张字条——我必须让它随那条船带走——”
+他已坐在书桌前，匆匆写着什么。「不是，不是——一张字条——我必须让它随那条船带走——」
 
-他周身透着一股强自按捺的兴奋。米纳瓦小姐跨过门槛，走进起居室。不多时哈库出来禀报，其实多此一举，因为一辆汽车的引擎已在车道上嗡嗡作响。丹·温特斯利普从那日本仆人手里接过帽子。“就当在自己家一样，米纳瓦——我去去就回，”他喊了一声，冲了出去。
+他周身透着一股强自按捺的兴奋。米纳瓦小姐跨过门槛，走进起居室。不多时哈库出来禀报，其实多此一举，因为一辆汽车的引擎已在车道上嗡嗡作响。丹·温特斯利普从那日本仆人手里接过帽子。「就当在自己家一样，米纳瓦——我去去就回，」他喊了一声，冲了出去。
 
 ===Original===
 Some business matter, no doubt. Miss Minerva strolled aimlessly about the big airy room, pausing finally before the portrait of Jedediah Winterslip, the father of Dan and Amos, and her uncle. Dan had had it painted from a photograph after the old man’s death; it was the work of an artist whose forte was reputed to be landscapes﻿—oh, it must assuredly have been landscapes, Miss Minerva thought. But even so there was no mistaking the power and personality of this New Englander who had set up in Honolulu as a whaler. The only time she had seen him, in the ’eighties, he had been broken and old, mourning his lost fortune, which had gone with his ships in an Arctic disaster a short time before.
@@ -554,7 +554,7 @@ Well, Dan had brought the family back, Miss Minerva reflected. Won again that lo
 Dan Winterslip was thinking of the ’eighties too as his car sped townward along Kalakaua Avenue. But it was the present that concerned him when they reached the dock and he ran, panting a little, through a dim pier shed toward the gangplank of the *President Tyler*. He had no time to spare, the ship was on the point of sailing. Since it was a through boat from the Orient it left without the ceremonies that attend the departure of a liner plying only between Honolulu and the mainland. Even so, there were cries of “Aloha,” some hearty and some tremulous, most of the travelers were bedecked with leis, and a confused little crowd milled about the foot of the plank.
 
 ===Chinese===
-汽车沿着卡拉卡瓦大道（Kalakaua Avenue）朝城里疾驰，丹·温特斯利普想的也是八十年代。可等车到了码头，让他操心的就是眼下了：他微微喘着气，跑过一间昏暗的码头棚屋，直奔泰勒总统号的跳板。他一分钟也耽搁不得，船眼看就要起航。这是条从远东直航来的船，不在檀香山与美国本土之间专营，离港时便没有班轮启碇的那套仪程。饶是如此，码头上仍响着“阿罗哈”（Aloha）的呼喊，有的情真意切，有的颤颤巍巍，旅客们大多披挂着花环（leis），一小群人乱哄哄地挤在跳板口打转。
+汽车沿着卡拉卡瓦大道（Kalakaua Avenue）朝城里疾驰，丹·温特斯利普想的也是八十年代。可等车到了码头，让他操心的就是眼下了：他微微喘着气，跑过一间昏暗的码头棚屋，直奔泰勒总统号的跳板。他一分钟也耽搁不得，船眼看就要起航。这是条从远东直航来的船，不在檀香山与美国本土之间专营，离港时便没有班轮启碇的那套仪程。饶是如此，码头上仍响着「阿罗哈」（Aloha）的呼喊，有的情真意切，有的颤颤巍巍，旅客们大多披挂着花环（leis），一小群人乱哄哄地挤在跳板口打转。
 
 ===Original===
 Dan Winterslip pushed his way forward and ran up the sharp incline. As he reached the deck he encountered an old acquaintance, Hepworth, the second officer.
@@ -570,13 +570,13 @@ Dan Winterslip pushed his way forward and ran up the sharp incline. As he reache
 ===Chinese===
 丹·温特斯利普挤上前去，跑上陡峭的跳板。他一上甲板，就碰见一位旧相识——二副赫普沃思（Hepworth）。
 
-“我正要找你，”他喊道。
+「我正要找你，」他喊道。
 
-“您好，先生，”赫普沃思说，“乘客名单上没见着您的大名。”
+「您好，先生，」赫普沃思说，「乘客名单上没见着您的大名。」
 
-“是啊，我不是坐船。我是来请你帮个忙的。”
+「是啊，我不是坐船。我是来请你帮个忙的。」
 
-“乐意效劳，温特斯利普先生。”
+「乐意效劳，温特斯利普先生。」
 
 ===Original===
 Winterslip thrust a letter into his hand. “You know my cousin Roger in ’Frisco. Please give him that﻿—him and no one else﻿—as soon after you land as you possibly can. I’m too late for the mail﻿—and I prefer this way anyhow. I’ll be mighty grateful.”
@@ -584,9 +584,9 @@ Winterslip thrust a letter into his hand. “You know my cousin Roger in ’Fris
 “Don’t mention it﻿—you’ve been very kind to me and I’ll be only too happy﻿—I’m afraid you’ll have to go ashore, sir. Just a minute, there﻿—” He took Winterslip’s arm and gently urged him back on to the plank. The instant Dan’s feet touched the dock, the plank was drawn up behind him.
 
 ===Chinese===
-温特斯利普把一封信塞进他手里。“你认识我在旧金山的堂弟罗杰。请把这个交给他——只能交给他，不能给任何别人——你一上岸就尽快送去。邮班我是赶不上了——再说，这条路子我本来就更为中意。我会非常感激的。”
+温特斯利普把一封信塞进他手里。「你认识我在旧金山的堂弟罗杰。请把这个交给他——只能交给他，不能给任何别人——你一上岸就尽快送去。邮班我是赶不上了——再说，这条路子我本来就更为中意。我会非常感激的。」
 
-“哪儿的话——您一直待我很好，我高兴还来不及——恐怕您得上岸了，先生。稍等，那边——”他挽住温特斯利普的手臂，轻轻把他劝回跳板。丹的双脚一沾码头，跳板便在他身后被抽了起来。
+「哪儿的话——您一直待我很好，我高兴还来不及——恐怕您得上岸了，先生。稍等，那边——」他挽住温特斯利普的手臂，轻轻把他劝回跳板。丹的双脚一沾码头，跳板便在他身后被抽了起来。
 
 ===Original===
 For a moment he stood, held by the fascination an Islander always feels at sight of a ship outward bound. Then he turned and walked slowly through the pier-shed. Ahead of him he caught a glimpse of a slender lithe figure which he recognized at once as that of Dick Kaohla, the grandson of Kamaikui. He quickened his pace and joined the boy.
@@ -598,9 +598,9 @@ For a moment he stood, held by the fascination an Islander always feels at sight
 ===Chinese===
 他伫立片刻，被那种岛民望见出港船只时总会涌起的心驰神往攫住了。随后他转过身，慢慢穿过码头棚屋。前方，他瞥见一个苗条轻捷的身影，一眼便认出那是迪克·考赫拉（Dick Kaohla），卡迈库伊的孙子。他加快脚步，赶上了那少年。
 
-“你好啊，迪克，”他说。
+「你好啊，迪克，」他说。
 
-“你好。”那张棕色的脸阴沉着，不友好。
+「你好。」那张棕色的脸阴沉着，不友好。
 
 ===Original===
 “You haven’t been to see me for a long time,” Dan Winterslip said. “Everything all right?”
@@ -610,11 +610,11 @@ For a moment he stood, held by the fascination an Islander always feels at sight
 Dan Winterslip stood for a moment, thoughtfully looking after him. Then he got into the car. “No hurry now,” he remarked to the chauffeur.
 
 ===Chinese===
-“你好久没来看我了，”丹·温特斯利普说，“一切都好吗？”
+「你好久没来看我了，」丹·温特斯利普说，「一切都好吗？」
 
-“好着呢，”考赫拉答道，“当然一切都好。”两人走到街上，少年倏地扭头就走。“晚安。”他咕哝了一句。
+「好着呢，」考赫拉答道，「当然一切都好。」两人走到街上，少年倏地扭头就走。「晚安。」他咕哝了一句。
 
-丹·温特斯利普站了一会儿，若有所思地望着他的背影。然后他上了车。“现在不用赶了，”他对司机说。
+丹·温特斯利普站了一会儿，若有所思地望着他的背影。然后他上了车。「现在不用赶了，」他对司机说。
 
 ===Original===
 When he reappeared in his living-room, Miss Minerva glanced up from the book she was reading. “Were you in time, Dan?” she asked.
@@ -624,11 +624,11 @@ When he reappeared in his living-room, Miss Minerva glanced up from the book she
 “Good,” she said, rising. “I’ll take my book and go upstairs. Pleasant dreams.”
 
 ===Chinese===
-他再回到起居室时，米纳瓦小姐从正读的书上抬起眼。“赶上了吗，丹？”她问。
+他再回到起居室时，米纳瓦小姐从正读的书上抬起眼。「赶上了吗，丹？」她问。
 
-“刚好赶上，”他告诉她。
+「刚好赶上，」他告诉她。
 
-“那就好，”她说着站起身，“我拿书上楼去了。祝你做好梦。”
+「那就好，」她说着站起身，「我拿书上楼去了。祝你做好梦。」
 
 ===Original===
 He waited until she reached the door before he spoke. “Ah﻿—Minerva﻿—don’t trouble to write your nephew about stopping here.”
@@ -640,13 +640,13 @@ He waited until she reached the door before he spoke. “Ah﻿—Minerva﻿—do
 “Oh﻿—good night,” she answered, and left him.
 
 ===Chinese===
-他等她走到门口才开口。“呃——米纳瓦——就不用劳神写信让你侄子住这儿了。”
+他等她走到门口才开口。「呃——米纳瓦——就不用劳神写信让你侄子住这儿了。」
 
-“不写了？丹。”她说，又是一脸不解。
+「不写了？丹。」她说，又是一脸不解。
 
-“不写了。邀请的事我自己办妥了。晚安。”
+「不写了。邀请的事我自己办妥了。晚安。」
 
-“哦——晚安，”她答道，离他而去。
+「哦——晚安，」她答道，离他而去。
 
 ===Original===
 Alone in the great room, he paced restlessly back and forth over the polished floor. In a moment he went out on to the lanai, and found the newspaper he had been reading earlier in the evening. He brought it back to the living-room and tried to finish it, but something seemed to trouble him. His eyes kept straying﻿—straying﻿—with a sharp exclamation he tore one corner from the shipping page, savagely ripped the fragment to bits.
@@ -662,7 +662,7 @@ Again he got up and wandered about. He had intended paying a call down the beach
 He returned to the lanai. There, under a mosquito netting, was the cot where he preferred to sleep; his dressing-room was near at hand. However, it was too early for bed. He stepped through the door on to the beach. Unmistakable, the soft treacherous breath of the Kona fanned his cheek﻿—the “sick wind” that would pile the breakers high along the coast and blight temporarily this Island paradise. There was no moon, the stars that usually seemed so friendly and so close were now obscured. The black water rolled in like a threat. He stood staring out into the dark﻿—out there to the crossroads where paths always crossed again. If you gave them time﻿—if you only gave them time﻿—
 
 ===Chinese===
-他回到露台。那儿蚊帐底下摆着他更爱睡的帆布床；他的更衣室就在近旁。不过，此刻就寝还太早。他迈出门，走到海滩上。错不了的，科纳风那阴柔而不祥的气息扇着他的脸颊——那“病风”将在沿岸堆起高高的碎浪，一时摧残这座岛屿乐园。天上没有月亮，平日显得那么亲切、那么近人的星星，此刻都隐没了。黑沉沉的海水像威胁一般滚滚涌来。他伫立着，凝望黑暗深处——望向那座道路总会重新交会的十字路口。只要你给它们时间——只要你给它们时间——
+他回到露台。那儿蚊帐底下摆着他更爱睡的帆布床；他的更衣室就在近旁。不过，此刻就寝还太早。他迈出门，走到海滩上。错不了的，科纳风那阴柔而不祥的气息扇着他的脸颊——那「病风」将在沿岸堆起高高的碎浪，一时摧残这座岛屿乐园。天上没有月亮，平日显得那么亲切、那么近人的星星，此刻都隐没了。黑沉沉的海水像威胁一般滚滚涌来。他伫立着，凝望黑暗深处——望向那座道路总会重新交会的十字路口。只要你给它们时间——只要你给它们时间——
 
 ===Original===
 As he turned back, his eyes went to the algaroba tree beyond the wire, and he saw the yellow flare of a match. His brother Amos. He had a sudden friendly feeling for Amos, he wanted to go over and talk to him, talk of the far days when they played together on this beach. No use, he knew. He sighed, and the screen door of the lanai banged behind him﻿—the screen door without a lock in a land where locks are few.
@@ -672,7 +672,7 @@ Tired, he sat in the dark to think. His face was turned toward the curtain of ba
 ===Chinese===
 转身往回走时，他的目光落向铁丝网外的那棵牧豆树，他看见一根火柴黄色的光焰。是他弟弟阿莫斯。他对阿莫斯忽生一股亲善之情，想过去同他说说话，聊聊当年他们一起在这片海滩上玩耍的遥远岁月。没有用的，他知道。他叹了口气，露台的纱门在他身后砰地撞上——在这个少有人用锁的地方，一扇不带锁的纱门。
 
-累了，他坐在黑暗里想心事。他的脸朝着隔在他与起居室之间的那道竹帘。竹帘上映出一个影子，静止了一秒，随即消失。他倒吸一口气——影子又来了。“谁在那儿？”他喊道。
+累了，他坐在黑暗里想心事。他的脸朝着隔在他与起居室之间的那道竹帘。竹帘上映出一个影子，静止了一秒，随即消失。他倒吸一口气——影子又来了。「谁在那儿？」他喊道。
 
 ===Original===
 A huge brown arm was thrust through the bamboo. A friendly brown face was framed there.
@@ -684,9 +684,9 @@ A huge brown arm was thrust through the bamboo. A friendly brown face was framed
 ===Chinese===
 一条棕色的大手臂从竹帘间探了进来。一张和善的棕色脸庞嵌在帘子中间。
 
-“你的水果，我放在桌上了，”卡迈库伊说，“我睡觉去了。”
+「你的水果，我放在桌上了，」卡迈库伊说，「我睡觉去了。」
 
-“好。去吧。晚安。”
+「好。去吧。晚安。」
 
 ===Original===
 The woman withdrew. Dan Winterslip was furious with himself. What was the matter with him, anyhow? He who had fought his way through unspeakable terrors in the early days﻿—nervous﻿—on edge﻿—
@@ -698,7 +698,7 @@ When the trades blew again! He wondered. Here at the crossroads one could not be
 ===Chinese===
 女人退了出去。丹·温特斯利普对自己恼火极了。他到底是怎么了？想当年，他闯过多少难以言说的凶险——如今竟神经紧张——风声鹤唳——
 
-“老了，”他喃喃道，“不，老天在上——是科纳风。就是这么回事。科纳风。等信风再吹起来，我就没事了。”
+「老了，」他喃喃道，「不，老天在上——是科纳风。就是这么回事。科纳风。等信风再吹起来，我就没事了。」
 
 等信风再吹起来！他心里犯疑。在这个十字路口，谁也说不准。
 
@@ -962,9 +962,9 @@ Roger Winterslip, the Jap announced, was too busy to meet ferries, but had sent 
 The Jap grinned. “Maybe fog come, maybe it do not. Just now one time maybe it do not. Please.” He held open the car door.
 
 ===Chinese===
-“我一直以为这座城老是雾腾腾的呢。”约翰·昆西说。
+「我一直以为这座城老是雾腾腾的呢。」约翰·昆西说。
 
-那日本人咧嘴一笑：“雾嘛，也许来，也许不来。眼下这一回，多半不来。请。”他拉开车门，一直扶着。
+那日本人咧嘴一笑：「雾嘛，也许来，也许不来。眼下这一回，多半不来。请。」他拉开车门，一直扶着。
 
 ===Original===
 Through bright streets where life appeared to flow with a pleasant rhythm, they bowled along. Beside the curbs stood the colorful carts of the flower venders, unnecessarily painting the lily of existence. Weary traveler though he was, John Quincy took in with every breath a fresh supply of energy. New ambitions stirred within him, bigger, better bond issues than ever before seemed ridiculously easy of attainment.
@@ -990,11 +990,11 @@ At one o’clock he sought out the office where his relative carried on, with co
 ===Chinese===
 一点钟，他去到亲戚的办事处——这位亲戚以工程师兼营造商的身份经营着一番成绩斐然的事业。罗杰本人原来五十七八岁年纪，身材矮小，满面红光。
 
-“你好啊，孩子。”他热络地喊道，“波士顿怎么样？”
+「你好啊，孩子。」他热络地喊道，「波士顿怎么样？」
 
-“大家都很好，”约翰·昆西说，“您实在客气极了——”
+「大家都很好，」约翰·昆西说，「您实在客气极了——」
 
-“哪里的话。见到你真高兴。走吧。”
+「哪里的话。见到你真高兴。走吧。」
 
 ===Original===
 He took John Quincy to a famous club for lunch. In the grill he pointed out several well-known writers. The boy was not unduly impressed, for Longfellow, Whittier and Lowell were not among them. Nevertheless it was a pleasant place, the service perfect, the food of an excellence rare on the codfish coast.
@@ -1006,9 +1006,9 @@ He took John Quincy to a famous club for lunch. In the grill he pointed out seve
 ===Chinese===
 他带约翰·昆西到一家著名的俱乐部用午餐。在烧烤厅里，他指给他看几位名作家。小伙子并未受宠若惊，因为座中并没有朗费罗、惠蒂埃和洛威尔。尽管如此，那地方着实宜人，服务无可挑剔，菜肴之美，在鳕鱼海岸一带殊为罕见。
 
-“那么，”罗杰过了一会儿问道，“你觉得旧金山怎么样？”
+「那么，」罗杰过了一会儿问道，「你觉得旧金山怎么样？」
 
-“我喜欢。”约翰·昆西老老实实地说。
+「我喜欢。」约翰·昆西老老实实地说。
 
 ===Original===
 “No? Do you really mean that?” Roger beamed. “Well, it’s the sort of place that ought to appeal to a New Englander. It’s had a history, brief, but believe me, my boy, one crowded hour of glorious life. It’s sophisticated, knowing, subtle. Contrast it with other cities﻿—for instance, take Los Angeles﻿—”
@@ -1016,7 +1016,7 @@ He took John Quincy to a famous club for lunch. In the grill he pointed out seve
 He was off on a favorite topic and he talked well.
 
 ===Chinese===
-“是吗？当真？”罗杰满面生辉。“唔，这地方正该合新英格兰人的口味。它有过一段历史，虽短暂，可是相信我，孩子，那是浓缩了辉煌人生的一个钟头。它世故、精明、微妙。拿它跟别的城市比比看——比如，拿洛杉矶来说——”
+「是吗？当真？」罗杰满面生辉。「唔，这地方正该合新英格兰人的口味。它有过一段历史，虽短暂，可是相信我，孩子，那是浓缩了辉煌人生的一个钟头。它世故、精明、微妙。拿它跟别的城市比比看——比如，拿洛杉矶来说——」
 
 他谈起了最拿手的话题，而且谈得头头是道。
 
@@ -1026,9 +1026,9 @@ He was off on a favorite topic and he talked well.
 A tall, lean, handsome Englishman was crossing the grill on his way out. “Cope! Cope, my dear fellow!” Roger sped after him and dragged him back. “I knew you at once,” he was saying, “though it must be more than forty years since I last saw you.”
 
 ===Chinese===
-“作家们，”他终于说道，“总爱把城市比作女人。旧金山是这样的女人：关于她，你对家里人可不肯多讲。倒不是说她有哪点不正派——我不是那个意思——只是她的丝袜偏偏薄那么一点，笑声偏偏放浪那么一点——人家会误会的。再说，这段记忆太珍贵了，舍不得拿来讲。嘿。”
+「作家们，」他终于说道，「总爱把城市比作女人。旧金山是这样的女人：关于她，你对家里人可不肯多讲。倒不是说她有哪点不正派——我不是那个意思——只是她的丝袜偏偏薄那么一点，笑声偏偏放浪那么一点——人家会误会的。再说，这段记忆太珍贵了，舍不得拿来讲。嘿。」
 
-一个瘦高俊朗的英国人正穿过烧烤厅往外走。“科佩！科佩，我亲爱的伙计！”罗杰飞快追上去，把他拽了回来。“我一眼就认出你了，”他说，“尽管距我上回见到你，准有四十多年了。”
+一个瘦高俊朗的英国人正穿过烧烤厅往外走。「科佩！科佩，我亲爱的伙计！」罗杰飞快追上去，把他拽了回来。「我一眼就认出你了，」他说，「尽管距我上回见到你，准有四十多年了。」
 
 ===Original===
 The Britisher dropped into a chair. He smiled a wry smile. “My dear old chap,” he said. “Not so literal, if you don’t mind.”
@@ -1038,11 +1038,11 @@ The Britisher dropped into a chair. He smiled a wry smile. “My dear old chap,�
 “Captain. I’m in the Admiralty.”
 
 ===Chinese===
-那英国人落座在椅子里，苦笑了一下。“亲爱的老伙计，”他说，“别把年头报得那么精确，行不行。”
+那英国人落座在椅子里，苦笑了一下。「亲爱的老伙计，」他说，「别把年头报得那么精确，行不行。」
 
-“胡说！”罗杰抗声道，“年头算得了什么？这是我的一位年轻堂侄，波士顿来的约翰·昆西·温特斯利普。呃——您如今的头衔是？”
+「胡说！」罗杰抗声道，「年头算得了什么？这是我的一位年轻堂侄，波士顿来的约翰·昆西·温特斯利普。呃——您如今的头衔是？」
 
-“船长。我在海军部任职。”
+「船长。我在海军部任职。」
 
 ===Original===
 “Really? Captain Arthur Temple Cope, John Quincy.” Roger turned to the Englishman. “You were a midshipman, I believe, when we met in Honolulu. I was talking to Dan about you not a year ago﻿—”
@@ -1056,13 +1056,13 @@ An expression of intense dislike crossed the captain’s face. “Ah, yes, Dan. 
 An uncomfortable silence fell. John Quincy was familiar with the frankness of Englishmen, but he was none the less annoyed by this open display of hostility toward his prospective host. After all, Dan’s last name was Winterslip.
 
 ===Chinese===
-“真的吗？约翰·昆西，这位是阿瑟·坦普尔·科佩（Arthur Temple Cope）船长。”罗杰转向那英国人。“咱们在檀香山相识那会儿，我记得你还是个海军见习生。就在不到一年前，我还跟丹谈起过你——”
+「真的吗？约翰·昆西，这位是阿瑟·坦普尔·科佩（Arthur Temple Cope）船长。」罗杰转向那英国人。「咱们在檀香山相识那会儿，我记得你还是个海军见习生。就在不到一年前，我还跟丹谈起过你——」
 
-一丝强烈的憎恶掠过船长的脸。“啊，是啊，丹。想必还活得兴旺吧？”
+一丝强烈的憎恶掠过船长的脸。「啊，是啊，丹。想必还活得兴旺吧？」
 
-“哦，是啊。”罗杰答道。
+「哦，是啊。」罗杰答道。
 
-“恶人偏偏发迹，”科佩说，“你说气人不气人？”
+「恶人偏偏发迹，」科佩说，「你说气人不气人？」
 
 一阵尴尬的沉默。约翰·昆西领教过英国人的直率，但对这位客人在他未来的东道主面前如此公然表露敌意，仍不免着恼。毕竟，丹也姓温特斯利普。
 
@@ -1074,11 +1074,11 @@ An uncomfortable silence fell. John Quincy was familiar with the frankness of En
 The captain nonchalantly lighted up. “I beg your pardon﻿—what I said about your cousin,” he began. “But really, you know﻿—”
 
 ===Chinese===
-“呃——抽支烟吧。”罗杰提议。
+「呃——抽支烟吧。」罗杰提议。
 
-“谢谢——来一支我的。”科佩说着掏出一只银烟盒。“弗吉尼亚烟草，虽然在皮卡迪利装的盒。不来了？您呢，先生——”他把烟盒递到约翰·昆西面前，对方有点拘谨地谢绝了。
+「谢谢——来一支我的。」科佩说着掏出一只银烟盒。「弗吉尼亚烟草，虽然在皮卡迪利装的盒。不来了？您呢，先生——」他把烟盒递到约翰·昆西面前，对方有点拘谨地谢绝了。
 
-船长若无其事地点上烟。“请原谅——我方才说你堂叔的那些话，”他开口道，“不过说真的，你知道——”
+船长若无其事地点上烟。「请原谅——我方才说你堂叔的那些话，」他开口道，「不过说真的，你知道——」
 
 ===Original===
 “No matter,” said Roger cordially. “Tell me what you’re doing here.”
@@ -1090,13 +1090,13 @@ The captain nonchalantly lighted up. “I beg your pardon﻿—what I said about
 “My dear fellow﻿—the precise nature of my mission is, of course, a secret.” Captain Cope looked suddenly at John Quincy. “By the way, I once knew a very charming girl from Boston. A relative of yours, no doubt.”
 
 ===Chinese===
-“不碍事。”罗杰热络地说，“说说你在这儿做什么。”
+「不碍事。」罗杰热络地说，「说说你在这儿做什么。」
 
-“我要去夏威夷，”船长解释道，“今天三点搭乘澳大利亚轮船启程。替海军部办点差事。到了檀香山，我再南下范宁群岛——归我们所有的一小群岛屿。”他补了一句，一副得意洋洋的家长派头。
+「我要去夏威夷，」船长解释道，「今天三点搭乘澳大利亚轮船启程。替海军部办点差事。到了檀香山，我再南下范宁群岛——归我们所有的一小群岛屿。」他补了一句，一副得意洋洋的家长派头。
 
-“没准是个备选的加煤站吧。”罗杰微笑道。
+「没准是个备选的加煤站吧。」罗杰微笑道。
 
-“亲爱的伙计——我此行任务的确切性质，自然是机密。”科佩船长忽然看向约翰·昆西。“对了，我从前认识一位波士顿来的非常迷人的姑娘。无疑是你的亲戚。”
+「亲爱的伙计——我此行任务的确切性质，自然是机密。」科佩船长忽然看向约翰·昆西。「对了，我从前认识一位波士顿来的非常迷人的姑娘。无疑是你的亲戚。」
 
 ===Original===
 “A﻿—a girl,” repeated John Quincy, puzzled.
@@ -1108,13 +1108,13 @@ The captain nonchalantly lighted up. “I beg your pardon﻿—what I said about
 The captain smiled. “She was no one’s aunt in those days,” he said. “Nothing auntish about her. But that was in Honolulu in the ’eighties﻿—we’d put in there on the old wooden *Reliance*﻿—the poor unlucky ship was limping home crippled from Samoa. Your aunt was visiting at that port﻿—there were dances at the palace, swimming parties﻿—ah, me, to be young again.”
 
 ===Chinese===
-“一——一位姑娘？”约翰·昆西困惑地重复。
+「一——一位姑娘？」约翰·昆西困惑地重复。
 
-“米纳瓦·温特斯利普。”
+「米纳瓦·温特斯利普。」
 
-“哎呀，”约翰·昆西惊道，“您说的是我的米纳瓦姑婆。”
+「哎呀，」约翰·昆西惊道，「您说的是我的米纳瓦姑婆。」
 
-船长笑了。“那个年月她可不是谁的姑婆，”他说，“她身上没有半点姑婆气。那是在十九世纪八十年代的檀香山——我们乘老式木船*Reliance*号停泊在那儿——那艘倒霉的可怜船从萨摩亚一路跛行着狼狈返航。你姑婆当时正在那座港口做客——王宫里有舞会，有游泳聚会——唉，真想再年轻一回啊。”
+船长笑了。「那个年月她可不是谁的姑婆，」他说，「她身上没有半点姑婆气。那是在十九世纪八十年代的檀香山——我们乘老式木船信赖号（*Reliance*）停泊在那儿——那艘倒霉的可怜船从萨摩亚一路跛行着狼狈返航。你姑婆当时正在那座港口做客——王宫里有舞会，有游泳聚会——唉，真想再年轻一回啊。」
 
 ===Original===
 “Minerva’s in Honolulu now,” Roger told him.
@@ -1126,13 +1126,13 @@ The captain smiled. “She was no one’s aunt in those days,” he said. “Not
 “With Dan.” The captain was silent for a moment “Her husband﻿—”
 
 ===Chinese===
-“米纳瓦如今就在檀香山。”罗杰告诉他。
+「米纳瓦如今就在檀香山。」罗杰告诉他。
 
-“不会吧——当真？”
+「不会吧——当真？」
 
-“当真。她住在丹家里。”
+「当真。她住在丹家里。」
 
-“住在丹家。”船长沉默了片刻。“她丈夫——”
+「住在丹家。」船长沉默了片刻。「她丈夫——」
 
 ===Original===
 “Minerva never married,” Roger explained.
@@ -1142,11 +1142,11 @@ The captain smiled. “She was no one’s aunt in those days,” he said. “Not
 “Fine fellow,” Roger said, staring after him. “Frank and British, but a splendid chap.”
 
 ===Chinese===
-“米纳瓦从没结过婚。”罗杰解释道。
+「米纳瓦从没结过婚。」罗杰解释道。
 
-“真是咄咄怪事。”船长说。他朝镶板天花板吐出一个烟圈。“这就更显出波士顿男人们的不是了。我的时间难得归自己支配，但我盼着能去探望她。”他站起身。“真是个意外之喜——又见到了你，老伙计。我马上就得回船上去——你自然明白。”他向两人鞠了一躬，告辞而去。
+「真是咄咄怪事。」船长说。他朝镶板天花板吐出一个烟圈。「这就更显出波士顿男人们的不是了。我的时间难得归自己支配，但我盼着能去探望她。」他站起身。「真是个意外之喜——又见到了你，老伙计。我马上就得回船上去——你自然明白。」他向两人鞠了一躬，告辞而去。
 
-“好人啊。”罗杰目送着他说，“直率得很英国派，不过是个好家伙。”
+「好人啊。」罗杰目送着他说，「直率得很英国派，不过是个好家伙。」
 
 ===Original===
 “I wasn’t especially pleased,” John Quincy admitted, “by the way he spoke of Cousin Dan.”
@@ -1154,9 +1154,9 @@ The captain smiled. “She was no one’s aunt in those days,” he said. “Not
 Roger laughed. “Better get used to it,” he advised. “Dan is not passionately beloved. He’s climbed high, you know, and he’s trampled down a few on his way up. By the way, he wants you to do an errand for him here in San Francisco.”
 
 ===Chinese===
-“他说起丹堂叔的那副口气，”约翰·昆西坦言，“我听着不太痛快。”
+「他说起丹堂叔的那副口气，」约翰·昆西坦言，「我听着不太痛快。」
 
-罗杰大笑。“你最好习惯才是，”他劝道，“丹可不太招人爱戴。他爬得很高，你知道，一路上也踩倒了几个。对了，他要你在这儿、在旧金山替他办一件差事。”
+罗杰大笑。「你最好习惯才是，」他劝道，「丹可不太招人爱戴。他爬得很高，你知道，一路上也踩倒了几个。对了，他要你在这儿、在旧金山替他办一件差事。」
 
 ===Original===
 “Me!” cried John Quincy. “An errand?”
@@ -1168,13 +1168,13 @@ Roger laughed. “Better get used to it,” he advised. “Dan is not passionate
 “Precisely. In the meantime I propose to show you about town.”
 
 ===Chinese===
-“我！”约翰·昆西叫道，“一件差事？”
+「我！」约翰·昆西叫道，「一件差事？」
 
-“不错。你该觉得脸上有光才是。丹可不是谁都信的。不过，这件事得等到天黑才能办。”
+「不错。你该觉得脸上有光才是。丹可不是谁都信的。不过，这件事得等到天黑才能办。」
 
-“等到天黑。”这位波士顿来的年轻人茫然重复。
+「等到天黑。」这位波士顿来的年轻人茫然重复。
 
-“正是。趁这工夫，我提议带你逛逛这座城。”
+「正是。趁这工夫，我提议带你逛逛这座城。」
 
 ===Original===
 “But﻿—you’re busy. I couldn’t think of taking you away﻿—”
@@ -1182,9 +1182,9 @@ Roger laughed. “Better get used to it,” he advised. “Dan is not passionate
 Roger laid his hand on John Quincy’s shoulder. “My boy, no westerner is ever too busy to show a man from the East about his city. I’ve been looking forward to this chance for weeks. And since you insist on sailing tomorrow at ten, we must make the most of our time.”
 
 ===Chinese===
-“可是——您那么忙。我怎么忍心占用您——”
+「可是——您那么忙。我怎么忍心占用您——」
 
-罗杰把手搭在约翰·昆西肩上。“孩子，西部人再忙，也决计忙不到没工夫领东部来的客人逛逛自己的城市。这机会我盼了好几个星期了。你既然坚持明天十点上船，咱们就得把时间用到极致。”
+罗杰把手搭在约翰·昆西肩上。「孩子，西部人再忙，也决计忙不到没工夫领东部来的客人逛逛自己的城市。这机会我盼了好几个星期了。你既然坚持明天十点上船，咱们就得把时间用到极致。」
 
 ===Original===
 Roger proved an adept at making the most of one’s time in San Francisco. After an exhilarating afternoon of motoring over the town and the surrounding country, he brought John Quincy back to the house at six, urging him to dress quickly for a dinner of which he apparently had great hopes.
@@ -1202,7 +1202,7 @@ The boy’s trunk was in his room, and as he put on a dinner coat he looked forw
 The restaurant more than justified Roger’s hopes of it. John Quincy began to glow with a warm friendly feeling for all the world, particularly this city by the western gate. He did not think of himself as a stranger here. He wasn’t a stranger, anyhow. The sensation he had first experienced in the harbor returned to him. He had been here before, he was treading old familiar ground. In far, forgotten, happy times he had known the life of this city’s streets. Strange, but true. He spoke to Roger about it.
 
 ===Chinese===
-“有家小馆子，我要你去尝尝。”落座后，罗杰解释道——那馆子外表毫不显眼。“吃完咱们再去哥伦比亚剧院看那出歌舞喜剧。”
+「有家小馆子，我要你去尝尝。」落座后，罗杰解释道——那馆子外表毫不显眼。「吃完咱们再去哥伦比亚剧院看那出歌舞喜剧。」
 
 这家馆子远不止没辜负罗杰的期望。约翰·昆西渐渐心头暖热，对全世界、尤其对这座西部门户之城生出一股暖融融的善意。他不觉得自己是此地的外人。反正他本来就不是外人。他初进港口时体验到的那种感觉又回来了：他从前来过这里，此刻正踏在旧日熟悉的土地上。在遥远得已被遗忘的幸福年代，他就熟识这座城市街头的生活。奇怪，然而千真万确。他把这感觉讲给罗杰听。
 
@@ -1214,11 +1214,11 @@ Roger smiled. “A Winterslip, after all,” he said. “And they told me you we
 “Probably. Just the blood of the roaming Winterslips in your veins.” He leaned across the table. “How would you like to come to San Francisco to live?”
 
 ===Chinese===
-罗杰微微一笑。“到底是温特斯利普家的人，”他说，“人家还告诉我，你不过是——不过是块清教徒活化石呢。我父亲从前也常有你说的那种感觉，只不过他每进一座新城，那感觉便会袭上来。看来轮回转世之说，也许真有几分道理。”
+罗杰微微一笑。「到底是温特斯利普家的人，」他说，「人家还告诉我，你不过是——不过是块清教徒活化石呢。我父亲从前也常有你说的那种感觉，只不过他每进一座新城，那感觉便会袭上来。看来轮回转世之说，也许真有几分道理。」
 
-“胡说。”约翰·昆西道。
+「胡说。」约翰·昆西道。
 
-“多半是胡说。不过是你血管里流着流浪的温特斯利普家的血罢了。”他隔着桌子探讨身来。“搬到旧金山来住，你觉得怎么样？”
+「多半是胡说。不过是你血管里流着流浪的温特斯利普家的血罢了。」他隔着桌子探过身来。「搬到旧金山来住，你觉得怎么样？」
 
 ===Original===
 “Wha-what?” asked John Quincy, startled.
@@ -1226,9 +1226,9 @@ Roger smiled. “A Winterslip, after all,” he said. “And they told me you we
 “I’m getting along in years, and I’m all alone. Lots of financial details in my office﻿—take you in there and let you look after them. Make it worth your while.”
 
 ===Chinese===
-“什——什么？”约翰·昆西愕然问道。
+「什——什么？」约翰·昆西愕然问道。
 
-“我上年纪了，又孤身一人。我事务所里财务上的细务一大堆——把你带进去，交给你照管。报酬上亏待不了你。”
+「我上年纪了，又孤身一人。我事务所里财务上的细务一大堆——把你带进去，交给你照管。报酬上亏待不了你。」
 
 ===Original===
 “No, no, thank you,” said John Quincy firmly. “I belong back east. Besides, I could never persuade Agatha to come out here.”
@@ -1238,11 +1238,11 @@ Roger smiled. “A Winterslip, after all,” he said. “And they told me you we
 “Agatha Parker﻿—the girl I’m engaged to﻿—in a way. Been sort of understood between us for several years. No,” he added, “I guess I’d better stay where I belong.”
 
 ===Chinese===
-“不，不，谢谢您。”约翰·昆西斩钉截铁地说，“我的根在东部。再说，我说什么也劝不动阿加莎到这边来。”
+「不，不，谢谢您。」约翰·昆西斩钉截铁地说，「我的根在东部。再说，我说什么也劝不动阿加莎到这边来。」
 
-“哪个阿加莎？”
+「哪个阿加莎？」
 
-“阿加莎·帕克（Agatha Parker）——和我订了婚的姑娘——算是订了婚吧。好几年来，我们俩就算心照不宣了。不行，”他补了一句，“我看我还是待在我该待的地方好。”
+「阿加莎·帕克（Agatha Parker）——和我订了婚的姑娘——算是订了婚吧。好几年来，我们俩就算心照不宣了。不行，」他补了一句，「我看我还是待在我该待的地方好。」
 
 ===Original===
 Roger Winterslip looked his disappointment. “Probably had,” he admitted. “I fancy no girl with that name would follow you here. Though a girl worth having will follow her man anywhere﻿—but no matter.” He studied John Quincy keenly for a moment. “I must have been wrong about you, anyhow.”
@@ -1250,9 +1250,9 @@ Roger Winterslip looked his disappointment. “Probably had,” he admitted. “
 John Quincy felt a sudden resentment. “Just what do you mean by that?” he inquired.
 
 ===Chinese===
-罗杰·温特斯利普一脸失望。“大概是得待在你该待的地方，”他承认道，“我看，叫这种名字的姑娘多半不会跟你上这儿来。虽说值得一娶的姑娘，天涯海角也肯跟着她的男人——罢了，不提了。”他锐利地打量了约翰·昆西片刻。“反正，我八成是看错你了。”
+罗杰·温特斯利普一脸失望。「大概是得待在你该待的地方，」他承认道，「我看，叫这种名字的姑娘多半不会跟你上这儿来。虽说值得一娶的姑娘，天涯海角也肯跟着她的男人——罢了，不提了。」他锐利地打量了约翰·昆西片刻。「反正，我八成是看错你了。」
 
-约翰·昆西忽然起了反感。“您这话究竟是什么意思？”他问。
+约翰·昆西忽然起了反感。「您这话究竟是什么意思？」他问。
 
 ===Original===
 “In the old days,” Roger said, “Winterslips were the stuff of which pioneers are made. They didn’t cling to the apron-strings of civilization. They got up some fine morning and nonchalantly strolled off beyond the horizon. They lived﻿—but there, you’re of another generation. You can’t understand.”
@@ -1260,9 +1260,9 @@ John Quincy felt a sudden resentment. “Just what do you mean by that?” he in
 “Why can’t I?” demanded John Quincy.
 
 ===Chinese===
-“想当年，”罗杰说，“温特斯利普家的人个个是拓荒者的料。他们不攥着文明母亲的裙带不放。哪个晴好的早晨起了身，便潇潇洒洒地信步走到地平线之外。他们才叫活过——可是得，你们是另一代人了。你不会懂的。”
+「想当年，」罗杰说，「温特斯利普家的人个个是拓荒者的料。他们不攥着文明母亲的裙带不放。哪个晴好的早晨起了身，便潇潇洒洒地信步走到地平线之外。他们才叫活过——可是得，你们是另一代人了。你不会懂的。」
 
-“我为什么不会懂？”约翰·昆西质问。
+「我为什么不会懂？」约翰·昆西质问。
 
 ===Original===
 “Because the same old rut has evidently been good enough for you. You’ve never known a thrill. Or have you? Have you ever forgot to go to bed because of some utterly silly reason﻿—because, for example, you were young and the moon was shining on a beach lapped by southern seas? Have you ever lied like a gentleman to protect a woman not worth the trouble? Ever made love to the wrong girl?”
@@ -1270,9 +1270,9 @@ John Quincy felt a sudden resentment. “Just what do you mean by that?” he in
 “Of course not,” said John Quincy stiffly.
 
 ===Chinese===
-“因为那条一成不变的老车辙，显然你就觉得挺好了。你从来不曾体验过刺激。或者说，有过吗？你可曾因为某个十足无聊的缘由忘了上床睡觉——比如，只因为你正年轻，南方的海洋轻舔着沙滩，月色正照在那沙滩上？你可曾为了保护一个不值当的女人，像个绅士那样撒谎？可曾爱错过姑娘？”
+「因为那条一成不变的老车辙，显然你就觉得挺好了。你从来不曾体验过刺激。或者说，有过吗？你可曾因为某个十足无聊的缘由忘了上床睡觉——比如，只因为你正年轻，南方的海洋轻舔着沙滩，月色正照在那沙滩上？你可曾为了保护一个不值当的女人，像个绅士那样撒谎？可曾爱错过姑娘？」
 
-“当然没有。”约翰·昆西板着脸说。
+「当然没有。」约翰·昆西板着脸说。
 
 ===Original===
 “Ever run for your life through crooked streets in the rowdy quarter of a strange town? Ever fought with a ship’s officer﻿—the old-fashioned kind with fists like flying hams? Ever gone out on a man hunt and when you got your quarry cornered, leaped upon him with no weapon but your bare hands? Have you ever﻿—”
@@ -1284,11 +1284,11 @@ John Quincy felt a sudden resentment. “Just what do you mean by that?” he in
 John Quincy deigned no reply. There was an odd light in the older man’s eyes﻿—was Roger secretly laughing at him? He appeared to be, and the boy resented it.
 
 ===Chinese===
-“可曾在陌生城市喧嚣的街区里，沿着七弯八拐的街巷没命奔逃？可曾跟船上的军官干过架——老式的那种，一对拳头抡起来像两只飞舞的火腿？可曾出马追捕凶徒，把猎物逼进死角后，赤手空拳、只身扑上去？你可曾——”
+「可曾在陌生城市喧嚣的街区里，沿着七弯八拐的街巷没命奔逃？可曾跟船上的军官干过架——老式的那种，一对拳头抡起来像两只飞舞的火腿？可曾出马追捕凶徒，把猎物逼进死角后，赤手空拳、只身扑上去？你可曾——」
 
-“您说的这种人，”约翰·昆西插嘴道，“实在谈不上可敬。”
+「您说的这种人，」约翰·昆西插嘴道，「实在谈不上可敬。」
 
-“多半谈不上。”罗杰表示同意。“可是——那些都是我自己往日的事啊，孩子。”他忧伤地望着约翰·昆西。“是啊，我八成是看错你了。说到底，还是块清教徒活化石。”
+「多半谈不上。」罗杰表示同意。「可是——那些都是我自己往日的事啊，孩子。」他忧伤地望着约翰·昆西。「是啊，我八成是看错你了。说到底，还是块清教徒活化石。」
 
 约翰·昆西不屑作答。老人眼里有一道古怪的光——罗杰是在暗地里笑话他吗？看来正是如此，小伙子为此老大不痛快。
 
@@ -1300,7 +1300,7 @@ But he forgot to be resentful at the revue, which proved to be witty and gay, an
 ===Chinese===
 不过一到歌舞喜剧场上，他就忘了不快——那出戏果然诙谐欢快，十一点钟罗杰和他走出剧院时，两人又成了最要好的朋友。跨进罗杰的汽车时，老人向司机报了个俄罗斯山上的地址。
 
-“丹在旧金山的宅子，”他跟在约翰·昆西身后上车时解释道，“他每年过来住两个月光景，在这儿置了个窝。他的钱比我多。”
+「丹在旧金山的宅子，」他跟在约翰·昆西身后上车时解释道，「他每年过来住两个月光景，在这儿置了个窝。他的钱比我多。」
 
 ===Original===
 Dan’s San Francisco house? “Oh,” said John Quincy, “the errand you mentioned?”
@@ -1310,9 +1310,9 @@ Roger nodded. “Yes.” He snapped on a light in the top of the limousine, and 
 John Quincy removed a sheet of note paper from the envelope. The message appeared to be rather hastily scrawled.
 
 ===Chinese===
-丹在旧金山的宅子？“哦，”约翰·昆西说，“就是您说的那件差事？”
+丹在旧金山的宅子？「哦，」约翰·昆西说，「就是您说的那件差事？」
 
-罗杰点头。“正是。”他啪的一声打开豪华轿车顶上的灯，从口袋里取出一只信封。“读读这封信。两天前，泰勒总统号的二副亲手把它交到了我手里。”
+罗杰点头。「正是。」他啪的一声打开豪华轿车顶上的灯，从口袋里取出一只信封。「读读这封信。两天前，泰勒总统号的二副亲手把它交到了我手里。」
 
 约翰·昆西从信封里抽出一张信笺。信上的字迹显得是匆匆涂就。
 
@@ -1324,11 +1324,11 @@ John Quincy removed a sheet of note paper from the envelope. The message appeare
 > “**Your Cousin Dan**.”
 
 ===Chinese===
-> “亲爱的罗杰：”他读道。“你能帮我一个大忙——你，还有那位波士顿来的、要在你处小住、取道前来此地的稳重的小伙子。首先，代我向约翰·昆西问好，并告诉他，在岛上期间，务必把我的家当作他自己的家。我高兴还来不及呢。
-> “至于那件差事。你手里有我俄罗斯山宅子的钥匙。上去一趟——最好夜里去，看房人多半不在。屋里灯是灭的，不过食品间里能找到蜡烛。顶楼的储藏室里有一只棕色的旧衣箱。多半上了锁——若上了锁，就把锁砸开。箱子下层，你会找到一只包着铜皮的破旧的奥希亚木盒。盒上有起首字母——T.M.B.
-> “把它包好带走。抱着挺费胳膊，不过你们对付得来。让约翰·昆西把它藏进他的行李，等哪个漆黑的夜里，船行到差不多一半，我要他把它拿到甲板上，悄悄丢下海去。告诉他，务必别让任何人瞧见。就这些。不过拿到盒子后，给我发一封措辞谨慎的电报；等太平洋终于把它收下了，再让他给我来一封无线电报。到那时我就睡得安稳些了。
-> “一个字也别说，罗杰。对谁都一个字也别说。你会明白的。有时候，死去的往事要把它的死者掩埋掉，也需要有人从旁帮上一把。
-> “**你的堂兄丹**。”
+> 「亲爱的罗杰：」他读道。「你能帮我一个大忙——你，还有那位波士顿来的、要在你处小住、取道前来此地的稳重的小伙子。首先，代我向约翰·昆西问好，并告诉他，在岛上期间，务必把我的家当作他自己的家。我高兴还来不及呢。」
+> 「至于那件差事。你手里有我俄罗斯山宅子的钥匙。上去一趟——最好夜里去，看房人多半不在。屋里灯是灭的，不过食品间里能找到蜡烛。顶楼的储藏室里有一只棕色的旧衣箱。多半上了锁——若上了锁，就把锁砸开。箱子下层，你会找到一只包着铜皮的破旧的奥希亚木盒。盒上有起首字母——T.M.B.」
+> 「把它包好带走。抱着挺费胳膊，不过你们对付得来。让约翰·昆西把它藏进他的行李，等哪个漆黑的夜里，船行到差不多一半，我要他把它拿到甲板上，悄悄丢下海去。告诉他，务必别让任何人瞧见。就这些。不过拿到盒子后，给我发一封措辞谨慎的电报；等太平洋终于把它收下了，再让他给我来一封无线电报。到那时我就睡得安稳些了。」
+> 「一个字也别说，罗杰。对谁都一个字也别说。你会明白的。有时候，死去的往事要把它的死者掩埋掉，也需要有人从旁帮上一把。」
+> 「**你的堂兄丹**。」
 
 ===Original===
 Solemnly John Quincy handed the letter back into Roger’s keeping. The older man thoughtfully tore it to bits and tossed them through the car window open beside him. “Well,” said John Quincy. “Well﻿—” A fitting comment eluded him.
@@ -1338,11 +1338,11 @@ Solemnly John Quincy handed the letter back into Roger’s keeping. The older ma
 “I﻿—I suppose so,” John Quincy agreed.
 
 ===Chinese===
-约翰·昆西神色郑重地把信交还罗杰保管。老人若有所思地把它撕成碎片，从身旁敞开的车窗撒了出去。“这个，”约翰·昆西说，“这个——”他想不出一句贴切的评语。
+约翰·昆西神色郑重地把信交还罗杰保管。老人若有所思地把它撕成碎片，从身旁敞开的车窗撒了出去。「这个，」约翰·昆西说，「这个——」他想不出一句贴切的评语。
 
-“简单得很嘛。”罗杰含笑说，“要是这么轻而易举就能帮可怜的老丹睡个安稳觉，咱们何乐而不为，嗯？”
+「简单得很嘛。」罗杰含笑说，「要是这么轻而易举就能帮可怜的老丹睡个安稳觉，咱们何乐而不为，嗯？」
 
-“我——我想是吧。”约翰·昆西表示同意。
+「我——我想是吧。」约翰·昆西表示同意。
 
 ===Original===
 They had climbed Russian Hill, and were speeding along a deserted avenue lined by imposing mansions. Roger leaned forward. “Go on to the corner,” he said to the chauffeur. “We can walk back,” he explained to John Quincy. “Best not to leave the car before the house. Might excite suspicion.”
@@ -1350,9 +1350,9 @@ They had climbed Russian Hill, and were speeding along a deserted avenue lined b
 Still John Quincy had no comment to make. They alighted at the corner and walked slowly back along the avenue. In front of a big stone house, Roger paused. He looked carefully in all directions, then ran with surprising speed up the steps. “Come on,” he called softly.
 
 ===Chinese===
-车子已爬上俄罗斯山，正沿着一条空无一人的大道飞驰，道旁华宅森然。罗杰欠身向前。“开到街角。”他对司机说。“咱们走回去，”他向约翰·昆西解释，“车最好别停在房子跟前，怕惹人起疑。”
+车子已爬上俄罗斯山，正沿着一条空无一人的大道飞驰，道旁华宅森然。罗杰欠身向前。「开到街角。」他对司机说。「咱们走回去，」他向约翰·昆西解释，「车最好别停在房子跟前，怕惹人起疑。」
 
-约翰·昆西依旧无话可说。他们在街角下了车，沿着大道缓缓往回走。走到一座石头大宅跟前，罗杰停住脚。他仔细望了望四面八方，随即以出人意料的敏捷窜上台阶。“来。”他压低嗓子唤道。
+约翰·昆西依旧无话可说。他们在街角下了车，沿着大道缓缓往回走。走到一座石头大宅跟前，罗杰停住脚。他仔细望了望四面八方，随即以出人意料的敏捷窜上台阶。「来。」他压低嗓子唤道。
 
 ===Original===
 John Quincy came. Roger unlocked the door and they stepped into a dark vestibule. Beyond that, darker still, was a huge hall, the dim suggestion of a grand staircase. Here and there an article of furniture, shrouded in white, stood like a ghost, marooned but patient. Roger took out a box of matches.
@@ -1362,7 +1362,7 @@ John Quincy came. Roger unlocked the door and they stepped into a dark vestibule
 ===Chinese===
 约翰·昆西跟了上去。罗杰开锁开门，两人跨进一间黑黢黢的门厅。门厅再往里，更是黑得深不可测，是一个巨大的厅堂，隐约透出一段气派楼梯的影子。四处零星立着蒙了白布罩的家具，像一尊尊幽灵，如遭弃置，却兀自耐心。罗杰掏出一盒火柴。
 
-“本来想带支手电筒的，”他说，“可忘得干干净净。在这儿等等——我去食品间找那些蜡烛。”
+「本来想带支手电筒的，」他说，「可忘得干干净净。在这儿等等——我去食品间找那些蜡烛。」
 
 ===Original===
 He went off into the dark. John Quincy took a few cautious steps. He was about to sit down on a chair﻿—but it was like sitting on the lap of a ghost. He changed his mind, stood in the middle of the floor, waited. Quiet, deathly quiet. The black had swallowed Roger, with not so much as a gurgle.
@@ -1384,9 +1384,9 @@ Roger led the way up the grand staircase, then up a narrower flight. At the foot
 ===Chinese===
 罗杰领头登上那座气派的大楼梯，接着又登上一段较窄的楼梯。在第三段楼梯脚下、三楼一条闷不透气的过道里，他停了下来。
 
-“到了，”他说，“这楼梯通向屋顶底下的储藏室。老天作证，我这种年纪实在干不动这种事了。我本想带把凿子来对付那把锁。我知道工具搁在哪儿——我去去就回。你先上去，找到那只衣箱。”
+「到了，」他说，「这楼梯通向屋顶底下的储藏室。老天作证，我这种年纪实在干不动这种事了。我本想带把凿子来对付那把锁。我知道工具搁在哪儿——我去去就回。你先上去，找到那只衣箱。」
 
-“好——好吧。”约翰·昆西应道。
+「好——好吧。」约翰·昆西应道。
 
 ===Original===
 Again Roger left him. John Quincy hesitated. Something about a deserted house at midnight to dismay the stoutest heart﻿—but nonsense! He was a grown man. He smiled, and started up the narrow stair. High above his head the yellow light of the candle flickered on the brown rafters of the unfinished store room.
@@ -1408,7 +1408,7 @@ A bit of moonlight struggled in through a far window, and suddenly between John 
 ===Chinese===
 他正要回身，一只手从他背后伸过来，把他手里的蜡烛打落在地。蜡烛在地板上滚了滚，熄灭了。
 
-这可实在无礼！“喂，”约翰·昆西喊道，“你——你是谁？”
+这可实在无礼！「喂，」约翰·昆西喊道，「你——你是谁？」
 
 一缕月色从远处一扇窗里挣扎着透进来，蓦地，约翰·昆西和那点远光之间耸出一个男人下定决心的身影。冥冥中有什么告诉小伙子，他最好准备招架，可是在他来的地方，人总还有一两秒钟的工夫做准备。这儿却没有。一记拳头飞来，正中他的脸，波士顿的约翰·昆西·温特斯利普栽倒在旧金山一间阁楼的垃圾堆里。有那么一秒钟，他听见了行星相撞的轰响，随后是大脚板砸在楼梯上的哐哐声。再往后，便只剩他和满地狼藉了。
 
@@ -1418,9 +1418,9 @@ He got up, thoroughly angry, and began brushing off the dinner coat that had bee
 “How should I know?” inquired John Quincy with pardonable peevishness. “He didn’t introduce himself to me.” His cheek was stinging; he put his handkerchief to it and noted in the light of Roger’s candle that it was red when it came away. “He wore a ring,” added John Quincy. “Damned bad taste!”
 
 ===Chinese===
-他爬起来，怒不可遏，开始掸那件曾是他裁缝骄傲的无尾礼服。罗杰赶到了。“刚才那人是谁？”他气喘吁吁地问，“有人顺着后楼梯跑到厨房去了。是谁？”
+他爬起来，怒不可遏，开始掸那件曾是他裁缝骄傲的无尾礼服。罗杰赶到了。「刚才那人是谁？」他气喘吁吁地问，「有人顺着后楼梯跑到厨房去了。是谁？」
 
-“我怎么会知道？”约翰·昆西问道，这股火气倒也情有可原。“他又没跟我互通姓名。”他的脸颊火辣辣地疼；他把手帕按上去，就着罗杰的烛光一看，手帕拿下来时已经红了。“那人手上戴着戒指，”约翰·昆西补充道，“俗气得要命！”
+「我怎么会知道？」约翰·昆西问道，这股火气倒也情有可原。「他又没跟我互通姓名。」他的脸颊火辣辣地疼；他把手帕按上去，就着罗杰的烛光一看，手帕拿下来时已经红了。「那人手上戴着戒指，」约翰·昆西补充道，「俗气得要命！」
 
 ===Original===
 “Hit you, eh?” inquired Roger.
@@ -1432,11 +1432,11 @@ He got up, thoroughly angry, and began brushing off the dinner coat that had bee
 John Quincy continued to brush himself off. Poor old Dan’s plight gave him a vast pain, a pain which had nothing to do with his throbbing jaw. A fine nerve poor old Dan had to ask a complete stranger to offer his face for punishment in a dusty attic at midnight. What was it all about, anyhow?
 
 ===Chinese===
-“打中你了，嗯？”罗杰问。
+「打中你了，嗯？」罗杰问。
 
-“可不是嘛。”
+「可不是嘛。」
 
-“瞧！”罗杰喊道。他指了过去。“衣箱的锁砸开了。”他走过去查看。“盒子也不见了。可怜的老丹！”
+「瞧！」罗杰喊道。他指了过去。「衣箱的锁砸开了。」他走过去查看。「盒子也不见了。可怜的老丹！」
 
 约翰·昆西继续掸着衣服。可怜的老丹这番处境，让他浑身泛起一阵无边无际的难受，这难受与他突突跳痛的下巴毫不相干。可怜的老丹脸皮可真厚，竟好意思请一个素昧平生的人，大半夜在一间积尘的阁楼里把脸凑上去挨打。这到底是怎么回事？
 
@@ -1446,9 +1446,9 @@ Roger continued his search. “No use,” he announced. “The box is gone, that
 John Quincy picked up the candle and relighted it from Roger’s flame. Silently they went below. The outer door of the kitchen stood open. “Left that way,” said Roger. “And, see”﻿—he pointed to a window with a broken pane﻿—“that’s where he came in.”
 
 ===Chinese===
-罗杰继续搜寻。“没用了，”他宣布，“盒子不见了，明摆着的。走，咱们下楼四处看看。你的蜡烛在地上呢。”
+罗杰继续搜寻。「没用了，」他宣布，「盒子不见了，明摆着的。走，咱们下楼四处看看。你的蜡烛在地上呢。」
 
-约翰·昆西拾起蜡烛，就着罗杰的烛火重新点上。两人默然下楼。厨房的外门敞开着。“他是打那儿走的，”罗杰说，“还有，瞧——”他指着一扇破了一格玻璃的窗——“他是打这儿进来的。”
+约翰·昆西拾起蜡烛，就着罗杰的烛火重新点上。两人默然下楼。厨房的外门敞开着。「他是打那儿走的，」罗杰说，「还有，瞧——」他指着一扇破了一格玻璃的窗——「他是打这儿进来的。」
 
 ===Original===
 “How about the police?” suggested John Quincy.
@@ -1458,9 +1458,9 @@ Roger stared at him. “The police? I should say not! Where’s your discretion,
 The note of reproof in his voice angered John Quincy anew. They left the extinguished candles on a table in the hall, and returned to the street.
 
 ===Chinese===
-“报不报警？”约翰·昆西提议。
+「报不报警？」约翰·昆西提议。
 
-罗杰瞪着他。“报警？我看万万不可！你的稳重劲儿哪儿去了，孩子？这可不是警察管的事。明天我叫人给那扇窗换块新玻璃。走吧——咱们还是回家去。咱们白跑了一趟。”
+罗杰瞪着他。「报警？我看万万不可！你的稳重劲儿哪儿去了，孩子？这可不是警察管的事。明天我叫人给那扇窗换块新玻璃。走吧——咱们还是回家去。咱们白跑了一趟。」
 
 话音里的责备意味让约翰·昆西又冒起火来。他们把熄灭的蜡烛搁在门厅的桌上，回到街上。
 
@@ -1472,11 +1472,11 @@ The note of reproof in his voice angered John Quincy anew. They left the extingu
 “If you could only have held that fellow till I came﻿—”
 
 ===Chinese===
-“唉，我只好给丹打电报了。”朝街角走去的路上，罗杰说，“只怕他会为此大为不安。这事也难让他对你增添好感。”
+「唉，我只好给丹打电报了。」朝街角走去的路上，罗杰说，「只怕他会为此大为不安。这事也难让他对你增添好感。」
 
-“没有他的疼爱，”约翰·昆西说，“我也凑合过得下去。”
+「没有他的疼爱，」约翰·昆西说，「我也凑合过得下去。」
 
-“你要是能撑到我赶来时再放走那家伙——”
+「你要是能撑到我赶来时再放走那家伙——」
 
 ===Original===
 “Look here,” said John Quincy, “I was taken unawares. How could I know that I was going up against the heavyweight champion in that attic? He came at me out of the dark﻿—and I’m not in condition﻿—”
@@ -1486,11 +1486,11 @@ The note of reproof in his voice angered John Quincy anew. They left the extingu
 “I see my mistake,” went on John Quincy. “I should have trained for this trip out here. A stiff course in a gymnasium. But don’t worry. The next lad that makes a pass at me will find a different target. I’ll do a daily three dozen and I’ll take boxing lessons. From now on until I get home, I’ll be expecting the worst.”
 
 ===Chinese===
-“您听我说，”约翰·昆西道，“我是猝不及防。我哪能想到，在那阁楼里等着跟我过招的是位重量级拳王？他从暗处朝我扑来——再说我状态不在——”
+「您听我说，」约翰·昆西道，「我是猝不及防。我哪能想到，在那阁楼里等着跟我过招的是位重量级拳王？他从暗处朝我扑来——再说我状态不在——」
 
-“别见怪，孩子。”罗杰插话。
+「别见怪，孩子。」罗杰插话。
 
-“我明白我的失误了，”约翰·昆西接着说，“这趟出门前我本该训练训练的。去健身房狠狠练上一阵。不过您放心。下回再有哪位小伙子朝我动手，会发现自己面对的是另一副靶子。我要每天练三十六下，还要去学拳击。从今往后直到回家，我会随时防着最坏的事。”
+「我明白我的失误了，」约翰·昆西接着说，「这趟出门前我本该训练训练的。去健身房狠狠练上一阵。不过您放心。下回再有哪位小伙子朝我动手，会发现自己面对的是另一副靶子。我要每天练三十六下，还要去学拳击。从今往后直到回家，我会随时防着最坏的事。」
 
 ===Original===
 Roger laughed. “That’s a nasty cut on your cheek,” he remarked. “We’d better stop at this drug store and have it dressed.”
@@ -1498,7 +1498,7 @@ Roger laughed. “That’s a nasty cut on your cheek,” he remarked. “We’d 
 A solicitous drug clerk ministered to John Quincy with iodine, cotton and court plaster, and he reentered the limousine bearing honorably the scar of battle. The drive to Nob Hill was devoid of light chatter.
 
 ===Chinese===
-罗杰大笑。“你脸颊上那道口子不轻，”他说，“咱们最好在这家药房停一停，包扎一下。”
+罗杰大笑。「你脸颊上那道口子不轻，」他说，「咱们最好在这家药房停一停，包扎一下。」
 
 一位殷勤周到的药房伙计拿碘酒、药棉和医用胶布给约翰·昆西敷治，他重新坐进豪华轿车，光荣地带着战斗的疤痕。回诺布山的一路，少了几分轻松的说笑。
 
@@ -1508,9 +1508,9 @@ Just inside the door of Roger’s house, a whirlwind in a gay gown descended upo
 “Hello, old dear,” she cried, kissing him. “I motored up from Burlingame. Spending the night with you﻿—I’m sailing on the *President Tyler* in the morning. Is this John Quincy?”
 
 ===Chinese===
-刚进罗杰宅子的门，一阵披着艳丽衣裙的小旋风便朝他们扑来。“芭芭拉！”罗杰说，“你从哪儿冒出来的？”
+刚进罗杰宅子的门，一阵披着艳丽衣裙的小旋风便朝他们扑来。「芭芭拉！」罗杰说，「你从哪儿冒出来的？」
 
-“你好啊，老宝贝。”她一边嚷一边亲吻他，“我开车从伯灵格姆上来的。今晚在你这儿过夜——明早我搭泰勒总统号走。这位就是约翰·昆西？”
+「你好啊，老宝贝。」她一边嚷一边亲吻他，「我开车从伯灵格姆上来的。今晚在你这儿过夜——明早我搭泰勒总统号走。这位就是约翰·昆西？」
 
 ===Original===
 “Cousin John,” smiled Roger. “He deserves a kiss too. He’s had a bad evening.”
@@ -1518,9 +1518,9 @@ Just inside the door of Roger’s house, a whirlwind in a gay gown descended upo
 The girl moved swiftly toward the defenseless John Quincy. Again he was unprepared, and this time it was his other cheek that suffered, though not unpleasantly. “Just by way of welcome,” Barbara laughed. She was blonde and slender. John Quincy thought he had never seen so much energy imprisoned in so slight a form. “I hear you’re bound for the Islands?” she said.
 
 ===Chinese===
-“堂侄约翰，”罗杰含笑说，“他也该得个吻才是。他今晚可够呛。”
+「堂侄约翰，」罗杰含笑说，「他也该得个吻才是。他今晚可够呛。」
 
-姑娘轻捷地直扑毫无防备的约翰·昆西。他又一次措手不及，这一回遭殃的是他另一边脸颊——虽然遭得不无惬意。“权当是见面礼。”芭芭拉（Barbara）笑道。她金发纤细。约翰·昆西想，他从没见过这么多活力被囚禁在如此单薄的一副身躯里。“听说你要去岛上？”她说。
+姑娘轻捷地直扑毫无防备的约翰·昆西。他又一次措手不及，这一回遭殃的是他另一边脸颊——虽然遭得不无惬意。「权当是见面礼。」芭芭拉（Barbara）笑道。她金发纤细。约翰·昆西想，他从没见过这么多活力被囚禁在如此单薄的一副身躯里。「听说你要去岛上？」她说。
 
 ===Original===
 “Tomorrow,” John Quincy answered. “On your boat.”
@@ -1532,13 +1532,13 @@ The girl moved swiftly toward the defenseless John Quincy. Again he was unprepar
 “And he’s had a bad evening?” the girl said. “How lucky I came along. Where are you taking us, Roger?”
 
 ===Chinese===
-“明天，”约翰·昆西答道，“搭你们的船。”
+「明天，」约翰·昆西答道，「搭你们的船。」
 
-“太好了！”她嚷道，“你什么时候到的？”
+「太好了！」她嚷道，「你什么时候到的？」
 
-“约翰·昆西今天早上到的。”罗杰告诉她。
+「约翰·昆西今天早上到的。」罗杰告诉她。
 
-“他就倒了今晚这个霉？”姑娘说，“幸亏我赶上了。罗杰，你要带我们去哪儿？”
+「他就倒了今晚这个霉？」姑娘说，「幸亏我赶上了。罗杰，你要带我们去哪儿？」
 
 ===Original===
 John Quincy stared. Taking them? At this hour?
@@ -1550,9 +1550,9 @@ John Quincy stared. Taking them? At this hour?
 ===Chinese===
 约翰·昆西目瞪口呆。带上我们？这个钟点？
 
-“我看我还是上楼去吧。”他试探着说。
+「我看我还是上楼去吧。」他试探着说。
 
-“嗐，才刚过十二点，”芭芭拉说，“还开着门的地方多着呢。你会跳舞，对吧？我来领你见识见识旧金山。罗杰是个可爱的老家伙——账单嘛，就让他来付。”
+「嗐，才刚过十二点，」芭芭拉说，「还开着门的地方多着呢。你会跳舞，对吧？我来领你见识见识旧金山。罗杰是个可爱的老家伙——账单嘛，就让他来付。」
 
 ===Original===
 “Well﻿—I﻿—I﻿—” stammered John Quincy. His cheek was throbbing and he thought longingly of that bed in the room upstairs. What a place, this West!
@@ -1560,9 +1560,9 @@ John Quincy stared. Taking them? At this hour?
 “Come along!” The girl was humming a gay little tune. All vivacity, all life. Rather pleasant sort at that. John Quincy took up his hat.
 
 ===Chinese===
-“这个——我——我——”约翰·昆西结结巴巴。他的脸颊突突地跳痛，满怀渴望地想着楼上房间里的那张床。这西部，好一个地方！
+「这个——我——我——」约翰·昆西结结巴巴。他的脸颊突突地跳痛，满怀渴望地想着楼上房间里的那张床。这西部，好一个地方！
 
-“来吧！”姑娘正哼着一支轻快的小调。浑身是劲，浑身是活力。这样的人倒也讨人喜欢。约翰·昆西拿起了帽子。
+「来吧！」姑娘正哼着一支轻快的小调。浑身是劲，浑身是活力。这样的人倒也讨人喜欢。约翰·昆西拿起了帽子。
 
 ===Original===
 Roger’s chauffeur had lingered a moment before the house to inspect his engine. When he saw them coming down the steps, he looked as though he rather wished he hadn’t. But escape was impossible; he climbed to his place behind the wheel.
@@ -1572,7 +1572,7 @@ Roger’s chauffeur had lingered a moment before the house to inspect his engine
 ===Chinese===
 罗杰的司机刚在宅子前耽搁了片刻，检查他的发动机。一见他们走下台阶，他的神情仿佛倒宁愿自己没耽搁这一刻。但逃跑是不可能了；他爬上方向盘后的座位。
 
-“去哪儿，芭芭拉？”罗杰问，“泰特餐馆？”
+「去哪儿，芭芭拉？」罗杰问，「泰特餐馆？」
 
 ===Original===
 “Not Tait’s,” she answered. “I’ve just come from there.”
@@ -1582,11 +1582,11 @@ Roger’s chauffeur had lingered a moment before the house to inspect his engine
 “So I did﻿—at five. I’ve traveled a bit since then. How about some chop-suey for this Boston boy?”
 
 ===Chinese===
-“不去泰特餐馆，”她答道，“我刚从那儿来。”
+「不去泰特餐馆，」她答道，「我刚从那儿来。」
 
-“什么！你不是开车从伯灵格姆来的吗？”
+「什么！你不是开车从伯灵格姆来的吗？」
 
-“是啊——五点来的。打那以后我又转悠了一阵。给这位波士顿小伙子来点炒杂碎怎么样？”
+「是啊——五点来的。打那以后我又转悠了一阵。给这位波士顿小伙子来点炒杂碎怎么样？」
 
 ===Original===
 Good lord, John Quincy thought. Was there anything in the world he wanted less? No matter. Barbara took him among the Chinese.
@@ -1596,7 +1596,7 @@ He didn’t give a hang about the Chinese. Nor the Mexicans, whose restaurants i
 ===Chinese===
 天老爷，约翰·昆西想。这世上还有比这他更不想要的东西吗？罢了。芭芭拉领着他闯进了中国人堆里。
 
-他压根不在乎什么中国人。也不在乎墨西哥人——那姑娘接着又对墨西哥馆子来了兴致。此刻他对意大利也提不起好感。甚至对法兰西也是。但他仍在这趟国际巡回中苦撑向前，拿稀奇古怪的菜肴糟蹋自己的肠胃，搂着纤细的芭芭拉，舞步加起来怕有几千英里。在一家名叫“皮特时尚”的馆子里吃过炒鸡蛋之后，她总算恩准今晚到此为止。
+他压根不在乎什么中国人。也不在乎墨西哥人——那姑娘接着又对墨西哥馆子来了兴致。此刻他对意大利也提不起好感。甚至对法兰西也是。但他仍在这趟国际巡回中苦撑向前，拿稀奇古怪的菜肴糟蹋自己的肠胃，搂着纤细的芭芭拉，舞步加起来怕有几千英里。在一家名叫「皮特时尚」的馆子里吃过炒鸡蛋之后，她总算恩准今晚到此为止。
 
 ===Original===
 As John Quincy staggered into Roger’s house, the great clock in the hall was striking three. The girl was still alert and sparkling. John Quincy hastily concealed a yawn.
@@ -1606,7 +1606,7 @@ As John Quincy staggered into Roger’s house, the great clock in the hall was s
 ===Chinese===
 约翰·昆西摇摇晃晃走进罗杰宅子时，门厅里的大钟正敲三点。姑娘依然精神抖擞、神采飞扬。约翰·昆西慌忙掩住一个哈欠。
 
-“这么早回家，全然不对头，”她嚷道，“不过在船上咱们还可以跳上一两支舞。对了，我一直想问。这是怎么回事？你那受伤的脸颊？”
+「这么早回家，全然不对头，」她嚷道，「不过在船上咱们还可以跳上一两支舞。对了，我一直想问。这是怎么回事？你那受伤的脸颊？」
 
 ===Original===
 “Why﻿—er﻿—I﻿—” John Quincy remarked. Over the girl’s shoulder he saw Roger violently shaking his head. “Oh, that,” said John Quincy, lightly touching the wound. “That’s where the West begins. Good night. I’ve had a bully time.” And at last he got upstairs.
@@ -1614,7 +1614,7 @@ As John Quincy staggered into Roger’s house, the great clock in the hall was s
 He stood for a moment at his bedroom window, gazing down at the torchlight procession of the streets through this amazing city. He was a little dazed. That soft warm presence close by his side in the car﻿—pleasant, very pleasant. Remarkable girls out here. Different!
 
 ===Chinese===
-“这个——呃——我——”约翰·昆西支吾道。越过姑娘的肩头，他看见罗杰在拼命摇头。“哦，那个啊，”约翰·昆西说着，轻轻碰了碰伤口，“那就是西部开始的地方。晚安。我玩得痛快极了。”他总算上了楼。
+「这个——呃——我——」约翰·昆西支吾道。越过姑娘的肩头，他看见罗杰在拼命摇头。「哦，那个啊，」约翰·昆西说着，轻轻碰了碰伤口，「那就是西部开始的地方。晚安。我玩得痛快极了。」他总算上了楼。
 
 他在卧室窗前站了片刻，俯瞰这座奇妙城市里宛如火炬游行行列的条条街道。他有点恍惚。方才车里紧贴在他身侧的那团柔软温热——惬意，非常惬意。这儿的姑娘们真了不起。不一样！
 
@@ -1702,7 +1702,7 @@ Amid the confusion of the deck, a party of girls swept down on Barbara, pretty l
 
 「嘿，你好啊！」他朝芭芭拉喊道。
 
-「你好，哈利，」她答道。「你认得罗杰的，对不对？约翰·昆西，这是我的一位老朋友，哈里·詹尼森（Harry Jennison）。」
+「你好，哈里，」她答道。「你认得罗杰的，对不对？约翰·昆西，这是我的一位老朋友，哈里·詹尼森（Harry Jennison）。」
 
 ===Original===
 Mr. Jennison was extremely good-looking, his face was deeply tanned by the Island sun, his hair blond and wavy, his gray eyes amused and cynical. Altogether, he was the type of man women look at twice and never forget; John Quincy felt himself at once supplanted in the eyes of Barbara’s friends.
@@ -1710,7 +1710,7 @@ Mr. Jennison was extremely good-looking, his face was deeply tanned by the Islan
 Jennison seized the boy’s hand in a firm grip. “Sailing too, Mr. Winterslip?” he inquired. “That’s good. Between us we ought to be able to keep this young woman entertained.”
 
 ===Chinese===
-詹尼森先生生得极其英俊，脸被岛上的太阳晒成深棕色，一头金色的鬈发，灰眼睛里带着玩世不恭的笑意。总而言之，他是那种女人要看上第二眼、而且永远忘不掉的男人；约翰·昆西顿时感到，在芭芭拉这帮助友眼里，自己已经被人取而代之了。
+詹尼森先生生得极其英俊，脸被岛上的太阳晒成深棕色，一头金色的鬈发，灰眼睛里带着玩世不恭的笑意。总而言之，他是那种女人要看上第二眼、而且永远忘不掉的男人；约翰·昆西顿时感到，在芭芭拉这帮朋友眼里，自己已经被人取而代之了。
 
 詹尼森一把紧紧握住小伙子的手。「您也坐船，温特斯利普先生？」他问道。「那敢情好。咱们俩搭伙，保管陪得这位小姐开开心心。」
 
@@ -2156,7 +2156,7 @@ John Quincy took small part in the gaiety, for he still suffered from New Englan
 “I understand,” nodded the old lady. “It’s a fine delicacy, too. But rather rare, particularly out this way.”
 
 ===Chinese===
-「没穿，」约翰·昆西承认。他顿了顿，想找个说法。「有——有个人总不能当着一帮生人出洋相吧。」
+「没穿，」约翰·昆西承认。他顿了顿，想找个说法。「人——人总不能当着一帮生人出洋相吧。」
 
 「我懂，」老太太点点头。「这份细腻的顾忌也是桩好东西。只是相当难得，尤其是在这一带。」
 
@@ -2298,19 +2298,19 @@ John Quincy was not altogether pleased at the turn the conversation had taken. H
 “It was in the ’eighties, as I told you,” said the missionary. “I had a lonely station on Apiang, in the Gilbert group. One morning a brig anchored just beyond the reef, and a boat came ashore. Of course, I joined the procession of natives down to the beach to meet it. I saw few enough men of my own race.
 
 ===Chinese===
-「那是八十年代的事，我方才说了，」传教士说。「当年我在吉尔伯特群岛（Gilbert group）的阿皮昂岛上，独守着一处冷清的传教站。一天早晨，一艘双桅船在礁盘外抛了锚，一条小艇往岸上划来。我自然随着土人的行列下到滩头去迎接。能见到自己同种的人，在我可是稀罕事。
+「那是八十年代的事，我方才说了，」传教士说。「当年我在吉尔伯特群岛（Gilbert group）的阿皮昂岛上，独守着一处冷清的传教站。一天早晨，一艘双桅船在礁盘外抛了锚，一条小艇往岸上划来。我自然随着土人的行列下到滩头去迎接。能见到自己同种的人，在我可是稀罕事。」
 
 ===Original===
 “There was a ruffianly crew aboard, in charge of a dapper, rather handsome young white man. And I saw, even before they beached her, midway in the boat, a long pine box.
 
 ===Chinese===
-「艇上是伙凶悍的水手，领头的是个衣着利落、相当英俊的白人青年。还没等小艇抢上滩，我就看见了艇当腰那口长长的松木箱。
+「艇上是伙凶悍的水手，领头的是个衣着利落、相当英俊的白人青年。还没等小艇抢上滩，我就看见了艇当腰那口长长的松木箱。」
 
 ===Original===
 “The white man introduced himself. He said he was First Officer Winterslip, of the brig *Maid of Shiloh*. And when he mentioned the name of the ship, of course I knew at once. Knew her unsavory trade and history. He hurried on to say that their captain had died the day before, and they had brought him ashore to bury him on land. It had been the man’s last wish.
 
 ===Chinese===
-「那白人自报了家门。他说自己是双桅船希洛少女号（*Maid of Shiloh*）的大副温特斯利普。他一提船名，我当下就明白了。明白她那桩不干净的名声和来历。他紧接着说，他们的船长前一天死了，他们把他抬上岸来，要葬在陆地上。那是死者最后的遗愿。
+「那白人自报了家门。他说自己是双桅船希洛少女号（*Maid of Shiloh*）的大副温特斯利普。他一提船名，我当下就明白了。明白她那桩不干净的名声和来历。他紧接着说，他们的船长前一天死了，他们把他抬上岸来，要葬在陆地上。那是死者最后的遗愿。」
 
 ===Original===
 “Well.” The Reverend Mr. Upton stared at the distant shore line of Oahu. “I looked over at that rough pine box﻿—four Malay sailors were carrying it ashore. ‘So Tom Brade’s in there,’ I said. Young Winterslip nodded. ‘He’s in there, right enough,’ he answered. And I knew I was looking on at the final scene in the career of a famous character of the South Seas, a callous brute who knew no law, a pirate and adventurer, the master of the notorious *Maid of Shiloh*. Tom Brade, the blackbirder.”
@@ -2328,13 +2328,13 @@ John Quincy was not altogether pleased at the turn the conversation had taken. H
 The missionary smiled. “Ah, yes﻿—you come from Boston. A blackbirder, my boy, is a shipping-master who furnishes contract labor to the plantations at so much a head. It’s pretty well wiped out now, but in the ’eighties! A horrible business﻿—the curse of God was on it. Sometimes the laborers came willingly. Sometimes. But mostly they came at the point of a knife or the muzzle of a gun. A bloody, brutal business.
 
 ===Chinese===
-传教士微微一笑。「啊，是了——您是波士顿来的。所谓贩奴船员，我的孩子，就是按人头给种植园包送契约劳工的贩子。这行当如今差不多绝迹了，可在八十年代！可怕的营生——上帝的诅咒就压在它上头。有时候，劳工是自己甘愿来的。有时候是这样。可多半，是刀尖押着、枪口顶着押来的。血淋淋、狠巴巴的营生。
+传教士微微一笑。「啊，是了——您是波士顿来的。所谓贩奴船员，我的孩子，就是按人头给种植园包送契约劳工的贩子。这行当如今差不多绝迹了，可在八十年代！可怕的营生——上帝的诅咒就压在它上头。有时候，劳工是自己甘愿来的。有时候是这样。可多半，是刀尖押着、枪口顶着押来的。血淋淋、狠巴巴的营生。」
 
 ===Original===
 “Winterslip and his men went up the beach and began to dig a grave under a coconut palm. I followed. I offered to say a prayer. Winterslip laughed﻿—not much use, he said. But there on that bright morning under the palm I consigned to God the soul of a man who had so much to answer for. Winterslip agreed to come to my house for lunch. He told me that save for a recruiting agent who had remained aboard the brig, he was now the only white man on the ship.
 
 ===Chinese===
-「温特斯利普带着他的人走上滩头，在一棵椰子树下动手挖起墓穴。我跟了过去。我提出念一段祷文。温特斯利普笑了——他说，没多大用处。可就在那个天光明亮的早晨、那棵棕榈树下，我把一个罪债累累的灵魂，交托给了上帝。温特斯利普答应到我家来吃午饭。他告诉我，除了一个还留在双桅船上的招工贩子，此时船上就只剩他一个白人了。
+「温特斯利普带着他的人走上滩头，在一棵椰子树下动手挖起墓穴。我跟了过去。我提出念一段祷文。温特斯利普笑了——他说，没多大用处。可就在那个天光明亮的早晨、那棵棕榈树下，我把一个罪债累累的灵魂，交托给了上帝。温特斯利普答应到我家来吃午饭。他告诉我，除了一个还留在双桅船上的招工贩子，此时船上就只剩他一个白人了。」
 
 ===Original===
 “During lunch, I talked to him. He was so young﻿—I discovered this was his first trip. ‘It’s no trade for you,’ I told him. And after a time, he agreed with me. He said he had two hundred blacks under the hatches that he must deliver to a plantation over in the Kings-mill group, and that after he’d done that, he was through. ‘I’ll take the *Maid* back to Sydney, Dominie,’ he promised, ‘and turn her over. Then I’m *pau*. I’m going home to Honolulu.’”
@@ -3774,7 +3774,7 @@ Harry Jennison spoke. "This is an appalling business, Miss Winterslip," he said.
 "Not at all," Miss Minerva assured him. "We shall need all the help we can get."
 
 ===Chinese===
-哈里·詹尼森开了口。「这桩事实在骇人，温特斯利普小姐，」他说。「您或许知道，我是您堂弟的律师。我也是他的朋友。所以，倘若我对这里正在进行的事表现出深切的关注，望您勿以为我越礼。」
+哈里·詹尼森开了口。「这桩事实在骇人，温特斯利普小姐，」他说。「您或许知道，我是您堂兄的律师。我也是他的朋友。所以，倘若我对这里正在进行的事表现出深切的关注，望您勿以为我越礼。」
 
 「一点也不，」米纳瓦小姐向他保证。「我们正需要一切能得到的助力。」
 
@@ -3788,7 +3788,7 @@ Captain Hallet had taken a paper from his pocket. He faced John Quincy.
 ===Chinese===
 哈利特警长从口袋里掏出一张纸。他面向约翰·昆西。
 
-「年轻人，」他开口道，「我说过想见见你。昨晚温特斯利普小姐告诉我，死者约一周前收到过一封电报，她说那封电报使他大为光火。我手里恰有该电文的抄件，是电报公司移交的。我念给你听：
+「年轻人，」他开口道，「我说过想见见你。昨晚温特斯利普小姐告诉我，死者约一周前收到过一封电报，她说那封电报使他大为光火。我手里恰有该电文的抄件，是电报公司移交的。我念给你听：」
 
 > 「约翰·昆西乘泰勒总统号启程 因不幸变故其人离此两手空空 署名 罗杰·温特斯利普」
 
@@ -4368,7 +4368,7 @@ Jennison rose quickly from his seat on the window-ledge and stepped forward. “
 
 伊根也站了起来。「听着，」他喊道，「我不喜欢你这种做派。不错，牵涉到温特斯利普，有些事我确实不能谈，这是不凑巧。可你总不见得当真以为是我杀了那个人吧。我能有什么动机——」
 
-詹尼森从窗台的座位上霍地站起，走上前来。「哈利特，」他说，「有件事我该告诉你。两三年前，我和丹·温特斯利普沿国王街走着，迎面经过了这位伊根先生。温特斯利普朝他点了点头。『那个人叫我害怕，哈利。』他说。我等着听下文，可他没再说下去，而他也不是那种可以由人提示的客户。『那个人叫我害怕，哈利。』就这一句，再没有别的。」
+詹尼森从窗台的座位上霍地站起，走上前来。「哈利特，」他说，「有件事我该告诉你。两三年前，我和丹·温特斯利普沿国王街走着，迎面经过了这位伊根先生。温特斯利普朝他点了点头。『那个人叫我害怕，哈里。』他说。我等着听下文，可他没再说下去，而他也不是那种可以由人提示的客户。『那个人叫我害怕，哈里。』就这一句，再没有别的。」
 
 「这就够了。」哈利特冷冷地说。「伊根，你跟我走一趟。」
 
@@ -5110,7 +5110,7 @@ Chan shrugged his shoulders. “Does not matter. Fingerprints and other mechanic
 Chan grinned broadly. “You are educated, maybe you know,” he said. “Chinese most psychic people in the world. Sensitives, like film in camera. A look, a laugh, a gesture perhaps. Something go click.”
 
 ===Chinese===
-「大体如此。」陈查理断言道，「同我一起数一数必须考虑的线索。一本缺失一页的旅客登记簿。一枚手套纽扣。电报上的一个信息。伊根的陈述，只讲了一半。科西嘉烟蒂一截。这张报纸，也许是怒中所撕。一只戴于活人手腕的表，数字2模糊难辨。」
+「大体如此。」陈查理断言道，「同我一起数一数必须考虑的线索。一本缺失一页的宾客留名簿。一枚手套纽扣。电报上的一个信息。伊根的陈述，只讲了一半。科西嘉烟蒂一截。这张报纸，也许是怒中所撕。一只戴于活人手腕的表，数字2模糊难辨。」
 
 「小小一批收藏呢。」约翰·昆西评论道。
 
@@ -5118,7 +5118,7 @@ Chan grinned broadly. “You are educated, maybe you know,” he said. “Chines
 
 「最紧要的线索。」约翰·昆西重复道。
 
-「是啊。」陈查理朝伙计皱眉，因为他那块较为卫生的部分迟迟未见踪影。「此处下断语，为时尚早。但我对那本缺页的登记簿心怀偏爱。手表也攫住了我的注意。怪哉，今晨我们列举线索时，竟将手表略了过去。愚蠢。非常好看的一条线索。只欠一大缺——它不在我们手中。然而，我的双眼锐利，随时预备将其捉拿。」
+「是啊。」陈查理朝伙计皱眉，因为他那块较为卫生的部分迟迟未见踪影。「此处下断语，为时尚早。但我对那本缺页的留名簿心怀偏爱。手表也攫住了我的注意。怪哉，今晨我们列举线索时，竟将手表略了过去。愚蠢。非常好看的一条线索。只欠一大缺——它不在我们手中。然而，我的双眼锐利，随时预备将其捉拿。」
 
 「我听说，」约翰·昆西说，「你当侦探是相当有成就的。」
 
@@ -5266,7 +5266,7 @@ Two hours later, John Quincy rose from the table where he and his aunt had dined
 ===Chinese===
 两个钟头后，约翰·昆西从餐桌旁起身，方才他和姑婆在这张桌上共进了晚餐。
 
-「正好向你显摆一下，我学新语言学得多快，」他说，「我已经相当*pau*（完事了）。现在我要*makai*（往海边去），坐到露台上去，把这一天的*pilikia*（烦恼）统统忘掉。」
+「正好向你显摆一下，我学新语言学得多快，」他说，「我已经相当帕乌（*pau*，完事）了。现在我要朝玛凯（*makai*，海边）走，坐到露台上去，把这一天的皮利基亚（*pilikia*，烦恼）统统忘掉。」
 
 ===Original===
 Miss Minerva smiled and rose too. “I expect Amos shortly,” she said as they crossed the hall. “A family conference seemed advisable, so I’ve asked him to come over.”
@@ -5748,7 +5748,7 @@ John Quincy wasted no words; he seized the woman’s wrist. She screamed. A door
 
 「那是我的。」女人硬邦邦地答道。
 
-约翰·昆西不再费话，一把攥住她的手腕。她尖叫起来。他们身后有一扇门开了。
+约翰·昆西不再废话，一把攥住她的手腕。她尖叫起来。他们身后有一扇门开了。
 
 ===Original===
 “What’s going on here?” inquired Mr. Leatherbee.
@@ -6620,7 +6620,7 @@ She was silent for a time. “So Dan was a blackbirder,” she remarked at last.
 “Don’t deceive yourself. Newspapers will go to the ends of the earth for a good murder. I once wrote letters to all the editors in Boston urging them to print no more details about homicides. It hadn’t the slightest effect﻿—though I did get an acknowledgment of my favor from the *Herald*.”
 
 ===Chinese===
-「这个嘛，」他说，「头一件，我在船上结识了一位传教士。」他把弗兰克·厄普顿牧师讲的那个阿皮昂岛清晨的故事说给她听，又添上一条消息：一个名叫托马斯·梅肯·布雷德的人如今就在檀香山。
+「这个嘛，」他说，「头一件，我在船上结识了一位传教士。」他把弗兰克·厄普顿牧师讲的那个阿皮昂岛清晨的故事说给她听，又添上一条消息：一个名叫托马斯·马坎·布雷德的人如今就在檀香山。
 
 她沉默了片刻。「这么说，丹竟是个贩奴船员。」她终于开口道。「多么动人啊！还是这么一位讨人喜欢的男人。不过话说回来，这门功课我人生里学得早——笑容越亮，往昔越黑。这一切到了波士顿的报纸上，读起来才叫津津有味呢，约翰·昆西。」
 
@@ -6776,7 +6776,7 @@ The Chinaman set out on the table before his chief a small tin box, and removed 
 
 那华人在上司面前的桌上摆出一只小铁盒，揭开盖子。盒里装满了香烟。「科西嘉牌。」他欢欢喜喜地宣布道。
 
-「好。」哈利特说。「看来这位托马斯·梅肯·布雷德先生，要有一大篇话好解释了。」
+「好。」哈利特说。「看来这位托马斯·马坎·布雷德先生，要有一大篇话好解释了。」
 
 ===Original===
 They continued their researches, while John Quincy sat silent by the window. Presently Carlota Egan appeared outside. She walked slowly to a chair on the lanai, and sat down. For a moment she stared at the breakers, then she began to weep.
@@ -7295,7 +7295,7 @@ John Quincy took up a pencil. “What rate are they paying?” he inquired. She 
 「算术？」约翰·昆西问。
 「依我看是复式分数。我正在开布雷德夫妇的账单。」
 他绕过账台，站到她身旁。「让我来帮你。」
-「这笔账缠人得厉害。」她抬眼望着他，他倒希望能们是在海滩上做这道算术。「布雷德先生从星期二早上起就不在了，住客外出超过三天我们是不收费的。这笔就得从中扣掉。也许你算得出来——我是不成了。」
+「这笔账缠人得厉害。」她抬眼望着他，他倒希望他们是在海滩上做这道算术。「布雷德先生从星期二早上起就不在了，住客外出超过三天我们是不收费的。这笔就得从中扣掉。也许你算得出来——我是不成了。」
 「照收不误嘛。」约翰·昆西出主意道。
 「我倒想呢——那样什么都省事了。可那不是爸爸的做派。」
 约翰·昆西拿起一支铅笔。「他们按什么价钱住？」他问。她告诉了他，他便算了起来。这可不是桩简单事，即便对一位债券专家来说也是如此。约翰·昆西也皱起了眉头。
@@ -7932,9 +7932,9 @@ Brade nodded. "I intend to do so. My case against Winterslip is not complete and
 "Four months ago I resigned my post in India and set out for Honolulu. I stopped over in Sydney—my father's friend is dead, but I have his letter. I have the depositions of others who knew about that money—about the ohia wood box. I came on here, ready to face Dan Winterslip at last. But I never faced him. As you know, gentlemen"—Brade's hand trembled slightly as he put down his cigarette—"someone robbed me of that privilege. Some unknown hand removed from my path the man I have hated for more than forty years."
 
 ===Chinese===
-「唉，诸位——」布雷德环视一圈兴致盎然的脸——「我们又能怎么样呢？我母亲和我处境凄惨。我们没有钱延请律师，去几千英里外打一场官司。我们确实托悉尼的一位亲戚打听过几回，但毫无结果。议论了一阵子，议论渐渐平息，事情也就撂下了。可是我——我从来没有忘。
+「唉，诸位——」布雷德环视一圈兴致盎然的脸——「我们又能怎么样呢？我母亲和我处境凄惨。我们没有钱延请律师，去几千英里外打一场官司。我们确实托悉尼的一位亲戚打听过几回，但毫无结果。议论了一阵子，议论渐渐平息，事情也就撂下了。可是我——我从来没有忘。」
 
-「丹·温特斯利普回到这里，发达了。他在从我父亲舱里找到的那笔钱的地基上，垒起了令檀香山啧啧称羡的一份家业。他步步兴旺，我们却濒于饥馑。我母亲死了，我撑了下去。多年来，让他付出代价一直是我的梦想。我算不上特别得志，但我省了又省，抠了又抠。如今我有了打这场官司的钱。
+「丹·温特斯利普回到这里，发达了。他在从我父亲舱里找到的那笔钱的地基上，垒起了令檀香山啧啧称羡的一份家业。他步步兴旺，我们却濒于饥馑。我母亲死了，我撑了下去。多年来，让他付出代价一直是我的梦想。我算不上特别得志，但我省了又省，抠了又抠。如今我有了打这场官司的钱。」
 
 「四个月前，我辞去印度的职位，动身来檀香山。我在悉尼作了停留——我父亲的那位朋友已经故去，但他的信还在。我还拿到了几位知情者的口供——关于那笔钱，关于那只奥希亚木盒。我一路前来，终于要与丹·温特斯利普当面对质了。可我始终没能与他对面。诸位都知道——」布雷德放下烟卷，手微微发颤——「有人剥夺了我这份权利。某只不为人知的手，把我恨了四十多年的那个人，从我路上移开了。」
 
@@ -8202,7 +8202,7 @@ He walked along Bethel Street, Chan at his side.
 ===Chinese===
 「为您这辉煌的愚蠢，我谨致祝贺。」约翰·昆西喊道。「晚安，先生。」
 
-他沿着贝特尔街走，陈查理陪在身边。
+他沿着贝瑟尔街走，陈查理陪在身边。
 
 「您有一部分正被怒火吞噬着。」那中国人说。「谦卑地建议您冷却。此处需要镇定的头脑。」
 
@@ -8864,9 +8864,9 @@ Frowning deeply, he removed a second charred stub from his pocket and laid it so
 ===Chinese===
 「天哪！」约翰·昆西叫出声来。
 
-「莫非您与这些科西嘉人素有深交？」陈查理问道。
+「莫非您熟悉这种科西嘉香烟？」陈查理问道。
 
-「素不相识。」
+「一点儿也不。」
 
 「我所处的境地则幸运得多。今日下午游泳之前，我在公共图书馆驻足，作无精打采之阅读。在一份澳大利亚报纸上，我撞见了谈论科西嘉香烟的广告文字。此烟以两种不同方式配制：一种，铁盒上标着 222，装的是土耳其烟叶。请留意布雷德铁盒上的 222。另一种标着 444，由弗吉尼亚烟叶卷成。您可有本事分辨土耳其烟叶与弗吉尼亚烟叶之不同？」
 
@@ -9222,7 +9222,7 @@ On the stone walls surrounding the campus of Oahu College, the strange flower th
 He persuaded her to go to the city for a maidenly ice-cream soda, and it was ten o’clock when they returned to the beach. They left the trolley at a stop some distance down the avenue from the Reef and Palm, and strolled slowly toward the hotel. The sidewalk was lined at their right by dense foliage, almost impenetrable. The night was calm; the street lamps shone brightly; the paved street gleamed white in the moonlight. John Quincy was talking of Boston.
 
 ===Chinese===
-欧胡学院（Oahu College）校园四周的石墙上，那种只在夏夜开放的奇花堆叠出一片雪白的盛景。出发时约翰·昆西对这趟出游还有三分冷淡，此刻方知自己错了。因为眼前是美，令人屏息的、稀世的美。墙前徐行着一队队观光的人；他们也加入了这支行列。姑娘是位可人的旅伴，她兴致复苏，谈笑风生。诚然，谈的不是萧伯纳和美术馆，却是约翰·昆西爱听的、鲜活明亮的人间话语。
+瓦胡学院（Oahu College）校园四周的石墙上，那种只在夏夜开放的奇花堆叠出一片雪白的盛景。出发时约翰·昆西对这趟出游还有三分冷淡，此刻方知自己错了。因为眼前是美，令人屏息的、稀世的美。墙前徐行着一队队观光的人；他们也加入了这支行列。姑娘是位可人的旅伴，她兴致复苏，谈笑风生。诚然，谈的不是萧伯纳和美术馆，却是约翰·昆西爱听的、鲜活明亮的人间话语。
 
 他说动她进城喝了一客规规矩矩的冰淇淋苏打，两人回到海滩时已是十点钟。他们在离『礁石棕榈』还隔着一大截路的大道边一个车站下了电车，朝旅馆缓缓踱去。人行道右侧是一列浓密的草木，几乎密不透人。夜静无风；街灯灼灼；铺过的路面在月光下泛着白光。约翰·昆西正谈着波士顿。
 
@@ -9804,37 +9804,37 @@ John Quincy stood up. “Mr. Egan,” he said. “I’ll leave the room, if you 
 Egan nodded. “Back in the ’eighties I was teller in a bank in Melbourne, Australia,” he said. “One day a young man came to my window—Williams or some such name he called himself. He had a green hide bag full of gold pieces—Mexican, Spanish and English coins, some of them crusted with dirt—and he wanted to exchange them for banknotes. I made the exchange for him. He appeared several times with similar bags, and the transaction was repeated. I thought little of it at the time, though the fact that he tried to give me a large tip did rather rouse my suspicion.
 
 ===Chinese===
-伊根点点头。「早在十九世纪八十年代，我在澳大利亚墨尔本一家银行当出纳员。」他说。「有一天，一个年轻人来到我的窗口——他自称姓威廉斯还是别的什么来着。他带来一只生牛皮口袋，装满了金币——墨西哥的、西班牙的、英国的硬币都有，有几枚还结着泥土的硬壳——他想把它们换成钞票。我替他换了。他后来又拿过几回同样的口袋来，交易一次次做成。当时我没怎么在意，只是他曾想给我一大笔赏钱，这件事倒着实引起过我的疑心。
+伊根点点头。「早在十九世纪八十年代，我在澳大利亚墨尔本一家银行当出纳员。」他说。「有一天，一个年轻人来到我的窗口——他自称姓威廉斯还是别的什么来着。他带来一只生牛皮口袋，装满了金币——墨西哥的、西班牙的、英国的硬币都有，有几枚还结着泥土的硬壳——他想把它们换成钞票。我替他换了。他后来又拿过几回同样的口袋来，交易一次次做成。当时我没怎么在意，只是他曾想给我一大笔赏钱，这件事倒着实引起过我的疑心。」
 
 ===Original===
 “A year later, when I had left the bank and gone to Sydney, I heard rumors of what Dan Winterslip had done on the *Maid of Shiloh*. It occurred to me that Williams and Winterslip were probably the same man. But no one seemed to be prosecuting the case, the general feeling was that it was blood money anyhow, that Tom Brade had not come by it honestly himself. So I said nothing.
 
 ===Chinese===
-「一年之后，我已离开那家银行去了悉尼，听说了丹·温特斯利普在希洛少女号上干下的事的传闻。我想到，那威廉斯和温特斯利普多半是同一个人。可似乎没有人要追究此案，众人都觉得那反正是笔血钱，汤姆·布雷德自己得来也不干净。于是我什么也没说。
+「一年之后，我已离开那家银行去了悉尼，听说了丹·温特斯利普在希洛少女号上干下的事的传闻。我想到，那威廉斯和温特斯利普多半是同一个人。可似乎没有人要追究此案，众人都觉得那反正是笔血钱，汤姆·布雷德自己得来也不干净。于是我什么也没说。」
 
 ===Original===
 “Twelve years later I came to Hawaii, and Dan Winterslip was pointed out to me. He was Williams, right enough. And he knew me, too. But I’m not a blackmailer—I’ve been in some tight places, Arthur, but I’ve always played fair—so I let the matter drop. For more than twenty years nothing happened.
 
 ===Chinese===
-「十二年后我来到夏威夷，有人指给我看，那就是丹·温特斯利普。他正是那个威廉斯，错不了。他也认出了我。可我不是敲诈勒索之徒——阿瑟，我也落难过几回，可我做事向来正派——于是我把这事搁下了。此后二十多年，风平浪静。
+「十二年后我来到夏威夷，有人指给我看，那就是丹·温特斯利普。他正是那个威廉斯，错不了。他也认出了我。可我不是敲诈勒索之徒——阿瑟，我也落难过几回，可我做事向来正派——于是我把这事搁下了。此后二十多年，风平浪静。」
 
 ===Original===
 “Then, a few months ago, my family located me at last, and Arthur here wrote me that he was coming to Honolulu and would look me up. I’d always felt that I’d not done the right thing by my girl—that she was not taking the place in the world to which she was entitled. I wanted her to visit my old mother and get a bit of English training. I wrote to Arthur and it was arranged. But I couldn’t let her go as a charity child—I couldn’t admit I’d failed and was unable to do anything for her—I said I’d pay her way. And I—I didn’t have a cent.
 
 ===Chinese===
-「后来，几个月前，我家里的人终于寻到了我，这位阿瑟写信告诉我，说他要来檀香山，会来看我。我一向觉得，我亏待了我的女儿——她在这个世界上，没有得到她应得的地位。我想让她去看看我的老母亲，受一点英国的教育。我给阿瑟去了信，事情便定了下来。可我不能让她像个受施舍的孩子那样去——我不能承认自己一事无成、什么都给不了她——我说，她的路费我来出。而我——我连一分钱也没有。
+「后来，几个月前，我家里的人终于寻到了我，这位阿瑟写信告诉我，说他要来檀香山，会来看我。我一向觉得，我亏待了我的女儿——她在这个世界上，没有得到她应得的地位。我想让她去看看我的老母亲，受一点英国的教育。我给阿瑟去了信，事情便定了下来。可我不能让她像个受施舍的孩子那样去——我不能承认自己一事无成、什么都给不了她——我说，她的路费我来出。而我——我连一分钱也没有。」
 
 ===Original===
 “And then Brade came. It seemed providential. I might have sold my information to him, but when I talked with him I found he had very little money, and I felt that Winterslip would beat him in the end. No, Winterslip was my man—Winterslip with his rotten wealth. I don’t know just what happened—I was quite mad, I fancy—the world owed me that, I figured, just for my girl, not for me. I called Winterslip up and made an appointment for that Monday night.
 
 ===Chinese===
-「就在这时，布雷德来了。那简直像是上天的安排。我本可以把我知道的事卖给他，可同他一谈，我发现他钱很少，而且我料定，到头来温特斯利普会赢他。不，我的人是温特斯利普——带着他那腐朽家财的温特斯利普。我自己也说不清当时是怎么回事——我想我是疯了——我认定这世界欠我这一笔，只为我的女儿，不为我自己。我打电话给温特斯利普，约在了那个星期一的晚上。
+「就在这时，布雷德来了。那简直像是上天的安排。我本可以把我知道的事卖给他，可同他一谈，我发现他钱很少，而且我料定，到头来温特斯利普会赢他。不，我的人是温特斯利普——带着他那腐朽家财的温特斯利普。我自己也说不清当时是怎么回事——我想我是疯了——我认定这世界欠我这一笔，只为我的女儿，不为我自己。我打电话给温特斯利普，约在了那个星期一的晚上。」
 
 ===Original===
 “But somehow—the standards of a lifetime—it’s difficult to change. The moment I had called him, I regretted it. I tried to slip out of it—I told myself there must be some other way—perhaps I could sell the Reef and Palm—anyhow, I called him again and said I wasn’t coming. But he insisted, and I went.
 
 ===Chinese===
-「可是不知怎么——一辈子做人的规矩——改起来难。电话一挂，我就后悔了。我想法子推掉——我告诉自己，总还有别的路子——没准儿我可以把『礁石棕榈』卖掉——总之，我又给他打了电话，说我不去了。可他执意要我过去，我就去了。
+「可是不知怎么——一辈子做人的规矩——改起来难。电话一挂，我就后悔了。我想法子推掉——我告诉自己，总还有别的路子——没准儿我可以把『礁石棕榈』卖掉——总之，我又给他打了电话，说我不去了。可他执意要我过去，我就去了。」
 
 ===Original===
 “I didn’t have to tell him what I wanted. He knew. He had a check ready for me—a check for five thousand dollars. It was Cary’s happiness, her chance. I took it, and came away—but I was ashamed. I’m not trying to excuse my action; however, I don’t believe I would ever have cashed it. When Cary found it in my desk and brought it to me, I tore it up. That’s all.” He turned his tired eyes toward his daughter. “I did it for you, Cary, but I didn’t want you to know.” She went over and put her arm about his shoulder, and stood smiling down at him through her tears.
@@ -10010,7 +10010,7 @@ She moved hastily away through the garden, and John Quincy looked after her with
 
 米纳瓦小姐把自己的手覆在小伙子的手上。她开口时，那副他一向觉得坚定而干脆的嗓音，微微颤抖起来。「少女时代，在这片海滩上，」她说，「幸福曾近在我的掌握之中。我只要伸出手，就能拿到它。可不知怎么——波士顿——是波士顿拖住了我。我眼看着自己的幸福溜走了。」
 
-「现在还为时不晚。」约翰·昆西提声道。
+「现在还为时不晚。」约翰·昆西提议道。
 
 她摇了摇头。「那个星期一下午，他也想这么告诉我。可他话音里有种什么东西——我人虽在夏威夷，脑子还没全疯。青春，约翰·昆西，青春是一去不返的，任凭这边的人把话说得多么好听。」她按了按他的手，站起身来。「要是机会来到你面前，好孩子，」她添了一句，「可别做那样的傻瓜。」
 
@@ -10270,7 +10270,7 @@ John Quincy gazed about the big public room. It was a scene of confusion, spatte
 “Freshening things up a bit,” Egan answered. “You know, we’re in society now.” He laughed. “Yes, sir, the old Reef and Palm has been standing here a long time without so much as a glance from the better element of Honolulu. But now they know I’m related to the British Admiralty, they’ve suddenly discovered it’s a quaint and interesting place. They’re dropping in for tea. Just fancy. But that’s Honolulu.”
 
 ===Chinese===
-「哦，我想我们还是沿用伊根这个姓吧，」那人答道，「那另一个姓，我多少有些生疏了。温特斯利普先生，见到您真高兴。卡丽马上就下来。」
+「哦，我想我们还是沿用伊根这个姓吧，」那人答道，「那另一个姓，我多少有些生疏了。温特斯利普先生，见到您真高兴。卡莉马上就下来。」
 约翰·昆西环视这间宽大的公共客厅。一片忙乱景象：溅满漆点的梯子，一桶桶油漆，一卷卷新墙纸。「这是干什么呢？」他问。
 「把屋里翻新翻新，」伊根答道，「您知道的，我们如今跻身社交界了。」他哈哈一笑。「可不是嘛，先生，『礁石棕榈』这爿老店在这儿立了这么多年，檀香山的上流人物连正眼都没瞧过它一回。可如今他们知道了我同英国海军部沾亲，忽然又发现这是个古雅有趣的地方。他们要顺道来喝茶了。您想想吧。可这就是檀香山。」
 
@@ -10280,7 +10280,7 @@ John Quincy gazed about the big public room. It was a scene of confusion, spatte
 
 ===Chinese===
 「波士顿也一样。」约翰·昆西向他保证。
-「是啊——而多年前我逃离英国要躲开的，恰恰就是这种事。我真想叫他们统统见鬼去——可还有卡丽呢。女人家对这类事的感受，总归有些不一样。有这些贵妇人向她青眼相加，多少能暖暖她的心。而且她们还真的笑脸相待——您知道吗，他们居然连我表兄乔治因制造一种格外灵光的肥皂而受封爵士的事，都给刨出来了。」他做了个苦脸。「这本是我绝不会自己提起的——依我看，这是一桩家丑。可社交界的是非标准古怪得很。再说，也不该苛待可怜的老乔治。正如阿瑟所说，造肥皂是桩干净的好消遣。」
+「是啊——而多年前我逃离英国要躲开的，恰恰就是这种事。我真想叫他们统统见鬼去——可还有卡莉呢。女人家对这类事的感受，总归有些不一样。有这些贵妇人向她青眼相加，多少能暖暖她的心。而且她们还真的笑脸相待——您知道吗，他们居然连我表兄乔治因制造一种格外灵光的肥皂而受封爵士的事，都给刨出来了。」他做了个苦脸。「这本是我绝不会自己提起的——依我看，这是一桩家丑。可社交界的是非标准古怪得很。再说，也不该苛待可怜的老乔治。正如阿瑟所说，造肥皂是桩干净的好消遣。」
 
 ===Original===
 “Is your brother still with you?”
@@ -10288,7 +10288,7 @@ John Quincy gazed about the big public room. It was a scene of confusion, spatte
 
 ===Chinese===
 「令兄还同您在一起吗？」
-「不在了。他回范宁群岛收尾他那桩差事去了。等他回来，我就送卡丽去英国长住。是的，没错——是*我*送她去，」他赶忙补了一句，「这些翻修费也是我出。您瞧，我已经在那可怜的、摇摇欲坠的『礁石棕榈』原有的一道按揭之上，又添上了第二道按揭。这又是我同英国海军部新攀的亲、同那桩可笑的老肥皂营生沾光的一桩结果。卡丽这不就来了。」
+「不在了。他回范宁群岛收尾他那桩差事去了。等他回来，我就送卡莉去英国长住。是的，没错——是*我*送她去，」他赶忙补了一句，「这些翻修费也是我出。您瞧，我已经在那可怜的、摇摇欲坠的『礁石棕榈』原有的一道按揭之上，又添上了第二道按揭。这又是我同英国海军部新攀的亲、同那桩可笑的老肥皂营生沾光的一桩结果。卡莉这不就来了。」
 
 ===Original===
 John Quincy turned. And he was glad he had, for he would not willingly have missed the picture of Carlota on the stairs. Carlota in an evening gown of some shimmering material, her dark hair dressed in a new and amazingly effective way, her white shoulders gleaming, her eyes happy at last. As she came quickly toward him he caught his breath, never had he seen her look so beautiful. She must have heard his voice in the office, he reflected, and with surprising speed arrayed herself thus to greet him. He was deeply grateful as he took her hand.
@@ -10307,8 +10307,8 @@ A step sounded behind him. He turned, and there stood one of those ubiquitous na
 
 ===Chinese===
 身后响起一阵脚步。他转过身，那儿站着又一个无处不在的海军小伙子——高挑个儿，金发的美少年，手里拿着军帽，笑得摄人心魄。
-「你好，约翰尼。」卡洛塔说。「波士顿来的温特斯利普先生，这位是布思中尉，弗吉尼亚州里士本人。」
-「你好。」小伙子点点头，眼睛没离开姑娘的脸。这位温特斯利普不过是客人中的一个，全然无足轻重——中尉的心思显然如此。「都准备好了吗，卡丽？车在外面。」
+「你好，约翰尼。」卡洛塔说。「波士顿来的温特斯利普先生，这位是布思中尉，弗吉尼亚州里士满人。」
+「你好。」小伙子点点头，眼睛没离开姑娘的脸。这位温特斯利普不过是客人中的一个，全然无足轻重——中尉的心思显然如此。「都准备好了吗，卡莉？车在外面。」
 
 ===Original===
 “I’m frightfully sorry, Mr. Winterslip,” said the girl, “but we’re off to the dance. This weekend belongs to the navy, you know. You’ll come again, won’t you?”
@@ -10329,7 +10329,7 @@ She smiled at him and fled with Johnnie at her side. Looking after them, John Qu
 ===Chinese===
 「真遗憾她非走不可。」伊根语气和善地说。
 「嗨，没什么。」约翰·昆西向他保证。「这位布思中尉，是府上的老朋友？」
-「不是。不过是卡丽在旧金山舞会上认识的一个小伙子。坐下来陪我抽支烟，如何？」
+「不是。不过是卡莉在旧金山舞会上认识的一个小伙子。坐下来陪我抽支烟，如何？」
 「改日吧，谢谢。」约翰·昆西倦倦地说，「我得赶紧回宅子里去。」
 
 ===Original===
@@ -10352,7 +10352,7 @@ The telephone rang. None of the servants appeared to answer it, so John Quincy w
 “By bank of stream. I will await. Goodbye.”
 
 ===Chinese===
-「我是陈查理。」一个声音说。「是您吗，温特斯利普先生？好。大事即将很快发生。请尽快到河街（River Street）927 号刘因（Liu Yin）的药料杂货大铺来见我。这地方您 savvy（懂）吗？」
+「我是陈查理。」一个声音说。「是您吗，温特斯利普先生？好。大事即将很快发生。请尽快到河街（River Street）927 号刘因（Liu Yin）的药料杂货大铺来见我。这地方您萨维（savvy，洋泾浜语「懂」）吗？」
 「我会找到的。」约翰·昆西喜出望外地喊道。
 「在溪岸边。我恭候。再见。」
 
@@ -10396,7 +10396,7 @@ For he knew now that Charlie Chan had not called him on the telephone. It came t
 
 ===Chinese===
 「是吗？」约翰·昆西应道。他扫了一眼这间恶臭的小屋。后面有一道门，一道关着的门。他又看了看那红头发大汉。他琢磨起自己怎么才能从这儿脱身。
-因为他现在明白了，打电话召他来的并不是陈查理。他迟迟才醒悟，那声音根本就不是陈查理的。「这地方您 savvy 吗？」那声音曾这样问。那是模仿陈查理腔调的一次笨拙尝试，可陈查理是研习英语的人；他的字句都是从诗人那里艰难地拖曳而来；他措辞谨慎，绝不用任何沾着「洋泾浜」味儿的词。不，侦探没有来过电话；他此刻多半正俯身在自家棋盘上，而约翰·昆西却被关在河区边缘的一间小屋里，同他关在一起的，是个知情狞笑的彪形水手。
+因为他现在明白了，打电话召他来的并不是陈查理。他迟迟才醒悟，那声音根本就不是陈查理的。「这地方您萨维（savvy）吗？」那声音曾这样问。那是模仿陈查理腔调的一次笨拙尝试，可陈查理是研习英语的人；他的字句都是从诗人那里艰难地拖曳而来；他措辞谨慎，绝不用任何沾着「洋泾浜」味儿的词。不，侦探没有来过电话；他此刻多半正俯身在自家棋盘上，而约翰·昆西却被关在河区边缘的一间小屋里，同他关在一起的，是个知情狞笑的彪形水手。
 
 ===Original===
 The old Chinaman returned with two small glasses into which the liquor had already been poured. He set them on the table. The red-haired man lifted one of them. “Your health, sir,” he said.
@@ -10518,7 +10518,7 @@ As he walked down the deserted street on his way to the corner to wait for his t
 John Quincy turned. A young man rushed up, a lean young man in a cap.
 
 ===Chinese===
-回到静静的城里，他昂首而行，满心都是战斗的欢愉。趁着还没忘，他踱进电报局。他发出的电报，是拍给怀俄明牧场上的阿加莎·帕克的。电文只有一句：「旧金山，否则免谈。」
+回到静静的城里，他昂首而行，满心都是战斗的欢愉。趁着还没忘，他踱进电报局。他发出的电报，是拍给怀俄明牧场上的阿加莎·帕克的。电文只有一句：「要么旧金山，要么作罢。」
 沿着空无一人的街道走向街角去等电车时，他又听见身后响起急促的脚步声。这回又是谁？他浑身酸痛，疲乏不堪，一个晚上打一场架已经够受的了。他加快脚步。那脚步也加快了。他走得更快。追赶的人也一样。唉，也罢，索性停下身来照面。
 约翰·昆西回过身。一个年轻人奔上前来，是个戴便帽的瘦削青年。
 
@@ -11196,7 +11196,7 @@ The stone walls were crumbling and the light streaming through﻿—but only for
 He had suddenly a keen desire to show Chan that he could not be left behind like that. If only he could, by some inspirational flash of deductive reasoning, arrive at the solution of the mystery simultaneously with the detective. For the honor of Boston and the Winterslips.
 
 ===Chinese===
-石墙在崩塌，光在透了进来——可这只是对陈查理而言。约翰·昆西仍在黑暗中摸索，他回到怀基基的宅子时，心里泛着一丝苦涩。他和陈查理本是并肩做事的，可如今眼看努力就要到见分晓的关头，这位侦探却显然宁可独自奋进，把同伴撇在后头，能跟上便跟上。好吧，随他去——只是约翰·昆西的自尊心被刺痛了。
+石墙在崩塌，光透了进来——可这只是对陈查理而言。约翰·昆西仍在黑暗中摸索，他回到怀基基的宅子时，心里泛着一丝苦涩。他和陈查理本是并肩做事的，可如今眼看努力就要到见分晓的关头，这位侦探却显然宁可独自奋进，把同伴撇在后头，能跟上便跟上。好吧，随他去——只是约翰·昆西的自尊心被刺痛了。
 
 他陡然生出一股强烈的欲望，要向陈查理证明，自己可不是能这样随随便便被甩下的人。但愿他能凭推理演绎的一道灵光，与这位侦探同时抵达谜底。为了波士顿的荣誉，为了温特斯利普家的荣誉。
 
@@ -11218,7 +11218,7 @@ Barbara was due to arrive at ten o’clock from Kauai, and taking the small car,
 ===Chinese===
 那个星期二的整个晚上，小伙子都在苦苦思索，一言不发，神思恍惚，米纳瓦小姐终于不再理会他，拿了本书回自己房里去了。星期三早晨醒来，那难题离解决仍不见近上半分。
 
-芭芭拉定于十点钟从考爱岛（Kauai）回来，约翰·昆西开出那辆小车，进城去接她。在银行停下来兑支票的当口，他撞见了泰勒总统号上的老同船旅伴——精神矍铄的梅纳德夫人。
+芭芭拉定于十点钟从考艾岛（Kauai）回来，约翰·昆西开出那辆小车，进城去接她。在银行停下来兑支票的当口，他撞见了泰勒总统号上的老同船旅伴——精神矍铄的梅纳德夫人。
 
 ===Original===
 “I really shouldn’t speak to you,” she said. “You never come to see me.”
@@ -11236,7 +11236,7 @@ Barbara was due to arrive at ten o’clock from Kauai, and taking the small car,
 
 「我知道，」他答道。「可我实在太忙了。」
 
-「我也听说了。整天同警察还有他们的受害人间逛。毫无疑问，你回到波士顿就会汇报说，我们这儿的人净是罪犯和凶手。」
+「我也听说了。整天同警察还有他们的受害人闲逛。毫无疑问，你回到波士顿就会汇报说，我们这儿的人净是罪犯和凶手。」
 
 「哦，那倒不至于。」
 
@@ -11322,9 +11322,9 @@ Bowker was evidently quite sober. “Just got in, I take it,” John Quincy rema
 He nodded to Willie Chan, and they went on down the street. John Quincy stood staring after them, a puzzled expression on his face.
 
 ===Chinese===
-「什么？您*pau*（完事儿）啦？」
+「什么？您帕乌（*pau*，完事儿）啦？」
 
-「*Pau*定了。今晚九点我搭上老『P.T.』出港，就永远不干这一行了。你凑巧不知道哪家像样的乡下报纸肯卖——嗯，比方说，一万美元？」
+「帕乌（*Pau*）定了。今晚九点我搭上老『P.T.』出港，就永远不干这一行了。你凑巧不知道哪家像样的乡下报纸肯卖——嗯，比方说，一万美元？」
 
 「这可有点突然，不是吗？」约翰·昆西问道。
 
@@ -11402,7 +11402,7 @@ Mrs. Maynard’s big house was a particularly unlovely type of New England arch
 They insisted that he take an enormous chair, pressed cigarettes upon him, showered him with hospitable attentions. As he sat down and the chatter was resumed, he reflected that here was as civilized a company as Boston itself could offer. And why not? Most of these families came originally from New England, and had kept in their exile the old ideals of culture and caste.
 
 ===Chinese===
-「我是硬把他拖来的，」老妇人解释道。「我觉得这是欠夏威夷的份内事。他同那帮乌七八糟的人厮混得也够久了。」
+「我是硬把他拖来的，」老妇人解释道。「我觉得这是欠夏威夷的分内事。他同那帮乌七八糟的人厮混得也够久了。」
 
 众人执意让他坐进一把硕大无朋的椅子，把香烟一递再递，殷勤的款待如雨点般落在他身上。他落了座，谈笑声重新扬起，他心想，这样文雅的一个社交圈子，波士顿本地也未必拿得出来。何况有什么不能的？这些人家的祖上多半打新英格兰迁来，在流放一般的海外岁月里，仍守着旧日的教养与门第理想。
 
@@ -11500,7 +11500,7 @@ She laughed. “I’ll look for you,” she agreed.
 
 「我全知道，」他答道。「可那是你答应给海军的周末。想把一个周末一直拉长到下一个星期三夜里的人，落得什么下场都是活该。」
 
-她笑了。「我等你。」她应承道。
+她笑了。「我会去找你。」她应承道。
 
 ===Original===
 He donned his bathing suit hastily in a room filled with flying clothes and great waving brown arms. Lieutenant Booth, he noted with satisfaction, was proceeding at a leisurely pace. Hurrying through a door that opened directly on the beach, he waited under a nearby hau tree. Presently Carlota came, slender and fragile-looking in the moonlight.
@@ -11512,7 +11512,7 @@ He donned his bathing suit hastily in a room filled with flying clothes and grea
 They dashed into the warm silvery water and swam gaily off. Five minutes later they sat on the float together. The light on Diamond Head was winking; the lanterns of sampans twinkled out beyond the reef; the shore line of Honolulu was outlined by a procession of blinking stars controlled by dynamos. In the bright heavens hung a lunar rainbow, one colorful end in the Pacific and the other tumbling into the foliage ashore.
 
 ===Chinese===
-他在一间满是飞舞的衣裳和挥动的棕色臂膀的屋子里，匆匆换上游泳衣。他满意地注意到，布思中尉正不紧不慢地磨蹭着。他赶紧钻出那扇直通海滩的门，在近旁一棵哈乌树（hau tree）下等候。不多时卡洛塔来了，月光里显得纤细柔弱。
+他在一间满是飞舞的衣裳和挥动的棕色臂膀的屋子里，匆匆换上游泳衣。他满意地注意到，布思中尉正不紧不慢地磨蹭着。他赶紧钻出那扇直通海滩的门，在近旁一棵桐棉树（hau tree）下等候。不多时卡洛塔来了，月光里显得纤细柔弱。
 
 「啊，你来了。」约翰·昆西喊道。「最远的那只浮台。」
 
@@ -11642,7 +11642,7 @@ On the bench under the hau tree he found Barbara sitting alone. He stood panting
 
 「最后一眼瞧见是在海滩上——」吓了一跳的哈库开口道。
 
-在哈乌树下那条长椅上，他找到了独自坐着的芭芭拉。他气喘吁吁地立在她跟前。
+在桐棉树下那条长椅上，他找到了独自坐着的芭芭拉。他气喘吁吁地立在她跟前。
 
 ===Original===
 “My dear,” he said. “I know at last who killed your father﻿—”
@@ -11994,9 +11994,9 @@ Miss Minerva leaned forward. “Mr. Dan Winterslip’s house on the beach has, a
 ===Chinese===
 「很好。」格林转向速记员。「记下来。」那人点头，检察官随即对米纳瓦小姐开口。「温特斯利普小姐，我们从您开始。」
 
-米纳瓦小姐向前欠了欠身。「正如我方才所言，丹·温特斯利普先生的海滨宅邸已由他女儿挂牌出售。今晚晚饭后，有位先生来看房——一位知名律师，名叫黑利（Hailey）。我们看房的时候，黑利先生提起，他在丹·温特斯利普遇害前一周曾在街上遇见过他，我这位堂弟还说过，要不了多久就要去找他立一份新遗嘱。他没有说明遗嘱条款将是什么内容，后来也始终未把此意付诸实行。」
+米纳瓦小姐向前欠了欠身。「正如我方才所言，丹·温特斯利普先生的海滨宅邸已由他女儿挂牌出售。今晚晚饭后，有位先生来看房——一位知名律师，名叫黑利（Hailey）。我们看房的时候，黑利先生提起，他在丹·温特斯利普遇害前一周曾在街上遇见过他，我这位堂兄还说过，要不了多久就要去找他立一份新遗嘱。他没有说明遗嘱条款将是什么内容，后来也始终未把此意付诸实行。」
 
-「啊，是的。」格林说。「可这边的詹尼森先生，是你堂弟的律师？」
+「啊，是的。」格林说。「可这边的詹尼森先生，是你堂兄的律师？」
 
 「正是。」
 
@@ -12190,7 +12190,7 @@ Greene turned to Jennison. “You were a little careless with that watch, Harry.
 “What the devil are you talking about?” demanded Jennison.
 
 ===Chinese===
-格林转向詹尼森。「那块表，你处置得有点大意了，哈里。不过你一定盘算过自己相当保险——你有不在场证明。再说，案发次日早晨，哈利特在温特斯利普家的露台上向你细数线索时，漏了提曾有人见过这块表。这类走运的意外，正是我们干这一行惟一能指望的东西。到星期六夜里，你意识到了自己的危险——你究竟是怎么发觉的，我不得而知——」
+格林转向詹尼森。「那块表，你处置得有点大意了，哈里。不过你一定盘算过自己相当保险——你有不在场证明。再说，案发次日早晨，哈利特在温特斯利普家的露台上向你细数线索时，漏了提曾有人见过这块表。这类走运的意外，正是我们干这一行唯一能指望的东西。到星期六夜里，你意识到了自己的危险——你究竟是怎么发觉的，我不得而知——」
 
 「我知道。」约翰·昆西插话。
 
@@ -12422,7 +12422,7 @@ Bowker adjusted his gold-rimmed glasses with the gesture of a man about to make 
 
 「你注意到舵手了吗？」
 
-「注意到了——他在一张甲板躺椅上睡得死沉。我走过去倚在栏杆上，舷梯就在我脚下。我在那儿站了几分钟，忽然有个人从水里冒上来，一把攀住了最底下一级梯蹬。我赶紧缩回来，站进了暗影里。
+「注意到了——他在一张甲板躺椅上睡得死沉。我走过去倚在栏杆上，舷梯就在我脚下。我在那儿站了几分钟，忽然有个人从水里冒上来，一把攀住了最底下一级梯蹬。我赶紧缩回来，站进了暗影里。」
 
 ===Original===
 “Well, pretty soon this man comes creeping up the ladder to the deck. He was barefooted, and all in black—black pants and shirt. I watched him. He went over and bent above the quartermaster, then started toward me down the deck. He was walking on tiptoe, but even then I didn’t get wise to the fact anything was wrong.
@@ -12436,7 +12436,7 @@ Bowker adjusted his gold-rimmed glasses with the gesture of a man about to make 
 “Did you notice a watch on his wrist?”
 
 ===Chinese===
-「过了不大一会儿，那人便顺着舷梯爬上了甲板。他打着赤脚，通身黑衣——黑裤子、黑衬衫。我盯着他瞧。他走过去，在舵手身上方俯下身去，又顺着甲板朝我这边走来。他踮着脚尖走路，可就连那时，我也没醒悟出有什么不对。
+「过了不大一会儿，那人便顺着舷梯爬上了甲板。他打着赤脚，通身黑衣——黑裤子、黑衬衫。我盯着他瞧。他走过去，在舵手身上方俯下身去，又顺着甲板朝我这边走来。他踮着脚尖走路，可就连那时，我也没醒悟出有什么不对。」
 
 「我从暗影里跨出来。『夜色不错，适合游泳啊，詹尼森先生。』我说。我当即看出，自己犯了个社交上的失礼。他一个箭步朝我扑来，双手掐住了我的喉咙。我以为我的大限到了。」
 
@@ -12452,9 +12452,9 @@ Bowker adjusted his gold-rimmed glasses with the gesture of a man about to make 
 “But I wasn’t wanting any tête-à-tête with him in any cabin. I said I’d see him in the morning, and after I’d promised to say nothing to anybody, he let me go. I went to bed, pretty much puzzled.
 
 ===Chinese===
-「注意到了，可你尽管放心，我没工夫对它细加端详。那会儿，我有别的更要紧的事得琢磨。我好歹从他的钳制里像泥鳅似的慢慢挣脱出来，警告他撒手，不然我就喊人。『你听着，』他说，『我想，你和我可以谈笔买卖。到我舱里来。』
+「注意到了，可你尽管放心，我没工夫对它细加端详。那会儿，我有别的更要紧的事得琢磨。我好歹从他的钳制里像泥鳅似的慢慢挣脱出来，警告他撒手，不然我就喊人。『你听着，』他说，『我想，你和我可以谈笔买卖。到我舱里来。』」
 
-「可我不打算跟他到什么舱里去单独密谈。我说早晨再见，等我保证对谁也不吭一声，他才放我走。我上床睡了，心里满是疑惑。
+「可我不打算跟他到什么舱里去单独密谈。我说早晨再见，等我保证对谁也不吭一声，他才放我走。我上床睡了，心里满是疑惑。」
 
 ===Original===
 “The next morning, when I went into his cabin, there he was all fresh and rosy and smiling. If I’d had so much as a whiff of booze the night before, I’d have thought I never saw what I did. I went in there thinking I might get a hundred dollars out of the affair, but the minute he spoke I began to smell important money. He said no one must know about his swim the night before. How much did I want? Well, I held my breath and said ten thousand dollars. And I nearly dropped dead when he answered I could have it.”
@@ -12472,7 +12472,7 @@ Bowker turned to John Quincy. “I don’t know what you’ll think of me. I don
 
 「我答应过豁免你的罪责。」检察官答道。「我说话算话。往下讲——那笔一万美元，你答应收下了？」
 
-「收下了。十二点，我去了他办公室。条件之一是，我可以留在泰勒总统号上，等船回旧金山，此后再也不许在这一带露面。这正合我意。詹尼森先生把我介绍给这位卡布雷拉，由他当天余下的时间贴身陪着、看着我。要说尽责，他可真是尽责。我上船时，他递给我一只信封，里头是一千美元。
+「收下了。十二点，我去了他办公室。条件之一是，我可以留在泰勒总统号上，等船回旧金山，此后再也不许在这一带露面。这正合我意。詹尼森先生把我介绍给这位卡布雷拉，由他当天余下的时间贴身陪着、看着我。要说尽责，他可真是尽责。我上船时，他递给我一只信封，里头是一千美元。」
 
 ===Original===
 “When I came back this time, I was to spend the day with Cabrera and get the other nine grand when I sailed. This morning when we tied up I saw the Spaniard on the dock, but by the time I’d landed he had disappeared. I met this Willie Chan and we had a large day. This fusel oil they sell out here loosened my tongue, but I’m not sorry. Of course, the rosy dream has faded, and it’s my flat feet on the deck from now to the end of time. But the shore isn’t so much any more, with all the barrooms under cover, and this sea life keeps a man out in the open air. As I say, I’m not sorry I talked. I can look any man in the eye again and tell him to go to—” He glanced at Miss Minerva. “Madam, I will not name the precise locality.”
@@ -12602,7 +12602,7 @@ John Quincy started the car and slipping away, they left Charlie Chan standing l
 ===Chinese===
 约翰·昆西握住他的手。「认识你真是件大乐事，查理。」他说。
 
-「您将再度前往大陆，」陈查理说。「怒海滚滚，横亘于你我之间。在下仍将把您友谊的记忆，如一朵花般揣在心头。」约翰·昆西跨进汽车。「况且这离别未必便是永诀，」陈查理欣然补上一句。「旅行之乐，兴许也终将落在下一份。在下期盼着那一天——登门造访贵宅，握一握您健旺的手。」
+「您将再度前往大陆，」陈查理说。「怒海滚滚，横亘于你我之间。在下仍将把您友谊的记忆，如一朵花般揣在心头。」约翰·昆西跨进汽车。「况且这离别未必便是永诀，」陈查理欣然补上一句。「旅行之乐，兴许也终将归于在下。在下期盼着那一天——登门造访贵宅，握一握您健旺的手。」
 
 约翰·昆西发动汽车，车子悄悄滑走，把陈查理留在路边，伫立如一尊大佛。
 
@@ -12732,9 +12732,9 @@ He was, he reflected as he hurried on toward the water, a bit fed up with the na
 For an instant he stood at the water’s edge. His bathing suit was in the dressing-room, but he never gave it a thought. He kicked off his shoes, tossed aside his coat, and plunged into the breakers. The blood of the wandering Winterslips was racing through his veins; hot blood that tropical waters had ever been powerless to cool.
 
 ===Chinese===
-他一阵风似的冲上沙滩。哈乌树下一群年轻人告诉他，卡洛塔·伊根在最远的那座浮台上。独自一人？呃，不是——还有那位海军中尉——
+他一阵风似的冲上沙滩。桐棉树下一群年轻人告诉他，卡洛塔·伊根在最远的那座浮台上。独自一人？呃，不是——还有那位海军中尉——
 
-他一面朝水边匆匆走去，一面暗想，自己这会儿对海军实在有点腻烦了。想想海军待他的种种好处，这实在不该是他该有的态度。可这是人之常情。而约翰·昆西，终于也成了个凡人。
+他一面朝水边匆匆走去，一面暗想，自己这会儿对海军实在有点腻烦了。想想海军待他的种种好处，这实在不该是他的态度。可这是人之常情。而约翰·昆西，终于也成了个凡人。
 
 有一瞬，他伫立在水边。游泳衣还在更衣室里，可他压根儿没想起来。他踢掉鞋子，甩开外衣，一头扎进碎浪之中。流浪的温特斯利普家族的血，在他血管里奔涌；那是热带海水从来不曾冷却得了的热血。
 
@@ -12830,7 +12830,7 @@ At the same instant John Quincy seized the girl’s hands. “Listen to me. I ca
 
 「呃，我——」
 
-「看在老天的份上，快一点。那条人形潜艇就在咱们脚底下转悠呢。你爱我，是不是？你肯嫁给我？」
+「看在老天的分上，快一点。那条人形潜艇就在咱们脚底下转悠呢。你爱我，是不是？你肯嫁给我？」
 
 「肯。」
 

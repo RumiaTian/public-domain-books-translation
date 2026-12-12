@@ -8,9 +8,10 @@ The only other member of the family with whom he made acquaintance was a delicat
 If she suspected him at first of a drift towards his former "pacifism" she soon discovered her mistake; the one rock on which he stood fast was that conviction of error which had come to him in the Forest of Arden. He hated the war as it affected himself, was weary of the war in general; all he longed for was its ending, which meant his release from imprisonment; but neither hatred nor weariness had blinded his eyes to the folly of that other blindness which had denied that war could be. His contempt for his past dreams of a field-marshal's baton was as nothing to his contempt for those further past dreams wherein fact was dispelled by a theory; and he had, in his own words, "no use for" a pacifist party which had never, as he had, made confession of its fundamental error. He was still in his heart a soldier, even though a soldier disillusioned; his weariness of the military machine, his personal grievance against it, were not to be compared to the fiery conversion that had followed on the outbreak of war. The one concerned matters of detail only; the other his fundamental faith. … So much Edith Haynes understood from their intimate fragmentary talks.
 
 ===Chinese===
+
 威廉再度见到伊迪丝·海恩斯，已是战争过了三周年之后。两人之间的沉寂一经打破，通信便相当规律；他休假的期限将届，便写信问她可否在伦敦相见；回信是一封热诚的邀请，请他把匀得出的假期——肯的话，全部——同她母亲和她一起在萨默塞特过。他的回信是急切的应允；此前他休假，虽说是离开了办公室，同别人的归家一比，总是凄清得多——伊迪丝的邀请，正是猜到了他休假通常是在怎样的孤独里打发的，才发出的。她到车站接他，开车送他回家，两人那点奇特的友谊，就从当年撂下的地方重新拾起。
 
-家里其余的人，他认识的只有一位孱弱苍白的母亲；自打头生的儿子战死在蒂耶普瓦勒（Thiepval），她便惯于长久的沉默和独自的出神；一个小儿子，自库特（Kut）投降后一直做着俘虏；母亲、宅子、田产，都由伊迪丝一手操持。她显得老了，老得不止三岁；战争的铁已经进了她的灵魂，因为阵亡法国的那位兄弟，也是她的心头肉，不单是母亲的；可别的方面，她正是威廉记忆中的样子：一位和善能干的好同志。孱弱苍白的母亲多半守在自己房里，于是这一对便常被撇作彼此的伴——有时同埃迪丝巡着自家的农庄办管家的差事，一路踩过田垄；有时傍着夜晚的炉火对坐。头一两天他不大开口——或许是只顾受用新环境的乐趣了；可即便隔着书信的生硬拘束，她也猜到了几分落在他身上的变化；见他露出从壳里探头的迹象，她便细心地从旁引他说开，摸他的心绪。渐渐地，从他的沉默同他的话语里一样，她知道了那像雾一样落在他灵魂上的倦怠，知道了他那条有纪律的人生之路走得多么无谓。她认得他是一个幻灭之人，当兵以前的种种想象，同他对战前信条的信仰一样，死得干干净净。倘若轮也轮到他，进堑壕挨那一班他不会退缩；心底里，为着格丽泽尔达，永远有一星恨火在焖着；可他对战争这部机器见得多了，痛切地明白自己在里面多么无足轻重；想起自己竟一度以为，他这一条小胳膊、他这一份私仇，会是德意志帝国倾覆的因素——还是重要的因素——他就脸红。而那第一阵疯狂的痛苦的冲动——那本会叫他单枪匹马杀进战场的冲动——照例过去了，本就必然要过去的。
+家里其余的人，他认识的只有一位孱弱苍白的母亲；自打头生的儿子战死在蒂耶普瓦勒（Thiepval），她便惯于长久的沉默和独自的出神；一个小儿子，自库特（Kut）投降后一直做着俘虏；母亲、宅子、田产，都由伊迪丝一手操持。她显得老了，老得不止三岁；战争的铁已经进了她的灵魂，因为阵亡法国的那位兄弟，也是她的心头肉，不单是母亲的；可别的方面，她正是威廉记忆中的样子：一位和善能干的好同志。孱弱苍白的母亲多半守在自己房里，于是这一对便常被撇作彼此的伴——有时同伊迪丝巡着自家的农庄办管家的差事，一路踩过田垄；有时傍着夜晚的炉火对坐。头一两天他不大开口——或许是只顾受用新环境的乐趣了；可即便隔着书信的生硬拘束，她也猜到了几分落在他身上的变化；见他露出从壳里探头的迹象，她便细心地从旁引他说开，摸他的心绪。渐渐地，从他的沉默同他的话语里一样，她知道了那像雾一样落在他灵魂上的倦怠，知道了他那条有纪律的人生之路走得多么无谓。她认得他是一个幻灭之人，当兵以前的种种想象，同他对战前信条的信仰一样，死得干干净净。倘若轮也轮到他，进堑壕挨那一班他不会退缩；心底里，为着格丽泽尔达，永远有一星恨火在焖着；可他对战争这部机器见得多了，痛切地明白自己在里面多么无足轻重；想起自己竟一度以为，他这一条小胳膊、他这一份私仇，会是德意志帝国倾覆的因素——还是重要的因素——他就脸红。而那第一阵疯狂的痛苦的冲动——那本会叫他单枪匹马杀进战场的冲动——照例过去了，本就必然要过去的。
 
 倘若她起初疑心他又漂回昔日的「和平主义」，不久便发现了自己的错误；他立得稳稳的那块礁石，正是在阿登森林里降临给他的那个知错的确信。他恨这场战争之加于他自身，也厌倦这场战争的本身；他一心盼的只是它的结束，也就是他的出狱；可无论恨也罢、倦也罢，都没有蒙住他的眼，叫他看不见先前那种否认战争可能存在的盲目之愚蠢。他对自己昔日元帅权杖之梦的轻蔑，比起对更早那些梦——以为一个理论就能把事实驱散的梦——的轻蔑，算不得什么；用他自己的话说，一个从未像他这样认过根本大错的和平主义党派，他「用不着」。他心里仍是个士兵，虽是个幻灭的士兵；他对军事机器的厌倦、他对它个人的积怨，比不得开战时那场火热的皈依。前者只关细节；后者关他的根本信仰。……这些，伊迪丝·海恩斯从两人亲密而东零西碎的谈话里都明白了。
 
@@ -74,6 +75,7 @@ A nearby gun beat down his voice but did not stop it—"at Dunkirk. I was buried
 William tried to stand it—realizing that the man must cling and gibber to someone as a child clings and wails to its nurse. They had turned into a room on the ground floor—there were no cellars, but it was esteemed the safest place in the building by reason of the comparative absence of glass—and the pair of them stood backs against the wall. When Wright stopped talking—which was not often—William could hear his breath as it came whining through his teeth; and he remembered that the man wore the ribbon of the D.C.M.—a man who had once had nerve and to all appearance was sound, but who had not sufficient hold on himself to keep his terror from his tongue. He spoke of it unceasingly; whenever the sounds without died down William could hear him whispering—now of the night when he was bombed in hospital and now of the building they were in. It was no good as a shelter—would crumble like a house of cards. Nothing was any good but a cellar or trenches—there should have been trenches. And they were so damnably close to the station, and the station was just what those devils were trying to hit. There came a moment when William could bear it no more, and wrenched himself free of the clawing fingers on his sleeve; he dared not feel them longer, lest his heart also melted within him.
 
 ===Chinese===
+
 那天夜里公文浩繁，办公室开了夜工；快十一点了，威廉被唤上楼去听录口述信件。传他的那位军官正清嗓子要念第一句，门开了，有人通报：「本地空袭警报，长官。」
 
 「哦，好吧。」军官听天由命地说。「下去吧，塔利，灯一亮再上来。多半又是误报——前两天就误了两回。偏偏赶在我们积压的时候来这套。」
@@ -84,7 +86,7 @@ William tried to stand it—realizing that the man must cling and gibber to some
 
 「是我——赖特（Wright）。」一个声音一颠一颠地低语。「我忍不住——天知道我想忍，可忍不住。要是炮弹我受得住，可是——」
 
-近处一门炮压下了他的声音，却压不断它——「在敦刻尔克。我被埋了两个钟头：整整两个要命的钟头他们才把我挖出来——我住院的时候他又飞来，又炸了我们。一颗正砸在我们房顶上，把我从床上掀了出去，病房另一头的人成了碎块。碎块，我告诉你——一块一块恶心的碎肉——」
+近处一门炮压下了他的声音，却压不断它——「在敦刻尔克（Dunkirk）。我被埋了两个钟头：整整两个要命的钟头他们才把我挖出来——我住院的时候他又飞来，又炸了我们。一颗正砸在我们房顶上，把我从床上掀了出去，病房另一头的人成了碎块。碎块，我告诉你——一块一块恶心的碎肉——」
 
 威廉竭力受着——明白这个人必须抓着一个人絮叨颤抖，就像孩子抓着保姆哭喊。他们已经拐进底层的一间屋子——楼里没有地窖，但这间因玻璃相对稀少被视为全楼最稳妥的地方——两人背抵着墙站着。赖特一不开口——他难得不开口——威廉就听得见他的气从牙缝里抽出来的呜呜声；他想起这人胸前佩着杰出操行奖章（D.C.M.）的绶带——一个曾经有过胆气、表面也健全的人，却没有足够的定力把恐怖关在舌头后头。他说个不停；外面声响一低，威廉就听见他在窃窃私语——一会儿说他在医院挨炸的那夜，一会儿说他们此刻待的这栋楼。它当避难所是不顶事的——会像纸牌搭的房子一样塌。除了地窖和堑壕什么都不顶事——本来该挖堑壕的。可他们离车站这么该死地近，车站正是那群魔鬼要打的正着。终于有一刻威廉再也受不住了，猛地挣脱抠住他袖子的手指；他不敢再感觉它们，怕自己的心也在里面化掉。
 

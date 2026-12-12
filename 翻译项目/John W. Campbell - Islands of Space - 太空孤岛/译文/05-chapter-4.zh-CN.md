@@ -1,4 +1,4 @@
-## IV
+## IV / 第四章
 
 ===Original===
 The *Ancient Mariner* was built in the big Transcontinental shops in Newark; the power they needed was not available in the smaller shops.
@@ -6,7 +6,7 @@ The *Ancient Mariner* was built in the big Transcontinental shops in Newark; the
 Working twenty-four hours a day, in three shifts, skilled men took two months to finish the hull according to Fuller's specifications. The huge walls of lux metal required great care in construction, for they could not be welded; they had to be formed in position. And they could only be polished under powerful magnets, where the dense magnetic field softened the lux metal enough to allow a diamond polisher to do the job.
 
 ===Chinese===
-"古代水手号"（Ancient Mariner）是在纽瓦克的大陆航空大工厂里建造的；小工厂没有他们所需的动力。
+"古代水手号"（Ancient Mariner）是在纽瓦克的跨洲航空大工厂里建造的；小工厂没有他们所需的动力。
 
 工人们三班倒，二十四小时不停歇，花了两个月才按照富勒（Fuller）的规格造好船体。巨大的光金属（lux metal）壁板需要极为细致的施工——这种材料无法焊接，只能在原位成型。而且只有在强大磁场下才能抛光：密集的磁场使金属软化到足以让金刚石抛光器发挥作用。
 

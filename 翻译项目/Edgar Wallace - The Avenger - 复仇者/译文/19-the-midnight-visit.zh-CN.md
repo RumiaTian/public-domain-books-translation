@@ -8,7 +8,7 @@ He followed the path that he had taken before, keeping close to the bushes, and 
 ===Chinese===
 迈克尔·布里克森让人从伦敦送下来一只沉重的手提箱，里面衣物少得可怜。他跟箱中之物忙了半个钟头，旅馆的杂役来通报：替他雇的摩托车到了。
 他背上捆好帆布包，跨上摩托，很快便出了城，在萨塞克斯弯弯曲曲的小巷间左拐右绕，一直骑到遗孀宅，把车藏在了宅子后面。
-他穿过田野走向那道便门时，已是十一点，一路上提防着脚步无声的巴格。便门关着，还上了锁——这一手他早有准备。他解下帆布包，取出一捆金属杆，把三根拧接起来，顶端装上一只粗钝的大挂钩，把剩下的杆子收好，然后将挂钩高高举起搭上高墙墙头，试了试稳不稳，几秒钟内便顺着这架"梯子"爬上去，翻身跳到了墙那一边。
+他穿过田野走向那道便门时，已是十一点，一路上提防着脚步无声的巴格。便门关着，还上了锁——这一手他早有准备。他解下帆布包，取出一捆金属杆，把三根拧接起来，顶端装上一只粗钝的大挂钩，把剩下的杆子收好，然后将挂钩高高举起搭上高墙墙头，试了试稳不稳，几秒钟内便顺着这架「梯子」爬上去，翻身跳到了墙那一边。
 他沿着上回走过的路线前进，紧贴灌木，左右提防着彭尼那骇人的仆役。走到树篱尽头时，宅门开了，走出两个人。一个是彭尼，旁边那个高个子他一时没认出来，直到听见那声音——桑普森·朗维尔先生！
 
 ===Original===
@@ -18,10 +18,10 @@ So old Longvale had been a doctor! Somehow this news did not surprise Michael. T
 “No, no, thank you; I will walk. It is not very far. Good night, Sir Gregory.”
 The baronet growled a good night and went back into the dimly-lit hall, and Michael heard the rattle of chains as the door was fastened.
 ===Chinese===
-"我想她会没事的。伤口很特别，看着几乎像被什么巨大的爪子抓过，"朗维尔说，"但愿我帮上了忙，格雷戈里爵士，不过正如我所说，我行医已是将近五十年前的事了。"
+「我想她会没事的。伤口很特别，看着几乎像被什么巨大的爪子抓过，」朗维尔说，「但愿我帮上了忙，格雷戈里爵士，不过正如我所说，我行医已是将近五十年前的事了。」
 原来老朗维尔当过医生！不知怎的，这消息并不让迈克尔意外。老人那副慈祥的面容、从容的举止里自有一种东西，哪怕分析力不如迈克尔·布里克森的人，也会想到他受过那一行的训练。
-"我的车送您回去，"他听见格雷戈里爵士说。
-"不，不，谢谢，我走着回去。不算很远。晚安，格雷戈里爵士。"
+「我的车送您回去，」他听见格雷戈里爵士说。
+「不，不，谢谢，我走着回去。不算很远。晚安，格雷戈里爵士。」
 从男爵咕哝了一声晚安，回到灯光昏暗的门厅里，迈克尔听见门上锁链哗啦作响，把门锁牢了。
 
 ===Original===
@@ -71,7 +71,7 @@ She said something which did not reach Michael’s ears.
 他跪下身，从锁眼往里看。书房亮着灯，有人在说话。是个女人！他拧动把手，把门开出一线，望见了屋内。
 格雷戈里·彭尼正以他惯常的姿势站着，背对炉火，面前摆着一托盘提神饮食——看来离了这些东西日子就没法过。矮长椅拉到壁炉一侧，上面坐着斯特拉·门多萨。夜里有凉意，她裹着皮草，颈间宝石的光彩，迈克尔在女人身上从未见过这等阵仗。
 这番谈话显然不愉快，格雷戈里脸上阴云密布，斯特拉也不见得多高兴。
-"我丢下你，是因为不得不丢下，"那人吼道，回应她的某句抱怨，"我的一个仆人病了，我把医生请了来。就算我不走，结局也一样。没用的，我的姑娘，"他狠声说，"鹅不会下第二回金蛋——这只鹅反正不会。你跟尼布沃斯闹翻，是犯傻。"
+「我丢下你，是因为不得不丢下，」那人吼道，回应她的某句抱怨，「我的一个仆人病了，我把医生请了来。就算我不走，结局也一样。没用的，我的姑娘，」他狠声说，「鹅不会下第二回金蛋——这只鹅反正不会。你跟尼布沃斯闹翻，是犯傻。」
 她回了句什么，迈克尔听不见。
 
 ===Original===
@@ -82,11 +82,11 @@ There was a silence. Her head was drooped, and Michael could not see the girl’
 “You want a change too, perhaps! I could tell things about you that wouldn’t look good in print, and you’d have a change too! Get that in your mind, Gregory Penne! I’m not a fool—I’ve seen things and heard things, and I can put two and two together. You think I want a change, do you—I do! I want friends who aren’t murderers—”
 He sprang at her, his big hand covering her mouth.
 ===Chinese===
-"我敢说你自己的公司会很美妙，"彭尼讥讽道，"对掏钱的我美妙，对花钱的你更美妙！不行！斯特拉，这招不灵。我待你不薄，你没权利指望我倾家荡产去惯你的性子。"
-"这不是任性，"她激动地说，"是必要的事。你总不想看我挨个片厂跑，什么活儿都揽吧，格雷戈里？"她恳求道。
-"我根本不想看你干活，你也没有干活的道理。你的钱够活一辈子。再说，你没什么可怨尼布沃斯的。没有他，你遇不上我；遇不上我，你如今少说穷几千。你需要换换环境。"
+「我敢说你自己的公司会很美妙，」彭尼讥讽道，「对掏钱的我美妙，对花钱的你更美妙！不行！斯特拉，这招不灵。我待你不薄，你没权利指望我倾家荡产去惯你的性子。」
+「这不是任性，」她激动地说，「是必要的事。你总不想看我挨个片厂跑，什么活儿都揽吧，格雷戈里？」她恳求道。
+「我根本不想看你干活，你也没有干活的道理。你的钱够活一辈子。再说，你没什么可怨尼布沃斯的。没有他，你遇不上我；遇不上我，你如今少说穷几千。你需要换换环境。」
 一阵沉默。她低着头，迈克尔看不见姑娘的脸，可她一开口，嗓音里那股狠劲，把她的心绪告诉了他。
-"或许你也该换换环境！我能说出些你的事，印在报上可不好看，到时候你也换换环境！把这话记牢了，格雷戈里·彭尼！我不是傻子——我见过的事、听过的事多了，一加一我也会加。你以为我就想换环境？对——我想！我要的朋友，不能是杀人凶手——"
+「或许你也该换换环境！我能说出些你的事，印在报上可不好看，到时候你也换换环境！把这话记牢了，格雷戈里·彭尼！我不是傻子——我见过的事、听过的事多了，一加一我也会加。你以为我就想换环境？对——我想！我要的朋友，不能是杀人凶手——」
 他扑向她，大手捂住她的嘴。
 
 ===Original===
@@ -99,14 +99,14 @@ She looked suspiciously at the door which had suddenly opened in the panelling.
 “No,” she said, “I’ll go home. Tomorrow will do. I’m sorry I got rough, Gregory, but you madden me sometimes.”
 “Go in there!”
 ===Chinese===
-"你这个小妖精！"他嘶声骂道。就在这时，想必有人敲门，因为他转向门口，用土话说了句什么。
+「你这个小妖精！」他嘶声骂道。就在这时，想必有人敲门，因为他转向门口，用土话说了句什么。
 回答是什么，迈克听不见。
-"听着。"格雷戈里换上平静些的口气对姑娘说，"福斯等着见我，这点小事咱们回头再谈。"
+「听着。」格雷戈里换上平静些的口气对姑娘说，「福斯等着见我，这点小事咱们回头再谈。」
 他放开她，走到书桌前，按动那个操纵暗门机关的弹簧——暗门通向巴格的住处。
-"进去等着，"他说，"不会让你超过五分钟。"
+「进去等着，」他说，「不会让你超过五分钟。」
 她狐疑地望着镶板墙上突然打开的那扇门。
-"不，"她说，"我回家。明天再谈也行。抱歉我方才凶了，格雷戈里，可你有时候真能把人逼疯。"
-"进去！"
+「不，」她说，「我回家。明天再谈也行。抱歉我方才凶了，格雷戈里，可你有时候真能把人逼疯。」
+「进去！」
 
 ===Original===
 He pointed to the den, his face working.
@@ -117,10 +117,10 @@ Breathless, terrified, the girl stared at him, shrinking back against the wall. 
 Mike had time to switch out the lights and flatten himself against the wall, when the door of the room was flung open and the girl thrust in.
 ===Chinese===
 他指着那兽穴，脸都变了形。
-"我不进！"她的脸白了，"你这畜生，你以为我不知道？那是巴格的窝！哦，你这畜生！"
+「我不进！」她的脸白了，「你这畜生，你以为我不知道？那是巴格的窝！哦，你这畜生！」
 他的脸狰狞可怖。仿佛他心里全部的污秽，都在那副魔鬼般的狞笑里现了形。
 姑娘大气不敢出，惊恐地瞪着他，缩身退到墙边。片刻之后，格雷戈里按住了自己。
-"那就去小客厅，"他嗓音沙哑地说。
+「那就去小客厅，」他嗓音沙哑地说。
 迈克来得及熄掉灯，把身子紧贴在墙上——房门随即被猛地推开，姑娘被推了进来。
 
 ===Original===
@@ -133,11 +133,11 @@ Again the piercing scream.
 Mike leapt past her and through the open window, and, the sound of her shrill agony in his ears, fled along the hedge. Swift as he was, something sped more quickly in pursuit, a great, twittering something that ran bent double on hands and feet. The detective heard and guessed. From what secret hiding-place Bhag had appeared, whether he was in the grounds at the moment Mike jumped, he had no time even to guess. He felt a curious lightness of pocket at that moment and thrust in his hand. His pistol was gone. It must have fallen when he jumped.
 He could hear the pad of feet behind him as he darted at a tangent across the field, blundering over the cabbage rows, slipping in furrows, the great beast growing closer and closer with every check. Ahead of him the postern. But it was locked, and, even if it had not been, the wall would have proved no obstacle to the ape. The barrier of the wall held Michael. Breathless, turning to face his pursuer, in the darkness he saw the green eyes shining like two evil stars.
 ===Chinese===
-"好黑！"她哀叫。
-"自己找开关！"
+「好黑！」她哀叫。
+「自己找开关！」
 门砰地关上。
 迈克尔·布里克森进退两难。他看得见她的身影沿墙摸索，便悄悄挪动想躲开她，却绊上了一张小凳。
-"谁在那儿？"她尖叫，"格雷戈里！别让它碰我，格雷戈里！"
+「谁在那儿？」她尖叫，「格雷戈里！别让它碰我，格雷戈里！」
 又是一声刺耳的尖叫。
 迈克从她身边一跃而过，钻出敞开的窗，耳中灌满她凄厉的惊叫，沿树篱狂奔。他跑得再快，也有一样东西追得更快——一个庞大的、啾啾叫着的东西，手脚并用地弓着身子飞跑。侦探听见了，也明白了。巴格是从哪处暗藏的巢穴冒出来的，迈克跳窗时它是不是就在园子里，他连猜的工夫都没有。这时他只觉口袋莫名一轻，伸手一摸——手枪没了。准是跳窗时掉的。
 他斜刺里穿过田地奔逃，跌跌撞撞撞过一垄垄甘蓝，在犁沟里打滑，身后噗噗的脚步声步步紧逼——每绊一下，那巨兽便又逼近一截。前方就是便门。可门锁着；就算没锁，那道墙对猿来说也根本不算障碍。墙这道屏障困住了迈克尔。他喘着气转身面对追兵，黑暗中，看见那双绿眼睛亮着，像两颗凶星。

@@ -1,4 +1,4 @@
-## I
+## I / 第一章
 
 ===Original===
 I trust that, before relating the important events of which I have been an eyewitness, I may be allowed to say a few words about my early life and to explain the singular accidents and circumstances which resulted in my being present at our great naval catastrophe.
@@ -88,7 +88,7 @@ This was the passion to which I consecrated the vigor of my manhood, and to this
 
 这便是我把壮年的精力奉献于斯的激情；我还要把我晚年的辛劳奉献于它，把它奉为守护神，奉为我这部故事的指引之灵——一如它素来是我此生的指引。我有许多可讲的。特拉法尔加（Trafalgar）、拜伦（Bailén）、马德里（Madrid）、萨拉戈萨（Zaragoza）、赫罗纳（Gerona）、阿拉皮莱斯（Arapiles）！——只要你们的耐心不竭，这些我都能给你们讲上一些。我的故事也许讲得不够文雅，但我必尽力保证它的真实。
 
-## II
+## II / 第二章
 
 ===Original===
 It was on one of the early days of October in that fatal year, 1805, that my worthy master called me into his room and looked at me with the severity that was habitual to him﻿—a severity that was only on the surface for his nature was gentleness itself﻿—he said:
@@ -160,13 +160,14 @@ Don Alonso clenched his fists at this bitter reminiscence, and it was only out o
 “Gabriel will go with me,” said Don Alonso, with a look at me which filled me with valor.
 
 ===Chinese===
+
 听到这段辛酸的旧事，堂阿隆索攥紧了拳头，全出于对妻子的顾念——他对她向来敬重之至——才硬生生咽下一句痛快淋漓的咒骂。
 
 “你非要参加舰队这个荒唐主意，我全都怪在那个恶棍马西亚尔头上，”夫人接着说，自己的雄辩越说越让她浑身来劲，“那个海上的疯子，早该淹死一百回都不止，偏生一百回都逃了性命，来折磨我这辈子。他要去，就让他拖着那条木头腿、那条断过的胳膊、那只独眼，揣着他那五十处伤去——尽管去，上帝保佑他再也别回这个家——可你不能去，阿隆索，你早已过了服役的年纪，为国王效的力也够多了，而凭良心说，他给你的酬报也够刻薄的了。我要是你，就把这十年戴在肩上的海军上校肩章，一把摔到陆海军大元帅（Generalissimo）脸上去。老天作证！他们至少也该升你当海军上将（admiral）；当年你远征非洲，给我带回那串蓝珠子——我把它连同印第安项链一起，拿去装饰供奉卡门圣母（Virgin del Cármen）的还愿龛了——单凭这份功劳你就当得起。”
 
 “当不当上将，参加舰队总是我的本分，帕基塔，”主人说，“这一仗我不能缺席。我觉得，我欠英国人的旧账，总得清偿几笔。”
 
-“亏你还说清账！”我的女主人嚷道，“你——又老又弱，半个残废。……
+“亏你还说清账！”我的女主人嚷道，“你——又老又弱，半个残废。……”
 
 “加布里埃尔跟我一同去，”堂阿隆索说着，朝我看了一眼，那一眼让我浑身是胆。
 
@@ -180,7 +181,7 @@ During this dialogue, which I have reported with approximate exactness as I have
 
 在这场对话进行期间——我全凭记忆复述，只能求个大致不差——隔壁房间里一阵响亮的、狗吠似的咳嗽声透露出：老水手马西亚尔把我女主人这番慷慨激昂的长篇训话听了个一清二楚，而她在话中屡屡用绝不算恭维的字眼提到他。他这时有意加入谈话——他在这家里熟不拘礼的身份也完全容许他这样做——便推开门，走进堂阿隆索的房间。在继续往下讲之前，我必须先交代一下我主人昔日的经历，以及他那位可敬的夫人，好让读者更清楚地理解后文。
 
-## III
+## III / 第三章
 
 ===Original===
 Don Alfonso Gutierrez de Cisniega belonged to an old family of Vejer, where he lived. He had been devoted at an early age to a naval career and, while still quite young, had distinguished himself in defending Havana against the English in 1748. He was afterwards engaged in the expedition which sailed from Cartagena against the Algerines in 1775, and was present at the attack upon Gibraltar under the Duke de Crillon in 1782. He subsequently joined the expedition to the Straits of Magellan in the corvette *Santa María de la Cabeza*, commanded by Don Antonio de Córdova, and fought in the glorious engagements between the Anglo-Spanish fleet and the French before Toulon in 1793, terminating his career of glory at the disastrous battle of Cape St. Vincent, where he commanded the *Mejicano*, one of the ships which were forced to surrender.
@@ -202,7 +203,8 @@ The veteran, however, pined sadly at Vejer, seeing his laurels covered with dust
 Eight years had passed since that disaster, and the intelligence that the whole united fleet was to fight a decisive battle with the English had now roused my master to a feverish enthusiasm which seemed to have renewed his youth. He pictured to himself the inevitable rout of his mortal enemies; and although his wife tried to dissuade him, as has been said, it was impossible to divert him from his wild purpose. To prove how obstinate his determination was it is enough to mention that he dared to oppose his wife’s strong will, though he avoided all discussion; and to give an adequate idea of all that his opposition implied I ought to mention that Don Alonso was afraid of no mortal thing or creature﻿—neither of the English, the French, nor the savages of Magellan, not of the angry sea, nor of the monsters of the deep, nor of the raging tempest, nor of anything in the earth or sky﻿—but only of his wife.
 
 ===Chinese===
-然而这位老兵在韦赫尔郁郁寡欢，眼看着自己的桂冠蒙尘落灰、被老鼠啃成齑粉。他朝思暮想，念叨最多的话，从早到晚都围着那个令他痴迷的题目打转：倘若西班牙舰队司令科尔多瓦当时下达的口令是「右转舵」而不是「左转舵」，那么*墨西卡诺号*、*圣何塞号*（San José）、*圣尼古拉斯号*（San Nicolás）、*圣伊西德罗号*（San Isidro）这几艘好船就决不会落入英国人之手，杰维斯海军上将也会吃一场败仗。他的妻子、马西亚尔，甚至连我——尽管这已越出了我的本分——也总向他担保事情毫无疑问正是如此，想看看一旦我们自认信服，他的激愤之情会不会平息几分——然而不成；他对这一点的执念，至死方才罢休。
+
+然而这位老兵在韦赫尔郁郁寡欢，眼看着自己的桂冠蒙尘落灰、被老鼠啃成齑粉。他朝思暮想，念叨最多的话，从早到晚都围着那个令他痴迷的题目打转：倘若西班牙舰队司令科尔多瓦当时下达的口令是“右转舵”而不是“左转舵”，那么*墨西卡诺号*、*圣何塞号*（San José）、*圣尼古拉斯号*（San Nicolás）、*圣伊西德罗号*（San Isidro）这几艘好船就决不会落入英国人之手，杰维斯海军上将也会吃一场败仗。他的妻子、马西亚尔，甚至连我——尽管这已越出了我的本分——也总向他担保事情毫无疑问正是如此，想看看一旦我们自认信服，他的激愤之情会不会平息几分——然而不成；他对这一点的执念，至死方才罢休。
 
 那场灾难至今已过去八年。如今，整个联合舰队即将与英国人决一死战的消息，把我主人激得如痴如狂，仿佛青春重来。他心里已经描绘出不共戴天的仇敌必不可免的溃败；虽然如前文所说，他的妻子百般劝阻，却根本无法让他打消那个疯狂的念头。要说明他的决心何等顽固，只消提一件事就够了：他竟敢违逆妻子那股强硬的意志——尽管他避免一切争辩；而要充分掂量这种违逆意味着什么，我还该交代一句：堂阿隆索天不怕地不怕——不怕英国人、法国人，不怕麦哲伦的蛮人，不怕怒海狂涛，不怕深渊里的巨怪，不怕肆虐的风暴，不怕天上地下任何东西——唯独怕他的妻子。
 
@@ -212,9 +214,10 @@ The last person I must mention is Marcial the sailor, the object of Doña Franci
 Marcial﻿—no one knew his other name﻿—called by all the sailors “the Half a Man,” had been boatswain on various men-of-war for forty years. At the time when my story begins this maritime hero’s appearance was the strangest you can imagine. Picture to yourself an old man, tall rather than short, with a wooden leg, his left arm shortened to within a few inches of the elbow, minus an eye, and his face seamed with wounds in every direction﻿—slashed by the various arms of the enemy; with his skin tanned brown, like that of all seafaring men, and a voice so hoarse, hollow and slow, that it did not seem to belong to any rational human creature, and you have some idea of this eccentric personage. As I think of him I regret the narrow limits of my palette, for he deserves painting in more vivid colors and by a worthier artist. It was hard to say whether his appearance was most calculated to excite laughter or command respect﻿—both at once I think, and according to the point of view you might adopt.
 
 ===Chinese===
+
 我必须交代的最后一个人是水手马西亚尔（Marcial）。他是堂娜·弗朗西斯卡最深恶痛绝的人，而堂阿隆索——马西亚尔当年就在他麾下当差——却待他亲如兄弟。
 
-马西亚尔——没人知道他的姓氏——被水手们众口一词地唤作「半个人」（the Half a Man），在各艘战舰上做了四十年水手长。在我的故事开场的时候，这位海上英雄的相貌之奇特，是你所能想象的最怪模样。请你想象这样一位老者：身材偏高而不显矮，装着一条木腿，左臂截得只剩肘上几寸，少了只眼睛，脸上纵横交错布满伤疤——全是被敌人的各式兵器砍出来的；皮肤同所有海上人一样晒成棕褐色，嗓音嘶哑、空洞而迟缓，听上去简直不像是任何一个有理性的人嘴里发出来的。这样，你对这位奇人便有了个大概的印象。此刻想起他，我不禁遗憾自己调色板的局限，因为他实在值得用更鲜亮的色彩、由更高明的画师来描画。很难说他的尊容究竟是更容易引人发笑，还是更令人肃然起敬——我想两者兼而有之，全看你取的是哪个视角。
+马西亚尔——没人知道他的姓氏——被水手们众口一词地唤作“半个人”（the Half a Man），在各艘战舰上做了四十年水手长。在我的故事开场的时候，这位海上英雄的相貌之奇特，是你所能想象的最怪模样。请你想象这样一位老者：身材偏高而不显矮，装着一条木腿，左臂截得只剩肘上几寸，少了只眼睛，脸上纵横交错布满伤疤——全是被敌人的各式兵器砍出来的；皮肤同所有海上人一样晒成棕褐色，嗓音嘶哑、空洞而迟缓，听上去简直不像是任何一个有理性的人嘴里发出来的。这样，你对这位奇人便有了个大概的印象。此刻想起他，我不禁遗憾自己调色板的局限，因为他实在值得用更鲜亮的色彩、由更高明的画师来描画。很难说他的尊容究竟是更容易引人发笑，还是更令人肃然起敬——我想两者兼而有之，全看你取的是哪个视角。
 
 ===Original===
 His life might be said to be an epitome of the naval history of Spain during the last years of the past century and the beginning of this﻿—a history in whose pages the most splendid victories alternate with the most disastrous defeats. Marcial had served on board the *Conde de Regla*, the *San Joaquin*, the *Real Cárlos*, the *Trinidad* and other glorious but unfortunate vessels which, whether honorably defeated or perfidiously destroyed, carried with them to a watery grave the naval power of Spain. Besides the expeditions in which my master had taken part Marcial had been present at many others, such as that of Martinica, the action of Cape Finisterre, and before that the terrible battle close to Algeciras in July, 1801, and that off Cape Santa María on the 5th of October, 1804. He quitted the service at sixty-six years of age, not however for lack of spirit but because he was altogether “unmasted” and past fighting. On shore he and my master were the best of friends, and as the boatswain’s only daughter was married to one of the servants of the house, of which union a small child was the token, Marcial had made up his mind to cast anchor for good, like a hulk past service, and even succeeded in making himself believe that peace was a good thing. Only to see him you would have thought that the most difficult task that could be set to this grand relic of a hero was that of minding babies; but, as a matter of fact, Marcial had no other occupation in life than carrying and amusing his grandchild, putting it to sleep with his snatches of sea-songs, seasoned with an oath or two﻿—excusable under the circumstances.
@@ -224,13 +227,14 @@ But no sooner had he heard that the united fleets were making ready for a decisi
 In the course of these tête-à-tête meetings, which occasioned the greatest alarm to Doña Francisca, the plan was hatched for setting out to join the fleet and be present at the impending battle. I have already told the reader what my mistress’s opinion was and all the abuse she lavished on the insidious sailor; he knows too that Don Alonso persisted in his determination to carry out his rash purpose, accompanied by me, his trusty page, and I must now proceed to relate what occurred when Marcial himself appeared on the scene to take up the cudgels for war against the shameful status quo of Doña Francisca.
 
 ===Chinese===
-他的一生，可以说正是上世纪末到本世纪初西班牙海军史的缩影——在那部历史的书页里，最辉煌的胜利与最惨痛的败绩交替更迭。马西亚尔先后在*雷格拉伯爵号*（Conde de Regla）、*圣华金号*（San Joaquin）、*皇家卡洛斯号*（Real Cárlos）、*圣特立尼达号*（Trinidad）以及其他许多光荣而不幸的战舰上服役；这些战舰，无论是不愧荣光的战败，还是遭人背信弃义的毁灭，都把西班牙的海上力量一同带进了水底的坟场。除了我主人参加过的那几次远征，马西亚尔还亲历过许多别的战事，比如马提尼克远征、菲尼斯特雷角之战，再往前还有1801年7月阿尔赫西拉斯近旁那场恶战，以及1804年10月5日圣玛丽亚角外海的那一战。他六十六岁那年退出海军，倒不是缺了胆气，而是因为他整个人已经「折尽桅杆」，再也打不动了。上了岸，他同我主人成了莫逆之交；水手长唯一的女儿嫁给了宅子里的一名仆人，这段姻缘结下的凭证是一个小娃娃，于是马西亚尔打定主意就此抛锚落定，像一艘超龄退役的废船，甚至当真让自己相信了太平是件好事。光看他的模样，你会以为摆在这位宏伟的英雄遗老面前最艰难的差事，莫过于看孩子；可事实上，马西亚尔平生别无他业，就是抱着外孙逗他开心，用零零碎碎的水手号子哄他入睡——号子里还夹着一两句咒骂，处在这种情形下倒也情有可原。
 
-然而，一听说联合舰队正准备打一场决定性的大海战，他那行将熄灭的炉火便从灰烬里重新燃起，他梦见自己正在*圣特立尼达号*（Santísima Trinidad）的艏楼上召集全体水手。他发现堂阿隆索身上也有同样返老还童的征候，便向他吐露了衷肠；从那时起，两人便把一昼夜的大半时光用来议论传来的种种消息和各自心中的感想，「把当年的仗再打一遍」，对不久将临的战事妄加揣测，畅谈各自的白日梦，活像两个船上的小见习水手，偷偷憧憬着通往海军上将头衔的最短捷径。
+他的一生，可以说正是上世纪末到本世纪初西班牙海军史的缩影——在那部历史的书页里，最辉煌的胜利与最惨痛的败绩交替更迭。马西亚尔先后在*雷格拉伯爵号*（Conde de Regla）、*圣华金号*（San Joaquin）、*皇家卡洛斯号*（Real Cárlos）、*圣特立尼达号*（Trinidad）以及其他许多光荣而不幸的战舰上服役；这些战舰，无论是不愧荣光的战败，还是遭人背信弃义的毁灭，都把西班牙的海上力量一同带进了水底的坟场。除了我主人参加过的那几次远征，马西亚尔还亲历过许多别的战事，比如马提尼克远征、菲尼斯特雷角之战，再往前还有1801年7月阿尔赫西拉斯近旁那场恶战，以及1804年10月5日圣玛丽亚角外海的那一战。他六十六岁那年退出海军，倒不是缺了胆气，而是因为他整个人已经“折尽桅杆”，再也打不动了。上了岸，他同我主人成了莫逆之交；水手长唯一的女儿嫁给了宅子里的一名仆人，这段姻缘结下的凭证是一个小娃娃，于是马西亚尔打定主意就此抛锚落定，像一艘超龄退役的废船，甚至当真让自己相信了太平是件好事。光看他的模样，你会以为摆在这位宏伟的英雄遗老面前最艰难的差事，莫过于看孩子；可事实上，马西亚尔平生别无他业，就是抱着外孙逗他开心，用零零碎碎的水手号子哄他入睡——号子里还夹着一两句咒骂，处在这种情形下倒也情有可原。
 
-就在这些令堂娜·弗朗西斯卡惊惶万状的促膝密谈中，一个计划酝酿成形：动身去投奔舰队，亲临那场迫在眉睫的大海战。我已经告诉过读者，我的主母对此是何等看法，她对那个居心叵测的水手泼了多少咒骂；读者也知道，堂阿隆索执意要由我这个忠心耿耿的小侍童陪着，去实现他那桩鲁莽的心愿。现在，我得接着讲一讲，当马西亚尔本人登场亮相、为「开战」挥棒助阵、痛击堂娜·弗朗西斯卡那可耻的「苟安现状」时，究竟发生了怎样的事。
+然而，一听说联合舰队正准备打一场决定性的大海战，他那行将熄灭的炉火便从灰烬里重新燃起，他梦见自己正在*圣特立尼达号*（Santísima Trinidad）的艏楼上召集全体水手。他发现堂阿隆索身上也有同样返老还童的征候，便向他吐露了衷肠；从那时起，两人便把一昼夜的大半时光用来议论传来的种种消息和各自心中的感想，“把当年的仗再打一遍”，对不久将临的战事妄加揣测，畅谈各自的白日梦，活像两个船上的小见习水手，偷偷憧憬着通往海军上将头衔的最短捷径。
 
-## IV
+就在这些令堂娜·弗朗西斯卡惊惶万状的促膝密谈中，一个计划酝酿成形：动身去投奔舰队，亲临那场迫在眉睫的大海战。我已经告诉过读者，我的主母对此是何等看法，她对那个居心叵测的水手泼了多少咒骂；读者也知道，堂阿隆索执意要由我这个忠心耿耿的小侍童陪着，去实现他那桩鲁莽的心愿。现在，我得接着讲一讲，当马西亚尔本人登场亮相、为“开战”挥棒助阵、痛击堂娜·弗朗西斯卡那可耻的“苟安现状”时，究竟发生了怎样的事。
+
+## IV / 第四章
 
 ===Original===
 “Señor Marcial,” she began, with increased indignation, “if you choose to go to sea again and lose your other hand, you can go if you like; but my husband here, shall not.”
@@ -256,9 +260,10 @@ I forgot to mention that Marcial, like most sailors, used a vocabulary of the mo
 Marcial, for instance, turned verbs into nouns and nouns into verbs without consulting the authorities. He applied nautical terms to every action and movement, and identified the ideas of a man and a ship, fancying that there was some analogy between their limbs and parts. He would say in speaking of the loss of his eye that his larboard porthole was closed, and explained the amputation of his arm by saying that he had been left minus his starboard cat-head. His heart he called his courage-hold and his stomach his breadbasket. These terms sailors at any rate could understand; but he had others, the offspring of his own inventive genius of which he alone understood the meaning or could appreciate the force. He had words of his own coining for doubting a statement, for feeling sad; getting drunk he always called “putting on your coat” among a number of other fantastical idioms; and the derivation of this particular phrase will never occur to my readers without my explaining to them that the English sailors had acquired among the Spaniards the nickname of “Greatcoats,” so that when he called getting drunk “putting your coat on” a recondite allusion was implied to the favorite vice of the enemy. He had the most extraordinary nicknames for foreign admirals; Nelson he called the *Señorito*, implying a certain amount of respect for him; Collingwood was *Tio Calambre*, (Uncle Cramp) which he believed to be an equivalent for the English name; Jervis he called—as the English did too—The Old Fox; Calder was known as *Tio Perol* (Uncle Boiler) from an association of the name Calder with *caldera*, a kettle, and by an entirely different process he dubbed Villeneuve, the Admiral of the united fleets, with the name of “Monsieur Corneta,” borrowed from some play he had once seen acted at Madrid. In fact, when reporting the conversations I can recall, I must perforce translate his wonderful phraseology into more ordinary language, to avoid going into long and tiresome explanations.
 
 ===Chinese===
+
 我忘了交代，马西亚尔同大多数水手一样，说起话来用一套妙不可言、驳杂不堪的语汇，因为把本国语言糟蹋到近乎漫画的地步，似乎是世界各国水手的通病。细察水手们用的航海行话，便会发现其中大半是寻常字眼讹变来的，为的是迁就他们那急切毛躁的性子——那性子是境况磨出来的，凡事但求节略，说话尤其如此。听他们交谈时，我有时不免想：在水手们眼里，舌头这个器官，他们巴不得省了才好。
 
-就拿马西亚尔来说，他常把动词当名词使、名词当动词使，全不请示什么权威。各种行动动作，他一概套用航海术语，把人和船看成一体，认定人的四肢五脏同船上的部件之间有某种对应。说到那只丢掉的眼睛，他说自己的左舷舷窗关死了；讲到那条截去的胳膊，他解释说自己「少了右舷的吊锚架」。心脏，他叫「勇气舱」；胃口，他叫「面包篮」。这些说法，水手们好歹还听得懂；可他还有些词，是他自家发明天才的产儿，只有他一个人明白意思、领略得了劲道。怀疑人家一句话，他有自铸的词；心里发闷，他也有自铸的词；喝醉酒，他老说成「披上大氅」——此外还有一串光怪陆离的说法。这一句的来历，读者们若非我点破，是无论如何猜不着的：英国水手在西班牙人中间得了个「大氅佬」（Greatcoats）的诨名，所以他把喝醉叫作「披上大氅」，里头便暗藏一层冷僻的典故，指向敌人最钟爱的那个恶习。他给外国海军将领起的诨名更是千奇百怪：纳尔逊（Nelson），他叫他*小老爷*，透着几分敬意；科林伍德（Collingwood）是*抽筋大叔*（Tio Calambre），他深信这跟英国名字正好对得上；杰维斯，他跟英国人一样，叫「老狐狸」；卡尔德（Calder）人称*锅炉大叔*（Tio Perol），因为他把卡尔德这名字跟*caldera*（大锅）联想到了一处；而给联合舰队统帅维尔纳夫（Villeneuve）安上「科尔内塔先生」（Monsieur Corneta）这个名号，路数又全然不同，是从他当年在马德里看的一出戏里借来的。总之，复述这些我还记得的谈话时，我只好把他的奇言妙语译成寻常话，免得啰啰嗦嗦解释个没完。
+就拿马西亚尔来说，他常把动词当名词使、名词当动词使，全不请示什么权威。各种行动动作，他一概套用航海术语，把人和船看成一体，认定人的四肢五脏同船上的部件之间有某种对应。说到那只丢掉的眼睛，他说自己的左舷舷窗关死了；讲到那条截去的胳膊，他解释说自己“少了右舷的吊锚架”。心脏，他叫“勇气舱”；胃口，他叫“面包篮”。这些说法，水手们好歹还听得懂；可他还有些词，是他自家发明天才的产儿，只有他一个人明白意思、领略得了劲道。怀疑人家一句话，他有自铸的词；心里发闷，他也有自铸的词；喝醉酒，他老说成“披上大氅”——此外还有一串光怪陆离的说法。这一句的来历，读者们若非我点破，是无论如何猜不着的：英国水手在西班牙人中间得了个“大氅佬”（Greatcoats）的诨名，所以他把喝醉叫作“披上大氅”，里头便暗藏一层冷僻的典故，指向敌人最钟爱的那个恶习。他给外国海军将领起的诨名更是千奇百怪：纳尔逊（Nelson），他叫他*小老爷*，透着几分敬意；科林伍德（Collingwood）是*抽筋大叔*（Tio Calambre），他深信这跟英国名字正好对得上；杰维斯，他跟英国人一样，叫“老狐狸”；卡尔德（Calder）人称*锅炉大叔*（Tio Perol），因为他把卡尔德这名字跟*caldera*（大锅）联想到了一处；而给联合舰队统帅维尔纳夫（Villeneuve）安上“科尔内塔先生”（Monsieur Corneta）这个名号，路数又全然不同，是从他当年在马德里看的一出戏里借来的。总之，复述这些我还记得的谈话时，我只好把他的奇言妙语译成寻常话，免得啰啰嗦嗦解释个没完。
 
 ===Original===
 To proceed, Doña Francisca, devoutly crossing herself, answered angrily:
@@ -286,13 +291,15 @@ To proceed, Doña Francisca, devoutly crossing herself, answered angrily:
 “No,” said Marcial resolutely and clenching his fist defiantly. “If it were not for their cunning and knavery …! We got out against them with a bold front, defying them like men, with our flag hoisted and clean hands. The English never sail wide, they always steal up and surprise us, choosing heavy seas and stormy weather. That is how it was at the Straits, when we were made to pay so dearly. We were sailing on quite confidingly, for no one expected to be trapped even by a heretic dog of a Moor, much less by an Englishman who does the polite thing in a Christian fashion.—But no, an enemy who sneaks up to fight is not a Christian—he is a highwayman. Well now, just fancy, señora,” and he turned to Doña Francisca to engage her attention and goodwill, “we were going out of Cádiz to help the French fleet which was driven into Algeciras by the English.—It is four years ago now, and to this day it makes me so angry that my blood boils as I think of it. I was on board the *Real Cárlos*, 112 guns, commanded by Ezguerra, and we had with us the *San Hermenegildo*, 112 guns too, the *San Fernando*, the *Argonauta*, the *San Agustín*, and the frigate *Sabina*. We were joined by the French squadron of four men-of-war, three frigates and a brigantine, and all sailed out of Algeciras for Cádiz at twelve o’clock at noon; and as the wind was slack when night fell we were close under Punta Carnero. The night was blacker than a barrel of pitch, but the weather was fine so we could hold on our way in spite of the darkness. Most of the crew were asleep; I remember, I was sitting in the fo’castle talking to the mate, Pepe Débora, who was telling me all the dog’s tricks his mother-in-law had played him, and alongside we could see the lights of the *San Hermenegildo*, which was sailing at a gunshot to starboard. The other ships were ahead of us. For the very last thing we any of us thought of was that the Greatcoats had slipped out of Gibraltar and were giving chase—and how the devil should we, when they had doused all their lights and were stealing up to us without our guessing it? Suddenly, for all that the night was so dark, I fancied I saw something—I always had a port-light like a lynx—I fancied a ship was standing between us and the *San Hermenegildo*, which was sailing at a gunshot to starboard. ‘José Débora,’ says I, ‘either I saw a ghost or there is an Englishman to starboard?’ José Débora looks himself, and then he says: ‘May the mainmast go by the board,’ says he, ‘if there is e’er a ship to starboard but the *San Hermenegildo*.’ ‘Well,’ says I, ‘whether or no I am going to tell the officer of the watch.’
 
 ===Chinese===
-“不，”马西亚尔斩钉截铁地说，攥紧拳头，一副不服的架势。“要不是他们那帮子奸猾耍赖……！我们出海迎敌，昂首挺胸，像男子汉一样向他们叫阵，旗帜高扬，两手清白。英国佬从来不走大路，总爱偷偷摸上来打闷棍，还专拣浪大流急、风暴天候下手。海峡那一仗就是这么着，我们才吃了那么大的亏。我们一路航行，心里毫无戒备，因为谁也想不到会遭人暗算——哪怕是摩尔异教徒那样的狗东西设的套，更别提英国人了，人家可是按基督徒的规矩行事、客客气气的。——可不，偷偷摸上前来打仗的敌人不是基督徒——是拦路抢劫的强盗。您想想看，夫人，”他转向堂娜·弗朗西斯卡，好笼住她的注意和好感，“我们那次驶出加的斯，是去救援被英国人逼进阿尔赫西拉斯的法国舰队。——到如今四年过去了，一想起这事我还气得血往头上涌。我在*皇家卡洛斯号*上，一百一十二门炮，舰长是埃斯格拉（Ezguerra），同行的还有*圣埃尔梅内希尔多号*（San Hermenegildo），也是一百一十二门炮，再有*圣费尔南多号*（San Fernando）、*阿尔戈纳塔号*（Argonauta）、*圣阿古斯丁号*（San Agustín），外加*萨维娜号*（Sabina）巡防舰。法国分舰队来同我们会合——四艘战舰、三艘巡防舰、一艘双桅横帆船——正午十二点，全体从阿尔赫西拉斯起航开往加的斯；入夜风小了，我们就紧挨着卡内罗角（Punta Carnero）。夜黑得赛过一桶柏油，天气倒好，因此尽管天黑，我们还能照常赶路。船员大半都睡了；我记得我当时坐在艏楼里，同大副佩佩·德博拉（Pepe Débora）聊天，他正跟我数落他丈母娘使的那些狗肚肠伎俩；旁边望得见*圣埃尔梅内希尔多号*的灯火，它在我们右舷一炮之遥的地方行驶。其余的船都在我们前头。我们这些人谁做梦也想不到，大氅佬们已经溜出直布罗陀追上来了——我们又哪里想得到呢？他们把灯火全灭了，悄悄掩上来，我们竟毫无觉察。忽然，夜尽管那么黑，我觉出自己瞧见了什么——我这盏「舷灯」向来亮得赛山猫——我觉得有条船正插在我们同*圣埃尔梅内希尔多号*之间——它就在右舷一炮之遥处行驶。‘何塞·德博拉，’我说，‘要么我见了鬼，要么右舷有个英国人？’何塞·德博拉自己瞧了瞧，然后说：‘叫主桅倒进海里去，’他说，‘右舷要真有第二条船，不叫*圣埃尔梅内希尔多号*，我天打雷劈。’‘好吧，’我说，‘不管有没有，我这就去报告值更官。’
+
+“不，”马西亚尔斩钉截铁地说，攥紧拳头，一副不服的架势。“要不是他们那帮子奸猾耍赖……！我们出海迎敌，昂首挺胸，像男子汉一样向他们叫阵，旗帜高扬，两手清白。英国佬从来不走大路，总爱偷偷摸上来打闷棍，还专拣浪大流急、风暴天候下手。海峡那一仗就是这么着，我们才吃了那么大的亏。我们一路航行，心里毫无戒备，因为谁也想不到会遭人暗算——哪怕是摩尔异教徒那样的狗东西设的套，更别提英国人了，人家可是按基督徒的规矩行事、客客气气的。——可不，偷偷摸上前来打仗的敌人不是基督徒——是拦路抢劫的强盗。您想想看，夫人，”他转向堂娜·弗朗西斯卡，好笼住她的注意和好感，“我们那次驶出加的斯，是去救援被英国人逼进阿尔赫西拉斯的法国舰队。——到如今四年过去了，一想起这事我还气得血往头上涌。我在*皇家卡洛斯号*上，一百一十二门炮，舰长是埃斯格拉（Ezguerra），同行的还有*圣埃尔梅内希尔多号*（San Hermenegildo），也是一百一十二门炮，再有*圣费尔南多号*（San Fernando）、*阿尔戈纳塔号*（Argonauta）、*圣阿古斯丁号*（San Agustín），外加*萨维娜号*（Sabina）巡防舰。法国分舰队来同我们会合——四艘战舰、三艘巡防舰、一艘双桅横帆船——正午十二点，全体从阿尔赫西拉斯起航开往加的斯；入夜风小了，我们就紧挨着卡内罗角（Punta Carnero）。夜黑得赛过一桶柏油，天气倒好，因此尽管天黑，我们还能照常赶路。船员大半都睡了；我记得我当时坐在艏楼里，同大副佩佩·德博拉（Pepe Débora）聊天，他正跟我数落他丈母娘使的那些狗肚肠伎俩；旁边望得见*圣埃尔梅内希尔多号*的灯火，它在我们右舷一炮之遥的地方行驶。其余的船都在我们前头。我们这些人谁做梦也想不到，大氅佬们已经溜出直布罗陀追上来了——我们又哪里想得到呢？他们把灯火全灭了，悄悄掩上来，我们竟毫无觉察。忽然，夜尽管那么黑，我觉出自己瞧见了什么——我这盏“舷灯”向来亮得赛山猫——我觉得有条船正插在我们同*圣埃尔梅内希尔多号*之间——它就在右舷一炮之遥处行驶。‘何塞·德博拉，’我说，‘要么我见了鬼，要么右舷有个英国人？’何塞·德博拉自己瞧了瞧，然后说：‘叫主桅倒进海里去，’他说，‘右舷要真有第二条船，不叫*圣埃尔梅内希尔多号*，我天打雷劈。’‘好吧，’我说，‘不管有没有，我这就去报告值更官。’
 
 ===Original===
 “Well hardly were the words out of my mouth when, rub-a-dub! we heard the tune of a whole broadside that came rattling against our ribs. The crew were on deck in a minute, and each man at his post. That was a rumpus, señora! I wish you could have been there, just to have an idea of how these things are managed. We were all swearing like demons and at the same time praying the Lord to give us a gun at the end of every finger to fight them with. Ezguerra gave the word to return their broadside.—Thunder and lightning! They fired again, and in a minute or two we responded. But in the midst of all the noise and confusion we discovered that with their first broadside they had sent one of those infernal combustibles (but he called it ‘comestibles’) on board which fall on the deck as if it were raining fire. When we saw our ship was burning we fought like madmen and fired off broadside after broadside. Ah! Doña Francisca, it was hot work I can tell you!—Then our captain took us alongside of the enemy’s ship that we might board her. I wish you could have seen it! I was in my glory then; in an instant we had our axes and boarding-pikes out, the enemy was coming down upon us and my heart jumped for joy to see it, for this was the quickest way of settling accounts. On we go, right into her!—Day was just beginning to dawn, the yards were touching, and the boarding parties ready at the gangways when we heard Spanish oaths on board the foe. We all stood dumb with horror, for we found that the ship we had been fighting with was the *San Hermenegildo* herself.”
 
 ===Chinese===
-“唔，我话音未落，咚咚咚！就听得一整舷齐射奏出的调子，噼里啪啦全砸在我们肋条上。船员一眨眼全上了甲板，各就各位。那阵乱子才叫可观呢，夫人！您真该在场，见识见识这种事是怎么个章法。我们个个恶魔似的咒骂，同时又祈求天主给咱们每根指头尖上安一尊炮，好拿来打他们。埃斯格拉下令回敬他们一舷齐射。——雷公电母！他们又打了，一两分钟后我们也回上了。可就在那一团嘈杂混乱之中，我们发现他们头一舷炮里，给我们船上送来了那种要命的燃烧弹（不过他管这玩意儿叫「吃食弹」）——落在甲板上，就像天上下火雨。眼见自己的船着了火，我们疯子一般苦斗，一舷接一舷地轰。啊！堂娜·弗朗西斯卡，那可是火热朝天的一场硬仗，我告诉您！——后来我们舰长把船开到敌舰旁边，好跳帮夺船。您真该瞧瞧那个场面！那时节我威风极了；眨眼间斧头、接舷长矛全抄在手里，敌人正朝我们扑过来，我瞧着心花怒放，因为这是清账最快的法子。我们上，直插过去！——天正蒙蒙亮，两船的帆桁都快搭上了，跳帮队已在舷梯口列队就位，忽听得敌船上骂的竟是西班牙脏话。我们全都吓呆了，僵在那儿：原来跟我们拼死拼活打了一夜的那条船，竟是我们自家的*圣埃尔梅内希尔多号*。”
+
+“唔，我话音未落，咚咚咚！就听得一整舷齐射奏出的调子，噼里啪啦全砸在我们肋条上。船员一眨眼全上了甲板，各就各位。那阵乱子才叫可观呢，夫人！您真该在场，见识见识这种事是怎么个章法。我们个个恶魔似的咒骂，同时又祈求天主给咱们每根指头尖上安一尊炮，好拿来打他们。埃斯格拉下令回敬他们一舷齐射。——雷公电母！他们又打了，一两分钟后我们也回上了。可就在那一团嘈杂混乱之中，我们发现他们头一舷炮里，给我们船上送来了那种要命的燃烧弹（不过他管这玩意儿叫“吃食弹”）——落在甲板上，就像天上下火雨。眼见自己的船着了火，我们疯子一般苦斗，一舷接一舷地轰。啊！堂娜·弗朗西斯卡，那可是火热朝天的一场硬仗，我告诉您！——后来我们舰长把船开到敌舰旁边，好跳帮夺船。您真该瞧瞧那个场面！那时节我威风极了；眨眼间斧头、接舷长矛全抄在手里，敌人正朝我们扑过来，我瞧着心花怒放，因为这是清账最快的法子。我们上，直插过去！——天正蒙蒙亮，两船的帆桁都快搭上了，跳帮队已在舷梯口列队就位，忽听得敌船上骂的竟是西班牙脏话。我们全都吓呆了，僵在那儿：原来跟我们拼死拼活打了一夜的那条船，竟是我们自家的*圣埃尔梅内希尔多号*。”
 
 ===Original===
 “That was a pretty state of things,” said Doña Francisca roused to some interest in the narrative. “And how had you been such asses—with not a pin to choose between you?”
@@ -304,9 +311,10 @@ To proceed, Doña Francisca, devoutly crossing herself, answered angrily:
 “Forty of us got off in the launch and six or seven in the gig, these took up the second officer of the *San Hermenegildo*. José Débora clung to a piece of plank and came to shore at Morocco, more dead than alive.”
 
 ===Chinese===
+
 “这可真出息，”堂娜·弗朗西斯卡说，故事让她生出几分兴致来。“你们怎么会蠢成这样——彼此之间连根针的差别都认不出？”
 
-“我告诉您。当时哪有工夫解释。我们船上的火窜上了*圣埃尔梅内希尔多号*，那时节，蒙福的圣母啊！乱成了一锅粥。四下里只听得喊：‘快下小艇！’火苗烧着了「圣巴巴拉」火药舱（Santa Bárbara），这位夫人娘娘轰隆一声巨响炸上了天。——我们人人都在咒骂、叫喊、亵渎天主、圣母和全体圣徒，因为一个人憋足了劲要打仗、火药一直填到炮口的时候，这似乎是免得噎死的不二法门。……”
+“我告诉您。当时哪有工夫解释。我们船上的火窜上了*圣埃尔梅内希尔多号*，那时节，蒙福的圣母啊！乱成了一锅粥。四下里只听得喊：‘快下小艇！’火苗烧着了“圣巴巴拉”火药舱（Santa Bárbara），这位夫人娘娘轰隆一声巨响炸上了天。——我们人人都在咒骂、叫喊、亵渎天主、圣母和全体圣徒，因为一个人憋足了劲要打仗、火药一直填到炮口的时候，这似乎是免得噎死的不二法门。……”
 
 “老天爷慈悲！多吓人呐！”我的女主人嚷道，“你们逃出来了？”
 
@@ -364,7 +372,8 @@ To proceed, Doña Francisca, devoutly crossing herself, answered angrily:
 “So say I,” replied Marcial. “The commander of our squadron, Don José Bustamante, was not very prompt; if I had been in his shoes. … Well, señor, the English commodore sent a little whippersnapper officer, in a swallowtail coat, on board the *Medea*, who wasted no time in trifling but said at once that though war had not been declared, the commodore had orders to take us. That is what it is to be English! Well, we engaged at once; our frigate received the first broadside in her port quarter; we politely returned the salute, and the cannonade was brisk on both sides—the long and the short of it is that we could do nothing with the heretics, for the devil was on their side; they set fire to the *Santa Bárbara* which blew up with a roar, and we were all so crushed by this and felt so cowed—not for want of courage, señor, but what they call demoralized—well, from the first we knew we were lost. There were more holes in our ship’s sails than in an old cloak; our rigging was damaged, we had five feet of water in the hold, our mizzenmast was split, we had three shots in the side only just above the water line and many dead and wounded. Notwithstanding all this we went on, give and take, with the English, but when we saw that the *Medea* and the *Clara* were unable to fight any longer and struck their colors we made all sail and retired, defending ourselves as best we could. The cursed Englishman gave chase, and as her sails were in better order than ours we could not escape and we had nothing for it but to haul our colors down at about three in the afternoon, when a great many men had been killed and I myself was lying half-dead on the deck, for a ball had gone out of its way to take my leg off. Those d——d wretches carried us off to England, not as prisoners, but as *détenus*; however, with despatches on one side and despatches on the other, from London to Madrid and back again, the end of it was that they stuck for want of money; and, so far as I was concerned, another leg might have grown by the time the King of Spain sent them such a trifle as those five millions of pesos.”
 
 ===Chinese===
-“我也这么说，”马西亚尔答道，“我们分舰队的指挥官堂何塞·布斯塔曼特（Don José Bustamante）动作不够麻利；我要是处在他的位子上。……唉，先生，英国分舰队司令派了个穿燕尾服的毛头小子军官到*梅迪亚号*（Medea）上来，人家可不耽搁工夫扯闲篇，当场就说：仗虽还没宣，司令奉命把我们拿下。这就是英国人的做派！于是我们当即交上了火；我们巡防舰的左后舷挨了头一排齐射；我们客客气气地回敬了这份敬礼，两边炮打得都欢——长话短说，跟那些异教徒我们是没有辙，魔鬼站在他们那边；他们打着了「圣巴巴拉」火药舱，轰隆一声炸了，这一下我们全都懵了，全都泄了气——不是缺胆量，先生，是人家说的那个「士气崩了」——唉，打头一炮起我们就知道完了。我们船帆上的窟窿比老斗篷上的还多；索具打烂了，舱底积了五英尺深的水，后桅裂了，舷侧水线上头不远处挨了三发炮弹，死伤枕藉。尽管这样，我们还是同英国人你一炮我一炮地周旋着；可等我们看见*梅迪亚号*和*克拉拉号*（Clara）再打不动了、降了旗，我们便张满帆退出战斗，尽力自卫。那可咒的英国船穷追不舍，它的帆具比我们齐整，我们逃不脱，到下午三点上下，除了降旗再没有别的路——那时节已经死了好多好多人，我自己半死不活地躺在甲板上，因为一发炮弹宁可绕了道，也要把我的腿带走。那帮该死的恶棍把我们掳到了英国，不算俘虏，算作*被扣留者*（détenus）；可是这边公文来、那边公文去，从伦敦到马德里、再从马德里回伦敦，末了的结局是：他们为了等钱僵住了；至于我呢——等西班牙国王把那五百万比索的区区小数给他们送去时，另一条腿只怕都重新长出来了。”
+
+“我也这么说，”马西亚尔答道，“我们分舰队的指挥官堂何塞·布斯塔曼特（Don José Bustamante）动作不够麻利；我要是处在他的位子上。……唉，先生，英国分舰队司令派了个穿燕尾服的毛头小子军官到*梅迪亚号*（Medea）上来，人家可不耽搁工夫扯闲篇，当场就说：仗虽还没宣，司令奉命把我们拿下。这就是英国人的做派！于是我们当即交上了火；我们巡防舰的左后舷挨了头一排齐射；我们客客气气地回敬了这份敬礼，两边炮打得都欢——长话短说，跟那些异教徒我们是没有辙，魔鬼站在他们那边；他们打着了“圣巴巴拉”火药舱，轰隆一声炸了，这一下我们全都懵了，全都泄了气——不是缺胆量，先生，是人家说的那个“士气崩了”——唉，打头一炮起我们就知道完了。我们船帆上的窟窿比老斗篷上的还多；索具打烂了，舱底积了五英尺深的水，后桅裂了，舷侧水线上头不远处挨了三发炮弹，死伤枕藉。尽管这样，我们还是同英国人你一炮我一炮地周旋着；可等我们看见*梅迪亚号*和*克拉拉号*（Clara）再打不动了、降了旗，我们便张满帆退出战斗，尽力自卫。那可咒的英国船穷追不舍，它的帆具比我们齐整，我们逃不脱，到下午三点上下，除了降旗再没有别的路——那时节已经死了好多好多人，我自己半死不活地躺在甲板上，因为一发炮弹宁可绕了道，也要把我的腿带走。那帮该死的恶棍把我们掳到了英国，不算俘虏，算作*被扣留者*（détenus）；可是这边公文来、那边公文去，从伦敦到马德里、再从马德里回伦敦，末了的结局是：他们为了等钱僵住了；至于我呢——等西班牙国王把那五百万比索的区区小数给他们送去时，另一条腿只怕都重新长出来了。”
 
 ===Original===
 “Poor man!—and it was then you lost your leg?” asked Doña Francisca compassionately.
@@ -390,7 +399,8 @@ And so, Marcial’s story being ended, the dispute broke out anew as to whether 
 “The united squadrons,” added Marcial, “will remain in Cádiz—and they will try to force the entrance.”
 
 ===Chinese===
-马西亚尔的故事讲完了，于是那场争论又重新开了火：我主人到底该不该动身去投舰队。堂娜·弗朗西斯卡咬死一个「不」字不改口，堂阿隆索——他在妻子面前温顺得像只羔羊——则找种种托词，搬出各色道理来说服她。
+
+马西亚尔的故事讲完了，于是那场争论又重新开了火：我主人到底该不该动身去投舰队。堂娜·弗朗西斯卡咬死一个“不”字不改口，堂阿隆索——他在妻子面前温顺得像只羔羊——则找种种托词，搬出各色道理来说服她。
 
 “哎，我们就去看看，老婆——就只是去看看，”这位英雄用恳求的声调说。
 
@@ -482,7 +492,7 @@ The commotion ended by my running off to the kitchen crying and disgraced, after
 
 这场风波的收场是：我在占尽优势的敌军面前丢人现眼地降了旗，哭哭啼啼、狼狈不堪地逃进了厨房；堂娜·弗朗西斯卡一路追击，沉重的巴掌一下下落在我脖颈和肩膀上。到了厨房，我抛锚停泊，坐下来为这场海战的致命结局放声大哭。
 
-## V
+## V / 第五章
 
 ===Original===
 
@@ -642,7 +652,7 @@ As soon as he had come in I saw that something serious had happened. He went int
 
 “我是来向你们辞行的，”马莱斯皮纳说。一屋子人全听得呆了；罗西塔的脸白得跟我此刻写字的这张纸一样；接着她涨得通红，随即又死一般地惨白下去。
 
-“可是出了什么事？您上哪儿去，堂拉斐尔？”我的女主人问。我说过马莱斯皮纳是炮兵军官，却没有提到，他在加的斯和韦赫尔，不过是在休假。
+“可是出了什么事？您上哪儿去，堂拉斐尔？”我的女主人问。我说过马莱斯皮纳是炮兵军官，却没有提到，他原驻防在加的斯，在韦赫尔不过是在休假。
 
 “舰队里缺人，”他答道，“我们奉了命令，要登舰服役。都说这一仗是免定了的，大多数舰上都缺炮手。”
 
@@ -766,7 +776,7 @@ Marcial, who had been listening at the door to the whole conversation, could no 
 
 “可照他们的说法，”马西亚尔开了口，照我们的说法，又把桨插进水里来了，“科尔内塔先生想把这桩事搅黄，正眼巴巴地寻摸一仗，好洗掉记在他名下的黑档。我巴不得这样——到那时就见分晓，谁有真本事，谁没有。”
 
-“有一点是确定无疑的，”马莱斯皮纳接着说，“英国舰队正在我们这一带海面游弋，存心要封锁加的斯。西班牙当局认为，我们的舰队不该驶出海湾——待在湾里，我们处处占着上风，大克制胜的机会；可看来法国人是一心一意要出海了。”
+“有一点是确定无疑的，”马莱斯皮纳接着说，“英国舰队正在我们这一带海面游弋，存心要封锁加的斯。西班牙当局认为，我们的舰队不该驶出海湾——待在湾里，我们处处占着上风，大有制胜的机会；可看来法国人是一心一意要出海了。”
 
 “咱们等着瞧，”我的主人说。“反正这一仗总归是一场光荣的仗。”
 
@@ -806,7 +816,7 @@ When Malespina came out of the room he was as pale as death; he once more bid fa
 
 马莱斯皮纳走出房门的时候，脸白得像死人；他又向我主人和女主人道了一回别，两位老人亲亲热热地搂抱了他，他便去了。我们上楼去看罗西塔，只见她泡在泪水里，悲恸得那样绝望，疼爱她的爹娘百般劝解也宽慰不了，我奉命一趟趟往药铺跑，抓回来的药也没一样能叫她缓过劲儿来。我必须承认，看着这对不幸的恋人受这般煎熬，我心里难受极了，对马莱斯皮纳那点积怨，就在胸中烟消云散了。孩子的心最容易消气，而我的心向来向温柔宽厚的情意敞开着。
 
-## VII
+## VII / 第七章
 
 ===Original===
 The following morning had a great surprise in store for me, and my mistress was thrown into the most violent passion I suppose she can ever have known in her life. When I got up I perceived that Don Alonso was in the best of humors, and his wife even more ill-tempered than usual. While she was gone to mass with Rosita, I saw my master packing in the greatest haste, putting shirts, and other articles of clothing, and among them his uniform, into a portmanteau. I helped him and it made me suspect that he was about to steal away; still, I was surprised to see nothing of Marcial. However, his absence was presently accounted for; for Don Alonso, having made his rapid arrangements, became extremely impatient till the old sailor made his appearance, saying: "Here is the chaise. Let us be off before she comes in." I took up the valise, and in a twinkling Don Alonso, Marcial, and I had sneaked out of the back gate so as to be seen by nobody; we got into the chaise, which set off as fast as the wretched hack could draw it and the badness of the road allowed. This, which was bad enough for horses was almost impassable for vehicles; however, in spite of jolting that almost made us sick, we hurried as much as possible, and until we were fairly out of sight of the town our martyrdom was allowed no respite.
@@ -856,11 +866,12 @@ Don José Malespina, my young mistress's intended father-in-law—no relation to
 "That was what he preferred. I had some *pescadillas* bottled and brought from Cádiz. They kept very well by a recipe I invented and have at home."
 
 ===Chinese===
+
 “我在英国那阵子，”老兵接着说，“您当然知道，是英国人特意把我请去改良他们的炮兵——我天天同皮特（Pitt）、伯克（Burke）、诺斯勋爵（Lord North）、康沃利斯勋爵（Lord Cornwallis）还有别的显贵共进晚餐，他们总管我叫‘有趣的西班牙人’。记得有一回我在宫里，他们恳求我表演一番斗牛是什么样子，我只得把斗篷往一把椅子上一蒙，拿扎枪又戳又刺，把它‘杀死’，逗得满朝上下乐不可支，乔治三世（George III）尤其开心——他同我交情极好，总念叨说我该打发人回本国去弄些好橄榄树来。噢！我们俩的交情再好没有。他一心惦记的，是让我教他几句西班牙话，尤其是咱们安达卢西亚那些漂亮话——可他翻来覆去只学得会‘*otro toro*’（再来一头牛）和‘*vengan esos cinco*’（这就五个了）两句，每天我去陪他用早点——吃几口*pescadillas*（炸小鱼）2，再拿*cañitas*（细苇管）吸上几口曼萨尼亚酒（Manzanilla）——他就拿这两句话向我打招呼。”
 
 “这就是他用的早点？”
 
-“他就好这一口。我从前把些*pescadillas*装了罐子，从加的斯运了来。靠我发明的一个方子——那方子如今还搁在我家里——它们保存得好极了。”
+“他就好这一口。我从前把些炸小鱼装了罐子，从加的斯运了来。靠我发明的一个方子——那方子如今还搁在我家里——它们保存得好极了。”
 
 ===Original===
 "Wonderful! And you succeeded in reforming the English artillery?" asked my master, encouraging him to go on for he was greatly amused.
@@ -922,13 +933,14 @@ And so the dialogue went on; Señor Malespina uttering his falsehoods as if they
 Talking of these and of other matters we reached Chiclana as night overtook us, and my master, who was utterly tired and worn out by the villainous chaise, remained in the town, while the others went on, being anxious to reach Cádiz the same night. While we were at supper Malespina poured out a fresh farrago of lies, and I could see that his son heard them with pain, as if he were horrified at having for his father the most romancing liar in the world probably. We took leave of them and rested there till next day when we proceeded on our journey by daybreak, and as the road from Chiclana to Cádiz was much easier than that we had already traversed, we reached the end of our journey by about eleven o'clock in the morning, without adventure, safe in body and in excellent spirits.
 
 ===Chinese===
+
 “这我还不知道。……”堂阿隆索说，“虽说此人出身寒微，我一直以为和平亲王好歹生在体面人家，家道虽然中落，门第总算可敬。”
 
 谈话就这样进行下去：马莱斯皮纳先生把谎话当作福音一般宣讲，我的主人以天使般的平静听着，有时给惹恼，有时又被这些胡话逗乐。如果我没记错，堂何塞·马里亚（Don José María）还把向拿破仑进言、教他放手大干雾月十八日那桩壮举的功劳，记在了自己头上。
 
-谈着这些又谈着那些，夜幕降临时我们赶到了奇克拉纳（Chiclana）。我的主人被那辆作孽的破马车颠得精疲力竭，便留在城里；其余的人急于当晚赶到加的斯，继续上路了。吃晚饭时，马莱斯皮纳又倒出一锅新謷的谎话，我看得出他儿子听得满脸痛楚，仿佛一想到天底下最会编故事的谎精多半正是自己的父亲，便惊骇无地。我们同他们道了别，在那里歇宿一夜；第二天破晓继续登程。从奇克拉纳到加的斯的路比我们先前的路好走得多，到上午十一点光景，我们便到了旅程的尽头，一路平安无事，身子囫囵，兴头十足。
+谈着这些又谈着那些，夜幕降临时我们赶到了奇克拉纳（Chiclana）。我的主人被那辆作孽的破马车颠得精疲力竭，便留在城里；其余的人急于当晚赶到加的斯，继续上路了。吃晚饭时，马莱斯皮纳又倒出一锅新熬的谎话，我看得出他儿子听得满脸痛楚，仿佛一想到天底下最会编故事的谎精多半正是自己的父亲，便惊骇无地。我们同他们道了别，在那里歇宿一夜；第二天破晓继续登程。从奇克拉纳到加的斯的路比我们先前的路好走得多，到上午十一点光景，我们便到了旅程的尽头，一路平安无事，身子囫囵，兴头十足。
 
-## VIII
+## VIII / 第八章
 
 ===Original===
 I cannot describe the enthusiasm that fired my mind at the sight of Cádiz. As soon as I had a moment to myself—as soon, that is to say, as my master was fairly settled in his cousin’s house—I went out into the streets and ran to and fro without any fixed destination, intoxicated as it were by the atmosphere of my beloved native city. After so long an absence all I saw attracted my attention as though it were something new and beautiful. In how many of the passersby did I recognize a familiar face? everything charmed me and appealed to my feelings—men, women, old folks, children—the dogs, nay the houses even; for my youthful imagination discovered in each a personal and living individuality; I felt towards them as towards intelligent creatures; they seemed to me to express, like all else, their satisfaction at seeing me, and to wear, in their balconies and windows, the expression of gay and cheerful faces. In short my spirit saw its own gladness reflected in every surrounding object.
@@ -1045,7 +1057,8 @@ My vexation rose to desperation when I saw Marcial come to the house, and he and
 I went out with the old lady and as we went along the ramparts I tried to linger to look at the ships, but I could not abandon myself to the enjoyment of the spectacle for I had to answer the hundred questions with which Doña Flora persistently persecuted me. In the course of our walk we were joined by some young men and a few older ones. They all seemed very conceited, and were the most fashionable men of Cádiz, all extremely witty and elegantly dressed. Some of them were poets, or—to be accurate—wrote verses though sorry ones, and I fancied I heard them talking of some Academy where they met to fire shots at each other in rhyme, an amusement which could break no bones.
 
 ===Chinese===
-第二天，她差我打扫她的鹦鹉笼子——那是只精明透顶的鸟，说起话来像布道的神父，一清早不管什么钟点，总要尖声怪叫「*英国狗*！」（perro inglés），把我们吵醒。随后她带我一同去望弥撒，叫我给她捧跪凳；在教堂里她不停地左顾右盼，看我还在不在。之后她又留我旁观她梳头——那道工序看得我心惊胆战，只见理发师在她头顶上垒起一座鬈发和发垫堆成的灵柩台。堂娜·弗洛拉瞧着我盯住这位艺术家——一位十全十美的头顶建筑师傅——摆弄手法时那副呆相，笑得前仰后合，并向我保证，我留在她身边当小僮，比去投舰队强得多；又说我不妨学学给她梳头，把这门艺术的高深造诣学到手，将来好挣饭吃，好在世上出人头地。可这般前程在我的幻想里毫无诱人之处，我便相当生硬地告诉她：我宁当兵，不当理发匠。这话大讨她喜欢——我既为着更有爱国气、更有武人气的事业丢下了梳子，她便比先前更加亲热。不过，尽管在这里受到百般姑息，我必须承认，这位夫人把我烦得要死；我实在宁可爱堂娜·弗朗西斯卡怒气冲冲的巴掌拳头，也不爱堂娜·弗洛拉的甜腻殷勤。这是很自然的：她那些不合时宜的爱抚，她那副假正经，还有她那样锲而不舍地要我把陪在跟前，口口声声说喜欢我、喜欢同我谈话——这些都害得我不能随主人去各条军舰上拜访。这些赏心乐事，由宅里的一名仆人陪他去了；而我呢，渴望着在加的斯满城乱跑而不得，被撂在家里，腻烦得要死，只同堂娜·弗洛拉的鹦鹉，以及每晚来通报舰队究竟出海不出海的先生们做伴，此外便是些更不着边际、更加琐碎的话题。
+
+第二天，她差我打扫她的鹦鹉笼子——那是只精明透顶的鸟，说起话来像布道的神父，一清早不管什么钟点，总要尖声怪叫“*英国狗*！”（perro inglés），把我们吵醒。随后她带我一同去望弥撒，叫我给她捧跪凳；在教堂里她不停地左顾右盼，看我还在不在。之后她又留我旁观她梳头——那道工序看得我心惊胆战，只见理发师在她头顶上垒起一座鬈发和发垫堆成的灵柩台。堂娜·弗洛拉瞧着我盯住这位艺术家——一位十全十美的头顶建筑师傅——摆弄手法时那副呆相，笑得前仰后合，并向我保证，我留在她身边当小僮，比去投舰队强得多；又说我不妨学学给她梳头，把这门艺术的高深造诣学到手，将来好挣饭吃，好在世上出人头地。可这般前程在我的幻想里毫无诱人之处，我便相当生硬地告诉她：我宁当兵，不当理发匠。这话大讨她喜欢——我既为着更有爱国气、更有武人气的事业丢下了梳子，她便比先前更加亲热。不过，尽管在这里受到百般姑息，我必须承认，这位夫人把我烦得要死；我实在宁可爱堂娜·弗朗西斯卡怒气冲冲的巴掌拳头，也不爱堂娜·弗洛拉的甜腻殷勤。这是很自然的：她那些不合时宜的爱抚，她那副假正经，还有她那样锲而不舍地要我陪在跟前，口口声声说喜欢我、喜欢同我谈话——这些都害得我不能随主人去各条军舰上拜访。这些赏心乐事，由宅里的一名仆人陪他去了；而我呢，渴望着在加的斯满城乱跑而不得，被撂在家里，腻烦得要死，只同堂娜·弗洛拉的鹦鹉，以及每晚来通报舰队究竟出海不出海的先生们做伴，此外便是些更不着边际、更加琐碎的话题。
 
 及至看见马西亚尔上门来，同我主人一道出门——虽还不是最后登舰——我的懊恼便升到了绝望的地步；目送他们动身之后，我那孤苦的心灵失去了入伙的最后一星微茫希望，堂娜·弗洛拉却又异想天开，非要我陪她散步到阿拉梅达（Alameda），再上教堂去望晚祷。这我可忍无可忍了，于是开始盘算，一件胆大包天的计划有无施行的可能：那就是自作主张，独自去看一条战舰，指望在码头上撞见哪个相识的水手，能被我说动，把我也带上。
 
@@ -1079,7 +1092,7 @@ My master laughed at this performance and his cousin, pursing her lips, affected
 
 我主人看着这场表演笑了；他这位表亲抿着嘴唇，装出被逗乐的样子，那副怪相把她那张蜡黄多皱的脸弄得比平时更丑；不过她终究应允了。她给了我一堆糖果带在船上吃，叮嘱我千万躲着危险走，再没说一句反对我登舰的话——第二天一大早，我们便上船了。
 
-## IX
+## IX / 第九章
 
 ===Original===
 It was the 18th of October. I can have no doubt as to the date because the fleet sailed out of the bay next day. We rose very early and went down to the quay, where a boat was waiting to carry us on board.
@@ -1089,9 +1102,10 @@ Imagine if you can my surprise—nay surprise do I say?—my enthusiasm, my rapt
 At last we reached the *Santísima Trinidad*. As we approached, the colossal mass loomed larger and larger, and when the launch pulled up alongside, lost in the black transparent void made where its vast shadow fell upon the water—when I saw the huge hulk lying motionless on the dark waves which gently plashed against the side—when I looked up and saw the three tiers of cannon with their threatening muzzles thrust through the portholes—my excitement was changed to fear; I turned pale and sat silent and motionless by my master's side.
 
 ===Chinese===
+
 那天是十月十八日。这日子我绝不会记错，因为舰队就在第二天驶出了海湾。我们起得极早，下到码头，一条小艇已等在那里，要送我们上船。
 
-请你想像一下吧，当我发觉自己置身于*圣特立尼达号*——洋面上最大的船只、一座木头筑成的浮动堡垒——之上时，我是何等惊奇；不，我说惊奇么？——简直是热情迸发、心醉神迷。从远处望去，这座浮动堡垒在我幻想中一直像某种骇人的超自然造物，一头唯有它才配得上海洋威严的巨怪。每当我们的小艇从一艘大船的舷侧下驶过，我总怀着近乎虔敬的惊诧细细打量，惊异这些从城墙上望去曾显得那么渺小的船身，竟会如此庞大；我沉浸在痴狂的兴奋里，只顾出神仰望一尊尊船首像——世上再没有比它更让我着迷的东西——好几次险些一头栽进水里。
+请你想象一下吧，当我发觉自己置身于*圣特立尼达号*——洋面上最大的船只、一座木头筑成的浮动堡垒——之上时，我是何等惊奇；不，我说惊奇么？——简直是热情迸发、心醉神迷。从远处望去，这座浮动堡垒在我幻想中一直像某种骇人的超自然造物，一头唯有它才配得上海洋威严的巨怪。每当我们的小艇从一艘大船的舷侧下驶过，我总怀着近乎虔敬的惊诧细细打量，惊异这些从城墙上望去曾显得那么渺小的船身，竟会如此庞大；我沉浸在痴狂的兴奋里，只顾出神仰望一尊尊船首像——世上再没有比它更让我着迷的东西——好几次险些一头栽进水里。
 
 我们终于驶近了*圣特立尼达号*。随着小艇划近，那庞然的船体越逼越高；待到艇身靠拢大船，我们已没入它巨大的阴影投在水面所形成的一片乌黑透明的虚空里——当我看见那庞大的船体一动不动地卧在暗色波涛之上，微波轻轻地拍打着船侧——当我抬头望见三层火炮、一门门威吓的炮口从炮窗里探出来——我的兴奋变成了恐惧；我脸色发白，在主人身边坐下，一声不响，一动不动。
 
@@ -1103,11 +1117,12 @@ I, who not only see, but observe, have always been in the habit of associating�
 The *Santísima Trinidad* had four decks; the largest ships in the world had but three. This giant, constructed at Havana, in 1769, of the finest woods of Cuba, could reckon thirty-six years of honorable service. She measured 220 feet from stem to stern, 58 feet in the waist, that is to say in width, and 28 feet deep from the keel to the deck, measurements which no other vessel at the time could approach. Her huge ribs, which were a perfect forest, supported four decks. When she was first built 116 portholes gaped in her sides which were thick walls of timber; after she was enlarged in 1796 she had 130, and when she was newly fitted in 1805 she was made to carry 140 guns, cannons and carronades. The interior was a marvel of arrangement; there were decks for the guns, the forecastle for the crew, holds for stores of all kinds, state-cabins for the officers, the galley, the cockpit and other offices. I was quite bewildered as I ran through the passages and endless nooks of this floating fortress. The stern cabins on the main deck were a little palace within, and outside like some fantastic castle; the galleries, the flag-turrets at the corners of the poop—exactly like the oriels of a Gothic tower—looked like huge cages open to the sea, whence the eye could command three quarters of the horizon.
 
 ===Chinese===
-可是一等我们攀上舷梯、站上甲板，我的胆气又回来了。繁复而高耸的索具，后甲板上繁忙的景象，天空与海湾的辽阔视野，甲板上一应器物井然的秩序——从一排排捆扎在舷墙上的吊床，到绞盘、炮弹、通风帆和舱口——形形色色的制服——总之，我眼见的一切无不令我惊叹到极点，以致好一阵子我只顾呆呆望着这座惊人的庞大构造，把其余一切全都忘了。从我见过的那些蹩脚版画上，你对那些壮丽的船只根本无从想像，更不必说*圣特立尼达号*了。想从当今的铁甲战舰去认识它们，就更不可能了：如今的战舰包裹着沉重的铁甲，看上去笨重、单调而黢黑，巨大的舷侧见不到任何细节，在我看来活脱是一口口硕大无朋的浮动棺材。它们由一个实利至上的时代发明出来，为的是适应蒸汽已取代人力、海战胜负系于舰只威力与冲劲的那个时代的海军科学；我们如今的船只是纯粹的战斗机器，而那个时代的船才是名副其实的"海上武士"（Men-of-War）——攻守器械无所不备，而所倚仗的主要是技艺与胆气。
+
+可是一等我们攀上舷梯、站上甲板，我的胆气又回来了。繁复而高耸的索具，后甲板上繁忙的景象，天空与海湾的辽阔视野，甲板上一应器物井然的秩序——从一排排捆扎在舷墙上的吊床，到绞盘、炮弹、通风帆和舱口——形形色色的制服——总之，我眼见的一切无不令我惊叹到极点，以致好一阵子我只顾呆呆望着这座惊人的庞大构造，把其余一切全都忘了。从我见过的那些蹩脚版画上，你对那些壮丽的船只根本无从想象，更不必说*圣特立尼达号*了。想从当今的铁甲战舰去认识它们，就更不可能了：如今的战舰包裹着沉重的铁甲，看上去笨重、单调而黢黑，巨大的舷侧见不到任何细节，在我看来活脱是一口口硕大无朋的浮动棺材。它们由一个实利至上的时代发明出来，为的是适应蒸汽已取代人力、海战胜负系于舰只威力与冲劲的那个时代的海军科学；我们如今的船只是纯粹的战斗机器，而那个时代的船才是名副其实的“海上武士”（Men-of-War）——攻守器械无所不备，而所倚仗的主要是技艺与胆气。
 
 我这人不但看，而且观察，一向惯于把表面看来最不相干、乃至相互抵触的观念与形象、事物与人物联到一处——也许联得过了头。后来我见到卡斯蒂利亚（Castile）和佛兰德斯（Flanders）那些人称哥特式的大教堂，注意到那些完美而精巧的建筑，在银行、医院、兵营之类纯为实用而建的近代样式房屋中间何等庄严地巍然耸立，我便总禁不住想起自己漫长一生中见过的各式船只，把那些老帆船比作这些哥特式大教堂。它们那优雅绵长的曲线，垂直线条压倒水平线条的格局，还有某种说不清道不明的诗意——不仅是历史的，也是宗教的——潜藏在繁复的细节之下，潜藏在任性变幻的阳光映出的色彩之下：毫无疑问，正是这一切引出了我这番看似牵强的联想——它在我心里，原是童年浪漫印象结出的果实。
 
-*圣特立尼达号*有四层甲板，而世上最大的船也不过三层。这艘巨舰于一七六九年在哈瓦那（Havana）建成，用的是古巴（Cuba）最上等的木料，至此已可夸耀三十六年的光荣役龄。它从船首到船尾长二百二十英尺，船腰——也就是宽度——为五十八英尺，从龙骨到甲板深二十八英尺；这些尺寸，当年的任何船只都无从企及。它巨大的肋骨密密匝匝，宛如一片森林，托着四层甲板。初造之时，它那厚如木墙的两舷共张开一百一十六个炮口；一七九六年扩建之后增为一百三十个；一八〇五年重新装备时，它被配上一百四十门炮，加农炮与卡龙炮俱全。舰内布置之精巧堪称一大奇观：有安放火炮的炮甲板，有水手栖身的艏楼，有贮存各种给养的底舱，有军官们的官舱，还有厨房、伤病舱以及其他种种舱室。我在这座浮动堡垒的过道和数不清的旮旯里跑来串去，简直晕头转向。主甲板后部的艉舱，里面俨然是一座小宫殿，外面看去又像哪座奇幻的城堡；那一道道舷廊，那艉楼四角的旗楼——恰似哥特式塔楼的凸窗——好像一只只向大海敞开的巨大笼子，凭眺其间，四分之三的海平线尽收眼底。
+*圣特立尼达号*有四层甲板，而世上最大的船也不过三层。这艘巨舰于一七六九年在哈瓦那（Havana）建成，用的是古巴（Cuba）最上等的木料，至此已可夸耀三十六年的光荣役龄。它从船首到船尾长二百二十英尺，船腰——也就是宽度——为五十八英尺，从龙骨到甲板深二十八英尺；这些尺寸，当年的任何船只都无从企及。它巨大的肋骨密密匝匝，宛如一片森林，托着四层甲板。初造之时，它那厚如木墙的两舷共张开一百一十六个炮口；一七九六年扩建之后增为一百三十个；一八〇五年重新装备时，它被配上一百四十门炮，加农炮与卡龙炮俱全。舰内布置之精巧堪称一大奇观：有安放火炮的炮甲板，有水手栖身的艏楼，有贮存各种给养的底舱，有军官们的官舱，还有厨房、下层医疗舱以及其他种种舱室。我在这座浮动堡垒的过道和数不清的旮旯里跑来串去，简直晕头转向。主甲板后部的艉舱，里面俨然是一座小宫殿，外面看去又像哪座奇幻的城堡；那一道道舷廊，那艉楼四角的旗楼——恰似哥特式塔楼的凸窗——好像一只只向大海敞开的巨大笼子，凭眺其间，四分之三的海平线尽收眼底。
 
 ===Original===
 Nothing could be grander than the rigging—those gigantic masts thrust up to heaven like a menace to the storm. It was difficult to believe that the wind could have strength enough to fill those vast sails. The eye lost its way and became weary in gazing at the maze of the rigging with the shrouds, stays, braces, halyards, and other ropes used to haul and reef the various sails.
@@ -1117,11 +1132,12 @@ I was standing lost in the contemplation of all these wonders when I felt a heav
 "What are you doing here, vermin!" he asked, in the amiable tone that was habitual with him. "Do you want to learn the service? Hark ye Juan," he added, turning to a sailor of most sinister aspect, "send this landlubber up to the main-yard to take a walk there."
 
 ===Chinese===
+
 再没有比这索具更壮丽的了——一根根巨桅直指苍穹，恰似向暴风雨发出的一声威吓。很难相信风竟有那般神力，能鼓满那么巨大的帆。侧支索、固定支索、转帆索、升降索，还有牵引和收拢各色帆布的其他缆绳，交织成一座迷宫；目光在里面迷了路，望得疲倦不堪。
 
 我正站着对这一切奇观出神，忽觉一只沉甸甸的手按在我后颈上；我还当是主桅倒下来砸着了我的头顶。我惊慌地回头一看，吓得叫出声来——一个人正揪着我两只耳朵，仿佛要提着它们把我拎起来。那是我叔叔。
 
-"你在这儿干什么，小害人虫！"他用他惯有的那副和气口吻问道。"想学学当差么？听着，胡安（Juan），"他扭头对一个满脸凶相的水手说，"把这个旱鸭子弄上主桅桁去遛一遛。"
+“你在这儿干什么，小害人虫！”他用他惯有的那副和气口吻问道。“想学学当差么？听着，胡安（Juan），”他扭头对一个满脸凶相的水手说，“把这个旱鸭子弄上主桅桁去遛一遛。”
 
 ===Original===
 I excused myself as best I might from the pleasure of taking a walk on the main-yard, explaining that I was body-servant to Don Alonso Gutierrez de Cisniega and had come on board with him. Three or four sailors, my affectionate uncle's particular friends, wanted to torment me so I decided on quitting their distinguished society and went off to the cabin in search of my master. An officer's toilet is no less elaborate on board than on shore, and when I saw the valets busied in powdering the heads of the heroes they waited on, I could not help asking myself whether this was not, of all occupations, the least appropriate in a man-of-war, when every minute was precious and where everything that was not directly serviceable to the working of the ship was a hindrance. However, fashion was as tyrannical then as now, and even at such a moment as this enforced her absurd and inconvenient rules with inexorable rigor. The private soldiers even had to waste their valuable time in tying their pigtails, poor men! I saw them standing in a line, one behind another, each one at work on the pigtail of the man in front of him; by which ingenious device the operation was got through in a short space of time. Then they stuck on their fur hats, a ponderous headpiece the use of which no one was ever able to explain to me, and went to their posts if they were on duty or to pace the deck if they were not. The sailors did not wear this ridiculous queue of hair and I do not see that their very sensible costume has been altered to any great extent since that time.
@@ -1145,9 +1161,10 @@ All these colloquies came round at last to the same point, the impending battle.
 The morning of the 19th dawned, the day I hailed so eagerly; indeed it had not yet dawned when I found myself at the stern of the vessel with my master, who wanted to look on at the working of the ship. After clearing the decks the business of starting the ship began. The huge topsails were hoisted, and the heavy windlass, turning with a shrill clatter, dragged the anchor up from the bottom of the bay. The sailors clambered along the yards, while others handled the braces, obedient to the boatswain's call; and all the ship's voices, hitherto mute, filled the air with threatening outcries. The whistles, the bell, the discordant medley of men's voices, mixed with the creaking of the blocks, the humming of the ropes, the flapping of the sails as they thrashed the mast before they caught the wind—all these various sounds filled the air as the huge ship got under way. The bright ripples seemed to caress her sides, and the majestic monster made her way out of the bay without the slightest roll or even lurch, with a slow and solemn advance which was only perceptible to those on board by watching the apparent motion of the merchantmen lying at anchor and the landscape beyond.
 
 ===Chinese===
+
 我同前一类人结下的交情，远比同后一类人深，马西亚尔他们开什么会我回回在场。若不是怕读者生厌，我尽可以把那天他给我们讲的这场战争在外交和政治上的种种缘由照录下来——那是对几天前马莱斯皮纳在我主人家里那番宏论的一通最滑稽的戏仿。我从他嘴里得知，我小姐的心上人就在*圣胡安·内波穆塞诺号*上。
 
-这一场场闲谈，兜来转去，末了总落回同一处：那场眼看要打起来的海战。舰队明晨就要驶出海湾了——多大的欢喜！乘着这条天下第一大船去破浪大洋；亲眼见识一场海战；瞧瞧打仗究竟是什么模样，炮是怎么放的，敌舰是怎么夺的——何等辉煌的凯旋！然后满载荣光回到加的斯。——日后对一切乐意听的人说："没错，我在场，我在船上，这一切我都亲眼见了。……"还要讲给罗西塔听，把那光荣的场面描摹一番，赢得她的注目、她的好奇、她的关切。——对她说："可不是嘛！最险的地方我都待过，我一点儿也不怕；"——看她听着我细数战斗的种种惨状，吓得脸色煞白，或者干脆晕过去——然后再睥睨一切胆敢来问我："给我们讲讲吧，加布里埃尔西托（Gabrielito），到底有那么可怕么？"的人。——这一桩桩一件件，早把我的想像烧得滚烫；可以坦白地说，那一天，哪怕拿纳尔逊本人来同我换位置，我也是不换的。
+这一场场闲谈，兜来转去，末了总落回同一处：那场眼看要打起来的海战。舰队明晨就要驶出海湾了——多大的欢喜！乘着这条天下第一大船去破浪大洋；亲眼见识一场海战；瞧瞧打仗究竟是什么模样，炮是怎么放的，敌舰是怎么夺的——何等辉煌的凯旋！然后满载荣光回到加的斯。——日后对一切乐意听的人说：“没错，我在场，我在船上，这一切我都亲眼见了。……”还要讲给罗西塔听，把那光荣的场面描摹一番，赢得她的注目、她的好奇、她的关切。——对她说：“可不是嘛！最险的地方我都待过，我一点儿也不怕；”——看她听着我细数战斗的种种惨状，吓得脸色煞白，或者干脆晕过去——然后再睥睨一切胆敢来问我：“给我们讲讲吧，加布里埃尔西托（Gabrielito），到底有那么可怕么？”的人。——这一桩桩一件件，早把我的想象烧得滚烫；可以坦白地说，那一天，哪怕拿纳尔逊本人来同我换位置，我也是不换的。
 
 十九日清晨到了，正是我望眼欲穿的日子；其实天还没亮，我已同主人一道站在船尾，他要看船是如何起动的。甲板清理停当，起航的活计便开了头。巨大的上帆升了起来，沉重的起锚绞盘尖利地咔咔转动，把锚从湾底拽了上来。水手们攀上桁桅，另一些人应着水手长的哨令收放转帆索；全船上下一直沉默着的千百个嗓门，此刻齐声发出威吓般的呼号，震彻天空。哨声、钟声、嘈杂鼎沸的人声，混着滑车的吱呀、缆绳的嗡鸣、帆布吃风之前抽打桅杆的噼啪——巨舰起动之际，这万般声响一齐灌满了长空。明亮的涟漪仿佛在爱抚船舷，这威严的巨怪驶出海湾，不见丝毫摇摆，连一点倾侧也没有；它那缓慢而庄严的前进，只有船上的人望着锚泊的商船与岸上景物好似在移动，才觉察得出来。
 
@@ -1159,9 +1176,10 @@ The vessels did not all sail with equal speed. Some got ahead, others were slow 
 Cádiz, itself, like a moving panorama, unfolded itself before our eyes, displaying in turn every aspect of its vast amphitheatre. The low sun, illuminating the glass in its myriad windows, sprinkled it with living sparks of gold, and its buildings lay so purely white above the blue water that it looked as if it might have been that moment called into being, or raised from the sea like the fanciful city of San Genaro. I could see the wall extending from the mole as far as the fort of Santa Catalina; I could distinguish the bastions of Bonete and Orejon, and recognize the *caleta*; and my pride rose as I reflected what I had risen from and where I now was. At the same time the sound of the bells of the waking city came to my ear like some mysterious music, calling the inhabitants to early mass, with all the confused clamor of the bells of a large town. Now they seemed to me to ring gladly, and send good wishes after us—I listened to them as if they were human voices bidding us Godspeed; then again they tolled sadly and dolefully—a knell of misfortune; and as we sailed further and further away their music grew fainter till it was lost in space.
 
 ===Chinese===
+
 这时我站在那里，回望身后的景象。那是何等的景象啊！三十二艘战舰、五艘巡防舰、两艘双桅小帆船，西班牙的与法国的会合在一处——有的在前，有的在后，有的与我们并肩而行——正仿佛一齐绽满风帆，乘着轻风前驶。我从没见过比这更可爱的早晨。阳光把那一带明媚的海岸照得通亮；东方的海面染着一抹淡紫，城市一侧环抱地平线的层层冈峦，在朝阳里好似燃着一片野火；天空明净极了，只有东面地平线上浮着几朵玫瑰色与金色的云。蓝色的大海风平浪静；在那海之上、那天之下，四十艘白帆高张的船一路前驶——这是人的眼睛所见过的最壮丽的舰队之一。
 
-各船行驶的速度并不齐一。有的抢到了前头，有的迟迟开不动身；有的渐渐赶上我们，有的又被我们越过。它们行进的庄严，挂满帆布的桅杆之高，还有我这双少年的耳朵自以为能从那些光荣的船体间辨出的一种恍惚而幽深的和谐——好似一首颂歌，那无疑是我自己想像的产物——再加上天气的明媚、空气的清冽、大海的秀美（大海仿佛在湾外欢欣起舞，迎候舰队的到来）——这一切构成了一幅人类心智所能构想的最宏伟的图景。
+各船行驶的速度并不齐一。有的抢到了前头，有的迟迟开不动身；有的渐渐赶上我们，有的又被我们越过。它们行进的庄严，挂满帆布的桅杆之高，还有我这双少年的耳朵自以为能从那些光荣的船体间辨出的一种恍惚而幽深的和谐——好似一首颂歌，那无疑是我自己想象的产物——再加上天气的明媚、空气的清冽、大海的秀美（大海仿佛在湾外欢欣起舞，迎候舰队的到来）——这一切构成了一幅人类心智所能构想的最宏伟的图景。
 
 加的斯城本身，则像一幅徐徐转动的全景画，在我们眼前次第展开，把它那巨大的圆形剧场般的层层面貌一一呈现。初升的太阳照亮它千万扇窗上的玻璃，给它洒满了流动的金点；它的房舍卧在蓝水之上，白得那样纯净，看上去仿佛是方才这一刻才被造出来，或是像那座幻想中的圣热纳罗城（San Genaro）一样从海里升起的。我望得见从防波堤一直延伸到圣卡塔利娜（Santa Catalina）炮台的城墙；我分得清博内特（Bonete）和奥雷洪（Orejon）两座棱堡，认得出那处*卡莱塔*；想到自己从何处起身、如今又身在何方，我的自豪便油然而生。与此同时，那座苏醒中的城市传来的钟声送到我耳边，像某种神秘的音乐，正唤着居民们去望早课弥撒，带着一座大城特有的纷乱的钟鸣。它们此刻在我听来敲得欢欢喜喜，把祝福遥遥送在我们身后——我听着，仿佛那是人的嗓音，在祝我们一路平安；可转眼间，它们又敲得悲悲切切——像是不幸的丧钟；随着我们越驶越远，那钟声愈来愈轻，终于消失在天际。
 
@@ -1173,11 +1191,12 @@ The fleet slowly made its way out of the bay—some of the ships taking several 
 "Hoist your topsail properly, senseless oaf!" he went on, addressing Dumanoir's ship, *Le Formidable*. "That Frenchman keeps a hairdresser to crimp the topsail and to clew up the sails with curling tongs!"
 
 ===Chinese===
+
 舰队缓缓驶出海湾——有几艘船花了几个钟头才真正到了外海。马西亚尔趁机对每一艘都加以点评，瞧着它们各自的表现：笨手笨脚的，他讪笑挖苦；麻利驯熟的，他便报以父辈般的鼓励。
 
-"好一个笨家伙，这位堂费德里科（Don Federico）！"他望着格拉维纳指挥的*阿斯图里亚斯亲王号*（Príncipe de Astúrias）嚷道。"科尔内塔先生来了！"他一见维尔纳夫乘坐的*布森陶尔号*又喊。"当初给你起名叫*拉约号*（Rayo）的人，可真是个聪明人！"（意为"霹雳"）他讥讽地叫道，眼睛盯着那艘以此得名的船——全舰队就数它最不听使唤。"好样的，伊格纳西奥老爹（Papá Ignacio）！"他又指着阿拉瓦指挥的*圣安娜号*（Santa Ana）补了一句。
+“好一个笨家伙，这位堂费德里科（Don Federico）！”他望着格拉维纳指挥的*阿斯图里亚斯亲王号*（Príncipe de Astúrias）嚷道。“科尔内塔先生来了！”他一见维尔纳夫乘坐的*布森陶尔号*又喊。“当初给你起名叫*拉约号*（Rayo）的人，可真是个聪明人！”（意为“霹雳”）他讥讽地叫道，眼睛盯着那艘以此得名的船——全舰队就数它最不听使唤。“好样的，伊格纳西奥老爹（Papá Ignacio）！”他又指着阿拉瓦指挥的*圣安娜号*（Santa Ana）补了一句。
 
-"把上帆给我张得像样些，没脑子的蠢货！"他接着冲迪马努瓦的*福米达布尔号*（Le Formidable）喊。"那法国佬船上养着理发师，专给上帆烫卷花，收起帆来都使卷发钳子！"
+“把上帆给我张得像样些，没脑子的蠢货！”他接着冲迪马努瓦的*福米达布尔号*（Le Formidable）喊。“那法国佬船上养着理发师，专给上帆烫卷花，收起帆来都使卷发钳子！”
 
 ===Original===
 Towards evening the sky clouded over, and as night fell we could see Cádiz, already at a great distance, gradually vanish in the mist till the last faint outline became one with the darkness. The fleet then steered to the Southward.
@@ -1195,17 +1214,19 @@ All night I kept close to Marcial, as soon as I had seen my master comfortably s
 "From what Don Alfonso tells me the Frenchman says that if the enemy comes up to leeward we are to form in line of battle and attack at once. … This is very pretty talk in the stateroom; but do you think the *Señorito* will be such a booby as to come up to leeward of us? Oh yes—his lordship has not much brains in his figurehead and is sure to let himself be caught in that trap! Well! we shall see—if we see, what the Frenchman expects!—If the enemy gets to windward and attacks us we are to receive him in line of battle, and as he must divide to attack if he does not succeed in breaking our line, it will be quite easy to beat him. Everything is easy to Mr. Corneta." (Applause.) "He says too that he shall give no signals, but expects every captain to do his best. If we should see what I have always prophesied, ever since that accursed subsidy treaty, and that is—but I had better hold my tongue.—Please God…! Well I have always told you that Mr. Corneta does not understand the weapons he has in his hands; there is not room in his head for fifty ships. What can you think of an admiral, who, the day before a battle, sends for his captains and tells each of them to do what he thinks will win the day.—After that!" (Strong expressions of sympathy.) "However, we shall see what we shall see.—But do you just tell me: If we Spanish want to scuttle a few of those English ships, are we not strong enough and many enough to do it? Then why in the world need we ally ourselves with the French, who would not allow us to do anything we had a mind to, but would have us dancing attendance at the end of their towline? Whenever we have had to work with them they have got us into mischief and we have had the worst of it. Well—may God and the Holy Virgin del Cármen be on our side, and rid us of our French friends forever and ever, Amen." (Great applause.)
 
 ===Chinese===
-"科尔内塔先生，"他说，"把舰队分成了四队。阿拉瓦领的前卫由六艘船组成；中军也是六艘，由科尔内塔先生亲自统带；后卫又是六艘，归迪马努瓦；预备队十二艘，由堂费德里科率领。依我看，这盘子布得不坏。我琢磨着，法国船和西班牙船是掺和开的，免得他们像在菲尼斯特雷角那样，把我们撂在牛角尖上不管。
 
-"据堂阿隆索告诉我，那法国人说，若是敌人从下风头赶上来，我们就列成战列，即刻攻击。……这话在舱房里讲讲自然漂亮；可你们以为，那位小老爷会蠢到从我们的下风头上前来么？噢，可不是——他那位爵爷的船首像里没安多少脑子，保管乖乖钻进那个圈套！好哇！咱们瞧着吧——要是瞧得着的话——瞧瞧法国人巴望的会不会应验！——若是敌人抢了上风来攻，我们就列好战列迎他；他若冲不破我们的战列，就必得分兵来攻，那时要打垮他，易如反掌。什么事到了科尔内塔先生嘴里都不费吹灰之力。"（掌声。）"他还说，他不打信号，只巴望每位舰长各竭其力。至于我打从那该死的津贴条约以来一直预言的事会不会应验——那个嘛——我还是闭嘴的好。——上帝保佑……！唉，我一向跟你们说，科尔内塔先生根本不明白他手里攥着的是些什么家伙；他那个脑袋瓜里，可装不下五十条船。你们说，一位海军上将，开战的前一天把舰长们召了来，吩咐他们各人瞧着怎么赢就怎么打——这算怎么回事！——这还用多说么！"（众人连声附和，深表同情。）"不过，咱们走着瞧。——你们倒说说：若是我们西班牙人想凿沉它几条英国船，难道我们的力气和人手还不够么？那又何苦非要跟法国人结什么盟？他们不容我们干任何想干的事，只叫我们拴在他们拖缆梢上当跟班。凡是同他们搭伙的时候，我们总落得倒霉吃亏。得——愿上帝和卡门圣母保佑我们，把这些法国朋友永远永远地打发掉，阿门。"（掌声大作。）
+“科尔内塔先生，”他说，“把舰队分成了四队。阿拉瓦领的前卫由六艘船组成；中军也是六艘，由科尔内塔先生亲自统带；后卫又是六艘，归迪马努瓦；预备队十二艘，由堂费德里科率领。依我看，这盘子布得不坏。我琢磨着，法国船和西班牙船是掺和开的，免得他们像在菲尼斯特雷角那样，把我们撂在牛角尖上不管。
+
+“据堂阿隆索告诉我，那法国人说，若是敌人从下风头赶上来，我们就列成战列，即刻攻击。……这话在舱房里讲讲自然漂亮；可你们以为，那位小老爷会蠢到从我们的下风头上前来么？噢，可不是——他那位爵爷的船首像里没安多少脑子，保管乖乖钻进那个圈套！好哇！咱们瞧着吧——要是瞧得着的话——瞧瞧法国人巴望的会不会应验！——若是敌人抢了上风来攻，我们就列好战列迎他；他若冲不破我们的战列，就必得分兵来攻，那时要打垮他，易如反掌。什么事到了科尔内塔先生嘴里都不费吹灰之力。”（掌声。）“他还说，他不打信号，只巴望每位舰长各竭其力。至于我打从那该死的津贴条约以来一直预言的事会不会应验——那个嘛——我还是闭嘴的好。——上帝保佑……！唉，我一向跟你们说，科尔内塔先生根本不明白他手里攥着的是些什么家伙；他那个脑袋瓜里，可装不下五十条船。你们说，一位海军上将，开战的前一天把舰长们召了来，吩咐他们各人瞧着怎么赢就怎么打——这算怎么回事！——这还用多说么！”（众人连声附和，深表同情。）“不过，咱们走着瞧。——你们倒说说：若是我们西班牙人想凿沉它几条英国船，难道我们的力气和人手还不够么？那又何苦非要跟法国人结什么盟？他们不容我们干任何想干的事，只叫我们拴在他们拖缆梢上当跟班。凡是同他们搭伙的时候，我们总落得倒霉吃亏。得——愿上帝和卡门圣母保佑我们，把这些法国朋友永远永远地打发掉，阿门。”（掌声大作。）
 
 ===Original===
 All his audience agreed heartily; the discussion was continued till a late hour, rising from the details of naval warfare to the science of diplomacy. The night was fine and we ran before a fresh breeze—I must be allowed to say "We" in speaking of the fleet. I was so proud of finding myself on board the *Santísima Trinidad* that I began to fancy that I was called to play some important part on this great occasion, and I could not forbear from swaggering about among the sailors to let them see that I was not there for nothing.
 
 ===Chinese===
-满座听众都衷心赞同；这场谈论一直延续到深夜，从海战的细节一路升到外交的学问。夜色晴好，我们乘着一阵劲风疾驶——说到舰队时，请容我用一句"我们"。登上*圣特立尼达号*令我自豪万分，竟渐渐觉得自己是受命在这重大关头充当什么要角的，忍不住在水手堆里大摇大摆踱来踱去，好让他们瞧瞧，我上这条船来，可不是白来的。
 
-## X
+满座听众都衷心赞同；这场谈论一直延续到深夜，从海战的细节一路升到外交的学问。夜色晴好，我们乘着一阵劲风疾驶——说到舰队时，请容我用一句“我们”。登上*圣特立尼达号*令我自豪万分，竟渐渐觉得自己是受命在这重大关头充当什么要角的，忍不住在水手堆里大摇大摆踱来踱去，好让他们瞧瞧，我上这条船来，可不是白来的。
+
+## X / 第十章
 
 ===Original===
 On the morning of the 20th there was a stiff breeze blowing and the vessels kept at some distance from each other; but as the wind had moderated soon after noon the admiral signalled that the ships were to form in five lines—the van, centre, and rear, and two lines of reserve. I was enchanted with watching the docile monsters, obediently taking their places; for, although the conditions of naval maneuvers did not admit of great rapidity nor of perfect uniformity in the line, it was impossible to see them without admiration. The wind was from the southwest, according to Marcial, and the fleet, catching the breeze on the starboard quarter, ran towards the straits. During the night a few lights were seen and by dawn on the 21st we saw twenty-seven ships to windward, among which Marcial pointed out three as three-deckers. By eight o’clock the thirty-three vessels of the enemy’s fleet were in sight, forming two columns. Our fleet displayed a wide front, and to all appearance Nelson’s two columns, advancing in a wedge, were coming down upon us so as to cut our lines through the centre and rear.
@@ -1235,7 +1256,8 @@ The sun had now nearly reached the meridian and the enemy was coming down upon u
 But he did not dare to express his views publicly and these discussions were confined to a small circle into which I, with my eternal and insatiable curiosity, had squeezed myself. I do not know why, but it seemed to me that there was an expression of dissatisfaction on every face. The officers on the quarterdeck, and the sailors and noncommissioned officers at the bows, stood watching the ships to leeward, quite out of the line of battle, four of which ought to have been in the centre.
 
 ===Chinese===
-这时的信号是「重整战线」；然而，一条好船尽管应舵驯顺得出奇，驾驭起来却终究不如一匹马那样听使唤。马西亚尔站在那里，望着离我们最近的几条军舰的动静，发表议论道：“这道战线比银河还宽。*小老爷*要是从中间凿进来，老天爷保佑！咱们就再也排不出半点阵形了；他们一开炮，会把咱们的脑袋剃个精光。他们要从中路给咱们灌上一剂药，*圣胡安号*和*巴哈马号*（Bahama）怎么从后头赶上来接应？——还有排在前头的*内普图诺号*（Neptuno）和*拉约号*（Rayo），又怎么办？”（四下响起一片低低的喝彩。）“再说了，咱们占着下风，大氅佬们尽可以挑肥拣瘦，爱从哪儿进攻就从哪儿进攻；咱们能做的，只有尽力自卫。我只想说一句：上帝保佑咱们平平安安脱了这场灾，叫我们永远永远摆脱法国人，阿门。”
+
+这时的信号是“重整战线”；然而，一条好船尽管应舵驯顺得出奇，驾驭起来却终究不如一匹马那样听使唤。马西亚尔站在那里，望着离我们最近的几条军舰的动静，发表议论道：“这道战线比银河还宽。*小老爷*要是从中间凿进来，老天爷保佑！咱们就再也排不出半点阵形了；他们一开炮，会把咱们的脑袋剃个精光。他们要从中路给咱们灌上一剂药，*圣胡安号*和*巴哈马号*（Bahama）怎么从后头赶上来接应？——还有排在前头的*内普图诺号*（Neptuno）和*拉约号*（Rayo），又怎么办？”（四下响起一片低低的喝彩。）“再说了，咱们占着下风，大氅佬们尽可以挑肥拣瘦，爱从哪儿进攻就从哪儿进攻；咱们能做的，只有尽力自卫。我只想说一句：上帝保佑咱们平平安安脱了这场灾，叫我们永远永远摆脱法国人，阿门。”
 
 太阳这时差不多升到了中天，敌人正朝我们压过来。
 
@@ -1313,7 +1335,7 @@ A sudden shock startled me from my ecstasy, terrifying me with its violent vibra
 
 一声突如其来的巨震把我从忘我之境中惊醒，那剧烈的震颤吓得我魂不附体。第一轮齐射打响了。
 
-## XI
+## XI / 第十一章
 
 ===Original===
 A vessel in the rear had been the first to fire on the *Royal Sovereign*, commanded by Collingwood, and while that ship carried on the fight with the *Santa Ana* the *Victory* came down on us. On board the *Trinidad* everyone was anxious to open fire; but our captain would not give the word till he saw a favorable opportunity. Meanwhile, as if the ships were in such close communication that a slow-match was lighted from one to the other, the fire ran along from the *Santa Ana* in the middle, to each end of the line.
@@ -1351,9 +1373,10 @@ From my master’s face, from Uriarte’s heroic fury, and from a volley of oath
 The white hairs which now cover my old head almost stand on end as I remember those terrible hours, from two to four in the afternoon. I think of those five ships, not as mere machines of war obeying the will of man, but as living giants, huge creatures fighting on their own account, carried into action by their sails as though they were active limbs and using the fearful artillery they bore in their sides for their personal defence. As I looked at them then, my fancy could not help personifying them and to this hour I feel as though I could see them coming up, defying each other, going about to fire a broadside, rushing furiously up to board, drawing back to gather more force, mocking or threatening the enemy;—I can fancy them expressing their suffering when wounded or loftily breathing their last, like a gladiator who in his agony forgets not the dignity which beseems him;—I can imagine that I hear the voices of the crews like the murmur of an oppressed sufferer, sometimes eager with enthusiasm, sometimes a dull roar of desperation the precursor of destruction, sometimes a hymn of triumph in anticipation of victory, or a hideous storm of voices lost in space and giving way to the awful silence of disgrace and defeat.
 
 ===Chinese===
-从主人的脸色，从乌里亚尔特（Uriarte）怒狮般的狂暴，从马西亚尔和他那帮弟兄劈头盖脸的一串咒骂，我明白了：我们完了；战败的念头像刀绞一样剜着我的魂灵。联合舰队的战列已有多处被凿断，掉头转向之后本就欠佳的队形，此刻更让位给一场灾难性的大乱。我们陷在敌人包围之中，对方的炮火在我舰和*布森陶尔号*头上，泼下一阵实心弹与葡萄弹交织的不歇的弹雨。*圣阿古斯丁号*、*埃罗号*（Héros）和*利安德号*（Leandro）在离我们稍远处接战，那边海域还算宽敞，有些回旋余地；而*圣特立尼达号*连同司令座舰，被伟大的纳尔逊的天才彻底围死、逼入绝境，仍在作英雄的搏杀——已不再指望那不可能的胜利，只求至少死得光荣。
 
-如今覆满我这颗老脑袋的白发，一想起午后两点到四点那几个可怕的钟头，几乎要根根倒竖。追想那五艘巨舰，我从不觉得它们是单单听命于人意的战争机器，而觉得是活生生的巨人，是各自为战的庞然巨兽：船帆是它们的活络臂膀，载着它们扑入厮杀；护侧那可怖的排炮，则充作它们自卫的爪牙。当年望着它们，我的想象力不由自主地把它们拟成了人；直到此时此刻，我仍仿佛看得见它们逼上前去、互相叫阵，看得见它们掉转船身放一舷齐射，看得见它们狂怒地冲上去要跳帮肉搏，又退下来蓄一股新力，嘲弄着或威吓着敌人；——我仿佛看得见它们负伤时表露痛楚，或高傲地咽下最后一口气，像一位角斗士，在垂死的苦痛里仍不忘自己应有的尊严；——我仿佛听得见各舰船员的声息，像受难者压抑的呻吟：有时热忱激越，有时是绝望的闷吼——覆灭的前奏；有时是预祝凯旋的颂歌，有时则化作一阵骇人的声浪喧嚣，散入空茫，让位于蒙耻战败那可怕的死寂。
+从主人的脸色，从乌里亚尔特（Uriarte）怒狮般的狂暴，从马西亚尔和他那帮弟兄劈头盖脸的一串咒骂，我明白了：我们完了；战败的念头像刀绞一样剜着我的魂灵。联合舰队的战列已有多处被凿断，掉头转向之后本就欠佳的队形，此刻更让位给一场灾难性的大乱。我们陷在敌人包围之中，对方的炮火在我舰和*布森陶尔号*头上，泼下一阵实心弹与葡萄弹交织的不歇的弹雨。*圣阿古斯丁号*、*埃罗号*（Héros）和*圣莱安德罗号*（Leandro）在离我们稍远处接战，那边海域还算宽敞，有些回旋余地；而*圣特立尼达号*连同司令座舰，被伟大的纳尔逊的天才彻底围死、逼入绝境，仍在作英雄的搏杀——已不再指望那不可能的胜利，只求至少死得光荣。
+
+如今覆满我这颗老脑袋的白发，一想起午后两点到四点那几个可怕的钟头，几乎要根根倒竖。追想那五艘巨舰，我从不觉得它们是单单听命于人意的战争机器，而觉得是活生生的巨人，是各自为战的庞然巨兽：船帆是它们的活络臂膀，载着它们扑入厮杀；舷侧那可怖的排炮，则充作它们自卫的爪牙。当年望着它们，我的想象力不由自主地把它们拟成了人；直到此时此刻，我仍仿佛看得见它们逼上前去、互相叫阵，看得见它们掉转船身放一舷齐射，看得见它们狂怒地冲上去要跳帮肉搏，又退下来蓄一股新力，嘲弄着或威吓着敌人；——我仿佛看得见它们负伤时表露痛楚，或高傲地咽下最后一口气，像一位角斗士，在垂死的苦痛里仍不忘自己应有的尊严；——我仿佛听得见各舰船员的声息，像受难者压抑的呻吟：有时热忱激越，有时是绝望的闷吼——覆灭的前奏；有时是预祝凯旋的颂歌，有时则化作一阵骇人的声浪喧嚣，散入空茫，让位于蒙耻战败那可怕的死寂。
 
 ===Original===
 The scene on board the *Santísima Trinidad* was nothing short of infernal. All attempt at working the ship had been abandoned, for it did not and could not move. The only thing to be done was to serve the guns with the utmost rapidity, and to do as much damage to the enemy as they had done to us. The English small-shot rent the sails just as if huge and invisible nails were tearing slits in them. The splinters of timber and of masts, the stout cables cut through as if they were straws, the capstans, spindles, and other heavy machinery torn from their place by the enemy’s fire, strewed the deck so that there was scarcely room to move. Every minute men, till then full of life, fell on deck or into the sea; the blasphemy of those who were fighting mingled with the cries of the wounded, till it was impossible to say whether the dying were defying God or the living crying to him for mercy while they fought.
@@ -1493,7 +1516,7 @@ The firing ceased, and the English took possession of the conquered vessel.
 
 炮声止息了，英国人接管了这条被征服的战舰。
 
-## XII
+## XII / 第十二章
 
 ===Original===
 When the mind had sufficiently recovered from the shock and excitement of battle, and had time to turn from “the pity of it” and the chill of terror left by the sight of that terrific struggle, those who were left alive could see the hapless vessel in all its majesty of horror. Till now we had thought of nothing but self-defence, but when the firing ceased we could turn our attention to the dilapidated state of the ship, which let in the water at a hundred leaks and was beginning to sink, threatening to bury us all, living and dead, at the bottom of the sea. The English had scarcely taken possession when a shout arose from our sailors, as from one man:
@@ -1503,7 +1526,8 @@ When the mind had sufficiently recovered from the shock and excitement of battle
 All who were able flew to the pumps and labored hard at them; but these ineffectual machines turned out much less water than poured in. Suddenly a shriek even more appalling than any we had heard before filled us with horror. I have said that the wounded had been carried down into the hold which, being below the water line, was secure from the inroads of the cannon shot. But the water was fast gaining there, and some sailors came scrambling up the hatchways exclaiming that the wounded were being drowned. The greater part of the crew hesitated between continuing to pump and running down to rescue the hapless wretches; and God knows what would have happened if an English crew had not come to our assistance. They not only carried up the wounded to the second and third deck but they lent a hand at the pumps and their carpenters set to work to stop the leaks in the ship’s sides.
 
 ===Chinese===
-等心神从战斗带来的震动与激荡中稍稍恢复，有了余裕从「可怜可叹」的痛惜、从目睹那场可怕厮杀后残留的恐惧寒栗中转过念头，劫后余生的人们才得以看清这条不幸战舰骇人惨象的全貌。直到此刻，我们心心念念的只有自保；待到炮声止息，我们才顾得上留意这船破败的光景：上百处漏洞往里灌水，船身已经开始下沉，威胁着要把我们所有人，不分死者生者，一股脑儿埋进海底。英国人刚刚接管完毕，我们的水手中间便爆出一声呐喊，万众一口：
+
+等心神从战斗带来的震动与激荡中稍稍恢复，有了余裕从“可怜可叹”的痛惜、从目睹那场可怕厮杀后残留的恐惧寒栗中转过念头，劫后余生的人们才得以看清这条不幸战舰骇人惨象的全貌。直到此刻，我们心心念念的只有自保；待到炮声止息，我们才顾得上留意这船破败的光景：上百处漏洞往里灌水，船身已经开始下沉，威胁着要把我们所有人，不分死者生者，一股脑儿埋进海底。英国人刚刚接管完毕，我们的水手中间便爆出一声呐喊，万众一口：
 
 “快去水泵！”
 
@@ -1617,7 +1641,8 @@ My master could not control his emotion and as, at his advanced age, presence of
 And his fortitude holding out no better than my master’s he made no attempt to conceal his anguish of grief; he covered his face with his hands and wept with the pathetic frankness of incontrollable sorrow for his leader, his guardian, and his friend.
 
 ===Chinese===
-我主人再也把持不住自己的感情；他年事已高，逢此骇人时刻，心神本就难以镇定，想起那些殒命的旧友，竟流下几滴眼泪，受了一回小小的屈辱。眼泪于高贵的灵魂并非有失体面；相反，与坚毅的品性相配，倒显出细腻情感的美妙浸润。我主人的泪是男子汉的泪，是在尽完水职责分之后洒下的；可他急急从这阵悲恸的发作中挣脱出来，一心想回敬英国人一记同等分量的痛楚，好还报他加给自己的苦楚，便说道：
+
+我主人再也把持不住自己的感情；他年事已高，逢此骇人时刻，心神本就难以镇定，想起那些殒命的旧友，竟流下几滴眼泪，受了一回小小的屈辱。眼泪于高贵的灵魂并非有失体面；相反，与坚毅的品性相配，倒显出细腻情感的美妙浸润。我主人的泪是男子汉的泪，是在尽完水手职分之后洒下的；可他急急从这阵悲恸的发作中挣脱出来，一心想回敬英国人一记同等分量的痛楚，好还报他加给自己的苦楚，便说道：
 
 “你们想必也吃了亏，折了几位显赫的人物吧？”
 
@@ -1721,9 +1746,10 @@ Don Alonzo did not heed me, and if I may trust my memory he merely said without 
 My master looked at the sea, at the boats, at the men who were blindly and desperately leaping overboard; I looked anxiously for Marcial and called him as loudly as I could shout. At the same time I seemed to lose all consciousness of where I was and what was happening. I turned giddy and I could see nothing. To tell how I was saved from death I can only trust to the vaguest recollections, like the memory of a dream, for in fact I fairly swooned with terror. A sailor, as I fancy, came up to Don Alonso while I was speaking to him; in his strong arms I felt myself lifted up and when I somewhat recovered my wits I found myself in one of the boats, propped up against my master’s knees, while he held my head in his hands with fatherly care and kindness. Marcial held the tiller and the boat was crowded with men.
 
 ===Chinese===
+
 乌里亚尔特和希斯内罗斯上了英国舰长的小艇；他们劝我主人同行，他却执意不肯，说自己要最后一个离开这艘下沉的船。我得承认，这叫我心里着实不安：那股起初给我壮胆的血性爱国热忱，到这时早已蒸发干净，我一心只想逃命，而待在一条正往下沉的船上，显然不是通向这个可嘉目标的最佳办法。我的害怕也并非无凭：人员还没撤下一半，一声低沉的惊惶吼啸便滚遍了全船。
 
-“船要沉了——小艇，快上小艇！”有人喊道；众人一窝蜂涌向船舷，个个急切地张望小艇归来。一切工作与秩序尽数撂下，伤员被忘了个干净；几个已被抬上甲板的伤号，发着癔症似的拖着身子挪到舷边，找空子要往海里跳。舱口里传上来一声凄厉的尖叫——我此刻落笔，仿佛还能听见它——它冻住了我血管里的血，令我毛发倒竖。那声音来自最底层甲板上的可怜人：他们已觉出大水涨上来要淹死他们了，徒声呼救——向天主还是向人——谁说得清！向人呼救确实是徒然，因为人人自顾不暇。他们疯狂地跳进小艇，黑暗中的这场混乱更碍了事。只有一个人，身处危险之中全然镇定，仍留在大舱里，对周遭发生的一切置若罔闻，来回踱步，沉入深思，仿佛脚下踏的船板并未正急速沉入脚下的深渊。这就是我的主人。我跑过去，要把他从恍惚中唤醒。“先生，”我喊道，“我们要淹死了！”
+“船要沉了——小艇，快上小艇！”有人喊道；众人一窝蜂涌向船舷，个个急切地张望小艇归来。一切工作与秩序尽数撂下，伤员被忘了个干净；几个已被抬上甲板的伤号，发着癔症似的拖着身子挪到舷边，找空子要往海里跳。舱口里传上来一声凄厉的尖叫——我此刻落笔，仿佛还能听见它——它冻住了我血管里的血，令我毛发倒竖。那声音来自最底层甲板上的可怜人：他们已觉出大水涨上来要淹死他们了，徒劳呼救——向天主还是向人——谁说得清！向人呼救确实是徒然，因为人人自顾不暇。他们疯狂地跳进小艇，黑暗中的这场混乱更碍了事。只有一个人，身处危险之中全然镇定，仍留在大舱里，对周遭发生的一切置若罔闻，来回踱步，沉入深思，仿佛脚下踏的船板并未正急速沉入脚下的深渊。这就是我的主人。我跑过去，要把他从恍惚中唤醒。“先生，”我喊道，“我们要淹死了！”
 
 堂阿隆索没有理会我；如果我的记忆靠得住，他只头也不回地说了一句：
 
@@ -1747,7 +1773,7 @@ Our boat moved away; and still I watched the shapeless mass—though I confess t
 
 我们的小艇划开了；我仍望着那团不成形状的巨影——不过我承认，在黑暗中辨认出*圣特立尼达号*的，我相信与其说是我的眼睛，不如说是我的想象；直到后来，我仿佛看见，漆黑的天幕上垂下一条巨臂，直探向翻腾的海水——那无疑是我的想象作用于感官而生出的幻象。
 
-## XIII
+## XIII / 第十三章
 
 ===Original===
 The boat moved on﻿—but whither? Not Marcial himself knew where he was steering her to. The darkness was so complete that we lost sight of the other boats and the lights on board the *Prince* were as invisible through the fog, as though a gust of wind had extinguished them. The waves ran so high and the squalls were so violent that our frail barque made very little way, but thanks to skilful steering she only once shipped water. We all sat silent, most of us fixing a melancholy gaze on the spot where we supposed our deserted comrades were at this moment engaged in an agonizing death-struggle. In the course of this passage I could not fail to make, as was my habit, certain reflections which I may venture to call philosophical. Some may laugh at a philosopher of fourteen; but I will not heed their laughter; I will try to write down the thoughts that occupied me at this juncture. Children too can think great thoughts and at such a moment, in face of such a spectacle, what brain but an idiot’s could remain unmoved.
@@ -1757,11 +1783,12 @@ There were both English and Spaniards in our boat﻿—though most Spaniards﻿�
 But the idea of nationality suddenly occurred to me to cut short these speculations, and my geographical theory of islands. “To be sure,” said I to myself, “the islands must need want to rob each other of some portion of the land, and that is what spoils everything. And indeed there must be a great many bad men there who make wars for their own advantage, because they are ambitious and wish for power, or are avaricious and wish for wealth. It is these bad men who deceive the rest﻿—all the miserable creatures who do the fighting for them; and to make the fraud complete, they set them against other nations, sow discord and foment envy﻿—and here you see the consequences. I am certain”﻿—added I to myself, “that this can never go on; I will bet two to one that before long the inhabitants of the different islands will be convinced that they are committing a great folly in making such tremendous wars, and that a day will come when they will embrace each other and all agree to be like one family.” So I thought then; and now, after sixty years of life, I have not seen that day dawn.
 
 ===Chinese===
+
 小船继续前行——可是驶向何方？连马西亚尔自己也说不清，他究竟把船往哪里掌。夜黑得严严实实，其余的小船早望不见了；*王子号*上的灯火隔着浓雾，就像被一阵狂风吹熄了似的，全无踪影。浪头那么高，风头那么猛，我们这条脆弱的小艇几乎挪不动步；多亏掌舵的手艺高明，她只有一回灌进了海水。我们都默然坐着，大半的人把忧郁的目光，钉在我们揣想的那片海面上——我们撇下的伙伴，此刻正在那里作垂死的挣扎。在这段航程中，我照老习惯，免不了生出些感想——我斗胆称之为哲学的感想。有人要笑话一位十四岁的哲学家了；可我不理会这笑声；我要把这当口盘踞我心头的念头写下来。孩子也照样能想大事；而在这样的时刻、面对这样的景象，除非是白痴的脑袋，谁的脑子能无动于衷？
 
 我们船上英国人和西班牙人都有——不过多半是西班牙人——眼看着他们亲如手足：同在危难之中，你帮我扶、彼此打气，全然忘了就在前一天，他们还在恶战中互相残杀，那模样与其说像人，不如说像野兽，真叫人称奇。我瞧着那些英国人，他们划桨同我们自家水手一样尽心出力；我看见他们脸上同样流露出恐惧或希望的神色，而尤其难得的，是同样有一种仁爱与同袍之情的表情——那是人性中神圣的东西，是全船人共同的心念。我把这一切看在眼里，暗自说道：“老天爷！为什么要有战争？这些人同处险境时能做朋友，为什么在人生的一切境遇里就做不成？眼前这一幕，难道还不足以证明天下人都是兄弟吗？”
 
-可是「国籍」这个念头忽然浮上心来，打断了这番玄想，也打断了我那套关于岛屿的地理学理论。“可不是，”我对自己说，“各个岛子必定总想抢别家的一块地皮，坏事就坏在这里面。再说，那些岛上一定有许多坏人，为自家的好处制造战争——他们或者野心勃勃，想要权势；或者贪得无厌，想要财富。正是这些坏人欺骗了其余的人——欺骗了那些替他们打仗的可怜虫；为把骗局做圆，他们又挑动这些人去敌视别的国家，播弄不和，煽起嫉妒——喏，后果你这就瞧见了。我敢肯定，”我又对自己说，“这绝长不了；我敢拿二赔一打赌，用不了多久，各岛的居民便会醒悟：这样大动干戈地打仗，是天大的蠢事；总有一天，他们会彼此拥抱，全都愿意亲如一家。”我当时是这么想的；而如今，活了六十年，我还没见那一天露出一丝曙光。
+可是“国籍”这个念头忽然浮上心来，打断了这番玄想，也打断了我那套关于岛屿的地理学理论。“可不是，”我对自己说，“各个岛子必定总想抢别家的一块地皮，坏事就坏在这里面。再说，那些岛上一定有许多坏人，为自家的好处制造战争——他们或者野心勃勃，想要权势；或者贪得无厌，想要财富。正是这些坏人欺骗了其余的人——欺骗了那些替他们打仗的可怜虫；为把骗局做圆，他们又挑动这些人去敌视别的国家，播弄不和，煽起嫉妒——喏，后果你这就瞧见了。我敢肯定，”我又对自己说，“这绝长不了；我敢拿二赔一打赌，用不了多久，各岛的居民便会醒悟：这样大动干戈地打仗，是天大的蠢事；总有一天，他们会彼此拥抱，全都愿意亲如一家。”我当时是这么想的；而如今，活了六十年，我还没见那一天露出一丝曙光。
 
 ===Original===
 The launch labored on through the heavy sea. I believe that if only my master would have consented Marcial would have been quite ready to pitch the English overboard and steer the boat to Cádiz or the nearest coast, even at the imminent risk of foundering on the way. I fancy he had suggested something of the kind to Don Alonso, speaking in a low voice, and that my master wished to give him a lesson in honor, for I heard him say:
@@ -1785,11 +1812,12 @@ The worst of it was that no vessel came in sight. The *Prince* had moved off, an
 The *Santa Ana*, 112 guns, had suffered severely, though not to such an extent as the *Santísima Trinidad*; for, though she had lost all her masts and her rudder, the hull was fairly sound. The *Santa Ana* survived the battle of Trafalgar eleven years, and would have lived much longer if she had not gone to the bottom for want of repairs in the bay of Havana, in 1816. She had behaved splendidly in the fight. She was commanded, as I have said, by Vice-admiral Álava leader of the van which, as the order of battle was altered, became the rear. As the reader knows, the line of English ships led by Collingwood attacked the Spanish rear while Nelson took the centre. The *Santa Ana*, only supported by the *Fougueux*, a Frenchman, had to fight the *Royal Sovereign* and four other English ships; and in spite of their unequal strength one side suffered as much as the other, for Collingwood’s ship was the first to retire and the *Euryalus* took her place. By all accounts the fighting was terrific, and the two great ships, whose masts were almost entangled, fired into each other for six hours until Álava and Gardoqui, both being wounded (Álava subsequently died), five officers and ninety-seven sailors being killed, besides more than 150 wounded, the *Santa Ana* was forced to surrender. The English took possession of her, but it was impossible to work her on account of her shattered condition, and the dreadful storm that rose during the night of the 21st; so when we went on board she was in a very critical, though not a desperate situation, floating at the mercy of the wind and waves and unable to make any course. From that moment I was greatly comforted by seeing that every face on board betrayed a dread of approaching death. They were all very sad and quiet, enduring with a solemn mien the disgrace of defeat and the sense of being prisoners. One circumstance I could not help observing, and that was that the English officers in charge of the ship were not by a great deal so polite or so kind as those sent on board the *Trinidad*; on the contrary, among those on the *Santa Ana* were some who were both stern and repellent, doing all they could to mortify us, exaggerating their own dignity and authority, and interfering in everything with the rudest impertinence. This greatly annoyed the captured crew, particularly the sailors; and I fancied I overheard many alarming murmurs of rebellion which would have been highly disquieting to the English if they had come to their ears.
 
 ===Chinese===
+
 “是*圣阿古斯丁号*。”马西亚尔说。
 
 “*圣阿古斯丁号*沉了，”堂阿隆索说，“依我看，这是*圣安娜号*——它也被俘了。”果然，等靠得近了，我们都认出了*圣安娜号*，它正是在阿拉瓦指挥下投入战斗的那条船。负责该舰的英国军官们立刻张罗着接我们上船，不多时，我们便都安然无恙地站上了甲板。
 
-*圣安娜号*是一百一十二门炮的战舰，受创惨重，只是还不及*圣特立尼达号*那步田地；她虽失去了全部桅杆和舵，船壳却还算完好。特拉法尔加海战之后，*圣安娜号*又存续了十一年；若不是1816年因无人修理而沉没在哈瓦那湾，她本还可以再撑许多年。那一仗，她打得漂亮极了。如前所述，舰上的指挥是海军中将阿拉瓦——他原本统领前卫，只因战列次序一变，前卫成了后卫。读者已经知道，科林伍德率领的英国战列攻打的是西班牙后卫，纳尔逊则直取中军。*圣安娜号*只得到法国船*富盖号*（Fougueux）一舰支援，却要迎战*皇家主权号*和另外四艘英舰；尽管强弱悬殊，双方吃的亏却不相上下——科林伍德的座舰头一个退出战团，换*尤里亚勒斯号*（Euryalus）顶上。据各方所述，那场恶斗凶猛绝伦：两艘巨舰的桅杆几乎绞缠在一处，你轰我、我轰你对轰了六个钟头，直到阿拉瓦和加尔多基（Gardoqui）双双负伤（阿拉瓦后来伤重身亡），五名军官、九十七名水兵阵亡，伤者更在一百五十人以上，*圣安娜号*才被迫投降。英国人接管了她，只因她伤势太重，操驾不动，加之二十一日夜里又刮起那场可怕的风暴；所以等我们上船时，她处境虽危急，却尚未到绝境，只听凭风浪摆布，什么航向也走不成。从那一刻起，看到船上每一张脸都掩不住对逼近的死亡的恐惧，我心里竟大得安慰。众人都凄凄默默，以庄严的神情，忍受着战败的耻辱与身为俘虏的况味。有一桩情形我不能不留意到：管舰的这些英国军官，远不如派到*特立尼达号*上去的那批人客气、和善；恰恰相反，*圣安娜号*上这些人里，有几位既严厉又面目可憎，千方百计折辱我们，把自家的威严权柄摆弄得十足，事事插手，粗横无礼之至。这大大激怒了被俘的船员，尤其是水手们；我恍惚偷听得许多不祥的窃窃私语，声声怀着反意——这些话若传进英国人耳朵里，准叫他们惶惶不安。
+*圣安娜号*是一百一十二门炮的战舰，受创惨重，只是还不及*圣特立尼达号*那步田地；她虽失去了全部桅杆和舵，船壳却还算完好。特拉法尔加海战之后，*圣安娜号*又存续了十一年；若不是1816年因无人修理而沉没在哈瓦那湾，她本还可以再撑许多年。那一仗，她打得漂亮极了。如前所述，舰上的指挥是海军中将阿拉瓦——他原本统领前卫，只因战列次序一变，前卫成了后卫。读者已经知道，科林伍德率领的英国战列攻打的是西班牙后卫，纳尔逊则直取中军。*圣安娜号*只得到法国船*富盖号*（Fougueux）一舰支援，却要迎战*皇家主权号*和另外四艘英舰；尽管强弱悬殊，双方吃的亏却不相上下——科林伍德的座舰头一个退出战团，换*尤里亚勒斯号*（Euryalus）顶上。据各方所述，那场恶斗凶猛绝伦：两艘巨舰的桅杆几乎绞缠在一处，你轰我、我轰你对轰了六个钟头，直到阿拉瓦和加尔多基（Gardoqui）双双负伤（阿拉瓦后来伤重身亡），五名军官、九十七名水兵阵亡，伤者更在一百五十人以上，*圣安娜号*才被迫投降。英国人接管了她，只因她伤势太重，操驾不动，加之二十一日夜里又刮起那场可怕的风暴；所以等我们上船时，她处境虽危急，却尚未到绝境，只听凭风浪摆布，什么航向也走不成。从那一刻起，看到船上每一张脸都掩不住对逼近的死亡的恐惧，我心里竟大得安慰。众人都凄凄默默，以庄严的神情，忍受着战败的耻辱与身为俘虏的况味。有一桩情形我不能不留意到：管舰的这些英国军官，远不如派到*圣特立尼达号*上去的那批人客气、和善；恰恰相反，*圣安娜号*上这些人里，有几位既严厉又面目可憎，千方百计折辱我们，把自家的威严权柄摆弄得十足，事事插手，粗横无礼之至。这大大激怒了被俘的船员，尤其是水手们；我恍惚偷听得许多不祥的窃窃私语，声声怀着反意——这些话若传进英国人耳朵里，准叫他们惶惶不安。
 
 ===Original===
 Beyond this there is nothing to tell of our progress that night﻿—if progress it can be called when we were driven at the will of the wind and waves, sailless and rudderless. Nor do I wish to weary the reader with a repetition of the scenes we had witnessed on board the *Trinidad*, so I will go on to other and newer incidents which will surprise him as much as they did me.
@@ -1801,7 +1829,8 @@ My master embraced him affectionately and he sat down by us. He had been wounded
 After this brief mental struggle I could look at Malespina, glad that he was alive and sorry that he was hurt; and I remember, not without pride, that I did all I could to show him my feelings. Poor little mistress! How terrible must her anguish have been all this time. My heart overflowed with pitiful kindness at the thought﻿—I could have run all the way to Vejer to say: “Señorita Doña Rosa, your Don Rafael is safe and sound.”
 
 ===Chinese===
-除此以外，那一夜的「行程」再没有什么可讲——无帆无舵、任凭风浪驱遣，这若也算得行程的话。我也不愿拿我们在*特立尼达号*上已见识过的场面，再来絮絮叨叨搅扰读者，所以这就接着讲些别样新鲜的事：它们当初怎样令我惊异，也便会怎样令读者惊异。
+
+除此以外，那一夜的“行程”再没有什么可讲——无帆无舵、任凭风浪驱遣，这若也算得行程的话。我也不愿拿我们在*圣特立尼达号*上已见识过的场面，再来絮絮叨叨搅扰读者，所以这就接着讲些别样新鲜的事：它们当初怎样令我惊异，也便会怎样令读者惊异。
 
 我早没了在甲板和艉楼上闲逛的兴头，一上*圣安娜号*，便随主人躲进舱房，指望弄点吃食、歇息歇息——两样我都急缺。谁知舱里尽是伤员，时刻离不得人照应；这份差事我干得心甘情愿，却害得我那困乏已极的身子捞不着觉睡。我正给堂阿隆索的胳膊上绷带，一只手落在我肩上。我回头一看，是位高个子的年轻军官，裹一件蓝色大氅，一时没认出来；盯着瞧了几秒钟，我惊呼出声——竟是堂拉斐尔·马莱斯皮纳，我那位小女主人的心上人。
 
@@ -1817,7 +1846,8 @@ The luckless Malespina had been brought on board the *Santa Ana* from the *Nepom
 “But tell us what happened on board the *Nepomuceno*,” said my master, deeply interested. “I can hardly believe that Churruca can be dead; and, though everyone tells me that he is, I cannot help fancying that that wonderful man must still be alive somewhere on earth.”
 
 ===Chinese===
-倒霉的马莱斯皮纳，是从*圣胡安·内波穆塞诺号*上转到*圣安娜号*来的——那条船也被俘了，船上伤员多得照应不过来，据我们后来得知，只得把伤员分送各船，不然他们必会因无人照管而丧命。做父亲的同女儿的这位未婚夫寒暄过头几句，又说了说岸上挂念的人，话题便转到这一仗的种种细节上。我主人讲了*特立尼达号*上的全部遭遇，接着又添上一句：“可谁也没有确切告诉我，格拉维纳后来怎么样了。他是被俘了，还是脱身回了加的斯？”
+
+倒霉的马莱斯皮纳，是从*圣胡安·内波穆塞诺号*上转到*圣安娜号*来的——那条船也被俘了，船上伤员多得照应不过来，据我们后来得知，只得把伤员分送各船，不然他们必会因无人照管而丧命。做父亲的同女儿的这位未婚夫寒暄过头几句，又说了说岸上挂念的人，话题便转到这一仗的种种细节上。我主人讲了*圣特立尼达号*上的全部遭遇，接着又添上一句：“可谁也没有确切告诉我，格拉维纳后来怎么样了。他是被俘了，还是脱身回了加的斯？”
 
 “海军上将，”马莱斯皮纳说，“顶住了*迪法恩斯号*（Defiance）和*复仇号*（Revenge）一场惊天动地的炮火。法国船*尼普顿号*带着*圣伊尔德丰索号*和*圣胡斯托号*（San Justo）赶来救援；可敌人那边又添了*无畏号*（Dreadnought）、*雷鸣号*（Thunderer）和*波吕斐摩斯号*（Polyphemus），抵抗便全无指望了。眼见*阿斯图里亚斯亲王号*索具尽数砍断、桅杆落水、船身被炮弹打得百孔千疮，而格拉维纳本人和他的副手埃斯卡尼奥又都负了伤，众人只得罢手——再打也是枉然，败局已定。格拉维纳在一截桅桩上升起撤退信号，扬帆驶回加的斯，*圣胡斯托号*、*圣莱安德罗号*（San Leandro）、*蒙塔涅斯号*（Montañes）和另外三条船跟在后头；只可惜*圣伊尔德丰索号*已落入敌手，救它不得，众人引为憾事。”
 
@@ -1855,9 +1885,10 @@ But Malespina told him that it had been his misfortune to see Churruca killed an
 “They were in fact forced to get assistance and bring up no less than six against one. The two ships that had at first sailed past now returned, and the *Dreadnought* came alongside of us, with not more than half a pistol-shot between her and our stern. You may imagine the fire of these six giants pouring balls and small shot into a vessel of 74 guns. But our ship seemed positively to grow bigger in proportion to the desperate bravery of her defenders. They themselves seemed to grow in strength as their courage mounted, and seeing the dismay we created in an enemy six times as strong, we could have believed ourselves something more than men.”
 
 ===Chinese===
+
 “*圣胡安·内波穆塞诺号*排在战列末尾。*皇家主权号*和*圣安娜号*率先开火，随后各舰依次投入战斗。科林伍德麾下有五艘英舰攻打我们这条船；不过其中两艘径直开了过去，丘鲁卡要对付的只有三艘。
 
-“我们顶着这样的众寡之势，英勇支撑到下午两点，自己受创惨重，给敌人造成的杀伤却加倍。我们这位上将，仿佛把他英豪的气概灌注进了全体水兵和士兵身上：船操得灵，齐放射得又快又准，煞是骇人。新兵们只消两个钟头的‘学徒期’，便把勇敢这一课学到了家；我们的抵抗，叫英国人不只是胆寒，简直是惊异。
+“我们顶着这样的众寡之势，英勇支撑到下午两点，自己受创惨重，给敌人造成的杀伤却加倍。我们这位上将，仿佛把他英豪的气概灌注进了全体水兵和士兵身上：船操得灵，齐射放得又快又准，煞是骇人。新兵们只消两个钟头的‘学徒期’，便把勇敢这一课学到了家；我们的抵抗，叫英国人不只是胆寒，简直是惊异。
 
 “他们果然不得不搬取援手，竟至驱六敌一。起先开过去的那两艘，这时折了回来，*无畏号*更贴到我们旁边，同我们舰尾相距不过半个手枪射程。六艘巨人战舰，朝一条七十四门炮的船倾泻实心弹与霰弹，那阵炮火您可想而知。可我们的船，竟像是随着守卫者们拼死的英勇水涨船高，越变越大。他们自己的膂力，也仿佛随着勇气的升腾而增长；眼见六倍于己的敌人被我们搅得心惊胆战，我们简直要相信，自己已是超乎凡人的存在了。”
 
@@ -1903,13 +1934,14 @@ But Malespina told him that it had been his misfortune to see Churruca killed an
 Thus ended Malespina’s narrative which was attentively listened to as being that of an eyewitness. From what I heard I understood that a tragedy just as fearful as that I myself had seen had been enacted on board every ship of the fleet. “Good God!” said I to myself, “what infinite misery! and all brought about by the obstinacy of a single man!” And child as I was, I remember thinking: “One man, however mad he may be, can never commit such extravagant follies as whole nations sometimes plunge into at the bidding of a hundred wise ones.”
 
 ===Chinese===
+
 “英国人怀着真挚的哀情，凝视不幸的丘鲁卡的遗体——他的勇武与才略之名，他们早有耳闻；其中一位说了大意如此的话：‘这样一位才华盖世的人，本不该拿来冒战争的凶险；理当让他活着，为科学与航海的事业效力。’随后，他们准备将他交付海葬：英国的海军陆战队员与水手，同西班牙人并肩排成荣誉的仪仗；他们自始至终的举动，都像一派心地高尚、气度宽宏的绅士。
 
-“我们的伤员人数极多，被分送到其他英国船和被俘的船上。我命定被分到这一条——它受的创比多数船都重；不过如今他们丢了*特立尼达号*——我们舰队里最精美、最惹人艳羡的一条船——便把弄进直布罗陀的指望，寄托在这条船上，比哪条都多。”
+“我们的伤员人数极多，被分送到其他英国船和被俘的船上。我命定被分到这一条——它受的创比多数船都重；不过如今他们丢了*圣特立尼达号*——我们舰队里最精美、最惹人艳羡的一条船——便把弄进直布罗陀的指望，寄托在这条船上，比哪条都多。”
 
 马莱斯皮纳的讲述到此完结；因为出自亲历者之口，众人都听得聚精会神。从这番话里我明白了：舰队每一条船上，都上演过一场同我亲眼所见同样可怕的悲剧。“老天爷！”我对自己说，“何等无边的苦难！而这一切，竟是一个人的刚愎自用惹出来的！”我记得，尽管还是个孩子，我当时便想：“一个人无论疯成什么地步，也闯不出整族整国的人有时听凭一百个聪明人撺掇、一头扎进去的那等倾国之祸。”
 
-## XIV
+## XIV / 第十四章
 
 ===Original===
 A large part of the night was spent in listening to Malespina’s narrative and the experiences of other officers. They were interesting enough to keep me awake and I was so excited that I found great difficulty afterwards in going to sleep at all. I could not get the image of Churruca out of my mind as I had seen him, handsome and strong, at Doña Flora’s house. On that occasion, even, I had been startled by the expression of intense sadness on the hero’s features, as if he had a sure presentiment of his near and painful death. His noble life had come to an untimely end when he was only forty-four years old, after twenty-nine years of honorable service as a soldier, a navigator, and a man of science—for Churruca was all of these, besides being a noble and cultivated gentlemen. I was still thinking of all these things when, at length, my brain surrendered to fatigue and I fell asleep on the morning of the 23rd, my youthful nature having got the better of my excitement and curiosity. But in my sleep, which was long if not quiet, I was still haunted by nightmare visions, as was natural in my overwrought state of mind, hearing the roar of cannon, the tumult of battle and the thunder of billows; meanwhile I fancied I was serving out ammunition, climbing the rigging, rushing about between decks to encourage the gunners and even standing on the quarterdeck in command of the vessel. I need hardly say that in this curious but visionary battle I routed all the English past, present, or to come, with as much ease as though their ships were made of paper and their cannonballs were bread-pills. I had a thousand men-of-war under my command, each larger than the *Trinidad*, and they moved before me with as much precision as the toy-ships with which I and my comrades had been wont to play in the puddles of La Caleta.
@@ -2059,7 +2091,7 @@ We left the ship according to orders. Don Rafael and Marcial with the rest of th
 
 我们遵令离船。堂拉斐尔和马西亚尔连同其余受伤的军官，由臂力强劲的水手们小心翼翼地吊放到小艇里。海浪凶暴，这桩事办得又久又艰难，但终于办妥了，两条小艇满载着人，划向*拉约号*。这段航程虽短，实在吓人；尽管有几刻工夫我以为我们准要被巨浪吞没，我们终于还是靠上了*拉约号*的船舷，万分吃力地攀上了甲板。
 
-## XV
+## XV / 第十五章
 
 ===Original===
 “Out of the frying-pan into the fire,” said Marcial, when they laid him down on deck. “However, when the captain commands the men must obey. *Rayo* is an unlucky name for this cursed ship. They say she will be in Cádiz by midnight, and I say she won’t. We shall see what we shall see.”
@@ -2179,9 +2211,10 @@ The surgeon now said that his patients ought to be left to rest and that there m
 “Not a bit of it!﻿—Besides, my good sir, who told you that I was so stupid as to think that I could trust to the wind alone to propel my ship? If you knew﻿—I have an idea.﻿—But I do not care to explain my scheme to you for you would not understand me.”
 
 ===Chinese===
+
 “头一件事，得造一条船，船身长九十五到一百码。”
 
-“亏你说得出口！那可真是一艘了不得的「小巧」船！”一位军官说。“一百码！嗬，*圣特立尼达号*——愿上帝让她安息——才七十码，人人还嫌她太长。你是知道的，她航得不佳，操纵起来顶费劲。”
+“亏你说得出口！那可真是一艘了不得的“小巧”船！”一位军官说。“一百码！嗬，*圣特立尼达号*——愿上帝让她安息——才七十码，人人还嫌她太长。你是知道的，她航得不佳，操纵起来顶费劲。”
 
 “我看，要叫你们吃惊倒不必费多大的事，”马莱斯皮纳接着说。“一百码算得了什么？嗬，比这大得多的船也造得出来。你们还须知道，我要用铁来造她。”
 
@@ -2369,7 +2402,7 @@ He could say no more. I clung passionately to the poor mutilated body. A tremend
 ===Chinese===
 他再也说不下去了。我死死抱住那可怜的残缺身躯。一个巨浪扫过船头，我觉得海水砸在自己肩上。我闭上眼睛，把心思凝在上帝身上。随后我便失去了知觉，什么也不知道了。
 
-## XVI
+## XVI / 第十六章
 
 ===Original===
 When, I know not how long after, the idea of life dawned once more on my darkened spirit, I was conscious only of being miserably cold; indeed, this was the only fact that made me aware of my own existence, for I remembered nothing whatever of all that had happened and had not the slightest idea of where I was. When my mind began to get clearer and my senses recovered their functions I found that I was lying on the beach; some men were standing round me and watching me with interest. The first thing I heard was: “Poor little fellow!—he is coming round.”
@@ -2389,11 +2422,12 @@ By degrees I recovered my wits and, with them, my recollection of past events. M
 “Well, I have had enough of it for my part,” said the sailor. “I do not want to see any more fighting at sea. The King pays us badly, and then, if you are maimed or crippled—goodbye to you—I know nothing about you—I never set eyes on you in my life.—Perhaps you don’t believe me when I tell you the King pays his men so badly? But I can tell you this: most of the officers in command of the ships that went into action on the 21st had seen no pay for months. Only last year there was a navy captain at Cádiz who went as waiter in an inn because he had no other way of keeping himself or his children. His friends found him out though he tried to conceal his misery, and they succeeded at last in getting him out of his degrading position. Such things do not happen in any other country in the world; and then we are horrified at finding ourselves beaten by the English! As to the arsenals, I will say nothing about them; they are empty and it is of no use to hope for money from Madrid—not a *cuarto* comes this way. All the King’s revenues are spent in paying the court officials, and chief among them the Prince of Peace; who gets 40,000 dollars as Counsellor of the Realm, Secretary of State, Captain-General, and Sergeant-Major of the Guards.—No, say I, I have had enough of serving the King. I am going home to my wife and children, for I have served my time and in a few days they must give me my papers.”
 
 ===Chinese===
+
 “那个老瘸子倒真是条好水手，”我的同伴说，“可是背上都压着六十多年了，是什么鬼迷了心窍，还要再下海？落得个坏下场，也是他活该。”
 
 “他是个勇敢的水手，”我说，“他嗜战成癖，一旦打定主意要投舰队，连一身伤残都拴他不住。”
 
-“唉，要说我，可是受够了，”水手说，“海上打仗，我再也不想见了。国王给我们的饷本来就菲薄，再说，你要是缺了胳膊少了腿——那就再会吧——我不认得你——我这辈子没见过你这号人。——我跟你讲国王给手下人的饷多么菲薄，你兴许不信？可有一样我能告诉你：二十一日临阵的各条军舰，统兵的军官大半有好几个月没见着饷银了。就在去年，加的斯有个海军上校，因为再没有别的法子养活自己和儿女，进客店当跑堂去了。朋友们虽然他百般遮掩窘况，还是识破了，末了总算把他从那丢人的差事里搭救出来。这种事在世界上别的哪一国都不会有；到头来我们叫英国人打败了，还大惊小怪！至于各处军械库，我干脆不提也罢；都是空的，指望马德里拨钱也是白指望——连一个*夸尔托*也到不了这边。国王的全部进项都拿去支付宫廷官员的薪俸了，头一份就是那位和平亲王；他兼着王国枢密官、国务大臣、大将军和近卫军军士长，一年拿四万银元。——不，我说，替国王当差我算当够了。我要回家守着老婆孩子去，我的兵役已经服满，过不了几天，他们就得把退役文书发给我。”
+“唉，要说我，可是受够了，”水手说，“海上打仗，我再也不想见了。国王给我们的饷本来就菲薄，再说，你要是缺了胳膊少了腿——那就再会吧——我不认得你——我这辈子没见过你这号人。——我跟你讲国王给手下人的饷多么菲薄，你兴许不信？可有一样我能告诉你：二十一日临阵的各条军舰，统兵的军官大半有好几个月没见着饷银了。就在去年，加的斯有个海军上校，因为再没有别的法子养活自己和儿女，进客店当跑堂去了。尽管他百般遮掩窘况，朋友们还是识破了，末了总算把他从那丢人的差事里搭救出来。这种事在世界上别的哪一国都不会有；到头来我们叫英国人打败了，还大惊小怪！至于各处军械库，我干脆不提也罢；都是空的，指望马德里拨钱也是白指望——连一个*夸尔托*也到不了这边。国王的全部进项都拿去支付宫廷官员的薪俸了，头一份就是那位和平亲王；他兼着王国枢密官、国务大臣、大将军和近卫军军士长，一年拿四万银元。——不，我说，替国王当差我算当够了。我要回家守着老婆孩子去，我的兵役已经服满，过不了几天，他们就得把退役文书发给我。”
 
 ===Original===
 “But you have nothing to complain of friend,” said I, “since you were on board the *Rayo* which hardly did any fighting.”
@@ -2497,15 +2531,16 @@ But in spite of all these disasters, Spain had paid dearer for the war than her 
 These triumphs consoled France for the defeat of Trafalgar; Napoleon silenced the newspapers, forbidding them to discuss the matter; and when the victory of his implacable enemies, the English, was reported to him he simply shrugged his shoulders and said: “I cannot be everywhere at once.”
 
 ===Chinese===
+
 英国人也损失了几条好船，他们不少英勇的军官，也落得纳尔逊那般光荣的下场。
 
 至于法国人，不必说，他们受的创痛同我们一样深重。除了迪马努瓦麾下不发一炮便撤走的那四条船——帝国海军久久洗刷不掉的一桩污点——我们的盟友打得极其出色。维尔纳夫一心只想在一天之内抹尽平生过失的记忆，殊死战斗到最后，被当作俘虏押往直布罗陀。他们的许多军官同他一道被俘，更有许许多多人阵亡。他们的军舰分担了我们全部的风险与危难：有的随格拉维纳脱身，有的被俘，有几条在海岸失事。*阿希尔号*呢，如我所说，在海战正酣之际炸毁了。
 
-然而，尽管遭了这一切灾殃，西班牙为这场战争付的代价，还是比较那骄横的盟友更为惨重。法国固然损失了它的海军精华，可恰在此时，拿破仑在陆上赢了一场辉煌的大捷。他的大军以惊人的神速从英吉利海峡边横贯欧洲而来，正在对奥地利的战事中推行他那宏大的方略。就在十月二十日、特拉法尔加的前一天，拿破仑在乌尔姆（Ulm）军营里，眼看奥地利军队列队走过，他们的军官纷纷呈上佩剑；仅仅两个月之后，十二月二日，他又在奥斯特利茨（Austerlitz）战场上，赢了他无数大捷中最伟大的一仗。
+然而，尽管遭了这一切灾殃，西班牙为这场战争付的代价，还是比那骄横的盟友更为惨重。法国固然损失了它的海军精华，可恰在此时，拿破仑在陆上赢了一场辉煌的大捷。他的大军以惊人的神速从英吉利海峡边横贯欧洲而来，正在对奥地利的战事中推行他那宏大的方略。就在十月二十日、特拉法尔加的前一天，拿破仑在乌尔姆（Ulm）军营里，眼看奥地利军队列队走过，他们的军官纷纷呈上佩剑；仅仅两个月之后，十二月二日，他又在奥斯特利茨（Austerlitz）战场上，赢了他无数大捷中最伟大的一仗。
 
 这些凯旋安慰了法国在特拉法尔加的失败；拿破仑封了各报的口，不许他们议论这件事；当他那不共戴天的仇敌英国人得胜的消息报了上来，他只是耸了耸肩，说：“我不可能同时处处都在。”
 
-## XVII
+## XVII / 第十七章
 
 ===Original===
 I postponed the fatal hour when I must face my master as long as possible, but at last my destitute condition, without money and without a home, brought me to the point. As I went to the house of Doña Flora my heart beat so violently that I had to stop for breath at every step. The terrible shock I was about to give the family by announcing young Malespina’s death weighed so terribly on my soul that I could not have felt more crushed and guilty if I had myself been the occasion of it. At last however, I went in. My presence in the courtyard caused an immense sensation. I heard heavy steps hurrying along the upper galleries and I had not been able to speak a word before I felt myself in a close embrace. I at once recognized Doña Flora, with more paint on her face than if it had been a picture, but seriously discomposed in effect by the good old soul’s delight at seeing me once more. But all the fond names she lavished on me﻿—her dear boy, her pet, her little angel﻿—could not make me smile. I went upstairs, everyone was in a bustle of excitement. I heard my master exclaim: “Oh! thank God! he is safe.” I went into the drawing-room, and there it was Doña Francisca who came forward, asking with mortal anxiety﻿—“And Don Rafael?﻿—Where is Don Rafael?”
@@ -2545,9 +2580,8 @@ These words, which so suddenly and completely altered the aspect of affairs, ast
 It was happily true that Don Rafael was alive and out of danger; he had remained with some friends at Sanlúcar while his father had come to Cádiz to fetch his mother to see him. My readers will hardly believe in the origin of the mistake which had led me to announce the young man’s death in such perfect good faith; though a few may have been led to suspect that some tremendous fib of the old man’s must have given rise to the report that reached me. And so it was, neither more nor less. I heard all about it at Sanlúcar whither I went with the family. Don José María had invented a whole romance of devotion and skill on his own part, and had related more than once the history of his son’s death, inventing so many dramatic details that for a few days he figured as a hero, and had been the object of universal admiration for his humanity and courage. His story was that the boat had upset, and that as the choice lay between rescuing his son and saving all the others he had chosen the latter alternative as the most magnanimous and philanthropical. This romance he dressed up in so many interesting, and at the same time probable circumstances that it could not fail to be believed. The falsehood was of course very soon found out, and his success was of brief duration, but not before the story had come to my ears and put me under the necessity of reporting it to the family. Though I knew very well how absolutely mendacious old Malespina could be, I had never dreamed of his lying about so serious a matter.
 
 ===Chinese===
-堂拉斐尔还活着、已脱险，这是千真万确的喜事；他留在桑卢卡尔（Sanlúcar）几位朋友那里，他的父亲则来加的斯接他母亲去探望他。我的读者们恐怕很难相信，那个使我如此诚心诚意地宣布年轻人死讯的误会，究竟源出何处；尽管少数人也许已经疑心，必是老头子的一通弥天大谎，才引出了传到我耳中的那番说法。事情正是如此，不多不少，分毫不差。我随这一家人去了桑卢卡尔，在那里听得了全部原委。堂何塞·马里亚编出了一整篇标榜自己赤诚与才干的传奇，不止一次地讲述他儿子罹难的经过，杜撰出那么多的戏剧性细节，以致有那么几天他被当成了英雄，他的人道与勇气成了众口交誉的对象。他讲的故事是：小艇翻了，在救自己的儿子和救其余所有人之间只能二者择一，他选择了后者，视之为最宽宏大量、最仁慈为怀的一途。这篇传奇被他敷上了那么多既有趣味、又近情理的情节，不由得人不信。谎言当然很快便被戳穿，他的风光为期甚短，但在戳穿之前，那故事已传进我的耳朵，害得我不得不向这家人报了凶讯。我虽然深知老马莱斯皮纳撒起谎来是何等彻底，却做梦也想不到，他会在这么严重的事情上撒谎。
 
----
+堂拉斐尔还活着、已脱险，这是千真万确的喜事；他留在桑卢卡尔（Sanlúcar）几位朋友那里，他的父亲则来加的斯接他母亲去探望他。我的读者们恐怕很难相信，那个使我如此诚心诚意地宣布年轻人死讯的误会，究竟源出何处；尽管少数人也许已经疑心，必是老头子的一通弥天大谎，才引出了传到我耳中的那番说法。事情正是如此，不多不少，分毫不差。我随这一家人去了桑卢卡尔，在那里听得了全部原委。堂何塞·马里亚编出了一整篇标榜自己赤诚与才干的传奇，不止一次地讲述他儿子罹难的经过，杜撰出那么多的戏剧性细节，以致有那么几天他被当成了英雄，他的人道与勇气成了众口交誉的对象。他讲的故事是：小艇翻了，在救自己的儿子和救其余所有人之间只能二者择一，他选择了后者，视之为最宽宏大量、最仁慈为怀的一途。这篇传奇被他敷上了那么多既有趣味、又近情理的情节，不由得人不信。谎言当然很快便被戳穿，他的风光为期甚短，但在戳穿之前，那故事已传进我的耳朵，害得我不得不向这家人报了凶讯。我虽然深知老马莱斯皮纳撒起谎来是何等彻底，却做梦也想不到，他会在这么严重的事情上撒谎。
 
 ===Original===
 When all this excitement was over my master sank into deep melancholy; he would scarcely speak and seemed as though his soul, having no illusions left, had closed accounts with the world and was only waiting to take its departure. The absence of Marcial was to him the loss of the only companion of his childish old age; he had no one now to fight mimic battles with, and he gave himself up to dull sorrow. Nor did Doña Francisca spare him any drop of mortification, seeing him in this crestfallen state. I heard her the same day saying spitefully:

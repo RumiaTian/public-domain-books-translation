@@ -82,6 +82,7 @@ West stared, astounded at the utter poverty, at the absolute squalor of the plac
 “Earth years,” the whiskers explained. “Three Earth years. Not Pluto years.”
 
 ===Chinese===
+
 韦斯特啪地掀起面罩。
 
 「我正把自己喝死呢，」胡子对他说。
@@ -91,8 +92,6 @@ West stared, astounded at the utter poverty, at the absolute squalor of the plac
 「三年了，」男人说，「整整三年，没喘过一口清醒的气。」他打了个酒嗝。「快找上我了，」他说。左手抬起来，捶了捶瘪陷的胸膛。破内衣上飞下绒絮。右手仍攥着那只瓶子。
 
 「地球年，」胡子解释道，「三个地球年。不是冥王星年。」
-
----
 
 ===Original===
 A thing that chattered came out of the shadows in one corner of the hut and leaped upon the bed. It hunched itself beside the man and stared leeringly at West, its mouth a slit that drooled across its face, its puckered hide a horror in the sickly light.
@@ -219,13 +218,14 @@ West eyed Annabelle with the gorge rising in his throat.
 The man toppled forward off the bed, sprawled across the floor. The bottle rolled crazily, spilling liquor in sporadic gushes.
 
 ===Chinese===
+
 韦斯特看着安娜贝尔，一阵恶心涌上喉咙。
 
 「我会带她走，」他说，「但你得告诉我去哪儿。」
 
-「多谢了，客人，」男人说。他举起瓶子，由它咕噜作响。
+「多谢了，盖斯特，」男人说。他举起瓶子，由它咕噜作响。
 
-「不是客人，」韦斯特耐心地说，「我叫——」
+「不是盖斯特，」韦斯特耐心地说，「我叫——」
 
 男人从床上朝前栽倒，摊在地板上。瓶子疯癫地滚着，酒一股一股地泼洒出来。
 
@@ -237,6 +237,7 @@ The whisper came again. “Tell him﻿ ﻿… someday﻿ ﻿… he’ll paint a 
 Gently West laid the man back on the floor and stepped away. The whisky bottle still rocked to and fro beneath a chair where it had come to rest.
 
 ===Chinese===
+
 韦斯特抢上前去，跪在男人身边，把他扶起来。胡子动了动，胡须缠结的深处传出一阵耳语，一句喘着气的耳语，几乎不过是一缕将尽的呼吸。
 
 「告诉路易斯，他那幅画——」
@@ -246,8 +247,6 @@ Gently West laid the man back on the floor and stepped away. The whisky bottle s
 耳语又起。「告诉他……总有一天……他会画错一个地方，然后……」
 
 韦斯特轻轻把男人放回地板上，退开了。那只威士忌瓶在椅子底下——它最终停下的地方——还在来回晃荡。
-
----
 
 ===Original===
 Something glinted at the head of the cot and West walked to where it hung. It was a watch, a shining watch, polished with years of care. It swung slowly from a leather thong tied to the rod that formed the cot’s head, where a man could reach out in the dark and read it.

@@ -226,7 +226,7 @@ Another point had been worrying him. He recalled his surprise at the manner in w
 At the time Daunt had put this down to cousinly affection, but in the light of Tanner’s theories it seemed to take on a more sinister interpretation. What if Tanner were right, and both cousins were involved in the murder? Would not that make a horribly complete explanation of Austin’s attitude? Might the latter not fear that the bringing in of Cosgrove might be a step towards the elucidation of the whole affair? It was therefore with foreboding that Daunt set out next morning to see his client.
 
 ===Chinese===
-当时多恩特把这一切归之于表兄弟的情分，可如今照坦纳的理论看来，这里面似乎另有一层凶险的解释。万一坦纳说对了呢？万一这对堂兄弟双双卷进了谋杀呢？那样一来，奥斯汀的态度岂不是得到了一个可怕而圆满的解释？他会不会正是害怕把科斯格罗夫扯进来，会成为揭开整个案情的第一个台阶？因此第二天上午动身去见委托人时，多恩特心头怀着不祥的预感。
+当时多恩特把这一切归之于堂兄弟的情分，可如今照坦纳的理论看来，这里面似乎另有一层凶险的解释。万一坦纳说对了呢？万一这对堂兄弟双双卷进了谋杀呢？那样一来，奥斯汀的态度岂不是得到了一个可怕而圆满的解释？他会不会正是害怕把科斯格罗夫扯进来，会成为揭开整个案情的第一个台阶？因此第二天上午动身去见委托人时，多恩特心头怀着不祥的预感。
 
 ===Original===
 He had determined to try a little test. He conversed at first as on previous visits, and then when the other’s mind was occupied and he was off his guard, he said suddenly, but as carelessly as he could, “By the way, William Douglas has been arrested.”
@@ -304,7 +304,7 @@ Daunt leant forward and spoke impressively.
 Again Austin started. Daunt was sure that the shot had told. But the other only said:
 
 ===Chinese===
-奥斯汀又是一惊。多恩格确信这一箭射中了要害。但对方只说：
+奥斯汀又是一惊。多恩特确信这一箭射中了要害。但对方只说：
 
 ===Original===
 “It seems to me you have mistaken the side you’re on. Are you taking prosecuting counsel’s place?”
@@ -624,8 +624,6 @@ They continued discussing the affair for some time. Jimmy could see that in spit
 ===Chinese===
 两人又把这件事商量了一阵。吉米看得出，洛伊丝尽管强作镇定，心里却忧惧交加、意气消沉。他从来没有这样敬佩过她。他惊叹她对奥斯汀的信念，惊叹她笃信他吉米已竭尽所能，惊叹她对坦纳的公道，更惊叹她把自己忘得干干净净、全然不计。送她上火车时，他只觉决心愈发坚定：为促成她所盼望的结果，时间金钱，在所不惜。
 
----
-
 ===Original===
 When Tanner left Daunt’s office on the previous day, he returned at once to the Yard. First he arranged for Cosgrove to be shadowed, in case that gentleman, learning of Douglas’s arrest, might consider discretion the better part of valour and disappear. Then he busied himself in reexamining the witnesses of Cosgrove’s movements on the night of the murder, which the efforts of Lois and Daunt had unearthed. When he had heard their statements he had to admit himself convinced of the cousin’s duplicity.
 
@@ -648,7 +646,7 @@ A detailed search of the flat revealed one or two things which Tanner had not al
 But this was not all. The motive had been stronger than any merely financial embarrassment could have made it. In the same desk was a bundle of letters from the actress at the Follies, Miss Betty Belcher. These showed that Cosgrove’s relations with her had been extremely intimate. For a considerable time he had evidently been pressing her to marry him, and in one letter, dated about three weeks before Sir William’s death, she had openly admitted she loved him and would marry him if only he were rich. “You know, Cos.,” the rather cynical letter went on, “it would be absurd for me to think of marrying a poor man. I have been too long accustomed to all that money gives to contemplate any other kind of life. If you had a fortune﻿—well, I might consider it, but as things are you must see it would be out of the question.”
 
 ===Chinese===
-然而还不止于此。这桩罪行的动机，比单凭财务窘迫所能形成的要强烈得多。同一张写字台里，还有一捆「福利斯」剧院那位女演员——贝蒂·贝尔彻小姐——的来信。这些信表明，科斯格罗夫同她的关系已亲密到了极点。显然，相当长一段时间以来，他一直在催她嫁给他；其中一封写于威廉爵士死前约三个星期，她坦白承认自己爱他，只要他有钱就嫁。「你是知道的，科斯，」这封颇见凉薄的信接着写道，「叫我去想嫁给一个穷光蛋，未免太荒唐了。钱财给得起的日子，我过得太久啦，别样的生活我想都不愿去想。你要是有笔家私——嗯，我倒可以考虑考虑；可照眼下的光景，你总该如何，这是根本办不到的吧。」
+然而还不止于此。这桩罪行的动机，比单凭财务窘迫所能形成的要强烈得多。同一张写字台里，还有一捆「福利斯」剧院那位女演员——贝蒂·贝尔彻小姐——的来信。这些信表明，科斯格罗夫同她的关系已亲密到了极点。显然，相当长一段时间以来，他一直在催她嫁给他；其中一封写于威廉爵士死前约三个星期，她坦白承认自己爱他，只要他有钱就嫁。「你是知道的，科斯，」这封颇见凉薄的信接着写道，「叫我去想嫁给一个穷光蛋，未免太荒唐了。钱财给得起的日子，我过得太久啦，别样的生活我想都不愿去想。你要是有笔家私——嗯，我倒可以考虑考虑；可照眼下的光景，你总该明白，这是根本办不到的吧。」
 
 ===Original===
 “He must have been far gone to want to marry her after that,” mused Tanner, “but he evidently did, for here a week later is another letter in the same strain.”

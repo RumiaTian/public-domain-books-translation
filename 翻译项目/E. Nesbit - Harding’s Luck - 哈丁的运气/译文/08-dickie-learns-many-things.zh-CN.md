@@ -324,7 +324,7 @@ Dickie, feeling very small and bewildered among all these dangerous happenings, 
 “Well, then,” said Elfrida slowly, “we are﻿ ﻿… You listen hard and believe with both hands and with all your might, or you won’t be able to believe at all. We are not what we seem, Edred and I. We don’t really belong here at all. I don’t know what’s become of the *real* Elfrida and Edred who belong to this time. Haven’t we seemed odd to you at all? Different, I mean, from the Edred and Elfrida you’ve been used to?”
 
 ===Chinese===
-「好，那我就说，」埃尔弗里达突然改了主意。「不，埃德雷德，他有权利听。他是我们的人。他不会把我们供出来的。会不会供出来，亲爱的迪基？」
+「好，那我就说，」埃尔弗里达突然改了主意。「不，埃德雷德，他有权利听。他是我们的人。他不会把我们供出去的。你不会的，对吧，好迪基？」
 
 「你知道我不会，」迪基向她担保。
 
@@ -608,7 +608,7 @@ These terrible words kept Dickie silent till he and the nurse were safe in his r
 ===Chinese===
 「是不烧，」保姆说，「可是在他们那些丑陋的城镇里，他们叫人过的那种日子，倒叫我在这里过的日子——连同它全部的风险——远远更值得过。你知道你们的时代里，德普特福德的人是怎么活的：绿树全没有了，好活计全没有了，人们干着糟糕的活儿，挣的钱刚够把疲惫的身子骨和荒凉的魂儿勉强拢在一块儿。有时候他们就那么饿死了。只要你把嘴看紧，他们烧不着我。现在听着。」她在床沿坐下来，迪基挨着她硬挺挺的紧身胸衣偎了过去。
 
-「埃德雷德和埃尔弗里达当初到过去里去，本是为寻宝藏。那是一宗埋在海边阿登堡——他们的家——底下的宝藏。他们要那宝藏来重振古堡昔日的光华——在你们的时代，它已经倾颓朽败了——还要修缮佃户们的屋子，善待穷苦无告的人。可是你知道，如今他们已经把魔法用在找回父亲这件事上，再不能拿它寻宝藏了。可你的魔法还在。只要你把月籽照老样子摆开，把他们围在当中，同他们一起站在正当中，手里攥着你的叮铃和你的白印章，你们想到哪儿去，就能到哪儿去。」
+「埃德雷德和埃尔弗里达当初到过去里去，本是为寻宝藏。那是一宗埋在海边阿登城堡——他们的家——底下的宝藏。他们要那宝藏来重振古堡昔日的光华——在你们的时代，它已经倾颓朽败了——还要修缮佃户们的屋子，善待穷苦无告的人。可是你知道，如今他们已经把魔法用在找回父亲这件事上，再不能拿它寻宝藏了。可你的魔法还在。只要你把月籽照老样子摆开，把他们围在当中，同他们一起站在正当中，手里攥着你的叮铃和你的白印章，你们想到哪儿去，就能到哪儿去。」
 
 ===Original===
 “I shall choose to go straight to the treasure, of course,” said practical Dickie, swinging his feet in their rosetted shoes.

@@ -16,10 +16,11 @@ At the sound of their approach he half-started up, and demanded what was the hou
 
 The spirits, that had risen to a kind of wild elation, as suddenly subsided, and he added, “Leave me, I must be alone for the few last hours of my mortal existence﻿—if indeed they are to be the last.” He spoke this with an inward shuddering, that was felt by his hearers. “In this apartment,” he continued, “I first drew breath, in this I must perhaps resign it﻿—would﻿—would I had never been born!”
 ===Chinese===
+
 恶魔双眼喷火破门而入，
 前来索取那亡者的魂灵。
 
-> 骚塞《伯克利老妇人》（“Old Woman of Berkeley”）
+——骚塞《伯克利老妇人》（Old Woman of Berkeley）
 
 直到将近正午时分，梅尔莫斯与蒙卡达才敢走近那扇门。两人轻轻叩了叩门，见里面无人应答，便迟疑着缓缓推门走了进去。屋里的情形与昨夜（或者说今晨）他们离开时一模一样：昏暗沉寂，百叶窗一扇也未曾打开，而漫游者似乎仍旧坐在椅上沉睡。
 

@@ -18,7 +18,7 @@ My last sentence may have led the reader to guess that I am indeed speaking of n
 ===Chinese===
 然而，在我将要讲的那个时候以后，每次我从台地的人行道上走过，总不免要纳闷：这一所所看似如此安宁的宅子，会不会都像某台发电机那样，正轻柔地、不着痕迹地孕育着庞大而可怖的力量——一如我曾在台地上首那一头最后一所宅子里所见正在运转的那样的力量，而那一所，你会说，是整排房子里最清静的一所。哪怕你一连整整一个夏日目不转睛地盯着它看，很可能你所能看见从它里头走出来的，也不过是早晨一位上了年纪的妇人——你会一猜便中她是这里的女管家——臂上挎着买菜的篮子，过一个钟头又走了回来。除了她以外，那一整天往往可以既无人进、也无人出。偶尔会有一位清瘦而精干的男子，顺着人行道快步走出来，但他出来绝非每日都有的事；事实上，每逢他露面的时候，他都打破了台地几乎人人遵守的惯例，因为他出现——倘若有所出现的话——总在晚上九点到十点之间。到了那个时辰，他有时会绕到我在纽瑟姆广场的家里，看看我是否在家、有没有心思过一忽儿聊聊。随后，为了透透空气、活动活动筋骨，他便到灯火通明、喧嚷热闹的街上大走一个钟头，到十点光景再折回来——仍是那样面色苍白、不带一点血色——于是便开始我们之间那些谈话，而那些谈话之于我，渐渐地生出了一种令人沉醉的吸引力。更少见的时候，我会在电话里提议由我上他那儿去坐坐：这事我不大做，因为我发现，只要他自己不出来，便意味着他正埋头于某项研究，而虽然他待我客气周到，我却一眼便看得出他恨不得我早点告辞，好去摆弄他的电池和那些组织切片，急切地追踪那些迄今从未进入过人类心智、被认为有丝毫实现可能的发现。
 
-我上面这一句话，大概已让读者猜到，我所讲的不是别人，正是那位隐居的、神秘的物理学家詹姆斯·霍顿爵士（Sir James Horton），随着他的辞世，一百条向那生命所从出的幽暗森林里半砍半辟出来的通路，都只得等着哪一位和他一般果敢的拓荒人，重新拿起那把迄今除他之外无人使得动的斧头，才能继续开通。世上恐怕再没有一个人，受惠于他的人类对他亏欠如此之多，而知之如此之少。他似乎完全独立于他所献身（诚然，那献身并无一丝爱的服侍）的那一族类：多年来，他孤身独处，蛰居在台地尽头的那所宅子里。在他眼里，男男女女就好比地质学家眼中的化石，是些供敲打、锤击、解剖、研考的东西，其目的不仅在于重构往古的世代，更在于为将来的构筑铺路。譬如众人皆知，他曾用刚宰杀的动物身上尚有生命的组织，拼造出一个造物来——以猿的脑、公牛的心、羊的甲状腺，等等凑合而成。此事我不能提供任何第一手的记述；诚然，霍顿曾对我略略说过一点，并在遗嘱里吩咐，他身故之后，将有关此事的几份备忘录寄交给我。然而在那只鼓鼓囊囊的信封上，却写着「1925 年 1 月方得启封」。他谈起这事时颇为有所保留，并且——我是这么觉得——略带几分悚然，那是在那造物完成之际所发生的种种怪事。显然，谈论这事使他颇为不快，也正因如此，我猜想他才把他那份记录到我手中的日子，定在当时看来还相当遥远的某一天。最后，作为这一番开场白的一点补充：战前最后那五年里，为了作伴，他除了自己家和我的家以外，几乎没有进过任何别家的门。我俩的交情始于学生时代，他始终不曾让它完全中断；但我看在那几年里，除了谈正经事务之外，他跟其余五六个人说过话。他早已从外科诊务中退了下来——在那行当里，他的技艺无人能及——如今更是彻底回避与同行们有任何些微的往来，他把他们看作既无胆识、又无起码学识的冬烘学究。偶尔他会写出一本划时代的小册子，像扔一根骨头给一条饿狗那样扔给他们，但大半时候，他全神沉溺于自己的研究之中，任他们在黑暗里独自摸索。他曾坦白告诉我，他喜欢和我谈这些题目，因为我对他那些题目一窍不通。要把他的理论、揣测和印证说得连外行人也一听就懂，反倒能叫他的思路理得更清楚。
+我上面这一句话，大概已让读者猜到，我所讲的不是别人，正是那位隐居的、神秘的物理学家詹姆斯·霍顿爵士（Sir James Horton），随着他的辞世，一百条向那生命所从出的幽暗森林里半砍半辟出来的通路，都只得等着哪一位和他一般果敢的拓荒人，重新拿起那把迄今除他之外无人使得动的斧头，才能继续开通。世上恐怕再没有一个人，人类对他亏欠如此之多，而知之如此之少。他似乎完全独立于他所献身（诚然，那献身并无一丝爱的服侍）的那一族类：多年来，他孤身独处，蛰居在台地尽头的那所宅子里。在他眼里，男男女女就好比地质学家眼中的化石，是些供敲打、锤击、解剖、研考的东西，其目的不仅在于重构往古的世代，更在于为将来的构筑铺路。譬如众人皆知，他曾用刚宰杀的动物身上尚有生命的组织，拼造出一个造物来——以猿的脑、公牛的心、羊的甲状腺，等等凑合而成。此事我不能提供任何第一手的记述；诚然，霍顿曾对我略略说过一点，并在遗嘱里吩咐，他身故之后，将有关此事的几份备忘录寄交给我。然而在那只鼓鼓囊囊的信封上，却写着「1925 年 1 月方得启封」。他谈起这事时颇为有所保留，并且——我是这么觉得——略带几分悚然，那是在那造物完成之际所发生的种种怪事。显然，谈论这事使他颇为不快，也正因如此，我猜想他才把他那份记录到我手中的日子，定在当时看来还相当遥远的某一天。最后，作为这一番开场白的一点补充：战前最后那五年里，为了作伴，他除了自己家和我的家以外，几乎没有进过任何别家的门。我俩的交情始于学生时代，他始终不曾让它完全中断；但我怀疑在那几年里，除了谈正经事务之外，他可曾跟超过五六个人说过话。他早已从外科诊务中退了下来——在那行当里，他的技艺无人能及——如今更是彻底回避与同行们有任何些微的往来，他把他们看作既无胆识、又无起码学识的冬烘学究。偶尔他会写出一本划时代的小册子，像扔一根骨头给一条饿狗那样扔给他们，但大半时候，他全神沉溺于自己的研究之中，任他们在黑暗里独自摸索。他曾坦白告诉我，他喜欢和我谈这些题目，因为我对他那些题目一窍不通。要把他的理论、揣测和印证说得连外行人也一听就懂，反倒能叫他的思路理得更清楚。
 
 ===Original===
 I well remember his coming in to see me on the evening of the 4th of August, 1914.
@@ -88,7 +88,7 @@ Certainly it was amazing to see that little piece of tissue still pulsating with
 “Yes, perhaps; but the brain’s tiresomely complicated in its connections and the joining up of the nerves, you know. Surgery will have to learn a lot before it fits new brains in. And the brain has got such a lot of functions. All thinking, all inventing seem to belong to it, though, as you have seen, the heart can get on quite well without it. But there are other functions of the brain I want to study first. I’ve been trying some experiments already.”
 
 ===Chinese===
-「当然，这样一个被割下来的器官，」他说，「要比它与其余器官协力合作时衰竭得快些，过一会儿我便要给它通上一点温和的电刺激。倘若我能让那只罩着它的玻璃钵，在消毒的空气里保持着青蛙体温的温度，我看不出它为什么不能一直活下去。养料——当然，还有喂它的问题。你可看得出这在外科上头打开了怎样一扇门？你想象一下，有一家铺子，玻璃柜里陈列着从死者身上取下的健康器官。比方说，有一个人死于肺炎。他的气一断，便该立刻加以解剖；当然，两肺是要毁掉的，因为里头满是肺炎球菌，可他的肝脏和消化器官多半是健康的。把它们取出来，搁在消毒的大气里，温度维持在 98.4 度，再把那肝脏，比方说，卖给另一个肝上长了癌的可怜虫。给他换上一只崭新、健康的肝，呃？」
+「当然，这样一个被割下来的器官，」他说，「要比它与其余器官协力合作时衰竭得快些，过一会儿我便要给它通上一点温和的电刺激。倘若我能让那只罩着它的玻璃钵，在消毒的空气里保持着青蛙体温的温度，我看不出它为什么不能一直活下去。养料——当然，还有喂它的问题。你可看得出这在外科上头打开了怎样一扇门？你想象一下，有一家铺子，玻璃柜里陈列着从死者身上取下的健康器官。比方说，有一个人死于肺炎。他的气一断，便该立刻加以解剖；当然，两肺是要毁掉的，因为里头满是肺炎球菌，可他的肝脏和消化器官多半是健康的。把它们取出来，搁在消毒的大气里，温度维持在华氏 98.4 度，再把那肝脏，比方说，卖给另一个肝上长了癌的可怜虫。给他换上一只崭新、健康的肝，呃？」
 
 「把一个死于心脏病的人的脑子，装到一个天生的白痴的头盖里？」我问。
 
@@ -154,13 +154,11 @@ He took me over to a table on which was standing an electric battery connected w
 
 「大约就是这一类的玩意儿，可以让我们听见脑子上的唱片了。」他说。
 
----
-
 ===Original===
 After this night my visits to Horton became far more common than they had hitherto been. Having once admitted me into the region of his strange explorations, he seemed to welcome me there. Partly, as he had said, it clarified his own thought to put it into simple language, partly, as he subsequently admitted, he was beginning to penetrate into such lonely fields of knowledge by paths so utterly untrodden, that even he, the most aloof and independent of mankind, wanted some human presence near him. Despite his utter indifference to the issues of the war—for, in his regard, issues far more crucial demanded his energies—he offered himself as surgeon to a London hospital for operations on the brain, and his services, naturally, were welcomed, for none brought knowledge or skill like his to such work. Occupied all day, he performed miracles of healing, with bold and dexterous excisions which none but he would have dared to attempt. He would operate, often successfully, for lesions that seemed certainly fatal, and all the time he was learning. He refused to accept any salary; he only asked, in cases where he had removed pieces of brain matter, to take these away, in order by further examination and dissection, to add to the knowledge and manipulative skill which he devoted to the wounded. He wrapped these morsels in sterilised lint, and took them back to the Terrace in a box, electrically heated to maintain the normal temperature of a man’s blood. His fragment might then, so he reasoned, keep some sort of independent life of its own, even as the severed heart of a frog had continued to beat for hours without connection with the rest of the body. Then for half the night he would continue to work on these sundered pieces of tissue scarcely dead, which his operations during the day had given him. Simultaneously, he was busy over the needle that must be of such infinite delicacy.
 
 ===Chinese===
-自那一夜之后，我到霍顿那里走动，比以前频繁得多了。他既已把我引进了他那一片奇异的探索之地，似乎便乐于我在那里头。一来，正如他自己所说，把想法化作浅显的话，反倒能使他自己的思路清楚起来；二来，他后来也承认，他正沿着一条条全然无人涉足过的小径，走进那样一些寂寥的知识荒原，以至于连他这般最是孤高、最是独立不倚的人，也觉得身边需要有个活人在场。尽管他对这场战争的种种结局漠不关心——因为在他看来，有远比这更要紧的得失正等着他去耗尽心力——他还是毛遂自荐，到伦敦一所医院里去做脑部手术的外科医生，而他的效力，自然是大受欢迎的，因为在这种工作上，没有人能带来像他那样的知识与技艺。他整日忙碌，做出了一桩桩近乎神迹的治愈，凭借大胆而灵巧的切除，那些除他之外无人敢一试的切除。他时常把那些看上去必死无疑的病患救活，而与此同时，他始终在学。他拒收任何报酬；他只要求，凡是切下了脑组织的病例，都让他把那些碎块带走，以便通过进一步的检查和解剖，增长他专用于伤者的那些知识与手术上的本事。他用消毒绒布把这些小块包起来，装进一只箱子里带回台地，箱子里通着电热，好维持人血的正常温度。他这么推论道：这样一来，他这小块组织，也许便能保有某种自身的、独立的生命，正如那从青蛙身上割下来的心，在与身体的其余部分断了联系之后，尚能继续跳动几个钟头一样。随后大半个夜里，他便继续在这些几乎尚未死透的、白天手术所获的离体组织上做工。与此同时，他还忙着那张非有无比的精微不可的唱针。
+自那一夜之后，我到霍顿那里走动，比以前频繁得多了。他既已把我引进了他那一片奇异的探索之地，似乎便乐于我在那里头。一来，正如他自己所说，把想法化作浅显的话，反倒能使他自己的思路清楚起来；二来，他后来也承认，他正沿着一条条全然无人涉足过的小径，走进那样一些寂寥的知识荒原，以至于连他这般最是孤高、最是独立不倚的人，也觉得身边需要有个活人在场。尽管他对这场战争的种种结局漠不关心——因为在他看来，有远比这更要紧的得失正等着他去耗尽心力——他还是毛遂自荐，到伦敦一所医院里去做脑部手术的外科医生，而他的效力，自然是大受欢迎的，因为在这种工作上，没有人能带来像他那样的知识与技艺。他整日忙碌，做出了一桩桩近乎神迹的治愈，凭借大胆而灵巧的切除，那些除他之外无人敢一试的切除。他时常把那些看上去必死无疑的病患救活，而与此同时，他始终在学。他拒收任何报酬；他只要求，凡是切下了脑组织的病例，都让他把那些碎块带走，以便通过进一步的检查和解剖，增长他专用于伤者的那些知识与手术上的本事。他用消毒绒布把这些小块包起来，装进一只箱子里带回台地，箱子里通着电热，好维持人血的正常温度。他这么推论道：这样一来，他这小块组织，也许便能保有某种自身的、独立的生命，正如那从青蛙身上割下来的心，在与身体的其余部分断了联系之后，尚能继续跳动几个钟头一样。随后大半个夜里，他便继续在这些几乎尚未死透的、白天手术所获的离体组织上做工。与此同时，他还忙着那根非有无比的精微不可的唱针。
 
 ===Original===
 One evening, fatigued with a long day’s work, I had just heard with a certain tremor of uneasy anticipation the whistles of warning which heralded an air-raid, when my telephone bell rang. My servants, according to custom, had already betaken themselves to the cellar, and I went to see what the summons was, determined in any case not to go out into the streets. I recognised Horton’s voice. “I want you at once,” he said.
@@ -368,11 +366,11 @@ When next, on my journey from the coal-cellar, I looked, two more pieces of bone
 ===Chinese===
 他早已打开了他的外科器械柜，从里头抽出两抽屉亮晃晃的钢器，搁在她身旁的地板上。我听见剪刀铰断她那长长的灰发时所发出的咯吱声；待我在炉边忙着生火、点火，又照霍顿的指点到食物间里去把那只油炉找来点上的时候，我看见他的柳叶刀已在裸露的皮肤上忙起来了。他在她头边搁了一瓶汽化的喷雾，用一盏酒精灯烘着，他一边做工，那嗤嗤作响的喷嘴便把一股洁净而芳香的气味送满空气之中。他不时抛出一两句吩咐。
 
-「把那盏拖着长电线的那盏电灯给我拿来，」他说，「我的光不够。你要是见不得，就别瞧我在做什么，因为你要是被瞧得发了晕，我可顾不上来照应你。」
+「把那盏拖着长电线的电灯给我拿来，」他说，「我的光不够。你要是见不得，就别瞧我在做什么，因为你要是被瞧得发了晕，我可顾不上来照应你。」
 
 我想，是对他手头所做的事那一种强烈的兴趣，压下了我本可能有的那一点不安，因为我毫不畏缩地从他的肩头后头看过去，一面把那盏灯移来移去，直到把它移到这样一个位置，使它的光柱直直地照进一个黑洞里去，那洞沿上还耷拉着一小片皮肤。他把钳子探了进去，待抽出来时，钳子上夹着一块血淋淋的骨头。
 
-「这就好了，」他说，「屋子也热起来了。可脉还没有一点。接着烧吧，等墙上的温度计指到一百度。」
+「这就好了，」他说，「屋子也热起来了。可脉还没有一点。接着烧吧，等墙上的温度计指到华氏一百度。」
 
 待我再一次从煤窖那边走回来一看，我先前所见取出的那块骨头旁边，又多了两块；不久我看看温度计，只见在油炉、熊熊的火和电暖炉的共同作用之下，我已把屋子烧到了他所要的温度。不久，他凝神盯着他施术之处，又一次去按她的脉。
 
@@ -396,7 +394,7 @@ Once again, in a far fiercer struggle, horror and the intensest curiosity strove
 He turned on the battery and with the movable light close beside him, brilliantly illuminating what he sought, he inserted the needle of the gramophone into the jagged aperture in her skull. For a few minutes, as he groped and explored there, there was silence, and then quite suddenly Mrs. Gabriel’s voice, clear and unmistakable and of the normal loudness of human speech, issued from the trumpet.
 
 ===Chinese===
-他这一说，那举世无双的外科的热忱便松懈了下来，叹一口气，耸一耸肩，他站起身，抹了一抹脸。忽然之间，那股火一样的急切又在他脸上燃了起来。「留声机！」他说，「那言语中枢就在我刚才动手术的地方旁边，丝毫未受损伤。老天爷，这是多么难得的机会。她活着的时候尽心伺候我，死了也要让她伺候我。而且我还可以用这第二只电池刺激那运动神经中枢（motor nerve-centres）。今夜我们也许能见到一桩新的奇迹。」
+他这一说，那位举世无双的外科医生的热忱便松懈了下来，叹一口气，耸一耸肩，他站起身，抹了一抹脸。忽然之间，那股火一样的急切又在他脸上燃了起来。「留声机！」他说，「那言语中枢就在我刚才动手术的地方旁边，丝毫未受损伤。老天爷，这是多么难得的机会。她活着的时候尽心伺候我，死了也要让她伺候我。而且我还可以用这第二只电池刺激那运动神经中枢（motor nerve-centres）。今夜我们也许能见到一桩新的奇迹。」
 
 我心中不禁涌起一阵恐惧。
 

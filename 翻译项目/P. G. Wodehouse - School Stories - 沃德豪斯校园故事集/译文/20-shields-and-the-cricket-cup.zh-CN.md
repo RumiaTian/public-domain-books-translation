@@ -246,6 +246,7 @@ It was here that Clephane courteously interfered. Substitutes, he pointed out, w
 Shortly afterwards Clephane made his century.
 
 ===Chinese===
+
 「可是，搞什么鬼，」蒂比特小爷说——（呜呼！）此君惯说粗话——「总不能叫罗伊斯和我该死的一直投个没完吧。」
 
 「恐怕非如此不可，」克莱芬说着，面带医生安抚犟脾性病人的和蔼神情，「当然啰，二位什么时候想投慢软球，随时请便。」
@@ -253,8 +254,6 @@ Shortly afterwards Clephane made his century.
 「哦，该死的！」蒂比特小爷说。
 
 不多时，克莱芬拿下了他的百分。
-
----
 
 ===Original===
 The match ended late on the following afternoon in a victory for Shields' by nine wickets, and the scene at the School Shop when Royce and Tibbit arrived to drown their sorrows and moisten their dry throats with ginger beer is said by eyewitnesses to have been something quite out of the common run.

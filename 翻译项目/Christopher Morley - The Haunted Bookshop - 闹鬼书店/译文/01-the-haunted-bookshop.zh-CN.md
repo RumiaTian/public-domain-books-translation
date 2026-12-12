@@ -24,12 +24,13 @@ It was about six o'clock of a cold November evening, with gusts of rain splatter
 He stumbled down the three steps that led into the dwelling of the muses, lowered his overcoat collar, and looked about.
 
 ===Chinese===
+
 > 家园帕纳索斯
 > R. and H. Mifflin
-> 爱书人欢迎！
+> 欢迎爱书人！
 > 本店闹鬼
 
-他跌跌撞撞地走下通往缪斯居所的三级台阶，竖起大衣领子，环顾四周。
+他跌跌撞撞地走下通往缪斯居所的三级台阶，翻下大衣领子，环顾四周。
 
 ===Original===
 It was very different from such bookstores as he had been accustomed to patronize. Two stories of the old house had been thrown into one: the lower space was divided into little alcoves; above, a gallery ran round the wall, which carried books to the ceiling. The air was heavy with the delightful fragrance of mellowed paper and leather surcharged with a strong bouquet of tobacco. In front of him he found a large placard in a frame:
@@ -48,19 +49,22 @@ It was very different from such bookstores as he had been accustomed to patroniz
 > Proprs.
 
 ===Chinese===
+
 > 请随意浏览。
 > 所有书籍均明码标价。
 > 若有疑问，您会在烟草最浓处找到店主。
 > 我们现金收书。
 > 我们有您想要的书，哪怕您自己还不知道想要什么。
 > 阅读机能的营养不良是件严重的事。让我们为您开处方。
-> 罗杰·米夫林与海伦·米夫林 启
+> 罗杰·米夫林与海伦·米夫林
+> 谨启
 
 ===Original===
 The shop had a warm and comfortable obscurity, a kind of drowsy dusk, stabbed here and there by bright cones of yellow light from green-shaded electrics. There was an all-pervasive drift of tobacco smoke, which eddied and fumed under the glass lamp shades. Passing down a narrow aisle between the alcoves the visitor noticed that some of the compartments were wholly in darkness; in others where lamps were glowing he could see a table and chairs. In one corner, under a sign lettered "Essays," an elderly gentleman was reading, with a face of fanatical ecstasy illumined by the sharp glare of electricity; but there was no wreath of smoke about him so the newcomer concluded he was not the proprietor.
 
 ===Chinese===
-店里有一种温暖而舒适的昏暗，一种令人昏昏欲睡的暮色，被一盏盏带绿色灯罩的电灯投射出的明亮黄色光锥刺破。空气中弥漫着无处不在的烟草烟雾，在玻璃灯罩下缭绕翻腾。当访客穿过隔间之间的狭窄过道时，注意到有些隔间完全笼罩在黑暗中；在另一些亮着灯的隔间里，他可以看到桌椅。在一个角落里，一位标着“散文”字样的牌子下方，一位老绅士正在阅读，狂热而陶醉的面庞被刺眼的电光照亮；但他周围没有烟圈，因此新来者断定他不是店主。
+
+店里有一种温暖而舒适的昏暗，一种令人昏昏欲睡的暮色，被一盏盏带绿色灯罩的电灯投射出的明亮黄色光锥刺破。空气中弥漫着无处不在的烟草烟雾，在玻璃灯罩下缭绕翻腾。当访客穿过隔间之间的狭窄过道时，注意到有些隔间完全笼罩在黑暗中；在另一些亮着灯的隔间里，他可以看到桌椅。在一个角落里，一块标着“散文”字样的牌子下方，一位老绅士正在阅读，狂热而陶醉的面庞被刺眼的电光照亮；但他周围没有烟圈，因此新来者断定他不是店主。
 
 ===Original===
 As the young man approached the back of the shop the general effect became more and more fantastic. On some skylight far overhead he could hear the rain drumming; but otherwise the place was completely silent, peopled only (so it seemed) by the gurgitating whorls of smoke and the bright profile of the essay reader. It seemed like a secret fane, some shrine of curious rites, and the young man's throat was tightened by a stricture which was half agitation and half tobacco. Towering above him into the gloom were shelves and shelves of books, darkling toward the roof. He saw a table with a cylinder of brown paper and twine, evidently where purchases might be wrapped; but there was no sign of an attendant.
@@ -190,7 +194,8 @@ The little bookseller was standing up now, and his visitor watched him with ming
 "You are open in the evenings?"
 
 ===Chinese===
-“首先需要的是培养一种悲悯之心。世界印刷书籍已有四百五十年，然而火药仍然有着更广泛的流通。没关系！印刷油墨才是更强大的炸药：它会获胜。是的，我这里有几本好书。世界上真正重要的书大约只有三万种。我想其中约五千种是用英语写的，还有五千种被翻译成了其他语言。”
+
+“首先需要的是培养一种悲悯之心。世界印刷书籍已有四百五十年，然而火药仍然有着更广泛的流通。没关系！印刷油墨才是更强大的炸药：它会获胜。是的，我这里有几本好书。世界上真正重要的书大约只有三万种。我想其中约五千种是用英语写的，还有五千种已有译本。”
 
 “您晚上也开门吗？”
 
@@ -214,7 +219,8 @@ A bit of a fanatic himself, thought the customer, but a very entertaining one. "
 As he neared the front of the shop, Mr. Mifflin switched on a cluster of lights that hung high up, and the young man found himself beside a large bulletin board covered with clippings, announcements, circulars, and little notices written on cards in a small neat script. The following caught his eye:
 
 ===Chinese===
-当他快走到书店前部时，米夫林先生打开了一组悬挂在高处的灯，年轻人发现自己正站在一块贴满剪报、通告、传讯和用小而整洁的字体写在卡片上的小通知的大布告牌旁边。下面这条吸引了他的目光：
+
+当他快走到书店前部时，米夫林先生打开了一组悬挂在高处的灯，年轻人发现自己正站在一块贴满剪报、通告、传单和用小而整洁的字体写在卡片上的小通知的大布告牌旁边。下面这条吸引了他的目光：
 
 ===Original===
 > ℞
@@ -386,7 +392,8 @@ The psychology of the art and mystery of advertising rests upon tact, an instinc
 "Is it possible, sir," he began, in lucid Johnsonian, "that you can concoct so delicious an entrée in so few minutes? You are not hoaxing me? There is no secret passage between Gissing Street and the laboratories of the Ritz?"
 
 ===Chinese===
-“这可能吗，先生，”他用清晰的约翰逊式语言开始说道，“您能在这么短的时间内炮制出如此美味的主菜？您不是在愚弄我吧？吉辛街和丽兹酒店的厨房之间该不会有什么秘密通道吧？”
+
+“这可能吗，先生，”他用清晰的约翰逊式语言开始说道，“您能在这么短的时间内炮制出如此美味的主菜？您不是在愚弄我吧？吉辛街和丽兹酒店的实验室之间该不会有什么秘密通道吧？”
 
 ===Original===
 "Ah, you should taste Mrs. Mifflin's cooking!" said the bookseller. "I am only an amateur, who dabbles in the craft during her absence. She is on a visit to her cousin in Boston. She becomes, quite justifiably, weary of the tobacco of this establishment, and once or twice a year it does her good to breathe the pure serene of Beacon Hill. During her absence it is my privilege to inquire into the ritual of housekeeping. I find it very sedative after the incessant excitement and speculation of the shop."
@@ -422,9 +429,10 @@ The psychology of the art and mystery of advertising rests upon tact, an instinc
 "What?" cried Mifflin, in agitation, "you have not heard of Samuel Butler, the author of *The Way of All Flesh*? My dear young man, whoever permits himself to die before he has read that book, and also Erewhon, has deliberately forfeited his chances of paradise. For paradise in the world to come is uncertain, but there is indeed a heaven on this earth, a heaven which we inhabit when we read a good book. Pour yourself another glass of wine, and permit me—"
 
 ===Chinese===
+
 “谢谢，”吉尔伯特说。“那位与这道菜同名的管家是谁？”
 
-“什么？”米夫林激动地叫道，“您没听说过塞缪尔·巴特勒，《众生之路》（*The Way of All Flesh*）的作者？我亲爱的年轻人，任何人在读完那本书以及《乌有乡》（*Erewhon*）之前就死去，都是故意放弃了进入天堂的机会。因为来世的天堂是不确定的，但人间确实有一个天堂，那就是我们读一本好书时所居之处。再给自己倒一杯酒，请允许我——”
+“什么？”米夫林激动地叫道，“您没听说过塞缪尔·巴特勒，《众生之路》（*The Way of All Flesh*）的作者？我亲爱的年轻人，任何人在读完那本书以及《埃瑞璜》（*Erewhon*）之前就死去，都是故意放弃了进入天堂的机会。因为来世的天堂是不确定的，但人间确实有一个天堂，那就是我们读一本好书时所居之处。再给自己倒一杯酒，请允许我——”
 
 ===Original===
 (Here followed an enthusiastic development of the perverse philosophy of Samuel Butler, which, in deference to my readers, I omit. Mr. Gilbert took notes of the conversation in his pocketbook, and I am pleased to say that his heart was moved to a realization of his iniquity, for he was observed at the Public Library a few days later asking for a copy of *The Way of All Flesh*. After inquiring at four libraries, and finding all copies of the book in circulation, he was compelled to buy one. He never regretted doing so.)
@@ -442,11 +450,13 @@ The psychology of the art and mystery of advertising rests upon tact, an instinc
 > It saves trouble
 
 ===Chinese===
+
 “但我忘了自己作为主人的责任了，”米夫林说。“我们的甜点有苹果酱、姜饼和咖啡。”他迅速地清走了桌上的空盘，端上了第二道菜。
 
 “我一直在注意橱柜上方的警示，”吉尔伯特说。“希望今晚您能让我帮帮您？”他指着挂在厨房门附近的一张卡片。上面写着：
 
-> 请务必在饭后立即洗碗
+> 务必养成习惯
+> 饭后立即洗碗
 > 以免留下麻烦
 
 ===Original===
@@ -515,7 +525,8 @@ When one views a stubborn fact from a new angle, it is amazing how all its conto
 "If you are really interested in bookselling you should come here some evening to a meeting of the Corn Cob Club. Once a month a number of booksellers gather here and we discuss matters of bookish concern over corncobs and cider. We have all sorts and conditions of booksellers: one is a fanatic on the subject of libraries. He thinks that every public library should be dynamited. Another thinks that moving pictures will destroy the book trade. What rot! Surely everything that arouses people's minds, that makes them alert and questioning, increases their appetite for books."
 
 ===Chinese===
-“如果您真的对书籍销售感兴趣，您应该找个晚上来参加玉米芯俱乐部（Corn Cob Club）的聚会。每月一次，许多书商聚集在这里，我们一边抽着玉米芯烟斗，喝着苹果酒，一边讨论与书籍相关的事情。我们这里有各种各样的书商：一个是图书馆问题上的狂热分子。他认为每个公共图书馆都应该被炸掉。另一个认为电影会摧毁图书业。真是胡说！任何能激发人们思想、让他们保持警觉和质疑的东西，都会增加他们对书籍的胃口。”
+
+“如果您真的对书籍销售感兴趣，您应该找个晚上来参加玉米芯烟斗俱乐部（Corn Cob Club）的聚会。每月一次，许多书商聚集在这里，我们一边抽着玉米芯烟斗，喝着苹果酒，一边讨论与书籍相关的事情。我们这里有各种各样的书商：一个是图书馆问题上的狂热分子。他认为每个公共图书馆都应该被炸掉。另一个认为电影会摧毁图书业。真是胡说！任何能激发人们思想、让他们保持警觉和质疑的东西，都会增加他们对书籍的胃口。”
 
 ===Original===
 "The life of a bookseller is very demoralizing to the intellect," he went on after a pause. "He is surrounded by innumerable books; he cannot possibly read them all; he dips into one and picks up a scrap from another. His mind gradually fills itself with miscellaneous flotsam, with superficial opinions, with a thousand half-knowledges. Almost unconsciously he begins to rate literature according to what people ask for. He begins to wonder whether Ralph Waldo Trine isn't really greater than Ralph Waldo Emerson, whether J. M. Chapple isn't as big a man as J. M. Barrie. That way lies intellectual suicide."
@@ -559,7 +570,8 @@ When one views a stubborn fact from a new angle, it is amazing how all its conto
 "I read in an ad the other day—perhaps you wrote that, too?" said the bookseller, "that the Elgin watch had won the war. However, Mr. Chapman has long been one of my best customers. He heard about the Corn Cob Club, and though of course he is not a bookseller he begged to come to our meetings. We were glad to have him do so, and he has entered into our discussions with great zeal. Often he has offered many a shrewd comment. He has grown so enthusiastic about the bookseller's way of life that the other day he wrote to me about his daughter (he is a widower). She has been attending a fashionable girls' school where, he says, they have filled her head with absurd, wasteful, snobbish notions. He says she has no more idea of the usefulness and beauty of life than a Pomeranian dog. Instead of sending her to college, he has asked me if Mrs. Mifflin and I will take her in here to learn to sell books. He wants her to think she is earning her keep, and is going to pay me privately for the privilege of having her live here. He thinks that being surrounded by books will put some sense in her head. I am rather nervous about the experiment, but it is a compliment to the shop, isn't it?"
 
 ===Chinese===
-“我前几天在一则广告里读到——也许也是您写的？”书商说，“说埃尔金手表赢得了战争。不过，查普曼先生长期以来一直是我最好的顾客之一。他听说了玉米芯俱乐部，尽管他当然不是书商，却恳求来参加我们的聚会。我们很高兴他能这样做，他非常热忱地参与我们的讨论。他常常提出许多精辟的见解。他对书商的生活方式变得如此着迷，以至于前几天他写信跟我谈起他的女儿（他是鳏夫）。她说，她一直就读于一所时髦的女子学校，他说学校给她灌输了荒谬、浪费、势利的观念。他说她对生活的用处和美好还不如一只波美拉尼亚狗有概念。他没有送她上大学，而是问我是否愿意让他女儿米夫林太太和我收留她，在这里学习卖书。他想让她以为自己是在自食其力，并打算私下付钱给我，作为让她住在这里的特权。他认为被书籍包围会让她脑子里有点正经想法。我对这个实验相当紧张，但这对书店来说是一种恭维，不是吗？”
+
+“我前几天在一则广告里读到——也许也是您写的？”书商说，“说埃尔金手表赢得了战争。不过，查普曼先生长期以来一直是我最好的顾客之一。他听说了玉米芯烟斗俱乐部，尽管他当然不是书商，却恳求来参加我们的聚会。我们很高兴他能这样做，他非常热忱地参与我们的讨论。他常常提出许多精辟的见解。他对书商的生活方式变得如此着迷，以至于前几天他写信跟我谈起他的女儿（他是鳏夫）。她一直就读于一所时髦的女子学校，他说学校给她灌输了荒谬、浪费、势利的观念。他说她对生活的用处和美好还不如一只波美拉尼亚狗有概念。他没有送她上大学，而是问我，米夫林太太和我是否愿意收留她，在这里学习卖书。他想让她以为自己是在自食其力，并打算私下付钱给我，作为让她住在这里的特权。他认为被书籍包围会让她脑子里有点正经想法。我对这个实验相当紧张，但这对书店来说是一种恭维，不是吗？”
 
 ===Original===
 "Ye gods," cried Gilbert, "what advertising copy that would make!"
@@ -581,6 +593,7 @@ At this point the bell in the shop rang, and Mifflin jumped up. "This part of th
 As he passed out, Gilbert saw Roger Mifflin engaged in argument with a bearded man who looked like a college professor. "Carlyle's Oliver Cromwell?" he was saying. "Yes, indeed! Right over here! Hullo, that's odd! It was here."
 
 ===Chinese===
+
 “好吧，关于那位年轻女士的事请保密，”书商说。“我不想让你们所有这些小伙子都跑来打扰她的心神。如果她爱上了这店里的某个人，那只能是约瑟夫·康拉德（Joseph Conrad）或约翰·济慈（John Keats）！”
 
-当吉尔伯特走出去时，他看到罗杰·米夫林正与一个胡须男人争论，那人看起来像个大学教授。“卡莱尔的《克伦威尔》（Carlyle's Oliver Cromwell）？”他正在说。“是的，确实！就在这边！咦，真奇怪！它*原本*在这儿的。”
+当吉尔伯特走出去时，他看到罗杰·米夫林正与一个留胡子的男人争论，那人看起来像个大学教授。“卡莱尔的《克伦威尔》（Carlyle's Oliver Cromwell）？”他正在说。“是的，确实！就在这边！咦，真奇怪！它*原本*在这儿的。”

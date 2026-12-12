@@ -340,7 +340,7 @@ This sally provoked in Peyrol an austere smile. “No! No!” he protested sober
 “Here you go again, hinting at something crooked like that fellow with big epaulettes at the Port Office that seemed to be longing to put me under arrest just because I brought a prize from the Indian Ocean, eight thousand miles, dodging clear of every Englishman that came in my way, which was more perhaps than he could have done. I have my gunner’s warrant signed by Citizen Renaud, a *chef d’escadre*. It wasn’t given me for twirling my thumbs or hiding in the cable tier when the enemy was about. There were on board our ships some patriots that weren’t above doing that sort of thing, I can tell you. But republic or no republic, that kind wasn’t likely to get a gunner’s warrant.”
 
 ===Chinese===
-“你又来了，影射什么不干不净的勾当，就跟港口办事处那个肩上扛着大肩章的家伙一个腔调——那人只因我从印度洋八千里之外押回一艘战利船，一路上躲过了每一个拦我去路的英国人，就恨不得把我扣押起来，这一手也许连他自己都未必使得出来呢。我手里可有公民雷诺——一位*chef d'escadre*（分舰队长）——亲笔签署的炮长委任状。那可不是因为我无所事事地捻着手指头玩，或是因为敌当前时我躲在缆绳舱（cable tier）里，才赏给我的。我可以告诉你，咱们舰船上倒也有些所谓的‘爱国者’，干这种勾当并不觉得有失身份。可不管是共和国也罢、不是共和国也罢，那种人是断然拿不到炮长委任状的。”
+“你又来了，影射什么不干不净的勾当，就跟港口办事处那个肩上扛着大肩章的家伙一个腔调——那人只因我从印度洋八千英里之外押回一艘战利船，一路上躲过了每一个拦我去路的英国人，就恨不得把我扣押起来，这一手也许连他自己都未必使得出来呢。我手里可有公民雷诺——一位*chef d'escadre*（分舰队长）——亲笔签署的炮长委任状。那可不是因为我无所事事地捻着手指头玩，或是因为大敌当前时我躲在缆绳舱（cable tier）里，才赏给我的。我可以告诉你，咱们舰船上倒也有些所谓的‘爱国者’，干这种勾当并不觉得有失身份。可不管是共和国也罢、不是共和国也罢，那种人是断然拿不到炮长委任状的。”
 
 ===Original===
 “That’s all right,” said Réal, with his eyes fixed on the English ship, the head of which was swung to the northward now.﻿ ﻿… “Look, she seems to have lost her way at last,” he remarked parenthetically to Peyrol, who also glanced that way and nodded.﻿ ﻿… “That’s all right. But it’s on record that you managed in a very short time to get very thick with a lot of patriots ashore. Section leaders. Terrorists.﻿ ﻿…”
@@ -376,7 +376,7 @@ The lieutenant looked round in surprise. “What do you know about a republican 
 “I have heard of and seen more gods than you could ever dream of in a long night’s sleep, in every corner of the earth, in the very heart of forests, which is an inconceivable thing. Figures, stones, sticks. There must be something in the idea.﻿ ﻿… And what I meant,” he continued in a resentful tone, “is that their republican god, which is neither stick nor stone, but seems to be some kind of lubber, has never given us seamen a chief like that one the soldiers have got ashore.”
 
 ===Chinese===
-“我听说过的、见过的神仙，比你一夜长梦里所能梦见的还要多——在天下每一个角落，甚至密林的最深处都有，这是难以想象的事。神像、石头、木棍。这信仰里头想必总有点道理。……而我的意思是，”他带着怨愤的口气接着说道，“他们那位共和派的上帝，既非木棍也非石头，倒像是个不知所谓的笨汉（lubber），从不肯给我们水手一个像岸上那些士兵所拥有的那样的首领。”
+“我听说过的、见过的神仙，比你一夜长梦里所能梦见的还要多——在天下每一个角落，甚至密林的最深处都有，这是难以想象的事。神像、石头、木棍。这信仰里头想必总有点道理。……而我的意思是，”他带着怨愤的口气接着说道，“他们那位共和派的上帝，既非木棍也非石头，倒像是个不知所谓的旱鸭子（lubber），从不肯给我们水手一个像岸上那些士兵所拥有的那样的首领。”
 
 ===Original===
 Lieutenant Réal looked at Peyrol with unsmiling attention, then remarked quietly, “Well, the god of the aristocrats is coming back again, and it looks as if he were bringing an emperor along with him. You’ve heard something of that, you people in the farmhouse? Haven’t you?”

@@ -4,19 +4,22 @@
 Miriam ran upstairs narrowly ahead of her thoughts. In the small enclosure of her room they surged about her, gathering power from the familiar objects silently waiting to share her astounded contemplation of the fresh material. She swept joyfully about the room ducking and doubling to avoid arrest until she should have discovered some engrossing occupation. But in the instant’s pause at each eagerly opened drawer and cupboard, her mind threw up images. It was useless. There was no escape up here. Pelted from within and without, she paused in laughter with clasped restraining hands … the rest of the evening must be spent with people … the nearest; the Baileys; she would go down into the dining-room and be charming with the Baileys until tomorrow’s busy thoughtless hours were in sight. Halfway downstairs she remembered that the forms waiting below, for so long unnoticed and unpondered, might be surprised, perhaps affronted by her sudden interested reappearance. She rushed on. She could break through that barrier. Mrs. Bailey’s quiet withholding dignity would end in delight over a shared gay acknowledgment that her house was looking up.
 
 ===Chinese===
-米丽亚姆（Miriam）跑上楼去，堪堪赶在思绪前头一步。在她房间小小的四壁之内，思绪在她周身翻涌，从那些熟悉的物件里积攒着力量——它们默默静候，要同她一起惊愕地端详这份新鲜的素材。她欢快地在屋里兜来转去，闪转腾挪，躲避着“拘捕”，直到找出某件能让她全神贯注的事来做。可每回急急拉开一个抽屉、一扇柜门的那一瞬停顿里，脑子里总会翻出种种影像。没用的。在这楼上无处可逃。里里外外的念头如雹子般砸下来，她停住脚，笑着，双手交握着约束自己……今晚余下的时光得跟人一起度过……跟最近的人；贝利一家（the Baileys）；她要下楼去饭厅，跟贝利一家（Mrs. Bailey 贝利太太）亲亲热热地待着，一直待到望得见明天那些忙碌而无暇多想的时辰。下到楼梯一半，她想起楼下那些身影——这么久以来无人留意、无人惦念——说不定会被她突然带着兴致的重现惊着，甚至会觉得受了冒犯。她径直往下冲。她能冲破那道藩篱。贝利太太那种静静保持距离的矜持，终归会化作欢欣，化作两人心照不宣、快快活活的一声承认：她的宅子正在好转。
+
+米丽亚姆（Miriam）跑上楼去，堪堪赶在思绪前头一步。在她房间小小的四壁之内，思绪在她周身翻涌，从那些熟悉的物件里积攒着力量——它们默默静候，要同她一起惊愕地端详这份新鲜的素材。她欢快地在屋里兜来转去，闪转腾挪，躲避着「拘捕」，直到找出某件能让她全神贯注的事来做。可每回急急拉开一个抽屉、一扇柜门的那一瞬停顿里，脑子里总会翻出种种影像。没用的。在这楼上无处可逃。里里外外的念头如雹子般砸下来，她停住脚，笑着，双手交握着约束自己……今晚余下的时光得跟人一起度过……跟最近的人；贝利一家（the Baileys）；她要下楼去饭厅，跟贝利一家（Mrs. Bailey 贝利太太）亲亲热热地待着，一直待到望得见明天那些忙碌而无暇多想的时辰。下到楼梯一半，她想起楼下那些身影——这么久以来无人留意、无人惦念——说不定会被她突然带着兴致的重现惊着，甚至会觉得受了冒犯。她径直往下冲。她能冲破那道藩篱。贝利太太那种静静保持距离的矜持，终归会化作欢欣，化作两人心照不宣、快快活活的一声承认：她的宅子正在好转。
 
 ===Original===
 She opened the dining-room door, facing in advance the family gathered at needlework under the gaslight, an island group in the waste of dreary increasing shabbiness … she would ask some question, apologising for disturbing them. The room seemed empty; the gas was turned dismally low. Only one light was on, the once new, drearily hopeful incandescent burner. Its broken mantle shed a ghastly bluish-white glare over the dead fern in the centre of the table and left the further parts of the room in obscurity. But there was someone there; a man, sitting perched on the sofa-head, and beyond him someone sitting on the sofa. She came forward into silence. They made no movement; boarders, people she did not know, stupefied by their endurance of the dreariness of the room. She crossed to the fireside and stood looking at the clock-face. The clock was not going. “Are you wanting the real Greenwich, Miss Henderson?” She turned, ashamed of her mean revival of interest in a world from which she had turned away, to observe the woman who had found possible a friendly relationship with Mr. Gunner. “Oh yes I *do*,” she answered hurriedly, carefully avoiding the meeting of eyes that would call forth his numb clucking laughter. But she was looking into the eyes of Mrs. Bailey. … Sitting tucked neatly into the sofa corner, with clasped hands, her shabbiness veiled by the dim light, she appeared to be smiling a faraway welcome from a face that shone rounded and rosy in the gloom. She was neither vexed nor pleased. She was far away, and Mr. Gunner went on conducting the interview. He was speaking again, with his watch in his hand. He, having evidently become a sort of intimate of the Baileys, was of course despising her for her aloofness during the bad period. She paid no heed to his words, remaining engrossed in Mrs. Bailey’s curious still manner, her strange unwonted air of having no part in what was going on.
 
 ===Chinese===
-她推开饭厅的门，预先便面对好煤气灯下聚着做针线的这一家人，茫茫一片愈演愈烈的寒酸荒凉中的一座小岛……她要问上一句话，为搅扰他们道个歉。屋里似乎是空的；煤气灯拧得惨淡地低。只亮着一盏灯，那盏曾经崭新、曾叫人凄凄地生出指望的白炽灯。它破碎的纱罩把一片惨白发蓝的光泼在桌子中央那盆枯死的蕨草上，把屋子更远处的角落留在昏暗里。可那边有人；一个男人，高踞在沙发头上，他那边更远处，沙发上还坐着一个人。她向前走进一片沉寂。他们一动不动；寄宿客，她不认识的人，被他们对这屋子凄凉的长期忍受弄木了。她踱到炉边，站着看那座钟的钟面。钟停了。“您是在对标准格林尼治时间（Greenwich）吗，亨德森小姐？”她转过身，为自己卑俗地重新对一个早已背转身去的世界生出兴趣而惭愧，同时打量这位居然同冈纳先生（Mr. Gunner）处得来的女人。“哦，是的，我*就是*。”她慌忙答道，小心避开目光相接——那会引出他那种木然咯咯的笑。可她望进去的，是贝利太太的眼睛。……贝利太太端端正正窝在沙发角落里，双手交握，一身寒酸被幽暗的灯光掩住，一张脸在昏昧中圆润泛红地发着亮，仿佛正从那里绽出一个遥远的、欢迎的笑。她不恼，也不喜。她离得很远很远，而冈纳先生继续主持着这场会晤。他又开口了，手里捏着表。他既已俨然成了贝利家的一个自己人，自然要为她在艰难时期的那份疏远而鄙夷她。她没去听他的话，只顾琢磨贝利太太那奇异的安静姿态，那副仿佛与眼前进行的一切全不相干的陌生神气。
+
+她推开饭厅的门，预先便面对好煤气灯下聚着做针线的这一家人，茫茫一片愈演愈烈的寒酸荒凉中的一座小岛……她要问上一句话，为搅扰他们道个歉。屋里似乎是空的；煤气灯拧得惨淡地低。只亮着一盏灯，那盏曾经崭新、曾叫人凄凄地生出指望的白炽灯。它破碎的纱罩把一片惨白发蓝的光泼在桌子中央那盆枯死的蕨草上，把屋子更远处的角落留在昏暗里。可那边有人；一个男人，高踞在沙发头上，他那边更远处，沙发上还坐着一个人。她向前走进一片沉寂。他们一动不动；寄宿客，她不认识的人，被他们对这屋子凄凉的长期忍受弄木了。她踱到炉边，站着看那座钟的钟面。钟停了。「您是在对标准格林尼治时间（Greenwich）吗，亨德森小姐？」她转过身，为自己卑俗地重新对一个早已背转身去的世界生出兴趣而惭愧，同时打量这位居然同冈纳先生（Mr. Gunner）处得来的女人。「哦，是的，我*就是*。」她慌忙答道，小心避开目光相接——那会引出他那种木然咯咯的笑。可她望进去的，是贝利太太的眼睛。……贝利太太端端正正窝在沙发角落里，双手交握，一身寒酸被幽暗的灯光掩住，一张脸在昏昧中圆润泛红地发着亮，仿佛正从那里绽出一个遥远的、欢迎的笑。她不恼，也不喜。她离得很远很远，而冈纳先生继续主持着这场会晤。他又开口了，手里捏着表。他既已俨然成了贝利家的一个自己人，自然要为她在艰难时期的那份疏远而鄙夷她。她没去听他的话，只顾琢磨贝利太太那奇异的安静姿态，那副仿佛与眼前进行的一切全不相干的陌生神气。
 
 ===Original===
 She sought about for some question to justify her presence and perhaps break the spell, and recovered a memory of the kind of enquiry used by boarders to sustain their times of association with Mrs. Bailey. In reply to her announcement that she had come down to ask the best way of getting to Covent Garden early in the morning Mrs. Bailey sat forward as if for conversation. The spell was partly broken, but Miriam hardly recognised the smooth dreamy voice in which Mrs. Bailey echoed the question, and moved about the room enlarging on her imaginary enterprise, struggling against the humiliation of being aware of Mr. Gunner’s watchfulness, trying to recover the mood in which she had come down and to drive the message of its gaiety through Mrs. Bailey’s detachment. She found herself at the end of her tirade, standing once more facing the group on the sofa; startled by their united appearance of kindly, smiling, patient, almost patronising tolerance. Lurking behind it was some kind of amusement. She had been an awkward fool, rushing in, seeing nothing. They had been discussing business together, the eternal difficulties of the house. Mr. Gunner was behind it all now, intimate and helpful and she had come selfishly in, interrupting. Mrs. Bailey had the right to display indifference to her assumption that anything she chose to present should receive her undivided attention; and she had not displayed indifference. If Mr. Gunner had not been there she would have been her old self. There they sat, together, frustrating her. Angered by the pressure of her desire for reinstatement she crashed against their quietly smiling resistance. “Have I been interrupting you?”
 
 ===Chinese===
-她搜肠刮肚，想找一个能证明自己在场有理、或许还能破掉这道符咒的问题，终于记起寄宿客们与贝利太太应酬时用来撑住场面的那类问话。她宣布自己是下来问一大早去科文特花园（Covent Garden）怎么走最合适，闻言贝利太太坐直了身子，仿佛要攀谈。符咒破了一半，可贝利太太回问那句话时声音平滑如梦，米丽亚姆几乎认不出来；她在屋里走动着，把那桩想象中的营生越说越大，一面挣扎着抵御自知被冈纳先生盯着的羞辱，一面想找回下楼时的心境，想把那心境里的欢快之意透过贝利太太的淡漠传过去。一套话说完，她发现自己又站到了沙发上那一组人跟前；被他们齐齐一副和蔼、含笑、耐心、近乎屈尊的宽容模样吓了一跳。那宽容后面还潜藏着一丝取乐。她一直是个冒失的傻子，一头闯进来，什么也没看见。他们方才正一起谈正事，谈这宅子永远的老大难。如今冈纳先生成了这一切的主心骨，又亲近又得力，而她自私地闯进来，打断了他们。贝利太太尽可以摆出冷淡，回敬她那份“凡她选中要说的事都该得到全副注意力”的自以为是；而她并没有摆出冷淡。要是冈纳先生不在场，她本还是老样子的。他们俩就坐在那儿，联手挫着她。复位的渴望压得她心头火起，她一头撞在他们静静含笑的抵抗上。“我打搅你们了吧？”
+
+她搜肠刮肚，想找一个能证明自己在场有理、或许还能破掉这道符咒的问题，终于记起寄宿客们与贝利太太应酬时用来撑住场面的那类问话。她宣布自己是下来问一大早去科文特花园（Covent Garden）怎么走最合适，闻言贝利太太坐直了身子，仿佛要攀谈。符咒破了一半，可贝利太太回问那句话时声音平滑如梦，米丽亚姆几乎认不出来；她在屋里走动着，把那桩想象中的营生越说越大，一面挣扎着抵御自知被冈纳先生盯着的羞辱，一面想找回下楼时的心境，想把那心境里的欢快之意透过贝利太太的淡漠传过去。一套话说完，她发现自己又站到了沙发上那一组人跟前；被他们齐齐一副和蔼、含笑、耐心、近乎屈尊的宽容模样吓了一跳。那宽容后面还潜藏着一丝取乐。她一直是个冒失的傻子，一头闯进来，什么也没看见。他们方才正一起谈正事，谈这宅子永远的老大难。如今冈纳先生成了这一切的主心骨，又亲近又得力，而她自私地闯进来，打断了他们。贝利太太尽可以摆出冷淡，回敬她那份「凡她选中要说的事都该得到全副注意力」的自以为是；而她并没有摆出冷淡。要是冈纳先生不在场，她本还是老样子的。他们俩就坐在那儿，联手挫着她。复位的渴望压得她心头火起，她一头撞在他们静静含笑的抵抗上。「我打搅你们了吧？」
 
 ===Original===
 “No, young lady; certainly not,” said Mrs. Bailey in her usual manner, brushing at her skirt.
@@ -28,25 +31,28 @@ Mr. Gunner smiled serenely back at her. There was something extraordinary in suc
 “No,” he said gently. “I was only trying to demonstrate to Mrs. Bailey the binomial theorem.”
 
 ===Chinese===
-“没有，姑娘；当然没有。”贝利太太用她惯常的做派说，掸了掸裙子。
 
-“我看是打搅了。”米丽亚姆执拗地含笑道。
+「没有，姑娘；当然没有。」贝利太太用她惯常的做派说，掸了掸裙子。
+
+「我看是打搅了。」米丽亚姆执拗地含笑道。
 
 冈纳先生安详地朝她微笑。这样的笑出自他，实在不寻常。他那一股蠢兮兮的打趣劲儿还在，可那后面藏着一种谦和的自信。
 
-“没有，”他温和地说，“我不过是在试着给贝利太太演示二项式定理。”
+「没有，」他温和地说，「我不过是在试着给贝利太太演示二项式定理。」
 
 ===Original===
 They did not want her to go away. The room was freely hers. She moved away from them, wandering about in it. It was full, just beyond the veil of its hushed desolation, of bright light; thronging with scenes ranged in her memory. All the people in them were away somewhere living their lives; they had come out of lives into the strange, lifeless, suspended atmosphere of the house. She had felt that they were nothing but a part of its suspension, that behind their extraordinary secretive talkative openness there was nothing, no personal interest or wonder, no personality, only frozen wary secretiveness. And they had *lives* and had gone back into them or forward to them. Perhaps Mrs. Bailey and Mr. Gunner had always realised this … always seen them as people with other lives, not ghosts, frozen before they came, or unfortunates coming inevitably to this house rather than to any other, to pass on, frozen for life, by their very passage through its atmosphere. … There had been the Canadians and the foreigners, unconscious of the atmosphere; free and active in it. Perhaps because they really went to Covent Garden and Petticoat Lane and Saint Paul’s. … There’s not many stays ’ere long; them as stays, stays always. A man writing; pleased with making a single phrase stand for a description of a third-rate boardinghouse, not seeing that it turned him into a third-rate boardinghouse. … Stays always; *always*. But that meant *boarders*; perhaps only those boarders who did nothing at all but live in the house, waiting for their food; “human odds and ends” … literary talk, the need for phrases.
 
 ===Chinese===
-他们并不想让她走开。这间屋子随她自在。她从他们身边走开，在屋里信步游荡。就在那层静默萧瑟的薄纱后面，屋里满是亮光；挤满了在她记忆里依次排开的种种场景。场景里那些人都在别处过着自己的日子；他们是从各自的生活里走出来，落进这宅子奇异、无生气、凝滞的氛围中的。她一向觉得，他们不过是这份凝滞的一部分；在他们那种奇异的、藏头露尾却又喋喋不休的坦率背后，什么也没有——没有个人的兴味或好奇，没有个性，只有冻住了的、警惕的讳莫如深。而他们是有*生活*的，已经退回那生活里去，或者朝它走去了。也许贝利太太和冈纳先生一直明白这一点……一向把他们看作另有生活的人，而非鬼魂——不是还没来就已冻僵的鬼魂，也不是命中注定偏要投进这所宅子（而不是任何别处）的不幸者，一穿行过这里的氛围，便因这一番穿行而被终生冻僵。……也曾有过加拿大人和外国人，对这氛围浑然不觉；在它中间自由自在、生龙活虎。也许因为他们真的去科文特花园、去衬裙巷（Petticoat Lane）、去圣保罗大教堂。……“在这儿长待的人不多；待下来的，就待一辈子。”一个写作的男人；得意于让单独一个短语就顶得上一所三流寄宿舍的全套描写，却看不出这短语把他自己也变成了三流寄宿舍。……待一辈子；*一辈子*。可那说的是“寄宿客”；也许只指那些全然无所事事、光是住在宅子里等饭吃的寄宿客；“人类的残零碎屑”……文人清谈，对漂亮句子的渴求。
+
+他们并不想让她走开。这间屋子随她自在。她从他们身边走开，在屋里信步游荡。就在那层静默萧瑟的薄纱后面，屋里满是亮光；挤满了在她记忆里依次排开的种种场景。场景里那些人都在别处过着自己的日子；他们是从各自的生活里走出来，落进这宅子奇异、无生气、凝滞的氛围中的。她一向觉得，他们不过是这份凝滞的一部分；在他们那种奇异的、藏头露尾却又喋喋不休的坦率背后，什么也没有——没有个人的兴味或好奇，没有个性，只有冻住了的、警惕的讳莫如深。而他们是有*生活*的，已经退回那生活里去，或者朝它走去了。也许贝利太太和冈纳先生一直明白这一点……一向把他们看作另有生活的人，而非鬼魂——不是还没来就已冻僵的鬼魂，也不是命中注定偏要投进这所宅子（而不是任何别处）的不幸者，一穿行过这里的氛围，便因这一番穿行而被终生冻僵。……也曾有过加拿大人和外国人，对这氛围浑然不觉；在它中间自由自在、生龙活虎。也许因为他们真的去科文特花园、去衬裙巷（Petticoat Lane）、去圣保罗大教堂。……「在这儿长待的人不多；待下来的，就待一辈子。」一个写作的男人；得意于让单独一个短语就顶得上一所三流寄宿舍的全套描写，却看不出这短语把他自己也变成了三流寄宿舍。……待一辈子；*一辈子*。可那说的是「寄宿客」；也许只指那些全然无所事事、光是住在宅子里等饭吃的寄宿客；「人类的残零碎屑」……文人清谈，对漂亮句子的渴求。
 
 ===Original===
 These afterthoughts always came, answering the man’s phrase; but they had not prevented his description from coming up always now together with any thoughts about the house. There was a truth in it, but not anything of the whole truth. It was like a photograph … it made you *see* the slatternly servant and the house and the dreadful looking people going in and out. Clever phrases that make you see things by a deliberate arrangement, leave an impression that is false to life. But men do see life in this way, disposing of things and rushing on with their talk; they think like that, all their thoughts false to life; everything neatly described in single phrases that are not true. Starting with a false statement they go on piling up their books. That man never saw how extraordinary it was that there should be *anybody*, waiting for *anything*. But why did their clever phrases keep on coming up in one’s mind?
 
 ===Chinese===
-这些事后追想总会应声而至，回应着那男人的短语；却没能拦住他的描写，从此一有关于这宅子的念头，它便一同浮上来。这里面有几分真实，却远远算不上全部真相。它像一张照片……它叫你*看见*那个邋遢的女仆、那宅子、那些面目阴沉进进出出的人。用刻意编排叫你“看见”事物的聪明句子，留下的是失真于生活的印象。可男人们就是这样看待生活的：把万事打发掉，谈话一路狂奔；他们那样思考，一切念头都失真于生活；一切都被并非真相的单个短语收拾得整整齐齐。从一个虚假的命题出发，他们接着堆起一本又一本书。那人从未想过，居然会“有谁”在“等着什么”，这件事本身有多不寻常。可为什么他们那些聪明句子偏要在人脑子里一再冒出来呢？
+
+这些事后追想总会应声而至，回应着那男人的短语；却没能拦住他的描写，从此一有关于这宅子的念头，它便一同浮上来。这里面有几分真实，却远远算不上全部真相。它像一张照片……它叫你*看见*那个邋遢的女仆、那宅子、那些面目阴沉进进出出的人。用刻意编排叫你「看见」事物的聪明句子，留下的是失真于生活的印象。可男人们就是这样看待生活的：把万事打发掉，谈话一路狂奔；他们那样思考，一切念头都失真于生活；一切都被并非真相的单个短语收拾得整整齐齐。从一个虚假的命题出发，他们接着堆起一本又一本书。那人从未想过，居然会「有谁」在「等着什么」，这件事本身有多不寻常。可为什么他们那些聪明句子偏要在人脑子里一再冒出来呢？
 
 ===Original===
 Smitten suddenly when she stood still to face her question, by a sense of the silence of the room, she recognised that they were not waiting at all for her to make a party there. They wanted to go on with their talk. They had not merely been sitting there in council at the heart of the gloom because the arrival of new boarders was beginning to lift it. They had sat like that many times before. They were grouped together between her and her old standing in the house, and not only they, but life, going, at this moment, on and on. They did not know, life did not know, what she was going to prove. They did not know why she had come down. She could not go back again without driving home her proof. It was here the remainder of the evening must be passed, standing on guard before its earlier part, strung by it to an animation that would satisfy Mrs. Bailey and restore to herself the place she had held in the house at the time when her life there had not been a shapeless going on and on. The shapelessness had gone on too long. Mrs. Bailey had been aware of it, even in her estrangement. But she could be made to feel that she had been mistaken. Looked back upon now, the interval showed bright with things that would appear to Mrs. Bailey as right and wonderful life; they were wonderful now, linked up with the wonder of this evening, and could be discussed with her, now that it was again miraculously certain they were not all there was.
@@ -64,22 +70,25 @@ Mrs. Bailey was pleading for indulgence of her failure to cover and distribute t
 “All sorts of people are staying up to see it; I suppose one ought,” Miriam said cheerfully. She could go upstairs and think about the comet. She went away, smiling back her response to Mrs. Bailey’s awakening smile.
 
 ===Chinese===
-可冈纳先生还坐在那儿，木然高踞，挡着路。从前，他厌恶她，那厌恶里既有敌意又有某种藏着的畏惧，本来正可把他赶开。可如今他岿然不动；而且感觉不到——或者出于某种缘故自以为感觉不到——丝毫敌意。也许他和贝利太太一起议论过她。这个念头叫人无法忍受，她朝沙发走去，抱着孤注一掷的决心，要亲亲热热地在贝利太太身边坐下，然后不管三七二十一想个法子开口，谈出个终究能把他送走的样子来。“来了一颗新彗星。”她没头没脑地说。两人一齐抬起脸来看她，两张脸上都是一种和气的、蒙着纱的、不约而同的耐心。贝利太太挂着微笑，似乎就要开口；却又靠回椅背，恢复了那副如梦的沉静，因为冈纳先生正喜滋滋地掏出小本子说：
 
-“您把他的姓名住址给我，我们就尽早寻个机会去登门拜访。”
+可冈纳先生还坐在那儿，木然高踞，挡着路。从前，他厌恶她，那厌恶里既有敌意又有某种藏着的畏惧，本来正可把他赶开。可如今他岿然不动；而且感觉不到——或者出于某种缘故自以为感觉不到——丝毫敌意。也许他和贝利太太一起议论过她。这个念头叫人无法忍受，她朝沙发走去，抱着孤注一掷的决心，要亲亲热热地在贝利太太身边坐下，然后不管三七二十一想个法子开口，谈出个终究能把他送走的样子来。「来了一颗新彗星。」她没头没脑地说。两人一齐抬起脸来看她，两张脸上都是一种和气的、蒙着纱的、不约而同的耐心。贝利太太挂着微笑，似乎就要开口；却又靠回椅背，恢复了那副如梦的沉静，因为冈纳先生正喜滋滋地掏出小本子说：
+
+「您把他的姓名住址给我，我们就尽早寻个机会去登门拜访。」
 
 贝利太太这是在恳请大家包涵——她没能照平常那样把这笑话接住、匀开分给众人。可她已经备好了姿态，要坐下来促膝长谈。而他偏要留下，得着她的默许，纹丝不动，用他那百发百中的窃笑横扫他们的谈话，无人呵斥。
 
-“形形色色的人都熬夜等着看它呢；我想咱们也该看看。”米丽亚姆快活地说。她可以上楼去想彗星的事了。她走开时，含笑回应了贝利太太苏醒过来的微笑。
+「形形色色的人都熬夜等着看它呢；我想咱们也该看看。」米丽亚姆快活地说。她可以上楼去想彗星的事了。她走开时，含笑回应了贝利太太苏醒过来的微笑。
+
 ===Original===
 Her starlit window suggested the many watchers. Perhaps he would be watching? But if he had seen no papers on the way from Russia he might not have heard of it. It would be something to mention tomorrow. But then one would have to confess that one had not watched. She opened her window and looked out. It was a warm night; but perhaps this was not the right part of the sky. The sky looked intelligent. She sat in front of the window. Very soon now it would not be too early to light the gas and go to bed.
 
 No one had ever seen a comet rushing through space. There was nothing to look for. Only people who knew the whole map of the sky would recognise the presence of the comet. … But there was a sort of calming joy in watching even a small piece of a sky that others were watching too; it was one’s own sky because one was a human being. Knowing of the sky and even very ignorantly a little of the things that made its effects, gave the most quiet sense of being human; and a sense of other human beings, not as separate disturbing personalities, but as sky-watchers. … “Looking at the stars one feels the infinite pettiness of mundane affairs. I am perpetually astonished by the misapplication of the term *infinite*. How, for instance, can one thing be said to be infinitely smaller than another?” He had always objected only to the inaccuracy, not to the dreary-weary sentiment. Sic transit. Almost everyone, even people who liked looking at the night-sky seemed to feel that, in the end. How do they get this kind of impression? If the stars are sublime, why should the earth be therefore petty? It is part of a sublime system. If the earth is to be called petty, then the stars must be called petty too. They may not even be inhabited. Perhaps they mean the movement of the vast system going on forever, while men die. The indestructibility of matter. But if matter is indestructible, it is not what the people who use the phrase mean by *matter*. If matter is not conscious, man is more than matter. If a small, no matter how small, conscious thing is called petty in comparison with big no matter how big unconscious things, everything is made a question of size, which is absurd. But all these people think that consciousness dies. …
 
 ===Chinese===
+
 她那扇星光满溢的窗，让人想到许许多多观星的人。也许他也在观望？可要是他从俄国来的路上没见到报纸，他也许还没听说呢。这倒可以是明天的一句谈资。可那样一来，就得承认自己没有看。她推开窗，向外望去。这是个暖夜；可也许这边不是天空恰当的方位。天空看上去一副通晓事理的样子。她在窗前坐下。很快，点起煤气灯上床睡觉就不算太早了。
 
-谁也不曾亲眼见过一颗彗星冲过太空。没有什么可找的。只有把整幅天图烂熟于心的人，才认得出彗星的到来。……可望着别人也在望的一片天空，哪怕只一小片，也有一种叫人心安的欢喜；那是人自己的天空，因为人是人。知道天空，甚至懵懵懂懂略知一点造成天象的种种缘由，便给人一种最安静的做人的感觉；也给人对旁人的感觉——不是一个个分开的、扰人的个性，而是同为望天的人。……“仰望星辰，便觉尘世万事之无穷渺小。‘无穷’一词的滥用，常令我讶异不已。譬如说，一物怎能被称作比另一物‘无穷地’更小？”他从来只非难这不精确，而不非难那又倦又乏的感伤。于是逝去（Sic transit）。几乎人人，连喜欢望夜空的人，到头来似乎都有这种感觉。他们这种印象是从哪儿来的呢？倘若星辰是崇高的，地球凭什么就因此渺小？它本是一个崇高体系的一部分。倘若地球要被称作渺小，那星辰也必须被称作渺小。它们上面说不定根本无人居住。也许他们的意思是：那浩大体系运行不息，而人终有一死。物质的不可毁灭。可物质若是不可毁灭的，那它就不是说这话的人所谓的“物质”。物质若没有意识，人就不止是物质。一样小小的、不管多小的有意识之物，若要拿来同巨大的、不管多大的无意识之物比较而被称为渺小，那就把一切变成大小问题，荒唐之至。可这些人全都认为意识会死。……
+谁也不曾亲眼见过一颗彗星冲过太空。没有什么可找的。只有把整幅天图烂熟于心的人，才认得出彗星的到来。……可望着别人也在望的一片天空，哪怕只一小片，也有一种叫人心安的欢喜；那是人自己的天空，因为人是人。知道天空，甚至懵懵懂懂略知一点造成天象的种种缘由，便给人一种最安静的做人的感觉；也给人对旁人的感觉——不是一个个分开的、扰人的个性，而是同为望天的人。……「仰望星辰，便觉尘世万事之无穷渺小。『无穷』一词的滥用，常令我讶异不已。譬如说，一物怎能被称作比另一物『无穷地』更小？」他从来只非难这不精确，而不非难那又倦又乏的感伤。于是逝去（Sic transit）。几乎人人，连喜欢望夜空的人，到头来似乎都有这种感觉。他们这种印象是从哪儿来的呢？倘若星辰是崇高的，地球凭什么就因此渺小？它本是一个崇高体系的一部分。倘若地球要被称作渺小，那星辰也必须被称作渺小。它们上面说不定根本无人居住。也许他们的意思是：那浩大体系运行不息，而人终有一死。物质的不可毁灭。可物质若是不可毁灭的，那它就不是说这话的人所谓的「物质」。物质若没有意识，人就不止是物质。一样小小的、不管多小的有意识之物，若要拿来同巨大的、不管多大的无意识之物比较而被称为渺小，那就把一切变成大小问题，荒唐之至。可这些人全都认为意识会死。……
 
 ===Original===
 The quiet forgotten sky was there again; intelligent, blotting out unanswered questions, silently reaching down into the life that rose faintly in her to meet it, the strange mysterious life, far away below all interference, and always the same.
@@ -116,13 +125,15 @@ But the miracle gleams only for a moment, and the personal life, no longer threa
 The hour had been such a surprising success because of a smattering of *knowledge*: until the moment when he had said I have always from the first been interested in philosophy. Then knowing that the fascinating thing was philosophy and being ignorant of philosophy, brought the certainty of being unable to keep pace. … Philosophy had come, the strange nameless thread in the books that were not novels, with its terrible known name at last and disappeared in the same moment forever away into the lives of people who were free to study. … But if, without knowing it, one had been for so long interested in a subject, surely it gave a sort of right? Perhaps he would go on talking about philosophy without asking questions. No matter what failure lay ahead, it might be possible, even if the lessons lasted only a little while, to find out all he knew about philosophy. It was a privilege, another of those extraordinary privileges coming suddenly and unexpectedly in strange places, books or people knowing all about things one had already become involved in without knowing when or why, people interested and attracted by a response that at first revealed no differences, so that they all in turn took one to be like themselves, and looking at life in their way. It made a relationship that was as false as it was true. What they were, they were permanently; always true to the same things. Why being so different, was one privileged to meet them? There must be some explanation. There was something that for a while attracted all kinds of utterly different people, men and women—and then something that repelled them, some sudden revelation of opposition, or absolute difference, making one appear to have been playing a part. Insincere and fickle.
 
 ===Chinese===
-那一小时之所以出乎意料地成功，靠的是一星半点的“学识”：直到他说出“我从一开始就一直对哲学极感兴趣”的那一刻为止。随后，知道那迷人的东西是哲学、而自己对哲学一无所知，便带来了必定追不上趟的把握。……哲学来了，那些非小说的书里那根奇异的无名线缕，终于有了它那个可怕的名字，又在同一瞬间永远消失，进了那些有闲治学的人们的生活里去。……可倘若一个人不知不觉间早已对一个题目浸淫许久，这总该给出某种权利吧？也许他会一直谈哲学而不发问。不管前面等着怎样的失败，兴许还有可能——哪怕课只上短短一阵——把他知道的哲学统统探出来。这是一种特权，又一种那种奇异的特权，在古怪的地方突然不期而至：一些书、一些人，对你在不知何时、不知何故就已卷入的东西无所不知；他们被一种起初显不出任何歧异的回应引起兴趣、受了吸引，于是挨个把你当成同他们一样的人，用他们的眼光看生活。这就结成了一种既真又假的关系。他们是什么人，就永远是什么人；永远忠于同样的事物。既然如此不同，为何又有幸遇见他们？必定有个解释。有某种东西，能在一时之间吸引形形色色截然不同的人，男男女女——然后又有某种东西把他们推开：某种对立的、或绝对差异的突然显露，叫人显得像一直在做戏。不真诚，而且善变。
+
+那一小时之所以出乎意料地成功，靠的是一星半点的「学识」：直到他说出「我从一开始就一直对哲学极感兴趣」的那一刻为止。随后，知道那迷人的东西是哲学、而自己对哲学一无所知，便带来了必定追不上趟的把握。……哲学来了，那些非小说的书里那根奇异的无名线缕，终于有了它那个可怕的名字，又在同一瞬间永远消失，进了那些有闲治学的人们的生活里去。……可倘若一个人不知不觉间早已对一个题目浸淫许久，这总该给出某种权利吧？也许他会一直谈哲学而不发问。不管前面等着怎样的失败，兴许还有可能——哪怕课只上短短一阵——把他知道的哲学统统探出来。这是一种特权，又一种那种奇异的特权，在古怪的地方突然不期而至：一些书、一些人，对你在不知何时、不知何故就已卷入的东西无所不知；他们被一种起初显不出任何歧异的回应引起兴趣、受了吸引，于是挨个把你当成同他们一样的人，用他们的眼光看生活。这就结成了一种既真又假的关系。他们是什么人，就永远是什么人；永远忠于同样的事物。既然如此不同，为何又有幸遇见他们？必定有个解释。有某种东西，能在一时之间吸引形形色色截然不同的人，男男女女——然后又有某种东西把他们推开：某种对立的、或绝对差异的突然显露，叫人显得像一直在做戏。不真诚，而且善变。
 
 ===Original===
 What is fickleness? He is fickle, people say, with a wise smile. But one always knows quite well why people go away, and why one goes oneself. Not having the sense of fickleness probably means that one is fickle. There is something behind the accusation and the maddening smile with which it is always made, that makes you say thank heaven. People who are not what they call fickle, but always the same, are always, in the midst of their bland security, depressed about life in general, and have “a poor opinion of humanity.” “Humanity does not change,” they say. It is the same as it was in the beginning is now and ever shall be. *Oooo.* And now to Godthefather … and they find even their steadfast relationships *dull*. They are the people who talk about “ordinary everyday life” and approve of “far horizons” and desert islands and the other side of the moon, as if they were real and wonderful and life was not. If they went there it would be the same to them; they would be just the same there; but something in the way their lives are arranged prevents them from ever suddenly meeting Mr. Shatov. They meet only each other. The men make sly horrible jokes together … the Greeks had only one wife; they called it monotony.
 
 ===Chinese===
-什么叫善变？“他呀，善变。”人们说，还带着高明的微笑。可人心里一向清清楚楚，人们为什么走开，自己又为什么走开。没有善变的自觉，多半恰恰意味着善变。那指控，还有说这话时那副叫人发疯的微笑背后，藏着某种东西，叫你说一声谢天谢地。那些并非他们所谓善变、而是始终如一的人，总是在他们温吞的安稳之中，对生活大体抱着沮丧，而且“对人类评价不高”。“人类是不会变的，”他们说。一如太初，如今亦然，永无穷尽。*噢——。*而今归于天父……他们连自己那些坚定不移的关系都觉得*乏味*。他们就是那些谈论“寻常日子”、赞赏“遥远的地平线”、荒岛和月亮背面的人，仿佛那些是真的、是奇妙的，而生活不是。他们若真到了那儿，对他们来说也是一样；他们在那儿还是老样子；只是他们生活的安排方式，使他们永远不可能突然遇见沙托夫先生（Mr. Shatov）。他们只彼此相见。男人们凑在一起讲些阴损可怕的笑话……希腊人只娶一个老婆；他们管这叫单调（monotony，与“一夫一妻制”monogamy 谐音的俏皮话）。
+
+什么叫善变？「他呀，善变。」人们说，还带着高明的微笑。可人心里一向清清楚楚，人们为什么走开，自己又为什么走开。没有善变的自觉，多半恰恰意味着善变。那指控，还有说这话时那副叫人发疯的微笑背后，藏着某种东西，叫你说一声谢天谢地。那些并非他们所谓善变、而是始终如一的人，总是在他们温吞的安稳之中，对生活大体抱着沮丧，而且「对人类评价不高」。「人类是不会变的，」他们说。一如太初，如今亦然，永无穷尽。*噢——。*而今归于天父……他们连自己那些坚定不移的关系都觉得*乏味*。他们就是那些谈论「寻常日子」、赞赏「遥远的地平线」、荒岛和月亮背面的人，仿佛那些是真的、是奇妙的，而生活不是。他们若真到了那儿，对他们来说也是一样；他们在那儿还是老样子；只是他们生活的安排方式，使他们永远不可能突然遇见沙托夫先生（Mr. Shatov）。他们只彼此相见。男人们凑在一起讲些阴损可怕的笑话……希腊人只娶一个老婆；他们管这叫单调（monotony，与「一夫一妻制」monogamy 谐音的俏皮话）。
 
 ===Original===
 … But I find my daily round at Wimpole Street dull. No, not dull; wrong in some way. I did not choose it; I was forced into it. I chose it; there was something there; but it has gone. If it had not gone I should never have found other things. “But you would have found something else my child.” No. I am glad it has gone. I see now what I have escaped. “But you would have developed differently and not got out of touch. People don’t if they are always together.” But that is just the dreadful thing. … Cléo de Mérode going back sometimes, with just one woman friend, to the little cabarets. … Intense sympathy with that means that one is a sort of adventuress … the Queen can never ride on an omnibus.
@@ -132,11 +143,12 @@ Why does being free give a feeling of meanness? Being able to begin all over aga
 No, just at the moment you are most sure that everything is over forever, it comes again, and you cannot believe it ever disappeared. But with the little feeling of meanness; towards the people you have left and towards the new people. If you have ever failed anybody, you have no right to speak to anyone else. All these years I ought never to have spoken to anybody. “If I have shrunk unequal from one contest the joy I find in all the rest becomes mean and cowardly. I should hate myself if I then made my other friends my asylum.” Emerson would have hated me. But he thinks evil people are necessary. How is one to know whether one is really evil? Suppose one is. The Catholics believe that even the people in hell have a little relaxation now and again. Lewes said it is the relief from pain that gives you the illusion of bliss. It was cruel when she was dying; but if it is true where is the difference? Perhaps in being mean enough to take relief you don’t deserve. Can anyone be thoroughly happy and thoroughly evil?
 
 ===Chinese===
-……可我觉得温波尔街（Wimpole Street）的日常轨道乏味。不，不是乏味；是哪点不对。我没有选择它；我是被逼进去的。我选择了它；那里头原有点什么；可它走了。若不是它走了，我永远不会找到别的东西。“可你会找到别的呀，我的孩子。”不。它走了，我高兴。如今我看得清自己逃脱了什么。“可你会长成另一个样子，不会失了联络。人只要总在一起，就不会疏远。”可那正是可怕之处。……克莱奥·德·梅罗德（Cléo de Mérode）偶尔带着仅有的一个女友，回到那些小卡巴莱去。……对这件事的深切同情，意味着一个人多少算个冒险的女人……女王永远坐不了公共马车。
+
+……可我觉得温波尔街（Wimpole Street）的日常轨道乏味。不，不是乏味；是哪点不对。我没有选择它；我是被逼进去的。我选择了它；那里头原有点什么；可它走了。若不是它走了，我永远不会找到别的东西。「可你会找到别的呀，我的孩子。」不。它走了，我高兴。如今我看得清自己逃脱了什么。「可你会长成另一个样子，不会失了联络。人只要总在一起，就不会疏远。」可那正是可怕之处。……克莱奥·德·梅罗德（Cléo de Mérode）偶尔带着仅有的一个女友，回到那些小卡巴莱去。……对这件事的深切同情，意味着一个人多少算个冒险的女人……女王永远坐不了公共马车。
 
 为什么自由会给人卑劣之感？能够随时从头再来，永远无人识得；对做不到的人怀着几分怜悯又几分轻蔑；随后快活起来，把他们忘掉。可这自由四周有一圈痛苦，他们从不知道。唯有凭保持自由的痛苦，人才能让整个世界时时刻刻围在自己身边。……可它也会消散。……
 
-不，正当你最确信一切都永远完结的时刻，它又回来了，你没法相信它竟消失过。可带着那一点卑劣之感；对离开的人，也对新来的人。你若辜负过什么人，就再无权利同别人说话。这些年来，我本不该同任何人说话。“如果我在一场角逐中自知不敌而退缩，那么我在其余一切中寻得的欢欣便成了卑劣与怯懦。倘若那时我再把别的朋友当作我的避难所，我该恨我自己。”爱默生（Emerson）会恨我的。可他认为恶人是必要的。人怎么知道自己究竟恶不恶呢？就算恶吧。天主教徒相信，连地狱里的人也能不时得到一点宽解。刘易斯（Lewes）说过，是痛苦的解除给了你极乐的错觉。她垂死之时，这话显得残忍；可若它是真的，差别又在哪里？也许差别在于：卑劣到去领受你不配领受的宽解。人能不能既彻底快活又彻底邪恶？
+不，正当你最确信一切都永远完结的时刻，它又回来了，你没法相信它竟消失过。可带着那一点卑劣之感；对离开的人，也对新来的人。你若辜负过什么人，就再无权利同别人说话。这些年来，我本不该同任何人说话。「如果我在一场角逐中自知不敌而退缩，那么我在其余一切中寻得的欢欣便成了卑劣与怯懦。倘若那时我再把别的朋友当作我的避难所，我该恨我自己。」爱默生（Emerson）会恨我的。可他认为恶人是必要的。人怎么知道自己究竟恶不恶呢？就算恶吧。天主教徒相信，连地狱里的人也能不时得到一点宽解。刘易斯（Lewes）说过，是痛苦的解除给了你极乐的错觉。她垂死之时，这话显得残忍；可若它是真的，差别又在哪里？也许差别在于：卑劣到去领受你不配领受的宽解。人能不能既彻底快活又彻底邪恶？
 
 ===Original===
 Botheration. Some clue had been missed. There was something incomplete in the thought that had come just now and seemed so convincing. She turned back and faced the self that had said one ought to meet everything in life with one’s eyes on the sky. It had flashed in and out, between her thoughts. Now it seemed alien. Other thoughts were coming up, the thoughts and calculations she had not meant to make, but they rushed forward, and there was something extraordinary behind them, something that was part of the sky, of her own particular sky as she knew it. She had the right to make them, having been driven away from turning them into social charm for the dining-room. Once more she turned busily to the sky, thrusting back her thoughts; but it was just the flat sky of everyday, part of London; with nothing particular to say.
@@ -144,7 +156,8 @@ Botheration. Some clue had been missed. There was something incomplete in the th
 Thinking it over up here, alone in the universe, could not hurt the facts. Tomorrow there would be more facts. That could not be helped, unless one died in the night or the house were burned down. Facing the empty sky, sitting between it and the empty stillness of the house she felt she was beaten; too tired now to struggle against the tide of reflections she had fled downstairs to avoid. …
 
 ===Chinese===
-真讨厌。有哪条线索漏掉了。方才那个念头似乎那样令人信服，其中却有未尽之处。她回过身，直面那个曾经说过“人应当眼睛望着天空去迎接生活里一切”的自己。它曾在她的思绪间闪烁进出。如今它显得陌生了。别的念头正涌上来，那些她本不打算做的盘算，可它们蜂拥而来，它们后面有某种不寻常的东西，某种属于天空、属于她自知的那片专属天空的东西。她有权做这些盘算，因为她已被赶离了把它们化作饭厅应酬资本的路。她再次忙着转向天空，把思绪推回去；可那只是平平的日常天空，伦敦的一部分；没有什么特别要说。
+
+真讨厌。有哪条线索漏掉了。方才那个念头似乎那样令人信服，其中却有未尽之处。她回过身，直面那个曾经说过「人应当眼睛望着天空去迎接生活里一切」的自己。它曾在她的思绪间闪烁进出。如今它显得陌生了。别的念头正涌上来，那些她本不打算做的盘算，可它们蜂拥而来，它们后面有某种不寻常的东西，某种属于天空、属于她自知的那片专属天空的东西。她有权做这些盘算，因为她已被赶离了把它们化作饭厅应酬资本的路。她再次忙着转向天空，把思绪推回去；可那只是平平的日常天空，伦敦的一部分；没有什么特别要说。
 
 在这楼上把事情想清楚，独自一人面对宇宙，伤不到事实分毫。明天会有更多的事实。那无可奈何，除非夜里死去，或者宅子烧个精光。面对空空的天空，坐在它和宅子空空的寂静之间，她觉得自己被打败了；此刻太累了，挣扎不动那股她下了楼想要避开、却终于逃不开的思虑的潮水。……
 
@@ -156,18 +169,18 @@ The trial would bring exposure. Reading and discussion would reveal ignorance of
 The hour of sitting accepted as a student, talking easily, the right phrases remembering themselves in French and German, would not come again; the sudden outbreak of happiness after mentioning Renan … *how* had she suddenly known that he made the Old Testament like a newspaper? **Parfaitement*; j’ai toujours été fort intéressé dans la philosophie*. After reading so long ago, not understanding at the time and knowing she would only remember, without words, something that had come from the pages. Perhaps that was how students learned; reading and getting only a general impression and finding thoughts and words years afterwards; but then how did they pass examinations?
 
 ===Chinese===
+
 就在今天早上——仿佛已是几天前了——走进温波尔街的门厅，假期还萦绕周身，宅子里的些微变化，声声问候，忙忙碌碌的欢快，万象更新的感觉，这一切终结于那个可怕的、恍然大悟的时刻：又要在碘仿的气味里过上一年；明白了假期什么也没能改变；这种生活里没有任何东西能兑现假期的许诺；只有那些环行逼近的琐碎事务，远看无影无形，此刻全数到场，一眼望尽，可怕地许诺着填满她的日子，分给她的只剩疲惫的夜晚。打开行装，晒过太阳、带着夏天气味、乡野气味的衣裳的魔法，房间里的新开始，去 ABC 茶馆（A.B.C.）坐一趟，去大英博物馆（British Museum）走一遭，一切就又会死掉。坦斯利街（Tansley Street）毫无变化；饭厅门缝里望进去，罗德金先生（Mr. Rodkin）和他的报纸，冈纳先生对着空空的炉格坐着，无所等待；曼恩太太（Mrs. Mann）站在炉前地毯上，等着把什么事辩解过去，看着西西（Sissie）和贝利太太收拾桌子，那张端正的大孩子脸上凝着一副笑；凯佩尔先生（Mr. Keppel）迈着优雅微跛的步子踱出屋来，视而不见地径自上楼，一身寒酸的、梦一般的灰衣裳，腰背笔直，仿佛走在平地上。多耽了太久的一刻，贝利太太在门厅里，她那兴奋的、共谋者般的笑，一面转达罗德金先生的朋友和上课的事，仿佛什么都没变，仿佛人仍旧随传随到、尽可同这宅子应酬；听到拒绝时，她那微笑着的、精打细算的沮丧；她对罗德金先生的呼吁；他心不在焉、关节僵直地捏着报纸走进门厅，他那亮眼睛的、干巴巴的笑，他那像律师一样咯咯笑着的一口咬定：课是他答应下的，不能叫沙托夫（Shatov）失望；那层疑心——贝利太太之所以一拖再拖，是怕失去一位殷实的新客，一位由她唯一体面的寄宿客引进的重要人物；那种糟糕之感——自己又被缠住、又被拴回这破产宅子的穷于应付与欺瞒里；徒劳无用；那份确信——照那描述，这位新客之所以留得住，全凭他一时的无知与无助；那桩恼人的念头——他正等在楼上客厅里，处在一种无端兴起的兴致与期待之中；罗德金先生做完介绍便抽身而去，那份不负责任的、看客式的得意洋洋，而那个穿深色长礼服的小个子身影，独自立在无火的房间里冰冷的煤气灯光下，还保持着谦恭俯就的姿势；向那个克制等待的身影解释时的那份轻松愉快——解释说，没有学历资格，人不可能教授自己的母语；他抬起头来，那苍白、微颤而坚决的五官有种异样的温柔，开阔的前额一片孩子气的坦荡，明亮、温和、谦抑的眼睛，一种熟悉的、英俊的、陌生的好意，在浓黑头发的高拱与尖尖的黑色法国式短须之间闪出光来；随着那温厚深沉的嗓音响起，冰冷房间的光线都变了；那寥寥几句斟酌得当、奋力挣出的话；学问；那种外国人带来的奇异感觉——相识相知，却没有法国人的讥诮，也没有德国人和斯堪的纳维亚人的粗俗气，带来一种正在受审的自觉，却又无须负责。……
 
 这场审判将带来败露。阅读和讨论会暴露她对英国文学的无知。……
 
-作为一个被认可的学生坐着、从容交谈、恰当的短语自己在法语和德语里浮现出来的那一个小时，不会再来了；提到勒南（Renan）之后幸福突然迸发……她*怎么*会一下子就知道他让《旧约》变得像份报纸？**完全正确；我一直对哲学极感兴趣*（Parfaitement; j’ai toujours été fort intéressé dans la philosophie）。那么久以前读的书，当时不懂，只知道将来自己记住的只会是无言的、从书页间来的某种东西。也许学生就是这样学习的；读书只得一个大略的印象，多年之后才找到思想与言辞；可那样的话，他们怎么通过考试呢？
+作为一个被认可的学生坐着、从容交谈、恰当的短语自己在法语和德语里浮现出来的那一个小时，不会再来了；提到勒南（Renan）之后幸福突然迸发……她*怎么*会一下子就知道他让《旧约》变得像份报纸？*完全正确；我一直对哲学极感兴趣*（Parfaitement; j'ai toujours été fort intéressé dans la philosophie）。那么久以前读的书，当时不懂，只知道将来自己记住的只会是无言的、从书页间来的某种东西。也许学生就是这样学习的；读书只得一个大略的印象，多年之后才找到思想与言辞；可那样的话，他们怎么通过考试呢？
 
 ===Original===
 For that moment they had been students together, exchanging photographs of their minds. That could not come again. It was that moment that had sent him away at the end of the lesson, plunging lightly upstairs, brumming in his deep voice, and left her singing in the drawing-room … the best way would be to consider him as something superfluous, to be forgotten all day and presently, perhaps quite soon, to disappear altogether. … But before her exposure brought the lessons to an end and sent him away to find people who were as learned as he was, she would have heard more. Tomorrow he would bring down the Spinoza book. But it was in German. They might begin with Renan in English. But that would not be reading English. He would demur and disapprove. English literature. Stopford Brooke. He would think it childish; not sceptical enough. Matthew Arnold. *Emerson.* Emerson would be perfect for reading; he would see that there was an English writer who knew everything. It would postpone the newspapers, and meanwhile she could find out who was Prime Minister and something about the English system of education. He *must* read Emerson; one could insist that it was the purest English and the most beautiful. If he did not like it, it would prove that his idea that the Russians and the English were more alike than any other Europeans was an illusion. Emerson; and the Comet.
 
 ===Chinese===
 在那一刻，他们曾是同窗学子，交换着各自心智的照片。那不会再来了。正是那一刻，让他下课时轻快地一跃上楼，用深沉的嗓音嗡嗡哼着离去，把她留在客厅里唱歌……最好的办法是把他看作多余之物，白天一整天忘掉，过些时候，兴许很快，彻底消失。……可在她败露、课程告终、把他送去与他同样博学的人们那里之前，她总还能再听到些东西。明天他会把斯宾诺莎（Spinoza）那本书带下来。可那是德文的。他们可以从英文的勒南开始。可那就不算读英语了。他会异议，会不以为然。英国文学。斯托普福德·布鲁克（Stopford Brooke）。他会觉得孩子气；怀疑精神不够。马修·阿诺德（Matthew Arnold）。*爱默生。*爱默生用来阅读再完美不过；他会看到有一位无所不晓的英国作家。这还能把报纸往后推一推，趁这工夫她可以打听打听谁是首相，再弄明白一点英国的教育制度。他*一定*得读爱默生；人可以一口咬定，那是最纯正、最优美的英语。他若不喜欢，那便证明他那套想法——俄国人同英国人比其他任何欧洲人都更相像——不过是幻觉。爱默生；还有彗星。
----
 
 ===Original===
 Mr. Shatov stood ceremoniously waiting and bowing as on the previous evening, a stranger again; conversational interchange was far away at the end of some chance opening that the hour might not bring. Miriam clasped her volume; she could fill the time triumphantly in correcting his accent and intonation, after a few remarks about the comet.
@@ -183,7 +196,8 @@ Confronting him she could not imagine him related to Emerson. No continental cou
 He listened in his subdued controlled way to her remark and again she saw him surrounded by his world of foreign universities and professors, and wondered for a sharp instant whether she were betraying some dreadful English, middle-class, newspaper ignorance; perhaps there were no longer any comets; they were called by some other name … he might know whether there was still a nebular theory and whether anything more had been done about the electrical contact of metals … that man in the *Revue des deux Mondes* saying that the first outbreak of American literature was unfortunately feminine. Mill thought intuition at least as valuable as ratiocination. … Mill; he could read Mill. Emerson would be a secret attack on him, an eloquent spokesman for things no foreigner would agree with. “Ah yes,” he said thoughtfully, “I always have had great interest for astronomy, but now please tell me,” he lifted yesterday’s radiant face. Had there been yesterday that glow of crimson tie showing under the point of his black beard and the gold watch-chain across the blackness of his waistcoat? “how I shall obtain admission to the British Moozayum.”
 
 ===Chinese===
-他以他那收敛、克制的样子听着她的话，她又看见他被他的那个外国大学与教授们的世界包围着，心里尖锐地疑惑了一瞬：自己是不是正在暴露某种可怕的英国中产阶级的、报纸养出来的无知？也许如今根本没有彗星了；它们改叫别的名字了……他也许知道星云学说是否还成立，金属电接触的研究有没有新进展……《两世界评论》（Revue des deux Mondes）上那人说，美国文学的第一次爆发不幸是女性的。密尔（Mill）认为直觉至少与推理同等宝贵。……密尔；他可以读密尔。爱默生将是对他的一场秘密突袭，一位雄辩的代言人，替没有一个外国人会赞同的事情说话。“啊，是的，”他若有所思地说，“我对天文学始终怀有浓厚的兴趣，不过现在请您告诉我，”他扬起昨天那张容光焕发的脸。昨天可曾有那截深红领带的暖光，从他黑胡子的尖端下面透出来，还有那条金表链横过他马甲的黑亮？“我怎样才能获准进入不列颠 Moozayum 呢（他管大英博物馆 British Museum 念成‘British Moozayum’）。”
+
+他以他那收敛、克制的样子听着她的话，她又看见他被他的那个外国大学与教授们的世界包围着，心里尖锐地疑惑了一瞬：自己是不是正在暴露某种可怕的英国中产阶级的、报纸养出来的无知？也许如今根本没有彗星了；它们改叫别的名字了……他也许知道星云学说是否还成立，金属电接触的研究有没有新进展……《两世界评论》（Revue des deux Mondes）上那人说，美国文学的第一次爆发不幸是女性的。密尔（Mill）认为直觉至少与推理同等宝贵。……密尔；他可以读密尔。爱默生将是对他的一场秘密突袭，一位雄辩的代言人，替没有一个外国人会赞同的事情说话。「啊，是的，」他若有所思地说，「我对天文学始终怀有浓厚的兴趣，不过现在请您告诉我，」他扬起昨天那张容光焕发的脸。昨天可曾有那截深红领带的暖光，从他黑胡子的尖端下面透出来，还有那条金表链横过他马甲的黑亮？「我怎样才能获准进入大英博物馆（他把 British Museum 念成『British Moozayum』）呢。」
 
 ===Original===
 Miriam gave instructions delightedly. Mr. Shatov hunched crookedly in his chair, his head thrown up and listening towards her, his eyebrows raised as if he were singing and on his firm small mouth the pursed look of a falsetto note. His brown eyes were filmed, staring averted, as if fixed on some faraway thing that did not move; it was like the expression in the eyes of Mr. Helsing but older and less scornful. There was no scorn at all, only a weary cynically burning knowledge, yet the eyes were wide and beautiful with youth. Yesterday’s look of age and professorship had gone; he was wearing a little short coat; in spite of the beard he was a student, only just come from being one amongst many, surrounded in the crowding sociable foreign way; it gave his whole expression a warmth; the edges of his fine soft richly-dented black hair, the contours of his pale face, the careless hunching of his clothes seemed in a strange generous way unknown in England, at the disposal of his fellow-creatures. Only in his eyes was the contradictory lonely look of age. But when they came round to meet hers, his head still reined up and motionless, she seemed to face the chubby upright determination of a baby, and the deep melancholy in the eyes was like the melancholy of a puppy.
@@ -211,23 +225,24 @@ Miriam stared her double stupefaction. For a moment, as if to give her time to c
 “No matter. That is most excellent. You shall pairhaps introduce me to this gentleman. Ah, that is very good. I shall be most happy to find myself in that institution. It is one of my heartmost dreams of England to find myself in midst of all these leeter-aytchoors. … When can we go?”
 
 ===Chinese===
-“也许（他念作‘Pairhaps’），”他说，“你们的一位医生可以为我出具证明（他把 certify 念成‘sairtify’），证明我是个‘合格且适宜’的人。”
+
+「也许（他念作『Pairhaps』），」他说，「你们的一位医生可以为我出具证明（他把 certify 念成『sairtify』），证明我是个『合格且适宜』的人。」
 
 米丽亚姆瞪着眼，一双重重的目瞪口呆。有一瞬，仿佛要给她时间考虑他的提议，他的微笑还挂着，仍旧恭敬，可后面潜藏着一个顽皮孩子的执拗大胆；随后他垂下眼睛，太快了些，没能接住她回应的笑。当着他那张坚定的、毫不回避、此刻还紧张微颤的脸，她既不能给这个惊人的提议泼冷水，也不能恼恨他自鸣得意地掌握着关于她的消息。
 
-“我应当向您说明，”他轻声致歉道，“贝利太太已经告诉我（他说成‘has say me’），您在伦敦的医生街区做事。”
+「我应当向您说明，」他轻声致歉道，「贝利太太已经告诉我（他说成『has say me』），您在伦敦的医生街区做事。」
 
-“他们不是医生，”米丽亚姆说，只觉得自己一身英国式的拘谨——以她那众所周知的牙医诊所秘书的身份，全然置身于他那优游治学的冒险世界之外——“而且您要的是一位您熟识的户主，旅馆老板或寄宿舍老板都不行。”
+「他们不是医生，」米丽亚姆说，只觉得自己一身英国式的拘谨——以她那众所周知的牙医诊所秘书的身份，全然置身于他那优游治学的冒险世界之外——「而且您要的是一位您熟识的户主，旅馆老板或寄宿舍老板都不行。」
 
-“这真是非常英国。不过不要紧。也许，我是一名大学毕业生，这也就够了。”
+「这真是非常英国。不过不要紧。也许，我是一名大学毕业生，这也就够了。」
 
-“您可以下去见图书馆员，您得写一份申请。”
+「您可以下去见图书馆员，您得写一份申请。」
 
-“这是一个绝妙的主意（他念作‘idee’）。”
+「这是一个绝妙的主意（他念作『idee』）。」
 
-“我是个读者，可不是户主。”
+「我是个读者，可不是户主。」
 
-“不要紧。那真是再好不过。也许您可以把我引见给这位先生。啊，那太好了。能置身于那样一座殿堂，我将非常快活。置身于所有这些文学（他把 literatures 念成‘leeter-aytchoors’）之中，是我对英格兰最衷心的梦想之一。……我们什么时候能去？”
+「不要紧。那真是再好不过。也许您可以把我引见给这位先生。啊，那太好了。能置身于那样一座殿堂，我将非常快活。置身于所有这些文学（他把 literatures 念成『leeter-aytchoors』）之中，是我对英格兰最衷心的梦想之一。……我们什么时候能去？」
 
 ===Original===
 There was a ring on the little finger of the hand that drew from an inner pocket a limp leather pocketbook; pale old gold curving up to a small pimple of jewels. The ringed hand moving above the dip of the double watch-chain gave to his youth a strange look of mellow wealthy middle age.
@@ -241,15 +256,17 @@ There was a ring on the little finger of the hand that drew from an inner pocket
 Miriam watched as he wrote with a small quick smoothly moving pencil. The pale gold of the ring was finely chased. The small cluster of tiny soft-toned pearls encircling and curving up to a small point of diamond were set in a circlet of enamel, a marvellous rich deep blue. She had her Emerson ready when the writing was done.
 
 ===Chinese===
+
 那只手从内袋里抽出一本软塌塌的皮质记事本，小指上戴着一枚戒指；黯淡的老金色，拱起收作一小粒珠宝的凸点。戴戒指的手在双股表链的凹弧上方移动，给他的青春平添一种奇异的、醇熟而富足的中年气派。
 
-“啊。我必须用英文写。请告诉我。可我们何不马上去，就在今天晚上（他念作‘evanink’）？”
+「啊。我必须用英文写。请告诉我。可我们何不马上去，就在今天晚上（他念作『evanink』）？」
 
-“不行；阅览室八点关门。”
+「不行；阅览室八点关门。」
 
-“这真是非常英国；好吧；告诉我该写些什么。”
+「这真是非常英国；好吧；告诉我该写些什么。」
 
 米丽亚姆看着他写字，一支小小的铅笔，动作迅疾流畅。戒指黯淡的金面上有精细的雕花。一小簇色泽柔和的小珍珠环绕而上，收作一粒小小的钻石尖，嵌在一圈珐琅里，一种华美浓郁的深蓝。他写完时，她的爱默生已经备好在手。
+
 ===Original===
 “What is Emerson?” he enquired, sitting back to restore his book to its pocket. “I do not know this writer.” His reared head had again the look of heady singing, young, confronting everything, and with all the stored knowledge that can be given to wealthy youth prepared to meet her precious book. If he did not like it there was something shallow in all the wonderful continental knowledge; if he found anything in it; if he understood it at all, they could meet on that one little plot of equal ground; he might even understand her carelessness about all other books.
 
@@ -258,11 +275,12 @@ Miriam watched as he wrote with a small quick smoothly moving pencil. The pale g
 “A most nice little volume,” he demurred, “but I find it strandge that you offer me the book of an American.”
 
 ===Chinese===
-“爱默生是什么人？”他探问道，坐直身子把他的书放回口袋。“我不认识这位作家。”他那昂起的头又带了那副醺然欲歌的神情，年轻，直面一切，带着富家青年所能积攒的全部知识，来会她这本珍贵的书。他若不喜欢它，那么那一切美妙的大陆学识里便有某种浅薄；他若能在其中有所得；他若能懂得它一二，他们就能在那一小块平等的地面上一聚；他甚至可能懂得她对所有其他书的漫不经心。
 
-“他是美国人，”她说，孤注一掷地把那册绿色小书递给他。
+「爱默生是什么人？」他探问道，坐直身子把他的书放回口袋。「我不认识这位作家。」他那昂起的头又带了那副醺然欲歌的神情，年轻，直面一切，带着富家青年所能积攒的全部知识，来会她这本珍贵的书。他若不喜欢它，那么那一切美妙的大陆学识里便有某种浅薄；他若能在其中有所得；他若能懂得它一二，他们就能在那一小块平等的地面上一聚；他甚至可能懂得她对所有其他书的漫不经心。
 
-“一册非常精美的小书，”他异议道，“不过我觉得奇怪（他念作‘strandge’），您递给我的，竟是一位美国人的书。”
+「他是美国人，」她说，孤注一掷地把那册绿色小书递给他。
+
+「一册非常精美的小书，」他异议道，「不过我觉得奇怪（他念作『strandge』），您递给我的，竟是一位美国人的书。」
 
 ===Original===
 “It is the most perfect English you could have. He is a New Englander, a Bostonian; the Pilgrim Fathers; they kept up the English of our best period. The fifteenth century.”
@@ -276,15 +294,16 @@ Miriam watched as he wrote with a small quick smoothly moving pencil. The pale g
 Miriam felt out of her depth. “Perhaps you won’t like Emerson,” she said, “but it will be good practice for you. You need not attend to the meaning.”
 
 ===Chinese===
-“这是您所能得到的最完美的英语。他是新英格兰人，波士顿人；清教徒移民先辈；他们把我们最好时代的英语保持了下来。十五世纪。”
 
-“这真是极有趣，”他庄重地说，翻动着那珍贵的书页。“为什么我从未听说过这个人？在俄国，我们自然知道他们的梭罗（Thoreau），他在激进分子中间颇有几分声望，我当然也知道他们伟大的诗人维特曼（他管惠特曼 Whitman 念成‘Vitmann’）。我看出来了，这是一种哲学论说文字。”
+「这是您所能得到的最完美的英语。他是新英格兰人，波士顿人；清教徒移民先辈；他们把我们最好时代的英语保持了下来。十五世纪。」
 
-“撇开意思不谈，就英文的文体和措辞而言，您不可能有比这更好的书了。”
+「这真是极有趣，」他庄重地说，翻动着那珍贵的书页。「为什么我从未听说过这个人？在俄国，我们自然知道他们的梭罗（Thoreau），他在激进分子中间颇有几分声望，我当然也知道他们伟大的诗人维特曼（他管惠特曼 Whitman 念成『Vitmann』）。我看出来了，这是一种哲学论说文字。」
 
-“*不*，”他说，带着责备的严肃，“矫饰的文风，我可不能领受。”
+「撇开意思不谈，就英文的文体和措辞而言，您不可能有比这更好的书了。」
 
-米丽亚姆觉得自己招架不住了。“也许您不会喜欢爱默生，”她说，“可这对您会是很好的练习。您不必在意意思。”
+「*不*，」他说，带着责备的严肃，「矫饰的文风，我可不能领受。」
+
+米丽亚姆觉得自己招架不住了。「也许您不会喜欢爱默生，」她说，「可这对您会是很好的练习。您不必在意意思。」
 
 ===Original===
 “Well, ach-ma, we shall try, but not this evanink; I have headache, we shall rather talk; let us return to the soobjects we have discussed yesterday.” He rested his elbows on the table, supporting his chin on one hand, his beard askew, one eye reduced to a slit by the bulge of his pushed up cheek, his whole face suddenly pallid and heavy, sleepy-looking.
@@ -292,21 +311,24 @@ Miriam felt out of her depth. “Perhaps you won’t like Emerson,” she said, 
 “I am *most*-interested in philosophy,” he said, glowering warmly through his further, wide-open eye. “It was very good to me. I found myself most excited after our talk of yesterday. I think you too were interested?”
 
 ===Chinese===
-“好吧，哎呀嘛，我们试试，但不是今天晚上；我头疼，我们还是谈谈天吧；让我们回到昨天讨论过的那些题目（他说成‘soobjects’）上来。”他把两肘支在桌上，一只手托着下巴，胡子歪着，一只眼睛被他拱起的腮帮挤成一条缝，整张脸忽然苍白而沉重，一副睡意沉沉的样子。
 
-“我对哲学*极*感兴趣，”他说，透过他那只离得远的、睁得大大的眼睛热切地凝视着。“它待我非常好。昨天谈过之后，我发觉自己兴奋极了。我想您也感兴趣吧？”
+「好吧，哎呀嘛，我们试试，但不是今天晚上；我头疼，我们还是谈谈天吧；让我们回到昨天讨论过的那些题目（他说成『soobjects』）上来。」他把两肘支在桌上，一只手托着下巴，胡子歪着，一只眼睛被他拱起的腮帮挤成一条缝，整张脸忽然苍白而沉重，一副睡意沉沉的样子。
+
+「我对哲学*极*感兴趣，」他说，透过他那只离得远的、睁得大大的眼睛热切地凝视着。「它待我非常好。昨天谈过之后，我发觉自己兴奋极了。我想您也感兴趣吧？」
 
 ===Original===
 “Yes, wasn’t it extraordinary?” Miriam paused to choose between the desire to confess her dread of confronting a full-fledged student and a silence that would let him go on talking while she contemplated a series of reflections extending forward out of sight from his surprising admission of fellowship. It was so strange, an exhilaration so deep and throwing such wide thought-inviting illumination, to discover that he had found yesterday exceptional; that he too, with all his wonderful life, found interest scattered only here and there. Meanwhile his eagerness to rekindle without fresh fuel, the glow of yesterday, confessed an immaturity that filled her with a tumult of astonished solicitude.
 
 ===Chinese===
-“是的，那可不寻常吗？”米丽亚姆停下来，在两种选择之间掂量：是承认自己害怕面对一个羽翼已成的大学生，还是保持沉默，让他继续说下去，好让她细细想开去——从他这句惊人的、引为同侪的自认向前延伸、望不到头的一连串思绪。发现他昨天也觉得非同寻常；发现他也是，纵有他那美妙的一切，兴趣也只是零零星星散落各处——这多么奇异，一种如此之深的振奋，投下如此开阔、引人深思的光亮。与此同时，他不添新柴便要重燃昨日余温的那份急切，又自供出一种不成熟，令她心中涌起一阵惊讶交织的挂虑。
+
+「是的，那可不寻常吗？」米丽亚姆停下来，在两种选择之间掂量：是承认自己害怕面对一个羽翼已成的大学生，还是保持沉默，让他继续说下去，好让她细细想开去——从他这句惊人的、引为同侪的自认向前延伸、望不到头的一连串思绪。发现他昨天也觉得非同寻常；发现他也是，纵有他那美妙的一切，兴趣也只是零零星星散落各处——这多么奇异，一种如此之深的振奋，投下如此开阔、引人深思的光亮。与此同时，他不添新柴便要重燃昨日余温的那份急切，又自供出一种不成熟，令她心中涌起一阵惊讶交织的挂虑。
 
 ===Original===
 “You must let me correct your English today,” she said, busily taking him with her voice by the hand in a forward rush into the empty hour that was to test, perhaps to destroy the achievement of their first meeting. “Just now you said ‘the subjects we have discussed yesterday.’ ‘Have’ is the indefinite past; ‘yesterday,’ as you used it, is a definite point of time; *passé défini*, we *discussed* yesterday. We have always discussed these things on Thursdays. We always discussed these things on Thursdays. Those two phrases have different meanings. The first indefinite because it suggests the discussions still going on, the second definite referring to a fixed period of past time.”
 
 ===Chinese===
-“今天您得让我来纠正您的英语，”她说，声音忙忙碌碌地牵起他的手，一路向前冲进那个空落落的钟点——它将检验、或许还会摧毁他们初次见面的成果。“方才您说‘the subjects we have discussed yesterday’。‘have’是不定的过去；‘yesterday’照您刚才的用法，是一个确定的时点；*确定过去时*（passé défini），我们昨天*讨论了*。We have always discussed these things on Thursdays——我们一直以来都在星期四讨论这些事情。We always discussed these things on Thursdays——我们从前总是每逢星期四讨论这些事情。这两句话意思不同。第一句不定，因为它暗示讨论还在继续；第二句确定，指的是一段固定的过去时间。”
+
+「今天您得让我来纠正您的英语，」她说，声音忙忙碌碌地牵起他的手，一路向前冲进那个空落落的钟点——它将检验、或许还会摧毁他们初次见面的成果。「方才您说『the subjects we have discussed yesterday』。『have』是不定的过去；『yesterday』照您刚才的用法，是一个确定的时点；*确定过去时*（passé défini），我们昨天*讨论了*。We have always discussed these things on Thursdays——我们一直以来都在星期四讨论这些事情。We always discussed these things on Thursdays——我们从前总是每逢星期四讨论这些事情。这两句话意思不同。第一句不定，因为它暗示讨论还在继续；第二句确定，指的是一段固定的过去时间。」
 
 ===Original===
 She had made her speech at the table and glanced up at him apologetically. Marvelling at her unexpected knowledge of the grammar of her own tongue, called into being she supposed by the jar of his inaccuracy, she had for a moment almost forgotten his presence.
@@ -320,15 +342,17 @@ She had made her speech at the table and glanced up at him apologetically. Marve
 Miriam hid her laughter by gathering up one of his books with a random question. But how brave. Why should not people admit intelligence? … It was a sort of pamphlet, in French.
 
 ===Chinese===
+
 她在桌边讲完了这一席话，抬眼歉意地望了望他。她惊讶于自己竟出乎意料地通晓母语的语法——她猜想，是被他错误用法的震动召唤出来的——有一瞬间，她几乎忘了他的存在。
 
-“我明白了，”他说，把手上的下巴挪了挪，完全转过脸来对着她，头俯着，胡尖一动一动；他的声音又变得怪异起来，像从极远的地方传来；他人在那里，却像个幽灵；“尽管您一再推辞，您实在是一位最出色的女教师（institutrice）。哎呀嘛！我的英语很坏。您要给我把这些英语动词混用的复杂名堂统统讲一讲；可是今晚我实——在太蠢了。”
+「我明白了，」他说，把手上的下巴挪了挪，完全转过脸来对着她，头俯着，胡尖一动一动；他的声音又变得怪异起来，像从极远的地方传来；他人在那里，却像个幽灵；「尽管您一再推辞，您实在是一位最出色的女教师（institutrice）。哎呀嘛！我的英语很坏。您要给我把这些英语动词混用的复杂名堂统统讲一讲；可是今晚我实——在太蠢了。」
 
-“这全都很容易；只是看着难。”
+「这全都很容易；只是看着难。」
 
-“它会是容易的；我注意到，您的英语比我遇到过的都更清澈、更纯正；而我是非常聪明的。它不会难的。”
+「它会是容易的；我注意到，您的英语比我遇到过的都更清澈、更纯正；而我是非常聪明的。它不会难的。」
 
 米丽亚姆拿起他的一本书，随口提了个问题，借此藏起笑意。可这多勇敢。人为什么不可以承认自己聪明？……那是种小册子，法文的。
+
 ===Original===
 “Ah, that is most interesting; you shall at once read it. He is a most intelligent man. I have hear this lectchoor—”
 
@@ -337,11 +361,12 @@ Miriam hid her laughter by gathering up one of his books with a random question.
 “Yes; but excuse a moment. Really it is interstink. He is one of the most fine lecturours of Sorbonne; *membre de l’Académie*; the soobject is *l’Attention*. Ah it is better we shall speak in French.”
 
 ===Chinese===
-“啊，那真是极有趣；您得立刻读一读。他是一位极有智慧的人。我听过这次讲演（他说成‘lectchoor’）——”
 
-“是‘听过’（heard），‘听过’，”米丽亚姆叫道。
+「啊，那真是极有趣；您得立刻读一读。他是一位极有智慧的人。我听过这次讲演（他说成『lectchoor』）——」
 
-“是的；不过请容我片刻。这实在引人入胜（他说成‘interstink’）。他是索邦（Sorbonne）最优秀的讲演者之一；*学术院院士*（membre de l’Académie）；题目是《注意力》（l’Attention）。啊，我们还是讲法语更好。”
+「是『听过』（heard），『听过』，」米丽亚姆叫道。
+
+「是的；不过请容我片刻。这实在引人入胜（他说成『interstink』）。他是索邦（Sorbonne）最优秀的讲演者之一；*学术院院士*（membre de l'Académie）；题目是《注意力》（l'Attention）。啊，我们还是讲法语更好。」
 
 ===Original===
 “*Nur auf deutsch kann man gut philosophieren*,” quoted Miriam disagreeing with the maxim and hoping he would not ask where she had read it.
@@ -349,9 +374,10 @@ Miriam hid her laughter by gathering up one of his books with a random question.
 “That is not so; that is a typical German arrogance. The French have some most distinguished p‑sychologues, Taine, and more recently, Tarde. But listen.”
 
 ===Chinese===
-“*唯有用德语才能好好地思考哲学*（Nur auf deutsch kann man gut philosophieren），”米丽亚姆引了一句格言，心里并不赞同它，只盼他别问她是在哪里读到的。
 
-“这话不对；这是典型的德国式傲慢。法国人有几位最卓越的心理学家（p‑sychologues），泰纳（Taine），晚近一些的，塔尔德（Tarde）。可是请听。”
+「*唯有用德语才能好好地思考哲学*（Nur auf deutsch kann man gut philosophieren），」米丽亚姆引了一句格言，心里并不赞同它，只盼他别问她是在哪里读到的。
+
+「这话不对；这是典型的德国式傲慢。法国人有几位最卓越的心理学家（p‑sychologues），泰纳（Taine），晚近一些的，塔尔德（Tarde）。可是请听。」
 
 ===Original===
 Miriam listened to the description of the lecture. For a while he kept to his careful slow English and her attention was divided between her growing interest in the nature of his mistakes, her desire to tell him that she had discovered that he spoke Norman English in German idiom with an intonation that she supposed must be Russian, and the fascination of watching for the fall of the dead-white, black-fringed eyelids on to the brooding face, between the framing of each sentence. When he passed into French, led by a quotation which was evidently the core of the lecture, she saw the lecturer, and his circle of students and indignantly belaboured him for making, and them for quietly listening to the assertion that it is curious that the human faculty of attention should have originated in women.
@@ -365,22 +391,23 @@ Certainly she would not read the pamphlet. However clever the man might be, his 
 “Ach-ma,” he sighed, with shining eyes, looking happily replete, “he is a *great* p‑sycho-physiologiste,” and passed on to eager narration of the events of his week in Paris. Listening to the strange inflections of his voice, the curiously woven argumentative singsong tone, as if he were talking to himself, broken here and there by words thrown out with explosive vehemence, breaking defiantly short as if to crush opposition in anticipation, and then again the soft almost plaintive singsong beginning of another sentence, Miriam presently heard him mention Max Nordau and learned that he was something more than the author of *Degeneration*. He had written *Die Conventionellen Lügen der Kulturmenschheit*, which she immediately must read. He had been to see him and found a truly marvellous white-haired old man, with eyes, *alive*; so young and vigorous in his enthusiasm that he made Mr. Shatov at twenty-two feel *old*.
 
 ===Chinese===
-她当然不会读那本小册子。那人不管多聪明，他对女人的那些假设，使这场精心编排、被一本正经领受的学问展示，烦人地一钱不值。而沙托夫先生似乎同意，全然当作理所当然。……“他有什么可*惊讶*的？”他转向她求认可时，她说。“*怎么*个惊讶法？”他笑着问，一声从容的低音浅笑，把小嘴向两边拉开、嘴角向上挑；一排小而方正的匀净牙齿闪出光来。
 
-“哎呀嘛，”他叹道，眼睛发亮，一副幸福餍足的样子，“他是一位*伟大的*心理生理学家（p‑sycho-physiologiste）。”接着便热切地讲起他巴黎一周的种种遭遇。听着他那奇怪的语调起伏，那奇异编织的、争辩式的吟诵腔，仿佛自言自语，不时被几个爆发般激烈掷出的词打断，决然地戛然斩断，仿佛要预先碾碎异议，随后又是另一句轻软、近乎哀婉的吟诵开头，米丽亚姆不多时便听见他提起马克斯·诺尔道（Max Nordau），并得知此人不只是《退化》（Degeneration）的作者。他还写过《文明人的传统谎言》（Die Conventionellen Lügen der Kulturmenschheit），她马上就非读不可了。他登门拜访过他，见到一位真正不可思议的白发老人，一双眼睛，*活的*；他的热忱那样年轻、那样旺盛，竟使二十二岁的沙托夫先生觉得自己*老了*。
+她当然不会读那本小册子。那人不管多聪明，他对女人的那些假设，使这场精心编排、被一本正经领受的学问展示，烦人地一钱不值。而沙托夫先生似乎同意，全然当作理所当然。……「他有什么可*惊讶*的？」他转向她求认可时，她说。「*怎么*个惊讶法？」他笑着问，一声从容的低音浅笑，把小嘴向两边拉开、嘴角向上挑；一排小而方正的匀净牙齿闪出光来。
+
+「哎呀嘛，」他叹道，眼睛发亮，一副幸福餍足的样子，「他是一位*伟大的*心理生理学家（p‑sycho-physiologiste）。」接着便热切地讲起他巴黎一周的种种遭遇。听着他那奇怪的语调起伏，那奇异编织的、争辩式的吟诵腔，仿佛自言自语，不时被几个爆发般激烈掷出的词打断，决然地戛然斩断，仿佛要预先碾碎异议，随后又是另一句轻软、近乎哀婉的吟诵开头，米丽亚姆不多时便听见他提起马克斯·诺尔道（Max Nordau），并得知此人不只是《退化》（Degeneration）的作者。他还写过《文明人的传统谎言》（Die Conventionellen Lügen der Kulturmenschheit），她马上就非读不可了。他登门拜访过他，见到一位真正不可思议的白发老人，一双眼睛，*活的*；他的热忱那样年轻、那样旺盛，竟使二十二岁的沙托夫先生觉得自己*老了*。
 
 ===Original===
 After that she watched him from afar, set apart from his boyhood, alone with her twenty-five years on the borders of middle-age. *There* was the secret of the youthful untested look that showed in certain poses of his mature studious head. His beard and his courtly manner and the grave balanced intelligence of his eyes might have belonged to a man of forty. Perhaps the Paris visit had been some time ago. No; he had come through France for the first time on his way to England. … She followed him, growing weary with envy, through his excursions in Paris with his father; went at last to the Louvre, mysterious grey building, heavy above a row of shops, shutting in works of “art,” in some extraordinary way understood, and known to be “good”; and woke to astonishment to find him sitting alone, his father impatiently gone back to the hotel, for an hour in motionless contemplation of the Venus, having *wept* at the first sight of her in the distance. The impression of the Frenchman’s lecture was driven away. All the things she had heard of on these two evenings were in the past.
 
 ===Chinese===
-打那以后，她远远地望着他，与他的少年时代隔开，独自守着她的二十五岁，守着中年的边界。*那*便是他成熟的治学头脑在某些姿态里露出那种少年般未经世故神色的秘密了。他的胡子、他彬彬有礼的做派、他眼中庄重而平衡的智慧，本可以属于一个四十岁的人。也许巴黎之行已是许久以前的事。不；他是头一回取道法国来英国。……她跟着他，羡慕得渐生倦意，走过他与父亲在巴黎的种种游览；最后到了卢浮宫（the Louvre），一幢神秘的灰色建筑，沉甸甸压在一排店铺上方，把“艺术”作品关在里面，以某种不可思议的方式被人领会、被称为“好”；随后她惊愕地醒来，发现他独自坐在那里——他的父亲不耐烦地回旅馆去了——对着维纳斯像（the Venus）一动不动凝望了一个小时，初见她在远处时，还*流泪*了。那法国人讲演的印象被驱散了。这两个晚上她听到的种种，都已是过去。
+
+打那以后，她远远地望着他，与他的少年时代隔开，独自守着她的二十五岁，守着中年的边界。*那*便是他成熟的治学头脑在某些姿态里露出那种少年般未经世故神色的秘密了。他的胡子、他彬彬有礼的做派、他眼中庄重而平衡的智慧，本可以属于一个四十岁的人。也许巴黎之行已是许久以前的事。不；他是头一回取道法国来英国。……她跟着他，羡慕得渐生倦意，走过他与父亲在巴黎的种种游览；最后到了卢浮宫（the Louvre），一幢神秘的灰色建筑，沉甸甸压在一排店铺上方，把「艺术」作品关在里面，以某种不可思议的方式被人领会、被称为「好」；随后她惊愕地醒来，发现他独自坐在那里——他的父亲不耐烦地回旅馆去了——对着维纳斯像（the Venus）一动不动凝望了一个小时，初见她在远处时，还*流泪*了。那法国人讲演的印象被驱散了。这两个晚上她听到的种种，都已是过去。
 
 ===Original===
 He was in England now, through all the wonders of his continental life, England had beckoned him. Paris had been just a stage on his confident journey; and the first event of his London life would be Saturday’s visit to the British Museum. His eager foreign interest would carry the visit off … and she remembered, growing in the thought suddenly animated towards his continued discourse, that she could show him the Elgin Marbles.
 
 ===Chinese===
 他如今在英国了，穿过他大陆生活的种种奇观，英国向他招了手。巴黎不过是他自信旅程上的一站；他伦敦生活的第一件大事，将是星期六的大英博物馆之行。他那急切的外来人的兴味自会把这一趟撑起来……她想起来——这念头让她忽然来了精神，朝他滔滔不绝的讲述凑近了些——她可以带他去看埃尔金大理石雕（Elgin Marbles）。
----
 
 ===Original===
 The next evening, going down to the drawing-room at the appointed time, Miriam found it empty and lit only by the reflection from the street. Standing in the dim blue light she knew so well, she passed through a moment of wondering whether she had ever really sat talking in this room with Mr. Shatov. It seemed so long ago. His mere presence there had been strange enough; youth and knowledge and prosperity where for so long there had been nothing but the occasional presence of people who were in mysterious disgraceful difficulties, and no speech but the so quickly acrimonious interchange of those who are trying to carry things off. Perhaps he was only late. She lit the gas and leaving the door wide sat down to the piano. The loose flatly vibrating shallow tones restored her conviction that once more the house was as before, its usual intermittent set of boarders, coming punctually to meals, enduring each other downstairs in the warmth until bedtime, disappearing one by one up the unlighted stairs, having tea up here on Sundays, and for her, the freedom of the great dark house, the daily oblivion of moving about in it, the approach up the quiet endlessly dreaming old grey street in the afternoon, late at night, under all the changes of season and of weather; the empty drawing-room that was hers every Sunday morning with its piano, and always there at night within its open door, inviting her into its blue-lit stillness; her room upstairs, alive now and again under some chance spell of the weather, or some book which made her feel that any life in London would be endurable forever that secured her room with its evening solitude, now and again the sense of strange fresh invisibly founded beginnings; often a cell of torturing mocking memories and apprehensions, driving her down into the house to hear the dreadful voices, giving out in unchanged accents, their unchanging words and phrases.
@@ -392,31 +419,36 @@ The next evening, going down to the drawing-room at the appointed time, Miriam f
 Someone had come into the room, bringing a glow of life. She clung to her playing; he need not know that she had been waiting for him. A figure was standing almost at her side; with that voice he would certainly be musical … the sturdiness and the plaintiveness were like the Russian symphonies; he could go to the Queen’s Hall; his being late for the lesson had introduced music. … She broke off and turned to see Sissie Bailey, waiting with sullen politeness to speak. Mr. Shatov was out. He had gone out early in the afternoon and had not been seen since. In Sissie’s sullenly worried expression Miriam read the Baileys’ fear that they had already lost hold of their helpless new boarder. She smiled her acceptance and suggested that he had met friends. Sissie remained grimly responseless and presently turned to go. Resuming her playing, Miriam wondered bitterly where he could have lingered, so easily dropping his lesson. What did it matter? Sooner or later he was bound to find interests; the sooner the better. But she could not go on playing; the room was cold and black; horribly empty and still. … Mrs. Bailey would know where he had set out to go this afternoon; she would have directed him. She played on zealously for a decent interval, closed the piano and went downstairs. In the dining-room was Sissie, alone, mending a tablecloth.
 
 ===Chinese===
-有人进了屋，带来一团生活的暖光。她执着于弹琴；他不必知道她一直在等他。一个人影几乎站到了她身边；有那样嗓音的人肯定懂音乐……那股坚实劲儿和哀婉劲儿像俄国交响乐；他可以去女王音乐厅（Queen’s Hall）；他上课迟到，倒引出了音乐这个话题。……她停下来，回头看见西西·贝利（Sissie Bailey），正带着阴沉的礼貌等着说话。沙托夫先生出去了。他午后一早就出去了，此后再没人见过。在西西那阴郁担忧的神情里，米丽亚姆读出了贝利一家的恐惧：他们怕是已经抓不住他们那位无助的新寄宿客了。她微笑表示领情，并猜说他兴许遇上了朋友。西西仍旧冷着脸毫无回应，不多时便转身走了。米丽亚姆接着弹琴，苦苦地想他会在哪里耽搁，把课这样轻易就丢下了。那又有什么要紧？他迟早总要找到自己的兴味；越早越好。可她弹不下去了；屋子又冷又黑；空得吓人，静得吓人。……贝利太太会知道他今天下午动身去了哪儿；多半还是她给他指的路。她煞有介事地又弹了一阵，合上琴盖，下了楼。饭厅里是西西，独自一人，在补一块桌布。
+
+有人进了屋，带来一团生活的暖光。她执着于弹琴；他不必知道她一直在等他。一个人影几乎站到了她身边；有那样嗓音的人肯定懂音乐……那股坚实劲儿和哀婉劲儿像俄国交响乐；他可以去女王音乐厅（Queen's Hall）；他上课迟到，倒引出了音乐这个话题。……她停下来，回头看见西西·贝利（Sissie Bailey），正带着阴沉的礼貌等着说话。沙托夫先生出去了。他午后一早就出去了，此后再没人见过。在西西那阴郁担忧的神情里，米丽亚姆读出了贝利一家的恐惧：他们怕是已经抓不住他们那位无助的新寄宿客了。她微笑表示领情，并猜说他兴许遇上了朋友。西西仍旧冷着脸毫无回应，不多时便转身走了。米丽亚姆接着弹琴，苦苦地想他会在哪里耽搁，把课这样轻易就丢下了。那又有什么要紧？他迟早总要找到自己的兴味；越早越好。可她弹不下去了；屋子又冷又黑；空得吓人，静得吓人。……贝利太太会知道他今天下午动身去了哪儿；多半还是她给他指的路。她煞有介事地又弹了一阵，合上琴盖，下了楼。饭厅里是西西，独自一人，在补一块桌布。
 
 ===Original===
 To account for her presence Miriam enquired whether Mrs. Bailey were out. “Mother’s lying down,” said Sissie sullenly, “she’s got one of her headaches.” Miriam sympathised. “I want her to have the doctor; it’s no use going on like this.” Miriam was drawn irresistibly towards Mrs. Bailey, prostrate in her room with her headache. She went down the hall feeling herself young and full of eager strength, sinking with every step deeper and deeper into her early self; back again by Eve’s bedside at home, able to control the paroxysms of pain by holding her small head grasped in both hands; she recalled the strange persistent strength she had felt, sitting with her at night, the happiness of the moments when the feverish pain seemed to run up her own arms and Eve relaxed in relief, the beautiful unfamiliar darkness of the midnight hours, the curious sharp savour of the incomprehensible book she had read lying on the floor by the little beam of the nightlight. She could surely do something for Mrs. Bailey; meeting her thus for the first time without the barrier of conversation; at least she could pit her presence and her sympathy against the pain. She tapped at the door of the little room at the end of the passage. Presently a muffled voice sounded and she went in. A sense of release enfolded her as she closed the door of the little room; it was as if she had stepped off the edge of her life, out into the wide spaces of the world. The room was lit feebly by a small lamp turned low within its smoky chimney. Its small space was so crowded that for a moment she could make out no recognisable bedroom shape; then a figure rose and she recognised Mr. Gunner standing by a low camp bedstead. It’s Miss Henderson he said quietly. There was a murmur from the bed and Miriam bending over it saw Mrs. Bailey’s drawn face, fever-flushed, with bright wild eyes. “We think she ought to have a doctor,” murmured Mr. Gunner. “M’m,” said Miriam absently.
 
 ===Chinese===
-为了给自己在场找个理由，米丽亚姆问贝利太太是否出去了。“妈躺着呢，”西西没好气地说，“她又犯头疼了。”米丽亚姆表示关切。“我要她请医生；这样拖下去不是办法。”米丽亚姆身不由己地被那头痛发作、卧在自己房里的贝利太太牵引着。她沿着门厅往里走，只觉得自己年轻、浑身是热切的力气，每走一步便更深一层沉回她早年的自己；又回到家里伊芙（Eve）的病榻边，能用双手紧紧捧住那颗小小的头，镇住一阵阵剧痛；她想起当年夜里陪坐时感到的那种奇异的持久的力量，想起那些时刻的幸福——灼热的疼痛仿佛顺着她自己的手臂窜上来，伊芙便松快地松驰下来；想起午夜时辰美妙而陌生的黑暗，想起她躺在地板上、就着夜灯那一小束光读的那本不知所云的书，那股又尖又怪的滋味。她肯定能为贝利太太做点什么；这样同她相遇，头一回没有了交谈这道藩篱；至少，她可以用自己的在场和同情去抵那疼痛。她敲了敲走廊尽头那间小屋的门。过了一会儿，里面传出一声含混的应答，她走了进去。关上小屋的门，一种解脱之感将她裹住；仿佛她已迈出自己生命的边缘，踏进了世上的广阔天地。屋里点着一盏小灯，灯火在烟熏火燎的灯罩里拧得低低的，光线微弱。小小的空间塞得满满当当，有一刻她辨认不出一样像样的卧房形状；随后一个人影站起来，她认出是站在一张矮行军床边的冈纳先生。“是亨德森小姐。”他悄声说。床那边一声低吟，米丽亚姆俯身过去，看见贝利太太那张扭曲的脸，烧得通红，一双眼睛亮得发狂。“我们觉得她该请个医生，”冈纳先生低声说。“唔，”米丽亚姆心不在焉地应着。
+
+为了给自己在场找个理由，米丽亚姆问贝利太太是否出去了。「妈躺着呢，」西西没好气地说，「她又犯头疼了。」米丽亚姆表示关切。「我要她请医生；这样拖下去不是办法。」米丽亚姆身不由己地被那头痛发作、卧在自己房里的贝利太太牵引着。她沿着门厅往里走，只觉得自己年轻、浑身是热切的力气，每走一步便更深一层沉回她早年的自己；又回到家里伊芙（Eve）的病榻边，能用双手紧紧捧住那颗小小的头，镇住一阵阵剧痛；她想起当年夜里陪坐时感到的那种奇异的持久的力量，想起那些时刻的幸福——灼热的疼痛仿佛顺着她自己的手臂窜上来，伊芙便松快地松弛下来；想起午夜时辰美妙而陌生的黑暗，想起她躺在地板上、就着夜灯那一小束光读的那本不知所云的书，那股又尖又怪的滋味。她肯定能为贝利太太做点什么；这样同她相遇，头一回没有了交谈这道藩篱；至少，她可以用自己的在场和同情去抵那疼痛。她敲了敲走廊尽头那间小屋的门。过了一会儿，里面传出一声含混的应答，她走了进去。关上小屋的门，一种解脱之感将她裹住；仿佛她已迈出自己生命的边缘，踏进了世上的广阔天地。屋里点着一盏小灯，灯火在烟熏火燎的灯罩里拧得低低的，光线微弱。小小的空间塞得满满当当，有一刻她辨认不出一样像样的卧房形状；随后一个人影站起来，她认出是站在一张矮行军床边的冈纳先生。「是亨德森小姐。」他悄声说。床那边一声低吟，米丽亚姆俯身过去，看见贝利太太那张扭曲的脸，烧得通红，一双眼睛亮得发狂。「我们觉得她该请个医生，」冈纳先生低声说。「唔，」米丽亚姆心不在焉地应着。
 
 ===Original===
 “Good of you,” murmured Mrs. Bailey thickly. Miriam sat down in the chair Mr. Gunner had left and felt for Mrs. Bailey’s hands. They were cold and trembling. She clasped them firmly and Mrs. Bailey sighed. “Perhaps you can persuade her,” murmured Mr. Gunner. “M’m,” Miriam murmured. He crept away on tiptoe. Mrs. Bailey sighed more heavily. “Have you tried anything?” said Miriam dreamily, out into the crowded gloom.
 
 ===Chinese===
-“难为你了，”贝利太太含混地喃喃道。米丽亚姆在冈纳先生让出的椅子上坐下，去摸贝利太太的手。手很凉，在发抖。她紧紧握住，贝利太太叹了口气。“也许您能劝劝她，”冈纳先生低声说。“唔，”米丽亚姆喃喃应着。他踮着脚悄悄退了出去。贝利太太叹得更重了。“您试过什么办法没有？”米丽亚姆恍惚地说，对着那片拥挤的幽暗。
+
+「难为你了，」贝利太太含混地喃喃道。米丽亚姆在冈纳先生让出的椅子上坐下，去摸贝利太太的手。手很凉，在发抖。她紧紧握住，贝利太太叹了口气。「也许您能劝劝她，」冈纳先生低声说。「唔，」米丽亚姆喃喃应着。他踮着脚悄悄退了出去。贝利太太叹得更重了。「您试过什么办法没有？」米丽亚姆恍惚地说，对着那片拥挤的幽暗。
 
 ===Original===
 The room was full of unsightly necessaries, all old and in various stages of dilapidation, the overflow of the materials that maintained in the rest of the house the semblance of ordered boardinghouse life. But there was something vital, even cheerful in the atmosphere; conquering the oppression of the crowded space. The aversion with which she had contemplated, at a distance, the final privacies of the Baileys behind the scenes, was exorcised. In the house itself there was no life; but there was brave life battling in this room. Mrs. Bailey would have admitted her at any time, with laughing apologies. Now that her entry had been innocently achieved, she found herself rejoicing in the disorder, sharing the sense Mrs. Bailey must have, every time she retired to this lively centre, of keeping her enterprise going for yet one more day. She saw that to Mrs. Bailey the house must appear as anything but a failure and the lack of boarders nothing but unaccountable bad luck. “A compress, or hot fomentations, hot fomentations could not do harm and they might be very good.”
 
 ===Chinese===
-这屋子塞满了不体面的必需品，样样都旧，破败的程度深浅不一，是维持宅子其余部分那副井然有序的寄宿舍生活门面的物资，外溢出来堆在这里。可这屋里的气氛里有一种生机，甚至一种快活；压过了这拥挤空间的逼仄。她曾隔着距离想象的、对贝利一家幕后这点最后私隐的嫌恶，被驱散了。宅子本身没有生活；可这间屋里有一场勇敢的生活在奋战。贝利太太任何时刻都会放她进来，笑着致几句歉。如今她的进入既已无辜地达成了，她发觉自己竟为这份杂乱欢喜，同贝利太太每回退守到这个生气勃勃的中心时必有的那份感觉起了共鸣：她这份营生又撑过了一天。她明白了，在贝利太太眼里，这宅子怎么看都不像失败，寄宿客的缺少也只是莫名其妙的时运不济。“敷个湿敷布，或者热敷，热敷不会有害处，说不定大有好处。”
+
+这屋子塞满了不体面的必需品，样样都旧，破败的程度深浅不一，是维持宅子其余部分那副井然有序的寄宿舍生活门面的物资，外溢出来堆在这里。可这屋里的气氛里有一种生机，甚至一种快活；压过了这拥挤空间的逼仄。她曾隔着距离想象的、对贝利一家幕后这点最后私隐的嫌恶，被驱散了。宅子本身没有生活；可这间屋里有一场勇敢的生活在奋战。贝利太太任何时刻都会放她进来，笑着致几句歉。如今她的进入既已无辜地达成了，她发觉自己竟为这份杂乱欢喜，同贝利太太每回退守到这个生气勃勃的中心时必有的那份感觉起了共鸣：她这份营生又撑过了一天。她明白了，在贝利太太眼里，这宅子怎么看都不像失败，寄宿客的缺少也只是莫名其妙的时运不济。「敷个湿敷布，或者热敷，热敷不会有害处，说不定大有好处。」
 
 ===Original===
 “Whatever you think my dear; good of you,” murmured Mrs. Bailey feebly. “Not a bit,” said Miriam looking about wondering how she should carry out, in her ignorance, this mysteriously suggested practical idea. There was a small fire in the little narrow fireplace, with a hob on either side. Standing up she caught sight of a circular willow pattern sink basin with a tap above it and a cupboard below set in an alcove behind a mound of odds and ends. The room was meant for a sort of kitchen or scullery; and it had been the doctors’ only sitting-room. How had the four big tall men, with their table and all their books, managed to crowd themselves in?
 
 ===Chinese===
-“您看着办吧，亲爱的；难为你了，”贝利太太有气无力地喃喃道。“不费事，”米丽亚姆说，一边环顾四周，不知凭她这点无知，要怎样实现这个仿佛天外飞来的实际主意。窄小的壁炉里燃着一小炉火，两边各有一方炉台。她站起身，瞥见一只柳纹图案的圆形洗涤槽盆，上面一个龙头，下面一个柜子，嵌在一堆零七八碎后面的小壁龛里。这屋子本该是间厨房或洗涤间；而它从前是医生们唯一的起居室。那四位高大魁梧的男人，带着他们的桌子和全部的书，是怎么把自己塞进来的？
+
+「您看着办吧，亲爱的；难为你了，」贝利太太有气无力地喃喃道。「不费事，」米丽亚姆说，一边环顾四周，不知凭她这点无知，要怎样实现这个仿佛天外飞来的实际主意。窄小的壁炉里燃着一小炉火，两边各有一方炉台。她站起身，瞥见一只柳纹图案的圆形洗涤槽盆，上面一个龙头，下面一个柜子，嵌在一堆零七八碎后面的小壁龛里。这屋子本该是间厨房或洗涤间；而它从前是医生们唯一的起居室。那四位高大魁梧的男人，带着他们的桌子和全部的书，是怎么把自己塞进来的？
 
 ===Original===
 In the dining-room Sissie responded with unconcealed astonishment and gratitude to Miriam’s suggestions and bustled off for the needed materials, lingering, when she brought them, to make useful suggestions, affectionately controlling Mrs. Bailey’s feeble efforts to help in the arrangements, and staying to supply Miriam’s needs, a little compact approving presence.
@@ -441,17 +473,18 @@ As long as the hot bandages were held to her head Mrs. Bailey seemed to find rel
 “They *use* those things in the British Pharmacopœia, but they pile them in in bucketsful with all sorts of minerals,” she said provisionally, holding to her pictures while she pondered for a moment over the fact that she had forgotten until tonight that she was a homeopath.
 
 ===Chinese===
-“您该来个全身包裹疗法，”米丽亚姆斩钉截铁地说。
 
-“您一开始动手，我就有这感觉了，”贝利太太附和道。
+「您该来个全身包裹疗法，」米丽亚姆斩钉截铁地说。
 
-“当然。要的就是那个均匀的温度。我自己从没裹过，不过我们全家都是照顺势疗法养大的。”西西去沏茶了。
+「您一开始动手，我就有这感觉了，」贝利太太附和道。
 
-“是吗（她说成‘Was you’）？”贝利太太说着，撑起身子坐了起来。米丽亚姆热切地描绘起那只小箱子：一小瓶一小瓶的药丸和酊剂，箱盖里用带子缚着一本紫布面的疾病小书；她讲着讲着，家中的生活全在她四周了。……颠茄；乌头；她回到了最早的记忆中间，觉得自己小小的、胀胀的、发着烧；坐起来的贝利太太，带着那张憔悴、欢喜、忍耐的脸，在她眼里比任何时候都更像她的母亲；她简直不能相信，那本书和那些小瓶子里的学问，竟不寄居在贝利太太身上。
+「当然。要的就是那个均匀的温度。我自己从没裹过，不过我们全家都是照顺势疗法养大的。」西西去沏茶了。
 
-“乌头，”贝利太太说，“去年我病得那么厉害，医生给我的药里就有这个。”那全是崭新的、现代的东西。只要她能飞快地把这些画给贝利太太看就好了——满屋子的家园景象。
+「是吗（她说成『Was you』）？」贝利太太说着，撑起身子坐了起来。米丽亚姆热切地描绘起那只小箱子：一小瓶一小瓶的药丸和酊剂，箱盖里用带子缚着一本紫布面的疾病小书；她讲着讲着，家中的生活全在她四周了。……颠茄；乌头；她回到了最早的记忆中间，觉得自己小小的、胀胀的、发着烧；坐起来的贝利太太，带着那张憔悴、欢喜、忍耐的脸，在她眼里比任何时候都更像她的母亲；她简直不能相信，那本书和那些小瓶子里的学问，竟不寄居在贝利太太身上。
 
-“《英国药典》（British Pharmacopœia）里也*用*这些东西，可他们成桶成桶地往里堆，还配上种种矿物，”她暂且这么说，一面守住她的画，一面怔怔想着一件事：直到今晚她才想起，自己原是个信顺势疗法的人。
+「乌头，」贝利太太说，「去年我病得那么厉害，医生给我的药里就有这个。」那全是崭新的、现代的东西。只要她能飞快地把这些画给贝利太太看就好了——满屋子的家园景象。
+
+「《英国药典》（British Pharmacopœia）里也*用*这些东西，可他们成桶成桶地往里堆，还配上种种矿物，」她暂且这么说，一面守住她的画，一面怔怔想着一件事：直到今晚她才想起，自己原是个信顺势疗法的人。
 
 ===Original===
 Mr. Gunner came quietly in with Sissie and the tea, making a large party distributed almost invisibly in the gloom beyond the circle of dim lamplight. There was a joyful urgency of communication in the room. But the teacups were filled and passed round before the accumulated intercourse broke through the silence in a low-toned remark. It seemed to come from everyone and to bear within it all the gentle speech that had sounded since the world began; light spread outward and onward from the darkened room.
@@ -483,23 +516,24 @@ When Mr. Gunner had gone and she was alone with Mrs. Bailey, the trouble lifted.
 “He does look more than his age, I allow; he never had any home; his father married a second time; he says this is the first home he’s had; he’s never been so happy.” All the time he had been halting about in the evenings in the dining-room, never going out and seeming to have nothing to do but a sort of malicious lying-in-wait to make facetious remarks, he had been feeling at home, happy at home, and growing happier and happier. Poor little man, at home in nothing but the dining-room at Tansley Street. … Mrs. Bailey. … Was he good enough for her? She had not always liked or even approved of him.
 
 ===Chinese===
-西西端着茶具走开后，冈纳先生到床前来告辞。他在米丽亚姆椅子近旁的床沿上坐下，俯身低语；米丽亚姆起身要走；贝利太太的手拉住了她。“我想您是知道的，”冈纳先生悄声道，“我们彼此是什么关系。”米丽亚姆没有作答；她眼前，在那只灰枕头四周，浮起一片金色的光晕。贝利太太正紧攥着她的手。她俯下身，吻了那凹陷的面颊，自己脸上也接了一个急切而热乎的、母亲式的吻，然后转过身，把空着的那只手递给冈纳先生，他用自己的双手紧紧地、用力地握了握。外面黑暗里，圣潘克拉斯（St. Pancras）的钟正敲着。她忽然感到一阵悲伤。他们能彼此知道什么呢？任何男人和女人，又能彼此知道什么呢？
+
+西西端着茶具走开后，冈纳先生到床前来告辞。他在米丽亚姆椅子近旁的床沿上坐下，俯身低语；米丽亚姆起身要走；贝利太太的手拉住了她。「我想您是知道的，」冈纳先生悄声道，「我们彼此是什么关系。」米丽亚姆没有作答；她眼前，在那只灰枕头四周，浮起一片金色的光晕。贝利太太正紧攥着她的手。她俯下身，吻了那凹陷的面颊，自己脸上也接了一个急切而热乎的、母亲式的吻，然后转过身，把空着的那只手递给冈纳先生，他用自己的双手紧紧地、用力地握了握。外面黑暗里，圣潘克拉斯（St. Pancras）的钟正敲着。她忽然感到一阵悲伤。他们能彼此知道什么呢？任何男人和女人，又能彼此知道什么呢？
 
 冈纳先生走后，她单独同贝利太太在一起，那点烦忧散了。是贝利太太允准了这件事，是她掌舵引航，而她满怀着智慧与力量。她能毫厘不爽地引着任何人渡过任何事。可她是怎么走到允准这样一桩奇事的地步的？
 
-“可怜的孩子，”贝利太太叹道。
+「可怜的孩子，」贝利太太叹道。
 
-“为什么可怜？根本没有的事，”米丽亚姆说。
+「为什么可怜？根本没有的事，」米丽亚姆说。
 
-“唉，你这么想我就安心了；我为他愁都愁出病来了。我把他挡了一年多。”
+「唉，你这么想我就安心了；我为他愁都愁出病来了。我把他挡了一年多。」
 
-“好了，如今都定下来了，您不用再愁了。”
+「好了，如今都定下来了，您不用再愁了。」
 
-“我看重的是他的年纪；他才二十二，”贝利太太红着脸说。
+「我看重的是他的年纪；他才二十二，」贝利太太红着脸说。
 
-“他看着不止这个数。”
+「他看着不止这个数。」
 
-“他确实显老，我承认；他从来没个家；他父亲续了弦；他说这是他头一个家；他从没这么快活过。”原来他整晚整晚在饭厅里踅来踅去、从不出门、除了那种恶意埋伏着说俏皮话之外仿佛无事可做的那些时候，他一直觉得在自己家里，在家里快活，而且越来越快活。可怜的小个子男人，把坦斯利街的一间饭厅当作全部的家。……贝利太太。……他配得上她吗？她可并不一直喜欢他，甚至并不一直看得上他。
+「他确实显老，我承认；他从来没个家；他父亲续了弦；他说这是他头一个家；他从没这么快活过。」原来他整晚整晚在饭厅里踅来踅去、从不出门、除了那种恶意埋伏着说俏皮话之外仿佛无事可做的那些时候，他一直觉得在自己家里，在家里快活，而且越来越快活。可怜的小个子男人，把坦斯利街的一间饭厅当作全部的家。……贝利太太。……他配得上她吗？她可并不一直喜欢他，甚至并不一直看得上他。
 
 ===Original===
 “Well; that’s lovely. Of course he has been happy here.”
@@ -509,11 +543,12 @@ When Mr. Gunner had gone and she was alone with Mrs. Bailey, the trouble lifted.
 “Of course not. He’s a dear. I think he’s splendid.” But how generously glowing the struggling house seemed now; compared to a life alone, in some small small corner, with Mr. Gunner. …
 
 ===Chinese===
-“多好哇；他在这儿当然一直快活。”
 
-“过去是过去，说得好听；可往后的风浪还多着呢。他要我撂开手，去弄个我们自己的小家。可我还有我的孩子们。他们没安顿好，我不能撂手。这话我同他讲了。我对*他们*的责任，不能打折扣。”
+「多好哇；他在这儿当然一直快活。」
 
-“当然。他是个可人儿。我觉得他好极了。”可如今，这苦苦挣扎的宅子显得多么慷慨而温暖啊；比起同冈纳先生单独生活、缩在某个小小小小的角落里。……
+「过去是过去，说得好听；可往后的风浪还多着呢。他要我撂开手，去弄个我们自己的小家。可我还有我的孩子们。他们没安顿好，我不能撂手。这话我同他讲了。我对*他们*的责任，不能打折扣。」
+
+「当然。他是个可人儿。我觉得他好极了。」可如今，这苦苦挣扎的宅子显得多么慷慨而温暖啊；比起同冈纳先生单独生活、缩在某个小小小小的角落里。……
 
 ===Original===
 “Bless ’im. He’s only a clurk, poor boy, at thirty-five weekly.”
@@ -535,28 +570,31 @@ When Mr. Gunner had gone and she was alone with Mrs. Bailey, the trouble lifted.
 “Oh, that’s magnificent.” Perhaps it was magnificent. Perhaps a Bailey would not feel cheated and helpless. Polly would be a pupil-teacher, perkily remaining her same self, a miniature of Mrs. Bailey, already full of amused mysterious knowledge and equal to every occasion.
 
 ===Chinese===
-“上帝保佑他。他不过是个小职员（她说成‘clurk’），可怜的孩子，一星期三十五先令。”
 
-“职员当然挣不了多少；除非会几门外语。他该学一两门外语。”
+「上帝保佑他。他不过是个小职员（她说成『clurk』），可怜的孩子，一星期三十五先令。」
 
-“他身子骨也不算壮实。我想的倒不是钱——”她红了脸，迟疑了一下，随后一股少女劲儿冲口而出，“我会对付；一旦我自由了；我会对付。我肯为他累断手指头。”不可思议啊，为了这样一个小个子男人——他将一封封写下去“贵方昨日来函敬悉，兹按附上清单办理”；他一天里的事，不过是为自己笔迹的曲线与花饰得意……然后是家里的舒适安逸，贝利太太永远在跟前，一天天更憔悴、更病弱、更老；等不到他三十岁，她就是个老太婆了。
+「职员当然挣不了多少；除非会几门外语。他该学一两门外语。」
 
-“可那还是很久以后的事呢；虽说波莉（Polly）干得很出色。”
+「他身子骨也不算壮实。我想的倒不是钱——」她红了脸，迟疑了一下，随后一股少女劲儿冲口而出，「我会对付；一旦我自由了；我会对付。我肯为他累断手指头。」不可思议啊，为了这样一个小个子男人——他将一封封写下去「贵方昨日来函敬悉，兹按附上清单办理」；他一天里的事，不过是为自己笔迹的曲线与花饰得意……然后是家里的舒适安逸，贝利太太永远在跟前，一天天更憔悴、更病弱、更老；等不到他三十岁，她就是个老太婆了。
 
-“是吗？”
+「可那还是很久以后的事呢；虽说波莉（Polly）干得很出色。」
 
-“唉，我本不该自夸。可他们来信说，她明年就当见习教师了。”
+「是吗？」
 
-“*波莉？*”
+「唉，我本不该自夸。可他们来信说，她明年就当见习教师了。」
 
-“波莉，”贝利太太矜持地一扬脸，眼睛亮亮地笑了。“这孩子还不到十五岁呢，亲爱的小妇人，愿上帝赐福。”米丽亚姆心里一缩；可怜的小波莉·贝利，这么快就要死了，自己还毫不知情。
+「*波莉？*」
 
-“哦，那真了不起。”也许确实了不起。也许一个贝利家的人不会觉得受骗、觉得无助。波莉会当上见习教师，神气活现地还是她自己，一个贝利太太的微缩版，早已满肚子好玩的神秘知识，什么场面都应付得了。
+「波莉，」贝利太太矜持地一扬脸，眼睛亮亮地笑了。「这孩子还不到十五岁呢，亲爱的小妇人，愿上帝赐福。」米丽亚姆心里一缩；可怜的小波莉·贝利，这么快就要死了，自己还毫不知情。
+
+「哦，那真了不起。」也许确实了不起。也许一个贝利家的人不会觉得受骗、觉得无助。波莉会当上见习教师，神气活现地还是她自己，一个贝利太太的微缩版，早已满肚子好玩的神秘知识，什么场面都应付得了。
+
 ===Original===
 Mrs. Bailey smiled shyly, “She’s like her poor father; she’s got a will of her own.” Miriam sat at ease within the tide … where did women find the insight into personality that gave them such extraordinary prophetic power? She herself had not an atom of it. Perhaps it was matronhood; and Mary hid all these things in her heart. No; aunts often had it, even more than matrons; Mrs. Bailey was so splendidly controlled that she was an aunt as well as a mother to the children. She contemplated the sharply ravaged little head, reared and smiling above the billows of what people called “misfortunes” by her conscious and self-confessed strength of will; yes, and unconscious fairness and generosity, reflected Miriam and an immovable sense of justice. All these years of scraping and contrivance had not corrupted Mrs. Bailey; she ought to be a judge, and not Mr. Gunner’s general servant. … Justice is a woman; blindfolded; seeing from the inside and not led away by appearances; men invent systems of ethics, but they cannot weigh personality; they have no individuality, only conformity or nonconformity to abstract systems; yet it was impossible to acknowledge the power of a woman, of any woman she had ever known, without becoming a slave; or to associate with one, except in a time of trouble; but in her deliberate excursion into this little room she was free; all her life lay far away, basking in freedom; spreading out and out, illimitable; each space and part a full cup on which no hand might be laid … that little man was just a curious foreign voice, which would presently rouse her impatience … and just now he had seemed so near. … Was she looking at him with Mrs. Bailey’s eyes? Mrs. Bailey would say, “oh yes, I think he’s a very nice little man.” Beyond his distinction as a well-to-do boarder, he would have, in her eyes, nothing to single him out; she would respect his scholarship, but regarding it as a quality peculiar to certain men; and without the knowledge that it was in part an accident of circumstance. She would see beyond it; she would never be prostrate before it.
 
 ===Chinese===
-贝利太太羞怯地笑了，“她像她可怜的父亲；她有她自己的主意。”米丽亚姆安然坐在潮水之中……女人是从哪里得来那种洞察人格的目光，得来那种非同寻常的预言力的？她自己一丝一毫也没有。也许是做母亲的缘故；马利亚就把这一切事存在心里，反复思想。不；姨妈们往往也有，甚至比母亲们更强；贝利太太自持得那样出色，对孩子们来说，她既是母亲，又是姨妈。她端详着那颗被岁月锐利蚀损的小脑袋，凭着她自觉的、亲口承认的意志力，昂着、笑着，浮在人们所谓的“命途多舛”的波涛之上；是的，米丽亚姆想着，还凭着她不自知的公正与慷慨，还有一种不可动摇的正义感。这么多年的苦苦撑持与左支右绌没有败坏贝利太太；她本该去做法官，而不是做冈纳先生的总管。……正义是个女人；蒙着眼；从内里观看，不被表象引偏；男人们发明伦理体系，却掂不出人格的分量；他们没有个性，只有对抽象体系的顺从或不顺从；然而，承认一个女人的力量——承认她认识的任何一个女人的力量——就不可能不沦为奴隶；除了患难之时，也不可能同女人交往；可在她这趟有意为之、走进这间小屋的远足里，她是自由的；她的全部生活远远躺在别处，晒着自由；向外再向外铺展，无边无际；每一处空间、每一个部分都是一只斟满的杯，谁的手也搭不上……那个小个子男人不过是一副古怪的外国嗓音，过不多久就会惹起她的不耐……而方才，他显得那么近。……她是在用贝利太太的眼睛看他吗？贝利太太会说：“哦，是啊，我觉得他是个很不错的小个子男人。”除了他作为殷实寄宿客的那点出众，在贝利太太眼里，他没有任何可资突出之处；她会敬重他的学问，却把学问看作某类男人才有的品质；而不知道那有几分是境遇的偶然。她会看穿它；她永远不会拜倒在它面前。
+
+贝利太太羞怯地笑了，「她像她可怜的父亲；她有她自己的主意。」米丽亚姆安然坐在潮水之中……女人是从哪里得来那种洞察人格的目光，得来那种非同寻常的预言力的？她自己一丝一毫也没有。也许是做母亲的缘故；马利亚就把这一切事存在心里，反复思想。不；姨妈们往往也有，甚至比母亲们更强；贝利太太自持得那样出色，对孩子们来说，她既是母亲，又是姨妈。她端详着那颗被岁月锐利蚀损的小脑袋，凭着她自觉的、亲口承认的意志力，昂着、笑着，浮在人们所谓的「命途多舛」的波涛之上；是的，米丽亚姆想着，还凭着她不自知的公正与慷慨，还有一种不可动摇的正义感。这么多年的苦苦撑持与左支右绌没有败坏贝利太太；她本该去做法官，而不是做冈纳先生的总管。……正义是个女人；蒙着眼；从内里观看，不被表象引偏；男人们发明伦理体系，却掂不出人格的分量；他们没有个性，只有对抽象体系的顺从或不顺从；然而，承认一个女人的力量——承认她认识的任何一个女人的力量——就不可能不沦为奴隶；除了患难之时，也不可能同女人交往；可在她这趟有意为之、走进这间小屋的远足里，她是自由的；她的全部生活远远躺在别处，晒着自由；向外再向外铺展，无边无际；每一处空间、每一个部分都是一只斟满的杯，谁的手也搭不上……那个小个子男人不过是一副古怪的外国嗓音，过不多久就会惹起她的不耐……而方才，他显得那么近。……她是在用贝利太太的眼睛看他吗？贝利太太会说：「哦，是啊，我觉得他是个很不错的小个子男人。」除了他作为殷实寄宿客的那点出众，在贝利太太眼里，他没有任何可资突出之处；她会敬重他的学问，却把学问看作某类男人才有的品质；而不知道那有几分是境遇的偶然。她会看穿它；她永远不会拜倒在它面前。
 
 ===Original===
 But the distant vision of the free life was not Mrs. Bailey’s vision; there was something there she could not be made to understand, and would in any way there were words that tried to express it, certainly not approve. Yet why did it come so strongly here in her room? The sense of it was here, somewhere in their intercourse, but she was unconscious of it. … Miriam plumbed about in the clear centre—where without will or plan or any shapely endeavour in her life, she was yet so strangely accepted and indulged. Mrs. Bailey was glancing back at her from the depths of her abode, her face busy in control of the rills of laughter sparkling in her eyes and keeping, Miriam knew, as she moved, hovering, and saw the fostering light they shed upon the world, perpetual holiday; the reassuring inexhaustible substance of Mrs. Bailey’s being.
@@ -576,34 +614,37 @@ But the distant vision of the free life was not Mrs. Bailey’s vision; there wa
 “There isn’t much prospect there,” recited Miriam, “the supply is bigger than the demand.”
 
 ===Chinese===
-“我发愁的是西西，”贝利太太说。米丽亚姆好奇地听着。“她像她亲爱的父亲；独来独往，闷头做事；在家里她是个顶用的小女人；可我觉得，她该做点更大的事。”
 
-“她能干极了，”米丽亚姆说。
+「我发愁的是西西，」贝利太太说。米丽亚姆好奇地听着。「她像她亲爱的父亲；独来独往，闷头做事；在家里她是个顶用的小女人；可我觉得，她该做点更大的事。」
 
-“她能。没有她伸不上手的活儿。她能把门锁卸下来、修好、再装回去，还能上块玻璃，比工匠还利索，又不脏又不乱。”米丽亚姆坐在那里，对着这一层层累积起来的才干叹为观止。
+「她能干极了，」米丽亚姆说。
 
-“我不知道少了她可怎么办；可她在这儿不满足；我一直在琢磨，能不能想办法叫她去学打字。”
+「她能。没有她伸不上手的活儿。她能把门锁卸下来、修好、再装回去，还能上块玻璃，比工匠还利索，又不脏又不乱。」米丽亚姆坐在那里，对着这一层层累积起来的才干叹为观止。
 
-“那一行没什么前程，”米丽亚姆背诵似的说，“供大于求。”
+「我不知道少了她可怎么办；可她在这儿不满足；我一直在琢磨，能不能想办法叫她去学打字。」
+
+「那一行没什么前程，」米丽亚姆背诵似的说，「供大于求。」
 
 ===Original===
 “That is so,” assented Mrs. Bailey; “but I see it like this; where there’s a will there’s a way and one has to make a beginning.” Mrs. Bailey had made up her mind. Quite soon Sissie would know typewriting; a marketable accomplishment; she would rank higher in the world than a dental secretary; a lady typist with a knowledge of French. That would be her status in an index. No doubt in time she would learn shorthand. She would go capably about, proud of her profession; with a home to live in, comfortably well off on fifteen shillings a week; one of the increasing army of confident illiterate young women in the city; no, Sissie would not be showy; she would bring life into some office, amongst men as illiterate as herself; as soon as she had picked up “yours to hand” she would be reliable and valuable. … Sissie, with a home, and without putting forth any particular effort, would have a place in the world. …
 
 ===Chinese===
-“是这样，”贝利太太附和道；“可我是这么看的；有志者事竟成，总得有个开头。”贝利太太已经拿定了主意。用不了多久，西西就会打字了；一门可以换饭吃的本事；她在世上的地位会高过一个牙医诊所秘书；一位懂法文的女士打字员。这便是她在名册里的身份。毫无疑问，假以时日她还会学速记。她会利利落落地四处做事，为她的职业自豪；有个家可以住，一星期十五先令，过得宽宽裕裕；城里那支日益壮大的、自信而不学无术的年轻妇女大军中的一员；不，西西不会张扬；她会把生气带进某间办公室，带到同她一样不学无术的男人中间；等她一学会“贵函敬悉”那套话，她就是靠得住、顶用的人了。……西西，有个家，又不必付出什么特别的努力，便在世上占有一个位置。……
+
+「是这样，」贝利太太附和道；「可我是这么看的；有志者事竟成，总得有个开头。」贝利太太已经拿定了主意。用不了多久，西西就会打字了；一门可以换饭吃的本事；她在世上的地位会高过一个牙医诊所秘书；一位懂法文的女士打字员。这便是她在名册里的身份。毫无疑问，假以时日她还会学速记。她会利利落落地四处做事，为她的职业自豪；有个家可以住，一星期十五先令，过得宽宽裕裕；城里那支日益壮大的、自信而不学无术的年轻妇女大军中的一员；不，西西不会张扬；她会把生气带进某间办公室，带到同她一样不学无术的男人中间；等她一学会「贵函敬悉」那套话，她就是靠得住、顶用的人了。……西西，有个家，又不必付出什么特别的努力，便在世上占有一个位置。……
 
 ===Original===
 “I’ll make some inquiries,” said Miriam cheerfully. Mrs. Bailey thanked her with weary eagerness; she was flushed and flagging; the evening’s work was being cancelled by the fascination which had allowed her to go on talking. She admitted a return of her neuralgia and Miriam, remorseful and weary, made her lie down again. She looked dreadfully ill; like someone else; she would go off to sleep looking like someone else, or lie until the morning, with plans going round and round in her head and get up, managing to be herself until breakfast was over. But all the time, she had a house to be in. She was Mrs. Bailey; a recognised centre. Miriam sat alone, the now familiar little room added to the strange collection of her inexplicable life; its lamplit walls were dear to her, with the extraordinary same dearness of all walls seen in tranquillity. She seemed to be responding to their gaze. Had she answered Mrs. Bailey’s murmur about going to bed? It seemed so long ago. She sat until the lamp began to fail and Mrs. Bailey appeared to be going to sleep. She crept out at last into the fresh still darkness of the sleeping house. On the first floor there was a glimmer of blue light. It was the street lamp shining in through Mr. Shatov’s wide-open empty room. When she reached her own room she found that it was one o’clock. *Already* he had found his way to some horrible haunt. She wrapped her evening round her, parrying the thought of him. There should be no lesson tomorrow. She would be out, having left no message.
 
 ===Chinese===
-“我去打听打听，”米丽亚姆快活地说。贝利太太带着倦怠的热切谢了她；她红着脸，蔫了下来；这一晚的操劳，正被那股容得她一直说下去的迷恋抵消掉。她承认神经痛又犯了，米丽亚姆又悔又倦，让她重新躺下。她看上去病得厉害；像另外一个人；她会像另外一个人似的睡去，或者睁着眼躺到天亮，脑子里计划转了一圈又一圈，然后起床，撑着做自己，一直撑到早饭结束。可自始至终，她有一座宅子可待。她是贝利太太；一个公认的圆心。米丽亚姆独自坐着，这间如今已熟悉的小屋，又添进她那难言其所以然的生涯的奇妙收藏里；它被灯光映亮的墙壁是她所珍爱的，带着人在安宁中看见的一切墙壁所共有的那种非同寻常的珍爱。她仿佛正在回应它们的凝视。她可曾回答过贝利太太那句关于就寝的喃喃低语？仿佛已是很久以前的事了。她一直坐到灯火将尽、贝利太太似乎睡去。她终于蹑手蹑脚走出来，走进沉睡宅子那清新而静止的黑暗。二楼有一线幽蓝的微光。是街灯照进沙托夫先生那间门户大敞的空屋。回到自己房里，她发现已经一点钟了。*这么快*他就摸进了什么可怕的去处。她把这一晚裹在身上，挡开关于他的念头。明天不该有课。她会出门去，不留口信。
----
+
+「我去打听打听，」米丽亚姆快活地说。贝利太太带着倦怠的热切谢了她；她红着脸，蔫了下来；这一晚的操劳，正被那股容得她一直说下去的迷恋抵消掉。她承认神经痛又犯了，米丽亚姆又悔又倦，让她重新躺下。她看上去病得厉害；像另外一个人；她会像另外一个人似的睡去，或者睁着眼躺到天亮，脑子里计划转了一圈又一圈，然后起床，撑着做自己，一直撑到早饭结束。可自始至终，她有一座宅子可待。她是贝利太太；一个公认的圆心。米丽亚姆独自坐着，这间如今已熟悉的小屋，又添进她那难言其所以然的生涯的奇妙收藏里；它被灯光映亮的墙壁是她所珍爱的，带着人在安宁中看见的一切墙壁所共有的那种非同寻常的珍爱。她仿佛正在回应它们的凝视。她可曾回答过贝利太太那句关于就寝的喃喃低语？仿佛已是很久以前的事了。她一直坐到灯火将尽、贝利太太似乎睡去。她终于蹑手蹑脚走出来，走进沉睡宅子那清新而静止的黑暗。二楼有一线幽蓝的微光。是街灯照进沙托夫先生那间门户大敞的空屋。回到自己房里，她发现已经一点钟了。*这么快*他就摸进了什么可怕的去处。她把这一晚裹在身上，挡开关于他的念头。明天不该有课。她会出门去，不留口信。
 
 ===Original===
 When she came in the next evening he was in the hall. He came forward with his bearded courteous emphatically sweeping foreign bow; a foreign professor bowing to an audience he was about to address. *Bitte verzeihen Sie*, he began, his rich low tones a little breathless; the gong blared forth just behind him; he stood rooted, holding her with respectful melancholy gaze as his lips went on forming their German sentences. The clangour died down; people were coming downstairs drawing Miriam’s gaze as he moved from their pathway into the dining-room, still facing her with the end of his little speech lingering nervously on his features. He was in his frock-coat and shone richly black and white under the direct lamplight; he was even more handsome than she had thought, solidly beautiful, glowing in shapely movement as he stood still and gestureless before her, set off by the shapelessly moving, dinner drawn forms passing into the dining-room. She smiled in response to whatever he may have said and wondered, having apologised for yesterday, in what way he would announce to her the outside engagement for this evening for which he was so shiningly prepared. “Zo,” he said gravely, “if you are now free, I will almost immediately come up; we shall not wait till eight o’clock.” Miriam bowed in response to the sweeping obeisance with which he turned into the dining-room, and ran upstairs. He came up before the end of the first course, before she had had time to test in the large overmantel the shape of her hair that had seemed in the little mirror upstairs, accidentally good, quite like the hair of someone who mysteriously knew how to get good effects.
 
 ===Chinese===
-第二个晚上她进门时，他正在门厅里。他迎上前来，行一个蓄着胡须的、彬彬有礼、幅度阔大的外国式鞠躬；一位即将开讲的外国教授向听众鞠躬。*请原谅*（Bitte verzeihen Sie），他开口了，那浑厚的低音微微气促；开饭的锣正好在他背后轰然响起；他扎根似地立定，用恭敬而忧郁的目光挽留着她，嘴唇继续做着德语句子的口型。锣声的余音散尽；人们陆续下楼，牵走米丽亚姆的目光，他从他们的走道让开、退向饭厅，仍旧面对着她，那篇小演说的尾巴还紧张地挂在他的眉眼间。他穿着长礼服，在直射的灯光下焕发出浓郁的黑与白；他比她想的还要俊美，结结实实地漂亮，一举一动光彩照人；他一动不动、不带手势地立在她面前，被那些身形臃肿、被晚饭牵着走进饭厅的人影一衬，愈发夺目。她微笑着，回应他不知说了些什么的话，心里琢磨着：既然已为昨天道过歉，他会以怎样的方式向她宣布今晚的外出应酬呢——为那应酬，他显然已焕然一新地准备停当。“那么（他说成‘Zo’），”他庄重地说，“如果您现在有空，我几乎立刻就上来；我们不必等到八点钟。”米丽亚姆朝他那阔大的俯身答了一礼，看他转身进了饭厅，便跑上楼去。头一道菜还没上完他就上来了，来得那么快，她还来不及在那面大壁炉镜里检验自己发型的样子——在楼上那面小镜子里，它似乎无意间弄得好好的，很像某个神秘地懂得如何弄出好效果的人的头发。
+
+第二个晚上她进门时，他正在门厅里。他迎上前来，行一个蓄着胡须的、彬彬有礼、幅度阔大的外国式鞠躬；一位即将开讲的外国教授向听众鞠躬。*请原谅*（Bitte verzeihen Sie），他开口了，那浑厚的低音微微气促；开饭的锣正好在他背后轰然响起；他扎根似地立定，用恭敬而忧郁的目光挽留着她，嘴唇继续做着德语句子的口型。锣声的余音散尽；人们陆续下楼，牵走米丽亚姆的目光，他从他们的走道让开、退向饭厅，仍旧面对着她，那篇小演说的尾巴还紧张地挂在他的眉眼间。他穿着长礼服，在直射的灯光下焕发出浓郁的黑与白；他比她想的还要俊美，结结实实地漂亮，一举一动光彩照人；他一动不动、不带手势地立在她面前，被那些身形臃肿、被晚饭牵着走进饭厅的人影一衬，愈发夺目。她微笑着，回应他不知说了些什么的话，心里琢磨着：既然已为昨天道过歉，他会以怎样的方式向她宣布今晚的外出应酬呢——为那应酬，他显然已焕然一新地准备停当。「那么（他说成『Zo』），」他庄重地说，「如果您现在有空，我几乎立刻就上来；我们不必等到八点钟。」米丽亚姆朝他那阔大的俯身答了一礼，看他转身进了饭厅，便跑上楼去。头一道菜还没上完他就上来了，来得那么快，她还来不及在那面大壁炉镜里检验自己发型的样子——在楼上那面小镜子里，它似乎无意间弄得好好的，很像某个神秘地懂得如何弄出好效果的人的头发。
 
 ===Original===
 “I have been sleeping,” he said in wide cheerful tones as he crossed the room, “all day until now. I am a little stupid; but I have very many things to say you. First I must say you,” he said more gravely and stood arrested with his coat tails in his hands, in front of the chair opposite to hers at a little table, “that your Emerson is *most*-wonderful.”
@@ -611,9 +652,10 @@ When she came in the next evening he was in the hall. He came forward with his b
 Miriam could not believe she had heard the deep-toned emphatic words. She stared stupidly at his unconscious thoughtful brow; for a strange moment feeling her own thoughts and her own outlook behind it. She felt an instant’s pang of disappointment; the fine brow had lost something, seemed familiar, almost homely. But an immense relief was surging through her. “No—Ree—ally, most-wonderful,” he reiterated with almost reproachful emphasis, sitting down with his head eagerly forward between his shoulders, waiting for her response. “Yes, *isn’t* he?” she said encouragingly and waited in a dream while he sat back and drew little volumes from his pocket, his white eyelids downcast below his frowning brow. Would he qualify his praise? Had he read enough to come upon any of the chills and contradictions? However this might be, Emerson had made upon this scholarly foreigner, groping in him with his scanty outfit of language, an overwhelming impression. Her own lonely overwhelming impression was justified. The eyes came up again, gravely earnest. “No,” he said, “I find it most difficult to express the profound impression this reading have made on me.”
 
 ===Chinese===
-“我一直在睡觉，”他跨进屋来，声音开朗愉快，“睡了一整天，直到现在。我有点儿蠢；可我有许许多多话要对您说。首先我必须告诉您（他说成‘say you’），”他的声音更庄重了，两手捏着礼服后摆，在她对面那把椅子前站定，隔着一张小桌，“您的爱默生*最*——奇妙。”
 
-米丽亚姆没法相信自己听见了这些低沉、着重的字眼。她怔怔地盯着他那种不自觉的、沉思的前额；奇异的一瞬，她仿佛感到自己的思想和自己的眼界就藏在那额头后面。她感到一阵短短的失望之痛；那美好的额头失去了点什么，显得熟悉，几乎家常了。可一股巨大的宽慰正在她周身涌动。“不——真——的呀，最奇妙了，”他又说了一遍，带着近乎责备的郑重，坐下来，头急切地探在双肩之间，等她的回应。“是啊，*可不是*吗？”她鼓励地说，随后梦一般等着，看他靠回椅背、从口袋里掏出几册小小的书，白眼睑垂在蹙起的眉头之下。他会给他的赞誉打折扣吗？他读的份量够不够撞上那些冷峭与矛盾之处？不管怎样，爱默生已给这位学养深厚的外国人留下了压倒性的印象——他揣着那套寒酸的语言行头，在爱默生身上摸索。她自己那孤独的、压倒性的印象，得到了辩护。那双眼睛又抬起来，庄重而恳切。“不，”他说，“我发觉，最难不过的，是表达这次阅读所给我的深刻印象（他说成‘have made’）。”
+「我一直在睡觉，」他跨进屋来，声音开朗愉快，「睡了一整天，直到现在。我有点儿蠢；可我有许许多多话要对您说。首先我必须告诉您（他说成『say you』），」他的声音更庄重了，两手捏着礼服后摆，在她对面那把椅子前站定，隔着一张小桌，「您的爱默生*最*——奇妙。」
+
+米丽亚姆没法相信自己听见了这些低沉、着重的字眼。她怔怔地盯着他那种不自觉的、沉思的前额；奇异的一瞬，她仿佛感到自己的思想和自己的眼界就藏在那额头后面。她感到一阵短短的失望之痛；那美好的额头失去了点什么，显得熟悉，几乎家常了。可一股巨大的宽慰正在她周身涌动。「不——真——的呀，最奇妙了，」他又说了一遍，带着近乎责备的郑重，坐下来，头急切地探在双肩之间，等她的回应。「是啊，*可不是*吗？」她鼓励地说，随后梦一般等着，看他靠回椅背、从口袋里掏出几册小小的书，白眼睑垂在蹙起的眉头之下。他会给他的赞誉打折扣吗？他读的份量够不够撞上那些冷峭与矛盾之处？不管怎样，爱默生已给这位学养深厚的外国人留下了压倒性的印象——他揣着那套寒酸的语言行头，在爱默生身上摸索。她自己那孤独的、压倒性的印象，得到了辩护。那双眼睛又抬起来，庄重而恳切。「不，」他说，「我发觉，最难不过的，是表达这次阅读所给我的深刻印象（他说成『have made』）。」
 
 ===Original===
 “He isn’t a bit original,” said Miriam surprised by her unpremeditated conclusion, “when you read him you feel as if you were following your own thoughts.”
@@ -627,15 +669,17 @@ Miriam could not believe she had heard the deep-toned emphatic words. She stared
 “Well, I always feel, all the time, all day, that if people would only read Emerson they would understand, and not be like they are, and that the only way to make them understand what one means would be reading pieces of Emerson.”
 
 ===Chinese===
-“他一点儿也不原创，”米丽亚姆说，被自己这脱口而出的结论吓了一跳，“读他的时候，你仿佛是在跟着自己的思想走。”
 
-“正是如此；他自己并非*哲人*（philosophe）；我宁愿称他为*诗人*（poète）；一种极其出色的英语品质，*极大*的庄严，同时又有一种最完美的质朴。”
+「他一点儿也不原创，」米丽亚姆说，被自己这脱口而出的结论吓了一跳，「读他的时候，你仿佛是在跟着自己的思想走。」
 
-“他什么都懂；自从有了那本书，我就再不想读别的了……除了梅特克林，”她事后想起似的低声补了一句，“某种意义上，他是一路的。”
+「正是如此；他自己并非*哲人*（philosophe）；我宁愿称他为*诗人*（poète）；一种极其出色的英语品质，*极大*的庄严，同时又有一种最完美的质朴。」
 
-“我不认识这位作家，”沙托夫先生说，“您说的话也许不很对。不过在某种意义上，我对这话能有一点同感的领会（他把法语的 sympa-thaytic apprysiacion 念得走了调）。我昨天读了整整一天；在好几辆不同的公共马车上。啊。它对我是*最*——奇妙的。”
+「他什么都懂；自从有了那本书，我就再不想读别的了……除了梅特克林，」她事后想起似的低声补了一句，「某种意义上，他是一路的。」
 
-“唉，我总是觉得，时时刻刻，一整天，只要人们肯读爱默生，他们就会明白，就不会是现在这个样子；而要让他们明白我的意思，唯一的办法就是读几段爱默生。”
+「我不认识这位作家，」沙托夫先生说，「您说的话也许不很对。不过在某种意义上，我对这话能有一点同感的领会（他把法语的 sympa-thaytic apprysiacion 念得走了调）。我昨天读了整整一天；在好几辆不同的公共马车上。啊。它对我是*最*——奇妙的。」
+
+「唉，我总是觉得，时时刻刻，一整天，只要人们肯读爱默生，他们就会明白，就不会是现在这个样子；而要让他们明白我的意思，唯一的办法就是读几段爱默生。」
+
 ===Original===
 “That is true; why should you not do it?”
 
@@ -652,36 +696,41 @@ Miriam could not believe she had heard the deep-toned emphatic words. She stared
 “Certainly, it is richer than English. I shall prove this to you, even with dictionary. You shall find that it occur, over and over, that where in English is one word, in Russian is six or seven different, all synonyms, but all with *most* delicate individual shades of nuance … the abstractive expression is there, as in all civilised European languages, but there is also in Russian the most immense *variety* of natural expressions, coming forth from the strong feeling of the Russian nature to all these surrounding influences; each word opens to a whole *aperçu* in this sort … and what is most significant is, the great richness, in Russia, of the people-language; there is no other people-language similar; there is in no one language so immense a variety of tender diminutives and intimate expressions of all natural things. None is so rich in sound or so marvellously powerfully colourful. … *That* is Russian. Part of the reason is no doubt to find in the immense paysage; Russia is zo *vast*; it is inconceivable for any non-Russian. There is also the ethnological explanation, the immense vigour of the people.”
 
 ===Chinese===
-“这话不假；您为什么不做呢？”
 
-“引文是软弱无力的；引了总要后悔。”
+「这话不假；您为什么不做呢？」
 
-“不；我不同意，”沙托夫先生说，虔敬地微笑着，“您错了。”
+「引文是软弱无力的；引了总要后悔。」
 
-“哦，可想想那些引用莎士比亚的可怕的人吧。”
+「不；我不同意，」沙托夫先生说，虔敬地微笑着，「您错了。」
 
-“哎呀嘛。人们，总的来说，是愚蠢的。可我必须告诉您，在您至少读过一些俄国作家之前，不应停止阅读。倘若您对语言有感受力，您将会发现，俄语是*最*——美的；它也许是欧洲最美的语言；它无疑是最丰富的。”
+「哦，可想想那些引用莎士比亚的可怕的人吧。」
 
-“它不可能比英语丰富。”
+「哎呀嘛。人们，总的来说，是愚蠢的。可我必须告诉您，在您至少读过一些俄国作家之前，不应停止阅读。倘若您对语言有感受力，您将会发现，俄语是*最*——美的；它也许是欧洲最美的语言；它无疑是最丰富的。」
 
-“当然，它比英语丰富。我要向您证明这一点，哪怕用字典来证明。您将会发现，这样的情况一而再、再而三地出现：英语里一个词的地方，俄语里有六七个不同的词，全是同义词，却个个都有*最*精微的个别色调差异……抽象的表达在那里，正如在一切文明的欧洲语言里那样；可俄语里还有最浩繁的*种种*天然表达，从俄罗斯天性对周遭一切影响的强烈感受里涌出来；这样一个个的词，各自洞开成一整个*观照*（aperçu）……而最有意味的是，俄国民间语言的极大丰富；再没有别的民间语言与之相似；任何一种语言里，都没有如此浩繁的亲昵小称，没有对一切自然事物如此亲密的表达。没有哪一种语言在声音上如此丰富，在色彩上如此奇异地浓烈。……*那*才是俄语。部分原因，无疑要到那浩大的风土里去找；俄国如此*辽阔*（他把 so vast 念成‘zo vast’）；对任何非俄罗斯人来说，这都是难以想象的。还有人种学上的解释：那人民精力之旺盛。”
+「它不可能比英语丰富。」
+
+「当然，它比英语丰富。我要向您证明这一点，哪怕用字典来证明。您将会发现，这样的情况一而再、再而三地出现：英语里一个词的地方，俄语里有六七个不同的词，全是同义词，却个个都有*最*精微的个别色调差异……抽象的表达在那里，正如在一切文明的欧洲语言里那样；可俄语里还有最浩繁的*种种*天然表达，从俄罗斯天性对周遭一切影响的强烈感受里涌出来；这样一个个的词，各自洞开成一整个*观照*（aperçu）……而最有意味的是，俄国民间语言的极大丰富；再没有别的民间语言与之相似；任何一种语言里，都没有如此浩繁的亲昵小称，没有对一切自然事物如此亲密的表达。没有哪一种语言在声音上如此丰富，在色彩上如此奇异地浓烈。……*那*才是俄语。部分原因，无疑要到那浩大的风土里去找；俄国如此*辽阔*（他把 so vast 念成『zo vast』）；对任何非俄罗斯人来说，这都是难以想象的。还有人种学上的解释：那人民精力之旺盛。」
+
 ===Original===
 Miriam went forward in a dream. As Mr. Shatov’s voice went on, she forgot everything but the need to struggle to the uttermost against the quiet strange attack upon English; the double line of evidence seemed so convincing and was for the present unanswerable from any part of her small store of knowledge; but there must be an answer; meantime the suggestion that the immense range of English was partly due to its unrivalled collection of technical terms, derived from English science, commerce, sports, “all the practical life-manoeuvres” promised vibrating reflection, later.
 
 ===Chinese===
-米丽亚姆梦一般向前走着。沙托夫先生的声音滔滔不绝，她忘了一切，只记得必须竭尽全力，抵挡这场对英语的安静的奇袭；那双重论证听来如此有力，此刻凭她那点小小的知识库存，无处可以应战；但必定有答案；与此同时，另一个念头——英语的浩瀚幅员，部分源于它那无可匹敌的技术词汇库，来自英国的科学、商业、体育，“一切实际的生活运作”——则许诺了日后一阵震颤的思索。
+
+米丽亚姆梦一般向前走着。沙托夫先生的声音滔滔不绝，她忘了一切，只记得必须竭尽全力，抵挡这场对英语的安静的奇袭；那双重论证听来如此有力，此刻凭她那点小小的知识库存，无处可以应战；但必定有答案；与此同时，另一个念头——英语的浩瀚幅员，部分源于它那无可匹敌的技术词汇库，来自英国的科学、商业、体育，「一切实际的生活运作」——则许诺了日后一阵震颤的思索。
 
 ===Original===
 But somewhere outside her resentful indignation, she found herself reaching forward unresentfully towards something very far-off, and as the voice went on, she felt the touch of a new strange presence in her Europe. She listened, watching intently, far-off, hearing now only a voice, moving on, without connected meaning. … The strange thing that had touched her was somewhere within the voice; the sound of Russia. So much more strange, so much wider and deeper than the sound of German or French or any of the many tongues she had heard in this house, the inpouring impression was yet not alien. It was not *foreign*. There was no barrier between the life in it and the sense of life that came from within. It expressed that sense; in the rich, deep various sound and colour of its inflections, in the strange abruptly controlled shapeliness of the phrases of tone carrying the whole along, the voice *was* the very quality he had described, here, alive: about her in the room. It was, she now suddenly heard, the disarming, unforeign thing in the voice of kind commercial little Mr. Rodkin. Then there was an answer. There was something in common between English and this strange language that stood alone in Europe. She came back and awoke to the moment, weary. Mr. Shatov had not noticed her absence. He was talking about Russia. Unwillingly she gave her flagging attention to the Russia already in her mind; a strip of silent sunlit snow, just below Finland, St. Petersburg in the midst of it, rounded squat square white architecture piled solidly beneath a brilliant sky, low sledges smoothly gliding, drawn by three horses, bell-spanned, running wildly abreast, along the silent streets or out into the deeper silence of dark, snow-clad wolf-haunted forests that stretched indefinitely down the map; and listened as he drew swift pictures, now north, now south. Vast outlines emerged faintly, and here and there a patch remained, vivid. She saw the white nights of the northern winter, felt the breaking through of spring in a single day. Whilst she lingered at Easter festivals in churches, all rich deep colour blazing softly through clouds of incense, and imagined the mighty sound of Russian singing, she was carried away to villages scattered amongst great tracts of forest, unimaginable distances of forest, the vast forests of Germany small and homely … each village a brilliant miniature of Russia, in every hut a holy image; brilliant colouring of stained carved wood, each peasant a striking picture, filling the eye in the clear light, many “most-dignified”; their garments coloured with natural dyes, “the most pure plant-stain colours,” deep and intense. She saw the colours, mat and sheenless, yet full of light, taking the light in and in, richly, and turned grievously to the poor cheap tones in all the western shops, clever shining chemical dyes, endless teasing variety, without depth or feeling, cheating the eye of life; and back again homesick to the rich tones of reality. … She passed down the winding sweep of the Volga, a consumptive seeking health, and out into the southern plains where wild horses roamed at large, and stayed at a lodge facing towards miles and miles of shallow salt water, seagull haunted, and dotted with floating islands of reeds, so matted and interwoven that one could get out from the little shallow leaky fishing-boat and walk upon them; and over all a crystal air so life-giving that one recovered. She heard the peasants in the south singing in strong deep voices, dancing by torchlight a wild dance with a name that described the dance. …
 
 ===Chinese===
-可在她那愤愤不平的义愤之外的某处，她发觉自己毫无怨怼地向前探身，迎向一样非常遥远的东西；那声音继续着，她感到一个崭新而奇异的临在，触到了她的欧洲。她听着，凝神望着，远远的，此刻只听见一个声音，向前流去，没有连贯的意义。……那触到她的奇异之物，就在那声音之中的某处；俄国的声音。比德语或法语的声音、比她在这宅子里听过的许多语言里的任何一种，都更奇异、更宽、更深，这倾注进来的印象却并不异己。它不是*外来的*。它内里的生活，与从她内里升起的对生活的感觉之间，没有藩篱。它表达了那份感觉；用它语调的丰饶、深沉、多变的声与色，用它那些音句奇异而骤然受控的成形，载着整体向前——这声音*就是*他所描述的那种品质，就在这里，活着：在她四周的这间屋里。她此刻突然听出来，它正是那位和气、做小本生意的罗德金先生嗓音里那件解除武装的、非外来的东西。那么就有答案了。英语同这门在欧洲孤悬的奇异语言之间，有某种共通的东西。她回过神来，倦倦地醒到此刻。沙托夫先生没发觉她方才的缺席。他在谈俄国。她不情愿地把疲沓的注意力交给那已在她心里的俄国；芬兰（Finland）之下一狭条寂静的、阳光普照的雪原，圣彼得堡卧在正中，浑圆敦实的白色方形建筑，结结实实垒在明亮的天空底下，低低的雪橇平滑地滑行，三匹马拉着，铃铛横挂，并辔狂奔，沿寂静的街道，或奔进黑暗的、积雪的、狼群出没的森林那更深的寂静——森林顺着地图无边无际地延伸下去；她一面听他飞快地画出一幅幅图景，忽而北，忽而南。浩大的轮廓淡淡浮现，四处有一小块一小块地方留了下来，鲜艳。她看见了北方冬季的白夜，觉出春天在一天之内破土而来。她还在教堂的复活节庆典里流连，满堂浓丽的色彩透过香雾柔柔燃烧，想象着俄国歌咏的宏大声浪，人已被带到散落在茫茫林海间的村庄——那森林之广袤不可思议，德国的大森林相形之下又小又家常……每座村庄都是俄国的一幅鲜亮缩影，每座木屋里都有圣像；染色木雕的绚丽色彩，每个农人都是一幅夺目的画，在清亮的光里充满眼界，许多位“最尊严”；他们的衣裳用天然染料着色，“最纯粹的植物染色”，深沉而浓烈。她看见那些颜色，无光的哑色，却满含光，把光一寸寸收进去，丰丰润润；她痛心地转念想到西方一切商店里那些可怜的廉价色调，聪明闪亮的化学染料，无穷无尽撩人的花样，没有深度，没有感情，骗走眼睛里的生活；又思乡似的回到现实那丰润的色调里。……她顺伏尔加河（the Volga）蜿蜒的浩荡河身而下，一个寻求疗养的痨病人，漂出至南方的平原，野马成群漫游；她住进一间面向绵延数英里浅盐湖的旅舍，鸥鸟盘绕，湖上星星点点浮着芦苇岛，盘结交织得密密实实，人可以从那条小小的、浅浅的、漏水的渔船上下来，在岛上行走；笼罩这一切的空气水晶般澄澈，予人生命，叫人痊愈。她听见南方的农人们用高亢深沉的嗓音歌唱，在火把光里跳一种狂野的舞蹈，舞名便道出了那舞本身。……
+
+可在她那愤愤不平的义愤之外的某处，她发觉自己毫无怨怼地向前探身，迎向一样非常遥远的东西；那声音继续着，她感到一个崭新而奇异的临在，触到了她的欧洲。她听着，凝神望着，远远的，此刻只听见一个声音，向前流去，没有连贯的意义。……那触到她的奇异之物，就在那声音之中的某处；俄国的声音。比德语或法语的声音、比她在这宅子里听过的许多语言里的任何一种，都更奇异、更宽、更深，这倾注进来的印象却并不异己。它不是*外来的*。它内里的生活，与从她内里升起的对生活的感觉之间，没有藩篱。它表达了那份感觉；用它语调的丰饶、深沉、多变的声与色，用它那些音句奇异而骤然受控的成形，载着整体向前——这声音*就是*他所描述的那种品质，就在这里，活着：在她四周的这间屋里。她此刻突然听出来，它正是那位和气、做小本生意的罗德金先生嗓音里那件解除武装的、非外来的东西。那么就有答案了。英语同这门在欧洲孤悬的奇异语言之间，有某种共通的东西。她回过神来，倦倦地醒到此刻。沙托夫先生没发觉她方才的缺席。他在谈俄国。她不情愿地把疲沓的注意力交给那已在她心里的俄国；芬兰（Finland）之下一狭条寂静的、阳光普照的雪原，圣彼得堡卧在正中，浑圆敦实的白色方形建筑，结结实实垒在明亮的天空底下，低低的雪橇平滑地滑行，三匹马拉着，铃铛横挂，并辔狂奔，沿寂静的街道，或奔进黑暗的、积雪的、狼群出没的森林那更深的寂静——森林顺着地图无边无际地延伸下去；她一面听他飞快地画出一幅幅图景，忽而北，忽而南。浩大的轮廓淡淡浮现，四处有一小块一小块地方留了下来，鲜艳。她看见了北方冬季的白夜，觉出春天在一天之内破土而来。她还在教堂的复活节庆典里流连，满堂浓丽的色彩透过香雾柔柔燃烧，想象着俄国歌咏的宏大声浪，人已被带到散落在茫茫林海间的村庄——那森林之广袤不可思议，德国的大森林相形之下又小又家常……每座村庄都是俄国的一幅鲜亮缩影，每座木屋里都有圣像；染色木雕的绚丽色彩，每个农人都是一幅夺目的画，在清亮的光里充满眼界，许多位「最尊严」；他们的衣裳用天然染料着色，「最纯粹的植物染色」，深沉而浓烈。她看见那些颜色，无光的哑色，却满含光，把光一寸寸收进去，丰丰润润；她痛心地转念想到西方一切商店里那些可怜的廉价色调，聪明闪亮的化学染料，无穷无尽撩人的花样，没有深度，没有感情，骗走眼睛里的生活；又思乡似的回到现实那丰润的色调里。……她顺伏尔加河（the Volga）蜿蜒的浩荡河身而下，一个寻求疗养的痨病人，漂出至南方的平原，野马成群漫游；她住进一间面向绵延数英里浅盐湖的旅舍，鸥鸟盘绕，湖上星星点点浮着芦苇岛，盘结交织得密密实实，人可以从那条小小的、浅浅的、漏水的渔船上下来，在岛上行走；笼罩这一切的空气水晶般澄澈，予人生命，叫人痊愈。她听见南方的农人们用高亢深沉的嗓音歌唱，在火把光里跳一种狂野的舞蹈，舞名便道出了那舞本身。……
 
 ===Original===
 Throughout the recital were vivid words, each a picture of the thing it expressed. She would never forget them. Russia was *recognisable*. So was every language … but no foreign sound had brought her such an effect of strength and musical beauty and expressiveness combined. That was it. It was the strange number of things that were together in Russian that was so wonderful. In the end, back again in England, sitting in the cold dilapidated room before the table of little books, weary, opposite Mr. Shatov comfortably groaning and stretching, his eyes already brooding in pursuit of something that would presently turn into speech, she struggled feebly with a mournful uneasiness that had haunted the whole of the irrevocable expansion of her consciousness. A *German*, not a Russian ethnologist, and therefore without prejudice, had declared that the Russians were the strongest kinetic force in Europe. He proved himself disinterested by saying that the English came next. The English were “simple and fundamentally sound.” Not intelligent; but healthy in will, which the Russians were not. Then why were the Russians more forceful? What was kinetic force? And … mystery … the Russians themselves knew what they were like. “There is in Russia except in the governing and bourgeois classes almost no hypocrisy.” What was kinetic. … And religion was an “actual force” in Russia! “What is ki—”
 
 ===Chinese===
-整场叙述里满是鲜活的词，每一个都是它所表达之物的图画。她永远不会忘记它们。俄国是*可以辨认的*。每种语言都是……可从来没有哪一种外国的声音，给过她这样一种力量、音乐之美与表现力合而为一的效果。就是这个。是俄语里汇聚在一起的事物那奇异的数目，才那样奇妙。到末了，又回到英国，坐在那寒冷破败的房间里、摆在小小书本的桌前，倦倦的，对面是舒舒服服呻吟着、伸展着四肢的沙托夫先生，他的眼睛已在出神地追寻着什么，那东西转眼就要化成言语——她软软地同一阵悒悒不安搏斗，那不安一路纠缠着她意识那不可逆的扩展。一位*德国*人种学家——不是俄国人，因而不带偏见——宣称俄国人是欧洲最强的动力。他说英国人位居第二，以此证明自己不偏不倚。英国人“单纯而根本健全”。不聪明；但意志健康，俄国人则不然。那俄国人为什么更有力量？动力是什么？还有……谜……俄国人自己知道他们是什么样子。“在俄国，除了统治阶层和资产阶级，几乎没有虚伪。”什么是动力。……还有，宗教在俄国竟是一股“现实的力”！“什么是动——”
+
+整场叙述里满是鲜活的词，每一个都是它所表达之物的图画。她永远不会忘记它们。俄国是*可以辨认的*。每种语言都是……可从来没有哪一种外国的声音，给过她这样一种力量、音乐之美与表现力合而为一的效果。就是这个。是俄语里汇聚在一起的事物那奇异的数目，才那样奇妙。到末了，又回到英国，坐在那寒冷破败的房间里、摆着小小书本的桌前，倦倦的，对面是舒舒服服呻吟着、伸展着四肢的沙托夫先生，他的眼睛已在出神地追寻着什么，那东西转眼就要化成言语——她软软地同一阵悒悒不安搏斗，那不安一路纠缠着她意识那不可逆的扩展。一位*德国*人种学家——不是俄国人，因而不带偏见——宣称俄国人是欧洲最强的动力。他说英国人位居第二，以此证明自己不偏不倚。英国人「单纯而根本健全」。不聪明；但意志健康，俄国人则不然。那俄国人为什么更有力量？动力是什么？还有……谜……俄国人自己知道他们是什么样子。「在俄国，除了统治阶层和资产阶级，几乎没有虚伪。」什么是动力。……还有，宗教在俄国竟是一股「现实的力」！「什么是动——」
 
 ===Original===
 “Ah but you shall at least read some of our great Russian authors … at least Tourgainyeff and Tolstoy.”
@@ -693,13 +742,14 @@ Throughout the recital were vivid words, each a picture of the thing it expresse
 “Then he can’t reveal *anything*,” said Miriam. Here it was again; Mr. Shatov, too, took satire quite unquestioningly; thought it a sort of achievement, worthy of admiration. Perhaps if she could restrain her anger, she would hear at least in some wonderful explanatory continental phrase, what satire really was, and be able to settle with herself why she knew it was in the long run, waste of time; *why* the word satirist suggested someone with handsome horns and an evil clever eye and thin cold fingers. Thin. Swift was probably fearfully thin. Mr. Shatov was smiling incredulously. If he went on to explain she would miss the more important worrying thing. Novels. It was extraordinary that he should. …
 
 ===Chinese===
-“啊，可您至少要读几位我们伟大的俄国作家……至少读屠格涅夫（他把 Turgenev 念成‘Tourgainyeff’）和托尔斯泰（Tolstoy）。”
 
-“托尔斯泰我当然听说过。”
+「啊，可您至少要读几位我们伟大的俄国作家……至少读屠格涅夫（他把 Turgenev 念成『Tourgainyeff』）和托尔斯泰（Tolstoy）。」
 
-“啊，可您要去读。他对人类心理有最深湛的认识；有最神妙的笔触。在这一点上，他升入了普遍。屠格涅夫更纯粹是俄国的，在俄国之外较难领会；更学院气；可他会最出色地向您揭示俄国的贵族。他是个愤世的讽刺家。”
+「托尔斯泰我当然听说过。」
 
-“那他就什么也揭示不了，”米丽亚姆说。又是这一套；沙托夫先生也全盘照收讽刺；把它当成一种成就，值得钦佩。也许，只要她按得住火气，她至少能从某个绝妙的、解说性的大陆短语里，听到讽刺究竟是什么，从而跟她自己把账算清：为什么她知道它到头来终是浪费时间；为什么“讽刺家”这个词叫人想起一个长着漂亮犄角、一只恶毒的聪明眼睛和冰冷瘦手指的人。瘦。斯威夫特（Swift）恐怕瘦得吓人。沙托夫先生正微笑着，一脸不敢相信。他若接着解释下去，她就要错过那更要紧的烦心事了。小说。他竟然会——这真是非同寻常。……
+「啊，可您要去读。他对人类心理有最深湛的认识；有最神妙的笔触。在这一点上，他升入了普遍。屠格涅夫更纯粹是俄国的，在俄国之外较难领会；更学院气；可他会最出色地向您揭示俄国的贵族。他是个愤世的讽刺家。」
+
+「那他就什么也揭示不了，」米丽亚姆说。又是这一套；沙托夫先生也全盘照收讽刺；把它当成一种成就，值得钦佩。也许，只要她按得住火气，她至少能从某个绝妙的、解说性的大陆短语里，听到讽刺究竟是什么，从而跟她自己把账算清：为什么她知道它到头来终是浪费时间；为什么「讽刺家」这个词叫人想起一个长着漂亮犄角、一只恶毒的聪明眼睛和冰冷瘦手指的人。瘦。斯威夫特（Swift）恐怕瘦得吓人。沙托夫先生正微笑着，一脸不敢相信。他若接着解释下去，她就要错过那更要紧的烦心事了。小说。他竟然会——这真是非同寻常。……
 
 ===Original===
 “I don’t care for novels. … I can’t see what they are about. They seem to be an endless fuss about nothing.”
@@ -711,22 +761,25 @@ Throughout the recital were vivid words, each a picture of the thing it expresse
 “I cannot express an opinion on English novelistic writings. But of Tolstoy it is certainly not true. *No*; it is not in general true that in fictional representations there is no actuality. I have read with my first English teacher in Moscow a story of your Myne-Reade. There was in this story a Scotch captain who remained for me most typical British. He was *very* fine this chap. This presentation here made me the more want what I have want always since a boy; to come to England.” Was Mayne Reade a novelist? Those boys’ stories were glorious. But they were about the sea; and the fifth form … “a noble three-bladed knife, minus the blades.”
 
 ===Chinese===
-“我不喜欢小说。……我看不出它们讲的是什么。它们仿佛是无休无止、无事生非。”
 
-“这话在某些情形下或许成立。可这说法太极端了。”
+「我不喜欢小说。……我看不出它们讲的是什么。它们仿佛是无休无止、无事生非。」
 
-“是极端。又怎样？一句话若是真的，怎么会太极端？”
+「这话在某些情形下或许成立。可这说法太极端了。」
 
-“对英国的小说写作，我无从表达意见。但对托尔斯泰，这当然不成立。*不*；说虚构作品中没有实在，这普遍地不成立。我当年在莫斯科，同我的第一位英文老师一起读过你们梅恩·里德（Mayne Reade，他念成‘Myne-Reade’）的一个故事。那故事里有位苏格兰船长，在我心里始终是最典型的英国人。这家伙*非常*出色。这里的这一番话，更叫我想要那件我从小男孩时起就一直想要的东西；到英国来。”梅恩·里德算小说家吗？那些男孩子的故事何等辉煌。可它们讲的是海；还有五年级……“一把高贵的三开折刀，刀片全没了。”
+「是极端。又怎样？一句话若是真的，怎么会太极端？」
+
+「对英国的小说写作，我无从表达意见。但对托尔斯泰，这当然不成立。*不*；说虚构作品中没有实在，这普遍地不成立。我当年在莫斯科，同我的第一位英文老师一起读过你们梅恩·里德（Mayne Reade，他念成『Myne-Reade』）的一个故事。那故事里有位苏格兰船长，在我心里始终是最典型的英国人。这家伙*非常*出色。这里的这一番话，更叫我想要那件我从小男孩时起就一直想要的东西；到英国来。」梅恩·里德算小说家吗？那些男孩子的故事何等辉煌。可它们讲的是海；还有五年级……「一把高贵的三开折刀，刀片全没了。」
+
 ===Original===
 “There’s a thing called the Ebb-Tide,” she began, wondering how she could convey her impression of the tropical shore; but Mr. Shatov’s attention, though polite, was wandering, “I’ve read some of Gorki’s short stories,” she finished briskly. They were not novels; they were alive in some way English books were not. Perhaps all Russian books were. …
 
 “Ah *Gorrrki*. He is come out direct from the peasantry; very powerfully strange and rough presentations. He may be called the apostle of *misère*.”
 
 ===Chinese===
-“有一本书叫《退潮》（The Ebb-Tide），”她开口道，想着怎样才能把自己对那片热带海岸的印象传达出去；可沙托夫先生的注意力虽然客气，却已经游移了，“我读过几篇高尔基（Gorki）的短篇，”她干脆地收了尾。那不是小说；它们以某种英国书所没有的方式活着。也许所有的俄国书都是。……
 
-“啊，*高尔基（他念成‘Gorrrki’）*。他直接从农民中走了出来；非常强悍、奇异而粗粝的呈现。他可以称作苦难（misère）的使徒。”
+「有一本书叫《退潮》（The Ebb-Tide），」她开口道，想着怎样才能把自己对那片热带海岸的印象传达出去；可沙托夫先生的注意力虽然客气，却已经游移了，「我读过几篇高尔基（Gorki）的短篇，」她干脆地收了尾。那不是小说；它们以某种英国书所没有的方式活着。也许所有的俄国书都是。……
+
+「啊，*高尔基（他念成『Gorrrki』）*。他直接从农民中走了出来；非常强悍、奇异而粗粝的呈现。他可以称作苦难（misère）的使徒。」
 
 ===Original===
 … the bakery and the yard; the fighting eagles, the old man at the prow of the boat with his daughter-in-law. … All *teaching* something. How did people find it out?
@@ -734,9 +787,10 @@ Throughout the recital were vivid words, each a picture of the thing it expresse
 “But really I must tell you of yesterday,” said Mr. Shatov warmly. “I have made a *Schach-Partei*. That was for me *very good*. It include also a certain exploration of London. That is for me I need not say most *fascinatink*.” Miriam listened eagerly. The time was getting on; they had done no work. She had not once corrected him and he was plunging into his preliminary story as if their hour had not yet begun. She was to share. …
 
 ===Chinese===
+
 ……面包房和院子；搏斗的鹰，船头那位带着儿媳的老头。……全都在*教*人什么。人们是怎么发现的呢？
 
-“可我真的必须跟您讲讲昨天了，”沙托夫先生热切地说。“我下了一盘*棋*（Schach-Partei，德语：一局棋）。那对我来说*非常好*。其中还包括了一番对伦敦的探索。那对我，不用说，是最*迷人的（他念成‘fascinatink’）*。”米丽亚姆热切地听着。时间越来越晚；他们还没做一点功课。她一次也没纠正过他，而他一头扎进他的开场故事，仿佛他们的钟点还没有开始。她将有份分享。……
+「可我真的必须跟您讲讲昨天了，」沙托夫先生热切地说。「我下了一盘*棋*（Schach-Partei，德语：一局棋）。那对我来说*非常好*。其中还包括了一番对伦敦的探索。那对我，不用说，是最*迷人的（他念成『fascinatink』）*。」米丽亚姆热切地听着。时间越来越晚；他们还没做一点功课。她一次也没纠正过他，而他一头扎进他的开场故事，仿佛他们的钟点还没有开始。她将有份分享。……
 
 ===Original===
 “There was on one of these many omnibuses a gentleman who tell me where in London I shall obtain a genuine coffee. Probably you know it is at this Vienna Café, in Holeborne. You do not know this place? *Strange.* It is quite near to you all the time. Almost at your British Museum. Ah; this gentleman has told me too a most funny story of a German who go there proudly talking English. He was waiting; ach they are very slow in this place, and at last he shouts for everyone to hear, Vaiter! Venn shall I become a cup of coffee?”
@@ -744,9 +798,10 @@ Throughout the recital were vivid words, each a picture of the thing it expresse
 Miriam laughed her delight apprehensively. “Ah, I like very much these stories,” he was saying, his eyes dreamily absent, she feared, on a memory-vista of similar anecdotes. But in a moment he was alive again in his adventure. “It was at London Bridge. I have come all the way, walkingly, to this Café. It is a strange place. Really *glahnend*; Viennese; very dirrty. But coffee most excellent; just as on the Continent. You shall go there; you will see. Upstairs it is most dreadful. More dirrty; and in an intense gloom of smoke, very many men, ah they are dreadful, I could not describe to you. Like monkeys; but all in *Schach-parteis*. That shall be very good for me. I am most enthusiastic with this game since a boy.”
 
 ===Chinese===
-“在那许多公共马车的一辆上，有一位先生告诉了我，在伦敦哪里能喝到地道的咖啡。多半您知道，是在那家维也纳咖啡馆（Vienna Café），在霍尔本（他说成‘Holeborne’，即 Holborn）。您不知道这地方？*奇怪。*它其实一直就在您近旁。几乎就在你们的大英博物馆旁边。啊；这位先生还给我讲了一个最好笑的故事，说有个德国人到那里，得意洋洋地讲英语。他等着；哎呀，那地方上东西非常慢，最后他大声喊出来，好让每个人都听见：‘服务员（Vaiter）！我什么时候才能得到一杯咖啡（Venn shall I become a cup of coffee）？’”
 
-米丽亚姆提心吊胆又满心欢喜地笑了。“啊，我非常喜欢这些故事，”他正说着，眼睛梦一般放空了——她担心，是落在了一条同类轶事的记忆长廊上。可一转眼，他又活在了他的历险里。“那是在伦敦桥。我一路走着去的，一直走到那家咖啡馆。那是个奇特的地方。真是*晃眼*（glahnend，他夹了句德语）；维也纳派头；非常脏（他说成‘dirrty’）。可咖啡好极了；同大陆上的一模一样。您该去一趟；您会看到的。楼上就非常可怕了。更脏；还有浓得化不开的烟雾，许许多多男人，哎呀他们都可怕得很，我没法向您形容。像猴子；可全都在下*棋*（Schach-parteis）。那对我非常有好处。这游戏我从男孩时起就最热心了。”
+「在那许多公共马车的一辆上，有一位先生告诉了我，在伦敦哪里能喝到地道的咖啡。多半您知道，是在那家维也纳咖啡馆（Vienna Café），在霍尔本（他说成『Holeborne』，即 Holborn）。您不知道这地方？*奇怪。*它其实一直就在您近旁。几乎就在你们的大英博物馆旁边。啊；这位先生还给我讲了一个最好笑的故事，说有个德国人到那里，得意洋洋地讲英语。他等着；哎呀，那地方上东西非常慢，最后他大声喊出来，好让每个人都听见：『服务员（Vaiter）！我什么时候才能得到一杯咖啡（Venn shall I become a cup of coffee）？』」
+
+米丽亚姆提心吊胆又满心欢喜地笑了。「啊，我非常喜欢这些故事，」他正说着，眼睛梦一般放空了——她担心，是落在了一条同类轶事的记忆长廊上。可一转眼，他又活在了他的历险里。「那是在伦敦桥。我一路走着去的，一直走到那家咖啡馆。那是个奇特的地方。真是*晃眼*（glahnend，他夹了句德语）；维也纳派头；非常脏（他说成『dirrty』）。可咖啡好极了；同大陆上的一模一样。您该去一趟；您会看到的。楼上就非常可怕了。更脏；还有浓得化不开的烟雾，许许多多男人，哎呀他们都可怕得很，我没法向您形容。像猴子；可全都在下*棋*（Schach-parteis）。那对我非常有好处。这游戏我从男孩时起就最热心了。」
 
 ===Original===
 “Billiards?”
@@ -758,19 +813,21 @@ Why should he look so astonished and impatiently explain so reproachfully and in
 “Oh no. He is in London; stewdye-ink medicine.”
 
 ===Chinese===
-“台球？”
 
-他为什么要露出那么惊讶的神情，又那样又责备又纵容地急急解释？她领会了他双手动作的意思。他是位下国际象棋的人——“一种古老得多的游戏——*uralt*（德语：太古）——而且最需心智，是唯一真正的抽象游戏。”英国的棋手会说得多么不一样啊。她端详着他那急切而收束的活力。俄国的棋手始终是活的。下棋需要心智吗？纯粹的战术。她该不该宣布，下棋是一种可怕的、乏味的放纵，哪儿也通不到？也许他会有本事向她证明并非如此。……为什么德国人把两个人下棋叫作一“局”棋（Schach-Partei）？“我在那儿遇到了一个人，一位波兰医生。我们下了几局，一直下到咖啡馆打烊，然后我们到他房间里接着下，下到天亮。啊，那真是最美不过。”
+「台球？」
 
-“你们以前认识吗？”
+他为什么要露出那么惊讶的神情，又那样又责备又纵容地急急解释？她领会了他双手动作的意思。他是位下国际象棋的人——「一种古老得多的游戏——太古的（*uralt*）——而且最需心智，是唯一真正的抽象游戏。」英国的棋手会说得多么不一样啊。她端详着他那急切而收束的活力。俄国的棋手始终是活的。下棋需要心智吗？纯粹的战术。她该不该宣布，下棋是一种可怕的、乏味的放纵，哪儿也通不到？也许他会有本事向她证明并非如此。……为什么德国人把两个人下棋叫作一「局」棋（Schach-Partei）？「我在那儿遇到了一个人，一位波兰医生。我们下了几局，一直下到咖啡馆打烊，然后我们到他房间里接着下，下到天亮。啊，那真是最美不过。」
 
-“哦，不。他在伦敦；研读医学（他说成‘stewdye-ink’）。”
+「你们以前认识吗？」
+
+「哦，不。他在伦敦；研读医学（他说成『stewdye-ink』）。」
 
 ===Original===
 “St*uddy*ing,” said Miriam impatiently, lost in incredulous contemplation. It could not be true that he had sat all night playing chess with a stranger. If it were true, they must both be quite insane … the door was opening. Sissie’s voice, and Mr. Shatov getting up with an eager polite smile. Footsteps crossing the room behind her; Mr. Shatov and a tall man shaking hands on the hearthrug; two inextricable voices; Mr. Shatov’s presently emerging towards her, deferentially, “I present you Dr. Veslovski.” The Polish doctor, gracefully bowing from a cold narrow height, Mr. Shatov, short, dumpy, deeply-radiant little friend, between them; making a little speech, turning from one to the other. The Polish head was reared again on its still cold grey height; undisturbed. … Perfect. Miriam had never seen anything so perfectly beautiful. Every line of the head and face harmonious; the pointed beard finishing the lines with an expressiveness that made it also a feature, one with the rest. Even the curious long narrow capless flatly lying foreign boots, furrowed with mud-stiffened cracks, and the narrowly cut, thin, shabby grey suit shared the distinction of the motionless reined-in head. Polish beauty. If that were Polish beauty the Poles were the most beautiful people in Europe. Polish; the word suggested the effect, its smooth liquid sheen, sinuous and graceful without weakness … the whole word was at home in the eyes; horribly beautiful, abysses of fathomless foreign … any kind of known happenings were unthinkable behind those eyes … yet he was here; come to play chess with Mr. Shatov who had not expected him until Sunday, but would go now immediately with her permission, to fetch his set from upstairs. She lingered as he hurried away, glancing at the little books on the table. The Emerson was not among them. The invisible motionless figure on the hearthrug had brought her a message she had forgotten in her annoyance at his intrusion. Going from the room towards his dim reflection in the mirror near the door she approached the waiting thought—Mr. Shatov’s voice broke in, talking eagerly to Mrs. Bailey on the floor below. From the landing she heard him beg that it might be some *large* vessel, quite *voll* tea; some drapery to enfold it, and that the gazz might be left alight. They were going to play chess, through the night, in that cold room … but the thought was gladly there. The Polish doctor’s presence had confirmed Mr. Shatov’s story. It had not been a young man’s tale to cover an escapade.
 
 ===Chinese===
-“是‘研*究*（studying）’，”米丽亚姆不耐烦地说，沉浸在难以置信的注视里。他同一位陌生人坐了一整夜下棋，这不可能是真的。若是真的，他们俩准都疯了……门开了。西西的声音，还有沙托夫先生带着热切的礼貌笑容起身。脚步声在她背后穿过房间；沙托夫先生同一个高个子男人在炉前地毯上握手；两副缠在一起的嗓音；沙托夫先生的那副随即朝她浮出来，恭敬地，“我向您介绍，维斯洛夫斯基医生（Dr. Veslovski）。”波兰医生从他清冷、窄高的身量上优雅地俯身行礼，沙托夫先生，那矮矮壮壮、光华深沉的小朋友，站在两人中间；作着小小的致辞，从这个转向那个。那颗波兰的头颅又昂在它静止、清冷的灰色高度上；纹丝不动。……完美。米丽亚姆从未见过这样完美漂亮的东西。头颅与面容的每一根线条都和谐；尖尖的山羊胡给线条收了尾，收得那么富有表情，竟也成了一处五官，与其余浑然一体。连那双古怪的长而窄、无靴帮、平塌塌躺着的外国靴子——靴面皲裂着干硬的泥沟——和那身裁得窄窄的、单薄的寒酸灰西装，也分享了那颗静止、受勒的头颅的气度。波兰之美。若那就是波兰之美，波兰人便是欧洲最美的人。波兰的；这个词本身就暗合了那效果，它光滑流润的光泽，蜿蜒优雅而不失筋骨……整个这个词，在那双眼睛里安了家；美得骇人，一口无底的外国的深渊……一切已知的世事，在那双眼睛后面都不可想象……可他就在这儿；来同沙托夫先生下棋——沙托夫先生原以为他要星期天才来——但若蒙她俯允，他这就立刻上楼去取棋具。他匆匆离去时，她留了片刻，瞥了一眼桌上的小书。爱默生不在其中。炉前地毯上那个看不见的、一动不动的身影，给她带来了一样东西——方才因他闯入而生的恼怒里，她忘了它。她朝门边镜子里他那朦胧的映像走去，走近那个等候着的念头——沙托夫先生的声音插了进来，在楼下同贝利太太热切地交谈。从楼梯口，她听见他央求：要一只*大*些的器皿，茶要*满满*的（voll）；要一点布帛把它裹起来；还有，煤气灯（gazz）要让它亮着。他们要下棋，下通宵，在那间冰冷的屋里……可那个念头已在，欢喜地在。波兰医生的到场，证实了沙托夫先生的故事。那不是一个年轻人用来遮掩一场胡闹的编造。
+
+「是『研*读*（studying）』，」米丽亚姆不耐烦地说，沉浸在难以置信的注视里。他同一位陌生人坐了一整夜下棋，这不可能是真的。若是真的，他们俩准都疯了……门开了。西西的声音，还有沙托夫先生带着热切的礼貌笑容起身。脚步声在她背后穿过房间；沙托夫先生同一个高个子男人在炉前地毯上握手；两副缠在一起的嗓音；沙托夫先生的那副随即朝她浮出来，恭敬地，「我向您介绍，维斯洛夫斯基医生（Dr. Veslovski）。」波兰医生从他清冷、窄高的身量上优雅地俯身行礼，沙托夫先生，那矮矮壮壮、光华深沉的小朋友，站在两人中间；作着小小的致辞，从这个转向那个。那颗波兰的头颅又昂在它静止、清冷的灰色高度上；纹丝不动。……完美。米丽亚姆从未见过这样完美漂亮的东西。头颅与面容的每一根线条都和谐；尖尖的山羊胡给线条收了尾，收得那么富有表情，竟也成了一处五官，与其余浑然一体。连那双古怪的长而窄、无靴帮、平塌塌躺着的外国靴子——靴面皲裂着干硬的泥沟——和那身裁得窄窄的、单薄的寒酸灰西装，也分享了那颗静止、受勒的头颅的气度。波兰之美。若那就是波兰之美，波兰人便是欧洲最美的人。波兰的；这个词本身就暗合了那效果，它光滑流润的光泽，蜿蜒优雅而不失筋骨……整个这个词，在那双眼睛里安了家；美得骇人，一口无底的外国的深渊……一切已知的世事，在那双眼睛后面都不可想象……可他就在这儿；来同沙托夫先生下棋——沙托夫先生原以为他要星期天才来——但若蒙她俯允，他这就立刻上楼去取棋具。他匆匆离去时，她留了片刻，瞥了一眼桌上的小书。爱默生不在其中。炉前地毯上那个看不见的、一动不动的身影，给她带来了一样东西——方才因他闯入而生的恼怒里，她忘了它。她朝门边镜子里他那朦胧的映像走去，走近那个等候着的念头——沙托夫先生的声音插了进来，在楼下同贝利太太热切地交谈。从楼梯口，她听见他央求：要一只*大*些的器皿，茶要*满满*的（voll）；要一点布帛把它裹起来；还有，煤气灯（gazz）要让它亮着。他们要下棋，下通宵，在那间冰冷的屋里……可那个念头已在，欢喜地在。波兰医生的到场，证实了沙托夫先生的故事。那不是一个年轻人用来遮掩一场胡闹的编造。
 
 ## II / II
 
@@ -826,41 +883,42 @@ Miriam looked up. Mr. Leyton was gazing and grinning.
 Miriam was quite satisfied. The cousin’s opinion went for nothing; a boy *would* like pantomime effects. But the hat was neither ugly nor dowdy. She would be able to tear down Oxford Street, no matter how ugly the cold made her feel, looking *fast*. It would help her to carry off meeting Mr. Shatov. *He* would not notice hats. But the extraordinary, rather touching thing was that Mr. Leyton should trouble at all. As if she belonged to his world and he were in some way responsible.
 
 ===Chinese===
-“我*说*。”
 
-“*你*说什么，”米丽亚姆应道，眼睛没离开汤。莱顿先生有了话题；她可以用半个心思把它维持下去，自己安安稳稳地继续歇着，为下午养精蓄锐。下星期哪天，她要为那本书向他发难。……
+「我*说*。」
 
-“我*说*。你说呢，乔治？”
+「*你*说什么，」米丽亚姆应道，眼睛没离开汤。莱顿先生有了话题；她可以用半个心思把它维持下去，自己安安稳稳地继续歇着，为下午养精蓄锐。下星期哪天，她要为那本书向他发难。……
 
-“我？行啊。我说，我说，我说，随您吩咐，大人。”
+「我*说*。你说呢，乔治？」
+
+「我？行啊。我说，我说，我说，随您吩咐，大人。」
 
 米丽亚姆抬起头。莱顿先生正咧嘴笑着盯着看。
 
-“怎么了？”她没好气地问。他的眼睛落在她的软帽上。
+「怎么了？」她没好气地问。他的眼睛落在她的软帽上。
 
-“*哪儿*弄来那顶帽子的？*到底*哪儿弄来那块‘瓦片’啊，”表弟心不在焉地唱着，忙着对付他的午饭。
+「*哪儿*弄来那顶帽子的？*到底*哪儿弄来那块『瓦片』啊，」表弟心不在焉地唱着，忙着对付他的午饭。
 
-“你要是*非*要知道，那是我自己做的，”米丽亚姆说。表弟望过来；一双大眼睛毫无表情、不含主见。
+「你要是*非*要知道，那是我自己做的，」米丽亚姆说。表弟望过来；一双大眼睛毫无表情、不含主见。
 
-“戴着它出门？”*这是*怎么了；莱顿先生以前从没留意过她的任何东西；要么它糟得吓人，要么当真相当出彩，而他不知不觉地对“她竟戴着一副出彩的样子四处走动”生出不忿。
+「戴着它出门？」*这是*怎么了；莱顿先生以前从没留意过她的任何东西；要么它糟得吓人，要么当真相当出彩，而他不知不觉地对「她竟戴着一副出彩的样子四处走动」生出不忿。
 
-“怎么不？”
+「怎么不？」
 
-“呃；看着有点像音乐喜剧。”
+「呃；看着有点像音乐喜剧。」
 
-“好厚的脸皮，”表弟评论道；“这可真是若无其事的无耻；你昏了头，莱顿。”莱顿先生不再看了；那是他由衷的兄弟之见；他觉得这软帽俗艳。是那两片翅膀，在前额正中会合；他指的是童话哑剧；他不知道那两片翅膀多廉价；他被那效果震住了；它*确实*出彩；廉价又可恨；可它衬她；哑剧式的效果就是衬她。异议又在哪里？
+「好厚的脸皮，」表弟评论道；「这可真是若无其事的无耻；你昏了头，莱顿。」莱顿先生不再看了；那是他由衷的兄弟之见；他觉得这软帽俗艳。是那两片翅膀，在前额正中会合；他指的是童话哑剧；他不知道那两片翅膀多廉价；他被那效果震住了；它*确实*出彩；廉价又可恨；可它衬她；哑剧式的效果就是衬她。异议又在哪里？
 
-“那就好。我很高兴。我喜欢音乐喜剧。”
+「那就好。我很高兴。我喜欢音乐喜剧。」
 
-“哦；你满意就好。只要你不怕显得轻佻。”
+「哦；你满意就好。只要你不怕显得轻佻。」
 
-“喂，我说，老兄，嘴下留情啊，”表弟红着脸说。
+「喂，我说，老兄，嘴下留情啊，」表弟红着脸说。
 
-“那你说呢？你自己觉得怎么样？直说。”
+「那你说呢？你自己觉得怎么样？直说。」
 
-“我觉得它漂亮极了。”
+「我觉得它漂亮极了。」
 
-“*我*觉得它妖艳得很。”
+「*我*觉得它妖艳得很。」
 
 米丽亚姆相当满意。表弟的意见一文不值；男孩子*就是*会喜欢哑剧效果。可这帽子既不丑也不土。这样她就能一路飞奔下牛津街，不管冻得多难看，看起来一副*妖艳*模样。这能帮她撑住同沙托夫先生的会面。*他*是不会留意帽子的。可那件不寻常、甚至动人的事是：莱顿先生竟然会在意。仿佛她属于他的世界，仿佛他对她负着某种责任。
 
@@ -914,53 +972,54 @@ Miriam was quite satisfied. The cousin’s opinion went for nothing; a boy *woul
 “Good morning,” said the two voices. Mr. Leyton held the door open and raised his voice to follow her up the stairs. “We’re discussing matters somewhat beyond your ken.”
 
 ===Chinese===
-“好吧莱顿先生；它就是妖艳；随便那是什么意思。”
 
-“老莱顿认为帽子就该慢悠悠。”
+「好吧莱顿先生；它就是妖艳；随便那是什么意思。」
 
-“听着，小老弟，你竟敢教你的——”
+「老莱顿认为帽子就该慢悠悠。」
 
-“教你的太爷爷懂规矩。”
+「听着，小老弟，你竟敢教你的——」
 
-“我看不出有什么失礼；我不过发表了一点见解，而且我相信亨德森小姐也同意。”
+「教你的太爷爷懂规矩。」
 
-“哦那是自然；绝——*对*——是——的；”米丽亚姆讥诮地唱道。“请不必为敝人帽子的‘速度’费心，莱顿先生。”这句相当漂亮，像社会小说里的对白。……
+「我看不出有什么失礼；我不过发表了一点见解，而且我相信亨德森小姐也同意。」
 
-“那么，我说，只要你*满意*就好。”
+「哦那是自然；绝——*对*——是——的；」米丽亚姆讥诮地唱道。「请不必为敝人帽子的『速度』费心，莱顿先生。」这句相当漂亮，像社会小说里的对白。……
 
-“啊。那是另一回事。下回我要买帽子，就去邦德街。多省事，多简单。”
+「那么，我说，只要你*满意*就好。」
 
-“今天看报了吗，乔治？”
+「啊。那是另一回事。下回我要买帽子，就去邦德街。多省事，多简单。」
 
-“报纸？报纸么？没工夫。”
+「今天看报了吗，乔治？」
 
-“看《英国医学杂志》（B.M.J.）了吗？”
+「报纸？报纸么？没工夫。」
 
-“没看过，长官。”
+「看《英国医学杂志》（B.M.J.）了吗？」
 
-“亏你还是个有志从医的。”
+「没看过，长官。」
 
-“该是个‘断气’的从医者了，”乔治打了个呼哨般的调子喊道，“要是那些连篇大作我全都读完的话。”
+「亏你还是个有志从医的。」
 
-“嗯。舍恩克（Schenck）又有新爆料了。”
+「该是个『断气』的从医者了，」乔治打了个呼哨般的调子喊道，「要是那些连篇大作我全都读完的话。」
 
-“他是谁？在家的时候是干什么的？”
+「嗯。舍恩克（Schenck）又有新爆料了。」
 
-“你知道的。舍恩克，老兄；*舍恩克*。*你*知道的。”
+「他是谁？在家的时候是干什么的？」
 
-“哦，抱歉；行吧。他现在又在咕哝什么？”
+「你知道的。舍恩克，老兄；*舍恩克*。*你*知道的。」
 
-“还是那一套；只是更多了，”莱顿先生咯咯笑道。
+「哦，抱歉；行吧。他现在又在咕哝什么？」
 
-“要是已经半点了我可得走了，”米丽亚姆斩钉截铁地宣布。两块怀表同时掏了出来。
+「还是那一套；只是更多了，」莱顿先生咯咯笑道。
 
-“那我劝你麻利点儿开溜——已经差二十分了。你最好把那篇文章*好好读读*，小子。”米丽亚姆叠好餐巾。
+「要是已经半点了我可得走了，」米丽亚姆斩钉截铁地宣布。两块怀表同时掏了出来。
 
-“好嘞。不劳费心。”
+「那我劝你麻利点儿开溜——已经差二十分了。你最好把那篇文章*好好读读*，小子。」米丽亚姆叠好餐巾。
 
-“*搞*什么名堂？再见，”米丽亚姆说着离席。
+「好嘞。不劳费心。」
 
-“再见，”两个声音齐声道。莱顿先生替她拉住门，提高嗓门追着她上楼梯：“我们谈论的事嘛，可有点超出你的见识范围喽。”
+「*搞*什么名堂？再见，」米丽亚姆说着离席。
+
+「再见，」两个声音齐声道。莱顿先生替她拉住门，提高嗓门追着她上楼梯：「我们谈论的事嘛，可有点超出你的见识范围喽。」
 
 ===Original===
 She could not stay. She could not have tackled him if she had stayed. Anger was perhaps as funny as embarrassment. He would have been shocked at the idea of her quietly considering the results of Schenck’s theory, if it proved to be true; beyond her ken, indeed. It was hateful to have to leave that; he *ought* to be robbed of the one thing that he imagined gave him an advantage in the presence of women. The women in his world *would* be embarrassed by the discussion of anything to do with the reproduction of the race. *Why?* Why were the women embarrassed and the men always suggestive and facetious? If only the men could realise what they admitted by their tone; what attitude towards life.﻿ ﻿…
@@ -1018,41 +1077,47 @@ He would probably be plunging up and down the corridor with a growing impatience
 “All right; this way.” He hurried along at her side, beard forward, his yellow boots plunging in long rapid strides beneath his voluminously floating overcoat.
 
 ===Chinese===
-“我们来了，”他热切地迎上来时，她偏着头说。
 
-“让我们赶紧去见这位官员，”他用他室内的嗓音催促道。
+「我们来了，」他热切地迎上来时，她偏着头说。
 
-“好；这边走。”他在她身边疾行，胡子朝前，黄色皮鞋在飘飘荡荡的大衣底下迈着大步急急踏进。
+「让我们赶紧去见这位官员，」他用他室内的嗓音催促道。
+
+「好；这边走。」他在她身边疾行，胡子朝前，黄色皮鞋在飘飘荡荡的大衣底下迈着大步急急踏进。
 
 ===Original===
 She resented the librarian’s official manner; the appearance of the visitor, the little card he promptly produced, should have been enough. Stud. Schtu*dent*, how much more expressive than *stew*dent﻿ ﻿… to be able to go about the world for years, so-and-so, stud﻿ ﻿… all doors open and committed to nothing. She asserted herself by making suggestions in French. Mr. Shatov responded politely, also in French, and she felt the absurdity of her eager interference, holding him a prisoner, hiding his studious command of English, in order to flourish forth her knowledge. “We are not afraid even of Russian, if Mr. Shatov prefers to use his own tongue,” said the librarian. Miriam flashed a suspicious glance. He was smiling a self-conscious superior English smile. It soured into embarrassment under her eye.
 
 ===Chinese===
-她不满管理员的官派做派；这位访客的仪表，加上他利落掏出的那张小卡片，本该足够了。Stud.（学生）……Schtudent（施图登特），比 stewdent（斯图登特）有表现力多了……能顶着“某某学生”的名头在世界各地走动多年……所有的门都敞开，又不担任何干系。她改用法语提建议，借此伸张自己。沙托夫先生礼貌地也用法语回应，她这才觉出自己急切的多管闲事有多可笑：把他当俘虏扣着，藏起他勤学的英语功夫，只为炫耀她自己的那点学问。“即便用俄语我们也不怕，要是沙托夫先生更愿意用自己的语言的话，”管理员说。米丽亚姆狐疑地扫了一眼。他正堆着一个自觉高人一等的英国式微笑。在她的注视下，那笑容讪讪地垮成了尴尬。
+
+她不满管理员的官派做派；这位访客的仪表，加上他利落掏出的那张小卡片，本该足够了。学生（Stud.）……德语读音「施图登特」（Schtudent），比英语读音「斯图登特」（stewdent）有表现力多了……能顶着「某某学生」的名头在世界各地走动多年……所有的门都敞开，又不担任何干系。她改用法语提建议，借此伸张自己。沙托夫先生礼貌地也用法语回应，她这才觉出自己急切的多管闲事有多可笑：把他当俘虏扣着，藏起他勤学的英语功夫，只为炫耀她自己的那点学问。「即便用俄语我们也不怕，要是沙托夫先生更愿意用自己的语言的话，」管理员说。米丽亚姆狐疑地扫了一眼。他正堆着一个自觉高人一等的英国式微笑。在她的注视下，那笑容讪讪地垮成了尴尬。
 
 ===Original===
 “It is no matter,” said Mr. Shatov gently, “you shall immediately say me the requisite formules which I shall at once write.” He stood beautiful, the gentle unconsciously reproachful prey of English people unable to resist their desire to be effective. They stood conquered, competing in silent appreciation, as he bent writing his way into their forgotten library.
 
 ===Chinese===
-“这没有关系，”沙托夫先生温和地说，“您马上把必要的 formules（套语）说给我听，我立刻记下来。”他站在那儿，风姿俊美，是英国人那种按捺不住的想要办事见效的欲望手下、无意识的含着责备意味的猎物。他们服服帖帖站着，暗暗较着劲地欣赏，看他伏身书写，一路写进他们那被遗忘的图书馆。
+
+「这没有关系，」沙托夫先生温和地说，「您马上把必要的套语（formules）说给我听，我立刻记下来。」他站在那儿，风姿俊美，是英国人那种按捺不住的想要办事见效的欲望手下、无意识的含着责备意味的猎物。他们服服帖帖站着，暗暗较着劲地欣赏，看他伏身书写，一路写进他们那被遗忘的图书馆。
 
 ===Original===
 “Now I am pairfectly happy,” he said as he passed through the swing doors of the reading-room. His head was up radiantly singing, he was rushing trustfully forward, looking at nothing, carrying her on, close at his side, till they reached the barrier of the outmost catalogue desk. He pulled up facing her, with wide wild eyes looking at nothing. “We shall at once take Anaka*ray*ninna in *English*” he shouted in an enthusiastic whisper.
 
 ===Chinese===
-“这下我完全（pairfectly）幸福了，”穿过阅览室的弹簧门时他说。他的头颅昂扬，放着光，唱着歌，一股脑儿信赖地往前冲，什么也不看，把她带在身边，紧紧的，直到最外侧目录台构成的关卡前才收住。他在她面前急停，睁大的狂野的眼睛望着虚空。“我们这就马上用英文来读安纳卡雷尼娜（Anakarayninna，他把重音落在‘雷’上）”他热情地耳语着喊道。
+
+「这下我完全（pairfectly）幸福了，」穿过阅览室的弹簧门时他说。他的头颅昂扬，放着光，唱着歌，一股脑儿信赖地往前冲，什么也不看，把她带在身边，紧紧的，直到最外侧目录台构成的关卡前才收住。他在她面前急停，睁大的狂野的眼睛望着虚空。「我们这就马上用英文来读安纳卡雷尼娜（Anakarayninna，他把重音落在『雷』上）」他热情地耳语着喊道。
 
 ===Original===
 “We must choose seats before we get books,” murmured Miriam. There was plenty to do and explain; the revelation of her meagre attack on the riches of the library need not yet come. Were they to read together? Had he reached his goal “midst all those literatures” to spend his time in showing her Tolstoy? He followed her absently about as she filled in the time while they waited for their book, by showing all she knew of the routine of the library. “There shall of course,” he said in a gruff explanatory tone, arresting her near the entrance to the central enclosure, “be a quite exhaustive system of catalogue, but I find there is too much *formalities*; with all these little baskets.” “Ssh,” begged Miriam leading him away. She drifted to the bookshelves, showing him the one shelf she knew on the south side; there was a reader on a ladder at the very shelf. “Carlyle’s French Revolution is up there,” she said confidently. “Na, na,” he growled reproachfully, “this is a most purely unreliable fictional history, a tour de force from special individual prejudices. You should take rather Thiers.” She piloted him across to her shelf on the north side to point out the *Revue des deux Mondes* and the *North American Review*. He paused, searching along the shelves. “*Ah. Here* is books.” He drew out and flung open a heavy beautifully printed volume with wide margins on the pages; she would show him the clever little folding arrangements to hold heavy volumes; “You do not know these?” he demanded of her silence; “ah that is a great pity; it is the complete *discours de l’Académie française*; you shall immediately read them; ah, they are the most *perfect* *modèles*.” She glanced at the open page beginning “*Messieurs! Le sentiment de fierté avec laquelle je vous*”; it was a voice; exactly like the voice of Mr. Shatov. He stood with the heavy open volume, insisting in his dreadfully audible whisper on wonderful French names prefixed to the titles of addresses, fascinating subjects, one of them Mr. *Gladstone*! He looked French as he spoke; a brilliantly polished Frenchman. Why had he not gone to France? He was German too, with a German education and yet with some impatiently unexplained understanding and contempt﻿—for Germany. Why was he drawn towards England? That was the mysterious thing. What was the secret of the reverence in this man towards England and the English? He was not an anarchist. There he stood, Russian, come from all that faraway beauty, with German and French culture in his mind, longingly to England, coming to Tansley Street; unconsciously bringing her her share in his longed-for arrival and its fulfilments. She watched as he talked, marvelling at the undeserved wealth offered to her in the little figure discoursing so eagerly over the cumbrous volume, and at this moment the strange Russian book was probably waiting for them.
 
 ===Chinese===
-“拿书之前得先选座位，”米丽亚姆低声说。要做的事、要交代的事多着呢；她对自己那份对图书馆宝藏的单薄攻略，还不必和盘托出。他们是要一起读吗？他“在所有那些文学中间”抵达了他的目标，难道是为了把时间花在领她看托尔斯泰上？等书的时候，他心不在焉地跟着她，她便把自己知道的馆内规程一一指点，借此填充时间。“当然会有，”他用一种粗声的解释腔调说，在通往中央围地的入口处拦住她，“一套十分详尽的目录体系，可我发现这里*形式*（formalities）太多了；用这些小筐子。”“嘘，”米丽亚姆恳求着把他领开。她飘到书架前，指给他南侧她唯一熟悉的那一格；正好有个读者在梯子上，就在那一格。“卡莱尔的《法国革命》就在上头，”她笃定地说。“不，不，”他不以为然地低吼，“这是一部最纯粹的不可靠的虚构历史，一件出于特殊个人偏见的炫技之作（tour de force）。您不如去读梯也尔（Thiers）。”她引他到北侧她的书架，指给他看《两世界评论》（Revue des deux Mondes）和《北美评论》（North American Review）。他停下来，沿着书架搜寻。“*啊。这儿*才是书。”他抽出一本沉甸甸印制精美的卷册，书页留着宽阔的空白；她正要指给他看托住重册的那些灵巧的小折架；“您不认识这些吗？”他冲着她的沉默发问；“啊，那太遗憾了；这是法兰西学院演说（discours de l'Académie française）全集；您得马上读一读；啊，它们是最完美的*范本*（modèles）。”她瞥了一眼摊开的那页，开头是“Messieurs! Le sentiment de fierté avec laquelle je vous（诸位先生！我借此向您们表达的那种自豪之情）”；那是一个声音；同沙托夫先生的嗓音一模一样。他抱着那本摊开的厚重书卷，用他那可怕的听得见的耳语，坚持讲着冠在演讲标题前的那些美妙的法国名字，那些迷人的题目，其中一位竟是*格莱斯顿*（Gladstone）先生！他说话时看上去像个法国人；一位光彩照人的、打磨光亮的法国人。他为什么没去法国？他也是个德国人，受的是德国教育，却又怀着某种急不可耐、无从解释的对德国的了解与蔑视——。他为什么被英国吸引？这才是神秘之处。这个人对英国和英国人的敬意，秘密何在？他不是无政府主义者。他站在那里，俄罗斯人，从那全部的遥远的美里走来，头脑里装着德国和法国的文化，渴望地奔向英国，来到坦斯利街；浑然不觉地，把他渴望已久的抵达及其种种圆满中属于她的那一份，带给了她。她望着他谈讲，惊叹于这个小小的身影抱着笨重的书卷热切讲论时向她捧出的这份非分之财，而此刻，那本神秘的俄国书多半正等着他们。
+
+「拿书之前得先选座位，」米丽亚姆低声说。要做的事、要交代的事多着呢；她对自己那份对图书馆宝藏的单薄攻略，还不必和盘托出。他们是要一起读吗？他「在所有那些文学中间」抵达了他的目标，难道是为了把时间花在领她看托尔斯泰上？等书的时候，他心不在焉地跟着她，她便把自己知道的馆内规程一一指点，借此填充时间。「当然会有，」他用一种粗声的解释腔调说，在通往中央围地的入口处拦住她，「一套十分详尽的目录体系，可我发现这里*形式*（formalities）太多了；用这些小筐子。」「嘘，」米丽亚姆恳求着把他领开。她飘到书架前，指给他南侧她唯一熟悉的那一格；正好有个读者在梯子上，就在那一格。「卡莱尔的《法国革命》就在上头，」她笃定地说。「不，不，」他不以为然地低吼，「这是一部最纯粹的不可靠的虚构历史，一件出于特殊个人偏见的炫技之作（tour de force）。您不如去读梯也尔（Thiers）。」她引他到北侧她的书架，指给他看《两世界评论》（Revue des deux Mondes）和《北美评论》（North American Review）。他停下来，沿着书架搜寻。「*啊。这儿*才是书。」他抽出一本沉甸甸印制精美的卷册，书页留着宽阔的空白；她正要指给他看托住重册的那些灵巧的小折架；「您不认识这些吗？」他冲着她的沉默发问；「啊，那太遗憾了；这是法兰西学院演说（discours de l'Académie française）全集；您得马上读一读；啊，它们是最完美的*范本*（modèles）。」她瞥了一眼摊开的那页，开头是「Messieurs! Le sentiment de fierté avec laquelle je vous（诸位先生！我借此向您们表达的那种自豪之情）」；那是一个声音；同沙托夫先生的嗓音一模一样。他抱着那本摊开的厚重书卷，用他那可怕的听得见的耳语，坚持讲着冠在演讲标题前的那些美妙的法国名字，那些迷人的题目，其中一位竟是*格莱斯顿*（Gladstone）先生！他说话时看上去像个法国人；一位光彩照人的、打磨光亮的法国人。他为什么没去法国？他也是个德国人，受的是德国教育，却又怀着某种急不可耐、无从解释的对德国的了解与蔑视。他为什么被英国吸引？这才是神秘之处。这个人对英国和英国人的敬意，秘密何在？他不是无政府主义者。他站在那里，俄罗斯人，从那全部的遥远的美里走来，头脑里装着德国和法国的文化，渴望地奔向英国，来到坦斯利街；浑然不觉地，把他渴望已久的抵达及其种种圆满中属于她的那一份，带给了她。她望着他谈讲，惊叹于这个小小的身影抱着笨重的书卷热切讲论时向她捧出的这份非分之财，而此刻，那本神秘的俄国书多半正等着他们。
 
 ===Original===
 It was a big thick book. Miriam sat down before it. The lights had come on. The book lay in a pool of sharp yellow light; Tolstoy, surrounded by a waiting gloom; the secret of Tolstoy standing at her side, rapidly taking off his overcoat. He drew up the chair from the next place and sat close, flattening out the book at the first chapter and beginning to read at once, bent low over the book. She bent too, stretching her hands out beyond her knees to make herself narrow, and fastening on the title. Her anticipations fell dead. It was the name of a woman﻿ ﻿… Anna; of all names. Karenine. The story of a woman told by a man with a man’s ideas about people. But Anna Karenine was not what Tolstoy had written. Behind the ugly feebleness of the substituted word was something quite different, strong and beautiful; a whole legend in itself. Why had the translator altered the surname? Anna Kar*ay*ninna was a line of Russian poetry. His word was nothing, neither English nor French, and sounded like a face-cream. She scanned sceptically up and down the pages of English words, chilled by the fear of detecting the trail of the translator.
 
 ===Chinese===
-那是又大又厚的一本书。米丽亚姆在它面前坐下。灯亮起来了。书躺在一汪锐利的黄光里；托尔斯泰，被一圈等待着的幽暗环抱；托尔斯泰的秘密立在她身旁，正飞快脱下大衣。他把邻座的椅子拖过来紧挨着坐下，把书在第一章摊平，立刻开始朗读，身子低低地俯在书上。她也俯下身，双手伸到膝盖外面收窄自己，盯住书名。她的期待轰然倒毙。竟是一个女人的名字……安娜；千万个名字里偏偏是它。卡列宁（Karenine）。一个男人用他关于人的男式观念讲述的一个女人的故事。可安·卡列尼娜并不是托尔斯泰写下的原词。在那个被替换的词丑陋的疲软背后，是全然不同的东西，强壮而美丽；本身便是一整个传奇。译者为什么要改动这个姓氏？安纳·卡雷尼娜（Anna Karayninna）是一行俄国诗歌。他用的那个词什么也不是，既非英语也非法语，听着像一种面霜的名字。她怀疑地上下扫视那一页页英文字，生怕嗅出译者留下的踪迹，心里发冷。
+
+那是又大又厚的一本书。米丽亚姆在它面前坐下。灯亮起来了。书躺在一汪锐利的黄光里；托尔斯泰，被一圈等待着的幽暗环抱；托尔斯泰的秘密立在她身旁，正飞快脱下大衣。他把邻座的椅子拖过来紧挨着坐下，把书在第一章摊平，立刻开始朗读，身子低低地俯在书上。她也俯下身，双手伸到膝盖外面收窄自己，盯住书名。她的期待轰然倒毙。竟是一个女人的名字……安娜；千万个名字里偏偏是它。卡列宁（Karenine）。一个男人用他关于人的男式观念讲述的一个女人的故事。可「安娜·卡列宁」（Anna Karenine）并不是托尔斯泰写下的原词。在那个被替换的词丑陋的疲软背后，是全然不同的东西，强壮而美丽；本身便是一整个传奇。译者为什么要改动这个姓氏？安纳·卡雷尼娜（Anna Karayninna）是一行俄国诗歌。他用的那个词什么也不是，既非英语也非法语，听着像一种面霜的名字。她怀疑地上下扫视那一页页英文字，生怕嗅出译者留下的踪迹，心里发冷。
 
 ===Original===
 Mr. Shatov read steadily, breathing his enthusiasm in gusts, pausing as each fresh name appeared, to pronounce it in Russian and to explain the three names belonging to each character. They were all expressive; easy to remember because of their expressiveness. The threefold name, giving each character three faces, each turned towards a different part of his world, was fascinating.﻿ ﻿… Conversation began almost at once and kept breaking out; strange abrupt conversation different to any she had read elsewhere.﻿ ﻿… What was it? She wanted to hold the pages and find out; but Mr. Shatov read on and on, steadily turning the leaves. She skipped, fastening upon the patches of dialogue on her side of the open page, reading them backwards and forwards, glancing at the solid intervening portions to snatch an idea of the background. What was the mysterious difference? Why did she feel she could hear the tone of the voices and the pauses between the talk; the curious feeling of things moving and changing in the air that is always there in all conversations? Her excitement grew, drawing her upright to stare her question into the gloom beyond the lamp.
@@ -1092,41 +1157,43 @@ Mr. Shatov gurgled his laughter. “Ah that is very naive.”
 “It makes the difference that you are inexperienced,” he growled gently. That was true. She had no experience. She only *knew* it was not true. Perhaps it was true. Then life grew bleak again.﻿ ﻿… It was not true. But it was true for men. Skimmed off the surface, which was all they could see, and set up neatly in forcible quotable words. The rest could not be shown in these clever, neat phrases.
 
 ===Chinese===
-“怎么样？”沙托夫先生追问。
 
-“太迷人了。”
+「怎么样？」沙托夫先生追问。
 
-“我怎么跟您说的？这就是托尔斯*泰*，”他骄傲地说；“不过这是个最恶劣的译本。所有这些 nu（喏）和 da（是）。为什么不干脆用 well 和 yes；boszhe moi 干脆就是‘我的上帝’。不过这开头部分不如后面有趣。这本书里有托尔斯泰的自我历史。他就是列文，吉蒂就是托尔斯泰伯爵夫人。这一切最是美妙。当我们看见她在清晨；还有那婚礼的画面。唯有托尔斯泰才有那些神来之笔。我要指给您看。”
+「太迷人了。」
 
-“他为什么管它叫《安娜·卡列尼娜》？”米丽亚姆焦急地问。
+「我怎么跟您说的？这就是托尔斯*泰*，」他骄傲地说；「不过这是个最恶劣的译本。所有这些 nu（喏）和 da（是）。为什么不干脆用 well 和 yes；boszhe moi 干脆就是『我的上帝』。不过这开头部分不如后面有趣。这本书里有托尔斯泰的自我历史。他就是列文，吉蒂就是托尔斯泰伯爵夫人。这一切最是美妙。当我们看见她在清晨；还有那婚礼的画面。唯有托尔斯泰才有那些神来之笔。我要指给您看。」
 
-“当然。这是对某一类型女性的最为精湛的研究。”
+「他为什么管它叫《安娜·卡列尼娜》？」米丽亚姆焦急地问。
+
+「当然。这是对某一类型女性的最为精湛的研究。」
 
 那书的魅力仍在明晃晃地闪；却退远了，退进她心里那片孤独的、无从传达的远方。谈书似乎总是既无用又危险。它们谈的永远是别的东西。……她若不问，本可以读完这本书而不知道它是对安娜的精湛研究。为什么一本书必须是对某一样东西的精湛研究？人人都在明智地为它如痴如狂。……可若是一个人永远发现不了一本书是对什么的精湛研究，那就意味着对人人皆知、人人公认的事情无知；一种无望的、属于个人的无知与不敏；整本整本的书从头读到尾，只有碰巧别人谈起时才偶然发现它们讲的是什么，甚至那时重读一遍，发现的又主要是全然另外的东西，而且等别人讲解的都忘光了，这些倒留了下来。
 
-“我明白了，”她一副心领神会的样子说。两侧的读者都怒目而视。米丽亚姆心虚地想起自己从前对那些凑在一起嘀嘀咕咕、嘶嘶作响的人的恼怒。可当你是嘀咕的那一个时，感觉多么不同。下回她再这样冒火，她就会想起谈话的人有多投入了，试着忘掉他们。不过这终归是不对的。“我们不该说话，”她轻声道。他环顾一下，回到他的翻页中去。
+「我明白了，」她一副心领神会的样子说。两侧的读者都怒目而视。米丽亚姆心虚地想起自己从前对那些凑在一起嘀嘀咕咕、嘶嘶作响的人的恼怒。可当你是嘀咕的那一个时，感觉多么不同。下回她再这样冒火，她就会想起谈话的人有多投入了，试着忘掉他们。不过这终归是不对的。「我们不该说话，」她轻声道。他环顾一下，回到他的翻页中去。
 
-“在*这儿*呢（Heere it is）！”他用一种比他的咕哝清楚得多的喉音低语喊道；“我要把这精彩的一段指给您看。”
+「在*这儿*呢（Heere it is）！」他用一种比他的咕哝清楚得多的喉音低语喊道；「我要把这精彩的一段指给您看。」
 
-“嘘，好，”米丽亚姆坚定地低声说，凑近去看他指的那个短语。图书馆那巨大而温暖的幽暗，连同它一汪汪绿罩的快活灯光，随着她读下去，被击成一片荒芜。她荡回她的英语书的世界，朝视野圆缘四周以种种读书姿态坐着的英国人身影投去求慰的一瞥。可那段文字铁面无私地立在那里；毒液从书里滴进世界；异邦的毒，可译成了英文，因而至少有一些英国人读到。一种迎战一场已然得手的突袭的感觉，让她充满绝望。敌人远在天边，够不着地一路向前撒着更多的毒。她狂怒地转向沙托夫先生。她驳不倒那个谎言；可至少别让他若无其事地捧着它坐在她旁边。
+「嘘，好，」米丽亚姆坚定地低声说，凑近去看他指的那个短语。图书馆那巨大而温暖的幽暗，连同它一汪汪绿罩的快活灯光，随着她读下去，被击成一片荒芜。她荡回她的英语书的世界，朝视野圆缘四周以种种读书姿态坐着的英国人身影投去求慰的一瞥。可那段文字铁面无私地立在那里；毒液从书里滴进世界；异邦的毒，可译成了英文，因而至少有一些英国人读到。一种迎战一场已然得手的突袭的感觉，让她充满绝望。敌人远在天边，够不着地一路向前撒着更多的毒。她狂怒地转向沙托夫先生。她驳不倒那个谎言；可至少别让他若无其事地捧着它坐在她旁边。
 
-“我看不出有什么精彩的。这不是真的，”她说。
+「我看不出有什么精彩的。这不是真的，」她说。
 
-“啊，这很英国，”沙托夫先生容光焕发地说。
+「啊，这很英国，」沙托夫先生容光焕发地说。
 
-“是英国。*随便哪个*英国人都知道这不是真的。”
+「是英国。*随便哪个*英国人都知道这不是真的。」
 
-沙托夫先生咕噜咕噜地笑。“啊，这真是天真。”
+沙托夫先生咕噜咕噜地笑。「啊，这真是天真。」
 
-“也许是。那也改变不了什么。”
+「也许是。那也改变不了什么。」
 
-“它改变的是：您没有经验，”他温柔地低吼道。那是真的。她没有阅历。她只是*知道*它不真。也许它是真的。那么生活又黯淡下去。……它不真。可对男人是真的。从他们唯一看得见的表层撇下来，整整齐齐立成铿锵可引的字句。其余的部分，这些聪明漂亮的短语显不出来。
+「它改变的是：您没有经验，」他温柔地低吼道。那是真的。她没有阅历。她只是*知道*它不真。也许它是真的。那么生活又黯淡下去。……它不真。可对男人是真的。从他们唯一看得见的表层撇下来，整整齐齐立成铿锵可引的字句。其余的部分，这些聪明漂亮的短语显不出来。
 
 ===Original===
 “But I find the air here is most-evil. Let us rather go have tea.”
 
 ===Chinese===
-“不过我觉得这里的空气最是恶劣。我们还是去喝茶吧。”
+
+「不过我觉得这里的空气最是恶劣。我们还是去喝茶吧。」
 
 ===Original===
 Astonishment melted into her pride in leading him down through the great hall and along the beloved corridor of her solitary pacings, out into the gigantic granite smile of the Egyptian gallery, to the always sudden door of the refreshment room.
@@ -1138,19 +1205,22 @@ Astonishment melted into her pride in leading him down through the great hall an
 “If I got locked into the Museum at night I should stay in this gallery,” she said unable to bear companionship in her sanctuary without extorting some recognition of its never-failing quality.
 
 ===Chinese===
-“要是晚上被锁在博物馆里，我就待在这个展廊，”她说，受不了圣所里有人作伴，非要逼对方承认它这份从不失效的品性不可。
+
+「要是晚上被锁在博物馆里，我就待在这个展廊，」她说，受不了圣所里有人作伴，非要逼对方承认它这份从不失效的品性不可。
 
 ===Original===
 “It is certainly impressive, in a crude way,” admitted Mr. Shatov.
 
 ===Chinese===
-“它确实有感染力，以一种粗粝的方式，”沙托夫先生承认道。
+
+「它确实有感染力，以一种粗粝的方式，」沙托夫先生承认道。
 
 ===Original===
 “They are so absolutely peaceful,” said Miriam struggling on behalf of her friends with her fury at this extraordinary judgment. It had not before occurred to her that they were peaceful and that was not enough. She gazed down the vista to discover the nature of the spell they cast. “You can see them in clear light in the desert!” she exclaimed in a moment. The charm grew as she spoke. She looked forward to being alone with them again in the light of this discovery. The chill of Mr. Shatov’s indifferent response to her explanation was buried in her private acknowledgment that it was he who had forced her to discover something of the reason of her enchantment. He forced her to think. She reflected that solitude was too easy. It was necessary for certainties. Nothing could be known except in solitude. But the struggle to communicate certainties gave them new life; even if the explanation were only a small piece of the truth.﻿ ﻿… “Excuse me I leave you a moment,” he said, turning off through the maze of little figures near the door. The extraordinary new thing was that she *could* think, untroubled, in his company. She gratefully blessed his disappearing form.
 
 ===Chinese===
-“它们是那样彻底地安详，”米丽亚姆说，一边为她这些朋友抗争，一边压着对这非凡判词的怒火。她此前从未想到它们是安详的、而安详还不够。她顺着展廊的纵深望去，要找出它们施下的魔咒的性质。“在沙漠里你能看见它们沐浴在清澈的光里！”过了一会儿她喊道。她一边说，魅力一边增长。她期盼着带着这个发现的光，独自同它们重聚。沙托夫先生对她这番解释的冷淡回应，其寒意被她私下的一个承认埋掉了：正是他逼她发现了她着魔的缘由的一部分。他逼她思考。她想，独处太容易了。独处对于确定性是必要的。唯有在独处中才能有所知。可是为传达确定性而作的挣扎，给了它们新的生命；哪怕解释只是真理的一小片。……“请原谅，我离开您一会儿，”他说，转身穿过门边那些小雕像的迷宫。那件新的不寻常之事是：同他在一起，她*居然能*思考，不受搅扰。她感激地祝福他远去的背影。
+
+「它们是那样彻底地安详，」米丽亚姆说，一边为她这些朋友抗争，一边压着对这非凡判词的怒火。她此前从未想到它们是安详的、而安详还不够。她顺着展廊的纵深望去，要找出它们施下的魔咒的性质。「在沙漠里你能看见它们沐浴在清澈的光里！」过了一会儿她喊道。她一边说，魅力一边增长。她期盼着带着这个发现的光，独自同它们重聚。沙托夫先生对她这番解释的冷淡回应，其寒意被她私下的一个承认埋掉了：正是他逼她发现了她着魔的缘由的一部分。他逼她思考。她想，独处太容易了。独处对于确定性是必要的。唯有在独处中才能有所知。可是为传达确定性而作的挣扎，给了它们新的生命；哪怕解释只是真理的一小片。……「请原谅，我离开您一会儿，」他说，转身穿过门边那些小雕像的迷宫。那件新的不寻常之事是：同他在一起，她*居然能*思考，不受搅扰。她感激地祝福他远去的背影。
 
 ===Original===
 “I’m going to have toast and jam,” she announced expansively when the waitress appeared.
@@ -1170,21 +1240,22 @@ Astonishment melted into her pride in leading him down through the great hall an
 “Ach bring me just *tea*,” bellowed Mr. Shatov.
 
 ===Chinese===
-“我要烤面包片加果酱，”女侍出现时她豪爽地宣布。
 
-“给我来一大壶茶，再随便来点什么甜食，”沙托夫先生委屈地说。
+「我要烤面包片加果酱，」女侍出现时她豪爽地宣布。
 
-“Pâtisseries（法式糕点），”米丽亚姆轻声提点。
+「给我来一大壶茶，再随便来点什么甜食，」沙托夫先生委屈地说。
 
-“*pastries* 是什么”他愁苦地问。
+「糕点（Pastries），」米丽亚姆轻声提点。
 
-“*Pâtisseries*，”米丽亚姆容光焕发地说。
+「*糕点*（pastries）是什么？」他愁苦地问。
 
-“啊不，”他耐心地解释，“完全不是那个；我只要一些小个的糖点心。”
+「法式糕点（*Pâtisseries*），」米丽亚姆容光焕发地说。
 
-“没有 pastries；有蛋糕，”女侍说，一边照着镜子端详自己。
+「啊不，」他耐心地解释，「完全不是那个；我只要一些小个的糖点心。」
 
-“啊，就给我上*茶*吧，”沙托夫先生吼道。
+「没有糕点；有蛋糕，」女侍说，一边照着镜子端详自己。
+
+「啊，就给我上*茶*吧，」沙托夫先生吼道。
 
 ===Original===
 Several people looked round, but he did not appear to notice them and sat hunched, his overcoat coming up behind beyond his collar, his arms thrust out over the table, ending in grubby clasped hands. In a moment he was talking. Miriam sat taking in the change in the feeling of the familiar place under the influence of his unconcerned presence. There were the usual strangers strayed in from the galleries, little parties, sitting exposed at the central tables near the door; not quite at home, their eyes still filled with the puzzled preoccupation with which they had wandered and gazed, the relief of their customary conversation held back until they should have paid, out of their weary bewilderment some tribute of suitable comment; looking about the room, watching in separate uneasiness for material to carry them past the insoluble problem. They were unchanged. But the readers stood out anew; the world they had made for her was broken up. Those who came in twos and sat at the more sequestered tables, maddening her with endless conversations at cross purposes from unconsidered assumptions, were defeated. Their voices were covered by Mr. Shatov’s fluent monologue, and though her own voice, sounding startlingly in the room, seemed at once only an exclamatory unpractised reproduction of these accustomed voices, changing already their aspect and making her judgment of them rock insecurely in her mind, it was threaded into his unconcerned reality and would presently be real.
@@ -1202,7 +1273,8 @@ But the solitary readers, sitting in corners over books, or perched, thoughtfull
 Mr. Shatov’s dreaming face woke to prevent her adding milk to his tea, and settled again, dwelling with his far off theme. She began listening in detail to screen her base interest in her extravagant fare. “It is a remarkable fact,” he was saying and she looked up, astonished at the sudden indistinctness of his voice. His eyes met hers severely, above the rim of his cup, “but of almost universal application,” he proceeded thickly, and paused to produce between his lips a saturated lump of sugar. She stared, horrified. Very gravely, unattained by her disgust, he drew in his tea in neat noiseless sips till the sugar disappeared﻿ ﻿… when he deftly extracted another lump from the basin and went on with his story.
 
 ===Chinese===
-沙托夫先生那出神的脸醒过来，拦住她往他的茶里加奶，随即又定住，沉浸在他辽远的主题里。她开始细听，好遮掩自己对这顿奢侈茶点的卑下关心。“一个值得注意的事实是，”他正说着，她抬起头，惊异于他嗓音突然含混起来。他的目光在杯沿上方严肃地迎住她的，“而且在几乎一切场合都适用，”他含混地说下去，顿了顿，从唇间顶出一块吸饱了的糖。她瞪着，骇住了。他不慌不忙、全然不受她恶心的影响，极郑重地小口小口利落地啜着茶，直到那块糖消失……然后又灵巧地从糖钵里拈出一块，继续讲他的故事。
+
+沙托夫先生那出神的脸醒过来，拦住她往他的茶里加奶，随即又定住，沉浸在他辽远的主题里。她开始细听，好遮掩自己对这顿奢侈茶点的卑下关心。「一个值得注意的事实是，」他正说着，她抬起头，惊异于他嗓音突然含混起来。他的目光在杯沿上方严肃地迎住她的，「而且在几乎一切场合都适用，」他含混地说下去，顿了顿，从唇间顶出一块吸饱了的糖。她瞪着，骇住了。他不慌不忙、全然不受她恶心的影响，极郑重地小口小口利落地啜着茶，直到那块糖消失……然后又灵巧地从糖钵里拈出一块，继续讲他的故事。
 
 ===Original===
 The series of lumps, passing one by one without accident through their shocking task, softened in some remarkable way the history of Tourgainyeff and Madame Viardot. The protest that struggled in her to rise and express itself was held in check by his peculiar serenity. The frequent filling of his cup and the selection of his long series of lumps brought no break in his concentration.﻿ ﻿… Above the propped elbows and the cup held always at the level of his lips, his talking face was turned to hers. Expressions moved untroubled through his eyes.
@@ -1214,15 +1286,14 @@ The series of lumps, passing one by one without accident through their shocking 
 When they left the tearoom he plunged rapidly along as if unaware of his surroundings. The whole Museum was there, unexplored, and this was his first visit. He assented indifferently to her suggestion that they should just look at the Elgin Marbles, and stood unmoved before the groups, presently saying with some impatience that here, too, the air was oppressive and he would like to go into the freshness.
 
 ===Chinese===
-离开茶室时他快步向前冲，仿佛对周遭浑然不觉。整座博物馆都在这里，未曾勘探，而这才是他头一回来。对她说“就看看埃尔金大理石雕（Elgin Marbles）吧”的提议，他淡漠地应了，在那群雕像前无动于衷地站着，不多会儿便有些不耐烦地说，这里，也是，空气憋闷，他想进到新鲜空气里去。
+
+离开茶室时他快步向前冲，仿佛对周遭浑然不觉。整座博物馆都在这里，未曾勘探，而这才是他头一回来。对她说「就看看埃尔金大理石雕（Elgin Marbles）吧」的提议，他淡漠地应了，在那群雕像前无动于衷地站着，不多会儿便有些不耐烦地说，这里，也是，空气憋闷，他想进到新鲜空气里去。
 
 ===Original===
 Out in the street he walked quickly along brumming to himself. She felt they had been long acquainted; the afternoon had abolished embarrassments, but he was a stranger. She had nothing to say to him; perhaps there would be no more communications. She looked forward with uneasiness to the evening’s lesson. They were both tired; it would be an irretrievable failure to try to extend their afternoon’s achievement; and she would have to pass the intervening time alone with her growing incapability, while he recovered his tone at the dinner-table. The thought of him there, socially alive while she froze in her room, was intolerable. She too would go in to dinner﻿ ﻿… their present association was too painful to part upon. She bent their steps cheerfully in the direction of home. Excuse me, he said suddenly, I will take here fruits, and he disappeared into a greengrocer’s shop emerging presently munching from an open bag of grapes.﻿ ﻿…
 
 ===Chinese===
 到了街上，他快步走着，独自哼着什么。她觉得他们相识已久了；这个下午消灭了一切局促，可他仍是个陌生人。她对他无话可说；也许不会再有交流了。她不安地期待着晚上的课。两人都累了；硬要把下午的成果再延展下去，那将是无可挽回的失败；而她得独自捱过中间这段时光，守着自己愈长愈大的无能，他却在餐桌上恢复他的气色。想到他坐在那里，社交场上生气勃勃，而她在自己房间里冻僵，难以忍受。她也要进去吃晚饭……眼前这份交情，就这样散了未免太难受。她兴冲冲地把两人的脚步引向家的方向。失陪一下，他忽然说，我要在这儿买点水果，说着便钻进一家果蔬店，出来时已经对着一袋敞开的葡萄大嚼起来。……
-
----
 
 ===Original===
 Supposing books had no names.﻿ ﻿… Villette had meant nothing for years; a magic name until somebody said it was Brussels﻿ ﻿… she was impressed by St. Paul’s dome in the morning because it was St. Paul’s. That spoilt the part about the journey; waking you up with a start like the end of a dream. St. Paul’s sticking out through the text; someone suddenly introduced to you at a gathering, standing in front of you, blocking out the general sense of things; until you began to dance, when it came back until you stopped, when the person became a person again, with a name, and special things had to be said. St. Paul’s could not be got into the general sense of the journey; it was a quotation from another world; a smaller world than Lucy Snowe and her journey.
@@ -1242,19 +1313,18 @@ How *obliviously* they all talked on. She thanked them. With their talk flowing 
 ===Chinese===
 他们全都谈得多么*浑然忘我*啊。她感谢他们。他们的谈话流过餐桌，给中央那团金色的光晕添上一种恒久之感，而她人生中的种种失败，在屋子四下里尖声作响，却只有她自己看得见、听得着。只要她保持沉默，它们便会平息，她那条不配的人生之流，就会在他露面之前，同这些别的人生汇成一片貌似的浑然一体。……她接住了坐在对面的罗德金先生那双俄罗斯人的黑眼睛。他隔着镜片微笑，那干爽、甜润、眼睛睁得大大的微笑，头侧着在听邻座说话。她满面春风地回应，松了口气，仿佛他们刚进行完一场漫长而尽兴的交谈。他会懂的……尽管他有他那商业化的大都市生活。他接纳每一个人。他是这间屋子中央的善良。难怪贝利太太那么喜欢他、倚仗他的存在，尽管他对星期天恨得哈欠连天。他浑身发亮；他的秘密终于由沙托夫先生交到了她手里。*俄罗斯人的*善良。……俄国人懂沉默并且不害怕沉默？善良的沉默从他们的话语里生出来，又躺在话语背后，无论说过什么，事情还是原样？这话用在他身上比用在沙托夫先生身上更真……乖乖（moy word）。沙托夫在车站上跟他父亲。你从没见过那样的场面。跟那老头子说话就像跟一个搬行李的；他一开口就被他抢白得狗血淋头。……她猛地收住。若是想起他，她这只是在打发时间的事就会露馅……方才那是什么，正要敞开的；关于沉默的什么来着？
 
----
-
 ===Original===
 There is no need to go out into the world. Everything is there without anything; the world is added. And always whatever happens there is everything to return to. The pattern round her plate was life, alive, everything﻿ ﻿… what was that idea I used to have? Enough for one person in the world would be enough for everybody﻿ ﻿… how did it go? It was so clear, while the voice corneted out spoiling the sunshine,﻿ ﻿… “oh yes we were *very* jolly; very jolly party, talking all the time. Miss Hood’s song sounding out at intervals, *Halcyon* weather.”﻿ ﻿… “Do you ever feel how much there is everywhere?” “Nachah’s abundance?” “No. I don’t mean that. I mean that nearly everything is wasted. Not things, like soap; but the meanings of things. If there is enough for one person there is enough for everybody.” “You mean that one happy man makes the whole universe glad?” “He does. But I don’t mean that. I mean﻿—everything is wasted all the time, while people are looking about and arranging for more things.” “You would like to simplify life? You feel man needs but little here below?” “He doesn’t need *anything*. People go on from everything as if it were nothing and never seem to know there is anything.” “But isn’t it just the stimulus of his needs that keeps him going?” “Why need he keep going? that is just my point.” “*Je ne vois pas la nécessité*, you would say with Voltaire?” “The necessity of living? Then why didn’t he hang himself.” “I suppose because he taught in song what he learned in sorrow.”﻿ ﻿… How many people knew that Maeterlinck had explained in words what life was like inside? Seek ye first the Kingdom﻿ ﻿… the test is if people want you at their deathbeds. None of these people would want me at their deathbeds. Yet they all ask deliberate questions, shattering the universe. Maeterlinck would call them innocent questions about the weather and the crops, behind which they gently greet each other.﻿ ﻿… Women always know their questions are insincere, a treachery towards their silent knowledge.﻿ ﻿…
 
 ===Chinese===
-没有必要走进世界去。一切都在这里，不费一物；世界是额外奉送的。而且无论那里发生什么，永远有一切可以归来。她餐盘四周的纹样就是生活，活的，就是一切……我从前常有的那个念头是什么来着？够一个人在这世上用的，就够所有人用……它是怎么说的来着？它曾那么清楚，而那声音正像短号一样刺出来，糟蹋着这片阳光，……“哦是啊我们*特别*快活；特别快活的一场聚会，一直说个不停。胡德小姐的歌不时响起，《翠鸟晴日》（Halcyon weather）。”……“你可曾感觉到到处都是那么多东西？”“纳查（Nachah）的丰饶？”“不。我不是那个意思。我是说，几乎一切都被浪费了。不是东西，像肥皂那样的东西；是事物的意义。够一个人用的，就够所有人用。”“你是说，一个快乐的人让整个宇宙都高兴？”“是。可我不是那个意思。我是说——一切时时刻刻都被浪费着，而人们还在东张西望、忙着张罗更多的东西。”“你是想简化生活？你觉得人在这个尘世上需要的很少？”“他*什么*都不需要。人们把一切都当作无所谓地一路抛在身后，似乎从不知道有什么东西存在。”“可不正是他那些需求的刺激在推着他走吗？”“他干嘛非要走下去？这正是我要说的。”“‘我看不出有什么必要’（Je ne vois pas la nécessité），你会像伏尔泰那样这么说？”“活着的必要？那他干吗不把自己吊死。”“我想是因为他把悲伤中学到的东西，用歌唱教给了人。”……有多少人知道，梅特克林已经用语言把生命内里是什么样讲明白了？你们要先求他的国（Seek ye first the Kingdom）……试金石是，人临终时要不要你在床前。这些人谁也不会要我守在他们床前。可他们个个都在提出深思熟虑的问题，把宇宙震得粉碎。梅特克林会把这些问题称作关于天气和收成的无辜问题，他们借此温文地互致问候。……女人们永远知道自己的问题不真诚，是对她们沉默的知识的一种背叛。……
+
+没有必要走进世界去。一切都在这里，不费一物；世界是额外奉送的。而且无论那里发生什么，永远有一切可以归来。她餐盘四周的纹样就是生活，活的，就是一切……我从前常有的那个念头是什么来着？够一个人在这世上用的，就够所有人用……它是怎么说的来着？它曾那么清楚，而那声音正像短号一样刺出来，糟蹋着这片阳光，……「哦是啊我们*特别*快活；特别快活的一场聚会，一直说个不停。胡德小姐的歌不时响起，《翠鸟晴日》（Halcyon weather）。」……「你可曾感觉到到处都是那么多东西？」「大自然的丰饶（Nachah's abundance）？」「不。我不是那个意思。我是说，几乎一切都被浪费了。不是东西，像肥皂那样的东西；是事物的意义。够一个人用的，就够所有人用。」「你是说，一个快乐的人让整个宇宙都高兴？」「是。可我不是那个意思。我是说——一切时时刻刻都被浪费着，而人们还在东张西望、忙着张罗更多的东西。」「你是想简化生活？你觉得人在这个尘世上需要的很少？」「他*什么*都不需要。人们把一切都当作无所谓地一路抛在身后，似乎从不知道有什么东西存在。」「可不正是他那些需求的刺激在推着他走吗？」「他干嘛非要走下去？这正是我要说的。」「『我看不出有什么必要』（Je ne vois pas la nécessité），你会像伏尔泰那样这么说？」「活着的必要？那他干吗不把自己吊死。」「我想是因为他把悲伤中学到的东西，用歌唱教给了人。」……有多少人知道，梅特克林已经用语言把生命内里是什么样讲明白了？你们要先求他的国（Seek ye first the Kingdom）……试金石是，人临终时要不要你在床前。这些人谁也不会要我守在他们床前。可他们个个都在提出深思熟虑的问题，把宇宙震得粉碎。梅特克林会把这些问题称作关于天气和收成的无辜问题，他们借此温文地互致问候。……女人们永远知道自己的问题不真诚，是对她们沉默的知识的一种背叛。……
 
 ===Original===
 He must read the chapter on silence and then the piece about the old man by his lamp. That would make everything clear﻿ ﻿… where was he all this time? Dinner was nearly over. Perhaps he was going out. She contemplated her blank evening. His voice sounded in the hall. How inconvenient for people with very long eyelashes to have to wear glasses she thought, engrossing herself in a sudden vision of her neighbour’s profile. He was coming through the hall from seeing somebody out of the front door. If she could be talking to someone she would feel less huge. She tried to catch Mr. Rodkin’s eye to ask him if he had read Tolstoy. Mr. Shatov had come in, bowing his deep-voiced greeting, and begun talking to Mr. Rodkin before he was in his chair, as if they were in the middle of a conversation. Mr. Rodkin answered at once without looking at him, and they went on in abrupt sentences one against the other, the sentences growing longer as they talked.
 
 ===Chinese===
-他一定要读论沉默的那一章，然后读老人坐在灯旁的那一篇。那会让一切清楚起来……这一晌他都在哪儿？晚饭快吃完了。他也许要出门。她盘算着自己空白的夜晚。他的声音在门厅里响起。睫毛那么长的人还非得戴眼镜，多不方便啊，她想，一头扎进对邻座侧影的突然的凝视里。他正穿过门厅，从送客的前门回来。要是能正跟谁说上话，她就不会觉得自己这么庞大。她试着去接罗德金先生的目光，想问问他对过托尔斯泰没有。沙托夫先生进来了，深深一躬，压着嗓门问了好，人还没坐进椅子就已经对罗德金先生开了腔，仿佛他们正处在一场谈话的中段。罗德金先生头也不抬地立刻应答，两人便用一句顶着一句的短句谈下去，谈着谈着句子越来越长。
+他一定要读论沉默的那一章，然后读老人坐在灯旁的那一篇。那会让一切清楚起来……这一晌他都在哪儿？晚饭快吃完了。他也许要出门。她盘算着自己空白的夜晚。他的声音在门厅里响起。睫毛那么长的人还非得戴眼镜，多不方便啊，她想，一头扎进对邻座侧影的突然的凝视里。他正穿过门厅，从送客的前门回来。要是能正跟谁说上话，她就不会觉得自己这么庞大。她试着去接罗德金先生的目光，想问问他读过托尔斯泰没有。沙托夫先生进来了，深深一躬，压着嗓门问了好，人还没坐进椅子就已经对罗德金先生开了腔，仿佛他们正处在一场谈话的中段。罗德金先生头也不抬地立刻应答，两人便用一句顶着一句的短句谈下去，谈着谈着句子越来越长。
 
 ===Original===
 Sissie did not hear the remark about the weather because she too was attending to the rapid Russian sentences. She was engrossed in them, her pale blue eyes speculative and serene. Miriam watched in swift glances. The brilliant colour that Mr. Shatov had seemed to distribute when he sat down, had shrunk to himself. He sat there warm and rich, with easy movements and easily moving thoughts, his mind far away, his features animated under his raised carelessly singing eyebrows, by his irascible comments on Mr. Rodkin’s rapped-out statements. The room grew cold, every object stiff with lifeless memory, as they sat talking Mr. Rodkin’s business. Everyone sitting round the table was clean-cut, eaten into by the raw edge of the winter night, gathered for a moment in the passing gaslit warmth, to separate presently and face an everlastingly renewed nothingness.﻿ ﻿… The charm of the Russian words, the fascination of grasping the gist of the theme broke in vain against the prevailing chill. If the two should turn away from each other and bend their glowing faces, their strangely secure foreign independence towards the general bleakness, its dreadful qualities would swell to a more active torment, all meanings lost in empty voices uttering words that no one would watch or explain. There was a lull. Their conversation was changing. Mr. Shatov had sat back in his chair with a Russian word that hung in the air and spread music. His brows had come down and he was glancing thoughtfully about the table. She met Mr. Rodkin’s eyes and smiled and turned again to Sissie with her remark about the weather. Sissie’s face came round surprised. She disagreed, making a perfect comment on the change that left Miriam marvelling at her steady ease of mind. She agreed in an enthusiastic paraphrase, her mind busy on the hidden source of her random emphasis. It could rest, everything could rest for awhile, for a little time to come, for some weeks perhaps.﻿ ﻿… But he would bring all those books; with special meanings in them that everyone seemed to understand and agree about; real at the beginning and then going off into things and never coming back. Why could she not understand them? Finding things without following the story was like being interested in a lesson without mastering what you were supposed to master and not knowing anything about it afterwards that you could pass on or explain. Yet there *was* something, or why did school which had left no knowledge and no facts seem so alive? Why did everything seem alive in a way it was impossible to explain? Perhaps part of the wrong of being a lazy idiot was being happy in a way no one else seemed to be happy.
@@ -1266,7 +1336,8 @@ Sissie did not hear the remark about the weather because she too was attending t
 If one was an idiot, people like Mr. Shatov would not.﻿ ﻿… He looked straight across, a swift observant glance. She turned once more towards Sissie making herself smilingly one with the conversation that was going on between her and her further neighbour and listened eagerly across the table; “*Gracieuse*” Mr. Shatov was saying at the end of a sentence, dropping from objection to restatement. Mr. Rodkin had asked him if he did not think her pretty. That would be his word. He would have no other word. Mr. Shatov had looked considering the matter for the first time. “*Gracieuse.*” Surely that was the very last thing she could be. But he thought it.
 
 ===Chinese===
-一个人若是呆子，沙托夫先生这样的人是不会……的。他径直望过来，迅疾而察鉴的一瞥。她再次转向西西，笑吟吟地把自己织进她同她另一位邻座之间的谈话里，隔着餐桌热切地听；“*风姿曼妙*（gracieuse）”沙托夫先生在一句话的收尾处说道，从反驳降为重述。罗德金先生方才问他，是否不觉得她标致。那该是他的词。他不会有别的词。沙托夫先生当时一副头一回考虑这个问题的样子。“*风姿曼妙。*”那无疑是她最当不成的一样东西。可他偏这么想。
+
+一个人若是呆子，沙托夫先生这样的人是不会……的。他径直望过来，迅疾而察鉴的一瞥。她再次转向西西，笑吟吟地把自己织进她同她另一位邻座之间的谈话里，隔着餐桌热切地听；「*风姿曼妙*（gracieuse）」沙托夫先生在一句话的收尾处说道，从反驳降为重述。罗德金先生方才问他，是否不觉得她标致。那该是他的词。他不会有别的词。沙托夫先生当时一副头一回考虑这个问题的样子。「*风姿曼妙。*」那无疑是她最当不成的一样东西。可他偏这么想。
 
 ===Original===
 Grace was a quality, not an appearance. Strong-minded and plain. That, she knew, was the secret verdict of women; or, doesn’t know how to make the best of herself. She pondered, seeking in vain for any source of grace. Grace was delicacy, refinement, little willowy cattish movements of the head, the inner mind fixed always on the proprieties, making all the improprieties visible,﻿ ﻿… streaming from the back-view of their unconscious hair.﻿ ﻿…
@@ -1278,7 +1349,8 @@ Grace was a quality, not an appearance. Strong-minded and plain. That, she knew,
 A *gracieuse* effect means always deliberate *behaving*. Madame de Something. But people who keep it up can never let thoughts take their course. They must behave to their thoughts as they behave to people. When they are by themselves they can only go on mincing quietly, waiting for their next public appearance. When they are not talking they wait in an attitude, as if they were talking; ready to behave. Always on guard. Perhaps that was what Mr. Wilson meant when he said it was the business of women to be the custodians of manners.﻿ ﻿… Their “sense of good form, and their critical and selective faculties.” Then he had no right to be contemptuous of them.﻿ ﻿… “Donald Braden﻿ ﻿… *lying* across the dinner table﻿ ﻿… a drink sodden hull, *swearing* that he would never again go to a dinner-party where there were no ladies”﻿ ﻿… “Good *talk* and particularly good *stories* are not expected of women, at dinner tables. It’s their business to *steer* the conversation and head it off if it gets out of bounds.”﻿ ﻿… To simper and watch, while the men were free to be themselves, and then step in if they went beyond bounds. In other words to head the men off if they talked “improperly”; thus showing their knowledge of improprieties﻿ ﻿… “tactfully” ignoring them and leading on to something else with a gracious pose. Those were the moments when the improprieties streamed from their hair.﻿ ﻿… Somebody saying ssh, superior people talking together, modern friends-in-council, a week end in a beautiful house, *subjects* on the menu, are you high church or low church, the gleam of a woman’s body through water. “Ssh.” *Why?*﻿ ﻿…
 
 ===Chinese===
-一种*风姿曼妙*的效果，永远意味着存心的*做派*。某某夫人（Madame de Something）。可是把这做派维持得住的人，永远没法让思想顺其自然。他们必须像对人一样对他们的思想做派。独处的时候，他们只能继续安安静静地小口咀嚼，等着下一次公开露面。不说话的时候，他们以一种姿态等待，仿佛正在说话；随时准备做派登场。永远戒备着。也许威尔逊先生说女人的天职是当礼数的守护者时，就是这个意思。……她们的“得体感，她们的批判力与鉴别力”。那他就无权轻蔑她们。……“唐纳德·布雷登……*瘫*在餐桌上……一具被酒泡酥了的空壳，*赌咒*发誓说有女士在座的晚宴他再也不去了”……“好*谈吐*，尤其是好*段子*，在餐桌上本就不该指望女人。她们的职分是*掌舵*，谈话出了界就把船头调回来。”……一味傻笑着旁观，男人们倒自由自在地当自己，等他们出了格再插手。换句话说，男人们说话“不得体”时要把他们引开；这样便显出了她们对种种失礼的知根知底……“得体地”视而不见，再摆出一个和婉的姿势引去别处。失礼正是从她们的发丝里倾泻而出的那些时刻。……什么人嘘了一声，体面人物们聚谈，现代的“议事之友”，在一所漂亮宅子里过周末，菜单上排着*议题*，你信高教会还是低教会，一个女人的身体在水中隐约放光。“嘘。”*为什么？*……
+
+一种*风姿曼妙*的效果，永远意味着存心的*做派*。某某夫人（Madame de Something）。可是把这做派维持得住的人，永远没法让思想顺其自然。他们必须像对人一样对他们的思想做派。独处的时候，他们只能继续安安静静地小口咀嚼，等着下一次公开露面。不说话的时候，他们以一种姿态等待，仿佛正在说话；随时准备做派登场。永远戒备着。也许威尔逊先生说女人的天职是当礼数的守护者时，就是这个意思。……她们的「得体感，她们的批判力与鉴别力」。那他就无权轻蔑她们。……「唐纳德·布雷登……*瘫*在餐桌上……一具被酒泡酥了的空壳，*赌咒*发誓说有女士在座的晚宴他再也不去了」……「好*谈吐*，尤其是好*段子*，在餐桌上本就不该指望女人。她们的职分是*掌舵*，谈话出了界就把船头调回来。」……一味傻笑着旁观，男人们倒自由自在地当自己，等他们出了格再插手。换句话说，男人们说话「不得体」时要把他们引开；这样便显出了她们对种种失礼的知根知底……「得体地」视而不见，再摆出一个和婉的姿势引去别处。失礼正是从她们的发丝里倾泻而出的那些时刻。……什么人嘘了一声，体面人物们聚谈，现代的「议事之友」，在一所漂亮宅子里过周末，菜单上排着*议题*，你信高教会还是低教会，一个女人的身体在水中隐约放光。「嘘。」*为什么？*……
 
 ===Original===
 But her impression to himself was good. A *French* impression; that was the extraordinary thing. Without any consideration that was the impression she had made. Perhaps everyone had a sort of style, and people who liked you could see it. The style of one’s family would show, to strangers as an unknown strange outside effect. Everyone had an effect.﻿ ﻿… She had an *effect*, a stamp, independent of anything she thought or felt. It ought to give one confidence. Because there would certainly be some people who would not dislike it. But perhaps he had not observed her at all until that moment and had been misled by her assumption of animation.
@@ -1296,7 +1368,8 @@ If I tried to be gracious, I could never keep it up, because I always forget tha
 Jan went about the streets thinking she was invisible﻿ ﻿… “and then quite suddenly I saw myself in a shop mirror. *My dear.* I got straight into an omnibus and went home. I could not stand the sight of my hips.” But with people, in a room, she never forgot she was there.
 
 ===Chinese===
-简（Jan）满街走，以为自己是隐形的……“后来冷不丁地，我在一面商店的镜子里看见了自己。*亲爱的。*我立刻跳上一辆公共马车回家了。我那两条胯，我一眼也看不下去。”可是当着人、在屋子里，她从不忘记自己在场。
+
+简（Jan）满街走，以为自己是隐形的……「后来冷不丁地，我在一面商店的镜子里看见了自己。*亲爱的。*我立刻跳上一辆公共马车回家了。我那两条胯，我一眼也看不下去。」可是当着人、在屋子里，她从不忘记自己在场。
 
 ===Original===
 The sight of Mr. Shatov waiting for her under the gas in the drawing-room gathered all her thoughts together, struggling for simultaneous expression. She came slowly across the room, with eyes downcast to avoid the dimly-lit corner where he stood, and sought rapidly amongst the competing threads of thought for some fragment that could be shaped into speech before he should make the communication she had seen waiting in his face. The sympathetic form must listen and make some understanding response. She felt herself stiffening in angry refusal to face the banishment of her tangled mass of thought by some calmly oblivious statement, beginning nowhere and leading them on into baseless discussion, impeded on her part by the pain of unstated vanishing things. They began speaking together and he halted before her formal harsh-voiced words.
@@ -1332,31 +1405,32 @@ Miriam stared her consternation.
 “Why a shame?” demanded Mr. Shatov, with his little abrupt snorting chuckle. “I shall again have my watch when my father shall send me the next portion of my allowance.” He was not counting on the return of the money! Next month, with his allowance, he would have the watch and forget the incident.﻿ ﻿… Wealth made life safe for him. People could be people to him; even strangers; not threats or problems. But even a wealthy Englishman would not calmly give ten pounds to a disreputable stranger﻿ ﻿… he would suspect him even if he were not disreputable. It *might* be true that the Pole was in honest difficulties. But it was impossible to imagine him really working at anything. Mr. Shatov did not feel this at all.﻿ ﻿…
 
 ===Chinese===
-“星期六晚上灯光总是不好，因为差不多人人都出门了，”她说，一边把她要对方承认的心头未卸之担，不耐烦地满屋子瞪过去。
 
-“我倒没有留意过这个，”他温和地说，“不过现在我看到了，灯光确实很糟。”她看着他说话，等着，数着每一个音节。他顿住了，郑重地征询她的脸色；她不作半分努力去拦阻那股涌出的怒火，任它漫过那些冷冷地立在荒凉空气里嘲弄她的话，一座桥，把它们载过她心念的湍流、载向前方，把她的传达永远留在身后。她等着，冷眼旁观他会对她的哑口拿出什么来，纳闷这是否令他惊讶，一面这样苛评着他，一面是他那份不曾改变的、温和的光泽。
+「星期六晚上灯光总是不好，因为差不多人人都出门了，」她说，一边把她要对方承认的心头未卸之担，不耐烦地满屋子瞪过去。
 
-“哦*求您了*”他急忙说，他那低垂内敛的微笑突然照亮了他的额头，把那两道刚才谈灯光时想必还若有所思地一路唱着扬起的眉毛拉了下来……某种请求；他那不识惭愧的非凡索取中的一桩。……“您一定要帮我。我必须立刻把我的表当掉。当铺在哪儿？”
+「我倒没有留意过这个，」他温和地说，「不过现在我看到了，灯光确实很糟。」她看着他说话，等着，数着每一个音节。他顿住了，郑重地征询她的脸色；她不作半分努力去拦阻那股涌出的怒火，任它漫过那些冷冷地立在荒凉空气里嘲弄她的话，一座桥，把它们载过她心念的湍流、载向前方，把她的传达永远留在身后。她等着，冷眼旁观他会对她的哑口拿出什么来，纳闷这是否令他惊讶，一面这样苛评着他，一面是他那份不曾改变的、温和的光泽。
+
+「哦，*求您了*，」他急忙说，他那低垂内敛的微笑突然照亮了他的额头，把那两道刚才谈灯光时想必还若有所思地一路唱着扬起的眉毛拉了下来……某种请求；他那不识惭愧的非凡索取中的一桩。……「您一定要帮我。我必须立刻把我的表当掉。当铺在哪儿？」
 
 米丽亚姆瞪出了她的惊愕。
 
-“啊，不，”他说，五官因窘迫而抽动着“不是为我自己。是我的朋友，那位波兰医生，方才还在这里来着，”米丽亚姆凝视着，从如释重负一头扎进一片慌乱的钦佩里。
+「啊，不，」他说，五官因窘迫而抽动着，「不是为我自己。是我的朋友，那位波兰医生，方才还在这里来着，」米丽亚姆凝视着，从如释重负一头扎进一片慌乱的钦佩里。
 
-“可你几乎不认识他呀！”她喊道，坐下来好从从容容地打量这件事。
+「可你几乎不认识他呀！」她喊道，坐下来好从从容容地打量这件事。
 
-“问题不在这里，”他正色说，在小桌另一侧的椅子上坐下。“可怜的人，他来伦敦不久，几乎没有朋友。他正做着深奥的研究，需要许多花费买材料，还受着房东太太的威胁，要被撵出寓所。”
+「问题不在这里，」他正色说，在小桌另一侧的椅子上坐下。「可怜的人，他来伦敦不久，几乎没有朋友。他正做着深奥的研究，需要许多花费买材料，还受着房东太太的威胁，要被撵出寓所。」
 
-“这些是他告诉你的？”米丽亚姆将信将疑地问，心里想起那颗波兰人的头颅，它那光洁、冰冷、完美无瑕的美和漠然。
+「这些是他告诉你的？」米丽亚姆将信将疑地问，心里想起那颗波兰人的头颅，它那光洁、冰冷、完美无瑕的美和漠然。
 
-“千真万确是他告诉我的。他必须立刻弄到十英镑。”
+「千真万确是他告诉我的。他必须立刻弄到十英镑。」
 
-“兴许你当不出那么多，”米丽亚姆不依道。“再说，万一他不还呢？”
+「兴许你当不出那么多，」米丽亚姆不依道。「再说，万一他不还呢？」
 
-“您错了。这块表，连同链子，值这个数目的两倍还多。”他的脸上是一种郑重、简净的定论。
+「您错了。这块表，连同链子，值这个数目的两倍还多。」他的脸上是一种郑重、简净的定论。
 
-“可这*太不像话了*，”她喊道，嫉羡地盯着那件饰物，此刻它俨然已是他俩多次会面中不可分的一部分。少了这枚富足的标记，他就不再全然是他了。……
+「可这*太不像话了*，」她喊道，嫉羡地盯着那件饰物，此刻它俨然已是他俩多次会面中不可分的一部分。少了这枚富足的标记，他就不再全然是他了。……
 
-“为什么不像话？”沙托夫先生质问道，带着他那种短促的哼笑。“等我父亲给我寄来下一笔津贴，我就又会有一块表了。”他根本没指望那笔钱还回来！下个月，津贴一到，他就会把表赎回来，把这件事忘个干净。……财富让生活于他是安稳的。人们于他是人；连陌生人也是；不是威胁，也不是难题。可哪怕一个有钱的英国人，也不会心平气和地给一个不体面的陌生人十英镑……哪怕那人体面，他也要疑他三分。波兰人当真陷在诚实的窘境里，这*也许*是真的。可要想象他真正在做点什么研究，不可能。沙托夫先生对此毫无感觉。……
+「为什么不像话？」沙托夫先生质问道，带着他那种短促的哼笑。「等我父亲给我寄来下一笔津贴，我就又会有一块表了。」他根本没指望那笔钱还回来！下个月，津贴一到，他就会把表赎回来，把这件事忘个干净。……财富让生活于他是安稳的。人们于他是人；连陌生人也是；不是威胁，也不是难题。可哪怕一个有钱的英国人，也不会心平气和地给一个不体面的陌生人十英镑……哪怕那人体面，他也要疑他三分。波兰人当真陷在诚实的窘境里，这*也许*是真的。可要想象他真正在做点什么研究，不可能。沙托夫先生对此毫无感觉。……
 
 ===Original===
 “I’m afraid I don’t know any pawn shops,” she said, shrinking even from the pronunciation of the word. She scanned her London. They had always been there﻿ ﻿… but she had never noticed or thought of them﻿ ﻿… “I don’t remember ever having seen one; but I know you are supposed to recognise them,” here was strange useful knowledge, something picturesque floating in from somewhere﻿ ﻿… “by three gold balls hanging outside.﻿ ﻿… I *have* seen one” they were talking now, the Polish Doctor was fading away. “Yes﻿ ﻿… on a bus” his wide child’s eyes were set impersonally on what she saw, “somewhere down by Ludgate Circus.”
@@ -1372,17 +1446,18 @@ Miriam stared her consternation.
 “That is true. I did not think of this.”
 
 ===Chinese===
-“恐怕我一家当铺都不知道，”她说，连这个词的发音都让她畏缩。她把她那座伦敦扫视了一遍。它们一直在那儿……可她从未留意过、也从未想过它们……“我不记得见过一家；可我知道人应该认得出它们，”这真是新奇有用的知识，一点画意不知从哪儿漂了过来……“看门外挂着的三颗金球。……我*见*过一家”此刻他们谈开了，波兰医生渐渐淡去。“对……在公共汽车上”他那双孩子气的、睁大的眼睛非关个人地停在她看见的东西上，“就在卢德盖特广场那一带。”
 
-“我这就到那儿去，”他说着，悠然往后一靠，眼神梦着，双手插进口袋。
+「恐怕我一家当铺都不知道，」她说，连这个词的发音都让她畏缩。她把她那座伦敦扫视了一遍。它们一直在那儿……可她从未留意过、也从未想过它们……「我不记得见过一家；可我知道人应该认得出它们，」这真是新奇有用的知识，一点画意不知从哪儿漂了过来……「看门外挂着的三颗金球。……我*见*过一家」此刻他们谈开了，波兰医生渐渐淡去。「对……在公共马车上」他那双孩子气的、睁大的眼睛非关个人地停在她看见的东西上，「就在卢德盖特广场那一带。」
 
-“哦不行，”她喊道，一把推开那场灾祸，“那样*就关门了*。”
+「我这就到那儿去，」他说着，悠然往后一靠，眼神梦着，双手插进口袋。
 
-“这就糟了，”他寻思道。“啊，不要紧。我写信给他，说我星期一去。”
+「哦不行，」她喊道，一把推开那场灾祸，「那样*就关门了*。」
 
-“他星期一才能收到你的信。”
+「这就糟了，」他寻思道。「啊，不要紧。我写信给他，说我星期一去。」
 
-“这倒是真的。我没想到这个。”
+「他星期一才能收到你的信。」
+
+「这倒是真的。我没想到这个。」
 
 ===Original===
 There must be pawn shops quite near; in the Tottenham Court Road. They would still be open. Not to suggest this would be to be responsible if anything happened to the Pole.﻿ ﻿… Thrusting down through the numbed mass of her forgotten thoughts to the quick of her nature came the realisation that she was being tested and found wanting﻿ ﻿… another of those moments had come round.﻿ ﻿… She glanced into the open abyss at her own form staring up from its depths, and through her brain flew, in clear record, decisive moments of the past; her self, clearly visible, clothed as she had been clothed, her poise and bearing as she had flinched and fled. Here she was, unchanged, not caring what happened to the man, so long as her evening was not disturbed﻿ ﻿… she was a murderess. This was the hidden truth of her life. Above it her false face turned from thing to thing, happy and forgetful for years, until a moment came again to show her that she could face and let slip the risk of anything to anyone, anywhere, rather than the pain of renouncing personal realisation. Already she was moving away. A second suggestion was in her mind and she was not going to make it. She glanced enviously at the unconscious kindliness lolling in the opposite chair. It was clear to its depths; unburdened by spectres of remembered cruelty.﻿ ﻿… But there was also something else that was different﻿ ﻿… easy circumstances; the certainty, from the beginning, of self-realisation.﻿ ﻿…
@@ -1404,17 +1479,18 @@ There must be pawn shops quite near; in the Tottenham Court Road. They would sti
 “The Poles are perhaps the most beautiful of European peoples. They have also *immense* courage”﻿ ﻿… unsuspicious thoughtfully talking face, lifting her up and out again into light and air.﻿ ﻿… “But the Pole is undoubtedly the most *treacherous* fellow in Europe.” Grave live eyes flashed across at her, easily, moulding the lounging form into shapeliness. “He is at the same time of the most distinguished mentality.” Why should anyone help a distinguished mentality to go on being treacherous? “And in particular is this true of the Polish *Jew*. There are in all European universities amongst the very most distinguished professors and students very many Polish Jews.” Le Juif Polonais﻿ ﻿… *The Bells*. It was strange to think of Polish Jews going on in modern everyday life.﻿ ﻿… But if Poles were so evil.﻿ ﻿… That was Dr. Veslovsky’s expression. Cold evil.
 
 ===Chinese===
-“兴许这屋里什么人能告诉你。”哦*愚蠢*；信口*胡乱*抛出一句话，好躲进人声后面。
 
-“也许吧。可这是一件微妙的事。比如，我就不能把这件事对贝利太太提。”
+「兴许这屋里什么人能告诉你。」哦*愚蠢*；信口*胡乱*抛出一句话，好躲进人声后面。
 
-“你喜欢他吗？你不是在那群长得像猴子的可怕男人中间发现他的吗？”
+「也许吧。可这是一件微妙的事。比如，我就不能把这件事对贝利太太提。」
 
-“在那家维也纳咖啡馆。啊，楼上那地方确实糟糕。”
+「你喜欢他吗？你不是在那群长得像猴子的可怕男人中间发现他的吗？」
 
-“他非常英俊。”
+「在那家维也纳咖啡馆。啊，楼上那地方确实糟糕。」
 
-“波兰人也许是欧洲诸民族里最美的。他们还有*非凡*的勇气”……那不疑不忌的、边想边说的面容，把她重新托举起来，送回光与空气里。……“可波兰人也无疑是欧洲最*奸诈*的家伙。”一双严肃的活眼睛轻巧地朝她一闪，把那懒散的身影捏出了形。“他同时又具有最出众的心智。”凭什么要帮一个出众的心智继续奸诈下去？“这一点在波兰*犹太人*身上尤其真确。在所有欧洲的大学里，最杰出的教授和学生当中，有许许多多波兰犹太人。”《波兰犹太人》（Le Juif Polonais）……《钟声》（The Bells）。想到波兰犹太人在现代日常生活里照常过日子，真奇怪。……可要是波兰人这么邪恶。……那是维斯洛夫斯基医生（Dr. Veslovsky）的说法。冷冰冰的恶。
+「他非常英俊。」
+
+「波兰人也许是欧洲诸民族里最美的。他们还有*非凡*的勇气」……那不疑不忌的、边想边说的面容，把她重新托举起来，送回光与空气里。……「可波兰人也无疑是欧洲最*奸诈*的家伙。」一双严肃的活眼睛轻巧地朝她一闪，把那懒散的身影捏出了形。「他同时又具有最出众的心智。」凭什么要帮一个出众的心智继续奸诈下去？「这一点在波兰*犹太人*身上尤其真确。在所有欧洲的大学里，最杰出的教授和学生当中，有许许多多波兰犹太人。」《波兰犹太人》（Le Juif Polonais）……《钟声》（The Bells）。想到波兰犹太人在现代日常生活里照常过日子，真奇怪。……可要是波兰人这么邪恶。……那是维斯洛夫斯基医生（Dr. Veslovsky）的神情。冷冰冰的恶。
 
 ===Original===
 “There was an awful thing last week in Woburn Place.”
@@ -1436,29 +1512,31 @@ There must be pawn shops quite near; in the Tottenham Court Road. They would sti
 “There has not been any civilisation in the world yet. We are still all living in caves.” The quotation sounded less convincing than at Wimpole Street.﻿ ﻿…
 
 ===Chinese===
-“上礼拜沃本广场出了件可怕的事。”
 
-“是吗？”
+「上礼拜沃本广场出了件可怕的事。」
 
-“贝利太太跟我说的。有个姑娘欠了房东太太二十五先令。就因为房东太太说了她几句，她从顶楼自己房间的窗户跳了下去。”
+「是吗？」
 
-“这*太可怕了*”沙托夫先生低声说。他的眼睛因痛苦而发黑；他的脸缩着，仿佛受了冻。“这种事在俄国*永远*不可能发生，”他责备道。
+「贝利太太跟我说的。有个姑娘欠了房东太太二十五先令。就因为房东太太说了她几句，她从顶楼自己房间的窗户跳了下去。」
 
-“为什么不可能？”
+「这*太可怕了*」沙托夫先生低声说。他的眼睛因痛苦而发黑；他的脸缩着，仿佛受了冻。「这种事在俄国*永远*不可能发生，」他责备道。
 
-“不可能。在俄国这种事是不可能的。在学生圈子里尤其不可能。这个住在这附近的年轻姑娘，没有薪水，多半是某种学生。”
+「为什么不可能？」
 
-“为什么？她也可能是个失业的家庭女教师，或者一个穷职员。再说我还以为俄国人老是自杀呢。”
+「不可能。在俄国这种事是不可能的。在学生圈子里尤其不可能。这个住在这附近的年轻姑娘，没有薪水，多半是某种学生。」
 
-“那当然是言过其实。俄国同任何地方一样，当然有自杀。可在俄国，自杀——它在年轻的知识界里发生的频率确实高得反常——源自*精神*的烦恼。他们是心理病态者。来一场精神的危机，然后——噗——。……受过教育的斯拉夫头脑在抽象的无解难题面前迷失自己，这才是它的特性。可是为着*二十五先令*的短缺。我在这里面觉出一种特别的恐怖。在你们英国文明的正中央，这是纯然的野蛮。”
+「为什么？她也可能是个失业的家庭女教师，或者一个穷职员。再说我还以为俄国人老是自杀呢。」
 
-“世界上至今还不曾有过任何文明。我们都还住在洞穴里。”这句引文，在温波尔街说出口时可比现在有说服力。……
+「那当然是言过其实。俄国同任何地方一样，当然有自杀。可在俄国，自杀——它在年轻的知识界里发生的频率确实高得反常——源自*精神*的烦恼。他们是心理病态者。来一场精神的危机，然后——噗——。……受过教育的斯拉夫头脑在抽象的无解难题面前迷失自己，这才是它的特性。可是为着*二十五先令*的短缺。我在这里面觉出一种特别的恐怖。在你们英国文明的正中央，这是纯然的野蛮。」
+
+「世界上至今还不曾有过任何文明。我们都还住在洞穴里。」这句引文，在温波尔街说出口时可比现在有说服力。……
 
 ===Original===
 “That is too superficial. Pardon me, but it implies a too slight knowledge of what has been in the past and what still persists in various developmental stages.” Miriam felt about among the statements which occurred to her in rapid succession, all contradicting each other. Yet somebody in the world believed each one of them.﻿ ﻿… Mr. Shatov was gravely waiting, as if for her agreement with what he had just said. Far away below her clashing thoughts was something she wanted to express, something he did not know, and that yet she felt he might be able to shape for her if only she could present it. But between her and this reality was the embarrassment of a mind that could produce nothing but quotations. She had no mind of her own. It seemed to be there when she was alone; only because there was no need to express anything. In speech she could produce only things other people had said and with which she did not agree. None of them expressed the underlying thing.﻿ ﻿… Why had she not brought down Maeterlinck?
 
 ===Chinese===
-“这就太浮浅了。恕我直言，这意味着对往昔曾经存在的东西、对至今仍以各种发育阶段存续着的东西，了解得太少。”米丽亚姆在她脑中飞快接连冒出的那些彼此抵牾的论断里翻摸。可世界上每一种论断都有人信。……沙托夫先生郑重地等着，仿佛在等她同意他刚说过的话。在她那些相击的念头下面，远远的，有一样她想表达的东西，一样他不知道、而她又觉得他或许能替她塑形的东西——只要她能把它端出来。可横在她与这个真实之间的，是一颗只能生产引文的心灵的窘迫。她没有自己的头脑。独自一人时它似乎在；只因为无需表达什么。一开口，她只能搬出别人说过、而她并不同意的话。没有一句够得着底下那个东西。……她怎么没把梅特克林带下来？
+
+「这就太浮浅了。恕我直言，这意味着对往昔曾经存在的东西、对至今仍以各种发育阶段存续着的东西，了解得太少。」米丽亚姆在她脑中飞快接连冒出的那些彼此抵牾的论断里翻摸。可世界上每一种论断都有人信。……沙托夫先生郑重地等着，仿佛在等她同意他刚说过的话。在她那些相击的念头下面，远远的，有一样她想表达的东西，一样他不知道、而她又觉得他或许能替她塑形的东西——只要她能把它端出来。可横在她与这个真实之间的，是一颗只能生产引文的心灵的窘迫。她没有自己的头脑。独自一人时它似乎在；只因为无需表达什么。一开口，她只能搬出别人说过、而她并不同意的话。没有一句够得着底下那个东西。……她怎么没把梅特克林带下来？
 
 ===Original===
 Mr. Shatov’s quiet waiting had ended in a flow of eager talk. She turned unwillingly. Even he could go on, leaving things unfinished, talking about something else.﻿ ﻿… But his mind was steady. The things that were there would not drop away. She would be able to consider them﻿ ﻿… watching the effect of the light of other minds upon the things that floated in her own mind; so dreadfully *few* now that he was beginning to look at them; and all ending with the images of people who had said them, or the bindings of books where she had found them set down﻿ ﻿… yet she felt familiar with all points of view. Every generalisation gave her the clue to the speaker’s mind﻿ ﻿… wanting to hear no more, only to criticise what was said by pointing out, whether she agreed with it or no, the opposite point of view.﻿ ﻿…
@@ -1526,45 +1604,46 @@ Suddenly she was back withering in the cold shabby room before the shock of his 
 “Ah no,” said Mr. Shatov with a little laugh of sincere amusement, “Veslovski will not do foolish things.” She rose to her feet on the tide of her relief, meeting, as she garnered all the hours of her long day and turned with an out-spreading sheaf of questions towards the expanses of evening leisure so safely at her disposal in the oncrowding tomorrows, the rebuke of the brilliantly burning midnight gas.
 
 ===Chinese===
-“怎么样？”沙托夫先生说。灯光在沉下去。“*这是*怎么搞的？”他不耐烦地抬头瞪着那愈来愈小的火苗。“啊，这简直*愚蠢*。”他匆匆走开，米丽亚姆听见他一路下楼对贝利太太喊，随即在地下室楼梯口客气地大声理论。煤气拧大了，比先前任何时候都亮。准是十一点了。为两个人点着煤气耗着，不公平。她得把这场坐谈收尾、送他走。
 
-“好一出英国式的愚蠢，”他轻轻地吼着，穿过房间走回来。
+「怎么样？」沙托夫先生说。灯光在沉下去。「*这是*怎么搞的？」他不耐烦地抬头瞪着那愈来愈小的火苗。「啊，这简直*愚蠢*。」他匆匆走开，米丽亚姆听见他一路下楼对贝利太太喊，随即在地下室楼梯口客气地大声理论。煤气拧大了，比先前任何时候都亮。准是十一点了。为两个人点着煤气耗着，不公平。她得把这场坐谈收尾、送他走。
 
-“我想她是迫不得已，”米丽亚姆说，为自己从前从未对这做法生过气而觉得受了牵连。
+「好一出英国式的愚蠢，」他轻轻地吼着，穿过房间走回来。
 
-“怎么个*不得已*法？”
+「我想她是迫不得已，」米丽亚姆说，为自己从前从未对这做法生过气而觉得受了牵连。
 
-“她吃过可怕的苦头。她在韦茅斯被抛下时身无分文。”
+「怎么个*不得已*法？」
 
-“那很糟；可这不是*愚蠢*的理由。”
+「她吃过可怕的苦头。她在韦茅斯被抛下时身无分文。」
 
-“我知道。她不明白。招房客那阵子她经营得挺好；房饭全包的客人她永远收不上钱。给她递话也没用。这屋里满是欠账的人。有人十八个月一个子儿没付过。她甚至还借钱给他们。”
+「那很糟；可这不是*愚蠢*的理由。」
 
-“竟有这种事？”他郑重地说。
+「我知道。她不明白。招房客那阵子她经营得挺好；房饭全包的客人她永远收不上钱。给她递话也没用。这屋里满是欠账的人。有人十八个月一个子儿没付过。她甚至还借钱给他们。」
 
-“再说那位爱尔兰记者*付不起*。他是个地方自治派。”
+「竟有这种事？」他郑重地说。
 
-“他是个相貌十分出众的人。啊，可她*蠢*。”
+「再说那位爱尔兰记者*付不起*。他是个地方自治派。」
 
-“她*看不见*”米丽亚姆说——他*感兴趣*了；连对这些事也感兴趣。她急切地一头扎进这些细节里去——整个晚上、他们先前的一切交流都退得远远的，把一层宽解的光洒在这些惨淡的细节上，等着被重新拾起，因这趟突发的岔道而更见丰饶——“等更好的人来了，她该把种种改一改。倒不是她会像那位买马车让人相信自己有病人、因而愧疚的医生那样，觉得这是错的，虽然投机取巧*当然*是错的”——她感到自己顺流疾行，最好的记忆都随着她清亮的嗓音在场，它们的品质他辨得出来，是对他讲给她听的一切的一种回答——“因为她信奉撑场面；可她不知道怎么让人舒服。”她在造成一个错误的印象，用的却是正确的嗓音。若没有斯科特小姐的种种提示，这些不舒心她根本不会想到。
+「他是个相貌十分出众的人。啊，可她*蠢*。」
 
-“啊她*蠢*。症结全在这里。”他坐上前去，一伸一缩着双手，捏得指节噼啪作响；他的眼睛闪着那种满不在乎的轻蔑评断，忽然又变成一个孩子的那种亮晶晶、雾蒙蒙的眼睛，眼看要被突然降临的睡眠扑灭。
+「她*看不见*」米丽亚姆说——他*感兴趣*了；连对这些事也感兴趣。她急切地一头扎进这些细节里去——整个晚上、他们先前的一切交流都退得远远的，把一层宽解的光洒在这些惨淡的细节上，等着被重新拾起，因这趟突发的岔道而更见丰饶——「等更好的人来了，她该把种种改一改。倒不是她会像那位买马车让人相信自己有病人、因而愧疚的医生那样，觉得这是错的，虽然投机取巧*当然*是错的」——她感到自己顺流疾行，最好的记忆都随着她清亮的嗓音在场，它们的品质他辨得出来，是对他讲给她听的一切的一种回答——「因为她信奉撑场面；可她不知道怎么让人舒服。」她在造成一个错误的印象，用的却是正确的嗓音。若没有斯科特小姐的种种提示，这些不舒心她根本不会想到。
 
-“*不*，”她忿忿地说，“她要的是好人，好人来了她就得从他们身上多挤出些。他们若住下，她就有钱把诸事办得像样些。他们自然不再回来，也不荐别人来；房子永远半空着。她*最好*的办法是用一个固定的低价住满学生。”又是斯科特小姐……他的注意力在游移……“那些枯死的花，”他又回来了，“插在裂了缝的花瓶的脏水里；西西赶着出门，早餐都晾在一旁，只买一顿饭刚够用的黄油。”
+「啊她*蠢*。症结全在这里。」他坐上前去，一伸一缩着双手，捏得指节噼啪作响；他的眼睛闪着那种满不在乎的轻蔑评断，忽然又变成一个孩子的那种亮晶晶、雾蒙蒙的眼睛，眼看要被突然降临的睡眠扑灭。
 
-“真的吗？”他咯咯笑道。
+「*不*，」她忿忿地说，「她要的是好人，好人来了她就得从他们身上多挤出些。他们若住下，她就有钱把诸事办得像样些。他们自然不再回来，也不荐别人来；房子永远半空着。她*最好*的办法是用一个固定的低价住满学生。」又是斯科特小姐……他的注意力在游移……「那些枯死的花，」他又回来了，「插在裂了缝的花瓶的脏水里；西西赶着出门，早餐都晾在一旁，只买一顿饭刚够用的黄油。」
 
-“她对我一直好得不得了。”
+「真的吗？」他咯咯笑道。
 
-“那不是应该的吗？”他呵呵笑道。
+「她对我一直好得不得了。」
 
-“你觉得你明天会去看你的波兰朋友吗？”她不安地注视着。
+「那不是应该的吗？」他呵呵笑道。
 
-“会，”他让步道，在长长的哈欠末尾睡意惺忪地眨着眼。“我也许去。”
+「你觉得你明天会去看你的波兰朋友吗？」她不安地注视着。
 
-“他兴许会被逼上绝路的，”她喃喃道。她那圆满的夜晚悬在天平上颤动。它的几个钟头，已经把那可怕陌生人的一线机会磨掉了。
+「会，」他让步道，在长长的哈欠末尾睡意惺忪地眨着眼。「我也许去。」
 
-“啊不会，”沙托夫先生发出一声真心觉得有趣的轻笑，“维斯洛夫斯基不会做蠢事。”她在如释重负的潮水上站起身，正当她把她漫长一天的时辰尽数收割、抱起一捧铺展开的问题，转向纷至沓来的明日里稳稳听凭她处置的夜晚闲暇的旷野时，迎面撞上午夜煤气灯雪亮燃烧的责难。
+「他兴许会被逼上绝路的，」她喃喃道。她那圆满的夜晚悬在天平上颤动。它的几个钟头，已经把那可怕陌生人的一线机会磨掉了。
+
+「啊不会，」沙托夫先生发出一声真心觉得有趣的轻笑，「维斯洛夫斯基不会做蠢事。」她在如释重负的潮水上站起身，正当她把她漫长一天的时辰尽数收割、抱起一捧铺展开的问题，转向纷至沓来的明日里稳稳听凭她处置的夜晚闲暇的旷野时，迎面撞上午夜煤气灯雪亮燃烧的责难。
 
 ===Original===
 “But tell me; how has Mrs. Bailey been so good?” He sat conversationally forward as if it were the beginning of the evening.
@@ -1582,37 +1661,41 @@ Suddenly she was back withering in the cold shabby room before the shock of his 
 “An injury that should disable for so many weeks shall not have been a light one.”
 
 ===Chinese===
-“不过告诉我；贝利太太是怎么对你好的？”他朝前坐成谈话的姿势，仿佛夜晚才刚开始。
 
-“哦，这个嘛。”她没滋味地在那些她攒下的、讲给朋友们听的描述里翻拣着，全都辞不达意。沙托夫先生认得这里的框架，会看见鲜活的细节，还会加深她自己对它的感受。她扫了一眼这幅图景。单挑哪一样都会误导。这里的材料够谈上几天。他急切地等着，对切身的经验，终究*不是*不耐烦。可是什么也没法讲。……
+「不过告诉我；贝利太太是怎么对你好的？」他朝前坐成谈话的姿势，仿佛夜晚才刚开始。
 
-“您瞧，她让我过着两栖的日子。”她的声音刺了她自己一下。贝利太太的善良就在这间屋子里。她正挥霍着贝利太太的煤气，卖着一把力气，而这力气正在她想把自己独立生活的图景描画周全的愿望之下，飞快地变了性质。他那越烧越旺的兴趣推着她走。她把眼睛从煤气灯上挪开，瞪着地毯，她的图景在那磨秃褪色的花纹的哀婉面前，碎掉、消散了。
+「哦，这个嘛。」她没滋味地在那些她攒下的、讲给朋友们听的描述里翻拣着，全都辞不达意。沙托夫先生认得这里的框架，会看见鲜活的细节，还会加深她自己对它的感受。她扫了一眼这幅图景。单挑哪一样都会误导。这里的材料够谈上几天。他急切地等着，对切身的经验，终究*不是*不耐烦。可是什么也没法讲。……
 
-“我既不算房客也不算包饭的客人，”她急急地背诵道。“包饭客人的一切便利我都有；整栋房子随我用。这间屋子连那架钢琴，多少年来星期天早上一直到开饭都归我一个人，遇上有趣的人我还可以下楼吃饭。有时我一连几个星期天天如此，星期天能在这儿用饭，实在太方便了。”
+「您瞧，她让我过着两栖的日子。」她的声音刺了她自己一下。贝利太太的善良就在这间屋子里。她正挥霍着贝利太太的煤气，卖着一把力气，而这力气正在她想把自己独立生活的图景描画周全的愿望之下，飞快地变了性质。他那越烧越旺的兴趣推着她走。她把眼睛从煤气灯上挪开，瞪着地毯，她的图景在那磨秃褪色的花纹的哀婉面前，碎掉、消散了。
 
-“这真是一种最*可钦佩*的安排，”他由衷地说。
+「我既不算房客也不算包饭的客人，」她急急地背诵道。「包饭客人的一切便利我都有；整栋房子随我用。这间屋子连那架钢琴，多少年来星期天早上一直到开饭都归我一个人，遇上有趣的人我还可以下楼吃饭。有时我一连几个星期天天如此，星期天能在这儿用饭，实在太方便了。」
 
-“去年我出了次自行车事故。人家用一辆马车把我送回来，一条胳膊煞是好看。可怜的贝利太太晕了过去。伤一点也不重。可他们把最好的房间给了我，就在这间后面那间，一连几个星期，伺候得我美极了，而且您听着，他们不图任何报偿，他们知道我出不起。”
+「这真是一种最*可钦佩*的安排，」他由衷地说。
 
-“能让您这么多星期动弹不得的伤，就不会是轻伤。”
+「去年我出了次自行车事故。人家用一辆马车把我送回来，一条胳膊煞是好看。可怜的贝利太太晕了过去。伤一点也不重。可他们把最好的房间给了我，就在这间后面那间，一连几个星期，伺候得我美极了，而且您听着，他们不图任何报偿，他们知道我出不起。」
+
+「能让您这么多星期动弹不得的伤，就不会是轻伤。」
 
 ===Original===
 “That was the doctor. You see it was Saturday. It was more than an hour before they could find anyone at all, and then they found a small surgeon in Gower Street. He stitched up my arm with a rusty darning needle taken from Mrs. Bailey’s workbasket just as it was. I told him I had some carbolic in my room; but he said Nevorr mind that. I’m not one of yrr faddists, and bound it all up and I came down to dinner. I had just come back from the first week of my holiday; bicycling in Buckinghamshire, perfect, I never felt so well in my life. I was going to Paris the next day.”
 
 ===Chinese===
-“那是医生说的。您瞧，那天是星期六。过了一个多钟头他们才总算找到人，找到的是高尔街一个小外科。他用一根从贝利太太针线篮里现拿的生锈的织补针，就那么给我缝了胳膊。我告诉他我屋里有一点石炭酸；可他说甭介那个。俺可不是你们那号讲穷讲究的人，包扎完我就下楼吃饭去了。我那时刚休假回来一个星期；在白金汉郡骑车，再完美不过，我一辈子没那么健康过。我第二天就要去巴黎。”
+
+「那全怪那医生。您瞧，那天是星期六。过了一个多钟头他们才总算找到人，找到的是高尔街一个小外科。他用一根从贝利太太针线篮里现拿的生锈的织补针，就那么给我缝了胳膊。我告诉他我屋里有一点石炭酸；可他说『甭管那个，我可不是你们那号讲穷讲究的人』，包扎完我就下楼吃饭去了。我那时刚结束假期的第一周回来；在白金汉郡骑车，再完美不过，我一辈子没那么健康过。我第二天就要去巴黎。」
 
 ===Original===
 “That was indeed most unfortunate.”
 
 ===Chinese===
-“那真是万分不幸了。”
+
+「那真是万分不幸了。」
 
 ===Original===
 “Well I don’t know. I was going with a woman I did not really know. I meant to go, and she had been thinking of going and knew Paris and where to stay cheaply and suggested we should join forces. A sort of marriage of convenience. I was not really disappointed. I was relieved; though awfully sorry to fail her. But everyone was so kind I was simply astonished. I spent the evening on the sofa in the dining-room; and they all sat quietly about near me. One man, a Swede, who had only just arrived, sat on the end of the sofa and told Swedish folk stories in a quiet motherly voice, and turned out afterwards to be the noisiest, jolliest, most screamingly funny man we have ever had here. About eleven o’clock I felt faint and we discovered that my arm must have broken out again some time before. Two of the men rushed off to find a doctor and brought an extraordinary little old retired surgeon with white hair and trembling hands. He wheezed and puffed and bound me up afresh and went away refusing a fee. I wanted some milk, and the Swede went out at midnight and found some somewhere.﻿ ﻿… I come back with at least one cow or I come not at all.﻿ ﻿… Of course a week later I had stitch abscesses.”
 
 ===Chinese===
-“嗯，也难说。同行的是个我并不真认识的女人。我本要去，她也一直想去，又熟巴黎，知道住哪儿便宜，就提议我们搭伙。一种权宜的联姻。我谈不上失望。是松了口气；虽然爽约了她，心里难过得要命。可人人都那么好，我简直惊呆了。那天晚上我躺在饭厅的沙发上；他们都安安静静坐在我近旁。有个人，一个瑞典人，刚到没多久，坐在沙发一头，用一种安静的、慈母般的嗓音讲瑞典民间故事，后来才知道，他竟是这栋房子里住过的最吵闹、最快活、最笑死人的男人。十一点来钟我觉得发晕，我们才发现我的胳膊准是早些时候又裂开了。两个男人飞奔出去找医生，领来一位不同寻常的、白发手颤的退休小个子老外科。他喘着气、鼓着劲给我重新包好，分文不取地走了。我想喝点牛奶，那瑞典人半夜跑出去，不知从哪儿弄来了。……‘俺要是不至少牵回头奶牛来，就干脆不回来。’……当然，一星期后我发了缝线脓肿。”
+
+「嗯，也难说。同行的是个我并不真认识的女人。我本要去，她也一直想去，又熟巴黎，知道住哪儿便宜，就提议我们搭伙。一种权宜的联姻。我谈不上失望。是松了口气；虽然爽约了她，心里难过得要命。可人人都那么好，我简直惊呆了。那天晚上我躺在饭厅的沙发上；他们都安安静静坐在我近旁。有个人，一个瑞典人，刚到没多久，坐在沙发一头，用一种安静的、慈母般的嗓音讲瑞典民间故事，后来才知道，他竟是这栋房子里住过的最吵闹、最快活、最笑死人的男人。十一点来钟我觉得发晕，我们才发现我的胳膊准是早些时候又裂开了。两个男人飞奔出去找医生，领来一位不同寻常的、白发手颤的退休小个子老外科。他喘着气、鼓着劲给我重新包好，分文不取地走了。我想喝点牛奶，那瑞典人半夜跑出去，不知从哪儿弄来了。……『我要是不至少牵回一头奶牛来，就干脆不回来。』……当然，一星期后我发了缝线脓肿。」
 
 ===Original===
 “But this man was a *criminal*.”
@@ -1638,33 +1721,35 @@ Suddenly she was back withering in the cold shabby room before the shock of his 
 “No excuse for criminal neglect.”
 
 ===Chinese===
-“可这个人是个*罪犯*。”
 
-“可不是嘛，恶劣透了。可怜的人。后来看过我胳膊的两位医生说，多少条胳膊腿都是为比这轻的伤没的。他全指望我身子骨棒。他告诉贝利太太我身体好极了。可他寄来了一张大账单。”
+「可这个人是个*罪犯*。」
 
-“我真诚地希望您没有付这笔钱。”
+「可不是嘛，恶劣透了。可怜的人。后来看过我胳膊的两位医生说，多少条胳膊腿都是为比这轻的伤没的。他全指望我身子骨棒。他告诉贝利太太我身体好极了。可他寄来了一张大账单。」
 
-“我把他那台手术的经过给他描写了一遍，告诉了他结果，还说我的朋友们认为我该去告他。”
+「我真诚地希望您没有付这笔钱。」
 
-“这当然是您的义务。”
+「我把他那台手术的经过给他描写了一遍，告诉了他结果，还说我的朋友们认为我该去告他。」
 
-“我不知道。我恨把人逼到墙角。那不会让他变好，我也并不比他好。”
+「这当然是您的义务。」
 
-“这是一种最不寻常的观点。”
+「我不知道。我恨把人逼到墙角。那不会让他变好，我也并不比他好。」
 
-“后来我就后悔那样写信了。”
+「这是一种最不寻常的观点。」
 
-“为什么？”
+「后来我就后悔那样写信了。」
 
-“因为一年之后他跳了都柏林港。他准是陷在*可怕*的困境里。”
+「为什么？」
 
-“这不能开脱玩忽人命。”
+「因为一年之后他跳了都柏林港。他准是陷在*可怕*的困境里。」
+
+「这不能开脱玩忽人命。」
 
 ===Original===
 “The most wonderful thing in the accident itself,” pursued Miriam firmly, grasping her midnight freedom and gazing into the pattern her determination that for another few minutes no one should come up to interrupt, “was being so near to death.” She glanced up to gauge the effect of her improvisation. The moment she was now intent upon had not been “wonderful.” She would not be able to substantiate it; she had never thought it through. It lay ahead now for exploration if he wished, ready to reveal its quality to her for the first time﻿ ﻿… he was sitting hunched against the wall with his hands driven into his pockets, waiting without resistance, with an intentness equal to her own﻿ ﻿… she returned gratefully to her carpet. “It was a skid,” she said feeling the oily slither of her front tyre. “I fell with my elbow and head between the horses’ heels and the wheel of a dray. The back-thrown hoof of the near horse caught the inner side of my arm, and for a long long time I saw the grey steel rim of the huge wheel approaching my head. It was strained back with all my force, my elbow pressing the ground, but I thought it could not miss me. There was a moment of absolute calm; *indifference* almost. It came after a feeling of hatred and yet pity for the wheel. It was so awful, wet glittering grey, and relentless; and stupid, it could not help going on.”
 
 ===Chinese===
-“事故本身最奇妙的地方，”米丽亚姆坚定地往下讲，攥紧她这份午夜的自由，凝望着地毯的纹样，拿定了主意再有几分钟谁也不许上楼来打扰，“是离死亡那么近。”她抬眼估量一下她这番即兴发挥的效果。她此刻卖力铺陈的那一刻，本来并不“奇妙”。她论证不出它来；她从未把它想透过。此刻它摊在前头，随他来勘探，准备头一回向她显出它的品性……他缩着背靠墙坐着，双手深深插在口袋里，不加抗拒地等着，那份专注不输于她……她感激地回到她的地毯上。“是打了个滑，”她说，感觉到前胎那油滑的一溜。我摔下去，胳膊肘和脑袋正夹在马蹄和一辆运货马车的轮子中间。左边那匹马向后甩的马蹄擦着我胳膊的内侧，好长好长一段时间，我眼看着那只巨大车轮的灰色钢圈朝我的脑袋压过来。我拼尽全力把脑袋往后仰，胳膊肘抵着地，可我想它躲不过去了。有那么一刻绝对的平静；几乎是*无动于衷*。它来在一种恨意、继而又是对车轮的怜悯之后。它那么可怕，湿漉漉闪着灰光，毫不留情；而且蠢，它不由自主地只能往前走。”
+
+「事故本身最奇妙的地方，」米丽亚姆坚定地往下讲，攥紧她这份午夜的自由，凝望着地毯的纹样，拿定了主意再有几分钟谁也不许上楼来打扰，「是离死亡那么近。」她抬眼估量一下她这番即兴发挥的效果。她此刻卖力铺陈的那一刻，本来并不「奇妙」。她论证不出它来；她从未把它想透过。此刻它摊在前头，随他来勘探，准备头一回向她显出它的品性……他缩着背靠墙坐着，双手深深插在口袋里，不加抗拒地等着，那份专注不输于她……她感激地回到她的地毯上。「是打了个滑，」她说，感觉到前胎那油滑的一溜。「我摔下去，胳膊肘和脑袋正夹在马蹄和一辆运货马车的轮子中间。左边那匹马向后甩的马蹄擦着我胳膊的内侧，好长好长一段时间，我眼看着那只巨大车轮的灰色钢圈朝我的脑袋压过来。我拼尽全力把脑袋往后仰，胳膊肘抵着地，可我想它躲不过去了。有那么一刻绝对的平静；几乎是*无动于衷*。它来在一种恨意、继而又是对车轮的怜悯之后。它那么可怕，湿漉漉闪着灰光，毫不留情；而且蠢，它不由自主地只能往前走。」
 
 ===Original===
 “This was indeed a most *remarkable* psychological experience. It happens rarely to be so near death with full consciousness. But this absence of fear must be in you a personal idiosyncracy.”
@@ -1690,27 +1775,28 @@ Suddenly she was back withering in the cold shabby room before the shock of his 
 “That is most certainly a deduction that might be drawn. Nevertheless you suffered a most formidable *shock*.”
 
 ===Chinese===
-“这真是一次最*不寻常*的心理体验。意识完全清醒地离死亡这么近，是难得碰上的。不过这种无所畏惧，在您身上想必是一种个人的特质。”
 
-“可我*是*怕的。要紧的是你不会*一直*怕下去。您明白吗？”
+「这真是一次最*不寻常*的心理体验。意识完全清醒地离死亡这么近，是难得碰上的。不过这种无所畏惧，在您身上想必是一种个人的特质。」
 
-“我听见您的话了。可只要还有一线生机，自我保存的本能就会强烈到如此地步”……
+「可我*是*怕的。要紧的是你不会*一直*怕下去。您明白吗？」
 
-“可奇怪就在这儿；你身体里那场骚乱，有什么东西涌上来，不假思索地就把事情办了。”
+「我听见您的话了。可只要还有一线生机，自我保存的本能就会强烈到如此地步」……
 
-“本能的神经反应。”
+「可奇怪就在这儿；你身体里那场骚乱，有什么东西涌上来，不假思索地就把事情办了。」
 
-“可还有别的。在你*确信*自己就要被轧死的那一刻，死亡变了样。你等着，等之后的那一刻。”
+「本能的神经反应。」
 
-“那是幻觉，是您体内生命的强力，它健康无恙时接受不了死亡。不过告诉我；您的胳膊肯定断了？”
+「可还有别的。在你*确信*自己就要被轧死的那一刻，死亡变了样。你等着，等之后的那一刻。」
 
-“没有。轮子从肘弯上方压了过去。我没什么感觉，站起来时只晕了一小会儿，更多的是被围着的人群烦得要命。可同我一起骑车的两个人后来说，我的脸是灰的，眼睛*黑*得吓人。”
+「那是幻觉，是您体内生命的强力，它健康无恙时接受不了死亡。不过告诉我；您的胳膊肯定断了？」他这声轻柔吐出的问话，消去了他方才那番断语的刺痛。
 
-“那是休克。”他站起来，面对着她立在阴影里；一身黑衣长礼服，像个医生。
+「没有。轮子从肘弯上方压了过去。我没什么感觉，站起来时只晕了一小会儿，更多的是被围着的人群烦得要命。可同我一起骑车的两个人后来说，我的脸是灰的，眼睛*黑*得吓人。」
 
-“是；可我的意思是，这说明事情看起来总比实际的糟。”
+「那是休克。」他站起来，面对着她立在阴影里；一身黑衣长礼服，像个医生。
 
-“这确实可以推出这样一个结论。不过您经受的是一次极其可怕的*休克*。”
+「是；可我的意思是，这说明事情看起来总比实际的糟。」
+
+「这确实可以推出这样一个结论。不过您经受的是一次极其可怕的*休克*。」
 
 ===Original===
 She moved towards the gas looking decisively up at it; and felt herself standing unexpressed, under the wide arch of all they had said. He must be told to remember to put out the gas before he went. That said, there was nothing in the world but a reluctant departure.
@@ -1723,7 +1809,7 @@ She moved towards the gas looking decisively up at it; and felt herself standing
 ===Original===
 Three months ago the Christmas had been a goal for which she could hardly wait. It had offered her, this time, more than its usual safe deep firelit seclusion beyond which no future was visible. It was to pay her in full for having missed the beginning of Eve’s venture, taking her down into the midst of it when everything was in order and the beginnings still near enough to be remembered. But having remained during the engrossing months, forgotten, at the same far-distant point, Christmas now suddenly reared itself up a few days off, offering nothing but the shadow of an unavoidable interruption. For the first time she could see life going on beyond it. She would go down into its irrelevance, taking part in everything with absentminded animation, looking towards her return to town. It would not be Christmas, and the long days of forced absence threatened the features of the year that rose, far away and uncertain, beyond the obstruction.
 ===Chinese===
-三个月前，圣诞节还是一个让她几乎等不及的目标。这一次，它许给她的，比往常那种安稳深沉、炉火融融的隐居更多——在那隐居之外，本来看不见任何将来。它要连本带利地补偿她错过伊芙事业开头的亏欠，等一切就绪、开端仍近得可以记起时，把她带到事情的中央。可是在那些全神贯注的月份里，她被忘在原来那个遥远的点上，如今圣诞节突然在几天之外赫然耸起，许给她的只剩一场无法回避的中断的影子。她第一次能够看见生活在它那一边继续进行。她将沉入那不相干的日子里，心不在焉却兴致勃勃地样样参加，眼睛望着自己回城的那一天。那将不是圣诞节，而这段被迫离去的漫长时日，威胁着一年中那些在阻碍之外远远升起、尚不确定的面貌。
+三个月前，圣诞节还是一个让她几乎等不及的目标。这一次，它许给她的，比往常那种安稳深沉、炉火融融的隐居更多——在那隐居之外，本来看不见任何将来。它要连本带利地补偿她错过伊芙事业开头的亏欠，等一切就绪、开端仍近得可以记起时，把她带到事情的中央。可是在那些全神贯注的月份里，它被忘在原来那个遥远的点上，如今圣诞节突然在几天之外赫然耸起，许给她的只剩一场无法回避的中断的影子。她第一次能够看见生活在它那一边继续进行。她将沉入那不相干的日子里，心不在焉却兴致勃勃地样样参加，眼睛望着自己回城的那一天。那将不是圣诞节，而这段被迫离去的漫长时日，威胁着一年中那些在阻碍之外远远升起、尚不确定的面貌。
 
 ===Original===
 But the afternoon she came home with four days holiday in her hand, past and future were swept from her path. Tomorrow’s journey was a far-off appointment, her London friends remote shadows, banished from the endless continuance of life. She wandered about between Wimpole Street and St. Pancras, holding in imagination wordless converse with a stranger whose whole experience had melted and vanished like her own, into the flow of light down the streets; into the unending joy of the way the angles of buildings cut themselves out against the sky, glorious if she paused to survey them; and almost unendurably wonderful, keeping her hurrying on pressing, through insufficient silent outcries, towards something, anything, even instant death, if only they could be expressed when they moved with her movement, a maze of shapes, flowing, tilting into each other, in endless patterns, sharp against the light; sharing her joy in the changing same same song of the London traffic; the bliss of post-offices and railway stations, cabs going on and on towards unknown space; omnibuses rumbling securely from point to point, always within the magic circle of London.
@@ -1780,28 +1866,32 @@ Immersing herself in her corner she saw nothing more until Eve’s face appeared
 
 “I know,” said Eve with dreamy tenderness, “and it’s all my own; the shop and the house; all mine.” Miriam’s eyes rose fearfully. Above the shop, a narrow strip of bright white plaster house shot up, two storeys high; charming, in the way it was complete, a house, and yet the whole of it, with a strip of sky above, and the small neat pavement below, in your eye at once, and beside it right and left, the irregular heights and widths of the small houses, close-built and flush with the edge of the little pavement, up and down the hill. But the thought of the number of rooms inside the little building brought, together with her longing to see them, a sense of the burden of possessions, and her envy disappeared. While she cried you’ve got a *house*, she wondered, scanning Eve’s radiant slender form, whence she drew with all her apparent helplessness, the strength to face such formidable things.
 ===Chinese===
-“*我的*，”伊芙喜滋滋地说，“我自己的。”伊芙有了产业；纤弱娇贵的*伊芙*，家里的难题。这是她的凯旋。米丽亚姆赶紧抬眼把街上下打量一遭、赞叹这位置再好不过，生怕自己的心思被人看穿。
 
-“我知道，”伊芙带着朦胧的温柔说，“而且全是我自己的；店和房子；全是我的。”米丽亚姆的眼睛怯怯地抬起来。店铺上方，一条窄窄的亮白灰泥房子拔地而起，两层高；迷人，在于它的完整，是一幢房子，却又整个儿——头顶一线天，脚下小巧齐整的人行道——一览无余；左右两旁，小房子高高低低、宽宽窄窄，鳞次栉比，与窄人行道的边缘齐平，顺着山坡上上下下。可一想到这小楼里房间的数目，连同想看看它们的渴望，一并涌来的是一份产业之累的感觉，她的艳羡便消失了。她喊着你有了一幢*房子*呀，一面打量伊芙容光焕发的苗条身影，暗自纳罕：她这样一副全然无助的样子，是从哪里得来面对这般可怕事物的力气。
+「*我的*，」伊芙喜滋滋地说，「我自己的。」伊芙有了产业；纤弱娇贵的*伊芙*，家里的难题。这是她的凯旋。米丽亚姆赶紧抬眼把街上下打量一遭、赞叹这位置再好不过，生怕自己的心思被人看穿。
+
+「我知道，」伊芙带着朦胧的温柔说，「而且全是我自己的；店和房子；全是我的。」米丽亚姆的眼睛怯怯地抬起来。店铺上方，一条窄窄的亮白灰泥房子拔地而起，两层高；迷人，在于它的完整，是一幢房子，却又整个儿——头顶一线天，脚下小巧齐整的人行道——一览无余；左右两旁，小房子高高低低、宽宽窄窄，鳞次栉比，与窄人行道的边缘齐平，顺着山坡上上下下。可一想到这小楼里房间的数目，连同想看看它们的渴望，一并涌来的是一份产业之累的感觉，她的艳羡便消失了。她喊着你有了一幢*房子*呀，一面打量伊芙容光焕发的苗条身影，暗自纳罕：她这样一副全然无助的样子，是从哪里得来面对这般可怕事物的力气。
 
 ===Original===
 “I’ve let the two rooms over the shop. I live at the top.” As she exclaimed on the implied wealth, Miriam found her envy wandering back in the thought of the two rooms under the sky, well away from the shop in another world, the rest of the house securely cared for by other people. She moved to the window. “All the right things,” she murmured, from her shocked survey of the rows of light green bottles filled with sweets, the boxes of soap, cigarettes, clay pipes, bootlaces, jewellery pinned to cards, crackers and tightly packed pink and white muslin Christmas stockings. Between the shelves she saw the crowded interior of the little shop, a strip of counter, a man with rolled up shirt sleeves, busily twisting a small screw of paper.﻿ ﻿… *Gerald*.
 ===Chinese===
-“店面楼上那两间我租出去了。我住在顶上。”她为这话里暗含的富足惊叹时，米丽亚姆的艳羡却又回到那两间天空底下的房间里去了——离铺子远远的，在另一个世界里，房子的其余部分由别人稳妥地照管着。她走到橱窗前。“样样都是对路的货，”她低声说——她那受了惊的目光扫过一排排浅绿色糖果瓶、成盒的肥皂、香烟、陶土烟斗、鞋带、别在纸卡上的首饰、彩炮，还有塞得紧紧的粉白平纹纱圣诞袜。货架之间，她望见小店里拥挤的内容，一条窄窄的柜台，一个卷着衬衫袖口的男人正忙着拧一小纸包。……*杰拉尔德*（Gerald）。
+
+「店面楼上那两间我租出去了。我住在顶上。」她为这话里暗含的富足惊叹时，米丽亚姆的艳羡却又回到那两间天空底下的房间里去了——离铺子远远的，在另一个世界里，房子的其余部分由别人稳妥地照管着。她走到橱窗前。「样样都是对路的货，」她低声说——她那受了惊的目光扫过一排排浅绿色糖果瓶、成盒的肥皂、香烟、陶土烟斗、鞋带、别在纸卡上的首饰、彩炮，还有塞得紧紧的粉白平纹纱圣诞袜。货架之间，她望见小店里拥挤的内景，一条窄窄的柜台，一个卷着衬衫袖口的男人正忙着拧一小纸包。……*杰拉尔德*（Gerald）。
 
 ===Original===
 “Come inside,” said Eve from the door.
 
 “Hullo, Mirry, what d’you think of the emporium?” Gerald, his old easy manner, his smooth polished gentle voice, his neat, iron handshake across the mean little counter, gave Eve’s enterprise the approval of all the world. “I’ve done up enough screws of tea to last you the whole blessed evening,” he went on from the midst of Miriam’s exclamations “and at least twenty people have been in since you left.” A little door flew open in the wall just behind him and Harriett, in an overall, stood at the top of a short flight of stairs, leaping up and down in the doorway. Miriam ran round behind the counter, freely, Eve’s shop, their shop, behind her. “Hulloh old silly,” beamed Harriett kissing and shaking her “I just rushed down, can’t stay a minute, I’m in the middle of nine dinners, they’re all leaving tomorrow and you’re to come and sleep with *us*.” She fled down the steps, out through the shop and away up the hill, with a rousing attack on Gerald as she passed him leaning with Eve over the till. Miriam was welcomed. The fact of her visit was more to Harriett than her lodgers. She collected her belongings and carried them up the steps past a small dark flight of stairs into a dark little room. A small fire was burning in a tiny kitchen range; a candle guttered on the mantelpiece in the draught from the shop; there was no window and the air of the room was close with the combined odours of the things crowded into the small space. She went back into the bright familiar shop. Gerald was leaving; see you tomorrow he called from the door with his smile.
 ===Chinese===
-“进来呀，”伊芙在门口说。
 
-“哈罗，米丽（Mirry），你觉得我这百货商场怎么样？”杰拉尔德，还是那副从容的老样子，那圆润文雅、打磨得光光的嗓音，隔着寒酸的小柜台那干净利落、铁一般坚定的一握，给了伊芙的事业全世界的认可。“我包好了一包包茶叶，够你们快快活活用一晚上，”他在米丽亚姆的连声惊叹中继续说，“你走了以后至少进来过二十个人。”他身后墙上一扇小门倏地开了，哈丽特系着罩衫站在一小截楼梯顶上，在门口一蹦一跳。米丽亚姆绕到柜台后面，自由自在地——伊芙的店，她们的店——把它留在身后。“哈罗，傻东西，”哈丽特满面春风地亲她、摇她，“我刚冲下来的，一分钟也待不了，正做着九份晚饭呢，他们明天全走，你来跟*我们*睡。”她顺着楼梯飞奔下去，穿过店面跑上山坡去了，路过正和伊芙俯身对着钱柜的杰拉尔德身边时，还响亮地抢白了他一句。米丽亚姆受到了欢迎。她来这件事，在哈丽特心里比她的房客们要紧。她收拾好自己的东西，提上台阶，经过一段黑黢黢的小楼梯，走进一间黑黑的小屋。小小的厨炉里燃着一小炉火；一支蜡烛在壁炉台上被店堂的穿堂风吹得泪痕斑斑；屋里没有窗，挤在小空间里的种种东西，气味混作一团，闷在空气里。她回到亮堂堂的熟识的店里。杰拉尔德正要走；明儿见，他在门口带着他那种微笑喊道。
+「进来呀，」伊芙在门口说。
+
+「哈罗，米丽（Mirry），你觉得我这百货商场怎么样？」杰拉尔德，还是那副从容的老样子，那圆润文雅、打磨得光光的嗓音，隔着寒酸的小柜台那干净利落、铁一般坚定的一握，给了伊芙的事业全世界的认可。「我包好了一包包茶叶，够你们快快活活用一晚上，」他在米丽亚姆的连声惊叹中继续说，「你走了以后至少进来过二十个人。」他身后墙上一扇小门倏地开了，哈丽特系着罩衫站在一小截楼梯顶上，在门口一蹦一跳。米丽亚姆绕到柜台后面，自由自在地——伊芙的店，她们的店——把它留在身后。「哈罗，傻东西，」哈丽特满面春风地亲她、摇她，「我刚冲下来的，一分钟也待不了，正做着九份晚饭呢，他们明天全走，你来跟*我们*睡。」她顺着楼梯飞奔下去，穿过店面跑上山坡去了，路过正和伊芙俯身对着钱柜的杰拉尔德身边时，还响亮地抢白了他一句。米丽亚姆受到了欢迎。她来这件事，在哈丽特心里比她的房客们要紧。她收拾好自己的东西，提上台阶，经过一段黑黢黢的小楼梯，走进一间黑黑的小屋。小小的厨炉里燃着一小炉火；一支蜡烛在壁炉台上被店堂的穿堂风吹得泪痕斑斑；屋里没有窗，挤在小空间里的种种东西，气味混作一团，闷在空气里。她回到亮堂堂的熟识的店里。杰拉尔德正要走；明儿见，他在门口带着他那种微笑喊道。
 
 ===Original===
 “*Now*; I’ll light the lamp and we’ll be cosy,” said Eve leading the way back into the little room. Miriam waited impatiently for the lamp to make a live centre in the crowded gloom. The little black kitchen fire was intolerable as president of Eve’s leisure. But the dim lamp, standing low on a little table, made the room gloomier and Eve was back in the shop with a customer. Only the dingy little table, a battered tray bearing the remains of a hasty, shabby tea, the fall below it of a faded ugly fringed tablecloth and a patch of threadbare carpet, were clearly visible.﻿ ﻿… She could not remove her attention from them.
 ===Chinese===
-“*这下*好了；我点起灯，咱们就舒服了，”伊芙说着领路回到小屋里。米丽亚姆不耐烦地等着灯光在这拥挤的幽暗里燃起一个活生生的中心。那小小的黑色厨炉，作为伊芙闲暇的主宰，叫人无法忍受。可是那盏暗淡的灯低低地立在一张小桌上，反倒把屋子照得更暗了，而伊芙已经回店里招呼一位顾客去了。只有那张邋遢的小桌还看得清楚：一只碰得坑坑洼洼的托盘，盛着一顿匆忙寒酸的茶点剩下的残局，桌子下面垂着一幅褪了色的、难看的流苏桌布，还有一块磨秃了绒的地毯。……她的注意力没法从这些东西上挪开。
+
+「*这下*好了；我点起灯，咱们就舒服了，」伊芙说着领路回到小屋里。米丽亚姆不耐烦地等着灯光在这拥挤的幽暗里燃起一个活生生的中心。那小小的黑色厨炉，作为伊芙闲暇的主宰，叫人无法忍受。可是那盏暗淡的灯低低地立在一张小桌上，反倒把屋子照得更暗了，而伊芙已经回店里招呼一位顾客去了。只有那张邋遢的小桌还看得清楚：一只碰得坑坑洼洼的托盘，盛着一顿匆忙寒酸的茶点剩下的残局，桌子下面垂着一幅褪了色的、难看的流苏桌布，还有一块磨秃了绒的地毯。……她的注意力没法从这些东西上挪开。
 
 ===Original===
 Lying sleepless by Eve’s side late that night, she watched the pictures that crowded the darkness. Her first moments in the little back room were far away. The small dark bedroom was full of the last picture of Eve, in her nightgown, quietly relentless after explaining that she always kept the window shut because plenty of air came in, taking a heavy string of large blue beads out of her top drawer, to put them in readiness with tomorrow’s dress. No; I don’t think that a bit; and if I *were* a savage, I should hang myself all over with beads and *love* it. She had spoken with such *conviction*﻿ ﻿… Up here, with her things arranged round her as she had had them at home and in her bedroom at the Greens’, she kept her life as it had always been. She was still her unchanged self, but her freedom was giving her the strength to be sure of her opinions. It was as if she had been saying all the evening with long accumulating preparedness, holding her poise throughout the interruptions of customers and down into the details of the story of her adventures, *Yes* I know your opinions, I have heard them all my life, and now I’m out in the world myself and can meet everybody as an equal, and say what I think, without wondering whether it suits my part as the Greens’ governess. She had got her strength from the things she had done. It was amazing to think of her summoning courage to break again with the Greens and borrowing from them to start in business, Mr. Green “setting his heart” on the success of the little shop and meaning to come down and see how it was getting on. How awful it would be if it did not get on.﻿ ﻿… But it was getting on.﻿ ﻿… How terrifying it must have been at first not knowing the price of anything in the shop or what to buy for it﻿ ﻿… and then, customers telling her the prices of things and where they were kept, and travellers being *kind*; respectful and friendly and ready to go out of their way to do *anything*﻿ ﻿… that was the other side of Maupassant’s “*hourrah pour la petite difference*” *commis voyageurs*﻿ ﻿… and well-to-do people in the neighbourhood rushing in for some little thing, taken aback to find a lady behind the counter, and coming again for all sorts of things.﻿ ﻿… Eve would become like one of those middle-aged women shopkeepers in books, in the country, with a kind heart and a sarcastic tongue, seeing through everybody and having the same manner for the vicar and a ploughman, or a rather nicer manner for a ploughman. *No.* Eve was still sentimental.﻿ ﻿…
@@ -1827,23 +1917,26 @@ The next night the air poured in at an open window, silently lifting long light 
 
 Harry *too*; and she used to be so fond of open windows. But it was not a snub. She would say to Gerald she’s got her window bang open, isn’t she an old *Cure*? She got out singing into the fresh golden air leaving the window wide. The London temptation to shirk her swift shampoo and huddle on a garment did not come. The sense of summer was so strong in the bright air that she felt sure, if only she could have always bright screened light in her room, summer warmth and summer happiness would last the whole year round.
 ===Chinese===
-“老天*爷*！”门开着，哈里提着一壶热水进来，一头裹进了往外翻卷的窗帘梢里。“你干吗把窗子开成这样？外面简直*冷*得刺骨。”
 
-“我就爱这样，”米丽亚姆说，看着哈丽特灵巧忙碌的小小身影同乱飞的布帘子搏斗。“我正受用着呢。”
+「老天*爷*！」门开着，哈里提着一壶热水进来，一头裹进了往外翻卷的窗帘梢里。「你干吗把窗子开成这样？外面简直*冷*得刺骨。」
 
-“好吧，我可不敢擅自关它；那就往高里受用吧。热水给你。早饭快好了。替我拽住帘子角，我出去把门关上。”
+「我就爱这样，」米丽亚姆说，看着哈丽特灵巧忙碌的小小身影同乱飞的布帘子搏斗。「我正受用着呢。」
+
+「好吧，我可不敢擅自关它；那就往高里受用吧。热水给你。早饭快好了。替我拽住帘子角，我出去把门关上。」
 
 哈里*也*这样了；她从前是多喜欢开着窗啊。不过这不算抢白。她准会跟杰拉尔德说：她把窗子开得敞敞的，活像个老*疗养客*吧？她唱着起了床，走进新鲜的金色空气里，让窗子大敞着。伦敦那种想偷懒、匆匆搓两把头发、胡乱套上衣裳的诱惑没有来。明亮空气里的夏意这样浓，她简直相信，只要她的屋里能常有这样明亮柔和的光，夏天的温暖和夏天的幸福就会全年常在。
 
 ===Original===
 Gerald was pouring out coffee. In the kitchen the voices of Harriett and Mrs. Thimm were railing cheerfully together. Harriett came in with a rush, slamming the door. “Is it too warm for you in here Miss Henderson?” she asked as she drove Gerald to his own end of the table.
 ===Chinese===
-杰拉尔德正斟咖啡。厨房里，哈丽特和蒂姆太太的嗓门正痛痛快快地一起抱怨着什么。哈丽特一阵风冲进来，砰地带上门。“屋里是不是太暖和了，亨德森小姐？”她一边问，一边把杰拉尔德赶回他自己那头的座位。
+
+杰拉尔德正斟咖啡。厨房里，哈丽特和蒂姆太太的嗓门正痛痛快快地一起抱怨着什么。哈丽特一阵风冲进来，砰地带上门。「屋里是不是太暖和了，亨德森小姐？」她一边问，一边把杰拉尔德赶回他自己那头的座位。
 
 ===Original===
 “It’s glorious,” said Miriam subsiding into indefinite anticipation. The room was very warm with sunlight and a blazing fire. But there was no pressure anywhere. It was their youth and the way being with them made things go backwards as far as one could see and confidently forward from any room they happened to be in. A meal with them always seemed as if it might go on forever. She glanced affectionately from one to the other, longing to convey to them in some form of words the thing they did not seem to know, the effect they made, together, through having been together from such early beginnings, how it gave and must always give a *confidence* to the very expression of their hair, making them always about to start life together. It came from Harriett, and was reflected by Gerald, a light that played about him, decking him in his most unconscious, busy, man’s moments with the credit of having found Harriett. They seemed more suitably arranged, confronted here together in this bright eventful house, meeting adventures together, mutually efficient towards a common end, than with Gerald in business and Harry silken and leisurely in a suburban house.﻿ ﻿…
 ===Chinese===
-“好极了，”米丽亚姆说着，沉入一种无边的期待。屋里阳光和熊熊炉火照得暖融融的。可哪里也没有一点逼促。是他们的年轻，是同他们在一起时那种让万事向后退去、退到望不到头、又能从他们所在的任何一间屋里信心十足地向前展开的样子。同他们吃一顿饭，总仿佛可以一直吃下去没有完。她深情地从这个望到那个，渴望用某种言辞让他们知道一件他们自己似乎不知道的事：他们俩在一起的这份效果——从那么早的年岁便在一起，这如何给连他们的头发都染上一层*自信*，让他们永远像正要携手开始生活似的。这光来自哈丽特，又被杰拉尔德映照出来，一团光在他周身流转，在他最不经意、最忙碌的男人气的时刻，也给他戴上「觅得哈丽特」的荣冠。比起让杰拉尔德去经商、哈里穿绸着缎、优哉游哉地待在郊外宅子里，他们此刻一同安排在这里，在这幢明亮多事的房子里携手应接种种奇遇、彼此协力奔向同一个目标，似乎更相宜。……
+
+「好极了，」米丽亚姆说着，沉入一种无边的期待。屋里阳光和熊熊炉火照得暖融融的。可哪里也没有一点逼促。是他们的年轻，是同他们在一起时那种让万事向后退去、退到望不到头、又能从他们所在的任何一间屋里信心十足地向前展开的样子。同他们吃一顿饭，总仿佛可以一直吃下去没有完。她深情地从这个望到那个，渴望用某种言辞让他们知道一件他们自己似乎不知道的事：他们俩在一起的这份效果——从那么早的年岁便在一起，这如何给连他们的头发都染上一层*自信*，让他们永远像正要携手开始生活似的。这光来自哈丽特，又被杰拉尔德映照出来，一团光在他周身流转，在他最不经意、最忙碌的男人气的时刻，也给他戴上「觅得哈丽特」的荣冠。比起让杰拉尔德去经商、哈里穿绸着缎、优哉游哉地待在郊外宅子里，他们此刻一同安排在这里，在这幢明亮多事的房子里携手应接种种奇遇、彼此协力奔向同一个目标，似乎更相宜。……
 
 ===Original===
 “We’ll be more glorious in a minute,” said Gerald sweeping actively about. “I’ll just move that old fern.”
@@ -1852,9 +1945,10 @@ Gerald was pouring out coffee. In the kitchen the voices of Harriett and Mrs. T
 
 Whistling softly Gerald placed a small square box on the table amongst the breakfast things.
 ===Chinese===
-“咱们这就更金碧辉煌了，”杰拉尔德利利索索地四处张罗。“我去把那盆老蕨草挪一挪。”
 
-“噢，*那当然*，”哈丽特嘲弄道，“瞧瞧这份*郑重*其事……”
+「咱们这就更金碧辉煌了，」杰拉尔德利利索索地四处张罗。「我去把那盆老蕨草挪一挪。」
+
+「噢，*那当然*，」哈丽特嘲弄道，「瞧瞧这份*郑重*其事……」
 
 杰拉尔德轻轻打着口哨，把一只四四方方的小箱子搁在早饭家什中间。
 
@@ -1865,25 +1959,28 @@ Whistling softly Gerald placed a small square box on the table amongst the break
 
 “D’you mean to say you’ve never seen a gramophone yet?” murmured Gerald, frowning and flicking away dust with his handkerchief. They did not mean as much as they appeared to do when they said life was not worth living﻿ ﻿… they had not discovered life. Gerald did not know the meaning of his interest in things. “People grieve and bemoan themselves, but it is not half so bad with them as they say.”﻿ ﻿…
 ===Chinese===
-“*哎*呀我的天，”哈丽特在咖啡壶后面哼哼着，忸怩地朝肩后飞了个眼色，“嚯，咱们*阔*气了。”“这是新*玩具*，”她侧身朝着米丽亚姆，用绝望的耳语急急地低声说。杰拉尔德停了口哨，往箱子上装一件喇叭样的东西，模样像一朵咧大嘴的绿色旱金莲。
 
-“是八音盒吗？”米丽亚姆问。
+「*哎*呀我的天，」哈丽特在咖啡壶后面哼哼着，忸怩地朝肩后飞了个眼色，「嚯，咱们*阔*气了。」「这是新*玩具*，」她侧身朝着米丽亚姆，用绝望的耳语急急地低声说。杰拉尔德停了口哨，往箱子上装一件喇叭样的东西，模样像一朵咧大嘴的绿色旱金莲。
 
-“你该不是说，你还没见过留声机吧？”杰拉尔德咕哝道，皱着眉，用手帕掸去灰尘。他们说活着没意思的时候，并不像表面上看去那么当真……他们还没发现生活呢。杰拉尔德不明白自己对诸般事物的兴致意味着什么。「人们又悲又叹，可事情远没有他们说的那么糟。」……
+「是八音盒吗？」米丽亚姆问。
+
+「你该不是说，你还没见过留声机吧？」杰拉尔德咕哝道，皱着眉，用手帕掸去灰尘。他们说活着没意思的时候，并不像表面上看去那么当真……他们还没发现生活呢。杰拉尔德不明白自己对诸般事物的兴致意味着什么。「人们又悲又叹，可事情远没有他们说的那么糟。」……
 
 ===Original===
 “I haven’t. I’ve heard them squeaking inside public houses of course.”
 
 “Now’s your chance then. Woa Jemima! That’s the ticket. *Now* she’s off﻿—”
 ===Chinese===
-“没见过。酒馆里那种吱吱嘎嘎的动静我当然听过。”
 
-“那这回你可赶上了。吁——杰迈玛！这就对了。*现在*她开唱喽——”
+「没见过。酒馆里那种吱吱嘎嘎的动静我当然听过。」
+
+「那这回你可赶上了。吁——杰迈玛！这就对了。*现在*她开唱喽——」
 
 ===Original===
 Miriam waited, breathless; eagerly prepared to accept the coming wonder. A sound like the crackling of burning twigs came out into the silence. She remembered her first attempt to use a telephone, the need for concentrating calmly through the preliminary tumult, on the certainty that intelligible sounds would presently emerge, and listened encouragingly for a voice. The crackling changed to a metallic scraping, labouring steadily round and round, as if it would go on forever; it ceased and an angry stentorian voice seemed to be struggling, half-smothered, in the neck of the trumpet. Miriam gazed, startled, at the yawning orifice, as the voice suddenly escaped and leapt out across the table with a “Edison-**Bell** **Rec**ord!” Lightly struck chords tinkled far away, fairy music, sounding clear and distinct on empty space remote from the steady scraping of the machine. Then a song began. The whole machine seemed to sing it; vibrating with effort, sending forth the notes in a jerky staccato, the scarcely touched words clipped and broken to fit the jingling tune; the sustained upper notes at the end of the verse wavered chromatically, as if the machine were using its last efforts to reach the true pitch; it ceased and the far away chords came again, fainter and further away. In the second verse the machine struggled more feebly and slackened its speed, flattened suddenly to a lower key, wavered on, flattening from key to key and collapsed, choking, on a single downward-slurring squeak﻿—
 ===Chinese===
-米丽亚姆屏息等着；满心急切地准备领受即将到来的奇迹。一阵像细枝燃烧时噼啪作响的声音钻进寂静里。她想起自己头一回用电话的情形：必须平心静气地熬过开头那阵乱糟糟的喧腾，笃定清晰可辨的声音马上就会出来；她便这样鼓励似的等着一个嗓音。噼啪声变成金属的刮擦，一圈又一圈吃力地转着，仿佛要转到地老天荒；它停了，一个怒气冲冲的大嗓门像是被闷得半死，在喇叭颈里挣扎。米丽亚姆惊愕地瞪着那张开的大口，那嗓音突然挣脱出来，一声“爱迪生-**贝尔** **唱片**（Edison-**Bell** **Rec**ord）！”蹦过桌子来。轻轻奏响的和弦在远处叮叮咚咚，仙乐一般，在远离机器刮擦声的空旷处清清楚楚。随后一支歌开始了。整台机器仿佛都在唱它；用足了力气震颤，一顿一顿断奏地送出音符，歌词被草草削断切碎，去迁就那叮当作响的调子；每段末尾拖长的上扬音半音半音地晃，仿佛机器正使出最后的力气去够真正的音高；它停了，远处的和弦又来了一遍，更轻，更远。唱到第二段，机器挣扎得更没力气，速度慢了下来，突然垮到一个更低的调上，摇摇晃晃往下走，一个调接一个调地塌，最后噎住，在一声向下滑的吱呀里瘫倒了——
+
+米丽亚姆屏息等着；满心急切地准备领受即将到来的奇迹。一阵像细枝燃烧时噼啪作响的声音钻进寂静里。她想起自己头一回用电话的情形：必须平心静气地熬过开头那阵乱糟糟的喧腾，笃定清晰可辨的声音马上就会出来；她便这样鼓励似的等着一个嗓音。噼啪声变成金属的刮擦，一圈又一圈吃力地转着，仿佛要转到地老天荒；它停了，一个怒气冲冲的大嗓门像是被闷得半死，在喇叭颈里挣扎。米丽亚姆惊愕地瞪着那张开的大口，那嗓音突然挣脱出来，一声「爱迪生-贝尔唱片（Edison-Bell Record）！」蹦过桌子来。轻轻奏响的和弦在远处叮叮咚咚，仙乐一般，在远离机器刮擦声的空旷处清清楚楚。随后一支歌开始了。整台机器仿佛都在唱它；用足了力气震颤，一顿一顿断奏地送出音符，歌词被草草削断切碎，去迁就那叮当作响的调子；每段末尾拖长的上扬音半音半音地晃，仿佛机器正使出最后的力气去够真正的音高；它停了，远处的和弦又来了一遍，更轻，更远。唱到第二段，机器挣扎得更没力气，速度慢了下来，突然垮到一个更低的调上，摇摇晃晃往下走，一个调接一个调地塌，最后噎住，在一声向下滑的吱呀里瘫倒了——
 
 ===Original===
 “Oh, but that’s absolutely *perfect*” gasped Miriam.
@@ -1900,19 +1997,20 @@ This time the voice marched lugubriously forth, with a threatening emphasis on e
 
 “We’ll get it right presently, never fear.”
 ===Chinese===
-“噢，这简直*完美*透了，”米丽亚姆喘着气说。
 
-“你得把速度放*慢*点，傻丫头；起音全都太*高*了。”
+「噢，这简直*完美*透了，」米丽亚姆喘着气说。
 
-“*我*知道，王后陛下（la reine），*他*也知道，他自会把速度放慢的。”
+「你得把速度放*慢*点，傻丫头；起音全都太*高*了。」
+
+「*我*知道，王后陛下（la reine），*他*也知道，他自会把速度放慢的。」
 
 这一回，那嗓音凄凄惨惨地开步走出来，每个字都带着威吓的重音；拖长的音符隔着蒙闷的喇叭阔步轰鸣；像一头怒狮打出来的哈欠。
 
-“我的*天*，”哈丽特说，“这回成送葬了。”
+「我的*天*，」哈丽特说，「这回成送葬了。」
 
-“可这多*带劲*！你们能让它要多慢有多慢吗？”
+「可这多*带劲*！你们能让它要多慢有多慢吗？」
 
-“一会儿就调好了，放心吧。”
+「一会儿就调好了，放心吧。」
 
 ===Original===
 Miriam felt that no correct performance could be better than what she had heard, and listened carelessly to the beginning of the third performance. If it succeeded the blissful light flowing from the room out over her distant world must either be shattered by her tacit repudiation of the cheaply devised ditty, or treacherously preserved at the price of simulated satisfaction. The prelude sounded nearer this time, revealing a piano and an accompanist, and the song came steadily out, a pleasant kindly baritone, beating along on a middle key; a nice unimaginative brown-haired young man, who happened to have a voice. She ceased to attend; the bright breakfast-table, the cheerfully decorated square room bathed in the brilliant morning light that was flooding the upward slope of the town from the wide sky towering above the open sea, was suddenly outside space and time, going on forever untouched; the early days flowed up, recovered completely from the passage of time, going forward with today added to them, forever. The march of the refrain came lilting across the stream of days, joyfully beating out the common recognition of the three listeners. She restrained her desire to take it up, flinging out her will to hold back the others, that they might face out the moment and let it make its full mark. In the next refrain they could all take the relief of shouting their acknowledgement, a hymn to the threefold life. The last verse was coming successfully through; in an instant the chorus refrain would be there. It was old and familiar, woven securely into experience, beginning its life as memory. She listened eagerly. It was partly too, she thought, absence of singer and audience that redeemed both the music and the words. It was a song overheard; sounding out innocently across the morning. She saw the sun shining on the distant hilltops, the comrades in line, and the lingering lover tearing himself away for the roll-call. The refrain found her far away, watching the scene until the last note should banish it.
@@ -1924,23 +2022,26 @@ The door opened and Elspeth stood in the doorway.
 
 “*Well* my pet?” said Harriett and Gerald gently, together.
 ===Chinese===
+
 门开了，埃尔斯佩思站在门口。
 
-“*怎么*啦，小宝贝？”哈丽特和杰拉尔德温柔地齐声说。
+「*怎么*啦，小宝贝？」哈丽特和杰拉尔德温柔地齐声说。
 
 ===Original===
 She trotted round the open door, carefully closing it with her body, her steady eyes taking in the disposition of affairs. In a moment she stood near the table, the silky rounded golden crown of her head rising just above it. Miriam thrilled at her nearness, delighting in the firm clutch of the tiny hand on the edge of the table, the gentle shapely bulge of the ends of her hair inturned towards her neck, the little busy bustling expression of her bunchy motionless little muslin dress. Suddenly she looked up in her way, Gerald’s disarming gentleness, all Eve’s reined-in gaiety﻿ ﻿… “I your baby?” she asked with a small lunge of affection. Miriam blushed. The tiny thing had *remembered* from yesterday.﻿ ﻿… Yes, she murmured encircling her and pressing her lips to the warm silken top of her head. Gerald burst into loud wailing. Elspeth moved backwards towards Harriett and stood propped against her, contemplating him with sunny interest. Harriett’s firm ringed hand covered the side of her head.
 ===Chinese===
-她迈着小碎步绕过敞开的门，用小身子仔细把门抵上，一双沉稳的眼睛把屋里的局势收个清楚。转眼她已站在桌边，那丝一般的圆滚滚的金色头顶刚刚探过桌沿。米丽亚姆为她离得这样近而战栗，欢喜地看那只小手紧紧抓住桌沿，看她发梢朝颈窝里卷进去的那柔和有致的一弯，看她那件鼓鼓囊囊、纹丝不动的小平纹纱裙上一副忙忙碌碌的小神气。她忽然用她的那种样子抬起头来，杰拉尔德那种令人解除武装的温柔，伊芙那种全然收着的欢快……“我是你的小宝宝？”她带着小小一扑的亲热问道。米丽亚姆脸红了。这小人儿竟*记得*昨天的事。……是的，她轻轻环住她，把嘴唇贴上她头顶温暖柔滑的地方，低声应道。杰拉尔德放声嚎啕起来。埃尔斯佩思倒退着挪到哈丽特身边，倚着她站住，饶有兴致、一脸阳光地端详他。哈丽特那戴着戒指的结实的手掌，盖住她半边头。
+
+她迈着小碎步绕过敞开的门，用小身子仔细把门抵上，一双沉稳的眼睛把屋里的局势收个清楚。转眼她已站在桌边，那丝一般的圆滚滚的金色头顶刚刚探过桌沿。米丽亚姆为她离得这样近而战栗，欢喜地看那只小手紧紧抓住桌沿，看她发梢朝颈窝里卷进去的那柔和有致的一弯，看她那件鼓鼓囊囊、纹丝不动的小平纹纱裙上一副忙忙碌碌的小神气。她忽然用她的那种样子抬起头来，杰拉尔德那种令人解除武装的温柔，伊芙那种全然收着的欢快……「我是你的小宝宝？」她带着小小一扑的亲热问道。米丽亚姆脸红了。这小人儿竟*记得*昨天的事。……是的，她轻轻环住她，把嘴唇贴上她头顶温暖柔滑的地方，低声应道。杰拉尔德放声嚎啕起来。埃尔斯佩思倒退着挪到哈丽特身边，倚着她站住，饶有兴致、一脸阳光地端详他。哈丽特那戴着戒指的结实的手掌，盖住她半边头。
 
 ===Original===
 “Poor Poppa,” she suggested.
 
 “Be *cri*-ut Gerald!” Elspeth cried serenely, frowning with effort. She stood on tiptoe surveying the contents of the table and waved a peremptory hand towards the gramophone. Gerald tried to make a bargain. Lifted on to Harriett’s knee she bunched her hands and sat compact. The direct rays made her head a little sunlit sphere, smoothly outlined with silky pale gold hair bulging softly over each ear, the broken curve continued by the gentle bulge of her cheeks as she pursed her face to meet the sunlight. She peered unsmiling, but every curve smiled; a little sunny face, sunlit. Fearing that she would move, Miriam tried to centre attention by seeming engrossed in Gerald’s operations, glancing sideways meanwhile in an entrancement of effort to define her small perfection. The list of single items summoned images of children who missed her charm by some accentuation of character, pointing backwards to the emphatic qualities of a relative and forward so clearly that already they seemed adult. Elspeth predicted nothing. The closest observation revealed no point of arrest. Her undivided impression once caught, could be recovered in each separate feature.
 ===Chinese===
-“可怜的爸-爸，”她提示道。
 
-“安-静点，杰拉尔德！”埃尔斯佩思安然喊道，用力地皱着眉头。她踮起脚尖，检阅桌上的东西，朝留声机权威地挥了挥手。杰拉尔德想同她讲讲条件。她被抱上哈丽特的膝头，拢起两只小手，结结实实地坐着。直射的光线把她的头变成一个小小的太阳球，丝一样的淡金头发匀滑地勾出轮廓，在两只耳朵上方柔柔地鼓起，那中断的弧线又由鼓起的腮帮接续下去——她噘起小脸迎着阳光。她凝望时不带笑，可每一道曲线都在笑；一张小小的阳光的脸，阳光照着。米丽亚姆生怕她挪动，假装全神贯注于杰拉尔德的操作来稳住注意，一面侧目而视，出神地想要界定她小小的完美。若把她逐项开列，唤来的是一个个孩子的形象，都因某种性格的过重而失了她的动人之处，那些特征往回指着某位亲人的鲜明品性，又向前指得那样清楚，以至于他们仿佛已经是大人了。埃尔斯佩思不预示任何东西。最近的观察也找不出一个可停驻的点。她那不可分割的印象一旦捕获，便能在她每一处细部里重新寻回。
+「可怜的爸-爸，」她提示道。
+
+「安-静点，杰拉尔德！」埃尔斯佩思安然喊道，用力地皱着眉头。她踮起脚尖，检阅桌上的东西，朝留声机权威地挥了挥手。杰拉尔德想同她讲讲条件。她被抱上哈丽特的膝头，拢起两只小手，结结实实地坐着。直射的光线把她的头变成一个小小的太阳球，丝一样的淡金头发匀滑地勾出轮廓，在两只耳朵上方柔柔地鼓起，那中断的弧线又由鼓起的腮帮接续下去——她噘起小脸迎着阳光。她凝望时不带笑，可每一道曲线都在笑；一张小小的阳光的脸，阳光照着。米丽亚姆生怕她挪动，假装全神贯注于杰拉尔德的操作来稳住注意，一面侧目而视，出神地想要界定她小小的完美。若把她逐项开列，唤来的是一个个孩子的形象，都因某种性格的过重而失了她的动人之处，那些特征往回指着某位亲人的鲜明品性，又向前指得那样清楚，以至于他们仿佛已经是大人了。埃尔斯佩思不预示任何东西。最近的观察也找不出一个可停驻的点。她那不可分割的印象一旦捕获，便能在她每一处细部里重新寻回。
 
 ===Original===
 Eve came in as the music ceased. In the lull that followed the general greetings Miriam imagined a repetition of the song, to carry Eve back into what had gone before and forward with them in the unchanged morning. But Mrs. Thimm broke in with a tray and scattered them all towards the fire. Let’s hear Molly Darling once more she thought in a casual tone. After yesterday Eve would take that as a lack of interest in her presence. Supposing she did? She was so changed that she could be treated without consideration, as an equal﻿ ﻿… but she overdid it, preening herself, caring more for the idea of independence than for the fact. That would not keep her going. She would not be strong enough to sustain her independence.﻿ ﻿…
@@ -1960,7 +2061,8 @@ The song might banish Eve’s self-assertion and bring back something of her old
 ===Original===
 The morning had changed to daytime.﻿ ﻿… Gerald and Eve made busy needless statements, going over in the form of question and answer the history of the shop, and things that had been obviously already discussed to exhaustion. Across Harriett’s face thoughts about Eve and her venture passed in swift comment on the conversation. Now and again she betrayed her impatience, leaping out into abrupt ironic emendations and presently rose with a gasp, thumping Miriam gently, “Come on, you’ve got to try on that blouse.” The colloquy snapped. Eve turned a flushed face and sat back looking uneasily into vacancy as if for something she had forgotten to say.
 ===Chinese===
-早晨已经变成了白昼。……杰拉尔德和伊芙发表着忙碌而无谓的声明，用一问一答把铺子的历史从头捋一遍，说的尽是些显然早已谈得稀烂的事。哈丽特的脸上一阵一阵掠过关于伊芙和她这番事业的念头，对这场谈话作着飞快的评点。她不时露出不耐烦，突兀地跳出来冷冷地补正几句，随即倒抽一口气站起身，轻轻捶了米丽亚姆一下：“来，你那件罩衫还没试呢。”谈话戛然而断。伊芙涨红着脸坐回去，不安地望着虚空，仿佛有一句忘了说的话还在那里找。
+
+早晨已经变成了白昼。……杰拉尔德和伊芙发表着忙碌而无谓的声明，用一问一答把铺子的历史从头捋一遍，说的尽是些显然早已谈得稀烂的事。哈丽特的脸上一阵一阵掠过关于伊芙和她这番事业的念头，对这场谈话作着飞快的评点。她不时露出不耐烦，突兀地跳出来冷冷地补正几句，随即倒抽一口气站起身，轻轻捶了米丽亚姆一下：「来，你那件罩衫还没试呢。」谈话戛然而断。伊芙涨红着脸坐回去，不安地望着虚空，仿佛有一句忘了说的话还在那里找。
 
 ===Original===
 “Try it on down here,” said Gerald.
@@ -1969,16 +2071,18 @@ The morning had changed to daytime.﻿ ﻿… Gerald and Eve made busy needles
 
 “It’s all right. *We* shan’t mind. We won’t look till she’s got it on.”
 ===Chinese===
-“就在这儿试吧，”杰拉尔德说。
 
-“别犯傻。”
+「就在这儿试吧，」杰拉尔德说。
 
-“没关系。*我们*不介意。她穿好之前我们不看。”
+「别犯傻。」
+
+「没关系。*我们*不介意。她穿好之前我们不看。」
 
 ===Original===
 “If you look then, you will be dazzled by my radiance.” Miriam stood listening in astonishment to the echoes of the phrase, fashioned from nothing upon her lips by something within her, unknown, wildly to be welcomed if its power of using words that left her not merely untouched and unspent, but taut and invigorated, should prove to be reliable. She watched the words go forward outside her with a life of their own, palpable, a golden thread between herself and the world, the first strand of a bright pattern she and Gerald would weave from their separate engrossments whenever their lives should cross. Through Gerald’s bantering acknowledgement she gazed out before her into the future, an endless perspective of blissful unbroken silence, shielded by the gift of speech.﻿ ﻿… The figure of Eve, sitting averted towards the fire, flung her back. To Eve her words were not silence; but a blow deliberately struck. With a thrill of sadness she recognised the creative power of anger. If she had not been angry with Eve she would have wondered whether Gerald were secretly amused by her continued interest in blouses, and have fallen stupidly dumb before the need of explaining, as her mind now rapidly proceeded to do, cancelling her sally as a base foreign achievement, that her interest was only a passing part of holiday relaxation, to be obliterated tomorrow by the renewal of a life that held everything he thought she was missing, in a way and with a quality new and rich beyond anything he could dream, and contemplating these things, would have silently left him with his judgment confirmed. She had moved before Gerald, safely ensphered in the life of words, and in the same movement was departing now, on the wings of Harriett’s rush, a fiend denying her kindred.
 ===Chinese===
-“那你们到时候看吧，我的光艳准叫你们睁不开眼。”米丽亚姆怔怔站着，听这句话的回声——它由她心里某个未知的东西凭空在她唇上造出来；倘若这东西驱遣字句的力气靠得住——它使她说完之后非但毫发无损、毫无耗损，反而紧绷振奋——那真该狂喜地迎接它。她看着这句话带着自己的生命走到她身外去，触手可及，一根金线连起她与世界，是她和杰拉尔德今后每逢生活交叠时、将从各自的热衷里抽出的那幅明亮图案的第一缕。透过杰拉尔德打趣的应答，她望进面前的未来，一条无尽头的、幸福而不断续的静默的远景，由言语的天赋护住。……侧身朝着炉火坐着的伊芙的身影，把她掷了回来。对伊芙来说，她的话不是静默；而是蓄意的一击。她带着一阵悲哀的颤栗，认出了愤怒的创造力。若不是正对伊芙生着气，她本会疑心杰拉尔德暗地里笑她始终惦记着罩衫，并在那番必要的解释面前笨拙地哑掉，而此刻她的心思正飞快地把方才那句话当作一桩卑劣的舶来战果加以勾销，解释说她的兴趣不过是假日松快里一段一时的消遣，明天就会被生活的重新开始一笔抹去——那生活以他梦想不到的新奇丰饶的方式与质地，握着他以为她错过的一切——并且想着这些，她本会一言不发地离开，让他那份论断坐实。她抢在杰拉尔德前头动了身，安然裹在词语的生活里；而同一个动作里，她此刻正乘着哈丽特那一阵风的翅翼离去，一个不认亲族的恶灵。
+
+「那你们到时候看吧，我的光艳准叫你们睁不开眼。」米丽亚姆怔怔站着，听这句话的回声——它由她心里某个未知的东西凭空在她唇上造出来；倘若这东西驱遣字句的力气靠得住——它使她说完之后非但毫发无损、毫无耗损，反而紧绷振奋——那真该狂喜地迎接它。她看着这句话带着自己的生命走到她身外去，触手可及，一根金线连起她与世界，是她和杰拉尔德今后每逢生活交叠时、将从各自的热衷里抽出的那幅明亮图案的第一缕。透过杰拉尔德打趣的应答，她望进面前的未来，一条无尽头的、幸福而不断续的静默的远景，由言语的天赋护住。……侧身朝着炉火坐着的伊芙的身影，把她掷了回来。对伊芙来说，她的话不是静默；而是蓄意的一击。她带着一阵悲哀的颤栗，认出了愤怒的创造力。若不是正对伊芙生着气，她本会疑心杰拉尔德暗地里笑她始终惦记着罩衫，并在那番必要的解释面前笨拙地哑掉，而此刻她的心思正飞快地把方才那句话当作一桩卑劣的舶来战果加以勾销，解释说她的兴趣不过是假日松快里一段一时的消遣，明天就会被生活的重新开始一笔抹去——那生活以他梦想不到的新奇丰饶的方式与质地，握着他以为她错过的一切——并且想着这些，她本会一言不发地离开，让他那份论断坐实。她抢在杰拉尔德前头动了身，安然裹在词语的生活里；而同一个动作里，她此刻正乘着哈丽特那一阵风的翅翼离去，一个不认亲族的恶灵。
 
 ===Original===
 Running upstairs she reflected that if the finished blouse suited her it was upon Eve that it would most powerfully cast its spell. The shoulders had been good. Defects in the other parts could not spoil them, and the squareness of her shoulders was an odd thing for which she was not responsible. Eve only admired them because hers sloped. She would come down again as the gay buffoon Eve used to know, letting the effect of the blouse be incidental, making today today, shaking them all out of the contemplation of circumstances. She would give some of her old speeches and musical sketches, if she could manage to begin when Gerald was not there, and Eve would laugh till she cried. No one would guess that she was buoyed up by her own invisible circumstances, forgotten as she browsed amongst new impressions, and now returning upon her moment by moment with accumulated force. But upstairs, confronted by Harriett in the summerlit seaside sunshine, she found the past half-hour between them, pressing for comment, and they danced silently confronting each other, dancing and dancing till they had said their say.
@@ -1993,21 +2097,24 @@ The visit ended in the stillness that fell upon the empty carriage as the train 
 ===Original===
 “No. It’s nothing of that kind. All Russian students are like that. They have everything in common. On the inside of the paper he had written it will be unfriendly if it should occur to you to feel any sentiment of resentment. What could I do? Oh yes they would. A Russian would think nothing of spending two pounds on chocolate if he wanted to. They live on bread too, nothing but bread and tea, some of them, for the sake of being able to work. What I can’t make him see is that although I am earning my living and he is not, he is preparing to earn a much more solid living than I ever shall. He says he is ashamed to be doing nothing while I am already independent. The next moment he is indignant that I have not enough for clothes and food; I have to be absolutely rude to make him let me pay for myself at restaurants. When I say it is worth it and I have enough much more than thousands of women workers he is silent with indignation. Then when I say that what is really wrong is that I have been cheated of my student period and ought to be living on somebody as a student, he says, pairhaps, but you are in *life*, that is the more important.”
 ===Chinese===
-“不。完全不是那么回事。俄国学生全是这样。他们一切共享。他在纸的里面写着：万一你心里冒出一丝怨恨的念头，那便是不友好的。我能怎么办呢？噢，他们会的，没错。一个俄国人要是想花两英镑买巧克力，眼都不会眨。他们还靠面包过活呢，有些人光啃面包喝茶，就为了能省下钱来做学问。我没法让他明白的是：虽然我已在自食其力而他还没有，他准备去挣的那份生计，比我一辈子挣的都要扎实。他说，我在这里已然独立，他却一事无成，他觉得惭愧。转过脸来他又愤愤不平，怪我衣食不丰；在饭馆里，我得干脆撒野才拦得住他、才付得成我自己的账。我说这值得、我的钱比起成千上万做工的女人宽裕得多，他便愤懑地沉默。等我再说，真正错的是我被夺走了做学生的年月、本该像个学生那样由什么人供养着，他就说——或许吧（pairhaps），可您已经身在*生活*之中，那更要紧。”
+
+「不。完全不是那么回事。俄国学生全是这样。他们一切共享。他在纸的里面写着：万一你心里冒出一丝怨恨的念头，那便是不友好的。我能怎么办呢？噢，他们会的，没错。一个俄国人要是想花两英镑买巧克力，眼都不会眨。他们还靠面包过活呢，有些人光啃面包喝茶，就为了能省下钱来做学问。我没法让他明白的是：虽然我已在自食其力而他还没有，他准备去挣的那份生计，比我一辈子挣的都要扎实。他说，我在这里已然独立，他却一事无成，他觉得惭愧。转过脸来他又愤愤不平，怪我衣食不丰；在饭馆里，我得干脆撒野才拦得住他、才付得成我自己的账。我说这值得、我的钱比起成千上万做工的女人宽裕得多，他便愤懑地沉默。等我再说，真正错的是我被夺走了做学生的年月、本该像个学生那样由什么人供养着，他就说——或许吧（pairhaps），可您已经身在*生活*之中，那更要紧。」
 
 ===Original===
 “All right, I will ask him. Poor little man. He has spent his Christmas at Tansley Street. He would adore Elspeth; although she is not a ‘beefsteak.’ He says there are no children in Europe finer than English children, and will stop suddenly in the middle of a serious conversation to say look, look; but *that* is a *real* English beefsteak.”
 ===Chinese===
-“好吧，我去问他。可怜的小人儿。他的圣诞节是在坦斯利街过的。他会疼埃尔斯佩思疼得不得了；虽说她算不得一块『牛肉排』。他说全欧洲再没有比英国孩子更好的孩子了，还会在正正经经谈话的当口，忽然停下来说：看哪，看哪；那可是一块*货真价实*的英国牛肉排。”
+
+「好吧，我去问他。可怜的小人儿。他的圣诞节是在坦斯利街过的。他会疼埃尔斯佩思疼得不得了；虽说她算不得一块『牛肉排』。他说全欧洲再没有比英国孩子更好的孩子了，还会在正正经经谈话的当口，忽然停下来说：看哪，看哪；那可是一块*货真价实*的英国牛肉排。」
 
 ===Original===
 Harry had partly understood. But she still clung to her private thoughts. Meeting him today would not be quite the same as before she had mentioned him to anyone. Summoning his familiar form she felt that her talk had been treachery. Yet not to have mentioned him at all felt like treachery too.
 
 “There’s quite an interesting Russian at Tansley Street now.” That meant simply nothing at all.﻿ ﻿… Christmas *had* been an interruption.﻿ ﻿… Perhaps something would have happened in his first days of London without her. Perhaps he would not appear this evening.
 ===Chinese===
+
 哈里听懂了一半。可她还抱着自己的心事。今天同他见面，不会同她没向任何人提起他之前一模一样了。把他熟稔的身影唤到眼前，她觉得那番谈话是一场背叛。可只字不提他，似乎也像一场背叛。
 
-“坦斯利街现在住了个挺有意思的俄国人。”这话如今简直什么也不意味着了。……圣诞节*确曾*是一场中断。……也许在她不在的最初几天伦敦生活里，本会有什么事情发生。也许他今晚根本不会露面。
+「坦斯利街现在住了个挺有意思的俄国人。」这话如今简直什么也不意味着了。……圣诞节*确曾*是一场中断。……也许在她不在的最初几天伦敦生活里，本会有什么事情发生。也许他今晚根本不会露面。
 
 ===Original===
 Back at her work at Wimpole Street she forgot everything in a sudden glad realisation of the turn of the year. The sky was bright above the grey wall opposite her window. Soon there would be bright light in it at five o’clock, daylight remaining to walk home in, then at six, and she would see once more for another year the light of the sun on the green of the park. The alley of crocuses would come again, then daffodils in the grass and the green of the oncoming bluebells. Her table was littered with newly paid accounts, enough to occupy her pen for the short afternoon with pleasant writing, the reward of the late evenings spent before Christmas in hurrying out overdue statements, and the easy prelude to next week’s crowded work on the yearly balance sheets. She sat stamping and signing, and writing picturesque addresses, her eyes dwelling all the while in contemplation of the gift of the outspread year. The patients were few and no calls came from the surgeries. Tea came up while she still felt newly-arrived from the outside world, and the outspread scenes in her mind were gleaming still with fresh high colour in bright light, but the last receipt was signed, and a pile of envelopes lay ready for the post.
@@ -2017,7 +2124,7 @@ Back at her work at Wimpole Street she forgot everything in a sudden glad realis
 ===Original===
 She welcomed the sound of Mrs. Orly’s voice, tired and animated at the front door, and rose gladly as she came into the room with little bright broken incoherent phrases, and the bright deep unwearied dauntless look of welcome in her little tired face. She was swept into the den and kept there for a prolonged teatime, being questioned in detail about her Christmas in Eve’s shop, seeing Mrs. Orly’s Christmas presents and presently moving in and out of groups of people she knew only by name. An extraordinary number of disasters had happened amongst them. She listened without surprise. Always all the year round these people seemed to live under the shadow of impending troubles. But Mrs. Orly’s dolorous list made Christmas seem to be, for them, a time devoted to the happening of things that crashed down in their midst, dealing out lifelong results. Mrs. Orly talked rapidly, satisfied with gestures of sympathy, but Miriam was conscious that her sympathy was not falling where it was demanded. She watched the family centres unmoved, her mind hovering over their imagined houses, looking regretfully at the shattered whole, the views from their windows that belonged to the past and were suddenly strange as when they had first seen them; passing on to their servants and friends and outwards into their social life, following results as far as she could, the principal sufferers impressing her all the time in the likeness of people who suddenly make avoidable disturbances in the midst of a conversation. Driven back, from the vast questioning silence at the end of her outward journey, to the centres of Mrs. Orly’s pictures, she tried to dwell sympathetically with the stricken people and fled aghast before their inexorable circumstances. They were all so hemmed in, so closely grouped that they had no free edges, and were completely, publicly at the mercy of the things that happened. Everyone in social life was aware of this. Experienced people said “there is always *something*,” “a skeleton in every cupboard.”﻿ ﻿… But why did people get into cupboards? Something or someone was to blame. In some way that pressed through the picture now in one form and now in another, just eluding expression in any single statement she could frame, these bright-looking lives, free of all that civilisation had to offer, were all to blame; all facing the same way, unaware of anything but the life they lived among themselves, they *made* the shadow that hung over them all; they invited its sudden descents.﻿ ﻿… She felt that her thoughts were cruel; like an unprovoked blow, worthy of instant revenge by some invisible observant third party; but even while in the presence of Mrs. Orly’s sympathy she accused herself of heartlessness and strove to retreat into a kindlier outlook, she was aware, moving within her conviction, of some dim shape of truth that no sympathy could veil.
 ===Chinese===
-她欢喜地听着前门口奥利太太的声音，疲惫而兴致勃勃；她起身相迎，见她进屋来，带着细碎明亮、断断续续、语无伦次的短语，小小一张倦脸上那明亮、深沉、不倦、无畏的欢迎神情。她被卷进那间小窝里，被留到茶点时分拖得老长，被细细盘问在伊芙铺子里过的圣诞，看奥利太太的圣诞礼物，随后又在一些她只闻名识姓的人群里进进出出。他们中间发生了多得惊人的灾祸。她听着，并不惊讶。一年到头，这些人仿佛总活在悬而未至的麻烦的阴影底下。可奥利太太那张凄凄惨惨的单子，让圣诞节在他们那里成了一段专门用来降临祸事的日子——祸事轰然砸进他们中间，分发着终身不去的后果。奥利太太说得飞快，有同情的手势便觉满足；米丽亚姆却意识到，自己的同情没有落在被索求的地方。她无动于衷地注视着一个个家庭的中心，心思盘旋在他们想象中的宅子上，惋惜地望着那破碎的整体，望他们窗外的景色——那景色已属过去，忽然变得陌生，正如他们初见它时一样；再移到他们的仆人和朋友，向外进到他们的社交生活，尽量追踪后果；主要的受难者给她的印象，始终像在一场谈话中间突然掀起无谓风波的人。她向外这一路走到尽头，面对那片浩大的、追问的寂静，被逼了回来，回到奥利太太图景的中心，试着同情的居留在受难者们中间，又惊骇地逃离他们那些不容分说的处境。他们全都这样围死、这样抱团，连一点自由的边缘也没有，全然地、当众地任凭发生的事情摆布。社交场上的每个人都明白这一点。有阅历的人说「家家都*有*本难念的经」，「哪家柜子里都藏着一具骷髅」。……可人们为什么要钻进柜子里去？总有个什么、总有个谁该负其咎。以某种时而这般、时而那般地从图景里透出来的方式——恰好躲开她能说出的任何一句断语——这些看似光鲜的生活、这些享尽文明所能给予的一切的人，全都难辞其咎；全都朝同一个方向，除了他们彼此之间的生活便一无所觉，是他们的存在*造出*了悬在他们全体头顶的阴影；是他们招来了它一次次骤然的降临。……她觉得自己的念头刻毒；像一记无端的巴掌，活该被某个无形的、旁观着的第三者当场报复；可是即便当着奥利太太的同情、自责着无情、竭力想退回一个更仁厚的看法时，她仍然察觉，在她的笃信深处，挪动着某种再厚的同情也遮掩不住的、昏暗的真理的形状。
+她欢喜地听着前门口奥利太太的声音，疲惫而兴致勃勃；她起身相迎，见她进屋来，带着细碎明亮、断断续续、语无伦次的短语，小小一张倦脸上那明亮、深沉、不倦、无畏的欢迎神情。她被卷进那间小窝里，被留到茶点时分拖得老长，被细细盘问在伊芙铺子里过的圣诞，看奥利太太的圣诞礼物，随后又在一些她只闻名识姓的人群里进进出出。他们中间发生了多得惊人的灾祸。她听着，并不惊讶。一年到头，这些人仿佛总活在悬而未至的麻烦的阴影底下。可奥利太太那张凄凄惨惨的单子，让圣诞节在他们那里成了一段专门用来降临祸事的日子——祸事轰然砸进他们中间，分发着终身不去的后果。奥利太太说得飞快，有同情的手势便觉满足；米丽亚姆却意识到，自己的同情没有落在被索求的地方。她无动于衷地注视着一个个家庭的中心，心思盘旋在他们想象中的宅子上，惋惜地望着那破碎的整体，望他们窗外的景色——那景色已属过去，忽然变得陌生，正如他们初见它时一样；再移到他们的仆人和朋友，向外进到他们的社交生活，尽量追踪后果；主要的受难者给她的印象，始终像在一场谈话中间突然掀起无谓风波的人。她向外这一路走到尽头，面对那片浩大的、追问的寂静，被逼了回来，回到奥利太太图景的中心，试着同情地居留在受难者们中间，又惊骇地逃离他们那些不容分说的处境。他们全都这样围死、这样抱团，连一点自由的边缘也没有，全然地、当众地任凭发生的事情摆布。社交场上的每个人都明白这一点。有阅历的人说「家家都*有*本难念的经」，「哪家柜子里都藏着一具骷髅」。……可人们为什么要钻进柜子里去？总有个什么、总有个谁该负其咎。以某种时而这般、时而那般地从图景里透出来的方式——恰好躲开她能说出的任何一句断语——这些看似光鲜的生活、这些享尽文明所能给予的一切的人，全都难辞其咎；全都朝同一个方向，除了他们彼此之间的生活便一无所觉，是他们的存在*造出*了悬在他们全体头顶的阴影；是他们招来了它一次次骤然的降临。……她觉得自己的念头刻毒；像一记无端的巴掌，活该被某个无形的、旁观着的第三者当场报复；可是即便当着奥利太太的同情、自责着无情、竭力想退回一个更仁厚的看法时，她仍然察觉，在她的笃信深处，挪动着某种再厚的同情也遮掩不住的、昏暗的真理的形状。
 
 ===Original===
 At six o’clock the front door closed behind her, shutting her out into the multitudinous pattering of heavy rain. With the sight of the familiar street shortened by darkness to a span lit faintly by dull rain-shrouded lamps, her years of daily setting forth into London came about her more clearly than ever before as a single unbroken achievement. Jubilantly she reasserted, facing the invitation flowing towards her from single neighbourhoods standing complete and independent, in inexhaustibly various loveliness through the procession of night and day, linked by streets and byways living in her as mood and reverie, that to have the freedom of London was a life in itself. Incidents from Mrs. Orly’s conversation pressing forward through her outcry, heightened her sense of freedom. If the sufferers were her own kindred, if disaster threatened herself, walking in London, she would pass into that strange familiar state, where all clamourings seemed unreal and on in the end into complete forgetfulness.
@@ -2036,11 +2143,12 @@ Two scenes flashed forth from the panorama beyond the darkness and while she gla
 
 “Your sisters are well? Ah I *must* tell you,” his voice boomed confidently ahead into the darkness; “while I waited I have seen two of your doctors.”
 ===Chinese===
-“怎么样？玩得好吗？”他说。他是个狱卒，把她关了进来。
 
-“噢，挺好的。”
+「怎么样？玩得好吗？」他说。他是个狱卒，把她关了进来。
 
-“你的姐姐妹妹们都好吧？啊，我*一定*要告诉你，”他的声音自信地隆隆响进黑暗里去；“我等您的时候，见到了您那儿两位医生。”
+「噢，挺好的。」
+
+「你的姐姐妹妹们都好吧？啊，我*一定*要告诉你，」他的声音自信地隆隆响进黑暗里去；「我等您的时候，见到了您那儿两位医生。」
 
 ===Original===
 “They are not doctors.”
@@ -2049,11 +2157,12 @@ Two scenes flashed forth from the panorama beyond the darkness and while she gla
 
 “Hm; they’re absolutely English.” She saw them coming out, singly, preoccupied, into their street. English. He standing under his lamp, a ramshackle foreigner whom they might have regarded with suspicion, taking them in with a flash of his prepared experienced brown eye.
 ===Chinese===
-“他们不是医生。”
 
-“我得到极好的印象。我发现他们两位都是最出色的英国型。”
+「他们不是医生。」
 
-“嗯；他们是彻头彻尾的英国人。”她看见他们一个个从门里出来，心事重重，走进他们那条街。英国人。而他，一个他们没准会起疑心地打量的、破破烂烂的外国人，站在他们的灯下，用那只有所准备的、阅世已深的棕色眼睛一闪就把他们收了进去。
+「我得到极好的印象。我发现他们两位都是最出色的英国型。」
+
+「嗯；他们是彻头彻尾的英国人。」她看见他们一个个从门里出来，心事重重，走进他们那条街。英国人。而他，一个他们没准会起疑心地打量的、破破烂烂的外国人，站在他们的灯下，用那只有所准备的、阅世已深的棕色眼睛一闪就把他们收了进去。
 
 ===Original===
 “Abso-lutully. This unmistakable expression of humanity and fine sympathetic intelligence. Ah, it is fine.”
@@ -2062,11 +2171,12 @@ Two scenes flashed forth from the panorama beyond the darkness and while she gla
 
 “I do not say that you will find in the best English types a striking originality of *mentality*” he exclaimed reproachfully. Her attention pounced unwillingly upon the promised explanation of her own impressions, tired in advance at the prospect of travelling through his carefully pronounced sentences while the world she had come out to meet lay disregarded all about her. “But you will find what is perhaps more important, the characteristic features of your English civilisation.”
 ===Chinese===
-“绝-对地是。这不会错的人性的表情，这美好的、富于同情的智慧。啊，真好。”
 
-“我*知道*。可他们的头脑非常简单，他们的见解都是引来的。”
+「绝-对地是。这不会错的人性的表情，这美好的、富于同情的智慧。啊，真好。」
 
-“我并没有说，您会在最出色的英国型里发现*心智*上惊人的原创力，”他不以为然地喊道。她的注意力不情愿地扑向那许诺过的、对她自己印象的解释——想到要穿行过他一句句字斟句酌念出来的句子，她预先就累了，而她出来要会的那整个世界，正被撇在身边无人理睬。“但您会找到也许更要紧的东西：你们英国文明的种种特征。”
+「我*知道*。可他们的头脑非常简单，他们的见解都是引来的。」
+
+「我并没有说，您会在最出色的英国型里发现*心智*上惊人的原创力，」他不以为然地喊道。她的注意力不情愿地扑向那许诺过的、对她自己印象的解释——想到要穿行过他一句句字斟句酌念出来的句子，她预先就累了，而她出来要会的那整个世界，正被撇在身边无人理睬。「但您会找到也许更要紧的东西：你们英国文明的种种特征。」
 
 ===Original===
 “I know. I can *see* that; because I am neither English nor civilised.”
@@ -2075,16 +2185,18 @@ Two scenes flashed forth from the panorama beyond the darkness and while she gla
 
 “I know, I know what you mean,” said Miriam in contemplation, they *were* naive; showing their thoughts, in sets, readable, with shapes and edges, but it was the Tories and clerics who had the roomiest, most sympathetic expressions, liberals and nonconformists had no thoughts at all, only ideas. Lawyers had no ideas even.﻿ ﻿…
 ===Chinese===
-“我知道。这我*看*得出；因为我既不是英国人，也不算文明人。”
 
-“这话可就胡讲了。您是最英国的。不，这真是最奇妙的，”他的声音又降为一种敬畏，她急切地听着，“在你们最上流的贵族里，在最好的专业人士型里——你们的律师、教士、科学人——竟这样分明地读得出你们民族的历史。他们全体共有的一种什么东西闪耀着，透映而出（durchleuchtend），有时，您要明白，几乎带着一种天真，显出你们自由的诸世纪。啊，绅士（gentleman）这个词出自英国，绝非无缘无故。”
+「我知道。这我*看*得出；因为我既不是英国人，也不算文明人。」
 
-“我知道，我知道您的意思，”米丽亚姆若有所思地说。他们*确实*天真；把想法一套一套亮出来，可读，有棱有角；可偏偏是托利党人和教士们，有着最宽厚、最富同情的面相；自由党人和不信国教者根本没有思想，只有观点。律师连观点也没有。……
+「这话可就胡讲了。您是最英国的。不，这真是最奇妙的，」他的声音又降为一种敬畏，她急切地听着，「在你们最上流的贵族里，在最好的专业人士型里——你们的律师、教士、科学人——竟这样分明地读得出你们民族的历史。他们全体共有的一种什么东西闪耀着，透映而出（durchleuchtend），有时，您要明白，几乎带着一种天真，显出你们自由的诸世纪。啊，绅士（gentleman）这个词出自英国，绝非无缘无故。」
+
+「我知道，我知道您的意思，」米丽亚姆若有所思地说。他们*确实*天真；把想法一套一套亮出来，可读，有棱有角；可偏偏是托利党人和教士们，有着最宽厚、最富同情的面相；自由党人和不信国教者根本没有思想，只有观点。律师连观点也没有。……
 
 ===Original===
 “You would like my father; he hasn’t a scrap of originality, only that funny old-fashioned English quality from somewhere or other Heaven knows.”﻿ ﻿… and they could play chess together!﻿ ﻿… “But lawyers are not gentlemen. They are perfectly awful.”
 ===Chinese===
-“您会喜欢我父亲的；他没有一丝一毫的原创力，只有那种不知打哪儿来的、滑稽的老派英国气质，天知道。”……他们俩还可以一起下棋！……“可律师不是绅士。他们可怕透了。”
+
+「您会喜欢我父亲的；他没有一丝一毫的原创力，只有那种不知打哪儿来的、滑稽的老派英国气质，天知道。」……他们俩还可以一起下棋！……「可律师不是绅士。他们可怕透了。」
 
 ===Original===
 “That is a prejudice. Your English law is the very basis of your English freedom.”
@@ -2093,11 +2205,12 @@ Two scenes flashed forth from the panorama beyond the darkness and while she gla
 
 “The thing you are seeing,” she said, “is Christianity. I don’t mean that there is anything in it; but Christian ideas have made English civilisation; that’s what it is. But how can you say all these things when you believe we are grabbing diamond mines?” Haw, *what*? Champagne and Grand pianos. Nice, jolly prejudiced *simpletons*; not even able to imagine that England ought not to have everything there was to be had, everywhere. Quite right, better for everybody﻿ ﻿… but﻿ ﻿… *wir reiten, Pieter, reiten*﻿ ﻿… oh Lord﻿ ﻿… *who* was right?
 ===Chinese===
-“这是偏见。你们的英国法，正是你们英国自由的根基。”
 
-“他们就是可怕。旁的人看上去还像基督徒。他们*不像*。想想竟有人为基督教辩护。……
+「这是偏见。你们的英国法，正是你们英国自由的根基。」
 
-“您看见的那样东西，”她说，“是基督教。我不是说它里面有什么真东西；是基督教的观念造就了英国文明；就是这么回事。可您既然相信我们在抢钻石矿，又怎么能把这些话一股脑都说出来？”哈，*什么*？香槟和大钢琴。一群可亲可爱、满怀偏见的*笨蛋*；竟连想都想不到：英格兰原不该到处把手边的东西样样都捞到手。很对，对大家都好……可是……*wir reiten, Pieter, reiten*（我们骑马走呀，彼得，骑马走）……哦，天……*谁*对呢？
+「他们就是可怕。旁的人看上去还像基督徒。他们*不像*。」想想竟有人为基督教辩护。……
+
+「您看见的那样东西，」她说，「是基督教。我不是说它里面有什么真东西；是基督教的观念造就了英国文明；就是这么回事。可您既然相信我们在抢钻石矿，又怎么能把这些话一股脑都说出来？」哈，*什么*？香槟和大钢琴。一群可亲可爱、满怀偏见的*笨蛋*；竟连想都想不到：英格兰原不该到处把手边的东西样样都捞到手。很对，对大家都好……可是……*wir reiten, Pieter, reiten*（我们骑马走呀，彼得，骑马走）……哦，天……*谁*对呢？
 
 ===Original===
 “Stop a bit, stop a bit. Christianity will not explain. There are other Christian countries where there is no sign of this thing that is in England. No. The explanation is very simple. It is that you have had in England through a variety of causes, not the least of which is your Protestant Reformation, a relatively very rapid and unrestricted *secular* development.”
@@ -2110,15 +2223,16 @@ Two scenes flashed forth from the panorama beyond the darkness and while she gla
 
 “I have not said anything about *credit*.”
 ===Chinese===
-“且慢，且慢。基督教解释不了。别的基督教国家就没有英格兰这种东西的影子。不。解释很简单：由于种种原因——其中绝少不了你们的新教改革——英国经历了一场相对非常迅速、全无阻碍的*世俗*发展。”
 
-“那德国和荷兰呢？”
+「且慢，且慢。基督教解释不了。别的基督教国家就没有英格兰这种东西的影子。不。解释很简单：由于种种原因——其中绝少不了你们的新教改革——英国经历了一场相对非常迅速、全无阻碍的*世俗*发展。」
 
-“两个都完全是另一回事。在英国，种种情况格外凑巧地聚在一起，利于快速的世俗化发展。”
+「那德国和荷兰呢？」
 
-“那要是我们是环境造出来的，这可算不得我们的功劳。”
+「两个都完全是另一回事。在英国，种种情况格外凑巧地聚在一起，利于快速的世俗化发展。」
 
-“我完全没有说到*功劳*。”
+「那要是我们是环境造出来的，这可算不得我们的功劳。」
+
+「我完全没有说到*功劳*。」
 
 ===Original===
 “But there are people now who think we are dying of the Reformation; not the break with Rome; but with Catholic history and tradition. No, wait a minute, it’s interesting. They have discovered, *proved*, that there was Christianity in Britain, and British Christian Churches, long before the Romans came. That means that we are as old, and as direct as Rome. The Pope is nothing but a Roman Bishop. I feel it is an immense relief, to know we go right back, *ourselves*; when I think of it.”
@@ -2129,13 +2243,14 @@ Two scenes flashed forth from the panorama beyond the darkness and while she gla
 
 “I cannot follow all this. But what is indisputable is, that in every case of religious authority, secular development has been held back. Buckle has completely demonstrated this in a most masterly exhaustive consideration of the civilisations of Europe. Ah it is *marvellous*, this book, one of your finest decorations; and without any smallest touch of fanaticism; he is *indeed* perhaps one of your greatest minds of the best English type, full of sensibility and fine gentleness.”
 ===Chinese===
-“可如今有人认为我们正死于那场宗教改革；不是死于同罗马决裂；而是死于同天主教的历史与传统决裂。不，等一下，这有意思。他们发现了、*证明*了，早在罗马人到来之前，不列颠就有基督教，就有不列颠人的基督教会。这就是说，我们和罗马一样古老、一样直接。教皇不过是一个罗马主教。想到这一点，我觉得无比宽慰：我们*自己*就能一直上溯到底。”
 
-“这些教士的把戏，都与*生活*无关宏旨。”
+「可如今有人认为我们正死于那场宗教改革；不是死于同罗马决裂；而是死于同天主教的历史与传统决裂。不，等一下，这有意思。他们发现了、*证明*了，早在罗马人到来之前，不列颠就有基督教，就有不列颠人的基督教会。这就是说，我们和罗马一样古老、一样直接。教皇不过是一个罗马主教。想到这一点，我觉得无比宽慰：我们*自己*就能一直上溯到底。」
 
-“再说教皇一度有过两个，还有希腊教会呢。真奇怪纽曼（Newman）竟没想到这一点。*他*倒真是你们出色的英国型之一，虽说那副样子像受了惊，仿佛见了鬼。他若是知道早期不列颠教会的事，也许就不会投奔罗马了。”
+「这些教士的把戏，都与*生活*无关宏旨。」
 
-“我跟不上这许多了。但无可争辩的是：凡有宗教权威之处，世俗发展必受阻滞。巴克尔（Buckle）在对欧洲诸文明一场最出色、最详尽无遗的考察里，已完全证明了这一点。啊，这本书*了不起*，是你们最精美的一件装饰；没有一丝一毫的狂热气味；他*确实*也许是你们最伟大的头脑之一，属于最好的英国型，满是敏感与温文。”
+「再说教皇一度有过两个，还有希腊教会呢。真奇怪纽曼（Newman）竟没想到这一点。*他*倒真是你们出色的英国型之一，虽说那副样子像受了惊，仿佛见了鬼。他若是知道早期不列颠教会的事，也许就不会投奔罗马了。」
+
+「我跟不上这许多了。但无可争辩的是：凡有宗教权威之处，世俗发展必受阻滞。巴克尔（Buckle）在对欧洲诸文明一场最出色、最详尽无遗的考察里，已完全证明了这一点。啊，这本书*了不起*，是你们最精美的一件装饰；没有一丝一毫的狂热气味；他*确实*也许是你们最伟大的头脑之一，属于最好的英国型，满是敏感与温文。」
 
 ===Original===
 Miriam was back, as she listened, in the Chiswick villa, in bed in the yellow lamplight with a cold, the pages of the Apologia reading themselves without effort into her molten mind, as untroubled beauty and happiness, making what Newman sought seem to be at home in herself, revealing deep inside life a whole new strange place of existence that was yet familiar, so that the gradual awful gathering of his trouble was a personal experience, and the moment of conviction that schism was a deliberate death, a personal conviction. She wondered why she always forgot that the problem had been solved. Glancing beyond the curve of her umbrella she caught, with his last words, the sudden confident grateful shining of Mr. Shatov’s lifted face and listened eagerly.
@@ -2147,46 +2262,52 @@ Miriam was back, as she listened, in the Chiswick villa, in bed in the yellow la
 
 “It is this one thing,” again it was as if her own voice were speaking, “this thesis of the *conditions* of the development of peoples,” Anglican priests *married*; but not the highest high-Anglican. But they were always going over to Rome﻿ ﻿… “that has made your Buckle so precious to the Russian intelligentsia. In England he is scarcely now read, though I have seen by the way his works in this splendid little edition of World Classics, the same as your Emerson, why did you take only Emerson? There is a whole row, the most fascinating things.”
 ===Chinese===
-“正是这一点，”她忽然心生歉疚，把伞朝他那边举了举，挪来挪去，倒弄得两个人谁也遮不着；“谢谢您，我很好。现在几乎不下雨了，”他用他那外国腔调与举止所容许的最大距离咕哝道。她眯眼望了望天，把伞收了。他们走岔了路，离开大街进了一片幽静。这一定是那条内环道（the Inner Circle）。他们得绕着它走上一大圈了。
 
-“正是这一点，”——又仿佛是她自己的声音在说话——“这个关于诸民族发展之*条件*的命题，”——英国国教牧师是*可以结婚*的；可最高派的高教会派不行。不过他们总在投奔罗马……“——使你们的巴克尔在俄国知识界如此珍贵。在英国他如今几乎没有人读了，虽然我顺带见过他的著作，收在那套漂亮的《世界古典丛书》（World Classics）小开本里，同您的爱默生一个版本；您为什么只拿爱默生呢？有一整排呢，都是最迷人的东西。”
+「正是这一点，」她忽然心生歉疚，把伞朝他那边举了举，挪来挪去，倒弄得两个人谁也遮不着；「谢谢您，我很好。现在几乎不下雨了，」他用他那外国腔调与举止所容许的最大距离咕哝道。她眯眼望了望天，把伞收了。他们走岔了路，离开大街进了一片幽静。这一定是那条内环道（the Inner Circle）。他们得绕着它走上一大圈了。
+
+「正是这一点，」——又仿佛是她自己的声音在说话——「这个关于诸民族发展之*条件*的命题，」——英国国教牧师是*可以结婚*的；可最高派的高教会派不行。不过他们总在投奔罗马……「——使你们的巴克尔在俄国知识界如此珍贵。在英国他如今几乎没有人读了，虽然我顺带见过他的著作，收在那套漂亮的《世界古典丛书》（World Classics）小开本里，同您的爱默生一个版本；您为什么只拿爱默生呢？有一整排呢，都是最迷人的东西。」
 
 ===Original===
 “My Emerson was given to me. I didn’t know it came from anywhere in particular.”
 
 “This Richards must be a most enlightened publisher. I should wish to possess all those volumes. The Buckle I will certainly take at once and you shall see. He is of course out of date in the matter of exact science and this is no doubt part reason why in England he is no more read. It is a great pity. His mind is perhaps greater than even your Darwin, certainly with a far wider philosophical range, and of *far* greater originality. What is wonderful is his actual anticipation, in idea, without researches, of a large part of what Darwin discovered more accidentally, as a result of his immense naturalistic researches.”
 ===Chinese===
-“我那本爱默生是人家送的。我不知道它有什么特别的来处。”
 
-“这位理查兹（Richards）一定是位极开明的出版家。我倒想把那一整套都收齐。巴克尔我肯定立刻就去拿来，您瞧着吧。在精密科学方面他当然过时了，这无疑也是他在英国不再被读的部分原因。太可惜了。他的头脑也许比你们的达尔文还要伟大，哲学视野肯定远为宽广，原创力也*远*为惊人。奇妙的是：他不经研究，仅在观念中，便实际预见到达尔文后来——凭着浩瀚的博物学研究、较多出于偶然——所发现的一大部分。”
+「我那本爱默生是人家送的。我不知道它有什么特别的来处。」
+
+「这位理查兹（Richards）一定是位极开明的出版家。我倒想把那一整套都收齐。巴克尔我肯定立刻就去拿来，您瞧着吧。在精密科学方面他当然过时了，这无疑也是他在英国不再被读的部分原因。太可惜了。他的头脑也许比你们的达尔文还要伟大，哲学视野肯定远为宽广，原创力也*远*为惊人。奇妙的是：他不经研究，仅在观念中，便实际预见到达尔文后来——凭着浩瀚的博物学研究、较多出于偶然——所发现的一大部分。」
 
 ===Original===
 “Someone will discover some day that Darwin’s conclusions were wrong, that he left out some little near obvious thing with big results, and his theory, which has worried thousands of people nearly to death, will turn out to be one of those everlasting mannish explanations of everything which explain nothing. I know what you are going to say; a subsequent reversal of a doctrine does not invalidate scientific method. I know. But these everlasting theories, and men are so ‘eminent’ and important about them, are appalling; in medicine, it is simply *appalling*, and people are just as ill as ever; and when they know Darwin was mistaken, there will be an end of Herbert Spencer. There’s my father, really an intelligent man, he has done scientific research himself and knew Faraday, and he thinks First Principles the greatest book that was ever written. I have argued and argued but he says he is too old to change his cosmos. It makes me simply ill to think of him living in a cosmos made by Herbert Spencer.”
 ===Chinese===
-“总有一天会有人发现达尔文的结论错了，发现他漏掉了什么近在眼前的小事、后果却极大，于是他那套把成千上万人烦得要死的理论，到头来不过是那种包罗万象又一无是处的、永远的男人气的解释之一。我知道您要说什么；一个学说后来被推翻，并不否定科学方法。我知道。可这些没完没了的理论，加上男人们摆出的那副『显要』而了不起的架势，实在骇人；在医学上，简直*骇人*，而人们照旧害着病；等他们知道达尔文错了，赫伯特·斯宾塞（Herbert Spencer）也就完了。就拿我父亲说，他实在是个聪明人，自己做过多科学研究，还认识法拉第（Faraday），他却认为《第一原理》（First Principles）是有史以来最伟大的书。我争了又争，可他说他太老了，改不了他的宇宙了。一想到他住在一个赫伯特·斯宾塞造的宇宙里，我就简直要病倒。”
+
+「总有一天会有人发现达尔文的结论错了，发现他漏掉了什么近在眼前的小事、后果却极大，于是他那套把成千上万人烦得要死的理论，到头来不过是那种包罗万象又一无是处的、永远的男人气的解释之一。我知道您要说什么；一个学说后来被推翻，并不否定科学方法。我知道。可这些没完没了的理论，加上男人们摆出的那副『显要』而了不起的架势，实在骇人；在医学上，简直*骇人*，而人们照旧害着病；等他们知道达尔文错了，赫伯特·斯宾塞（Herbert Spencer）也就完了。就拿我父亲说，他实在是个聪明人，自己做过科学研究，还认识法拉第（Faraday），他却认为《第一原理》（First Principles）是有史以来最伟大的书。我争了又争，可他说他太老了，改不了他的宇宙了。一想到他住在一个赫伯特·斯宾塞造的宇宙里，我就简直要病倒。」
 
 ===Original===
 “*Wait.* Excuse me but that is all too easy. In matter of science the conclusions of Darwin will *never* be displaced. It is as the alphabet of biology, as Galilei is of Astronomy. More. These researches even need not be made again. They are for all time verified. Herbert Spencer I agree has carried too far in too wholesale a manner conclusions based on Darwin’s discoveries; conclusions may lead to many inapplicable theories, that is immaterial; but Darwin himself made no such theories. There is no question of *opinion* as to his discoveries; he supplies simply unanswerable *facts*.”
 ===Chinese===
-“*且慢。*恕我直言，这话说得太容易了。在科学上，达尔文的结论*永远*不会被推翻。它之于生物学，如字母表一般；如伽利略（Galilei）之于天文学。不止如此。那些研究甚至不必重做。它们已被一劳永逸地证实。赫伯特·斯宾塞，我同意，把基于达尔文发现的结论推行得太远、太一刀切；结论可以引出许多不适用的理论，那无关紧要；但达尔文本人没有制造过这类理论。对他的发现而言，不存在*意见*之争；他提供的仅仅是无从置辩的*事实*。”
+
+「*且慢。*恕我直言，这话说得太容易了。在科学上，达尔文的结论*永远*不会被推翻。它之于生物学，如字母表一般；如伽利略（Galilei）之于天文学。不止如此。那些研究甚至不必重做。它们已被一劳永逸地证实。赫伯特·斯宾塞，我同意，把基于达尔文发现的结论推行得太远、太一刀切；结论可以引出许多不适用的理论，那无关紧要；但达尔文本人没有制造过这类理论。对他的发现而言，不存在*意见*之争；他提供的仅仅是无从置辩的*事实*。」
 
 ===Original===
 “I think it’s Huxley who makes me angry with Darwinism. He didn’t find it out, and he went swaggering about using it as a weapon; *frightfully* conceited about it. That Thomas Henry Huxley should come off best in an argument was quite as important to him as spreading the Darwinian theory. I *never* read anything like his accounts of his victories in his letters.”
 
 “That is most certainly not the spirit of Darwin, who was a most gentle creature.﻿ ﻿… But you really surprise me in your attitude towards the profession of law.”
 ===Chinese===
-“我想，让我对达尔文学说光火的是赫胥黎（Huxley）。发现它的又不是他，他却提着它当兵器，大摇大摆到处走；还为它*狂妄*得不行。托马斯·亨利·赫胥黎要是能在一场争论里占上风，那对他同传播达尔文学说一样要紧。他书信里那些自述战绩的段落，我*从来*没有读到过能相比的。”
 
-“那绝然不是达尔文的精神，他是个极其温和的人。……不过您对法律这门职业的态度，实在让我吃惊。”
+「我想，让我对达尔文学说光火的是赫胥黎（Huxley）。发现它的又不是他，他却提着它当兵器，大摇大摆到处走；还为它*狂妄*得不行。托马斯·亨利·赫胥黎要是能在一场争论里占上风，那对他同传播达尔文学说一样要紧。他书信里那些自述战绩的段落，我*从来*没有读到过能相比的。」
+
+「那绝然不是达尔文的精神，他是个极其温和的人。……不过您对法律这门职业的态度，实在让我吃惊。」
 
 ===Original===
 “I don’t know anything whatever about laws; but I have met lawyers, barristers and solicitors, and I think they are the most ignorant, pigheaded people in the world. They have no minds at all. They don’t affect *me*. But if I were ever before a judge I should shoot him. They use cases to show off their silly wit, sitting thinking of puns; and people are put to death.”
 
 “You are in this matter both prejudiced and unjust, believe me. You cannot in any case make individuals responsible in this matter of capital punishment. That is for all humanity. I see you are like myself, a dreamer. But it is bad to let what might be, blind you to *actuality*. To the great actuality, in this case, that in matters of justice between man and man *England* has certainly led the civilised world. In France, it is true, there is a certain special generosity towards certain types of provoked crime; but France has not the large responsibilities of England. The idea of abstract justice, is stronger in England than anywhere. But what you do not see is that in confessing ignorance of your law you pay it the highest possible tribute. You do not know what individual liberty is because you know nothing of any other condition. Ah you cannot conceive what strangeness and wonder there is for a Russian in this spectacle of a people so free that they hold their freedom as a matter of course.”
 ===Chinese===
-“法律我一点都不知道什么；可律师我见过，出庭律师和诉状律师都见过，我认为他们是世上最无知、最顽固的人。他们根本没有头脑。他们影响不了*我*。可我若有一日站到法官面前，我会一枪崩了他。他们拿一件件案子卖弄他们愚蠢的机智，坐在那儿想双关语；而人命就这么没了。”
 
-“在这件事上您既有偏见又不公正，请相信我。死刑这件事，您无论如何不能叫个人来负责。那要全人类来负责。我看得出，您同我一样，是个梦想家。可让「可能如何」蒙住眼睛、看不见*实际*，是要不得的。看不见那个巨大的实际：在人与人的正义之事上，*英格兰*确实领导了文明世界。在法国，不错，对某些出于义愤的罪案确有一份特别的宽宏；可法国没有英国那样广大的责任。抽象正义的观念，在英国比任何地方都强。而您没有看到的是：您承认对自己国内的法律一无所知，恰恰是对它最高的礼赞。您不知道个人自由为何物，因为您对任何别的境况一无所知。啊，您无法想象，一个俄国人看到这样一个自由得把自由视作理所当然的民族，心里是何等奇异、何等惊奇。”
+「法律我一点都不知道什么；可律师我见过，出庭律师和诉状律师都见过，我认为他们是世上最无知、最顽固的人。他们根本没有头脑。他们影响不了*我*。可我若有一日站到法官面前，我会一枪崩了他。他们拿一件件案子卖弄他们愚蠢的机智，坐在那儿想双关语；而人命就这么没了。」
+
+「在这件事上您既有偏见又不公正，请相信我。死刑这件事，您无论如何不能叫个人来负责。那要全人类来负责。我看得出，您同我一样，是个梦想家。可让「可能如何」蒙住眼睛、看不见*实际*，是要不得的。看不见那个巨大的实际：在人与人的正义之事上，*英格兰*确实领导了文明世界。在法国，不错，对某些出于义愤的罪案确有一份特别的宽宏；可法国没有英国那样广大的责任。抽象正义的观念，在英国比任何地方都强。而您没有看到的是：您承认对自己国内的法律一无所知，恰恰是对它最高的礼赞。您不知道个人自由为何物，因为您对任何别的境况一无所知。啊，您无法想象，一个俄国人看到这样一个自由得把自由视作理所当然的民族，心里是何等奇异、何等惊奇。」
 
 ===Original===
 *Decked.* Distinguished. Marked among the nations, for unconscious qualities. What *is* England? What do the qualities mean?
@@ -2198,9 +2319,10 @@ Miriam was back, as she listened, in the Chiswick villa, in bed in the yellow la
 
 “That is merely a technical bylaw. That is just one of your funny English high-churchishnesses this trespassers﻿ ﻿… ah I must tell you I was just now in the Hyde Park. There was a meeting, ah it was indeed wonderful to me all these people freely gathered together! There was some man addressing them, I could not hear, but suddenly a man near me on the outskirt of the crowd shouted in full voice ‘Chamberlain is a damned *liar*!’ Yes, but wait for your English laughter. That is not the whole. There was also quite near me, a very big John Bull *bobby*. He turned to pass on, with a *smile*. Ah that indeed for a Russian was a most *wonderful* spectacle.”
 ===Chinese===
-“我对法律不感兴趣。我若知道它们是什么，我倒想去破坏破坏。「闲人免进，违者法办」总让我冒火。”
 
-“那不过是一条技术性的地方法规。那恰恰是你们英国一种滑稽的高教会派脾气，这个「闲人免进」……啊，我一定要告诉您，我刚才到了海德公园。那里有一场集会，啊，这么多人自由地聚在一起，于我真是奇观！有个什么人在向他们演讲，我听不见，可突然，人群边上离我不远的一个男人放开嗓门喊道：『张伯伦（Chamberlain）是个该死的*骗子*！』是啊，可您还得等等你们英国人的哄笑。这还不算完。离我很近还有一位，一个块头很大的、地道约翰牛（John Bull）模样的*警察*（bobby）。他转身走开，脸上带着*笑*。啊，那对一个俄国人来说，真是*妙*不可言的景象。”
+「我对法律不感兴趣。我若知道它们是什么，我倒想去破坏破坏。「闲人免进，违者法办」总让我冒火。」
+
+「那不过是一条技术性的地方法规。那恰恰是你们英国一种滑稽的高教会派脾气，这个「闲人免进」……啊，我一定要告诉您，我刚才到了海德公园。那里有一场集会，啊，这么多人自由地聚在一起，于我真是奇观！有个什么人在向他们演讲，我听不见，可突然，人群边上离我不远的一个男人放开嗓门喊道：『张伯伦（Chamberlain）是个该死的*骗子*！』是啊，可您还得等等你们英国人的哄笑。这还不算完。离我很近还有一位，一个块头很大的、地道约翰牛（John Bull）模样的*警察*（bobby）。他转身走开，脸上带着*笑*。啊，那对一个俄国人来说，真是*妙*不可言的景象。」
 
 ===Original===
 “We ought to be hurrying,” said Miriam, burning with helpless pity and indignation, “you will be late for dinner.”
@@ -2209,11 +2331,12 @@ Miriam was back, as she listened, in the Chiswick villa, in bed in the yellow la
 
 “Regent’s Park,” she said hastily, breathing in its whole circumference, her eyes passing, through the misty gloom, amongst daylit pictures of every part. He had not known even where he was; completely foreign, a mind from an unknown world, obliviously at her side. A headlong urgency possessed her; the coming back to London had not yet been; perhaps this time she would miss it; already she was tired with thought and speech. Incoherently improvising an appointment she hurried along, her mind set excitedly towards Tansley Street. There was always some new thing waiting there when she returned from an absence; she could hear about it and get over her greetings and out for an hour by herself. She increased her pace until Mr. Shatov panted for breath as he plunged along by her side. The random remarks she made to cover her thoughts hurtled about in the darkness, stabbing her with vindictive unhelpful comments on her English stiffness, embarrassing her gait and increasing her angry fatigue. He responded in breathless shouts as if they were already in the crowded streets. They reached pavement, big houses loomed up out of the mist, the gates were just ahead. We had better rather at once take an omnibus, he shouted as they emerged into the Euston Road and a blue umbrella bus passed heavily by. She hurried forward to catch it at the corner. That goes only to *Gower* Street, thundered his following voice. She was in amongst the crowd at the corner and as again the bus lumbered off, inside it in the one remaining seat.
 ===Chinese===
-“咱们得赶紧走了，”米丽亚姆说，燃着无处安放的怜悯与愤慨，“您晚饭要迟了。”
 
-“这倒是真的。您不也用晚饭吗？或者您愿意的话，我们可以到别处去吃。空气多么纯净可爱。我们现在是在一座公园里？”
+「咱们得赶紧走了，」米丽亚姆说，燃着无处安放的怜悯与愤慨，「您晚饭要迟了。」
 
-“摄政公园（Regent's Park），”她匆遽地说，把它整个一圈呼吸进来；她的眼睛穿过雾蒙蒙的幽暗，在它每一处白昼景象的图片间巡行。他竟连自己在哪儿都不知道；彻头彻尾的外国人，一颗来自未知世界的心，浑然忘我地走在她身旁。一阵不管不顾的急切攫住了她；这趟回伦敦还没有真正到来；也许这一回她会错过它；她已经疲于思索与言语了。她语无伦次地临时编了个约定，匆匆赶路，心思兴奋地指向坦斯利街。每次她外出归来，那里总有一件什么新鲜事等着；她可以听完它、敷衍完寒暄、再独自出门一个钟头。她越走越快，直赶得沙托夫先生在她身边大口喘气。她为遮掩心思随口抛出的话，在黑暗里横冲直撞，用一条条恶意的、无济于事的评语扎她，评点她英国式的僵硬，弄得她连步态都不自在，更添她恼怒的疲惫。他喘着气大声应答，仿佛他们已经到了人声鼎沸的大街上。他们上了人行道，一座座大宅从雾里隐然浮现，大门就在前头。我们最好干脆马上搭一辆公共马车，他们走上尤斯顿路、一辆蓝色伞篷公共马车沉重驶过时，他喊道。她抢到街角去赶它。那趟车只到*高尔*街（Gower Street），他跟在后面的嗓门轰隆隆追上来。她挤进街角的人群，等那车再次隆隆启动时，她已在车里，坐在仅剩的一个位子上。
+「这倒是真的。您不也用晚饭吗？或者您愿意的话，我们可以到别处去吃。空气多么纯净可爱。我们现在是在一座公园里？」
+
+「摄政公园（Regent's Park），」她匆遽地说，把它整个一圈呼吸进来；她的眼睛穿过雾蒙蒙的幽暗，在它每一处白昼景象的图片间巡行。他竟连自己在哪儿都不知道；彻头彻尾的外国人，一颗来自未知世界的心，浑然忘我地走在她身旁。一阵不管不顾的急切攫住了她；这趟回伦敦还没有真正到来；也许这一回她会错过它；她已经疲于思索与言语了。她语无伦次地临时编了个约定，匆匆赶路，心思兴奋地指向坦斯利街。每次她外出归来，那里总有一件什么新鲜事等着；她可以听完它、敷衍完寒暄、再独自出门一个钟头。她越走越快，直赶得沙托夫先生在她身边大口喘气。她为遮掩心思随口抛出的话，在黑暗里横冲直撞，用一条条恶意的、无济于事的评语扎她，评点她英国式的僵硬，弄得她连步态都不自在，更添她恼怒的疲惫。他喘着气大声应答，仿佛他们已经到了人声鼎沸的大街上。他们上了人行道，一座座大宅从雾里隐然浮现，大门就在前头。我们最好干脆马上搭一辆公共马车，他们走上尤斯顿路、一辆蓝色伞篷公共马车沉重驶过时，他喊道。她抢到街角去赶它。那趟车只到*高尔*街（Gower Street），他跟在后面的嗓门轰隆隆追上来。她挤进街角的人群，等那车再次隆隆启动时，她已在车里，坐在仅剩的一个位子上。
 
 ===Original===
 In the dimly lit little interior, moving along through the backward flowing mist-screened street lights, she dropped away from the circling worlds of sound, and sat thoughtless gazing inward along the bright kaleidoscopic vistas that came unfailing and unchanged whenever she was moving, alone and still, against the moving tide of London. When the bus pulled up for a moment in a block, she searched the gloom-girt forms within her view. The blue light of the omnibus lamp lit up faces entangled in visible thoughts, unwillingly suffering the temporary suspension of activity, but in the far corner there was one, alive and aware, gazing untrammelled at visions like her own, making them true, the common possession of all who would be still. Why were these people only to be met in omnibuses and now and again walking sightless along crowded streets? Perhaps in life they were always surrounded with people with whom they did not dare to be still. In speech that man would be a little defensive and cynical. He had a study, where he went to get away from everything, to work; sometimes he only pretended to work. He did not guess that anyone outside books, certainly not any *women* anywhere﻿ ﻿… the bus rumbled on again; by the time it reached Gower Street she had passed through thoughtless ages. The brown house and her room in it called to her recreated. Once through the greetings awaiting her, she would be free upstairs amongst its populous lights and shadows; perhaps get in unseen and keep her visions untouched through the evening. She would have an evening’s washing and ironing. Mr. Shatov would not expect her tonight.
@@ -2240,9 +2363,10 @@ The first sentence was much longer than his address to her and when it ended she
 
 “I dew not threaten,” he said with suave patience, “doubtless hew are misled. It is a great occasion; and a great subject; of hwich I am master; in these circumstances a certain bravura is imperative. Hew du not propose that I should *plead* for Cervantes for example? I will continue.”
 ===Chinese===
-“您不要*威胁*您的听众，”她压低声音、非常平静地说，想借对比衬出他的喧腾。
 
-“我并不恫吓，”他温文而有耐心地说，“想必是您听岔了。这是个盛大的场合；一个盛大的题目；于此道我正是行家；在此情形下，某种华彩的气派势在必行。您总不至于提议，比方说，让我为塞万提斯（Cervantes）*求情*吧？我继续。”
+「您不要*威胁*您的听众，」她压低声音、非常平静地说，想借对比衬出他的喧腾。
+
+「我并不恫吓，」他温文而有耐心地说，「想必是您听岔了。这是个盛大的场合；一个盛大的题目；于此道我正是行家；在此情形下，某种华彩的气派势在必行。您总不至于提议，比方说，让我为塞万提斯（Cervantes）*求情*吧？我继续。」
 
 ===Original===
 The sentences grew in length, each one climbing, through a host of dependent clauses, small sharp hammer blows of angry assertion, and increasing in tone to a climax of defiance flung down from a height that left no further possibility but a descent to a level quiet deduction﻿ ﻿… and *now* dear brethren﻿ ﻿… but the succeeding sentence came fresh to the attack, crouching, gathering up the fury of its forerunner, leaping forward, dipping through still longer dependent loops, accumulating, swelling and expanding to even greater emphasis and volume. She gave up all hope of gathering even the gist of the meaning; he seemed to be saying one thing over and over again. You protest too much﻿ ﻿… don’t *protest*; don’t *gesticulate*﻿ ﻿… the English don’t gesticulate﻿ ﻿… but he used no gesticulations; he was aware; that was a deliberate attempt to be English. But his whole person was a gesture, expanding, vibrating.
@@ -2259,19 +2383,20 @@ The sentences grew in length, each one climbing, through a host of dependent cla
 
 “Intervals for yawning. Yew shall indicate suitable moments. I see that I am fortunate to have met-hew. I will take lessons, for this lecture, in the true frigid English dignity.”
 ===Chinese===
+
 句子越长越长，每一个都攀援而上，穿过一大群从句，一路敲着愤怒断言的小而尖的锤击，声调步步升高，直到一阵从高处掷下的挑衅的极点——那高度之下再无去处，只得降落到一段平稳安静的推论……而*现在*，亲爱的弟兄们……可下一个句子又重新扑上来，蹲伏，聚起前一个的怒火，向前一跃，潜过更长的从句的连环，积聚着、鼓胀着、扩张到更大的重音与音量。她全然放弃了把握哪怕大意的希望；他仿佛在把同一件事翻来覆去地说。你辩白得过火了……不要*辩白*；不要*打手势*……英国人不打手势……可他并没有打手势；他心里有数；那是一次刻意的英国化尝试。可他整个人就是一手势，扩张着，震颤着。
 
-“您说的语调，只是单个词的语调，不是整句的？”
+「您说的语调，只是单个词的语调，不是整句的？」
 
-“正是。重音与着力的正确，便是我的目标。不过您这话里含着批评，”他笛声般地说，没被自己的风暴撼动分毫。
+「正是。重音与着力的正确，便是我的目标。不过您这话里含着批评，」他笛声般地说，没被自己的风暴撼动分毫。
 
-“是的。首先，您不要把每个字都咬得这么仔细。那会让它们彼此*回声*相叠。其次，当然，您若想彻底英国化，重音就得再少些。”
+「是的。首先，您不要把每个字都咬得这么仔细。那会让它们彼此*回声*相叠。其次，当然，您若想彻底英国化，重音就得再少些。」
 
-“我必须摆出一副漠然的神气？”
+「我必须摆出一副漠然的神气？」
 
-“您若说得更慢更安静，英国听众反而更可能听懂。您该不时留出些空档。”
+「您若说得更慢更安静，英国听众反而更可能听懂。您该不时留出些空档。」
 
-“留出打哈欠的间歇。您来示意合适的时机。我遇见您真是三生有幸。为了这场讲演，我要修习一番真正冷峻的英国式威严。”
+「留出打哈欠的间歇。您来示意合适的时机。我遇见您真是三生有幸。为了这场讲演，我要修习一番真正冷峻的英国式威严。」
 
 ===Original===
 The door opened, admitting Mr. Shatov.
@@ -2280,9 +2405,10 @@ The door opened, admitting Mr. Shatov.
 
 Miriam sought intently for a definition of what had been in the room﻿ ﻿… a strange echoing shadow of some real thing﻿ ﻿… there was something real﻿ ﻿… just behind the empty sound of him﻿ ﻿… somewhere in the rolled up manuscript so remarkably in her hands, making a difference in the evening brought in by Mr. Shatov. Hunger and fatigue were assailing her; but the long rich day mounting up to an increasing sense of incessant life crowding upon her unsought, at her disposal, could not be snapped by retirement for a solitary meal. He walked quickly to the hearthrug, bent forward and spat into the empty grate.
 ===Chinese===
+
 门开了，进来的是沙托夫先生。
 
-“沙——啊——托夫先生；可否劳驾；赏我五分钟；让这场晤谈得以完结。”他随着每个短语向前走一步、鞠一个躬，把闯入者遮在身后，又把他躬出了房间。那小小的黑衣身影准时重新出现，他打个响指站起身来。“英国人，”他向着满屋朗声道，“有一个绝妙的短语；说的是，时间就是金钱。这个短语，固然好，还可以更进一境。时间是放出去的印子钱。所以，眼下，我要告辞了。”他随最后一个词一个扫堂的躬身转过去，迈着一种古怪而僵直的行军般的优雅快步穿过屋子朝沙托夫先生走去，仿佛没有见他，到最后一刻才一个急转弯避开。出了关上的门，他还把门把手拨得哗啦响，仿佛要确认门确已关严。
+「沙——啊——托夫先生；可否劳驾；赏我五分钟；让这场晤谈得以完结。」他随着每个短语向前走一步、鞠一个躬，把闯入者遮在身后，又把他躬出了房间。那小小的黑衣身影准时重新出现，他打个响指站起身来。「英国人，」他向着满屋朗声道，「有一个绝妙的短语；说的是，时间就是金钱。这个短语，固然好，还可以更进一境。时间是放出去的印子钱。所以，眼下，我要告辞了。」他随最后一个词一个扫堂的躬身转过去，迈着一种古怪而僵直的行军般的优雅快步穿过屋子朝沙托夫先生走去，仿佛没有见他，到最后一刻才一个急转弯避开。出了关上的门，他还把门把手拨得哗啦响，仿佛要确认门确已关严。
 
 米丽亚姆执意想给方才屋里的那样东西找个定义……某种真实之物的一个奇异的、回声般的影子……有一样真实的东西……就在他那一副空洞声响的背后……在那卷此刻赫然握在她手里的手稿中的什么地方，让沙托夫先生带进来的这个晚上有所不同了。饥饿与疲惫正夹攻她；可这漫长丰盛的一天，累积起一种愈来愈强的、不招自来又听凭她取用的生生不息之感，无法被退下一顿独自的晚饭咔嚓掐断。他快步走到炉前地毯上，俯身朝空炉膛里啐了一口。
 
@@ -2301,19 +2427,20 @@ She broke through her frozen astonishment, “I have just undertaken a perfectly
 
 “I find this Lahitte a most *pretentious* fellow.”
 ===Chinese===
-“这家伙*是*个什么玩意儿？”
 
-她冲破自己冻住的惊愕：“我刚揽下一件可怕透顶的事，”她说，厌恶得发抖。
+「这家伙*是*个什么玩意儿？」
 
-“我觉得他叫人无法忍受。”
+她冲破自己冻住的惊愕：「我刚揽下一件可怕透顶的事，」她说，厌恶得发抖。
 
-法国人唱他们的语言。它像一段宣叙调，调子随着自己的表情升、降、平、再升降；字词必须去迁就曲调。他们没有单个突兀的词和短语，整个儿是一副*声调*的*形状*。真叫奇特。全都这样安排好了；在一个格式里；不同的情绪由不同的格式来表达。到了他们的英语里，这就使得表情把字词整个吞掉，像一阵风在字词中间连绵不断地穿行……联诵（liaison）。
+「我觉得他叫人无法忍受。」
 
-“这当然是一种音乐性的语言。”
+「法国人唱他们的语言。它像一段宣叙调，调子随着自己的表情升、降、平、再升降；字词必须去迁就曲调。他们没有单个突兀的词和短语，整个儿是一副*声调*的*形状*。真叫奇特。全都这样安排好了；在一个格式里；不同的情绪由不同的格式来表达。到了他们的英语里，这就使得表情把字词整个吞掉，像一阵风在字词中间连绵不断地穿行……联诵（liaison）。」
 
-正是；音乐。可个人不在里面；因为曲调全都是替他安排好的，他只按规矩唱它们。法兰西学院（the Academy）。法语的纯粹性。我越来越有兴趣了。
+「这当然是一种音乐性的语言。」
 
-“我觉得这个拉伊特（Lahitte）是个最*自命不凡*的家伙。”
+「正是；音乐。可个人不在里面；因为曲调全都是替他安排好的，他只按规矩唱它们。法兰西学院（the Academy）。法语的纯粹性。我越来越有兴趣了。」
+
+「我觉得这个拉伊特（Lahitte）是个最*自命不凡*的家伙。」
 
 ===Original===
 “He is not in the least what I expected a Frenchman to be like. I can’t understand his being so fair.”
@@ -2322,9 +2449,10 @@ She broke through her frozen astonishment, “I have just undertaken a perfectly
 
 He was suddenly grave and impressed by the idea of the lecture﻿ ﻿… why would it be such good practice for her to read and correct it?
 ===Chinese===
-“他同我想象的法国人一点也不一样。我弄不懂他怎么会这样白皙。”
 
-“您揽下的是什么事？”
+「他同我想象的法国人一点也不一样。我弄不懂他怎么会这样白皙。」
+
+「您揽下的是什么事？」
 
 他为讲演这桩事忽然郑重起来，为之动容……为什么朗读并修改它，于她会是一次极好的练习呢？
 
@@ -2340,11 +2468,12 @@ Her answer plunged him into thought from which he branched forth with sudden eag
 
 “That is true. We can really omit all this introduction and at once begin.”
 ===Chinese===
-“您在听吗？”
 
-“在听，可它还没开始呢。”
+「您在听吗？」
 
-“这倒是。这些导言我们尽可略去，直接开始。”
+「在听，可它还没开始呢。」
+
+「这倒是。这些导言我们尽可略去，直接开始。」
 
 ===Original===
 As the pages succeeded each other her hunger and fatigue changed to a fever of anxious attention.
@@ -2363,21 +2492,22 @@ As the pages succeeded each other her hunger and fatigue changed to a fever of a
 
 “This is not only for doctors. You have touched the great problem of modern life. No man can, today, see over the whole field of knowledge. The great Leibnitz was the last to whom this was possible.”
 ===Chinese===
+
 一页页翻过去，她的饥饿与疲惫变成了一种焦虑专注的热病。
 
-“怎么样？这难道不是精当的分析？您看。这该译出来，给您温波尔街那边的诸位。”
+「怎么样？这难道不是精当的分析？您看。这该译出来，给您温波尔街那边的诸位。」
 
-“我不知道。我们不是那样的。一个英国医生决计想不到要写给大众看任何可能动摇他们对医生的信心的东西。外国人不一样。他们揭露和讨论最可怕的事，毫不在意。那是悲观主义。他们*喜欢*悲观主义。”
+「我不知道。我们不是那样的。一个英国医生决计想不到要写给大众看任何可能动摇他们对医生的信心的东西。外国人不一样。他们揭露和讨论最可怕的事，毫不在意。那是悲观主义。他们*喜欢*悲观主义。」
 
-“把启蒙看作悲观主义，是个严重的错误。”
+「把启蒙看作悲观主义，是个严重的错误。」
 
-“我不信欧洲大陆的什么名流泰斗。”
+「我不信欧洲大陆的什么名流泰斗。」
 
-“您的偏见至少够坦率。”
+「您的偏见至少够坦率。」
 
-“我倒忘了作者是俄国人。说医科学生的功课门类混杂、一门赶着一门涌来、快得什么都来不及消化——这个想法可怕，却千真万确。成堆的科目，每门又有成堆的不同理论；没有一个统摄的观念。……医生们只好年纪轻轻就专攻一行，然后一辈子无知下去。”
+「我倒忘了作者是俄国人。说医科学生的功课门类混杂、一门赶着一门涌来、快得什么都来不及消化——这个想法可怕，却千真万确。成堆的科目，每门又有成堆的不同理论；没有一个统摄的观念。……医生们只好年纪轻轻就专攻一行，然后一辈子无知下去。」
 
-“这不止是医生的事。您触到了现代生活的大问题。今天，再没有人能一眼望尽知识的全境。伟大的莱布尼茨（Leibnitz）是最后一个能做到的人。”
+「这不止是医生的事。您触到了现代生活的大问题。今天，再没有人能一眼望尽知识的全境。伟大的莱布尼茨（Leibnitz）是最后一个能做到的人。」
 
 ===Original===
 To be ignorant always, knowing one must die in ignorance. What was the use of going on? Life looked endless. Suddenly it would seem short. “Wait till you’re fifty and the years pass like weeks.” You would begin to see clearly all round you the things you could never do. Never go to Japan. Already it was beginning. No college. No *wanderjahre*.﻿ ﻿… Translating books might lead to *wanderjahre*.
@@ -2386,11 +2516,12 @@ To be ignorant always, knowing one must die in ignorance. What was the use of go
 
 “Well you shall see. I will read you a passage from later, that you may judge whether you will care. I must tell you it deals of intimate matters. You must excuse.”
 ===Chinese===
+
 永远无知下去，又明知必将在无知中死去。再往前走还有什么用？生活望上去没有尽头。忽然间它又显得短了。「等你到了五十岁，年头就过得像礼拜一样快。」你会开始清清楚楚地看见四周那些你永远做不成的事。永远去不成日本。这已经开始了。没上过大学。没有过*漫游年代*（Wanderjahre）。……译书也许能通向*漫游年代*。
 
-“这确是一本该译出来的书。”至少，不会再有「显赫人物」（Eminent men）了。说不定哪儿正有什么人干着干着，就会忽然把他像个九柱戏的木桩一样撞倒。
+「这确是一本该译出来的书。」至少，不会再有「显赫人物」（Eminent men）了。说不定哪儿正有什么人干着干着，就会忽然把他像个九柱戏的木桩一样撞倒。
 
-“好，您听着。我从后面读一段给您，您好判断自己愿不愿意。我必须告诉您，它涉及私密的事情。您务必见谅。”
+「好，您听着。我从后面读一段给您，您好判断自己愿不愿意。我必须告诉您，它涉及私密的事情。您务必见谅。」
 
 ===Original===
 It was not only that he thought she might object. He also realised that the English reserves between them were being swept away. It was strange that a free Russian should have these sensibilities. He read his extract through, bringing it to a close in shaken tones, his features sensitively working.
@@ -2415,27 +2546,28 @@ Everyone ought to know.﻿ ﻿… It ought to be shouted from the housetops th
 
 “Oh they don’t care about the esprit. It’s because they think they are being improper. They like to be what they call men of the world, in possession of a fund of things they think can’t be talked about; you can see their silly thoughts by the way they glance at each other; it’s all about nothing. What *is* obscenity? And the other half of them is *ladies*, who shout things by always carefully avoiding them; or, if they are ‘racey,’ flatter men’s topics by laughing in a pretended hilarious embarrassment, hitting them as it were, and rushing on to something else, very animated by a becoming blush. I never realised that before. But that’s the secret. What *is* obscenity?”
 ===Chinese===
+
 这不只是他怕她见怪。他也意识到，横在两人之间的英国式拘谨正被扫荡一空。一个自由的俄国人竟有这样细腻的分寸感，真是奇怪。他把选段从头读到尾，收尾时声音发颤，五官敏感地抽动着。
 
 人人都该知道。……该站到屋顶上大声喊出来：一桩再寻常不过的病例，也会让病人*不省人事、泡在血泊之中*（sans connaissance et nageant dans le sang）。
 
-“非常有趣，”她匆遽地说，“可若用英文印出来，会被判为不宜大众阅读。”
+「非常有趣，」她匆遽地说，「可若用英文印出来，会被判为不宜大众阅读。」
 
-“我料到有此可能。”
+「我料到有此可能。」
 
-“报纸会一本正经地说，它涉及的题材还是遮起来的好。”
+「报纸会一本正经地说，它涉及的题材还是遮起来的好。」
 
-“这真是奇特。约翰牛（John Bull）确实是一只十全十美的鸵鸟。”
+「这真是奇特。约翰牛（John Bull）确实是一只十全十美的鸵鸟。」
 
-“噢，那些写这种话的男人，可不想让题材对他们*自己*也遮起来。”
+「噢，那些写这种话的男人，可不想让题材对他们*自己*也遮起来。」
 
-“我还要告诉您更多一层。巴黎的色情出版业，*靠*它的英国主顾养活。”
+「我还要告诉您更多一层。巴黎的色情出版业，*靠*它的英国主顾养活。」
 
-“噢，不；我敢肯定不是这样。”
+「噢，不；我敢肯定不是这样。」
 
-“恰恰相反，我向您保证这是事实。随便哪个法国书商都会告诉您。我看这让您难过了。这也未必事事都像表面那样卑下。哪怕在法国人处心积虑的猥亵里，也总有一点*机趣*（esprit）。这些题材本身宜于此道。”
+「恰恰相反，我向您保证这是事实。随便哪个法国书商都会告诉您。我看这让您难过了。这也未必事事都像表面那样卑下。哪怕在法国人处心积虑的猥亵里，也总有一点*机趣*（esprit）。这些题材本身宜于此道。」
 
-“噢，他们才不在乎什么机趣。他们是因为觉得自己在犯禁。他们喜欢做他们所谓的世故男人，攒着一肚子他们以为不可谈论的东西；看他们彼此递眼色的样子，那些傻念头一目了然；其实全都不是事儿。猥亵*究竟*是什么？他们的另一半是*太太们*，靠处处小心避开那些事来大声嚷嚷它们；不然，若是『够劲』的，就假装乐不可支、窘态十足地一阵笑来捧男人们的话题，仿佛拍它们一记，随即风风火火岔到别的事上去，让一阵恰到好处的红晕提着神。这一点我从前竟没看出来。可秘密就在这儿。猥亵*究竟*是什么？”
+「噢，他们才不在乎什么机趣。他们是因为觉得自己在犯禁。他们喜欢做他们所谓的世故男人，攒着一肚子他们以为不可谈论的东西；看他们彼此递眼色的样子，那些傻念头一目了然；其实全都不是事儿。猥亵*究竟*是什么？他们的另一半是*太太们*，靠处处小心避开那些事来大声嚷嚷它们；不然，若是『够劲』的，就假装乐不可支、窘态十足地一阵笑来捧男人们的话题，仿佛拍它们一记，随即风风火火岔到别的事上去，让一阵恰到好处的红晕提着神。这一点我从前竟没看出来。可秘密就在这儿。猥亵*究竟*是什么？」
 
 ===Original===
 “You have touched a most interesting problem of psychology.”
@@ -2446,13 +2578,14 @@ Everyone ought to know.﻿ ﻿… It ought to be shouted from the housetops th
 
 “I think the American ‘man of the world’ is much more objectionable. He is so horribly raw that he can’t help boasting openly, and the American woman flatters him, openly. It’s extraordinary. I mean the kind of heavy-featured fat middle-aged American woman who doesn’t smoke and thinks that voting would be unseemly for women. It used to make me simply ill with fury.﻿ ﻿… Dr. Bunyan Hopkinson’s brother came over for July and August two years ago. He was appalling. With a bright fair beard, and a most frightful twang; the worst I’ve ever heard. He used to talk incessantly, as if the whole table were waiting for his ideas. And knew everything, in the most awful superficial newspaper way. They have absolutely no souls at all. I never saw an American soul. The Canadians have. The Americans, at least the women, have reproachful ideals that they all agree about. So that they are all like one person; all the same effect. But wasn’t it *screaming*, Bunyan Hopkinson’s brother was called *Bacchus*. Yes. Did you ever hear anything so screaming? Isn’t that enough? Doesn’t it explain everything? He was a doctor too. He sat next to an elderly woman who was always scolding and preaching. She had an enormous American figure, and Guelph eyelids and Guelph cheeks coming down below her chin making great lengthways furrows on either side of it. But when Dr. Bacchus began to talk about Paris she would listen respectfully. He used always to be offering to show other men round Paris. There’s no-one alive, he would say, can show me anything in Parrus nightlife I’ve not seen. *Ah*, she would say, anyone can see you’re a man of the *world*, doctor. It spoils the very idea of those little cabarets and whatever awful haunts there may be in Paris to think of Americans there, seeing *nothing*.”
 ===Chinese===
-“您触到了一个最有意思的心理学问题。”
 
-“再说巴黎满坑满谷都是美国人。”
+「您触到了一个最有意思的心理学问题。」
 
-“这是同一个命题。他们是英国人的表亲。”
+「再说巴黎满坑满谷都是美国人。」
 
-“我觉得美国版的『世故男人』更叫人受不了。他生得那样粗粝，忍不住公开自夸，而美国女人也就公开捧他。真叫人吃惊。我指的是那种五官粗重、胖胖的中年美国女人，不抽烟，认为女人去投票有失体统。这从前能让我气得简直要病倒。……班扬·霍普金森医生（Dr. Bunyan Hopkinson）的弟弟两年前七八月间过来。他骇人听闻。一把亮色的金胡须，一口吓死人的鼻音腔；我这辈子听过最糟的。他一刻不停地讲，仿佛满桌人都在候着他的高见。还样样都懂，用最吓人的、报纸皮毛的那种方式。他们压根儿没有灵魂。我从没见过一个美国人的灵魂。加拿大人有。美国人——至少女人们——有一套人人一致的、责难人的理想。于是他们个个像同一个人；效果全一样。可您说逗不逗，班扬·霍普金森的弟弟名叫*巴克斯*（Bacchus）。是的。您听说过这么逗的事吗？这还不说明问题吗？这还不把一切都解释清楚了？他也是个医生。他旁边坐着位上了年纪的妇人，老是训人、布道。她一副美国式的庞大身量，长着圭尔夫（Guelph）式的眼皮和圭尔夫式的脸颊，一直垂到下巴底下，在脸颊两侧挤出两道长长的竖沟。可巴克斯医生一谈起巴黎，她就恭恭敬敬地听。他总是主动提出带别的男人逛巴黎。活人里没有谁，他会说，能让我在『帕里斯』（Parrus，他管巴黎这么叫）的夜生活里见我还没见识过的东西。*啊*，她便说，谁都能看出来，医生，您是个*见过世面*的男人。一想到美国人坐在那些小卡巴莱——还有巴黎可能有的一切糟糕去处——里却*什么也*看不见，那念头就全被糟蹋了。”
+「这是同一个命题。他们是英国人的表亲。」
+
+「我觉得美国版的『世故男人』更叫人受不了。他生得那样粗粝，忍不住公开自夸，而美国女人也就公开捧他。真叫人吃惊。我指的是那种五官粗重、胖胖的中年美国女人，不抽烟，认为女人去投票有失体统。这从前能让我气得简直要病倒。……班扬·霍普金森医生（Dr. Bunyan Hopkinson）的弟弟两年前七八月间过来。他骇人听闻。一把亮色的金胡须，一口吓死人的鼻音腔；我这辈子听过最糟的。他一刻不停地讲，仿佛满桌人都在候着他的高见。还样样都懂，用最吓人的、报纸皮毛的那种方式。他们压根儿没有灵魂。我从没见过一个美国人的灵魂。加拿大人有。美国人——至少女人们——有一套人人一致的、责难人的理想。于是他们个个像同一个人；效果全一样。可您说逗不逗，班扬·霍普金森的弟弟名叫*巴克斯*（Bacchus）。是的。您听说过这么逗的事吗？这还不说明问题吗？这还不把一切都解释清楚了？他也是个医生。他旁边坐着位上了年纪的妇人，老是训人、布道。她一副美国式的庞大身量，长着圭尔夫（Guelph）式的眼皮和圭尔夫式的脸颊，一直垂到下巴底下，在脸颊两侧挤出两道长长的竖沟。可巴克斯医生一谈起巴黎，她就恭恭敬敬地听。他总是主动提出带别的男人逛巴黎。活人里没有谁，他会说，能让我在『帕里斯』（Parrus，他管巴黎这么叫）的夜生活里见我还没见识过的东西。*啊*，她便说，谁都能看出来，医生，您是个*见过世面*的男人。一想到美国人坐在那些小卡巴莱——还有巴黎可能有的一切糟糕去处——里却*什么也*看不见，那念头就全被糟蹋了。」
 
 ===Original===
 “They have certainly a most remarkable naivety.”
@@ -2463,13 +2596,14 @@ Everyone ought to know.﻿ ﻿… It ought to be shouted from the housetops th
 
 “Then they *were* funny.” She searched her memory to make him go on giggling. It was extraordinary too, to discover what impressions she had gathered without knowing it, never considering or stating them to herself. He was getting them. If she ever stated them again they would be stale; practised clever talk; *that* was how talk was done﻿ ﻿… saying things over and over again to numbers of people, each time a little more brilliantly and the speaker a little more dead behind it. Nothing could be repeated.
 ===Chinese===
-“他们确实有一种非同寻常的天真。”
 
-“我今天见到你们的女王了。她就是顶顶*家常*的一个小老太太儿呢。”
+「他们确实有一种非同寻常的天真。」
 
-“什么？您说什么？”
+「我今天见到你们的女王了。她就是顶顶*家常*的一个小老太太儿呢。」
 
-“这么说他们*确实*逗。”她在记忆里翻检，好让他接着咯咯地笑。发现自己不知不觉攒下了多少印象、却从不掂量、从不向自己陈述，这也奇特。他正把它们一一收去。她若是再把这些话陈述一遍，它们就馊了；成了练熟的漂亮话；谈话就是这么搞的……同一套话说给一个又一个人，一遍比一遍说得花哨一分，说话的人也在后面死掉一分。什么都不能重来。
+「什么？您说什么？」
+
+「这么说他们*确实*逗。」她在记忆里翻检，好让他接着咯咯地笑。发现自己不知不觉攒下了多少印象、却从不掂量、从不向自己陈述，这也奇特。他正把它们一一收去。她若是再把这些话陈述一遍，它们就馊了；成了练熟的漂亮话；谈话就是这么搞的……同一套话说给一个又一个人，一遍比一遍说得花哨一分，说话的人也在后面死掉一分。什么都不能重来。
 
 ===Original===
 “That was the same year. Mrs. Bailey had a splendid August. Eighteen Americans. I used to go down to meals just to be in the midst of the noise. You never heard anything like it in your life. If you listened without trying to distinguish anything it was *marvellous*, in the bright sunshine at breakfast. It sent you up and up, into the sky, the morning stars singing together. *No.* I mean there was something *really* wonderful about it. It reminded me of the effect that almost comes when people decide to have a Dutch concert. You know. All singing different songs at the same time. It’s *always* spoilt. People begin it prepared not to hear the whole effect. I did. I did not realise there would be a wonderful whole. And always just as the effect is beginning, two or three people break down because they cannot hold their songs, and some laugh because they are prepared only to laugh, and the unmusical people put their fingers to their ears, because they can never hear *sound*, never anything but a tune. Oh it would be so wonderful, if only it could be really *held*, everyone singing for all they were worth.”
@@ -2480,13 +2614,14 @@ Everyone ought to know.﻿ ﻿… It ought to be shouted from the housetops th
 
 “But when I thought of one of my sisters, I used to want to die. If she had been there we should both have yelled, without moving a muscle of our faces. Harriett is perfect for that. We learnt it in church. But when she used to twist all the fingers of her gloves into points, under the seat, and then show them to me suddenly, in the Litany.”﻿ ﻿…
 ===Chinese===
-“那还是同一年。贝利太太的八月红火了。十八个美国人。我那时下楼吃饭，就为了泡在那片噪声当中。你一辈子没听过那样的。你要是不去分辨什么、只是听，那就*妙*了，在早饭桌明晃晃的太阳底下。它把你越送越高，送上天去，晨星一同歌唱。*不。*我是说，那里面真有一样*实实在在*妙的东西。它让我想起人们决定来一场『荷兰式合唱』（Dutch concert）时几乎要出来的那种效果。你知道的。所有人同时唱着各人不同的歌。它*老是*被搞砸。人们开口时就打定了主意不去听整体的效果。我就是。我没料到会有一个美妙的整体。而每逢效果刚要起来，总有两三个人撑不住自己的歌，垮下来，有几个人笑，因为他们打定主意只为笑而来，而不懂音乐的人把手指塞进耳朵，因为他们从来听不见*声响*，只听得见调子。噢，那该多妙啊，只要真能*撑住*，人人拿出全部本事唱下去。”
 
-“您听说过吗？波斯沙赫（Shah）听一整场音乐会，只爱听乐队的调音。”
+「那还是同一年。贝利太太的八月红火了。十八个美国人。我那时下楼吃饭，就为了泡在那片噪声当中。你一辈子没听过那样的。你要是不去分辨什么、只是听，那就*妙*了，在早饭桌明晃晃的太阳底下。它把你越送越高，送上天去，晨星一同歌唱。*不。*我是说，那里面真有一样*实实在在*妙的东西。它让我想起人们决定来一场『荷兰式合唱』（Dutch concert）时几乎要出来的那种效果。你知道的。所有人同时唱着各人不同的歌。它*老是*被搞砸。人们开口时就打定了主意不去听整体的效果。我就是。我没料到会有一个美妙的整体。而每逢效果刚要起来，总有两三个人撑不住自己的歌，垮下来，有几个人笑，因为他们打定主意只为笑而来，而不懂音乐的人把手指塞进耳朵，因为他们从来听不见*声响*，只听得见调子。噢，那该多妙啊，只要真能*撑住*，人人拿出全部本事唱下去。」
 
-“我知道。人家总当这是个笑话。可乐队的调音，只要一时够多，*确实*妙。为什么不能*两样都要*？人就这点骇人：只肯喜欢一样东西。喜欢『高雅』音乐，就看不上圆舞曲。德国人不这样。”
+「您听说过吗？波斯沙赫（Shah）听一整场音乐会，只爱听乐队的调音。」
 
-“可我一想到我的一个姐妹，就常常想死。她要是在场，我们俩准会嚎出来，脸上却一丝肌肉都不动。哈丽特干这个最拿手。这是我们在教堂里学的。她惯会把手套上的每根手指都拧成尖儿，藏在座位底下，然后到连祷文（the Litany）的时候，忽然亮给我看。”……
+「我知道。人家总当这是个笑话。可乐队的调音，只要一时够多，*确实*妙。为什么不能*两样都要*？人就这点骇人：只肯喜欢一样东西。喜欢『高雅』音乐，就看不上圆舞曲。德国人不这样。」
+
+「可我一想到我的一个姐妹，就常常想死。她要是在场，我们俩准会嚎出来，脸上却一丝肌肉都不动。哈丽特干这个最拿手。这是我们在教堂里学的。她惯会把手套上的每根手指都拧成尖儿，藏在座位底下，然后到连祷文（the Litany）的时候，忽然亮给我看。」……
 
 ===Original===
 “What? What is this? No. Tell me. You were very happy with your sisters.”
@@ -2501,17 +2636,18 @@ Everyone ought to know.﻿ ﻿… It ought to be shouted from the housetops th
 
 “It’s not quite true that you don’t know. Because you know when you are quite young how desperately you love a place. The day we left our first home I remember putting marbles in my pocket in the nursery, not minding, only thinking I should take them out again by the *sea*, and downstairs in the garden I suddenly realised, the sun was shining on to the porch and bees swinging about amongst the roses, and I ran back and kissed the warm yellow stone of the house, sobbing most bitterly and knowing my life was at an end.”
 ===Chinese===
-“什么？这是什么？不。告诉我。您同您的姐妹们非常快活。”
 
-“就这些。她把它们突然一晃。”
+「什么？这是什么？不。告诉我。您同您的姐妹们非常快活。」
 
-“幸福的童年也许是人生*最*幸运的礼物。”
+「就这些。她把它们突然一晃。」
 
-“你不知道自己是幸福的。”
+「幸福的童年也许是人生*最*幸运的礼物。」
 
-“这不是要点。这早年的环境会流连不去，影响整个一生。”
+「你不知道自己是幸福的。」
 
-“说你不知道，也不全对。因为你很小的时候就知道，你会怎样不顾死活地爱一个地方。我们离开第一处家的那天，我记得在育儿室里把弹珠装进口袋，并不在意，只想着到了*海边*还要拿出来玩；下楼到了花园里，我忽然明白了——太阳照在门廊上，蜜蜂在玫瑰丛里荡来荡去——我跑回去，亲吻那房子温暖的黄色石头，哭得死去活来，知道我的一生完了。”
+「这不是要点。这早年的环境会流连不去，影响整个一生。」
+
+「说你不知道，也不全对。因为你很小的时候就知道，你会怎样不顾死活地爱一个地方。我们离开第一处家的那天，我记得在育儿室里把弹珠装进口袋，并不在意，只想着到了*海边*还要拿出来玩；下楼到了花园里，我忽然明白了——太阳照在门廊上，蜜蜂在玫瑰丛里荡来荡去——我跑回去，亲吻那房子温暖的黄色石头，哭得死去活来，知道我的一生完了。」
 
 ===Original===
 “But you were six years old. That is what is important. You do not perhaps realise the extent of the remaining of this free life of garden and woods with you.”
@@ -2520,11 +2656,12 @@ Everyone ought to know.﻿ ﻿… It ought to be shouted from the housetops th
 
 “But you know, although nothing the Americans say is worth hearing, there is something wonderful about the way they go on. The way they all talk at once, nobody listening. It’s because they all know what they are going to say and everyone wants to say it first. They used to talk in parties; a set of people at one part of the table all screaming together towards a set at another part, and other people screaming across them at another set. The others began screaming back at once, endless questions, and if two sets had seen the same thing they all screamed together as soon as it was mentioned. I never heard one person talking alone; not in that August set. And there was one woman, a clergyman’s wife, with a little pretty oval face and the most perfect muslin dresses which she did not appreciate, who used to begin as soon as she came in and go on right through the meal, filling up the gaps in her talk with gasps and exclamations. Whenever any place was mentioned she used to turn and put her hand over her husband’s mouth till she had begun what she wanted to say, jumping up and down in her chair.”
 ===Chinese===
-“可您那时六岁。这才是要紧的。您也许没有意识到，这段花园与树林的自由生活，在您身上留存得有多深。”
 
-“我知道它还在。我常梦见我在那儿，醒来也在那儿，有那么几分钟，我能把那房子画出来，它那些尖顶的形状，门廊和落地长窗，还有草坪一路伸进园中神秘地带的样子；那时我便觉得，离别还在前头，是一件从未发生过的可怕的事。当然，在海边小屋住过那么些年后，我不记得那房子了，只记得海和礁石；巴恩斯（Barnes）的房子在某种意义上渐渐成了同一个家；可我始终没能习惯花园那戛然而止的尽头，每次顺着园子跑下去，总巴望它会岔进更远处。我常沿着它跑上跑下，好让它再多一些。……”他已不再那样专注地听。关于那些最初的年岁，本该再多说一些。如今，再没有人会知道它们究竟是什么样子了。……
+「可您那时六岁。这才是要紧的。您也许没有意识到，这段花园与树林的自由生活，在您身上留存得有多深。」
 
-“可您知道，尽管美国人说的话一句也不值得听，他们说话的那个样子却有一妙处。他们全体同时开讲，谁也不听谁。因为他们全知道自己要说什么，人人都想抢着先说。他们惯于分帮谈话；桌子这一头的一伙人齐声朝另一头的一伙喊，另一些人又隔着他们朝第三伙喊。那一头立刻喊回来，没完没了的问题；倘若两伙人看过同一件事，那事一被提起，他们便全体一齐尖叫。我从没听见哪个人独自讲话；那年八月的那伙人里没有。有一个女人，牧师太太，一张小小的漂亮的鹅蛋脸，一身无可挑剔的平纹纱裙——她自己倒不识货——惯于一进门就开讲，一路讲过整顿饭，讲话的空隙全用抽气和惊叹填满。无论提到什么地名，她都要转过身，用手捂住她丈夫的嘴，直到她把要说的话起了头才放开，人还在椅子里一蹦一蹦。”
+「我知道它还在。我常梦见我在那儿，醒来也在那儿，有那么几分钟，我能把那房子画出来，它那些尖顶的形状，门廊和落地长窗，还有草坪一路伸进园中神秘地带的样子；那时我便觉得，离别还在前头，是一件从未发生过的可怕的事。当然，在海边小屋住过那么些年后，我不记得那房子了，只记得海和礁石；巴恩斯（Barnes）的房子在某种意义上渐渐成了同一个家；可我始终没能习惯花园那戛然而止的尽头，每次顺着园子跑下去，总巴望它会岔进更远处。我常沿着它跑上跑下，好让它再多一些。……」他已不再那样专注地听。关于那些最初的年岁，本该再多说一些。如今，再没有人会知道它们究竟是什么样子了。……
+
+「可您知道，尽管美国人说的话一句也不值得听，他们说话的那个样子却有一妙处。他们全体同时开讲，谁也不听谁。因为他们全知道自己要说什么，人人都想抢着先说。他们惯于分帮谈话；桌子这一头的一伙人齐声朝另一头的一伙喊，另一些人又隔着他们朝第三伙喊。那一头立刻喊回来，没完没了的问题；倘若两伙人看过同一件事，那事一被提起，他们便全体一齐尖叫。我从没听见哪个人独自讲话；那年八月的那伙人里没有。有一个女人，牧师太太，一张小小的漂亮的鹅蛋脸，一身无可挑剔的平纹纱裙——她自己倒不识货——惯于一进门就开讲，一路讲过整顿饭，讲话的空隙全用抽气和惊叹填满。无论提到什么地名，她都要转过身，用手捂住她丈夫的嘴，直到她把要说的话起了头才放开，人还在椅子里一蹦一蹦。」
 
 ===Original===
 “Is it *possible*?”
@@ -2537,24 +2674,26 @@ Everyone ought to know.﻿ ﻿… It ought to be shouted from the housetops th
 
 “That is a most superficial judgment. Stay! I have a splendid idea. We will leave for the present this large book. But why should you not immediately translate a story of Andrayeff? They are quite short and most beautiful. You will find them unlike anything you have read. I have them here. We will at once read one.”
 ===Chinese===
-“这*可能*吗？”
 
-“我现在明白他们为什么个个有那么又高又尖的嗓门了。那是分帮讲话练出来的。可我从前总纳罕，那后头进行着什么；在他们各自的头脑里。”
+「这*可能*吗？」
 
-“不必纳罕。这些型的人没有*后店堂*（arrière-boutique）。他们简单极了。”
+「我现在明白他们为什么个个有那么又高又尖的嗓门了。那是分帮讲话练出来的。可我从前总纳罕，那后头进行着什么；在他们各自的头脑里。」
 
-“他们不喜欢我们。他们觉得我们冷淡；『不够热络』，是他们的一句口头禅。”
+「不必纳罕。这些型的人没有*后店堂*（arrière-boutique）。他们简单极了。」
 
-“这是个最肤浅的判断。慢着！我有一个绝妙的主意。这部大书我们暂且放下。您何不马上译一篇安德列耶夫（Andrayeff）的故事？它们都相当短，而且美极了。您会发现它们同您读过的任何东西都不一样。我这儿就有。我们马上读一篇。”
+「他们不喜欢我们。他们觉得我们冷淡；『不够热络』，是他们的一句口头禅。」
+
+「这是个最肤浅的判断。慢着！我有一个绝妙的主意。这部大书我们暂且放下。您何不马上译一篇安德列耶夫（Andrayeff）的故事？它们都相当短，而且美极了。您会发现它们同您读过的任何东西都不一样。我这儿就有。我们马上读一篇。」
 
 ===Original===
 “I must go out; it will soon be too late.”
 
 “You have had no dinner? Ach, that is *monstrous*. Why did you not tell me?﻿ ﻿… It is half eleven. There is yet time. We will go to my *dumme August* in the East-end.”
 ===Chinese===
-“我得出去了；再晚就来不及了。”
 
-“您还没吃晚饭？啊，这*岂有此理*。您为什么不告诉我？……现在十一点半。还来得及。我们去东区我那家『傻奥古斯特』（dumme August）。”
+「我得出去了；再晚就来不及了。」
+
+「您还没吃晚饭？啊，这*岂有此理*。您为什么不告诉我？……现在十一点半。还来得及。我们去东区我那家『傻奥古斯特』（dumme August）。」
 
 ===Original===
 In her room, Miriam glanced at the magic pages, hungrily gathering German phrases, and all the way to Aldgate, sitting back exhausted in her corner she clung to them, resting in a “*stube*” with “*Gebirge*” all round it in morning and evening light. When they reached their destination she had forgotten she was in London. But the station was so remote and unknown to her that it scarcely disturbed her detachment. The wide thoroughfare into which they emerged was still and serene within its darkness behind the spread veil of street sounds, filled with the pure sweet air of adventure. The restaurant across the road was a little square of approaching golden light. It was completely strange. There was a tang of coarse tobacco in the air, but not the usual restaurant smell. There were no marble-topped tables; little square wooden-legged tables, with table-covers of red and blue chequered cotton; pewter flagons, foreigners, Germans, sturdy confident Germans sitting about. It was Germany.
@@ -2566,9 +2705,10 @@ In her room, Miriam glanced at the magic pages, hungrily gathering German phrase
 
 “*Für mich ist es absolut als wär ich in Hannover.*”
 ===Chinese===
-“怎么样？这难道不是十足的『傻奥古斯特』？”他们拣了张空着的角桌，正控着全屋，沙托夫先生悄声说。他们身后有一道*木*隔板，透出活泼的生气。她的疲惫离她而去。
 
-“*Für mich ist es absolut als wär ich in Hannover.*（对我来说，这完全就像身在汉诺威。）”
+「怎么样？这难道不是十足的『傻奥古斯特』？」他们拣了张空着的角桌，正控着全屋，沙托夫先生悄声说。他们身后有一道*木*隔板，透出活泼的生气。她的疲惫离她而去。
+
+「*Für mich ist es absolut als wär ich in Hannover.*（对我来说，这完全就像身在汉诺威。）」
 
 ===Original===
 “At least here you shall have an honest meal. *Kellner!*”
@@ -2581,13 +2721,14 @@ The familiar smooth savoury broth abolished the years since she had left Germany
 
 And here was Lager, the Lager of the booming musical German cafés. She was sure she would not like it. He was taking for granted that she was accustomed to beer, and would not know that she was having a tremendous adventure. To him it did not seem either shocking or vulgar. Protected by his unconsciousness she would get perhaps further than ever before into the secret of Germany. She took a small sip and shuddered. The foamy surface was pleasant; but the strange biting bitterness behind it was like some sudden formidable personal attack.
 ===Chinese===
-“至少在这儿，您可以吃上一顿实实在在的饭。*Kellner*（服务员）！”
+
+「至少在这儿，您可以吃上一顿实实在在的饭。服务员（*Kellner*）！」
 
 她不想吃；只想坐着，听四周低沉的德语嗓音，不打扰地、静静收下那一个个和善的德国人身影。
 
-“您分明是太累了。我们至少要一点浓汤和拉格啤酒（Lager）。”
+「您分明是太累了。我们至少要一点浓汤和拉格啤酒（Lager）。」
 
-那熟悉的滑爽鲜美的浓汤，把她离开德国以来的年月一笔勾销了。她又一次在那地道而实在的德国品质里认出它，映在他们饮食的完足里；样样东西连面包都算上，里里外外滋味扎实，以一种英国饮食永远不及的方式餍足人，衬得英国饮食寒酸、搭配失当，不是滞重乏味，就是刺激过头。她看见德国的厨房，*alles rein und sauber, blank poliert*（样样洁净无尘、擦得锃亮），一个个骨骼粗大、低额角、大嗓门动辄冒火的德国女仆，穿格子裙、系蓝围裙，没完没了、尽忠职守地忙着。
+那熟悉的滑爽鲜美的浓汤，把她离开德国以来的年月一笔勾销了。她又一次认出了那种地道而实在的德国品质，映在他们饮食的完足里；样样东西连面包都算上，里里外外滋味扎实，以一种英国饮食永远不及的方式餍足人，衬得英国饮食寒酸、搭配失当，不是滞重乏味，就是刺激过头。她看见德国的厨房，*alles rein und sauber, blank poliert*（样样洁净无尘、擦得锃亮），一个个骨骼粗大、低额角、大嗓门动辄冒火的德国女仆，穿格子裙、系蓝围裙，没完没了、尽忠职守地忙着。
 
 而这就是拉格啤酒了，那德国咖啡馆里嗡嗡响着音乐的拉格。她确信自己不会喜欢。他想当然地当她喝惯了啤酒，不会知道她正在经历一场了不起的历险。在他看来，这既不骇人也不俗气。有他的浑然不觉护着，她也许能比以往任何时候都更深地走进德国的秘密。她呷了一小口，打了个寒噤。那层泡沫的表面很宜人；可后面那股陌生的、咬人的苦，像一场突如其来的、不容分说的偷袭。
 
@@ -2602,13 +2743,14 @@ And here was Lager, the Lager of the booming musical German cafés. She was sure
 
 The light, not too sweet, porous crisp mealiness of the little cakes was German altogether. Mr. Shatov was whispering busily. She feared he would be heard. There was not much conversation in the room; large deep solid sentences reverberated through it with a sound of thoughtfulness, as though the speakers were preoccupied, like travellers, talking with their eyes turned inward upon their destination. All of them appeared serious and sober.
 ===Chinese===
-“这是我头一回尝啤酒，”她说，“我不喜欢。”
 
-“您还没有尝到它呢。您得咽下去，不是抿。”
+「这是我头一回尝啤酒，」她说，「我不喜欢。」
 
-“它把喉咙弄得很疼。这么苦。我一直以为啤酒是甜的呢。”
+「您还没有尝到它呢。您得咽下去，不是抿。」
 
-“这进口的拉格里也许有一点微酸；可这苦味好得很。正是这咬人的品格，是极好的开胃之物（apératif）。我们还要蜜糖饼。”
+「它把喉咙弄得很疼。这么苦。我一直以为啤酒是甜的呢。」
+
+「这进口的拉格里也许有一点微酸；可这苦味好得很。正是这咬人的品格，是极好的开胃之物（apératif）。我们还要蜜糖饼。」
 
 小饼那松轻、不太甜、多孔而酥脆的粉质，整个儿是德国的。沙托夫先生忙着低语。她怕被人听见。屋里话声不多；大而深沉、结结实实的句子在屋内回荡，带着一种沉思的声响，仿佛说话的人都心事在怀，像旅人，眼睛望着内心的目的地说话。他们个个显得庄重而清醒。
 
@@ -2623,20 +2765,22 @@ The light, not too sweet, porous crisp mealiness of the little cakes was German 
 
 “There may be a few Germans. But many Jews are fair. But you have not told me what you think of this story.”
 ===Chinese===
-“我们刚过国境那会儿，一个高大肥胖的德国人振奋起来，用一种*滚雷般*浩大的嗓音说：『*Hier kann man wenigstens vernunftiges Bier haben!*（在这儿至少还能喝上像样的啤酒！）』”
 
-“嘘！他们会听见的。”
+「我们刚过国境那会儿，一个高大肥胖的德国人振奋起来，用一种*滚雷般*浩大的嗓音说：『*Hier kann man wenigstens vernunftiges Bier haben!*（在这儿至少还能喝上像样的啤酒！）』」
 
-“那又如何？这里坐着的几乎全是犹太人。”
+「嘘！他们会听见的。」
 
-“犹太人？可他们几乎全是*金发*的呀！”
+「那又如何？这里坐着的几乎全是犹太人。」
 
-“也许有几个德国人。可很多犹太人是金发的。不过您还没告诉我，您觉得这个故事怎么样。”
+「犹太人？可他们几乎全是*金发*的呀！」
+
+「也许有几个德国人。可很多犹太人是金发的。不过您还没告诉我，您觉得这个故事怎么样。」
 
 ===Original===
 “Oh I can *see* the man and hear his voice”﻿ ﻿… Nearly all the people in the room were dark. It was the man sitting near, with the large fresh fair German face who had made her imagine the room was full of Germans. But there were no hooked noses; no one in the least like Shylock. What *were* Jews? How did he know the room was full of them? Why did the idea cast a chill on the things she had brought in with her? She drew the little book from her pocket and took a long draught of Lager. It was still bitter, but the bitterness was only an astringent tang in the strange cool lively frothy tide; a tingling warmth ran through her nerves, expanding to a golden glow that flowed through the room and held her alight within itself, an elastic impalpable bodiless mind. Mr. Shatov was sitting far away at her side, in his eyes a serene communion with his surroundings. It was not his usual restaurant manner; it was strange﻿ ﻿… pewter was right; Lager was a bright tumult, frothing and flowing easily over the smooth dull metal.
 ===Chinese===
-“噢，我*看得见*那个人，听得见他的声音”……屋里的人几乎全是深色头发的。是坐在近旁的那个男人，那张新鲜白皙的大德国脸，让她以为满屋都是德国人。可这里没有鹰钩鼻；没有一个人有半点像夏洛克（Shylock）。犹太人*究竟*是什么？他怎么知道满屋都是他们？这念头为什么给她随身带进来的那些东西罩上一层寒意？她从口袋里掏出那本小书，长长灌了一口拉格。它还是苦的，可那苦只是这陌生、清凉、活泼、翻着泡沫的潮水里一味收敛的涩；一阵微麻的暖意窜过她的神经，扩展成一团金色的光焰，流过整个屋子，把她点亮在它里面，成了一颗有弹性的、无形无质的、没有身体的头脑。沙托夫先生远远地坐在她身旁，眼睛里是与周遭安宁的共融。这不是他平日在饭馆里的样子；真奇怪……锡器是对的；拉格是一场明亮的喧腾，在平滑暗哑的金属上轻松地泛沫流淌。
+
+「噢，我*看得见*那个人，听得见他的声音」……屋里的人几乎全是深色头发的。是坐在近旁的那个男人，那张新鲜白皙的大德国脸，让她以为满屋都是德国人。可这里没有鹰钩鼻；没有一个人有半点像夏洛克（Shylock）。犹太人*究竟*是什么？他怎么知道满屋都是他们？这念头为什么给她随身带进来的那些东西罩上一层寒意？她从口袋里掏出那本小书，长长灌了一口拉格。它还是苦的，可那苦只是这陌生、清凉、活泼、翻着泡沫的潮水里一味收敛的涩；一阵微麻的暖意窜过她的神经，扩展成一团金色的光焰，流过整个屋子，把她点亮在它里面，成了一颗有弹性的、无形无质的、没有身体的头脑。沙托夫先生远远地坐在她身旁，眼睛里是与周遭安宁的共融。这不是他平日在饭馆里的样子；真奇怪……锡器是对的；拉格是一场明亮的喧腾，在平滑暗哑的金属上轻松地泛沫流淌。
 
 ===Original===
 Translating the phrases made them fall to pieces. She tried several renderings of a single phrase; none of them would do; the original phrase faded, and together with it just beyond her reach, the right English words. Scraps of conversation reached her from all over the room; eloquent words, fashioned easily, without thought, a perfect flowing of understanding, to and fro, without obstruction. No heaven could be more marvellous. People talked incessantly because in silence they were ghosts. A single word sounded the secret of the universe﻿ ﻿… there is a dead level of intelligence throughout humanity. She listened in wonder whilst she explained aloud that she had learned most of her French by reading again and again for the sake of the long even rhythm of its sentences, one book; that this was the only honest way to acquire a language. It was like a sea, each sentence a wave rolling in, rising till the light shone through its glistening crest, dropping, to give way to the next oncoming wave, the meaning gathering, accumulating, coming nearer with each rising falling rhythm; each chapter a renewed tide, monotonously repeating throughout the book in every tone of light and shade the same burden, the secret of everything in the world.
@@ -2645,9 +2789,10 @@ Translating the phrases made them fall to pieces. She tried several renderings o
 
 She wanted to explain that she used to read novels but could not get interested in them after Emerson. They showed only one side of people, the outside; if they showed them alone, it was only to explain what they felt about other people. Then he would say Levin, Levin. But she could not attend to all this. What she had meant to say in the beginning, she now explained, was that her German, neglected so long, grew smaller and smaller, whilst, most inconveniently, her reputation for knowing German grew larger and larger. Mr. Wilson might have said that.﻿ ﻿…
 ===Chinese===
+
 翻译这些短语，就把它们拆散了。同一个短语她试了好几种译法；哪个都不成；原句淡去了，连同那恰恰只差一步够不着正确的英文字眼。谈话的碎片从屋子四面八方传到她这里；一个个雄辩的字眼，脱口而出，不假思索，一股完满流转的相互理解，来来去去，毫无滞碍。再没有哪个天堂比这更奇妙。人们说个不停，因为一沉默他们便成了鬼魂。一个单字就能敲出宇宙的秘密……人类的智力原来是一整个死平的平面。她一面出神地听，一面大声解释说：她的法语多半是靠一读再读一本书学来的，就为它句子那绵长平匀的节奏；这是学一门语言唯一老实的路子。它像一片海，每个句子是一道涌来的浪，升起，直到光透过它发亮的浪峰照进来，落下，让位给下一道涌来的浪；意义聚拢着，积攒着，随每一阵起落的节奏步步迫近；每一章是一次更新的潮，在全书中以每一种明暗的调子，单调地重复着同一个主调——世上万事万物的秘密。
 
-“这些文学的精美处我领略不来；但我敢肯定，您把自己局限在这一本法文书里是错的。这套神秘的哲学*耗损神经*（énervant）。在这个家伙之前，还有许多法文书您该读。比如巴尔扎克（Balzac）。”
+「这些文学的精美处我领略不来；但我敢肯定，您把自己局限在这一本法文书里是错的。这套神秘的哲学*耗损神经*（énervant）。在这个家伙之前，还有许多法文书您该读。比如巴尔扎克（Balzac）。」
 
 她想解释说，她从前也读小说，可读了爱默生之后就再也提不起兴致。小说只表现人的一个侧面，外面那个；即便写他们独处，也只是为了解释他们对别人的感受。他准会答：列文，列文（Levin）。可这些她都顾不上了。她起初本想说的话，现在她解释道，是她的德语荒废太久，越缩越小；偏偏她「懂德语」的名声却越传越大，大得极不方便。这话威尔逊先生（Mr. Wilson）也说得出来。……
 
@@ -2660,13 +2805,14 @@ Intoxication﻿ ﻿… a permanent intoxication in and out amongst life, all t
 
 “But you must at once finish. They are closing. It is now midnight.”
 ===Chinese===
-“这拉格啤酒正对您起着大大的好处。”
+
+「这拉格啤酒正对您起着大大的好处。」
 
 言语对事情做了点什么；把它们铸进一副日后容易再翻出来的模子；重复一遍，它就死了；可也许人根本不必重复自己？把同样的话说给不同的人，会给它们一种新鲜的生命；可说话的自己里面，会有一部分死去。也许同一件事可以一再说、一再说，只是每次掺着别的东西一起说，让它换一副形状，唱一支不同的歌，在一片不同的东西中间朝自己四周笑。
 
 微醺……一种恒常的微醺，出入于生活之间，随时揣着越攒越多对诸般事物的好想法；到头来，对一切事物。一点轻微的醉开了头，让人能够隔开距离看事物，看成一个个分离的整体，对它们有所发现。正是身在别处、又忽然从一个完满里抬头望见远处的东西，才带来它们的意义和恰当的字眼。
 
-“可您得马上结束了。他们要打烊了。现在已是午夜。”
+「可您得马上结束了。他们要打烊了。现在已是午夜。」
 
 ===Original===
 It did not matter. Nothing was at an end. Nothing would ever come to an end again.﻿ ﻿… She passed, talking emphatically, out into the wide dimly-lit sky-filled east-end street, and walked unconscious of fatigue, carrying Mr. Shatov along at his swiftest plunge, mile after mile, in a straight line westward along the opening avenue of her new permanent freedom from occasions. From detail to detail, snatched swiftly by the slenderest thread of coherence, she passed in easy emphatic talk, covering the bright endless prospect of her contemplation, her voice alive, thrilling with joyful gratitude, quivering now and again as it moved, possessed and controlled by the first faint dawning apprehension of some universal password, from one bright tumultuously branching thing to another, with a gratitude that poured itself out within her in a rain of tears. Mr. Shatov followed her swift migrations with solid responsive animation; he seemed for the first time to find no single thing to object to or correct; even restatement was absent, and presently he began to sing.﻿ ﻿…
@@ -2681,13 +2827,14 @@ The Russian *voice* was melancholy poetry in itself; somewhere within the shapel
 
 The Bloomsbury Squares were changed. It was like seeing them for the first time; before they had taken hold; and for the last time, for their spell was turning into memory. Already they were clearly seen backgrounds of which in the cold winter moonlight she could, as her feet, set in a pathway that spread throughout the world, swiftly measured them, coolly observe the varying proportions and character. Offence was removed from the tones of visitors who had in the past, in her dumb outraged presence, taken lightly upon their lips the sacred names. Within them the echo of her song mingled with the silent echoes of the footfalls and voices of these enchanted busy passengers.
 ===Chinese===
+
 不要紧。什么都没有到头。什么都不会再到头了。……她一面斩钉截铁地谈着，一面走出饭馆，进到那条宽阔的、灯光幽暗、满天夜色的东区大街，走着，忘了疲劳，拖着沙托夫先生以他最迅疾的扑奔，一英里又一英里，笔直地向西，沿着她那新生的、永久的、摆脱了一切场合的自由的展开的林荫道。从一个细节到一个细节，被最纤细的一缕连贯牵着疾疾掠过，她以从容而响亮的谈话一路铺开她凝望中那明亮无尽的前景，嗓音活泼，因欢欣的感激而颤栗，行进中时时发颤，被某种宇宙暗号的最初的、微弱的、破晓般的领会附体又受它驾驭，从一件明亮地喧腾分岔的事物到又一件，那感激在她体内倾泻而下，化成一阵泪雨。沙托夫先生以他扎实的、呼应的热切，追随她迅疾的迁徙；他似乎头一回找不出一件可反对、可纠正的事；连复述都省了，不多时，他唱起歌来。……
 
-“这是一首俄国歌，词是普希金（Poushkin）的，曲是鲁宾斯坦（Rubinstein）的。啊，可它需要夏里亚宾（Chaliapin）。一副最深湛的男低音。歌唱里再没有什么比纯粹的男低音更深挚动人；您真该听听他。他在欧洲*独一个*。”
+「这是一首俄国歌，词是普希金（Poushkin）的，曲是鲁宾斯坦（Rubinstein）的。啊，可它需要夏里亚宾（Chaliapin）。一副最深湛的男低音。歌唱里再没有什么比纯粹的男低音更深挚动人；您真该听听他。他在欧洲*独一个*。」
 
-熙熙攘攘的金色人群，随着这伟大的俄国嗓音——全世界最低沉的嗓音，越过德国、响彻欧洲——的调子动了起来。她迈着犹疑初学的步子，一面从此刻直到永远地热切沉思着远方的事物，一面已是这支蒙拣选的、发亮的大军中的一员……“漫游在群山之中，最高的那些音，倘若它们纯净而自由地跃起，以女高音，触到天空。”
+熙熙攘攘的金色人群，随着这伟大的俄国嗓音——全世界最低沉的嗓音，越过德国、响彻欧洲——的调子动了起来。她迈着犹疑初学的步子，一面从此刻直到永远地热切沉思着远方的事物，一面已是这支蒙拣选的、发亮的大军中的一员……「漫游在群山之中，最高的那些音，倘若它们纯净而自由地跃起，以女高音，触到天空。」
 
-“这倒是真的。可在音乐会上，力量和最深挚动人的品质来自男低音。啊，您真该听听俄国的男声合唱团。全欧洲没有这样的力量与灵便，尤其没有这样一致的奇观——这么多嗓音合起来，造成乐句单一的一个动向。在俄国的大教堂里有那样的歌唱，处处彩色斑斓，华饰辉煌，那歌声，最不信神的人听了也无法不为之动容。”
+「这倒是真的。可在音乐会上，力量和最深挚动人的品质来自男低音。啊，您真该听听俄国的男声合唱团。全欧洲没有这样的力量与灵便，尤其没有这样一致的奇观——这么多嗓音合起来，造成乐句单一的一个动向。在俄国的大教堂里有那样的歌唱，处处彩色斑斓，华饰辉煌，那歌声，最不信神的人听了也无法不为之动容。」
 
 俄语的*嗓音*本身就是忧郁的诗；在那字句有形的粗粝力道里，某个地方，藏着一种恳求似的、温柔的忧郁。
 
@@ -2705,7 +2852,7 @@ It was not only that it was her own perhaps altogether ignorant and lazy and sel
 It was that there was nothing there. If there had been anything, reading so attentively, such an odd subject as Spanish literature, she would have gathered some sort of vague impression. But in all the close pages of cramped cruel pointed handwriting she had gleaned nothing at all. Not a single fact or idea; only Mr. Lahitte; a voice like an empty balloon. … The lecture was a fraud. *He* was. How far did he know this? Thinking of the audience, those few who could learn quickly enough to follow his voice, waiting and waiting for something but strings of superlatives, the same ones again and again, until the large hall became a prison and the defiant yellow-grey form a tormenter, and their impatience and restlessness turned to hatred and despair, she pitied him. Perhaps he had not read Spanish literature. But he must have consulted numbers of books about it, and that was much more than most people did. But what could she do? She glanced at her little page of notes. … Break up sentences. Use participles instead of which. Vary adjectives. Have gaps and pauses here and there. Sometimes begin further off. What is picaresque? They had been written enthusiastically, seeming like inspirations, in the first pages, before she had discovered the whole of the nothingness. Now they were only alterations that were not worth making; helping an imposition and being paid for it. …
 
 ===Chinese===
-问题在于那里头根本什么也没有。倘若真有什么，读得这样用心，西班牙文学这么个古怪的题目，她总该拾得某种模糊的印象。可是在那一页页挤挤挨挨、尖峭刻薄的手迹里，她一无所获。没有一条事实，没有一点见解；只有拉伊特先生；一个像只空气球似的声音。……这讲座是个骗局。*他*这个人也是。他自己知道几分呢？想到那些听众，那几个脑子够快、跟得上他声音的人，等啊等啊，等来的只有一串串最高级的形容词，翻来覆去总还是那几个，直到宽大的讲堂变成一座监狱，那个桀骜不驯的黄灰色身影变成一个施刑者，他们的不耐与躁动化作仇恨与绝望——她不由得怜悯他。也许他并没有读过西班牙文学。但他一定查检过许许多多关于它的书，这已远比大多数人做的多了。可她能做什么呢？她瞥了一眼自己那小小的一页笔记。……拆散长句。用分词代替 which。形容词要有变化。这里那里留出间隙与停顿。有时从更远处起笔。流浪汉小说（picaresque）是什么？这些话是在起初几页里怀着热忱写下的，句句像是灵感的启示，那时她还没发现那彻头彻尾的空无。如今它们只是些不值得做的改动；帮着维持一场骗局，还为此拿钱。……
+问题在于那里头根本什么也没有。倘若真有什么，读得这样用心，西班牙文学这么个古怪的题目，她总该拾得某种模糊的印象。可是在那一页页挤挤挨挨、尖峭刻薄的手迹里，她一无所获。没有一条事实，没有一点见解；只有拉伊特先生；一个像只空气球似的声音。……这讲座是个骗局。*他*这个人也是。他自己知道几分呢？想到那些听众，那几个脑子够快、跟得上他声音的人，等啊等啊，等来的只有一串串最高级的形容词，翻来覆去总还是那几个，直到宽大的讲堂变成一座监狱，那个桀骜不驯的黄灰色身影变成一个施刑者，他们的不耐与躁动化作仇恨与绝望——她不由得怜悯他。也许他并没有读过西班牙文学。但他一定查检过许许多多关于它的书，这已远比大多数人做的多了。可她能做什么呢？她瞥了一眼自己那小小的一页笔记。……拆散长句。用分词代替关系代词（which）。形容词要有变化。这里那里留出间隙与停顿。有时从更远处起笔。流浪汉小说（picaresque）是什么？这些话是在起初几页里怀着热忱写下的，句句像是灵感的启示，那时她还没发现那彻头彻尾的空无。如今它们只是些不值得做的改动；帮着维持一场骗局，还为此拿钱。……
 
 ===Original===
 Stopford Brooke … lecturing on Browning … blissful moonface with a fringe of white hair, talking and talking, like song and prayer and politics, the past and the present showing together, Browning at the centre of life and outside it all over the world, and seeing forward to the future. Perfect quotations, short and long, and the end with the long description of Pompilia … rising and spreading and ceasing, not ending … standing out alive in the midst of a world still shaped by the same truths going on and on. “A marvellous piece of analysis.” He had been waiting to say that to the other young man.
@@ -2773,7 +2920,7 @@ She was forgetting something important to the day; the little volume of stories 
 “Still you are gay. That is good. We will not allow philosophy; to darken; these most happy few moments.”
 
 ===Chinese===
-「您不用鱼吗？啊，可惜了。真的，它从九点半起就摆到现在了。」
+「您不用鱼吗？啊，可惜了。真的，它从八点半（half-nine）起就摆到现在了。」
 
 「*Asseyez-vous, mademoiselle*（请坐，小姐）。我觉得；早餐这个时辰；*迷人*。在这个时辰，人总是，或者说应该；快活。」
 
@@ -2797,7 +2944,7 @@ She was forgetting something important to the day; the little volume of stories 
 That was meant for Mr. Shatov! The pale sensitive features were quivering in control﻿ … her fury changed to joy as she leapt between them murmuring reflectively out across the table that she agreed, but had met many depressing coal-heavers and knew nothing about philosophers dull or otherwise. In the ensuing comfortable dead silence she wandered away marvelling at her eloquence.﻿ … *Cats* said that sort of thing, with disarming smiles. Was that what was called sarcasm? How fearfully funny. She had been sarcastic. To a Frenchman. Perhaps she had learned it from him. Mr. Shatov overtook her as she was getting on to a bus at the corner.
 
 ===Chinese===
-这句话是冲着沙托夫先生去的！那张苍白而敏感的脸正颤抖着强自克制……她的怒火化作欢喜，一跃跳到两人之间，若有所思地隔着桌子喃喃说出去：她同意，只是她也碰到过许多叫人丧气的运煤工，至于乏味的或不乏味的哲学家，她一无所知。在随之而来的那种舒坦的死寂里，她飘然走开，惊叹于自己的口才。……*猫儿*才说那种话，还带着化解敌意的微笑。这就是人们所说的讥讽么？可笑得吓人。她竟讥讽了人。还是对一位法国人。说不定还是跟他学的。她正要在街角上公交车时，沙托夫先生赶了上来。
+这句话是冲着沙托夫先生去的！那张苍白而敏感的脸正颤抖着强自克制……她的怒火化作欢喜，一跃跳到两人之间，若有所思地隔着桌子喃喃说出去：她同意，只是她也碰到过许多叫人丧气的运煤工，至于乏味的或不乏味的哲学家，她一无所知。在随之而来的那种舒坦的死寂里，她飘然走开，惊叹于自己的口才。……*猫儿*才说那种话，还带着化解敌意的微笑。这就是人们所说的讥讽么？可笑得吓人。她竟讥讽了人。还是对一位法国人。说不定还是跟他学的。她正要在街角上公共马车时，沙托夫先生赶了上来。
 
 ===Original===
 “You do not go walkingly?” he bellowed from the pavement. Poor little man; left there with his day and his loneliness till six o’clock.
@@ -2929,7 +3076,7 @@ Presently everything in her life existed only for the sake of the increasing bun
 But they would arrive suddenly in her mind, thrilling her into animation, lighting up some remote part of her consciousness from which would come pell-mell, emphatic and incoherently eloquent, statements to which she listened eagerly, Mr. Shatov, too, reduced to a strangely silenced listener, and dropping presently off along some single side issue, she would be driven back by the sheer pain of the effort of contraction, and would impatiently bring the sitting to an end and seek solitude. It was as if she were confronted by some deeper convinced self who did, unknown to her, take sides on things, both sides, with equal emphasis, impartially, but with a passion that left her in an enhancement of longing to discover the secret of its nature. For the rest of the evening this strange self seemed to hover about her, holding her in a serenity undisturbed by reflection.
 
 ===Chinese===
-可它们会突然降临到她心里，震颤得她焕发起身，点亮她意识的某个偏远角落；从那里会乱纷纷涌出一片斩钉截铁、雄辩而不相连贯的陈说，她热切地听着，沙托夫先生也沦为一个奇怪地哑了声的听众；而不久话头顺着某一条单一的旁枝滑落下去时，她便被那收拢之力纯粹的痛楚逼退回来，不耐烦地收束这场对谈，去寻独处。仿佛她面对着某个更深沉的、笃定的自我，它在她不知情时对诸事表态——两边都表，同样着力，不偏不倚——却怀着一种热情，那热情使她愈发渴望揭开它本性的秘密。那晚余下的时光，这奇怪的自我仿佛盘旋在她左右，把她持在一种不为思虑所扰的安宁里。
+可它们会突然降临到她心里，震颤得她精神焕发，点亮她意识的某个偏远角落；从那里会乱纷纷涌出一片斩钉截铁、雄辩而不相连贯的陈说，她热切地听着，沙托夫先生也沦为一个奇怪地哑了声的听众；而不久话头顺着某一条单一的旁枝滑落下去时，她便被那收拢之力纯粹的痛楚逼退回来，不耐烦地收束这场对谈，去寻独处。仿佛她面对着某个更深沉的、笃定的自我，它在她不知情时对诸事表态——两边都表，同样着力，不偏不倚——却怀着一种热情，那热情使她愈发渴望揭开它本性的秘密。那晚余下的时光，这奇怪的自我仿佛盘旋在她左右，把她持在一种不为思虑所扰的安宁里。
 
 ===Original===
 Sometimes the memory of her work would leap out when a conversation was flagging, and lift her as she sat inert, to a distance whence the dulled expiring thread showed suddenly glowing, looping forward into an endless bright pattern interminably animated by the changing lights of fresh inflowing thoughts. During the engrossing incidents of her day’s work she forgot them completely, but in every interval they were there; or not there; she had dreamed them.﻿ …
@@ -3173,7 +3320,7 @@ But she turned swiftly leading the way down a winding side path and demanding an
 ===Chinese===
 「在某种程度上我同意这是不可能的。人首先是他自己。但危险在于与同类隔绝。」
 
-「为什么是*危险*？人们肯降格相会。你是社会主义者么？你相信平庸多数的意见么？」
+「为什么是*危险*？人们相会时总要降格。你是社会主义者么？你相信平庸多数的意见么？」
 
 「为什么用这个形容词？为什么是平庸？不，我宁愿把自己称作一个信仰*族类*（the race）的人。」
 
@@ -3291,7 +3438,7 @@ On her way down the corridor she met a young man with a long neck above a low co
 “The progress of philosophy,” went the words, in letters of gold across the dark void “is by a series of systems; that of science by the constant addition of small facts to accumulated knowledge.” In the slight pause Miriam held back from the thoughts flying out in all directions round the glowing words, they would come again, if she could memorise the words from which they were born, coolly, registering the shape and length of the phrases and the leading terms. Before the voice began again she had read and reread many times; driving back an exciting intruder trying, from the depths of her mind to engage her on the subject of the time-expanding swiftness of thought.
 
 ===Chinese===
-「哲学的进展，」那些词句行进着，如金字横过黑暗的虚空，「在于一系列的体系；科学的进展，则在于往积累的知识上不断添加细小的事实。」在这小小的停顿里，米丽亚姆勒住自己，不去追随那些绕着发亮的词句向四面飞散的念头；它们还会回来的，只要她能把这些生出念头的词句冷冷地记牢，记下短语的形状与长短，还有那些关键词。
+「哲学的进展，」那些词句行进着，如金字横过黑暗的虚空，「在于一系列的体系；科学的进展，则在于往积累的知识上不断添加细小的事实。」在这小小的停顿里，米丽亚姆勒住自己，不去追随那些绕着发亮的词句向四面飞散的念头；它们还会回来的，只要她能把这些生出念头的词句冷冷地记牢，记下短语的形状与长短，还有那些关键词。在那声音再度响起之前，她已反复读了许多遍；击退一个令人兴奋的不速之客——那企图从她心灵深处引诱她去探讨『思维能扩展时间的迅疾』这一题目的念头。
 
 ===Original===
 “A system,” pursued the voice “very generally corrects the fallacy of the preceding system, and leans perhaps in the opposite direction.” She flushed warm beneath the pressure of her longing to remain cool﻿ ﻿… “Thus the movements of philosophic thought may be compared to the efforts of a drunken man to reach his home.” The blue eyes remained unaltered, while the large fresh face expanded with a smiling radiance. He was a darling. “He reels against the wall to his right and gains an impetus which sends him staggering to the left and so on; his progress being a series of zigzags. But in the end he gets home. And we may hope that philosophy will do the same, though the road seems at times unnecessarily broad.”
@@ -3717,7 +3864,7 @@ She could not remember whether she had first seen him rise or heard the deep ton
 “It is a dream, far-off. In England hardly even that.” There was a blankness before him. Unconscious of his youth, and his radiating charm, distilled from the modern world; Frenchman, Russian, philosophical German-brained, he sat there white-faced, an old old Jew, immeasurably old, cut off, alone with his conviction, facing the blank spaces of the future. Why could he not be content to be a European? She swayed, dragging at the knot. In his deeply saturated intelligence there still was a balance on the side from which he had declared to his father, that he was first a man; then a Jew. By the accidents of living, this might be cherished. The voices of the night cried out against the treachery. She glanced remorsefully across at him and recognised with a sharp pang of pity, in his own eyes, the well-known eyes wide open towards the darkness where she sat invisible, the look he had described﻿ ﻿… *wehmütig*; in spite of his sheltered happy prosperous youth it was there; he *belonged* to those millions whose sufferings he had revealed to her, a shadow lying forever across the bright unseeing confidence of Europe, hopeless. And now, at this moment, standing out from their midst the strange beautiful Old Testament figure in modern clothes; the fine beautifully moulded Hebrew head, so like his own.﻿ ﻿…
 
 ===Chinese===
-「那是一场梦，遥遥的。在英国，连梦都几乎算不上。」他面前是一片空白。他不知道自己的青春，不知道自己那份从现代世界里蒸馏出来、四下辐射的魅力；法国人、俄国人、德国哲学脑，他坐在那里，脸色苍白，一个老而又老的犹太人，无可计量的老，被隔绝，独自守着他的信念，面对着未来的空白地带。他为什么不能安于做一个欧洲人呢？她晃了一晃，拽着那个死结。在他那深深浸透的智识里，天平依然倾向他曾据以向父亲宣告的那一边：他先是人，然后才是犹太人。凭着生活的种种偶然，这一点或许还能珍护住。夜的各种声音呐喊着反对这背叛。她悔疚地瞥过他那边，带着一阵尖锐的怜惜，在他自己的眼睛里——那双朝她隐身坐着的黑暗睁大的、熟知的眼睛里——认出了他曾描述过的那种神情……*wehmütig*（德语：悒郁）；尽管他有荫庇、幸福而丰足的青春，它还是在那里；他*属于*那几百万人，属于他向她揭示过的那些苦难，一道永远横在明亮而不自知的欧洲信心上的阴影，无望。而此刻，从他们中间凸显出来的，是那个穿现代衣服的、奇异而美丽的《旧约》身影；那颗塑造精美的希伯来头颅，那么像他自己的。……
+「那是一场梦，遥遥的。在英国，连梦都几乎算不上。」他面前是一片空白。他不知道自己的青春，不知道自己那份从现代世界里蒸馏出来、四下辐射的魅力；法国人、俄国人、德国哲学脑，他坐在那里，脸色苍白，一个老而又老的犹太人，无可计量的老，被隔绝，独自守着他的信念，面对着未来的空白地带。他为什么不能安于做一个欧洲人呢？她晃了一晃，拽着那个死结。在他那深深浸透的智识里，天平依然倾向他曾据以向父亲宣告的那一边：他先是人，然后才是犹太人。凭着生活的种种偶然，这一点或许还能珍护住。夜的各种声音呐喊着反对这背叛。她悔疚地瞥过他那边，带着一阵尖锐的怜惜，在他自己的眼睛里——那双朝她隐身坐着的黑暗睁大的、熟知的眼睛里——认出了他曾描述过的那种神情……悒郁（*wehmütig*）；尽管他有荫庇、幸福而丰足的青春，它还是在那里；他*属于*那几百万人，属于他向她揭示过的那些苦难，一道永远横在明亮而不自知的欧洲信心上的阴影，无望。而此刻，从他们中间凸显出来的，是那个穿现代衣服的、奇异而美丽的《旧约》身影；那颗塑造精美的希伯来头颅，那么像他自己的。……
 
 ===Original===
 “But it *is* extraordinary; that just when everything is at its worst, this idea should have arisen.﻿ ﻿… It’s all very well for people to laugh at Micawber.”
@@ -3917,8 +4064,6 @@ She could not remember whether she had first seen him rise or heard the deep ton
 ===Chinese===
 「我才不管它叫什么名字。它是确定性。你*必须*从个体开始。我们又回到这儿了。」这段无法分享的谈话到了尽头。它的话已经成形，无形地候着，随时会消散，只等她独自一人，好把它们读到一块干净的底子上去。她若再待下去，它们就会不可挽回地消散。她起了身，匆匆向他道了晚安，忽然意识到那忙碌睡熟的一家人——这场宽绰从容的夜生活的友善守卫。他也有此意识，且心怀感激，小心翼翼地拣着路穿过大屋子的阴影，得了荫蔽、免于他的孤独，又被那句等候着的、无法传达的陈述无形地围拢——那陈述却仍把他撇在那样残忍的外面，指控他存心失明。
 
----
-
 ===Original===
 “Materialism,” scribbled Miriam eagerly, “has the recommendation of being a Monism, and therefore a more perfect explanation of the universe than a Dualism can be.﻿ ﻿… And Matter forms one great whole, persisting through many ages. Mind appears in the form of separate individuals, isolated from each other by Matter, and each ceasing, so far as observation goes, after a very few years. Also the changes which we can observe Mind to make in Matter are comparatively insignificant, while a very slight change in Matter will either destroy mind, or, at least, remove it from the only circumstances in which we can observe its existence. All these characteristics make matter appear much more powerful and important than mind.”
 
@@ -3959,7 +4104,7 @@ She could not remember whether she had first seen him rise or heard the deep ton
 “It still remains the belief to which most people tend on first leaving an unreflecting position. And many remain there. Science is a large element in our lives now, and if we try to make science serve as metaphysic, we get materialism. Nor is it to be wished﻿—even by idealists﻿—that materialism should become too weak. For idealism is seldom really vigorous except in those who have had a serious struggle with materialism.﻿ ﻿… It would be very difficult to disprove materialism, if we once accepted the reality of matter as a thing in itself. But, as we saw when considering dualism, such a reality of matter is untenable. And this conclusion is obviously more fatal to materialism than it was to dualism. And again, if materialism is true, all our thoughts are produced by purely material antecedents. These are quite blind, and are just as likely to produce falsehood as truth. We have thus no reason for believing any of our conclusions﻿—including the truth of materialism, which is therefore a self-contradictory hypothesis.”
 
 ===Chinese===
-「它仍然是大多数人初离不假思索的立场后倾向相信的东西。而许多人就停在那里。如今科学是我们生活中的一大成分，而如果我们试图让科学充任形而上学，我们得到的就是唯物主义。但唯物主义变得太弱，也并非可愿之事——哪怕对唯心主义者而言。——因为唯心主义很少真正旺盛，除了在那些与唯物主义认真搏斗过的人身上。……唯物主义会很难驳倒，倘若我们一旦接受物质作为自在之物的实在性。可是，正如我们考察二元论时看到的那样，物质的这样一种实在性是站不住的。而这个结论对唯物主义显然比对二元论更为致命。再者，倘若唯物主义为真，我们的一切思想便都由纯粹物质的前因产生。这些前因全然盲目，产生谬误与产生真理的可能性一样大。于是我们便没有理由相信我们的任何结论——包括唯物主义之真——因此它是一个自相矛盾的假设。」
+「它仍然是大多数人初离不假思索的立场后倾向相信的东西。而许多人就停在那里。如今科学是我们生活中的一大成分，而如果我们试图让科学充任形而上学，我们得到的就是唯物主义。但唯物主义变得太弱，也并非可愿之事——哪怕对唯心主义者而言——因为唯心主义很少真正旺盛，除了在那些与唯物主义认真搏斗过的人身上。……唯物主义会很难驳倒，倘若我们一旦接受物质作为自在之物的实在性。可是，正如我们考察二元论时看到的那样，物质的这样一种实在性是站不住的。而这个结论对唯物主义显然比对二元论更为致命。再者，倘若唯物主义为真，我们的一切思想便都由纯粹物质的前因产生。这些前因全然盲目，产生谬误与产生真理的可能性一样大。于是我们便没有理由相信我们的任何结论——包括唯物主义之真——因此它是一个自相矛盾的假设。」
 
 ===Original===
 “I find this too easily stated.”
@@ -4019,7 +4164,7 @@ Everybody was so *calm*. The calmness of insanity. Nobody quite all there. Yet i
 He drove home his question on a note of reproachful expostulation and sat down drawn together, with bent head and eye downcast, but listening intently with his serenely singing child’s brow. Miriam was instantly sorry that his words had got through, their naked definiteness changing the eloquent tone, sharpening it to a weapon, a borrowed weapon.
 
 ===Chinese===
-他把问题钉在一声责怨诘问的音调上，坐下时身子缩作一团，垂着头，眼望着地，却仍在凝神细听，凭着那片安详歌唱的孩子般的额头。
+他把问题钉在一声责怨诘问的音调上，坐下时身子缩作一团，垂着头，眼望着地，却仍在凝神细听，凭着那片安详歌唱的孩子般的额头。米丽亚姆立刻为他的话竟然传了过去感到遗憾，那赤裸裸的明确改变了雄辩的音调，把它磨成了一件武器，一件借来的武器。
 
 ===Original===
 “That’s it,” she breathed, hoping the lecturer’s answer would throw some light on the meaning of the fascinating phrase, floating before her, fresh from far-off philosophical battlefields, bright from centuries of contemplation, flashing out now, today, in Europe triumphantly, in desperate encounters. The lecturer was on his feet, gleaming towards their centre of the audience his recognition of the clean thrust.
@@ -4127,7 +4272,7 @@ His unconscious voice steadied her; as the darkness drove nearer bringing though
 
 ===Chinese===
 
-「不管怎样。最糟的是，我的雇主们为人好得吓人。可原则是同一个，那可怕的不公。碰巧在我动身之前，正当汉考克先生要启程度假，他为一本穆迪（Mudie）租书处的书还没读就被收了回去、单子上旁的书又一封不来而着恼，忽然用咕哝的口气对我说：『你可以替我照看着点儿我的穆迪租书处的书。』我简直气坏了。因为在我着手照看这些书以前——他从来没有托付过我，全然是我自己的主意——那简直是笔糊涂账。他们几个各人也照样开单子，至少碰上一本心想会喜欢的就记下来，然后把整张单子*送进去*，从不留个副本，自然把记过的忘个精光。于是我私下动手誊抄那些单子，书一到就逐本划掉，再把余下的单子一而再、再而三地送进去，直到*全部*到齐。我知道，一个明白人是不会动这样火的，只会乖乖地跑得更勤、看得更紧。可我受不了不公。这是原则问题。更糟的是，有些日子我自己一直借着读他的一本书，那是他的主意，自然好意得很。可这改变不了原则。在火车上，我看清了受雇人生全部的不公。无论他们怎样苦干，他们的生活不会改变，也不会轻松半分。他们最好的年华在忧惧中过着廉价贫寒的日子，到头来还指望他们对一笔养老金感激涕零，而通常连养老金也没有。我已经不过忧惧的日子了；也许因为我忘了怎样去拥有想象力。可原则就在这儿，于是我得出结论：天下的雇主，无论多么慷慨多么和气，都不配得到一星半点的特殊体谅。于是我回来了，也差不多就这么说了。我告诉他，往后他的穆迪租书处的书我一概不沾。那在我的职分之外。我还把火车上涌进头脑的种种一气说了，一整篇长长的陈词。关于不公。为了向他本人证明我的论点，我对他讲了诊所里加在我和其他雇员身上的种种不公；讲周末在乡间过罢、星期一一早就得从乡下赶到诊所头一个到班的可怕。*他们*用不着。他们扬帆驶向他们花费不赀的周末，连再见也不道一声，甚至连想也不想，凭我们的薪水，我们究竟腾不腾得出任何一种消遣。我说了这些，还说我反对把忙乱的星期一上午的一大段，花在安插他从乡间带回的一抱抱大束的鲜花上。那不是真话。我爱那些花，自己房里也总插得上几枝；可这有时*确实*是可怕的烦累，也归得进原则里去，末了我宣布，往后我只做诊所分内的事，任何零活杂差一概不承。」
+「不管怎样。最糟的是，我的雇主们为人好得吓人。可原则是同一个，那可怕的不公。碰巧在我动身之前，正当汉考克先生要启程度假，他为一本穆迪（Mudie）租书处的书还没读就被收了回去、单子上旁的书又一本不来而着恼，忽然用咕哝的口气对我说：『你可以替我照看着点儿我的穆迪租书处的书。』我简直气坏了。因为在我着手照看这些书以前——他从来没有托付过我，全然是我自己的主意——那简直是笔糊涂账。他们几个各人也照样开单子，至少碰上一本心想会喜欢的就记下来，然后把整张单子*送进去*，从不留个副本，自然把记过的忘个精光。于是我私下动手誊抄那些单子，书一到就逐本划掉，再把余下的单子一而再、再而三地送进去，直到*全部*到齐。我知道，一个明白人是不会动这样火的，只会乖乖地跑得更勤、看得更紧。可我受不了不公。这是原则问题。更糟的是，有些日子我自己一直借着读他的一本书，那是他的主意，自然好意得很。可这改变不了原则。在火车上，我看清了受雇人生全部的不公。无论他们怎样苦干，他们的生活不会改变，也不会轻松半分。他们最好的年华在忧惧中过着廉价贫寒的日子，到头来还指望他们对一笔养老金感激涕零，而通常连养老金也没有。我已经不过忧惧的日子了；也许因为我忘了怎样去拥有想象力。可原则就在这儿，于是我得出结论：天下的雇主，无论多么慷慨多么和气，都不配得到一星半点的特殊体谅。于是我回来了，也差不多就这么说了。我告诉他，往后他的穆迪租书处的书我一概不沾。那在我的职分之外。我还把火车上涌进头脑的种种一气说了，一整篇长长的陈词。关于不公。为了向他本人证明我的论点，我对他讲了诊所里加在我和其他雇员身上的种种不公；讲周末在乡间过罢、星期一一早就得从乡下赶到诊所头一个到班的可怕。*他们*用不着。他们扬帆驶向他们花费不赀的周末，连再见也不道一声，甚至连想也不想，凭我们的薪水，我们究竟腾不腾得出任何一种消遣。我说了这些，还说我反对把忙乱的星期一上午的一大段，花在安插他从乡间带回的一抱抱大束的鲜花上。那不是真话。我爱那些花，自己房里也总插得上几枝；可这有时*确实*是可怕的烦累，也归得进原则里去，末了我宣布，往后我只做诊所分内的事，任何零活杂差一概不承。」
 
 ===Original===
 
@@ -4304,8 +4449,6 @@ Then all her generalisations had been taken *personally*. … “Oh well,” s
 ===Chinese===
 
 「唉，跟你说句老实话，我看你在汉考克身上是使不出什么劲来的。」奥利太太那张愁苦的小脸附和着他的见解，而她那出人意料、突然的一抱，奥利先生那紧拧的一握，不只意味着他们和善的深沉经久，也意味着他们眼见她孤零无靠时痛楚的惶惑，意味着他们断定再无指望。这投下一道强光。要他收回成命会很难；也许全然不能；也许他早已聘定了另一位秘书。……可她发觉，自己并没有目送他们离去，手底下正一封封安稳地料理着信件，头脑一片空白，不多时，行将到来的那个周末的眉目，便在空白上浮现出来。
-
----
 
 ===Original===
 
@@ -4613,7 +4756,7 @@ They wandered silently, apart, along the golden-gleaming street. She listened, a
 
 傍晚，他立在街的尽头，沐在金色的光里，手里拈着一支玫瑰，通体明亮。有一刹那，沿着蔽荫的街朝那敞开的亮处走来，她不肯认他，也不肯认那玫瑰。他从哪个卖花女人的篮子里买了一支玫瑰，一个由他的心思提点出来的、得体的举动。可他那沉默的、倾诚到极处、孩子气到极处的呈献姿势，他那双男人的眼睛沉沉地注视着给她的玫瑰，扬起的眉宇间一副孩子气的哀恳，直抵她的心；而随着那支花渡到她手里，日光之金——那一道昼夜长年躺在每一件可见与可想之物的静谧时刻上的、变幻不定的魔光——终于真真切切落入她的掌握。那么，那*一直*就是爱，自始至终。爱*正是*万物的秘密。
 
-他们默默漫游，彼此隔开一段，沿着金光闪烁的街。她听着——在四围遥远的声响中间——听他们行走于其间的那个浩大空间的静默；在那里，种种声音从世界的谈论中悄然破入，替她开口，把她心中躺着的那些思绪带将出来，在阳光里生长、舒张。他们走过了公园，把它忘了，被裹进尤斯顿路那撒满尘土的窄狭里。可尘粒是金色的，她低垂的眼睛看得见——倘若抬起来——到处是玫瑰在空气里开放的微光；而他们的路太快地临近那熟惯的尽头时，他们折转，迈着缓慢的脚步，拐下一条小径，那巷子因人声而幽暗，黑黢黢的临街门面在她四周泛着金光，窄窄的一线天敞开成一浩片微笑的、空阔的蓝；她仍看见，就在前方，花朵的闪光，并在一口比旷野的空气更纯净的气息上，听见远处水声的明亮。
+他们默默漫游，彼此隔开一段，沿着金光闪烁的街。她听着——在四围遥远的声响中间——听他们行走于其间的那个浩大空间的静默；在那里，种种声音从世界的谈论中悄然破入，替她开口，把她心中躺着的那些思绪带将出来，在阳光里生长、舒张。他们走过了公园，把它忘了，被裹进尤斯顿路那撒满尘土的窄狭里。可尘粒是金色的，她低垂的眼睛看得见——倘若抬起来——到处是玫瑰在空气里开放的微光；而他们的路太快地临近那熟惯的尽头时，他们折转，迈着缓慢的脚步，拐下一条小径，那巷子因人声而幽暗，黑黢黢的临街门面在她四周泛着金光，窄窄的一线天敞开成一大片微笑的、空阔的蓝；她仍看见，就在前方，花朵的闪光，并在一口比旷野的空气更纯净的气息上，听见远处水声的明亮。
 
 ## XI / XI
 
@@ -4646,8 +4789,6 @@ The open scene, that seemed at once without her and within, beckoned and claimed
 
 ===Chinese===
 那开阔的景象，仿佛既在她外又在她内，招引着她，认领着她，永远延展，没有地平线，给她凝望的眼睛带来前方复前方、移动着扩展的视界，天与地被抛在后面，越过繁花铺展的平原，那里的光比日光更纯粹、更明亮。这便是前进的路径。可循着它走，她必须永远独自一人；在那把萦绕的景象驱走、藏到坚硬可见的地平线之外的生活喧嚣里，凭这些遥远孤独的女人们被记起的示意与微笑，她得到支撑。
-
----
 
 ===Original===
 Between them and their second week stood a promised visit to the Brooms; offering itself each time she surveyed it, under a different guise. But when, for their last evening together, he surprised her, so little did he ever seem to plan or reflect, with stall tickets for the opera she was overwhelmed by the swift regardless pressure of events. Opera, forever outside her means and forgotten, descending thus suddenly upon her without space for preparation of mind, would seem to be wasted. Not in such unseemly haste could she approach this crowning ornament of social life. She was speechless, too, before the revelation of his private ponderings. She knew he was indifferent, even to the theatre, and that he could not afford this tremendous outlay. His recklessness was selfless; a great planning for her utmost recreation. In her satisfaction he was to be content. Touched to the heart she tried to express her sense of all these things, much hampered by the dismayed anticipation of failure, on the great evening, to produce any satisfying response. She knew she would dislike opera; fat people, with huge voices, screaming against an orchestra, in the pretence of expressing emotions they had never felt. But he assured her that opera was very beautiful, Faust perhaps the most beautiful and charming of all, and drew her attention to the massed voices. To this idea she clung, in the interval, for enlightenment.
@@ -4813,7 +4954,7 @@ Suppose, said the innumerable voices of the road, as she wandered down it reliev
 Why did men not know? That was the strange thing. Why did they make their first impressions of women such as would sully everything that came after? That was the extraordinary thing about the average man and many men who were not average at all. Why?
 
 ===Chinese===
-男人们为什么不知道？这才是怪事。为什么他们留给女人的第一印象，竟是足以玷污此后一切的东西？这在寻常男人身上、也在许多绝不寻常的男人身上，都是非同寻常的事。为什么？
+男人们为什么不知道？这才是怪事。为什么他们对女人的最初印象，竟是足以玷污此后一切的东西？这在寻常男人身上、也在许多绝不寻常的男人身上，都是非同寻常的事。为什么？
 
 ===Original===
 The answer must be there if she could only get through to it. Some immovable answer. The wrong one perhaps, but sufficient to frame an irreversible judgment. There was an irreversible judgment at the heart of it all that would remain, even if further fuller truer reasons were reached later on. Anything that could take the life out of the sunlight was wrong. Every twist and turn of the many little side roads along which she made her way told her that. It was useless to try to run away from it. It remained, the only point of return from the wilderness of anger into which with every fresh attempt at thought, she was immediately flung. The more angry she grew the further she seemed to move from the possibility of finding and somehow expressing, in words that had not sounded in her mind before, the clue to her misery.
@@ -4837,7 +4978,7 @@ When at last he appeared, the sight of the familiar distinctive little figure pl
 “For pity’s sake don’t touch me,” she cried involuntarily and walked on, accompanied, examining her outcry. It was right. It had a secret *knowledge*. They rode in silence on tram and bus. Below them on the dimly-lit pavements people moved, shadows broken loose and scattered in the grey of night. Gaslit, talking faces succeeded each other under the street lamps; not one speaking its thoughts; no feeling expressed that went even as deep as the screening chatter of words in the mind. But presently all about her, as she sat poised for the length of the journey between the dead stillness within her and the noise of the silence without, a world most wonderful was dawning with strange irrelevance, forcing her attention to lift itself from the abyss of her fatigue. Look at us, the buildings seemed to say, sweeping by massed and various and whole, spangled with light. We are here. We, are the accomplished marvel. Buildings had always seemed marvellous; and in their moving, changing aspects an endless fascination, except in North London, where they huddled without distinction, defaced in feature and outline by a featureless blind occupancy. But tonight, it was North London that was revealing the marvel of the mere existence of a building. North Londoners were not under the spell; but it was there. Their buildings rising out of the earth where once there had been nothing, proclaimed it as they swept dreaming by, making roadways that were like long thoughts, meeting and crossing and going on and on, deep alleyways and little courts where always was a pool of light or darkness, pouring down from their secret communion with the sky a strange single reality upon the clothed and trooping multitude below. And all the strange unnoticed marvel of buildings and clothes, the even more marvellously strange unnoticed clothing of speech, all existing alone and independent outside the small existence of single lives and yet proclaiming them﻿ ﻿… an exclamation of wonder rose to her lips, and fell back checked, by the remembered occasion, to which for an instant she returned as a stranger seeing the two figures side by side chained in suspended explanations that would not set them free, and left her gazing again, surrendered, addressing herself with a deepening ease of heart to the endless friendly strength flowing from things unconsciously brought about. It brought a balm that lulled her almost to sleep, so that when at last their journey was at an end she found herself wordless and adrift in a tiresome pain, that must be removed only because it blotted out marvels.
 
 ===Chinese===
-「看在老天的份上别碰我，」她不由自主地喊出来，继续朝前走，有他陪着，一面检视自己这声喊。它是对的。它怀着一种秘密的*知道*。他们乘电车、乘公共汽车，一路无言。下方灯光昏暗的人行道上人们移动着，是挣脱开、散落在夜的灰色里的影子。煤气灯照亮的一张张说着话的脸在街灯下相继而过；没有一张说出它的思想；没有一种感情被表达出来，深到哪怕及得上心里那层起遮蔽作用的词语絮谈。可是不多时，在她四周——她为整段旅程端坐着，悬在她体内死一般的静寂与体外沉默的喧嚣之间——一个无比奇妙的世界正带着古怪的不相干破晓，迫使她的注意力从她疲惫的深渊里抬升起来。看我们呀，那些楼房仿佛在说，成群地、多样地、完整地掠过，缀满了灯光。我们在这里。我们，是修成了的奇迹。楼房一向显得奇妙；在它们移动变换的诸貌里有一种无尽的魅惑——除了在北伦敦，那里它们挤作一团，毫无分别，眉目轮廓都被一种无面目的盲目占用毁坏了。可是今晚，偏偏是北伦敦在揭示一幢楼房仅仅存在着这件奇事。北伦敦人不在咒力之下；可咒力就在那里。他们的楼房从一度空无一物的地面上立起来，一边宣告着这奇事，一边载着他们梦一般掠过，把马路修成一条条长长的思想，相遇、交叉、绵延不断，深深的巷道和小小的院落，那里总有一泓光或一泓暗，从楼房与天空秘密的交融里，把一种奇异的单一真实，倾泻到下方衣着包裹、成群结队的大众身上。而这一切奇异的、未被注意的奇迹——楼房与衣裳，还有那更加奇异得奇妙、同样未被注意的衣裳——言语——全都独自而独立地存在着，在一条条单独生命的微小存在之外，却又宣告着它们……一声惊奇的呼叹升到她唇边，又咽了回去，被记起的那个场合拦住；有一瞬她像个陌生人回到那场合里，看见那两个并肩的身影，锁在悬而不决的解说里，那解说并不放他们自由；然后留下她再度凝望，降服了，怀着越来越安心的一颗心，把自己交给那从无心成就的事物里流出来的无尽的友善力量。它带来一剂香膏，哄得她几乎睡着，以致旅程终于到头时，她发觉自己无言地漂在一种恼人的疼痛里——那疼之所以必须除去，只因它抹掉了奇迹。
+「看在老天的份上别碰我，」她不由自主地喊出来，继续朝前走，有他陪着，一面检视自己这声喊。它是对的。它怀着一种秘密的*知道*。他们乘电车、乘公共马车，一路无言。下方灯光昏暗的人行道上人们移动着，是挣脱开、散落在夜的灰色里的影子。煤气灯照亮的一张张说着话的脸在街灯下相继而过；没有一张说出它的思想；没有一种感情被表达出来，深到哪怕及得上心里那层起遮蔽作用的词语絮谈。可是不多时，在她四周——她为整段旅程端坐着，悬在她体内死一般的静寂与体外沉默的喧嚣之间——一个无比奇妙的世界正带着古怪的不相干破晓，迫使她的注意力从她疲惫的深渊里抬升起来。看我们呀，那些楼房仿佛在说，成群地、多样地、完整地掠过，缀满了灯光。我们在这里。我们，是修成了的奇迹。楼房一向显得奇妙；在它们移动变换的诸貌里有一种无尽的魅惑——除了在北伦敦，那里它们挤作一团，毫无分别，眉目轮廓都被一种无面目的盲目占用毁坏了。可是今晚，偏偏是北伦敦在揭示一幢楼房仅仅存在着这件奇事。北伦敦人不在咒力之下；可咒力就在那里。他们的楼房从一度空无一物的地面上立起来，一边宣告着这奇事，一边载着他们梦一般掠过，把马路修成一条条长长的思想，相遇、交叉、绵延不断，深深的巷道和小小的院落，那里总有一泓光或一泓暗，从楼房与天空秘密的交融里，把一种奇异的单一真实，倾泻到下方衣着包裹、成群结队的大众身上。而这一切奇异的、未被注意的奇迹——楼房与衣裳，还有那更加奇异得奇妙、同样未被注意的衣裳——言语——全都独自而独立地存在着，在一条条单独生命的微小存在之外，却又宣告着它们……一声惊奇的呼叹升到她唇边，又咽了回去，被记起的那个场合拦住；有一瞬她像个陌生人回到那场合里，看见那两个并肩的身影，锁在悬而不决的解说里，那解说并不放他们自由；然后留下她再度凝望，降服了，怀着越来越安心的一颗心，把自己交给那从无心成就的事物里流出来的无尽的友善力量。它带来一剂香膏，哄得她几乎睡着，以致旅程终于到头时，她发觉自己无言地漂在一种恼人的疼痛里——那疼之所以必须除去，只因它抹掉了奇迹。
 
 ===Original===
 He began at once, standing before her, relating in simple unbroken speech the story of his student days, without pleading or extenuation; waiting at the end for her judgment.
@@ -5239,7 +5380,7 @@ If only one could speak as quickly as one’s thoughts flashed, and several thou
 
 「因为他是伪君子。」
 
-「不。他或许如你所说，想的是一回事，说的是另一回事；可是很久很久以前，他得过一次点拨。那*正是*基督教。有些事情发生过。基督是头一个把女人看做个体的男人。」
+「不。他或许如你所说，想的是一回事，说的是另一回事；可是很久很久以前，他得过一次点拨。那*正是*基督教。有些事情发生过。基督是头一个把女人看作个体的男人。」
 
 ===Original===
 
@@ -5271,7 +5412,7 @@ If only one could speak as quickly as one’s thoughts flashed, and several thou
 
 「比德国的还要敌对？」
 
-「是另一种方式的敌对。她们在此地较少社交上的限制。可她们彻头彻尾是 terre-à-terre（只讲实际、毫无理想）。」
+「是另一种方式的敌对。她们在此地较少社交上的限制。可她们彻头彻尾只讲实际、毫无理想（terre-à-terre）。」
 
 ===Original===
 
@@ -5341,7 +5482,7 @@ The little leaves, seen from the doorstep, shone like bright enamel in the misty
 The door flew open revealing a tall resentfully handsome butler past whom she went confidently announcing her appointment, into an immense hall, its distances leading in every direction to doors, suggesting a variety of interiors beyond her experience. She was left standing. Someone who had come up the steps as the door opened, was being swiftly conveyed, a short squat polished wealthy old English Jew with curly grey hair and an eager busy plunging gait, across the hall to the centremost door. It opened on a murmur of voices and the light from within fell upon a table just outside, its surface crowded with gleaming top-hats. Some kind of men’s meeting was in progress. The woman was not in it. … Had she anticipated, before she married, what it would be, however she might fortify herself with scorn, to breathe always the atmosphere of the Jewish religious and social oblivion of women? Had she had any experience of Jewesses, their sultry conscious femineity, their dreadful acceptance of being admitted to synagogue on sufferance, crowded away upstairs in a stuffy gallery, while the men downstairs, bathed in light, draped in the symbolic shawl, thanked God aloud for making them men and not women? Had she thought what it must be to have always at her side a Jewish consciousness, unconscious of her actuality, believing in its own positive existence, seeing her as human only in her consecration to relationships?
 
 ===Chinese===
-门霍地开了，露出一个高个的、含着忿色的英俊管家；她自信地从他身边走过，报上自己的约会，走进一座巨大的厅堂，它的纵深朝着四面八方通向一道道门，暗示着种种超出她经验的室内天地。她被留在那儿站着。开门时上台阶来的某个人，正被匆匆引送着穿过厅堂，朝正中那道门去——一个矮壮敦实、油光水滑、富有的英国老犹太人，灰色鬈发，一副急切忙碌、一往直前的步态。那门开在一阵人语的低鸣上，里面的灯光落在门外近旁一张桌子上，桌面挤满了锃亮的大礼帽。某种男人们的聚会正在进行。那女子不在其中。……她婚前可曾料到，那会是什么滋味——无论她怎样用轻蔑把自己武装起来——永远呼吸道的是犹太人那种宗教与社交上对女人的遗忘？她可曾领教过犹太女子，她们那种湿热而自觉的女性气质，她们那可怕的接受：被勉强获准进入犹太会堂，塞到楼上间气闷人的楼廊里，而楼下的男人们浸在光里，披着象征性的祈祷披巾，高声感谢上帝使他们生为男人而非女人？她可曾想过，身边永远携着一种犹太意识会是什么滋味——那意识对她的实际存在浑然不觉，只信着自己确凿的存在，唯有在她献身于种种关系时，才把她看做一个人？
+门霍地开了，露出一个高个的、含着忿色的英俊管家；她自信地从他身边走过，报上自己的约会，走进一座巨大的厅堂，它的纵深朝着四面八方通向一道道门，暗示着种种超出她经验的室内天地。她被留在那儿站着。开门时上台阶来的某个人，正被匆匆引送着穿过厅堂，朝正中那道门去——一个矮壮敦实、油光水滑、富有的英国老犹太人，灰色鬈发，一副急切忙碌、一往直前的步态。那门开在一阵人语的低鸣上，里面的灯光落在门外近旁一张桌子上，桌面挤满了锃亮的大礼帽。某种男人们的聚会正在进行。那女子不在其中。……她婚前可曾料到，那会是什么滋味——无论她怎样用轻蔑把自己武装起来——永远呼吸到的是犹太人那种宗教与社交上对女人的遗忘？她可曾领教过犹太女子，她们那种湿热而自觉的女性气质，她们那可怕的接受：被勉强获准进入犹太会堂，塞到楼上一间闷人的楼廊里，而楼下的男人们浸在光里，披着象征性的祈祷披巾，高声感谢上帝使他们生为男人而非女人？她可曾想过，身边永远携着一种犹太意识会是什么滋味——那意识对她的实际存在浑然不觉，只信着自己确凿的存在，唯有在她献身于种种关系时，才把她看作一个人？
 
 ===Original===
 The returning butler ushered her unannounced through a doorway near at hand into a room that spread dimly about her in a twilight deepened by a single core of rosy light at the centre of the expanse.
@@ -5445,9 +5586,9 @@ The Queen, who is religious, puts love before religion, for woman. Her Protestan
 Mrs. Bergstein was amazed at his willingness. Envious… *I am a Jew, a “head” man incapable of “love.”… It is your eyes. I must see them always.… I know now what is meant by love.… I am even willing to renounce my Judaism.… Michael* to think and say that. I am crowned, for life; by a sacrifice I cannot accept. He must keep his Judaism.… You *must* marry me.… The discovery, flowing through the grey noisy street, of the secret of the “mastery” idea; that women can only be sure that a man is sure when—
 
 ===Chinese===
-那位女王，本自虔信宗教，却为了女人，把爱情置于宗教之前。她的新教。他只为上帝，她为他身上的上帝，出嫁时便可以改换自己的信条。天主教徒*不能*。而她还会把天主教徒称做拜偶像者。*她*才是拜偶像者；拜男人。
+那位女王，本自虔信宗教，却为了女人，把爱情置于宗教之前。她的新教。他只为上帝，她为他身上的上帝，出嫁时便可以改换自己的信条。天主教徒*不能*。而她还会把天主教徒称作拜偶像者。*她*才是拜偶像者；拜男人。
 
-贝格斯坦太太为他的甘愿感到惊异。羡慕……*我是个犹太人，一个「头脑」之人，不懂得「爱」。……是你的这双眼睛。我必须永远望着它们。……如今我知道了爱指的是什么。……我甚至甘愿舍弃我的犹太教。……迈克尔*，竟去想、去说这样的话。我被加冕了，以终身；以一场我无法领受的牺牲。他必须守住他的犹太教。……你*必须*嫁给我。……那发现，流过灰色喧闹的街道，是「主宰」这一观念的秘密——女人唯有当一个男人确信时，才能确信——
+贝格斯坦太太为他的甘愿感到惊异。羡慕……*我是个犹太人，一个「头脑」之人，不懂得「爱」。……是你的这双眼睛。我必须永远望着它们。……如今我知道了爱指的是什么。……我甚至甘愿舍弃我的犹太教。……迈克尔*，竟去想、去说这样的话。我被加冕了，以终身；以一场我无法领受的牺牲。他必须守住他的犹太教。……你*必须*嫁给我。……那发现，流过灰色喧闹的街道，是「主宰」这一观念的秘密——女人要确信一个男人是确信的，唯有当——
 
 ===Original===
 “There is then *no* common religious feeling between you?”
@@ -5457,7 +5598,7 @@ She had moved. The light fell upon her. She was about *forty*. She had come fort
 ===Chinese===
 「那么，你们之间*没有*共同的宗教感情？」
 
-她动过了。灯光落在她身上。她约莫*四十*岁。她这样迟才从她那成功的独立生活的秘密麻木里走出来，却没有找到她来寻的东西。在她周而复始的一天里，她仍旧独自一人。到了穿晚礼服的时辰，她戴上了一只沉甸甸的金手镯，丑陋，一副沉重丑陋的形状。她的脸枯瘦而扭曲；她面前横着一场迟来为母的磨难。这桩事，就这般粗俗地亵渎了她那份精致的忍耐。端庄的谴责，从她那转避开的眼睛里说了出来。她该说的已经说完，只盼着不要再有进一步的耗时光。
+她动过了。灯光落在她身上。她约莫*四十*岁。她这样迟才从她那成功的独立生活的秘密麻木里走出来，却没有找到她来寻的东西。在她周而复始的一天里，她仍旧独自一人。到了穿晚礼服的时辰，她戴上了一只沉甸甸的金手镯，丑陋，一副沉重丑陋的形状。她的脸枯瘦而扭曲；她面前横着一场迟来为母的磨难。这桩事，就这般粗俗地亵渎了她那份精致的忍耐。端庄的谴责，从她那转避开的眼睛里说了出来。她该说的已经说完，只盼着不要再进一步耗费时光。
 
 ===Original===
 Miriam made no sound. In the stillness that followed the blow she faced the horrible summary, stricken to her feet, her strength ebbing with her thoughts into the gathering swirling darkness. She waited for a moment. But Mrs. Bergstein made no sign. Imponderable, conscious only of the weight of her body about her holding her to the ground beneath her feet, she went away from the room and the house. In the lamplit darkness her feet carried her joyously forward into the freshness of the tree-filled air. The large square lying between her and the street where he was waiting seemed an immensity. She recovered within it the strange unfailing freedom of solitude in the sounding spaces of London and hurried on to be by his side generally expressive of her rejoicing. The world’s condemnation was out of sight behind her. But he would ask, and whatever she said, the whole problem would be there afresh, insoluble. He would never see that it had been confirmed, never admit anything contemptible in their association.… It was because there was no contempt in him that she was hurrying. But alone again with him, the troubled darkness behind her would return with its maddening influence. She was fleeing from it only towards its darkest centre.

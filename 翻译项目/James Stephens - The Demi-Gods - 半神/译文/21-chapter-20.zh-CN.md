@@ -12,7 +12,7 @@ At times Mac Cann got work to do﻿—to mend a kettle that had a little hole in
 他们继续着他们的旅程。
 更确切地说，是继续寻找吃食，因为那才是每天赶路的真正目的。
 就这样一天天走下来，几乎逢路便走，他们悠闲地浪过了崎岖而美丽的多尼戈尔，下到康诺特。他们在险峻的山坡上扎过营，在像开瓶钻似的一圈圈盘绕的深谷里安睡过，在喧闹大海边的康尼马拉穿行了好几个星期，靠鱼吃得丰足，随后又折向内陆平原，顺着弯弯曲曲的小路去了克里郡。
-有时麦克·坎恩也找得到活儿做﻿——补一补带了小孔的水壶，给锅安个把儿，让一只早就干不动活的桶再硬撑完最后的日子；他坐在尘土飞扬的路上、太阳地里干这些活，他要是不干，就由玛丽代劳，他在一旁挑剔地看着，向她、也向同伴们讲解补锅匠手艺的奥秘。
+有时麦克·坎恩也找得到活儿做——补一补带了小孔的水壶，给锅安个把儿，让一只早就干不动活的桶再硬撑完最后的日子；他坐在尘土飞扬的路上、太阳地里干这些活，他要是不干，就由玛丽代劳，他在一旁挑剔地看着，向她、也向同伴们讲解补锅匠手艺的奥秘。
 “这里头学问大着呢，”他常说，“全在手腕那一转上。”
 
 ===Original===
@@ -22,7 +22,7 @@ And sometimes he would nod contentedly at Mary and say:
 “There’s a girl with real hands on her that aren’t feet.”
 Hands represented to him whatever of praiseworthy might be spoken of by a man, but feet were in his opinion rightly covered, and ought not to be discovered except in minatory conversation. One ran on them! Well, it was a dog’s trade, or a donkey’s; but hands! he expanded to that subject, and could loose thereon a gale of praise that would blow all other conversation across the border.
 ===Chinese===
-他还有一套话，多半是冲着阿特说的，每当那小天使在一只生锈的锅上试试身手：
+他还有一套话，多半是冲着阿特说的，每当那智天使在一只生锈的锅上试试身手：
 “手上没真功夫，你永远当不成好补锅匠。把你的脚好好待在靴子里，用手指头干活。”
 有时他又会满意地朝玛丽点点头，说：
 “这丫头长在手上的可是真正的手，不是脚。”

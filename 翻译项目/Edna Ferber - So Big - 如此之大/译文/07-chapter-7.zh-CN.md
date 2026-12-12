@@ -178,7 +178,7 @@ Throughout the supper Selina had had thoughts which were so foolish and detached
 “Now I am married. I am Mrs. Pervus DeJong. That’s a pretty name. It would look quite distinguished on a calling card, very spidery and fine:
 
 ===Chinese===
-「如今我嫁人了。我是珀维斯·德容太太。这名字好听。印在名片上一定很气派，蛛丝一样的细花字：
+「如今我嫁人了。我是珀维斯·德容太太。这名字好听。印在名片上一定很气派，蛛丝一样的细花字：」
 
 ===Original===
 Mrs. Pervus DeJong

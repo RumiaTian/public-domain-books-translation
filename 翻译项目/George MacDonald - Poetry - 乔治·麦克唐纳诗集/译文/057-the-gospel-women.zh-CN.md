@@ -5,8 +5,6 @@
 
 ===Chinese===
 
-（组诗）
-
 ### I The Mother Mary / 一、母亲马利亚
 ===Original===
 
@@ -108,7 +106,7 @@ III
 
 ===Chinese===
 
-一
+I
 
 马利亚，那颗心是赐给你的，
 让婴儿的手来握住，
@@ -170,7 +168,7 @@ III
 你不久便会在你灵魂里寻见他，
 一次第二的、更圣洁的诞生。
 
-二
+II
 
 啊，他站在那里！老人们带着惊异的神色
 围住这孩子；
@@ -202,7 +200,7 @@ III
 我不奇怪母亲的心
 那时还不能明白。
 
-三
+III
 
 ===Original===
 
@@ -350,7 +348,7 @@ Enough for all amiss?
 虽然那时如同今日，并不多的人知道
 是谁把水变成了酒。
 
-四
+IV
 
 「他癫狂了！」惊惶中，
 他的母亲和兄弟们议论：
@@ -468,7 +466,7 @@ His life from hers he drew.
 却仍遵行了天父旨意的妇人，
 生了你，人子！
 
-五
+V
 
 人生最好的事物聚拢在终点，
 从门口照亮它；
@@ -509,6 +507,8 @@ His life from hers he drew.
 要使他重新归她；
 比他还是个小男孩、
 生命从她汲取的时候更属她。
+
+### II The Woman That Lifted Up Her Voice / 二、那个扬声呼喊的妇人
 
 ### II The Woman That Lifted Up Her Voice / 二、那个扬声呼喊的妇人
 ===Original===
@@ -565,7 +565,7 @@ We hear no more of her.
 她怎样领受了这句回答，我们错失了；
 此后再没有她的音讯。
 
-### III The Mother of Zebedee’s Children / 三、西庇太孩子的母亲
+### III The Mother of Zebedee’s Children / 三、西庇太儿子的母亲
 ===Original===
 
 She knelt, she bore a bold request,
@@ -635,7 +635,7 @@ God hath prepared it.
 她妇人的骄傲想站在近旁，
 分享他们那时的显赫！
 
-倘若在加利利山顶三个人中，
+倘若在各各他山顶三个人中，
 他们两个先后受难、垂死，
 她还会为顺遂的求告欢喜、
 觉得蒙垂听吗？
@@ -661,6 +661,8 @@ God hath prepared it.
 上帝已为他们预备了这座位。
 
 ### IV The Syrophenician Woman / 四、叙利腓尼基族的妇人
+
+### IV The Syrophenician Woman / 四、叙利腓尼基妇人
 ===Original===
 
 “Grant, Lord, her prayer, and let her go;
@@ -754,6 +756,8 @@ In fullness of her will!
 被挡回，仍旧祷告！
 他若能够，就必照她
 心愿的丰满成全她！
+
+### V The Widow of Nain / 五、拿因的寡妇
 
 ### V The Widow of Nain / 五、拿因的寡妇
 ===Original===
@@ -1278,7 +1282,9 @@ She has the Master found!
 她从前的生活古怪而凄凉，
 像一声沉闷的响动：
 啊，随它去吧——是好是坏——
-她已经寻见了主！
+她已经寻见了夫子！
+
+### XII Mary Magdalene / 十二、抹大拉的马利亚
 
 ### XII Mary Magdalene / 十二、抹大拉的马利亚
 ===Original===
@@ -1352,7 +1358,7 @@ Dwell’st with him in God’s heart!
 
 她刚刚睡去，又落入新的苦楚；
 黑夜比白昼更糟：
-地狱的狗越吠越响，
+阴间的狗越吠越响，
 为她的无助欢欣。
 
 群魔把她抛来掷去；
@@ -1367,7 +1373,7 @@ Dwell’st with him in God’s heart!
 
 你起来了：大地晴美，
 风凉爽；你自由了！
-这是地狱绝境的一场梦
+这是阴间绝境的一场梦
 正熔化在狂喜里？
 
 那人确实摸了你！神圣的眼睛
@@ -1540,7 +1546,7 @@ Oh, wash them clean again!
 他对她说：「妇人，那些
 控告你的人在哪里？」
 
-「没有人定你的罪吗？」「主啊，没有，」
+「没有人定你的罪吗？」「夫子，没有，」
 她浑身发抖地回答。
 「我也不定你的罪。去吧，
 从此不要再犯罪了。」
@@ -1559,6 +1565,8 @@ Oh, wash them clean again!
 以疼痛洁净我们的情欲；
 主啊，这双泥泞的脚本是你造的——
 哦，求你再把它洗净！
+
+### XIV Martha / 十四、马大
 
 ### XIV Martha / 十四、马大
 ===Original===
@@ -1646,7 +1654,7 @@ And with the dead man rise?
 同样安坐，同样静默地聪明！
 
 可她又抢先一步，用她的话
-去拦她主人的路，
+去拦她夫子的路，
 喊道：「主啊，他现在必是臭了，
 他已经死了四天了！」
 
@@ -1654,6 +1662,8 @@ And with the dead man rise?
 捆锁在他躺卧的地方！
 啊，她埋藏的至宝那时可曾听见，
 与死人一同复活过来？
+
+### XV Mary / 十五、马利亚
 
 ### XV Mary / 十五、马利亚
 ===Original===
@@ -1761,9 +1771,9 @@ For he had left the tomb.
 
 ===Chinese===
 
-一
+I
 
-她坐在主的脚前，
+她坐在夫子的脚前，
 一动不动地忙碌；
 她的耳、她的心、她整个的灵魂
 啜饮着喜悦的潮水。
@@ -1788,7 +1798,7 @@ For he had left the tomb.
 一个声音带着急躁的请求，
 打断了最神圣的教导。
 
-「主啊，」那声音说，「你不在意吗？
+「夫子，」那声音说，「你不在意吗？
 她任我一个人伺候。
 请叫她来搭把手。」
 而马利亚的眼睛依旧闪亮。
@@ -1818,7 +1828,7 @@ For he had left the tomb.
 哦耶稣，愿你以这活的声音，
 天天与我们交谈！
 
-二
+II
 
 如今活的话语不再倾入
 一只聆听的耳朵；
@@ -1844,7 +1854,7 @@ For he had left the tomb.
 
 约翰述说的却不一样：
 他当时在场，亲眼看见
-马利亚膏主的脚，
+马利亚膏夫子的脚，
 又用她的头发去擦。
 
 或许她既膏了他的头，
@@ -1861,6 +1871,8 @@ For he had left the tomb.
 抢在那真理之王的死刑之前；
 其余的妇女们都来迟了，
 因为他已经离开了坟墓。
+
+### XVI The Woman That Was a Sinner / 十六、那个有罪的女人
 
 ### XVI The Woman That Was a Sinner / 十六、那个有罪的女人
 ===Original===
@@ -1968,7 +1980,7 @@ Lord, make no difference!
 却也不再是被弃的人！
 
 她的双手和亲吻、香膏、眼泪，
-她拢起的擦发的发，
+她拢起的擦拭之发，
 她的爱、她的羞、她的盼、她的惧，
 融成一场罕见的敬拜。
 
@@ -2000,14 +2012,14 @@ Lord, make no difference!
 但哦，要欢喜，你们纯洁的姊妹们，
 你们几乎不懂她的处境——
 没有一种罪是没有药医的，
-没有一种消尽万罪的恩典！
+都有那消尽万罪的恩典！
 
 他没有把她的灵魂撇在阴间，
 撇在碎片中间的银鸽；
 他使她纯洁地站起，好叫她去告诉
 她的姊妹们怎样去爱！
 
-她把他献上了你们最好的爱所能献的一切！
+她向他献上了你们最好的爱所能献的一切！
 被藐视，被弃绝，忧伤——
 真的，从没有一个伟人
 受过他这样的敬奉！

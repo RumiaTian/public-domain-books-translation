@@ -26,13 +26,12 @@ There is nothing evil or degrading in believing oneself a teapot, but it argues 
 To Bailey, his strong-minded relative was a perpetual menace, a sort of perambulating yellow peril, and the fact that she often alluded to him as a worm consolidated his distaste for her.
 
 ===Chinese===
+
 不幸的是，崛起的一代除了棒球比分和星期天报纸上的美容小诀窍，似乎不打算细读任何东西，于是波特夫人的读者寥寥。事实上，正如她在难得的灰心时刻对自己说的那样，她唯一真正的门徒，是她的侄女露丝·班尼斯特（Ruth Bannister）——百万富翁约翰·班尼斯特（John Bannister）的女儿。她颇自豪地回想道，就在不久之前，她劝得露丝回绝了与巴兹尔·米尔班克（Basil Milbank）的婚事——这可不是小功一件：那是个仪表出众、各方面都堪称良配的年轻人。波特夫人对他仅有的不满是：他父亲到死都认定自己是一把茶壶。
 
 认定自己是一把茶壶，既不邪恶，也说不上堕落，只是多少证明思维过程不够精确；于是波特夫人对露丝使出浑身解数，教她回绝了巴兹尔。正是这一成功，头一回让她掂量出自己影响力之大。到如今，她已把露丝的前程看作一件她亲负其责的事——这一事实旁人个个看在眼里、恼在心头，尤其是露丝的哥哥贝利（Bailey）。他打量这位姑妈，那份又嫌恶又提防，活像一条野狗打量那个手里拎着铁皮罐、晃晃悠悠朝它踱来的男孩。
 
 在贝利眼里，这位个性强势的亲戚是一桩永久的威胁，一具行走着的黄祸；而她屡屡把他唤作一条虫子，更坐实了他对她的嫌恶。
-
----
 
 ===Original===
 Mrs. Porter released the clutch and set out on her drive. She rarely had a settled route for these outings of hers, preferring to zigzag about New York, livening up the great city at random. She always drove herself and, having, like a good suffragist, a contempt for male prohibitions, took an honest pleasure in exceeding a man-made speed limit.
@@ -406,13 +405,14 @@ A grateful smile irradiated George’s face.
 “This isn’t your lucky day, George,” said Kirk. “Well, I guess I’ll phone to the doctor.”
 
 ===Chinese===
+
 「这人看来是个十足的呆子，」波特夫人猛地转向柯克，「我问他体力衰颓可该归咎于啤酒，他却答非所问。」
 
 「我想他以为您是请他喝一杯呢，」柯克进言道，「其实，受了这么一吓，来点儿白兰地于他无害。」
 
 「万万不可。那是最糟不过的东西。」
 
-「你今天不走红，乔治，」柯克说，「好吧，我看我得给大夫挂个电话。」
+「你今天不走运，乔治，」柯克说，「好吧，我看我得给大夫挂个电话。」
 
 ===Original===
 “Quite unnecessary.”
@@ -798,6 +798,7 @@ The doctor looked from one to the other.
 “You bet it isn’t,” said Kirk. “Mrs. Porter just looked in for a family chat and a glimpse of my pictures. You’ll find George in bed, first floor on the left upstairs, and a very remarkable sight he is. He is wearing red hair with purple pyjamas. Why go abroad when you have not yet seen the wonders of your native land?”
 
 ===Chinese===
+
 「没有岔子，」波特夫人说。医生吃惊地霍然转身。画室里光线昏暗，他先前没有察觉她在场。「温菲尔德先生的仆人膝盖受了极轻微的伤。他实际上毫发无恙。我做过一次彻底的检查。」
 
 医生的目光在两人之间来回逡巡。
@@ -805,8 +806,6 @@ The doctor looked from one to the other.
 「这病人另有人接手了？」他问。
 
 「哪儿的话，」柯克说，「波特夫人只是顺路进来小叙、瞧瞧我的画。乔治在楼上左手第一间的床上躺着呢，那可是难得一见的奇观。他红头发配紫睡衣。连本国的奇观都还没看遍，何必出国去？」
-
----
 
 ===Original===
 That night Lora Delane Porter wrote in the diary which, with that magnificent freedom from human weakness that marked every aspect of her life, she kept all the year round instead of only during the first week in January.

@@ -18,7 +18,7 @@ An’ dallied with the quicksands of the Grande;
 我骑过尥蹶子的烈马，骑到天都翻到了脚底下；
 这地方的每一片荒漠我都领教过；
 我灌过XX牌威士忌，灌得两眼都快看不见，
-还在格兰德河（the Grande）的流沙里打过转；
+还在里奥格兰德河（the Grande）的流沙里打过转；
 
 ===Original===
 I’ve argued with the marshals of a half a dozen burgs;
@@ -40,4 +40,4 @@ Anonymous.
 我一把揪过军骡的尾巴；
 可我从来没气到喷鼻息、摆谱发这么大的火，
 除了这回——你竟然起身递给我一杯姜汁汽水。
-无名氏（Anonymous）
+佚名。

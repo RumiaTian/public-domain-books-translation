@@ -14,9 +14,9 @@ The stranger placed a card upon the counter, with an apologetic gesture. “I’
 ===Chinese===
 科尔本先生之死紧随托维先生之后而来，在普雷德街及其左近一带引起了不小的轰动。不妨说，疑云就弥漫在空气里，凡是众所周知与两位死者中任何一位过从甚密的人，都会招来旁人的侧目，等他们一转身，便成了窃窃私议的话题。倒不是说这股飘忽的疑心真的落在了哪个具体人的头上。只是普雷德街的人们心头隐隐生出一层不安：这里接连上演了两场莫名其妙的人命案子，足见街上正窝藏着一个杀人凶手。
 
-卢德格罗夫先生访过萨福克郡之后的那个星期三上午，一个男人走进他的铺子，在柜台上叩了几下。听到召唤，草药师从里屋出来，照他的习惯，先神情凝重地打量了一眼来客。他面前是个颇为年轻的男人，衣着一尘不染，当即带着询问的神色朝他转过身来。「您是卢德格罗夫先生？」他说。
+卢德格罗夫先生访过萨福克郡之后的那个星期三上午，一个男人走进他的铺子，在柜台上叩了几下。听到召唤，草药商从里屋出来，照他的习惯，先神情凝重地打量了一眼来客。他面前是个颇为年轻的男人，衣着一尘不染，当即带着询问的神色朝他转过身来。「您是卢德格罗夫先生？」他说。
 
-草药师躬了躬身。「正是在下，」他答道，「有什么可以效劳的吗？」
+草药商躬了躬身。「正是在下，」他答道，「有什么可以效劳的吗？」
 
 来客带着一分歉意的手势，把一张名片放在柜台上。「我是F分区的刑侦探长怀兰，」他说，「您若能拨冗几分钟，我将不胜感激。实在抱歉，不得不在营业时间前来打扰。」
 
@@ -92,7 +92,7 @@ Inspector Whyland shrugged his shoulders. “In spite of appearances I am inclin
 ===Chinese===
 怀兰探长耸了耸肩。「尽管表象如此，我还是倾向于相信他，」他疲惫地答道，「恕我直言，卢德格罗夫先生，我如今全然没了头绪。您知道，科尔本先生一案的验尸审讯上，陪审团裁决存疑，可我以为，他是被人蓄意谋杀的，这一点几乎无可怀疑。自杀可以排除——谁也不会费这么周章的手段去寻死。而种种情形又太蹊跷，不像出于意外，这就又回到科珀多克先生和他那套编号筹码的离奇说法上来了。这件事您怎么看，卢德格罗夫先生？」
 
-「看不出多少名堂，虽然自打听说这事，我也着实琢磨了好一阵，」草药师答道。「当然，也有这种可能：科尔本先生收到的那一枚——您必定见到过——与他的死毫无干系；而科珀多克先生和托维太太两人的想象力凑在一处，把头一枚演绎自某件同样无害的东西。据我了解，托维太太是唯一自称见过它的人。」
+「看不出多少名堂，虽然自打听说这事，我也着实琢磨了好一阵，」草药商答道。「当然，也有这种可能：科尔本先生收到的那一枚——您必定见到过——与他的死毫无干系；而科珀多克先生和托维太太两人的想象力凑在一处，把头一枚演绎自某件同样无害的东西。据我了解，托维太太是唯一自称见过它的人。」
 
 「可她前后的说法出奇地一致，」探长说，「我上门见过她，尽量委婉地把话头引到那上头。她讲述那件事用的字眼，跟科珀多克先生所说的几乎分毫不差，还补充说她丈夫没把这事放在心上，连筹码带信封一股脑儿扔进了火里。她女儿艾维当时不在场。然而，倘若对寄送这些编号筹码一事作那最明白不过的推论，谁能有什么动机去谋杀两个安分守己的老年店主——他们彼此显然素不相识——更何谈事先还给他们警告？这只会给这桩离奇的案子再添一个难题。」
 
@@ -130,9 +130,9 @@ The curtain was furtively drawn aside, and Mr. Copperdock came in, a look of de
 ===Chinese===
 探长面带笑容从椅子上起身。「警察的信条是从不认输，」他说，「承蒙您的殷勤相待，我不胜感激，卢德格罗夫先生。往后您若听到任何可能与本案有所关联的事，可否派人去叫我一声？」
 
-草药师欣然应允，怀兰探长便告辞而去。他走后还不到五分钟，已回到里屋的卢德格罗夫先生就听见铺子里响起科珀多克先生的声音。
+草药商欣然应允，怀兰探长便告辞而去。他走后还不到五分钟，已回到里屋的卢德格罗夫先生就听见铺子里响起科珀多克先生的声音。
 
-「请进，科珀多克先生，」草药师和蔼地招呼道。
+「请进，科珀多克先生，」草药商和蔼地招呼道。
 
 门帘被鬼鬼祟祟地掀开，科珀多克先生走了进来，满脸深深的焦虑。「方才在这儿的，是怀兰探长吧？」他问道。
 
@@ -168,7 +168,7 @@ His arrangements thus made, the herbalist closed his shop at noon on Saturday, a
 
 「我完全明白，」卢德格罗夫先生说着，脸上没有一丝笑意。「我明天 1 点 30 分从滑铁卢出发，星期一上午十点之前回到那个车站。若库珀太太在那之前收拾完了，她会把钥匙给您送回来。」
 
-诸事安排妥当，草药师星期六正午关了铺子，带上他出门必带的手提箱，乘地铁去滑铁卢车站。到了沃金厄姆，他雇了辆汽车，载他去潘德沃思的「十字钥匙」旅店。抵达时已过三点，他定下房间，在登记簿上写下姓名住址，又交代好七点半给他备一份晚饭，随即又出了门，肩上挎着背囊，手里拿着一张地形测量图。
+诸事安排妥当，草药商星期六正午关了铺子，带上他出门必带的手提箱，乘地铁去滑铁卢车站。到了沃金厄姆，他雇了辆汽车，载他去潘德沃思的「十字钥匙」旅店。抵达时已过三点，他定下房间，在登记簿上写下姓名住址，又交代好七点半给他备一份晚饭，随即又出了门，肩上挎着背囊，手里拿着一张地形测量图。
 
 ===Original===
 It was after seven when he returned, his boots covered with mud, and his haversack bulging with a miscellaneous collection of plants. A fine drizzle had come on during the afternoon, and he was very wet. But trifles like these never dampened his spirits, and he made remarkable headway with the cold beef and pickles produced for his delectation. His meal over, he made his way to the smoking-room fire, and, spreading a newspaper on the table, began to examine the contents of his haversack.
@@ -236,7 +236,7 @@ And the landlord, nodding his head with an air of superlative wisdom, disappeare
 
 店主越谈越起劲，又发觉卢德格罗夫先生是位顶好的听众，于是一套理论接着一套理论，一套比一套离奇。直到时钟指向打烊的时辰，他才从椅子上起身，那副不情愿明明白白写在脸上。「您记住我的话，这案子表面底下的文章多着呢，」他俯身向着桌子，阴沉沉地说，「我老爸——这店从前是他开的——常说，凡是您想不明白的事，里头准有个娘们儿。您瞧瞧报上每个礼拜登的那些事儿。这两个被害的可怜家伙，您怎么知道不是在追同一个女人？她要是嫁了人，她男人还说不清他们为什么被杀吗？您回伦敦以后好好想想吧，先生。」
 
-店主带着无上睿智的神气点了点头，便朝店堂酒厅那头去了。等他再回来时，卢德格罗夫先生已经收拾好东西，回房睡觉去了。
+店主带着无上睿智的神气点了点头，便朝散座酒室那头去了。等他再回来时，卢德格罗夫先生已经收拾好东西，回房睡觉去了。
 
 ===Original===
 By the following morning the rain had ceased, and Mr. Ludgrove was enabled to pursue his explorations in comfort. He went out directly after breakfast and returned to the Inn in time for lunch. In the afternoon he followed a different direction, arriving back shortly after dark. When he repaired to the smoking-room after supper, he found that his fame as a personal acquaintance of the murdered men had preceded him. Mr. Ludgrove was before all things a student of human nature, and he seemed almost to enjoy taking part with the leading men of Penderworth in an interminable discussion of the unsolved crimes. Perhaps he reflected that the looker-on sees most of the game, and that these men, viewing the circumstances from a distance, might have hit upon some point in the evidence which had escaped the observers on the spot.

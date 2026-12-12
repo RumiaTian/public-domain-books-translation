@@ -151,7 +151,6 @@ When he spoke again it was on the subject of street-paving defects in New York C
 露丝咬紧了牙关。她觉得自己像挨了一记闷拳。
 等他再开口时，谈的已是纽约市街道铺装的种种缺陷。
 
----
 ===Original===
 
 It was true, as Ruth had said, that they did not dine with the Baileys every night, but that seemed to Kirk, as the days went on, the one and only bright spot in the new state of affairs. He could not bring himself to treat life with a philosophical resignation. His was not open revolt. He was outwardly docile, but inwardly he rebelled furiously.

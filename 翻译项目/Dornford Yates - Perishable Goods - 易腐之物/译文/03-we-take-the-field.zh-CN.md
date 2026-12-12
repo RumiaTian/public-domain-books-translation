@@ -180,8 +180,6 @@ This was Poganec: and I well remember remarking how fantastic a picture it made,
 
 这便是波加内克了：我清楚地记得自己当时惊叹，这景象是何等奇幻的一幅图画——月光遍洒于它四周，所有窗户都敞着，间间屋里灯烛荧然。
 
----
-
 ===Original===
 It was, I suppose, ten minutes before Mansel came to a window upon the first floor.
 
@@ -268,7 +266,7 @@ His cousin looked away.
 
 「你们没有收到索钱的勒索？」
 
-他那位堂兄把目光移开了。
+他那位表亲把目光移开了。
 
 「没有，」他轻声说。「钱我已备好了：这是我能做到的全部。」他伸出一只发颤的手。「那口五斗柜里放着五千镑票子的钞票。他们只消来开口。可他们——他们不来。」
 
@@ -338,11 +336,11 @@ The other shook his head.
 ===Chinese===
 「因为我需要一双放开的手。若是战斗与杀戮帮得上忙，这两样我都决意去干：可若每撞一扇门都得先去申请一张拘票，那我便一样也干不成。我们是六个带武器的人：我们知道如何协同行事；也不怕露天宿在雨里。把警察叫来，我们便全无用武之地了。」
 
-「说得是，」他的堂兄点头道。「警察帮不上忙。」他向后躺下，阖上眼。「可他们既不为钱而来，你们也一样无能为力。」
+「说得是，」他的表亲点头道。「警察帮不上忙。」他向后躺下，阖上眼。「可他们既不为钱而来，你们也一样无能为力。」
 
 「我知道他们就是为钱而来，」曼塞尔说。
 
-「面对事实吧，」他的堂兄说。「她被掳走至今七十个钟头，勒索无一字。面对事实吧，约拿：等你看清了它们的全貌，再回来劝我打消把脸冲着墙等死的念头。」
+「面对事实吧，」他的表亲说。「她被掳走至今七十个钟头，勒索无一字。面对事实吧，约拿：等你看清了它们的全貌，再回来劝我打消把脸冲着墙等死的念头。」
 
 ===Original===
 There was a dreadful silence, broken only by Daphne’s sobs.
@@ -370,7 +368,7 @@ Major Pleydell was speaking.
 “If they don’t make a demand, he’ll lose his mind. He hasn’t slept since she went. His hair was grey on Tuesday, and yesterday it was white. If they’d only hold her to ransom, he wouldn’t care. If they asked a million, he wouldn’t care a damn. We might not be able to pay it, but he’d know she was safe and sound. But when the hours go by and there’s no demand﻿—”
 
 ===Chinese===
-对他的堂兄隐瞒实情，无异于扣住清水不给垂死之人：可他又怎能承认，对方提出奉还夫人的对象是他，*而不是她的丈夫*？任他怎样解释，这一事实都必在最沉稳的心里搅起疑云：对他堂兄眼下那种心境的人，这分明是毒药。
+对他的表亲隐瞒实情，无异于扣住清水不给垂死之人：可他又怎能承认，对方提出奉还夫人的对象是他，*而不是她的丈夫*？任他怎样解释，这一事实都必在最沉稳的心里搅起疑云：对他表亲眼下那种心境的人，这分明是毒药。
 
 普莱德尔少校又说话了。
 
@@ -406,7 +404,7 @@ The box was a doll’s-house business, cut out of the gatepost itself, with a sl
 ===Chinese===
 前门还敞着，我们一窝蜂冲出了门厅。
 
-曼塞尔喊汉伯里和我带上工具和一支手电，顾不得自己的跛行——他一条腿落了大战时的枪伤——沿车道把他堂兄远远甩在了身后。
+曼塞尔喊汉伯里和我带上工具和一支手电，顾不得自己的跛行——他一条腿落了大战时的枪伤——沿车道把他表亲远远甩在了身后。
 
 他难得做出令我无从索解的举动：可这一回我懵住了，因为我和他一样清楚，门上的信箱必定空空如也。然而不容细想，汉伯里已带着工具去了，我便从口袋里摸出一支手电，跟在他身后跑。
 
@@ -462,8 +460,6 @@ Ten minutes later he returned, to say that the latter was asleep.
 
 十分钟后他回来说，后者已经睡下了。
 
----
-
 ===Original===
 A brief council was held the next morning at a quarter to twelve, and the moment I entered the bedroom I saw with half an eye that the patient was a new man. He spoke with eagerness, and the grey look was out of his face. His sister sat beside him, with shining eyes.
 
@@ -474,7 +470,7 @@ All were agreed that the sum demanded was fantastic and that the letter be ignor
 “I thought that was coming,” he said. “You were ever a dark horse, Jonah, and dark horses train alone. But tell me where I can find you and send me word when you can.”
 
 ===Chinese===
-第二天上午十一点一刻，开了一个简短的会议；我一进寝室便一眼看出，病人已判若两人。他说话急切，脸上的灰败褪尽了。他妹妹坐在旁边，双眼发亮。
+第二天上午十一点三刻，开了一个简短的会议；我一进寝室便一眼看出，病人已判若两人。他说话急切，脸上的灰败褪尽了。他妹妹坐在旁边，双眼发亮。
 
 没有争执，事事都依了我们的主张。
 

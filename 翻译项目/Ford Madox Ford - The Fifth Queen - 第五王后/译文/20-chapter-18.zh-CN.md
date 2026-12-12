@@ -234,7 +234,7 @@ Katharine fought a battle within herself. Here was treason to the King﻿—but 
 “上帝助我，”凯瑟琳喊道。
 “好哇，愿上帝助你，”她的女主人嘲弄道。“前两夜你发誓做我的人，不做任何别的男人的人。瞧瞧，这就着慌了。细想想吧。”
 她把那支白羽毛笔蘸进牛奶，开始在一张大纸上书写，头侧倾着，好辨出那汁液的反光。
-凯瑟琳在心里打了一场仗。这是对国王的谋逆——但这在她算不得什么。然而，国王是一位父亲，她要使他回到这女儿身边；而谋逆者是一个女儿，她发誓服侍她，也应承过要把她带回这父亲身边。那么，她若递送这封信。……”
+凯瑟琳在心里打了一场仗。这是对国王的谋逆——但这在她算不得什么。然而，国王是一位父亲，她要使他回到这女儿身边；而谋逆者是一个女儿，她发誓服侍她，也应承过要把她带回这父亲身边。那么，她若递送这封信。……
 
 ===Original===
 “Tell me,” she asked of the intent figure above the paper, “when, if ever, this plot shall burst?”
@@ -270,5 +270,5 @@ Katharine made no answer and her mistress spoke on.
 “Take now this paper ball, give it to thy maid Margot, bid thy maid Margot bear it to her brother Ned.” Her brother Ned should place it in his sleeve and walk with it to Herring Lane at Hampton. There, over against the house of the Sieur Chapuys, who was the Emperor’s ambassador to this Christian nation﻿—over against that house there was a cookshop to which resorted the servants of the ambassador. Passing it by, Katharine’s maid’s brother should thrust his hand in at the door and cry “a pox on all stinking Kaiserliks and Papists,”﻿—and he should cast the paper at that cook’s head. Then out would come master cook to his door and claim reparation. And for reparation Margot’s brother Ned should buy such viands as the cook should offer him. These viands he was to bring, as a good brother should, to his hungry sister, and these viands his sister should take to her room﻿—which was Katharine’s room. “And, of an evening,” she finished, “I shall come to thy room to commune with thee of the writers that be dead and yet beloved. Hast thou the lesson by heart? I will say it again.”
 
 ===Chinese===
-“现在拿上这团纸，交给你的侍女玛戈，叫你的侍女玛戈送到她弟弟内德手上。”她弟弟内德要把它塞进袖筒，带着它走到汉普顿的鲱鱼巷。在那里，正对着皇帝驻这个基督教国度的使节查普伊斯先生的宅子——正对着那宅子有一家小饭铺，大使的仆役们常去那里。路过那铺子时，凯瑟琳侍女的弟弟要把手从门口探进去，喊一声‘发臭的帝党崽子和教皇派统统遭瘟’——同时把那团纸朝厨子的脑袋掷去。掌勺师傅便会出到门口讨个赔偿。作为赔偿，玛戈的弟弟内德便要买下那厨子肯供应的各色吃食。这些吃食，他做一个好弟弟该做的，带给饿着的姐姐；这些吃食，姐姐便带进自己房里——那正是凯瑟琳的房间。“到了晚上，”她收尾道，“我会到你房里来，同你谈谈那些作古已久却仍受爱戴的作家。这门功课你记熟了没有？我再讲一遍。”
+“现在拿上这团纸，交给你的侍女玛戈，叫你的侍女玛戈送到她弟弟内德手上。”她弟弟内德要把它塞进袖筒，带着它走到汉普顿的鲱鱼巷。在那里，正对着皇帝驻这个基督教国度的使节查普伊斯先生的宅子——正对着那宅子有一家小饭铺，大使的仆役们常去那里。路过那铺子时，凯瑟琳侍女的弟弟要把手从门口探进去，喊一声“发臭的帝党崽子和教皇派统统遭瘟”——同时把那团纸朝厨子的脑袋掷去。掌勺师傅便会出到门口讨个赔偿。作为赔偿，玛戈的弟弟内德便要买下那厨子肯供应的各色吃食。这些吃食，他做一个好弟弟该做的，带给饿着的姐姐；这些吃食，姐姐便带进自己房里——那正是凯瑟琳的房间。“到了晚上，”她收尾道，“我会到你房里来，同你谈谈那些作古已久却仍受爱戴的作家。这门功课你记熟了没有？我再讲一遍。”
 

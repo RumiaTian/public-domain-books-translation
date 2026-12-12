@@ -114,9 +114,7 @@ My father glanced at my mother as he said this, and she returned his look in a w
 “That night I remember well. I lay in bed wondering whether I might venture to say a word, or even to give a hint to your mother that there was a word that pined to be said if it might. All at once I heard a whine of the wind in the old chimney. How well I knew that whine! For my kind aunt had taken the trouble to find out from me what room I had occupied as a boy, and, by the third night I spent there, she had got it ready for me. I jumped out of bed, and found that the snow was falling fast and thick. I jumped into bed again, and began wondering what my uncle would do if the port did not arrive. And then I thought that, if the snow went on falling as it did, and if the wind rose any higher, it might turn out that the roads through the hilly part of Yorkshire in which Culverwood lay, might very well be blocked up.
 
 ===Chinese===
-"那一夜我记得清清楚楚。我躺在床上，心里反复斟酌：我是否可以壮起胆子说上一句话，哪怕只是向你们母亲稍作暗示——暗示有那么一句话，正苦苦盼着被允许说出口。忽然间，我听见老烟囱里传来一阵风的呜咽。那呜咽我是多么熟悉！因为我那位好心的伯母，特意费了心思向我问明，我孩提时住的是哪一间屋子，到我住在那里的第三个晚上，她便已把它为我收拾停当了。我跳下床，发觉雪正下得又急又密。我又跳回床上，开始琢磨：要是波特酒送不到，伯父可怎么办。继而我又想，倘若雪照这样一直下下去，风势再大一些，那么卡尔弗伍德所在的约克郡（Yorkshire）那一片山路，就很有可能被堵得严严实实。
-
-> "北风呼呼刮，\n 雪花将要下，\n 伯父到时怎么办呀，可怜的人？\n 他会奔走去寻波特，\n 可波特也快断了，\n 到头来只能喝太多的清水，可怜的人！"
+"那一夜我记得清清楚楚。我躺在床上，心里反复斟酌：我是否可以壮起胆子说上一句话，哪怕只是向你们母亲稍作暗示——暗示有那么一句话，正苦苦盼着被允许说出口。忽然间，我听见老烟囱里传来一阵风的呜咽。那呜咽我是多么熟悉！因为我那位好心的伯母，特意费了心思向我问明，我孩提时住的是哪一间屋子，到我住在那里的第三个晚上，她便已把它为我收拾停当了。我跳下床，发觉雪正下得又急又密。我又跳回床上，开始琢磨：要是波特酒送不到，伯父可怎么办。继而我又想，倘若雪照这样一直下下去，风势再大一些，那么卡尔弗伍德所在的约克郡（Yorkshire）那一片山路，就很有可能被堵得严严实实："北风呼呼刮，雪花将要下，伯父到时怎么办呀，可怜的人？他会奔走去寻波特，可波特也快断了，到头来只能喝太多的清水，可怜的人！"
 
 ===Original===
 “With the influences of the chamber of my childhood crowding upon me, I kept repenting the travestied rhyme to myself, till I fell asleep.
@@ -175,8 +173,8 @@ My father glanced at my mother as he said this, and she returned his look in a w
 ===Chinese===
 "'伯父，您给我什么，换我一打波特？'我只回了这一句。
 "'给你？我把卡尔弗伍德给你，你这小无赖。'
-"'一言为定。"我喊道。
-"'也就是说——"伯父结结巴巴起来，"也就是说——"他涨红了脸，红得像他所痛恨的某条蒸汽船的烟囱，"也就是说，你知道，总得有个前提，你知道。这对乔治亚娜夫人不公平，是不是？我把这事摆在你自己跟前——你知道，倘若她当真费了心。你懂我的意思吧，孩子？'
+"'一言为定。'我喊道。
+"'也就是说——'伯父结结巴巴起来，'也就是说——'他涨红了脸，红得像他所痛恨的某条蒸汽船的烟囱，'也就是说，你知道，总得有个前提，你知道。这对乔治亚娜夫人不公平，是不是？我把这事摆在你自己跟前——你知道，倘若她当真费了心。你懂我的意思吧，孩子？'
 
 ===Original===
 “ ‘That’s of course, uncle,’ I said.
@@ -184,8 +182,8 @@ My father glanced at my mother as he said this, and she returned his look in a w
 “ ‘Of course, uncle,’ I said﻿—‘between gentlemen, you know. Still, I want my joke out, too. What will you give me for a dozen of port to tide you over Christmas Day?’
 
 ===Chinese===
-"'那当然，伯父。"我说。
-"'啊！我看得出，你和你父亲一样是个君子，不会趁人失足时再绊上一脚。"伯父说。因为这位亲爱的老人正是如此看重体面，竟为方才那句未先说清例外的草率承诺感到着实不安。至于那例外——你们是知道的——此刻正占着卡尔弗伍德呢，我们也由衷欢迎他。
+"'那当然，伯父。'我说。
+"'啊！我看得出，你和你父亲一样是个君子，不会趁人失足时再绊上一脚。'伯父说。因为这位亲爱的老人正是如此看重体面，竟为方才那句未先说清例外的草率承诺感到着实不安。至于那例外——你们是知道的——此刻正占着卡尔弗伍德呢，我们也由衷欢迎他。
 "'当然，伯父，'我说，'君子之间嘛，您是知道的。不过，我也想讨回我的乐子。您给我什么，换我一打波特，好帮您撑过圣诞节？'
 
 ===Original===
@@ -308,7 +306,7 @@ My father glanced at my mother as he said this, and she returned his look in a w
 
 ===Chinese===
 "很快我便找着了不止一格，而是好几格装得满满当当的波特酒。挑哪一格好，我却说不上来。只好凭运气了。凯特捧着一瓶酒和那支蜡烛，我则小心翼翼地捧着两瓶。我们把酒放在厨房里，吩咐谁也不许动。不多时，我们便把一打酒搬到了餐厅门边的厅桌上。
-"最后，雅各布在后边搓着手、窃窃暗笑，我和凯特——因为凯特不肯放过这桩喜事里属于她的那一份——一同走进了餐厅，我们各自身负一瓶横搁在手的酒，小心地把它们立好在餐具柜上。从满座客人们瞪眼的神情来看，我想我们的模样颇为可观——凯特穿着她的白细麻布衣裙，我则穿着我最好的衣裳，却都沾满了砖灰、蛛网和石灰。可我们对他们而言，断不及他们对我们那样有趣。只见他们坐在那里，面前的甜品已摆好，酒壶却迟迟不见踪影。他们这样坐了多久，我全然不知。你们若以为你们的妈妈晓得，尽可以去问她。考尔克上尉和福蒂斯丘将军简直面无人色。伯父绝望地守着最后一线希望，呆坐着不发一语，客人们实在不明白这可怕的耽搁究竟为何。连乔治亚娜夫人也开始担心厨房里是不是出了乱子，或是同样可怕的事。可诸位尽可想象，当伯父看见我们以'持枪致敬'之姿——*ported arms*——登场时，一道光从他脸上闪过！他随即装出一副什么也不曾发生过的模样。
+"最后，雅各布在后边搓着手、窃窃暗笑，我和凯特——因为凯特不肯放过这桩喜事里属于她的那一份——一同走进了餐厅，我们各自身负一瓶横搁在手的酒，小心地把它们立好在餐具柜上。从满座客人们瞪眼的神情来看，我想我们的模样颇为可观——凯特穿着她的白细麻布衣裙，我则穿着我最好的衣裳，却都沾满了砖灰、蛛网和石灰。可我们对他们而言，断不及他们对我们那样有趣。只见他们坐在那里，面前的甜品已摆好，酒壶却迟迟不见踪影。他们这样坐了多久，我全然不知。你们若以为你们的妈妈晓得，尽可以去问她。考尔克上尉和福蒂斯丘将军简直面无人色。伯父绝望地守着最后一线希望，呆坐着不发一语，客人们实在不明白这可怕的耽搁究竟为何。连乔治亚娜夫人也开始担心厨房里是不是出了乱子，或是同样可怕的事。可诸位尽可想象，当伯父看见我们以'持枪致敬'（*ported arms*）之姿登场时，一道光从他脸上闪过！他随即装出一副什么也不曾发生过的模样。
 
 ===Original===
 “ ‘What the deuce has kept you, Ned, my boy?’ he said. ‘Fair Hebe,’ he went on, ‘I beg your pardon. Jacob, you can go on decanting. It was very careless of you to forget it. Meantime, Hebe, bring that bottle to General Jupiter, there. He’s got a corkscrew in the tail of his robe, or I’m mistaken.’

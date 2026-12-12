@@ -20,8 +20,6 @@ He had recovered it now and climbed painfully ashore, feeling bruised and exhaus
 
 如今他已把它捞了回来，一步一步艰难地爬上了岸，只觉遍体鳞伤、精疲力竭，却心意已决。
 
----
-
 ===Original===
 
 Among the motley crowd which had made the studio a home in the days of Kirk’s bachelorhood had been an artist﻿—one might almost say an ex-artist﻿—named Robert Dwight Penway. An over-fondness for rye whisky at the Brevoort café had handicapped Robert as an active force in the world of New York art. As a practical worker he was not greatly esteemed﻿—least of all by the editors of magazines, who had paid advance cheques to him for work which, when delivered at all, was delivered too late for publication. These, once bitten, were now twice shy of Mr. Penway. They did not deny his great talents, which were, indeed, indisputable; but they were fixed in their determination not to make use of them.
@@ -86,8 +84,6 @@ Kirk nodded. The criticism was just. It erred, if at all, on the side of mildnes
 
 「比那还早。」佩尼韦先生修正道。
 
----
-
 ===Original===
 
 So Kirk settled down to a routine of hard work; and, so doing, drove another blow at the wedge which was separating his life from Ruth’s. There were days now when they did not meet at all, and others when they saw each other for a few short moments in which neither seemed to have much to say.
@@ -139,8 +135,6 @@ Kirk was far too grateful to resent the slightly unflattering note a more spirit
 「瞧，我不就把*你*调教得画出了些像样的东西吗，我的小伙子。」他骄傲地说。「而这，」他一面伸手去够柯克替他备下的那瓶波本威士忌，一面补充道，「可算得上一桩本事了。」
 
 柯克感激还来不及，无心去计较这话里那一点不甚动听的弦外之音——换个心气高些的人，是会听出来的。
-
----
 
 ===Original===
 

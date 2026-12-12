@@ -7,11 +7,11 @@ She was half hysterical in her fright. She tried hard to imitate the calm of her
 “Of course, he took my car,” she said, speaking to herself, “and he has caught the chauffeur, as he said he would. Oh, my God!”
 “What will he do?” asked Adele in a whisper.
 ===Chinese===
-"先别急着谢天谢地。"斯特拉说，平静得令人心悸，"哦，你这小傻瓜，何必上这儿来？"
-"是他把我带来的。我本来不想来。"阿黛尔说。
+「先别急着谢天谢地。」斯特拉说，平静得令人心悸，「哦，你这小傻瓜，何必上这儿来？」
+「是他把我带来的。我本来不想来。」阿黛尔说。
 她吓得半是歇斯底里。她竭力仿效同伴的镇定，咬住颤抖的嘴唇不让它抖，过了一阵，总算能平静地把经过讲了出来。斯特拉的脸沉了下来。
-"不用说，他开走了我的车，"她自言自语道，"司机也叫他扣住了，果然像他说的那样。哦，我的天！"
-"他会怎么样？"阿黛尔耳语般地问。
+「不用说，他开走了我的车，」她自言自语道，「司机也叫他扣住了，果然像他说的那样。哦，我的天！」
+「他会怎么样？」阿黛尔耳语般地问。
 
 ===Original===
 Stella’s fine eyes turned on the girl.
@@ -21,10 +21,10 @@ Stella’s fine eyes turned on the girl.
 “What shall I do?”
 ===Chinese===
 斯特拉那双秀目转向姑娘。
-"你以为他会怎么样？"她意味深长地问，"他是头畜生——那种畜生，你除了在书里难得遇上，除非是在反锁的屋子里。他对你不会心慈手软，巴格对你也不会。"
-"要是迈克尔知道了，他会杀了他的。"
-"迈克尔？哦，你是说布里克森？"斯特拉说，兴味顿时被勾了起来，"他喜欢你？所以才老在摄影棚里转悠？这我从前竟没想到。可他哪会把迈克尔或任何男人放在眼里？他会跑——他的游艇就泊在南安普敦（Southampton），他一向仗着钱财替自己脱这一类的干系。他还知道，正经女人最怕上治安法庭抛头露面。哦，他的退路多得很。他是条虫，一条长着鳞甲的虫！"
-"我该怎么办？"
+「你以为他会怎么样？」她意味深长地问，「他是头畜生——那种畜生，你除了在书里难得遇上，除非是在反锁的屋子里。他对你不会心慈手软，巴格对你也不会。」
+「要是迈克尔知道了，他会杀了他的。」
+「迈克尔？哦，你是说布里克森？」斯特拉说，兴味顿时被勾了起来，「他喜欢你？所以才老在摄影棚里转悠？这我从前竟没想到。可他哪会把迈克尔或任何男人放在眼里？他会跑——他的游艇就泊在南安普敦（Southampton），他一向仗着钱财替自己脱这一类的干系。他还知道，正经女人最怕上治安法庭抛头露面。哦，他的退路多得很。他是条虫，一条长着鳞甲的虫！」
+「我该怎么办？」
 
 ===Original===
 Stella was walking up and down the narrow apartment, her hands clasped before her, her eyes sunk to the ground.
@@ -35,11 +35,11 @@ Stella nodded.
 “Michael? Is he here?” asked the girl eagerly.
 ===Chinese===
 斯特拉在狭窄的套间里来回踱步，双手交握在身前，眼睛盯着地面。
-"我想他还不会害我。"接着她没头没脑地岔开一句："两个钟头前，我看见那扇窗外有个流浪汉。"
-"流浪汉？"姑娘一头雾水。
+「我想他还不会害我。」接着她没头没脑地岔开一句：「两个钟头前，我看见那扇窗外有个流浪汉。」
+「流浪汉？」姑娘一头雾水。
 斯特拉点了点头。
-"把我吓得不轻，直到我想起那双眼睛。那是布里克森的眼睛——虽然你绝猜不出来，那化装实在太妙了。"
-"迈克尔？他在这儿？"姑娘急切地问。
+「把我吓得不轻，直到我想起那双眼睛。那是布里克森的眼睛——虽然你绝猜不出来，那化装实在太妙了。」
+「迈克尔？他在这儿？」姑娘急切地问。
 
 ===Original===
 “He’s somewhere around. That is your salvation, and there’s another.”
@@ -49,12 +49,12 @@ The girl nodded.
 “I have to, in one scene,” she said a little awkwardly.
 “Of course! Well, this is loaded. That”﻿—she pointed﻿—“is the safety catch. Push it down with your thumb before you start to use it. You had better kill Penne﻿—better for you, and better for him, I think.”
 ===Chinese===
-"他就在附近什么地方。这是你的一条生路，还有一条。"
+「他就在附近什么地方。这是你的一条生路，还有一条。」
 她从架子上取下一柄小巧的勃朗宁。
-"你开过枪吗？"
+「你开过枪吗？」
 姑娘点了点头。
-"有一场戏里，我不得不开枪。"她说得有点别扭。
-"可不是！喏，这把上了膛。那个"——她指了指——"是保险。动手之前，先用拇指把它拨下去。你最好毙了彭尼——于你更好，我想于他也更好。"
+「有一场戏里，我不得不开枪。」她说得有点别扭。
+「可不是！喏，这把上了膛。那个」——她指了指——「是保险。动手之前，先用拇指把它拨下去。你最好毙了彭尼——于你更好，我想于他也更好。」
 
 ===Original===
 The girl shrank back in horror.
@@ -65,10 +65,10 @@ There was one inside the blue cloak the girl was wearing, and into this Stella d
 And then impulsively she stooped forward and kissed the girl, and Adele put her arms about her neck and clung to her for a second.
 ===Chinese===
 姑娘惊恐地缩了回去。
-"哦，不，不行！"
-"揣进兜里——你有兜吗？"
+「哦，不，不行！」
+「揣进兜里——你有兜吗？」
 姑娘身披的蓝斗篷内侧有一个暗兜，斯特拉便把手枪塞了进去。
-"你不知道我这是在做怎样的牺牲。"她坦白地说，"何况我也不是在为哪个心爱的人效劳——我对你谈不上多喜欢，阿黛尔·利明顿。可若让那畜生不费一刀一枪就得手，我还配活在世上吗。"
+「你不知道我这是在做怎样的牺牲。」她坦白地说，「何况我也不是在为哪个心爱的人效劳——我对你谈不上多喜欢，阿黛尔·利明顿。可若让那畜生不费一刀一枪就得手，我还配活在世上吗。」
 随后她一时冲动，俯身吻了姑娘，阿黛尔伸臂搂住她的脖颈，依偎了片刻。
 
 ===Original===
@@ -79,12 +79,12 @@ He leered down at the shrinking girl.
 “Nobody’s going to hurt you. Leave your cloak here.”
 “No, I’ll wear it,” she said.
 ===Chinese===
-"他来了。"斯特拉·门多萨低语道，做一个手势退后了一步。
+「他来了。」斯特拉·门多萨低语道，做一个手势退后了一步。
 来的是格雷戈里——猩红睡衣上装外罩紫色晨袍的格雷戈里，满脸烧得通红，双眼亢奋冒火。
-"来吧，你！"他勾了勾手指，"没你的事，门多萨：你待在这儿，嗯？回头兴许还能见着她——夜宵过后。"
+「来吧，你！」他勾了勾手指，「没你的事，门多萨：你待在这儿，嗯？回头兴许还能见着她——夜宵过后。」
 他斜眼睨着瑟缩的姑娘。
-"没人会伤你。斗篷搁这儿吧。"
-"不，我穿着。"她说。
+「没人会伤你。斗篷搁这儿吧。」
+「不，我穿着。」她说。
 
 ===Original===
 Her hand went instinctively to the butt of the pistol and closed upon it.
@@ -94,9 +94,9 @@ He held her tightly by the hand and marched by her side, surprised and pleased t
 She shook her head mutely.
 ===Chinese===
 她的手本能地摸向枪柄，握了个正着。
-"行，就这样来吧。对我无所谓。"
+「行，就这样来吧。对我无所谓。」
 他紧紧攥着她的手，并肩而行，见她几乎不作抵抗，又惊又喜。两人下楼进了门厅，再到他书房隔壁的小客厅。他推开门，把装点得喜气洋洋的餐桌指给她看，把她推到自己前头进了屋。
-"美酒加一吻！"他大吼一声，拔开香槟的瓶塞，琥珀色的酒液泼溅在雪白的桌布上，"美酒加一吻！"他把斟满的酒杯朝她递去，酒泼了出来，顺着她的斗篷往下淌。
+「美酒加一吻！」他大吼一声，拔开香槟的瓶塞，琥珀色的酒液泼溅在雪白的桌布上，「美酒加一吻！」他把斟满的酒杯朝她递去，酒泼了出来，顺着她的斗篷往下淌。
 她默默摇头。
 
 ===Original===
@@ -106,10 +106,10 @@ Presently he let her go, and, staggering to the door, kicked it shut. His finger
 “If you turn that key I’ll kill you.”
 He looked up in ludicrous surprise, and, at the sight of the pistol in the girl’s hand, his big hands waved before his face in a gesture of fear.
 ===Chinese===
-"喝！"他咆哮道，她拿嘴唇碰了碰杯沿。
+「喝！」他咆哮道，她拿嘴唇碰了碰杯沿。
 随即，她还没弄清发生了什么，人已在他怀里，那张大脸压了下来。她竭力想挣脱那双臂的环抱，总算把嘴偏开了，只觉他那滚烫的嘴唇贴上了她的脸颊。
 不一会儿他放开她，踉跄着走到门边，一脚把门踢上。他的手指就要攥住钥匙柄时——
-"你敢转那把钥匙，我就杀了你。"
+「你敢转那把钥匙，我就杀了你。」
 他抬起头，那副惊愕滑稽至极；一看见姑娘手里的手枪，两只大手便在脸前乱摆，做出一副惧相。
 
 ===Original===
@@ -119,10 +119,10 @@ He hesitated for a moment, and then her thumb tightened on the safety-catch, and
 “Don’t shoot, don’t shoot!” he screamed, and flung the door wide open. “Wait, you fool! Don’t go out. Bhag is there. Bhag will get you. Stay with me. I’ll﻿—”
 But she was flying down the corridor. She slipped on a loose rug in the hall but recovered herself. Her trembling hands were working at the bolts and chains; the door swung open, and in another instant she was in the open, free.
 ===Chinese===
-"放下，你这傻瓜！"他尖叫道，"放下！你知不知道自己在干什么？这该死的玩意儿走了火可不是玩的。"
-"它不会走火。"她说，"开门。"
+「放下，你这傻瓜！」他尖叫道，「放下！你知不知道自己在干什么？这该死的玩意儿走了火可不是玩的。」
+「它不会走火。」她说，「开门。」
 他迟疑了片刻，随后她拇指扣上保险，他必是看见了这动作。
-"别开枪，别开枪！"他尖叫着把门甩开，"等等，你这傻瓜！别出去。巴格在外面。巴格会抓住你的。留下陪我。我会——"
+「别开枪，别开枪！」他尖叫着把门甩开，「等等，你这傻瓜！别出去。巴格在外面。巴格会抓住你的。留下陪我。我会——」
 可她已沿着走廊飞奔。她在门厅一块松动的地毯上滑了一下，随即稳住了。她颤抖的双手去解门闩门链；门荡开了，转眼她已在露天之下，自由了。
 
 ===Original===
@@ -142,10 +142,10 @@ Then he remembered that Stella Mendoza was still in the house, and went up to se
 “Where is Adele?” she asked instantly.
 ===Chinese===
 衣冠上身，他自觉更像个人了。一大杯威士忌又找回几分胆气。他按铃唤来管他汽车的仆役。
-"把车备到后门去。"他说，"马上弄过去。记住门要开着：今夜我兴许得走。"
+「把车备到后门去。」他说，「马上弄过去。记住门要开着：今夜我兴许得走。」
 他毫不怀疑自己会被逮捕。他全部的财富、地位、在本郡的势力，都救不了他。他这最新的一手，已远不止是乖僻了。
 这时他想起斯特拉·门多萨还在宅里，便上去看她。她一眼瞧他的脸色，便知出了非常之事。
-"阿黛尔在哪儿？"她劈头便问。
+「阿黛尔在哪儿？」她劈头便问。
 
 ===Original===
 “I don’t know. She escaped﻿—she had a pistol. Bhag went after her. God knows what will happen if he finds her. He’ll tear her limb from limb. What’s that?”
@@ -155,12 +155,12 @@ It was the faint sound of a pistol shot at a distance, and it came from the back
 “That’s no damned business of yours,” he snarled. “Here’s some money.” He thrust some notes into her hand.
 “What have you done?” she whispered in horror.
 ===Chinese===
-"不知道。她跑了——她有枪。巴格追她去了。天知道它找着她会出什么事。它会把她撕成碎块的。那是什么声音？"
+「不知道。她跑了——她有枪。巴格追她去了。天知道它找着她会出什么事。它会把她撕成碎块的。那是什么声音？」
 那是一声遥远的枪响，微弱可闻，从宅子背面传来。
-"偷猎的。"格雷戈里心神不宁地说，"听着，我要走了。"
-"你去哪儿？"她问。
-"他妈的与你无关。"他厉声道，"这儿有点钱。"他往她手里塞了几张钞票。
-"你干了什么？"她惊恐地低声问。
+「偷猎的。」格雷戈里心神不宁地说，「听着，我要走了。」
+「你去哪儿？」她问。
+「他妈的与你无关。」他厉声道，「这儿有点钱。」他往她手里塞了几张钞票。
+「你干了什么？」她惊恐地低声问。
 
 ===Original===
 “I’ve done nothing, I tell you,” he stormed. “But they’ll take me for it. I’m going to get to the yacht. You’d better clear before they come.”
@@ -168,7 +168,7 @@ She was collecting her hat and gloves when she heard the door close and the key 
 Griff Towers stood on high ground and commanded a view of the byroad from Chichester. As he stood in the front of the house, hoping against hope that he would see the ape, he saw instead two lights come rapidly along the road.
 “The police!” he croaked, and went blundering across the kitchen garden to the gate.
 ===Chinese===
-"我什么也没干，告诉你。"他怒喝道，"可他们会算在我头上。我要上游艇去。趁他们没来，你最好也快走。"
+「我什么也没干，告诉你。」他怒喝道，「可他们会算在我头上。我要上游艇去。趁他们没来，你最好也快走。」
 她正拾掇帽子手套，忽听得房门关上，钥匙一转。他下意识地把她锁在了里面，又下意识地不理会她拍打门板的巴掌。
 格里夫塔楼立在高地上，俯瞰着奇切斯特来的小路。他站在宅子前面，明知无望仍盼着望见那猩猩，望见的却是两盏车灯沿路疾驰而来。
-"警察！"他嗓音嘶哑地喊了一声，跌跌撞撞穿过菜园朝后门奔去。
+「警察！」他嗓音嘶哑地喊了一声，跌跌撞撞穿过菜园朝后门奔去。

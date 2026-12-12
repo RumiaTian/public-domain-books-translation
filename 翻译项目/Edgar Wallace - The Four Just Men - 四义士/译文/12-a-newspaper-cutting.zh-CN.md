@@ -111,6 +111,8 @@ That is a rose?﻿—Yes.
 
 侦探举起一枝枯萎的玫瑰花蕾，一阵寒栗掠过全庭。
 
+那是一枝玫瑰？——是的。
+
 ===Original===
 The coroner consulted the commissioner’s written report.
 
@@ -125,8 +127,6 @@ Do you know the result of that analysis?﻿—So far as I know, it has revealed 
 Did the analysis include leaves from the rose you have in your possession?﻿—Yes.
 
 ===Chinese===
-那是一枝玫瑰？——是的。
-
 验尸官翻看总监的书面报告。
 
 那只手您注意到异常了吗？——注意到了；花待过的地方，有一块圆形黑渍。（法庭哗然。）
@@ -199,6 +199,8 @@ Was a rose found in his hand also?﻿—No.
 
 一阵战栗传过满庭听众。
 
+他手里也发现玫瑰了吗？——没有。
+
 ===Original===
 By the foreman: Was there any indication as to how Thery came to be where he was found?﻿—None.
 
@@ -209,13 +211,13 @@ Sir Francis Katling was the next witness.
 He was sworn and was accorded permission to give his evidence from the solicitors’ table, on which he had spread the voluminous notes of his observations. For half an hour he devoted himself to a purely technical record of his examinations. There were three possible causes of death. It might have been natural: the man’s weak heart was sufficient to cause such; it might have been by asphyxiation; it might have been the result of a blow that by some extraordinary means left no contusion.
 
 ===Chinese===
-他手里也发现玫瑰了吗？——没有。
-
 团长问：特里何以出现在被发现的地方，有线索吗？——没有。
 
 证人补充说，此人身上未发现任何纸张或文件。
 
 下一位证人是弗朗西斯·卡特林爵士。
+
+他宣誓后，获准在律师席上作证——那里摊开了他厚厚一摞观察记录。足足半个钟头，他讲的纯粹是检验的技术性陈述。死因有三种可能：可能是自然死亡，死者衰弱的心脏足以致此；可能是窒息；也可能是一击毙命，而这一击以某种非凡的手段未留瘀伤。
 
 ===Original===
 There were no traces of poison?﻿—None.
@@ -231,8 +233,6 @@ Have you formed any theories regarding it?﻿—Yes; it seems to me as if it wer
 Carbolic acid, for instance?﻿—Yes; but there was no indication of any of the acids of commerce.
 
 ===Chinese===
-他宣誓后，获准在律师席上作证——那里摊开了他厚厚一摞观察记录。足足半个钟头，他讲的纯粹是检验的技术性陈述。死因有三种可能：可能是自然死亡，死者衰弱的心脏足以致此；可能是窒息；也可能是一击毙命，而这一击以某种非凡的手段未留瘀伤。
-
 没有中毒痕迹？——没有。
 
 前一位证人的证词您听了？——听了。
@@ -465,7 +465,6 @@ Was the stain found on Sir Philip’s hand, and on the hand of the man Thery, fo
 
 菲利普爵士手上、特里手上发现的那种渍痕，马克斯身上也有吗？——没有。
 
----
 ===Original===
 It was as the court was dispersing, and little groups of men stood discussing the most extraordinary verdict ever given by a coroner’s jury, “Death from some unknown cause, and wilful murder against some person or persons unknown,” that the coroner himself met on the threshold of the court a familiar face.
 

@@ -76,7 +76,7 @@ Amid the confusion of the deck, a party of girls swept down on Barbara, pretty l
 
 「嘿，你好啊！」他朝芭芭拉喊道。
 
-「你好，哈利，」她答道。「你认得罗杰的，对不对？约翰·昆西，这是我的一位老朋友，哈里·詹尼森（Harry Jennison）。」
+「你好，哈里，」她答道。「你认得罗杰的，对不对？约翰·昆西，这是我的一位老朋友，哈里·詹尼森（Harry Jennison）。」
 
 ===Original===
 Mr. Jennison was extremely good-looking, his face was deeply tanned by the Island sun, his hair blond and wavy, his gray eyes amused and cynical. Altogether, he was the type of man women look at twice and never forget; John Quincy felt himself at once supplanted in the eyes of Barbara’s friends.
@@ -84,7 +84,7 @@ Mr. Jennison was extremely good-looking, his face was deeply tanned by the Islan
 Jennison seized the boy’s hand in a firm grip. “Sailing too, Mr. Winterslip?” he inquired. “That’s good. Between us we ought to be able to keep this young woman entertained.”
 
 ===Chinese===
-詹尼森先生生得极其英俊，脸被岛上的太阳晒成深棕色，一头金色的鬈发，灰眼睛里带着玩世不恭的笑意。总而言之，他是那种女人要看上第二眼、而且永远忘不掉的男人；约翰·昆西顿时感到，在芭芭拉这帮助友眼里，自己已经被人取而代之了。
+詹尼森先生生得极其英俊，脸被岛上的太阳晒成深棕色，一头金色的鬈发，灰眼睛里带着玩世不恭的笑意。总而言之，他是那种女人要看上第二眼、而且永远忘不掉的男人；约翰·昆西顿时感到，在芭芭拉这帮朋友眼里，自己已经被人取而代之了。
 
 詹尼森一把紧紧握住小伙子的手。「您也坐船，温特斯利普先生？」他问道。「那敢情好。咱们俩搭伙，保管陪得这位小姐开开心心。」
 

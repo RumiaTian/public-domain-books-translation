@@ -148,8 +148,6 @@ Maum Hannah hobbled away singing.
 
 「坐在他身边。」玛丽见过耶稣的画像。汉纳婆婆为什么想永远就坐在他身边呢？
 
----
-
 			
 
 ===Original===

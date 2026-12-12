@@ -4,7 +4,7 @@
 My powers of persuasion at first seemed quite ineffectual; I could not induce my friend Roderick Cardew to strike his melancholy tent in Chelsea, and (leaving it struck) steal away like the Arabs and spend this month of spring with me at my newly acquired house at Tilling to observe the spell of April’s wand making magic in the country. I seemed to have brought out all the arguments of which I was master; he had been very ill, and his doctor recommended a clearer air with as mild a climate as he could conveniently attain; he loved the great stretches of drained marshland which lay spread like a pool of verdure round the little town; he had not seen my new home which made a breach in the functions of hospitality, and he really could not be expected to object to his host, who, after all, was one of his oldest friends. Besides (to leave no stone unturned) as he regained his strength he could begin to play golf again, and it entailed, as he well remembered, a very mild exertion for him to keep me in my proper position in such a pursuit.
 
 ===Chinese===
-我起初的那些劝说起先似乎全然不见效用；我说不动我的朋友罗德里克·卡杜（Roderick Cardew），让他把搭在切尔西（Chelsea）的那顶忧郁帐篷收起来，并（既已收起，便由它收着）像阿拉伯人那样悄悄溜走，与我同到我在蒂灵（Tilling）新置的宅子里度过这一个月的春光，看看四月的魔杖如何在乡间施展它的法术。我似乎已把一切我所能想到的道理都摆了出来：他大病了一场，医生嘱咐他寻一处空气更清、气候尽可能温和的地方；他素来喜爱那片排水过后一望无际的沼泽地——它像一汪翠绿的水泊似地铺展在这座小城四周；他还没有看过我的新居，这在待客之道上原是一桩缺憾；再者，他也实在挑不出东家的不是，毕竟东家是他最老的朋友之一。何况（为了不留一条路没走到）待他力气回复，他又可以重新打高尔夫了，而在这等营生里要把我压在我本该呆的下风位置，他记得清清楚楚，于他不过是极轻微的一桩操劳。
+我起初的那些劝说似乎全然不见效用；我说不动我的朋友罗德里克·卡杜（Roderick Cardew），让他把搭在切尔西（Chelsea）的那顶忧郁帐篷收起来，并（既已收起，便由它收着）像阿拉伯人那样悄悄溜走，与我同到我在蒂灵（Tilling）新置的宅子里度过这一个月的春光，看看四月的魔杖如何在乡间施展它的法术。我似乎已把一切我所能想到的道理都摆了出来：他大病了一场，医生嘱咐他寻一处空气更清、气候尽可能温和的地方；他素来喜爱那片排水过后一望无际的沼泽地——它像一汪翠绿的水泊似地铺展在这座小城四周；他还没有看过我的新居，这在待客之道上原是一桩缺憾；再者，他也实在挑不出东家的不是，毕竟东家是他最老的朋友之一。何况（为了不留一条路没走到）待他力气回复，他又可以重新打高尔夫了，而在这等营生里要把我压在我本该呆的下风位置，他记得清清楚楚，于他不过是极轻微的一桩操劳。
 
 ===Original===
 At last there was some sign of yielding.
@@ -138,7 +138,7 @@ I was really off, for I had no time to spare, but before I got to the door he sp
 
 我当真要走了，因为我已没有多余的时间，可我还没走到门口，他又开了口。
 
-「自然，我选的那间，就是『那间』屋子。」他说。而我无需再问他所谓『那间』屋子是什么意思。
+「自然，我选的那间，就是『那间』屋子。」他说。而我无需再问他所谓「那间」屋子是什么意思。
 
 ---
 
@@ -178,7 +178,7 @@ He broke off, and remembering his stipulation that I should ask him nothing, but
 
 「不；不是因为它让她得了解脱，如果你心里想的是这个的话，」他说，「是因为我看见了——」
 
-他打住了话头，而我记起他先前所定的那条规矩——我什么也不问他，他『只要能够、并且时机成熟』便会告诉我——便没有开口追问。他的双目正随着壁炉里那簇火光的跳跃而舞动——四月虽已到来，夜里却仍有寒意——可照亮它们的并不是炉火，而是一种欢欣，明亮如雀跃，深沉如幸福。
+他打住了话头，而我记起他先前所定的那条规矩——我什么也不问他，他「只要能够、并且时机成熟」便会告诉我——便没有开口追问。他的双目正随着壁炉里那簇火光的跳跃而舞动——四月虽已到来，夜里却仍有寒意——可照亮它们的并不是炉火，而是一种欢欣，明亮如雀跃，深沉如幸福。
 
 ===Original===
 “No, I’m not going on with that now,” he said, “though I expect I shall before my days are out. At present I shall leave you wondering why a place that should hold such mournful memories for me, is such a wellspring. And as I am not for telling you about me, let me enquire about you. Bring yourself up to date; what have you been doing, and much more important, what have you been thinking about?”
@@ -206,7 +206,7 @@ He laughed outright.
 
 「闲下来的时候——实在推不动也骂不动了——」我说，「我便写了几篇鬼故事。都写的是那片边境之地（borderland），那地方我与你一样钟爱。」
 
-他爽声大笑起来。
+他放声大笑起来。
 
 「当真么？」他说，「那我再说『全然不是那么回事』也没用了。不过我倒愿意听听你对那片边境之地的看法。」
 
@@ -248,7 +248,7 @@ I pointed to a sheaf of typewritten stuff that littered my table.
 
 「我一个字也听不懂。」我说。
 
-「可你必须听懂。你我在此地所汇集起来的一切——但凡有几分价值的——知识，便是彼岸生命的开端。我们劳苦，我们奔波，我们做我们的拾穗、我们的收割；我们一切尚算体面的努力，都在帮我们认清真正的收成究竟是什么。我们将带走的，必正是我们所收割的那一切。……
+「可你必须听懂。你我在此地所汇集起来的一切——但凡有几分价值的——知识，便是彼岸生命的开端。我们劳苦，我们奔波，我们做我们的拾穗、我们的收割；我们一切尚算体面的努力，都在帮我们认清真正的收成究竟是什么。我们将带走的，必正是我们所收割的那一切。……」
 
 ===Original===
 After he had gone up to bed I sat trying to correct the errors of a typist, but still between me and the pages there dwelt that haunting sense of all that we did here being only the grist for what was to come. Our achievements were rewarded, so he seemed to say, by a glimpse. And those glimpses﻿—so I tried to follow him﻿—were the hints that had leaked out of the drama for which the curtain was twitching. Was that it?
@@ -424,7 +424,7 @@ He paused.
 “That’s all,” he said. “And do you wonder that I chose that room? How I hope that she will come for me.”
 
 ===Chinese===
-「我揭起了她的面纱。我看见了什么呢？我想，我本该如何道的：我本可以猜到，在这至高至美的一刻，我将以灵目去看。
+「我揭起了她的面纱。我看见了什么呢？我想，我本该知道的：我本可以猜到，在这至高至美的一刻，我将以灵目去看。
 
 「那张脸上，没有半点疤痕，没有半点病魔的毁损、半点残缺。她比她平生任何时候都更为可爱得多，她的脸上，正辉耀着那永恒之日的晨光。凡属会朽坏、会衰败的一切，她都已卸下；她那不朽的灵魂显现于我眼前——你尽可以说它是已经涤炼、已经受过罚的——却是谦卑而圣洁的。我这一副孱弱的凡胎肉眼，被赋予了真正看清的能力；我被允许，在凡界的界限之外，与她同在。……
 

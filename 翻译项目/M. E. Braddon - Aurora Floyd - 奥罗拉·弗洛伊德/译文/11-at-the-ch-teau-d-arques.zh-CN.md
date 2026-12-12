@@ -1,4 +1,4 @@
-## XI At the Château d’Arques / XI 在阿尔克城堡
+## XI At the Château d’Arques / 十一 在阿尔克城堡
 ===Original===
 
 John Mellish made himself entirely at home in the little Leamington circle after this interview with Mr. Floyd. No one could have been more tender in his manner, more respectful, untiring, and devoted, than was this rough Yorkshireman to the broken old man. Archibald must have been less than human had he not in somewise returned this devotion, and it is therefore scarcely to be wondered that he became very warmly attached to his daughter’s adorer. Had John Mellish been the most designing disciple of Machiavelli, instead of the most transparent and candid of living creatures, I scarcely think he could have adopted a truer means of making for himself a claim upon the gratitude of Aurora Floyd than by the affection he evinced for her father. And this affection was as genuine as all else in that simple nature. How could he do otherwise than love Aurora’s father? He was her father. He had a sublime claim upon the devotion of the man who loved her; who loved her as John loved﻿—unreservedly, undoubtingly, childishly; with such blind, unquestioning love as an infant feels for its mother. There may be better women than that mother, perhaps; but who shall make the child believe so?
@@ -19,7 +19,7 @@ The early autumnal days were glorious in their balmy beauty. The best part of a 
 
 ===Chinese===
 
-先生向女儿和鲍威尔太太提议，作一次诺曼底之游。奥罗拉应允了，带着温柔的笑，轻轻提了握父亲的手。她猜透了老人的用意，认出了那要带她离开伤心之地的、无微不至的爱。约翰·梅利什没有被邀请同行，一听这提议便欢呼雀跃，谁的心肠硬得下拒绝他随行，倒难了。他说诺曼底他熟得一寸不落，许诺对弗洛伊德先生父女有无穷的用处——考虑到他的诺曼底学问全是在迪耶普障碍赛马场上得的，法文又实在有限，这许诺颇可怀疑。可饶是这样，他到底想法子兑现了。他进京雇了一位万能的旅行侍从，领着这一小队人从城镇到乡村，从教堂到废墟，还能处处为银行家宽敞的旅行马车换到诺曼底的马。一小队人一处一处地游，直到淡淡的红润一阵一阵回到奥罗拉颊上。悲哀是可怕的自私。我怕弗洛伊德小姐从没想过，约翰·梅利什那颗伟大的诚实的心里可能正闹着怎样的浩劫。我敢说，她若真想过，多半也以为：一个六英尺两、宽肩膀的约克郡人，凭爱情这样的东西，吃不着什么真苦头。她惯了他的陪伴；惯了走乏时他那结实的胳膊就在手边可倚；惯了他替她拿画簿、披肩和折凳；惯了整天被他伺候、事事被他忠心侍奉；把他的敬奉当作理所当然，又用默默的领受，叫他快乐到极处、也危险到极处。
+先生向女儿和鲍威尔太太提议，作一次诺曼底之游。奥罗拉应允了，带着温柔的笑，轻轻握了握父亲的手。她猜透了老人的用意，认出了那要带她离开伤心之地的、无微不至的爱。约翰·梅利什没有被邀请同行，一听这提议便欢呼雀跃，谁的心肠硬得下拒绝他随行，倒难了。他说诺曼底他熟得一寸不落，许诺对弗洛伊德先生父女有无穷的用处——考虑到他的诺曼底学问全是在迪耶普障碍赛马场上得的，法文又实在有限，这许诺颇可怀疑。可饶是这样，他到底想法子兑现了。他进京雇了一位万能的旅行侍从，领着这一小队人从城镇到乡村，从教堂到废墟，还能处处为银行家宽敞的旅行马车换到诺曼底的马。一小队人一处一处地游，直到淡淡的红润一阵一阵回到奥罗拉颊上。悲哀是可怕的自私。我怕弗洛伊德小姐从没想过，约翰·梅利什那颗伟大的诚实的心里可能正闹着怎样的浩劫。我敢说，她若真想过，多半也以为：一个六英尺二、宽肩膀的约克郡人，凭爱情这样的东西，吃不着什么真苦头。她惯了他的陪伴；惯了走乏时他那结实的胳膊就在手边可倚；惯了他替她拿画簿、披肩和折凳；惯了整天被他伺候、事事被他忠心侍奉；把他的敬奉当作理所当然，又用默默的领受，叫他快乐到极处、也危险到极处。
 九月过半，他们才转程回家，在迪耶普盘桓了几日：海水浴的人穿着半戏装的衣裳扑腾，浴场大厦挂满彩灯，夜夜音乐会闹成一片。
 初秋的日子，温软的美里一派辉煌。自塔尔博特·布尔斯特罗德向奥罗拉道了那一声别——至少在一种意义上是永诀的那一声——差不多一年最好的时光过去了。
 
@@ -89,7 +89,9 @@ She told him of the missing year in her young life; how Talbot had called upon h
 「他这样了，约翰·梅利什，而他这样做，是有道理的。」奥罗拉严肃地答。「换了您，也会一样。」
 「哦，奥罗拉，奥罗拉！」
 「您会的。您是同他一样好的人，凭什么您的荣誉感就该比他的弱？塔尔博特·布尔斯特罗德同我之间起了一道屏障，把我们永远隔开了。那道屏障，是一个秘密。」
-她把年轻生命里缺失的那一年讲给他听；塔尔博特怎样要求她解释，她又怎样拒绝。约翰若有所思地听着；待她转向他说——「换作您，会怎么做呢，梅利什先生？」——那张脸豁然放晴。
+她把年轻生命里缺失的那一年讲给他听；塔尔博特怎样要求她解释，她又怎样拒绝。约翰若有所思地听着，待她转向他说话时，那张脸豁然放晴。
+
+「换作您，会怎么做呢，梅利什先生？」
 「我会怎么做，奥罗拉？我会信您。可我还能给您一个更好的回答。我可以把五分钟前那番恳求，再恳求一遍。做我的妻子吧。」
 「不顾这个秘密？」
 「不顾一百个秘密也行。

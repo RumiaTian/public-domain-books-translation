@@ -651,7 +651,7 @@ The lifting of the lid disclosed a wooden casing fitted with a couple of hinged 
 
 箱盖一掀开，露出一具木壳，壳上装着两扇小铰链门，一处敞开的凹槽——槽里是两根拨杆——还有一块铰链金属板，板上带着一行铭文。阿玛代尔全然不解其意，大声念了出来：
 
-“『马可尼奥托风（Marconi Otophone），仪器编号：S/O 1164。』这到底是个什么玩意儿？”
+“‘马可尼奥托风（Marconi Otophone），仪器编号：S/O 1164。’这到底是个什么玩意儿？”
 
 ===Original===
 Sir Clinton put out his hand and lifted the hinged metal plate, disclosing below two wireless valves in their sockets.
@@ -747,7 +747,7 @@ Sir Clinton acknowledged the permission. Then, as though struck by an afterthoug
 
 “Have you Cecil’s address?”
 ===Chinese===
-“还有一件小事。我要派一名警士在博物馆门口守上一阵子——兴许一两天，昼夜不离人。你们不会介意吧？”
+“还有一件小事。我要派一名警员在博物馆门口守上一阵子——兴许一两天，昼夜不离人。你们不会介意吧？”
 
 “当然不会。随你的便。”
 
@@ -808,7 +808,7 @@ Armadale followed him from the room.
 
 “要是打算发电报，这会儿他办公室早关门了，”探长冒失地指出。
 
-“不，关不了。你忘了他们那边的时间比我们晚好几个钟头。动作快些，正好赶在他的办公时间逮着他。办完这桩，再拍下福斯的面容照片；再安排警士带着轮班的人守在博物馆门口，直到另行通知。博物馆的门要敞着，夜里灯也要亮着，好让他盯得住里头的东西。”
+“不，关不了。你忘了他们那边的时间比我们晚好几个钟头。动作快些，正好赶在他的办公时间逮着他。办完这桩，再拍下福斯的面容照片；再安排警员带着轮班的人守在博物馆门口，直到另行通知。博物馆的门要敞着，夜里灯也要亮着，好让他盯得住里头的东西。”
 
 ===Original===
 Inspector Armadale jotted some notes in his pocketbook. As he closed this, he seemed to think of something.
@@ -846,7 +846,7 @@ Sir Clinton suppressed a smile.
 
 克林顿爵士忍住一抹笑意。
 
-“你该读读埃德加·爱伦·坡（Edgar Allan Poe），探长。『人类的巧智，造不出人类的巧智解不开的密码』，便是他的一句格言。要是我没看错那口保险柜，我敢担保十分钟之内打开它。科学的种种手段嘛，你懂的。不过我想，还是等一等的好——瞧瞧蔡斯沃特先生会不会自己回来，替咱们把它打开。”
+“你该读读埃德加·爱伦·坡（Edgar Allan Poe），探长。‘人类的巧智，造不出人类的巧智解不开的密码’，便是他的一句格言。要是我没看错那口保险柜，我敢担保十分钟之内打开它。科学的种种手段嘛，你懂的。不过我想，还是等一等的好——瞧瞧蔡斯沃特先生会不会自己回来，替咱们把它打开。”
 
 “可说不定蔡斯沃特先生的尸首眼下就在里头，”探长提醒道。“据我们所知，兴许是桩双重凶案呢。”
 

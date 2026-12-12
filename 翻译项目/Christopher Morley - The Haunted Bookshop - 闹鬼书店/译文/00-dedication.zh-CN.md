@@ -34,7 +34,8 @@ Chapters I, II, III, and VI appeared originally in *The Bookman*, and to the edi
 Now that Roger is to have ten Parnassuses on the road, I am emboldened to think that some of you may encounter them on their travels. And if you do, I hope you will find that these new errants of the Parnassus on Wheels Corporation are living up to the ancient and honourable traditions of our noble profession.
 
 ===Chinese===
-如今罗杰将在路上安置十座帕纳索斯（Parnassus），我斗胆揣测，诸位在旅途中或许会与它们不期而遇。倘若果真如此，但愿你们会发现，这些帕纳索斯车轮公司的新流浪者们，正在不辱我们这一崇高行当古老而光荣的传统。
+
+如今罗杰将在路上安置十座帕纳索斯（Parnassus），我斗胆揣测，诸位在旅途中或许会与它们不期而遇。倘若果真如此，但愿你们会发现，这些“车轮上的帕纳索斯”公司的新流浪者们，正在不辱我们这一崇高行当古老而光荣的传统。
 
 ===Original===
 Christopher Morley.

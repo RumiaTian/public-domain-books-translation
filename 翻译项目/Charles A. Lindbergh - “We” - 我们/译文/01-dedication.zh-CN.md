@@ -18,12 +18,14 @@ And to the Men Whose Confidence and Foresight Made Possible the Flight of the
 - Mr. E. Lansing Ray
 
 ===Chinese===
+
 谨以此书献给
 
 **我的母亲**
 
-并献给那些以信心与远见使"圣路易斯精神号"（Spirit of St. Louis）之飞行得以实现的人们：
+并献给那些以信心与远见促成此次飞行的赞助人——
 
+*“圣路易斯精神号”（Spirit of St. Louis）*
 - 哈里·H·奈特先生（Mr. Harry H. Knight）
 - 威廉·B·罗伯逊少校（Major William B. Robertson）
 - 艾伯特·邦德·兰伯特少校（Major Albert Bond Lambert）

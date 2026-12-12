@@ -4,7 +4,8 @@
 I am sensible that Mr. Aubrey Gilbert is by no means ideal as the leading juvenile of our piece. The time still demands some explanation why the leading juvenile wears no gold chevrons on his left sleeve. As a matter of fact, our young servant of the Grey-Matter Agency had been declined by a recruiting station and a draft board on account of flat feet; although I must protest that their flatness detracts not at all from his outward bearing nor from his physical capacity in the ordinary concerns of amiable youth. When the army “turned him down flat,” as he put it, he had entered the service of the Committee on Public Information, and had carried on mysterious activities in their behalf for over a year, up to the time when the armistice was signed by the United Press. Owing to a small error of judgment on his part, now completely forgotten, but due to the regrettable delay of the German envoys to synchronize with over-exuberant press correspondents, the last three days of the war had been carried on without his active assistance. After the natural recuperation necessary on the 12th of November, he had been reabsorbed by the Grey-Matter Advertising Agency, with whom he had been connected for several years, and where his sound and vivacious qualities were highly esteemed. It was in the course of drumming up postwar business that he had swung so far out of his ordinary orbit as to call on Roger Mifflin. Perhaps these explanations should have been made earlier.
 
 ===Chinese===
-我明白奥布里·吉尔伯特（Aubrey Gilbert）先生远非本剧理想中的男主角。时局仍需解释，为何这位男主角左臂袖口没有佩戴金色臂章。事实上，我们灰质广告公司（Grey-Matter Advertising Agency）的这位年轻雇员曾因扁平足被征兵站和征兵委员会拒绝；但我必须声明，他的脚型丝毫未减损其外表风度，也未影响他在日常友善青年事务中的体能。用他自己的话说，当军队“因他扁平足而拒绝”时，他加入了公共信息委员会（Committee on Public Information），为该委员会从事神秘活动长达一年多，直至美国新闻社（United Press）签署停战协定。由于他本人一个现已完全遗忘的小误判——这归咎于德国使节与过于兴奋的新闻 Correspondents 未能同步的遗憾延误——战争的最后三天是在他未积极参与的情况下进行的。11月12日必要的自然恢复后，他被灰质广告公司重新接纳，他与该公司已合作数年，其稳健而活泼的品质备受推崇。正是在为战后业务招揽生意的过程中，他偏离日常轨道如此之远，以至于拜访了罗杰·米夫林（Roger Mifflin）。或许这些解释本该早些说明。
+
+我明白奥布里·吉尔伯特（Aubrey Gilbert）先生绝非本剧理想中的男主角。时局仍要求交代清楚，为何这位男主角左臂袖口没有佩戴金色服役臂章。事实上，灰质广告公司（Grey-Matter Advertising Agency）的这位年轻雇员曾因扁平足被征兵站和征兵委员会拒之门外；不过我必须申明，扁平足丝毫未损他的仪表风度，也丝毫不碍他在年轻人的日常活动中身手矫健。用他自己的话说，被军队“一口回绝”之后，他便加入了公共信息委员会（Committee on Public Information），替他们干了一年多颇为神秘的差事，直到合众社（United Press）率先“签署”了停战协定。由于他本人一时判断失误——如今早已无人记得，其实要怪德国使节没能和过于亢奋的新闻记者步调一致——战争的最后三天，他没能亲身参与。11月12日例行休整完毕后，他重返已效力数年的灰质广告公司，他那稳健而活跃的才干在公司备受赏识。正是在外出招揽战后业务的过程中，他偏离了日常轨道，竟登门拜访了罗杰·米夫林（Roger Mifflin）。这些前情或许本该早些交代。
 
 ===Original===
 At any rate, Aubrey woke that Saturday morning, about the time Titania began to dust the pavement-boxes, in no very world-conquering humour. As it was a half-holiday, he felt no compunction in staying away from the office. The landlady, a motherly soul, sent him up some coffee and scrambled eggs, and insisted on having a doctor in to look at his damage. Several stitches were taken, after which he had a nap. He woke up at noon, feeling better, though his head still ached abominably. Putting on a dressing gown, he sat down in his modest chamber, which was furnished chiefly with a pipe-rack, ash trays, and a set of O. Henry, and picked up one of his favourite volumes for a bit of solace.
@@ -40,7 +41,8 @@ Aubrey threaded his way through the news with the practiced eye of one who knows
 **Wanted**—For temporary employment at Hotel Octagon, 3 chefs, 5 experienced cooks, 20 waiters. Apply chef’s office, 11 p.m. Tuesday.
 
 ===Chinese===
-**招聘**——八角饭店（Hotel Octagon）临时雇用：3名厨师、5名有经验的厨师、20名服务员。周二晚11点向厨师办公室申请。
+
+**招聘**——八角饭店（Hotel Octagon）临时雇用：3名大厨、5名熟练炊事员、20名侍者。周二晚11点请赴主厨办公室应聘。
 
 ===Original===
 “Hum,” he thought. “I suppose, to take the place of those fellows who are going to sail on the George Washington to cook for Mr. Wilson. That’s a grand ad for the Octagon, having their kitchen staff chosen for the President’s trip. Gee, I wonder why they don’t play that up in some real space? Maybe I can place some copy for them along that line.”
@@ -82,7 +84,8 @@ The thought of playing knight errant to something more personal and romantic tha
 He found a romantic exhilaration in packing a handbag, pyjamas, hairbrushes, toothbrush, toothpaste—(“What an ad it would be for the Chinese Paste people,” he thought, “if they knew I was taking a tube of their stuff on this adventure!”)—his .22 revolver, a small green box of cartridges of the size commonly used for squirrel-shooting, a volume of O. Henry, a safety razor and adjuncts, a pad of writing paper… At least six nationally advertised articles, he said to himself, enumerating his kit. He locked his bag, dressed, and went downstairs for lunch. After lunch he lay down for a rest, as his head was still very painful. But he was not able to sleep.
 
 ===Chinese===
-他发现打包行李有一种浪漫的兴奋感：手提箱、睡衣、发刷、牙刷、牙膏——（“这对中华牙膏（Chinese Paste）公司来说会是多好的广告，”他想，“如果他们知道我在这次冒险中带了一管他们的产品！”）——他的.22口径左轮手枪、一小盒通常用于松鼠狩猎的绿色子弹、一本欧·亨利、一把安全剃须刀及其配件、一沓信纸……至少六种全国性广告产品，他自言自语，清点着他的装备。他锁好包，穿好衣服，下楼吃午饭。午饭后他躺下休息，因为头还是很痛。但他睡不着。
+
+打包行李让他涌起一股浪漫的兴奋感：手提箱、睡衣、发刷、牙刷、牙膏——（“中国牙膏（Chinese Paste）公司要是知道我带着一管他们的产品踏上这趟冒险，那该是多棒的广告！”他心想）——还有他的.22口径左轮手枪、一小盒打松鼠常用的绿色子弹、一本欧·亨利、一把安全剃须刀及配件、一沓信纸……至少有六样全国知名广告商品，他清点着行装暗自嘀咕。他锁好箱子，穿戴整齐，下楼吃了午饭。饭后他躺下歇了会儿，头依然隐隐作痛，却怎么也睡不着。
 
 ===Original===
 The thought of Titania Chapman’s blue eyes and gallant little figure came between him and slumber. He could not shake off the conviction that some peril was hanging over her. Again and again he looked at his watch, rebuking the lagging dusk. At half-past four he set off for the subway. Halfway down Thirty-third Street a thought struck him. He returned to his room, got out a pair of opera glasses from his trunk, and put them in his bag.
@@ -124,7 +127,8 @@ A fawn-tinted coloured girl, of the kind generally called “Addie,” arrived p
 Aubrey stepped into the hall and closed the door behind him. In an immense mirror the pale cheese-coloured flutter of a gas jet was remotely reflected. He noticed the Landseer engraving hung against wallpaper designed in facsimile of large rectangles of gray stone, and the usual telephone memorandum for the usual Mrs. J. F. Smith (who abides in all lodging houses) tucked into the frame of the mirror. “Will Mrs. Smith please call Stockton 6771,” it said. A carpeted stair with a fine old mahogany balustrade rose into the dimness. Aubrey, who was thoroughly familiar with lodgings, knew instinctively that the fourth, ninth, tenth, and fourteenth steps would be creakers. A soft musk sweetened the warm, torpid air: he divined that someone was toasting marshmallows over a gas jet. He knew perfectly well that somewhere in the house would be a placard over a bathtub with the legend: “Please leave this tub as you would wish to find it.” Roger Mifflin would have said, after studying the hall, that someone in the house was sure to be reading the poems of Rabbi Tagore; but Aubrey was not so caustic.
 
 ===Chinese===
-奥布里走进大厅，随手关上门。一面巨大的镜子模糊地反射着煤气灯微弱的奶黄色闪烁。他注意到一幅兰西尔（Landseer）的版画挂在仿灰色大石块图案的壁纸上，以及通常给那位常驻所有出租屋的J. F. 史密斯太太（Mrs. J. F. Smith）的电话备忘录夹在镜框里。“请史密斯太太致电Stockton 6771，”上面写道。一段铺着地毯的楼梯，配有精美的老式桃花心木栏杆，向上延伸至昏暗中。奥布里对出租屋非常熟悉，本能地知道第四、第九、第十和第十四级台阶会吱嘎作响。一种柔和的麝香甜味弥漫在温暖而沉滞的空气中：他推测有人在煤气灯上烤棉花糖。他清楚地知道，这栋房子的某处肯定会有一块浴缸上的标语牌，上面写着：“请将浴缸保持成您希望发现的样子。”罗杰·米夫林（Roger Mifflin）研究大厅后可能会说，这栋房子里肯定有人在读泰戈尔（Tagore）拉比的诗；但奥布里没有这么尖刻。
+
+奥布里迈进门厅，随手带上门。一面大镜子里远远映出煤气灯苍白如奶酪的摇曳火苗。他瞥见墙上仿灰色大石块花纹的壁纸上挂着一幅兰西尔（Landseer）版画，镜框里照例夹着一张留给J. F. 史密斯太太（Mrs. J. F. Smith）——那种仿佛每家出租屋里都住着一位的房客——的电话留言条，上面写着：“请史密斯太太致电斯托克顿 6771（Stockton 6771）。”铺着地毯的楼梯配着精致的老式桃花心木扶手，盘旋着隐入昏暗。奥布里住惯了出租屋，凭直觉便知道第四、第九、第十和第十四级台阶肯定会吱嘎作响。温暖而沉闷的空气中飘着一股柔和的甜香：他猜定有人正凑在煤气灯上烤棉花糖。他也清楚得很，屋里某处浴缸上方准挂着块牌子，写着：“请将浴缸保持成您希望见到时的样子。”罗杰·米夫林（Roger Mifflin）要是打量完这间门厅，怕会断言屋里定有人在读泰戈尔（Tagore）的诗；不过奥布里倒没那么刻薄。
 
 ===Original===
 Mrs. Schiller came up the basement stairs, followed by a small pug dog. She was warm and stout, with a tendency to burst just under the armpits. She was friendly. The pug made merry over Aubrey’s ankles.
@@ -160,7 +164,8 @@ Aubrey reassured her.
 “I don’t give meals.”
 
 ===Chinese===
-“我不提供餐食。”
+
+“我这儿不包伙食。”
 
 ===Original===
 “That’s all right,” said Aubrey. “Suits me.”
@@ -184,7 +189,8 @@ Aubrey reassured her.
 Mrs. Schiller brightened the gas and led the way upstairs. Treasure skipped up the treads beside her. The sight of the six feet ascending together amused Aubrey. The fourth, ninth, tenth, and fourteenth steps creaked, as he had guessed they would. On the landing of the second storey a transom gushed orange light. Mrs. Schiller was secretly pleased at not having to augment the gas on that landing. Under the transom and behind a door Aubrey could hear someone having a bath, with a great sloshing of water. He wondered irreverently whether it was Mrs. J. F. Smith. At any rate (he felt sure), it was some experienced habitué of lodgings, who knew that about five-thirty in the afternoon is the best time for a bath—before cooking supper and the homecoming ablutions of other tenants have exhausted the hot water boiler.
 
 ===Chinese===
-施勒太太点亮煤气灯，带路上楼。宝贝在她身边轻快地跳上台阶。看到这两双六英尺的腿一起上楼，奥布里觉得很有趣。第四、第九、第十和第十四级台阶吱嘎作响，正如他所料。二楼楼梯平台上，一扇气窗涌出橙色的灯光。施勒太太暗自高兴，不用在那层楼梯平台上增加煤气灯了。在气窗下、一扇门后，奥布里能听到有人在洗澡，水花四溅。他不敬地想，那会不会是J. F. 史密斯太太。无论如何（他确信），是某个经验丰富的出租屋常客，知道下午五点半左右是洗澡的最佳时间——在做饭和其它租户回家洗漱用光热水器之前。
+
+施勒太太拧亮煤气灯，领着他上楼。宝贝在她身旁轻快地蹦上台阶。看着这六只脚（six feet）一齐上楼，奥布里忍俊不禁。第四、第九、第十和第十四级台阶果然吱嘎作响，不出他所料。二楼楼梯平台上，一扇气窗透出橘黄的灯光。施勒太太暗自庆幸，省得再开这层平台的煤气灯了。气窗下方的一扇门后传来哗啦哗啦的水声，有人正在洗澡。他不敬地猜想，那会不会是J. F. 史密斯太太。不管怎么说（他确信），那定是位久住出租屋的老手，深谙下午五点半左右才是洗澡的黄金时段——赶在大家做晚饭、下班回来洗漱耗光锅炉热水之前。
 
 ===Original===
 They climbed one more flight. The room was small, occupying half the third-floor frontage. A large window opened onto the street, giving a plain view of the bookshop and the other houses across the way. A washstand stood modestly inside a large cupboard. Over the mantel was the familiar picture—usually, however, reserved for the fourth floor back—of a young lady having her shoes shined by a ribald small boy.
@@ -196,13 +202,15 @@ They climbed one more flight. The room was small, occupying half the third-floor
 Aubrey was delighted. “This is fine,” he said. “Here’s a week in advance.”
 
 ===Chinese===
-奥布里很高兴。“这很好，”他说。“这是一周的预付租金。”
+
+奥布里喜出望外。“好极了，”他说，“先预付您一周的房租。”
 
 ===Original===
 Mrs. Schiller was almost disconcerted by the rapidity of the transaction. She preferred to solemnize the reception of a new lodger by a little more talk—remarks about the weather, the difficulty of getting “help,” the young women guests who empty tea-leaves down washbasin pipes, and so on. All this sort of gossip, apparently aimless, has a very real purpose: it enables the defenceless landlady to size up the stranger who comes to prey upon her. She had hardly had a good look at this gentleman, nor even knew his name, and here he had paid a week’s rent and was already installed.
 
 ===Chinese===
-施勒太太几乎被交易的迅速搞得不知所措。她更喜欢用多一点谈话来庄严地迎接新房客——关于天气、请“帮手”的困难、把茶叶渣倒进洗脸盆管道的年轻女房客等等。所有这些看似漫无目的的闲聊，实际上都有一个非常真实的目的：它能让毫无防备的房东太太看清前来占她便宜的陌生人。她几乎没好好看看这位先生，甚至不知道他的名字，而他已经付了一周租金并安顿下来了。
+
+成交如此迅速，施勒太太倒有些措手不及。她向来喜欢多寒暄几句，才算郑重其事地迎进一位新房客——聊聊天气，叹叹如今“帮佣”难请，再数落几句把茶叶渣往洗脸池下水管里倒的年轻女房客，诸如此类。这些看似漫无目的的闲聊其实大有深意：好让孤立无援的房东太太摸清这位上门“算计”她的陌生人究竟是什么底细。可她连这位先生的模样还没仔细瞧清，名字也没问着，人家就已经付了一周房租、安顿下来了。
 
 ===Original===
 Aubrey divined the cause of her hesitation, and gave her his business card.
@@ -226,7 +234,8 @@ Aubrey sat down in a rocking chair by the window, tucked the muslin curtain to o
 He took out his pyjamas and threw them on the bed; put his toothbrush and razor on the washbasin, laid hairbrushes and O. Henry on the bureau. Feeling rather seriocomic he loaded his small revolver and hipped it. It was six o’clock, and he wound his watch. He was a little uncertain what to do: whether to keep a vigil at the window with the opera glasses, or go down in the street where he could watch the bookshop more nearly. In the excitement of the adventure he had forgotten all about the cut on his scalp, and felt quite chipper. In leaving Madison Avenue he had attempted to excuse the preposterousness of his excursion by thinking that a quiet weekend in Brooklyn would give him an opportunity to jot down some tentative ideas for Daintybits advertising copy which he planned to submit to his chief on Monday. But now that he was here he felt the impossibility of attacking any such humdrum task. How could he sit down in cold blood to devise any “attention-compelling” layouts for Daintybits Tapioca and Chapman’s Cherished Saratoga Chips, when the daintiest bit of all was only a few yards away? For the first time was made plain to him the amazing power of young women to interfere with the legitimate commerce of the world. He did get so far as to take out his pad of writing paper and jot down
 
 ===Chinese===
-他拿出睡衣扔在床上；把牙刷和剃须刀放在洗脸台上，把发刷和欧·亨利文集放在五斗柜上。感到有些哭笑不得，他给小左轮手枪装上子弹，别在腰间。六点了，他给表上发条。他有点不确定该做什么：是拿着观剧镜在窗边守夜，还是走到街上能更近地监视书店。在冒险的兴奋中，他完全忘记了头皮上的伤口，感觉相当精神。离开麦迪逊大道时，他试图为这次荒谬的远足找借口，想着在布鲁克林安静地度周末会给他机会记下一些为Daintybits广告文案准备的初步想法，他计划周一提交给上司。但现在他在这里，感到无法进行如此枯燥的任务。当最精致的一口（daintiest bit）只有几码远时，他怎么能冷静地为Daintybits木薯淀粉（Daintybits Tapioca）和查普曼珍藏萨拉托加薯片（Chapman's Cherished Saratoga Chips）设计任何“引人注目”的版面？他第一次清楚地认识到年轻女性干扰世界正常商业的惊人力量。他确实拿出了信纸便签簿，记下了
+
+他掏出睡衣扔到床上，把牙刷和剃须刀搁在洗脸台上，发刷和欧·亨利文集摆上五斗柜。带着几分啼笑皆非的心情，他给小左轮装上子弹，别在腰间。六点整了，他给表上紧发条。他一时拿不定主意该怎么办：是拿观剧镜守在窗边，还是下街去近距离盯梢。一兴奋起来，他早把头皮上的伤口抛到脑后，浑身精神抖擞。离开麦迪逊大道时，他曾替这趟荒唐的出行找过借口，心想在布鲁克林过个清静周末，正好趁机草拟几条“美味一口”广告文案的初步构想，周一交差。可如今身在此处，他只觉得根本静不下心来干那等枯燥差事。当天下最精致的一口（daintiest bit）就在几码之外时，他哪还有心思冷静地为“美味一口”木薯淀粉（Daintybits Tapioca）和查普曼珍藏萨拉托加薯片（Chapman's Cherished Saratoga Chips）设计“引人注目”的版面？他头一回真切领教了年轻姑娘搅乱世间正当商业的惊人魔力。不过他还是掏出信纸便签簿，写下了
 
 ===Original===
 These delicate wafers, crisped by a secret process, cherish in their unique tang and flavour all the life-giving nutriment that has made the potato the King of Vegetables—
@@ -316,7 +325,8 @@ For a moment Aubrey thought of refusing to answer the call. Then it occurred to 
 “How do you do, friend and well-wisher,” said Aubrey genially.
 
 ===Chinese===
-“你好，朋友和祝福者（friend and well-wisher），”奥布里亲切地说。
+
+“你好，‘好心朋友’，”奥布里和气地说。
 
 ===Original===
 “I schust want to warn you that Gissing Street is not healthy for you,” said the voice.
@@ -340,7 +350,8 @@ For a moment Aubrey thought of refusing to answer the call. Then it occurred to 
 “Well, Herr Freund,” he said, “if you’re the well-wisher I met on the bridge last night, watch your step. I’ve got your number.”
 
 ===Chinese===
-“好吧，弗罗因德先生（Herr Freund），”他说，“如果你是昨晚在桥上遇到的那个祝福者，小心点。我已经认出你了。”
+
+“好吧，弗罗因德先生（Herr Freund），”他说，“要是你就是昨晚桥上遇到的那位‘好心朋友’，那可得留神脚下。我已经摸清你的底细了。”
 
 ===Original===
 There was a pause. Then the other repeated, ponderously, “I am a friend. Gissing Street is not healthy for you.” There was a click, and he had rung off.
@@ -364,7 +375,8 @@ There was no longer any doubt in his mind that something sinister was afoot. He 
 It was on Monday that a bookloving friend had first told him of the existence of the shop on Gissing Street. On Tuesday evening he had gone round to visit the place, and had stayed to supper with Mr. Mifflin. On Wednesday and Thursday he had been busy at the office, and the idea of an intensive Daintybit campaign in Brooklyn had occurred to him. On Friday he had dined with Mr. Chapman, and had run into a curious string of coincidences. He tabulated them:—
 
 ===Chinese===
-周一，一个爱书的朋友第一次告诉他吉辛街有家书店的存在。周二晚上，他去参观了那家店，并留下来和米夫林先生共进晚餐。周三和周四，他一直在办公室忙，布鲁克林Daintybit强化营销活动的点子在他脑海中浮现。周五，他与查普曼先生共进晚餐，遇到了一连串奇特的巧合。他列出了它们：——
+
+周一，一位爱书的朋友头一回向他提起吉辛街上有这么一家书店。周二傍晚他登门拜访，并留下来与米夫林先生共进晚餐。周三、周四他在办公室忙得不可开交，脑子里冒出了在布鲁克林搞一场“美味一口”强化推广活动的点子。周五他与查普曼先生共进晚餐，撞上了一连串蹊跷的巧合。他逐条列了出来：——
 
 ===Original===
 1. The Lost ad in the Times on Friday morning.
@@ -378,15 +390,16 @@ It was on Monday that a bookloving friend had first told him of the existence of
 9. The telephone message from “a friend”—a friend with an obviously Teutonic voice.
 
 ===Chinese===
-1. 周五早上《时报》上的失物广告。
-2. 电梯里拿着那本据称丢失的书的厨师——他就是奥布里周二晚上在书店看到的那个人。
-3. 在吉辛街上再次看到那个厨师。
+
+1. 周五早上《时报》上的寻物启事。
+2. 电梯里拿着那本据称遗失的书的厨师——正是奥布里周二晚上在书店见过的那个人。
+3. 在吉辛街上再次撞见那位厨师。
 4. 书被送回书店。
-5. 米夫林曾说这本书是被从他那里偷走的。那么为什么它会被登广告或送回？
-6. 书被重新装订。
-7. 在温特劳布药店发现了书的原始封面。
-8. 桥上事件。
-9. 来自“朋友”的电话留言——一个明显带有条顿口音的朋友。
+5. 米夫林曾说这本书是被人偷走的。那对方为何既登寻物启事又把书送回来？
+6. 书被重新装帧。
+7. 在温特劳布药店里发现了书的原始封面。
+8. 大桥遇袭事件。
+9. 来自“朋友”的警告电话——一个明显带着条顿口音的朋友。
 
 ===Original===
 He remembered the face of anger and fear displayed by the Octagon chef when he had spoken to him in the elevator. Until this oddly menacing telephone message, he could have explained the attack on the Bridge as merely a haphazard footpad enterprise; but now he was forced to conclude that it was in some way connected with his visits to the bookshop. He felt, too, that in some unknown way Weintraub’s drug store had something to do with it. Would he have been attacked if he had not taken the book cover from the drug store? He got the cover out of his bag and looked at it again. It was of plain blue cloth, with the title stamped in gold on the back, and at the bottom the lettering London: Chapman and Hall. From the width of the backstrap it was evident that the book had been a fat one. Inside the front cover the figure 60 was written in red pencil—this he took to be Roger Mifflin’s price mark. Inside the back cover he found the following notations—

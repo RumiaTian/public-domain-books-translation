@@ -84,9 +84,10 @@ The river was low, a shining network about reefs of smooth granite boulders. A b
 “No people there. Not the right sort. Nobody lives here. But long ago a prosperous lot of Chinese miners had this clearing. They did rather well, too.”
 
 ===Chinese===
+
 「你这一提，倒真有几分像。要不要我放几响爆竹，免得它们挤过来围住我们？」
 
-「不顶事。得有比我们想得出的更周章的法子。烟草在你背包里。你注意到那堆火多快就烧塌下去了吗？」
+「不顶事。得有比我们想得出的更周章的法子。烟草在你背包里。你注意到他们多快就把火生起来了吗？」
 
 「他们不怕林子里的人吗？」
 

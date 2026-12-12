@@ -490,7 +490,7 @@ He stepped up on the stone hob as he spoke, and then swung his leg over the bric
 Meggie suffered herself to be led down the dusty passage, Campion in front of her, and Abbershaw behind.
 
 ===Chinese===
-说话间，他已蹬上石砌的炉台，一条腿挥过炉膛后面的砖背墙——他们这才看清，那墙不过三英尺来高——随即没了踪影。梅吉跟着过去，阿伯肖也一跃而上。不出三分钟，他们已钻出杂物间，坎皮恩掀开了远处墙角那口大箱子的盖子。
+说话间，他已蹬上石砌的炉台，一条腿挥过炉膛后面的砖背墙——他们这才看清，那墙不过三英尺来高——随即没了踪影。梅吉跟着过去，阿伯肖也一跃而上。不出三分钟，他们已钻进了杂物间，坎皮恩掀开了远处墙角那口大箱子的盖子。
 
 梅吉由他引着，走下那条积尘的暗道，坎皮恩在前，阿伯肖殿后。
 

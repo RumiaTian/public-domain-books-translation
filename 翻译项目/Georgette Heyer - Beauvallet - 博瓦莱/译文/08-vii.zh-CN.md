@@ -156,7 +156,7 @@ Merchants and moneychangers no longer congregated in the church, as they had don
 Beauvallet came up with a score of young gallants, exchanging Court gossip. His glance swept over these; he clove a way through them, and looked keenly round. Over the heads of two foppish gentlemen who eyed him with disfavour, he saw a bluff, square-set man, with a fierce golden beard, and long grey eyes set slightly slanting in a broad face. This man stood with feet planted wide, and arms akimbo, talking to an elderly gentleman in a long cloak. He wore a peascod doublet, hugely bombasted, and a jewel in one ear.
 
 ===Chinese===
-店主同他相熟，恭恭敬敬地迎他进门，忙不迭地为这位贵客张罗房间。德雷克爵士确实下榻在店里，只是当天一早出去了，去了哪儿，店主也不知道。不过十一点钟订下了一席酒饭，有位霍金斯师傅要来——不，不是约翰师傅，是他兄弟——店主想，威廉·卡文迪什爵士（Sir William Cavendish）同另外几位也会到。
+店主同他相熟，恭恭敬敬地迎他进门，忙不迭地为这位贵客张罗房间。德雷克爵士确实下榻在店里，只是当天一早出去了，去了哪儿，店主也不知道。不过十一点钟订下了一席酒饭，有位霍金斯先生要来——不，不是约翰先生，是他兄弟——店主想，威廉·卡文迪什爵士（Sir William Cavendish）同另外几位也会到。
 
 “给我添一副餐具，瓦德洛（Wadloe）。”尼古拉斯爵士说罢便出了门，去寻弗朗西斯爵士，或是随便哪位碰巧在外的朋友。
 
@@ -164,7 +164,7 @@ Beauvallet came up with a score of young gallants, exchanging Court gossip. His 
 
 商人和钱商已不再聚在教堂里了——仅仅二十年前他们还是那样——但圣保罗步道仍是每一位想出门露脸的宫廷子弟的聚首之地。谁想见朋友，或是听听最新的消息，就非上圣保罗步道去不可，在那里迟早准能遇上城中大半的名人。
 
-博瓦莱遇上一伙年轻子弟，正互相交换着宫廷的闲话。他的目光从这些人身上一扫而过，从人丛中劈开一条路，敏锐地四下张望。越过两名对他侧目而视的浮华绅士的头顶，他望见一个率直的、横阔敦实的汉子，一部威凛的金胡子，宽脸上那双灰色的长眼微微斜嵌着。这人两脚大叉开始立，两手叉腰，正同一位穿长斗篷的老绅士谈话。他穿一件衬垫得鼓鼓囊囊的豆荚式紧身上衣，一只耳朵上坠着一颗珠宝。
+博瓦莱遇上一伙年轻子弟，正互相交换着宫廷的闲话。他的目光从这些人身上一扫而过，从人丛中劈开一条路，敏锐地四下张望。越过两名对他侧目而视的浮华绅士的头顶，他望见一个率直的、横阔敦实的汉子，一部威凛的金胡子，宽脸上那双灰色的长眼微微斜嵌着。这人两脚大叉开站立，两手叉腰，正同一位穿长斗篷的老绅士谈话。他穿一件衬垫得鼓鼓囊囊的豆荚式紧身上衣，一只耳朵上坠着一颗珠宝。
 
 ===Original===
 Sir Nicholas pushed through the crowd, and raised his hand in greeting. The square man saw; his narrow eyes opened wider; he waved, and came to meet Beauvallet through the press. “What, my Nick!” he rumbled. His voice had some strength, as if he were accustomed to make himself heard above wind and cannon-shot. “Why, my bully!” He grasped Beauvallet’s hand, and clapped him on the shoulder. “Whence do ye spring? God’s light, I am glad to see you, lad!”
@@ -230,7 +230,7 @@ Drake cocked a wise eyebrow in Beauvallet’s direction; young Cavendish looked 
 ===Chinese===
 屋里起了一阵小小的骚动，一声“老天，疯子尼古拉斯！”，接着是一片乱糟糟的欢迎。
 
-在座的有弗罗比舍，淡然地招呼了一声；有威廉·霍金斯师傅，一位穿粗呢衣裳的敦实汉子；有他的侄子小理查德，站在卡文迪什身旁——海狗堆里的一位宫廷子弟；有约翰·戴维斯师傅，一个粗犷的汉子；此外零零散散还有几位，多半是尼古拉斯爵士认识的。不多时，椽子便被掷来掷去的荒唐故事、阵阵大笑和酒杯的碰响震得嗡嗡回荡。德雷克家长似的坐在桌首，让尼古拉斯爵士坐在右手边，弗罗比舍坐在左手边。弗罗比舍朝博瓦莱皱起眉头，说道：“我听说你要回来了；你手下有些人同我手下有些人在加兰特·霍华德碰过头。干的好事！据我所知，你航行还带着女人。怎么回事，博瓦莱？”
+在座的有弗罗比舍，淡然地招呼了一声；有威廉·霍金斯先生，一位穿粗呢衣裳的敦实汉子；有他的侄子小理查德，站在卡文迪什身旁——海狗堆里的一位宫廷子弟；有约翰·戴维斯先生，一个粗犷的汉子；此外零零散散还有几位，多半是尼古拉斯爵士认识的。不多时，椽子便被掷来掷去的荒唐故事、阵阵大笑和酒杯的碰响震得嗡嗡回荡。德雷克家长似的坐在桌首，让尼古拉斯爵士坐在右手边，弗罗比舍坐在左手边。弗罗比舍朝博瓦莱皱起眉头，说道：“我听说你要回来了；你手下有些人同我手下有些人在加兰特·霍华德碰过头。干的好事！据我所知，你航行还带着女人。怎么回事，博瓦莱？”
 
 德雷克朝博瓦莱这边扬起一条心照不宣的眉毛；小卡文迪什看上去还想多听一些，却不大敢在这群显赫人物中间放开嗓门。
 
@@ -280,15 +280,15 @@ Cavendish, listening bright-eyed to all this discourse, ventured a word here and
 “Long speech, over a tankard of rare beer. I hear the great John grows greater still, Richard.”
 
 ===Chinese===
-这话逗得戴维斯师傅突然大笑，随即谈起一项酝酿中的远征——去寻找西北航道，他对那航道的存在笃信不疑。“是啊，你是个疯了心的流浪汉，尼克，可你要是肯出去闯闯，我这儿有你的位子。”
+这话逗得戴维斯先生突然大笑，随即谈起一项酝酿中的远征——去寻找西北航道，他对那航道的存在笃信不疑。“是啊，你是个疯了心的流浪汉，尼克，可你要是肯出去闯闯，我这儿有你的位子。”
 
-这话引出一场众人的议论，夹着几句粗鄙的打趣，还有对戴维斯师傅那股认真劲儿的不痛不痒的揶揄。
+这话引出一场众人的议论，夹着几句粗鄙的打趣，还有对戴维斯先生那股认真劲儿的不痛不痒的揶揄。
 
 卡文迪什亮着眼睛听这一席高谈，时不时试着插上一两句，不久便说起自己的打算。他有三条船正在整装，预备远征西印度，正急着一心追随摆在他面前的英勇榜样。尼古拉斯爵士祝他一路顺风，又为他这趟冒险干了一杯。他发觉小理查德·霍金斯那双庄重的、若有所思的灰眼睛正望着自己，便朝他抛去一句俏皮话，小理查德红了脸，笑了。
 
 “这奶娃娃也随你出海，德雷克？”尼古拉斯爵士说。“唉哟！我上回离开他时，他还没脱襁褓呢！”
 
-“是啊，是啊。”德雷克说。“这些霍金斯家的人全是一个模子——生来就该吃海上饭。你在普利茅斯同老霍金斯师傅谈过了么？”
+“是啊，是啊。”德雷克说。“这些霍金斯家的人全是一个模子——生来就该吃海上饭。你在普利茅斯同老霍金斯先生谈过了么？”
 
 “长谈了一场，就着一大杯上好的啤酒。我听说，了不起的约翰越发了不起了，理查德。”
 
@@ -308,7 +308,7 @@ But it was not until much later, when these two sat alone in the empty room, ove
 
 “为那个好日子干一杯！”博瓦莱说。
 
-弗罗比舍插进来打听博瓦莱的打算；戴维斯师傅从一盘鳗鱼跟前回过神来，攥起拳头捶着桌子，大声邀博瓦莱随他一同出海去找西北航道。
+弗罗比舍插进来打听博瓦莱的打算；戴维斯先生从一盘鳗鱼跟前回过神来，攥起拳头捶着桌子，大声邀博瓦莱随他一同出海去找西北航道。
 
 博瓦莱一笑岔开，给了弗罗比舍一个含糊其辞的回答。德雷克又斜眼看了过来。
 

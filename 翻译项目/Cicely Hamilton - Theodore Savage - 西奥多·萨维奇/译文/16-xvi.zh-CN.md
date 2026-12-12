@@ -1,4 +1,4 @@
-## XVI
+## XVI / 第十六章
 
 ===Original===
 When they had him down and helpless at their feet, a dry branch was thrust into the embers and, as it flamed, held aloft that the light might fall upon his face. To him it revealed the half-dozen faces that looked down at him—weatherworn, hairy and browned with dirt, the eyes, for the moment, aglow with the pleasure of the hunter who has tracked and snared his prey. They held their prey and gazed at it, as they would have gazed at and measured a beast they had roped into helplessness. Satisfaction at the capture shone in their faces; the natural and grim satisfaction of him who has met and mastered his natural enemy. That, for the moment, was all; they had met with a man and overcome him. Curiosity, even, would come later.
@@ -8,11 +8,12 @@ Theodore, after his first instinctive lunge and struggle, lay motionless—flacc
 "For God's sake—I wasn't doing any harm. If you'll only listen—my wife. All that I want…"
 
 ===Chinese===
+
 他们把他摁倒在地、无力反抗时，有人把一根干树枝塞进余烬，等它烧着后高高举起，让火光照亮他的脸。火光让他看清了俯视他的那六张面孔——饱经风霜，毛发丛生，沾满污垢，眼睛因捕获猎物的猎人般的快感而闪闪发光。他们抓住了猎物，打量着它，就像打量和估量一头被绳索困住的野兽。捕获的满足感写在他们脸上；那是遭遇并制服天敌之人自然而冷酷的满足。在那一刻，仅此而已；他们遇到了一个人，制服了他。好奇心，甚至，要到后来才出现。
 
-西奥多在最初本能的挣扎之后，便一动不动地躺着——松弛而被打败了；他痛苦地瞬间明白，人依然是他逃入荒野之前的样子——追猎彼此、撕裂彼此的兽人。在火把的光线下，那些肮脏粗陋的面孔凶猛而兽性十足；俯视他的眼睛有着动物般瞪视的专注。他预料会挨一刀或捅一刀而死，于是闭上眼睛不去看那逼近的死亡；然而他却清晰得如同亲眼所见一般，看见了艾达（Ada）坐在营火旁的身影，蜷缩着倾听他的脚步声。倾听着他，在可怕的黑暗中凝视着——一夜又一夜可怕的黑暗。在对妻儿心碎的怜悯折磨中，他结结巴巴地为自己的生命求情。
+西奥多在最初本能的挣扎之后，便一动不动地躺着——松弛而被打败了；他痛苦地瞬间明白，人依然是他逃入荒野之前的样子——追猎彼此、撕裂彼此的兽人。在火把的光线下，那些肮脏粗陋的面孔凶猛而兽性十足；俯视他的眼睛有着动物般瞪视的专注。他预料会挨一刀或捅一刀而死，于是闭上眼睛不去看那逼近的死亡；然而他却清晰得如同亲眼所见一般，看见了艾达坐在营火旁的身影，蜷缩着倾听他的脚步声。倾听着他，在可怕的黑暗中凝视着——一夜又一夜可怕的黑暗。在对妻儿心碎的怜悯折磨中，他结结巴巴地为自己的生命求情。
 
-"看在上帝的份上——我没有做任何坏事。只要你们听我说——我的妻子。我想要的只是她……"
+“看在上帝的份上——我没有做任何坏事。只要你们听我说——我的妻子。我想要的只是她……”
 
 ===Original===
 If they were moved they did not show it, and it may be they were not moved—having lived, themselves, through so much of misery and bodily terror that they had ceased to respond to its familiar workings in others. Fear and the expression of fear to them were usual and normal, and they listened undisturbed while he tried to stammer out his pleading. Not only undisturbed but apparently uninterested; while he spoke one was twisting the knife from his belt and another taking stock of the contents of his food-bag; and he had only gasped out a broken sentence or two when the holder of the torch—as it seemed the leader—cut him short with "Are you alone?" Once satisfied on that head he listened no more, but dropped the torch back on to the fire and kicked apart the dying embers. The action was apparently a sign to move on; the hands that gripped Theodore dragged him to his feet and urged him forward; and, with a captor holding to either arm, he stumbled out of the clump of stark trees into the open desert—now whitened by a moon at the full.
@@ -20,7 +21,8 @@ If they were moved they did not show it, and it may be they were not moved—hav
 There was little enough talk amongst his captors as, for more than two hours, they thrust and guided him along; such muttered talk as there was, was not addressed to their prisoner and he judged it best to be silent. It was—so he guessed—the red shine of his fire that had drawn attention to his presence; and, the fear of instant death removed, he drew courage from the thought that the men who held and hurried him must be dwellers in some nearby village. Once he had reached it and been given opportunity to tell his story and explain his presence, they would cease to hold him in suspicion—so he comforted himself as they strode through the wilderness in silence.
 
 ===Chinese===
-如果他们被打动了，他们也没有表露出来，而且很可能他们并没有被打动——他们自己经历了太多苦难和肉体的恐惧，以至于对他人的苦难已经麻木了。恐惧和恐惧的表达对他们来说是寻常和正常的，他们不动声色地听着他结结巴巴地哀求。不仅不动声色，而且显然毫无兴趣；他说话时，一个在从腰带上解刀子，另一个在清点他的食物袋里有什么；他才喘着气说出一两个残破的句子，那个举火把的人——似乎是领头的——就用"你是一个人吗？"打断了他。一旦确认了这一点，他便不再听了，而是把火把扔回火堆，踢散了将熄的余烬。这个动作显然是出发的信号；抓住西奥多的两只手把他拽起来，催促他往前走；两边各有一个押送者架着他的胳膊，他跌跌撞撞地走出光秃秃的树丛，来到开阔的荒野上——此刻已被满月照得一片银白。
+
+如果他们被打动了，他们也没有表露出来，而且很可能他们并没有被打动——他们自己经历了太多苦难和肉体的恐惧，以至于对他人的苦难已经麻木了。恐惧和恐惧的表达对他们来说是寻常和正常的，他们不动声色地听着他结结巴巴地哀求。不仅不动声色，而且显然毫无兴趣；他说话时，一个在从腰带上解刀子，另一个在清点他的食物袋里有什么；他才喘着气说出一两个残破的句子，那个举火把的人——似乎是领头的——就用“你是一个人吗？”打断了他。一旦确认了这一点，他便不再听了，而是把火把扔回火堆，踢散了将熄的余烬。这个动作显然是出发的信号；抓住西奥多的两只手把他拽起来，催促他往前走；两边各有一个押送者架着他的胳膊，他跌跌撞撞地走出光秃秃的树丛，来到开阔的荒野上——此刻已被满月照得一片银白。
 
 押送他的人一路上几乎没怎么说话，两个多小时里他们推搡着、引导着他前进；偶尔的低语也不是对囚犯说的，他觉得最好保持沉默。是——他猜测——他篝火的红色光芒暴露了他的存在；而当即死的恐惧消除后，他从一个想法中汲取了勇气：这些抓住他、催促他赶路的人一定是附近某个村庄的居民。一旦到达那里，有机会讲述自己的经历、解释自己的来意，他们就会消除对他的怀疑——他这样安慰自己，任由他们沉默地穿过荒野。
 
@@ -54,13 +56,14 @@ Theodore told him; while the steel-blue eyes searched his face as well as they m
 "… And so," he ended uncertainly, "they found me. I wasn't doing any harm. … I suppose they saw my fire? …"
 
 ===Chinese===
-"过来，"他说——话音刚落，西奥多就被推到他跟前。"放开他"——西奥多被松开了。有人得到示意，从火堆旁的柴堆上点燃一根木棍举起来；有那么一会儿，直到木棍燃尽，一片寂静，老人仔细端详着这个陌生人。突如其来的光亮让推搡和拥挤停了下来，人群和西奥多一起，等待老人发话。
 
-"告诉我，"命令终于来了，"你在这里做什么。告诉我一切"——他抬起一根脏瘦的手指，像是一种威胁——"你在我们的地盘上做什么，你从哪里来，你想要什么？……说实话，否则对你没好处。"
+“过来，”他说——话音刚落，西奥多就被推到他跟前。“放开他”——西奥多被松开了。有人得到示意，从火堆旁的柴堆上点燃一根木棍举起来；有那么一会儿，直到木棍燃尽，一片寂静，老人仔细端详着这个陌生人。突如其来的光亮让推搡和拥挤停了下来，人群和西奥多一起，等待老人发话。
 
-西奥多告诉了他；那双钢蓝色的眼睛在昏暗中尽可能仔细地审视着他的脸，半隐半现的人群默默站着。他讲述了他和艾达一起度过的生活；讲述他们与同伴完全隔绝将近两年的日子；讲述孩子的到来以及随之而来的对妻子帮助的需求——他始终意识到，不仅审判者那审视、毫不退缩的目光在注视着他，房间角落和阴影中那些怀疑的眼睛也在盯着他。他有两三次在讲述中犹豫了，被那漫长而持续的沉默所压迫；因为自始至终没有任何评论、没有一句感兴趣或鼓励的话——只有一次，当他停顿下来希望得到鼓励时，老人命令道"继续！"他继续说下去，努力稳住声音，对抗着他不知道是什么的敌意、怀疑和恐惧。
+“告诉我，”命令终于来了，“你在这里做什么。告诉我一切”——他抬起一根脏瘦的手指，像是一种威胁——“你在我们的地盘上做什么，你从哪里来，你想要什么？……说实话，否则对你没好处。”
 
-"……于是，"他不确定地结束了，"他们发现了我。我没有做任何坏事。……我想他们看到了我的篝火？……"
+西奥多告诉了他；那双钢蓝色的眼睛在昏暗中尽可能仔细地审视着他的脸，半隐半现的人群默默站着。他讲述了他和艾达一起度过的生活；讲述他们与同伴完全隔绝将近两年的日子；讲述孩子的到来以及随之而来的对妻子帮助的需求——他始终意识到，不仅审判者那审视、毫不退缩的目光在注视着他，房间角落和阴影中那些怀疑的眼睛也在盯着他。他有两三次在讲述中犹豫了，被那漫长而持续的沉默所压迫；因为自始至终没有任何评论、没有一句感兴趣或鼓励的话——只有一次，当他停顿下来希望得到鼓励时，老人命令道“继续！”他继续说下去，努力稳住声音，对抗着他不知道是什么的敌意、怀疑和恐惧。
+
+“……于是，”他不确定地结束了，“他们发现了我。我没有做任何坏事。……我想他们看到了我的篝火？……”
 
 ===Original===
 From someone in the darkness behind him came a grunt that might indicate assent—then, again, there was silence that lasted. The dumb, heavy threat of it was suddenly intolerable and Theodore broke it with vehemence.
@@ -80,21 +83,22 @@ It was the first question only that was answered.
 "I don't know," said the old man and shrugged his lean shoulders. "But you haven't any right on it. It's ours."
 
 ===Chinese===
+
 身后黑暗中有人发出一声或许是表示赞同的咕哝——然后又是持续的沉默。那沉默中无声而沉重的威胁突然变得无法忍受，西奥多激烈地打破了它。
 
-"看在上帝的份上告诉我你们打算怎么办！我的要求不高，而且不是为我自己要求的。如果你们自己帮不了我，一定有别的人能帮我——告诉我这是哪里，我该去哪里。我的妻子——她需要帮助。"
+“看在上帝的份上告诉我你们打算怎么办！我的要求不高，而且不是为我自己要求的。如果你们自己帮不了我，一定有别的人能帮我——告诉我这是哪里，我该去哪里。我的妻子——她需要帮助。”
 
 他的爆发没有得到实际的回应，但一些半隐半现的身影动了动，他听到阴影中有低语声，他以为是女人的声音。
 
-"告诉我这是哪里，"他重复道，"我能去哪里寻求帮助。"
+“告诉我这是哪里，”他重复道，“我能去哪里寻求帮助。”
 
 只有第一个问题得到了回答。
 
-"你在我们的地盘上。"
+“你在我们的地盘上。”
 
-"你们的地盘——但这是哪里？在英格兰的什么地方？"
+“你们的地盘——但这是哪里？在英格兰的什么地方？”
 
-"我不知道，"老人说着，瘦削的肩膀耸了耸。"但你没有权利在这里。这是我们的地。"
+“我不知道，”老人说着，瘦削的肩膀耸了耸。“但你没有权利在这里。这是我们的地。”
 
 ===Original===
 He pushed back his chair and stood up to his full, tall height; then, raising his hand, addressed the assembly of his followers.
@@ -118,25 +122,26 @@ The "No" in answer was vigorous; refusal, it seemed, was unanimous. Theodore tri
 "And are you—for letting him go?"
 
 ===Chinese===
+
 他把椅子向后一推，站直了高大的身躯；然后抬起手，向聚集的追随者们讲话。
 
-"你们都听到了他说的话，也知道他想要什么。现在让我听听你们的想法。大声说出来，别在彼此耳边嘀咕。"
+“你们都听到了他说的话，也知道他想要什么。现在让我听听你们的想法。大声说出来，别在彼此耳边嘀咕。”
 
 他放下手臂，站着等待回应；片刻之后，房间后面有人答话了。
 
-"现在是冬天，"一个男人的声音说，半是不满，半是挑衅，"我们自己都不够吃。我们不想要更多张嘴了——我们已经多得养不活了。"一阵赞同的低语鼓励了他，他继续说——声音更大了，边说边挤过人群。"我们自顾自，他也得自顾自。他被带到我们的地盘上，我们能放他走他就该谢天谢地了。他凭什么到那儿去？"
+“现在是冬天，”一个男人的声音说，半是不满，半是挑衅，“我们自己都不够吃。我们不想要更多张嘴了——我们已经多得养不活了。”一阵赞同的低语鼓励了他，他继续说——声音更大了，边说边挤过人群。“我们自顾自，他也得自顾自。他在我们的地盘上被我们抓到，我们肯放他走他就该谢天谢地了。他凭什么到那儿去？”
 
 这一次赞同的低语更响了，第二个声音盖过它喊道：
 
-"要是我们再在这里抓到他，可没这么容易脱身！"
+“要是我们再在这里抓到他，可没这么容易脱身！”
 
 随后的赞同不只是赞同；掌声涌起，几乎成了喧嚣。老人抬起结节的手让众人安静下来。
 
-"那么你们不收留他？不想要他？"
+“那么你们不收留他？不想要他？”
 
-回答的"不"字很有力；拒绝似乎是全体一致的。西奥多试图说话，想解释他所要求的只是……但那只结节的手又抬了起来。
+回答的“不”字很有力；拒绝似乎是全体一致的。西奥多试图说话，想解释他所要求的只是……但那只结节的手又抬了起来。
 
-"那么你们——愿意放他走？"
+“那么你们——愿意放他走？”
 
 ===Original===
 The words dropped out slowly and were followed by a hush—significant as the question itself. This much was clear to the listener: that behind them lay a fear and a threat. The nature of the threat could be guessed at—since they would not keep him and dared not let him go; but where and what was the motive for the fear that had prompted the slow, sly question and the uneasy silence that followed it? He heard his own heartbeats in the long uneasy silence—while he sought in vain for the reason of their dread of one man and tried in vain to find words. It seemed minutes—long minutes—and not seconds till a voice made answer from the shadows:
@@ -146,9 +151,10 @@ The words dropped out slowly and were followed by a hush—significant as the qu
 And at the words, as a signal, came voices from this side and that—speech hurried, excited and tumultuous. It wasn't safe—what did they know of him and how could they prove his story true? He might be a spy—now he knew where to find them, knew they had food, he might come back and bring others with him! When he tried to speak the voices grew louder, over-shouted him—and one man at his side, gesticulating wildly, cried out that they would be mad to let him go, since they could not tell how much he knew. The phrase was taken up, as it seemed in panic—by man after man and woman after woman—they could not tell how much he knew! They pressed nearer as they shouted, their faces closing in on him—spitting, working mouths and angry eyes. They were handling him almost; and when once they handled him—he knew it—the end would be sure and swift. He dared not move, lest fingers went up to his throat. He dared not even cry out.
 
 ===Chinese===
+
 字眼缓缓落下，随之而来的是沉默——那沉默的含义如同问题本身一样意味深长。听者清楚地意识到：沉默背后隐藏着恐惧和威胁。威胁的性质可以猜到——因为他们既不愿收留他，又不敢放他走；但是，是什么动机驱使了那个缓慢、狡猾的问题和随后不安的沉默，那恐惧又来自何处、是什么？在那漫长的不安沉默中，他听到了自己的心跳——他徒劳地寻找他们惧怕一个人的原因，徒劳地试图找话说。仿佛过了几分钟——漫长的几分钟——而不是几秒钟，才有一个声音从阴影中答道：
 
-"如果不够安全的话就不行。"
+“如果不够安全的话就不行。”
 
 话音刚落，像一个信号，这边和那边都响起声音——急促、激动、嘈杂。不够安全——他们了解他什么，又怎么能证明他说的是真的？他可能是个间谍——现在他知道上哪儿找他们了，知道他们有食物，他可能还会带别人回来！他试图说话，但声音更大了，盖过了他——他身边一个男人疯狂地比划着，叫嚷说放他走是疯了，因为他们不知道他知道多少。这句话似乎在恐慌中被一个又一个男人、一个又一个女人接过去——他们不知道他知道多少！他们越喊越逼近，面孔向他围拢过来——唾沫横飞、嘴巴翕动、眼睛里满是怒火。他们几乎要动手了；一旦他们动了手——他知道——结局将是必然而迅速的。他不敢动，怕手指会掐上他的喉咙。他甚至不敢叫喊。
 
@@ -158,9 +164,10 @@ It was the old man who saved him with another call for silence. Not out of mercy
 "If they came again"—he jerked his head towards the open—"we should be a man the stronger. Now they are stronger than we are—by nearly a dozen. …"
 
 ===Chinese===
+
 是老人再次要求安静，救了他。不是出于仁慈——那张布满皱纹、肮脏的脸上没什么仁慈可言——而是因为，似乎还有另一个问题需要考虑。
 
-"如果他们再来"——他朝开阔地扬了扬头——"我们就多一个人手。现在他们比我们多将近一打……"
+“如果他们再来”——他朝开阔地扬了扬头——“我们就多一个人手。现在他们比我们多将近一打……”
 
 ===Original===
 At least it was reprieve and Theodore knew himself in safety, if only for a passing moment. For their own comfort, if not for his, his guards escorted him to the fire in the open, where they crouched down, stolid and watchful, Theodore between them—exhausted by emotion and flaccid both in body and mind. There was a curious relief in the knowledge that he had shot his last bolt and can do nothing more to save himself; that whatever befell him—release or swift death—was a happening beyond his control. No effort more was required of him and all that he could do was to wait.

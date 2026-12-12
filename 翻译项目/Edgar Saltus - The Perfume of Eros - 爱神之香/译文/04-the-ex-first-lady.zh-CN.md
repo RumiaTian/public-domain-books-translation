@@ -52,7 +52,7 @@ In that surprise and bewilderment the neighborhood joined. Scandalized at the sc
 
 ===Chinese===
 玛丽看见那车，猜出了这错，便如小猫般满是顽皮，对这持续不断的滑稽津津乐道。因那些花仍源源不绝地涌进那条寒酸的街。每天，叫科恩先生莫名其妙地吃惊、叫他女儿同样地摸不着头脑的，是一盒光彩照人的玫瑰被送了出来。
-左邻右舍也加入了这场惊奇与困惑。对这桩丑闻深感愤慨的科恩，盘问马夫、盘问司机。他本可省了这番事。随后他到花店去查问。可那里找不到一个人对任何事晓得半点。他早已盘问过丽贝卡。他觉得，任她如何否认，她也必是卷入了什么深不可测的风月案。可丽贝卡——她的商业本能发育得极美——不仅否认，还安抚父亲。她告诉父亲，这些玫瑰值钱。再者，值钱的东西便能卖。于是便卖了。可那车之消失，与它之出现同样地莫明其妙。待它不再来，科恩先生觉得自己遭了劫。他已把那些玫瑰当作了家产。
+左邻右舍也加入了这场惊奇与困惑。对这桩丑闻深感愤慨的科恩，盘问马夫、盘问司机。他本可省了这番事。随后他到花店去查问。可那里找不到一个人对任何事晓得半点。他早已盘问过丽贝卡。他觉得，任她如何否认，她也必是卷入了什么深不可测的风月案。可丽贝卡——她的商业本能发育得极美——不仅否认，还安抚父亲。她告诉父亲，这些玫瑰值钱。再者，值钱的东西便能卖。于是便卖了。可那车之消失，与它之出现同样地莫名其妙。待它不再来，科恩先生觉得自己遭了劫。他已把那些玫瑰当作了家产。
 
 ===Original===
 Marie meanwhile, whom the humor of the situation had amused, ended by worrying over it. She was a good girl, as such conscientious, and it troubled her, at first only a little and then very much, to think that Loftus must believe that she was knowingly accepting his flowers. Moreover, her father had commented upon them; in commenting he had wondered. Marie began to fear that Loftus might discover the mistake and turn in and inundate her. She did not know quite what to do. She thought of writing to him, very distantly, in the third person, or else anonymously. But the letter did not seem to get itself framed. Then, from thinking of that, she fell to thinking of him.

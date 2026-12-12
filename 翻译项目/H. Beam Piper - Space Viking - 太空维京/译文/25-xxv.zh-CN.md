@@ -8,11 +8,12 @@ The delegation who had come out from Gram in the yacht of the Duke of Bigglerspo
 Paytrik Morland, who was Gram-born and had been speaking for a return in force to fight against Omfray of Glaspyth and his supporters, defected from them at once. He had been on Marduk and knew who Zaspar Makann was; he had made friends with the Royal Navy officers, and had been shocked to hear that they were now enemies. Manfred Ravallo and Boake Valkanhayn, among the more articulate of the Raid-Xochitl-Now party, snatched up the idea and seemed convinced that they’d thought of it themselves all along. Valkanhayn had been on Gimli and talked to Mardukan naval officers; Ravallo had brought Princess Bentrik to Tanith and heard her stories on the voyage. They began adducing arguments in support of Trask’s thesis. Of course Dunnan and Makann were in collusion. Who tipped Dunnan off that the *Victrix* would be on Audhumla? Makann; his spies in the Navy tipped him. What about the *Honest Horris*; wasn’t Makann blocking any investigation about her? Why was Admiral Shefter retired as soon as Makann got into power?
 
 ===Chinese===
+
 「你们以为我怕了索奇特尔的维克托？」他质问道。「就那六艘船？凭我们在这里的家底，大可以把它们打成一圈碎屑，在塔尼丝外围拼出一条新的范艾伦带来。我们真正的敌人在马杜克，不在索奇特尔；他的名字叫扎斯帕·马坎。扎斯帕·马坎，还有安德雷·邓南，那个我从格拉姆出来追猎的人；他们已经结成了同盟，而且我相信，邓南本人眼下就在马杜克。」
 
 乘比格勒斯港公爵的游艇从格拉姆赶来的代表团成员不为所动。马杜克对他们来说只是个名字，是那些剑世界人谁也没亲眼见过的、传奇般的旧联邦文明星球之一。扎斯帕·马坎连个名字都算不上。再说，自伊莱恩·卡瓦尔遇害、*「企业号」*被劫以来，格拉姆本地出了那么多大事，他们早把安德雷·邓南忘了个一干二净。这一下，他们就落到了下风。他们想要说服的那些人，也就是塔尼丝新贵族的那五十来名成员，说的是一种他们听不懂的语言。他们连这个论断本身都没听懂，更不用说反驳了。
 
-佩特里克·莫兰是格拉姆土生土长，本来一直主张打回格拉姆去，同格拉斯皮斯的奥姆弗雷及其党羽决个高下，此刻立刻倒戈了。他到过马杜克，知道扎斯帕·马坎是何许人物；他同王家海军的军官们交上了朋友，如今听闻他们成了敌人，不禁愕然。曼弗雷德·拉瓦洛（Manfred Ravallo）和博克·瓦尔肯海恩在「即刻远征索奇特尔」派里算是口齿比较伶俐的，闻言一把抓住这个说法，而且似乎深信，这是他们自己一早就想到的。瓦尔肯海恩去过吉姆利，同马杜克海军军官谈过话；拉瓦洛把本特里克亲王夫人送到了塔尼丝，一路听她讲过那些事。两人开始援引论据，支持特拉斯克的论点。邓南和马坎当然是在勾结。是谁给邓南递的话，说*「维克特里克斯号」*会在奥德姆布拉？是马坎；他在海军里的密探给他递的话。还有*「诚实霍里斯号」*呢？不是马坎一直在阻挠对它的任何调查吗？为什么马坎一掌权，谢夫特上将就退了役？
+佩特里克·莫兰是格拉姆土生土长，本来一直主张打回格拉姆去，同格拉斯皮斯的奥姆弗雷及其党羽决个高下，此刻立刻倒戈了。他到过马杜克，知道扎斯帕·马坎是何许人物；他同王家海军的军官们交上了朋友，如今听闻他们成了敌人，不禁愕然。曼弗雷德·拉瓦洛和博克·瓦尔肯海恩在「即刻劫索奇特尔」派里算是口齿比较伶俐的，闻言一把抓住这个说法，而且似乎深信，这是他们自己一早就想到的。瓦尔肯海恩去过吉姆利，同马杜克海军军官谈过话；拉瓦洛把本特里克亲王夫人送到了塔尼丝，一路听她讲过那些事。两人开始援引论据，支持特拉斯克的论点。邓南和马坎当然是在勾结。是谁给邓南递的话，说*「维克特里克斯号」*会在奥德姆布拉？是马坎；他在海军里的密探给他递的话。还有*「诚实霍里斯号」*呢？不是马坎一直在阻挠对它的任何调查吗？为什么马坎一掌权，谢夫特上将就退了役？
 
 ===Original===
 “Well, here; we don’t know anything about this Zaspar Makann,” the confidential secretary and spokesman of the Duke of Bigglersport began.
@@ -52,11 +53,10 @@ By this time, the big room in which they were meeting had become a babel of voic
 “You people want us to abandon a planet we’ve built up from nothing, and all the time and money we’ve invested in it, to go back to Gram and pull your chestnuts out of the fire? Gehenna with you! We’re staying here and defending our own planet. If you’re smart, you’ll stay here with us.”
 
 ===Chinese===
+
 到这时，他们聚会的这间大厅已经闹成一片人声鼎沸，人人都想叫别人相信，这件事自己早就心里有数。跟着，「回格拉姆」派挨了致命的一刀：乔里斯公爵的使节们原指望从洛塔尔·菲尔那里得到最坚实的支持，他却倒了过去。
 
 「你们这帮人，要我们扔下一颗我们从一无所有建起来的星球，扔下我们投进去的全部光阴和金钱，回格拉姆去替你们火中取栗？你们见欣嫩谷的鬼去吧！我们就留在这儿，保卫我们自己的星球。你们识相的话，就留下来跟我们一块儿干。」
-
----
 
 ===Original===
 The Bigglersport delegation was still on Tanith, trying to recruit mercenaries from the King of Tradetown and dickering with a Gilgamesher to transport them to Gram, when the big lie turned into something like the truth.
@@ -126,13 +126,12 @@ There was a stir behind him; turning, he saw Princess Bentrik and the boy enter 
 He motioned them forward and turned away, shooing everybody else out of the room.
 
 ===Chinese===
+
 他身后起了一阵骚动；回头一看，只见本特里克亲王夫人和那男孩正走进屋来。他站起身。
 
 「这些我们回头再谈。这儿有几位客人来了。……」
 
 他招手让他们上前，自己转过身去，把其余的人统统轰出了房间。
-
----
 
 ===Original===
 The news was all over Rivington, and then all over Tanith, while the pinnace was still coming down. There was a crowd at the spaceport, staring as the little craft, with its blazon of the crowned and planet-throned dragon, settled onto its landing legs, and reporters of the Tanith News Service with their screen pickups. He met Prince Bentrik, a little in advance of the others, and managed to whisper to him hastily:
@@ -172,6 +171,7 @@ Something big and warm and soft was trying to push between them; a dog with long
 “Lady Valerie, will you come with us?” he asked. “I’m going to find quarters for Princess Myrna.”
 
 ===Chinese===
+
 「这儿不会再出什么可怕的事了，米尔娜公主。您身边都是朋友；是同您订过条约的朋友。还记得吗？」
 
 孩子哭了起来，哭得好不伤心。「那时候，我只是个玩家家的女王。现在我懂了，他们从前说起爷爷和爸爸哪天不当国王了，都是什么意思。爸爸连国王都没当上！」
@@ -179,8 +179,6 @@ Something big and warm and soft was trying to push between them; a dog with long
 一个又大又暖又软的东西正往他们两人中间挤；是一条长着金色长毛、耷拉着耳朵的狗。一年半的工夫，小狗崽能长得叫人吃惊。莫普西正想舔他的脸。他攥住狗的项圈，直起身来。
 
 「瓦莱丽女士，您愿意同我们一道来吗？」他问。「我要去给米尔娜公主安排住处。」
-
----
 
 ===Original===
 “Is it Princess Myrna, or is it Queen Myrna?” he asked.
@@ -220,13 +218,14 @@ The pinnace in which they had made the trip to Tanith had taken a few hits, too,
 “When I left, six ships of the former Royal Navy, that had gone over to Makann. Four fifteen-hundred-footers, same class as the *Victrix*, and two thousand-footers. Then, there were four of Andray Dunnan’s ships﻿—”
 
 ===Chinese===
+
 「那就是六十天出头了，」奥托·哈卡曼说。「指望一个月球基地顶住一整颗行星，撑上这么久，日子未免太长了。」
 
 「那是座坚固的基地。建于四百年前，那时马杜克正同另外六颗行星结成的联合力量作战。有一次，它在连绵不断的攻击之下坚守了将近一年。打那以后，就一直不断地加固。」
 
 「那他们能拿什么去攻它？」哈卡曼追问。
 
-「我离开时，有六艘倒向马坎的前王家海军军舰。四艘一千五百英尺级的，同*「维克特里克斯号」*一个船型，外加两艘两千英尺级的。另外，还有安德雷·邓南的四艘船——」
+「我离开时，有六艘倒向马坎的前王家海军军舰。四艘一千五百英尺级的，同*「维克特里克斯号」*一个船型，外加两艘一千英尺级的。另外，还有安德雷·邓南的四艘船——」
 
 ===Original===
 “You mean, he really is on Marduk?”
@@ -288,11 +287,10 @@ Fifteen hundred hours, less the five hundred Bentrik was in space from Marduk. H
 “It may take us a little time to get an effective fleet together. Even after we get through arguing about it. Argument,” he told Bentrik, “is not exclusively a feature of democracies.”
 
 ===Chinese===
+
 一千五百小时，减去本特里克从马杜克出来、在太空里花去的五百小时。他来不及估算从马杜克其他各贸易星球到吉姆利的航程时间，也没有人估得出会有多少艘船响应。
 
 「我们要凑起一支真正顶用的舰队，恐怕得花上一点时间。哪怕等我们吵完这一架，也还是一样。吵架这件事嘛，」他对本特里克说，「可不是民主政体独有的风景。」
-
----
 
 ===Original===
 Actually, there was very little argument, and most of that among the Mardukans. Prince Bentrik insisted that Crown Princess Myrna would have to be taken along; King Mikhyl would be either dead or brainwashed into imbecility by now, and they would have to have somebody to take the throne. Lady Valerie Alvarath, Sir Thomas Kobbly, the tutor, and the nurse Margot refused to be separated from her. Prince Bentrik was equally firm, with less success, on leaving his wife and son on Tanith. In the end, it was agreed that the entire Mardukan party would space out on the *Nemesis*.
@@ -312,9 +310,8 @@ The problem broke into two halves: the purely naval action that would be fought 
 The *Grendelsbane* came in from Beowulf, and the *Sun Goddess* from Amaterasu. Three independent Space Viking ships were still in orbit on Tanith; they joined the expedition. There would be trouble with them on Marduk; they’d want to loot. Let the Mardukans worry about that. They could charge it off as part of the price for letting Zaspar Makann get into power in the first place.
 
 ===Chinese===
-*「格伦德尔克星号」*从贝奥武夫开到，*「太阳女神号」*（Sun Goddess）从天照开到。另有三艘独立的太空维京船还停在塔尼丝轨道上；它们也加入了远征。到了马杜克，这几艘船是要惹祸的；它们要抢东西。让马杜克人自己操心去吧。当初纵容扎斯帕·马坎上台，这笔账总归要付，记在那份代价里就是了。
 
----
+*「格伦德尔克星号」*从贝奥武夫开到，*「太阳女神号」*从天照开到。另有三艘独立的太空维京船还停在塔尼丝轨道上；它们也加入了远征。到了马杜克，这几艘船是要惹祸的；它们要抢东西。让马杜克人自己操心去吧。当初纵容扎斯帕·马坎上台，这笔账总归要付，记在那份代价里就是了。
 
 ===Original===
 There were twelve spacecraft in line outside the Moon of Tanith, counting the three independents and the forcibly chartered Gilgamesher troop-transport; that was the biggest fleet Space Vikings had ever assembled in their history. Alvyn Karffard said as much while they were checking the formation by screen.
@@ -354,11 +351,10 @@ Trask smiled. He’d begun to suspect something of the sort a couple of years ag
 Trask pressed the button on the desk in front of him. A light went on over Kirbey’s control panel as one would on each of the other ships. He said, “Jumping,” around the stem of his pipe, and twisted the red handle and shoved it in.
 
 ===Chinese===
+
 「你们几位谁文明谁不文明的闲篇儿，磕完了没有？」古特·柯比问。「磕完了就发信号。其余各船都准备好跃迁了。」
 
 特拉斯克按下面前桌上的按钮。柯比的控制面板上方亮起一盏灯，其余各船上也各有一盏同时亮起。他咬着烟斗嘴说了声「跃迁」，拧动红色手柄，一推到底。
-
----
 
 ===Original===
 Four hundred and fifty hours, in the private universe that was the *Nemesis*; outside, nothing else existed, and inside there was nothing to do but wait, as each hour carried them six trillion miles nearer to Gimli. At first, the ruthless and terrible Space Viking, Steven, Count of Ravary, was wildly excited, but before long he found that there was nothing exciting going on; it was just a spaceship, and he’d been on ships before. Her Highness the Crown Princess, or maybe her Majesty the Queen of Marduk, stopped being excited about the same time, and she and Steven and Mopsy played together. Of course, Myrna was only a girl, and two years younger than Steven, but she was, or at least might be, his sovereign, and beside, she had been in a space action, if you call what lies between a planet and its satellite space and if you call being shot at without being able to shoot back an action, and Relentless Ravary, the Interstellar Terror, had not. This rather made up for being a girl and a mere baby of going-on-ten.
@@ -368,7 +364,8 @@ One thing, there were no lessons. Sir Thomas Kobbly fancied himself as a landsca
 Sharll Renner and Captain Rainer approached him, during the cocktail hour before dinner, some hundred hours short of emergence.
 
 ===Chinese===
-在*「复仇女神号」*这个自成一体的小宇宙里，过了四百五十个小时；外面什么都不存在，里面除了等待也无事可做，每个小时都把他们朝吉姆利拉近六万亿英里。起初，那位凶残可怕的太空维京人、拉瓦里伯爵史蒂文还兴奋得不行，可没过多久他就发现，根本没有什么可兴奋的；这不过是一艘飞船，而且他从前也上过船。王储公主殿下——或者该叫马杜克女王陛下——也差不多在同时不再兴奋了，便同史蒂文和莫普西一道玩儿。当然，米尔娜不过是个女孩，还比史蒂文小两岁，可她是、至少可能是他的君主；再说，她还经历过一场太空战——前提是你肯把行星与卫星之间的那点空隙叫作太空，又肯把只许挨打、无从还手叫作战斗的话——而『冷酷无情的拉瓦里，星际煞星』却没经历过。这就多少补回了她身为女孩、又不过是个快满十岁的小娃娃的亏欠。
+
+在*「复仇女神号」*这个自成一体的小宇宙里，过了四百五十个小时；外面什么都不存在，里面除了等待也无事可做，每个小时都把他们朝吉姆利拉近六万亿英里。起初，那位凶残可怕的太空维京人、拉瓦里伯爵史蒂文还兴奋得不行，可没过多久他就发现，根本没有什么可兴奋的；这不过是一艘飞船，而且他从前也上过船。王储公主殿下——或者该叫马杜克女王陛下——也差不多在同时不再兴奋了，便同史蒂文和莫普西一道玩儿。当然，米尔娜不过是个女孩，还比史蒂文小两岁，可她是、至少可能是他的君主；再说，她还经历过一场太空战——前提是你肯把行星与卫星之间的那点空隙叫作太空，又肯把只许挨打、无从还手叫作战斗的话——而「冷酷无情的拉瓦里，星际煞星」却没经历过。这就多少补回了她身为女孩、又不过是个快满十岁的小娃娃的亏欠。
 
 还有一桩好处：不用上课了。托马斯·科布利爵士自命风景画家，把大半时间都花在同范恩·拉奇争论画技上；史蒂文的家庭教师赖纳船长是位正常空间领航员，同沙尔·伦纳一见如故。这么一来，瓦莱丽·阿尔瓦拉特女士就闲下来了。自告奋勇帮她消磨时光的志愿者大有人在，怎奈「官阶自有官阶的特权」；特拉斯克亲自负责，务使她不至被舰上的烦闷过分折磨。
 

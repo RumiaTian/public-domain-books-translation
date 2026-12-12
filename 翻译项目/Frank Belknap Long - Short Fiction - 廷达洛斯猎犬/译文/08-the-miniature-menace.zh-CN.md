@@ -5,13 +5,9 @@
 
 ===Chinese===
 
-​
+
 
 ### I / 一
-
-### I /
-
-### I / 
 ===Original===
 
 The sky was harsh with the flare of rocket jets when Captain Ralph Langford emerged from his deep space cruiser on the Mars City landing field. There was a girl standing alone at the far end of the field, and for a moment Langford thought it might be Joan, irrational as the thought was. Of course, Joan couldn’t be here; he was to see her at the hospital. He started across the field, blinking in the glare, his eyes shining with a warm gratefulness to be home again; as he approached the solitary figure, he could see it was not Joan, though there was a resemblance. He was so engrossed that he didn’t notice the tall, eagle-eyed young Patrol officer who came striding toward him, until he heard the man’s voice.
@@ -25,14 +21,14 @@ No part of the field was unguarded. If the guards had orders to withhold their f
 
 ===Chinese===
 
-火箭喷口的烈焰把天空烤得刺眼，拉尔夫·兰福德上校（Ralph Langford）从他的深空巡航舰里走出来，踏在火星城着陆场上。场地远端孤零零立着一个姑娘，有一瞬间兰福德想，那兴许是琼——尽管这念头全无道理。琼当然不会在这儿；他该在医院见她。他朝场地那头走去，在强光里矄着眼，眼里闪着重归故里的暖意；走近那个孤单的身影，才看清不是琼，虽然像。他想得入神，竟没注意一个高挑的、鹰眼的年轻巡逻军官大步朝他走来，直到听见那人的嗓音。
-“您被捕了，长官！”青年说，手剳地敬到盔沿，“格尼总司令（Commander Gurney）的命令。”
+火箭喷口的烈焰把天空烤得刺眼，拉尔夫·兰福德上校（Ralph Langford）从他的深空巡航舰里走出来，踏在火星城着陆场上。场地远端孤零零立着一个姑娘，有一瞬间兰福德想，那兴许是琼——尽管这念头全无道理。琼当然不会在这儿；他该在医院见她。他朝场地那头走去，在强光里眯着眼，眼里闪着重归故里的暖意；走近那个孤单的身影，才看清不是琼，虽然像。他想得入神，竟没注意一个高挑的、鹰眼的年轻巡逻军官大步朝他走来，直到听见那人的嗓音。
+“您被捕了，长官！”青年说，手刷地敬到盔沿，“格尼总司令（Commander Gurney）的命令。”
 兰福德猛地抬头，随即绷紧了，摆出好斗的抗议。“慢着，中尉！你不能把我当寻常罪犯逮捕了送进牢里。委员会条例！你那几道杠才戴了多久，小子？”
 青年的眼神恭敬而同情，并不见怪。“对不起，长官，”他口气坚定，“格尼总司令上过委员会，认定您丧失了责任能力。”
 兰福德气红了脸。“原来如此。”他哼了一声。
 巡逻军官迟疑着。他本备好了一篇说辞，可对面这条大汉的名声，朝里传到水星，朝外传到冥王星的冻原。
 兰福德的拳头突然甩出去，正中青年的下巴，把他打得跪了下去。那个一直沉默旁观的姑娘倒抽一口气，转身像受惊的兔子一样跑了。兰福德没停下来道歉。谣传深空军官都有刀枪不入的命，可兰福德撒腿飞奔时心里明白，他的命悬在一根随时会转成猩红的线上。
-场地上没有一处不设岗。要是卫兵奉命不开火，他还有一线瞒天过海的指望；可要是他们奉命开火，他的命早封死了。他一路跑，眼前晃着自己栽进一片血与黑的汪洋，耳朵被震荡武器的空鸣震聋。他看见自己摊在着陆场上，嘴里一股死亡的味，头顶的空气里满是刺耳的、鬼似的酳酳。
+场地上没有一处不设岗。要是卫兵奉命不开火，他还有一线瞒天过海的指望；可要是他们奉命开火，他的命早封死了。他一路跑，眼前晃着自己栽进一片血与黑的汪洋，耳朵被震荡武器的空鸣震聋。他看见自己摊在着陆场上，嘴里一股死亡的味，头顶的空气里满是刺耳的、鬼似的噼啪声。
 
 ===Original===
 
@@ -56,7 +52,7 @@ Commander Gurney’s immobility was not unlike the roll of thunder in a vacuum.
 他突然想笑想喊，想嗷一嗓子，笑这有多荒唐。脑袋已经离了肩膀，在半空打转。可他还没抓住那根正往他脑瓜里灌狂喜的管子，持枪的卫兵已围满四周，举枪瞄他，喝令他举手。
 不妙的是他的两条胳膊像是抬不动。他一使劲，人就朝前栽，顺着坡道连滚带滑，两边全是跑动的人影。他在滑冰，在冰上撒欢。荒诞不经的欢。随后冰钻进了他的脑壳，厚厚地胀；他脚跟一并拢，脑子里的灯全灭了。
 ---
-灯再亮时，兰福德发觉自己正被背后一股稳稳的推力揢着，踉跄走进一间四壁空白的小屋。起先他当那是间牢房，可等眼睛适应了强光，才看见对面坐着一个男人，那人的头像悬在半空跳舞。
+灯再亮时，兰福德发觉自己正被背后一股稳稳的推力抵着，踉跄走进一间四壁空白的小屋。起先他当那是间牢房，可等眼睛适应了强光，才看见对面坐着一个男人，那人的头像悬在半空跳舞。
 “人带到，总司令！”一个粗嗓门说，“他昏过去了，可那也没拦住他拼死打了一架！”
 兰福德全不记得打过架，可卫兵的下巴淤肿着，像是真有过一场好斗。一张大书桌游进视野，坐着的那颗头也落回了他肩上。
 兰福德眨眨眼。冷光里面对着他的，是太阳系巡逻队的总司令，一个五十岁的、薄腮瘦颊的人，眯起的眼皮下那双眼冷得像玻璃，寒光闪闪。
@@ -101,7 +97,7 @@ Langford ignored the question. “Violence breeds violence, sir,” he said, wit
 ---
 冷光里，格尼桌上那尊小像逼真得叫人发寒。它做工无瑕；举起的前肢是叶绿色，腹部是鲑粉色，兰福德小心地转动它时，那对纱翅泛着幽幽的金属光。
 格尼不由得打了个小寒噤，注意到它的口器由一副切割的上颚和一条蜷曲的长膜组成，像蜜蜂的舌。巨大的复眼占了这张金属昆虫脸的上半。
-格尼的手已伸出去，眼看要合拢在那尊小像上；可兰福德目光里有什么叫他改了主意。手缩回来的同时，他盯住兰福德的脸，带着一个够不着果酱罐的乖孩子的邪火。
+格尼的手已伸出去，眼看要合拢在那尊小像上；可兰福德目光里有什么叫他改了主意。手缩回来的同时，他盯住兰福德的脸，带着一个够不着果酱罐的闹脾气孩子的邪火。
 “这同你抗命到底有什么鬼关系？”他炸雷似的质问，“那条船必定是用了星际空间翘曲推进，才会从小行星带正中凭空冒出来。而你故意放它跑了！”
 兰福德先闭了闭眼再答话。他又看见了太空的亿万星子、火星暗红的圆盘、外行星大站远远的光。他看见那条外星船发光的船身从虚空里隆起。前一刻，舷窗里还只是一片极远的星点和星点后淡淡的星云。那条船出现得像屏上凝出一幅像，从空荡荡的太空黑底里。
 兰福德前倾，目光里是拼命的急切。“单凭人家是异类，抵不上杀人的罪，长官！”他说，“不掂量后果就进攻一个异星种族，那是犯罪的蠢行，还给我们自己招大险。”
@@ -189,8 +185,6 @@ Part of the wonder he felt was due to his knowledge that he would soon be flying
 他心头那份惊奇，有一半是因为他知道，自己很快就要笔直穿过那枚铜板，飞向一座白色高楼——一座他豁出命也要攀上去的楼。
 
 ### II / 二
-
-### II / 
 ===Original===
 
 A grave-faced physician met Langford at the end of the corridor and beckoned him into a small white-walled room. The physician was not talkative; he didn’t need to be. The girl who sat under the bright lamps with her eyes swathed in bandages told Langford all he cared to know.
@@ -216,7 +210,7 @@ The physician’s voice became gentler. “We know so little about mutants.
 “我怕你受伤，亲爱的！”琼·兰福德低语，捧着他的头，食指顺着他湿漉漉的脸颊往下划，“我用了让我显得那么不一样、也吓着旁人的那另一种视力！”
 “你不该那样做！”兰福德皱眉道，“我没有真危险！”
 “他们在拿你当罪犯追捕！”
-说话间她把头转向克伦登医生（Dr. Crendon）。医生望向别处，觉出她的目光隔着绷罩落在他身上。
+说话间她把头转向克伦登医生（Dr. Crendon）。医生望向别处，觉出她的目光隔着绷带落在他身上。
 “补偿律，孩子，”他温和地说，“变种人是千里眼；在要紧处，他们的视界穿得最利。大自然赐一件无价之礼时，有时收回一件贱些的；谁也不知道为什么，连生物学家也不知道。”他一笑，“瞧，我又把非人格的当人说了。也许有一天，寻常视力会在我们所有人身上都变成残迹。”
 兰福德抬眼。医生正把手指竖在唇上，朝门一摆。兰福德迅速起身。一股寒风像灌进屋来，把他心里的暖全吹散了。
 门外，克伦登医生转过身，压着嗓子说。“我没有放弃希望！”他说，“可把握不大，谁也不知道为什么，变种人一落地视力就有缺陷，哪怕眼睛完全正常。”
@@ -282,7 +276,7 @@ Crendon hated himself for his sternness, but experience had taught him that it w
 他点头。“我不知道你逃没逃脱；这一直吊着我，直到二十分钟前你出现在我诊室。我一向喜欢你，兰福德；我自负地想，我见着老实人还认得出。”
 他伸出手，攥紧兰福德的手掌。“来吧！得趁她还读不到我的念头，把绷带拆了——不然她该知道我手术时有多怕。变种人知道我们个个都是骗子，兰福德；他们看得见我们身上所有的破绽，可他们明明看得见还能信我们、靠我们，那他们必定是新人种的先驱，路数比我们梦到的还多！”
 琼·兰福德要是真用她那奇异的目力偷听了，丈夫回到身边时她也毫无表示。廊子里那番话只把他从她身边带走了一瞬，可那一瞬，对兰福德和他妻子的内在视力，都像一世。
-你想，对一个蒙着眼、关在黑暗里、等着一纸裁决——一纸能叫未来蜕落进冰冷深渊的裁决——的女人，“时间”怎么还能拿分钟、拿钟点来量？“时间”又怎么还能有意义，当星星从天上退尽、一声日暮炮轰别了形世界的欢愉？对一个爱着、盼着的人——“时间”难道是钟面上走动的针量得出来的？
+你想，对一个蒙着眼、关在黑暗里、等着一纸裁决——一纸能叫未来蜕落进冰冷深渊的裁决——的女人，“时间”怎么还能拿分钟、拿钟点来量？“时间”又怎么还能有意义，当星星从天上退尽、一声日暮炮轰别了物质世界的欢愉？对一个爱着、盼着的人——“时间”难道是钟面上走动的针量得出来的？
 兰福德的手指飞快同妻子的交扣。“就是现在了，亲爱的！”他说。
 克伦登的手指微微发笨，他轻轻把琼的头从光那边转过来，动手拆绷带。
 “纱布垫没取完别睁眼，”他叮嘱，“也别直视灯光。起初你可能什么都看不见；你得有这个准备。”
@@ -314,8 +308,6 @@ As Crendon turned he saw that Langford had fallen to his knees beside his wife a
 克伦登转身时，看见兰福德已跪倒在妻子身边，抽搐般地呜咽，头埋在她臂弯里。他踮着脚轻轻出了屋。他心里空得出奇，仿佛情感的全部容量，早被他自己那套怀疑主义的酸液烧穿了。
 
 ### III / 三
-
-### III / 
 ===Original===
 
 Five minutes later Langford was replacing the bandages on Joan’s eyes. He felt like a man who was playing a game with a deadly, unseen antagonist in a room full of crouching shadows. No﻿—not a room. As he bent above his wife, his hand on her tumbled hair, the space about him seemed to fall away into darkness. And now he was gazing straight down the interplanetary deeps at a green world swimming in a nebulous haze. The haze dissolved, drifted away, and he saw the green hills of his native land.
@@ -647,7 +639,7 @@ Langford’s eyes were suddenly moist. “You couldn’t possibly look ridiculou
 “机械称霸？”兰福德的唇冷了，“什么样的称霸？您为什么袭击格尼总司令和他的人？”
 那火形像脉动着一种古怪的、向内的欢愉。兰福德觉出那欢愉一浪接一浪拍进他的脑子。
 “我没有袭击他们。我不会分裂，同你一样不会。可我看见他们伏在河边、满脸无情、等着逮你，我就进了他们的脑子，把他们赶下了河。
-“像一群聒噪的猴子，他们逃开我在他们心里种下的可怖影像。他们早就备好了相信我不止一个，是一大群，一片蜂涌。他们扑腾着游，游到力气用光。游不动了，他们从河里爬出来，跌跌撞撞穿过林子，逃着一些根本不存在的形。
+“像一群聒噪的猴子，他们逃开我在他们心里种下的可怖影像。他们早就备好了相信我不止一个，是一大群，一片蜂拥。他们扑腾着游，游到力气用光。游不动了，他们从河里爬出来，跌跌撞撞穿过林子，逃着一些根本不存在的形。
 “老天！”兰福德喃喃。
 “他们的武器如今沉在河底。那个又严又蠢的小个子，一副骨头架子，脸朝下栽进了河里；我还没赶到他身边，你已把他举起来了。你赢得了他不死的感恩。他会嘟囔，会冒火，可等他看见我的船消失在深空里，你就挂上绶带了，我的朋友。你会当上——对，高级司令！”
 “高级——”

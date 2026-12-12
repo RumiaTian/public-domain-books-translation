@@ -1,4 +1,4 @@
-### VII
+### VII / 第七章
 
 ===Original===
 It was the Queen’s habit to go every night, when the business of the day was done, to pray, along with the Lady Mary, in the small chapel that was in the roof of the castle. To vespers she went with all the Court to the big chapel in the courtyard that the King had builded especially for her. But to this little chapel, that was of Edward IV’s time, small and round-arched, all stone and dark and bare, she went with the Lady Mary alone. Her ladies and her doorguards they left at the stair foot, on a level with the sleeping rooms of the poorer sort, but up the little stairway they climbed by themselves, in darkness, to pray privately for the conversion of England. For this little place was so small and so forgotten that it had never been desecrated by Privy Seal’s men. It had had no vessels worth the taking, and only very old vestments and a few ill-painted pictures on the stone walls that were half hidden in the dust.
@@ -46,11 +46,12 @@ The Lady Mary maintained a long silence. The bat flittered, with a leathern rust
 In the darkness the lady’s voice maintained its bitter mirth, as it were the broken laughter of a soul in anguish.
 
 ===Chinese===
+
 「这事系于汝身，重于此土之上任何旁人，」她的声音在远处的阴影间回荡。一只被烛光引进来的蝙蝠，在她们近旁无形地翻飞。
 
 「究竟是何事？」玛丽公主问。
 
-「汝分明知晓，」王后答道，「愿汝素来祈祷的那位上帝——那位曾软化保罗（Paul）之心的上帝——在此刻软化汝的心！」
+「汝分明知晓，」王后答道，「愿汝素来祈祷的那位天主——那位曾软化保罗（Paul）之心的天主——在此刻软化汝的心！」
 
 玛丽公主久久缄默。蝙蝠带着革质的窸窣声，无形地在她们两张脸之间翻飞。玛丽终于开口，声音里满是讥刺与怨毒——
 
@@ -122,6 +123,7 @@ Katharine said patiently—
 “Why, you shall,” the Lady Mary said. “Let us presently go there.”
 
 ===Chinese===
+
 凯瑟琳耐心地说——
 
 「这些殷勤既得了报偿，你重登高位，尊荣加于你身，一整套宫廷环侍于你左右；此后你便当欣然以这邦国王家长公主的身份行事，永不讥诮、永不冷嘲你的父王，也永不把你那位蒙冤的王后母亲挂在嘴上。」
@@ -131,8 +133,6 @@ Katharine said patiently—
 「我要再求你一次，」王后说，「在你那烛光照在我脸上的房间里。」
 
 「好啊，你求定了，」玛丽公主说。「我们这就到那里去。」
-
----
 
 ===Original===
 They went down the dark and winding stair. At the foot the procession of the *coucher de la royne* awaited them, first being two trumpeters in black and gold, then four pikemen with lanthorns, then the marshal of the Queen’s household and five or seven lords, then the Queen’s ladies, the Lady Rochford that slept with her, the Lady Cicely Rochford; the Queen’s tiring-women, leaving a space between them for the Queen and the Lady Mary to walk in, then four young pages in scarlet and with the Queen’s favours in their caps, and then the guard of the Queen’s door, and four pikemen with torches whose light, falling from behind, illumined the path for the Queen’s steps. The trumpeters blew four shrill blasts and then four with their fists in the trumpet mouths to muffle them. The brazen cries wound down the dark corridors, fathoms and fathoms down, to let men know that the Queen had done her prayers and was going to her bed. This great state was especially devised by the King to do honour to the new Queen that he loved better than any he had had. The purpose of it was to let all men know what she did that she might be the more imitated.
@@ -174,6 +174,7 @@ The Queen spoke these words with a serious patience and a level voice; but when 
 “You will not let me finish my speech about our Saviour and His mother,” the Queen said. “You are afraid I should move you.”
 
 ===Chinese===
+
 王后说这些话时，神情郑重而耐心，语声平缓；但说到末尾，她伸出一只手，声音渐渐饱满起来。
 
 「啊，」她说，那张脸正对着姑娘的背影，恳切而凝重，「倘若你对这片生养了你我二人的青葱沃土还有半分爱恋——」
@@ -184,7 +185,7 @@ The Queen spoke these words with a serious patience and a level voice; but when 
 
 「好呀，好呀！」玛丽公主说。「趴吧！趴吧！我原以为你会羞于这样肚皮贴地、趴在我面前爬呢。」
 
-「我甘愿在尘土里爬，」凯瑟琳说。「我甘愿吻去世上最早贱之人鞋上的泥污，只要能以那方式为上帝的教会赢得——」
+「我甘愿在尘土里爬，」凯瑟琳说。「我甘愿吻去世上最卑贱之人鞋上的泥污，只要能以那方式为天主的教会赢得——」
 
 「好呀，好呀！」玛丽公主说。
 
@@ -206,9 +207,10 @@ She closed her eyes; she swallowed in her throat and then, starting up, she over
 “But the Church of God!” the Queen said. “The King’s Highness has promised me that upon the hour when you shall swear to do these things he will send the letter that ye wot of to our Father in Rome.”
 
 ===Chinese===
+
 玛丽公主在椅中猛地朝她转过身来。她脸色灰白，凹陷的太阳穴上皮肤颤动——
 
-「王后，」她喊道，「汝说，汝那几段关于上帝与灵魂的微末言语，便能教我辜负我母亲的记忆、忘却我受过的种种羞辱——汝这是渎神。」
+「王后，」她喊道，「汝说，汝那几段关于天主与灵魂的微末言语，便能教我辜负我母亲的记忆、忘却我受过的种种羞辱——汝这是渎神。」
 
 她闭上眼睛；喉头一哽，随即霍然起身，把椅子掀翻了。
 
@@ -218,7 +220,7 @@ She closed her eyes; she swallowed in her throat and then, starting up, she over
 
 「那么他们已经死了，戴上了殉道者的冠冕，」玛丽公主说。「其余那些从未援助过我、也从未为我母亲打过一拳的，就让他们在自己的异端里烂掉吧。」
 
-「可上帝的教会呢！」王后说。「国王陛下已经应许我：在你起誓行这些事的那一刻，他便把汝所知晓的那封信，发给我们在罗马的圣父。」
+「可天主的教会呢！」王后说。「国王陛下已经应许我：在你起誓行这些事的那一刻，他便把汝所知晓的那封信，发给我们在罗马的圣父。」
 
 ===Original===
 The Lady Mary laughed aloud—

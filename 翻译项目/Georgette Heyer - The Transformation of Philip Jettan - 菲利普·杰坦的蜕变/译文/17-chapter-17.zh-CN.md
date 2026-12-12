@@ -1,4 +1,4 @@
-## XVII / 十七
+## XVII / 第十七章
 
 ===Original===
 Mistress Cleone at Her Wits’ End
@@ -432,6 +432,7 @@ Cleone collapsed on to the couch.
 “Oh, I do, I do, I do!” wept Cleone.
 
 ===Chinese===
+
 “可惜，孩子，你还没死。我不容你落入布伦德比的魔爪，也不容你把他拒了之后闹出丑闻。要为你出力，我是太老了，可我知道有一位不老。”
 
 “莫里斯爵士，我求您了，别去同他说！您不明白！您——哦，站住，站住！”
@@ -470,8 +471,6 @@ Cleone collapsed on to the couch.
 
 “哦，我爱，我爱，我爱呀！”克莱奥妮哭着说。
 
----
-
 ===Original===
 François admitted Sir Maurice. His round face was perturbed. It cleared somewhat at the sight of Sir Maurice.
 
@@ -488,6 +487,7 @@ Sir Maurice laughed.
 François pointed to the library door.
 
 ===Chinese===
+
 弗朗索瓦开门迎进莫里斯爵士。他的圆脸上满是惶急。一见是莫里斯爵士，神色稍霁。
 
 “*Ah, m’sieur, entrez donc!*（啊，先生，快请进！）菲利普先生他简直疯啦！——他发狂，他在屋里走来走去，像头关在笼里的野兽！是为了一个女人，十拿九稳是为了一个女人！这我*depuis longtemps*（老早就）看出来了！出大事了！先生他*hors de lui-même*（魂儿都没了）！”
@@ -501,8 +501,6 @@ François pointed to the library door.
 “我做得到——立竿见影。他在哪儿？”
 
 弗朗索瓦指了指书房的门。
-
----
 
 ===Original===
 Philip literally pounced on his father.

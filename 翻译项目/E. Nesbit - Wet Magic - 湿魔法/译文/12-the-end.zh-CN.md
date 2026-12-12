@@ -208,7 +208,7 @@ But Francis was not to be found; it was only his name which was presented to the
 It was a glorious banquet. The only blot on its rapturous splendor was the fact that Cathay still remained Fido, the Queen’s pet﻿—and her eyes were still those cold, unremembering eyes which her brothers and sister could not bear to meet. Reuben sat at the right hand of the Queen, and from the moment he took his place there he seemed to think of no one else. He talked with her, sensibly and modestly, and Francis remarked that during his stay in Merland Reuben had learned to talk as you do, and not in the language of gypsy circus-people. The Commander-in-Chief of the Forces of the Under Folk sat at the left hand of his King. The King of the Mer Folk sat between his happy daughters, and the children sat together between the Chief Astrologer and the Curator of the Museum of Foreign Curiosities, who was more pleased to see them again than he had ever expected to be, and much more friendly than they had ever hoped to find him. Everyone was extremely happy, even Fido-which-was-Cathay, who sat on the Queen’s lap and was fed with delicacies from the Queen’s own plate.
 
 ===Chinese===
-那是一场盛大辉煌的宴会。唯一败兴的，是凯西仍旧是女王的爱宠菲多——她那双眼睛，依旧是那种冷冷的、不认人的眼睛，她的哥哥姐姐怎么也不忍心去对视。鲁本坐在女王右首；从落座那一刻起，他仿佛心里就再没有第二个人了。他同女王交谈，谈得有见地而又谦逊；弗朗西斯评论说，鲁本在人鱼国住的这一阵，学会了像你们这样说话，不再操那口吉普赛马戏班的腔调了。深渊族全军总司令坐在他的国王左首。人鱼族国王坐在他那两个喜气洋洋的女儿中间。孩子们则一块儿坐在御前大星官和外国奇珍博物馆馆长之间——那位馆长重见他们时那份欢喜，连他自己都始料未及；那份亲热劲儿，也远超出孩子们敢于指望的。人人都快活极了，连如今唤作菲多的凯西也不例外：她坐在女王膝上，专享女王自己碟中的珍馐美味。
+那是一场盛大辉煌的宴会。唯一败兴的，是凯西仍旧是女王的爱宠菲多——她那双眼睛，依旧是那种冷冷的、不认人的眼睛，她的哥哥姐姐怎么也不忍心去对视。鲁本坐在女王右首；从落座那一刻起，他仿佛心里就再没有第二个人了。他同女王交谈，谈得有见地而又谦逊；弗朗西斯评论说，鲁本在人鱼国住的这一阵，学会了像你们这样说话，不再操那口吉卜赛马戏班的腔调了。深渊族全军总司令坐在他的国王左首。人鱼族国王坐在他那两个喜气洋洋的女儿中间。孩子们则一块儿坐在御前大星官和外国奇珍博物馆馆长之间——那位馆长重见他们时那份欢喜，连他自己都始料未及；那份亲热劲儿，也远超出孩子们敢于指望的。人人都快活极了，连如今唤作菲多的凯西也不例外：她坐在女王膝上，专享女王自己碟中的珍馐美味。
 
 ===Original===
 It was at about the middle of the feast, just after everybody had drunk the health of the two Commanders-in-Chief, amid tempestuous applause, that a serving-fish whispered behind his fin to the Under Folk Queen:
@@ -244,7 +244,7 @@ The King took them, and feeling in the pocket of the coat drew out three golden 
 The Queen could not but agree﻿—though her heart was sore at losing the little Fido-Kathleen, of whom she had grown so fond. But she was hoping that Reuben would consent to let her adopt him, and be more to her than many Fidos. She administered the charm herself, and the moment Cathay had swallowed it the royal arms were loosened, and the Queen expected her pet to fly to her brothers and sister. But to Cathay it was as though only an instant had passed since she came into that hall, a prisoner. So that when suddenly she saw her brothers and sister honored guests at what was unmistakably a very grand and happy festival, and found herself in the place of honor on the very lap of the Queen, she only snuggled closer to that royal lady and called out very loud and clear, “Hullo, Mavis! Here’s a jolly transformation scene. That was a magic drink she gave us and it’s made everybody jolly and friends﻿—I am glad. You dear Queen,” she added, “it is nice of you to nurse me.”
 
 ===Chinese===
-女王不能不容应——尽管一想到要失去小菲多——小凯思琳——她就心头发酸，她早已疼极了这孩子。好在她还盼着鲁本肯让她收养，那样他对她的情分，赛过十个菲多。她亲手喂下了那道魔咒；凯西刚一咽下去，王家的臂膀便松开了。女王满心等着她的爱宠扑向哥哥姐姐。可对凯西来说，从她被当作俘虏带进这座大厅，到此刻，仿佛只过了一眨眼的工夫。所以，当她猛然看见哥哥姐姐成了这场明明白白又盛大又欢喜的宴席上的贵客，又发觉自己正坐在荣耀的位子上——女王的膝头——她只是往那位王家贵妇怀里偎得更紧，又清又亮地大声喊道：“喂，梅维斯！这场大变戏法可真带劲。她方才给我们喝的是一种魔水，把大家都变得高高兴兴、和和好好——我真高兴。亲爱的女王，”她添了一句，“你这样疼我、照看我，真好。”
+女王不能不答应——尽管一想到要失去小菲多——小凯思琳——她就心头发酸，她早已疼极了这孩子。好在她还盼着鲁本肯让她收养，那样他对她的情分，赛过十个菲多。她亲手喂下了那道魔咒；凯西刚一咽下去，王家的臂膀便松开了。女王满心等着她的爱宠扑向哥哥姐姐。可对凯西来说，从她被当作俘虏带进这座大厅，到此刻，仿佛只过了一眨眼的工夫。所以，当她猛然看见哥哥姐姐成了这场明明白白又盛大又欢喜的宴席上的贵客，又发觉自己正坐在荣耀的位子上——女王的膝头——她只是往那位王家贵妇怀里偎得更紧，又清又亮地大声喊道：“喂，梅维斯！这场大变戏法可真带劲。她方才给我们喝的是一种魔水，把大家都变得高高兴兴、和和好好——我真高兴。亲爱的女王，”她添了一句，“你这样疼我、照看我，真好。”
 
 ===Original===
 So everybody was pleased: only Princess Freia looked sad and puzzled and her eyes followed Ulfin as he bowed and made to retire from the royal presence. He had almost reached the door when she spoke quickly in the royal ear that was next to her.
@@ -280,7 +280,7 @@ So everybody was pleased: only Princess Freia looked sad and puzzled and her eye
 “If you’ll sit a little nearer to me, Father,” said Maia obligingly, “the young man can sit between you and my sister.”
 
 ===Chinese===
-“父王要是肯往我这边坐近一点儿，”迈亚殷勤地说，“这位年轻人就可以坐在您和我姐姐中间了。”
+“父王要是肯往我这边坐近一点儿，”迈亚殷勤地说，“这位年轻人就可以坐在您和我妹妹中间了。”
 
 ===Original===
 So that is where Ulfin found himself, and that was where he had never dared to hope to be.

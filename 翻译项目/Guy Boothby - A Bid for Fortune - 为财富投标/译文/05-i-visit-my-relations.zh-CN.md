@@ -7,9 +7,10 @@ Feeling that I should only look ridiculous if I stayed questioning the man any l
 
 > “Something terrible has happened to papa! I cannot tell you what, because I do not know myself. He went out this morning in the best of health and spirits, and returned half an hour ago trembling like a leaf and white as a sheet. He had only strength enough left to reach a chair in my sitting-room before he fainted dead away. When he came to himself again he said, ‘Tell your maid to pack at once. There is not a moment to lose. We start for Paris this evening to catch the next boat leaving Naples for Australia.’ I said, ‘But, papa!’ ‘Not a word,’ he answered ‘I have seen somebody this morning whose presence renders it impossible for us to remain an instant longer in England. Go and pack at once, unless you wish my death to lie at your door.’ After that I could, of course, say nothing. I have packed, and now, in half an hour, we leave England again. If I could only see you to say goodbye; but that, too, is impossible. I cannot tell what it all means, but that it is very serious business that takes us away so suddenly I feel convinced. My father seems frightened to remain in London a minute longer than he can help. He even stands at the window as I write, earnestly scrutinising everybody who enters the hotel. And now, my own﻿—”
 ===Chinese===
+
 那一瞬间，我简直不敢相信自己的耳朵。走了？他们为什么走了？究竟是什么缘故，能叫他们这么突然地离开英国？我就此事向门房打听，可他什么也说不上来，只知道他们头一天已动身去了巴黎，打算横穿欧陆，好赶上那不勒斯（Naples）发往澳大利亚的头班船。
 
-我觉得再盘问下去，只会显得自己可笑，便往他手里塞了点赏钱，慢慢踱回自己下榻的旅馆，想把这一切理出个头绪来。可是尽管我花了好几个钟头琢磨，仍得不出一个称心的结论。唯一要害的事实明摆着，无可争辩——他们走了。好在当晚的邮班送来了启示：一封在伦敦写就、于多佛尔（Dover）投寄的信。信上写道：
+我觉得再盘问下去，只会显得自己可笑，便往他手里塞了点赏钱，慢慢踱回自己下榻的旅馆，想把这一切理出个头绪来。可是尽管我花了好几个钟头琢磨，仍得不出一个称心的结论。唯一要害的事实明摆着，无可争辩——他们走了。好在当晚的邮班送来了启示：一封在伦敦写就、于多佛（Dover）投寄的信。信上写道：
 
 > “爸爸遇上可怕的事了！我没法告诉你是什么事，因为连我自己也不知道。他今天早晨出门时还身子骨硬朗、兴致极高，半个钟头前回来，却抖得像片树叶，脸白得像张纸。他剩下的那点力气，刚够走到我起居室里的一把椅子跟前，便直挺挺地昏死过去。等他回过神来，他说：‘告诉你的女佣，马上收拾行李。一刻也不能耽搁。我们今晚就动身去巴黎，赶下一班离开那不勒斯开往澳大利亚的船。’我说：‘可是，爸爸！’‘一个字也不许说，’他答道，‘今天早晨我见了一个人，有此人在场，我们连一秒钟也不能再留在英国。马上收拾去，除非你想让我的死算在你的头上。’这以后，我自然无话可说了。行李已经收拾停当，再过半个钟头，我们又要离开英国了。要是能见上你一面、道一声别，该有多好；可那也是办不到的。我说不清这一切究竟意味着什么，但叫我们走得这般仓促的，必定是干系重大的事，这一点我深信不疑。我父亲像是害怕在伦敦多待上一分钟。就在我写信的当儿，他还站在窗前，急切地端详着每一个走进旅馆的人。还有，我亲爱的——”
 
@@ -93,7 +94,8 @@ He nodded his head, and as he did so I noticed that the ostler stopped his work 
 
 He took himself into the inn without more ado, and I crossed the road towards the gates. They were locked, but the little entrance by the tumbledown cottage stood open, and passing through this I started up the drive. It was a perfect afternoon, the sunshine straggled in through the leafy canopy overhead and danced upon my path. To the right were the thick fastnesses of the preserves; while on my left, across the meadows I could discern the sparkle of water on a weir. I must have proceeded for nearly a mile through the wood before I caught sight of the house. Then, what a strange experience was mine.
 ===Chinese===
-我的老车夫也不问问我一声，径自把车赶进酒馆院子，将缰绳扔给一个马夫，跳下车来。我照着他的样子下了车，随后便打听铁门里头那地方叫什么名字。我这位亦师亦友的向导怪模怪样地瞧了我一两秒钟，才想起我初来乍到，说道：——
+
+我的老车夫也不问问我一声，径自把车赶进酒馆院子，将缰绳扔给一个马夫，跳下车来。我照着他的样子下了车，随后便打听铁门里头那地方叫什么名字。我这位亦师亦友的向导怪模怪样地瞧了我一两秒钟，才想起我初来乍到，说道：
 
 “那就是我跟你说的大宅（the Hall）呀。威廉爵士就住在那儿！”
 
@@ -143,15 +145,16 @@ He looked at me very sternly for almost a minute, not for a second betraying the
 
 “James was my younger brother. He misconducted himself gravely in England and was sent abroad. After a brief career of spendthrift extravagance in Australia, we never heard of him again. You may be his son, but then, on the other hand, of course, you may not. I have no means of judging.”
 ===Chinese===
+
 平台上方是一扇华美的彩色玻璃窗，一泓斑斓的光流泻进大厅；窗心一块菱形徽记上，正是大门口那令我百思不解的纹章。这样的厅堂，无论谁人得而有之，都不该再有奢求；然而笼罩着它的，仍旧是我在宅子各处都感觉到的那种贫穷与荒废的气息。我把这些看在眼里时，领路人已走到大厅尽头的一扇门前。他推开门，让我进去；我依言而入，只见一个身材颀长的老者神情严峻，正等着我的到来。
 
-他同他的仆人一样，通身黑衣，只除了颈间一条白领结，给他的身影平添几分半僧半俗的气象。他的脸瘦长而微瘪，下巴和上唇剃得精光，雪白的颊须剪得极短，从两腮直直地引上去，齐到他那双鹰隼般锐利的眼睛。他年纪约莫七十五岁上下，却不见老态。他用一种低沉单调的声音向我致意，指了指一把椅子，自己仍旧站着。
+他同他的仆人一样，通身黑衣，只除了颈间一条白领结，给他的身影平添几分半僧半俗的气象。他的脸瘦长而微瘪，下巴和上唇剃得精光，雪白的颊须剪得极短，从两腮直直地引上去，齐到他那双鹰隼般锐利的眼睛。他年纪约莫七十五岁上下，却颇显老态。他用一种低沉单调的声音向我致意，指了指一把椅子，自己仍旧站着。
 
 “我的仆人对我说，你自称姓哈特拉斯？”他开口道。
 
 “正是，”我答道，“我父亲是詹姆斯·戴莫克·哈特拉斯。”
 
-他极其严厉地注视了我将近一分钟，脸上丝毫不露惊诧之色。然后，他把双手指尖对指尖地合拢来——我后来发现，这是他思索时雷打不动的习惯——郑重地说道：——
+他极其严厉地注视了我将近一分钟，脸上丝毫不露惊诧之色。然后，他把双手指尖对指尖地合拢来——我后来发现，这是他思索时雷打不动的习惯——郑重地说道：
 
 “詹姆斯是我的弟弟。他在英格兰行止有亏，被送出了国门。此后他在澳大利亚过了一阵挥霍无度的短促日子，我们便再没听到他的音讯。你可能是他的儿子，不过话说回来，你自然也可能不是。我无从判断。”
 
@@ -168,6 +171,7 @@ He looked at me very sternly for almost a minute, not for a second betraying the
 
 “I admit nothing. What do you want with me? What do you come here for? You must see for yourself that I am too poor to be of any service to you, and I have long since lost any public interest I may once have possessed.”
 ===Chinese===
+
 “我以人格担保，”我答道，他这番话和话中夹带的暗指让我有点恼火，“不过您若还要进一步的凭证，我的行李箱里有一本拉丁文书，扉页上写着我父亲的名字，还有他亲笔的题字，言明那是他赠给我的。”
 
 “一本卡图卢斯（Catullus）？”
@@ -176,7 +180,7 @@ He looked at me very sternly for almost a minute, not for a second betraying the
 
 “那就得劳您大驾，得便时尽早把书还给我。那书是我的产业：1833 年 7 月 3 日上午十一点前后，我在伦敦舰队街（Fleet Street）约翰·伯恩斯（John Burns）的书铺里，花了十八便士买下它。一个星期之后，我弟弟把它拿走了，打那以后，我就再没能舍得给自己另置一册。”
 
-“那么您承认，这本书足以证明我父亲的身分了？”
+“那么您承认，这本书足以证明我父亲的身份了？”
 
 “我什么也不承认。你找我有什么事？你到这里来干什么？你自己也看得出，我穷得帮不上你任何忙，而且我从前纵然有过什么名望，也早已丢尽了。”
 
@@ -444,14 +448,15 @@ From the rectory I returned to my inn. What should I do now? London was worse th
 
 It was just the very thing. I was pining for a breath of sea air again. It was perfect weather for a cruise. I would go to Bournemouth, inspect the yacht at once, and, if she suited me, take her for a month or so. My mind once made up, I hunted up my Jehu, and set off for the train, never dreaming that by so doing I was taking the second step in that important chain of events that was to affect all the future of my life.
 ===Chinese===
+
 “恐怕是没有指望了，哈特拉斯先生，”牧师说，“老先生是个极其难缠的人物，而且这村子半数的家业、左近每一亩田地都是他的产业，我们人人都活在对他的恐惧战栗里。我们对那孩子没有一丝一毫的权利，除非能拿得出他确实虐待她的实证，很抱歉，我看是无能为力了。”
 
 我与父亲家族的第一次会面，便这样收了场。
 
 从牧师宅回到客栈，我该怎么办呢？心上人一走，伦敦于我比荒漠还不如，别的地方也一个赛一个地难耐。这时，酒馆雅座墙上的一张招贴映入了我的眼帘：
 
-> **出售或出租**，
-> 游艇「妖姬」号（*Enchantress*），
+> 出售或出租，
+> 游艇“妖姬”号（*Enchantress*），
 > 十吨。
 > 接洽处：伯恩茅斯（Bournemouth）斯克鲁与马奇姆公司（Screw & Matchem）。
 

@@ -120,7 +120,7 @@ We were standing side by side on the path, and when the caterpillar had advanced
 He shook it off his shoe on to the gravel path and trod on it.
 
 ===Chinese===
-午饭之后，我们懒洋洋地散了一两个钟头的步，或在花园里、或坐在柱廊下，大约四点光景，斯坦利和我动身去洗海水浴，沿的小径正经过我扔下药盒的那座喷泉。水又浅又清，我在水底看见了那只盒子白色的残骸。水已把硬纸板泡散了，它如今不过是几条湿烂的纸条与碎片。喷泉中央是一尊意大利式的大理石丘比特，腋下夹着一只酒囊，水便从那囊里喷出来。而正爬上它小腿的，是那只毛虫。尽管这事看来古怪、几乎难以置信，它想必是从那只支离破碎的囚笼里逃过了一劫，又游上了岸；此刻它就在那里，我伸手够它不着，一边这边那边地摇摆着，一边结它的茧。
+午饭之后，我们懒洋洋地散了一两个钟头的步，或在花园里、或坐在柱廊下，大约四点光景，斯坦利和我动身去洗海水浴，沿着那条经过我扔下药盒的喷泉的小径。水又浅又清，我在水底看见了那只盒子白色的残骸。水已把硬纸板泡散了，它如今不过是几条湿烂的纸条与碎片。喷泉中央是一尊意大利式的大理石丘比特，腋下夹着一只酒囊，水便从那囊里喷出来。而正爬上它小腿的，是那只毛虫。尽管这事看来古怪、几乎难以置信，它想必是从那只支离破碎的囚笼里逃过了一劫，又游上了岸；此刻它就在那里，我伸手够它不着，一边这边那边地摇摆着，一边结它的茧。
 
 接着，就在我凝视它之际，我再次觉得，它一如昨夜我所见的那只毛虫，看见了我；它挣脱了围在身周的丝线，沿着丘比特那条大理石的小腿爬了下来，像蛇一般划着水，穿过喷泉的水面，朝我游来。它的速度奇快（毛虫居然能游泳，这于我是闻所未闻），转眼之间便爬上了石盆那大理石的盆沿。就在这时，英格利斯走了过来。
 
@@ -140,7 +140,7 @@ The whole of the landing of the first floor below was invisible under the swarm 
 ===Chinese===
 整个下午，那无疑正从南方涌来的西罗科风（Sirocco），使空气越来越沉。那天夜里，我又一次上楼就寝时困得要命；可在我的困倦之下，不妨这样说，有一层意识，比前夜更强，告诉我宅子里有什么不对劲，有某种危险已迫在眉睫。然而我立刻便睡着了，过了多久我不知道——我或者真的醒了，或者梦见自己醒来——只觉自己必须立刻起身，*否则就太迟了*。随后（无论睡着还是醒着）我躺着与这股恐惧搏斗，对自己说，我不过是受了西罗科风之类的搅扰，神经错乱所致的猎物；可与此同时，在心头的另一处，不妨这样说，我又清清楚楚地知道：每多耽搁一刻，便多添一分危险。终于，这第二种感觉变得不可抗拒，我套上外衣和长裤，走出房间，到了平台上。这时我才看见，我已经耽搁得太久，已经来不及了。
 
-下面二楼整个平台，密密麻麻爬满了毛虫，已全然看不见地面。通往起居室的那两扇折门——正是从那起居室里，开着我昨夜见到它们的卧室——是关着的，可它们正从门缝里挤出来，又一只接一只地从钥匙孔里掉下来，挤过去时把自己拉成了一根细线，钻出来后又重新变得臃肿疙疸。有几只仿佛在探路，正沿着通往英格利斯房间那条过道的台阶嗅来嗅去；另几只则已爬上了通向我脚下那段楼梯最底下的几级。然而整个平台已被它们盖得严严实实：我被截断了。当我看见这一幕时，那将我攫住的、彻骨的恐怖，我实在无法以言辞传达。
+下面二楼整个平台，密密麻麻爬满了毛虫，已全然看不见地面。通往起居室的那两扇折门——正是从那起居室里，开着我昨夜见到它们的卧室——是关着的，可它们正从门缝里挤出来，又一只接一只地从钥匙孔里掉下来，挤过去时把自己拉成了一根细线，钻出来后又重新变得臃肿疙瘩。有几只仿佛在探路，正沿着通往英格利斯房间那条过道的台阶嗅来嗅去；另几只则已爬上了通向我脚下那段楼梯最底下的几级。然而整个平台已被它们盖得严严实实：我被截断了。当我看见这一幕时，那将我攫住的、彻骨的恐怖，我实在无法以言辞传达。
 
 ===Original===
 Then at last a general movement began to take place, and they grew thicker on the steps that led to Inglis’ room. Gradually, like some hideous tide of flesh, they advanced along the passage, and I saw the foremost, visible by the pale grey luminousness that came from them, reach his door. Again and again I tried to shout and warn him, in terror all the time that they would turn at the sound of my voice and mount my stair instead, but for all my efforts I felt that no sound came from my throat. They crawled along the hinge-crack of his door, passing through as they had done before, and still I stood there making impotent efforts to shout to him, to bid him escape while there was time.

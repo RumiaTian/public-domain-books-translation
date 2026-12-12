@@ -66,7 +66,7 @@ You can picture the consternation of Dame Marigold when, a few minutes later, he
 They proceeded to make a thorough search, ransacking every cupboard, chest and bureau. But nowhere did they find so much as an incriminating pip, so much as a stain of dubious colour.
 
 ===Chinese===
-一路上，不请自来、自己缀上游行队伍的，不是别人，偏偏是恩底弥翁·利尔。这一下，安布罗斯老爷的火气可全上来了。他倒想弄弄明白，这个彻头彻尾的恶棍、这个无耻的仙灵崽子，凭什么要把他那只馊气熏天的鼻子，伸进元老院的私事里来！可纳撒尼尔老爷不耐烦地喊道：「唉，让他来吧，安布罗斯，他愿意跟就跟。人越多越热闹嘛！」
+一路上，不请自来、自己缀上游行队伍的，不是别人，偏偏是恩底弥翁·利尔。这一下，安布罗斯老爷的火气可全上来了。他倒想弄弄明白，这个彻头彻尾的恶棍、这个无耻的仙灵之子，凭什么要把他那只馊气熏天的鼻子，伸进元老院的私事里来！可纳撒尼尔老爷不耐烦地喊道：「唉，让他来吧，安布罗斯，他愿意跟就跟。人越多越热闹嘛！」
 
 几分钟之后，她的兄长——身后一群元老紧紧挤着——一脸凝重的悲悯，吩咐她把宅子里所有的钥匙都取来给他。您尽可以想见，玛丽戈尔德夫人那一刻是何等惊惶。
 
@@ -118,8 +118,6 @@ A murmur of horror and surprise arose from the assembled company. And, was it fr
 
 聚在一处的众人当中，腾起一阵惊怖与错愕交杂的低哗。还有——那是从钟里发出来的？是顺着烟囱落下来的？还是从窗口探进头来的常春藤里冒出来的？——近处某处，响起了那声嘲弄的「嚯！嚯！*嚯——！*」
 
----
-
 ===Original===
 Of course, before many hours were over the whole of Lud-in-the-Mist was laughing at the anticlimax to the Mayor’s highfalutin’ speech that morning in the Senate. And in the evening he was burned in effigy by the mob, and among those who danced round the bonfire were Bawdy Bess and Mother Tibbs. Though it was doubtful whether Mother Tibbs really understood what was happening. It was an excuse for dancing, and that was enough for *her*.
 
@@ -132,7 +130,7 @@ Among the respectable tradesmen in the far from unsympathetic crowd of spectator
 
 据说，义勇卫队和他们的队长虽没有当真掺和进这些闹腾，却也站在一旁，挂着宽容的微笑观望。
 
-在那绝非无动于衷的围观人群里，便有钟表匠埃比尼泽·普林这样的体面商人。只是他没有让两个女儿到场；她们正闷坐在家里，给父亲和那个戴黑色假发的学徒温着晚饭。
+在那绝非无动于衷的围观人群里，便有钟表匠埃比尼泽·普里姆这样的体面商人。只是他没有让两个女儿到场；她们正闷坐在家里，给父亲和那个戴黑色假发的学徒温着晚饭。
 
 ===Original===
 But Ebeneezor came back without him, and Rosie and Lettice were too much in awe of their father to ask any questions. The evening dragged wearily on﻿—Ebeneezor sat reading *The Good Mayor’s Walk Through Lud-in-the-Mist* (a didactic and unspeakably dreary poem, dating from the early days of the Republic), and from time to time he would glance severely over the top of his spectacles at his daughters, who were whispering over their tatting, and looking frequently towards the door.
@@ -156,7 +154,7 @@ The next morning, as he did not come for his usual early roll and glass of homem
 And then he sighed regretfully, and murmured, “But never before have I had an apprentice with such wonderfully skillful fingers.”
 
 ===Chinese===
-普林家姐妹打从记事起，就巴望得到一只猴子或一只凤头鹦鹉——就像水手哥哥、表哥们带给伙伴们的那种；可父亲向来厉声回绝，不许任何这等活物进他家的门。不过，这位新学徒的有趣，足抵得上从肉桂群岛来的任何猴子、鹦鹉的十倍。
+普里姆家姐妹打从记事起，就巴望得到一只猴子或一只凤头鹦鹉——就像水手哥哥、表哥们带给伙伴们的那种；可父亲向来厉声回绝，不许任何这等活物进他家的门。不过，这位新学徒的有趣，足抵得上从肉桂群岛来的任何猴子、鹦鹉的十倍。
 
 第二天早晨，到了他惯常来取小圆面包和那杯家酿果露的时候，却不见他的人影。两个姑娘往他房里偷偷一望，发现他的床压根儿没人睡过；那顶整整齐齐的黑色假发，孤零零丢在地板上。他也再没有回来认领。等她们怯生生地问父亲他出了什么事，他厉声禁止她们再提这个名字，还神秘兮兮地摇一摇头，补上一句：「有些日子了，我就疑心他不是他装出来的那号人。」
 

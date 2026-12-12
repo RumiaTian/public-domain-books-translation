@@ -156,7 +156,6 @@ The nurse sniffed. She suspected, quite correctly, that whoever Mrs. Laden was, 
 
 护士嗤了一声。她相当有把握地怀疑：不管那位莱登太太是何方神圣，反正对科学配膳一窍不通。
 
----
 ===Original===
 When I got back to the *Times*, Dad and Julio had had their lunch and were going over the teleprint edition. Julio was printing corrections on blank sheets of plastic and Dad was cutting them out and cementing them over things that needed correcting on the master sheets. I gave Julio a short item to the effect that Tom Kivelson, son of Captain and Mrs. Joe Kivelson, one of the *Javelin* survivors who had been burned in the tallow-wax fire, was now out of all danger, and recovering. Dad was able to scrounge that onto the first page.
 
@@ -309,8 +308,6 @@ I kept on eating, to give myself an excuse for silence. He was right, I knew tha
 
 「沃尔特，这事不必马上定下来，」爸爸说。「你又不用跟拉维克、贝尔歇一道乘西蒙·玻利瓦尔号走。对了，这倒提醒我了。你近来跟比什谈过吗？他动身之前你要是不去见见他，他会伤心的。」
 
----
-
 ===Original===
 The truth was, I’d been avoiding Bish, and not just because I knew how busy he was. My face felt like a tallow-wax fire every time I thought of how I’d been trying to reform him, and I didn’t quite know what I’d be able to say to him if I met him again. And he seemed to me to be an entirely different person, as though the old Bish Ware, whom I had liked in spite of what I’d thought he was, had died, and some total stranger had taken his place.
 
@@ -365,9 +362,9 @@ When I went in, Bish rose from his desk and came to meet me, shaking my hand. He
 ===Chinese===
 「哦，真主可不容！驱逐舰我坐过一回，一辈子一回就够了。我连卡纳维拉尔角号都搭不上；等佩内明德号（*Peenemünde*）进港，我搭它走。我很高兴麦克布莱德——华生医生——要中途留下来。他会帮大忙的。真不知道没有兰吉特·辛格，我该怎么办。」
 
-「那得等卡纳维拉尔号从特拉返航之后了。」
+「那得等卡纳维拉尔角号从特拉返航之后了。」
 
-「是啊。所以我才等。这一条先别见报，沃尔特，我不想过早掀起什么到头来叫人空欢喜一场的谣言。不过我已经建议立即把芬尼斯重新划入第三级（Class III），等卡纳维拉尔号进港时，船上或许会来一位殖民部（Colonial Office）的人。联邦驻行星代理官，长期编制。我盼着如此；那位先生也得有个入门磨合的过程。」
+「是啊。所以我才等。这一条先别见报，沃尔特，我不想过早掀起什么到头来叫人空欢喜一场的谣言。不过我已经建议立即把芬尼斯重新划入第三级（Class III），等卡纳维拉尔角号进港时，船上或许会来一位殖民部（Colonial Office）的人。联邦驻行星代理官，长期编制。我盼着如此；那位先生也得有个入门磨合的过程。」
 
 「我今天上午去看过汤姆·基维尔森了，」我说。「他好像恢复得挺不错。」
 
@@ -459,12 +456,11 @@ I said that aloud, and added: “I can’t take the time. I have to be doing thi
 
 「是不喜欢。我若是个贪杯的人，这颗星球早把我灌成酒鬼了。好了，把你那忙碌人生里被剜走六年这档子事忘掉吧。等你受了教育回到这里，你才二十四岁，面前还铺着长长的整整一辈子，脑子里装满了你如今没有的东西，能帮着你把这一辈子做出点名堂——更要紧的是，做出点有意思的名堂来。」
 
----
 ===Original===
 There was a huge crowd at the spaceport to see us off, Tom and Bish Ware and me. Mostly, it was for Bish. If I don’t find a monument to him when I get back, I’ll know there is no such thing as gratitude. There had been a big banquet for us the evening before, and I think Bish actually got a little tipsy. Nobody can be sure, though; it might have been just the old actor back in his role. Now they were all crowding around us, as many as could jam in, in the main lounge of the *Peenemünde*. Joe Kivelson and his wife. Dad and Julio and Mrs. Laden, who was actually being cordial to Bish, and who had a bundle for us that we weren’t to open till we were in hyperspace. Lillian Arnaz, the girl who was to take my place as star reporter. We were going to send each other audiovisuals; advice from me on the job, and news from the *Times* from her. Glenn Murell, who had his office open by now and was grumbling that there had been a man from Interstellar Import-Export out on the *Cape Canaveral*, and if the competition got any stiffer the price of tallow-wax would be forced up on him to a sol a pound. And all the *Javelin* hands who had been wrecked with us on Hermann Reuch’s Land, and the veterans of the Civil War, all but Oscar and Cesário, who will be at the dock to meet us when we get to Terra.
 
 ===Chinese===
-太空港挤满了为我们送行的人——我、汤姆，还有比什·韦尔。主要是为比什送的。等我回来时要是见不到给他立的纪念碑，我就知道世上根本没有感恩这回事了。头天晚上为我们办了一场盛大的宴会，我想比什真有点喝高了。不过谁也说不准；没准儿只是老演员重新入了戏罢了。此刻他们全都围在我们身边，能塞进佩内明德号主休息室的都挤了进来。乔·基维尔森和他夫人；爸爸、胡利奥，还有莱登太太——她对比什居然一团和气，还给我们带了个包裹，叮嘱我们进了超空间才许拆开。莉莲·阿纳兹，即将接替我当王牌记者的姑娘。我们俩说好互相给对方寄声像节目：我给她传经，教她怎么跑新闻；她给我传递《时报》的消息。格伦·穆雷尔（Glenn Murell），事务所如今已经开张，正嘟嘟囔囔抱怨说，卡纳维拉尔号上来过一位星际进出口公司（Interstellar Import-Export）的人，竞争要是再这么加码，他收购脂蜡就得被抬到一索尔一磅了。还有同我们一起在赫尔曼·罗伊希之地遭难的标枪号全体船员，还有那场内战的老战友们——只少了奥斯卡和塞萨里奥，等我们抵达特拉时，他们会在码头上迎我们。
+太空港挤满了为我们送行的人——我、汤姆，还有比什·韦尔。主要是为比什送的。等我回来时要是见不到给他立的纪念碑，我就知道世上根本没有感恩这回事了。头天晚上为我们办了一场盛大的宴会，我想比什真有点喝高了。不过谁也说不准；没准儿只是老演员重新入了戏罢了。此刻他们全都围在我们身边，能塞进佩内明德号主休息室的都挤了进来。乔·基维尔森和他夫人；爸爸、胡利奥，还有莱登太太——她对比什居然一团和气，还给我们带了个包裹，叮嘱我们进了超空间才许拆开。莉莲·阿纳兹，即将接替我当王牌记者的姑娘。我们俩说好互相给对方寄声像节目：我给她传经，教她怎么跑新闻；她给我传递《时报》的消息。格伦·穆雷尔（Glenn Murell），事务所如今已经开张，正嘟嘟囔囔抱怨说，卡纳维拉尔角号上来过一位星际进出口公司（Interstellar Import-Export）的人，竞争要是再这么加码，他收购脂蜡就得被抬到一索尔一磅了。还有同我们一起在赫尔曼·罗伊希之地遭难的标枪号全体船员，还有那场内战的老战友们——只少了奥斯卡和塞萨里奥，等我们抵达特拉时，他们会在码头上迎我们。
 
 ===Original===
 I wonder what it’ll be like, on a world where you go to bed every time it gets dark and get up when it gets light, and can go outdoors all the time. I wonder how I’ll like college, and meeting people from all over the Federation, and swapping tall stories about our home planets.
@@ -484,4 +480,4 @@ But to the story of how the hunters got an honest cooperative and Fenris got an 
 ===Chinese===
 人群陆续挤出船去，我们仨独自留了下来，就在佩内明德号这间主休息室里——这个故事从哪里开始，就在哪里收尾。比什说，故事从来不会终结。他错了。故事会死，而世上没有什么比一条寿终正寝的新闻更死气沉沉。不过临死之前，它们会孵出一窝小的，其中一些还会长成更大的故事。等飞船升入黑暗、东方泛起黎明前的微光之后发生的一切，将是另一个故事，一个全新的故事。
 
-至于猎怪手们如何赢得了一个诚实的合作社、芬尼斯如何得到了一个诚实的政府、比什·韦尔又如何拿住了奴隶贩子安东·赫里特——这个故事，我可以写下——
+至于猎怪手们如何赢得了一个诚实的合作社、芬尼斯如何得到了一个诚实的政府、比什·韦尔又如何拿住了奴隶贩子安东·赫里特——这个故事，我可以写下——[^1]

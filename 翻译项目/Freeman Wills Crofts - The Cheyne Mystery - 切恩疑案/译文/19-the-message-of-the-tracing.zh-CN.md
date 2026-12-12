@@ -40,7 +40,7 @@ Silence reigned for a few moments, then Price sat back from the table and spoke 
 “Look here, Inspector,” he said, knocking the ashes out of his pipe and beginning to fill it with his strong, black mixture, “you said something just now I didn’t quite follow. Let’s get your notion clear. You talked of this thing beginning with the sea﻿—at Schulz, and ending with the sea﻿—at *L’Escaut*, and Schulz’s message being a map. Just what was in your mind?”
 
 ===Chinese===
-“听着，探长，”他说着，在烟斗上磕掉烟灰，动手往里装他那浓烈的黑色板烟，“您刚才说的话我没能完全听懂。咱们把您的想法摆摆明白。您说这件事以海起头——在舒尔茨那里，又以海收尾——在莱斯考号上，还说舒尔茨的遗言是一幅地图。您心里究竟是怎么想的？”
+“听着，探长，”他说着，在烟斗上磕掉烟灰，动手往里装他那浓烈的黑色板烟，“您刚才说的话我没能完全听懂。咱们把您的想法摆摆明白。您说这件事以海起头——在舒尔茨那里，又以海收尾——在*莱斯考*号上，还说舒尔茨的遗言是一幅地图。您心里究竟是怎么想的？”
 
 ===Original===
 “Only the obvious suggestion that if you leave a message which provokes an expedition, you must also convey in your message the destination of that expedition, and a map seems the simplest way of doing it. But on second thoughts I question my first conclusion. There must be an explanation of the secret as well as a direction of how to profit by it, and it would seem to me doubtful that such an explanation could be covered by a map.”
@@ -58,7 +58,7 @@ Silence reigned for a few moments, then Price sat back from the table and spoke 
 “I scarcely think salvage,” French answered. “The *L’Escaut* is not a salvage boat, and a boat not specially fitted for the purpose would be of little use. But I thought of treasure all right. This Schulz might have robbed his ships﻿—there would always be money aboard, and even during the war many women traveled with jewelry. The man might easily have made a cache of valuables somewhere round the coast.”
 
 ===Chinese===
-“打捞我看不像。”弗伦奇答道。“莱斯考号不是打捞船，一条不是专门为这行装备起来的船派不上多大用场。不过宝藏嘛，我确实想到了。这个舒尔茨没准劫掠过他经手的船——船上总归有钱，大战年月里连许多妇女都随身带着珠宝。这家伙满可以沿岸找个地方，窖藏下一批值钱之物。”
+“打捞我看不像。”弗伦奇答道。“*莱斯考*号不是打捞船，一条不是专门为这行装备起来的船派不上多大用场。不过宝藏嘛，我确实想到了。这个舒尔茨没准劫掠过他经手的船——船上总归有钱，大战年月里连许多妇女都随身带着珠宝。这家伙满可以沿岸找个地方，窖藏下一批值钱之物。”
 
 ===Original===
 “Easily,” Cheyne intervened, “or he might have learned of some valuable deposit in some out of the way cove round the coast, like those chaps in that clinking tale of Maurice Drake’s, *WO2*.”
@@ -220,13 +220,13 @@ The next three towns were Liverpool, Uttoxeter, and Reading, and though none of 
 But when the next three letters were added French gave a mighty shout of victory. No. 6 was Ipswich, No. 7 Andover, and No. 8 Nottingham. **ian** added to **silur** made Silurian.
 
 ===Chinese===
-可等接下来三个字母一添上，弗伦奇便迸出一声胜利的大吼。6 号是伊普斯威奇（Ipswich），7 号是安德沃（Andover），8 号是诺丁汉（Nottingham）。**ian** 加在 **silur** 之后，拼出了 Silurian（西卢里亚号）。
+可等接下来三个字母一添上，弗伦奇便迸出一声胜利的大吼。6 号是伊普斯威奇（Ipswich），7 号是安德沃（Andover），8 号是诺丁汉（Nottingham）。**ian** 加在 **silur** 之后，拼出了 Silurian（*西卢里亚*号）。
 
 ===Original===
 “*Silurian!*” French cried, striking the table a mighty blow with his clenched fist. “*Silurian!* That begins to show a light!”
 
 ===Chinese===
-“西卢里亚号！”弗伦奇喊道，攥起的拳头在桌上重重一击。“西卢里亚号！这下开始透出光亮了！”
+“*西卢里亚*号！”弗伦奇喊道，攥起的拳头在桌上重重一击。“*西卢里亚*号！这下开始透出光亮了！”
 
 ===Original===
 The others stared.
@@ -238,7 +238,7 @@ The others stared.
 “Don’t you recognize the name?” went on French. “The *Silurian* was a big Anchor liner, and she was torpedoed on her way to the States with two and a half millions in gold bars aboard!”
 
 ===Chinese===
-“你们不认得这个名字吗？”弗伦奇接着说。“西卢里亚号是安卡班轮公司（Anchor Line）的一条大邮轮，她载着 250 万英镑的金条在开往美国途中被鱼雷击沉了！”
+“你们不认得这个名字吗？”弗伦奇接着说。“*西卢里亚*号是安卡班轮公司（Anchor Line）的一条大邮轮，她载着 250 万英镑的金条在开往美国途中被鱼雷击沉了！”
 
 ===Original===
 The others held their breath and their eyes grew round.
@@ -496,7 +496,7 @@ With breathless eagerness the other towns were looked up, and at last French’s
 Taking the initials in order read: Silurianonedegreewestnineteenfathoms, or dividing it into its obvious words﻿—“*Silurian* one degree west nineteen fathoms.”
 
 ===Chinese===
-按顺序取首字母连读，便是：Silurianonedegreewestnineteenfathoms；再按显明的词断开——“西卢里亚号，向西一度，十九英寻”。
+按顺序取首字母连读，便是：Silurianonedegreewestnineteenfathoms；再按显明的词断开——“*西卢里亚*号，向西一度，十九英寻”。
 
 ===Original===
 The three men stared at one another.
@@ -526,7 +526,7 @@ French nodded.
 “But,” Cheyne went on in a puzzled tone, “I’ve not got this straight yet. If she’s in nineteen fathoms, why has she not been salved by the Admiralty? Look at the *Laurentic*. She was put down off the Swilly in Ireland, and they salved her gold. Five million pounds’ worth. Salved practically every penny, and in twenty fathoms too.”
 
 ===Chinese===
-“可是，”切恩困惑地接着说，“这一层我还没想通。她要是只沉在十九英寻的水里，海军部怎么没去打捞？看看劳伦蒂克号（the Laurentic）吧。她沉在爱尔兰的斯威利（the Swilly）湾外，他们把她的金子捞了上来。价值 500 万英镑。几乎一个便士不落全捞了回来，而且那还是在二十英寻深的水里。”
+“可是，”切恩困惑地接着说，“这一层我还没想通。她要是只沉在十九英寻的水里，海军部怎么没去打捞？看看*劳伦蒂克*号（*Laurentic*）吧。她沉在爱尔兰的斯威利（the Swilly）湾外，他们把她的金子捞了上来。价值 500 万英镑。几乎一个便士不落全捞了回来，而且那还是在二十英寻深的水里。”
 
 ===Original===
 Price was considering another problem.
@@ -550,7 +550,7 @@ French could not answer either of the questions, and he did not try. Instead he 
 “Hallo! Is that Lloyd’s? Put me through to the Record Department, please﻿ ﻿… Is Mr. Sam Pullar there? Tell him Inspector French of Scotland Yard wants to speak to him﻿ ﻿… Hallo, Sam!﻿ ﻿… Yes﻿ ﻿… Haven’t seen you for ages﻿ ﻿… Look here, Sam, I want you to do me a favor. It’s rather urgent, and I’d be grateful if you could look after it just now.﻿ ﻿… Yes, I’ll hold on. I want to know anything you can tell me about the sinking of the *Silurian*. You remember, she had two and a half millions on her in gold, and the U-boats got her somewhere between this country and the States, I think in ’17﻿ ﻿… What’s that?﻿ ﻿… Yes, all that and anything else you can tell me.” He took the receiver from his ear. “Friend of mine in Lloyd’s,” he explained. “We ought to get some light from his reply.”
 
 ===Chinese===
-“喂！是劳合社（Lloyd’s）吗？请给我接档案部。……萨姆·普拉（Sam Pullar）先生在吗？请告诉他苏格兰场的弗伦奇探长找他……喂，萨姆！……是啊……好久没见你了……听着，萨姆，我想请你帮个忙。事情相当急，你要是能立刻办一办，我很感激。……好，我握着听筒等。西卢里亚号沉没的事，你能告诉我什么都想告诉我。你记得的，她船上带着 250 万英镑的金子，是在我国和美国之间的海面上被 U 型潜艇干掉的，我想是在 ’17 年……什么？……对，那些都要，另外还有什么也一并列给我。”他把听筒从耳边拿开。“劳合社的一个朋友，”他解释道，“他的回话应该能给我们一些启发。”
+“喂！是劳合社（Lloyd’s）吗？请给我接档案部。……萨姆·普拉（Sam Pullar）先生在吗？请告诉他苏格兰场的弗伦奇探长找他……喂，萨姆！……是啊……好久没见你了……听着，萨姆，我想请你帮个忙。事情相当急，你要是能立刻办一办，我很感激。……好，我握着听筒等。关于*西卢里亚*号沉没的事，凡是你能告诉我的，我都想知道。你记得的，她船上带着 250 万英镑的金子，是在我国和美国之间的海面上被 U 型潜艇干掉的，我想是在 1917 年……什么？……对，那些都要，另外还有什么也一并列给我。”他把听筒从耳边拿开。“劳合社的一个朋友，”他解释道，“他的回话应该能给我们一些启发。”
 
 ===Original===
 Silence reigned for a couple of minutes, then French spoke again. “Let me repeat that,” he said, seizing a pad and scribbling furiously. “Latitude 41 degrees 36 minutes north, longitude 28 degrees 53 minutes west. Right. How was that known?﻿ ﻿… But there was no direct information?﻿ ﻿… Was the gold insured?﻿ ﻿… Well, it’s an involved business, I could hardly tell you over the phone. I’ll explain it first time we meet﻿ ﻿… Thank you, Sam. Much obliged.”
@@ -598,13 +598,13 @@ He had scarcely finished speaking when the door opened, and a tall, alert-lookin
 “Seat yourself, Barnes, and listen to my tale. These gentlemen are concerned with a curious story,” and he gave a brief résumé of the strange events which had led up to the existing situation. “Now,” he went on, “when we found it was connected with the *Silurian* I rang up Sam Pullar at Lloyd’s, and this is what he told me. The *Silurian* sailed from this country on the 16th of February, 1917. She was bound for New York, and she had two and a half millions on her in bullion as well as a fair number of passengers. She was a big boat﻿—an Anchor liner of some 15,000 tons. You remember about her?”
 
 ===Chinese===
-“请坐，巴恩斯，听我讲这段故事。这几位先生正牵扯在一桩离奇的事里。”他把引出眼前这步局面的种种怪事择要讲了一遍。“是这样，”他接着说，“我们发现事情跟西卢里亚号有关，就给劳合社的萨姆·普拉挂了电话，他告诉我的如下。西卢里亚号于 1917 年 2 月 16 日从我国启航。她此行开往纽约，船上装着 250 万英镑的金条，还有为数不少的乘客。她是一条大船——安卡班轮公司的，约 15,000 吨。她的事你还记得吧？”
+“请坐，巴恩斯，听我讲这段故事。这几位先生正牵扯在一桩离奇的事里。”他把引出眼前这步局面的种种怪事择要讲了一遍。“是这样，”他接着说，“我们发现事情跟*西卢里亚*号有关，就给劳合社的萨姆·普拉挂了电话，他告诉我的如下。*西卢里亚*号于 1917 年 2 月 16 日从我国启航。她此行开往纽约，船上装着 250 万英镑的金条，还有为数不少的乘客。她是一条大船——安卡班轮公司的，约 15,000 吨。她的事你还记得吧？”
 
 ===Original===
 “Well, I should think so,” Barnes returned, as he lit a cigarette. “Why, I was on that job﻿—getting her away, I mean. All kinds of precautions were taken. A tale was started that she would load up the gold at Plymouth and would sail﻿—I forget the exact date now, but it was three days after she did sail. It was my job to see that the German spies about Plymouth got hold of this tale, and we had evidence that they did get it, and moreover sent it through to Germany, and that the U-boats were instructed accordingly. As a matter of fact the *Silurian* came from Brest, where she had landed army stores from South America, and the bullion went out in a tender from Folkestone, and was transferred at night in the Channel in the middle of a ring of destroyers. While preparations were being made at Plymouth for her arrival she was away hundreds of miles towards the States.”
 
 ===Chinese===
-“嗯，那还用说，”巴恩斯点起一支烟，答道，“嘿，那桩差事我就沾过手——我是说送她出航那一手。当时采取了各式各样的预防措施。有人放出风声，说她将在普利茅斯装载金条，然后于某日启航——确切日期我如今记不得了，反正比她真正启航的日子晚三天。我的差事，就是让普利茅斯一带的德国间谍把这套风声听进去，而且我们有证据表明，他们确实听了进去，还发回了德国，U 型潜艇也奉命作了相应布置。实际上，西卢里亚号是从布雷斯特开来的——她刚在那儿卸下从南美运来的军需品——金条则由一条驳船从福克斯通（Folkestone）运出，夜里在海峡中央、一圈驱逐舰的环护当中过驳。普利茅斯那边还在为迎接她做准备，她本人已经朝美国开出几百英里去了。”
+“嗯，那还用说，”巴恩斯点起一支烟，答道，“嘿，那桩差事我就沾过手——我是说送她出航那一手。当时采取了各式各样的预防措施。有人放出风声，说她将在普利茅斯装载金条，然后于某日启航——确切日期我如今记不得了，反正比她真正启航的日子晚三天。我的差事，就是让普利茅斯一带的德国间谍把这套风声听进去，而且我们有证据表明，他们确实听了进去，还发回了德国，U 型潜艇也奉命作了相应布置。实际上，*西卢里亚*号是从布雷斯特开来的——她刚在那儿卸下从南美运来的军需品——金条则由一条驳船从福克斯通（Folkestone）运出，夜里在海峡中央、一圈驱逐舰的环护当中过驳。普利茅斯那边还在为迎接她做准备，她本人已经朝美国开出几百英里去了。”
 
 ===Original===
 “But they got her all the same.”
@@ -694,7 +694,7 @@ French swore comprehensively.
 “You must be right,” he agreed. “One can see now what that blackguard of a U-boat commander did. He evidently put some men aboard the *Silurian* to dismantle their wireless, then made them sail on parallel to his own course until he had by the use of his lead maneuvered them over the highest peak, and then put them down. The whole thing must have been quite deliberate. He returned to his own government a false statement of her position, which he knew would correspond with the last message she sent out, intending it to be believed that she was lost in over 1,000 fathoms. But he sank her where he could himself afterwards recover her bullion, or sell his secret to the highest bidder. The people on the *Silurian* would know all about that two or three hours’ steam west, so they must be got rid of. Hence his destroying the boats one after another. No one must be left alive to give the thing away. To his own crew he no doubt told some tale to account for it, but he would be safe enough there, as no one except himself would know the actual facts. Dirty savage indeed!”
 
 ===Chinese===
-“你必定说对了，”他表示同意。“那个恶棍 U 型潜艇艇长干的事，如今看得明白了。他显然派了几个人登上西卢里亚号，拆掉他们的无线电，然后命令他们沿同他自己航线平行的方向行驶，直到借测深锤的指引把船引到那座最高峰的峰顶上，这才下手把船弄沉。整个事情必定是蓄谋为之。他向自己的政府谎报了她的沉没方位，而且他知道这假方位恰好能同她最后发出的电讯对上号，好教人相信她葬身在了 1,000 英寻以深的水底。实际上他却把她沉在了日后自己能捞起金条的地方，要不然，也能把秘密卖给出价最高的买主。西卢里亚号上的人完全知情——真实地点就在往西两三个钟头的航程之外——所以必须斩尽杀绝。于是他便一条接一条地击沉那些救生艇。不能留下一个活口走漏真相。对他自己的艇员，他无疑编了套说辞交代缘由；不过这方面他大可放心，因为除了他本人，谁也不掌握实情。真是畜生！”
+“你必定说对了，”他表示同意。“那个恶棍 U 型潜艇艇长干的事，如今看得明白了。他显然派了几个人登上*西卢里亚*号，拆掉他们的无线电，然后命令他们沿同他自己航线平行的方向行驶，直到借测深锤的指引把船引到那座最高峰的峰顶上，这才下手把船弄沉。整个事情必定是蓄谋为之。他向自己的政府谎报了她的沉没方位，而且他知道这假方位恰好能同她最后发出的电讯对上号，好教人相信她葬身在了 1,000 英寻以深的水底。实际上他却把她沉在了日后自己能捞起金条的地方，要不然，也能把秘密卖给出价最高的买主。*西卢里亚*号上的人完全知情——真实地点就在往西两三个钟头的航程之外——所以必须斩尽杀绝。于是他便一条接一条地击沉那些救生艇。不能留下一个活口走漏真相。对他自己的艇员，他无疑编了套说辞交代缘由；不过这方面他大可放心，因为除了他本人，谁也不掌握实情。真是畜生！”
 
 ===Original===
 With this speech of French’s a light seemed to Cheyne suddenly to shine out over all that strange adventure in which for so many weeks he had been involved. With it each puzzling fact seemed to become comprehensible and to drop into its natural place in the story as the pieces of a jigsaw puzzle eventually make a coherent whole. He pictured the thing from the beginning, the submarine coming up with the ship in deep water, but comparatively close to a shallow place where its treasure could be salved: the desire of the U-boat commander, Schulz, to save the gold, quite possibly in the first instance for the benefit of his nation. Then the temptation to keep what he had done secret so as, if possible later, to get the stuff for himself. His fall before this temptation, with its contingent false return to his government as to the position of the wreck. Then, Cheyne saw, the problem of passing on the secret in the event of his own death would arise, with the evolution and construction of the cipher as an attempted solution. As a result of Schulz’s fatal wound the cipher was handed to Price, and Schulz was doubtless about to explain how it should be read, when he was interrupted by the nurse. Before another chance offered he was dead.

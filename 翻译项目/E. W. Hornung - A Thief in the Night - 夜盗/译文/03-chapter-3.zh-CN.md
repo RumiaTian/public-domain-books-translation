@@ -116,7 +116,7 @@ I felt it high time to wedge in a word about my own far less satisfactory affair
 It was ever such a quiet little street, turning out of one of those which climb right over the pleasant hill. One side was monopolized by the garden wall of an ugly but enviable mansion standing in its own ground; opposite were a solid file of smaller but taller houses; on neither side were there many windows alight, nor a solitary soul on the pavement or in the road. Raffles led the way to one of the small tall houses. It stood immediately behind a lamppost, and I could not but notice that a love-lock of Virginia creeper was trailing almost to the step, and that the bow-window on the ground floor was closely shuttered. Raffles admitted himself with his latchkey, and I squeezed past him into a very narrow hall. I did not hear him shut the door, but we were no longer in the lamplight, and he pushed softly past me in his turn.
 
 ===Chinese===
-那真是条僻静之极的小街，从一条翻越那座宜人山丘的大道上岔出来。一侧被一幢独占地皮、丑陋却令人艳羡的巨宅的花园墙占尽；对面是一列矮些却更高、结结实实的房子；两侧亮着灯的窗户寥寥无几，人行道上、街心路中，不见一个孤影。拉夫尔斯领头走向其中一幢瘦高的房子。房子正处在一根路灯柱背后，我不由得注意到，一绺垂发似的爬山虎几乎垂到了台阶，底层的凸窗百叶紧闭。拉夫尔斯用弹簧锁钥匙放自己进去，我侧身从他身边挤进一条极窄的门厅。我没听见他关门，但我们已不在灯光里，接着，他又轻轻从我身边挤了过去。
+那真是条僻静之极的小街，从一条翻越那座宜人山丘的大道上岔出来。一侧被一幢独占地皮、丑陋却令人艳羡的巨宅的花园墙占尽；对面是一列小巧却更高、结结实实的房子；两侧亮着灯的窗户寥寥无几，人行道上、街心路中，不见一个孤影。拉夫尔斯领头走向其中一幢瘦高的房子。房子正处在一根路灯柱背后，我不由得注意到，一绺垂发似的爬山虎几乎垂到了台阶，底层的凸窗百叶紧闭。拉夫尔斯用弹簧锁钥匙放自己进去，我侧身从他身边挤进一条极窄的门厅。我没听见他关门，但我们已不在灯光里，接着，他又轻轻从我身边挤了过去。
 
 ===Original===
 “I’ll get a light,” he muttered as he went; but to let him pass I had leaned against some electric switches, and while his back was turned I tried one of these without thinking. In an instant hall and staircase were flooded with light; in another Raffles was upon me in a fury, and, all was dark once more. He had not said a word, but I heard him breathing through his teeth.
@@ -204,7 +204,7 @@ Raffles laughed as he struck a match. I had followed him into what would have be
 Raffles shook his head in the dim light to which my sight was growing inured.
 
 ===Chinese===
-「就像你们当初进来那样，我猜？」
+「就像你当初进来那样，我猜？」
 
 拉夫尔斯在我已渐渐看惯的昏暗光线里摇了摇头。
 
@@ -456,7 +456,7 @@ I thought I had never seen a man better bound or better gagged. But the humanity
 It was Raffles at his worst, Raffles as I never knew him before or after﻿—a Raffles mad with pain and rage, and desperate as any other criminal in the land. Yet he had struck no brutal blow, he had uttered no disgraceful taunt, and probably not inflicted a tithe of the pain he had himself to bear. It is true that he was flagrantly in the wrong, his victim as laudably in the right. Nevertheless, granting the original sin of the situation, and given this unforeseen development, even I failed to see how Raffles could have combined greater humanity with any regard for our joint safety; and had his barbarities ended here, I for one should not have considered them an extraordinary aggravation of an otherwise minor offence. But in the broad daylight of the bathroom, which had a ground-glass window but no blind, I saw at once the serious nature of his wound and of its effect upon the man.
 
 ===Chinese===
-这是拉夫尔斯最不堪的样子，是我此前此后都未曾识得的拉夫尔斯——一个痛疯、怒疯了的拉夫尔斯，同这片国土上任何别的罪犯一样亡命。然而他没有下毒手，没有吐一句下流的嘲弄，他施加的痛楚，多半不及他自己须承受的十分之一。诚然，他错得昭彰，而他的受害者正对得可敬。尽管如此，即便认下这处境中原初的罪孽，即便算上这未曾预见的变局，连我也看不出，拉夫尔斯还能怎样把更大的仁慈，同保全你我共同的安危两全起来；倘若他的暴虐到此为止，单就我而论，还不至于把它看作一桩本属轻罪的案子里格外加重的情节。
+这是拉夫尔斯最不堪的样子，是我此前此后都未曾识得的拉夫尔斯——一个痛疯、怒疯了的拉夫尔斯，同这片国土上任何别的罪犯一样亡命。然而他没有下毒手，没有吐一句下流的嘲弄，他施加的痛楚，多半不及他自己须承受的十分之一。诚然，他错得昭彰，而他的受害者正对得可敬。尽管如此，即便认下这处境中原初的罪孽，即便算上这未曾预见的变局，连我也看不出，拉夫尔斯还能怎样把更大的仁慈，同保全你我共同的安危两全起来；倘若他的暴虐到此为止，单就我而论，还不至于把它看作一桩本属轻罪的案子里格外加重的情节。然而到了大天白日的浴室里——那里有扇毛玻璃窗，却没装百叶帘——我立时看清了他伤势的严重，以及这伤对他本人造成的影响。
 
 ===Original===
 “It will maim me for a month,” said he; “and if the V.C. comes out alive, the wound he gave may be identified with the wound I’ve got.”
@@ -464,7 +464,7 @@ It was Raffles at his worst, Raffles as I never knew him before or after﻿—a 
 The V.C.! There, indeed, was an aggravation to one illogical mind. But to cast a moment’s doubt upon the certainty of his coming out alive!
 
 ===Chinese===
-「这伤要叫我瘸上一个月，」他说，「倘若那位勋章得主活着出来，他这伤，兴许会同我这处对得上号。」
+「这伤要叫我瘸上一个月，」他说，「倘若那位勋章得主活着出来，他留下的这处伤，兴许会同我身上的伤对得上号。」
 
 维多利亚十字勋章！在一颗不讲逻辑的头脑里，这确是个更教人窝火的节外之枝。可居然有一瞬间，怀疑起他必定活着出来的成算！
 

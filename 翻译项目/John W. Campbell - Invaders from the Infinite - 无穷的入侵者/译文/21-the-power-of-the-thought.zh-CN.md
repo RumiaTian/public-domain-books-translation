@@ -258,8 +258,9 @@ The world, seeming tiny, was dashed helpless against a wall that stopped it, but
 And from every planet of the system was pouring an assorted stream of ships, great and small, and they all set panic-stricken across the void in the same direction. They had seen the power of the *Thought*, and did not contest any longer its right to this system.
 
 ===Chinese===
+
 船依旧安静无声，依旧不见半点吃力的迹象，与它在虚空中嗡嗡巡航时无异。而那颗行星皱缩、翻滚，能量的浩海在它四周明灭闪动。
 
-那颗看起来小小的世界，被一头掷向止住它去路的墙上，无力还手；而墙则燃起等量而反向的能量，于是物质并未止于莫里估算的一万两千度，而是被烧到了将近两万四千度。前后不到半小时便告终结，一团破碎扭曲的蓝炽物体漂浮在太空中。它现在要坠向太阳了；而且由于它已静止不动、太阳却仍在运行，它将绕那颗太阳走出一条偏心的轨道。最终，它或许会扫灭那四颗内行星，又或许在进入那颗太阳的洛希极限（Roche limit）之内时被扯得粉碎。但无论如何，这颗行星如今已是一颗小太阳——而且个头还不算小。
+那颗看起来小小的世界，被一头掷向止住它去路的墙上，无力还手；而墙则燃起等量而反向的能量，于是物质并未止于莫里估算的一万两千度，而是被烧到了将近两万四千度。前后不到半小时便告终结，一团破碎扭曲的蓝炽物体漂浮在太空中。它现在要坠向太阳了；而且由于它已静止不动、太阳却仍在运行，它将绕那颗太阳走出一条偏心的轨道。最终，它或许会扫灭那四颗内行星，又或许在进入那颗太阳的洛希极限（Roches limit）之内时被扯得粉碎。但无论如何，这颗行星如今已是一颗小太阳——而且个头还不算小。
 
 星系里每一颗行星上都涌出形形色色的飞船，大的小的，全都惊慌失措地朝同一个方向没命横越虚空而去。它们已见识了思想号的威力，也不再否认思想号对这个星系的支配之权。

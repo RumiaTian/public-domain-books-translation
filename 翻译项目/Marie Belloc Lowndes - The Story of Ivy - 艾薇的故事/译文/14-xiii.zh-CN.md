@@ -16,7 +16,7 @@ After reading the cable, Mr. Oram had sent for his head clerk, an acute, clever
 
 拉什沃思发给约翰·奥拉姆的电报，差不多三倍于发给艾薇的那封；要旨便是：这位律师须竭尽所能，从方方面面帮助莱克斯顿太太。电报的末尾一句写道：“向莱克斯顿太太问明她开户银行的字号，将两千英镑存入她的名下。”
 
-读过电报，奥拉姆先生便叫人请来他的主任书记员——一个精明干练、名叫阿尔弗雷德·芬奇（Alfred Finch）的人，比自己年轻二十岁上下。
+读过电报，奥拉姆先生便叫人请来他的主任书记员——一个精明干练、名叫阿尔弗雷德·芬奇的人，比自己年轻二十岁上下。
 
 “你可知道住在肯特公爵大厦的姓莱克斯顿的那户人家的底细？我听说他们眼下正有什么官司缠身。”
 
@@ -42,7 +42,7 @@ Alfred Finch went on, speaking in a more serious tone:
 
 阿尔弗雷德·芬奇接着往下说，语气愈发郑重：
 
-“这位杰维斯·莱克斯顿先生想必是个有钱人，因为您也许记得，先生，大约十八个月前，他曾为拉什沃思小姐们（the Misses Rushworth）拟订过肯特公爵大厦一套公寓的租约。”
+“这位杰维斯·莱克斯顿先生想必是个有钱人，因为您也许记得，先生，大约十八个月前，他曾为拉什沃思小姐们拟订过肯特公爵大厦一套公寓的租约。”
 
 ===Original===
 
@@ -164,7 +164,7 @@ A kinder look came into the lawyer’s grave face.
 
 律师那张凝重的脸上，浮起了一丝较为温和的神色。
 
-“既然如此，莱克斯顿太太，我劝您在伯明翰银行（Birmingham Bank）的本地分行开个户。就在这附近，肯辛顿大街上。拉什沃思先生在电报里告知我，往后几个星期，您多半还要在这套公寓里住下去。”
+“既然如此，莱克斯顿太太，我劝您在伯明翰银行的本地分行开个户。就在这附近，肯辛顿大街上。拉什沃思先生在电报里告知我，往后几个星期，您多半还要在这套公寓里住下去。”
 
 “我很愿意。”她低声说。
 
@@ -266,7 +266,7 @@ Mr. Oram looked at her with scarce concealed contempt.
 
 ===Chinese===
 
-“我想，您必须授权我延请一位出庭律师（counsel），在据我所知即将开庭的死因研讯（inquest）上代表您。”
+“我想，您必须授权我延请一位出庭律师，在据我所知即将开庭的死因研讯上代表您。”
 
 “什么是出庭律师？”艾薇问。
 
@@ -274,10 +274,7 @@ Mr. Oram looked at her with scarce concealed contempt.
 
 奥拉姆先生望着她，几乎不加掩饰地露出轻蔑。
 
-“出庭律师，”他干巴巴地答道，“就是出庭律师界（the Bar）里的任何一位。不过自然有高下之分，如您俯允，我将为您延请一位在此类案件上阅历烂熟的先生。”
-
----
-
+“出庭律师，”他干巴巴地答道，“就是出庭律师界里的任何一位。不过自然有高下之分，如您俯允，我将为您延请一位在此类案件上阅历烂熟的先生。”
 ===Original===
 
 The next morning Mr. Oram arrived at his office early, and, after glancing over his letters, he had just made out a cheque for two thousand pounds to “the order of Mrs. Ivy Lexton,” when a card was brought into his private room. But before he looked at the card he had already fully made up his mind that he could see no one, however important their business might be, till his return from Kensington.
@@ -294,7 +291,7 @@ His feeling was not shared by his head clerk. Alfred Finch was already keenly in
 
 第二天一早，奥拉姆先生便到了事务所，翻过信件之后，刚开出一张两千英镑的支票，收款人为“艾薇·莱克斯顿太太”，一张名片就送进了他的私室。可还没去看那名片，他已完全拿定主意：从肯辛顿回来之前，无论来人的事务多么紧要，他一概不见。
 
-律师同他的主任书记员阿尔弗雷德·芬奇，早已商讨过由谁代表莱克斯顿太太出席死因研讯，以及围绕杰维斯·莱克斯顿离奇之死可能陆续进行的其他种种程序。俗话说得好，钱不成问题，他们已为她选定了一位出庭律师——据他们所知，办那类旁听代理（watching brief）的案子，再没有比他更稳妥的人选。
+律师同他的主任书记员阿尔弗雷德·芬奇，早已商讨过由谁代表莱克斯顿太太出席死因研讯，以及围绕杰维斯·莱克斯顿离奇之死可能陆续进行的其他种种程序。俗话说得好，钱不成问题，他们已为她选定了一位出庭律师——据他们所知，办那类旁听代理的案子，再没有比他更稳妥的人选。
 
 老律师着实懊恼，迈尔斯·拉什沃思竟让他同这桩他私下称作“极不痛快的事务”的案子沾上了关系。
 
@@ -328,7 +325,7 @@ Finch smiled, “They say it’s likely to be the most important case of the kin
 
 “哦，没有，先生，没有她什么把柄。恰恰相反，风闻是说，那个涉嫌的男人为她神魂颠倒，而她呢，可以说不过同他调调情罢了。莱克斯顿太太似乎是在全然不自觉的情形下，把他的底细捅给了主办此案的那位刑事调查部探长。”
 
-芬奇笑了：“他们说，这多半会是很久以来老贝利（Old Bailey）所审理的最重大的一桩同类案子。公众也正巴望着再来一桩谋杀疑案呢。”
+芬奇笑了：“他们说，这多半会是很久以来老贝利所审理的最重大的一桩同类案子。公众也正巴望着再来一桩谋杀疑案呢。”
 
 ===Original===
 
@@ -346,7 +343,7 @@ And now, just as he was reaching out for his hat and coat, feeling more perturbe
 
 “要是你的消息不差，芬奇，这案子可没什么离奇可言。”奥拉姆先生冷冷地说。
 
-“离奇就离奇在莱克斯顿太太身上，先生——都说她是位非常标致时髦的小个子太太——是她要给这案子添上离奇和轰动。她将出任控方（the Crown，即检察机关）的主要证人。”
+“离奇就离奇在莱克斯顿太太身上，先生——都说她是位非常标致时髦的小个子太太——是她要给这案子添上离奇和轰动。她将出任控方的主要证人。”
 
 听了这番话，奥拉姆先生心绪大为不宁。
 
@@ -392,7 +389,7 @@ He could see she was very much disturbed, and he drew forward a chair. After all
 
 ===Chinese===
 
-然而，独自穿过私室那扇呢绒门（baize door）进来的，只有奥拉姆先生的老朋友、老委托人。格雷托雷克斯太太把伊妮德留在了等候室里，因为有些话她知道自己非说不可，而她觉得，这些话只能同律师单独讲。
+然而，独自穿过私室那扇呢绒门进来的，只有奥拉姆先生的老朋友、老委托人。格雷托雷克斯太太把伊妮德留在了等候室里，因为有些话她知道自己非说不可，而她觉得，这些话只能同律师单独讲。
 
 她望着老律师那张严峻的脸——虽然脸上的神情比平日略见柔和——纵然她素来刚毅，此刻也不禁气短。
 

@@ -66,11 +66,12 @@ The fact that the battalion was remarkably ably commanded and unusually well-dis
 It had been, as Tietjens felt all over his body, nearly more than flesh and blood could stand. Do what the C.O. had been able to do to husband his men, and, do what discipline could do to aid in the process, the battalion was reduced to not more than a third of what would have been a reasonable strength for the position it had had to occupy—and to abandon. And it was small comfort to the men that the Wiltshires on their right and the Cheshires on their left were in far worse case. So the aspect of the Old Man as a b——y h‑ll of a pusher became foremost in their considerations.
 
 ===Chinese===
+
 于是，那个令他本人感到特别不适的因素，这时登场了。
 
 这个营指挥得出奇之好、纪律出奇之严，旅里也好师里也好，自然都没漏掉这一层。何况这个旅也恰好出类拔萃。于是——这类事甚至在阵地战最终瓦解前的混乱岁月里也确实会发生——这个旅被挑去据守预计敌军各师进攻将最凶的地段，这个营又被挑去据守那段最凶地段里最凶的几个点。指挥官高效率孵出的鸡崽儿，回窝栖息来了。
 
-那情形，正如蒂金斯浑身上下感到的，几乎超过了血肉之躯所能承受。指挥官想尽办法爱惜兵力，纪律想尽办法从旁帮衬，这个营还是被消耗到不足三分之一——若论它不得不据守、复不得不放弃的那处阵地，三分之一本已算是合理的兵力。而右翼的威尔特郡团、左翼的柴郡团处境远更糟糕，这对士兵们没多少安慰可言。于是在他们的盘算里，老头子那个「该——见——的拼命往上顶」的形象占了首位。
+那情形，正如蒂金斯浑身上下感到的，几乎超过了血肉之躯所能承受。指挥官想尽办法爱惜兵力，纪律想尽办法从旁帮衬，这个营还是被消耗到不足据守——复又不得不放弃——那处阵地所需合理兵力的三分之一。而右翼的威尔特郡团、左翼的柴郡团处境远更糟糕，这对士兵们没多少安慰可言。于是在他们的盘算里，老头子那个「该——见——的拼命往上顶」的形象占了首位。
 
 ===Original===
 To a sensitive officer—and all good officers in this respect are sensitive—the psychology of the men makes itself felt in innumerable ways. He can afford to be blind to the feelings of his officers, for officers have to stand so much at the hands of their seniors before the rules of the service give them a chance to retaliate, that it takes a really bad Colonel to put his own mess in a bad way. As officer you *have* to jump to your C.O.’s orders, to applaud his sentiments, to smile at his lighter witticisms and to guffaw at those that are more gross. That is the Service. With the Other Ranks it is different. A discreet warrant-officer will discreetly applaud his officer’s eccentricities and good humours, as will a Sergeant desirous of promotion; but the rank and file are under no such compulsion. As long as a man comes to attention when spoken to that is all that can be expected of him. He is under no obligation to understand his officer’s witticisms so he can still less be expected to laugh at or to repeat them with gusto. He need not even come very smartly to attention.…
@@ -314,9 +315,10 @@ An immense sense of those grimy, shuffling, grouching, dirty-nosed pantomime-sup
 “Captain Mckechnie, you can fall out. And you will return to duty. Your own duty. In proper headdress.”
 
 ===Chinese===
+
 可是话得说回来：这个营是整个战局的要害穴。旅、师、集团军、英国远征军、协约国联军，各自的薄弱环节都牵在这儿。……要是德国佬从这儿捅穿过去。……*Fuit Ilium et magna gloria*……（伊利昂城连同它的赫赫荣光俱逝……）实在谈不上什么荣光！
 
-他必须为这个营尽心竭力。那个可怜的、该——的营。也为那些可怜的、该——的打诨插科的丑角们——前几天他还答应过，圣诞节给他们弄德鲁里巷剧院的票。……那些可怜的家伙却说，他们更爱去肖尔迪奇帝国剧院，要么就是老巴勒姆剧院。……这正是英格兰的典型做派。德鲁里巷是这一个族类的经典正宗（*locus classicus*），可这些拉格泰姆的……英雄们——就叫他们英雄吧！——偏偏爱肖尔迪奇和巴勒姆！
+他必须为这个营尽心竭力。那个可怜的、该——的营。也为那些可怜的、该——的打诨插科的丑角们——前几天他还答应过，圣诞节给他们弄德鲁里巷剧院的票。……那些可怜的家伙却说，他们更爱去肖尔迪奇帝国剧院，要么就是老巴拉姆剧院。……这正是英格兰的典型做派。德鲁里巷是这一个族类的经典正宗（*locus classicus*），可这些拉格泰姆的……英雄们——就叫他们英雄吧！——偏偏爱肖尔迪奇和巴拉姆！
 
 对那些满身油污、拖着脚步、嘟嘟囔囔、鼻头脏兮兮的哑剧群众演员，一股巨大的悲悯涌上他心头，还有一股强烈的愿望，想给他们一点好运，于是他说：
 
@@ -394,9 +396,10 @@ That was Mckechnie all over. He never brought his mad fits to a crisis. That mad
 Tiring people! Without manners!… They would presumably run the world now. It would be a tiresome world.
 
 ===Chinese===
+
 他对麦克凯克尼说：
 
-「有个叫贝默——我是说格里菲斯的家伙，09号格里菲斯，听说师部滑稽剧团正要找他。等他吃完早饭，我就把他给你派过去。他的短号吹得一流。」
+「有个叫贝默——我是说格里菲斯的家伙，09 号格里菲斯，听说师部滑稽剧团正要找他。等他吃完早饭，我就把他给你派过去。他的短号吹得一流。」
 
 麦克凯克尼说：
 
@@ -438,13 +441,14 @@ Or perhaps it had! There was certainly the sonnet. Tietjens had written it in tw
 But things had got in the way. A fellow called 09 Evans had got himself killed over their feet. In the hut. Then they had been busy: with the Draft!
 
 ===Chinese===
+
 信封里装的其实是一首十四行诗。是蒂金斯为了散心，按麦克凯克尼口授的韵脚写成的……在紧张时刻为散心而写。……
 
 他们一同熬过好几个紧张时刻。按说这该在他们之间结下一条纽带。并没有。……想想吧，跟一个高地—牛津—东区佬结什么纽带！
 
 要么就是结下了！那首十四行诗总归是在的。蒂金斯记得，他用了两分半钟写成，为的是把妻子的念头从脑子里赶出去——她那时正闹得他不得安生。……两分半钟忘掉西尔维娅！一桩幸事！……可麦克凯克尼偏把它当成一纸战书。对他拉丁文造诣的战书。他当场就揽下活计，要在两分钟内把那首十四行诗翻成拉丁文六音步。要么四分钟。……
 
-可事情总来插杠子。一个叫09号埃文斯的家伙在他们脚边送了命。就在营房小屋里。跟着他们就忙起来了：接收补充兵！
+可事情总来插杠子。一个叫 09 号埃文斯的家伙在他们脚边送了命。就在营房小屋里。跟着他们就忙起来了：接收补充兵！
 
 ===Original===
 Apparently Mckechnie had sealed up that sonnet in an envelope. In *that* envelope. Then and there. Apparently Mckechnie had been inspired with a blind, Celtic, snorting rage to prove that he was better as a Latinist than Tietjens as a sonnetteer. Apparently he was still so inspired. He was mad to engage in competition with Tietjens.

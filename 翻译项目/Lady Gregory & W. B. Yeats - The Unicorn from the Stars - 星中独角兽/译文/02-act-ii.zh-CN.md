@@ -233,7 +233,7 @@ Nanny
 That the pain of your front tooth may be in your back tooth, you to be grabbing my share! *They snap at tobacco.*
 ===Chinese===
 保丁
-老实说，你们俩搭在一处，比赛洛伊城下厮杀的赫克托耳还好看！
+老实说，你们俩搭在一处，比在特洛伊城下厮杀的赫克托耳还好看！
 南妮
 啊，你且闭嘴。我们要的不是吵架，是解一解身上的饿和瞌睡的馋。借我一撮烟丝（graineen），让我点上烟斗——抽上一口，就能把这一路压在心上的分量卸下来。*（**安德鲁**给了她一些，**南妮**一把抢过去。）*
 碧蒂

@@ -8,7 +8,7 @@ Before the meal was over, I said, seriously, “Now, boys, there must be no more
 “Well, hereafter you must look after hawks, and other enemies of poultry. Especially do I hope you will never fire at our useful songbirds. If boys throughout the country would band together to protect game when out of season, they would soon have fine sport in the autumn.”
 
 ===Chinese===
-饭还没吃完，我就郑重地说：“好了，孩子们，在我弄清狩猎法规之前，不许再去打猎了。法规理应遵守，打猎的人尤其该遵守。我想，在我们自己的地界上打兔子并不犯禁，特别是当它们眼看要成祸害的时候；今天早晨这场狩猎来得太突然，我没有想到法规的事，可这类法规是可能被人拿来给我们找麻烦的。其余那几只兔子，也是在这块地上打死的吧，小琼斯（Junior）？”
+饭还没吃完，我就郑重地说：“好了，孩子们，在我弄清狩猎法规之前，不许再去打猎了。法规理应遵守，打猎的人尤其该遵守。我想，在我们自己的地界上打兔子并不犯禁，特别是当它们眼看要成祸害的时候；今天早晨这场狩猎来得太突然，我没有想到法规的事，可这类法规是可能被人拿来给我们找麻烦的。其余那几只兔子，也是在这块地上打死的吧，小琼斯？”
 
 “是的，先生，就那两只，都是。”
 
@@ -22,11 +22,11 @@ A hearty supper, prepared in our own kitchen, made us feel that our home machine
 After breakfast the following morning, with Merton, Winnie, and Bobsey, I started out to see if any damage had been done. The sky was still clouded, but the rain had ceased. Our rubber boots served us well, for the earth was like an overfull sponge, while down every little incline and hollow a stream was murmuring.
 
 ===Chinese===
-下午，我们让温妮（Winnie）和鲍勃西（Bobsey）到雪地里去施展精力，四下八方地踩出一条条小径和巷道；南风正吹，雪化得很快。三点钟光景，雨下起来了；到天色黑透时，四面八方都是汩汩的水声。我们那炉噼啪作响的火，把屋里的温暖舒适映衬得十倍的怡人。
+下午，我们让温妮和鲍勃西到雪地里去施展精力，四下八方地踩出一条条小径和巷道；南风正吹，雪化得很快。三点钟光景，雨下起来了；到天色黑透时，四面八方都是汩汩的水声。我们那炉噼啪作响的火，把屋里的温暖舒适映衬得十倍的怡人。
 
 一顿在自己厨房里备下的丰盛晚饭，让我们觉得家里这套机器总算正经开动起来了，而且我们知道，它往后会越转越顺当。三月的风暴无常，果真名不虚传。风又呼啸起来，这回却满载着雨水，沉重的雨点一阵阵扑打着窗子。好在我们这座老屋子虽在狂风里微微摇晃，却保我们干燥平安。不多时，那风雨声竟成了催眠曲，伴我们度过了在家的第二夜。
 
-第二天早饭后，我带着默顿（Merton）、温妮和鲍勃西出门，去看有没有什么地方受了损坏。天上依旧阴云未散，好在雨已经停了。我们的胶靴帮了大忙，泥土活像一块吸饱了水的海绵，每一条小坡、每一处洼地，都有细流在低声潺湲。
+第二天早饭后，我带着默顿、温妮和鲍勃西出门，去看有没有什么地方受了损坏。天上依旧阴云未散，好在雨已经停了。我们的胶靴帮了大忙，泥土活像一块吸饱了水的海绵，每一条小坡、每一处洼地，都有细流在低声潺湲。
 
 ===Original===
 The old barn showed the need of a good many nails to be driven here and there, and a deal of mending. Then it would answer for cornstalks and other coarse fodder. The new barn had been fairly built, and the interior was dry. It still contained as much hay as would be needed for the keeping of a horse and cow until the new crop should be harvested.
@@ -72,7 +72,7 @@ This idea delighted Winnie, and pleased Merton almost as much as hunting rabbits
 “Oh, John Jones will put me in the way of getting them soon;” and we started out to our morning’s work. Mousie looked after us wistfully, but her mother soon found light tasks for her, and she too felt that she was helping. “Remember, Mousie,” I said, in parting, “that I have three helpers, and surely mamma needs one;” and she was content.
 
 ===Chinese===
-“温妮弗蕾德（Winifred），”我对妻子说，“能给温妮一小桶热水和一些旧布片吗？”
+“温妮弗蕾德，”我对妻子说，“能给温妮一小桶热水和一些旧布片吗？”
 
 “你们这又要搞什么名堂？”
 
@@ -80,7 +80,7 @@ This idea delighted Winnie, and pleased Merton almost as much as hunting rabbits
 
 “可是鸡从哪儿来呢？”妻子问着，把盆递给默顿，让他替妹妹拿着。
 
-“哦，约翰·琼斯（John Jones）很快就会指点我上哪儿弄去；”说完，我们便出门去做上午的活计。小耗子（Mousie）眼巴巴地望着我们走去，好在母亲很快给她找了些轻省活儿，她也觉得自己在帮着做事。“小耗子，记住，”我临走时说，“我有三个帮手，妈妈那儿准也缺一个；”她便心满意足了。
+“哦，约翰·琼斯很快就会指点我上哪儿弄去；”说完，我们便出门去做上午的活计。小耗子眼巴巴地望着我们走去，好在母亲很快给她找了些轻省活儿，她也觉得自己在帮着做事。“小耗子，记住，”我临走时说，“我有三个帮手，妈妈那儿准也缺一个；”她便心满意足了。
 
 ===Original===
 Merton at first was for pitching all the old cornstalks out into the yard, but I said: “That won’t do. We shall need a cow as well as chickens, and these stalks must be kept dry for her bedding. We’ll pile them up in the inner empty stall. You can help at that, Bobsey;” and we set to work.

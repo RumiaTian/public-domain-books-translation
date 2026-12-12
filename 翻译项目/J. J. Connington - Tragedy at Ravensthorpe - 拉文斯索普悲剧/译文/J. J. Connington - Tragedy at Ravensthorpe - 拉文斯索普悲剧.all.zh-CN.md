@@ -1,4 +1,4 @@
-## I The Fairy Houses / 仙女屋
+## I The Fairy Houses / 第一章 仙女屋
 
 ===Original===
 “Got fixed up in your new house yet, Sir Clinton?” asked Cecil Chacewater, as they sauntered together up one of the paths in the Ravensthorpe grounds. “It must be a bit of a change from South Africa—settling down in this backwater.”
@@ -8,11 +8,11 @@ Sir Clinton Driffield, the new Chief Constable of the county, nodded affirmative
 “One manages to be fairly comfortable; and it’s certainly been less trouble to fit up than it would have been if I’d taken a bigger place. Not that I don’t envy you people at Ravensthorpe,” he added, glancing round at the long front of the house behind him. “You’ve plenty of elbow-room in that castle of yours.”
 
 ===Chinese===
-"新居安置妥当了吗，克林顿爵士？"塞西尔·蔡斯沃特（Cecil Chacewater）问道。两人正沿着雷文索普（Ravensthorpe）庄园里的一条小径信步而上。"从南非回到这种僻壤安顿下来，想必变化不小吧。"
+“新居安置妥当了吗，克林顿爵士？”塞西尔·蔡斯沃特（Cecil Chacewater）问道。两人正沿着雷文索普（Ravensthorpe）庄园里的一条小径信步而上。“从南非回到这种僻壤安顿下来，想必变化不小吧。”
 
 克林顿·德里菲尔德爵士（Sir Clinton Driffield）是新任的郡警察局长（Chief Constable），闻言肯定地点了点头，算是回答。
 
-"日子总能过得相当舒服；再说，比起住一栋更大的宅子，布置起来也省事得多。倒不是说我不眼热你们雷文索普的诸位，"他回头瞥了一眼身后宅子绵长的正面，又补了一句，"你们那座城堡里，回旋的余地可宽敞得很。"
+“日子总能过得相当舒服；再说，比起住一栋更大的宅子，布置起来也省事得多。倒不是说我不眼热你们雷文索普的诸位，”他回头瞥了一眼身后宅子绵长的正面，又补了一句，“你们那座城堡里，回旋的余地可宽敞得很。”
 
 ===Original===
 Cecil made no reply; and they paced on for a minute or more before Sir Clinton again spoke.
@@ -26,11 +26,11 @@ Cecil Chacewater agreed with a gesture.
 ===Chinese===
 塞西尔没有答话；两人又走了一分多钟，克林顿爵士才再度开口。
 
-"说来也怪，塞西尔，我跟你父亲交情那么深，却始终不曾到雷文索普来过一趟。他常常邀我来住；我也一直想看看他的收藏；可不知怎么，我们俩总凑不出一个彼此都合适的时机。我从前见你，都是在昂斯洛广场（Onslow Square）的那所宅子里，所以这里对我来说全然是生地方。我回国后的第一个任所，偏偏就落在我当年抽不出空来造访的这片地方——那时你父亲还在世——命运真是爱开这种玩笑。"
+“说来也怪，塞西尔，我跟你父亲交情那么深，却始终不曾到雷文索普来过一趟。他常常邀我来住；我也一直想看看他的收藏；可不知怎么，我们俩总凑不出一个彼此都合适的时机。我从前见你，都是在昂斯洛广场（Onslow Square）的那所宅子里，所以这里对我来说全然是生地方。我回国后的第一个任所，偏偏就落在我当年抽不出空来造访的这片地方——那时你父亲还在世——命运真是爱开这种玩笑。”
 
 塞西尔·蔡斯沃特做了个手势，表示有同感。
 
-"看到你获任的消息，我很是高兴。我还寻思，隔了这么多年，你还认不认得出我；不过我想我们最好还是上门打个照面，万一在这里能帮上什么忙呢——给你引见引见各方人士，诸如此类，你是懂的。"
+“看到你获任的消息，我很是高兴。我还寻思，隔了这么多年，你还认不认得出我；不过我想我们最好还是上门打个照面，万一在这里能帮上什么忙呢——给你引见引见各方人士，诸如此类，你是懂的。”
 
 ===Original===
 “I hardly recognized you when you turned up the other day,” Sir Clinton admitted frankly. “You were a kiddie when I went off to take that police post in South Africa; and somehow or other I never seem to have run across you on any of my trips home on leave. It must have been ten years since I’d seen you.”
@@ -42,13 +42,13 @@ Cecil Chacewater agreed with a gesture.
 “About twenty-three,” Cecil replied. “Maurice is twenty-five, and Joan’s just on the edge of twenty-one.”
 
 ===Chinese===
-"前些天你露面的时候，我差点没认出你来，"克林顿爵士坦率承认。"我动身去南非就任那个警察差事时，你还是个小娃娃；后来我每次回国休假，不知怎么也从未撞见过你。算起来，怕是有十年没见过你了。"
+“前些天你露面的时候，我差点没认出你来，”克林顿爵士坦率承认。“我动身去南非就任那个警察差事时，你还是个小娃娃；后来我每次回国休假，不知怎么也从未撞见过你。算起来，怕是有十年没见过你了。”
 
-"难怪你一时没认出我。在我这把高龄，十年可是天翻地覆的变化。倒是你一点没见老。我一见你，立刻就认出来了。"
+“难怪你一时没认出我。在我这把高龄，十年可是天翻地覆的变化。倒是你一点没见老。我一见你，立刻就认出来了。”
 
-"你现在多大年纪？"克林顿爵士问。
+“你现在多大年纪？”克林顿爵士问。
 
-"二十三上下，"塞西尔答道，"莫里斯（Maurice）二十五，琼（Joan）眼看也满二十一了。"
+“二十三上下，”塞西尔答道，“莫里斯（Maurice）二十五，琼（Joan）眼看也满二十一了。”
 
 ===Original===
 “I suppose she must be,” Sir Clinton confirmed.
@@ -60,13 +60,13 @@ A thought seemed to cross his mind.
 “You got an invitation? Right! I’ve nothing to do with that part of the business.” Then, answering Sir Clinton’s inquiry: “Yes, that’s so. She wanted a spree of some sort; and she generally gets what she wants, you know. You’ll hardly know *her* when you see her. She’s shot up out of all recognition from the kid you knew before you went away.”
 
 ===Chinese===
-"想必也是，"克林顿爵士应道。
+“想必也是，”克林顿爵士应道。
 
 他心里似乎掠过一个念头。
 
-"对了，这场假面舞会，我猜是为琼的成年礼办的吧？"
+“对了，这场假面舞会，我猜是为琼的成年礼办的吧？”
 
-"请帖你也收到了？对啦！那一摊事我可没沾手。"接着，他回答克林顿爵士的疑问："是的，正是。她就是想热闹一场；你也知道，她想要什么，多半就能得什么。等你见了面，怕是认不出*她*来了。她早已不是你出国前认得的那个小丫头——个子蹿起来了，模样变得认不出了。"
+“请帖你也收到了？对啦！那一摊事我可没沾手。”接着，他回答克林顿爵士的疑问：“是的，正是。她就是想热闹一场；你也知道，她想要什么，多半就能得什么。等你见了面，怕是认不出*她*来了。她早已不是你出国前认得的那个小丫头——个子蹿起来了，模样变得认不出了。”
 
 ===Original===
 “She used to be pretty as a schoolgirl.”
@@ -78,13 +78,13 @@ Sir Clinton’s expression showed that he appreciated the indirect compliment.
 “I’m highly flattered. She’s the only one of you who took the trouble to write to me from time to time when I was out yonder. All my Ravensthorpe news came through her.”
 
 ===Chinese===
-"她做女学生的时候，就已经很漂亮了。"
+“她做女学生的时候，就已经很漂亮了。”
 
-"哦，这方面她可一点没退步。她这场盛会你务必赏光。你要是肯来，她准会高兴坏了。她呀，一直把你当成半个编外的叔叔。"
+“哦，这方面她可一点没退步。她这场盛会你务必赏光。你要是肯来，她准会高兴坏了。她呀，一直把你当成半个编外的叔叔。”
 
 克林顿爵士的神情表明，这句拐着弯的恭维他很是受用。
 
-"这可让我受宠若惊了。你们几个当中，也只有她肯费心，在我漂泊在外那些年时不时给我写信。我关于雷文索普的种种消息，全都是从她那儿得来的。"
+“这可让我受宠若惊了。你们几个当中，也只有她肯费心，在我漂泊在外那些年时不时给我写信。我关于雷文索普的种种消息，全都是从她那儿得来的。”
 
 ===Original===
 Cecil was rather discomfited by this reminder. He changed the subject abruptly.
@@ -100,13 +100,13 @@ Sir Clinton seemed amused by the idea.
 ===Chinese===
 这话让塞西尔有些发窘。他猛地把话头岔开了。
 
-"我猜你会扮成夏洛克·福尔摩斯吧？琼立了规矩，不管扮什么，人人都得演出那身行头的做派来；何况凭你一身侦探的老经验，扮福尔摩斯根本不费吹灰之力。你只消四处踅摸踅摸，捡几条线索，再用推理把大家伙儿说得心里发毛就行了。"
+“我猜你会扮成夏洛克·福尔摩斯吧？琼立了规矩，不管扮什么，人人都得演出那身行头的做派来；何况凭你一身侦探的老经验，扮福尔摩斯根本不费吹灰之力。你只消四处踅摸踅摸，捡几条线索，再用推理把大家伙儿说得心里发毛就行了。”
 
 克林顿爵士似乎觉得这个主意颇为有趣。
 
-"好一出节目！大概是像这样吧？"他说着，把福尔摩斯的做派模仿了一番，略带几分漫画式的夸张。
+“好一出节目！大概是像这样吧？”他说着，把福尔摩斯的做派模仿了一番，略带几分漫画式的夸张。
 
-"好家伙，学得真像！"塞西尔赞道，克林顿爵士嗓音和步态的整个变化让他吃了一惊。"你真该去扮。头奖稳稳到手。"
+“好家伙，学得真像！”塞西尔赞道，克林顿爵士嗓音和步态的整个变化让他吃了一惊。“你真该去扮。头奖稳稳到手。”
 
 ===Original===
 Sir Clinton shook his head as he resumed his natural guise.
@@ -122,13 +122,13 @@ Sir Clinton glanced at him with a faint twinkle in his eye.
 ===Chinese===
 克林顿爵士摇了摇头，恢复了本来面目。
 
-"面具可盖不住我这把胡子；要把它刮掉，理由再正当我也不干。再说，一个郡警察局长总不能装扮成夏洛克·福尔摩斯满处跑。把本行掺进消遣里，未免失了品味。不，我要扮就扮个毫不惹眼的：多半是个邮筒，要么是个'隐身人'，再不然就扮个幽灵。"
+“面具可盖不住我这把胡子；要把它刮掉，理由再正当我也不干。再说，一个郡警察局长总不能装扮成夏洛克·福尔摩斯满处跑。把本行掺进消遣里，未免失了品味。不，我要扮就扮个毫不惹眼的：多半是个邮筒，要么是个‘隐身人’，再不然就扮个幽灵。”
 
-"我忘了，"塞西尔忙不迭赔笑道，"本就不该问你打算穿什么。琼定了条稀奇规矩，还看得极严：谁也不许事先知道别人穿什么。她要让评奖绝对不偏不倚。所以你打算扮什么，最好别告诉我。"
+“我忘了，”塞西尔忙不迭赔笑道，“本就不该问你打算穿什么。琼定了条稀奇规矩，还看得极严：谁也不许事先知道别人穿什么。她要让评奖绝对不偏不倚。所以你打算扮什么，最好别告诉我。”
 
 克林顿爵士瞥了他一眼，眼中闪过一丝狡黠。
 
-"我这一两分钟里干的正是这个，"他干巴巴地说。
+“我这一两分钟里干的正是这个，”他干巴巴地说。
 
 ===Original===
 “What do you mean?” Cecil asked, looking puzzled. “You haven’t told me anything.”
@@ -142,15 +142,15 @@ Cecil was forced to smile.
 “It’s a very useful habit in my line of business.”
 
 ===Chinese===
-"这话怎么说？"塞西尔一脸茫然，"你什么也没告诉我呀。"
+“这话怎么说？”塞西尔一脸茫然，“你什么也没告诉我呀。”
 
-"正是。"
+“正是。”
 
 塞西尔不由得笑了。
 
-"好吧，不碍事，"他认了，"你什么也没漏。"
+“好吧，不碍事，”他认了，“你什么也没漏。”
 
-"干我这一行，这习惯金贵得很。"
+“干我这一行，这习惯金贵得很。”
 
 ===Original===
 But Sir Clinton’s interest in the approaching masked ball was apparently not yet exhausted.
@@ -168,15 +168,15 @@ Cecil took no notice of the interjection.
 ===Chinese===
 不过，克林顿爵士对这场临近的假面舞会的兴头，显然还没用尽。
 
-"来的人多吗？"他问。
+“来的人多吗？”他问。
 
-"还行吧，我估摸。左邻右舍多半都会来。当然，我们要留几位客人过夜；宅子里眼下就已经住着三四位客人了。场面应该相当像样。具体人数我连个大概都说不上来，因为发请帖这一摊，琼全揽到自己一个人手里了——还搞得神神秘秘的。嘘！嘘！绝密！就是这副做派。她连宾客名单都不给我们看，生怕让人太容易认出谁是谁；结果连舞会的餐饮，她也只得自己一手操办。"
+“还行吧，我估摸。左邻右舍多半都会来。当然，我们要留几位客人过夜；宅子里眼下就已经住着三四位客人了。场面应该相当像样。具体人数我连个大概都说不上来，因为发请帖这一摊，琼全揽到自己一个人手里了——还搞得神神秘秘的。嘘！嘘！绝密！就是这副做派。她连宾客名单都不给我们看，生怕让人太容易认出谁是谁；结果连舞会的餐饮，她也只得自己一手操办。”
 
-"她向来就是个自主意极强的人，"克林顿爵士主动说。
+“她向来就是个自主意极强的人，”克林顿爵士主动说。
 
 塞西尔没理会这句插话。
 
-"要我说啊，"他接着讲，"她就是对这套隐姓埋名的点子着了魔。她没意识到，那帮人里有一半，光看走路姿势就能一眼认出来；剩下那一半，只要一来兴致、开始高谈阔论，立刻就露馅。可这是她张罗的场子，别人再凑上去指手画脚、还没开场就搅了她的兴头，又有什么用呢。"
+“要我说啊，”他接着讲，“她就是对这套隐姓埋名的点子着了魔。她没意识到，那帮人里有一半，光看走路姿势就能一眼认出来；剩下那一半，只要一来兴致、开始高谈阔论，立刻就露馅。可这是她张罗的场子，别人再凑上去指手画脚、还没开场就搅了她的兴头，又有什么用呢。”
 
 ===Original===
 Sir Clinton nodded his assent; but for a moment or two he seemed to be preoccupied with some line of thought which Cecil’s words had started in his mind. Suddenly, however, something caught his eye and diverted his attention to external things.
@@ -190,11 +190,11 @@ Sir Clinton nodded his assent; but for a moment or two he seemed to be preoccupi
 ===Chinese===
 克林顿爵士点头称是；但有一两分钟，他似乎满脑子琢磨着塞西尔这番话在他心里勾起的某条思路。然而忽然间，什么东西攫住了他的目光，把他的注意力引回了身外之物。
 
-"那边那个怪东西是什么？"他问。说着，他指向他们所站小径一旁不远处的物件。那是一座小小的建筑，高约一码（合零点九米上下），长两码有余。乍一看，像一座缩到大型玩具屋尺寸的平房；细看才发现它并没有窗，不过似乎也开了某种通风口。入口处关着一扇微型小门，成年男子要想进去，只能平趴在地，从那道预留的窄洞里费劲地匍匐而入。
+“那边那个怪东西是什么？”他问。说着，他指向他们所站小径一旁不远处的物件。那是一座小小的建筑，高约一码（合零点九米上下），长两码有余。乍一看，像一座缩到大型玩具屋尺寸的平房；细看才发现它并没有窗，不过似乎也开了某种通风口。入口处关着一扇微型小门，成年男子要想进去，只能平趴在地，从那道预留的窄洞里费劲地匍匐而入。
 
-"那个？"塞西尔随口应道，"哦，那是仙女屋（Fairy Houses），这地方的一景。在这庄园里，不管你站在哪儿，方圆两百码之内准能寻见一座。"
+“那个？”塞西尔随口应道，“哦，那是仙女屋（Fairy Houses），这地方的一景。在这庄园里，不管你站在哪儿，方圆两百码之内准能寻见一座。”
 
-"只在庄园里有？庄子外头就没有吗？"克林顿爵士问道。"乍一看，我还当是件什么考古的物什呢。"
+“只在庄园里有？庄子外头就没有吗？”克林顿爵士问道。“乍一看，我还当是件什么考古的物什呢。”
 
 ===Original===
 “They’re old enough, I dare say,” Cecil admitted, indifferently. “A century, or a century and a half, or perhaps even more. They’re purely a Ravensthorpe product. I’ve never seen one of them outside the boundary.”
@@ -208,15 +208,15 @@ Pushing the door open, he stooped down and glanced inside.
 “Very spic and span. You keep them in good repair, evidently.”
 
 ===Chinese===
-"年头是够老的，我敢说，"塞西尔漠然承认，"一百年，或者一百五十年，兴许还更久。它们纯属雷文索普的土产。庄园边界之外，我一座也没见过。"
+“年头是够老的，我敢说，”塞西尔漠然承认，“一百年，或者一百五十年，兴许还更久。它们纯属雷文索普的土产。庄园边界之外，我一座也没见过。”
 
 克林顿爵士离开小径，凑近细看这座小屋；可它本身实在没什么看头。出于好奇，他转了转门上的把手，发现一转就动。
 
-"你们的锁和铰链看来都上着油呢，"他说，颇有些意外。
+“你们的锁和铰链看来都上着油呢，”他说，颇有些意外。
 
 他推开门，俯身往里瞧了瞧。
 
-"里头干干净净、整整齐齐。看得出，你们把它们保养得很好。"
+“里头干干净净、整整齐齐。看得出，你们把它们保养得很好。”
 
 ===Original===
 “Oh, one of the gardeners has the job of looking after them,” Cecil explained, without showing much interest.
@@ -230,15 +230,15 @@ Sir Clinton seemed to prick up his ears when he heard of this provision, though 
 “Anything at the back of it all? It seems a rum sort of business.”
 
 ===Chinese===
-"哦，有个园丁专管照料它们，"塞西尔解释道，兴致缺缺。
+“哦，有个园丁专管照料它们，”塞西尔解释道，兴致缺缺。
 
-"这种东西我还是头一回见。说不定是皮克特人（Picts）的住处之类；可为什么还要修缮保养呢？再说，它们压根谈不上史前。从构造的路数看，年代相当晚近。它们到底是什么？"
+“这种东西我还是头一回见。说不定是皮克特人（Picts）的住处之类；可为什么还要修缮保养呢？再说，它们压根谈不上史前。从构造的路数看，年代相当晚近。它们到底是什么？”
 
-"这我可答不上来，"塞西尔说，这话题显然让他发腻。"祖上传下的遗赠也罢，传家的旧物也罢，租户的添置也罢，随你怎么叫。每一份遗嘱里都有一条，规定要把它们维护周全，如此等等。"
+“这我可答不上来，”塞西尔说，这话题显然让他发腻。“祖上传下的遗赠也罢，传家的旧物也罢，租户的添置也罢，随你怎么叫。每一份遗嘱里都有一条，规定要把它们维护周全，如此等等。”
 
 听到这个条款，克林顿爵士似乎竖起了耳朵，不过他问出下一句话时，语调里只透着三分懒懒的兴味。
 
-"这背后可有什么来历？这桩事透着古怪。"
+“这背后可有什么来历？这桩事透着古怪。”
 
 ===Original===
 “The country-people round about here will supply you with all the information you can believe about it—and a lot you’re not likely to swallow, too. By their way of it, Lavington Knoll up there”—he pointed vaguely to indicate its position—“was the last of the fairy strongholds hereabouts; and when most of the fairies went away, a few stayed behind. But these didn’t care much for the old Knoll after that. Reminded them of past glories and cheery company too much, I suppose; and so they made a sort of treaty with an ancestor of ours. He was to provide houses for them, and they were to look after the general prosperity side of Ravensthorpe.”
@@ -250,11 +250,11 @@ Sir Clinton seemed amused by Cecil’s somewhat scornful summary.
 Then, half to himself, he hummed a few lines of Corbet’s song:
 
 ===Chinese===
-"这一带的乡民，你要听多少说法他们就有多少——凡是你肯信的，外加一大堆你多半咽不下去的。照他们的讲法，那边那座拉文顿丘（Lavington Knoll）"——他抬手含含糊糊一指，表示方位——"是这一带最后一处仙女堡垒；大多数仙女迁走之后，有几只留了下来。可打那以后，它们就不怎么待见那座老丘了。我猜，是太容易叫它们想起往日的荣光和热闹的旧伙伴吧；于是它们便和我们家的一位先祖立了份契约。由他出房子给它们住，它们则照管雷文索普的总体兴旺。"
+“这一带的乡民，你要听多少说法他们就有多少——凡是你肯信的，外加一大堆你多半咽不下去的。照他们的讲法，那边那座拉文顿丘（Lavington Knoll）”——他抬手含含糊糊一指，表示方位——“是这一带最后一处仙女堡垒；大多数仙女迁走之后，有几只留了下来。可打那以后，它们就不怎么待见那座老丘了。我猜，是太容易叫它们想起往日的荣光和热闹的旧伙伴吧；于是它们便和我们家的一位先祖立了份契约。由他出房子给它们住，它们则照管雷文索普的总体兴旺。”
 
 克林顿爵士似乎被塞西尔这番带着讥诮的概述逗乐了。
 
-"看来是一出'别了，赏赐与仙女'啊，塞西尔。"
+“看来是一出‘别了，赏赐与仙女’啊，塞西尔。”
 
 随后，他半是自言自语地哼起了科贝特（Corbet）那首歌谣里的几句：
 
@@ -278,9 +278,9 @@ But since of late Elizabeth…
 
 但自晚近伊丽莎白……
 
-"对了，你们雷文索普这里的家底，该不会当真能追溯到伊丽莎白年代吧，塞西尔？"
+“对了，你们雷文索普这里的家底，该不会当真能追溯到伊丽莎白年代吧，塞西尔？”
 
-"就园子而论，确实能。宅子在克伦威尔（Cromwell）时代毁过一部分；后来又在旧料的位置上添建了些新体。不过老的部分至今还留下许多，维护得相当完好。"
+“就园子而论，确实能。宅子在克伦威尔（Cromwell）时代毁过一部分；后来又在旧料的位置上添建了些新体。不过老的部分至今还留下许多，维护得相当完好。”
 
 ===Original===
 Sir Clinton still seemed interested in the compact with the Fairies.
@@ -294,9 +294,9 @@ Sir Clinton could not be sure whether Cecil’s indifference in the matter was n
 ===Chinese===
 对那纸与仙女们的契约，克林顿爵士似乎仍兴致未减。
 
-"契约里关于这些屋子，可有违约罚则？这类交易总归要带点缺憾——好比'伊登霍尔之运'（Luck of Edenhall）那样。"
+“契约里关于这些屋子，可有违约罚则？这类交易总归要带点缺憾——好比‘伊登霍尔之运’（Luck of Edenhall）那样。”
 
-"从前倒是有个什么传说，说是仙女们若发现屋子不总是收拾得妥妥帖帖，家族诅咒（Family Curse）早晚就要应验到家。如今没人信这种玩意儿了；可每份遗嘱里都写进这么一条，把它维系了下来——算是家族的老规矩吧，谁也不肯当头一个破例的。你要说这是该死的老妈子故事，我也不怪你。"
+“从前倒是有个什么传说，说是仙女们若发现屋子不总是收拾得妥妥帖帖，家族诅咒（Family Curse）早晚就要应验到家。如今没人信这种玩意儿了；可每份遗嘱里都写进这么一条，把它维系了下来——算是家族的老规矩吧，谁也不肯当头一个破例的。你要说这是该死的老妈子故事，我也不怪你。”
 
 克林顿爵士吃不准，塞西尔在这件事上的淡漠究竟是天性还是佯装；但无论如何，他觉得就此打住才算得体。他重新掩上仙女屋的门，折回小径，同伴正在那里等他。
 
@@ -314,13 +314,13 @@ Sir Clinton acquiesced, and they began to mount a further slope in the path whic
 ===Chinese===
 郡警察局长回到他身边时，塞西尔兴致恹恹地环顾了一圈四野。
 
-"恐怕没别的什么可看的了，"他说。接着又想起一桩："想不想看一处相当好的景致？这一带最好的眺望就在我们头顶上——穿过这片林子就到——只要你觉得值得爬这一趟。不算远。离午饭还有的是工夫。"
+“恐怕没别的什么可看的了，”他说。接着又想起一桩：“想不想看一处相当好的景致？这一带最好的眺望就在我们头顶上——穿过这片林子就到——只要你觉得值得爬这一趟。不算远。离午饭还有的是工夫。”
 
 克林顿爵士欣然同意，两人便顺着小径再上一道坡；小径此时穿过一片稀疏的松林，引着他们往上走。
 
-"这条路的路基看着相当结实，"郡警察局长边走边说。
+“这条路的路基看着相当结实，”郡警察局长边走边说。
 
-"早年间，这里原有一条马车道，一直通到顶上。我猜老辈人常赶车上这儿来，坐在露天喝茶，遇上好天赏赏风景。可它荒废得也够久了。如今几乎没人上顶上去，除非千载难逢一回，或是误打误撞。"
+“早年间，这里原有一条马车道，一直通到顶上。我猜老辈人常赶车上这儿来，坐在露天喝茶，遇上好天赏赏风景。可它荒废得也够久了。如今几乎没人上顶上去，除非千载难逢一回，或是误打误撞。”
 
 ===Original===
 Sir Clinton gave a nod of acquiescence.
@@ -334,9 +334,9 @@ A short walk took them through the rest of the pinewood. On the further side the
 ===Chinese===
 克林顿爵士点头赞同。
 
-"谁都看得出来，这条路难得有人走。"
+“谁都看得出来，这条路难得有人走。”
 
-"翻过这道坡顶，"两人往前走时，塞西尔讲解道，"山那一侧挖着一座老采石场。是个很有些年头的地方，如今倒显得颇为别致。早年盖雷文索普用的石料，连同后来重建那阵，大半出自那里。再往后，采石场渐渐废弃了；末了不知谁出了个主意，在场子底部引水进来，造出一片人工小湖，采石场的岩壁便成了湖的一端。我们走这条路，正是要上那道岩壁的顶上去；等你出了林子走到开阔地，就能看到一片相当不错的乡野景致。"
+“翻过这道坡顶，”两人往前走时，塞西尔讲解道，“山那一侧挖着一座老采石场。是个很有些年头的地方，如今倒显得颇为别致。早年盖雷文索普用的石料，连同后来重建那阵，大半出自那里。再往后，采石场渐渐废弃了；末了不知谁出了个主意，在场子底部引水进来，造出一片人工小湖，采石场的岩壁便成了湖的一端。我们走这条路，正是要上那道岩壁的顶上去；等你出了林子走到开阔地，就能看到一片相当不错的乡野景致。”
 
 再走一程，他们便穿过了松林的余下部分。出了林子，眼前是一带开阔地；开阔地尽头，一座小高地上，一丛小树林遮住了部分视野。
 
@@ -350,11 +350,11 @@ As they approached the spinney, Sir Clinton noticed a fence running down from ea
 Cutting through the fringe of trees, they emerged at the top of the cliff. Here the ground had been levelled and paved. Along the precipice, a marble balustrade had been erected as a safeguard. Further back, a curved tier of marble seats faced the view; and here and there in the line rose pedestals carrying life-sized marble statues which faced out towards the gulf.
 
 ===Chinese===
-"我们要去的就是那儿，"塞西尔解释道，"最佳眺望点在这片树丛的另一边。一百年前的老辈人精心选中了它，还在顶上布置了一番；所以我琢磨，他们当年必是酷爱这地方。"
+“我们要去的就是那儿，”塞西尔解释道，“最佳眺望点在这片树丛的另一边。一百年前的老辈人精心选中了它，还在顶上布置了一番；所以我琢磨，他们当年必是酷爱这地方。”
 
 走近树丛时，克林顿爵士注意到有一道栅栏从树丛两侧各引下来一列。塞西尔顺着郡警察局长的目光望去。
 
-"那是铁丝网，"他指出，"树丛正立在采石场顶上；两侧往洼地下去的地方都是险降坡——危险的路段，简直就是峭壁——所以拉起铁丝网，免得有人信步晃到崖边，一个趔趄栽下去。"
+“那是铁丝网，”他指出，“树丛正立在采石场顶上；两侧往洼地下去的地方都是险降坡——危险的路段，简直就是峭壁——所以拉起铁丝网，免得有人信步晃到崖边，一个趔趄栽下去。”
 
 穿过树丛的边缘，他们来到崖顶。这里的地面已经平整铺砌过。沿崖立着一道大理石栏杆，充作防护。再靠后，一排弧形阶梯式的大理石座椅面朝景色；座椅一线间或立起几座底座，托着真人大小的大理石雕像，一尊尊都面朝崖下的深渊。
 
@@ -368,13 +368,13 @@ He moved across the paved space, leaned on the balustrade, and looked down into 
 “It’s nearer a hundred, really,” Cecil corrected him. “The height’s a bit deceptive from here. And a fall into that pool would be no joy, I can tell you! It’s full of sharp spikes of rock jutting up from the bottom. You’d get fairly well mauled if you happened to drop on any of them. You can’t see them for that green stuff in the water; but they’re all present and correct under the surface.”
 
 ===Chinese===
-"这可真是讲究到了家，"克林顿爵士评道，"看来你们家的列位先祖是真爱这片景致，不然也犯不着费这么大劲营建这一切。"
+“这可真是讲究到了家，”克林顿爵士评道，“看来你们家的列位先祖是真爱这片景致，不然也犯不着费这么大劲营建这一切。”
 
 他走过铺砌的场地，倚在栏杆上，朝深处望去。
 
-"难怪你们要在两侧拉上铁丝网，"他说，"下面那一落可不小——少说也有五十英尺（约十五米）开外。"
+“难怪你们要在两侧拉上铁丝网，”他说，“下面那一落可不小——少说也有五十英尺（约十五米）开外。”
 
-"其实将近一百英尺（约三十米），"塞西尔纠正他，"从这里看，高度有点骗人。而且我跟你说，掉进那水潭里可一点儿都不好玩！潭底戳满了尖利的石笋，根根朝上。要是正好砸在哪根上头，摔也得摔得皮开肉绽。水里的绿玩意儿把它们全遮住了；可水面底下，它们一个不落、悉数在列呢。"
+“其实将近一百英尺（约三十米），”塞西尔纠正他，“从这里看，高度有点骗人。而且我跟你说，掉进那水潭里可一点儿都不好玩！潭底戳满了尖利的石笋，根根朝上。要是正好砸在哪根上头，摔也得摔得皮开肉绽。水里的绿玩意儿把它们全遮住了；可水面底下，它们一个不落、悉数在列呢。”
 
 ===Original===
 Sir Clinton looked down at the weed-grown little lakelet. The dense green fronds gave the water an unpleasant appearance; and in some tiny backwaters the surface was covered with a layer of scum.
@@ -388,11 +388,11 @@ Cecil seemed to have no interest in the suggestion.
 ===Chinese===
 克林顿爵士俯视这泓长满水草的小湖。浓密的绿色枝叶令水色看着很不舒服；几处小小的洄水湾里，水面上还覆着一层浮垢。
 
-"为什么不把这些东西清掉？"他问，"瞧着怪倒胃口的。一清除干净，往潭里放养鳟鱼或河鲈，都是轻而易举的事。我看东头有泉水注入，水是活水。"
+“为什么不把这些东西清掉？”他问，“瞧着怪倒胃口的。一清除干净，往潭里放养鳟鱼或河鲈，都是轻而易举的事。我看东头有泉水注入，水是活水。”
 
 塞西尔对这提议似乎毫无兴趣。
 
-"你要是想钓钓鱼，"他说，"庄园另一头倒有一条挺像样的溪流。这地方从前维护得很精心；可自打打仗那些年起，这一带的种种讲究都失了锋刃。如今确实败落得不像样了。不过是个青蛙塘罢了。"
+“你要是想钓钓鱼，”他说，“庄园另一头倒有一条挺像样的溪流。这地方从前维护得很精心；可自打打仗那些年起，这一带的种种讲究都失了锋刃。如今确实败落得不像样了。不过是个青蛙塘罢了。”
 
 ===Original===
 “Is the water deep?” Sir Clinton inquired.
@@ -406,13 +406,13 @@ He dismissed the subject.
 Sir Clinton followed him to one of the marble benches. Before them, the view of the Ravensthorpe grounds stretched out, closed on the horizon by a line of woodland. In the foreground, beyond a fence at the end of the lake, sheep were grazing on some meadow-land.
 
 ===Chinese===
-"水深吗？"克林顿爵士问。
+“水深吗？”克林顿爵士问。
 
-"哦，有些地方深达十到十五英尺（约三五米）。就在下面崖底那个洞口跟前，水就相当深。我们小时候常在这儿玩强盗之类的游戏，痛快得很。那头还漂着我们当年的旧木筏。当年柏油涂得足，我看现在还浮着呢。你要知道，那可是到洞口去的唯一法子。"
+“哦，有些地方深达十到十五英尺（约三五米）。就在下面崖底那个洞口跟前，水就相当深。我们小时候常在这儿玩强盗之类的游戏，痛快得很。那头还漂着我们当年的旧木筏。当年柏油涂得足，我看现在还浮着呢。你要知道，那可是到洞口去的唯一法子。”
 
 他把这个话题撇开了。
 
-"坐一会儿吧。"
+“坐一会儿吧。”
 
 克林顿爵士随他走到一张大理石长凳前。眼前，雷文索普庄园的景致铺展开去，天际尽处由一带林线收拢。近处，越过湖尽头的一道栅栏，羊群正在几片草地上吃草。
 
@@ -426,11 +426,11 @@ Cecil turned to glance at the statue.
 He took out his cigarette-case, offered it to Sir Clinton, and then began to smoke. Sir Clinton seemed to be admiring the view in front of him for a few minutes; but when he spoke again it was evident that something more than scenery had been in his mind.
 
 ===Chinese===
-"你家哪位先祖？"克林顿爵士朝最近的那尊雕像扬了扬下巴，问道，"还是干脆就是福玻斯·阿波罗（Phoebus Apollo）？"
+“你家哪位先祖？”克林顿爵士朝最近的那尊雕像扬了扬下巴，问道，“还是干脆就是福玻斯·阿波罗（Phoebus Apollo）？”
 
 塞西尔扭头看了看那尊雕像。
 
-"我赌你猜的后一种，"他说，"要真是先祖，那准是哪一位古代不列颠人。比这更晚的年头，这身行头都嫌短了；就算对古代不列颠人而言，看着也略嫌裸了点儿。身上连菘蓝都没画呢，你知道。"
+“我赌你猜的后一种，”他说，“要真是先祖，那准是哪一位古代不列颠人。比这更晚的年头，这身行头都嫌短了；就算对古代不列颠人而言，看着也略嫌裸了点儿。身上连菘蓝都没画呢，你知道。”
 
 他掏出烟盒，先敬克林顿爵士，然后自顾自抽了起来。有几分钟，克林顿爵士似乎在欣赏眼前的景色；可他再度开口时，显而易见，心里装的不只是风景。
 
@@ -442,11 +442,11 @@ Cecil made no comment; and Sir Clinton smoked in silence for a time before conti
 “It’s this craze of Joan’s for anonymity that seems to me to open the door to all sorts of things. I take it that there’ll be no announcing of individual guests, because of this incognito stunt of hers. But unfortunately that means you’ll have to admit anyone who chooses to present himself as Winnie-the-Pooh or Felix the Cat or Father Christmas. You don’t know who he is. You can’t inquire at the start. Anybody might get in. Considering the amount of good portable stuff there is in the collection at Ravensthorpe, do you think it’s quite desirable to have no check whatever on your guests?”
 
 ===Chinese===
-"琼这场假面舞会，我心里总归不太踏实。塞西尔，我这是以一个对全郡治安负责的郡警察局长的身份说话——依我看，你们这是在担风险。办舞会本没什么。宾客你个个见面认得，谁也别想冒名混进来。可一旦加上面具，那就完全是另一码事了。"
+“琼这场假面舞会，我心里总归不太踏实。塞西尔，我这是以一个对全郡治安负责的郡警察局长的身份说话——依我看，你们这是在担风险。办舞会本没什么。宾客你个个见面认得，谁也别想冒名混进来。可一旦加上面具，那就完全是另一码事了。”
 
 塞西尔未作评论；克林顿爵士默默抽了片刻的烟，才接着说下去：
 
-"依我看，正是琼这股匿名的狂热，给形形色色的事开了方便之门。我猜，因为她搞这套隐姓埋名的把戏，舞会上不会逐个通报宾客的姓名。但不幸的是，这就意味着，不管谁装成小熊维尼、菲力猫（Felix the Cat）或是圣诞老人登门，你们都只得放行。他是谁，你不知道。开场时又无从盘查。任何人都进得来。想想雷文索普的收藏里有多少值钱又便于携带的物件，你们对宾客竟连一道查验都没有，你说这妥当吗？"
+“依我看，正是琼这股匿名的狂热，给形形色色的事开了方便之门。我猜，因为她搞这套隐姓埋名的把戏，舞会上不会逐个通报宾客的姓名。但不幸的是，这就意味着，不管谁装成小熊维尼、菲力猫（Felix the Cat）或是圣诞老人登门，你们都只得放行。他是谁，你不知道。开场时又无从盘查。任何人都进得来。想想雷文索普的收藏里有多少值钱又便于携带的物件，你们对宾客竟连一道查验都没有，你说这妥当吗？”
 
 ===Original===
 Cecil seemed struck by this view of the case.
@@ -460,9 +460,9 @@ Cecil nodded affirmatively; but to Sir Clinton’s slight surprise he did not ap
 ===Chinese===
 这个看法似乎说动了塞西尔。
 
-"这层我倒从没想过，"他说，"按说我们该发统一的入场券，或者来点类似的手段；可我们谁都没往这上头想过。请人来家里做客，却要防人家一手，总觉得有点不近人情。"
+“这层我倒从没想过，”他说，“按说我们该发统一的入场券，或者来点类似的手段；可我们谁都没往这上头想过。请人来家里做客，却要防人家一手，总觉得有点不近人情。”
 
-"我担心的可不是*受邀*的宾客，"克林顿爵士赶忙把话说得更明白，"这场舞会想必早就在乡里传遍了。哪个胆大包天的小偷把自己装扮成流浪汉，随着人群一道登门，有什么能拦得住他？进，是肯定进得来。一旦进了门，他没准儿就经不起诱惑，忘了待客之道，自己动手拿起来。然后，只要赶在午夜揭面之前溜之大吉，他就能全身而退，不留一丝痕迹。明白了吗？"
+“我担心的可不是*受邀*的宾客，”克林顿爵士赶忙把话说得更明白，“这场舞会想必早就在乡里传遍了。哪个胆大包天的小偷把自己装扮成流浪汉，随着人群一道登门，有什么能拦得住他？进，是肯定进得来。一旦进了门，他没准儿就经不起诱惑，忘了待客之道，自己动手拿起来。然后，只要赶在午夜揭面之前溜之大吉，他就能全身而退，不留一丝痕迹。明白了吗？”
 
 塞西尔肯定地点了点头；但让克林顿爵士略感意外的是，他对此似乎并不怎么惶惶不安。郡警察局长像是替这份镇定找到了一个解释。
 
@@ -478,15 +478,15 @@ Sir Clinton seemed rather taken aback by the news about the collections.
 “Well, it’s your funeral, not mine, if anything does happen,” he admitted.
 
 ===Chinese===
-"当然，或许你们今晚会把收藏室锁起来不开放。"
+“当然，或许你们今晚会把收藏室锁起来不开放。”
 
 塞西尔摇了摇头。
 
-"不锁。琼坚持要把它们全部陈列出来——一件不落。对她来说，这可是隆重的盛典；她打定主意，要把雷文索普所有最好的家底都摆出来给客人看。她说一不二。一条路走不通，她就换另一条。向来是由着她、赶紧了结最省事。她有一种本事，你若回绝她什么，就能让你觉得自己简直是头恶人；可怪的是，受着这一切，她倒好像从没被惯坏。"
+“不锁。琼坚持要把它们全部陈列出来——一件不落。对她来说，这可是隆重的盛典；她打定主意，要把雷文索普所有最好的家底都摆出来给客人看。她说一不二。一条路走不通，她就换另一条。向来是由着她、赶紧了结最省事。她有一种本事，你若回绝她什么，就能让你觉得自己简直是头恶人；可怪的是，受着这一切，她倒好像从没被惯坏。”
 
 听到收藏也要全部展出，克林顿爵士显得相当错愕。
 
-"唉，真要出了什么事，倒霉的也是你们，可别算到我头上，"他认了这句。
+“唉，真要出了什么事，倒霉的也是你们，可别算到我头上，”他认了这句。
 
 ===Original===
 “Maurice’s—not mine,” Cecil corrected him with a touch of bitterness which Sir Clinton failed to understand at the moment.
@@ -500,9 +500,9 @@ For a few minutes Cecil remained silent, staring moodily out at the landscape. S
 But the Chief Constable, without any voluntary effort, had the gift of eliciting confidences without soliciting them. Cecil’s brooding came to an end and he turned round to face his companion.
 
 ===Chinese===
-"是莫里斯的——不是我的，"塞西尔纠正道，话音里带着一丝克林顿爵士此刻还无从理解的怨气。
+“是莫里斯的——不是我的，”塞西尔纠正道，话音里带着一丝克林顿爵士此刻还无从理解的怨气。
 
-"如今雷文索普已与我无关，"塞西尔顿了顿，又接着说，"我只是住在那儿，仅此而已。父亲一过世，整份家业便全归了莫里斯——连皮带骨，一锅端。说实在的，我在这些园子里的权利，并不比你的多。哪天被扫地出门都有可能。"
+“如今雷文索普已与我无关，”塞西尔顿了顿，又接着说，“我只是住在那儿，仅此而已。父亲一过世，整份家业便全归了莫里斯——连皮带骨，一锅端。说实在的，我在这些园子里的权利，并不比你的多。哪天被扫地出门都有可能。”
 
 克林顿爵士被塞西尔的语气弄糊涂了。雷文索普传到莫里斯手里，再自然不过——他是长兄嘛。这里头谈不上有什么特别的冤屈。可塞西尔话音里透出的，分明比淡淡的怨怼深得多。他末了那句话里的尖刻，明明白白，错不了。
 
@@ -520,11 +520,11 @@ Sir Clinton, having solicited no confidence, contented himself with merely liste
 Sir Clinton nodded approvingly.
 
 ===Chinese===
-"我想我已经说得不是过多、就是过少了，"他开了口，"这件事，我没有什么不可对你讲的。反正事情差不多已经传开了，你迟早总会听到些风言风语。不如从我这儿听个原原本本，一次了结。"
+“我想我已经说得不是过多、就是过少了，”他开了口，“这件事，我没有什么不可对你讲的。反正事情差不多已经传开了，你迟早总会听到些风言风语。不如从我这儿听个原原本本，一次了结。”
 
 克林顿爵士本就不曾讨要什么心事，此刻只管听着，连一声附和也不给。
 
-"你与我父亲相熟，"塞西尔略停了停，像是在把思路理出个头绪，又接着说了下去。"可以说，他是顶好的人。没有人会说他的坏话——无论如何，那是我想都不会想的事。"
+“你与我父亲相熟，”塞西尔略停了停，像是在把思路理出个头绪，又接着说了下去。“可以说，他是顶好的人。没有人会说他的坏话——无论如何，那是我想都不会想的事。”
 
 克林顿爵士赞许地点了点头。
 
@@ -540,13 +540,13 @@ Cecil made a gesture of agreement and continued:
 Cecil sat up suddenly and flung away his cigarette with a vehemence which betrayed the heat of his feelings.
 
 ===Chinese===
-"麻烦在于，"塞西尔继续道，"他总以己度人。他不能理解，有的人未必像他一贯那样正直。对人性的某些毛病，他从不留体谅的余地——不知你明不明白我的意思。还有一桩，他对一家之长的职责抱着极高的信条。这些职责他担得极认真，照管了一大帮人——那些人实在说对他并无任何权利，无非是沾着家族的名分罢了。"
+“麻烦在于，”塞西尔继续道，“他总以己度人。他不能理解，有的人未必像他一贯那样正直。对人性的某些毛病，他从不留体谅的余地——不知你明不明白我的意思。还有一桩，他对一家之长的职责抱着极高的信条。这些职责他担得极认真，照管了一大帮人——那些人实在说对他并无任何权利，无非是沾着家族的名分罢了。”
 
-"他向来慷慨，这我知道，"克林顿爵士应道，"他也总是信任别人。有时候，或许，信得过了头。"
+“他向来慷慨，这我知道，”克林顿爵士应道，“他也总是信任别人。有时候，或许，信得过了头。”
 
 塞西尔做了个赞同的手势，接着说：
 
-"他信过头的地方，就在立遗嘱那回。父亲一去，下一任族长自然非莫里斯莫属；于是父亲便想当然地以为，往后的日子会同从前一模一样。族长当家，兼顾我们其余人的利益，到时候一切自然顺顺当当。在父亲看来，道理就是这样；他也照这个路数拟了遗嘱。"
+“他信过头的地方，就在立遗嘱那回。父亲一去，下一任族长自然非莫里斯莫属；于是父亲便想当然地以为，往后的日子会同从前一模一样。族长当家，兼顾我们其余人的利益，到时候一切自然顺顺当当。在父亲看来，道理就是这样；他也照这个路数拟了遗嘱。”
 
 塞西尔猛地坐直了，狠狠甩掉手中的香烟——这股狠劲，泄露了他心头的火气。
 
@@ -558,11 +558,11 @@ Sir Clinton showed no desire to offer any comment; and in a moment or two Cecil 
 “Last year, there was nothing to complain about. Maurice footed our bills quite decently. He never grumbled over our expenses. Everything seemed quite sound. It never crossed my mind to get things put on a business footing. In fact, you know, I’d hardly have had the nerve to suggest anything of the sort. It would have looked a bit grasping, wouldn’t it?”
 
 ===Chinese===
-"我说了，道理是这个道理。可实际情形远没有那么称心。父亲把名下的每一个便士都留给了莫里斯；一分不留，样样资产尽归于他；况且雷文索普是限定继承的产业，莫里斯循常例承继了它。琼、我母亲，还有我，落得身无分文。只是遗嘱里带着一个意思——不具法律的约束力，不过是一句非正式的嘱咐——说莫里斯应当照料我们大家，每人给一份进项。我猜，父亲觉得做到这一步也就尽够了。以他的为人，他会不假思索地信赖莫里斯自会照规矩办事，正如他自己也会照办——而且一辈子都是这么照办的，你知道。"
+“我说了，道理是这个道理。可实际情形远没有那么称心。父亲把名下的每一个便士都留给了莫里斯；一分不留，样样资产尽归于他；况且雷文索普是限定继承的产业，莫里斯循常例承继了它。琼、我母亲，还有我，落得身无分文。只是遗嘱里带着一个意思——不具法律的约束力，不过是一句非正式的嘱咐——说莫里斯应当照料我们大家，每人给一份进项。我猜，父亲觉得做到这一步也就尽够了。以他的为人，他会不假思索地信赖莫里斯自会照规矩办事，正如他自己也会照办——而且一辈子都是这么照办的，你知道。”
 
 克林顿爵士没有要发表意见的意思；过了一两分钟，塞西尔又说了下去：
 
-"去年还挑不出毛病。莫里斯付我们的账单付得相当痛快。我们的花销，他从没嘟囔过一句。样样都显得妥妥帖帖。我压根没想过要把这些事立个正式名目、白纸黑字定下来。说真的，你知道，这种话我几乎开不了口。提出来未免显得贪财，不是吗？"
+“去年还挑不出毛病。莫里斯付我们的账单付得相当痛快。我们的花销，他从没嘟囔过一句。样样都显得妥妥帖帖。我压根没想过要把这些事立个正式名目、白纸黑字定下来。说真的，你知道，这种话我几乎开不了口。提出来未免显得贪财，不是吗？”
 
 ===Original===
 Cecil glanced inquiringly at Sir Clinton, but the Chief Constable seemed averse from making any comment at this stage. Cecil took his case from his pocket and lit a fresh cigarette before continuing his story.
@@ -578,11 +578,11 @@ Sir Clinton had no great difficulty in guessing, behind Cecil’s restraint, his
 ===Chinese===
 塞西尔探询地瞟了克林顿爵士一眼，可这位郡警察局长在此关口似乎无意置评。塞西尔从口袋里掏出烟盒，点上一支新烟，才继续讲他的事。
 
-"尤娜·雷恩希尔（Una Rainhill），你大概不记得了吧？"
+“尤娜·雷恩希尔（Una Rainhill），你大概不记得了吧？”
 
 克林顿爵士摇了摇头。
 
-"她算是我们的一位远房堂妹，"塞西尔解释道，"你多半从没见过她。再说，你动身去南非那会儿，她恐怕还没出育儿室呢。如今她长大了——大约比琼小一两岁。你自己会见到她的。眼下她正住在我们家，专为琼的这场成年礼。"
+“她算是我们的一位远房堂妹，”塞西尔解释道，“你多半从没见过她。再说，你动身去南非那会儿，她恐怕还没出育儿室呢。如今她长大了——大约比琼小一两岁。你自己会见到她的。眼下她正住在我们家，专为琼的这场成年礼。”
 
 塞西尔言语虽然克制，克林顿爵士却不难猜到他对这位姑娘的真实心意。字句若能掩饰，声音却出卖了他。
 
@@ -596,11 +596,11 @@ There was more than a tinge of rancour in Cecil’s voice when he came to this l
 A slight gesture of Sir Clinton showed his approval of this outlook on authorship. It seemed to him that Cecil at his age could hardly have much to tell the world that it didn’t know already; but he had no intention of expressing any such discouraging views.
 
 ===Chinese===
-"长话短说吧，"塞西尔接着说，"我和莫里斯都想要尤娜。相中她的还有好些人。可她不要莫里斯。她的态度始终很客气。这方面他没什么可抱怨的。她没有给过他一丝一毫的鼓励。可他就是不肯认一个'不'字。他是动了真格的，而且我认为，事情不成，他不肯认命收场，反而闹过了头。末了他总算明白，横在他面前的人是我。尤娜和我还没有正式订婚，也没到那一步——个中缘由你马上就会明白——可眼下正是'两人成伴、三人嫌挤'的局面；莫里斯自己也清楚，他是那多余的第三位。"
+“长话短说吧，”塞西尔接着说，“我和莫里斯都想要尤娜。相中她的还有好些人。可她不要莫里斯。她的态度始终很客气。这方面他没什么可抱怨的。她没有给过他一丝一毫的鼓励。可他就是不肯认一个‘不’字。他是动了真格的，而且我认为，事情不成，他不肯认命收场，反而闹过了头。末了他总算明白，横在他面前的人是我。尤娜和我还没有正式订婚，也没到那一步——个中缘由你马上就会明白——可眼下正是‘两人成伴、三人嫌挤’的局面；莫里斯自己也清楚，他是那多余的第三位。”
 
 说到末一句时，塞西尔的声音里岂止一丝怨毒。克林顿爵士微微挑起了眉毛。得胜的情郎对落败的情敌这般刻毒，他不甚欣赏。塞西尔显然察觉了郡警察局长神色的细微变化。
 
-"等一下，"他说，"你还没听完呢。我接着讲之前，先记住一条：我们家的钱，原本人人有份，绰绰有余。父亲一直想当然地以为，我那份进项足够养活我。他从未想过让我去经商。我多少有点写作的天分；我想，他是指望我在文坛挣出个名头来。而当然了，自以为背后有一份稳进的进项，我发东西也就不慌不忙。稿子压着不急——反正我养得起——或者说，我当时是这么以为的。"
+“等一下，”他说，“你还没听完呢。我接着讲之前，先记住一条：我们家的钱，原本人人有份，绰绰有余。父亲一直想当然地以为，我那份进项足够养活我。他从未想过让我去经商。我多少有点写作的天分；我想，他是指望我在文坛挣出个名头来。而当然了，自以为背后有一份稳进的进项，我发东西也就不慌不忙。稿子压着不急——反正我养得起——或者说，我当时是这么以为的。”
 
 克林顿爵士轻轻做了个手势，表示认可这番对待写作的态度。在他看来，塞西尔这个年纪，纵有作品，怕也讲不出多少世人还不知道的道理；不过这种泄气话，他无意宣之于口。
 
@@ -614,11 +614,11 @@ He pitched away the stub of his unfinished cigarette as though with it he could 
 Now that Sir Clinton had received Cecil’s unsolicited confidences, he hardly knew what to do with them. After all, he reflected, he had heard only one side of the story; and it was scarcely fair to judge the case on the strength of an ex-parte statement. It was not quite the Ravensthorpe which he had expected, he admitted ruefully to himself as he bent his efforts to bringing Cecil back to normal again. Money and a girl: the two things that seemed to lie behind most troubles—and even crimes, as he knew from experience. It seemed an unkind Fate that had forced these two factors to the front in an environment where trouble of the kind was the last that might have been expected. One never knew what this sort of thing might lead to in the end.
 
 ===Chinese===
-"情况就是这样，"塞西尔继续道，"照如今的局面，多少年里，我连挣个体面进项的影子都摸不着。而莫里斯恰恰看准了这处软肋，照着就是一口——这混蛋！他自作主张地告诉我，我住在这儿，不过是寄人篱下。他过去倒是慷慨——这话他居然还真搬出来提醒我！——可他说，看不出凭什么要无限期地接济我。他的算盘你明白了吧？他自己得不到尤娜，就设法叫我也休想得到。一只该死的占着马槽的狗！这就是所谓的好兄弟！我倒想知道，他父亲若知道这手把戏，会对他作何感想。"
+“情况就是这样，”塞西尔继续道，“照如今的局面，多少年里，我连挣个体面进项的影子都摸不着。而莫里斯恰恰看准了这处软肋，照着就是一口——这混蛋！他自作主张地告诉我，我住在这儿，不过是寄人篱下。他过去倒是慷慨——这话他居然还真搬出来提醒我！——可他说，看不出凭什么要无限期地接济我。他的算盘你明白了吧？他自己得不到尤娜，就设法叫我也休想得到。一只该死的占着马槽的狗！这就是所谓的好兄弟！我倒想知道，他父亲若知道这手把戏，会对他作何感想。”
 
 他把那支没抽完的烟头狠狠掷了出去，仿佛连同心头的火气也一并扔掉似的。
 
-"当然，龃龉是免不了的——我说得已经算轻了——但还没闹到撕破脸。我母亲身子不好，我不能让她为我的事操心。于是我们便维持着一种武装中立，尽管这件事多半已是人尽皆知。我说哪天可能被扫地出门，就是这个意思。在我看来，只是早晚的问题。他至今还想着，只要我让开了道，他就有机会得到尤娜；所以早晚有一天，我等着他塞给我一张直通外面世界的快车票。我也在谋个什么差事；可到目前为止，还没碰上一件看着有半点前程的。寄人篱下地在这儿待着，我跟你说，绝不是什么愉快的事。"
+“当然，龃龉是免不了的——我说得已经算轻了——但还没闹到撕破脸。我母亲身子不好，我不能让她为我的事操心。于是我们便维持着一种武装中立，尽管这件事多半已是人尽皆知。我说哪天可能被扫地出门，就是这个意思。在我看来，只是早晚的问题。他至今还想着，只要我让开了道，他就有机会得到尤娜；所以早晚有一天，我等着他塞给我一张直通外面世界的快车票。我也在谋个什么差事；可到目前为止，还没碰上一件看着有半点前程的。寄人篱下地在这儿待着，我跟你说，绝不是什么愉快的事。”
 
 克林顿爵士收到了塞西尔这番不请自来的心事，却不知拿它们如何是好。他心想，毕竟自己听到的只是一面之词；仅凭单方的陈述来评判此事，未免有失公允。这可不是他料想中的雷文索普——他一边暗自苦笑，一边着力把塞西尔的情绪往常态里引。金钱，加上一个姑娘：多数祸端背后的两样东西——以他的经验，连许多罪案也脱不开这两样。偏偏是这样一个地方——最不可能生发此类是非的环境——命运却偏把这两样推到了前头，实在促狭得很。这种事最终会闹到什么田地，谁也说不准。
 
@@ -634,15 +634,15 @@ Sir Clinton was completely taken aback by this news.
 “Sell the stuff? What on earth would he want to do that for? He’s got all the money he needs, surely.”
 
 ===Chinese===
-"什么时候，我想看看你父亲的收藏，"等总算把塞西尔的心绪引得平静了些，他终于开口，换了话题。"他当年入手的时候，那些东西我在伦敦陆陆续续见过不少；可雷文索普这里，一定还有许多我未曾见过的新货。你父亲买下的东西，件件都值得一看。他的眼光，妙极了。"
+“什么时候，我想看看你父亲的收藏，”等总算把塞西尔的心绪引得平静了些，他终于开口，换了话题。“他当年入手的时候，那些东西我在伦敦陆陆续续见过不少；可雷文索普这里，一定还有许多我未曾见过的新货。你父亲买下的东西，件件都值得一看。他的眼光，妙极了。”
 
 让他颇为懊恼的是，克林顿爵士发现自己只是把话头从一个痛处挪到了另一个痛处。
 
-"你想看什么，"塞西尔没好气地说，"最好趁早安排来。莫里斯打算把整批收藏全卖了。"
+“你想看什么，”塞西尔没好气地说，“最好趁早安排来。莫里斯打算把整批收藏全卖了。”
 
 这个消息让克林顿爵士大吃一惊。
 
-"把收藏卖了？他到底图什么？他的钱还不够花吗？"
+“把收藏卖了？他到底图什么？他的钱还不够花吗？”
 
 ===Original===
 Cecil dissociated himself from any connection with the matter.
@@ -656,11 +656,11 @@ Cecil dissociated himself from any connection with the matter.
 ===Chinese===
 塞西尔把自己从这件事里摘了出去。
 
-"如今与我无关了。莫里斯爱怎么着就怎么着。当然，眼看着父亲的这些东西毫无必要地被变卖，我心里不是滋味；可这不干我的事。莫里斯这小子，并不像我们从前想的那么样；自打继承了雷文索普，他心里盘算的，除了钱和怎么弄到更多的钱，就没剩几样了。看起来，是一切向钱看呐。"
+“如今与我无关了。莫里斯爱怎么着就怎么着。当然，眼看着父亲的这些东西毫无必要地被变卖，我心里不是滋味；可这不干我的事。莫里斯这小子，并不像我们从前想的那么样；自打继承了雷文索普，他心里盘算的，除了钱和怎么弄到更多的钱，就没剩几样了。看起来，是一切向钱看呐。”
 
-"可他总不至于样样都卖吧。零星小件处理几件也就罢了；他总不至于把整批收藏拆散了吧。"
+“可他总不至于样样都卖吧。零星小件处理几件也就罢了；他总不至于把整批收藏拆散了吧。”
 
-"每一件都卖，一件不留，克林顿爵士。这会儿他正有个美国经纪人——一个姓福斯（Foss）的——住在雷文索普，就为收藏里的头号明星讨价还价呢：那几枚美杜莎徽章（Medusa Medallions）。"
+“每一件都卖，一件不留，克林顿爵士。这会儿他正有个美国经纪人——一个姓福斯（Foss）的——住在雷文索普，就为收藏里的头号明星讨价还价呢：那几枚美杜莎徽章（Medusa Medallions）。”
 
 ===Original===
 Sir Clinton shook his head.
@@ -676,13 +676,13 @@ Sir Clinton shook his head.
 ===Chinese===
 克林顿爵士摇了摇头。
 
-"那准是我走以后新进的藏品。我连听都没听说过。"
+“那准是我走以后新进的藏品。我连听都没听说过。”
 
-"你见过乌菲兹美术馆（Uffizi Gallery）里那幅《美杜莎》吗？相传出自列奥纳多·达·芬奇（Leonardo da Vinci）之手；不过也有人说，那不过是达·芬奇原作的一件学生临本，原作早已散佚。我父亲似乎觅到了三枚圆牌，一面是几乎一模一样的美杜莎头像，另一面是珀尔修斯（Perseus）的造像。更有甚者，他还拿到了文献证据，证明这些东西确确实实出自达·芬奇本人之手——听着匪夷所思。这一点，专家们是完全认账的。所以你可以想象，这几件美杜莎在陈列馆里是何等耀眼的明星。而莫里斯竟若无其事地打算把它们卖给美国百万富翁凯索克（Kessock）；凯索克便派了这位福斯先生过来接洽。"
+“你见过乌菲兹美术馆（Uffizi Gallery）里那幅《美杜莎》吗？相传出自列奥纳多·达·芬奇（Leonardo da Vinci）之手；不过也有人说，那不过是达·芬奇原作的一件学生临本，原作早已散佚。我父亲似乎觅到了三枚圆牌，一面是几乎一模一样的美杜莎头像，另一面是珀尔修斯（Perseus）的造像。更有甚者，他还拿到了文献证据，证明这些东西确确实实出自达·芬奇本人之手——听着匪夷所思。这一点，专家们是完全认账的。所以你可以想象，这几件美杜莎在陈列馆里是何等耀眼的明星。而莫里斯竟若无其事地打算把它们卖给美国百万富翁凯索克（Kessock）；凯索克便派了这位福斯先生过来接洽。”
 
-"把它们出手，未免可惜了，"克林顿爵士不无惋惜地说。
+“把它们出手，未免可惜了，”克林顿爵士不无惋惜地说。
 
-"莫里斯可不觉得，"塞西尔带着怨气回嘴道，"他找我的一位朋友，福克西·波尔盖特（Foxy Polegate），用电铸法给徽章做了金质复制品——干这类活儿，福克西在业余玩家里算是相当在行的——莫里斯觉得，复制品摆出来，看上去跟原作一样体面。"
+“莫里斯可不觉得，”塞西尔带着怨气回嘴道，“他找我的一位朋友，福克西·波尔盖特（Foxy Polegate），用电铸法给徽章做了金质复制品——干这类活儿，福克西在业余玩家里算是相当在行的——莫里斯觉得，复制品摆出来，看上去跟原作一样体面。”
 
 ===Original===
 “H’m! Cenotaphs, I suppose,” Sir Clinton commented.
@@ -696,13 +696,13 @@ Cecil paused for a moment and then concluded:
 Sir Clinton rose from his seat and took a last glance at the view before him.
 
 ===Chinese===
-"嗯！想必是衣冠冢喽，"克林顿爵士评了一句。
+“嗯！想必是衣冠冢喽，”克林顿爵士评了一句。
 
-"正是。以志纪念。真身葬在美国。"
+“正是。以志纪念。真身葬在美国。”
 
 塞西尔停了片刻，作了收尾：
 
-"你想得到，父亲耗费了多少心血的这些东西，如今被这么该死地讨价还价、作价出手，我们没有一个乐意的。他的心头之爱要这样四散流落——只为成全莫里斯那可恨的吝啬与对现钱的贪欲——足够叫他在坟里翻身了。"
+“你想得到，父亲耗费了多少心血的这些东西，如今被这么该死地讨价还价、作价出手，我们没有一个乐意的。他的心头之爱要这样四散流落——只为成全莫里斯那可恨的吝啬与对现钱的贪欲——足够叫他在坟里翻身了。”
 
 克林顿爵士从座位上站起身，把眼前的景致又望了最后一眼。
 
@@ -720,15 +720,15 @@ Rather to his surprise, Cecil moved over to examine the little edifice, and bend
 Something in Cecil’s voice forced itself on the attention of the Chief Constable. The words seemed to be pointless; but in the tone there was an ill-suppressed tinge of what might almost have been malicious glee at some unexplained jest. Sir Clinton was too wary to follow up this track, wherever it might lead to. He did not quite like the expression on Cecil’s face when the remark was made; and he sought for some transition which would bring them on to a fresh subject.
 
 ===Chinese===
-"现在接着走走？"
+“现在接着走走？”
 
 塞西尔同意了；两人便转身朝松林方向原路折返。走进那片小树林时，克林顿爵士注意到，离小径不远、掩在树丛后头，又有一座仙女屋。
 
-"又是一座那玩意儿？"
+“又是一座那玩意儿？”
 
 让他颇感意外的是，塞西尔竟走过去察看那座小建筑，弯下腰，推开门朝里看了看。
 
-"仙女这会儿不在家，"他说着，侧身让开，好让克林顿爵士也往里瞧。
+“仙女这会儿不在家，”他说着，侧身让开，好让克林顿爵士也往里瞧。
 
 塞西尔话音里有什么东西，硬生生撞进了郡警察局长的注意。这句话似乎没头没脑；可那语调里藏着一丝压抑不住的、近乎幸灾乐祸的快意，为着某个旁人无从领会的玩笑。克林顿爵士老成持重，不肯顺着这条线索追下去——不管它通向哪里。说这话时，塞西尔脸上的神情，他也不怎么喜欢；于是他寻了个由头，想把话引到新的话题上去。
 
@@ -742,13 +742,13 @@ Something in Cecil’s voice forced itself on the attention of the Chief Constab
 “No, not even Joan. Maurice and I are the only ones who can get into these places.”
 
 ===Chinese===
-"雷文索普宅子里，既然有些部分年头那么老，想必也存着些稀奇的物事吧。可有藏神父的密室啦、秘密暗道啦，这一类的东西？"
+“雷文索普宅子里，既然有些部分年头那么老，想必也存着些稀奇的物事吧。可有藏神父的密室啦、秘密暗道啦，这一类的东西？”
 
-"有一两处，"塞西尔承认，"但我们不拿它们当景展示。事实上，连琼都不知道怎么进去。家里流传着一个类似'槲寄生枝'（Mistletoe Bough）的故事：有个姑娘走进其中一条暗道，忘了怎么扳动机关出得来，显然是吓慌了神，就那么待在里面，直到死去。偏偏当时宅子里只有她一个家里人，没人能救她出来。打那以后，机关的秘密，我们从不告诉家里的姑娘们。没必要冒险。"
+“有一两处，”塞西尔承认，“但我们不拿它们当景展示。事实上，连琼都不知道怎么进去。家里流传着一个类似‘槲寄生枝’（Mistletoe Bough）的故事：有个姑娘走进其中一条暗道，忘了怎么扳动机关出得来，显然是吓慌了神，就那么待在里面，直到死去。偏偏当时宅子里只有她一个家里人，没人能救她出来。打那以后，机关的秘密，我们从不告诉家里的姑娘们。没必要冒险。”
 
-"连琼也没能从你嘴里套出去？"
+“连琼也没能从你嘴里套出去？”
 
-"没有，连琼也没有。能进那些地方的，只有莫里斯和我两个。"
+“没有，连琼也没有。能进那些地方的，只有莫里斯和我两个。”
 
 ===Original===
 Sir Clinton evidently approved of this.
@@ -762,11 +762,11 @@ Cecil seemed to have recovered something of his normal good humour; and his face
 ===Chinese===
 克林顿爵士显然对此很是赞成。
 
-"除了索性把暗道全数公开之外，这法子看来是最稳妥的。世事难料啊。对了，这么一座老宅，你们总该存着一堆家族传说吧。仙女屋有了。还有什么大家爱听的不？"
+“除了索性把暗道全数公开之外，这法子看来是最稳妥的。世事难料啊。对了，这么一座老宅，你们总该存着一堆家族传说吧。仙女屋有了。还有什么大家爱听的不？”
 
 塞西尔似乎恢复了几分平日的爽朗；答话时，脸上几乎咧出忍俊不禁的笑：
 
-"哦，有！我们家有一尊家宅幽灵——乡民们都这么说。我自己是从没撞见过；不过众口相传，说家族的幽魂是个白衣人（White Man），总在一家之长死前不久现身林中。全是瞎话，你知道。真的没人信。不过在这左近，倒真是年头久远的一桩传统。"
+“哦，有！我们家有一尊家宅幽灵——乡民们都这么说。我自己是从没撞见过；不过众口相传，说家族的幽魂是个白衣人（White Man），总在一家之长死前不久现身林中。全是瞎话，你知道。真的没人信。不过在这左近，倒真是年头久远的一桩传统。”
 
 ===Original===
 Sir Clinton laughed.
@@ -778,11 +778,11 @@ Sir Clinton laughed.
 ===Chinese===
 克林顿爵士笑了。
 
-"看来你确实没把这位幽灵当回事。那家族诅咒呢？存货充足吗？"
+“看来你确实没把这位幽灵当回事。那家族诅咒呢？存货充足吗？”
 
-"你要是对家族诅咒感兴趣，最好去找莫里斯。要我说，那一门他算是有专攻的。"
+“你要是对家族诅咒感兴趣，最好去找莫里斯。要我说，那一门他算是有专攻的。”
 
-## II. Mr. Polegate's Sense of Humour / 二、波尔盖特先生的幽默感
+## II. Mr. Polegate's Sense of Humour / 第二章 波尔盖特先生的幽默感
 
 ===Original===
 “How time flies!” said Joan Chacewater, in mock despondency. “Tonight I’m in my prime. Tomorrow I shall be twenty-one, with all my bright youth behind me. Five years after that, I shall quite possibly be married to Michael here, if I’m still alive and he hasn’t died in the meantime. Then I shall sit o’ nights darning his socks in horn-rimmed spectacles, and sadly recalling those glad days when I was young and still happy. It’s dreadful! I feel I want to cry over it. Give me something to cry into, Michael; I seem to have mislaid my bag.”
@@ -994,7 +994,7 @@ His face lighted up.
 ===Chinese===
 他的脸一下子亮了。
 
-“我刚想出一个点子。多妙的一场玩笑！咱们要是照着郡警察总长（Chief Constable）的提示，明晚安排一场假抢劫，怎么样？绝了吧？办得有板有眼、漂漂亮亮。让莫里斯坐卧不安个一两天，嗯？他要真有件事操操心，对他那肝脏反倒有好处。”
+“我刚想出一个点子。多妙的一场玩笑！咱们要是照着郡警察局长（Chief Constable）的提示，明晚安排一场假抢劫，怎么样？绝了吧？办得有板有眼、漂漂亮亮。让莫里斯坐卧不安个一两天，嗯？他要真有件事操操心，对他那肝脏反倒有好处。”
 
 ===Original===
 Cecil’s face showed indecision.
@@ -1230,7 +1230,7 @@ Foxy made a note of this and then went on:
 ===Chinese===
 对完表，他接着说：
 
-“ 11:40，尤娜去总闸那儿。塞西尔，你得过给她指明地方，今晚或明早都行。同样在 11:40，塞西尔和我各自溜达着进博物馆。徽章放在哪儿，我记得清清楚楚。”
+“11:40，尤娜去总闸那儿。塞西尔，你得给她指明地方，今晚或明早都行。同样在 11:40，塞西尔和我各自溜达着进博物馆。徽章放在哪儿，我记得清清楚楚。”
 
 “等一下。”塞西尔打断道。“千万记住，三枚真徽章和你的三枚电铸复制品并排放在玻璃柜里。真徽章在上一排；你的电铸复制品在下一排。”
 
@@ -1348,7 +1348,7 @@ He broke off and regarded Ariel blandly.
 
 他停住话头，神色安然地注视着爱丽儿。
 
-“征象就看到这里。接下来是解读。你明摆着才二十岁出头；由此我推断，你即将跨过的那道‘门槛’，落在你二十岁到二十一岁生日之间。再把这个同叶子揭示的性情放到一处……哎呀，爱丽儿，你准是琼·查斯沃特（Joan Chacewater）小姐，而且刚刚订了婚！”
+“征象就看到这里。接下来是解读。你明摆着才二十岁出头；由此我推断，你即将跨过的那道‘门槛’，落在你二十岁到二十一岁生日之间。再把这个同叶子揭示的性情放到一处……哎呀，爱丽儿，你准是琼·蔡斯沃特（Joan Chacewater）小姐，而且刚刚订了婚！”
 
 ===Original===
 “You seem to know me all right, Prospero,” Joan admitted. “But how about the engagement? It’s too dim in here for you to have seen my ring; and besides, I’ve had my hand in the folds of my dress ever since I sat down.”
@@ -1430,7 +1430,7 @@ She glanced at her wristwatch.
 ===Chinese===
 克娄巴特拉摇了摇头。
 
-“抱歉，这会儿不能久留。尤利乌斯和安东尼今晚一个都没露面，我只好把本事实现在一个区区百夫长身上。他守时守得一丝不苟——毕竟是罗马军人嘛。”
+“抱歉，这会儿不能久留。尤利乌斯和安东尼今晚一个都没露面，我只好把手段施展在一个区区百夫长身上。他守时守得一丝不苟——毕竟是罗马军人嘛。”
 
 她瞥了一眼腕表。
 
@@ -1928,7 +1928,7 @@ He himself was at the centre of the line and was the first to enter the tiny woo
 ===Chinese===
 “那家伙多半带着枪；进林子后都留神着点自己，”队伍到达林子边界时，迈克尔告诫众人。“别急。还有，千万保持彼此联络。”
 
-他自己处在线列中央，头一个进了这片小林子。推进得很慢；因为这里有些下层灌木，可能给逃犯藏身；每挪一步之前，都得一丛一丛地仔细搜过，整条线才能齐进。迈克尔打定了主意要稳稳拿住这窃贼；如今尽好整以暇、从容行事。松林那边，增援的人还在三三两两源源不断地涌来。
+他自己处在线列中央，头一个进了这片小林子。推进得很慢；因为这里有些下层灌木，可能给逃犯藏身；每挪一步之前，都得一丛一丛地仔细搜过，整条线才能齐进。迈克尔打定了主意要稳稳拿住这窃贼；如今尽可好整以暇、从容行事。松林那边，增援的人还在三三两两源源不断地涌来。
 
 ===Original===
 It took only a few minutes, however, to draw his screen through the spinney; for the belt of trees was a narrow one. Every instant he expected to hear a shout indicating that the quarry had been run to earth; but none came. His line emerged intact from the trees, forming an arc of which the cliff-face was the chord; and as his men came out into the moonlight Michael had to admit to himself that no one could well have crept through any gap in the cordon.
@@ -2244,7 +2244,7 @@ Michael looked at him in amazement.
 
 迈克尔惊愕地望着他。
 
-“看来到头来，我要摊上一位够『快活』的内兄了，”他心里暗想。
+“看来到头来，我要摊上一位够‘快活’的内兄了，”他心里暗想。
 
 ===Original===
 “Can I do anything for you, Maurice?”
@@ -2752,7 +2752,7 @@ He scanned the broken glass again.
 
 “There’s a lot of jagged stuff round the edge of the hole but no blood, so far as I can see. The fellow must have worn a thick glove if he got his hand in there in the dark without cutting himself in the hurry.”
 ===Chinese===
-“你要能说得更准些就好了，”郡警察总长（Chief Constable）说道。“倘若真是五秒钟，那就分明是两桩事。一个人抡着胳膊连砸玻璃，两下之间不会歇上五秒钟。”
+“你要能说得更准些就好了，”郡警察局长（Chief Constable）说道。“倘若真是五秒钟，那就分明是两桩事。一个人抡着胳膊连砸玻璃，两下之间不会歇上五秒钟。”
 
 他又扫视了一遍碎玻璃。
 
@@ -3016,7 +3016,7 @@ Foss’s face showed that he was at last coming to a matter of real difficulty.
 
 She indicated the shattered showcase and the litter of glass on the floor.
 ===Chinese===
-“‘*所谓*的盗窃案，’琼失声道。‘这种事都只算所谓的，那在您看来，什么样才算真正的盗窃？’”
+“*所谓*的盗窃案，”琼失声道。“这种事都只算所谓的，那在您看来，什么样才算真正的盗窃？”
 
 她指了指砸碎的展柜和满地狼藉的玻璃碴。
 
@@ -3080,7 +3080,7 @@ Foss was obviously relieved by the Chief Constable’s comprehension.
 ===Chinese===
 “我前思后想，”他继续说道，话音里自我辩解的意味淡了些，“依我看，最稳妥的路子便是莫惹睡狗——至少由它睡下去，等它自己醒了、咬了人再说。我拿定主意，这事只字不提，除非当真出了什么事。”
 
-“极有分寸，”克林顿爵士表赞同。
+“极有分寸，”克林顿爵士表示赞同。
 
 ===Original===
 “Then came tonight,” Foss resumed. “Their plan went through. I don’t know what success they had﻿—the house is full of all sorts of rumours. But I heard that the Chief Constable was on the spot and was taking up the case himself; and as soon as I heard that, I felt I ought to tell what I knew. So I hunted you out, so as to avoid your taking any steps before you knew just how the land lay. It’s only a practical joke and not a crime at all. I don’t know anything about your English laws, and I was afraid you might be taking some steps, doing something or other that would make it impossible to stop short of the whole affair coming out in public. I’m sure the family wouldn’t like that.”
@@ -3500,7 +3500,7 @@ Foxy flushed at the word “thief” but a glance at the face of the Chief Const
 ===Chinese===
 “还有，你把手伸进柜子之后，只摸到了三枚徽章？”
 
-“就那些。我是照着上排六枚去摸的；一摸统共只有三枚，自然吃了一惊。这一点我确凿无疑。”
+“就那些。我是照着六枚中的上排去摸的；一摸统共只有三枚，自然吃了一惊。这一点我确凿无疑。”
 
 “这么说，今晚在柜前，你显然是第二个贼了？”克林顿爵士下了断语。
 
@@ -3946,7 +3946,7 @@ Sir Clinton smiled at the qualification.
 
 “麻烦您再念一遍，克林顿爵士。白纸黑字记下来，我看得更透。”
 
-郡警察局长把那首顺口溜重念了一遍，阿马代尔照着口述记了下来。
+郡警察局长把那首顺口溜重念了一遍，阿玛代尔照着口述记了下来。
 
 “这几问可真够犀利的，”他一面重读一面承认。
 
@@ -4042,7 +4042,7 @@ Sir Clinton refused to be drawn. He resorted to one of his indirect replies.
 
 “‘所犯何罪？’”他重复道。“这么着，我给你设一个案子，探长。假设你远远看见两个人，看得出其中一个在挣扎，另一个在拿东西砸他的脑袋。你会管这叫什么罪？殴打伤害罪？”
 
-“大概会吧，”阿马代尔承认。
+“大概会吧，”阿玛代尔承认。
 
 “再假设，等你赶到跟前，发现那受害的人已经伤重死了，那时你又管这罪叫什么？”
 
@@ -4112,7 +4112,7 @@ He watched Sir Clinton’s face narrowly as he brought out the name, but the Chi
 
 “福克斯顿·波尔盖特（Foxton Polegate），”探长断言。
 
-他说出这个名字时，紧紧盯着克林顿爵士的脸；可听着探长这个推测，郡警察局长脸上纹丝不动，跟戴了面具似的。阿马代尔仿佛自觉失了分寸，赶忙补上一句：
+他说出这个名字时，紧紧盯着克林顿爵士的脸；可听着探长这个推测，郡警察局长脸上纹丝不动，跟戴了面具似的。阿玛代尔仿佛自觉失了分寸，赶忙补上一句：
 
 “我说的是‘可能的贼’，长官。我还不敢说眼下就能把罪名坐实到他头上。”
 
@@ -4140,7 +4140,7 @@ The Inspector looked at him suspiciously, evidently feeling that he was being la
 ===Chinese===
 “好，咱们来看看第一行的后半段，”郡警察局长说着，对探长的案情陈述未置一词褒贬。“‘何时何地？’”
 
-“晚上11:45，地点在博物馆，”阿马代尔应声道。“这无可争辩。全部证据里，就数这一条最清楚。”
+“晚上11:45，地点在博物馆，”阿玛代尔应声道。“这无可争辩。全部证据里，就数这一条最清楚。”
 
 “我倒倾向于认为至迟是晚上11:44，兴许还是11:43呢，”克林顿爵士说，一副考究到挑剔的神气。
 
@@ -4161,7 +4161,7 @@ Armadale seemed slightly ruffled by his chief’s method of approaching the subj
 
 “唉，要是您抠这个点，那就随您的便吧，长官，”探长让步道。“就算是11:44或11:45；在我这边，横竖一个样。”
 
-上司探讨这桩事的路数，似乎让阿马代尔有点窝火。克林顿爵士转到了事情的另一面。
+上司探讨这桩事的路数，似乎让阿玛代尔有点窝火。克林顿爵士转到了事情的另一面。
 
 ===Original===
 “I suppose you say the crime has been committed in the museum?” he inquired.
@@ -4209,7 +4209,7 @@ But here Armadale evidently felt himself on sure ground.
 
 “当然，”他说。“接下来一问：‘动机何在？’这一条你站在哪儿，探长？”
 
-不过到了这一条，阿马代尔显然自觉脚下扎实。
+不过到了这一条，阿玛代尔显然自觉脚下扎实。
 
 “波尔盖特是个轻狂的年轻蠢货，长官。这就得靠本地情况了。这人毫无常识——一天到晚搞恶作剧。他父亲留给他的钱，叫他一分不落、稳稳当当地糟蹋得差不多了。他要不是手头拮据，我倒要奇怪。动机就在这儿。”
 
@@ -4230,9 +4230,9 @@ The Chief Constable turned away from the subject.
 
 “人人都有个价钱，”探长直截了当地回敬。“诱惑的螺丝只要拧得够紧，谁都得栽进去。”
 
-“这话未免太狠了点，探长；只怕也说得太绝。”克林顿爵士突然转过脸来逼视阿马代尔。“那么，倘若我求你把小波尔盖特这桩案子压下去，你自己的价钱是多少？开个数吧，嗯？”
+“这话未免太狠了点，探长；只怕也说得太绝。”克林顿爵士突然转过脸来逼视阿玛代尔。“那么，倘若我求你把小波尔盖特这桩案子压下去，你自己的价钱是多少？开个数吧，嗯？”
 
-这话惹得阿马代尔涨红了脸；随即他明白自己中了圈套，尴尬地笑了。
+这话惹得阿玛代尔涨红了脸；随即他明白自己中了圈套，尴尬地笑了。
 
 “自己的价钱是多少，不摆上桌面，连本人也不知道，克林顿爵士，”他回敬道，倒也不失机敏。
 
@@ -4330,11 +4330,11 @@ He rose as he spoke, and, followed by the Inspector, went down to the edge of th
 
 “不，”探长反驳。“假线索他必须接着演下去，不然就会冒出难堪的质问：他为什么不照原先排好的戏路走。我指的是开枪灭灯、编造白衣人的谎话等等。所以他咬定复制品不放，一口咬定案子里有外人搅和。多亏那场恶作剧，外人错过了真家伙；波尔盖特反倒成了抢救达·芬奇那套徽章的功臣。”
 
-克林顿爵士似乎在掂量阿马代尔这套说法。末了他才亮出自己的看法。
+克林顿爵士似乎在掂量阿玛代尔这套说法。末了他才亮出自己的看法。
 
 “这种证据，陪审团连看都不会看，”他指出。
 
-“我也料他们不会，”阿马代尔承认。“不过后头也许还有新的东西。”
+“我也料他们不会，”阿玛代尔承认。“不过后头也许还有新的东西。”
 
 “我也这么想，”克林顿爵士附和。
 
@@ -4802,7 +4802,7 @@ Armadale obviously took this as complimentary.
 
 “说说看，探长？”
 
-阿马代尔显然把这当成了夸奖。
+阿玛代尔显然把这当成了夸奖。
 
 ===Original===
 “This is how I figure it out, sir. Polegate had a white jacket and Pierrot trousers on over his Harlequin costume. At the end of the chase he bolted into the spinney and out on to the terrace above here. That gave him a breathing-space. It took Mr. Clifton a minute or two to organize his cordon; and during that time the thief was hidden from them by the trees.”
@@ -4936,7 +4936,7 @@ He shifted the switch of his telephone and spoke again.
 
 他扳过电话的切换开关，又开口说话。
 
-“阿玛代尔探长这会儿在吗？”他问接电话的警士。“告诉他我要他立刻到我房间里来一趟。”
+“阿玛代尔探长这会儿在吗？”他问接电话的警员。“告诉他我要他立刻到我房间里来一趟。”
 
 ===Original===
 While waiting for Armadale, Sir Clinton had a few moments in which to consider the information he had just received.
@@ -4953,7 +4953,7 @@ His cogitation was interrupted by the entry of Armadale, and in a few words Sir 
 
 阿玛代尔进来，打断了他的沉思；克林顿爵士三言两语，把刚到手的新消息告诉了他。
 
-“咱们这就坐我的车过去，探长。请把要用的东西收拾齐备。别忘了那台大照相机。兴许用得着。还有咱们队里管照相的那位警士，最好也一同前来。”
+“咱们这就坐我的车过去，探长。请把要用的东西收拾齐备。别忘了那台大照相机。兴许用得着。还有咱们队里管照相的那位警员，最好也一同前来。”
 
 ===Original===
 Inspector Armadale wasted no time. In a very few minutes they were on the road. As he drove, Sir Clinton was silent; and Armadale’s attempt to extract further information from him was a complete failure.
@@ -4987,7 +4987,7 @@ A cursory glance showed Foss’s body lying in one of the bays formed by the sho
 
 “死透了，先生，”过了片刻他报告道。
 
-“警局法医很快就到，”克林顿爵士示意道。“人既已死了，验看尸身可以缓上一缓。我们回来之前，一切保持原样。叫那警士把尸体的位置拍摄下来，万一要用——虽然我看用不着。蔡斯沃特（Chacewater）小姐在哪儿？咱们最好先听听她这边的说法。然后再盘问那位男仆。”
+“警局法医很快就到，”克林顿爵士示意道。“人既已死了，验看尸身可以缓上一缓。我们回来之前，一切保持原样。叫那警员把尸体的位置拍摄下来，万一要用——虽然我看用不着。蔡斯沃特（Chacewater）小姐在哪儿？咱们最好先听听她这边的说法。然后再盘问那位男仆。”
 
 ===Original===
 Without being acutely sensitive to atmosphere, Michael Clifton could not help noticing a fresh characteristic which had come into the Chief Constable’s manner. This was not the Sir Clinton with whom he was acquainted: the old friend of the Chacewater family, with his faintly whimsical outlook on things. Instead, Michael was now confronted by the head of the police in the district, engaged in a piece of official work and carrying it through in a methodical fashion, as though nothing mattered but the end in view.
@@ -5031,7 +5031,7 @@ She broke off and seemed to be trying to remember the transitions of the convers
 ===Chinese===
 她停了下来，像是在努力回想谈话是怎么过渡的。克林顿爵士耐心等着；可到头来她显然想不起接下来的话头是怎么个来龙去脉了。
 
-“我想不起这话题是怎么提起的。无非是泛泛闲谈，说些我们家收藏的东西、福斯先生在别处见过的东西，可不知怎么，最后谈到了美杜莎徽章上。福斯先生跟莫里斯说，干他们这行，买下这些东西再转手给藏家，心里有多熬人——他自己何尝不想留下，只是财力不许。后来又带出一条：他历来经手的钱币勋章，都要拓一张拓片。我记得他还就此打了个小小的趣，说是他的『穷人收藏』还是什么的。具体的来龙去脉我忘了，反正是要么他请莫里斯让他再看一眼达·芬奇（Leonardo）那几枚徽章，要么是莫里斯主动提出，就让他当场拓几张。话是怎么提起的，我记不清了。当时我没太留神。”
+“我想不起这话题是怎么提起的。无非是泛泛闲谈，说些我们家收藏的东西、福斯先生在别处见过的东西，可不知怎么，最后谈到了美杜莎徽章上。福斯先生跟莫里斯说，干他们这行，买下这些东西再转手给藏家，心里有多熬人——他自己何尝不想留下，只是财力不许。后来又带出一条：他历来经手的钱币勋章，都要拓一张拓片。我记得他还就此打了个小小的趣，说是他的‘穷人收藏’还是什么的。具体的来龙去脉我忘了，反正是要么他请莫里斯让他再看一眼达·芬奇（Leonardo）那几枚徽章，要么是莫里斯主动提出，就让他当场拓几张。话是怎么提起的，我记不清了。当时我没太留神。”
 
 ===Original===
 She looked up to see if Sir Clinton showed any sign of annoyance at incomplete information; but his face betrayed neither dissatisfaction nor approval. Inspector Armadale, though following the evidence keenly and making frequent notes, seemed to think that very little of her information was to the point.
@@ -5040,7 +5040,7 @@ She looked up to see if Sir Clinton showed any sign of annoyance at incomplete i
 ===Chinese===
 她抬眼看看克林顿爵士，不知他会不会因为情况不全而露出不耐；可他脸上既无不满，也无嘉许。阿玛代尔探长虽热切地循着证词听，不时记上一笔，看神气却觉得她的话多半文不对题。
 
-“后来，”琼接着说，“我记得福斯先生从椅子上起身，说：『稍等片刻，我去把东西取来。』他就走了，把莫里斯和我撂在一处。我问：『他取什么去了？』莫里斯说：『拓徽章用的纸，还有他擦拓用的什么料，油膏还是什么的。』没几分钟，福斯先生回来了，手里拿着几张纸，还有一团黑色的东西。我倒有点想看看他怎么个拓法，就跟着他们去了博物馆。”
+“后来，”琼接着说，“我记得福斯先生从椅子上起身，说：‘稍等片刻，我去把东西取来。’他就走了，把莫里斯和我撂在一处。我问：‘他取什么去了？’莫里斯说：‘拓徽章用的纸，还有他擦拓用的什么料，油膏还是什么的。’没几分钟，福斯先生回来了，手里拿着几张纸，还有一团黑色的东西。我倒有点想看看他怎么个拓法，就跟着他们去了博物馆。”
 
 ===Original===
 “And then?” Sir Clinton prompted. As they were evidently coming near the moment of the murder in Joan’s narrative, it was clear that he wished to leave her no time to think of the crime itself.
@@ -5071,7 +5071,7 @@ Sir Clinton invited her to continue.
 ===Original===
 “Maurice handed Mr. Foss one of the medallions and Mr. Foss took it over to the big central case﻿—the one with the flat top. Then he began to take a rubbing of the medallion with his paper and black stuff. He didn’t seem quite satisfied with his first attempt, so he had a second try at it. As we were watching him, he seemed to prick up his ears, and then he said: ‘There’s someone calling for you, Miss Chacewater.’ I couldn’t hear anything myself; but he explained that the voice was pretty far off. He had extra good hearing, I remember he said. He seemed very positive about it, so I went off to see what it was all about.”
 ===Chinese===
-“莫里斯递给福斯先生一枚徽章，福斯先生把它拿到中央那座大展柜那儿——就是平顶的那座。接着他就用纸和那黑色颜料拓起徽章来。头一回拓的他似乎不太满意，又试了第二回。我们正看着他拓，他忽然像是竖起了耳朵，随即说道：『有人在叫您，蔡斯沃特小姐。』我自己什么也没听见；可他解释说，那声音隔得相当远。他说自己耳朵格外灵——我记得他是这么说的。他一口咬定，我便去看看究竟。”
+“莫里斯递给福斯先生一枚徽章，福斯先生把它拿到中央那座大展柜那儿——就是平顶的那座。接着他就用纸和那黑色颜料拓起徽章来。头一回拓的他似乎不太满意，又试了第二回。我们正看着他拓，他忽然像是竖起了耳朵，随即说道：‘有人在叫您，蔡斯沃特小姐。’我自己什么也没听见；可他解释说，那声音隔得相当远。他说自己耳朵格外灵——我记得他是这么说的。他一口咬定，我便去看看究竟。”
 
 ===Original===
 “Was that the last time you saw him?”
@@ -5101,7 +5101,7 @@ Michael Clifton evidently thought it unnecessary that Joan should bear the whole
 
 迈克尔·克利夫顿显然觉得，不必让琼一个人担尽作证的担子。说到这里，他插了进来。
 
-“我和蔡斯沃特小姐正在温室里，忽听得一声『杀人啦！』的喊叫。当时我没听出那是谁的嗓音。我把蔡斯沃特小姐留在原地，自己朝声音那边尽快赶去。声音出自博物馆，我便直奔那里。只见福斯倒在地板上，胸口插着一把匕首模样的东西。依我看，没等我到场，人早就没了。那个叫马登的在屋里，正包扎自己的手。手上的血淌得很凶，他说是叫展柜的玻璃割的。我盯着他，直到找来两个看管人；然后才往局里给您挂了电话。”
+“我和蔡斯沃特小姐正在温室里，忽听得一声‘杀人啦！’的喊叫。当时我没听出那是谁的嗓音。我把蔡斯沃特小姐留在原地，自己朝声音那边尽快赶去。声音出自博物馆，我便直奔那里。只见福斯倒在地板上，胸口插着一把匕首模样的东西。依我看，没等我到场，人早就没了。那个叫马登的在屋里，正包扎自己的手。手上的血淌得很凶，他说是叫展柜的玻璃割的。我盯着他，直到找来两个看管人；然后才往局里给您挂了电话。”
 
 ===Original===
 “What had become of Mr. Chacewater?” Sir Clinton asked, without showing that he attached more than a casual interest to the question.
@@ -5114,11 +5114,11 @@ Sir Clinton saw that the Inspector wished to ask a question, but he silenced him
 ===Chinese===
 “蔡斯沃特先生那时去哪儿了？”克林顿爵士问道，语气里不显出对这个问题有什么超出寻常的关切。
 
-“这正是费解的地方，”迈克尔承认。“当时我在博物馆里哪儿也没见到他，此后我又四处找了个遍：可他始终没有露面。当然，他也许出到园子里去了，把福斯一个人撂在博物馆；也可能男仆喊『杀人啦』之前，他就已走出了听得见喊声的地方。我不知道。”
+“这正是费解的地方，”迈克尔承认。“当时我在博物馆里哪儿也没见到他，此后我又四处找了个遍：可他始终没有露面。当然，他也许出到园子里去了，把福斯一个人撂在博物馆；也可能男仆喊‘杀人啦’之前，他就已走出了听得见喊声的地方。我不知道。”
 
 克林顿爵士看出探长想发问，却用眼色止住了他。
 
-“再问一点，我想就问完了，”他转向琼说道。“『杀人啦』那一声喊起的大概时刻，你能给我个约数吗？我是说，距你自己离开博物馆过了多久？”
+“再问一点，我想就问完了，”他转向琼说道。“‘杀人啦’那一声喊起的大概时刻，你能给我个约数吗？我是说，距你自己离开博物馆过了多久？”
 
 ===Original===
 Joan thought for a few seconds.
@@ -5328,7 +5328,7 @@ The Inspector looked up gloomily. So far, he had not got much to go upon.
 
 探长阴郁地抬眼看了看。到这时为止，他手上还没摸着多少凭据。
 
-“你那句『跟寻常人差不多』，是什么意思？”
+“你那句‘跟寻常人差不多’，是什么意思？”
 
 “他每天都收几封信，有时一两封，有时五六封。跟寻常人收的差不多。”
 
@@ -5668,7 +5668,7 @@ Marden paused as though searching for an adjective.
 
 “像是吵架？”
 
-“就是那样。接着我听见蔡斯沃特先生说：『原来你打的是这个主意？』随后我听见一阵厮扭似的动静，还有一声抽气。我自然吃了一惊。谁个不吃惊？我攥着包裹在原地呆立了一两息。然后我回过神来，推开门冲进了屋里。”
+“就是那样。接着我听见蔡斯沃特先生说：‘原来你打的是这个主意？’随后我听见一阵厮扭似的动静，还有一声抽气。我自然吃了一惊。谁个不吃惊？我攥着包裹在原地呆立了一两息。然后我回过神来，推开门冲进了屋里。”
 
 ===Original===
 “Be careful here,” Sir Clinton interrupted. “Don’t try to force your memory. Tell us exactly what comes back into your mind.”
@@ -5717,7 +5717,7 @@ Marden shook his head.
 ===Chinese===
 马登举起那只草草缠着布的手，以为凭据。
 
-“我重新爬起来，走到福斯先生跟前。那时候他要不是已经死了，也差不多了。他一动不动。我没碰他，因为我看得很清楚，人是没救了。我便走到门口，拼尽全力喊『杀人啦！』喊着喊着，我忽然觉得不对劲：蔡斯沃特先生不见了。”
+“我重新爬起来，走到福斯先生跟前。那时候他要不是已经死了，也差不多了。他一动不动。我没碰他，因为我看得很清楚，人是没救了。我便走到门口，拼尽全力喊‘杀人啦！’喊着喊着，我忽然觉得不对劲：蔡斯沃特先生不见了。”
 
 “你背着身忙福斯先生那会儿，他就许溜出屋去了——你就没想到这个？”阿玛代尔探长带着敌意质问。
 
@@ -5736,7 +5736,7 @@ Marden shook his head.
 ===Chinese===
 “请继续讲你的经过，”克林顿爵士要求道。
 
-“再没什么可讲的了。我一路喊着『杀人啦』，一边喊一边把这屋子搜了一遍。什么也没找着。”
+“再没什么可讲的了。我一路喊着‘杀人啦’，一边喊一边把这屋子搜了一遍。什么也没找着。”
 
 “你初见保险柜时，柜门是关着的？”克林顿爵士问道。
 
@@ -6564,7 +6564,7 @@ The lifting of the lid disclosed a wooden casing fitted with a couple of hinged 
 
 箱盖一掀开，露出一具木壳，壳上装着两扇小铰链门，一处敞开的凹槽——槽里是两根拨杆——还有一块铰链金属板，板上带着一行铭文。阿玛代尔全然不解其意，大声念了出来：
 
-“『马可尼奥托风（Marconi Otophone），仪器编号：S/O 1164。』这到底是个什么玩意儿？”
+“‘马可尼奥托风（Marconi Otophone），仪器编号：S/O 1164。’这到底是个什么玩意儿？”
 
 ===Original===
 Sir Clinton put out his hand and lifted the hinged metal plate, disclosing below two wireless valves in their sockets.
@@ -6660,7 +6660,7 @@ Sir Clinton acknowledged the permission. Then, as though struck by an afterthoug
 
 “Have you Cecil’s address?”
 ===Chinese===
-“还有一件小事。我要派一名警士在博物馆门口守上一阵子——兴许一两天，昼夜不离人。你们不会介意吧？”
+“还有一件小事。我要派一名警员在博物馆门口守上一阵子——兴许一两天，昼夜不离人。你们不会介意吧？”
 
 “当然不会。随你的便。”
 
@@ -6721,7 +6721,7 @@ Armadale followed him from the room.
 
 “要是打算发电报，这会儿他办公室早关门了，”探长冒失地指出。
 
-“不，关不了。你忘了他们那边的时间比我们晚好几个钟头。动作快些，正好赶在他的办公时间逮着他。办完这桩，再拍下福斯的面容照片；再安排警士带着轮班的人守在博物馆门口，直到另行通知。博物馆的门要敞着，夜里灯也要亮着，好让他盯得住里头的东西。”
+“不，关不了。你忘了他们那边的时间比我们晚好几个钟头。动作快些，正好赶在他的办公时间逮着他。办完这桩，再拍下福斯的面容照片；再安排警员带着轮班的人守在博物馆门口，直到另行通知。博物馆的门要敞着，夜里灯也要亮着，好让他盯得住里头的东西。”
 
 ===Original===
 Inspector Armadale jotted some notes in his pocketbook. As he closed this, he seemed to think of something.
@@ -6759,7 +6759,7 @@ Sir Clinton suppressed a smile.
 
 克林顿爵士忍住一抹笑意。
 
-“你该读读埃德加·爱伦·坡（Edgar Allan Poe），探长。『人类的巧智，造不出人类的巧智解不开的密码』，便是他的一句格言。要是我没看错那口保险柜，我敢担保十分钟之内打开它。科学的种种手段嘛，你懂的。不过我想，还是等一等的好——瞧瞧蔡斯沃特先生会不会自己回来，替咱们把它打开。”
+“你该读读埃德加·爱伦·坡（Edgar Allan Poe），探长。‘人类的巧智，造不出人类的巧智解不开的密码’，便是他的一句格言。要是我没看错那口保险柜，我敢担保十分钟之内打开它。科学的种种手段嘛，你懂的。不过我想，还是等一等的好——瞧瞧蔡斯沃特先生会不会自己回来，替咱们把它打开。”
 
 “可说不定蔡斯沃特先生的尸首眼下就在里头，”探长提醒道。“据我们所知，兴许是桩双重凶案呢。”
 
@@ -6831,9 +6831,9 @@ He laid out three enlarged photographs on the desk before Sir Clinton; then, bel
 
 “This represents the thumbprint from the sword, or whatever you call it,” said the Inspector. “Also prints of the two middle fingers of the right hand, found on the weapon. The second print of the pair shows identical fingerprints from a different source. The thumbprints in the two cases are not exactly alike, because you get only the edge of the thumb marked in the grip of a sword, whereas the other specimen gives a full imprint. But I think you’ll find they’re the same. I’ve measured them, too. You can see that the thumb pattern is a loop type, quite different from Foss’s prints; and there’s a trace of a tiny scar at the edge of the thumb in both these prints. I’d like you to compare them carefully, sir.”
 ===Chinese===
-“好，”克林顿爵士说。“『约翰说了：就是这么回事。』手枪这一节，咱们心里有数了。请接着往下。”
+“好，”克林顿爵士说。“‘约翰说了：就是这么回事。’手枪这一节，咱们心里有数了。请接着往下。”
 
-“那把手枪我查验过了，”探长接着说。“弹匣满装着子弹，枪膛里还额外有一发；可依我看，它近来到没开过。”
+“那把手枪我查验过了，”探长接着说。“弹匣满装着子弹，枪膛里还额外有一发；可依我看，它近来倒没开过。”
 
 “来看下一对印痕，”克林顿爵士提议。
 
@@ -6976,7 +6976,7 @@ Sir Clinton had the knack of leaving no ill-feelings in his subordinates. By an 
 ===Chinese===
 克林顿爵士的神色一时严峻起来；可那层阴影几乎立刻便从他脸上褪去了。
 
-“探长，这案子在我看来，属于那种『一人计短、二人计长』的题目。我要是把心里想的和盘托给你，你难免事事都照我的路子看；那咱们就白白丢了两个人各自独立动脑的好处。咱们把事实归拢到一处、把各自的解释分开来揣着，办事才更有指望。”
+“探长，这案子在我看来，属于那种‘一人计短、二人计长’的题目。我要是把心里想的和盘托给你，你难免事事都照我的路子看；那咱们就白白丢了两个人各自独立动脑的好处。咱们把事实归拢到一处、把各自的解释分开来揣着，办事才更有指望。”
 
 郡警察局长这番话的口气，很把探长受挫的火气抚平了几分，何况他也掂出了克林顿爵士话里的分量。
 
@@ -7162,7 +7162,7 @@ Sir Clinton ignored the Inspector’s last sentence.
 
 Sir Clinton put the subject aside.
 ===Chinese===
-“是。可眼下这桩案子里的『这儿』，又指哪儿呢？”阿玛代尔顺着上司的口吻问。“我料他是躲在附近什么地方。换了谁，深陷在这么一桩凶案里”——他顿了一顿——“或者误杀案里，慌了神，都会这么办。”
+“是。可眼下这桩案子里的‘这儿’，又指哪儿呢？”阿玛代尔顺着上司的口吻问。“我料他是躲在附近什么地方。换了谁，深陷在这么一桩凶案里”——他顿了一顿——“或者误杀案里，慌了神，都会这么办。”
 
 克林顿爵士只当没听见探长那后半句。
 
@@ -7191,13 +7191,13 @@ You put it down as murder?”
 
 所犯何罪，何人所为，作于何时何地，
 
-如何施行，怀着何种动机，何人同谋？
+如何施行，怀着何种动机，何人同谋？”
 
 “你把它归为谋杀？”
 
-“或者误杀，”阿玛代尔纠正道。“反正『何时』『如何』『何地』，咱们是知道了的。”
+“或者误杀，”阿玛代尔纠正道。“反正‘何时’‘如何’‘何地’，咱们是知道了的。”
 
-“咱们知道吗？”克林顿爵士应道。“那是说你自个儿。『何时』和『何地』，我还不怎么有把握；至于『如何』，在我这儿仍是一团漆黑的谜。我的意思是，”他补了一句，“就法律证据而论。”
+“咱们知道吗？”克林顿爵士应道。“那是说你自个儿。‘何时’和‘何地’，我还不怎么有把握；至于‘如何’，在我这儿仍是一团漆黑的谜。我的意思是，”他补了一句，“就法律证据而论。”
 
 ===Original===
 The Inspector was about to say something further when a knock at the door was heard and a constable appeared in answer to Sir Clinton’s summons.
@@ -7208,7 +7208,7 @@ The Chief Constable ordered the keeper to be admitted.
 
 “Well, Mold, what’s your trouble?” he inquired, when the man appeared.
 ===Chinese===
-探长正要再说什么，门外传来叩门声，应克林顿爵士的传唤，进来一名警士。
+探长正要再说什么，门外传来叩门声，应克林顿爵士的传唤，进来一名警员。
 
 “雷文索普的总看管人想见您，克林顿爵士，您要能赏他一会儿工夫的话。他说有要紧事。”
 
@@ -7279,11 +7279,11 @@ Sir Clinton pricked up his ears.
 ===Chinese===
 “后来呢？”克林顿爵士追问。
 
-“我一瞧身边一个人没有，说实话，心里有点发毛。凭空一声枪响，像是打虚空里来的，没有一点来由。说实话，先生，我立马就想起小珍妮·希钦（Jennie Hitchin）近来逢人便讲的那桩『黑人』的事……”
+“我一瞧身边一个人没有，说实话，心里有点发毛。凭空一声枪响，像是打虚空里来的，没有一点来由。说实话，先生，我立马就想起小珍妮·希钦（Jennie Hitchin）近来逢人便讲的那桩‘黑人’的事……”
 
 克林顿爵士竖起了耳朵。
 
-“那个『黑人』，莫尔德，请容后再讲。先说说你当时做了些什么。”
+“那个‘黑人’，莫尔德，请容后再讲。先说说你当时做了些什么。”
 
 ===Original===
 “Well, sir, I searched about. The moon was clear of clouds and the place was just an open glade. The shot had come from quite near by, as I said. But when I hunted I could find nothing. There wasn’t a track in the dew on the grass. My own tracks showed up in the moonlight as clear as clear. There wasn’t anyone hiding in the old ruin; I went through and around it twice. There wasn’t a sound; for the shot had frightened the owl. I found nothing. And yet I’d take my oath that shot was fired not more than ten or a dozen yards away from me.”
@@ -7300,7 +7300,7 @@ Sir Clinton pricked up his ears.
 
 “没有，先生。”
 
-“唔！就这么些？好，说说你提到的那个『黑人』吧。”
+“唔！就这么些？好，说说你提到的那个‘黑人’吧。”
 
 ===Original===
 Mold seemed rather ashamed.
@@ -7315,7 +7315,7 @@ Mold evidently decided to take the plunge, though obviously he regretted having 
 
 “嗐，那不过是娃娃家的闲话，克林顿爵士。我不该提的。”
 
-“只要是异乎寻常的，莫尔德，『娃娃家的闲话』我也乐意听。”
+“只要是异乎寻常的，莫尔德，‘娃娃家的闲话’我也乐意听。”
 
 莫尔德分明横下心要说了，尽管看得出，他懊悔不该提起这桩事。
 
@@ -7447,7 +7447,7 @@ In a few minutes the Inspector came back with the number and Sir Clinton rang up
 
 “It hasn’t, evidently,” was all that Sir Clinton thought it necessary to say. There seemed to be no reason for admitting the Inspector into the secret of the Ravensthorpe quarrels.
 ===Chinese===
-“我听见您告诉他，他弟弟失踪了，”探长说。“我还当这一下，总够把他立刻叫回来的。”
+“我听见您告诉他，他哥哥失踪了，”探长说。“我还当这一下，总够把他立刻叫回来的。”
 
 “显然没有，”克林顿爵士觉得说这一句就够了。雷文索普那几场争吵的内情，似乎没有道理让探长也知晓。
 
@@ -7468,7 +7468,7 @@ Sir Clinton made a noncommittal gesture as he replied:
 
 “我方才跟验尸官（coroner）通了话，”克林顿爵士解释道。“我向他指出，福斯（Foss）的验尸审讯，我们或许还能拿出新的证据；我建议他尽量只走走过场，随后休会一两天。这就意味着马登（Marden）和司机还得在此地多留些时日；不过他们可以住在雷文索普（Ravensthorpe）。蔡斯沃特小姐对此并无异议。我一开口问她，她当场就应允了。”
 
-“陪审团面前的材料，已足够作出『凶手不明的谋杀』裁决了，”探长指出。“案子正办到半截，您倒想把它弄得更明确些？”
+“陪审团面前的材料，已足够作出‘凶手不明的谋杀’裁决了，”探长指出。“案子正办到半截，您倒想把它弄得更明确些？”
 
 克林顿爵士不置可否地一扬手，答道：
 
@@ -7489,7 +7489,7 @@ Sir Clinton made a noncommittal gesture as he replied:
 
 “他们还说了他点别的没有？”探长问。“比方说，他平时跟不跟帮派合伙，这一类的？若是合伙，咱们兴许能从他那些同伙身上摸出一两条线索。”
 
-“看样子他惯常单干，”克林顿爵士答道。“显然他从前是在杂耍剧场里混饭的——还是不入流的那种场子。那时他自称『沃兹国的奇妙巫师』（The Wonderful Wizard of Woz）。可不知怎么，那一行容不下他了，他便抽脚溜走，改行行骗去了。”
+“看样子他惯常单干，”克林顿爵士答道。“显然他从前是在杂耍剧场里混饭的——还是不入流的那种场子。那时他自称‘沃兹国的奇妙巫师’（The Wonderful Wizard of Woz）。可不知怎么，那一行容不下他了，他便抽脚溜走，改行行骗去了。”
 
 ===Original===
 “Ah!” Armadale evidently saw something which had not occurred to him before. “Those pockets of his—the ones that puzzled me. They might have been useful to a man who could do a bit of sleight-of-hand. I never thought of that at the time.”
@@ -7511,7 +7511,7 @@ He looked accusingly at Sir Clinton, who laughed at the expression in the Inspec
 ===Original===
 “Then there’s one other bit of information needed to bring us level. I’ve just had a message over the phone from Mr. Cecil Chacewater. It appears he’s just got home again; came by the first train in the morning from town, apparently. He’s waiting for us now, so we’d better go up to Ravensthorpe. I have an idea that he may be able to throw some light on his brother’s disappearance. At least he may be able to show us how that disappearing trick was done; and that would always be a step forward.”
 ===Chinese===
-“不过还得添上一条消息，咱们才算打个平手。我刚刚接到塞西尔·蔡斯沃特（Cecil Chacewater）先生的电话。看样子他刚回到家里；显然是今早搭头班火车从城里回来的。他这会儿正等着咱们，所以咱们最好上雷文索普去一趟。我有个想法：他弟弟失踪的事，他也许能照出几分光亮来。至少，那套失踪的戏法是怎么变的，他兴许能演示给咱们看；那总归是往前迈了一步。”
+“不过还得添上一条消息，咱们才算打个平手。我刚刚接到塞西尔·蔡斯沃特（Cecil Chacewater）先生的电话。看样子他刚回到家里；显然是今早搭头班火车从城里回来的。他这会儿正等着咱们，所以咱们最好上雷文索普去一趟。我有个想法：他哥哥失踪的事，他也许能照出几分光亮来。至少，那套失踪的戏法是怎么变的，他兴许能演示给咱们看；那总归是往前迈了一步。”
 
 ===Original===
 When they reached Ravensthorpe Cecil was awaiting them. The inspector noticed that he seemed tired and had a weary look in his eyes.
@@ -7562,7 +7562,7 @@ Cecil’s studied insolence seemed to escape Sir Clinton’s notice.
 
 “Not just now,” Sir Clinton responded. “Information would be more to the purpose at present. Let’s go along to the museum, please. There are one or two points which need to be cleared up as soon as possible.”
 ===Chinese===
-“从前有位鼎鼎大名的古人，说过一句差不多的话。『我是看守我兄弟的吗？』记得这一句吧？”
+“从前有位鼎鼎大名的古人，说过一句差不多的话。‘我是看守我兄弟的吗？’记得这一句吧？”
 
 “老伙计该隐？他还真说过。而且他名字也是 C 打头，跟我的一样！您还打算指出哪几点相似之处么？”
 
@@ -7579,7 +7579,7 @@ He turned to Cecil.
 
 When they had obeyed him he swung the door round on its hinges until it was almost closed, and then looked through the remaining opening.
 ===Chinese===
-塞西尔没有公然表示异议；但一路沿着过道走去，他的做派依旧明摆着充满敌意。博物馆门口，守卫的警士侧身让开，放他们进去。
+塞西尔没有公然表示异议；但一路沿着过道走去，他的做派依旧明摆着充满敌意。博物馆门口，守卫的警员侧身让开，放他们进去。
 
 “等一等，”同伴们正要进屋，克林顿爵士下令道。“再往里走之前，我想做个试验。”
 
@@ -7606,7 +7606,7 @@ The Inspector’s tone as he spoke showed plainly that he was a trifle bewildere
 
 “威廉·琼斯，帕克坊，皇家阿默斯利（Amersley Royal），”探长依言开了口；“亨利·布伦基索普，斯基宁路 18 号，欣奇利；约翰·奥兰·戈登，博尔索弗巷 88 号……”
 
-“够了，多谢。我听得相当清楚。现在把嗓子压低一点儿，请说『村正』『日本』『刀』。把它们掺在另外几条地址中间说。”
+“够了，多谢。我听得相当清楚。现在把嗓子压低一点儿，请说‘村正’‘日本’‘刀’。把它们掺在另外几条地址中间说。”
 
 探长念的时候，语气分明透着几分茫然，叫这些吩咐闹的。
 
@@ -8347,7 +8347,7 @@ Mold went without a word. Sir Clinton waited till he was out of earshot and then
 ===Chinese===
 看样子，阿玛代尔想要问的都问齐了。克林顿爵士见不会再有问题，便转向看管人。
 
-“快去宅子里告诉塞西尔·蔡斯沃特（Cecil Chacewater）先生，他弟弟找到了，叫他立刻到这儿来。这件事不必对其余任何人提起。他们很快就会听说的。办完这件事，再给警察局挂个电话，叫他们派一名警佐、两名警员到我这儿来。快去。”
+“快去宅子里告诉塞西尔·蔡斯沃特（Cecil Chacewater）先生，他哥哥找到了，叫他立刻到这儿来。这件事不必对其余任何人提起。他们很快就会听说的。办完这件事，再给警察局挂个电话，叫他们派一名警佐、两名警员到我这儿来。快去。”
 
 莫尔德一声不吭地走了。克林顿爵士等他走得听不见了，才瞥了阿玛代尔一眼。
 
@@ -8520,7 +8520,7 @@ Cecil replied without the slightest hesitation:
 
 “No. I see him now.”
 ===Chinese===
-“首先，蔡斯沃特先生，”探长开腔道，“我想知道，您最后一次见到您弟弟活着，是什么时候。”
+“首先，蔡斯沃特先生，”探长开腔道，“我想知道，您最后一次见到您哥哥活着，是什么时候。”
 
 塞西尔毫不迟疑地答道：
 
@@ -8596,11 +8596,11 @@ Cecil replaced the handkerchief and rose to his feet. For a few moments he stood
 
 “塞西尔，可否请你看看他，正式认一认尸？”
 
-塞西尔颇为勉强地上前，在弟弟的尸体旁跪下，验看衣裳，末了掀开手帕，对着那张破碎的脸凝望了一两息。子弹从头部右侧射入，造成的破坏足以表明，开枪时枪口几乎贴着皮肤。
+塞西尔颇为勉强地上前，在哥哥的尸体旁跪下，验看衣裳，末了掀开手帕，对着那张破碎的脸凝望了一两息。子弹从头部右侧射入，造成的破坏足以表明，开枪时枪口几乎贴着皮肤。
 
 塞西尔把手帕盖回去，站起身来。他低头对着尸体站了片刻，随后转身走开。
 
-“那是我弟弟，毫无疑问。”
+“那是我哥哥，毫无疑问。”
 
 ===Original===
 Then, as if speaking to himself, he added in a regretful tone:
@@ -8644,9 +8644,9 @@ Cecil seemed to see the drift of the inquiry, for he replied at once:
 
 塞西尔似乎咂摸出了这一问的用意，当即答道：
 
-“正是。您知道的，『里基-蒂基-塔维』那一篇。”
+“正是。您知道的，‘里基-蒂基-塔维’那一篇。”
 
-“我差不多拿得准了，”克林顿爵士说。“这桩祸事，我想我能给它安上个名目。它以『A』打头。”
+“我差不多拿得准了，”克林顿爵士说。“这桩祸事，我想我能给它安上个名目。它以‘A’打头。”
 
 ===Original===
 Cecil reflected for a moment before replying.
@@ -8661,11 +8661,11 @@ Cecil seemed to pay little attention to the Chief Constable’s last remark. His
 ===Chinese===
 塞西尔思忖了片刻，才回话。
 
-“是。您说得对。它确以『A』开头。”
+“是。您说得对。它确以‘A’开头。”
 
 “这就省去许多周折了，”克林顿爵士如释重负地说。“我正要换个方向下钩，钓出这一点消息来。如今我是完全满意了。”
 
-塞西尔似乎全没留意郡警察局长末了那句话。他的目光又转回那具残破的躯体——那曾是他弟弟的人。
+塞西尔似乎全没留意郡警察局长末了那句话。他的目光又转回那具残破的躯体——那曾是他哥哥的人。
 
 “我没料到事情糟到这般地步，”他说，与其说是讲给旁人，不如说是讲给自己。“早知道如此，我就不会把话说得那么狠了。”
 
@@ -9076,7 +9076,7 @@ Froggatt was surprised to see the party.
 ===Chinese===
 弗罗加特见了这一行人，好生诧异。
 
-“听着，弗罗加特，”郡警察局长吩咐道。“你这就跟蔡斯沃特（Chacewater）先生走。他会指给你该站的位子。你只须钉在那个岗位上，直到有人来换班。前后不过十来分钟的事。不出岔子，就别弄出半点声响。你的职责，是不放任何人下那道楼梯。不会有什么乱子。要是瞧见有人，只管喊一声：『什么人？』这就尽够了。”
+“听着，弗罗加特，”郡警察局长吩咐道。“你这就跟蔡斯沃特（Chacewater）先生走。他会指给你该站的位子。你只须钉在那个岗位上，直到有人来换班。前后不过十来分钟的事。不出岔子，就别弄出半点声响。你的职责，是不放任何人下那道楼梯。不会有什么乱子。要是瞧见有人，只管喊一声：‘什么人？’这就尽够了。”
 
 ===Original===
 The Inspector and Sir Clinton waited on the threshold of the museum until Cecil came back.
@@ -9333,7 +9333,7 @@ As they reached the car, he added:
 ===Chinese===
 “把人人都疑个遍，本就是咱们的本行，”探长辩解道。
 
-“哦，那也得有个限度，有个限度，探长。你起先疑的是福克斯顿·波尔盖特（Foxton Polegate）；接着岔到马登（Marden）身上；随后又在莫里斯·蔡斯沃特（Maurice Chacewater）周围盘桓了一阵；到了末了，又紧咬住塞西尔·蔡斯沃特不放。这里头，侦探小说聪明读者的气味太重了。那种读者疑遍六七个角色，手里却连一点真凭实据也没有；等到最后一章罪犯清清楚楚露了面，他还要说：『瞧，那家伙本来就在我的嫌疑人名单上。』这一套在真正的刑案工作里毫无用处——干这一行得拿出证据来，光有些含含糊糊的嫌疑可不行。”
+“哦，那也得有个限度，有个限度，探长。你起先疑的是福克斯顿·波尔盖特（Foxton Polegate）；接着岔到马登（Marden）身上；随后又在莫里斯·蔡斯沃特（Maurice Chacewater）周围盘桓了一阵；到了末了，又紧咬住塞西尔·蔡斯沃特不放。这里头，侦探小说聪明读者的气味太重了。那种读者疑遍六七个角色，手里却连一点真凭实据也没有；等到最后一章罪犯清清楚楚露了面，他还要说：‘瞧，那家伙本来就在我的嫌疑人名单上。’这一套在真正的刑案工作里毫无用处——干这一行得拿出证据来，光有些含含糊糊的嫌疑可不行。”
 
 ===Original===
 “You’re a bit hard, sir,” the Inspector protested.
@@ -9367,7 +9367,7 @@ Armadale retired with a grave face; but when he closed the door behind him his e
 
 And with reflections like these Inspector Armadale had to content himself until nightfall.
 ===Chinese===
-“瞧他又在那儿拿我寻开心了，真该死！”他心里琢磨。“还『一点儿奇想』呢！他这回又打的什么主意？最糟的是，连我自己都还没摸到这案子的底。事实他倒全都痛痛快快给我了。这一点我有数。可那些事实在我看来就是一团乱麻，怎么也拼不拢。话虽如此，他可不是个爱虚张声势的人；这一整套在他脑子里早摆布停当了；对不对另说，这一点我也有数。好吧，不出几个钟头，就见分晓。”
+“瞧他又在那儿拿我寻开心了，真该死！”他心里琢磨。“还‘一点儿奇想’呢！他这回又打的什么主意？最糟的是，连我自己都还没摸到这案子的底。事实他倒全都痛痛快快给我了。这一点我有数。可那些事实在我看来就是一团乱麻，怎么也拼不拢。话虽如此，他可不是个爱虚张声势的人；这一整套在他脑子里早摆布停当了；对不对另说，这一点我也有数。好吧，不出几个钟头，就见分晓。”
 
 就这样左思右想，阿玛代尔探长只得捱到天黑。
 
@@ -9576,7 +9576,7 @@ Sir Clinton made a gesture of dissent.
 
 “Oh, no. We must give him a run for his money. Besides, it wouldn’t suit my book to have him run down too early in the game.”
 ===Chinese===
-“克利夫顿先生，这一回咱们得瞧瞧，能不能让你扳回一城，”郡警察局长说。“你留意到没有，这一趟跑的还是老地界。”
+“克利夫顿先生，这一回咱们得瞧瞧，能不能胜你一筹，”郡警察局长说。“你留意到没有，这一趟跑的还是老地界。”
 
 迈克尔·克利夫顿点头作答。
 
@@ -9746,7 +9746,7 @@ The Inspector hurried across the terrace to where they were standing. It was obv
 ===Chinese===
 迈克尔·克利夫顿带着讥诮的笑，转向郡警察局长。
 
-“看来跟上回『就是』一个样。历史多么会重演啊！”
+“看来跟上回‘就是’一个样。历史多么会重演啊！”
 
 探长匆匆穿过露台，走到他们站立的地方。事态这一转折，显然把他彻底震懵了。
 
@@ -10080,7 +10080,7 @@ Sir Clinton refused to be disconcerted.
 ===Original===
 “Before the curtain goes up,” Sir Clinton suggested, “you’d better read your programmes. First of all you find the name of Thomas Pailton, alias Cocoa Tom, alias, J. B. Foss, alias The Wizard of Woz: a retired conjurer, gaolbird, confidence-trick sharp, etc. As I read his psychology, he was rather a weak character and not over straight even in dealing with his equals. In the present play, he was acting under the orders of a gentleman of much tougher fibre.
 ===Chinese===
-“开幕之前，”克林顿爵士提议道，“你们最好先读一读节目单。头一个名字是托马斯·佩尔顿（Thomas Pailton），化名『可可汤姆』（Cocoa Tom），化名 J. B. 福斯，化名『沃兹国的巫师』（The Wizard of Woz）：退休的魔术师、蹲过班房的老客、骗术行里的老手，等等。照我对他人心的解读，他是个相当软弱的角儿，即便同平辈的同伙打交道，也不见得多么正派。在眼下这出戏里，他是奉一位筋骨硬得多的先生之命行事。
+“开幕之前，”克林顿爵士提议道，“你们最好先读一读节目单。头一个名字是托马斯·佩尔顿（Thomas Pailton），化名‘可可汤姆’（Cocoa Tom），化名 J. B. 福斯，化名‘沃兹国的巫师’（The Wizard of Woz）：退休的魔术师、蹲过班房的老客、骗术行里的老手，等等。照我对他人心的解读，他是个相当软弱的角儿，即便同平辈的同伙打交道，也不见得多么正派。在眼下这出戏里，他是奉一位筋骨硬得多的先生之命行事。
 
 ===Original===
 “The next name on the programme is Thomas Marden. The police have no records of his early doings, but I suspect that Mr. Marden had cause to bless his luck in this respect, rather than his honesty. I’m sure he wasn’t a prentice hand. As to his character, I believe he was rather a violent person when roused, and he had a deplorable lack of control over a rather bad temper.
@@ -10122,7 +10122,7 @@ Sir Clinton refused to be disconcerted.
 ===Original===
 “You’re like the Bellman in the ‘Hunting of the Snark,’ Joan. ‘Oh, skip your dear uncle!’ Well, I skip, as you desire it. I’ll merely mention in passing that an American tourist came here a while ago and asked to see the Leonardo medallions, because he was writing a book on Leonardo. He, I believe, was Mr. Blank from America; and his job was to see the safe in the museum and note its pattern.
 ===Chinese===
-“琼，你活像《猎蛇鲨记》（The Hunting of the Snark）里那个敲钟人。『噢，跳过你亲爱的叔叔吧！』好吧，遵命，我就跳过去。我只顺带提一句：前些时候有位美国游客到此一行，要求看看达·芬奇徽章，因为他正在写一部关于达·芬奇的书。我相信，这位就是来自美国的无名氏先生；他的差事，是看一眼博物馆里的保险柜，记下它的式样。
+“琼，你活像《猎蛇鲨记》（The Hunting of the Snark）里那个敲钟人。‘噢，跳过你亲爱的叔叔吧！’好吧，遵命，我就跳过去。我只顺带提一句：前些时候有位美国游客到此一行，要求看看达·芬奇徽章，因为他正在写一部关于达·芬奇的书。我相信，这位就是来自美国的无名氏先生；他的差事，是看一眼博物馆里的保险柜，记下它的式样。
 
 ===Original===
 “I must skip again; and now we reach the night of the robbery in the museum. You know what happened then. Mr. Foss came to me with his tale about overhearing some of you planning a practical joke. His story was true enough, I’ve no doubt; but it set me thinking at once. I may not have shown it, Joan, but I quite agreed with you about his methods. It seemed a funny business to come straight to the police over a thing of that sort. Of course he had his reason ready; but it didn’t ring quite true, somehow. I might have put it down to tactlessness, if it hadn’t suggested something else to my mind.
@@ -10132,7 +10132,7 @@ Sir Clinton refused to be disconcerted.
 ===Original===
 “That pistol-shot which smashed the lamp was too neatly timed for my taste. It was fired by someone who knew precisely when the keeper was going to be gripped, and it was fired just in time to get ahead of Foxton Polegate in the raid on the showcase. That meant, if it meant anything, that the man who fired the shot was a person who knew of the practical joke. But on the face of it, Foss was the only person who knew about the joke, bar the jokers themselves. So naturally I began to suspect Foss of having a hand in the business. It was the usual mistake of the criminal—trying to be too clever and throw suspicion on to someone else.
 ===Chinese===
-“击碎灯的那一枪，时机掐得太巧，不合我的口味。开枪的人一清二楚，知道看管人什么时候会被揪住，而枪又发得恰是时候，抢在福克西·波尔盖特动手劫陈列柜之前。这倘若有什么含义，便是：放枪的人知晓那场恶作剧。可是明面上，除了开玩笑的人自己，只有福斯一个人知道这场玩笑。于是很自然地，我开始怀疑福斯在这桩事里插了一手。这是罪犯常犯的老毛病——过分卖弄聪明，反倒把嫌疑引到别人身上。
+“击碎灯的那一枪，时机掐得太巧，不合我的口味。开枪的人一清二楚，知道看管人什么时候会被揪住，而枪又发得恰是时候，抢在福克斯顿·波尔盖特动手劫陈列柜之前。这倘若有什么含义，便是：放枪的人知晓那场恶作剧。可是明面上，除了开玩笑的人自己，只有福斯一个人知道这场玩笑。于是很自然地，我开始怀疑福斯在这桩事里插了一手。这是罪犯常犯的老毛病——过分卖弄聪明，反倒把嫌疑引到别人身上。
 
 ===Original===
 “Now Foss wasn’t the man in white, obviously; for he came to see me while the manhunt was still in full cry. So at that stage in the business I was fairly certain that at least two people were in the game: Foss and someone else, who was the man in white. That looked like either the valet or the chauffeur, since they were the only people I knew about who were directly associated with Foss while he was here. But this incognito business at the masked ball had made it possible for outsiders to come in unrecognized; so the man in white might be a confederate quite outside our range of knowledge. One couldn’t assume that either Marden or Brackley was in the show at all.
@@ -10326,7 +10326,7 @@ Sir Clinton waited till he was finished with the siphon and then continued, addr
 ===Original===
 “At that moment, Foss had the three replicas in his pocket; and he was looking for some excuse to carry out the exchange. He led the conversation on to Japanese swords and so forth. I suspect Brackley supplied the basis for that matter, enough to allow Foss to make a show of information. Then Foss brought up the subject of his ‘poor man’s collection’ of rubbings. I’ve no doubt he forced a card there—induced Maurice to offer to let him take rubbings of the medallions. That would be child’s play to an ex-conjurer with a smart tongue. He got his way, anyhow.
 ===Chinese===
-“那时候，三枚复制品就在福斯口袋里；他正寻借口实施调包。他把谈话引到日本刀等等题目上。我疑心是布拉克利替他备好了这门学问的底子，够福斯装出一副有学问的样子。随后福斯提起他那套拓片的『穷人收藏』。我毫不怀疑，他在那里逼出了一张牌——引得莫里斯主动提出让他给徽章做拓片。这对一个舌头灵巧的前魔术师来说，不过是小孩子的把戏。反正，他如愿了。
+“那时候，三枚复制品就在福斯口袋里；他正寻借口实施调包。他把谈话引到日本刀等等题目上。我疑心是布拉克利替他备好了这门学问的底子，够福斯装出一副有学问的样子。随后福斯提起他那套拓片的‘穷人收藏’。我毫不怀疑，他在那里逼出了一张牌——引得莫里斯主动提出让他给徽章做拓片。这对一个舌头灵巧的前魔术师来说，不过是小孩子的把戏。反正，他如愿了。
 
 ===Original===
 “But then came a complication he hadn’t expected. You, Joan, got interested in this taking of rubbings. I admit it was hard lines on the poor fellow. It was the last thing he could have anticipated.”
@@ -10363,7 +10363,7 @@ Inspector Armadale smiled grimly at the way in which the Chief Constable evaded 
 ===Chinese===
 阿玛代尔探长脸上掠过一丝冷笑，笑的是郡警察局长绝口不提男仆遇害的那副口吻。
 
-“阿玛代尔探长手上，兴许有一两条关于此事的记录，”克林顿爵士接着说，“但即便有，至多也不过是『那士兵怎么说』之类的传闻，因为布拉克利手里的东西，充其量是二手货。且说这案子落到探长和我手里时的原样。福斯死了，被村正刀刺死。刀柄上是我们发现的莫里斯的指纹，再无他人的。福斯尸体底下，压着一支未曾击发的自动手枪，枪柄上有他的指纹。我们注意到福斯衣裳里有几只古怪的口袋；但都是空的。那个地方附近，六枚徽章一枚也没寻到踪迹。莫里斯则是 *non est inventus*——寻无此人，我们见不到他一丝影子。马登摔倒时撞上一只陈列柜，割破了手。他用手帕马马虎虎裹了裹。装村正刀的柜子开着，刀鞘躺在里面，当然是空的。
+“阿玛代尔探长手上，兴许有一两条关于此事的记录，”克林顿爵士接着说，“但即便有，至多也不过是‘那士兵怎么说’之类的传闻，因为布拉克利手里的东西，充其量是二手货。且说这案子落到探长和我手里时的原样。福斯死了，被村正刀刺死。刀柄上是我们发现的莫里斯的指纹，再无他人的。福斯尸体底下，压着一支未曾击发的自动手枪，枪柄上有他的指纹。我们注意到福斯衣裳里有几只古怪的口袋；但都是空的。那个地方附近，六枚徽章一枚也没寻到踪迹。莫里斯则是 *non est inventus*——寻无此人，我们见不到他一丝影子。马登摔倒时撞上一只陈列柜，割破了手。他用手帕马马虎虎裹了裹。装村正刀的柜子开着，刀鞘躺在里面，当然是空的。
 
 ===Original===
 “It’s only fair to Inspector Armadale to tell you that he suspected Marden immediately. What I’m going to give you is merely the case as it presented itself to me.”
@@ -10487,7 +10487,7 @@ He put down his cigarette and leaned back in his chair. When he spoke again, a f
 ===Original===
 “But Marden, even in a fury, was a person with a very keen mind. Perhaps he’d thought the thing over beforehand. He was evidently one of these subhuman creatures with no respect for human life—the things they label Apaches in Paris. When the pistol came out he was ready for it. Foss, I’m sure, brandished the thing in an amateurish fashion—he wasn’t a gunman of any sort. Probably he imagined that the mere sight of the thing would bring Marden to heel.
 ===Chinese===
-“可马登即便在狂怒之中，也是个心思极锐利的人。或许他事先就把这一层盘算过了。他显然是那种全不把人命当回事、低于人类的货色——巴黎人称作『阿帕奇』的那路东西。手枪一出，他早有准备。福斯呢，我敢说，挥那玩意儿的架势纯是外行——他压根算不得什么枪手。多半他还以为，那东西只须亮一亮，就能叫马登服帖。
+“可马登即便在狂怒之中，也是个心思极锐利的人。或许他事先就把这一层盘算过了。他显然是那种全不把人命当回事、低于人类的货色——巴黎人称作‘阿帕奇’的那路东西。手枪一出，他早有准备。福斯呢，我敢说，挥那玩意儿的架势纯是外行——他压根算不得什么枪手。多半他还以为，那东西只须亮一亮，就能叫马登服帖。
 
 ===Original===
 “Marden had his handkerchief out at once. Probably he had it ready in his hand. He picked up the Muramasa sword, leaving no fingermarks of his own on it through the handkerchief. And … that was the end of Foss.”
@@ -10662,7 +10662,7 @@ Joan rubbed her eyes.
 ===Chinese===
 琼揉了揉眼睛。
 
-“这种事，比跳二十场舞还耗人，”她承认。“今夜的开场，对日常口味来说未免太刺激了些。太阳都上了地平线，『晚安』二字循规蹈矩的说法该怎么讲？我认输了。”
+“这种事，比跳二十场舞还耗人，”她承认。“今夜的开场，对日常口味来说未免太刺激了些。太阳都上了地平线，‘晚安’二字循规蹈矩的说法该怎么讲？我认输了。”
 
 ===Original===
 With a gesture of farewell, she made her way to the door, followed by Una. When they had disappeared, Sir Clinton turned to Cecil Chacewater.
@@ -10756,9 +10756,9 @@ He changed suddenly to a serious tone.
 
 “Yes. I remembered—another of these docketed trifles—just what Chuchundra was. He was the muskrat that tried to make up his mind to run into the middle of the room, but he never got there. Then I asked you if the trouble began with *A*. Of course it did. Agoraphobia. I suppose when Maurice was a kid he had slight attacks of it—hated to move about in an open room and preferred to sidle along by the walls if possible. That was the start of the nickname, wasn’t it?”
 ===Chinese===
-“你是说楚琼德拉（Chuchundra）？”
+“你是说楚春德拉（Chuchundra）？”
 
-“正是。我想起来了——又是一件立档存查的琐事——楚琼德拉究竟是什么。他是那只想下定决心跑进屋子中央、却始终没能跑到的麝鼠。于是我问你，那毛病是不是打 *A* 字母起的头。当然是。广场恐惧症（Agoraphobia）。我猜莫里斯小时候就轻症发作过——讨厌在开阔的屋子里走动，能贴着墙根侧身挪，就贴着墙根挪。他那诨名就是这么起头的，对不对？”
+“正是。我想起来了——又是一件立档存查的琐事——楚春德拉究竟是什么。他是那只想下定决心跑进屋子中央、却始终没能跑到的麝鼠。于是我问你，那毛病是不是打 *A* 字母起的头。当然是。广场恐惧症（Agoraphobia）。我猜莫里斯小时候就轻症发作过——讨厌在开阔的屋子里走动，能贴着墙根侧身挪，就贴着墙根挪。他那诨名就是这么起头的，对不对？”
 
 ===Original===
 Cecil assented with a nod.

@@ -231,7 +231,7 @@ The Chief Constable turned back to the journal and skimmed over a number of the 
 
 “Yes. There’s a curious rising irritation through it all. It’s evident that she led him on, and then let him down, time after time.”
 ===Chinese===
-“有那么点泼妇的意思，”探长附和道。“我读那些东西时琢磨的是：她这股劲头是能一直保持在这水准上呢，还是不过昙花一现。倘若她是那种把仇怨当宝贝攒着的人。 ……”
+“有那么点泼妇的意思，”探长附和道。“我读那些东西时琢磨的是：她这股劲头是能一直保持在这水准上呢，还是不过昙花一现。倘若她是那种把仇怨当宝贝攒着的人……”
 
 “你是说，她可能是拼图里要紧的一块？无论如何，既然她在故事里有一角，我想我们总得设法把她掂量清楚。”
 
@@ -368,7 +368,7 @@ Flamborough seemed struck by an idea.
 
 “Oh, he’s a local light, is he?”
 ===Chinese===
-“说实在的，探长，那位‘正义’先生正替达德利·埃米亚斯·吉斯伯勒公司卖着大力气呢。”
+“说实在的，探长，那位‘正义’正替达德利·埃米亚斯·吉斯伯勒公司卖着大力气呢。”
 
 弗拉姆伯勒似乎被一个念头打中了。
 

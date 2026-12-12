@@ -114,7 +114,7 @@ Bisset, the man, permitted a gleam of pleasure to illuminate his blunt features;
 
 血肉之躯的比塞，由不得让一丝得意照亮了他那张憨直的脸；哲学家比塞却相当矜持地提出了抗议。
 
-“这纯属原则问题，先生。照那样扣押行李，于法不合。我把话跟夫人说死了：她这么办，早晚要给传到郡法官（Sheriff）面前；这号事，我决计不能跟着张罗。我还进一步向夫人坦言了我对西蒙·拉塔的持平之论，明明白白告诉她：此人多半是打定主意要娶下这位小姐，好把整座庄园攥进自己手心；而那号把戏，正是黑心律师用来诓骗糊涂女人的手段。”
+“这纯属原则问题，先生。照那样扣押行李，于法不合。我把话跟夫人说死了：她这么办，早晚要给传到郡法官（Sheriff）面前；这号事，我决计不能跟着张罗。我还进一步向夫人坦言了我对西蒙·拉塔的持平之论，明明白白告诉她：此人多半是打定主意要娶她，好把整座庄园攥进自己手心；而那号把戏，正是黑心律师用来诓骗糊涂女人的手段。”
 
 ===Original===
 “You told Lady Cromarty that!” exclaimed Ned. “And what did she say?”
@@ -172,7 +172,7 @@ A little later he confessed:
 
 过了片刻，他招认道：
 
-“你可知道，西塞莉，我心里一直有桩发怵的事：生怕哪天真开了口求婚，我这颗玻璃眼珠子当场要掉出来！”
+“你可知道，西塞莉，我心里一直有桩发怵的事：生怕哪天真开了口求婚，我这颗玻璃眼珠当场要掉出来！”
 
 ===Original===
 The next event was the somewhat sudden entry of Lilian Cromarty, and that lady’s self control was never more severely tested or brilliantly vindicated. One startled glance, and then she was saying, briskly, and with the old bright smile:

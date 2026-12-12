@@ -258,7 +258,7 @@ Of the three men who entered the room, two, carrying black leather cases, were o
 
 进屋来的三个人里，有两个提着黑皮箱，一望便知是便衣警员。第三个是个穿花呢衣裳的胖子，个头在中等以下，脸刮得精光，一团和气，一双深蓝色的眼睛虽不失锐利，却总忽闪忽闪的，仿佛惦着一桩永远新鲜的自家笑话。他神态随和悠闲，看那样子，是个既能受用一顿好饭、饭后又能接着受用一段吸烟室好故事的人。
 
-「啊，警司，你好哇？」他热络地伸出手来，大声招呼。「咱们有些日子没见了。打莱姆豪斯（Limehouse）那家理发店里的小插曲之后，就没照过面。那可是件够呛的差事。这一回，你又有什么新章程，要生生耽误一个可怜人去睡他辛苦挣来的觉，啊？」
+「啊，警司，你好哇？」他热络地伸出手来，大声招呼。「咱们有些日子没见了。自打莱姆豪斯（Limehouse）那家理发店里的小插曲之后，就没照过面。那可是件够呛的差事。这一回，你又有什么新章程，要生生耽误一个可怜人去睡他辛苦挣来的觉，啊？」
 
 ===Original===
 The Superintendent seemed to find the other’s easy familiarity out of place.
@@ -420,7 +420,7 @@ The old gentleman dropped wearily into a chair while French went to the outer of
 ===Chinese===
 「您说得对，先生。那么，就请您在那边坐几分钟，我先把旁人打发走，随后还要向您请教一些情况。」
 
-老绅士疲惫不堪地跌坐进椅子，弗伦奇则往外来办公室去了。奉命去给格辛家里报凶信的警员恰好在此时回来。弗伦奇探询地望着他。
+老绅士疲惫不堪地跌坐进椅子，弗伦奇则往外间办公室去了。奉命去给格辛家里报凶信的警员恰好在此时回来。弗伦奇探询地望着他。
 
 「报告长官，我按您给的地址去了。」他汇报道。「格辛小姐（Miss Gething）在家，我把事情原委对她讲了。她伤心得很，问能不能给她住在巴特西（Battersea）霍金斯街（Hawkins Street）迪利台 12 号的姐姐姐夫捎个信。我说我替她去接。姐夫名叫加米奇（Gamage），出门在利兹跑生意，替一家皮货商行做旅行推销员；好在加米奇太太在家，我便把她接了过来。据说老太太追问出了什么事，格辛小姐说了，她便中了风。她们请我去叫医生，我叫了。两位小姐说母亲脱不开身，到不了这边来。」
 
@@ -966,7 +966,7 @@ Baffled in every direction, French began to lose heart, while his superiors aske
 
 这套理论至少能对上大部分事实。弗伦奇对它谈不上满意，但这已是他能拿出的最好的了，便决意权且用作工作假说。同时他保持着一副开放的头脑，认定一旦发现什么新的事实，整桩案子或许便是另一副面孔。
 
-次日早晨，他着手进行了几项显而易见的调查。凭机敏的迂回打探，他确知格辛先生也好，杜克与皮博迪行中任何职员也好，都没有配得出那把钥匙的手艺，便派了个人去设法追查接这活儿的行家。他向英国和荷兰警方以及若干珠宝商发出了被盗钻石的特征通报——他指望从这些商人处得到企图脱手的消息。他安排就失窃钞票向各家银行发出普遍通告，又搜查——一无所获——任何可能知晓那批珍宝、而在凶案当晚说不清自家行踪的人。
+次日早晨，他着手进行了几项显而易见的调查。凭机敏的迂回打探，他确知格辛先生也好，杜克与皮博迪公司中任何职员也好，都没有配得出那把钥匙的手艺，便派了个人去设法追查接这活儿的行家。他向英国和荷兰警方以及若干珠宝商发出了被盗钻石的特征通报——他指望从这些商人处得到企图脱手的消息。他安排就失窃钞票向各家银行发出普遍通告，又搜查——一无所获——任何可能知晓那批珍宝、而在凶案当晚说不清自家行踪的人。
 
 可是日子一天天滑过去，带不来半点消息，弗伦奇渐觉坐立难安，加倍地使起劲来。凡想得到的人，他个个怀疑，连打字员、小听差、乃至杜克先生本人都不放过，却仍无结果。打字员证明自己当晚整宿在家；比利·牛顿确凿无疑在参加童子军集会；而到老板的俱乐部和府上婉转查证下来，他关于当晚如何度过的陈述分毫不差。斯坦利·哈林顿的行踪他已查过，这位年轻人的不在场证明虽不能绝对坐实，却也寻不出任何可入罪的东西。
 
@@ -1260,7 +1260,7 @@ The note was signed “R. A. Duke,” with the attendant flourish with which Fre
 
 > 「兹请转告范德肯普先生，务于本月26日（星期三）上午 10:00 过海来此一见。现有一桩新的收购，须请其出面洽谈；届时或须于短期间内动身前往斯德哥尔摩（Stockholm），特此先为知照。」
 
-信末署名「R. A. Duke」，连着那笔弗伦奇早已看熟了的花体收势。
+信末署名「R·A·杜克」（R. A. Duke），连着那笔弗伦奇早已看熟了的花体收势。
 
 ===Original===
 
@@ -1302,7 +1302,7 @@ He passed the lens to Schoofs, who in his turn examined the name.
 
 「那么，可否再让我看看他旁的信。」
 
-不消几秒，六封信便摆了上来。弗伦奇从口袋里摸出一只放大镜，坐着逐一比对签名，齿缝间不由得低低吹起口哨。每一封都按部就班查验过后，他把信摔回桌上，身子往椅背上一靠。
+不消几秒，六封信便摆了上来。弗伦奇从口袋里摸出一只放大镜，坐着逐一比对签名，齿缝间不由得低低吹起口哨。每一封都按部就班查验过后，他把信放回桌上，身子往椅背上一靠。
 
 「我真蠢。」他说。「原不必讨这些信来看，我要知道的便都能知道。那个签名是伪造的。来，您自己瞧。」
 
@@ -1537,10 +1537,10 @@ Cheerful and hopeful, he set off and in a few minutes was once more seated in hi
 他兴冲冲地满怀希望出了门，几分钟后又在自己办公室里落了座。案头正有一封便函等着他，是不久前专人递到的。他急急撕开封皮，只见上面写道：
 
 > 「敬启者——就台端查询若干纸币一事，谨奉告如下：英格兰银行（Bank of England）十镑纸币两张，号码 A/V 173258 W 与 N/L 386427 P，已于今日停业前不久存入本分行。敝行柜员幸而几乎当即记下了号码，他认为——虽不敢说十拿九稳——存票者系本市一位菲茨乔治上校（Colonel FitzGeorge），住址为温莎路（Windsor Road）奥克兰兹（Oaklands）。
-> 「兹托敝行一职员带上此函，其人今日下午恰因事进伦敦。
-> 「专此奉复，顺颂台祺
-> 「赫伯特·欣克斯顿（Herbert Hinckston）谨上
-> 「经理」
+> 兹托敝行一职员带上此函，其人今日下午恰因事进伦敦。
+> 专此奉复，顺颂台祺
+> 赫伯特·欣克斯顿（Herbert Hinckston）谨上
+> 经理」
 
 ===Original===
 French received this information with a feeling of delight which speedily changed to misgiving. At first sight what could be more valuable to his quest than the discovery of some of the stolen notes? And yet when he considered that these had been passed in by an army man residing in Reading, the doubt immediately insinuated itself that here also might be a promising clue which would lead to nothing. Obviously, if this Colonel FitzGeorge had indeed paid in the notes, it did not at all follow that he was the thief, or even that he had obtained them from the thief. Before they reached the bank in Reading they might have passed through a dozen hands.
@@ -1558,7 +1558,7 @@ He ran down through the great building, and hailing a taxi, was driven to the te
 
 他抄起一册《布拉德肖》。不错，当晚还来得及动身。8:10 有一班车从帕丁顿开出，9:00 之前便能把他送到雷丁。
 
-他一路疾行穿过那座大楼，扬手招呼了一辆出租车，直驱火车站。赶上车时离发车还富余一分钟；九点前不大一会儿，他已在雷丁大西部车站外，同一名字出租车司机搭上了话。
+他一路疾行穿过那座大楼，扬手招呼了一辆出租车，直驱火车站。赶上车时离发车还富余一分钟；九点前不大一会儿，他已在雷丁大西部车站外，同一名出租车司机搭上了话。
 
 ===Original===
 “Yessir,” the man assured him, “I know the ’ouse. Ten minutes’ drive out along the Windsor Road.”
@@ -1716,11 +1716,11 @@ Stowing the photograph and the note away in his pocketbook, French returned to t
 He disembarked at Calais, passed through the customs, and took his seat in the Lötschberg-Simplon express with true British disapproval of all that he saw. But later the excellent dinner served while the train ran through the pleasant country between Abbeville and Amiens brought him to a more acquiescent mood, and over a good cigar and a cup of such coffee as he had seldom before tasted, he complacently watched day fade into night. About half-past six o’clock next morning he followed the example of his countless British predecessors, and climbed down on the long platform at Bale to drink his morning coffee. Then again on through scenery of growing interest, past Bern to Spiez, where he found the Lake of Thun really had the incredible colouring he had so often scoffed at, but secretly admired, in the Swiss posters he had seen in London. Finally, after crawling round the loops on the side of the Frütigen valley, the train stopped at Kandesteg, and bag in hand he descended to the platform. A porter with the name “Bellevue” on his cap caught his eye, and a short drive brought him to the hotel.
 
 ===Chinese===
-这一着同样走了运。那人赶到时，菲茨乔治上校恰好正要动身来雷丁。他把弗伦奇的原条奉还，条上横添了一行遒劲的男子笔迹：「博塞茹尔。B. L. 菲茨乔治。」
+这一着同样走了运。那人赶到时，菲茨乔治上校恰好正要动身来雷丁。他把弗伦奇的原条奉还，条上横添了一行遒劲的男子笔迹：「博塞茹尔。B·L·菲茨乔治。」
 
 弗伦奇把照片和便条收进记事夹，返回伦敦，当天下午 2:00 便从维多利亚车站动身，第二度赴欧陆公干。先前他去法国和德国，瑞士却从未到过，正巴望着一睹那个国度几处奇绝的山岳风光。
 
-他在加来下了船，过了海关，在勒奇—辛普朗快车（Lötschberg-Simplon express）里落座，以地道的英国人做派，对沿途所见一概投以不满。可后来，火车穿行在阿布维尔（Abbeville）与亚眠（Amiens）之间的宜人乡野之间，车上一顿出色的晚餐把他劝得回心转意；就着一支好雪茄、一杯平生少尝的咖啡，他怡然看着白昼渐渐沉入夜色。次日清晨六点半前后，他步着无数英国前辈的后尘，在巴塞尔（Bale）长长的月台上跳下车去喝早晨的咖啡。再往前，景致越发耐看：过伯尔尼抵施皮茨，他发觉图恩湖果真泛着那种教人不敢置信的颜色——他在伦敦见过的瑞士招贴画上，曾几度对此撇嘴，心底里却暗暗艳羡。末了，火车绕着弗吕蒂根（Frütigen）谷侧的盘道兜转而下，停在坎德施泰格；他提着提包走下月台，一顶帽子缀着「贝尔维尤」字样的搬运工入了他的眼，短短一程车便把他送到了酒店。
+他在加来下了船，过了海关，在勒奇—辛普朗快车（Lötschberg-Simplon express）里落座，以地道的英国人做派，对沿途所见一概投以不满。可后来，火车穿行在阿布维尔（Abbeville）与亚眠（Amiens）之间的宜人乡野之间，车上一顿出色的晚餐把他劝得回心转意；就着一支好雪茄、一杯平生少尝的咖啡，他怡然看着白昼渐渐沉入夜色。次日清晨六点半前后，他步着无数英国前辈的后尘，在巴塞尔（Bale）长长的月台上跳下车去喝早晨的咖啡。再往前，景致越发耐看：过伯尔尼抵施皮茨，他发觉图恩湖果真泛着那种教人不敢置信的颜色——他在伦敦见过的瑞士招贴画上，曾几度对此撇嘴，心底里却暗暗艳羡。末了，火车绕着弗吕蒂根（Frütigen）谷侧的盘道兜转而下，停在坎德施泰格；他提着提包走下月台，一名帽子上缀着「贝尔维尤」字样的搬运工入了他的眼，短短一程车便把他送到了酒店。
 
 ===Original===
 After déjeuner he sought the manager, a suave functionary whose English accent was a trifle suggestive of New York. No, it was not the matter of his room. French regretted that on that occasion he could not remain overnight in the hotel﻿—he hoped he would soon be free to return and to do so﻿—but for the moment he was on business. He would take the manager into his confidence. He was a detective﻿ ﻿… in short, could the manager help him? That was the gentleman’s photograph.
@@ -1784,7 +1784,7 @@ For a moment he remained silent, considering what this discovery meant. It was n
 “You have recalled something to my mind, monsieur,” he announced. “That M. Harrison asked me to change notes for him. In fact, I remember the whole thing clearly. His bill came to between four and five hundred francs, and he paid with an English ten-pound note. With the exchange as it is at present, he should have had about 300 francs change. But I now remember he asked me at the same time to change a second ten-pound note. I did so, and gave him about 1,000 francs. So it is possible, I do not say certain, but it is possible.﻿ ﻿…” He shrugged his shoulders and threw out his hands, as if to indicate that Fate and not he was responsible for the possibility, and looked inquiringly at his visitor.
 
 ===Chinese===
-簿册又一次被搬了出来，弗伦奇看着看着，只觉旗开得胜。把经理指着的那行「J. Harrison, Huddersfield, England」（J. 哈里森，英国哈德斯菲尔德）同他从斯霍夫斯先生（Mr. Schoofs）处得来的范德肯普笔迹样本一加比对，分明出自同一只手。这么说，范德肯普就是他要拿的人！至此，此人的罪责再无可疑了。
+簿册又一次被搬了出来，弗伦奇看着看着，只觉旗开得胜。把经理指着的那行「J·哈里森，英国哈德斯菲尔德」（J. Harrison, Huddersfield, England）同他从斯霍夫斯先生（Mr. Schoofs）处得来的范德肯普笔迹样本一加比对，分明出自同一只手。这么说，范德肯普就是他要拿的人！至此，此人的罪责再无可疑了。
 
 他默然片刻，掂量着这一发现意味着什么。如今已昭然若揭：范德肯普化名哈里森，在案发第二天晌午时分抵达博塞茹尔酒店，盘桓一星期后，动身去了不明去处。但事情不止于此。经理猛地做了个满带戏味的姿势，示意他还有下文。
 
@@ -2104,9 +2104,9 @@ He took an envelope from his pocketbook and passed it across. It contained a not
 他从皮夹里取出一个信封，递了过去。里面的便函，同斯霍夫斯先生收到的那封伪造信几乎一模一样：打字打在商行较廉价的便笺纸上，用的是同一副铅字、同色的色带。拿放大镜一验，字母 *n* 和 *g* 上有同样的缺陷；签名显然出自伪造；纸背也有下笔过重压出的印痕。两封信显然出自同一人之手，而且都是在哈顿花园那台打字机上打的。便函写道：
 
 > 「亲爱的范德肯普——继我致斯霍夫斯先生的便函，关于你本月 26 日（星期三）上午来访一事：我要同你面谈的事务，已比我当初所想的更为紧急，因此不得不请你把会面的钟点提前，并在会面之后立即离开伦敦前往巴黎——不是斯德哥尔摩（Stockholm）。我将于本月 25 日（星期二）晚饭后回到办公处，请你于当晚 8:30 前来，届时我当面向你交代任务。这样你还能赶上当晚 9:30 经南安普敦和勒阿弗尔（Havre）开往巴黎的火车。
-> 「此事非同寻常地机密，务请你对行程的改变守口如瓶，则感激不尽。
-> 「你的忠实的
-> 「R. A. Duke」
+> 此事非同寻常地机密，务请你对行程的改变守口如瓶，则感激不尽。
+> 你的忠实的
+> R·A·杜克（R. A. Duke）」
 
 ===Original===
 Inspector French was keenly interested, but he recognised with exasperation how inconclusive the letter was as evidence. Either it had been sent to Vanderkemp as he stated, in which case he might be innocent, or the man had written it himself, in which case he certainly was guilty. It was true that in this instance an envelope was forthcoming which bore a London EC postmark and the correct date, but here again there was no proof that this was really the covering in which the letter had come. These points passed through the Inspector’s mind, but he banished them as matters to be thought out later, and turned once more to his companion.
@@ -2116,7 +2116,7 @@ Inspector French was keenly interested, but he recognised with exasperation how 
 “I carried out the instructions in the letter,” Vanderkemp resumed. “The change of hours necessitated my leaving Amsterdam by the night train on the 24th, and I spent the following day at my hotel in London, and in doing a matinee. At 8:30, with my luggage, I reached Hatton Garden. I found the outer office was in darkness, but a light shone out of the doorway of the inner office. Mr. Gething was there alone. He told me to come in and shut the door, and I did so, and sat down in the clients’ armchair. Mr. Gething was seated at Mr. Duke’s desk, which was open.”
 
 ===Chinese===
-弗伦奇探长大感兴趣，可他也恼火地意识到，这封信作为证据，丝毫得不出结论。要么它确如范德肯普所言是寄给他的——那么他可能有清白之身；要么便是此人亲手伪造——那么他必定有罪。不错，这一回倒附了信封，盖着伦敦 EC 区的邮戳，日期也对，可这同样证明不了，信当真是装在这只信封里寄来的。这些念头在探长脑子里过了一遍，但他把它们按下不表，留待日后细想，重新转向同伴。
+弗伦奇探长大感兴趣，可他也恼火地意识到，这封信作为证据，丝毫得不出结论。要么它确如范德肯普所言是寄给他的——那么他可能有清白之身；要么便是此人亲手伪造——那么他必定有罪。不错，这一回倒附了信封，盖着伦敦东中区（EC）的邮戳，日期也对，可这同样证明不了，信当真是装在这只信封里寄来的。这些念头在探长脑子里过了一遍，但他把它们按下不表，留待日后细想，重新转向同伴。
 
 「这封信我要留下了，你不介意吧。」他说。「请继续讲。」
 
@@ -2358,7 +2358,7 @@ Accordingly next morning he sent for Sergeant Nolan and explained his idea, and 
 
 起先他想把底细透给杜克先生，请他帮着设计个托词，好让自己进那幢宅子。可他随即明白，还是让老先生对计划一无所知为妙，免得他不留神惊动了那个潜藏的罪犯。
 
-也是为着同样的缘故——怕杜克先生探知风声——他认定这差事还是莫要亲自出马为上。不过此事他有人选：一个名叫帕特里克·诺兰（Patrick Nolan）的侦缉警士。此人颇有几分唐璜的本色，从女人口里套掏心窝子话的本事更是一绝。他若能同宅子里的女仆们搭上交情，不消多久，她们知道的事便会被他知道的干干净净。
+也是为着同样的缘故——怕杜克先生探知风声——他认定这差事还是莫要亲自出马为上。不过此事他有人选：一个名叫帕特里克·诺兰（Patrick Nolan）的侦缉警士。此人颇有几分唐璜的本色，从女人口里套掏心窝子话的本事更是一绝。他若能同宅子里的女仆们搭上交情，不消多久，她们知道的事便会被他知道得干干净净。
 
 于是第二天早上，他把诺兰警士唤来，交代了想法。诺兰在上司面前向来惜字如金，只应了一声「是，长官」，便退了出去。
 
@@ -2514,7 +2514,7 @@ French was anxious to keep secret the fact that he was looking into Miss Duke’
 ===Chinese===
 下一个礼拜一早上，诺兰警士交来报告。礼拜天下午他带着他那漂亮的目标泛舟河上，情报便是在那里到手的。
 
-杜克小姐和哈林顿先生是八点差一刻……不对——是八点差一点坐杜克先生的汽车走的。司机曼利对蕾切尔提起过，他的年轻女主人吩咐他不必等她，因为她料想杜克先生晚间晚些要用他，好从俱乐部接回家来。她十点来钟坐一辆出租汽车回来的，进门脚步匆匆，径自回了房。就蕾切尔所知，从那时起到第二天哈林顿先生登门为止，除了提问时已除开的那几桩，她没接待过来客，也没接到过字条或别的口信。
+杜克小姐和哈林顿先生是八点前不久坐杜克先生的汽车走的。司机曼利对蕾切尔提起过，他的年轻女主人吩咐他不必等她，因为她料想杜克先生晚间晚些要用他，好从俱乐部接回家来。她十点来钟坐一辆出租汽车回来的，进门脚步匆匆，径自回了房。就蕾切尔所知，从那时起到第二天哈林顿先生登门为止，除了提问时已除开的那几桩，她没接待过来客，也没接到过字条或别的口信。
 
 弗伦奇不愿让人知道他在查杜克小姐的行止，因此不愿为此事去盘问曼利。他从哈林顿那里已问到那家女子俱乐部的地址，心想在那边查访或许便能得着所需。于是一个钟头后，他已经站在沙德维尔（Shadwell）区一条窄街上——街两旁尽是灰扑扑、叫人丧气的房子——面对一座颇为破败的教会学校校舍。学校关着门，到隔壁一问却问出了门道：看门人住在 47 号。
 
@@ -2986,7 +2986,7 @@ French suddenly remembered that Harrington had entered the office during his vis
 
 「为了尽量不叫他上班迟到。」
 
-弗伦奇猛然想起，案发次日早晨他去商行的时候，哈林顿恰好进门，还为迟到向杜克先生（Mr. Duke）道了歉。当时他并未在意，此刻却记起，杜克先生同他谈起惨案时，说过自己已经听说了。从哪儿听来的？弗伦奇如今纳闷起来。仅是看了晨报，还是*从杜克小姐口中听来的*？抑或——这问题更逼人——他们两位头天晚上就都已经知道了？
+弗伦奇猛然想起，案发次日早晨他去商行的时候，哈林顿恰好进门，还为迟到向杜克先生（Mr. Duke）道了歉。当时他并未在意，此刻却记起，杜克先生同他谈起惨案时，哈林顿曾说自己已经听说了。从哪儿听来的？弗伦奇如今纳闷起来。仅是看了晨报，还是*从杜克小姐口中听来的*？抑或——这问题更逼人——他们两位头天晚上就都已经知道了？
 
 ===Original===
 Suddenly a possible theory flashed into his mind, and he sat for a few moments in silence, considering it. Suppose that on the stop near Hatton Garden, Harrington had mentioned that he wanted for some purpose to call at the office, or suppose Miss Duke had asked him to do so, and that he had left her for that purpose. Next morning at breakfast she hears from her father of the murder, and is at once panic stricken about Harrington. She sees that if he admits his visit he may be suspected of the crime, and she sends for him before he reaches the office in order to warn him. Or could it be that, knowing of this hypothetical visit, Miss Duke had herself suspected Harrington, and had sent for him at the earliest possible moment to hear his explanation? French was not satisfied with these suggestions, but he felt more than ever certain these two young people had conspired to hide vital information.
@@ -3050,7 +3050,7 @@ The senior partner was disengaged, and two minutes later French was ushered into
 
 ===Chinese===
 
-一刻钟后，登上科克斯珀街斯特雷克大厦（Straker House）的楼梯、走向威廉斯与戴维斯商行办公室的，已是一个焕然一新的弗伦奇。倦怠、消沉和那副苦苦盘算的倦容一扫而空，取而代之的又是旧日那股乐天的劲头、含笑的自信和轻快有弹性的步子。他推开一扇弹簧门，带着一副慈父般的和气，向一个矮小的办公室听差打听威廉斯先生在不在。
+一刻钟后，登上科克斯珀街斯特雷克大厦（Straker House）的楼梯、走向威廉斯与戴维斯商行办公室的，已是一个焕然一新的弗伦奇。倦怠、消沉和那副苦苦盘算的倦容一扫而空，取而代之的又是旧日那股乐天的劲头、含笑的自信和轻快有弹性的步子。他推开一扇弹簧门，带着长辈般的温和神气，向一个矮小的办公室听差打听威廉斯先生在不在。
 
 资深合伙人正得空，两分钟后，弗伦奇便被让进一间小而相当昏暗的办公室，里面坐着一位高个子男人，头发花白，修饰整洁，举止一丝不苟，还带着几分学究气。
 
@@ -3072,7 +3072,7 @@ The senior partner was disengaged, and two minutes later French was ushered into
 
 「她为什么不给她丈夫打个电报？」
 
-「我也这样问她。她解释说，她不愿让鲁特先生知道，因为他对赌博深恶痛绝，为她好赌的脾性，两口子已经拌过好几回嘴。事实上，直到她答应悔改，夫妻关系一直紧张得很，这一番招认，只怕轻而易举就闹出一场大决裂。这笔亏空她又不能推到失窃上头，因为数额太大，说她把这样一笔款子装在小公文箱里随身带着，是怎么也讲不通的。她说，宁可先借这笔钱，等写信吩咐她的经纪人变卖一些她本人名下的股票，再作道理。
+「我也这样问她。她解释说，她不愿让鲁特先生知道，因为他对赌博深恶痛绝，为她好赌的脾性，两口子已经拌过好几回嘴。事实上，直到她答应悔改，夫妻关系一直紧张得很，这一番招认，只怕轻而易举就闹出一场大决裂。这笔亏空她又不能推到失窃上头，因为数额太大，说她把这样一笔款子装在小公文箱里随身带着，是怎么也讲不通的。她说，宁可先借这笔钱，等写信吩咐她的经纪人变卖一些她本人名下的股票，再作道理。」
 
 ===Original===
 
@@ -3274,7 +3274,7 @@ Mr. Williams hesitated.
 
 ===Chinese===
 
-威廉斯先生忙不迭地应承下来。他已丢了那副淡漠精确的架子，像个多少被宠坏的孩子，连连追问追回款项的胜算能有几成。弗伦奇照例乐呵呵地宽慰作答；直到两人重新在威廉斯先生的私室里坐定，他才卸下那副慈父般的和气，重新变回苏格兰场那个精明干练的警官。
+威廉斯先生忙不迭地应承下来。他已丢了那副淡漠精确的架子，像个多少被宠坏的孩子，连连追问追回款项的胜算能有几成。弗伦奇照例乐呵呵地宽慰作答；直到两人重新在威廉斯先生的私室里坐定，他才卸下那副长辈般的温和神气，重新变回苏格兰场那个精明干练的警官。
 
 「首先，」他掏出记事本，开口道，「我要听听*您本人*对那位太太的描述。据我料想，她是位好看的女人，容貌举止都招人喜欢。您觉得是这样吗？」
 
@@ -3336,13 +3336,13 @@ French whistled thoughtfully.
 他从文件夹里抽出一张纸递过来。纸头印着「J·T·达什福德公司（J. T. Dashford & Co.）私家侦探事务所」，内容如下：
 
 > 「敬启者：
-> **「昌西·S·鲁特夫人。」**
-> 「昨日垂询敬悉。兹奉告：我等已就此事电询我方驻匹兹堡代理人，接获复电如下：
-> 「『昌西·S·鲁特，本地钢铁公司合伙人，富有。妻貌美，中等身材，深色头发，面色苍白，鹅蛋脸，小口，举止明快可亲。已乘*奥林匹克号*赴欧。家中安好。』
-> 「谨此奉达，尚祈合用。
-> 「敬上，
-> 「J·T·达什福德公司，
-> 「M.S.」
+> **昌西·S·鲁特夫人**
+> 昨日垂询敬悉。兹奉告：我等已就此事电询我方驻匹兹堡代理人，接获复电如下：
+> 『昌西·S·鲁特，本地钢铁公司合伙人，富有。妻貌美，中等身材，深色头发，面色苍白，鹅蛋脸，小口，举止明快可亲。已乘*奥林匹克号*赴欧。家中安好。』
+> 谨此奉达，尚祈合用。
+> 敬上，
+> J·T·达什福德公司
+> M·S·（M.S.）」
 
 弗伦奇若有所思地打了个呼哨。
 
@@ -3472,7 +3472,7 @@ After fruitlessly interrogating several other of the hotel servants, French retr
 
 「我想起她来了！」她喊道。「全亏您那句话把我勾起来的。对，您问的那个早上她没吃早餐，因为她头天夜里就动身走了。前后情形我如今全想起来了。她是那天夜里——」她瞥了一眼登记簿——「24 号——挺晚——我估摸着是在七点到八点之间——进来的，开口要一套房间，一住三四个星期。她黑头发，脸色苍白，一开口满是美国腔。我给她安排了 137 号，她说晚餐要送到房里去用。过了两个晚上，将近八点的光景，她回到账房，说收到巴黎来的急电，当夜就得动身过去。她指望一个星期左右就回来，但不愿把房间继续留下，因为自己的行程拿不准。我开了账单，而教我把这事记起来的，是照店里的规矩，那一夜的房钱我不得不照收。她倒毫不在意——换了有些客人遇上这种事，往往还要计较。她随即便走了，打那以后我再没见过她。」
 
-这位漂亮的女职员能说的就这么多，弗伦奇接着求见案发那晚伺候 137 号的客房女侍。
+这位漂亮的女职员能说的就这么多，弗伦奇接着求见那晚伺候 137 号的客房女侍。
 
 从这个女人嘴里，他起初一无所获。整整一刻钟，他的启发毫无成效；随后恰如方才对女职员那样，一句凑巧的话透进一线亮光。问到她可记得见过贴着*奥林匹克号*标签、写着鲁特夫人名姓的行李，她忽然承认记得。她是因为「鲁特」这个姓才留了意的——那阵子她正在报上读到一位同姓的美国名人，心里便纳闷这行李的主人是不是那家的亲戚。那几件行李她记得清清楚楚：两口崭新的大号美式衣箱，轮船行李标签上印着「某某·鲁特夫人」一类的字样。对，她记得是个「昌西」，反正差不离的这么个名字，一个古里古怪的洋名字，只有美国人才会起。只是行李虽记得真切，那位夫人本人是什么模样，客房女侍却怎么也想不起来了。
 
@@ -3540,7 +3540,7 @@ It looked as if the manager was right. The first of the three vehicles to Victor
 French, having thanked the manager, returned to the cab rank. As he walked down it glancing at the drivers, a taxi drove up and took its place at the tail of the line. Its driver answered the description, and when he had switched off his engine and seemed at liberty, French accosted him and explained his business.
 
 ===Chinese===
-从递到经理手里的那张表格上看，案发当晚 7 点 40 分到 8 点 10 分之间，离开萨伏伊的出租车竟有 28 辆之多。其中 20 辆去的是各家戏院。余下的 8 辆里，两辆去了尤斯顿，一辆去国王十字车站，一辆去汉普斯特德，一辆去肯辛顿（Kensington），三辆去维多利亚。
+从递到经理手里的那张表格上看，当晚 7 点 40 分到 8 点 10 分之间，离开萨伏伊的出租车竟有 28 辆之多。其中 20 辆去的是各家戏院。余下的 8 辆里，两辆去了尤斯顿，一辆去国王十字车站，一辆去汉普斯特德，一辆去肯辛顿（Kensington），三辆去维多利亚。
 
 「您瞧。」经理指着开往维多利亚的第二辆说。「看『附加』一栏：『行李两件』。这正是您要的。」
 
@@ -3836,7 +3836,7 @@ On the morning following his conversation with the stout representative of the i
 When he had made his usual report at the Yard, he took out the cheques and made a note of the places to be visited. The first two were in Piccadilly, and he began his quest by taking a bus thither.
 
 ===Chinese===
-弗伦奇（French）探长那股乐呵呵的自信，从来没有像他心中对近在眼前的行动方针再无半点疑虑时那样显露无遗。每当有件事情明摆着非办不可，他总是说干就干，径直去办，不畏难，也不嫌烦，只要能把任务善始善终地办成就好。唯有自己也看不清理路时，他才会情绪低落，而且那时他会变得像头害了头痛的熊一样蛮横乖戾，下属们便都在各自公务许可的范围内，离他越远越好。
+弗伦奇探长那股乐呵呵的自信，从来没有像他心中对近在眼前的行动方针再无半点疑虑时那样显露无遗。每当有件事情明摆着非办不可，他总是说干就干，径直去办，不畏难，也不嫌烦，只要能把任务善始善终地办成就好。唯有自己也看不清理路时，他才会情绪低落，而且那时他会变得像头害了头痛的熊一样蛮横乖戾，下属们便都在各自公务许可的范围内，离他越远越好。
 
 与那家调查事务所的胖代表谈过话后的第二天早晨，他兴致极高，这表明他不仅当天的计划已然安排妥帖，而且对这些计划的绝妙之处没有一丝疑虑萦怀。他决定先去拜访那几位收过X太太支票的珠宝商；之后，倘若这几趟走访没能透露出新的突破口，他就到白星公司办事处继续查证。到那个时候，匹兹堡的复电也该到了。
 
@@ -3854,7 +3854,7 @@ Was it not probable that this purchase of costly but commonplace articles of jew
 
 整桩事情让弗伦奇大惑不解，可在一杯咖啡的刺激之下，一个说得通的解释闪进了他的脑海。
 
-在六家不同的铺子里购进这些贵重却寻常的珠宝，会不会正是把杜克（Duke）先生那十六颗钻石变换成现钱的计划中的一环？他反复思量，觉得那计划的全貌已隐约可辨。首先，借着先前的一次造访，威廉斯（Williams）先生和赫斯特（Hurst）先生的心里已为后来的事做好铺垫。那头一回登门绝无可能惹来怀疑，因为拜访之时盗窃案尚未发生。此刻弗伦奇又看出，若不是店员奥查德（Orchard）碰巧去了那间办公室，到第二次登门时，这两位先生本来会对失窃一事毫无所闻——站在罪犯的立场看，这一手着实漂亮。不过，无论如何，X太太凭着一番虚张声势闯过了关，用她手里的钻石——确切地说是杜克先生的钻石——换来了威廉斯先生的支票。但她显然不敢把支票整个儿兑现，弗伦奇明白她的用意：开户并存入 1,500 英镑乃是一步精明的棋，为的是避免把 3,000 英镑尽数兑成小面额钞票可能引起的猜疑。但这道保险也给她留下一桩必须解决的事：想个法子把存款取现。而这法子，弗伦奇就在购买珠宝这件事里看出来了。*难道她不会把刚买到手的东西转手卖掉吗？*只要办得到，整整 3,000 英镑便都化作了无从追查的钞票。
+在六家不同的铺子里购进这些贵重却寻常的珠宝，会不会正是把杜克先生那十六颗钻石变换成现钱的计划中的一环？他反复思量，觉得那计划的全貌已隐约可辨。首先，借着先前的一次造访，威廉斯先生和赫斯特先生（Mr. Hurst）的心里已为后来的事做好铺垫。那头一回登门绝无可能惹来怀疑，因为拜访之时盗窃案尚未发生。此刻弗伦奇又看出，若不是店员奥查德（Orchard）碰巧去了那间办公室，到第二次登门时，这两位先生本来会对失窃一事毫无所闻——站在罪犯的立场看，这一手着实漂亮。不过，无论如何，X太太凭着一番虚张声势闯过了关，用她手里的钻石——确切地说是杜克先生的钻石——换来了威廉斯先生的支票。但她显然不敢把支票整个儿兑现，弗伦奇明白她的用意：开户并存入 1,500 英镑乃是一步精明的棋，为的是避免把 3,000 英镑尽数兑成小面额钞票可能引起的猜疑。但这道保险也给她留下一桩必须解决的事：想个法子把存款取现。而这法子，弗伦奇就在购买珠宝这件事里看出来了。*难道她不会把刚买到手的东西转手卖掉吗？*只要办得到，整整 3,000 英镑便都化作了无从追查的钞票。
 
 ===Original===
 Of course there would be a loss at every step of the operation. There was first of all a loss in disposing of the jewels. Mr. Stronge had valued them at £3,300, and she had received only £3,000 from Mr. Williams. She would lose even more heavily if she really had sold the jewellery she bought in Piccadilly and Regent Street, and she had lost a small deposit which she had left in her bank. But in spite of this, her scheme was well worth while. By it she would obtain perhaps seventy to eighty percent of the value of the stones, whereas, if she had dealt with one of the recognised fences she would not have received more than from fifteen to twenty percent. Moreover, her plan was safe. Up to the present she had succeeded in concealing her identity, but application to a fence would have left her either in his power to blackmail, or in that of the intermediary she employed to reach him. No, the plan was clear enough and good enough, too, and in spite of all French’s optimism there remained at the back of his mind the sinking fear that she might yet pull it off.
@@ -3864,7 +3864,7 @@ But if this theory were true, it followed that if he could trace these sales he 
 He went back to the six jewellers, and obtained a detailed description of the articles bought. Then he returned to the Yard, and with the help of a directory and his knowledge of the City, drew up a list of dealers who might be expected to handle such business. Half a dozen plainclothes men were then impressed into the service, with orders to call on these persons and find out if any of the articles in question had fallen into their hands.
 
 ===Chinese===
-当然，这套运作每走一步都免不了折损。头一步出手钻石就是一亏：斯特朗（Stronge）先生给它们的估价是 3,300 英镑，而她从威廉斯先生手里只拿到 3,000 英镑。倘若她果真把在皮卡迪利和摄政街买下的首饰卖了出去，亏得还要更狠，此外她还搭上了留在银行里的那一小笔存款。但尽管如此，这套方案仍旧大合算。照此办理，她大约能到手钻石价值的七到八成；反之，她若是找了行内公认的销赃贩子，拿到手的绝不会超过一成五到两成。何况她的法子稳妥。到目前为止，她一直成功地藏住了自己的身份；可一旦求助销赃贩子，她就等于把柄在人手里，任其敲诈，或是落在替她牵线的中间人手里。不，这套计划够清楚，也够高明；而且尽管弗伦奇满心乐观，他心底深处始终沉着一层挥之不去的恐惧：她说不定终究会得手。
+当然，这套运作每走一步都免不了折损。头一步出手钻石就是一亏：斯特朗先生给它们的估价是 3,300 英镑，而她从威廉斯先生手里只拿到 3,000 英镑。倘若她果真把在皮卡迪利和摄政街买下的首饰卖了出去，亏得还要更狠，此外她还搭上了留在银行里的那一小笔存款。但尽管如此，这套方案仍旧大合算。照此办理，她大约能到手钻石价值的七到八成；反之，她若是找了行内公认的销赃贩子，拿到手的绝不会超过一成五到两成。何况她的法子稳妥。到目前为止，她一直成功地藏住了自己的身份；可一旦求助销赃贩子，她就等于把柄在人手里，任其敲诈，或是落在替她牵线的中间人手里。不，这套计划够清楚，也够高明；而且尽管弗伦奇满心乐观，他心底深处始终沉着一层挥之不去的恐惧：她说不定终究会得手。
 
 但倘若这个推测属实，那么只要他能追查到那些转卖的买卖，他就又得到了一处或几处新的出发点，可以重新展开对那个行踪飘忽的X太太的追索。因此，他的下一个问题便是：X太太把那些小件首饰卖掉了吗？倘若卖了，他追查得到那些交易吗？
 
@@ -3882,7 +3882,7 @@ Mürren? That was in Switzerland, wasn’t it? He sent for an atlas and a Contin
 
 > 「昌西·S·鲁特夫人，米伦贝勒加德酒店，住至月底。」
 
-米伦？那是在瑞士吧？他叫人取来一册地图集和一本欧陆版《布拉德肖》列车时刻表，查了起来。不错，是在瑞士；而且离他先前到过的地方不远——经过那片色彩奇丽得惊人的湖，图恩湖，再到因特拉肯和久负盛名的伯尔尼高地，这些地方他早就想去了。他把要见鲁特（Root）夫人的理由又在心里掂量了一遍，颇有几分按捺不住；待确认无误，便去了上司的办公室。那位大人物听了深以为然，于是弗伦奇喜滋滋地去做动身准备，次日晚上便启程。
+米伦？那是在瑞士吧？他叫人取来一册地图集和一本欧陆版《布拉德肖》列车时刻表，查了起来。不错，是在瑞士；而且离他先前到过的地方不远——经过那片色彩奇丽得惊人的湖，图恩湖，再到因特拉肯和久负盛名的伯尔尼高地，这些地方他早就想去了。他把要见鲁特夫人的理由又在心里掂量了一遍，颇有几分按捺不住；待确认无误，便去了上司的办公室。那位大人物听了深以为然，于是弗伦奇喜滋滋地去做动身准备，次日晚上便启程。
 
 ===Original===
 On his way to the Yard next morning, he called at the White Star offices and got a copy of the *Olympic*’s passenger list of the trip in question. The ship, they told him, was in New York, but would be sailing in another three days. She would therefore be due in Southampton on the following Wednesday week.
@@ -4038,7 +4038,7 @@ There were two dozen or more photographs of groups of passengers, taken on board
 
 照片有二十几张，都是在这艘邮船上拍摄的乘客群像。鲁特夫人有条不紊、一丝不苟地逐张过目，每指到一个人，便把她所知道的情况对探长复述一遍。
 
-「杰尔夫斯（Jelfs）夫人——我看她不成——太胖。这位小姐——这位小姐——这位年轻女士的名字我怎么也想不起来了。不过反正她个子太高，比我高出半个头。下一位是海黛·斯匡斯（Haidee Squance），联合石油公司老斯匡斯的女儿，打我记事起就认得她。再这位是——咦，这位是谁来着？想起来了；一个姓丁斯莫尔（Dinsmore）的小姑娘：我记得是爱尔兰人。她也不成——那双眼睛浅蓝得我平生仅见。下一位是珀斯（Purce）夫人。」如此这般，照壁炉台上的电钟计，足足讲了二十五分钟。
+「杰尔夫斯夫人（Mrs. Jelfs）——我看她不成——太胖。这位小姐——这位小姐——这位年轻女士的名字我怎么也想不起来了。不过反正她个子太高，比我高出半个头。下一位是海黛·斯匡斯（Haidee Squance），联合石油公司老斯匡斯的女儿，打我记事起就认得她。再这位是——咦，这位是谁来着？想起来了；一个姓丁斯莫尔（Dinsmore）的小姑娘：我记得是爱尔兰人。她也不成——那双眼睛浅蓝得我平生仅见。下一位是珀斯夫人（Mrs. Purce）。」如此这般，照壁炉台上的电钟计，足足讲了二十五分钟。
 
 ===Original===
 French was highly delighted with the efficient way in which his hostess had tackled the job, but when all was said and done the result was disappointingly small. Eight persons in the photographs had been marked as possibles, of whom Mrs. Root remembered the names of five. Of these five, one, a Mrs. Ward, whom Mrs. Root had met for the first time on board, seemed the most likely for several reasons. She was about Mrs. Root’s height, though stouter, had, Mrs. Root believed, light brown eyes, and had been friendly, and, Mrs. Root now remembered, just a trifle inquisitive. But she was ruled out by her nationality. That she really was English, as she claimed, Mrs. Root had no doubt whatever. French showed her the cheques, but she could not recall ever having seen the handwriting in which they were filled out.
@@ -4048,7 +4048,7 @@ But she did give him one hint that he felt might prove valuable. She said that t
 Mrs. Root was extremely interested in the whole affair, and begged the Inspector to keep her posted as to developments. This he promised to do, as he took his leave.
 
 ===Chinese===
-弗伦奇对女主人办这桩差事的干净利落大为赞赏，可到头来，结果却小得叫人失望。照片上有八个人被标为有可能，其中鲁特夫人记得名字的有五位。这五位当中，有一位沃德（Ward）夫人——鲁特夫人是在船上头一回认识她的——出于几条理由，显得最有可能。她身高与鲁特夫人相仿，只是更丰满些；鲁特夫人记得，她的眼睛该是浅褐色；她对人和气，而且——鲁特夫人此刻想起来——还有几分好打听。可她的国籍把她排除在外。她自称英国人，这一点鲁特夫人毫无怀疑。弗伦奇把支票拿给她看，她却想不起见过填写支票的那笔字迹。
+弗伦奇对女主人办这桩差事的干净利落大为赞赏，可到头来，结果却小得叫人失望。照片上有八个人被标为有可能，其中鲁特夫人记得名字的有五位。这五位当中，有一位沃德夫人——鲁特夫人是在船上头一回认识她的——出于几条理由，显得最有可能。她身高与鲁特夫人相仿，只是更丰满些；鲁特夫人记得，她的眼睛该是浅褐色；她对人和气，而且——鲁特夫人此刻想起来——还有几分好打听。可她的国籍把她排除在外。她自称英国人，这一点鲁特夫人毫无怀疑。弗伦奇把支票拿给她看，她却想不起见过填写支票的那笔字迹。
 
 不过她到底给了他一条提示，他觉得说不定很有价值。她说，照应她客舱的那名女乘务员是个格外机敏、格外留心的女人。这个女人对她本人和同船旅客知根知底，好几次让鲁特夫人大吃一惊。她倒也没有明说她是在刺探，只是觉得，比起弗伦奇能找到的任何旁人来，这个女人更有可能答上他的问话。她的名字鲁特夫人不记得了，只记得她模样相当惹眼：黑眼睛，一张年轻的脸，一头纯白的头发，要认出她来毫不费事。
 
@@ -4090,7 +4090,7 @@ He spent his afternoon in driving round the shops and agents with whom the elusi
 All this testimony was very unsatisfactory to French, but he thought the balance of probability was in favour of Mrs. Ward being the woman he sought, and more hopeful than he had been for some time, he travelled down to Southampton on the Wednesday evening, so as to be there for the arrival of the *Olympic* on the following day.
 
 ===Chinese===
-弗伦奇接着走访了伦敦郡银行设在皮卡迪利的分行，会见了斯卡利特（Scarlett）先生和职员普伦蒂厄斯（Plenteous）。两位先生都迟疑地挑出沃德夫人的照片，说像他们那位神秘的客户，但谁也不相信就是她本人。同威廉斯先生的情形一样，经理觉得这位女士的容貌眼熟，却又确信自己从来没有见过她。到这一步，弗伦奇也只好满足于此了。
+弗伦奇接着走访了伦敦郡银行设在皮卡迪利的分行，会见了斯卡利特先生和职员普伦蒂厄斯。两位先生都迟疑地挑出沃德夫人的照片，说像他们那位神秘的客户，但谁也不相信就是她本人。同威廉斯先生的情形一样，经理觉得这位女士的容貌眼熟，却又确信自己从来没有见过她。到这一步，弗伦奇也只好满足于此了。
 
 他花了一下午坐车跑遍那位行踪飘忽的X太太打过交道的各家店铺和代理商。接待过她的十一名店员中，七位觉得她像沃德夫人，四位想不起她的长相。
 
@@ -4553,9 +4553,9 @@ But his quest turned out to be even simpler than he had dared to hope. The super
 “No,” she said, “I don’t know anyone like that, but if she’s left the stage some time I wouldn’t; I’ve only been here about two years. And I don’t know anyone who could help you; this place has not been open very long. But I’ll tell you,” she went on, brightening up. “Mr. Rohmer is inside. If anyone in London would know, he should. If you catch him coming out you could ask him.”
 
 ===Chinese===
-每当弗伦奇太太用大福尔摩斯那位搭档的名字称呼丈夫，其中便有两层意思：其一，她进入了丈夫常说的那种『来了劲儿』的状态；其二，她正自觉得意，自觉高他一筹——她看出了什么他漏掉的东西，或者自以为看出了。因此每逢谈话到了这一步，他总是满心欢喜，相信就要有点管用的东西冒出头来。
+每当弗伦奇太太用大福尔摩斯那位搭档的名字称呼丈夫，其中便有两层意思：其一，她进入了丈夫常说的那种「来了劲儿」的状态；其二，她正自觉得意，自觉高他一筹——她看出了什么他漏掉的东西，或者自以为看出了。因此每逢谈话到了这一步，他总是满心欢喜，相信就要有点管用的东西冒出头来。
 不过这一回，她话音刚落，他便抓住了她的意思。可不是么！他怎么鬼迷了心窍，竟把这层给漏了过去？那女人是个演员，是从前在伦敦登过台的女演员！这么一来，事情就全解释得通了。果真如此，他很快就能寻着她。演员俱乐部的秘书和听差、剧团经纪人、后台门房、社交报纸的编辑——认得她的人几十上百，要打听她的姓名和来历，还不是易如反掌。
-他跳起身来吻了吻妻子。「天哪，埃米莉！你真是个了不起的奇人！」他热切地喊道。而她依旧安安静静打着毛线，想拿一句『老糊涂犯傻』之类的老生常谈，把心中对他的情意和倾慕掩藏过去，却掩藏得并不成功。
+他跳起身来吻了吻妻子。「天哪，埃米莉！你真是个了不起的奇人！」他热切地喊道。而她依旧安安静静打着毛线，想拿一句「老糊涂犯傻」之类的老生常谈，把心中对他的情意和倾慕掩藏过去，却掩藏得并不成功。
 第二天早晨，弗伦奇揣着一份全新而又万分合意的行动计划，精神抖擞地出了门。他已开好一张剧团经纪行的单子，打算先挨家去问；倘若到那时好运还未照面，他就跑遍各家剧院，找后台门房搭话；最后再去拜访上了年纪的演员兼经理和各位制作人，以及任何他觉得能供给消息的人。
 不料这一趟寻找，比他敢于指望的还要省事。他登门的前三家经纪行里，几位眼高于顶的年轻小姐对着照片摇了摇她们俏丽的脑袋，都没能给他的难题投进半点光亮。可到了第四家，那位姑娘提的一条建议，听得弗伦奇心头一跳。
 「不认识。」她说。「像这模样的一个人我也不认得，不过她要是一早就离开了舞台，我自然认不得——我到这儿满打满算才两年。能帮你忙的人我也不认识，这爿店开了没多日子。不过嘛，」她接着往下说，来了精神，「罗默先生就在里头。全伦敦要有人认得，那就数得上他。你要是赶巧碰上他出来，倒可以问一问。」
@@ -4859,14 +4859,12 @@ Next morning the report came from Holland, together with Miss Duke’s letter. T
 > “The suitcase was found to contain articles of toilet and clothing suitable for an absence of three or four days, but nothing to throw any further light on the tragedy. We are sending it to you for transmission to Miss Duke, to whom presumably it belongs.”
 
 ===Chinese===
-次日早晨，报告从荷兰（Holland）寄到，杜克小姐的信也随之而来。前者是一份长文，把惨剧的细节交代得十分周详。其中要点如下：
-
 > 「今日 7 点 21 分，接荷兰角哈里奇航线码头办事处电话，称有一名乘客在渡海途中失踪，情形指向自杀。已派范比恩探长（Inspector Van Bien）前往查究，其所获情报如下：
-> 「泊码头前片刻，侍者们照例逐间特等舱（stateroom）唤请乘客起身。左舷 N 号舱——一间单人铺位的舱房——无人应门，当值侍者约翰·威尔逊（John Wilson）第二次叩门后，推门张望。舱内空无一人，却留有住过人的痕迹：床上有人躺过，虽并未睡过；一只大手提箱搁在地板上，男人的种种盥洗什物散置各处。侍者记得那位旅客是位白发老先生，心想他许是在甲板上，便走了过去。约莫半小时后他又去看，情形依旧。到船靠稳之前他一直不得空，待乘客们纷纷下船，他再回那间特等舱，所见仍是一般无二。他渐渐着慌，便把这事报了男侍领班（chief steward）。领班随威尔逊同到 N 号舱，两人搜检一番，在盥洗池上方小木架的玻璃杯后头，发现支着半张纸和一个信封。前者上的字样是：
-> 「那封信写明寄『伦敦汉普斯特德雪松居，杜克小姐』收。便条与信现一并随函附上。
-> 「本航线船票按如下办法办理：旅客离船登岸时不加查验，否则在舷梯口势必耽搁过久。旅客上船后到男侍领班办事处缴验船票——或收回、或打孔——领取铺位号和一张登岸票（landing ticket）。登岸票在旅客下船时收回，以此核验人人皆已付过船资。当日共发出登岸票 187 张，只收回 186 张，可见有一名在哈里奇上船的旅客，未在荷兰角下船。
-> 「全船搜检一无所获，夜间也无人见过他走过通道或出现在甲板上。男侍领班记起他领取铺位时的情形——那铺位是预先订下的——并记得当时就留意到，这位老先生神思恍惚，似有一股强自压住的激动。
-> 「手提箱内装有盥洗用具和衣物，合乎出门三四天的用度，此外再无可资进一步查明此案之物。现将其寄上，请转交杜克小姐——此物想必本属她名下。」
+> 泊码头前片刻，侍者们照例逐间特等舱（stateroom）唤请乘客起身。左舷 N 号舱——一间单人铺位的舱房——无人应门，当值侍者约翰·威尔逊（John Wilson）第二次叩门后，推门张望。舱内空无一人，却留有住过人的痕迹：床上有人躺过，虽并未睡过；一只大手提箱搁在地板上，男人的种种盥洗什物散置各处。侍者记得那位旅客是位白发老先生，心想他许是在甲板上，便走了过去。约莫半小时后他又去看，情形依旧。到船靠稳之前他一直不得空，待乘客们纷纷下船，他再回那间特等舱，所见仍是一般无二。他渐渐着慌，便把这事报了男侍领班（chief steward）。领班随威尔逊同到 N 号舱，两人搜检一番，在盥洗池上方小木架的玻璃杯后头，发现支着半张纸和一个信封。前者上的字样是：
+> 那封信写明寄『伦敦汉普斯特德雪松居，杜克小姐』收。便条与信现一并随函附上。
+> 本航线船票按如下办法办理：旅客离船登岸时不加查验，否则在舷梯口势必耽搁过久。旅客上船后到男侍领班办事处缴验船票——或收回、或打孔——领取铺位号和一张登岸票（landing ticket）。登岸票在旅客下船时收回，以此核验人人皆已付过船资。当日共发出登岸票 187 张，只收回 186 张，可见有一名在哈里奇上船的旅客，未在荷兰角下船。
+> 全船搜检一无所获，夜间也无人见过他走过通道或出现在甲板上。男侍领班记起他领取铺位时的情形——那铺位是预先订下的——并记得当时就留意到，这位老先生神思恍惚，似有一股强自压住的激动。
+> 手提箱内装有盥洗用具和衣物，合乎出门三四天的用度，此外再无可资进一步查明此案之物。现将其寄上，请转交杜克小姐——此物想必本属她名下。」
 
 ===Original===
 When Inspector French had read the report he turned his attention to the letter. The envelope was square and of good quality paper, and the address was in Mr. Duke’s handwriting. French sat turning it over. He wondered. ... He would rather not, but on second thoughts he believed he ought. ... There might be something that would give him a hint. ...
@@ -4886,9 +4884,9 @@ He took a Gillette razor blade from his drawer, and inserting it beneath the gum
 
 ===Chinese===
 > 「我最亲爱的西尔维娅：
-> 「你收到这封信时，已经知道我要做什么了。亲爱的，我不想为自己辩白；按说我该拿出勇气，抗争到底。可横在我眼前的破产与羞辱，我实在受不了。其实早在遭劫之前，生意就已不甚顺手。你是知道的，那场战争对我这一行的打击，比谁都狠。如今就算保险公司肯赔，我也脱不了身，还得欠下好几千的债。西尔维娅，别把我看得太不堪，可我实在没法面对。地位、朋友、家宅，一切都将失去——又是在我这个年纪。我实在受不了。
-> 「而最要紧的是，我不忍拖你一同下水。如今你可从这重累中解脱了。你母亲的遗孀产（jointure）动不得，那是她的——也是你的。她的各项开销由你照料付清，余下的便归你。宅子自然保不住，可你度日的钱是够的。你会嫁人，我盼着就在早晚之间。记住，把你早日嫁给意中人，是我最后的心愿、最后的嘱托。我们父女虽说未必事事投契，你对我始终是个好女儿。
-> 「亲爱的西尔维娅，尽量别把这事太放在心上。我去面对那个未来——倘若当真有——心中并无惶惑。我走的这条路也许是懦夫的路，却是对我们所有人都最省事、最好的路。
+> 你收到这封信时，已经知道我要做什么了。亲爱的，我不想为自己辩白；按说我该拿出勇气，抗争到底。可横在我眼前的破产与羞辱，我实在受不了。其实早在遭劫之前，生意就已不甚顺手。你是知道的，那场战争对我这一行的打击，比谁都狠。如今就算保险公司肯赔，我也脱不了身，还得欠下好几千的债。西尔维娅，别把我看得太不堪，可我实在没法面对。地位、朋友、家宅，一切都将失去——又是在我这个年纪。我实在受不了。
+> 而最要紧的是，我不忍拖你一同下水。如今你可从这重累中解脱了。你母亲的遗孀产（jointure）动不得，那是她的——也是你的。她的各项开销由你照料付清，余下的便归你。宅子自然保不住，可你度日的钱是够的。你会嫁人，我盼着就在早晚之间。记住，把你早日嫁给意中人，是我最后的心愿、最后的嘱托。我们父女虽说未必事事投契，你对我始终是个好女儿。
+> 亲爱的西尔维娅，尽量别把这事太放在心上。我去面对那个未来——倘若当真有——心中并无惶惑。我走的这条路也许是懦夫的路，却是对我们所有人都最省事、最好的路。
 
 ===Original===
 > “Goodbye, my dearest girl, and if there be a God, may He bless you.
@@ -4900,9 +4898,9 @@ Inspector French had a slight feeling of shame as he refolded this unhappy epist
 Miss Duke and Harrington were anxiously awaiting him, and he handed the former both the report and the letter, saying he would wait if she cared to read them in another room. She remained calm and collected, but the pallor of her face and dark rings beneath her eyes indicated the tension under which she was labouring. She withdrew with a word of apology, Harrington accompanying her, and French sat thinking, wondering if a direct question, unexpectedly sprung upon them, might surprise one or other into some unguarded admission which would give him a hint of the secret which he believed they held.
 
 ===Chinese===
-> 「再见了，我最亲爱的孩子，倘若世上当有上帝，愿他赐福于你。
-> 「你挚爱的父亲
-> 「R.A.杜克」
+> 再见了，我最亲爱的孩子，倘若世上当有上帝，愿他赐福于你。
+> 你挚爱的父亲
+> R·A·杜克」
 
 弗伦奇探长重新折好这封不幸的信，心里微微有些惭愧，手上麻利地、机械地给信封封盖重新上胶粘牢。信里竟没有一点于他有用的消息，他好生失望，叹了口气，动身把消息送往汉普斯特德。
 
@@ -5038,17 +5036,17 @@ French half rose, then sank back into his seat.
 “Ask him if it’s urgent,” he called after the retreating girl, partly from genuine curiosity, and partly to preserve the fiction that he was master of his own movements in his own house.
 
 ===Chinese===
-弗伦奇探长平日发得最勤的一句牢骚，就是干他这一行的人永远没有下了班的时候。他也许劳碌了一整天回到家，一心盼着抽一斗烟、读一本书，消磨一个悠长慵懒的惬意夜晚，可晚饭还没吃罢，总部那边一起变故便可能搅翻他的全盘打算，立刻把他拖出门去，同糟蹋本国法律的敌人开战。八小时工作日制、高价加班费、“随叫随到”津贴、下乡出差补贴……这些都轮不到他享受。他名下分得的只有一样：把差事办成；不然就自担后果——轻则升迁无望，重则连眼下的位子也保不住。
+弗伦奇探长平日发得最勤的一句牢骚，就是干他这一行的人永远没有下了班的时候。他也许劳碌了一整天回到家，一心盼着抽一斗烟、读一本书，消磨一个悠长慵懒的惬意夜晚，可晚饭还没吃罢，总部那边一起变故便可能搅翻他的全盘打算，立刻把他拖出门去，同糟蹋本国法律的敌人开战。八小时工作日制、高价加班费、「随叫随到」津贴、下乡出差补贴……这些都轮不到他享受。他名下分得的只有一样：把差事办成；不然就自担后果——轻则升迁无望，重则连眼下的位子也保不住。
 
-“抓了人也没人领你的情，”他总要这样抱怨，“可你要是失一回手，不出一个钟头就有人来训你。”不过他说这话时眼里总含着笑意。他的朋友们大多心里有数：弗伦奇探长先生这份差事实在是一桩极其划算的美缺，况且上峰已经属意于他，不久便要委以更重大、也更实惠的职责。
+「抓了人也没人领你的情，」他总要这样抱怨，「可你要是失一回手，不出一个钟头就有人来训你。」不过他说这话时眼里总含着笑意。他的朋友们大多心里有数：弗伦奇探长先生这份差事实在是一桩极其划算的美缺，况且上峰已经属意于他，不久便要委以更重大、也更实惠的职责。
 
 然而这天傍晚，他的牢骚即便说不上名正言顺，至少也得到了印证。他刚坐下要用饭，门铃便响了，随后有人来报，考德威尔巡警（Constable Caldwell）想同他说话。
 
-“让他等着，”不等丈夫开口，弗伦奇太太先发了话，“领他到客厅去坐，伊莱扎（Eliza），再给他一张晚报。”
+「让他等着，」不等丈夫开口，弗伦奇太太先发了话，「领他到客厅去坐，伊莱扎（Eliza），再给他一张晚报。」
 
 弗伦奇半欠起身，随即又坐了回去。
 
-“问问他事情急不急，”他朝走出去的姑娘扬声说——一半出于当真的好奇，一半也是要维持那点体面的虚构：在自己的家里，他往哪儿挪动一步还得由自己做主。
+「问问他事情急不急，」他朝走出去的姑娘扬声说——一半出于当真的好奇，一半也是要维持那点体面的虚构：在自己的家里，他往哪儿挪动一步还得由自己做主。
 
 ===Original===
 “It’s not so urgent as your supper. Just let him wait,” Mrs. French repeated inexorably. “What difference will a minute or two make anyway?”
@@ -5062,15 +5060,15 @@ Her view, it soon appeared, was upheld by the constable himself.
 “’Evening, Caldwell. What’s wrong now?”
 
 ===Chinese===
-“再急也急不过你的晚饭。就让他等着，”弗伦奇太太斩钉截铁地重申，“反正早晚这么一两分钟，有什么打紧？”
+「再急也急不过你的晚饭。就让他等着，」弗伦奇太太斩钉截铁地重申，「反正早晚这么一两分钟，有什么打紧？」
 
 不多时便见分晓，巡警本人也持同样的见解。
 
-“他说不急，”伊莱扎重新在门口现身，证实道，“您什么时候得空，他都能等。”
+「他说不急，」伊莱扎重新在门口现身，证实道，「您什么时候得空，他都能等。」
 
-“很好。那就让他等着，”弗伦奇又说了一遍。事情这样圆满了结，他松了口气，便又足足用了一刻钟，继续踏踏实实地充实五脏庙。然后他掏出烟斗，去会他的客人。
+「很好。那就让他等着，」弗伦奇又说了一遍。事情这样圆满了结，他松了口气，便又足足用了一刻钟，继续踏踏实实地充实五脏庙。然后他掏出烟斗，去会他的客人。
 
-“晚上好，考德威尔。这回又出了什么岔子？”
+「晚上好，考德威尔。这回又出了什么岔子？」
 
 ===Original===
 Caldwell, a tall, heavy-looking man of middle age, rose clumsily to his feet and saluted.
@@ -5088,15 +5086,15 @@ Caldwell drew his notebook from his pocket, and slowly turned the well-thumbed p
 ===Chinese===
 考德威尔是个身材高大、面目敦实的中年人，笨拙地站起身来，敬了个礼。
 
-“是您发的那张通缉传单，长官，”他说明来意，“那个女人，我找着了。”
+「是您发的那张通缉传单，长官，」他说明来意，「那个女人，我找着了。」
 
-“真有你的！”弗伦奇失声喊了出来，装烟丝的手也停住了，登时来了兴致，“她是谁？”
+「真有你的！」弗伦奇失声喊了出来，装烟丝的手也停住了，登时来了兴致，「她是谁？」
 
 考德威尔从口袋里掏出笔记本，慢条斯理地翻动那几页翻得起了毛边的纸。他这份从容，惹得心思更快的那位上司心头火起。
 
-“痛快些，考德威尔，”弗伦奇嘟囔道，“就这么点儿事，离了你那本宝贝簿子就记不住么？”
+「痛快些，考德威尔，」弗伦奇嘟囔道，「就这么点儿事，离了你那本宝贝簿子就记不住么？」
 
-“记得住，长官，”对方答道，“喏，在这儿。”他照着簿子念：“她名叫亨利·文恩太太（Mrs. Henry Vane），住在圣约翰伍德路一幢独门独院的小房子里；宅名叫克鲁别墅（Crewe Lodge）。”
+「记得住，长官，」对方答道，「喏，在这儿。」他照着簿子念：「她名叫亨利·文恩太太（Mrs. Henry Vane），住在圣约翰伍德路一幢独门独院的小房子里；宅名叫克鲁别墅（Crewe Lodge）。」
 
 ===Original===
 “Good!” French said heartily. “I suppose you’re sure about it?”
@@ -5110,15 +5108,15 @@ Constable Caldwell subsided gingerly into a chair as he took the proffered pouch
 “Thank you, sir, I don’t mind if I do.” He slowly filled and lighted his pipe, ramming down the tobacco with an enormous thumb. “It was this way, sir. I had that there circular of yours with the woman’s photo in my pocket when I went off duty early this afternoon. On my way home I happened to meet a friend, a young lady, and I turned and walked with her. For want of something to say, so to speak, I showed her the photo, not expecting anything to come of it, you understand. Well, the moment she looked at it, ‘I know that there woman,’ she said. ‘You what?’ I said. ‘You know her? Who is she, then?’ I said. ‘She’s a woman that comes into the shop sometimes,’ she said, ‘but I don’t just remember her name, though I have heard it,’ she said. ‘I should say the young lady, her I was speaking to, worked in a drapery shop until a couple of weeks ago, though she’s out of a job at the moment. ‘Well,’ I said, ‘I’d like to know her name. Can’t you remember it?’ ‘No,’ she said, she couldn’t remember it. She’d only heard it once, and hadn’t paid much attention to it.”
 
 ===Chinese===
-“好！”弗伦奇说得由衷，“这事你拿得准么？”
+「好！」弗伦奇说得由衷，「这事你拿得准么？」
 
-“我想是拿得准的，长官。那照片我请三个人看过，他们个个都说就是她。”
+「我想是拿得准的，长官。那照片我请三个人看过，他们个个都说就是她。」
 
 这话听来大有指望，何况弗伦奇记得，喜剧剧院原先那个门房道兹说过，温特小姐的那位相好姓文恩。他请巡警落座细谈，同时把烟丝袋递过去，请他装一斗。
 
 考德威尔接过烟袋，小心翼翼地陷坐进椅子里。
 
-“多谢长官，那我就不推让了。”他慢吞吞地装烟、点烟，用一根大得出奇的拇指把烟丝死死摁实。“事情是这样的，长官。今天下晌我早早下了班，兜里正揣着您那张带照片的传单。回家路上凑巧遇上一位朋友，一位年轻小姐，我便掉转身陪她一道走。可以说是一时没话找话吧，我把照片掏给她瞧——您晓得，原本没指望能问出个什么。嘿，她一眼扫过去，就说：‘那女人我认得。’‘你认得？’我说。‘你认得她？那她是谁？’我说。‘她是时常上我们铺子来的一个太太，’她说，‘只是名字我一时记不起，听倒听见过的，’她说。依我看，方才同我说话的那位年轻小姐，原在一家绸布庄做工，做到两个礼拜前才离的职，眼下正闲着呢。‘好，’我说，‘我倒想知道她的名字。你就记不起来么？’‘记不起来，’她说，实在记不起来。那名字她只听过一回，也没大放在心上。”
+「多谢长官，那我就不推让了。」他慢吞吞地装烟、点烟，用一根大得出奇的拇指把烟丝死死摁实。「事情是这样的，长官。今天下晌我早早下了班，兜里正揣着您那张带照片的传单。回家路上凑巧遇上一位朋友，一位年轻小姐，我便掉转身陪她一道走。可以说是一时没话找话吧，我把照片掏给她瞧——您晓得，原本没指望能问出个什么。嘿，她一眼扫过去，就说：『那女人我认得。』『你认得？』我说。『你认得她？那她是谁？』我说。『她是时常上我们铺子来的一个太太，』她说，『只是名字我一时记不起，听倒听见过的，』她说。依我看，方才同我说话的那位年轻小姐，原在一家绸布庄做工，做到两个礼拜前才离的职，眼下正闲着呢。『好，』我说，『我倒想知道她的名字。你就记不起来么？』『记不起来，』她说，实在记不起来。那名字她只听过一回，也没大放在心上。」
 
 ===Original===
 “Yes?” French murmured encouragingly as the constable showed signs of coming to an end.
@@ -5134,17 +5132,17 @@ French beamed on him.
 “You’ve done well, Constable,” he declared. “In fact, I couldn’t have done it better myself. I shall see that you don’t lose by it. Take another fill of tobacco while I get ready, and then call a taxi and we’ll go right out now.”
 
 ===Chinese===
-“后来呢？”眼见巡警的话头将近尾声，弗伦奇便低声相催。
+「后来呢？」眼见巡警的话头将近尾声，弗伦奇便低声相催。
 
-“我说，她既然记不起，兴许旁的年轻小姐里有人知道。起初她说什么也不肯——我原答应带她去吃茶点、看电影，她一门心思全在这上头。可等她见我是认真的，就让了步，我们便绕到她先前做工的那家铺子去。前前后后问了三四位姑娘，问到一位，把那太太记得真真切切。‘那是文恩太太，’她说。‘她家就住在圣约翰林那一头；宅名叫克鲁别墅。她买的货，我替她打包过不知多少回，保准错不了。’”
+「我说，她既然记不起，兴许旁的年轻小姐里有人知道。起初她说什么也不肯——我原答应带她去吃茶点、看电影，她一门心思全在这上头。可等她见我是认真的，就让了步，我们便绕到她先前做工的那家铺子去。前前后后问了三四位姑娘，问到一位，把那太太记得真真切切。『那是文恩太太，』她说。『她家就住在圣约翰林那一头；宅名叫克鲁别墅。她买的货，我替她打包过不知多少回，保准错不了。』」
 
-“好，”弗伦奇又用那副热乎乎的嗓音赞了一声。
+「好，」弗伦奇又用那副热乎乎的嗓音赞了一声。
 
-“我想这事还是办得牢靠些好，”巡警仍旧拖着他那副缓慢沉重的腔调说下去，“便请斯旺小姐（Miss Swann）——就是方才陪我的那位年轻小姐——陪我绕到那一带去。那宅子在靠贝克街（Baker Street）的一头，我寻着了，小小一处，四面遮得严严实实。我不想自己上门打听，便问斯旺小姐肯不肯替我去隔壁问问文恩太太在不在家。她去了，人家让她再往隔一家问——那便是克鲁别墅。我见确实无误，今晚的电影也不瞧了，径直上您这儿来回话。”
+「我想这事还是办得牢靠些好，」巡警仍旧拖着他那副缓慢沉重的腔调说下去，「便请斯旺小姐（Miss Swann）——就是方才陪我的那位年轻小姐——陪我绕到那一带去。那宅子在靠贝克街（Baker Street）的一头，我寻着了，小小一处，四面遮得严严实实。我不想自己上门打听，便问斯旺小姐肯不肯替我去隔壁问问文恩太太在不在家。她去了，人家让她再往隔一家问——那便是克鲁别墅。我见确实无误，今晚的电影也不瞧了，径直上您这儿来回话。」
 
 弗伦奇满面笑容地看着他。
 
-“你干得漂亮，巡警，”他宣称，“说句实在话，换了我自己也不过如此。这事少不了你的好处。趁我收拾的工夫，再装一斗烟，然后叫辆出租车，咱们即刻就出动。”
+「你干得漂亮，巡警，」他宣称，「说句实在话，换了我自己也不过如此。这事少不了你的好处。趁我收拾的工夫，再装一斗烟，然后叫辆出租车，咱们即刻就出动。」
 
 ===Original===
 He rang up Scotland Yard, asking for certain arrangements to be made, with the result that by the time he and Constable Caldwell reached the great building, two plain clothes men were waiting for them, one of whom handed French a small handbag and a warrant for the arrest of Mrs. Vane, alias Mrs. Ward, alias Mrs. Root of Pittsburg, U.S.A. Then the four officers squeezing into the taxi, they set off for St. John’s Wood Road.
@@ -5162,9 +5160,9 @@ The drive was short, not more than forty yards long, and the complete outline of
 
 车子拐进白厅（Whitehall）时，大本钟（Big Ben）正敲响九点半。夜里天色晴朗，只是没有月亮，路灯光圈以外一团漆黑。弗伦奇三言两语向后来的两人交代完来意，四人便都默默坐着。他和考德威尔都憋着一股压不住的兴奋：弗伦奇是盼着自己的难题早早了结，巡警是想着此行若能旗开得胜，升迁未必没有指望。另外两位却只把这事当成额外派下来的一桩活计，那副意兴阑珊的样子，着实叫人不敢恭维。
 
-他们在圣约翰伍德路停了车，打发走出租车，跟着考德威尔巡警来到一道车马大门前。大门开在高高的石墙上，把一座座宅院同大街隔开。门的上档上钉着“克鲁别墅”几个字。右手边有一扇步行的小门，可小门大门都关着。墙内围着一带密树，车道从树丛里弯着绕向纵深，隔着枝叶的缝隙，借街灯的光，隐隐显出一所小房子的墙身和山墙。窗内望不见一点灯火。略一踌躇之后，弗伦奇推开小门，四个人鱼贯而入。
+他们在圣约翰伍德路停了车，打发走出租车，跟着考德威尔巡警来到一道车马大门前。大门开在高高的石墙上，把一座座宅院同大街隔开。门的上档上钉着「克鲁别墅」几个字。右手边有一扇步行的小门，可小门大门都关着。墙内围着一带密树，车道从树丛里弯着绕向纵深，隔着枝叶的缝隙，借街灯的光，隐隐显出一所小房子的墙身和山墙。窗内望不见一点灯火。略一踌躇之后，弗伦奇推开小门，四个人鱼贯而入。
 
-“派伊（Pye）、弗兰克兰（Frankland），你们俩就在这树丛里等着，”他低声说，“考德威尔，你跟我来。”
+「派伊（Pye）、弗兰克兰（Frankland），你们俩就在这树丛里等着，」他低声说，「考德威尔，你跟我来。」
 
 车道不长，至多四十来码，房子的全貌很快显了出来。它比初看时还要显得小些，可设计得精巧可人：屋顶错落起伏，几扇凸窗宽大，还有一座小小的凉廊，一扇嵌玻璃格的门正开向廊下。离大城市的中心这么近，却幽僻得出奇——树木同高墙，再加上几丛常绿灌木，把街上和四邻八舍的视线遮了个滴水不漏。
 
@@ -5184,13 +5182,13 @@ They found themselves in a small, expensively-furnished sitting-room, evidently 
 ===Chinese===
 房子正面黑得严严实实，两个人不由得放轻脚步，绕向侧翼。这边也不见灯火，他们慢慢往前蹭，直把整座房子兜了一圈，重新回到正门前。
 
-“瞧这光景，屋里像是没人，”弗伦奇一边低声说，一边按响了电铃。
+「瞧这光景，屋里像是没人，」弗伦奇一边低声说，一边按响了电铃。
 
 他按了一遍又一遍，毫无回应。房子依旧又黑又静。弗伦奇重新转向巡警。
 
-“把那两位叫过来，”他命令道。不多时，派伊守住了正面同侧面夹角的墙角，弗兰克兰守住斜对角，各自领了吩咐：藏好身形，来人一概放入，宅中之人一个也不许出去。
+「把那两位叫过来，」他命令道。不多时，派伊守住了正面同侧面夹角的墙角，弗兰克兰守住斜对角，各自领了吩咐：藏好身形，来人一概放入，宅中之人一个也不许出去。
 
-弗伦奇手里拿着电筒，开始小心探看各处门窗。末了他选中那扇通凉廊的门，叫考德威尔替他掌灯，自己先使一串万能钥匙、后使一截铁丝，在锁上下起功夫来。捣鼓了好几分钟，末了“咔哒”一响，锁舌弹了回去。他一拧把手，两人蹑手蹑脚进了屋，随手把门掩上。
+弗伦奇手里拿着电筒，开始小心探看各处门窗。末了他选中那扇通凉廊的门，叫考德威尔替他掌灯，自己先使一串万能钥匙、后使一截铁丝，在锁上下起功夫来。捣鼓了好几分钟，末了「咔哒」一响，锁舌弹了回去。他一拧把手，两人蹑手蹑脚进了屋，随手把门掩上。
 
 他们置身于一间陈设讲究的小客厅，一望便知是女眷的屋子。屋里的布置颇为俗艳浮夸，仿佛当初置办家具，头一条讲究的是价钱，而非趣味。屋里没有人，却看得出新近还有人用过：壁炉里有灰，几本书随手摊放，其中一本摊开着、面朝下扣在椅子上。一张茶几上摆着一套下午茶具，里头有一只用过的茶杯。
 
@@ -5212,7 +5210,7 @@ He stood for a moment in the disordered room, thinking. Under these new circumst
 
 他飞快朝各个房间里扫了一眼。头一间是吸烟室，男人的房间，摆着深色皮面的家具，墙板也镶着深色橡木。隔壁是餐室，同样不大，却陈着一批贵重的银器。第四扇门通向厨房、洗涤间、配膳室和后院。这几处也一样留有人新近起居的痕迹：处处凌乱不说，还堆着各色吃食。
 
-确认底层没人藏身，弗伦奇便领头上了楼。最大的一间卧室显然是宅子女主人的，屋里几乎是一片狼藉：抽屉、衣柜全数敞开，里面的东西翻得乱七八糟，地板上散落着连衣裙、鞋子，还有种种精致的女人衣物。眼见这副光景，弗伦奇低声咒了一句。事情越看越像“鸟儿已经飞了”。不过人说不定什么时候就回来，他不敢耽搁，赶忙接着搜下去。
+确认底层没人藏身，弗伦奇便领头上了楼。最大的一间卧室显然是宅子女主人的，屋里几乎是一片狼藉：抽屉、衣柜全数敞开，里面的东西翻得乱七八糟，地板上散落着连衣裙、鞋子，还有种种精致的女人衣物。眼见这副光景，弗伦奇低声咒了一句。事情越看越像「鸟儿已经飞了」。不过人说不定什么时候就回来，他不敢耽搁，赶忙接着搜下去。
 
 隔壁是男主人的一间更衣室兼卧室。这里没有那样满地狼藉，旁边那间空着的卧室倒也齐整，可是他随后走进的女仆房，明摆着新近刚清空：衣柜的抽屉一个个拉了出来，墙上一口吊柜的门敞着，地板上摊着纸片和几件分明穿旧了的衣裳。只是这间屋子同太太那间有别：但凡值钱的东西，全都带走了。
 
@@ -5262,7 +5260,7 @@ In the letter box at the back of the hall door he had found a letter addressed �
 
 大体看来，他认为这些迹象指向约莫四天前的一次出走；而他随后到手的一项证据，也印证了这个判断。
 
-在正门背后的信箱里，他寻到一封信，收信人是“圣约翰伍德路克鲁别墅文恩太太”。邮戳显示，此信是 3 日在伦敦付邮的。那么，它或在 3 日晚间、或在 4 日早晨送到了。可当天已是 8 日。可见那位太太至少已经走了四天。
+在正门背后的信箱里，他寻到一封信，收信人是「圣约翰伍德路克鲁别墅文恩太太」。邮戳显示，此信是 3 日在伦敦付邮的。那么，它或在 3 日晚间、或在 4 日早晨送到了。可当天已是 8 日。可见那位太太至少已经走了四天。
 
 ===Original===
 The letter itself had considerably intrigued him. It was simply a list of certain sales and purchases of stock, covering a large number of transactions, and running into some thousands of pounds in value. The items were not dated, and there was no accompanying letter nor any intimation of the sender. It was clear that someone was engaged in complicated financial operations, but there was nothing to indicate his or her identity.
@@ -5278,7 +5276,7 @@ There were several old bills in Madame’s inlaid davenport, but save for the na
 
 文恩夫妇至少衣食无忧，这一点从宅中的通体陈设看得出来。家具装修厚重而昂贵。客厅不大，前文已说过，可弗伦奇估摸，单是那张地毯，没有 120 镑怕就置办不来。太太的衣裙都是上好丝绸；虽说真正的首饰一件也没留下，值钱的饰物和随身小玩意儿却也不少。再者，吸烟室里那半盒雪茄，装的是科罗娜·科罗娜（Corona Coronas）牌。只是既没有车库，也没有汽车，不过一辆车寄存在左近哪家车行，本也是明摆着的事。通盘算来，这对夫妇过日子的谱儿，一年怕不要两三千镑。好在这一点不难查证，因为文恩太太的文件里，就写着她那家银行的名字。
 
-还有一点叫探长觉得蹊跷。这一家的男女主人，似乎都没有读书的雅兴。吸烟室书柜里倒有一排装帧堂皇的“标准名著”，可一看成色便知，它们纯是充作屋中装饰的一部分。真正读过的书，吸烟室里一本也无。客厅里有若干轻艳一路的小说，还有一批法文、西班牙文的，封面香艳露骨，很不体面。可是夹在其中，恰似巴力筵席上的以利亚一般格格不入，端端正正躺着一本崭新的《简明牛津词典》（The Concise Oxford Dictionary）。
+还有一点叫探长觉得蹊跷。这一家的男女主人，似乎都没有读书的雅兴。吸烟室书柜里倒有一排装帧堂皇的「标准名著」，可一看成色便知，它们纯是充作屋中装饰的一部分。真正读过的书，吸烟室里一本也无。客厅里有若干轻艳一路的小说，还有一批法文、西班牙文的，封面香艳露骨，很不体面。可是夹在其中，恰似巴力筵席上的以利亚一般格格不入，端端正正躺着一本崭新的《简明牛津词典》（The Concise Oxford Dictionary）。
 
 太太那张镶嵌细工的斜面小书桌里收着几张旧账单，只是除了一些她新近打交道的商行名号，弗伦奇没能从中问出什么。客厅里还有一张上好的橱柜式照片，照的是位太太，在他看来，正是鲁特夫人那张邮船快照上的本人。这一张，他已顺手揣进了上衣口袋。
 
@@ -5296,7 +5294,7 @@ The girl seemed impressed. She glanced back into the hall, came out into the por
 
 他心里有数：在大都市里，比邻而居的人也许多年互不见面，所以并不抱多大指望；头两家登门，果然一无所获。可到第三家，他意外交上了好运。开门的女仆对文恩家的事似乎知道一二。只是她满腹狐疑，弗伦奇照例发问，她便露出大不情愿走漏消息的神气。弗伦奇丝毫不让语气里带出半点急切，只管像闲谈似的说下去：
 
-“我想见文恩太太，是为着她从前住过的坎特伯雷（Canterbury）近郊乡下、一块田地的归属。我是林肯律师学院的希尔与刘易舍姆律师事务所（Messrs. Hill & Lewesham）的人，我们想打听她父亲那份产业的界址。事情算不上顶要紧，不过若能同她接上头，我情愿破费五先令；你要是肯想法子帮这个忙，这五先令你就挣得再公道没有了。”
+「我想见文恩太太，是为着她从前住过的坎特伯雷（Canterbury）近郊乡下、一块田地的归属。我是林肯律师学院的希尔与刘易舍姆律师事务所（Messrs. Hill & Lewesham）的人，我们想打听她父亲那份产业的界址。事情算不上顶要紧，不过若能同她接上头，我情愿破费五先令；你要是肯想法子帮这个忙，这五先令你就挣得再公道没有了。」
 
 姑娘像是被打动了。她回头朝门厅里望了一眼，走到门廊上，随手掩上房门，说得颇为急促。
 
@@ -5312,13 +5310,13 @@ Though French was delighted to have learned these facts, they were not in themse
 Her name, it appeared, was Susan Scott, but her address was not known. For a moment French was at a loss, then by judicious questions he elicited the facts that Miss Scott spoke like a Londoner, and that she probably patronised one of the several registry offices to be found in the region surrounding the Edgware Road.
 
 ===Chinese===
-“这事我知之不多，”她解释道，“可我能说的都说与您。”接着她讲：就在上一个礼拜五，也就是五天前，文恩太太接到一封电报，说她那在纽约的丈夫遭了严重事故、命在旦夕，叫她即刻动身。她匆匆收拾了行装，赶赴利物浦的邮船列车而去，把宅子也锁闭了。至于文恩先生本人，姑娘一概不知。她似乎把这一位当作这户人家中无足轻重的一部分：他难得落家，便是在家，也轻易见不着人影。
+「这事我知之不多，」她解释道，「可我能说的都说与您。」接着她讲：就在上一个礼拜五，也就是五天前，文恩太太接到一封电报，说她那在纽约的丈夫遭了严重事故、命在旦夕，叫她即刻动身。她匆匆收拾了行装，赶赴利物浦的邮船列车而去，把宅子也锁闭了。至于文恩先生本人，姑娘一概不知。她似乎把这一位当作这户人家中无足轻重的一部分：他难得落家，便是在家，也轻易见不着人影。
 
-弗伦奇问她，怎么会晓得这一家这许多事。她便解释说，她同文恩家的室内女仆结交起来，起头是为着她那位小情人的模型飞机：那飞机飞过隔墙，落进了克鲁别墅的园子，又被那位女仆灰溜溜地送还回来。经这一桩事，两人渐渐熟络，闲谈之间，各自东家的底细也交换了不少。礼拜五那天傍晚，文恩太太的女仆用两人约定的暗号把她唤到墙边，急匆匆告诉她：女主人得了急信要立时赴美，宅子要关门，她自己和厨娘的差事也都散了。“她赶邮船列车，急得七荤八素，”那姑娘当时说，“我们还得赶在她前头搬出去，她才好锁门。”姑娘气都没喘匀，同她的朋友道了别，转身便没了影儿。
+弗伦奇问她，怎么会晓得这一家这许多事。她便解释说，她同文恩家的室内女仆结交起来，起头是为着她家小少爷的模型飞机：那飞机飞过隔墙，落进了克鲁别墅的园子，又被那位女仆灰溜溜地送还回来。经这一桩事，两人渐渐熟络，闲谈之间，各自东家的底细也交换了不少。礼拜五那天傍晚，文恩太太的女仆用两人约定的暗号把她唤到墙边，急匆匆告诉她：女主人得了急信要立时赴美，宅子要关门，她自己和厨娘的差事也都散了。「她赶邮船列车，急得七荤八素，」那姑娘当时说，「我们还得赶在她前头搬出去，她才好锁门。」姑娘气都没喘匀，同她的朋友道了别，转身便没了影儿。
 
 这些实情虽然叫弗伦奇喜出望外，本身却未必尽如他的心意。她丈夫在纽约出事的说法或许属实；倘若属实，他垒起的那套推论便要塌掉一大截。好在查明那位太太究竟是否真在所说的日子上了船，并非难事。他回身又向着那女仆。
 
-“我很想寻着你说起的那位朋友，”他说，“她的姓名住址，你能给我么？”
+「我很想寻着你说起的那位朋友，」他说，「她的姓名住址，你能给我么？」
 
 姓名倒是问出来了：苏珊·斯科特。住址却无人知晓。弗伦奇一时没了主意，随即靠几个问得恰如其分的问题，套出两条实情：斯科特小姐说话是地道伦敦口音；她多半在埃奇韦尔路左近那几家职业介绍所里的一家挂过号。
 
@@ -5334,11 +5332,11 @@ The girl did not know that either, but she said that her master would know, and 
 Thinking he had got all the information he could, French paid over his five shillings to the maid and took his departure.
 
 ===Chinese===
-“如今只剩一件事了，”他又添一句，“克鲁别墅的房东或者经纪人姓甚名谁，你能告诉我么？”
+「如今只剩一件事了，」他又添一句，「克鲁别墅的房东或者经纪人姓甚名谁，你能告诉我么？」
 
 姑娘很抱歉，说不知道。
 
-“那这所房子的呢？”弗伦奇追问，“两家紧挨着，说不定同属一个东家。”
+「那这所房子的呢？」弗伦奇追问，「两家紧挨着，说不定同属一个东家。」
 
 这个姑娘也不知道，只是说她的东家想必晓得，而东家还没有出门。弗伦奇求见，一报身份，便得了信儿：两所房子的经纪人，都是海马克特（Haymarket）后身卡普尔斯街（Cupples Street）的芬德莱特与海恩德事务所（Messrs. Findlater & Hynd）。
 
@@ -5358,11 +5356,11 @@ Mr. Williams’s eyes flashed with excitement as he saw the portrait.
 ===Chinese===
 他日程上的下一项，是拜望威廉斯先生（Mr. Williams）。二十分钟后，他推开了科克斯珀街那间办公室的门。威廉斯先生迎上前来招呼，那副神情，在他已算得上热情奔放了。
 
-“日安，探长，”他嚷道，“见到你真高兴。我盼着你是给我捎好消息来的吧？”
+「日安，探长，」他嚷道，「见到你真高兴。我盼着你是给我捎好消息来的吧？」
 
 弗伦奇落座，从口袋里取出他在那位太太客厅里寻到的文恩太太的橱柜式照片。
 
-“威廉斯先生，”他不慌不忙地答道，“这个于你是否算得上新闻，我说不准。”
+「威廉斯先生，」他不慌不忙地答道，「这个于你是否算得上新闻，我说不准。」
 
 一见那张相片，威廉斯先生的眼睛里霎时迸出兴奋的光。
 
@@ -5378,15 +5376,15 @@ Mr. Williams’s eyes flashed with excitement as he saw the portrait.
 “Tell me about it.”
 
 ===Chinese===
-“我的老天爷！”他叫出声来，“你们总算寻着她了？鲁特夫人！”
+「我的老天爷！」他叫出声来，「你们总算寻着她了？鲁特夫人！」
 
-“这正是我要请教的。你拿得准她是鲁特夫人？”
+「这正是我要请教的。你拿得准她是鲁特夫人？」
 
-“拿得准？千真万确。至少，骗走我三千镑的就是这个女人，不管她姓甚名谁。你们把她寻着了？”
+「拿得准？千真万确。至少，骗走我三千镑的就是这个女人，不管她姓甚名谁。你们把她寻着了？」
 
-“这倒没有，”弗伦奇承认，“还没有寻着。不过我有指望。”
+「这倒没有，」弗伦奇承认，「还没有寻着。不过我有指望。」
 
-“说与我听听。”
+「说与我听听。」
 
 ===Original===
 “Unfortunately, there’s not much to tell. I’ve got information to the effect that this woman, the original of the photograph, left for New York last Friday. I don’t know if it’s true. If it is, the American police will get her on the ship.”
@@ -5400,13 +5398,13 @@ From Cockspur Street it was but a short distance to the office of the house agen
 Mrs. Vane was therefore without any doubt the woman of whom he was in search, and her departure was definitely a flight.
 
 ===Chinese===
-“不巧，没什么可多说的。我得到的消息是，这照片上的女人，上礼拜五动身去了纽约。是真是假，我不知情。若是真的，美国警方自会在船上把她拿下。”
+「不巧，没什么可多说的。我得到的消息是，这照片上的女人，上礼拜五动身去了纽约。是真是假，我不知情。若是真的，美国警方自会在船上把她拿下。」
 
 威廉斯先生追问底细，弗伦奇却守口如瓶。不过临走之前，他答应把后续查访的结果告知对方。
 
 从科克斯珀街到那房屋经纪人事务所不过几步路。在芬德莱特与海恩德那里，弗伦奇见到了海恩德先生（Mr. Hynd），得知该行正是克鲁别墅的经纪人。可除这一条外，再没打听到什么有意思或有用场的东西。那房子是五年前文恩太太租下的，租约上署名的却是文恩先生。他们是再称心不过的房客：租金按期照付，也不三天两头索讨修缮。
 
-“午饭前还能再访一处，”弗伦奇想。几分钟后，他拐进了白星公司的办公室。在这里，虽说算不得全出意料，他得着的一番话却够他好生琢磨一阵，顺带也叫他安了心：自己到底走上正路了。上个星期六下午之前，无论白星公司还是任何别家轮船公司，都没有一班轮船从利物浦启程赴美；礼拜五晚间，尤斯顿也没有开出任何一班邮船列车。
+「午饭前还能再访一处，」弗伦奇想。几分钟后，他拐进了白星公司的办公室。在这里，虽说算不得全出意料，他得着的一番话却够他好生琢磨一阵，顺带也叫他安了心：自己到底走上正路了。上个星期六下午之前，无论白星公司还是任何别家轮船公司，都没有一班轮船从利物浦启程赴美；礼拜五晚间，尤斯顿也没有开出任何一班邮船列车。
 
 因此，文恩太太毫无疑问正是他寻查的那个女人，而她的出走，铁定是畏罪潜逃。
 
@@ -5726,7 +5724,7 @@ French was somewhat puzzled by this information. The whole story had what he cal
 
 「那倒说不上。就是那两个钟点，冬夏一律。反正厨娘是这么同我讲的。这事我们议论过不知多少回。她觉得他脑子有毛病。」
 
-这份情报叫弗伦奇有些犯疑。照他那种全然不顾比喻纯度的说法，这整桩事透着一股『鱼腥味』。起初看来，极像是文恩先生在偷偷摸摸回自个儿的家；倘若如此，他说不定正是那年迈的舞台门房提起过的人，在别处另有一处宅第。可最后这个回答，似乎又提示文恩行踪诡秘另有缘故。弗伦奇顿了顿，接着问道：
+这份情报叫弗伦奇有些犯疑。照他那种全然不顾比喻纯度的说法，这整桩事透着一股「鱼腥味」。起初看来，极像是文恩先生在偷偷摸摸回自个儿的家；倘若如此，他说不定正是那年迈的舞台门房提起过的人，在别处另有一处宅第。可最后这个回答，似乎又提示文恩行踪诡秘另有缘故。弗伦奇顿了顿，接着问道：
 
 ===Original===
 “Did it ever strike you he was trying to keep his visits secret?”
@@ -5804,7 +5802,7 @@ One of the drivers said that he and the man next on the rank were called to Crew
 
 下一桩事，是寻到载文恩太太去尤斯顿的那个司机。步行几分钟便到加德纳街，他很快寻着了出租车候车站。五辆车一字排开，他把司机们唤拢来，说明来意。他态度强硬，以刑事调查部（C.I.D.）警官的身份，理直气壮地索要情报。这一着立见功效。
 
-其中一个司机说，出事那天下午 4:30 前后，他和站上排他次位的同班，被一个模样挺俊的姑娘唤到克鲁别墅。看那光景，宅子像是要封。一位太太——想必是女主人——上了他同伴的车，先行开走；随后叫车的那姑娘和另一个同伴——他揣度是仆人——上了他的车跟在后头。他把姑娘放在梅达谷（Maida Vale）岔出的哪条街上——西索路（Thistle Road）还是米斯特尔托路，他拿不大准——又载另一位妇人去了帕丁顿。载那位太太的同行当时不在站上，但已走了一大会子，随时可能转回来。探长是愿意等等，还是等那人回来，打发他上苏格兰场去？
+其中一个司机说，那天下午 4:30 前后，他和站上排他次位的同班，被一个模样挺俊的姑娘唤到克鲁别墅。看那光景，宅子像是要封。一位太太——想必是女主人——上了他同伴的车，先行开走；随后叫车的那姑娘和另一个同伴——他揣度是仆人——上了他的车跟在后头。他把姑娘放在梅达谷（Maida Vale）岔出的哪条街上——西索路（Thistle Road）还是米斯特尔托路，他拿不大准——又载另一位妇人去了帕丁顿。载那位太太的同行当时不在站上，但已走了一大会子，随时可能转回来。探长是愿意等等，还是等那人回来，打发他上苏格兰场去？
 
 ===Original===
 French decided to wait, and in less than half an hour he was rewarded by the appearance of the car. Taximan James Tucker remembered the evening in question. He had followed his confrère to Crewe Lodge, and a lady whom he took to be the mistress of the house had entered his vehicle. The girl who had called him from the stand had told him to drive to Euston, and he had started off through North Gate and along Albert Road. But when he had nearly reached the station the lady had spoken to him through the tube. She had said that she had changed her mind, and would go on to St. Pancras. He had accordingly driven to the latter station, where the lady had paid him off.
@@ -5820,7 +5818,7 @@ In the nature of the case—a woman making a hurried flight from the attentions 
 He looked up the tables and was struck at once by the fact that an important express left at 5:00 p.m. It called at Nottingham, Chesterfield, Sheffield, and Leeds, and there were connections to Harrogate, Bradford, Morecambe, and Heysham for the Belfast boat. But any one of these places might be the starting-point of some further journey, and unless he got a lead of some kind it was quite hopeless to try to follow the traveller. Besides, she might not have gone by this train. There was a 5:05 stopping train to Northampton, a 5:35 to Nottingham, stopping at a number of intermediate places, and a 6:15 express to the north, not to mention local trains. No, he did not see that much was to be gained from the timetables.
 
 ===Chinese===
-弗伦奇决定等。不到半个钟头，那辆车果然露面，不负所望。出租车司机詹姆斯·塔克（James Tucker）记得出事那个傍晚。他随着同行到了克鲁别墅，一位他认作宅子女主人的太太上了他的车。在站上唤他的那个姑娘吩咐开往尤斯顿，他便经北门（North Gate）取道艾伯特路（Albert Road）出发。可快到车站时，太太隔着传话管开了腔，说临时改了主意，要改去圣潘克拉斯（St. Pancras）。他便依言开到后一座车站，太太付罢车钱下车。
+弗伦奇决定等。不到半个钟头，那辆车果然露面，不负所望。出租车司机詹姆斯·塔克（James Tucker）记得那个傍晚。他随着同行到了克鲁别墅，一位他认作宅子女主人的太太上了他的车。在站上唤他的那个姑娘吩咐开往尤斯顿，他便经北门（North Gate）取道艾伯特路（Albert Road）出发。可快到车站时，太太隔着传话管开了腔，说临时改了主意，要改去圣潘克拉斯（St. Pancras）。他便依言开到后一座车站，太太付罢车钱下车。
 
 「她带行李没有？」弗伦奇问。
 
@@ -5908,13 +5906,13 @@ Hewett shrugged his shoulders.
 “I suppose if I said in every way, I shouldn’t be far wrong. First place, there are no dates for the transactions. Of course if the statement was only intended to show the net result of the deals the dates wouldn’t so much matter, but a stockbroker would have put them in. Then it’s impossible to get at any idea back of the sales. You see here that 4% War Loan was sold and 5% War Loan was bought; Great Westerns were sold and North-Easterns bought, while Australian 6% was sold and British East Africa 6% bought. These stocks are all pretty much the same in value, and there was nothing to be gained by selling one and buying another. Same way no sensible man would sell Alliance Assurance and buy Amalgamated Oils. You get what I mean?”
 
 ===Chinese===
-“见鬼，我还真看不懂，弗伦奇。这分明是某人金融市场交易的一份记录，可格式不是行里人用的那一套。说实话，这样的东西我平生头一回见。”
+「见鬼，我还真看不懂，弗伦奇。这分明是某人金融市场交易的一份记录，可格式不是行里人用的那一套。说实话，这样的东西我平生头一回见。」
 
-“哦？”弗伦奇追问道，“跟我看惯了的有什么不同？”
+「哦？」弗伦奇追问道，「跟你看惯了的有什么不同？」
 
 休伊特耸了耸肩。
 
-“我要是说处处不同，大概也不算离谱。第一，交易没有日期。当然，如果这份单子只想显示各笔买卖的净结果，日期无关紧要，可换了个股票经纪人，一定会把日期写上。其次，完全看不出这些卖出背后有什么名堂。你看这儿：卖了四厘战时公债，买进五厘战时公债；卖了大西部铁路股，买进东北铁路股；又卖了澳大利亚六厘公债，买进英属东非六厘公债。这几样股票价值都差不多，卖一样再买一样，毫无油水可捞。同样，没有一个明白人会卖掉联合保险，转头去买联合石油。你明白我的意思吧？”
+「我要是说处处不同，大概也不算离谱。第一，交易没有日期。当然，如果这份单子只想显示各笔买卖的净结果，日期无关紧要，可换了个股票经纪人，一定会把日期写上。其次，完全看不出这些卖出背后有什么名堂。你看这儿：卖了四厘战时公债，买进五厘战时公债；卖了大西部铁路股，买进东北铁路股；又卖了澳大利亚六厘公债，买进英属东非六厘公债。这几样股票价值都差不多，卖一样再买一样，毫无油水可捞。同样，没有一个明白人会卖掉联合保险，转头去买联合石油。你明白我的意思吧？」
 
 ===Original===
 “Quite. But mightn’t the operator have been ignorant or misled as to the values?”
@@ -5926,13 +5924,13 @@ Hewett shrugged his shoulders.
 “Which ones?”
 
 ===Chinese===
-“完全明白。可做这些交易的人，会不会原本就不懂行市，或是让人给误导了呢？”
+「完全明白。可做这些交易的人，会不会原本就不懂行市，或是让人给误导了呢？」
 
-“当然可能，而且十有八九就是这样。可就算把这一点算进去，此人对证券交易所的买卖也有一套古怪透顶的想法。还有，这些小项目也不寻常：‘结余’是什么意思？‘电报费’为什么记在卖出而不是买进名下？我不妨直说，弗伦奇，这东西把我难住了。这种生意，倒像是贝德拉姆疯人院里的交易所才做得出来的——倘若那儿真有一家交易所的话。”
+「当然可能，而且十有八九就是这样。可就算把这一点算进去，此人对证券交易所的买卖也有一套古怪透顶的想法。还有，这些小项目也不寻常：『结余』是什么意思？『电报费』为什么记在卖出而不是买进名下？我不妨直说，弗伦奇，这东西把我难住了。这种生意，倒像是贝德拉姆疯人院里的交易所才做得出来的——倘若那儿真有一家交易所的话。」
 
-“我想通过其中几家公司的秘书查出操盘的人，但毫无结果。”
+「我想通过其中几家公司的秘书查出操盘的人，但毫无结果。」
 
-“哪几家？”
+「哪几家？」
 
 ===Original===
 “*The Daily Looking Glass*, James Barker, and the Picardie Hotel.”
@@ -5944,13 +5942,13 @@ Hewett shrugged his shoulders.
 “I don’t think so.” Hewett pored in silence over the paper for some seconds, then he turned and faced his visitor. “Look here,” he went on deliberately, “do you want to know what I think?”
 
 ===Chinese===
-“《每日明镜报》、詹姆斯·巴克，还有皮卡第旅馆。”
+「《每日明镜报》、詹姆斯·巴克，还有皮卡第旅馆。」
 
-“他们都帮不上忙？”
+「他们都帮不上忙？」
 
-“他们说没有金额分毫不差的交易，最接近的也和我所要查的差着几英镑。我琢磨着，那些数目会不会把经纪人佣金、印花税或什么税都算在里面了，所以才有这个差额？”
+「他们说没有金额分毫不差的交易，最接近的也和我所要查的差着几英镑。我琢磨着，那些数目会不会把经纪人佣金、印花税或什么税都算在里面了，所以才有这个差额？」
 
-“我看不是。”休伊特默不作声地盯着那张纸看了几秒，然后转过身来，面对着客人。“我说，”他不紧不慢地开口道，“你想不想听听我的看法？”
+「我看不是。」休伊特默不作声地盯着那张纸看了几秒，然后转过身来，面对着客人。「我说，」他不紧不慢地开口道，「你想不想听听我的看法？」
 
 ===Original===
 “That’s what I came for,” French reminded him.
@@ -5964,15 +5962,15 @@ French shook his head.
 French cursed himself for his oversight, then suddenly a startling idea flashed into his mind. Suppose this list of sales and purchases had nothing whatever to do with finance. Suppose it conveyed a hidden message by means of some secret code or cipher. Was that a possibility? His voice trembled slightly, as with a haste verging on something very different from his usual Soapy Joe politeness he took his leave.
 
 ===Chinese===
-“我就是为这个来的。”弗伦奇提醒他。
+「我就是为这个来的。」弗伦奇提醒他。
 
-“那好，我就告诉你。我看这整张单子压根就是个天大的骗局。你知道是什么让我这么肯定吗？”
+「那好，我就告诉你。我看这整张单子压根就是个天大的骗局。你知道是什么让我这么肯定吗？」
 
 弗伦奇摇了摇头。
 
-“嘿，这一层你自己本来也该看得出来。它加不拢。底下那几个总数跟各行加起来对不上。这玩意儿就是个彻头彻尾的骗局。”
+「嘿，这一层你自己本来也该看得出来。它加不拢。底下那几个总数跟各行加起来对不上。这玩意儿就是个彻头彻尾的骗局。」
 
-弗伦奇暗骂自己竟漏看了这一层，紧接着，一个惊人的念头闪过脑际。假如这张买卖清单跟金融毫不相干呢？假如它是以某种密电码或密码传递的一封密信呢？有没有这种可能？他的声音微微发颤，匆匆起身告辞，那副急切劲儿，同他平日“肥皂乔”（Soapy Joe）式的殷勤客套判若两人。
+弗伦奇暗骂自己竟漏看了这一层，紧接着，一个惊人的念头闪过脑际。假如这张买卖清单跟金融毫不相干呢？假如它是以某种密电码或密码传递的一封密信呢？有没有这种可能？他的声音微微发颤，匆匆起身告辞，那副急切劲儿，同他平日「肥皂乔」（Soapy Joe）式的殷勤客套判若两人。
 
 ===Original===
 He hurried back to the Yard, eagerly anxious to get to work on his new inspiration, and reaching his office he spread the list on his desk and sat down to study it. It read:
@@ -6098,112 +6096,112 @@ Ord.
 1
 
 ===Chinese===
-他赶回苏格兰场，急不可待地要循着这突如其来的灵感干起来。回到办公室，他把清单摊在桌上，坐下来细细研究。清单如下（表中股票名目与金额即密码原文，照原样录列）：
-1. War Loan 5%
+他赶回苏格兰场，急不可待地要循着这突如其来的灵感干起来。回到办公室，他把清单摊在桌上，坐下来细细研究。清单如下：
+1. 五厘战时公债（War Loan 5%）
 328
 4
 2
-2. Australia 6%
+2. 澳大利亚六厘公债（Australia 6%）
 568
 5
 0
-3. Great Western Ord.
+3. 大西部铁路普通股（Great Western Ord.）
 1,039
 1
 3
-4. Associated News Ord.
+4. 联合新闻普通股（Associated News Ord.）
 936
 6
 3
-5. Aerated Bread
+5. 充气面包公司（Aerated Bread）
 713
 9
 2
-6. Barclay’s Bank
+6. 巴克利银行（Barclay's Bank）
 991
 18
 1
-7. Alliance Assurance
+7. 联合保险公司（Alliance Assurance）
 394
 10
 19
-8. Lyons
+8. 莱昂斯公司（Lyons）
 463
 17
 5
-9. Picardie Hotel
+9. 皮卡第旅馆（Picardie Hotel）
 205
 14
 11
-10. Anglo-American Oil
+10. 英美石油公司（Anglo-American Oil）
 748
 3
 9
-11. War Loan 4%
+11. 四厘战时公债（War Loan 4%）
 403
 18
 10
-12. British East Africa 6%
+12. 英属东非六厘公债（British East Africa 6%）
 401
 3
 9
-13. L. & N.E.
+13. 伦敦及东北铁路（L. & N.E.）
 292
 1
 1
-14. Brit. American Tobacco
+14. 英美烟草公司（Brit. American Tobacco）
 898
 5
 7
-15. Army & Navy Stores
+15. 陆海军百货商店（Army & Navy Stores）
 1,039
 0
 4
-16. Lloyd’s Bank
+16. 劳埃德银行（Lloyd's Bank）
 586
 10
 10
-17. Atlas Assurance
+17. 阿特拉斯保险公司（Atlas Assurance）
 922
 4
 5
-18. Telegrams
+18. 电报费（Telegrams）
 16
 7
-19. Maple
+19. 梅普尔公司（Maple）
 90
 19
 6
-20. Mappin & Webb
+20. 麦平与韦布公司（Mappin & Webb）
 463
 4
 5
-21. Amalgamated Oils
+21. 联合石油公司（Amalgamated Oils）
 748
 5
 7
-22. War Loan 4½%
+22. 四厘半战时公债（War Loan 4½%）
 568
 2
 3
-23. Canadian Govt. 3½%
+23. 加拿大政府三厘半公债（Canadian Govt. 3½%）
 958
 5
 6
-24. Balances
+24. 结余（Balances）
 17
 3
-25. Metropolitan Railway
+25. 大都会铁路（Metropolitan Railway）
 812
 10
 4
 26.
-*Daily Looking Glass*
-Ord.
+*《每日明镜报》*（Daily Looking Glass）
+普通股（Ord.）
 895
 19
 8
-27. J. Barker
+27. 詹姆斯·巴克公司（J. Barker）
 371
 18
 11
@@ -6388,9 +6386,9 @@ Without waiting to consider whether this might refer to himself, in which case h
 
 在苏格兰场，无论什么东西，一句话就能在顷刻间办妥。他打电话给一名下属，急令立刻搞来一本《简明牛津词典》，马上送到他这里。
 
-五分钟后，他已经迫不及待地翻动书页。找到第 328 页只费了一两秒，再花一秒往下数到第 6 个词。那个词是“French”（弗伦奇）。
+五分钟后，他已经迫不及待地翻动书页。找到第 328 页只费了一两秒，再花一秒往下数到第 6 个词。那个词是「弗伦奇」（French）。
 
-他顾不上琢磨这个词会不会正指他自己——若是指他，谜底便已揭开；若是巧合，那就还没戏——便急急地转向下一个数字。第 568 页，第 5 个词，是“On”（在）。
+他顾不上琢磨这个词会不会正指他自己——若是指他，谜底便已揭开；若是巧合，那就还没戏——便急急地转向下一个数字。第 568 页，第 5 个词，是「在」（On）。
 
 ===Original===
 “French on.” Still it might make sense or it might not. He looked up No. 3.
@@ -6402,13 +6400,13 @@ The remaining words came easily until he came to number 17, Atlas Assurance £92
 > “French on your track rendezvous victory hotel lee d s if i fail take your own ticket boat leave s on twenty six t h.”
 
 ===Chinese===
-“French on”（弗伦奇在）。这样成不成话，还说不定。他接着查第 3 项。
+「弗伦奇在」（French on）。这样成不成话，还说不定。他接着查第 3 项。
 
-第 1,039 页上第 4 个词是“Your”（你的）。“French on your”（弗伦奇在……你）顺顺当当地连了下来；等他查到第 4 项，发现第 936 页上第 9 个词是“Track”（踪迹），一切疑虑烟消云散。“French on your track”——弗伦奇盯上你了。他可真是把谜底抓了个正着！
+第 1,039 页上第 4 个词是「你的」（Your）。「弗伦奇在你的」（French on your）顺顺当当地连了下来；等他查到第 4 项，发现第 936 页上第 9 个词是「踪迹」（Track），一切疑虑烟消云散。「弗伦奇盯上你了」（French on your track）。他可真是把谜底抓了个正着！
 
-余下的词一个个水到渠成，直到第 17 项——阿特拉斯保险 922 英镑 4 先令 5 便士——卡了壳。第 922 页第 9 个词讲不通。但他已经走了这么远，这个小障碍难不住他多久。没过几秒他就看出，把紧随其后的那一行——英镑栏没有数字的那一行——的先令便士数加到 922 英镑那项上，就找到了他要的词。道理很简单：在词典的那一页上，所要的词前面不止三十个词。19 加 11 等于 30，这是先令便士一行所能显示的最大数，因此大于 30 的数就需要两行先令便士合配一行英镑。“电报费”一项显然是写来遮人耳目的，他很快又看出“结余”一项也是出于同样的目的。此后只消几分钟便把所有的词都查了出来，不一会儿，他向后一靠，端详着自己这番劳动大功告成的成果。
+余下的词一个个水到渠成，直到第 17 项——阿特拉斯保险 922 英镑 4 先令 5 便士——卡了壳。第 922 页第 9 个词讲不通。但他已经走了这么远，这个小障碍难不住他多久。没过几秒他就看出，把紧随其后的那一行——英镑栏没有数字的那一行——的先令便士数加到 922 英镑那项上，就找到了他要的词。道理很简单：在词典的那一页上，所要的词前面不止三十个词。19 加 11 等于 30，这是先令便士一行所能显示的最大数，因此大于 30 的数就需要两行先令便士合配一行英镑。「电报费」一项显然是写来遮人耳目的，他很快又看出「结余」一项也是出于同样的目的。此后只消几分钟便把所有的词都查了出来，不一会儿，他向后一靠，端详着自己这番劳动大功告成的成果。
 
-> “弗伦奇 在 你的 踪迹 会合 胜利 旅馆 利 d s 如果 我 失手 拿 你 自己的 票 船 开 s 在 二十 六 t h”
+> 「弗伦奇 在 你的 踪迹 会合 胜利 旅馆 利兹（lee-d-s） 如果 我 失手 拿 你 自己的 票 船 启航（leave-s） 在 二十六日（twenty-six-t-h）」
 
 ===Original===
 This as it stood was clear, but he rewrote it, putting in stops and capitals, and joining the broken words.
@@ -6420,7 +6418,7 @@ So they were trying to escape by sea, Mrs. Vane and the person who had sent her
 ===Chinese===
 这一串词原样看下来意思已经清楚，但他仍重新誊写一遍，加上标点和大写，把拆散的碎词拼合起来。
 
-> “弗伦奇盯上你了。会合地点：利兹胜利旅馆。若我失手，你自己拿票。船二十六日启航。”
+> 「弗伦奇盯上你了。会合地点：利兹胜利旅馆。若我失手，你自己拿票。船二十六日启航。」
 
 原来他们打算走海路逃跑——文恩太太，还有给她递警告的那个人！那人是谁，弗伦奇几乎没有疑问。十有八九是文恩先生；倘若果真如此，那么在他看来，文恩先生是凶手这一点也基本毋庸置疑了。无论如何，用密码向文恩太太发出共同出逃指令的那个人，正是他要找的人。想到自己很快就能把内情查个水落石出，他不禁暗自得意。用不了多久他就能查明他们乘坐的轮船，到那时，他们就攥在他的手心里了。
 
@@ -6436,7 +6434,7 @@ Late though it was, French stuck to his task. A study of the shipping news revea
 ===Chinese===
 可是当真能攥到手里吗？他的目光落到壁炉架上方挂着的年历上，他不禁骂了一声。年历无情地提醒他：今天正是二十六日。轮船当天就已经开走了！
 
-但无论如何，下一步怎么做已经清清楚楚：他必须找到那条船。他坐下来盘算了一会儿办法，随即，密信末句的措辞引起了他的注意：“船二十六日启航。”这无疑提示着一条线索——班期并非每日一班。倘若船是天天都开，那句密信就该写成“乘下星期四的那班船”之类的话。如果这个推断不错，那就意味着这艘轮船是远洋海轮，而不只是横渡海峡的邮船。再者，逃亡的人十有八九会逃往远邦而非近邻之国，这一点也在某种程度上支持上述看法。
+但无论如何，下一步怎么做已经清清楚楚：他必须找到那条船。他坐下来盘算了一会儿办法，随即，密信末句的措辞引起了他的注意：「船二十六日启航。」这无疑提示着一条线索——班期并非每日一班。倘若船是天天都开，那句密信就该写成「乘下星期四的那班船」之类的话。如果这个推断不错，那就意味着这艘轮船是远洋海轮，而不只是横渡海峡的邮船。再者，逃亡的人十有八九会逃往远邦而非近邻之国，这一点也在某种程度上支持上述看法。
 
 那么，利兹附近有哪些港口的轮船驶往远洋呢？答案显而易见是利物浦，但未必非利物浦不可。从赫尔和格里姆斯比，甚至曼彻斯特和古尔，都有船开往外国港口。他必须把当天从利兹附近各港启航的所有远洋轮船列成一张清单。
 
@@ -6450,13 +6448,13 @@ French was a trifle hazy about the Booth Line. He knew that Manáos was in South
 He telephoned to have the information sent up to him. “The last lap!” he thought contentedly, as he pictured the arrival of the steamer at Manáos and the descent of the fugitives on to the wharf into the clutches of the waiting police. And for him it would mean not only the completion of a peculiarly worrying and difficult case, but undoubted kudos, if not actual promotion.
 
 ===Chinese===
-他给各家轮船公司总部分别打了电话，问当天启航的船上有没有姓文恩的人订过舱位；倘若没有，能否告诉他有没有一对男女符合他所描述的模样，订下了舱位。答复迟迟不来，但等接到布斯轮船公司的回音，他觉得这点时间花得不冤。对方答复说：圣约翰伍德路克鲁别墅的一位文恩先生和文恩太太，订了“伊诺克号”（Enoch）去马瑙斯的舱位，该船当天下午 3:00 离开利物浦；而且这两个人已经在利物浦上了船，据总部所知，确已起航。
+他给各家轮船公司总部分别打了电话，问当天启航的船上有没有姓文恩的人订过舱位；倘若没有，能否告诉他有没有一对男女符合他所描述的模样，订下了舱位。答复迟迟不来，但等接到布斯轮船公司的回音，他觉得这点时间花得不冤。对方答复说：圣约翰伍德路克鲁别墅的一位文恩先生和文恩太太，订了「伊诺克号」（Enoch）去马瑙斯的舱位，该船当天下午 3:00 离开利物浦；而且这两个人已经在利物浦上了船，据总部所知，确已起航。
 
 弗伦奇对布斯轮船公司的航线不甚了了。他知道马瑙斯在南美洲——想来是在巴西，但这班轮船是直达那里，还是中途停靠若干口岸——兴许还能在那些口岸追上它、就地拿人——他就不清楚了。
 
-他打电话吩咐把有关资料送上来。“最后一程了！”他心满意足地想，眼前浮现出轮船抵达马瑙斯、逃亡的人步下码头、落入恭候多时的警察之手的情景。对他来说，这不仅意味着一桩格外挠头、格外棘手的案子即将了结，还意味着无可置疑的赞誉——弄得好，还能升上一级。
+他打电话吩咐把有关资料送上来。「最后一程了！」他心满意足地想，眼前浮现出轮船抵达马瑙斯、逃亡的人步下码头、落入恭候多时的警察之手的情景。对他来说，这不仅意味着一桩格外挠头、格外棘手的案子即将了结，还意味着无可置疑的赞誉——弄得好，还能升上一级。
 
-## XVIII The S.S. *Enoch* / 十八、“伊诺克号”
+## XVIII The S.S. *Enoch* / 十八、「伊诺克号」
 
 ===Original===
 In the vast organisation of Scotland Yard the indexing of information on every available subject has been brought to something more than a fine art. If French had wished to know the number of inhabitants of Prague, the favourite recreations of the Elder Brethren of Trinity House, or the width of the Ganges at Allahabad, some notes or books of reference would immediately have been forthcoming which would have fully supplied the desired information. How much more when the question was merely one of trains and steamers. He had not long to wait for an answer to his telephone, and this revealed the fact that the Booth liner *Enoch*, which had left Liverpool on the previous afternoon, called at Havre, Oporto, Lisbon, Madeira, and Para, before completing her voyage to Manáos by a sail of a thousand miles up the Amazon. Moreover, she awaited at Havre the arrival of the Southhampton boat, the connection of which left Waterloo at 9:30 on the night of the 27th.
@@ -6468,13 +6466,13 @@ As a man of action French was unsurpassed. Within five minutes he had called an 
 “Good, Manning! That’s all right,” French approved as he took over the munitions of war. In another couple of minutes the train drew slowly out of the station, and increasing its speed as it passed the myriad lights of South London, was soon roaring through the darkness of the open country beyond.
 
 ===Chinese===
-在苏格兰场这座庞大的机构里，把天下万物的情报编列索引，早已修炼得不止是一门精妙的技艺。倘使弗伦奇想知道布拉格有多少居民、三一公会（Trinity House）的元老们平素有哪几样雅好，或是恒河在安拉阿巴德（Allahabad）处江面多宽，立刻便会有札记或参考书奉上，把所需资料供应得一应俱全。何况眼下这问题不过是火车轮船的时刻，那更不在话下。电话里的答复没有让他久等：布斯轮船公司的班轮“伊诺克号”（*Enoch*）已于前一天下午驶离利物浦，沿途停靠勒阿弗尔、波尔图、里斯本、马德拉和帕拉，最后再溯亚马孙河上行一千英里，完成这趟前往马瑙斯的航程。而且，她要在勒阿弗尔等候南安普敦来的邮船衔接，而接驳这条水路的火车，二十七日晚上 9:30 从滑铁卢车站（Waterloo）开出。
+在苏格兰场这座庞大的机构里，把天下万物的情报编列索引，早已修炼得不止是一门精妙的技艺。倘使弗伦奇想知道布拉格有多少居民、三一公会（Trinity House）的元老们平素有哪几样雅好，或是恒河在安拉阿巴德（Allahabad）处江面多宽，立刻便会有札记或参考书奉上，把所需资料供应得一应俱全。何况眼下这问题不过是火车轮船的时刻，那更不在话下。电话里的答复没有让他久等：布斯轮船公司的班轮「伊诺克号」（*Enoch*）已于前一天下午驶离利物浦，沿途停靠勒阿弗尔、波尔图、里斯本、马德拉和帕拉，最后再溯亚马孙河上行一千英里，完成这趟前往马瑙斯的航程。而且，她要在勒阿弗尔等候南安普敦来的邮船衔接，而接驳这条水路的火车，二十七日晚上 9:30 从滑铁卢车站（Waterloo）开出。
 
-“今晚就有一班！”弗伦奇急忙瞥了一眼手表，心里盘算着。此刻正是 8:42。运气*何等*凑巧！他要搭这班车走，只要时运不算太坏，不出十二个钟头，这对文恩夫妇便稳稳落进他的掌心了。
+「今晚就有一班！」弗伦奇急忙瞥了一眼手表，心里盘算着。此刻正是 8:42。运气*何等*凑巧！他要搭这班车走，只要时运不算太坏，不出十二个钟头，这对文恩夫妇便稳稳落进他的掌心了。
 
 论雷厉风行，弗伦奇无人能及。不出五分钟，他已唤来一名助手——一个名叫卡特（Carter）的精明干练的年轻警士——吩咐他当晚到滑铁卢车站会合，同乘 9:30 的欧陆列车；又派了另一个同样精明干练的帮手火速去办，把引渡令和其他必备物件送上同一班列车；还打电话叫了一辆出租汽车，送他回家一趟，把计划的变动告知太太，顺带收拾两三件行装。总而言之，多亏他这份干劲，滑铁卢车站大钟的指针还没走到 9:25，他和卡特警士已经踏上了邮船联运列车即将发车的站台。另一个精明干练的助手曼宁（Manning）正在站上候着，交来逮捕并引渡文恩先生和文恩太太的令状、护照、英镑和法郎，还有一封致勒阿弗尔法国警方的介绍函。
 
-“好样的，曼宁！这就齐了。”弗伦奇一面接过这套“作战军械”，一面赞许道。不到两分钟，列车徐徐驶出车站，掠过南伦敦的万家灯火，越开越快，不久便咆哮着冲进郊野的黑暗之中。
+「好样的，曼宁！这就齐了。」弗伦奇一面接过这套「作战军械」，一面赞许道。不到两分钟，列车徐徐驶出车站，掠过南伦敦的万家灯火，越开越快，不久便咆哮着冲进郊野的黑暗之中。
 
 ===Original===
 Fortunately, the night was calm and the boat was not crowded, so that the detectives were able to get berths and a sleep to prepare them for their toils on the following day. They reached Havre on time, and jumping into a taxi were driven to the berth of the *Enoch*, which was some distance down the docks. French hurried on board and asked to see the Captain, while Carter remained at the gangway lest the quarry, seeing French and knowing his appearance, might take fright and attempt to slip ashore.
@@ -6490,7 +6488,7 @@ French took the proffered seat as he drew from his pocket Mrs. Vane’s photogra
 
 戴维斯船长（Captain Davis）立刻接见了弗伦奇。
 
-他验看过来者的证件，和颜悦色地说：“弗伦奇先生，请坐。有什么我能效劳的，尽管吩咐。”
+他验看过来者的证件，和颜悦色地说：「弗伦奇先生，请坐。有什么我能效劳的，尽管吩咐。」
 
 弗伦奇在让出来的椅子上落座，一面从口袋里掏出文恩太太的照片，还有她本人及其丈夫的体貌描述。
 
@@ -6504,11 +6502,11 @@ The Captain glanced at him as he took the papers. He did not speak until he had 
 French was aghast. Once again had happened to him what he had so often previously experienced. When he was most sure of himself and most confident of success, that was the time of failure! How often had he taken a sporting chance, doubtful of himself and his ability to meet a situation, and the occasion had resulted in a brilliant coup. And how often, alas, had his certainty of success ended in disaster!
 
 ===Chinese===
-“船长，是这么回事，”他答道，“我正在追捕一男一女两人，他们因谋杀和抢劫受到通缉。他们自称文恩先生和文恩太太，不过我不知道这是否真姓，甚至不知道两人究竟是不是夫妻。我打听到他们在贵公司订了利物浦到马瑙斯的舱位，可我昨天夜里才查出来，于是赶紧从南安普敦渡海过来，指望能把人拿住。喏，”他把照片和材料递过去，“这是体貌描述。”
+「船长，是这么回事，」他答道，「我正在追捕一男一女两人，他们因谋杀和抢劫受到通缉。他们自称文恩先生和文恩太太，不过我不知道这是否真姓，甚至不知道两人究竟是不是夫妻。我打听到他们在贵公司订了利物浦到马瑙斯的舱位，可我昨天夜里才查出来，于是赶紧从南安普敦渡海过来，指望能把人拿住。喏，」他把照片和材料递过去，「这是体貌描述。」
 
 船长接过材料，瞥了他一眼。他把材料从头到尾看完，这才开口，语气凝重：
 
-“弗伦奇先生，恐怕这一回是他们棋高一着，把您将住了。的确有一位文恩先生和文恩太太订了舱位，甚至在利物浦上了船，可他们几乎立刻就离了船，再没有露面。我原以为是有什么意外绊住了他们回船的脚步，他们会像您这样从南安普敦赶过来，可照您这么一说，倒像是他们得知您盯上了他们，索性溜之大吉了。不过，我们最好还是见见事务长，细节他都清楚。”
+「弗伦奇先生，恐怕这一回是他们棋高一着，把您将住了。的确有一位文恩先生和文恩太太订了舱位，甚至在利物浦上了船，可他们几乎立刻就离了船，再没有露面。我原以为是有什么意外绊住了他们回船的脚步，他们会像您这样从南安普敦赶过来，可照您这么一说，倒像是他们得知您盯上了他们，索性溜之大吉了。不过，我们最好还是见见事务长，细节他都清楚。」
 
 弗伦奇大惊失色。他从前屡屡尝过的滋味，这一回又来了。每逢他最自负、最有把握的时候，偏偏就是败下阵来的时候！多少回，他自己都没底，疑心应付不了局面，硬着头皮搏上一把，结果偏偏大获全胜；可叹又有多少回，他自以为胜券在握，到头来却一败涂地！
 
@@ -6522,13 +6520,13 @@ Mr. Jennings was a shrewd, efficient-looking man of about forty, and as French b
 “There’s not much to tell,” the purser answered. “They came aboard about noon on Thursday, and Mr. Vane showed me their tickets and asked for their stateroom. The tickets were singles from Liverpool to Manáos, all OK. An upper deck stateroom, No. 12, had been reserved at the London office, and I gave the number to their cabin steward and saw him leading the way there with the luggage. About half an hour later they came back to my office and asked what time the ship sailed. I told them three o’clock. Mr. Vane said they had to go ashore to complete some business, but would be back in good time. They then left in the direction of the gangway.”
 
 ===Chinese===
-等到事务长来到，他已多少恢复了镇定。“詹宁斯先生——这位是刑事调查部的弗伦奇探长。”船长替二人引见。“詹宁斯，坐下，听听探长要问什么。就是在利物浦上船、开船前又离船的那对文恩夫妇的事。弗伦奇先生，您想问什么尽管问。”
+等到事务长来到，他已多少恢复了镇定。「詹宁斯先生——这位是刑事调查部的弗伦奇探长。」船长替二人引见。「詹宁斯，坐下，听听探长要问什么。就是在利物浦上船、开船前又离船的那对文恩夫妇的事。弗伦奇先生，您想问什么尽管问。」
 
 詹宁斯先生四十上下年纪，一副精明干练的模样。弗伦奇刚一开口，心里便踏实了几分：至少他问出来的，会是措辞简洁、观察确凿的实况陈述。
 
-“是这么回事，詹宁斯先生，”他说明道，“这对文恩夫妇因谋杀和抢劫受到通缉。我追查到他们上了贵船，昨天夜里从伦敦渡海过来，指望在这里把他们逮捕。可船长告诉我，我扑了个空。你若知道他们的情况，还请尽量见告。”
+「是这么回事，詹宁斯先生，」他说明道，「这对文恩夫妇因谋杀和抢劫受到通缉。我追查到他们上了贵船，昨天夜里从伦敦渡海过来，指望在这里把他们逮捕。可船长告诉我，我扑了个空。你若知道他们的情况，还请尽量见告。」
 
-“要说的情况不多，”事务长答道，“他们是星期四中午前后上船的，文恩先生给我看了船票，问他们的特等舱在哪儿。票是利物浦到马瑙斯的单程票，一切无误。上层甲板 12 号特等舱是伦敦营业部预留的，我把舱号交给他们的舱室侍者，亲眼看着他领路把行李送了过去。约莫半个钟头后，两人回到我的办公室，问船几点开。我告诉他们三点。文恩先生说他们必须上岸把几件事办妥，但会及早赶回船上。说完便朝舷梯那边去了。”
+「要说的情况不多，」事务长答道，「他们是星期四中午前后上船的，文恩先生给我看了船票，问他们的特等舱在哪儿。票是利物浦到马瑙斯的单程票，一切无误。上层甲板 12 号特等舱是伦敦营业部预留的，我把舱号交给他们的舱室侍者，亲眼看着他领路把行李送了过去。约莫半个钟头后，两人回到我的办公室，问船几点开。我告诉他们三点。文恩先生说他们必须上岸把几件事办妥，但会及早赶回船上。说完便朝舷梯那边去了。」
 
 ===Original===
 “Did you actually see them go ashore?”
@@ -6544,17 +6542,17 @@ Mr. Jennings was a shrewd, efficient-looking man of about forty, and as French b
 “Quite impossible. There’s not the slightest doubt they missed the boat at Liverpool.”
 
 ===Chinese===
-“你亲眼看见他们上岸了吗？”
+「你亲眼看见他们上岸了吗？」
 
-“没有，从办公室里望不见外面甲板。”
+「没有，从办公室里望不见外面甲板。」
 
-“哦，后来呢？”
+「哦，后来呢？」
 
-“晚饭后，他们的舱室侍者来问我知道不知道他们的去向。他说两人没下来用晚饭，船上各处也寻不见人影。我们四下里找了一遭，我又禀明了戴维斯船长，他下令做了一次彻底搜查。从那以后再没人见过他们，如今他们肯定不在船上。”
+「晚饭后，他们的舱室侍者来问我知道不知道他们的去向。他说两人没下来用晚饭，船上各处也寻不见人影。我们四下里找了一遭，我又禀明了戴维斯船长，他下令做了一次彻底搜查。从那以后再没人见过他们，如今他们肯定不在船上。」
 
-“他们会不会躲在什么地方，到勒阿弗尔这儿才溜上岸？”
+「他们会不会躲在什么地方，到勒阿弗尔这儿才溜上岸？」
 
-“绝无可能。毫不含糊，他们是在利物浦误了船。”
+「绝无可能。毫不含糊，他们是在利物浦误了船。」
 
 ===Original===
 “Intentionally or unintentionally?” the Captain interjected.
@@ -6570,15 +6568,15 @@ He felt ruefully sure that the whole thing was part of the elaborate laying of a
 A glance at the photograph sufficed. The original was undoubtedly that Mrs. Vane who had for a brief half-hour boarded the *Enoch*. And the description was that of Mr. Vane also. French was forced to the conclusion that his quarry had indeed, in the Captain’s words, been too many for him. He swore bitterly beneath his breath.
 
 ===Chinese===
-“是故意的还是无心的？”船长插话道。
+「是故意的还是无心的？」船长插话道。
 
-“这个我就不知道了，”詹宁斯先生答道，“但他们确实没有随我们的船开走。探长，会不会是他们上岸的当口，得知您正在追查他们？”
+「这个我就不知道了，」詹宁斯先生答道，「但他们确实没有随我们的船开走。探长，会不会是他们上岸的当口，得知您正在追查他们？」
 
-“不可能，”弗伦奇断然道，“直到昨天夜里，连我自己都不知道他们去了哪儿。”
+「不可能，」弗伦奇断然道，「直到昨天夜里，连我自己都不知道他们去了哪儿。」
 
 他心里懊恼地认定，这整件事不过是那场精心布置的疑阵中的一环，只是同船上官员们谈论这一点，看不出能讨到什么便宜。他把材料推向事务长。
 
-“詹宁斯先生，凭这些你能认出这两个人吗？”
+「詹宁斯先生，凭这些你能认出这两个人吗？」
 
 照片只消一看便足够了。照片的原主，正是那位登上*伊诺克号*前后不过半个钟头的文恩太太；体貌描述也与文恩先生相符。弗伦奇不得不承认：借船长的话说，他的猎物确实棋高一着，把他将住了。他低声狠狠咒骂了一句。
 
@@ -6594,15 +6592,15 @@ A glance at the photograph sufficed. The original was undoubtedly that Mrs. Vane
 “That will just give me time. Meantime I have a man at the gangway, and he’ll spot them if they come along.”
 
 ===Chinese===
-“你说他们在特等舱里留下了些行李，”他接着说，“我能看一看吗？”
+「你说他们在特等舱里留下了些行李，」他接着说，「我能看一看吗？」
 
-“当然可以。不过您知道，他们兴许还没走。旅客在利物浦误了船、随后追到这儿来的情形，我见过不止一回。他们随时可能露面。”
+「当然可以。不过您知道，他们兴许还没走。旅客在利物浦误了船、随后追到这儿来的情形，我见过不止一回。他们随时可能露面。」
 
-“真是那样，再好不过，”弗伦奇答道，“可我不能把指望押在这上头。你不介意的话，我现在就去看看那批行李。船几点开？”
+「真是那样，再好不过，」弗伦奇答道，「可我不能把指望押在这上头。你不介意的话，我现在就去看看那批行李。船几点开？」
 
-“约莫半个钟头后。”
+「约莫半个钟头后。」
 
-“那正好来得及。这工夫我有个人守在舷梯口，他们要是露面，逃不过他的眼睛。”
+「那正好来得及。这工夫我有个人守在舷梯口，他们要是露面，逃不过他的眼睛。」
 
 ===Original===
 There were four large suitcases in the roomy and comfortable stateroom set apart for the Vanes, as well as a number of articles of toilet and apparel which might well represent the first hurried attempt at unpacking. The suitcases were locked, but French soon opened them with his bunch of skeleton keys. And here he got confirmation of his theory that all this journey to Manáos was merely a carefully thought out plan. The cases were empty. Dummy luggage, brought in to bolster up the trick. But there was nothing in the cabin to give any hint of where the fugitives had really gone.
@@ -6616,11 +6614,11 @@ There were four large suitcases in the roomy and comfortable stateroom set apart
 ===Chinese===
 留给文恩夫妇的那间宽敞舒适的特等舱里，放着四只大衣箱，还有若干梳妆用具和衣物，瞧那样子很像是匆忙间初次开箱收拾了一半。箱子都上了锁，但弗伦奇用他那串万能钥匙很快便一一打开。这一下，他的推断得到了证实：这趟所谓马瑙斯之行，不过是精心设想出来的一步棋。箱子全是空的。假行李，抬上船专为把这套把戏撑足门面。只是舱内再没有什么东西，能透出这对逃亡者真正去向的半点风声。
 
-“不必等他们露面了，”弗伦奇冷冷地说，“这几只空箱子把底细全抖搂出来了。”
+「不必等他们露面了，」弗伦奇冷冷地说，「这几只空箱子把底细全抖搂出来了。」
 
-“恐怕确实像这么回事，”事务长承认道，“可惜我们没能早一点察觉。”
+「恐怕确实像这么回事，」事务长承认道，「可惜我们没能早一点察觉。」
 
-“没法子。我们苏格兰场的人，成天对付的就是这个。”他向这位友善的事务长道了日安，缓步离船而去。
+「没法子。我们苏格兰场的人，成天对付的就是这个。」他向这位友善的事务长道了日安，缓步离船而去。
 
 ===Original===
 But he did not leave the wharf. Though he thought it unlikely, there was still just a chance that the quarry had missed the ship and were following on. He would make sure.
@@ -6638,11 +6636,11 @@ A few minutes later French had sent a long wire to his chief at the Yard. Then a
 
 可是他直等到*伊诺克号*解缆、船头掉转朝向大海，也不见一个迟到旅客的影子。眼看班轮启航远去，他只得垂头丧气地转向自己的随员。
 
-“卡特，这一趟算是彻底砸锅了。人家把我们甩得干干净净。天晓得他们这会儿到了哪儿，兴许已走上去美国的一半水路了。找个电报局，向部里报告去吧。”
+「卡特，这一趟算是彻底砸锅了。人家把我们甩得干干净净。天晓得他们这会儿到了哪儿，兴许已走上去美国的一半水路了。找个电报局，向部里报告去吧。」
 
 几分钟后，弗伦奇已给苏格兰场的上司发去一封长电。随后闲了下来，他转向卡特警士。
 
-“哎，卡特，现在咱们拿自己怎么办？眼下才十点钟，要到晚上才回得去。整整一天，正好用来闲逛。”
+「哎，卡特，现在咱们拿自己怎么办？眼下才十点钟，要到晚上才回得去。整整一天，正好用来闲逛。」
 
 ===Original===
 Except that he believed he could do with a bit more breakfast, the Sergeant’s ideas were nebulous. French laughed at him.
@@ -6658,11 +6656,11 @@ Messieurs were pleased to be seated, and in an incredibly short space of time a 
 ===Chinese===
 卡特警士除觉得早饭不妨再补一点之外，主意一片茫然。弗伦奇不禁失笑。
 
-“我自己想的也正是这个，”他承认道，“可惜时候不巧。这边的这些人对一顿像样的早饭意味着什么毫无概念，而吃他们的午饭又嫌早了点。不过，咱们试试看。”
+「我自己想的也正是这个，」他承认道，「可惜时候不巧。这边的这些人对一顿像样的早饭意味着什么毫无概念，而吃他们的午饭又嫌早了点。不过，咱们试试看。」
 
 两人走进一家小饭馆，要咖啡和火腿煎蛋。堂倌被这一下难住了，只得把老板请了出来。老板会几句英语，总算弄明白了。
 
-“有的有的，二位先生，”他挥着双手嚷道，“火腿，鸡蛋，煎蛋饼，是这么回事吧？”他深深鞠了一躬。“马上就来，先生们。请二位先生赏光入座。”
+「有的有的，二位先生，」他挥着双手嚷道，「火腿，鸡蛋，煎蛋饼，是这么回事吧？」他深深鞠了一躬。「马上就来，先生们。请二位先生赏光入座。」
 
 二位先生果然赏光入了座。不多时——快得叫人难以置信——一盘热气腾腾的煎蛋饼端了上来，配着炸土豆片和洋葱，还有咖啡、美味的面包卷和黄油。两位饿汉把这顿饭吃得干干净净，卡特原本对法国人的评价不高，这一下涨了好几分。两人不慌不忙地用了这顿饭，可饭终究有吃完的时候，如何打发时光的问题便又迫在眼前了。
 
@@ -6678,15 +6676,15 @@ An examination of the timetables showed that they were too late for Dieppe—the
 Sergeant Carter, delighted with his superior’s condescension, hurriedly agreed, and a few minutes later the two men found themselves ascending the steps of a large building which bore over the door the legend “Gendarmerie.” Here French tendered his introduction, with the result that he was shown into the presence of and politely welcomed by the officer in charge.
 
 ===Chinese===
-“咱们不妨绕过去看看这一带海边的地方，”弗伦奇提议道，“圣马洛（St. Malo）之类的。要不然，依我说，咱们也能想个法子横穿到迪耶普（Dieppe），赶下午去纽黑文（Newhaven）的船。你说呢？”
+「咱们不妨绕过去看看这一带海边的地方，」弗伦奇提议道，「圣马洛（St. Malo）之类的。要不然，依我说，咱们也能想个法子横穿到迪耶普（Dieppe），赶下午去纽黑文（Newhaven）的船。你说呢？」
 
 卡特主张先到车站去摸摸可行性，两人便缓步往城里走去，一路被这座繁忙港口的异国生活迷住了。勒阿弗尔街道漂亮，商店和公共建筑都体面，是座好城，却算不上有趣。等走到一英里半外的车站，两人都觉得这城看得差不多了。
 
 一查时刻表才发现，去迪耶普已经来不及——不等他们赶到那里，开往英国的船早就开走了——而圣马洛呢，根本不在这一带，远在西南方几十英里之外。特鲁维尔（Trouville）就在海湾对岸，不过八九英里路，可冬天的特鲁维尔实在引不起人的兴致。
 
-“有了个主意，”弗伦奇终于开口，“咱们手里不是有给这些法国老兄的介绍信么。去拜望拜望他们，兴许还能见识见识他们的警察局。”
+「有了个主意，」弗伦奇终于开口，「咱们手里不是有给这些法国老兄的介绍信么。去拜望拜望他们，兴许还能见识见识他们的警察局。」
 
-卡特警士见上司肯屈尊俯就，喜出望外，忙不迭地赞成。几分钟后，两人已拾级登上一座大楼，门楣上题着“宪兵队”（Gendarmerie）的字样。弗伦奇在此呈上介绍信，随即被引至主管官员面前，受到彬彬有礼的欢迎。
+卡特警士见上司肯屈尊俯就，喜出望外，忙不迭地赞成。几分钟后，两人已拾级登上一座大楼，门楣上题着「宪兵队」（Gendarmerie）的字样。弗伦奇在此呈上介绍信，随即被引至主管官员面前，受到彬彬有礼的欢迎。
 
 ===Original===
 “I regret the Chief is out of town at present,” the latter said in excellent English. “He will be sorry not to have seen you. I hope that presently you will give me the pleasure of your company at lunch, and in the meantime let me know if there is anything I can do for you.”
@@ -6700,15 +6698,15 @@ French explained the circumstances. He would not stay for lunch, as he had but a
 “Of course, naturally. Well, monsieur, were I in your place I should certainly go to Caen. It is an interesting old town, well worth a visit. There is a steamer all the way, but you would scarcely have time for that; it is rather slow. I should recommend you to go to Trouville by steamer—it’s just across the bay—and then go on from there to Caen by rail. In the time at your disposal I really do not think you could do anything better.”
 
 ===Chinese===
-“很遗憾，局长先生眼下出城去了，”这位官员用一口漂亮的英语说道，“他没能见到您，一定会觉得遗憾。我希望稍后您能赏光陪我共进午餐；在此之前，若有什么我能效劳之处，还请不吝见告。”
+「很遗憾，局长先生眼下出城去了，」这位官员用一口漂亮的英语说道，「他没能见到您，一定会觉得遗憾。我希望稍后您能赏光陪我共进午餐；在此之前，若有什么我能效劳之处，还请不吝见告。」
 
 弗伦奇说明了缘由。午餐他就不叨扰了——一顿丰盛的早饭下肚还没多久——但倘若对方能指点他，在回南安普敦的船启航之前这段时间怎样打发最好，他将感激不尽。
 
-“那要到半夜才开呢，”这位法国人答道，“这一带您没来过？”
+「那要到半夜才开呢，」这位法国人答道，「这一带您没来过？」
 
-“头一回来。只是想着，够得着的地方若有什么可看的，不妨顺道看看。”
+「头一回来。只是想着，够得着的地方若有什么可看的，不妨顺道看看。」
 
-“那是自然。呃，先生，我若处在您的地位，一定去卡昂（Caen）。那是座有趣的古城，很值得一看。坐轮船可以一路直达，只是您的时间怕来不及，船也慢了些。我劝您乘轮船先到特鲁维尔——就在海湾对岸——再从那里坐火车去卡昂。以您手头这点时间，我实在想不出更好的安排了。”
+「那是自然。呃，先生，我若处在您的地位，一定去卡昂（Caen）。那是座有趣的古城，很值得一看。坐轮船可以一路直达，只是您的时间怕来不及，船也慢了些。我劝您乘轮船先到特鲁维尔——就在海湾对岸——再从那里坐火车去卡昂。以您手头这点时间，我实在想不出更好的安排了。」
 
 ===Original===
 French thanked him, and the other continued, “The steamer sails according to the tide. Today,” he glanced at an almanac, “it leaves at midday. You should get to Caen about two, and you could dine there and come back in the evening in time for your boat.”
@@ -6722,15 +6720,15 @@ The gendarme jumped on board and ran up the steps to the bridge, eagerly watched
 “*Monsieur Fr‑r‑onsh?*” he called in stentorian tones, looking inquiringly round the upturned faces. “*Monsieur Fr‑r‑onsh de Londres?*”
 
 ===Chinese===
-弗伦奇道了谢，对方接着又说：“船随潮水开行。今天，”他瞥了一眼历书，“正午启航。您两点前后可以到卡昂，在那里用了晚饭，晚间赶回来正好上您的船。”
+弗伦奇道了谢，对方接着又说：「船随潮水开行。今天，」他瞥了一眼历书，「正午启航。您两点前后可以到卡昂，在那里用了晚饭，晚间赶回来正好上您的船。」
 
-差十分十二点，弗伦奇和他的随员到了码头——他们在下山进城的路上耽搁了一阵，在大街上许多诱人的咖啡馆里挑了一家，喝了几杯博克啤酒。两人买了票，登上那艘小轮船。天气晴朗却寒冷，旅客寥寥。他们四处溜达，看着新鲜景致，最后在烟囱背风处寻到两个座位，坐下来等开船。
+差十分十二点，弗伦奇和他的随员到了码头——他们在往市区走的路上耽搁了一阵，在大街上许多诱人的咖啡馆里挑了一家，喝了几杯博克啤酒。两人买了票，登上那艘小轮船。天气晴朗却寒冷，旅客寥寥。他们四处溜达，看着新鲜景致，最后在烟囱背风处寻到两个座位，坐下来等开船。
 
 正午到了。汽笛不慌不忙地拉响，舷梯撤回岸上，缆绳松了下来。船长把嘴唇凑上通向机舱的传话筒，可命令还没出口，岸上来了岔子。呼喊声四起，一个穿宪兵蓝色制服的人朝轮船奔来，拼命挥着手势。船长停住了，松下的缆绳重新绷紧，船上船下的人都屏息等待着。
 
 那宪兵跳上船，顺着扶梯一口气奔上船桥，全船的人都眼巴巴地望着他。他对船长急速地说了几句，船长随即转身，面对下方瞪眼瞧着的乘客们。
 
-“*弗——弗伦什先生*（Fr‑r‑onsh）？”他洪钟般喊道，目光询问地扫过一张张仰起的脸。“*伦敦来的弗——弗伦什先生*？”
+「*弗——弗伦什先生*（Fr‑r‑onsh）？」他洪钟般喊道，目光询问地扫过一张张仰起的脸。「*伦敦来的弗——弗伦什先生*？」
 
 ===Original===
 “It’s you, sir,” cried Carter. “There’s something up.”
@@ -6744,15 +6742,15 @@ It was a telegram, and it contained news which, as it were, brought the Inspecto
 “Come ashore, Carter,” French cried rapidly, rushing to the side. The boat was actually moving, but the two men, jumping, reached the wharf amid the execrations of the Captain and staff.
 
 ===Chinese===
-“叫的是您哪，长官，”卡特喊道，“有情况。”
+「叫的是您哪，长官，」卡特喊道，「有情况。」
 
-弗伦奇急忙登上船桥，那宪兵递给他一只蓝色信封。“局长先生（*monsieur le chef*）发来的，”他急急敬了个礼，说完便赶着上了岸。
+弗伦奇急忙登上船桥，那宪兵递给他一只蓝色信封。「局长先生（*monsieur le chef*）发来的，」他急急敬了个礼，说完便赶着上了岸。
 
 那是一封电报，里面的消息仿佛迎头一棒，把探长惊得呆立当场。电报是苏格兰场发来的，电文如下：
 
-> “利物浦警方来电：文恩夫妇登上*伊诺克号*后并未再离船上岸。麦凯当时为缉捕亨森而监视出港船只，亲眼看见二人。他们必定仍在船上。请尾随该轮前往波尔图或里斯本。”
+> 「利物浦警方来电：文恩夫妇登上*伊诺克号*后并未再离船上岸。麦凯当时为缉捕亨森而监视出港船只，亲眼看见二人。他们必定仍在船上。请尾随该轮前往波尔图或里斯本。」
 
-“卡特，上岸！”弗伦奇急促地喊了一声，直奔船边。船已经在动了，两人纵身一跳，落在码头上，身后是船长和船员们的连声臭骂。
+「卡特，上岸！」弗伦奇急促地喊了一声，直奔船边。船已经在动了，两人纵身一跳，落在码头上，身后是船长和船员们的连声臭骂。
 
 ===Original===
 “Here, officer,” he called, beckoning to the gendarme, who had watched the proceedings with a horrified interest, “how do you get quickly to Headquarters?”
@@ -6764,13 +6762,13 @@ The man bowed, shrugged his shoulders, and indicated in dumb show that he did no
 The man understood. A smile dawned on his perturbed countenance, and with a rapid flow of French he gave the required address. In ten minutes they were once more at the gendarmerie, French still clamouring for “*Monsieur le chef*.”
 
 ===Chinese===
-“喂，长官，”他朝那宪兵招手喊道——宪兵一直怀着惊骇的兴致瞧着这一番折腾——“怎么走能最快到总局？”
+「喂，长官，」他朝那宪兵招手喊道——宪兵一直怀着惊骇的兴致瞧着这一番折腾——「怎么走能最快到总局？」
 
 那人鞠了个躬，耸耸肩，做着手势表示自己听不懂。弗伦奇拦下一辆过路的出租汽车，把同伴们塞进车里。
 
-“*局长先生*！”他冲着那位一头雾水的宪兵喊道，掏出电报敲了敲。“*局长先生*？”
+「*局长先生*！」他冲着那位一头雾水的宪兵喊道，掏出电报敲了敲。「*局长先生*？」
 
-那人恍然大悟，局促不安的脸上绽开了笑容，一串飞快的法语说出了要去的地址。十分钟后，他们再度来到宪兵队，弗伦奇嘴里还一个劲儿嚷着“*局长先生*”。
+那人恍然大悟，局促不安的脸上绽开了笑容，一串飞快的法语说出了要去的地址。十分钟后，他们再度来到宪兵队，弗伦奇嘴里还一个劲儿嚷着「*局长先生*」。
 
 ===Original===
 He was shown into the room of the same polite officer whom he had previously met.
@@ -6788,15 +6786,15 @@ The officer shrugged his shoulders.
 ===Chinese===
 他被引进了先前遇见的那位客气官员的房间。
 
-“啊，”那位说道，“这么说，我的人赶上了。电报接到了？”
+「啊，」那位说道，「这么说，我的人赶上了。电报接到了？」
 
-“接到了，长官，多蒙您费心，感激不尽。可这事我摸不着半点头脑。今天早上那几位船上的官员一口咬定，被通缉的那对夫妇没有随船开走。”
+「接到了，长官，多蒙您费心，感激不尽。可这事我摸不着半点头脑。今天早上那几位船上的官员一口咬定，被通缉的那对夫妇没有随船开走。」
 
 那位官员耸了耸肩。
 
-“想必是的，”他圆滑从容地说，“尽管如此，我想电报还是应该送到您手上，万一您想照电报的意思去追那班轮船呢。”
+「想必是的，」他圆滑从容地说，「尽管如此，我想电报还是应该送到您手上，万一您想照电报的意思去追那班轮船呢。」
 
-“我别无选择，”弗伦奇答道，“这是总部的命令。长官，可否请您再添一分好心，指点指点我的路线？语言这么隔阂，真叫我如坠云雾。”
+「我别无选择，」弗伦奇答道，「这是总部的命令。长官，可否请您再添一分好心，指点指点我的路线？语言这么隔阂，真叫我如坠云雾。」
 
 ===Original===
 The officer, who had seemed bored as to the movements of the Vanes, became once more the efficient, interested consultant. The obvious route, he said, was via Paris. It was true that you could get across country to pick up the international express at Bordeaux, but Paris was quicker and more comfortable. Fortunately, French had returned in time to catch the midday train to the capital. It left at 12:40, and he could easily reach the station and book in the twenty minutes which remained before that hour.
@@ -6896,7 +6894,7 @@ The Captain was listening with considerable interest, but it was evident that hi
 「那是自然。可是，怎么个查法？」
 「我也不知道。眼下我还没看清路数。头一件，船上每一个女人我都得见上一面，专门留意能否识破可能使过的化装。若这一着落了空，我也可能就此罢手，也可能另想别法。无论如何，总能把我捎到里斯本吧？」
 「乐意效劳。」船长那一阵火气似乎已经消了。「有什么用得着我的地方，尽管吩咐。恕我直言，我看您这是白费工夫，可凡是我办得到的便利，一定给您。」
-「多谢，船长。您会理解的：不论我自家怎么想，这件事上我做不得自家的主。眼下我只想同一事务长谈谈，把旅客名单过一过。」
+「多谢，船长。您会理解的：不论我自家怎么想，这件事上我做不得自家的主。眼下我只想同事务长谈谈，把旅客名单过一过。」
 
 ===Original===
 “That, at all events, is easily arranged,” answered Captain Davis as he touched a bell.
@@ -6974,7 +6972,7 @@ He handed over a sheet of paper which he had covered with writing during his hal
 「嗯，成，我想办得到。我总归给您想法子。我猜您的用意是：那位太太若是这样突然、这样出乎意料地撞见您，便会露出马脚？」
 「正是。不过还有下文，詹宁斯先生。那一着要奏效，须得她认得我的长相，可我想她并不认得。我要请人把这张东西当作一个节目念出来。您愿意来做吗？」
 他递过一页纸，那是他等候的半个钟头里写满的。纸上写道：
-> 「现设一奖：以下谜语猜得最佳者，赏 5 磅重巧克力一大盒：
+> 「现设一奖：以下谜语猜得最佳者，赏 5 磅重巧克力一大盒：」
 
 ===Original===
 Mr. Jennings looked somewhat mystified.
@@ -7032,7 +7030,7 @@ French was not musical, but even if he had been he would have paid but scant att
 ===Chinese===
 「啊，卡特，詹宁斯先生这就叫人给我们送晚饭来。咱们一块儿吃。今晚我有桩差事。」说着，他把计划和自己手下要扮的角色交代了一遍。卡特样样都木然地应着「是，长官」，可弗伦奇看得出，他心里大为震动。
 八点差一点，詹宁斯先生来了，招手叫他的同谋者跟上。他们疾步穿过甲板，绕过几条过道，神不知鬼不觉地到了大厅。事务长早在大门近旁摆了两把扶手椅给他们坐，外面用屏风挡着，从门口瞧不见。坐在弗伦奇那把椅子上，进屋之人的脸孔一张张都逃不过他的眼睛；卡特的座位又布置得妙，弗伦奇一眼顾不到的落座看客，全在他眼中。
-音乐会定在八点半开演，未到时辰，人们便三三两两地来了。弗伦奇膝上摊开一本小说坐在那里，不动声色地打量每一个进门的人。有一回他瞪得格外专注：一个肤色黝黑、身材微胖的女人随两个月人走了进来。他觉得她同照片有几分相像，可看着她那副外国人的做派，听着她用某种听不懂的语言急促地谈笑，他便断定这绝非他要找的女人。他唤住一个路过的侍者，一打听，原来她正是达·席尔瓦小姐——他早疑心过、又在心里开释了的那个。
+音乐会定在八点半开演，未到时辰，人们便三三两两地来了。弗伦奇膝上摊开一本小说坐在那里，不动声色地打量每一个进门的人。有一回他瞪得格外专注：一个肤色黝黑、身材微胖的女人随两个男人走了进来。他觉得她同照片有几分相像，可看着她那副外国人的做派，听着她用某种听不懂的语言急促地谈笑，他便断定这绝非他要找的女人。他唤住一个路过的侍者，一打听，原来她正是达·席尔瓦小姐——他早疑心过、又在心里开释了的那个。
 时辰渐近，大厅慢慢坐满了，可他哪儿也寻不出一个形迹可疑的人。时间一到，节目开场：一位知名钢琴家先来了一段短奏——此番正是为养病才作马德拉（Madeira）之游的。
 弗伦奇不懂音乐，可就算懂，今晚他也无暇理会节目。他正忙着偷偷审视四周男女的面孔呢。他迷迷糊糊地觉出，那位名钢琴家用一场辉煌而娴熟至极的手指绝技收了尾；两位女士——还是三位来着？——唱了歌；一位嗓音深沉的男低音吼了一支什么，他猜是支苏格兰歌；一位娴静而颇为秀丽的姑娘用小提琴拉了一段悦耳的调子——就在这时，他的注意力猛地惊醒过来，怀着期待的震颤，钉在了眼前正发生的事上。詹宁斯先生登上了台。
 
@@ -7138,7 +7136,7 @@ The next point was to procure some ready money immediately after the crime, to e
 
 正是这份对巴西和美国的了解，给她的计划打下了根基。巴西是作案之后退隐的理想国度，他们首先着手的便是安排一条通往彼处的退路。他们以文恩先生和文恩太太的身份在这一带颇有名气，办齐取得巴西护照所需的证明文书与介绍信毫不费事。护照到手之后，杜克又伪造了一套相似的证明和信件，署的是达·席尔瓦（da Silva）的姓氏；再借温特小姐的戏剧化装之术，把两人装扮成相应的角色，前往同一办事处二次申请，又以化名取得了两本护照。如此一来，他们手里便有了两套巴西护照，分署文恩与达·席尔瓦两个姓氏。
 
-下一桩事，是作案之后立刻弄到一笔现钱，好让逃亡者购买去巴西的必需船票，并应付必然会接踵而至的种种开销。为达到这个目的，才安排了文恩太太那趟纽约之行。她将乘一家轮船公司的船去，随即换另一家的船返回。归途海上，她要仔细观察船上旅客，挑出所能寻见的最合宜冒名顶替的人。她要与这个女人结交，把她的底细打听得一清二楚，还要细细端详她，好为行骗收集尽可能多的材料。抵达南安普敦（Southampton）后，她要到车站为那位被冒名者送行，探明她的去向，然后寻一家旅馆，把容貌作必要的改扮，再顶着新身份前往伦敦，投宿到不大可能撞见对方的地方。次日她要去见威廉斯（Williams），若到此为止一切顺遂，便从公用电话间打电话给杜克，好让他着手去办他那一部分。最后，再于当晚9点45分（9:45）在霍尔本（Holborn）地铁站的紧急楼梯上与他碰面，从他手里接过预定留给威廉斯的那份赃物。
+下一桩事，是作案之后立刻弄到一笔现钱，好让逃亡者购买去巴西的必需船票，并应付必然会接踵而至的种种开销。为达到这个目的，才安排了文恩太太那趟纽约之行。她将乘一家轮船公司的船去，随即换另一家的船返回。归途海上，她要仔细观察船上旅客，挑出所能寻见的最合宜冒名顶替的人。她要与这个女人结交，把她的底细打听得一清二楚，还要细细端详她，好为行骗收集尽可能多的材料。抵达南安普敦（Southampton）后，她要到车站为那位被冒名者送行，探明她的去向，然后寻一家旅馆，把容貌作必要的改扮，再顶着新身份前往伦敦，投宿到不大可能撞见对方的地方。次日她要去见威廉斯（Williams），若到此为止一切顺遂，便从公用电话间打电话给杜克，好让他着手去办他那一部分。最后，再于当晚 9 点 45 分在霍尔本（Holborn）地铁站的紧急楼梯上与他碰面，从他手里接过预定留给威廉斯的那份赃物。
 
 ===Original===
 In the meantime, Duke was to pacify Gething by promising him a full explanation of the apparent discrepancies, together with a sight of the actual cash needed to put matters right, on the receipt of certain letters from America. He was also to get together as large a collection of stones as he possibly could. He was then to ask Gething to meet him at the office on the evening in question﻿—the evening of the day of Miss Winter’s first interview with Williams﻿—to go into the whole matter and see the proofs that all was right. Having thus got Gething into his power, he was to murder him, take out the diamonds and some money that was also in the safe, and having handed over to Miss Winter the few stones for Williams, go home as quickly as possible with the remainder.
@@ -7166,7 +7164,7 @@ As Duke he travelled down on the boat train to Harwich, choosing his carriage so
 ===Chinese===
 在两个同谋看来，案发后事态进展得如此顺遂，以致他们起初并没有启动第三道保障。他们甚至开始觉得，连退隐巴西都大可不必，尽可以照旧在伦敦过原先的日子。可是弗伦奇探长对杜克随口提了一句，说他已查明那个行踪飘忽的X太太（Mrs. X）就是西西·温特小姐——这句话表明，他们那座纸牌搭起的屋子正在坍塌，立即出逃已刻不容缓。杜克不敢亲赴克鲁别墅，便用两人事先约定的密码写下了警报。然而，冥冥中偏有那种专爱搅乱凡人生计与筹谋的奇巧机缘——他刚把信投进邮筒，这对罪人竟在一列地铁火车里碰上了。两人在一条过道里磨蹭到四下无人，杜克便把消息当面说了。接下来，温特小姐犯下了断送他们两人的小错——她把杜克说过已寄出密码信这茬忘了个干净，径自出逃，任那封信留在那里，落进了警方之手。
 
-随后杜克便着手实施他的第三道保障——伪造一出自杀，好为自己的失踪给出交代。此计用的是一套他们事先精心推演过的把戏，而且他们还打算在布斯轮船公司的邮船上如法炮制，万一起了疑心，好把侦探们引开。他以杜克的身份，在库克旅行社（Cook’s）买了一张由伦敦取道哈里奇（Harwich）往阿姆斯特丹的往返票，订好当夜的卧铺，并让那职员把杜克其人的相貌牢牢记住。随后他前往利物浦街（Liverpool Street）车站，又以文恩的身份，按同一路线买了一张伦敦至布鲁塞尔（Brussels）的往返票。以杜克身份，他持有那本偶赴阿姆斯特丹时使用的护照；以文恩身份，他则有一本荷兰及比利时护照——那是一年半前他和温特小姐去那边小住度假时办下的。
+随后杜克便着手实施他的第三道保障——伪造一出自杀，好为自己的失踪给出交代。此计用的是一套他们事先精心推演过的把戏，而且他们还打算在布斯轮船公司的邮船上如法炮制，万一起了疑心，好把侦探们引开。他以杜克的身份，在库克旅行社（Cook's）买了一张由伦敦取道哈里奇（Harwich）往阿姆斯特丹的往返票，订好当夜的卧铺，并让那职员把杜克其人的相貌牢牢记住。随后他前往利物浦街（Liverpool Street）车站，又以文恩的身份，按同一路线买了一张伦敦至布鲁塞尔（Brussels）的往返票。以杜克身份，他持有那本偶赴阿姆斯特丹时使用的护照；以文恩身份，他则有一本荷兰及比利时护照——那是一年半前他和温特小姐去那边小住度假时办下的。
 
 他以杜克的身份乘邮船列车南下哈里奇，特意挑了车厢，好排在最前头登船。他在售票处交了票，领到登岸票，被引到自己的客舱。在舱里，他安顿好随身物件，留下了给女儿的字条。然后他化装成文恩的模样，趁人不备溜出客舱，缀上从火车下来的最后几名掉队旅客，出示第二张票，被引进他以文恩名义订下的客舱。第二天，他顶着文恩的身份登岸，把杜克已死的确凿铁证留在了身后。
 
@@ -7177,8 +7175,8 @@ The scheme as a whole worked out according to plan﻿—save for Miss Winter’s
 
 It remains merely to say that some weeks later Reginald Ainsley Duke paid the supreme penalty for his crimes, and his daughter, hating London and England for the terrible memories they held, allowed herself to be persuaded for the third time to fix the date of the wedding with Charles Harrington, and to seek happiness with him on his brother’s ranch in Southern California. The firm of Duke & Peabody weathered the storm, and the surviving partners did not forget the Gething sisters when balancing their accounts.
 ===Chinese===
-在鹿特丹（Rotterdam），他买了取道赫尔回程的船票，随后前往利兹（Leeds），在胜利旅馆（Victory Hotel）住下，一直住到*伊诺克号*（Enoch）启航之日。他和温特小姐在利兹开往利物浦的火车上会合，登上邮船后，便试图故技重施——用杜克伪造自杀的那套把戏，甩脱可能追来的侦探。他们买了两套船票：一套在库克旅行社买的，以文恩的名义前往马瑙斯（Manáos）；另一套在布斯轮船公司营业所买的，以达·席尔瓦的名义前往帕拉（Para）。两次都订了特等舱，也都设法让职员记住他们各自的相貌身份。他们还置办了大、小两套提箱：小箱里装着衣物和钻石，贴上“达·席尔瓦”的标签；大箱则贴“文恩”的标签。随后他们把“达·席尔瓦”小箱装进“文恩”大箱，以文恩夫妇的身份登船，被引进自己的客舱。两人又以文恩夫妇的身份回到事务长那里，说要上岸去。他们朝舷梯的方向走上甲板，却不跨过舷梯，而是折回自己的客舱，改扮成达·席尔瓦夫妇的模样，取出小巧的达·席尔瓦提箱，趁人不见溜出客舱，重新回到事务长面前，装出刚刚登船的样子。
+在鹿特丹（Rotterdam），他买了取道赫尔回程的船票，随后前往利兹（Leeds），在胜利旅馆（Victory Hotel）住下，一直住到*伊诺克号*（Enoch）启航之日。他和温特小姐在利兹开往利物浦的火车上会合，登上邮船后，便试图故技重施——用杜克伪造自杀的那套把戏，甩脱可能追来的侦探。他们买了两套船票：一套在库克旅行社买的，以文恩的名义前往马瑙斯（Manáos）；另一套在布斯轮船公司营业所买的，以达·席尔瓦的名义前往帕拉（Para）。两次都订了特等舱，也都设法让职员记住他们各自的相貌身份。他们还置办了大、小两套提箱：小箱里装着衣物和钻石，贴上「达·席尔瓦」的标签；大箱则贴「文恩」的标签。随后他们把「达·席尔瓦」小箱装进「文恩」大箱，以文恩夫妇的身份登船，被引进自己的客舱。两人又以文恩夫妇的身份回到事务长那里，说要上岸去。他们朝舷梯的方向走上甲板，却不跨过舷梯，而是折回自己的客舱，改扮成达·席尔瓦父女的模样，取出小巧的达·席尔瓦提箱，趁人不见溜出客舱，重新回到事务长面前，装出刚刚登船的样子。
 
 整个计划大体上按部就班地实现了——只是温特小姐失了手，忘了等那封密码信到而取走销毁——然而当事的两人并不知情：一桩巧合险些把全盘计划葬送。案发当晚，西尔维娅（Sylvia）和哈林顿（Harrington）乘出租车从伦敦东区回来，看见杜克先生从哈顿花园（Hatton Garden）拐进霍尔本。他沿着人行道匆匆赶路，神色仓皇，同平日那副挺拔从容的气度判若两人。他模样里透着几分鬼祟，一家糖果店泻出的一道亮光照出他的脸，那张脸绷紧而憔悴。西尔维娅唯恐出了什么祸事，叫停出租车追了上去，可还没等她赶到人行道，人已不见了。不过，直到次日早餐时父亲告诉她商行出了凶案，她才把这事当了真。即便那时，她也丝毫没有想到怀疑他；实际上她早把这段偶遇忘了个干净，可当他又像是随口补上一句，说自己整晚都待在俱乐部、散了场便径直步行回家时，她记起来了。她明白他在撒谎，嫌疑便在所难免。她生怕哈林顿无意间走漏什么口风，把警方引上她父亲的踪迹，情急之下打电话约他立即见面，向他点破了种种可能的凶险。当天下午，哈林顿来告诉她商行里的情形，接着她又执意坚持婚事须待案件查明再办，给了他当头一记闷棍。然而等到她得知弗伦奇怀疑哈林顿和她本人知晓罪犯是谁，她又觉得这桩延宕的婚事或许会给他指点侦查的方向；为免如此，她放出话来，说婚礼已再度定妥。可怜的姑娘一想到万一警方捕人、自己该如何是好，心神几乎错乱，所幸她没有被逼到非拿主意不可的地步。
 
-余下的只需一句带过：数周之后，雷金纳德·安斯利·杜克为其罪行伏法，被处以极刑；他的女儿恨透了伦敦、恨透了英国——那里处处留着可怕的回忆——终于经不住劝，第三度定下与查尔斯·哈林顿（Charles Harrington）的婚期，随他前往南加利福尼亚（Southern California）他兄弟的牧场，去寻她的幸福。杜克与皮博迪商行挺过了这场风浪，劫后余生的合伙人们结账清账时，也没有忘记格辛家的姐妹们。
+余下的只需一句带过：数周之后，雷金纳德·安斯利·杜克为其罪行伏法，被处以极刑；他的女儿恨透了伦敦、恨透了英国——那里处处留着可怕的回忆——终于经不住劝，第三度定下与查尔斯·哈林顿（Charles Harrington）的婚期，随他前往南加利福尼亚（Southern California）他兄弟的牧场，去寻她的幸福。杜克与皮博迪公司挺过了这场风浪，劫后余生的合伙人们结账清账时，也没有忘记格辛家的姐妹们。

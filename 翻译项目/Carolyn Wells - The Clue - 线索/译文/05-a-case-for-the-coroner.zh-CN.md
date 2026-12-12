@@ -14,13 +14,14 @@ At these thoughts Kitty’s tears began to flow afresh, and Molly, who was alrea
 “There, there,” said Mrs. Markham, gently patting Molly’s shoulder. “Don’t cry so, dearie. It can’t do any good, and you’ll just make yourself ill.”
 
 ===Chinese===
+
 莫顿小姐径直回自己房里，掩上了房门——这正合她的脾性。马卡姆太太却去了基蒂·弗伦奇住的屋子。莫莉·加德纳也在那儿；两个姑娘披着和服式晨衣，脸色煞白，眼里噙着泪，干坐着等候那间她们已被屏退在外的屋子里再传出什么消息。
 
 马卡姆太太把伦纳德医生的话转述给她们，基蒂却按捺不住，冲口嚷道：“马德琳绝不是自杀，绝不是！我知道她以前常拿那把匕首说这种话，可她从来不是当真的；再说，她无论如何也不可能在婚礼前夜干出这种事来。我告诉你，她不是自杀！准是哪个进来偷贺礼的讨厌强盗，把她杀了。”
 
 “基蒂，亲爱的，我倒宁愿真是这样，”马卡姆太太轻抚着激动不已的姑娘的额头，说道，“可这不可能。咱们家防贼的锁啊闩啊结实得很，哈里斯又为了咱们的安全处处严加提防。”
 
-“我不管！玛迪绝不是自杀。她不会干这种事，我太了解她了。哦，天哪！这下婚礼根本办不成了！一想到那间装点起来的屋子，还有咱们原本要给新娘布置的香闺，多可怕呀！”
+“我不管！玛迪绝不是自杀。她不会干这种事，我太了解她了。哦，天哪！这下婚礼根本办不成了！一想到那间装点起来的屋子，还有咱们原本要给新娘布置的花亭，多可怕呀！”
 
 想到这些，基蒂的眼泪重新涌了出来；莫莉本已哭得浑身发软，也跟着再度落下泪来。
 
@@ -126,11 +127,12 @@ This was not entirely ingenuous, for wise little Kitty quite understood her own 
 “Yes, I know it,” asserted Kitty, with a wag of her wise little head. “I tried to persuade her that no clinging rosebud could rival a tall, proud lily, but she thoroughly believed there was someone else.”
 
 ===Chinese===
+
 “你要知道，”她接着说，像是自言自语，“大家对雍容华贵的玛迪都有几分怕。她太华贵、太有女王气派了。你简直没法想象，自己能把这样的她搂在怀里疼爱！”
 
 “那还用说！”莫莉嚷道，“我只能想象自己朝她深深打躬，要不就是毕恭毕敬地吻她的手。”
 
-“对，我就是这个意思。唉，卡尔顿先生对那种拘拘束束、端着架子的相处厌倦了——至少，她认为他厌倦了。究竟怎样我自然说不上来，只是她一心认定，他另有了心上人——是个缠人依人的‘玫瑰花蕾’一路的姑娘。”
+“对，我就是这个意思。唉，卡尔顿先生对那种拘拘束束、端着架子的相处厌倦了——至少，她认为他厌倦了。究竟怎样我自然说不上来，只是她一心认定，他另有了心上人——是个‘缠人的玫瑰花蕾’一路的姑娘。”
 
 “这事你可知道？”马卡姆太太问，“我是说，你可知道玛迪是这样想的？”
 

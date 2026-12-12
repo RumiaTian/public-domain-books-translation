@@ -6,7 +6,8 @@ My brother Ralph, who now lived with me on the edge of Ham Common, had come home
 “It must be my fault! She must have heard it from me,” said I self-reproachfully.
 
 ===Chinese===
-我的哥哥拉尔夫（Ralph）如今同我一起住在汉姆公地（Ham Common）边上，他是从澳大利亚回来的，眼睛染上了一种古怪的毛病，缘于长年暴露在那边的强烈炫光之下，一到露天便须戴上磨砂眼镜。他并没有典型殖民地客的那种红润面色，实则反倒苍白得出奇，不过据称航行途中他大半时日都困守舱位，而他那过早花白的头发更足以证明：丛林生涯的严酷，终究摧垮了一副原本结实的筋骨。我们的房东太太打头一天起就把我哥哥宠得没边，为他的身子焦心得不行，一心要请本地医生；拉尔夫却把那个行当咒骂了个遍，还专横地下令禁止她日后放任何一个医生进门，把好心的妇人吓得够呛。我只得替“这些殖民地客”的痛心偏见与暴烈言辞向她赔不是，好在老人家一哄便软。她对我哥哥一见倾心，为他做什么都嫌不够。也正是拜这位房东太太所赐，我此生头一回改口唤他拉尔夫——只因她开口把他说成、也当面称他“拉夫尔斯先生（Mr. Raffles）。”
+
+我的哥哥拉尔夫（Ralph）如今同我一起住在汉姆公地（Ham Common）边上，他是从澳大利亚回来的，眼睛染上了一种古怪的毛病，缘于长年暴露在那边的强烈炫光之下，一到露天便须戴上磨砂眼镜。他并没有典型殖民地客的那种红润面色，实则反倒苍白得出奇，不过据称航行途中他大半时日都困守舱位，而他那过早花白的头发更足以证明：丛林生涯的严酷，终究摧垮了一副原本结实的筋骨。我们的房东太太打头一天起就把我哥哥宠得没边，为他的身子焦心得不行，一心要请本地医生；拉尔夫却把那个行当咒骂了个遍，还专横地下令禁止她日后放任何一个医生进门，把好心的妇人吓得够呛。我只得替“这些殖民地客”的痛心偏见与暴烈言辞向她赔不是，好在老人家一哄便软。她对我哥哥一见倾心，为他做什么都嫌不够。也正是拜这位房东太太所赐，我此生头一回改口唤他拉尔夫——只因她开口把他说成、也当面称他“拉夫尔斯先生（Mr. Raffles）”。
 
 “这样可不行，”他对我说，“这个名字，一沾上就甩不掉。”
 
@@ -227,9 +228,10 @@ And I saw that Beefy’s ears were blue; but Raffles was feeling in his pockets 
 We lifted the plucky fellow into Raffles’s place in the pantry, locked the door on him, and put the key through the panel. Now was the moment for thinking of ourselves, and again that infernal mask which Raffles swore by came near the undoing of us both. We had reached the steps when we were hailed by a voice, not from without but from within, and I had just time to tear the accursed thing from Raffles’s face before he turned.
 
 ===Chinese===
+
 我看见比菲的耳朵已泛了青；拉夫尔斯一面说话，一面正在自己口袋里摸索。“现在让他喘口气吧，”他说罢，把手帕捂上那可怜少年的口鼻。他另一只手里握着一只空药瓶，那可怜的孩子头几声带着鼾音的喘息，便算暂时结果了他。哦，这实在歹毒，我那一份尤其歹毒：他必定早已昏沉透顶，才这么顺顺当当地走完了余下的路。我开篇便说过，此事我不以为荣；可借着把它一笔一画写出来的苦刑，这桩卑怯勾当的本相，比以往任何时候都更深地烙上了我的心头。我在自己身上——至少在当年的自己身上——看出了从前从未看得这般分明的东西。不过，容我先拿准了再说：同样的事，我断不会再来一遍。我丝毫没有掐毙这无辜少年的意思（也确实没有掐毙），一心只想把拉夫尔斯从他有生以来最绝望的困境里拔出来；况且说到底，这总比从背后给他一记闷棍强。通盘算来，我一个字也不改，这桩事，也不再哀声叹气地絮叨了。
 
-我们把这个有种的家伙抬进配膳室，安顿在拉夫尔斯方才的位置上，反锁了门，又把钥匙从门板豁口塞了出去。此刻该想想我们自己了，而拉夫尔斯奉为至宝的那张劳什子面具，又一次险些把我们俩一齐断送。我们已走到台阶，忽听得一声呼问——不来自外头，而来自里头——我刚来得及赶在他转身之前，把那可诅咒的物件从他脸上扯了下来。
+我们把这个有种的家伙抬进配膳室，安顿在拉夫尔斯方才的位置上，反锁了门，又把钥匙从门板豁口塞了进去。此刻该想想我们自己了，而拉夫尔斯奉为至宝的那张劳什子面具，又一次险些把我们俩一齐断送。我们已走到台阶，忽听得一声呼问——不来自外头，而来自里头——我刚来得及赶在他转身之前，把那可诅咒的物件从他脸上扯了下来。
 
 ===Original===
 A stout man with a blonde moustache was on the stairs, in his pyjamas like the boys.
@@ -412,13 +414,14 @@ Now, I have said that it was a very misty night (hence the whole thing), and als
 A hill seems endless in the dark, for you cannot see the end, and with the patter of bare feet gaining on us, I thought this one could have no end at all. Of course the boys could charge up it quicker than we could pedal, but I even heard the voice of their stout instructor growing louder through the mist.
 
 ===Chinese===
+
 “那就咬牙骑下去。这也怪不得你。可这坡真够魔鬼的！”
 
 “他们来了！”
 
 “来便来，”拉夫尔斯说着，挥了挥电筒——那还是我们仅有的一盏灯。
 
-黑暗里的山丘仿佛没有尽头，因为你望不见尽头；耳听得赤脚的啪嗒声步步进逼，我直疑心这一座压根儿就没有尽头。孩子们冲上坡，自然比我们蹬车快，可我连他们那位胖导师的嗓门，也正穿过雾气，一阵响似一阵。
+黑暗里的山丘仿佛没有尽头，因为你望不见尽头；耳听得赤脚的啪嗒声步步进逼，我直疑心这一座压根儿就没有尽头。孩子们冲上坡，自然比我们蹬车快，可我连他们那位胖导师的嗓门也听见了，正穿过雾气，一阵响似一阵。
 
 ===Original===
 “Oh, to think I’ve let you in for this!” I groaned, my head over the handlebars, every ounce of my weight first on one foot and then on the other. I glanced at Raffles, and in the white light of his torch he was doing it all with his ankles, exactly as though he had been riding in a Gymkhana.

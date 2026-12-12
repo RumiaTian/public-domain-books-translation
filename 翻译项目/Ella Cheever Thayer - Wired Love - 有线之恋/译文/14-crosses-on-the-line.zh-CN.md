@@ -1,4 +1,4 @@
-## XII Crosses on the Line / 十二、线路上的混线
+## XII Crosses on the Line / 第十二章 线路上的混线
 
 ===Original===
 It happened that not long after Cyn sang at a concert given in one of the principal halls of the city. Of course, a party from the Hotel Norman attended. This party consisted not only of all the young people, but also included Mrs. Simonson.
@@ -232,11 +232,12 @@ Yet, for all of her resolution, Nattie sobbed herself to sleep. Not so easy is i
 And after this there was a change in her observable even to the undiscerning Quimby. Shadows had fallen over her face, lurked in her gray eyes and around the corners of her mouth. The old restlessness had given place to a settled gloom. She was less often seen among the gay circle that gathered in Cyn’s parlor, pleading every possible excuse for staying away, and when with them, to his surprise and delight, and to Celeste’s dismay, she devoted herself to Quimby, to Jo—to anyone rather than to Clem. For most of all had she changed to him. Afraid of betraying her secret, and unable to control the pain that overpowered her when in his presence, now she knew her own heart, she avoided him in every practicable way, and seldom, even over their wire, talked with him. She was always “tired,” or “busy,” when he called her now.
 
 ===Chinese===
+
 「不！」纳蒂骄傲地昂起头，望着对面镜子里那双正凝视她的红肿眼睛，心想。「生活*必将*把它最美好的东西分给我一些；爱情不成，那就成名！我要奋斗、要坚持，直到赢得它！」
 
 然而，决心归决心，纳蒂还是抽抽噎噎地哭着睡着了。要舍弃爱情、去期待一段缺失了它最美好最甜蜜馈赠的人生，终究不是易事。
 
-打这以后，她身上起了变化，连眼力最不济的昆比都看了出来。阴翳落上了她的脸，潜进她灰色的眼睛里、嘴角边。旧日的不安分换成了化不开的郁色。人们较少再在辛客厅里那圈欢乐人群中见到她，她找出各种借口躲开；偶尔同大家在一起时，竟叫昆比又惊又喜、叫塞莱斯特大为扫兴地——她对昆比、对乔，对谁都亲热，唯独不对着克莱姆。因为变化最大的，正是她待他的方式。既怕泄露心底的秘密，又无力按捫在他面前翻涌的痛楚，如今她既已知了自己的心，便想尽一切可行的法子躲开他，连在两人共用的那条电线路上，也很少同他交谈了。如今他呼她，她不是「累了」，就是「忙着」。
+打这以后，她身上起了变化，连眼力最不济的昆比都看了出来。阴翳落上了她的脸，潜进她灰色的眼睛里、嘴角边。旧日的不安分换成了化不开的郁色。人们较少再在辛客厅里那圈欢乐人群中见到她，她找出各种借口躲开；偶尔同大家在一起时，竟叫昆比又惊又喜、叫塞莱斯特大为扫兴地——她对昆比、对乔，对谁都亲热，唯独不对着克莱姆。因为变化最大的，正是她待他的方式。既怕泄露心底的秘密，又无力按捺在他面前翻涌的痛楚，如今她既已知了自己的心，便想尽一切可行的法子躲开他，连在两人共用的那条电线路上，也很少同他交谈了。如今他呼她，她不是「累了」，就是「忙着」。
 
 ===Original===
 Clem, surprised and puzzled by this unaccountable change, at first endeavored to overcome her coolness, but ended by becoming cool in his turn, and talked and joked with Cyn more than ever. And if a touch of the shadows on Nattie’s face sometimes crept over his own, she, in her self-engrossment, did not observe it.

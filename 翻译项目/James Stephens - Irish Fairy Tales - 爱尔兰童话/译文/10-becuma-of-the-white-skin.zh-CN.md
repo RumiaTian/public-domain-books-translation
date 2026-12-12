@@ -18,7 +18,7 @@ After this Earth there is the world of the Shí. Beyond it again lies the Many-C
 This adventure of Conn the Hundred Fighter and his son Art was by the way of water, and therefore he was more advanced in magic than Fionn was, all of whose adventures were by the path of clay and into Faery only, but Conn was the High King and so the arch-magician of Ireland.
 
 ===Chinese===
-「百战」康恩（Conn the Hundred Fighter）和他儿子阿特（Art）的这场奇遇走的是水路；因此论法术，他比芬恩（Fionn）更为高深——芬恩的种种奇遇走的都是土路，而且仅止于仙境（Faery）；何况康恩身为至高王（the High King），也就顺理成章，是爱尔兰的首席大法师。
+“百战”康恩（Conn the Hundred Fighter）和他儿子阿特（Art）的这场奇遇走的是水路；因此论法术，他比芬恩（Fionn）更为高深——芬恩的种种奇遇走的都是土路，而且仅止于仙境（Faery）；何况康恩身为至高王（the High King），也就顺理成章，是爱尔兰的首席大法师。
 
 ===Original===
 A council had been called in the Many-Coloured Land to discuss the case of a lady named Becuma Cneisgel, that is, Becuma of the White Skin, the daughter of Eogan Inver. She had run away from her husband Labraid and had taken refuge with Gadiar, one of the sons of Manannán mac Lir, the god of the sea, and the ruler, therefore, of that sphere.
@@ -98,7 +98,7 @@ So far for her.
 Conn the Hundred Fighter, Ard-Rí of Ireland, was in the lowest spirits that can be imagined, for his wife was dead. He had been Ard-Ri for nine years, and during his term the corn used to be reaped three times in each year, and there was full and plenty of everything. There are few kings who can boast of more kingly results than he can, but there was sore trouble in store for him.
 
 ===Chinese===
-爱尔兰的至高王（Ard-Rí）「百战」康恩，正陷在人所能想象的最低落的情绪里，因为他的王后死了。他做至高王已有九年，任内谷物一年收割三茬，样样丰足充盈。能把王道业绩夸到他这个地步的国王没有几位，可等着他的，却是钻心的祸事。
+爱尔兰的至高王（Ard-Rí）“百战”康恩，正陷在人所能想象的最低落的情绪里，因为他的王后死了。他做至高王已有九年，任内谷物一年收割三茬，样样丰足充盈。能把王道业绩夸到他这个地步的国王没有几位，可等着他的，却是钻心的祸事。
 
 ===Original===
 He had been married to Eithne, the daughter of Brisland Binn, King of Norway, and, next to his subjects, he loved his wife more than all that was lovable in the world. But the term of man and woman, of king or queen, is set in the stars, and there is no escaping Doom for anyone; so, when her time came, Eithne died.
@@ -462,7 +462,7 @@ They told the truth to the king, but he could not bear to be parted from that sl
 “If there is such a boy I will find him,” cried the Hundred Fighter.
 
 ===Chinese===
-“真有这么一个孩子的话，我一定找到他。”「百战」康恩嚷道。
+“真有这么一个孩子的话，我一定找到他。”“百战”康恩嚷道。
 
 ===Original===
 At the end of a year Art returned to Tara. His father delivered to him the sceptre of Ireland, and he set out on a journey to find the son of a sinless couple such as he had been told of.
@@ -562,7 +562,7 @@ He landed on that lovely island, and went forward under the darting birds, under
 Having gone some distance by these pleasant ways he saw a shapely house dozing in the sunlight.
 
 ===Chinese===
-沿着这些宜人的路径走了程路，他望见一座秀美的屋宇正在阳光里打盹。
+沿着这些宜人的路径走了一程路，他望见一座秀美的屋宇正在阳光里打盹。
 
 ===Original===
 It was thatched with the wings of birds, blue wings and yellow and white wings, and in the centre of the house there was a door of crystal set in posts of bronze.

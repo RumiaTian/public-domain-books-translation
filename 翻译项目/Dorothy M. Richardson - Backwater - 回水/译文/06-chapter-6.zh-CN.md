@@ -70,7 +70,7 @@ She cleared her throat and looked out of the window thinking over a possible ope
 
 “珀恩姐妹们都叫我的名字，我想你既是教师，也会这么叫的。”米丽亚姆脱口而出。
 
-“您真是好极了。”朱莉娅答道，笑着，脸上升起一层清亮的深玫瑰红。“这让人有一到家似的。我可要竖着耳朵等您叫了。”
+“您真是好极了。”朱莉娅答道，笑着，脸上升起一层清亮的深玫瑰红。“这让人一听就像到了家似的。我可要竖着耳朵等您叫了。”
 
 “这是——”米丽亚姆笑了。“人们不喜欢说自己的名字，这不是怪事吗。”
 
@@ -96,8 +96,6 @@ Miriam gave her a list of the subjects she taught in the lower school.
 
 “您说得我发慌。”
 
----
-
 ===Original===
 Miriam looked out of the cab window, hardly hearing Julia’s next remark. The drab brick walls of King’s Cross station were coming towards them. When they had got themselves and Julia’s luggage out of the cab and into the train for Banbury Park she was still pondering uneasily over her own dislike of appearing as a successful teacher. This stranger saw her only as a teacher. That was what she had become. If she was really a teacher now, just that in life, it meant that she must decide at once whether she really meant to teach always. Everyone now would think of her as a teacher; as someone who was never going to do anything else, when really she had not even begun to think about doing any of the things that professional teachers had to do. She was not qualifying herself for examinations in her spare time as her predecessor had done. Supposing she did. This girl Julia would certainly expect her to be doing so. What then? If she were to work very hard and also develop her character, when she was fifty she would be like Miss Cramp; good enough to be a special visiting teacher, giving just a few lectures a week at several schools, talking in a sad voice, feeling ill and sad, having a yellow face and faded hair and not enough saved to live on when she was too old to work. Prospect, said the noisy train. That was it, there was no prospect in it. There was no prospect in teaching. What was there a prospect in, going along in this North London train with this girl who took her at her word?
 
@@ -109,8 +107,6 @@ She turned eagerly to Julia who was saying something and laughing unconcernedly 
 
 ===Chinese===
 她急切地转向朱莉娅，她正说着什么，边说边满不在乎地笑。“您要是想知道我过来是为了什么，我这就告诉您。我过来，是要学 Chopang（她把 Chopin 念走了样）的《葬礼进行曲》。我满脑子只有这一件事。等我弹得了肖邦的《葬礼进行曲》，就是让我管女王叫姑妈，我也不换了。”
-
----
 
 ===Original===
 “Well, my dear child, I’m sure I wish I could arrange your life for ye,” said Miss Haddie that evening. She was sitting on the edge of the schoolroom table, having come in at ten o’clock to turn out the gas and found Miriam sitting unoccupied. The room was cold and close with the long-burning gas, and Miriam had turned upon her with a scornful half laugh when she had playfully exclaimed at finding her there so late. Miss Haddie was obviously still a little excited. She had presided at schoolroom tea and Julia had filled the room with Dublin﻿—the bay, the streets, the jarveys and their outside cars, her journey, the channel boat, her surprise at England.
@@ -302,8 +298,6 @@ Miriam braced herself against Miss Haddie’s gentle shaking of her shoulders an
 
 米丽亚姆强撑着，受了哈迪小姐轻轻的摇肩，和随后印在她额头上安安静静的一吻。
 
----
-
 ===Original===
 The strengthening of her intimacy with Miss Haddie was the first of the many changes brought to Miriam by Julia Doyle. At the beginning of the spring term her two roommates were transferred to Julia’s care. The two back rooms became a little hive of girls over which Julia seemed to preside. She handled them all easily. There was rollicking and laughter in the back bedrooms, but never any sign that the girls were “going too far,” and their escapades were not allowed to reach across the landing. Her large front room was, Miriam realised as the term went on, being secretly and fiercely guarded by Julia.
 
@@ -330,15 +324,13 @@ One day she left the pathways and strayed amongst pools of shadow lying under th
 ===Chinese===
 有一天她离开了小径，信步走进大树下横陈的一片片阴影的池塘。她走近那些巨大的树干，它们形状和颜色的细节越来越清楚，她的呼吸急促起来。她觉得自己那端方的仪态裹在身上，像一件斗篷。她寻到的实在又一次正在离开她。她不安地仰头望进头顶上枝叶的森林，只觉它们陌生。她快步走回阳光里，责备地凝望那些树。它们还在那儿，一如她向来认识的样子；可它们和她之间，横着她那家庭女教师的面纱，拉得严严的，把它们凛然挡在外面。温暖、慰藉、善于倾谈的空气环绕着她，她却再得不着它的秘密了。她惶惶地四下张望。每天独自到什么地方去躲一躲，还不够。倘若她所能有的只有这些，那么总有一天，无论哪里都什么都没有了。有一两天她出来，发着热似的在公园别的地段走来走去，忿忿地质问一条条空荡荡的远景。一个下午，远远的，有一个人影快步走来，仿佛在回答她的疑问。有一刻，她的心向他呼喊出来。他若径直走来，怀着懂得，走进她的生活，她就能在知道有他在的情况下面对一切，光就会回来，一直留到最后——而且会有别的生命，一个接一个延续下去。她僵站着，发着抖。他越来越清晰，她看见一只手提包和一顶圆顶硬礼帽的轮廓；一个赶回家吃茶的北伦敦职员。她垂着头转过身去，拖着羞愧的沉重的腿，快步往家的方向走。
 
----
-
 ===Original===
 Early in May came a day of steady rain. Enveloped in a rain-cloak and sheltered under her lowered umbrella she ventured down the hill towards the shops. Near the railway arch the overshadowed street began to be crowded with jostling figures. People were pouring from the city trams at the terminus and coming out of the station entrance in a steady stream. Hard intent faces, clashing umbrellas, the harsh snarling monotone of the North London voice gave her the feeling of being an intruder. Everything seemed to wonder what she was doing down there instead of being at home in the schoolroom. A sudden angry eye above a coarse loudly talking mouth all but made her turn to go with instead of against the tide; but she pushed blindly on and through and presently found herself in a quiet side street just off the station road looking into a shop window.﻿ ﻿… “1 lb. super cream-laid boudoir note﻿—with envelopes﻿—1s.” Her eyes moved about the window from packet to packet, set askew and shining with freshness. If she had not brought so much notepaper from home she could have bought some. Perhaps she could buy a packet as a Christmas present for Eve and have it in her top drawer all the time. But there was plenty of notepaper at home. She half turned to go, and turning back fastened herself more closely against the window meaninglessly reading the inscription on each packet. Standing back at last she still lingered. A little blue-painted tin plate sticking out from the side of the window announced in white letters “Carter Paterson.” Miriam dimly wondered at the connection. Underneath it hung a cardboard printed in ink, “Circulating Library, 2d. weekly.” This was still more mysterious. She timidly approached the door and met the large pleasant eye of a man standing back in the doorway.
 
 “Is there a library here?” she said with beating heart.
 
 ===Chinese===
-五月初来了一个阴雨连绵的日子。她裹着雨篷斗篷，缩在压低的雨伞底下，壮着胆子下山往铺子那边去。铁路桥附近，被阴影罩住的街道开始挤满推推搡搡的人影。人们在终点站从城里来的电车上倾泻而下，又从车站入口源源不断地涌出来。一张张板着的、目标坚定的脸，一把把相磕相碰的伞，北伦敦口音那粗厉咆哮的单调，让她觉得自己是个闯入者。样样东西都仿佛在纳闷，她不在教室家里待着，跑到下面来做什么。一张粗大聒噪的嘴上方突然瞪过来一只怒眼，差一点让她掉头随了人流而去；可她盲目前冲，挤了过去，不多时发现自己已站在车站路旁一条安静的侧街上，正朝一扇橱窗里张望。……“上等乳白细纹闺阁信笺一磅——附信封——一先令。”她的眼睛在橱窗里从一包移到一包，斜斜摆着，透着新鲜的光泽。要是她没从家里带那么多信纸来，本可以买一点的。也许她可以买上一包，当圣诞礼物送给伊芙，一直收在最上面的抽屉里。可家里的信纸有的是。她半侧过身要走，又转回来，把自己更紧地贴在橱窗上，无意义地读着一包一包上的字。最后退后一步站定，她还是流连不去。橱窗侧面探出一块蓝漆的小铁牌，白字写着“卡特·帕特森（Carter Paterson）”。米丽亚姆懵懵懂懂地猜想这其间有什么干系。牌子底下挂着一块墨印的硬纸板：“流通图书馆，每周两便士。”这就更神秘了。她怯生生走近门口，迎上一双大大的、和气的眼睛，一个男人退立在门洞里。
+五月初来了一个阴雨连绵的日子。她裹着雨披斗篷，缩在压低的雨伞底下，壮着胆子下山往铺子那边去。铁路桥附近，被阴影罩住的街道开始挤满推推搡搡的人影。人们在终点站从城里来的电车上倾泻而下，又从车站入口源源不断地涌出来。一张张板着的、目标坚定的脸，一把把相磕相碰的伞，北伦敦口音那粗厉咆哮的单调，让她觉得自己是个闯入者。样样东西都仿佛在纳闷，她不在教室家里待着，跑到下面来做什么。一张粗大聒噪的嘴上方突然瞪过来一只怒眼，差一点让她掉头随了人流而去；可她盲目前冲，挤了过去，不多时发现自己已站在车站路旁一条安静的侧街上，正朝一扇橱窗里张望。……“上等乳白细纹闺阁信笺一磅——附信封——一先令。”她的眼睛在橱窗里从一包移到一包，斜斜摆着，透着新鲜的光泽。要是她没从家里带那么多信纸来，本可以买一点的。也许她可以买上一包，当圣诞礼物送给伊芙，一直收在最上面的抽屉里。可家里的信纸有的是。她半侧过身要走，又转回来，把自己更紧地贴在橱窗上，无意义地读着一包一包上的字。最后退后一步站定，她还是流连不去。橱窗侧面探出一块蓝漆的小铁牌，白字写着“卡特·帕特森（Carter Paterson）”。米丽亚姆懵懵懂懂地猜想这其间有什么干系。牌子底下挂着一块墨印的硬纸板：“流通图书馆，每周两便士。”这就更神秘了。她怯生生走近门口，迎上一双大大的、和气的眼睛，一个男人退立在门洞里。
 
 “这儿有图书馆吗？”她心怦怦跳着说。
 
@@ -347,8 +339,6 @@ She stood so long reading and rereading half familiar titles, *Cometh Up as a Fl
 
 ===Chinese===
 她站了许久许久，一遍遍读着那些半熟的书名——《如花而开》（Cometh Up as a Flower）、《不像别的姑娘》（Not Like Other Girls）、《雷德克利夫的继承人》（The Heir of Redcliffe）——有她和哈丽特读过的，也有她觉得同一路数的，直读到她臂下夹着一册没听过的亨格福德太太、回到华兹华斯楼时，茶点已经摆上教室桌了。她把它藏到楼上，下来吃茶，坐在她那本纸面的《桑-马斯》（Cinq-Mars）前恢复镇定——那是牛津高级考试的遗物，此刻忽然显得又丰厚又惊人。今天它拴不住她了。《疯姑娘》（The Madcap）在楼上呢，再往外，是无穷无尽的两便士一册的书和奥伊达。底层架上红皮的奥伊达，曾让她眼睛一触便赶紧逃回上层书架的安全地带。整个茶点时间，她心里都静静进行着一场讨论：当初是谁告诉她奥伊达的书是坏书、是邪恶之书的？她记起爸爸的声音说过，奥伊达是个极其能干的女人，十足是个政治家。那么她的书当然没问题，对成年人而言。让她对这些书起了好奇的，准是舞会上的什么人，一个她已经忘了的人。无论如何，不管它们是什么书，如今再没有人拦得住她，只要她想读。她想读就会读。先写信告诉伊芙。不。绝对不行。伊芙会说“最好别读，亲爱的。读了你会后悔的。你就不是原来的你了。”伊芙不一样。她无论如何不能被伊芙领着走。她必须不再被伊芙领着走——不被任何人。围桌坐着的身影，个个伏在书上，在哈迪小姐锐利的眼睛底下安安静静，不谈笑也不淘气，忽然显得又刺激又神秘。可也许铺子里的男人会吓一跳。开口要它们是不可能的；除非她能装出一副对它们一无所知的样子。
-
----
 
 ===Original===
 For the last six weeks of the summer term she sat up night after night propped against her upright pillow and bolster under the gas jet reading her twopenny books in her silent room. Almost every night she read until two o’clock. She felt at once that she was doing wrong; that the secret novel-reading was a thing she could not confess, even to Miss Haddie. She was spending hours of the time that was meant for sleep, for restful preparation for the next day’s work, in a “vicious circle” of self-indulgence. It was sin. She had read somewhere that sin promises a satisfaction that it is unable to fulfil. But she found when the house was still and the trams had ceased jingling up and down outside that she grew steady and cool and that she rediscovered the self she had known at home, where the refuge of silence and books was always open. Perhaps that self, leaving others to do the practical things, erecting a little wall of unapproachability between herself and her family that she might be free to dream alone in corners had always been wrong. But it was herself, the nearest most intimate self she had known. And the discovery that it was not dead, that her six months in the German school and the nine long months during which Banbury Park life had drawn a veil even over the little slices of holiday freedom, had not even touched it, brought her warm moments of reassurance. It was not perhaps a “good” self, but it was herself, her own familiar secretly happy and rejoicing self﻿—not dead. Her hands lying on the coverlet knew it. They were again at these moments her own old hands, holding very firmly to things that no one might touch or even approach too nearly, things, everything, the great thing that would some day communicate itself to someone through these secret hands with the strangely thrilling fingertips. Holding them up in the gaslight she dreamed over their wisdom. They knew everything and held their secret, even from her. She eyed them, communed with them, passionately trusted them. They were not “artistic” or “clever” hands. The fingers did not “taper” nor did the outstretched thumb curl back on itself like a frond﻿—like Nan Babington’s. They were long, the tips squarish and firmly padded, the palm square and bony and supple, and the large thumb joint stood away from the rest of the hand like the thumb joint of a man. The right hand was larger than the left, kindlier, friendlier, wiser. The expression of the left hand was less reassuring. It was a narrower, lighter hand, more flexible, less sensitive and more even in its touch﻿—more smooth and manageable in playing scales. It seemed to belong to her much less than the right; but when the two were firmly interlocked they made a pleasant curious whole, the right clasping more firmly, its thumb always uppermost, its fingers separated firmly over the back of the left palm, the left hand clinging, its fingers close together against the hard knuckles of the right.
@@ -362,13 +352,11 @@ It was only when she was alone and in the intervals of quiet reading that she ca
 ===Chinese===
 只有独自一人、在安静阅读的间隙里，她才重新占有一双属于她的手。同别人在一起时，它们的尺寸、它们身上女性表情的欠缺，总让她窘迫。谁也不会爱上这样一双手。爱她的人，兴许慢慢能容忍它们。它们同伊芙那白白的、胖胖的、僵挺的小手心毫无相似之处。可它们是她的力量。它们横在她同女人的世界之间。它们将做她的伴，直到终局。它们会枯萎。可骨头不会变。骨头将原封不动、带着智慧，安放在她的坟墓里。
 
----
-
 ===Original===
 She began her readings with Rosa Nouchette Carey. Reading her at home, after tea by the breakfast-room fireside with red curtains drawn and the wind busy outside amongst the evergreen shrubs under the window, it had seemed quite possible that life might suddenly develop into the thing the writer described. From somewhere would come an adoring man who believed in heaven and eternal life. One would grow very good; and after the excitement and interest had worn off one would go on, with firm happy lips being good and going to church and making happy matches for other girls or quietly disapproving of everybody who did not believe just in the same way and think about good girls and happy marriages and heaven, keeping such people outside. Smiling, wise and happy inside in the warm; growing older, but that did not matter because the adored man was growing older too.
 
 ===Chinese===
-她从罗莎·努谢特·凯里（Rosa Nouchette Carey）读起。在家读她的那些日子——早早茶之后，早餐间的炉边，红窗帘拉上了，窗外风正忙着摇弄常青灌木——生活仿佛完全有可能一变而成作家笔下的那种样子。不知从哪里会来一个崇拜你的男人，信天堂，信永生。人会变得非常善良；等那阵兴奋和兴味褪尽了，就继续下去，抿着坚定快活的嘴唇行善、上教堂、给别的姑娘牵成美满姻缘，或者安安静静地看不上每一个信仰跟你不一样、想的不是好姑娘、美满婚姻和天堂的人，把这样的人关在门外。微笑着，内里温暖而智慧而幸福；渐渐老了，可那不要紧，因为那被爱的男人也在渐渐老去。
+她从罗莎·努谢特·凯里（Rosa Nouchette Carey）读起。在家读她的那些日子——茶点之后，早餐室的炉边，红窗帘拉上了，窗外风正忙着摇弄常青灌木——生活仿佛完全有可能一变而成作家笔下的那种样子。不知从哪里会来一个崇拜你的男人，信天堂，信永生。人会变得非常善良；等那阵兴奋和兴味褪尽了，就继续下去，抿着坚定快活的嘴唇行善、上教堂、给别的姑娘牵成美满姻缘，或者安安静静地看不上每一个信仰跟你不一样、想的不是好姑娘、美满婚姻和天堂的人，把这样的人关在门外。微笑着，内里温暖而智慧而幸福；渐渐老了，可那不要紧，因为那被爱的男人也在渐渐老去。
 
 ===Original===
 Now it had all changed. The quiet house and fireside, gravity, responsibility, a greying husband, his reading profile always dear, both of them going on towards heaven, “all tears wiped away,” tears and laughter of relief after death, still seemed desirable, but “women.”﻿ ﻿… Those awful, awful women, she murmured to herself stirring in bed. I never thought of all the *awful* women there would be in such a life. I only thought of myself and the house and the garden and the man. What an escape! Good God in heaven, what an escape! Far better to be alone and suffering and miserable here in the school, alive.﻿ ﻿…
@@ -380,15 +368,11 @@ Then there’ll be whole heaps of books, millions of books I can’t read﻿—p
 
 再往后，还会有整堆整堆的书，几百万册我读不了的书——说不定几乎所有的书。她又满怀希望地拿起一册罗莎，出没于它那家常生活的深处。“我走得太远了。”……要是罗莎·努谢特·凯里认识我，她会把我写成那种被逐出幸福之家的坏角色。我是某种坏的、不单纯的女人。哦，该死，该死，她叹道。我不知道。她那双手仿佛在嘲弄她，拦住她的去路。
 
----
-
 ===Original===
 Then came a series of Mrs. Hungerford﻿—all the volumes she had not already read. She read them eagerly, inspirited. The gabled country houses, the sunlit twilit endless gardens, the deep orchards, the falling of dew, the mists of the summer mornings, masses of flowers in large rooms with carved oaken furniture, wide staircases with huge painted windows throwing down strange patches of light on shallow thickly carpetted stairs. These were the things she wanted; gay house-parties, people with beautiful wavering complexions and masses of shimmering hair catching the light, fragrant filmy diaphanous dresses; these were the people to whom she belonged﻿—a year or two of life like that, dancing and singing in and out the houses and gardens; and then marriage. Living alone, sadly estranged, in the house of a husband who loved her and with whom she was in love, both of them thinking that the other had married because they had lost their way in a thunderstorm or spent the night sitting up on a mountaintop or because of a clause in a will, and then one day both finding out the truth.﻿ ﻿… That is what is meant by happiness﻿ ﻿… happiness. But these things could only happen to people with money. She would never have even the smallest share of that sort of life. She might get into it as a governess﻿—some of Mrs. Hungerford’s heroines were governesses﻿—but they had clouds of hair and were pathetically slender and appealing in their deep mourning. She read volume after volume, forgetting the titles﻿—the single word “Hungerford” on a cover inflamed her. Her days became an irrelevance and her evenings a dreamy sunlit indulgence. Now and again she wondered what Julia Doyle would think if she knew what she was reading and how it affected her﻿—whether she would still watch her in the way she did as she went about her work pale and tired, whether she would go on guarding her so fiercely?
 
 ===Chinese===
 接着来了一整套亨格福德太太——凡她还没读过的卷册全来了。她读得急切，读得振奋。带山墙的乡间宅邸，阳光薄暮里望不到头的花园，深深的果园，露水降落，夏晨的雾霭，一间间大房间里成团的花，配着雕花橡木家具，宽阔的楼梯，巨大的彩绘窗在铺着厚毯的浅浅梯级上投下一块块奇异的亮斑。这些正是她要的东西；欢快的宅邸聚会，肤色明艳流光、一头浓发闪亮承光的人们，芬芳的、薄雾似的轻纱裙；这些才是她所属的人们——过上一年两年那样的日子，又唱又跳地出入一幢幢宅子和花园；然后结婚。独自生活，哀哀地疏离，住在一位爱她、而她也爱着的丈夫的宅子里，两个人各自以为对方成婚，不过是因为在雷雨里迷了路，或是在山顶上枯坐了一夜，或是因为遗嘱里的一则条款，然后有一天，两人双双发现真相。……这才是所谓的幸福……幸福。可这些事只会落到有钱人头上。那样的生活，她连最小的一份也永远不会沾到。她也许能以家庭教师的身份混进去——亨格福德太太笔下的女主人公有些就是家庭教师——可她们云雾般的浓发，她们深丧服中那楚楚动人的纤弱。她一册接一册地读，书名都忘了——封面上的“亨格福德”一个字就让她浑身火热。她的白昼成了无关紧要的杂事，她的夜晚成了一场光天化日的、沉酣的纵乐。她不时想，要是朱莉娅·多伊尔知道她在读什么、知道这些书怎么牵动她，会作何感想——她还会那样守望她吗，望着她脸色苍白、拖着疲惫做她的活计；她还会那样凶猛地护着她吗？
-
----
 
 ===Original===
 At last exasperated, tired of the mocking park, the mocking happy books, she went one day to the lower shelf, and saying very calmly, “I think I’ll take a Ouida,” drew out *Under Two Flags* with a trembling hand. The brown-eyed man seemed to take an interminable time noting the number of the book, and when at last she got into the air her limbs were heavy with sadness. That night she read until three o’clock and finished the volume the next night at the same hour, sitting upright when the last word was read, refreshed. From that moment the red-bound volumes became the centre of her life. She read *Moths* and *In Maremma* slowly word by word, with an increasing steadiness and certainty. The mere sitting with the text held before her eyes gave her the feeling of being strongly confronted. The strange currents which came whenever she was alone and at ease flowing to the tips of her fingers, seemed to flow into the book as she held it and to be met and satisfied. As soon as the door was shut and the gas alight, she would take the precious, solid trusty volume from her drawer and fling it on her bed, to have it under her eyes while she undressed. She ceased to read her Bible and to pray. Ouida, Ouida, she would muse with the book at last in her hands. I want bad things﻿—strong bad things.﻿ ﻿… It doesn’t matter, Italy, the sky, bright hot landscapes, things happening. I don’t care what people think or say. I am older than anyone here in this house. I am myself.
@@ -396,23 +380,17 @@ At last exasperated, tired of the mocking park, the mocking happy books, she wen
 ===Chinese===
 终于，恼透了，受够了那嘲弄人的公园、嘲弄人的幸福书本，有一天她走到最底层的书架前，嘴上极平静地说着“我想借一本奥伊达”，手却发着抖抽出《双旗之下》（Under Two Flags）。那棕眼睛的男人登记书号，似乎用了没完没了的工夫，等她终于走到露天里，四肢沉甸甸地盛满悲伤。那一夜她读到三点，第二夜同一时刻读完全书，读完最后一个字，端坐起来，精神一爽。从那一刻起，那几册红皮书成了她生活的中心。她读《蛾》（Moths），读《在马雷玛》（In Maremma），一个字一个字慢慢地读，越读越安稳，越读越确定。仅仅把书页擎在眼前坐着，就给她一种被坚强地正面对峙的感觉。每当她独自又安适时便流向指尖的那些奇异的电流，仿佛在她捧着书的时候流进了书里，得到回应，得到满足。门一关，灯一点，她便从抽屉里取出那珍贵的、沉实的、可靠的卷册，把它抛到床上，好让脱衣裳时它一直在她眼底。她不再读《圣经》，不再祷告。奥伊达，奥伊达，她会捧着书终于落到手里时这样冥想。我要坏东西——强烈而有力的坏东西。……都不要紧，意大利，天空，明亮灼热的风景，种种发生着的事。人们怎么想、怎么说，我都不在乎。我比这宅子里任何人都年长。我就是我自己。
 
----
-
 ===Original===
 … If you had loved, if you loved, you could die, laughing, gasping out your life on a battlefield, fading by inches in a fever-swamp, or living on, going about seamed and old and ill. Whatever happened to you, if you had cared, fearing nothing, neither death nor hell. God came. He would welcome and forgive you. Life, struggle, pain. Happy laughter with twisted lips﻿—all waiting somewhere outside, beyond. It would come. It must be made to come.
 
 ===Chinese===
 ……你若是爱过，你若在爱着，你就可以去死，笑着，在战场上喘尽最后一口气，在热病弥漫的沼泽里一寸一寸凋零，或者活下去，满面刻痕，老去，缠绵病榻。无论什么事落到你头上，只要你曾在乎过，就无所畏惧，不惧死，也不惧地狱。上帝来了。他会迎你，宽恕你。生命，挣扎，疼痛。扭曲着嘴唇的欢快笑声——都在外头什么地方候着，在更远处。它会来的。必须让它来。
 
----
-
 ===Original===
 Who was there in the world? Ted had failed. Ted belonged to the Rosa Nouchette Carey world. He would marry one of those women. Bob knew. Bob Greville’s profile was real. Sitting on the wide stairs at the Easter Subscription Dance, his soft fine white hair standing up, the straight line of polished forehead, the fine nose and compressed lips, the sharp round chin with the three firm folds underneath it, the point of his collar cutting across them, the keen blue eyes looking straight out ahead, across Australia. The whole face listening. He had been listening to her nearly all the evening. Now and again quiet questions. She could go on talking to him whenever she liked. Go to him and go on talking, and talking, safely, being understood. Talking on and on. But he was old. Living old and alone in chambers in Adam Street﻿—Adelphi.
 
 ===Chinese===
 这世界上还有谁呢？特德败下阵来了。特德属于罗莎·努谢特·凯里的世界。他会娶那样一个女人当中的一个。鲍勃懂。鲍勃·格雷维尔的侧影是真实的。坐在复活节订户舞会宽阔的楼梯上，他柔软纤细的白发根根立着，光洁的额头一道直线，精致的鼻子和抿紧的唇，尖圆的下巴底下三道结实的褶，领尖斜斜切过那几道褶，锐利的蓝眼睛直望前方，越过澳大利亚。整张脸都在听。差不多一整晚，他都在听她说话。时不时一个安静的问题。她愿意的话，随时可以接着同他说下去。到他那儿去，接着说，说呀，说呀，安安稳稳，被懂得。说下去，一直说下去。可他老了。老了，独自住在亚当街——阿德尔菲的单身公寓里。
-
----
 
 ===Original===
 One day just before the end of the summer term, Miss Perne asked Miriam to preside over the large schoolroom for the morning. The first and second-class girls were settled there at their written examination in English history. Rounding the schoolroom door she stood for a moment in the doorway. The sunlight poured in through the wide bay window and the roomful of quiet girls seemed like a field. Jessie Wheeler’s voice broke the silence. “It’s the Hen,” she shouted gently. “It’s the blessed Hen! Oh, *come* on. You going to sit with us?”
@@ -440,9 +418,7 @@ The room was very close. Polly Allen and Eunice Dupont, sitting together at a li
 ===Chinese===
 要是她们这会儿能一齐站起来唱歌，让她们的声音一起轰鸣着越升越高，把所有的书统统扔出窗外，她们就可以一同走下去，走进阳光里去；可她们不会愿意那样做的。她们中间几乎没有谁会愿意那样做。她们会用懂事的眼睛望望她，再望望门，然后留在原地不动。
 
-屋里闷得很。波莉·艾伦和尤妮斯·杜邦坐在屋角最暗处一张小牌桌旁，正交头接耳。米丽亚姆心怦怦跳着站起来，走过去站到她们面前。“你们俩在讲话。”她说，眼睛盯着波莉侧对全屋坐着的那副厚实的肩膀。她对面的尤妮斯靠墙坐着，朝上冲她一闪，闪出那漂亮的、转瞬即逝的笑，像从树林的暗处一闪。历史，米丽亚姆想。尤妮斯跟历史有什么相干，跟法律、亨利二世、英国宪政有什么相干？“不许讲话，”她冷冷地说，一面看着她，一面觉得自己仿佛剥光了尤妮斯那些漂亮衣裳，正一刀一刀刺她那柔软滚圆的身体，“在考场上。你们看不见吗？”尤妮斯苍白的脸发青了。“第一，这不公平；第二，搅扰别人。”作弊的人，看他们笑那一下就认得出，她在走回去的路上想。尤妮斯安安静静地笑了两三声。“这些北伦敦姑娘跟学问有什么相干？”……巴恩斯可没有一个姑娘像尤妮斯这样的。就连顶漂亮的姑娘也……是有教养的。
-
----
+屋里闷得很。波莉·艾伦和尤妮斯·杜邦坐在屋角最暗处一张小牌桌旁，正交头接耳。米丽亚姆心怦怦跳着站起来，走过去站到她们面前。“你们俩在讲话。”她说，眼睛盯着波莉侧对全屋坐着的那副厚实的肩膀。她对面的尤妮斯靠墙坐着，朝上冲她一闪，闪出那漂亮的、转瞬即逝的笑，像从树林的暗处一闪。历史，米丽亚姆想。尤妮斯跟历史有什么相干，跟法律、亨利二世、英国宪政有什么相干？“不许讲话，”她冷冷地说，一面看着她，一面觉得自己仿佛剥光了尤妮斯那些漂亮衣裳，正一刀一刀刺她那柔软滚圆的身体，“在考场上。你们不明白吗？”尤妮斯苍白的脸发青了。“第一，这不公平；第二，搅扰别人。”作弊的人，看他们笑那一下就认得出，她在走回去的路上想。尤妮斯安安静静地笑了两三声。“这些北伦敦姑娘跟学问有什么相干？”……巴恩斯可没有一个姑娘像尤妮斯这样的。就连顶漂亮的姑娘也……是有教养的。
 
 ===Original===
 That afternoon Miriam spent her hour of leisure in calling on the Brooms to enquire for Grace, who had been ill the whole of the term. She found the house after some difficulty in one of a maze of little rows and crescents just off the tram-filled main road. “She’s almost perfect﻿—almost perfection,” said Mrs. Philps, the Aunt Lucy Miriam had heard of and seen in church.
@@ -452,7 +428,7 @@ They had been together in the little drawing-room talking about Grace from the m
 ===Chinese===
 那天下午，米丽亚姆把闲暇的钟头用在了拜访布鲁姆一家、探问格蕾丝的病上——她病了整整一个学期了。她在有轨电车穿梭的大路旁边，那一片迷宫似的小排屋和小月牙街里费了些周折才找到那房子。“她差不多完美了——几乎是十全十美。”菲尔普斯太太（Mrs. Philps）说——正是米丽亚姆听说过、也在教堂里见过的那位露西姨妈。
 
-她们在那间小客厅里一坐下来就谈格蕾丝——从米丽亚姆被领进来的那一刻起，菲尔普斯太太正坐在关闭的花房门旁一张矮椅里，缝补一块抹布。上了漆的紧闭的门，两边各嵌一小条玻璃，通向一座塞得满满的花房，把小屋子衬得幽暗。在米丽亚姆眼里，它远得吓人。来这儿的路上，她穿过了辽远的距离。她在一条条栽着小树苗、铺着沥青的小路上穿行，两旁房子的正面连绵不断，近在咫尺又光秃无物，叫人无从细看——她觉得自己到达了中心，北伦敦生活的老巢和秘密。每一条电车麇集的大路旁边，想必都有这样一片街区，住着那些宽嘴巴、说话粗厉的人，他们挤满了人行道和店铺，也在公园里散步。走进这样一所小房子，同里面的人说话，就等于被这些人的生活、被那个把他们塑造成如此模样的东西，最终认领、传染。在华兹华斯楼，有珀恩姐妹和朱莉娅·多伊尔替她撑着。在这里，她孤身一人，毫无凭依。当她找到要寻的门牌号，跨过那条只隔一道铁栏与隔壁小径分开的瓷砖小径，用亮漆门环叩了叩那扇嵌铅条玻璃的门，她对未来的种种梦想便褪色了。它们永远不会实现了。它们不过是从前住过的那些宽敞宅子里如今照耀着的一部分光华。今天上午她在考场里感到的那些，也是一样。同未来毫无干系。所有的空间都在身后了。往后的东西只会越来越少。
+她们在那间小客厅里一坐下来就谈格蕾丝——从米丽亚姆被领进来的那一刻起，菲尔普斯太太正坐在关闭的花房门旁一张矮椅里，缝补一块抹布。紧闭的玻璃门，两边各嵌一小条窗玻璃，通向一座塞得满满的花房，把小屋子衬得幽暗。在米丽亚姆眼里，它远得吓人。来这儿的路上，她穿过了辽远的距离。她在一条条栽着小树苗、铺着沥青的小路上穿行，两旁房子的正面连绵不断，近在咫尺又光秃无物，叫人无从细看——她觉得自己到达了中心，北伦敦生活的老巢和秘密。每一条电车麇集的大路旁边，想必都有这样一片街区，住着那些宽嘴巴、说话粗厉的人，他们挤满了人行道和店铺，也在公园里散步。走进这样一所小房子，同里面的人说话，就等于被这些人的生活、被那个把他们塑造成如此模样的东西，最终认领、传染。在华兹华斯楼，有珀恩姐妹和朱莉娅·多伊尔替她撑着。在这里，她孤身一人，毫无凭依。当她找到要寻的门牌号，跨过那条只隔一道铁栏与隔壁小径分开的瓷砖小径，用亮漆门环叩了叩那扇嵌铅条玻璃的门，她对未来的种种梦想便褪色了。它们永远不会实现了。它们不过是从前住过的那些宽敞宅子里如今照耀着的一部分光华。今天上午她在考场里感到的那些，也是一样。同未来毫无干系。所有的空间都在身后了。往后的东西只会越来越少。
 
 ===Original===
 Admitted to the dark narrowly echoing tiled passage, she stated her errand and was conducted past a closed door and the opening of a narrow staircase which shot steeply, carpeted with a narrow strip of surprisingly green velvet carpeting, up towards an unlit landing and admitted to Mrs. Philps.

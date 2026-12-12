@@ -88,7 +88,7 @@ She made no attempt to hide her astonishment.
 
 她毫不掩饰自己的惊讶。
 
-"我看不出安妮塔·贝里尼（Anita Bellini）门上挂条锁链，跟我房间里出现一个小黄人有什么关系，"她说。
+"我看不出安妮塔·贝里尼（Anita Bellini）门上挂条锁链，跟我房间里出现一个黄脸小个子有什么关系，"她说。
 
 "大有关系——千真万确。"
 
@@ -286,11 +286,11 @@ For a moment wild hopes had surged up into Leslie's heart, but they were to die 
 "Well, we've found his mother, at any rate. The other children mostly belong to poor little working-class girls."
 
 ===Chinese===
-"那些孩子呢？"莱斯利抢在回答之前问道。
+"那些孩子呢？"莱斯利预判着他的回答问道。
 
 警长笑了笑。
 
-"其中一个是他亲生的；其他的都是她所谓的'收养'。也就是说，都是些碍事的孩子，她受人之托照看，收点微薄的周费或者一次性收一笔较大的现金。我们唯一查到下落的是一个小男孩。"
+"其中一个是她亲生的；其他的都是她所谓的'收养'。也就是说，都是些碍事的孩子，她受人之托照看，收点微薄的周费或者一次性收一笔较大的现金。我们唯一查到下落的是一个小男孩。"
 
 莱斯利心头涌起一阵狂喜的希望，但下一秒就破灭了。
 

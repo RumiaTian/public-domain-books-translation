@@ -42,7 +42,7 @@ Ask the right specialists and they would tell you why it was happening. One answ
 
 这谁不知道！问对了专家，他们会告诉你它长了多少、长得多快。一年一英亩，一月一条街，一周一个街区——专家们会冲你目光闪烁，深信这英亩、这街、这街区尽在掌控之中，毕竟他们能量得出它来。
 
-「一种纯粹的心理现象，罗斯先生。是钟摆朝更高市政紧凑度的一次摆动，一种向心聚拢，一种对相互依存之事实的成熟认知，从根本上说，是向前迈出的一步……」
+问对了专家，他们还会告诉你这究竟是为何发生的。一位专家给出一个答案，铁板钉钉保证彼此绝无雷同。「一种纯粹的心理现象，罗斯先生。是钟摆朝更高市政紧凑度的一次摆动，一种向心聚拢，一种对相互依存之事实的成熟认知，从根本上说，是向前迈出的一步……」
 
 「一种纯粹的生物现象，罗斯先生。出生率之所以下降，是由于我们的行星食谱在加工过程中流失了微量元素，造成生化缺乏。所幸局势已被及时认清，我提交给议会（the Chamber）的法案将提供……」
 
@@ -69,8 +69,6 @@ For Ross it might be his last day’s work at the Yards.
 交易钟当当敲响。一天的工作开始了。
 
 对罗斯来说，这可能是他在交易场的最后一个工作日。
-
----
 
 ===Original===
 He walked slowly from the ramp to the offices of the Oldham Trading Corporation. “Morning, Ross boy,” his breezy young boss greeted him. Charles Oldham IV’s father had always taken a paternal attitude toward his help, and Charles Oldham IV was not going to change anything that Daddy had done. He shook Ross’s hand at the door of the suite and apologized because they hadn’t been able to find a new secretary for him yet. They’d been looking for two weeks, but the three applicants they had been able to dredge up had all been hopeless. “It’s the damn Chamber,” said Charles Oldham IV, winsomely gesturing with his hands to show how helpless men of affairs were against the blundering interference of Government. “Damn labor shortage is nothing but a damn artificial scarcity crisis. Daddy saw it; he knew it was coming.”
@@ -416,7 +414,7 @@ The ready line was jammed when they got there. Ships from one or another of the 
 Protocols were uncertain. Traders argued about the first crack at the strangers and their goods. A dealer named Aalborg said the only fair system would be to give every trade there an equal opportunity to do business﻿—in alphabetical order. Everybody agreed that under no circumstances should the man from Leverett and Sons be allowed to trade﻿—everybody, except the man from Leverett and Sons. He pointed out that his firm was the logical choice because it had more and fresher experience in handling interstellar goods than any other﻿ ﻿…
 
 ===Chinese===
-信是他公司发来的。**雷达报告：发现自动驾驶之高速飞船。初测轨道显示源自星际。预计抵达交易场时间1500。未收到任何无线电讯息。不必我说你也当立即着手，全力办理。奥尔德姆。**
+信是他公司发来的。**雷达报告：发现自动驾驶之高速飞船。初测轨道显示源自星际。预计抵达交易场时间 1500。未收到任何无线电讯息。不必我说你也当立即着手，全力办理。奥尔德姆。**
 
 罗斯看向马尔科尼，对方的神色已经乱了。「我赌我知道你那封信说什么，」他开口道，嗓音里带着一丝不安的颤抖。
 

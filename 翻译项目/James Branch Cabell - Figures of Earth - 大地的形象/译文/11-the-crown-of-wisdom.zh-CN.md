@@ -53,10 +53,11 @@ And Manuel got clay and modeled the figure of a young man which had the features
 “I do not know,” said Manuel, “but I suppose it is because of a geas which is upon me to make myself a splendid and admirable young man in every respect, and not an old man.”
 
 ===Chinese===
+
 如今，对自身的疑虑既已从他心里出去，黑尔马斯过得无忧无虑，消化也见了好转，慈爱之心无穷无尽——因为一想到在黑尔马斯无所不知的地方，那些被拽到他跟前的可怜东西竟这般分不清智慧与不智慧，他就对他们生不起气来：他的一切行事都慈悲而公正，臣民们交口称颂。连王后也承认：只要习惯了那一套做派，又在「任人当擦脚垫使唤」这件事上拿出几分坚定，再一劳永逸地让他明白饭菜断断不能为他久等，那么照她想来，世上兴许还有日子过得更不如意的女人。
 曼努埃尔取来黏土，捏塑了一个年轻人的泥像：五官相貌，连同那副智慧的气度，都取自黑尔马斯国王。
 「像还是看得出来的，」国王说，「可它连我的一半丰采也没捏出来；再说，你怎么把我捏成了个年轻的毛头小子，把我的相貌跟你的相貌搅和到一块儿去了？」
-「我不知道，」曼努埃尔说，「不过我猜想，这是因为我身上加着一道誓约，要我把自己造造成一个方方面面都光彩焕发、可钦可佩的年轻人，而不是一个老人。」
+「我不知道，」曼努埃尔说，「不过我猜想，这是因为我身上加着一道誓约，要我把自己造就成一个方方面面都光彩焕发、可钦可佩的年轻人，而不是一个老人。」
 
 ===Original===
 “And does the sculpture satisfy you?” asks the King, smiling wisely.
@@ -76,9 +77,10 @@ But young Manuel replied sturdily:
 “To its shaping I consecrate youth that is strong in me, ardently yielding youth’s last least gift, who know that all grace which the gods have allotted me avails me in naught if it fails me in this. For all that a man has, that must I bring to the image I shape, that my making may live when time unmakes me and death dissevers me from the figure I make in this world of men.”
 
 ===Chinese===
+
 「我策马前行，去迎候人生为我贮藏的一切；至少这一点是确定了的：人生替我留藏的一切高贵收成，都发自一粒由我播下的种子——也由我亲手收割。因为我的誓约强而有力：或迟或早，我总要奉我的誓约行事，把我命中的结局，当作一份挣得妥妥当当、如数付给我的工钱领下，为我在世人中间造下的这尊泥像。
 「这尊泥像，早已被预见，却又从我眼前藏起，只在一场梦的光亮里远远望见一眼——待它的眉目看得更分明之后，我会再一次爱上它么，还是会有厌恶在我心里醒来？都不要紧：命运怎么说，我便怎么说——我，一个奉着誓约行事的人，到头来总能挣得一份酬劳，往最坏处说，那也是正该归我名下的，为我在世人中间造下的这尊泥像。
-「为塑造它，我把我体内健旺的青春奉作献祭，热切地交出青春最末又最微的一份礼物——我，一个心里有数的人：诸神分派给我的一切恩宠，若在这件事上接济不了我，便一切都算不得数。因为一个人所拥有的一切，我都必须带进我塑造的这个形象里，好教我这造物，在被时间拆毁我的时候，在被死亡将我与我在世人中间造下的这尊泥像生生拆散的时候，仍旧活下去。」
+「为塑造它，我把我体内健旺的青春奉作献祭，热切地交出青春最末又最微的一份礼物——我，一个心里有数的人：诸神分派给我的一切恩宠，若在这件事上接济不了我，便一切都算不得数。因为一个人所拥有的一切，我都必须带进我塑造的这个形象里，好教我这造物，在时间拆毁我的时候，在死亡将我与我在世人中间造下的这尊泥像生生拆散的时候，仍旧活下去。」
 
 ===Original===
 To this the King rather drily replied: “There is something in what you say. But that something is, I can assure you, not wisdom.”

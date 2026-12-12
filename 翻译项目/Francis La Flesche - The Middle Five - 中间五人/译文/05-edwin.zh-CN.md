@@ -218,11 +218,12 @@ Toward morning I was awakened by strange sounds on the stairs leading up to our 
 It was nearly morning, and we went right off to sleep. Suddenly we were aroused by a furious barking. Brush, Edwin, and I sprang out of bed, and rushed for the dog that with legs spread was defending the top of the stairs.
 
 ===Chinese===
+
 “是你吗，Oo-maʻ-a-be？”我问。
 
-“是我，我去追我的狗了，”他答道，和衣钻进被窝。
+“是我，我去接我的狗了，”他答道，和衣钻进被窝。
 
-“起来把衣裳脱了；哪能穿着衣裳睡！你干吗去追狗？”
+“起来把衣裳脱了；哪能穿着衣裳睡！你干吗去接狗？”
 
 “我想让你看看他，还想着咱们把他养在这儿。他是条好狗；还会凫水呢！”
 

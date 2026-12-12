@@ -153,7 +153,7 @@ He passed one of the letters across to Newton. It was addressed “Await arrival
 > “Johnson Lee.”
 
 ===Chinese===
-> 「**亲爱的 B.**：」信上写道，「我已嘱托我的银行电汇 £500 与你。但愿此款足以济你困厄，并留有余资、充作归国旅费。你尽可放心，我决不吐露一字；你的来函，自然，舍下除我之外无人能识。你的际遇实在惊人，我劝你即刻归国，往见莱斯特小姐。
+> 「亲爱的 B.：」信上写道，「我已嘱托我的银行电汇 £500 与你。但愿此款足以济你困厄，并留有余资、充作归国旅费。你尽可放心，我决不吐露一字；你的来函，自然，舍下除我之外无人能识。你的际遇实在惊人，我劝你即刻归国，往见莱斯特小姐。
 > 「你的朋友
 > 「约翰逊·李。」
 
@@ -163,7 +163,7 @@ The notepaper was headed “Rath Hall, January 13th.”
 “They came to me today. If I had seen them before, there would have been no need for the regrettable happening.”
 
 ===Chinese===
-信笺的抬头上印着「拉思府，1月13日」。
+信笺的抬头上印着「拉思府，1 月 13 日」。
 
 「这些信今天才到我手里。倘若我早些见到它们，那桩可憾之事原本就无需发生。」
 

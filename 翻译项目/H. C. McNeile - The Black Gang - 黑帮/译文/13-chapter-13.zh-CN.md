@@ -30,7 +30,7 @@ He led the way back into the study, and the other three followed him.
 
 「胡扯！」托比·辛克莱不信。
 
-「不多不少，正是他本人。彼得森亲自出马——乔装成一个姓朗摩尔的牧师。跟他一道的是亲爱的伊尔玛，裹在一身毛线衣裳里。最先识破整件事的就是伊尔玛。我压根儿没认出她来，我和彼得在休息室里议事的时候，她就坐在我俩旁边。当然，他们是和方才我踹下楼的那个废物搅在一起的——这一回，咱们是把狐狸堵进了洞。麻烦的是，他们东拼西凑一琢磨，已经认出我就是咱们这伙人的头儿。怎么认出来的，我也说不真切，但确确实实是认出来了。他们还以为我拿到了那些钻石：所以那驼背才会上门——他扔炸弹那会儿，并不知钻石就在书桌里。总之，方方面面都在渐渐明朗起来。」
+「不多不少，正是他本人。彼得森亲自出马——乔装成一个姓朗摩尔的牧师。跟他一道的是亲爱的伊尔玛，裹在一身毛线衣裳里。最先识破整件事的就是伊尔玛。我压根儿没认出她来，我和彼得在休息室里议事的时候，她就坐在我俩旁边。当然，他们是和方才我踹下楼的那个废物搅在一起的——这一回，咱们是把狐狸堵进了洞。麻烦的是，他们东拼西凑一琢磨，已经认出我就是咱们这伙人的首领。怎么认出来的，我也说不真切，但确确实实是认出来了。他们还以为我拿到了那些钻石：所以那驼背才会上门——他扔炸弹那会儿，并不知钻石就在书桌里。总之，方方面面都在渐渐明朗起来。」
 
 ===Original===
 “I’m glad you think so,” remarked Algy. “I’m dashed if I see it.”
@@ -328,7 +328,7 @@ The other’s hand fell slowly to his side, and he looked at his daughter with a
 
 「真是的，亲爱的，我看是天太热——要不也许是——」他意味深长地顿了顿，德拉蒙德笑了起来。
 
-「您一向是个好演员，卡尔，可这值得吗？这儿一个外人也没有，我还赶时间。再装是天热、或者装我喝醉了都没用，因为我这儿只有一个观众，您骗不了我，实在骗不了。经过一连串的巧合，您知道了我是黑帮的头儿。您尽可以去告诉警察——其实呢，上我那儿来的那个讨厌的小个子就威胁过要这么干。可您要是去告，我也把他们想要的告诉他们：您是谁，还有那颗炸弹的来龙去脉。这么一来，虽说我的处境会棘手，卡尔，可您和伊尔玛小姐的处境要棘手得多；至于史努克斯，那简直就是性命堪忧。我说到这儿，您听明白了吧？到此为止，我说的都是板上钉钉的事；接下来，咱们说说未定之数。依我看，老伙计，眼下只有两个疑点——就两个。一个是尊夫人在何处，一个是您的钻石在何处。那么，卡尔，咱们谈不谈正事？」
+「您一向是个好演员，卡尔，可这值得吗？这儿一个外人也没有，我还赶时间。再装是天热、或者装我喝醉了都没用，因为我这儿只有一个观众，您骗不了我，实在骗不了。经过一连串的巧合，您知道了我是黑帮的首领。您尽可以去告诉警察——其实呢，上我那儿来的那个讨厌的小个子就威胁过要这么干。可您要是去告，我也把他们想要的告诉他们：您是谁，还有那颗炸弹的来龙去脉。这么一来，虽说我的处境会棘手，卡尔，可您和伊尔玛小姐的处境要棘手得多；至于史努克斯，那简直就是性命堪忧。我说到这儿，您听明白了吧？到此为止，我说的都是板上钉钉的事；接下来，咱们说说未定之数。依我看，老伙计，眼下只有两个疑点——就两个。一个是我妻子在何处，一个是您的钻石在何处。那么，卡尔，咱们谈不谈正事？」
 
 ===Original===
 “My dear young man,” said the other resignedly, “I intended to talk business with you when you arrived if you had given me a chance. But as you’ve done nothing but talk the most unmitigated drivel since you’ve come into the room I haven’t had a chance. You appear obsessed with the absurd delusion that I am some person called Carl, and—But where are you going?”
@@ -386,7 +386,7 @@ The clergyman smiled benevolently.
 “How aptly you put things!” he murmured. “I accept your terms, and I shall look forward afterwards to the single on our own that you speak about. And now—as to details. You must bear in mind that just as Mrs. Drummond is more valuable to you than diamonds, she is also somewhat larger. In other words, it will be obvious at once whether those whom I represent have kept their side of the bargain by producing your wife. It will not be obvious whether you have kept yours. The diamonds may or may not be in your pocket, and once you have your wife in your arms again the incentive to return the diamonds would be diminished. So I suggest, Captain Drummond, that you should bring the diamonds to me—here in this room, before six o’clock as a proof of good faith. You may keep them in your possession; all that I require is to see them. I will then engage on my side to produce Mrs. Drummond within a quarter of an hour.”
 
 ===Chinese===
-「除非他们当中有人碰巧得了那种荒唐的幻觉，以为我是黑帮的头儿，」德拉蒙德答道，「那番话，是单说给尊耳听的，我的小宝贝，既然你早已知晓，便再也榨不出油水来，对吧？不，我的打算——既然咱们这是在交心——是这样的。一旦交换完成，咱们就从头开始，公公平平——就像上回那样，卡尔。你去报警占不着便宜：我去报警也占不着便宜，所以咱们就一对一地单干。我可是万分盼着把你收进我的标本收藏里去，而我也想你不至于急着要走。不过走着瞧吧，卡尔，走着瞧。只是——休想再在我妻子身上打什么鬼主意。这一点，别有什么误会。」
+「除非他们当中有人碰巧得了那种荒唐的幻觉，以为我是黑帮的首领，」德拉蒙德答道，「那番话，是单说给尊耳听的，我的小宝贝，既然你早已知晓，便再也榨不出油水来，对吧？不，我的打算——既然咱们这是在交心——是这样的。一旦交换完成，咱们就从头开始，公公平平——就像上回那样，卡尔。你去报警占不着便宜：我去报警也占不着便宜，所以咱们就一对一地单干。我可是万分盼着把你收进我的标本收藏里去，而我也想你不至于急着要走。不过走着瞧吧，卡尔，走着瞧。只是——休想再在我妻子身上打什么鬼主意。这一点，别有什么误会。」
 
 牧师慈和地笑了笑。
 
@@ -440,7 +440,7 @@ He took one turn up and down the room, then he nodded his head as if he had come
 
 「十三号，」姑娘一面复述一面记下来，「就是那个模仿谁像谁的奇才，是吧？还要什么？」
 
-「十号和那个意大利人跟他一道来，他们三人在楼下待命，听候进一步的吩咐。」
+「十号和那个意大利人跟他一道来，他们两人在楼下待命，听候进一步的吩咐。」
 
 「就这些？」她站起身来，只见西奥多修斯牧师快步走向通往浴室的那扇门。「那个傻乎乎的小蠢货——他老婆——怎么处置？」
 

@@ -10,11 +10,12 @@ The mesa-top came suddenly to life, just as the sun edged up out of the east. Co
 The ship settled quickly and daintily, while Conn and Anse and Rodney Maxwell sat in the car and watched. Immediately, she began opening like a beetle bursting from its shell, large sections of armor swinging outward. Except for the bridge and the gun turrets, almost the whole ship could be opened; she had been designed to land in the middle of a battle and deliver ammunition when seconds could mean the difference between life and death. Jeeps and lifters and manipulators and things floated out of her. Scows began landing and unloading prefab-hut elements. A water tank landed, and the cook-shed began going up beside it; a lorry came in with scanning and probing equipment, and a couple of men jumped off and huddled over a photoprint copy of one of Conn’s maps.
 
 ===Chinese===
+
 五十二年前，他们来到荒原里的这座平顶山（mesa），在山顶挖出一个直径一千英尺、深逾五百英尺的大坑，又在坑里建起一座与第三舰队-陆军部队司令部总部一模一样的复本。一旁竖起一口直径一百英尺、形似烟囱的竖井，又凿出一条隧道，穿过坚岩，通到半英里外一处峡谷的谷首。随后，他们把整个工程统统埋掉。十二年后，战争结束，他们封死两处入口，扬长而去，弃之不顾。
 
 每年冬天有一个月，寒雨自东而来，抽打着这片荒漠；一年里其余的日子，风卷流沙，把它刮了又刮。铁丝草发芽，荆棘丛生长；大自然这位伪装大师，为掩藏这座被遗忘的司令部做完了最后一道工序。小兽在它身上窜来窜去，模样同兔子差不离；更大的、依稀像狐狸的家伙在后面追猎它们。被追捕的人也来过，飞车贴着地皮掠行。没有谁想到过，脚底下藏着什么。
 
-太阳刚从东边探出边缘，平顶山山顶便骤然活了过来。康恩、他父亲和安斯·道斯最先到达，坐的是几天前他们用来侦察、拍摄场址的那辆侦察车（recon-car）。他们在千英尺高度盘旋，发射一枚烟幕弹，然后降落在康恩地图所标竖井上口附近。其余的随后跟进：先是几辆缓缓盘旋、扫视地面的战斗车，接着是架着大炮、满载装备的莱斯特·道斯号（Lester Dawes），再后面是一长串小艇、货驳、反重力重型工程设备和装满工人与警卫的运兵车，两翼由空中骑兵（air cavalry）掩护——其余船只降落时，他们在上空盘旋，随后散开，巡遍方圆五十英里。偶尔响起一阵机枪的点射，要么是有人看见地面上有什么像是该打的东西，要么纯粹是因为，这么好的早晨，就该弄出点响动来。
+太阳刚从东边探出边缘，平顶山山顶便骤然活了过来。康恩、他父亲和安斯·道斯最先到达，坐的是几天前他们用来侦察、拍摄场址的那辆侦察车（recon-car）。他们在千英尺高度盘旋，发射一枚烟幕弹，然后降落在康恩地图所标竖井上口附近。其余的随后跟进：先是几辆缓缓盘旋、扫视地面的战斗车，接着是架着大炮、满载装备的莱斯特·道斯号，再后面是一长串小艇、货驳、反重力重型工程设备和装满工人与警卫的运兵车，两翼由空中骑兵（air cavalry）掩护——其余船只降落时，他们在上空盘旋，随后散开，巡遍方圆五十英里。偶尔响起一阵机枪的点射，要么是有人看见地面上有什么像是该打的东西，要么纯粹是因为，这么好的早晨，就该弄出点响动来。
 
 飞船落得又快又轻巧，康恩、安斯和罗德尼·麦克斯韦尔坐在车里看着。她随即开始开壳，像一只甲虫从壳里迸出来，大块大块的装甲向外旋开。除了舰桥和炮塔，整艘船几乎处处可以开启；她当初的设计，就是要在战斗正酣时降下船来，赶在分秒定生死的关头把弹药送到。吉普车、升降机、操纵机（manipulator）之类的玩意儿从她肚子里飘了出来。货驳开始降落，卸下预制棚屋的构件。一座水柜落了地，炊事棚紧挨着它张了起来；一辆载着扫描和探测设备的卡车开了进来，两个人跳下车，凑在一幅康恩地图的影印件上嘀咕。
 
@@ -28,13 +29,14 @@ The canyon was long enough and wide enough for the *Lester Dawes* to land in it;
 The earth and rock at the top of the tunnel entrance fell away, revealing the vitrified stone lintel; everybody cheered and dug harder. More aircars arrived, getting in each other’s and everybody else’s way. Raymond Fitch, Lester Dawes, Lorenzo Menardes and Morgan Gatworth. Dolf Kellton, playing hookey from school. Kurt Fawzi; he landed in the canyon and watched every shovelful of rock lifted, as though trying to help with mental force. Tom Brangwyn, with a score of the Home Guard to reinforce the Company Police. Klem Zareff called in his air cavalry to help control the sightseers. Nobody was making trouble; they were just getting in the way.
 
 ===Chinese===
+
 康恩把车重新升起，滑行了半英里，来到平顶山裂口的开端处。那儿已经停着六台张着铁爪的操纵机，还有两台巨型动力挖掘机。杰里·里瓦斯和库尔特·福齐雇来的一位工程师从一辆吉普车上下来，正对着地图的另一幅影印件察看。里瓦斯指着峡谷谷首，那里有一大块岩体滑塌了下来。
 
 “就是那儿；他们当年打眼放炮的痕迹还看得出来。”
 
 这条峡谷又长又宽，莱斯特·道斯号可以直接降在里面，从隧道口直接装货。操纵机开始进场，跟大块的岩石角力，把它们拖走或搬开。动力挖掘机呼哧、叮当、轰隆地干了起来，尘土腾起粗粗一柱。上午十点来钟，几艘在利奇菲尔德充当校车的运兵车载着更多工人到了。一辆车身漆着**《斯托里森德先驱卫报》（Storisende Herald-Guardian）**字样的卡车开了进来，悬停在峡谷上空，开始传送视听影像。更多新闻界人士相继露面。
 
-隧道口顶上的土石垮落下来，露出玻璃化（vitrified）的石过梁；人人欢呼，挖得越发卖力。更多飞车赶到，你挡我的道，我挡所有人的道。雷蒙德·菲奇（Raymond Fitch）来了，莱斯特·道斯来了，洛伦佐·梅纳德斯和摩根·加特沃思也来了。多尔夫·凯尔顿也来了——从学院里偷空溜的号。库尔特·福齐；他降落在峡谷里，一铲一铲地盯着岩石吊起，仿佛想凭意念搭把手。汤姆·布兰温，带着二十名民卫队，来给公司警队（Company Police）增援。克莱姆·扎雷夫把他的空中骑兵召来，帮着看住看热闹的人。没人闹事；他们只是碍手碍脚。
+隧道口顶上的土石垮落下来，露出玻璃化（vitrified）的石过梁；人人欢呼，挖得越发卖力。更多飞车赶到，你挡我的道，我挡所有人的道。雷蒙德·菲奇来了，莱斯特·道斯来了，洛伦佐·梅纳德斯和摩根·加特沃思也来了。多尔夫·凯尔顿也来了——从学院里偷空溜的号。库尔特·福齐；他降落在峡谷里，一铲一铲地盯着岩石吊起，仿佛想凭意念搭把手。汤姆·布兰温，带着二十名民卫队，来给公司警队（Company Police）增援。克莱姆·扎雷夫把他的空中骑兵召来，帮着看住看热闹的人。没人闹事；他们只是碍手碍脚。
 
 ===Original===
 At eleven, Rodney Maxwell went aboard the *Lester Dawes* to use the radio and telescreen equipment. By then, two time zones west in Storisende, the Claims Office was opening; he filed preliminary claim to an underground installation with at least two entrances in uninhabited country, and claimed a ten-mile radius around it. By that time, the gang working on top had uncovered a vitrified slab over the hundred-foot circle of the vertical shaft and were cracking it with explosives. According to the scanners, it was full of loose rubble for a hundred feet down. Below that, the microrays hit something impenetrable.
@@ -108,9 +110,10 @@ His father swore disgustedly, repeating it to Zareff outside. Conn could hear th
 “Bring the gang in; it’s safe as far as we’ve gotten,” his father said. “We’ll just have to string wires out.”
 
 ===Chinese===
+
 “可这才半英里的岩石；这套电台的功率绰绰有余。隔着锯齿山都发得出去。”
 
-“它穿不透坍缩素（collapsium）。”
+“它穿不透坍缩素。”
 
 父亲厌恶地骂了一声，把这话复述给外面的扎雷夫。无线电里，康恩听见那位老军人也回了一句差不多的话。其实这事儿，他们起初就该人人料到。第三武装部队统帅部既然打算躲在这地方捱过一场核轰炸，自然会把这里造得什么都挡得住。
 
@@ -126,11 +129,12 @@ The power plant was at the extreme bottom; Matsui began looking it over at once.
 “Where do you suppose it is?” Kurt Fawzi was asking. “Up at the very top, I suppose. Let’s go up and work down; I can’t wait till we’ve found it.”
 
 ===Chinese===
-康恩打着手电，找到了室内照明的电源机组；头顶上所有的灯都接在同一个机组上——假如“接线”这个词，也配用来形容贴在墙上、罩着绝缘漆的金箔电路的话。至于通风风扇那类大件，就得找到中央电站才行。他在大屋里四下查看，翻了翻沿墙排开的一些壁柜。防辐射服。工具。枪械和弹药。急救包。应急口粮。所有车辆都蒙着一层泛着微光的坍缩素甲。
+
+康恩打着手电，找到了室内照明的电源机组；头顶上所有的灯都接在同一个机组上——假如“接线”这个词，也配用来形容贴在墙上、罩着绝缘漆的金箔电路的话。至于通风风扇那类大件，就得找到中央动力站才行。他在大屋里四下查看，翻了翻沿墙排开的一些壁柜。防辐射服。工具。枪械和弹药。急救包。应急口粮。所有车辆都蒙着一层泛着微光的坍缩素甲。
 
 人群开始涌进来：挑出来做首批探察作业的工班，多半是罗德尼·麦克斯韦尔手下的老手；招来的工程师们；穆罕默德·松井——他带着自己的一班人马，正是他在第十集团军拆转换炉用的那一班；股东和公司要员们；新闻记者。还有汤姆·布兰温的警察拦也拦不住、一齐涌进来的各色人等。
 
-电站位于最底层；松井当即着手查验。它上面是各项保障设施——空气与水的再生厂、自流井的水泵、污水处理装置。再往上是修理飞船，还有一间实验室，再上面是洗衣房和厨房。
+动力站位于最底层；松井当即着手查验。它上面是各项保障设施——空气与水的再生厂、自流井的水泵、污水处理装置。再往上是修理飞船，还有一间实验室，再上面是洗衣房和厨房。
 
 “你猜它会在哪儿？”库尔特·福齐一遍遍地问。“依我看，就在最顶上。咱们从上头往下找吧；找到它之前，我可等不及。”
 

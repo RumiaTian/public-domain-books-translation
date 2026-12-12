@@ -377,13 +377,15 @@ Dickson departed, and in the loft washed his face, and smoked a pipe on the edge
 The exclamation was wrung from him by his eyes settling on Saskia and noting her apparel. Gone were her thin foreign clothes, and in their place she wore a heavy tweed skirt cut very short, and thick homespun stockings, which had been made for someone with larger feet than hers. A pair of the coarse low-heeled shoes, which country folk wear in the farmyard, stood warming by the hearth. She still had her russet jumper, but round her neck hung a grey wool scarf, of the kind known as a “comforter.” Amazingly pretty she looked in Dickson’s eyes, but with a different kind of prettiness. The sense of fragility had fled, and he saw how nobly built she was for all her exquisiteness. She looked like a queen, he thought, but a queen to go gipsying through the world with.
 
 ===Chinese===
-这声惊呼是被他的眼睛硬生生拽出来的——它们落到了萨斯基亚身上，看清了她的行头。那身单薄的外国衣裳不见了，换成一条裁得极短的重花呢裙，一双厚实的手织毛袜——那原是给一双比她更大的脚织的。一双乡下人进牲口院穿的粗劣矮跟鞋，正架在炉边烘着。她身上还是那件黄褐色针织衫，颈间却围了一条灰色绒线围巾，就是人们叫作“comforter”的那一种。在迪克森眼里，她美得惊人，却是另一种美。那份娇弱之感一扫而空，他看得出，她那份精致底下，身架生得何等端方挺拔。她像一位王后，他想，却是一位可以同你浪迹天涯的王后。
+
+这声惊呼是被他的眼睛硬生生拽出来的——它们落到了萨斯基亚身上，看清了她的行头。那身单薄的外国衣裳不见了，换成一条裁得极短的重花呢裙，一双厚实的手织毛袜——那原是给一双比她更大的脚织的。一双乡下人进牲口院穿的粗劣矮跟鞋，正架在炉边烘着。她身上还是那件黄褐色针织衫，颈间却围了一条灰色绒线围巾，就是人们叫作“绒线围脖”（comforter）的那一种。在迪克森眼里，她美得惊人，却是另一种美。那份娇弱之感一扫而空，他看得出，她那份精致底下，身架生得何等端方挺拔。她像一位王后，他想，却是一位可以同你浪迹天涯的王后。
 
 ===Original===
 “Ay, they’re some o’ Elspeth’s things, rale guid furthy claes,” said Mrs. Morran complacently. “And the shoon are what she used to gang about the byres wi’ when she was in the Castlewham dairy. The leddy was tellin’ me she was for trampin’ the hills, and thae things will keep her dry and warm.﻿ ﻿… I ken the hoose ye mean. They ca’ it the Mains of Garple. And I ken the man that bides in it. He’s yin Sir Erchibald Roylance. English, but his mither was a Dalziel. I’m no weel acquaint wi’ his forbears, but I’m weel eneuch acquaint wi’ Sir Erchie, and ‘better a guid coo than a coo o’ a guid kind,’ as my mither used to say. He used to be an awfu’ wild callant, a freend o’ puir Maister Quentin, and up to ony deevilry. But they tell me he’s a quieter lad since the war, and sair lamed by fa’in oot o’ an airyplane.”
 
 ===Chinese===
-“是啊，都是埃尔斯佩思的一些衣裳，地道的厚实好货。”莫兰太太颇为得意地说。“那双鞋，是她在卡斯尔沃姆（Castlewham）奶牛场那阵子进牛棚穿的。这位夫人方才跟俺说，她要走山路，这些东西保她身上又干又暖。……俺知道你说的是哪座宅子。人家管它叫加普尔田庄（the Mains of Garple）。俺也认得住在里头的那个人。是位阿奇博尔德·罗伊兰斯爵士（Sir Archibald Roylance）。英格兰人，不过他母亲是达齐尔家（Dalziel）的闺女。他祖上俺不大熟，可埃尔奇爵士（Sir Erchie）本人，俺熟得很——“一头好牛强过一头名种牛”，俺娘从前就爱这么说。他从前是个野得没边的浑小子，跟可怜的昆廷少爷是朋友，什么捣蛋的勾当都干得出。可听说打完仗他安分多了，就是从飞机上摔下来，瘸得不轻。”
+
+“是啊，都是埃尔斯佩思的一些衣裳，地道的厚实好货。”莫兰太太颇为得意地说。“那双鞋，是她在卡斯尔沃姆（Castlewham）奶牛场那阵子进牛棚穿的。这位夫人方才跟俺说，她要走山路，这些东西保她身上又干又暖。……俺知道你说的是哪座宅子。人家管它叫加普尔田庄（the Mains of Garple）。俺也认得住在里头的那个人。是位阿奇博尔德·罗伊兰斯爵士（Sir Archibald Roylance）。英格兰人，不过他母亲是达齐尔家（Dalziel）的闺女。他祖上俺不大熟，可埃尔奇爵士（Sir Erchie）本人，俺熟得很——‘一头好牛强过一头名种牛’，俺娘从前就爱这么说。他从前是个野得没边的浑小子，跟可怜的昆廷少爷是朋友，什么捣蛋的勾当都干得出。可听说打完仗他安分多了，就是从飞机上摔下来，瘸得不轻。”
 
 ===Original===
 “Will he be at the Mains just now?” Dickson asked.

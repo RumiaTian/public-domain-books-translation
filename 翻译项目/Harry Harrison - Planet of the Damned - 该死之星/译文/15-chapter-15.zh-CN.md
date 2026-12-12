@@ -1,4 +1,4 @@
-## XV
+## XV / 第十五章
 
 ===Original===
 Brion hurled himself backward and sprawled flat in the dust and filth of the road. No poison dart sought him out; the empty silence still reigned. Telt’s murderers had come and gone. Moving quickly, using the bulk of the car as a shield, he opened the door and slipped inside.

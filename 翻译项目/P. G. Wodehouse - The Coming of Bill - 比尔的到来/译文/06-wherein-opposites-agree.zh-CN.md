@@ -384,8 +384,6 @@ Bailey stepped that way.
 
 贝利便往这边去了。
 
----
-
 ===Original===
 
 While Bailey was driving to the studio in his taxicab, Kirk, in boxing trunks and a sleeveless vest, was engaged on his daily sparring exercise with Steve Dingle.
@@ -1016,7 +1014,7 @@ Mrs. Porter sat down.
 
 ===Chinese===
 
-「他确实是份量减半的主儿，夫人。不过我说，他要是我侄子，那露丝小姐就是您侄女了。」
+「他确实是份量减半的主儿，夫人。不过我说，他要是您侄子，那露丝小姐就是您侄女了。」
 
 「完全正确。」
 

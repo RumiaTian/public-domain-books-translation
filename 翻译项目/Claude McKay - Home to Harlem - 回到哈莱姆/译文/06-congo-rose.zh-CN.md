@@ -8,11 +8,12 @@ Barron’s was still Barron’s, depending on its downtown white trade. Leroy’
 Goldgraben’s on Lenox Avenue was leading all the Negro cabarets a cruel dance. The big-spirited Jew had brought his cabaret up from the basement and established it in a hall blazing with lights, overlooking Lenox Avenue. He made a popular Harlem Negro manager. There the joy-loving ladies and gentlemen of the Belt collected to show their striking clothes and beautiful skin. Oh, it was some wonderful sight to watch them from the pavement! No wonder the lights of Connor’s were dim. And Barron’s had plunged deeper for the ofay trade. Goldgraben was grabbing all the golden-browns that had any spendable dough.
 
 ===Chinese===
-老字号的夜总会还在照常开着。康纳（Connor’s）却在走下坡路。从前在天花板上莹莹发光的那一床红玫瑰，如今几乎黯淡了。老是穿一身红裙唱歌的那个漂亮大个黑姑娘，也不在了。1914 到 1916 那几年，康纳是多好的一个场子啊——那姑娘在那儿又唱又踢腿，亮出她鲜绿鲜绿的小裤衩！还有那个乌木雕似的小个子鼓手，全哈莱姆爱逛夜总会的人没有不宠他的，打起鼓来活脱一个着了魔的疯子。
 
-巴伦（Barron’s）还是那个巴伦，吃的是城里白人的买卖。勒罗伊（Leroy’s），人人进得去的大路聚会馆子。埃德蒙（Edmond’s）也还在撑着跑。布鲁克林新开的一家好场子，正冷冷清清地冻得半死。布鲁克林从来养不活任何玩意儿。
+老字号的夜总会还在照常开着。康纳（Connor』s）却在走下坡路。从前在天花板上莹莹发光的那一床红玫瑰，如今几乎黯淡了。老是穿一身红裙唱歌的那个漂亮大个黑姑娘，也不在了。1914 到 1916 那几年，康纳是多好的一个场子啊——那姑娘在那儿又唱又踢腿，亮出她鲜绿鲜绿的小裤衩！还有那个乌木雕似的小个子鼓手，全哈莱姆爱逛夜总会的人没有不宠他的，打起鼓来活脱一个着了魔的疯子。
 
-开在勒诺克斯大道上的戈尔德格拉本（Goldgraben），把所有黑人夜总会折腾得好苦。这位魄力大的犹太人把自家的场子从地窖里搬上来，安进一座灯火辉煌、俯临勒诺克斯大道的大厅。他做上了大受哈莱姆黑人欢迎的经理。黑人区那些爱寻开心的太太先生们都聚到那里，展览他们扎眼的行头和漂亮的皮肉。哦，打人行道上望进去，那才真叫一幅好景致！难怪康纳家的灯火黯淡了。巴伦呢，一头扎得更深，专做白佬的买卖去了。戈尔德格拉本把但凡有几个活钱的花金棕色人，一股脑全搂了去。
+巴伦（Barron』s）还是那个巴伦，吃的是城里白人的买卖。勒罗伊（Leroy』s），人人进得去的大路聚会馆子。埃德蒙（Edmond』s）也还在撑着跑。布鲁克林新开的一家好场子，正冷冷清清地冻得半死。布鲁克林从来养不活任何玩意儿。
+
+开在勒诺克斯大道上的戈尔德格拉本（Goldgraben），把所有黑人夜总会折腾得好苦。这位魄力大的犹太人把自家的场子从地窖里搬上来，安进一座灯火辉煌、俯临勒诺克斯大道的大厅。他任命了一位大受哈莱姆黑人欢迎的黑人当经理。黑人区那些爱寻开心的太太先生们都聚到那里，展览他们扎眼的行头和漂亮的皮肉。哦，打人行道上望进去，那才真叫一幅好景致！难怪康纳家的灯火黯淡了。巴伦呢，一头扎得更深，专做白佬的买卖去了。戈尔德格拉本把但凡有几个活钱的花金棕色人，一股脑全搂了去。
 
 ===Original===
 But the Congo remained in spite of formidable opposition and foreign exploitation. The Congo was a real throbbing little Africa in New York. It was an amusement place entirely for the unwashed of the Black Belt. Or, if they were washed, smells lingered telling the nature of their occupation. Pot-wrestlers, third cooks, W.C. attendants, scrub maids, dishwashers, stevedores.
@@ -174,13 +175,12 @@ The cabaret was closed for the rest of the night. Like dogs flicked apart by a w
 “Hard luck, buddy. Done lose out counta mah own indiligence. I fohgit the street and the house. Thought I’d find her heah but. …”
 
 ===Chinese===
+
 「有，兄弟，可我没掺和进去。有时候这帮娘们儿真叫老子倒胃口。法国一个样，英国一个样，哈莱姆还是一个样。白的对白的，黑的对白的，黄的对黑的、对棕的。咱们全是疯狗似的发疯。有娘们儿在，天底下没安生；可没了娘们儿，天底下又没了活头。」
 
 「可不是嘛，兄弟。这日子就是个叫人发痒的玩意儿。」——泽迪挠了挠自个儿的肋巴——「咱们全是它下的崽。……那你今晚跑这场子里转悠个啥劲？我还当你今晚正有奶喝、有蜜吃呢。」
 
 「倒了邪霉，兄弟。全怪老子自己不上心，把好事丢了。街名门牌忘了个精光。寻思着兴许能在这儿碰上她，可是……」
-
----
 
 ===Original===
 “What you thinking ’bout, boh?”
@@ -294,6 +294,7 @@ She shook her head. “I have befoh. I don’t like the taste. Gimme gin every t
 Zeddy, like a good understanding buddy, had slipped away. Another Scotch and Gordon Dry. The glasses kissed. Like a lean lazy leopard the mulattress reclined against Jake.
 
 ===Chinese===
+
 「好喝着呢。」杰克说。「你尝尝。」
 
 她摇头。「先前尝过。不喜欢那味儿。回回都给我来金酒，要不就来地道的肯塔基老红酒吧。」
@@ -303,8 +304,6 @@ Zeddy, like a good understanding buddy, had slipped away. Another Scotch and Gor
 「哦！你是个海外回来的宝贝儿！真是的！」她艳羡地抚弄他的西装。
 
 泽迪这个知情识趣的好兄弟，早悄悄溜了。又来一杯苏格兰，一杯戈登干金酒。两只杯子碰在一处，像亲了个嘴。那混血女人像一头精瘦的懒豹子，斜倚在杰克身上。
-
----
 
 ===Original===
 The milk cans were sounding on the pavements and a few pale stars were still visible in the sky when Rose left the Congo with both hands entwined in Jake’s arm.
@@ -363,11 +362,10 @@ She hugged him to her.
 “Honest to God. Lemme kiss you nice.”
 
 ===Chinese===
+
 「去去，这套话讲给鬼听吧。」他喘着粗气。
 
 「对天起誓，是真的。让我好好亲亲你。」
-
----
 
 ===Original===
 It was now eating-time in Harlem. They were hungry. They washed and dressed.

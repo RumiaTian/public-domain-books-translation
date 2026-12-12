@@ -15,7 +15,7 @@ Sir Clinton made a noncommittal gesture as he replied:
 
 “我方才跟验尸官（coroner）通了话，”克林顿爵士解释道。“我向他指出，福斯（Foss）的验尸审讯，我们或许还能拿出新的证据；我建议他尽量只走走过场，随后休会一两天。这就意味着马登（Marden）和司机还得在此地多留些时日；不过他们可以住在雷文索普（Ravensthorpe）。蔡斯沃特小姐对此并无异议。我一开口问她，她当场就应允了。”
 
-“陪审团面前的材料，已足够作出『凶手不明的谋杀』裁决了，”探长指出。“案子正办到半截，您倒想把它弄得更明确些？”
+“陪审团面前的材料，已足够作出‘凶手不明的谋杀’裁决了，”探长指出。“案子正办到半截，您倒想把它弄得更明确些？”
 
 克林顿爵士不置可否地一扬手，答道：
 
@@ -36,7 +36,7 @@ Sir Clinton made a noncommittal gesture as he replied:
 
 “他们还说了他点别的没有？”探长问。“比方说，他平时跟不跟帮派合伙，这一类的？若是合伙，咱们兴许能从他那些同伙身上摸出一两条线索。”
 
-“看样子他惯常单干，”克林顿爵士答道。“显然他从前是在杂耍剧场里混饭的——还是不入流的那种场子。那时他自称『沃兹国的奇妙巫师』（The Wonderful Wizard of Woz）。可不知怎么，那一行容不下他了，他便抽脚溜走，改行行骗去了。”
+“看样子他惯常单干，”克林顿爵士答道。“显然他从前是在杂耍剧场里混饭的——还是不入流的那种场子。那时他自称‘沃兹国的奇妙巫师’（The Wonderful Wizard of Woz）。可不知怎么，那一行容不下他了，他便抽脚溜走，改行行骗去了。”
 
 ===Original===
 “Ah!” Armadale evidently saw something which had not occurred to him before. “Those pockets of his—the ones that puzzled me. They might have been useful to a man who could do a bit of sleight-of-hand. I never thought of that at the time.”
@@ -58,7 +58,7 @@ He looked accusingly at Sir Clinton, who laughed at the expression in the Inspec
 ===Original===
 “Then there’s one other bit of information needed to bring us level. I’ve just had a message over the phone from Mr. Cecil Chacewater. It appears he’s just got home again; came by the first train in the morning from town, apparently. He’s waiting for us now, so we’d better go up to Ravensthorpe. I have an idea that he may be able to throw some light on his brother’s disappearance. At least he may be able to show us how that disappearing trick was done; and that would always be a step forward.”
 ===Chinese===
-“不过还得添上一条消息，咱们才算打个平手。我刚刚接到塞西尔·蔡斯沃特（Cecil Chacewater）先生的电话。看样子他刚回到家里；显然是今早搭头班火车从城里回来的。他这会儿正等着咱们，所以咱们最好上雷文索普去一趟。我有个想法：他弟弟失踪的事，他也许能照出几分光亮来。至少，那套失踪的戏法是怎么变的，他兴许能演示给咱们看；那总归是往前迈了一步。”
+“不过还得添上一条消息，咱们才算打个平手。我刚刚接到塞西尔·蔡斯沃特（Cecil Chacewater）先生的电话。看样子他刚回到家里；显然是今早搭头班火车从城里回来的。他这会儿正等着咱们，所以咱们最好上雷文索普去一趟。我有个想法：他哥哥失踪的事，他也许能照出几分光亮来。至少，那套失踪的戏法是怎么变的，他兴许能演示给咱们看；那总归是往前迈了一步。”
 
 ===Original===
 When they reached Ravensthorpe Cecil was awaiting them. The inspector noticed that he seemed tired and had a weary look in his eyes.
@@ -109,7 +109,7 @@ Cecil’s studied insolence seemed to escape Sir Clinton’s notice.
 
 “Not just now,” Sir Clinton responded. “Information would be more to the purpose at present. Let’s go along to the museum, please. There are one or two points which need to be cleared up as soon as possible.”
 ===Chinese===
-“从前有位鼎鼎大名的古人，说过一句差不多的话。『我是看守我兄弟的吗？』记得这一句吧？”
+“从前有位鼎鼎大名的古人，说过一句差不多的话。‘我是看守我兄弟的吗？’记得这一句吧？”
 
 “老伙计该隐？他还真说过。而且他名字也是 C 打头，跟我的一样！您还打算指出哪几点相似之处么？”
 
@@ -126,7 +126,7 @@ He turned to Cecil.
 
 When they had obeyed him he swung the door round on its hinges until it was almost closed, and then looked through the remaining opening.
 ===Chinese===
-塞西尔没有公然表示异议；但一路沿着过道走去，他的做派依旧明摆着充满敌意。博物馆门口，守卫的警士侧身让开，放他们进去。
+塞西尔没有公然表示异议；但一路沿着过道走去，他的做派依旧明摆着充满敌意。博物馆门口，守卫的警员侧身让开，放他们进去。
 
 “等一等，”同伴们正要进屋，克林顿爵士下令道。“再往里走之前，我想做个试验。”
 
@@ -153,7 +153,7 @@ The Inspector’s tone as he spoke showed plainly that he was a trifle bewildere
 
 “威廉·琼斯，帕克坊，皇家阿默斯利（Amersley Royal），”探长依言开了口；“亨利·布伦基索普，斯基宁路 18 号，欣奇利；约翰·奥兰·戈登，博尔索弗巷 88 号……”
 
-“够了，多谢。我听得相当清楚。现在把嗓子压低一点儿，请说『村正』『日本』『刀』。把它们掺在另外几条地址中间说。”
+“够了，多谢。我听得相当清楚。现在把嗓子压低一点儿，请说‘村正’‘日本’‘刀’。把它们掺在另外几条地址中间说。”
 
 探长念的时候，语气分明透着几分茫然，叫这些吩咐闹的。
 

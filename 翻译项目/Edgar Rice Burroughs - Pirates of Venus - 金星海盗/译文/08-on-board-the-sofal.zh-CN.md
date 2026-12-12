@@ -125,6 +125,7 @@ The fellow took them like a whipped cur and subsided after a single weakly blust
 “A what?” he demanded. “I never heard of such a thing.” He tried to write the word in his book and then he tried to pronounce it, but he could do neither, as the Amtorians have no equivalents for many of our vowel sounds and seem unable even to pronounce them. Had I written the word for him in Amtorian he would have pronounced it ah-vy-ah-tore, as they cannot form the long *a* and short *o* sounds, and their *i* is always long.
 
 ===Chinese===
+
 「扎尔的卡姆洛特。」我的同伴答。
 「你的营生是什么？」
 「猎人和木雕师。」
@@ -135,7 +136,7 @@ The fellow took them like a whipped cur and subsided after a single weakly blust
 「你呢？」军官转向我。
 「我是内皮尔的卡森（Carson of Napier），」我用阿姆托的格式答道，「我是来自库阿德的韦帕贾人。」
 「你的营生是什么？」
-「我是一名 aviator（飞行员）。」我用英语单词和英语发音答道。
+「我是一名飞行员（aviator）。」我用英语单词和英语发音答道。
 「一个什么？」他追问，「我从没听过这种东西。」他想在本子上写下这个词，又想把它念出来，可两样都办不到——因为阿姆托语没有我们的许多元音，他们似乎连念都念不出来。倘若我用阿姆托语写给他，他便会念成「ah-vy-ah-tore」——因为他们发不出长 a 和短 o 的音，而他们的 i 永远是长音。
 
 ===Original===
@@ -162,15 +163,16 @@ We were escorted to an open hatch and ordered below into a dark, poorly ventilat
 “They captured Duare!” exclaimed Kamlot in tones of horror. “By the life of the *jong*, it cannot be.”
 
 ===Chinese===
+
 我们被押到一个敞开的舱口前，被命令下到一个黑黢黢、闷不通风的窟窿里，里头另有几个囚徒。其中一些是因违反纪律受罚的索拉人；其余是和我们一样的韦帕贾俘虏——后者当中有一个认出了卡姆洛特，我们一进他们中间，他便招呼起来。
 「乔达德斯（jodades），卡姆洛特！」他喊出阿姆托的问候——「祝你好运」。
 「拉·乔达德斯，」卡姆洛特答，「什么厄运把霍南（Honan）带到了这里？」
-「『厄运』二字不足以形容，」霍南答，「『大难临头』还差不多。克兰甘既要抓男人，也要抓女人；他们看见了杜阿雷（Duare，读作「杜—阿—雷」）便追她；我试图护她，就被他们抓住了。」
+「『厄运』二字不足以形容，」霍南答，「『大难临头』还差不多。克兰甘既要抓男人，也要抓女人；他们看见了杜阿雷（Duare，读作『杜—阿—雷』）便追她；我试图护她，就被他们抓住了。」
 「你的牺牲没有白费，」卡姆洛特说，「你若因尽此职责而死，也算不得白费。」
 「可它就是白费了；这正是大难所在。」
 「你这话怎讲？」卡姆洛特追问。
 「我是说，他们把她抓走了。」霍南颓然道。
-「他们抓住了杜阿雷！」卡姆洛特惊恐地叫道，「以「君」的性命起誓，这不可能。」
+「他们抓住了杜阿雷！」卡姆洛特惊恐地叫道，「以『君』的性命起誓，这不可能。」
 
 ===Original===
 “I wish it were not,” said Honan.
@@ -240,11 +242,12 @@ He made no answer, and I did not pursue the subject, but I certainly gave it a l
 As I worked, I noted the easy, noiseless propulsion of the ship and asked Kamlot what drove it. His explanation was long and rather technical; suffice it to say that the very useful element 93 (*vik-ro*) is here again employed upon a substance called *lor*, which contains a considerable proportion of the element *yor-san* (105). The action of *vik-ro* upon *yor-san* results in absolute annihilation of the *lor*, releasing all its energy. When you consider that there is eighteen thousand million times as much energy liberated by the annihilation of a ton of coal than by its combustion you will appreciate the inherent possibilities of this marvellous Venusan scientific discovery. Fuel for the life of the ship could be carried in a pint jar.
 
 ===Chinese===
+
 「我们要是能弄到那把万能钥匙就好了。」我说。
 「我也这么想，」他赞同，「可那不可能。」
 「没有什么不可能。」我反驳。
 他没有回答，我也没再往下说，但我心里着实琢磨了很久。
-我干活时，留意到船的行进轻松而无声，便问卡姆洛特是什么推动它的。他的解释又长又颇为专业；简而言之，那极为有用的 93 号元素（vik-ro，维克罗）此处又被用来作用于一种叫做 lor（洛尔）的物质，后者含相当比例的 105 号元素 yor-san（约尔桑）。维克罗作用于约尔桑，使洛尔彻底湮灭，释放其全部能量。须知一吨煤湮灭所释放的能量，是其燃烧所释放的一百八十亿倍；想到这一点，你便能体会金星人这项惊人科学发现所蕴含的潜力。够整艘船一辈子用的燃料，一只一品脱的罐子便装得下。
+我干活时，留意到船的行进轻松而无声，便问卡姆洛特是什么推动它的。他的解释又长又颇为专业；简而言之，那极为有用的 93 号元素维克罗（vik-ro）此处又被用来作用于一种叫做洛尔（lor）的物质，后者含相当比例的 105 号元素约尔桑（yor-san）。维克罗作用于约尔桑，使洛尔彻底湮灭，释放其全部能量。须知一吨煤湮灭所释放的能量，是其燃烧所释放的一百八十亿倍；想到这一点，你便能体会金星人这项惊人科学发现所蕴含的潜力。够整艘船一辈子用的燃料，一只一品脱的罐子便装得下。
 
 ===Original===
 I noticed as the day progressed that we cruised parallel to a coast line, after crossing one stretch of ocean where no land was in sight, and thereafter for several days I noted the same fact﻿—land was almost always in sight. This suggested that the land area of Venus might be much greater in proportion to its seas; but I had no opportunity to satisfy my curiosity on that point, and of course I took no stock in the maps that Danus had shown me, since the Amtorians’ conception of the shape of their world precluded the existence of any dependable maps.
@@ -252,6 +255,7 @@ Kamlot and I had been separated, he having been detailed to duty in the ship’s
 “She is the hope of Vepaja,” he replied, “perhaps the hope of a world.”
 
 ===Chinese===
+
 这一天下来我留意到，在穿过一段不见陆地的大洋之后，我们便沿着一条海岸线航行；其后几天我注意到同样的情形——几乎总能看见陆地。这暗示金星的陆地面积相对其海洋或许要大得多；可我无从满足这一好奇，自然，达努斯给我看的那些地图我也不信——既然阿姆托人对他们世界的形状尚且抱着那样一种观念，便不可能存在任何靠得住的地图。
-卡姆洛特和我被分开了，他被派到船上的厨房干活——厨房位于主甲板室前部靠后处。我与霍南结下了友谊；可我们不在一起干活，夜里又往往累得在那硬邦邦的囚室地板上倒头便睡，很少交谈。然而有一夜，我因自己忆起花园里那位无名姑娘、又念及卡姆洛特的悲伤，便问霍南，杜阿雷是谁。
+卡姆洛特和我被分开了，他被派到船上的厨房干活——厨房位于船尾主甲板室的前部。我与霍南结下了友谊；可我们不在一起干活，夜里又往往累得在那硬邦邦的囚室地板上倒头便睡，很少交谈。然而有一夜，我因自己忆起花园里那位无名姑娘、又念及卡姆洛特的悲伤，便问霍南，杜阿雷是谁。
 「她是韦帕贾的希望，」他答，「也许是一个世界的希望。」

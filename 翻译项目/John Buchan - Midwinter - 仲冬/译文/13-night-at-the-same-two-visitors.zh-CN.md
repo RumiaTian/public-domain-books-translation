@@ -36,7 +36,7 @@ He got rid of his soaked clothes and assumed his old habit﻿—chocolate coat a
 ===Chinese===
 「他在哪儿用饭？」阿拉斯泰尔问。
 
-「在棕室（the Brown Room），就是内人先前住的那一间。」
+「在棕室（the Brown Room），就是夫人先前住的那一间。」
 
 「他到的时候，劳驾替我捎句话。就说：一周之前有幸为他效过一回劳的人正在店中，若蒙他示下时辰，此人必当亲来拜候，引为荣宠。话说明白了么？这就给我打些热水来，我须得梳洗。」
 

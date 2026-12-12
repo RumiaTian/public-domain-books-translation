@@ -27,9 +27,6 @@ Roxhythe was gazing out into the rain.
 “丹比告诉我说，他们前些日子闹翻了。上帝的生命，天下人物那么多，他偏偏要同我的法国大使过不去，这是何苦来？”
 
 “丹比认为他存心为害？”
-
----
-
 ===Original===
 
 “Ay. He spoke of incriminating documents. You know what that means, Roxhythe.”
@@ -57,9 +54,6 @@ The King was peevish.
 “我看得出沙夫茨伯里的手笔。蒙塔古不过一件工具。”
 
 “沙夫茨伯里，或是旁人。他恨丹比最深。”
-
----
-
 ===Original===
 
 “And Danby, being your tool, will turn on you.”
@@ -83,9 +77,6 @@ Roxhythe shrugged.
 “不成，大卫！我见的血已经够多了。”
 
 罗克斯海斯耸了耸肩。
-
----
-
 ===Original===
 
 “How does Danby think to strike at Montague?”
@@ -109,9 +100,6 @@ There was a long silence. Presently the King turned his head.
 “他是这么说。明天就要向下议院申告此事。”
 
 半晌没有言语。过了一会儿，国王转过头来。
-
----
-
 ===Original===
 
 “By the way, Davy, the Crewes are in town again.”
@@ -139,9 +127,6 @@ The King smiled faintly.
 “那个人！哦，记得记得。我叫他出门避开一年。”
 
 “哼，他这一去倒去了两年。他还敢上白厅来露面。”
-
----
-
 ===Original===
 
 “Oh? What did you say?”
@@ -165,9 +150,6 @@ The King smiled faintly.
 “她也在场。我相信她如今是顶忠贞的了。”
 
 “我早料到了。”罗克斯海斯走到壁炉跟前。“路易王这就在向我报复了，陛下。”
-
----
-
 ===Original===
 
 Charles raised his heavy brows.
@@ -195,9 +177,6 @@ Charles raised his heavy brows.
 “据我料想，他已告诫乡村党，教他们提防我。”罗克斯海斯笑了，笑得颇为倦怠。“往后再不能暗地里耍阴谋了。”
 
 “这可真是一场遭瘟的麻烦。凭良心说，路易这般充当告密人的行径，可算不得君子！”
-
----
-
 ===Original===
 
 “ ’Tis unkind of him, I admit. I am the less useful to you, Sir, in consequence.”
@@ -221,9 +200,6 @@ Roxhythe went on his knee.
 罗克斯海斯屈膝跪下。
 
 “永远。”他说着，吻了吻国王的手。“永远。”
-
----
-
 ===Original===
 
 Danby’s attack on Montague failed, for Montague carefully secreted the two most important documents in his possession. One of them was the letter written by Charles’ order before the Peace of Nimeguen. Backed by the Treasurer’s bitterest enemies he brought charges against Danby. Impeachment followed. There was fresh uproar in the House.
@@ -238,4 +214,4 @@ Then Charles prorogued his unruly Parliament, and in January, scarcely a month a
 
 丹比仅以身免，逃过下狱之灾，只是多数甚微。舆情尽于他不利。
 
-随后查理便勒令他那不服管束的议会休会；不出一月，到得正月，索性把它解散了。
+随后查理便勒令他那不服管束的议会休会；不出一月，到得一月，索性把它解散了。

@@ -261,7 +261,7 @@ After a few days came the following answer:
 
 **弗雷德里克·赫尔穆特（Frederick Hellmut）**。
 
-当天晚上，厂长（Director）赫尔穆特正同女儿坐在客厅里，说起他的指望：他的一位表妹基蒂·多尔纳（Kitty Dorner）小姐，能在他去维也纳期间来伊勒溪住下。他还嘱咐科内莉，要她为这个前景感到高兴。
+当天晚上，赫尔穆特厂长（Director Hellmut）正同女儿坐在客厅里，说起他的指望：他的一位表妹基蒂·多尔纳（Kitty Dorner）小姐，能在他去维也纳期间来伊勒溪住下。他还嘱咐科内莉，要她为这个前景感到高兴。
 
 几天之后，来了如下回信：
 
@@ -299,7 +299,7 @@ With best regards,
 
 **基蒂·多尔纳**。
 
-“你表妹真的要来了，科内莉，我敢说你这下一定很高兴。”她父亲说。这封信他是吃晚饭时读的。“还有一位女士也要来。她们一到，一种崭新的快活日子就要为你开始了。”
+“你表姐真的要来了，科内莉，我敢说你这下一定很高兴。”她父亲说。这封信他是吃晚饭时读的。“还有一位女士也要来。她们一到，一种崭新的快活日子就要为你开始了。”
 
 ===Original===
 Cornelli, who had never before heard anything about this relation of her father’s, felt no joy at this news. She did not see anything pleasing in the prospect. On the contrary, it only meant a change in the household, which she did not in the least desire. She wanted everything to remain as it was. She had no other wish.
@@ -335,6 +335,8 @@ Cornelli, arriving at Martha’s house, shot up the stairs and into the little r
 
 于是孩子一阵风似的跑了；埃丝特从米娜小姐身边走过，默默地耸了耸肩。科内莉想要什么事的时候，收场总是这样。米娜小姐要是觉得某件事不该做，埃丝特准会恰巧赶来，说天底下再没有比这事更容易办的了。反过来，她要是觉得科内莉不该做某件事，米娜小姐总要上来帮着把事情办成。这里头的缘故再简单不过：她们俩谁都想当孩子跟前最得宠的那一个。
 
+科内莉一到玛莎家，就一口气奔上台阶，冲进小屋。她激动万分地嚷道：“你想呀，玛莎，有两个生人要上我们家来。是城里来的两位女士。爸爸说我该高兴；可我一点儿也不高兴，因为我压根儿不认识她们。玛莎，要是突然来了两个新人住到你家来，你会高兴吗？”
+
 ===Original===
 The child had to take a deep breath. She had been running fast and had spoken terribly quickly.
 
@@ -345,13 +347,13 @@ The child had to take a deep breath. She had been running fast and had spoken te
 “Writing is not easy for me,” answered Martha, “and you could do it so much better than I can. It is a long time since I have written anything.”
 
 ===Chinese===
-科内莉一到玛莎家，就一口气奔上台阶，冲进小屋。她激动万分地嚷道：“你想呀，玛莎，有两个生人要上我们家来。是城里来的两位女士。爸爸说我该高兴；可我一点儿也不高兴，因为我压根儿不认识她们。玛莎，要是突然来了两个新人住到你家来，你会高兴吗？”
-
 孩子不得不深深吸一口气。她跑得太快，话也说得急得不得了。
 
 “先坐到我身边来，科内莉，喘口气儿。”玛莎平静地说。“来的准是你父亲心爱的人，不然他不会叫你高兴。等你跟她们熟了，你准会觉得快活的。”
 
 “嗯，也许吧。可是你在写什么呀，玛莎？我从来没见过你写字。”孩子说，一下子来了兴致，心思猛地转了向。
+
+“写字对我来说可不容易。”玛莎回答，“你能写得比我好得多呢。我已经好久好久没写过什么了。”
 
 ===Original===
 “Just give it to me, Martha, and I’ll write for you if you will only tell me what.” Cornelli readily took hold of the pen and dipped it into the bottom of the inkstand.
@@ -363,13 +365,13 @@ The child had to take a deep breath. She had been running fast and had spoken te
 “Oh, I’ll write it so plainly that somebody is sure to come right away,” Cornelli replied, full of zeal. “But first of all, let us look at the little room! I am awfully anxious to see it.”
 
 ===Chinese===
-“写字对我来说可不容易。”玛莎回答，“你能写得比我好得多呢。我已经好久好久没写过什么了。”
-
 “交给我吧，玛莎，只要你告诉我要写什么，我就替你写。”科内莉痛快地拿起笔，往墨水瓶底蘸了蘸。
 
 “我说给你听，你照自己的意思写就成；我敢说你准写得比我强。”玛莎说，如释重负。她手里捏着笔坐了半天，怎么也找不出个开头。
 
 “你瞧，科内莉，”她开了腔，“近来我的活儿干得顺当，攒下的钱够买一张床了。这事我想了好久，因为桌子我早有了，还有两把椅子，外加一口旧衣柜。如今我把这些东西全摆进楼上那间小屋去了，这样夏天我就能收留个把客人。有时候城里会有身子娇弱的女士或者孩子到乡下来，我能把他们照料得好好的。我反正总在家，往常的活计也一点儿不耽误。你瞧，科内莉，我想把这事儿登到报上去，可我不知道该怎么写、怎么起头。”
+
+“哦，我准能写得清清楚楚，叫人一看就来。”科内莉劲头十足地回答。“不过先得去看看那间小屋！我急着要看呢。”
 
 ===Original===
 Martha was quite willing, so she led the way up a narrow stairway into the little chamber.
@@ -381,13 +383,13 @@ Martha was quite willing, so she led the way up a narrow stairway into the littl
 “Oh no, no, it was not much, but just enough for the bed and a little piece of material. I got the stuff very cheap, because it was a remnant. So you really do not think it is bad, child? Do you think that somebody would like to live here?” Martha was examining every object she had so carefully worked over.
 
 ===Chinese===
-“哦，我准能写得清清楚楚，叫人一看就来。”科内莉劲头十足地回答。“不过先得去看看那间小屋！我急着要看呢。”
-
 玛莎满口应承，便在前头领路，上一道窄窄的楼梯，进了那间小屋。
 
 “哎呀，多好哇，多漂亮！”科内莉赞叹着，满心欢喜地从一个角落跑到另一个角落。玛莎确实把屋子收拾得雅致极了，看上去赏心悦目。她在窗户四围挂上了缀着小蓝花的白色薄布帘子，同样的布还包了一口旧木箱，改成一具雅致的洗脸架。床和两把旧椅子也罩着同样的布；整间屋子喜气洋洋，招人喜欢。
 
 “哎呀，多好看！”科内莉赞叹了一遍又一遍。“你是怎么弄成的呀，玛莎？又哪来这么多钱？”
+
+“哦不，不，钱花得不多，刚够买床和一小块布。那布我买得特别便宜，因为是块零头布。孩子，这么说你真觉得它不赖？你看真会有人乐意住到这儿来吗？”玛莎把她精心拾掇过的每一件东西都端详了一遍。
 
 ===Original===
 “Yes, of course, Martha, you can believe me,” Cornelli replied reassuringly. “I should just love to come right away, if I did not live here already. But now I shall write, for I know exactly what I shall say.” Cornelli, running downstairs, dipped her pen into the ink and began to write.
@@ -399,13 +401,13 @@ Martha was quite willing, so she led the way up a narrow stairway into the littl
 Martha was thoroughly pleased. “You have said everything so clearly that one can easily understand it,” she remarked. “I could not have said it myself, you see, for it would have seemed like boasting. Now if I only knew where to send it for the paper. I do not know quite what address to write on it.”
 
 ===Chinese===
-“哦不，不，钱花得不多，刚够买床和一小块布。那布我买得特别便宜，因为是块零头布。孩子，这么说你真觉得它不赖？你看真会有人乐意住到这儿来吗？”玛莎把她精心拾掇过的每一件东西都端详了一遍。
-
 “当然啦，玛莎，你只管相信我。”科内莉宽慰她道。“要不是我已经住在这儿，我恨不得马上就搬过来呢。现在我可要写了，我知道该说什么。”科内莉跑下楼，把笔蘸了蘸墨水，动手写起来。
 
 “可别忘了说这儿是乡下，还得说出这地方的名字，人家才找得到我。”玛莎说，生怕自己给科内莉出了个大难题。
 
 “对，这个我也得写上。”科内莉说。写完结尾，她大声念道：“如有人想租一间好屋子，可到玛莎·沃尔夫（Martha Wolf）处。她会悉心照料身子娇弱的女士或孩子，包他们住得舒舒服服。屋里样样整洁，件件东西上都罩着漂亮的新蓝白花布。地点在乡下，伊勒溪，就在伊勒溪水边，离大铸铁厂很近。”
+
+玛莎十分满意。“你把一切都说得清清楚楚，人家一看就明白，”她说道。“你看，我自己可说不出这样的话来，不然听着就像在自夸了。现在我只要知道往哪儿寄给报馆就好了。我不太清楚上面该写个什么地址。”
 
 ===Original===
 “Oh, I know quite well what to do,” Cornelli reassured her friend, “I shall take it quickly to the post office. Sometimes when I have taken letters there, I have heard people say to the innkeeper: ‘This must be put in the paper.’ Then he took it and said: ‘I’ll look after it.’ Now I shall do the same. Just give it to me, Martha.”
@@ -473,11 +475,11 @@ The gentleman now began to study the names under the bells, meanwhile gravely sh
 “Oh dear, at last! and the highest one up, too,” he sighed, while he entered the house. Now the real climbing began. At first the steps, though rather high, were white and neat. But after a while they became dark and narrow, and in the end the way led over worn, uneven steps to a narrow door. The only standing room was on the last small step.
 
 ===Chinese===
-五月里一个晴朗的早晨，一位体态富态的先生正沿着城里一条狭窄的街道往上走，手里拄着一根金头手杖，把整个身子的分量都沉甸甸地倚在上面。这一带的房子高得从街上几乎望不见顶层的窗户。街面的陡坡爬得这位先生不时停下脚步喘口气。他细细察看着门牌，好几次自言自语："还没到，还没到。"又往上爬了一程，他终于来到一栋房子跟前，敞开的大门旁边挂着六个门铃。
+五月里一个晴朗的早晨，一位体态富态的先生正沿着城里一条狭窄的街道往上走，手里拄着一根金头手杖，把整个身子的分量都沉甸甸地倚在上面。这一带的房子高得从街上几乎望不见顶层的窗户。街面的陡坡爬得这位先生不时停下脚步喘口气。他细细察看着门牌，好几次自言自语：“还没到，还没到。”又往上爬了一程，他终于来到一栋房子跟前，敞开的大门旁边挂着六个门铃。
 
 于是这位先生端详起门铃底下的名牌来，一边郑重其事地摇着头，因为他似乎没有找到他要寻的那个名字。
 
-"唉，总算到了！还偏偏住在最高一层。"他叹着气走进了屋子。这下才真正开始攀楼了。起先的台阶虽然相当高，倒还白净整洁。可是过了一会儿，台阶就变得又暗又窄，最后，路顺着磨损得凹凸不平的台阶一直通到一扇窄窄的门跟前。唯一能站脚的地方，就是最末一级小台阶。
+“唉，总算到了！还偏偏住在最高一层。”他叹着气走进了屋子。这下才真正开始攀楼了。起先的台阶虽然相当高，倒还白净整洁。可是过了一会儿，台阶就变得又暗又窄，最后，路顺着磨损得凹凸不平的台阶一直通到一扇窄窄的门跟前。唯一能站脚的地方，就是最末一级小台阶。
 
 ===Original===
 “Is this a cage?” said the climber to himself, breathing hard and holding fast to the railing. The thin and creaking steps seemed to him extremely unsafe. After he had pulled the bell-rope, the door opened, and a lady dressed in black stood before him.
@@ -489,13 +491,13 @@ The gentleman now began to study the names under the bells, meanwhile gravely sh
 “I could not think about conveniences for myself, when my husband died, and I had to leave the parsonage, Mr. Schaller,” replied the lady, with a faint smile. “The country air would naturally have been much better for my children, especially for my older boy. But he had to come to town on account of school, and I could not possibly have sent him away from me, delicate as he is. Besides﻿—”
 
 ===Chinese===
-"这难道是个鸟笼子？"爬楼人气喘吁吁地自言自语，一只手紧紧抓住栏杆。那些又薄又吱嘎作响的台阶，在他看来简直危险极了。他拉了拉门铃绳，门开了，一位身穿黑衣的太太站在他面前。
+“这难道是个鸟笼子？”爬楼人气喘吁吁地自言自语，一只手紧紧抓住栏杆。那些又薄又吱嘎作响的台阶，在他看来简直危险极了。他拉了拉门铃绳，门开了，一位身穿黑衣的太太站在他面前。
 
-"哦，是您吗，好心的监护人？"她惊讶地喊道。"真抱歉，害您爬了这么些盘旋而上的台阶。"她又说道，因为她看见这位胖先生费了好大的劲，不得不擦一擦脸上的汗。"您要是捎个信儿说您来了，我很乐意下楼去见您的。"说话间，太太把先生让进屋里，请他坐下。
+“哦，是您吗，好心的监护人？”她惊讶地喊道。“真抱歉，害您爬了这么些盘旋而上的台阶。”她又说道，因为她看见这位胖先生费了好大的劲，不得不擦一擦脸上的汗。“您要是捎个信儿说您来了，我很乐意下楼去见您的。”说话间，太太把先生让进屋里，请他坐下。
 
-"身为你们的监护人，我总得亲自来探望你一回。"他一边在一把旧沙发上坐下、双手仍拄着金头手杖的圆头，一边郑重说道。"亲爱的哈尔姆太太（Mrs. Halm），我不得不告诉你，你搬进城来，我感到很遗憾。你本该听我的劝告，住到乡下一座小房子里去。那要比你住在这间要什么没什么的顶楼屋子里实际得多。我可以十分肯定，乡下的空气对你和孩子们都要好得多。"
+“身为你们的监护人，我总得亲自来探望你一回。”他一边在一把旧沙发上坐下、双手仍拄着金头手杖的圆头，一边郑重说道。“亲爱的哈尔姆太太（Mrs. Halm），我不得不告诉你，你搬进城来，我感到很遗憾。你本该听我的劝告，住到乡下一座小房子里去。那要比你住在这间要什么没什么的顶楼屋子里实际得多。我可以十分肯定，乡下的空气对你和孩子们都要好得多。”
 
-"丈夫去世、我不得不搬出牧师住宅的时候，我哪里还顾得上为自己想什么设施呢，沙勒先生（Mr. Schaller）。"太太带着一丝浅笑回答。"乡下的空气自然对我的孩子们好得多，尤其是对我那个大儿子。可是他为了上学不得不进城，他身子那么单薄，我无论如何也不能把他送离开我身边。再说——"
+“丈夫去世、我不得不搬出牧师住宅的时候，我哪里还顾得上为自己想什么设施呢，沙勒先生（Mr. Schaller）。”太太带着一丝浅笑回答。“乡下的空气自然对我的孩子们好得多，尤其是对我那个大儿子。可是他为了上学不得不进城，他身子那么单薄，我无论如何也不能把他送离开我身边。再说——”
 
 ===Original===
 “There are boarding places in town where such boys are well taken care of,” the visitor interrupted. “What other reasons did you have?”
@@ -507,13 +509,13 @@ The gentleman now began to study the names under the bells, meanwhile gravely sh
 “Nika, the elder, paints quite well,” replied the lady, “and Agnes has a decided talent for music. If both girls are earnest in their studies, they hope later on to be able to teach; indeed, they are very anxious to do so.”
 
 ===Chinese===
-"城里就有寄宿的地方，这样的男孩子在那儿会被照顾得很好。"客人插嘴道。"你还有什么别的理由？"
+“城里就有寄宿的地方，这样的男孩子在那儿会被照顾得很好。”客人插嘴道。“你还有什么别的理由？”
 
-"我的两个女儿也到了年纪，该学点日后用得上的东西了。"太太接着说。"您知道这是必不可少的，而在乡下，这样的机会很难得到。我希望我已经说服了您：带着孩子们进城并不是一桩愚蠢的举动。您给了我一个机会，让我说明当初为什么没有听从您的劝告，我真是太高兴了。"
+“我的两个女儿也到了年纪，该学点日后用得上的东西了。”太太接着说。“您知道这是必不可少的，而在乡下，这样的机会很难得到。我希望我已经说服了您：带着孩子们进城并不是一桩愚蠢的举动。您给了我一个机会，让我说明当初为什么没有听从您的劝告，我真是太高兴了。”
 
-"你的两个女儿打算学什么？"先生突兀地问。
+“你的两个女儿打算学什么？”先生突兀地问。
 
-"大的妮卡（Nika）画得相当不错，"太太回答，"阿格妮丝（Agnes）在音乐上很有天分。要是两个姑娘学得认真，她们希望日后能去教人；说实在的，她们巴不得这样呢。"
+“大的妮卡（Nika）画得相当不错，”太太回答，“阿格妮丝（Agnes）在音乐上很有天分。要是两个姑娘学得认真，她们希望日后能去教人；说实在的，她们巴不得这样呢。”
 
 ===Original===
 “These arts do not bring good returns, even after years and years of study,” said the gentleman. “It would be much more sensible for the sisters to busy themselves with dressmaking. They could quickly begin a business in which they might help each other and make some money. This would really help both you and your son a great deal. If your boy is going to study, it will be a long time before he can be independent.”
@@ -525,13 +527,13 @@ The parson’s widow looked sadly in front of her without saying a word.
 “My children may still be a little backward in this knowledge. They may, through the influence of their parents, still care for the things which you call the breadless arts,” said the lady with a sigh. “But I shall make my children acquainted with your ideas and I shall try to speak to them according to your views, at least as far as I am able.”
 
 ===Chinese===
-"这些艺术挣不来好回报，哪怕学上一年又一年。"先生说。"姐妹俩要是操起裁缝这一行，才聪明得多呢。她们很快就能开起一爿生意，互相帮衬着挣些钱。这才是真正大大地帮了你也帮了你儿子。你那儿子既然要念书，还得好久好久才能自立呢。"
+“这些艺术挣不来好回报，哪怕学上一年又一年。”先生说。“姐妹俩要是操起裁缝这一行，才聪明得多呢。她们很快就能开起一爿生意，互相帮衬着挣些钱。这才是真正大大地帮了你也帮了你儿子。你那儿子既然要念书，还得好久好久才能自立呢。”
 
 牧师的遗孀悲哀地望着前方，一言不发。
 
-"请别误会我。我是为了你和你的孩子们的好处才说这些的。"先生又开了腔。"没有见到你的两个女儿，我很遗憾，因为她们要是听了我的道理，很快就会赞成我的。如今的年轻人非常明白，怎样又省力又合算地打出路。这一点你尽管放心好了。"
+“请别误会我。我是为了你和你的孩子们的好处才说这些的。”先生又开了腔。“没有见到你的两个女儿，我很遗憾，因为她们要是听了我的道理，很快就会赞成我的。如今的年轻人非常明白，怎样又省力又合算地打出路。这一点你尽管放心好了。”
 
-"我的孩子们在这方面的见识，也许还要落后一点。也许是受了父母的影响，他们仍然喜爱您所说的那些不能当饭吃的艺术。"太太叹了口气说。"不过，我会让孩子们了解您的想法，也会尽量按您的见解同他们谈谈——至少在我力所能及的范围内。"
+“我的孩子们在这方面的见识，也许还要落后一点。也许是受了父母的影响，他们仍然喜爱您所说的那些不能当饭吃的艺术。”太太叹了口气说。“不过，我会让孩子们了解您的想法，也会尽量按您的见解同他们谈谈——至少在我力所能及的范围内。”
 
 ===Original===
 “How old is the eldest? She ought to be old enough to understand my reasons,” remarked the gentleman.
@@ -543,11 +545,11 @@ The parson’s widow looked sadly in front of her without saying a word.
 In his great zeal to convince his silent listener, the visitor had not noticed that a small boy had entered. This little fellow had at first hidden behind his mother, but, at a sign from her, approached the gentleman. He noticed the child only when a small fist pushed itself forcibly into his closed right hand.
 
 ===Chinese===
-"大的多大了？总该到了能听懂我的道理的年纪了吧。"先生说。
+“大的多大了？总该到了能听懂我的道理的年纪了吧。”先生说。
 
-"妮卡今年十四岁。她的学业当然在许多方面还没有完成。"太太回答。"迪诺（Dino）十二岁，阿格妮丝十一岁。小的这个首先还得把义务教育念完。"
+“妮卡今年十四岁。她的学业当然在许多方面还没有完成。”太太回答。“迪诺（Dino）十二岁，阿格妮丝十一岁。小的这个首先还得把义务教育念完。”
 
-"还是些年纪小小的人哪。"沙勒先生摇着头说。"不过有一件事我是肯定的：她们的教育要花的时间越长，通往目标的道路就该越短。我越来越相信，我的劝告是对的。你要是把两个小女儿交到一位精明的裁缝手里，你们搬进城来也就算有了一点真正的用处。"
+“还是些年纪小小的人哪。”沙勒先生摇着头说。“不过有一件事我是肯定的：她们的教育要花的时间越长，通往目标的道路就该越短。我越来越相信，我的劝告是对的。你要是把两个小女儿交到一位精明的裁缝手里，你们搬进城来也就算有了一点真正的用处。”
 
 客人一心一意想说服这位沉默的听众，竟没有发觉一个小男孩走了进来。小家伙起先躲在母亲身后，得到她一个示意，才朝那位先生走过去。直到一只小拳头硬往他攥紧的右手里塞，他才注意到了这个孩子。
 
@@ -565,17 +567,17 @@ The gentleman looked questioningly at the mother.
 “Well, well, and what do you want to be when you grow up, my young friend?” asked Mr. Schaller.
 
 ===Chinese===
-"请原谅我小儿子这不由分说的见面礼。"母亲请求道。
+“请原谅我小儿子这不由分说的见面礼。”母亲请求道。
 
-"哦，这儿居然还有一个。我原就知道还有个更小的。"愕然的客人喊道。"喂，小伙子，你叫什么名字？"
+“哦，这儿居然还有一个。我原就知道还有个更小的。”愕然的客人喊道。“喂，小伙子，你叫什么名字？”
 
-"穆克斯（Mux）。"回答就这么一句。
+“穆克斯（Mux）。”回答就这么一句。
 
 先生满腹疑问地望向母亲。
 
-"那是他哥哥姐姐们给他起的名字，看样子是永远这么叫下去了。"她回答。"他的本名其实叫马库斯（Marcus），刚刚五岁。"
+“那是他哥哥姐姐们给他起的名字，看样子是永远这么叫下去了。”她回答。“他的本名其实叫马库斯（Marcus），刚刚五岁。”
 
-"好好，那么你长大以后想当什么呀，我的小朋友？"沙勒先生问。
+“好好，那么你长大以后想当什么呀，我的小朋友？”沙勒先生问。
 
 ===Original===
 “An army general,” unhesitatingly replied the small boy. After these words the gentleman got up.
@@ -587,13 +589,13 @@ The mother approved this good wish, but added: “I have to tell you, though, th
 “One can never urge proper and successful work too soon nor too often; please do not overlook that, my friend!” With these words the guardian ended the interview and, saying goodbye, carefully descended the steep staircase.
 
 ===Chinese===
-"当陆军将军。"小男孩毫不犹豫地回答。听了这话，先生站起身来。
+“当陆军将军。”小男孩毫不犹豫地回答。听了这话，先生站起身来。
 
-"亲爱的哈尔姆太太，依我看，你的孩子们个个都抱着相当好高骛远的想法。"他郑重其事地说。"我只能希望，他们不久就会懂得：在这个世界上，不可能人人都想干什么就干什么。"
+“亲爱的哈尔姆太太，依我看，你的孩子们个个都抱着相当好高骛远的想法。”他郑重其事地说。“我只能希望，他们不久就会懂得：在这个世界上，不可能人人都想干什么就干什么。”
 
-母亲赞同了这个美好的愿望，但又补充道："不过我得告诉您，穆克斯这个念头是从他心爱的那本书里来的，书上一幅将军骑马的图画比什么都让他着迷。这当然只是一时的印象，跟许多别的印象一样，会过去的。"
+母亲赞同了这个美好的愿望，但又补充道：“不过我得告诉您，穆克斯这个念头是从他心爱的那本书里来的，书上一幅将军骑马的图画比什么都让他着迷。这当然只是一时的印象，跟许多别的印象一样，会过去的。”
 
-"规规矩矩、能成事的工作，劝得越早越好，劝得越勤越好，怎么也不嫌过；这一点请千万不要忽视，我的朋友！"监护人说了这句话，便结束了这次会谈，道过再见，小心翼翼地走下陡峭的楼梯。
+“规规矩矩、能成事的工作，劝得越早越好，劝得越勤越好，怎么也不嫌过；这一点请千万不要忽视，我的朋友！”监护人说了这句话，便结束了这次会谈，道过再见，小心翼翼地走下陡峭的楼梯。
 ===Original===
 Just then a child was running up the stairs so quickly that it actually seemed as if she had no need to touch the steps at all. As the gentleman was taking up all the room, the only space left for a passage was under the arm with which he held the railing. Here the lithe creature tried to slip through.
 
@@ -610,15 +612,15 @@ Just then a child was running up the stairs so quickly that it actually seemed a
 ===Chinese===
 正在这时，一个孩子跑上楼来，跑得飞快，看上去简直用不着踩台阶。先生把楼梯占得满满当当，唯一剩下的通路，是他抓着栏杆的那条胳膊底下。这个轻灵活泼的小人儿就打那儿往里钻。
 
-"站住，站住！你不是牧师遗孀哈尔姆太太家的人吗？"先生问，抬起胳膊拦成一道闸。
+“站住，站住！你不是牧师遗孀哈尔姆太太家的人吗？”先生问，抬起胳膊拦成一道闸。
 
-"是，我是她家的。"回答来得飞快。小人儿把身子伏得更低，又想钻过去。
+“是，我是她家的。”回答来得飞快。小人儿把身子伏得更低，又想钻过去。
 
-"劳驾站住一小会儿，行不行。"先生这回发了话。"你大概知道，我就是沙勒先生，你们的监护人。我刚才给了你母亲一些忠告，都是为了你们好。你看上去一点儿也不笨，可以帮着劝劝你母亲。我相信，什么对你有好处，你是分得清的。你是姐姐吗？"
+“劳驾站住一小会儿，行不行。”先生这回发了话。“你大概知道，我就是沙勒先生，你们的监护人。我刚才给了你母亲一些忠告，都是为了你们好。你看上去一点儿也不笨，可以帮着劝劝你母亲。我相信，什么对你有好处，你是分得清的。你是姐姐吗？”
 
-"不，是妹妹。"回答又飞快地甩了回来。
+“不，是妹妹。”回答又飞快地甩了回来。
 
-"那就更好了。那么姐姐想必更懂事。你们要是听了我的忠告，姐妹俩都能为全家的兴旺出一份力。"说完这话，先生把手伸给小姑娘，走了。
+“那就更好了。那么姐姐想必更懂事。你们要是听了我的忠告，姐妹俩都能为全家的兴旺出一份力。”说完这话，先生把手伸给小姑娘，走了。
 
 ===Original===
 Agnes flew up the rest of the stairs and into the narrow hall. Her brother Mux was standing expectantly in the open doorway. He did this every day at the time his brother and sisters were coming home from school. He loved the change that their coming brought after the quiet morning.
@@ -636,13 +638,13 @@ Agnes was frightfully excited. Her cheeks were dark red and her eyes seemed to s
 ===Chinese===
 阿格妮丝一阵风似的飞奔上剩下的楼梯，冲进狭窄的门厅。弟弟穆克斯正守在敞开的门口等着。每天哥哥姐姐们放学回家的时辰，他都要这么站着一候。安静的早晨过后他们回来了，家里便热闹起来，他喜欢的正是这个。
 
-"来了一个胖先生，妈妈后来说：'哦，上帝！'你不能再弹钢琴了。"他报告道。
+“来了一个胖先生，妈妈后来说：‘哦，上帝！’你不能再弹钢琴了。”他报告道。
 
-阿格妮丝跑进隔壁房间，又一样飞快地跑了出来。"妈妈在哪儿？妈妈，妈妈！"她一扇接一扇地推开门喊道。
+阿格妮丝跑进隔壁房间，又一样飞快地跑了出来。“妈妈在哪儿？妈妈，妈妈！”她一扇接一扇地推开门喊道。
 
-"我在这儿呢，阿格妮丝，可别这么风风火火的。"厨房里传来母亲的声音。
+“我在这儿呢，阿格妮丝，可别这么风风火火的。”厨房里传来母亲的声音。
 
-阿格妮丝跑到她跟前。"妈妈，穆克斯说的是什么？是真的吗？我知道沙勒先生来过了，他会告诉我们必须做什么。他说了什么？穆克斯说的真是真的吗？哦，我再也不吃饭了！我不想睡觉，也不想干任何事情了。这么说，一切都完了！"
+阿格妮丝跑到她跟前。“妈妈，穆克斯说的是什么？是真的吗？我知道沙勒先生来过了，他会告诉我们必须做什么。他说了什么？穆克斯说的真是真的吗？哦，我再也不吃饭了！我不想睡觉，也不想干任何事情了。这么说，一切都完了！”
 
 阿格妮丝激动得吓人。她的双颊烧得深红，眼睛里简直像要射出闪电来。
 
@@ -658,13 +660,13 @@ When Nika was near enough to hear him he said: “A fat gentleman has been here,
 Nika, not having seen Mr. Schaller, did not understand these words. Unruffled and silent, she passed Mux and went into the other room, which disappointed Mux terribly. So when he heard Dino coming up the stairs, he unloaded his disappointment on him.
 
 ===Chinese===
-"可是孩子，不能这样说话。别激动成这个样子。"母亲平静地告诫她。"现在没有工夫谈一件我们得安安静静商量的事。今天晚上我们就谈。你完全清楚，对你们的愿望和志向，我最同情不过，这些对我和对你们一样要紧。等我们找到一个安静的钟头，就可以把一切谈个透。"
+“可是孩子，不能这样说话。别激动成这个样子。”母亲平静地告诫她。“现在没有工夫谈一件我们得安安静静商量的事。今天晚上我们就谈。你完全清楚，对你们的愿望和志向，我最同情不过，这些对我和对你们一样要紧。等我们找到一个安静的钟头，就可以把一切谈个透。”
 
 这些话让孩子安静了下来。她知道，母亲向来什么事都同他们一起分担。进城来，母女俩盼的就是能实现她们最热切的愿望——完成阿格妮丝的音乐学业。阿格妮丝是可以指望母亲帮她的，这是她们两个人共同的幸福。于是阿格妮丝照常到厨房干活去了。姐妹俩总是帮着减轻母亲的活计，因为她们唯一的女仆还是个很年轻的姑娘，除了跑跑腿，做不了多少事。
 
 穆克斯回到他原先的位置上。他的一番话在阿格妮丝身上产生了这么大的效果、惹起这么大的激动，他得意极了。听见又有谁上楼来，他便准备把那番话再说一遍。
 
-等妮卡走近得能听见了，他说："来了一个胖先生，他走了以后妈妈说：'哦，上帝！'你不能再画树啊花啊的了。"
+等妮卡走近得能听见了，他说：“来了一个胖先生，他走了以后妈妈说：‘哦，上帝！’你不能再画树啊花啊的了。”
 
 妮卡没有见过沙勒先生，听不懂这些话。她不慌不忙、一声不吭地从穆克斯身边走过，进了另一个房间，这让穆克斯失望透顶。于是等他听见迪诺上楼来，就把这份失望一股脑儿发泄到他身上。
 
@@ -680,13 +682,13 @@ Nika, not having seen Mr. Schaller, did not understand these words. Unruffled a
 With these words Dino took his little brother’s hand, and together they ran into the room. Very soon afterwards, the family all sat down to their midday meal. On most days the children would be telling their mother about the happenings of the morning. They would all talk at once until it was quite hard for her to do them all justice. But today it was different. It seemed as if a storm was in the air; everybody was silent, and on all faces, except one, heavy clouds seemed to be resting. Nika sat brooding and staring in front of her, for Agnes had interpreted to her their little brother’s words. She swallowed very hard on every mouthful, because she had to swallow a great deal more besides. Agnes was frowning so that her whole forehead was like one huge wrinkle. The mother, too, was busy with deep thoughts, as one could see from her worried expression.
 
 ===Chinese===
-"今天我们吃不上了。"他宣布。
+“今天我们吃不上了。”他宣布。
 
-"你说我们今天会吃什么？你让我猜什么呀，小机灵鬼？"迪诺喊道。
+“你说我们今天会吃什么？你让我猜什么呀，小机灵鬼？”迪诺喊道。
 
-"哦，我知道。每回你想着午饭要吃青豌豆，你就飞快地跑上楼来。连等都等不及，你就是那么爱吃。"穆克斯一口咬定。"可是今天没有青豌豆，因为我们要吃卷心菜。喏，这下你猜着了吧！"
+“哦，我知道。每回你想着午饭要吃青豌豆，你就飞快地跑上楼来。连等都等不及，你就是那么爱吃。”穆克斯一口咬定。“可是今天没有青豌豆，因为我们要吃卷心菜。喏，这下你猜着了吧！”
 
-"那进来吧，看看谁扮的鬼脸更难看，你还是我！"
+“那进来吧，看看谁扮的鬼脸更难看，你还是我！”
 
 迪诺说着牵起小弟弟的手，两人一起跑进屋里。没过多久，全家人围坐下来吃午饭。往常的日子，孩子们总会给母亲讲讲上午的种种事，个个同时开口，说得她很难一一应付周全。可是今天不同了。空气里仿佛酝酿着一场暴风雨；人人都沉默着，除了一张脸以外，所有的脸上都像压着沉沉的乌云。妮卡坐在那里出神地盯着前方，因为阿格妮丝已经把小弟弟那番话的意思讲给她听了。她每一口都咽得那么艰难，因为她要咽下去的远不止这口饭。阿格妮丝紧皱着眉头，整片额头拧成了一个大疙瘩。母亲也满腹心事，从她忧虑的神情就看得出来。
 
@@ -704,13 +706,13 @@ Mux, who generally was extremely talkative, was quietly nibbling on his dish of 
 ===Chinese===
 一向话多得不得了的穆克斯，这会儿正一声接一声地深深叹气，闷头小口啃着他那盘卷心菜。只有迪诺一个人欢欢喜喜。他满怀期待地从这个望到那个，午饭几乎顾不上吃。
 
-"我在等一场雷雨呢。"趁寂静还没被打破，他说道。"妮卡就要放出在她睫毛底下闪窜的闪电了，接着阿格妮丝会打雷。再往后我预测有一场大雨，因为这棵卷心菜，穆克斯的眼泪都快憋不住了。"
+“我在等一场雷雨呢。”趁寂静还没被打破，他说道。“妮卡就要放出在她睫毛底下闪窜的闪电了，接着阿格妮丝会打雷。再往后我预测有一场大雨，因为这棵卷心菜，穆克斯的眼泪都快憋不住了。”
 
-"可你吃的卷心菜比我少多啦。"穆克斯喊起来。
+“可你吃的卷心菜比我少多啦。”穆克斯喊起来。
 
-"我这么做纯粹是出于节制，我的小人儿，好让谁也不至于吃得太少。"
+“我这么做纯粹是出于节制，我的小人儿，好让谁也不至于吃得太少。”
 
-"你那雷呀菜呀的话，迪诺，我要是有工夫，准会回敬你。"阿格妮丝终于爆发了。"可我一点钟要上音乐课，不吃这讨厌的卷心菜，我要咽下去的也已经够多的了。"
+“你那雷呀菜呀的话，迪诺，我要是有工夫，准会回敬你。”阿格妮丝终于爆发了。“可我一点钟要上音乐课，不吃这讨厌的卷心菜，我要咽下去的也已经够多的了。”
 
 ===Original===
 “I only wish you could be more moderate in other things instead of in eating, Dino,” said the mother with a melancholy smile. “You have hardly eaten anything, and I heard you cough all night. Your health worries me dreadfully, Dino. Did you cough much in school this morning?”
@@ -724,15 +726,15 @@ Mux, who generally was extremely talkative, was quietly nibbling on his dish of 
 “I am afraid that your professor is right,” the mother said with a sigh. “But I have a plan which we shall talk over tonight. I shall also talk over our guardian’s proposal, girls. Please try not to look so terribly unhappy, for everything is not yet lost.”
 
 ===Chinese===
-"我只盼你在别的事情上也能这么节制，而不光是在吃上，迪诺。"母亲带着忧郁的微笑说。"你几乎什么都没吃，而且我听见你咳了一整夜。你的身体让我担心得要命，迪诺。今天上午在学校里咳得厉害吗？"
+“我只盼你在别的事情上也能这么节制，而不光是在吃上，迪诺。”母亲带着忧郁的微笑说。“你几乎什么都没吃，而且我听见你咳了一整夜。你的身体让我担心得要命，迪诺。今天上午在学校里咳得厉害吗？”
 
-"当然咳，妈妈。不过那没什么可担心的。"迪诺乐乐呵呵地回答。"咳着咳着总会过去的。我的教授今天说，我与其到城里这些积灰的角落里来，还不如留在家乡的田园牧场上。可我回答说：'可惜拉丁文不长在田园牧场上啊，教授。'"
+“当然咳，妈妈。不过那没什么可担心的。”迪诺乐乐呵呵地回答。“咳着咳着总会过去的。我的教授今天说，我与其到城里这些积灰的角落里来，还不如留在家乡的田园牧场上。可我回答说：‘可惜拉丁文不长在田园牧场上啊，教授。’”
 
-"哦，但愿你没真这么回答。"母亲说，吓了一跳。
+“哦，但愿你没真这么回答。”母亲说，吓了一跳。
 
-"真回答了，不过只是在心里回答的！求求你，妈妈，别为我担心。"迪诺恳求道。
+“真回答了，不过只是在心里回答的！求求你，妈妈，别为我担心。”迪诺恳求道。
 
-"恐怕你的教授说得对。"母亲叹了口气说。"不过我有个打算，今天晚上我们商量商量。姑娘们，咱们监护人的提议，我也要一起商量。请你们尽量别把脸拉得这么苦，一切都还没有失去呢。"
+“恐怕你的教授说得对。”母亲叹了口气说。“不过我有个打算，今天晚上我们商量商量。姑娘们，咱们监护人的提议，我也要一起商量。请你们尽量别把脸拉得这么苦，一切都还没有失去呢。”
 
 ===Original===
 “Oh, it will come to that in the end,” said Nika, leaving the room.
@@ -746,15 +748,15 @@ Mux, who generally was extremely talkative, was quietly nibbling on his dish of 
 “If she had to eat nothing but cabbage all the time,” replied Mux, full of a conviction which he seemed to have acquired from his own experience.
 
 ===Chinese===
-"哦，到头来总会走到那一步的。"妮卡说着，离开了房间。
+“哦，到头来总会走到那一步的。”妮卡说着，离开了房间。
 
-"是啊，我猜还要糟得多呢。"阿格妮丝说。她把乐谱胡乱塞进夹子，猛地把椅子推回原位，走了。
+“是啊，我猜还要糟得多呢。”阿格妮丝说。她把乐谱胡乱塞进夹子，猛地把椅子推回原位，走了。
 
-"一切都失去了，还能有什么更糟的？"迪诺冲着她的背影喊。"我知道。"穆克斯一副心中有数的样子应道。阿格妮丝则回头望了迪诺一眼，仿佛在说：要是我有时间，准会回敬你一句。
+“一切都失去了，还能有什么更糟的？”迪诺冲着她的背影喊。“我知道。”穆克斯一副心中有数的样子应道。阿格妮丝则回头望了迪诺一眼，仿佛在说：要是我有时间，准会回敬你一句。
 
-"是什么呀，聪明的小人儿？"迪诺问。
+“是什么呀，聪明的小人儿？”迪诺问。
 
-"要是她得一天到晚光吃卷心菜。"穆克斯回答，满心笃定，那笃定仿佛得自他亲身的经验。
+“要是她得一天到晚光吃卷心菜。”穆克斯回答，满心笃定，那笃定仿佛得自他亲身的经验。
 
 ===Original===
 Dino, too, prepared to depart. With a sorrowful look, the mother passed her hand over the boy’s thick hair. “Please be careful, and do not run too fast,” she begged. “It’s very bad for you to sit in the cool school room when you are so overheated. I can scarcely ever see you go, without anxiety.”
@@ -766,11 +768,11 @@ Dino, too, prepared to depart. With a sorrowful look, the mother passed her hand
 Dino gave Mrs. Halm great anxiety, for he seemed more delicate every day. Her watchful eye had detected how poor his appetite had been lately. Despite that, the boy had a very sweet disposition and was always full of fun. He was always anxious to have everybody in a good humor, and above all, his mother. Of all the burdens she had to bear, the trouble about her son’s health was the hardest. One could see this by the painful expression on her face when she left the window and sat down beside her work table.
 
 ===Chinese===
-迪诺也准备动身了。母亲忧伤地望了望他，把手抚过男孩浓密的头发。"千万当心，别跑得太快。"她恳求道。"跑得浑身发热，再坐进凉凉的教室里，对你非常有害。每次看着你走，我几乎没有一次不提心吊胆的。"
+迪诺也准备动身了。母亲忧伤地望了望他，把手抚过男孩浓密的头发。“千万当心，别跑得太快。”她恳求道。“跑得浑身发热，再坐进凉凉的教室里，对你非常有害。每次看着你走，我几乎没有一次不提心吊胆的。”
 
-"可我真没有病到那个地步呀，好妈妈。"迪诺说着，温柔地搂住她。"人咳嗽，过一阵总会自己好的。我就是这样。高高兴兴的，到头来一切都会好起来的。不过我现在得走了，已经迟了。"他喊道。
+“可我真没有病到那个地步呀，好妈妈。”迪诺说着，温柔地搂住她。“人咳嗽，过一阵总会自己好的。我就是这样。高高兴兴的，到头来一切都会好起来的。不过我现在得走了，已经迟了。”他喊道。
 
-"可是别赶得那么要命，迪诺，时间还充裕得很呢，记住我跟你说的话。"她冲他的背影喊道。然后她走到敞开的窗前，目送那个奔跑的男孩沿街远去。
+“可是别赶得那么要命，迪诺，时间还充裕得很呢，记住我跟你说的话。”她冲他的背影喊道。然后她走到敞开的窗前，目送那个奔跑的男孩沿街远去。
 
 迪诺让哈尔姆太太忧心忡忡，因为他看上去一天比一天单薄。她那双留意的眼睛早已察觉，他近来胃口差到了什么地步。尽管如此，这男孩性情非常温厚可爱，总是满肚子逗乐的点子。他总盼着人人心情舒畅，尤其是母亲。在她要背负的一切重担里，儿子健康的难题是最沉的一副。她离开窗口、坐到活计桌旁时脸上那副痛楚的神情，就能让人看出这一点来。
 
@@ -786,15 +788,15 @@ Mux was just repeating a question for the third time, but his mother did not hea
 “Oh, can’t we send them the rest of the cabbage?” Mux quickly suggested.
 
 ===Chinese===
-穆克斯正把一个问题问到第三遍，母亲还是没有听见。他提高嗓门，又大声说了一遍："哦，妈妈，为什么人非得吃牛吃的东西呀？"
+穆克斯正把一个问题问到第三遍，母亲还是没有听见。他提高嗓门，又大声说了一遍：“哦，妈妈，为什么人非得吃牛吃的东西呀？”
 
-"你指什么呀，穆克斯？你在说什么呢？"她问。
+“你指什么呀，穆克斯？你在说什么呢？”她问。
 
-"我在我的图画书里看见的。牛吃的叶子，跟厨房里的那些一模一样。"他解释得不算明白，母亲却立刻听懂了。她想起女仆从菜市把菜买回家来的时候，他曾多么饶有兴味地盯着那些卷心菜叶看。她也记得他那本心爱的书里有一幅画：画上一个小马夫正给一头毛色油亮的棕色母牛喂上好的绿叶吃。
+“我在我的图画书里看见的。牛吃的叶子，跟厨房里的那些一模一样。”他解释得不算明白，母亲却立刻听懂了。她想起女仆从菜市把菜买回家来的时候，他曾多么饶有兴味地盯着那些卷心菜叶看。她也记得他那本心爱的书里有一幅画：画上一个小马夫正给一头毛色油亮的棕色母牛喂上好的绿叶吃。
 
-"这么说，你脑子里还惦记着那棵卷心菜呢，穆克斯？"母亲说。"有那么多穷孩子得挨饿，你可不能不知足。你吃着面包和好好的蔬菜的时候，他们说不定正在受苦呢。"
+“这么说，你脑子里还惦记着那棵卷心菜呢，穆克斯？”母亲说。“有那么多穷孩子得挨饿，你可不能不知足。你吃着面包和好好的蔬菜的时候，他们说不定正在受苦呢。”
 
-"哦，那我们能不能把剩下的卷心菜给他们送去？"穆克斯立刻提议。
+“哦，那我们能不能把剩下的卷心菜给他们送去？”穆克斯立刻提议。
 
 ===Original===
 “Come and work on the embroidery I have started for you, Mux. We shall see who can beat today. Perhaps that will clear away your thoughts about the cabbage. Come and sit beside me, Mux.”
@@ -808,7 +810,7 @@ It was the hardest hour of the day for Mux, for it was his bedtime. His mother a
 This evening he found himself ready for bed before he had had time to prepare for his fight. His mother seemed anxious to have him in bed punctually that night. The boy was always reconciled to his fate when she sat down a moment beside his bed to hear of anything that might be troubling him. Mux, knowing that all conversation was irrevocably closed after his prayers were said, would try every night to prolong this period.
 
 ===Chinese===
-"来，做做我替你起好头的刺绣，穆克斯。今天看看谁能赢谁。说不定这样就能把你那卷心菜的念头赶跑了。来，坐到我旁边来，穆克斯。"
+“来，做做我替你起好头的刺绣，穆克斯。今天看看谁能赢谁。说不定这样就能把你那卷心菜的念头赶跑了。来，坐到我旁边来，穆克斯。”
 
 母亲在她身旁摆了张小椅子，把活计放进男孩灵巧的手指间。一场针脚的比赛开始了，他一心想赛过母亲，最后总算把那件让他烦心许久的事忘掉了。
 
@@ -828,11 +830,11 @@ After Mux had climbed into bed, he said thoughtfully: “Don’t you think, moth
 Mux knew then that nothing could be done that day, After his evening prayer and a kiss from his mother, he lay down and was fast asleep before his mother had even shut the door.
 
 ===Chinese===
-穆克斯爬上床后，若有所思地说："妈妈，你不觉得吗，要是人们在现在种卷心菜的地方改种樱桃，人人就都能吃上樱桃，不用吃卷心菜了？"
+穆克斯爬上床后，若有所思地说：“妈妈，你不觉得吗，要是人们在现在种卷心菜的地方改种樱桃，人人就都能吃上樱桃，不用吃卷心菜了？”
 
-"我们现在必须打住了，穆克斯。"哈尔姆太太的回答让他吃了一惊，因为他本来还指望就此展开一场长长的谈话呢。
+“我们现在必须打住了，穆克斯。”哈尔姆太太的回答让他吃了一惊，因为他本来还指望就此展开一场长长的谈话呢。
 
-"唉，穆克斯，你今天算是过不去这棵卷心菜了。睡吧，关于它你话说得够多的了。"
+“唉，穆克斯，你今天算是过不去这棵卷心菜了。睡吧，关于它你话说得够多的了。”
 
 穆克斯这下明白了，这一天是再没有办法了。做过晚祷，得到母亲一个亲吻，他躺下就睡，母亲还没来得及关上门，他已经睡熟了。
 
@@ -846,13 +848,13 @@ During her sister’s speech Nika had been quietly drawing, but she was holding 
 “Do not lose your confidence in a kind Father in Heaven, for that is our greatest consolation. He won’t forget us, if we do not forget Him, and we must remember that He can see further than we can, for He knows why and where He is leading us. We cannot look into the future, but later we shall understand it all and realize why we had to bear our troubles. Out of them will come the greatest blessings.”
 
 ===Chinese===
-阿格妮丝刚做完最后一门功课，正把书本一本比一本更用力地摔进抽屉。她还激动得厉害，母亲一回到房里，她就爆发了："哦，妈妈，要是不许我再学音乐，我索性什么都不学了。我怎么就不能去当个女仆呢？活儿我完全干得来。等我一挣够钱，就买一架竖琴，然后挨家挨户去流浪，又唱又弹。这样过日子容易得很。谁也用不着当裁缝。人们穿衬裙和短外衣就尽够了，这些都能织出来。别的孩子个个都比我们强。他们想学什么就学什么，我们却什么都学不成！"一阵眼泪涌上来，把后面的话全噎住了。
+阿格妮丝刚做完最后一门功课，正把书本一本比一本更用力地摔进抽屉。她还激动得厉害，母亲一回到房里，她就爆发了：“哦，妈妈，要是不许我再学音乐，我索性什么都不学了。我怎么就不能去当个女仆呢？活儿我完全干得来。等我一挣够钱，就买一架竖琴，然后挨家挨户去流浪，又唱又弹。这样过日子容易得很。谁也用不着当裁缝。人们穿衬裙和短外衣就尽够了，这些都能织出来。别的孩子个个都比我们强。他们想学什么就学什么，我们却什么都学不成！”一阵眼泪涌上来，把后面的话全噎住了。
 
-姐姐发作的这一通里，妮卡一直在静静地画画，可是她的头在画上越垂越低，一次也没有抬起来。她还在继续画，眼睛却像渐渐蓄满了泪水。她把画推到一边，用手帕捂住了脸。
+妹妹发作的这一通里，妮卡一直在静静地画画，可是她的头在画上越垂越低，一次也没有抬起来。她还在继续画，眼睛却像渐渐蓄满了泪水。她把画推到一边，用手帕捂住了脸。
 
-"哦，孩子们，"母亲悲伤地望着她们说，"别一下子就这么绝望。你们知道的，你们的好处也就是我的好处，我正在做、也将继续竭尽我的一切力量，去成全你们的志向。要是能让你们的天赋得到发展，让你们一辈子献身于音乐和绘画，那就是我最大的快乐。可是亲爱的孩子们，万一我们发现做不到，我们也必须坚定地相信：就算我们成功了，那也未必是最好的结果，因为唯有上帝知道该把我们引上哪条路。
+“哦，孩子们，”母亲悲伤地望着她们说，“别一下子就这么绝望。你们知道的，你们的好处也就是我的好处，我正在做、也将继续竭尽我的一切力量，去成全你们的志向。要是能让你们的天赋得到发展，让你们一辈子献身于音乐和绘画，那就是我最大的快乐。可是亲爱的孩子们，万一我们发现做不到，我们也必须坚定地相信：就算我们成功了，那也未必是最好的结果，因为唯有上帝知道该把我们引上哪条路。
 
-"不要失去对仁慈的天父的信赖，那是我们最大的安慰。只要我们不忘记他，他就不会忘记我们；我们必须记住，他比我们看得远，因为他知道他为什么、又要把我们领向何方。我们看不透将来，可是日后我们自会明白这一切，懂得我们为什么必须忍受这些苦楚。最大的福分，正是从这些苦楚里长出来的。"
+“不要失去对仁慈的天父的信赖，那是我们最大的安慰。只要我们不忘记他，他就不会忘记我们；我们必须记住，他比我们看得远，因为他知道他为什么、又要把我们领向何方。我们看不透将来，可是日后我们自会明白这一切，懂得我们为什么必须忍受这些苦楚。最大的福分，正是从这些苦楚里长出来的。”
 
 ===Original===
 “Now let us be happy again and let us sing a song,” said Dino, who loved to be gay and who liked to see everyone about him merry, too.
@@ -873,22 +875,22 @@ If winter’s storms are wild and long
 “Yes, Dino, it is easy enough for you to laugh,” Agnes exclaimed. “You would probably whistle another tune if you had to become a tailor. But you can learn and study everything you want to.”
 
 ===Chinese===
-"好了，让我们重新高兴起来，唱支歌吧。"迪诺说，他天生爱快活，也爱看到身边的每个人都乐呵呵的。
+“好了，让我们重新高兴起来，唱支歌吧。”迪诺说，他天生爱快活，也爱看到身边的每个人都乐呵呵的。
 
 “我们唱：
 
 冬天风暴再猛再长，
-					
 
-					我们知道春天就要来到。
-					
 
-					阿格妮丝呀，我听见你在嘟囔，
-					
+我们知道春天就要来到。
 
-					我把这句安慰讲给你听。”
 
-"是啊，迪诺，你笑起来倒容易。"阿格妮丝喊道。"要是非得当裁缝的是你，你八成就吹另一个调子了。可你呢，什么都能学，想学什么就学什么。"
+阿格妮丝呀，我听见你在嘟囔，
+
+
+我把这句安慰讲给你听。”
+
+“是啊，迪诺，你笑起来倒容易。”阿格妮丝喊道。“要是非得当裁缝的是你，你八成就吹另一个调子了。可你呢，什么都能学，想学什么就学什么。”
 
 ===Original===
 “I shall certainly not study everything,” Dino informed her. “But your singing is much nicer than your arguing, Agnes, so please begin, and if you don’t like my song, you can start another.”
@@ -900,11 +902,11 @@ Dino began to read. “Yes, yes, mother, I must go there,” he said, shaking wi
 The sisters now wanted also to see the notice that made Dino laugh so heartily. He read the paragraph aloud about Martha Wolf in Iller-Stream and they all agreed that it would be pleasant there. The mother decided to write to the woman at once and to take Dino there as soon as possible.
 
 ===Chinese===
-"我才不会什么都学呢。"迪诺告诉她。"不过你的歌声可比你的抬杠动听多了，阿格妮丝，所以就请开口吧，要是不喜欢我这支歌，你可以另起一支。"
+“我才不会什么都学呢。”迪诺告诉她。“不过你的歌声可比你的抬杠动听多了，阿格妮丝，所以就请开口吧，要是不喜欢我这支歌，你可以另起一支。”
 
-"回头我们大家一起唱，孩子们。"母亲说。"我也得跟你说句话，迪诺。你的咳嗽和身体让我放心不下。我找了挺久，想寻一个乡下合适的地方，好送你去。地方当然多得很，可我要你去的是一户朴实人家，在那儿能有人照看你。今天我在报上看到一则启事，说不定正合我的意。你自己看看吧，迪诺。"
+“回头我们大家一起唱，孩子们。”母亲说。“我也得跟你说句话，迪诺。你的咳嗽和身体让我放心不下。我找了挺久，想寻一个乡下合适的地方，好送你去。地方当然多得很，可我要你去的是一户朴实人家，在那儿能有人照看你。今天我在报上看到一则启事，说不定正合我的意。你自己看看吧，迪诺。”
 
-迪诺读了起来。"对，对，妈妈，我一定要去那儿。"他说，乐得直发颤。"我一定要去伊勒溪（Iller-Stream）找玛莎（Martha）。我敢说，玛莎·沃尔夫（Martha Wolf）家里一定舒服极了，样样东西那么整洁，被子床单那么干净清爽。"
+迪诺读了起来。“对，对，妈妈，我一定要去那儿。”他说，乐得直发颤。“我一定要去伊勒溪（Iller-Stream）找玛莎（Martha）。我敢说，玛莎·沃尔夫（Martha Wolf）家里一定舒服极了，样样东西那么整洁，被子床单那么干净清爽。”
 
 姐姐妹妹们这会儿也想看看那则让迪诺笑得那么开心的启事。他把关于伊勒溪的玛莎·沃尔夫的那一段大声念了出来，大家都认定住在那儿一定很惬意。母亲决定立刻给那位妇人写信，尽快把迪诺送去。
 
@@ -947,42 +949,42 @@ When bowed with grief,
 					From sorrow thou art freed.
 
 ===Chinese===
-"现在我们唱一支歌，来结束这一天吧。"她说着，在那架旧钢琴前坐下。每天孩子们都要在她的伴奏下唱一支晚歌。她翻开歌书，自己先起了头，三个孩子便用纯净清亮的嗓音接了上去：
+“现在我们唱一支歌，来结束这一天吧。”她说着，在那架旧钢琴前坐下。每天孩子们都要在她的伴奏下唱一支晚歌。她翻开歌书，自己先起了头，三个孩子便用纯净清亮的嗓音接了上去：
 
 忧伤压得你低下头，
-					
 
-					快去寻求
-					
 
-					天上主上帝的安慰。
-					
+快去寻求
 
-					你孤身一人，
-					
 
-					需求愈深，
-					
+天上主上帝的安慰。
 
-					渴盼大爱来扶帮。
-					
 
-					你还未开口，
-					
+你孤身一人，
 
-					还未祷告，
-					
 
-					他已深知你心底的需要。
-					
+需求愈深，
 
-					有他眷顾，
-					
 
-					有他珍爱，
-					
+渴盼大爱来扶帮。
 
-					你必从忧愁中得释放。
+
+你还未开口，
+
+
+还未祷告，
+
+
+他已深知你心底的需要。
+
+
+有他眷顾，
+
+
+有他珍爱，
+
+
+你必从忧愁中得释放。
 
 ## III / 三
 
@@ -997,7 +999,7 @@ As soon as Cornelli appeared in the doorway, Esther would call to her: “Come a
 
 Then Cornelli would go into the pantry, where Miss Mina was fixing fruit on the crystal platters. Here many a raisin and almond would drop beside the plate, and from there find its way into Cornelli’s pocket. It was pleasant to have a supply whenever she felt like eating. The housekeeper dropped many nuts on purpose, for she did not want to be less sought after than her rival in the kitchen.
 ===Chinese===
-伊勒溪（Iller-Stream）的院长（Director）宅子里一片欢腾。城里来的两位女士今天就要到了，而且这一回要长住。为了庆贺客人光临，一家之主吩咐中午摆下一桌节庆的盛宴。他一直盼着这一天，心情好极了。对他来说，早日动身出门是顶要紧的事；他之所以一直等着，只为了能正正式式地迎接客人。他还答应过表姐，要亲自把家务的缰绳交到她手里，这件事一办完，他就打算启程。
+伊勒溪（Iller-Stream）的厂长（Director）宅子里一片欢腾。城里来的两位女士今天就要到了，而且这一回要长住。为了庆贺客人光临，一家之主吩咐中午摆下一桌节庆的盛宴。他一直盼着这一天，心情好极了。对他来说，早日动身出门是顶要紧的事；他之所以一直等着，只为了能正正式式地迎接客人。他还答应过表姐，要亲自把家务的缰绳交到她手里，这件事一办完，他就打算启程。
 
 在科内莉（Cornelli）看来，为迎接家里新来的人而做的种种准备实在叫人心烦，因为一切都跟平常不一样了。往常家里要来客人，她可是求之不得，因为每逢这种时候，她可以一趟趟往厨房跑，埃丝特（Esther）总在那儿忙着做好吃的。
 
@@ -1054,7 +1056,7 @@ The carriage had just driven into the court and Matthew was there the moment the
 
 “是呀，可现在得走了，马车来了。”马修催她，“快来吧，往后你天天都能看见它。想想吧，它今天才出生呢！”
 
-马车刚驶进院子，马一停下，马修就到了。院长也到了；为了既不虚耗工夫又不误了迎候，他在门口派了个望风的人，马车快到时就给他报信。院长彬彬有礼地把表姐扶下马车，热热络络地向她问好。接着他又扶格里德伦小姐（Miss Grideelen）下车，衷心感谢她的到来。他对她说，她肯跟着他表姐到这种僻静地方来，他真是说不出的高兴，不然把表姐一个人单独撂下这么久，他心里实在过意不去。他感念她们为此做出的重大牺牲，并且希望他那趟十万火急的差事，不至于让他离家太久。
+马车刚驶进院子，马一停下，马修就到了。厂长也到了；为了既不虚耗工夫又不误了迎候，他在门口派了个望风的人，马车快到时就给他报信。厂长彬彬有礼地把表姐扶下马车，热热络络地向她问好。接着他又扶格里德伦小姐（Miss Grideelen）下车，衷心感谢她的到来。他对她说，她肯跟着他表姐到这种僻静地方来，他真是说不出的高兴，不然把表姐一个人单独撂下这么久，他心里实在过意不去。他感念她们为此做出的重大牺牲，并且希望他那趟十万火急的差事，不至于让他离家太久。
 
 ===Original===
 “Where is your daughter, Frederick?” asked Miss Dorner now.
@@ -1067,7 +1069,7 @@ The Director glanced about.
 ===Chinese===
 “你的女儿在哪儿，弗雷德里克（Frederick）？”这时多尔纳小姐（Miss Dorner）问道。
 
-院长四下里望了望。
+厂长四下里望了望。
 
 “我刚才还看见她来着。你在哪儿呀，科内莉？”他朝宅子那边喊道。
 
@@ -1088,7 +1090,7 @@ The Director now turned towards the carriage, giving Matthew instructions for th
 
 “你可以叫我表姐，这位女士叫格里德伦小姐。”表姐说。她满心指望孩子会把问候重说一遍，照刚才教好的称呼她和她的朋友。可是孩子一个字也没有再说。
 
-院长随即转身朝马车走去，吩咐马修怎样安置马匹。然后大家走进宅子，不一会儿，一屋子人就在摆得满满当当的餐桌旁坐了下来。这顿安排得有滋有味的饭菜，给米娜小姐挣来了不少夸奖。下午，主人带着两位女士把宅子各处转了个遍，因为表姐急着把日后要照管的一切都熟悉个清楚。
+厂长随即转身朝马车走去，吩咐马修怎样安置马匹。然后大家走进宅子，不一会儿，一屋子人就在摆得满满当当的餐桌旁坐了下来。这顿安排得有滋有味的饭菜，给米娜小姐挣来了不少夸奖。下午，主人带着两位女士把宅子各处转了个遍，因为表姐急着把日后要照管的一切都熟悉个清楚。
 
 ===Original===
 “Oh, what an abundance of fruit!” Miss Grideelen exclaimed over and over again. “How many cherry trees and what enormous apple trees! Oh, what a row of pear trees! You must be able to fill your bins with fruit in the autumn, Mr. Hellmut! Where do you have room for it all?”
@@ -1122,7 +1124,7 @@ The Director looked imploringly at his cousin. He seemed anxious for her to agre
 
 “你这么想吗？”做父亲的立刻接口道，“你真是这么想吗？孩子当然不必像我，可我一直指望她像她的母亲。我总盼着这份相像会一年年多起来，盼着她长大后活脱是我太太的模样。你不觉得她那双眼睛是科内莉亚（Cornelia）的眼睛吗？我想，我孩子这头乱蓬蓬的鬃毛，早晚会长成我科内莉亚那样美丽的棕色头发；孩子的头发又浓又密，颜色也一模一样。”
 
-院长恳求似的望着表姐，像是急着盼她点头称是。
+厂长恳求似的望着表姐，像是急着盼她点头称是。
 
 ===Original===
 Shrugging her shoulders, she replied: “I certainly see no resemblance between the tousled looking small savage and Cornelia. The latter always was so lovely in her exquisite neatness. Her eyes always glowed with happiness and seemed to smile at one from under her beautiful, wavy brown hair. I am sorry to tell you that your child is not exactly engaging; she resembles a wild and furious little kitten with bristling hair. She seems to me to be always making a round back; she looks as if she wanted to jump at one and scratch.”
@@ -1135,7 +1137,7 @@ When they had returned from their walk they separated. Mr. Hellmut had still pl
 ===Chinese===
 她耸了耸肩，答道：“这么个头发蓬乱的小野人跟科内莉亚之间，我实在瞧不出一点儿相像的地方。科内莉亚那份雅致整洁，从来是那么可爱。她的眼睛总是闪着快活的光，仿佛在美丽的棕色鬈发底下朝人微笑。恕我直言，你的孩子可实在算不上讨人喜欢；她活像一只炸着毛、又野又凶的小猫。依我看，她老是弓着背，一副要扑上来抓人的架势。”
 
-“不，不，她不会那样的。”院长宽慰道，“这孩子一点儿也不坏心眼儿，至少我不这么看。不过你说她一点儿也不像她母亲，恐怕你说得没错。她的教养——我是说她教养上的欠缺——兴许跟这有点关系。所以你们二位肯到这儿来，我才这么感激。我相信有你们两位的影响，孩子会变样、会大有长进的，而且我想，科内莉学起来是不会费劲的。
+“不，不，她不会那样的。”厂长宽慰道，“这孩子一点儿也不坏心眼儿，至少我不这么看。不过你说她一点儿也不像她母亲，恐怕你说得没错。她的教养——我是说她教养上的欠缺——兴许跟这有点关系。所以你们二位肯到这儿来，我才这么感激。我相信有你们两位的影响，孩子会变样、会大有长进的，而且我想，科内莉学起来是不会费劲的。
 
 “表姐，如今我能轻装上路了，因为我知道孩子、宅子和仆人们都托付给了你。你不知道我有时候处境有多为难。我本该常常出门，却总是脱不开身，因为没有一个人替我照管这个家。仆人们得哄得他们舒舒心心，这个家还得有威有识地治理着。你们使我这一趟得以成行，我怎么谢你们也谢不够。”
 
@@ -1201,9 +1203,9 @@ There were many wonderful things to find in the fields and woods, and Cornelli n
 
 The teacher had just left the house. Owing to her father’s departure, there had been plenty of material for sentences in her grammar lesson. All the child’s answers to his questions had come so promptly today that the teacher had ended his lesson on the stroke of the hour. He also gave Cornelli special praise for the excellent work she had done. Then he heartily shook her hand.
 ===Chinese===
-第二天一大早，院长就动身走了。
+第二天一大早，厂长就动身走了。
 
-伊勒溪的村子——教堂和校舍都在那儿——离铁工厂相当远。科内莉不能天天去那儿上学，因为路实在太远了。于是她在家里念书，父亲挑选的教师每天早晨来，把该学的科目一门门都教给她。下午她就自由了，只除了要为第二天做的功课。那也费不了多少工夫，所以直到如今，这孩子过的实在是一种自由自在的日子。她总能腾出时间，每天去看一趟玛莎（Martha），跟老朋友长长地聊上一阵。她还可以在可爱的山毛榉林子里、沿着山坡随意游荡。她的时间从来没有人替她切割分派过。
+伊勒溪的村子——教堂和校舍都在那儿——离铸铁厂相当远。科内莉不能天天去那儿上学，因为路实在太远了。于是她在家里念书，父亲挑选的教师每天早晨来，把该学的科目一门门都教给她。下午她就自由了，只除了要为第二天做的功课。那也费不了多少工夫，所以直到如今，这孩子过的实在是一种自由自在的日子。她总能腾出时间，每天去看一趟玛莎（Martha），跟老朋友长长地聊上一阵。她还可以在可爱的山毛榉林子里、沿着山坡随意游荡。她的时间从来没有人替她切割分派过。
 
 田野和树林里有的是奇妙的好东西，只要太阳还照着，科内莉就怎么也看不厌。若是下雨落雪，拦住了她外出的脚步，她就把下午的时光消磨在玛莎那舒适的小屋里。在那儿她总是过得最舒坦，因为老太太的谈天和故事，对科内莉来说是一眼永不枯竭的快乐之泉。
 
@@ -1246,7 +1248,7 @@ Cornelli shouted with joy and patted the kid with new tenderness. She already pi
 
 科内莉欢喜得喊出声来，越发疼爱地抚摸小山羊崽。她已经在心里描画起他们俩将来一同坐车兜风的快活光景了。
 
-“听见铸造厂的铃声了吗？我看准是开饭的时辰了。如今你可得留点儿神，科内莉。记住，家里来了生客。”老马修有先见之明地说，“下午你再过来。”
+“听见铸铁厂的铃声了吗？我看准是开饭的时辰了。如今你可得留点儿神，科内莉。记住，家里来了生客。”老马修有先见之明地说，“下午你再过来。”
 
 ===Original===
 Cornelli had really heard nothing, for she had been absorbed in her new pet. She knew that she ought to appear punctually at her meals, so she left right away. She had also noticed that the ladies were not buried behind big newspapers, like her father. While running to the house, she passed a hydrant. There she remembered that she had to wash her hands, so she held them both under the pipe and rubbed them hard. Then dipping her face in, she rubbed it, too. She had nothing to dry herself with except a very small handkerchief.
@@ -1306,7 +1308,7 @@ Cornelli now came back and ate her soup. Her seat was beside her cousin and face
 ===Chinese===
 科内莉这时回来了，喝起她的汤。她的座位挨着表姐，正对着另一位女士。
 
-“你裙子上这儿挂着的是什么呀？”多尔纳小姐问，一脸厌恶地打量着那条小裙子。裙摆底下确实垂着什么东西。“这莫非是干草还是麦秸？瞧着实在不像个样子。我该不会是从马厩里直接过来的吧！”
+“你裙子上这儿挂着的是什么呀？”多尔纳小姐问，一脸厌恶地打量着那条小裙子。裙摆底下确实垂着什么东西。“这莫非是干草还是麦秸？瞧着实在不像个样子。你该不会是从马厩里直接过来的吧！”
 
 “就是从马厩来的。”科内莉答道。
 
@@ -1429,9 +1431,9 @@ Esther, the able mistress of the kitchen, was standing in the garden picking gre
 ===Chinese===
 厨房里那位能干的主妇埃丝特（Esther）正站在园子里摘青豌豆，一串串豆荚从藤蔓上垂挂下来。在六月晴暖的太阳底下，它们熟得很快。
 
-"快到这儿来，科内莉（Cornelli）！"她喊道。"你瞧瞧这豌豆结了有多少！这些日子你怎么老是蹑手蹑脚的，也不像从前那样撒开腿跑了？"
+“快到这儿来，科内莉（Cornelli）！”她喊道。“你瞧瞧这豌豆结了有多少！这些日子你怎么老是蹑手蹑脚的，也不像从前那样撒开腿跑了？”
 
-"现在我什么都不许做了。"科内莉朝她走过去，答道。"米娜（Mina）都开始对我说，连蹦跳也不许了，怕把头发跳乱。我真恨不得一根头发都不剩，那样子我至少还能跑一跑、蹦一蹦。"
+“现在我什么都不许做了。”科内莉朝她走过去，答道。“米娜（Mina）都开始对我说，连蹦跳也不许了，怕把头发跳乱。我真恨不得一根头发都不剩，那样子我至少还能跑一跑、蹦一蹦。”
 
 ===Original===
 “No, no, child; that would look too dreadful. Just imagine it! But don’t get sad on account of that,” Esther consoled her. “Just jump around as before! Your hair can always be put in order again. Why haven’t you come into the kitchen lately to see if things taste right?”
@@ -1445,11 +1447,11 @@ Cornelli shook her head.
 Miss Mina had quickly understood the new order that had begun in the household and accordingly had suited herself to it. When she thought the ladies would not approve of an old custom, she dropped it quickly, and Cornelli had soon noticed her change of attitude.
 
 ===Chinese===
-"不不，孩子，那可就难看死了。你自己想想看！不过别为这个难过。"埃丝特安慰她。"还像从前那样蹦蹦跳跳就是了！头发乱了，总还能重新梳好的。这些日子你怎么不上厨房来了？也不来尝尝东西的味道对不对？"
+“不不，孩子，那可就难看死了。你自己想想看！不过别为这个难过。”埃丝特安慰她。“还像从前那样蹦蹦跳跳就是了！头发乱了，总还能重新梳好的。这些日子你怎么不上厨房来了？也不来尝尝东西的味道对不对？”
 
-"是不许我来；多尔纳小姐（Miss Dorner）说，那是没有规矩。"科内莉告诉她。
+“是不许我来；多尔纳小姐（Miss Dorner）说，那是没有规矩。”科内莉告诉她。
 
-"哦，原来如此！唉，人嘛，本来还可能干出更不像话的事来。不过呢，你得听话！是啊，非听话不可。"埃丝特又重复了一遍。"米娜小姐做甜点的时候，你也不再去凑在一旁了吧？"
+“哦，原来如此！唉，人嘛，本来还可能干出更不像话的事来。不过呢，你得听话！是啊，非听话不可。”埃丝特又重复了一遍。“米娜小姐做甜点的时候，你也不再去凑在一旁了吧？”
 
 科内莉摇了摇头。
 
@@ -1467,13 +1469,13 @@ Miss Mina had quickly understood the new order that had begun in the household a
 With these words Esther smacked her lips to express the great succulence of the promised dish.
 
 ===Chinese===
-"就是从此再也不许我进配膳室，我也不在乎，我不在乎。"科内莉这会儿爆发了。"掉在盘子旁边的东西，她就自个儿全吃掉好了。我不在乎。只要还能到厩房里去看那只小山羊，我什么都不要。它真是全世界最伶俐可爱的小东西。你见过它了吗，埃丝特？"
+“就是从此再也不许我进配膳室，我也不在乎，我不在乎。”科内莉这会儿爆发了。“掉在盘子旁边的东西，她就自个儿全吃掉好了。我不在乎。只要还能到厩房里去看那只小山羊，我什么都不要。它真是全世界最伶俐可爱的小东西。你见过它了吗，埃丝特？”
 
-"当然见过，干吗不见识见识？"厨娘回答。"它一落生，马修（Matthew）就带我到厩里去看过了。只要它待在咱们自己的厩里，你尽管去看，爱去多少回去多少回！这个谁也禁不了你。"
+“当然见过，干吗不见识见识？”厨娘回答。“它一落生，马修（Matthew）就带我到厩里去看过了。只要它待在咱们自己的厩里，你尽管去看，爱去多少回去多少回！这个谁也禁不了你。”
 
-"我的老师要来了，"科内莉这会儿喊道，"我得走了。"
+“我的老师要来了，”科内莉这会儿喊道，“我得走了。”
 
-"去吧，孩子，可要打起精神来。留着给你享受的乐事还多着呢。就等着尝我今天要做的草莓果馅饼吧。"
+“去吧，孩子，可要打起精神来。留着给你享受的乐事还多着呢。就等着尝我今天要做的草莓果馅饼吧。”
 
 说这话时，埃丝特咂了咂嘴，好表示那答应下的点心该有多么香甜可口。
 
@@ -1485,7 +1487,7 @@ Cornelli ran towards the house, for she had forgotten to walk sedately, as she h
 While Cornelli had her lessons upstairs in the living room, in the jessamine arbor both ladies were sitting on a garden bench.
 
 ===Chinese===
-"你就是烤荨麻果馅饼我也不在乎。我倒盼着不必坐在桌边吃饭，就在园子里吃浆果，在厩里喝牛奶呢。"
+“你就是烤荨麻果馅饼我也不在乎。我倒盼着不必坐在桌边吃饭，就在园子里吃浆果，在厩里喝牛奶呢。”
 
 科内莉朝屋子跑去，因为她忘了人家嘱咐过她，走路要稳稳当当的。
 
@@ -1503,15 +1505,15 @@ While Cornelli had her lessons upstairs in the living room, in the jessamine arb
 “That is just what I am doing, Betty. Unfortunately, I have had very little success as yet,” answered Miss Dorner. “But I just hope that the day will come when I can write her father some pleasant news about Cornelli, something different from what I feel obliged to send him now.”
 
 ===Chinese===
-"这里本来可以又舒服又惬意，"多尔纳小姐说，"我表哥的日子本来可以过得非常之好，只要这孩子稍微像点样就行了。你说呢，贝蒂（Betty），她不是一点规矩都没有吗？"
+“这里本来可以又舒服又惬意，”多尔纳小姐说，“我表哥的日子本来可以过得非常之好，只要这孩子稍微像点样就行了。你说呢，贝蒂（Betty），她不是一点规矩都没有吗？”
 
-"是啊，可她压根儿没受过一点调教，"格里德伦小姐（Miss Grideelen）说，"再说，说不定有些品性是从她母亲那里继承来的。"
+“是啊，可她压根儿没受过一点调教，”格里德伦小姐（Miss Grideelen）说，“再说，说不定有些品性是从她母亲那里继承来的。”
 
-"哦不，一丁点儿都不像！母女俩之间会有多大差别，你再也想象不出比这更大的了。"多尔纳小姐喊道。"科内莉亚（Cornelia）生前多么和蔼可亲、爱说爱笑。她那双含笑的棕色眼睛，见了谁都是又打招呼又逗人开心。我表哥要是能有那份福气，看见孩子有半分像她母亲就好了！他多爱他的妻子啊！他受之无愧，他是个那么出色的人。"
+“哦不，一丁点儿都不像！母女俩之间会有多大差别，你再也想象不出比这更大的了。”多尔纳小姐喊道。“科内莉亚（Cornelia）生前多么和蔼可亲、爱说爱笑。她那双含笑的棕色眼睛，见了谁都是又打招呼又逗人开心。我表哥要是能有那份福气，看见孩子有半分像她母亲就好了！他多爱他的妻子啊！他受之无愧，他是个那么出色的人。”
 
-"孩子跟父母竟然能差到这个地步，真是奇怪。"格里德伦小姐说，话音里带着惋惜。"不过我确信，好好教育这孩子，总还能有所成就。许多眼下几乎显不出来的品性，都是可以培养出来的。我们应该为她尽心竭力，尤其是看在她父亲的分上。"
+“孩子跟父母竟然能差到这个地步，真是奇怪。”格里德伦小姐说，话音里带着惋惜。“不过我确信，好好教育这孩子，总还能有所成就。许多眼下几乎显不出来的品性，都是可以培养出来的。我们应该为她尽心竭力，尤其是看在她父亲的分上。”
 
-"我干的正是这件事呀，贝蒂。可惜直到如今，成效甚微。"多尔纳小姐回答。"不过我还是盼着有那么一天，我能给她的父亲写点关于科内莉的让人高兴的消息，而不是像眼下这样，不得不给他捎去另一种信。"
+“我干的正是这件事呀，贝蒂。可惜直到如今，成效甚微。”多尔纳小姐回答。“不过我还是盼着有那么一天，我能给她的父亲写点关于科内莉的让人高兴的消息，而不是像眼下这样，不得不给他捎去另一种信。”
 
 ===Original===
 The day had been exceedingly hot, and the ladies retired to their rooms immediately after dinner, while Cornelli, according to her custom, obediently did her lessons. Then she disappeared. In the late evening, when the ladies sat down to supper, it was so warm that Miss Mina was ordered to open all the windows.
@@ -1527,7 +1529,7 @@ Cornelli was really attired very strangely. Her little dress was made of such he
 
 这时科内莉进来了。
 
-"老天爷在上，你是怎么想的！"表姐劈头就数落这孩子。"我们热得都快受不住了，你倒好，穿上一身毛皮裙子——这样的裙子，寒冬腊月坐着雪橇兜风，连大衣都不用套也尽够了。你干吗干这种傻事？"
+“老天爷在上，你是怎么想的！”表姐劈头就数落这孩子。“我们热得都快受不住了，你倒好，穿上一身毛皮裙子——这样的裙子，寒冬腊月坐着雪橇兜风，连大衣都不用套也尽够了。你干吗干这种傻事？”
 
 科内莉这身穿戴实在古怪极了。她的小裙子用的是那么厚重的毛皮般的料子，一看便知是给最冷的天气预备的，还是给不爱多穿外衣的人穿的。孩子两颊烧得通红，那难以忍受的闷热里，一道道汗水顺着她的脸往下淌。
 
@@ -1541,13 +1543,13 @@ Cornelli was really attired very strangely. Her little dress was made of such he
 “I have to change my dress every time I go to the stable,” Cornelli said, a little more stubbornly than before.
 
 ===Chinese===
-"我没有裙子了。"她倔头倔脑地说。
+“我没有裙子了。”她倔头倔脑地说。
 
-"你能理解吗？"表姐望着自己的朋友问。
+“你能理解吗？”表姐望着自己的朋友问。
 
-"我数着，这已经是我今天看见科内莉穿的第五条裙子了。"朋友回答。"一大早，我看见她穿一条深色的裙子跑过院子。吃早饭时她换了件浅色的，午饭又是一条红的。下午我们喝咖啡的当儿，我记得她穿的是蓝的，那么这一身准是第五套了。从午饭时候起，我就在纳闷她怎么换得这么勤。"
+“我数着，这已经是我今天看见科内莉穿的第五条裙子了。”朋友回答。“一大早，我看见她穿一条深色的裙子跑过院子。吃早饭时她换了件浅色的，午饭又是一条红的。下午我们喝咖啡的当儿，我记得她穿的是蓝的，那么这一身准是第五套了。从午饭时候起，我就在纳闷她怎么换得这么勤。”
 
-"我每去一趟厩房，就得换一条裙子。"科内莉说，比先前更犟了。
+“我每去一趟厩房，就得换一条裙子。”科内莉说，比先前更犟了。
 
 ===Original===
 “How can anybody be so foolish!” exclaimed the cousin now. “I can understand now why you have no fun and why you always wear an unhappy face. You must be nearly perished with the heat! Finish your supper quickly and then go to your room and take off this heavy dress. You surely have another dress. I must forbid you to go to the stable from now on! You can see for yourself what comes of it! If only you would not frown like this, Cornelli. You look exactly as if you had two little horns growing on your forehead, one on each side. There are many other and better amusements for you than spending your life in the stable. Are you able to embroider?”
@@ -1561,15 +1563,15 @@ Cornelli was really attired very strangely. Her little dress was made of such he
 “No, I don’t,” replied Cornelli crossly.
 
 ===Chinese===
-"怎么会有这么傻的人！"表姐这会儿喊了起来。"我现在可明白了，你为什么老不痛快，为什么总绷着一张不高兴的脸。这会儿你准是热坏了吧！快把晚饭吃了，然后回你自己屋里，把这身厚裙子脱了。你总还有别的裙子吧。从今往后，我禁止你再去厩房！你自己瞧瞧，这都是招的什么事！别这么皱着眉头行不行，科内莉。你这模样，活像脑门上长了两只小犄角，一边一只。比把日子泡在厩房里好得多、有意思得多的玩意儿有的是。你会刺绣吗？"
+“怎么会有这么傻的人！”表姐这会儿喊了起来。“我现在可明白了，你为什么老不痛快，为什么总绷着一张不高兴的脸。这会儿你准是热坏了吧！快把晚饭吃了，然后回你自己屋里，把这身厚裙子脱了。你总还有别的裙子吧。从今往后，我禁止你再去厩房！你自己瞧瞧，这都是招的什么事！别这么皱着眉头行不行，科内莉。你这模样，活像脑门上长了两只小犄角，一边一只。比把日子泡在厩房里好得多、有意思得多的玩意儿有的是。你会刺绣吗？”
 
-"不会。"科内莉没好气地答道。
+“不会。”科内莉没好气地答道。
 
-"不过，你这个年纪的孩子本该会了。"表姐说。"可我们不是来教你这个的，对吧，贝蒂？你八成连针都还不会拿吧。"
+“不过，你这个年纪的孩子本该会了。”表姐说。“可我们不是来教你这个的，对吧，贝蒂？你八成连针都还不会拿吧。”
 
-"科内莉这会儿干吗非得学刺绣呢？"朋友回答。"她有好些可爱的书可以读，有几本还是她亲自拿给我们看的。跟在厩房里跑来跑去比起来，你不更愿意读一个好听的故事吗，孩子？"
+“科内莉这会儿干吗非得学刺绣呢？”朋友回答。“她有好些可爱的书可以读，有几本还是她亲自拿给我们看的。跟在厩房里跑来跑去比起来，你不更愿意读一个好听的故事吗，孩子？”
 
-"不，我不愿意。"科内莉气冲冲地回答。
+“不，我不愿意。”科内莉气冲冲地回答。
 
 ===Original===
 “We must not pay attention to what she says,” remarked Miss Dorner. “When Cornelli is bored, she will probably turn to her books herself. Please, Miss Mina, keep an eye on Cornelli. Nonsense like this must not happen any more.”
@@ -1583,15 +1585,15 @@ When supper was finished, Cornelli went up to her room, and Miss Mina followed h
 “They won’t always smell it when you have been to the stable,” scolded Miss Mina.
 
 ===Chinese===
-"她说的话，我们不必放在心上。"多尔纳小姐说。"等科内莉闲得发慌了，自会去翻她的书的。米娜小姐，请你盯着科内莉点儿。这样的荒唐事，往后不许再发生。"
+“她说的话，我们不必放在心上。”多尔纳小姐说。“等科内莉闲得发慌了，自会去翻她的书的。米娜小姐，请你盯着科内莉点儿。这样的荒唐事，往后不许再发生。”
 
 晚饭吃完，科内莉上楼回自己的房间去，米娜小姐跟了上来。
 
-"你实在犯不上干这种蠢事。"一走到话头传不到别人耳朵里的楼梯上，她就数落开了。"如今我的事就够多的了，还得再盯着你是不是每隔几个钟头换一条新裙子。"
+“你实在犯不上干这种蠢事。”一走到话头传不到别人耳朵里的楼梯上，她就数落开了。“如今我的事就够多的了，还得再盯着你是不是每隔几个钟头换一条新裙子。”
 
-"这不赖我。"科内莉闷闷地回嘴。"是她们吩咐的。"
+“这不赖我。”科内莉闷闷地回嘴。“是她们吩咐的。”
 
-"你去过厩房，她们也不是回回都闻得出来。"米娜小姐责备道。
+“你去过厩房，她们也不是回回都闻得出来。”米娜小姐责备道。
 
 ===Original===
 “Yes, but they do smell it,” Cornelli retorted, “and even if they didn’t, I should have to obey. They told me to change every time I go to the stable.”
@@ -1605,15 +1607,15 @@ Cornelli looked at her with astonishment. The child’s eyes were also full of s
 “If everybody treats me that way I’ll be that way, too,” cried Cornelli with a furious look. Suddenly taking hold of the dress she had just taken off she threw it out of the window. After a while Mina returned, bringing back the dress. Cornelli was sitting on the windowsill crossly looking down at the yard.
 
 ===Chinese===
-"是闻得出来，她们就是闻得出来。"科内莉顶了回去，"就算闻不出来，我也得听话呀。她们吩咐过我，每去一趟厩房就得换裙子。"
+“是闻得出来，她们就是闻得出来。”科内莉顶了回去，“就算闻不出来，我也得听话呀。她们吩咐过我，每去一趟厩房就得换裙子。”
 
-"是啊，可如今人家又发话不许你再去了，给我记住了！——这么着，你这套勤换衣裳的把戏也该收场了。"米娜小姐一面咕哝，一面帮着科内莉脱下那身热得要命的裙子。
+“是啊，可如今人家又发话不许你再去了，给我记住了！——这么着，你这套勤换衣裳的把戏也该收场了。”米娜小姐一面咕哝，一面帮着科内莉脱下那身热得要命的裙子。
 
-"这下还得我来收拾它！你可真是比六个有教养的孩子加在一起还费事。"米娜小姐从前从来没对科内莉说得这么粗声大气，因为她一向巴望着讨这孩子的欢心。可她忽然就满不在乎了。
+“这下还得我来收拾它！你可真是比六个有教养的孩子加在一起还费事。”米娜小姐从前从来没对科内莉说得这么粗声大气，因为她一向巴望着讨这孩子的欢心。可她忽然就满不在乎了。
 
-科内莉惊讶地望着她。孩子的眼睛里还盛满了一种谁都没在那儿见过的东西。米娜像是看懂了。"我没伤害你的意思，"她赶忙说，"我说的不过是实话。"说完她就出了房门。
+科内莉惊讶地望着她。孩子的眼睛里还盛满了一种谁都没在那儿见过的东西。米娜像是看懂了。“我没伤害你的意思，”她赶忙说，“我说的不过是实话。”说完她就出了房门。
 
-"要是人人都这么待我，我也就这么待人！"科内莉怒气冲冲地喊道。她忽然抓起刚脱下来的那条裙子，一把扔出了窗外。过了一会儿，米娜回来了，把裙子捡了回来。科内莉正坐在窗台上，气鼓鼓地朝下瞪着院子。
+“要是人人都这么待我，我也就这么待人！”科内莉怒气冲冲地喊道。她忽然抓起刚脱下来的那条裙子，一把扔出了窗外。过了一会儿，米娜回来了，把裙子捡了回来。科内莉正坐在窗台上，气鼓鼓地朝下瞪着院子。
 
 ===Original===
 “Look out that the wind doesn’t blow you down, too, like your dress,” Miss Mina said unpleasantly.
@@ -1627,15 +1629,15 @@ Next morning Cornelli was walking across the courtyard, happily talking to her t
 “Could you give me a little rose?” he asked smilingly, while they were passing the blooming rose bushes. So Cornelli quickly ran from bush to bush till she had gathered a fine bunch of dark and light, white and red roses. These she offered to her teacher, warning him not to prick himself. Then the two parted most cordially.
 
 ===Chinese===
-"留神别让风也把你刮下去，跟你那裙子一样。"米娜小姐没好气地说。
+“留神别让风也把你刮下去，跟你那裙子一样。”米娜小姐没好气地说。
 
-"我才不在乎呢。"科内莉执拗地回答。"它根本不是让风刮下去的，是我故意扔下去的。"
+“我才不在乎呢。”科内莉执拗地回答。“它根本不是让风刮下去的，是我故意扔下去的。”
 
-"哦，你就是这样行事的？下回你自己去捡吧。"米娜小姐说着，气冲冲地跑掉了。
+“哦，你就是这样行事的？下回你自己去捡吧。”米娜小姐说着，气冲冲地跑掉了。
 
 第二天早晨，科内莉牵着老师的手走过院子，快快活活地跟他说着话。上课的几个钟头里，她把前一天的种种烦恼全忘光了，因为梅林格先生（Mr. Malinger）待她还像往常一样和气。至少他没有变。
 
-"能送我一朵小小的玫瑰吗？"走过开得正盛的玫瑰丛时，他笑吟吟地问。科内莉便飞快地从一丛跑到另一丛，直到采成了一大把好玫瑰，深色的浅色的、白的红的都有。她把花献给老师，还叮嘱他小心扎手。随后两人亲亲热热地道了别。
+“能送我一朵小小的玫瑰吗？”走过开得正盛的玫瑰丛时，他笑吟吟地问。科内莉便飞快地从一丛跑到另一丛，直到采成了一大把好玫瑰，深色的浅色的、白的红的都有。她把花献给老师，还叮嘱他小心扎手。随后两人亲亲热热地道了别。
 
 ===Original===
 Cornelli, on coming back, ran swiftly toward the stable. Suddenly, however, she stood stock still, for she remembered that she was not allowed to go there any more. No longer could she see the darling little kid and watch its growth. She would be unable to tell when the moment had come for it to be hitched to a carriage to be driven about by her. She might not be allowed even to do that! She hoped, however, that her father might be back by that time and that then everything would be different. Cornelli danced with joy at that thought, and her old gaiety seemed to return. She felt like going to Esther and talking it all over with her good old friend. The moment the child went into the house, Miss Dorner stepped out of the living room.
@@ -1651,13 +1653,13 @@ Cornelli followed her cousin into the room. Miss Grideelen was standing near the
 ===Chinese===
 回来的路上，科内莉一溜烟朝厩房跑去。可她猛地钉在了原地，因为她想起自己再也不许到那儿去了。那可爱的小山羊，她再也见不着了，再也瞧不着它一天天长大了。等到它长大套上小车、由她赶着到处跑的日子到了，她也无从知道。说不定连那样的事也不许她做呢！不过她盼着到那时父亲就回来了，一切也就会是另一副样子了。想到这儿，科内莉欢喜得直蹦，往日那股快活劲儿仿佛又回来了。她想到埃丝特那儿去，跟这位贴心的老朋友把这事儿痛痛快快聊一聊。孩子刚一进屋，多尔纳小姐正好从起居室里走了出来。
 
-"你来得正好，"她说，"我有样东西要给你看看。你这是上哪儿去？"
+“你来得正好，”她说，“我有样东西要给你看看。你这是上哪儿去？”
 
-"上厨房。"科内莉回答。
+“上厨房。”科内莉回答。
 
-"厨房里的事跟你毫不相干，你也不许去。我还当你知道呢，午饭前得先上楼去把头发梳好。不过上楼之前，先到这儿来一下。我有件顶要紧的事得跟你说。"
+“厨房里的事跟你毫不相干，你也不许去。我还当你知道呢，午饭前得先上楼去把头发梳好。不过上楼之前，先到这儿来一下。我有件顶要紧的事得跟你说。”
 
-科内莉跟着表姐走进房间。格里德伦小姐站在窗边，仿佛早就在等朋友回来似的。多尔纳小姐把科内莉领到沙发跟前，指着它说："这事是谁干的，你心里准有数，还是趁早告诉我的好。"
+科内莉跟着表姐走进房间。格里德伦小姐站在窗边，仿佛早就在等朋友回来似的。多尔纳小姐把科内莉领到沙发跟前，指着它说：“这事是谁干的，你心里准有数，还是趁早告诉我的好。”
 
 ===Original===
 On the dark plush coverings were visible distinct marks of dusty shoe soles. There was no trace of a whole foot, but one could see that somebody had trampled on the sofa.
@@ -1675,15 +1677,15 @@ On the dark plush coverings were visible distinct marks of dusty shoe soles. The
 ===Chinese===
 深色的长毛绒沙发面上，清清楚楚印着几个沾灰的鞋底印子。虽然看不出一个完整的脚印，但看得出有人在沙发上踩踏过。
 
-"不是我干的。"科内莉说着，眼睛里直冒火星。
+“不是我干的。”科内莉说着，眼睛里直冒火星。
 
-"这满宅子上上下下，除了你还能有谁？你自己好好想想吧，科内莉！这还有什么可怀疑的。"多尔纳小姐说。"八成又是你的一个小把戏，跟把裙子扔出窗外是一路的。这些我全知道。你听我说！一个十岁的女孩子，这可是最后一回让你闹出这种毫无规矩的事来。只要我还在这儿，就不许你再犯。你也真该体谅体谅你那位善良敏感的父亲，别让他见到这种行为。"
+“这满宅子上上下下，除了你还能有谁？你自己好好想想吧，科内莉！这还有什么可怀疑的。”多尔纳小姐说。“八成又是你的一个小把戏，跟把裙子扔出窗外是一路的。这些我全知道。你听我说！一个十岁的女孩子，这可是最后一回让你闹出这种毫无规矩的事来。只要我还在这儿，就不许你再犯。你也真该体谅体谅你那位善良敏感的父亲，别让他见到这种行为。”
 
-"我没干。不，不是我干的，不是，不是！"科内莉大声喊起来。
+“我没干。不，不是我干的，不是，不是！”科内莉大声喊起来。
 
-"可是科内莉，你倒想想！你脸都红了，这是你的良心在出卖你。"格里德伦小姐这时开了口。"你要是能恭恭敬敬地说一句：'是我干的，我很抱歉，我再也不这样了！'那该多好。"
+“可是科内莉，你倒想想！你脸都红了，这是你的良心在出卖你。”格里德伦小姐这时开了口。“你要是能恭恭敬敬地说一句：‘是我干的，我很抱歉，我再也不这样了！’那该多好。”
 
-"不是，不是！我没干。不是，不是！"科内莉喊得更响了。她又气又急，两颊烧得通红。
+“不是，不是！我没干。不是，不是！”科内莉喊得更响了。她又气又急，两颊烧得通红。
 
 ===Original===
 “Do not make such a noise,” ordered the cousin. “One might think there was an accident. It is not worth while to lose so many words. You should not have made things worse by denying it; if you had not, everything would be all settled. You have misbehaved and you shall not do so any more. Remember!”
@@ -1697,11 +1699,11 @@ Cornelli went.
 Reaching her room, Cornelli put her hand up to her brow. Right on her forehead were two protruding points. Should horns be really growing there? The child had a sudden horrible fright at this thought. She was sure that everybody could see them already, for she could feel them quite distinctly. She could not stand it any longer, so she ran away to old Martha.
 
 ===Chinese===
-"不许这么嚷嚷。"表姐命令道。"人家还当出了什么大祸事。犯不上费这么多口舌。你不该抵赖，把事情越弄越糟；你要是不赖，这事早就了结了。你失了体面，往后不许再犯。记住了！"
+“不许这么嚷嚷。”表姐命令道。“人家还当出了什么大祸事。犯不上费这么多口舌。你不该抵赖，把事情越弄越糟；你要是不赖，这事早就了结了。你失了体面，往后不许再犯。记住了！”
 
-"不，我没有失体面。没有，没有！不是真的事，我就不说'是'。"科内莉这会儿喊道，整个人简直完全失了自持。
+“不，我没有失体面。没有，没有！不是真的事，我就不说‘是’。”科内莉这会儿喊道，整个人简直完全失了自持。
 
-"回你的房间去，科内莉，吃饭之前先把脑门抹平了。你一这么犯劲儿，你那两只小犄角就支棱得清清楚楚。自己照照镜子去，瞧瞧你这副模样有多讨厌。你要是以为天底下还有人能喜欢一个脑门上顶着黑犄角的孩子，那你就想错了。去吧，换另一张脸再来。"
+“回你的房间去，科内莉，吃饭之前先把脑门抹平了。你一这么犯劲儿，你那两只小犄角就支棱得清清楚楚。自己照照镜子去，瞧瞧你这副模样有多讨厌。你要是以为天底下还有人能喜欢一个脑门上顶着黑犄角的孩子，那你就想错了。去吧，换另一张脸再来。”
 
 科内莉走了。
 
@@ -1717,13 +1719,13 @@ It was impossible for Cornelli to speak calmly about what had happened, but it s
 “No, no, Cornelli, that’s enough,” she said soothingly. “It is only to your advantage that it is so and not as they have said. You have been accused wrongly and cannot prove it, but God knows the truth. He has heard everything. You can be calm and happy and look up to Him with a clear conscience. You can say to yourself: ‘God knows it, and I do not need to be afraid or frightened.’ If you had really done wrong and had denied it, you would have to be afraid that the truth would be revealed. Then you could not look up calmly to the sky, for you would be frightened at the thought that up there was One who knew everything and from whom nothing could be hidden. A wrong accusation does not stay with us forever. Even if it takes ever so long, it generally is revealed in the end, and you certainly will not need to bear it in all eternity, because God already knows how it is.”
 
 ===Chinese===
-"不是我干的，玛莎。我从来没那么干过。"她一头冲进小屋，嚷道。"我都跟她们说不是、不是了，她们就该相信我没干。我从来、从来没那么干过。她们必须知道这一点！可我说上一百遍她们也不会信，而且——"
+“不是我干的，玛莎。我从来没那么干过。”她一头冲进小屋，嚷道。“我都跟她们说不是、不是了，她们就该相信我没干。我从来、从来没那么干过。她们必须知道这一点！可我说上一百遍她们也不会信，而且——”
 
-"先缓一缓，科内莉！"老玛莎和蔼地说。"瞧你，气都喘不匀了。坐到你这张小凳子上，安安静静告诉我，是什么事把你急成这样。你知道我是信你的话的。你从丁点儿大我就认得你，我知道你说的都是真的。"
+“先缓一缓，科内莉！”老玛莎和蔼地说。“瞧你，气都喘不匀了。坐到你这张小凳子上，安安静静告诉我，是什么事把你急成这样。你知道我是信你的话的。你从丁点儿大我就认得你，我知道你说的都是真的。”
 
 要科内莉心平气和地讲这件事是不可能的，不过能把心里的话一股脑儿倒出来，又知道玛莎信她，她总算得到了些安抚。她讲了人家怎样冤枉她，讲了尽管她百般分辩、人家怎么也不肯信她。她认定那两位小姐从此永远永远都会相信是她干的，还会相信她抵赖了。想到这里，科内莉又激动得满脸通红，眼看又要发作起来。玛莎却把手搭在孩子的肩上，静静地按住了她。
 
-"好了，好了，科内莉，够了。"她抚慰道。"事情是这样、而不是她们说的那样，这对你只有好处。你受了冤枉，又没法证明自己，可是上帝知道真相。他什么都听见了。你可以安安心心、快快活活，问心无愧地仰望他。你可以对自己说：'上帝知道，我用不着害怕，用不着惊慌。'要是你真做错了事又抵赖了，那你就得提心吊胆，怕真相大白。那样的话，你就不能坦然地仰望天空了，因为一想到上头坐着一位无所不知、什么都瞒不过他的，你就会心惊胆战。冤枉不会跟着我们一辈子。哪怕拖得再久，到头来真相总会水落石出，你也决不至于生生世世背着这个冤屈，因为上帝早知道事情是怎样的。"
+“好了，好了，科内莉，够了。”她抚慰道。“事情是这样、而不是她们说的那样，这对你只有好处。你受了冤枉，又没法证明自己，可是上帝知道真相。他什么都听见了。你可以安安心心、快快活活，问心无愧地仰望他。你可以对自己说：‘上帝知道，我用不着害怕，用不着惊慌。’要是你真做错了事又抵赖了，那你就得提心吊胆，怕真相大白。那样的话，你就不能坦然地仰望天空了，因为一想到上头坐着一位无所不知、什么都瞒不过他的，你就会心惊胆战。冤枉不会跟着我们一辈子。哪怕拖得再久，到头来真相总会水落石出，你也决不至于生生世世背着这个冤屈，因为上帝早知道事情是怎样的。”
 
 ===Original===
 Cornelli had really grown calm at the thought that there was One who knew how it all was. When her trouble began to weigh upon her, she could always say: “You know it all, dear Father in Heaven, You have seen and heard everything.”
@@ -1735,11 +1737,11 @@ Cornelli had really grown calm at the thought that there was One who knew how it
 Cornelli’s black frown had disappeared during Martha’s soothing speech, but now a deep shadow flew across her face.
 
 ===Chinese===
-想到有一位知道全部实情的，科内莉真的平静下来了。往后苦恼再压上心头的时候，她总能说："亲爱的天父，这一切您都知道，您全都看见了、听见了。"
+想到有一位知道全部实情的，科内莉真的平静下来了。往后苦恼再压上心头的时候，她总能说：“亲爱的天父，这一切您都知道，您全都看见了、听见了。”
 
-"他要是能告诉她们就好了！那她们也就知道了。这上帝轻而易举就办得到。"科内莉说。
+“他要是能告诉她们就好了！那她们也就知道了。这上帝轻而易举就办得到。”科内莉说。
 
-"是啊，可事情不是那么办的。什么对我们好，我们不会比他知道得更清楚。"玛莎说着，极其郑重地摇了摇头。"要是让我们来当家，什么事都得砸。我们永远望不出这一个钟头去，也永远说不准什么对我们好，因为下一个时辰带来的，总是我们料不到的事。不然的话，我们就会成天忙着拆掉头一天拼死拼活做成的事，只会一遍又一遍地自寻苦恼。可要是上帝安排了我们不明白的事，我们就得坚信，那里面必有好结果。我们得忍耐，苦恼太重的时候，就宽宽自己的心，想想：上帝知道这事会结出什么好果子来。哟，咱们把时辰都忘了，科内莉。这会儿你得赶紧回家吃午饭去了。恐怕已经不早啦。"
+“是啊，可事情不是那么办的。什么对我们好，我们不会比他知道得更清楚。”玛莎说着，极其郑重地摇了摇头。“要是让我们来当家，什么事都得砸。我们永远望不出这一个钟头去，也永远说不准什么对我们好，因为下一个时辰带来的，总是我们料不到的事。不然的话，我们就会成天忙着拆掉头一天拼死拼活做成的事，只会一遍又一遍地自寻苦恼。可要是上帝安排了我们不明白的事，我们就得坚信，那里面必有好结果。我们得忍耐，苦恼太重的时候，就宽宽自己的心，想想：上帝知道这事会结出什么好果子来。哟，咱们把时辰都忘了，科内莉。这会儿你得赶紧回家吃午饭去了。恐怕已经不早啦。”
 
 玛莎这一番抚慰的话，把科内莉额头的乌云都说散了，可这时一片深深的暗影又掠过她的脸。
 
@@ -1753,11 +1755,11 @@ Cornelli, glancing at her home, drew together her brows as if she saw something 
 Cornelli went. While she had been with Martha and had heard her words, it had really seemed to her that there was no cause for grief. As soon, however, as she entered the garden and saw the windows of the room where they were surely already at table, everything that had pressed heavily on her heart rose again. After all, Martha did not know everything.
 
 ===Chinese===
-"哦，玛莎，要是再不用回家就好了！我不愿意回去坐在饭桌边上。哪怕饿死我也不怕，只要能跟你待在这儿。"
+“哦，玛莎，要是再不用回家就好了！我不愿意回去坐在饭桌边上。哪怕饿死我也不怕，只要能跟你待在这儿。”
 
 科内莉朝自己家望了一眼，眉头又拧了起来，仿佛在那边看见了什么可怕的东西。
 
-"可是孩子，你不能这样说你自己那个可爱的家；这样说是不对的。"玛莎和颜悦色地劝她。"想想看，有多少孩子连个家都没有呢。要是能有一个你这样的家，他们该对上帝多么感恩哪。去吧，科内莉，为上帝给了你的这一切心怀感激，把那些叫你难过的心思统统赶跑。快些再来，咱们一块儿高兴高兴，因为总归有些事情是值得高兴的。"
+“可是孩子，你不能这样说你自己那个可爱的家；这样说是不对的。”玛莎和颜悦色地劝她。“想想看，有多少孩子连个家都没有呢。要是能有一个你这样的家，他们该对上帝多么感恩哪。去吧，科内莉，为上帝给了你的这一切心怀感激，把那些叫你难过的心思统统赶跑。快些再来，咱们一块儿高兴高兴，因为总归有些事情是值得高兴的。”
 
 科内莉走了。跟玛莎待在一块儿、听她说话的时候，她真的觉得没有什么可伤心的。可是她一走进园子，望见那间屋子的窗子——她们准已经围着桌子坐下了——沉甸甸压在她心头的一切又都涌了上来。玛莎到底不是什么都知道啊。
 
@@ -1773,11 +1775,11 @@ Mina went out to sit down for her dinner. Esther had everything ready and was ju
 ===Chinese===
 科内莉断定自己再也不会快活了。她进不去，也吃不下。她觉得什么都咽不下去，因为嗓子里像堵着一块块大石头。要是这一切能叫她死了才好呢！科内莉想，那样才最好，因为一切就都完了。于是她坐在草坪上、密密的红醋栗丛后面，宅子里谁也瞧不见的地方。这时候，米娜小姐已经撤下了甜食，正往桌上摆水果。
 
-"依我看，科内莉是存心要晚整整一个钟头才上桌。"多尔纳小姐说。"什么也不要给她温着，她好像还没学会怎样尊重时间和规矩呢。这一课她还是早点学会的好。"
+“依我看，科内莉是存心要晚整整一个钟头才上桌。”多尔纳小姐说。“什么也不要给她温着，她好像还没学会怎样尊重时间和规矩呢。这一课她还是早点学会的好。”
 
 米娜出去坐下吃她自己的午饭。埃丝特把样样都拾掇好了，正把那份甜点放进碗橱。
 
-"这是给科内莉留的，她一回家就端给她。"她也坐下来说，"这可怜的孩子，如今要咽下的苦东西已经够多的了。"
+“这是给科内莉留的，她一回家就端给她。”她也坐下来说，“这可怜的孩子，如今要咽下的苦东西已经够多的了。”
 
 ===Original===
 “But why shouldn’t she come in time?” asked Mina crossly. “Besides, she couldn’t possibly eat the whole dessert. We can take our share and there will be enough left, surely as much as is good for her.”
@@ -1789,13 +1791,13 @@ Mina went out to sit down for her dinner. Esther had everything ready and was ju
 “I really think, Miss Mina, that you could have given an explanation,” said Esther with a sly smile. “If one has to wind up the clock, it is quicker to jump up on the sofa than to push the heavy thing away. When one wears tight lace boots in the early morning, one can’t take them off easily, eh, Miss Mina?” With these words Esther glanced at the neat little boots that Mina was stretching out comfortably under the table.
 
 ===Chinese===
-"可她干吗不按时来呢？"米娜气呼呼地问。"再说，那么一大份甜点，她一个人也吃不完。咱们拿走自己的一份，剩下的照样够，肯定够她吃的了。"
+“可她干吗不按时来呢？”米娜气呼呼地问。“再说，那么一大份甜点，她一个人也吃不完。咱们拿走自己的一份，剩下的照样够，肯定够她吃的了。”
 
-"我不许你们动它。"埃丝特说着，把胳膊往桌上一按，表示她要守在那儿。"这孩子总得有点什么，帮着她咽下她一整天听见的那些恶言恶语。"她接着说，"今天早晨又是怎么了，起居室里闹了那么一场？"
+“我不许你们动它。”埃丝特说着，把胳膊往桌上一按，表示她要守在那儿。“这孩子总得有点什么，帮着她咽下她一整天听见的那些恶言恶语。”她接着说，“今天早晨又是怎么了，起居室里闹了那么一场？”
 
-"没什么。"米娜回答。"沙发上落了几个带灰的鞋印子，两位小姐就认定是科内莉踩上去的。孩子不肯认，她们就没完没了地数落她，数落到后来，科内莉就撒起泼来了。"
+“没什么。”米娜回答。“沙发上落了几个带灰的鞋印子，两位小姐就认定是科内莉踩上去的。孩子不肯认，她们就没完没了地数落她，数落到后来，科内莉就撒起泼来了。”
 
-"我可觉得，米娜小姐，你本可以出来说明说明的。"埃丝特脸上带着一丝狡黠的笑说。"人要给钟上弦，跳上沙发总比挪开那件沉家伙快当。一大早穿着紧巴巴的系带小靴子，脱起来多费事，是不是，米娜小姐？"说这话时，埃丝特瞟了一眼米娜舒舒服服伸在桌子底下的那双精致小靴。
+“我可觉得，米娜小姐，你本可以出来说明说明的。”埃丝特脸上带着一丝狡黠的笑说。“人要给钟上弦，跳上沙发总比挪开那件沉家伙快当。一大早穿着紧巴巴的系带小靴子，脱起来多费事，是不是，米娜小姐？”说这话时，埃丝特瞟了一眼米娜舒舒服服伸在桌子底下的那双精致小靴。
 
 ===Original===
 “Well, what was there so terrible about that?” retorted Mina pertly. “The sofa won’t be spoiled on account of that, and besides, I have to clean it myself.”
@@ -1807,13 +1809,13 @@ Mina went out to sit down for her dinner. Esther had everything ready and was ju
 “It used to be different,” said Esther smilingly, “Miss Mina could not be obliging enough to the child then. Things are all done for other people now and not for those of the house.”
 
 ===Chinese===
-"嗐，那有什么了不得的？"米娜轻飘飘地顶了回去。"沙发又不会为这个就糟蹋了，再说，弄脏了还不是我自己擦。"
+“嗐，那有什么了不得的？”米娜轻飘飘地顶了回去。“沙发又不会为这个就糟蹋了，再说，弄脏了还不是我自己擦。”
 
-"我只是觉得，你本该言语一声的——趁两位小姐还没数落孩子撒了谎、趁她还没让这份冤枉气得几乎背过气去的时候。她闹得那么凶，满宅子都听得见！听得我心里直发颤。"
+“我只是觉得，你本该言语一声的——趁两位小姐还没数落孩子撒了谎、趁她还没让这份冤枉气得几乎背过气去的时候。她闹得那么凶，满宅子都听得见！听得我心里直发颤。”
 
-"嗐，得了吧！没那么严重。"米娜一口咬定，"孩子早把整件事忘到脑后去了。孩子就是这个样子。这一会儿闹得天翻地覆，下一会儿出了门就忘个精光。何必往心里去呢？"
+“嗐，得了吧！没那么严重。”米娜一口咬定，“孩子早把整件事忘到脑后去了。孩子就是这个样子。这一会儿闹得天翻地覆，下一会儿出了门就忘个精光。何必往心里去呢？”
 
-"从前可不一样，"埃丝特笑眯眯地说，"那时候，米娜小姐对孩子要多殷勤有多殷勤。如今啊，什么都为外人操办，自己家里的人倒不算数了。"
+“从前可不一样，”埃丝特笑眯眯地说，“那时候，米娜小姐对孩子要多殷勤有多殷勤。如今啊，什么都为外人操办，自己家里的人倒不算数了。”
 
 ===Original===
 “Those of the house!” repeated Mina mockingly. “It won’t be long before you, too, will be singing another tune. When the new lady of the house gives orders in the kitchen you will have to obey, too.”
@@ -1825,13 +1827,13 @@ Esther dropped her spoon. “For goodness sake, what are you saying?” she excl
 “For goodness sake,” said Esther again, “what a discovery! I am sure it must be the relation, for she already rules the house. I tell you one thing, though, Miss Mina, that I shall keep on singing the same tune I have been singing for the last twelve years in this house, and I don’t care who is going to rule. You can believe me.”
 
 ===Chinese===
-"自己家里的人！"米娜讥讽地学舌。"用不了多久，你也要换一副腔调喽。等这家的新女主人来厨房里发号施令，你也得听她的。"
+“自己家里的人！”米娜讥讽地学舌。“用不了多久，你也要换一副腔调喽。等这家的新女主人来厨房里发号施令，你也得听她的。”
 
-埃丝特手里的勺子当啷一声掉了下来。"老天爷，你在说些什么呀？"她喊道。"谁会想到这样的事？你指的是谁，是表姐，还是另外那一位？"
+埃丝特手里的勺子当啷一声掉了下来。“老天爷，你在说些什么呀？”她喊道。“谁会想到这样的事？你指的是谁，是表姐，还是另外那一位？”
 
-"嗐，这个我也说不准。"女仆回答。"咱们的主人可没跟我商量过这事。可是眼下在闹腾什么、两位小姐为什么到这儿来，除非是个哑巴才看不出来。说到底，谁不想知道自己往后要伺候谁呢。一来就来了两位，这就是最确实不过的凭据，因为人家就是打算让咱们不起疑心。"
+“嗐，这个我也说不准。”女仆回答。“咱们的主人可没跟我商量过这事。可是眼下在闹腾什么、两位小姐为什么到这儿来，除非是个哑巴才看不出来。说到底，谁不想知道自己往后要伺候谁呢。一来就来了两位，这就是最确实不过的凭据，因为人家就是打算让咱们不起疑心。”
 
-"老天爷，"埃丝特又说了一遍，"这可真是件大发现！我敢保准是那位亲戚，因为这宅子如今已经是她在当家了。不过有一句话我跟你说定了，米娜小姐：这十二年我在这个家里唱的是什么调子，往后我还照旧唱下去，管他后来谁来当家。你只管信我。"
+“老天爷，”埃丝特又说了一遍，“这可真是件大发现！我敢保准是那位亲戚，因为这宅子如今已经是她在当家了。不过有一句话我跟你说定了，米娜小姐：这十二年我在这个家里唱的是什么调子，往后我还照旧唱下去，管他后来谁来当家。你只管信我。”
 
 ===Original===
 “Oh, we shall see about that, Esther,” said Mina with a superior air. She got up, now, to see if the ladies needed anything.
@@ -1843,13 +1845,13 @@ It was evening and there was no more sunshine on the grass, but the sky was stil
 “Come quickly, Cornelli,” Esther called to her through the open kitchen window; “they are just sitting down to supper; you have come just in time.”
 
 ===Chinese===
-"哼，咱们走着瞧吧，埃丝特。"米娜一副高人一等的神气说。她这时起身去看看两位小姐有什么要吩咐的。
+“哼，咱们走着瞧吧，埃丝特。”米娜一副高人一等的神气说。她这时起身去看看两位小姐有什么要吩咐的。
 
 科内莉从酣睡中醒来，一时想不起自己身在哪儿。她正躺在红醋栗丛后面的草地上。她终于想起来，午饭时分她怎样从玛莎的小屋回来，又怎样突然觉得又累又困。她准是就地一倒就睡着了。
 
 已经是傍晚了，草地上早没了阳光，可天空还亮着，虽然天色已经渐渐暗下来。科内莉忽然涌起一股从来没有过的馋劲儿。她觉得自己非得把身边的东西都吃一吃、尝一尝不可——那些树丛和叶子，那些花，尤其是头顶那棵树上还没熟的李子。哦，要是有一块面包该多好！科内莉一骨碌爬起来，朝屋子跑去。
 
-"快来，科内莉，"埃丝特从敞开的厨房窗子里朝她喊，"她们正要坐下吃晚饭呢；你来得正是时候。"
+“快来，科内莉，”埃丝特从敞开的厨房窗子里朝她喊，“她们正要坐下吃晚饭呢；你来得正是时候。”
 
 ===Original===
 Cornelli flew to her room and, pulling out a thick shawl from among her things, tied it around her head. Then, running to the dining room, she sat down at her accustomed seat.
@@ -1865,13 +1867,13 @@ Cornelli flew to her room and, pulling out a thick shawl from among her things, 
 ===Chinese===
 科内莉飞奔到自己的房间，从她的东西堆里抽出一条厚厚的披巾，把头裹了起来。然后跑进饭厅，在她惯常的座位上坐下。
 
-"哦，你到底又露面了。"刚刚落座的多尔纳小姐说。"一个有教养的孩子，出去了老半天，一进屋总该道一声晚上好。"
+“哦，你到底又露面了。”刚刚落座的多尔纳小姐说。“一个有教养的孩子，出去了老半天，一进屋总该道一声晚上好。”
 
-"晚上好。"科内莉应了一声，随后便格外飞快地把她的汤喝完了。
+“晚上好。”科内莉应了一声，随后便格外飞快地把她的汤喝完了。
 
-"去了这么半天，你到底从哪儿来？"表姐问。
+“去了这么半天，你到底从哪儿来？”表姐问。
 
-"从园子里来。"回答就这么一句。
+“从园子里来。”回答就这么一句。
 
 ===Original===
 “That is quite possible, but where were you before that?”
@@ -1883,13 +1885,13 @@ Cornelli flew to her room and, pulling out a thick shawl from among her things, 
 “Next time you want to stay so long at this woman’s house you have to ask my permission. I absolutely forbid you to stay away so long without asking me, do you hear? You deserve to be scolded for your long absence today, but I shall not say anything further. But why do you look so pitiful! What is the matter? Have you a toothache?”
 
 ===Chinese===
-"这倒不假，可在那之前你在哪儿？"
+“这倒不假，可在那之前你在哪儿？”
 
-"在玛莎那儿。"科内莉回答。
+“在玛莎那儿。”科内莉回答。
 
-"你要是能学着回话回得中听些就好了！"多尔纳小姐说，"这对你自己也有好处，因为你身上招人喜欢的地方本就不多；那样只会让你更招人待见，你也实在该朝这个方向努力才是。
+“你要是能学着回话回得中听些就好了！”多尔纳小姐说，“这对你自己也有好处，因为你身上招人喜欢的地方本就不多；那样只会让你更招人待见，你也实在该朝这个方向努力才是。
 
-"下回你再到这个女人家里待这么久，得先问过我。不经我许可就走开这么长时间，我绝对不许，听见没有？今天耽搁这么久，本该骂你一顿，可我不再多说了。可你怎么哭丧着一张脸！怎么了？牙疼吗？"
+“下回你再到这个女人家里待这么久，得先问过我。不经我许可就走开这么长时间，我绝对不许，听见没有？今天耽搁这么久，本该骂你一顿，可我不再多说了。可你怎么哭丧着一张脸！怎么了？牙疼吗？”
 
 ===Original===
 “No,” Cornelli quickly gave forth.
@@ -1903,15 +1905,15 @@ Cornelli flew to her room and, pulling out a thick shawl from among her things, 
 “Nothing.”
 
 ===Chinese===
-"不疼。"科内莉飞快地吐出一个字。
+“不疼。”科内莉飞快地吐出一个字。
 
-"头疼吗？"
+“头疼吗？”
 
-"不疼。"
+“不疼。”
 
-"那你到底怎么了？"
+“那你到底怎么了？”
 
-"没怎么。"
+“没怎么。”
 
 ===Original===
 “You shall never again set up such a masquerade when there is nothing the matter with you, Cornelli,” said the cousin scoldingly. “Why do you put this shawl around your head? Are you trying to look like an untidy gypsy? Don’t ever come to table that way again! Betty, have you ever seen the like? Can you understand this behavior from a sensible child?”
@@ -1923,11 +1925,11 @@ The friend just shook her head.
 When Cornelli came down to breakfast next day, she had taken off the shawl, but she still looked very odd.
 
 ===Chinese===
-"明明没什么事，却摆出这么一套化装把戏，往后可再不许了，科内莉。"表姐训斥道。"你干吗把披巾裹在头上？你是想扮个邋里邋遢的吉卜赛女人吗？再也别这副模样上桌了！贝蒂，你见过这样的吗？一个明白事理的孩子，你能理解这种行径吗？"
+“明明没什么事，却摆出这么一套化装把戏，往后可再不许了，科内莉。”表姐训斥道。“你干吗把披巾裹在头上？你是想扮个邋里邋遢的吉卜赛女人吗？再也别这副模样上桌了！贝蒂，你见过这样的吗？一个明白事理的孩子，你能理解这种行径吗？”
 
 朋友只是摇了摇头。
 
-"也许科内莉这么做，是因为她不知道还能干什么。她好像并不想要一份正经的营生。"她回答。
+“也许科内莉这么做，是因为她不知道还能干什么。她好像并不想要一份正经的营生。”她回答。
 
 第二天科内莉下来吃早饭时，披巾倒是摘了，模样却还是怪得很。
 
@@ -1943,15 +1945,15 @@ When Cornelli came down to breakfast next day, she had taken off the shawl, but 
 “I never heard such nonsense,” exclaimed Miss Dorner. “I really think that the child is capable of doing that. She will probably pull it down over her head to her nose when the temperature is eighty. I have never seen such a child. What shall I do with her?”
 
 ===Chinese===
-"你这模样，活脱儿是个新西兰来的野人。"表姐说。"你以为把头发糊得满脸都是，就能好看到哪儿去吗？"
+“你这模样，活脱儿是个新西兰来的野人。”表姐说。“你以为把头发糊得满脸都是，就能好看到哪儿去吗？”
 
-"不觉得。"科内莉恶狠狠地说。
+“不觉得。”科内莉恶狠狠地说。
 
-"我也不觉得。"表姐说。"我简直摸不透你。我倒要看看，等你的头发给你刷开以后，你下一回又要在头上扣个什么？"
+“我也不觉得。”表姐说。“我简直摸不透你。我倒要看看，等你的头发给你刷开以后，你下一回又要在头上扣个什么？”
 
-"我的皮帽子。"科内莉照实回答。
+“我的皮帽子。”科内莉照实回答。
 
-"我从没听见过这种混账话。"多尔纳小姐喊道。"我真觉得这孩子干得出来。没准儿天气热到八十度的时候，她真会把皮帽子拉下来，一直扣到鼻子上。这样的孩子我从没见过。我拿她可怎么办？"
+“我从没听见过这种混账话。”多尔纳小姐喊道。“我真觉得这孩子干得出来。没准儿天气热到八十度的时候，她真会把皮帽子拉下来，一直扣到鼻子上。这样的孩子我从没见过。我拿她可怎么办？”
 
 ===Original===
 Cornelli really looked as if she did not know how well brought up European girls usually wore their hair. From the middle of her head thick uneven strands of dark hair hung down over her forehead and deep into her eyes. The hair was not hanging loose, but was firmly glued to her skin. Her intention seemed to be to keep it there to prevent it from being blown away.
@@ -1965,7 +1967,7 @@ That evening a letter was sent to Cornelli’s father:
 ===Chinese===
 科内莉这副模样，真像是压根儿不知道有教养的欧洲姑娘通常是怎么梳头发的。一绺绺又厚又不齐整的黑发，从她头顶正中披下来，盖住她的额头，直垂进眼睛里。头发不是松松地悬着，而是牢牢地粘在皮肤上。看那意思，她是要把它们稳稳当当留在那儿，好不被风吹跑。
 
-"你这模样实实在在叫人恶心，你这副打扮走动，天底下没有一个人愿意多看你一眼。但愿这能教你改掉那可怕的犟脾气！对你真是再没有别的法子可想了。"
+“你这模样实实在在叫人恶心，你这副打扮走动，天底下没有一个人愿意多看你一眼。但愿这能教你改掉那可怕的犟脾气！对你真是再没有别的法子可想了。”
 
 说完这些话，表姐站起身出了房间。格里德伦小姐也紧跟着走了出去。
 
@@ -1983,7 +1985,7 @@ Your affairs are going brilliantly, for your manager is splendid. I can also inf
 ===Chinese===
 伊勒溪，
 
-					7月20日，18——年。
+7月20日，18——年。
 
 亲爱的表兄：
 
@@ -2001,7 +2003,7 @@ Your faithful cousin,
 
 您忠实的表妹，
 
-					**基蒂·多尔纳（Kitty Dorner）**。
+**基蒂·多尔纳（Kitty Dorner）**。
 
 ## V / 五
 
@@ -2461,7 +2463,7 @@ She generally told about Cornelli’s father and mother, for Martha had known th
 
 她讲的多半是科内莉的父亲和母亲，因为那位母亲还是个小孩子的时候，玛莎就认识她了。可是不出一会儿，她总又要谈起科内莉来，因为这个话题她怎么说也说不厌。她向迪诺担保，她从没见过比这更聪明伶俐、更有趣的小姑娘。迪诺总是回敬她，说这他可不能信；等玛莎甚至一口咬定，科内莉比她这辈子见过的任何孩子都招人喜爱时，迪诺笑了。
 
-"她活脱脱像只小猫头鹰。"他总这么说。"简直都瞧不见她的眼睛。不过，我倒真心盼着她再来。"他又补了一句，因为他挺好奇，想看看玛莎形容的那种有趣又快活的科内莉。
+“她活脱脱像只小猫头鹰。”他总这么说。“简直都瞧不见她的眼睛。不过，我倒真心盼着她再来。”他又补了一句，因为他挺好奇，想看看玛莎形容的那种有趣又快活的科内莉。
 
 ===Original===
 When Dino had gone to his room that evening, Martha quickly put on a better apron, took the big shawl from her cupboard, and putting it on her shoulders, went quietly out of the house and over to the Director’s residence. She looked up at the kitchen windows and saw a light there, as well as in the room that overlooked the garden. On entering the kitchen Martha saw Esther and Miss Mina sitting down to a plentiful supper. The latter was just getting up to answer a bell which had rung in the dining room, but Esther offered the empty seat to her old acquaintance.
@@ -2477,13 +2479,13 @@ When Dino had gone to his room that evening, Martha quickly put on a better apro
 ===Chinese===
 那天晚上，等迪诺回自己房间去了，玛莎赶紧系上一条体面些的围裙，从柜子里取出那条大披肩披在肩上，悄悄出了门，朝厂长的住宅走去。她抬头望了望厨房的窗子，见那儿亮着灯，俯临花园的那个房间里也亮着灯。一进厨房，玛莎就看见埃丝特和米娜小姐正坐下来吃一顿丰盛的晚饭。米娜小姐刚起身要去应饭厅里响起的铃，埃丝特却把空出来的位子让给了她的老相识。
 
-"坐下吧，玛莎。我敢说你早该歇歇了，跟我一样。"她说着，把三盘菜和一瓶酒挪到新来的客人跟前。"尽管吃吧。剩下多着呢，吃光了倒叫我高兴，因为这样明天我就能筹划点新花样。"
+“坐下吧，玛莎。我敢说你早该歇歇了，跟我一样。”她说着，把三盘菜和一瓶酒挪到新来的客人跟前。“尽管吃吧。剩下多着呢，吃光了倒叫我高兴，因为这样明天我就能筹划点新花样。”
 
-"谢谢你，埃丝特。"玛莎回答。"晚饭我已经吃过了。你请我同你一起吃，心意真好，可我实在不能再吃了。"
+“谢谢你，埃丝特。”玛莎回答。“晚饭我已经吃过了。你请我同你一起吃，心意真好，可我实在不能再吃了。”
 
-"这怎么推辞得掉？我可不依。我做出来的菜谁都能吃，连俄国皇帝本人来了也照样。我敢说，你总还没有那么大的威风吧。"埃丝特一边起劲儿地说个不停，一边往盘子里盛通心粉和炖李子。
+“这怎么推辞得掉？我可不依。我做出来的菜谁都能吃，连俄国皇帝本人来了也照样。我敢说，你总还没有那么大的威风吧。”埃丝特一边起劲儿地说个不停，一边往盘子里盛通心粉和炖李子。
 
-"行了，玛莎，别这么多礼；把这些吃了，再把这杯酒喝了。我不明白你为什么不能吃。晚饭要是好吃，吃上两顿又有什么不可以？"玛莎再也不敢推辞埃丝特的心意，于是动手吃起她的第二顿晚饭来，这顿比头一顿丰盛得多。
+“行了，玛莎，别这么多礼；把这些吃了，再把这杯酒喝了。我不明白你为什么不能吃。晚饭要是好吃，吃上两顿又有什么不可以？”玛莎再也不敢推辞埃丝特的心意，于是动手吃起她的第二顿晚饭来，这顿比头一顿丰盛得多。
 
 ===Original===
 “What brings you here so late, Martha; what is it?” asked Esther curiously, for this visit was quite unusual.
@@ -2495,13 +2497,13 @@ When Dino had gone to his room that evening, Martha quickly put on a better apro
 “Who picked all the fine berries and the yellow plums, the juicy, dark red cherries from the young trees over there, so that it was a pleasure to see her? Cornelli, of course! And now she won’t even look at anything. All the berries are dried up by now and spoiled, and the fine cherries, too. The yellow plums, also, are lying under the tree by the dozen. They are only meant for children; the ladies won’t bother about them and one can’t cook them, either. So they fall down and lie there, and Cornelli never raises her head when she goes by them.”
 
 ===Chinese===
-"这么晚了你来做什么呀，玛莎？出什么事了？"埃丝特好奇地问，因为这一趟来访实在少见。
+“这么晚了你来做什么呀，玛莎？出什么事了？”埃丝特好奇地问，因为这一趟来访实在少见。
 
-"我原想问你一件事，埃丝特，我想晚上来，总比别的时辰更不打搅你的活计。"玛莎回答。"科内莉从前天天来我这儿，这整整一个星期都没来看我了。我寻思，兴许是两位女士不乐意她往我这样一个寒酸老太婆家里跑。这个我完全能想得通。你看是这样的吗？"
+“我原想问你一件事，埃丝特，我想晚上来，总比别的时辰更不打搅你的活计。”玛莎回答。“科内莉从前天天来我这儿，这整整一个星期都没来看我了。我寻思，兴许是两位女士不乐意她往我这样一个寒酸老太婆家里跑。这个我完全能想得通。你看是这样的吗？”
 
-"哦不，她们一点儿也不反对。"埃丝特回答。"米娜小姐已经告诉她们，咱们老爷是很看得起你的。可你根本想不到，那孩子浑身上下变得多厉害，简直快认不得她了。从前一个上午她总有三四回跑进跑出厨房，一天里不管什么时辰，总唱着歌，像只小鸟似的在园子里飞来飞去。
+“哦不，她们一点儿也不反对。”埃丝特回答。“米娜小姐已经告诉她们，咱们老爷是很看得起你的。可你根本想不到，那孩子浑身上下变得多厉害，简直快认不得她了。从前一个上午她总有三四回跑进跑出厨房，一天里不管什么时辰，总唱着歌，像只小鸟似的在园子里飞来飞去。
 
-"那些上好的浆果和黄李子，还有那边小树上水灵灵的深红樱桃，从前都是谁摘的，摘得人瞧着都欢喜？还不是科内莉！可如今她连瞧都不瞧一眼。浆果到这会儿全干了、糟蹋了，好樱桃也是。黄李子也成打成打地躺在树底下。这些本来就是给孩子们吃的；两位女士不会稀罕，拿来做饭又使不得。它们就落下来躺在那儿，科内莉打旁边走过，头也从不抬一抬。"
+“那些上好的浆果和黄李子，还有那边小树上水灵灵的深红樱桃，从前都是谁摘的，摘得人瞧着都欢喜？还不是科内莉！可如今她连瞧都不瞧一眼。浆果到这会儿全干了、糟蹋了，好樱桃也是。黄李子也成打成打地躺在树底下。这些本来就是给孩子们吃的；两位女士不会稀罕，拿来做饭又使不得。它们就落下来躺在那儿，科内莉打旁边走过，头也从不抬一抬。”
 
 ===Original===
 Martha was much too modest to say how she would have loved to have a little basket full of plums for her young boarder. She never could give him any fruit and she knew how he would enjoy some. But as long as he was staying with her she could not do it, for that would seem as if she were begging for herself.
@@ -2515,9 +2517,9 @@ Esther did not need to answer. At that moment Cornelli came stealing quietly dow
 ===Chinese===
 玛莎脸皮太薄，怎么也说不出口：她多想给年轻的房客讨一小篮李子啊。她从来拿不出什么水果给他，她也知道，有一点他会吃得多香。可只要他还住在她这儿，这话她就开不了口，因为那样看上去就像她替自己讨要了。
 
-"是啊，埃丝特。"过了半晌她才说，"科内莉变了样，我当然看在眼里。我向主祈祷，盼着到头来一切都会好起来。孩子一下子要过惯新的日子，自然不容易。不过有人照管她的教养，对她总归是好事。"
+“是啊，埃丝特。”过了半晌她才说，“科内莉变了样，我当然看在眼里。我向主祈祷，盼着到头来一切都会好起来。孩子一下子要过惯新的日子，自然不容易。不过有人照管她的教养，对她总归是好事。”
 
-听了这话，埃丝特意味深长地耸了耸肩，却什么也没说。"孩子还在她屋里呢，还是出去了，埃丝特，你知道吗？我想叫她再上我这儿来，只要两位女士不反对。"
+听了这话，埃丝特意味深长地耸了耸肩，却什么也没说。“孩子还在她屋里呢，还是出去了，埃丝特，你知道吗？我想叫她再上我这儿来，只要两位女士不反对。”
 
 埃丝特用不着回答了。正在这时，科内莉悄悄地溜过门厅来了。她一见玛莎，脸上掠过一道阳光，忙向老太太问了好。
 
@@ -2535,17 +2537,17 @@ Esther did not need to answer. At that moment Cornelli came stealing quietly dow
 “Because the boy is there. I don’t like him and he does not like me,” Cornelli stated.
 
 ===Chinese===
-"我是来看看你是不是病了。"玛莎说。"是什么拦着不让你来看我呀，科内莉？你不在，日子过得那么慢，孩子。"她又说道，亲亲热热地握住科内莉的手。
+“我是来看看你是不是病了。”玛莎说。“是什么拦着不让你来看我呀，科内莉？你不在，日子过得那么慢，孩子。”她又说道，亲亲热热地握住科内莉的手。
 
-"我也是。"科内莉声音沙哑地说。
+“我也是。”科内莉声音沙哑地说。
 
-"明天来吧，往后天天来，还照从前的老样子。"玛莎恳求道。
+“明天来吧，往后天天来，还照从前的老样子。”玛莎恳求道。
 
-"不，我不来了。"科内莉回答。
+“不，我不来了。”科内莉回答。
 
-"为什么不来呢，科内莉？"玛莎问，心里满是惶急。
+“为什么不来呢，科内莉？”玛莎问，心里满是惶急。
 
-"因为那个男孩在那儿。我不喜欢他，他也不喜欢我。"科内莉一口咬定。
+“因为那个男孩在那儿。我不喜欢他，他也不喜欢我。”科内莉一口咬定。
 
 ===Original===
 Martha now eagerly told Cornelli of the falsehood of this assertion. She told her how Dino had asked after her every day and had hoped that she would come again. It was awfully dull for him to be alone all day without a playmate. Martha was quite sure that it had not been Dino’s fault that she did not like him. The boy had nothing at all against her, for he was asking every day that she come back.
@@ -2557,9 +2559,9 @@ Martha now eagerly told Cornelli of the falsehood of this assertion. She told he
 ===Chinese===
 玛莎赶紧告诉科内莉，这话说得多么不确实。她说迪诺天天都问起她，一直盼着她再来。他成天没有个玩伴，一个人闷得慌。玛莎十分确信，她不喜欢那孩子，决不是迪诺的过错。那男孩对她没有一点儿成见，因为他天天都巴望着她回来。
 
-"告诉我，科内莉，"玛莎最后说，"你为什么不喜欢那孩子？他多好呀！"
+“告诉我，科内莉，”玛莎最后说，“你为什么不喜欢那孩子？他多好呀！”
 
-"我明天来看你。"科内莉这样回答，这就够了。玛莎高高兴兴地道了别，又让科内莉把许下的话重复了一遍：第二天要陪老朋友和那位新房客一起待上一阵子。
+“我明天来看你。”科内莉这样回答，这就够了。玛莎高高兴兴地道了别，又让科内莉把许下的话重复了一遍：第二天要陪老朋友和那位新房客一起待上一阵子。
 
 ===Original===
 Next day Cornelli actually arrived at Martha’s cottage at the accustomed time. Martha was standing by her carnation pots on the porch, ready to greet the visitor who was approaching.
@@ -2573,9 +2575,9 @@ Cornelli gave no answer. Entering the room together they sat down just as they d
 ===Chinese===
 第二天，科内莉果然在老时辰来到了玛莎的小屋。玛莎正站在门廊上她的康乃馨花盆旁，准备迎接走过来的客人。
 
-"迪诺可高兴你来了，科内莉。"她伸出手去表示欢迎。"他刚喝完牛奶回来。瞧，他来了！"
+“迪诺可高兴你来了，科内莉。”她伸出手去表示欢迎。“他刚喝完牛奶回来。瞧，他来了！”
 
-迪诺听见玛莎天天盼着的客人到了，推开门走了出来。"你怎么这么久都没来？"他问，把手伸给科内莉。"我天天等你呢。"
+迪诺听见玛莎天天盼着的客人到了，推开门走了出来。“你怎么这么久都没来？”他问，把手伸给科内莉。“我天天等你呢。”
 
 科内莉没有答话。两人一起进了屋，像他们初相识的头一天那样坐了下来。玛莎走了出去，因为她知道，孩子们单独相处会处得更好，况且她一心盼着这两个孩子成为好朋友。
 
@@ -2589,11 +2591,11 @@ Cornelli gave no answer. Entering the room together they sat down just as they d
 Cornelli was so astonished by Dino’s knowledge in the matter that she gazed at him dumbfounded.
 
 ===Chinese===
-"你那只小白山羊羔一天比一天机灵可爱。"迪诺说。"它那么欢蹦乱跳的样子，你真该瞧瞧。"
+“你那只小白山羊羔一天比一天机灵可爱。”迪诺说。“它那么欢蹦乱跳的样子，你真该瞧瞧。”
 
-"我才不管还见不见得着它呢。什么都跟我没关系。"科内莉回话的口气冷淡极了。
+“我才不管还见不见得着它呢。什么都跟我没关系。”科内莉回话的口气冷淡极了。
 
-"不，这不是真话。"迪诺说着，好脾气地笑了。"人这么说话，恰恰说明心里在意得很，满肚子都是苦涩的念头，只因为得不到想要的东西。这我清楚得很；我自己干的全是这样的事。"
+“不，这不是真话。”迪诺说着，好脾气地笑了。“人这么说话，恰恰说明心里在意得很，满肚子都是苦涩的念头，只因为得不到想要的东西。这我清楚得很；我自己干的全是这样的事。”
 
 迪诺对这种事竟有这样的见识，科内莉惊得目瞪口呆地望着他。
 
@@ -2607,13 +2609,13 @@ Dino looked quite frightened; he had never intended to make Cornelli sad and he 
 The thought filled him with deep compassion for her, and he said softly: “Come, Cornelli! It is terribly sad that you have no mother, but you must not think that therefore you are all alone and nobody wants to help you. I’ll be your friend and I’ll help you, but you must tell me what troubles you. I do not understand from what you have said. Please explain it all to me.”
 
 ===Chinese===
-"哦，是啊，那滋味我知道。"他又说了一遍。"不过你用不着苦着心，因为你过的是人所能过的最好的日子。每天早晚我去马厩喝牛奶，心里都是这么想的。你这座园子多好哇！这样的果子我从没见过。整整一树的李子，灌木上的浆果也都结得满满的！还有你马厩里单为你养着的两匹好马。马修告诉我，你父亲每星期都驾车带你出去，屋里的、园里的东西你要什么有什么，因为你是独一个的孩子。"
+“哦，是啊，那滋味我知道。”他又说了一遍。“不过你用不着苦着心，因为你过的是人所能过的最好的日子。每天早晚我去马厩喝牛奶，心里都是这么想的。你这座园子多好哇！这样的果子我从没见过。整整一树的李子，灌木上的浆果也都结得满满的！还有你马厩里单为你养着的两匹好马。马修告诉我，你父亲每星期都驾车带你出去，屋里的、园里的东西你要什么有什么，因为你是独一个的孩子。”
 
-"哦，要是家里有十二个或者二十个孩子就好了，那样一切就都不一样了。"科内莉激动地爆发出来。"可我总是孤零零一个人，从来没法对谁说一句话。要是一个人生来就叫人人恨、人人瞧不起，要是全世界没有一个人帮得了你，事情还一天比一天糟——你不知道那是什么滋味。我只求马上就死了才好——"说到这里，科内莉突然泪如泉涌。她把头伏在桌上，呜呜地痛哭起来。
+“哦，要是家里有十二个或者二十个孩子就好了，那样一切就都不一样了。”科内莉激动地爆发出来。“可我总是孤零零一个人，从来没法对谁说一句话。要是一个人生来就叫人人恨、人人瞧不起，要是全世界没有一个人帮得了你，事情还一天比一天糟——你不知道那是什么滋味。我只求马上就死了才好——”说到这里，科内莉突然泪如泉涌。她把头伏在桌上，呜呜地痛哭起来。
 
 迪诺看上去吓了一跳；他原本一点儿也没有要惹科内莉伤心的意思，她说的那些话他也听不懂。可他想起她没有母亲，于是她的眼泪他就能懂了，因为那确实伤心得很。比起当独生女，这倒更像是落泪的缘故。
 
-这个念头让他对她生出深深的怜悯，他轻声说："来吧，科内莉！你没有母亲，这确实伤心极了，可你不能因此就认定自己孤零零的一个人，认定没有人肯帮你。我愿意做你的朋友，我会帮你，可你得告诉我，是什么让你烦心。你刚才说的我没听明白。请你原原本本讲给我听。"
+这个念头让他对她生出深深的怜悯，他轻声说：“来吧，科内莉！你没有母亲，这确实伤心极了，可你不能因此就认定自己孤零零的一个人，认定没有人肯帮你。我愿意做你的朋友，我会帮你，可你得告诉我，是什么让你烦心。你刚才说的我没听明白。请你原原本本讲给我听。”
 
 
 ===Original===
@@ -2628,15 +2630,15 @@ Dino took Cornelli’s hand and gently pulled it away from her eyes.
 “Oh, yes, you can. First of all, we’ll push your hair away. It is all sticking to your forehead and your eyes; you can hardly see.” Dino pushed the hair away as much as he was able; but it was still hanging down and sticking fast.
 
 ===Chinese===
-"不，我说不出口，我跟谁也不能讲。"科内莉抽抽噎噎地说。
+“不，我说不出口，我跟谁也不能讲。”科内莉抽抽噎噎地说。
 
-"哦，说得出口，你能的。别再哭了，我会帮你。我准能想出个办法来。求你告诉我吧。"
+“哦，说得出口，你能的。别再哭了，我会帮你。我准能想出个办法来。求你告诉我吧。”
 
 迪诺握住科内莉的手，轻轻地把它从她的眼睛上拉开。
 
-"不，不，我不行。"她怯生生地说。
+“不，不，我不行。”她怯生生地说。
 
-"哦，行的，你行。先来，我们把你的头发拨开。它全粘在你的脑门和眼睛上了，你都快看不见啦。"迪诺使劲把头发往开拨；可它还是往下垂，死死地粘着不散。
+“哦，行的，你行。先来，我们把你的头发拨开。它全粘在你的脑门和眼睛上了，你都快看不见啦。”迪诺使劲把头发往开拨；可它还是往下垂，死死地粘着不散。
 
 ===Original===
 “Oh, now you’ll see it, and then you’ll make a great noise, I know,” Cornelli exclaimed desperately.
@@ -2650,15 +2652,15 @@ Dino took Cornelli’s hand and gently pulled it away from her eyes.
 “No, I’m not, and there are people who can see it. You must not think that I imagine something, Dino; otherwise I would not be so frightened that I often cannot go to sleep for a long, long while. I have to think and think all the time. I know that it will get worse and worse and that I won’t be able to cover it up in the end. Then there won’t be a single person in the world who does not hate me when he looks at me. You, too, will hate me then, I know.”
 
 ===Chinese===
-"哦，这下你要看见它了，看了你准会大惊小怪地嚷嚷，我知道。"科内莉绝望地喊道。
+“哦，这下你要看见它了，看了你准会大惊小怪地嚷嚷，我知道。”科内莉绝望地喊道。
 
-"我什么也没看见，只看见你这副模样，比满脸挂着厚厚耷拉下来的发帘时好看一千倍。"迪诺说。
+“我什么也没看见，只看见你这副模样，比满脸挂着厚厚耷拉下来的发帘时好看一千倍。”迪诺说。
 
-"不，让它们待着吧！我清楚得很那是副什么样子。"科内莉喊道，使劲要把头发再拉回去。"只是你不肯说出来罢了，因为你想做我的朋友。可我知道，谁都看得见，谁都恨我。"
+“不，让它们待着吧！我清楚得很那是副什么样子。”科内莉喊道，使劲要把头发再拉回去。“只是你不肯说出来罢了，因为你想做我的朋友。可我知道，谁都看得见，谁都恨我。”
 
-"可是科内莉，你哭什么呀？"迪诺满心惊讶地说。"我不明白你的意思，我敢说你是在瞎想什么。一定是的，人是常常这样的。"
+“可是科内莉，你哭什么呀？”迪诺满心惊讶地说。“我不明白你的意思，我敢说你是在瞎想什么。一定是的，人是常常这样的。”
 
-"不，我不是瞎想，真有能看得出来的人。你可别以为我在瞎想，迪诺；要不然，我才不会怕成这样，常常好久好久都睡不着觉呢。我只好翻来覆去地想啊想。我知道它会越来越厉害，到末了我再也遮盖不住。到那时，全世界不会有一个人瞧着我不恨我。到那时候，连你也会恨我，我知道。"
+“不，我不是瞎想，真有能看得出来的人。你可别以为我在瞎想，迪诺；要不然，我才不会怕成这样，常常好久好久都睡不着觉呢。我只好翻来覆去地想啊想。我知道它会越来越厉害，到末了我再也遮盖不住。到那时，全世界不会有一个人瞧着我不恨我。到那时候，连你也会恨我，我知道。”
 
 ===Original===
 “I swear to you right now that I shall not hate you, whatever should appear,” Dino exclaimed enthusiastically. “Just tell me for once and all what you mean. Please do it, for I might be able to help you and give you some advice. Just tell me, for you know now that I will remain your friend in spite of everything that might turn up.”
@@ -2672,13 +2674,13 @@ Cornelli still hesitated.
 Cornelli’s face lit up with joy. It was obviously a great comfort to her to have a friend who would remain so for all time.
 
 ===Chinese===
-"我这会儿就向你起誓，不管冒出来的是什么，我也决不会恨你。"迪诺热切地喊道。"把你心里的话痛痛快快一次说个明白吧。求你了，说不定我能帮你，还能给你出出主意。只管说吧，你如今知道了，不管出什么事，我都是你的朋友。"
+“我这会儿就向你起誓，不管冒出来的是什么，我也决不会恨你。”迪诺热切地喊道。“把你心里的话痛痛快快一次说个明白吧。求你了，说不定我能帮你，还能给你出出主意。只管说吧，你如今知道了，不管出什么事，我都是你的朋友。”
 
 科内莉还在犹豫。
 
-"可是往后呢，等一切都变得更厉害、再没有别人肯做我朋友的时候，你还肯做我的朋友吗？"她一个劲儿地问。
+“可是往后呢，等一切都变得更厉害、再没有别人肯做我朋友的时候，你还肯做我的朋友吗？”她一个劲儿地问。
 
-"肯，我答应你；这只手就是凭据！"迪诺说着，同小姑娘恳恳切切地握了握手。"你瞧得出我是真心实意的，因为这样许下的话，人是永远收不回去的。这下你可以放心了，我会永远是你的朋友。"
+“肯，我答应你；这只手就是凭据！”迪诺说着，同小姑娘恳恳切切地握了握手。“你瞧得出我是真心实意的，因为这样许下的话，人是永远收不回去的。这下你可以放心了，我会永远是你的朋友。”
 
 科内莉的脸一下子被欢喜照亮了。有了一个永远不会变心的朋友，这对她显然是莫大的安慰。
 
@@ -2692,11 +2694,11 @@ Dino promised, giving his hand again for solemn assurance.
 Cornelli again put her head on her arms and groaned in her great trouble. Dino had listened, full of astonishment. He had never before heard anything like that.
 
 ===Chinese===
-"那么好，我告诉你那是什么。可你得答应我，只要你活着一天，就永远不告诉这世上的任何一个人。"
+“那么好，我告诉你那是什么。可你得答应我，只要你活着一天，就永远不告诉这世上的任何一个人。”
 
 迪诺答应了，又伸出手来，郑重地作保。
 
-"你瞧，我这脑门的两边，"科内莉这才开口，有点儿迟疑，把一绺绺头发从脸上拨开，"长了两个大鼓包，它们一直在长，我皱眉头的时候长得尤其快。我只好整天绷着一张气恼的脸，因为我再也快活不起来，再也不会笑了。于是鼓包就不停地长，到头来会长得跟真正的犄角一模一样。那时候人人都会恨我，因为别人都没有犄角。如今我只有把它们藏着这一条路，可到末了它们总会顶出来的，到那时我的头发就再也遮不住它们了。人人都看得见了，人们会瞧不起我，孩子们准会朝我扔石头。唉！"
+“你瞧，我这脑门的两边，”科内莉这才开口，有点儿迟疑，把一绺绺头发从脸上拨开，“长了两个大鼓包，它们一直在长，我皱眉头的时候长得尤其快。我只好整天绷着一张气恼的脸，因为我再也快活不起来，再也不会笑了。于是鼓包就不停地长，到头来会长得跟真正的犄角一模一样。那时候人人都会恨我，因为别人都没有犄角。如今我只有把它们藏着这一条路，可到末了它们总会顶出来的，到那时我的头发就再也遮不住它们了。人人都看得见了，人们会瞧不起我，孩子们准会朝我扔石头。唉！”
 
 科内莉又把头伏在胳膊上，在极大的苦恼里呻吟着。迪诺一直满心惊讶地听着。他从来没有听见过这样的事。
 
@@ -2712,15 +2714,15 @@ Cornelli again put her head on her arms and groaned in her great trouble. Dino h
 “It certainly is a fine story,” Dino assured her; “just listen: She had a stepbrother who was a wash boiler﻿—you see, you have laughed again! That’s the way! So they went together to Paris, where there was a revolution.”
 
 ===Chinese===
-"可是，科内莉，"他说，"既然一皱眉鼓包就长，你怎么还整天皱着眉呢？你要是多想想逗乐的事，试着笑一笑，那该多好。你要是总摆出一副舒坦的脸，它们说不定会完全消下去呢。"
+“可是，科内莉，”他说，“既然一皱眉鼓包就长，你怎么还整天皱着眉呢？你要是多想想逗乐的事，试着笑一笑，那该多好。你要是总摆出一副舒坦的脸，它们说不定会完全消下去呢。”
 
-"我做不到！我怎么也做不到。"科内莉悲叹道。"我知道我拉着一张吓人的脸，丑得谁也不愿意看我一眼。每逢有人瞧我，我就只得绷起一张气恼的脸，因为我知道人人心里都在想，我看上去多吓人。我再也快活不起来了，因为我时时刻刻都得想着脑袋上那件可怕的东西，想着它越来越糟。我拦不住它，一点儿办法也没有。你不知道那是什么滋味。只要我活着一天，就得这样下去，人人都会恨我。你要是也这样，你同样笑不出来的。"
+“我做不到！我怎么也做不到。”科内莉悲叹道。“我知道我拉着一张吓人的脸，丑得谁也不愿意看我一眼。每逢有人瞧我，我就只得绷起一张气恼的脸，因为我知道人人心里都在想，我看上去多吓人。我再也快活不起来了，因为我时时刻刻都得想着脑袋上那件可怕的东西，想着它越来越糟。我拦不住它，一点儿办法也没有。你不知道那是什么滋味。只要我活着一天，就得这样下去，人人都会恨我。你要是也这样，你同样笑不出来的。”
 
-"你该试着去想些全然不同的事，那样你就会忘掉它。往后再看，它多半会显得完全是另一副样子。你一天到晚净想着它，于是就越想越信。把它从脑袋里赶出去，事情准会好起来。"迪诺说，他自己也不大能明白这件事。"来，我给你讲个故事，把你的念头换一换。从前有一口旧铜锅——瞧，你已经笑了！"
+“你该试着去想些全然不同的事，那样你就会忘掉它。往后再看，它多半会显得完全是另一副样子。你一天到晚净想着它，于是就越想越信。把它从脑袋里赶出去，事情准会好起来。”迪诺说，他自己也不大能明白这件事。“来，我给你讲个故事，把你的念头换一换。从前有一口旧铜锅——瞧，你已经笑了！”
 
-"哦，那准是个好听的故事——讲一口旧铜锅的！"科内莉说。
+“哦，那准是个好听的故事——讲一口旧铜锅的！”科内莉说。
 
-"它当然是个好听的故事。"迪诺向她打包票；"好好听着：她有个继兄，是只洗衣锅——你瞧，你又笑了！这就对啦！于是他们一起去了巴黎，那儿正闹着一场革命。"
+“它当然是个好听的故事。”迪诺向她打包票；“好好听着：她有个继兄，是只洗衣锅——你瞧，你又笑了！这就对啦！于是他们一起去了巴黎，那儿正闹着一场革命。”
 
 ===Original===
 “What is a revolution?” Cornelli asked, quite thrilled.
@@ -2734,15 +2736,15 @@ Cornelli again put her head on her arms and groaned in her great trouble. Dino h
 “Yes. And what happened?” Cornelli wanted to know.
 
 ===Chinese===
-"什么是革命呀？"科内莉问，听得心都提起来了。
+“什么是革命呀？”科内莉问，听得心都提起来了。
 
-"瞧，这故事多吊你的胃口！"迪诺说，心满意足。"你脑门上一条褶子也没有了，因为你听得用心。我没猜错你该怎么办吧？我这就往下讲。谁都不肯待在原来的位子上，样样东西都散了架，这样的事儿就叫革命。"
+“瞧，这故事多吊你的胃口！”迪诺说，心满意足。“你脑门上一条褶子也没有了，因为你听得用心。我没猜错你该怎么办吧？我这就往下讲。谁都不肯待在原来的位子上，样样东西都散了架，这样的事儿就叫革命。”
 
-"散了架是什么意思？你是说，像椅子脱了胶、椅子腿松了晃了，开始散架那样吗？"
+“散了架是什么意思？你是说，像椅子脱了胶、椅子腿松了晃了，开始散架那样吗？”
 
-"正是那样。"迪诺表示同意。"所有的法规和秩序都像椅子那样开始散架，胶脱了，样样东西轰隆隆塌下来摔得乱七八糟；你明白了吗？"
+“正是那样。”迪诺表示同意。“所有的法规和秩序都像椅子那样开始散架，胶脱了，样样东西轰隆隆塌下来摔得乱七八糟；你明白了吗？”
 
-"明白了。后来怎么样了？"科内莉想知道。
+“明白了。后来怎么样了？”科内莉想知道。
 
 ===Original===
 “The travellers liked that well,” Dino continued, “for they were full of discontented thoughts. The copper pan had thought for a long time that she wanted to be something else. She was tired of cooking greasy food and of all the time being full of soot at the bottom; she wanted to be something better. The wash boiler had similar thoughts. He thought he would be much better off as a nice tea kettle. He thought how nice it would be to stand on a fine table, so he wanted to get away from the laundry.
@@ -2754,13 +2756,13 @@ Cornelli again put her head on her arms and groaned in her great trouble. Dino h
 “The tea kettle meanwhile was standing on a beautifully set table. Many splendidly dressed young ladies and gentlemen were sitting around him and drinking tea out of fine china cups, and eating from lovely gold-rimmed plates. The tea kettle felt flattered and said to himself: ‘Oh, now I can be anybody’s equal.’ But one of the ladies said: ‘I can smell tar soap and I think it comes from this tea kettle. I wonder what that means?’ Her neighbor laughed and said: ‘I noticed it long ago. I hope it has not been used for washing stockings.’ So they looked at the kettle and sniffed and turned up their noses with disdain.
 
 ===Chinese===
-"这两位旅行者对这桩事可满意了。"迪诺接着讲，"因为他们满肚子都是不满的念头。铜锅早就在想，她要变成别的什么才好。她烧油腻的饭食烧腻了，锅底老糊着烟灰也腻烦了；她想变个更高贵的东西。洗衣锅也打着相似的算盘。他寻思，做一只漂亮的茶壶，日子会好过得多。他想着，站在一张讲究的桌子上该有多美，于是就要离开那洗衣房。
+“这两位旅行者对这桩事可满意了。”迪诺接着讲，“因为他们满肚子都是不满的念头。铜锅早就在想，她要变成别的什么才好。她烧油腻的饭食烧腻了，锅底老糊着烟灰也腻烦了；她想变个更高贵的东西。洗衣锅也打着相似的算盘。他寻思，做一只漂亮的茶壶，日子会好过得多。他想着，站在一张讲究的桌子上该有多美，于是就要离开那洗衣房。
 
-"他们到了闹革命的地方，也跟着掺和了进去。他们俩发表起演说来还出了名，因为他们都特别能说。洗衣锅的口才是跟洗衣妇们学的，铜锅的是跟厨娘学的。于是人家问他们俩想变成什么。铜锅想变成一只冰柜；她要外面镶着好木头亮闪闪，里面盛着上好的冰块寒光闪闪。洗衣锅想变成一只漂亮的茶壶，好摆上一张铺排得讲究的桌子。于是他们俩都变成了自己心里想要的模样。
+“他们到了闹革命的地方，也跟着掺和了进去。他们俩发表起演说来还出了名，因为他们都特别能说。洗衣锅的口才是跟洗衣妇们学的，铜锅的是跟厨娘学的。于是人家问他们俩想变成什么。铜锅想变成一只冰柜；她要外面镶着好木头亮闪闪，里面盛着上好的冰块寒光闪闪。洗衣锅想变成一只漂亮的茶壶，好摆上一张铺排得讲究的桌子。于是他们俩都变成了自己心里想要的模样。
 
-"可是那口烧惯了暖烘烘炉火的铜锅，等冰块装满了一肚子，就开始发抖、挨冻。她牙齿直打战，一边四下张望，看能不能在哪儿寻着一点火星。可谁也不曾把一粒烧着的火炭拿到她跟前。她还受着最难熬的饥饿，因为她吃惯的完全是另一种吃食——在自己肚子里滋滋作响烤着的肥美菜肴。如今她只好咽下一小块一小块的冰，别的什么也没有。里外透亮她一点儿也不快活，因为她时时刻刻都在想：又饿又冻地死去，是多么可怕啊。
+“可是那口烧惯了暖烘烘炉火的铜锅，等冰块装满了一肚子，就开始发抖、挨冻。她牙齿直打战，一边四下张望，看能不能在哪儿寻着一点火星。可谁也不曾把一粒烧着的火炭拿到她跟前。她还受着最难熬的饥饿，因为她吃惯的完全是另一种吃食——在自己肚子里滋滋作响烤着的肥美菜肴。如今她只好咽下一小块一小块的冰，别的什么也没有。里外透亮她一点儿也不快活，因为她时时刻刻都在想：又饿又冻地死去，是多么可怕啊。
 
-"这时的茶壶正立在一张摆设得漂漂亮亮的桌子上。许多衣冠楚楚的年轻女士和先生们围坐在他四周，用精细的瓷杯喝着茶，用镶金边的漂亮盘子吃着东西。茶壶觉得脸上有光，自言自语道：'哦，如今我跟谁都能平起平坐了。'可其中一位女士说：'我闻到一股焦油皂的味儿，我看就是这把茶壶发出来的。这是什么缘故呢？'她的邻座笑着说：'我早就闻出来了。但愿他没有被拿来洗过袜子。'于是他们打量着茶壶，又是抽着鼻子闻，又是轻蔑地皱起鼻子。
+“这时的茶壶正立在一张摆设得漂漂亮亮的桌子上。许多衣冠楚楚的年轻女士和先生们围坐在他四周，用精细的瓷杯喝着茶，用镶金边的漂亮盘子吃着东西。茶壶觉得脸上有光，自言自语道：‘哦，如今我跟谁都能平起平坐了。’可其中一位女士说：‘我闻到一股焦油皂的味儿，我看就是这把茶壶发出来的。这是什么缘故呢？’她的邻座笑着说：‘我早就闻出来了。但愿他没有被拿来洗过袜子。’于是他们打量着茶壶，又是抽着鼻子闻，又是轻蔑地皱起鼻子。
 
 ===Original===
 “The tea kettle lost his assurance, for he knew quite well that many hundreds of stockings had been boiled inside of him. The poor thing had never guessed that the smell of tar soap would stick to him in his new shape. He felt very cramped and uncomfortable in the society he was in, and was possessed with the thought of getting away and returning to the place where he had been comfortable and had been held in high esteem, for he had really been a first-rate boiler.
@@ -2772,13 +2774,13 @@ Cornelli again put her head on her arms and groaned in her great trouble. Dino h
 “On the same day the young lady on whose table the kettle was standing said: ‘Now I have had enough of this horrid tar-soap boiler. I want a genuine tea kettle and not an imitation. Away with this thing!’ So the butler took the kettle and dashed him down to the heap of rubbish in the yard. It was the same rubbish heap where his stepsister had been thrown, and in his fall he broke his own and his stepsister’s last bones. Then he exclaimed in bitter pain: ‘Oh, if only I had not joined the revolution! Oh, if I were only home in the peaceful, steaming laundry.’ Then he was completely smashed by the old muskets that were used in the revolution and that had been thrown down on top of him. And this is the end of the story.”
 
 ===Chinese===
-"茶壶顿时没了底气，因为他心里清楚，自己肚子里煮过成百上千只袜子。这可怜的家伙从来没有想到，焦油皂的气味会跟着他附进新的身子里。待在这伙人中间，他浑身局促不安，一门心思只想着逃走，回到那个他过得舒坦、又受人敬重的地方去，因为他实实在在是一只一流的洗衣锅。
+“茶壶顿时没了底气，因为他心里清楚，自己肚子里煮过成百上千只袜子。这可怜的家伙从来没有想到，焦油皂的气味会跟着他附进新的身子里。待在这伙人中间，他浑身局促不安，一门心思只想着逃走，回到那个他过得舒坦、又受人敬重的地方去，因为他实实在在是一只一流的洗衣锅。
 
-"这时革命忽然结束了。家里用着冰柜的那位太太说：'这可怕的冰柜我再也不要了，他们拿它换走了我那口好好的旧冰柜。从它里面取出来的冰，样样都带着洋葱汤的味儿。'这汤从前数铜锅烧得最拿手。'卢卢（Lulu），把它扔到废铁堆上去。'太太说。于是管家卢卢和女仆拉拉（Lala）抬起冰柜，使出天大的力气，把她摔在后院的垃圾堆上，那儿堆着旧铁、骨头和脏东西。
+“这时革命忽然结束了。家里用着冰柜的那位太太说：‘这可怕的冰柜我再也不要了，他们拿它换走了我那口好好的旧冰柜。从它里面取出来的冰，样样都带着洋葱汤的味儿。’这汤从前数铜锅烧得最拿手。‘卢卢（Lulu），把它扔到废铁堆上去。’太太说。于是管家卢卢和女仆拉拉（Lala）抬起冰柜，使出天大的力气，把她摔在后院的垃圾堆上，那儿堆着旧铁、骨头和脏东西。
 
-"冰柜觉得浑身的骨头节都在散架，一切都要落个坏结局了。她哀叹道：'哦，我要是不跟着闹革命就好了！我要是安安分分守在家里暖烘烘的炉火边就好了！哦，要是——'话音未落，她就整个儿裂开了。
+“冰柜觉得浑身的骨头节都在散架，一切都要落个坏结局了。她哀叹道：‘哦，我要是不跟着闹革命就好了！我要是安安分分守在家里暖烘烘的炉火边就好了！哦，要是——’话音未落，她就整个儿裂开了。
 
-"同一天，桌上摆着茶壶的那位年轻女士说：'这讨厌的焦油皂洗衣锅我受够了。我要一把真正的茶壶，不要冒牌货。把这东西拿走！'于是管家拎起茶壶，把他狠狠摔到院子的垃圾堆上。那正是他继妹先前被摔下去的同一座垃圾堆，他这一摔，把自己和继妹最后的一点骨头也摔断了。随后他疼得苦苦地喊道：'哦，我要是不跟着闹革命就好了！哦，我要是回到那安安稳稳、热气腾腾的洗衣房里去就好了。'接着，革命里用过的那些旧火枪又被扔到他身上，把他彻底砸了个粉碎。故事到这里就讲完了。"
+“同一天，桌上摆着茶壶的那位年轻女士说：‘这讨厌的焦油皂洗衣锅我受够了。我要一把真正的茶壶，不要冒牌货。把这东西拿走！’于是管家拎起茶壶，把他狠狠摔到院子的垃圾堆上。那正是他继妹先前被摔下去的同一座垃圾堆，他这一摔，把自己和继妹最后的一点骨头也摔断了。随后他疼得苦苦地喊道：‘哦，我要是不跟着闹革命就好了！哦，我要是回到那安安稳稳、热气腾腾的洗衣房里去就好了。’接着，革命里用过的那些旧火枪又被扔到他身上，把他彻底砸了个粉碎。故事到这里就讲完了。”
 
 ===Original===
 “Yes, they were right. If only they had not joined the revolution!” Cornelli said sympathetically.
@@ -2790,13 +2792,13 @@ Cornelli in very truth had been so eager in listening to the story that with one
 “Just look at yourself!” Dino encouraged her, taking a little mirror from the wall and holding it in front of the little girl.
 
 ===Chinese===
-"是啊，他们说得对。他们要是没有去闹革命该多好！"科内莉同情地说。
+“是啊，他们说得对。他们要是没有去闹革命该多好！”科内莉同情地说。
 
-"是啊，我也说对了。"迪诺得意扬扬地喊道。"你瞧，这一下帮你忘掉那桩古怪的鼓包事，多有用处。你脑门上一条褶子也没有了，头发也全拨开了。你看上去完全变了一个人，我几乎认不得你了。"
+“是啊，我也说对了。”迪诺得意扬扬地喊道。“你瞧，这一下帮你忘掉那桩古怪的鼓包事，多有用处。你脑门上一条褶子也没有了，头发也全拨开了。你看上去完全变了一个人，我几乎认不得你了。”
 
 千真万确，科内莉听故事听得那么入神，一抬手就把垂挂着的发帘从眼睛上拨了开去。她生怕漏掉一个字，那头发着实碍她的事。听这段引人入胜的故事的当儿，她整张脸都变得明亮起来，焕然一新。
 
-"你自己瞧瞧吧！"迪诺鼓励她，从墙上取下一面小镜子，举到小姑娘面前。
+“你自己瞧瞧吧！”迪诺鼓励她，从墙上取下一面小镜子，举到小姑娘面前。
 
 
 ===Original===
@@ -2807,11 +2809,11 @@ Cornelli in very truth had been so eager in listening to the story that with one
 Cornelli shook her head. “No, you can’t prevent it from getting worse,” she said, covering her forehead with more hair. However, she took Dino’s hand as a promise to come again, for she had enjoyed her visit very much and was looking forward to repeating it.
 
 ===Chinese===
-"不，不，我才不要看呢！"她喊出声来。就在同一瞬间，她又把头发拉回来盖住了眼睛，脑门上登时起了好多褶子。
+“不，不，我才不要看呢！”她喊出声来。就在同一瞬间，她又把头发拉回来盖住了眼睛，脑门上登时起了好多褶子。
 
-"别这么激动！"迪诺说着，把镜子放了回去。"不过我找到了一个帮你的法子，高兴极了。我要天天这么办，可你得答应我，天天准来。我敢说，你会忘掉一切别的烦心事，到头来连它也忘了，就又快活起来了。"
+“别这么激动！”迪诺说着，把镜子放了回去。“不过我找到了一个帮你的法子，高兴极了。我要天天这么办，可你得答应我，天天准来。我敢说，你会忘掉一切别的烦心事，到头来连它也忘了，就又快活起来了。”
 
-科内莉摇了摇头。"不，你拦不住它越长越糟。"她说着，又抓了些头发盖住脑门。不过她还是握住迪诺的手，算是许下了再来的诺言，因为这一趟她过得非常快活，一心盼着下回还来。
+科内莉摇了摇头。“不，你拦不住它越长越糟。”她说着，又抓了些头发盖住脑门。不过她还是握住迪诺的手，算是许下了再来的诺言，因为这一趟她过得非常快活，一心盼着下回还来。
 
 ===Original===
 From that day on, Cornelli wandered over to Martha’s little house as she had always done. The old woman cried with joy when she heard the child’s merry laughter after all that time, for it had been a great grief to her to see the bright child so terribly changed. She loved to leave the children by themselves, for then they always seemed to enjoy themselves best. From time to time she heard their happy laughter; it thrilled her with joy, and she never wanted to interrupt it. She had seen how Cornelli behaved when listening to one of Dino’s stories; the little girl was as eager as if she were experiencing it all herself. In her burning zeal she would fling back her hair, her eyes would sparkle as in days gone by, and a brightly laughing face would regard the story teller. Everything else was forgotten for the time; but if something reminded Cornelli of her own life and troubles, all sunshine was suddenly gone from her face, her forehead clouded up, and the horrible sticky hair was again hanging over her eyes.
@@ -2841,9 +2843,9 @@ She ran through the garden. Under the plum tree lay the last fully ripened dark 
 
 她跑过园子。李子树底下躺着最后几颗熟透了的深金色李子。科内莉把它们拾了起来；它们确实好极了，只是那一年它们没有给过她一点儿欢喜。她把它们带在身边，摆在了玛莎的桌上。
 
-"哦，多好的黄李子！我敢说吃起来甜得像蜜。"迪诺喊道。"是你们园子里的吗？早晨太阳照上去，满树的枝条都闪着红金色的光，像一棵圣诞树。"
+“哦，多好的黄李子！我敢说吃起来甜得像蜜。”迪诺喊道。“是你们园子里的吗？早晨太阳照上去，满树的枝条都闪着红金色的光，像一棵圣诞树。”
 
-"是，就是那棵树上的。你想吃吗？"科内莉问。
+“是，就是那棵树上的。你想吃吗？”科内莉问。
 
 ===Original===
 “With pleasure. But you must eat some, too,” said Dino.
@@ -2857,15 +2859,15 @@ She ran through the garden. Under the plum tree lay the last fully ripened dark 
 “Yes, it certainly would be great to have a pear feast with you every day,” said Dino, looking admiringly at the last reddish plum before he ate it. “It is easy enough for you, Cornelli. You can stay right here under the pear tree, but I have to go away. I’ll have to spend my time behind the school house walls, regretting all that I have lost.”
 
 ===Chinese===
-"太乐意了。不过你也得吃几个。"迪诺说。
+“太乐意了。不过你也得吃几个。”迪诺说。
 
-"不，我不想吃。"科内莉回答。"你只管尝尝好不好。你要是不喜欢，就搁下，或者给鸟儿们。"
+“不，我不想吃。”科内莉回答。“你只管尝尝好不好。你要是不喜欢，就搁下，或者给鸟儿们。”
 
-"哦，天下再没有比这金李子更甜更美的味道了！"迪诺喊道，一边慢慢地一颗接一颗吃起来。
+“哦，天下再没有比这金李子更甜更美的味道了！”迪诺喊道，一边慢慢地一颗接一颗吃起来。
 
-"多可惜！我要是早知道你这么爱吃就好了；你真该告诉我的。"科内莉说。"树上一个也不剩了，这些是草地上躺着的最后几颗。不过很快我们就有多汁的好梨了——那味道美极了，我觉得比李子还要好——到时候我天天给你带一些来。"
+“多可惜！我要是早知道你这么爱吃就好了；你真该告诉我的。”科内莉说。“树上一个也不剩了，这些是草地上躺着的最后几颗。不过很快我们就有多汁的好梨了——那味道美极了，我觉得比李子还要好——到时候我天天给你带一些来。”
 
-"是啊，要是能天天跟你一起办梨子宴，那可真美。"迪诺说，吃最后那颗微红的李子之前，恋恋不舍地端详了它一番。"你多自在呀，科内莉。你可以就待在这梨树底下，我却得走了。我只得把光阴消磨在学校的院墙后头，懊悔着我失去的一切。"
+“是啊，要是能天天跟你一起办梨子宴，那可真美。”迪诺说，吃最后那颗微红的李子之前，恋恋不舍地端详了它一番。“你多自在呀，科内莉。你可以就待在这梨树底下，我却得走了。我只得把光阴消磨在学校的院墙后头，懊悔着我失去的一切。”
 
 ===Original===
 “But you are not going away,” said Cornelli with dismay.
@@ -2877,13 +2879,13 @@ It had never occurred to her that this happy companionship could ever end.
 “Yes, and when you go, everything is over,” said Cornelli, speaking as if Dino were her enemy. Her eyes glowed at him from under her hair and she seemed to be accusing him of some bitter wrong. She now turned away, as if to say: Now I do not want to hear of anything more. But Dino understood her sudden anger.
 
 ===Chinese===
-"可你不是要走吧。"科内莉惶惶地说。
+“可你不是要走吧。”科内莉惶惶地说。
 
 她从来没有想到过，这样快活的相伴竟会有尽头。
 
-"是的，我非走不可。要是能由着我，我愿意在这儿同我们的好朋友玛莎多待好久好久。除了我母亲，她比我认识的任何人都好，她把我当一条蚕似的呵护着。"
+“是的，我非走不可。要是能由着我，我愿意在这儿同我们的好朋友玛莎多待好久好久。除了我母亲，她比我认识的任何人都好，她把我当一条蚕似的呵护着。”
 
-"是啊，你一走，什么都完了。"科内莉说，那口气仿佛迪诺是她的仇人。她的眼睛从头发底下瞪着他，像是在控诉他一桩狠心的亏负。说完她扭过脸去，仿佛在说：这下我什么都不要再听了。可迪诺懂得她这突如其来的怒气。
+“是啊，你一走，什么都完了。”科内莉说，那口气仿佛迪诺是她的仇人。她的眼睛从头发底下瞪着他，像是在控诉他一桩狠心的亏负。说完她扭过脸去，仿佛在说：这下我什么都不要再听了。可迪诺懂得她这突如其来的怒气。
 
 ===Original===
 “No, Cornelli,” he said soothingly, “just the opposite will happen. It is not over at all, because it has only just begun. I have planned with Martha today that I shall come again next summer and the summer after and every year after that, till we are both old and gray.”
@@ -2895,13 +2897,13 @@ But Cornelli only saw the immediate future before her and what was going to happ
 “No, I won’t do that,” said Dino quietly. “I won’t forget you once, least of all a hundred times. I’ll prove it to you, Cornelli. Let us still have a good time together and enjoy the four remaining days that I can stay here. Let us look forward, also, to the time when I shall come again. Just think how much the kid will have grown by then! We shall be able to drive together. I’ll be the coachman and you’ll be the lady in the carriage. That will be splendid!”
 
 ===Chinese===
-"不，科内莉。"他宽慰她说，"事情恰恰会反过来。根本不是完了，因为它才刚刚开始。我今天已经同玛莎商量好了，明年夏天我再来，后年也来，往后年年都来，一直来到咱们俩都白了头。"
+“不，科内莉。”他宽慰她说，“事情恰恰会反过来。根本不是完了，因为它才刚刚开始。我今天已经同玛莎商量好了，明年夏天我再来，后年也来，往后年年都来，一直来到咱们俩都白了头。”
 
 可是科内莉眼前只看得见近处的将来，只看得见眼下就要发生的事；她望不了那么远。
 
-"是啊，可是离明年那么久，你准会把我忘上一百回。"她气恼地说，像是在数落她的同伴。
+“是啊，可是离明年那么久，你准会把我忘上一百回。”她气恼地说，像是在数落她的同伴。
 
-"不，我不会的。"迪诺平静地说。"我连一回也不会忘了你，更别说一百回了。我会向你证明的，科内莉。让我们再痛痛快快地一起过好日子，把我还能待在这儿的四天享受个够。也让我们盼一盼我再来的日子。想想看，到那时小山羊羔该长多大了！我们就能一起驾车出去了。我来当车夫，你当车上的夫人。那才叫美呢！"
+“不，我不会的。”迪诺平静地说。“我连一回也不会忘了你，更别说一百回了。我会向你证明的，科内莉。让我们再痛痛快快地一起过好日子，把我还能待在这儿的四天享受个够。也让我们盼一盼我再来的日子。想想看，到那时小山羊羔该长多大了！我们就能一起驾车出去了。我来当车夫，你当车上的夫人。那才叫美呢！”
 
 ===Original===
 But Cornelli could no longer be really gay. She always saw the moment before her when Dino had to say goodbye, and when all their fun would be over. The morning really came fast enough when she had to take leave of him in Martha’s cottage. After Dino had driven away, Cornelli buried her head in her arms and cried piteously. Martha, too, was heavy of heart, and sat beside her, crying quietly.
@@ -2913,9 +2915,9 @@ That same evening when dinner was done and Cornelli got up from table to leave t
 ===Chinese===
 可是科内莉再也真正快活不起来了。她眼前总浮现着迪诺非道别不可的那一刻，浮现着他们所有的欢乐到头的情景。那个早晨果然转眼就到了，她不得不在玛莎的小屋里同他话别。迪诺驱车走后，科内莉把头埋进臂弯里，哭得好不伤心。玛莎的心也沉甸甸的，坐在她身旁，悄悄地抹着泪。
 
-当天晚上，晚饭吃罢，科内莉起身离席要出屋去，表妹说道："你今天一句话都没有说，科内莉。你不但没有见好，反倒更糟了！难道该让你父亲回家来时看到的你，比他走的时候还要糟吗？"
+当天晚上，晚饭吃罢，科内莉起身离席要出屋去，表姐说道：“你今天一句话都没有说，科内莉。你不但没有见好，反倒更糟了！难道该让你父亲回家来时看到的你，比他走的时候还要糟吗？”
 
-"晚安。"科内莉声音沙哑地说，头也不抬地出了屋。
+“晚安。”科内莉声音沙哑地说，头也不抬地出了屋。
 
 ===Original===
 “There is nothing to be done with her; you can see it for yourself, Betty. You have thought that we could still produce a change for the better,” said Miss Dorner, after Cornelli had shut the door behind her. “What have we accomplished with our best efforts? We have tried hard enough for her father’s sake. How terrible it will be for him to live alone with her again! Instead of cheering his lonely life, she will only cause him worry and trouble. And what a sight she is! Have you ever seen an obstinacy equal to hers in all your life?”
@@ -2925,11 +2927,11 @@ That same evening when dinner was done and Cornelli got up from table to leave t
 “I do not believe so, for nothing seems to help,” Miss Dorner concluded. “My cousin himself, when he comes back, shall decide what to do with her. But I know that one thing is certain: whatever will be done, she will never be a joy to her father.”
 
 ===Chinese===
-"拿她是一点办法也没有了；你自己也看得出来，贝蒂（Betty）。你原还想着，我们总能让她往好里变一变。"等科内莉随手关上身后的门，多尔纳小姐说道。"我们尽了最大的努力，又落着什么了呢？为了她父亲的缘故，我们费的心思够多了。往后再独自同她一起过日子，对他该多可怕啊！她非但不能给他孤单的日子添些快活，只会给他带来忧愁和烦恼。再说她如今是副什么模样！你这辈子见过像她这样犟的性子吗？"
+“拿她是一点办法也没有了；你自己也看得出来，贝蒂（Betty）。你原还想着，我们总能让她往好里变一变。”等科内莉随手关上身后的门，多尔纳小姐说道。“我们尽了最大的努力，又落着什么了呢？为了她父亲的缘故，我们费的心思够多了。往后再独自同她一起过日子，对他该多可怕啊！她非但不能给他孤单的日子添些快活，只会给他带来忧愁和烦恼。再说她如今是副什么模样！你这辈子见过像她这样犟的性子吗？”
 
-"没有，从来没有。"那位朋友回答。"我们说过的那些开导的话，落在她身上竟好像全起了反作用。每逢我们说她那模样有多吓人，那毁人容貌的发帘就好像变得更厉害了。我很想知道，拿什么才能治得了她那股倔强。也许狠狠地严厉管教行得通，或者把科内莉同别的孩子放到一块儿；别的孩子笑话笑话她，兴许就把她治好了。"
+“没有，从来没有。”那位朋友回答。“我们说过的那些开导的话，落在她身上竟好像全起了反作用。每逢我们说她那模样有多吓人，那毁人容貌的发帘就好像变得更厉害了。我很想知道，拿什么才能治得了她那股倔强。也许狠狠地严厉管教行得通，或者把科内莉同别的孩子放到一块儿；别的孩子笑话笑话她，兴许就把她治好了。”
 
-"我不信，因为看起来什么都无济于事。"多尔纳小姐下了断语。"等我表兄回来，就让他自己决定怎么处置她吧。不过我知道，有一件事是注定的：不管怎么做，她永远成不了她父亲的欢喜。"
+“我不信，因为看起来什么都无济于事。”多尔纳小姐下了断语。“等我表兄回来，就让他自己决定怎么处置她吧。不过我知道，有一件事是注定的：不管怎么做，她永远成不了她父亲的欢喜。”
 
 ## VII / 七
 
@@ -2999,7 +3001,7 @@ The Director’s thoughts, however, were so troubled that even the festive meal 
 ===Chinese===
 “这些事我们回头再细细谈吧，弗雷德里克。”表姐说。“先让我们欢欢喜喜地庆贺你归来的好时辰，把一切烦心的事都撇得远远的。”说着，多尔纳小姐便领着她的表兄朝饭厅走去，饭厅里的桌子已经按节庆的样式摆设停当，摆满了埃丝特知道的主人心爱的各色好菜。
 
-然而院长的心事太重了，连这顿节庆的饭也驱不散。端上来的菜他几乎没有动，因为他的目光怎么也离不开他唯一的孩子。她垂着头坐在他面前，只是偶尔怯怯地抬头看他一眼。这顿饭吃得没什么喜庆的气氛。看得出，赫尔穆特先生连说出的那几句话，也是勉强挤出来的。他的心思在别处，而且是些十分烦乱的心思。他一能脱身便离了席，匆匆走了出去。
+然而厂长的心事太重了，连这顿节庆的饭也驱不散。端上来的菜他几乎没有动，因为他的目光怎么也离不开他唯一的孩子。她垂着头坐在他面前，只是偶尔怯怯地抬头看他一眼。这顿饭吃得没什么喜庆的气氛。看得出，赫尔穆特先生连说出的那几句话，也是勉强挤出来的。他的心思在别处，而且是些十分烦乱的心思。他一能脱身便离了席，匆匆走了出去。
 
 “他到厂里去了。”多尔纳小姐对她的朋友说，眼睛跟着他望出去。父亲一走，科内莉也随即离开了房间。“我看这件事让他心里翻腾得比我预想的还厉害。他总得把这一腔激动发散一下，但愿到那边见见工人们，能帮他把这番印象排解开。但愿他在那儿听到许多新的、叫人高兴的事——活计繁多，生意兴隆。为了这样一个孩子，他还得没完没了地操劳下去，这对他真不容易，你说是不是？可是没法子呀。”
 
@@ -3013,9 +3015,9 @@ After a while the Director came back again. He did not look much soothed or plea
 “What have we not said against this terrible disfigurement! And all for nothing! The more we said, the more Cornelli would pull her hair into her eyes. So I gave it up, for I saw that only physical punishment would help in such a case and I wanted to leave that to you; I did not come into your house for that. I do not even dare to decide if that would help. I have really never in all my life seen such a stubborn child. I shall certainly admire anybody who can bring her to rights.”
 
 ===Chinese===
-过了一会儿，院长又回来了。他刚听到的那些事情，并没能让他平静多少，也没能让他露出多少喜色。两位女士便又坐下来，陪他喝一杯咖啡。
+过了一会儿，厂长又回来了。他刚听到的那些事情，并没能让他平静多少，也没能让他露出多少喜色。两位女士便又坐下来，陪他喝一杯咖啡。
 
-“他们那边把我的许多事都搅坏了。”院长说着，在她们身旁坐下。“哪怕要损失不小，我也担得起；可科内莉变成这副样子，我实在受不了。你瞧她那模样多吓人，人变得又闷又呆。我回来，她没有露出一丝一毫的高兴，从那以后连一句话也没说过。她几乎连看都不看我一眼，只是坐在那儿，仿佛她活在世上本身就是一场不幸——我受不了。这孩子到底出什么事了？”赫尔穆特先生激动得跳起身来，在屋里来回踱步。
+“他们那边把我的许多事都搅坏了。”厂长说着，在她们身旁坐下。“哪怕要损失不小，我也担得起；可科内莉变成这副样子，我实在受不了。你瞧她那模样多吓人，人变得又闷又呆。我回来，她没有露出一丝一毫的高兴，从那以后连一句话也没说过。她几乎连看都不看我一眼，只是坐在那儿，仿佛她活在世上本身就是一场不幸——我受不了。这孩子到底出什么事了？”赫尔穆特先生激动得跳起身来，在屋里来回踱步。
 
 “孩子没出什么事；至少，我们没听说出过什么事，是不是，贝蒂？”多尔纳小姐说。“我们俩都试着教她懂规矩，因为我们发现她缺这份教养缺得厉害。我们这样做，多半是为了你。尽管说出来叫我难过，弗雷德里克，我还是得告诉你：这孩子的性子犟得吓人，简直拿她毫无办法。我们越是同那性子较劲、想把她引上正路，事情就越糟，她就越是认死理，非照自己的性子来不可。
 
@@ -3031,7 +3033,7 @@ The director had marched up and down the room with restless steps. Now he sudden
 “Do you think that this might help Cornelli?” asked the father doubtfully. “Cornelli is not used to being rubbed against and laughed at.”
 
 ===Chinese===
-院长迈着纷乱的步子在屋里走来走去，这时突然站住了。
+厂长迈着纷乱的步子在屋里走来走去，这时突然站住了。
 
 “可是老天爷哪！”他喊道，“一个十岁的孩子，总一定有办法帮的吧。难道除了责打，就没有别的法子教养她这样一个小生命了吗？这念头多可憎！我不肯相信这种事！你们就不能给我出个主意吗？我该怎么办才好？女士们总该懂得怎么教育小女孩吧。反正得马上想办法，一天也拖不得。都怪我疏忽，怪我把她搁在不合适的人手里搁得太久了。唉，我的科内莉亚要是能看见她的孩子，她会说什么呢？”赫尔穆特先生一屁股跌坐在椅子里，双手捂住了脸。
 
@@ -3071,7 +3073,7 @@ Two days later the carriage stood before the door. Both ladies stepped in and Mi
 
 这个回答大出表姐的意料。“你也太过分了，弗雷德里克。”她生气地说。“一个大男人，怎么能为这么一个孩子，把一切都牺牲掉，把自己全部的想法都改个遍呢？”
 
-“你好像忘了，她是我和我的科内莉亚唯一的孩子。”院长回答。“不过这事我们不再谈了，反正我们谁也说不通谁。我感激你们的好意，不愿到最后还惹你们生气。”
+“你好像忘了，她是我和我的科内莉亚唯一的孩子。”厂长回答。“不过这事我们不再谈了，反正我们谁也说不通谁。我感激你们的好意，不愿到最后还惹你们生气。”
 
 两天以后，马车停在了门前。两位女士上了车，米娜跟着也上了车。米娜素来最会讨两位女士的欢心，她们便要带她进城，因为她一心想进城去当使女，好摆脱乡下人。两位女士中有一位要收她做贴身女仆，只是究竟跟着哪一位，还没有说定。
 
@@ -3087,7 +3089,7 @@ Mina blushed a deep scarlet and Miss Dorner, full of astonishment, looked at her
 “Go ahead, Matthew,” Miss Dorner ordered excitedly. She did not desire a further explanation.
 
 ===Chinese===
-米娜无缘无故就要离开一户好人家，埃丝特为此气愤得了不得。自从在院长家里当家以来，埃丝特一向把这户人家的体面当作自家的体面。这会儿她满腔怨愤，站在主人身后——主人正握手作最后的道别。
+米娜无缘无故就要离开一户好人家，埃丝特为此气愤得了不得。自从在厂长家里当家以来，埃丝特一向把这户人家的体面当作自家的体面。这会儿她满腔怨愤，站在主人身后——主人正握手作最后的道别。
 
 米娜小姐却朝另一边望去，科内莉正站在那里：“你连手也不肯伸给我一下吗？这可不大友好啊。你这人就是这个样子。”她低声对孩子说。
 
@@ -3167,7 +3169,7 @@ The master of the house had tried to speak harshly, but he did not quite succeed
 He saw that Cornelli was trembling all over from fear and excitement. “I cannot endure this,” he said to himself, and seizing his hat ran out of the house.
 
 ===Chinese===
-埃丝特迎上前来：“哦，您回来了就好，院长。”她激动地说。“我刚才上楼到科内莉那儿去，她正在哭呢。我想让她尝尝那小李子糕，她平素顶喜欢吃的，可这可怜的孩子只是一个劲儿地尖声喊：‘哦，把我留在这儿吧，把我留在这儿吧！’哦，赫尔穆特先生，万一科内莉病倒了、死了，可怎么办呢？”
+埃丝特迎上前来：“哦，您回来了就好，厂长。”她激动地说。“我刚才上楼到科内莉那儿去，她正在哭呢。我想让她尝尝那小李子糕，她平素顶喜欢吃的，可这可怜的孩子只是一个劲儿地尖声喊：‘哦，把我留在这儿吧，把我留在这儿吧！’哦，赫尔穆特先生，万一科内莉病倒了、死了，可怎么办呢？”
 
 “胡说，埃丝特。”他答道，“孩子是不会犟死的。”
 
@@ -3191,7 +3193,7 @@ Martha was sitting in her peaceful little chamber, busy with her mending and thi
 
 “哦，玛莎，我不知道该怎么办才好。”他心烦意乱地对她说。“你一定得帮帮我。你认识我的妻子，也认识我的孩子、疼爱她；再说，孩子也依恋你。告诉我，她到底是怎么了。她是从什么时候起犟得这么吓人的？这孩子生来就这样，还是近来才越变越犟的？我不在家这阵子她变成了这样，你留意到了吗？”
 
-“科内莉并没有什么大不了的毛病，赫尔穆特先生。科内莉不是个心眼儿坏的孩子，这一点我拿得准。不过，您不坐下歇歇吗，院长？”玛莎打断了自己的话，把椅子一会儿摆到这儿、一会儿摆到那儿，好让客人坐——客人正激动地跑来跑去。可他不肯坐，他心里乱糟糟的，根本安坐不下来。
+“科内莉并没有什么大不了的毛病，赫尔穆特先生。科内莉不是个心眼儿坏的孩子，这一点我拿得准。不过，您不坐下歇歇吗，厂长？”玛莎打断了自己的话，把椅子一会儿摆到这儿、一会儿摆到那儿，好让客人坐——客人正激动地跑来跑去。可他不肯坐，他心里乱糟糟的，根本安坐不下来。
 
 “对孩子来说，这变化实在是来得太急太陡了，样样事情一下子全变了样，她实在吃不消。”玛莎说。“就是大一点的孩子，处在这种境地也会变得怯生生的，何况科内莉还这么小。一株小小的苗木，一下子被折腾得太狠、太突然，是吃不消的；它得有时间慢慢生长，苗木越是好，越要细心照料才是。”
 
@@ -3223,13 +3225,13 @@ After these words Mr. Hellmut went away.
 “Oh, the good kind Director!” said Martha, following him with her eyes. “What help can old, stupid Martha be to him, I wonder. But I shall certainly do whatever I can.”
 
 ===Chinese===
-“哦，院长，您要是能让科内莉在家里再待上一小段时间，让她定一定心，那该多好。”玛莎谦卑地说。“科内莉近来经受的新事变故太多太多了，让她安安静静在家待上一阵，对她只有好处。这期间，您可以让她慢慢习惯离家这个念头，免得它把她吓得那么厉害。我也答应尽力去做，赫尔穆特先生。我会同她讲那学校的种种好处，讲她在那儿可能遇上的那些好孩子。”
+“哦，厂长，您要是能让科内莉在家里再待上一小段时间，让她定一定心，那该多好。”玛莎谦卑地说。“科内莉近来经受的新事变故太多太多了，让她安安静静在家待上一阵，对她只有好处。这期间，您可以让她慢慢习惯离家这个念头，免得它把她吓得那么厉害。我也答应尽力去做，赫尔穆特先生。我会同她讲那学校的种种好处，讲她在那儿可能遇上的那些好孩子。”
 
 “这是个好主意，玛莎。”赫尔穆特先生说，语气平静了些。“请务必尽你的一切力量，让这个主意在孩子心里变得又可亲又可爱。别忘了，玛莎，你是我唯一的帮手了。”
 
 说完这话，赫尔穆特先生便走了。
 
-“哦，这位好心肠的院长！”玛莎说着，目送他远去。“老玛莎这么个又老又笨的人，能帮得上他什么呢。可我一定尽力去做，能做多少是多少。”
+“哦，这位好心肠的厂长！”玛莎说着，目送他远去。“老玛莎这么个又老又笨的人，能帮得上他什么呢。可我一定尽力去做，能做多少是多少。”
 
 ===Original===
 Arrived at home, Mr. Hellmut went straight up to Cornelli’s room. She was still kneeling at her bed in the same attitude, and still crying bitterly.
@@ -3281,7 +3283,7 @@ At last Cornelli was running again. She flew quickly up the little stairs and in
 
 “玛莎，我要是也这样祈祷，就能留在这儿吗？上帝会马上帮我吗？”科内莉急切地问。
 
-“会的，他一定会帮你，按他知道的对最好的方式帮你，科内莉。要是离家对你有好处，你又向天父求助，他就会祝福你离家在外的生活，让它不像你担心的那么难。你若向他祈祷，就会得到一个坚定的保证：没有什么事能难倒你，因为你做的一切都有他相助。上帝一定会把样样事情安排得那样有智慧，叫福气到头来落到你身上。”
+“会的，他一定会帮你，按他知道的对你最好的方式帮你，科内莉。要是离家对你有好处，你又向天父求助，他就会祝福你离家在外的生活，让它不像你担心的那么难。你若向他祈祷，就会得到一个坚定的保证：没有什么事能难倒你，因为你做的一切都有他相助。上帝一定会把样样事情安排得那样有智慧，叫福气到头来落到你身上。”
 
 “到头来，你还是不得不把你的孩子交给他了吗？”科内莉想知道。
 
@@ -3355,7 +3357,7 @@ When Cornelli was folding up the letter again, her father said: “Can I read it
 ===Chinese===
 亲爱的科内莉：
 
-你猜怎么着！我病了，只好躺在床上。医生不许我读书写字，所以这封信会很短。生病真是没意思透了，因为两个姐姐整天都在学校里。妈妈总有一大堆事要照料，穆克斯又还是个顶不顶用的小家伙。你能不能到这儿来看望我一下？我真想见你，也想听你讲讲伊勒溪的一切。你可以给我讲讲好心的老玛莎——我爱她几乎跟爱外婆一样——讲讲你的小山羊和马修，讲讲马儿和别的一切，尤其讲讲你自己。同你在一起我总是过得那么快活，你要是来看我，我会高兴得不得了的。请千万千万早点儿来！你忠实的朋友，
+你猜怎么着！我病了，只好躺在床上。医生不许我读书写字，所以这封信会很短。生病真是没意思透了，因为我的姐姐和妹妹整天都在学校里。妈妈总有一大堆事要照料，穆克斯又还是个顶不顶用的小家伙。你能不能到这儿来看望我一下？我真想见你，也想听你讲讲伊勒溪的一切。你可以给我讲讲好心的老玛莎——我爱她几乎跟爱外婆一样——讲讲你的小山羊和马修，讲讲马儿和别的一切，尤其讲讲你自己。同你在一起我总是过得那么快活，你要是来看我，我会高兴得不得了的。请千万千万早点儿来！你忠实的朋友，
 
 迪诺。
 
@@ -3391,7 +3393,7 @@ Soon afterwards he entered Martha’s little house.
 ===Chinese===
 “你可真怪，科内莉！”他终于说道。“如今你忽然要去一户陌生人家做客了。你只认识这个男孩，就毫不迟疑，甚至不害臊以你现在这副模样去见人。”
 
-“迪诺很了解我，知道我会只去看望他一个人。他会替我把一切安排好，我就用不着见他的母亲和姐姐们了。他什么都知道。”科内莉这样解释。
+“迪诺很了解我，知道我会只去看望他一个人。他会替我把一切安排好，我就用不着见他的母亲和姐妹们了。他什么都知道。”科内莉这样解释。
 
 “这简直毫无道理。”父亲简慢地说，收拾起他的报纸文件走了出去。
 
@@ -3409,7 +3411,7 @@ This question made Martha fairly overflow with praises of the boy. She told Mr.�
 ===Chinese===
 “我又来了。不知道你这回要说我些什么？”他冲着这位惊讶的老太太喊道。“这儿有一封带着邀请的信，是今天寄给科内莉的。写信的是一个在你这儿住过的男孩。他是谁？他的父母是什么人？”
 
-这一问，玛莎把那男孩夸得简直收不住了。她告诉赫尔穆特先生，她从没见过哪个男孩对寻常百姓这样有礼貌、这样和气；他教养极好，举止最文雅可亲，学问又好，可同时又那么朴实，孩子气地依恋着又老又平常的玛莎。像他母亲写给儿子的那样的信，她从来没有读到过，那么美，那么深情，那么使人心境向上。他总是把信念给她听，每一回她都激动得非掉眼泪不可。男孩穿的那些亚麻衫裤也漂亮极了，她从前见都没见过，而那全是他两个姐姐的手艺。
+这一问，玛莎把那男孩夸得简直收不住了。她告诉赫尔穆特先生，她从没见过哪个男孩对寻常百姓这样有礼貌、这样和气；他教养极好，举止最文雅可亲，学问又好，可同时又那么朴实，孩子气地依恋着又老又平常的玛莎。像他母亲写给儿子的那样的信，她从来没有读到过，那么美，那么深情，那么使人心境向上。他总是把信念给她听，每一回她都激动得非掉眼泪不可。男孩穿的那些亚麻衫裤也漂亮极了，她从前见都没见过，而那全是他两个姐妹的手艺。
 
 “玛莎，”厂长终于打断了她，“照你这么说，我女儿哪怕只在这样的人家过上一天，也是天大的福气。”
 
@@ -3445,7 +3447,7 @@ So they came to town much sooner than Cornelli had ever thought possible. The ca
 ===Chinese===
 第二天一早，那两匹毛色油亮的棕色马儿便小跑着下了山谷。它们得足足跑上四个钟头，可这对它们似乎纯属乐事；跑得越久，它们的劲头好像越足，马修只得一路拦着，不让它们撒开蹄子飞奔。
 
-科内莉坐在自己那个角落里盘算：到了地方，怎么跟女仆说，她只想看望迪诺一个人，要人直接领她去他的房间。她还打算嘱咐迪诺，别去叫他的姐姐们和他的母亲，因为她只想单独见他。她要痛痛快快陪迪诺待上一大阵，然后趁人不注意悄悄溜走。她心里还盘旋着要讲给朋友听的一切。头一件，她得告诉他，当初到底是谁站在了沙发上，那个谜总算水落石出了。这桩深深的伤心事她背负了那么久，早已一五一十全告诉他了。
+科内莉坐在自己那个角落里盘算：到了地方，怎么跟女仆说，她只想看望迪诺一个人，要人直接领她去他的房间。她还打算嘱咐迪诺，别去叫他的姐妹们和他的母亲，因为她只想单独见他。她要痛痛快快陪迪诺待上一大阵，然后趁人不注意悄悄溜走。她心里还盘旋着要讲给朋友听的一切。头一件，她得告诉他，当初到底是谁站在了沙发上，那个谜总算水落石出了。这桩深深的伤心事她背负了那么久，早已一五一十全告诉他了。
 
 就这样，他们来到城里，比科内莉从前所能想到的快得多。马车已经停在她父亲常住的那家旅馆门前，科内莉跳下车来。
 
@@ -3465,7 +3467,7 @@ As Dino had written his exact address in his letter and the Director knew his wa
 
 科内莉很遗憾不能独自出发，因为那原是她的打算。这下一切全变了样。
 
-迪诺在信里写明了详细地址，厂长对城里的路又极熟，父女俩便从一条街很快穿到另一条街，最后来到一条狭窄的小巷。他们要找的房子就在这里。等终于爬完四级高台阶，厂长站上了最高一级窄窄的踏步，那扇门就占去了站脚地方的一半。
+迪诺在信里写明了详细地址，厂长对城里的路又极熟，父女俩便从一条街很快穿到另一条街，最后来到一条狭窄的小巷。他们要找的房子就在这里。等终于爬完四段高楼梯，厂长站上了最高一级窄窄的踏步，那扇门就占去了站脚地方的一半。
 
 “要是住在这里的人跟这住处一个模样，我们八成在这儿待不长。”他说着，满腹狐疑地打量这处别扭的入口。
 
@@ -3661,7 +3663,7 @@ That Agnes, as well as the proud-looking Nika, had a secret sorrow made Cornelli
 ===Chinese===
 “亲爱的孩子，我几乎还没同你说上话呢。”她握着科内莉的手说。“不过我想，先让你和迪诺安安静静待上一小会儿。你们准有好多事要谈，谈谈你们在伊勒溪的经历和朋友。迪诺盼你盼了那么久。现在请来吃午饭吧。饭后迪诺得睡上一小觉，之后你要是愿意，可以再回到他身边去。”
 
-对科内莉来说，难挨的一刻到了。她原暗暗指望能同迪诺单独待上一整天，谁也不来注意她。现在却要同迪诺的母亲和姐姐们同桌吃饭了。好在穆克斯是她的安慰，他看上去那么亲热、那么友好。她已经立刻痛切地感觉到，同这些可爱的孩子一比，自己的模样多么异样、多么可怕。方才站在那么俊俏的妮卡跟前时，她就笃定，这位姐姐看见她心里必定满心厌恶，哪怕不流露出来。穆克斯一眼就看出她的怪相，还点破过。而如今阿格妮丝也要在场了。
+对科内莉来说，难挨的一刻到了。她原暗暗指望能同迪诺单独待上一整天，谁也不来注意她。现在却要同迪诺的母亲和姐妹们同桌吃饭了。好在穆克斯是她的安慰，他看上去那么亲热、那么友好。她已经立刻痛切地感觉到，同这些可爱的孩子一比，自己的模样多么异样、多么可怕。方才站在那么俊俏的妮卡跟前时，她就笃定，这位姐姐看见她心里必定满心厌恶，哪怕不流露出来。穆克斯一眼就看出她的怪相，还点破过。而如今阿格妮丝也要在场了。
 
 阿格妮丝同那位满面高傲的妮卡一样，也有一桩隐秘的伤心事——这让科内莉觉得她们之间仿佛有了一条纽带。这给了她一点勇气，去跟随正等在门口的迪诺的母亲。科内莉进屋时，阿格妮丝正满怀期待地站在屋子中央。她迎上前来，握了握客人的手。
 
@@ -3821,7 +3823,7 @@ Dino had to laugh a little.
 Cornelli did not say another word, but Dino noticed that she kept on thinking just the same. After a while the mother came to announce that it was time for Dino’s rest. The prospect of seeing each other again on the following day was a great consolation to them both.
 
 ===Chinese===
-“哦，是啊，迪诺，我愿意同你和穆克斯待在一起。”她向他保证。“你母亲对我也那么好。可是我怕你那两个姐姐。我总忍不住想可怜的小笨脑瓜特丽娜，她事事都做错，又不知道怎么才能不做错；你们大家为这个都瞧不起她，可她自己也没有办法。做个笨脑瓜是什么滋味，我知道。”
+“哦，是啊，迪诺，我愿意同你和穆克斯待在一起。”她向他保证。“你母亲对我也那么好。可是我怕你那两个姐妹。我总忍不住想可怜的小笨脑瓜特丽娜，她事事都做错，又不知道怎么才能不做错；你们大家为这个都瞧不起她，可她自己也没有办法。做个笨脑瓜是什么滋味，我知道。”
 
 迪诺忍不住笑了。
 
@@ -4083,21 +4085,21 @@ The snow’s on the meadow,
 
 ===Chinese===
 草地上积满了雪，
-					
 
-					四下里全是雪，
-					
 
-					雪花堆成一堆堆，
-					
+四下里全是雪，
 
-					盖满了大地。
-					
 
-					好哇，哦好哇！
-					
+雪花堆成一堆堆，
 
-					盖满了大地。
+
+盖满了大地。
+
+
+好哇，哦好哇！
+
+
+盖满了大地。
 
 ===Original===
 Oh cuckoo from the woods,
@@ -4119,21 +4121,21 @@ Oh cuckoo from the woods,
 
 ===Chinese===
 哦，树林里的杜鹃，
-					
 
-					哦，明媚的花儿，
-					
 
-					哦，最慈爱的太阳，
-					
+哦，明媚的花儿，
 
-					快来赐给我们欢畅！
-					
 
-					好哇，哦好哇！
-					
+哦，最慈爱的太阳，
 
-					快来赐给我们欢畅！
+
+快来赐给我们欢畅！
+
+
+好哇，哦好哇！
+
+
+快来赐给我们欢畅！
 
 ===Original===
 When the swallow comes back
@@ -4155,21 +4157,21 @@ When the swallow comes back
 
 ===Chinese===
 燕子飞回来的时候，
-					
 
-					雀鸟都齐声歌唱，
-					
 
-					我又唱歌又跳舞，
-					
+雀鸟都齐声歌唱，
 
-					欢欢喜喜迎接春光。
-					
 
-					好哇，哦好哇！
-					
+我又唱歌又跳舞，
 
-					欢欢喜喜迎接春光。
+
+欢欢喜喜迎接春光。
+
+
+好哇，哦好哇！
+
+
+欢欢喜喜迎接春光。
 
 ===Original===
 Suddenly the door flew open and Agnes burst into the room.
@@ -4373,7 +4375,7 @@ Nika also glanced up at her. “You are a different child, Cornelli, and I do no
 
 “哎呀科内莉！你变样了！”阿格妮丝喊道。“让我好好看看你。挪出点儿地方来，穆克斯！不，我都认不出你了。幸亏这么做了，现在看着你真叫人高兴。”
 
-“是您妈妈弄的。”科内莉慌乱地解释，因为面对这一片欢腾，她整个人都懵了。
+“是你妈妈弄的。”科内莉慌乱地解释，因为面对这一片欢腾，她整个人都懵了。
 
 妮卡也抬眼看了看她。“你简直是换了个人，科内莉，我真不明白，你怎么会变成先前那副模样的。”
 
@@ -4562,7 +4564,7 @@ In the middle of winter Mr. Hellmut wrote to Mrs. Halm to inform her that he w
 ===Chinese===
 冬天来了。住在顶楼上的这一家人，白天里塞满了那么多按部就班的活计，以致每到夜晚来临，总要迎来一片响亮的惋惜和抱怨。一天过完了，计划的事再没工夫做，他们总觉得可惜。阿格妮丝尤其恼火，一到了那个可恨的睡觉时分——它总是把一切都搅散——她就厌恶得简直要喷出火来。
 
-"我们把生命的一半都睡掉了。"她愤愤地嚷过好几回。"妈妈，我真盼着你能让我们唱个通宵。"她说。"要是我们真能痛痛快快沉到音乐里去一阵子，而不是每逢来了唱歌的兴致就被半路拦住，那第二天干起别的活计来只会更来劲。"可是孩子们的妈妈不赞成阿格妮丝的主张，夜里照旧只许用来睡觉。
+“我们把生命的一半都睡掉了。”她愤愤地嚷过好几回。“妈妈，我真盼着你能让我们唱个通宵。”她说。“要是我们真能痛痛快快沉到音乐里去一阵子，而不是每逢来了唱歌的兴致就被半路拦住，那第二天干起别的活计来只会更来劲。”可是孩子们的妈妈不赞成阿格妮丝的主张，夜里照旧只许用来睡觉。
 
 科内莉的歌声让阿格妮丝越来越欢喜。科内莉唱起什么来都像小鸟一样轻盈自在，嗓音又是那么清亮圆润，人人都听得心里舒服。全学校再没有一副嗓子，像科内莉的这样又稳又饱满。连老师也这么说，上唱歌课时，他把她安排在自己正前方，因为她是合唱队最好的领唱。
 
@@ -4604,9 +4606,9 @@ A great many kisses,
 
 吻你许许多多，
 
-					你的女儿，
+你的女儿，
 
-					**科内莉**。
+**科内莉**。
 
 ===Original===
 Cornelli did not get an answer from her father for three weeks. He wrote to her that his journey had been lengthened beyond his expectation. He also said how glad he was that his daughter had suddenly realized what a beautiful home she had, but that he disapproved entirely of her leaving her school abruptly. He told her to stay in town till the summer holidays, for he was obliged himself to stay away till then. He gave her permission to invite for the holidays all the family who had been so good to her, for he and Cornelli, too, had much reason to be grateful to Mrs. Halm. There was plenty of room for all of them in the house, and he would like to have them with him all summer long.
@@ -4636,9 +4638,9 @@ It was different for Cornelli. Her longing for her home had grown more violent e
 It came, nevertheless. A large trunk was taken away on a cart, and the whole family followed it towards the station. Trina came last. In her wondering eyes one could see that despite all the preparations she did not yet believe the reality of the coming journey. Cornelli had begged Mrs. Halm so urgently to let her go, too, that the child’s wish had been granted. Cornelli had been willing to take the responsibility for the unexpected guest. Mux was so excited that he kept on running in front of everybody and hindering them all in walking.
 
 ===Chinese===
-迪诺满脸称心如意地笑着，一遍又一遍地说："你们要是知道那一切有多好就好了。那样的园子，那样的树！那样的马厩，那样的马！哦，我多爱美丽的伊勒溪啊！"
+迪诺满脸称心如意地笑着，一遍又一遍地说：“你们要是知道那一切有多好就好了。那样的园子，那样的树！那样的马厩，那样的马！哦，我多爱美丽的伊勒溪啊！”
 
-穆克斯越喊越响："哦，科内莉，把我也带上！"他还领会不过来，自己真的也去。离他们的福气成真还有好多天、甚至好几个星期，可是有这桩天大的美事在前头照着，孩子们干起剩下的活计来，个个快快活活，再乐意不过。
+穆克斯越喊越响：“哦，科内莉，把我也带上！”他还领会不过来，自己真的也去。离他们的福气成真还有好多天、甚至好几个星期，可是有这桩天大的美事在前头照着，孩子们干起剩下的活计来，个个快快活活，再乐意不过。
 
 科内莉却是另一回事。她想家的心思一天猛过一天。不管在哪里望见一棵绿树、一丛灌木，她心里眼前浮现的都是家里的园子、草甸和伊勒溪的花。于是那重返家园、再见一切的盼望，几乎成了苦事。到后来她简直觉得，再见到家的那一天永远不会来了。
 
@@ -4654,13 +4656,13 @@ At last they reached the station and entered their car. Now they were moving out
 “Here he comes, here he comes!” Cornelli cried out, running towards the road which led into the valley. Here Matthew was just stopping the pair of horses from their lively trot.
 
 ===Chinese===
-"放懂事点儿，穆克斯！"迪诺喊道。"你再这样闹下去，我们就赶不上火车，哪儿也别想去了。"
+“放懂事点儿，穆克斯！”迪诺喊道。“你再这样闹下去，我们就赶不上火车，哪儿也别想去了。”
 
 这几句话把穆克斯吓慌了神，他索性顺着街道撒腿狂奔起来。迪诺只好追上去把他逮住，因为穆克斯认不得路，一门心思只怕到得太晚，才这么没命地往前冲。
 
 他们终于到了车站，上了车。此刻他们正驶进美丽的乡野。太阳照着田野和树林，天上没有一丝云。科内莉坐在敞开的车窗旁，急切地朝外望着。旅程走了两个多小时，车一停稳，他们就下来了。
 
-"他来了，他来了！"科内莉喊道，朝通向山谷的那条大路奔去。马修正好在那儿收住撒着欢小跑的两匹马。
+“他来了，他来了！”科内莉喊道，朝通向山谷的那条大路奔去。马修正好在那儿收住撒着欢小跑的两匹马。
 
 ===Original===
 In a moment Cornelli was at the dismounting coachman’s side, calling to him: “How are you, Matthew? I am coming home again. Is everything at home still the same?”
@@ -4672,13 +4674,13 @@ Matthew shook her hand with great delight and then opened the carriage door for 
 “Oh, here is the young gentleman from last summer,” Matthew said again, shaking Dino’s hand. “But you looked better when you were with us. Oh, yes, the young gentleman looked much better then, I think.”
 
 ===Chinese===
-转眼间，科内莉已经到了正跳下车的车夫身边，朝他喊道："你好吗，马修？我又回家来啦。家里样样都还是老样子吗？"
+转眼间，科内莉已经到了正跳下车的车夫身边，朝他喊道：“你好吗，马修？我又回家来啦。家里样样都还是老样子吗？”
 
-"欢迎，科内莉，欢迎回家！"他说，喜气洋洋，因为东家的孩子是他最大的骄傲。"你可长高了不少哇，科内莉！哦，咱们的科内莉变得多厉害呀！"
+“欢迎，科内莉，欢迎回家！”他说，喜气洋洋，因为东家的孩子是他最大的骄傲。“你可长高了不少哇，科内莉！哦，咱们的科内莉变得多厉害呀！”
 
 马修喜滋滋地同她握了手，随后给走近的一家人打开车门。
 
-"哦，这位是去年夏天来的那位小少爷。"马修又开口说，同迪诺握着手。"可你跟我们一起的时候，气色好得多呢。哦，可不是，我看那会儿小少爷的模样好看多啦。"
+“哦，这位是去年夏天来的那位小少爷。”马修又开口说，同迪诺握着手。“可你跟我们一起的时候，气色好得多呢。哦，可不是，我看那会儿小少爷的模样好看多啦。”
 
 ===Original===
 “I should think so, Matthew,” said Dino. “Of course, I looked better when I could drink such good milk from the stable, in the fine, fresh morning air. It was different in town.”
@@ -4690,11 +4692,11 @@ Mrs. Halm had entered the carriage and the two girls had followed. Mux, gazing 
 That helped the situation. Everybody was soon inside of the carriage, and Trina sat beside Matthew on the coachman’s box. Now they galloped gaily along into the valley.
 
 ===Chinese===
-"可不是嘛，马修。"迪诺说。"天天清早，在又好又新鲜的空气里喝着马厩里那么好的牛奶，人气色当然好。城里就是另一回事了。"
+“可不是嘛，马修。”迪诺说。“天天清早，在又好又新鲜的空气里喝着马厩里那么好的牛奶，人气色当然好。城里就是另一回事了。”
 
 哈尔姆太太上了车，两个姑娘也跟着上了。穆克斯一动不动地盯着那两匹油光锃亮的马，一时半会儿谁也别想把他从这奇景跟前拉走。
 
-"它们也一起去。"马修说，小男孩这么直愣愣的仰慕，他听着受用。"往后你天天都能看它们，还能骑着它们到泉水那儿去。"
+“它们也一起去。”马修说，小男孩这么直愣愣的仰慕，他听着受用。“往后你天天都能看它们，还能骑着它们到泉水那儿去。”
 
 这一说就管用了。转眼间人人都坐进了车里，特丽娜坐在车夫座上马修身旁。马车便撒着欢一路驰进山谷。
 
@@ -4708,13 +4710,13 @@ Cornelli had jumped up, for she could not sit still anymore, and was looking for
 “Oh, now I am home again! Is everything still the same? Is the garden still the way it was? And Martha and her house, too?”
 
 ===Chinese===
-"哦，妈妈，快看那些红雏菊！"科内莉喊道。"哦，看那些金灿灿的毛茛花！哦，看哪，看哪，这一大片蓝莹莹的勿忘我！"
+“哦，妈妈，快看那些红雏菊！”科内莉喊道。“哦，看那些金灿灿的毛茛花！哦，看哪，看哪，这一大片蓝莹莹的勿忘我！”
 
 科内莉早已跳了起来，因为她再也坐不住了，一会儿朝前望，一会儿朝后望，左看右看。草甸上从来没有开过这么多的花，每隔一小会儿，科内莉就欢喜地喊上一声。马车驶进院子时，科内莉头一个跳下车来。
 
-"哦，埃丝特，你好吗？"她朝老朋友喊道。厨娘一身端庄，系着一条一尘不染的白围裙，站在那儿迎候客人。
+“哦，埃丝特，你好吗？”她朝老朋友喊道。厨娘一身端庄，系着一条一尘不染的白围裙，站在那儿迎候客人。
 
-"哦，这下我真的又到家了！样样还是老样子吗？园子还是从前的样子吗？玛莎和她的房子，也都还好吗？"
+“哦，这下我真的又到家了！样样还是老样子吗？园子还是从前的样子吗？玛莎和她的房子，也都还好吗？”
 
 ===Original===
 “Yes, yes, Cornelli. And how are you?” returned Esther, looking eagerly at Cornelli. “How you have changed! In truth you have changed wonderfully. You are not the same.”
@@ -4726,13 +4728,13 @@ Cornelli’s father was busy working in his office. Hearing the sound of the app
 “I wonder what the child is like now?” he muttered to himself.
 
 ===Chinese===
-"是，是，都一样，科内莉。你好吗？"埃丝特回话，热切地打量着科内莉。"你变得可真厉害！说实在的，你变得神了。简直不是原来那个人了。"
+“是，是，都一样，科内莉。你好吗？”埃丝特回话，热切地打量着科内莉。“你变得可真厉害！说实在的，你变得神了。简直不是原来那个人了。”
 
 科内莉已经跑进屋里，进了起居室，又奔到自己那个衣柜跟前。是啊，样样都还是原样。她又飞奔出来迎那位妈妈，好领她进屋。孩子的脸上简直焕发着喜悦的光。
 
-科内莉的父亲正在办公室里忙着干活。听见车轮临近的声响，他一怔。"他们已经到了。"他自言自语道。他急忙脱下工作外衣，换上一件体面的上衣，走出铸铁厂。穿过院子的时候，他深深叹了口气。一年前他旅行归来时，独生女儿的那副模样还新鲜地烙在他记忆里，此刻又浮现在眼前：科内莉怯生生地站在他面前，眼睛躲着不敢看他，活像个从来没被人梳过头发的小野人。
+科内莉的父亲正在办公室里忙着干活。听见车轮临近的声响，他一怔。“他们已经到了。”他自言自语道。他急忙脱下工作外衣，换上一件体面的上衣，走出铸铁厂。穿过院子的时候，他深深叹了口气。一年前他旅行归来时，独生女儿的那副模样还新鲜地烙在他记忆里，此刻又浮现在眼前：科内莉怯生生地站在他面前，眼睛躲着不敢看他，活像个从来没被人梳过头发的小野人。
 
-"不知这孩子如今变成什么样了？"他低声自语。
+“不知这孩子如今变成什么样了？”他低声自语。
 
 ===Original===
 As he entered the living room Cornelli looked up at him. The Director was quite startled at what he saw. Now Cornelli flew up to him.
@@ -4746,11 +4748,11 @@ The father wanted to embrace his child, but before he did so he held her at arm�
 ===Chinese===
 他走进起居室时，科内莉抬眼望见了他。厂长被眼前的景象惊得怔住了。这时科内莉已经飞也似的扑到他跟前。
 
-"哦，爸爸，哦，爸爸！又回家了，这多好哇！样样都还是从前的老样子。哦，又回到了家里，我真高兴！"
+“哦，爸爸，哦，爸爸！又回家了，这多好哇！样样都还是从前的老样子。哦，又回到了家里，我真高兴！”
 
 父亲想要拥抱孩子，可还没抱，他先把她擎在一臂开外，又细细端详了她一番。
 
-"科内莉，"他眼里含着泪说，"你瞧我的这眼神，就跟你母亲从前一个样。你简直长得跟你母亲一模一样了。"他说着，疼爱地把她搂进怀里。"这怎么可能呢？你怎么会变成这样？这是怎么发生的？"
+“科内莉，”他眼里含着泪说，“你瞧我的这眼神，就跟你母亲从前一个样。你简直长得跟你母亲一模一样了。”他说着，疼爱地把她搂进怀里。“这怎么可能呢？你怎么会变成这样？这是怎么发生的？”
 
 ===Original===
 “Mother knows about it, Papa. Mother has helped me,” said Cornelli, going with shining eyes to the mother, for Mrs. Halm had retreated to the back of the room.
@@ -4762,13 +4764,13 @@ The happy father had to look at Cornelli over and over again, for he hardly yet 
 Esther, laden with the dinner dishes, now came into the room to set the table. She informed her master that the guest rooms were ready and that she supposed the ladies wanted to retire before the coming meal.
 
 ===Chinese===
-"妈妈知道是怎么回事，爸爸。是妈妈帮了我。"科内莉说，眼睛亮晶晶地走到那位妈妈跟前，因为哈尔姆太太已经退到房间后头去了。
+“妈妈知道是怎么回事，爸爸。是妈妈帮了我。”科内莉说，眼睛亮晶晶地走到那位妈妈跟前，因为哈尔姆太太已经退到房间后头去了。
 
-厂长这才转向他的新客人。"欢迎你们来我们家。"他诚恳地说，向她和孩子们一一问好。他把自己的手覆在科内莉的手上，激动地接着说："你把她还给我，还回来的完全是另一个人！你是怎么做到的？这难道还是我送到你那儿去的那个孩子吗？"
+厂长这才转向他的新客人。“欢迎你们来我们家。”他诚恳地说，向她和孩子们一一问好。他把自己的手覆在科内莉的手上，激动地接着说：“你把她还给我，还回来的完全是另一个人！你是怎么做到的？这难道还是我送到你那儿去的那个孩子吗？”
 
 这位快活的父亲不得不把科内莉看了一遍又一遍，因为他一时还不敢相信，这就是他的孩子。这真的是科内莉，不是他凭空想象出来的人吗？他握着孩子的手，一次又一次望进她那双发亮的眼睛里；看上去，他实在还是不能相信。
 
-埃丝特捧着饭菜盘碟进屋来摆桌子了。她禀报主人说，客房都收拾停当了，她想，两位女士该愿意在开饭之前先去歇一歇。
+埃丝特捧着饭菜盘碟进屋来摆桌子了。她禀报主人说，客房都收拾停当了，她想，女士们该愿意在开饭之前先去歇一歇。
 
 ===Original===
 Mrs. Halm and her daughter gladly followed her, but Cornelli said: “Oh, Papa, can I run over to Martha? I’ll be back very soon.”
@@ -4780,13 +4782,13 @@ Martha had heard that Cornelli and her guests were expected that day, so she had
 “Oh, Martha, how I have looked forward to coming home and coming to you right away!” Cornelli exclaimed. “Are you glad, too, Martha? Oh, I am so happy!”
 
 ===Chinese===
-哈尔姆太太和她的女儿欣然跟着她去了，科内莉却说："哦，爸爸，我能跑去找玛莎吗？我很快就回来。"
+哈尔姆太太和她的女儿欣然跟着她去了，科内莉却说：“哦，爸爸，我能跑去找玛莎吗？我很快就回来。”
 
 迪诺也恳求一起去，因为他一心惦记着再见到老玛莎。许可痛痛快快地给了，两个孩子便动身出发。他们本打算顺着小路一路跑下去，可科内莉快不起来。草甸上开满了雏菊、毛茛，尤其是蓝色的勿忘我——她最心爱的花——她觉得仿佛非把它们统统采下来不可，迪诺只好提醒她，时间不多，那些花明天还在原处开着呢。
 
 玛莎听说科内莉和她的客人那天要到，已经朝园子那边望了好几回，看能不能寻见她或迪诺的影子。这会儿，两个孩子飞也似的奔上台阶，玛莎跑出来迎他们。哦，是的，是迪诺，是她那么熟悉的迪诺，还有科内莉——玛莎望着孩子，想说句什么话。可涌上来的不是话，而是明亮的泪水，她说不出话来了。
 
-"哦，玛莎，我多盼望回家，多盼望一进门就先来找你呀！"科内莉喊道。"你也高兴吗，玛莎？哦，我真幸福！"
+“哦，玛莎，我多盼望回家，多盼望一进门就先来找你呀！”科内莉喊道。“你也高兴吗，玛莎？哦，我真幸福！”
 
 ===Original===
 “I too, I too, Cornelli,” Martha assured her. “What memories you bring back to me, child, for you have grown just like your mother. Oh, how different you are now from what you were. God has blessed your life in town. It seems like a miracle. Oh, how I have prayed for this!”
@@ -4800,13 +4802,13 @@ After these words she shook Dino’s hand, looking at him rather sadly, for her 
 Martha was so moved that she could not speak. Here was Cornelli, looking as fresh and bright as ever; all the unspeakably sad expression had vanished from her face, together with the awful disfigurement of those days. The old woman was deeply stirred by the happy look in the little girl’s eyes. Her young mother had looked at her just that way. And here was Dino, too, full of his old attachment, and speaking such kind words to her. She could hardly believe this great happiness.
 
 ===Chinese===
-"我也高兴，我也高兴，科内莉。"玛莎向她担保。"孩子，你让我想起了多少往事啊，因为你长得简直跟你母亲一个样了。哦，你如今同从前多么不同啊。上帝赐福给了你在城里的日子。这简直像个奇迹。哦，我为此祈祷过多少回呀！"
+“我也高兴，我也高兴，科内莉。”玛莎向她担保。“孩子，你让我想起了多少往事啊，因为你长得简直跟你母亲一个样了。哦，你如今同从前多么不同啊。上帝赐福给了你在城里的日子。这简直像个奇迹。哦，我为此祈祷过多少回呀！”
 
 说完这些话，她握住迪诺的手，望着他的神情却颇为忧伤，因为重逢的大欢喜，被他单薄的模样罩上了一层阴影。
 
-"哦，迪诺，你看上去多苍白、多瘦啊。"她说。"去年你可比这结实多了。"
+“哦，迪诺，你看上去多苍白、多瘦啊。”她说。“去年你可比这结实多了。”
 
-"所以我才又回到伊勒溪来呀。"迪诺乐乐呵呵地回答。"这会儿您可得同我们一起高兴了，玛莎太太，因为科内莉和我又能到这儿来，欢喜得不得了。这儿还同去年一样可爱，如今我们还能天天来看您，这儿就跟自己家一样。"
+“所以我才又回到伊勒溪来呀。”迪诺乐乐呵呵地回答。“这会儿您可得同我们一起高兴了，玛莎太太，因为科内莉和我又能到这儿来，欢喜得不得了。这儿还同去年一样可爱，如今我们还能天天来看您，这儿就跟自己家一样。”
 
 玛莎感动得说不出话来。科内莉就在眼前，容光焕发，明亮如昔；那说不出的愁苦神情，连同当年那可怕的毁损，都从她脸上消失了。小姑娘眼睛里那快活的光芒，把老太太深深打动了。她那年轻的母亲，当年就是这样望着她的。迪诺也在眼前，还是那样一往情深，对她说着这样体贴的话。这份天大的幸福，她简直不敢相信。
 
@@ -4820,13 +4822,13 @@ Even then she still stood there with folded hands.
 “Oh, good God,” she said quietly, “my heart is full of thankfulness. Thou hast blessed everything that was hard for the child, and hast turned everything to good.”
 
 ===Chinese===
-"我们得走了，玛莎。"科内莉说，"可我们会像从前那样天天来；这您是知道的，玛莎。我要一天不落地天天跑来。"
+“我们得走了，玛莎。”科内莉说，“可我们会像从前那样天天来；这您是知道的，玛莎。我要一天不落地天天跑来。”
 
-"还有我。"迪诺喊道。这一对快活的小人儿跑远了，玛莎站在她的小台阶上目送。她的眼睛湿润了，却一直追随那两个小小的身影，直到望不见了为止。
+“还有我。”迪诺喊道。这一对快活的小人儿跑远了，玛莎站在她的小台阶上目送。她的眼睛湿润了，却一直追随那两个小小的身影，直到望不见了为止。
 
 就是那时，她也仍旧合着双手站在那里。
 
-"哦，好上帝。"她轻声说，"我的心满怀感激。你赐福给了孩子一切难熬的事，把一切都变成了好事。"
+“哦，好上帝。”她轻声说，“我的心满怀感激。你赐福给了孩子一切难熬的事，把一切都变成了好事。”
 
 ===Original===
 When the children entered the house, Cornelli said: “Just go in, Dino, I’ll soon follow you.”
@@ -4838,13 +4840,13 @@ Then she turned and went into the kitchen.
 Esther placed herself squarely in front of the child and said: “You have grown a lot last year, Cornelli. And your hair is so neatly combed and brushed! One certainly can enjoy looking at our Cornelli, now.”
 
 ===Chinese===
-孩子们进屋时，科内莉说："你只管进去，迪诺，我随后就来。"
+孩子们进屋时，科内莉说：“你只管进去，迪诺，我随后就来。”
 
 说着，她转身进了厨房。
 
-"哦，我一直盼着，咱们的科内莉还认得往厨房跑的那条路呢。"埃丝特满意地说。"来，让我好好瞧瞧你，科内莉！"
+“哦，我一直盼着，咱们的科内莉还认得往厨房跑的那条路呢。”埃丝特满意地说。“来，让我好好瞧瞧你，科内莉！”
 
-埃丝特端端正正地站到孩子面前，说："这一年你长高了好些，科内莉。你的头发梳得这么整齐，刷得这么亮！如今咱们这位科内莉，人瞧着可真是桩享受了。"
+埃丝特端端正正地站到孩子面前，说：“这一年你长高了好些，科内莉。你的头发梳得这么整齐，刷得这么亮！如今咱们这位科内莉，人瞧着可真是桩享受了。”
 
 ===Original===
 Cornelli blushed a little, for she had to remember the way she had looked when she had gone away. She knew how it had been and how she had shut her heart against the help Esther had often offered her.
@@ -4858,11 +4860,11 @@ Cornelli blushed a little, for she had to remember the way she had looked when s
 ===Chinese===
 科内莉的脸微微红了，因为她不由得记起自己走时那副模样。她知道从前是什么样子，也知道埃丝特一回回要帮她，她又是怎么把心扉关死的。
 
-"哦，埃丝特，我有件事要跟你说。同他们一起来的那个女仆特丽娜在哪儿？"
+“哦，埃丝特，我有件事要跟你说。同他们一起来的那个女仆特丽娜在哪儿？”
 
-"我叫她到房后看菜园子去了。"埃丝特说。"她老在我跟前碍手碍脚的。我怕她人不怎么伶俐。"
+“我叫她到房后看菜园子去了。”埃丝特说。“她老在我跟前碍手碍脚的。我怕她人不怎么伶俐。”
 
-"是的，她不伶俐，这我知道。可是埃丝特，我想跟你交代交代她的事。请你好好待她！"科内莉恳求道。"你瞧，特丽娜是笨一些、手脚不灵便，可她自己也没有办法。那是什么滋味，你不知道，我知道。你要是好好待她，她那么活着，也就不那么难受了。你肯不肯帮我这个忙，埃丝特？"
+“是的，她不伶俐，这我知道。可是埃丝特，我想跟你交代交代她的事。请你好好待她！”科内莉恳求道。“你瞧，特丽娜是笨一些、手脚不灵便，可她自己也没有办法。那是什么滋味，你不知道，我知道。你要是好好待她，她那么活着，也就不那么难受了。你肯不肯帮我这个忙，埃丝特？”
 
 ===Original===
 Full of surprise, Esther looked after the child, who was running towards the dining room.
@@ -4876,7 +4878,7 @@ When the first merry meal was over, the children were allowed to run out to the 
 ===Chinese===
 埃丝特满心惊讶，望着孩子朝饭厅跑去的背影。
 
-"她怎么想得起这些事来。"埃丝特喃喃自语。"人家还当科内莉自己是苦出身、从底下熬上来的呢，哪当她是可以要什么有什么的厂长千金。"
+“她怎么想得起这些事来。”埃丝特喃喃自语。“人家还当科内莉自己是苦出身、从底下熬上来的呢，哪当她是可以要什么有什么的厂长千金。”
 
 埃丝特接连摇了好半天头，可是她一心要让科内莉知道，自己是这家里独一个的小姐，是可以对她发号施令的。她为科内莉的身份十分骄傲，一心要向她的小主人证明，听从她的心愿，自己再乐意不过。
 
@@ -4894,11 +4896,11 @@ The Director and Mrs. Halm remained in the dining room, drinking their coffee i
 ===Chinese===
 厂长和哈尔姆太太留在饭厅里，对坐着喝咖啡。
 
-"赫尔穆特先生，"孩子们一出门、门刚在身后关上，她就说，"请让我谢谢您的大恩大德。我要告诉您，我是多么感激。"
+“赫尔穆特先生，”孩子们一出门、门刚在身后关上，她就说，“请让我谢谢您的大恩大德。我要告诉您，我是多么感激。”
 
-"您这话从何说起？您为什么要谢我呢，哈尔姆太太？"厂长打断了她。"请让我先说！要说感谢，得是我感谢您。您为我孩子所做的一切，我永远报答不完。您为她成就了怎样的奇迹啊！您竟能这样改变科内莉、成全科内莉！她如今的气色多好！我不得不看了一遍又一遍，因为简直不敢相信还是原来那个孩子。我怎样谢您才够呢？您到底是怎么做到的？您在她身上，该花了多少耐心、多少照料、多少心血啊。恐怕为了让她变成这样回来，您费的心思真是无穷无尽。"
+“您这话从何说起？您为什么要谢我呢，哈尔姆太太？”厂长打断了她。“请让我先说！要说感谢，得是我感谢您。您为我孩子所做的一切，我永远报答不完。您为她成就了怎样的奇迹啊！您竟能这样改变科内莉、成全科内莉！她如今的气色多好！我不得不看了一遍又一遍，因为简直不敢相信还是原来那个孩子。我怎样谢您才够呢？您到底是怎么做到的？您在她身上，该花了多少耐心、多少照料、多少心血啊。恐怕为了让她变成这样回来，您费的心思真是无穷无尽。”
 
-"哦不，赫尔穆特先生，事情完全不是那样。"哈尔姆太太说。"科内莉从没让我费过什么耐心、照料和心血。倘若说我凭着一点爱，把她天性里那颗良善的种子引了出来，让它欢欢喜喜地长了起来，那我所做的也就尽在于此了。科内莉从来不曾给我的担子添过一分难处。我们都那么喜欢她，一想到她要离开我们的日子，心里就不免难过。迪诺生病期间同科内莉一起度过的那些快乐的时辰，还有她怎样用她一贯的快活和善心，时时刻刻陪伴我那爱热闹的小穆克斯，这些我永远不会忘记。是的，赫尔穆特先生，她做的一切我永远不会忘记，我可以向您担保：您有一位可爱的小女儿。"
+“哦不，赫尔穆特先生，事情完全不是那样。”哈尔姆太太说。“科内莉从没让我费过什么耐心、照料和心血。倘若说我凭着一点爱，把她天性里那颗良善的种子引了出来，让它欢欢喜喜地长了起来，那我所做的也就尽在于此了。科内莉从来不曾给我的担子添过一分难处。我们都那么喜欢她，一想到她要离开我们的日子，心里就不免难过。迪诺生病期间同科内莉一起度过的那些快乐的时辰，还有她怎样用她一贯的快活和善心，时时刻刻陪伴我那爱热闹的小穆克斯，这些我永远不会忘记。是的，赫尔穆特先生，她做的一切我永远不会忘记，我可以向您担保：您有一位可爱的小女儿。”
 
 ===Original===
 The Director jumped up in his excitement and strode to and fro in the room. What different enthusiasm from that of a year ago!
@@ -4912,11 +4914,11 @@ The Director jumped up in his excitement and strode to and fro in the room. What
 ===Chinese===
 厂长激动得跳起身来，在屋里大步来回踱着。跟一年前的那股心气比起来，多么不同啊！
 
-"您不知道您自己说的是什么呀，哈尔姆太太。"他说着，在她面前站定。"您这是把我从最可怕的煎熬里解救出来。我一直受着十足的酷刑，因为我怪自己疏忽了我科内莉亚的孩子。我原以为太迟了，以为科内莉已经犟得不可救药。如今您来了，把我的孩子还给了我，连她的眼神、她的整个神情和模样，都像她的母亲了。我的妻子生前和善又快活，如今您告诉我，科内莉的性子也是这样。"
+“您不知道您自己说的是什么呀，哈尔姆太太。”他说着，在她面前站定。“您这是把我从最可怕的煎熬里解救出来。我一直受着十足的酷刑，因为我怪自己疏忽了我科内莉亚的孩子。我原以为太迟了，以为科内莉已经犟得不可救药。如今您来了，把我的孩子还给了我，连她的眼神、她的整个神情和模样，都像她的母亲了。我的妻子生前和善又快活，如今您告诉我，科内莉的性子也是这样。”
 
-"我还得告诉您另一件事，赫尔穆特先生。"哈尔姆太太接着说。"我完全确信，孩子最早得到的印象极其要紧。科内莉缺少母亲的指引，这是自然的，可她到我身边来的时候，决不是一个受了荒疏的孩子。从她和迪诺告诉我的种种，我完全确信，玛莎给了科内莉一个人所能给孩子的最好的心灵教养。我对老玛莎敬佩得很，因为她必定像少有的人那样，既疼爱孩子，又懂得孩子。"
+“我还得告诉您另一件事，赫尔穆特先生。”哈尔姆太太接着说。“我完全确信，孩子最早得到的印象极其要紧。科内莉缺少母亲的指引，这是自然的，可她到我身边来的时候，决不是一个受了荒疏的孩子。从她和迪诺告诉我的种种，我完全确信，玛莎给了科内莉一个人所能给孩子的最好的心灵教养。我对老玛莎敬佩得很，因为她必定像少有的人那样，既疼爱孩子，又懂得孩子。”
 
-"我的妻子从前也常这么说，正因如此，我才那样信得过玛莎。不幸后来有一段时候，我怕她是弄错了，也没明白她对科内莉意味着什么。您让我想起了我亏欠的大债——"
+“我的妻子从前也常这么说，正因如此，我才那样信得过玛莎。不幸后来有一段时候，我怕她是弄错了，也没明白她对科内莉意味着什么。您让我想起了我亏欠的大债——”
 
 ===Original===
 At this moment such loud laughter and rejoicing sounded from below that both stepped to the open window.
@@ -4932,7 +4934,7 @@ Mux simply screamed to his mother in wild joy. To see the wonderful spectacle fr
 ===Chinese===
 就在这时，楼下传来那么响亮的欢笑声，两人一齐走到了敞开的窗前。
 
-穆克斯正扯着嗓子喊叫，简直乐得忘乎所以。"妈妈，妈妈，"他大声喊，"快来看一个活的赶山羊男孩和一只真山羊！快下来看我呀！"
+穆克斯正扯着嗓子喊叫，简直乐得忘乎所以。“妈妈，妈妈，”他大声喊，“快来看一个活的赶山羊男孩和一只真山羊！快下来看我呀！”
 
 穆克斯坐在一辆漂亮的柳条小车的座位上，一只手攥着两根缰绳，另一只手握着鞭子，拉车的是一只年轻的、身条细溜的山羊。阿格妮丝和科内莉在车旁一路护卫着跑，迪诺轻轻拢住缰绳，防着山羊跑脱。这趟奇妙的车兜下来，孩子们个个欢喜得喊成一片。
 
@@ -4956,13 +4958,13 @@ But her benefactor would not let her say any more. After heartily shaking her ha
 ===Chinese===
 厂长也离开了屋子，不过他走的是另一条路。没过多久，他登上玛莎的小台阶，走到门廊上，老太太正坐在小凳上做补活。
 
-"哦，赫尔穆特先生！"她惊呼起来。她打开门，把来客让进自己屋里，因为门廊太窄了。
+“哦，赫尔穆特先生！”她惊呼起来。她打开门，把来客让进自己屋里，因为门廊太窄了。
 
 赫尔穆特先生走了进去。
 
-"玛莎，"他用谈公事的口气说，"我把你的房客永远从你这儿带走了，坏了你的营生。这就得有一份补偿，所以我刚才从那边农夫手里，把你这座小屋连同屋前那一小片地都买下来了。往后你的康乃馨有更宽裕的地方摆了，经营得好，省下的房租也准够你过些舒心日子。你满意吗？"
+“玛莎，”他用谈公事的口气说，“我把你的房客永远从你这儿带走了，坏了你的营生。这就得有一份补偿，所以我刚才从那边农夫手里，把你这座小屋连同屋前那一小片地都买下来了。往后你的康乃馨有更宽裕的地方摆了，经营得好，省下的房租也准够你过些舒心日子。你满意吗？”
 
-"哦，赫尔穆特先生！这座小屋如今真的归我自己了？当真还外带一个园子？哦，赫尔穆特先生！"
+“哦，赫尔穆特先生！这座小屋如今真的归我自己了？当真还外带一个园子？哦，赫尔穆特先生！”
 
 可她的恩人不让她再说下去。他恳切地握了握她的手，便匆匆走了。
 
@@ -4980,17 +4982,17 @@ If Matthew could not be found and Cornelli and Dino were busy with their own pla
 If Mux looked a little timidly at the large cabbage heads, Esther said to him: “Don’t be afraid of them, Mux. If I cook cabbage, everybody else likes it so much that you won’t have to eat it at all, and you can take the potatoes which I serve with it.”
 
 ===Chinese===
-大大的树莓在绿叶间探出头来，金黄的李子从压弯的枝头往下落。在这些美丽的夏日里，穆克斯从早到晚简直是泡在一汪不曾间断的福气里。早晨他眼睛还没睁开，就会在睡梦里朝母亲喊："哦，妈妈，我们还在伊勒溪吗？我们还在这儿吗？"接着，一天的时辰就开始了，一个比一个可爱，穆克斯简直说不出哪一个最好。
+大大的树莓在绿叶间探出头来，金黄的李子从压弯的枝头往下落。在这些美丽的夏日里，穆克斯从早到晚简直是泡在一汪不曾间断的福气里。早晨他眼睛还没睁开，就会在睡梦里朝母亲喊：“哦，妈妈，我们还在伊勒溪吗？我们还在这儿吗？”接着，一天的时辰就开始了，一个比一个可爱，穆克斯简直说不出哪一个最好。
 
 因为这孩子一天里大半都泡在马厩、草料棚和谷仓里，母亲只好专门给他做了一身下厩舍穿的行头。小家伙爱看挤牛奶，观赏马和山羊更是百看不厌。
 
-马修成了他最好的朋友。这位园丁不停地替穆克斯琢磨些叫人欢喜的意外，因为穆克斯在庄稼营生上显出一份天生的趣味。每逢马修有要紧活计、穆克斯在跟前碍事，他总有法子把孩子打发到别处去自得其乐："到那边树莓树篱去，穆克斯！"他会这样说。"那儿的果子最好最大，因为太阳把它们蒸透啦。摘完再到李子树底下去等我！"
+马修成了他最好的朋友。这位园丁不停地替穆克斯琢磨些叫人欢喜的意外，因为穆克斯在庄稼营生上显出一份天生的趣味。每逢马修有要紧活计、穆克斯在跟前碍事，他总有法子把孩子打发到别处去自得其乐：“到那边树莓树篱去，穆克斯！”他会这样说。“那儿的果子最好最大，因为太阳把它们蒸透啦。摘完再到李子树底下去等我！”
 
 穆克斯立刻从命，从被他大大减轻了分量的树莓丛，一路挪到李子树下去。然后他就若有所思地坐在李子树下，等马修回来。园丁便使劲摇树，摇得一阵金李子的急雨滚滚落在穆克斯身上，他尽可以随意享用身边这一片富足。
 
-若是找不着马修，科内莉和迪诺又忙着自家的一套、用不着他，穆克斯还认得另一位朋友，那位朋友回回都好好接待他——那就是埃丝特。他爱到菜园里去找她，那园子对他也是处处有惊喜。这里满架垂着的青豌豆，在这小家伙看来简直像桩奇迹，因为在家里，青豌豆只有过节才端得上桌。埃丝特摘了满满一篮，他吓了一大跳。可他提出警告说："别都摘光呀，摘光了咱们就没有了。"她只是笑，说："它们总要再长的；过一个星期，就又多得很了。"
+若是找不着马修，科内莉和迪诺又忙着自家的一套、用不着他，穆克斯还认得另一位朋友，那位朋友回回都好好接待他——那就是埃丝特。他爱到菜园里去找她，那园子对他也是处处有惊喜。这里满架垂着的青豌豆，在这小家伙看来简直像桩奇迹，因为在家里，青豌豆只有过节才端得上桌。埃丝特摘了满满一篮，他吓了一大跳。可他提出警告说：“别都摘光呀，摘光了咱们就没有了。”她只是笑，说：“它们总要再长的；过一个星期，就又多得很了。”
 
-若是穆克斯有点怯生生地望着那些大卷心菜球，埃丝特就对他说："别怕它们，穆克斯。我一烧卷心菜，别人都抢着爱吃，压根儿轮不着你吃，你只管拿我一道端上桌的土豆就是了。"
+若是穆克斯有点怯生生地望着那些大卷心菜球，埃丝特就对他说：“别怕它们，穆克斯。我一烧卷心菜，别人都抢着爱吃，压根儿轮不着你吃，你只管拿我一道端上桌的土豆就是了。”
 
 ===Original===
 Mux often accompanied Esther to the kitchen, where he soon picked up a lot of useful knowledge. There was no pastry the exact recipe of which as well as how it tasted Mux could not tell. In this manner he lived through heavenly days.
@@ -5010,9 +5012,9 @@ Mrs. Halm’s face would beam, too, as she would say: “Just have a little pat
 
 阿格妮丝同迪诺争夺科内莉心里的头一把交椅，可回回得胜的都是迪诺。科内莉永远不忘，他是她的第一个朋友，始终坚守着他们的友谊。为这个，她对他始终如一。
 
-叫阿格妮丝宽心的是，那架可爱的钢琴她想弹多久就能弹多久，而且科内莉晚上总在家，可以陪她唱。两个姑娘一支歌接一支歌唱的时候，赫尔穆特先生就坐在他的扶手椅里，怎么听也听不够。他喜形于色，时不时对哈尔姆太太说："这孩子的嗓子随她母亲，只是她母亲的嗓子还要更饱满、更柔和些。"
+叫阿格妮丝宽心的是，那架可爱的钢琴她想弹多久就能弹多久，而且科内莉晚上总在家，可以陪她唱。两个姑娘一支歌接一支歌唱的时候，赫尔穆特先生就坐在他的扶手椅里，怎么听也听不够。他喜形于色，时不时对哈尔姆太太说：“这孩子的嗓子随她母亲，只是她母亲的嗓子还要更饱满、更柔和些。”
 
-哈尔姆太太的脸也会焕发光彩，说："您稍安勿躁，厂长。您将来准有一天会听到，科内莉的嗓子唱得再无可挑剔。她老师的最高愿望，就是把这副嗓子训练出来。"父亲点点头算是回答，靠回椅子里，心满意足地微笑着。
+哈尔姆太太的脸也会焕发光彩，说：“您稍安勿躁，厂长。您将来准有一天会听到，科内莉的嗓子唱得再无可挑剔。她老师的最高愿望，就是把这副嗓子训练出来。”父亲点点头算是回答，靠回椅子里，心满意足地微笑着。
 
 ===Original===
 Nika, too, was completely changed. No shadows dimmed her eyes, for she could wander about all day with her paint box from one lovely spot to another, up to the beech wood or to the hill where the big oak tree stood. There she could sit on a bench and look down, over the house and garden, and far below into the wide, green valley. Nika was very happy to be able to spend all her time in painting, without ever being disturbed or called away by unwished-for duties.
@@ -5030,11 +5032,11 @@ The holidays were nearing their end, but nobody yet had time to think of that, f
 
 母亲看见姑娘们一张张快活的脸，又见迪诺的身子见好，自己也满心幸福。可是忽然间，一个念头会浮上她的心头：等这些好日子过完，我们不得不再挤回城里那方窄小的天地、走进往后那些年月的阴影里去，那时又会怎样呢？
 
-假期快到头了，可是谁还顾得上想这个，因为厂长的生日近了，这一天要成为人人的一大节日。哈尔姆太太让每个孩子都给赫尔穆特先生想一样出其不意的惊喜。不过给穆克斯，是她亲笔写了一首漂亮的生日诗。只是这小家伙的脑袋里装的全是谷仓马厩、厨房和山羊车、李子、甲虫和蚂蚁，要把这首诗钉进他的记性里，费了好大的工夫和力气。妮卡用不着人出主意，早就拿定了主意。每天几顿饭一吃完，她就悄悄没了影。阿格妮丝和科内莉把音乐室的门闩上，让神秘的歌声从门后一阵阵飘出来。只有迪诺还没拿定主意。有一天，只剩他同母亲和穆克斯在一起，别人都忙着各自的准备，他开口说："告诉我，我能做什么呢，妈妈？"
+假期快到头了，可是谁还顾得上想这个，因为厂长的生日近了，这一天要成为人人的一大节日。哈尔姆太太让每个孩子都给赫尔穆特先生想一样出其不意的惊喜。不过给穆克斯，是她亲笔写了一首漂亮的生日诗。只是这小家伙的脑袋里装的全是谷仓马厩、厨房和山羊车、李子、甲虫和蚂蚁，要把这首诗钉进他的记性里，费了好大的工夫和力气。妮卡用不着人出主意，早就拿定了主意。每天几顿饭一吃完，她就悄悄没了影。阿格妮丝和科内莉把音乐室的门闩上，让神秘的歌声从门后一阵阵飘出来。只有迪诺还没拿定主意。有一天，只剩他同母亲和穆克斯在一起，别人都忙着各自的准备，他开口说：“告诉我，我能做什么呢，妈妈？”
 
-"给他画一张那只漂亮山羊的画吧。"穆克斯出主意道。他知道迪诺画动物画得好，而在他看来，普天之下再没有比山羊更好的动物了。
+“给他画一张那只漂亮山羊的画吧。”穆克斯出主意道。他知道迪诺画动物画得好，而在他看来，普天之下再没有比山羊更好的动物了。
 
-"你真是个内行的山羊倌，穆克斯。"迪诺喊道。山羊他是回绝不画的，可小弟弟这句话倒给了他主意。"哦，我要画那两匹棕马。"他欢欢喜喜地喊道。"我要画一匹小跑的，一匹慢步走的。马修得替我把它们牵上来。"
+“你真是个内行的山羊倌，穆克斯。”迪诺喊道。山羊他是回绝不画的，可小弟弟这句话倒给了他主意。“哦，我要画那两匹棕马。”他欢欢喜喜地喊道。“我要画一匹小跑的，一匹慢步走的。马修得替我把它们牵上来。”
 
 ===Original===
 So the boy ran happily to the stable, and after that day he and Matthew had many meetings in secret.
@@ -5054,9 +5056,9 @@ When the Director entered the dining room in the morning, such a beautiful duet 
 
 早晨，厂长走进饭厅，隔壁屋里传出那么动听的一支二重唱，他不由得被吸引了过去。阿格妮丝和科内莉正一起唱着一支可爱的歌，唱得感情那么深，厂长几乎说不出话来。她们唱完，他慈父般温柔地拍了拍两人的肩膀，然后走进隔壁房间。穆克斯迎上前来，用响亮清楚的嗓音，一字不差地背出了他的诗。在桌上，厂长看见了两幅他的棕马的漂亮画，他喜欢得半天舍不得放下。可最后，他忽然一眼看见桌子正中摆着一幅大画。他的房子连同四围的园子，那片明亮的草甸，连同望向山谷和远处群山的景色，都用那么新鲜、那么浑然天成的色彩画了出来，赫尔穆特先生整个人都被深深打动了。这正是他打童年起就那么炽热地爱着的景色。
 
-"科内莉，到这儿来！"父亲喊道。"看看这幅画！你的家难道不美吗？你爱你的家，爱得同你父亲一样深吗？"
+“科内莉，到这儿来！”父亲喊道。“看看这幅画！你的家难道不美吗？你爱你的家，爱得同你父亲一样深吗？”
 
-"哦，是的，爸爸，我太爱它了！"科内莉说。"而且我天天都忍不住想：从前没离家的时候，我竟不知道它有多美。可打我回了家，我就知道了。哦，画上的它看上去多美呀！"
+“哦，是的，爸爸，我太爱它了！”科内莉说。“而且我天天都忍不住想：从前没离家的时候，我竟不知道它有多美。可打我回了家，我就知道了。哦，画上的它看上去多美呀！”
 
 ===Original===
 Agnes had been standing behind Cornelli. Suddenly she exclaimed passionately: “Oh, Cornelli, if only you didn’t have such a beautiful home!”
@@ -5072,17 +5074,17 @@ Agnes flushed scarlet.
 “Oh no, Mr. Hellmut, I did not mean it that way. I have never fought with Cornelli, and I only fight with Dino because he wants to have Cornelli all the time. If Cornelli didn’t have this beautiful home and if she were like me and had to give up all her music lessons and had to earn her living, we could do fine things together. She has such a beautiful voice that we could hire a harp and could travel into strange cities and sing before the houses. Later on we could give concerts and begin a singing school. But I can’t do anything alone.”
 
 ===Chinese===
-阿格妮丝一直站在科内莉身后。忽然，她激动地喊了出来："哦，科内莉，你要是没有这么美的家该多好！"
+阿格妮丝一直站在科内莉身后。忽然，她激动地喊了出来：“哦，科内莉，你要是没有这么美的家该多好！”
 
-"阿格妮丝，"母亲惊慌地说，"你在说什么失体统的话呀？"
+“阿格妮丝，”母亲惊慌地说，“你在说什么失体统的话呀？”
 
 厂长诧异地望着阿格妮丝，她盯着那幅画，两眼直冒火光。
 
-"你同科内莉闹别扭了吗？所以才不愿她有这么美的家？"他狡黠地含笑问道。
+“你同科内莉闹别扭了吗？所以才不愿她有这么美的家？”他狡黠地含笑问道。
 
 阿格妮丝的脸涨得通红。
 
-"哦不，赫尔穆特先生，我不是那个意思。我从来没有同科内莉吵过架，我只同迪诺吵，因为他老想一个人独占科内莉。要是科内莉没有这么美的家，要是她同我一样，不得不丢开所有的音乐课，不得不自己挣饭吃，我们俩就能一起干出一番好事来。她有那么好的一副嗓子，我们可以雇一架竖琴，走到陌生的城市里，挨家挨户在窗前唱。往后我们还可以开音乐会，办一所唱歌学校。可我一个人，什么也干不成。"
+“哦不，赫尔穆特先生，我不是那个意思。我从来没有同科内莉吵过架，我只同迪诺吵，因为他老想一个人独占科内莉。要是科内莉没有这么美的家，要是她同我一样，不得不丢开所有的音乐课，不得不自己挣饭吃，我们俩就能一起干出一番好事来。她有那么好的一副嗓子，我们可以雇一架竖琴，走到陌生的城市里，挨家挨户在窗前唱。往后我们还可以开音乐会，办一所唱歌学校。可我一个人，什么也干不成。”
 
 ===Original===
 At this outbreak, which no sign from her could check, the mother became alternately hot and cold from fright. Agnes’ eyes still flashed with passionate excitement like burning coals.
@@ -5096,11 +5098,11 @@ At that moment Mux said loudly: “Yes, we like it very much!” He had clearly 
 ===Chinese===
 这一番发作，母亲使眼色也拦不住，吓得她身上一阵冷一阵热。阿格妮丝的眼睛还燃着激动的火，像两块烧红的炭。
 
-"我赞成办唱歌学校，尤其赞成坐下来吃早饭。我很盼望今天有照例的巧克力喝，因为这是生日的一桩好老规矩，可不能怠慢了。这么说，唱歌学校是要办的，"他接着往下说，这时穆克斯正一本正经地盯着三只大巧克力壶旁边摆着的三块大蛋糕。"流浪的竖琴琴师嘛，对我来说稍微诗意了点儿，不过办学校这个主意我喜欢，阿格妮丝。我自己也想沾沾光，所以这学校要办在我的庄园上。我们厂里好多工人家里有小孩子，母亲们忙着家务和小娃娃，顾不上唱歌。这么说，阿格妮丝和科内莉就要在伊勒溪创办一所唱歌学校，凡是母亲没有工夫唱歌的孩子，统统都去上。孩子们一到，每人先发一碗牛奶、一块面包，好让他们的嗓子更饱满。学校的事就这么定下了。我还要让人给我那两位老师也上上课，好叫她们永远不致荒疏。我还给妮卡备下了活计：她要用可爱的画把我的房子从上到下挂满。为了给她充充足足的新灵感，我要送她进城，到她教授那儿去上课。迪诺呢，就帮我遛那两匹马，多让它们运动，把精神保持得足足的——这对他和对马都有好处。穆克斯也有用处：我要把他培养成我庄园的总管。他在马修指点下，已经在庄稼学问上开了一个好头，往后趁着大地披绿、树上结果的时节，还要接着学下去。这位妈妈呢，就留在这儿，保护你们大家。那么现在告诉我，你们喜欢不喜欢我这个安排？就这么办，好不好？"
+“我赞成办唱歌学校，尤其赞成坐下来吃早饭。我很盼望今天有照例的巧克力喝，因为这是生日的一桩好老规矩，可不能怠慢了。这么说，唱歌学校是要办的，”他接着往下说，这时穆克斯正一本正经地盯着三只大巧克力壶旁边摆着的三块大蛋糕。“流浪的竖琴琴师嘛，对我来说稍微诗意了点儿，不过办学校这个主意我喜欢，阿格妮丝。我自己也想沾沾光，所以这学校要办在我的庄园上。我们厂里好多工人家里有小孩子，母亲们忙着家务和小娃娃，顾不上唱歌。这么说，阿格妮丝和科内莉就要在伊勒溪创办一所唱歌学校，凡是母亲没有工夫唱歌的孩子，统统都去上。孩子们一到，每人先发一碗牛奶、一块面包，好让他们的嗓子更饱满。学校的事就这么定下了。我还要让人给我那两位老师也上上课，好叫她们永远不致荒疏。我还给妮卡备下了活计：她要用可爱的画把我的房子从上到下挂满。为了给她充充足足的新灵感，我要送她进城，到她教授那儿去上课。迪诺呢，就帮我遛那两匹马，多让它们运动，把精神保持得足足的——这对他和对马都有好处。穆克斯也有用处：我要把他培养成我庄园的总管。他在马修指点下，已经在庄稼学问上开了一个好头，往后趁着大地披绿、树上结果的时节，还要接着学下去。这位妈妈呢，就留在这儿，保护你们大家。那么现在告诉我，你们喜欢不喜欢我这个安排？就这么办，好不好？”
 
 接下来是一片绝对的寂静。孩子们简直不敢相信，刚刚听见的话是真的；母亲则满怀深深的激动。她说不出一句话来，眼泪涌了出来。她那巨大的悲愁和沉重的忧虑，就这样忽然从她肩上卸下去了——这可能吗？这真的是真的吗？
 
-就在这时，穆克斯大声说："是，我们非常喜欢！"他清清楚楚地领会到，这对他来说，就是可以接着干他在马修和埃丝特照管下干得那么痛快的那一套。厂长忍不住笑了，接着说："我总得听一听首领的答复吧，亲爱的哈尔姆太太，所以请听听我的计划。冬天，孩子们归您管教，他们该学什么，都由您安排；可一到夏天，他们必须到这儿来，好让我享用他们学业的全部成果。你们在这儿的时候由您来替我管家，我也占了一个天大的便宜。这样人人都合适吗，还是我占的便宜太多了？"
+就在这时，穆克斯大声说：“是，我们非常喜欢！”他清清楚楚地领会到，这对他来说，就是可以接着干他在马修和埃丝特照管下干得那么痛快的那一套。厂长忍不住笑了，接着说：“我总得听一听首领的答复吧，亲爱的哈尔姆太太，所以请听听我的计划。冬天，孩子们归您管教，他们该学什么，都由您安排；可一到夏天，他们必须到这儿来，好让我享用他们学业的全部成果。你们在这儿的时候由您来替我管家，我也占了一个天大的便宜。这样人人都合适吗，还是我占的便宜太多了？”
 
 ===Original===
 At last the mother composed herself.
@@ -5116,11 +5118,11 @@ Cornelli did it with a full and willing heart, for she realized what the childre
 ===Chinese===
 母亲终于定下了神。
 
-"哦，赫尔穆特先生，我可怎么谢您呢？"她说着，把自己颤抖的手伸给他。"我不知道该怎样说出我心里的话。这样无边无际的恩情，我怎么感激得尽？您的慷慨对我们全家意味着什么，您自己是不会知道的。"
+“哦，赫尔穆特先生，我可怎么谢您呢？”她说着，把自己颤抖的手伸给他。“我不知道该怎样说出我心里的话。这样无边无际的恩情，我怎么感激得尽？您的慷慨对我们全家意味着什么，您自己是不会知道的。”
 
 连孩子们也明白过来，这份闻所未闻的福气是真的了。妮卡第一个眼睛发亮地跑向厂长，一把抓住他的手，却找不出话来表达自己的感激。阿格妮丝和迪诺也都朝厂长跑过去，厂长简直不知道那么多伸过来的手该先握哪一只。穆克斯挤不到恩人跟前，就爬上一把椅子，从背后搂住他，冲着厂长的耳朵喊出千言万语的感谢。这一片狂欢越闹越响了。
 
-"科内莉，"父亲终于说，"去谢谢你的养母！这份谢她是当之无愧的，因为是她把欢乐带回了我们家。"
+“科内莉，”父亲终于说，“去谢谢你的养母！这份谢她是当之无愧的，因为是她把欢乐带回了我们家。”
 
 科内莉怀着满满当当、心甘情愿的一颗心道了谢，因为她明白孩子们的母亲为自己做下的是什么。没过多久，迪诺和科内莉就跑掉了，因为他们俩同时起了同一个念头：把这惊人的好消息带给玛莎，一刻也等不得了。天底下再没有谁能像玛莎那样，分享他们这份没边儿的幸福了。
 
@@ -5136,15 +5138,15 @@ Agnes, seizing her friend’s hand, jumped about with her in the room at such a 
 “The day on which you came to our house, Cornelli,” she said, “has really been more blessed than any other day in the year. So we must always celebrate it as a great feast day.”
 
 ===Chinese===
-玛莎听了这番安排，心里的欢喜漫了出来。她任眼泪畅畅地流着，一遍又一遍地说："哦，科内莉！你身上发生的一切多么奇妙。上帝安排得比我们所能盼望、所能祈求的还要智慧得多。从今往后，我们要把一切都全然交在他手里。只要活着一天，我们就要这样，是不是，科内莉？"
+玛莎听了这番安排，心里的欢喜漫了出来。她任眼泪畅畅地流着，一遍又一遍地说：“哦，科内莉！你身上发生的一切多么奇妙。上帝安排得比我们所能盼望、所能祈求的还要智慧得多。从今往后，我们要把一切都全然交在他手里。只要活着一天，我们就要这样，是不是，科内莉？”
 
 科内莉会意地点了点头；她没有忘记，自己当初怎样向玛莎诉苦，玛莎又怎样叮嘱她去寻求上帝的帮助。玛莎向她担保过，那帮助总会来的，哪怕显出来的样子，同她所指望的不同。如今这一切的结局这么光彩，比科内莉所能想象的还要辉煌得多！
 
-晚上，阿格妮丝和妮卡回了自己屋里，科内莉照例来作她的小小晚访，阿格妮丝闹出的那阵欢喜，这家里还从来不曾有过。她像一只刚放出笼的鸟儿，又蹦又舞地满屋子转，嘴里喊着："这下我们的苦日子到头了，再没有暗地里的害怕能吓唬我们了。这下我们可以想唱多少就唱多少，年年夏天都能同你一起住在这儿了，科内莉。哦，我们是全世界最幸福的人，而这一切全是靠了你，科内莉——你这奇妙无比、举世无双的科内莉！"
+晚上，阿格妮丝和妮卡回了自己屋里，科内莉照例来作她的小小晚访，阿格妮丝闹出的那阵欢喜，这家里还从来不曾有过。她像一只刚放出笼的鸟儿，又蹦又舞地满屋子转，嘴里喊着：“这下我们的苦日子到头了，再没有暗地里的害怕能吓唬我们了。这下我们可以想唱多少就唱多少，年年夏天都能同你一起住在这儿了，科内莉。哦，我们是全世界最幸福的人，而这一切全是靠了你，科内莉——你这奇妙无比、举世无双的科内莉！”
 
 阿格妮丝抓起朋友的手，拉着她在屋里又蹦又转，闹得妮卡不得不让她静一静。姐姐告诫阿格妮丝，要是她们这长住的日子以这样大的吵闹开场，厂长没准儿要后悔对她们的一片好意了。不过看得出，妮卡自己也巴不得加入她们一起闹呢。
 
-"你到我们家来的那一天，科内莉，"她说，"实在比一年里别的哪一天都更有福。所以我们要永远把它当一个大节日来庆贺。"
+“你到我们家来的那一天，科内莉，”她说，“实在比一年里别的哪一天都更有福。所以我们要永远把它当一个大节日来庆贺。”
 
 ===Original===
 Nika had lately been very sweet and friendly to Cornelli, and the younger girl had been very happy about it. But had never dreamed that Nika would ever speak to her like this.
@@ -5160,13 +5162,13 @@ The Director did not like the thought of losing his large new family so soon, so
 ===Chinese===
 妮卡近来待科内莉十分温柔亲热，小姑娘为此非常快活。可她做梦也想不到，妮卡会对她说出这样的话来。
 
-埃丝特听说哈尔姆一家眼下要住下去，往后年年都回来，便说："哦，我高兴。这可比让我认得的另外什么人回来强多了。这对我好，对科内莉好，对全家也都好。"
+埃丝特听说哈尔姆一家眼下要住下去，往后年年都回来，便说：“哦，我高兴。这可比让我认得的另外什么人回来强多了。这对我好，对科内莉好，对全家也都好。”
 
-"哦，要是我也能再来就好了！"特丽娜说，这些日子，她的脸总是容光焕发的。"哦，在这儿，人觉得多幸福呀！"
+“哦，要是我也能再来就好了！”特丽娜说，这些日子，她的脸总是容光焕发的。“哦，在这儿，人觉得多幸福呀！”
 
-"这话一点儿不假。"埃丝特表示肯定。"我看不出你为什么不能来。你用不着担心，特丽娜。只要科内莉和我愿意你好，我们自有办法让你再来。"
+“这话一点儿不假。”埃丝特表示肯定。“我看不出你为什么不能来。你用不着担心，特丽娜。只要科内莉和我愿意你好，我们自有办法让你再来。”
 
-厂长一想到这么快就要失去他这个新添的大家庭，心里就不乐意，于是有一天他对哈尔姆太太说："我很想今年把孩子们的假期一直延长到深秋。迪诺比谁都更耽误不得功课，却偏偏最不该回城去，因为他应当彻底把身子养结实、养好。万一他必须念书，我们还有好心的梅林格先生，可以给他上课。"母亲同意了，因为她自己也一心要让迪诺的身子尽可能好起来，恩人使这成了可能，她心里非常感激。
+厂长一想到这么快就要失去他这个新添的大家庭，心里就不乐意，于是有一天他对哈尔姆太太说：“我很想今年把孩子们的假期一直延长到深秋。迪诺比谁都更耽误不得功课，却偏偏最不该回城去，因为他应当彻底把身子养结实、养好。万一他必须念书，我们还有好心的梅林格先生，可以给他上课。”母亲同意了，因为她自己也一心要让迪诺的身子尽可能好起来，恩人使这成了可能，她心里非常感激。
 
 ===Original===
 “There is another reason which makes a longer stay necessary,” continued the Director. “As I fully intend to visit you and the children several times during the winter, I have rented a more comfortable apartment for you, because I was rather afraid of finding your tower-like dwelling a little inconvenient for me. The apartment will be ready for you in the late autumn, and I want you to get all the rest you can before you move there, for it is sure to involve some additional work for you. I hope sincerely that you do not resent my step.”
@@ -5176,9 +5178,9 @@ The Director did not like the thought of losing his large new family so soon, so
 When all the fruit had ripened on the trees and Dino was shaking one of them and Cornelli another, Matthew looked over from the barn door, happily rubbing his hands. Right under the tree he saw the other children, one biting into an apple, the other into a pear.
 
 ===Chinese===
-"还有一个缘由，也得多住些时候才成。"厂长接着说。"我打定主意，冬天要来看望您和孩子们好几趟，所以我给你们租了一套更舒适的寓所，因为我有点儿怕你们那座塔楼似的住屋，我进去住着不大方便。寓所到深秋就能备好，我要您在搬过去之前尽量多多歇息，因为搬家准会给你添一些额外的操劳。我诚心诚意地盼望，您不怪我擅自做了主。"
+“还有一个缘由，也得多住些时候才成。”厂长接着说。“我打定主意，冬天要来看望您和孩子们好几趟，所以我给你们租了一套更舒适的寓所，因为我有点儿怕你们那座塔楼似的住屋，我进去住着不大方便。寓所到深秋就能备好，我要您在搬过去之前尽量多多歇息，因为搬家准会给你添一些额外的操劳。我诚心诚意地盼望，您不怪我擅自做了主。”
 
-"我只有一天到晚地感谢您了。"母亲这时说。孩子们恰好在同一时刻涌了进来，她后面的话，全被那一阵响亮喧腾的欢呼吞没了。科内莉早已把父亲的计划讲给他们听了——让她们全体在伊勒溪一直待到入冬。
+“我只有一天到晚地感谢您了。”母亲这时说。孩子们恰好在同一时刻涌了进来，她后面的话，全被那一阵响亮喧腾的欢呼吞没了。科内莉早已把父亲的计划讲给他们听了——让他们全体在伊勒溪一直待到入冬。
 
 树上的果子全熟透了，迪诺摇着一棵树，科内莉摇着另一棵，马修从谷仓门口望过来，喜滋滋地搓着两只手。他看见就在树底下，别的孩子们，这个咬着一只苹果，那个咬着一只梨。
 
@@ -5190,8 +5192,8 @@ Every evening, when the last songs resounded in the house, there were some of th
 More than once the Director said to his little daughter, when she gave him her goodnight kiss: “Did not God mean well with us, Cornelli, when he guided Martha to write such an inviting notice to the paper?”
 
 ===Chinese===
-"如今可同去年大不一样喽。"他自己笑着嘀咕。"满园子再没有一个烂李子，再没有一只孤单单的梨。"
+“如今可同去年大不一样喽。”他自己笑着嘀咕。“满园子再没有一个烂李子，再没有一只孤单单的梨。”
 
 每天晚上，当最后的歌声在家里回荡时，总有几支感谢和赞美的歌，像响亮的欢呼一样，一路升上天去。
 
-不止一回，小姑娘向他道晚安、吻他的时候，厂长这样说："上帝待我们多好啊，科内莉——当年他指引玛莎往报上登了那么一则有吸引力的启事，是不是？"
+不止一回，小姑娘向他道晚安、吻他的时候，厂长这样说：“上帝待我们多好啊，科内莉——当年他指引玛莎往报上登了那么一则有吸引力的启事，是不是？”

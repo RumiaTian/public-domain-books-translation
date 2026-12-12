@@ -16,9 +16,9 @@ As they drew still nearer we discovered that upon the back of each sat a human b
 “It is the land which lies beneath the Dead World,” replied Dian; “the Dead World which hangs forever between the sun and Pellucidar above the Land of Awful Shadow. It is the Dead World which makes the great shadow upon this portion of Pellucidar.”
 ===Chinese===
 它们再走近些，我们发现每头兽背上坐着一个人。黛安于是认出了它们是什么，虽然她从未见过。
-「它们是索里亚人（Thoria）之地来的*利迪*（*lidi*），」她喊道，「索里亚位于可怖之影之地的最外缘。佩卢西达尔诸种族中，只有索里亚人骑*利迪*，因为这种兽除了那黑暗国度旁边，别处找不到。」
+「它们是索里亚人（Thorians）之地来的*利迪*（*lidi*），」她喊道，「索里亚（Thoria）位于可怖之影之地的最外缘。佩卢西达尔诸种族中，只有索里亚人骑*利迪*，因为这种兽除了那黑暗国度旁边，别处找不到。」
 「什么是可怖之影之地？」我问。
-「就是悬在死亡世界下面的那片地方，」黛安答道，「死亡世界永远悬在太阳与佩卢西达尔之间、可怖之影之地的上空，是它在佩卢西达尔的这一部分投下了巨大的阴影。」
+「就是位于死亡世界下面的那片地方，」黛安答道，「死亡世界永远悬在太阳与佩卢西达尔之间、可怖之影之地的上空，是它在佩卢西达尔的这一部分投下了巨大的阴影。」
 
 ===Original===
 I did not fully understand what she meant, nor am I sure that I do yet, for I have never been to that part of Pellucidar from which the Dead World is visible; but Perry says that it is the moon of Pellucidar﻿—a tiny planet within a planet﻿—and that it revolves around the earth’s axis coincidently with the earth, and thus is always above the same spot within Pellucidar.
@@ -118,7 +118,7 @@ That I ever shall see her again seems but remotely possible, for how may I know 
 ===Chinese===
 那趟旅程的恐怖与单调，不必细述。它同把我们从外层世界带到内层世界的那一趟几乎没有分别。由于入地的角度偏斜，这趟多花了将近一天，把我送到了这里的撒哈拉沙漠的沙地上，而不是我希望的美国。
 数月以来，我一直在这里等候白人来。我不敢离开探勘器，生怕再也找不到它——流沙很快就会把它埋掉，那时我重返我的黛安、重返她的佩卢西达尔的唯一指望，便永远完了。
-我是否还能再见她一面，看来希望渺茫；因为我怎知道重返的旅程会在佩卢西达尔的哪一处终结？而没有了北、没有了南、没有了东和西，我又怎能指望穿越那茫茫世界，找到我那失恋的爱人为我悲伤垂泪的那一小点地方？
+我是否还能再见她一面，看来希望渺茫；因为我怎知道重返的旅程会在佩卢西达尔的哪一处终结？而没有了北、没有了南、没有了东和西，我又怎能指望穿越那茫茫世界，找到我那失散的爱人为我悲伤垂泪的那一小点地方？
 
 ===Original===
 ---
@@ -169,5 +169,5 @@ Did the Arabs murder him, after all, just on the eve of his departure? Or, did h
 Does the answer lie somewhere upon the bosom of the broad Sahara, at the end of two tiny wires, hidden beneath a lost cairn? I wonder.
 ===Chinese===
 而每当想起戴维·英尼斯和他的奇异历险，这几个可怕的问题总在纠缠我。
-阿拉伯人到底还是没让他走到动身前夜？还是，他又把那铁怪的鼻子掉向了内层世界？他到达了吗，还是横躺在巨壳深处某处，埋骨沙石？倘若他真的又回到了佩卢西达尔，他是破水而出，钻进某座海上大岛的湖底呢，还是落在某个蛮族之中，离他心之所系的国土千里之遥？
+阿拉伯人到底还是在他动身前夜杀害了他？还是，他又把那铁怪的鼻子掉向了内层世界？他到达了吗，还是横躺在巨壳深处某处，埋骨沙石？倘若他真的又回到了佩卢西达尔，他是钻穿某片浩瀚多岛之海的海底呢，还是落在某个蛮族之中，离他心之所系的国土千里之遥？
 答案会不会就藏在这片浩瀚撒哈拉的某处怀抱里，在两根细导线的尽头，埋在一座无人知晓的石冢之下？我不知道。

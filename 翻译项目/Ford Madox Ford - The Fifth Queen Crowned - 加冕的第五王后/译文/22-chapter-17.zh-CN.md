@@ -1,4 +1,4 @@
-### I
+### I / 第一章
 
 ===Original===
 The Queen was at Hampton, and it was the late autumn. She had been sad since they came from Pontefract, for it had seemed more than ever apparent that the King’s letter to Rome must be ever delayed in the sending. Daily, at night, the King swore with great oaths that the letter must be sent and his soul saved. He trembled to think that if then he died in his bed he must be eternally damned, and she added her persuasions, such as that each soul that died in his realms before that letter was sent went before the Throne of Mercy unshriven and unhouselled, so that their burden of souls grew very great. And in the midnights, the King would start up and cry that all was lost and himself accursed.
@@ -34,11 +34,10 @@ The Bishop Gardiner came up from his See in Winchester. But though he was the he
 Thus for long the Queen was sad; the little Prince very sick; and the King ate no food, but sat gazing at the victuals, though the Queen cooked some messes for him with her own hand.
 
 ===Chinese===
+
 温彻斯特主教加德纳从他的教区上来。他虽是国中教皇派一党的党魁，王后却从他身上得不到多少慰藉。因为他是个阴鸷而专横的主教，喋喋不休地撺掇王后把克兰默从大主教任上撵走，把那职位授给他。玛丽公主也站在他一边，因为她恨不得先取克兰默的脑袋，别的事都在其次——伤她母亲最深的，正是克兰默。再者，他一味纠缠不休，撺掇国王与旧教皇帝结盟，到末了，约莫在诺福克从法兰西回来的前后，国王勃然大怒，一巴掌打在温彻斯特主教脸上，赌咒说他的朋友皇帝是一块朽木板——连路德派诸侯里几个小小的宵小结伙，他都摆脱不掉。
 
 就这样，长久以来王后郁郁不乐；小王子病得沉重；国王则饮食不进，只呆坐着瞪视盘中的肴馔，尽管王后亲手给他做了几样羹汤。
-
----
 
 ===Original===
 One Sunday after evensong, at which Cranmer himself had read prayers, the King came nearly merrily to his supper.

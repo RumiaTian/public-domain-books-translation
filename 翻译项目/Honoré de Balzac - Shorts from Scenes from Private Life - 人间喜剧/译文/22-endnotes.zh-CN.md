@@ -8,5 +8,5 @@
 ===Chinese===
 
 1. 断头台之窗（Fenétre à la Guillotine）。 ↩︎
-2. 拿破仑（Napoleon）。 ↩︎
-3. 零零碎碎（Odds and ends）。 ↩︎
+2. 拿破仑。 ↩︎
+3. 零零碎碎。 ↩︎

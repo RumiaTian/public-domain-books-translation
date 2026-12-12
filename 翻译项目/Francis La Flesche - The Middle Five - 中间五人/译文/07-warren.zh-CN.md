@@ -34,11 +34,12 @@ Jim turned away, looked up into a tree, threw a stone at a bird, and then slowly
 We sat down again to resume our talk about Brush’s little plough, but our minds seemed to turn in another direction.
 
 ===Chinese===
+
 “你去告诉吉德，”沃伦一跃而起，“像他那样的我一个能揍俩，他什么时候想领教，我随时奉陪。”
 
 挑事的人对沃伦的脾气摸得透透的，果然套出了他想要的回答。
 
-我们接着看那具犁，以为同这搬嘴弄舌的家伙的交道到此为止了。吉姆双手插兜，心神不定地走来走去；他踱到小鲍勃坐着的地方，抽出一只长满疣的手，指头点着孩子的脸，齿缝里嘶嘶作响。吉姆从来不放过作践小男孩的机会。鲍勃捂住脸哭起来。我们全都站起；埃德温摆出威胁的架势逼上前去，说：“吉姆，离那孩子远点。你惹他干什么？”
+我们接着看那具犁，以为同这搬嘴弄舌的家伙的交道到此为止了。吉姆双手插兜，心神不定地走来走去；他踱到小鲍勃坐着的地方，抽出一只长满疣的手，指头点着孩子的脸，齿缝里嘶嘶作响。吉姆从来不放过作践小男孩的机会。小鲍勃捂住脸哭起来。我们全都站起；埃德温摆出威胁的架势逼上前去，说：“吉姆，离那孩子远点。你惹他干什么？”
 
 吉姆转过脸，仰头望着一棵树，朝一只鸟扔了块石头，然后慢慢悠悠荡开了。
 
@@ -136,11 +137,12 @@ Isaac, a blustering little chap and one of Gid’s gang overheard me; stepping f
 Warren had heard my words, and acted on them at once, and so released himself from Gideon’s dangerous grasp. Then they went to sparring again. In making a thrust Warren stumbled on a round stone and fell on one knee, before he could rise Gid put in a blow that cut Warren’s under lip. “*Choo-ie!*” exclaimed the friends of Gid. It seemed for a moment as though the victory would be against us. The struggle now became desperate. Gid was blowing hard, but there was still considerable reserve of strength in Warren. Gid repeatedly tried to grasp his antagonist’s waist, but was every time cleverly brought about again to fists.
 
 ===Chinese===
+
 接下来是一场好戏。基甸扑向沃伦，一拳一拳照他脸上招呼，可我们这男孩灵巧地挡开了每一击。两个男孩在圈子里转来转去地厮打，谁也占不到上风。有一阵谁都没挨着要紧的拳头，末了，一个疏忽，沃伦左肋重重挨了一记，打得他直抽气；吉德那伙人齐声欢呼：“Choo-ie！”6 得了这一手，基甸胆子放大，抡得没了章法；沃伦又太急着没到火候就还上一记好拳。吉德又朝对手肋部来了一下，拳够不着；沃伦直取吉德的脸；他一闪，却慢了半拍，耳朵上结结实实蹭了沃伦一记指节。“Choo-ie！”莱斯特和我们大伙儿为这一手叫好；可吉德下一招让我们心里一沉——他趁沃伦双臂扬起，忽然拦腰把他抱住了。吉德下巴抵住沃伦胸口，往回坐劲。沃伦想拧他的脖子；可不顶用，沃伦在慢慢吃不住。他要是一倒，这一仗就是基甸赢了。
 
 “胳膊从他胳膊底下穿上去，往外撑！”我低声对沃伦说。我忍不住。
 
-艾萨克（Isaac），一个咋咋呼呼的小家伙、吉德一伙的，偷听了我的话；他跨上一步，指头点着我说：“弗兰克，你知道这不公平，我们不兴这样。”
+以撒（Isaac），一个咋咋呼呼的小家伙、吉德一伙的，偷听了我的话；他跨上一步，指头点着我说：“弗兰克，你知道这不公平，我们不兴这样。”
 
 “你们干的比这过分，”我回敬。“你们四个在教室里一齐扑过我；那公平吗？可我把你们揍了！等沃伦和吉德分出胜负，再轮到收拾你！”
 

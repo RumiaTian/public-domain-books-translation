@@ -388,12 +388,12 @@ A moment’s respite.﻿ ﻿…
 ---
 
 ===Chinese===
+
 可他浑身的感官都烧得雪亮。思想并不是美丽而抚慰人心的天使，不是舒缓的音乐、轻盈的笑语，也不是闪着生命奇彩的带翅意象。不。它是苦难，真实得可怕。它从四面八方擒住他，撕咬他。把他推向想象的绝壁。真可怕。他害怕了。因为思想是一只可怖的虎，爪子扒住他那一小份灰质，掐他、撕他，用无情的凶残折磨他。哦，一千个人生的念头，在一个狂乱的嘲弄狂欢会上，齐朝他尖声怪叫！……
 
 他悬在一个悬垂于太空的世界的正中。一行熟悉的诗句像一蓬火苗，照亮了他幻境中那辽阔而拥挤的无垠。
 
-> Et l’âme du monde est dans l’air.
-> ——世界之魂，正在空气之中。
+> 世界之魂，正在空气之中。（*Et l』âme du monde est dans l』air.*）
 
 一瞬的喘息。……
 
@@ -421,11 +421,12 @@ A thousand pins were pricking Ray’s flesh and he was shouting for Jake, but hi
 It was high morning and time to go to the train. Jake had picked up the empty little folds of paper from the floor and restored them to his pocket. He knew what had happened to them, and guessed why. He went and called the first and fourth waiters.
 
 ===Chinese===
+
 而世界成了一座蓝色乐园。一切都浸在天堂般绚烂的蓝色里。林莽是蓝的，溪流是蓝的，男人女人和走兽也是蓝的，看着悦目，爱着悦心。他是飞翔的蓝鸟，是恋爱中的蓝蜥蜴。生活满是蓝色的幸福。禁忌、恐怖与刑罚统统化作新的异教欢愉，东方蓝色的狂欢纵欲，遍地奇花红果，有小天使、炽天使、物神、阳具神，和一切至高无上的神祇。……
 
 一千根针在扎雷的皮肉，他大喊着叫杰克，可声音微弱得连自己都听不见。杰克把他搂在怀里，想扶他站起身。他却瘫软下去，靠在铺架上。浑身的肌肉都松了，细胞凉了，生命的节律也被按住了。
 
-已是大天亮，该动身去年边了。杰克把地上的空纸褶拾起来，放回了自己的口袋。他知道那些纸包遭了什么事，也猜得到是为什么。他去叫了一号侍者和四号侍者。
+已是大天亮，该动身去车那边了。杰克把地上的空纸褶拾起来，放回了自己的口袋。他知道那些纸包遭了什么事，也猜得到是为什么。他去叫了一号侍者和四号侍者。
 
 ===Original===
 The chef bulked big in the room, dressed and ready to go to the railroad yards. He gave a contemptuous glance at Jake looking after Ray and said: “Better leave that theah nigger professor alone and come on ’long to the dining-car with us. That theah nigger is dopey from them books o’ hisn. I done told bef oh them books would git him yet.”

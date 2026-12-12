@@ -94,11 +94,10 @@ He turned his horse’s head along the road and beckoned the general towards him
 She clenched her fingers on her crop and looked towards Gunning.﻿ ﻿… If she was going to be asked by the Countess through old Campion to pack up, bag and baggage, and leave the house she would at least get what she could out of that fellow whom she had never yet managed to approach.
 
 ===Chinese===
+
 「该死，我得去收拾收拾冈宁那家伙！」
 他拨转马头上了大路，用马鞭柄招呼将军跟上去。将军回头望她，眼光里带着恳求；可西尔维娅知道，她只能原地停着，等将军的嘴唇转达菲特尔沃思的裁断。连跟菲特尔沃思来一场弦外之音（*sous-entendus*）的对决，都没她的份。
 她把手指攥紧在马鞭上，朝冈宁那边望去。……万一伯爵夫人要通过老坎皮恩请她卷铺盖、连箱带柜搬出宅子，她好歹也要从那个她至今没能搭上话的家伙身上捞点什么。
-
----
 
 ===Original===
 The horses of the general and Fittleworth, relieved to be out of the neighbourhood of Sylvia’s chestnut, minced companionably along the road, the mare liking her companion.
@@ -313,12 +312,11 @@ He said:
 “You poor bitch! You poor bitch! The riding has done it!”
 
 ===Chinese===
+
 她说：
 「见鬼，格罗比大树是我叫砍的：不是那个铁皮曼特农。可是，我凭我的救主起誓，我决不撕另一个女人胎里的孩子！」
 他说：
 「你这可怜的母狗！你这可怜的母狗！是骑马骑出来的！」
-
----
 
 ===Original===
 She swore to herself afterwards that she had heard him say that, for at the time she had had too many emotions to regard his speaking as unusual. She took, indeed, a prolonged turn in the woods before she felt equal to facing the others. Tietjens’s had its woods onto which the garden gave directly.

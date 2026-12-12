@@ -156,9 +156,9 @@ The error with regard to these new forms of building is the attempt to universal
 In strict justice to our better sort of mechanical architecture, I must point out that the error of the mechanolators is precisely the opposite error to that of the academies. The weakness of conventional architecture in the schools of the nineteenth century was the fact that it applied only to a limited province: we knew what an orthodox palace or post office would be like, and we had even seen their guilty simulacra in tenement-houses and shopfronts; but no one had ever dared to imagine what a Beaux Arts factory would be like; and such approaches to it as the pottery works in Lambeth only made the possibility more dubious. The weakness of our conventional styles of architecture was that they stopped short at a province called building﻿—which meant the province where the ordinary rules of esthetic decency and politeness were completely abandoned, for lack of a precedent.
 
 ===Chinese===
-机械建筑真正获得成功的领域，是那些没有因袭先例的领域；在那里，结构通过同情地顺应材料与功能之限制，获得了一种绝对形式感。正如桥梁概括了早期工业主义最好的东西，现代地铁车站、现代午餐室、现代工厂，以及它在教育上的对应物现代学校，都常常被铸进这样的模型，足以成为瞩目的审美成就。在亚里士多德的意义上，每一种目的都包含着一种内在的形式；一座工厂、午餐室或谷仓，若构想得聪明，自然会变成一种在各个方面都与学校里供奉的先例截然不同的结构。
+机械建筑真正获得成功的领域，是那些没有因袭先例的领域；在那里，结构通过同情地顺应材料与功能之限制，获得了一种绝对形式感。正如桥梁概括了早期工业主义最好的东西，现代地铁车站、现代午餐室、现代工厂，以及它在教育上的对应物现代学校，都常常被铸进这样的模型，足以成为瞩目的审美成就。在亚里士多德的意义上，每一种目的都包含着一种内在的形式；一座工厂、午餐室或谷物提升仓，若构想得聪明，自然会变成一种在各个方面都与学校里供奉的先例截然不同的结构。
 
-否认源自机械的审美价值，是一种鲁莽的审美偏执：机器使之成为可能的洁净表面、硬朗线条、经过校准的完美，带着一种与手工之美全然不同的美——但它往往确实是一种美。我们对有用之物与纯功利结构之形式的新敏感，是一个极好的迹象；这种敏感最先出现在艺术家中间，并不奇怪。我们的许多发电厂气象庄严；我们的许多现代工厂洁净、轻盈而利落，以无误的逻辑与技巧设计而成。同那些建筑师在其中美化了自己的怪僻、或谄媚于炫耀性浪费之祭仪的建筑并置，我们的工业厂房至少拥有诚实、真挚，以及形式与功能的一种内在和谐。不过，这些美德并非机器技术独具的东西，因为现代工厂与新英格兰的老磨坊共有它们，现代谷仓与宾夕法尼亚谷仓（Pennsylvania barn）共有它们，轮船与快速帆船共有它们，飞机库与城堡也共有它们。
+否认源自机械的审美价值，是一种鲁莽的审美偏执：机器使之成为可能的洁净表面、硬朗线条、经过校准的完美，带着一种与手工之美全然不同的美——但它往往确实是一种美。我们对有用之物与纯功利结构之形式的新敏感，是一个极好的迹象；这种敏感最先出现在艺术家中间，并不奇怪。我们的许多发电厂气象庄严；我们的许多现代工厂洁净、轻盈而利落，以无误的逻辑与技巧设计而成。同那些建筑师在其中美化了自己的怪僻、或谄媚于炫耀性浪费之祭仪的建筑并置，我们的工业厂房至少拥有诚实、真挚，以及形式与功能的一种内在和谐。不过，这些美德并非机器技术独具的东西，因为现代工厂与新英格兰的老磨坊共有它们，现代谷物提升仓与宾夕法尼亚谷仓（Pennsylvania barn）共有它们，轮船与快速帆船共有它们，飞机库与城堡也共有它们。
 
 关于这些新的建筑形式，错误在于试图把单纯的过程或形式加以普遍化，而不是试图把它们据以构想的那种科学精神加以普遍化。为住宅做设计时除了居住者的生理必需之外一概无视，这种设计出自一种狭隘的科学观——它止步于物理学与力学，忽略了生物学、心理学与社会学。如果说给钢架装饰铁铸的丰饶角和花朵是坏审美，那么把家宅设计得仿佛婴儿是从孵化器里孵出来的、仿佛使世界运转的是轮子而不是爱与饥饿，同样是坏审美。在工业主义的第一乐章里，是感伤谬误（pathetic fallacy）使技术的新成就残废变形；今天困扰我们的则是冥府谬误（plutonic fallacy），它把它触到的一切生命都变成金属。
 
@@ -174,9 +174,9 @@ In sum, the best modern work does not merely respect the machine: it respects th
 It has been a genuine misfortune in America that, as Mr. Sullivan bitterly pointed out in *The Autobiography of an Idea*, the growth of imperialism burked the development of a consonant modern style. In Europe, particularly in Finland, Germany, and the Netherlands, the best American work has been appreciated and followed up, and as so often happens, exaggerated; so that the esthetic appreciation of the machine has been carried across the Atlantic and back again, very much in the way that Emerson’s individualism was transformed by Nietzsche and became the mystic doctrine of the Superman. Some of the results of this movement are interesting and valid: the work of the Dutch architects, for example, in the garden suburbs around Amsterdam: but what pleases one in these new compositions is not the mechanical rigor of form but the playfulness of spirit﻿—they are good architecture precisely because they are something more than mere engineering. Except for a handful of good precedents, our mechanical work in America does not express this vitality. The machine has stamped us; and we have not reacted.
 
 ===Chinese===
-现代主义者说，大量的营造应当讲同一种语言，这是对的；他试图追随沙利文先生去寻求一条「宽到不容例外的规则」，也是好事。然而现代主义者糊涂的地方，在于他把现代形式的「词典」（dictionary）——其粗陋的元素陈列在我们的工厂、摩天楼和谷仓里——当作在任何意义上都等价于它们的创造性表达。迄今为止，我们的机械建筑是一种结构上的世界语（Esperanto）：它有词汇而没有文学，一旦越出其语法的基本元素，它只能把罗马人、希腊人和中世纪建造者留下的高贵诗篇与史诗，拙劣地译成它自己的语言。
+现代主义者说，大量的营造应当讲同一种语言，这是对的；他试图追随沙利文先生去寻求一条「宽到不容例外的规则」，也是好事。然而现代主义者糊涂的地方，在于他把现代形式的「词典」（dictionary）——其粗陋的元素陈列在我们的工厂、摩天楼和谷物提升仓里——当作在任何意义上都等价于它们的创造性表达。迄今为止，我们的机械建筑是一种结构上的世界语（Esperanto）：它有词汇而没有文学，一旦越出其语法的基本元素，它只能把罗马人、希腊人和中世纪建造者留下的高贵诗篇与史诗，拙劣地译成它自己的语言。
 
-的确，现代主义的领袖们并没有犯他们某些崇拜者所犯的错误：弗兰克·劳埃德·赖特（Frank Lloyd Wright）先生的游乐亭与旅馆，既不像工厂，也不像车库或谷仓：它们或许体现着同样的倾向，但那是相对于一套完全不同的人的目的而言的。在一个重要的特征上，赖特先生的风格已经背对了整个工程的世界：钢笼子宜于垂直的摩天楼，而赖特先生的设计却是草原本身的产物——低伏的水平线条、平缓的屋顶，同时又以它们的色彩与装饰，抗拒着工程结构那种中性的灰、黑或红。
+的确，现代主义的领袖们并没有犯他们某些崇拜者所犯的错误：弗兰克·劳埃德·赖特（Frank Lloyd Wright）先生的游乐亭与旅馆，既不像工厂，也不像车库或谷物提升仓：它们或许体现着同样的倾向，但那是相对于一套完全不同的人的目的而言的。在一个重要的特征上，赖特先生的风格已经背对了整个工程的世界：钢笼子宜于垂直的摩天楼，而赖特先生的设计却是草原本身的产物——低伏的水平线条、平缓的屋顶，同时又以它们的色彩与装饰，抗拒着工程结构那种中性的灰、黑或红。
 
 总之，最好的现代作品不仅尊重机器：它尊重使用机器的人。倒是那些次要的艺术家与建筑师，由于无力驾驭和塑造机器的产品，才把机器赤裸裸地神化，正如音乐喜剧的制作人以一种类似的无可奈何的崇拜心态「神化」了美国姑娘——仿佛机器或者姑娘需要这种神化似的。
 
@@ -207,7 +207,7 @@ The architecture of other civilizations has sometimes been the brutal emblem of 
 We have attempted to live off machinery, and the host has devoured us. It is time that we ceased to play the parasite: time that we looked about us, to see what means we have for once more becoming men. The prospects of architecture are not divorced from the prospects of the community. If man is created, as the legends say, in the image of the gods, his buildings are done in the image of his own mind and institutions.
 
 ===Chinese===
-一个把建筑仅仅看作机器的文明，其结局是把人仅仅看作机器的看管者：于是它挫折或转移了那些更富生机的冲动——那些本可引向土地的耕作或幼儿的明智照料的冲动。人们盲目地反叛，为自己的错误在自己身上施行报复：于是那有着明亮浴室、雅致炉子、精巧垃圾处理系统的现代机械化住宅，越来越成了一处要逃离的东西。无处不在的车库的真正借口是：在地铁与住宅机器组成的机械化环境里，总得留出一条逃逸与补偿的通道。尽管周日的乘车出游，在驶出大城市的拥挤公路上可能令人苦恼，它还是比较困守在一个不适合人类永久居住的街区要好上一等。在所有这些冷冰冰的商业完美之中，对某种救赎性质的恩典的需求如此强烈，以至于手工技艺重新受到惠顾，其方式定会让罗斯金（Ruskin）大为惊讶，而更大胆的那类室内装饰师，正忙着恢复玻璃罩与蜡花那些标志着维多利亚时代的伤感玩意儿。这是对现代工业与科学之伟大成就的一条漂亮评语；不过，人愚蠢一点，或许总比被彻底非人化来得好。
+一个把建筑仅仅看作机器的文明，其结局是把人仅仅看作机器的看管者：于是它挫折或转移了那些更富生机的冲动——那些本可引向土地的耕作或幼儿的明智照料的冲动。人们盲目地反叛，为自己的错误在自己身上施行报复：于是那有着明亮浴室、雅致炉子、精巧垃圾处理系统的现代机械化住宅，越来越成了一处要逃离的东西。无处不在的车库的真正借口是：在地铁与住宅机器组成的机械化环境里，总得留出一条逃逸与补偿的通道。尽管周日的乘车出游，在驶出大城市的拥挤公路上可能令人苦恼，它还是比困守在一个不适合人类永久居住的街区要好上一等。在所有这些冷冰冰的商业完美之中，对某种救赎性质的恩典的需求如此强烈，以至于手工技艺重新受到惠顾，其方式定会让罗斯金（Ruskin）大为惊讶，而更大胆的那类室内装饰师，正忙着恢复玻璃罩与蜡花那些标志着维多利亚时代的伤感玩意儿。这是对现代工业与科学之伟大成就的一条漂亮评语；不过，人愚蠢一点，或许总比被彻底非人化来得好。
 
 其他文明的建筑，有时是武士的野蛮徽记，像亚述人的建筑那样；而我们今天美国的建筑所落到的命运，则是被固定、被定型、一片空白，像机器人的心智。机器时代产生了一种只配车床与发电机栖居的建筑：我们对科学的运用残缺而片面，忘记了既有一门关于物的科学，也有一门关于人的科学。不符合这一总体描述的建筑，要么是手工业时代的贵族遗物，只有富人享受得起，要么是想廉价地模仿手工方式与姿态的逃逸性尝试。
 

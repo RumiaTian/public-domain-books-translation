@@ -1,4 +1,4 @@
-### II
+### II / 第二章
 
 ===Original===
 Gardiner, Bishop of Winchester, had builded him a new tennis court in where his stables had been before poverty had caused him to sell the major part of his horseflesh. He called to him the Duke of Norfolk, who was of the Papist cause, and Sir Henry Wriothesley who was always betwixt and between, according as the cat jumped, to see this new building of his that was made of a roofed-in quadrangle where the stable doors were bricked up or barred to make the grille.

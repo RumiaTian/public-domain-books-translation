@@ -10,8 +10,6 @@ Miriam propped *The Story of Adèle* open against the three Bibles on the dressi
 
 《忧郁的解剖》不会像《费尔柴尔德一家》那样金光闪闪……“大车此刻驶到一片极其幽荫美丽的树林旁”；“礼貌与文雅使人人变得可爱”；可它会是圆润而真实的，不像《索尔特科茨》那样只是一味阴冷呻吟。单是题目就够她在茶点时受用了。忧郁——的——解剖，还有密密排印的书页的模样，和东一句西一句的句子。珀恩姐妹们不会相信她真想要它摆在桌上。姑娘们会瞪眼。《阿黛尔的故事》读完之后她就得另找一本书；或者借一本。南茜·威尔基（Nancie Wilkie），吃茶时背对着关上的钢琴、面对深绿窗帘遮成昏暗一片的大窗，读《尼古拉斯·尼克尔贝》（Nicholas Nickleby）。狄更斯全集里偏偏就是最可能落到她手里的那一本。南茜读完后想借是办不到的。读这样题目的书是办不到的。《大卫·科波菲尔》（David Copperfield）还行；还有《匹克威克外传》（The Pickwick Papers）。《小杜丽》（Little Dorritt）——《双城记》（A Tale of Two Cities）——《老古玩店》（The Old Curiosity Shop）。这些也有些可疑。
 
----
-
 ===Original===
 Adèle﻿—the story of Adèle. The book had hard, unpleasant covers with some thin cottony material﻿—bright lobelia blue﻿—strained over them and fraying out at the corners. Over the front of the cover were little garlands and festoons of faded gold, and in the centre framed by an oval band of brighter gold was the word Adèle, with little strong tendrils on the lettering. There was some secret charm about the book. The strong sunlight striking the window just above the coarse lace curtains that obscured its lower half, made the gilding shine and seem to move﻿—a whole wild woodland. The coarse white toilet-cover on the chest of drawers, the three Bibles, the little cheap mahogany-framed looking-glass, Nancie Wilkie’s folding hand-glass, the ugly gas bracket sticking out above the mirror, her own bed in the corner with its coarse fringed coverlet, the two alien beds behind her in the room, and the repellant washstand in the far corner became friendly as the sun shone on the decorated cover of the blue and gold book.
 
@@ -21,8 +19,6 @@ She propped it open again and began tidying her hair. It must be nearly teatime.
 阿黛尔——阿黛尔的故事。这书有硬硬的、不舒服的封皮，绷着一层薄薄的棉绒料子——鲜亮的半边莲蓝——四角磨得起了毛边。封面正面是一圈圈褪了色的小花环和花彩，正中一圈更亮的金色椭圆带里框着“阿黛尔”几个字，字母上生着细细有力的卷须。这书有一种隐秘的魅力。强烈的阳光从粗花边窗帘上方照进窗来——窗帘遮着窗的下半截——照得烫金闪闪发亮、仿佛在动——一整片野树林子。五斗柜上粗糙的白色梳妆罩、三本《圣经》、小小的廉价红木框镜子、南茜·威尔基的折叠手镜、镜子上方难看地伸出来的煤气灯架、她自己在角落里那张盖粗边流苏床罩的床、她身后屋里两张外人的床、还有远处角落那张讨厌的洗脸架，全都变得友好起来，因为太阳照在这本蓝金封皮的书的装饰封面上。
 
 她把它重新支开，开始收拾头发。快到茶点时间了。一个句子撞进她的眼睛。“阿黛尔早年岁月所系的老城堡，坐落在一座高墙花园的中央。城堡一侧是一道平台，俯瞰着一片可爱的花床。再往外是一座小游园，围着矮矮的墙，小径纵横，路旁栽着玫瑰树。高墙上几乎看不见地藏着一扇小门。门开着的时候，可以望进去看见一座深深的果园。”第一遍茶铃响了。在无尽夏天里翩然来去的阿黛尔的身影，又变回了一行行黑铅字。转眼姑娘们就要冲上楼来了。米丽亚姆合上书，转向炫目的窗。太阳正照在白杨夹道的豁口上方。一条明黄的路径穿过公共板球场的绿茵向上延伸，穿过白杨夹道，消失在更远的绿荫里，划出一道弧线——那是它环绕公园湖泊的起点。小路上缓缓走来一个小小的身影，黑衣裳穿得鼓鼓囊囊。在这明亮的景象里它显得可怜地小、可怜地暗淡。午后的炽亮围绕着它。它像是一件剩下的东西。这可怎么解释呢？走近了，它好像变了。它变得真实了。它急急地赶路，全不理会午后的壮丽，迈着滚动似的小步子，像小孩子歪歪扭扭的学步，怀里抱着一大张报纸，虽然一丝风也没有，那大张的纸页却鼓胀着，小小的手几乎拢不住。那顶插羽毛的帽子有一副被风吹歪的放肆劲儿。在这样一个纹丝不动的下午。它想着心事一路走来，想着想着，还有点生气。多怪的一个小东西，米丽亚姆喃喃道，一边鄙夷自己的用词，一边欣赏这个塞满心思的、邋遢衣裳的小包裹。真恶劣，竟染上了那种下流的俚语——还不是真正的俚语。只是北伦敦式的讥诮。嚯——多*怪*的一个小东西，她出声宣布，整个人贴在窗上。她涨红了脸，认出来自己一直盯着看的，是急急赶来主持茶点的珍妮·珀恩小姐。
-
----
 
 ===Original===
 “We’ve been to Jones’s this afternoon, Miss Jenny.”
@@ -86,8 +82,6 @@ Miriam gave herself up to the luxury of reading Adèle to the accompaniment of b
 
 “他们摆出来了，”特里克西·桑德森（Trixie Sanderson）用天鹅绒般的嗓音说，“他们把圣诞节的一些东西摆出来了，珍妮小姐。”最后一个字上她尖利地清了清嗓子，又用一声叹息把声音抹下去。一阵无声的笑沿着桌子传开，到米丽亚姆这里停住了；她着迷地朝对面的特里克西望去。特里克西穿着她最好的裙子，一条裁得宽松的棕色棉绒裙，柔软的褐色脖子上围一圈深深的蕾丝领。她的脖子和娇嫩苍白的脸藏在活泼光亮的褐色鬈发的荫翳里。她的小脑袋从书上方侧过来，一副探问的神气。她那又坏又快的棕色眼睛，有一只正安详地垂着薄薄的眼睑。
 
----
-
 ===Original===
 She uttered a second gentle sigh and once more cleared her throat, accompanying the sound with a rapid fluttering of the lowered lid.
 
@@ -132,7 +126,7 @@ A resounding slam came up from the kitchen.
 Smothering a convulsion, Miriam sat dumb. Her thwarted expectations ranged forth beyond control, feeling swiftly and cruelly about for succour where she had learned there was none.﻿ … Nancie, her parents abroad, her aunt’s house at Cromer, with a shrubbery, the cousin from South Africa coming home to Cromer, taking her out in a dogcart, telling her she was his guiding star, going back to South Africa; everything Nancie said and did, even her careful hair-brushing and her energetic upright walk, her positive brave way of entering a room, coming out through those malicious pinpoints﻿—things she said about the Misses Perne and the girls, things she whispered and laughed, little rhymes she sang with her unbearable laugh.
 
 ===Chinese===
-米丽亚姆回到她的书上。阿黛尔的故事已经翻过了好几页她没有消化的书页。“‘我的孩子，’她读到，‘重要的是要记住’”——她一路扫下去，拼出一幅图景：一个女人同阿黛尔沿着那魔法平台散步，说着话——那些词句阴郁地啃啮着景色的美。翻检后面几章，她发现尽是谈话、议论、情境、争执，“忙乱”——全都无事生非。她翻回开头那段描写，又接住了那片光。可这一次，它被那些饶舌女人的预告罩上了阴影。书里所有的就这些了。阿黛尔的故事，她读完了。
+米丽亚姆回到她的书上。阿黛尔的故事已经翻过了好几页她没有消化的书页。“我的孩子，”她读到，“重要的是要记住”——她一路扫下去，拼出一幅图景：一个女人同阿黛尔沿着那魔法平台散步，说着话——那些词句阴郁地啃啮着景色的美。翻检后面几章，她发现尽是谈话、议论、情境、争执，“忙乱”——全都无事生非。她翻回开头那段描写，又接住了那片光。可这一次，它被那些饶舌女人的预告罩上了阴影。书里所有的就这些了。阿黛尔的故事，她读完了。
 
 楼下厨房传上来砰的一声大响。
 
@@ -149,8 +143,6 @@ Charlotte. Charlotte carried about a faint suggestion of relief. Miriam fled to 
 ……比迪还一阵一阵地抖着，无声地、卑屈地、瞟着眼笑；她的继母，她那个犯羊痫风的小弟弟，她在马盖特（Margate）的假期，“坐在双座脚踏车（bicyka，bicycle 的怪腔）的座儿上你多俏”——比迪给米丽亚姆带来一种最深重的囚禁感，困在她初来班伯里公园时便威胁过她的那股怪异影响里。比迪在这影响里，是它不假置疑的一部分。她觉得她能够以某种方式、以某一种色彩或音调，把比迪生活的整幅织物一路认识到底，无论她自己会遭遇到什么。可她从这尝试转过身去——任何完整认识的努力，都有全然绝望之虞。特里克西也是，家就在班伯里帝国剧院对面。……米丽亚姆在飞快的思绪里滑过了这一环——一个名叫朱利安（Julian）的哥哥，专拍姑娘们的快照，一个又一个又一个的姑娘，有时候还“喝高了”。……
 
 夏洛特。夏洛特身上带着一缕淡淡的宽解。米丽亚姆逃向她——她坐在那里，花园的光落在她发上，方才苦恼的余红又被自己的逗乐重新点起，那保护的、有担当的微笑从她无尽蔚蓝的眼睛里照出来。她在学校里那份勤勤恳恳的生活背后，是一个乡下的家，一处远远的什么地方的一座农场。做个农场主的女儿，她当然觉得可怕。她自己显然也知道，所以很少提起。可她那双红色的大手，握着课本那么不相称，却叫人安心；还有她那带胸兜的荷兰麻布围裙，衬着她鲜活的气色——喜欢黄油吗？拿一朵毛茛贴在下巴底下——给米丽亚姆带来一幅农场的图景：鲜绿丛中一处白色，有奶房，有清晨的鸡啼，山坡上奶油白的羊群。这一切都随她坐在桌边读着《点灯人》（The Lamplighter）。她向珍妮小姐解释时那宽厚沙哑的嗓音，本来就满含着这一切。可这一切都过去了。她也来到了班伯里公园。她似乎并不介意班伯里公园。她要用功读书，将来做家庭教师。她显然觉得自己正得着一个天大的机会——她十五岁，完全“没有教养”。她怎么可能被造就成家庭教师？也许是那种育儿室的女教师，给农场人家用的。可农场不要书本和操心。米丽亚姆想把她放回她的农场里去，有时她的思绪还疲倦地掠过一个念头：跟她一起去。不过，也许她离家是因为父亲养不起她了？她甜甜地坐在那里，平常、善良而结实，那个小小的问题绕着她转。那仿佛专门属于她的金色光，来自一座伦敦的花园，一座虚幻的北伦敦花园。它小小的空间里回荡着隔壁聋哑学校的噼啪和喊叫。
-
----
 
 ===Original===
 Miss Jenny left *The Standard* with Miriam after tea, stopping suddenly as she made her uncertain way from the tea-table to the door and saying absently, “Eh, you’d better read this, my dear. There’s a leader on the Education Commission. Would ye like to? Yes, I think you’d better.” Miriam accepted the large sheets with hesitating expressions of thanks, wondering rather fearfully what a leader might be and where she should find it. She knew the word. Her mother read “the leaders” in the evening﻿—“excellent leader” she sometimes said, and her father would put down his volume of *Proceedings of the British Association*, or Herbert Spencer’s *First Principles*, and condescendingly agree. But any discussion generally ended in his warning her not to believe a thing because she saw it in print, and a reminder that before she married she had thought that everything she saw in print was true, and quite often he would go on to general remarks about the gullibility of women, bringing in the story of the two large long-necked pearly transparent drawing-room vases with stems and soft masses of roses and leaves painted on their sides that she had given too much for at the door to a man who said they were Italian. Brummagem, Brummagem, he would end, mouthing the word and turning back to his book with the neighing laugh that made Miriam turn to the imagined picture of her mother in the first year of her married life, standing in the sunlight at the back door of the Babington house, with the varnished coach-house door on her right and the cucumber frames in front of her sloping up towards the bean-rows that began the kitchen garden; with her little scallopped bodice, her hooped skirt, her hair bunched in curls up on her high pad and falling round her neck, looking at the jugs with grave dark eyes. And that neighing laugh had come again and again all through the years until she sat meekly, flushed and suffering under the fierce gaslight, feeling every night of her life winter and summer as if the ceiling were coming down on her head, and read “leaders” cautiously, and knew when they were written in “a fine chaste dignified style.” But that was *The Times*. *The Standard* was a penny rag and probably not worth considering at all. In any case she would not read it at evening study. She had never had a newspaper in her hand before as far as she could remember. The girls would see that she did not know how to read it, and it would be snubby towards them to sit there as if she were a Miss Perne, scrumpling a great paper while they sat with their books. So she read her textbooks, a page of Saxon Kings with a ten-line summary of each reign, a list of six English counties with their capitals and the rivers the capitals stood on and the principal industries of each town, devising ways of remembering the lists and went on to *Bell’s Standard Elocutionist*. She had found the book amongst the school books on the schoolroom shelves. It was a “standard” book and must therefore be about something she ought to know something about if she were to hold her own in this North London world. There had been no “standard” books at school and the word offended her. It suggested fixed agreement about the things people ought to know and that she felt sure must be wrong, and not only wrong but “common”﻿ … standard readers﻿ … standard pianoforte tutors. She had learned to read in *Reading Without Tears*, and gone on to *Classical Poems and Prose for the Young*, her arithmetic book instead of being a thin cold paper-covered thing called *Standard I*, had been a pleasant green volume called *Barnard Smith*, that began at the beginning and went on to compound fractions and stocks. There was no *Morris’s Grammar* at Banbury Park, no Wetherell or *English Accidence*, no bits from *Piers Plowman* and pages of scraps of words with the way they changed in different languages and quotations, just sentences that had made her long for more﻿ … “up-clomb”﻿ … “the mist up-clomb.” She opened *Bell’s Standard Elocutionist* apprehensively, her mind working on possible meanings for elocutionist. She thought of ventriloquist and wondered dismally whether it was a book of conjuring tricks. It was poems, poems and prose, all mixed up together anyhow. The room was very still, the girls all sitting reading with their backs to the table so that nobody “poked.” She could not go on vaguely fluttering pages, so she read a solid-looking poem that was not divided up into verses.
@@ -170,8 +162,6 @@ Miss Jenny left *The Standard* with Miriam after tea, stopping suddenly as she m
 ===Chinese===
 ……“宁可对着月亮狂吠，也不做这样的罗马人，宁可对着月亮狂吠，也不做这样的罗马人。”南茜飞快地咕哝着，晃着两只脚。读一样会把她整个带走、却什么也教不会她的东西，而姑娘们正为礼拜一温书，这可不公平。她犹豫了一下，翻过一页。她看到那首诗很快开始散成一个个带引号的句子；有谁在大惊小怪。她一口气翻过好几页，看见了“汉诺威”这个词。“哈默林城在布伦瑞克，紧挨着有名的汉诺威城。”这可抵挡不住。可她必须改一天读它，离开这满屋煤气灯的房间、离开姑娘们的压力。这些诗行是魔法；可那把她卷到德国城里去的一阵急流——那城的样子、气味和声音，尖顶的房子，柴火，市民们（Bürger）——已经烧得她两颊发烫，把她抛出了正经教师的心境。她想站起来，拉起遮着花园的百叶帘，对着姑娘们高声朗诵这首诗。她们会瞪眼、会咯咯笑、会以为她疯了。“山疯啦。”南茜会咕哝。“班伯里公园有一座山，包着黄树皮。”——南茜对她的形容。姑娘们就是这样看她的硬头发的——她们还以为她“四十岁光景”。嗯，也是真的。实际上她就是。她继续把贝尔举在脸前，摊开在一页散文上，眼睛盯着交叠的膝盖那边一点的琴键。它唤起了各班姑娘们的手的样子和感觉——下午的练琴归她督着——那些古怪地移动着的手，那些专注的脸，那一页页糟糕的、不入流的乐谱，名字起得吓人、出自英国作曲家之手的东西，还有那一年年、一季季、一点钟一点钟练琴的全无用处。
 
----
-
 ===Original===
 Presently the bread and butter and milk came up for the girls, and then there was prayers﻿—the three servants lined up in front of the bookshelves; cook wheezing heavily, tall and thin and bent, with a sloping mobcap and a thin old brown face with a forehead that was like a buttress of shiny bone and startling dark eyes that protruded so that they could be seen even when she sat looking down into her lap; and Flora the parlourmaid, short and plump and brown with an expression of perfectly serene despair, this was part of Miriam’s daily bread; and Annie the housemaid, raw pink and gold and grinning slyly at the girls﻿—Miss Perne, sitting at the head of the table with the shabby family Bible and the book of family prayers, Miss Jenny and Miss Haddie one on each side of the fireplace, Miss Jenny’s feet hardly reaching the floor as she sat bunched on a high schoolroom chair, Miss Haddie in her cold slate-grey dress sitting back with her thin hands clasped in her lap, her grey face bent devotionally so that her chin rested on her thin chest, her eyes darting from the servants to the girls who sat in their places round the table during the time it took Miss Perne to read a short psalm. Miriam tried to cast down her eyes and close her ears. All that went on during that short interval left her equally excluded from either party. She could not sit gazing at Flora, and Miss Perne’s polite unvarying tone brought her no comfort. She sometimes thought longingly of prayers in Germany, the big quiet *Saal* with its high windows, its great dark doors, its annex of wooden summer-room, *Fräulein’s* clear, brooding undertone, the pensive calm of the German girls; the strange mass of fresh melodious sound as they all sang together. Here there seemed to be everything to encourage and nothing whatever to check the sudden murmur, the lightning swift gesture of Nancie or Trixie.
 
@@ -185,8 +175,6 @@ After the Lord’s Prayer, a unison of breathy mutterings against closed fingers
 珀恩小姐的诗篇一念完，大家便齐刷刷转身跪下。米丽亚姆把手肘抵在椅子的藤座上，盘算着晚饭时该怎样对珍妮小姐交代那份报纸——珀恩小姐正一板一眼地祈求，愿他们都能得着神话语纯净的灵奶，并因此长大。
 
 主祷文念过——一阵气声的咕哝合着捂在闭起的指缝上——大家起身。仆人们鱼贯出屋，珀恩姐妹们跟在后面。珀恩小姐在门口停住，同上楼就寝的姑娘们一一握手，才去门厅对面的小起居室同妹妹们会合。一个仆人几乎立刻端着托盘重新出现，把东西分放在长桌壁炉那一头，回厨房的路上顺手摇了摇门厅里的小铃。珀恩姐妹们又鱼贯穿过门厅回来。
-
----
 
 ===Original===
 “Eh, Deborah, are ye sure?” said Miss Jenny, getting into her chair at Miss Perne’s right hand.
@@ -256,8 +244,6 @@ Miss Perne spoke in a clear, high, narrative tone that seemed each moment on the
 ===Chinese===
 珀恩小姐用一种清亮高亢的叙事腔说着，仿佛每一刻都要迸出得意的笑，秀气的头高高昂着，细皱纹的脸因忍着的快意而微微皱起。米丽亚姆逼真地看见了公园里的那幅图景：可怕的、寒碜的、脏兮兮的湖子，绕湖一周灰扑扑的柏油小径，寒酸的伦敦绿荫，十月的风穿林而过，珀恩小姐高挑时兴、箭一样的身影被风掀动，应着布林克韦尔太太的话音摇曳，左前方那可怕的柏油游乐场，嶙峋的秋千和单杠——绞架。……英戈尔兹比（Ingoldsby）——姑娘们跑过它——她严厉地按住自己，不许眼前浮出珀恩小姐乘风追赶肇事者的幻象。珀恩小姐为什么说得这么得意洋洋？等于在说：瞧，亲爱的珍妮，这儿有个你答不上来的难题。她讲这故事讲得快活，并没有真为姑娘们不安。她说话的样子，简直像在朗读《鲁滨逊漂流记》（Robinson Crusoe）。哈迪小姐又在看了，一面轻轻舀着牛奶泡面包，一面把眼睛闪来闪去。米丽亚姆想知道，哈迪小姐知不知道一本正经听下去有多难。她显然又气又嫌。可她还是看得下去。
 
----
-
 ===Original===
 “Did ye go that way at all afterwards﻿—the way the girls went?”
 
@@ -302,7 +288,7 @@ Miss Haddie’s eyebrows moved nervously, and Miss Perne’s smile turned to a d
 
 “唉，呃，我敢说，真的，这可太*难办*（diffikilt，difficult 的旧派读音）了。拿这些姑娘们怎么办呢？来，米丽亚姆，这儿有个动动你脑筋的题目。你会怎么做呢，呃？”
 
-米丽亚姆迟疑了。种种记忆让她哑口。她当然从没在野孩子们出没的公园里乱跑过。可同时——姑娘们若想乱跑、想尖叫、想不戴帽子，谁也没有权利干涉她们……不过她们也该被管管，北伦敦姑娘，什么可憎的事都干得出来……珀恩姐妹们似乎看不出这些姑娘本身有多可憎，庸俗、世故、可憎。“可爱的老小姐”……她们远不止于此。在帽子这件事上她们错了，可同她们这样坐在这里，是好的，是天赐的。她转向珍妮小姐，心里一团温热的迷惑，朝那张小红楼致的脸微笑——它正从乱蓬蓬的蛇发妖（Gorgon）似的发卷里精致地窥探出来。
+米丽亚姆迟疑了。种种记忆让她哑口。她当然从没在野孩子们出没的公园里乱跑过。可同时——姑娘们若想乱跑、想尖叫、想不戴帽子，谁也没有权利干涉她们……不过她们也该被管管，北伦敦姑娘，什么可憎的事都干得出来……珀恩姐妹们似乎看不出这些姑娘本身有多可憎，庸俗、世故、可憎。“可爱的老小姐”……她们远不止于此。在帽子这件事上她们错了，可同她们这样坐在这里，是好的，是天赐的。她转向珍妮小姐，心里一团温热的迷惑，朝那张小红脸微笑——它正从乱蓬蓬的蛇发妖（Gorgon）似的发卷里精致地窥探出来。
 
 “怎么样？”
 
@@ -320,7 +306,7 @@ Miss Haddie’s eyebrows moved nervously, and Miss Perne’s smile turned to a d
 
 哈迪小姐的眉毛不安地动了动，珀恩小姐的微笑转成一副迟疑的咂嘴。
 
-“呃，这就对了。明白吗，黛博拉。就是这个。这就是关键。我们要负责吗？我实在说不上来。这样一来，全部难处就装进一个核桃壳了。这些姑娘，连日校走读生都不算。她们的日常行为，我们能管到多远？呃？我实在不知道。”
+“呃，这就对了。明白吗，黛博拉。就是这个。这就是关键。我们要负责吗？我实在说不上来。这样一来，全部难处就装进一个核桃壳了。这些姑娘，连半寄宿生都不算。她们的日常行为，我们能管到多远？呃？我实在不知道。”
 
 “亲爱的珍妮，”哈迪小姐急急地说，她那空洞的嗓音嗡嗡回响，像含着漱口药水，“明摆着的，我们不能让人知道属于本校的姑娘们在公园里跑来跑去，头上什么也不戴。”
 
@@ -360,7 +346,7 @@ Miriam glowed in a tide of gentle cackling laughter.
 
 “我*亲爱的*孩子！不可能吧！你是说你不知道卡斯小姐的中学？”
 
-“哦，要是是中学，那*当然*。”
+“哦，要是中学，那*当然*。”
 
 三位小姐全都等着，眼睛盯着她，齐声发出一阵不成语的声音。
 
@@ -374,8 +360,6 @@ Miriam glowed in a tide of gentle cackling laughter.
 
 “是。我想必须如此。她们心底里是好姑娘，你知道。两个都是。这正是糟糕的地方。嗯，我倒不全是那个意思。只是淘气的姑娘们往往偏偏那么彻底地——嗯——好、招人喜欢，你知道，呃？我敢说。我说不清。”
 
----
-
 ===Original===
 Miriam sat on in the schoolroom after supper with the newspaper spread out on the brown American cloth table cover under the gas. She found a long column headed “The Royal Commission on Education.” The Queen, then, was interesting herself in education. But in England the sovereign had no power, was only a figurehead. Perhaps the Queen had been advised to interest herself in education by the Privy Council and the Conservatives, people of leisure and cultivation. A commission was a sort of command﻿—it must be important, something the Privy Council had decided and sent out in the Queen’s name.
 
@@ -384,9 +368,7 @@ She read her column, sitting comfortlessly between the window and the open door.
 ===Chinese===
 晚饭后，米丽亚姆仍在教室里坐着，报纸摊开在煤气灯下棕色美国油布的桌布上。她找到一长栏，标题是“皇家教育委员会”（The Royal Commission on Education）。这么说，女王也关心起教育来了。可在英国，君主没有实权，不过是个名义首领。也许女王是受了枢密院和保守党人的劝告才来关心教育的——都是有闲、有教养的人。委员会是一种命令——想必是重大的事，是枢密院议定、以女王名义颁布的。
 
-她读她那一栏，坐在窗和敞开的门之间，浑身不得劲。她读着，房间静了下来。晚饭桌上又谈又碰杯的记忆淡去了，不多久，连时钟的滴答也不在了。她终于抬起头来。难怪人们读报纸。你可以读到国内正在发生的事，实实在在读到政府此时此刻正在做什么。当然；男人们显得懂得那么多，是因为他们读报、谈论报上的东西。可谁只要愿意，都能懂得同扶手椅里坐着的男人们一样多；一切都有白纸黑字，写给所有人看。这就是出版自由——《论出版自由》（Areopagitica），历史书里大书特书、属于那些崭新的重大事物之一，比史实和日期更重大。像爱尔兰的独立一样。然而真正说话像报纸的人很少。只有些嗓门大的愤怒男人。这就是弥尔顿为之坐牢的自由报刊。这确实大不一样。房间整个变了。静静的藤座椅里几乎不再有痛楚。世上真的有人在把世界变好。现在。终于。在班伯里公园的学校做教师、读读报纸，也许倒是相当幸福的命运。世上多的是不会读写的人。有谁家的女仆就是这样，采买全靠她，从不忘事、找钱从不出错——也并不因此差什么，爸爸说，想要书本学问的人自可以去求，世上总得有人砍柴挑水，自由放任（laissez-faire）。可格莱斯顿不信这个。此时此刻，格莱斯顿正在说：因为英格兰人民整体未受教育，他们的“无知状况”便影响整个“政治机体”。这就是格莱斯顿。他发现了这一点……一双狗一样湿润柔亮的大眼睛，尖尖的衣领，看见事物的本来面目，并且要去改变它们。……米丽亚姆觉出自己心跳，不安地动了动。……她要是在家该多好，可以在屋子里冲上冲下，为这个大喊大叫，抓住玛丽的肩膀摇。……她缩回自己里面，僵硬地坐直，忽然发现自己正瘫伏在桌上。她一动，便想到多半是因为格莱斯顿生得那么黑，才使他决意不许事情照旧下去。那样的话，格莱斯顿派就都黑——也许不爱好音乐。有谁说过爱好音乐的人是一伙古怪的软心肠。自由放任（laissez-faire）。懒散放任（lazy fair）。可也许又公正、又懂音乐、又是格莱斯顿派，也是可能的。鱼与熊掌不可兼得。不。这是件好事，人最好的那个自我知道这是件好事：有人查明了人为什么这么糟糕；就像牙医找出一颗坏牙，不管多疼。只是，倘若教育就要成为头等大事、所有教师都要“持证”，那再走下去就没有用了。珍妮小姐说过，私立学校气数已尽。
-
----
+她读她那一栏，坐在窗和敞开的门之间，浑身不得劲。她读着，房间静了下来。晚饭桌上又谈又碰杯的记忆淡去了，不多久，连时钟的滴答也不在了。她终于抬起头来。难怪人们读报纸。你可以读到国内正在发生的事，实实在在读到政府此时此刻正在做什么。当然；男人们显得懂得那么多，是因为他们读报、谈论报上的东西。可谁只要愿意，都能懂得同扶手椅里坐着的男人们一样多；一切都有白纸黑字，写给所有人看。这就是出版自由——《论出版自由》（Areopagitica），历史书里大书特书、属于那些崭新的重大事物之一，比史实和日期更重大。像爱尔兰的独立一样。然而真正说话像报纸的人很少。只有些嗓门大的愤怒男人。这就是弥尔顿为之坐牢的自由报刊。这确实大不一样。房间整个变了。静静的藤座椅里几乎不再有痛楚。世上真的有人在把世界变好。现在。终于。在班伯里公园的学校做教师、读读报纸，也许倒是相当幸福的命运。世上多的是不会读写的人。有谁家的女仆就是这样，采买全靠她，从不忘事、找钱从不出错——也并不因此差什么，爸爸说，想要书本学问的人自可以去求，世上总得有人砍柴挑水，自由放任（laissez-faire）。可格莱斯顿不信这个。此时此刻，格莱斯顿正在说：因为英格兰人民整体未受教育，他们的“无知状况”便影响整个“政治机体”。这就是格莱斯顿。他发现了这一点……一双狗一样湿润柔亮的大眼睛，尖尖的衣领，看见事物的本来面目，并且要去改变它们。……米丽亚姆觉出自己心跳，不安地动了动。……她要是在家该多好，可以在屋子里冲上冲下，为这个大喊大叫，抓住玛丽的肩膀摇。……她缩回自己里面，僵硬地坐直，忽然发现自己正瘫伏在桌上。她一动，便想到多半是因为格莱斯顿生得那么黑，才使他决意不许事情照旧下去。那样的话，格莱斯顿派就都黑——也许不爱好音乐。有谁说过爱好音乐的人是一伙古怪的软心肠。自由放任（laissez-faire）。懒散放任（lazy fair）。可也许肤色白皙、又懂音乐、又是格莱斯顿派，也是可能的。鱼与熊掌不可兼得。不。这是件好事，人最好的那个自我知道这是件好事：有人查明了人为什么这么糟糕；就像牙医找出一颗坏牙，不管多疼。只是，倘若教育就要成为头等大事、所有教师都要“持证”，那再走下去就没有用了。珍妮小姐说过，私立学校气数已尽。
 
 ===Original===
 For a long time she sat blankly contemplating the new world that was coming. Everyone would be trained and efficient but herself. She was not strong enough to earn a living and qualify as a teacher at the same time. The day’s work tired her to death. She must hide somewhere.﻿ … She would not be wanted.﻿ … If you were not wanted.﻿ … If you knew you were not wanted﻿—you ought to get out of the way. Chloroform. Someone had drunk a bottle of carbolic acid. The clock struck ten. Gathering up the newspaper she folded it neatly, put it on the hall table and went slowly upstairs, watching the faint reflection of the half-lowered hall gas upon the polished balustrade. The staircase was cold and airy. Cold rooms and landings stretched up away above her into the darkness. She became aware of a curious buoyancy rising within her. It was so strange that she stood still for a moment on the stair. For a second, life seemed to cease in her and the staircase to be swept from under her feet.﻿ … “I’m alive.”﻿ … It was as if something had struck her, struck right through her impalpable body, sweeping it away, leaving her there shouting silently without it. I’m alive.﻿ … I’m alive. Then with a thump her heart went on again and her feet carried her body warm and happy and elastic easily on up the solid stairs. She tried once or twice deliberately to bring back the breathless moment standing still on a stair. Each time something of it returned. “It’s me, *me*; this is *me* being alive,” she murmured with a feeling under her like the sudden drop of a lift. But her thoughts distracted her. They were eagerly talking to her declaring that she had had this feeling before. She opened her bedroom door very quietly. The air of the room told her that Nancie and Beadie were asleep. Going lightly across to the chest of drawers dressing-table by the window as if she were treading on air, she stood holding its edge in the darkness. Two forgotten incidents flowed past her in quick succession; one of waking up on her seventh birthday in the seaside villa alone in a small dark room and suddenly saying to herself that one day her father and mother would die and she would still be there, and after a curious moment when the darkness seemed to move against her, feeling very old and crying bitterly, and another of standing in the bow of the dining-room window at Barnes looking at the raindrops falling from the leaves through the sunshine and saying to Eve, who came into the room as she watched, “D’you know, Eve, I feel as if I’d suddenly wakened up out of a dream.” The bedroom was no longer dark. She could see the outlines of everything in the light coming from the streetlamps through the half-closed Venetian blinds. Beadie sighed and stirred. Miriam began impatiently preparing for bed without lighting the gas. “What’s the use of feeling like that if it doesn’t stay? It doesn’t change anything. Next time I’ll make it stay. It might whisk me right away. There’s something in me that can’t be touched or altered. Me. If it comes again. If it’s stronger every time.﻿ … Perhaps it goes on getting stronger till you die.”

@@ -448,7 +448,7 @@ The house was flanked by two modern mansions, stone-fronted, with metal and glas
 ===Chinese===
 柯曾街（Curzon Street）233 号是座小房子。即便是热心过头的地产经纪，倘若还顾念自己灵魂的得救，也断不敢怀着一丝热情去描摹它的尺寸。他尽可以大肆渲染它小巧玲珑的妙处，虔敬地提一提它的历史掌故，如实夸一夸它的中央供暖和电气设备，但作为一个诚实人，他终究会给人留下这样的印象：233 号是偏小的。
 
-房子两侧各傍着一座现代公寓大楼，石头门面，金属框玻璃大门入夜透出一团晕光。两座楼都比这位邻居谦逊的屋顶高出去许多层——233号看上去活像人群里一个被挤得动弹不得的小个子，它那温和的门脸上，透着一种逆来顺受、低眉下心的错觉。
+房子两侧各傍着一座现代公寓大楼，石头门面，金属框玻璃大门入夜透出一团晕光。两座楼都比这位邻居谦逊的屋顶高出去许多层——233 号看上去活像人群里一个被挤得动弹不得的小个子，它那温和的门脸上，透着一种逆来顺受、低眉下心的错觉。
 
 ===Original===
 To that section of Curzon Street wherein it had its place, the house was an offence and was, in every but a legal sense, a nuisance. A learned Chancery judge to whom application had been made on behalf of neighbouring property owners, ground landlords and the like, had refused to grant the injunction for which they had pleaded, “prohibiting the said George Manfred from carrying on a business, to wit the Triangle Detective Agency, situate at the aforesaid number two hundred and thirty-three Curzon Street in the City of Westminster in the County of Middlesex.”
@@ -564,7 +564,7 @@ The caller shot a suspicious glance at his interrogator.
 
 「不是——我是曼弗雷德先生的管家。我该向他通报贵姓大名？」
 
-「巴伯顿——塞缪尔·巴伯顿（Samuel Barberton）先生。告诉他，我有几件事要查明。查一位年轻小姐的下落，她叫米拉贝尔·莱斯特（Mirabelle Leicester）小姐。另外我也跟你家老爷说桩事。这个葡萄牙佬有天夜里灌多了黄汤，走漏了风声，说起他们在英国置的那座堡垒。看着像宅子，其实是堡垒：他去过那儿。……
+「巴伯顿——塞缪尔·巴伯顿（Samuel Barberton）先生。告诉他，我有几件事要查明。查一位年轻小姐的下落，她叫米拉贝尔·莱斯特（Mirabelle Leicester）小姐。另外我也跟你家老爷说桩事。这个葡萄牙佬有天夜里灌多了黄汤，走漏了风声，说起他们在英国置的那座堡垒。看着像宅子，其实是堡垒：他去过那儿。……」
 
 ===Original===
 No, he was not drunk; stooping to pick up an imaginary match-stalk, the butler’s head had come near the visitor; there was a strong aroma of tobacco but not of drink.
@@ -885,7 +885,7 @@ The doctor, peering down at the telegram he was writing, looked up.
 Newton passed to the back of him and read the message he was writing. It was addressed to “**Miss Alma Goddard**, Heavytree Farm, Daynham, Gloucester,” and the wire ran:
 
 ===Chinese===
-牛顿绕到他背后，读起他正写着的电文。收报人是「**阿尔玛·戈达德（Alma Goddard）小姐**，赫维特里农场，戴纳姆，格洛斯特」，电文如下：
+牛顿绕到他背后，读起他正写着的电文。收报人是「阿尔玛·戈达德（Alma Goddard）小姐，赫维特里农场，戴纳姆，格洛斯特」，电文如下：
 
 ===Original===
 > “Have got the fine situation. Cannot expeditiously return tonight. I am sleeping at our pretty flat in Doughty Court. Do not come up until I send for you.—Miss Mirabelle Leicester.”
@@ -1033,7 +1033,7 @@ The doctor opened a drawer of his desk and took out a little memo pad, and Newto
 > “To **Mirabelle Leicester**, care Oberzohn (phone) London. Sorry I can’t come up tonight. Don’t sleep at flat alone. Have wired Joan Newton to put you up for night. She will call.—Alma.”
 
 ===Chinese===
-> 「致**米拉贝尔·莱斯特**，由伦敦欧伯佐恩处转交（电话传话）。今夜未能进城，至歉。切勿独自宿于公寓。已电琼·牛顿（Joan Newton）留宿一夜，彼即来拜望。——阿尔玛」
+> 「致米拉贝尔·莱斯特，由伦敦欧伯佐恩处转交（电话传话）。今夜未能进城，至歉。切勿独自宿于公寓。已电琼·牛顿（Joan Newton）留宿一夜，彼即来拜望。——阿尔玛」
 
 ===Original===
 “There you are,” said the gallant captain, handing the pad to the other. “That message came this afternoon. All telegrams to Oberzohn come by phone—never forget it!”
@@ -1159,8 +1159,6 @@ Half an hour later the inquisitive chauffeur put his foot on the starter and sen
 
 ===Chinese===
 半小时后，那个好奇心重的司机一脚踩下启动器，驱车尾上了那辆劳斯莱斯的踪迹，心里纳闷米拉贝尔·莱斯特同琼·艾丽斯·墨菲（Joan Alice Murphy）能有什么相干——这位墨菲小姐曾把那么多有钱的年轻人引到牛顿上尉那间漂亮客厅的绿呢赌台前，那里注下得大，上尉的手气又好得出奇。
-
----
 
 ===Original===
 “And there you are,” said Gonsalez complacently. “I’ve done a very good day’s work. Oberzohn has gone back to his rabbit-hutch to think up new revolutions—Miss Mirabelle Leicester is to be found at 307, Chester Square. Now the point is, what do we do to save the valuable life of Mr. Sam Barberton?”
@@ -1575,7 +1573,7 @@ There were amongst the papers several other receipts. In St. Paul he had bought 
 ===Chinese===
 「在他口袋里找到了。」米多斯简短地说。「那家伙早防着有麻烦，也怪不得他防——要是他们在莫萨莫德斯拷问过他的事属实。」
 
-「莫萨**马**德斯。」曼弗雷德纠正他的误读。听人把地名念错他就隐隐不快，这在他几乎成了一桩怪癖。
+「莫萨·马·德斯。」曼弗雷德纠正他的误读。听人把地名念错他就隐隐不快，这在他几乎成了一桩怪癖。
 
 ===Original===
 Meadows was reading a letter, turning the pages slowly.
@@ -1844,7 +1842,7 @@ When Mirabelle inspected the apartment she was enchanted. It fulfilled Joan’s 
 She seemed anxious to go, and Mirabelle was no less desirous of being alone.
 
 ===Chinese===
-「我叫人给你送杯茶上来，亲爱的。你在那家糟透了的厂子里熬过了可怕的一天，也该歇歇了。真不知你怎么受得了欧伯佐恩——虽说人家告诉我，他这人还挺不错。……
+「我叫人给你送杯茶上来，亲爱的。你在那家糟透了的厂子里熬过了可怕的一天，也该歇歇了。真不知你怎么受得了欧伯佐恩——虽说人家告诉我，他这人还挺不错。……」
 
 她一副急着脱身的样子，米拉贝尔也正巴不得独处。
 
@@ -2549,7 +2547,7 @@ Gonsalez was holding a flat metal case which he had taken from his pocket, and t
 When Leon started in this strain he could continue for hours.
 
 ===Chinese===
-「警察部队是一桩顶好的制度。」莱昂说。他已在桌上找到一只银鞋拔，正沉静地架在火焰上加热，用一方丝手帕垫着，握住那迅速烫手的弯钩。「可惜，一旦对付的是暴力罪行，道德劝导也好，温柔款待也好，在敌手胸中激起的，无非是一种觉得有趣、夹带讥诮的轻蔑之感，再痛切些的就没有了。把法律奉若神明的英国人，后来不再把恶徒关进监狱，而是改用鞭子抽，如今恶徒便所剩无几。俄国枪手们进伦敦那回，当局干了唯一一件聪明事——按住警察，调上来大炮，心里只有一个念头：不惜任何代价，把枪手统统击毙。暴力惧怕暴力。玩枪的人就活在枪的恐怖里——对了，我听说那一班老卫队又全须全尾地归队了？」
+「警察部队是一桩顶好的制度。」莱昂说。他已在桌上找到一只银鞋拔，正沉静地架在火焰上加热，用一方丝手帕垫着，握住那迅速烫手的弯钩。「可惜，一旦对付的是暴力罪行，道德劝导也好，温柔款待也好，在敌手胸中激起的，无非是一种觉得有趣、夹带讥诮的轻蔑之感，再痛切些的就没有了。把法律奉若神明的英国人，后来不再把恶徒关进监狱，而是改用鞭子抽，如今恶徒便所剩无几。俄国枪手们进伦敦那回，当局干了唯一一件聪明事——按住警察，调上来大炮，心里只有一个念头：不惜任何代价，把枪手统统击毙。暴力惧怕暴力。玩枪的人就活在枪的恐怖里——对了，我听说那一班老近卫军又全须全尾地归队了？」
 
 莱昂一起这种话头，能滔滔不绝讲上几个钟头。
 
@@ -2804,7 +2802,7 @@ Dr. Oberzohn resumed his book—a fascinating book that was all about the human 
 “*Ja*, Herr Doktor!”
 
 ===Chinese===
-「这就很好。」欧伯佐恩博士把这身行头从头到脚缓缓检视过去。「只是饰钮应当用珍珠——不是珐琅的。还有那表链 démodé——过时了，如今没人这样戴。俱乐部绅士派头，容不得外露的饰物。另外我想，还该有一撮小胡子……？」
+「这就很好。」欧伯佐恩博士把这身行头从头到脚缓缓检视过去。「只是饰钮应当用珍珠——不是珐琅的。还有那表链过时了（*démodé*），如今没人这样戴。俱乐部绅士派头，容不得外露的饰物。另外我想，还该有一撮小胡子……？」
 
 「*Ja*, Herr Doktor！」
 
@@ -2849,8 +2847,6 @@ Gurther bowed stiffly.
 格瑟僵硬地一躬身。
 
 「这道命令，我恳求已久了。」他说，又鞠一躬，退了出去。过了一阵，欧伯佐恩博士听见那辆小汽车嗡嗡的声响，一路颠簸打滑地碾过草地驶上大路。他重新拿起书来：这永恒的问题，着实迷人。
-
----
 
 ===Original===
 The Arts Ball at the Corinthian Hall was one of the events of the season, and the tickets, issued exclusively to the members of three clubs, were eagerly sought by society people who could not be remotely associated with any but the art of living.
@@ -2969,7 +2965,7 @@ Mirabelle was not especially happy. Her partner was the most correct of dancers,
 ===Chinese===
 「咱们坐下歇歇，好不好？」她恳求道。「我热得很。」
 
-「尊贵的女士可愿移步到小厅里去？」他问。「那边凉快些，椅子也舒服。」
+「雍容的小姐可愿移步到小厅里去？」他问。「那边凉快些，椅子也舒服。」
 
 ===Original===
 She looked at him oddly.
@@ -2981,7 +2977,7 @@ She looked at him oddly.
 ===Chinese===
 她古怪地看了他一眼。
 
-「『尊贵的女士』是德国人的说法——您怎么用起它来了，埃文顿勋爵（Lord Evington）？我觉得这说法很动听。」她连忙向他保证。
+「『雍容的小姐』是德国人的说法——您怎么用起它来了，埃文顿勋爵（Lord Evington）？我觉得这说法很动听。」她连忙向他保证。
 
 「我在德国住了许多年，」格瑟先生说，「我不喜欢德国人——他们太蠢。」
 
@@ -3739,7 +3735,7 @@ He passed one of the letters across to Newton. It was addressed “Await arrival
 > “Johnson Lee.”
 
 ===Chinese===
-> 「**亲爱的 B.**：」信上写道，「我已嘱托我的银行电汇 £500 与你。但愿此款足以济你困厄，并留有余资、充作归国旅费。你尽可放心，我决不吐露一字；你的来函，自然，舍下除我之外无人能识。你的际遇实在惊人，我劝你即刻归国，往见莱斯特小姐。
+> 「亲爱的 B.：」信上写道，「我已嘱托我的银行电汇 £500 与你。但愿此款足以济你困厄，并留有余资、充作归国旅费。你尽可放心，我决不吐露一字；你的来函，自然，舍下除我之外无人能识。你的际遇实在惊人，我劝你即刻归国，往见莱斯特小姐。
 > 「你的朋友
 > 「约翰逊·李。」
 
@@ -3749,7 +3745,7 @@ The notepaper was headed “Rath Hall, January 13th.”
 “They came to me today. If I had seen them before, there would have been no need for the regrettable happening.”
 
 ===Chinese===
-信笺的抬头上印着「拉思府，1月13日」。
+信笺的抬头上印着「拉思府，1 月 13 日」。
 
 「这些信今天才到我手里。倘若我早些见到它们，那桩可憾之事原本就无需发生。」
 
@@ -5440,7 +5436,7 @@ Leon walked to him, took the Browning from his moist grip and dropped it into hi
 
 ===Chinese===
 
-小贩脸皮抽搐着，颤巍巍地举起了双手。
+货郎脸皮抽搐着，颤巍巍地举起了双手。
 
 莱昂走上前去，从他汗津津的手里拈下那把勃朗宁手枪，随手揣进了自己口袋。
 
@@ -5458,11 +5454,11 @@ The pedlar did not answer.
 
 「你那几位朋友，自然都在外头候着吧？」他语声和悦地说。
 
-小贩不作声。
+货郎不作声。
 
 「库奇尼也来了？我还当我已经叫他好一阵子动弹不得了呢。」
 
-「他们走了。」小贩恶狠狠地说。
+「他们走了。」货郎恶狠狠地说。
 
 ===Original===
 
@@ -5766,7 +5762,7 @@ An additional chair had been placed for the visitor: a rich-looking tapestried c
 
 「这是一件可怕的事。」欧伯佐恩悲切切地说。「我视她为我照管之下的人。她的安全，由我负责。您，我信得过，牛顿先生——」
 
-「我要是您，大夫，往后就再不必有片刻提心吊胆了。」曼弗雷德轻描淡写地说。「那位年轻小姐已经回赫维特里农场了。我想这消息准叫您吃一惊。而且她如今还在那儿：这更要叫您吃惊了——除非您已从电话里听说，您的『老近卫军』一败涂地，没能——呃——把她接回来上工。我料想，这就是他们的差事吧？」
+「我要是您，博士，往后就再不必有片刻提心吊胆了。」曼弗雷德轻描淡写地说。「那位年轻小姐已经回赫维特里农场了。我想这消息准叫您吃一惊。而且她如今还在那儿：这更要叫您吃惊了——除非您已从电话里听说，您的『老近卫军』一败涂地，没能——呃——把她接回来上工。我料想，这就是他们的差事吧？」
 
 ===Original===
 
@@ -6297,7 +6293,7 @@ Pfeiffer was looking at him now, a cold sneer on his face.
 “If he comes back, I do not,” he said. “This man is frightening me. Twice the police have been here—three times… you remember the woman. The man is a danger, Herr Doktor. I told you he was the day you brought him here.”
 
 ===Chinese===
-「他要是回来了，我就不去。」他说。「这个人叫我害怕。警察来过这儿两回——三回……你还记得那个女人的事。这个人是个祸胎，博士先生。你把他带到这儿来的那天，我就这么告诉过你。」
+「他要是回来，我就不回来了。」他说。「这个人叫我害怕。警察来过这儿两回——三回……你还记得那个女人的事。这个人是个祸胎，博士先生。你把他带到这儿来的那天，我就这么告诉过你。」
 
 ===Original===
 “He can dress in the gentleman-club manner,” said the doctor gently.
@@ -6335,7 +6331,6 @@ He said something in a low tone, that only Pfeiffer heard. The shadow who stood 
 ===Chinese===
 他又低声说了几句，只有法伊弗听得见。那个只穿着袜子、贴在门外偷听的影子，只听清了两个词。格瑟在黑暗里咧嘴一笑；一双亮眼睛灼灼放光。他听见他那位同伴朝门口走来，便悄没声儿地一溜烟上了楼。
 
----
 ===Original===
 Rath Hall was a rambling white building of two stories, set in the midst of a little park, so thickly wooded that the house was invisible from the road; and since the main entrance to the estate was a very commonplace gate, without lodge or visible drive beyond, Gonsalez would have missed the place had he not recognized the man who was sitting on the moss-grown and broken wall who jumped down as Leon stopped his car.
 
@@ -7537,7 +7532,7 @@ He lit a cigarette and scanned the writing again, whilst Meadows, who did not un
 ===Chinese===
 他点上一支香烟，又把那纸文字审读起来；米多斯不懂得莱昂这份做戏的癖好，等得越来越不耐烦。
 
-> 「**显赫的先生**（Illustrious Senhor），」莱昂念道。「本日，业已荣幸地将阁下 1912 年 5 月 15 日的来函，呈置于总统大人阁下暨内阁诸位部长之前。查据 1911 年 1 月 8 日公函，比斯卡拉区测绘图上标为 Ex. 275 的土地，业已让与显赫的先生，以襄科学之业——此业乃总统大人阁下心中所深系。显赫的先生复函陈称，探矿人等侵入贵地，有碍阁下科学之务，并恳请将租契延展授予阁下，俾阁下取得前述区域（比斯卡拉区测绘图 Ex. 275）内所出一切矿产之产权，如此则探矿人等的侵越即属违法，以杜绝此类烦扰——该函业经部务会议审议，兹特批准延展租契，其条件如下：本租契期限为十二年，自 1912 年 6 月 14 日起算；每满十二年，得由阁下、阁下之继承人或受让人缴付名义款额 1,000 米尔雷斯（milreis）续展一次。倘承租人、其继承人或受让人未于 1924 年 6 月 14 日申请续展，前述区域（比斯卡拉区测绘图 Ex. 275）之矿权，即依照安哥拉法律开放于他人声请——」
+> 「显赫的先生（Illustrious Senhor），」莱昂念道。「本日，业已荣幸地将阁下 1912 年 5 月 15 日的来函，呈置于总统大人阁下暨内阁诸位部长之前。查据 1911 年 1 月 8 日公函，比斯卡拉区测绘图上标为 Ex. 275 的土地，业已让与显赫的先生，以襄科学之业——此业乃总统大人阁下心中所深系。显赫的先生复函陈称，探矿人等侵入贵地，有碍阁下科学之务，并恳请将租契延展授予阁下，俾阁下取得前述区域（比斯卡拉区测绘图 Ex. 275）内所出一切矿产之产权，如此则探矿人等的侵越即属违法，以杜绝此类烦扰——该函业经部务会议审议，兹特批准延展租契，其条件如下：本租契期限为十二年，自 1912 年 6 月 14 日起算；每满十二年，得由阁下、阁下之继承人或受让人缴付名义款额 1,000 米尔雷斯（milreis）续展一次。倘承租人、其继承人或受让人未于 1924 年 6 月 14 日申请续展，前述区域（比斯卡拉区测绘图 Ex. 275）之矿权，即依照安哥拉法律开放于他人声请——」
 
 ===Original===
 Leon sat back.
@@ -7604,7 +7599,7 @@ Meadows went out into the hall and brought back an officer. Waiting until he had
 > “Early the next morning I was looking round through my glasses, and saw what I thought was a house on the opposite hill. I asked my headman who lived there, and he told me that it was once the house of the Star Chief; and I remembered that somebody told me, down in Mossamedes, that an astronomer had settled in this neighbourhood and had been murdered by the natives. I thought I would go over and have a look at the place. The day being cloudy and not too hot, I took my gun and a couple of boys and we crossed the river and began climbing the hill. The house was, of course, in ruins; it had only been a wattle hut at the best of times. Part of it was covered with vegetation, but out of curiosity I searched round, hoping to pick up a few things that might be useful to me, more particularly kettles, for my boys had burnt holes in every one I had. I found a kettle, and then, turning over a heap of rubbish which I think must have been his bed, I found a little rusty tin box and broke it open with my stick. There were a few letters which were so faded that I could only read a word here and there, and in a green oilskin, a long letter from the Portuguese Government.”
 
 ===Chinese===
-> 「第二天一早，我举着望远镜四下瞭望，瞧见对面山上像是有座房子。我问工头那里住的是谁，他说那从前是「星酋」（Star Chief）的宅子；我记起在莫萨马德斯时听人说过，有位天文学家在这一带落了脚，后来叫土人害了。我想过去瞧瞧那地方。那天多云，不算太热，我带上枪，领了两个小子，过了河，开始爬山。那房子自然早已坍圮；便在它顶好的年月，也不过是一座枝条糊泥的棚屋。半截埋在荒草藤蔓里，我却出于好奇四下翻寻，指望捡几样于我有用的物件，尤其是水壶——我带的壶，叫我那班小子一只只都烧出了窟窿。我寻着了一只壶，随后又翻开一堆破烂——我想那必是他的床铺——翻出一只小小的锈铁皮盒，用手杖把它撬开。里面有寥寥几封信，字迹褪得只能东一个西一个认出个把字；还有一层绿油布，包着一封葡萄牙政府来的长信。」
+> 「第二天一早，我举着望远镜四下瞭望，瞧见对面山上像是有座房子。我问工头那里住的是谁，他说那从前是『星酋』（Star Chief）的宅子；我记起在莫萨马德斯时听人说过，有位天文学家在这一带落了脚，后来叫土人害了。我想过去瞧瞧那地方。那天多云，不算太热，我带上枪，领了两个小子，过了河，开始爬山。那房子自然早已坍圮；便在它顶好的年月，也不过是一座枝条糊泥的棚屋。半截埋在荒草藤蔓里，我却出于好奇四下翻寻，指望捡几样于我有用的物件，尤其是水壶——我带的壶，叫我那班小子一只只都烧出了窟窿。我寻着了一只壶，随后又翻开一堆破烂——我想那必是他的床铺——翻出一只小小的锈铁皮盒，用手杖把它撬开。里面有寥寥几封信，字迹褪得只能东一个西一个认出个把字；还有一层绿油布，包着一封葡萄牙政府来的长信。」
 
 ===Original===
 > (It was at this point, either by coincidence or design, that the narrative continued on the actual paper to which he referred.)
@@ -8059,7 +8054,6 @@ Another man followed and, lifting the struggling girl, carried her into the draw
 ===Chinese===
 又一条汉子跟着进来，抱起拼命挣扎的姑娘，把她抬进了客厅。两人中有一个从口袋里掏出一只小铁瓶，瓶上接出一根软橡皮管，管子头上是一顶红色的大罩。擒她的人把手挪开，时间刚够把那罩子扣上她的脸。一个小小的旋塞被拧开了。米拉贝尔觉着脸上一股气扑来，一股奇异的甜味，跟着她的心便擂鼓般狂跳起来。她只道自己要死了，拼命扭动，想挣脱出去。
 
----
 ===Original===
 "She's all right," said Monty Newton, lifting an eyelid for a second. "Get a blanket." He turned fiercely to the whimpering girl behind him. "Shut up, you!" he said savagely. "Do you want to rouse the whole house?"
 
@@ -9217,7 +9211,7 @@ Mirabelle had not heard of this exploit, but she gave them credit with a nod.
 
 「我不认识格瑟。」
 
-「就是那天晚上同你跳舞的那个人呀——天哪——咱们给他安的什么名字来着，我忘了。因为，亲爱的，他要是知道的话，」她慢条斯理地说，「你就得对两个人十二分地提防。格瑟是半个疯子，蒙蒂一直这么说。他还吸毒，有些时候他根本不是个人，是条下作的豺狼。我怕的正是*他*——这话我认了。再说了，压根儿也没有什么四义士，」她话锋一转。「这几年顶多只剩三个。有一个已经在波尔多（Bordeaux）送了命。那样一座城，换了我可不想把命丢在那儿。」琼没轻没重地说。
+「就是那天晚上同你跳舞的那个人呀——什么勋爵——咱们给他安的什么名字来着，我忘了。因为，亲爱的，他要是知道的话，」她慢条斯理地说，「你就得对两个人十二分地提防。格瑟是半个疯子，蒙蒂一直这么说。他还吸毒，有些时候他根本不是个人，是条下作的豺狼。我怕的正是*他*——这话我认了。再说了，压根儿也没有什么四义士，」她话锋一转。「这几年顶多只剩三个。有一个已经在波尔多（Bordeaux）送了命。那样一座城，换了我可不想把命丢在那儿。」琼没轻没重地说。
 
 ===Original===
 An interval of silence followed whilst she opened an airtight tin and took out a small cake, and, putting it on the table, cut it into slices.
@@ -9441,7 +9435,7 @@ Mr. Washington very frankly admitted that he couldn’t account for it at all, 
 ===Chinese===
 华盛顿先生坦率得很，承认自己全然解释不了；莱昂嘿然一笑。
 
-「我解释得了。」他说。「不但如此，那手法是怎么弄的，我摸得一清二楚。
+「我解释得了。」他说。「不但如此，那手法是怎么弄的，我摸得一清二楚。」
 
 ===Original===
 “Great snakes!” gasped Washington in amazement. “Then why don’t you tell the police?”
@@ -9638,7 +9632,7 @@ The American thought.
 
 Mr. Washington obeyed, and with a small pair of scissors Manfred cut a slit in the lining and slipped the letter in. Then, to the American’s astonishment, Leon produced a rolled housewife, threaded a needle with extraordinary dexterity, and for the next five minutes the snake-hunter watched the deft fingers stitching through paper and lining. So skilfully was the slit sewed that Elijah Washington had to look twice to make sure where the lining had been cut.
 ===Chinese===
-曼弗雷德打开墙内保险柜，取出一只长信封。信封上写着「**葡萄牙殖民地大臣阿尔瓦兹·曼努埃尔·伊·辛特拉先生（Senhor Alvaz Manuel y Cintra, Minister of Colonies）**」，封得严严实实。
+曼弗雷德打开墙内保险柜，取出一只长信封。信封上写着「葡萄牙殖民地大臣阿尔瓦兹·曼努埃尔·伊·辛特拉先生（Senhor Alvaz Manuel y Cintra, Minister of Colonies）」，封得严严实实。
 
 「我要你把这只信封亲手放到辛特拉先生手里。那一头你不会为难，因为自有人恭候。」他说。「你打算就穿这套衣裳上路？」
 
@@ -9712,7 +9706,7 @@ There were three sheets of misspelt writing, for the wire was in Portuguese and 
 For an hour they talked behind locked doors, and then Gurther came out, still showing his teeth in a mechanical smile, and went up the stairs two at a time. The half-witted Danish maid, passing the door of the doctor’s room, heard his gruff voice booming into the telephone, but since he spoke a language which, whilst it had some relation to her own, was subtly different, she could not have heard the instructions, admonitions, orders and suggestions which he fired in half a dozen different directions, even if she had heard him clearly.
 This done, Dr. Oberzohn returned to his book and a midday refreshment, spooning his lunch from a small cup at his side containing a few fluid ounces of dark red liquid. One half of his mind was pursuing his well-read philosophers; the other worked at feverish speed, conjecturing and guessing, forestalling and baffling the minds that were working against him. He played a game of mental chess, all the time seeking for a check, and when at last he had discovered one that was adequate, he put down his book and went out into his garden, strolling up and down inside the wire fence, stopping now and again to pick a flower from a weed, or pausing to examine a rain-filled pothole as though it were the star object in a prize landscape.
 ===Chinese===
-两人在闩死的门后谈了一个钟头，随后格瑟出来了，脸上依旧咧着那副机械的笑，两级一跨奔上楼去。那半傻的丹麦女仆打医生房门口经过，听见他粗哑的嗓门对着电话轰鸣；只是他讲的那种话虽与她自己的话沾亲带故，却又隐隐两样，故此莫说她听得不真切，就算句句听清，也听不懂他朝着六个方向劈头发出的一连串指示、告诫、命令与建议。
+两人在闩死的门后谈了一个钟头，随后格瑟出来了，脸上依旧咧着那副机械的笑，两级一跨奔上楼去。那半傻的丹麦女仆打博士房门口经过，听见他粗哑的嗓门对着电话轰鸣；只是他讲的那种话虽与她自己的话沾亲带故，却又隐隐两样，故此莫说她听得不真切，就算句句听清，也听不懂他朝着六个方向劈头发出的一连串指示、告诫、命令与建议。
 这一番办完，欧伯佐恩博士回到书卷与午间滋养跟前，用手边一只小杯一匙匙舀着吃他的午餐——杯中盛着几液盎司深红色的汁液。他半个心思追随着读得烂熟的哲人们，另外半个却以狂热的高速运转着，推测、臆度，抢在先机、挫败那些正与他作对的心思。他下着一盘意念中的棋，无时无刻不在寻一步将军；待到终于觅得一步足够分量的杀着，他放下书，踱进园子，在铁丝网篱之内来回蹀躞，不时停下脚，从一株野草上摘一朵花，或是俯身端详一个积满雨水的坑洼，仿佛那是获奖风景画中的头号景物。
 ===Original===
 He loved this ugly house, knew every brick of it, as a feudal lord might have known the castle he had built, the turret, the flat roof with its high parapet, that commanded a view of the canal bank on the one side and the railway arches left and right. They were railway arches which had a value to him. Most of them were blocked up, having been converted into lockup garages and sheds, and through only a few could ingress be had. One, under which ran the muddy lane—why it was called Hangman’s Lane nobody knew; another that gave to some allotments on the edge of his property; and a third through which he also could see daylight, but which spanned no road at all.
@@ -9734,9 +9728,8 @@ London lay around him, its spires and chimneys looming through the thin haze of 
 He went downstairs, locking the roof door behind him, and, passing Gurther’s room, knocked and was asked to enter. The man sat in his singlet; he had shaved once, but now the keen razor was going across his skin for the second time. He turned his face, shining with cream, and grinned round at the intruder, and with a grunt the doctor shut the door and went downstairs, knowing that the man was for the moment happy; for nothing pleased Gurther quite so much as “dressing up.”
 The doctor stood at the entrance of his own room, hesitating between books and laboratory, decided upon the latter, and was busy for the next two hours. Only once he came out, and that was to bring from the warm room the green baize box which contained “the most potent of chemicals, colossal in power.”
 ===Chinese===
-他下了楼，随手锁上屋顶的门，经过格瑟的房间时叩了叩门，得了请进的应声。那人只穿着一件汗衫坐在那里；脸已刮过一遍，此刻那把锋快的剃刀正第二遍走过他的皮肤。他转过那张涂满剃须膏、油光光的脸，朝闯进来的人咧嘴一笑。医生哼了一声，带上门，径自下楼去了——他知道这人眼下心绪正好；因为再没有什么比「化装」更能逗格瑟欢喜的了。
-医生站在自己房门口，在书卷与实验室之间踌躇片刻，选定了后者，跟着便忙了两个钟头。中间他只出来过一回——为的是从那间暖屋里取出那只绿呢面的箱子，里头装着「最烈性的化学品，威力骇人」。
----
+他下了楼，随手锁上屋顶的门，经过格瑟的房间时叩了叩门，得了请进的应声。那人只穿着一件汗衫坐在那里；脸已刮过一遍，此刻那把锋快的剃刀正第二遍走过他的皮肤。他转过那张涂满剃须膏、油光光的脸，朝闯进来的人咧嘴一笑。博士哼了一声，带上门，径自下楼去了——他知道这人眼下心绪正好；因为再没有什么比「化装」更能逗格瑟欢喜的了。
+博士站在自己房门口，在书卷与实验室之间踌躇片刻，选定了后者，跟着便忙了两个钟头。中间他只出来过一回——为的是从那间暖屋里取出那只绿呢面的箱子，里头装着「最烈性的化学品，威力骇人」。
 
 ===Original===
 The Newhaven-Dieppe route is spasmodically popular. There are nights when the trains to Paris are crowded; other nights when it is possible to obtain a carriage to yourself; and it happened that this evening, when Elijah Washington booked his seat, he might, if it had been physically possible, have sat in one compartment and put his feet on the seat in another.
@@ -10465,7 +10458,7 @@ The telephone bell rang shrilly, and Leon took up the receiver, and recognized M
 
 「他招了？」莱昂饶有兴味地问。
 
-过了一阵子才招。我们取了他的指纹，发现他登在案犯档案上。不止如此，他还是个领着假释证的人。既然是释囚，咱们可以把他送回去，把未满的刑期坐完。我答应替他讲几句好话，他就一五一十全倒了出来。顶有意思的一条是：欧伯佐恩正打算成亲。
+「过了一阵子才招。我们取了他的指纹，发现他登在案犯档案上。不止如此，他还是个领着假释证的人。既然是释囚，咱们可以把他送回去，把未满的刑期坐完。我答应替他讲几句好话，他就一五一十全倒了出来。顶有意思的一条是：欧伯佐恩正打算成亲。」
 
 ===Original===
 
@@ -10927,8 +10920,6 @@ Dr. Oberzohn witnessed the reunion unmoved.
 
 「这光景于我真是好看得很，」他说，「于一个转眼便要成婚的人。」说罢，便撂下他们两人走了。
 
----
-
 ===Original===
 “Monty, I can’t possibly go back to that beastly place tonight. She’ll have to stay by herself. And she’s not a bad kid, Monty, but she doesn’t know she’s worth a lot of money.”
 
@@ -11225,7 +11216,7 @@ He fixed the second of the traps on the path between the factory and the wall.
 Monty was waiting for her impatiently. The Rolls had been turned out in her honour, and the sulky-looking driver was already in his place at the wheel.
 
 ===Chinese===
-蒙蒂等她等得早不耐烦了。那辆劳斯莱斯已特意为她开出动过，那副哭丧着脸的司机早已端坐方向盘前。
+蒙蒂等她等得早不耐烦了。那辆劳斯莱斯已特意为她备妥开出，那副哭丧着脸的司机早已端坐方向盘前。
 
 ===Original===
 “What is the matter with that chauffeur?” she asked, as they bumped up the lane towards easier going. “He looks so happy that I shouldn’t be surprised to hear that his mother was hanged this morning.”
@@ -12176,8 +12167,6 @@ The journey was soon over. In a very short time they were bumping down Hangman�
 
 路程很快走完。不多时，车子已颠簸着驶下绞刑吏巷，又那么急猛地拐进厂区，一只挡泥板撞上门柱，顿时撞得凹了进去。
 
----
-
 ===Original===
 
 It must have been two hours after the departure of her companion, when Mirabelle, lying on her bed, half dozing, was wakened by her book slipping to the floor, and sat up quickly to meet the apprising stare of the man whom, of all men in the world, she disliked most cordially. Dr. Oberzohn had come noiselessly into the room and under his arm was a pile of books.
@@ -12280,7 +12269,7 @@ He nodded emphatically.
 
 ===Chinese===
 
-「无论什么境况，我都绝不嫁给您。」她说。「哪怕我是在最称心如意的境遇下认识您的，也绝不。您年纪的问题」——她差点要补上一句『还有您相貌的问题』，只是她天生仁厚，没让这句刻薄话出口，虽说它根本伤不着他分毫——「与我的决定毫无干系。我连喜欢您都谈不上，从来就没有喜欢过，欧伯佐恩先生。」
+「无论什么境况，我都绝不嫁给您。」她说。「哪怕我是在最称心如意的境遇下认识您的，也绝不。您年纪的问题」——她差点要补上一句「还有您相貌的问题」，只是她天生仁厚，没让这句刻薄话出口，虽说它根本伤不着他分毫——「与我的决定毫无干系。我连喜欢您都谈不上，从来就没有喜欢过，欧伯佐恩先生。」
 
 ===Original===
 
@@ -13638,8 +13627,6 @@ He hesitated a second. Again the pistol exploded and a bullet ricochetted from t
 
 他迟疑了一秒。枪又响了一声，一颗子弹从门上弹飞。莱昂开不得枪。欧伯佐恩蜷得那样低，除非打出绝活的巧枪，才能绕过姑娘打中他。就在这时，趁着博士甩脱那只攥住他手腕的手，他跃下台阶，遁入黑暗。又过一秒，大门砰然关死。他听见门闩一根根捅进槽里，又听见那根大铁闩落位时的一声铿然。不知怎的，他心头生出一种感觉，仿佛一座堡垒的大门，正对着他轰然关闭。
 
----
-
 ===Original===
 
 Dr. Oberzohn had returned unobserved, though the night was clear. Passing through the open water-gate he had tied up to the little quay and landed his unwilling passenger. Digby, according to instructions, had been making a careful circuit of the property, and at the moment was as far away from the barge as it was humanly possible to be. Unchallenged, the doctor had worked his way back to the house. The light in the hall warned him that somebody was there. How many? He could not guess.
@@ -13837,7 +13824,7 @@ Gonsalez had made a very careful reconnaissance of the ground, and from the firs
 
 ===Chinese===
 
-冈萨雷斯早已把这一带地形侦察得极为仔细，从一开始便看清了进攻一方面前的重重困难。那道墙笔直而起，没有一处豁口；凡够得着的窗子，一律钉着厚重的窗板；便是更高处的窗，他料想也已被封了起来。他心头最要紧的问题，是查明姑娘囚在哪间屋里；他在脑中把这宅子从头到尾检视一遍，断定她不是在仆人的住处，便是在原先囚过格瑟的那一间。他就着提灯的光，把走过的几层楼面飞快画成一张简图。
+冈萨雷斯早已把这一带地形侦察得极为仔细，从一开始便看清了进攻一方面前的重重困难。那道墙笔直而起，没有一处豁口；凡够得着的窗子，一律钉着厚重的窗板；便是更高处的窗，他料想也已被封了起来。他心头最要紧的问题，是查明姑娘囚在哪间屋里；他在脑中把这宅子从头到尾检视一遍，断定她不是在仆人的住处，便是在原先格瑟住过的那一间。他就着提灯的光，把走过的几层楼面飞快画成一张简图。
 
 ===Original===
 
@@ -14313,7 +14300,7 @@ The fighting machines mounted, turned and came back. Standing on the floor below
 
 ===Chinese===
 
-战斗机群爬升、转弯，又折了回来。欧伯佐恩立在下面一层，听它们掠过头顶时发动机的轰鸣，又冒失失地走上屋顶——这才领教，飞机上的机枪打起机尾来，也一样又狠又准。那一刻，他离死亡比生平任何时候都近。一颗子弹打中他的指尖，齐齐削去一片。他痛得一声尖叫，半跌半撞地逃进安全地带，嘴里用德语迸出一串古怪的咒誓。
+战斗机群爬升、转弯，又折了回来。欧伯佐恩立在下面一层，听它们掠过头顶时发动机的轰鸣，又冒失失地走上屋顶——这才领教，飞机的机枪从机尾往后扫射，也一样又狠又准。那一刻，他离死亡比生平任何时候都近。一颗子弹打中他的指尖，齐齐削去一片。他痛得一声尖叫，半跌半撞地逃进安全地带，嘴里用德语迸出一串古怪的咒誓。
 
 ===Original===
 
@@ -14526,8 +14513,6 @@ Leon planted his ladder against the window under which they stopped, and in a se
 ===Chinese===
 
 莱昂把梯子架上他们停身的窗下，一眨眼便敲碎玻璃，拨开窗闩，推上窗扇。他从包里取出一支小小的金刚钻，对着那块厚钢板钻将起来。这活计苦不堪言；十分钟的劳作之后，他把位置让给曼弗雷德，曼弗雷德登上去接着钻。
-
----
 
 ===Original===
 
@@ -14759,7 +14744,7 @@ Leon met Inspector Meadows on his way up.
 
 ===Chinese===
 
-莱昂上楼时，迎面遇见米多斯探长。
+莱昂迎面遇见正上楼的米多斯探长。
 
 「咱们这位朋友，怕是已经去了。」他说。「他赖了刽子手十英镑。」
 

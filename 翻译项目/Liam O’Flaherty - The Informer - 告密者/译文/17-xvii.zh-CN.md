@@ -16,7 +16,7 @@ Gallagher rushed to the stairway. He found Mulholland grasping the wall with one
 
 加拉格尔朝楼梯口冲去。只见马尔霍兰德一只手扒着墙，另一只手攥着帽子，喘着粗气，汗珠顺着两腮一滴滴往下滚。
 
-「是凯蒂·福克斯，」他喘着气说。「她顺着威廉山路（Mount William Road）一路跑下来，查利·卡罗尔（Charlie Carrol）把她截住了。她告诉他，吉波就在她屋里，躺在床上。威廉山新月街（Mount William Crescent）61号。伯顿上尉（Captain Burton）已经把那所房子包围了。他派我上来请示。」
+「是凯蒂·福克斯，」他喘着气说。「她顺着威廉山路（Mount William Road）一路跑下来，查利·卡罗尔（Charlie Carrol）把她截住了。她告诉他，吉波就在她屋里，躺在床上。威廉山新月街（Mount William Crescent）61号。伯顿队长（Captain Burton）已经把那所房子包围了。他派我上来请示。」
 
 ===Original===
 "Katie Fox?" said Gallagher. "I thought she was—"

@@ -7,10 +7,11 @@ Psmith suppressed a slight shudder.
 “I fear, Comrade Jackson,” he said, “that the old noblesse oblige traditions of the Psmiths would not allow me to do that. No. We will stroll gently, after a light lunch, to Trafalgar Square, and hail a taxi.”
 
 ===Chinese===
-「第一件要办的事，」普史密斯说，「是查明克拉珀姆公地这么个地方是否当真存在。人自然是听说过它的，可它的存在可曾有人证实过？我看没有。办完这一步，我们还得设法弄清怎么去。我冒昧断言，这非得渡一次海不可。但另一方面，沃勒同志是那地方土生土长的，似乎每天早晨滚到行里来毫无困难。由此可见——你跟上我的推理了吗，杰克逊？——它必在英国境内。既然如此，我们就叫一辆计程车，手拉手驶向未知的世界，全凭运气摆布。」
-「我看坐电车就能到。」迈克说。
+
+“第一件要办的事，”普史密斯说，“是查明克拉珀姆公地这么个地方是否当真存在。人自然是听说过它的，可它的存在可曾有人证实过？我看没有。办完这一步，我们还得设法弄清怎么去。我冒昧断言，这非得渡一次海不可。但另一方面，沃勒同志是那地方土生土长的，似乎每天早晨滚到行里来毫无困难。由此可见——你跟上我的推理了吗，杰克逊？——它必在英国境内。既然如此，我们就叫一辆计程车，手拉手驶向未知的世界，全凭运气摆布。”
+“我看坐电车就能到。”迈克说。
 普史密斯勉强压下一阵轻微的寒噤。
-「我怕，杰克逊同志，」他说，「普史密斯家族位高则任重（noblesse oblige）的老传统，容不下这一着。不。我们用过一顿清淡的午饭后，悠悠然踱到特拉法加广场，叫一辆出租汽车。」
+“我怕，杰克逊同志，”他说，“普史密斯家族位高则任重（noblesse oblige）的老传统，容不下这一着。不。我们用过一顿清淡的午饭后，悠悠然踱到特拉法加广场，叫一辆出租汽车。”
 
 ===Original===
 “Beastly expensive.”
@@ -20,10 +21,11 @@ Psmith suppressed a slight shudder.
 Mike looked alarmed.
 
 ===Chinese===
-「贵得吓人。」
-「可这是何等的目的！为了听到沃勒同志在世界的另一端发表刻薄而讥诮的高论，天下还有哪笔开销称得上浪费？」
-「这差事透着古怪，」迈克说。「但愿老天保佑，别把我们也搅进去。那我们可就成了天大的傻瓜。」
-「倘若兴致来了，我或许也会讲上几句，」普史密斯淡淡地说，「我算老几，凭什么剥夺人们这点简单的乐趣？」
+
+“贵得吓人。”
+“可这是何等的目的！为了听到沃勒同志在世界的另一端发表刻薄而讥诮的高论，天下还有哪笔开销称得上浪费？”
+“这差事透着古怪，”迈克说。“但愿老天保佑，别把我们也搅进去。那我们可就成了天大的傻瓜。”
+“倘若兴致来了，我或许也会讲上几句，”普史密斯淡淡地说，“我算老几，凭什么剥夺人们这点简单的乐趣？”
 迈克面露惊惶。
 
 ===Original===
@@ -34,11 +36,12 @@ Psmith waved the objection aside.
 “We shall see,” said Psmith absently. “Of course, if in the vein, I might do something big in the way of oratory. I am a plain, blunt man, but I feel convinced that, given the opportunity, I should haul up my slacks to some effect. But﻿—well, we shall see. We shall see.”
 
 ===Chinese===
-「听着，」他说，「我说，你当真要胡闹的话，千万看在老天的份上，别把我扯进去。我的麻烦已经够一箩筐了。」
+
+“听着，”他说，“我说，你当真要胡闹的话，千万看在老天的份上，别把我扯进去。我的麻烦已经够一箩筐了。”
 普史密斯把这条异议挥到一边。
-「你呢，」他说，「只当是那为数众多、但愿也是有兴致的听众中的一员。仅此而已。不过，兴致也很有可能不来找我。我也许不觉得有灵感开口。我不是那种为说话而热爱说话的人。我若对乌合之众没有训示，便保持缄默。」
-「那但愿老天保佑，你千万别有。」迈克说。天下的事情里，他最恨的就是在一群人跟前出风头——板球场除外，那另当别论——而他隐隐觉得，普史密斯对此多半求之不得。
-「走着瞧吧。」普史密斯心不在焉地说。「当然，倘若来了兴头，我在演说一道上说不定能干出一番大事业。我是个朴直粗人，但我深信不疑：只要机会一到，我抖擞起来也颇有几分声势。不过——嗯，走着瞧吧。走着瞧。」
+“你呢，”他说，“只当是那为数众多、但愿也是有兴致的听众中的一员。仅此而已。不过，兴致也很有可能不来找我。我也许不觉得有灵感开口。我不是那种为说话而热爱说话的人。我若对乌合之众没有训示，便保持缄默。”
+“那但愿老天保佑，你千万别有。”迈克说。天下的事情里，他最恨的就是在一群人跟前出风头——板球场除外，那另当别论——而他隐隐觉得，普史密斯对此多半求之不得。
+“走着瞧吧。”普史密斯心不在焉地说。“当然，倘若来了兴头，我在演说一道上说不定能干出一番大事业。我是个朴直粗人，但我深信不疑：只要机会一到，我抖擞起来也颇有几分声势。不过——嗯，走着瞧吧。走着瞧。”
 
 ===Original===
 And with this ghastly state of doubt Mike had to be content.
@@ -48,11 +51,12 @@ This grisly thought had hardly come into his head, when Psmith spoke.
 “I’m not half sure,” he said thoughtfully, “I shan’t call on you for a speech, Comrade Jackson.”
 
 ===Chinese===
+
 迈克只好怀着这可怕的重重疑虑聊以自慰。
 他怀着忐忑的心情，陪普史密斯从公寓走到特拉法加广场，去寻一辆能把他们载往克拉珀姆公地的车。
 他们约好同沃勒先生在公地靠克拉珀姆老城最近的一头碰面。去的路上，普史密斯颇有几分温文潇洒（debonnaire）。迈克则沉默而惴惴。他对普史密斯知之甚深：只要给他半个机会，他准会照他自己的路数，从这件事里榨出娱乐来；而十有八九，自己也要被拖下水。说不定——单是这念头就叫他头皮发麻——甚至会被拉去演说一番。
 这个可怕的念头还没在他脑子里站定，普史密斯就开口了。
-「我不是没有一半的把握，」他若有所思地说，「不打算请你发表一篇演说呢，杰克逊同志。」
+“我不是没有一半的把握，”他若有所思地说，“不打算请你发表一篇演说呢，杰克逊同志。”
 
 ===Original===
 “Look here, Psmith﻿—” began Mike agitatedly.
@@ -62,11 +66,12 @@ Mr. Waller was waiting for them by the railings near the pond. The apostle of t
 “Here you are,” he said. “Here you are. Excellent. You are in good time. Comrades Wotherspoon and Prebble have already begun to speak. I shall commence now that you have come. This is the way. Over by these trees.”
 
 ===Chinese===
-「听着，普史密斯——」迈克激动地开口。
-「说不准。我看你那种扎实、犀利的路数，颇能讨大众的欢心。不过，走着瞧，走着瞧。」
+
+“听着，普史密斯——”迈克激动地开口。
+“说不准。我看你那种扎实、犀利的路数，颇能讨大众的欢心。不过，走着瞧，走着瞧。”
 迈克到达公地时，已濒临精神崩溃。
 沃勒先生在池塘边的栏杆旁等着他们。这位革命的使徒一身素黑，只除了一条猩红鲜艳的领带。他双目灼灼，燃烧着热忱之火，同他每星期六天里露出的那种温厚的和气之光大异其趣。这个人脱胎换骨了。
-「来了，」他说。「来了。好极了。你们到得正是时候。沃瑟斯庞同志同普雷布尔同志已经开始讲了。你们既到，我这就开讲。这边走。就在那片树旁边。」
+“来了，”他说。“来了。好极了。你们到得正是时候。沃瑟斯庞同志同普雷布尔同志已经开始讲了。你们既到，我这就开讲。这边走。就在那片树旁边。”
 
 ===Original===
 They made their way towards a small clump of trees, near which a fair-sized crowd had already begun to collect. Evidently listening to the speakers was one of Clapham’s fashionable Sunday amusements. Mr. Waller talked and gesticulated incessantly as he walked. Psmith’s demeanour was perhaps a shade patronizing, but he displayed interest. Mike proceeded to the meeting with the air of an about-to-be-washed dog. He was loathing the whole business with a heartiness worthy of a better cause. Somehow, he felt he was going to be made to look a fool before the afternoon was over. But he registered a vow that nothing should drag him on to the small platform which had been erected for the benefit of the speaker.
@@ -90,9 +95,10 @@ The crowd was becoming more threatening every minute. A group of young men of th
 When he rose again there was a stone in his hand.
 
 ===Chinese===
-「沃勒同志心是好的，」迈克耳边有个声音说，「可照这么再冲他们扫射一阵，就要有一场好戏了。」
-「我说，史密斯，」迈克急忙说，「咱们不能叫停他吗？这帮家伙已经腻烦了，瞧那模样，个个像船夫，什么都干得出来。眼看就要朝他动手了。」
-「我们怎么关得住这股洪流？我看没法。这人上足了发条。哪怕天上下雪，他也非说完了不可。我感到，咱们俩又一次要陷进汤里了，杰克逊同志。我们只能坐稳了，瞧着。」
+
+“沃勒同志心是好的，”迈克耳边有个声音说，“可照这么再冲他们扫射一阵，就要有一场好戏了。”
+“我说，史密斯，”迈克急忙说，“咱们不能叫停他吗？这帮家伙已经腻烦了，瞧那模样，个个像船夫，什么都干得出来。眼看就要朝他动手了。”
+“我们怎么关得住这股洪流？我看没法。这人上足了发条。哪怕天上下雪，他也非说完了不可。我感到，咱们俩又一次要陷进汤里了，杰克逊同志。我们只能坐稳了，瞧着。”
 人群一分钟比一分钟更凶。迈克近旁站着一伙闲汉类的青年，尤其多产高论。普史密斯眼睛盯着演说人；迈克却紧紧盯着这一伙。忽然，他看见其中一个——一个矮壮结实、戴布帽、没戴领子的小子——弯下了腰。
 再直起身时，他手里多了一块石头。
 
@@ -104,11 +110,12 @@ The latter had scrambled to his feet now, and was looking round for his assailan
 “That’s ’im, Bill!” cried eager voices, indicating Mike.
 
 ===Chinese===
+
 这景象对迈克如同一记马刺。半小时以来，一腔不针对任何人的无名怒火一直在他心里翻滚煎熬。此刻，它全部凝到了那顶布帽子的头上。
 沃勒先生停下喘了口气，正要重新开炮。戴布帽的那位举起了手。人群一阵骚动，普史密斯转过身来，头一眼看见的，便是迈克搂住那位准神射手的脖颈、把他掼倒在地——那架势，活像橄榄球前锋在边线掷球列阵时擒抱对手。
 天下有一件事，随时能把人群的注意力从任何演说人身上引开，那就是人群里两个成员之间的争执。沃勒先生的戒酒高论霎时被忘了个干净。观众潮水般围住迈克和他的对手。
 后者这时已手脚并用地爬了起来，四下张望，寻找袭击他的人。
-「就是他，比尔！」热心的人们叫道，指着迈克。
+“就是他，比尔！”热心的人们叫道，指着迈克。
 
 ===Original===
 “ ’E’s the bloke wot ’it yer, Bill,” said others, more precise in detail.
@@ -118,9 +125,10 @@ Mike, rightly holding that this was merely a rhetorical question and that Bill h
 A contented sigh went up from the crowd. Their Sunday afternoon was going to be spent just as they considered Sunday afternoons should be spent.
 
 ===Chinese===
-「就是这小子揍的你，比尔。」另一些人说得更精确。
+
+“就是这小子揍的你，比尔。”另一些人说得更精确。
 比尔横着身子，像螃蟹一样朝迈克逼过来。
-「倒要问问，你是哪根葱？」比尔说。
+“倒要问问，你是哪根葱？”比尔说。
 迈克正确地判定，这不过是个修辞性的问句，比尔对他的家世并无真正求知的渴望，便不作答。或者不如说，他作出的答复不是言语的。他等发问人进入射程，随即一拳打在他眼睛上。这份答复，即便对比尔本人算不得，至少对看得津津有味的旁观者们来说，远比任何滔滔雄辩令人满意。
 人群里升起一片餍足的叹息。这个星期日下午的过法，正合他们心目中星期日下午应守的章法。
 
@@ -132,11 +140,12 @@ Mike, having more to occupy his mind in the immediate present, was not anxious c
 “Gow it, Bill!” said someone.
 
 ===Chinese===
-「外套脱给我，」普史密斯利落地说，「想法子速战速决。别玩什么花拳绣腿。一上来就有什么招使什么招。我会睁着一只深思的眼睛，留神别让他的亲朋故旧下场助战。」
+
+“外套脱给我，”普史密斯利落地说，“想法子速战速决。别玩什么花拳绣腿。一上来就有什么招使什么招。我会睁着一只深思的眼睛，留神别让他的亲朋故旧下场助战。”
 普史密斯外表镇定，内里却远非如此坦然。当着一群可以指望遵守此类事务礼节的公允观众打一场寻常的架，是一回事。至于同比尔这桩实际的小纠纷，他相信迈克能办得妥帖。可人群肯做多久的纯粹看客，就难说了。人心向背，毫无疑义。比尔如今脱了外衣，正用嘶哑的嗓音勾画他打算上演的好戏——把迈克打倒、再踩进泥里，还只是他许诺给宽容观众的助兴节目里比较斯文的一项——他显然是众望所归的宠儿。
 普史密斯虽然不露声色，心里却着实捏着一把汗。
 迈克眼下要操心的事都在眼前，无暇为未来焦虑。他比普史密斯多占一大便宜：他已经怒不可遏。普史密斯能把局面通盘检视，掂量风险与可能；迈克眼里只有低着脑袋、耸着肩膀蹭过来的比尔。
-「揍他，比尔！」有人说。
+“揍他，比尔！”有人说。
 
 ===Original===
 “Pliy up, the Arsenal!” urged a voice on the outskirts of the crowd.
@@ -144,6 +153,7 @@ A chorus of encouragement from kind friends in front: “Step up, Bill!”
 And Bill stepped.
 
 ===Chinese===
-「加把劲，阿森纳！」人群外缘一个声音鼓劲。
-前排好心的朋友们齐声打气：「上啊，比尔！」
+
+“加把劲，阿森纳！”人群外缘一个声音鼓劲。
+前排好心的朋友们齐声打气：“上啊，比尔！”
 比尔上了。

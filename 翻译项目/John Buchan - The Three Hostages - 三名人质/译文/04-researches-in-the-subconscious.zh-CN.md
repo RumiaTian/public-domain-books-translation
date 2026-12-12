@@ -81,7 +81,7 @@ Mary was down in time for breakfast, and busy with her letters. She spoke little
 I caught him in the act of starting on his rounds, and made him sit down and listen to me. I had to give him the gist of Macgillivray’s story, with extracts from those of Victor and Sir Arthur. Before I was halfway through he had flung off his overcoat, and before I had finished he had lit a pipe, which was a breach of his ritual not to smoke before the evening. When I stopped he had that wildish look in his light eyes which you see in a cairn terrier’s when he is digging out a badger.
 
 ===Chinese===
-我赶上他正要动身出诊，硬拉他坐下听我讲。我只得把麦吉利夫雷那番话的要旨讲给他听，还从维克多和阿瑟·沃克利夫爵士两家的陈述里摘了几段。我还没讲到一半，他已把大衣甩脱；还没讲完，他已点上一斗烟——这可是破了他的规矩，他向来晚间之前不吸烟的。我住口时，他那只浅色的眼睛里泛出一股狂野劲儿，就像凯恩梗（cairn terrier）刨獾洞时你见到的那样。
+我赶上他正要动身出诊，硬拉他坐下听我讲。我只得把麦吉利夫雷那番话的要旨讲给他听，还从维克多和阿瑟·沃克利夫爵士两家的陈述里摘了几段。我还没讲到一半，他已把大衣甩脱；还没讲完，他已点上一斗烟——这可是破了他的规矩，他向来晚间之前不吸烟的。我住口时，他那双浅色的眼睛里泛出一股狂野劲儿，就像凯恩梗（cairn terrier）刨獾洞时你见到的那样。
 
 ===Original===
 “You’ve taken on this job?” he asked brusquely.

@@ -226,9 +226,8 @@ In a short time Miss Samms appeared; dressed somewhat less revealingly than befo
 “Could be, and I’m glad.” The man’s face cleared. “And I’m a charge of the opposite sign. Let’s go!”
 
 ===Chinese===
-「有可能，我很高兴。」男人脸色豁然开朗。「而我正是相反符号的电荷。走吧！」
 
----
+「有可能，我很高兴。」男人脸色豁然开朗。「而我正是相反符号的电荷。走吧！」
 
 ===Original===
 And in Virgil Samms’ deeply-buried office, Civilization’s two strongest men were deep in conversation.

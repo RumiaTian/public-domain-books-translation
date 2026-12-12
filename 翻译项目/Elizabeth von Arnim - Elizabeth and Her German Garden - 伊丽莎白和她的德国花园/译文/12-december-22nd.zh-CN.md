@@ -46,7 +46,7 @@ I wish with all my heart I were a man, for of course the first thing I should do
 I have taken care in choosing my yellow plants to put down only those humble ones that are easily pleased and grateful for little, for my soil is by no means all that it might be, and to most plants the climate is rather trying. I feel really grateful to any flower that is sturdy and willing enough to flourish here. Pansies seem to like the place and so do sweet-peas; pinks don’t, and after much coaxing gave hardly any flowers last summer. Nearly all the roses were a success, in spite of the sandy soil, except the tea-rose Adam, which was covered with buds ready to open, when they suddenly turned brown and died, and three standard Dr. Grills which stood in a row and simply sulked. I had been very excited about Dr. Grill, his description in the catalogues being specially fascinating, and no doubt I deserved the snubbing I got. “Never be excited, my dears, about *anything*,” shall be the advice I will give the three babies when the time comes to take them out to parties, “or, if you are, don’t show it. If by nature you are volcanoes, at least be only smouldering ones. Don’t look pleased, don’t look interested, don’t, above all things, look eager. Calm indifference should be written on every feature of your faces. Never show that you like any one person, or any one thing. Be cool, languid, and reserved. If you don’t do as your mother tells you and are just gushing, frisky, young idiots, snubs will be your portion. If you do as she tells you, you’ll marry princes and live happily ever after.”
 
 ===Chinese===
-挑选黄色花草时我留意只录下那些随和谦卑、给点好处就知足的，因为我的土壤实在算不得理想，对多数植物来说，这气候也相当难熬。凡是够皮实、肯在这里兴旺的花，我都真心感激。三色堇似乎喜欢这地方，香豌豆也是；石竹不喜欢，好说歹说哄了半天，去年夏天几乎没开出花来。玫瑰几乎全种成功了，虽然土壤偏沙，只有茶玫瑰 Adam 例外——它满枝花苞眼看着就要开了，却忽然发褐而死——还有三株独干的 Dr. Grill，一排站在那儿，干脆闹起了别扭。我当初对 Dr. Grill 着实兴奋过一阵，它在目录里的描述格外诱人，毫无疑问，我受的这番冷落是咎由自取。「对任何事都不要兴奋，宝贝们，」等到带她们出门赴会的年纪，我要这样忠告三个宝贝，「就算兴奋，也别露出来。你们若生来是火山，至少只做闷燃的火山。别显得高兴，别显得有兴趣，尤其万万别显得热切。冷静的无动于衷应当写在你们脸上的每一处。永远不要流露你喜欢某一个人，或某一样东西。要冷静、慵懒、矜持。不听妈妈的话、只做热情外溢毛毛躁躁的小傻瓜，冷落便是你们的份。听了妈妈的话，你们就会嫁给王子，从此幸福地生活。」
+挑选黄色花草时我留意只录下那些随和谦卑、给点好处就知足的，因为我的土壤实在算不得理想，对多数植物来说，这气候也相当难熬。凡是够皮实、肯在这里兴旺的花，我都真心感激。三色堇似乎喜欢这地方，香豌豆也是；石竹不喜欢，好说歹说哄了半天，去年夏天几乎没开出花来。玫瑰几乎全种成功了，虽然土壤偏沙，只有茶香月季 Adam 例外——它满枝花苞眼看着就要开了，却忽然发褐而死——还有三株独干的 Dr. Grill，一排站在那儿，干脆闹起了别扭。我当初对 Dr. Grill 着实兴奋过一阵，它在目录里的描述格外诱人，毫无疑问，我受的这番冷落是咎由自取。「对任何事都不要兴奋，宝贝们，」等到带她们出门赴会的年纪，我要这样忠告三个宝贝，「就算兴奋，也别露出来。你们若生来是火山，至少只做闷燃的火山。别显得高兴，别显得有兴趣，尤其万万别显得热切。冷静的无动于衷应当写在你们脸上的每一处。永远不要流露你喜欢某一个人，或某一样东西。要冷静、慵懒、矜持。不听妈妈的话、只做热情外溢毛毛躁躁的小傻瓜，冷落便是你们的份。听了妈妈的话，你们就会嫁给王子，从此幸福地生活。」
 
 ===Original===
 Dr. Grill must be a German rose. In this part of the world the more you are pleased to see a person the less is he pleased to see you; whereas, if you are disagreeable, he will grow pleasant visibly, his countenance expanding into wider amiability the more your own is stiff and sour. But I was not prepared for that sort of thing in a rose, and was disgusted with Dr. Grill. He had the best place in the garden—warm, sunny, and sheltered; his holes were prepared with the tenderest care; he was given the most dainty mixture of compost, clay, and manure; he was watered assiduously all through the drought when more willing flowers got nothing; and he refused to do anything but look black and shrivel. He did not die, but neither did he live—he just existed; and at the end of the summer not one of him had a scrap more shoot or leaf than when he was first put in in April. It would have been better if he had died straight away, for then I should have known what to do; as it is, there he is still occupying the best place, wrapped up carefully for the winter, excluding kinder roses, and probably intending to repeat the same conduct next year. Well, trials are the portion of mankind, and gardeners have their share, and in any case it is better to be tried by plants than persons, seeing that with plants you know that it is you who are in the wrong, and with persons it is always the other way about—and who is there among us who has not felt the pangs of injured innocence, and known them to be grievous?
@@ -335,7 +335,7 @@ Irais and I looked at each other. We knew what we did call him, and were afraid 
 “Oh, I know—how stupid of me!” cried Minora eagerly, her pencil in midair and her brain clutching at the elusive recollection, “sage and—why—yes—no—yes, of course—oh,” disappointedly, “but that’s vulgar—I can’t put it in.”
 
 ===Chinese===
-「那么「您」没有什么建议要提吗，圣人？」伊蕾斯转向愤怒之人问道，他正默不作声地喷云吐雾。
+「那么*您*没有什么建议要提吗，圣人？」伊蕾斯转向愤怒之人问道，他正默不作声地喷云吐雾。
 
 「哦，你们叫他圣人？」米诺拉叫道；「而且一直用英语这么叫？」
 
@@ -407,7 +407,7 @@ Minora turned pale.
 “And if you see anything curious in that room,” called Irais from her bedroom door, “mind you jot it down.”
 
 ===Chinese===
-「你一个人睡不心慌吧，希望。」我急忙转了话头。
+「我想你一个人睡不会心慌吧。」我急忙转了话头。
 
 「她住哪间房？」伊蕾斯问。
 

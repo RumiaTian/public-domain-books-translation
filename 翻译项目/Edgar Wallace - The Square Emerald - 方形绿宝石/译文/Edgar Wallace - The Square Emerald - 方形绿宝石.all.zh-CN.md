@@ -80,7 +80,7 @@ Mrs. Gurden smiled largely.
 Druze took the transparent silk coat and handed it to the second footman; the Princess was already stamping up the stairs. She pushed open the door and walked in unannounced, and Lady Raytham, standing by the fire, her head pillowed on her arm, looked up, startled.
 
 ===Chinese===
-门在身后轻轻关上；她抬起忧郁的眼睛，带着一种奇特的、倾听般的神情抬头望着那扇抛光的木门，仿佛期待听到什么声响。但管家正慢慢走下楼梯，眼中带着揶揄的笑意，白胖的双手互相摩挲着。他在楼梯平台上停下来，欣赏主人从西西里岛带回来的那尊小小的大理石塞壬雕像。他有欣赏那尊长着狡黠眼睛、伸出召唤手指的塞壬的习惯。他看着看着，嘴巴嘬了起来，像是在吹口哨。
+门在身后轻轻关上；她抬起忧郁的眼睛，带着一种奇特的、倾听般的神情抬头望着那扇抛光的木门，仿佛期待听到什么声响。但管家正慢慢走下楼梯，眼中带着揶揄的笑意，白胖的双手互相摩挲着。他在楼梯平台上停下来，欣赏主人从西西里岛带回来的那尊小小的大理石喀耳刻雕像。他有欣赏那尊长着狡黠眼睛、伸出召唤手指的喀耳刻的习惯。他看着看着，嘴巴嘬了起来，像是在吹口哨。
 
 门上传来一阵急促的敲击声，将他从沉思中拉回。他走到大厅时，第二个男仆正打开门。
 
@@ -394,11 +394,9 @@ Another glance at her face in the glass and she went out and sailed down the sta
 "莱斯利·莫恩小姐，刑事调查局，苏格兰场（Scotland Yard）的？"
 雷瑟姆夫人（Lady Raytham）伸手攥住椅背；她面无血色，张嘴想说话，却发不出一个字。格蕾塔（Greta）瞪着这个高大的女人，但安妮塔·贝里尼（Anita Bellini）公主的目光只盯着苍白的管家。
 "我要见她——在小客厅，德鲁兹。失陪了。"
-她翩然走出房间，随手带上门，直到德鲁兹消失在楼下楼梯拐角处。她右手边就是自己的房门，她迅速而无声地闪身进去，关灯关门。她盯着镜中的自己。可怖！那张苍白憔悴的脸写满了招供的意味。她被出卖了吗？他们兑现了威胁吗？
+她翩然走出房间，随手带上门，直到德鲁兹消失在楼下楼梯拐角处。她右手边就是自己的房门，她迅速而无声地闪身进去，随手开灯、关上门。她盯着镜中的自己。可怖！那张苍白憔悴的脸写满了招供的意味。她被出卖了吗？他们兑现了威胁吗？
 她拉开梳妆台的抽屉，摸索着找到一小盒胭脂，用灵巧的手指飞快地给双颊抹上不寻常的红晕。
 她又在镜中瞥了一眼自己的脸，然后走出去，昂首步下楼梯，唇边挂着微笑，心中却满是绝望。
-
----
 
 ===Original===
 All the lights were lit in the little drawing-room, and her first emotion was one of surprise and relief. She had not known there were women detectives at Scotland Yard, but she could imagine them as hard-faced, sour creatures in ready-made clothes.
@@ -409,8 +407,6 @@ The girl who stood by the table looking down at the illustrated newspaper that D
 小客厅灯火通明，她第一个反应是惊讶中带着宽慰。她不知道苏格兰场还有女警探，但她想象中的女警探都是面目冷峻、脾气刻板、穿着成衣的邋遢货色。
 站在桌旁低头看画报的女孩看上去大约二十二岁。她穿着一件挺括的水獭皮大衣，翻领上别着一大束紫罗兰。和简·雷瑟姆一样高，身板一样挺直；脚踝纤细匀称，穿鞋利落；肤色深。小毡帽翻起帽檐下的那张脸更令人意外。一双深色眼睛抬起来与简·雷瑟姆四目相对。双唇如格蕾塔一般鲜红，却不施脂粉，轮廓精致，下巴圆润结实，护身皮草背后隐约露出一截白皙的脖颈——雷瑟姆夫人有些慌乱地盘点着这位不速之客的外在品质。
 "你不是莫恩小姐？"她问道。
-
----
 
 ===Original===
 When Leslie Maughan smiled, she smiled with eyes and lips, and the dimpled hollows that came to her cheek made her seem absurdly young.
@@ -427,8 +423,6 @@ She stood by the table, one hand on her hip, one playing with the leaves of the 
 "竟然有女警探？"女孩笑了。"您说得对！我的职位很特殊。我是科尔德威尔（Coldwell）总警探的助手。委员会那帮比较保守的先生们不反对这样做。不过我想我确实是个警探。我负责调查。"
 她站在桌旁，一只手叉着腰，另一只手翻弄着画报，目光坚定地盯着简·雷瑟姆。
 "我正在进行调查，雷瑟姆夫人，"她平静地说。"我想知道您上周一为什么从银行取出了两万英镑。"
-
----
 
 ===Original===
 For a second the woman was panic-stricken; so far lost charge that she all but stammered the truth. The will that held her silent, apparently unmoved, was the supreme effort of her life. Then her training came to her rescue.
@@ -451,8 +445,6 @@ She saw Leslie Maughan draw a deep breath, the ghost of a smile trembled at the 
 简·雷瑟姆已恢复到近乎常态，她可以惊讶地睁大灰色的眼睛了。
 "那你到底为什么来？"她问。
 她看到莱斯利·莫恩深吸了一口气，嘴角掠过一丝若有若无的笑意，转瞬即逝。
-
----
 
 ===Original===
 "Twenty thousand pounds is a lot of money," she said softly. There was a note of pleading in her voice, and, suddenly, with a cry she could not suppress, the significance of the visit flashed upon Lady Raytham. They knew. The police knew the destination or purpose of that money.
@@ -508,7 +500,7 @@ She hesitated.
 “Yes, a little. I don’t know whether it’s sentiment or just feminine curiosity.”
 
 ===Chinese===
-莱斯利·莫恩（Leslie Maughan）沿着泰晤士河堤快步走着。夜晚寒气逼人，那件海狸鼠皮大衣抵挡不住呼啸而来的刺骨北风。走在他身边的那个男人比她高出整整一个头。他走路带着军人的步伐，雨伞随着他的步调有节奏地转动着。
+莱斯利·莫恩（Leslie Maughan）沿着泰晤士河堤快步走着。夜晚寒气逼人，那件海狸鼠皮大衣抵挡不住呼啸而来的刺骨北风。走在她身边的那个男人比她高出整整一个头。他走路带着军人的步伐，雨伞随着他的步调有节奏地转动着。
 
 "左边有个寻短见的，"他愉快地说，就像导游在指点景点。
 
@@ -546,7 +538,7 @@ Coldwell chuckled.
 
 "落魄，但没有潦倒，"他回答，那声音属于一个受过教育的人，带着一丝若有若无的拖腔——那是大学留给子弟们的愉快印记。"我让你产生同情心了吗？抱歉。如果你要给我钱，我会相当尴尬。你会发现人行道上有很多比我更值得施舍的可怜乞丐。我用的是这个词最纯粹的含义。"
 
-她看着他的脸。淡淡的胡须和参差不齐的络腮胡掩饰不住他的年轻。首席督察科尔德威尔（Chief Inspector Coldwell）走近了些，以职业性的兴趣注视着他。
+她看着他的脸。淡淡的胡须和参差不齐的络腮胡掩饰不住他的年轻。科尔德威尔总警探（Chief Inspector Coldwell）走近了些，以职业性的兴趣注视着他。
 
 "你想知道我刚才真正在想什么吗？"他的声音里带着一种奇特的戏谑意味，"我在想谋杀。这个城里有位先生让我的日子过得很不好过，我刚决定一有机会就走过去，用自动手枪在他心脏里打三个窟窿，你就打断了我杀气腾腾的思绪。"
 
@@ -624,7 +616,7 @@ He hesitated a second, then took it in his. She felt the hardness of the palm, a
 
 他突然变得局促不安起来。女孩敏锐地注意到了他态度和语气的变化。
 
-"恐怕我这副样子像個稻草人，但你不会介意吧？"
+"恐怕我这副样子像个稻草人，但你不会介意吧？"
 
 "不介意，"她说着，伸出了手。
 
@@ -678,7 +670,7 @@ Mr. Coldwell could only gape at her.
 
 "女人是地狱，"她不敬地说。
 
-"两个地狱，"科尔德威尔先生捻着灰白的胡子说，"两个都是！"
+"天堂地狱，两处都是，"科尔德威尔先生捻着灰白的胡子说，"两处都是！"
 
 在苏格兰场（Scotland Yard）幽暗的入口附近，他停下了脚步。
 
@@ -711,8 +703,8 @@ Chief Inspector Coldwell remembered that very well.
 “让我把事情弄清楚，”他缓缓说道。“德鲁兹（Druze）会被杀——如果他被杀的话——仅仅因为他不喜欢孩子？”
 莱斯利·莫恩（Leslie Maughan）点了点头。
 “我知道你讨厌谜团——苏格兰场（Scotland Yard）里的每个人都讨厌，”她说；“总有一天我会告诉你我的意思。你还记得去年八月你给了我一个月的假期吗？”
-首席警探科尔德威尔记得很清楚。
-“我去了坎布里亚郡（Cumberland）只是想闲逛，”她说。“我极力想假装世界上根本不存在苏格兰场这个地方。但我有一种喜欢四处打探、追根究底的天性，如果那些委员们不是些古板守旧的老派绅士，这天性本该让我成为刑事调查局（C.I.D.）的第一位女警探。有一天，我正漫无目的地穿过一个小村庄，无意中发现了一些线索，最终让我得出这个结论：德鲁兹不喜欢孩子。而有一天，当他发现这个事实时，彼得·道利什（Peter Dawlish）会为此杀了他！”
+科尔德威尔总警探记得很清楚。
+“我去了坎伯兰（Cumberland）只是想闲逛，”她说。“我极力想假装世界上根本不存在苏格兰场这个地方。但我有一种喜欢四处打探、追根究底的天性，如果那些委员们不是些古板守旧的老派绅士，这天性本该让我成为刑事调查局（C.I.D.）的第一位女警探。有一天，我正漫无目的地穿过一个小村庄，无意中发现了一些线索，最终让我得出这个结论：德鲁兹不喜欢孩子。而有一天，当他发现这个事实时，彼得·道利什（Peter Dawlish）会为此杀了他！”
 
 ===Original===
 “Mysteriouser and mysteriouser!” groaned Coldwell. “You’re probably chasing a boojum. It is the fate of all enthusiastic young officers—not that you’re an officer.”
@@ -745,10 +737,10 @@ It was her real name, chosen by a misguided farm labourer, who, having heard a l
 一扇侧门通往公寓，她刚把身后的门关上，就听到楼梯顶上传来一个声音。
 “是你吗，莫恩小姐？”
 “是我，”莱斯利说。
-她把外套挂在狭窄的门厅里，然后上楼去找在楼梯平台等候的女孩。卢克雷蒂娅·布朗（Lucretia Brown），她唯一的仆人，是一个身材高大、肩膀宽阔的女孩，圆脸，长相并不难看。她双手叉腰站在那里，审视着女主人。
+她把外套挂在狭窄的门厅里，然后上楼去找在楼梯平台等候的女孩。卢克丽霞·布朗（Lucretia Brown），她唯一的仆人，是一个身材高大、肩膀宽阔的女孩，圆脸，长相并不难看。她双手叉腰站在那里，审视着女主人。
 “我以为你——”她开口说。
 “你以为我被谋杀扔进河里了，”莱斯利和颜悦色地说。“你总是这样想，如果我没有准时回来的话。”
-“我不信任伦敦，”卢克雷蒂娅说。
+“我不信任伦敦，”卢克丽霞说。
 这是她的真名，由一位误入歧途的农场工人所取，此人在教区礼堂听了一场关于博尔吉亚家族（Borgias）的讲座后，模模糊糊地觉得历史上那个同名的人物是个值得尊敬的人。
 “我从来不信任伦敦，也永远不会信任。你吃过晚饭了吗，小姐？”
 
@@ -766,13 +758,13 @@ Lucretia closed her eyes and swayed.
 
 ===Chinese===
 “是的，我吃过晚饭了，”莱斯利说着，看了看钟。“我约了一个人十点半来这里，所以你给他开门的时候，请别告诉他我不在家，要三周后才回来。”
-卢克雷蒂娅做了个鬼脸。
+卢克丽霞做了个鬼脸。
 “十点半对男士访客来说有点晚，小姐。是你的朋友吗？”
-莱斯利始终无法让她不关心自己的私事。在某种程度上，卢克雷蒂娅享有特权。莱斯利最早的记忆就是圆脸的卢克雷蒂娅推着婴儿车，而她就在车里呼吸新鲜空气。
+莱斯利始终无法让她不关心自己的私事。在某种程度上，卢克丽霞享有特权。莱斯利最早的记忆就是圆脸的卢克丽霞推着婴儿车，而她就在车里呼吸新鲜空气。
 “是我们认识的人吗，小姐？科尔德威尔先生？”
 莱斯利摇了摇头。
 “不，”她说；“他是个刚从监狱里出来的人。”
-卢克雷蒂娅闭上眼睛，身子摇晃起来。
+卢克丽霞闭上眼睛，身子摇晃起来。
 “天哪！”她压低声音说，“我做梦也没想到会有看到你晚上十点半带个犯人来看你的那一天。要不要叫个警察在门口守着，小姐？”
 “你对警察太偏爱了，”莱斯利严厉地说，这位高大的女仆愤怒地抗议着，话说得语无伦次。
 
@@ -787,13 +779,13 @@ Peter Dawlish stood where Lucretia had left him, his soft hat in his hand, glanc
 “I warned you I was a scarecrow,” he said, as though he read her thoughts. “They gave me a beautiful prison-made suit at Dartmoor, but it didn’t seem the right kind of equipment to face a censorious world, so I swapped it for this.”
 
 ===Chinese===
-圣马丁教堂（St. Martin’s-in-the-Fields）的钟声敲响十点半时，门铃响了，卢克雷蒂娅眼睛睁得大大的，兴奋地走进来。
+圣马丁教堂（St. Martin’s-in-the-Fields）的钟声敲响十点半时，门铃响了，卢克丽霞眼睛睁得大大的，兴奋地走进来。
 “是他！”她戏剧性地说。
 “好吧，让他进来。”
-“无论发生什么，”卢克雷蒂娅开口说，“我都不负责。”
-莱斯利指了指门。他上楼的脚步如此轻盈，她都没听见。门开了，卢克雷蒂娅倒退着进来。
+“无论发生什么，”卢克丽霞开口说，“我都不负责。”
+莱斯利指了指门。他上楼的脚步如此轻盈，她都没听见。门开了，卢克丽霞倒退着进来。
 “先生，”她大声说，一边紧张地瞥了一眼陌生人，一边侧身溜出房间，关上了门。
-彼得·道利什（Peter Dawlish）站在卢克雷蒂娅离开的地方，手里拿着软帽，目光从女孩移到舒适的房间，瘦削的脸上带着一丝笑意。她现在看出他衣着多么寒酸；他的衬衫没有领子，靴子沾满了灰色的泥巴，身上那件不合身的旧衣服又脏又破。
+彼得·道利什（Peter Dawlish）站在卢克丽霞离开的地方，手里拿着软帽，目光从女孩移到舒适的房间，瘦削的脸上带着一丝笑意。她现在看出他衣着多么寒酸；他的衬衫没有领子，靴子沾满了灰色的泥巴，身上那件不合身的旧衣服又脏又破。
 “我警告过你我是个衣衫褴褛的人，”他说，仿佛读懂了她的心思。“他们在达特穆尔（Dartmoor）给了我一套漂亮的监狱制服装，但似乎不是面对这个挑剔世界的合适装备，所以我用它换了这身。”
 
 ===Original===
@@ -944,7 +936,7 @@ He was still chuckling to himself when Lucretia closed the outer door upon him w
 “我不知道。但我会和你保持联系。请不要再为我操心了。如果我找不到一份工作，我真的不值得帮助。你为什么要这么做？这不是通常的警察程序。”
 她摇了摇头。
 “警察会在能力范围内提供帮助；你应该知道这一点，”她平静地说。“但我承认这纯粹是我个人的行为。你是一个大实验的一部分。此刻指引我的不是我那颗女性的心，而是我的科学头脑。”然后，话题一转：“我希望你刮刮胡子，道利什先生；你看上去太像个音乐天才了，不太健康。”
-他还在暗自发笑时，卢克雷蒂娅不必要地用力关上了外面的门。
+他还在暗自发笑时，卢克丽霞不必要地用力关上了外面的门。
 
 ===Original===
 He knew a small temperance hotel where he could sleep that night, a place in Lambeth, near Waterloo Station. “Temperance Hotel” was rather a grand name for an establishment which was only a little superior to a common lodging-house, but he guessed it was too late to get a bed at any of the Rowton Houses.
@@ -1114,7 +1106,7 @@ There had been more spectacular events with which she had been associated. She h
 
 莱斯利·莫恩（Leslie Maughan）第二天下午从办公室回来时收到了这封信。
 科尔德威尔（Coldwell）先生所谓的“道利什案（Dawlish Case）”，在她心里却以另一个完全不同的标题盘踞着，无论睡醒还是睡着，都占据着这个姑娘的全部心思。这是她的第一个大案——不是说以前没有过更轰动的案子，但这次，调查的轮盘完全是由她自己推动旋转的。
-以前她也参与过更引人注目的事件。她协助科尔德威尔处理过肯特隧道谋杀案；正是她敏锐的头脑最先发现，警方的主要线人对那场悲剧知道得太多了，多到不像一个没参与犯罪的人该知道的。是她，在搜查一名囚犯的口袋时，在一枚银币上发现了不褪色墨水的污渍，并基于这条细微的线索，构建出导致弗拉克帮（Flack Gang）被捕的理论，同时也缴获了他们用来向欧洲倾泻伪钞的印刷机。
+以前她也参与过更引人注目的事件。她协助科尔德威尔处理过肯特隧道谋杀案；正是她敏锐的头脑最先发现，警方的主要线人对那场悲剧知道得太多了，多到不像一个没参与犯罪的人该知道的。是她，在搜查一名囚犯的口袋时，在一枚银币上发现了不褪色墨水的污渍，并基于这条细微的线索，构建出导致弗拉克帮（Flack Gang）被捕的理论，同时也缴获了他们用来向欧洲倾泻一千法郎伪钞的印刷机。
 
 ===Original===
 She brought to police work the keenest of woman’s wits and a queer instinct for ultimate causes that sometimes amazed and sometimes amused headquarters.
@@ -1253,12 +1245,12 @@ And with that parting shot she went out of the room, knowing she was a cat, but 
 看起来他要用武力把她轰出去，但他的手还没抬起来，她低声说了一个词——只有一个词。那只苍白的大手放了下来；他脸上的红斑褪去了，他像一个试图咽下却咽不下去东西的人一样，对她眨着眼睛。接着，她抬头一看，楼梯顶端站着一个光彩照人的身影。是雷瑟姆夫人。
 “请上来。”
 声音生硬而冰冷。既没有热情也没有欢迎，莱斯利也没期待任何这样的表示。她走上楼梯，但在她到达楼梯平台之前，雷瑟姆夫人已经转身走在她前面进了客厅。进去时，她看到她这位不情愿的女主人并非独自一人。壁炉前站着一个并非完全陌生的身影；一个方正、高大、留着伊顿短发的身影，戴着单片眼镜，正用锐利而穿透的目光盯着她。
-两个女人之间的反差令人吃惊。雷瑟姆夫人此刻看起来比任何时候都更可爱、更脆弱，莱斯利想。她也是要出门赴宴，穿着一身古金色的裙子，脖子上戴着一条华丽的翡翠项链，末端垂着一个方形的翡翠坠子，一定价值连城。安妮塔·贝利尼（Anita Bellini）则穿着鲜红的衣服，一种刺眼的、尖叫般的红色，没有哪个人类女性穿得了那种红色。然而，出于某种奇妙的原因，它却很适合她。裙褶是银线花边，装饰着大颗的绿宝石和红宝石，厚实的翡翠手镯和红宝石项链让她带着一种野性的华丽。
+两个女人之间的反差令人吃惊。雷瑟姆夫人此刻看起来比任何时候都更可爱、更脆弱，莱斯利想。她也是要出门赴宴，穿着一身古金色的裙子，脖子上戴着一条华丽的绿宝石项链，末端垂着一个方形绿宝石吊坠，一定价值连城。安妮塔·贝里尼（Anita Bellini）则穿着鲜红的衣服，一种刺眼的、尖叫般的红色，没有哪个人类女性穿得了那种红色。然而，出于某种奇妙的原因，它却很适合她。裙褶是银线花边，装饰着大颗的绿宝石和红宝石，厚实的绿宝石手镯和红宝石项链让她带着一种野性的华丽。
 “很遗憾你来了，莫恩小姐（Miss Maughan）——这真是双重不幸。如果德鲁兹神志正常，我会不让你见面就把你打发走。但既然这样，我觉得至少该为我的仆人这种丢人的状态向你道歉。”
 莱斯利微微颔首。她要在这位背对壁炉、嘴角叼着香烟、单片眼镜盯着访客、目光冷酷的女人面前说的话，是不能说的。
 “我希望和你单独谈谈，雷瑟姆夫人，如果可能的话。”
 简·雷瑟姆（Jane Raytham）摇了摇头。
-“没有什么事是我不能让贝利尼公主（Princess Bellini）听到的。”她说。
+“没有什么事是我不能让贝里尼公主（Princess Bellini）听到的。”她说。
 安妮塔头也不回，把烟灰弹进壁炉。
 “也许莫恩小姐不想在证人面前谈，”她用那生硬低沉的声音说，“如果我是雷瑟姆夫人，昨晚就该向上级举报你，把你踢出苏格兰场。”
 莱斯利淡淡一笑。
@@ -1267,7 +1259,7 @@ And with that parting shot she went out of the room, knowing she was a cat, but 
 “比如——？”她追问。
 如果她想吓倒这个年轻女人，那她肯定失望了；莱斯利的嘴唇弯着一个固定的微笑。
 “我们现在到了这个地步，”她和颜悦色地说，“我也不希望在证人面前谈话了——不过有一天，我可能会在比这个房间大两倍的地方，面对比你能挤进来的多得多的证人发言；多得像能把老贝利（Old Bailey）第一法庭塞满的人那么多。”
-她说这话时没有提高嗓门，而现在，安妮塔·贝利尼第一次流露出最细微的情绪波动。单片眼镜掉了，她灵巧地接住，过于刻意地放了回去。那张有力的嘴微微下垂，但立刻又恢复了原状。
+她说这话时没有提高嗓门，而现在，安妮塔·贝里尼第一次流露出最细微的情绪波动。单片眼镜掉了，她灵巧地接住，过于刻意地放了回去。那张有力的嘴微微下垂，但立刻又恢复了原状。
 “这听起来简直像是在威胁我，”她生硬地说，“年轻的女士，我觉得你要丢掉工作了。”
 莱斯利的回答快如闪电：
 “在我丢掉工作之前，公主，你会先失去一个非常有利可图的收入来源。”
@@ -1297,7 +1289,7 @@ The girl laughed ruefully.
 半小时后，科尔德威尔先生展开餐巾，严肃地摇了摇头。
 “你*真是*一只猫。而且是只聪明的小猫。塔比莎（Tabitha），你什么时候发现那位公主殿下是个破产户的？我承认这对我来说是新闻。”
 姑娘苦笑了。
-“我看政府公报（gazettes），”她说，“这毛病不雅，但我觉得它们比任何女学生写过的最好的情色小说都更有趣。十年前，那场破产是在最安静的情况下安排的。公主殿下在提交破产申请前，就搬到了一个乡下小镇居住，很容易就能让这些乡下诉讼不被伦敦报纸报道。那次，她自称贝利尼太太（Mrs. Bellini）。法律并没有强迫你使用外国头衔。”
+“我看政府公报（gazettes），”她说，“这毛病不雅，但我觉得它们比任何女学生写过的最好的情色小说都更有趣。十年前，那场破产是在最安静的情况下安排的。公主殿下在提交破产申请前，就搬到了一个乡下小镇居住，很容易就能让这些乡下诉讼不被伦敦报纸报道。那次，她自称贝里尼太太（Mrs. Bellini）。法律并没有强迫你使用外国头衔。”
 “小猫咪，小猫咪，”科尔德威尔先生喃喃道，“那她有没有把你撕碎？”
 “她有点让我难堪，”莱斯利漫不经心地说，“但德鲁兹——垮了！我非常担心那个。”
 “我不明白你为什么担心，”科尔德威尔说着，招手叫来侍者。
@@ -1350,7 +1342,7 @@ Mr. Coldwell peered down at her.
 他年过六十，但事实上，那天晚上舞池里没有比他跳得更好的人了。但他喜欢谈论自己的衰老。
 “我的构造不对，”莱斯利在他引导她穿过挤满舞池的人群时说，“年轻男人对我一点吸引力都没有。”
 科尔德威尔先生低头打量着她。
-“你要成为那种‘爱情与我无缘’的女孩了吗？”他忧郁地问，“我怎么也想象不出你经营一家玩具贵宾犬（pom）的车库。”
+“你要成为那种‘爱情与我无缘’的女孩了吗？”他忧郁地问，“我怎么也想象不出你养一屋子博美玩赏犬。”
 
 ===Original===
 Leslie’s eyes roved around the room, and presently they rested upon Margaret Dawlish; hard-faced, inflexible, the type of Roman mother who could never forgive the humiliation that Peter had brought upon her. How queer was the average man’s conception of the average woman! The conventional mother, soft, yielding, ready to endure all and forgive all for the sake of her children, was no figment of imagination, but the throw-outs were innumerable. Leslie started to count all the instances she knew, and grew tired of the exercise. She had witnessed, incredible though it might seem, a mother dancing on this very floor whilst her child was dying in a nursing home a few streets away. She knew mothers who could not speak of their daughters without growing incoherent with rage. And this was the fourth instance of a mother who could sweep her only son out of memory, out of existence, for some offence he had committed﻿—not against her, but against society. Margaret Dawlish sat alone at a little table, very upright, very forbidding, and when the maître d’hotel, in the manner of his kind, approached her with a smile, she dismissed him with a few words, and, raising her lorgnette, made an inspection of the dancers.
@@ -1440,14 +1432,14 @@ She took the emerald from his hand and carried it nearer to the lamp. Now she kn
 “我不知道你穿这身衣服适不适合坐车——我已经打电话叫了警车；几分钟后就到。”
 她走进门厅，穿上为寒冷归途准备的羊毛背心，外面套上大衣。确实，她此刻毫无睡意；从某种意义上说，她正无事可做，睡前能做点工作是件愉快的事，尽管她很可能只是扮演观众和听众的角色。
 这趟出行会更有趣，因为她当天一直在追查三名被怀疑是汽车匪徒的前科记录——而他们都是非常普通的人。那是她来到苏格兰场后最震惊的发现——所谓犯罪阶层的平庸，甚至微不足道。失业的水管工、劳工、搬运工和职员，偶尔有个油漆工，构成了他们的主体。只有女性罪犯才有点个性。没有哪个惯犯女性完全不带浪漫色彩；她们的故事截然不同，她们的生活更加丰富多彩，而且，说实话，她们的胆识和创造力更令人着迷。
-她穿过旋转门走到街上。夜晚寒冷刺骨，天空晴朗。她轻率地推断出的明亮月亮相不见踪影，但所有其他条件都适合午夜兜风。
+她穿过旋转门走到街上。夜晚寒冷刺骨，天空晴朗。她轻率地推断出的明亮明亮的月亮不见踪影，但所有其他条件都适合午夜兜风。
 那是一辆敞篷旅行车，毛毯充足，科尔德威尔先生正在固定后挡风玻璃以保护她的脸免受刺骨寒风的侵袭，旅程应该不会不舒服。汽车快速穿过肯辛顿（Kensington），驶过哈默史密斯桥（Hammersmith Bridge），在极短的时间内就驶入了金斯顿谷（Kingston Vale）。司机在一辆停着的大型旅行车后面停下车，那辆车无人看管，他们下了车。
 在询问室里，他们发现警长正在和一个中年人谈话，那人显然是那辆车的车主。
 “很抱歉把你叫来，科尔德威尔先生，”警长说，“但这听起来简直像是那帮飙车党的小玩笑。”
 车主显然是一家小车库的老板。那天下午，一个看似体面的男人找到他，问他是否愿意去伦敦谈一笔重要的生意。车库老板碰巧在城里有事，就在布朗普顿路（Brompton Road）的一家小餐馆见到了租车人。
-“他看上去很正常，”车库老板继续他的叙述，“直到我回家后才开始觉得不对劲。他要我今晚十点一刻在巴恩斯公共绿地（Barnes Common）尽头、温布尔登路（Wimbledon Road）附近接他，开车送他去南安普顿（Southampton）。他要一辆封闭式汽车，但我告诉他我没有能跑那么远的车，而且我也不喜欢这个主意。但他愿意付双倍的车费，还预付了一半，我就同意了。”
+“他看上去很正常，”车库老板继续他的叙述，“直到我回家后才开始觉得不对劲。他要我今晚十点一刻在巴恩斯公地（Barnes Common）尽头、温布尔登路（Wimbledon Road）附近接他，开车送他去南安普顿（Southampton）。他要一辆封闭式汽车，但我告诉他我没有能跑那么远的车，而且我也不喜欢这个主意。但他愿意付双倍的车费，还预付了一半，我就同意了。”
 “你没问他为什么要在十点一刻去南安普顿吗？”
-“这是我问的第一个问题，”那人说，“他告诉我他要和一些朋友共进晚餐，这意味着他会错过轮船火车——贝雷加利亚号（*Berengaria*）明早五点发船，所有乘客必须在船上过夜。我以前干过这活，所以并不稀奇；唯一奇怪的是，他没有让我去一所房子接他，而是指定了巴恩斯公共绿地这个地方。但他告诉我他不想让朋友知道他第二天要走。总之，我被他说动了，但随着时间的推移，我开始起疑，就报了警。”
+“这是我问的第一个问题，”那人说，“他告诉我他要和一些朋友共进晚餐，这意味着他会错过轮船火车——贝雷加利亚号（*Berengaria*）明早五点发船，所有乘客必须在船上过夜。我以前干过这活，所以并不稀奇；唯一奇怪的是，他没有让我去一所房子接他，而是指定了巴恩斯公地这个地方。但他告诉我他不想让朋友知道他第二天要走。总之，我被他说动了，但随着时间的推移，我开始起疑，就报了警。”
 “他长什么样？”莱斯利问。
 “一个中年男人，小姐，”车主兼司机说，对这个问题有点惊讶。“我觉得他喝过酒——喝了一点，不过这无关紧要。他穿着讲究，除了脸比较大、刮了胡子、戴一顶软毡帽，我只能告诉你这些。”
 科尔德威尔转向姑娘。
@@ -1455,13 +1447,13 @@ She took the emerald from his hand and carried it nearer to the lamp. Now she kn
 她摇了摇头。
 “不，”她平静地说，“但它相当准确地描述了德鲁兹。”
 “德鲁兹？”他难以置信地说，“你不是暗示德鲁兹是那帮人之一吧？”
-“我什么也没暗示，”她若有所思地咬着嘴唇说，“你注意到他的手了吗，波特先生（Mr. Porter）？”
+“我什么也没暗示，”她若有所思地咬着嘴唇说，“你注意到他的手了吗，先生——？”
 “波特，”司机说，“是的，小姐，我注意到他脱手套付钱时的手。非常白。”
 她看着科尔德威尔。
 “这是一个更准确的描述。”她说。
 “你没有去绿地，对吧？”科尔德威尔问。
 “没有，先生。警长坐我的车带了几个警察去了。”
-“他肯定闻到了老鼠味，”当地警长说，“十点一刻那里没人影，而且他显然特别强调要绝对准时。他告诉波特先生：‘如果十点二十五分我还没到，就别等我。’这听起来很像那帮人的作风，科尔德威尔先生，”他补充道，“他们老把戏就是租辆车，安排在某个僻静的地方接人——”
+“他肯定起了疑心，”当地警长说，“十点一刻那里没人影，而且他显然特别强调要绝对准时。他告诉波特先生：‘如果十点二十五分我还没到，就别等我。’这听起来很像那帮人的作风，科尔德威尔先生，”他补充道，“他们老把戏就是租辆车，安排在某个僻静的地方接人——”
 另一个房间的电话铃响了，他去接电话。五分钟后他回来：
 “那帮人九点钟在吉尔福德（Guildford）另一边破了一户人家，”他说，“车冲进了沟里，两个人被萨里警方抓住了。”
 科尔德威尔噘起嘴唇。
@@ -1470,7 +1462,7 @@ She took the emerald from his hand and carried it nearer to the lamp. Now she kn
 “很多人会抱怨在半夜被叫出来做无用功，但调查一个炼乳罐为什么会在灰堆里，不可能不了解到有价值的东西。如果那个租车人是朋友德鲁兹——”
 “事实上就是，”莱斯利立刻接话。
 “——嗯，我们了解到一些东西，”科尔德威尔继续说，“可以说，这把他列入了一个新名单。他属于那种‘做奇怪事的人’类别，这让他从遵纪守法的普通市民中凸显出来。”
-他们快速驶过罗汉普顿巷（Roehampton Lane），爬上铁路桥的小坡，刚到公共绿地中央，科尔德威尔警长就阐述并说明他的理论。就在他们前方，莱斯利看到一辆车的尾灯正从路边驶出。
+他们快速驶过罗汉普顿巷（Roehampton Lane），爬上铁路桥的小坡，刚到公共绿地中央，科尔德威尔探长就阐述并说明他的理论。就在他们前方，莱斯利看到一辆车的尾灯正从路边驶出。
 “永远不要小看小案子，”他开始说，“因为——”
 一阵刹车声；车猛地停下，莱斯利的鼻子撞在玻璃挡风板上，疼了一下。
 “怎么了？”科尔德威尔厉声问。他也看到了前面的车，第一反应是司机在避让。
@@ -1481,14 +1473,14 @@ She took the emerald from his hand and carried it nearer to the lamp. Now she kn
 科尔德威尔慢慢下车。
 “看起来像个醉汉，”他抱怨道，“你最好待在原地，莱斯利。”
 但他的脚还没落地，她就跟了下来。
-科尔德威尔警长很清楚这不是醉汉。那姿势、那伸出的双臂、那微微弯曲的双腿，让他在看到人行道上那小滩血迹之前，就知道这里已经没有生命了。
+科尔德威尔探长很清楚这不是醉汉。那姿势、那伸出的双臂、那微微弯曲的双腿，让他在看到人行道上那小滩血迹之前，就知道这里已经没有生命了。
 有那么一秒钟，两人低头凝视着那个可怜的身影。
 “德鲁兹，”姑娘平静地说，“不知怎么，我就预料到了。”
 是德鲁兹，他已经死了。厚重的大衣扣在胸前，没有帽子的迹象，他没戴手套的双手紧紧攥着。莱斯利借着车灯的光线，看到一丝奇特的绿色闪光。
-“他左手里有什么东西，”她用压抑的声音说，然后跪了下来。科尔德威尔警长撬开死者的指头，那东西带着叮当一声掉在碎石小径上。
-科尔德威尔捡起它，好奇地查看。那是一颗镶在铂金底座上的大方形翡翠，一边破损了，仿佛是从更大的饰物上强行扯下来的。
+“他左手里有什么东西，”她用压抑的声音说，然后跪了下来。科尔德威尔探长撬开死者的指头，那东西带着叮当一声掉在碎石小径上。
+科尔德威尔捡起它，好奇地查看。那是一颗镶在铂金底座上的大方形绿宝石，一边破损了，仿佛是从更大的饰物上强行扯下来的。
 “这很奇怪。”他说。
-她从他手中接过翡翠，拿到灯光下细看。现在她知道，她没有弄错。这就是她今晚看到在雷瑟姆夫人脖子上闪耀的那条项链上的坠子！
+她从他手中接过绿宝石，拿到灯光下细看。现在她知道，她没有弄错。这就是她今晚看到在雷瑟姆夫人脖子上闪耀的那条项链上的坠子！
 
 ## VI / 第六章
 
@@ -1746,7 +1738,7 @@ Lady Raytham shook her head.
 
 "你出门了吗？"
 
-"是的；我和安妮塔·贝利尼公主（Princess Anita Bellini）去吃了一顿晚饭。本来打算接着去看戏，但我头疼，决定先回来。"
+"是的；我和安妮塔·贝里尼公主（Princess Anita Bellini）去吃了一顿晚饭。本来打算接着去看戏，但我头疼，决定先回来。"
 
 "你几点回来的？"莱斯利问。
 
@@ -1821,7 +1813,7 @@ Under the rouge the woman's face was grey.
 ===Chinese===
 "你怎么知道他死了？"莱斯利（Leslie）再次追问，"谁告诉你的？"
 "我——我听说的。"她的声音轻得几乎听不见。
-"谁告诉你的？除了塔兰特警探和我，没人知道。我是直接从发现他的地方赶过来的，三分钟前才离开。"
+"谁告诉你的？除了探长和我，没人知道。我是直接从发现他的地方赶过来的，三分钟前才离开。"
 "三分钟？我不明白。"紧接着，当她意识到自己第二次落入圈套时，简·雷瑟姆（Jane Raytham）的脸上一阵红一阵白。
 
 ===Original===
@@ -1831,7 +1823,7 @@ The woman looked round like some hunted animal seeking an avenue of escape.
 And then she faced the girl with a new resolution and a courage which Leslie could only admire.
 
 ===Chinese===
-"雷瑟姆夫人（Lady Raytham），我并不奇怪你会吃惊。你知道巴恩斯荒原（Barnes Common）离这里可不止三分钟的路，对吧？"
+"雷瑟姆夫人（Lady Raytham），我并不奇怪你会吃惊。你知道巴恩斯公地（Barnes Common）离这里可不止三分钟的路，对吧？"
 那女人像一头被追猎的野兽般环顾四周，寻找逃路。
 "我知道他死了。"她绝望地说。
 随后，她以一种全新的决心和连莱斯利也不得不佩服的勇气，直面眼前的姑娘。
@@ -1885,7 +1877,7 @@ Lady Raytham gazed at her without answering.
 Lady Raytham was breathing quickly.
 
 ===Chinese===
-"你认为他去了贝里尼公主家。那是走巴恩斯荒原的路，对吧？"
+"你认为他去了贝里尼公主家。那是走巴恩斯公地的路，对吧？"
 "是——一条路——是的。"
 "那你看到了尸体并且认出了他？像我们一样，借着车前灯的光？你根本不是去温布尔登，你是在返回。我看到了你车尾的灯。"
 雷瑟姆夫人的呼吸变得急促。
@@ -2126,7 +2118,7 @@ And then suddenly she ran out of the room. Leslie heard her bedroom door slam an
 It was two o'clock when a taxicab stopped in Severall Street, Lambeth, and a very weary girl alighted. The detective whom she had asked by telephone should meet her was waiting at the corner of the street and ran towards her.
 
 ===Chinese===
-凌晨两点，一辆出租车停在兰贝斯区的西弗拉尔街（Severall Street, Lambeth），一个疲惫不堪的女孩下了车。她事先打电话约来接她的那个探员正等在街角，见她到了便跑了过来。
+凌晨两点，一辆出租车停在兰贝斯区的塞弗拉尔街（Severall Street, Lambeth），一个疲惫不堪的女孩下了车。她事先打电话约来接她的那个探员正等在街角，见她到了便跑了过来。
 
 ===Original===
 "You want Mrs. Inglethorne's, don't you, miss? The house is on the opposite side of the road."
@@ -2586,7 +2578,7 @@ But Leslie waited, and reluctantly Mrs. Inglethorne went down the stairs, the gi
 
 "时间有点晚了，您会把他们吵醒的，"英格尔索恩太太犹豫了一下才说。
 
-但莱斯利执意要等，英格尔索恩太太只好不情不愿地走下楼去，莱斯利跟在后面。厨房在房子后面，要经过一条窄走廊才能到。这间屋子不到十英尺见方，冰冷而寒酸，家具破烂不堪。借着女人端着的油灯那微弱的光，莱斯利看到的不是一个，而是四个小包袱：一个不满三岁的孩子睡在地上的肥皂箱里，盖着一条灰扑扑的旧地毯，是粗粗裁成箱子的形状铺上去的。两个孩子挤在桌子底下，裹着一件旧军大衣。第四个蜷在角落的面粉袋下面，一动不动，像死了一样——是个十一岁的女孩，沙色头发，面容尖刻，灯光照到她脸上时，她在睡梦中发着抖，呻吟着。
+但莱斯利执意要等，英格尔索恩太太只好不情不愿地走下楼去，莱斯利跟在后面。厨房在房子后面，要经过一条窄走廊才能到。这间屋子不到十英尺见方，冰冷而寒酸，家具破烂不堪。借着女人端着的油灯那微弱的光，莱斯利看到的不是三个，而是四个小包袱：一个不满三岁的孩子睡在地上的肥皂箱里，盖着一条灰扑扑的旧地毯，是粗粗裁成箱子的形状铺上去的。两个孩子挤在桌子底下，裹着一件旧军大衣。第四个蜷在角落的面粉袋下面，一动不动，像死了一样——是个十一岁的女孩，沙色头发，面容尖刻，灯光照到她脸上时，她在睡梦中发着抖，呻吟着。
 
 ===Original===
 "It's very 'ard on a woman who's got five mouths to fill," whined Mrs. Inglethorne; "but I wouldn't part with 'em for the world. And it's warm in the kitchen when we've had a coke fire going all evening."
@@ -2758,8 +2750,6 @@ Leslie glanced at the mantelpiece.
 "三点钟，"她说，"还是个大晴天！你怎么不上床睡觉，可怜的罗圈腿丫头？"
 "我没有罗圈腿，从来没有过，"卢克丽霞反驳道。"三点钟，小姐？好晚了！"她打了个寒颤。接着又病态地好奇起来："出什么事了吗，小姐？"
 
----
-
 ===Original===
 "More things are 'up' than will ever come down, I think," replied Leslie, as she dropped into a chair. "There's been a murder."
 "Good Gawd!" said the shocked Lucretia. And then, with pardonable curiosity: "Who done it?"
@@ -2780,8 +2770,6 @@ She dragged herself to her feet and went to her desk, turning over the letters t
 "不是，我很抱歉让你失望了；不过已经够惨的了。"
 她拖着身子站起来走到书桌前，翻看夜间送达的信件。有一封看起来有戏。她撕开信封的一角，读完内容，把文件锁进抽屉。十分钟后，卢克丽霞还没放好洗澡水，莱斯利·莫恩已经舒舒服服钻进被窝，沉沉地睡着了。
 
----
-
 ===Original===
 She woke with a dim remembrance of the rattle of teacups and of Lucretia's calling her. Half opening her eyes, she saw the cup by her bedside. She was horribly tired; bed was a warm and luxurious place. She must have dozed, for the sound of voices wakened her.
 Her bedroom led from her sitting-room, and the door was half-open. Two people were speaking﻿—Lucretia and somebody else whose voice was familiar.
@@ -2793,8 +2781,6 @@ Leslie sat up in bed. Through the closing door which the maid was jealously guar
 她的卧室与起居室相连，房门半开着。两个人在说话——卢克丽霞和另一个声音很熟悉的人。
 "我等着就好。请不要特意叫醒莫恩小姐。"
 莱斯利在床上坐起身。透过被女仆小心守护着正在关上的门缝，她看到一个高大挺拔的女人身影。雷瑟姆夫人！她瞬间翻身下床，把脚塞进拖鞋，披上晨袍。只在镜子前停下脚步梳了梳头发。
-
----
 
 ===Original===
 Lady Raytham was standing in the middle of the study, a bright coal fire was burning, and the room, at that early hour of the morning, had a special attraction for its young owner. But Jane Raytham's presence seemed, for some unaccountable reason, to lend it a new distinction, as a great bunch of Easter lilies or a bowl of narcissus might have done.
@@ -2818,8 +2804,6 @@ Leslie looked significantly at the door and Lucretia regretfully disappeared.
 "不了，我吃不下，谢谢。"雷瑟姆夫人摇摇头。"来杯咖啡就好。"
 莱斯利意味深长地看了一眼门口，卢克丽霞遗憾地退了出去。
 
----
-
 ===Original===
 "Yes, I slept," said Jane Raytham listlessly. "I don't know how or why, but I did. I suppose I just couldn't sleep any more. There is nothing about the murder in the newspapers."
 Leslie made a mental calculation.
@@ -2840,8 +2824,6 @@ Leslie made a mental calculation.
 "你丈夫知道吗——"
 "她是个女人？"她摇摇头。"不知道。可怜的雷瑟姆！他要是知道了非得犯心脏病不可！不过话说回来，他什么都没注意到。"
 
----
-
 ===Original===
 She had married the first Baron Raytham when he was a little over fifty, bachelor-minded, a man of set habits, who had found himself most unexpectedly a Benedict and was a little aghast at the discovery. For the greater part of a year he had striven to be the model husband, and had been something of a bore. The domestic habit was foreign to him. Society and all its dainty etceteras he loathed. Before the end of the first year of their married life, he had given up all attempt to interest himself in the new complexities which marriage had brought. Thereafter he devoted his energies and thoughts to his concession; his boards of directors, balance-sheets, and all the precious things which were life to him, and Jane Raytham was left very much to her own devices.
 "My husband is very seldom in London﻿—probably not two months a year. He has"﻿—she hesitated﻿—"other interests."
@@ -2851,8 +2833,6 @@ Very wisely, Leslie did not pursue the subject. She, too, had heard that Lord Ra
 她在第一位雷瑟姆男爵（Baron Raytham）五十出头时嫁给了他。他是个心思不定的单身汉，习惯固定的生活方式，却意外地发现自己竟然结了婚，对此有点惊惶。整整大半年，他努力做个模范丈夫，结果颇为令人厌烦。家庭生活对他来说是陌生的。社交场及所有精致的繁文缛节他都厌恶。结婚不到一年，他就放弃了对婚姻带来的一切新复杂事物的关注。此后他把精力和心思都投入到他的特许经营权上；他的董事会、资产负债表，以及所有对他而言就是生命的东西，简·雷瑟姆就这样被丢在一边，自生自灭。
 "我丈夫很少在伦敦——大概一年待不上两个月。他有"——她犹豫了一下——"别的兴趣。"
 莱斯利非常明智地没有追问。她也听说雷瑟姆勋爵带进婚姻的那几根松散的线实际上还牢牢系着，他既不愿也不能斩断。莱斯利深谙世故，对此不会大惊小怪；她太老练了，对男人这种无能只能淡淡一笑——他们发现甩掉妻子如此容易，遣散情妇却如此困难。
-
----
 
 ===Original===
 "Your name is Leslie, isn't it?" And, when she nodded: "I wonder if you would mind my 'Leslie-ing' you? You're not so formidable as I thought. I﻿—I rather like you. My name is Jane﻿—if you ever feel friendly enough to 'Jane' me﻿—I've been abominably rude to you, but now I've come to ask you for favours."
@@ -2879,8 +2859,6 @@ Jane Raytham smiled contemptuously.
 简·雷瑟姆轻蔑地笑了。
 "项链！好像我在乎似的。我把一切都坦白了——到目前为止。你昨晚在我家看到的那条项链——"
 "是复制品；我知道，"莱斯利平静地说。"是真正的绿宝石项链的完美仿品，一文不值！当你懒得把它放回保险柜时，我就猜到了。"
-
----
 
 ===Original===
 Eye met eye, each striving to read the other's thoughts.
@@ -2926,7 +2904,7 @@ The answer took Leslie Maughan's breath away.
 "是的——我特别想！但我不能。我没法让自己把那些话说出来。而且我需要你的帮助——我多么需要啊！但是，亲爱的，你是警察，是苏格兰场机器的一部分。我已经告诉你太多了。我会一整天生活在恐惧的颤抖中——"
 "在这间公寓里，我是莱斯利·莫恩，"莱斯利微笑着说。"只是人世间的一个小妹妹！但我警告你，我决心尽我所能查出那个可怜女人的凶手。只要不是这件事，你什么都可以告诉我。"
 简遗憾地摇了摇头。
-"我不知道谁杀了德鲁兹。我不会发誓说不知道，但我可以向你保证我真的不知道；我甚至没有怀疑任何人。安妮塔想知道。我今早去看了她；她像个失魂落魄的女人。我从不知道她感情如此深；警察去过她那里询问德鲁兹是否造访过。我猜你昨晚把我说的告诉他们了。可怜的安妮塔！她非常喜爱德鲁兹，德鲁兹曾经是她的仆人。她总是矢口否认，谈论他时仿佛他是个完全的陌生人。但那我想是出于她的自尊——她恨自己曾经穷困潦倒到不得不放他走——我是说放走她自己：多年的习惯很难改掉。我把德鲁兹想成男人、叫他男人太久了，很难改掉这个习惯。"
+"我不知道谁杀了德鲁兹。我不会发誓说不知道，但我可以向你保证我真的不知道；我甚至没有怀疑任何人。安妮塔想知道。我今早去看了她；她像个失魂落魄的女人。我从不知道她感情如此深；警察去过她那里询问德鲁兹是否造访过。我猜你昨晚把我说的告诉他们了。可怜的安妮塔！她非常喜爱德鲁兹，德鲁兹曾经是她的仆人。她总是矢口否认，谈论他时仿佛他是个完全的陌生人。但那我想是出于她的自尊——她恨自己曾经穷困潦倒到不得不放他走——我是说放她走：多年的习惯很难改掉。我把德鲁兹想成男人、叫他男人太久了，很难改掉这个习惯。"
 "我想问你一个问题，雷——简，我最好这样叫你。这也几乎是个难以养成的习惯。德鲁兹有没有伪造埃弗里德勋爵（Lord Everreed）的签名，像彼得·道利什（Peter Dawlish）认为的那样？"
 简·雷瑟姆摇了摇头。
 "那不可能，"她简单地说。
@@ -2948,8 +2926,6 @@ Leslie thought quickly.
 "她的签名在护照上？"
 "是我代签的，"这个令人惊讶的女人说。"她告诉我她想去法国度个周末，问我能不能帮她在护照表格上签名。那是几周前的事了，所以我记忆犹新。现在告诉我该怎么办？警察会来找我，我准备告诉他们真相，虽然我不确定自己能帮上什么忙。"
 
----
-
 ===Original===
 "The whole truth?" asked Leslie significantly.
 Jane Raytham looked at the girl for a long time before she answered.
@@ -2968,8 +2944,6 @@ Jane hesitated.
 简犹豫了一下。
 "有必要吗？我想是的，"她说。"好的，如果你愿意费心的话。"
 
----
-
 ===Original===
 For ten minutes she watched the girl as her pen flew over the paper, and took the pages from her as they were written.
 "You have put my case more cleverly than I could have put it myself," she said with a little smile. "I almost think you're sympathetic."
@@ -2982,8 +2956,6 @@ Lady Raytham sat down, read the last sheet again, and had dipped her pen in the 
 "你不知道我有多善良，"莱斯利说着，从椅子上起身给对方让座。
 雷瑟姆夫人坐下来，重新读了最后一页，刚把笔蘸进墨水瓶，门外便传来了说话声。那是卢克丽霞（Lucretia）提高了嗓门的抗议，还有一个更低沉的声音，莱斯利立刻就认出来了。她跑到门口一把推开门。安妮塔·贝里尼公主（Princess Anita Bellini）站在楼梯平台上，透过单片眼镜怒视着不肯让步的卢克丽霞。
 
----
-
 ===Original===
 "You can't come in; Miss Maughan's engaged," she was saying. "I don't care if you're a princess or if you're the Queen of Sheba. When Miss Maughan's engaged nobody can﻿—"
 "That will do, Lucretia. Come in, Princess."
@@ -2995,8 +2967,6 @@ The big woman strode into the apartment without a word of thanks, not even deign
 "够了，卢克丽霞。请进，公主。"
 那个高大的女人连一声谢谢也没说就大步走进了公寓，甚至不屑看一眼那个不肯让步的女佣。
 "人在——"她开口，随即看见了书桌前的雷瑟姆夫人。"你在写什么，简？"她大声质问道。"你不会蠢到要给警察写什么供述吧？"
-
----
 
 ===Original===
 "Lady Raytham is merely telling me as much as I already know," said Leslie.
@@ -3012,8 +2982,6 @@ Very calmly Lady Raytham affixed her signature.
 雷瑟姆夫人非常平静地签上了自己的名字。
 "别犯傻了，安妮塔，"她轻声说。"警察有权知道关于德鲁兹的一些事情。"
 
----
-
 ===Original===
 "What have you told them? Can I see this precious document?"
 She reached out her hand, but Leslie was before her.
@@ -3028,8 +2996,6 @@ She read without interruption to the end.
 莱斯利一口气读到了最后。
 "简·雷瑟姆，你签这种东西简直是犯蠢！"那女人怒吼道。"让他们自己去查好了，何必白纸黑字地给自己留把柄。这个女孩骗你写了认罪书——"
 
----
-
 ===Original===
 "Confession?" said Leslie, with a smile. "How absurd! Lady Raytham knew that Druze was a woman; it was impossible that she should not. And, as she says, she has only told us what we already knew. And what you already knew."
 "I knew nothing," said Anita Bellini harshly, her baleful eyes fixed on the girl. "Except that you have tricked Lady Raytham into making a statement which will involve her in considerable trouble."
@@ -3039,8 +3005,6 @@ Leslie faced her squarely, and for the first time Anita Bellini became dimly and
 "认罪书？"莱斯利微微一笑。"多荒谬啊！雷瑟姆夫人知道德鲁兹是个女人；她不可能不知道。而且，正如她所说，她告诉我们的只是我们已经知道的——也是你早就知道的。"
 "我什么都不知道，"安妮塔·贝里尼冷酷地说，恶毒的目光死死盯着那个女孩。"只知道你骗雷瑟姆夫人写了一份供述，会让她惹上大麻烦。"
 莱斯利正面迎上她的目光。安妮塔·贝里尼第一次隐约而不安地意识到这个不起眼的人物的力量。她们以前见过面，那次交锋中占上风的并不是公主。但她此前一直认为莱斯利不过是个嘴皮子利索、善于机智应答的女孩，并不具备一个值得她全力以赴的对手所应有的特殊品质。但现在她渐渐明白，不管莱斯利是她曾轻蔑地称之为"科尔德威尔（Coldwell）的漂亮打字员"也好，还是"苏格兰场的下级探员"也好，她绝对是一个需要认真对待并抢先防范的角色。如果她对此还有什么疑虑，莱斯利·莫恩的第一句话就足以打消它。
-
----
 
 ===Original===
 "Lady Raytham has made a statement, and you also will make a statement, Princess," she said, "either before or after the inquest."
@@ -3056,8 +3020,6 @@ Anita Bellini took out her monocle, polished it on her handkerchief, and returne
 "你雇用了德鲁兹。显然你知道她是个女人，而且了解她的早期经历，"莱斯利平静地说。"这完全足以让警方的任何调查都把你牵涉进来。"
 安妮塔·贝里尼取出单片眼镜，用手帕擦了擦，重新戴上。
 
----
-
 ===Original===
 "Possibly I was rather precipitate," she said. "But I think you should make allowance for my﻿—whatever I have said. I have been awfully upset by Druze's death. Would you read the statement again?"
 It was a very simple record of the information which Lady Raytham had given to the girl, and, when she had finished reading:
@@ -3070,8 +3032,6 @@ In that instant Leslie detected a tremor in the woman's voice. Anita Bellini, th
 "不，这里面没什么，"公主说。"我想这些证据总归要公开的。这是否意味着我们会在死因审理时被传唤？我受不了，我受不了！"
 那一瞬间，莱斯利捕捉到了那女人声音中的一丝颤抖。安妮塔·贝里尼，这个令人畏惧的女人，毕竟也有弱点。但她很快就恢复了过来。
 
----
-
 ===Original===
 "If everybody had his due, Peter Dawlish would be under arrest," she said, and, ignoring the protests of Jane: "The man hated Druze; you know that quite well, Jane. He threatened her; I can prove it!" And then, in a conciliatory tone: "I hope we're not going to be bad friends, Miss Maughan. If I can help you I will. Is there any more you can tell me than appears in the evening newspaper?"
 "Nothing," said Leslie shortly.
@@ -3081,8 +3041,6 @@ They left together soon after, but before they departed, Leslie found an opportu
 "如果每个人都得到应有的报应，彼得·道利什早该被逮捕了，"她说，然后不顾简的反对继续说道："那家伙恨德鲁兹；你很清楚这一点，简。他威胁过她；我能证明！"接着，她换上一种和解的口吻说："莫恩小姐，我希望我们不会成为冤家。如果我能帮你，我会的。晚报上的内容之外，你还能告诉我更多吗？"
 "没什么，"莱斯利简短地说。
 她们不久后一起离开了，但走之前，莱斯利找到机会和简·雷瑟姆说了几句话。
-
----
 
 ===Original===
 "I don't want you to tell anybody about the necklace," she said in a low voice, as she accompanied her down the stairs. "Especially about the emerald that was found in Druze's hand. You promise me? Or have you already told?"
@@ -3096,8 +3054,6 @@ At that moment the voice of the Princess hailed her from the foot of the stairs,
 "我正纳闷你为什么没把这件事写进供述里，"她说。"但你可以相信我；我不会说出去的，即使对安妮塔也不会。"
 这时公主的声音从楼梯底下传来，更多的谈话已不可能。
 
----
-
 ===Original===
 Leslie arrived at Scotland Yard just before twelve, and was mounting the stone stairs as Peter Dawlish came down.
 "A clean bill," he said with a smile. "At any rate, that is the impression Coldwell gives me. It seems that your detective man's search was a very thorough one. I suppose you know that he searched me also? And, by the way, Belinda sends her love."
@@ -3109,8 +3065,6 @@ Leslie arrived at Scotland Yard just before twelve, and was mounting the stone s
 "清白证明，"他笑着说。"至少，科尔德威尔给我的印象是这样。看来你的那位侦探搜查得相当彻底。想必你知道他也搜了我？顺便说一句，贝琳达（Belinda）向你问好。"
 "贝琳达？"莱斯利一时困惑。"哦，你是说那个小女孩，伊丽莎白（Elizabeth）。太过分了！我差点把她忘了！"
 "她可没忘了你，"彼得笑着说，然后愉快地挥了挥手，继续走他的路。
-
----
 
 ===Original===
 She found Mr. Coldwell in his big, comfortable office, the stub of a cigar between his teeth, his bristling brows gathered in thought.
@@ -3124,8 +3078,6 @@ From her bag she took the statement that Lady Raytham had signed and laid it on 
 "我的那位——是指彼得·道利什？"她平静地说。"你这话说得好像他是我的什么人似的。"
 她从包里取出雷瑟姆夫人签过字的供述，放在他面前的桌子上。他仔细读了一遍，折好，塞进抽屉。
 
----
-
 ===Original===
 "Did you tell Anita Bellini about the emerald we found in Druze's hand?" he asked.
 "No," she said. "That's the last thing in the world I should have told her. I asked Lady Raytham not to tell either. Why?"
@@ -3136,10 +3088,7 @@ He smiled grimly.
 "你有没有告诉安妮塔·贝里尼我们在德鲁兹手里发现的那颗绿宝石的事？"他问。
 "没有，"她说。"全世界最不可能告诉的就是她。我还请雷瑟姆夫人也不要透露。怎么了？"
 他冷冷一笑。
-"我想你也不会，"他说。"五分钟前那位殿下来电话了，说她在某份报纸上读到在德鲁兹身上发现了非常贵重的东西。我还没看完所有的报纸，但已经看过的几份都只字未提绿宝石，我也不明白为什么会提——除非它们有通灵能力。公主与其说是直接问，不如说是暗示你已经证实了这份虚构的报纸报道。"
-莱斯利佩服地摇了摇头。
-
----
+"我想你也不会，"他说。"五分钟前那位殿下来电话了，说她在某份报纸上读到在德鲁兹身上发现了非常贵重的东西。我还没看完所有的报纸，但已经看过的几份都只字未提绿宝石，我也不明白为什么会提——除非它们有通灵能力。公主与其说是直接问，不如说是暗示你已经证实了这份虚构的报纸报道。"莱斯利佩服地摇了摇头。
 
 ===Original===
 "That woman is certainly a quick worker," she said. "What did you tell her?"
@@ -3161,8 +3110,6 @@ She looked at him steadily.
 她定定地看着他。
 "如果你再把他叫做'我的彼得'，我会对你很不客气的，科尔德威尔先生，"她说。科尔德威尔挠了挠下巴。
 
----
-
 ===Original===
 "Somehow he seems to belong to you; I don't know why I get that impression."
 Her eyes wandered to a corner of the room, and for the first time she saw the two big travelling trunks. They were new and bore the label of the Cunard Steamship Company.
@@ -3173,8 +3120,6 @@ Her eyes wandered to a corner of the room, and for the first time she saw the tw
 她的目光飘向房间一角，第一次看到了那两个大旅行箱。箱子是新的，贴着冠达航运公司（Cunard Steamship Company）的标签。
 "德鲁兹的，"他简短地说。"回来以后再检查。"
 
----
-
 ===Original===
 It was at the corner of Severall Street that the taxicab stopped. The local sub-divisional inspector was waiting, and with him a detective.
 "Let me have a look at that paper," said Coldwell immediately, and Leslie, who had not heard the one-sided conversation on the telephone, wondered what was coming next.
@@ -3184,8 +3129,6 @@ The inspector took a dirty slip of paper from his pocketbook and gave it into Co
 出租车在塞弗拉尔街（Severall Street）的拐角处停下。当地分区警长已经在等着了，旁边还有一名侦探。
 "让我看看那张纸，"科尔德威尔立刻说道。莱斯利没有听到电话里那段单方面的对话，不知道接下来会发生什么。
 警长从笔记本里取出一张脏兮兮的纸条递到科尔德威尔手中。他戴上眼镜读了一遍，然后把纸条递给女孩。纸条上的字是用铅笔写的，笔迹拙劣不堪。
-
----
 
 ===Original===
 > "Dawlish keeps his gun under a loose board in his bedroom just as you go inside the door."
@@ -3198,10 +3141,8 @@ They walked down the street towards Mrs. Inglethorne's house, and the door was o
 > "道利什把他的枪藏在卧室门后一块松动的地板下面。"
 "这东西哪来的？"科尔德威尔问。
 "就在我给你打电话之前送到警局的。一个街上的小厮送来的；他说是一个男人交给他的，给了他几个铜板当跑腿费。我觉得最好让你知道。"
-他们沿着街道走向英格尔索恩夫人（Mrs. Inglethorne）的住处，门立刻就被那位太太打开了——她出人意料地干净利落。她似乎有些惊讶，但见到警官们并没有慌张。
+他们沿着街道走向英格尔索恩太太（Mrs. Inglethorne）的住处，门立刻就被那位太太打开了——她出人意料地干净利落。她似乎有些惊讶，但见到警官们并没有慌张。
 "是的，先生，道利什先生刚进来。要我叫他下来吗？"
-
----
 
 ===Original===
 "No, thank you; we'll go up."
@@ -3219,8 +3160,6 @@ Coldwell took in the room with a glance.
 "我得到情报，你在这块地板下面藏了一把枪，"他说。"如果你不介意，我要再搜一次。"
 "请便，"彼得毫不犹豫地说。
 
----
-
 ===Original===
 Coldwell turned back to the door, lifted a corner of the faded carpet, and saw the loose board immediately. To lift it up was the work of a second. Thrusting in his hand, he pulled out a long black Browning pistol. Peter's face went white; his jaw dropped in an amazement that could not have been simulated.
 "Anything more here?" asked Coldwell, and, kneeling, thrust in his hand and groped about. Presently he found a small package wrapped in cloth and brought it to the light. He unwrapped it slowly.
@@ -3231,9 +3170,7 @@ Mrs. Inglethorne had crept up the stairs and was an interested spectator. And if
 科尔德威尔转身走向门口，掀起褪色地毯的一角，立刻看到了那块松动的地板。掀开它只用了一秒钟。他把手伸进去，抽出了一把长长的黑色勃朗宁手枪。彼得的脸刷地变白了；他的下巴惊得几乎脱臼，那种惊愕不可能是装出来的。
 "还有别的吗？"科尔德威尔问道，跪下来把手伸进去摸索。不一会儿他找到了一个小布包，拿到灯光下。他慢慢拆开。
 "我的天哪！"一个空洞的声音倒吸了一口凉气。
-英格尔索恩夫人已经蹑手蹑脚地上了楼梯，饶有兴致地当起了旁观者。如果说她脱口而出的脏话情有可原，那她震惊也是有充分理由的，因为那块肮脏的破布中央躺着三枚硕大的钻石戒指，最不值钱的一枚也至少值一百英镑。
-
----
+英格尔索恩太太已经蹑手蹑脚地上了楼梯，饶有兴致地当起了旁观者。如果说她脱口而出的脏话情有可原，那她震惊也是有充分理由的，因为那块肮脏的破布中央躺着三枚硕大的钻石戒指，最不值钱的一枚也至少值一百英镑。
 
 ===Original===
 "Do you know anything about these, Dawlish?"
@@ -3250,12 +3187,10 @@ The woman was paralyzed; her face had gone a ghastly grey as she realized the en
 彼得摇了摇头。
 "不知道；我又不是入室盗窃犯，"他说，恢复了往日的好心情。"那一行不是我的专长——而且这些小玩意儿明显是很久以前某次入室盗窃的赃物。"
 科尔德威尔看了看包装布；上面蒙了厚厚一层灰。他刚翻开破布的一角，就扬起了一小片尘雾。
-"你知道这些东西吗，英格尔索恩夫人？"
+"你知道这些东西吗，英格尔索恩太太？"
 她摇了摇头。
 "手枪呢？"
 这女人愣住了；当她意识到这批赃物的重大意义时，脸色变得惨白灰暗。它们在那里躺了一个又一个月，价值至少五百英镑的珠宝，是她的某个房客某次小手笔的成果，而她竟浑然不知。
-
----
 
 ===Original===
 "Never﻿—seen﻿—it!" Mrs. Inglethorne found a difficulty in breathing.
@@ -3268,16 +3203,14 @@ He examined the Browning, noted its make and number, and, having carefully remov
 "No, sir﻿—"
 
 ===Chinese===
-"从没——见过——它！"英格尔索恩夫人发现自己呼吸都困难了。
+"从没——见过——它！"英格尔索恩太太发现自己呼吸都困难了。
 "这地方以前就有人拿来当藏匿处，"警长说着，把手枪和戒指放到了松木桌上。
 他检查了勃朗宁手枪，记下了型号和编号，小心翼翼地卸下弹匣、把枪膛里的子弹退出来，然后嗅了嗅枪管。
 "我推测这枪最近开过；还能闻到火棉的气息。这是你的吗，道利什？"
 "不是，长官；我以前从没见过它。"
-"哼！"警长在床沿坐下来，正好是前一晚女孩坐的那个位置。他环顾四周找英格尔索恩夫人，但那个邋遢的女人已经不见了。
+"哼！"警长在床沿坐下来，正好是前一晚女孩坐的那个位置。他环顾四周找英格尔索恩太太，但那个邋遢的女人已经不见了。
 "没人告诉过你那个藏匿点？"
 "没有，长官——"
-
----
 
 ===Original===
 "Hullo, Elizabeth!" It was Leslie's interruption. The frail child stood in the doorway, shyly smiling at the beautiful lady of her dreams.
@@ -3295,8 +3228,6 @@ The child's eyes were fixed on the table; they were wide open, and in their dept
 "怎么了？"莱斯利问。
 "那把大枪，"孩子低声说。"妈妈今天早上拿了它，我好害怕。"
 
----
-
 ===Original===
 The sharp-eared Coldwell heard.
 "Your mother had it this morning, my dear?" he said kindly. "Where did she have it?"
@@ -3307,11 +3238,9 @@ She clapped her hands to her mouth with an exclamation of fright, for only then 
 ===Chinese===
 耳尖的科尔德威尔听到了。
 "你妈妈今天早上拿了它，亲爱的？"他和蔼地问。"她放在哪儿了？"
-"在厨房里。一个先生留下的——一个黄脸的小个子先生。妈妈把它拿到厨房里，说我们都该被杀掉。"
-她惊叫一声捂住了嘴，因为她这才想起了那些严厉的叮嘱。科尔德威尔大步走出房间来到楼梯口，用洪亮的嗓音喊英格尔索恩夫人。过了好一会儿才得到回应，从那颤抖的声音来看，他猜到自己和孩子的部分谈话被人偷听到了。
-"上来，"他厉声说道。英格尔索恩夫人磨磨蹭蹭地上了楼。
-
----
+"在厨房里。一个先生留下的——一个黄脸小个子。妈妈把它拿到厨房里，说我们都该被杀掉。"
+她惊叫一声捂住了嘴，因为她这才想起了那些严厉的叮嘱。科尔德威尔大步走出房间来到楼梯口，用洪亮的嗓音喊英格尔索恩太太。过了好一会儿才得到回应，从那颤抖的声音来看，他猜到自己和孩子的部分谈话被人偷听到了。
+"上来，"他厉声说道。英格尔索恩太太磨磨蹭蹭地上了楼。
 
 ===Original===
 "This pistol came to your house this morning﻿—from whom?"
@@ -3335,8 +3264,6 @@ But to her story she stuck, swearing by numerous gods, some of whom were unfamil
 "你会付出代价的！"科尔德威尔冷冷地说。"而且会很快，如果你不跟我说实话！"
 但她一口咬定自己的说法，以无数神灵的名义起誓——其中有些名字莱斯利闻所未闻——说自己对这把枪一无所知，只知道是一个素不相识的人送来的，她以为那是彼得·道利什的朋友。
 
----
-
 ===Original===
 To Leslie Maughan's astonishment, the inspector appeared to accept this story, and to find nothing venal in the act of concealment.
 "You did a very foolish thing, Mrs. Inglethorne. The next time a perfect stranger comes and asks you to conceal firearms in your lodger's room, you had better notify the police."
@@ -3346,12 +3273,10 @@ He had a consultation with the local inspector, and then he and Leslie walked ba
 
 ===Chinese===
 令莱斯利·莫恩惊讶的是，警长似乎接受了这套说法，没有在藏匿行为中发现什么值得追究的动机。
-"你做了一件非常愚蠢的事，英格尔索恩夫人。下次有个素不相识的人来让你把枪藏在房客房间里，你最好通知警察。"
+"你做了一件非常愚蠢的事，英格尔索恩太太。下次有个素不相识的人来让你把枪藏在房客房间里，你最好通知警察。"
 他把手枪塞进口袋，环顾四周找伊丽莎白，但她已经不见了。
 "道利什，这下你脱身了，"他说。"至少暂时如此。换了是我，我会检查一下房间，看看还有没有其他可能被栽赃的藏匿点。"
 他和当地警长商议了一番，然后和莱斯利一起走回出租车。
-
----
 
 ===Original===
 "You've let her down rather lightly, haven't you, Mr. Coldwell?"
@@ -3367,19 +3292,15 @@ He nodded, as he handed her into the cab. When he had followed and had slammed t
 "你接受彼得·道利什的说法？"
 他点了点头，扶她上了出租车。他随后跟上来，砰地关上吱呀作响的车门，车子开动之后，他才开始解释。
 
----
-
 ===Original===
 "The detective who searched the house last night found that loose board and the hole underneath. He might have missed the diamond rings, but he couldn't have missed the gun. Therefore, I knew it had been planted since. Peter might have put it there, of course, but the odds were all against that theory. The true story was the one told by the child. The little yellow-faced gentleman was probably one of the three who attacked Dawlish last night."
 For the first time she learnt of that surprising outrage which had been committed in Severall Street the night Peter had visited her.
 He admitted a little irritably that the case had gone outside his own experience.
 
 ===Chinese===
-"昨晚搜查房子的那个侦探发现了那块松动的地板和下面的洞。他也许错过了钻石戒指，但不可能错过那把枪。所以我知道枪是后来才放进去的。当然，有可能是彼得放的，但所有迹象都不支持这个说法。真实的情况是那个孩子所说的。那个黄脸的小个子先生很可能就是昨晚袭击道利什的三个人之一。"
+"昨晚搜查房子的那个侦探发现了那块松动的地板和下面的洞。他也许错过了钻石戒指，但不可能错过那把枪。所以我知道枪是后来才放进去的。当然，有可能是彼得放的，但所有迹象都不支持这个说法。真实的情况是那个孩子所说的。那个黄脸小个子很可能就是昨晚袭击道利什的三个人之一。"
 她第一次听说了彼得来找她那天晚上在塞弗拉尔街发生的那起令人震惊的暴行。
 他有些烦躁地承认，这个案子已经超出了他的经验范围。
-
----
 
 ===Original===
 "Here's a woman who has been masquerading as a man for the past fifteen years, found dead, with an emerald in her hand, worth, at a rough guess, a thousand pounds. She was shot at close quarters with the pistol I have in my pocket﻿—"
@@ -3394,8 +3315,6 @@ He nodded.
 "你是认真的？"
 他点了点头。
 "我是认真的。我愿意拿一个月的薪水打赌。你觉得一个凶手把凶器交给警察是疯了吗？要知道手枪上有编号，购买记录可以追溯——除非是在比利时买的，这种可能性非常大。德鲁兹被发现之后你还没见过她吧？好吧，我不是建议你去——关于她的所有细节都可以转告。她的右手拇指根部——也就是说手背上——有一个大片火药灼伤的痕迹。我检查尸体时注意到的第一件事就是那个灼伤。"
-
----
 
 ===Original===
 "How did that come there?" asked Leslie.
@@ -3413,8 +3332,6 @@ He stared at her open-mouthed.
 他张大了嘴瞪着她。
 "另一具尸体？"
 
----
-
 ===Original===
 "She killed somebody first," said Leslie quickly. "Killed or desperately wounded. Such a woman as Druze would not carry a pistol unless she knew how to use it. If she knew how to use it and fired first, then somebody was badly hurt."
 The old man took off his hat and scratched his head.
@@ -3429,8 +3346,6 @@ The silence was unbroken until they reached Scotland Yard.
 一路沉默，直到抵达苏格兰场。
 "我还在想这个问题，"他跟着她下车付钱时沮丧地说。
 
----
-
 ===Original===
 There was a bearded man in the hall, doctor written in every line of him. He was talking to the officer at the desk and evidently Coldwell was being pointed out to him, for he walked to the door to meet the inspector as he entered.
 "You're Mr. Coldwell? My name is Simmson. I am Dr. Simmson, of Marylebone Road."
@@ -3442,8 +3357,6 @@ There was a bearded man in the hall, doctor written in every line of him. He was
 "您是科尔德威尔先生？我叫辛普森（Simmson）。我是马里波恩路（Marylebone Road）的辛普森医生。"
 "是的，医生？"科尔德威尔礼貌而专注地应道。
 "我的一个朋友建议我到苏格兰场来报告一件相当蹊跷的事，"他有些尴尬地说。"我以前从没做过这种事，也不太清楚该怎么开口。但是我的一位病人受了枪伤，我对她受伤的经过不太满意——伤势不重"——科尔德威尔现在全神贯注了——"子弹穿过小腿，没有伤到动脉。真的，我觉得我对病人非常不忠——"
-
----
 
 ===Original===
 "What is her name?" asked Coldwell.
@@ -3469,7 +3382,7 @@ There were young men who took her out to dinner or to supper or to dances; and t
 ===Chinese===
 有年轻男人带她出去吃晚餐、宵夜或跳舞；也有中年男人——为人父者——她用从未兑现的冒险承诺搅得他们心旌摇曳，领着她去那些不太昂贵的大众娱乐场所。还有那些永远徘徊在郊区与梅菲尔之间的无人地带的女人，她们巴结着她的社交圈子和影响力，错误地以为她能出入最高端的上流圈层。
 
-《梅菲尔八卦》完全属于安妮塔·贝里尼（Anita Bellini），而且是一桩不赚钱的买卖——安妮塔每周五来领取她的固定津贴（这是她唯一稳定的收入来源）时，从不忘记强调这一点。公主在其他方面倒还算大方：偶尔请她吃顿饭，送她一两件淘汰的裙子，带她去听下午的音乐会，还雇她当某种不拿薪水的秘书。偶尔，格蕾塔·格登也能撞上些意外之财：这儿五十镑、那儿五十镑，都是为某个小忙所得的报酬。而这笔钱总能派上用场——买新窗帘，一件令人着迷的中国柜子，或者一件看起来像中国柜子的东西，一尊象牙雕刻的圣母像，一幅名家画作的临摹品。她热衷于搜集完全不值钱的东西，餐厅里堆满了仿橡木家具、伯明翰制造的链甲套装、同一家雄心勃勃的工厂出品的贝拿勒斯铜器、一架被掏空了琴弦只充当餐具柜展示仿布里斯托尔瓷器的古键琴——甚至门口上方还挂着一对鹿角，格蕾塔不介意向她那些目瞪口呆的访客暗示，那头十二叉角鹿是她在因弗内斯郡（Invernessshire）某位公爵的小猎屋做客时亲手猎获的。
+《梅菲尔八卦》完全属于安妮塔·贝里尼（Anita Bellini），而且是一桩不赚钱的买卖——每逢周五格蕾塔上门领取周薪（这是她唯一稳定的收入来源）时，安妮塔从不忘记强调这一点。公主在其他方面倒还算大方：偶尔请她吃顿饭，送她一两件淘汰的裙子，带她去听下午的音乐会，还雇她当某种不拿薪水的秘书。偶尔，格蕾塔·格登也能撞上些意外之财：这儿五十镑、那儿五十镑，都是为某个小忙所得的报酬。而这笔钱总能派上用场——买新窗帘，一件令人着迷的中国柜子，或者一件看起来像中国柜子的东西，一尊象牙雕刻的圣母像，一幅名家画作的临摹品。她热衷于搜集完全不值钱的东西，餐厅里堆满了仿橡木家具、伯明翰制造的链甲套装、同一家雄心勃勃的工厂出品的贝拿勒斯铜器、一架被掏空了琴弦只充当餐具柜展示仿布里斯托尔瓷器的古键琴——甚至门口上方还挂着一对鹿角，格蕾塔不介意向她那些目瞪口呆的访客暗示，那头十二叉角鹿是她在因弗内斯郡（Invernessshire）某位公爵的小猎屋做客时亲手猎获的。
 
 ===Original===
 She enjoyed the services of one who was charlady in the morning and maid in the afternoon, and only to this unemotional lady was the real Greta ever revealed.
@@ -3597,11 +3510,11 @@ She sank back on the pillows, exhausted by her emotion, her eyes fixed on the ce
 
 "死了？"她声音沙哑地说，"德鲁兹死了？胡说。"
 
-"德鲁兹死了！昨晚在巴恩斯荒地（Barnes Common）发现的——被枪杀的！"
+"德鲁兹死了！昨晚在巴恩斯公地（Barnes Common）发现的——被枪杀的！"
 
 "她？"女人的额头上拧出了几道褶子，"'她'？你在说什么？我说的是德鲁兹。"
 
-"我说的也是，"莱斯利说，"德鲁兹是女人；你知不知道。"
+"我说的也是，"莱斯利说，"德鲁兹是女人；你知道的。"
 
 张大的嘴巴、瞪圆的眼睛、每一个可见的惊讶表情，都毫无疑问地暴露了格蕾塔·格登对这位"管家"性别的无知。
 
@@ -3875,7 +3788,7 @@ She ran her hand round the silken lining of the case, and suddenly her fingers s
 
 "没什么，"莱斯利说。
 
-她的手指沿着箱子的丝绸衬里摸过去，突然停了下来。她感觉到丝绸下面有一包薄薄的长方形物件。她伸手从科尔德威尔的办公桌上拿起剪刀，剪开丝绸。将手指伸进去，她抽出一个信封。信封没有封口，也没有任何字迹。她撕开一端，取出一份长方形文件。那是一份结婚证书，显然由康涅狄格州（Connecticut）埃尔菲尔德（Elfield）的H.赫米茨牧师（Rev. H. Hermitz）主持公证。
+她的手指沿着箱子的丝绸衬里摸过去，突然停了下来。她感觉到丝绸下面有一包薄薄的长方形物件。她伸手从科尔德威尔的办公桌上拿起剪刀，剪开丝绸。将手指伸进去，她抽出一个信封。信封封着口，上面没有任何字迹。她撕开一端，取出一份长方形文件。那是一份结婚证书，显然由康涅狄格州（Connecticut）埃尔菲尔德（Elfield）的H.赫米茨牧师（Rev. H. Hermitz）主持公证。
 
 "天哪！"吃了一惊的科尔德威尔从她肩后探头读道。
 
@@ -4093,7 +4006,7 @@ The child looked up, her eyes swollen, her face red, and cast one fearful glance
 ===Chinese===
 "你的外套在哪儿，伊丽莎白？"彼得温和地问。
 孩子抬起头，眼睛红肿，脸上通红，恐惧地瞥了母亲一眼。
-"你想干什么？"英格尔索恩太太不稳定地问。
+"你想干什么？"英格尔索恩太太声音发颤地问。
 "她今晚睡我的房间，"彼得回答。"明天我会为她做其他安排，如果你再找麻烦，我就叫警察。"
 
 ===Original===
@@ -4264,7 +4177,8 @@ He shrugged his shoulders.
 "I suppose she rather feels there isn't room enough for both of us in London."
 
 ===Chinese===
-"一次正常的紧张会面，"他愉快地回答。"她试图向我灌输对农业的热情，而且是加拿大的农业。我热爱加拿大：即使只是周末去加拿大旅行也会爱上它。但在萨斯喀彻温省（Saskatchewan）挤牛奶的前景并不吸引我。"
+"一次正常的紧张会面，"他愉快地回答。"她试图向我灌输对农业的热情，而且是加拿大的农业。"
+"我热爱加拿大：即使只是周末去加拿大旅行也会爱上它。但在萨斯喀彻温省（Saskatchewan）挤牛奶的前景并不吸引我。"
 "她想让你出国？为什么？"
 他耸了耸肩。
 "我想她觉得我们俩在伦敦待不下去了。"
@@ -4568,7 +4482,7 @@ Mrs. Inglethorne was in a state of collapse when the detectives came in to arres
 ===Chinese===
 他朝窗户点了点头，她踉跄着走过他身边，拉起窗扇向外望去。两个男人站在对面人行道上，其中一个像老朋友一样点了点头。她认出了逮捕她丈夫的那位探长。
 "他们不能碰我！"她尖叫道。"他们不能碰我！我的话和你的话哪个更可信。"
-"不幸的是，你在橱柜里留下了幾匹丝绸，"彼得回答。
+"不幸的是，你在橱柜里留下了几匹丝绸，"彼得回答。
 当侦探进来逮捕她时，英格尔索恩太太已经瘫倒了。
 
 ===Original===
@@ -4616,7 +4530,8 @@ Alice was illiterate; he had extracted a note of this fact from the register of 
 e Leslie jotted down on her pad.
 
 ===Chinese===
-爱丽丝是文盲；他是从教会学校的登记簿中查到这个事实的。另一方面，安妮是一个勤奋的学生，"在所谓的死语言学习中表现出惊人的天赋"，因此"很快在埃克塞特（Exeter）一家杂货店找到了一份体面的工作，店主是沃森先生（Mr. Watson）。她是一个敬畏上帝的年轻女子，是圣餐参与者，最终嫁给了托基（Torquay）附近一位富裕的农民。"莱斯利把那个农民的名字记在了拍纸簿上。
+爱丽丝是文盲；他是从教会学校的登记簿中查到这个事实的。另一方面，安妮是一个勤奋的学生，"在所谓的死语言学习中表现出惊人的天赋"，因此"很快在埃克塞特（Exeter）一家杂货店找到了一份体面的工作，店主是沃森先生（Mr. Watson）。她是一个敬畏上帝的年轻女子，是圣餐参与者，最终嫁给了托基（Torquay）附近一位富裕的农民。"
+莱斯利把那个农民的名字记在了拍纸簿上。
 
 ===Original===
 The third of the daughters, Martha, was of an "exemplary character, though of no great educational attainments." About her the clergyman was very explicit, for it was he who had obtained her a post, first as stillroom maid at a Plymouth hospital, and afterwards, on his recommendation, as a probationary nurse. It was believed that she went to South Africa and "married a prosperous carpenter."
@@ -4708,8 +4623,7 @@ Again she looked back. At that moment, with a crash, the door opened. She had a 
 It was not a dignified landing, but for the moment Leslie Maughan was less interested in her dignity than her safety. A crowd had already gathered, attracted by the unusual happening, and there appeared from nowhere an inspector of police, a resourceful man who, having heard the story, immediately stopped an omnibus and ordered the driver to bring his big machine on to the sidewalk immediately beneath the window. Standing on the rail of the bus, one of the policemen reached the windowsill and climbed inside, and was followed by the inspector. There was no sound of the struggle which the morbid crowd expected. A few minutes later the door below was unbolted and Le
 
 ===Chinese===
-落地姿势不太优雅，但此刻莱斯利·莫恩更关心安全而非尊严。人群已经聚集起来，被这不寻常的事件吸引，不知从哪里冒出一个警官，他是个足智多谋的人，听完事情经过后，立即拦下一辆公共汽车，命令司机把这辆大车开到窗下的人行道上。一个警察站在公共汽车的栏杆上，够到了窗台爬了进去，警官也跟着进去了。病态的人群期待的打斗声并没有出现。几分钟后，楼下的门被打开了锁，莱斯利和颤抖的卢克丽霞走进了走廊。
-他们发现一楼楼梯平台上的大厅窗户敞开着。街上传来警哨的嗡嗡声；很快整个街区就会被包围。
+落地姿势不太优雅，但此刻莱斯利·莫恩更关心安全而非尊严。人群已经聚集起来，被这不寻常的事件吸引，不知从哪里冒出一个警官，他是个足智多谋的人，听完事情经过后，立即拦下一辆公共汽车，命令司机把这辆大车开到窗下的人行道上。一个警察站在公共汽车的栏杆上，够到了窗台爬了进去，警官也跟着进去了。病态的人群期待的打斗声并没有出现。几分钟后，楼下的门被打开了锁，莱斯利和颤抖的卢克丽霞走进了走廊。他们发现一楼楼梯平台上的大厅窗户敞开着。街上传来警哨的嗡嗡声；很快整个街区就会被包围。
 
 ===Original===
 "No, they haven't cut the wire, as far as I can see," said the inspector, examining the wall of the passage with his lamp. "Where do you keep your fuse-box?"
@@ -4740,10 +4654,10 @@ Coldwell's voice sounded from the hall; there was the slam of a door—the littl
 科尔德威尔先生摇了摇头。
 "你得另外找个地方住一段时间。明天你最好把你的东西和卢克丽霞转移到我在汉普斯特德（Hampstead）的房子里去。"
 他低声讨论了他提出的理论和制定的计划，持续了五分钟。
-"我认为没有必要在房子里留一个警察，"他最后说。这时，莱斯利房间高柜顶上蜷缩着的一个小黄种人松了一口气——他被衣柜上老式的飞檐挡住了视线，没有被发现。
+"我认为没有必要在房子里留一个警察，"他最后说。这时，莱斯利房间高柜顶上蜷缩着的一个黄脸小个子松了一口气——他被衣柜上老式的飞檐挡住了视线，没有被发现。
 他听到警察咔嗒咔嗒地走下楼梯，过了一会儿：
 "如果你有任何不安，就给我打电话，莱斯利——晚安。"
-科尔德威尔的声音从大厅传来；接着是门砰地关上的声音——那个小黄种人英语说得很好，也听得懂，但他没有暗自微笑，因为他属于一个很少微笑的种族。
+科尔德威尔的声音从大厅传来；接着是门砰地关上的声音——那个黄脸小个子英语说得很好，也听得懂，但他没有暗自微笑，因为他属于一个很少微笑的种族。
 
 ===Original===
 Leslie came into her bedroom with a yawn, gathered her sleeping things and disappeared into the bathroom. The listener heard the sound of running water, heard her bid a reassuring good night to the tremulous servant, and then the door of the bedroom opened and closed, the light was extinguished, there was the creak of a bed, and after a while the sound of deep, regular breathing.
@@ -4752,7 +4666,7 @@ The wardrobe hardly creaked as he moved; save for the soft pad of his bare feet 
 
 ===Chinese===
 莱斯利打着哈欠走进卧室，收拾好睡觉用的东西，消失在浴室里。偷听者听到流水声，听到她安慰那个颤抖的女仆道晚安，然后卧室的门开了又关上，灯熄灭了，床发出嘎吱声，过了一会儿传来深沉、有规律的呼吸声。
-那个黄种人躺了一个小时，一动不动，然后他伸手抓住木质装饰条，测试其强度，感到满意。他摸了摸腰带里那把细长、形状古怪的刀，用拇指沿着刀刃试了试，然后把它叼在嘴里，以猫一般的敏捷，仅靠他强健的手指支撑，把自己从衣柜上移开，悄无声息地落在地毯上。
+那个黄脸小个子躺了一个小时，一动不动，然后他伸手抓住木质装饰条，测试其强度，感到满意。他摸了摸腰带里那把细长、形状古怪的刀，用拇指沿着刀刃试了试，然后把它叼在嘴里，以猫一般的敏捷，仅靠他强健的手指支撑，把自己从衣柜上移开，悄无声息地落在地毯上。
 他移动时衣柜几乎没发出声响；除了他赤脚柔软的脚步声和沉睡者的呼吸声，没有任何声音。他右手轻轻握着刀，左手沿着枕头摸索，准备在尖叫发出之前就扑上去掐住它。
 
 ===Original===
@@ -4788,7 +4702,7 @@ He nodded.
 "我听说过这种事情，"科尔德威尔说，"我也见过——在舞台上。但在现实生活中，而且是穿过四分之三英寸厚的装饰条，我从未见过。"
 莱斯利还穿着衣服。她一直在女仆的房间里等着，腿上放着一把手枪，直到打斗声把她引出来，但为时已晚。科尔德威尔先生走进卧室，拿出了那个人掉落的那把丑陋而形状古怪的刀。
 "东方的，"他小心翼翼地摸着刀刃说。"我猜是马来亚的。"
-他后来检查时才知道，他的袭击者是从衣柜右边的一把椅子上出来的。
+他自己就坐在衣柜右边的一把椅子上，直到后来查看时才知道袭击者是从哪儿出来的。
 "我以为他会从窗户回来，"他沉思道。"这是人性的奇妙之处，莱斯利；记在你的笔记本上。我们总是往东西下面搜寻隐藏的罪犯——从不往上看；但有史以来最聪明的逃脱警察的人是一个烟囱修理工，他在烟囱顶上躲了两个星期。你戴吊袜带吗，莱斯利？"
 她轻声笑了。
 "这对我来说听起来几乎有点不雅，"她说。"不，我不想深究这个问题，但我不戴吊袜带。"
@@ -4834,7 +4748,7 @@ Old letters, old bills, a receipt or two, a few ancient telegrams about nothing 
 Presently she came to an old letter typewritten on plain paper—Anita, like her dependent, used a small portable typewriter for years. The letter was unfinished; halfway through the Princess had changed her mind, or probably substituted this for another, and had tossed the rejected scrap aside, to be gathered to the heap which had accumulated and was now being sorted.
 
 ===Chinese===
-旧信件、旧账单、一两收据、几封年代久远且无关紧要的电报、数十封认真处理早已遗忘账目的信函、安妮塔与房产中介之间没完没了的通信——她一页页翻过去，把有用的挑出来，没用的丢一边。
+旧信件、旧账单、一两张收据、几封年代久远且无关紧要的电报、数十封认真处理早已遗忘账目的信函、安妮塔与房产中介之间没完没了的通信——她一页页翻过去，把有用的挑出来，没用的丢一边。
 翻着翻着，她看到一封用普通纸张打印的旧信——安妮塔和她的依附者一样，多年来一直用一台小型便携打字机。信没写完，中途公主改了主意，或许是用另一封替掉了这封，然后把这页废纸随手一扔，混入了堆积如山的文件堆里，如今她正在这些文件中翻拣。
 
 ===Original===
@@ -4872,10 +4786,10 @@ Peter heard the heavy *rat-tat* of the postman, and, going downstairs, opened th
 "That is my name," said Peter, in surprise. He took the letter and closed the door. Had he followed the practice of Severall Street and its people, which is never to go to the door without making a scrutiny up and down the street, he could not have failed to see Leslie on her way home.
 
 ===Chinese===
-西弗拉尔街（Severall Street）的房子没有信箱，邮差凭经验知道，把信塞进背面垫着粗纤维门垫的门缝是一项艰难且有时根本不可能的任务。
+塞弗拉尔街（Severall Street）的房子没有信箱，邮差凭经验知道，把信塞进背面垫着粗纤维门垫的门缝是一项艰难且有时根本不可能的任务。
 彼得听到邮差沉重的"咚咚"敲门声，下楼打开了门。
 "道利什？"邮差问。
-"正是我的名字。"彼得惊讶地说。他接过信，关上了门。要是他遵循西弗拉尔街居民的习惯——每次走到门口都要先左右张望一番，他不可能看不到正走在回家路上的莱斯利（Leslie）。
+"正是我的名字。"彼得惊讶地说。他接过信，关上了门。要是他遵循塞弗拉尔街居民的习惯——每次走到门口都要先左右张望一番，他不可能看不到正走在回家路上的莱斯利（Leslie）。
 
 ===Original===
 His first thought was that it was a letter from her, but when he brought it to the light of his room, he saw that it was typewritten and had been posted in the City. He opened the envelope and took out a sheet of typewriting paper. It was discoloured, and one corner had been torn off. He looked at the date and had a mild shock.
@@ -5013,7 +4927,7 @@ She shook her head.
 
 ===Chinese===
 "那件可怕的事——是什么？"他终于开口。
-"她说"——想到这件事需要勇气；说出口更是一种折磨——"连她也不知道孩子在哪里；她把男孩交给了第一个出钱要收养他的人；而我一直在安慰自己，说——说至少他被养得很好，不管他的养父是个多么卑劣的人。"
+"她说"——想到这件事需要勇气；说出口更是一种折磨——"连她也不知道孩子在哪里；她把男孩交给了第一个收了报酬就愿意收养他的人；而我一直在安慰自己，说——说至少他被养得很好，不管他的养父是个多么卑劣的人。"
 "你什么意思？"他追问。
 "我一直在付钱，大笔大笔的钱，"她终于说道，"我以为是付给那个收养了他的人，那人得知我和雷瑟姆结婚后，多年来一直在勒索我。后来我才发现，那个勒索者根本不存在，一直是德鲁兹在偷我的钱。"
 
@@ -5331,7 +5245,7 @@ She made no attempt to hide her astonishment.
 
 她毫不掩饰自己的惊讶。
 
-"我看不出安妮塔·贝里尼（Anita Bellini）门上挂条锁链，跟我房间里出现一个小黄人有什么关系，"她说。
+"我看不出安妮塔·贝里尼（Anita Bellini）门上挂条锁链，跟我房间里出现一个黄脸小个子有什么关系，"她说。
 
 "大有关系——千真万确。"
 
@@ -5529,11 +5443,11 @@ For a moment wild hopes had surged up into Leslie's heart, but they were to die 
 "Well, we've found his mother, at any rate. The other children mostly belong to poor little working-class girls."
 
 ===Chinese===
-"那些孩子呢？"莱斯利抢在回答之前问道。
+"那些孩子呢？"莱斯利预判着他的回答问道。
 
 警长笑了笑。
 
-"其中一个是他亲生的；其他的都是她所谓的'收养'。也就是说，都是些碍事的孩子，她受人之托照看，收点微薄的周费或者一次性收一笔较大的现金。我们唯一查到下落的是一个小男孩。"
+"其中一个是她亲生的；其他的都是她所谓的'收养'。也就是说，都是些碍事的孩子，她受人之托照看，收点微薄的周费或者一次性收一笔较大的现金。我们唯一查到下落的是一个小男孩。"
 
 莱斯利心头涌起一阵狂喜的希望，但下一秒就破灭了。
 
@@ -5822,7 +5736,8 @@ The woman shrugged.
 
 她不耐烦地甩了甩头，坐起身来，果断地走到窗前。
 
-"我们聊点别的吧，"她说，"这扇窗是怎么破的？"她问道，因为那天早上刚换上一根新窗棂，漆还没上。
+"咱们聊聊兔子吧，"她说。"这扇窗是怎么破的？"她问道。
+因为那天早上窗框刚换上了一扇没上漆的新窗扇。
 
 "别管那个。一位访客把脑袋撞穿了。简，你对生活的看法未免太绝望了吧？"
 
@@ -5985,7 +5900,7 @@ He agreed.
 
 他赞同地说：
 
-"我确定她不知道。贝利尼（Bellini）知道——不，我不叫她公主、安妮塔或任何女性化的、人道的称呼！她就是一个魔鬼，一个邪恶的魔鬼！我父亲多么恨她！我还觉得他有点怕她。我记得有一次在赫特福德郡（Hertfordshire）我们家庄园散步时，他问我喜不喜欢她。我告诉他我一看见她就恶心，他把手伸进口袋，给了我一枚金币。但他以前一定非常喜欢过她。"
+"我确定她不知道。贝里尼（Bellini）知道——不，我不叫她公主、安妮塔或任何女性化的、人道的称呼！她就是一个魔鬼，一个邪恶的魔鬼！我父亲多么恨她！我还觉得他有点怕她。我记得有一次在赫特福德郡（Hertfordshire）我们家庄园散步时，他问我喜不喜欢她。我告诉他我一看见她就恶心，他把手伸进口袋，给了我一枚金币。但他以前一定非常喜欢过她。"
 
 ===Original===
 "Fond of her?" Leslie's eyebrows met. "Do you seriously mean that?"
@@ -6001,7 +5916,7 @@ He tried to turn the conversation, but she kept him to it remorselessly.
 莱斯利把椅子往后推了推。
 "今天真是受教育的一天，"她说，"请拿出证据来，道利什先生，证明你父亲曾经被那位可怕的女人吸引过。"
 他试图岔开话题，但她毫不留情地把他拉了回来。
-"我本来不会知道的，只是因为我母亲和公主吵了一架。当时我蜷在书房的一张椅子里——大概七岁——读着父亲常给我买的那种书——关于海盗和杀人犯以及青少年的典型事迹——她们一起走进了书房。我母亲对贝利尼大发雷霆。当时我不完全明白其中的含义，但后来回想起来，一切就很清楚了。我母亲怒不可遏。'你的风光日子过完了，'她说，'他不再喜欢你了，也不想你待在这所房子里。无论如何你也不可能把他抢回去。'双方还说了很多话，我记不清了。我只记得最后我母亲哭着走出了房间，安妮塔·贝利尼也离开了。她们的关系肯定恶化了两三年。时间对孩子来说没有意义。"
+"我本来不会知道的，只是因为我母亲和公主吵了一架。当时我蜷在书房的一张椅子里——大概七岁——读着父亲常给我买的那种书——关于海盗和杀人犯以及青少年的典型事迹——她们一起走进了书房。我母亲对贝里尼大发雷霆。当时我不完全明白其中的含义，但后来回想起来，一切就很清楚了。我母亲怒不可遏。'你的风光日子过完了，'她说，'他不再喜欢你了，也不想你待在这所房子里。无论如何你也不可能把他抢回去。'双方还说了很多话，我记不清了。我只记得最后我母亲哭着走出了房间，安妮塔·贝里尼也离开了。她们的关系肯定恶化了两三年。时间对孩子来说没有意义。"
 
 ===Original===
 Leslie was chewing the end of a penholder.
@@ -6012,7 +5927,7 @@ Leslie was chewing the end of a penholder.
 ===Chinese===
 莱斯利咬着笔杆的末端。
 "那么你父亲，用如今的时髦话说，是个花花公子？"她说。
-"我不那么说，"他辩解道，"他是个很单纯的男人，容易被聪明的女人吸引；贝利尼才华横溢。我记得她丈夫那时还活着；一个又高又瘦、郁郁寡欢的意大利人，英语说得糟透了。我父亲跟他关系不太好。我想贝利尼借了钱没还，而亲爱的唐纳德·道利什（Donald Dawlish）老爹对商业诚信相当较真。"接着，他半带愧疚地笑了笑，"我不知道我为什么要诋毁我父亲或者搬弄是非，我本应满脑子只想着我的儿子才对。她有没有告诉你孩子起名了没有？"
+"我不那么说，"他辩解道，"他是个很单纯的男人，容易被聪明的女人吸引；贝里尼才华横溢。我记得她丈夫那时还活着；一个又高又瘦、郁郁寡欢的意大利人，英语说得糟透了。我父亲跟他关系不太好。我想贝里尼借了钱没还，而亲爱的唐纳德·道利什（Donald Dawlish）老爹对商业诚信相当较真。"接着，他半带愧疚地笑了笑，"我不知道我为什么要诋毁我父亲或者搬弄是非，我本应满脑子只想着我的儿子才对。她有没有告诉你孩子起名了没有？"
 "既没有取名，也没有登记，"莱斯利回答，"从这个角度说，这个孩子等于不存在，所以追踪起来才格外困难。"
 
 ===Original===
@@ -6035,7 +5950,7 @@ She lifted the letter to her nose and sniffed daintily.
 
 "想什么？"
 
-"这拼图游戏的另外两块是不是也这么容易拼上。还有些别的事我也在想，彼得·道利什。有什么办法可以拿捏安妮塔·贝利尼？把你那封信给我。"
+"这拼图游戏的另外两块是不是也这么容易拼上。还有些别的事我也在想，彼得·道利什。有什么办法可以拿捏安妮塔·贝里尼？把你那封信给我。"
 
 他从口袋里掏出来，她读了起来。
 
@@ -6049,7 +5964,7 @@ She lifted the letter to her nose and sniffed daintily.
 
 她把信举到鼻尖，优雅地嗅了嗅。
 
-"夏洛克·福尔摩斯（Sherlock Holmes）一眼就能分辨这香水是香奈儿六号还是香柏。我嘛，是个门外汉，只知道格蕾塔·格登（Greta Gurden）的卧室里满是这个味道！"
+"夏洛克·福尔摩斯（Sherlock Holmes）一眼就能分辨这香水是香奈儿六号还是西普。我嘛，是个门外汉，只知道格蕾塔·格登（Greta Gurden）的卧室里满是这个味道！"
 
 ## XVI / 第十六章
 
@@ -6098,10 +6013,10 @@ Greta murmured something half-heartedly, and made a final fight.
 “It may be fatal,” she said in a hushed voice. “The doctor—”
 
 ===Chinese===
-当她吃着那三个大而难消化的香肠时，她决定当晚处理最后一需要阅读和分类的信件。因此，安妮塔来得正是时候。当那个女人冲进房间并随手关上门时，古尔登太太像士兵一样站了起来。
+当她吃着那三个大而难消化的香肠时，她决定当晚处理最后一捆需要阅读和分类的信件。因此，安妮塔来得正是时候。当那个女人冲进房间并随手关上门时，格登太太像士兵一样站了起来。
 "你的腿好了，是吗？很好！今晚我要你去温布尔登（Wimbledon）。"
-"我亲爱的安妮塔，我今晚不可能去，"古尔登太太打断道，脸上带着见到这位不受欢迎访客的甜蜜和喜悦。"医生说——"
-"我不管医生说什么，"安妮塔粗鲁地回答。"我会给你找所有你需要的医生。你必须去梅大厦（May Towers）。"
+"我亲爱的安妮塔，我今晚不可能去，"格登太太打断道，脸上带着见到这位不受欢迎访客的甜蜜和喜悦。"医生说——"
+"我不管医生说什么，"安妮塔粗鲁地回答。"我会给你找所有你需要的医生。你必须去梅塔楼（May Towers）。"
 格蕾塔半心半意地嘟囔了几句，做了最后的挣扎。
 "这可能是致命的，"她压低声音说。"医生——"
 
@@ -6130,19 +6045,19 @@ She heard a growl like the sound of a beast, and stared aghast at Anita. Her eye
 “You brainless fool!” she hissed. “Why did you send for him?”
 
 ===Chinese===
-贝利尼公主（Princess Bellini）说了些对医生非常不敬的话，并带着毫不掩饰的轻蔑瞥了一眼那顿简餐的残羹。
+贝里尼公主（Princess Bellini）说了些对医生非常不敬的话，并带着毫不掩饰的轻蔑瞥了一眼那顿简餐的残羹。
 "把你所有的东西都打包，所有你需要长期居住的东西，"她说。"如果你愿意，我会派我的人上去帮你，但最好还是让你自己的女仆——斯诺布斯（Snobbs）或霍布斯或不管你怎么称呼她——帮你。"
 "你要我待多久？"格蕾塔惊恐地问。她把作为安妮塔客人度过的那些最不愉快的日日夜夜算作她一生中最痛苦的时光。
 "一个月；可能六周——我不确定，"女人粗鲁地说。"我会付你很好的报酬。至于你的腿，我已经打电话给你的医生了，他告诉我你可以移动了，事实上，伤口已经愈合了。"
 "但是报纸——"
 "报纸已经停刊了。我已经写信告诉印刷商了。我的律师会处理清算事宜，所以你不用操心了。你必须做点什么，格蕾塔。你从那个方向的收入来源已经枯竭了。"
 格蕾塔沮丧地听着，软弱地评论说这"似乎很遗憾"。然后，带着一种源于自身虚弱的决心，她说：
-"我不能去。我就是不去，安妮塔，直到我见过医生。你太不体谅人了。我还没康复。不仅仅是伤口，还有——德鲁兹（Druze）死亡的打击。我就是不愿拿自己的生命冒险。毕竟，我得照顾自己。古尔登（Gurden）才不管我是死是活。"
+"我不能去。我就是不去，安妮塔，直到我见过医生。你太不体谅人了。我还没康复。不仅仅是伤口，还有——德鲁兹（Druze）死亡的打击。我就是不愿拿自己的生命冒险。毕竟，我得照顾自己。格登（Gurden）才不管我是死是活。"
 安妮塔直直地坐在她面前，双手放在膝盖上，单片眼镜固定在她毫无表情的脸上。
-"古尔登？"她厉声说。"你几乎让你这个鬼魂变得真实了！格蕾塔，当你搬出古尔登这个宝贝名字时，你的论点已经到了尽头。他和哈里斯太太（Mrs. ’Arris）是同一路货色。"
+"格登？"她厉声说。"你几乎让你这个鬼魂变得真实了！格蕾塔，当你搬出格登这个宝贝名字时，你的论点已经到了尽头。他和哈里斯太太（Mrs. ’Arris）是同一路货色。"
 "这不是真的，这不是真的！"憔悴的女人含泪抗议道。"我们结婚了，但我们分居了。"
 然而，她没有进一步透露任何能解释她生活之谜的细节。
-"不管你是不是，你都要去梅大厦，"公主明确地说。"如果你想看医生，你可以请任何你喜欢的人。"
+"不管你是不是，你都要去梅塔楼，"公主明确地说。"如果你想看医生，你可以请任何你喜欢的人。"
 格蕾塔选择了自己的医生，但他不在，要到深夜才回来。她用手指在职业名录上寻找熟悉的名字，不久就找到了一个并给他打了电话。安妮塔在卧室的镜子前整理妆容，听到格蕾塔用她甜腻的社交腔调说话，冷冷地笑了。
 "……如果可以的话，医生。我想知道您是否还记得我。您真是太好了……不，只是一点小擦伤。我确信伤口已经完全愈合了，但我真的很想见您。"
 电话听筒挂断时发出咔嗒一声。安妮塔在脸上抹了粉，用红色膏状口红给那张宽大无形的嘴唇涂上颜色，然后漫步回到餐厅。
@@ -6152,6 +6067,8 @@ She heard a growl like the sound of a beast, and stared aghast at Anita. Her eye
 "埃尔福德·韦斯利医生（Dr. Elford Wesley）。他过去是老道利什先生（Mr. Dawlish）的医生——"
 她听到一声野兽般的低吼，惊恐地瞪着安妮塔。安妮塔的眼睛睁得大大的；她露出牙齿，狰狞地笑了。
 "你这个没脑子的傻瓜！"她嘶嘶地说。"你为什么请他？"
+
+## XVII / 第十七章
 
 ===Original===
 Demoniacal, terrifying, she towered above the frightened woman, and Greta cowered and held up her hand as though to ward off a blow.
@@ -6437,7 +6354,7 @@ The third man came back now, and she gathered that he was in reality the leading
 他花了一会儿才听懂这句话。
 "过一会儿你就知道了，"他说。
 第三个男人现在回来了，她明白他实际上是这群人的头目，因为在他发话后，另外两个从门口消失了，他取而代之。
-"只要你给我们制造麻烦，你不会受伤的，"他说。令她惊讶的是，他说着完美的英语。"我的主顾要见你。"
+"只要你不给我们制造麻烦，你就不会受伤，"他说。令她惊讶的是，他说着完美的英语。"我的主顾要见你。"
 
 ===Original===
 "Who is your patron?"
@@ -6471,7 +6388,7 @@ Leslie Maughan did not swoon. She stared across the table at the little man. He 
 
 ===Chinese===
 "请你坐到靠近窗户的写字台那里好吗？如果电话响了，不要接。"
-于是他们坐下了，他在桌子一边，她在另一边，他的目光从人行道扫向他的囚犯，又从他的囚犯扫向人行道。她看见豪华轿车在去剧院的路上川流不过，她想知道，在伦敦的任何舞台上，是否会上演一出比她正在主演的这出更不可能的戏剧。
+于是他们坐下了，他在桌子一边，她在另一边，他的目光从人行道扫向他的囚犯，又从他的囚犯扫向人行道。她看见豪华轿车在去剧院的路上川流不息，她想知道，在伦敦的任何舞台上，是否会上演一出比她正在主演的这出更不可能的戏剧。
 经过漫长的沉默：
 "我想你明白，当我没有到达科尔德威尔先生家时，他要么会打电话，要么会回来找我？"
 他点了点头。
@@ -6533,7 +6450,7 @@ She was a baby farmer; he had guessed that. He opened another bundle hopefully. 
 
 ===Chinese===
 他猜想警方搜查过这个箱子，箱子里几乎塞满了用带子捆扎的小圆柱形包裹。亚麻布、粗棉布、棉布——把手伸进那堆东西，他的手指碰到了丝绸。这些包裹曾经是白色的，但不断的翻动和灰尘给它们留下了一种难以形容的色泽。他解开一个包裹打开。里面是一件孩子的棉质睡衣、一双小小的羊毛鞋和一条针织小披肩。鞋上别着一张纸片，上面用不识字的手迹写着：“拉尔斯太太（Mrs. Larse）的男孩，10天大，麻疹，9个月。”这就是拉尔斯太太男孩的始与终。“麻疹，9个月”就是他的墓志铭。
-她是个“婴儿农场主”（baby farmer）；他猜到了。他满怀希望地打开另一个包裹。这里面某处应该会有对伊丽莎白的提及。第二个包裹里只有一件粗棉布罩衫和一行手写的题字：“名叫利维（Leavey）的女婴，5天大，百日咳，6周。”他逐一展开这些小小的悲剧，很少有人在末尾没有用简洁的文字注明死亡证明。有些包裹里有两张纸，题字完全相同。他猜想这种重复是由于英格尔索恩太太那马虎随意的“记账”系统。
+她是个代养婴儿的人；他猜到了。他满怀希望地打开另一个包裹。这里面某处应该会有对伊丽莎白的提及。第二个包裹里只有一件粗棉布罩衫和一行手写的题字：“名叫利维（Leavey）的女婴，5天大，百日咳，6周。”他逐一展开这些小小的悲剧，很少有人在末尾没有用简洁的文字注明死亡证明。有些包裹里有两张纸，题字完全相同。他猜想这种重复是由于英格尔索恩太太那马虎随意的“记账”系统。
 
 ===Original===
 He had examined twelve and took out the thirteenth, wondering what potency there was in that lucky or unlucky number. The nightdress he unrolled was of the finest linen, the most expensive of all he had examined. The shawl was of heavy silk, and the microscopic shirt of the most delicate flannel. For some time he could not find the inscription, but eventually it was discovered inside the shawl. Only three words, but they set his heart beating:
@@ -6564,7 +6481,7 @@ He did not hide his disappointment; he was so full of his discovery that he had 
 公寓的窗户一片漆黑，但他记得他们挂着厚重的天鹅绒窗帘，可能已经拉上了。他按了门铃，等待着。没有回应。他又按了一次。接着，一个男人从附近的门厅出现，朝他踱步而来。
 “你找谁？”他用一种威严的语气问道。彼得猜他是个侦探。
 “我找莫恩小姐（Miss Maughan）。我是道利什（Dawlish）。”
-“哦，道利什，是的。莫恩小姐不在。她在芬奇利（Finchley）科尔德威尔警探（Inspector Coldwell）的家里。公寓里没人。”
+“哦，道利什，是的。莫恩小姐不在。她在芬奇利（Finchley）科尔德威尔探长（Inspector Coldwell）的家里。公寓里没人。”
 他没有掩饰自己的失望；他满脑子都是自己的发现，必须告诉某人。他必须见到她。侦探给了他警探的地址，他穿过查令十字路（Charing Cross Road），打算去地铁站。他走到路对面，接着，某种东西让他回头看了一眼她公寓的窗户。就在那一瞬间，他看到一道快速闪烁的光，仿佛有人打开了一盏手电筒，只亮了一瞬间就立刻熄灭了。
 
 ===Original===
@@ -6599,8 +6516,6 @@ She heard the men draw in their breath as though they were shocked.
 她听到那些人倒吸一口气，仿佛受到了震动。
 "王子，伟大的人物，"过了一会儿，左边的男人开口了。他压低声音，语气敬畏。"他没有死，尽管荷兰人以为他死了。"
 
----
-
 ===Original===
 "Dutchmen?" Of course, Java was a Dutch possession. She wished now she had made a study of the Malaysian States, and knew just what was entailed by an inclusion in the harem of this prince who was dead and yet not dead.
 The car slipped across Hammersmith Bridge, and, after a few minutes, she could identify the spot where the body of Druze had been found. They were going to Wimbledon, then﻿—to Anita's grisly house.
@@ -6613,13 +6528,11 @@ The man who had knocked pushed the door open wide. She had a glimpse of a lofty 
 ===Chinese===
 "荷兰人？"当然，爪哇是荷兰的属地。她真希望自己曾研究过马来诸邦，清楚地知道被纳入这个死而未死的王子的后宫意味着什么。
 车子驶过哈默史密斯桥（Hammersmith Bridge），几分钟后，她辨认出了发现德鲁兹尸体的地点。他们是要去温布尔登（Wimbledon）——去安妮塔那座阴森的房子。
-车子在五月塔（May Towers）门前停下，她急忙走上台阶。还没走到顶，门就开了。门厅里没有灯光，她听到身后门栓咔嗒落锁、铁链哗啦拉上的声音，她的勇气几乎消散了。有人用手电筒照了一下；她看见铺着厚重地毯的宽阔楼梯。
+车子在梅塔楼（May Towers）门前停下，她急忙走上台阶。还没走到顶，门就开了。门厅里没有灯光，她听到身后门栓咔嗒落锁、铁链哗啦拉上的声音，她的勇气几乎消散了。有人用手电筒照了一下；她看见铺着厚重地毯的宽阔楼梯。
 "上去，"押送她的男人说，手仍然抓着她的胳膊，她照办了。
 楼梯拐了个弯，他们来到一个宽敞的平台。有人敲了敲门，一个声音——她听出是安妮塔——说：
 "进来。"
 敲门的男人把门推开。她瞥见一堵高墙，被一幅黑帘遮着，帘子上绣着奇特的金线图案。房间里弥漫着诡异的绿色光线；看守的手从她胳膊上松开；她独自走进房间，门在身后关上了。
-
----
 
 ===Original===
 It was a long and ill-proportioned salon. With the exception of a divan at the far end and a low table near by, it was bare of furniture. The carpet underfoot was either purple or black; in the queer light of two green lamps that burnt on either side of the settee, it was impossible to distinguish its colour.
@@ -6645,8 +6558,6 @@ To this Anita made no reply.
 "听起来像是情节剧里的一句台词，"她说。
 安妮塔没有回答。
 
----
-
 ===Original===
 "Have you heard of Diga Nagara?" she asked. "I see you have. He was a great prince of Java, who died seventy years ago. He has become a legendary figure, and the natives believe he is immortal, that he enjoys, through his subjects, all the creature comforts of a living man. In his name they will go to any extreme."
 She stopped, took out her monocle with a characteristic gesture, polished it mechanically on the knee of her dress, and put it back.
@@ -6668,8 +6579,6 @@ Leslie was genuinely astonished and shook her head.
 "你是个聪明的姑娘，"安妮塔·贝里尼说着，身体前倾，手肘支在膝盖上。那个姿势非常像一个鱼市泼妇；尽管她戴着单片眼镜、穿着巴黎礼服、周围尽是奢华之物，她身上还是有某种难以言喻的粗俗。"今天下午"——她仍然说得很慢、很清晰——"科尔德威尔向弓街（Bow Street）法官申请了逮捕令——逮捕令和搜查这栋房子的令状。你知道吗？"
 莱斯利真的吃了一惊，摇了摇头。
 "我完全不知道，而且我觉得你说的不是真的，"她说。"科尔德威尔先生没有提过任何逮捕的事；事实上，我昨晚就住在他的房子里，我知道他已经安排了——"
-
----
 
 ===Original===
 Anita broke into her explanation.
@@ -6719,8 +6628,6 @@ Leslie stooped, pulled up her skirt, and unstrapped an appendage from a garter. 
 接着是几句爪哇语，作为回应，那些小个子男人发出咯咯的笑声。
 莱斯利弯下腰，提起裙子，从吊袜带上解下一个附属物。那是一把小口径勃朗宁手枪。她向后拉动枪机，装入一颗子弹，将保险推回安全位置。然后她开始探索这个房间。
 
----
-
 ===Original===
 The appointments of the room were a little tawdry. The divan, which seemed an indispensable adjunct to every room, was old and worn; a shaded light hung from the ceiling; there were two brass dishes attached to the wall. It appeared to be the apartment of a highly favoured upper servant, and this she confirmed when she turned over the coverings of the divan and saw what was apparently a suit of native clothing.
 There was a second door to the room and this she tried. Then, to her surprise and delight, she saw that there was a key on the outside. She turned this, and to her relief it opened, and she found herself in a very conventional bedroom, the type of apartment she would have expected to discover in any of the houses on Wimbledon Common. No lights were burning and it was inadvisable to switch them on. Softly she closed the door of the room she had left, and, tiptoeing across the floor, felt her way to the bedroom door. She turned the handle softly and looked out.
@@ -6734,8 +6641,6 @@ It was evidently used as a dressing-room, and there was another door which, she 
 万幸，平台上站着的两个男人背对着她。她再次关上门，恐惧得要命，生怕弄出声响。她飞快地跑过卧室，试着推窗户。窗户不仅关着、插着插销，而且为了防止逃跑，插销外面还罩着一层结实的铁丝网。也许有间浴室，她想，便沿着墙壁摸索。过了一会儿，她摸到一个门把手，小心翼翼地打开了。她必须冒险开一秒钟灯，她照做了。
 这显然是一间更衣室，还有另一扇门，她猜通向第二间卧室。她关掉灯；门锁着，钥匙又在门外。她一度怀疑有陷阱，犹豫了一下，但还是转动钥匙进了房间，却立刻退了回来。有人在那儿；她听到了呼吸声，还有一声轻微的嘎吱响，像是有人在床上翻身。接着：
 "请问是谁？"一个声音问道，莱斯利差点没瘫倒。
-
----
 
 ===Original===
 For the child who spoke from the darkness was Elizabeth!
@@ -6787,7 +6692,7 @@ Anita pointed to him with her thick jewelled finger.
 他们把莱斯利·莫恩五花大绑，押进紫色客厅，扔在安妮塔脚边。接着那个会说英语的男人举起手。
 "夫人，"他说，"人带来了。怎么处置？"
 安妮塔用戴着珠宝的粗手指着他。
-"今夜，迪加·纳加拉将得到你的灵魂和肉体，"她刺耳地说。"迪加·纳加拉——这就是你的新娘！"
+"今夜，你将拥有迪加·纳加拉的灵魂和肉体，"她刺耳地说。"迪加·纳加拉——这就是你的新娘！"
 
 ## XX / 第二十章
 
@@ -6811,7 +6716,7 @@ Peter nodded and winced.
 
 "喂，你是谁？"一个严厉的声音问道。
 
-"我不知道……达利什……出事了。我看见有灯光就过来——然后门打开了，后面的事我就记不太清了。"
+"我不知道……道利什……出事了。我看见有灯光就过来——然后门打开了，后面的事我就记不太清了。"
 
 那个探员认出了他。
 
@@ -6843,7 +6748,7 @@ Inspector Coldwell was at dinner when the message came.
 
 "等着，我去叫科尔德威尔（Coldwell）先生。"
 
-科尔德威尔警探（Inspector Coldwell）收到消息时正在吃晚餐。
+科尔德威尔探长（Inspector Coldwell）收到消息时正在吃晚餐。
 
 "别挂，我马上下来，"他说，"我刚收到莫恩（Maughan）小姐的电报，说她要去普利茅斯，但这说明不了什么。"
 
@@ -7157,7 +7062,7 @@ Suddenly the child was clinging to her, her arms locked about her neck. Thus Pet
 
 孩子忽然扑过来抱住了她，双臂紧紧箍住她的脖子。彼得找到她们时，她们正相拥而泣。
 
-## XXI
+## XXI / 第二十一章
 
 ===Original===
 It was not often that Mrs. Donald Dawlish made a call at any hour of the day; the appearance in Berkeley Square of her big Rolls was something of an event. But at eleven o'clock at night﻿ ﻿…
@@ -7171,9 +7076,9 @@ The woman strode into the room, patting her mop of untidy white hair into place.
 "I am﻿—a little," said Jane, wondering what was coming next. Nothing short of a catastrophe could have brought Peter's mother in such circumstances.
 
 ===Chinese===
-唐纳德·达利什太太（Mrs. Donald Dawlish）白天出门做客的时候并不多；她那辆劳斯莱斯出现在伯克利广场上总算是件不大不小的事。但晚上十一点钟……
+唐纳德·道利什太太（Mrs. Donald Dawlish）白天出门做客的时候并不多；她那辆劳斯莱斯出现在伯克利广场上总算是件不大不小的事。但晚上十一点钟……
 
-"达利什太太？"当男仆进来禀报时，简（Jane）惊讶地问道。她已经有两年没见过这个女人了。事实上，达利什太太近来的态度一直是赤裸裸的敌意。"请她上来吧。"
+"道利什太太？"当男仆进来禀报时，简（Jane）惊讶地问道。她已经有两年没见过这个女人了。事实上，道利什太太近来的态度一直是赤裸裸的敌意。"请她上来吧。"
 
 那女人阔步走进房间，拍了拍她那一头蓬乱的白发。她穿着黑色衣服——这比任何鲜艳的颜色都更适合她——胸前别着一枚钻石星章，大得几乎过了头，不太像纯粹的装饰品。
 
@@ -7197,13 +7102,13 @@ Jane nodded.
 She met the grey eyes and stopped.
 
 ===Chinese===
-"我过去对你一直不错，简——过去，"她开口道，目光似乎在寻求认同；但简沉默不语。"那老头的遗嘱出了麻烦，大麻烦，"她接着说，"今晚我收到他律师的来信，要我提供各种各样的信息，而我一个字都不想给。遗嘱六年前就立过了，他们现在什么也做不了，可就是纠缠不休，我烦透了。他们也许是替彼得办事，但我表示怀疑。不过彼得可以让他们收手。"
+"我过去对你一直不错，简——过去，"她开口道，目光似乎在寻求认同；但简沉默不语。"那老头的遗嘱出了麻烦，大麻烦，"她接着说，"今晚我收到他律师的来信，要我提供各种各样的信息，而我一个字都不想给。遗嘱六年前已通过认证，他们现在什么也做不了，可就是纠缠不休，我烦透了。他们也许是替彼得办事，但我表示怀疑。不过彼得可以让他们收手。"
 
 这是简·雷瑟姆（Jane Raytham）第一次听说遗嘱出了问题，但她不可能对这个要求置之不理。
 
 "这事我一无所知，"她说，"彼得当然可以按自己的意愿行事。我影响不了他。"
 
-"你影响得了，"达利什太太斩钉截铁地说，"彼得发现了那个孩子的事；我想你知道吧？"
+"你影响得了，"道利什太太斩钉截铁地说，"彼得发现了那个孩子的事；我想你知道吧？"
 
 简点了点头。
 
@@ -7229,7 +7134,7 @@ Jane Raytham shrank back as if she had been struck.
 ===Chinese===
 "我也疯了一样要找到她，"简·雷瑟姆低声说。
 
-"你也想？"达利什太太真心感到意外，"我没想到你是那种会为——事情——操心的人。那好，这对我来说反而更好。我可以把孩子交给你。你告诉彼得，只要他让他的律师别再烦我，我就把孩子给你，还会给他一笔可观的生活费。"
+"你也想？"道利什太太真心感到意外，"我没想到你是那种会为——事情——操心的人。那好，这对我来说反而更好。我可以把孩子交给你。你告诉彼得，只要他让他的律师别再烦我，我就把孩子给你，还会给他一笔可观的生活费。"
 
 "你能把孩子交给我？你知道他在哪里？"简的声音发颤。
 
@@ -7239,7 +7144,7 @@ Jane Raytham shrank back as if she had been struck.
 
 "不是男孩？是女孩？你明明答应过我——"
 
-"谈什么承诺，谈什么八年前的事，都没有意义了，"玛格丽特·达利什（Margaret Dawlish）冷冷地说，"我说的是现在。是的，是个女孩。德鲁兹（Druze）把她交给了我的一个老仆人——玛莎（Martha）的仆人。"
+"谈什么承诺，谈什么八年前的事，都没有意义了，"玛格丽特·道利什（Margaret Dawlish）冷冷地说，"我说的是现在。是的，是个女孩。德鲁兹（Druze）把她交给了我的一个老仆人——玛莎（Martha）的仆人。"
 
 ===Original===
 Jane could only stare at her, speechless with amazement.
@@ -7261,11 +7166,11 @@ Jane passed her hands before her eyes, as though she were trying to sweep away t
 
 "你——你就是玛莎？"
 
-达利什太太点了点头。
+道利什太太点了点头。
 
 "玛莎·德鲁兹？"
 
-"玛莎·达利什。这个名字我受之无愧；就算是彼得也不能从我这里夺走。老达利什的妻子产后两周就死了，我在她死后两周嫁给了他。是安妮塔（Anita）逼他这么做的——你要想知道真相的话。她自己本来也想嫁给他，但贝里尼（Bellini）还活着。我是她最疼爱的妹妹，她一直希望我嫁个好人家。我不知道她跟我丈夫之间有过什么，我也不太在意，但她那时候还是个有吸引力的女人，在她放任自己之前；不管怎么说，她有足够的影响力让他娶了我。"
+"玛莎·道利什。这个名字我受之无愧；就算是彼得也不能从我这里夺走。老道利什的妻子因难产去世，两周后我就嫁给了他。是安妮塔（Anita）逼他这么做的——你要想知道真相的话。她自己本来也想嫁给他，但贝里尼（Bellini）还活着。我是她最疼爱的妹妹，她一直希望我嫁个好人家。我不知道她跟我丈夫之间有过什么，我也不太在意，但她那时候还是个有吸引力的女人，在她放任自己之前；不管怎么说，她有足够的影响力让他娶了我。"
 
 简用手在眼前晃了晃，仿佛想拂去遮住视线的薄雾。
 
@@ -7285,13 +7190,13 @@ The hard face of Mrs. Dawlish creased in a rare smile.
 "I have thought of it," said Jane in a low voice. "But I know Peter. And whether I have her, or he, she will be free to us both. We're going very swiftly down the slope, and the slope is getting steeper," she shook her head, "and God knows where we shall land at the bottom. I've been just as wicked as a woman can be. I'm a bigamist﻿—don't interrupt me, please﻿—I'm a bigamist, and my husband must know. I don't think it will worry him as much as it worries me, and in a way he'll be rather glad to get rid of me. But I can face all that if I have my baby! I'll do what I can," she went on quickly, recovering the lost balance, "if it doesn't hurt Peter﻿—I've hurt him enough. He is too good a man to be wounded any farther. I cannot see him tonight; I will write to him and ask if I may see him tomorrow, and then﻿—"
 
 ===Chinese===
-"不，彼得不是我儿子——我知道你要说这个。我坚持不让人告诉他。我觉得那样会削弱我的地位和权威。达利什先生是个随和的人，他同意了。但凡彼得有蚊子那么点脑子，他就根本不需要别人告诉他。他只要去看一眼自己的出生登记，再跟我的结婚证一比，就能知道你现在知道的一切。简，你能帮我对付他吗？不管给他多少生活费我都不在乎。"
+"不，彼得不是我儿子——我知道你要说这个。我坚持不让人告诉他。我觉得那样会削弱我的地位和权威。道利什先生是个随和的人，他同意了。但凡彼得有蚊子那么点脑子，他就根本不需要别人告诉他。他只要去看一眼自己的出生登记，再跟我的结婚证一比，就能知道你现在知道的一切。简，你能帮我对付他吗？不管给他多少生活费我都不在乎。"
 
 简无助地摇了摇头。
 
 "我不知道我能做什么。我现在脑子转不过来，只是——我想要那个孩子——我的女儿。"
 
-达利什太太那张冷硬的脸上难得露出一丝微笑。
+道利什太太那张冷硬的脸上难得露出一丝微笑。
 
 "就没有别人也想要她吗？"她意味深长地问，"彼得就没有权利？你大概没想过吧？"
 
@@ -7323,7 +7228,7 @@ It was not like her own voice.
 
 "这是伊丽莎白（Elizabeth），"彼得柔声说，"伊丽莎白"——他弯下腰看着孩子的脸——"伊丽莎白，这是你的妈妈！"
 
-## XXII
+## XXII / 第二十二章
 
 ===Original===
 "I'm sorry to have brought you down to this very unpretentious little flat of mine," said Leslie, "but I have discovered in myself some of the qualities of a showman, and really and truly most of the documents and proofs I have are here."
@@ -7361,9 +7266,9 @@ Briefly she retailed all that the clergyman had told her, and all she had learnt
 ===Chinese===
 她简要复述了牧师告诉她的所有事，以及她后续调查所得的一切。
 
-"安妮·德鲁兹（Annie Druze）其实就是安妮塔（Anita）。爱丽丝（Alice）就是阿瑟·德鲁兹（Arthur Druze），而玛莎（Martha）——两姐妹中较小的那个——最终成了达利什太太（Mrs. Dawlish）。三个女孩是非常要好的朋友。她们小时候就订下了某种盟约，要同甘共苦、患难与共，这也是她们日后所作所为中唯一值得一提的地方。安妮出国做了女仆，不知怎的认识了一个落魄的意大利贵族子弟，嫁给了他。玛莎在医院受过培训，成了一名产科护士，后来被请去照料彼得（Peter）母亲的头胎。
+"安妮·德鲁兹（Annie Druze）其实就是安妮塔（Anita）。爱丽丝（Alice）就是阿瑟·德鲁兹（Arthur Druze），而玛莎（Martha）——两姐妹中较小的那个——最终成了道利什太太（Mrs. Dawlish）。三个女孩是非常要好的朋友。她们小时候就订下了某种盟约，要同甘共苦、患难与共，这也是她们日后所作所为中唯一值得一提的地方。安妮出国做了女仆，不知怎的认识了一个落魄的意大利贵族子弟，嫁给了他。玛莎在医院受过培训，成了一名产科护士，后来被请去照料彼得（Peter）母亲的头胎。
 
-"二妹爱丽丝去了爪哇投奔姐姐，那里那位亲王谋了个小职位。我跟玛莎长谈过一次，她告诉我爱丽丝·德鲁兹之所以变成阿瑟·德鲁兹，是因为一场化装舞会。有天晚上她男装去参加化装舞会，没人识破她的身份。安妮塔——她已经变成了那副样子——可能想到了这种伪装对妹妹的用处，因为毫无疑问安妮塔早在那时就开始干敲诈勒索的勾当了。有证据表明她敲诈过爪哇的一名政府官员，还有1889年她回到英国时一名受害者的妻子向英国警方报案的记录。而且她不止敲诈。玛莎——为了自保出卖了所有人——说据她所知安妮塔伪造了三张汇票。已查实伪造埃弗里德勋爵（Lord Everreed）签名的是安妮塔，她趁彼得不在，让德鲁兹去兑现了支票，赃款由两姐妹瓜分。她是出于纯粹的恶意、知情的玛莎合谋毁掉彼得，还是因为手头拮据，我无法确定。玛莎说是后者，还发誓说她当时对伪造一事毫不知情。我有自己的看法。
+"二妹爱丽丝去了爪哇投奔姐姐，那位亲王在那里谋了个小职位。我跟玛莎长谈过一次，她告诉我爱丽丝·德鲁兹之所以变成阿瑟·德鲁兹，是因为一场化装舞会。有天晚上她男装去参加化装舞会，没人识破她的身份。安妮塔——她已经变成了那副样子——可能想到了这种伪装对妹妹的用处，因为毫无疑问安妮塔早在那时就开始干敲诈勒索的勾当了。有证据表明她敲诈过爪哇的一名政府官员，还有1889年她回到英国时一名受害者的妻子向英国警方报案的记录。而且她不止敲诈。玛莎——为了自保出卖了所有人——说据她所知安妮塔伪造了三张汇票。已查实伪造埃弗里德勋爵（Lord Everreed）签名的是安妮塔，她趁彼得不在，让德鲁兹去兑现了支票，赃款由两姐妹瓜分。她是出于纯粹的恶意、在玛莎知情的情况下合谋毁掉彼得，还是因为手头拮据，我无法确定。玛莎说是后者，还发誓说她当时对伪造一事毫不知情。我有自己的看法。
 
 ===Original===
 "Anita was distinctly acquainted with Jane before Peter knew her, but she did not become interested in her until after her marriage and return to England. The arrest of Peter coincided with Anita learning that Lord Raytham, a very rich man, was anxious to marry Jane, who in some mysterious fashion had disappeared. Anita guessed the cause and went in search of and found her. She learnt of Jane's condition and kept by her, her object being to persuade her to marry Raytham, so that she might profitably exploit the new Lady Raytham. She tried to persuade Jane that her marriage wasn't legal, hoping that the girl in her desperation would commit bigamy and be under her thumb for the rest of her life. But Jane made one desperate attempt to free herself from the marriage. She went to Reno, applied for a divorce, and that divorce was granted."
@@ -7379,9 +7284,9 @@ Briefly she retailed all that the clergyman had told her, and all she had learnt
 
 "获准了？"简的声音尖利得几乎是在尖叫，"没有获准，莱斯利；被驳回了——！"
 
-"获准了。你的判决已经生效。我有一封法院书记官发来的电报证实此事——昨晚才到。安妮塔自然拼尽全力阻止离婚，因为一旦离婚获准，她除了那个孩子之外就几乎没有任何把柄了。那孩子后来被她姐姐带走，交给了英格尔索恩太太（Mrs. Inglethorne），后者在玛莎手下干了四年。当她发现无法阻止离婚时，便诱使简在法官宣判时离开了法庭。她的车就等在法院门口，简坐在车里等着判决结果。直到安妮塔从法院出来上了车，简才知道离婚被驳回了。她嫁给了雷瑟姆，以为自己是个重婚犯，却又自我安慰地觉得自己的婚姻存在某种瑕疵使之无效。
+"获准了。你的判决已经生效。我有一封法院书记官发来的电报证实此事——昨晚才到。安妮塔自然拼尽全力阻止离婚，因为一旦离婚获准，她除了那个孩子之外就几乎没有任何把柄了。那孩子后来被她妹妹带走，交给了英格尔索恩太太（Mrs. Inglethorne），后者在玛莎手下干了四年。当她发现无法阻止离婚时，便诱使简在法官宣判时离开了法庭。她的车就等在法院门口，简坐在车里等着判决结果。直到安妮塔从法院出来上了车，简才知道离婚被驳回了。她嫁给了雷瑟姆，以为自己是个重婚犯，却又自我安慰地觉得自己的婚姻存在某种瑕疵使之无效。
 
-"七年来简·雷瑟姆一直在向那个勒索者交纳赎金——那人名义上是看管孩子的人，实际上就是安妮塔·贝里尼（Anita Bellini）和她的姐姐。
+"七年来简·雷瑟姆一直在向那个勒索者交纳赎金——那人名义上是看管孩子的人，实际上就是安妮塔·贝里尼（Anita Bellini）和她的妹妹。
 
 ===Original===
 "Immediately after her return from America, Jane went to Appledore, her time being very near at hand. It was then that Martha was called in, and the poor girl learned that white-aproned nurse was the terrible Mrs. Dawlish whom Peter hated and feared. This was the beginning of Jane's time of torment which endured until a week ago. Then Druze, as I will call her, got scared. I think I was the person responsible. My inquiries about the twenty thousand pounds that had been drawn from Jane's bank, information which came to Scotland Yard in quite a normal way, frightened her and she decided to go abroad, getting as much money as she possibly could before she left.
@@ -7391,7 +7296,7 @@ Briefly she retailed all that the clergyman had told her, and all she had learnt
 "And that," said Leslie simply, "is that!"
 
 ===Chinese===
-"简从美国回来后立刻去了阿普尔多尔（Appledore），因为她的预产期快到了。就在这时玛莎被请了来，可怜的姑娘这才知道那个白围裙护士就是彼得又恨又怕的可怕的达利什太太。简的噩梦就此开始，一直持续到一周之前。然后德鲁兹——我就这么叫她吧——慌了。我认为罪魁祸首是我。我对简的银行里被提走两万英镑一事展开调查——苏格兰场（Scotland Yard）以完全正常的方式收到了这一信息——这吓到了她，她决定出国，临走前尽可能多捞一笔。
+"简从美国回来后立刻去了阿普尔多尔（Appledore），因为她的预产期快到了。就在这时玛莎被请了来，可怜的姑娘这才知道那个白围裙护士就是彼得又恨又怕的可怕的道利什太太。简的噩梦就此开始，一直持续到一周之前。然后德鲁兹——我就这么叫她吧——慌了。我认为罪魁祸首是我。我对简的银行里被提走两万英镑一事展开调查——苏格兰场（Scotland Yard）以完全正常的方式收到了这一信息——这吓到了她，她决定出国，临走前尽可能多捞一笔。
 
 "简把她的绿宝石项链交给了她，德鲁兹拿着这条项链去找她姐姐。两人在分赃问题上发生了小争执。安妮塔更强硬，一把从妹妹手里夺过项链，没想到那个喝得烂醉、怒火中烧的女人身上带着枪。随后的扭打中德鲁兹中了弹，但不知怎的竟还死死攥着那枚方形绿宝石。我只能想象安妮塔当时悲痛欲绝，根本没去搜查。她惊慌失措地让人把尸体搬上车，运到那个偏僻的地方扔下了。但新的线索每天都浮出水面。英格尔索恩太太报告说彼得·道利什出现在她家里，而且对那个孩子很感兴趣。安妮塔以为他猜到了伊丽莎白（Elizabeth）的身份，他来塞弗拉尔街（Severall Street）是有目的的，于是她让人把小女孩带到温布尔登（Wimbledon），把全部心思都花在除掉我这个不值一提的人身上。因为在她看来，我就是她的头号敌人，而我觉得她没说错。"
 
@@ -7427,7 +7332,7 @@ And when his lips twitched.
 ===Chinese===
 科尔德威尔先生僵硬地站起来伸了个懒腰。
 
-"我回家睡觉去了。那些小黄脸子再来找你麻烦的可能性不大，我想我可以放心地把你和你的卢克丽霞（Lucretia）留在这里了。我不知道在法庭上这案子会怎么收场，谁会被牵扯进来、谁不会，但这些都是你必须熬过去、挺过来的小麻烦。"
+"我回家睡觉去了。那些黄脸小个子再来找你麻烦的可能性不大，我想我可以放心地把你和你的卢克丽霞（Lucretia）留在这里了。我不知道在法庭上这案子会怎么收场，谁会被牵扯进来、谁不会，但这些都是你必须熬过去、挺过来的小麻烦。"
 
 简知道他是在对她说，便笑了笑。
 
@@ -7481,7 +7386,7 @@ Lucretia sneered.
 
 "非常好——好得让人难以置信。"
 
-"我跟你说过达利什太太打算怎么做了吧？"
+"我跟你说过道利什太太打算怎么做了吧？"
 
 他点了点头。
 

@@ -65,7 +65,8 @@ Freckles smiled. He had a clear idea about the hat being the only one the Angel 
 
 “But in that hour, what if﻿—?”
 ===Chinese===
-弗雷克尔斯微微一笑。天使只有这一顶帽子，这一点他清楚得很。不过，有一件事他觉得该做、也想做，只是拿不定主意。
+
+弗雷克尔斯微微一笑。天使绝不止这一顶帽子，这一点他心里清楚得很。不过，有一件事他觉得该做、也想做，只是拿不定主意。
 
 「你觉得，俺兴许该把它送到她家去？」他说。
 
@@ -76,7 +77,6 @@ Freckles smiled. He had a clear idea about the hat being the only one the Angel 
 「跨上你的车，飞轮去呀。一个钟头你准能轻轻松松跑个来回。」
 
 「可这一个钟头里，万一——？」
-
 
 ===Original===
 “Nonsense!” interrupted Sarah Duncan. “Ye’ve watched that timberline until ye’re grown fast to it, lad. Give me your boots and club and I’ll gae walk the south end and watch doon the east and west sides until ye come back.”
@@ -351,18 +351,18 @@ She walked to the fountain, and a long row of people stared with all the varying
 
 She laid down her sunshade and gloves. She walked to the end of the counter and turned the full battery of her eyes on the attendant.
 ===Chinese===
+
 弗雷克尔斯去了。再没有别的办法。他扶着自行车，在她身旁沿街走去。一路上她应接不暇，四面八方都是最快活的招呼，来了又去。她走进那家店堂，那派头就像店是她自家的。一名店员匆匆迎上来。
 
 「靠窗有一张空桌子，那儿凉快。我去给您留着。」说完他便往回走。
 
-「请不要费心，」天使说，「我这人是我冷不防拉来的，他正赶时间。我怕咱们一坐下就要耽搁太久，回头他要怪我。」
+「请不要费心，」天使说，「这人是我冷不防拉来的，他正赶时间。我怕咱们一坐下就要耽搁太久，回头他要怪我。」
 
 她走向冷饮柜台，一长列人盯着看，那份无礼和好奇，深浅不一，正是弗雷克尔斯早料到会有的。他偷眼看了看天使。*这会儿*她总该看见了吧？
 
 「老天爷作证！」他低声自语，「他们连她一下也碰不着！」
 
 她放下阳伞和手套，走到柜台尽头，把那双眼睛的全部威力都对准了侍者。
-
 
 ===Original===
 “Please,” she said.
@@ -429,18 +429,18 @@ On the street the Angel walked beside Freckles to the first crossing and there s
 
 Freckles turned his wheel into the street. It seemed to him he had poured that delicious icy liquid into every vein in his body instead of his stomach. It even went to his brain.
 ===Chinese===
+
 「那她调不调？」那男人饶有兴味地咧嘴问。
 
 「那还用问！不过她先要弄清楚：他多久没喝东西了，上一回喝的是什么，身上有多热，上一顿饭是什么时候吃的。然后她到这儿来，调一杯带点酸头的汽水，搁一点樱桃、柠檬、葡萄、菠萝，或是别的什么又酸又凉的东西，那一口下去，痛快得空前绝后。我老实相信，她那份*兴致*本身就是这门本事的一半，因为我细细看过，连她的边儿我也挨不上。她在这儿立着一份长账，她父亲按月一结。十份里头有九份，她都散给了别人。自己几乎从不沾唇，偶尔要喝，也总是叫我来调。她呀，就是颗熟透的甜柿子。就连本店那个打杂的小伙计，也肯为她打架。这事一年到头不断，到了冬天，就换成哪个冻僵的可怜虫，让她用热咖啡或热巧克力暖过来。」
 
-「她这回拾着的这个货色，可真稀奇，」另一个人主动搭腔，「爱尔兰人，手规规矩矩不乱伸，腰板直得像根通条，脸上有股子了不起的东西。留意到那顶帽子唰地摘下来、还有他那双眼睛了么？这可是个『肯为她打架』的主儿！不知他是什么人？」
+「她这回拾着的这个货色，可真稀奇，」另一个人主动搭腔，「爱尔兰人，少了一只手，腰板直得像根通条，脸上有股子了不起的东西。留意到那顶帽子唰地摘下来、还有他那双眼睛了么？这可是个『肯为她打架』的主儿！不知他是什么人？」
 
 「我看，」第三个人说，「他就是麦克莱恩的林伯洛斯特守林人。我猜，她是跟鸟太太去沼泽拍照片，就这么认识了他的。我听说，他摆弄鸟儿是个行家，这正对鸟太太的胃口，再合适不过。」
 
 到了街上，天使陪着弗雷克尔斯走到第一个路口，便停住了。「好了，你答应我，骑车骑得快些，把这五分钟赶回来，好不好？」她问，「我有点不放心邓肯太太。」
 
 弗雷克尔斯把车头拐上大街。他觉得，那杯可口的冰饮自己不是喝进了肚里，而是灌进了浑身的每一条血管，连脑子都灌到了。
-
 
 ===Original===
 “Did you insist on fixing that drink because you knew how intoxicating ’twould be?” he asked.

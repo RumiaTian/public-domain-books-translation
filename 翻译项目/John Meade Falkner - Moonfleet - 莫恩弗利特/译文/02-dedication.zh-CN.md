@@ -9,10 +9,11 @@ of fleet and moonfleet
 
 				living or dead
 ===Chinese===
-献给 Fleet 与 Moonfleet 的
+献给弗利特（Fleet）与莫恩弗利特（Moonfleet）的
 
-全体 Mohune 家族人等
+全体莫恩（Mohune）家族人等
 
 				*于多塞特之地*（in agro dorcestrensi）
 
 				无论存殁
+

@@ -1100,9 +1100,10 @@ Inspector Armadale’s nod conveyed his satisfaction at this news. The doctor co
 “Young Colby’s only a child; so he got a bit of a fright. His head’s screwed on all right, though; and he came straight off here to get hold of me. Luckily I hadn’t gone out on my rounds as early as that, and he found me just finishing breakfast. I got my bike out and went up to Foxhills immediately.
 
 ===Chinese===
+
 听到这个消息，阿玛代尔探长点头表示满意。医生继续说道：
 
-“小科尔比还是个孩子；所以吓得不轻。不过他脑子满灵光的；径直就跑到我这儿来找我。幸好那天我还没那么早出门巡诊，他找到我时我正吃完早饭。我推出自行车，立刻赶到了福克斯希尔。
+“小科尔比还是个孩子；所以吓得不轻。不过他脑子满灵光的；径直就跑到我这儿来找我。幸好那天我还没那么早出门巡诊，他找到我时我正吃完早饭。我推出摩托车，立刻赶到了福克斯希尔。
 
 ===Original===
 “When I heard young Colby’s tale, I naturally concluded that poor old Hay had had a stroke. I’d been doing my best to treat him for high blood-pressure, off and on; but I hadn’t been able to do much for him; and once or twice he’d had slight attacks. He was bound to go, some time or other; and I concluded that he’d had a final attack through overexertion or something of the sort.”
@@ -1722,9 +1723,10 @@ Sapcote shook his head decidedly.
 “No, sir,” he said without hesitation. “Peter was as sound as a bell, barring these turns of his. I never heard tell of his having anything else wrong with him these last ten years.”
 
 ===Chinese===
+
 克林顿爵士似乎又回到了先前的那条思路上。他转向警察。
 
-“医生告诉我，彼得·海有卒中的毛病。他还有什么别的病痛吗？消化不良？气喘？你能想起什么来？”
+“医生告诉我，彼得·海有卒中的毛病。他还有什么别的病痛吗？消化不良？哮喘？你能想起什么来？”
 
 萨普科特断然摇了摇头。
 
@@ -2200,7 +2202,8 @@ Sir Clinton acquiesced with a nod.
 “I’m not quite through,” Armadale continued. “Assume he was tied up as I’ve explained. If it had been a one-man job, there would have been some signs of a struggle﻿—marks on his wrists or something of that sort. Peter Hay seems to have been a fairly muscular person, quite strong enough to put up some sort of show if he got a chance; certainly he’d have given one man enough trouble to leave some marks on his own skin.”
 
 ===Chinese===
-“我还没讲完呢。”阿玛代尔继续道。“假定他像我解释的那样被捆住了。若是单人干的活儿，总该有些搏斗过的迹象——袭击者手腕上的抓痕之类。彼得·海似乎是个相当筋骨结实的人，只要得了机会，完全有力气招架一番；对付单独一个人，他保准会给对方添够麻烦，让那人自己身上留下些痕迹。”
+
+“我还没讲完呢。”阿玛代尔继续道。“假定他像我解释的那样被捆住了。若是单人干的活儿，总该有些搏斗过的迹象——他手腕上的挣扎伤痕之类。彼得·海似乎是个相当筋骨结实的人，只要得了机会，完全有力气招架一番；对付单独一个人，他保准会给对方添够麻烦，也在自己身上留下些痕迹。”
 
 ===Original===
 “More than one man, then?” Sir Clinton suggested.
@@ -3394,10 +3397,10 @@ Sir Clinton’s face betrayed a natural annoyance.
 “This is an ungodly hour to be ringing anyone up in his bed, inspector. It’s barely dawn. However, since you’re here, you may as well come up. My room’s No. 89.”
 
 ===Chinese===
+
 克林顿爵士的脸上不由自主地露出恼火。
 
-“这个钟点把人从床上叫起来，实在不成话，探长。天还没大亮呢。不过，你既然已经来了，不妨就上来一趟。我住89号房。”
-
+“这个钟点把人从床上叫起来，实在不成话，探长。天还没大亮呢。不过，你既然已经来了，不妨就上来一趟。我住 89 号房。”
 
 ===Original===
 He laid down the receiver, got out of bed, and put on his dressing-gown. As he moved across the room and mechanically began to brush his hair, a glance through the window showed him that the rain of the previous night had blown over and the sky was blue. The sun had not yet risen, and a pale full moon was low on the western horizon, A murmur of the incoming tide rose from the beaches; and the white crests of the waves showed faintly in the half-light.
@@ -3517,12 +3520,12 @@ Armadale paused, and looked at Sir Clinton doubtfully.
 “I understand, inspector.” The chief constable answered his unspoken query. “There’s no room for fooling at present. This is a case where we’re up against time. Come along!”
 
 ===Chinese===
-“当时天光太暗，辨认不了东西，还有点云。所以最好的办法，似乎就是让我带来的人在公路上巡逻，不让人下到沙滩上去。其实清晨那个钟点，也不见得会有人在外面走动。爵士，我本想着天没亮透，犯不上那么早把您吵醒；可一看有了动手查勘的机会，我就赶紧上来了。您明白，爵士，潮水正在上涨；潮头一路涨上去，什么印迹都会被冲掉。您要想想看看这些印迹，眼下就是最后的机会，误了这村可就没这店了。所以我不能再耽搁。咱们得把天亮到满潮之间这段工夫用到极致。”
+
+“当时天光太暗，辨认不了东西，还有点云。所以最好的办法，似乎就是让我带来的人在公路上巡逻，不让人下到沙滩上去。其实清晨那个钟点，也不见得会有人在外面走动。爵士，我本想着天没亮透，犯不上那么早把您吵醒；可一看有了动手查勘的机会，我就赶紧上来了。您明白，爵士，潮水正在上涨；潮头一路涨上去，什么印迹都会被冲掉。您要是想看看这些印迹，眼下就是最后的机会，误了这村可就没这店了。所以我不能再耽搁。咱们得把天亮到满潮之间这段工夫用到极致。”
 
 阿玛代尔顿了顿，拿不准地看着克林顿爵士。
 
 “我明白，探长。”郡警察局长回答了他没问出口的疑问。“眼下可没工夫儿戏。这个案子，咱们是在和时间赛跑。走吧！”
-
 
 ===Original===
 As he stood aside to let the inspector leave the room in front of him, Sir Clinton was struck by a fresh idea.
@@ -3532,12 +3535,12 @@ As he stood aside to let the inspector leave the room in front of him, Sir Clint
 Armadale hesitated most obviously before turning to obey.
 
 ===Chinese===
+
 克林顿爵士侧身让探长先出房门，忽然又想起一个新主意。
 
-“顺便把温多弗先生也叫醒，探长。他就在隔壁——90号房。叫他穿好衣服随后跟来。我去把车开出来，这样赶到那儿能省一两分钟。”
+“顺便把温多弗先生也叫醒，探长。他就在隔壁——90 号房。叫他穿好衣服随后跟来。我去把车开出来，这样赶到那儿能省一两分钟。”
 
 阿玛代尔迟疑了好一阵，才转身照办。
-
 
 ===Original===
 “Don’t you see, inspector? All these tracks will be washed out in an hour or two. We’ll be none the worse of having an extra witness to anything we find; and your fishermen pals would never understand what was important and what wasn’t. Mr. Wendover will make a useful witness if we ever need him. Hurry, now!”
@@ -4089,6 +4092,7 @@ Wendover accepted the rectification, and continued.
 “The step’s not a long one either. That looks like a rather small girl with a neat foot, doesn’t it?”
 
 ===Chinese===
+
 “鞋很小，”温多弗不理会这个批评，接着说。
 
 “三号半上下，”阿玛代尔从手头的活计上抬起眼，更正道。“依我看大不过三号半，说不定还要小些。”
@@ -4096,9 +4100,6 @@ Wendover accepted the rectification, and continued.
 温多弗接受了这个修正，继续往下说。
 
 “步子也不大。这么着，瞧着就像个脚丫秀气的小个子姑娘，是不是？”
-
-克林顿爵士点了点头。
-
 
 ===Original===
 Sir Clinton nodded.
@@ -4108,12 +4109,11 @@ Sir Clinton nodded.
 The inspector fished a tape-measure from his pocket; and, with the help of Wendover, Sir Clinton made measurements of various distances.
 
 ===Chinese===
+
+克林顿爵士点了点头。
 “瞧着像。探长，你带卷尺没有？依我看，咱们该把步幅长度记下来。说不定日后有用。这可说不准。”
 
 探长从口袋里掏出卷尺；克林顿爵士在温多弗帮衬下，量了各种距离。
-
-“从一个右脚尖印到下一个，不多不少二十四英寸，”他宣布道。“而且走得很匀。好了，探长，你那儿要是完事了，咱们就去看下一串脚印。就是单独的那一串，多半是被害人的。”
-
 
 ===Original===
 “Just twenty-four inches from one right toe-mark to the next,” he announced. “And it seems a very regular walk. Now if you’re ready, inspector, we’ll go on to the next trail. It’s the single one, so it’s probably the murdered man’s.”
@@ -4123,12 +4123,11 @@ They moved round the rock a little. The inspector’s face lighted up at the sig
 “Rubber soles, sir; and a fairly well-marked set of screws to check anything with. If they do belong to the murdered man, we’ll have no trouble in identifying them.”
 
 ===Chinese===
+
+“从一个右脚尖印到下一个，不多不少二十四英寸，”他宣布道。“而且走得很匀。好了，探长，你那儿要是完事了，咱们就去看下一串脚印。就是单独的那一串，多半是被害人的。”
 他们绕着岩石挪了一段。一看见那串脚印，探长的脸顿时放光了。
 
 “是胶底，爵士；鞋底上还有一圈挺清楚的螺丝钉印，拿去比对什么都有富余。要是它们当真属于被害人，认出它们来不费吹灰之力。”
-
-克林顿爵士表示同意。
-
 
 ===Original===
 Sir Clinton agreed.
@@ -4136,10 +4135,9 @@ Sir Clinton agreed.
 “Don’t bother taking casts of them yet. We may not need them. Let’s go on to the next tracks.”
 
 ===Chinese===
+
+克林顿爵士表示同意。
 “先别忙着翻模。未必用得上。接着看下一串脚印吧。”
-
-他们只得横穿比林福德的印迹，一直走到岩石的那一头，才到了目的地。
-
 
 ===Original===
 They had to cut across Billingford’s trail and walk to the far end of the rock before they reached their objective.
@@ -4151,6 +4149,8 @@ The inspector fell to work on his casting, whilst Sir Clinton took another serie
 “Twenty-six and a half inches,” he reported, after several trials of comparison. “Now, once the inspector’s finished with his impression-taking, we can have a look at the body. We’ve just done the business in time, for the tide’s almost washing the base of the rock now.”
 
 ===Chinese===
+
+他们只得横穿比林福德的印迹，一直走到岩石的那一头，才到了目的地。
 “这是咱们先前注意到的那串脚印的另一头，”温多弗指出。“就是那个穿高尔夫球鞋的女人，从防波堤附近的公路上下来的。”
 
 探长埋头翻模，克林顿爵士则又把脚印显示出的步幅量了一系列数据。
@@ -5139,11 +5139,10 @@ Wendover nodded a gloomy assent to this view.
 He broke off abruptly. Wendover, glancing round, saw that Mme. Laurent-Desrousseaux had come into the room and was moving in the direction of their table. As she came towards them, he compared her, half unconsciously, with Cressida Fleetwood. Both of them would have been conspicuous in any group; but Cressida’s looks were a gift of Nature, whereas Mme. Laurent-Desrousseaux was obviously a more artificial product. Everything about her proclaimed that the utmost care had been spent upon her appearance; and even the reined-in manner of her walk suggested a studied movement in contrast to Cressida’s lithe and natural step. Wendover noted that the wave in her red-brown hair was a permanent one, obviously too well designed to be anything but artificial.
 
 ===Chinese===
-“我给过他机会和盘托出，只要他有一套说得过去的故事，”克林顿爵士指出，语气里带着一丝不耐。“换来的却是一句街头瘪三式的放肆无礼。他显然自以为斗得过我们；可真到了紧要关头，我看——
+
+“我给过他机会和盘托出，只要他有一套说得过去的故事，”克林顿爵士指出，语气里带着一丝不耐。“换来的却是一句街头瘪三式的放肆无礼。他显然自以为斗得过我们；可真到了紧要关头，我看——”
 
 他猛然打住。温多弗环顾一眼，看见洛朗-德鲁索夫人走进了餐厅，正朝他们这桌的方向过来。她走近时，他半是不自觉地把她同克瑞西达·弗利特伍德作了个比较。这两位无论在什么圈子里都会出挑；只是克瑞西达的容貌是天赋的自然，洛朗-德鲁索夫人却一望而知是更人工的制成品。她周身上下处处宣告：这张容颜曾蒙受最精心的栽培；就连她那收着步子的走相，也透着经过研习的做作，与克瑞西达轻盈自然的步态恰成对照。温多弗还留意到，她红棕色头发里的波纹是烫定的型，做得太精致了，除了人工别无来路。
-
-
 
 ===Original===
 “Now, why the deuce does one say ‘foreigner’ as soon as one sees her?” he inquired of himself. “Heaps of English girls wear dresses like that in the morning, though they may not carry them so well. And they have their hair waved, too. And her face isn’t particularly Continental-looking; I’ve seen types like that often enough in this country. It must be the way she moves, or else the way she looks at one.”
@@ -5983,19 +5982,18 @@ He broke off, glanced at Wendover’s stormy countenance, and evidently amended 
 “So that’s your notion of the motive, is it?” Sir Clinton commented. “Well, it’s ingenious, I admit. I didn’t quite see how you were going to work up a case on the strength of a mere accidental bigamy, for nobody would think much about that. But one can’t tell how it might look from the point of view of a mother, of course. Anything’s possible, then. Go ahead.”
 
 ===Chinese===
-“再下一步，斯塔夫利又冒出来了。我想他没有公开露面。那不合他的路数。这些福丁布里奇家的人有的是钱；而就咱们听来的话，把别人的钱挪进自己腰包，斯塔夫利干起来并不手软。
+
+“再下一步，斯塔夫利又冒出来了。我想他没有公开露面。那不合他的路数。这些福丁布里奇家的人有的是钱；而就咱们听来的话，把别人的钱挪进自己腰包，斯塔夫利干起来并不手软。”
 
 “到目前为止，还没有站不住脚的地方，”克林顿爵士给他打气。“往下讲。”
 
-“很好，”探长接着说。“他给她写了封信，明摆着是要拿这个拧她的螺丝，约她悄悄见上一面。她想必挨了当头一棒。她同小弗利特伍德同居，至今将近一年。很可能她——
+“很好，”探长接着说。“他给她写了封信，明摆着是要拿这个拧她的螺丝，约她悄悄见上一面。她想必挨了当头一棒。她同小弗利特伍德同居，至今将近一年。很可能她——”
 
 他收住话头，瞥了一眼温多弗风云变色的脸，显然把原先那句话修正了一番：
 
 “我是说，这件事一旦败露，可能挨砸的不止小弗利特伍德和她两个。”
 
 “这就是您对动机的设想喽？”克林顿爵士评道。“好吧，我承认够巧。我原先还真想不出，您单凭一场阴差阳错的重婚，怎么把案子立得起来——这种事没谁会太当回事。不过，从一个做母亲的眼里看出去是副什么光景，谁说得准呢。到了那步田地，什么事都可能。往下讲。”
-
-
 
 ===Original===
 “She writes him a letter making an appointment at an out-of-the-way place﻿—Neptune’s Seat﻿—at a time when it’s sure to be quiet﻿—11 p.m. That was the note we found on the body. Secrecy’s written all over it, as any jury would see.”
@@ -6235,11 +6233,10 @@ Wendover felt the ground cut away from under his feet. He could think of nothing
 “I got the chambermaid to lift these while she was tidying up Fleetwood’s room this morning. Put your finger on the soles: they’re still quite damp. Naturally; for you know how water oozes from sand if you stand long on the one spot. What’s more, if you look at the place between the soles and the uppers﻿—at the join﻿—you’ll see some grains of sand sticking. That’s good enough for me. Fleetwood was the man behind the groyne. Now you won’t persuade me that Fleetwood was off last night helping anyone except his wife﻿—any woman, I mean﻿—in that affair at the rock.”
 
 ===Chinese===
+
 温多弗只觉脚下的地面叫人抽走了。探长摆出的这一项项，他再也想不出一句还嘴的话。可即便到这地步，阿玛代尔似乎还有存货。他把刀放回包里，又扒拉了一遍，取出一双浅口便鞋（pumps），摆到桌上。
 
-“这是今早打扫弗利特伍德房间时，我请那位客房女佣顺手提拎下来的。您把手指按在鞋底上：还潮着呢。这不奇怪；您知道，人要是在沙滩上一处站得久了，水会从沙里渗出来。更有甚者，您看鞋底与鞋帮相接的地方——那道接缝——还粘着几粒沙子。这在我这儿就尽够了。防波堤背后那个人，就是弗利特伍德。这一来，您总不能叫我相信，昨夜弗利特伍德出去照应的，不是他太太——我是说，不是哪个女人——插手了岩石那桩事吧。”
-
-
+“这是今早打扫弗利特伍德房间时，我请那位客房女佣顺手提拎下来的。您把手指按在鞋底上：还潮着呢。这不奇怪；您知道，人要是在沙滩上一处站得久了，水会从沙里渗出来。更有甚者，您看鞋底与鞋帮相接的地方——那道接缝——还粘着几粒沙子。这在我这儿就尽够了。防波堤背后那个人，就是弗利特伍德。这一来，您总不能叫我相信，昨夜弗利特伍德出去帮忙的，除了他太太之外还能是别的什么人——我是说，还能是别的什么女人——干了岩石那桩事。”
 
 ===Original===
 Wendover scrutinised the pumps minutely and had to admit that the inspector’s statements were correct. Armadale watched him scornfully and then concluded his exposition.
@@ -6307,11 +6304,10 @@ Sir Clinton seemed undecided for a moment.
 “I mean we’ll have to eliminate other possibilities. Billingford is one. I hope to throw some light on that point tonight, inspector, about midnight. And that reminds me, you might get the light ready to throw﻿—a couple of good flash-lamps will be enough, I think. Bring them along here about 11:30 p.m. and ask for me. Then there’s the dame with the neat shoe. She’s a loose end in the tangle.﻿ ﻿…”
 
 ===Chinese===
+
 “您是指，爵士？”
 
-“我是说，咱们必须把其他的可能性一一排除。比林福德就是一个。这一点，我指望今晚能照出些光亮，探长，午夜前后。哦，这倒提醒我了，您不妨把照亮的家伙备好——我想，两盏好手电就尽够了。晚上 11:30 过后，带到这里来找我。再有，便是那位穿秀气小鞋的太太。她是这团乱麻里散着的一根线头。……
-
-
+“我是说，咱们必须把其他的可能性一一排除。比林福德就是一个。这一点，我指望今晚能照出些光亮，探长，午夜前后。哦，这倒提醒我了，您不妨把照亮的家伙备好——我想，两盏好手电就尽够了。晚上 11:30 左右，带到这里来找我。再有，便是那位穿秀气小鞋的太太。她是这团乱麻里散着的一根线头。……”
 
 ===Original===
 “I’ve been looking into that, sir.”
@@ -6461,13 +6457,12 @@ He halted for a moment; then, seeming to feel that he had put the matter in an u
 “He was a thoroughly bad lot, you understand? I caught him once trying to forge my name to a cheque for a good round figure.”
 
 ===Chinese===
-“我把知道的关于这家伙的事全告诉你们，毫不费难，”他爽快地答道。“他那过去的实情，您得往别处打听；不过就我而言，我是在这儿认识他的。我侄子德里克带他回福克斯希尔，同我们一起度假。那是1916年的事。1917年春天，他挂了轻伤；养伤期间，我们又请他来住了些日子。1917年4月，他娶了我侄女。这桩婚事并不美满——恰恰相反。这家伙是个头一等下作的恶棍。1917年9月，我们私下里听说他上了军事当局的黑名单；我私下的印象——仅仅是印象，因为我实在不知底细——我私下的印象是，他很有尝一尝行刑队（firing-party）滋味的危险。我听到的传闻是，上头给了他一个机会，让他在战场上将功赎罪。当时一场大规模攻势正在筹备，他便随其他人一道被派了上去。那便是我们听到他的最后消息。攻势过后，他被列为失踪；又过了一阵，陆军部（War Office）把他的一些遗物退还给我侄女。看来是有人找到一具尸体，身上带着他的身份牌（identity disc）。我们自然如释重负。
+
+“我把知道的关于这家伙的事全告诉你们，毫不费难，”他爽快地答道。“他那过去的实情，您得往别处打听；不过就我而言，我是在这儿认识他的。我侄子德里克带他回福克斯希尔，同我们一起度假。那是1916年的事。1917年春天，他挂了轻伤；养伤期间，我们又请他来住了些日子。1917年4月，他娶了我侄女。这桩婚事并不美满——恰恰相反。这家伙是个头一等下作的恶棍。1917年9月，我们私下里听说他上了军事当局的黑名单；我私下的印象——仅仅是印象，因为我实在不知底细——我私下的印象是，他很有尝一尝行刑队（firing-party）滋味的危险。我听到的传闻是，上头给了他一个机会，让他在战场上将功赎罪。当时一场大规模攻势正在筹备，他便随其他人一道被派了上去。那便是我们听到他的最后消息。攻势过后，他被列为失踪；又过了一阵，陆军部（War Office）把他的一些遗物退还给我侄女。看来是有人找到一具尸体，身上带着他的身份牌（identity disc）。我们自然如释重负。”
 
 他停顿了片刻；随后，似乎自觉方才的话说得未免冷漠无情，又补充道：
 
 “他是个彻头彻尾的坏种，明白吗？我有回逮住他，他正想在一张数目可观的支票上伪造我的签名。”
-
-
 
 ===Original===
 Sir Clinton nodded his thanks for the information.
@@ -7099,7 +7094,7 @@ Sir Clinton turned and made a gesture towards the little crowd of inquisitive vi
 
 ===Chinese===
 
-“乡绅，我听到些风言风语，说林登金沙的舆论嫌警察当猎犬的这一行当得不够卖力。民间看法似乎分成两派：一派说我们纯属窝囊废，一派说我们不过是偷懒。他们想看到当真有人在着手查清这些疑案。喏，如今他们有的聊了，你瞧。这总归是笔进项。只要他们能站在那儿张着嘴盯着下边挖土，就不会在咱们真正要办的事上过多地缠磨咱们。
+“乡绅，我听到些风言风语，说林登金沙的舆论嫌警察当猎犬的这一行当得不够卖力。民间看法似乎分成两派：一派说我们纯属窝囊废，一派说我们不过是偷懒。他们想看到当真有人在着手查清这些疑案。喏，如今他们有的聊了，你瞧。这总归是笔进项。只要他们能站在那儿张着嘴盯着下边挖土，就不会在咱们真正要办的事上过多地缠磨咱们。”
 
 ===Original===
 
@@ -7891,7 +7886,7 @@ Wendover flamed up at the inspector’s insinuation.
 
 ===Chinese===
 
-“那也见得，”探长答道，显然被温多弗那副怠慢的口气刺恼了。“往后呢？她熄了车灯；下了车；沿着大路缀上卡吉尔，一路仍把他错当别人。她蹑手蹑脚摸到他背后，动手开枪，却因光线昏暗失了手。跟着卡吉尔高声呼救，她明白自己认错了人。于是她抽身折回自己的车；打开车灯、按响喇叭；然后装出一副本来就在正常上坡的架势，仿佛纯属偶然才在那个时辰赶到。这有什么不可能？”
+“那也未见得，”探长答道，显然被温多弗那副怠慢的口气刺恼了。“往后呢？她熄了车灯；下了车；沿着大路缀上卡吉尔，一路仍把他错当别人。她蹑手蹑脚摸到他背后，动手开枪，却因光线昏暗失了手。跟着卡吉尔高声呼救，她明白自己认错了人。于是她抽身折回自己的车；打开车灯、按响喇叭；然后装出一副本来就在正常上坡的架势，仿佛纯属偶然才在那个时辰赶到。这有什么不可能？”
 
 ===Original===
 
@@ -8997,7 +8992,7 @@ At the hotel, Sir Clinton was met by a message from Cargill asking him to go up 
 
 ===Chinese===
 
-回到旅馆，有人捎来卡吉尔的口信，请克林顿爵士上他房间去。温多弗跟着一道去了。两人先问候了他的伤势，卡吉尔转述了医生的好评，叫他们放宽了心；随后，这位澳大利亚人便一头扎进了他要想郡警察局长禀报的事情里去。
+回到旅馆，有人捎来卡吉尔的口信，请克林顿爵士上他房间去。温多弗跟着一道去了。两人先问候了他的伤势，卡吉尔转述了医生的好评，叫他们放宽了心；随后，这位澳大利亚人便一头扎进了他要向郡警察局长禀报的事情里去。
 
 ===Original===
 
@@ -10312,7 +10307,7 @@ Wendover seemed untouched by the warmth of this tribute.
 
 ===Chinese===
 
-“‌‘心怀真理的人，永远不必担心舌端缺少说服力’——罗斯金（Ruskin），”克林顿爵士引诵道，一副宣读道德格言集的做派。“乡绅，经你这么一讲，事情在我眼里已如水晶般透亮，只除了一两个鸡毛蒜皮的小节。它们是：第一，那位极其敦实、毫无想象力的保罗·福丁布里奇先生，何以同他那些——想必是——成年的玩伴嬉闹起来？第二，嬉闹过后他何以不回家？第三，他如今人在何处？或者，容我提纲挈领地问一句：这一切究竟是怎么回事？乍看简直近乎反常，你知道，不过我料想咱们慢慢会见惯的。”
+“‘心怀真理的人，永远不必担心舌端缺少说服力’——罗斯金（Ruskin），”克林顿爵士引诵道，一副宣读道德格言集的做派。“乡绅，经你这么一讲，事情在我眼里已如水晶般透亮，只除了一两个鸡毛蒜皮的小节。它们是：第一，那位极其敦实、毫无想象力的保罗·福丁布里奇先生，何以同他那些——想必是——成年的玩伴嬉闹起来？第二，嬉闹过后他何以不回家？第三，他如今人在何处？或者，容我提纲挈领地问一句：这一切究竟是怎么回事？乍看简直近乎反常，你知道，不过我料想咱们慢慢会见惯的。”
 
 ===Original===
 
@@ -10720,7 +10715,7 @@ Sir Clinton ignored this view of the case, and turned to Wendover.
 
 ===Chinese===
 
-“这里头还不止这些，爵士，”探长插进来。“他要是把自己弄进了古怪街，那么等到风声眼看过紧、快要兜不住的时候，能就此消失一趟可就趁手了。没准这整件事”——他转身朝那些神秘的脚印一挥手——“不过是掩护他脱身的一招障眼法。没准他就是留下这点东西让咱们挠头，他自己却已经躲进掩蔽里去了，爵士。”
+“这里头还不止这些，爵士，”探长插进来。“他要是把自己弄进了窘境，那么等到风声眼看过紧、快要兜不住的时候，能就此消失一趟可就趁手了。没准这整件事”——他转身朝那些神秘的脚印一挥手——“不过是掩护他脱身的一招障眼法。没准他就是留下这点东西让咱们挠头，他自己却已经躲进掩蔽里去了，爵士。”
 
 ===Original===
 
@@ -12652,7 +12647,7 @@ Stanley Fleetwood pointed to the mantelpiece; and the chief constable searched a
 
 ===Chinese===
 
-“哼！这玩意儿上没有日期。只写着：‘今晚到喷水洞见我，时间是’”——他顿了顿，仔细端详那封信——“‘晚9点。独自来。’写的是晚9点，对不对？”
+“哼！这玩意儿上没有日期。只写着：‘今晚到喷水洞见我，时间是’”——他顿了顿，仔细端详那封信——“‘晚 9 点。独自来。’写的是晚 9 点，对不对？”
 
 ===Original===
 
@@ -12668,7 +12663,7 @@ He passed the letter to the inspector.
 
 ===Chinese===
 
-“好像是晚9点，”阿玛代尔印证道，“不过有点洇墨。这是福丁布里奇先生的笔迹，我猜？”他转向斯坦利·弗利特伍德补了一句。
+“好像是晚 9 点，”阿玛代尔印证道，“不过有点洇墨。这是福丁布里奇先生的笔迹，我猜？”他转向斯坦利·弗利特伍德补了一句。
 
 ===Original===
 
@@ -12823,7 +12818,7 @@ She had a very fair idea of the rumours which had been running through the hotel
 
 ===Chinese===
 
-旅馆里流传的种种谣言，她心里相当有数，实在不愿把自己同叔父会面的事张扬出去。便条末尾那句「一个人来」，分明暗示他希望这次会面保密。她也十分清楚，有个便衣警员被派来盯她的梢；穿过门厅时她见过他一两回，他对自己行动的那份关注，她一望便知。除非能设法甩掉他，否则他会一路跟她到喷水洞去。这时她想到了女子高尔夫更衣室——那里有一扇便门直通旅馆外面——一条脱身之计随即涌上心头。她乘电梯下楼，大大方方从盯梢人跟前走过，拐进过道进了更衣室。然后，她拿起帽子、外套和高尔夫球鞋，从侧门溜出去，匆匆沿一条小径走到一处地方，换下拖鞋，穿上出门的鞋。
+旅馆里流传的种种谣言，她心里相当有数，实在不愿把自己同叔父会面的事张扬出去。便条末尾那句“一个人来”，分明暗示他希望这次会面保密。她也十分清楚，有个便衣警员被派来盯她的梢；穿过门厅时她见过他一两回，他对自己行动的那份关注，她一望便知。除非能设法甩掉他，否则他会一路跟她到喷水洞去。这时她想到了女子高尔夫更衣室——那里有一扇便门直通旅馆外面——一条脱身之计随即涌上心头。她乘电梯下楼，大大方方从盯梢人跟前走过，拐进过道进了更衣室。然后，她拿起帽子、外套和高尔夫球鞋，从侧门溜出去，匆匆沿一条小径走到一处地方，换下便鞋，穿上出门的鞋。
 
 ===Original===
 
@@ -12847,7 +12842,7 @@ Leaving the slippers to be picked up on her way back, she crossed the hotel gard
 
 ===Chinese===
 
-「是您吗，叔父？」她问。
+“是您吗，叔父？”她问。
 
 ===Original===
 
@@ -12871,7 +12866,7 @@ As soon as she spoke she was aware of someone who had risen behind her from an a
 
 ===Chinese===
 
-「别把她活活闷死了，你这蠢货！」她听见新来的袭击者这么说，可他的声音听着发虚；不消一分钟，她便失去了知觉。
+“别把她活活闷死了，你这蠢货！”她听见新来的袭击者这么说，可他的声音听着发虚；不消一分钟，她便失去了知觉。
 
 ===Original===
 
@@ -12919,7 +12914,7 @@ For a while she lay, feeling sick and dizzy and unable to think clearly; but gra
 
 ===Chinese===
 
-「回过神儿来了吧，小姐？可真够您缓的。还是打起精神来的好。」
+“回过神儿来了吧，小姐？可真够您缓的。还是打起精神来的好。”
 
 ===Original===
 
@@ -12931,7 +12926,7 @@ Even in her bemused condition she recognised something in the tone of his voice 
 
 ===Chinese===
 
-纵然神志恍惚，她还是听出了他话音里的某种东西——那分明不怀善意。她一动不动地躺着，竭力找回平日的自己。艾尔德冷冷地看着她，兴味索然，也不去搅扰她。终于，麻醉药的烟气仿佛从她脑中散尽了。
+纵然神志恍惚，她还是听出了他话音里的某种东西——那分明不怀善意。她一动不动地躺着，竭力找回平日的自己。艾尔德冷冷地看着她，带着一种冷酷的兴味，也不去搅扰她。终于，麻醉药的烟气仿佛从她脑中散尽了。
 
 ===Original===
 
@@ -12943,7 +12938,7 @@ Even in her bemused condition she recognised something in the tone of his voice 
 
 ===Chinese===
 
-「觉着恶心吧，小姐？」艾尔德冷冷地问道，「我估摸着，是那氯仿闹的。过一小会儿您就没事了。」
+“觉着恶心吧，小姐？”艾尔德冷冷地问道，“我估摸着，是那氯仿闹的。过一小会儿您就没事了。”
 
 ===Original===
 
@@ -12979,7 +12974,7 @@ Aird saw her glance, and interpreted it aloud.
 
 ===Chinese===
 
-「在找您叔父吧，小姐，我猜是？」
+“在找您叔父吧，小姐，我猜是？”
 
 ===Original===
 
@@ -13003,7 +12998,7 @@ His mean little eyes seemed to twinkle at some obscure joke.
 
 ===Chinese===
 
-「他没法照原先约好的来见您了，小姐。他让意外的事儿给绊住了。是不是呀，伙计们？保罗·福丁布里奇先生让意外的事儿给绊住了，来不了，见不着他的亲侄女啦？」
+“他没法照原先约好的来见您了，小姐。他让意外的事儿给绊住了。是不是呀，伙计们？保罗·福丁布里奇先生让意外的事儿给绊住了，来不了，见不着他的亲侄女啦？”
 
 ===Original===
 
@@ -13027,7 +13022,7 @@ The joke, whatever it was, seemed to be shared by the other two, for they laughe
 
 ===Chinese===
 
-「您这张脸可真藏不住事儿，小姐——向来的。嗐，您这个人，我心里跟明镜似的。您正绞着您那漂亮的脑瓜子，琢磨自己是怎么到这儿来的，是不是？揣摩姑娘家的心思，包在西蒙·艾尔德身上准没错。漂亮姑娘在我眼里，就跟印出来的白纸黑字一样明白——从来如此。不过我看，我把您吊在半空中干着急了，这可不礼貌。我这就告诉您。我们在上头海岬那儿发现的您，喷水洞旁边，喝得烂醉，人事不省。那可是桩危险的事儿呀，小姐。我怎么也想不通，您怎么会干出这种事来。天哪！醉成那副模样，保不齐会出什么乱子呢——光想一想都叫人害怕！不过您算是落进好人手里了，小姐。我们扶起您来，抬上我们的汽车——那车正好就在近旁；然后一路把您接到这儿，小心在意，就跟您是金子打的人似的。不惜血本哪，我向您保证。」
+“您这张脸可真藏不住事儿，小姐——向来的。嗐，您这个人，我心里跟明镜似的。您正绞着您那漂亮的脑瓜子，琢磨自己是怎么到这儿来的，是不是？揣摩姑娘家的心思，包在西蒙·艾尔德身上准没错。漂亮姑娘在我眼里，就跟印出来的白纸黑字一样明白——从来如此。不过我看，我把您吊在半空中干着急了，这可不礼貌。我这就告诉您。我们在上头海岬那儿发现的您，喷水洞旁边，喝得烂醉，人事不省。那可是桩危险的事儿呀，小姐。我怎么也想不通，您怎么会干出这种事来。天哪！醉成那副模样，保不齐会出什么乱子呢——光想一想都叫人害怕！不过您算是落进好人手里了，小姐。我们扶起您来，抬上我们的汽车——那车正好就在近旁；然后一路把您接到这儿，小心在意，就跟您是金子打的人似的。不惜血本哪，我向您保证。”
 
 ===Original===
 
@@ -13051,7 +13046,7 @@ Through the numbness engendered by the anaesthetic, fear had been growing in Cre
 
 ===Chinese===
 
-「能沾上点儿心理——那玩意儿叫什么来着——学的边儿，可是天大的本事，小姐。您心里在转什么念头，我分毫不差全能说中。」他接着道，「您这会儿正琢磨自己在什么地方吧。我很乐意给您指点明白。您是交了头等的鸿运，被人送到了艾尔德公司（Aird & Co.）的总部——一家纯粹行善的辛迪加，成立的宗旨再好不过：整饬风化，搭救女继承人脱离野男人的魔爪，教导她们往后过圣洁的日子。您这桩案子是上门的头一桩，我们可以倾注全力、专办专管。我们一定会的！」
+“能沾上点儿心理——那玩意儿叫什么来着——学的边儿，可是天大的本事，小姐。您心里在转什么念头，我分毫不差全能说中。”他接着道，“您这会儿正琢磨自己在什么地方吧。我很乐意给您指点明白。您是交了头等的鸿运，被人送到了艾尔德公司（Aird & Co.）的总部——一家纯粹行善的辛迪加，成立的宗旨再好不过：整饬风化，搭救女继承人脱离野男人的魔爪，教导她们往后过圣洁的日子。您这桩案子是上门的头一桩，我们可以倾注全力、专办专管。我们一定会的！”
 
 ===Original===
 
@@ -13075,7 +13070,7 @@ He sniggered, apparently much amused by his own conceit. Cressida felt the menac
 
 ===Chinese===
 
-「啊！」他继续说，「您心里发慌了吧，小姐？在我这样训练有素的读心人眼里，这明摆着，就跟旗杆戳在那儿一样清楚。您这是心乱如麻呢。也难怪，小姐。您跟那位年轻的弗利特伍德先生姘居了将有一年，而您那位正经丈夫一直活得好好的，还天天在旁边伤心。不像话！真真是伤风败俗！不过别怕，小姐。我说过的，您算落进好人手里了。艾尔德公司，婚事方面的行家里手，这就接手您的案子，包管把您调理回清清白白的正经女人。」
+“啊！”他继续说，“您心里发慌了吧，小姐？在我这样训练有素的读心人眼里，这明摆着，就跟旗杆戳在那儿一样清楚。您这是心乱如麻呢。也难怪，小姐。您跟那位年轻的弗利特伍德先生姘居了将有一年，而您那位正经丈夫一直活得好好的，还天天在旁边伤心。不像话！真真是伤风败俗！不过别怕，小姐。我说过的，您算落进好人手里了。艾尔德公司，婚事方面的行家里手，这就接手您的案子，包管把您调理回清清白白的正经女人。”
 
 ===Original===
 
@@ -13099,7 +13094,7 @@ Behind his jovality, Cressida could feel some dreadful menace. She turned her fa
 
 ===Chinese===
 
-「够了，艾尔德。」一个她从未听过的新声音说道，「事情由我来讲。你的话太多了。」
+“够了，艾尔德。”一个她从未听过的新声音说道，“事情由我来讲。你的话太多了。”
 
 ===Original===
 
@@ -13123,7 +13118,7 @@ The man who had his back turned to her came across to the bed and took the candl
 
 ===Chinese===
 
-「容我自我介绍一下。」那具残骸说道，「您未来的丈夫，兼您的堂兄：德里克·福丁布里奇。认不出我了？唔，自打咱们上次道别，我这模样想必是变了几分。」
+“容我自我介绍一下。”那具残骸说道，“您未来的丈夫，兼您的堂兄：德里克·福丁布里奇。认不出我了？唔，自打咱们上次道别，我这模样想必是变了几分。”
 
 ===Original===
 
@@ -13147,7 +13142,7 @@ He let the candlelight play across his shattered face for some moments, so that 
 
 ===Chinese===
 
-「日子久了，您就习惯了。」他只评点了这么一句。「眼下情况是这样。咱们那位叔叔存心不让我拿到我的钱。我若为此去打官司，大半现款都得填进讼费里去。他倒不心疼，心疼的是我。而您是继承序列里的下一位；我若出局，家产就落到您头上。您要是嫁了我，您的便是我的——这一节自有我来张罗。明白这里头的意思吗？您嫁我，我放弃主张；咱们俩合力，把钱抓到手。叔叔不会反对的，这个我担保；亲爱的杰伊姑妈更要喜出望外。」
+“日子久了，您就习惯了。”他只评点了这么一句。“眼下情况是这样。咱们那位叔叔存心不让我拿到我的钱。我若为此去打官司，大半现款都得填进讼费里去。他倒不心疼，心疼的是我。而您是继承序列里的下一位；我若出局，家产就落到您头上。您要是嫁了我，您的便是我的——这一节自有我来张罗。明白这里头的意思吗？您嫁我，我放弃主张；咱们俩合力，把钱抓到手。叔叔不会反对的，这个我担保；亲爱的杰伊姑妈更要喜出望外。”
 
 ===Original===
 
@@ -13171,7 +13166,7 @@ He paused and examined the expression of loathing on Cressida’s face.
 
 ===Chinese===
 
-「我不愿把事情做绝，」他冷冷地说，「可你怎么也得照吩咐的办。这一点休要弄错。」
+“我不愿把事情做绝，”他冷冷地说，“可你怎么也得照吩咐的办。这一点休要弄错。”
 
 ===Original===
 
@@ -13195,7 +13190,7 @@ He drew back slightly, allowing Aird to come nearer.
 
 ===Chinese===
 
-「艾尔德会把堵嘴的东西取出来，让您说话；可他的手会一直掐在您喉咙上，您只要敢试着喊一声，立时叫您结结实实领教领教被掐脖子的滋味。明白吗？」
+“艾尔德会把堵嘴的东西取出来，让您说话；可他的手会一直掐在您喉咙上，您只要敢试着喊一声，立时叫您结结实实领教领教被掐脖子的滋味。明白吗？”
 
 ===Original===
 
@@ -13243,7 +13238,7 @@ The pressure of the gag had hurt her mouth, and she had some difficulty in frami
 
 ===Chinese===
 
-「我由不得自己。可你不是我堂哥德里克。」
+“我由不得自己。可你不是我堂哥德里克。”
 
 ===Original===
 
@@ -13267,7 +13262,7 @@ The faceless creature laughed.
 
 ===Chinese===
 
-「这求爱可真够快的！」他讥笑道，「不过照艾尔德的说法，用不着当什么心理——那叫什么来着——学家，也看得出您肚里打的什么主意。」
+“这求爱可真够快的！”他讥笑道，“不过照艾尔德的说法，用不着当什么心理——那叫什么来着——学家，也看得出您肚里打的什么主意。”
 
 ===Original===
 
@@ -13291,7 +13286,7 @@ His voice became tinged with a menace beside which Aird’s seemed childish.
 
 ===Chinese===
 
-「你以为眼下只消说一声『是』；等到临场，再倒戈反水，把这出戏拆穿？我们可不是那样的傻瓜。我手里有一根线，要拴到你的腿上。到时候它自会牵着你跑回我身边来，叫你一句多话也说不出。」
+“你以为眼下只消说一声‘是’；等到临场，再倒戈反水，把这出戏拆穿？我们可不是那样的傻瓜。我手里有一根线，要拴到你的腿上。到时候它自会牵着你跑回我身边来，叫你一句多话也说不出。”
 
 ===Original===
 
@@ -13315,7 +13310,7 @@ He paused for a moment, as though expecting her to speak; but, as she said nothi
 
 ===Chinese===
 
-「你以为我们至多把你交给那边那个艾尔德发落，或是三个人把你分了。你尽管把心放宽。不会是那样。」
+“你以为我们至多把你交给那边那个艾尔德发落，或是三个人把你分了。你尽管把心放宽。不会是那样。”
 
 ===Original===
 
@@ -13339,7 +13334,7 @@ The wave of relief which passed over Cressida at this hint was followed by a chi
 
 ===Chinese===
 
-「听说过狂犬病（hydrophobia）没有？对它知道得多吗？不知道？那好，我讲给你听。你被疯狗咬了。起初只觉得疲乏、烦躁；自然，难免有点儿提心吊胆。再过一两天，事情就有点眉目了。你咽不下东西，渴得死去活来。接着，据说一想到喝水就痉挛发作；你会陷入一种恶魔般的恐惧——书上说，那是难以言表的恐怖。再往后便是抽风——口吐白沫，还有诸般妙事。当然啦，倘若剂量给得足，你最后就在无尽的苦痛里一命呜呼。像你这样漂亮的姑娘若遭上这份罪，我可见不得。好材料白白糟蹋，多可惜。」
+“听说过狂犬病（hydrophobia）没有？对它知道得多吗？不知道？那好，我讲给你听。你被疯狗咬了。起初只觉得疲乏、烦躁；自然，难免有点儿提心吊胆。再过一两天，事情就有点眉目了。你咽不下东西，渴得死去活来。接着，据说一想到喝水就痉挛发作；你会陷入一种恶魔般的恐惧——书上说，那是难以言表的恐怖。再往后便是抽风——口吐白沫，还有诸般妙事。当然啦，倘若剂量给得足，你最后就在无尽的苦痛里一命呜呼。像你这样漂亮的姑娘若遭上这份罪，我可见不得。好材料白白糟蹋，多可惜。”
 
 ===Original===
 
@@ -13363,7 +13358,7 @@ He paused deliberately, letting this picture sink into her mind, and scanning he
 
 ===Chinese===
 
-「这儿当然没有疯狗；可法国有。我有位法国的医学界朋友，好心地供了我一些从一条疯狗身上取出的制剂。」
+“这儿当然没有疯狗；可法国有。我有位法国的医学界朋友，好心地供了我一些从一条疯狗身上取出的制剂。”
 
 ===Original===
 
@@ -13387,7 +13382,7 @@ Again he paused, to let anticipation do its work.
 
 ===Chinese===
 
-「这制剂——管它是什么——一旦注进了你的身体，就只剩一条活路。若干天之内，你必须进一所巴斯德研究所（Pasteur Institute），把自己交给那里治疗。别的法子一概无用。若是过了时限，连巴斯德研究所也救不了你。你就只有一路恶化下去：口吐白沫，喉头抽紧，然后相当不堪地死去。」
+“这制剂——管它是什么——一旦注进了你的身体，就只剩一条活路。若干天之内，你必须进一所巴斯德研究所（Pasteur Institute），把自己交给那里治疗。别的法子一概无用。若是过了时限，连巴斯德研究所也救不了你。你就只有一路恶化下去：口吐白沫，喉头抽紧，然后相当不堪地死去。”
 
 ===Original===
 
@@ -13411,7 +13406,7 @@ He looked down at Cressida’s face, with its eyes dark with horror; and somethi
 
 ===Chinese===
 
-「我那位法国医学界的朋友，把毒药和解药一并供了我——解药嘛，至少够头一剂用的。你听出苗头了没有？或许我说得再明白些好。喏，这是一支皮下注射器（hypodermic syringe）。」
+“我那位法国医学界的朋友，把毒药和解药一并供了我——解药嘛，至少够头一剂用的。你听出苗头了没有？或许我说得再明白些好。喏，这是一支皮下注射器（hypodermic syringe）。”
 
 ===Original===
 
@@ -13435,7 +13430,7 @@ He produced a little nickel case from his pocket, and drew from it a tiny glass 
 
 ===Chinese===
 
-「我要用它抽上些疯狗制剂，注射进你的手臂。这一针下去，你唯一的生机，就是在期限内得到巴斯德研究所的治疗，要么就指望我在期限届满之前，给你服下头一剂解药。期限一过而无治疗，神仙也救不了你。我自己也无能为力，哪怕解药在手。你只好把我方才讲的那些阶段一样样走完，然后死掉。」
+“我要用它抽上些疯狗制剂，注射进你的手臂。这一针下去，你唯一的生机，就是在期限内得到巴斯德研究所的治疗，要么就指望我在期限届满之前，给你服下头一剂解药。期限一过而无治疗，神仙也救不了你。我自己也无能为力，哪怕解药在手。你只好把我方才讲的那些阶段一样样走完，然后死掉。”
 
 ===Original===
 
@@ -13459,7 +13454,7 @@ He fingered the tiny syringe thoughtfully.
 
 ===Chinese===
 
-「现在你可看出我这计划的巧妙了？我这就把这东西注射进你的血管。然后我们把你就近看押到安全期限的最后一刻。然后你随我去，凭特颁执照（special license）成亲。到那时，再去研究所已来不及；除了我手里那剂解药，你再无半点生机。而不等我们顺顺当当、不出岔子地成了婚，你别想从我手里拿到它。到时候你会当众起立，说一声『我愿意』，一声不吭、毫无异议，因为那是你逃脱抽搐痉挛等等劫难的唯一机会。巧妙吧，嗯？要不要我再讲一遍，怕你有哪一点没听仔细？一点儿也不费事，我向你保证。」
+“现在你可看出我这计划的巧妙了？我这就把这东西注射进你的血管。然后我们把你就近看押到安全期限的最后一刻。然后你随我去，凭特颁执照（special license）成亲。到那时，再去研究所已来不及；除了我手里那剂解药，你再无半点生机。而不等我们顺顺当当、不出岔子地成了婚，你别想从我手里拿到它。到时候你会当众起立，说一声‘我愿意’，一声不吭、毫无异议，因为那是你逃脱抽搐痉挛等等劫难的唯一机会。巧妙吧，嗯？要不要我再讲一遍，怕你有哪一点没听仔细？一点儿也不费事，我向你保证。”
 
 ===Original===
 
@@ -13483,7 +13478,7 @@ Cressida glanced from face to face in the hope of seeing some signs of relenting
 
 ===Chinese===
 
-「放明白些吧，小姐，」艾尔德说，一副哄劝任性孩子的做派，「像您这么标致的姑娘，总不愿让人瞧见自己口吐白沫、满地乱跑去咬人吧。那多不好看。」
+“放明白些吧，小姐，”艾尔德说，一副哄劝任性孩子的做派，“像您这么标致的姑娘，总不愿让人瞧见自己口吐白沫、满地乱跑去咬人吧。那多不好看。”
 
 ===Original===
 
@@ -13507,7 +13502,7 @@ His unctuous tone brought up all Cressida’s reserves of strength.
 
 ===Chinese===
 
-「你决不敢的。」她喘着气说。
+“你决不敢的。”她喘着气说。
 
 ===Original===
 
@@ -13519,7 +13514,7 @@ His unctuous tone brought up all Cressida’s reserves of strength.
 
 ===Chinese===
 
-「你这么想？」那没了脸的人淡漠地问。「好吧，一两分钟内你就见分晓。」
+“你这么想？”那没了脸的人淡漠地问。“好吧，一两分钟内你就见分晓。”
 
 ===Original===
 
@@ -13543,7 +13538,7 @@ He rose with the hypodermic syringe in his hand and went out of the room. She co
 
 ===Chinese===
 
-「哦，别这样！求你，求你别这样！别的都行，只别这样！求你了！」
+“哦，别这样！求你，求你别这样！别的都行，只别这样！求你了！”
 
 ===Original===
 
@@ -13567,7 +13562,7 @@ For the first time she realised that this hideous scheme was seriously meant; an
 
 ===Chinese===
 
-「哦，别！」
+“哦，别！”
 
 ===Original===
 
@@ -13615,7 +13610,7 @@ Then, just as she wavered on the edge of fainting from the nervous strain she ha
 
 ===Chinese===
 
-「举起手来！」
+“举起手来！”
 
 ===Original===
 
@@ -13639,7 +13634,7 @@ Sir Clinton, pistol in hand, was stooping over the third man, who lay groaning o
 
 ===Chinese===
 
-克林顿爵士手握左轮，正俯身对着躺在地上呻吟的第三个人。敞开的窗口，她看见温多弗正翻进屋来；他跳下地时，阿玛代尔探长也从敞开的房门冲了进来。救兵来得终究迟了一步；她一意识到这一点，撑持的气力顿告瓦解，人便晕了过去。
+克林顿爵士手握手枪，正俯身对着躺在地上呻吟的第三个人。敞开的窗口，她看见温多弗正翻进屋来；他跳下地时，阿玛代尔探长也从敞开的房门冲了进来。救兵来得终究迟了一步；她一意识到这一点，撑持的气力顿告瓦解，人便晕了过去。
 
 ===Original===
 
@@ -13663,7 +13658,7 @@ Sir Clinton made a gesture to Wendover, putting him in charge of the unconscious
 
 ===Chinese===
 
-「我那一枪，大概是把你的肩膀打碎了，比林福德。」他评点道。「我的伙计，如今枪也给你下了，你倒安稳了。就在原地待着，等我的警员来提你。温多弗先生会盯住你——我确信不疑，你若敢捣乱，他会毫不手软地给你一枪。」
+“我那一枪，大概是把你的肩膀打碎了，比林福德。”他评点道。“我的伙计，如今枪也给你下了，你倒安稳了。就在原地待着，等我的警员来提你。温多弗先生会盯住你——我确信不疑，你若敢捣乱，他会毫不手软地给你一枪。”
 
 ===Original===
 
@@ -13687,7 +13682,7 @@ Billingford seemed engrossed in more immediate afflictions.
 
 ===Chinese===
 
-「哦！疼死人了！」他哼哼道。
+“哦！疼死人了！”他哼哼道。
 
 ===Original===
 
@@ -13699,7 +13694,7 @@ Billingford seemed engrossed in more immediate afflictions.
 
 ===Chinese===
 
-「那敢情好。」克林顿爵士毫无同情心地断言。「疼能叫你安分。怎么样，探长？」
+“那敢情好。”克林顿爵士毫无同情心地断言。“疼能叫你安分。怎么样，探长？”
 
 ===Original===
 
@@ -13723,7 +13718,7 @@ Armadale held up a bleeding hand.
 
 ===Chinese===
 
-「叫他们招呼了一下。」他言简意赅地说。「不过皮肉伤。可他们已经开车跑了——一溜烟没命地跑。」
+“叫他们招呼了一下。”他言简意赅地说。“不过皮肉伤。可他们已经开车跑了——一溜烟没命地跑。”
 
 ===Original===
 
@@ -13747,7 +13742,7 @@ Sir Clinton turned to Wendover.
 
 ===Chinese===
 
-「你照看那位姑娘。警员几分钟内就到。比林福德但凡显出一点要动的意思，就朝他腿上开枪——不过我料他也动弹不了几下。我得去追那两个脱逃的了。」
+“你照看那位姑娘。警员几分钟内就到。比林福德但凡显出一点要动的意思，就朝他腿上开枪——不过我料他也动弹不了几下。我得去追那两个脱逃的了。”
 
 ===Original===
 
@@ -14349,7 +14344,8 @@ Under Sir Clinton’s sympathetic interrogation, she was soon able to tell them 
 “You can sleep quietly tonight,” he said. “There was nothing in this affair except tap-water. I saw the fellow filling it at the sink as I passed the window. I’d have stopped him then, but there were only two of us against three of them, and I had to wait till they were all in one room. I must say the hypodermic puzzled me. I couldn’t make out what they were after, unless it was more drugging. But there was nothing in the syringe. I saw him washing it out under the tap before he filled it. At the worst you may have a sore arm; but the only germs in the syringe were some that might be in tap-water. The whole affair was a piece of bluff from start to finish. But it’s no wonder it took you in. They must have staged it well. Be thankful it’s no worse, Mrs. Fleetwood.”
 
 ===Chinese===
-“今晚您可以安安稳稳睡一觉了，”他说。“这整件事里头，装的不过是自来水。我打窗前经过时，亲眼看见那家伙在水槽边灌针管。当时我就想出手拦他，可我们只有两个人，他们有三个，我只好等他们凑齐在同一间屋里。说实话，那支皮下注射器把我弄糊涂了。我猜不透他们图什么，除非是想再给她灌一回药。可针管里其实什么都没有。灌水之前，我看见他先在龙头底下把针管涮过。往最坏里说，您胳膊也许会疼一阵；可针管里仅有的细菌，不过是自来水里可能带着的那几样。这出戏从头到尾就是虚声恫吓。也难怪您上了当——这出戏他们必定排演得像模像样。谢天谢地没有更糟，弗利特伍德太太。”
+
+“今晚您可以安安稳稳睡一觉了，”他说。“这整件事里头，装的不过是自来水。我打窗前经过时，亲眼看见那家伙在水槽边灌针管。当时我就想出手拦他，可我们只有两个人，他们有三个，我只好等他们凑齐在同一间屋里。说实话，那支皮下注射器把我弄糊涂了。我猜不透他们图什么，除非是想再给您用一回药。可针管里其实什么都没有。灌水之前，我看见他先在龙头底下把针管涮过。往最坏里说，您胳膊也许会疼一阵；可针管里仅有的细菌，不过是自来水里可能带着的那几样。这出戏从头到尾就是虚声恫吓。也难怪您上了当——这出戏他们必定排演得像模像样。谢天谢地没有更糟，弗利特伍德太太。”
 
 ===Original===
 “Oh, I am! You don’t know what a relief it is, Sir Clinton. I meant to go off first thing tomorrow to the Pasteur Institute for treatment. I wasn’t very frightened, once I got out of the hands of these horrible men, because I knew I could be saved if I got treatment in time.”
@@ -14720,7 +14716,8 @@ Sir Clinton smiled, apparently at the thought of Aird’s discomfiture.
 “But there was one thing that seemed to lead on to something fresh﻿—the silver we found in Peter Hay’s drawer. That silver was the murderers’ mistake﻿—the silly thing that gives them away. No sensible person would ever have tried to throw a suspicion of breach of trust on Peter Hay. The thing was absurd on the face of it, from what we learned of his character. But these fellows weren’t looking at it objectively. They would have abused their trust in Hay’s shoes; and naturally they saw nothing outré in faking a petty theft and trying to throw it on his shoulders. That made me think.
 
 ===Chinese===
-“不过有一件事，似乎牵出了新的线头——我们在彼得·海抽屉里发现的那批银器。那批银器是凶手们的失着——正是这件蠢事出卖了他们。随便哪个明白人，都不会想到往彼得·海身上泼监守自嫌的疑水。就我们对他为人的了解，这事一望而知荒唐。可这几位不肯客观地看问题。换了他们处在海的位子上，人家托付的东西早叫他们糟蹋了；于是伪造一桩小偷小摸、往海肩上一推，他们自然不觉得有什么出格。这就让我动起脑子来。
+
+“不过有一件事，似乎牵出了新的线头——我们在彼得·海抽屉里发现的那批银器。那批银器是凶手们的失着——正是这件蠢事出卖了他们。随便哪个明白人，都不会想到往彼得·海身上泼监守自盗的脏水。就我们对他为人的了解，这事一望而知荒唐。可这几位不肯客观地看问题。换了他们处在海的位子上，人家托付的东西早叫他们糟蹋了；于是伪造一桩小偷小摸、往海肩上一推，他们自然不觉得有什么出格。这就让我动起脑子来。
 
 ===Original===
 “Why suggest a robbery at Foxhills? For that was what they evidently intended the police to swallow. As a matter of fact, they’d have been much better to have left the thing alone. It was a mistake to fake evidence; it always is. However, they’d done it, and I wanted to know why they’d done it. So, when the Fordingbridges arrived, we went off to Foxhills.
@@ -14786,7 +14783,8 @@ Sir Clinton smiled, apparently at the thought of Aird’s discomfiture.
 “Now go back a stage. The thing was a two-man job at Peter Hay’s. Therefore, whether the claimant or Fordingbridge was our man, we had to find a second fellow for the accomplice’s part. The claimant we knew nothing about at that stage; and I proposed to look into his affairs later. If Paul Fordingbridge was one of the murderers, on the other hand, then, who was his accomplice? ‘Cui bono?’ again. If the claimant could be kept out of the succession, who was next on the list? Stanley Fleetwood’s wife.”
 
 ===Chinese===
-“现在退回一个阶段。彼得·海那桩事，是两个人的活计。所以，不管正主是认亲者还是福丁布里奇，我们都得找出第二个人来充当帮凶。认亲者其人，我们那时一无所知；我打算回头再查他的底。反过来，倘若保罗·福丁布里奇是凶手之一，那他的帮凶是谁？再问一声：‘利于谁？’认亲者若能被摈在继承序列之外，名单上下一个是谁？斯坦利·弗利特伍德的太太。
+
+“现在退回一个阶段。彼得·海那桩事，是两个人的活计。所以，不管正主是认亲者还是福丁布里奇，我们都得找出第二个人来充当帮凶。认亲者其人，我们那时一无所知；我打算回头再查他的底。反过来，倘若保罗·福丁布里奇是凶手之一，那他的帮凶是谁？再问一声：‘利于谁？’认亲者若能被摈在继承序列之外，名单上下一个是谁？斯坦利·弗利特伍德的太太。”
 
 ===Original===
 Careless of the inspector’s feelings, Wendover broke out at this point:
@@ -14942,7 +14940,8 @@ Careless of the inspector’s feelings, Wendover broke out at this point:
 “Now, by this time friend Cargill had made his second error. He’d been keeping his eye on things at the hotel, and he’d got hold of that envelope which Mme. Laurent-Desrousseaux addressed to Staveley and dropped in the wastepaper basket. He thought he could give me a fresh scent to follow up, and he was just going to produce it when he realised that Mme. Laurent-Desrousseaux herself was with us; so he suppressed it then and handed it over later on. All it did was to confirm me in the idea that he was one of the gang.
 
 ===Chinese===
-“好，到这时，卡吉尔朋友犯了第二个错。他一直盯着旅馆里的动静，把洛朗-德鲁索夫人写给斯塔夫利、又丢进度纸篓的那个信封弄到了手。他自以为能给我一条新鲜气味让我循线去追，正要掏出来，忽然发觉洛朗-德鲁索夫人本人正同我们在一起；于是他当时把它按住，过后才交了上来。它起的全部作用，就是叫我愈发认定，他是那伙人里的一个。
+
+“好，到这时，卡吉尔朋友犯了第二个错。他一直盯着旅馆里的动静，把洛朗-德鲁索夫人写给斯塔夫利、又丢进废纸篓的那个信封弄到了手。他自以为能给我一条新鲜气味让我循线去追，正要掏出来，忽然发觉洛朗-德鲁索夫人本人正同我们在一起；于是他当时把它按住，过后才交了上来。它起的全部作用，就是叫我愈发认定，他是那伙人里的一个。
 
 ===Original===
 “Up to that point everything seemed plain sailing. I had, as I believed﻿—and as it turned out in the end﻿—got the thing cut and dried against the gang at the cottage. The case wasn’t complete; but, short of getting some direct evidence from one of the two actual murderers, I didn’t see how I was to make it absolutely watertight. They’d been a bit too clever for a jury, I feared. And, of course, the Peter Hay case was getting clearer also, once you could assume that these fellows would stick at nothing.
@@ -14996,7 +14995,8 @@ The last two words give you the key to friend Paul’s feelings about them. One 
 “Probably the claimant met him at the Blowhole and suggested a walk over the open sands as a good way of avoiding eavesdroppers. Paul would feel safer in the open. By the time they reached the old wreck the claimant would have got him interested, or else his natural fears would be dissipated. At the hulk the claimant obviously turned, as though to go back across the sands, and Paul turned with him. Then, from behind the hull, Aird stole out and did *le coup du Père François*.”
 
 ===Chinese===
-“多半是认亲者在喷水洞同他碰了头，提议到开阔的沙滩上走走，说这最能躲开偷听的耳朵。保罗在开阔地里会觉得安全些。等他们走到那艘旧沉船跟前，认亲者或者已经勾起了他的兴致，或者他本能的戒心已经散尽。到了破船那儿，认亲者分明转过身来，像是要折回沙滩那头，保罗便随着他转身。就在这时，艾尔德从船壳背后悄没声地溜出来，使出了弗朗索瓦神父的那一手（le coup du Père François）。
+
+“多半是认亲者在喷水洞同他碰了头，提议到开阔的沙滩上走走，说这最能躲开偷听的耳朵。保罗在开阔地里会觉得安全些。等他们走到那艘旧沉船跟前，认亲者或者已经勾起了他的兴致，或者他本能的戒心已经散尽。到了破船那儿，认亲者分明转过身来，像是要折回沙滩那头，保罗便随着他转身。就在这时，艾尔德从船壳背后悄没声地溜出来，使出了弗朗索瓦神父的那一手（le coup du Père François）。”
 
 ===Original===
 “What’s that?” Wendover demanded. “You talked a lot about Père François and Sam Lloyd’s ‘Get off the Earth’ puzzle, I remember.”
@@ -15185,4 +15185,7 @@ And now I think I’ll go back to the hotel and try to make my peace with the Fl
 See diagram here. ↩︎
 
 ===Chinese===
-- 参见此处图表。 ↩︎
+
+-
+
+参见此处图表。 ↩︎

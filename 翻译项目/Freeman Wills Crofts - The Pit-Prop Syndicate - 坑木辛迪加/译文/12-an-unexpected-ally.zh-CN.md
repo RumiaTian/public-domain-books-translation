@@ -13,8 +13,9 @@ He concluded before trying any new plan to call once again at the clearing, in t
 But his call at the manager’s house was as fruitless on this occasion as on those preceding. The woman from whom he had received the note opened the door and repeated her former statement. Mr. and Miss Coburn were still from home.
 Merriman turned away disconsolately, and walked slowly back across the clearing and down the lane. Though he told himself he had expected nothing from the visit, he was nevertheless bitterly disappointed with its result. And worse than his disappointment was his inability to see his next step, or even to think of any scheme which might lead him to the object of his hopes.
 ===Chinese===
+
 他打定主意，在另试新计之前，先再到林中空地走一趟，指望至少科伯恩先生已经回来。于是第二天下午，他又坐车驶上那条如今已熟稔的路。天气依旧炎热，是那种被树木锁得滞闷、叫人乏力的热。初夏的清新已经消逝：冷杉的绿意深了一层，透出几分秋意将临的气息；沿路边的灌木野花——凡是在松针未覆的斑驳土地上勉强寻得一处立锥之地的——也都显出了熟透的疲态。梅里曼一面寻思着倘若此行再度扑空、自己该当如何，一面目不转睛地望着前方那条笔直的白色路带。他想，玛德琳总不能无限期地漂泊在外；科伯恩先生无论如何总得回来料理他的营生，倘若连从做父亲的那里都探不出女儿行踪的一点端倪，那可就怪了。
-可是这一回登门，同前几回一样徒劳。接过信的那位妇人开了门，把先前的话又复述了一遍：科伯恩先生和小姐仍旧离家未归。
+可是这一回登门，同前几回一样徒劳。递给他信的那位妇人开了门，把先前的话又复述了一遍：科伯恩先生和小姐仍旧离家未归。
 梅里曼怏怏地转身走开，缓步穿过林中空地，沿小径往回走。他虽对自己说，这趟来访本不指望什么，结果却仍旧让他失望到了极点。比失望更糟的是，他看不清下一步迈向何处，甚至连一条能引他通向心中所愿的路数也想不出来。
 
 ===Original===
@@ -39,8 +40,9 @@ At first she would not answer, but presently, overcome by his persistence, she b
 At this her eyes dilated with terror.
 “No, no!” she cried again. “He would be in danger. He would try something that might offend the others, and his life might not be safe. I tell you I don’t trust Captain Beamish and Mr. Bulla. I don’t think they would stop at anything to keep their secret. He is trying to get out of it, and he must not be hurried. He will do what he can.”
 ===Chinese===
+
 “至少告诉我一件事，”他终于央求道，“倘若没有这个辛迪加，你肯嫁给我吗？我是说，倘若科伯恩先生没有搅在里头？”
-起先她不肯回答，可不多时，被他的纠缠不过，又哭了出来，承认她唯一回绝的缘由，就是害怕辛迪加的勾当一旦败露、随之而来的耻辱。
+起先她不肯回答，可不多时，被他纠缠不过，又哭了出来，承认她唯一回绝的缘由，就是害怕辛迪加的勾当一旦败露、随之而来的耻辱。
 “那么，”梅里曼斩钉截铁地说，“我现在就同你回去见科伯恩先生，咱们好好商量商量该怎么办。”
 一听这话，她的眼睛惊恐地睁大了。
 “不，不！”她又喊道，“他会身处险境的。他会做出什么开罪旁人的事来，性命说不定都保不住。我告诉你，我信不过比米什船长和布拉先生。为着保住他们的秘密，我看他们什么事都干得出来。他正设法脱身，万万催不得。他能做的，自会去做。”
@@ -106,9 +108,10 @@ Merriman was not usually very prompt to meet emergencies. He generally realised 
 “Sorry for startling you. Mr. Coburn. I have been looking for you for some days to discuss a very delicate matter, and I came out late this evening in the hope of attracting your attention after Miss Coburn had retired, so that our chat could be quite confidential. But in the darkness I fell and hurt my knee, and I spent so much time in waiting for it to get better that I was ashamed to go to the house. Imagine my delight when, just as I was turning to leave, I saw you coming down to the shed, and I followed with the object of trying to attract your attention.”
 He hardly expected that Mr. Coburn would have accepted his statement, but whatever the manager believed privately, he gave no sign of suspicion.
 ===Chinese===
+
 “天哪，梅里曼，你可真把我吓了一大跳，”他喊道，明显费着劲想显出打趣的样子，“深更半夜的，你到底在这儿干什么？方才多有得罪，可这地方不得不防。你是知道的，这地区是出了名的盗匪横行之地。”
 梅里曼临机应变向来不算敏捷。任何一个特定场合里该说什么、该做什么，他一般是事后才明白，而那时已经太迟。可这一回，一道真正的灵光闪过，给他指出了一条同时办成三件事的路子：既能解释自己何以在此，又能卸去经理的疑心，说不定还能在玛德琳的事上如愿以偿。他朝对方报以微笑。
-“对不起，吓着您了。科伯恩先生。我有一桩极难启齿的事，找您好几天了。今晚我深夜出来，是盼着等科伯恩小姐歇下之后再引起您的注意，好让咱们的谈话绝无人知。可黑暗里我摔了一跤，伤了膝盖，等它好些等了那么久，实在不好意思再登门。您想我该多么高兴：正要转身离开的时候，恰好看见您朝棚屋走来，我便跟了上来，想设法引起您的注意。”
+“对不起，吓着您了，科伯恩先生。我有一桩极难启齿的事，找您好几天了。今晚我深夜出来，是盼着等科伯恩小姐歇下之后再引起您的注意，好让咱们的谈话绝无人知。可黑暗里我摔了一跤，伤了膝盖，等它好些等了那么久，实在不好意思再登门。您想我该多么高兴：正要转身离开的时候，恰好看见您朝棚屋走来，我便跟了上来，想设法引起您的注意。”
 他并不指望科伯恩先生会全盘相信这套说辞，可无论经理心里作何想法，他脸上没有露出半点疑色。
 
 ===Original===
@@ -139,8 +142,9 @@ He spoke at first somewhat formally, but as interest in his subject quickened, h
 Mr. Coburn frowned slightly, but he did not seem surprised, nor did he reply except by a slight bow. Merriman continued:
 “That in itself need not necessarily be of interest to you, but there is more to tell, and it is in this second point that the real importance of my statement lies, and on it hinges everything that I have to say to you. Madeleine, sir, has given me a definite assurance that my love for her is returned.”
 ===Chinese===
+
 起初他说得有些拘谨，可随着谈兴渐浓，语气也慢慢随意起来。
-“我要告诉你的头一件事，”他接着说，“您听来也许不太受用，于我却是几乎性命交关的大事。科伯恩先生，我已经深深地、真心实意地爱上了您的女儿。”
+“我要告诉您的头一件事，”他接着说，“您听来也许不太受用，于我却是几乎性命交关的大事。科伯恩先生，我已经深深地、真心实意地爱上了您的女儿。”
 科伯恩先生微微皱了皱眉，但似乎并不惊讶，也没有答话，只略一欠身。梅里曼接着说：
 “这件事本身未必与您相干，可还有下文；我这番话真正的分量正在第二点上，我要对您说的一切，也系于它。先生，玛德琳已经给了我一个明白的许诺：我对她的爱，得到了回报。”
 
@@ -291,8 +295,9 @@ The next night was Friday, and in accordance with the arrangement made with Mr.�
 “I’ve thought this over, Merriman,” he said, and his manner was very different from that of the previous interview, “and I’m bound to say that I’ve realised that, though interested, your action towards me has been correct not to say generous. Now I’ve made up my mind what to do, and I trust you will see your way to fall in with my ideas. There is a meeting of the syndicate on Thursday week. I should have been present in any case, and I have decided that, whatever may be the result, I will tell them I am going to break with them. I will give ill-health as my reason for this step, and fortunately or unfortunately I can do this with truth, as my heart is seriously diseased. I can easily provide the necessary doctor’s certificates. If they accept my resignation, well and good﻿—I will emigrate to my brother in South America, and you and Madeleine can be married. If they decline, well”﻿—Mr. Coburn shrugged his shoulders﻿—“your embarrassment will be otherwise removed.”
 He paused. Merriman would have spoken, but Mr. Coburn held up his hand for silence and went on:
 ===Chinese===
+
 乍看之下，这个说法似乎大有进展，可略再深思，便显出严重的破绽。其一，它解释不了科伯恩的每夜来访：倘若经理在厂里一待几个钟头，倒可能是在开动印机；可一刻钟能干得了什么？再者——这一点似乎足以把这个念头整个否掉——倘若钞票当真产自林中空地，又何必换卡车的车牌？那样它就成了同非法贩运全不相干的一截闲棋。苦苦思索之后，梅里曼只得承认：这又是横在他们面前那一系列无解难题中的一道。
-下一夜便是星期五。依照同科伯恩先生的约订，梅里曼再次前往林中空地，凌晨两点到厂门上应约。科伯恩先生应声开门，锁上门，领他到办公室去。到了那里，他不赘一句虚文。
+下一夜便是星期五。依照同科伯恩先生的约定，梅里曼再次前往林中空地，凌晨两点到厂门上应约。科伯恩先生应声开门，锁上门，领他到办公室去。到了那里，他不赘一句虚文。
 “这事我反复想过了，梅里曼，”他说，神态同上一次会谈已判若两人，“我不得不说，我意识到：尽管你自有利害在其中，你对我的行事却堪称得体，甚至可说宽厚。如今我已拿定主意要怎么做了，也相信你会乐意成全我的安排。下星期四，辛迪加有一次聚会。无论如何我本来就得到场，我已决意，无论结果如何，都要当场宣布同他们决裂。这一步，我将以健康不济为由——幸或不幸，这倒并非虚言，我的心脏确实害了重病。必要的医生证明，我轻而易举就能弄到。他们若接受我的退出，那就再好不过——我就移居南美洲（South America）去投奔我兄弟，你和玛德琳便可以成婚。他们若不答应，唉——”科伯恩先生耸了耸肩——“你的难题自会另有解除之法。”
 他停了停。梅里曼正要开口，科伯恩先生却抬手示意噤声，继续说道：
 

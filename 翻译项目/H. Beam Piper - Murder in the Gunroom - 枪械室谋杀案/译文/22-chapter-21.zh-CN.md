@@ -28,9 +28,7 @@ The *Evening Mercury*, which sheet the said Jefferson Davis Rand had once cost t
 Then, at the other end of the state, the professor of Moral Science at a small theological seminary caught his wife in flagrante delicto with one of the fourth-year students and opened fire upon them, at a range of ten feet, with a 12-gauge pump-gun. The Rosemont Bayonet Murder, already pretty well withered on the vine, passed quietly into limbo.
 
 ===Chinese===
-随后，在本州的另一头，一所小小神学院的伦理学教授，把妻子同一门四年级学生当场堵在了床上，随即端起一支 12 号口径泵动霰弹枪，隔着十英尺朝两人开了火。罗斯蒙特刺刀谋杀案本已在枝头蔫得七七八八，就此悄没声息地进了被人遗忘的角落。
-
----
+随后，在本州的另一头，一所小小神学院的伦理学教授，把妻子同一名四年级学生当场堵在了床上，随即端起一支 12 号口径泵动霰弹枪，隔着十英尺朝两人开了火。罗斯蒙特刺刀谋杀案本已在枝头蔫得七七八八，就此悄没声息地进了被人遗忘的角落。
 
 ===Original===
 Summer, almost a month before its official opening, was already a fait accompli. The trees were in full leaf and invaded by nesting birds, the air was fragrant with flower scents, and the mercury column of the thermometer was stretching itself up toward the ninety mark.

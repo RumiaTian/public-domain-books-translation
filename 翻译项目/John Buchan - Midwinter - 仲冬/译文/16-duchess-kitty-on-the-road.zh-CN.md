@@ -327,8 +327,6 @@ She nodded. “I will come masked,” said she, “and I do swear that I will no
 「夫人倒忘了，自己原是辉格党，」阿拉斯泰尔笑道。
 
 「我什么都忘了，只记得自己约下了一个快活的夜晚，」她嚷道。
-
----
 ===Original===
 When Alastair returned to his attic he found the Spainneach.
 
@@ -341,7 +339,7 @@ When Alastair returned to his attic he found the Spainneach.
 ===Chinese===
 阿拉斯泰尔回到阁楼，见西班牙人已在屋里。
 
-「您那位基德快进港了，」他说。「我得了信儿，他在布莱克利（Blakeley）过的夜，一早又在小莱宁（Little Laning）用了饭。不出两个钟头，他就到布莱特韦尔了。」
+「您那位基德快进港了，」他说。「我得了信儿，他在布莱克利（Blakeley）过的夜，早早又在小莱宁（Little Laning）用了正餐。不出两个钟头，他就到布莱特韦尔了。」
 
 「篦鹭会呢？」
 

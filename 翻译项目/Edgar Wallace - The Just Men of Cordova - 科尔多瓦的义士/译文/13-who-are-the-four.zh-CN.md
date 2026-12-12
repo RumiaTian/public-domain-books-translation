@@ -12,7 +12,8 @@ She smiled, though somewhat uneasily. These shocks were often literal facts.
 
 There was a long pause, during which his eyes did not leave her face.
 ===Chinese===
-弗隆德勋爵坐在早餐桌前，面前摊着一份《泰晤士报》。在弗隆德宅邸，早餐从来不是用于交际的一餐。玛丽小姐穿着一身整洁的晨装，自顾自读着信件和报纸，并不指望同老人搭话。
+
+弗隆德勋爵坐在早餐桌前，面前摊着一份《泰晤士报》。在弗隆德宅邸，早餐从来不是用于交际的一餐。玛丽女勋爵穿着一身整洁的晨装，自顾自读着信件和报纸，并不指望同老人搭话。
 
 他望向她。他一脸沉思。她一向觉得，他静下来的时候那张脸相当耐看，而此刻，他那双严肃的眼睛正带着一种她不记得见过的神情注视着她。
 
@@ -23,6 +24,7 @@ There was a long pause, during which his eyes did not leave her face.
 「我想我挺得住。」她说。
 
 好一阵沉默，他的目光始终没有离开她的脸。
+
 ===Original===
 “Would you be startled to know that that young demon of a brother of yours is still alive?”
 
@@ -34,7 +36,8 @@ There was no need for the old man to ask exactly how she viewed the news. Her fa
 
 “It’s true enough,” said the old man moodily. “Very curious how things turn out. I thought the young beggar was dead, didn’t you?”
 ===Chinese===
-「倘若知道你那个小魔王弟弟还活着，你会吃惊吗？」
+
+「倘若知道你那个小魔王哥哥还活着，你会吃惊吗？」
 
 「还活着！」她惊呼一声，霍地站了起来。
 
@@ -43,6 +46,7 @@ There was no need for the old man to ask exactly how she viewed the news. Her fa
 「哦，这是真的吗？」她叫道。
 
 「千真万确。」老人闷闷不乐地说。「事情的演变真是奇怪得很。我还当那小无赖已经死了呢，你不也一样？」
+
 ===Original===
 “Oh, don’t talk like that, uncle, you don’t mean it.”
 

@@ -96,8 +96,6 @@ Nais, that I love so tenderly﻿—
 
 娜伊丝，我是那样温柔地爱着——
 
----
-
 ===Original===
 
 			

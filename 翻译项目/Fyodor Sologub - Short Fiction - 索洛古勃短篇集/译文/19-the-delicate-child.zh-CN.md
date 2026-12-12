@@ -13,7 +13,7 @@ The wind ceased to blow and the birch became still. And the delicate boy was ver
 ===Chinese===
 
 从前有个娇嫩的孩子。
-他一生下来，人们就把他罩进玻璃罩里，免得苍蝇描他。
+他一生下来，人们就把他罩进玻璃罩里，免得苍蝇折磨他。
 他就这样住在罩子里。
 男孩隔着玻璃望出去，看见白桦树在风里摇。可他不知道那是风摇的，娇嫩的男孩不知道。
 他朝白桦树喊：

@@ -6,9 +6,10 @@
 > “Where is the stream?” cried he, with tears. “Seest thou not its blue waves above us?” He looked up, and lo! the blue stream was flowing gently over their heads.
 
 ===Chinese===
+
 > “Wo ist der Strom?” rief er mit Thränen. “Siehst du nicht seine blauen Wellen über uns?” Er sah hinauf, und der blaue Strom floss leise über ihrem Haupte.
 
-> “溪水在哪里？”他含泪喊道，“你岂不见它蔚蓝的波澜正在我们头顶？”他抬头望去，看哪！那蓝色的溪水正静静从他们头上流过。
+> 「溪水在哪里？」他含泪喊道，「你岂不见它蔚蓝的波澜正在我们头顶？」他抬头望去，看哪！那蓝色的溪水正静静从他们头上流过。
 
 ===Original===
 While these strange events were passing through my mind, I suddenly, as one awakes to the consciousness that the sea has been moaning by him for hours, or that the storm has been howling about his window all night, became aware of the sound of running water near me; and looking out of bed, I saw that a large green marble basin, in which I was wont to wash, and which stood on a low pedestal of the same material in a corner of my room, was overflowing like a spring; and that a stream of clear water was running over the carpet, all the length of the room, finding its outlet I knew not where. And, stranger still, where this carpet, which I had myself designed to imitate a field of grass and daisies, bordered the course of the little stream, the grass-blades and daisies seemed to wave in a tiny breeze that followed the water’s flow; while under the rivulet they bent and swayed with every motion of the changeful current, as if they were about to dissolve with it, and, forsaking their fixed form, become fluent as the waters.
@@ -24,4 +25,5 @@ My dressing-table was an old-fashioned piece of furniture of black oak, with dra
 After washing as well as I could in the clear stream, I rose and looked around me. The tree under which I seemed to have lain all night, was one of the advanced guard of a dense forest, towards which the rivulet ran. Faint traces of a footpath, much overgrown with grass and moss, and with here and there a pimpernel even, were discernible along the right bank. “This,” thought I, “must surely be the path into Fairy Land, which the lady of last night promised I should so soon find.” I crossed the rivulet, and accompanied it, keeping the footpath on its right bank, until it led me, as I expected, into the wood. Here I left it, without any good reason: and with a vague feeling that I ought to have followed its course: I took a more southerly direction.
 
 ===Chinese===
-我在清澈的溪水里尽己所能洗濯了一番，起身环顾四周。我仿佛在其中躺了一整夜的这棵树，是一片密林的前哨，小溪正朝着那密林流去。溪的右岸隐约可辨一条小径的痕迹，已被荒草与苔藓深深湮没，星星点点甚至开着海绿的小花。“这，”我心想，“必定就是通往仙境的小路了，昨夜那位夫人说过，我很快就会找到它的。”我涉过小溪，一路伴它而行，让小径始终在溪的右岸，直到它如我所料，把我引进了林中。在这里我离开了它，说不出什么好理由；只怀着一种隐约的感觉，觉得本该沿着它的水道走下去：我却转向了更偏南的方向。
+
+我在清澈的溪水里尽己所能洗濯了一番，起身环顾四周。我仿佛在其中躺了一整夜的这棵树，是一片密林的前哨，小溪正朝着那密林流去。溪的右岸隐约可辨一条小径的痕迹，已被荒草与苔藓深深湮没，星星点点甚至开着海绿的小花。「这，」我心想，「必定就是通往仙境的小路了，昨夜那位夫人说过，我很快就会找到它的。」我涉过小溪，一路伴它而行，让小径始终在溪的右岸，直到它如我所料，把我引进了林中。在这里我离开了它，说不出什么好理由；只怀着一种隐约的感觉，觉得本该沿着它的水道走下去：我却转向了更偏南的方向。

@@ -64,8 +64,6 @@ The shadow of an aircar fell briefly upon them and they looked up and turned the
 
 一辆飞行车的影子从他们身上短暂掠过，两人抬头转颈，正好瞧见它仪态雍容地降向卡瓦尔宅邸（Karval House）的停机台；他一眼扫过它的纹章——剑与原子徽，沃德家族（House of Ward）这一公爵门第的标记。他不知道车上是不是安格斯公爵本人，还是只是先行抵达的部属。他想，他们该回到宾客们那里去了。随后他把她拥入怀中吻她，她热烈地回应着。距他们上一回这样亲热，恐怕已有足足五分钟了。
 
----
-
 ===Original===
 
 A slight cough behind them brought them apart and their heads around. It was Sesar Karvall, gray-haired and portly, the breast of his blue coat gleaming with orders and decorations and the sapphire in the pommel of his dress-dagger twinkling.
@@ -161,8 +159,6 @@ And he was obsessively in love with Elaine Karvall, a passion which seemed to no
 邓南的母亲是公爵的幼妹；从父亲那里，他继承了一份原本殷实的男爵领地。如今那领地已经抵押到了庄园宅邸天线桅杆的顶梢。公爵曾替邓南清偿过一回债务，此后便拒绝再管。邓南上过几趟太空，在深入旧联邦的亦商亦掠航程里担任下级军官。据说他是个还过得去的领航员。他曾指望舅舅把*「企业号」*的指挥权交给他，那实在是异想天开。此愿落空之后，他招募了一支佣兵队伍，正在谋求军职：有人疑心，他正与舅舅的头号死敌、格拉斯皮斯的奥姆弗雷公爵（Duke Omfray of Glaspyth）书信往来。
 
 还有，他对伊莱恩·卡瓦尔（Elaine Karvall）痴迷成狂，那股激情似乎全靠自身的无望滋养。也许干脆立刻动身作那次太空旅行，倒是个好主意。要不了多久，总该有一条船从比格勒斯港（Bigglersport）启航，开往剑世界的另一颗行星去。
-
----
 
 ===Original===
 
@@ -289,8 +285,6 @@ And after they were gone, the farms and ranches and factories would go on, almos
 这些人走后，农场、牧场和工厂还会照旧运转下去，同从前几乎一样，但终究不是完全一样了。格拉姆上的一切，剑世界任何一颗星球上的一切，都不再像三百年前那样高效运转。整个剑世界的生活水准正在下沉，就像这片大陆的东海岸线一样，缓慢得只有对照往昔的记录和遗迹才看得出来。他把这层意思说了出来，又补充道：
 
 「还有基因层面的损失。剑世界最优秀的基因正实实在在地逃逸进太空，就像低重力行星的大气一样，一代又一代，为人父者都比前一代稍逊一筹。当年太空维京人直接从剑世界出兵劫掠时，还不至于这么糟；他们偶尔还能回一趟家。如今他们却在旧联邦攻占星球充作基地，而且就此留在了那里。」
-
----
 
 ===Original===
 
@@ -496,7 +490,7 @@ Dunnan, like everybody else, heard it. “Crazy, am I?” he blazed. “Because 
 
 「哎呀，真是的！他居然*真的*疯了！」
 
-邓南和所有人一样听见了。「疯了，是吗？」他勃然大怒。「就因为我看穿了这场伪善的骗局？瞧啊，这是卢卡斯·特拉斯克，他想在卡瓦尔钢铁厂里占上一份；这是塞萨尔·卡瓦尔，他想染指特拉斯孔土地上的铁矿藏。还有我那位好叔叔，他要借他们两家之力，把格拉斯皮斯的奥姆弗雷公爵的领地窃到手。还有这个放高利贷的菲尔，想把我的领地从我手里夺走；还有罗瓦德·格拉菲斯，我叔叔的走狗，眼睁睁看着自家人败落也不肯伸一根指头；还有这个外邦人哈卡曼，他把*「企业号」*的指挥权从我手里骗走了。你们全都在密谋对付我——」
+邓南和所有人一样听见了。「疯了，是吗？」他勃然大怒。「就因为我看穿了这场伪善的骗局？瞧啊，这是卢卡斯·特拉斯克，他想在卡瓦尔钢铁厂里占上一份；这是塞萨尔·卡瓦尔，他想染指特拉斯孔土地上的铁矿藏。还有我那位好舅舅，他要借他们两家之力，把格拉斯皮斯的奥姆弗雷公爵的领地窃到手。还有这个放高利贷的菲尔，想把我的领地从我手里夺走；还有罗瓦德·格拉菲斯，我舅舅的走狗，眼睁睁看着自家人败落也不肯伸一根指头；还有这个外邦人哈卡曼，他把*「企业号」*的指挥权从我手里骗走了。你们全都在密谋对付我——」
 
 ===Original===
 
@@ -574,7 +568,7 @@ Sir Nevil Ormm caught his shoulder and spun him around, propelling him toward th
 
 说罢，她转身往人群里走回去，人群在她面前分开。她母亲、她舅母和其余女眷跟在后面。
 
-「你骗了我！」邓南在她身后尖声嘶喊。「你一直在骗我。你和他们那伙人一样坏，全都在算计我、密谋害我、背叛我。我知道这是怎么回事；你们全想夺走我的权利，好让那个篡位的叔叔继续坐在公爵宝座上。还有你，你这假意黑心的荡妇，你是他们中间最坏的一个！」
+「你骗了我！」邓南在她身后尖声嘶喊。「你一直在骗我。你和他们那伙人一样坏，全都在算计我、密谋害我、背叛我。我知道这是怎么回事；你们全想夺走我的权利，好让那个篡位的舅舅继续坐在公爵宝座上。还有你，你这假意黑心的荡妇，你是他们中间最坏的一个！」
 
 内维尔·奥姆爵士抓住他的肩膀，把他猛地拧转身来，推向自动扶梯。邓南挣扎着，像一头负伤的狼似的语不成声地嘶嚎。奥姆在狂怒地咒骂。
 
@@ -676,8 +670,6 @@ His cousin assured him that it was. Figures in Karvall black and flame-yellow ap
 
 堂兄向他担保车已备好。露台对面出现了一队身穿卡瓦尔黑底焰黄服饰的身影。乐声再度奏响，这一次是庄重的《贵族婚礼进行曲》（Nobles’ Wedding March），气派倨傲，却又柔情脉脉。塞萨尔·卡瓦尔的私人秘书，还有卡瓦尔家的律师；钢铁厂的高管们，卡瓦尔家的卫队长。塞萨尔本人亲挽伊莱恩而来；她肩上披着一条黑黄两色的披肩。他猛然惊慌地四下张望；「看在撒旦份上，咱们的披肩哪儿去了？」他喝问道；随后他家一名家臣亮出那条绿褐相间的特拉斯孔色披肩，他这才放下心来。伴娘们由拉维娜·卡瓦尔夫人领头。最后，两队在公爵面前相距十码处停下。
 
----
-
 ===Original===
 
 “Who approaches us?” Duke Angus asked of his guard-captain.
@@ -749,8 +741,6 @@ The Duke gave the two-hand sword back to his esquire. The young knight who was c
 这可不完全是格拉姆一位公爵该用的措辞。这是行星国王才用的套语，比如弗朗贝尔热的拿波利翁（Napolyon），或埃克斯卡利伯的罗道夫（Rodolf）。而且，如今回头一想，安格斯自始至终用的都是王家式的第一人称复数。也许那个高呼安格斯一世万岁的家伙，不过是在办拿钱该办的事罢了。这一切都在电视转播之中，格拉斯皮斯的奥姆弗雷和迪德雷克斯堡的里杰德此刻都在收看收听；从现在起，他们就要开始招募雇佣兵了。说不定，这倒能替他把邓南打发掉。
 
 公爵把双手剑交还给扈从。捧着那条绿褐披肩的年轻骑士把披肩递给他，伊莱恩把黑黄披肩从肩上褪下——这是一位体面妇人一生中唯一一次可以当众如此——她的母亲接住披肩，把它叠好。他上前一步，将特拉斯孔的颜色披上她的肩头，然后把她拥入怀中。欢呼声再度爆发，塞萨尔·卡瓦尔家的几名卫兵不知在什么地方放起机关炮来。
-
----
 
 ===Original===
 
@@ -872,7 +862,7 @@ He started to rise again; Nikkolay nodded to someone out of sight. A cool hand t
 
 「可惜它偏了。」此刻他开始清清楚楚地记起来了。「我把她扑倒，想拿自己的身子护住她。想必是我把她径直推进了那串连发弹里，自己只挨着了那阵连发的尾巴。」还有别的事；哦，对了。「邓南。他们抓到他了吗？」
 
-尼古拉摇了摇头。「他跑了。偷走了*「企业号」*，把她开出这颗星球。
+尼古拉摇了摇头。「他跑了。偷走了*「企业号」*，把她开出这颗星球。」
 
 「我要亲手逮到他。」
 
@@ -945,8 +935,6 @@ The drainage tubes and medication tubes came out; the tangle of wires around him
 「再过几个星期你就能下地走动了，」他堂兄补充道。「我已经打点好，到那时特拉斯孔新宅里的一切都会为你准备停当。」
 
 「只要我还活着，我就绝不踏进那座宅子，而且但愿我这条命撑不过下一分钟。那本该是伊莱恩的宅子。我不肯独自进它的门。」
-
----
 
 ===Original===
 
@@ -1198,7 +1186,7 @@ There had been an extensive inquiry into Dunnan’s associates and accomplices; 
 
 「几乎完全是一颗泰拉型行星，是颗G型恒星的第三颗行星。同奥特克莱尔或弗朗贝尔热非常相像。它是联邦在大战前殖民的最后几批行星之一。究竟出了什么事，谁也说不准。那里没有打过星际战争；至少，你在昔日城市的原址上找不到大片大片凝固的熔渣洼坑。多半是他们在脱离联邦之后，自己人之间狠狠打了一场。四下里至今还留有战损的痕迹。随后他们就开始了文明退化，一直退到前机械时代——风力和水力，外加畜力。他们的役畜看上去像引进的古地球水牛（carabao），河上有少量小帆船、大独木舟和平底船。他们有火药；火药这东西，似乎永远是任何一个民族最后丢掉的一样。」
 
-「五年前我在那里待过。我很中意拿塔尼丝做基地。它有一颗卫星，几乎是纯镍铁，还有可裂变矿石矿床。后来我像个傻瓜，受雇到杜兰达尔替埃尔默桑人（Elmersans）打仗，把船丢了。我刚到这儿的时候，你们这位公爵盘算的还是希波托特克（Xipototec）。是我说服了他：塔尼丝更合他的用途。」
+「五年前我在那里待过。我很中意拿塔尼丝做基地。它有一颗卫星，几乎是纯镍铁，还有可裂变矿石矿床。后来我像个傻瓜，受雇到杜兰达尔替埃尔默桑人打仗，把船丢了。我刚到这儿的时候，你们这位公爵盘算的还是希波托特克（Xipototec）。是我说服了他：塔尼丝更合他的用途。」
 
 「话虽如此，邓南倒真有可能上那儿去。他也许觉得这样能赢安格斯公爵一手。毕竟，那批设备全在他手里。」
 
@@ -1245,8 +1233,6 @@ And Duke Angus would tax his new subjects of Glaspyth to redeem the pledges on h
 「是啊。这话别往外传，」公爵的心腹说。「您同佩特里克爵士和哈卡曼船长挑出最精锐的五百人，余下的公爵收进自己麾下。早晚有一天，格拉斯皮斯的奥姆弗雷会领教到，真正的太空维京式劫掠是什么滋味。」
 
 而安格斯公爵将向格拉斯皮斯的新臣民征税，来赎清他新领的特拉斯孔男爵领上的抵押。哈卡曼爱引用的一位前原子纪元老作家说过：「金钱未必总能替你募得精兵，精兵却总能替你夺得金钱。」
-
----
 
 ===Original===
 
@@ -1332,7 +1318,7 @@ The man with the gray beard shrugged. “I was too busy getting a cargo together
 
 「我原以为塔尼丝是他最不可能去的地方，」哈卡曼说，「可这消息把整个局面都改变了。他真有可能去了塔尼丝。」
 
-「他是疯子，你们却拿正常人的逻辑去套他，」古特·柯比说。「你们盘算的是自己会怎么做，可你们并不疯。当然喽，我时不时也有过怀疑，不过——
+「他是疯子，你们却拿正常人的逻辑去套他，」古特·柯比说。「你们盘算的是自己会怎么做，可你们并不疯。当然喽，我时不时也有过怀疑，不过——」
 
 「是啊，他是疯子，哈卡曼船长也把这一点估量进去了，」罗瓦德·格拉菲斯说。「邓南恨我们每一个人。他恨在座的公爵大人。他恨卢卡斯勋爵，恨塞萨尔·卡瓦尔；当然，他可能还以为那两人都已死在他手里。他恨哈卡曼船长。那么，他怎样才能一口气把我们全都报复个够？拿下塔尼丝。」
 
@@ -1506,8 +1492,6 @@ Vann Larch was looking at the moon in the six hundred power screen.
 
 「我没瞧见有什么可打的。五百英里的个头；一枚碎星弹（planetbuster），或者四五枚热核弹就够了，」他说。
 
----
-
 ===Original===
 
 It wasn’t right, Trask thought indignantly. Minutes ago, Tanith had been six and a half billion miles away. Seconds ago, fifty-odd million. And now, a quarter of a million, and looking close enough to touch in the screen, it would take them eight hours to reach it. Why, on hyperdrive you could go forty-eight trillion miles in that time.
@@ -1596,8 +1580,6 @@ Karffard began talking rapidly into a hand-phone; Harkaman unhooked one beside h
 
 「信号来自一个确定的点，大约在北纬二十五度，」他插话道。「可能是贴着行星藏起来的一条船。卫星上什么也没有。」
 
----
-
 ===Original===
 
 They seemed to be approaching the planet more and more rapidly. Actually, they weren’t, the ship was decelerating to get into an orbit, but the decreasing distance created the illusion of increasing speed. The red lights flashed once more.
@@ -1666,7 +1648,7 @@ A voice from one of the speakers shouted that a second ship had been detected co
 
 ===Chinese===
 
-他飞快地瞥了一眼屏幕上方的回像小屏，确认自己的脸色没有露出破绽。他身旁，奥托·哈卡曼正放声大笑。
+他飞快地瞥了一眼屏幕上方的回像屏，确认自己的脸色没有露出破绽。他身旁，奥托·哈卡曼正放声大笑。
 
 「哎呀，瓦尔肯海恩船长，这真是意想不到的荣幸。您乘坐的想必就是*「太空天罚号」*吧？您到塔尼丝来做什么？」
 
@@ -1876,8 +1858,6 @@ Trask shook his head. “Who are they?”
 
 「我们往后打探到的邓南的消息，就都是这副成色。等我们赶到有人报称他到过的地方，他早又在几千光年之外了，」他厌恶地说。「我同意；我们该让弟兄们在这儿下船松快松快。跟这一对敷衍着周旋一阵，不会有什么麻烦。」
 
----
-
 ===Original===
 
 The three ships were slowly converging toward a point fifteen thousand miles off-planet and over the sunset line. The *Space Scourge* bore the device of a mailed fist clutching a comet by the head; it looked more like a whisk broom than a scourge. The *Lamia* bore a coiled snake with the head, arms and bust of a woman. Valkanhayn and Spasso were taking their time about screening back, and he began to wonder if they weren’t maneuvering the *Nemesis* into a crossfire position. He mentioned this to Harkaman and Alvyn Karffard; they both laughed.
@@ -1992,7 +1972,7 @@ That had been during one of the long after-dinner bull sessions on the way out f
 
 ===Chinese===
 
-那是驶出格拉姆的路上，一次餐后长谈里说的。有个人——*「企业号」*劫案和那桩凶案之后入伙的贵族绅士冒险家之一——问道：
+那是驶出格拉姆的路上，一次餐后长谈里说的。有个人——*「企业号」*劫案和那桩凶案之后入伙的贵族绅士冒险者（gentlemen-adventurers）之一——问道：
 
 「可是他们当中有人活了下来。他们不知道出过什么事吗？」
 
@@ -2120,7 +2100,7 @@ There were stars in the sky, and, for good measure, a sliver of moon on the west
 
 哈卡曼带着探询的神色看向他。「二位先生，」特拉斯克说，「这话可说反了。他们的意思是：我们为什么不肯让他们入伙？」
 
-「好吧，你们愿意这么讲也行，」瓦尔肯海恩让了步。「我们承认，你们的*「复仇女神号」*得占大头。可那又何妨？三艘船，我们就能在这里立起一座真正的基地。尼基·格拉瑟姆（Nikky Gratham）的父亲当年在贾格纳特起家时，手里也不过两艘船；瞧瞧格拉瑟姆一家如今在那里的家业。」
+「好吧，你们愿意这么讲也行，」瓦尔肯海恩让了步。「我们承认，你们的*「复仇女神号」*得占大头。可那又何妨？三艘船，我们就能在这里立起一座真正的基地。尼基·格拉瑟姆（Nikky Gratham）的父亲当年在贾格纳特起家时，手里也不过两艘船；瞧瞧格拉瑟姆家族如今在那里的家业。」
 
 「我们动不动心？」哈卡曼问。
 
@@ -2168,11 +2148,9 @@ He turned. It was Baron Rathmore, who had come along to serve for a year or so a
 
 「那么，他当初为什么不直接上这儿来？」
 
-「也许他根本不想要塔尼丝的基地。那是建设性的事；邓南是个只会毁东西的人。我看他把那船设备拉到什么地方卖掉了。我看他会等到颇有把握、确知另一艘船已经完蛋，才肯来。到那时他就会进来，把这地方打个稀烂，就像——」他猛地把话咬断了。
+「也许他根本不想要塔尼丝的基地。那是建设性的事；邓南是个只会毁东西的人。我看他把那船设备拉到什么地方卖掉了。我看他会等到颇有把握、确知另一艘船已经造完，才肯来。到那时他就会进来，把这地方打个稀烂，就像——」他猛地把话咬断了。
 
 「就像他血洗我的婚礼那样；这件事我无时无刻不在想。」
-
----
 
 ===Original===
 
@@ -2249,8 +2227,6 @@ Harkaman considered for a moment, then nodded. “Yes, if we could set up a base
 「我们可以从格拉姆弄来。照现状，塔尼丝冒险计划的投资人，从安格斯公爵以下，投进去的钱全打了水漂。只要他们肯把好钱往坏账后面接着扔，不但能把本捞回来，还能白赚一笔可观的利头。再说，附近应该有一些发展水平在舢板和牛车之上、又不算太远的星球，可以到那里劫掠我们需要的许多东西。」
 
 「不错；五百光年以内，我就知道半打。不过，那可不是斯帕索和瓦尔肯海恩惯常去抢的那类星球。而且除了机器，我们还能弄到黄金，弄到可以运到格拉姆卖掉换大钱的值钱货物。这事真能办成，你坐在塔尼丝守着不动，追猎邓南反倒比四处找他走得更远。我小时候在科拉达（Colada）猎沼泽猪，就是这个打法：找个好地方，坐下来等。」
-
----
 
 ===Original===
 
@@ -2408,6 +2384,7 @@ Harkaman cursed. “Yes. I know how you’ve been getting along; chicken-stealin
 “We had better get the *Lamia* in condition first,” Trask said. “We can put her on off-planet watch, instead of that pair of pinnaces.”
 
 ===Chinese===
+
 「我们不会把时间耗在坐守塔尼丝上，」他对两位船长说。「这颗星球是一处劫掠基地，『劫掠』二字才是要害。而且我们也不去劫掠好啃的星球。一颗劫掠起来分文代价不付的星球，根本不值得花时间飞过去。我们登门的每一颗星球都免不了要动武，而我不会因为船动力不足、武装贫弱，就让我手下人的性命去冒险——这手下的性命，既算你们的船员，也算我自己的人。」
 
 斯帕索还想争辩。「我们一直混得下去。」
@@ -2415,8 +2392,6 @@ Harkaman cursed. “Yes. I know how you’ve been getting along; chicken-stealin
 哈卡曼骂了一句。「不错。你们是怎么混的，我知道；在赛特、希波托特克、梅尔卡特这些星球上干偷鸡摸狗的营生。抢来的钱连维护开销都填不平；你的船落到现在这副模样，根子就在这儿。好了，那种日子结束了。两艘船都该进坞全面大修，可在我们有自己的船厂之前，这一步只能省了。但至少有一点我要坚持：你们的火炮和发射器都得整修到位。还有探测设备；我们离行星不到两万英里了，你们才测到*「复仇女神号」*的方位。」
 
 「咱们最好先把*「拉弥亚号」*整修出来，」特拉斯克说。「可以让她去担任行星外警戒，也就用不着那两艘舰载艇了。」
-
----
 
 ===Original===
 Work on the *Lamia* started the next day, and considerable friction-heat was generated between her officers and the engineers sent over from the *Nemesis*. Baron Rathmore went aboard, and came back laughing.
@@ -2435,22 +2410,20 @@ The local problem was complicated, too. The locals spoke Lingua Terra of a sort,
 Most of the people Spasso and Valkanhayn had kidnaped and enslaved came from villages within a radius of five hundred miles. About half of them wanted to be repatriated; they were given gifts of knives, tools, blankets, and bits of metal which seemed to be the chief standard of value and medium of exchange, and shipped home. Finding their proper villages was not easy. At each such village, the news was spread that the Space Vikings would hereafter pay for what they received.
 
 ===Chinese===
+
 本地人的问题也同样复杂。本地人说的话算是泰拉通用语（Lingua Terra）的一种——第三世纪从太阳系（Sol system）出走的那支人类，后裔们个个如此——只不过是勉强才能听懂的一种。在文明星球上，这门语言早已在缩微图书和录音带里原封不动地凝固下来。可缩微图书离了电力读不成，录音带离了电力听不成，而塔尼丝丢掉电力已经很久了。
 
 斯帕索和瓦尔肯海恩绑来奴役的那些人，多数来自方圆五百英里之内的村落。约有一半人愿意被遣返回乡；给他们分发了刀子、工具、毯子，还有碎金属块——这些东西似乎是当地主要的价值标准和交换媒介——作为礼物，然后送他们回老家。要找准各家原本的村子可不容易。每到这样一处村落，都传开了同一个消息：太空维京人今后取用东西，一律付账。
-
----
 
 ===Original===
 The *Lamia* was overhauled as rapidly as possible. She was still far from being a good ship, but she was much closer to being one than before. She was fitted with the best detection equipment that could be assembled, and put on orbit; Alvyn Karffard took command of her, with some of Spasso’s officers, some of Valkanhayn’s, and a few from the *Nemesis*. Harkaman was intending to use her for retraining of all the *Lamia* and *Space Scourge* officers, and rotated them back and forth.
 The labor guards, a score in number, were relieved of their duties, issued Sword-World firearms, and given intensive training. The trade tokens, stamps of colored plastic, were introduced, and a store was set up where they could be exchanged for Sword-World items. After a while, it dawned on the locals that the tokens could also be used for trading among themselves; money seemed to have been one of the adjuncts of civilization that had been lost along Tanith’s downward path. A few of them were able to use contragravity hand-lifters and hand-towed lifter-skids; several were even learning to operate things like bulldozers, at least to the extent of knowing which lever or button did what. Give them a little time, Trask thought, watching a gang at work down on the spaceport floor. It won’t be many years before half of them will be piloting aircars.
 
 ===Chinese===
+
 *「拉弥亚号」*尽可能快地做了大修。她离一艘好船还差得远，但比先前近了一大截。船上装起了所能凑齐的最好探测设备，送上了轨道；阿尔文·卡法德出任她的指挥，手下的军官一部分来自斯帕索的人，一部分来自瓦尔肯海恩的人，还有几个是*「复仇女神号」*的。哈卡曼打算借她把*「拉弥亚号」*和*「太空天罚号」*的军官统统回炉重训，让他们来回轮换着上船。
 
-那二十名看守劳工的卫兵被撤了差，配发了剑世界火器，接受强化训练。贸易代币（trade tokens）——彩色塑料的印花——发了下去，还开设了一处铺面，可以拿它们兑换剑世界的物件。过了一阵，当地人渐渐醒悟，这些代币在他们彼此之间也能拿来交易；看来，货币也是塔尼丝一路下坡时丢掉的文明附属品之一。有几个人已经会使反重力手持升降器和手拉拖曳的升降滑橇；有几个甚至在学开推土机一类的东西——至少学到了知道哪根操纵杆、哪个按钮管什么用的地步。给他们一点时间吧，特拉斯克望着航天港地面上作业的一伙人，心里想。要不了几年，他们中间就会有一半人驾驶飞行车了。
-
----
+那二十名看守劳工的卫兵被撤了差，配发了剑世界火器，接受强化训练。贸易代币（trade tokens）——彩色塑料的印花——发了下去，还开设了一处铺面，可以拿它们兑换剑世界的物件。过了一阵，当地人渐渐醒悟，这些代币在他们彼此之间也能拿来交易；看来，货币也是塔尼丝一路下坡时丢掉的文明附属品之一。有几个人已经会使反重力手持升降器和手拉拖曳的升运滑板；有几个甚至在学开推土机一类的东西——至少学到了知道哪根操纵杆、哪个按钮管什么用的地步。给他们一点时间吧，特拉斯克望着航天港地面上作业的一伙人，心里想。要不了几年，他们中间就会有一半人驾驶飞行车了。
 
 ===Original===
 As soon as the *Lamia* was on orbital watch, the *Space Scourge* was set down at the spaceport and work started on her. It was decided that Valkanhayn would take her to Gram; enough *Nemesis* people would go along to insure good faith on his part, and to talk to Duke Angus and the Tanith investors. Baron Rathmore, and Paytrik Morland, and several other Wardshaven gentlemen-adventurers for the latter function; Alvyn Karffard to act as Valkanhayn’s exec, with private orders to supersede him in command if necessary, and Guatt Kirbey to do the astrogating.
@@ -2458,7 +2431,8 @@ As soon as the *Lamia* was on orbital watch, the *Space Scourge* was set down at
 “But, Otto; both ships?” That worried Trask. “Suppose Dunnan comes and finds nobody here but Spasso and the *Lamia*?”
 
 ===Chinese===
-*「拉弥亚号」*一上轨道值班，*「太空天罚号」*便降到航天港里，开工整修。已经议定，由瓦尔肯海恩驾她回格拉姆；船上要带上足够多的*「复仇女神号」*的人随行，一者担保他不生二心，二者去同安格斯公爵和塔尼丝投资人会谈。后一项差事，交给拉思莫尔男爵、佩特里克·莫兰，还有另外几位沃兹港的绅士冒险家；阿尔文·卡法德出任瓦尔肯海恩的副长，私下领有密令，必要时可夺其指挥权；领航则交给古特·柯比。
+
+*「拉弥亚号」*一上轨道值班，*「太空天罚号」*便降到航天港里，开工整修。已经议定，由瓦尔肯海恩驾她回格拉姆；船上要带上足够多的*「复仇女神号」*的人随行，一者担保他不生二心，二者去同安格斯公爵和塔尼丝投资人会谈。后一项差事，交给拉思莫尔男爵、佩特里克·莫兰，还有另外几位沃兹港的绅士冒险者；阿尔文·卡法德出任瓦尔肯海恩的副长，私下领有密令，必要时可夺其指挥权；领航则交给古特·柯比。
 
 「我们先得带*「复仇女神号」*和*「太空天罚号」*出去，干一票大的，」哈卡曼说。「总不能让*「太空天罚号」*空着舱回格拉姆。等拉思莫尔男爵、瓦尔普里勋爵（Lord Valpry）他们去同安格斯公爵和塔尼丝投资人谈的时候，光凭几卷塔尼丝的旅行影片，可远远不够。他们得能拿得出凭据，证明塔尼丝在出产。再说，咱们自己也该有点自己的钱投进去。」
 
@@ -2675,8 +2649,6 @@ Unfortunately, the city had been built since the fall of the Federation and the 
 
 不幸的是，这座城是联邦倾覆、随后又从蛮荒中爬起来的那些年代里建起来的，大半用的是木头。火几乎立刻就着了起来，到第二天将尽，全城已几乎尽在火中。他们飞出大气层之后，望远镜屏幕上仍望得见它——起先是一道黑色污痕，待转动的行星把它载入夜面，又成一片骇人的红光。
 
----
-
 ===Original===
 
 “It was a filthy business.”
@@ -2704,8 +2676,6 @@ Harkaman nodded. “Robbery and murder always are. You don’t have to ask me wh
 「不。若是留了下来，我会在每一个钟头里巴望着，巴望自己在干的正是如今干的这件事。这个，我想我习惯得来。」
 
 「我想你习惯得了。至少，你没把口粮吐出来。我头一回出征可没守住，还为这事做了一年噩梦。」他把咖啡杯还给机器人，站起身来。「歇上两个钟头。然后到军医那儿领几粒解醇维生素药丸（alcodote-vitamin pills）。东西一入库安顿妥当，全船上下到处都会开起庆功会，每一场我们都得到场露个面，喝上一杯，说一句『干得好，伙计们。』」
-
----
 
 ===Original===
 
@@ -2889,8 +2859,6 @@ Harkaman depressed a button in front of him. “What I said; dictatorship, with 
 
 「企业国家（Corporate State），古地球前原子纪元第一世纪的老玩意儿。驼鹿本尼（Benny the Moose）那一套，」哈卡曼说。「咱们全体下去，同他们当面谈谈。」
 
----
-
 ===Original===
 
 When they were sure that the public had been warned to make no resistance, the *Nemesis* went down to two miles, bulking over the center of the city. The buildings were low by the standards of a contragravity-using people, the highest barely a thousand feet and few over five hundred, and they were more closely set than Sword-Worlders were accustomed to, with broad roadways between. In several places there were queer arrangements of crossed roadways, apparently leading nowhere. Harkaman laughed when he saw them.
@@ -2987,8 +2955,6 @@ Harkaman snorted impolitely. Evidently he’d seen economic systems like that be
 
 「是吗？这个嘛，你们有两艘大型飞船、六艘小型艇。你们有核武器，这颗行星上谁都没有的东西。你们有反重力，在这里它几乎只是个传说。而另一方面，我们有一百五十万地面部队、喷气式飞机、装甲车辆和化学武器。只要你们肯承担进攻斯托尔戈兰之举，我们就把这支武力全部交由你们调遣；达格罗将军将依你们的指令统率他们。我们唯一的请求是：等你们把斯托尔戈兰的藏金装上舰船之后，让我们的部队留在那里，占有那个国家。」
 
----
-
 ===Original===
 
 That was all there was to that meeting. There was a second one; only Trask, Harkaman and Sir Paytrik Morland represented the Space Vikings, and the Eglonsby government was represented by President Pedrosan and General Dagró. They met more intimately, in a smaller and more luxurious room in the same building.
@@ -3049,8 +3015,6 @@ That was all there was to that meeting. There was a second one; only Trask, Hark
 
 「我们还会宣布，贡金中一大部分将以军事装备抵充，」达格罗补充道。「这样就能解释，我们的大炮和坦克为什么正在装上贵方的反重力车辆。」
 
----
-
 ===Original===
 
 When the Stolgonian embassy was seized by the Space Vikings, the ambassador asked to be taken at once to their leader. He had a proposition: If the Space Vikings would completely disable the army of Eglonsby and admit Stolgonian troops when they were ready to leave, the invaders would bring with them ten thousand kilos of gold. Trask affected to be very hospitable to the offer.
@@ -3074,8 +3038,6 @@ The four seaports from whence the Stolgonian invasion of Eglonsby was to have be
 对斯托尔戈兰的进攻，在他们抵达埃格隆斯比上空后的第五天清晨打响。破晓之前，六艘舰载艇出击，绕着行星的弧面兜了一个大圈，从北面突入，三处藏金库每处两艘。雷达终究还是发现了它们，但为时已晚，来不及组织任何有效的抵抗。三处金库中有两处甚至一枪未发便告易手；到上午过半，三处都已炸开，金条和铸币正被往外搬运。
 
 斯托尔戈兰原定用来发起入侵埃格隆斯比的那四座海港，被核轰炸「清除」了。「清除」是个体面的字眼，特拉斯克想；这个词里听不到爆心四周那些尚存一息者——断肢的、烧灼的、失明的——的惨叫的半点回声。*「复仇女神号」*与*「太空天罚号」*以登陆艇和两舰本阵，把埃格隆斯比的部队送上了斯托尔戈诺波利斯（Stolgonopolis）。当那些人伴随惯常的种种暴行洗劫该城时，太空维京人正把黄金和其余一切价值超乎寻常的物件装上飞船。
-
----
 
 ===Original===
 
@@ -3213,7 +3175,7 @@ The ground operation was a nightmare of a different sort. He went down in a comm
 
 这时，导弹开始从行星上腾起。瓦尔肯海恩的探测军官正设法锁定发射来源。就在他忙活的当口，一个瓜状的大玩意儿从*「复仇女神号」*上抛落下来，而在那跳动不定、被辐射扭曲的舰际屏幕里，哈卡曼的影像正在大笑。
 
-「地狱燃烧弹（hellburner）刚放了出去；目标在南纬五十度、日出线以东二十五度一带。那些导弹就是打那儿来的。」
+「地狱燃烧弹刚放了出去；目标在南纬五十度、日出线以东二十五度一带。那些导弹就是打那儿来的。」
 
 反导弹朝那只金属大瓜疾追而去；防御导弹由机器人发射，迎头拦击。地狱燃烧弹的轨迹先是留下一个个在无空气太空中胀大的红橙色光球，待它进入大气层，又留下一串火团。它消失在日落线那头的黑暗里，随即自己造出了一片阳光。那*就*是阳光；一场贝特太阳凤凰反应（Bethe solar-phoenix reaction），而且会自行持续好几个钟头。他希望它没有落在离他们目标一千英里以内的地方。
 
@@ -3285,8 +3247,6 @@ Boake Valkanhayn would command her on the voyage to and from Gram. Since Beowulf
 
 往返格拉姆的航程，将由博克·瓦尔肯海恩指挥此舰。自贝奥武夫一役以来，特拉斯克不但不再厌恶此人，反倒开始佩服起他来。他也曾是个好汉，后来厄运临头——那厄运只有一部分是他自找的——他索性自暴自弃，什么都不在乎了。如今他又重新把持住了自己。这一点，从他们在天照降落后就开始显露出来。他穿着越来越齐整，谈吐越来越合乎语法；看着越来越像太空人，越来越少像酒馆里的醉汉。他一发号令，部下便闻风而动。他曾反对劫掠贝奥武夫，但那不过是他身上那个偷鸡贼的垂死挣扎。进场时他是怕的；哼，谁又不怕，除了几个仗着无知逞勇的新兵蛋子。可他进去了，把他的船指挥得有声有色，在炸弹和导弹交织的地狱里死死守住裂变材料厂上空的阵位，而且在拔升离场之前，他还查点明白：下去的人凡还活着的，一个不落全上了船。
 
----
-
 ===Original===
 
 He was a Space Viking again.
@@ -3342,8 +3302,6 @@ The kreggs continued to thrive, after the *Space Scourge* departed. Several calv
 这些本地人里，有一些正在学开简单的机器，还有少数几个已经能驾驶加装了完善保险装置的反重力车辆。昔日的奴隶监工，如今全都在新组建的一个步兵团里当上了军士和少尉，贸易镇国王还借调了几名去操练他自己的军队。机修车间里哪位天才把一支火绳枪改成了燧发枪，还把改法教给了当地的枪匠。
 
 *「太空天罚号」*启程之后，克雷格兽们继续兴旺。生下了好几头牛犊，看上去都还不错；塔尼丝和凯佩拉两星的生物化学，可以放心地说是彼此相合。特拉斯克对它们寄予厚望。每艘维京船都自备肉类培养槽，可培养肉人人都吃腻，鲜肉又永远紧俏。他指望有朝一日，克雷格牛肉会成为来塔尼丝靠港的船只采办的一项货品，那些长毛牛皮说不定还能在剑世界打开销路。如今已有反重力驳船定期往返于里文顿和贸易镇之间，空中货车（air-lorries）则把一个个村落连缀起来。贸易镇的船夫们时不时闹上一场，抗议这种不公平的竞争。而在里文顿城里，推土机、电铲和机械手昼夜赶工，城市上空总有一团不断升腾的尘雾。
-
----
 
 ===Original===
 
@@ -3469,15 +3427,13 @@ The Count of Newhaven, the Duke of Bigglersport, and the Lord of Northport, all 
 
 ===Chinese===
 
-拉思莫尔男爵留在了格拉姆；罗尔夫·亨默丁也留了下来。其余的绅士冒险者（gentlemen-adventurers）全都回来了，个个顶着锃亮的新贵族头衔。趁两艘船入轨的当口，他从他们口中得知了*「复仇女神号」*启航之后格拉姆发生的一切。
+拉思莫尔男爵留在了格拉姆；罗尔夫·亨默丁也留了下来。其余的绅士冒险者全都回来了，个个顶着锃亮的新贵族头衔。趁两艘船入轨的当口，他从他们口中得知了*「复仇女神号」*启航之后格拉姆发生的一切。
 
 安格斯公爵宣布有意把塔尼丝冒险计划继续办下去，并在戈拉姆船厂开工建造一艘新船。这一着顺理成章地解释了入侵格拉斯皮斯的一切筹备活动，把奥姆弗雷公爵骗了个严实。奥姆弗雷自己也早已开工造船；他倾注公爵领的全部资财，一心要赶在安格斯那艘之前完工升空。沃兹港的入侵军打进格拉斯皮斯时，那船上正赶得如火如荼；如今她作为王家海军的一员战舰，行将完工。奥姆弗雷公爵逃到了迪德雷克斯堡；安格斯的部队进逼这后一个公爵领时，他再次出逃，这回逃出了行星。他如今正在他妻子的叔父、奥特克莱尔国王的宫廷里，啃着流亡的苦面包。
 
 新黑文伯爵、比格勒斯港公爵和诺斯港领主本就赞成建立行星君主国，当即奉安格斯为自己的君主。迪德雷克斯堡公爵也照此办理，不过是有刀架在脖子上。还有许多封建巨头拒绝交出主权。那也许意味着兵戎相见，但佩特里克·莫兰——如今已是莫兰男爵——对此大表怀疑。
 
 「是*「太空天罚号」*把这股势头止住的，」他说。「他们一听说这边的基地，一看到我们运回格拉姆的都是些什么，就纷纷回心转意了。往后，只有安格斯国王的臣民才容许向塔尼丝冒险计划投资。」
-
----
 
 ===Original===
 
@@ -3495,7 +3451,7 @@ As for accepting King Angus’ annexation of Tanith and accepting his sovereignt
 
 「我想，国王总该知道，我到这边来，不是为了疗养，也不是为他牟利吧？」*「太空天罚号」*入轨期间的一次屏上通话里，他这样问瓦尔普里勋爵。「我在外面的正事，是安德雷·邓南。」
 
-「哦，那当然，」那位沃兹港贵族答道。「实不相瞒，他明明白白对我说过：你要是把他表侄的脑袋用有机玻璃浇成一方送去，他就再乐意不过了。邓南干下的事，也伤了他的荣誉。君临一国的亲王，对这种事从来嗅不出半点幽默。」
+「哦，那当然，」那位沃兹港贵族答道。「实不相瞒，他明明白白对我说过：你要是把他侄子的脑袋用有机玻璃浇成一方送去，他就再乐意不过了。邓南干下的事，也伤了他的荣誉。君临一国的亲王，对这种事从来嗅不出半点幽默。」
 
 「那他知不知道，邓南迟早会来攻打塔尼丝？」
 
@@ -3658,8 +3614,6 @@ The Gilgamesh priest shrugged. “It is as Yah the Almighty wills,” he said, t
 
 那位吉尔伽美什神父耸了耸肩。「全能的亚（Yah）要如此，便如此，」说着，他精神略为一振。「切尔莫什人是异教徒，拜的是假神。太空维京人洗劫了他们的神庙，把它夷为平地；把那些雕刻的偶像与可憎之物掳掠一空。我们的人可以作证，那些偶像崇拜者中间一片哀号悲泣。」
 
----
-
 ===Original===
 
 So that was the first entry on the Big Board. It covered, optimistically, the whole of one wall in his office, and for some time that one chalked note about the raid on Chermosh, and the date, as nearly as it could be approximated, looked very lonely on it. The captain of the *Black Star* brought back material for a couple more. He had put in on several planets known to be temporarily occupied by Space Vikings, to barter loot, give his men some time off-ship, and make inquiries, and he had names for a couple of planets raided by the blue crescent ship. One was only six months old.
@@ -3686,7 +3640,7 @@ The owner-captain of the *Alborak* had something to add, when he brought his shi
 That was something to know. He thanked the Space Viking, and then asked:
 ===Chinese===
 
-「差不多两年前，在贾格纳特，」他说。*「企业号」*当时在轨道上，做些小修小补。我同那人见过几面。模样跟那些画像一模一样，只是如今蓄了一撮尖尖的短须。他销掉了一大批赃物。日用百货、宝石和半宝石、一大批瞧着像出自哪个新蛮族国王宫殿的雕花镶嵌家具，还有些神庙里的东西。佛教的；有两尊巨大的黄金大佛（Dai-Butsu）。他的部下见人就请酒。有几个领口以上黑得厉害，像是不久前刚在热星行星上待过。他还带来一大批印何阗（Imhotep）毛皮要脱手，简直是妙不可言的货色。」
+「差不多两年前，在贾格纳特，」他说。「*「企业号」*当时在轨道上，做些小修小补。我同那人见过几面。模样跟那些画像一模一样，只是如今蓄了一撮尖尖的短须。他销掉了一大批赃物。日用百货、宝石和半宝石、一大批瞧着像出自哪个新蛮族国王宫殿的雕花镶嵌家具，还有些神庙里的东西。佛教的；有两尊巨大的黄金大佛（Dai-Butsu）。他的部下见人就请酒。有几个领口以上黑得厉害，像是不久前刚在热星行星上待过。他还带来一大批印何阗（Imhotep）毛皮要脱手，简直是妙不可言的货色。」
 
 「什么样的修补？战损吗？」
 
@@ -3795,8 +3749,6 @@ The Tanith locals were studying, too. In the first year, Trask had gathered the 
 这两颗星球要拥有自己的超空间飞船，还得再有几年。在此期间，两家都是好主顾，而且正迅速变成好朋友。一批天照和贝奥武夫的青年已经来到塔尼丝，研习各种技术。
 
 塔尼丝的本地人也在求学。头一年，特拉斯克从每个村落挑出十岁到十二岁中间较聪明的男孩，开始教导他们。过去这一年，他又把其中最出挑的送到格拉姆上学去了。再过五年，他们就会学成归来执教；在此期间，他从格拉姆延请教师来塔尼丝。贸易镇办起了一所学校，几个较大的村落里也各有学堂，里文顿还有一处几乎称得上学院的地方。再过十年上下，塔尼丝就有底气僭称文明之列了。
-
----
 
 ===Original===
 
@@ -3909,8 +3861,6 @@ He wondered why His Majesty didn’t stop Lionel of Newhaven from sending the *B
 「至于对*「蓝彗星号」*的抱怨；只要这条船为新黑文伯爵所有、由他运营，而伯爵又是塔尼丝冒险计划的股东，她就有充分的权利来这里通商。」
 
 他不明白，陛下为什么不索性拦住新黑文的莱昂内尔，不许他把*「蓝彗星号」*开出格拉姆。等她下一次进港，他从她的船长嘴里弄清了缘由。
-
----
 
 ===Original===
 
@@ -4048,13 +3998,12 @@ After some hasty preparations, Trask recorded a reply. He was sitting on a thron
 “We must, however, reject absolutely any efforts on his part to dictate the internal policies of our realm of Tanith. It is our earnest hope,”﻿—dammit, he’d said “earnest,” he should have thought of some other word﻿—“that no act on the part of his Majesty the King of Gram will create any breach in the friendship existing between his realm and ours.”
 
 ===Chinese===
+
 匆匆准备了一番之后，特拉斯克录制了答复。他自己也端坐在一张王座上，头戴一顶同安格斯国王同样华贵的王冠，身披黑白两色的印何阗裘袍。
 
 「朕，卢卡斯，塔尼丝亲王，」他如此起头，「十分愿意承认格拉姆国王——昔日的沃兹港公爵——的宗主权。朕诚挚期望，如有可能，与格拉姆国王保持和平友好，并与国王及其臣民开展贸易往来。
 
 「然而，凡他试图对朕之塔尼丝领地的内政发号施令，朕必断然拒斥。朕诚挚期望，」——该死，又用了『诚挚』，本该另想一个别的词——「格拉姆国王陛下方面不会有任何举动，在他之国度与朕之国度既存的友谊间造成裂痕。」
-
----
 
 ===Original===
 Three months later, the next ship, which had left Gram while King Angus’ summons was still in hyperspace, brought Baron Rathmore. Shaking hands with him as he left the landing craft, Trask wanted to know if he’d been sent out as the new Viceroy. Rathmore started to laugh and ended by cursing vilely.
@@ -4116,6 +4065,7 @@ He shook his head, “I have a throne, here on Tanith. On Gram I want nothing. I
 Rathmore shrugged. “I was afraid that would be it,” he said. “Well, I offered my sword; I won’t take it back. I can help you in what you’re doing on Tanith.”
 
 ===Chinese===
+
 「乔里斯公爵对此作何感想？」比格勒斯港公爵是弗拉维娅王后的兄弟。「我敢说，他心里不见得痛快。」
 
 「他眼下做的，是招募雇佣兵，采买作战反重力装备。卢卡斯，你为什么不回来？你不知道如今你在格拉姆是何等的声望。人人都会聚拢到你麾下。」
@@ -4123,8 +4073,6 @@ Rathmore shrugged. “I was afraid that would be it,” he said. “Well, I offe
 他摇了摇头。「我在塔尼丝这里有一张王座。在格拉姆，我别无所求。安格斯落得这般下场，我很惋惜，我原以为他会是个好国王。可既然他已经成了一个让人忍无可忍的国王，格拉姆的贵族和百姓就得靠自己的力量摆脱他。我在这儿有我自己的使命。」
 
 拉思莫尔耸了耸肩。「我就怕是这么个答复，」他说。「也罢，剑我既已献出，就不收回。你在塔尼丝做的事，我都能帮上一把。」
-
----
 
 ===Original===
 The captain of the free Space Viking *Damnthing* was named Roger-fan-Morvill Esthersan, which meant that he was some Sword-Worlder’s acknowledged bastard by a woman of one of the Old Federation planets. His mother’s people could have been Nergalers; he had coarse black hair, a mahogany-brown skin, and red-brown, almost maroon, eyes. He tasted the wine the robot poured for him and expressed appreciation, then began unwrapping the parcel he had brought in.
@@ -4190,13 +4138,12 @@ They played off the tapes that evening. They weren’t particularly informative.
 “I wondered about that, too.” Harkaman frowned. “This town where he landed seems, such as it was, to have been the planetary capital. They just landed, pretending friendship, which I can’t see why they needed to pretend, and then began looting and massacring. There wasn’t anything of real value there; all they took was what the men could carry themselves or stuff into their landing craft, and they did that because they have what amounts to a religious taboo against landing anywhere and leaving without stealing something. The real loot was at these two other towns; a steel mill and big stocks of steel at one, and all that skunk-apple oil at the other. So what did they do? They dropped a five-megaton bomb on each one, and blew both of them to Em-See-Square. That was a terror-raid pure and simple, but as Boake inquires, just who were they terrorizing? If there were big cities somewhere else on the planet, it would figure. But there aren’t. They blew out the two biggest cities, and all the loot in them.”
 
 ===Chinese===
+
 「一听就是邓南的做派，」休·拉思莫尔（Hugh Rathmore）厌恶地说。「他简直是杀性大发。布莱克克利夫家的坏血统。」
 
 「这事里有些古怪，」博克·瓦尔肯海恩说。「要说这是一场恐吓性劫掠，我认；可他究竟想吓唬谁，倒要去问欣嫩谷了。」
 
-「这一点我也纳闷。」哈卡曼皱起眉头。「他降落的这座镇子，不管多么寒碜，似乎便是这颗行星的都城。他们径直降落，佯装友好——我看不出他们有什么佯装的必要——接着便动手抢掠屠杀。那里并没有什么真正值钱的财物；他们掳走的，尽是兵卒们自己扛得动、塞得进登陆艇的东西；而他们之所以还要掳，是因为他们奉着一条近乎宗教禁忌的规矩：在什么地方降落，不偷走点什么就离开，是万万不可的。真正的赃财在那另外两座镇子上：一座有钢厂和大批钢材存栈，另一座堆着全部那些臭鼬果（skunk-apple）油。那么他们干了什么？他们往每座镇子各丢了一颗五百万吨级的炸弹，把两座镇子统统炸成了埃姆-西-平方。那是不折不扣的恐吓性劫掠，可是照博克的问法：他们究竟在恐吓谁？倘若这颗行星别处还有大城市，倒还讲得通。偏偏没有。他们炸掉的，正是最大的两座城，连同城中全部的赃财。
-
----
+「这一点我也纳闷。」哈卡曼皱起眉头。「他降落的这座镇子，不管多么寒碜，似乎便是这颗行星的都城。他们径直降落，佯装友好——我看不出他们有什么佯装的必要——接着便动手抢掠屠杀。那里并没有什么真正值钱的财物；他们掳走的，尽是兵卒们自己扛得动、塞得进登陆艇的东西；而他们之所以还要掳，是因为他们奉着一条近乎宗教禁忌的规矩：在什么地方降落，不偷走点什么就离开，是万万不可的。真正的赃财在那另外两座镇子上：一座有钢厂和大批钢材存栈，另一座堆着全部那些臭鼬果（skunk-apple）油。那么他们干了什么？他们往每座镇子各丢了一颗五百万吨级的炸弹，把两座镇子统统炸成了埃姆-西-平方。那是不折不扣的恐吓性劫掠，可是照博克的问法：他们究竟在恐吓谁？倘若这颗行星别处还有大城市，倒还讲得通。偏偏没有。他们炸掉的，正是最大的两座城，连同城中全部的赃财。」
 
 ===Original===
 “Then they wanted to terrorize somebody off the planet.”
@@ -4410,8 +4357,6 @@ Then the screen went blank. In the telescopic screen, the other ship came on unf
 
 「好，扑上去！有什么家伙全给她！」
 
----
-
 ===Original===
 
 They didn’t need the order; Vann Larch was speaking rapidly into his hand-phone, and Alvyn Karffard was hurling his voice all over the *Nemesis*, warning of sudden deceleration and direction change, and while he was speaking, things in the command room began sliding. In the telescopic screen, the other ship was plainly visible; he could see the oval patch of black with the blue crescent, and in his screen Dunnan would be seeing the sword-impaled skull of the *Nemesis*.
@@ -4437,10 +4382,9 @@ A man in space armor was looking out of the screen. That was bad, if they had to
 
 ===Chinese===
 
-又一艘船，大小同奥托·哈卡曼的*「科丽桑德二世号」（Corisande II）*相仿，正逼近过来；她的舰徽是一只染着红指甲的纤纤素手，拈一根线吊着一颗行星。两船对冲，在彼此之间栽出一座转瞬即逝的火之花的花园；它们拿火炮互轰，随即又彼此掠开。与此同时，保罗·科雷夫正收到第三艘船——那艘残废的——发来的脉冲电码信号；是一组通联屏频率组合。特拉斯克边收边把组合敲了进去。
+又一艘船，大小同奥托·哈卡曼的*「科丽桑德二世号」*相仿，正逼近过来；她的舰徽是一只染着红指甲的纤纤素手，拈一根线吊着一颗行星。两船对冲，在彼此之间栽出一座转瞬即逝的火之花的花园；它们拿火炮互轰，随即又彼此掠开。与此同时，保罗·科雷夫正收到第三艘船——那艘残废的——发来的脉冲电码信号；是一组通联屏频率组合。特拉斯克边收边把组合敲了进去。
 
 一个穿太空装甲服的男人正从屏幕里望着这边。这可不是好兆头——万一连他们也得在指挥室里穿上密闭服的话。他们还有空气；他的头盔摘了，却仍连着，向后掀开在脑后。他的胸甲上有一枚徽记：一头龙状巨兽蜷着尾巴踞在一颗行星上，顶上一顶王冠。他有一张瘦削高颧的脸，两眼之间一道竖纹，唇上一撮修剪得整整齐齐的金黄短髭。
-
 
 ===Original===
 
@@ -4490,8 +4434,6 @@ Which made the *Victrix* practically a stationary target. He yelled over his sho
 「*「企业号」*过来了！」卡法德大吼，字缝里还夹着一串渎神辱圣的粗话作点缀。「她给我们甩了个发卡弯。」
 
 「那就想招收拾她！」
-
----
 
 ===Original===
 
@@ -4646,8 +4588,6 @@ From Trask’s viewpoint, it wasn’t ridiculous at all. He merely mentioned tha
 
 在特拉斯克看来，这一点也不荒唐。他只是提了一句，说安德雷·邓南是个精神失常的疯子，便不再往下说了。
 
----
-
 ===Original===
 
 The *Victrix* was not completely unrepairable, although quite beyond the resources at hand. A fully equipped engineer-ship from Marduk could patch her hull and replace her Dillinghams and her Abbot lift-and-drive engines and make her temporarily spaceworthy, until she could be gotten to a shipyard. They concentrated on repairing the *Nemesis*, and in another two weeks she was ready for the voyage.
@@ -4682,7 +4622,7 @@ The Mardukans talked a lot about democracy. They thought well of it; their gover
 
 「不，我看不会。大家只会惊得目瞪口呆——原来太空维京人并不是身高十二英尺、像琐罗亚斯德的鬼东西兽（damnthing）一样长着三只角、像法夫纳曼提克尔兽（Fafnir mantichore）一样拖着条带刺尾巴的怪物——光顾着吃惊，再小的出入就一概注意不到了。从长远看，说不定还有好处。埃德瓦德王储会喜欢你的太空维京人。他非常反对阶级分野和种姓偏见。他说，非得把这些清除干净，民主才能真正运转起来。」
 
-马杜克人满口谈民主。他们对民主评价很高；他们的政府是代议制民主。同时也是世袭君主制——如果这两样搁在一起还能自圆其说的话。
+马杜克人满口谈民主。他们对民主评价很高；他们的政府是代议制民主。同时也是世袭君主制——如果这两样搁在一起还能自圆其说的话。特拉斯克试图解释剑世界的政治与社会结构，在本特里克那里同样遭遇了不解。
 
 「嗐，这在我听来分明就是封建制度嘛！」
 
@@ -4691,8 +4631,6 @@ The Mardukans talked a lot about democracy. They thought well of it; their gover
 「那么，要是某个男爵领的子民造反呢？国王难道不会派兵去支援男爵吗？」
 
 「哪儿来的兵？除了贴身卫队，再加上维持王都治安、守卫王家领地的那点人手，国王手里一个兵也没有。他若要兵，得向大贵族去讨；大贵族得向他们的封臣男爵去讨，男爵再征召自己的子民来出兵。」这也是人们对格拉姆的安格斯国王不满的又一条根由；他一直在雇星外雇佣兵扩充兵力。「再说，子民们也不会帮着别家男爵去压迫他的子民；下一个说不定就轮到自家头上。」
-
----
 
 ===Original===
 
@@ -4757,8 +4695,6 @@ He wished Otto Harkaman were there. All he knew of history was the little he had
 「嗐，人民*就*是政府嘛。人民绝不会立法把自己变成奴隶。」
 
 他真希望奥托·哈卡曼此刻在场。他对历史的全部所知，无非是读哈卡曼的几本书得来的那一点，再加上舰上超空间里、在里文顿的夜晚那些漫无边际的长谈。可是他确信，哈卡曼准能举出成百上千个实例，发生在几十颗星球上、绵延十多个世纪，那里的人民恰恰就干出了这种事，而且直到无可挽回之后，仍然不明白自己干了什么。
-
----
 
 ===Original===
 
@@ -4864,11 +4800,9 @@ The process of getting into orbit took them around the planet several times, and
 「特拉斯克亲王，我深感欣悦——首先，我承认，是为我宗亲本特里克亲王平安归来；其次，是有幸结识一位深受我同侪君主、格拉姆的安格斯国王信任的人。你为我堂弟、为他的军官和士兵们所做的一切，我永怀感激。你在这颗行星上逗留期间，务必下榻宫中；我正为你的接待事宜下令，并希望你今晚正式觐见。」他略一迟疑。「格拉姆；那是剑世界诸星之一，对不对？」又是一阵短暂的迟疑。「你当真是个太空维京人吗，特拉斯克亲王？」
 也许他原以为，太空维京人个个头上长三只犄角、屁股拖条尖刺尾巴，往那儿一站足有十二英尺高吧。
 *「复仇女神号」*入轨花了好几个小时。本特里克大部分时间都泡在通话隔间里，出来时满脸如释重负。
-「欧德姆布拉上的事，不会有人跟你过不去，」他告诉特拉斯克。「将会成立一个调查委员会。恐怕我不得不把你牵扯进去。那还不仅仅是为了欧德姆布拉的战事；从太空事务大臣往下，人人都想听听你对邓南这个家伙都了解些什么。同你一样，我们都盼着他已经连同他的旗舰一起化作埃姆-西-平方了，只是这话不能想当然。我们有十几颗贸易星球要保护，他已经劫过其中一大半了。」
+「奥德姆布拉上的事，不会有人跟你过不去，」他告诉特拉斯克。「将会成立一个调查庭。恐怕我不得不把你牵扯进去。那还不仅仅是为了奥德姆布拉的战事；从太空事务大臣往下，人人都想听听你对邓南这个家伙都了解些什么。同你一样，我们都盼着他已经连同他的旗舰一起化作埃姆-西-平方了，只是这话不能想当然。我们有十几颗贸易星球要保护，他已经劫过其中一大半了。」
 入轨的过程带着他们绕行星转了好几圈，每绕一圈，景象都更令人惊叹。当然，马杜克人口将近二十亿，而且自第四世纪初次殖民以来，文明一脉相承，中间从未插入过新蛮主义的断层。即便如此，太空维京人们望着望远镜屏幕里的景象，也个个惊愕不已——却又死撑着不肯显露分毫。
 「瞧那座城！」佩特里克·莫兰爵士低声道。「文明星球我们成天挂在嘴上，可我从没想到它们竟是这副模样。好家伙，这么一比，埃克斯卡利伯都成塔尼丝啦！」
-
----
 
 ===Original===
 
@@ -4922,8 +4856,6 @@ Or, the more people will be convinced that the Government had something to hush 
 「哦，随他们嚷嚷去，」本特里克答道。「政府拖得越久，等真相公布之日，他们就越是要贻笑大方。」
 再不然，便是会有越来越多的人认定：政府确有见不得人的东西要捂，才不得不花时间编造一套说得圆的说辞。这个念头他闷在了心里。这是他们的政府；他们怎么治理失当，是他们自己的事。他发觉这里没有调酒机器人，只得唤人类仆役送酒来，于是打定主意，从*「复仇女神号」*上调几台机器人下来给自己用。
 
----
-
 ===Original===
 
 The formal presentation would be in the evening; there would be a dinner first, and because Trask had not yet been formally presented, he couldn’t dine with the King, but because he was, or claimed to be, Viceroy of Tanith, he ranked as a chief of state and would dine with the Crown Prince, to whom there would be an informal introduction first.
@@ -4949,7 +4881,7 @@ King Mikhyl wore a golden crown topped by the planetary emblem, which must have 
 
 「他倒真该当上一阵子。」
 他倒真该去看看太空维京人劫掠过的星球是什么光景。
-餐桌上手那一段坐的，大多是外交官——奥丁、巴德尔、伊西斯、伊什塔尔（Ishtar）和阿顿等文明世界的大使。毫无疑问，他们倒并不真指望看见犄角和尖刺尾巴，甚至连纹身和鼻环也不曾指望；可话说回来，太空维京人终归不过是一路新蛮族，不是吗？但另一面，他们都看过*「复仇女神号」*的影像、听人描述过她的模样，听说过欧德姆布拉的那场舰战，也听说过这位特拉斯克亲王——太空维京亲王，这个名头听着已够文明了——救下了一条性命，而这条性命同王位之间只隔着三条人命，其中一条已近风烛残年。他们还听说了他同米基尔国王屏幕对谈的事。于是整个席间他们对他礼敬有加，列队前往御座厅时，又个个想法子往他身边凑。
+餐桌上手那一段坐的，大多是外交官——奥丁、巴德尔、伊西斯、伊什塔尔（Ishtar）和阿顿等文明世界的大使。毫无疑问，他们倒并不真指望看见犄角和尖刺尾巴，甚至连纹身和鼻环也不曾指望；可话说回来，太空维京人终归不过是一路新蛮族，不是吗？但另一面，他们都看过*「复仇女神号」*的影像、听人描述过她的模样，听说过奥德姆布拉的那场舰战，也听说过这位特拉斯克亲王——太空维京亲王，这个名头听着已够文明了——救下了一条性命，而这条性命同王位之间只隔着三条人命，其中一条已近风烛残年。他们还听说了他同米基尔国王屏幕对谈的事。于是整个席间他们对他礼敬有加，列队前往御座厅时，又个个想法子往他身边凑。
 米基尔国王头戴金冠，冠顶立着行星徽，那分量怕抵得上两顶作战头盔；一身毛边礼袍，怕也比一整套太空装甲服还沉。不过，比起格拉姆的安格斯一世的王权礼服来，这些都还算不上繁缛。他起身握住本特里克亲王的手，唤他『亲爱的堂弟』，称许他奋战之勇、脱险之幸。这一来，军事法庭的种种议论都堵死了，特拉斯克想。他仍旧站着同特拉斯克握手，称他为『我和我王室推重的朋友』。第一人称单数；这准惹得有些人眉毛直往上挑。
 
 ===Original===
@@ -4963,8 +4895,6 @@ After half an hour, a posse of court functionaries approached and informed him t
 随后国王落座，满殿之人鱼贯登上御台受见；终于礼成，国王起驾先行，近侍扈从紧随，穿行于躬身行礼、屈膝请安的朝臣之间，出了宽阔的大门。隔了合乎体统的一段时间，埃德瓦德王储引着他和本特里克亲王循同一路线而行，其余人等缀在后面，穿过大厅来到舞厅，那里有轻柔的音乐和茶点。这同埃克斯卡利伯的一场宫廷招待会没有太大分别，只是酒水和餐前小点一概由人类仆役递送。
 他心里捉摸，格拉姆的安格斯一世这会儿又在办着什么样的宫廷典礼。
 半小时后，一小队宫廷事务官趋前禀告：陛下龙心嘉悦，命特拉斯克亲王赴内室觐见。四座闻之，响起一片清晰的抽气声；本特里克亲王和王储都竭力憋着，不敢笑得太开。显见这种事不常有。他随事务官们步出舞厅，其余所有人的目光都一路跟了出去。
-
----
 
 ===Original===
 
@@ -5024,8 +4954,6 @@ So he must tell his tale, so worn and smooth, again. King Mikhyl’s cigar went 
 「那等你真把他杀了；然后呢？」
 「我会接着干下去，设法把塔尼丝建成一颗文明星球。迟早有一天，我会同安格斯国王多吵出那么一场架，到那时，我们就该是塔尼丝的卢卡斯一世陛下，要端坐御座、接见朕的臣民了。等我摘得下王冠，能同几个唤我『船友』而不唤我『陛下』的人说说话，我才高兴呢。」
 
----
-
 ===Original===
 
 “Well, it would violate professional ethics for me to advise a subject to renounce his sovereign, of course, but that might be an excellent thing. You met the ambassador from Ithavoll at dinner, did you not? Three centuries ago, Ithavoll was a colony of Marduk﻿—it seems we can’t afford colonies, any more﻿—and it seceded from us. Ithavoll was then a planet like your Tanith seems to be. Today, it is a civilized world, and one of Marduk’s best friends. You know, sometimes I think a few lights are coming on again, here and there in the Old Federation. If so, you Space Vikings are helping to light them.”
@@ -5063,7 +4991,7 @@ The King of Marduk nodded.
 ===Chinese===
 
 「我知道在好些星球上它是怎么发生的：战争。城市和工业的毁灭。幸存者困守废墟之间，光顾着保全自己的性命，顾不上保全文明的性命。随后，他们把怎样做文明人的一切知识丧失殆尽。」
-「那是灾变式的文明退化。还有一种侵蚀式的文明退化，它进行的时候，谁也不曾察觉。人人都为自己的文明、自己的财富和文化而自豪。可贸易在滑坡，进港的船一年比一年少。于是有了种种自吹自擂的高论，说什么行星自给自足——反正谁稀罕行星外的贸易呢？人人手里似乎都有钱，政府却老是破产。赤字开支——而政府必须掏钱去办的，永远是最紧要的社会事业。最紧要的一桩，自然就是收买选票，好让政府继续执政。政府要办成任何事情，都越来越难。
+「那是灾变式文明退化。还有一种侵蚀式文明退化，它进行的时候，谁也不曾察觉。人人都为自己的文明、自己的财富和文化而自豪。可贸易在滑坡，进港的船一年比一年少。于是有了种种自吹自擂的高论，说什么行星自给自足——反正谁稀罕行星外的贸易呢？人人手里似乎都有钱，政府却老是破产。赤字开支——而政府必须掏钱去办的，永远是最紧要的社会事业。最紧要的一桩，自然就是收买选票，好让政府继续执政。政府要办成任何事情，都越来越难。
 「士兵操练越来越疲沓，军服和武器没人保养。军士们傲慢无礼。城里越来越多的地段入夜便危险，继而连白天也危险了。新楼已多少年没起过一座，旧楼也再没有人修。」
 
 ===Original===
@@ -5212,8 +5140,6 @@ Trask nodded approvingly. “That’s the way a Sword-World noble would talk, Co
 
 特拉斯克赞许地点头。「剑世界的贵族就是这么说话的，史蒂文伯爵。」他说。
 
----
-
 ===Original===
 
 The Board of Inquiry, that afternoon, was more like a small and very sedate cocktail party. An Admiral Shefter, who seemed to be very high high-brass, presided while carefully avoiding the appearance of doing so. Alvyn Karffard and Vann Larch and Paytrik Morland were there from the *Nemesis*, and Bentrik and several of the officers from the *Victrix*, and there were a couple of Naval Intelligence officers, and somebody from Operational Planning, and from Ship Construction and Research & Development. They chatted pleasantly and in a deceptively random manner for a while. Then Shefter said:
@@ -5354,8 +5280,6 @@ He tried to explain the Sword-World feudal system to them. It was hard, he found
 
 他试着向他们解释剑世界的封建制度。他发现，把一件你一辈子习以为常的事物，讲给一个对它全然陌生的人听，实在不容易。
 
----
-
 ===Original===
 
 “But the government﻿—the sovereignty, since you don’t like the other word﻿—doesn’t do anything for the people!” one of the professors objected. “It leaves all the social services to the whim of the individual lord or baron.”
@@ -5443,8 +5367,6 @@ When the Crown Prince assented, he snapped on the screen and twiddled at the sel
 「他此刻正在德雷普林的人民福利党（People's Welfare Party）群众集会上讲话，」他说。「我可以打开给大家看看，好明白我的意思吗？」
 
 王储点头应允，他便啪地打开屏幕，拧动选择器。
-
----
 
 ===Original===
 
@@ -5662,13 +5584,14 @@ That afternoon, one of the gentlemen-attendants caught up with him; Baron Cragda
 “Well, we know a bit about you and your planet beforehand. There’s a large Gilgamesher colony here. You have a few on Tanith, haven’t you? Well, anything one Gilgamesher knows, they all find out, and ours are cooperative with Naval intelligence.”
 
 ===Chinese===
+
 当天下午，一名扈从侍臣赶上了他：倘若特拉斯克亲王能拨冗私下与克雷格代尔男爵一叙，男爵将不胜欣悦。然而，两人还没谈上几分钟，克雷格代尔男爵忽然摇身一变，成了埃德瓦德王储。
 
 「特拉斯克亲王，谢夫特上将告诉我，您和他正在非正式地商谈合作，对付我们双方共同的敌人邓南。这很好；我对此是赞成的，首相凡达尔凡特亲王也赞成，此外我还可以补上一句，掌柜米基尔也赞成。不过我认为，这件事还应当再往前推进一步。塔尼丝与马杜克之间缔结一项正式条约，对双方都大有好处。」
 
 「我也是这么想的，埃德瓦德王储。不过，相识未久便急着提亲，是不是快了点？*「复仇女神号」*驶入这里入轨，至今才不过五十个小时。」
 
-「这个嘛，关于您和您的星球，我们事先已经略知一二。这里有一大片吉尔伽美什人聚居地。塔尼丝那边也有几个，对吧？喏，一个吉尔伽美什人知道的事，他们所有人就都会知道，而我们这里的这批，同海军情报部门是合作的。」
+「这个嘛，关于您和您的星球，我们事先已经略知一二。这里有一大片吉尔伽美什人聚居地。塔尼丝那边也有几个，对吧？喏，一个吉尔伽美什人知道的事，他们所有人就都会知道，而我们这里的这批，同海军情报处是合作的。」
 
 ===Original===
 That would be why Andray Dunnan was having no dealings with Gilgameshers. It would also be what Zaspar Makann meant when he ranted about the Gilgamesh Interstellar Conspiracy.
@@ -5930,8 +5853,6 @@ So he sat on his throne, as sovereign Prince of Tanith, and renounced his allegi
 
 于是，他以塔尼丝主权亲王的身份端坐御座，宣告同「沃兹港公爵、自封格拉姆国王的安格斯」断绝君臣之义。声明由那艘除此之外空空如也的货船捎了回去。另一份抄件，连同*「太阳女神号」*装运的一批货物，送到了新黑文伯爵手里——这是旧联邦开进格拉姆的第一艘非太空维京船只。
 
----
-
 ===Original===
 
 Seven hundred and fifty hours after the return of the *Nemesis*, the *Corisande II* emerged from her last microjump, and immediately Harkaman began hearing of the Battle of Audhumla and the destruction of the *Yo-Yo* and the *Enterprise*. At first, he merely reported a successful raiding voyage, from which he was bringing rich booty. Oddly variegated booty, it was remarked, when he began itemizing it.
@@ -5962,9 +5883,7 @@ Dagon was a Space Viking base planet, occupied by a character named Fedrig Barra
 
 「这该够索奇特尔的维克托亲王琢磨一阵的了，」特拉斯克说。「另外那几艘船，现在都在哪儿？」
 
-*「格伦德尔克星号」*回贝奥武夫去了；她会在天照停留，顺路做点小买卖。*「黑星号」*去了索奇特尔。纯系友好访问，替您向维克托亲王问声好。拉瓦洛带着一大批我们在达贡行动（Dagon Operation）期间摄制的视听记录。随后她还要去贾格纳特拜访尼基·格拉瑟姆。
-
----
+「*「格伦德尔克星号」*回贝奥武夫去了；她会在天照停留，顺路做点小买卖。*「黑星号」*去了索奇特尔。纯系友好访问，替您向维克托亲王问声好。拉瓦洛带着一大批我们在达贡行动（Dagon Operation）期间摄制的视听记录。随后她还要去贾格纳特拜访尼基·格拉瑟姆。」
 
 ===Original===
 
@@ -6021,8 +5940,6 @@ The Morglay dynastic war of a couple of centuries ago, still sputtering and smok
 「那你献身于什么，奥托？」
 
 「你。你是我的首领。这是野蛮人的又一条标志。」
-
----
 
 ===Original===
 
@@ -6108,8 +6025,6 @@ Less than a thousand hours after he had left, Ravallo was back in the *Black Sta
 
 「是啊。他们一下来，您就知道是谁了。还有，千万别让任何留连鬓胡子、外套扣到领口的人瞧见他们，」拉瓦洛说。「那号人晓得的事情，要不了多久就会传得满世界都是。」
 
----
-
 ===Original===
 
 The visitors were Lucile, Princess Bentrik, and her son, the young Count of Ravary. They dined with Trask; only Captain Ravallo was also present.
@@ -6166,7 +6081,7 @@ She looked slightly baffled for an instant then said, “Oh. No. The Prime Minis
 
 「那么首相是谁？」他问。「安德雷·邓南？」
 
-她一时面露错愕，随即说道：「哦，不。首相是埃德瓦德王储。不对；是克雷格代尔男爵。那不是王室头衔，于是凭着某种我怎么也装不懂的虚设名目，他便不算以王室成员的身份出任首相。」
+她一时面露错愕，随即说道：「哦，不。首相是埃德瓦德王储。不对；是克雷格代尔男爵。那不是王室头衔，于是凭着某种我不敢自称懂得的虚设名目，他便不算以王室成员的身份出任首相。」
 
 「要是斗不过，就……」男孩起了个头。
 
@@ -6292,8 +6207,6 @@ The young Count of Ravary wanted to know which ship he would serve on when the a
 
 「这个嘛，伯爵，哪艘船你也上不了。你要编在我的幕僚里。」
 
----
-
 ===Original===
 
 Two days later, the *Corisande* came out of hyperspace. Harkaman was guardedly noncommittal by screen. Trask took a landing craft and went out to meet the ship.
@@ -6366,8 +6279,6 @@ It didn’t.
 
 结果没来。
 
----
-
 ===Original===
 
 Three thousand hours had passed since the first warning had reached Tanith, that made five thousand since Viktor’s ships were supposed to have left Xochitl. There were those, Boake Valkanhayn among them, who doubted, now, if he ever had.
@@ -6428,8 +6339,6 @@ Then a look of shocked surprise came into the face of the man in the screen, and
 
 「我明白，特拉斯克亲王；您没有理由对安格斯国王——前任的安格斯国王，不，如今恐怕该说已故的安格斯国王了——有什么好感，可像格拉斯皮斯的奥姆弗雷那样一个杀人凶手。……」
 
----
-
 ===Original===
 
 It took a little time to explain to the confidential secretary of the Duke of Bigglersport the humor of the situation.
@@ -6444,7 +6353,7 @@ Both parties, of course, were positive as to where their Prince’s duty lay. Th
 
 要让比格勒斯港公爵的这位机要秘书明白这局面里的滑稽之处，颇费了一番口舌。
 
-里文顿另有一些人，一时也没能看出这层滑稽。瓦尔肯海恩、拉瓦洛、阿尔文·卡法德这些职业太空维京人满肚子懊丧：他们在这儿月复一月枕戈待旦，早知如此，何不径直开去索奇特尔，把它洗劫个精光。格拉姆派的人则怒不可遏。沃兹港的安格斯本来已经够坏了——身负布莱克克利夫那位疯男爵（the Mad Baron）传下的家族痼疾，外带埃维塔王后和她那贪婪成性的一家人——可即便是他，也强似格拉斯皮斯的奥姆弗雷那种嗜杀的恶棍——有人甚至管他叫人形恶魔。
+里文顿另有一些人，一时也没能看出这层滑稽。瓦尔肯海恩、拉瓦洛、阿尔文·卡法德这些职业太空维京人满肚子懊丧：他们在这儿月复一月枕戈待旦，早知如此，何不径直开去索奇特尔，把它洗劫个精光。格拉姆派的人则怒不可遏。沃兹港的安格斯本来已经够坏了——身负布莱克克利夫的疯男爵（the Mad Baron of Blackcliffe）传下的家族痼疾，外带埃维塔王后和她那贪婪成性的一家人——可即便是他，也强似格拉斯皮斯的奥姆弗雷那种嗜杀的恶棍——有人甚至管他叫人形恶魔。
 
 至于他们的亲王本分何在，两派自然都笃定得很。前一派坚称，塔尼丝上一切能装进超空间的东西，都该立刻发往索奇特尔，把那颗星球上除了几处绝对挪不动的天然地貌之外的一切统统运回来。后一派鼓噪得同样响亮、同样激昂：塔尼丝上凡是扣得动扳机的人，都该立刻登船，投身一场解救格拉姆的十字军远征。
 
@@ -6504,11 +6413,12 @@ The delegation who had come out from Gram in the yacht of the Duke of Bigglerspo
 Paytrik Morland, who was Gram-born and had been speaking for a return in force to fight against Omfray of Glaspyth and his supporters, defected from them at once. He had been on Marduk and knew who Zaspar Makann was; he had made friends with the Royal Navy officers, and had been shocked to hear that they were now enemies. Manfred Ravallo and Boake Valkanhayn, among the more articulate of the Raid-Xochitl-Now party, snatched up the idea and seemed convinced that they’d thought of it themselves all along. Valkanhayn had been on Gimli and talked to Mardukan naval officers; Ravallo had brought Princess Bentrik to Tanith and heard her stories on the voyage. They began adducing arguments in support of Trask’s thesis. Of course Dunnan and Makann were in collusion. Who tipped Dunnan off that the *Victrix* would be on Audhumla? Makann; his spies in the Navy tipped him. What about the *Honest Horris*; wasn’t Makann blocking any investigation about her? Why was Admiral Shefter retired as soon as Makann got into power?
 
 ===Chinese===
+
 「你们以为我怕了索奇特尔的维克托？」他质问道。「就那六艘船？凭我们在这里的家底，大可以把它们打成一圈碎屑，在塔尼丝外围拼出一条新的范艾伦带来。我们真正的敌人在马杜克，不在索奇特尔；他的名字叫扎斯帕·马坎。扎斯帕·马坎，还有安德雷·邓南，那个我从格拉姆出来追猎的人；他们已经结成了同盟，而且我相信，邓南本人眼下就在马杜克。」
 
 乘比格勒斯港公爵的游艇从格拉姆赶来的代表团成员不为所动。马杜克对他们来说只是个名字，是那些剑世界人谁也没亲眼见过的、传奇般的旧联邦文明星球之一。扎斯帕·马坎连个名字都算不上。再说，自伊莱恩·卡瓦尔遇害、*「企业号」*被劫以来，格拉姆本地出了那么多大事，他们早把安德雷·邓南忘了个一干二净。这一下，他们就落到了下风。他们想要说服的那些人，也就是塔尼丝新贵族的那五十来名成员，说的是一种他们听不懂的语言。他们连这个论断本身都没听懂，更不用说反驳了。
 
-佩特里克·莫兰是格拉姆土生土长，本来一直主张打回格拉姆去，同格拉斯皮斯的奥姆弗雷及其党羽决个高下，此刻立刻倒戈了。他到过马杜克，知道扎斯帕·马坎是何许人物；他同王家海军的军官们交上了朋友，如今听闻他们成了敌人，不禁愕然。曼弗雷德·拉瓦洛（Manfred Ravallo）和博克·瓦尔肯海恩在「即刻远征索奇特尔」派里算是口齿比较伶俐的，闻言一把抓住这个说法，而且似乎深信，这是他们自己一早就想到的。瓦尔肯海恩去过吉姆利，同马杜克海军军官谈过话；拉瓦洛把本特里克亲王夫人送到了塔尼丝，一路听她讲过那些事。两人开始援引论据，支持特拉斯克的论点。邓南和马坎当然是在勾结。是谁给邓南递的话，说*「维克特里克斯号」*会在奥德姆布拉？是马坎；他在海军里的密探给他递的话。还有*「诚实霍里斯号」*呢？不是马坎一直在阻挠对它的任何调查吗？为什么马坎一掌权，谢夫特上将就退了役？
+佩特里克·莫兰是格拉姆土生土长，本来一直主张打回格拉姆去，同格拉斯皮斯的奥姆弗雷及其党羽决个高下，此刻立刻倒戈了。他到过马杜克，知道扎斯帕·马坎是何许人物；他同王家海军的军官们交上了朋友，如今听闻他们成了敌人，不禁愕然。曼弗雷德·拉瓦洛和博克·瓦尔肯海恩在「即刻劫索奇特尔」派里算是口齿比较伶俐的，闻言一把抓住这个说法，而且似乎深信，这是他们自己一早就想到的。瓦尔肯海恩去过吉姆利，同马杜克海军军官谈过话；拉瓦洛把本特里克亲王夫人送到了塔尼丝，一路听她讲过那些事。两人开始援引论据，支持特拉斯克的论点。邓南和马坎当然是在勾结。是谁给邓南递的话，说*「维克特里克斯号」*会在奥德姆布拉？是马坎；他在海军里的密探给他递的话。还有*「诚实霍里斯号」*呢？不是马坎一直在阻挠对它的任何调查吗？为什么马坎一掌权，谢夫特上将就退了役？
 
 ===Original===
 “Well, here; we don’t know anything about this Zaspar Makann,” the confidential secretary and spokesman of the Duke of Bigglersport began.
@@ -6548,11 +6458,10 @@ By this time, the big room in which they were meeting had become a babel of voic
 “You people want us to abandon a planet we’ve built up from nothing, and all the time and money we’ve invested in it, to go back to Gram and pull your chestnuts out of the fire? Gehenna with you! We’re staying here and defending our own planet. If you’re smart, you’ll stay here with us.”
 
 ===Chinese===
+
 到这时，他们聚会的这间大厅已经闹成一片人声鼎沸，人人都想叫别人相信，这件事自己早就心里有数。跟着，「回格拉姆」派挨了致命的一刀：乔里斯公爵的使节们原指望从洛塔尔·菲尔那里得到最坚实的支持，他却倒了过去。
 
 「你们这帮人，要我们扔下一颗我们从一无所有建起来的星球，扔下我们投进去的全部光阴和金钱，回格拉姆去替你们火中取栗？你们见欣嫩谷的鬼去吧！我们就留在这儿，保卫我们自己的星球。你们识相的话，就留下来跟我们一块儿干。」
-
----
 
 ===Original===
 The Bigglersport delegation was still on Tanith, trying to recruit mercenaries from the King of Tradetown and dickering with a Gilgamesher to transport them to Gram, when the big lie turned into something like the truth.
@@ -6622,13 +6531,12 @@ There was a stir behind him; turning, he saw Princess Bentrik and the boy enter 
 He motioned them forward and turned away, shooing everybody else out of the room.
 
 ===Chinese===
+
 他身后起了一阵骚动；回头一看，只见本特里克亲王夫人和那男孩正走进屋来。他站起身。
 
 「这些我们回头再谈。这儿有几位客人来了。……」
 
 他招手让他们上前，自己转过身去，把其余的人统统轰出了房间。
-
----
 
 ===Original===
 The news was all over Rivington, and then all over Tanith, while the pinnace was still coming down. There was a crowd at the spaceport, staring as the little craft, with its blazon of the crowned and planet-throned dragon, settled onto its landing legs, and reporters of the Tanith News Service with their screen pickups. He met Prince Bentrik, a little in advance of the others, and managed to whisper to him hastily:
@@ -6668,6 +6576,7 @@ Something big and warm and soft was trying to push between them; a dog with long
 “Lady Valerie, will you come with us?” he asked. “I’m going to find quarters for Princess Myrna.”
 
 ===Chinese===
+
 「这儿不会再出什么可怕的事了，米尔娜公主。您身边都是朋友；是同您订过条约的朋友。还记得吗？」
 
 孩子哭了起来，哭得好不伤心。「那时候，我只是个玩家家的女王。现在我懂了，他们从前说起爷爷和爸爸哪天不当国王了，都是什么意思。爸爸连国王都没当上！」
@@ -6675,8 +6584,6 @@ Something big and warm and soft was trying to push between them; a dog with long
 一个又大又暖又软的东西正往他们两人中间挤；是一条长着金色长毛、耷拉着耳朵的狗。一年半的工夫，小狗崽能长得叫人吃惊。莫普西正想舔他的脸。他攥住狗的项圈，直起身来。
 
 「瓦莱丽女士，您愿意同我们一道来吗？」他问。「我要去给米尔娜公主安排住处。」
-
----
 
 ===Original===
 “Is it Princess Myrna, or is it Queen Myrna?” he asked.
@@ -6716,13 +6623,14 @@ The pinnace in which they had made the trip to Tanith had taken a few hits, too,
 “When I left, six ships of the former Royal Navy, that had gone over to Makann. Four fifteen-hundred-footers, same class as the *Victrix*, and two thousand-footers. Then, there were four of Andray Dunnan’s ships﻿—”
 
 ===Chinese===
+
 「那就是六十天出头了，」奥托·哈卡曼说。「指望一个月球基地顶住一整颗行星，撑上这么久，日子未免太长了。」
 
 「那是座坚固的基地。建于四百年前，那时马杜克正同另外六颗行星结成的联合力量作战。有一次，它在连绵不断的攻击之下坚守了将近一年。打那以后，就一直不断地加固。」
 
 「那他们能拿什么去攻它？」哈卡曼追问。
 
-「我离开时，有六艘倒向马坎的前王家海军军舰。四艘一千五百英尺级的，同*「维克特里克斯号」*一个船型，外加两艘两千英尺级的。另外，还有安德雷·邓南的四艘船——」
+「我离开时，有六艘倒向马坎的前王家海军军舰。四艘一千五百英尺级的，同*「维克特里克斯号」*一个船型，外加两艘一千英尺级的。另外，还有安德雷·邓南的四艘船——」
 
 ===Original===
 “You mean, he really is on Marduk?”
@@ -6784,11 +6692,10 @@ Fifteen hundred hours, less the five hundred Bentrik was in space from Marduk. H
 “It may take us a little time to get an effective fleet together. Even after we get through arguing about it. Argument,” he told Bentrik, “is not exclusively a feature of democracies.”
 
 ===Chinese===
+
 一千五百小时，减去本特里克从马杜克出来、在太空里花去的五百小时。他来不及估算从马杜克其他各贸易星球到吉姆利的航程时间，也没有人估得出会有多少艘船响应。
 
 「我们要凑起一支真正顶用的舰队，恐怕得花上一点时间。哪怕等我们吵完这一架，也还是一样。吵架这件事嘛，」他对本特里克说，「可不是民主政体独有的风景。」
-
----
 
 ===Original===
 Actually, there was very little argument, and most of that among the Mardukans. Prince Bentrik insisted that Crown Princess Myrna would have to be taken along; King Mikhyl would be either dead or brainwashed into imbecility by now, and they would have to have somebody to take the throne. Lady Valerie Alvarath, Sir Thomas Kobbly, the tutor, and the nurse Margot refused to be separated from her. Prince Bentrik was equally firm, with less success, on leaving his wife and son on Tanith. In the end, it was agreed that the entire Mardukan party would space out on the *Nemesis*.
@@ -6808,9 +6715,8 @@ The problem broke into two halves: the purely naval action that would be fought 
 The *Grendelsbane* came in from Beowulf, and the *Sun Goddess* from Amaterasu. Three independent Space Viking ships were still in orbit on Tanith; they joined the expedition. There would be trouble with them on Marduk; they’d want to loot. Let the Mardukans worry about that. They could charge it off as part of the price for letting Zaspar Makann get into power in the first place.
 
 ===Chinese===
-*「格伦德尔克星号」*从贝奥武夫开到，*「太阳女神号」*（Sun Goddess）从天照开到。另有三艘独立的太空维京船还停在塔尼丝轨道上；它们也加入了远征。到了马杜克，这几艘船是要惹祸的；它们要抢东西。让马杜克人自己操心去吧。当初纵容扎斯帕·马坎上台，这笔账总归要付，记在那份代价里就是了。
 
----
+*「格伦德尔克星号」*从贝奥武夫开到，*「太阳女神号」*从天照开到。另有三艘独立的太空维京船还停在塔尼丝轨道上；它们也加入了远征。到了马杜克，这几艘船是要惹祸的；它们要抢东西。让马杜克人自己操心去吧。当初纵容扎斯帕·马坎上台，这笔账总归要付，记在那份代价里就是了。
 
 ===Original===
 There were twelve spacecraft in line outside the Moon of Tanith, counting the three independents and the forcibly chartered Gilgamesher troop-transport; that was the biggest fleet Space Vikings had ever assembled in their history. Alvyn Karffard said as much while they were checking the formation by screen.
@@ -6850,11 +6756,10 @@ Trask smiled. He’d begun to suspect something of the sort a couple of years ag
 Trask pressed the button on the desk in front of him. A light went on over Kirbey’s control panel as one would on each of the other ships. He said, “Jumping,” around the stem of his pipe, and twisted the red handle and shoved it in.
 
 ===Chinese===
+
 「你们几位谁文明谁不文明的闲篇儿，磕完了没有？」古特·柯比问。「磕完了就发信号。其余各船都准备好跃迁了。」
 
 特拉斯克按下面前桌上的按钮。柯比的控制面板上方亮起一盏灯，其余各船上也各有一盏同时亮起。他咬着烟斗嘴说了声「跃迁」，拧动红色手柄，一推到底。
-
----
 
 ===Original===
 Four hundred and fifty hours, in the private universe that was the *Nemesis*; outside, nothing else existed, and inside there was nothing to do but wait, as each hour carried them six trillion miles nearer to Gimli. At first, the ruthless and terrible Space Viking, Steven, Count of Ravary, was wildly excited, but before long he found that there was nothing exciting going on; it was just a spaceship, and he’d been on ships before. Her Highness the Crown Princess, or maybe her Majesty the Queen of Marduk, stopped being excited about the same time, and she and Steven and Mopsy played together. Of course, Myrna was only a girl, and two years younger than Steven, but she was, or at least might be, his sovereign, and beside, she had been in a space action, if you call what lies between a planet and its satellite space and if you call being shot at without being able to shoot back an action, and Relentless Ravary, the Interstellar Terror, had not. This rather made up for being a girl and a mere baby of going-on-ten.
@@ -6864,7 +6769,8 @@ One thing, there were no lessons. Sir Thomas Kobbly fancied himself as a landsca
 Sharll Renner and Captain Rainer approached him, during the cocktail hour before dinner, some hundred hours short of emergence.
 
 ===Chinese===
-在*「复仇女神号」*这个自成一体的小宇宙里，过了四百五十个小时；外面什么都不存在，里面除了等待也无事可做，每个小时都把他们朝吉姆利拉近六万亿英里。起初，那位凶残可怕的太空维京人、拉瓦里伯爵史蒂文还兴奋得不行，可没过多久他就发现，根本没有什么可兴奋的；这不过是一艘飞船，而且他从前也上过船。王储公主殿下——或者该叫马杜克女王陛下——也差不多在同时不再兴奋了，便同史蒂文和莫普西一道玩儿。当然，米尔娜不过是个女孩，还比史蒂文小两岁，可她是、至少可能是他的君主；再说，她还经历过一场太空战——前提是你肯把行星与卫星之间的那点空隙叫作太空，又肯把只许挨打、无从还手叫作战斗的话——而『冷酷无情的拉瓦里，星际煞星』却没经历过。这就多少补回了她身为女孩、又不过是个快满十岁的小娃娃的亏欠。
+
+在*「复仇女神号」*这个自成一体的小宇宙里，过了四百五十个小时；外面什么都不存在，里面除了等待也无事可做，每个小时都把他们朝吉姆利拉近六万亿英里。起初，那位凶残可怕的太空维京人、拉瓦里伯爵史蒂文还兴奋得不行，可没过多久他就发现，根本没有什么可兴奋的；这不过是一艘飞船，而且他从前也上过船。王储公主殿下——或者该叫马杜克女王陛下——也差不多在同时不再兴奋了，便同史蒂文和莫普西一道玩儿。当然，米尔娜不过是个女孩，还比史蒂文小两岁，可她是、至少可能是他的君主；再说，她还经历过一场太空战——前提是你肯把行星与卫星之间的那点空隙叫作太空，又肯把只许挨打、无从还手叫作战斗的话——而「冷酷无情的拉瓦里，星际煞星」却没经历过。这就多少补回了她身为女孩、又不过是个快满十岁的小娃娃的亏欠。
 
 还有一桩好处：不用上课了。托马斯·科布利爵士自命风景画家，把大半时间都花在同范恩·拉奇争论画技上；史蒂文的家庭教师赖纳船长是位正常空间领航员，同沙尔·伦纳一见如故。这么一来，瓦莱丽·阿尔瓦拉特女士就闲下来了。自告奋勇帮她消磨时光的志愿者大有人在，怎奈「官阶自有官阶的特权」；特拉斯克亲自负责，务使她不至被舰上的烦闷过分折磨。
 
@@ -6968,8 +6874,6 @@ So, as soon as they spaced out, there was a party. After that, they settled down
 
 于是，起航刚毕便开了一场酒会。酒会过后，他们安下心来，着手筹划亚巴顿之战（Battle of Abaddon）。
 
----
-
 ===Original===
 
 There was no Battle of Abaddon.
@@ -7022,8 +6926,6 @@ Dunnan had gone, but they knew whither, and where to find him. The conquest of M
 
 邓南走了，可他们知道他去了何方，也知道到哪里去找他。对马杜克的征服，已进入最后阶段。
 
----
-
 ===Original===
 
 Marduk was on the other side of the sun from Abaddon with ninety-five million miles﻿—close, but not inconveniently so, Trask thought﻿—to spare. Guatt Kirbey and the Mardukan astrogator who was helping him made it within a light-minute. The Mardukan thought that was fine; Kirbey didn’t. The last microjump was aimed at the Moon of Marduk, which was plainly visible in the telescopic screen. They came out within a light-second and a half, which Kirbey admitted was reasonably close. As soon as the screens cleared, they saw that they weren’t too late. The Moon of Marduk was under fire and firing back.
@@ -7040,7 +6942,7 @@ He waited ten seconds, and was about to start again, when the screen flickered. 
 
 对方一定有探测，他知道对方探到的是什么——十六处撕裂时空结构的畸变，十六艘飞船在正常连续体中骤然现身。他身旁的本特里克开着一方屏幕；屏幕还是一片乳白，他正对着一部无线手提话机讲话。
 
-「西蒙·本特里克，马杜克护国亲王，呼叫月球基地。」接着，他把自己的屏蔽频率组合慢慢重复了两遍。「回话，月球基地；我是护国亲王西蒙·本特里克。」
+「西蒙·本特里克，马杜克护国亲王，呼叫月球基地。」接着，他把自己的屏幕编码组合慢慢重复了两遍。「回话，月球基地；我是护国亲王西蒙·本特里克。」
 
 他等了十秒钟，正要重新呼叫，屏幕忽地一闪。出现在屏幕上的人佩戴着马杜克海军准将的徽记。他早该刮脸了，却咧着嘴笑得欢。本特里克叫着他的名字打招呼。
 
@@ -7084,7 +6986,7 @@ Dunnan’s ground-fighters would be in control of Malverton. By now, the odds we
 
 ===Chinese===
 
-可怜的掌柜米基尔。本特里克正说着：「我也但愿如此。」特拉斯克在心里附和。月球基地的这位准将还在往下讲：
+可怜的米基尔掌柜。本特里克正说着：「我也但愿如此。」特拉斯克在心里附和。月球基地的这位准将还在往下讲：
 
 「你走后不出一百个小时，我们又收拾了两艘叛变的马杜克王家海军（R.M.N.）舰只。」他一一报出舰名。「还收拾了邓南的一艘船，*「福尔图娜号」*。我们把马尔弗顿海军船厂轰上了天。南极海军基地他们还在用，但其中好大一块也被我们敲掉了。我们收拾了*「诚实霍里斯号」*。他们两度试图在我们这里登陆，折了两艘船。八百小时前，邓南舰队的其余五艘船同他们会合了。他们趁马尔弗顿转到背对我们的一侧时，在城里实施了登陆。马坎宣布，它们是从贸易星球前来投奔他的王家海军部队。我想地面上的民众把这套说辞囫囵吞下去了。他还宣布，他们的指挥官邓南上将，执掌了人民武装力量。」
 
@@ -7108,8 +7010,6 @@ The four that had been circling Moonbase broke orbit and started toward the reli
 
 「好吧，我们只好把我们所有的坏鸡蛋都收进一只篮子里了，」他说。「要设法在他们合流之后，尽快下手打击。」
 
----
-
 ===Original===
 
 The computers began chuckling again. The serving-robots were doing a rush business in hot coffee. Prince Bentrik’s son, sitting beside his father, had stopped being Ruthless Ravary the Demon of the Spaceways and was a very young officer going into his first space battle, more scared and at the same time happier than he had ever been in his short life. Captain Garravay of the *Vindex* was making signal to the other ships from Gimli: “*Royal Navy; smash the traitors first!*” He could understand and sympathize, even if he couldn’t approve of putting personal ahead of tactical considerations, and made a quick sealed-beam call to Harkaman to be prepared to plug any holes they left in formation if they broke away in search of vengeance. He also ordered the *Black Star* and the *Sun Goddess* to shepherd the lightly armed and troop-crammed Gilgamesh freighter out of danger. The two clumps of Dunnan-Makann ships were converging rapidly, and Alvyn Karffard was screaming into a phone to somebody to get more speed.
@@ -7120,7 +7020,7 @@ Another ship blew up somewhere, and then another. He heard somebody say, “Ther
 
 ===Chinese===
 
-计算机又咯咯作响起来。服务机器人的热咖啡生意应接不暇。本特里克亲王的儿子坐在父亲身旁，已经不再是『星航魔王无情拉瓦里』（Ruthless Ravary the Demon of the Spaceways），而是一个初上太空战阵的年轻军官，比他短短一生中任何时候都更害怕，也比任何时候都更快活。*「捍卫者号」*的加拉维船长正向吉姆利来的各舰发出信号：『王家海军——先砸烂叛徒！』他能够理解，也心存体谅，尽管他不赞成把私人恩怨摆在战术考量之前；他飞快地用密闭波束定向呼通哈卡曼，嘱咐他做好准备：一旦那些舰只脱离队形去寻仇，便补上它们留下的窟窿。他还下令*「黑星号」*和*「太阳女神号」*护住那艘轻装备、塞满兵员的吉尔伽美什货船，让它避开危险。邓南—马坎的两股舰群正在迅速靠拢，阿尔文·卡法德冲着话机向什么人嘶喊，要再挤出些速度来。
+计算机又咯咯作响起来。服务机器人的热咖啡生意应接不暇。本特里克亲王的儿子坐在父亲身旁，已经不再是「星航魔王无情拉瓦里」（Ruthless Ravary the Demon of the Spaceways），而是一个初上太空战阵的年轻军官，比他短短一生中任何时候都更害怕，也比任何时候都更快活。*「捍卫者号」*的加拉维船长正向吉姆利来的各舰发出信号：「王家海军——先砸烂叛徒！」他能够理解，也心存体谅，尽管他不赞成把私人恩怨摆在战术考量之前；他飞快地用密闭波束定向呼通哈卡曼，嘱咐他做好准备：一旦那些舰只脱离队形去寻仇，便补上它们留下的窟窿。他还下令*「黑星号」*和*「太阳女神号」*护住那艘轻装备、塞满兵员的吉尔伽美什货船，让它避开危险。邓南—马坎的两股舰群正在迅速靠拢，阿尔文·卡法德冲着话机向什么人嘶喊，要再挤出些速度来。
 
 相距一千英里时，导弹开始成群射出；四艘一群、五艘一群的两股敌舰，彼此等距，离盟军舰队也等距，各据一个正逐秒缩小的三角形的三个顶点。首批遭到拦截的导弹燃起火球，从各自一闪即灭的白色光种里扩展开来。战损显示板上一盏红灯闪起。一艘敌舰中了弹。*「弗拉维娅王后号」*的舰长出现在一方屏幕上，报告座舰遭重创。三艘漆着马杜克龙与行星徽记的战舰疯狂地互相盘旋纠缠，在屏幕上看来彼此相距不过略逾手枪射程；其中两艘朝第三艘猛轰，第三艘拼命还击。第三艘炸了，有人通过屏幕扬声器高喊：「报销一个叛徒！」
 
@@ -7210,7 +7110,7 @@ It would still take four hours to get down, in a spiral of deceleration. They st
 
 ===Chinese===
 
-「我们不希望杀戮再多过……」西蒙亲王蓦地打住。「我说起诉论来，已经开始像已故的埃德瓦德王储殿下了，」他说。「他也不希望流血，可瞧瞧到头来流的是谁的血。他们若真在干你料想的事，恐怕我们连你的太空维京人，也得杀掉几个。」
+「我们不希望杀戮再多过……」西蒙亲王蓦地打住。「我说起话来，已经开始像已故的埃德瓦德王储殿下了，」他说。「他也不希望流血，可瞧瞧到头来流的是谁的血。他们若真在干你料想的事，恐怕我们连你的太空维京人，也得杀掉几个。」
 
 「他们不是我的太空维京人。」他有点惊讶地发觉，自己顶着这个名号将近八年之后，竟拿它来指称别人了。哦，有何不可？他是塔尼丝这颗文明星球的统治者，不是吗？「不过，先别忙着同他们开打，等主战事结束再说。那三船人马，充其量是一场重感冒；马坎和邓南才是瘟疫。」
 
@@ -7247,8 +7147,6 @@ Little Princess Myrna spoke: “If my grandfather is still alive, he is your Kin
 「没准儿，」他补充道，「根本行不通的，是政府这东西本身。只要*泰拉智人*（*Homo sapiens terra*）还是一头野兽——他从来就是野兽，在一百万年上下进化成别的什么东西之前也永远是野兽——一套行得通的政体，兴许就是政治科学上的不可能，正如当年人们想用化学手段实现元素嬗变时，那是物理科学上的不可能。」
 
 「那我们就只有竭尽所能让它运转；等它垮了，就指望下一回尝试能好上一点，多撑上一阵，」本特里克说。
-
----
 
 ===Original===
 
@@ -7376,7 +7274,7 @@ Trask looked at some of the reports that had come in from elsewhere on the plane
 
 「你尽管去拦拦看，」*「哈耳庇厄号」*的船长说。「您会发现，那比您眼下做的事还要难。」
 
-特拉斯克翻看从行星别处送来的几份报告。哈卡曼在东边一座大城市降落，当地民众已起而反抗马坎的地方头目，正拿着发给他们的武器协助清剿人民卫士。瓦尔肯海恩的副长降落在一座大型集中营，那里圈禁着近万名马坎的政敌；他把手头所有的武器都发了下去，还在要求增拨。*「格伦德尔克星号」*的贡佩尔茨（Gompertz）在德雷普林；他报告的情形恰恰相反。那里民众起而支持马坎政权，他请求授权对民众动用核武器。
+特拉斯克翻看从行星别处送来的几份报告。哈卡曼在东边一座大城市降落，当地民众已起而反抗马坎的地方头目，正拿着发给他们的武器协助清剿人民卫士。瓦尔肯海恩的副长降落在一座大型集中营，那里圈禁着近万名马坎的政敌；他把手头所有的武器都发了下去，还在要求增拨。*「格伦德尔克星号」*的贡佩尔茨在德雷普林；他报告的情形恰恰相反。那里民众起而支持马坎政权，他请求授权对民众动用核武器。
 
 ===Original===
 
@@ -7390,11 +7288,9 @@ Trask looked at some of the reports that had come in from elsewhere on the plane
 
 「你们能不能把自己的人劝去别的城市？」特拉斯克问。「我们给你们备了一座城；大型工业中心。劫起来该是块肥肉。德雷普林。」
 
-「那里的人民也是马杜克的臣民，」本特里克刚一开口，随即耸了耸肩。这不是我们乐意做的事，是我们不得不做的事。尽管去，诸位。带上你们的人去德雷普林，你们做什么都没有人有二话。
+「那里的人民也是马杜克的臣民，」本特里克刚一开口，随即耸了耸肩。「这不是我们乐意做的事，是我们不得不做的事。尽管去，诸位。带上你们的人去德雷普林，你们做什么都没有人有二话。」
 
 「等你们把那地方捞空了，不妨去亚巴顿碰碰运气。你在那儿登陆过，埃斯特桑船长。邓南把多少家当丢在了那里，你是知道的。」
-
----
 
 ===Original===
 
@@ -7420,11 +7316,9 @@ Mikhyl VIII, Planetary King of Marduk, lay on a pallet of filthy bedding on the 
 
 「他还活着，殿下。我和王储妃梅拉妮……对不起，殿下；该说王储太妃……一直照看着他，尽我们所能。您千万快些来……」
 
-马杜克行星国王米基尔八世（Mikhyl VIII），躺在王宫东翼中段某层一间斗室的地板上，身下是一铺垫脏的被褥；斗室藏在一台质能转换器背后，那台转换器消纳垃圾污水，又为这一层的部分固定设备供电。屋里有一桶水，粗木凳上搁着一包布裹的食物。一个形容枯槁、蓬首垢面的女人蹲在他身旁，身上除了一套油腻的机工连体工作服，什么也没有。正是王储妃梅拉妮——特拉斯克记得的她，是克雷格代尔那位迷人而雍容的女主人。她挣扎着要起身，晃了一个趔趄。
+马杜克行星国王米基尔八世，躺在王宫东翼中段某层一间斗室的地板上，身下是一铺肮脏的被褥；斗室藏在一台质能转换器背后，那台转换器消纳垃圾污水，又为这一层的部分固定设备供电。屋里有一桶水，粗木凳上搁着一包布裹的食物。一个形容枯槁、蓬首垢面的女人蹲在他身旁，身上除了一套油腻的机工连体工作服，什么也没有。正是王储妃梅拉妮——特拉斯克记得的她，是克雷格代尔那位迷人而雍容的女主人。她挣扎着要起身，晃了一个趔趄。
 
 「本特里克亲王！还有塔尼丝的特拉斯克亲王！」她喊道。「千万快些；把他弄出这儿，送到能照料他的地方去。求求你们。」说完，她又坐倒在地板上，一头栽倒，不省人事。
-
----
 
 ===Original===
 
@@ -7466,7 +7360,7 @@ They brought Trask quickly. All that was visible of the other man was the carbin
 
 「特拉斯克亲王，安德雷·邓南在我们手里；他本来是领着我们的，如今我们缴了他的械，把他押起来了。我们若把他交给你，你放我们走吗？」
 
-「只要你们统统空手出来，把邓南一并带来，我向你们保证，其余的人一律放出席外，任凭你们安然离去。」
+「只要你们统统空手出来，把邓南一并带来，我向你们保证，其余的人一律放出大楼外，任凭你们安然离去。」
 
 「好。我们这就出来。」那人扬起嗓门。「说定了！」他喊道。「把他带出来。」
 

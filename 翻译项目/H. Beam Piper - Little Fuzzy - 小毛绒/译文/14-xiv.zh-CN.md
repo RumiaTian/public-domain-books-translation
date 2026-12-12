@@ -364,7 +364,7 @@ He snapped off the hearing aid. Baby Fuzzy was saying, “*Yeeek.*” When he tu
 ===Chinese===
 “*Pa-pee Jaaak！*”小宝贝喊道。“*Ba-bee za-hinga; Pa-pee Jaak za zag ga he-izza！*”
 
-“那咿克声只是他们语音里听得见的边缘；咱们的话音里，八成也有一堆他们听不全的频率。”
+“那咿克声只是他们语音里听得见的边缘；咱们的话音里，八成也有大量跨声频的音调。”
 
 “反正他听得见咱们说话；他把自己的名字和你的都听熟了。”
 
@@ -448,7 +448,7 @@ The Chief Justice picked up a paper. “Lieutenant (J.G.) Ruth Ortheris, T.F.N. 
 
 “是的，法官大人。请您点我交给您的名单上的第四个名字，并准许我来质证，这一点即可确认。”
 
-首席大法官拿起一张纸。“特兰联邦海军预备役中尉鲁思·奥特利斯，”他点名。
+首席大法官拿起一张纸。“特兰联邦海军预备役（初级）中尉鲁思·奥特里斯，”他点名。
 
 ===Original===
 This time, Jack Holloway looked up into the big screen, in which he could see everybody. Gerd van Riebeek, who had been trying to ignore the existence of the woman beside him, had turned to stare at her in amazement. Coombes’s face was ghastly for an instant, then froze into corpselike immobility: Ernst Mallin was dithering in incredulous anger; beside him Ben Rainsford was grinning in just as incredulous delight. As Ruth came around in front of the bench, the Fuzzies gave her an ovation; they remembered and liked her. Gus Brannhard was gripping his arm and saying: “Oh, brother! This is it, Jack; it’s all over but shooting the cripples!”
@@ -460,9 +460,9 @@ Lieutenant (J.G.) Ortheris, under a calmly blue globe, testified to coming to Za
 ===Chinese===
 这一次，杰克·霍洛韦抬头望向大屏幕，屏幕里人人尽收眼底。赫德·范·里贝克本一直在假装身边那个女人不存在，此刻也愕然转头盯着她。库姆斯的脸霎时惨白，随即僵成一具死尸般的面具；恩斯特·马林难以置信地气得直哆嗦；他身边的本·雷恩斯福德则以同样难以置信的欢喜咧开了嘴。鲁思绕到法官席前时，小毛绒们为她热烈欢呼；他们记得她，也喜欢她。格斯·布兰哈特攥着他的胳膊说：“好家伙！就是它了，杰克；大局已定，只剩收拾残局了！”
 
-中尉奥特利斯在一片沉静的蓝球之下作证：她以被情报部门征召回役的联邦海军预备役军官身份来到佐拉图斯特拉，入职了公司。
+（初级）中尉奥特里斯在一片沉静的蓝球之下作证：她以被情报部门征召回役的联邦海军预备役军官身份来到佐拉图斯特拉，入职了公司。
 
-“作为一名资质齐全的心理学博士，我在科学部马林博士手下工作，也兼管教育部门和少年法庭的事务。与此同时，我定期向薛西斯情报处长埃尔伯格中校递交报告。这项监视的目的，是确保佐拉图斯特拉公司不违反特许状条款或联邦法律。直到上月中旬，我除了一些牵涉驻地总代表埃默特的相当不规矩的金钱往来之外，无可报告。随后，6 月 15 日晚上……”
+“作为一名资质齐全的心理学博士，我在科学部马林博士手下工作，也兼管学校部和少年法庭的事务。与此同时，我定期向薛西斯情报处长埃尔伯格中校递交报告。这项监视的目的，是确保佐拉图斯特拉公司不违反特许状条款或联邦法律。直到上月中旬，我除了一些牵涉驻地总代表埃默特的相当不规矩的金钱往来之外，无可报告。随后，6 月 15 日晚上……”
 
 ===Original===
 That was when Ben had transmitted the tape to Juan Jimenez; she described how it had come to her attention.
@@ -486,7 +486,7 @@ That was when Ben had transmitted the tape to Juan Jimenez; she described how it
 Coombes sat down hastily.
 
 ===Chinese===
-“这是海军情报部向奥特利斯中尉通报的局势评估的一部分，依据的是我们从其他情报员那里收到的报告，”格雷本费尔德上校说。“要知道，我们在佐拉图斯特拉的眼线不止她一个。库姆斯先生，你若再对这位军官的证词说半个不字，我就要请布兰哈特先生传召维克托·格雷戈，让他上测真仪把这事问个明白。”
+“这是海军情报部向奥特里斯中尉通报的局势评估的一部分，依据的是我们从其他情报员那里收到的报告，”格雷本费尔德上校说。“要知道，我们在佐拉图斯特拉的眼线不止她一个。库姆斯先生，你若再对这位军官的证词说半个不字，我就要请布兰哈特先生传召维克托·格雷戈，让他上测真仪把这事问个明白。”
 
 “布兰哈特先生求之不得，上校，”格斯响亮而清晰地说。
 
@@ -500,7 +500,7 @@ Coombes sat down hastily.
 Mallin looked singularly unappreciative.
 
 ===Chinese===
-“这个嘛，奥特利斯中尉，真是精彩纷呈。不过眼下我们要确认的，是这几只小毛绒如何到了薛西斯海军基地，”圆胖的那位合议法官鲁伊斯（Ruiz）插话。
+“这个嘛，奥特里斯中尉，真是精彩纷呈。不过眼下我们要确认的，是这几只小毛绒如何到了薛西斯海军基地，”圆胖的那位合议法官鲁伊斯（Ruiz）插话。
 
 “我尽快说到那一节，法官大人，”她说。“22 日星期五夜里，小毛绒们被人从霍洛韦先生身边夺走，带进马洛里斯波特；穆罕默德·奥布莱恩把他们移交给胡安·希门尼斯，希门尼斯把他们运到科学中心，关进他办公室后面一个房间的笼子里。他们当场就跑了。第二天早晨我找到了他们，设法把他们弄出大楼，移交给了埃尔伯格中校——他已从薛西斯下来，亲自主持小毛绒行动。至于我是如何做到这一点的，我不予作证。我当时是、现在仍是特兰联邦武装部队的军官；法庭无权强迫联邦军官作出涉及泄露军事机密的证词。此后，我在马洛里斯波特的联络人不时向我通报那边测定小毛绒心理水平工作的进展；我偶尔也转达一些建议。凡遇建议源自马林博士想法之处，我都小心把功劳全数归于他。”
 

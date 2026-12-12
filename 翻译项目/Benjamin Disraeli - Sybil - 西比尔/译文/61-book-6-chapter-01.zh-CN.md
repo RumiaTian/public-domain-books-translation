@@ -5,8 +5,6 @@
 
 ===Chinese===
 
-第六卷
-
 ### I / 一
 ===Original===
 

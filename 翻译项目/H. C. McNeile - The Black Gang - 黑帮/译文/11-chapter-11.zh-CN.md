@@ -28,7 +28,7 @@ Drummond lit a cigarette thoughtfully before he replied. Half-hidden by a large 
 ===Chinese===
 德拉蒙德若有所思地点上一支烟，这才回答。在一群正准备走进餐厅去用午餐的大队人马的半遮半掩之下，他又偷眼朝他们议论的对象望了一下。西奥多修斯牧师正满脸慈祥地与一位上了年纪的夫人闲谈，德拉蒙德转回头来时，脸上带着一丝钦佩的笑意。说真的，论起乔装改扮这门本事，此人简直是个活生生的奇才。
 
-「我不知道，彼得，」过了一会儿他才答道。「这事我得好好想想。事情来得太突然，把我都搞懵了。我知道这正是我们一直盼望的；这正是我们给报纸写那封信的目的——好引獾出洞。老天在上！我们还真把獾引出来了，而这只獾就是彼得森。可不知怎的，我没想到会看到他乔装成一个摩门教传教士，下榻在里兹饭店（the Ritz）。」
+「我不知道，彼得，」过了一会儿他才答道。「这事我得好好想想。事情来得太突然，把我都搞懵了。我知道这正是我们一直盼望的；这正是我们给报纸写那封信的目的——好引獾出洞。老天在上！我们还真把獾引出来了，而这只獾就是彼得森。可不知怎的，我没想到会看到他乔装成一个摩门教传教士，下榻在丽兹饭店（the Ritz）。」
 
 「你完全确定吗，休？」彼得说，他仍远远没有被说服。
 
@@ -148,7 +148,7 @@ The other smiled as if pleased with the compliment.
 "Not today," answered the Reverend Theodosius. "She is lunching upstairs with the poor fellow I told you about, whose office was wrecked last night. He is sadly in need of comfort."
 
 ===Chinese===
-「那咱们就溜达进去补给的补给吧，」休说着，一把握住牧师的胳膊，把他往餐厅那边推。「我的天！朗摩尔先生——您这胳膊上的肌肉可真够结实的。」
+「那咱们就溜达进去补给补给吧，」休说着，一把握住牧师的胳膊，把他往餐厅那边推。「我的天！朗摩尔先生——您这胳膊上的肌肉可真够结实的。」
 
 对方微微一笑，仿佛听了这话颇觉受用。
 
@@ -180,7 +180,7 @@ The Reverend Theodosius glanced at him thoughtfully, and Drummond realized he ha
 
 「晚报的早版上都登了，」休平静地答道。「连图带画一应俱全。他们唯一漏掉的，就是您那一小块面团的事。」
 
-「出了这样骇人的案子，这点小事被忽略也是有的，」西奥多修斯牧师说。「不过据楼上那位可怜的朋友说，警方已经认定有三次等恶棍参与了此案。其中两个还逃了。」
+「出了这样骇人的案子，这点小事被忽略也是有的，」西奥多修斯牧师说。「不过据楼上那位可怜的朋友说，警方已经认定有三个恶棍参与了此案。其中两个还逃了。」
 
 「下流的狗东西，」休皱着眉道。「要是三个都被发现粘在家具上，那您丢了那一百颗酸味糖，或许还能得到点安慰。」
 
@@ -196,7 +196,7 @@ The Reverend Theodosius glanced at him thoughtfully, and Drummond realized he ha
 
 「他们向来乐观，不是吗？」休回道。「可惜没人瞧见这些混蛋在屋里乱窜、到处扔炸弹。」
 
-「这恰恰是万幸之处，德拉蒙德上尉，」对方温和地说。「我绝无对任何人寻求报复之心，但此案我倒觉得罪有应得。楼下那位惨遭毒打的可怜职员已向他的东家吐露，他相信自己认得另外两人中的一个。一个身材魁梧的人，德拉蒙德上尉，力气大得惊人：一个——怎么说呢，真的，您信不信？——我料想跟您简直一模一样的人，而且据坊间传闻，此人正是一个自称「黑帮」的神秘组织的头目。所以等警方听闻此事，这应当是一条宝贵的线索。」
+「这恰恰是万幸之处，德拉蒙德上尉，」对方温和地说。「我绝无对任何人寻求报复之心，但此案我倒觉得罪有应得。楼下那位惨遭毒打的可怜职员已向他的东家吐露，他相信自己认得另外两人中的一个。一个身材魁梧的人，德拉蒙德上尉，力气大得惊人：一个——怎么说呢，真的，您信不信？——我料想跟您简直一模一样的人，而且据坊间传闻，此人正是一个自称『黑帮』的神秘组织的首领。所以等警方听闻此事，这应当是一条宝贵的线索。」
 
 ===Original===
 Not by a flicker of an eyelid did Drummond's face change as he listened with polite attention to the clergyman's remarks. But now once again his brain was moving quickly as he took in this new development. One card, at any rate, was down on the table: his identity as leader of the Black Gang was known to Peterson. It was the girl who had found him out: that was obvious. The point was how did it affect matters.
@@ -208,9 +208,9 @@ For a moment a gleam of amazement shone in the other's eye.
 "You surprise me," he murmured. "I trust it was afforded him."
 
 ===Chinese===
-德拉蒙德彬彬有礼地听着牧师这番话，脸上连眼皮都没眨一下。可此时他的脑子又开始飞快地转起来，把这一新的进展琢磨了个遍。至少有一张牌已经摊在桌上了：他作为黑帮头目的身份，彼得森是知道的。正是那姑娘把他识破的：这显而易见。问题是这事对大局有何影响。
+德拉蒙德彬彬有礼地听着牧师这番话，脸上连眼皮都没眨一下。可此时他的脑子又开始飞快地转起来，把这一新的进展琢磨了个遍。至少有一张牌已经摊在桌上了：他作为黑帮首领的身份，彼得森是知道的。正是那姑娘把他识破的：这显而易见。问题是这事对大局有何影响。
 
-「此人来无影去无踪的，」他平静地说道。「近来报纸上关于他的消息我们看了不少。事实上，我当初就身在布莱恩·约翰斯通爵士（Sir Bryan Johnstone）的办公室里，亲眼看见一位名叫查尔斯·拉特（Charles Latter）的先生上门，要求黑帮手下留情、给他保护。」
+「此人来无影去无踪的，」他平静地说道。「近来报纸上关于他的消息我们看了不少。事实上，我当初就身在布莱恩·约翰斯通爵士（Sir Bryan Johnstone）的办公室里，亲眼看见一位名叫查尔斯·拉特（Charles Latter）的先生上门，要求保护、提防黑帮。」
 
 对方眼中闪过一丝惊讶的光芒。
 
@@ -242,11 +242,11 @@ Hugh waved a vast hand.
 "Thank you—no." The Reverend Theodosius waved away the waiter and leaned back in his chair. "Doubtless you are right, Captain Drummond, in championing this person; but if what this wretched, ill-treated clerk says is correct, I am afraid I can look on him as nothing less than a common thief. Of course, he may have made a mistake, but he seems very positive that one of the miscreants last night was the leader of the Black Gang himself."
 
 ===Chinese===
-「然而，」西奥多修斯牧师追问道，「不久前我在巴黎（Paris）偶然拾起一份英国报纸，据我所见，这个来路不明的帮派头目似乎还自称要对拉特先生那副模样负责。他还向新闻界发表了一份荒唐的宣言之类，是吧？」
+「然而，」西奥多修斯牧师追问道，「不久前我在巴黎（Paris）偶然拾起一份英国报纸，据我所见，这个来路不明的帮派首领似乎还自称要对拉特先生那副模样负责。他还向新闻界发表了一份荒唐的宣言之类，是吧？」
 
 「我想是吧，」德拉蒙德答道，一饮而尽杯中之酒。「一篇激情四溢的文字，末了还对拉特之流背后的人发出了威胁。好像能有什么效果似的！这种货色，朗摩尔先生，永远是藏头露尾的。他们蒙着脸红都无人得见。我真的希望您再来一块排骨。」
 
-「多谢——不必了。」西奥多修斯牧师挥手让侍者退下，往椅背上一靠。「您替此人辩护，德拉蒙德上尉，想必您自有道理；可要是那个可怜的、受了虐待的职员所说属实，我只怕不得不把他看作一个寻常的小偷。当然，他也许弄错了，但他显得十分肯定，说昨夜的歹徒之一正是黑帮头目本人。」
+「多谢——不必了。」西奥多修斯牧师挥手让侍者退下，往椅背上一靠。「您替此人辩护，德拉蒙德上尉，想必您自有道理；可要是那个可怜的、受了虐待的职员所说属实，我只怕不得不把他看作一个寻常的小偷。当然，他也许弄错了，但他显得十分肯定，说昨夜的歹徒之一正是黑帮首领本人。」
 
 ===Original===
 "I see," said Drummond, with the air of a man on whom a great truth had dawned. "That hundred thick 'uns still rankling in the grey matter what time the vestry collapses."
@@ -290,7 +290,7 @@ Hugh waved a vast hand.
 "And yet, Mr. Longmoor," said Hugh gravely, "even though lately I have been reinforcing that system—literally helping them myself—they are still completely in the dark as to his identity."
 
 ===Chinese===
-「好，」休对侍者吩咐道。「这么一来，您——或者不如说您那位朋友——所要做的全部，无非是告诉警方：办公室是黑帮头目炸的，钻石是黑帮头目偷的，而您想要他的脑袋在下下个星期三之前盛在银盘子里端上来。我看这事简直易如反掌。来支烟？这边是土耳其烟——那边是冲的。」
+「好，」休对侍者吩咐道。「这么一来，您——或者不如说您那位朋友——所要做的全部，无非是告诉警方：办公室是黑帮首领炸的，钻石是黑帮首领偷的，而您想要他的脑袋在下下个星期三之前盛在银盘子里端上来。我看这事简直易如反掌。来支烟？这边是土耳其烟——那边是冲的。」
 
 「谢谢。」西奥多修斯牧师从休递过来的烟盒里取了一支。「照您这么一说，这事确实容易。」
 
@@ -298,7 +298,7 @@ Hugh waved a vast hand.
 
 「那是什么？」
 
-「就是——黑帮头目是谁？要是他们把一只错鸟的脑袋盛在盘子里端上来，那可就糟了。没有钻石；没有布拉德伯里钞票；什么都没有。」
+「就是——黑帮首领是谁？要是他们把一只错鸟的脑袋盛在盘子里端上来，那可就糟了。没有钻石；没有布拉德伯里钞票；什么都没有。」
 
 「我想这一点应该不难查明，德拉蒙德上尉，」牧师温和地说。「凭你们那套神乎其神的警察制度——」
 
@@ -324,7 +324,7 @@ He smiled and ordered two brandies.
 
 他彬彬有礼地一笑，躬身一礼，穿过拥挤的餐厅朝门口走去。直到他的身影彻底消失不见，休才带着若有所思的神情转向彼得·达雷尔。
 
-「局面实在有趣得很，彼得，」他点起另一支烟说道。「他知道我是咱们这伙人的头，却不知道我已经知道他知道了；我知道他是彼得森，他却不知道我知道了；我倒要看看，还要多久才到了摘下手套摊牌的时候。」
+「局面实在有趣得很，彼得，」他点起另一支烟说道。「他知道我是咱们这伙人的首领，却不知道我已经知道他知道了；我知道他是彼得森，他却不知道我知道了；我倒要看看，还要多久才到了摘下手套摊牌的时候。」
 
 「要是他自己置身事外，把你给卖给了警察呢，」彼得说，「那可就难办了，老伙计。」
 

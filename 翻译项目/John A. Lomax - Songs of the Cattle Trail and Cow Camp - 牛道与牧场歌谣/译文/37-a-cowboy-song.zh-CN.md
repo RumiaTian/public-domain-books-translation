@@ -11,10 +11,10 @@ Lolita!
 ===Chinese===
 我不可能这样心满意足，
 这样笃定地守候你，
-Señorita（小姐），
+小姐（Señorita），
 可我心里清楚，你终会回心转意，
 来到我身边，
-Lolita（洛丽塔）！
+洛丽塔（Lolita）！
 
 ===Original===
 The Caballeros throng to see
@@ -38,18 +38,18 @@ Pocock in “Curley.”
 ===Chinese===
 一群西班牙骑士（Caballeros）争相来看
 你那张含笑的脸，
-Señorita，
-Lolita。
+小姐，
+洛丽塔。
 可我心里清楚，你的心属于我，
 你的妩媚，你的风姿，
-Lolita！
+洛丽塔！
 
 我为了你骑着马跑遍牧区，
 为你挣下金子，
-Señorita，
-Lolita；
+小姐，
+洛丽塔；
 还要去偷外国佬（gringo）的牛，
 置办一座牧场来安置
-Lolita！
+洛丽塔！
 
-出自波科克（Pocock）《卡利》（Curley）
+波科克（Pocock），出自《卷毛》（Curley）。

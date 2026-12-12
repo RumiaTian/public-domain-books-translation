@@ -41,7 +41,7 @@ Things looked hopeless for Mary Grant, when help came from an unexpected quarter
 
 > 「先生台鉴，」
 > 「我从骑警甘农（Gannon）那里听说您要找基奥（Keogh）。他那次离开马车后，回到牧场（station）取了马，就走了，现在躲在遥远港（Port Faraway）后面的里夫斯（Reeves）水牛营地里。如有更多消息我会通知您。」
-> 「J. Redshaw，即 '闪亮杰克'。」
+> 「J. 雷德肖，即『闪亮杰克』。」
 
 ===Original===
 "What's all this?" said Pinnock, when Charlie and Carew brought him the letter. "Who is J. Redshaw, and why does he sign 'alas Flash Jack?' "
@@ -51,7 +51,7 @@ Things looked hopeless for Mary Grant, when help came from an unexpected quarter
 
 ===Chinese===
 
-「这都是什么意思？」查理和卡鲁把信拿给平诺克（Pinnock）看时，他问道。「这个J. Redshaw是谁，他为什么签名写'即闪亮杰克'？」
+「这都是什么意思？」查理和卡鲁把信拿给平诺克（Pinnock）看时，他问道。「这个 J. 雷德肖是谁，他为什么签名写'即闪亮杰克'？」
 「他意思是*化名*（Alias），你没看出来吗？化名'闪亮杰克'。他是我们以前牧场（station）的人，他父亲以前为我们干活——我想他是想帮我们一个忙。」
 「要是他能帮你们找到康西丁，那可真是帮了大忙了，」律师说。「你们得派休（Hugh）去。老头子认识你们俩，要是他看到你们来，就会像美国人说的那样'钻进树林'。就算你们真找到他，案子还没完，因为陪审团会站在佩吉一边。他们会同情她努力证明自己是个正经女人。让她惹上麻烦的不是结了太多次婚——而是另一件事。但我们有她所谓与威廉·格兰特结婚的日期和地点；如果这个老康西丁能证明——记住，是用文件证明，不是靠他本人的话——因为陪审团相信他的可能性微乎其微——我是说，如果他能证明她就是在那一天、那个地方嫁给了他，那她就输了。世上没人能相信一个人同一天嫁给了两个不同的人这种故事。」
 「休可以去，」查理说。「这次他得尽全力。全看能不能找到这个康西丁，对吧？嗯，休得把他找到。如果他找不到，就别在我们面前露脸了。」

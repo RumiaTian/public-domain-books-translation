@@ -12,8 +12,6 @@ Charles was dissatisfied. Louis showed a tendency to meanness. Charles held coun
 谈判开启，经法国大使巴里永先生（M. Barillon）、朴茨茅斯公爵夫人与丹比勋爵（Lord Danby）居间进行。而罗克斯海斯勋爵，则悠然踱进了这轮谈判。
 查理不满意。路易露出悭吝的苗头。查理便同他的宠臣商议。
 
----
-
 ===Original===
 “David, it is like squeezing money from a stone.”
 “Is it, Sir?”
@@ -29,8 +27,6 @@ Charles shook back his curls. In his eyes was a brooding melancholy look that th
 “这不成。靠巴里永居间做这号买卖，实在不痛快。我摸不透路易王（King Louis）的真心思。同从前一样，我们又给含糊其辞团团围住。这桩事，我要么直接去办，要么干脆不办。”
 “啊！”罗克斯海斯叹了口气，他已看出这番话要引向何处。
 查理把鬈发向后一甩。他眼里浮着一种郁郁沉思的神色，宠臣再熟悉不过。
-
----
 
 ===Original===
 “Barillon speaks me fair and offers little. Louise﻿—” he shrugged. “She leaves me in the dark. Before I enter into a second treaty with Louis I’ll know where I stand. He seeks to trap me.”
@@ -48,8 +44,6 @@ The King half smiled.
 “去摸清路易王的心思？”
 “正是。罗克斯海斯，要多少才稳妥，我自己全没有数。我想讨——跟先前一样的数目。路易必定要竭力压价。我若不知道他至多肯出多少，就不敢咬定不让。我必须知道。而探听这类事，没人及得上你。我要这事办得快；这种讨价还价，我腻烦透了。”
 
----
-
 ===Original===
 Roxhythe nodded.
 “And when I have discovered this: what then?”
@@ -65,8 +59,6 @@ Roxhythe nodded.
 “可是，陛下，那又为什么不索性经由巴里永去谈？”
 “因为我嫌恶那个满嘴油滑的痞子！我要把事情摊开来摆到路易面前——他得从我本人口中知道我要什么，而不是经他手下人转译删改过的东西。”
 “好吧，陛下。”
-
----
 
 ===Original===
 “You must go to Monmouth. You have been a-many times, so it will not give rise to suspicion. And from thence to Paris.”
@@ -84,8 +76,6 @@ Charles stretched himself, laughing. Some of the shadows had gone from his eyes.
 “我自然不胜荣幸，陛下。”
 查理伸展了下身子，笑起来。他眼底的阴影消退了些。
 
----
-
 ===Original===
 “David, ye grow ungallant!”
 “I grow weary, Sir, and old,” retorted my lord.
@@ -101,8 +91,6 @@ So Roxhythe went again to Paris.
 “想必是必须去喽，陛下。”
 查理笑了，笑里满是亲昵的体谅。
 于是罗克斯海斯又去了巴黎。
-
----
 
 ===Original===
 During his absence Lady Crewe came one evening to Bevan House, closely veiled. She was ushered into the library where Christopher received her. When he saw who it was who had come to see Roxhythe at such an informal hour, he was horrified.
@@ -120,8 +108,6 @@ My lady moved agitated hands.
 “求您——别——找托词！我必须见他。”
 “夫人，这办不到。他不在府上。”
 
----
-
 ===Original===
 She stared at him, blankly.
 “Not﻿—here! Oh﻿—I﻿—did not know! I﻿—” She broke off twisting her hands.
@@ -137,8 +123,6 @@ Millicent read the doubt in his face; she drew herself up proudly.
 “达特先生，我千求万求，想求爵爷别——别——去参加克莱尔蒙特夫人（Lady Claremont）下礼拜的夜会！”
 克里斯托弗定定地望着她。这缘由听着太像个托词。他鞠了一躬。
 米莉森特读懂了他脸上的疑心；她傲然挺直了身子。
-
----
 
 ===Original===
 “Will you please deliver that message to my lord as soon as he returns?”
@@ -156,8 +140,6 @@ Christopher decided that his suspicions were unjust. He came forward, taking her
 “无论您对我说什么，我都当作绝密的体己话。”
 “谢谢。只是——外头还有人嚼舌根，说——爵爷——和我。上礼拜——我们——我在布莱奇利夫人（Lady Bletchley）府上，她把——罗克斯海斯——引见给我，我们不得不跳了一支舞——我丈夫大为光火。如今他盯着我的一举一动。他听见爵爷问我下礼拜去不去克莱尔蒙特家的夜会。后来在一家咖啡馆里又有些不堪入耳的闲话——哦，我也不知怎么回事，反正他把这念头咬得死死的——认定我们——认定我约好了在那儿——同爵爷——相会，因为亨利不去。他——他妒火攻心，疯了。他怎么也不肯信——事情不是那样。我觉着他打算夜深些才到夜会上——到那时——倘若爵爷在场——我也在场——他——他——气成那个样子，我怕他要闹出事来——或是向爵爷挑战。您瞧，近来——罗克斯海斯爵爷场场舞会都在——而我——我又不敢待在家里，因为那样亨利疑心我疑心得更厉害！求您，求您别叫罗克斯海斯去克莱尔蒙特家的夜会！”
 
----
-
 ===Original===
 “I will certainly try to prevent it,” soothed Christopher. “But are you sure that your husband is quite as mad﻿—as you think?” He spoke apologetically.
 “You do not know how wild he is! And﻿—and because I go to Lady Frances’ house who is Roxhythe’s cousin, he thinks﻿—he thinks﻿—oh, it is all too horrible!”
@@ -173,8 +155,6 @@ When he came back to the library his lips pursed.
 “哦，能！”她舒了口气。“多谢您了！”
 他送她出门，只盼她越快走越好。歇斯底里的女人总叫他浑身发紧。
 回到书房，他抿起了嘴唇。
-
----
 
 ===Original===
 “Thunder of God, what a household! And how indiscreet of her to come here!” He shook his head wisely.
@@ -192,8 +172,6 @@ Roxhythe poured himself out a glass of burgundy.
 罗克斯海斯给自己斟了一杯勃艮第葡萄酒。
 “她的做派蠢得没救。我只要一进门，她便脸上一阵白一阵红。这一对儿都是戏班子脾气。祝他们俩彼此受用。”他一饮而尽，懒洋洋地踱了出去。
 
----
-
 ===Original===
 Shortly after noon on the following day Roxhythe was in his private room attending to some affairs. To him came a lackey who announced that Sir Henry Crewe was downstairs and desired to see him at once.
 One haughty eyebrow rose.
@@ -209,8 +187,6 @@ Roxhythe looked his visitor up and down.
 “我就料到，”一个死一般平静的声音说。“所以我跟着你的仆人一道上来了。”
 那跟班骇得惶恐，朝主人投去告罪的一瞥。罗克斯海斯点了点头。亨利爵士迈着沉稳的步子走进房来；跟班退出去，带上了门。
 罗克斯海斯把来客上下打量了一番。
-
----
 
 ===Original===
 “May I know to what I owe this honour?” he drawled.
@@ -228,8 +204,6 @@ My lord’s mouth twitched.
 “那倒叫我高兴，”他说。
 “你吃惊吧！”克鲁讥笑道。
 
----
-
 ===Original===
 “I confess I had not given you credit for much brain. Of course if you assure me that I was wrong I have no choice but to believe you.”
 “You may mock as much as you please, my lord, but you will not evade the point any longer. It has come to my knowledge that my wife came to your house three nights since. I have borne much, but this goes beyond all bounds. One of us dies, my lord. Will you meet me?”
@@ -245,8 +219,6 @@ Roxhythe balanced his quill on one finger.
 “这个问题，一年前我就答复过你了，我的朋友。”
 “你还是拒绝？”
 “当然。”
-
----
 
 ===Original===
 “Perhaps﻿—” Crewe laughed derisively. “﻿—perhaps you’ll deny that my wife came to your house?”
@@ -264,8 +236,6 @@ Roxhythe bowed.
 罗克斯海斯欠了欠身。
 “从前我骂过你懦夫；如今我要骂你骗子。你还拒绝同我决斗么？”
 
----
-
 ===Original===
 “I do.”
 An unpleasant smile hovered about Crewe’s mouth. He strode to the door, turned the key in the lock, and pocketed it. Roxhythe watched, mildly interested.
@@ -281,8 +251,6 @@ Crewe reddened.
 “这钟不敲的，”罗克斯海斯抱歉地说。
 克鲁涨红了脸。
 “那你就数着吧。”
-
----
 
 ===Original===
 “You are very kind,” murmured my lord.
@@ -300,8 +268,6 @@ Roxhythe pushed them away.
 “你不肯，我就照你这条狗的本相一枪崩了你！”
 “穿着这件衣服可不行，”罗克斯海斯说。他爱惜地抚着衣料滑爽的丝绒面子。
 
----
-
 ===Original===
 Crewe curbed his temper with difficulty.
 “I think you will have no need of coats after today, sir.”
@@ -317,8 +283,6 @@ Crewe picked up one of the pistols.
 克鲁拾起一把手枪。
 “你打算坐在原地开枪么，先生？”
 “不，”罗克斯海斯说。
-
----
 
 ===Original===
 Light sprang to the angry eyes.
@@ -336,8 +300,6 @@ The nervous hands clenched.
 “我真想就在你坐的椅子上把你掐死，你这讥诮的魔头！”
 “那我看未必，”罗克斯海斯微笑，波澜不惊。他站起身，朝暴怒的年轻人走过去。“再过一小会儿，我可要失了耐性，”他说，“所以奉劝你走。”
 
----
-
 ===Original===
 The pistol was raised.
 “If you call for help I fire!” threatened Crewe.
@@ -353,8 +315,6 @@ Crewe’s finger was on the trigger. His eyes blazed.
 “把那把枪捡起来！凭上帝起誓，你再逼我一步，我就立刻崩了你！”
 “我记得你横竖是打算这么办的。想来你是没这个胆子。”
 克鲁的手指扣上了扳机。他双眼冒火。
-
----
 
 ===Original===
 “ ’Tis not I who lack courage, my lord! ’Tis you!”
@@ -372,8 +332,6 @@ The smile became insufferable.
 “该死的，把那把枪捡起来！”
 那笑意愈发叫人忍无可忍。
 
----
-
 ===Original===
 “Damn you, pick it up yourself,” said Roxhythe, very urbane.
 Crewe looked in the handsome, laughing face, saw that my lord was playing with him, would continue to play with him, and went white. In that moment all semblance of sanity left him. He raised the pistol. His hand was trembling, but he controlled it; he had no thought for the consequences; he only knew that Roxhythe was laughing at him, jibing at him. He fired.﻿ ﻿…
@@ -389,8 +347,6 @@ Along the passage came the sound of footsteps, running. The door was tried; voic
 硝烟散去。罗克斯海斯勋爵直挺挺躺在地板上。右肩下方，一大片红色正在洇开，洇开。
 克鲁木然瞪视。那片红正慢慢爬过爵爷的外衣，转眼便要滴滴答答落到地毯上去。看着怪可惜的。克鲁努力去想象，等那血流个不住、终于淌到地板上时，会是什么光景。要毁了这块地毯了；他记得血渍是洗不掉的，可又说不准。
 走廊里传来脚步声，奔跑的脚步声。有人试着开门；人声呼唤；有人在设法撞开锁。
-
----
 
 ===Original===
 The noise dispelled some of the mists that were gathering about Crewe’s mind.
@@ -408,8 +364,6 @@ Crewe watched covertly. The red patch was growing and growing; it had reached th
 “出了什么事？我好像听见——”一眼望见房间那头骚动的一群人，他蓦地收了声。他闪电般穿过地板，把其中两个人推开。
 克鲁偷偷观望。那片红越洇越大；已经够着地毯了。这群人多蠢哪！怎么就止不住呢？
 
----
-
 ===Original===
 Christopher gave a strangled cry. He was down beside my lord, agonized, feeling for his heart.
 “My God, no!” he whispered. “Not dead! Not dead!”
@@ -425,8 +379,6 @@ The man hurried out.
 克里斯托弗从爵爷胸前抬起头来。
 “他活着。詹姆斯（James），快去请最近的外科大夫！快！”
 那人飞奔而去。
-
----
 
 ===Original===
 “John?” He was staunching the blood with deft, tender fingers, as he spoke.
@@ -444,8 +396,6 @@ John fled.
 约翰飞奔而去。
 “其余的人，都下去！”克里斯托弗说。他的目光落在倚墙而立、扭过脸去的克鲁身上。
 
----
-
 ===Original===
 “*Crewe!*”
 A footman pushed forward.
@@ -461,8 +411,6 @@ A footman pushed forward.
 “蠢货！你们怎么放他进来的？”
 “可是，先生！爵爷他说——”
 “哦是了，是了！看住他，别叫他跑了。我的上帝，罗克斯海斯要是有个三长两短——！”
-
----
 
 ===Original===
 Two lackeys seized Sir Henry’s arms and stood holding him. The rest, in obedience to Christopher’s commands, drifted away.
@@ -480,8 +428,6 @@ The colour came flooding back to Christopher’s cheeks. John fell on his knees 
 “托上帝的慈悲，没伤着肺。他活得成。”
 克里斯托弗的面颊霎时涌回血色。约翰跪倒在写字台旁，感激得呜咽起来。
 
----
-
 ===Original===
 Crewe’s voice, hoarse, unlike himself, cut across the room.
 “He’ll live, you say?”
@@ -497,8 +443,6 @@ Burnest looked up quickly.
 “这可多谢不了你，你这该死的恶棍！”
 伯内斯特飞快地抬头。
 “什么意思？”他厉声说。
-
----
 
 ===Original===
 Before anyone had time to answer Roxhythe stirred. Christopher was beside him in a moment, and knelt down on the floor holding one of the beautifully shaped hands in his.
@@ -516,8 +460,6 @@ At the sound of the faint voice, Christopher gave vent to a shaky laugh of relie
 “毁了！”他说。他作势要起身，被按住了。
 “爵爷，您千万别动！”伯内斯特下令道。
 
----
-
 ===Original===
 “If you think I shall continue to lie on this devilish hard floor, you are mistaken,” said Roxhythe faintly. “Chris!”
 Christopher bent over him.
@@ -533,8 +475,6 @@ In five minutes my lord was reposing on the sofa, his wig straight, his side nea
 “去叫詹姆斯，再叫一个来，把我抬到长榻上去。”他看见克里斯托弗朝外科大夫瞥了一眼。“我说真的，克里斯。”
 伯内斯特同罗克斯海斯是旧识。他耸了耸肩。
 五分钟后，爵爷已安卧在长椅上，假发端端正正，腰侧包扎得整整齐齐。伯内斯特给他服了一剂提神的药，他的嗓音渐渐有力起来。
-
----
 
 ===Original===
 John was standing by his side, holding the empty glass. There was a look of dumb agony in his eyes.
@@ -552,8 +492,6 @@ John kissed his hand. Tears were running down his cheeks.
 “爵爷——爵爷——”
 “好了。去给伯内斯特先生取些加那利葡萄酒来，送到书房去。”他转过头，看见克鲁站在两个跟班中间。他冷冷地扫视自己的仆人们。
 
----
-
 ===Original===
 “What do you think you are doing?”
 One of them fidgeted uncomfortably.
@@ -569,8 +507,6 @@ They glanced at Christopher, irresolute.
 “我准你们走了。”
 他们迟疑地望向克里斯托弗。
 “我下了命令。”罗克斯海斯的声音冷若冰霜。
-
----
 
 ===Original===
 Both men left the room hastily.
@@ -588,8 +524,6 @@ Both men left the room hastily.
 “这可不行！放血刻不容缓！”
 “我的好朋友，负伤这桩事我又不是头一遭。克里斯，带他走。”
 
----
-
 ===Original===
 “I cannot, sir. I beg you will be reasonable.”
 “You fatigue me,” sighed his lordship. “I am in the middle of a discussion with Sir Henry. I cannot be interrupted in this fashion.”
@@ -600,13 +534,11 @@ The brown eyes were like stones.
 
 ===Chinese===
 “我不能走，先生。求您讲点道理。”
-“您叫我乏了，”爵爷叹道。“我正同亨利爵士谈到一半，可不能这么给人打岔。”
+“你叫我乏了，”爵爷叹道。“我正同亨利爵士谈到一半，可不能这么给人打岔。”
 “早给人打了一回岔了！我要知道那究竟是怎么回事！”克里斯托弗嚷道。
 “你这人向来好打破砂锅。亨利爵士方才正给我看他的手枪来着，做工精美绝伦。只可惜这枪有个爱走火的毛病——你也瞧见了。”
 “这可搪塞不过去，先生。您休想拿这样一套说法打发我！”
 那双棕色的眼睛冷得像石头。
-
----
 
 ===Original===
 “That is my explanation. Any who doubt my word may come and tell me.”
@@ -624,8 +556,6 @@ Christopher flushed.
 “听见我的话了么？”
 克里斯托弗涨红了脸。
 
----
-
 ===Original===
 “Very well, sir.” He rose sullenly. “Mr. Burnest, will you﻿—”
 “It is impossible! Lord Roxhythe, you cannot﻿—”
@@ -641,8 +571,6 @@ Christopher flushed.
 “您还是来吧，”克里斯托弗劝道。“争下去没有好处。”
 “可是——！天哪，达特先生，他应当立刻卧床静养！不能这样同他的朋友们聊下去！这是发疯！我——”
 “您听见他的话了。他向来是我行我素的。”
-
----
 
 ===Original===
 Burnest knew this. He turned to my lord.
@@ -660,8 +588,6 @@ Burnest followed Christopher out.
 “多谢。”
 伯内斯特跟着克里斯托弗出去了。
 
----
-
 ===Original===
 There was silence. Roxhythe pressed his handkerchief to his lips. His face was rather drawn.
 “Come and sit down, Crewe.”
@@ -677,8 +603,6 @@ Crewe obeyed limply. He had the look of one who is weary beyond words.
 “我这条命可不能再交到你手上！”
 “你得完完全全照我说的做。坐下。”
 克鲁软软地从命。他一脸言语形容不尽的疲惫。
-
----
 
 ===Original===
 “Well, I compliment you,” remarked his lordship. “I did not think you would do it.”
@@ -696,8 +620,6 @@ Crewe stared at him.
 克鲁瞪住他。
 “你准是——疯了！”
 
----
-
 ===Original===
 “No. Luckily I am sane. So we may come to an understanding.”
 The wretched man groaned, his head in his hands.
@@ -713,8 +635,6 @@ Crewe looked up.
 “你明明知道！哦，天哪，你的恶行还不够多么，还要再添一笔？”
 “你肯收起那副悲情英雄的架势，就帮了我大忙了。你方才胡话连篇，说我天天在表亲府上同米莉森特相会。我从没在那里会过她。”
 克鲁抬起头。
-
----
 
 ===Original===
 “If I could believe that﻿—!”
@@ -732,8 +652,6 @@ Crewe looked up.
 “别去——这正坐实了她的罪！”
 “蠢货。她是怕你那疯狂的妒火逼得你当场闹出事来。你拿你那火暴的痴狂折腾她，折腾得她几乎自己也疯了。我们之间清清白白。”
 
----
-
 ===Original===
 Crewe sprang up.
 “Swear it! Swear it!”
@@ -749,8 +667,6 @@ Crewe was silent, fighting himself.
 克鲁沉默着，同自己较劲。
 “今天下午这桩事，你若只字不提，就不会有丑闻。我的说法，也不容任何人置喙。不过……”他顿了顿。
 “不过什么？”克鲁抢上一步。
-
----
 
 ===Original===
 “But you must withdraw yourself for﻿—a year. I suggest you take Millicent away. I believe I suggested that before.”

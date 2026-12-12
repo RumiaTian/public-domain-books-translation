@@ -21,17 +21,19 @@ Of gods and men wrought deeds that poets wrought in song.
 
 > 她坐着执纺杆，
 
-埃莉娜，盘着浓密的鸦青发髻，
+埃莉娜，盘着浓密的
 
-一双最深的玛瑙眼，
+鸦青发髻，一双最深的玛瑙眼，
 
-怀着悲哀的惊异，望着她命运
+怀着悲哀的惊异，
 
-翻涌的幻象——凄凉地纺着
+望着她命运翻涌的幻象——
 
-海丝，作虫豸的劳作；而神
+凄凉地纺着海丝，
 
-与人的群队，正做诗人写进歌里的事功。
+作虫豸的劳作，而群队
+
+的神与人正做诗人写进歌里的事功。
 
 ===Original===
 
@@ -152,7 +154,7 @@ The varied transitions of tone with which this speech was delivered were as perf
 
 「哦——我们的行为的理由！」公主说，话音里带着讥诮的轻蔑的铃音。「等你到了我这个年纪，『你为什么这样做』就不显得那么简单了。人们谈起动机来干巴巴一套。人人以为每个女人都该有同一套动机，不然就是个怪物。我不是怪物，可我从来没有完全感到过别的女人感到的——或者口称感到的——东西，因为怕被人当作异类。你在心里责备我把你从我身边送走时，你的意思是：我本该说，我对你怀有别的女人口称对她们孩子怀有的那种感情。我*没有*那种感情。摆脱了你，我是高兴的。可我为你做的是好事，我把你父亲的钱财给了你。现在我像是在收回一切了？——唉，有缘故。我感到许多我弄不懂的东西。一场致命的病在我身上长了一年了。我多半活不过一年。我不否认我做过的一切。我不假装爱我不爱的地方。可阴影正在我四周升起。疾病造出它们。我若亏欠了死者——我剩下的时间不多，得做完没做的。」
 
-这一番话的种种腔调的转换，完美得再 accomplished 的女演员也未必做得更好。它其实是可称为「真诚的表演」的一段：这个女人的天性是，一切感情——尤其是既悲惨又真实的感情——立即化为有意识的呈现：经历立即化为戏剧，她演的就是她自己的情绪。这在较小的程度上并不稀奇；可在公主身上，这表演有着面容、嗓音、手势的稀有的完美。说她因此感受较少，并不真实：她感受——也就是她的心神经历——反而更多，只是有所不同；每一粒痛苦或快乐的核，都裹着一层既升华又麻醉的兴奋或灵魂之醉的深浓大气。可德龙达没有作这一类的反省。
+这一番话的种种腔调的转换，完美得再老练的女演员也未必做得更好。它其实是可称为「真诚的表演」的一段：这个女人的天性是，一切感情——尤其是既悲惨又真实的感情——立即化为有意识的呈现：经历立即化为戏剧，她演的就是她自己的情绪。这在较小的程度上并不稀奇；可在公主身上，这表演有着面容、嗓音、手势的稀有的完美。说她因此感受较少，并不真实：她感受——也就是她的心神经历——反而更多，只是有所不同；每一粒痛苦或快乐的核，都裹着一层既升华又麻醉的兴奋或灵魂之醉的深浓大气。可德龙达没有作这一类的反省。
 
 ===Original===
 
@@ -169,7 +171,7 @@ All his thoughts hung on the purport of what his mother was saying; her tones an
 
 「我身上没有一根纤维不愿领会她，」德龙达迎住她锐利的注视，郑重地说。「一想到责备她，就是我渴望的痛苦的颠倒。十五年来我最努力的，就是去理解一切与我不同的人。」
 
-「那么这一点上你不像你外祖父了，」母亲说，「虽然你这张脸是他的一幅年轻的摹本。他从不领会我；即便领会了，也只想着把我锁进服从里。我必须做他所谓的『犹太女子』，否则便受他的咒诅。我必须感到我全不感到的一切，信我全不信的一切。我必须敬畏门楣上*门框经文盒*里的那一小片羊皮；必须生怕一点黄油沾上一点肉；必须认为男人在臂上绑*经文匣*而女人不绑是美的——必须崇敬这类律法的智慧，无论它们在我眼里多么可笑。我必须爱那丑陋的犹太会堂（synagogue）里的冗长的祷告、嚎叫、咕哝，那可怕的斋戒、烦人的节期，还有我父亲关于我们民族没完没了的训导——那在我耳边是无意义的雷声。
+「那么这一点上你不像你外祖父了，」母亲说，「虽然你这张脸是他的一幅年轻的摹本。他从不领会我；即便领会了，也只想着把我锁进服从里。我必须做他所谓的『犹太女子』，否则便受他的咒诅。我必须感到我全不感到的一切，信我全不信的一切。我必须敬畏门楣上*门框经文盒*里的那一小片羊皮；必须生怕一点黄油沾上一点肉；必须认为男人在臂上绑*经文匣*而女人不绑是美的——必须崇敬这类律法的智慧，无论它们在我眼里多么可笑。我必须爱那丑陋的犹太会堂里的冗长的祷告、嚎叫、咕哝，那可怕的斋戒、烦人的节期，还有我父亲关于我们民族没完没了的训导——那在我耳边是无意义的雷声。
 
 ===Original===
 
@@ -201,7 +203,7 @@ She had folded her arms again, and looked as if she were ready to face some impe
 
 ===Chinese===
 
-你可以试——可你永远想象不出，体内怀着一个男人般的天才之力，却受着做女孩的奴役，是什么滋味。被剪好一个样子——『这是犹太女子；这是你必须做的；这是要你做的；女人的心必须这般大小，不得更大，否则就把它压小，像中国的小脚；她的幸福要照固定的方子做，像烤糕。』那就是我父亲要的。他巴不得我是个儿子；他把我当一条凑合的链环。他的心全系在他的犹太教（Judaism）上。他恨犹太女子被基督教世界看作一种可以拿去做公演歌手、女演员的货色。仿佛我们不该因此更叫人艳羡似的！那是逃离奴缚的一个机会。」
+你可以试——可你永远想象不出，体内怀着一个男人般的天才之力，却受着做女孩的奴役，是什么滋味。被剪好一个样子——『这是犹太女子；这是你必须做的；这是要你做的；女人的心必须这般大小，不得更大，否则就把它压小，像中国的小脚；她的幸福要照固定的方子做，像烤糕。』那就是我父亲要的。他巴不得我是个儿子；他把我当一条凑合的链环。他的心全系在他的犹太教上。他恨犹太女子被基督教世界看作一种可以拿去做公演歌手、女演员的货色。仿佛我们不该因此更叫人艳羡似的！那是逃离奴缚的一个机会。」
 
 「我的外祖父是位博学的人吗？」德龙达说，急于想知道那些细节，又怕母亲想不起讲。
 
@@ -265,11 +267,21 @@ When your father died I resolved that I would have no more ties, but such as I c
 
 ===Chinese===
 
-你父亲死后，我决意不再有我摆脱不掉的纽带。我就是你听说过的那个阿尔查里西：这个名字传到哪里，哪里就有魔力。男人们向我献殷勤。雨果·马林格爵士就是曾想娶我的人之一。他为我痴狂。有一天我问他：『有没有一个男人，肯为对我的爱做一件事，而不图回报？』他说：『你要做什么事？』我说：『把我的儿子领去，当英国人养大，永远不让他知道父母的事。』你那时两岁多一点，正坐在他脚上。他声称情愿出钱买这样一个男孩。这计划我事先没多想，可话一出口，它就攫住了我，不做成便不得安生。起初他当我说笑，我说服了他，而他从不为任何事吃惊。他承认这于你有益，是对你最好的安排。一个伟大的歌唱家和演员是女王，可她给不了儿子什么王位。这些事都发生在那不勒斯。后来我让雨果爵士做了你财产的受托人。这就是我做的；我做它的时候有一份快乐。我父亲暴虐地辖制我——他疼那还没来到的 外孙，胜过疼我：我不算数。你要做他那样的犹太人；你要做他要的。可你是我的儿子，轮到我说你该做什么了。我说：你不可知道你是犹太人。」
+你父亲死后，我决意不再有我摆脱不掉的纽带。我就是你听说过的那个阿尔查里西：这个名字传到哪里，哪里就有魔力。男人们向我献殷勤。雨果·马林格爵士就是曾想娶我的人之一。他为我痴狂。有一天我问他：『有没有一个男人，肯为对我的爱做一件事，而不图回报？』他说：『你要做什么事？』我说：『把我的儿子领去，当英国人养大，永远不让他知道父母的事。』你那时两岁多一点，正坐在他脚上。他声称情愿出钱买这样一个男孩。这计划我事先没多想，可话一出口，它就攫住了我，不做成便不得安生。起初他当我说笑，我说服了他，而他从不为任何事吃惊。他承认这于你有益，是对你最好的安排。一个伟大的歌唱家和演员是女王，可她给不了儿子什么王位。这些事都发生在那不勒斯。后来我让雨果爵士做了你财产的受托人。这就是我做的；我做它的时候有一份快乐。我父亲暴虐地辖制我——他疼那还没来到的外孙，胜过疼我：我不算数。你要做他那样的犹太人；你要做他要的。可你是我的儿子，轮到我说你该做什么了。我说：你不可知道你是犹太人。」
 
 「而几个月来，种种事件早已把我准备得为我是犹太人而高兴，」德龙达说，对抗又起了。这一点触到了他经验的活肉。「早知道真相，永远会更好。我一直在这保密反抗——它看起来像耻辱。父母是犹太人并不可耻——可耻的是不认。」
 
 「你是说，我用那保密，是我的耻辱了，」母亲带着新的一股怒火说。「我没有任何耻辱。我没有理由羞愧。我甩掉了犹太人的破烂和呓语——它们叫人一见我们就互相用胳膊肘捣，仿佛我们衣服底下刺着花，虽然我们的脸同他们的一样齐全。我把你从追逐犹太分别性的石子与轻蔑里救了出来。我不为我做的事羞愧。那是对你更好。」
+
+===Original===
+
+“Then why have you now undone the secrecy?﻿—no, not undone it﻿—the effects will never be undone. But why have you now sent for me to tell me that I am a Jew?” said Deronda, with an intensity of opposition in feeling that was almost bitter. It seemed as if her words had called out a latent obstinacy of race in him.
+“Why?﻿—ah, why?” said the Princess, rising quickly and walking to the other side of the room, where she turned round and slowly approached him, as he, too, stood up. Then she began to speak again in a more veiled voice. “I can’t explain; I can only say what is. I don’t love my father’s religion now any more than I did then. Before I married the second time I was baptized; I made myself like the people I lived among. I had a right to do it; I was not like a brute, obliged to go with my own herd. I have not repented; I will not say that I have repented. But yet”﻿—here she had come near to her son, and paused; then again retreated a little and stood still, as if resolute not to give way utterly to an imperious influence; but, as she went on speaking, she became more and more unconscious of anything but the awe that subdued her voice. “It is illness, I don’t doubt that it has been gathering illness﻿—my mind has gone back: more than a year ago it began. You see my gray hair, my worn look: it has all come fast. Sometimes I am in an agony of pain﻿—I dare say I shall be tonight. Then it is as if all the life I have chosen to live, all thoughts, all will, forsook me and left me alone in spots of memory, and I can’t get away: my pain seems to keep me there. My childhood﻿—my girlhood﻿—the day of my marriage﻿—the day of my father’s death﻿—there seems to be nothing since. Then a great horror comes over me: what do I know of life or death? and what my father called ‘right’ may be a power that is laying hold of me﻿—that is clutching me now. Well, I will satisfy him. I cannot go into the darkness without satisfying him. I have hidden what was his. I thought once I would burn it. I have not burned it. I thank God I have not burned it!”
+She threw herself on her cushions again, visibly fatigued. Deronda, moved too strongly by her suffering for other impulses to act within him, drew near her, and said, entreatingly,
+“Will you not spare yourself this evening? Let us leave the rest till tomorrow.”
+“No,” she said decisively.
+
+===Chinese===
 
 「那您如今为什么又撤掉这保密？——不，不是撤掉——后果永远撤不掉。可您如今为什么叫我来说明我是犹太人？」德龙达问，感情里的对抗几乎带着苦味。她的话仿佛唤起了他身上一种潜伏的种族的执拗。
 
@@ -283,11 +295,9 @@ When your father died I resolved that I would have no more ties, but such as I c
 
 ===Original===
 
-“Then why have you now undone the secrecy?﻿—no, not undone it﻿—the effects will never be undone. But why have you now sent for me to tell me that I am a Jew?” said Deronda, with an intensity of opposition in feeling that was almost bitter. It seemed as if her words had called out a latent obstinacy of race in him.
-“Why?﻿—ah, why?” said the Princess, rising quickly and walking to the other side of the room, where she turned round and slowly approached him, as he, too, stood up. Then she began to speak again in a more veiled voice. “I can’t explain; I can only say what is. I don’t love my father’s religion now any more than I did then. Before I married the second time I was baptized; I made myself like the people I lived among. I had a right to do it; I was not like a brute, obliged to go with my own herd. I have not repented; I will not say that I have repented. But yet”﻿—here she had come near to her son, and paused; then again retreated a little and stood still, as if resolute not to give way utterly to an imperious influence; but, as she went on speaking, she became more and more unconscious of anything but the awe that subdued her voice. “It is illness, I don’t doubt that it has been gathering illness﻿—my mind has gone back: more than a year ago it began. You see my gray hair, my worn look: it has all come fast. Sometimes I am in an agony of pain﻿—I dare say I shall be tonight. Then it is as if all the life I have chosen to live, all thoughts, all will, forsook me and left me alone in spots of memory, and I can’t get away: my pain seems to keep me there. My childhood﻿—my girlhood﻿—the day of my marriage﻿—the day of my father’s death﻿—there seems to be nothing since. Then a great horror comes over me: what do I know of life or death? and what my father called ‘right’ may be a power that is laying hold of me﻿—that is clutching me now. Well, I will satisfy him. I cannot go into the darkness without satisfying him. I have hidden what was his. I thought once I would burn it. I have not burned it. I thank God I have not burned it!”
-She threw herself on her cushions again, visibly fatigued. Deronda, moved too strongly by her suffering for other impulses to act within him, drew near her, and said, entreatingly,
-“Will you not spare yourself this evening? Let us leave the rest till tomorrow.”
-“No,” she said decisively.
+“I will confess it all, now that I have come up to it. Often when I am at ease it all fades away; my whole self comes quite back; but I know it will sink away again, and the other will come﻿—the poor, solitary, forsaken remains of self, that can resist nothing. It was my nature to resist, and say, ‘I have a right to resist.’ Well, I say so still when I have any strength in me. You have heard me say it, and I don’t withdraw it. But when my strength goes, some other right forces itself upon me like iron in an inexorable hand; and even when I am at ease, it is beginning to make ghosts upon the daylight. And now you have made it worse for me,” she said, with a sudden return of impetuosity; “but I shall have told you everything. And what reproach is there against me,” she added bitterly, “since I have made you glad to be a Jew? Joseph Kalonymos reproached me: he said you had been turned into a proud Englishman, who resented being touched by a Jew. I wish you had!” she ended, with a new marvelous alternation. It was as if her mind were breaking into several, one jarring the other into impulsive action.
+“Who is Joseph Kalonymos?” said Deronda, with a darting recollection of that Jew who touched his arm in the Frankfort synagogue.
+“Ah! some vengeance sent him back from the East, that he might see you and come to reproach me. He was my father’s friend. He knew of your birth: he knew of my husband’s death, and once, twenty years ago, after he had been away in the Levant, he came to see me and inquire about you. I told him that you were dead: I meant you to be dead to all the world of my childhood. If I had said that you were living, he would have interfered with my plans: he would have taken on him to represent my father, and have tried to make me recall what I had done. What could I do but say you were dead? The act was done. If I had told him of it there would have been trouble and scandal﻿—and all to conquer me, who would not have been conquered. I was strong then, and I would have had my will, though there might have been a hard fight against me. I took the way to have it without any fight. I felt then that I was not really deceiving: it would have come to the same in the end; or if not to the same, to something worse. He believed me and begged that I would give up to him the chest that my father had charged me and my husband to deliver to our eldest son.
 
 ===Chinese===
 
@@ -299,9 +309,11 @@ She threw herself on her cushions again, visibly fatigued. Deronda, moved too st
 
 ===Original===
 
-“I will confess it all, now that I have come up to it. Often when I am at ease it all fades away; my whole self comes quite back; but I know it will sink away again, and the other will come﻿—the poor, solitary, forsaken remains of self, that can resist nothing. It was my nature to resist, and say, ‘I have a right to resist.’ Well, I say so still when I have any strength in me. You have heard me say it, and I don’t withdraw it. But when my strength goes, some other right forces itself upon me like iron in an inexorable hand; and even when I am at ease, it is beginning to make ghosts upon the daylight. And now you have made it worse for me,” she said, with a sudden return of impetuosity; “but I shall have told you everything. And what reproach is there against me,” she added bitterly, “since I have made you glad to be a Jew? Joseph Kalonymos reproached me: he said you had been turned into a proud Englishman, who resented being touched by a Jew. I wish you had!” she ended, with a new marvelous alternation. It was as if her mind were breaking into several, one jarring the other into impulsive action.
-“Who is Joseph Kalonymos?” said Deronda, with a darting recollection of that Jew who touched his arm in the Frankfort synagogue.
-“Ah! some vengeance sent him back from the East, that he might see you and come to reproach me. He was my father’s friend. He knew of your birth: he knew of my husband’s death, and once, twenty years ago, after he had been away in the Levant, he came to see me and inquire about you. I told him that you were dead: I meant you to be dead to all the world of my childhood. If I had said that you were living, he would have interfered with my plans: he would have taken on him to represent my father, and have tried to make me recall what I had done. What could I do but say you were dead? The act was done. If I had told him of it there would have been trouble and scandal﻿—and all to conquer me, who would not have been conquered. I was strong then, and I would have had my will, though there might have been a hard fight against me. I took the way to have it without any fight. I felt then that I was not really deceiving: it would have come to the same in the end; or if not to the same, to something worse. He believed me and begged that I would give up to him the chest that my father had charged me and my husband to deliver to our eldest son.
+I knew what was in the chest﻿—things that had been dinned in my ears since I had had any understanding﻿—things that were thrust on my mind that I might feel them like a wall around my life﻿—my life that was growing like a tree. Once, after my husband died, I was going to burn the chest. But it was difficult to burn; and burning a chest and papers looks like a shameful act. I have committed no shameful act﻿—except what Jews would call shameful. I had kept the chest, and I gave it to Joseph Kalonymos. He went away mournful, and said, ‘If you marry again, and if another grandson is born to him who is departed, I will deliver up the chest to him.’ I bowed in silence. I meant not to marry again﻿—no more than I meant to be the shattered woman that I am now.”
+She ceased speaking, and her head sank back while she looked vaguely before her. Her thought was traveling through the years, and when she began to speak again her voice had lost its argumentative spirit, and had fallen into a veiled tone of distress.
+“But months ago this Kalonymos saw you in the synagogue at Frankfort. He saw you enter the hotel, and he went to ask your name. There was nobody else in the world to whom the name would have told anything about me.”
+“Then it is not my real name?” said Deronda, with a dislike even to this trifling part of the disguise which had been thrown round him.
+“Oh, as real as another,” said his mother, indifferently. “The Jews have always been changing their names. My father’s family had kept the name of Charisi: my husband was a Charisi. When I came out as a singer, we made it Alcharisi. But there had been a branch of the family my father had lost sight of who called themselves Deronda, and when I wanted a name for you, and Sir Hugo said, ‘Let it be a foreign name,’ I thought of Deronda. But Joseph Kalonymos had heard my father speak of the Deronda branch, and the name confirmed his suspicion. He began to suspect what had been done. It was as if everything had been whispered to him in the air. He found out where I was. He took a journey into Russia to see me; he found me weak and shattered. He had come back again, with his white hair, and with rage in his soul against me. He said I was going down to the grave clad in falsehood and robbery﻿—falsehood to my father and robbery of my own child.
 
 ===Chinese===
 
@@ -317,11 +329,14 @@ She threw herself on her cushions again, visibly fatigued. Deronda, moved too st
 
 ===Original===
 
-I knew what was in the chest﻿—things that had been dinned in my ears since I had had any understanding﻿—things that were thrust on my mind that I might feel them like a wall around my life﻿—my life that was growing like a tree. Once, after my husband died, I was going to burn the chest. But it was difficult to burn; and burning a chest and papers looks like a shameful act. I have committed no shameful act﻿—except what Jews would call shameful. I had kept the chest, and I gave it to Joseph Kalonymos. He went away mournful, and said, ‘If you marry again, and if another grandson is born to him who is departed, I will deliver up the chest to him.’ I bowed in silence. I meant not to marry again﻿—no more than I meant to be the shattered woman that I am now.”
-She ceased speaking, and her head sank back while she looked vaguely before her. Her thought was traveling through the years, and when she began to speak again her voice had lost its argumentative spirit, and had fallen into a veiled tone of distress.
-“But months ago this Kalonymos saw you in the synagogue at Frankfort. He saw you enter the hotel, and he went to ask your name. There was nobody else in the world to whom the name would have told anything about me.”
-“Then it is not my real name?” said Deronda, with a dislike even to this trifling part of the disguise which had been thrown round him.
-“Oh, as real as another,” said his mother, indifferently. “The Jews have always been changing their names. My father’s family had kept the name of Charisi: my husband was a Charisi. When I came out as a singer, we made it Alcharisi. But there had been a branch of the family my father had lost sight of who called themselves Deronda, and when I wanted a name for you, and Sir Hugo said, ‘Let it be a foreign name,’ I thought of Deronda. But Joseph Kalonymos had heard my father speak of the Deronda branch, and the name confirmed his suspicion. He began to suspect what had been done. It was as if everything had been whispered to him in the air. He found out where I was. He took a journey into Russia to see me; he found me weak and shattered. He had come back again, with his white hair, and with rage in his soul against me. He said I was going down to the grave clad in falsehood and robbery﻿—falsehood to my father and robbery of my own child.
+He accused me of having kept the knowledge of your birth from you, and having brought you up as if you had been the son of an English gentleman. Well, it was true; and twenty years before I would have maintained that I had a right to do it. But I can maintain nothing now. No faith is strong within me. My father may have God on his side. This man’s words were like lion’s teeth upon me. My father’s threats eat into me with my pain. If I tell everything﻿—if I deliver up everything﻿—what else can be demanded of me? I cannot make myself love the people I have never loved﻿—is it not enough that I lost the life I did love?”
+She had leaned forward a little in her low-toned pleading, that seemed like a smothered cry: her arms and hands were stretched out at full length, as if strained in beseeching, Deronda’s soul was absorbed in the anguish of compassion. He could not mind now that he had been repulsed before. His pity made a flood of forgiveness within him. His single impulse was to kneel by her and take her hand gently, between his palms, while he said in that exquisite voice of soothing which expresses oneness with the sufferer,
+“Mother, take comfort!”
+She did not seem inclined to repulse him now, but looked down at him and let him take both her hands to fold between his. Gradually tears gathered, but she pressed her handkerchief against her eyes and then leaned her cheek against his brow, as if she wished that they should not look at each other.
+“Is it not possible that I could be near you often and comfort you?” said Deronda. He was under that stress of pity that propels us on sacrifices.
+“No, not possible,” she answered, lifting up her head again and withdrawing her hand as if she wished him to move away. “I have a husband and five children. None of them know of your existence.”
+Deronda felt painfully silenced. He rose and stood at a little distance.
+“You wonder why I married,” she went on presently, under the influence of a newly-recurring thought. “I meant never to marry again. I meant to be free and to live for my art. I had parted with you. I had no bonds. For nine years I was a queen. I enjoyed the life I had longed for. But something befell me. It was like a fit of forgetfulness. I began to sing out of tune. They told me of it. Another woman was thrusting herself in my place. I could not endure the prospect of failure and decline.
 
 ===Chinese===
 
@@ -343,37 +358,6 @@ She ceased speaking, and her head sank back while she looked vaguely before her.
 
 ===Original===
 
-He accused me of having kept the knowledge of your birth from you, and having brought you up as if you had been the son of an English gentleman. Well, it was true; and twenty years before I would have maintained that I had a right to do it. But I can maintain nothing now. No faith is strong within me. My father may have God on his side. This man’s words were like lion’s teeth upon me. My father’s threats eat into me with my pain. If I tell everything﻿—if I deliver up everything﻿—what else can be demanded of me? I cannot make myself love the people I have never loved﻿—is it not enough that I lost the life I did love?”
-She had leaned forward a little in her low-toned pleading, that seemed like a smothered cry: her arms and hands were stretched out at full length, as if strained in beseeching, Deronda’s soul was absorbed in the anguish of compassion. He could not mind now that he had been repulsed before. His pity made a flood of forgiveness within him. His single impulse was to kneel by her and take her hand gently, between his palms, while he said in that exquisite voice of soothing which expresses oneness with the sufferer,
-“Mother, take comfort!”
-She did not seem inclined to repulse him now, but looked down at him and let him take both her hands to fold between his. Gradually tears gathered, but she pressed her handkerchief against her eyes and then leaned her cheek against his brow, as if she wished that they should not look at each other.
-“Is it not possible that I could be near you often and comfort you?” said Deronda. He was under that stress of pity that propels us on sacrifices.
-“No, not possible,” she answered, lifting up her head again and withdrawing her hand as if she wished him to move away. “I have a husband and five children. None of them know of your existence.”
-Deronda felt painfully silenced. He rose and stood at a little distance.
-“You wonder why I married,” she went on presently, under the influence of a newly-recurring thought. “I meant never to marry again. I meant to be free and to live for my art. I had parted with you. I had no bonds. For nine years I was a queen. I enjoyed the life I had longed for. But something befell me. It was like a fit of forgetfulness. I began to sing out of tune. They told me of it. Another woman was thrusting herself in my place. I could not endure the prospect of failure and decline.
-
-===Chinese===
-
-那对我可怕极了。」她又霍然起身，一阵战栗，像怕飞石的人那样举起遮护的双手。「是它把我赶进了婚姻。我假装情愿做一位俄国贵族的妻子，胜过做欧洲最伟大的抒情演员；我假装——我演了那个角色。那是因为我感到我的伟大正从我身上沉落，像此刻我感到我的生命沉落一样。我不肯等到男人们说：『她还是走的好。』」
-
-她重新坐倒，望着暮色说：「我悔了。那是绝境里下的决心。走调不过像一场病；它过去了。我悔了；可是太迟。我回不去了。样样都拦我——样样。」
-
-她脸上又添了一层枯槁；可她儿子忍住了，没有再劝她留待明日：这样一场倾吐于她显然有几分精神的舒缓——她从前决不容自己这样。她不知不觉沉默了很久，光也明显地暗了，他仍静静立着。末了她转向他说：
-
-「我现在受不住了。」她伸出手，又立刻缩回，说：「等等。我怎知道还能再见你？我疼痛的时候，受不了被人看见。」
-
-她取出一个记事本，拿出一封信说：「这封写给美因茨（Mainz）的那家银行，你到那里去取你外祖父的箱子。是约瑟·卡洛尼莫斯的亲笔信：他若不在，他这道手令也会照办。」
-
-德龙达收了信，她费力地、却比先前温和地说：「再跪下，让我吻你。」
-
-他依言跪下；她双手捧住他的头，郑重地吻了他的额头。「你瞧，我没有剩下的生命可以用来爱你了，」她低低地说。「可你还有更多的财产。雨果爵士该一直替你存着。你父亲的钱财我全给了你。这一点他们永远指摘不了我劫夺。」
-
-「您若有所需，我会为您做工的，」德龙达说，自觉着失望的渴念——一道通往早年那长长的、深情想象的远景，被永远关上了。
-
-「人所给的医术，我什么都不需要，」母亲仍捧着他的头，细读他的眉目说。
-
-===Original===
-
 It was horrible to me.” She started up again, with a shudder, and lifted screening hands like one who dreads missiles. “It drove me to marry. I made believe that I preferred being the wife of a Russian noble to being the greatest lyric actress of Europe; I made believe﻿—I acted that part. It was because I felt my greatness sinking away from me, as I feel my life sinking now. I would not wait till men said, ‘She had better go.’ ”
 She sank into her seat again, and looked at the evening sky as she went on: “I repented. It was a resolve taken in desperation. That singing out of tune was only like a fit of illness; it went away. I repented; but it was too late. I could not go back. All things hindered, me﻿—all things.”
 A new haggardness had come in her face, but her son refrained from again urging her to leave further speech till the morrow: there was evidently some mental relief for her in an outpouring such as she could never have allowed herself before. He stood still while she maintained silence longer than she knew, and the light was perceptibly fading. At last she turned to him and said,
@@ -386,11 +370,23 @@ He obeyed, and holding his head between her hands, she kissed him solemnly on th
 
 ===Chinese===
 
-「不过，也许如今我满足了我父亲的意愿，你的脸会来代替他的——你这张年轻的、有爱的脸。」
+那对我可怕极了。」她又霍然起身，一阵战栗，像怕飞石的人那样举起遮护的双手。「是它把我赶进了婚姻。我假装情愿做一位俄国贵族的妻子，胜过做欧洲最伟大的抒情演员；我假装——我演了那个角色。那是因为我感到我的伟大正从我身上沉落，像此刻我感到我的生命沉落一样。我不肯等到男人们说：『她还是走的好。』」
 
-「可您还会再见我吗？」德龙达焦急地问。
+她重新坐倒，望着暮色说：「我悔了。那是绝境里下的决心。走调不过像一场病；它过去了。我悔了；可是太迟。我回不去了。样样都拦我——样样。」
 
-「会——也许。等着，等着。现在先离开我。」
+她脸上又添了一层枯槁；可她儿子忍住了，没有再劝她留待明日：这样一场倾吐于她显然有几分精神的舒缓——她从前决不容自己这样。她不知不觉沉默了很久，光也明显地暗了，他仍静静立着。末了她转向他说：
+
+「我现在受不住了。」她伸出手，又立刻缩回，说：「等等。我怎知道还能再见你？我疼痛的时候，受不了被人看见。」
+
+她取出一个记事本，拿出一封信说：「这封写给美因茨的那家银行，你到那里去取你外祖父的箱子。是约瑟·卡洛尼莫斯的亲笔信：他若不在，他这道手令也会照办。」
+
+德龙达收了信，她费力地、却比先前温和地说：「再跪下，让我吻你。」
+
+他依言跪下；她双手捧住他的头，郑重地吻了他的额头。「你瞧，我没有剩下的生命可以用来爱你了，」她低低地说。「可你还有更多的财产。雨果爵士该一直替你存着。你父亲的钱财我全给了你。这一点他们永远指摘不了我劫夺。」
+
+「您若有所需，我会为您做工的，」德龙达说，自觉着失望的渴念——一道通往早年那长长的、深情想象的远景，被永远关上了。
+
+「人所给的医术，我什么都不需要，」母亲仍捧着他的头，细读他的眉目说。
 
 ===Original===
 
@@ -400,4 +396,8 @@ He obeyed, and holding his head between her hands, she kissed him solemnly on th
 
 ===Chinese===
 
-（本章共十八块，译文已全部完成。）
+「不过，也许如今我满足了我父亲的意愿，你的脸会来代替他的——你这张年轻的、有爱的脸。」
+
+「可您还会再见我吗？」德龙达焦急地问。
+
+「会——也许。等着，等着。现在先离开我。」

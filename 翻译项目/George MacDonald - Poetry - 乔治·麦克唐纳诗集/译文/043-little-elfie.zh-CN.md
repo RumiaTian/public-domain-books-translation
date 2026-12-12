@@ -59,7 +59,7 @@ Sleep shining through the dark.
 ===Chinese===
 
 我有一个关节像木偶的孩子，
-她才三岁半；
+她才一岁半；
 蓬乱的发间一双眼睛闪着野气，
 神情又羞怯又大胆。
 

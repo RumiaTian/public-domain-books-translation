@@ -1,4 +1,4 @@
-## XXXI The Empress Dowager’s Charities, Sense of Justice, Extravagance, and Personal Characteristics / 三十一 皇太后的慈善、正义感、奢靡与个人性情
+## XXXI The Empress Dowager’s Charities, Sense of Justice, Extravagance, and Personal Characteristics / 第三十一章 皇太后的慈善、正义感、奢靡与个人性情
 
 ===Original===
 The Empress Dowager’s charities are extensive; she feeds the poor and succors the unfortunate. When her sympathies are aroused, she gives freely and generously. Her edicts are constantly ordering sacks of rice and food to be distributed among the poor and sent to districts where famine reigns. There is a great refuge in Peking, which she supports, where ten thousand poor are succored and fed during the year. During the winter, edicts are constantly appearing similar to this—commanding “The distribution from the Imperial granaries of fifteen hundred piculs (133⅓ pounds to the picul) of rice for refuges and gruel stations for the poor in North Tung Chow.” Edict of November 6, 1904.
@@ -9,12 +9,12 @@ She also sympathizes with misfortune, tries to right the wrongs she knows of, an
 > “One day when Her Majesty was proceeding from one Palace to another, the young widow threw herself before the Empress Dowager’s cortège. Her Majesty saw the prostrate girl (only nineteen years of age), and commanded her guards to ask what she wanted. The girl, dressed in deep mourning, held above her head her petition, calling for justice against her husband’s murderers. Her Majesty read the petition, and her brow became black as night. She called to a eunuch in her train and commanded him to take the young petitioner and her petition to the ‘Board of Punishments,’ and deliver the Imperial Commands that no time be lost in arresting the murderers; that they should be tried, and the result reported to Her Majesty. This was done, and on the first of November, 1904, the chief murderer Wang, his two sons and a nephew were decapitated to expiate their cruel crimes.”
 
 ===Chinese===
-皇太后乐善好施，所及甚广；她周济贫苦，抚恤不幸。一旦动了恻隐之心，便慷慨施与，毫不吝惜。她的谕旨频频下令，将一袋袋米粮食物分赐贫民，发往饥荒之地。北京城内有一处她出资维持的大收容所，一年之中所收容赈济的贫民不下万人。入冬之后，谕旨接连不断，与此相类——下令“由官仓拨米一千五百石（每石合一百三十三又三分之一磅），发放北通州（North Tung Chow）各处贫民收容所与粥厂”。此为 1904 年 11 月 6 日所颁。
+皇太后乐善好施，所及甚广；她周济贫苦，抚恤不幸。一旦动了恻隐之心，便慷慨施与，毫不吝惜。她的谕旨频频下令，将一袋袋米粮食物分赐贫民，发往饥荒之地。北京城内有一处她出资维持的大收容所，一年之中所收容赈济的贫民不下万人。入冬之后，谕旨接连不断，与此相类——下令「由官仓拨米一千五百石（每石合一百三十三又三分之一磅），发放北通州（North Tung Chow）各处贫民收容所与粥厂」。此为 1904 年 11 月 6 日所颁。
 她亦怜恤不幸，凡有所闻的冤屈必力求昭雪，凡有所知的弊政必力求纠正。下面一段我自 1904 年 11 月 19 日的《北华捷报》（*North China Herald*）转录而来——而这家报纸断不能被指为偏袒皇太后的任何举措（恰恰相反）：
 
-> “拳乱之时，有个姓王的歹人欠了一名中国回回的银钱。王某屡被催讨，终为官府判令偿债；又因在审案的官员面前无礼，被判杖责。王某怀恨在心，誓图报复。及至北京拳乱正炽之际，他便作了为首之乱民，领着一伙人径奔那名他被迫偿债的回回家中。王某一伙不仅杀死了旧仇本人，更屠戮其家眷十一口；只留下一个年轻的儿媳妇藏身阁楼之上，目睹了整场惨剧；她亲眼看着他们挑在枪矛上，将那老者与其四个儿子的头颅扬长而去。
-> “那可怜的媳妇事后不久便逃出北京，直到 1904 年前数月方得重回故地。她访得杀害她夫家满门的凶手住处，便据此写就了一纸呈词。
-> “一日，皇太后正自一宫移驾另一宫，那年轻的寡妇忽地扑到皇太后仪仗之前。皇太后看见了那俯伏在地的女子（年方十九岁），便命侍卫问其何求。那女子一身重孝，将呈词高举过头，请求为她丈夫的凶手伸冤。皇太后览毕呈词，面色霎时阴沉如夜。她唤过随行的一名太监，命他将这名年轻的呈控人与她的呈词一并送往“刑部”，并传下懿旨：立刻缉拿凶手，不得延误；审明之后，将结果回奏皇太后。此事一一照办，至 1904 年 11 月 1 日，首犯王某及其二子一侄皆已伏法斩首，以偿其残暴之罪。”
+> 「拳乱之时，有个姓王的歹人欠了一名中国回回的银钱。王某屡被催讨，终为官府判令偿债；又因在审案的官员面前无礼，被判杖责。王某怀恨在心，誓图报复。及至北京拳乱正炽之际，他便作了为首之乱民，领着一伙人径奔那名他被迫偿债的回回家中。王某一伙不仅杀死了旧仇本人，更屠戮其家眷十一口；只留下一个年轻的儿媳妇藏身阁楼之上，目睹了整场惨剧；她亲眼看着他们挑在枪矛上，将那老者与其四个儿子的头颅扬长而去。
+> 「那可怜的媳妇事后不久便逃出北京，直到 1904 年前数月方得重回故地。她访得杀害她夫家满门的凶手住处，便据此写就了一纸呈词。
+> 「一日，皇太后正自一宫移驾另一宫，那年轻的寡妇忽地扑到皇太后仪仗之前。皇太后看见了那俯伏在地的女子（年方十九岁），便命侍卫问其何求。那女子一身重孝，将呈词高举过头，请求严惩杀害她夫家的凶手、为夫伸冤。皇太后览毕呈词，面色霎时阴沉如夜。她唤过随行的一名太监，命他将这名年轻的呈控人与她的呈词一并送往『刑部』，并传下懿旨：立刻缉拿凶手，不得延误；审明之后，将结果回奏皇太后。此事一一照办，至 1904 年 11 月 1 日，首犯王某及其二子一侄皆已伏法斩首，以偿其残暴之罪。」
 
 ===Original===
 The Empress Dowager is said to be recklessly extravagant in her own habits as well as in the management of Palace affairs. As for extravagance in the Palace, bad management doubtless exists, and extravagance does prevail. Abuses always creep in where the management of great establishments is entrusted to money-seeking officials, and to eunuchs, as is the case in the Palace at Peking.
@@ -28,7 +28,7 @@ In his walks outside of the Palace, another Emperor bought an article of food fo
 
 宫禁奢靡一事，早已为中国理财之士议论了数代，远在满族入主大位之前数百年，便已是陈言。历代皇上之中，也曾有几位欲以躬行节俭、私室省用来力挽此风，却终归徒劳。相传有一位皇上，因朝服袖口略有磨损，便唤内务府大臣来问新制一袭须费几何。及至知悉须银三千两，又念及此袍唯右袖磨损（因其挥腕秉笔之时多用右臂），便欲以身作则、倡导节俭，决定只另制一新袖，而不另办整袭朝服。他遂降旨照办，那件袍子被送出宫外，一去数月。及至送回，皇上何其惊诧懊恼——那一只新袖的工料银，竟超过了一袭新袍！
 
-又有一位皇上，偶在宫外闲步时，以几个铜板买得一食物。下次在宫中进此物时，他便问这道菜所费几何，答曰“四两银子”。皇上不以为然，说自己在外头买时不过几文钱，内务府大臣却回奏：此物进了宫、上了皇上的御案，少于四两银子断断不能。皇上若要花几文钱来吃，自可出宫去买、自己带进来；可别人若要从外头带进来，断不能按外头的价钱——因为此物要送到皇上的御案，须经许多道衙门手，层层过手之后，工料自达四两之多。
+又有一位皇上，偶在宫外闲步时，以几个铜板买得一食物。下次在宫中进此物时，他便问这道菜所费几何，答曰「四两银子」。皇上不以为然，说自己在外头买时不过几文钱，内务府大臣却回奏：此物进了宫、上了皇上的御案，少于四两银子断断不能。皇上若要花几文钱来吃，自可出宫去买、自己带进来；可别人若要从外头带进来，断不能按外头的价钱——因为此物要送到皇上的御案，须经许多道衙门手，层层过手之后，工料自达四两之多。
 
 ===Original===
 After several efforts of this kind at reducing the Palace expenses, even these wise and economical Emperors were obliged to give it up. If these Emperors of ancient times, when the Palace was conducted on more simple lines than it is today, were powerless to check extravagance in the Imperial household, how much more difficult must it be to do so now that the system has become petrified with age—especially for the Empress Dowager, who can never go outside and see things for herself! It is said that each egg at Their Majesties’ table costs three taels, but Palace reform, necessary as it is, must come from without, from the officials, and no private effort of Their Majesties can change things.
@@ -46,15 +46,15 @@ I saw several incidents which seemed to point rather to personal economy on Her 
 She had the good of China at heart and was really a patriot; in fact, I observed more patriotism, more National pride among the people I saw at Court, than I ever noticed elsewhere in China. I feel convinced the Empress Dowager has strong National feeling and really loves her country, and is as patriotic a Chinese as there is in China. When there were internal troubles, or exterior complications, she seemed to be really worried and to grieve, as if it were a personal thing. She made mistakes, of course, and grave ones, but when it is remembered that her knowledge of what takes place “outside,” comes entirely from the reports made to her, that she has no opportunity of seeing things for herself, it seems wonderful she does not make more.
 
 ===Chinese===
-我倒见过几桩小事，与其说是显示皇太后奢靡，不如说是显示她躬行节俭。我绘其中一幅画像时，她忽然决定袍上的镶边要换。她命人将一匹匹各色缎带取来挑选，终于选定一段。她唤一名侍女来，叫她在领口处缝上一圈。我正想请人把这段缎带剪下，好也在袍下摆可见之处缝上一圈，她却说这缎带还是不剪为妙——这是一段“好料子”，若一剪，便怕毁了它，不能再用来“镶另一件袍子”。这一类缎带和绣品，每段的长短原只够一件衣裳之用。一日她饮果子露时，手在大玉碗光润的碗沿上一滑，露汁溅了一些在她的上衣前襟。她颇为懊恼，自己与侍女几番设法揩拭终归无效，她便说她曾听闻洋人有几样奇妙的洗涤之法，务必要叫人查究一番——因为区区一场意外竟毁了一件好衣裳，使它再不能为人所用，未免太可惜！
+我倒见过几桩小事，与其说是显示皇太后奢靡，不如说是显示她躬行节俭。我绘其中一幅画像时，她忽然决定袍上的镶边要换。她命人将一匹匹各色缎带取来挑选，终于选定一段。她唤一名侍女来，叫她在领口处缝上一圈。我正想请人把这段缎带剪下，好也在袍下摆可见之处缝上一圈，她却说这缎带还是不剪为妙——这是一段「好料子」，若一剪，便怕毁了它，不能再用来「镶另一件袍子」。这一类缎带和绣品，每段的长短原只够一件衣裳之用。一日她饮果子露时，手在大玉碗光润的碗沿上一滑，露汁溅了一些在她的上衣前襟。她颇为懊恼，自己与侍女几番设法揩拭终归无效，她便说她曾听闻洋人有几样奇妙的洗涤之法，务必要叫人查究一番——因为区区一场意外竟毁了一件好衣裳，使它再不能为人所用，未免太可惜！
 
-她心系中国之福，确是一位爱国之人；事实上，我在宫中所见之人，其爱国之心、民族之骄，远胜我在中国别处所见。我深信皇太后具有强烈的国族情怀，是真的热爱她的国家，其爱国之忱不逊于中国任何人。每逢内忧外患，她似乎都忧形于色，悲痛于心，仿佛是切身之事。她自然也有过失，且不乏大过；但若念及她对外头“外面”所发生之事的所知，全凭奏报而来，并无机会亲眼目击，则她能不犯更多错，已可谓难得。
+她心系中国之福，确是一位爱国之人；事实上，我在宫中所见之人，其爱国之心、民族之骄，远胜我在中国别处所见。我深信皇太后具有强烈的国族情怀，是真的热爱她的国家，其爱国之忱不逊于中国任何人。每逢内忧外患，她似乎都忧形于色，悲痛于心，仿佛是切身之事。她自然也有过失，且不乏大过；但若念及她对「外头」所发生之事的所知，全凭奏报而来，并无机会亲眼目击，则她能不犯更多错，已可谓难得。
 
 ===Original===
 Last winter a new scheme of taxation, by which the revenue would be largely increased and which taxation would be scarcely felt by the people, was presented to Their Majesties for consideration. Her Majesty soon grasped the entire scope of the scheme and thought it good and feasible; but though the payment of the foreign indemnity made it imperative to increase the revenue by every means possible, she hesitated over the inauguration of this new scheme, fearing it might give the officials a new opportunity to oppress the common people, for it is not the laws that oppress the people in China. This is done by the officials who enforce them. She evidently realized this power that the officials have of squeezing the people, and she wished to be assured of the manner in which this taxation would be enforced before she gave her consent to the scheme. At the first presentation to her of this plan of taxation, she repeated several times, “I fear it may harass the people; we cannot harass the people; they have enough burdens to bear.” She was not so particular about not harassing the Officials, for they were called upon all over China to make great contributions to the Imperial Treasury for the purpose of assisting in paying the foreign indemnity.
 
 ===Chinese===
-去冬，一项新的税制方案呈交二位陛下裁度——此案可令国库岁入大增，而百姓所负担的税额几乎可忽略不计。皇太后很快便领会了全案大意，认为此举既好且可行；然而，虽偿付外债赔款使得必须千方百计增加岁入，她对此项新制之施行却犹豫不决，唯恐由此给朝臣一项新的鱼肉小民之机——因为在中国，压迫百姓的并非律令本身，律令之所以成为压迫，乃在于执行律令之官。她显然洞晓官吏这等盘剥百姓的权柄，故而未肯遽然允准，必欲先确知此税将如何征收，方才首肯。此税案初次呈进之时，她反复言道：“我怕此举会扰民；我们不可扰民；百姓所负已多矣。”她对于不扰官员则并不那么在意，因为为助偿对外赔款，全国上下官员皆奉命向内帑捐输巨款。
+去冬，一项新的税制方案呈交二位陛下裁度——此案可令国库岁入大增，而百姓所负担的税额几乎可忽略不计。皇太后很快便领会了全案大意，认为此举既好且可行；然而，虽偿付外债赔款使得必须千方百计增加岁入，她对此项新制之施行却犹豫不决，唯恐由此给朝臣一项新的鱼肉小民之机——因为在中国，压迫百姓的并非律令本身，律令之所以成为压迫，乃在于执行律令之官。她显然洞晓官吏这等盘剥百姓的权柄，故而未肯遽然允准，必欲先确知此税将如何征收，方才首肯。此税案初次呈进之时，她反复言道：「我怕此举会扰民；我们不可扰民；百姓所负已多矣。」她对于不扰官员则并不那么在意，因为为助偿对外赔款，全国上下官员皆奉命向内帑捐输巨款。
 
 ===Original===
 Notwithstanding her penetration of character, her naturally good judgment, she made mistakes in her appreciation of those who surrounded her; but this was not strange, for she had almost no opportunity of seeing them in their true light. She was a good physiognomist, but one cannot always trust to physiognomy. She was in the habit of giving all who surrounded her a certain amount of latitude, until they came to rely on her favor and revealed themselves in their true light to her. Then she would quickly suppress them or cast them aside. This often seemed cruel and heartless. She sometimes would take another’s estimate of a character which she had favorably judged, for, of course, there is a great deal of jealousy and intrigue among her entourage, and she was influenced by reports that she heard; for she was obliged, in order to form an opinion, to listen to the gossip of the Palace. Her own penetration, however, would generally come to her aid and, in the end, her judgment would right itself.
@@ -82,7 +82,7 @@ As for tact and social savoir, she is remarkable. I never knew anyone to possess
 When the young Prince Adalbert of Prussia was received in special Audience by Their Majesties, on his visit to Peking, he was accompanied not only by the German Minister and his staff, but by a number of officers as his personal escort. This made an unusually large number of presentations necessary. I have been told that at the Audiences of the Diplomatic Corps, where only gentlemen were present, the Empress Dowager had a sort of shyness and did not show the same ease of manner as when she received the ladies. But at this Audience of the young Prince she became interested in talking with him, and I heard one of the gentlemen who was present say it was the first time he had seen Her Majesty thoroughly at ease at one of the Audiences to the Diplomatic Corps, and that on that day she was perfectly charming, seeming to take the liveliest interest in questioning the young Prince and conversing with him in a motherly way, and that he then realized to its full extent her wonderful charm and her great social instinct.
 
 ===Chinese===
-至于其机敏与交际之风度，她可谓卓绝。我所识之人中，未有一人能逾其上。她初次接见洋人时，麦克唐纳爵士（Sir Claude MacDonald）在奏报中称皇太后为“一位和蔼有礼的女主人，既有机敏，又有女性气质的温柔”。汤利夫人（Lady Susan Townley）论及她时说道：“她款待欧洲宾客时那份从容端严，究竟从何习得？”据我所知，北京各国公使馆中人，对她这份交际机敏的评价，皆出一辙。
+至于其机敏与交际之风度，她可谓卓绝。我所识之人中，未有一人能逾其上。她初次接见洋人时，麦克唐纳爵士（Sir Claude MacDonald）在报告中称皇太后为「一位和蔼有礼的女主人，既有机敏，又有女性气质的温柔」。汤利夫人（Lady Susan Townley）论及她时说道：「她款待欧洲宾客时那份从容端严，究竟从何习得？」据我所知，北京各国公使馆中人，对她这份交际机敏的评价，皆出一辙。
 
 普鲁士年轻的阿达尔贝特亲王（Prince Adalbert）访京时，二位陛下特予觐见。陪同他的不仅有德国公使及其随员，还有若干武官作为他的随扈。这使得引见的数目之多异乎寻常。我听说，在各国公使团觐见之时——因到者皆为男宾——皇太后略显羞怯，举止不如接见女宾时那般自如。但在接见这位年轻亲王的觐见上，她与他谈得颇有兴致；我听当日一位在场的男宾说，这是他头一回在公使团觐见中见皇太后如此泰然自若，那一日她魅力横溢，仿佛兴致勃勃地一一诘问年轻亲王，以慈母之态与他交谈；他这才彻底领略了她那奇异的魅力与非凡的社交天性。
 

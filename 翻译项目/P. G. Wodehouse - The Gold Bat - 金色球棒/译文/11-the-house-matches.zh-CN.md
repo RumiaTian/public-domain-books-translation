@@ -1,10 +1,11 @@
-## XI The House-Matches / 十一、宿舍联赛
+## XI The House-Matches / 第十一章 宿舍联赛
 
 ===Original===
 It was something of a consolation to Barry and his friends—at any rate, to Barry and Drummond—that directly after they had been evicted from their study, the house-matches began. Except for the Ripton match, the house-matches were the most important event of the Easter term. Even the sports at the beginning of April were productive of less excitement. There were twelve houses at Wrykyn, and they played on the “knocking-out” system. To be beaten once meant that a house was no longer eligible for the competition. It could play “friendlies” as much as it liked, but, play it never so wisely, it could not lift the cup. Thus it often happened that a weak house, by fluking a victory over a strong rival, found itself, much to its surprise, in the semifinal, or sometimes even in the final. This was rarer at football than at cricket, for at football the better team generally wins.
 
 ===Chinese===
-对巴里和他的朋友们——至少对巴里和德拉蒙德（Drummond）来说——多少是种安慰：他们刚被逐出书房，宿舍联赛就开始了。除里普顿一战外，宿舍联赛是复活节学期最要紧的大事，连四月初的运动会都不及它热闹。里金有十二个宿舍，打的是淘汰制。输掉一场，那个宿舍便失去了竞逐资格。往后尽可以爱打多少「友谊赛」打多少，可任凭打得再精明，也举不起奖杯了。于是常有这样的事：一个弱队侥幸赢了个强敌，惊愕地发现自己已站进半决赛，有时甚至进了决赛。这种事橄榄球比板球少见，因为橄榄球总是较强的队赢。
+
+对巴里和他的朋友们——至少对巴里和德拉蒙德来说——多少是种安慰：他们刚被逐出书房，宿舍联赛就开始了。除里普顿一战外，宿舍联赛是复活节学期最要紧的大事，连四月初的运动会都不及它热闹。里金有十二个宿舍，打的是淘汰制。输掉一场，那个宿舍便失去了竞逐资格。往后尽可以爱打多少「友谊赛」打多少，可任凭打得再精明，也举不起奖杯了。于是常有这样的事：一个弱队侥幸赢了个强敌，惊愕地发现自己已站进半决赛，有时甚至进了决赛。这种事橄榄球比板球少见，因为橄榄球总是较强的队赢。
 
 ===Original===
 The favourites this year were Donaldson’s, though some fancied Seymour’s. Donaldson’s had Trevor, whose leadership was worth almost more than his play. In no other house was training so rigid. You could tell a Donaldson’s man, if he was in his house-team, at a glance. If you saw a man eating oatmeal biscuits in the shop, and eyeing wistfully the while the stacks of buns and pastry, you could put him down as a Donaldsonite without further evidence. The captains of the other houses used to prescribe a certain amount of self-abnegation in the matter of food, but Trevor left his men barely enough to support life—enough, that is, of the things that are really worth eating. The consequence was that Donaldson’s would turn out for an important match all muscle and bone, and on such occasions it was bad for those of their opponents who had been taking life more easily. Besides Trevor they had Clowes, and had had bad luck in not having Paget. Had Paget stopped, no other house could have looked at them. But by his departure, the strength of the team had become more nearly on a level with that of Seymour’s.
@@ -32,11 +33,12 @@ They were watching Seymour’s pile up an immense score against a scratch team g
 The game continued. Barry scored a third try.
 
 ===Chinese===
+
 特雷弗早早就得出了这个结论。「只要能赢西摩，我们就能捧杯。」他对克劳斯说。
 
 「咱们得把看家本领全使出来。」克劳斯答道。
 
-两人正看西摩宿舍对一支由某位教员拼凑的临时队大把捞分。第一轮已经打完。唐纳森赢了坦普勒宿舍（Templar’s），西摩赢了学校宿舍。坦普勒比校舍略强，唐纳森赢他们的比分也比西摩那场刷出来的更大。但特雷弗和克劳斯都不愿由此占卜什么。西摩下半场踢得松；唐纳森则从头到尾咬牙硬打。
+两人正看西摩宿舍对一支由某位教员拼凑的临时队大把捞分。第一轮已经打完。唐纳森赢了坦普勒宿舍（Templar』s），西摩赢了学校宿舍。坦普勒比校舍略强，唐纳森赢他们的比分也比西摩那场刷出来的更大。但特雷弗和克劳斯都不愿由此占卜什么。西摩下半场踢得松；唐纳森则从头到尾咬牙硬打。
 
 「这已是兰德-布朗的第四次达阵了。」克劳斯说。这时二队的那位翼锋绕过人群，在角旗处得分。
 
@@ -62,7 +64,8 @@ The game continued. Barry scored a third try.
 “Oh, we ought to be all right, whichever wins.”
 
 ===Chinese===
-「下一轮我们抽到对阿普尔比宿舍（Appleby’s），」特雷弗说，「对付他们不在话下。」
+
+「下一轮我们抽到对阿普尔比宿舍（Appleby』s），」特雷弗说，「对付他们不在话下。」
 
 「什么时候？」
 

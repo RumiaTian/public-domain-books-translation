@@ -8,7 +8,7 @@ And Orion soon came too, and the folk of the village doffed their long thin hats
 ===Chinese===
 厄尔这地方，再忙的人那天早上也赶来看刚从精灵国出来的那桩魔法，并将那些巨怪与邻里间所传的种种两相比较。于是厄尔之民大大地端详那些巨怪，巨怪也大大地端详厄尔之民，一片欢腾；因为，正如常发生在轻重不均的心智之间的情形，彼此都笑对方。村民们觉得那些光着身子、棕褐肤色、身手敏捷的巨怪那副放肆作派并不更滑稽、也并不更该受嗤笑，正如巨怪们看村民那些高得古怪的高帽、稀奇的衣裳和庄重的神气，也觉得不过如此。
 
-不久奥利安（Orion）也来了，村人纷纷摘下他们又长又薄的帽子；巨怪们本也想笑他，但卢鲁鲁已找回了他的鞭子，借它使他那一群放肆的弟兄行了在精灵国中向王室血脉所行之礼。
+不久奥利安也来了，村人纷纷摘下他们又长又薄的帽子；巨怪们本也想笑他，但卢鲁鲁已找回了他的鞭子，借它使他那一群放肆的弟兄行了在精灵国中向王室血脉所行之礼。
 
 ===Original===
 When noonday came, which was the hour of dinner, and the folk turned from the kennels, they went back to their houses all praising the magic that was come at last to Erl.
@@ -32,9 +32,9 @@ And, when jackdaws on the highest towers of Erl saw the rim of the sun all red a
 All day Orion slept and all his hounds, none of them caring how it slept or why; while the trolls slept anxiously, falling asleep as fast as ever they could, in the hope of escaping some of the fury of time, which they feared had begun to attack them. And that evening while still they slept, hounds, trolls and Orion, there met again in the forge of Narl the parliament of Erl.
 
 ===Chinese===
-当厄尔最高塔楼上的寒鸦看见落日如一轮红边浮于凝霜的田野之上时，奥利安带着他的群犬与巨怪从丘陵归来，带回了一颗独角兽猎人所敢奢望的最漂亮的首级。疲惫却快乐的群犬很快便蜷进了犬舍，奥利安则蜷进了自己的床；而鸽笼里的巨怪们则头一回开始感觉到——除了卢鲁鲁谁也不曾有过的那种感觉——时光流逝之重与倦。
+当厄尔最高塔楼上的寒鸦看见太阳的红边浮于凝霜的田野之上时，奥利安带着他的群犬与巨怪从丘陵归来，带回了一颗独角兽猎人所敢奢望的最漂亮的首级。疲惫却快乐的群犬很快便蜷进了犬舍，奥利安则蜷进了自己的床；而鸽笼里的巨怪们则头一回开始感觉到——除了卢鲁鲁谁也不曾有过的那种感觉——时光流逝之重与倦。
 
-整整一天奥利安都在睡，他所有的猎犬也在睡，它们全不在乎自己是如何睡、又为何而睡；巨怪们却睡得忧心忡忡，竭尽全力尽快入睡，指望借此逃脱一部分他们唯恐已开始袭击他们的时光之怒。那天傍晚，群犬、巨怪与奥利安尚在酣睡之际，厄尔议会的人又在纳尔（Narl）的铁匠铺里聚首了。
+整整一天奥利安都在睡，他所有的猎犬也在睡，它们全不在乎自己是如何睡、又为何而睡；巨怪们却睡得忧心忡忡，竭尽全力尽快入睡，指望借此逃脱一部分他们唯恐已开始袭击他们的时光之怒。那天傍晚，群犬、巨怪与奥利安尚在酣睡之际，厄尔议会的人又在纳尔的铁匠铺里聚首了。
 
 ===Original===
 From the forge to the inner room came the twelve old men, rubbing their hands and smiling, ruddy with health and the keen north wind and the cheerfulness of their forebodings; for they were well content at last that their lord was surely magic, and foresaw great doings in Erl.
@@ -48,7 +48,7 @@ From the forge to the inner room came the twelve old men, rubbing their hands an
 
 「乡亲们，」纳尔对他们众人说，这是按一种古老的旧习这样称呼他们，「如今我们与我们的山谷终于好起来了吧？看看，事情正如我们许久以前所谋划的那样。因为我们的领主正如我们所愿是一位通魔法的领主，而神奇之物已从那边来寻他，并且统统听他号令。」
 
-「正是如此。」除卖牛肉的加齐克（Gazic）外，众人皆如是说。
+「正是如此。」除卖牛肉的加齐克外，众人皆如是说。
 
 ===Original===
 Little and old and out-of-the-way was Erl, secluded in its deep valley, unnoticed in history; and the twelve men loved the place and would have it famous. And now they rejoiced as they heard the words of Narl, "What other village," he said, "has traffic with over there?"
@@ -64,16 +64,15 @@ And Gazic was silent again, and raised his voice no more against the many; and t
 
 加齐克虽与其余的人一同欢喜，却在他们欢欣的一个间歇站了起来。「许多奇怪的东西，」他说，「从那边进入了我们的村子。可也许人之本身才是最好的，以及我们所知的那些原野之道。」
 
-奥斯（Oth）嗤笑他，斯瑞尔（Threl）也嗤笑他。「魔法才是最好的。」众人皆说。
+奥斯嗤笑他，斯瑞尔也嗤笑他。「魔法才是最好的。」众人皆说。
 
 加齐克便又沉默了，不再向多数人提高嗓门；蜂蜜酒传了一圈又一圈，众人皆谈论起厄尔的名声；加齐克便忘了他的那番心绪，以及其中的恐惧。
 
 ===Original===
 Far into the night they rejoiced, quaffing the mead, and by its homely aid gazing into the years of the future, so far as that may be done by the eyes of men. Yet all their rejoicing was hushed and their voices low, lest the ears of the Freer should hear them; for their gladness came to them from lands that lay beyond thought of salvation, and they had set their trust in magic, against which, as well they knew, boomed every note that rang from the bell of the Freer whenever it tolled at evening. And they parted late, praising magic in no loud tones, and went secretly back to their houses, for they feared the curse that the Freer had called down upon unicorns, and knew not if their own names might become involved in one of the curses called upon magical things.
 
-===Chinese==
 ===Chinese===
-他们痛饮蜂蜜酒，欢腾直至深夜，借这朴实的酒力凝望未来之年月——但凡人力之目所能及的那样远。然而他们一切欢腾都是压低了声音的，唯恐那听忏悔的神父（the Freer）的耳朵听见；因为他们的欢喜来自那些远超救赎之念的土地，他们已将信任寄托于魔法——而他们深知，每当黄昏那神父的钟敲响，钟里发出的每一个鸣响，都是针对魔法的轰鸣。他们散得很晚，并不高声地赞美魔法，偷偷地各自回去，因为他们畏惧那神父对独角兽所降的诅咒，也不知道自己的名字会不会卷入某一道针对魔法之物的诅咒中去。
+他们痛饮蜂蜜酒，欢腾直至深夜，借这朴实的酒力凝望未来之年月——但凡人力之目所能及的那样远。然而他们一切欢腾都是压低了声音的，唯恐教士的耳朵听见；因为他们的欢喜来自那些远超救赎之念的土地，他们已将信任寄托于魔法——而他们深知，每当黄昏教士的钟敲响，钟里发出的每一个鸣响，都是针对魔法的轰鸣。他们散得很晚，并不高声地赞美魔法，偷偷地各自回去，因为他们畏惧教士对独角兽所降的诅咒，也不知道自己的名字会不会卷入某一道针对魔法之物的诅咒中去。
 
 ===Original===
 All the next day Orion rested his hounds, and the trolls and the people of Erl gazed at each other. But on the day that followed Orion took his sword and gathered his band of trolls and his pack of hounds, and all were away once more far over the downs, to come again to the border of nebulous opal and to lurk for the unicorns coming through in the evening.

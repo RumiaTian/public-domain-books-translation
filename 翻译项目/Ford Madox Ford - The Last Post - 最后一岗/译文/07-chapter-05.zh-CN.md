@@ -66,13 +66,14 @@ Until his father’s death Mark had bothered precious little about the fellow. H
 And at Christopher’s wedding he had definitely decided that he would not see him again﻿—a mug who had got trepanned into marrying a whore. He wished his brother no ill, but the thought of him made Mark sickish. And then, for years, he had heard the worst possible rumours about Christopher. In a way they had rather consoled Mark. God knows, he cared little enough about the Tietjens family﻿—particularly for the children by that soft saint. But he would rather have any brother of his be a wrong un than a mug.
 
 ===Chinese===
+
 就这样，上帝兜头一记闷棍，把一切砸到了克里斯托弗头上。……唉，克里斯托弗本会把格罗比管得不坏的。可他不干。格罗比一寸地也不肯要；格罗比一个子儿也不肯碰。他如今正在受这个罪。
 
 说起来，兄弟俩都在受罪，因为马克看不出，克里斯托弗和这座庄园，两下里各自能有个什么下场。
 
 直到父亲去世，马克对这小子难得操过一份心。克里斯托弗比他小十四岁：兄弟姐妹一共十个，他自己生母所出的孩子里三个早夭、一个先天痴傻。所以马克永别格罗比的时候——所谓永别，除却几回撑着伞上门探望，看见克里斯托弗在书房门口发怔，或在他生母的起居室里出神——克里斯托弗还是个奶娃娃。所以这孩子他几乎没见过。
 
-而在克里斯托弗的婚礼上，他更拿定了主意从此不再见他——一个被人诓去娶了婊子的冤大头。他并无意叫兄弟遭殃，可一想起来就恶心。此后多年，他听到的关于克里斯托弗的流言，一个比一个难听。这些话倒多少宽慰了马克。天知道，他对蒂金斯家的兴衰本就没多少牵挂——对那位痴傻圣徒所出的子女尤其如此。不过自家兄弟，他宁可当个恶棍，也强过当冤大头。
+而在克里斯托弗的婚礼上，他更拿定了主意从此不再见他——一个被人诓去娶了婊子的冤大头。他并无意叫兄弟遭殃，可一想起来就恶心。此后多年，他听到的关于克里斯托弗的流言，一个比一个难听。这些话倒多少宽慰了马克。天知道，他对蒂金斯家的兴衰本就没多少牵挂——对那位柔弱圣徒所出的子女尤其如此。不过自家兄弟，他宁可当个恶棍，也强过当冤大头。
 
 ===Original===
 Then gradually, from the gossip that went abroad, he had come to think that Christopher was a very bad wrong un indeed. He could account for it easily enough. Christopher had a soft streak, and what a woman can do to deteriorate a fellow with a soft streak is beyond belief. And the woman Christopher had got hold of﻿—who had got hold of him﻿—passed belief too. Mark did not hold any great opinion of women at all; if they were a little plump, healthy, a little loyal and not noticeable in their dress that was enough for him.﻿ ﻿… But Sylvia was as thin as an eel, as full of vice as a mare that’s a wrong un, completely disloyal and dressed like any Paris cocotte. Christopher, as he saw it, had had to keep that harlot to the tune of six or seven thousand a year, in a society of all wrong uns too﻿—and on an income of at most two.﻿ ﻿… Plenty for a younger son. But naturally he had had to go wrong to get the money.
@@ -110,9 +111,10 @@ He couldn’t, however, disabuse his mind of the idea that Christopher’s refus
 At any rate, at the first word that they had had about the heirship to Groby after their father’s death, Christopher had declared that he, Mark, might take his money to the devil and the ownership of Groby with it. He proposed never to forgive either his father or Mark. He had only consented to take Mark by the hand at the urgent solicitation of Valentine Wannop.﻿ ﻿…
 
 ===Chinese===
+
 这些消息他是从拉格尔斯那儿听来的——而这些话要了他们父亲的命。唉，这全怪他马克，没什么可说的。可是——糟糕得没有止境的是——这叫克里斯托弗铁了心：凡是成了马克名下、原属父亲的钱，一个便士也不肯领受。而克里斯托弗倔得像头猪。这一点马克倒不怪他。倔得像头猪，正是蒂金斯家的本色。
 
-然而有一个念头他总抛不开：克里斯托弗拒受格罗比和格罗比名下的一切，既是积怨的发作，也同样是他从那痴傻母亲身上得来的、那股可恶的圣徒气的发作。克里斯托弗巴不得甩脱他偌大的产业。父亲和兄长竟相信他是玛丽·莱昂妮口中的龟公（maquereau，法语骂名）、如此羞辱了他——这个事实，他不过急切地一把抓来当个由头。他要遁出这个世界。就是这么回事。他要遁出一个无能得令人作呕、贿赂公行的世界，正像他马克也想遁出一个世界——一个他发觉比克里斯托弗所见的还没有脊梁、还不诚实的世道。
+然而有一个念头他总抛不开：克里斯托弗拒受格罗比和格罗比名下的一切，既是积怨的发作，也同样是他从那柔弱母亲身上得来的、那股可恶的圣徒气的发作。克里斯托弗巴不得甩脱他偌大的产业。父亲和兄长竟相信他是玛丽·莱昂妮口中的龟公（maquereau，法语骂名）、如此羞辱了他——这个事实，他不过急切地一把抓来当个由头。他要遁出这个世界。就是这么回事。他要遁出一个无能得令人作呕、贿赂公行的世界，正像他马克也想遁出一个世界——一个他发觉比克里斯托弗所见的还没有脊梁、还不诚实的世道。
 
 总之，父亲去世后，关于格罗比继承权的第一句话，克里斯托弗就声言：他马克尽可以带着他的钱下地狱，格罗比的所有权一并带去。他打算永不宽恕父亲，也永不宽恕马克。只是经瓦伦丁·万诺普苦苦相劝，他才肯同马克握一握手。……
 
@@ -296,11 +298,12 @@ But before that happened he had exchanged a certain amount of correspondence wit
 Mark had listened to his brother during all this with indulgence and even with pleasure. If a Tietjens contemplated going into trade he might at least contemplate an amusing trade carried on in a spirited manner. And what Christopher humorously projected was at least more dignified than stock-broking or bill-discounting. Moreover, he was pretty well convinced by this time that his brother was completely reconciled to him and to Groby.
 
 ===Chinese===
+
+于是，他在那顶倒霉的帐篷里，欣然领受了那小家伙哀求的眼神，以及后来那份东方人的感激。因为，自然，每逢恰好行军行到美军司令部附近，他便以他那郑重其事的做派同司令部通声气，终于给小家伙办到了释放——如今他已平安回到北美大陆腹地的某个地方了。
+
 但在那之前，他同约翰爵士通了几回信，并从爵士和美国远征军（American Expeditionary Force）里一两个偶然结识的成员口中得知：这小家伙是相当在行的旧家具商。约翰爵士那时已经歇业，给蒂金斯的信写得也不怎么热络——倘若西尔维娅曾对他施过魅力，这本也意料中事。但据说沙茨韦勒先生同约翰爵士生意往来极多，爵士的货有相当一部分正是供他的；因此爵士既已歇业，沙茨韦勒先生便需要在英格兰另找一个人，接爵士的班。而这绝非易事：一来，德国人搜刮了他大笔的钱——他们卖给他大宗大宗的旧家具、收足了货款，然后把他征进勃兰登堡部队的行伍；在那儿，带着精钢铰链锁具的雕花橡木箱，自然一件也派不上用场。……再加上他长期离开底特律（Detroit）一带——他的买主多半在那里——沙茨韦勒先生发觉自己的营生处处束手束脚。于是，克里斯托弗若要同这位如今满怀憧憬、招人喜欢的东方人合伙，就得拿出一笔立等可用的钱来。这谈何容易；可他抵押了军饷和卖命钱，又卖掉西尔维娅留下的那几本书，总算凑足了让沙茨韦勒先生至少在大洋彼岸先起步的数目。……沙茨韦勒先生和克里斯托弗还据此共同琢磨出一套精明的方案——顺着那美国人酝酿已久的思路，把他同胞的口味和时势的性质都算了进去。
 
 这一大篇话，马克听得纵容，甚至愉快。一个蒂金斯家的人既打算经商，至少也该经营一门有趣的、干起来有声有色的行当。克里斯托弗带着幽默筹划的这门营生，至少比做证券经纪或票据贴现体面。何况，到这时他已相当确信：兄弟对他、对格罗比，都已完全解怨和好。
-
-于是，他在那顶倒霉的帐篷里，欣然领受了那小家伙哀求的眼神，以及后来那份东方人的感激。因为，自然，每逢恰好行军行到美军司令部附近，他便以他那郑重其事的做派同司令部通声气，终于给小家伙办到了释放——如今他已平安回到北美大陆腹地的某个地方了。
 
 ===Original===
 It was about then and when he had again begun to introduce the topic of Groby that Christopher got up from the chair at the bedside that he had been occupying and, having taken his brother’s wrist in his cool fingers, remarked:

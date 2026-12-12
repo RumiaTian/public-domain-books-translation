@@ -29,11 +29,11 @@ In a short time, however, Melmoth perceived that their minds were occupied with 
 
 ===Chinese===
 
-然而不多时，梅尔莫斯便察觉，占住他们头脑的恐怖，不止风暴这一桩。伯父新丧，加上那位非同寻常的存在——他们个个笃信其存在——的所谓来访，在他们心里同这场风暴的成因或后果难解难分地拴在一起；他们互相传递着恐惧的耳语，声音之响，梅尔莫斯在厨房破地面上每踱一步都听得分明。恐怖最爱联想；我们喜欢把天象的激荡同人世的激荡连在一起；风每吼一声，电每闪一下，总在某人的想象里连着一桩可怕的、避之不及的或忍受着的不幸——连着生者的命运，或死者的归宿。克伦威尔死的那夜撼动全英格兰的那场大风暴，给他的清教徒随军牧师们递了话柄，宣告主已用旋风和火车把他接了去，像接先知以利亚一样；而保王一党又按自家的意思解这一桩，扬言他们确信，是空中掌权者的正在声张主权，用一场暴风卷走他猎物的尸身（那灵魂早就是他买下的了）——风暴的狂嚎和得胜的肆虐，两党尽可以各作解释，而且解释得同样言之成理，都算替彼此的咒诅作了见证。聚在梅尔莫斯厨房噼啪的炉火和摇晃的烟囱周围的，正是这样一党人（彼此彼此，稍作变通）。
+然而不多时，梅尔莫斯便察觉，占住他们头脑的恐怖，不止风暴这一桩。伯父新丧，加上那位非同寻常的存在——他们个个笃信其存在——的所谓来访，在他们心里同这场风暴的成因或后果难解难分地拴在一起；他们互相传递着恐惧的耳语，声音之响，梅尔莫斯在厨房破地面上每踱一步都听得分明。恐怖最爱联想；我们喜欢把天象的激荡同人世的激荡连在一起；风每吼一声，电每闪一下，总在某人的想象里连着一桩可怕的、避之不及的或忍受着的不幸——连着生者的命运，或死者的归宿。克伦威尔死的那夜撼动全英格兰的那场大风暴，给他的清教徒随军牧师们递了话柄，宣告主已用旋风和火车把他接了去，像接先知以利亚一样；而保王一党又按自家的意思解这一桩，扬言他们确信，是空中掌权者的首领正在声张主权，用一场暴风卷走他猎物的尸身（那灵魂早就是他买下的了）——风暴的狂嚎和得胜的肆虐，两党尽可以各作解释，而且解释得同样言之成理，都算替彼此的咒诅作了见证。聚在梅尔莫斯厨房噼啪的炉火和摇晃的烟囱周围的，正是这样一党人（彼此彼此，稍作变通）。
 
 「他就乘着这阵风走，」一个老妪从嘴里拔出烟斗，徒劳地想在余烬里重新点着它——风暴正把那些烬扬得像尘土；「他就乘着这阵风走。」
 
-「他还会回来的，」另一个西比尔喊道，「他还会回来的——他安息不了！——他游荡着、哀号着，直到有人说出他生前永远说不出的事情为止。——上帝救我们！」她朝烟囱里嚎，仿佛在同那个不安的魂灵讲话；「你要什么就说出来，把风停了吧，好么？」——风雷一般灌下烟囱；老妪一哆嗦，缩了回去。
+「他还会回来的，」另一个巫婆喊道，「他还会回来的——他安息不了！——他游荡着、哀号着，直到有人说出他生前永远说不出的事情为止。——上帝救我们！」她朝烟囱里嚎，仿佛在同那个不安的魂灵讲话；「你要什么就说出来，把风停了吧，好么？」——风雷一般灌下烟囱；老妪一哆嗦，缩了回去。
 
 ===Original===
 
@@ -93,6 +93,8 @@ The whole shore was now crowded with helpless gazers, every crag and cliff was m
 
 赶到之后，此人冒着性命攀上一块礁石，望见那条船，朝下面的人指出它绝境，喊道：「我没说中么？我是不是对了？」风暴越猛，还听得见他的嗓门：「我是不是对了？」待垂死船员的呼号清清楚楚地飘进众人耳中，风隙里还听得见他在重复：「可我是不是对了？」何等奇特的骄傲之情，竟能把它的纪功柱立在坟场当中。我们劝告那些受生活之难、受风浪之难的人，用的正是这种精神；待受难者的心碎了，我们宽慰自己，喊一声：「我这不是全说中了么？我不是早告诉过你会这样？」值得一提的是，就是这个人，当夜在一场最绝望、最无果的营救里送了命——为救一个船员，那人正在离他六码的水里挣扎。
 
+整个海岸此刻挤满了无能为力的守望者，每一处岩、每一处崖都站着人；这像一场海陆并进的大战，一方是希望，一方是绝望。有效的援救无从谈起——那样的狂风里一条小船也活不成——然而直到最后，岩与岩之间还回响着欢呼——可怕的欢呼，宣告安全就在近旁，又宣告安全绝无可能；——四面八方高举的灯笼，给受难者照出满岸的生灵，和中间咆哮的、不可逾越的浪；——绳索抛出去，伴着高声的救援和鼓劲，被某只冻僵的、无力的、绝望的手抓住——那只手只抓住了浪——松开了——在下沉的头顶上被抛起一遭——随后再不见踪影。正是在这一刻，梅尔莫斯从恐怖的出神里惊起，环顾四周，看见数以百计的人，个个焦灼、忙碌、倾力；尽管显然徒劳，这景象仍叫他的心一暖。「人性里有多少善，」他喊道，「一经同胞的苦难唤出，便有这么多！」
+
 ===Original===
 
 He had no leisure or inclination, then, to analyse the compound he called good, and resolve it into its component parts of curiosity, strong excitement, the pride of physical strength, or the comparative consciousness of safety. He had, indeed, no leisure, for just then he descried, standing a few yards above him on the rock, a figure that showed neither sympathy or terror﻿—uttered no sound﻿—offered no help. Melmoth could hardly keep his footing on the slippery and rocking crag on which he stood; the figure, who stood still higher, appeared alike unmoved by the storm, as by the spectacle. Melmoth’s surtout, in spite of his efforts to wrap it round him, was fluttering in rags﻿—not a thread of the stranger’s garments seemed ruffled by the blast. But this did not strike him so much as his obvious insensibility to the distress and terror around him, and he exclaimed aloud, “Good God! is it possible that anything bearing the human form should stand there without making an effort, without expressing a feeling, for those perishing wretches!”
@@ -100,14 +102,6 @@ He had no leisure or inclination, then, to analyse the compound he called good, 
 A pause ensued, or the blast carried away the sound; but a few moments after, Melmoth distinctly heard the words, “Let them perish.”
 
 He looked up, the figure still stood unmoved, the arms folded across the breast, the foot advanced, and fixed as in defiance of the white and climbing spray of the wave, and the stern profile caught in the glimpses of the stormy and doubtful moonlight, seeming to watch the scene with an expression formidable, revolting, and unnatural. At this moment, a tremendous wave breaking over the deck of the hulk, extorted a cry of horror from the spectators; they felt as if they were echoing that of the victims whose corses were in a few moments to be dashed against their feet, mangled and lifeless.
-
-===Chinese===
-
-整个海岸此刻挤满了无能为力的守望者，每一处岩、每一处崖都站着人；这像一场海陆并进的大战，一方是希望，一方是绝望。有效的援救无从谈起——那样的狂风里一条小船也活不成——然而直到最后，岩与岩之间还回响着欢呼——可怕的欢呼，宣告安全就在近旁，又宣告安全绝无可能；——四面八方高举的灯笼，给受难者照出满岸的生灵，和中间咆哮的、不可逾越的浪；——绳索抛出去，伴着高声的救援和鼓劲，被某只冻僵的、无力的、绝望的手抓住——那只手只抓住了浪——松开了——在下沉的头顶上被抛起一遭——随后再不见踪影。正是在这一刻，梅尔莫斯从恐怖的出神里惊起，环顾四周，看见数以百计的人，个个焦灼、忙碌、倾力；尽管显然徒劳，这景象仍叫他的心一暖。「人性里有多少善，」他喊道，「一经同胞的苦难唤出，便有这么多！」
-
-===Original===
-
-When the cry had ceased, Melmoth heard a laugh that chilled his blood. It was from the figure that stood above him. Like lightning then glanced on his memory the recollection of that night in Spain, when Stanton first encountered that extraordinary being, whose charmed life, “defying space and time,” held such fatal influence over his, and when he first recognised his supposed demoniac character by the laugh with which he hailed the spectacle of the blasted lovers. The echo of that laugh rung in Melmoth’s ears; he believed it was indeed that mysterious being who was standing so near him. His mind, by its late intense and bewildering pursuits, at once heated and darkened, like the atmosphere under an incumbent thundercloud, had now no power of inquiry, of conjecture, or of calculation. He instantly began to climb the rock﻿—the figure was but a few feet above him﻿—the object of his daily and nightly dreams was at last within the reach of his mind and his arm﻿—was almost tangible. Fang and Snare12 themselves, in all the enthusiasm of professional zeal, never uttered, “If I but once get him within my vice,” with more eagerness than did Melmoth, as he scrambled up his steep and perilous path, to the ledge of the rock where the figure stood so calm and dark. Panting from the fury of the storm, the vehemence of his own exertions, and the difficulty of the task, he was now almost foot to foot, and face to face, with the object of his pursuit, when, grasping at the loosened fragment of a stone whose fall could not have hurt a child, though on its tottering insecurity hung the life-grasp of a man, his hold failed﻿—he fell backwards﻿—the roaring deep was beneath, seeming to toss its ten thousand arms to receive and devour him. He did not feel the instantaneous giddiness of his fall, but as he sunk he felt the splash, he heard the roar. He was engulfed, then for a moment thrown to the surface. He struggled with nothing to grasp at. He sunk with a vague thought, that if he could reach the bottom, if he could arrive at anything solid, he was safe. Ten thousand trumpets then seemed to ring in his ears; lights flashed from his eyes. “He seemed to go through fire and water,” and remembered no more till several days afterwards, when he found himself in bed, the old *governante* beside him, and uttered faintly, “What a horrid dream!”
 
 ===Chinese===
 
@@ -119,10 +113,16 @@ When the cry had ceased, Melmoth heard a laugh that chilled his blood. It was fr
 
 ===Original===
 
-then sinking back as he felt his exhaustion, “and how weak it has left me!”
+When the cry had ceased, Melmoth heard a laugh that chilled his blood. It was from the figure that stood above him. Like lightning then glanced on his memory the recollection of that night in Spain, when Stanton first encountered that extraordinary being, whose charmed life, “defying space and time,” held such fatal influence over his, and when he first recognised his supposed demoniac character by the laugh with which he hailed the spectacle of the blasted lovers. The echo of that laugh rung in Melmoth’s ears; he believed it was indeed that mysterious being who was standing so near him. His mind, by its late intense and bewildering pursuits, at once heated and darkened, like the atmosphere under an incumbent thundercloud, had now no power of inquiry, of conjecture, or of calculation. He instantly began to climb the rock﻿—the figure was but a few feet above him﻿—the object of his daily and nightly dreams was at last within the reach of his mind and his arm﻿—was almost tangible. Fang and Snare12 themselves, in all the enthusiasm of professional zeal, never uttered, “If I but once get him within my vice,” with more eagerness than did Melmoth, as he scrambled up his steep and perilous path, to the ledge of the rock where the figure stood so calm and dark. Panting from the fury of the storm, the vehemence of his own exertions, and the difficulty of the task, he was now almost foot to foot, and face to face, with the object of his pursuit, when, grasping at the loosened fragment of a stone whose fall could not have hurt a child, though on its tottering insecurity hung the life-grasp of a man, his hold failed﻿—he fell backwards﻿—the roaring deep was beneath, seeming to toss its ten thousand arms to receive and devour him. He did not feel the instantaneous giddiness of his fall, but as he sunk he felt the splash, he heard the roar. He was engulfed, then for a moment thrown to the surface. He struggled with nothing to grasp at. He sunk with a vague thought, that if he could reach the bottom, if he could arrive at anything solid, he was safe. Ten thousand trumpets then seemed to ring in his ears; lights flashed from his eyes. “He seemed to go through fire and water,” and remembered no more till several days afterwards, when he found himself in bed, the old *governante* beside him, and uttered faintly, “What a horrid dream!”
 
 ===Chinese===
 
-惊呼才歇，梅尔莫斯听见一声冷笑，冰透了他的血。笑的正是立在他上方的那个人影。闪电一般，他记忆里闪回西班牙的那一夜：斯坦顿初遇那个不寻常的存在——那「蔑视空间与时间」的魔护之身，对他的命运握着致命的权柄——也正是凭那一声冷笑，他初次认出那人的魔性：那声冷笑，是冲着那对被毁灭的恋人发出的。那笑声的回响鸣在梅尔莫斯耳中；他相信，立得离他这么近的，正是那个神秘的存在。他的头脑，被近来那些灼人而惑人的营生，又加热又涂黑，像积雨云下的大气，此刻已没有询问、猜测、计算之力。他立刻开始攀那礁石——人影离他不过几英尺——他日夜之梦的对象，终于到了他的心和手臂够得着的地方——几乎是摸得着的了。「尖牙」与「圈套」12两位，任凭怀着多大的职业热狂，说「只要叫他进了我那老虎钳」时的那股切盼，也赛不过梅尔莫斯攀上那条陡峭险路时的劲头——那岩架上的人影，立得那样沉静而黢黑。风暴的狂怒、自身用力的猛烈、攀爬的艰难，叫他喘作一团；此刻他已几乎同追索的对象脚碰脚、脸对脸；他探手抓住一块松动的碎石——它的坠落本伤不着一个孩子，可一个人的命悬在它摇摇欲坠的稳当上——他的手一滑——仰面栽了下去——咆哮的深渊在底下，仿佛甩起千万条手臂来接他、吞他。坠落那一瞬的眩晕他没有觉出；下沉时他觉出了水花，听见了轰响。他被吞没，随即又被抛上水面。他挣扎，却什么也抓不着。他往下沉，心里一个模糊的念头：若能触到底，若能碰上什么结实的东西，他就安全了。随后千万支号角仿佛在耳边齐鸣；眼前火光乱闪。「他仿佛闯过了水火」，此后便什么都不记得了——直到几天之后，他发觉自己躺在床上，老女管家在旁边，才有气无力地说：「好一场可怕的梦！」
+惊呼才歇，梅尔莫斯听见一声冷笑，冰透了他的血。笑的正是立在他上方的那个人影。闪电一般，他记忆里闪回西班牙的那一夜：斯坦顿初遇那个不寻常的存在——那「蔑视空间与时间」的魔护之身，对他的命运握着致命的权柄——也正是凭那一声冷笑，他初次认出那人的魔性：那声冷笑，是冲着那对被毁灭的恋人发出的。那笑声的回响鸣在梅尔莫斯耳中；他相信，立得离他这么近的，正是那个神秘的存在。他的头脑，被近来那些灼人而惑人的营生，又加热又涂黑，像积雨云下的大气，此刻已没有询问、猜测、计算之力。他立刻开始攀那礁石——人影离他不过几英尺——他日夜之梦的对象，终于到了他的心和手臂够得着的地方——几乎是摸得着的了。「尖牙」与「圈套」两位，任凭怀着多大的职业热狂，说「只要叫他进了我那老虎钳」时的那股切盼，也赛不过梅尔莫斯攀上那条陡峭险路时的劲头——那岩架上的人影，立得那样沉静而黢黑。风暴的狂怒、自身用力的猛烈、攀爬的艰难，叫他喘作一团；此刻他已几乎同追索的对象脚碰脚、脸对脸；他探手抓住一块松动的碎石——它的坠落本伤不着一个孩子，可一个人的命悬在它摇摇欲坠的稳当上——他的手一滑——仰面栽了下去——咆哮的深渊在底下，仿佛甩起千万条手臂来接他、吞他。坠落那一瞬的眩晕他没有觉出；下沉时他觉出了水花，听见了轰响。他被吞没，随即又被抛上水面。他挣扎，却什么也抓不着。他往下沉，心里一个模糊的念头：若能触到底，若能碰上什么结实的东西，他就安全了。随后千万支号角仿佛在耳边齐鸣；眼前火光乱闪。「他仿佛闯过了水火」，此后便什么都不记得了——直到几天之后，他发觉自己躺在床上，老女管家在旁边，才有气无力地说：「好一场可怕的梦！」
+
+===Original===
+
+then sinking back as he felt his exhaustion, “and how weak it has left me!”
+
+===Chinese===
 
 随即觉出浑身的虚脱，又倒了回去：「它把我弄得多虚啊！」

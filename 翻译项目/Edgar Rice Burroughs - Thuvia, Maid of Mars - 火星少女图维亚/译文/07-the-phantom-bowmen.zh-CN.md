@@ -92,6 +92,7 @@ Then he hesitated, but Jav seized him by the wrist.
 “Come!” he whispered. “Or he will have the bowmen upon you, and this time there will be no escape. Did you not see how futile is your steel against thin air!”
 
 ===Chinese===
+
 贾夫紧贴着他擦身而过，低声耳语：
 
 「跟我来——他伤不了她，顶多是杀了她；而这件事，你留下与否他都能干。咱们最好现在就走——相信我。」
@@ -102,7 +103,7 @@ Then he hesitated, but Jav seized him by the wrist.
 
 他又犹豫起来，贾夫却一把攥住了他的手腕。
 
-「走啊！」他低声道，「不然他就要叫弓手来对付你了，这一回你可逃不掉。你没看见吗，你的钢刀对着稀薄的空气，是多么不管用！」
+「走啊！」他低声道，「不然他就要叫弓手来对付你了，这一回你可逃不掉。你没看见吗，你的钢剑对着稀薄的空气，是多么不管用！」
 
 ===Original===
 Carthoris turned unwillingly to follow. As the two left the room he turned to his companion.

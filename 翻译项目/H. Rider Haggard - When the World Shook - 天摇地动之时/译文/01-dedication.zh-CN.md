@@ -43,10 +43,10 @@ To
 
 请相信我是
 
-您永远的诚挚的，
+您永远诚挚的，
 
 H·赖德·哈格德
 
 献给
 
-**克尔勋爵的寇松伯爵（The Earl Curzon of Kedleston），嘉德勋章得主（K.G.）**
+**凯德尔斯顿的寇松伯爵（The Earl Curzon of Kedleston），嘉德勋章得主（K.G.）**

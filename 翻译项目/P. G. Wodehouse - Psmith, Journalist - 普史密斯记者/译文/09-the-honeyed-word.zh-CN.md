@@ -287,11 +287,12 @@ Psmith bowed.
 “With your customary clear-headedness, Comrade Asher, you have got home on the bull’s-eye first pop. Comrade Windsor is indeed the boss. A man of intensely masterful character, he will brook no opposition. I am powerless to sway him. Suggestions from myself as to the conduct of the paper would infuriate him. He believes that radical changes are necessary in the programme of *Cosy Moments*, and he means to put them through if it snows. Doubtless he would gladly consider your work if it fitted in with his ideas. A snappy account of a glove-fight, a spine-shaking word-picture of a railway smash, or something on those lines, would be welcomed. But—”
 
 ===Chinese===
+
 「那么，你的意思是，」阿舍先生质问道，「这个叫温莎的家伙在这儿当家，他说什么就是什么？」
 
 普史密斯鞠了一躬。
 
-「以您一贯的清醒头脑，阿舍同志，您头一发便正中靶心。温莎同志确实是这儿的主宰。此人性格极其专横，容不得半点反对。我无力左右他。我对报务的任何建议都只会把他激怒。他认为《舒适时光》（Cosy Moments）的方针必须来一番彻底变革，而且哪怕天上下雪，他也要贯彻到底。倘若你们的稿子合他的意，他无疑乐于考虑。一篇拳击赛的利落报道，一幅火车失事的摄魂文字画，或者诸如此类的东西，都会大受欢迎。可是——」
+「以您一贯的清醒头脑，阿舍同志，您头一发便正中靶心。温莎同志确实是这儿的主宰。此人性格极其专横，容不得半点反对。我无力左右他。我对报务的任何建议都只会把他激怒。他认为《舒适时光》的方针必须来一番彻底变革，而且哪怕天上下雪，他也要贯彻到底。倘若你们的稿子合他的意，他无疑乐于考虑。一篇拳击赛的利落报道，一幅火车失事的摄魂文字画，或者诸如此类的东西，都会大受欢迎。可是——」
 
 ===Original===
 “I have never heard of such a thing,” said Mr. Waterman indignantly.

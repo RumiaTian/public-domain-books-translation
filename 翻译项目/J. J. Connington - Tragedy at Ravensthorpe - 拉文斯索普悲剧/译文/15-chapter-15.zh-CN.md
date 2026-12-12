@@ -52,7 +52,7 @@ Sir Clinton refused to be disconcerted.
 ===Original===
 “Before the curtain goes up,” Sir Clinton suggested, “you’d better read your programmes. First of all you find the name of Thomas Pailton, alias Cocoa Tom, alias, J. B. Foss, alias The Wizard of Woz: a retired conjurer, gaolbird, confidence-trick sharp, etc. As I read his psychology, he was rather a weak character and not over straight even in dealing with his equals. In the present play, he was acting under the orders of a gentleman of much tougher fibre.
 ===Chinese===
-“开幕之前，”克林顿爵士提议道，“你们最好先读一读节目单。头一个名字是托马斯·佩尔顿（Thomas Pailton），化名『可可汤姆』（Cocoa Tom），化名 J. B. 福斯，化名『沃兹国的巫师』（The Wizard of Woz）：退休的魔术师、蹲过班房的老客、骗术行里的老手，等等。照我对他人心的解读，他是个相当软弱的角儿，即便同平辈的同伙打交道，也不见得多么正派。在眼下这出戏里，他是奉一位筋骨硬得多的先生之命行事。
+“开幕之前，”克林顿爵士提议道，“你们最好先读一读节目单。头一个名字是托马斯·佩尔顿（Thomas Pailton），化名‘可可汤姆’（Cocoa Tom），化名 J. B. 福斯，化名‘沃兹国的巫师’（The Wizard of Woz）：退休的魔术师、蹲过班房的老客、骗术行里的老手，等等。照我对他人心的解读，他是个相当软弱的角儿，即便同平辈的同伙打交道，也不见得多么正派。在眼下这出戏里，他是奉一位筋骨硬得多的先生之命行事。
 
 ===Original===
 “The next name on the programme is Thomas Marden. The police have no records of his early doings, but I suspect that Mr. Marden had cause to bless his luck in this respect, rather than his honesty. I’m sure he wasn’t a prentice hand. As to his character, I believe he was rather a violent person when roused, and he had a deplorable lack of control over a rather bad temper.
@@ -94,7 +94,7 @@ Sir Clinton refused to be disconcerted.
 ===Original===
 “You’re like the Bellman in the ‘Hunting of the Snark,’ Joan. ‘Oh, skip your dear uncle!’ Well, I skip, as you desire it. I’ll merely mention in passing that an American tourist came here a while ago and asked to see the Leonardo medallions, because he was writing a book on Leonardo. He, I believe, was Mr. Blank from America; and his job was to see the safe in the museum and note its pattern.
 ===Chinese===
-“琼，你活像《猎蛇鲨记》（The Hunting of the Snark）里那个敲钟人。『噢，跳过你亲爱的叔叔吧！』好吧，遵命，我就跳过去。我只顺带提一句：前些时候有位美国游客到此一行，要求看看达·芬奇徽章，因为他正在写一部关于达·芬奇的书。我相信，这位就是来自美国的无名氏先生；他的差事，是看一眼博物馆里的保险柜，记下它的式样。
+“琼，你活像《猎蛇鲨记》（The Hunting of the Snark）里那个敲钟人。‘噢，跳过你亲爱的叔叔吧！’好吧，遵命，我就跳过去。我只顺带提一句：前些时候有位美国游客到此一行，要求看看达·芬奇徽章，因为他正在写一部关于达·芬奇的书。我相信，这位就是来自美国的无名氏先生；他的差事，是看一眼博物馆里的保险柜，记下它的式样。
 
 ===Original===
 “I must skip again; and now we reach the night of the robbery in the museum. You know what happened then. Mr. Foss came to me with his tale about overhearing some of you planning a practical joke. His story was true enough, I’ve no doubt; but it set me thinking at once. I may not have shown it, Joan, but I quite agreed with you about his methods. It seemed a funny business to come straight to the police over a thing of that sort. Of course he had his reason ready; but it didn’t ring quite true, somehow. I might have put it down to tactlessness, if it hadn’t suggested something else to my mind.
@@ -104,7 +104,7 @@ Sir Clinton refused to be disconcerted.
 ===Original===
 “That pistol-shot which smashed the lamp was too neatly timed for my taste. It was fired by someone who knew precisely when the keeper was going to be gripped, and it was fired just in time to get ahead of Foxton Polegate in the raid on the showcase. That meant, if it meant anything, that the man who fired the shot was a person who knew of the practical joke. But on the face of it, Foss was the only person who knew about the joke, bar the jokers themselves. So naturally I began to suspect Foss of having a hand in the business. It was the usual mistake of the criminal—trying to be too clever and throw suspicion on to someone else.
 ===Chinese===
-“击碎灯的那一枪，时机掐得太巧，不合我的口味。开枪的人一清二楚，知道看管人什么时候会被揪住，而枪又发得恰是时候，抢在福克西·波尔盖特动手劫陈列柜之前。这倘若有什么含义，便是：放枪的人知晓那场恶作剧。可是明面上，除了开玩笑的人自己，只有福斯一个人知道这场玩笑。于是很自然地，我开始怀疑福斯在这桩事里插了一手。这是罪犯常犯的老毛病——过分卖弄聪明，反倒把嫌疑引到别人身上。
+“击碎灯的那一枪，时机掐得太巧，不合我的口味。开枪的人一清二楚，知道看管人什么时候会被揪住，而枪又发得恰是时候，抢在福克斯顿·波尔盖特动手劫陈列柜之前。这倘若有什么含义，便是：放枪的人知晓那场恶作剧。可是明面上，除了开玩笑的人自己，只有福斯一个人知道这场玩笑。于是很自然地，我开始怀疑福斯在这桩事里插了一手。这是罪犯常犯的老毛病——过分卖弄聪明，反倒把嫌疑引到别人身上。
 
 ===Original===
 “Now Foss wasn’t the man in white, obviously; for he came to see me while the manhunt was still in full cry. So at that stage in the business I was fairly certain that at least two people were in the game: Foss and someone else, who was the man in white. That looked like either the valet or the chauffeur, since they were the only people I knew about who were directly associated with Foss while he was here. But this incognito business at the masked ball had made it possible for outsiders to come in unrecognized; so the man in white might be a confederate quite outside our range of knowledge. One couldn’t assume that either Marden or Brackley was in the show at all.
@@ -298,7 +298,7 @@ Sir Clinton waited till he was finished with the siphon and then continued, addr
 ===Original===
 “At that moment, Foss had the three replicas in his pocket; and he was looking for some excuse to carry out the exchange. He led the conversation on to Japanese swords and so forth. I suspect Brackley supplied the basis for that matter, enough to allow Foss to make a show of information. Then Foss brought up the subject of his ‘poor man’s collection’ of rubbings. I’ve no doubt he forced a card there—induced Maurice to offer to let him take rubbings of the medallions. That would be child’s play to an ex-conjurer with a smart tongue. He got his way, anyhow.
 ===Chinese===
-“那时候，三枚复制品就在福斯口袋里；他正寻借口实施调包。他把谈话引到日本刀等等题目上。我疑心是布拉克利替他备好了这门学问的底子，够福斯装出一副有学问的样子。随后福斯提起他那套拓片的『穷人收藏』。我毫不怀疑，他在那里逼出了一张牌——引得莫里斯主动提出让他给徽章做拓片。这对一个舌头灵巧的前魔术师来说，不过是小孩子的把戏。反正，他如愿了。
+“那时候，三枚复制品就在福斯口袋里；他正寻借口实施调包。他把谈话引到日本刀等等题目上。我疑心是布拉克利替他备好了这门学问的底子，够福斯装出一副有学问的样子。随后福斯提起他那套拓片的‘穷人收藏’。我毫不怀疑，他在那里逼出了一张牌——引得莫里斯主动提出让他给徽章做拓片。这对一个舌头灵巧的前魔术师来说，不过是小孩子的把戏。反正，他如愿了。
 
 ===Original===
 “But then came a complication he hadn’t expected. You, Joan, got interested in this taking of rubbings. I admit it was hard lines on the poor fellow. It was the last thing he could have anticipated.”
@@ -335,7 +335,7 @@ Inspector Armadale smiled grimly at the way in which the Chief Constable evaded 
 ===Chinese===
 阿玛代尔探长脸上掠过一丝冷笑，笑的是郡警察局长绝口不提男仆遇害的那副口吻。
 
-“阿玛代尔探长手上，兴许有一两条关于此事的记录，”克林顿爵士接着说，“但即便有，至多也不过是『那士兵怎么说』之类的传闻，因为布拉克利手里的东西，充其量是二手货。且说这案子落到探长和我手里时的原样。福斯死了，被村正刀刺死。刀柄上是我们发现的莫里斯的指纹，再无他人的。福斯尸体底下，压着一支未曾击发的自动手枪，枪柄上有他的指纹。我们注意到福斯衣裳里有几只古怪的口袋；但都是空的。那个地方附近，六枚徽章一枚也没寻到踪迹。莫里斯则是 *non est inventus*——寻无此人，我们见不到他一丝影子。马登摔倒时撞上一只陈列柜，割破了手。他用手帕马马虎虎裹了裹。装村正刀的柜子开着，刀鞘躺在里面，当然是空的。
+“阿玛代尔探长手上，兴许有一两条关于此事的记录，”克林顿爵士接着说，“但即便有，至多也不过是‘那士兵怎么说’之类的传闻，因为布拉克利手里的东西，充其量是二手货。且说这案子落到探长和我手里时的原样。福斯死了，被村正刀刺死。刀柄上是我们发现的莫里斯的指纹，再无他人的。福斯尸体底下，压着一支未曾击发的自动手枪，枪柄上有他的指纹。我们注意到福斯衣裳里有几只古怪的口袋；但都是空的。那个地方附近，六枚徽章一枚也没寻到踪迹。莫里斯则是 *non est inventus*——寻无此人，我们见不到他一丝影子。马登摔倒时撞上一只陈列柜，割破了手。他用手帕马马虎虎裹了裹。装村正刀的柜子开着，刀鞘躺在里面，当然是空的。
 
 ===Original===
 “It’s only fair to Inspector Armadale to tell you that he suspected Marden immediately. What I’m going to give you is merely the case as it presented itself to me.”
@@ -459,7 +459,7 @@ He put down his cigarette and leaned back in his chair. When he spoke again, a f
 ===Original===
 “But Marden, even in a fury, was a person with a very keen mind. Perhaps he’d thought the thing over beforehand. He was evidently one of these subhuman creatures with no respect for human life—the things they label Apaches in Paris. When the pistol came out he was ready for it. Foss, I’m sure, brandished the thing in an amateurish fashion—he wasn’t a gunman of any sort. Probably he imagined that the mere sight of the thing would bring Marden to heel.
 ===Chinese===
-“可马登即便在狂怒之中，也是个心思极锐利的人。或许他事先就把这一层盘算过了。他显然是那种全不把人命当回事、低于人类的货色——巴黎人称作『阿帕奇』的那路东西。手枪一出，他早有准备。福斯呢，我敢说，挥那玩意儿的架势纯是外行——他压根算不得什么枪手。多半他还以为，那东西只须亮一亮，就能叫马登服帖。
+“可马登即便在狂怒之中，也是个心思极锐利的人。或许他事先就把这一层盘算过了。他显然是那种全不把人命当回事、低于人类的货色——巴黎人称作‘阿帕奇’的那路东西。手枪一出，他早有准备。福斯呢，我敢说，挥那玩意儿的架势纯是外行——他压根算不得什么枪手。多半他还以为，那东西只须亮一亮，就能叫马登服帖。
 
 ===Original===
 “Marden had his handkerchief out at once. Probably he had it ready in his hand. He picked up the Muramasa sword, leaving no fingermarks of his own on it through the handkerchief. And … that was the end of Foss.”
@@ -634,7 +634,7 @@ Joan rubbed her eyes.
 ===Chinese===
 琼揉了揉眼睛。
 
-“这种事，比跳二十场舞还耗人，”她承认。“今夜的开场，对日常口味来说未免太刺激了些。太阳都上了地平线，『晚安』二字循规蹈矩的说法该怎么讲？我认输了。”
+“这种事，比跳二十场舞还耗人，”她承认。“今夜的开场，对日常口味来说未免太刺激了些。太阳都上了地平线，‘晚安’二字循规蹈矩的说法该怎么讲？我认输了。”
 
 ===Original===
 With a gesture of farewell, she made her way to the door, followed by Una. When they had disappeared, Sir Clinton turned to Cecil Chacewater.
@@ -728,9 +728,9 @@ He changed suddenly to a serious tone.
 
 “Yes. I remembered—another of these docketed trifles—just what Chuchundra was. He was the muskrat that tried to make up his mind to run into the middle of the room, but he never got there. Then I asked you if the trouble began with *A*. Of course it did. Agoraphobia. I suppose when Maurice was a kid he had slight attacks of it—hated to move about in an open room and preferred to sidle along by the walls if possible. That was the start of the nickname, wasn’t it?”
 ===Chinese===
-“你是说楚琼德拉（Chuchundra）？”
+“你是说楚春德拉（Chuchundra）？”
 
-“正是。我想起来了——又是一件立档存查的琐事——楚琼德拉究竟是什么。他是那只想下定决心跑进屋子中央、却始终没能跑到的麝鼠。于是我问你，那毛病是不是打 *A* 字母起的头。当然是。广场恐惧症（Agoraphobia）。我猜莫里斯小时候就轻症发作过——讨厌在开阔的屋子里走动，能贴着墙根侧身挪，就贴着墙根挪。他那诨名就是这么起头的，对不对？”
+“正是。我想起来了——又是一件立档存查的琐事——楚春德拉究竟是什么。他是那只想下定决心跑进屋子中央、却始终没能跑到的麝鼠。于是我问你，那毛病是不是打 *A* 字母起的头。当然是。广场恐惧症（Agoraphobia）。我猜莫里斯小时候就轻症发作过——讨厌在开阔的屋子里走动，能贴着墙根侧身挪，就贴着墙根挪。他那诨名就是这么起头的，对不对？”
 
 ===Original===
 Cecil assented with a nod.

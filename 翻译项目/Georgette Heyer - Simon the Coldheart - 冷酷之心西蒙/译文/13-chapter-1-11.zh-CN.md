@@ -216,8 +216,6 @@ Simon brought his fist down upon the table between them.
 
 “我免不得弄疼了他，可他一滴眼泪也没掉。”
 
----
-
 ===Original===
 He rode to Malvallet a week later, and was royally entertained by his father. When he had gone again, Malvallet turned to his son Geoffrey who still remained at home.
 

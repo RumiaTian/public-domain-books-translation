@@ -115,7 +115,7 @@ Fell asleep in prayer;
 
 古老传奇中略去的一段故事
 
-一
+I
 
 加拉哈德爵士如何对寻得圣杯感到绝望。
 
@@ -179,7 +179,7 @@ Fell asleep in prayer;
 他全部的劳苦永远
 寻不到那圣杯！
 
-二
+II
 
 加拉哈德爵士如何寻见又失去了圣杯。
 
@@ -358,7 +358,7 @@ How sir Galahad carried about the Grail.
 疑惑地自语：「我梦见主
 把圣杯递给了我。」
 
-三
+III
 
 加拉哈德爵士如何放弃了寻杯之旅。
 
@@ -397,7 +397,7 @@ How sir Galahad carried about the Grail.
 因为这位好骑士还不认识
 自己最深的匮乏。
 
-四
+IV
 
 加拉哈德爵士如何再度踏上寻杯之路。
 
@@ -426,7 +426,7 @@ How sir Galahad carried about the Grail.
 醒来喊道：「主啊，我要走遍每一片土地，
 寻求你的圣杯！」
 
-五
+V
 
 加拉哈德爵士寻得了圣杯。
 
@@ -455,7 +455,7 @@ How sir Galahad carried about the Grail.
 把长矛插进地里，
 只独守着圣杯。
 
-六
+VI
 
 加拉哈德爵士如何带着圣杯行走四方。
 
@@ -582,7 +582,7 @@ Took with him the Grail.
 讲那十二个小孩子
 如何每一个都赢得了圣杯。
 
-七
+VII
 
 加拉哈德爵士如何藏起了圣杯。
 

@@ -1389,7 +1389,7 @@ Miss Page raised limpid eyes in appealing deprecation. “I’m so frightfully s
 
 ===Chinese===
 
-“有厨娘安娜·贝克（Anna Baker）；上菜的女仆梅拉尼·科迪尔（Melanie Cordier）；打扫卧室的女仆凯蒂·布林（Katie Brien）；还有劳拉·罗伯茨（Laura Roberts），艾夫斯太太的贴身女仆兼裁缝。她们住左翼三楼的四间小屋。詹姆斯·麦克唐纳和罗伯特·麦克唐纳（James and Robert MacDonald），司机和园丁，是兄弟俩，住在车库楼上。哦，还有个洗衣妇，名字我记不得了。她不住在宅子里——一星期只来四天。”
+“有厨娘安娜·贝克（Anna Baker）；上菜的女仆梅拉妮·科迪埃（Melanie Cordier）；打扫卧室的女仆凯蒂·布林（Katie Brien）；还有劳拉·罗伯茨（Laura Roberts），艾夫斯太太的贴身女仆兼裁缝。她们住左翼三楼的四间小屋。詹姆斯·麦克唐纳和罗伯特·麦克唐纳（James and Robert MacDonald），司机和园丁，是兄弟俩，住在车库楼上。哦，还有个洗衣妇，名字我记不得了。她不住在宅子里——一星期只来四天。”
 
 “全家上下你都讲到了？”
 

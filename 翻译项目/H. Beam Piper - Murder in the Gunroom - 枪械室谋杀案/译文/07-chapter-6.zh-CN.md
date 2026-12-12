@@ -250,7 +250,7 @@ Geraldine rose, not too steadily, her glass still in her hand, and took Rand’s
 There was a brief discussion of drinks. The butler received his instructions and went down the stairway; Rand broke up the feminine formation around him and ushered the ladies ahead of him into the gunroom.
 
 ===Chinese===
-关于酒水略作了一番商议。管家领了吩咐，下楼去了；兰德解散了环绕自己身边的娘儿们编队，请两位女士先行，进了枪房。
+关于酒水略作了一番商议。管家领了吩咐，下楼去了；兰德解散了环绕自己身边的娘儿们编队，请几位女士先行，进了枪房。
 
 ===Original===
 It was much as he remembered it from his visit of two years before. There was a desk in one corner, and back of it a short workbench and tool-cabinet. There was a long table in the middle of the room, its top covered with green baize, upon which many flat rectangular boxes of hardwood rested—some walnut, some rosewood, some quartered oak. Each would contain a pistol or pair of pistols, with cleaning and loading tools. In the corner farthest from the desk, he saw the head of the spiral stairway from the library below, mentioned by Gladys Fleming. There were ashstands and a couple of cocktail-tables, and a number of chairs, and the old maple cobbler’s bench on which Lane Fleming had died. The only books in the room were in a small case over the workbench; they were all arms-books.
@@ -310,4 +310,4 @@ Rand tasted his whiskey and looked around. “It’s one of the finest collectio
 They spent about fifteen minutes over their drinks, talking about the collection. Rand and Gladys did most of the talking, in spite of Nelda’s best efforts to monopolize the conversation. Geraldine, after a few minutes, retired into her private world and only roused herself when her sister and stepmother were about to leave. When they went out, Gladys promised to send Walters up directly; Rand heard her speaking to him at the foot of the main stairway.
 
 ===Chinese===
-三人就着酒谈了约莫一刻钟的收藏。尽管内尔达使出浑身解数要独揽话头，说话的主要还是兰德和格拉迪斯。杰拉尔丁搭了几分钟话，便退回她的私人世界里去了，直到她妹妹和继母将要离开时才回过神来。两人出门时，格拉迪斯答应即刻打发沃尔特斯上来；兰德听见她在主楼梯脚下同他说话。
+他们就着酒谈了约莫一刻钟的收藏。尽管内尔达使出浑身解数要独揽话头，说话的主要还是兰德和格拉迪斯。杰拉尔丁搭了几分钟话，便退回她的私人世界里去了，直到她姐姐和继母将要离开时才回过神来。两人出门时，格拉迪斯答应即刻打发沃尔特斯上来；兰德听见她在主楼梯脚下同他说话。

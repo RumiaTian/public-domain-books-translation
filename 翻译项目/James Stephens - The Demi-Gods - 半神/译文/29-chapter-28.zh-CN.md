@@ -40,17 +40,17 @@ Patsy nodded frowningly at him.
 
 “And,” Finaun continued smilingly, “the time has come for us to go away.”
 ===Chinese===
-「朋友们，我们此来要做的事已经做完了。」
+“朋友们，我们此来要做的事已经做完了。”
 
 帕齐朝他皱着眉点了点头。
 
-「你们来是要做什么事？」
+“你们来是要做什么事？”
 
-「我来是为了给众权柄帮忙，」菲瑙恩温和地说。
+“我来是为了给众权柄帮忙，”菲瑙恩温和地说。
 
-「我没瞧见你们帮了多少忙，」帕齐答道。
+“我没瞧见你们帮了多少忙，”帕齐答道。
 
-「还有，」菲瑙恩含笑接着说，「我们该动身离开的时候到了。」
+“还有，”菲瑙恩含笑接着说，“我们该动身离开的时候到了。”
 
 ===Original===
 “You’re in a hurry, I suppose?”
@@ -65,13 +65,13 @@ During the remainder of the day he and his companions walked together talking am
 
 Patsy also was preoccupied all that day and she had her own thoughts; they scarcely spoke at all and the ass was bored.
 ===Chinese===
-「你们急着走，是吧？」
+“你们急着走，是吧？”
 
-「倒不算很急，只是我们回去的时候到了。」
+“倒不算很急，只是我们回去的时候到了。”
 
-「好啊！」帕齐说。「我们离动身的地方不算远。要是从这儿右手边的岔口拐一个，往西取道克努克-马洪（Cnuc-Mahon）、托伯-福拉（Tober-Fola）和拉斯-科马克（Rath-Cormac），就能走到埋你们东西的地方，到那时候我想——咱们三天可以到，这样行不行？」
+“好啊！”帕齐说。“我们离动身的地方不算远。要是从这儿右手边的岔口拐一个，往西取道克努克-马洪（Cnuc-Mahon）、托伯-福拉（Tober-Fola）和拉斯-科马克（Rath-Cormac），就能走到埋你们东西的地方，到那时候我想——咱们三天可以到，这样行不行？”
 
-「这样行，」菲瑙恩说。
+“这样行，”菲瑙恩说。
 
 那天剩下的时辰，他和他的同伴们走在一处自顾自交谈，麦克·坎恩则同女儿跟着毛驴走。
 

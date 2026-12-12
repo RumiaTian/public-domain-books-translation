@@ -1,4 +1,4 @@
-## X The Necklace / X 项链
+## X The Necklace / 十　项链
 
 ===Original===
 Mrs. Cathcart was considerably surprised to receive an invitation to the dinner. She had that morning sent her daughter a cheque for three hundred pounds which she had received from her broker, but as their letters had crossed, one event had no connection with the other.
@@ -54,17 +54,18 @@ Gilbert Standerton laughed, but stopped in the middle of it.
 “Jewels?” he said.
 
 ===Chinese===
+
 席间闲谈也如所有晚宴一样漫无目的地飘着，绕着英格兰千百张餐桌上人们正谈着的话题打转；顺着自然的走势，话题落到了近来伦敦一连串骇人的入室盗窃案上。而话题之所以拐向这里，恐怕还因为卡思卡特夫人相当大胆地借着沃雷尔事务所那桩失窃案，把话头引了过来。
 
-“没有，实在没有。”沃雷尔先生摇着头说，“遗憾的是我们毫无线索。警方在经办此案，可我恐怕，干下这桩罪案的无论一人还是几人，我们永远抓不着了。”
+「没有，实在没有。」沃雷尔先生摇着头说，「遗憾的是我们毫无线索。警方在经办此案，可我恐怕，干下这桩罪案的无论一人还是几人，我们永远抓不着了。」
 
-“就算抓着了，我估摸着对你们也没多大用处。”吉尔伯特不动声色地说。
+「就算抓着了，我估摸着对你们也没多大用处。」吉尔伯特不动声色地说。
 
-“那可说不准。”对方不以为然，“没准还能把珠宝追回来呢。”
+「那可说不准。」对方不以为然，「没准还能把珠宝追回来呢。」
 
 吉尔伯特·斯坦德顿笑出声来，却笑到一半煞住了。
 
-“珠宝？”他说。
+「珠宝？」他说。
 
 ===Original===
 “Don’t you remember, Gilbert?” Leslie broke in. “I told you that we had a necklace in the safe, the property of a client, one of those gambling ladies who patronise us.”
@@ -82,19 +83,20 @@ Gilbert did not smile at his friend’s embarrassment.
 “Mine,” repeated Mrs. Cathcart. “I placed it with Warrell’s for security. Precious fine security it proved,” she added.
 
 ===Chinese===
-“你不记得了吗，吉尔伯特？”莱斯利插话，“我告诉过你，我们保险柜里有一条项链，是一位客户的财产，光顾我们的那种好赌的太太之一。”
+
+「你不记得了吗，吉尔伯特？」莱斯利插话，「我告诉过你，我们保险柜里有一条项链，是一位客户的财产，光顾我们的那种好赌的太太之一。」
 
 合伙人一道警示的眼色止住了他。那位好赌的太太本人脸红得厉害，朝这个口无遮拦的年轻人恶狠狠地剜了一眼。
 
-“那条项链是我的。”她尖酸地说。
+「那条项链是我的。」她尖酸地说。
 
-“哦！”莱斯利应了一声，顿觉这话题索然无味。
+「哦！」莱斯利应了一声，顿觉这话题索然无味。
 
 朋友这般难堪，吉尔伯特却没有笑。
 
-“一条项链，”他重复道，“真奇怪——是您的？”
+「一条项链，」他重复道，「真奇怪——是您的？」
 
-“是我的。”卡思卡特夫人重复道，“我押在沃雷尔那儿作担保。结果这担保可真‘牢靠’。”她又补了一句。
+「是我的。」卡思卡特夫人重复道，「我押在沃雷尔那儿作担保。结果这担保可真『牢靠』。」她又补了一句。
 
 ===Original===
 Warrell was all apologies. He was embarrassed for more reasons than one. He was very annoyed indeed with the indiscreet youth who owed his preponderant interest in the firm the more by reason of his dead father’s shares in the business than to any extent to his intelligence or his usefulness.
@@ -106,13 +108,14 @@ Warrell was all apologies. He was embarrassed for more reasons than one. He was 
 “We wished to keep the matter quiet, so that it should not get into the papers.”
 
 ===Chinese===
+
 沃雷尔连声致歉。他尴尬的缘由不止一桩。他也着实恼火这个口无遮拦的年轻人——这小子在事务所里占着那么大的份子，靠的是他亡父留下的股份，而不是他本人的才智或用处。
 
-“那究竟是条什么样的项链？”吉尔伯特追问，“我没见过相关描述。”
+「那究竟是条什么样的项链？」吉尔伯特追问，「我没见过相关描述。」
 
-“没有登过描述。”沃雷尔先生说，赶来给客户解围——他从种种不会走眼的迹象看出，她眼看就要发作了。
+「没有登过描述。」沃雷尔先生说，赶来给客户解围——他从种种不会走眼的迹象看出，她眼看就要发作了。
 
-“我们想把事情压住，免得见报。”
+「我们想把事情压住，免得见报。」
 
 ===Original===
 Edith tactfully turned the conversation, and in a few minutes they were deep in the discussion of a question which has never failed to excite great interest—the abstract problem of the church.
@@ -146,15 +149,16 @@ It was nearly ten o’clock, and he had already warned his wife of an engagement
 Edith had not followed the party upstairs. Just before dinner Gilbert had asked her, with some hesitation, to make him up a packet of sandwiches.
 
 ===Chinese===
-“恐怕我得失陪了。”吉尔伯特说。
+
+「恐怕我得失陪了。」吉尔伯特说。
 
 将近十点，他早跟妻子打过招呼，稍晚还有个约会。
 
-“我看老吉尔伯特如今是当记者了。”莱斯利说，“前几天夜里我在舰队街（Fleet Street）瞧见你了，没瞧错吧？”
+「我看老吉尔伯特如今是当记者了。」莱斯利说，「前几天夜里我在舰队街（Fleet Street）瞧见你了，没瞧错吧？」
 
-“没有。”吉尔伯特简短地答。
+「没有。」吉尔伯特简短地答。
 
-“那准是撞见你的替身了。”对方说。
+「那准是撞见你的替身了。」对方说。
 
 伊迪丝没有跟众人上楼。晚餐前，吉尔伯特带着几分迟疑，请她给自己包一份三明治。
 
@@ -172,13 +176,14 @@ She might have thought it was an unusual hour to meet people, but she made no co
 As her little party had gone upstairs she had remembered the sandwiches, and went down into the kitchen to see if cook had cut and laid them ready.
 
 ===Chinese===
-“我大半夜可能都在外面。”他说，“有人要我开车去布莱顿（Brighton）接一个人。”
 
-“要出去一整夜吗？”她当时问，有点惊慌。
+「我大半夜可能都在外面。」他说，「有人要我开车去布莱顿（Brighton）接一个人。」
+
+「要出去一整夜吗？」她当时问，有点惊慌。
 
 他摇了摇头。
 
-“不，四点前就回来。”他说。
+「不，四点前就回来。」他说。
 
 她本可以想想，这个钟点接人未免离奇，可她什么也没说。
 
@@ -254,15 +259,16 @@ He turned, peering down at her.
 “What is wrong?” he asked.
 
 ===Chinese===
+
 她听见楼梯上的脚步声，一把将项链塞进衣襟里。
 
 是吉尔伯特。他没有留意她的脸色，于是——
 
-“吉尔伯特。”她开口，嗓音里有种东西让他警觉起来。
+「吉尔伯特。」她开口，嗓音里有种东西让他警觉起来。
 
 他转过身，低头端详她。
 
-“出什么事了？”他问。
+「出什么事了？」他问。
 
 ===Original===
 “Will you come into the dining-room for a moment?” she said.
@@ -276,7 +282,8 @@ He opened the door of the dining-room and walked in. The table was spread with t
 He closed the door behind him.
 
 ===Chinese===
-“你能到餐厅来一下吗？”她说。
+
+「你能到餐厅来一下吗？」她说。
 
 在她自己听来，这声音像是从很远的地方来的。
 
@@ -298,15 +305,16 @@ He looked at it. Not a muscle of his face moved.
 “My necklace!”
 
 ===Chinese===
-“什么事？”他问。
 
-“这个。”她平静地答，从衣襟里取出项链。
+「什么事？」他问。
+
+「这个。」她平静地答，从衣襟里取出项链。
 
 他看了看。脸上没有一块肌肉动弹。
 
-“这个？”他说，“怎么，这是什么？”
+「这个？」他说，「怎么，这是什么？」
 
-“我的项链！”
+「我的项链！」
 
 ===Original===
 “Your necklace,” he repeated dully. “Is that the necklace that your mother lost?”
@@ -320,15 +328,16 @@ He reached out his hand and took it from her and examined the diamond pendant.
 “And that is your necklace,” he said. “Well, that is a remarkable coincidence.”
 
 ===Chinese===
-“你的项链。”他木然重复，“这就是你母亲丢的那条项链？”
+
+「你的项链。」他木然重复，「这就是你母亲丢的那条项链？」
 
 她点了点头，不敢开口说话。
 
-“真是稀奇。”
+「真是稀奇。」
 
 他伸出手，从她那里接过来，端详着那枚钻石坠饰。
 
-“这就是你的项链，”他说，“嘿，这可真是个了不得的巧合。”
+「这就是你的项链，」他说，「嘿，这可真是个了不得的巧合。」
 
 ===Original===
 “Where did you get it?” she asked.
@@ -340,13 +349,14 @@ He did not make any reply. He was looking at her with a stony stare in which the
 “I found it in your pocket,” she said breathlessly. “Oh, Gilbert, there is no use denying that you had it there or you knew it was there. Where did you get it?”
 
 ===Chinese===
-“你从哪儿弄来的？”她问。
+
+「你从哪儿弄来的？」她问。
 
 他没有回答。他望着她，目光如石，既无表情，也无意让人揣测。
 
-“我从哪儿弄来的？”他平静地重复，“谁告诉你我拿了它？”
+「我从哪儿弄来的？」他平静地重复，「谁告诉你我拿了它？」
 
-“我在你口袋里找到的。”她急促地说，“哦，吉尔伯特，它就在你口袋里，这抵赖不掉，你也知道它在哪儿。你到底从哪儿弄来的？”
+「我在你口袋里找到的。」她急促地说，「哦，吉尔伯特，它就在你口袋里，这抵赖不掉，你也知道它在哪儿。你到底从哪儿弄来的？」
 
 ===Original===
 Another pause, then came the answer—
@@ -362,15 +372,16 @@ She repeated the question.
 He smiled, but the lips that curved in laughter were hard.
 
 ===Chinese===
+
 又是一阵沉默，然后有了回答——
 
-“我捡到的。”
+「我捡到的。」
 
 这话苍白无力，难以服人，他自己也知道。
 
 她把问题又问了一遍。
 
-“我不打算告诉你。”他平静地说，“我猜，你认为是我偷的？你八成在想，我就是个窃贼？”
+「我不打算告诉你。」他平静地说，「我猜，你认为是我偷的？你八成在想，我就是个窃贼？」
 
 他笑了，可那含笑弯起的嘴唇是冷的。
 
@@ -382,11 +393,12 @@ He laughed aloud.
 “Well, I have,” he said. “It is not exactly burglary. I assure you,” he went on with mock solemnity, “that I have never burgled a safe in my life. I give you my word of honour that I have never stolen a single article of any—” He stopped himself—he might say too much.
 
 ===Chinese===
-“这我从你眼里看得出来。”他接着说，“你用我改行干了一门更挣钱的营生，来解释我夜夜晚归，解释我退出外交部（Foreign Office）。”
+
+「这我从你眼里看得出来。」他接着说，「你用我改行干了一门更挣钱的营生，来解释我夜夜晚归，解释我退出外交部（Foreign Office）。」
 
 他放声笑了。
 
-“嘿，还真让你说着了。”他说，“不过不完全是盗窃。我向你保证，”他装出一本正经的样子接着说，“我平生从没撬过一只保险柜。我以名誉向你担保，我从没偷过任何一件——”他刹住了——再多说就要说漏了。
+「嘿，还真让你说着了。」他说，「不过不完全是盗窃。我向你保证，」他装出一本正经的样子接着说，「我平生从没撬过一只保险柜。我以名誉向你担保，我从没偷过任何一件——」他刹住了——再多说就要说漏了。
 
 ===Original===
 But Edith grasped at the straw he offered her.
@@ -398,13 +410,14 @@ But Edith grasped at the straw he offered her.
 “Won’t you tell me how it came into your possession?” she pleaded.
 
 ===Chinese===
+
 可伊迪丝一把抓住了他递来的这根救命稻草。
 
-“哦，你是当真的，是不是？”她急切地说，把两只手贴上他的胸口，“你真的是这个意思？我知道是我蠢，又糊涂又不忠得吓人——庸俗，随你怎么说都行，居然疑心你干这种可怕的事，可它看上去确实——确实像，是不是？”
+「哦，你是当真的，是不是？」她急切地说，把两只手贴上他的胸口，「你真的是这个意思？我知道是我蠢，又糊涂又不忠得吓人——庸俗，随你怎么说都行，居然疑心你干这种可怕的事，可它看上去确实——确实像，是不是？」
 
-“是像。”他郑重地承认。
+「是像。」他郑重地承认。
 
-“你就不能告诉我，它怎么落到你手里的？”她恳求道。
+「你就不能告诉我，它怎么落到你手里的？」她恳求道。
 
 ===Original===
 “I tell you I found it—that is true. I had no intention—” He stopped again. “It was—I picked it up in the road, in a country lane.”
@@ -416,13 +429,14 @@ He shook his head.
 “No,” he said, “I was not surprised, and I did not tell the police. I intended restoring it, because, after all, jewels are of no value to me, are they?”
 
 ===Chinese===
-“我告诉你，是我捡的——这是实话。我本来无意——”他又停住了，“事情是——我在路上捡的，在一条乡间小道上。”
 
-“可你捡到它，不觉得离奇透顶吗？你没报告警察？”
+「我告诉你，是我捡的——这是实话。我本来无意——」他又停住了，「事情是——我在路上捡的，在一条乡间小道上。」
+
+「可你捡到它，不觉得离奇透顶吗？你没报告警察？」
 
 他摇了摇头。
 
-“没有，”他说，“我不觉得离奇，也没有报告警察。我本打算物归原主，因为说到底，珠宝对我毫无用处，不是吗？”
+「没有，」他说，「我不觉得离奇，也没有报告警察。我本打算物归原主，因为说到底，珠宝对我毫无用处，不是吗？」
 
 ===Original===
 “I don’t understand you, Gilbert.” She shook her head, a little bewildered. “Nothing is of any use except what belongs to you, is it?”
@@ -432,9 +446,10 @@ He shook his head.
 They stood looking at one another, he weighing the necklace on the palm of his hand, tossing it up and down mechanically.
 
 ===Chinese===
-“我不明白你，吉尔伯特。”她摇了摇头，有些茫然，“除了属于你的东西，别的对你都毫无用处，是吗？”
 
-“那得看情况。”他平静地说，“不过就这桩事而言，我向你保证，今晚我把它带回家，本打算装进一只小盒子，写上警察总监（Chief Commissioner of Police）收。信不信由你。所以晚餐时你们谈起话来，你母亲丢了一条项链、而我恰好捡到一条，我才觉得那么离奇。”
+「我不明白你，吉尔伯特。」她摇了摇头，有些茫然，「除了属于你的东西，别的对你都毫无用处，是吗？」
+
+「那得看情况。」他平静地说，「不过就这桩事而言，我向你保证，今晚我把它带回家，本打算装进一只小盒子，写上警察总监（Chief Commissioner of Police）收。信不信由你。所以晚餐时你们谈起话来，你母亲丢了一条项链、而我恰好捡到一条，我才觉得那么离奇。」
 
 两人站着对望，他把项链托在掌心掂着，机械地抛上抛下。
 
@@ -450,15 +465,16 @@ He looked at the jewel.
 “It’s worth more than three hundred pounds.”
 
 ===Chinese===
-“现在我们拿它怎么办？”她问。她左右为难，“我简直不知道该怎么出主意。”她迟疑着，“要不就照你原先的打算，把它寄给警察。”
 
-“哦！”她想起一件事，不安地动了动，“那三百镑，我等于是偷来的。”
+「现在我们拿它怎么办？」她问。她左右为难，「我简直不知道该怎么出主意。」她迟疑着，「要不就照你原先的打算，把它寄给警察。」
 
-“三百镑！”
+「哦！」她想起一件事，不安地动了动，「那三百镑，我等于是偷来的。」
+
+「三百镑！」
 
 他看了看那件首饰。
 
-“它可不止值三百镑。”
+「它可不止值三百镑。」
 
 ===Original===
 In a few words she explained how the jewel came to be lost, and how it came to be deposited in the hands of Warrell’s.
@@ -478,21 +494,22 @@ In a few words she explained how the jewel came to be lost, and how it came to b
 “I am trying to make money for you,” he said brusquely.
 
 ===Chinese===
+
 她三言两语讲了这条项链怎么会丢，又怎么会押到沃雷尔事务所手里。
 
-“听说是你母亲干的，我就放心了。我还怕是你去赌了呢。”
+「听说是你母亲干的，我就放心了。我还怕是你去赌了呢。」
 
-“那会让你担心吗？”她飞快地问。
+「那会让你担心吗？」她飞快地问。
 
-“有一点，”他说，“一家人里有一个好赌，就够了。”
+「有一点，」他说，「一家人里有一个好赌，就够了。」
 
-“你赌得很凶吗，吉尔伯特？”她正色问。
+「你赌得很凶吗，吉尔伯特？」她正色问。
 
-“有一点。”他说。
+「有一点。」他说。
 
-“何止一点。”她纠正道，“证券交易所的买卖就是赌博。”
+「何止一点。」她纠正道，「证券交易所的买卖就是赌博。」
 
-“我是想替你挣钱。”他生硬地说。
+「我是想替你挣钱。」他生硬地说。
 
 ===Original===
 It was the most brutal thing he had said to her in her short period of married life, and he saw he had hurt her.
@@ -504,13 +521,14 @@ It was the most brutal thing he had said to her in her short period of married l
 “I think not,” he replied with a little smile. “I have no desire to incur the anger of this particular gang. I am satisfied in my mind that it is one of the most powerful and one of the most unscrupulous in existence. It is nearly half-past ten,” he said; “I must fly.”
 
 ===Chinese===
+
 这是短短婚期内他对她说过的最狠的一句话，他看得出自己伤了她。
 
-“对不起。”他温和下来，“我知道我是个粗人，可我没想伤你。我不过是在心里抗议世事不公。这东西你拿着，还是我拿着？”
+「对不起。」他温和下来，「我知道我是个粗人，可我没想伤你。我不过是在心里抗议世事不公。这东西你拿着，还是我拿着？」
 
-“我拿着。”她说，“可你不愿告诉警察你在哪儿捡的吗？说不定他们能在附近找到其他劫案的赃物。”
+「我拿着。」她说，「可你不愿告诉警察你在哪儿捡的吗？说不定他们能在附近找到其他劫案的赃物。」
 
-“我看不必。”他微微笑道，“我可不想招这伙人的恨。我心里有数，这是现存最厉害、也最不择手段的一伙。快十点半了，”他说，“我得赶紧走了。”
+「我看不必。」他微微笑道，「我可不想招这伙人的恨。我心里有数，这是现存最厉害、也最不择手段的一伙。快十点半了，」他说，「我得赶紧走了。」
 
 ===Original===
 He held out his hand, and she took it. She held it for a moment longer than was her wont.
@@ -522,11 +540,12 @@ He held out his hand, and she took it. She held it for a moment longer than was 
 She went slowly back to her guests. It did not make the position any easier to understand. She believed her husband, and yet there was a certain reservation in what he had told her, a reservation which said as plainly as his guarded words could tell that there was much more he could have said had he been inclined.
 
 ===Chinese===
+
 他伸出手，她握住了。她握的时间，比平素长了一刻。
 
-“再见。”她说，“无论你干的是什么，祝你好运。”
+「再见。」她说，「无论你干的是什么，祝你好运。」
 
-“谢谢。”他说。
+「谢谢。」他说。
 
 她慢慢回到客人那里去。眼下的处境并没有变得好懂一点。她相信丈夫，可他的话里留着某种保留，那保留说得几乎同他字斟句酌的话一样明白：他还有许多可说的，只是不愿意说罢了。
 
@@ -540,13 +559,14 @@ He knocked at her door as he passed.
 “Good night,” she replied.
 
 ===Chinese===
+
 他说他从不曾偷过——他这话原是要说到谁头上的呢？她并不怀疑他的话。她比先前更下定决心要解开这个谜。客人走后，她忙着写了几封信。那晚她刚上床，就听见他的脚步上了楼梯，便侧耳听着。
 
 他经过时敲了敲她的门。
 
-“晚安。”他说。
+「晚安。」他说。
 
-“晚安。”她答。
+「晚安。」她答。
 
 ===Original===
 She heard his door close gently, and she waited for half an hour until she heard the click of his electric switch which told her that he was in bed, and that his light was extinguished.
@@ -580,17 +600,18 @@ He answered instantly.
 “I am rather tired,” he said.
 
 ===Chinese===
+
 她又奔下楼，拧亮门厅的灯。
 
 是的，就在他袖子上。楼梯地毯上有一滴滴小小的血点。靠这些，她能一路追他上楼。她径直走到他房门前，敲了敲门。
 
 他立刻应声。
 
-“谁？”
+「谁？」
 
-“是我。我要见你。”
+「是我。我要见你。」
 
-“我有点累了。”他说。
+「我有点累了。」他说。
 
 ===Original===
 “Please let me in. I want to see you.”
@@ -604,13 +625,14 @@ He was almost fully dressed, she observed.
 It was carefully bandaged.
 
 ===Chinese===
-“请让我进去。我要见你。”
+
+「请让我进去。我要见你。」
 
 她拧了拧门，锁着。接着她听见床响，他起身了。片刻之后门闩一滑，灯光从门楣窗里透了出来。
 
 她注意到，他差不多衣装齐全。
 
-“你的胳膊怎么了？”她问。
+「你的胳膊怎么了？」她问。
 
 胳膊上仔细缠着绷带。
 
@@ -624,9 +646,10 @@ She was nearing the end of her resources. She wanted him to say that it had happ
 She asked to see the wound. He was unwilling, but she insisted. At last he unwrapped the bandage, and showed an ugly little gash on the forearm. It was too rough to be the clean-cut wound of a knife or of broken glass.
 
 ===Chinese===
-“弄伤了。没什么大碍。”
 
-“怎么弄伤的？”她不耐烦地问。
+「弄伤了。没什么大碍。」
+
+「怎么弄伤的？」她不耐烦地问。
 
 她的耐性快要耗尽了。她只盼他说一句，是出租车出了事，或是城里人难免碰上的哪种街头意外，可他不解释。
 
@@ -644,9 +667,10 @@ She procured warm water from the bathroom and bathed it, found a cool emollient 
 She did not again refer to the circumstances under which the injury had been sustained. This was not the time nor the place to discuss that.
 
 ===Chinese===
+
 靠近肘部还有第二个伤口，约莫一枚六便士硬币大小。
 
-“那看着像枪伤。”她指着说，“子弹擦着你的手臂掠过去，又在你肘弯附近咬了一口。”
+「那看着像枪伤。」她指着说，「子弹擦着你的手臂掠过去，又在你肘弯附近咬了一口。」
 
 他没有说话。
 
@@ -662,11 +686,12 @@ She did not again refer to the circumstances under which the injury had been sus
 “Please get that out of your head altogether,” he said almost roughly. “A man is what he makes himself: you know the tag—the evil you do by two and two you answer for one by one; and even if you had any part in the influencing of my life for evil, I am firstly and lastly responsible.”
 
 ===Chinese===
-“你身上埋没了一位顶好的护士。”她包扎完，他说。
 
-“我怕你身上埋没的是一位顶好的男人。”她低声答道，“而且我倒倾向于认为，这埋没是我干下的。”
+「你身上埋没了一位顶好的护士。」她包扎完，他说。
 
-“这种念头，你趁早彻底打消。”他说得近乎粗暴，“一个人变成什么样，是他自己一手造成的。你知道那句老话——作恶两两而行，偿罪一一而领。哪怕你真对我的生活产生过什么坏影响，第一位的、最后的责任，都在我。”
+「我怕你身上埋没的是一位顶好的男人。」她低声答道，「而且我倒倾向于认为，这埋没是我干下的。」
+
+「这种念头，你趁早彻底打消。」他说得近乎粗暴，「一个人变成什么样，是他自己一手造成的。你知道那句老话——作恶两两而行，偿罪一一而领。哪怕你真对我的生活产生过什么坏影响，第一位的、最后的责任，都在我。」
 
 ===Original===
 “I am not so sure of that,” said she.
@@ -676,11 +701,12 @@ She had made him a little sling in which to rest his arm.
 “You married me because you loved me, because you gave to me all that a right-thinking woman would hold precious and sacred and because you expected me to give something in return. I have given you nothing. I humiliated you at the very outset by telling you why I had married you. You have the dubious satisfaction of knowing that I bear your name. You have, perhaps, half a suspicion that you live with one who is everlastingly critical of your actions and your intentions. Have I no responsibilities?”
 
 ===Chinese===
-“这话我可不敢说。”她说。
+
+「这话我可不敢说。」她说。
 
 她给他做了个小吊带，好让胳膊歇着。
 
-“你娶我，是因为你爱我，是因为你把一个正直女人视为珍贵与神圣的一切都给了我，是因为你指望我也回报一些什么。可我什么也没给你。一开始我就告诉了你我为什么嫁给你，羞辱了你。你得到的那份满足是说不清的：知道我顶着你的姓。你或许还有几分疑心，疑心跟你同住的这个人，永远在挑剔你的言行和打算。难道我就没有责任吗？”
+「你娶我，是因为你爱我，是因为你把一个正直女人视为珍贵与神圣的一切都给了我，是因为你指望我也回报一些什么。可我什么也没给你。一开始我就告诉了你我为什么嫁给你，羞辱了你。你得到的那份满足是说不清的：知道我顶着你的姓。你或许还有几分疑心，疑心跟你同住的这个人，永远在挑剔你的言行和打算。难道我就没有责任吗？」
 
 ===Original===
 There was a long silence, then she said—
@@ -694,11 +720,12 @@ His voice was of the same hard, metallic tone which she had noted before.
 She flushed a little. It had been an effort for her to say what she had, and he had rebuffed her. He was within his rights, she thought.
 
 ===Chinese===
+
 长久的沉默，然后她说——
 
-“无论你要我做什么，我都会去做。”
+「无论你要我做什么，我都会去做。」
 
-“我要你快乐，仅此而已。”他答道。
+「我要你快乐，仅此而已。」他答道。
 
 他的嗓音还是她先前注意到的那种冷硬的金属腔调。
 
@@ -720,17 +747,18 @@ She left him, and did not see him till the morning when they met at breakfast. T
 He nodded.
 
 ===Chinese===
+
 她离开了他，直到第二天早晨吃早餐才再见到他。两人寒暄了几句，便都埋头看报。伊迪丝默默读着，把那一个对她意义重大的专栏从头到尾读了两遍，然后放下了报纸。
 
-“我看到了，”她说，“昨晚我们的窃贼洗劫了北方诸省银行（Bank of the Northern Provinces）。”
+「我看到了，」她说，「昨晚我们的窃贼洗劫了北方诸省银行（Bank of the Northern Provinces）。」
 
-“我也读到了。”他说，眼睛没离开报纸。
+「我也读到了。」他说，眼睛没离开报纸。
 
-“其中一个还被银行的武装守卫打中了。”
+「其中一个还被银行的武装守卫打中了。」
 
-“这个我也看到了。”她丈夫说。
+「这个我也看到了。」她丈夫说。
 
-“打中了。”她重复道，目光落在他缠着绷带的胳膊上。
+「打中了。」她重复道，目光落在他缠着绷带的胳膊上。
 
 他点了点头。
 
@@ -742,8 +770,9 @@ He nodded.
 “He did this,” said Gilbert Standerton, and pointed to his arm with a grim smile.
 
 ===Chinese===
-“我想我的报纸比你那版晚些。”他温和地说，“中枪的那个人死了。人们在一辆出租车里发现了他的尸体。报上没登名字，不过我碰巧知道，那是位和气红润的绅士，名叫佩什（Persh）。可怜的人，”他若有所思，“这真是因果报应。”
 
-“为什么？”她问。
+「我想我的报纸比你那版晚些。」他温和地说，「中枪的那个人死了。人们在一辆出租车里发现了他的尸体。报上没登名字，不过我碰巧知道，那是位和气红润的绅士，名叫佩什（Persh）。可怜的人，」他若有所思，「这真是因果报应。」
 
-“这是他干的。”吉尔伯特·斯坦德顿说着，指了指自己的胳膊，脸上带着一丝冷笑。
+「为什么？」她问。
+
+「这是他干的。」吉尔伯特·斯坦德顿说着，指了指自己的胳膊，脸上带着一丝冷笑。

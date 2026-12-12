@@ -330,7 +330,7 @@ A low whistle of admiration came from Geoffrey.
 ===Chinese===
 “侍童莱昂？嗯，我记得。她是怎么设法用上他的通行证的？”
 
-“她——她扮作侍童。他给了——他的衣裳。还——还有她在通——通行证上添写了——‘连姊妹一名’，于是让娜——也一道去了。”
+“她——她扮作侍童。他给了——他的衣裳。还——还有她在通——通行证上添写了——‘及姐姐’，于是让娜——也一道去了。”
 
 杰弗里低低吹了声口哨，满心叹服。
 
@@ -424,7 +424,7 @@ The captain stared.
 “The﻿—the﻿—God’s life! If ye will follow me, milor’﻿—?”
 
 ===Chinese===
-“答我，”西蒙简截地问，“这五日之内，可曾有个小侍童带着他妹妹来过这座堡邸，指名求见费尔南老爷？”
+“答我，”西蒙简截地问，“这五日之内，可曾有个小侍童带着他姐姐来过这座堡邸，指名求见费尔南老爷？”
 
 “兴许有过，先生，小人不知。我手下的人——”
 
@@ -448,7 +448,7 @@ The man who had rebuffed Margaret stepped forward.
 ===Chinese===
 西蒙甲叶铿然地随他进了卫兵室，不多时，卫兵已在他面前列成一排。
 
-“近来可曾有个侍童带着妹妹来过这座堡邸？”队长发问。“一个要求见我家老爷的侍童？”
+“近来可曾有个侍童带着姐姐来过这座堡邸？”队长发问。“一个要求见我家老爷的侍童？”
 
 当初把玛格丽特拒之门外的那名卫兵跨前一步。
 
@@ -623,8 +623,6 @@ Over supper they discussed the situation, Geoffrey in agitation but Simon calmly
 “你倒真替玛格丽特夫人上心。”杰弗里说道，只是他忧心忡忡，既无心打趣，也无心揶揄西蒙。
 
 “她的下落，我须向国王交代。”西蒙没好气地说。
-
----
 
 ===Original===
 They rode next day into Raoul’s lands, but although King Henry’s warrant, which Simon bore with him, gained them fearful respect, they could discover nothing. Ranaud had been careful to eschew high-roads, and Raoul’s domain was large. The tracks seemed lost, so Simon branched off to the north, deserting the route to Vazincourt, and riding towards Raoul’s stronghold.

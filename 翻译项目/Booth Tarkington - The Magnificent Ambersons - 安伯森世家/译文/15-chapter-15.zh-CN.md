@@ -8,13 +8,12 @@ He spoke philosophically, having his “prospects” from his father to fall bac
 She looked at him wanly, murmured a desolate response—she had “sewing to do”—and left the room; while Amberson shook his head ruefully at his sister. “I’ve often thought that humor was not my forte,” he sighed. “Lord! She doesn’t ‘cheer up’ much!”
 
 ===Chinese===
+
 伊莎贝尔（Isabel）为范妮（Fanny）做的，不止是嘴上劝她振作。范妮从她父亲老亚历克·米纳弗（old Aleck Minafer）那里继承来的一切，全都投在了威尔伯（Wilbur）的买卖上；而威尔伯的买卖，在害了一场同威尔伯本人病期前后相应的病之后，恰在威尔伯断气之前先一步死了。照安伯森的说法，乔治·安伯森（George Amberson）和范妮两人都“被抹了个精光，精确得近乎奇迹”。他们“一个子儿不名，一个子儿不欠”，他接着解释自己的措辞。“就跟溺毙前的一瞬差不多：你既没沉到水面底下，也还没脱出水面。你只晓得一件事——自己还没有死。”
 
 他说得达观，因为他有打父亲那里得来的“前程”可以仰仗；范妮却既没有“前程”，也没有达观。不过，对威尔伯的遗产作法律清理时查明了一桩事实：他的人寿保险竟没有卷进那场沉船。伊莎贝尔征得儿子欣然同意，当即把这笔劫余转到了她小姑名下。这笔钱投放出去，一年能生九百美元出头的利，于是她尽可放心：自己既不会沦为乞丐，也不会沦为由人养活；用安伯森的话说——他也来出力帮着给范妮打气——她“毕竟还是位女继承人，轧钢厂和魔鬼都挡不住”。她笑不出来，他便继续他这份与人为善的逗乐。“你瞧瞧，九百美元一年是多可心的进项，范妮：一个单身汉要想同你归入同一等级，每年非得不多不少，恰好四万九千一百美元不可。这样一来你明白了吧，要凑足一年五万，你只需在你们那一等级里的哪位单身汉开始借他的行头示意——要你把他往哪儿想——的时候，稍稍给他一点鼓励，就成了！”
 
 她有气无力地望了他一眼，喃喃应了一句凄惶话——她说她“有针线活要做”——便离开了屋子；安伯森却对着妹妹苦笑着直摇头。“我常想，诙谐实在不是我的长项，”他叹了口气，“天老爷！她这‘振作’，振作得可不见多大效验！”
-
----
 
 ===Original===
 The collegian did not return to his home for the holidays. Instead, Isabel joined him, and they went South for the two weeks. She was proud of her stalwart, good-looking son at the hotel where they stayed, and it was meat and drink to her when she saw how people stared at him in the lobby and on the big verandas—indeed, her vanity in him was so dominant that she was unaware of their staring at her with more interest and an admiration friendlier than George evoked. Happy to have him to herself for this fortnight, she loved to walk with him, leaning upon his arm, to read with him, to watch the sea with him—perhaps most of all she liked to enter the big dining room with him.

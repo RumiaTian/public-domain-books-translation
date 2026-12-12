@@ -8,7 +8,7 @@ To
 
  F. D. H.
 
-## I / 一
+## I / 第一章
 
 ===Original===
 The deck was a shambles. Men lay dead and dying; there was split woodwork, a welter of broken mizzen and sagging sail, dust and grime, and the reek of powder. A ball screamed through the rigging overhead; another tore the sea into wild foam beneath the galleon’s stern. She seemed to stagger, to reel, to list heavily to port. From his quarterdeck Don Juan de Narvaez gave a sharp order; his lieutenant went running down the companion into the waist of the ship.
@@ -80,13 +80,13 @@ Don Juan peered to see more closely into the upturned face. “Come up and die, 
 He came up the first steps in a bound, and his sword took Don Juan’s in a strong parry that beat it aside for a moment. He brought his cloak swirling into swift play, and entangled Don Juan’s sword in it. He was up on the quarterdeck in a flash, even as Don Juan, livid, shook his sword free of the cloak. The two blades rang together, but Don Juan knew that he had met his master. He was forced back and back across the deck to the bulwarks, fighting grimly every inch of the way.
 
 ===Chinese===
-一个人仿佛从底下的人堆里凭空迸出来，抢到了舱梯跟前。他一只脚踏上头一级梯阶，立了片刻，仰脸望着唐·胡安：手里一柄带血的剑，左臂上绞着一件斗篷，一部尖峭的黑须向前撅着。一顶雕花摩里恩盔罩暗了他上半张脸，可唐·胡安看见一口白牙闪闪，当即蓄势待发，要一剑送这陌生人归天。「下去，畜生（perro）！」他嘶声喝道。
+一个人仿佛从底下的人堆里凭空迸出来，抢到了舱梯跟前。他一只脚踏上头一级梯阶，立了片刻，仰脸望着唐·胡安：手里一柄带血的剑，左臂上绞着一件斗篷，一部尖峭的黑须向前撅着。一顶雕花摩里恩盔罩暗了他上半张脸，可唐·胡安看见一口白牙闪闪，当即蓄势待发，要一剑送这陌生人归天。“下去，畜生（perro）！”他嘶声喝道。
 
-陌生人朗声一笑，用纯正的卡斯蒂利亚语回话：「不，先生，这狗偏要上来。」
+陌生人朗声一笑，用纯正的卡斯蒂利亚语回话：“不，先生，这狗偏要上来。”
 
-唐·胡安眯眼细觑那张仰起的脸。「上来送死吧，狗东西，」他轻声说，「因为我想，你正是我要寻的人。」
+唐·胡安眯眼细觑那张仰起的脸。“上来送死吧，狗东西，”他轻声说，“因为我想，你正是我要寻的人。”
 
-「全西班牙像是都在寻我，先生，」陌生人欢快地答道，「可谁能杀得了尼克·博瓦莱（Nick Beauvallet）？您来试试？」
+“全西班牙像是都在寻我，先生，”陌生人欢快地答道，“可谁能杀得了尼克·博瓦莱（Nick Beauvallet）？您来试试？”
 
 他一个箭步窜上头几级梯阶，剑锋迎上唐·胡安的剑，一记刚猛的格挡将它暂时荡开。他的斗篷旋风般卷进战局，缠住了唐·胡安的剑。电光石火间他已立上后甲板——恰在此时，铁青了脸的唐·胡安才把剑从斗篷里甩脱。两剑铿然相击，可唐·胡安心知遇上了克星。他被逼得步步后退，一路横过后甲板直抵舷墙，每一寸都咬牙死斗。
 
@@ -106,15 +106,15 @@ Beauvallet chuckled at that. “Grow a beard, child, and meet me when it’s gro
 ===Chinese===
 他的副官克鲁萨达（Cruzada）从艉楼甲板奔来。博瓦莱眼角瞥见，便即速战速决。他的重剑抡上半空，凌空呼啸着劈落，击碎唐·胡安肩上的肩甲。唐·胡安半昏半醒，颓然跪倒，长剑哐啷一声砸在甲板上。博瓦莱转过身，喘息着迎向克鲁萨达。
 
-但此刻后甲板上已尽是英国人，紧随着首领蜂拥而至；四面八方都响起西班牙人讨饶的呼声。博瓦莱一剑钳住克鲁萨达。「降了吧，先生，降了吧，」他说，「你们的主帅已做了我的俘虏。」
+但此刻后甲板上已尽是英国人，紧随着首领蜂拥而至；四面八方都响起西班牙人讨饶的呼声。博瓦莱一剑钳住克鲁萨达。“降了吧，先生，降了吧，”他说，“你们的主帅已做了我的俘虏。”
 
-「可我终究还能杀了你，海盗！」克鲁萨达喘道。
+“可我终究还能杀了你，海盗！”克鲁萨达喘道。
 
-「收收你的野心吧，孩子，」博瓦莱说，「道、拉塞特（Russet）、卡卢（Curlew），都过来！替我把这个愣小子拿下。轻些，弟兄们，轻些！」
+“收收你的野心吧，孩子，”博瓦莱说，“道、拉塞特（Russet）、卡卢（Curlew），都过来！替我把这个愣小子拿下。轻些，弟兄们，轻些！”
 
 克鲁萨达发觉身陷重围，狂怒地吼叫起来。几双粗手从背后钳住他，把他拖了回去；他望见博瓦莱拄剑而立，便破口大骂他是懦夫、是无胆匪类。
 
-博瓦莱听了失笑。「把胡子长齐了再来会我吧，孩子。丹杰菲尔德先生（Mr. Dangerfield）！」他的副官正在近旁。「派一班卫兵看住这位可敬的先生，」博瓦莱吩咐道，朝唐·胡安简短地一点头示意。他俯身拾起唐·胡安的剑，随即脚步轻捷，顺舱梯下到船腰去了。
+博瓦莱听了失笑。“把胡子长齐了再来会我吧，孩子。丹杰菲尔德先生（Mr. Dangerfield）！”他的副官正在近旁。“派一班卫兵看住这位可敬的先生，”博瓦莱吩咐道，朝唐·胡安简短地一点头示意。他俯身拾起唐·胡安的剑，随即脚步轻捷，顺舱梯下到船腰去了。
 
 ===Original===
 Don Juan recovered his senses to find himself unarmed, and El Beauvallet gone. He came staggering to his feet, an English hand at his elbow, and was aware of a fair boy confronting him. “You are my prisoner, señor,” said Richard Dangerfield, in halting Spanish. “The day is lost.”
@@ -124,9 +124,9 @@ The sweat was in Don Juan’s eyes; he brushed it away, and could see the truth 
 Over the quarterdeck towards the poop men were hurrying already in search of plunder. Some three or four stout fellows went clattering down the companion that led to the staterooms. They came upon a sight to astonish them. Backed against the wall, with hands laid along the panelling to either side of her stood a lady, a lady all cream and rose and ebony. Cream her skin, and rose her lips, ebony the lustrous hair confined under a net of gold. Her eyes were dark and large under languorous lids, the brows delicately marked, the nose short and proud, the full lips curved and ripe. She wore a gown of purple camlet, worked cunningly with a pattern of gold thread, with a kirtle of armazine to fall from the veriest hint of a farthingale. Behind her head reared up a high ruff of lace sewn with crystals. It framed a face piquant and lovely. The square of her bodice was cut low across her breast; a jewel lay upon the white skin, rising and falling with her quickened breath.
 
 ===Chinese===
-唐·胡安神志回复，发觉自己赤手空拳，埃尔·博瓦莱也不知去向。他摇摇晃晃地立起身，一只英国人的手扶住他的臂肘，眼前对上一位置身相向的俊秀少年。「你做了我的俘虏，先生，」理查德·丹杰菲尔德（Richard Dangerfield）用磕磕绊绊的西班牙语说，「今日败局已定。」
+唐·胡安神志回复，发觉自己赤手空拳，埃尔·博瓦莱也不知去向。他摇摇晃晃地立起身，一只英国人的手扶住他的臂肘，眼前对上一位置身相向的俊秀少年。“你做了我的俘虏，先生，”理查德·丹杰菲尔德（Richard Dangerfield）用磕磕绊绊的西班牙语说，“今日败局已定。”
 
-汗水浸了唐·胡安的眼睛；他抹去汗水，看清这话句句是实。整艘大帆船上，他的部下正在四处放下兵器。那阵扭曲他面容的狂怒与剧痛霎时从他脸上抹尽。他凭一股超凡的毅力找回了自己的静定（sosiego），站得笔直，神情木然，恰如其教养所应有的模样。他打了一躬。「我落在你们手里了，先生。」
+汗水浸了唐·胡安的眼睛；他抹去汗水，看清这话句句是实。整艘大帆船上，他的部下正在四处放下兵器。那阵扭曲他面容的狂怒与剧痛霎时从他脸上抹尽。他凭一股超凡的毅力找回了自己的静定（sosiego），站得笔直，神情木然，恰如其教养所应有的模样。他打了一躬。“我落在你们手里了，先生。”
 
 后甲板上往艉楼去的人已急着四下搜寻浮财。三四个粗壮汉子哐哐啷啷顺着通往特等舱的舱梯奔下去。他们撞见了一幅叫人瞠目的景象。一位贵妇背抵着墙立着，双手分按在身体两侧的护壁板上——这位贵妇通身上下是乳白、玫瑰与乌木三色。肌肤是乳白，唇是玫瑰，拢在金色发网下那头亮泽的头发是乌木。慵懒的眼睑下，她的眼睛又黑又大，眉黛纤秀，鼻梁短短的、傲傲的，饱满的双唇曲线熟透。她穿一袭紫色羽纱长裙，金线精绣出巧妙的纹样，衬一条坚绸衬裙，自那一痕将露未露的裙撑（farthingale）上垂落。脑后高竖着一圈缀水晶的蕾丝拉夫领（ruff），框住一张俏丽可爱的脸。胸衣的方形领口低低开过胸脯；一颗宝石贴在雪白的肌肤上，随她急促的呼吸微微起伏。
 
@@ -134,7 +134,7 @@ Over the quarterdeck towards the poop men were hurrying already in search of plu
 A man rose from a high-backed chair by the table, a man of middle age, enfeebled by the West Indian climate. Latent fever had him in its grip; it might be seen in his overbright eyes, and in the intermittent ague that shook him. He wore a long furred gown, and a close cap, and he leaned heavily upon a stick. There was a priest of the Franciscan order beside him, cowled darkly, but the holy man paid no heed to anything but his beads, over which he muttered ceaselessly. The other man went with an infirm step to stand before his daughter, shielding her from curious eyes. “I demand to be taken before your commander!” he said in the Spanish tongue. “I am Don Manuel de Rada y Sylva, late Governor of the island of Santiago.”
 
 ===Chinese===
-一名男子从桌边的高背椅里起身——是个中年人，被西印度群岛的气候淘空了身子。潜伏的热病攫着他：从他亮得过分的眼睛里，从一阵阵摇撼他的寒战里，都看得出来。他穿一件毛皮长袍，戴一顶贴合的便帽，沉沉地拄着一根手杖。他身边立着一名方济各会修士，兜帽黑沉沉地罩着，可这位神父除了念珠之外什么也不理睬，对着珠子念念不休。那男子迈着虚浮的步子走去立在女儿身前，替她挡开好奇的目光。「我要求被带去见你们的指挥官！」他用西班牙语说，「我是唐·曼努埃尔·德·拉达-席尔瓦，圣地亚哥岛前任总督。」
+一名男子从桌边的高背椅里起身——是个中年人，被西印度群岛的气候淘空了身子。潜伏的热病攫着他：从他亮得过分的眼睛里，从一阵阵摇撼他的寒战里，都看得出来。他穿一件毛皮长袍，戴一顶贴合的便帽，沉沉地拄着一根手杖。他身边立着一名方济各会修士，兜帽黑沉沉地罩着，可这位神父除了念珠之外什么也不理睬，对着珠子念念不休。那男子迈着虚浮的步子走去立在女儿身前，替她挡开好奇的目光。“我要求被带去见你们的指挥官！”他用西班牙语说，“我是唐·曼努埃尔·德·拉达-席尔瓦，圣地亚哥岛前任总督。”
 
 ===Original===
 The foremost of the invaders stood in an amazed stare, but recovered before those behind him might push forward. “A wench!” he cried on a coarse laugh. “A rare wench, as I live!”
@@ -154,21 +154,21 @@ They caught at the last word, and it sobered them a little. “Ay, hail ’em be
 The lady was forced, resisting to the door. She did not know what they were going to do with her, and struggled wildly, throwing herself back against their pulling hands. It did not serve. “The curst wench!” growled Hick, still smarting from the blow she had dealt him. He snatched her up into his arms and bore her up the companion to the poop-deck.
 
 ===Chinese===
-打头的闯入者呆呆瞪着，但还没等身后的人挤上前来便回了神。「一个娘们儿！」他就着一声粗鄙的大笑嚷道，「好个稀罕的俏娘们儿，一点不假！」
+打头的闯入者呆呆瞪着，但还没等身后的人挤上前来便回了神。“一个娘们儿！”他就着一声粗鄙的大笑嚷道，“好个稀罕的俏娘们儿，一点不假！”
 
 他的伙伴们一拥而上，要亲眼看看这桩奇迹。贵妇眼里迸着火星，而火星背后，是恐惧。
 
-这些话英国水手能听懂几分，很成疑问。两个人抢进特等舱，把唐·曼努埃尔推在一边。「别挡道，老胡子！」威廉·希克（William Hick）好心忠告他，一只脏手托上贵妇的下巴。「好俊的小雏儿！亲我一个，心肝！」
+这些话英国水手能听懂几分，很成疑问。两个人抢进特等舱，把唐·曼努埃尔推在一边。“别挡道，老胡子！”威廉·希克（William Hick）好心忠告他，一只脏手托上贵妇的下巴。“好俊的小雏儿！亲我一个，心肝！”
 
-迎来的却是一记脆响的耳光。威廉·希克捂着腮帮子倒退一步。「嗬，好个泼辣货！」
+迎来的却是一记脆响的耳光。威廉·希克捂着腮帮子倒退一步。“嗬，好个泼辣货！”
 
-约翰·道（John Daw）一把搂住贵妇纤细的腰身，把她一条胳膊别在她身侧。另一只挥打的手也被那只巨掌攥得动弹不得。「轻着点儿，小乖乖，轻着点儿！」他呵呵一笑，结结实实亲了她一大口。「弟兄们，就得这么摆弄！」
+约翰·道（John Daw）一把搂住贵妇纤细的腰身，把她一条胳膊别在她身侧。另一只挥打的手也被那只巨掌攥得动弹不得。“轻着点儿，小乖乖，轻着点儿！”他呵呵一笑，结结实实亲了她一大口。“弟兄们，就得这么摆弄！”
 
-唐·曼努埃尔被两个人架在中间，高声疾呼。「放开她，恶棍！你们的指挥官！我要求见你们的指挥官！」
+唐·曼努埃尔被两个人架在中间，高声疾呼。“放开她，恶棍！你们的指挥官！我要求见你们的指挥官！”
 
-他们听住了最后那个词，多少清醒了些。「对，先押到将军跟前发落，稳妥。」约翰·道把正在捻弄姑娘颈间宝石的希克一把推开。「放手！你想叫疯子尼克（Mad Nick）追着你不放？来吧，丫头，上甲板去！」
+他们听住了最后那个词，多少清醒了些。“对，先押到将军跟前发落，稳妥。”约翰·道把正在捻弄姑娘颈间宝石的希克一把推开。“放手！你想叫疯子尼克（Mad Nick）追着你不放？来吧，丫头，上甲板去！”
 
-贵妇一路抗拒着被强推到门边。她不知道他们要把她怎样，拼死挣扎，一次次向后坠，坠着那些拉拽她的手。全不济事。「该死的丫头！」希克咆哮着，脸颊上她赏的那一记还火辣辣地疼。他一把将她抱起，夹在臂弯里，顺着舱梯一路抱上艉楼甲板。
+贵妇一路抗拒着被强推到门边。她不知道他们要把她怎样，拼死挣扎，一次次向后坠，坠着那些拉拽她的手。全不济事。“该死的丫头！”希克咆哮着，脸颊上她赏的那一记还火辣辣地疼。他一把将她抱起，夹在臂弯里，顺着舱梯一路抱上艉楼甲板。
 
 ===Original===
 There were others gathered there, others who greeted the appearance of this frightened, wrathful lady with amazement and some ribaldry. She was set on her feet, and straightway fell upon Hick like a young wildcat. She ignored a warning cry from her father, brought under ward on to the deck, and hit out at Hick, stamped with her heel on a large foot, scratched at a bearded face. She was seized and held fast, each wrist in custody of a grinning sailor. One of them chucked her under the chin, and laughed hugely to see her throw up her head. “Little turtledove, pretty lovebird!” said John Daw, essaying satire.
@@ -180,11 +180,11 @@ Then, all at once, a ringing voice spoke authoritatively from beyond the group t
 Two men went staggering aside, spun apart by an iron hand on the shoulder of each. The lady looked fearfully into the face of El Beauvallet.
 
 ===Chinese===
-那里还聚着旁的人；这些人眼看这位又惊又怒的贵妇现身，又是称奇，又夹了些轻薄口角。她两脚一沾地，立时像只小野猫般扑向希克。她父亲也被押上了甲板，一声警告喊出来，她全不理会，只顾朝希克抡拳，用鞋跟跺一只大脚，抓挠一张胡子拉碴的脸。她被捉住按牢，两只手腕各被一个咧嘴嬉笑的水手攥在手里。有人来托她的下巴，见她猛地昂起头，纵声大笑。「小斑鸠儿，俏鸳鸯！」约翰·道说道，算是挖苦。
+那里还聚着旁的人；这些人眼看这位又惊又怒的贵妇现身，又是称奇，又夹了些轻薄口角。她两脚一沾地，立时像只小野猫般扑向希克。她父亲也被押上了甲板，一声警告喊出来，她全不理会，只顾朝希克抡拳，用鞋跟跺一只大脚，抓挠一张胡子拉碴的脸。她被捉住按牢，两只手腕各被一个咧嘴嬉笑的水手攥在手里。有人来托她的下巴，见她猛地昂起头，纵声大笑。“小斑鸠儿，俏鸳鸯！”约翰·道说道，算是挖苦。
 
 她四下里挤满了人，惊奇着，调笑着，大饱眼福。有人咂嘴；有人心照不宣地递眼色，说着荤话。贵妇瑟缩了。
 
-就在这时，围着她的人圈外，陡然响起一个发号施令的清朗嗓音。「天杀的！这是怎么回事？都让开！」
+就在这时，围着她的人圈外，陡然响起一个发号施令的清朗嗓音。“天杀的！这是怎么回事？都让开！”
 
 两条汉子踉跄着分向两旁，各被一只铁手扣住肩膀拨转开去。贵妇惊惶地望进埃尔·博瓦莱的脸。
 
@@ -204,11 +204,11 @@ The lady was forced to admit him to be a personable fellow, and she found his sm
 
 此刻他急切的脚步一收，眼底的笑意也随之凝住。他站着直望过去；一条灵活的眉毛诙谐地扬起；尼古拉斯·博瓦莱爵士一脸的难以置信，对着这意想不到的景象直眨眼睛。
 
-他迅捷的目光随即扫向贵妇的擒拿者们，眼里凝住的那点笑意登时褪了个干净。他出手极快，快得叫还傻乎乎攥着贵妇一只手腕的希克措手不及。一记攥紧的拳头疾射而出，端端正正落在希克老弟的下巴尖上。希克老弟四仰八叉摊倒在甲板上。「贱坯！呆鸟！」博瓦莱声色俱厉，转身便要照样照拂约翰·道。
+他迅捷的目光随即扫向贵妇的擒拿者们，眼里凝住的那点笑意登时褪了个干净。他出手极快，快得叫还傻乎乎攥着贵妇一只手腕的希克措手不及。一记攥紧的拳头疾射而出，端端正正落在希克老弟的下巴尖上。希克老弟四仰八叉摊倒在甲板上。“贱坯！呆鸟！”博瓦莱声色俱厉，转身便要照样照拂约翰·道。
 
-可道老弟早已慌忙撒开攥着的手腕，能溜多快溜多快。他屁股上挨了精准的一脚，溜得愈发快了。博瓦莱转向贵妇。「千万个恕罪，小姐！」他说，仿佛这不是什么大不了的事。
+可道老弟早已慌忙撒开攥着的手腕，能溜多快溜多快。他屁股上挨了精准的一脚，溜得愈发快了。博瓦莱转向贵妇。“千万个恕罪，小姐！”他说，仿佛这不是什么大不了的事。
 
-贵妇不由得承认他是个仪表堂堂的男子，还发觉他的笑容叫人无法抗拒。她硬生生咽下了回敬的笑意：对英国劫掠者，可不能报以友好的微笑。「放开我的父亲，先生！」她下令道，好不倨傲。
+贵妇不由得承认他是个仪表堂堂的男子，还发觉他的笑容叫人无法抗拒。她硬生生咽下了回敬的笑意：对英国劫掠者，可不能报以友好的微笑。“放开我的父亲，先生！”她下令道，好不倨傲。
 
 ===Original===
 The tone seemed to amuse Beauvallet; his shoulders shook appreciatively. He looked round for sign of my lady’s parent, and saw him standing between guards who straightway let him go, and stepped back in something of a hurry.
@@ -224,13 +224,13 @@ Beauvallet turned to her, the eyebrow was raised again, and the eyes themselves 
 ===Chinese===
 这口吻似乎把博瓦莱逗乐了；他的肩膀都笑得颤了颤。他四下张望，寻这位小姐的尊亲，见他立在卫兵之间——卫兵们当即放手，还颇慌张地退开了几步。
 
-唐·曼努埃尔浑身乱颤，面如死灰。他上气不接下气地说：「我要求即刻见到指挥官！」
+唐·曼努埃尔浑身乱颤，面如死灰。他上气不接下气地说：“我要求即刻见到指挥官！”
 
-「千万再加千万个恕罪！」博瓦莱应道，「指挥官在此——尼古拉斯·博瓦莱，听候差遣！」
+“千万再加千万个恕罪！”博瓦莱应道，“指挥官在此——尼古拉斯·博瓦莱，听候差遣！”
 
-贵妇闻言惊呼。「我就知道！你就是埃尔·博瓦莱！」
+贵妇闻言惊呼。“我就知道！你就是埃尔·博瓦莱！”
 
-博瓦莱转向她，眉毛又扬起来，眼睛里闪着光。「正是在下，小姐。整个人拜倒在您的脚边。」
+博瓦莱转向她，眉毛又扬起来，眼睛里闪着光。“正是在下，小姐。整个人拜倒在您的脚边。”
 
 ===Original===
 “I,” said Don Manuel stiffly, “am Don Manuel de Rada y Sylva. You address my daughter, Doña Dominica. I demand to know the meaning of this outrage.”
@@ -246,17 +246,17 @@ Don Manuel flushed, and pointed a shaking finger to the shambles forward. “You
 “Under guard, señora, until he goes aboard his own long boat.”
 
 ===Chinese===
-「我，」唐·曼努埃尔板着面孔说，「是唐·曼努埃尔·德·拉达-席尔瓦。你对我女儿多米尼卡说话。我要求知道，这场暴行究竟是什么意思。」
+“我，”唐·曼努埃尔板着面孔说，“是唐·曼努埃尔·德·拉达-席尔瓦。你对我女儿多米尼卡说话。我要求知道，这场暴行究竟是什么意思。”
 
-「暴行？」博瓦莱说，当真心困惑了，「什么暴行，先生？」
+“暴行？”博瓦莱说，当真心困惑了，“什么暴行，先生？”
 
-唐·曼努埃尔涨红了脸，颤抖的手指向船头方向那片屠场。「这还要问吗，先生？」
+唐·曼努埃尔涨红了脸，颤抖的手指向船头方向那片屠场。“这还要问吗，先生？”
 
-「那场仗啊！哎呀，说句实话，高贵的先生，我还当是这条船先朝我开的火，」博瓦莱和颜悦色地说，「而我这人，从来不肯拒绝一场挑战。」
+“那场仗啊！哎呀，说句实话，高贵的先生，我还当是这条船先朝我开的火，”博瓦莱和颜悦色地说，“而我这人，从来不肯拒绝一场挑战。”
 
-「唐·胡安·德·纳尔瓦埃斯在哪里？」多米尼卡质问。
+“唐·胡安·德·纳尔瓦埃斯在哪里？”多米尼卡质问。
 
-「在卫兵看管之下，小姐，等会儿他就要登上他自己的小艇。」
+“在卫兵看管之下，小姐，等会儿他就要登上他自己的小艇。”
 
 ===Original===
 “You beat him! You, with that little ship!”
@@ -276,21 +276,21 @@ Sir Nicholas looked rueful, ran a hand through his crisp hair. “You have me th
 “Alack then, that virtue has not been better rewarded,” said Sir Nicholas lightly. “And what am I to do with you?” He bit his finger, pondering the question. “There is of course the long boat. She puts off as soon as may be for the island of Dominica. It lies some three miles to the north of us. Do you choose to go aboard her?”
 
 ===Chinese===
-「你打败了他！就凭你，凭那么一条小船！」
+“你打败了他！就凭你，凭那么一条小船！”
 
-博瓦莱闻言放声大笑。「就凭我，凭那么一条小船，」他躬身一礼。
+博瓦莱闻言放声大笑。“就凭我，凭那么一条小船，”他躬身一礼。
 
-「那我们怎么办？」唐·曼努埃尔插进来。
+“那我们怎么办？”唐·曼努埃尔插进来。
 
-尼古拉斯·博瓦莱爵士面有难色，一只手插进一头硬鬈的头发里拢了拢。「这一问可难住我了，先生，」他供认道，「你们究竟是撞了什么邪，才上了这条船？」
+尼古拉斯·博瓦莱爵士面有难色，一只手插进一头硬鬈的头发里拢了拢。“这一问可难住我了，先生，”他供认道，“你们究竟是撞了什么邪，才上了这条船？”
 
-「依我看，这跟您毫不相干，先生。您实在定要知道——我正从圣地亚哥返回西班牙。」
+“依我看，这跟您毫不相干，先生。您实在定要知道——我正从圣地亚哥返回西班牙。”
 
-「唉，偏偏赶上倒霉，」博瓦莱同情地说，「你们那位榆木脑袋的指挥官中了什么邪，竟朝我开起火来？」
+“唉，偏偏赶上倒霉，”博瓦莱同情地说，“你们那位榆木脑袋的指挥官中了什么邪，竟朝我开起火来？”
 
-「唐·胡安尽了本分，先生，」唐·曼努埃尔傲然道。
+“唐·胡安尽了本分，先生，”唐·曼努埃尔傲然道。
 
-「唉，可惜美德没有得到更好的报偿，」尼古拉斯·博瓦莱爵士轻飘飘地说，「那么，叫我拿二位怎么办呢？」他咬着指头，把这问题掂量了一番。「当然喽，还有那条小艇。它一待收拾停当便开往多米尼加岛。那岛就在我们北面大约三英里处。二位愿意上那条船去么？」
+“唉，可惜美德没有得到更好的报偿，”尼古拉斯·博瓦莱爵士轻飘飘地说，“那么，叫我拿二位怎么办呢？”他咬着指头，把这问题掂量了一番。“当然喽，还有那条小艇。它一待收拾停当便开往多米尼加岛。那岛就在我们北面大约三英里处。二位愿意上那条船去么？”
 
 ===Original===
 Doña Dominica took a quick step forward. Since her fears were lulled her temper rose. This careless manner was not to be borne. She broke into impassioned speech, shooting her words at Beauvallet. “Is that all you can say? Sea-robber! Hateful pirate! Is it nothing to you that we must put back to the Indies and wait perhaps months for another ship? Oh nothing, nothing! You see where my father stands, a sick man, and you care nothing that you expose him to such rough usage. Base, wicked robber! What do you care! Nothing! I could spit on you for a vile English freebooter!” She ended on a sob of rage, and stamped her foot at him.
@@ -306,17 +306,17 @@ It was not to be borne. The lady’s eyes fell, and encountered the hilt of a da
 Sir Nicholas looked quickly down, saw what she would be at, and laughed. “Brave lass!” He let her go, let her draw out his dagger, and flung wide his arms. “Come then! Have at me!”
 
 ===Chinese===
-多米尼卡抢上一步。恐惧一经宽解，火气便升腾起来。这副漫不经心的做派实在忍无可忍。她破口而出，慷慨激昂，字字如箭，射向博瓦莱。「你就只说得出这个？海寇！可恨的海盗！我们只得折回西印度群岛，兴许要苦等好几个月才有下一条船——这对你就一文不值么？哦，不值，不值！你看看我父亲站都站不稳的样子，一个病人，你却毫不在意叫他受这般作践。下作、狠毒的强盗！你有什么在乎！什么都没有！你这卑劣的英国劫掠者，我恨不得啐你一口！」她收在一声狂怒的呜咽里，顿着脚对他发作。
+多米尼卡抢上一步。恐惧一经宽解，火气便升腾起来。这副漫不经心的做派实在忍无可忍。她破口而出，慷慨激昂，字字如箭，射向博瓦莱。“你就只说得出这个？海寇！可恨的海盗！我们只得折回西印度群岛，兴许要苦等好几个月才有下一条船——这对你就一文不值么？哦，不值，不值！你看看我父亲站都站不稳的样子，一个病人，你却毫不在意叫他受这般作践。下作、狠毒的强盗！你有什么在乎！什么都没有！你这卑劣的英国劫掠者，我恨不得啐你一口！”她收在一声狂怒的呜咽里，顿着脚对他发作。
 
-「乖乖！」博瓦莱说着，俯首端详那张怒极生辉的绝色脸庞。一丝既觉有趣又含叹赏的笑意悄悄爬上他的眼睛。这一来，多米尼卡把仅存的一点好脾气也丢尽了。有什么法子？她本是个一团火般烈性的少女。她挥手便打，他却抓住她的手攥住，把她拉近了些，含笑的双眼俯视她的脸。「我告罪，小姐。我们必补偿一切。」他转过头去，扬声一喝，唤他的副官。
+“乖乖！”博瓦莱说着，俯首端详那张怒极生辉的绝色脸庞。一丝既觉有趣又含叹赏的笑意悄悄爬上他的眼睛。这一来，多米尼卡把仅存的一点好脾气也丢尽了。有什么法子？她本是个一团火般烈性的少女。她挥手便打，他却抓住她的手攥住，把她拉近了些，含笑的双眼俯视她的脸。“我告罪，小姐。我们必补偿一切。”他转过头去，扬声一喝，唤他的副官。
 
-「放开我！」多米尼卡说着，使劲要把手抽回。「放开我！」
+“放开我！”多米尼卡说着，使劲要把手抽回。“放开我！”
 
-「哎呀，我一放，你就要挠我的脸了，」博瓦莱逗她说。
+“哎呀，我一放，你就要挠我的脸了，”博瓦莱逗她说。
 
 这实在忍无可忍。贵妇的目光往下一落，撞上博瓦莱腰带上匕首的柄。她重新抬眼，挑衅地盯住他的目光，一只手却悄悄摸向那柄匕首。
 
-尼古拉斯·博瓦莱爵士飞快往下一瞟，看破了她要做什么，放声大笑。「勇敢的姑娘！」他放开她，任她抽出他的匕首，自己却张开双臂。「来吧！朝我来！」
+尼古拉斯·博瓦莱爵士飞快往下一瞟，看破了她要做什么，放声大笑。“勇敢的姑娘！”他放开她，任她抽出他的匕首，自己却张开双臂。“来吧！朝我来！”
 
 ===Original===
 She stepped back, uncertain and bewildered, wondering what manner of man was this who could mock at death itself. “If you touch me I will kill you,” she said through her teeth.
@@ -332,17 +332,17 @@ Beauvallet turned away from the lady. It seemed he gave no second thought to the
 “Sir, you called me?”
 
 ===Chinese===
-她退了一步，又疑又乱，心想这到底是怎样一个人，竟连死神也敢嘲弄。「你敢碰我，我就杀了你。」她从齿缝里说。
+她退了一步，又疑又乱，心想这到底是怎样一个人，竟连死神也敢嘲弄。“你敢碰我，我就杀了你。”她从齿缝里说。
 
 他却仍含着笑进逼，激她动手。她步步倒退，直到舷墙拦住了她的退路。
 
-「这就刺呀！」博瓦莱怂恿道，「我敢起誓，你有这份胆量！」
+“这就刺呀！”博瓦莱怂恿道，“我敢起誓，你有这份胆量！”
 
-「我的女儿！」唐·曼努埃尔大惊失色。「把刀还回去！我命令你！先生，劳驾站开些。」
+“我的女儿！”唐·曼努埃尔大惊失色。“把刀还回去！我命令你！先生，劳驾站开些。”
 
 博瓦莱从贵妇身上转过脸去。对她手中那件凶器，他似乎连第二个念头都不曾有。他双手随意掖在腰带里，站着等丹杰菲尔德走近。
 
-「先生，您叫我来？」
+“先生，您叫我来？”
 
 ===Original===
 Beauvallet indicated Don Manuel and his daughter with a comprehensive sweep of his hand. “Convey Don Manuel de Rada y Sylva and his daughter aboard the *Venture*,” he said, in Spanish.
@@ -358,17 +358,17 @@ Don Manuel started; Dominica gave a gasp. “Is it a jest, señor?” Don Manuel
 The lady broke out again. “You mock us! You shall not take us aboard your ship. We will not go!”
 
 ===Chinese===
-博瓦莱的手掌潇洒地一挥，将唐·曼努埃尔父女一并顾到。「请送唐·曼努埃尔·德·拉达-席尔瓦父女登上冒险号，」他用西班牙语说。
+博瓦莱的手掌潇洒地一挥，将唐·曼努埃尔父女一并顾到。“请送唐·曼努埃尔·德·拉达-席尔瓦父女登上冒险号，”他用西班牙语说。
 
-唐·曼努埃尔一震；多米尼卡倒抽一口气。「这是玩笑么，先生？」唐·曼努埃尔诘问。
+唐·曼努埃尔一震；多米尼卡倒抽一口气。“这是玩笑么，先生？”唐·曼努埃尔诘问。
 
-「我以上帝之名，何必玩笑？」
+“我以上帝之名，何必玩笑？”
 
-「你要拿我们当俘虏？」
+“你要拿我们当俘虏？”
 
-「不，我是请二位做我的宾客，先生。我说过要补偿一切。」
+“不，我是请二位做我的宾客，先生。我说过要补偿一切。”
 
-贵妇再度发作。「你是在戏弄我们！你休想把我们弄上你的船。我们不去！」
+贵妇再度发作。“你是在戏弄我们！你休想把我们弄上你的船。我们不去！”
 
 ===Original===
 Beauvallet set his hands on his hips. The mobile eyebrow went up again. “How now? First you will and then you will not. You tell me I am a dog to hinder your return to Spain, and curse me roundly for a rogue. Well, I have said I will amend the fault: I will convey you to Spain with all speed. What ails you then?”
@@ -384,17 +384,17 @@ She flung up her hands, and the dagger flashed in the sunlight. “Oh, now I kno
 “You have it wrong,” Beauvallet said, jesting. “Mad Nicholas is the name they call me. I make you free of it, señora.”
 
 ===Chinese===
-博瓦莱双手叉上腰际。那条灵活的眉毛又扬了起来。「这是怎么说？先是肯，继而不肯。你们骂我是条碍着你们回西班牙的狗，又恶狠狠咒我是恶棍。好么，我说过要补救这个错处：我要全速送你们回西班牙。这又碍着你们什么了？」
+博瓦莱双手叉上腰际。那条灵活的眉毛又扬了起来。“这是怎么说？先是肯，继而不肯。你们骂我是条碍着你们回西班牙的狗，又恶狠狠咒我是恶棍。好么，我说过要补救这个错处：我要全速送你们回西班牙。这又碍着你们什么了？”
 
-「送我们回西班牙？」唐·曼努埃尔全然不解。
+“送我们回西班牙？”唐·曼努埃尔全然不解。
 
-「你办不到！」多米尼卡喊道，满心狐疑，「你不敢！」
+“你办不到！”多米尼卡喊道，满心狐疑，“你不敢！”
 
-「不敢？上帝之子在上，我可是尼克·博瓦莱！」尼古拉斯·博瓦莱爵士说，好不诧异。「一年前我不就敢驶进维哥（Vigo），把那里杀了个精光？还有什么拦得住我？」
+“不敢？上帝之子在上，我可是尼克·博瓦莱！”尼古拉斯·博瓦莱爵士说，好不诧异。“一年前我不就敢驶进维哥（Vigo），把那里杀了个精光？还有什么拦得住我？”
 
-她双手猛地一扬，匕首在日光里闪了闪。「哦，如今我知道了，给你起疯子博瓦莱这名字的人，起得再贴切不过！」
+她双手猛地一扬，匕首在日光里闪了闪。“哦，如今我知道了，给你起疯子博瓦莱这名字的人，起得再贴切不过！”
 
-「你记岔了，」博瓦莱打趣道，「人家叫我的是疯子尼古拉斯。这名号也奉送给你，小姐。」
+“你记岔了，”博瓦莱打趣道，“人家叫我的是疯子尼古拉斯。这名号也奉送给你，小姐。”
 
 ===Original===
 Don Manuel interposed. “Señor, I do not understand you. I cannot believe you speak in good faith.”
@@ -408,15 +408,15 @@ Across the deck came Don Juan de Narvaez, stately even in defeat. He bowed low t
 “Get you aboard, Señor Punctilio,” said Sir Nicholas. “Don Manuel sails with me.”
 
 ===Chinese===
-唐·曼努埃尔插身进来。「先生，我不明白你的意思。我没法相信你说的是真心话。」
+唐·曼努埃尔插身进来。“先生，我不明白你的意思。我没法相信你说的是真心话。”
 
-「世上再真不过的真心话，先生。英国人的话，够不够分量？」
+“世上再真不过的真心话，先生。英国人的话，够不够分量？”
 
-唐·曼努埃尔不知如何对答。倒是他女儿接口说了声「不信」，说得火气十足。她换来的，不过一道飞快的注视和一声轻笑。
+唐·曼努埃尔不知如何对答。倒是他女儿接口说了声“不信”，说得火气十足。她换来的，不过一道飞快的注视和一声轻笑。
 
-唐·胡安·德·纳尔瓦埃斯穿过甲板走来，虽败犹见威仪。他向唐·曼努埃尔深深一躬，向多米尼卡躬得更深，对博瓦莱则全不理会。「先生，小艇候着了。请容我护送您。」
+唐·胡安·德·纳尔瓦埃斯穿过甲板走来，虽败犹见威仪。他向唐·曼努埃尔深深一躬，向多米尼卡躬得更深，对博瓦莱则全不理会。“先生，小艇候着了。请容我护送您。”
 
-「上你的艇去吧，拘礼先生，」尼古拉斯·博瓦莱爵士说，「唐·曼努埃尔随我同船。」
+“上你的艇去吧，拘礼先生，”尼古拉斯·博瓦莱爵士说，“唐·曼努埃尔随我同船。”
 
 ===Original===
 “No!” said Dominica. But it is very certain that she meant yes.
@@ -432,17 +432,17 @@ A long finger beckoned to Don Juan’s guard. “Escort Don Juan to the long boa
 Dominica braved him, to see what might come of it. “I will not go!” She clenched the dagger. “Constrain me at your peril!”
 
 ===Chinese===
-「不！」多米尼卡说。但可以十成十地断定，她心里想的是「好」。
+“不！”多米尼卡说。但可以十成十地断定，她心里想的是“好”。
 
-「我没有兴致同你玩笑，先生，」唐·胡安冷冷地说，「唐·曼努埃尔·德·拉达自然与我同船。」
+“我没有兴致同你玩笑，先生，”唐·胡安冷冷地说，“唐·曼努埃尔·德·拉达自然与我同船。”
 
-一根修长的手指朝看守唐·胡安的卫兵一招。「送唐·胡安上小艇，」尼古拉斯·博瓦莱爵士说。
+一根修长的手指朝看守唐·胡安的卫兵一招。“送唐·胡安上小艇，”尼古拉斯·博瓦莱爵士说。
 
-「唐·曼努埃尔父女不走，我也不离开此地，」纳尔瓦埃斯说罢，摆出一副架势。
+“唐·曼努埃尔父女不走，我也不离开此地，”纳尔瓦埃斯说罢，摆出一副架势。
 
-「带走，」尼古拉斯·博瓦莱爵士说，意兴阑珊。「先生，愿主佑你一路。」纳尔瓦埃斯一路抗议着被带下去了。「小姐，请登冒险号。迪肯（Diccon），叫人即刻把他们的箱笼行装搬过来。」
+“带走，”尼古拉斯·博瓦莱爵士说，意兴阑珊。“先生，愿主佑你一路。”纳尔瓦埃斯一路抗议着被带下去了。“小姐，请登冒险号。迪肯（Diccon），叫人即刻把他们的箱笼行装搬过来。”
 
-多米尼卡索性豁出去顶撞他，倒要看看能闹出个什么下场。「我不去！」她攥紧了匕首。「你敢动强，后果自负！」
+多米尼卡索性豁出去顶撞他，倒要看看能闹出个什么下场。“我不去！”她攥紧了匕首。“你敢动强，后果自负！”
 
 ===Original===
 “A challenge?” inquired Beauvallet. “Oh, rash! I told you that I never refused a challenge.” He bore down upon her, and dodged, laughing, the dagger’s point. He caught her wrist, and had his other arm firmly clipped about her waist. “Cry peace, sweetheart,” he said, and took the dagger from her, and restored it to its sheath. “Come!” he said, tossed her up in his arms, and strode off with her to the quarterdeck.
@@ -456,13 +456,13 @@ He chuckled. It was annoying. To the bulwarks he went, and she wondered how he w
 She was set on her feet, ruffled and speechless, and saw her father being helped carefully down the side of the tall galleon. Don Manuel appeared to be both bewildered and amused.
 
 ===Chinese===
-「下战书么？」博瓦莱问道。「哎呀，鲁莽！我说过，我从不拒绝挑战。」他朝她压过去，笑着闪避匕首的锋尖。他攥住她的手腕，另一条手臂牢牢环上她的腰。「喊停吧，甜心，」他说着，从她手里拿走匕首，插回鞘中。「走吧！」他一声轻唤，把她往臂弯里一掂，抱起她大步走向后甲板。
+“下战书么？”博瓦莱问道。“哎呀，鲁莽！我说过，我从不拒绝挑战。”他朝她压过去，笑着闪避匕首的锋尖。他攥住她的手腕，另一条手臂牢牢环上她的腰。“喊停吧，甜心，”他说着，从她手里拿走匕首，插回鞘中。“走吧！”他一声轻唤，把她往臂弯里一掂，抱起她大步走向后甲板。
 
 多米尼卡按捺住没有反抗。没用的，她知道，徒然折损她的尊严。她听任自己被抱走，而且颇中意这一套做派。在西班牙，可没有人使这样爽利的手段。托着她的那条手臂强劲有力，而这人那股子漫不经心，偏又勾人兴味。一个古怪的疯子，带着一种异样的直截了当。倒想多识得他几分。
 
-她被抱着顺舱梯下到船腰，人们正在那里忙着搬弄财货——中国丝绸、亚麻布匹、金锭、银条，还有各岛香料。「强盗。」多米尼卡轻声说。
+她被抱着顺舱梯下到船腰，人们正在那里忙着搬弄财货——中国丝绸、亚麻布匹、金锭、银条，还有各岛香料。“强盗。”多米尼卡轻声说。
 
-他呵呵一笑。真叫人气结。他走到舷墙边，她暗暗纳罕他这下可怎么施展。可他办得再轻巧不过——一手搭上护桅索，纵身一跃便攀了上去。他悬立了片刻，稳稳当当。「欢迎登冒险号，甜心！」他大言不惭地说，随即把她妥妥帖帖拢在臂弯里，攀缘而下，落到底下他自己的艉楼甲板。
+他呵呵一笑。真叫人气结。他走到舷墙边，她暗暗纳罕他这下可怎么施展。可他办得再轻巧不过——一手搭上护桅索，纵身一跃便攀了上去。他悬立了片刻，稳稳当当。“欢迎登冒险号，甜心！”他大言不惭地说，随即把她妥妥帖帖拢在臂弯里，攀缘而下，落到底下他自己的艉楼甲板。
 
 她被放下地来，心绪翻腾，一句话也说不出，眼见父亲正被人小心扶着，从那高大帆船的船侧下来。唐·曼努埃尔瞧着又是茫然，又觉好笑。
 
@@ -474,13 +474,13 @@ She was set on her feet, ruffled and speechless, and saw her father being helped
 Don Manuel smiled a little wryly. “I think the man is either mad﻿—or else﻿—an odd, whimsical fellow, my daughter,” he remarked. “We shall doubtless learn which in time.”
 
 ===Chinese===
-「把他们安顿好，迪肯，」博瓦莱吩咐那俊秀少年，便循原路回去了。
+“把他们安顿好，迪肯，”博瓦莱吩咐那俊秀少年，便循原路回去了。
 
-「小姐，可否请您下舱去？」丹杰菲尔德腼腆地说，向他们父女各鞠一躬。「二位的箱笼随后便到。」
+“小姐，可否请您下舱去？”丹杰菲尔德腼腆地说，向他们父女各鞠一躬。“二位的箱笼随后便到。”
 
-唐·曼努埃尔略带无奈地笑了笑。「我看这个人，不是疯了——便是——是个古怪的、任着性子的家伙，我的女儿，」他说，「到底是哪一种，我们迟早总会明白的。」
+唐·曼努埃尔略带无奈地笑了笑。“我看这个人，不是疯了——便是——是个古怪的、任着性子的家伙，我的女儿，”他说，“到底是哪一种，我们迟早总会明白的。”
 
-## II / 二
+## II / 第二章
 
 ===Original===
 Doña Dominica was escorted below decks, and led to a fair cabin which she guessed to be the home of Master Dangerfield, hurriedly evicted. She was left there alone, while Master Dangerfield took her father on to yet another cabin. She took stock of her surroundings, and was pleased to approve. There were mellow walls, oak-panelled, a cushioned seat under the porthole, a table with carved legs, a joint-stool, a fine Flanders chest, a cupboard against the bulkhead, and the bunk.
@@ -516,7 +516,7 @@ The man with the mustachios came into the room and revealed a spare figure garbe
 
 “我平安无事，”多米尼卡答道，“只是往后我们会怎样，我不得而知。依我看，这世界整个儿颠倒过来了。”
 
-那位留髭须的男子走进房来，露出清瘦的身形，穿一身素净的棕色粗呢衣。“不必害怕，小姐，”这位人物乐呵呵地说，“您乘坐的是‘冒险号’，我们不伤害女人。以英国人的信义起誓！”
+那位留髭须的男子走进房来，露出清瘦的身形，穿一身素净的棕色粗呢衣。“不必害怕，小姐，”这位人物乐呵呵地说，“您乘坐的是冒险号，我们不伤害女人。以英国人的信义起誓！”
 
 ===Original===
 “Who are you?” Dominica asked.
@@ -618,7 +618,7 @@ Maria stared. “Your finest gown to be wasted on a party of English pirates! No
 ===Chinese===
 “放肆！”玛丽亚嚷道。可约书亚·迪莫克早已掩门而去。
 
-“一个怪物，”多米尼卡说，“唉——有其主，必有其仆。”她走到舷窗前，踮起脚朝外望。海浪在“冒险号”的船舷四周嘶嘶作响。“我望不见我们的船了。那人说它完蛋了。”她从舷窗前走开。“于是我们就这样待在一艘英国船上，落在了敌人手中。不知往后会如何？”她似乎并无不安。
+“一个怪物，”多米尼卡说，“唉——有其主，必有其仆。”她走到舷窗前，踮起脚朝外望。海浪在冒险号的船舷四周嘶嘶作响。“我望不见我们的船了。那人说它完蛋了。”她从舷窗前走开。“于是我们就这样待在一艘英国船上，落在了敌人手中。不知往后会如何？”她似乎并无不安。
 
 “叫他们敢动您一根汗毛！”玛丽亚双手叉腰说道。“我可不兴再让人锁进舱房一回，小姐！”她卸下这副凶悍的架势，动手解开女主人的行李。她抖开一件硬挺的绯红锦缎裙衫，对着它叹息。“唉，我本想着今夜让您穿那件绣花塔夫绸的！”她哀声道。
 
@@ -792,7 +792,7 @@ She gave an admirable start, and turned. “Señor?” She encountered Beauvalle
 
 “多米尼卡，人家同你说话呢！”唐·曼努埃尔厉声道。
 
-她恰到好处地一惊，转过身来。“先生？”她迎上博瓦莱那双盛满笑意的眼睛。“请您恕罪，先生？”他用修长的手指递过一只杯子。她接了过来，在手中转了转。“呀，这可是打‘圣玛利亚号’上来的？”她问道，无辜得紧。
+她恰到好处地一惊，转过身来。“先生？”她迎上博瓦莱那双盛满笑意的眼睛。“请您恕罪，先生？”他用修长的手指递过一只杯子。她接了过来，在手中转了转。“呀，这可是打圣玛利亚号上来的？”她问道，无辜得紧。
 
 ===Original===
 Don Manuel blushed for his daughter’s manners, and made a deprecatory sound. But Beauvallet’s shoulders shook. “I had these quite honestly, señora.”
@@ -924,11 +924,11 @@ The second day was very bright, with a hot sun beating down upon the sea, and a 
 Don Manuel drank off the cordial, and was assured of a speedy recovery. But Joshua shook his head secretly over the case, and told Sir Nicholas, in his private ear, that he carried a dying man aboard the *Venture*.
 
 ===Chinese===
-第二天天气晴朗，烈日当空炙烤着海面，劲风鼓满了船帆。堂曼努埃尔（Don Manuel）仍躺在下面舱室的铺位上，前一天的心惊劳顿把他折磨得疲惫虚弱。他早饭只胡乱吃了点蘸酒的面包片，便打发女儿出去了。他发着寒热，浑身打颤，直嚷头痛。他的贴身随仆巴托洛梅奥（Bartolomeo）在他身边殷勤地团团打转，此外还有约书亚·迪姆洛克（Joshua Dimmock）伺候他的起居，而且伺候得极其在行。约书亚学问十足地大谈了好几种热症，又因不苟同堂曼努埃尔对迦勒底占星之学的见解，开出一味稳效的方子：佩戴几片绞架木。这几片东西他从身上什么角落里摸了出来，还热切地大讲其灵验神效。堂曼努埃尔烦躁地挥手把他连木片一起挥开，但总算答应喝下一剂浓烈的药酒——据向他担保，此酒径直出自博瓦莱夫人本人的蒸馏配药室，那位夫人在这些玄妙之道上可是行家里手。
+第二天天气晴朗，烈日当空炙烤着海面，劲风鼓满了船帆。唐·曼努埃尔仍躺在下面舱室的铺位上，前一天的心惊劳顿把他折磨得疲惫虚弱。他早饭只胡乱吃了点蘸酒的面包片，便打发女儿出去了。他发着寒热，浑身打颤，直嚷头痛。他的贴身随仆巴托洛梅奥（Bartolomeo）在他身边殷勤地团团打转，此外还有约书亚·迪莫克伺候他的起居，而且伺候得极其在行。约书亚学问十足地大谈了好几种热症，又因不苟同唐·曼努埃尔对迦勒底占星之学的见解，开出一味稳效的方子：佩戴几片绞架木。这几片东西他从身上什么角落里摸了出来，还热切地大讲其灵验神效。唐·曼努埃尔烦躁地挥手把他连木片一起挥开，但总算答应喝下一剂浓烈的药酒——据向他担保，此酒径直出自博瓦莱夫人本人的蒸馏配药室，那位夫人在这些玄妙之道上可是行家里手。
 
-“这是一剂稳效的药饮，老爷，我亲身验证过。”约书亚对他说，“里头有香露和安杰莉卡草，一把杜松子，还有贝托尼草，外加万应解毒剂——我想是有的——更别说苦艾了，世人皆知苦艾克制百般热症最有神效。这一切，尊贵的老爷，全由夫人亲手浸在烈酒之中，又封得严严实实，您瞧这封口便知。只请您赏光，试试它的效力！”
+“这是一剂稳效的药饮，先生，我亲身验证过。”约书亚对他说，“里头有香露和安杰莉卡草，一把杜松子，还有贝托尼草，外加万应解毒剂——我想是有的——更别说苦艾了，世人皆知苦艾克制百般热症最有神效。这一切，尊贵的先生，全由夫人亲手浸在烈酒之中，又封得严严实实，您瞧这封口便知。只请您赏光，试试它的效力！”
 
-堂曼努埃尔把药饮一饮而尽，并得到了速愈的担保。但约书亚私下里对着这病况直摇头，还附耳告诉尼古拉斯·博瓦莱爵士（Sir Nicholas Beauvallet），说他这条*冒险者号*（*Venture*）船上载着个垂死之人。
+唐·曼努埃尔把药饮一饮而尽，并得到了速愈的担保。但约书亚私下里对着这病况直摇头，还附耳告诉尼古拉斯·博瓦莱爵士（Sir Nicholas Beauvallet），说他这条冒险号船上载着个垂死之人。
 
 ===Original===
 “I know it,” Beauvallet said briefly. “If I read well the signs the *cameras de sangre* is in him.”
@@ -940,7 +940,7 @@ Don Manuel drank off the cordial, and was assured of a speedy recovery. But Josh
 ===Chinese===
 “我知道。”博瓦莱言简意赅地说，“要是我看对了症候，他身上的是血热症（*cameras de sangre*）。”
 
-“我看出来了，老爷。一眼便知。他那位仆人——要说我这辈子见过傻子，这位就是个瘦长个儿的忧郁傻子！——站在那儿絮絮叨叨扯什么每日热，可我说，不对，蠢材，该说是血热症才对。请您恩准，我来替您把皱领的褶子熨出来吧，老爷。”他为博瓦莱爵士办妥了这桩差事，退后一步端详自己的手艺。接着他又把那根熨领棒直指博瓦莱爵士，以示强调。“再者，主人，您可听仔细了！这算不得吉兆。绝不算！船上一死，祸事随至。我不是说那种战场上没准儿的横死——那不消说得。缠绵病榻的慢症可就完全是另一码事了。咱们得赶紧把这位好心的老爷送上岸去。”
+“我看出来了，老爷。一眼便知。他那位仆人——要说我这辈子见过傻子，这位就是个瘦长个儿的忧郁傻子！——站在那儿絮絮叨叨扯什么每日热，可我说，不对，蠢材，该说是血热症才对。请您恩准，我来替您把皱领的褶子熨出来吧，老爷。”他为博瓦莱爵士办妥了这桩差事，退后一步端详自己的手艺。接着他又把那根熨领棒直指博瓦莱爵士，以示强调。“再者，主人，您可听仔细了！这算不得吉兆。绝不算！船上一死，祸事随至。我不是说那种战场上没准儿的横死——那不消说得。缠绵病榻的慢症可就完全是另一码事了。咱们得赶紧把这位好心的先生送上岸去。”
 
 “这是怎么说！说的什么话，你这无赖？”博瓦莱靠在椅子里喝问，“送上岸？送到哪儿，又为了什么？”
 
@@ -998,7 +998,7 @@ Beauvallet swung out in his wake, and went up on deck to oversee an inventory of
 Thus Doña Dominica, when she came up on deck to take the air, chanced upon a sight that made her curl her lip, and lift her chin. She wandered to the quarterdeck and stood looking down into the waist, where bales of cloth were lying, and where ingots were being weighed upon a rough scale. Master Dangerfield had a sheet of paper and an inkhorn upon an upturned cask, and wrote carefully thereon while a stout, hairy fellow called weights and numbers. Near him, upon another cask, lounged Beauvallet, with a hand on his hip, and a booted leg swinging. His attention was held by what was going forward about him; he did not observe my lady upon the deck above.
 
 ===Chinese===
-博瓦莱跟着他大步出了舱，登上甲板，去监督船腰里清点*圣玛利亚号*（*Santa Maria*）货物的差事。
+博瓦莱跟着他大步出了舱，登上甲板，去监督船腰里清点圣玛利亚号货物的差事。
 
 于是，多米尼卡（Doña Dominica）上甲板来透气时，正撞见一幕叫她撇嘴抬下巴的光景。她踱到后甲板，站着俯瞰船腰：那里堆放着一捆捆布匹，一杆简陋的秤上正过着银锭的斤两。丹杰菲尔德先生（Master Dangerfield）在一只倒扣的木桶上摊开纸页、摆好墨壶，仔细地记录着，一个壮实多毛的汉子在一旁报着斤两数目。离他不远，另一只桶上闲坐着博瓦莱，一手叉腰，一条着靴的腿悠来荡去。他的心神全叫周遭的事占住了，没有留意上层甲板上的贵小姐。
 
@@ -1050,7 +1050,7 @@ He was beside her on the deck now, swung a leg over the rail, and sat there like
 ===Chinese===
 “这是怎么说？哪里不妥了？”尼古拉斯爵士喝问，从木桶上一跃而下，“这船害了什么病？”
 
-他已经上到升降梯一半——这没准儿正中她的下怀，只是她不肯让他瞧出来。“求您了，老爷，请待在下头守着您的财货吧。”
+他已经上到升降梯一半——这没准儿正中她的下怀，只是她不肯让他瞧出来。“求您了，先生，请待在下头守着您的财货吧。”
 
 此刻他已到她身边的甲板上，一抬腿跨过栏杆，像个没心没肺的少年似的坐在那里。“哪里不妥了？”他又问一遍，“又是过道里落灰了？”
 
@@ -1062,11 +1062,11 @@ She gave the smallest of sniffs. “There is this amiss, señor, that this is a 
 She tried to look witheringly upon him, but it seemed to have no effect. “You are the declared enemy of all Spaniards, señor, and well I know it.”
 
 ===Chinese===
-她极轻地嗤了一声。“不妥就在这里，老爷：这是一条海盗船，而你是我的仇敌！”
+她极轻地嗤了一声。“不妥就在这里，先生：这是一条海盗船，而你是我的仇敌！”
 
 “这话你给我咽回去，姑娘！”他快活地说，“我不是你的仇敌。”
 
-她试着拿凌厉的眼色镇住他，可这似乎全不奏效。“你是全体西班牙人公开宣明的仇敌，老爷，这一点我知道得很清楚。”
+她试着拿凌厉的眼色镇住他，可这似乎全不奏效。“你是全体西班牙人公开宣明的仇敌，先生，这一点我知道得很清楚。”
 
 ===Original===
 “But I have it in mind, sweetheart, to make an Englishwoman of you,” said Beauvallet frankly.
@@ -1134,9 +1134,9 @@ He had her fast indeed, with his hands gripping her arms above the elbows. He sh
 ===Chinese===
 “我告罪。不过你可以用我自己的匕首捅我，小甜心。瞧，它就在你手边。一次利落痛快的复仇！不要吗？那你要我怎么做呢？”他的双手顺着她的手臂滑到手腕；他俯下身，吻了吻她的手指。“好啦！这事就算忘了——直到我再吻你为止。”这话说得飞快，还夹着一个古灵精怪的眼风，放肆得压也压不住。
 
-“永远不会有那一天，老爷。”
+“永远不会有那一天，先生。”
 
-“这么说，她掷下了决斗手套。我把它捡起来了，小姐，并且回敬你一句西班牙谚语：——*Vivir para ver!*（且活着看吧！）”
+“这么说，她掷下了决斗手套。我把它捡起来了，小姐，并且回敬你一句西班牙谚语：且活着看吧（*Vivir para ver*）！”
 
 ===Original===
 “You will scarcely wed me by force,” she retorted. “Even you!”
@@ -1190,9 +1190,9 @@ She drew back a pace. “You would not!”
 ===Chinese===
 “不出一年，你就等着在西班牙见我吧。”他答道，“我举手立誓。”
 
-“西班牙可有宗教裁判所，老爷。”她提醒他。
+“西班牙可有宗教裁判所，先生。”她提醒他。
 
-“是有的，夫人。”他的口气颇为冷峻，说着从紧身上衣里掏出一本皮面装帧的书。“而且，你要是身边藏着这么一件危险货色，它没准儿连你也要抓进爪子里去，我的姑娘。”他说。
+“是有的，小姐。”他的口气颇为冷峻，说着从紧身上衣里掏出一本皮面装帧的书。“而且，你要是身边藏着这么一件危险货色，它没准儿连你也要抓进爪子里去，我的姑娘。”他说。
 
 ===Original===
 She turned pale, and clasped her hands nervously at her bosom. “Where found you that?” The breath caught in her throat.
@@ -1204,7 +1204,7 @@ She turned pale, and clasped her hands nervously at her bosom. “Where found yo
 ===Chinese===
 她脸色发白，紧张地把双手按在胸前。“你在哪儿找到的？”气息哽在喉咙里。
 
-“在*圣玛利亚号*上你的舱室里，孩子。你既是存着这样的心思，我越早把你安然带出西班牙，对你就越好。”他把书交到她手里。“藏严实了，要不就跟我扬帆去英格兰。”
+“在圣玛利亚号上你的舱室里，孩子。你既是存着这样的心思，我越早把你安然带出西班牙，对你就越好。”他把书交到她手里。“藏严实了，要不就跟我扬帆去英格兰。”
 
 “千万别告诉我父亲！”她急切地说。
 
@@ -1220,7 +1220,7 @@ She swept a curtsey. “Oh, I thank you—Sir Nicholas Beauvallet!” she mocked
 ===Chinese===
 “哎呀，你就信不过我么？哦，好狠心！”
 
-“我想这本也与你无关，老爷。”她说着重新端起了庄重，“多谢你还我书。现在请让我过去。”
+“我想这本也与你无关，先生。”她说着重新端起了庄重，“多谢你还我书。现在请让我过去。”
 
 “我是有名有姓的，孩子。我记得我早已让你知道我的名字了。”
 
@@ -1240,7 +1240,7 @@ She was forced to admit Dangerfield dull sport, and chid herself for hankering a
 
 谁知这一番运筹全然不曾奏效。多米尼卡小姐用眼角余光瞥见尼古拉斯·博瓦莱爵士那毫不掩饰的乐子，心里好不恼火。博瓦莱袖手立在一旁，含着笑、饶有兴味地看这出戏。这位小姐愈发卖力起来。
 
-她不得不承认，丹杰菲尔德是个乏味的玩意儿，又暗暗责怪自己，竟惦念起他那位将军更鲜活的陪伴。同那个人在一起，总有意外可遇；这场游戏里有一点风险的辣味可供咂摸，有一点历险的刺激吊人胃口。她常常同丹杰菲尔德一道来到甲板上，站在他身侧，就行船驾帆的事问出千千万万个问题来，他一板一眼作答时，她便作出听得心醉神迷的样子。可她自始至终竖着一副灵通的耳朵、睁着一双警觉的眼睛留意着尼古拉斯爵士；一听见他那清亮的嗓音，或是看见他迈着轻快迅捷的步子穿过甲板走来，她便觉得脉搏跳得快了几分，又怕一阵红晕涌上脸来。况且他身上自有一股力量，逼得她抬眼同他对视，她怎么也抗不住。她尽可以抗拒一阵，可或早或迟，总免不了要偷眼瞟他一瞟，于是正撞上他那双盛满笑意的眼睛落在她身上：两手轻轻搭在腰胯上，两脚稳稳地叉开始立，浑身上下每一根线条里都是嘲谑。
+她不得不承认，丹杰菲尔德是个乏味的玩意儿，又暗暗责怪自己，竟惦念起他那位将军更鲜活的陪伴。同那个人在一起，总有意外可遇；这场游戏里有一点风险的辣味可供咂摸，有一点历险的刺激吊人胃口。她常常同丹杰菲尔德一道来到甲板上，站在他身侧，就行船驾帆的事问出千千万万个问题来，他一板一眼作答时，她便作出听得心醉神迷的样子。可她自始至终竖着一副灵通的耳朵、睁着一双警觉的眼睛留意着尼古拉斯爵士；一听见他那清亮的嗓音，或是看见他迈着轻快迅捷的步子穿过甲板走来，她便觉得脉搏跳得快了几分，又怕一阵红晕涌上脸来。况且他身上自有一股力量，逼得她抬眼同他对视，她怎么也抗不住。她尽可以抗拒一阵，可或早或迟，总免不了要偷眼瞟他一瞟，于是正撞上他那双盛满笑意的眼睛落在她身上：两手轻轻搭在腰胯上，两脚稳稳地叉开站立，浑身上下每一根线条里都是嘲谑。
 
 ===Original===
 Since pride forbade her to give him her company she found a certain solace in talking of him to his lieutenant. Master Dangerfield was willing enough, but he was shocked to hear what an ill opinion she had of the hero. He could allow that Sir Nicholas had maybe too boisterous and reckless a way to suit a lady’s taste, but when Dominica poured more scorn upon Beauvallet the boy was moved to protest. It was likely that she wanted this.
@@ -1454,11 +1454,11 @@ It was easily possible now for her to escape below decks. Sir Nicholas’ attent
 In a minute or two the Master’s retreating steps sounded, and a lighter footfall, nearer at hand. Beauvallet’s fingers covered hers as they lay on the rail. “Forgive the rough, boisterous fellow!” he begged.
 
 ===Chinese===
-他的领航长（Master）在舱梯口一露面，他便一跃而起，快步抢上前去，用自己的身子挡住那位人物的视线，不叫多米尼卡落进他眼里。
+他的航海长在舱梯口一露面，他便一跃而起，快步抢上前去，用自己的身子挡住那位人物的视线，不叫多米尼卡落进他眼里。
 
-此刻她尽可以从容退到下层甲板去。尼古拉斯爵士的注意力全在领航长身上；去路为她敞开着。多米尼卡小姐走到舷墙边，细心拭干双眼，伫立望着大海。
+此刻她尽可以从容退到下层甲板去。尼古拉斯爵士的注意力全在航海长身上；去路为她敞开着。多米尼卡小姐走到舷墙边，细心拭干双眼，伫立望着大海。
 
-过了一两分钟，领航长远去的脚步声响起，接着是一阵更轻的脚步声，挨得更近。博瓦莱的手指覆上她搭在栏杆上的手。“饶恕那个粗野吵闹的家伙吧！”他恳求道。
+过了一两分钟，航海长远去的脚步声响起，接着是一阵更轻的脚步声，挨得更近。博瓦莱的手指覆上她搭在栏杆上的手。“饶恕那个粗野吵闹的家伙吧！”他恳求道。
 
 ===Original===
 The tone won her; a dimple peeped, and was gone. “You use me monstrously,” complained Dominica.
@@ -1534,7 +1534,7 @@ Maria’s jaw dropped. “Señorita!”
 Dominica gave a tiny laugh. “He swears he will come into Spain to seek me. If he but dared!”
 
 ===Chinese===
-“往后您再要出门，少不得我陪着，给您做陪嬷。”玛丽亚许诺道。
+“往后您再要出门，少不得我陪着，给您做嬷嬷。”玛丽亚许诺道。
 
 多米尼卡跺了跺脚。“哦，你真瞎！我要他吻我！”
 
@@ -1554,7 +1554,7 @@ She found Joshua Dimmock in the cabin, vociferous in defence of his gallows’ c
 
 “唉，可不是嘛！”多米尼卡叹道，“可他要是真来了——哦，我都染上他的疯病了！”她举起挂在腰带上的小镜子，对着自己的影子皱眉。这儿按一按，那儿拧一拧，发网底下那一鬈鬈头发又服帖端庄了。她放下镜子，见玛丽亚还在那儿发怔，脸上一红，便动身去探望父亲。
 
-她发现约书亚·迪姆洛克（Joshua Dimmock）正在舱室里，扯着嗓子为他那些绞架木片辩护；他私下里相信，这些木片至少能顶住唐·曼努埃尔（Don Manuel）的死期，撑到他被安然送上岸为止。
+她发现约书亚·迪莫克正在舱室里，扯着嗓子为他那些绞架木片辩护；他私下里相信，这些木片至少能顶住唐·曼努埃尔（Don Manuel）的死期，撑到他被安然送上岸为止。
 
 ===Original===
 Don Manuel looked wearily at his daughter. “Is there none to rid me of this fool?” he said.
@@ -2096,7 +2096,7 @@ It seemed they held him in some esteem, no little awe. No good came of an attemp
 And Spain, with its courtly propriety, its etiquette, and its solemn grandeur, grew nearer and ever nearer. Mad days at sea were nearly done now, and adventure was coming to an end. Don Manuel, reclining on his pillows, spoke of duennas; my lady hid a shudder and turned wistful eyes towards Beauvallet. To one reared in the freedom of the New World trammels of the Old would not be welcome. Don Manuel said severely that he had permitted his daughter too great a license. Faith, the girl thought for herself, was pert, he doubted, and certainly headstrong. As witness her behaviour on board the *Santa Maria*. A maid surprised by piratical marauders should have stood passive, a frozen statue of martyrdom. A daughter of Spain had no business to kick, and bite, and scratch, or to brandish daggers and spit venom upon her captors. Don Manuel had been shocked indeed, but knew her well enough to forbear comment. He trusted that his sister would find a strict duenna to govern her. He had marriage plans in mind, too, and hinted as much to her. He would see her safely bestowed, he said, and drew a fine picture of her future life. Doña Dominica listened in growing horror, and escaped from her father’s cabin to the free air above.
 
 ===Chinese===
-看来他们敬他，还颇为畏服。谁想跟尼古拉斯·博瓦莱爵士打马虎眼，绝讨不了好。他是个人人爱戴的首领，却也是个人人惧怕的主子。多米尼卡凭着新学来的英文词语，东一句西一句听到些闲话，足以让她明白博瓦莱的手下怎么看他。她听下来，他们竟把他当个绝妙的笑柄；她不由琢磨起这些英国人的古怪心性——他们成天价把时间花在笑上。在西班牙，人们可不这样。
+看来他们敬他，还颇为畏服。谁想跟尼古拉斯·博瓦莱爵士打马虎眼，绝讨不了好。他是个人人爱戴的首领，却也是个人人惧怕的主子。多米尼卡凭着新学来的英文词语，东一句西一句听到些闲话，足以让她明白博瓦莱的手下怎么看他。她听下来，他们竟觉得他是个绝妙的乐子；她不由琢磨起这些英国人的古怪心性——他们成天价把时间花在笑上。在西班牙，人们可不这样。
 
 而西班牙，连同它宫廷式的规行矩步、它的礼仪排场、它的庄严气派，越来越近了。海上的疯狂日子如今将尽，冒险就要收场。唐·曼努埃尔倚在枕上，谈起看护闺秀的嬷嬷（duenna）来；小姐掩住一阵战栗，把依依的目光投向博瓦莱。在新大陆的自由里长大的人，旧大陆的种种束缚可不受欢迎。唐·曼努埃尔板着脸说，他过去容许女儿的自在太过了。说实在的，这姑娘自作主张，只怕还挺没规矩，而且准是任性执拗。她在圣玛利亚号上的所作所为便是明证。一个姑娘家落到海盗劫掠者手里，本该一动不动地站着，做一尊冰冷的殉难雕像。西班牙的女儿哪有又踢又咬又抓、挥舞匕首、对俘虏她的人恶语相加的道理。唐·曼努埃尔当时确实惊骇，但他太了解女儿，忍着没说。他指望他妹妹会寻一位严苛的嬷嬷来管束她。他心里还打着婚配的算盘，也向她暗示过几分。他说要看着她安安稳稳有个好归宿，还把她的前程描绘得花团锦簇。多米尼卡越听越是心惊胆战，从父亲的舱里逃了出来，奔向上面自由的空气。
 
@@ -2308,9 +2308,9 @@ The *Venture* was left in Plymouth Sound, under charge of Master Culpepper, and 
 My Lord Beauvallet had other dwellings beside this, but of all this manor of Alreston saw him the most. There was a grim hold in Cambridgeshire, built nearly two hundred years ago by the founder of the house, Simon, First Baron Beauvallet. A left-handed scion of the old house of Malvallet, Simon cleaved for himself a new name and a new title. Under King Henry V he saw much fighting in France, and when those wars were done, came riding back into Cambridgeshire with a French bride, a countess in her own right, holding lands and a stronghold in Normandy. You might read of this first Beauvallet’s mighty deeds in the dreamy chronicles of his close friend, Alan, Earl of Montlice, who occupied the latter years of his life with the writing of his reminiscences. It is a diffuse work, something poetical in tone, but contains much of interest.
 
 ===Chinese===
-*冒险号*（*Venture*）留驻在普利茅斯湾（Plymouth Sound），交由卡尔佩珀先生（Master Culpepper）掌管，船上财宝也已妥为入库封存。船进了船坞，须得彻底倾侧清理、检修了船底，才能再度出海。博瓦莱在普利茅斯盘桓了三夜，寻着一两个航海的老相识，听听了外面流传的消息，又把船上事务一一安置妥当。随后他跨上马，约书亚·迪莫克（Joshua Dimmock）随行，还雇了个脚夫牵着驮马紧紧跟在后头，取道前往汉普郡的奥尔雷斯顿（Alreston）——他有把握在那里寻见他的兄长。
+冒险号留驻在普利茅斯湾（Plymouth Sound），交由卡尔佩珀先生（Master Culpepper）掌管，船上财宝也已妥为入库封存。船进了船坞，须得彻底倾侧清理、检修了船底，才能再度出海。博瓦莱在普利茅斯盘桓了三夜，寻着一两个航海的老相识，听听了外面流传的消息，又把船上事务一一安置妥当。随后他跨上马，约书亚·迪莫克（Joshua Dimmock）随行，还雇了个脚夫牵着驮马紧紧跟在后头，取道前往汉普郡的阿尔雷斯顿（Alreston）——他有把握在那里寻见他的兄长。
 
-博瓦莱勋爵（Lord Beauvallet）名下此外还有几处宅邸，但在这些产业里，要数奥尔雷斯顿这座庄田见着他的时日最多。剑桥郡另有一座森然的老堡，是将近两百年前这座宅门的奠基人、第一代博瓦莱男爵西蒙（Simon, First Baron Beauvallet）所建。西蒙本是马尔瓦莱（Malvallet）旧家庶出的一脉旁支，硬是为自己劈出了一个新门楣、一份新爵衔。他在亨利五世麾下转战法兰西多年，战事既了，便携着一位法兰西新娘骑马回到剑桥郡——那位夫人凭自身的身份便是一位女伯爵，在诺曼底坐拥领地和一座堡垒。关于这位博瓦莱始祖的赫赫武功，你可以在他至交蒙特利伯爵艾伦（Alan, Earl of Montlice）那些迷离如梦的编年纪事里读到；这位伯爵晚年的光阴，尽数花在撰写回忆录上。那是一部芜蔓的著作，笔调间颇有几分诗意，只是内里趣闻逸事实在不少。
+博瓦莱勋爵（Lord Beauvallet）名下此外还有几处宅邸，但在这些产业里，要数阿尔雷斯顿这座庄田见着他的时日最多。剑桥郡另有一座森然的老堡，是将近两百年前这座宅门的奠基人、第一代博瓦莱男爵西蒙（Simon, First Baron Beauvallet）所建。西蒙本是马尔瓦莱（Malvallet）旧家庶出的一脉旁支，硬是为自己劈出了一个新门楣、一份新爵衔。他在亨利五世麾下转战法兰西多年，战事既了，便携着一位法兰西新娘骑马回到剑桥郡——那位夫人凭自身的身份便是一位女伯爵，在诺曼底坐拥领地和一座堡垒。关于这位博瓦莱始祖的赫赫武功，你可以在他至交蒙利斯伯爵阿兰（Alan, Earl of Montlice）那些迷离如梦的编年纪事里读到；这位伯爵晚年的光阴，尽数花在撰写回忆录上。那是一部芜蔓的著作，笔调间颇有几分诗意，只是内里趣闻逸事实在不少。
 
 ===Original===
 Since the days of the Iron Baron the family fortunes had fluctuated. The French County was lost to the English branch very early, for Simon, finding himself continually at loggerheads with his firstborn, bestowed it upon his second son, Henry, who was thus the founder of the present French house.
@@ -2328,7 +2328,7 @@ This Seventh Baron, Gerard, a solid man, had built the new house at Alreston, a 
 Thither rode Nicholas, on a bright spring day, and came in sight of the square gatehouse, after an absence of over a year. The gates stood wide, and showed a broad avenue stretching ahead, with rolling lawns to flank it, and the high gables of the manor beyond. Sir Nicholas reined in, and sent a shout echoing through the archway. The gatekeeper came out, no sooner saw who called than he hurried forward, beaming a welcome. “Eh, but it could be none other! Master Nick!”
 
 ===Chinese===
-这第七代男爵杰拉德（Gerard）是个敦实人物，奥尔雷斯顿的新宅便是他起的：一座红砖华邸，栋梁皆用橡木。夫人是位纤弱的女眷，抱怨剑桥郡的气候凌厉伤人，用她那温婉的方式缠磨不休，一心要搬离那座到处是穿堂风、潮气和阴森角落的古堡。老爷呢，承袭了那位伟大先祖不少的粗粝脾性，对那座中世纪的老堡情有独钟，还认定拿橡木起屋便是世风颓靡的征候。据说他是个严峻的人，有一副铁打的意志，可他这身甲胄，到底也有一处活动的关节。夫人终于如愿，于是在气候温和些的汉普郡，在随杰拉德祖母的嫁妆一并来到博瓦莱家的土地上，耸起了一座庄严的都铎式大宅：宅畔是姣美的庭园，四围环着马厩、庄舍和一片片起伏延展的牧场草场。看得出，老爷尽有他那些古硬的见识，对这座宅邸的宏丽却颇引以为傲。他嘴上尽可以把奢靡之世贬得一文不值，手上却把宅子用种种富丽的装点缀得琳琅满目，那被他鄙薄的橡木也用作了墙板，还处处雕琢彩绘，引得左邻右舍赞叹不已。
+这第七代男爵杰拉德（Gerard）是个敦实人物，阿尔雷斯顿的新宅便是他起的：一座红砖华邸，栋梁皆用橡木。夫人是位纤弱的女眷，抱怨剑桥郡的气候凌厉伤人，用她那温婉的方式缠磨不休，一心要搬离那座到处是穿堂风、潮气和阴森角落的古堡。老爷呢，承袭了那位伟大先祖不少的粗粝脾性，对那座中世纪的老堡情有独钟，还认定拿橡木起屋便是世风颓靡的征候。据说他是个严峻的人，有一副铁打的意志，可他这身甲胄，到底也有一处活动的关节。夫人终于如愿，于是在气候温和些的汉普郡，在随杰拉德祖母的嫁妆一并来到博瓦莱家的土地上，耸起了一座庄严的都铎式大宅：宅畔是姣美的庭园，四围环着马厩、庄舍和一片片起伏延展的牧场草场。看得出，老爷尽有他那些古硬的见识，对这座宅邸的宏丽却颇引以为傲。他嘴上尽可以把奢靡之世贬得一文不值，手上却把宅子用种种富丽的装点缀得琳琅满目，那被他鄙薄的橡木也用作了墙板，还处处雕琢彩绘，引得左邻右舍赞叹不已。
 
 一个晴朗的春日，尼古拉斯纵马来到此处。阔别一年有余，那座方方正正的门楼重新映入眼帘。大门洞开着，露出一条宽阔的林荫道直直向前铺展，两侧草坪起伏，尽头是大宅高高的山墙。尼古拉斯·博瓦莱爵士（Sir Nicholas Beauvallet）勒住马，扬声一喝，呼喊穿门洞嗡然回响。守门人闻声出来，一看来的是谁，立刻满面堆欢地抢上前来。“哎呀，除了他还能是谁！尼克少爷！”
 
@@ -2370,7 +2370,7 @@ Sir Nicholas swung himself lightly down from the saddle, tossed the bridle to Jo
 
 一道宽阔的石阶从齐整的车道上通向平台和正门。阶旁盆栽的紫杉修剪得整整齐齐，门楣上方的石工里，一枚石盾嵌着博瓦莱家的纹章。铅框长窗在门两侧亭亭拔起、端庄秀挺，窗身向外砌成圆凸的窗肚，窗下一卷卷石工涡饰衬着暖色的砖墙。屋顶铺着红瓦，两端高高地立着烟囱，重重山墙之间嵌着一扇扇阁楼的圆窗。大门敞开着，迎进满门春日的阳光。
 
-尼古拉斯爵士轻巧地翻身下鞍，把缰绳抛给约书亚，蹬蹬蹬几步蹿上台阶。他像个半大孩子似的拢起双手圈在嘴边作喇叭，喊道：“*喂*——那边的！怎么，就没有一个人出来喊一声欢迎尼克？”
+尼古拉斯爵士轻巧地翻身下鞍，把缰绳抛给约书亚，蹬蹬蹬几步蹿上台阶。他像个半大孩子似的拢起双手圈在嘴边作喇叭，喊道：“喂——那边的！怎么，就没有一个人出来喊一声欢迎尼克？”
 
 ===Original===
 In a moment heads peeped from upper windows. There was a stir amongst the serving maids, a whisper of: “Sir Nicholas is home!” and much preening of stuff gowns and patting of prim coifs. Sir Nicholas might be counted on to give a hearty buss to the prettiest, ignoring my lady’s murmured protests.
@@ -2558,7 +2558,7 @@ The glancing blue eyes looked down at him a moment. “Rest you snug at home. Do
 “Like Ruth,” said Sir Nicholas flippantly.
 
 ===Chinese===
-尼古拉斯爵士站起身，手指忙着解开衣上的绦带。“再往深里说一句，你这滑头——只等*冒险号*整装待发，咱们最好还是再走一趟，那才更合心意。”
+尼古拉斯爵士站起身，手指忙着解开衣上的绦带。“再往深里说一句，你这滑头——只等冒险号整装待发，咱们最好还是再走一趟，那才更合心意。”
 
 约书亚的脸垮了下来。“当真如此么，主人？”
 
@@ -2794,7 +2794,7 @@ My lord did not drink it. “A Spanish Papist?” he asked. “Do you ask me to 
 
 老爷没有喝。“一个西班牙教皇派？”他问，“你要我相信这个？”
 
-“不是教皇派，是一位可爱的异端。”尼古拉斯爵士俯身倚在椅子那压花皮革的椅背上。老爷的心直往下沉：他看得分明，弟弟周身那股几乎按捺不住的劲头，脸上那副扬扬得色的神情。他唯恐着最坏的打算。最坏的果真来了。“劫掠*圣玛利亚号*之后，我把她和她父亲接上了*冒险号*。这个往后细说。她既执意如此，我既也立誓应承了，便把他们送上了西班牙北岸登陆。可我发过誓，我要骑马闯进西班牙去寻她，我也必这样做，兄长，你只管信我。”
+“不是教皇派，是一位可爱的异端。”尼古拉斯爵士俯身倚在椅子那压花皮革的椅背上。老爷的心直往下沉：他看得分明，弟弟周身那股几乎按捺不住的劲头，脸上那副扬扬得色的神情。他唯恐着最坏的打算。最坏的果真来了。“劫掠圣玛利亚号之后，我把她和她父亲接上了冒险号。这个往后细说。她既执意如此，我既也立誓应承了，便把他们送上了西班牙北岸登陆。可我发过誓，我要骑马闯进西班牙去寻她，我也必这样做，兄长，你只管信我。”
 
 ===Original===
 My lord sat still in his chair, looking up at Nicholas. His face was set. “Nick, if this be indeed no jest—”
@@ -2816,7 +2816,7 @@ Sir Nicholas snapped finger and thumb in the air. “A fig for the Inquisition! 
 ===Chinese===
 老爷僵坐在椅中，抬眼望着尼古拉斯。他的脸绷紧了。“尼克，这事若当真不是说笑——”
 
-“上帝怜我，我为什么要素玩笑？”博瓦莱不耐烦地嚷道。“我是认真的，十二万分的认真！”
+“上帝怜我，我为什么要说玩笑？”博瓦莱不耐烦地嚷道。“我是认真的，十二万分的认真！”
 
 “那你真是疯了！”老爷说着，一巴掌拍在桌上。“疯了，就该关起来！蠢材，你以为如今这年月还能毫发无伤地骑马进西班牙？”
 
@@ -2828,7 +2828,7 @@ Sir Nicholas snapped finger and thumb in the air. “A fig for the Inquisition! 
 
 “不，别笑了！这股没头脑的亡命嗜好把你引到什么地步了？孩子，听我一句！你若进了西班牙，就再也出不来了。宗教裁判所会用它那该死的罗网把你兜住，到那时普天之下再没有一股力量救得了你！”
 
-尼古拉斯爵士朝空中打了个响亮的捻指。“呸它个宗教裁判所！杰拉德，我那处处小心的杰拉德，我回敬你一句——“无所顾忌”（Reck Not）！”
+尼古拉斯爵士朝空中打了个响亮的捻指。“呸它个宗教裁判所！杰拉德，我那处处小心的杰拉德，我回敬你一句——‘无所顾忌’（Reck Not）！”
 
 ## VII / 第七章
 
@@ -2988,7 +2988,7 @@ Merchants and moneychangers no longer congregated in the church, as they had don
 Beauvallet came up with a score of young gallants, exchanging Court gossip. His glance swept over these; he clove a way through them, and looked keenly round. Over the heads of two foppish gentlemen who eyed him with disfavour, he saw a bluff, square-set man, with a fierce golden beard, and long grey eyes set slightly slanting in a broad face. This man stood with feet planted wide, and arms akimbo, talking to an elderly gentleman in a long cloak. He wore a peascod doublet, hugely bombasted, and a jewel in one ear.
 
 ===Chinese===
-店主同他相熟，恭恭敬敬地迎他进门，忙不迭地为这位贵客张罗房间。德雷克爵士确实下榻在店里，只是当天一早出去了，去了哪儿，店主也不知道。不过十一点钟订下了一席酒饭，有位霍金斯师傅要来——不，不是约翰师傅，是他兄弟——店主想，威廉·卡文迪什爵士（Sir William Cavendish）同另外几位也会到。
+店主同他相熟，恭恭敬敬地迎他进门，忙不迭地为这位贵客张罗房间。德雷克爵士确实下榻在店里，只是当天一早出去了，去了哪儿，店主也不知道。不过十一点钟订下了一席酒饭，有位霍金斯先生要来——不，不是约翰先生，是他兄弟——店主想，威廉·卡文迪什爵士（Sir William Cavendish）同另外几位也会到。
 
 “给我添一副餐具，瓦德洛（Wadloe）。”尼古拉斯爵士说罢便出了门，去寻弗朗西斯爵士，或是随便哪位碰巧在外的朋友。
 
@@ -2996,7 +2996,7 @@ Beauvallet came up with a score of young gallants, exchanging Court gossip. His 
 
 商人和钱商已不再聚在教堂里了——仅仅二十年前他们还是那样——但圣保罗步道仍是每一位想出门露脸的宫廷子弟的聚首之地。谁想见朋友，或是听听最新的消息，就非上圣保罗步道去不可，在那里迟早准能遇上城中大半的名人。
 
-博瓦莱遇上一伙年轻子弟，正互相交换着宫廷的闲话。他的目光从这些人身上一扫而过，从人丛中劈开一条路，敏锐地四下张望。越过两名对他侧目而视的浮华绅士的头顶，他望见一个率直的、横阔敦实的汉子，一部威凛的金胡子，宽脸上那双灰色的长眼微微斜嵌着。这人两脚大叉开始立，两手叉腰，正同一位穿长斗篷的老绅士谈话。他穿一件衬垫得鼓鼓囊囊的豆荚式紧身上衣，一只耳朵上坠着一颗珠宝。
+博瓦莱遇上一伙年轻子弟，正互相交换着宫廷的闲话。他的目光从这些人身上一扫而过，从人丛中劈开一条路，敏锐地四下张望。越过两名对他侧目而视的浮华绅士的头顶，他望见一个率直的、横阔敦实的汉子，一部威凛的金胡子，宽脸上那双灰色的长眼微微斜嵌着。这人两脚大叉开站立，两手叉腰，正同一位穿长斗篷的老绅士谈话。他穿一件衬垫得鼓鼓囊囊的豆荚式紧身上衣，一只耳朵上坠着一颗珠宝。
 
 ===Original===
 Sir Nicholas pushed through the crowd, and raised his hand in greeting. The square man saw; his narrow eyes opened wider; he waved, and came to meet Beauvallet through the press. “What, my Nick!” he rumbled. His voice had some strength, as if he were accustomed to make himself heard above wind and cannon-shot. “Why, my bully!” He grasped Beauvallet’s hand, and clapped him on the shoulder. “Whence do ye spring? God’s light, I am glad to see you, lad!”
@@ -3062,7 +3062,7 @@ Drake cocked a wise eyebrow in Beauvallet’s direction; young Cavendish looked 
 ===Chinese===
 屋里起了一阵小小的骚动，一声“老天，疯子尼古拉斯！”，接着是一片乱糟糟的欢迎。
 
-在座的有弗罗比舍，淡然地招呼了一声；有威廉·霍金斯师傅，一位穿粗呢衣裳的敦实汉子；有他的侄子小理查德，站在卡文迪什身旁——海狗堆里的一位宫廷子弟；有约翰·戴维斯师傅，一个粗犷的汉子；此外零零散散还有几位，多半是尼古拉斯爵士认识的。不多时，椽子便被掷来掷去的荒唐故事、阵阵大笑和酒杯的碰响震得嗡嗡回荡。德雷克家长似的坐在桌首，让尼古拉斯爵士坐在右手边，弗罗比舍坐在左手边。弗罗比舍朝博瓦莱皱起眉头，说道：“我听说你要回来了；你手下有些人同我手下有些人在加兰特·霍华德碰过头。干的好事！据我所知，你航行还带着女人。怎么回事，博瓦莱？”
+在座的有弗罗比舍，淡然地招呼了一声；有威廉·霍金斯先生，一位穿粗呢衣裳的敦实汉子；有他的侄子小理查德，站在卡文迪什身旁——海狗堆里的一位宫廷子弟；有约翰·戴维斯先生，一个粗犷的汉子；此外零零散散还有几位，多半是尼古拉斯爵士认识的。不多时，椽子便被掷来掷去的荒唐故事、阵阵大笑和酒杯的碰响震得嗡嗡回荡。德雷克家长似的坐在桌首，让尼古拉斯爵士坐在右手边，弗罗比舍坐在左手边。弗罗比舍朝博瓦莱皱起眉头，说道：“我听说你要回来了；你手下有些人同我手下有些人在加兰特·霍华德碰过头。干的好事！据我所知，你航行还带着女人。怎么回事，博瓦莱？”
 
 德雷克朝博瓦莱这边扬起一条心照不宣的眉毛；小卡文迪什看上去还想多听一些，却不大敢在这群显赫人物中间放开嗓门。
 
@@ -3112,15 +3112,15 @@ Cavendish, listening bright-eyed to all this discourse, ventured a word here and
 “Long speech, over a tankard of rare beer. I hear the great John grows greater still, Richard.”
 
 ===Chinese===
-这话逗得戴维斯师傅突然大笑，随即谈起一项酝酿中的远征——去寻找西北航道，他对那航道的存在笃信不疑。“是啊，你是个疯了心的流浪汉，尼克，可你要是肯出去闯闯，我这儿有你的位子。”
+这话逗得戴维斯先生突然大笑，随即谈起一项酝酿中的远征——去寻找西北航道，他对那航道的存在笃信不疑。“是啊，你是个疯了心的流浪汉，尼克，可你要是肯出去闯闯，我这儿有你的位子。”
 
-这话引出一场众人的议论，夹着几句粗鄙的打趣，还有对戴维斯师傅那股认真劲儿的不痛不痒的揶揄。
+这话引出一场众人的议论，夹着几句粗鄙的打趣，还有对戴维斯先生那股认真劲儿的不痛不痒的揶揄。
 
 卡文迪什亮着眼睛听这一席高谈，时不时试着插上一两句，不久便说起自己的打算。他有三条船正在整装，预备远征西印度，正急着一心追随摆在他面前的英勇榜样。尼古拉斯爵士祝他一路顺风，又为他这趟冒险干了一杯。他发觉小理查德·霍金斯那双庄重的、若有所思的灰眼睛正望着自己，便朝他抛去一句俏皮话，小理查德红了脸，笑了。
 
 “这奶娃娃也随你出海，德雷克？”尼古拉斯爵士说。“唉哟！我上回离开他时，他还没脱襁褓呢！”
 
-“是啊，是啊。”德雷克说。“这些霍金斯家的人全是一个模子——生来就该吃海上饭。你在普利茅斯同老霍金斯师傅谈过了么？”
+“是啊，是啊。”德雷克说。“这些霍金斯家的人全是一个模子——生来就该吃海上饭。你在普利茅斯同老霍金斯先生谈过了么？”
 
 “长谈了一场，就着一大杯上好的啤酒。我听说，了不起的约翰越发了不起了，理查德。”
 
@@ -3140,7 +3140,7 @@ But it was not until much later, when these two sat alone in the empty room, ove
 
 “为那个好日子干一杯！”博瓦莱说。
 
-弗罗比舍插进来打听博瓦莱的打算；戴维斯师傅从一盘鳗鱼跟前回过神来，攥起拳头捶着桌子，大声邀博瓦莱随他一同出海去找西北航道。
+弗罗比舍插进来打听博瓦莱的打算；戴维斯先生从一盘鳗鱼跟前回过神来，攥起拳头捶着桌子，大声邀博瓦莱随他一同出海去找西北航道。
 
 博瓦莱一笑岔开，给了弗罗比舍一个含糊其辞的回答。德雷克又斜眼看了过来。
 
@@ -3418,7 +3418,7 @@ The Marquis, a wiry, resplendent personage, no more than a year older than Beauv
 
 博瓦莱在塞纳河边赁了一处舒舒服服的住处。他自己住得再合意不过，约书亚却阴沉着脸直咕哝，把每一个上门来凑趣饮酒的客人都看成天主教的凶手。他说，圣巴托罗缪之夜的旧事，如今还活生生印在一个地道英国人的心里呢。
 
-这位侯爵生得精瘦矫健，通身光彩照人，只比博瓦莱年长一岁。他风风火火地闯进房来，把亲族一把搂进怀里，紧紧抱住，口中发出一长串恰如其分的惊叹与嗔怪。博瓦莱许久都谈不到正事上：侯爵要说的话太多，要问的话太多，要追忆的荒唐往事也太多。好在此行的来意终究被问了起来，两人这才短兵相接。侯爵一听尼古拉斯爵士要的是一份进入西班牙的法国通行证，先是绝望地双手一摊，嚷道：“不可能！”半个钟头之后，他说：——“好吧，好吧，或许成！可这是疯癫，这是造假，你向我讨这个，真是个不成器的家伙！”不出一个星期，他把通行证送来了；博瓦莱问他是怎么设法弄到手的，他只答一声：“啊哈！”那证件准许一位加斯东·德·博瓦莱先生（M. Gaston de Beauvallet）出国游历。博瓦莱打听到这位加斯东是侯爵的堂兄弟，不由得呵呵直乐。
+这位侯爵生得精瘦矫健，通身光彩照人，只比博瓦莱年长一岁。他风风火火地闯进房来，把亲族一把搂进怀里，紧紧抱住，口中发出一长串恰如其分的惊叹与嗔怪。博瓦莱许久都谈不到正事上：侯爵要说的话太多，要问的话太多，要追忆的荒唐往事也太多。好在此行的来意终究被问了起来，两人这才短兵相接。侯爵一听尼古拉斯爵士要的是一份进入西班牙的法国通行证，先是绝望地双手一摊，嚷道：“不可能！”半个钟头之后，他说：“好吧，好吧，或许成！可这是疯癫，这是造假，你向我讨这个，真是个不成器的家伙！”不出一个星期，他把通行证送来了；博瓦莱问他是怎么设法弄到手的，他只答一声：“啊哈！”那证件准许一位加斯东·德·博瓦莱先生（M. Gaston de Beauvallet）出国游历。博瓦莱打听到这位加斯东是侯爵的堂兄弟，不由得呵呵直乐。
 
 ===Original===
 “But look you, my friend!” the Marquis cautioned him. “Do not stumble upon our Ambassador, for he knows Gaston well, and us all. I caution you, be wary! Ah, but to travel into Spain at all! And with that name! Madness! Unutterable folly!”
@@ -3858,7 +3858,7 @@ The roads called forth curses from Joshua, struggling with the led sumpter. Year
 
 “把你那条舌头给我看牢了，”博瓦莱厉声道。“别叫我再听见什么英格兰人。是，这是个荒瘠的国度。那么，倘若有信使要赶急脚——比如说，赶到边境去——能走多快？”
 
-“走不成的，主子，在这种路上，非把马跑垮不可。照我说，这就是个黑暗时代的国度。您想想老爷在奥尔雷斯顿给自己盖的那座漂亮庄宅，再瞧瞧这些阴森森的要塞！”他说的是几英里前来路上望见的一座阴郁的城堡，说着打了个寒噤。“不，我不喜欢这地方。它绷着一张凶脸，主子！您记住我的话，它绷着一张凶脸呢！”
+“走不成的，主子，在这种路上，非把马跑垮不可。照我说，这就是个黑暗时代的国度。您想想老爷在阿尔雷斯顿给自己盖的那座漂亮庄宅，再瞧瞧这些阴森森的要塞！”他说的是几英里前来路上望见的一座阴郁的城堡，说着打了个寒噤。“不，我不喜欢这地方。它绷着一张凶脸，主子！您记住我的话，它绷着一张凶脸呢！”
 
 ===Original===
 
@@ -3946,7 +3946,7 @@ At that Beauvallet raised his black brows delicately. Maybe he thought it more i
 
 那秘书也躬身还礼，伸出手来。“我自会将信呈交陛下，先生。”
 
-一听这话，博瓦莱把两道黑眉毛微微一挑。或许是觉得这样做更合戏路，或许是嫌这厮胆子忒大，又或许不过是想亲眼见一见这位名闻遐迩的腓力，总之他温言道：“我的指令是，先生，这些信件须得呈进陛下的御手亲接。”
+一听这话，博瓦莱把两道黑眉毛微微一挑。或许是觉得这样做更合戏路，或许是出于他本人的胆大妄为，又或许不过是想亲眼见一见这位名闻遐迩的腓力，总之他温言道：“我的指令是，先生，这些信件须得呈进陛下的御手亲接。”
 
 ===Original===
 
@@ -4054,7 +4054,7 @@ Joshua was anxiously awaiting his master’s return, and heaved a large sigh of 
 
 唐·迪亚斯看来深得国王信任，因为除了一些最无关痛痒的问题，他一概不问。他有一副卡斯蒂利亚人持重讲礼的做派，恳请骑士但凡有所需，尽管找他。他陪着博瓦莱穿过重重回廊，来到一条长廊，那里聚着为数可观的绅士们，他把来客一丝不苟地向在场诸人一一引见。这位骑士是法兰西宫廷来的一位绅士，出外游历以增广见闻。博瓦莱就这样被引荐进了当地的社交场。唐·迪亚斯邀请他当晚光临自己府上的聚会作陪，博瓦莱毫不迟疑地应承了。他在长廊里盘桓了一阵，同这些西班牙的显贵们谈笑，随后告辞。唐·迪亚斯送他到大厅，两人礼数周全地道了别。
 
-约书亚正焦急地候着主人回来，一见他进门，长长地舒了一口气。尼古拉斯爵士一屁股跌进椅子里。“上帝之死啊，好一座宫廷！”他说。随即他放声大笑。“好一个国王！好一尊刻出来似的国王！方才要是有人在他耳边悄声说一句*埃尔·博瓦莱*！单瞧他惊跳那一下也值了！”
+约书亚正焦急地候着主人回来，一见他进门，长长地舒了一口气。尼古拉斯爵士一屁股跌进椅子里。“上帝之死啊，好一座宫廷！”他说。随即他放声大笑。“好一个国王！好一尊刻出来似的国王！方才要是有人在他耳边悄声说一句埃尔·博瓦莱！单瞧他惊跳那一下也值了！”
 
 ===Original===
 
@@ -4074,7 +4074,7 @@ Joshua was anxiously awaiting his master’s return, and heaved a large sigh of 
 
 “上帝保佑如此才好，先生，”约书亚阴郁地说。
 
-“宽心吧，小子：再过短短三个星期，*冒险号*就会巡弋到咱们知道的那个走私港外海，每夜悄悄贴近海岸，守望我的信号。”
+“宽心吧，小子：再过短短三个星期，冒险号就会巡弋到咱们知道的那个走私港外海，每夜悄悄贴近海岸，守望我的信号。”
 
 ===Original===
 
@@ -4286,7 +4286,7 @@ A lady came up on the arm of her husband to claim his attention. Beauvallet drew
 
 一位夫人挽着丈夫的手臂走上前来，劳他分神照应。博瓦莱感激地退开了。倘若上天容他看上一眼德·洛维尼埃尔次日发往国内的信上添的那段附言，他的胆色说不定也要为之动摇。
 
-“*倘蒙查明*，”阁下大人写道，“*当今公爵的表亲、那位克洛德·德·吉斯骑士（Chevalier Claude de Guise）年岁几何，我将不胜欣慰。凡您能探得的消息，望一并见告，尤其是他生得何等品貌、身量几许、五官何似。您可靠的朋友，亨利·德·洛维尼埃尔。*”
+“*倘蒙查明*，”阁下大人写道，“*当今公爵的表亲、那位克劳德·德·吉斯骑士年岁几何，我将不胜欣慰。凡您能探得的消息，望一并见告，尤其是他生得何等品貌、身量几许、五官何似。您可靠的朋友，亨利·德·洛维尼埃尔。*”
 
 ## X / 第十章
 
@@ -4510,7 +4510,7 @@ Sir Nicholas turned quickly, but the lady who stood looking in was not Dominica.
 
 这种空洞乏味的客套对答直听得博瓦莱不耐烦起来，幸而外头砾石步道上一阵响动打了岔。长窗前光影一暗，接着传来女士裙裾轻轻的窸窣声。
 
-尼古拉斯爵士急忙转身，站在门口往里望的却不是多米尼卡。这是位高大的妇人，身段丰腴流畅，穿一袭紫色莫查多（mochado）绣花裙，华贵极了。头发挽得极尽夸张，走进来时裙撑两边蹭着窗框，皱领在她脑后高高竖起。她确乎生得俊俏，若不是年岁渐增使她发福，从前想必是个美人。嘴角噙着一丝浅笑，一双倦眼下的杏眼也含着笑意。那若有若无的笑意透着一种悲悯的谐趣，仿佛这位夫人冷眼看着她的世界，只觉得它愚蠢。她举止从容，像个永远不会着急的人，尽管那裙撑笨拙累赘，她走起路来自有一种懒洋洋的优雅。
+尼古拉斯爵士急忙转身，站在门口往里望的却不是多米尼卡。这是位高大的妇人，身段丰腴流畅，穿一袭紫色摩哈多（mochado）绣花裙，华贵极了。头发挽得极尽夸张，走进来时裙撑两边蹭着窗框，皱领在她脑后高高竖起。她确乎生得俊俏，若不是年岁渐增使她发福，从前想必是个美人。嘴角噙着一丝浅笑，一双倦眼下的杏眼也含着笑意。那若有若无的笑意透着一种悲悯的谐趣，仿佛这位夫人冷眼看着她的世界，只觉得它愚蠢。她举止从容，像个永远不会着急的人，尽管那裙撑笨拙累赘，她走起路来自有一种懒洋洋的优雅。
 
 “啊，骑士先生！贱内——贝阿特丽丝夫人，”唐·罗德里格斯说。他称呼夫人时嗓音里带着一丝慌乱，仿佛对她存着活生生的敬畏。“我的爱人，请容我为你引见一位初到马德里的贵客——德·吉斯骑士先生。”
 
@@ -5154,7 +5154,7 @@ Don Diego spoke before she could reply. “My cousin does not dance, señor.”
 
 多米尼卡缓缓摇着扇子的那只手，微微一滞。好一场玩火的把戏！哦，他真是疯了，疯得神魂颠倒，疯得让人心醉！
 
-“恭喜您，”唐·迭戈说。“请容我为您在*库朗特舞*（coranto）中寻一位舞伴。”
+“恭喜您，”唐·迭戈说。“请容我为您在库朗特舞（coranto）中寻一位舞伴。”
 
 尼古拉斯爵士转过身。“我则要恳请多米尼卡小姐的手，”他说。
 
@@ -5204,7 +5204,7 @@ Don Diego seemed to recollect himself. He recovered his *sosiego* and bowed. “
 
 贝阿特丽丝出面，替这尴尬的一刻解了围。她的扇子拂过多米尼卡的肩头。“听我一句，亲爱的，跟骑士去吧。决心这东西，生来就是给人破的。”
 
-唐·迭戈似乎回过神来。他找回了他的*静定*，躬身一礼。“我运气不如骑士，表妹。今晚稍后，我再来请你。”
+唐·迭戈似乎回过神来。他找回了他的静定，躬身一礼。“我运气不如骑士，表妹。今晚稍后，我再来请你。”
 
 “随您便，表哥。”多米尼卡朝博瓦莱的脸飞快抬眼一瞥，又垂下目光。她顺从手上那股牵引，随他穿过大厅，走进舞厅。
 
@@ -5360,9 +5360,9 @@ It seemed an age before the house was quiet, and all lights put out. Dominica se
 
 “别把心丢在他身上，亲爱的，”姑母懒洋洋地说。“法国男人薄情得很，何况我看这一位早订过亲了。”
 
-“是的，他自己也是这么说的，”多米尼卡答道。一个促狭的小鬼撺掇她添上一句：——“那么我表哥就不必为他吃醋了，夫人。”
+“是的，他自己也是这么说的，”多米尼卡答道。一个促狭的小鬼撺掇她添上一句：“那么我表哥就不必为他吃醋了，夫人。”
 
-“迭戈爱慕你爱得太深，哪个男人多看你两眼，他都免不了要吃醋，”比阿特丽斯（Doña Beatrice）说，话音里带着一丝冷嘲。
+“迭戈爱慕你爱得太深，哪个男人多看你两眼，他都免不了要吃醋，”贝阿特丽丝（Doña Beatrice）说，话音里带着一丝冷嘲。
 
 ===Original===
 “Or is he in love with my money?” asked Dominica sweetly.
@@ -5380,7 +5380,7 @@ Dominica dropped a curtsy. “I don’t think it, señora.”
 ===Chinese===
 “还是说，他爱的是我的钱？”多米尼卡甜甜地问。
 
-“爱得厉害呢，亲爱的。我们个个都爱。”看来什么都搅不乱比阿特丽斯的从容。她从椅子里站起身，拍了拍侄女的脸颊。“别再这么闭门不出了，孩子。你也该出去露露脸了。还要记住，咱们不久就要离开这座烦人的城，去寻一点清静安宁。”
+“爱得厉害呢，亲爱的。我们个个都爱。”看来什么都搅不乱贝阿特丽丝的从容。她从椅子里站起身，拍了拍侄女的脸颊。“别再这么闭门不出了，孩子。你也该出去露露脸了。还要记住，咱们不久就要离开这座烦人的城，去寻一点清静安宁。”
 
 多米尼卡垂着眼帘，一口气却屏在了喉咙里。“好的，夫人，”她恭顺地说。“可咱们当真要离开马德里？”
 
@@ -5388,7 +5388,7 @@ Dominica dropped a curtsy. “I don’t think it, señora.”
 
 多米尼卡屈膝行了一礼。“我不这么指望，夫人。”
 
-“不指望？可你可以试着指望呀，亲爱的。”比阿特丽斯迈着迟缓的步子走了出去，一分钟后，远处一扇门合上了。
+“不指望？可你可以试着指望呀，亲爱的。”贝阿特丽丝迈着迟缓的步子走了出去，一分钟后，远处一扇门合上了。
 
 ===Original===
 Dominica sat down by the fire to wait. Presently she heard her aunt’s tirewoman pass by her door to the stairs that led to the servants’ quarters above. Don Rodriguez, coming up from downstairs, called a good night to his son, and went into his room. But Don Diego must needs go into his closet, and stay there for what seemed an interminable time to his impatient cousin. At length he came out, and went across the hall to his bedchamber. Dominica heard him speak sharply to his man, and shut the door with a snap. There was silence for a while, and then the same door opened and shut again: his servant had put Don Diego to bed at last.
@@ -5556,7 +5556,7 @@ For a moment he held her closely embraced, cheek to cheek. Then he let her go, b
 “I hate him!” she said. “I have told my aunt I will never, never wed with him, but she—Nicholas, you do not know her! She smiles, and nods, and agrees with me, but she is like a rock! She frightens me, Nicholas. She is so quiet, and it is like a fate pursuing one! Yes, I am afraid, I!”
 
 ===Chinese===
-他猛地俯身吻她，她几乎还没回过神来。他依旧紧紧搂着她，声音里带着逗弄的调子问：——“那么，我到底能不能把你变成一个英国女人呢，我的小鸟儿？”
+他猛地俯身吻她，她几乎还没回过神来。他依旧紧紧搂着她，声音里带着逗弄的调子问：“那么，我到底能不能把你变成一个英国女人呢，我的小鸟儿？”
 
 她点了点头。“只要你带我走，”她说。“带我离开这儿！去哪儿都行！”
 
@@ -5578,7 +5578,7 @@ She gasped. “Are you a wizard, then? Tell me, how?”
 ===Chinese===
 “用不着怕，”他说。“记住有我在你近旁，打起精神来。眼下的问题是，怎么把你神不知鬼不觉地带走？”
 
-“你是怎么来的？”她问。“乘*冒险号*——停在那个渔村？”
+“你是怎么来的？”她问。“乘冒险号——停在那个渔村？”
 
 “不，从边境大摇大摆过来的，还带着呈给腓力国王的文书，”他答道。
 
@@ -5596,7 +5596,7 @@ She sat straight on the faldstool. “Nay, but listen, Señor Nicholas! We leave
 “Fiend seize the princox!” Beauvallet said. “North of Burgos? It will serve, it will serve.”
 
 ===Chinese===
-她在小凳上坐直了身子。“不，你听着，尼古拉斯先生！我们很快就要离开马德里了——不知道哪一天，但快了。比阿特丽斯今晚是这么跟我说的，还指望我到了乡下，会比在这儿更喜欢迭戈。我们往北去，去布尔戈斯（Burgos）附近的瓦斯科诺萨。不知道哪天动身，可比阿特丽斯巴不得越快越好。”
+她在小凳上坐直了身子。“不，你听着，尼古拉斯先生！我们很快就要离开马德里了——不知道哪一天，但快了。贝阿特丽丝今晚是这么跟我说的，还指望我到了乡下，会比在这儿更喜欢迭戈。我们往北去，去布尔戈斯（Burgos）附近的瓦斯科诺萨。不知道哪天动身，可贝阿特丽丝巴不得越快越好。”
 
 “那愿上帝赐福她！又是什么绊住了她？”
 
@@ -5616,7 +5616,7 @@ She looked eagerly up at him. “It is not more than a day and a night from the 
 ===Chinese===
 她急切地仰起脸看他。“那儿离海边不过一天一夜的路程，可他们会把我看得很紧。你办得到么，尼古拉斯？”
 
-“办得到，办得到，心肝。别怕。*冒险号*会在你晓得的那座港外停泊着，只要运气不弃我们，就能平平安安地成事。”他走到窗边，把帘幕拉开一条缝。“天蒙蒙亮了，孩子。我必须走了。”他回到她跟前，握住她的双手。“寻路的法子交给我，小宝贝。只消让我能见得着你，必要的时候能跟你说上一句话。我落脚在旭日客栈，你要找我就到那儿，约书亚跟着我，可以替你传信。这座城我已走动过一些地方，可哪一家宅子里都遇不上你。你自己也收着些，别出门，亲爱的。”
+“办得到，办得到，心肝。别怕。冒险号会在你晓得的那座港外停泊着，只要运气不弃我们，就能平平安安地成事。”他走到窗边，把帘幕拉开一条缝。“天蒙蒙亮了，孩子。我必须走了。”他回到她跟前，握住她的双手。“寻路的法子交给我，小宝贝。只消让我能见得着你，必要的时候能跟你说上一句话。我落脚在旭日客栈，你要找我就到那儿，约书亚跟着我，可以替你传信。这座城我已走动过一些地方，可哪一家宅子里都遇不上你。你自己也收着些，别出门，亲爱的。”
 
 “我本就不想出门。那种日子已经过去了。星期一我要随姑母去唐·阿隆索·德·阿莱佩罗（Don Alonso de Alepero）府上。你会去么？”
 
@@ -5694,7 +5694,7 @@ Don Diego, watchful in the background, was swift to interpose his presence, but 
 
 迭戈在一旁虎视眈眈，赶忙插身过来，却没讨到什么便宜。
 
-“啊，我婚礼上的良朋！”尼古拉斯爵士说道，态度极其温文。“您来得正是时候，先生。比阿特丽斯正在找您呢。我们可不能把您绊住。”
+“啊，我婚礼上的良朋！”尼古拉斯爵士说道，态度极其温文。“您来得正是时候，先生。贝阿特丽丝正在找您呢。我们可不能把您绊住。”
 
 “我母亲找我，先生？”迭戈说道，眼里怒瞪着不肯相信的神气。
 
@@ -5760,7 +5760,7 @@ His eyes were warm with amusement. “Let me hear your plot, little contriver.�
 
 “那您就别笑话我——强盗，”她回敬道。“唐·米格尔·德·托瓦尔就要进城来了，他是我娘家的舅父，我敢肯定他有心让我做他儿子米格尔的媳妇。”她煞有见识地点点头，抿紧了嘴唇。
 
-“她多么受人追捧啊！”尼古拉斯爵士惊叹道。“果然，非得有个强盗才赢得着她。
+“她多么受人追捧啊！”尼古拉斯爵士惊叹道。“果然，非得有个强盗才赢得着她。”
 
 ===Original===
 A dimple quivered. “Maybe, señor. Now I think it would not suit my good aunt to have me throw myself upon Don Miguel’s protection, for he has influence with the King, and he might well get an injunction to have me away from the Carvalhos. I think, Señor Nicholas, that if I were to talk roundabout a little they would be very glad to bear me away to Vasconosa, out of reach of Don Miguel. And there marry me, doubtless, but you will be at hand.”
@@ -5790,7 +5790,7 @@ Don Diego made what speed he could next day, when he offered Dominica his hand a
 
 “我这个表妹，死活不肯把亲事放在心上！”迭戈说。“倒乐意让那个法国浮浪子弟在她耳边灌甜言蜜语。您给我记着！”
 
-“她当然乐意，”比阿特丽斯附和道。“毫无疑问，那个人手段伶俐得很。你要是多几分他那样的品性，我的儿，你追她就能快些。”
+“她当然乐意，”贝阿特丽丝附和道。“毫无疑问，那个人手段伶俐得很。你要是多几分他那样的品性，我的儿，你追她就能快些。”
 
 第二天，迭戈能多快便多快地行动起来，向多米尼卡求了婚，把自己的心和手一并奉上，说得恳切热烈。她从这里面看到了机会，立刻一把抓住。迭戈被请把心和手都另投别处；他求得更急了，竟壮起胆子想强吻她。她一扭身挣脱他的掌握，登时大发雷霆，气冲冲地跑去找她姑母。
 
@@ -5800,7 +5800,7 @@ Doña Beatrice was confronted by Flaming Indignation in a charming form, and bli
 “Señora!” broke out Dominica, panting over it. “I have to complain of my cousin! I thought you had understood me very well when I told you that I had no mind to wed with him, yet today I am to be teased, it seems, by his demanding of my hand, and more beside! Ah, more indeed!” Her eyes flashed sparks, her tongue darted its rage. “Your son, señora, dares to lay hands on me! I am to be mauled like any kitchen-wench! I! I say it is not to be borne, señora, nor will I bear it. This is no way to go to work with me. You must learn, señora, and your son with you that I am not to be so entreated, no, not I! And if you will not learn, then my uncle of Tobar shall hear of it. What, am I﻿—Rada y Sylva!﻿—to have easy kisses thrust on me, hateful fondlings, unmannerly hugs? No, señora, no!” Her cheeks flew storm signals; she had her hands clenched hard at her sides.
 
 ===Chinese===
-比阿特丽斯面前，站着一位千娇百媚、怒焰腾腾的姑娘，她朝她眨了眨眼。
+贝阿特丽丝面前，站着一位千娇百媚、怒焰腾腾的姑娘，她朝她眨了眨眼。
 
 “夫人！”多米尼卡爆发了，连气都喘不匀。“我要告我表哥的状！我原以为，我告诉过您我不肯嫁他，您已经听得明明白白，谁知今天他竟来纠缠，向我求婚，还外加别的！啊，别的还多着呢！”她眼里火星直冒，舌头把怒火一道道甩出来。“您的儿子，夫人，竟敢对我动手动脚！我竟要像个灶下丫头似的任人作践！我！我说这忍无可忍，夫人，我也决不忍。这不是对付我的法子。您必须明白，夫人，连您那儿子也得明白，我不是任人这样摆布的，不，我不是！您若不肯明白，那我托瓦尔的舅父自有耳闻。什么，难道我——拉达-席尔瓦家的人！——就该让人把轻薄的吻硬塞过来，还有那些可憎的抚弄、无礼的搂抱？不，夫人，不！”她双颊升起风暴的信号，双手在身侧攥得死紧。
 
@@ -5814,11 +5814,11 @@ Real anger leaped up; my lady seemed to grow taller with it, a very goddess. “
 “Señora, be assured of this, that any bridegroom were less distasteful to me than your son!” said Dominica.
 
 ===Chinese===
-比阿特丽斯把手头读着的诗集搁到一旁，扇子却还在扇。她从倦怠的眼帘底下细细打量。“好啊，你这火气可不小，”她说。“可这一通发作，又有什么要紧？你若不喜欢迭戈的吻，我给你的主意是赶紧嫁给他，因为只要他还有半分像我儿子，凡是一开口就能讨到的东西，他很快就不稀罕了。”
+贝阿特丽丝把手头读着的诗集搁到一旁，扇子却还在扇。她从倦怠的眼帘底下细细打量。“好啊，你这火气可不小，”她说。“可这一通发作，又有什么要紧？你若不喜欢迭戈的吻，我给你的主意是赶紧嫁给他，因为只要他还有半分像我儿子，凡是一开口就能讨到的东西，他很快就不稀罕了。”
 
 真怒腾地升起；小姐仿佛因之长高了几分，俨然一尊女神。“这是侮辱我！下作话，夫人！不要脸的话！好啊，听说我舅父就要进城来了，来得正是时候！您以为，夫人，他会赞成您替我打的算盘么？您当真以为会么？”
 
-“我不以为，”比阿特丽斯耐着性子说。“我想他对你也自有几番小小的打算，亲爱的，不过请相信我，他的打算同我的只有一处不同：他要换一换你新郎的名字。”
+“我不以为，”贝阿特丽丝耐着性子说。“我想他对你也自有几番小小的打算，亲爱的，不过请相信我，他的打算同我的只有一处不同：他要换一换你新郎的名字。”
 
 “夫人，请您放明白些，随便哪一位新郎，都比您儿子不那么叫我厌恶！”多米尼卡说。
 
@@ -5836,7 +5836,7 @@ Real anger leaped up; my lady seemed to grow taller with it, a very goddess. “
 
 “吉斯骑士！”多米尼卡勃然喊道。“吉斯骑士与我什么相干？您别拿这话搪塞我，夫人！我要您一句痛快话：您肯不肯给我表哥另寻一位新娘？”
 
-“我还以为我们彼此更明白些呢，亲爱的，”比阿特丽斯抱怨道。“我当然不寻。”
+“我还以为我们彼此更明白些呢，亲爱的，”贝阿特丽丝抱怨道。“我当然不寻。”
 
 “那我托瓦尔的舅父就要听个分晓了，夫人。这是您逼我的。他若以为我甘心为卡瓦略家的利益效力，他自会知道并非如此。”
 
@@ -5844,13 +5844,13 @@ Real anger leaped up; my lady seemed to grow taller with it, a very goddess. “
 Doña Beatrice went on fanning herself; her smile broadened. “How foolish of you to warn me, my dear!” she remarked. “You should not let yourself be in such a passion. You show me your defences, which is quite ridiculous of you. I fear you will never win in a battle of wits with me. Now had you curbed your temper, my dear, you would have carried out this plan of yours in secret, and discomposed me sadly. I should certainly have respected you.” She picked up the book of poems again, and began to find her place in it. “Of course you will be away from Madrid by the time Tobar enters it.”
 
 ===Chinese===
-比阿特丽斯继续扇着扇子；笑容加深了。“你这样预先警告我，多傻呀，亲爱的！”她说。“你不该让自己发这么大的火。你把自己的守备亮给我看了，这实在可笑得很。恐怕你同我斗智，永远赢不了。倘若你压住了性子，亲爱的，你就会悄悄地施行你这个计划，叫我好生狼狈。那我一定还会敬重你。”她重新拿起那本诗集，找起方才读到的地方。“等托瓦尔进城的时候，你当然早已不在马德里了。”
+贝阿特丽丝继续扇着扇子；笑容加深了。“你这样预先警告我，多傻呀，亲爱的！”她说。“你不该让自己发这么大的火。你把自己的守备亮给我看了，这实在可笑得很。恐怕你同我斗智，永远赢不了。倘若你压住了性子，亲爱的，你就会悄悄地施行你这个计划，叫我好生狼狈。那我一定还会敬重你。”她重新拿起那本诗集，找起方才读到的地方。“等托瓦尔进城的时候，你当然早已不在马德里了。”
 
 ===Original===
 Dominica knew those sleepy eyes watched her still. There was no saying what Doña Beatrice suspected, what traps she might be laying. The girl let her eyes fall, bit her lips, moved a hand amongst the laces at her bosom as though she were agitated. Her wits against her aunt’s? She was very content to set them up for a battle; played her little comedy better even than she knew. “Aunt!” She pretended to seek for words, put her hands together as though she would clasp them, moved them apart again. Her eyes lifted; she tossed up her head. “And I will still find means to let him know how you use me!” she cried. “You may do as you please, señora, but you will not induce me to wed with Don Diego!” She judged that to be enough: there had been sufficient childish petulance in her voice to satisfy her aunt. She flung round on her heel, and ran out.
 
 ===Chinese===
-多米尼卡知道，那双惺忪的眼睛还在盯着她。比阿特丽斯究竟疑到了什么，又在布什么圈套，全无从捉摸。姑娘垂下眼帘，咬住嘴唇，一只手在胸前的花边间挪动，一副心绪不宁的样子。拿她的机心同姑母的对阵么？她巴不得摆开这一场仗；她这出小小的喜剧，演得比自己知道的还要好。“姑母！”她装作找不着话说，双手合拢作欲握状，又缓缓分开。眼睛抬起来；头一扬。“我还是会有法子，让他知道您是怎么待我的！”她喊道。“您爱怎么办就怎么办，夫人，可您休想劝我嫁给迭戈！”她估量这已经够了：声音里那股孩子气的赌气劲儿，足以让姑母称心。她脚跟一旋，跑了出去。
+多米尼卡知道，那双惺忪的眼睛还在盯着她。贝阿特丽丝究竟疑到了什么，又在布什么圈套，全无从捉摸。姑娘垂下眼帘，咬住嘴唇，一只手在胸前的花边间挪动，一副心绪不宁的样子。拿她的机心同姑母的对阵么？她巴不得摆开这一场仗；她这出小小的喜剧，演得比自己知道的还要好。“姑母！”她装作找不着话说，双手合拢作欲握状，又缓缓分开。眼睛抬起来；头一扬。“我还是会有法子，让他知道您是怎么待我的！”她喊道。“您爱怎么办就怎么办，夫人，可您休想劝我嫁给迭戈！”她估量这已经够了：声音里那股孩子气的赌气劲儿，足以让姑母称心。她脚跟一旋，跑了出去。
 
 ===Original===
 Doña Beatrice went on reading her poems. At dinner, some hours later, she spoke to her husband in a slow, lazy voice, and with a glance of amusement at Dominica. “I find, señor,” she said, “that these heats tax me too much. Madrid becomes insupportable.”
@@ -5860,7 +5860,7 @@ Don Rodriguez was all solicitude at once, wondering fussily what might be done t
 Don Diego looked sharply; Dominica kept her eyes down. She judged from her aunt’s faintly derisive tone that she had ascertained the date of Tobar’s arrival in Madrid. She could have wished it had been nearer, since every day Sir Nicholas spent in Madrid added to his danger. There could be no peace for her while he stayed. A grim fear stalked beside her; every day she dreaded to hear of his capture; every time she saw him his very carelessness brought her heart into her mouth. There was a price to be paid by the lady who was loved by Mad Nicholas.
 
 ===Chinese===
-比阿特丽斯继续读她的诗。几个钟头后用晚餐时，她慢吞吞、懒洋洋地对丈夫开了口，还朝多米尼卡投去有趣的一瞥。“我发现，先生，”她说，“这种种火气太耗我的心神。马德里叫人待不下去了。”
+贝阿特丽丝继续读她的诗。几个钟头后用晚餐时，她慢吞吞、懒洋洋地对丈夫开了口，还朝多米尼卡投去有趣的一瞥。“我发现，先生，”她说，“这种种火气太耗我的心神。马德里叫人待不下去了。”
 
 唐·罗德里格斯登时满心关切，急叨叨地琢磨着有什么法子能给夫人解乏。她打断了他的话。“我有个比您这些主意更简单的方子，先生。我要先你们一步去瓦斯科诺萨。”她顿了顿，把一碟糖点心拉到跟前。“今天是星期二，”她说。“就定在从今天算起的一个星期，如何？”
 
@@ -5876,13 +5876,13 @@ She wondered whether she dared tell him that she was to leave Madrid that next w
 Having got the information he wanted Sir Nicholas soon took his leave. There was some idle play between him and Doña Beatrice; Dominica had to bite her lip to keep from smiling. Sir Nicholas humoured Doña Beatrice to the top of her bent, whispered his audacities into her receptive ear, and showed his watchful lady very plainly that he knew well what way to use with her sex. But even as he devoutly kissed Doña Beatrice’s large white hand he shot a rueful, laughing look at Dominica, as though to deprecate her silent reproof.
 
 ===Chinese===
-当天晚上，他又来拜会比阿特丽斯。看来他同比阿特丽斯本有个约会；她借过他一部骑士传奇，他来还书，便留下同她讲起法语来。
+当天晚上，他又来拜会贝阿特丽丝。看来他同贝阿特丽丝本有个约会；她借过他一部骑士传奇，他来还书，便留下同她讲起法语来。
 
 他这份胆大包天简直没有边了，多米尼卡想。她退到窗边，见他把一句恭维话像下战书似的朝她抛来，便板起脸孔。她做出一副端严闺秀受了冒犯的模样；只有他才知道，她那责备的眼色，责的是他的鲁莽放肆，不是他的殷勤。
 
 她盘算着敢不敢告诉他，下个星期她就要离开马德里了。她正在心里搜罗一句听着足够无关痛痒的话，姑母却抢先替她说了出来。
 
-把想知道的弄到手之后，尼古拉斯爵士不久便起身告辞。他同比阿特丽斯之间还有一番信口的调笑；多米尼卡只得咬住嘴唇，才没有笑出来。尼古拉斯爵士把比阿特丽斯奉承到十二分，把那些胆大包天的悄悄话灌进她那只爱听的耳朵，也让他那位警惕的意中人看得明明白白：对付她们女人，他深谙门道。可就在他虔虔诚诚地吻着比阿特丽斯那只肥白的素手时，他朝多米尼卡这边抛来一个又抱歉又含笑的眼色，仿佛在告罪于她无言的嗔怪。
+把想知道的弄到手之后，尼古拉斯爵士不久便起身告辞。他同贝阿特丽丝之间还有一番信口的调笑；多米尼卡只得咬住嘴唇，才没有笑出来。尼古拉斯爵士把贝阿特丽丝奉承到十二分，把那些胆大包天的悄悄话灌进她那只爱听的耳朵，也让他那位警惕的意中人看得明明白白：对付她们女人，他深谙门道。可就在他虔虔诚诚地吻着贝阿特丽丝那只肥白的素手时，他朝多米尼卡这边抛来一个又抱歉又含笑的眼色，仿佛在告罪于她无言的嗔怪。
 
 ===Original===
 He came to take his leave of her; she was on tenterhooks at what his mad humour might prompt him to say or do, and curtsied very stiffly. She would not look at him as she held out her hand. It lay in his, held firmly, but he did not kiss it at once. His voice sounded, brimful of teasing mischief, “But how she is cold!” he said.
@@ -5898,7 +5898,7 @@ She tried to draw her hand away; she was near to boxing his ears.
 
 她想把手抽回来；差一点就要掴他的耳光。
 
-“我亲爱的骑士，你吓着我的侄女了，”比阿特丽斯说道，觉得有趣。“她不习惯你们法国派头。在西班牙，我们行事可不来这么孟浪。”
+“我亲爱的骑士，你吓着我的侄女了，”贝阿特丽丝说道，觉得有趣。“她不习惯你们法国派头。在西班牙，我们行事可不来这么孟浪。”
 
 “我把她吓着了么？她不肯看看我，照她会的那样，对我笑一笑么？”
 
@@ -5918,7 +5918,7 @@ He bent his head, and kissed her fingers. “Señorita, my heart is under your f
 
 他低下头，吻了吻她的手指。“小姐，我的心就踩在您的脚下。”
 
-“骑士，骑士，你可真是个轻薄鬼！”比阿特丽斯说。“方才我还当它踩在我脚下呢。”
+“骑士，骑士，你可真是个轻薄鬼！”贝阿特丽丝说。“方才我还当它踩在我脚下呢。”
 
 ===Original===
 Dominica got her hand free at last. Sir Nicholas turned to Doña Beatrice. “Ah, madame,” he said, “you are severe. But I have so many hearts.”
@@ -5930,7 +5930,7 @@ She laughed. “Ungallant, I protest! And is there ever a one among the many tha
 She raised her brows, willing to be entertained. “Ah? To whom this one?”
 
 ===Chinese===
-多米尼卡终于把手抽了回来。尼古拉斯爵士转向比阿特丽斯。“哎呀，夫人，”他说，“您太苛刻了。可我有的是心。”
+多米尼卡终于把手抽了回来。尼古拉斯爵士转向贝阿特丽丝。“哎呀，夫人，”他说，“您太苛刻了。可我有的是心。”
 
 她笑了。“对女人这样不客气，我要抗议！这许多颗里头，可有一颗能长久的么？噢，这些法国男人！”
 
@@ -5964,7 +5964,7 @@ But there was to be another traveller bound thitherwards of whom she knew nothin
 ===Chinese===
 姑母开始谈起即将成行的瓦斯科诺萨之旅。
 
-可还有一位旅客，也打定主意要往那边去，她对此一无所知。回到旭日客栈，尼古拉斯爵士把弄得到的地图都摊开，把沿途路程反反复复地琢磨。约书亚·迪莫克在旁看着，心里又有了点盼头，一边叠着衣裳，一边闷声闷气地对那件外衣说，这趟行程他们动身得越早越好。“可是，”他一面掸去一条马裤上的灰，一面说，“我不得不自问：*冒险号*要是不在那儿呢？将军不在船上，她能不能在西班牙水域保得平安，可就难说了。唉，症结就在这儿。”他觑着主人出神的侧影，叹了口气。“咱们可以在地图上做记号，这我认；也可以一段一段地念叨行程，这我也认；可是我认定——您给我记牢——咱们保不齐能有个好收场。哪怕贴我五十镑，我也宁愿安安稳稳待在家里。不用谁来告诉我，咱们准能到那个走私港。我斗胆说一句：任凭这些瞎了眼的西班牙人使绊子，那也办得到。可要是咱们到了那港口，却没有船等着，又如何？唉，那咱们就毁了。后半辈子就得在西班牙打发，而且也长不了，我敢打包票！一切都吊在*冒险号*身上，而*冒险号*出航还没有她的将军！唉，这整桩冒险大业，实在凶多吉少。”
+可还有一位旅客，也打定主意要往那边去，她对此一无所知。回到旭日客栈，尼古拉斯爵士把弄得到的地图都摊开，把沿途路程反反复复地琢磨。约书亚·迪莫克在旁看着，心里又有了点盼头，一边叠着衣裳，一边闷声闷气地对那件外衣说，这趟行程他们动身得越早越好。“可是，”他一面掸去一条马裤上的灰，一面说，“我不得不自问：冒险号要是不在那儿呢？将军不在船上，她能不能在西班牙水域保得平安，可就难说了。唉，症结就在这儿。”他觑着主人出神的侧影，叹了口气。“咱们可以在地图上做记号，这我认；也可以一段一段地念叨行程，这我也认；可是我认定——您给我记牢——咱们保不齐能有个好收场。哪怕贴我五十镑，我也宁愿安安稳稳待在家里。不用谁来告诉我，咱们准能到那个走私港。我斗胆说一句：任凭这些瞎了眼的西班牙人使绊子，那也办得到。可要是咱们到了那港口，却没有船等着，又如何？唉，那咱们就毁了。后半辈子就得在西班牙打发，而且也长不了，我敢打包票！一切都吊在冒险号身上，而冒险号出航还没有她的将军！唉，这整桩冒险大业，实在凶多吉少。”
 
 ===Original===
 Beauvallet looked up. “Peace, chewet! What ails you?”
@@ -5980,7 +5980,7 @@ Beauvallet looked up. “Peace, chewet! What ails you?”
 ===Chinese===
 博瓦莱抬起头来。“安静，小雀儿！你怎么啦？”
 
-“叫我心里不踏实的是这个，主人：您没法子得到音讯，知道*冒险号*到底在这些水域不在。”
+“叫我心里不踏实的是这个，主人：您没法子得到音讯，知道冒险号到底在这些水域不在。”
 
 “那么我的号令就这般时常有人不遵么？”
 
@@ -6352,7 +6352,7 @@ He did swift work there. Doublets, hose, boots, shirts were flung from the chest
 
 他在楼上手脚麻利。紧身上衣、裤袜、靴子、衬衣，一件件从窗边的箱笼里抛出来，几件胡乱塞进一只行囊，其余的任它摊在地上。
 
-“咱们这就来扮一回刁滑的恶仆，”约书亚给自己打气。“肩膀上顶着个脑袋，就是这点好处！”他寻到尼古拉斯爵士那只结实的钱箱，用匕首尖撬了开来。“对，事情就这么办。银子拿走，几份兴许用得着的文书也拿走，箱子留在这儿，替咱们招认这桩偷盗。哈，这是什么？”他展开吉斯骑士的通关文牒。“轻着点儿，约书亚，这份东西得留下来。我想咱们往后用不着它了，它倒十有八九能帮上尼古拉斯爵士。得叫人家认定，咱们翻遍了也没能寻着它。”他四下一望，瞧见自己先前从柜里扯出来的一件宽松的曼提利翁短外衣（mandilion），一把抓起。“我记得，是搁在口袋里的。那你就躺在那儿吧，但愿他们能找着你。”他把文牒塞进内袋，把外衣挂回柜子深处。“对，咱们寻过它，没寻着。兴许它日后还能救您一用呢，主人。”他从柜前退开。“振作，约书亚！一切终会好起来的。这就把这些衣裳收拾走。”他把尼古拉斯爵士的衣裳尽量打成自己扛得动的包，把首饰密密藏在自己身上，又闪身出去取他自己那些用得着的行头家什。仍旧没有卫兵前来查抄博瓦莱文书的动静。约书亚从窗口窥探，侧耳细听，只听得见楼下酒侍的嗓音，便缩回身来收尾。地板上齐齐整整立着两个包袱，可这好象还不足以叫约书亚·迪莫克称心。他接着动手，制造更彻底的劫掠场面，而且干得相当像样。一只被他腾空的小箱子，他偏要锁上，再砸开。一件旧紧身上衣、一双长袜、一只马靴，丢进去了事。“对，就是这么个路数。好个刁恶的奴才，竟洗劫主人的箱笼！主人，您往后说不定要谢天谢地，庆幸有我这么个仆人。”他退后一步，检阅这片狼藉。“好一锅大杂烩，我敢说！还缺什么？上帝之光啊！那口剑！”他一拍脑门，箭步上前，把兵器从墙柜深处请了出来。剑出来了，费拉拉之手铸的剑身，轻巧柔韧，十字护手笔直，双贝形的指护弓上錾着金。“我这一咬，必不落空！”约书亚道。“这我有数！”
+“咱们这就来扮一回刁滑的恶仆，”约书亚给自己打气。“肩膀上顶着个脑袋，就是这点好处！”他寻到尼古拉斯爵士那只结实的钱箱，用匕首尖撬了开来。“对，事情就这么办。银子拿走，几份兴许用得着的文书也拿走，箱子留在这儿，替咱们招认这桩偷盗。哈，这是什么？”他展开吉斯骑士的通关文牒。“轻着点儿，约书亚，这份东西得留下来。我想咱们往后用不着它了，它倒十有八九能帮上尼古拉斯爵士。得叫人家认定，咱们翻遍了也没能寻着它。”他四下一望，瞧见自己先前从柜里扯出来的一件宽松的曼提利翁短外衣（mandilion），一把抓起。“我记得，是搁在口袋里的。那你就躺在那儿吧，但愿他们能找着你。”他把文牒塞进内袋，把外衣挂回柜子深处。“对，咱们寻过它，没寻着。兴许它日后还能救您一用呢，主人。”他从柜前退开。“振作，约书亚！一切终会好起来的。这就把这些衣裳收拾走。”他把尼古拉斯爵士的衣裳尽量打成自己扛得动的包，把首饰密密藏在自己身上，又闪身出去取他自己那些用得着的行头家什。仍旧没有卫兵前来查抄博瓦莱文书的动静。约书亚从窗口窥探，侧耳细听，只听得见楼下酒侍的嗓音，便缩回身来收尾。地板上齐齐整整立着两个包袱，可这好像还不足以叫约书亚·迪莫克称心。他接着动手，制造更彻底的劫掠场面，而且干得相当像样。一只被他腾空的小箱子，他偏要锁上，再砸开。一件旧紧身上衣、一双长袜、一只马靴，丢进去了事。“对，就是这么个路数。好个刁恶的奴才，竟洗劫主人的箱笼！主人，您往后说不定要谢天谢地，庆幸有我这么个仆人。”他退后一步，检阅这片狼藉。“好一锅大杂烩，我敢说！还缺什么？上帝之光啊！那口剑！”他一拍脑门，箭步上前，把兵器从墙柜深处请了出来。剑出来了，费拉拉之手铸的剑身，轻巧柔韧，十字护手笔直，双贝形的指护弓上錾着金。“我这一咬，必不落空！”约书亚道。“这我有数！”
 
 ===Original===
 Downstairs the inn was quiet, for it was late into the evening now. Joshua might have got away with none to see his flight, but chose instead to stumble into the sleepy tapster. He executed a well-feigned start, and let fly a French oath. “*Sangdieu!*” A ducat was pressed into the tapster’s hand. “You do not see me,” said Joshua. “Eh?”
@@ -6624,13 +6624,13 @@ Philip waved one hand slightly. “Take your time, señor,” he said kindly. �
 
 腓力眨了一下眼，神色却依然不起波澜。“吉斯骑士，”他缓缓道，“他的通关文牒并无破绽，”他语气沉重地宣布。他神色平静地看着巴斯克斯。“他招认了么？”他探询道。
 
-“没有，陛下，我想没有。我想——我敢肯定——他当即遣人前往法国公使馆求庇护。可是唐·马克西亚·德·佩里纳特（Don Maxia de Perinat）——”
+“没有，陛下，我想没有。我想——我敢肯定——他当即遣人前往法国大使馆求庇护。可是唐·马克西亚·德·佩里纳特（Don Maxia de Perinat）——”
 
 腓力垂眼看着自己交叠的双手。“佩里纳特是个成事不足的蠢才，”他道，“犯过一次蠢的人，还会犯第二次。依我看，这不过是一桩荒唐无稽的胡言。传德·洛维尼埃尔先生（M. de Lauvinière）觐见。”
 
-不多时，法国公使不慌不忙地步入室内，躬身行礼。他面色略显忧虑，却并不急于切入正题。双方互致问候，又闲扯了几句无关紧要的闲话。良久，腓力才道：“先生此番前来定有要务，说来听听吧。”
+不多时，法国大使不慌不忙地步入室内，躬身行礼。他面色略显忧虑，却并不急于切入正题。双方互致问候，又闲扯了几句无关紧要的闲话。良久，腓力才道：“先生此番前来定有要务，说来听听吧。”
 
-公使再次躬身。“陛下，臣下是为吉斯骑士被捕这桩奇事而来的，”他说着顿了顿，仿佛一时不知从何说起。
+大使再次躬身。“陛下，臣下是为吉斯骑士被捕这桩奇事而来的，”他说着顿了顿，仿佛一时不知从何说起。
 
 腓力微微摆了摆手。“慢慢说，先生，”他温和地道，“我看得出你心烦意乱。
 
@@ -6651,19 +6651,19 @@ Philip weighed that. “It might thus chance, señor,” he said.
 
 你可以全心信赖我。”
 
-这话本意是想让公使宽心。德·洛维尼埃尔深知国王的性情，带着一丝略带讽刺的笑意微微垂首。那份讥讽并未被国王察觉。“陛下，那位骑士已派人来，以法兰西臣民的身份请求臣下的庇护，”他直截了当地说，“臣下确实心乱如麻。臣下据知，他遭羁押是因为涉嫌是那个海盗尼古拉斯·博瓦莱爵士（Sir Nicholas Beauvallet）本尊。陛下，臣下的第一反应，是对如此荒唐的指控付之一笑。”
+这话本意是想让大使宽心。德·洛维尼埃尔深知国王的性情，带着一丝略带讽刺的笑意微微垂首。那份讥讽并未被国王察觉。“陛下，那位骑士已派人来，以法兰西臣民的身份请求臣下的庇护，”他直截了当地说，“臣下确实心乱如麻。臣下据知，他遭羁押是因为涉嫌是那个海盗尼古拉斯·博瓦莱爵士（Sir Nicholas Beauvallet）本尊。陛下，臣下的第一反应，是对如此荒唐的指控付之一笑。”
 
-腓力十指相对抵在一起，从指尖上方凝视着公使。“继续说，先生。”
+腓力十指相对抵在一起，从指尖上方凝视着大使。“继续说，先生。”
 
 “陛下，那位骑士自然矢口否认。他的公文手续一应俱全；就臣下所闻，除了唐·马克西亚·德·佩里纳特的一面之词，根本找不出任何证据来坐实这项指控。陛下，臣下见过唐·马克西亚，我必须谦卑地坦言，尽管他说得言之凿凿、深信不疑，但我无法将他的确信视为针对骑士的充分罪证。更何况，陛下，几个月前曾遭那位博瓦莱俘虏的一位贵小姐，断然否认此人便是博瓦莱。”
 
 “先生，我本以为埃尔·博瓦莱绝不可能身在西班牙，”腓力沉稳地道，“你是来请求将他释放的。”
 
-公使有些迟疑。“陛下，此事实在蹊跷，棘手之极，”他道，“臣下绝无意在此事上操切从事。”
+大使有些迟疑。“陛下，此事实在蹊跷，棘手之极，”他道，“臣下绝无意在此事上操切从事。”
 
 “先生请安心，未经深思熟虑，我们决不会轻举妄动，”腓力道，“你可能认出那位骑士的身份？”
 
-公使再次犹豫了片刻。“臣下不能，陛下。臣下对吉斯家族的成员并非了如指掌；据臣下所知，臣下此前从未见过此人。然而凭臣下对该家族的了解，早在初次见他的一刹那，便疑心此人或许并非其自称的身份。在臣下印象中，吉斯骑士应当比此人更年轻些，且臣下从他的面相上也瞧不出半分与吉斯族人相似的痕迹。”
+大使再次犹豫了片刻。“臣下不能，陛下。臣下对吉斯家族的成员并非了如指掌；据臣下所知，臣下此前从未见过此人。然而凭臣下对该家族的了解，早在初次见他的一刹那，便疑心此人或许并非其自称的身份。在臣下印象中，吉斯骑士应当比此人更年轻些，且臣下从他的面相上也瞧不出半分与吉斯族人相似的痕迹。”
 
 腓力权衡着这番话。“确有此种可能，先生，”他道。
 
@@ -6835,9 +6835,9 @@ There was a short silence.
 
 “陛下，那位骑士自己也曾主动提过这项提议。”
 
-腓力看向这位耶稣会士。阿伦神父圆滑地开口：“他这算盘打得精明，”他道，“然而陛下应当知晓，博瓦莱家族归顺正统信仰（True Faith）的日子还不算遥远。此人十有八九能顺顺当当地通过这场考验。”
+腓力看向这位耶稣会士。阿伦神父圆滑地开口：“他这算盘打得精明，”他道，“然而陛下应当知晓，博瓦莱家族信奉正统信仰（True Faith）还是不久前的事。此人十有八九能顺顺当当地通过这场考验。”
 
-弗雷·路易斯再次开口：“圣审判所（Holy Inquisition）降下的试炼，可就没这般容易蒙混过关了。陛下，我们务须顾念他的灵魂。请将此人移交教会无上的慈悲处置吧。”
+弗雷·路易斯再次开口：“宗教裁判所（Holy Inquisition）降下的试炼，可就没这般容易蒙混过关了。陛下，我们务须顾念他的灵魂。请将此人移交教会无上的慈悲处置吧。”
 
 腓力将手覆在桌案上。“无论属于哪一国，异端分子，弗雷·路易斯，终归属于教会。我身为基督的子民，断不至于忤逆神旨，将任何异端分子扣留不交教会，无论他是声名狼藉的海盗，抑或是安分守己的市民，”他严峻地道，“作为西班牙的死敌，埃尔·博瓦莱理当交付世俗政权（secular arm）审判，但我不能不顾及他的灵魂，无论付出何种代价也必须予以拯救。教会要收押他。”
 
@@ -6863,13 +6863,13 @@ Philip listened in silence. “True,” he said meditatively, “There could be 
 
 阿伦神父躬身低头，退后一步。事态此刻已昭然若揭。腓力绝不愿为这等微不足道的小事得罪法兰西国王，更不愿将自己与吉斯家族私下达成的密谋公之于众。阿伦神父心如明镜，国王绝不肯冒任何可能让吉斯骑士抖露这些内幕的风险。
 
-弗雷·路易斯并非耶稣会士，而是一名心思单一、执念深重的教士，他参不透国王这般精细深沉的心思；纵然他能体谅腓力的难处，也绝不会将其放在心上。他的信仰纯粹无瑕，如同一团炽烈的烈焰在燃烧；世俗的权衡与考量他向来不屑一顾。“审判所需收押他，”他道，“要将他的灵魂从深陷的罪孽深渊中挽救出来，眼下或许尚有一线生机。”
+弗雷·路易斯并非耶稣会士，而是一名心思单一、执念深重的教士，他参不透国王这般精细深沉的心思；纵然他能体谅腓力的难处，也绝不会将其放在心上。他的信仰纯粹无瑕，如同一团炽烈的烈焰在燃烧；世俗的权衡与考量他向来不屑一顾。“宗教裁判所需收押他，”他道，“要将他的灵魂从深陷的罪孽深渊中挽救出来，眼下或许尚有一线生机。”
 
 国王对此不过是听过便罢。“急躁从事徒劳无益，”他道，“弗雷·路易斯，你认定此人便是埃尔·博瓦莱。我却不似你这般容易被说服。那些荒诞无稽的传闻我已听得够多了，它们根本不足以令我信服。”
 
-“陛下，圣审判所最具仁慈之心，且极尽公正，”弗雷·路易斯恳切地道，“审判所决不会妄下断论，一个真正虔诚的基督子民在其面前绝无后顾之忧。此人若真是那位骑士，对于出席专为甄别他身份而设的宗教法庭，他也断无反对的借口。”
+“陛下，宗教裁判所最具仁慈之心，且极尽公正，”弗雷·路易斯恳切地道，“审判所决不会妄下断论，一个真正虔诚的基督子民在其面前绝无后顾之忧。此人若真是那位骑士，对于出席专为甄别他身份而设的宗教法庭，他也断无反对的借口。”
 
-腓力默默倾听着。“不错，”他若有所思地道，“这确无不可。教会的忠仆自然不会在此等试炼前退缩。”他说着顿了顿，眉头紧锁。他心知肚明，在这类审判试炼中往往会牵扯出许多秘事；而在眼下这桩案子里，被抖露出来的内幕恐怕远多于天主教陛下乐见的内容。国王洞若观火，深知此案再次印证了他的处世箴言：未经深思熟虑，切莫轻率行事。他紧锁的双眉舒展开来，重复了方才的断论：“操切行事徒劳无益。倘若查实此人并非吉斯骑士，我自有处置的手段。在收到德·洛维尼埃尔（M.
+腓力默默倾听着。“不错，”他若有所思地道，“这确无不可。教会的忠仆自然不会在此等试炼前退缩。”他说着顿了顿，眉头紧锁。他心知肚明，在这类审判试炼中往往会牵扯出许多秘事；而在眼下这桩案子里，被抖露出来的内幕恐怕远多于天主教陛下乐见的内容。国王洞若观火，深知此案再次印证了他的处世箴言：未经深思熟虑，切莫轻率行事。他紧锁的双眉舒展开来，重复了方才的断论：“操切行事徒劳无益。倘若查实此人并非吉斯骑士，我自有处置的手段。在收到德·洛维尼埃尔
 
 ===Original===
 
@@ -6883,7 +6883,7 @@ Don Cristobal bowed. “I shall obey your Majesty in all my best,” he said, an
 
 ===Chinese===
 
-先生（de Lauvinière）的情报之前，须将那位骑士严加看管。”他转向波雷斯。“先生，此事便交由你负责。你要礼遇这位骑士，但务必派人将他严加监押。”他的眉头再度蹙起。“对他务必以全副礼数相待，”他缓缓道，“他自会体谅我们处境的艰难。但我们决不可让他受到丝毫粗暴的怠慢。”
+先生的情报之前，须将那位骑士严加看管。”他转向波雷斯。“先生，此事便交由你负责。你要礼遇这位骑士，但务必派人将他严加监押。”他的眉头再度蹙起。“对他务必以全副礼数相待，”他缓缓道，“他自会体谅我们处境的艰难。但我们决不可让他受到丝毫粗暴的怠慢。”
 
 唐·克里斯托瓦尔略感困惑。“请恕臣下愚钝，陛下，究竟是将他当作囚犯羁押，还是听凭他外出走动？”
 
@@ -6934,11 +6934,11 @@ His departure was watched by one of whom he knew nothing. Joshua, anxious to get
 
 唐·迭戈比母亲和表妹早一天离开马德里。多米尼卡听闻他的打算，面色毫无变动，他母亲却拖长了调子问：“你不随我们同车走？”
 
-他从容不迫地答道，自己要先行一步，赶在她们抵达瓦斯科诺萨之前把一切打点妥帖。他不能不认为，有卡尔瓦霍（Carvalho）家的护卫押队，护送她们的车仗尽够了。
+他从容不迫地答道，自己要先行一步，赶在她们抵达瓦斯科诺萨之前把一切打点妥帖。他不能不认为，有卡瓦略家的护卫押队，护送她们的车仗尽够了。
 
 贝阿特丽丝夫人眯起眼睛端详他，似在掂量，末了只说：“你可真算不得殷勤，我的儿。”
 
-他启程之时，有一个人冷眼看着，他自己却毫不知情。约书亚急于同多米尼卡搭上话，整日在卡尔瓦霍府左近转悠，看见唐·迭戈在那个星期五带着贴身仆人、两名仆役和牵着的驮马上路。约书亚那只尖鼻子嗅出了祸事。他懒洋洋倚着晒得滚烫的墙根剔牙，耳朵却支棱着，帽檐低垂下那双眼睛亮得尖利。一名仆役往驮马上捆扎行囊时无意间漏出的一句闲话，泄露了他们的去处。其实这句话也多余；约书亚本就没有多少疑惑。他看着唐·迭戈上马收缰，听见他叮嘱仆役们兼程疾进，又看着他策马而去。约书亚心中自有了计较。
+他启程之时，有一个人冷眼看着，他自己却毫不知情。约书亚急于同多米尼卡搭上话，整日在卡瓦略府左近转悠，看见唐·迭戈在那个星期五带着贴身仆人、两名仆役和牵着的驮马上路。约书亚那只尖鼻子嗅出了祸事。他懒洋洋倚着晒得滚烫的墙根剔牙，耳朵却支棱着，帽檐低垂下那双眼睛亮得尖利。一名仆役往驮马上捆扎行囊时无意间漏出的一句闲话，泄露了他们的去处。其实这句话也多余；约书亚本就没有多少疑惑。他看着唐·迭戈上马收缰，听见他叮嘱仆役们兼程疾进，又看着他策马而去。约书亚心中自有了计较。
 
 
 ===Original===
@@ -6951,7 +6951,7 @@ An hour of patient loitering rewarded him. Dominica at last appeared, accompanie
 
 “好啊，快跑吧，恶棍！”他冲着唐·迭戈遥遥咒骂。“半点工夫也别耽搁，因为你背后就要跟上疯子尼克了，这可千万莫疑！腌臜坯子，下贱货！哦，专吃残羹剩饭的东西，好一个刻毒的无赖！能割开那恶棍的鼻子，才叫人心怀大畅。回头得便，我必要向我家老爷进此一言。”他长叹一声。“依我看，老爷，您还是赶紧越狱为妙。这里头正有着猫腻。只求我能同我家小姐说上话，探知他们要做什么手脚！女人啊，个个遭瘟！”
 
-耐心守候了一个钟头，总算得了回报。多米尼卡终于露面，由女仆陪着，正如约书亚所盼的那样，是去邻近一座教堂望弥撒。她朝他倚墙闲荡之处随意掠过一眼，却没有认出来。这也难怪：她瞧见的那个胡子刮得精光、神情端谨的人物身上，实在寻不出几分散扬跋扈的约书亚的影子。他穿着穷文书似的一身粗呢长袍；那两部雄赳赳的髭须没有了，那副被尼古拉斯爵士惯称为“测风标”（*pique de vent*）的胡子没有了，那副昂首阔步的做派也没有了。一个低眉顺眼的角色，隔着得体的距离，随在小姐身后进了教堂。
+耐心守候了一个钟头，总算得了回报。多米尼卡终于露面，由女仆陪着，正如约书亚所盼的那样，是去邻近一座教堂望弥撒。她朝他倚墙闲荡之处随意掠过一眼，却没有认出来。这也难怪：她瞧见的那个胡子刮得精光、神情端谨的人物身上，实在寻不出几分散扬跋扈的约书亚的影子。他穿着穷文书似的一身粗呢长袍；那两撇雄赳赳的髭须没有了，那副被尼古拉斯爵士惯称为“测风标”（*pique de vent*）的胡子没有了，那副昂首阔步的做派也没有了。一个低眉顺眼的角色，隔着得体的距离，随在小姐身后进了教堂。
 
 
 ===Original===
@@ -7037,7 +7037,7 @@ He was not perhaps so sanguine as he chose to appear, but for the timorous man h
 
 这番同约书亚的交谈，竟叫她莫名地宽了心。他说话时那副笃定，与他心里的实感差着十万八千里，可她无从知晓。她或许仍会疑虑，但如今总算有了盼头：倘若与博瓦莱如此相知的约书亚都能存着乐观，那她也尽可以指望一个圆满的结局了。
 
-他本人呢，或许并不如他乐意的那么乐观，不过就他自命的那个胆小之人而言，他实在镇定得很。他如今栖身在城中下等街区一家寒酸的酒馆里；只要能见上老爷一面，他便只剩一桩憾事——痛失了他那两部威风的髭须。
+他本人呢，或许并不如他乐意的那么乐观，不过就他自命的那个胆小之人而言，他实在镇定得很。他如今栖身在城中下等街区一家寒酸的酒馆里；只要能见上老爷一面，他便只剩一桩憾事——痛失了他那两撇威风的髭须。
 
 “呜呼哀哉！”他悲悲切切地自语。“我这个人，我相信，本来也算一表人才，如今瞧着倒像个饿肚子的穷抄写员了。”他朝街沟里啐了一口。“罢了罢了。痛悼失去的髭须无济于事；它们已得了个体面的安葬。丢了一部好胡子，我倒还承受得住：这可以算作战争的劫数。可髭须便另当别论，是更严重的事体。据我看来，那派头颇有几分博瓦莱家的神气。我一向佩戴得风度翩翩。但愿刮净的嘴唇个个遭瘟！不过这样说是多费唇舌，于事无补。我并无怨言。”他朝落脚的客店走去。“如今我得问问自己：下一步如何？老爷，您能从那座堡垒里脱身么？唉，我们得承认，这是万万不能。”他挺起胸膛，神气活现地走了几步。“哈！‘不可能’——这个词儿我们不识得。我们兴许还剩得几手伎俩，尽够蒙住这班西班牙呆鹅的眼睛。”他放缓脚步，收起了那副趾高气扬。“不过老实说，在这桩事上我承认自己胆小如鼠。你们尽可说，他给过我话：纵然被擒，他也会脱身。也许我们是吹了点牛——就那么一丁点。”他微微摇头。“老爷，我若知道一条路——可我毫不怀疑，路自会现到我眼前。我该遵命潜藏，好生守望。稍有差池，便可能打翻了深谋远虑的布局。壮起胆来，约书亚！”
 
@@ -7071,7 +7071,7 @@ It was very evident that he had no doubts about it. Don Cristobal felt that he h
 
 他同那位骑士交谈过许多回，越看越相信是佩里纳特闹了个荒唐的误会。唐·克里斯托瓦尔实在无法设想，一个明知自身身陷如此险境的人，还能挂着一副无忧无虑的面孔，还能随时随地打趣逗笑。这人若真是埃尔·博瓦莱，总该有些不安的形迹才是。有一回他大着胆子表示但愿骑士一切顺遂，又隐隐点出宗教裁判所，说话时一面锐利地观察着博瓦莱。
 
-他这一试探毫无所获。那两道黑眉毛霍地扬起，一副全然无辜的惊讶相；唇边的笑意反倒愈发玩味起来。“*Sangdieu*！”博瓦莱佯作惊惶地唤道，“我也这么盼着哪！”
+他这一试探毫无所获。那两道黑眉毛霍地扬起，一副全然无辜的惊讶相；唇边的笑意反倒愈发玩味起来。“老天爷（*Sangdieu*）！”博瓦莱佯作惊惶地唤道，“我也这么盼着哪！”
 
 他对此显然没有半点疑惧。唐·克里斯托瓦尔觉得，他又令人满意地通过了一场考验。
 
@@ -7641,7 +7641,7 @@ He was told, very briefly, and rubbed his hands over it. “Ay, that is the way 
 
 “那愿上帝赐福你。带我去。猎犬当真已经放出去了，咱们今夜非得远远脱身不可。”他轻笑了一声。“好一场漂亮的夜工！我的小姐呢？”
 
-“走了四天了，主人，那位老夫人还一路连催带赶呢。”约书亚引着他拐进一条小巷，脚下走得飞快。“我跟那位高贵的夫人说过话，嘱咐她宽心，守着信义。后来我看着她同老夫人离开马德里，又打听到她们一路上不肯耽搁。我敢说，这座城我可没少转悠！主人，您是怎么从那座牢里出来的？”
+“走了四天了，主人，那个浮滑小子还赶在她前头呢。”约书亚引着他拐进一条小巷，脚下走得飞快。“我跟那位高贵的小姐说过话，嘱咐她宽心，守着信义。后来我看着她同老夫人离开马德里，又打听到她们一路上不肯耽搁。我敢说，这座城我可没少转悠！主人，您是怎么从那座牢里出来的？”
 
 尼古拉斯爵士三言两语把经过说了，约书亚听得直搓手。“嗬，事情就是这么个走势。嚯嚯，他们如今总算摸清咱们的底细了，若说从前还没摸清的话！不过依我之见，主人，咱们得略琢磨一下。丢了囚徒，他们接下来会怎么样？”
 
@@ -7670,8 +7670,6 @@ The long boots were pulled on, the spurs swiftly fastened. Sir Nicholas vaulted 
 “这您还不放心我，老爷！”约书亚扬扬自得地说，动手去解行囊。“您的靴子就在手边。我样样都想到了。我可不是那种一遭了难就方寸大乱的人。”他翻出一双长筒马靴，又拾起尼古拉斯爵士踢掉的那双便鞋，收拾妥当。
 
 长靴穿好，马刺飞快扣紧。尼古拉斯爵士轻身一纵上了鞍。“走吧，我的约书亚！”他放声而笑，约书亚看见他双目光彩灼灼。“这一回可是拿性命赛马了！”说罢他拨转马头，脚跟一磕马腹。
-
----
 
 ===Original===
 The two sentries came panting back to the barracks, and to Cruza, feverishly awaiting them. “Gone, señor!” they gasped.
@@ -8677,7 +8675,7 @@ Joshua did good work there while Sir Nicholas washed the travel-stains from his 
 ===Chinese===
 “咱们的路呢？”尼古拉斯爵士把胡子梳出个尖，插口问道。“你可探出路线了？”
 
-“您只管放心，主人。往后还得翻山越岭走些野路，不过我打听下来，有一条还算像样的道，能一直通到比利亚诺瓦（Villanova）。您问我怎样探出这消息，又不泄露不该让酒保听去的事？简单得很，老爷。我扯着嗓子抱怨，说这一带除了这条道再没第二条。我说，在南方，路可就方便多啦。这话把咱们那位呆子激得来了劲，我敢担保。‘嗬！’他说，‘我告诉你，大宅以东十来英里有条路，一头接上驿道；还有一条，打林中那座猎庄边上过，直通比利亚诺瓦。’
+“您只管放心，主人。往后还得翻山越岭走些野路，不过我打听下来，有一条还算像样的道，能一直通到比利亚诺瓦（Villanova）。您问我怎样探出这消息，又不泄露不该让酒保听去的事？简单得很，老爷。我扯着嗓子抱怨，说这一带除了这条道再没第二条。我说，在南方，路可就方便多啦。这话把咱们那位呆子激得来了劲，我敢担保。‘嗬！’他说，‘我告诉你，大宅以东十来英里有条路，一头接上驿道；还有一条，打林中那座猎庄边上过，直通比利亚诺瓦。’”
 
 ===Original===
 “We found Villanova on the map,” said Sir Nicholas. “What is this hunting-lodge?”
@@ -8705,7 +8703,7 @@ Joshua shook his head severely. “This is no way to go to work, master. What, d
 
 尼古拉斯爵士从椅子上站起来。他眼睛一亮。“嗐，我也想知道呢，约书亚，”他坦白地说。
 
-约书亚严厉地摇头。“这可不是办事的章法，主人。什么，您莫非想今夜就把那位高贵的夫人拐走，肚里却连个准主意都没有？”
+约书亚严厉地摇头。“这可不是办事的章法，主人。什么，您莫非想今夜就把那位高贵的小姐拐走，肚里却连个准主意都没有？”
 
 ===Original===
 “I know not. I’ve a-many plans, but I move in the dark, my friend, and I have need to nose about a little. Maybe I shall get her off tonight, if opportunity serves; maybe I shall hold my hand for a while. We will take the horses in case of need. See a fresh pair saddled, and tell what lie leaps most readily to your tongue.”
@@ -9095,7 +9093,7 @@ She leaned against the door, sobbing and laughing at once. Might she not have kn
 
 他听见了她的声音，猛然昂首。“欢畅些，我的小鸟儿，欢畅些！”他扬声喊道。“我一会儿就来会你！”
 
-她倚着门，一时抽泣一时笑。她本该如何道的呀——他必定会来，而且来得不早不晚正是时候！
+她倚着门，一时抽泣一时笑。她本该知道的呀——他必定会来，而且来得不早不晚正是时候！
 
 ===Original===
 Downstairs in the hall Don Diego had recovered from his first daze of horror. The colour came back into his cheeks. He tore his dagger from its sheath, and crouched, facing Beauvallet. “Dog of a pirate! You shall speed to hell this night!”
@@ -9205,7 +9203,7 @@ She let him lift her on to the window-ledge, but her hands clung to him. Downsta
 
 他转过身。“来，心肝儿！放心，我稳稳当当送你下去。”
 
-她由他抱上窗台，双手却紧紧攀住他不放。楼下关门上正挨着雨点般的捶打。“可你呢？你怎么办？”
+她由他抱上窗台，双手却紧紧攀住他不放。楼下关着的门上正挨着雨点般的捶打。“可你呢？你怎么办？”
 
 “别怕。”他说。声音沉着，令人心安。“把床单在手上绕两圈，就这样，抓牢了，孩子。好个勇敢的姑娘！准备好了么？”
 
@@ -9380,8 +9378,6 @@ Sir Nicholas relaxed his grip on the bay’s nose and laughed. “Oh, ye bisson 
 转眼间他们便去远了，队形紧挤，没命地飞驰。不多时，他们的声息全消；这一去直奔边境的大道，心里死咬着差事，要拦住他们可得好费一番功夫。
 
 尼古拉斯爵士松开攥着马鼻的手，笑了。“哦，你们这群瞎了眼的蠢货！”他说。“跑吧，尽管跑：到了地头，候着你们的也不过一场冷清。好孩子，好！”他把枣红马牵回大路，重新上鞍，放它从容小跑，沿小道向瓦斯科诺萨而去。
-
----
 
 ===Original===
 Dominica, tossed up on to a horse before Joshua, clung tight by the saddlebow, and tried to speak. Joshua’s hand covered her mouth imperatively; he struck off through the wood at a walking pace, making westwards.
@@ -9589,7 +9585,7 @@ The horse was reined in under the window. “*Holà*, there!” rang out Beauval
 Dominica sank back into her chair, almost stunned with relief. Joshua was making for the door. “Ay, ay, thus it goes,” he said. “Briskly, recklessly, with never a thought to who may be listening. Ah, madcap!” He went out, and Dominica heard him clatter down the stairs and draw back the bolts of the door below, shouting to the awakened landlord as he did so that all was well. Then a light step sounded on the stairs, the door was opened, and the next instant Dominica was folded in Beauvallet’s arms.
 
 ===Chinese===
-马在窗下勒住了。“Holà，那边的！”博瓦莱的嗓音朗朗响起。他抬头望向客栈正面，看见约书亚正从窗口探出脖子。“天杀的，约书亚，你在那儿做什么？下来给我开门！”
+马在窗下勒住了。“喂（*Holà*），那边的！”博瓦莱的嗓音朗朗响起。他抬头望向客栈正面，看见约书亚正从窗口探出脖子。“天杀的，约书亚，你在那儿做什么？下来给我开门！”
 
 多米尼卡跌回椅中，宽慰得几乎晕了过去。约书亚正朝门口走去。“是，是，就是这么回事，”他说。“风风火火，莽莽撞撞，全不想想有谁在听。啊，这个莽撞鬼！”他出去了，多米尼卡听见他咚咚咚奔下楼梯，拉开门闩，一边还对被吵醒的店主大声嚷着说一切无恙。接着，楼梯上响起一阵轻快的脚步，门开了，下一瞬间，多米尼卡已被拥进博瓦莱的怀抱。
 
@@ -9607,7 +9603,7 @@ Breakfast in a small parlour leading off the taproom downstairs awaited her. She
 
 多米尼卡只觉得自己是在梦里赶路；事变推进得太快，把她都弄得晕头转向。她一觉醒来，听见约书亚在挠她的房门，一时竟当昨日那场狂乱营生不过是自己凭空想出来的。可约书亚的嗓音——错不了，正是他那干脆利落的嗓音——正催她起身，她便知道自己并非活在梦里。
 
-楼下酒馆旁的小客厅里，早餐正等着她。她见尼古拉斯爵士已在那里，一如既往的整洁齐整；她忽然害羞起来，讷讷说不出话，只能把小手递给他吻，用一副竭力掩住羞意的嗓音说："啊，尼古拉斯先生，我看您戴上了约书亚念叨的那条干净皱领，这么说，您到底没把行囊落下。"
+楼下酒馆旁的小客厅里，早餐正等着她。她见尼古拉斯爵士已在那里，一如既往的整洁齐整；她忽然害羞起来，讷讷说不出话，只能把小手递给他吻，用一副竭力掩住羞意的嗓音说：“啊，尼古拉斯先生，我看您戴上了约书亚念叨的那条干净皱领，这么说，您到底没把行囊落下。”
 
 ===Original===
 He flung up a hand. “A’ God’s Name, let me hear no more of that pack!” he said in comic dismay. “I have heard of little else from that tickle-brain behind you since my coming last night.”
@@ -9617,11 +9613,11 @@ She looked round at Joshua’s disapproving face. Joshua pulled out a stool for 
 “Peace, froth!” said Sir Nicholas, and sat him down opposite to his lady at the table. His eyes smiled at her across the covers. “It is in my mind, ladybird, that we have not sat at table together since you were aboard the *Venture*.” The twinkle deepened. “Do you remember that you were loth to take wine from my hands?” He picked up the bottle at his elbow and regarded it with uplifted brows. “You might well be loth to take this from me,” he remarked. “What is it, Joshua?”
 
 ===Chinese===
-他扬手一挥。"看在上帝份上，别再让我听见那只行囊了！"他说得又好笑又懊恼。"打昨晚我进门起，您身后那位冒失鬼嘴里就没念叨过别的。"
+他扬手一挥。“看在上帝份上，别再让我听见那只行囊了！”他说得又好笑又懊恼。“打昨晚我进门起，您身后那位冒失鬼嘴里就没念叨过别的。”
 
-她回头去看约书亚那张不以为然的脸。约书亚从桌子底下替她拖出一张凳子，眼睛却冷冷地钉着尼古拉斯爵士。"是啊，主人，这样轻描淡写地说话自然痛快，可恕我冒昧说一句：扔掉一件崭新的紫红塔夫绸紧身上衣、一双踝上绣着金花边的长袜，更别提一副银饰头和一条几乎没上过身的灯笼裤，这等糟蹋，实在挥霍得没了边儿。"
+她回头去看约书亚那张不以为然的脸。约书亚从桌子底下替她拖出一张凳子，眼睛却冷冷地钉着尼古拉斯爵士。“是啊，主人，这样轻描淡写地说话自然痛快，可恕我冒昧说一句：扔掉一件崭新的紫红塔夫绸紧身上衣、一双踝上绣着金花边的长袜，更别提一副银饰头和一条几乎没上过身的灯笼裤，这等糟蹋，实在挥霍得没了边儿。”
 
-"住口，浮浪子！"尼古拉斯爵士说着，在桌前他的佳人对面落了座。他的目光越过碗盏朝她盈盈而笑。"我想起来了，小鸽子，打你上过冒险号之后，咱们就没同桌用过饭。"眼里的笑意更深了。"你可记得，你那时还不肯从我手里接酒喝？"他拿起手边那只瓶子，眉毛一挑，端详着。"换这瓶，你倒真有理由不肯从我手里接呢，"他说。"这是什么酒，约书亚？"
+“住口，浮浪子！”尼古拉斯爵士说着，在桌前他的佳人对面落了座。他的目光越过碗盏朝她盈盈而笑。“我想起来了，小鸽子，打你上过冒险号之后，咱们就没同桌用过饭。”眼里的笑意更深了。“你可记得，你那时还不肯从我手里接酒喝？”他拿起手边那只瓶子，眉毛一挑，端详着。“换这瓶，你倒真有理由不肯从我手里接呢，”他说。“这是什么酒，约书亚？”
 
 ===Original===
 “Scarce potable, I allow,” said Joshua gloomily. “A very vile drink, sir, but what would you?”
@@ -9631,11 +9627,11 @@ Dominica’s tongue became loosened. She must tell Sir Nicholas of the curious f
 The horses were saddled and ready. As Dominica set her foot in Beauvallet’s hand she looked saucily at Joshua, and said: “Now, Joshua, you shall see whether I can ride hard or no.”
 
 ===Chinese===
-"勉强能下咽，我认账，"约书亚阴郁地说。"一杯很次的酒，老爷，可又有什么法子呢？"
+“勉强能下咽，我认账，”约书亚阴郁地说。“一杯很次的酒，老爷，可又有什么法子呢？”
 
 多米尼卡的话匣子就此打开了。她非得把唐·迭戈请她喝阿利坎特酒时心里冒出的那个怪念头讲给尼古拉斯爵士听不可；讲完之后，她发觉自己的羞意早已丢在了脑后。
 
-马已备好鞍鞯。多米尼卡一脚踩上博瓦莱的手，淘气地朝约书亚一瞥，说："现在，约书亚，你且瞧瞧我到底骑得快骑不快。"
+马已备好鞍鞯。多米尼卡一脚踩上博瓦莱的手，淘气地朝约书亚一瞥，说：“现在，约书亚，你且瞧瞧我到底骑得快骑不快。”
 
 ===Original===
 She showed her mettle that day; she had done with fears and doubts. While she rode with Sir Nicholas at her side there could be nothing to alarm her. She had doubted that he would not reach Madrid, and he had done so; she had been sure that he could not escape from prison, and he had escaped; she had feared that he would not survive yesterday’s grim work, and here he was, safe and gay as ever. She could never again doubt his extraordinary faculty of coming off safe from seemingly hopeless traps.
@@ -9661,13 +9657,13 @@ She nodded and laughed, and grew pink. “I shall very shortly be one, Señor Pi
 His hand closed on hers. “My heart!”
 
 ===Chinese===
-约书亚不由得心生敬佩。"恕我直言，"他说，"我可得说一句：这位小姐的做派，活脱脱像个英国女子。"
+约书亚不由得心生敬佩。“恕我直言，”他说，“我可得说一句：这位小姐的做派，活脱脱像个英国女子。”
 
-"这可是在夸你呢，孩子，"尼古拉斯爵士觉着有趣。
+“这可是在夸你呢，孩子，”尼古拉斯爵士觉着有趣。
 
-她点头而笑，脸上泛起红晕。"我不久就要做一个英国人了，海盗先生，是不是？"她说着，偷眼觑他。
+她点头而笑，脸上泛起红晕。“我不久就要做一个英国人了，海盗先生，是不是？”她说着，偷眼觑他。
 
-他的手一把攥住她的手。"我的心尖儿！"
+他的手一把攥住她的手。“我的心尖儿！”
 
 ===Original===
 They had to travel ’cross country where roads failed them, and this meant slow going for the most part, for the way was very rough, and they had need to study the rough plans Sir Nicholas had made. The shadows were lengthening long before they came within sight of the sea, and Joshua began to fret. He pushed up alongside to gain Beauvallet’s ear. “Master, we shall never make it in time,” he whispered.
@@ -9679,13 +9675,13 @@ That made Beauvallet laugh, and even drew a smile from Joshua. This, however, he
 “Oh, windbag,” said Sir Nicholas genially, “if I could make better way be sure I should. Broken knees won’t serve us. We shall make that port this night.”
 
 ===Chinese===
-没了大路的地段，他们只得斜穿乡野，多半时候走得慢，因为路况极坏，还得时时对照尼古拉斯爵士画的那几张粗略图样。离望见大海还早得很，影子已经拖得老长，约书亚开始焦躁起来。他催马赶上来，凑到博瓦莱耳边。"主人，咱们怎么也赶不及了，"他悄声说。
+没了大路的地段，他们只得斜穿乡野，多半时候走得慢，因为路况极坏，还得时时对照尼古拉斯爵士画的那几张粗略图样。离望见大海还早得很，影子已经拖得老长，约书亚开始焦躁起来。他催马赶上来，凑到博瓦莱耳边。“主人，咱们怎么也赶不及了，”他悄声说。
 
-多米尼卡听见了这句耳语。"那就快马加鞭，"她说。"无论如何，今夜务必要让尼古拉斯先生脱身，断断误不得。"
+多米尼卡听见了这句耳语。“那就快马加鞭，”她说。“无论如何，今夜务必要让尼古拉斯先生脱身，断断误不得。”
 
-这话逗得博瓦莱哈哈大笑，连约书亚也绷出个笑来——不过他立时又咽了回去。"小姐说得在理，"他说。"在西班牙一路逍遥，唱着轮唱歌，倒像咱们还在阿尔雷斯顿，实在是难得的乐子。可恕我斗胆提醒您一句，主人，您如今是个被人追捕的人。"
+这话逗得博瓦莱哈哈大笑，连约书亚也绷出个笑来——不过他立时又咽了回去。“小姐说得在理，”他说。“在西班牙一路逍遥，唱着轮唱歌，倒像咱们还在阿尔雷斯顿，实在是难得的乐子。可恕我斗胆提醒您一句，主人，您如今是个被人追捕的人。”
 
-"嗐，你这饶舌鬼，"尼古拉斯爵士语气温和，"我要是能赶得更快，你只管放心，我早快了。总不能把马腿跑断。咱们今夜准能到那个港口。"
+“嗐，你这饶舌鬼，”尼古拉斯爵士语气温和，“我要是能赶得更快，你只管放心，我早快了。总不能把马腿跑断。咱们今夜准能到那个港口。”
 
 ===Original===
 Make it they did, but later than they had hoped for, losing their road in the darkness, and only finding it again after much casting about. Dominica swayed in the saddle, upheld whenever it was possible by a strong, tireless arm, but when she heard Joshua swearing amongst the boulders she could still laugh, though it was but a weary, would-be valiant little laugh.
@@ -9697,7 +9693,7 @@ Her head drooped against his shoulder. He made a movement to summon up Joshua up
 ===Chinese===
 港口是赶到了，却比指望的晚——黑地里迷了路，来回好一顿摸索才重新找着道。多米尼卡在鞍上摇摇欲坠，一有可能，便有一条不知疲倦的强壮臂膀把她扶稳；可听见约书亚在乱石堆里咒骂时，她还是能笑出声来，虽说那不过是一声疲惫的、强撑着胆气的轻笑。
 
-他们望见了前方小港的灯火；尼古拉斯爵士耸鼻嗅了嗅风。"我闻到海味儿了，"他说。"鼓起劲来，我的小鸟儿！"
+他们望见了前方小港的灯火；尼古拉斯爵士耸鼻嗅了嗅风。“我闻到海味儿了，”他说。“鼓起劲来，我的小鸟儿！”
 
 她的头垂到他肩上。他做了个手势，唤约书亚到他另一侧上来。
 
@@ -9711,13 +9707,13 @@ A drowsy voice spoke from Beauvallet’s shoulder. “Oh yes, they would never f
 Sir Nicholas looked significantly at Joshua. Joshua stifled a groan, and shrugged. “A posse of soldiers, I dare swear. I might have guessed we were not yet out of the trap.” He looked up at the cloudy sky. “What o’clock? Nay, how shall we say? It but remains to find no ship awaiting. What, would she stay right through the night? One cannot suppose it. She will sniff the dawn at hand and be off.”
 
 ===Chinese===
-"现在放谨慎些走，"他压低声音说。"若是各港口都接了拦截我们去路的公文，桑坦德那边的人会很清楚该上哪儿找我们。"
+“现在放谨慎些走，”他压低声音说。“若是各港口都接了拦截我们去路的公文，桑坦德那边的人会很清楚该上哪儿找我们。”
 
-约书亚一惊。"我的老天，我倒没想到这一层！可不是，他们会记得您当初是怎么在那儿上的岸。"
+约书亚一惊。“我的老天，我倒没想到这一层！可不是，他们会记得您当初是怎么在那儿上的岸。”
 
-一个惺忪的嗓音从博瓦莱肩头响起。"哦是啊，他们一辈子忘不了。你们把我们送上岸的第二天，我们就住进了桑坦德总督府上——我倒真盼您能听听他那番议论。"
+一个惺忪的嗓音从博瓦莱肩头响起。“哦是啊，他们一辈子忘不了。你们把我们送上岸的第二天，我们就住进了桑坦德总督府上——我倒真盼您能听听他那番议论。”
 
-尼古拉斯爵士意味深长地看了约书亚一眼。约书亚强忍住一声呻吟，耸了耸肩。"准是一队兵，我敢打赌。我本该猜到咱们还没跳出这罗网。"他抬头看看阴云密布的天。"现在什么时辰了？嗐，说得清吗？如今就怕一件事——到了那儿没船等。怎么，她还能整宿守着不走么？不能这么想。她一嗅到天将破晓，自会开走的。"
+尼古拉斯爵士意味深长地看了约书亚一眼。约书亚强忍住一声呻吟，耸了耸肩。“准是一队兵，我敢打赌。我本该猜到咱们还没跳出这罗网。”他抬头看看阴云密布的天。“现在什么时辰了？嗐，说得清吗？如今就怕一件事——到了那儿没船等。怎么，她还能整宿守着不走么？不能这么想。她一嗅到天将破晓，自会开走的。”
 
 ===Original===
 “Dawn, stock-fish?” said Sir Nicholas. “If it is past eleven you may call me a dolt.”
@@ -9729,13 +9725,13 @@ They gave a wide berth to the cluster of cottages that formed the port, and pric
 Joshua nodded and slid down from the saddle. Sir Nicholas was on the ground, and already lifting Dominica down. Her legs almost gave way under her; she staggered and caught at his hand. He would have lifted her in his arms, but she shook her head. “No, no, I would rather walk. I am only so stiff.”
 
 ===Chinese===
-"还破晓呢，你这干鳕鱼！"尼古拉斯爵士说。"这要是已过了十一点，你只管骂我是个呆子。"
+“还破晓呢，你这干鳕鱼！”尼古拉斯爵士说。“这要是已过了十一点，你只管骂我是个呆子。”
 
-"我可更爱惜我这张皮，主人，"约书亚端着架子说。
+“我可更爱惜我这张皮，主人，”约书亚端着架子说。
 
-他们远远绕开组成港口的那一小片村舍，策马小心下坡，朝着海浪拍击卵滩的声响走去。四下漆黑，地上到处是岩石、土墩和一片片碎石。尼古拉斯爵士勒住马，在鞍上转过身来对约书亚说话。"这样骑马走不出名堂。不如把马拴下，徒步接着走最好。"
+他们远远绕开组成港口的那一小片村舍，策马小心下坡，朝着海浪拍击卵滩的声响走去。四下漆黑，地上到处是岩石、土墩和一片片碎石。尼古拉斯爵士勒住马，在鞍上转过身来对约书亚说话。“这样骑马走不出名堂。不如把马拴下，徒步接着走最好。”
 
-约书亚点头，翻身下鞍。尼古拉斯爵士已站在地上，正把多米尼卡抱下马。她双腿几乎撑不住；一个趔趄，赶紧抓住他的手。他想把她抱进怀里，她却摇头。"不，不，我宁愿走一走。我只是僵得厉害。"
+约书亚点头，翻身下鞍。尼古拉斯爵士已站在地上，正把多米尼卡抱下马。她双腿几乎撑不住；一个趔趄，赶紧抓住他的手。他想把她抱进怀里，她却摇头。“不，不，我宁愿走一走。我只是僵得厉害。”
 
 ===Original===
 They went forward, Joshua close behind them with the lantern he had bought that morning in Villanova. Somewhere below them the waves were breaking gently on the beach; the ground shelved steeply towards it. Sir Nicholas stopped. “Light the lantern, Joshua,” he said softly.
@@ -9747,9 +9743,9 @@ Sir Nicholas swung the cloak from his shoulders and held it round both Joshua an
 Dominica felt numb with fatigue still. She sank down on a convenient rock and watched Joshua tending his lamp under cover of the cloak. The wash of the sea sounded like a lullaby; she wondered whether, somewhere to the north in the velvety darkness the *Venture* lurked. They seemed so alone in the world in this silence of the night that it hardly seemed possible. Down by the huts men might be stirring, but here on the shelving stony ground all was silent, hushed by the sea.
 
 ===Chinese===
-他们继续前行，约书亚提着那天早上在比利亚诺瓦买来的灯笼，紧跟在后头。脚下某处，海浪正轻轻拍上沙滩；地面朝那儿陡陡地倾斜下去。尼古拉斯爵士停住脚。"点灯吧，约书亚，"他轻声说。
+他们继续前行，约书亚提着那天早上在比利亚诺瓦买来的灯笼，紧跟在后头。脚下某处，海浪正轻轻拍上沙滩；地面朝那儿陡陡地倾斜下去。尼古拉斯爵士停住脚。“点灯吧，约书亚，”他轻声说。
 
-约书亚跪下开灯。他抬起头。"主人，拿件斗篷遮遮光。"
+约书亚跪下开灯。他抬起头。“主人，拿件斗篷遮遮光。”
 
 尼古拉斯爵士把斗篷从肩上一抖，围住约书亚和灯。约书亚忙着摆弄火镰；火星一闪，灯芯点着了。
 
@@ -9767,11 +9763,11 @@ Away to the north out of the blackness shone a pinpoint of light three times. Th
 ===Chinese===
 尼古拉斯爵士敏锐地环顾四周，穿透黑暗细看。目力所及，空无一人。无论生出什么变故，信号都必须发出去。他从约书亚手里接过灯，高高举过头顶。随即迅速向下一沉，用斗篷罩住，前后不过数二十下的工夫。接着再亮一次，又第三次。
 
-停了片刻。"哼，这帮家伙，你们可千万别不在！"约书亚咕哝。"唉，丹杰菲尔德先生，我信不过你！"
+停了片刻。“哼，这帮家伙，你们可千万别不在！”约书亚咕哝。“唉，丹杰菲尔德先生，我信不过你！”
 
 北边远方，黑幕里亮起一个针尖大的光点，闪了三下。冒险号回应了信号。
 
-"哈，好样的！"约书亚意气扬扬。"年轻的丹杰菲尔德先生以一敌百，我也敢押他赢！"
+“哈，好样的！”约书亚意气扬扬。“年轻的丹杰菲尔德先生以一敌百，我也敢押他赢！”
 
 ===Original===
 His wrist was clamped hard. “Silence, man!” hissed Sir Nicholas, and threw up his head to listen.
@@ -9783,11 +9779,11 @@ Joshua stiffened like a dog. To the west of them had come a shout, muffled by th
 Joshua had his head under the cloak blowing out the lantern. Heavy footsteps were approaching at a jog-trot. Sir Nicholas went forward into the night noiseless and swift.
 
 ===Chinese===
-他的手腕被一把攥住。"噤声！"尼古拉斯爵士低喝一声，猛地昂起头细听。
+他的手腕被一把攥住。“噤声！”尼古拉斯爵士低喝一声，猛地昂起头细听。
 
 约书亚像条狗似的绷紧了身子。西边传来一声呼喊，被海涛声闷住了。
 
-"天杀的，他们设了瞭望哨！"尼古拉斯爵士低骂一声，把长匕首从鞘里抽了出来。
+“天杀的，他们设了瞭望哨！”尼古拉斯爵士低骂一声，把长匕首从鞘里抽了出来。
 
 约书亚把头钻进斗篷底下吹灭灯笼。沉重的脚步声小跑着逼近。尼古拉斯爵士迎进夜色里去，无声而迅捷。
 
@@ -9803,11 +9799,11 @@ Sir Nicholas was back at Dominica’s side wiping his dagger. “More of them,�
 ===Chinese===
 黑暗里赫然现出一条汉子，平端着戟。他还没醒悟过来就撞上了博瓦莱，匕首扎个正着，他只哼了一声便栽倒了。
 
-"哈，干净利落！"约书亚压着嗓子说，满心得意。他收起自己的家伙——那是追着主人跑时随手拔出来的。
+“哈，干净利落！”约书亚压着嗓子说，满心得意。他收起自己的家伙——那是追着主人跑时随手拔出来的。
 
 可远处又响起一声喊，像是另一个士兵在应和头一声。
 
-尼古拉斯爵士已回到多米尼卡身边，正拭着匕首。"还有更多，"他冷冷地说。"请代我向桑坦德总督致意。"他把多米尼卡一把抱起。"别动，心肝儿，"他说。"眼下还没什么可怕的。下沙滩去，约书亚，拼着性命别出一点声！"
+尼古拉斯爵士已回到多米尼卡身边，正拭着匕首。“还有更多，”他冷冷地说。“请代我向桑坦德总督致意。”他把多米尼卡一把抱起。“别动，心肝儿，”他说。“眼下还没什么可怕的。下沙滩去，约书亚，拼着性命别出一点声！”
 
 ===Original===
 He was off into the darkness as he spoke. Joshua crept after, murmuring to himself. “Naught to fear, forsooth! Well-a-day, well-a-day! and we with the whole pack like to be on us at any minute now! The fiend seize these stones!”
@@ -9817,11 +9813,11 @@ They were halfway down the steep hillside, skirting rocks, slipping on loose sto
 “Ha!” muttered Joshua. “That may be a signal to the rest of the pack, but I warrant it will bring our men on fast! I shall die in my bed yet. Courage, Joshua!” He felt level sands under his feet, and quickened his steps to come up with Sir Nicholas, lost in the darkness. Behind, on the high ground, footsteps were running and voices could be heard calling to one another. From the huts to the west came also a stir. Lights showed bobbing on the path above. The hunt was up.
 
 ===Chinese===
-他说着便没入了黑暗。约书亚蹑足跟在后面，自顾自地咕哝："没什么可怕的，说得好听！唉，唉！整群猎狗随时都会扑到咱们身上！这些石头叫魔鬼抓了去！"
+他说着便没入了黑暗。约书亚蹑足跟在后面，自顾自地咕哝：“没什么可怕的，说得好听！唉，唉！整群猎狗随时都会扑到咱们身上！这些石头叫魔鬼抓了去！”
 
 他们下到陡坡半腰，绕着岩石走，在碎石上直打滑。上方高处传来一声火绳枪朝天放响的脆响。
 
-"哈！"约书亚咕哝。"这兴许是给其余猎狗打的信号，可我担保它也会把咱们的人飞快招来！我到底还能死在自家的床上。鼓起勇气，约书亚！"脚下踩到平整的沙地，他加快脚步，去追消失在黑暗中的尼古拉斯爵士。身后高处，脚步奔逃，人声互相应呼。西边村舍那头也起了动静。灯火在小路上方颠颠晃动。追猎已经发动。
+“哈！”约书亚咕哝。“这兴许是给其余猎狗打的信号，可我担保它也会把咱们的人飞快招来！我到底还能死在自家的床上。鼓起勇气，约书亚！”脚下踩到平整的沙地，他加快脚步，去追消失在黑暗中的尼古拉斯爵士。身后高处，脚步奔逃，人声互相应呼。西边村舍那头也起了动静。灯火在小路上方颠颠晃动。追猎已经发动。
 
 ===Original===
 Dominica was set on her feet by the water’s edge. Sir Nicholas wrenched his fretful sword from the scabbard, watching those moving lights as they came nearer, wobbling down the slope, outlining the forms of armed men.
@@ -9837,7 +9833,7 @@ Sir Nicholas took Dominica’s hand and followed. The faint sound of oars grew m
 
 看那样子，士兵们正在四下搜索。借着几盏灯笼的微光，博瓦莱看得见他们端着戟，东张西望地搜寻。他们不过一小撮，可要送两个英国人上路也尽够了；而且从村舍那头，沿着山上的小路，还有更多人正赶来接应。
 
-约书亚已蹚进水里，竭力捕捉桨声。他走回来，碰碰博瓦莱的手臂。"右边，主人，我想是右边。"
+约书亚已蹚进水里，竭力捕捉桨声。他走回来，碰碰博瓦莱的手臂。“右边，主人，我想是右边。”
 
 尼古拉斯爵士拉起多米尼卡的手跟过去。微弱的桨声渐渐清晰；不只他们，别人也听见了。沙滩更那头传来一声喝令，四五个汉子朝水边涌来。
 
@@ -9851,9 +9847,9 @@ It was a race now grimmer than any that had been, a race between that boat cleav
 The splash of oars was close now; another moment and Joshua saw the boat come nosing shoreward. Behind him the foremost of the soldiers had run on his doom, and Sir Nicholas’ sword was red. But now lusty seamen were wading ashore, jostling each other to be the first to reach land, and the air was rent by solid English oaths. The handful of soldiers on the beach drew back. They had courage enough, but lacked a leader, and it was plain that a sprinkling of soldiers could not hope to stand against this troop of bloodthirsty seamen. They fell back then and sent up a mighty yell to warn their comrades that there was need of haste. But the party from the huts was not yet at hand, though it was coming with all possible speed to the rescue.
 
 ===Chinese===
-"划呀，你们这群魔鬼，快划呀！"约书亚呻吟着直嚷，急得直跺脚。
+“划呀，你们这群魔鬼，快划呀！”约书亚呻吟着直嚷，急得直跺脚。
 
-士兵们在卵石滩上连滑带绊；黑沉沉的水面上传来一声洪亮的吆喝；他们听得见丹杰菲尔德清亮的嗓音扬起来："使劲划，懒骨头们，使劲划！"接着水手长那更浑厚的嗓音传到耳边，学着船夫的调子唱号子："嘿哟嗬！加把劲划喽！"
+士兵们在卵石滩上连滑带绊；黑沉沉的水面上传来一声洪亮的吆喝；他们听得见丹杰菲尔德清亮的嗓音扬起来：“使劲划，懒骨头们，使劲划！”接着水手长那更浑厚的嗓音传到耳边，学着船夫的调子唱号子：“嘿哟嗬！加把劲划喽！”
 
 此刻是一场比以往任何一场都更凶险的竞逐——小艇在水中拼命劈浪，士兵们奔下来截击逃亡者，双方你死我活。约书亚停住脚，朝海上张望觅那小艇；尼古拉斯爵士却背过身去，提剑在手，等着挡陆地上那一冲。
 
@@ -9869,13 +9865,13 @@ The splash of oars was close now; another moment and Joshua saw the boat come no
 Master Dangerfield was at his elbow. “My God, sir, you have made it!” he cried, and grasped at Beauvallet’s hand.
 
 ===Chinese===
-"哈，好汉子们！"约书亚尖声叫道。"来得正是时候！"
+“哈，好汉子们！”约书亚尖声叫道。“来得正是时候！”
 
-"博瓦莱在此，绝不留情！"水手长高唱一声，哗啦一跃，蹚上了沙滩。"您安好么，老爷？"
+“博瓦莱在此，绝不留情！”水手长高唱一声，哗啦一跃，蹚上了沙滩。“您安好么，老爷？”
 
-"好得很！"尼古拉斯爵士朗声笑道。
+“好得很！”尼古拉斯爵士朗声笑道。
 
-丹杰菲尔德先生已到他肘边。"我的天，老爷，你们成功了！"他叫道，一把攥住博瓦莱的手。
+丹杰菲尔德先生已到他肘边。“我的天，老爷，你们成功了！”他叫道，一把攥住博瓦莱的手。
 
 ===Original===
 There was a fight in the air, all around the murmur of it. “Ho, Spanish Papishers!” a voice growled. “Now see what comes to those who chase our Nick!”
@@ -9887,11 +9883,11 @@ Sir Nicholas was only just in time to stop it. “Back, ye rogues!”
 The rush was checked, but there was dissatisfaction abroad. The *Venture*’s crew had been spoiling for a fight all this past fortnight of weary waiting; the excuse was provided, the men were elated, and it was felt that those who had the temerity to harry the *Venture*’s commander needed to be taught a lesson.
 
 ===Chinese===
-一场恶斗的气氛在空气里酝酿，四下尽是那股嗡嗡的低语。"嗬，西班牙天主教佬！"一条嗓音低吼。"叫你们瞧瞧追咱们尼克的下场！"
+一场恶斗的气氛在空气里酝酿，四下尽是那股嗡嗡的低语。“嗬，西班牙天主教佬！”一条嗓音低吼。“叫你们瞧瞧追咱们尼克的下场！”
 
-另一条嗓音兴冲冲地大吼："对，伙计们，揍他们！"人潮朝沙滩上方涌动。
+另一条嗓音兴冲冲地大吼：“对，伙计们，揍他们！”人潮朝沙滩上方涌动。
 
-尼古拉斯爵士堪堪拦住了这股势头。"退下，你们这帮浑蛋！"
+尼古拉斯爵士堪堪拦住了这股势头。“退下，你们这帮浑蛋！”
 
 冲势被遏住了，四下却漾着不满。这乏味苦等的一连半个月里，冒险号的水手们早就手痒难耐想干一仗；如今由头送上了门，一个个群情激奋，都觉得竟有人斗胆追猎冒险号的统帅，非得好好教训一顿不可。
 
@@ -9905,11 +9901,11 @@ There was a chuckle, a concerted move seawards; daggers were slid home in their 
 They manned the boat. They were disappointed at this tame ending, but it was held to be unhealthy for a man to go against the General’s orders. His ungrateful behaviour upon being rescued by his faithful crew rather pleased them. Easy to see Mad Nick was himself still! There was a cheer raised.
 
 ===Chinese===
-"怎么，一拳也不打么，老爷？"水手长带着责备说。
+“怎么，一拳也不打么，老爷？”水手长带着责备说。
 
-尼古拉斯爵士挤进他那帮倔头倔脑的部下中间。"退后，狗东西们！都给我上艇！"他用剑背把他们往回赶。"上帝作证，谁再不上艇，我把你们统统锁上镣铐！"他骂得欢天喜地。
+尼古拉斯爵士挤进他那帮倔头倔脑的部下中间。“退后，狗东西们！都给我上艇！”他用剑背把他们往回赶。“上帝作证，谁再不上艇，我把你们统统锁上镣铐！”他骂得欢天喜地。
 
-一阵低笑，众人齐刷刷转向海边；匕首纷纷滑回鞘中。多米尼卡听见身旁不远处一条粗嗓门赞许道："嗬嗬！将军又回到咱们中间了！我上艇去。"
+一阵低笑，众人齐刷刷转向海边；匕首纷纷滑回鞘中。多米尼卡听见身旁不远处一条粗嗓门赞许道：“嗬嗬！将军又回到咱们中间了！我上艇去。”
 
 众人上了艇。这样虎头蛇尾地收场，他们未免扫兴，可谁都知道，违抗将军的命令是要折寿的。被忠心耿耿的部下搭救之后，他竟这般不知好歹，众人反倒觉得有趣。一望便知疯子尼克还是那个疯子尼克！一阵欢呼响了起来。
 
@@ -9927,7 +9923,7 @@ Slowly they drew away, until the lanterns on the shore receded in the distance, 
 
 水手们瞧见了这位夫人，又爆出一阵欢呼。许多只手争先恐后地要把她接进艇里，伸得最靠前的是希克先生那双手——他的脸可挨过她响亮的一记耳光。她摇摇晃晃地站着，一只手扶上一条粗呢肩膀，另一只手叫一只大熊掌整个攥没了。
 
-尼古拉斯爵士攀进艇中，朝西班牙挥手作别。"开桨！"他一声令下，长长的船桨没入水中。
+尼古拉斯爵士攀进艇中，朝西班牙挥手作别。“开桨！”他一声令下，长长的船桨没入水中。
 
 他们缓缓驶离，直到岸上的灯笼退成远处的光点，来自西班牙的最后一点声响也消歇了。
 
@@ -9941,13 +9937,13 @@ She smiled at him, but was too tired to speak. The boat cleaved on through the d
 “Safe? Have you brought the General off?” shouted the Master anxiously.
 
 ===Chinese===
-多米尼卡蜷在艇尾，悄悄把手滑进博瓦莱的手里。他的手指合拢握住；他低头看她，她瞥见他白牙一闪。"现在安全了，心肝儿。"
+多米尼卡蜷在艇尾，悄悄把手滑进博瓦莱的手里。他的手指合拢握住；他低头看她，她瞥见他白牙一闪。“现在安全了，心肝儿。”
 
-她点点头，满足地舒了口气。她身后掌舵的小丹杰菲尔德羞怯怯地开口。"请小姐放心，船上有场热热闹闹的欢迎等着您。"
+她点点头，满足地舒了口气。她身后掌舵的小丹杰菲尔德羞怯怯地开口。“请小姐放心，船上有场热热闹闹的欢迎等着您。”
 
 她朝他一笑，却累得说不出话。小艇在黑水里继续劈波前行，直到冒险号高大的船舷矗立在眼前，他们听见兴奋的人声，看见一盏灯笼从舷边悬下来晃着。
 
-"平安么？把将军救出来了么？"航海长焦急地喊道。
+“平安么？把将军救出来了么？”航海长焦急地喊道。
 
 ===Original===
 The crew let as hearty a cheer as they could for their somewhat winded condition, and something very like a yell of triumph went up from those aboard the *Venture*.
@@ -9961,11 +9957,11 @@ Beauvallet shouldered a way for himself and his lady through this excited crowd 
 ===Chinese===
 艇上众人喘息未定，还是竭尽全力发出一声响亮的欢呼；冒险号船上的人也爆出一阵近乎狂吼的凯歌。
 
-多米尼卡被人抱上绳梯，到顶上被吻了一下。"欢迎你，我的新娘！"博瓦莱在她耳边说，把她放下地来。
+多米尼卡被人抱上绳梯，到顶上被吻了一下。“欢迎你，我的新娘！”博瓦莱在她耳边说，把她放下地来。
 
-人群仿佛在他们四周翻涌，问长问短，道贺不迭。其间颇有几分谢天谢地的表示，还夹着一声声"我不是早说过么"，分明是冲着那些怀疑过尼古拉斯爵士哄骗整个西班牙的本事的人去的。
+人群仿佛在他们四周翻涌，问长问短，道贺不迭。其间颇有几分谢天谢地的表示，还夹着一声声“我不是早说过么”，分明是冲着那些怀疑过尼古拉斯爵士哄骗整个西班牙的本事的人去的。
 
-博瓦莱笑着随口抛着俏皮话，用肩膀为自己和佳人在这群激动的人里开出一条路。多米尼卡发现自己面前站着一位矮小齐整的绅士，尼古拉斯爵士一巴掌拍上他的肩。"上帝保佑你，库珀先生！"他说。"我给你带来活儿了，正如我许诺过的。"
+博瓦莱笑着随口抛着俏皮话，用肩膀为自己和佳人在这群激动的人里开出一条路。多米尼卡发现自己面前站着一位矮小齐整的绅士，尼古拉斯爵士一巴掌拍上他的肩。“上帝保佑你，库珀先生！”他说。“我给你带来活儿了，正如我许诺过的。”
 
 ===Original===
 “Sir Nicholas”﻿—the neat man wrung his hand﻿—“I count this escape as not less than one of God’s miracles, and a sign to these Spanish Papists﻿—a veritable Sign! What may I do to serve you?”
@@ -9973,9 +9969,9 @@ Beauvallet shouldered a way for himself and his lady through this excited crowd 
 “You may marry me, Master Parson,” said Sir Nicholas Beauvallet.
 
 ===Chinese===
-"尼古拉斯爵士"——那位齐整的绅士紧握住他的手——"我把这次脱险看作不逊于上帝的奇迹，是降给这些西班牙天主教徒的一个征兆——一个真真正正的征兆！我能为您效什么劳？"
+“尼古拉斯爵士”——那位齐整的绅士紧握住他的手——“我把这次脱险看作不逊于上帝的奇迹，是降给这些西班牙天主教徒的一个征兆——一个真真正正的征兆！我能为您效什么劳？”
 
-"那就有劳你为我主婚吧，牧师先生，"尼古拉斯·博瓦莱爵士说。
+“那就有劳你为我主婚吧，牧师先生，”尼古拉斯·博瓦莱爵士说。
 
 ## Epilogue / 尾声
 
@@ -10001,7 +9997,7 @@ Beauvallet shouldered a way for himself and his lady through this excited crowd 
 “At Plymouth I bestirred myself a little, as I know how, bought some slight matters for my lady, which she was pleased to approve, and call me a proper tire woman, and set about the ordering of horses and a coach. My lady stayed aboard till all was ready. She was in no case, says she, to show herself to England. Yet I never saw her own herself put out by the loss of her wardrobe. She took all as it came, and made merry over it, and I am bound to say I was very much her servant before that voyage was over.
 
 ===Chinese===
-“那场婚礼上，有丹杰菲尔德先生——就是船上的航海长，有咱们的医师，还有我本人。不用说，我准受了礼请，这本也应当：撇开旁的小事不谈，那最后几天里，我简直就近乎当上了我家小姐的梳妆侍女，不差分毫。那是位性子刚烈的小姐，这个我不否认。她穿着骑马裙成的亲，因为她再没有旁的衣裳；新娘子这般寒素，新郎官却从头到脚光鲜齐整，那光景着实少见。只是我至今心疼那件桑葚红塔夫绸紧身上衣，还有那条新的灯笼马裤。罢了，不提也罢。你们尽可以说，对那只丢失的行李包我嘴上把得严——因为在那处走私口岸，我还不得不撇下另一只呢。我担保，尼古拉斯爵士拿这事开了一场好玩笑：我全凭一副忍耐的面孔，一一承受了下来。
+“那场婚礼上，有丹杰菲尔德先生，有船上的航海长，有咱们的医师，还有我本人。不用说，我准受了礼请，这本也应当：撇开旁的小事不谈，那最后几天里，我简直就近乎当上了我家小姐的梳妆侍女，不差分毫。那是位性子刚烈的小姐，这个我不否认。她穿着骑马裙成的亲，因为她再没有旁的衣裳；新娘子这般寒素，新郎官却从头到脚光鲜齐整，那光景着实少见。只是我至今心疼那件桑葚红塔夫绸紧身上衣，还有那条新的灯笼马裤。罢了，不提也罢。你们尽可以说，对那只丢失的行李包我嘴上把得严——因为在那处走私口岸，我还不得不撇下另一只呢。我担保，尼古拉斯爵士拿这事开了一场好玩笑：我全凭一副忍耐的面孔，一一承受了下来。
 
 “瞧我，闲话说个没完。婚礼过后有一番小宴，船员们个个兴头十足。我们全速赶往普利茅斯湾，可我疑心，我的主人和小姐到埠的时候，心里哪还顾得上这个。
 
@@ -10015,9 +10011,9 @@ Beauvallet shouldered a way for himself and his lady through this excited crowd 
 “Sir Nicholas handed my mistress out of the coach. I warrant you he looked proudly, with that gleam of the eye and that cock of the pointed beard we all know. Well he might throw up his chin! She was a very lovely piece﻿—with all proper respect I say so, be it understood.
 
 ===Chinese===
-“我们一路风风光光，进发奥尔雷斯顿：夫人坐在车里，尼古拉斯爵士骑马紧傍车旁，我自己缀在后头些许。夫人非要人把车帘撩开不可，好把咱们这一乡的景物看个遍。她是这么要人知道的，可依我对这桩事的解读，她是想看我的主人。而他也在看她，天知道！
+“我们一路风风光光，进发阿尔雷斯顿：夫人坐在车里，尼古拉斯爵士骑马紧傍车旁，我自己缀在后头些许。夫人非要人把车帘撩开不可，好把咱们这一乡的景物看个遍。她是这么要人知道的，可依我对这桩事的解读，她是想看我的主人。而他也在看她，天知道！
 
-“您尽可相信，我们这一趟还家，在奥尔雷斯顿搅起了一场少见的大杂烩热闹。宅子里没有一个人想过这辈子还能再见着尼古拉斯爵士。我看老爷早把他当亡故之人悼念起来了。可我们一进大门便长驱直入，顺着林荫道直抵宅前，好一阵意气扬扬的排场方才收势。这就是我们的做派。好家伙！转眼之间，满宅上下就把我们围了个水泄不通。我斗胆说一句：从前不曾、往后也没再见过，老爷欢喜成那副模样。要知道，他可不是那种把心挂在袖口上给人看的人，俗话说得好。他拧着我主人的手、搂着他的肩膀，还没折腾个够，尼古拉斯爵士便把他轻轻推开，请求许可，引见自己的妻子。看老爷的下巴颏掉下来，真是一景！‘什么！’他这么一嚷。‘尼克，你莫不是真把她带出来了？’
+“您尽可相信，我们这一趟还家，在阿尔雷斯顿搅起了一场少见的大杂烩热闹。宅子里没有一个人想过这辈子还能再见着尼古拉斯爵士。我看老爷早把他当亡故之人悼念起来了。可我们一进大门便长驱直入，顺着林荫道直抵宅前，好一阵意气扬扬的排场方才收势。这就是我们的做派。好家伙！转眼之间，满宅上下就把我们围了个水泄不通。我斗胆说一句：从前不曾、往后也没再见过，老爷欢喜成那副模样。要知道，他可不是那种把心挂在袖口上给人看的人，俗话说得好。他拧着我主人的手、搂着他的肩膀，还没折腾个够，尼古拉斯爵士便把他轻轻推开，请求许可，引见自己的妻子。看老爷的下巴颏掉下来，真是一景！‘什么！’他这么一嚷。‘尼克，你莫不是真把她带出来了？’
 
 “尼古拉斯爵士把我家小姐搀下马车。我担保，他那一副神情得意得很：眼里闪着咱们人人都熟的那道光，尖胡子上翘着咱们人人都熟的那个弧度。他也当得起扬起下巴！她真是个可人儿——我说这话怀着十足的敬意，这须得讲个明白。
 
@@ -10057,7 +10053,7 @@ Beauvallet shouldered a way for himself and his lady through this excited crowd 
 “After which she had very little more to say to my lady, but kept my master beside her a full hour, telling her how it had fared with us in Spain.
 
 ===Chinese===
-“‘哪里，陛下，不是这个，’我的主人说，随即把他的妻子引上前来。‘这位才是最好的，陛下，我便以这样的身份将她引见给您：陛下最新的一名臣民。
+“‘哪里，陛下，不是这个，’我的主人说，随即把他的妻子引上前来。‘这位才是最好的，陛下，我便以这样的身份将她引见给您：陛下最新的一名臣民。’
 
 “这一下嘛，陛下兴许就不那么受用了。我听人说过，女王陛下从来不爱见一表人才的男人成家。就算如此，这会儿她也不便使起小性子来。我家小姐吻过了陛下的手，还得陛下用扇子在腮上轻轻敲了一下。‘这是怎么说呀，小姐？’陛下说。‘你把我那胆大包天的疯子博瓦莱拴住啦？’
 
@@ -10079,7 +10075,7 @@ Beauvallet shouldered a way for himself and his lady through this excited crowd 
 Pedigree of the House of Beauvallet for those readers who are interested in the fortunes of the descendants of **Simon the Coldheart**, 1st Baron Beauvallet.
 
 ===Chinese===
-博瓦莱家族族谱——为关注博瓦莱家首代男爵**「铁石心肠」西蒙**后裔际遇的读者而作。
+博瓦莱家族族谱——为关注博瓦莱家首代男爵**“铁石心肠”西蒙**后裔际遇的读者而作。
 
 ===Original===
 [1] b. 1385, out of wedlock. Son of Geoffrey, Earl of Malvallet and of Jehanne, a peasant. Fought at Shewsbury as Squire to Fulk, Earl of Montlice, and was Knighted 1403. Later acquired Barony of Beauvallet in Bedfordsiire. Was present at Battle of Agincourt, and accompanied Henry V on his Second Campaign to France. Captured Town and Castle of Belrémy. m. 1421, Margaret, Countess of Belrémy, and returned with her later to England. Domestic life somewhat Disturbed by Uncertain Temper of Margaret and Unruly Behavour of his heir, Geoffrey (q. v.). Was Greatly Addicted in Old Age to the Recounting of his Early Reminiscences, and derived Considerable Enjoyment from the Perusal of the Chronicles of his close friend Alan, Earl of Montlice. Was frequently heard to Deplore the Effeminacy of the Younger Generation. d. 1452, of the Stone, which he Suffered with Great Fortitude.
@@ -10127,7 +10123,7 @@ Pedigree of the House of Beauvallet for those readers who are interested in the 
 [3.3] Called the “Iron-Handed.” b. 1450. Reputed to favour his Grandfather. Early joined Henry, Earl of Richmond, in France, and afterwards accompanied him to England. Took a prominent part in the Battle of Bosworth, but was very Meagrely Rewarded for his services. To amend this Oversight on the part of Henry, he took as his 2nd Wife, Eleanor, heiress of James, Earl of Malvallet, his 1st Wife having died without issue. d. 1515, as the Result of a Fatal Fall in the Jousting Field, to which Sport, even in old age, he was Extremely Partial.
 
 ===Chinese===
-[3.3] 人称「铁手」。生于 1450 年。据传样貌酷肖其祖父。早岁赴法兰西投效里士满伯爵亨利，其后随他重返英格兰。于博斯沃思战役中功勋卓著，所得酬庸却甚微薄。为弥补亨利这边的这一疏忽，他续娶马尔瓦莱伯爵詹姆斯的继承人埃莉诺为第二任妻子——元配已故，身后无出。卒于 1515 年，缘于比武场上一场致命的坠马；对这项竞技，他纵至暮年仍酷嗜殊深。
+[3.3] 人称“铁手”。生于 1450 年。据传样貌酷肖其祖父。早岁赴法兰西投效里士满伯爵亨利，其后随他重返英格兰。于博斯沃思战役中功勋卓著，所得酬庸却甚微薄。为弥补亨利这边的这一疏忽，他续娶马尔瓦莱伯爵詹姆斯的继承人埃莉诺为第二任妻子——元配已故，身后无出。卒于 1515 年，缘于比武场上一场致命的坠马；对这项竞技，他纵至暮年仍酷嗜殊深。
 
 ===Original===
 [4.1]d. 1487. Became a Nun, in consequence of an Indiscretion.
@@ -10145,7 +10141,7 @@ Pedigree of the House of Beauvallet for those readers who are interested in the 
 [4.3] Called the “Good Baron.” b. 1490. Led a Life of Great Piety, and married, 1512, Joanna, daughter and co-heiress of Henry, Lord Alreston. Formed various plans for the Advancement of the Family, but these were Unhappily Frustrated. He ended his life on Tower Hill, 1539, as an outcome of a Misunderstanding with Henry VIII.
 
 ===Chinese===
-[4.3] 人称「好男爵」。生于 1490 年。度着极为虔敬的一生，1512 年迎娶亨利·阿尔雷斯顿勋爵之女兼共同继承人乔安娜。曾为家族的显达擘画种种方略，惜乎尽皆不幸受挫。他于 1539 年殒命塔丘，起因是与亨利八世的一场误会。
+[4.3] 人称“好男爵”。生于 1490 年。度着极为虔敬的一生，1512 年迎娶亨利·阿尔雷斯顿勋爵之女兼共同继承人乔安娜。曾为家族的显达擘画种种方略，惜乎尽皆不幸受挫。他于 1539 年殒命塔丘，起因是与亨利八世的一场误会。
 
 ===Original===
 [4.4] b. 1491. Died in Infancy, owing to Overtight Swaddling-Bands.
@@ -10169,7 +10165,7 @@ Pedigree of the House of Beauvallet for those readers who are interested in the 
 [5.3] b. 1516. Married when still a Child to a Gentleman of Respectable Lineage. Her Calmness of Temper and Philosophical Outlook were the Admiration of her Acquaintances. Upon hearing the News of her Father’s End she is Reported to have said: “There goes Joanna’s Mission. God’s Will be done.” Her brother’s Fate, as a Martyr to Science, induced her to remark that it might have been Foreseen from the First.
 
 ===Chinese===
-[5.3] 生于 1516 年。尚在稚龄便嫁与一位门第体面的绅士。其性情之恬静与达观之胸怀，为相识诸人所激赏。据传闻悉父亲死讯时，她曾言：「乔安娜的使命就此完结。愿上帝的旨意成就。」其兄殉身科学的命运，令她评说道，此事或许从一开始便可以预见。
+[5.3] 生于 1516 年。尚在稚龄便嫁与一位门第体面的绅士。其性情之恬静与达观之胸怀，为相识诸人所激赏。据传闻悉父亲死讯时，她曾言：“乔安娜的使命就此完结。愿上帝的旨意成就。”其兄殉身科学的命运，令她评说道，此事或许从一开始便可以预见。
 
 ===Original===
 [5.4] b. 1517. Upon the death of his Father he Prudently withdrew to the Continent, but returned on hearing of his Brother’s End, and by Careful Policy won back the confiscated Title and Estates. m. 1547, Adela, daughter of a Nobleman of Large Fortune, and managed to Survive the Reigns of Edward VI and Mary I. His Foresight led him secretly to Forsake the Old Religion during the latter years of Mary’s reign, and to open Tentative Communications with the Protestant Party. Owing to an Unfortunate Remark he fell into Disfavour under Elizabeth, but managed to reinstate himself by the Judicious Tender of a Handsome Present. He afterwards withdrew to his Estates, but his latter years were Disturbed by the Impetuous Conduct of his Younger Son, whose Daring Spirit, and Astonishing Exploits occasioned him Grave Misgivings. He passed away, 1580, in the arms of his heir, Gerard, who was said greatly to resemble him.
@@ -10207,4 +10203,4 @@ Pedigree of the House of Beauvallet for those readers who are interested in the 
 1. Pedigree of the House of Beauvallet for those Readers who are Interested in the Fortunes of the Descendants of Simon the Coldheart, 1st Baron Beauvallet.
 
 ===Chinese===
-1. 博瓦莱家族族谱——为关注「铁石心肠」西蒙（博瓦莱家首代男爵）后裔际遇的读者而作。
+1. 博瓦莱家族族谱——为关注“铁石心肠”西蒙（博瓦莱家首代男爵）后裔际遇的读者而作。

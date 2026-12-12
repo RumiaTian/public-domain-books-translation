@@ -47,9 +47,10 @@ The flying gentleman seemed to take it somewhat ill that the host should suppose
 
 The host on his part opined, that all this did not justify any fisticuffs; to which the amateur replied that mine host did not know the malicious fellow, or he would willingly allow his back to be drubbed black and blue. He had formerly been a French customhouse officer, and now gained a livelihood by bloodletting, cupping, and shaving, and was called Monsieur Leech, a nuisance to everybody, by his awkwardness, stupidity, and gluttony. It was not enough that the scoundrel, wherever he met him, whisked away the wine from his very lips, as he had done just now, but he was plotting to carry off his bride, whom he intended to carry home from Frankfurt.
 ===Chinese===
+
 店主终于沉不住气了：那古怪的客人只顾一会儿变大一会儿变小，全不把他放在眼里；他便把客人点的那瓶勃艮第酒（Burgundy）径直送到他鼻子跟前。那陌生人立刻一把抓牢，不到喝干最后一滴决不撒手；随后他像晕过去似的瘫进一把扶手椅，几乎动弹不得。
 
-客人们惊讶地看着他越喝越胀，这会儿已经显得又粗又肥、没了形状。另一位的那套飞功似乎也歇了场；他正气喘吁吁、上气不接下气地正要坐下，一眼瞥见对手半死不活地瘫在那里，便冷不防朝他扑去，抡起拳头结结实实地一顿好揍。店主慌忙把他拖开，声言他若再不安分，就把他撵出店门。他们两位若要耍把戏，悉听尊便，只是不许像流氓恶棍似的又吵又打。
+客人们惊讶地看着他越喝越胀，这会儿已经显得又粗又肥、没了形状。另一位的那套飞功似乎也歇了场；他气喘吁吁、上气不接下气地正要坐下，一眼瞥见对手半死不活地瘫在那里，便冷不防朝他扑去，抡起拳头结结实实地一顿好揍。店主慌忙把他拖开，声言他若再不安分，就把他撵出店门。他们两位若要耍把戏，悉听尊便，只是不许像流氓恶棍似的又吵又打。
 
 那位会飞的先生见店主把自己认作把戏匠，心里似乎颇为不快。他申明，自己绝非什么走江湖耍戏法的流浪汉；他从前在某位著名国王驾前当过芭蕾舞大师，如今不过私下里以业余身份操练操练，人称——这也合着他职分的要求——勒热尼（Legénie）。方才他出于正当的义愤，痛恨那边那个可憎的家伙，蹦得略高了些、有失体统，那是他自己的事，与旁人无干。
 

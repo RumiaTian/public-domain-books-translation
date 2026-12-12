@@ -16,15 +16,15 @@ A pullet ran across the backyard and into a square-cut hole in an unpainted pian
 ===Chinese===
 黑格外婆（Aunt Hager Williams）站在自家门口，望着外头的太阳。西天是一片硫磺似的黄色，太阳成了一团红球，正慢慢沉落到树梢和屋顶后面。它一落，天上其余的地方便都让灰云占满了。
 
-「哼！要来暴风雨了。」黑格外婆大声说。
+“哼！要来暴风雨了。”黑格外婆大声说。
 
 一只小母鸡跑过后院，钻进一只没上漆的钢琴货箱上裁得方方正正的洞里——那箱子就权当鸡窝。一只老母鸡咯咯地把一窝雏鸡唤拢，带着毛茸茸的小鸡，钻进大箱旁边一只小些的箱子。空气凝滞极了。绿苹果树上一片叶子也不颤。后院篱笆上，牵牛花闭合着的花朵，没有一朵打颤。空气凝滞极了，还昏黄昏黄的。一股闷热逼人的东西，让站在门口的小男孩往外婆身边偎得更紧，用他棕色的小手攥住她的围裙。
 
-「可不是嘛，一场暴风雨要来了。」黑格外婆说。
+“可不是嘛，一场暴风雨要来了。”黑格外婆说。
 
-「我盼着妈妈赶在下雨前到家，」攥着老太太围裙的棕色孩子说，「盼着她到家。」
+“我盼着妈妈赶在下雨前到家，”攥着老太太围裙的棕色孩子说，“盼着她到家。”
 
-「俺也盼呐，」黑格外婆说，「可俺怕她赶不回来。」
+“俺也盼呐，”黑格外婆说，“可俺怕她赶不回来。”
 
 ===Original===
 Just then great drops of water began to fall heavily into the backyard, pounding up little clouds of dust where each drop struck the earth. For a few moments they pattered violently on the roof like a series of hammer-strokes; then suddenly they ceased.
@@ -42,15 +42,15 @@ Hurriedly she blew out the light, grabbed the boy’s hand; and together they ru
 ===Chinese===
 就在这时，豆大的雨点开始沉甸甸地砸向后院，每一滴落在地上，都溅起一小股尘土。片刻之间，雨点像一连串锤击，噼里啪啦狠砸在屋顶上；跟着忽然就停了。
 
-「进来吧，娃儿。」黑格外婆说。
+“进来吧，娃儿。”黑格外婆说。
 
 她关上门，这时绿苹果树已经在风里摇曳起来，一只小小的硬苹果落下来，顺着鸡笼箱顶骨碌碌滚了下去。厨房里几乎黑了。黑格外婆点油灯的当口，孩子爬上椅子，从那扇方窗往院子里张望。后院篱笆上，牵牛花的藤蔓、叶子和花朵，都随着越刮越大的风弯下了腰。隔着小巷，对面大宅那边，肯尼迪太太家的后纱门被风拍得来回乱响，桑迪（Sandy）看见她家的垃圾桶猛地翻倒，一路滚进院子，把土豆皮撒了一白台阶。
 
-「准是一场吓死人的大风暴，」黑格说着，把灯芯捻亮，罩上玻璃灯罩。接着她朝窗外一瞥，看见西天有一团乌云，像一条带子似的扭卷着，老太太猛地惊叫起来：「是龙卷风！要刮龙卷风了！桑迪，快跟俺上卡特太太家去，咱家这儿没地窖。快走，娃儿，赶紧走！快呀，娃儿！……快呀，娃儿！」
+“准是一场吓死人的大风暴，”黑格说着，把灯芯捻亮，罩上玻璃灯罩。接着她朝窗外一瞥，看见西天有一团乌云，像一条带子似的扭卷着，老太太猛地惊叫起来：“是龙卷风！要刮龙卷风了！桑迪，快跟俺上卡特太太家去，咱家这儿没地窖。快走，娃儿，赶紧走！快呀，娃儿！……快呀，娃儿！”
 
 她慌忙吹灭灯，一把抓住孩子的手；两人一起穿过小屋朝前屋奔去。里屋已经相当黑，只有客厅的窗户透进一种烟灰似的灰绿色光，正飞快地变成一团漆黑。
 
-「主啊，救救我们，耶稣啊！」
+“主啊，救救我们，耶稣啊！”
 
 ===Original===
 Aunt Hager opened the front door, but before she or the child could move, a great roaring sound suddenly shook the world, and, with a deafening division of wood from wood, they saw their front porch rise into the air and go hurtling off into space. Sailing high in the gathering darkness, the porch was soon lost to sight. And the black wind blew with terrific force, numbing the eardrums.
@@ -70,15 +70,13 @@ A dry crack of lightning split the darkness, and the boy began to wail. Then the
 
 一时间，小屋颤抖着，摇晃着，嘎吱作响，仿佛就要倒了。
 
-「帮俺把这扇门关上，」黑格外婆尖声喊道，「帮俺把它关上吧，主啊！」她使出全身的力气，跟那扇敞开的门搏斗，风死死抵住门不放，可门终于关上了，锁扣咔哒一声扣住了。她背靠着墙，瘫坐到地板上，把小外孙搂进怀里，孩子抖得像一片叶子。她嘴里喃喃着：「好大的风暴啊！……哦，主啊！……哦，俺的娃儿，好大的风暴啊！」
+“帮俺把这扇门关上，”黑格外婆尖声喊道，“帮俺把它关上吧，主啊！”她使出全身的力气，跟那扇敞开的门搏斗，风死死抵住门不放，可门终于关上了，锁扣咔哒一声扣住了。她背靠着墙，瘫坐到地板上，把小外孙搂进怀里，孩子抖得像一片叶子。她嘴里喃喃着：“好大的风暴啊！……哦，主啊！……哦，俺的娃儿，好大的风暴啊！”
 
 他们听得见木头断裂的噼啪声，听得见风卷着大树枝从屋顶上滚过去的声响。她搂着孩子的手臂收紧了。
 
-「亲爱的耶稣啊！」她说。「你妈妈这会儿在哪儿呢？别是风暴上来之前，她刚动身往家走吧！」接着她尖叫起来：「怜悯俺的安吉（Annjee）吧！哦，主啊，怜悯这娃儿的妈妈吧！怜悯俺所有的娃儿们吧！俺的哈丽雅特（Harriett）、俺的坦皮（Tempy）、俺的安吉，这会儿怕是全都在风暴里头呢！哦，主啊！」
+“亲爱的耶稣啊！”她说。“你妈妈这会儿在哪儿呢？别是风暴上来之前，她刚动身往家走吧！”接着她尖叫起来：“怜悯俺的安吉（Annjee）吧！哦，主啊，怜悯这娃儿的妈妈吧！怜悯俺所有的娃儿们吧！俺的哈丽雅特（Harriett）、俺的坦皮（Tempy）、俺的安吉，这会儿怕是全都在风暴里头呢！哦，主啊！”
 
 一道闪电带着干脆的爆裂声撕开黑暗，孩子哇地哭了起来。接着，大雨倾盆而下。老太太看不见怀里哭泣的孩子，孩子也听不见外婆那断断续续的嗓音——大雨冲开墨黑一团的世界时，她已经念开了祷告。好一阵子，雨在屋顶上咆哮，捶打着窗户，直到屋里的两个人终于静了下来，止住了哭喊。此后，只剩鞭子似的抽打的水声，再加上那种有什么可怕的事正在发生、或者已经发生了的感觉，充满了黄昏的空气。
-
----
 
 ===Original===
 After the rain the moon rose clear and bright and the clouds disappeared from the lately troubled sky. The stars sparkled calmly above the havoc of the storm, and it was still early evening as people emerged from their houses and began to investigate the damage brought by the twisting cyclone that had come with the sunset. Through the rubbish-filled streets men drove slowly with horse and buggy or automobile. The fire-engine was out, banging away, and the soft tang-tang-tang of the motor ambulance could be heard in the distance carrying off the injured.
@@ -96,11 +94,11 @@ Madam de Carter, from next door, came across the grass, her large mouth full of 
 
 黑皮肤的黑格外婆和她棕色皮肤的外孙穿上雨鞋，站在浸透了水的前院里，望着他们住的那座没了门廊的房子。廊台、台阶、廊柱、廊顶，一股脑儿全给吹跑了。连一点门廊的样子都没剩下，前门光秃秃地直对着院子敞开。那样子又怪又好笑。黑格笑了。
 
-「龙卷风这活儿可干得真利索，」她说，「瞧那样子，俺压根儿就像从来没过门廊。」
+“龙卷风这活儿可干得真利索，”她说，“瞧那样子，俺压根儿就像从来没有过门廊。”
 
 隔壁的德·卡特夫人（Madam de Carter）穿过草地走过来，大嘴巴里喋喋不休，满是对邻居的同情。
 
-「不过要赞美上帝，保全了咱们的性命！本来兴许更糟呢，威廉姆斯姊妹！本来兴许要遭难得多多呢！就说眼下，俺统共丢了一根烟囱，还有后院里搁着的两只洗衣盆。几棵树折断了算不得啥。咱们不都还活着吗？咱们人可比树金贵，哪天都是！」她的金牙在月光下闪闪发亮。
+“不过要赞美上帝，保全了咱们的性命！本来兴许更糟呢，威廉斯姊妹！本来兴许要遭难得多多呢！就说眼下，俺统共丢了一根烟囱，还有后院里搁着的两只洗衣盆。几棵树折断了算不得啥。咱们不都还活着吗？咱们人可比树金贵，哪天都是！”她的金牙在月光下闪闪发亮。
 
 ===Original===
 “ ’Deed so,” agreed Hager emphatically. “Let’s move on down de block, Sister, an’ see what mo’ de Lawd has ’stroyed or spared this evenin’. He’s gin us plenty moonlight after de storm so we po’ humans can see this lesson o’ His’n to a sinful world.”
@@ -114,15 +112,15 @@ Near the corner a small crowd had gathered quietly.
 “Lawd help!” burst from Aunt Hager and Madam de Carter simultaneously.
 
 ===Chinese===
-「可不是咋的，」黑格深以为然。「咱们顺着街区往前走走吧，姊妹，瞧瞧主今儿晚上又毁了啥、又饶了啥。风暴过后，他给咱们这么足的月光，好叫咱们这些可怜人看清他给这个罪孽世界的一课。」
+“可不是咋的，”黑格深以为然。“咱们顺着街区往前走走吧，姊妹，瞧瞧主今儿晚上又毁了啥、又饶了啥。风暴过后，他给咱们这么足的月光，好叫咱们这些可怜人看清他给这个罪孽世界的一课。”
 
 两位上了年纪的黑人妇人，在撒满细枝和断叶残枝的湿人行道上择着道走。棕色皮肤的小男孩跟在后头，看见婴儿车、窗框、木瓦和树枝散落一路，眼睛瞪得溜圆。大批的人都出来了：有的站在门廊上，有的提着灯笼，从街上捡拾顶用的物件，有的失魂落魄地绞着两手。
 
 街角附近，一小群人静悄悄地聚着。
 
-「加维特太太死啦。」有人说。
+“加维特太太死啦。”有人说。
 
-「主啊，保佑！」黑格外婆和德·卡特夫人同时脱口喊出。
+“主啊，保佑！”黑格外婆和德·卡特夫人同时脱口喊出。
 
 ===Original===
 “Mister and Mis’ Gavitt’s both dead,” added a nervous young white man, bursting with the news. “We live next door to ’em, and their house turned clean over! Came near hitting us and breaking our sidewall in.”
@@ -138,17 +136,17 @@ His grandmother was no longer standing where he had left her, but he found Madam
 “What do you want, sonny?” finally one of the white women asked, bending down when he looked as if he were about to cry. “Aunt Hager?﻿ ﻿… Why, she’s inside helping them calm poor Mrs. Gavitt’s niece. Your grandmother’s good to have around when folks are sick or grieving, you know. Run and set on the steps like a nice boy and wait until she comes out.” So Sandy left the women and went to sit in the dark on the steps of the big corner house where the niece of the dead Mrs. Gavitt lived. There were some people on the porch, but they soon passed through the screen-door into the house or went away down the street. The moonlight cast weird shadows across the damp steps where Sandy sat, and it was dark there under the trees in spite of the moon, for the old house was built far back from the street in a yard full of oaks and maples, and Sandy could see the light from an upstairs window reflecting on the wet leaves of their nearest boughs. He heard a girl screaming, too, up there where the light was burning, and he knew that Aunt Hager was putting cold cloths on her head, or rubbing her hands, or driving folks out of the room, and talking kind to her so that she would soon be better.
 
 ===Chinese===
-「加维特先生和太太双双死了，」一个沉不住气的白人小伙子补充道，一门心思憋着要抖出这条新闻。「我们就住他们隔壁，他们家的房子整个儿翻了个底朝天！差点儿砸着我们，把我们家的侧墙都差点撞穿了。」
+“加维特先生和太太双双死了，”一个沉不住气的白人小伙子补充道，一门心思憋着要抖出这条新闻。“我们就住他们隔壁，他们家的房子整个儿翻了个底朝天！差点儿砸着我们，把我们家的侧墙都差点撞穿了。”
 
-「老天爷可怜呐！」两个女人说。可桑迪从外婆身边溜走，从人群里挤了过去。他绕过街角，跑到能望见不幸的加维特夫妇那座翻倒的房子的地方。
+“老天爷可怜呐！”两个女人说。可桑迪从外婆身边溜走，从人群里挤了过去。他绕过街角，跑到能望见不幸的加维特夫妇那座翻倒的房子的地方。
 
 黑格外婆平日常念叨，加维特一家是难得的好白人；如今他们那座高大的木架宅子侧身倒着，像一座翻倒的玩偶公馆，砸坏的家具胡乱撒在湿草坪上——而他们死了。桑迪看见一架钢琴仰面朝天躺在草里，象牙琴键在月光下发亮，像一排龇着笑的白牙。这奇怪的景象使他小小的身子打了个寒噤，于是他急急穿过人群，回头去找外婆。经过街角时，他听见那座宽敞的宅子里有个女人在歇斯底里地抽泣。
 
 外婆已经不在他离开时的老地方了，不过他找到了德·卡特夫人，拉住了她的手。她正夹在一群激动的白人和黑人妇女中间。一位瘦弱的老太太正用又尖又坚决的嗓音说，她这辈子从没见过这样的龙卷风，而她——您听听——就在堪萨斯这儿住着，都快七十三年了。德·卡特夫人紧张地絮絮叨叨，开始对她们讲，自己怎么一眼认出龙卷风要来，一看见天色发绿就冲进了地窖。她吓得要命，直到雨停才上来。桑迪一个劲儿地拽她的手，她却正把这一场惊惶讲得绘声绘色，过足了瘾。
 
-「我外婆在哪儿？」他问道。可德·卡特夫人说个不停，没有停下来回答他的问题。
+“我外婆在哪儿？”他问道。可德·卡特夫人说个不停，没有停下来回答他的问题。
 
-「你要干什么呀，小家伙？」终于有一个白人妇女弯下腰来问他，因为他看上去眼看就要哭了。「找黑格外婆？……哎呀，她在里头呢，帮着安抚可怜的加维特太太的侄女。家里有人生病或者遭了难，有你外婆这样的人在跟前是顶好的，知道吧。跑去坐在台阶上，做个乖孩子，等她出来。」于是桑迪离开那些妇女，坐到了黑地里，坐在死去的那位加维特太太的侄女所住的街角大宅的台阶上。门廊上还有些人，但他们很快就穿过纱门进了屋，或是沿街走远了。月光把怪模怪样的影子投在桑迪坐着的湿台阶上；虽然有月亮，树底下还是黑黢黢的，因为这座老宅子远远缩在街后头，院子里长满橡树和枫树，桑迪能看见楼上一扇窗户里的灯光，映在近处那几根枝条的湿叶子上。他还听见一个姑娘在上头亮着灯的地方尖叫。他知道，黑格外婆这会儿正在给她头上敷凉布巾，或是揉着她的手，或是把人们撵出屋去，跟她和声细气地说话，好叫她快些安生下来。
+“你要干什么呀，小家伙？”终于有一个白人妇女弯下腰来问他，因为他看上去眼看就要哭了。“找黑格外婆？……哎呀，她在里头呢，帮着安抚可怜的加维特太太的侄女。家里有人生病或者遭了难，有你外婆这样的人在跟前是顶好的，知道吧。跑去坐在台阶上，做个乖孩子，等她出来。”于是桑迪离开那些妇女，坐到了黑地里，坐在死去的那位加维特太太的侄女所住的街角大宅的台阶上。门廊上还有些人，但他们很快就穿过纱门进了屋，或是沿街走远了。月光把怪模怪样的影子投在桑迪坐着的湿台阶上；虽然有月亮，树底下还是黑黢黢的，因为这座老宅子远远缩在街后头，院子里长满橡树和枫树，桑迪能看见楼上一扇窗户里的灯光，映在近处那几根枝条的湿叶子上。他还听见一个姑娘在上头亮着灯的地方尖叫。他知道，黑格外婆这会儿正在给她头上敷凉布巾，或是揉着她的手，或是把人们撵出屋去，跟她和声细气地说话，好叫她快些安生下来。
 
 ===Original===
 All the neighborhood, white or colored, called his grandmother when something happened. She was a good nurse, they said, and sick folks liked her around. Aunt Hager always came when they called, too, bringing maybe a little soup that she had made or a jelly. Sometimes they paid her and sometimes they didn’t. But Sandy had never had to sit outdoors in the darkness waiting for her before. He leaned his small back against the top step and rested his elbows on the porch behind him. It was growing late and the people in the streets had all disappeared.
@@ -164,8 +162,6 @@ The big tears began to roll down his cheeks﻿—but the little fellow held back
 
 大颗大颗的泪珠开始顺着他的脸颊往下滚——可小家伙憋住了要涌上来的呜咽。他打定了主意：不在这白人人家陌生的台阶上，就他自己一个人，哭天喊地地闹出动静。他才不要像个大娃娃似的在黑地里哭呢。于是他擦擦眼睛，脚后跟磕着水泥步道，往最上一级台阶上一躺，不多一会儿，就抽抽噎噎地睡着了。
 
----
-
 ===Original===
 “Wake up, son!” Someone was shaking him. “You’ll catch your death o’ cold sleeping on the wet steps like this. We’re going home now. Don’t want me to have to carry a big man like you, do you, boy?﻿ ﻿… Wake up, Sandy!” His mother stooped to lift his long little body from the wide steps. She held him against her soft heavy breasts and let his head rest on one of her shoulders while his feet, in their muddy rubbers, hung down against her dress.
 
@@ -180,15 +176,15 @@ On the porch Aunt Hager was talking to a pale white man and two thin white women
 The old colored woman joined her daughter and they started home, walking through the streets filled with debris and puddles of muddy water reflecting the moon.
 
 ===Chinese===
-「醒醒，儿子！」有人在摇他。「睡在这么湿的台阶上，要冻出人命来的。咱们这就回家。你总不想叫妈妈不得不抱着你这么个大汉子走吧，嗯，小子？……醒醒，桑迪！」他妈妈俯下身去，把那长长的小身子从宽阔的台阶上抱起来。她把他搂在自己柔软而沉实的胸口上，让他的头靠住她一边肩膀；他脚上那双沾满泥的雨鞋悬下来，蹭着她的裙子。
+“醒醒，儿子！”有人在摇他。“睡在这么湿的台阶上，要冻出人命来的。咱们这就回家。你总不想叫妈妈不得不抱着你这么个大汉子走吧，嗯，小子？……醒醒，桑迪！”他妈妈俯下身去，把那长长的小身子从宽阔的台阶上抱起来。她把他搂在自己柔软而沉实的胸口上，让他的头靠住她一边肩膀；他脚上那双沾满泥的雨鞋悬下来，蹭着她的裙子。
 
-「妈妈，你上哪儿去了？」孩子睡意朦胧地问，搂着她脖子的胳膊收紧了。「我一直在这儿等你。」
+“妈妈，你上哪儿去了？”孩子睡意朦胧地问，搂着她脖子的胳膊收紧了。“我一直在这儿等你。”
 
-「哦，我到家都好半天了，为你和你外婆急得要死，后来听德·卡特夫人说，你们都在这儿看护病人呢。我瞧见风暴要来，就拐到你坦皮大姨家待下了。」
+“哦，我到家都好半天了，为你和你外婆急得要死，后来听德·卡特夫人说，你们都在这儿看护病人呢。我瞧见风暴要来，就拐到你坦皮大姨家待下了。”
 
-「我还怕你被刮跑了呢，妈妈，」桑迪睡意沉沉地咕哝。「咱们回家吧，妈妈。我真高兴你没被刮跑。」
+“我还怕你被刮跑了呢，妈妈，”桑迪睡意沉沉地咕哝。“咱们回家吧，妈妈。我真高兴你没被刮跑。”
 
-门廊上，黑格外婆正跟一个脸色苍白的白人男人和两个瘦削的白人女人说话，他们站在亮着灯的门厅门口。「就让阿格尼丝小姐（Mis' Agnes）睡吧，」她正这么说着。「她这会儿没事了，明儿一早俺再过来看望她。……晚安，各位。」
+门廊上，黑格外婆正跟一个脸色苍白的白人男人和两个瘦削的白人女人说话，他们站在亮着灯的门厅门口。“就让阿格尼丝小姐（Mis' Agnes）睡吧，”她正这么说着。“她这会儿没事了，明儿一早俺再过来看望她。……晚安，各位。”
 
 这位年老的黑人妇人走到女儿跟前，她们动身回家，穿过满是断枝瓦砾的街道，走过一个个映着月亮的泥水洼。
 
@@ -206,17 +202,17 @@ For a few minutes there was silence again as they walked. Then, “It’s goin�
 “Huh! That ain’t nothin’! He’s been gone before this an’ he ain’t wrote, ain’t he? Here you is worryin’ ’bout a letter from that good-for-nothing husband o’ your’n﻿—an’ there’s ma house settin’ up without a porch to its name!﻿ ﻿… Ain’t you seed what de devil’s done done on earth this evenin’, chile?﻿ ﻿… An’ yet de first thing you ask me ’bout is de mailman!﻿ ﻿… Lawd! Lawd!﻿ ﻿… You an’ that Jimboy!”
 
 ===Chinese===
-「你可真沉哪，小子，」桑迪的妈妈对怀里抱着的孩子说，可他没有答腔。
+“你可真沉哪，小子，”桑迪的妈妈对怀里抱着的孩子说，可他没有答腔。
 
-「你能来接俺，俺真高兴，安吉，」黑格说。「也不知你妹妹在那头的乡村俱乐部里好不好。……俺为你担心得不知道咋办好——就怕你叫这股旋风卷上了，那风可真是怕人！」
+“你能来接俺，俺真高兴，安吉，”黑格说。“也不知你妹妹在那头的乡村俱乐部里好不好。……俺为你担心得不知道咋办好——就怕你叫这股旋风卷上了，那风可真是怕人！”
 
-「我那时候在坦皮家！」安吉答道。「我都快急疯了，可我把一总事情全交到上帝手里了。就这么回事。」两人默默走了一截；随后她迟疑着问妈妈：「今天没有我的信，是吧，妈？」
+“我那时候在坦皮家！”安吉答道。“我都快急疯了，可我把一总事情全交到上帝手里了。就这么回事。”两人默默走了一截；随后她迟疑着问妈妈：“今天没有我的信，是吧，妈？”
 
-「一星半点儿也没有！」老太太没好气地答道。「邮差打门前过去了。」
+“一星半点儿也没有！”老太太没好气地答道。“邮差打门前过去了。”
 
-走着的这几分钟里，又是一阵沉默。后来，年轻些的那个女人开了腔，抱怨道——一边把孩子换到右臂上：「他都走了快三个星期了，一行字也没写来。照理说吉姆博伊（Jimboy）总该让人知道他在哪儿吧，妈，你说是不是？」
+走着的这几分钟里，又是一阵沉默。后来，年轻些的那个女人开了腔，抱怨道——一边把孩子换到右臂上：“他都走了快三个星期了，一行字也没写来。照理说吉姆博伊（Jimboy）总该让人知道他在哪儿吧，妈，你说是不是？”
 
-「哼！那算个啥！他以前不也走开过，也没写过信吗？你在这儿操心你那个不中用的丈夫来的信——俺那房子却光溜溜地立在那儿，连个门廊都没剩下！……娃儿，你没瞧见魔鬼今儿晚上在地上干下的这些事吗？……可你张口问俺的头一件事，偏偏是邮差！……主啊！主啊！……你呀，还有你那个吉姆博伊！」
+“哼！那算个啥！他以前不也走开过，也没写过信吗？你在这儿操心你那个不中用的丈夫来的信——俺那房子却光溜溜地立在那儿，连个门廊都没剩下！……娃儿，你没瞧见魔鬼今儿晚上在地上干下的这些事吗？……可你张口问俺的头一件事，偏偏是邮差！……主啊！主啊！……你呀，还有你那个吉姆博伊！”
 
 ===Original===
 Aunt Hager lifted her heavy body over fallen tree-trunks and across puddles, but between puffs she managed to voice her indignation, so Annjee said no more concerning letters from her husband. Instead they went back to the subject of the cyclone. “I’m just thankful, ma, it didn’t blow the whole house down and you with it, that’s all! I was certainly worried!﻿ ﻿… And then you-all was gone when I got home! Gone on out﻿—nursing that white woman.﻿ ﻿… It’s too bad ’bout poor Mis’ Gavitt, though, and old man Gavitt, ain’t it?”
@@ -230,15 +226,15 @@ The old house looked queer without a porch. In the moonlight he could see the lo
 “We was just startin’ out fo’ Mis’ Carter’s cellar, me an’ Sandy,” she said several times. “But de Lawd was with us! He held us back! Praise His name! We ain’t harmed, none of us﻿—’ceptin’ I don’t know ’bout ma Harriett at de club. But you’s all right. An’ you say Tempy’s all right, too. An’ I prays that Harriett ain’t been touched out there in de country where she’s workin’. Maybe de storm ain’t passed that way.”
 
 ===Chinese===
-黑格外婆拖着沉重的身子，跨过倒伏的树干，蹚过一个个水坑，可喘口气的工夫，她还不忘往外倒她的火气，于是安吉不再提丈夫来信的事。她们转而重新谈起龙卷风。「妈，我就是谢天谢地，它没把整座房子连你一块儿刮倒，就这么着！我真是担心坏了！……结果我到家，你们又不见了！出去了——看护那个白人女人去了。……不过，可怜的加维特太太，还有加维特老爷子，也真惨，是不？」
+黑格外婆拖着沉重的身子，跨过倒伏的树干，蹚过一个个水坑，可喘口气的工夫，她还不忘往外倒她的火气，于是安吉不再提丈夫来信的事。她们转而重新谈起龙卷风。“妈，我就是谢天谢地，它没把整座房子连你一块儿刮倒，就这么着！我真是担心坏了！……结果我到家，你们又不见了！出去了——看护那个白人女人去了。……不过，可怜的加维特太太，还有加维特老爷子，也真惨，是不？”
 
-「是啊，可不是！」黑格外婆说。「是真惨。他们老两口真是难得的好白人！她那个成了家的侄女受不了这个打击，怪可怜的小人儿。她男人跟俺俩，折腾了快两个钟头，才把她从歇斯底里里劝过来。她浑身抖得像只小羊羔。」她们正拐进院子。「小心着点那娃儿，安吉，别叫那些板子啊树枝啊绊着，摔着他。」
+“是啊，可不是！”黑格外婆说。“是真惨。他们老两口真是难得的好白人！她那个成了家的侄女受不了这个打击，怪可怜的小人儿。她男人跟俺俩，折腾了快两个钟头，才把她从歇斯底里里劝过来。她浑身抖得像只小羊羔。”她们正拐进院子。“小心着点那娃儿，安吉，别叫那些板子啊树枝啊绊着，摔着他。”
 
-「放我下来吧，我醒着呢。」桑迪说。
+“放我下来吧，我醒着呢。”桑迪说。
 
 老房子没了门廊，看上去怪模怪样。月光下，他看得见当初把廊顶钉在墙板上的那些长钉子。外婆慢慢跨过门槛，妈妈把他举到跟地板一般高，这时黑格外婆点起了客厅桌上的大油灯。然后他们回到卧室，小家伙脱了衣裳，做了祷告，爬上那张高高的羽绒床——他是跟安吉一起睡在那上面的。黑格外婆到隔壁房间去了，可好长一段时间里，她还隔着门口跟女儿你一句我一句地聊着这场风暴。
 
-「俺跟桑迪正要动身去卡特太太家的地窖，」这句话她说了好几遍。「可主跟俺们同在！是他拦住了俺们！赞美他的名！俺们谁都没伤着——只是不知道俺的哈丽雅特在俱乐部里咋样。不过你没事。你也说坦皮没事。俺就祷告，求主让哈丽雅特在她干活的那个乡下地方别遭了灾。兴许风暴没打那边过。」
+“俺跟桑迪正要动身去卡特太太家的地窖，”这句话她说了好几遍。“可主跟俺们同在！是他拦住了俺们！赞美他的名！俺们谁都没伤着——只是不知道俺的哈丽雅特在俱乐部里咋样。不过你没事。你也说坦皮没事。俺就祷告，求主让哈丽雅特在她干活的那个乡下地方别遭了灾。兴许风暴没打那边过。”
 
 ===Original===
 Then they spoke about the white people where Annjee worked﻿ ﻿… and about the elder sister Tempy’s prosperity. Then Sandy heard his grandmother climb into bed, and a few minutes after the springs screaked under her, she had begun to snore. Annjee closed the door between their rooms and slowly began to unlace her wet shoes.
@@ -250,7 +246,7 @@ She knelt down beside the bed in her nightdress and kept her head bowed for a lo
 ===Chinese===
 后来，她们谈起安吉帮佣的那户白人人家……也谈起大姐坦皮家光景兴旺。接着桑迪听见外婆上了床，不多几分钟，她身下的弹簧嘎吱一响，呼噜就打起来了。安吉关上两间屋中间的门，慢慢解起湿鞋的鞋带来。
 
-「桑迪，」她悄声说，「你爸爸走了以后，咱们还没得到他一点儿音信。我知道他就是这个样子，说走就走，一走就待在外头不回来，也不写信，可我实在是担心。但愿龙卷风没刮到他待的任何地方附近，但愿没伤着他。……我要为他祈祷，桑迪。我这就求上帝看顾吉姆博伊。……主知道，我盼着他回来！……我爱他。……咱们俩都爱他，对不对，孩子？咱们都想让他回来！」
+“桑迪，”她悄声说，“你爸爸走了以后，咱们还没得到他一点儿音信。我知道他就是这个样子，说走就走，一走就待在外头不回来，也不写信，可我实在是担心。但愿龙卷风没刮到他待的任何地方附近，但愿没伤着他。……我要为他祈祷，桑迪。我这就求上帝看顾吉姆博伊。……主知道，我盼着他回来！……我爱他。……咱们俩都爱他，对不对，孩子？咱们都想让他回来！”
 
 她穿着睡衣，在床边跪了下来，久久地垂着头。还没等她起身，桑迪已经睡着了。
 
@@ -325,8 +321,6 @@ All the colored people in Stanton knew that Hager bore no love for Jimboy Rodger
 斯坦顿城里的有色人全都知道，黑格对吉姆博伊·罗杰斯（Jimboy Rodgers）没有半点好感——她二女儿嫁的就是这个高高大大、相貌堂堂的浅肤色汉子。
 
 “头一条，俺就不喜欢他那名字，”她私下里常说。“再说，谁听说过黑人取名叫吉姆博伊的？第二条，俺打没见过一个浅皮肤的花花公子，对黑皮肤的女人安过什么好心——安吉可就是黑皮肤！”黑格外婆还有别的嫌弃，只是她不爱讲人坏话。不过她心里指的多半是出身这件事——因为谁也不知道吉姆博伊的爹娘是什么人。
-
----
 
 ===Original===
 “Sandy, look out for the house while I run down an’ see how is Mis’ Gavitt’s niece. An’ you-all play outdoors. Don’t bring no chillen in, litterin’ up de place.” About eleven o’clock Aunt Hager pulled a dustcap over her head and put on a clean white apron. “Here, tie it for me, chile,” she said, turning her broad back. “An’ mind you don’t hurt yo’self on no rusty nails and rotten boards left from de storm. I’ll be back atter while.” And she disappeared around the house, walking proudly, her black face shining in the sunlight.
@@ -448,7 +442,7 @@ There was no fruit or dessert, and the soiled plates were not removed from the t
 ===Chinese===
 “可不是，你当然高兴，威廉斯姊妹（Sister Williams），你是个好娘，俺晓得你心里欢喜。可俺听贝里牧师说，坦皮已经退了咱们教会，改入圣公会了！”
 
-“是真的！入了。上回俺见着坦皮，她跟俺说，她再也受不了浸信会——说入会的下等老黑太多，她要入希尔神父（Father Hill）的教会，体面人都往那儿去。……俺跟她说，这种教会离上帝远着呢，会员专挑浅皮肤的黑人，礼数排场多得连个好基督徒都没法喊灵（shout，圣灵感动下的呼喊舞）——俺看不上——可她还是入了自己的。图它时兴体面呗，所以俺也没再言语。坦皮眼瞅着三十五了，是俺最大的闺女，她想怎么做人，想必自己有数。”
+“是真的！入了。上回俺见着坦皮，她跟俺说，她再也受不了浸信会——说入会的下等老黑太多，她要入希尔神父（Father Hill）的教会，体面人都往那儿去。……俺跟她说，这种教会离上帝远着呢，会员专挑浅皮肤的黑人，礼数排场多得连个好基督徒都没法喊灵（shout，圣灵感动下的呼喊舞）——俺看不上——可她还是入了。图它时兴体面呗，所以俺也没再言语。坦皮眼瞅着三十五了，是俺最大的闺女，她想怎么做人，想必自己有数。”
 
 “是啊，想必她有数。……可天下没有哪个教会比得上咱们浸信会，荣耀归主！是不是，姊妹？不经那一浸、不在水里呛个半死，就算不得得救。坦皮可不懂得咱们的道理。不懂，先生，她真不懂！”
 
@@ -536,7 +530,7 @@ Sandy rose triumphant from the prone body of black little Willie-Mae, lying squa
 ===Chinese===
 “哎呀，主啊！”黑格外婆张着嘴喊。“你瞧见俺娃儿进了城，她却连家门边都没沾一下！俺琢磨着，是在莫德尔家过的夜。……俺总跟她说，别跟洼地区那个丫头片子混。瞧瞧——这就是她跟俺撒谎的根儿——哄俺说她夜里不进城。莫德尔家算个什么人家：男人成天往那儿跑，卖酒，赌钱，还动拳脚。……洛根老爹，你说的千真万确——俺娃儿真进了城，没回家？”
 
-“一点不假！”洛根老爹说着，长鞭一扬，啪地抽在白骡子的胯上。“驾！老骒马！”赶着车走远了。
+“一点不假！”洛根老爹说着，长鞭一扬，啪地抽在白骡子的胯上。“驾！老母骡！”赶着车走远了。
 
 “哼嗯！”两个操劳一世的老妇人朝屋子走去，怀特赛德姊妹对黑格说。“他们就是这么待你的！”卖菜的收拾起自己的东西。“俺该动身了——这担子青菜还没卖脱呢，天也快擦黑儿了。……娃儿们就是这么待你的，威廉斯姊妹！俺晓得！就是这么待你的！”
 
@@ -567,11 +561,11 @@ Sandy, looking at the back of the letter that his mother held, stood at the kitc
 “Wish you’d brought home some more pie,” the boy declared, his lips white with meringue, but Annjee, who had just got in from work, paid no attention to her son’s appreciative remarks on her cookery.
 
 ===Chinese===
-「闪了腰，是吧？哼！回头还写什么『直到审判日』！」黑格一听就嘟囔开了。「那个老黑总是毛病不断！这下他可要回来了，往后一夏天就闲晃荡，啥也不干，跟哈丽雅特唱他们的拉格泰姆（ragtime），他那把吉他天天晚上弹得叮叮咣咣，把俺家变成个戏园子！有他跟哈丽雅特这俩，俺没彻底疯掉真是个奇迹。可哈丽雅特好歹还干活挣饭吃，她可不是个懒汉。……哼！……安吉，你嫁那小子的时候真是个傻瓜，到如今还是！……俺去隔壁约翰逊姊妹家了！」黑格外婆从后门出去，穿过院子。隔壁院子里，薇莉-梅的爷爷奶奶汤姆·约翰逊和萨拉·约翰逊正坐在一间没刷漆的破棚屋墙根儿的长凳上，两人在暮色里静静地抽着玉米芯烟斗。
+“闪了腰，是吧？哼！回头还写什么‘直到审判日’！”黑格一听就嘟囔开了。“那个老黑总是毛病不断！这下他可要回来了，往后一夏天就闲晃荡，啥也不干，跟哈丽雅特唱他们的拉格泰姆（ragtime），他那把吉他天天晚上弹得叮叮咣咣，把俺家变成个戏园子！有他跟哈丽雅特这俩，俺没彻底疯掉真是个奇迹。可哈丽雅特好歹还干活挣饭吃，她可不是个懒汉。……哼！……安吉，你嫁那小子的时候真是个傻瓜，到如今还是！……俺去隔壁约翰逊姊妹家了！”黑格外婆从后门出去，穿过院子。隔壁院子里，薇莉-梅的爷爷奶奶汤姆·约翰逊和萨拉·约翰逊正坐在一间没刷漆的破棚屋墙根儿的长凳上，两人在暮色里静静地抽着玉米芯烟斗。
 
 桑迪瞅着母亲手里那封信的背面，站在餐桌旁飞快地吞一大块新鲜柠檬派——那是她从赖斯太太家带回来的。安吉说过，那两块炸冷的羊排要留到明天，不然桑迪连那个也一并吃下肚了。
 
-「真希望你多带几块派回来，」男孩嘴上沾满蛋白霜，白花花的。可刚下班进门的安吉，没理会儿子对她手艺的这番夸赞。
+“真希望你多带几块派回来，”男孩嘴上沾满蛋白霜，白花花的。可刚下班进门的安吉，没理会儿子对她手艺的这番夸赞。
 
 ===Original===
 Instead she said: “Ma certainly ain’t got no time for Jimboy, has she?” and then sat down with the open letter still in her hand—a single sheet of white paper pencilled in large awkward letters. She put it on the table, rested her dark face in her hands, and began to read it again. … She knew how it was, of course, that her husband hadn’t written before. That was all right now. Working all day in the hot sun with a gang of Greeks, a man was tired at night, besides living in a boxcar, where there was no place to write a letter anyway. He was a great big kid, that’s what Jimboy was, cut out for playing. But when he did work, he tried to outdo everybody else. Annjee could see him in her mind, tall and well-built, his legs apart, muscles bulging as he swung the big hammer above his head, driving steel. No wonder he hurt his back, trying to lay more ties a day than anybody else on the railroad. That was just like Jimboy. But she was kind of pleased he had hurt it, since it would bring him home.
@@ -581,11 +575,11 @@ Instead she said: “Ma certainly ain’t got no time for Jimboy, has she?” an
 “Sure,” answered the child, swallowing his last mouthful of pie. “I hope he brings me that gun he promised to buy last Easter.” The boy wiped his sticky hands on the dishcloth and ran out into the backyard, calling: “Willie-Mae! Willie-Mae!”
 
 ===Chinese===
-她反倒说：「妈是真的一点儿都容不下吉姆博伊，是不是？」说着便坐下来，手里还攥着那封摊开的信——一张白纸，铅笔写的大大咧咧、笨手笨脚的字。她把信放在桌上，双手托住黝黑的脸，又从头读了起来。……他先前一直没写信是怎么回事，她当然明白。现在没事了。整天跟一帮希腊人在毒日头底下干活，夜里人早就乏透了，何况住的还是棚车，那里面压根儿连个写字的地方都没有。他就是个大孩子，吉姆博伊就是这种人，天生是玩的料。可他真干起活来，偏要争着赛过所有人。安吉能在心里看见他：高高大大的好身板，两腿叉开，抡着大锤举过头顶砸钢钎，肌肉一鼓一鼓的。难怪他闪了腰——一天铺的枕木非要比铁路上谁都多不可。这就是吉姆博伊的做派。不过他这腰闪了，她倒有几分高兴，因为这样他就能回家了。
+她反倒说：“妈是真的一点儿都容不下吉姆博伊，是不是？”说着便坐下来，手里还攥着那封摊开的信——一张白纸，铅笔写的大大咧咧、笨手笨脚的字。她把信放在桌上，双手托住黝黑的脸，又从头读了起来。……他先前一直没写信是怎么回事，她当然明白。现在没事了。整天跟一帮希腊人在毒日头底下干活，夜里人早就乏透了，何况住的还是棚车，那里面压根儿连个写字的地方都没有。他就是个大孩子，吉姆博伊就是这种人，天生是玩的料。可他真干起活来，偏要争着赛过所有人。安吉能在心里看见他：高高大大的好身板，两腿叉开，抡着大锤举过头顶砸钢钎，肌肉一鼓一鼓的。难怪他闪了腰——一天铺的枕木非要比铁路上谁都多不可。这就是吉姆博伊的做派。不过他这腰闪了，她倒有几分高兴，因为这样他就能回家了。
 
-「你爸要回来了，你不高兴吗，桑迪？」
+“你爸要回来了，你不高兴吗，桑迪？”
 
-「高兴呀，」孩子咽下最后一口派，答道。「我盼着他把去年复活节答应给我买的那把枪带回来呢。」男孩在抹碗布上擦了擦黏糊糊的手，跑进后院，喊：「薇莉-梅！薇莉-梅！」
+“高兴呀，”孩子咽下最后一口派，答道。“我盼着他把去年复活节答应给我买的那把枪带回来呢。”男孩在抹碗布上擦了擦黏糊糊的手，跑进后院，喊：“薇莉-梅！薇莉-梅！”
 
 ===Original===
 “Stay right over yonder!” answered his grandmother through the dusk. “Willie-Mae’s in de bed, sir, an’ we old folks settin’ out here tryin’ to have a little peace.” From the tone of Hager’s voice he knew he wasn’t wanted in the Johnson’s yard, so he went back into the house, looked at his mother reading her letter again, and then lay down on the kitchen floor.
@@ -597,9 +591,9 @@ He loved her, Annjee was sure of that, and it wasn’t another woman that made h
 Jimboy was always going, but Aunt Hager was wrong about his never working. It was just that he couldn’t stay in one place all the time. He’d been born running, he said, and had run ever since. Besides, what was there in Stanton anyhow for a young colored fellow to do except dig sewer ditches for a few cents an hour or maybe porter around a store for seven dollars a week. Colored men couldn’t get many jobs in Stanton, and foreigners were coming in, taking away what little work they did have. No wonder he didn’t stay home. Hadn’t Annjee’s father been in Stanton forty years and hadn’t he died with Aunt Hager still taking in washings to help keep up the house?
 
 ===Chinese===
-「就在那边待着，别过来！」外婆隔着暮色应道。「薇莉-梅睡觉了，小家伙，俺们老人家坐在这儿想图个清静呢。」听黑格这口气，他就知道约翰逊家的院子不欢迎他，于是回屋去了，看了看又在读信的母亲，便在厨房的地板上躺下了。
+“就在那边待着，别过来！”外婆隔着暮色应道。“薇莉-梅睡觉了，小家伙，俺们老人家坐在这儿想图个清静呢。”听黑格这口气，他就知道约翰逊家的院子不欢迎他，于是回屋去了，看了看又在读信的母亲，便在厨房的地板上躺下了。
 
-「『深情如昔、永永远远，直到审判日』，」她念出声来，「吉姆博伊·罗杰斯。」
+“‘深情如昔、永永远远，直到审判日’，”她念出声来，“吉姆博伊·罗杰斯。”
 
 他是爱她的，这一点安吉笃定，他三天两头往外跑，并不是因为有了别的女人。他们结婚八年了。不对，九年——因为桑迪九岁了，他们办喜事那会儿他已经要出世了。婚后一个礼拜吉姆博伊就走了，去奥马哈，在那儿干了一冬天的活。等他回来，桑迪已经来到这世上，会坐着嘬肉皮了。正是春天，他们给家里买了一架钢琴——可后来分期付款的收账人上了门，又把它抬回了铺子。那一夏天她丈夫待在家里，零零星星干了点活，多半时候钓鱼、打台球，教哈丽雅特跳巴克舞（buck-dance），跟黑格外婆拌嘴。到了冬天，他去杰斐逊城，在州议会大厦寻了个差事。
 
@@ -613,7 +607,7 @@ There was no well-paid work for Negro men, so Annjee didn’t blame Jimboy for g
 ===Chinese===
 黑人男子没有来钱的工作，所以吉姆博伊出门另寻出路，安吉并不怪他。若不是为了母亲，她早就跟他一起走了。可她要是走了，黑格外婆身边除了哈丽雅特就没个做伴的人了，而哈丽雅特又是三个孩子里最小、最野的一个。威廉斯老爹去世快十年了，黑格天天洗衣裳，坦皮出了嫁，安吉自己在外帮佣，小妹妹长大的这些年，家里就没人怎么管教过她。哈丽雅特算是没人调教着长大的，尽管她人机灵，都上中学了。女孩子家总得有人照管。可她多会唱啊！老天爷！还那么会跳舞！这也是黑格外婆不喜欢吉姆博伊的另一个缘由。她管他叫魔鬼的乐师，从地狱里直接来的，教哈丽雅特跳巴克翼步舞（buck-and-wing）！可每当吉姆博伊抱起他那把音色柔润的吉他，在甜甜的琴弦上拨出黑人灵歌和老派的基督教赞美诗，黑格就忘了自己是他的对头，跟着大伙儿一块儿唱啊、摇啊。吉姆博伊在家的时候，你怎么也孤独不起来、忧郁不起来。
 
-「哎呀，他回来我可就高兴了！」安吉自言自语。「可他要是再走，我待在这个死气沉沉的老城里，真会觉得活不下去。我长这么大压根儿没离开过这儿。」她是对着桌上冒烟的昏黄油灯和地板上熟睡的儿子说出声来的。「我想下回我就跟他一块儿走。真的，我就是这么想的！」接着她想起，吉姆博伊从来不曾告诉过她什么时候动身、要去哪儿，于是又改了口。「不过，等他来信，我就追他去。」因为几乎回回都是这样：他外出两三个礼拜之后就会来信。「他要是再走，我肯定追去。我把桑迪留在家里，给妈寄钱回来。那样哈丽雅特就能定下心来照顾妈，也不至于老在大街上野跑了。……对，下回我就这么办！」
+“哎呀，他回来我可就高兴了！”安吉自言自语。“可他要是再走，我待在这个死气沉沉的老城里，真会觉得活不下去。我长这么大压根儿没离开过这儿。”她是对着桌上冒烟的昏黄油灯和地板上熟睡的儿子说出声来的。“我想下回我就跟他一块儿走。真的，我就是这么想的！”接着她想起，吉姆博伊从来不曾告诉过她什么时候动身、要去哪儿，于是又改了口。“不过，等他来信，我就追他去。”因为几乎回回都是这样：他外出两三个礼拜之后就会来信。“他要是再走，我肯定追去。我把桑迪留在家里，给妈寄钱回来。那样哈丽雅特就能定下心来照顾妈，也不至于老在大街上野跑了。……对，下回我就这么办！”
 
 ===Original===
 This going away was a new thought, and the dark, strong-bodied young woman at the table suddenly began to dream of the cities she had never seen to which Jimboy would lead her. Why, he had been as far north as Canada and as far south as New Orleans, and it wasn’t anything for him to go to Chicago or Denver any time! He was a travelling man—and she, Annjee, was too meek and quiet, that’s what she was—too stay-at-homish. Never going nowhere, never saying nothing back to those who scolded her or talked about her, not even sassing white folks when they got beside themselves. And every colored girl in town said that Mrs. J. J. Rice was no easy white woman to work for, yet she had been there now five years, accepting everything without a murmur! Most young folks, girls and boys, left Stanton as soon as they could for the outside world, but here she was, Annjelica Williams, going on twenty-eight, and had never been as far as Kansas City!
@@ -623,9 +617,9 @@ This going away was a new thought, and the dark, strong-bodied young woman at th
 But that was why Jimboy married her, because she wasn’t a runabout. He’d had enough of those kind of women before he struck Stanton, he said. St. Louis was full of them, and Chicago running over. She was the first nice girl he’d ever met who lived at home, so he took her. … There were mighty few dark women had a light, strong, good-looking young husband, really a married husband, like Jimboy, and a little brown kid like Sandy.
 
 ===Chinese===
-「出走」是个新念头。桌旁这个皮肤黝黑、身板结实的年轻女人，忽然做起梦来，梦见那些她从没见过、吉姆博伊将会带她去的城市。可不是嘛，他北到过加拿大，南到过新奥尔良，去芝加哥、去丹佛，对他来说什么时候都是说走就走的事！他是个走南闯北的人——而她，安吉，太温顺、太安静了，就是这么个人——太恋家了。哪儿也不去，谁骂她、嚼她的舌根，她从来不还一句嘴，连白人火头上对她出言不逊的时候，她也不顶撞。城里每个黑人姑娘都说，赖斯太太可不是个好伺候的白人太太，可她到如今在她家干了五年，什么都一声不吭地受着！大多数年轻人，姑娘小子们，一有机会就离开斯坦顿去闯外面的世界，可她呢，安杰莉卡·威廉斯（Annjelica Williams），都快二十八了，连堪萨斯城都没去过！
+“出走”是个新念头。桌旁这个皮肤黝黑、身板结实的年轻女人，忽然做起梦来，梦见那些她从没见过、吉姆博伊将会带她去的城市。可不是嘛，他北到过加拿大，南到过新奥尔良，去芝加哥、去丹佛，对他来说什么时候都是说走就走的事！他是个走南闯北的人——而她，安吉，太温顺、太安静了，就是这么个人——太恋家了。哪儿也不去，谁骂她、嚼她的舌根，她从来不还一句嘴，连白人火头上对她出言不逊的时候，她也不顶撞。城里每个黑人姑娘都说，赖斯太太可不是个好伺候的白人太太，可她到如今在她家干了五年，什么都一声不吭地受着！大多数年轻人，姑娘小子们，一有机会就离开斯坦顿去闯外面的世界，可她呢，安杰莉卡·威廉斯（Annjelica Williams），都快二十八了，连堪萨斯城都没去过！
 
-「我也想去走走，」她对自己说。「我也想去见见世面。」
+“我也想去走走，”她对自己说。“我也想去见见世面。”
 
 可吉姆博伊娶她，恰恰因为她不是个四处招摇的女人。他说，来斯坦顿之前，那种女人他见够了。圣路易斯到处都是，芝加哥更是满得往外溢。她是他头一个碰到的正正经经、老老实实住在家里的好姑娘，所以他要了她。……皮肤黝黑的女人里，很少有谁能有一个像吉姆博伊这样浅肤色、壮实、俊俏的年轻丈夫——一个明媒正娶的丈夫——还有一个像桑迪这样的棕色小家伙。
 
@@ -639,13 +633,13 @@ Sheepishly Annjee folded her letter and got up. It was true that she still had o
 “He’s my baby!” Annjee said gently, stooping to pick him up. “He’s my baby—me and Jimboy’s baby!”
 
 ===Chinese===
-「我可真够有福的，」安吉想，「哪怕他不在身边。」两滴傻乎乎、带着得意的泪珠，从她圆圆的黑脸上那双明亮的眼睛里落了下来，滴到那封印着蓝格线、涂满铅笔字的信上。纸上有些字迹开始晕开，成了一团团紫斑——因为用的是不褪色的紫铅笔。她赶紧摸索手帕要擦眼泪，一个声音吓了她一跳。
+“我可真够有福的，”安吉想，“哪怕他不在身边。”两滴傻乎乎、带着得意的泪珠，从她圆圆的黑脸上那双明亮的眼睛里落了下来，滴到那封印着蓝格线、涂满铅笔字的信上。纸上有些字迹开始晕开，成了一团团紫斑——因为用的是不褪色的紫铅笔。她赶紧摸索手帕要擦眼泪，一个声音吓了她一跳。
 
-「你呀，安吉！」黑格外婆站在敞开的门口喊。「睡觉去，孩子！快去！这么晚还坐在这儿，点着灯，把各色各样的夜虫子、爬虫全引进屋里来了！」老太太从黑暗里走进来。「主啊！俺差点儿让这小子绊个跟头，就在这地板当间儿！你打下班进家门到现在，连帽子都没摘！你疯了吗？大晚上戴着帽子干坐着，任这孩子早过了睡觉的钟点还睡在地板上，冻出个好歹来！」
+“你呀，安吉！”黑格外婆站在敞开的门口喊。“睡觉去，孩子！快去！这么晚还坐在这儿，点着灯，把各色各样的夜虫子、爬虫全引进屋里来了！”老太太从黑暗里走进来。“主啊！俺差点儿让这小子绊个跟头，就在这地板当间儿！你打下班进家门到现在，连帽子都没摘！你疯了吗？大晚上戴着帽子干坐着，任这孩子早过了睡觉的钟点还睡在地板上，冻出个好歹来！”
 
 安吉不好意思地折起信，站起身。她确实还戴着帽子，身上还穿着去赖斯太太家时穿的那件毛衣。也确实，满屋子都是扑腾着软翅膀的飞蛾，一只只往油灯滚烫的玻璃罩上撞——而厨房的地板上，一个小小的、棕色皮肤的、无比招人疼的吉姆博伊翻版，正四仰八叉、心满意足地摊在外婆过路的当间儿，睡得香呢！
 
-「他是我的宝贝！」安吉轻声说，弯腰把他抱了起来。「他是我的宝贝——我和吉姆博伊的宝贝！」
+“他是我的宝贝！”安吉轻声说，弯腰把他抱了起来。“他是我的宝贝——我和吉姆博伊的宝贝！”
 
 ## IV Thursday Afternoon / 四 星期四的下午
 
@@ -658,7 +652,7 @@ After soaking all night, the garments were rubbed through the suds in the mornin
 ===Chinese===
 黑格天一亮就起了床。每逢星期四，她洗赖因哈特家（the Reinharts）的衣裳，星期五熨烫，星期六把洗得干干净净、白白净净的衣裳送回去，挣七毛五分钱。冬天里，黑格一礼拜通常接六家的洗衣活儿，可到了大热天，主顾们都出城避暑去了，只有赖因哈特一家，因为家里有位病弱不堪、没法带出门旅行的老奶奶，还留在斯坦顿。
 
-星期三下午，桑迪和一个叫吉米·莱恩（Jimmy Lane）的男孩到人家后门去取脏衣裳。两个孩子一人抓一边提手，合力把那只大柳条筐抬过七个街区，送到黑格外婆的厨房。跑这一趟，吉米·莱恩能得五分钱，虽然莱恩姊妹（Sister Lane）一再跟黑格说，不必给他什么。她想让儿子通过给老人出力，学会基督徒的本分。可吉米偏偏没什么基督徒气。恰恰相反，他是个十三岁的坏小子，常把桑迪带坏。有时候，俩人会莫名其妙地抬着筐子疯跑，绊一下，衣裳全撒在人行道上——赖因哈特太太的夏裙、衬裤，还有赖因哈特先生特大号的 B.V.D. 牌男式内衣，大大方方摊在众人眼前。有时候，赶上机会，俩小子还要停下来，跟那些开口就骂他们「黑鬼」的陌生白人小男孩对骂几句粗话。再不然，他们也会撂下正事不干，蹲下来打弹子，或在空地上打一刻钟野棒球；或是去逗那些把头发编成抹足了油的紧辫子、怯生生踮着脚走过的黑人小女孩——那筐衣裳就凄凄凉凉撂在街上，没人看管。不过只要衣裳平安到了黑格外婆的厨房，吉米多半会用那五分镍币买糖果，分给桑迪一些，然后才回家。
+星期三下午，桑迪和一个叫吉米·莱恩（Jimmy Lane）的男孩到人家后门去取脏衣裳。两个孩子一人抓一边提手，合力把那只大柳条筐抬过七个街区，送到黑格外婆的厨房。跑这一趟，吉米·莱恩能得五分钱，虽然莱恩姊妹（Sister Lane）一再跟黑格说，不必给他什么。她想让儿子通过给老人出力，学会基督徒的本分。可吉米偏偏没什么基督徒气。恰恰相反，他是个十三岁的坏小子，常把桑迪带坏。有时候，俩人会莫名其妙地抬着筐子疯跑，绊一下，衣裳全撒在人行道上——赖因哈特太太的夏裙、衬裤，还有赖因哈特先生特大号的 B.V.D. 牌男式内衣，大大方方摊在众人眼前。有时候，赶上机会，俩小子还要停下来，跟那些开口就骂他们“黑鬼”的陌生白人小男孩对骂几句粗话。再不然，他们也会撂下正事不干，蹲下来打弹子，或在空地上打一刻钟野棒球；或是去逗那些把头发编成抹足了油的紧辫子、怯生生踮着脚走过的黑人小女孩——那筐衣裳就凄凄凉凉撂在街上，没人看管。不过只要衣裳平安到了黑格外婆的厨房，吉米多半会用那五分镍币买糖果，分给桑迪一些，然后才回家。
 
 衣裳泡了一整夜，清早就在肥皂水里搓过一遍；到了下午，有色衣物都晾上了绳，白衣物还在炉子上的一大口白铁煮锅里咕嘟咕嘟地认真煮着。
 
@@ -669,11 +663,11 @@ It was Harriett, home from the country club for the afternoon, cool and slender 
 
 “Hello, mama,” she said.
 ===Chinese===
-「他们这礼拜衣裳可真不少，」黑格对孙子说。孩子正坐在门阶上，啃一片抹了苹果膏的面包。「俺晾衣裳也晾得忒晚了。今儿早上压根儿不该停下活儿去看望病人——俺自个儿的活儿都忙不过来哩！瞧这大热天，赖因哈特老太太多半是从外衣到贴身小衫，一天换三遍——给俺送这么一大堆衣裳来洗！」前门纱门「砰」地一响，开了又关上。「多亏他们雇了俺来干！……桑迪，去瞧瞧门口是谁。」
+“他们这礼拜衣裳可真不少，”黑格对外孙说。孩子正坐在门阶上，啃一片抹了苹果膏的面包。“俺晾衣裳也晾得忒晚了。今儿早上压根儿不该停下活儿去看望病人——俺自个儿的活儿都忙不过来哩！瞧这大热天，赖因哈特老太太多半是从外衣到贴身小衫，一天换三遍——给俺送这么一大堆衣裳来洗！”前门纱门“砰”地一响，开了又关上。“多亏他们雇了俺来干！……桑迪，去瞧瞧门口是谁。”
 
 是哈丽雅特，下午从乡村俱乐部回来了。她穿着白领子的黑制服，又清爽又苗条又俊俏，光滑的黑脸蛋和脖子扑了珍珠白的粉，卷曲的头发抹了头油，亮闪闪的。桑迪像小狗迎接喜欢的人似的扑上去，闻到她身上香喷喷的味道。哈丽雅特亲了亲他，让他吊着自己的胳膊，穿过卧室走进厨房。她一手拎着棕色纸板手提箱，拿着一顶宽边草帽。
 
-「你好啊，妈，」她说。
+“你好啊，妈，”她说。
 
 ===Original===
 Hager poked the boiling clothes with a vigorous splash of her round stick. The steam rose in clouds of soapy vapor.
@@ -684,9 +678,9 @@ Harriett dropped her suitcase against the wall. “You seem to have the truth,�
 ===Chinese===
 黑格拿圆搅衣棍使劲往煮着的衣裳里一捅，溅起一片水花。肥皂水的热气一团一团腾起来。
 
-「俺可等着你呢，大小姐！」做母亲的回话了，那腔调可不是要好好迎接一个不省心的闺女。「俺要知道实话——上礼拜一夜里你到底进没进城？」
+“俺可等着你呢，大小姐！”做母亲的回话了，那腔调可不是要好好迎接一个不省心的闺女。“俺要知道实话——上礼拜一夜里你到底进没进城？”
 
-哈丽雅特把提箱往墙边一撂。「你倒是把实话弄到手了，」她满不在乎地说。「怎么弄到的？……喏，桑迪，把这个拿到院子里吃掉，连核儿一起。」她递给外甥一颗揣在兜里带回来的李子。「我*确实*进城了，可没工夫回家。我得去莫德尔家，她正给我做一条裙子呢。」
+哈丽雅特把提箱往墙边一撂。“你倒是把实话弄到手了，”她满不在乎地说。“怎么弄到的？……喏，桑迪，把这个拿到院子里吃掉，连核儿一起。”她递给外甥一颗揣在兜里带回来的李子。“我*确实*进城了，可没工夫回家。我得去莫德尔家，她正给我做一条裙子呢。”
 
 ===Original===
 “To Maudel’s!﻿ ﻿… Unhuh! An’ to de Waiters’ Ball, besides galavantin’ up an’ down Pearl Street after ten o’clock! I wouldn’t cared so much if you’d told me beforehand, but you said you didn’t come in town ’ceptin’ Thursday afternoon, an’ here I was believing yo’ lies.”
@@ -697,13 +691,13 @@ Harriett dropped her suitcase against the wall. “You seem to have the truth,�
 
 “O, I came in with the cook and some of the boys, mama, that’s who! They hired an auto for the dance. What would be the use coming home, when you and Annjee go to bed before dark like chickens?”
 ===Chinese===
-「上莫德尔家！……哼！还去了侍者舞会（Waiters' Ball），十点钟以后还在珀尔街上逛来逛去地招摇！你要是事先跟俺说一声，俺也不至于这么气，可你说你除了礼拜四下午根本不进城，俺还傻乎乎信了你的鬼话。」
+“上莫德尔家！……哼！还去了侍者舞会（Waiters' Ball），十点钟以后还在珀尔街上逛来逛去地招摇！你要是事先跟俺说一声，俺也不至于这么气，可你说你除了礼拜四下午根本不进城，俺还傻乎乎信了你的鬼话。”
 
-「才不是鬼话！我以前没进过城。」
+“才不是鬼话！我以前没进过城。”
 
-「那夜里到底是谁送你来的——又没有火车。」
+“那夜里到底是谁送你来的——又没有火车。”
 
-「嗷，是跟厨娘还有几个小子一块儿来的，妈，就他们呗！他们包了辆汽车去跳舞。你和安吉天没黑就像老母鸡似的上床睡了，我回家干什么呀？」
+“嗷，是跟厨娘还有几个小子一块儿来的，妈，就他们呗！他们包了辆汽车去跳舞。你和安吉天没黑就像老母鸡似的上床睡了，我回家干什么呀？”
 
 ===Original===
 “That’s all right, madam! Annjee’s got sense﻿—savin’ her health an’ strength!”
@@ -714,13 +708,13 @@ Harriett was not impressed. “For what? To spend her life in Mrs. Rice’s kit
 
 “I’m quitting the job Saturday,” she said. “I’ve told them already.”
 ===Chinese===
-「说得好，大小姐！安吉就懂事——知道爱惜自个儿的身子骨！」
+“说得好，大小姐！安吉就懂事——知道爱惜自个儿的身子骨！”
 
-哈丽雅特不吃这一套。「爱惜来干什么？好在赖斯太太家的厨房里熬一辈子？」她耸了耸肩膀。
+哈丽雅特不吃这一套。“爱惜来干什么？好在赖斯太太家的厨房里熬一辈子？”她耸了耸肩膀。
 
-「你把提箱带回家来干啥？」
+“你把提箱带回家来干啥？”
 
-「我礼拜六就不干了，」她说。「已经跟他们说了。」
+“我礼拜六就不干了，”她说。“已经跟他们说了。”
 
 ===Original===
 “Quitting!” her mother exclaimed. “What fo’? Lawd, if it ain’t one thing, it’s another!”
@@ -735,17 +729,17 @@ Harriett was not impressed. “For what? To spend her life in Mrs. Rice’s kit
 
 “At the Banks Hotel, chambermaid, for pretty good pay.”
 ===Chinese===
-「不干了！」她妈嚷起来。「为啥呀？主啊，这事刚消停，那事又来了！」
+“不干了！”她妈嚷起来。“为啥呀？主啊，这事刚消停，那事又来了！”
 
-「为什么？」哈丽雅特气冲冲地顶回去。「原因多着呢！一礼拜干那么多活儿才五块钱，那帮小气鬼给的小费还少得可怜。白人男人还要欺负你，叫你陪他们睡觉。瞧瞧我的指甲，全刷饭厅地板刷劈了。」她伸出黝黑纤细的双手。「端盘子、擦银器、洗熨桌布，完了还得刷地板——这好事儿全让我一个人占全了！而且当班的拢共就三个女招待。外头那个老领班，十足一个白人跟前讨好的老黑奴才。他才不管把我们这些姑娘往死里使唤呢。哼，这礼拜六我就跟那气派的新斯坦顿县乡村俱乐部一刀两断——我见谁跟谁说！」她又耸了耸肩膀。
+“为什么？”哈丽雅特气冲冲地顶回去。“原因多着呢！一礼拜干那么多活儿才五块钱，那帮小气鬼给的小费还少得可怜。白人男人还要欺负你，叫你陪他们睡觉。瞧瞧我的指甲，全刷饭厅地板刷劈了。”她伸出黝黑纤细的双手。“端盘子、擦银器、洗熨桌布，完了还得刷地板——这好事儿全让我一个人占全了！而且当班的拢共就三个女招待。外头那个老领班，十足一个白人跟前讨好的老黑奴才。他才不管把我们这些姑娘往死里使唤呢。哼，这礼拜六我就跟那气派的新斯坦顿县乡村俱乐部一刀两断——我见谁跟谁说！”她又耸了耸肩膀。
 
-「那你打算干啥？」
+“那你打算干啥？”
 
-「莫德尔说，我能跟她一起找个活儿干。」
+“莫德尔说，我能跟她一起找个活儿干。”
 
-「莫德尔？……在哪儿？」老太太已经开始把衣裳拧干，一堆一堆码进一只大洋铁盆里。
+“莫德尔？……在哪儿？”老太太已经开始把衣裳拧干，一堆一堆码进一只大洋铁盆里。
 
-「在班克斯旅馆（Banks Hotel），做客房女侍，工钱还挺不错。」
+“在班克斯旅馆（Banks Hotel），做客房女侍，工钱还挺不错。”
 
 ===Original===
 Hager stopped again and turned decisively towards her daughter. “You ain’t gonna work in no hotel. You hear me! They’s dives o’ sin, that’s what they is, an’ a child o’ mine ain’t goin’ in one. If you was a boy, I wouldn’t let you go, much less a girl! They ain’t nothin’ but strumpets works in hotels.”
@@ -754,11 +748,11 @@ Hager stopped again and turned decisively towards her daughter. “You ain’t g
 
 “I don’t know if she is or ain’t, but I knows I wants you to stop runnin’ with her﻿—I done tole you befo’.﻿ ﻿… Her mammy ain’t none too straight neither, raisin’ them chillen in sin. Look at Sammy in de reform school ’fore he were fifteen for gamblin’. An’ de oldest chile, Essie, done gone to Kansas City with that yaller devil she ain’t married. An’ Maudel runnin’ de streets night an’ day, with you tryin’ to keep up with her!﻿ ﻿… Lawd a mercy!﻿ ﻿… Here, hang up these clothes!”
 ===Chinese===
-黑格又停下手，斩钉截铁地转身冲着女儿。「你可不许去什么旅馆干活。听见没有！那种地方全是罪恶的渊薮，就是这么回事，俺的娃儿一个也不许进去。你要是个小子，俺都不放你去，何况是个闺女！在旅馆里干活的，没一个是正经女人，全是娼妇。」
+黑格又停下手，斩钉截铁地转身冲着女儿。“你可不许去什么旅馆干活。听见没有！那种地方全是罪恶的渊薮，就是这么回事，俺的娃儿一个也不许进去。你要是个小子，俺都不放你去，何况是个闺女！在旅馆里干活的，没一个是正经女人，全是娼妇。”
 
-「莫德尔才不是娼妇。」哈丽雅特眯起了眼睛。
+“莫德尔才不是娼妇。”哈丽雅特眯起了眼睛。
 
-「她是也好不是也好，俺不晓得，可俺晓得俺要你别再跟她瞎混——俺早跟你说过了。……她那个当妈的也不怎么正经，在罪孽里养大那几个孩子。瞧瞧萨米（Sammy），不到十五岁就因为赌钱进了感化院。还有大闺女埃茜（Essie），跟那个没结婚的浅肤色魔鬼跑了堪萨斯城。莫德尔呢，没日没夜在街上野，你还偏要追着跟她比！……老天爷可怜见！……来，把这些衣裳晾上去！」
+“她是也好不是也好，俺不晓得，可俺晓得俺要你别再跟她瞎混——俺早跟你说过了。……她那个当妈的也不怎么正经，在罪孽里养大那几个孩子。瞧瞧萨米（Sammy），不到十五岁就因为赌钱进了感化院。还有大闺女埃茜（Essie），跟那个没结婚的浅肤色魔鬼跑了堪萨斯城。莫德尔呢，没日没夜在街上野，你还偏要追着跟她比！……老天爷可怜见！……来，把这些衣裳晾上去！”
 
 ===Original===
 Her mother pointed to the tin pan on the table filled with damp, twisted, white underwear. Harriett took the pan in both hands. It was heavy and she trembled with anger as she lifted it to her shoulders.
@@ -771,11 +765,11 @@ Hot tears raced down each cheek, leaving moist lines in the pink powder. Sandy, 
 ===Chinese===
 母亲指了指桌上那盆湿漉漉、绞成一团的白内衣。哈丽雅特双手端起盆。盆沉甸甸的，她把它扛上肩的时候，气得直发抖。
 
-「你想冲我嚷嚷就嚷嚷吧，妈，可别说我朋友的坏话。我不管他们是什么人！莫德尔为我什么都肯干。她弟弟是个好孩子，进没进过感化院都一样。就因为掷骰子就把他关进去，就不该。那又怎么样？我就是喜欢他，我也喜欢斯莫瑟斯太太（Mrs. Smothers）。她就从来不骂人想痛快玩玩、想活得热闹点、想找点快活。」
+“你想冲我嚷嚷就嚷嚷吧，妈，可别说我朋友的坏话。我不管他们是什么人！莫德尔为我什么都肯干。她弟弟是个好孩子，进没进过感化院都一样。就因为掷骰子就把他关进去，就不该。那又怎么样？我就是喜欢他，我也喜欢斯莫瑟斯太太（Mrs. Smothers）。她就从来不骂人想痛快玩玩、想活得热闹点、想找点快活。”
 
 热泪顺着两边的脸颊直往下淌，在粉红的香粉上冲出两道湿痕。桑迪正在苹果树下和巴斯特打弹子，听见她一边抖开衣裳往院里的绳上晾，一边抽抽搭搭地抹鼻子。
 
-「桑迪，」黑格外婆在厨房门口大声喊。「进来给俺打点水，再劈些柴火。」她那张黑脸汗津津的，又累又愁，都走了形。「今儿傍晚俺还得把剩下的衣裳全晾出去。……哈丽雅特那丫头要把俺气死了！帮帮俺，桑迪宝贝。」
+“桑迪，”黑格外婆在厨房门口大声喊。“进来给俺打点水，再劈些柴火。”她那张黑脸汗津津的，又累又愁，都走了形。“今儿傍晚俺还得把剩下的衣裳全晾出去。……哈丽雅特那丫头要把俺气死了！帮帮俺，桑迪宝贝。”
 
 ===Original===
 They ate supper in silence, for Hager’s attempts at conversation with her young daughter were futile. Once the old woman said: “That onery Jimboy’s comin’ home Saturday,” and Harriett’s face brightened a moment.
@@ -786,13 +780,13 @@ They ate supper in silence, for Hager’s attempts at conversation with her youn
 
 “Lawd knows, I wish you’d try an’ be mo’ like yo’ sisters, Annjee an’ Tempy,” Hager began as she washed the dishes, while Harriett stood near the stove, cloth in hand, waiting to dry them. “Here I is, an old woman, an’ you tries ma soul! After all I did to raise you, you don’t even hear me when I speak.” It was the old theme again, without variation. “Now, there’s Annjee, ain’t a better chile livin’﻿—if she warn’t crazy ’bout Jimboy. An’ Tempy married an’ doin’ well, an’ respected ever’where.﻿ ﻿… An’ you runnin’ wild!”
 ===Chinese===
-晚饭吃得一声不响，黑格想跟小闺女搭话，全是白费劲。老太太有一句：「那个混小子吉姆博伊礼拜六要回来了，」哈丽雅特的脸一下亮了。
+晚饭吃得一声不响，黑格想跟小闺女搭话，全是白费劲。老太太有一句：“那个混小子吉姆博伊礼拜六要回来了，”哈丽雅特的脸一下亮了。
 
-「哎呀，太好了，」她答道，随即嘴巴又撅了起来。桑迪心里不安，开始一下一下踢桌子腿。
+“哎呀，太好了，”她答道，随即嘴巴又撅了起来。桑迪心里不安，开始一下一下踢桌子腿。
 
-「看在基督份上！」姑娘皱起眉头。孩子停下了，心里挺委屈——不过轻轻踢了两下桌子腿，他最喜欢的小姨竟为这么点儿小过错冲他嚷嚷。
+“看在基督份上！”姑娘皱起眉头。孩子停下了，心里挺委屈——不过轻轻踢了两下桌子腿，他最喜欢的小姨竟为这么点儿小过错冲他嚷嚷。
 
-「老天爷有眼，俺巴不得你学学你那两个姐姐，安吉和坦皮，」黑格一边洗盘子一边开了腔。哈丽雅特站在炉子边上，手里拿着抹布，等着擦干。「俺都这把老骨头了，你还净来磨俺的魂儿！俺含辛茹苦把你拉扯大，到头来俺说话你连听都不听。」又是那个老调子，一个字都不带变的。「就说安吉吧，天底下找不出比她更好的娃儿——要不是一门心思迷着吉姆博伊。坦皮呢，嫁了人，日子过得红火，走到哪儿都受人敬重。……可你呢，野得没边儿！」
+“老天爷有眼，俺巴不得你学学你那两个姐姐，安吉和坦皮，”黑格一边洗盘子一边开了腔。哈丽雅特站在炉子边上，手里拿着抹布，等着擦干。“俺都这把老骨头了，你还净来磨俺的魂儿！俺含辛茹苦把你拉扯大，到头来俺说话你连听都不听。”又是那个老调子，一个字都不带变的。“就说安吉吧，天底下找不出比她更好的娃儿——要不是一门心思迷着吉姆博伊。坦皮呢，嫁了人，日子过得红火，走到哪儿都受人敬重。……可你呢，野得没边儿！”
 
 ===Original===
 “Tempy?” Harriett sneered suddenly, pricked by this comparison. “So respectable you can’t touch her with a ten-foot pole, that’s Tempy!﻿ ﻿… Annjee’s all right, working herself to death at Mrs. Rice’s, but don’t tell me about Tempy. Just because she’s married a mail-clerk with a little property, she won’t even see her own family any more. When niggers get up in the world, they act just like white folks﻿—don’t pay you no mind. And Tempy’s that kind of a nigger﻿—she’s up in the world now!”
@@ -803,13 +797,13 @@ They ate supper in silence, for Hager’s attempts at conversation with her youn
 
 “That’s ’bout all you does have is a good time,” Hager said. “An’ it ain’t right, an’ it ain’t Christian, that’s what it ain’t! An’ de Lawd is takin’ notes on you!” The old woman picked up the heavy iron skillet and began to wash it inside and out.
 ===Chinese===
-「坦皮？」这个比法戳着了哈丽雅特，她冷不丁嗤笑一声。「体面得十尺杆子都够不着边儿，这就是坦皮！……安吉是没得说，在赖斯太太家把自己往死里累，可别跟我提坦皮。不就嫁了个有点家底的邮局文书吗，连自家人都不认了。黑人一旦发了迹，做派就跟白人一个样——眼里再没有你。坦皮就是那种黑人——她如今可是抖起来啦！」
+“坦皮？”这个比法戳着了哈丽雅特，她冷不丁嗤笑一声。“体面得十尺杆子都够不着边儿，这就是坦皮！……安吉是没得说，在赖斯太太家把自己往死里累，可别跟我提坦皮。不就嫁了个有点家底的邮局文书吗，连自家人都不认了。黑人一旦发了迹，做派就跟白人一个样——眼里再没有你。坦皮就是那种黑人——她如今可是抖起来啦！”
 
-「闭上你的嘴，这么说自己亲姐姐！只要她在自个儿家里过得舒坦，俺又没求她老往娘家跑，是不是？」
+“闭上你的嘴，这么说自己亲姐姐！只要她在自个儿家里过得舒坦，俺又没求她老往娘家跑，是不是？”
 
-「是啊，你是没求她回来，妈，可你张口闭口她多体面。……哼，要是体面就得像坦皮那样自抬身价、装腔作势，我才不要这种体面。……她是黑人，我也是黑人，可打复活节前到现在我就没见过她一面。……话又说回来，在她眼里要紧的不是黑不黑，是穷不穷，而咱们正是穷人，你、我，还有安吉，伺候白人、洗衣裳、从人家的后门进出，收小费，受窝囊气。我受够了，妈！我也想隔三差五痛快玩一玩。」
+“是啊，你是没求她回来，妈，可你张口闭口她多体面。……哼，要是体面就得像坦皮那样自抬身价、装腔作势，我才不要这种体面。……她是黑人，我也是黑人，可打复活节前到现在我就没见过她一面。……话又说回来，在她眼里要紧的不是黑不黑，是穷不穷，而咱们正是穷人，你、我，还有安吉，伺候白人、洗衣裳、从人家的后门进出，收小费，受窝囊气。我受够了，妈！我也想隔三差五痛快玩一玩。”
 
-「你呀，也就剩痛快玩这一样了，」黑格说。「这可不对，这可不合教门，就是这么回事！主啊可都拿小本本记着你呢！」老太太拿起沉重的铁煎锅，里里外外刷起来。
+“你呀，也就剩痛快玩这一样了，”黑格说。“这可不对，这可不合教门，就是这么回事！主啊可都拿小本本记着你呢！”老太太拿起沉重的铁煎锅，里里外外刷起来。
 
 ===Original===
 “Aw, the church has made a lot of you old Negroes act like Salvation Army people,” the girl returned, throwing the dried knives and forks on the table. “Afraid to even laugh on Sundays, afraid for a girl and boy to look at one another, or for people to go to dances. Your old Jesus is white, I guess, that’s why! He’s white and stiff and don’t like niggers!”
@@ -818,11 +812,11 @@ Hager gasped while Harriett went on excitedly, disregarding her mother’s pain:
 
 “Have mercy on this chile! Help her an’ save her from hellfire! Change her heart, Jesus!” the old woman begged, standing in the middle of the kitchen with uplifted arms. “God have mercy on ma daughter.”
 ===Chinese===
-「嗐，教会把你们这些老黑人都弄得跟救世军（Salvation Army）似的，」姑娘回敬道，把擦干的刀叉往桌上一撂。「礼拜天连笑都不敢笑，姑娘小子互相看一眼都害怕，人家去跳个舞也不行。我看哪，你们那位老耶稣是白人，所以才会这样！他又白又死板，还不喜欢黑人！」
+“嗐，教会把你们这些老黑人都弄得跟救世军（Salvation Army）似的，”姑娘回敬道，把擦干的刀叉往桌上一撂。“礼拜天连笑都不敢笑，姑娘小子互相看一眼都害怕，人家去跳个舞也不行。我看哪，你们那位老耶稣是白人，所以才会这样！他又白又死板，还不喜欢黑人！”
 
-黑格听得倒抽一口气，哈丽雅特却全不顾母亲的痛楚，只管激动地说下去：「瞧瞧坦皮，全家档次最高的基督徒——圣公会（Episcopal）的，圣洁得连亲妈都不能去看一眼。照这么讲，凡是会享乐的都是坏人，满教堂倒坐满了老汤姆大叔（Uncle Tom）和刻薄干瘪、拉着长脸的黑人。只要我躲得开，这辈子就不打算进教会的门。」
+黑格听得倒抽一口气，哈丽雅特却全不顾母亲的痛楚，只管激动地说下去：“瞧瞧坦皮，全家档次最高的基督徒——圣公会（Episcopal）的，圣洁得连亲妈都不能去看一眼。照这么讲，凡是会享乐的都是坏人，满教堂倒坐满了老汤姆大叔（Uncle Tom）和刻薄干瘪、拉着长脸的黑人。只要我躲得开，这辈子就不打算进教会的门。”
 
-「可怜可怜这孩子吧！帮帮她，救她躲开地狱之火！感化她的心吧，耶稣！」老太太举起双臂，站在厨房当间儿央告着。「上帝可怜可怜俺的闺女。」
+“可怜可怜这孩子吧！帮帮她，救她躲开地狱之火！感化她的心吧，耶稣！”老太太举起双臂，站在厨房当间儿央告着。“上帝可怜可怜俺的闺女。”
 
 ===Original===
 Harriett, her brow wrinkled in a steady frown, put the dishes away, wiped the table, and emptied the water with a splash through the kitchen-door. Then she went into the bedroom that she shared with her mother, and began to undress. Sandy saw, beneath her thin white underclothes, the soft black skin of her shapely young body.
@@ -837,13 +831,13 @@ Harriett, her brow wrinkled in a steady frown, put the dishes away, wiped the ta
 ===Chinese===
 哈丽雅特的眉头一直拧着，皱个不停。她把盘子归置好，擦了桌子，端起脏水哗啦一声泼出厨房门外。然后她走进和母亲同住的那间卧室，动手换衣裳。透过薄薄的白内衣，桑迪看见她那身段匀称的年轻身体上，黑皮肤柔柔软软。
 
-「你要上哪儿去？」黑格厉声问。
+“你要上哪儿去？”黑格厉声问。
 
-「出去，」姑娘说。
+“出去，”姑娘说。
 
-「出去上哪儿？」
+“出去上哪儿？”
 
-「嗷，去柳林（Willow Grove）吃烤肉野餐呗，妈！几个小子七点钟开汽车来接我。」
+“嗷，去柳林（Willow Grove）吃烤肉野餐呗，妈！几个小子七点钟开汽车来接我。”
 
 ===Original===
 “What boys?”
@@ -854,11 +848,11 @@ Harriett, her brow wrinkled in a steady frown, put the dishes away, wiped the ta
 
 A pair of curling-irons swung in the chimney of the lighted lamp on the dresser. Harriett continued to get ready. She was making bangs over her forehead, and the scent of scorching hair-oil drifted by Sandy’s nose.
 ===Chinese===
-「哪几个小子？」
+“哪几个小子？”
 
-「莫德尔的弟弟，还有几个相熟的。」
+“莫德尔的弟弟，还有几个相熟的。”
 
-「你一步也不许出去！」
+“你一步也不许出去！”
 
 梳妆台上点着的油灯，玻璃罩口里别着一对烫发钳烤着。哈丽雅特只管梳妆打扮。她在额前卷刘海，烧焦的头油味儿从桑迪鼻子跟前飘过去。
 
@@ -869,11 +863,11 @@ Harriett was pulling on a pair of red silk stockings, bright and shimmering to h
 
 “You quit singin’ in de church choir. You say you ain’t goin’ back to school. You won’t keep no job! Now what is you gonna do? Yo’ pappy said years ago, ’fore he died, you was too purty to ’mount to anything, but I ain’t believed him. His last dyin’ words was: ‘Look out fo’ ma baby Harriett.’ You was his favourite chile.﻿ ﻿… Now look at you! Runnin’ de streets an’ wearin’ red silk stockings!” Hager trembled. “Spose yo’ pappy was to come back an’ see you?”
 ===Chinese===
-「礼拜一在城里闹到半夜，在乡下呢，主啊才知道你夜夜熬到多晚，好不容易回了家，扭头又要往外跑！……你就是不许去！」她妈接着数落。
+“礼拜一在城里闹到半夜，在乡下呢，主啊才知道你夜夜熬到多晚，好不容易回了家，扭头又要往外跑！……你就是不许去！”她妈接着数落。
 
 哈丽雅特正往腿上套一双红丝袜，鲜亮闪光，一直套到胯上。
 
-「你不唱教堂诗班了。你说不回学校念书了。什么活儿你都干不长！如今你到底打算咋样？你爹好些年前还没过世的时候就说，你太俊了，成不了什么气候，俺偏不信他的话。他咽气前最后一句话是：『照顾好俺的宝贝哈丽雅特。』你是他最疼的娃儿。……瞧瞧你现在这样儿！满街野，还穿红丝袜！」黑格气得直哆嗦。「要是你爹回来，瞧见你这副模样，可怎么好？」
+“你不唱教堂诗班了。你说不回学校念书了。什么活儿你都干不长！如今你到底打算咋样？你爹好些年前还没过世的时候就说，你太俊了，成不了什么气候，俺偏不信他的话。他咽气前最后一句话是：‘照顾好俺的宝贝哈丽雅特。’你是他最疼的娃儿。……瞧瞧你现在这样儿！满街野，还穿红丝袜！”黑格气得直哆嗦。“要是你爹回来，瞧见你这副模样，可怎么好？”
 
 ===Original===
 Harriett powdered her face and neck, pink on ebony, dashed white talcum at each armpit, and rubbed her ears with perfume from a thin bottle. Then she slid a light-blue dress of many ruffles over her head. The skirt ended midway between the ankle and the knee, and she looked very cute, delicate, and straight, like a black porcelain doll in a Vienna toy shop.
@@ -884,7 +878,7 @@ The sharp honk of an automobile horn sounded from the street. A big red car, ful
 ===Chinese===
 哈丽雅特往脸上和脖子上扑粉，粉红扑在乌黑上；两边腋下各扑了一层白爽身粉，又拿细瓶颈子里的香水抹了抹耳朵。然后她把一条层层叠叠荷叶边的浅蓝色裙子从头上套下去。裙摆不长不短，正吊在膝盖和脚踝当中，她显得又俏皮、又纤巧、又挺拔，活像维也纳玩具店里的黑瓷娃娃。
 
-「那条裙子就是莫德尔的手艺——明眼人一看就知道，」她妈还在吵个不停。「短得没边儿，羞都不知道羞！正经是个坏丫头才穿的裙子，就是这个货色。……俺都告诉你不许出去了，你还套上它干啥？你当俺说话不算数。四月里才刚满十六岁，就跑去柳林吃烤肉！成何体统！俺像你这么大的时候，八点一过就睡了，顶多礼拜天在教堂里待着，如此而已。……天知道你们这些年轻人要往哪儿奔。俺又祷告又洗衣裳，十个指头都磨得露出骨头，就为给你头顶上挣片屋顶。」
+“那条裙子就是莫德尔的手艺——明眼人一看就知道，”她妈还在吵个不停。“短得没边儿，羞都不知道羞！正经是个坏丫头才穿的裙子，就是这个货色。……俺都告诉你不许出去了，你还套上它干啥？你当俺说话不算数。四月里才刚满十六岁，就跑去柳林吃烤肉！成何体统！俺像你这么大的时候，八点一过就睡了，顶多礼拜天在教堂里待着，如此而已。……天知道你们这些年轻人要往哪儿奔。俺又祷告又洗衣裳，十个指头都磨得露出骨头，就为给你头顶上挣片屋顶。”
 
 街上传来汽车喇叭尖利的一声。一辆大红汽车靠上了路缘，车里坐满了笑闹的棕色皮肤姑娘，个个穿得花枝招展，还有一群不穿外衣、头发抹得溜光的黑人小子，穿着绿色黄色的绸衬衫。有人又捏了一下喇叭橡皮球，又一声又响又俏的*叭！*钻进耳朵。
 
@@ -895,11 +889,11 @@ But Sandy did not move, because his young and slender aunt had gripped him firml
 
 “You ain’t gwine a step this evenin’!” Hager shouted. “Don’t you hear me?”
 ===Chinese===
-「桑迪，」黑格命令道。「跑出去叫那些老黑离开这儿，就说哈丽雅特哪儿也不去。」
+“桑迪，”黑格命令道。“跑出去叫那些老黑离开这儿，就说哈丽雅特哪儿也不去。”
 
 可桑迪一动没动，因为他那年轻苗条的小姨一把攥住了他的领子，正火烧火燎地在梳妆台抽屉里翻一条围巾。她抽出一条长长的火红色围巾，缀着火焰似的丝穗子，这才放开小外甥。
 
-「今儿傍晚你一步也不许出去！」黑格喊道。「你听见没有？」
+“今儿傍晚你一步也不许出去！”黑格喊道。“你听见没有？”
 
 ===Original===
 “O, no?” said Harriett coolly, in a tone that cut like knives. “You’re the one that says I’m not going﻿—*but I am!*”
@@ -908,11 +902,11 @@ Then suddenly something happened in the room﻿—the anger fell like a veil fro
 
 “Harriett, honey, I wants you to be good,” the old woman stammered. The words came pitiful and low﻿—not a command any longer﻿—as she faced her terribly alive young daughter in the ruffled blue dress and the red silk stockings. “I just wants you to grow up decent, chile. I don’t want you runnin’ to Willer Grove with them boys. It ain’t no place fo’ you in the nighttime﻿—an’ you knows it. You’s mammy’s baby girl. She wants you to be good, honey, and follow Jesus, that’s all.”
 ===Chinese===
-「哦，是吗？」哈丽雅特冷冷地说，那声调像刀子一样扎人。「说我不去的是你——*可我就是要去！*」
+“哦，是吗？”哈丽雅特冷冷地说，那声调像刀子一样扎人。“说我不去的是你——*可我就是要去！*”
 
 接着，屋子里忽然起了变化——怒气像一层面纱从黑格脸上褪了下去，露出上了年纪的、无助的眼睛，盛满了恐惧和伤痛。
 
-「哈丽雅特，宝贝，俺要你学好，」老太太结结巴巴地说。这些话说得又可怜又低声——不再是命令了——她面对着自己的女儿，那穿荷叶边蓝裙、红丝袜的闺女，鲜活泼辣得吓人。「俺就是想让你正正经经长大，娃儿。俺不想让你跟那帮小子跑去柳林。大半夜的那不是你去的地方——你自个儿也晓得。你是妈的宝贝闺女。妈要你学好，宝贝，跟从耶稣，就这样。」
+“哈丽雅特，宝贝，俺要你学好，”老太太结结巴巴地说。这些话说得又可怜又低声——不再是命令了——她面对着自己的女儿，那穿荷叶边蓝裙、红丝袜的闺女，鲜活泼辣得吓人。“俺就是想让你正正经经长大，娃儿。俺不想让你跟那帮小子跑去柳林。大半夜的那不是你去的地方——你自个儿也晓得。你是妈的宝贝闺女。妈要你学好，宝贝，跟从耶稣，就这样。”
 
 ===Original===
 The baritone giggling of the boys in the auto came across the yard as Hager started to put a timid, restraining hand on her daughter’s shoulder﻿—but Harriett backed away.
@@ -923,7 +917,7 @@ She ran through the door and across the sidewalk to the waiting car, where the a
 ===Chinese===
 汽车里小子们低沉的笑闹声穿过院子传过来，黑格怯生生地伸出一只手，想按住女儿的肩膀拦住她——哈丽雅特却直往后退。
 
-「你这老糊涂！」她嚷道。「放开我！你这老基督徒糊涂蛋！」
+“你这老糊涂！”她嚷道。“放开我！你这老基督徒糊涂蛋！”
 
 她跑出门，穿过人行道，奔向等在路边的汽车，小伙子们的胳膊急切切地迎上来接她。大汽车顺街飞驰而去，引擎急促的*噗！噗！噗！*声越来越远，越来越轻。到后来，那辆汽车只剩夏日暮色里一粒红色尾灯。桑迪站在门口外婆身边，望着它，直到它消失不见。
 
@@ -1151,7 +1145,7 @@ Off and on for nine years, ever since he had married Annjee, Jimboy and Harriett
 “I don’t know it,” Annjee replied, with a lump in her throat, and her eyes on the silhouette of his long, muscular, animal-hard body. She loved Jimboy too much, that’s what was the matter with her! She knew there was nothing between him and her young sister except the love of music, yet he might have dropped the guitar and left Harriett in the yard for a little while to come eat the nice cold slice of ham she had brought him. She hadn’t seen him all day long. When she went to work this morning, he was still in bed—and now the blues claimed him.
 
 ===Chinese===
-打从娶了安吉起，断断续续九年了，一到晚上吉姆博伊和哈丽雅特就这么一块儿唱歌。刚起头那会儿，哈丽雅特还是个梳着辫子的小丫头，每回她那好流浪的姐夫在斯坦顿落脚，总要拿教她唱歌当乐子：南方的老歌，时兴的拉格泰姆小调，还有他在南方那些又大又脏的城市里东零西碎拾来的成百上千种布鲁斯词儿。这孩子嗓子又亮又甜（黑人们管那叫女低音），又天生一副黑人特有的节奏感，没多久就唱得跟吉姆博伊一样好了。他还教了她帕斯马拉（parse me la），外加几种南方黑人舞蹈独有的步子，有时候爷儿俩一块儿走一遍巴克翼步舞，再加几步踢踏。这都是顶好玩的事儿，也是干干净净的乐子——除非有谁停下来细想，像白人那样，寻思有些布鲁斯唱词不但一语双关、简直一语三关，有些舞步还非得把胯骨明明白白地摆动起来。可哈丽雅特和吉姆博伊谁也不肯拿这种细想弄脏自己的脑子。这是音乐，是好锻炼——他们爱它。
+打从娶了安吉起，断断续续九年了，一到晚上吉姆博伊和哈丽雅特就这么一块儿唱歌。刚起头那会儿，哈丽雅特还是个梳着辫子的小丫头，每回她那好流浪的姐夫在斯坦顿落脚，总要拿教她唱歌当乐子：南方的老歌，时兴的拉格泰姆小调，还有他在南方那些又大又脏的城市里东零西碎拾来的成百上千种布鲁斯词儿。这孩子嗓子又亮又甜（黑人们管那叫女低音），又天生一副黑人特有的节奏感，没多久就唱得跟吉姆博伊一样好了。他还教了她帕斯马拉（parse me la），外加几种南方黑人舞蹈独有的步子，有时候俩人一块儿走一遍巴克翼步舞，再加几步踢踏。这都是顶好玩的事儿，也是干干净净的乐子——除非有谁停下来细想，像白人那样，寻思有些布鲁斯唱词不但一语双关、简直一语三关，有些舞步还非得把胯骨明明白白地摆动起来。可哈丽雅特和吉姆博伊谁也不肯拿这种细想弄脏自己的脑子。这是音乐，是好锻炼——他们爱它。
 
 “这支你晓得吧，安吉？”吉姆博伊问。他忽然客气起来，喊了妻子的名字——因为她带回来的吃食他忘了吃，说实在的，打她进家门起他就几乎没正眼瞧过她。这时他才朝黑暗里的她望过去：她独自坐在院里一把厨房椅上，离旁人远远的，背对着园子里一天天长高的玉米，丰满的身子安安稳稳坐成一团。他的手指轻得像一阵微风，柔柔地拂过琴弦，学那风穿过玉米长叶子时的沙沙声。厨房门口一方灯光斜斜投进院子，正落在他蓝色工装衬衫敞开的领口上方，那一片健康的橙黄色皮肤上。
 
@@ -1265,7 +1259,7 @@ So the ballad of the immortal engineer with another mama in the Promised Land ra
 
 “唱《凯西·琼斯》（Casey Jones）吧，”汤姆·约翰逊老头儿喊道。“那是俺的歌。”
 
-于是，那支唱不朽火车司机的歌谣——他上了应许之地，那里另有一位妈妈——当场在星光点点的黑夜里响亮唱开，人人都跟着进了副歌。
+于是，那支唱不朽火车司机的歌谣——他上了应许之地，那里另有一位相好——当场在星光点点的黑夜里响亮唱开，人人都跟着进了副歌。
 
 “嘿，弹呀，小子，”老头儿嚷嚷。“没人能弹得像你这样。”
 
@@ -1447,13 +1441,13 @@ The Royal African Knights and Ladies of King Solomon’s Scepter were preparing 
 
 ===Chinese===
 
-薇莉-梅家后院的向日葵长得比汤姆·约翰逊的脑袋还高，篱笆角落里的蜀葵也几乎一般高。血橙色和金黄色的旱金莲，绕着德·卡特夫人的房子爬得满处都是。黑格外婆的石竹梅、石竹花和虎皮百合开得正盛，她家那棵独苗苹果树上的果子也快熟了。三家邻居连着的几方院子都开得热热闹闹。「当心那些狗！」外婆隔不了一会儿就叮嘱桑迪一遍，因为那种亮晃晃的大热天来了，连温驯的动物都会热得发疯。蜜蜂饱蘸着蜜，大绿蝇在空中嗡嗡，黄黑色的蝴蝶伏在蔓生蔷薇上吸吮花蜜……西瓜上市了。
+薇莉-梅家后院的向日葵长得比汤姆·约翰逊的脑袋还高，篱笆角落里的蜀葵也几乎一般高。血橙色和金黄色的旱金莲，绕着德·卡特夫人的房子爬得满处都是。黑格外婆的石竹梅、石竹花和虎皮百合开得正盛，她家那棵独苗苹果树上的果子也快熟了。三家邻居连着的几方院子都开得热热闹闹。“当心那些狗！”外婆隔不了一会儿就叮嘱桑迪一遍，因为那种亮晃晃的大热天来了，连温驯的动物都会热得发疯。蜜蜂饱蘸着蜜，大绿蝇在空中嗡嗡，黄黑色的蝴蝶伏在蔓生蔷薇上吸吮花蜜……西瓜上市了。
 
-皇家非洲骑士与所罗门王权杖女士会正为九月的解放纪念日庆典排一场操演，叫「万国操演（Drill of All Nations）」，安吉要在里头代表瑞典。演出还得一个多月才轮得上，可头一回排练就在今晚。
+皇家非洲骑士与所罗门王权杖女士会正为九月的解放纪念日庆典排一场操演，叫“万国操演（Drill of All Nations）”，安吉要在里头代表瑞典。演出还得一个多月才轮得上，可头一回排练就在今晚。
 
-「桑迪，」一大早，母亲摇着他说。孩子睡在黑格外婆床脚的地铺上。「你听着！今儿傍晚我要你上赖斯太太家去，帮我赶完那些碗碟，好叫我早点动身回家，来得及洗一洗、换上身衣裳，上社团会所去。你听见没有？」
+“桑迪，”一大早，母亲摇着他说。孩子睡在黑格外婆床脚的地铺上。“你听着！今儿傍晚我要你上赖斯太太家去，帮我赶完那些碗碟，好叫我早点动身回家，来得及洗一洗、换上身衣裳，上社团会所去。你听见没有？”
 
-「听见了，妈，」桑迪说，眼睛还闭着，躲着从窗口流进来的那道明亮的晨光。可半个钟头之后，吉姆博伊踢了踢他说：「嘿，小子！想去钓鱼不？」他立刻爬起来，套上裤子；爷儿俩便一道到园子里挖蚯蚓去了。父亲难得带他上什么地方，他自然是想去的。桑迪崇拜吉姆博伊，可吉姆博伊虽然和气、由着孩子，出门钓鱼时却不大情愿让十岁的儿子跟着添乱。
+“听见了，妈，”桑迪说，眼睛还闭着，躲着从窗口流进来的那道明亮的晨光。可半个钟头之后，吉姆博伊踢了踢他说：“嘿，小子！想去钓鱼不？”他立刻爬起来，套上裤子；爷儿俩便一道到园子里挖蚯蚓去了。父亲难得带他上什么地方，他自然是想去的。桑迪崇拜吉姆博伊，可吉姆博伊虽然和气、由着孩子，出门钓鱼时却不大情愿让十岁的儿子跟着添乱。
 
 ===Original===
 
@@ -1467,13 +1461,13 @@ Harriett had gone to her job, and Hager had long been at the tubs under the appl
 
 ===Chinese===
 
-哈丽雅特上工去了；爷儿俩从厨房门里出来时，黑格早就在苹果树下的洗衣桶边忙了好一阵了。「哼！今儿早上不干活，是吧？」老太太咕哝着，在搓衣板上一俯一起、一俯一起，不歇手地搓着。
+哈丽雅特上工去了；爷儿俩从厨房门里出来时，黑格早就在苹果树下的洗衣桶边忙了好一阵了。“哼！今儿早上不干活，是吧？”老太太咕哝着，在搓衣板上一俯一起、一俯一起，不歇手地搓着。
 
-「不干，」高个子的女婿答道。「多纳霍（Donahoe）昨儿把我辞了，就因为那些白人砖匠说，他们没法跟黑鬼一块儿砌砖。」
+“不干，”高个子的女婿答道。“多纳霍（Donahoe）昨儿把我辞了，就因为那些白人砖匠说，他们没法跟黑鬼一块儿砌砖。”
 
-「总有个由头叫你不肯干活。」黑格喘着气说。
+“总有个由头叫你不肯干活。”黑格喘着气说。
 
-「可不是，」吉姆博伊痛痛快快地附和。「不过你别愁，我和桑迪今儿给你钓一顿鱼当晚饭。怎么样，妈？」
+“可不是，”吉姆博伊痛痛快快地附和。“不过你别愁，我和桑迪今儿给你钓一顿鱼当晚饭。怎么样，妈？”
 
 ===Original===
 
@@ -1487,15 +1481,13 @@ But Jimboy and Sandy were already behind the tall corn, digging for bait near th
 
 ===Chinese===
 
-「用不着鱼，」老太太回道。「也少『妈』呀『妈』的叫俺！该出去挣钱养这个家、养你那娃儿的时候，你倒赖在这儿钓鱼。」衣裳在白铁搓衣板上上下下地搓，肥皂泡雪白雪白地涌在她两条黑胳膊四周。「主啊，快把俺从这个懒老黑手里救出去吧！」
+“用不着鱼，”老太太回道。“也少‘妈’呀‘妈’的叫俺！该出去挣钱养这个家、养你那娃儿的时候，你倒赖在这儿钓鱼。”衣裳在白铁搓衣板上上下下地搓，肥皂泡雪白雪白地涌在她两条黑胳膊四周。“主啊，快把俺从这个懒老黑手里救出去吧！”
 
 可吉姆博伊和桑迪早就钻到高高的玉米棵子后头，挨着后篱笆挖鱼饵去了。
 
-「儿啊，可千万别叫任何一个女人搅得你心烦，」孩子的父亲轻声说，一边从翻起的沃土里拾起湿漉漉乱扭的蚯蚓。「要把她们当母鸡待，儿子。撒她们一把玉米，她们就追着你跑；可别喂得太足。喂足了，她们就不下蛋了，反倒要你来伺候啦。」
+“儿啊，可千万别叫任何一个女人搅得你心烦，”孩子的父亲轻声说，一边从翻起的沃土里拾起湿漉漉乱扭的蚯蚓。“要把她们当母鸡待，儿子。撒她们一把玉米，她们就追着你跑；可别喂得太足。喂足了，她们就不下蛋了，反倒要你来伺候啦。”
 
-「真的会那样吗？」桑迪问。
-
----
+“真的会那样吗？”桑迪问。
 
 ===Original===
 
@@ -1511,9 +1503,9 @@ Jimboy gazed at his lines. Across the river Sandy could make out, in the brillia
 
 午后温热的太阳把河面照成一片懒洋洋的浑金色，波光粼粼地一直铺向一英里半开外的桥和面粉厂。在这份静谧里，吉姆博伊和儿子坐在芦苇丛中一根朽坏的木栈桥头上，一声不吭。一长串银亮的小鱼垂在水里保鲜，钓线远远抛进河心，等着鱼儿再来咬钩。平坦的黄褐色河面上，没有一丝风，没有一道涟漪，没有一点声响。只有一回，一列火车从他们背后驶过，喷出一大团煤烟火屑，震得栈桥直晃。
 
-「那是五号列车，」吉姆博伊说。「飞得可真快。」火车在轨道远处一排排空车厢之间没了影，掠过面粉厂时送回一串空荡荡的哐当声；面粉厂的烟囱隔着暑气，只瞧得见影影绰绰的轮廓。有一回，机车的汽笛尖利地呜咽了一声。
+“那是五号列车，”吉姆博伊说。“飞得可真快。”火车在轨道远处一排排空车厢之间没了影，掠过面粉厂时送回一串空荡荡的哐当声；面粉厂的烟囱隔着暑气，只瞧得见影影绰绰的轮廓。有一回，机车的汽笛尖利地呜咽了一声。
 
-「走远了，」车轮最后的咔嗒声消逝下去时，吉姆博伊说。这之后，除了一只绿蝇绕着饵罐嗡嗡，再没有什么声响来搅扰这两位钓鱼人。
+“走远了，”车轮最后的咔嗒声消逝下去时，吉姆博伊说。这之后，除了一只绿蝇绕着饵罐嗡嗡，再没有什么声响来搅扰这两位钓鱼人。
 
 吉姆博伊盯着他的钓线。河对岸，桑迪在灿烂的阳光下认得出小麦地的金黄和山坡上树木的青翠。他寻思着，住在河那边乡下不知好不好。
 
@@ -1533,17 +1525,17 @@ But just then, at the mills, the five-o’clock whistles blew. “Oh, gee, dad!�
 
 ===Chinese===
 
-「好家伙！」父亲忽然喊起来，使劲拽着其中一根线。「这回可是真咬钩了。……瞧这条鲶鱼。」他从水里拽出一条扑腾乱跳的铅灰色大鱼，凶巴巴的白嘴淌着血，豁开在鱼钩上。
+“好家伙！”父亲忽然喊起来，使劲拽着其中一根线。“这回可是真咬钩了。……瞧这条鲶鱼。”他从水里拽出一条扑腾乱跳的铅灰色大鱼，凶巴巴的白嘴淌着血，豁开在鱼钩上。
 
-「它咬的是我的线！」桑迪嚷道。「是我钓到的！」
+“它咬的是我的线！”桑迪嚷道。“是我钓到的！”
 
-「嗐！」吉姆博伊笑了。「你刚才准是坐在那儿做梦呢。」
+“嗐！”吉姆博伊笑了。“你刚才准是坐在那儿做梦呢。”
 
-「我才没有！」
+“我才没有！”
 
-可就在这时，面粉厂那边，五点下班的汽笛响了。「哎呀，爸！」孩子吓了一跳，喊道。「我本该上赖斯太太家帮妈妈干活的，差点儿把这事给忘了。她今晚想早点干完活去社团聚会。我得赶紧跑去帮她。」
+可就在这时，面粉厂那边，五点下班的汽笛响了。“哎呀，爸！”孩子吓了一跳，喊道。“我本该上赖斯太太家帮妈妈干活的，差点儿把这事给忘了。她今晚想早点干完活去社团聚会。我得赶紧跑去帮她。”
 
-「那你还不快跑，」父亲说，「我照旧替你看着线，把鱼带回家。」
+“那你还不快跑，”父亲说，“我照旧替你看着线，把鱼带回家。”
 
 ===Original===
 
@@ -1561,9 +1553,9 @@ Finally Sandy turned into a big yard. The delicious scent of frying beefsteak gr
 
 终于，桑迪拐进一个大院子。满头大汗的小家伙刚走到这位白人太太厨房门的纱门跟前，煎牛排的喷香就迎面而来。屋里，安吉正站在热炉子跟前，给长柄小锅里的一样什么东西调味，黑脸上一颗颗汗珠，衣裳腋下洇出两大片汗渍。
 
-「你可算来了！」她说。「我可是等你等了一个钟头了。喏，拿这把冰锥，给茶水凿点儿冰。」桑迪爬上凳子，掀开冰柜盖子；母亲打开烤箱，端出一盘金黄透褐的烤饼。「这是给你爸做的，」她说。「白人没开口要，可他们也爱吃，一份正好两头吃。……吉姆博伊爱烤饼爱得要命。……他今儿干活了吗？」
+“你可算来了！”她说。“我可是等你等了一个钟头了。喏，拿这把冰锥，给茶水凿点儿冰。”桑迪爬上凳子，掀开冰柜盖子；母亲打开烤箱，端出一盘金黄透褐的烤饼。“这是给你爸做的，”她说。“白人没开口要，可他们也爱吃，一份正好两头吃。……吉姆博伊爱烤饼爱得要命。……他今儿干活了吗？”
 
-「没干，」桑迪说，一边一下一下凿着冰。「我们钓鱼去了。」
+“没干，”桑迪说，一边一下一下凿着冰。“我们钓鱼去了。”
 
 ===Original===
 
@@ -1579,11 +1571,11 @@ At that moment Mrs. Rice came into the kitchen, tall and blond, in a thin flowe
 
 正在这时，赖斯太太走进厨房——高挑个儿，金头发，穿一件薄薄的花布裙。她是个嗓音尖利带鼻音的中年白人妇女。
 
-「安吉，土豆就盛在砂锅里原样端上来。再给我父亲烤几片很薄的吐司。记住，一定要*薄*！」
+“安吉，土豆就盛在砂锅里原样端上来。再给我父亲烤几片很薄的吐司。记住，一定要*薄*！”
 
-「是的，太太。」安吉应道，往煎锅里搅进一勺面粉，调出浓稠的棕色肉汁。
+“是的，太太。”安吉应道，往煎锅里搅进一勺面粉，调出浓稠的棕色肉汁。
 
-「又是薄吐司，」赖斯太太回前头去了以后，安吉咕哝道。「老在厨房里绕来绕去！今晚赶上是社团聚会的日子——晚饭本来就晚了——她还跑来叫我停下，给那老头子烤吐司！他跟旁人一样吃得了烤饼，肠胃没那么娇气。……这些白人可真是活宝！」她在炉面上搁了三片面包。「叫有色人种伺候了一辈子，惯成这样！真不知道他们上了天堂可怎么办——我到了那儿，可要自个儿坐下歇着了。」
+“又是薄吐司，”赖斯太太回前头去了以后，安吉咕哝道。“老在厨房里绕来绕去！今晚赶上是社团聚会的日子——晚饭本来就晚了——她还跑来叫我停下，给那老头子烤吐司！他跟旁人一样吃得了烤饼，肠胃没那么娇气。……这些白人可真是活宝！”她在炉面上搁了三片面包。“叫有色人种伺候了一辈子，惯成这样！真不知道他们上了天堂可怎么办——我到了那儿，可要自个儿坐下歇着了。”
 
 ===Original===
 
@@ -1599,9 +1591,9 @@ It was some time before she returned from waiting on the table; so Sandy, to hel
 
 安吉拿起烤饼——松软焦黄——往焐热过的粉红盘子里搁了几只，连同黄油和果酱一道端进饭厅。然后她从保温架上取下牛排，把蔬菜盛进金边的分菜盘，浇上肉汁——那肉汁带着洋葱香，闻着馋人。
 
-「哎呀，我饿了，」孩子说，眼睛盯着那份就要端进去给白人吃的大牛排。
+“哎呀，我饿了，”孩子说，眼睛盯着那份就要端进去给白人吃的大牛排。
 
-「哼，等着吧，」母亲回道。「你是来干活的，不是来吃的。……嚯！今天可真热！」她擦了擦湿漉漉的脸，把挂在门后的一件宽大的白色家常罩裙穿上。接着她端着冰茶和一壶水进了饭厅，敲响一面中国铜锣，又回厨房来取那些热气腾腾的菜盘，把它们一一端上桌去。
+“哼，等着吧，”母亲回道。“你是来干活的，不是来吃的。……嚯！今天可真热！”她擦了擦湿漉漉的脸，把挂在门后的一件宽大的白色家常罩裙穿上。接着她端着冰茶和一壶水进了饭厅，敲响一面中国铜锣，又回厨房来取那些热气腾腾的菜盘，把它们一一端上桌去。
 
 她在饭厅里伺候餐桌，好一阵子才回来；桑迪为了帮她，动手刮净空锅，泡进水槽里。他把粘在一口锅底的炖玉米吃了，又拿一块面包在煎过肉汁的锅里擦了擦。母亲提着水壶出来，给它凿了些冰，又回到饭厅去——桑迪听得见那边有笑声，有玻璃茶杯里勺子的叮当声，有女人们说话的声音。安吉回到厨房时，从冰柜里取出四份蛋奶冻，摆在金边的盘子上。
 
@@ -1621,17 +1613,17 @@ The bell rang in the dining-room. Annjee went through the swinging door and retu
 
 ===Chinese===
 
-「他们差不多吃完了，」她对儿子说。「坐下吧，我给你张罗。」
+“他们差不多吃完了，”她对儿子说。“坐下吧，我给你张罗。”
 
 桑迪饿得很，只盼着赖斯太太一家没把牛排吃个精光——浇着棕色肉汁、配着洋葱的那份牛排，看着多馋人啊。
 
 不多会儿，母亲把方才盛满热菜的盘子端了回来。她把它们摆在桑迪面前的厨房桌上，可盘子不再满，也不再热了。玉米坨得成了浆，土豆也快见底；不过大盘子里还剩着一块不规整的牛排。
 
-「别都吃了，」安吉提醒道。「我想带点儿回家给你爸。」
+“别都吃了，”安吉提醒道。“我想带点儿回家给你爸。”
 
 饭厅里铃响了。安吉穿过弹簧门出去，端回来一份只动过一小角的蛋奶冻。
 
-「喏，小子——老头子说这东西太甜，他胃受不住，这份归你。」她把那黄澄澄的玉米粉冻摆在桑迪面前。「他今儿瞧见这儿的熟桃子了，想吃点儿，就这么档子事。可怜的老东西，真是伺候他不上算，我还赶着工夫呢！」她动手削起桃子来。「简直跟个孩子似的！」她添了一句，端着切好的桃片进了饭厅，撇下桑迪对着面前一盘饭慢慢吃着。「你越是急着要出门，这些白人就越要跟你过不去。」
+“喏，小子——老头子说这东西太甜，他胃受不住，这份归你。”她把那黄澄澄的玉米粉冻摆在桑迪面前。“他今儿瞧见这儿的熟桃子了，想吃点儿，就这么档子事。可怜的老东西，真是伺候他不上算，我还赶着工夫呢！”她动手削起桃子来。“简直跟个孩子似的！”她添了一句，端着切好的桃片进了饭厅，撇下桑迪对着面前一盘饭慢慢吃着。“你越是急着要出门，这些白人就越要跟你过不去。”
 
 ===Original===
 
@@ -1647,11 +1639,11 @@ Soon Mrs. Rice came into the kitchen again, briskly, through the swinging door 
 
 不多会儿她回来了，气冲冲的，开口数落桑迪吃饭拖拖拉拉。
 
-「我叫你来帮我，好按时赶上社团的聚会，你倒好，光坐着嚼啊吃啊！……来，把这些盘子擦了，小子！」安吉急急忙忙把盘子一只只还冒着热气，码上水槽的架子；桑迪只好站起来，嘴里嚼着布丁，一边用一条大擦碗巾把盘子擦干。
+“我叫你来帮我，好按时赶上社团的聚会，你倒好，光坐着嚼啊吃啊！……来，把这些盘子擦了，小子！”安吉急急忙忙把盘子一只只还冒着热气，码上水槽的架子；桑迪只好站起来，嘴里嚼着布丁，一边用一条大擦碗巾把盘子擦干。
 
 不多会儿，赖斯太太又风风火火地从弹簧门进了厨房，四下扫了一眼。桑迪不好意思让这白人女人瞧见自己在吃她家桌上剩下的布丁，便放下了勺子。
 
-「安吉，」女主人口气尖利地说。「牛排的浇汁里，请你别放这么多的洋葱。这话我从前跟你说过好几回了，你很清楚我们不喜欢。」
+“安吉，”女主人口气尖利地说。“牛排的浇汁里，请你别放这么多的洋葱。这话我从前跟你说过好几回了，你很清楚我们不喜欢。”
 
 ===Original===
 
@@ -1665,13 +1657,13 @@ Mrs. Rice went out again through the swinging door, but Sandy stood near the si
 
 ===Chinese===
 
-「是的，太太。」安吉说。
+“是的，太太。”安吉说。
 
-「还有，请*务必*留神，上饭之前，我们的饮用水要冰过。……你今晚实在太马虎了。你得多用点儿心思在自己的活计上，安吉。」
+“还有，请*务必*留神，上饭之前，我们的饮用水要冰过。……你今晚实在太马虎了。你得多用点儿心思在自己的活计上，安吉。”
 
-赖斯太太又从弹簧门出去了，桑迪却站在水槽边，脸烧得火辣辣的，眼里突然涌满了愤怒的泪水。他忍不住——眼听着自己汗涔涔的母亲被这个穿花裙子的白人高个儿女人训斥。黑皮肤的、操劳的安吉应了一句：「是的，太太。」就完了——可桑迪哭了。
+赖斯太太又从弹簧门出去了，桑迪却站在水槽边，脸烧得火辣辣的，眼里突然涌满了愤怒的泪水。他忍不住——眼听着自己汗涔涔的母亲被这个穿花裙子的白人高个儿女人训斥。黑皮肤的、操劳的安吉应了一句：“是的，太太。”就完了——可桑迪哭了。
 
-「把眼泪擦干，」母亲看见他，没好气地说，只当他是因为被叫干活才哭的。「你到底犯了什么毛病？——替我擦几个盘子都不行，还摆出这副哭丧脸！」
+“把眼泪擦干，”母亲看见他，没好气地说，只当他是因为被叫干活才哭的。“你到底犯了什么毛病？——替我擦几个盘子都不行，还摆出这副哭丧脸！”
 
 ===Original===
 
@@ -1685,13 +1677,13 @@ Once Annjee spoke to her son. “Evening’s the only time we niggers have to ou
 
 ===Chinese===
 
-他没吭声。饭厅收拾停当、厨房归置整齐以后，安吉叫他去倒垃圾，她自己用报纸包了几小包吃食，要带给吉姆博伊。然后他们从后门出去，绕过大房子走到街上，深一脚浅一脚地走了十四个街区，回黑格外婆家去——他们抄小巷走近道，从暮色渐浓里噼啪闪着白光的弧光灯下走过，偶尔跟其他同样下班回家的穷有色人种道一声「你好啊」。
+他没吭声。饭厅收拾停当、厨房归置整齐以后，安吉叫他去倒垃圾，她自己用报纸包了几小包吃食，要带给吉姆博伊。然后他们从后门出去，绕过大房子走到街上，深一脚浅一脚地走了十四个街区，回黑格外婆家去——他们抄小巷走近道，从暮色渐浓里噼啪闪着白光的弧光灯下走过，偶尔跟其他同样下班回家的穷有色人种道一声“你好啊”。
 
-「你好啊，琼斯姊妹？」
+“你好啊，琼斯姊妹？”
 
-「好着哩，多谢你嘞！」擦肩而过时，对方应道。
+“好着哩，多谢你嘞！”擦肩而过时，对方应道。
 
-有一回，安吉对儿子说起了话。「晚上才是咱们黑人唯一归自己的时辰！」她说。「感谢上帝还有黑夜……因为白天一整天，你都给了白人。」
+有一回，安吉对儿子说起了话。“晚上才是咱们黑人唯一归自己的时辰！”她说。“感谢上帝还有黑夜……因为白天一整天，你都给了白人。”
 
 ## VII White Folks / 七 白人
 
@@ -1707,11 +1699,11 @@ When they got home, Aunt Hager was sitting in the cool of the evening on her new
 ===Chinese===
 母子俩到家的时候，黑格外婆正趁着傍晚的凉快，坐在自家新门廊上——这门廊是花了三十五美元、加在抵押账上重新修起来的。老太太坐在摇椅里，吉姆博伊一只脚踩着地，背抵着廊柱，懒洋洋地歪在她脚边。安吉和桑迪走近的时候，这两个人正有一搭没一搭地、亲亲热热地拌着不咸不淡的嘴。
 
-「晚上好啊，你们大伙儿，」安吉说。「我给你带了块好牛排，吉姆博伊宝贝，还有配着吃的烤饼。快进来吃吧，趁我换衣裳的工夫吃——换好衣裳我就得赶去操演排练，得抓紧呢。」
+“晚上好啊，你们大伙儿，”安吉说。“我给你带了块好牛排，吉姆博伊宝贝，还有配着吃的烤饼。快进来吃吧，趁我换衣裳的工夫吃——换好衣裳我就得赶去操演排练，得抓紧呢。”
 
-「这会儿可不想吃什么牛排，」吉姆博伊动也不动地答话。「黑格外婆和我晚饭吃了鲜鱼，还有鸡蛋玉米面包，撑得很。啥也不需要了。」
+“这会儿可不想吃什么牛排，”吉姆博伊动也不动地答话。“黑格外婆和我晚饭吃了鲜鱼，还有鸡蛋玉米面包，撑得很。啥也不需要了。”
 
-「噢！……」安吉好不失望。「那……好歹也进来吧，宝贝，我换衣裳的时候陪我说说话。」他这才懒洋洋起了身，跟着老婆进屋去了。
+“噢！……”安吉好不失望。“那……好歹也进来吧，宝贝，我换衣裳的时候陪我说说话。”他这才懒洋洋起了身，跟着老婆进屋去了。
 
 ===Original===
 Shortly, Sister Johnson, pursued by the ever-present Willie-Mae, came through the blue-grey darkness from next door. “Good-evenin’, Sister Williams; how you been today?”
@@ -1723,11 +1715,11 @@ Shortly, Sister Johnson, pursued by the ever-present Willie-Mae, came through th
 The conversation of the two old women rambled on as their grandchildren ran across the front yard laughing, shrieking, wrestling; catching fireflies and watching them glow in closed fists, then releasing them to twinkle in the sultry night-air.
 
 ===Chinese===
-没多大会儿，约翰逊姊妹从隔壁过来了，身后照例紧跟着寸步不离的薇莉-梅，娘儿俩穿过蓝灰色的夜色。「晚上好，威廉斯姊妹；你今儿一天可好？」
+没多大会儿，约翰逊姊妹从隔壁过来了，身后照例紧跟着寸步不离的薇莉-梅，娘儿俩穿过蓝灰色的夜色。“晚上好，威廉斯姊妹；你今儿一天可好？”
 
-「还凑合，」黑格答道，「就是又洗又涮的，把俺累乏了。坐吧。……桑迪，进屋去给约翰逊姊妹搬把坐的椅子。……汤姆呢？」
+“还凑合，”黑格答道，“就是又洗又涮的，把俺累乏了。坐吧。……桑迪，进屋去给约翰逊姊妹搬把坐的椅子。……汤姆呢？”
 
-「主啊，娃儿，他早上床歇着啦。挖下水道那活儿，对汤姆这把年纪的人可不怎么样。他差不多累垮了……今儿俺是亲自给科恩太太（Mis' Cohn）洗的衣裳。……嗯哼！这椅子坐着真得劲！……俺瞅着她那一桶洗的衣裳里，差不多有五十块娃娃的尿布。你晓得的，她生了对双胞胎，还不算去年生的那个小娃儿。」
+“主啊，娃儿，他早上床歇着啦。挖下水道那活儿，对汤姆这把年纪的人可不怎么样。他差不多累垮了……今儿俺自个儿给科恩太太（Mis’ Cohn）洗的衣裳。……嗯哼！这椅子坐着真得劲！……俺瞅着她那一桶洗的衣裳里，差不多有五十块娃娃的尿布。你晓得的，她生了对双胞胎，还不算去年生的那个小娃儿。”
 
 两个老太太的话头东拉西扯地续着，孙儿孙女们在前院里跑来跑去，又是笑又是叫，扭作一团摔跤；捉萤火虫，看它们在攥紧的拳头里一明一灭地发光，再撒手放走，让它们在闷热的夜气里忽闪忽闪。
 
@@ -1741,13 +1733,13 @@ Harriett came singing out of the house and sat down on the edge of the porch. �
 “Long’s it keeps you off de streets, I’s glad,” said Hager, rocking contentedly. “Maybe I can git you goin’ to church agin now.”
 
 ===Chinese===
-哈丽雅特唱着歌从屋里出来，在门廊沿上坐下。「天哪，真热！……您好吗，约翰逊太太？黑灯瞎火的，我才没瞧见您。」
+哈丽雅特唱着歌从屋里出来，在门廊沿上坐下。“天哪，真热！……您好吗，约翰逊太太？黑灯瞎火的，我才没瞧见您。”
 
-「也就是凑合，娃儿，」老太太说，「不过俺没啥可抱怨的。宝贝，等你活到俺这把年纪，照如今你们这些娃儿这么个疯跑法，还能活着就算你本事啦！今儿晚上你咋没出去赴个玩局呢？」
+“也就是凑合，娃儿，”老太太说，“不过俺没啥可抱怨的。宝贝，等你活到俺这把年纪，照如今你们这些娃儿这么个疯跑法，还能活着就算你本事啦！今儿晚上你咋没出去赴个玩局呢？”
 
-「哦，今儿晚上没有聚会，」哈丽雅特笑着说。「再说，我这份新差事可真磨人，约翰逊太太。如今我得待在家里歇着。我在那家新阿尔伯特餐馆（New Albert Restaurant）当厨房丫头，等你跟一口口大锅摔完跤、跟白人女侍和黑人厨子吵完嘴，夜里也就没多大心思往外跑了。不过班次倒不赖，伙食也好，还有——唉，人不能样样都称心。」她把背靠在那根细细的小方柱上，耸了耸肩。
+“哦，今儿晚上没有聚会，”哈丽雅特笑着说。“再说，我这份新差事可真磨人，约翰逊太太。如今我得待在家里歇着。我在那家新阿尔伯特餐馆（New Albert Restaurant）当厨房丫头，等你跟一口口大锅摔完跤、跟白人女侍和黑人厨子吵完嘴，夜里也就没多大心思往外跑了。不过班次倒不赖，伙食也好，还有——唉，人不能样样都称心。”她把背靠在那根细细的小方柱上，耸了耸肩。
 
-「只要这差事能让你别满大街野，俺就高兴，」黑格说着，舒舒坦坦地摇着摇椅。「兴许俺这回还能哄得你重新上教堂去了呢。」
+“只要这差事能让你别满大街野，俺就高兴，”黑格说着，舒舒坦坦地摇着摇椅。“兴许俺这回还能哄得你重新上教堂去了呢。”
 
 ===Original===
 “Aw, I don’t like church,” the girl replied.
@@ -1761,15 +1753,15 @@ Harriett came singing out of the house and sat down on the edge of the porch. �
 “No,” said Hager; “but He don’t love ugly, neither in niggers nor in white folks.”
 
 ===Chinese===
-「唉，我不喜欢上教堂，」姑娘答道。
+“唉，我不喜欢上教堂，”姑娘答道。
 
-「再说，娃儿，俺也真怪不得你，」约翰逊姊妹说着，往围裙兜里摸索。「如今这些教会都成了这副样子……桑迪，跑趟屋里，跟你爹要根火柴来点俺的烟斗……如今压根儿再没有『来就耶稣』喽。如今这年月的牧师们，一点儿也不把可怜的耶稣放在心上。取而代之的是今天一场集会募捐、明天一场收捐奉献，过道里要铺新地毯，牧师他自己那火烧火燎的贵身子还缺一台电扇呢。」老姊妹朝院子里啐了一口。「钱！除了钱没别的！还有白人那宗教——主啊，保佑！提他们都不值得提。」
+“再说，娃儿，俺也真怪不得你，”约翰逊姊妹说着，往围裙兜里摸索。“如今这些教会都成了这副样子……桑迪，跑趟屋里，跟你爹要根火柴来点俺的烟斗……如今压根儿再没有‘来就耶稣’喽。如今这年月的牧师们，一点儿也不把可怜的耶稣放在心上。取而代之的是今天一场集会募捐、明天一场收捐奉献，过道里要铺新地毯，牧师他自己那火烧火燎的贵身子还缺一台电扇呢。”老姊妹朝院子里啐了一口。“钱！除了钱没别的！还有白人那宗教——主啊，保佑！提他们都不值得提。”
 
-「可不，」黑格应和着。
+“可不，”黑格应和着。
 
-「因为天堂的大门要是也像他们教会的门关到咱们黑人脸上那样，关到白人的脸上，那可有他们受的！可不是嘛，先生！有一样是板上钉钉的：主不偏心眼儿！」
+“因为天堂的大门要是也像他们教会的门关到咱们黑人脸上那样，关到白人的脸上，那可有他们受的！可不是嘛，先生！有一样是板上钉钉的：主不偏心眼儿！”
 
-「是不偏，」黑格说，「可他也不容人使坏，黑人使坏也好，白人使坏也好，他都不容。」
+“是不偏，”黑格说，“可他也不容人使坏，黑人使坏也好，白人使坏也好，他都不容。”
 
 ===Original===
 “Now, talking about white folks’ religion,” said Annjee, emerging from the house with a fresh white dress on, “why, Mis’ Rice where I work don’t think no more about playing bridge on Sunday than she does about praying﻿—and I ain’t never seen her pray yet.”
@@ -1783,15 +1775,15 @@ Harriett came singing out of the house and sat down on the edge of the porch. �
 “Goodbye, mama,” yelled Sandy from the lawn as his parents strolled up the street together.
 
 ===Chinese===
-「说到白人的宗教，」安吉从屋里出来，身上换了条簇新的白裙子，「嘿，我做工的那家赖斯太太，礼拜天打桥牌跟祷告一样不当回事——反正到现在，我还没见她祷告过一回呢。」
+“说到白人的宗教，”安吉从屋里出来，身上换了条簇新的白裙子，“嘿，我做工的那家赖斯太太，礼拜天打桥牌跟祷告一样不当回事——反正到现在，我还没见她祷告过一回呢。”
 
-「你脑子出毛病啦，」吉姆博伊在她背后搭腔。「礼拜天人就该乐呵乐呵。这就是如今有色人种的毛病——一礼拜干到头，礼拜天又在教堂里坐上一整天，世界上别处出了什么事压根儿不晓得。」
+“你脑子出毛病啦，”吉姆博伊在她背后搭腔。“礼拜天人就该乐呵乐呵。这就是如今有色人种的毛病——一礼拜干到头，礼拜天又在教堂里坐上一整天，世界上别处出了什么事压根儿不晓得。”
 
-「哼！」黑格哼了一声。
+“哼！”黑格哼了一声。
 
-「得了，咱们不抬杠了，孩子他爹。」安吉笑了。「陪我走一截吧，亲爱的。这就快九点了，八点我就该到会所了，可有色人种永远落在钟点后头。走吧，吉姆博伊。」
+“得了，咱们不抬杠了，孩子他爹。”安吉笑了。“陪我走一截吧，亲爱的。这就快九点了，八点我就该到会所了，可有色人种永远落在钟点后头。走吧，吉姆博伊。”
 
-「妈妈再见！」桑迪在草坪上大声喊。他爸妈相偕着沿街遛达去了。
+“妈妈再见！”桑迪在草坪上大声喊。他爸妈相偕着沿街遛达去了。
 
 ===Original===
 “Jimboy’s right,” said Harriett. “Darkies do like the church too much, but white folks don’t care nothing about it at all. They’re too busy getting theirs out of this world, not from God. And I don’t blame ’em, except that they’re so mean to niggers. They’re right, though, looking out for themselves﻿ ﻿… and yet I hate ’em for it. They don’t have to mistreat us besides, do they?”
@@ -1803,13 +1795,13 @@ Harriett opened her mouth to reply, but Jimboy, who left Annjee at the corner an
 “Shut up yo’ mouth, you yaller rooster!” said Sister Johnson. “White folks is white folks, an’ dey’s mean! I can’t help what Hager say,” the old woman disagreed emphatically with her crony. “Ain’t I been knowin’ crackers sixty-five years, an’ ain’t dey de cause o’ me bein’ here in Stanton ’stead o’ in ma home right today? De dirty buzzards! Ain’t I nussed t’ree of ’em up from babies like ma own chillens, and ain’t dem same t’ree boys done turned round an’ helped run me an’ Tom out o’ town?”
 
 ===Chinese===
-「吉姆博伊说得对，」哈丽雅特说。「老黑们是太迷教堂了，白人呢，压根儿没把它当回事。他们忙着从这个世界上捞自己那份好处，不是从上帝那儿。这个我不怪他们——只怪他们对黑人太刻毒。为自己打算，这倒没错……可我还是恨他们这一点。话说回来，他们犯不着再作践咱们呀，是不是？」
+“吉姆博伊说得对，”哈丽雅特说。“老黑们是太迷教堂了，白人呢，压根儿没把它当回事。他们忙着从这个世界上捞自己那份好处，不是从上帝那儿。这个我不怪他们——只怪他们对黑人太刻毒。为自己打算，这倒没错……可我还是恨他们这一点。话说回来，他们犯不着再作践咱们呀，是不是？”
 
-「宝贝，别这么说话，」黑格插进来。「这不合基督的道，娃儿。你要是不喜欢他们，就为他们祷告，可别心里对他们存着歹意。俺当过奴隶，哈丽，俺一辈子都在跟白人打交道，在他们看得见的地方，他们是好的——可一碰上可怜的黑人，他们就是看不远，就这么回事。」
+“宝贝，别这么说话，”黑格插进来。“这不合基督的道，娃儿。你要是不喜欢他们，就为他们祷告，可别心里对他们存着歹意。俺当过奴隶，哈丽，俺一辈子都在跟白人打交道，在他们看得见的地方，他们是好的——可一碰上可怜的黑人，他们就是看不远，就这么回事。”
 
-哈丽雅特张嘴正要回话，吉姆博伊却在街角把安吉送到、转回门廊来了，抢了先。「妈，咱们在他们眼里太黑啦，」他笑道。「黑咕隆咚的，他们拿什么看得见？你们有色人种就该往白里变一变，就这么回事！」
+哈丽雅特张嘴正要回话，吉姆博伊却在街角把安吉送到、转回门廊来了，抢了先。“妈，咱们在他们眼里太黑啦，”他笑道。“黑咕隆咚的，他们拿什么看得见？你们有色人种就该往白里变一变，就这么回事！”
 
-「闭上你的嘴，你这个浅皮肤的花公鸡！」约翰逊姊妹说。「白人就是白人，就是心眼坏！黑格爱怎么说随她，」老太太跟老姐妹斩钉截铁地唱起了反调。「俺跟南方穷白佬打了六十五年交道，要不是他们，俺今天会待在斯坦顿，而不是待在俺自个儿的家里？这帮脏兀鹫！俺把他们家那三个小子从奶娃娃带大，跟带大俺自个儿的娃儿一个样，可偏偏就是那三个小子，长大了回过头来帮着把俺和汤姆撵出了镇子！」
+“闭上你的嘴，你这个浅皮肤的花公鸡！”约翰逊姊妹说。“白人就是白人，就是心眼坏！黑格爱怎么说随她，”老太太跟老姐妹斩钉截铁地唱起了反调。“俺跟南方穷白佬打了六十五年交道，要不是他们，俺今天会待在斯坦顿，而不是待在俺自个儿的家里？这帮脏兀鹫！俺把他们家那三个小子从奶娃娃带大，跟带大俺自个儿的娃儿一个样，可偏偏就是那三个小子，长大了回过头来帮着把俺和汤姆撵出了镇子！”
 
 ===Original===
 The old sister took a long draw on her corncob pipe, and a fiery red spot glowed in its bowl, while Willie-Mae and Sandy stopped playing and sat down on the porch as she began a tale they had all heard at least a dozen times.
@@ -1825,19 +1817,19 @@ The old sister took a long draw on her corncob pipe, and a fiery red spot glowed
 ===Chinese===
 老姊妹深深吸了一口玉米芯烟斗，斗锅里一点火红亮了起来。薇莉-梅和桑迪也不玩了，在门廊上坐下——她要开讲那个大伙儿起码听过十来遍的老故事了。
 
-「俺从前给你们讲过这事儿的，不是吗？」约翰逊姊妹问。
+“俺从前给你们讲过这事儿的，不是吗？”约翰逊姊妹问。
 
-「没给我讲过，」吉姆博伊撒了个谎，一心巴望着她讲下去。
+“没给我讲过，”吉姆博伊撒了个谎，一心巴望着她讲下去。
 
-「真没讲过。」哈丽雅特给她作保。
+“真没讲过。”哈丽雅特给她作保。
 
-「嗯，事情是这么回事，」故事就这样娓娓铺开，先垫了些开头的细目：南北战争以后，约翰逊姊妹还是个刚得了自由的年轻姑娘，进了密西西比州维克斯堡（Vicksburg）附近一座镇子上的一户白人庄园主家帮佣。在这户人家帮工期间，她嫁给了当时还是田间苦力的汤姆·约翰逊，往后那些年，生养拉扯大了自己生的五个孩子，还照看着白人女主人的三个男孩，用自己黑黑的乳房哺育他们；有时白人小主人病了，她就把自己年幼的娃儿撂在小木屋里，过来守着他们。这三个孩子也叫她嬷嬷（mammy）；他们长大成人、娶妻成家以后，她还去看他们，偶尔也给他们的家里帮工。
+“嗯，事情是这么回事，”故事就这样娓娓铺开，先垫了些开头的细目：南北战争以后，约翰逊姊妹还是个刚得了自由的年轻姑娘，进了密西西比州维克斯堡（Vicksburg）附近一座镇子上的一户白人庄园主家帮佣。在这户人家帮工期间，她嫁给了当时还是田间苦力的汤姆·约翰逊，往后那些年，生养拉扯大了自己生的五个孩子，还照看着白人女主人的三个男孩，用自己黑黑的乳房哺育他们；有时白人小主人病了，她就把自己年幼的娃儿撂在小木屋里，过来守着他们。这三个孩子也叫她嬷嬷（mammy）；他们长大成人、娶妻成家以后，她还去看他们，偶尔也给他们的家里帮工。
 
 ===Original===
 “Now, we niggers all lived at de edge o’ town in what de whites called Crowville, an’ most of us owned little houses an’ farms, an’ we did right well raisin’ cotton an’ sweet ’taters an’ all. Now, dat’s where de trouble started! We was doin’ too well, an’ de white folks said so! But we ain’t paid ’em no ’tention, jest thought dey was talkin’ fer de pastime of it.﻿ ﻿… Well, we all started fixin’ up our houses an’ paintin’ our fences, an’ Crowville looked kinder decent-like when de white folks ’gin to ’mark, so’s we servants could hear ’em, ’bout niggers livin’ in painted houses an’ dressin’ fine like we was somebody!﻿ ﻿… Well, dat went on fer some time wid de whites talkin’ an’ de coloreds doin’ better’n better year by year, sellin’ mo’ cotton ever’ day an’ gittin’ nice furniture an’ buyin’ pianers, till by an’ by a prosp’rous nigger named John Lowdins up an’ bought one o’ dese here new autimobiles﻿—an’ dat settled it!﻿ ﻿… A white man in town one Sat’day night tole John to git out o’ dat damn car ’cause a nigger ain’t got no business wid a autimobile nohow! An’ John say: ‘I ain’t gonna git out!’ Den de white man, what’s been drinkin’, jump up on de runnin’-bo’ad an’ bust John in de mouth fer talkin’ back to him﻿—he a white man, an’ Lowdins nothin’ but a nigger. ‘De very idee!’ he say, and hit John in de face six or seven times. Den John drawed his gun! One! two! t’ree! he fiah, hit dis old redneck cracker in de shoulder, but he ain’t dead! Ain’t nothin’ meant to kill a cracker what’s drunk! But John think he done kilt this white man, an’ so he left him kickin’ in de street while he runs that car o’ his’n lickety-split out o’ town, goes to Vicksburg, an’ catches de river boat.﻿ ﻿… Well, sir! Dat night Crowville’s plumb full o’ white folks wid dogs an’ guns an’ lanterns, shoutin’ an’ yellin’ an’ scarin’ de wits out o’ us coloreds an’ waitin’ us up way late in de nighttime lookin’ fer John, an’ dey don’t find him.﻿ ﻿… Den dey say dey gwine teach dem Crowville niggers a lesson, all of ’em, paintin’ dey houses an’ buyin’ cars an’ livin’ like white folks, so dey comes to our do’s an’ tells us to leave our houses﻿—git de hell out in de fields, ’cause dey don’t want to kill nobody there dis evenin’!﻿ ﻿… Well, sir! Niggers in nightgowns an’ underwear an’ shimmies, half-naked an’ barefooted, was runnin’ ever’ which way in de dark, scratchin’ up dey legs in de briah patches, failin’ on dey faces, scared to death! Po’ ole Pheeny, what ain’t moved from her bed wid de paralytics fo’ six years, dey made her daughters carry her out, screamin’ an’ walleyed, an’ set her in de middle o’ de cotton-patch. An’ Brian, what was sleepin’ naked, jumps up an’ grabs his wife’s apron and runs like a rabbit with not another blessed thing on! Chillens squallin’ ever’where, an’ mens a-pleadin’ an’ a-cussin’, an’ womens cryin’ ‘Lawd ’a’ Mercy’ wid de whites of dey eyes showin’!﻿ ﻿… Den looked like to me ’bout five hundred white men took torches an’ started burnin’ wid fiah ever’ last house, an’ henhouse, an’ shack, an’ barn, an’ privy, an’ shed, an’ cow-slant in de place! An’ all de niggers, when de fiah blaze up, was moanin’ in de fields, callin’ on de Lawd fer help! An’ de fiah light up de whole country clean back to de woods! You could smell fiah, an’ you could see it red, an’ taste de smoke, an’ feel it stingin’ yo’ eyes. An’ you could hear de bo’ads a-fallin’ an’ de glass a-poppin’, an’ po’ animals roastin’ an’ fryin’ an’ a-tearin’ at dey halters. An’ one cow run out, fiah all ovah, wid her milk streamin’ down. An’ de smoke roll up, de cotton-fields were red﻿ ﻿… an’ dey ain’t been no mo’ Crowville after dat night. No, sir! De white folks ain’t left nothin’ fer de niggers, not nary bo’ad standin’ one ’bove another, not even a doghouse.﻿ ﻿… When it were done﻿—nothin’ but ashes!﻿ ﻿… De white mens was ever’where wid guns, scarin’ de po’ blacks an’ keepin’ ’em off, an’ one of ’em say: ‘I got good mind to try yo’-all’s hide, see is it bulletproof﻿—gittin’ so prosp’rous, paintin’ yo’ houses an’ runnin ovah white folks wid yo’ damn gasoline buggies! Well, after dis you’ll damn sight have to bend yo’ backs an’ work a little!’﻿ ﻿… Dat’s what de white man say.﻿ ﻿… But we didn’t﻿—not yit! ’Cause ever’ last nigger moved from there dat Sunday mawnin’. It were right funny to see ole folks what ain’t never been out o’ de backwoods pickin’ up dey feet an’ goin’. Ma Bailey say: ‘De Lawd done let me live eighty years in one place, but ma next eighty’ll be spent in St. Louis.’ An’ she started out walkin’ wid neither bag nor baggage.﻿ ﻿… An’ me an’ Tom took Willie-Mae an’ went to Cairo, an’ Tom started railroad-workin’ wid a gang; then we come on up here, been five summers ago dis August. We ain’t had not even a rag o’ clothes when we left Crowville﻿—so don’t tell me ’bout white folks bein’ good, Hager, ’cause I knows ’em.﻿ ﻿… Yes, indeedy, I really knows ’em.﻿ ﻿… Dey done made us leave our home.”
 
 ===Chinese===
-「说正经的，俺们黑人当时全住在镇边上，那地方白人管它叫克罗维尔（Crowville）。俺们多半都有自己的小房子、小块地，种棉花、种甜薯什么的，日子过得美滋滋。祸根子就打这儿起的！俺们日子过得太红火了，白人都这么说了！可俺们没理他们那个茬儿，只当他们是嘴上没味儿，说闲话解闷。……后来大家伙儿又一齐动手修整房子、油漆栅栏，克罗维尔瞧着有模有样了，白人就开始发议论——故意说响亮得让俺们这些帮工的听得见——说黑人也配住油漆过的房子、穿光鲜衣裳，好像俺们也是个人物似的！……这光景就这么耗了些日子，白人嘴上不干不净，有色人种却一年强似一年，棉花越卖越多，添置起好家具，还买上了钢琴，直到后来有个发了家的黑人，名叫约翰·洛登斯（John Lowdins）的，一抬手买了辆那时新出的汽车——这一下可炸了锅！……一个礼拜六夜里，镇上一个白人叫约翰从那辆该死的车里滚出来，说黑人压根儿就不配摆弄什么汽车！约翰说：『俺就不出来！』那白人喝了酒，一步跳上车的踏脚板，照约翰的嘴就是一拳，就为他还嘴——他可是个白人，洛登斯不过是个黑鬼。『好大的胆子！』他说着，又朝约翰的脸上打了六七下。约翰这才拔出枪来！砰！砰！砰！三枪，打中那老红脖子穷白佬的肩膀——可他没死！喝醉的穷白佬，天生还轮不上让枪子儿打死哩！可约翰只当自己已经打死了这个白人，就把他撂在街上蹬腿，自己开着那辆车飞也似的冲出镇子，跑到维克斯堡，赶上了开船的轮船。……好家伙！当天夜里，克罗维尔就挤满了白人，带着狗、枪和灯笼，又是嚷又是叫，把俺们有色人种吓得魂儿都出了窍，深更半夜守着不让俺们睡，满处找约翰——可他们没找着。……接着他们放话说，要给克罗维尔的黑人们一个教训，一个不落——刷什么房子，买什么车，还想活得跟白人一样！于是他们闯到俺们家门口，叫俺们滚出自己的房子——都他妈滚到地里去，说是『今儿晚上还不想在那儿弄死谁』！……好家伙！黑人们穿着睡衣的、贴身衣裳的、衬裙的，半光着身子，赤着脚，黑地里四下乱窜，腿在荆棘丛里刮得稀烂，摔得嘴啃泥，一个个吓得要死！可怜的老菲尼（Pheeny），瘫在中风上六年没起过床，他们逼着她闺女把她抬出来，她又嚎又叫，眼珠子瞪得溜圆，他们把她搁在棉花地正当间儿。还有布莱恩（Brian），正光着身子睡觉，蹦起来抓了他老婆的围裙就跑，兔子似的，浑身上下再没一样东西！娃儿们到处嚎，男人们又求又咒骂，女人们哭喊着『主啊，可怜可怜』，眼白都翻出来了！……跟着，俺瞅着约莫五百个白人男人点起火把，放起火来，把那地方上的每一座房子，还有鸡窝、棚屋、谷仓、茅房、小披屋、牛棚，一处不落全烧了！大火一蹿起来，黑人们全在地里哀号，求主搭救！火光照亮了整个一片乡下，一直亮到树林子跟前！火的味儿闻得见，红彤彤的火看得见，烟呛得嘴里尝得出滋味，熏得眼睛生疼。还听得见木板塌下来、玻璃噼啪炸响，可怜的牲口在火里烤着、烙着，死命扯着拴它们的缰绳。有一头母牛跑了出来，浑身是火，奶顺着身子往下淌。浓烟滚滚往上冒，棉花地红彤彤一片……打那天夜里起，世上就再没有克罗维尔了。可不是嘛，先生！白人没给黑人们剩下一样东西，一块木板摞在一块木板上的都没有，连个狗窝都没留。……等一切完了——只剩下灰！……白人男人们端着枪四处把守，吓唬可怜的黑人们，不让他们靠近，其中一个说：『我倒真想试试你们这帮家伙的皮，看它挡不挡子弹——发达起来了是吧，刷你们的房子，开着你们那该死的汽油车满街压白人！哼，往后你们可就得乖乖弯下腰来，多干点儿活儿了！』……白人就是这么说的。……可俺们没弯——那会儿还没有！因为那个礼拜天一大早，最后一个黑人也都从那儿搬走了。眼见那些一辈子没出过穷乡僻壤的老人们抬脚就走，也真是稀奇。贝利老奶奶（Ma Bailey）说：『主让俺在一个地方活了八十年，俺下一个八十年要挪到圣路易斯去过了。』说着她就迈开步上了路，一个包袱、一件行李都没带。……俺和汤姆带着薇莉-梅去了开罗（Cairo），汤姆跟上修铁路的一伙人做工；后来俺们一路来到这儿，到这个八月，满五个夏天了。俺们离开克罗维尔的时候，身上连一块布片都没有——所以别跟俺说什么白人心眼好，黑格，俺太知道他们了。……可不是嘛，真真的，俺真真是知道他们的。……是他们逼得俺们离了自个儿的家。」
+“说正经的，俺们黑人当时全住在镇边上，那地方白人管它叫克罗维尔（Crowville）。俺们多半都有自己的小房子、小块地，种棉花、种甜薯什么的，日子过得美滋滋。祸根子就打这儿起的！俺们日子过得太红火了，白人都这么说了！可俺们没理他们那个茬儿，只当他们是嘴上没味儿，说闲话解闷。……后来大家伙儿又一齐动手修整房子、油漆栅栏，克罗维尔瞧着有模有样了，白人就开始发议论——故意说响亮得让俺们这些帮工的听得见——说黑人也配住油漆过的房子、穿光鲜衣裳，好像俺们也是个人物似的！……这光景就这么耗了些日子，白人嘴上不干不净，有色人种却一年强似一年，棉花越卖越多，添置起好家具，还买上了钢琴，直到后来有个发了家的黑人，名叫约翰·洛登斯（John Lowdins）的，一抬手买了辆那时新出的汽车——这一下可炸了锅！……一个礼拜六夜里，镇上一个白人叫约翰从那辆该死的车里滚出来，说黑人压根儿就不配摆弄什么汽车！约翰说：‘俺就不出来！’那白人喝了酒，一步跳上车的踏脚板，照约翰的嘴就是一拳，就为他还嘴——他可是个白人，洛登斯不过是个黑鬼。‘好大的胆子！’他说着，又朝约翰的脸上打了六七下。约翰这才拔出枪来！砰！砰！砰！三枪，打中那老红脖子穷白佬的肩膀——可他没死！喝醉的穷白佬，天生还轮不上让枪子儿打死哩！可约翰只当自己已经打死了这个白人，就把他撂在街上蹬腿，自己开着那辆车飞也似的冲出镇子，跑到维克斯堡，赶上了开船的轮船。……好家伙！当天夜里，克罗维尔就挤满了白人，带着狗、枪和灯笼，又是嚷又是叫，把俺们有色人种吓得魂儿都出了窍，深更半夜守着不让俺们睡，满处找约翰——可他们没找着。……接着他们放话说，要给克罗维尔的黑人们一个教训，一个不落——刷什么房子，买什么车，还想活得跟白人一样！于是他们闯到俺们家门口，叫俺们滚出自己的房子——都他妈滚到地里去，说是‘今儿晚上还不想在那儿弄死谁’！……好家伙！黑人们穿着睡衣的、贴身衣裳的、衬裙的，半光着身子，赤着脚，黑地里四下乱窜，腿在荆棘丛里刮得稀烂，摔得嘴啃泥，一个个吓得要死！可怜的老菲尼（Pheeny），瘫在中风上六年没起过床，他们逼着她闺女把她抬出来，她又嚎又叫，眼珠子瞪得溜圆，他们把她搁在棉花地正当间儿。还有布莱恩（Brian），正光着身子睡觉，蹦起来抓了他老婆的围裙就跑，兔子似的，浑身上下再没一样东西！娃儿们到处嚎，男人们又求又咒骂，女人们哭喊着‘主啊，可怜可怜’，眼白都翻出来了！……跟着，俺瞅着约莫五百个白人男人点起火把，放起火来，把那地方上的每一座房子，还有鸡窝、棚屋、谷仓、茅房、小披屋、牛棚，一处不落全烧了！大火一蹿起来，黑人们全在地里哀号，求主搭救！火光照亮了整个一片乡下，一直亮到树林子跟前！火的味儿闻得见，红彤彤的火看得见，烟呛得嘴里尝得出滋味，熏得眼睛生疼。还听得见木板塌下来、玻璃噼啪炸响，可怜的牲口在火里烤着、烙着，死命扯着拴它们的缰绳。有一头母牛跑了出来，浑身是火，奶顺着身子往下淌。浓烟滚滚往上冒，棉花地红彤彤一片……打那天夜里起，世上就再没有克罗维尔了。可不是嘛，先生！白人没给黑人们剩下一样东西，一块木板摞在一块木板上的都没有，连个狗窝都没留。……等一切完了——只剩下灰！……白人男人们端着枪四处把守，吓唬可怜的黑人们，不让他们靠近，其中一个说：‘我倒真想试试你们这帮家伙的皮，看它挡不挡子弹——发达起来了是吧，刷你们的房子，开着你们那该死的汽油车满街压白人！哼，往后你们可就得乖乖弯下腰来，多干点儿活儿了！’……白人就是这么说的。……可俺们没弯——那会儿还没有！因为那个礼拜天一大早，最后一个黑人也都从那儿搬走了。眼见那些一辈子没出过穷乡僻壤的老人们抬脚就走，也真是稀奇。贝利老奶奶（Ma Bailey）说：‘主让俺在一个地方活了八十年，俺下一个八十年要挪到圣路易斯去过了。’说着她就迈开步上了路，一个包袱、一件行李都没带。……俺和汤姆带着薇莉-梅去了开罗（Cairo），汤姆跟上修铁路的一伙人做工；后来俺们一路来到这儿，到这个八月，满五个夏天了。俺们离开克罗维尔的时候，身上连一块布片都没有——所以别跟俺说什么白人心眼好，黑格，俺太知道他们了。……可不是嘛，真真的，俺真真是知道他们的。……是他们逼得俺们离了自个儿的家。”
 
 ===Original===
 The old woman knocked her pipe against the edge of the porch, emptying its dead ashes into the yard, and for a moment no one spoke. Sandy, trembling, watched a falling star drop behind the trees. Then Jimboy’s deep voice, like a bitter rumble in the dark, broke the silence.
@@ -1853,13 +1845,13 @@ The old woman knocked her pipe against the edge of the porch, emptying its dead 
 ===Chinese===
 老太太把烟斗在门廊沿上磕了磕，把死灰磕进院子里，一时谁也没作声。桑迪哆嗦着，望着一颗流星坠到树后头去了。随后，吉姆博伊低沉的嗓音像黑暗里一声苦涩的闷雷，打破了寂静。
 
-「我也了解白人，」他说。「我在南方住过。」
+“我也了解白人，”他说。“我在南方住过。”
 
-「我压根儿没去过南方，」哈丽雅特哑着嗓子接口道，「可就在这儿，我也认得他们……我恨他们！」
+“我压根儿没去过南方，”哈丽雅特哑着嗓子接口道，“可就在这儿，我也认得他们……我恨他们！”
 
-「主听着呢。」黑格说。
+“主听着呢。”黑格说。
 
-「听见就听见，妈，我才不在乎！你和安吉太好拿捏了。白人给你们什么你们就受什么——当着你们的面叫*黑崽子*，背着你们叫*黑鬼*——你们一声也不吭。你们找的每一样活计，都是跑到白人的后门口去讨来的，然后五块钱的活儿他们只付你一块钱，想什么时候打发你走，就什么时候打发你走。」
+“听见就听见，妈，我才不在乎！你和安吉太好拿捏了。白人给你们什么你们就受什么——当着你们的面叫*黑崽子*，背着你们叫*黑鬼*——你们一声也不吭。你们找的每一样活计，都是跑到白人的后门口去讨来的，然后五块钱的活儿他们只付你一块钱，想什么时候打发你走，就什么时候打发你走。”
 
 ===Original===
 “They do that all right,” said Jimboy. “They don’t mind firin’ you. Wasn’t I layin’ brick on the *Daily Leader* building and the white union men started sayin’ they couldn’t work with me because I wasn’t in the union? So the boss come up and paid me off. ‘Good man, too,’ he says to me, ‘but I can’t buck the union.’ So I said I’d join, but I knew they wouldn’t let me before I went to the office. Anyhow, I tried. I told the guys there I was a bricklayer and asked ’em how I was gonna work if I couldn’t be in the union. And the fellow who had the cards, secretary I guess he was, says kinder sharp, like he didn’t want to be bothered: ‘That’s your lookout, big boy, not mine.’ So you see how much the union cares if a black man works or not.”
@@ -1871,11 +1863,11 @@ The old woman knocked her pipe against the edge of the porch, emptying its dead 
 They laughed.
 
 ===Chinese===
-「他们就是这么干的，没跑。」吉姆博伊说。「撵你走他们眼都不眨。我不是在《每日导报》（*Daily Leader*）那栋楼上砌砖吗？白人工会的人就开始放话，说我不入会，他们就不能跟我一块儿干活。于是工头过来，把我的工钱结了。『人是把好手，』他对我说，『可我拗不过工会。』我说那我就入会，可还没去办事处，我就知道他们不会要我。不管怎么说，我试过了。我跟里头那帮人说我是砌砖匠，问他们我入不了会，往后靠什么干活。管会卡的那个家伙——我估摸是个书记——说话冲得很，一副懒得搭理人的样子：『那是你自己个儿的事，大个子，不关我的事。』所以你瞧，一个黑人有没有活干，工会才不在乎呢。」
+“他们就是这么干的，没跑。”吉姆博伊说。“撵你走他们眼都不眨。我不是在《每日导报》（*Daily Leader*）那栋楼上砌砖吗？白人工会的人就开始放话，说我不入会，他们就不能跟我一块儿干活。于是工头过来，把我的工钱结了。‘人是把好手，’他对我说，‘可我拗不过工会。’我说那我就入会，可还没去办事处，我就知道他们不会要我。不管怎么说，我试过了。我跟里头那帮人说我是砌砖匠，问他们我入不了会，往后靠什么干活。管会卡的那个家伙——我估摸是个书记——说话冲得很，一副懒得搭理人的样子：‘那是你自己个儿的事，大个子，不关我的事。’所以你瞧，一个黑人有没有活干，工会才不在乎呢。”
 
-「可不是，汤姆不也吃过同样的亏？」约翰逊姊妹作证道。「不止一回叫白人工会给撵下了活儿。」
+“可不是，汤姆不也吃过同样的亏？”约翰逊姊妹作证道。“不止一回叫白人工会给撵下了活儿。”
 
-「嗐，他们算是把俺们逼进死胡同了，没错，」吉姆博伊说。「白人就像农场主，天下的牛全归他们，光叫黑人来伺候。回头还让你出大价钱买撇过奶油的脱脂奶，奶油他们自己留着——不过我琢磨着，奶油太滋补，反正也轮不上膝盖跪得生锈的黑人消受！」
+“嗐，他们算是把俺们逼进死胡同了，没错，”吉姆博伊说。“白人就像农场主，天下的牛全归他们，光叫黑人来伺候。回头还让你出大价钱买撇过奶油的脱脂奶，奶油他们自己留着——不过我琢磨着，奶油太滋补，反正也轮不上膝盖跪得生锈的黑人消受！”
 
 大家哄笑起来。
 
@@ -1885,9 +1877,9 @@ They laughed.
 “Most of ’em lives in de Bottoms, where de sportin’ houses are,” said Hager. “It’s a shame de way de white mens keeps them sinful places goin’.”
 
 ===Chinese===
-「这个比方绝了！」哈丽雅特说。「你们认识赖特老头（old man Wright）吧，就是开着面粉厂和新旅馆的那个——他起家的底子怎么来的？靠他罐头厂里干活的黑人妇女！去年他盖了那座有色人种孤儿院送给市里，好家伙，整个地方修得跟他自家饭厅差不多一般大。他把那院里的小黑人们圈得跟小鸡似的。他盖那玩意儿，就是要让黑娃娃们从市立孤儿院里搬出来——那院里还有漂漂亮亮的游戏场——因为他觉得两个种族不该混在一块儿！可他自己罐头厂里的黑人帮工，他往死里使唤，他倒不嫌，是不是？西红柿旺季我不是一天在那儿干十三个钟头吗？一个钟头九分钱，干满十个钟头以后，加班一个钟头五分钱——想保住饭碗，加班你就加吧！……要说两个种族混不混——去问问在厂里做工的那些浅肤色女人吧。种族怎么个混法，她们懂得可多着呢！」
+“这个比方绝了！”哈丽雅特说。“你们认识赖特老头（old man Wright）吧，就是开着面粉厂和新旅馆的那个——他起家的底子怎么来的？靠他罐头厂里干活的黑人妇女！去年他盖了那座有色人种孤儿院送给市里，好家伙，整个地方修得跟他自家饭厅差不多一般大。他把那院里的小黑人们圈得跟小鸡似的。他盖那玩意儿，就是要让黑娃娃们从市立孤儿院里搬出来——那院里还有漂漂亮亮的游戏场——因为他觉得两个种族不该混在一块儿！可他自己罐头厂里的黑人帮工，他往死里使唤，他倒不嫌，是不是？西红柿旺季我不是一天在那儿干十三个钟头吗？一个钟头九分钱，干满十个钟头以后，加班一个钟头五分钱——想保住饭碗，加班你就加吧！……要说两个种族混不混——去问问在厂里做工的那些浅肤色女人吧。种族怎么个混法，她们懂得可多着呢！”
 
-「她们多半住在洼地区，窑子都开在那儿，」黑格说。「白人男人们养着那些罪孽地方不散，真是造孽。」
+“她们多半住在洼地区，窑子都开在那儿，”黑格说。“白人男人们养着那些罪孽地方不散，真是造孽。”
 
 ===Original===
 “It ain’t Christian, is it?” mocked Harriett.﻿ ﻿… “White folks!”﻿ ﻿… And she shrugged her shoulders scornfully. Many disagreeable things had happened to her through white folks. Her first surprising and unpleasantly lasting impression of the pale world had come when, at the age of five, she had gone alone one day to play in a friendly white family’s yard. Some mischievous small boys there, for the fun of it, had taken hold of her short kinky braids and pulled them, dancing round and round her and yelling: “Blackie! Blackie! Blackie!” while she screamed and tried to run away. But they held her and pulled her hair terribly, and her friends laughed because she *was* black and she *did* look funny. So from that time on, Harriett had been uncomfortable in the presence of whiteness, and that early hurt had grown with each new incident into a rancor that she could not hide and a dislike that had become pain.
@@ -1897,9 +1889,9 @@ Now, because she could sing and dance and was always amusing, many of the white 
 But a very unexpected stab at the girl’s pride had come only a few weeks ago when she had gone with her classmates, on tickets issued by the school, to see an educational film of the undersea world at the Palace Theatre, on Main Street. It was a special performance given for the students, and each class had had seats allotted to them beforehand; so Harriett sat with her class and had begun to enjoy immensely the strange wonders of the ocean depths when an usher touched her on the shoulder.
 
 ===Chinese===
-「这可不合基督教的教义，对吧？」哈丽雅特讥诮道。……「白人！」……她轻蔑地耸了耸肩。白人让她受过的窝囊气可太多了。她对这个苍白世界的头一遭印象，来得猝不及防，又出奇地经久不散：那年她五岁，有一天独自跑到一户和气的白人家的院子里去玩。院里几个调皮的小男孩存心取乐，一把揪住她短短的鬈毛辫子扯了又扯，围着她一圈一圈地跳，尖声怪叫：「小黑炭！小黑炭！小黑炭！」她哭叫着想跑，他们却拽住她，狠狠地扯她的头发，而她的那些朋友笑作一团，因为她*确实*是黑的，样子*确实*滑稽。打那时起，哈丽雅特一到白人跟前就浑身不自在，那道早年的创伤随着每一桩新的事故越长越大，长成一种她藏不住的怨毒，长成一种化成了疼的厌恶。
+“这可不合基督教的教义，对吧？”哈丽雅特讥诮道。……“白人！”……她轻蔑地耸了耸肩。白人让她受过的窝囊气可太多了。她对这个苍白世界的头一遭印象，来得猝不及防，又出奇地经久不散：那年她五岁，有一天独自跑到一户和气的白人家的院子里去玩。院里几个调皮的小男孩存心取乐，一把揪住她短短的鬈毛辫子扯了又扯，围着她一圈一圈地跳，尖声怪叫：“小黑炭！小黑炭！小黑炭！”她哭叫着想跑，他们却拽住她，狠狠地扯她的头发，而她的那些朋友笑作一团，因为她*确实*是黑的，样子*确实*滑稽。打那时起，哈丽雅特一到白人跟前就浑身不自在，那道早年的创伤随着每一桩新的事故越长越大，长成一种她藏不住的怨毒，长成一种化成了疼的厌恶。
 
-如今呢，因为她会唱会跳，又总能逗人乐，中学里许多白人姑娘都跟她交好。可是三点半的下课铃一响、到了回家的时候，哈丽雅特就知道她们客客气气的那声「再见」，其实是在婉转地说：「我们不能让人瞧见跟一个有色人种姑娘一起走在街上。」念小学那几年大家都还小，跟这些小姐们东游西逛没什么不行；如今她们开始觉出台球房的窗口里、公园旁边的网球场上，年轻白人小伙子的目光盯在身上——所以，让人瞧见跟哈丽雅特在一起，就不体面了。
+如今呢，因为她会唱会跳，又总能逗人乐，中学里许多白人姑娘都跟她交好。可是三点半的下课铃一响、到了回家的时候，哈丽雅特就知道她们客客气气的那声“再见”，其实是在婉转地说：“我们不能让人瞧见跟一个有色人种姑娘一起走在街上。”念小学那几年大家都还小，跟这些小姐们东游西逛没什么不行；如今她们开始觉出台球房的窗口里、公园旁边的网球场上，年轻白人小伙子的目光盯在身上——所以，让人瞧见跟哈丽雅特在一起，就不体面了。
 
 可就在几个星期以前，姑娘的自尊又冷不丁挨了一刀：她拿着学校发的票，跟同学们一起到大街上的皇宫影院（Palace Theatre），去看一部关于海底世界的教育影片。那是专为学生开的场次，各班的座位都事先分派好了；哈丽雅特正跟自己班坐在一起，刚开始津津有味地看那海洋深处的种种奇观，一个领座员碰了碰她的肩膀。
 
@@ -1915,15 +1907,15 @@ So Harriett rose and stumbled up the dark aisle and out into the sunlight, her s
 “All white people are alike, in school and out,” Harriett concluded bitterly, as she told of her experiences to the folks sitting with her on the porch in the dark.
 
 ===Chinese===
-「左边最后三排是有色人种坐的。」穿制服的姑娘说。
+“左边最后三排是有色人种坐的。”穿制服的姑娘说。
 
-「我——可是——可是我是跟我们班一起的，」哈丽雅特结结巴巴地说。「我们都应该坐在这儿。」
+“我——可是——可是我是跟我们班一起的，”哈丽雅特结结巴巴地说。“我们都应该坐在这儿。”
 
-「我也没办法，」领座员一口咬定，手指着影院后头，嗓门大得四面八方都听得见。「这是本院的规矩。别争了——你得挪。」
+“我也没办法，”领座员一口咬定，手指着影院后头，嗓门大得四面八方都听得见。“这是本院的规矩。别争了——你得挪。”
 
 哈丽雅特站起身，跌跌撞撞地摸黑走过通道，走进外面的太阳地里，纤瘦的身子因羞窘和狂怒而滚烫。老师眼看着她走出影院，一句抗议的话也没有，白人同学里也没有一个因为她是黑人而出面替她说话。她们根本不在乎。
 
-「白人全都一个样，在学校里是这样，出了学校还是这样。」哈丽雅特把这段经历讲给跟她一起坐在黑暗门廊上的人们听，末了恨恨地说。
+“白人全都一个样，在学校里是这样，出了学校还是这样。”哈丽雅特把这段经历讲给跟她一起坐在黑暗门廊上的人们听，末了恨恨地说。
 
 ===Original===
 Once, when she had worked for a Mrs. Leonard Baker on Martin Avenue, she accidentally broke a precious cut-glass pitcher used to serve some out-of-town guests. And when she tried to apologize for the accident, Mrs. Baker screamed in a rage: “Shut up, you impudent little black wench! Talking back to me after breaking up my dishes. All you darkies are alike﻿—careless sluts﻿—and I wouldn’t have a one of you in my house if I could get anybody else to work for me without paying a fortune. You’re all impossible.”
@@ -1931,9 +1923,9 @@ Once, when she had worked for a Mrs. Leonard Baker on Martin Avenue, she accide
 “So that’s the way white people feel,” Harriett said to Aunt Hager and Sister Johnson and Jimboy, while the two children listened. “They wouldn’t have a single one of us around if they could help it. It don’t matter to them if we’re shut out of a job. It don’t matter to them if niggers have only the back row at the movies. It don’t matter to them when they hurt our feelings without caring and treat us like slaves down South and like beggars up North. No, it don’t matter to them.﻿ ﻿… White folks run the world, and the only thing colored folks are expected to do is work and grin and take off their hats as though it don’t matter.﻿ ﻿… O, I hate ’em!” Harriett cried, so fiercely that Sandy was afraid. “I hate white folks!” she said to everybody on the porch in the darkness. “You can pray for ’em if you want to, mama, but I hate ’em!﻿ ﻿… I hate white folks!﻿ ﻿… I hate ’em all!”
 
 ===Chinese===
-还有一回，她在马丁大道（Martin Avenue）莱昂纳德·贝克太太（Mrs. Leonard Baker）家帮工，失手打碎了一把贵重的雕花玻璃水壶，那是拿来招待外地客人的。她刚要为这桩意外赔不是，贝克太太就暴跳如雷地尖叫起来：「闭嘴，你这放肆的小黑蹄子！砸了我的器皿，还敢跟我顶嘴。你们这些黑鬼全都一个样——一个个粗心大意的贱货——要不是出大价钱雇不着别人给我干活，我一个都不愿意让我家里用你们。你们没一个不是这副德行。」
+还有一回，她在马丁大道（Martin Avenue）莱昂纳德·贝克太太（Mrs. Leonard Baker）家帮工，失手打碎了一把贵重的雕花玻璃水壶，那是拿来招待外地客人的。她刚要为这桩意外赔不是，贝克太太就暴跳如雷地尖叫起来：“闭嘴，你这放肆的小黑蹄子！砸了我的器皿，还敢跟我顶嘴。你们这些黑鬼全都一个样——一个个粗心大意的贱货——要不是出大价钱雇不着别人给我干活，我一个都不愿意让我家里用你们。你们没一个不是这副德行。”
 
-「白人心里就是这么想的，」哈丽雅特对黑格外婆、约翰逊姊妹和吉姆博伊说，两个孩子在旁边听着。「但凡有法子，他们身边一个黑人也不想留。我们把活路断了，他们无所谓。黑人们在电影院里只配坐后排，他们无所谓。他们没心没肺地伤我们的感情，在南边把我们当奴隶，在北边把我们当叫花子，他们全都无所谓。不，他们无所谓……白人主宰着这个世界，有色人种就只配干活、赔笑、脱帽哈腰，好像一切都不值一提……哦，我恨他们！」哈丽雅特喊道，那股凶劲儿把桑迪都吓着了。「我恨白人！」她对黑暗中门廊上的每一个人说。「妈，你想为他们祷告就祷告去吧，可我恨他们！……我恨白人！……他们我一个都恨！」
+“白人心里就是这么想的，”哈丽雅特对黑格外婆、约翰逊姊妹和吉姆博伊说，两个孩子在旁边听着。“但凡有法子，他们身边一个黑人也不想留。我们把活路断了，他们无所谓。黑人们在电影院里只配坐后排，他们无所谓。他们没心没肺地伤我们的感情，在南边把我们当奴隶，在北边把我们当叫花子，他们全都无所谓。不，他们无所谓……白人主宰着这个世界，有色人种就只配干活、赔笑、脱帽哈腰，好像一切都不值一提……哦，我恨他们！”哈丽雅特喊道，那股凶劲儿把桑迪都吓着了。“我恨白人！”她对黑暗中门廊上的每一个人说。“妈，你想为他们祷告就祷告去吧，可我恨他们！……我恨白人！……他们我一个都恨！”
 
 ## VIII Dance / 八 舞会
 
@@ -2001,7 +1993,7 @@ Mingo was a patent-leather black boy with wide, alive nostrils and a mouth that 
 
 明戈是个黑得像漆皮似的黑小伙，鼻孔宽宽的活泛得很，嘴巴稍稍一逗就咧开一脸灯塔般亮堂的笑。他身子敦实，肌肉发达，撑在一双往后弯的弓子腿上，仿佛那样更能稳稳托住他粗壮的身板；一双手硬邦邦的，是给城里新铺水管搅混凝土、挖沟挖出来的。
 
-“我知道就是今晚，可我去不了，”桑迪听见他小姨在门口说。她们说的是本鲍的舞会。“他那乐队也不常来这儿。偏要闷在家里，心里真不是滋味，这一切都见鬼去，尤其是今天晚上！”
+“我知道就是今晚，可我去不了，”桑迪听见他小姨在门口说。他们说的是本鲍的舞会。“他那乐队也不常来这儿。偏要闷在家里，心里真不是滋味，这一切都见鬼去，尤其是今天晚上！”
 
 “嗐，管它呢，照样去，”明戈求她。“我攒了两个礼拜的钱，就为了带你去，西装也送去洗熨得挺挺的。嘿！你要是去不成、昨天就知道了，干吗不跟我说？这么对哥们儿，可真够意思！”
 
@@ -2225,8 +2217,6 @@ Who understands the earth? Do you, Mingo? Who understands the sun? Do you, Harri
 
 “嗷，奏吧，本鲍先生！”
 
----
-
 ===Original===
 During intermission, when the members of the band stopped making music to drink gin and talk to women, Harriett and Mingo bought Sandy a box of crackerjacks and another bottle of soda and left him standing in the middle of the floor holding both. His young aunt had forgotten time, so Sandy decided to go upstairs to the narrow unused balcony that ran the length of one side of the place. It was dusty up there, but a few broken chairs stood near the railing and he sat on one of them. He leaned his arms on the banister, rested his chin in his hands, and when the music started, he looked down on the mass of moving couples crowding the floor. He had a clear view of the energetic little black drummer eagle-rocking with staccato regularity in his chair as his long, thin sticks descended upon the tightly drawn skin of his small drum, while his foot patted the pedal of his big bass-drum, on which was painted in large red letters: “**Benbow’s Famous Kansas City Band**.”
 
@@ -2421,8 +2411,6 @@ And for a moment nothing was heard save the shuf-shuf-shuffle of feet and the im
 
 一时间什么也听不见了，只有嚓—嚓—嚓的曳步声，和大鼓深沉的轰响——像一根活着的血脉，在孤独的心口一下一下地搏动。
 
----
-
 ===Original===
 “Sandy!… Sandy!… My stars! Where is that child?… Has anybody seen my little nephew?” All over the hall. … “Sandy!… Oh-o-o, Lord!” Finally, with a sigh of relief: “You little brat, darn you, hiding up here in the balcony where nobody could find you!… Sandy, wake up! It’s past four o’clock and I’ll get killed.”
 
@@ -2503,7 +2491,7 @@ Between the tent of Christ and the tents of sin there stretched scarcely a half-
 Aunt Hager with Annjee and Sandy went to the revival every night (Sandy unwillingly), while Jimboy, Harriett, and Maudel went to the carnival. Aunt Hager prayed for her youngest daughter at the meetings, but Harriett had not spoken to her mother, if she could avoid it, since the morning after the dance, when she had been whipped. Since their return from the country Annjee and Jimboy were not so loving towards each other, either, as they had been before. Jimboy tired of Jessie’s farm, so he came back to town three days before his wife returned. And now the revival and the carnival widened the breach between the Christians and the sinners in Aunt Hager’s little household. And Sandy would rather have been with the sinners—Jimboy and Harriett—but he wasn’t old enough; so he had to go to meetings until, on Thursday morning, when he and Buster were climbing over the coal-shed in the backyard, Sandy accidentally jumped down on a rusty nail, which penetrated the heel of his bare foot. He set up a wail, cried until noon over the pain, and refused to eat any dinner; so finally Jimboy said that if he would only hush hollering he’d take him to the carnival that evening.
 
 ===Chinese===
-基督的帐篷和罪恶的帐篷之间，隔着还不到半英里。两下里正唱着对台戏：奋兴布道会和游乐场同时主宰着斯坦顿。两处都坐落在城南边上，两处的动静都又响又闹、乐声不断。山核桃林里一顶脏兮兮的白帐篷中，杜克·布拉斯韦尔牧师（Reverend Duke Braswell）正为第一埃塞俄比亚浸信会一年一度的夏季帐篷布道会主持主的圣工。而在杰德·加洛韦（Jed Galoway）的草场上，斯旺克联合演出团（Swank’s Combined Shows）——号称「天下第一的中途游乐大会（Midway Carnival）」——也张开了帆布大棚，要一连七天摆开骗钱的局子和廉价的玩艺儿。老黑人去布道会，年轻黑人去游乐场；八月里这些天，太阳一落山，便能听见山核桃林里腾起基督徒们哀恸的歌声，而加洛韦草场上轰响着吟游艺人乐队深沉的切分乐，颂赞之音与欢乐之音古怪地交织在一处。
+基督的帐篷和罪恶的帐篷之间，隔着还不到半英里。两下里正唱着对台戏：奋兴布道会和游乐场同时主宰着斯坦顿。两处都坐落在城南边上，两处的动静都又响又闹、乐声不断。山核桃林里一顶脏兮兮的白帐篷中，杜克·布拉斯韦尔牧师（Reverend Duke Braswell）正为第一埃塞俄比亚浸信会一年一度的夏季帐篷布道会主持主的圣工。而在杰德·加洛韦（Jed Galoway）的草场上，斯旺克联合演出团（Swank’s Combined Shows）——号称“天下第一的中途游乐大会（Midway Carnival）”——也张开了帆布大棚，要一连七天摆开骗钱的局子和廉价的玩艺儿。老黑人去布道会，年轻黑人去游乐场；八月里这些天，太阳一落山，便能听见山核桃林里腾起基督徒们哀恸的歌声，而加洛韦草场上轰响着吟游艺人乐队深沉的切分乐，颂赞之音与欢乐之音古怪地交织在一处。
 
 黑格外婆带着安吉和桑迪夜夜都上布道会去（桑迪是一百个不情愿），吉姆博伊、哈丽雅特和莫德尔则上游乐场去。黑格外婆在会上替小女儿祷告，可哈丽雅特自打舞会过后那个早晨挨了鞭子起，但凡躲得开，就不跟她妈说话。两口子从乡下回来以后，安吉和吉姆博伊彼此也不像先前那么恩爱了。吉姆博伊在杰茜表姐家的农场待腻了，便比老婆早三天回了城。如今布道会和游乐场，又把黑格外婆这个小家里信教的和作孽的之间那道裂缝越扯越宽。桑迪倒宁愿跟作孽的那一边——吉姆博伊和哈丽雅特——待在一块儿，无奈年纪不够；只好夜夜跟着去做礼拜，直到星期四早晨，他和巴斯特在后院里爬煤棚，桑迪往下一跳，正踩在一枚锈钉子上，钉子扎穿了他光脚板的脚后跟。他放声嚎啕，疼得一直哭到晌午，连午饭都不肯吃；末了吉姆博伊说，只要他肯住嘴不嚎，当晚就带他上游乐场去。
 
@@ -2515,13 +2503,11 @@ Aunt Hager with Annjee and Sandy went to the revival every night (Sandy unwillin
 “All you wants him to be is a good-fo’-nothin’ rounder like you is,” retorted Hager. And she and Jimboy began their daily quarrel, which lasted for hours, each of them enjoying it immensely. But Sandy kept pulling at his father and saying: “Hurry up and let’s go,” although he knew well that nothing really started at the carnival until sundown. Nevertheless, about four o’clock, Jimboy said: “All right, come on,” and they started out in the hot sun towards Galoway’s Lots, the man walking tall and easy while the boy hobbled along on his sore foot, a rag tied about his heel.
 
 ===Chinese===
-「嗯哪，带上那小捣蛋鬼吧，」黑格外婆说。「他在礼拜上也不学好，扭啊蹭啊的，闹得俺们连讲道都听不清。这娃儿心里头压根儿没装着道！」
+“嗯哪，带上那小捣蛋鬼吧，”黑格外婆说。“他在礼拜上也不学好，扭啊蹭啊的，闹得俺们连讲道都听不清。这娃儿心里头压根儿没装着道！”
 
-「我倒巴不得他没有，」他爹打着哈欠说。
+“我倒巴不得他没有，”他爹打着哈欠说。
 
-「你呀，一门心思就想叫他学成你这样不中用的浪荡子嘛，」黑格回敬道。于是她和吉姆博伊又抬起了他们每天一回的杠，一抬就是好几个钟头，两个人都觉得其乐无穷。可桑迪只管拽着他爹催：「快点吧，咱们走哇，」虽然他心里明镜似的，游乐场不到日头落山其实什么都不会开场。不过到四点来钟，吉姆博伊还是说了：「好吧，走。」爷儿俩便顶着毒日头往加洛韦草场去了；男人迈着高挑的步子走得轻松，孩子拖着那只疼脚一瘸一拐地跟着，脚后跟上缠着一块破布。
-
----
+“你呀，一门心思就想叫他学成你这样不中用的浪荡子嘛，”黑格回敬道。于是她和吉姆博伊又抬起了他们每天一回的杠，一抬就是好几个钟头，两个人都觉得其乐无穷。可桑迪只管拽着他爹催：“快点吧，咱们走哇，”虽然他心里明镜似的，游乐场不到日头落山其实什么都不会开场。不过到四点来钟，吉姆博伊还是说了：“好吧，走。”爷儿俩便顶着毒日头往加洛韦草场去了；男人迈着高挑的步子走得轻松，孩子拖着那只疼脚一瘸一拐地跟着，脚后跟上缠着一块破布。
 
 ===Original===
 At the old crossbar gate on the edge of town, through which Jed Galoway drove his cows to pasture, there had been erected a portable arch strung with electric lights spelling out “**Swank’s Shows**” in red and yellow letters, but it was not very impressive in the daytime, with the sun blazing on it, and no people about. And from this gate, extending the whole length of the meadow on either side, like a roadway, were the tents and booths of the carnival: the Galatea illusion, the seal and sea-lion circus, the Broadway musical-comedy show, the freaks, the games of chance, the popcorn- and lemonade-stands, the colored minstrels, the merry-go-round, the fun house, the hoochie-coochie, the Ferris wheel, and, at the far end, a canvas tank under a tiny platform high in the air from which the World’s Most Dangerous and Spectacular High Dive took place nightly at ten-thirty.
@@ -2531,11 +2517,11 @@ At the old crossbar gate on the edge of town, through which Jed Galoway drove hi
 “Sure,” said Jimboy. “But didn’t I tell you there wouldn’t be nothin’ runnin’ this early in the afternoon? See! Not even the band playin’, and ain’t a thing open but the freak-show and I’ll bet all the freaks asleep.” But he bought Sandy a bag of peanuts and planked down twenty cents for two tickets into the sultry tent where a perspiring fat woman and a tame-looking wild-man were the only attractions to be found on the platforms. The sword-swallower was not yet at work, nor the electric marvel, nor the human glass-eater. The terrific sun beat fiercely through the canvas on this exhibit of two lone human abnormalities, and the few spectators in the tent kept wiping their faces with their handkerchiefs.
 
 ===Chinese===
-城边上那道老横木栅门——杰德·加洛韦平日赶着他的奶牛从这儿去放牧——门前架起了一座可挪动的彩门，挂满电灯，拼出红黄两色的大字「**斯旺克演出团**」；只是大白天毒日头晒着，四下又没有一个人，瞧着并不怎么气派。从这道门起，沿着草场两侧一直排到头，像一条大路似的，全是游乐场的帐篷和摊位：加拉泰亚幻术秀、海豹海狮马戏、百老汇歌舞喜剧团、畸形秀、赌运气的局子、爆米花摊和柠檬水摊、黑人吟游艺人戏、旋转木马、嬉戏屋、胡奇库奇艳舞（hoochie-coochie）、摩天轮；还有在最那头，高高的半空里吊着一个小平台，底下架着帆布水槽——「天下至险至奇高空跳水」，每晚十点半开跳。
+城边上那道老横木栅门——杰德·加洛韦平日赶着他的奶牛从这儿去放牧——门前架起了一座可挪动的彩门，挂满电灯，拼出红黄两色的大字“**斯旺克演出团**”；只是大白天毒日头晒着，四下又没有一个人，瞧着并不怎么气派。从这道门起，沿着草场两侧一直排到头，像一条大路似的，全是游乐场的帐篷和摊位：加拉泰亚幻术秀、海豹海狮马戏、百老汇歌舞喜剧团、畸形秀、赌运气的局子、爆米花摊和柠檬水摊、黑人吟游艺人戏、旋转木马、嬉戏屋、胡奇库奇艳舞（hoochie-coochie）、摩天轮；还有在最那头，高高的半空里吊着一个小平台，底下架着帆布水槽——“天下至险至奇高空跳水”，每晚十点半开跳。
 
-「咱们要留下来瞧这个的，对吧，爸？」桑迪问。
+“咱们要留下来瞧这个的，对吧，爸？”桑迪问。
 
-「那还用说，」吉姆博伊说。「可我不是跟你说了吗，下午这么早，什么都不会开演的！瞧！连乐队都还没奏呢，就畸形秀一家开了门，我敢打赌那些怪人还全在睡觉。」不过他还是给桑迪买了一包花生，拍下两毛钱买了两张票，钻进那顶闷热的帐篷——台上能看到的角儿，只有一个汗涔涔的胖女人和一个看着挺温顺的「野人」。吞剑的还没上工，电气奇人也没有，吃玻璃的也没有。毒日头透过帆布，狠狠地烤着这仅有的两件人类奇观，帐篷里稀稀落落的几个看客，不住地拿手绢擦脸。
+“那还用说，”吉姆博伊说。“可我不是跟你说了吗，下午这么早，什么都不会开演的！瞧！连乐队都还没奏呢，就畸形秀一家开了门，我敢打赌那些怪人还全在睡觉。”不过他还是给桑迪买了一包花生，拍下两毛钱买了两张票，钻进那顶闷热的帐篷——台上能看到的角儿，只有一个汗涔涔的胖女人和一个看着挺温顺的“野人”。吞剑的还没上工，电气奇人也没有，吃玻璃的也没有。毒日头透过帆布，狠狠地烤着这仅有的两件人类奇观，帐篷里稀稀落落的几个看客，不住地拿手绢擦脸。
 
 ===Original===
 Jimboy struck up a conversation with the Fat Woman, a pink and white creature who said she lived in Columbus, Ohio; and when Jimboy said he’d been there, she was interested. She said she had always lived right next door to colored people at home, and she gave Sandy a postcard picture of herself for nothing, although it had “10¢” marked on the back. She kept saying she didn’t see how anybody could stay in Kansas and it a dry state where a soul couldn’t even get beer except from a bootlegger.
@@ -2547,11 +2533,11 @@ When Sandy and his father came out, they left the row of tents and went across t
 Sandy limped off, walking on the toe of his injured foot. In front of the sea-lion circus he found Earl James, a little white boy in his grade at school; the two of them went around together for a while, looking at the large painted canvas pictures in front of the shows or else lying on their stomachs on the ground to peep under the tents. When they reached the minstrel-show tent near the end of the midway, they heard a piano tinkling within and the sound of hands clapping as though someone was dancing.
 
 ===Chinese===
-吉姆博伊跟那胖女人攀谈起来。她是个白里透红的人物，说自己住在俄亥俄州哥伦布市；吉姆博伊说他去过那儿，她顿时来了兴致。她说在家的时候，她家一直跟黑人紧挨着住；她还白送了桑迪一张印着她本人照片的明信片，虽然背面标着「10¢」。她翻来覆去地说，她真不明白怎么会有人待得住堪萨斯——那是个禁酒的州，一个人想弄口啤酒，除了找私酒贩子没别的门路。
+吉姆博伊跟那胖女人攀谈起来。她是个白里透红的人物，说自己住在俄亥俄州哥伦布市；吉姆博伊说他去过那儿，她顿时来了兴致。她说在家的时候，她家一直跟黑人紧挨着住；她还白送了桑迪一张印着她本人照片的明信片，虽然背面标着“10¢”。她翻来覆去地说，她真不明白怎么会有人待得住堪萨斯——那是个禁酒的州，一个人想弄口啤酒，除了找私酒贩子没别的门路。
 
 爷儿俩出来后，离开那排帐篷，穿过草场，走到一小片大树荫底下——几个跟着戏班干活的黑人正坐在那儿。草地上铺着条毯子，一局掷骰子的赌局正开得热闹，伴着七嘴八舌的争执和不带恶意的粗话。不过多数人只是围坐着不下场，还有一两个趴在地上睡熟了。吉姆博伊像是认得其中几个，便凑进去搭话；桑迪看了一阵骰子，可他看不懂这赌局，便决定回帐篷那边去。
 
-「行，去吧，」他爹说。「等会儿灯点起来、场子开动了，我再来寻你；到那时咱们就进戏棚看戏去。」
+“行，去吧，”他爹说。“等会儿灯点起来、场子开动了，我再来寻你；到那时咱们就进戏棚看戏去。”
 
 桑迪一瘸一拐地去了，那只伤脚只用脚尖点地。在海狮马戏棚前头，他碰上了厄尔·詹姆斯（Earl James），一个跟他在学校同一年级的白人小男孩；俩人便结伴逛了一阵，看看各戏棚前大幅的油彩布画，要不就趴在地上，从帐篷底下往里偷瞧。走到场道近尽头处的吟游戏棚前，他们听见里头叮叮咚咚响着钢琴，还有拍巴掌的声音，像是有谁在跳舞。
 
@@ -2565,11 +2551,11 @@ A battered upright piano stood on the ground in front of the stage, and a fat, b
 The white man nodded and kept his eyes on Harriett’s legs. The two black boys patting time were grinning from ear to ear.
 
 ===Chinese===
-「乖乖！快瞧这个去，」厄尔嚷道。于是两个男孩趴下肚皮，从帐篷一边的门帘底下蠕动着钻进去，朝里张望。
+“乖乖！快瞧这个去，”厄尔嚷道。于是两个男孩趴下肚皮，从帐篷一边的门帘底下蠕动着钻进去，朝里张望。
 
 舞台前头的空地上立着一架破旧的立式钢琴，一个秃顶的胖黑人正在琴上敲着一支拉格泰姆。一个穿格子背心的大块头白人斜倚着钢琴，头上扣着圆顶硬礼帽，嘴里叼着一支长长的雪茄。他正瞧着一个苗条的黑皮肤姑娘——她高提着裙子，仰着头，发疯似的兜着圈狂舞。两个穿红制服的高大黑人小伙子拍着手掌打拍子，另有一个姑娘坐在一只木箱上，背对着这两个从帐篷边底下探头张望的小家伙。跳舞的姑娘旋过身来，桑迪看清了：是哈丽雅特。
 
-「还不赖吧，老板？」弹琴的那个脖子打褶的黑人一边狠狠砸着琴键，一边扬声喊道。
+“还不赖吧，老板？”弹琴的那个脖子打褶的黑人一边狠狠砸着琴键，一边扬声喊道。
 
 白人点了点头，眼睛不离哈丽雅特的那双腿。拍拍子的两个黑人小伙子咧着嘴，乐得合不拢。
 
@@ -2583,13 +2569,13 @@ Finally she stopped, panting and perspiring, with her lips smiling and her eyes 
 “Let’s go,” Earl said to Sandy, rolling over on the ground. The two small boys went on to the next tent, where one of the carnival men caught them, kicked their behinds soundly, and sent them away.
 
 ===Chinese===
-「跳呀，小妈妈！」哈丽雅特开始摇曳生姿地扭摆时，其中一个喊道。
+“跳呀，小妈妈！”哈丽雅特开始摇曳生姿地扭摆时，其中一个喊道。
 
 末了她停下来，喘着气、淌着汗，嘴角含笑，眼里闪着欢快的光。然后她跟着那白人和黑人琴师，绕到帆布幕后上台去了。一个戏班小伙子搂住坐在木箱上的那个姑娘，动手动脚，试探着往她胸脯上摸。
 
-「别这么毛手毛脚的，热辣哥，」她说。桑迪听出了这是莫德尔的声音，也看见她仰起脸瞧那戏班伙计时那张棕色的脸。穿红衣裳的小伙子弯下身，接连亲了她好几口；另一个呢，还在一招一式地学刚才哈丽雅特跳的那些舞步。
+“别这么毛手毛脚的，热辣哥，”她说。桑迪听出了这是莫德尔的声音，也看见她仰起脸瞧那戏班伙计时那张棕色的脸。穿红衣裳的小伙子弯下身，接连亲了她好几口；另一个呢，还在一招一式地学刚才哈丽雅特跳的那些舞步。
 
-「走吧，」厄尔对桑迪说，在地上打了个滚儿。两个小家伙又挪到隔壁帐篷去，那儿一个游乐场的人逮住他们，照着屁股结结实实踢了几脚，把他们轰走了。
+“走吧，”厄尔对桑迪说，在地上打了个滚儿。两个小家伙又挪到隔壁帐篷去，那儿一个游乐场的人逮住他们，照着屁股结结实实踢了几脚，把他们轰走了。
 
 ===Original===
 The sun was setting in a pink haze, and the show-grounds began to take on an air of activity. The steam calliope gave a few trial hoots, and the merry-go-round circled slowly without passengers, the paddle-wheels and the get-’em-hot men, the lemonade-sellers and the souvenir-vendors were opening their booths to the evening trade. A barker began to ballyhoo in front of the freak-show. By and by there would be a crowd. The lights came on along the Midway, the Ferris wheel swept languidly up into the air, and when Sandy found his father, the colored band had begun to play in front of the minstrel show.
@@ -2601,7 +2587,7 @@ Sandy had lived too long with three women not to have learned to hold his tongue
 ===Chinese===
 太阳落进一片粉红的暮霭里，场子开始有了热闹气象。蒸汽汽笛风琴（calliope）试鸣了几嗓子，旋转木马载着空转圈儿慢慢地转；桨轮赌摊和热场子的吆喝伙计、卖柠檬水的和卖纪念品的，纷纷开摊做起晚市生意。畸形秀前头，一个吆喝的开了腔招揽看客。过不了多久，人就该多起来了。场道上灯火次第点亮，摩天轮懒洋洋地扫上半空；等桑迪寻着他爹时，黑人乐队已经在吟游戏棚前头吹打起来了。
 
-「我要骑旋转木马，」桑迪缠着不放。「还要进『疯狂屋』。」于是两样都玩了；接着他们买夹着厚厚白洋葱片的汉堡三明治吃，喝草莓汽水，吃抹了黄油的爆米花。他们看了海狮马戏，在桨轮摊上试着赢一只丘比娃娃（Kewpie doll），看男人们在藏豆局上把钞票输掉，又转到加拉泰亚幻术秀后头玩四牌蒙特（four-card monte），想把本钱捞回来。可自始至终，桑迪对他爹只字不提那天下午他在吟游戏棚里看见哈丽雅特跳舞的事。
+“我要骑旋转木马，”桑迪缠着不放。“还要进‘疯狂屋’。”于是两样都玩了；接着他们买夹着厚厚白洋葱片的汉堡三明治吃，喝草莓汽水，吃抹了黄油的爆米花。他们看了海狮马戏，在桨轮摊上试着赢一只丘比娃娃（Kewpie doll），看男人们在藏豆局上把钞票输掉，又转到加拉泰亚幻术秀后头玩四牌蒙特（four-card monte），想把本钱捞回来。可自始至终，桑迪对他爹只字不提那天下午他在吟游戏棚里看见哈丽雅特跳舞的事。
 
 桑迪跟三个女人一起过了这么久，哪能不学会对她们各自的私事守口如瓶。安吉每礼拜在科恩廉价赊账商店替他爹的那件蓝绸衬衫付两块钱，桑迪亲眼见她付账，可不用人吩咐他就明白，这件事永远不能跟黑格外婆提起。外婆有时把哈丽雅特的胭脂扔到后巷里去，桑迪眼睛看见了，嘴上可没看见。因为他爱她们三个——哈丽雅特、安吉和黑格——他从不拿这个的私事到那个跟前去搬嘴。今天他瞧见哈丽雅特小姨在游乐场上跳舞——一个穿红衣裳的黑人弹着钢琴，一个穿格子背心的大胖白人瞧着——这件事，谁也别想从他嘴里知道。
 
@@ -2615,13 +2601,13 @@ The large white man in the checkered vest was making the ballyhoo in front of th
 “Here we have, ladies and gents, Madam Caledonia Watson, the Dixie songbird; Dancing Jenkins, the dark strutter from Jacksonville; little Lizzie Roach, champeen coon-shouter of Georgia; and last, but not least, Sambo and Rastus, the world’s funniest comedians. Last performance this evening! … Strike her up, perfesser! … Come along, now, folks!”
 
 ===Chinese===
-「咱们还剩五毛钱，正好看吟游戏，」吉姆博伊说。「走，去喽。」他拽着儿子，从挤满长长场道的人堆里，打摊子中间穿过去。
+“咱们还剩五毛钱，正好看吟游戏，”吉姆博伊说。“走，去喽。”他拽着儿子，从挤满长长场道的人堆里，打摊子中间穿过去。
 
 游乐场的华灯这会儿全亮了，样样都开足了火力。旋转木马伴着汽笛风琴刺耳的鸣叫打转；乐队吹得震天响；画着蟒蛇、舞女、骷髅、吞火人的大布画在晚风里鼓荡；彩旗猎猎，吆喝的扯着嗓子喊，杂技演员在帐篷前拧旋子；一座大桨轮咔哒咔哒地转出号数。人们推推搡搡，女人们扯着嗓子喊自家孩子别走丢。空气里闻得出被踩烂的青草、花生、热狗、牲口和人身上的味儿。
 
 那个穿格子背心的大块头白人正站在吟游戏棚前拉客吆喝，那副开阔的大肚皮冲着被乐队引来的人群。一只手指着台上站着的一伙花里胡哨、面相风尘的黑人艺人。
 
-「各位女士先生，瞧这儿：卡莱多尼亚·沃森夫人，迪克西歌雀；跳舞的詹金斯，杰克逊维尔来的黑皮肤阔步王；小莉齐·罗奇，佐治亚州冠军库恩喊唱手（coon-shouter，库恩为当时白人对黑人的蔑称）；最后——也绝非最不要紧的——桑波和拉斯图斯，天底下最逗乐的一对滑稽大家。今晚最后一场！……奏起来，教授！……各位，来呀来呀！」
+“各位女士先生，瞧这儿：卡莱多尼亚·沃森夫人，迪克西歌雀；跳舞的詹金斯，杰克逊维尔来的黑皮肤阔步王；小莉齐·罗奇，佐治亚州冠军库恩喊唱手（coon-shouter，库恩为当时白人对黑人的蔑称）；最后——也绝非最不要紧的——桑波和拉斯图斯，天底下最逗乐的一对滑稽大家。今晚最后一场！……奏起来，教授！……各位，来呀来呀！”
 
 ===Original===
 The band burst into sound, Madam Watson and Lizzie Roach opened their brass-lined throats, the men dropped into a momentary clog-dance, and then the whole crowd of performers disappeared into the tent. The ticket-purchasing townspeople followed through the public opening beneath a gaudily painted sign picturing a Mississippi steamboat in the moonlight, and two black bucks shooting gigantic dice on a street-corner.
@@ -2635,7 +2621,7 @@ Jimboy and Sandy followed the band inside and took seats, and soon the frayed cu
 
 吉姆博伊和桑迪跟着乐队进了场，坐下没多久，那道磨得起毛的幕布就升了起来，台上是南方庄园的布景：三个抹黑了脸的男人和两个扎花头巾的女人，正满怀眷恋地唱着迪克西。接着桑波和拉斯图斯举着长长的木头剃刀出来，吵嘴，掷骰子；忽然灯一灭，一个鬼魂现身，吓得两人夺路而逃，把钱全撂在了台上。（观众觉得这滑稽透顶——而且活脱脱就是黑鬼做派。）随后一个女人唱了支拉格泰姆的歌，跳了鹰摇摆。再后来，一个手里抱着班卓琴的男人开始弹奏——在那之前，整台戏都死气沉沉。
 
-「听听他，」吉姆博伊捅了捅桑迪。「这家伙有两下子！」
+“听听他，”吉姆博伊捅了捅桑迪。“这家伙有两下子！”
 
 ===Original===
 The piece he was picking was full of intricate runs and trills long drawn out, then suddenly slipping into tantalizing rhythms. It ended with a vibrant whang!—and the audience yelled for more. As an encore he played a blues and sang innumerable verses, always ending:
@@ -2656,16 +2642,14 @@ Then the stage lights went on, the band blared, and all the black actors came tr
 他挑的这支曲子满是繁复的走句和拖得长长的颤音，忽而又滑进撩人的节奏里去。末了嗡的一声脆响！——观众吼着叫他再来一个。他便加演了一支布鲁斯，唱了数不清的段儿，每段收尾总是：
 
 > 可俺怎么也满足不了，
-> 
-> 只因俺心爱的人儿
-> 
-> 都已躺倒死掉。
+
+只因俺心爱的人儿
+
+都已躺倒死掉。
 
 在桑迪听来，这简直是天底下最伤心的音乐——可他四周的白人们哈哈大笑。
 
 跟着舞台灯大亮，乐队轰鸣，全体黑人演员一拥而回，在棉田布景前拍着手掌，挨个儿没命地跳，把灵巧的胳膊腿儿用力拧成种种叫人瞠目的姿势；末了一景，是最胖的黑大妈和最老的黑大叔搭伴儿，浑身爵士地一起摇摆。
-
----
 
 ===Original===
 The booths were all putting out their lights as the people poured through the gate towards town. Sandy hobbled down the road beside his father, his sore heel, which had been forgotten all evening, paining him terribly until Jimboy picked him up and carried him on his shoulder. Automobiles and buggies whirled past them in clouds of gritty dust, and young boys calling vulgar words hurried after tittering girls. When Sandy and his father reached home, Aunt Hager and Annjee had not yet returned from the revival. Jimboy said he thought maybe they had stopped at Mrs. Lane’s to sit up all night with the sick woman, so Sandy spread his pallet on the floor at the foot of his grandmother’s bed and went to sleep. He did not hear his Aunt Harriett when she came home, but late in the night he woke up with his heel throbbing painfully, his throat dry, and his skin burning, and when he tried to bend his leg, it hurt him so that he began to cry.
@@ -2683,13 +2667,13 @@ The next morning when Hager came from the sickbed of her friend, she sent to the
 ===Chinese===
 摊子纷纷熄了灯，人们也从大门口涌着往城里去了。桑迪一瘸一拐地跟在他爹身边走在路上，那只疼脚跟——一晚上全忘了疼——这时疼得钻心，吉姆博伊索性把他抱起来驮在肩上。汽车和马车卷着一团团扬人的尘土，从他们身边嗖嗖驶过；满嘴脏话的小伙子们，追赶着咯咯傻笑的姑娘们。爷儿俩到家时，黑格外婆和安吉还没从布道会回来。吉姆博伊说，他琢磨着她们多半在莱恩太太家歇下了，要守着那病女人坐一整夜呢。桑迪便在外婆床脚的地板上铺开地铺，睡下了。哈丽雅特小姨几时回家的，他没听见；可后半夜他醒了，脚后跟一跳一跳地疼，喉咙发干，皮肤烧得慌，想弯一弯腿，疼得他哭了起来。
 
-哈丽雅特被他的呻吟闹醒了，睡意惺忪地喊了声：「怎么啦，宝贝？」
+哈丽雅特被他的呻吟闹醒了，睡意惺忪地喊了声：“怎么啦，宝贝？”
 
-「我的脚，」桑迪哭腔哭调地说。
+“我的脚，”桑迪哭腔哭调地说。
 
 于是小姨下了床，点上灯，扶着他到厨房去。她在那儿烧热了一壶水，给他洗了脚后跟，往钉子眼上抹了凡士林，又拿一条干净的白布给他包好。
 
-「这会儿该好受点儿了，」她把他领回地铺时说。不多时，两人便又都睡着了。
+“这会儿该好受点儿了，”她把他领回地铺时说。不多时，两人便又都睡着了。
 
 第二天早晨，黑格从她那位朋友的病榻边回来，打发人上肉铺买了块腌肉皮，从上头削下一片肥肉，绑在桑迪的脚后跟上，权当治病的方子。
 
@@ -2705,15 +2689,15 @@ The next day, Saturday, the last day of the carnival, Jimboy carried the Reinhar
 And Sandy answered: “Course not, Aunt Harrie.”
 
 ===Chinese===
-「俺可不想你在这儿染上血毒，」她说。「也不许你踩着那脚跟到处乱跑着玩。坐到门廊上去念你的课本，下个月可就要开学喽。」说完，她便动手烫起赖因哈特太太家的衣裳来。
+“俺可不想你在这儿染上血毒，”她说。“也不许你踩着那脚跟到处乱跑着玩。坐到门廊上去念你的课本，下个月可就要开学喽。”说完，她便动手烫起赖因哈特太太家的衣裳来。
 
 第二天是星期六，游乐场的最后一天。因为桑迪瘸了，吉米·莱恩的娘又病倒在床，吉姆博伊便替黑格把赖因哈特家的衣裳送了回去。可衣裳送完，吉姆博伊却没有回来吃晚饭。傍晚早些时候，安吉和黑格要动身去布道会，便问哈丽雅特肯不肯留在家里陪小家伙，因为桑迪的脚后跟在锈钉子扎进去的地方已经肿得发紫，简直寸步难行了。
 
-「这一礼拜你夜夜都在外头，」黑格对姑娘说。「传主道的那些圣帐篷，你连边儿都没沾过；这么着，在家守一夜，陪陪这可怜的病娃儿，你也该乐意了。」
+“这一礼拜你夜夜都在外头，”黑格对姑娘说。“传主道的那些圣帐篷，你连边儿都没沾过；这么着，在家守一夜，陪陪这可怜的病娃儿，你也该乐意了。”
 
-「是，妈，」哈丽雅特含含糊糊地应了一声，听不出个准主意。可她妈和安吉走了没多大工夫，她就问她外甥：「你自己在家待着，不害怕吧？」
+“是，妈，”哈丽雅特含含糊糊地应了一声，听不出个准主意。可她妈和安吉走了没多大工夫，她就问她外甥：“你自己在家待着，不害怕吧？”
 
-桑迪答道：「才不怕呢，哈丽雅特小姨。」
+桑迪答道：“才不怕呢，哈丽雅特小姨。”
 
 ===Original===
 She gave him a hot bath and put a new piece of fat meat on his festering heel. Then she told him to climb into Annjee’s bed and go to sleep, but instead he lay for a long time looking out the window that was beside the bed. He thought about the carnival—the Ferris wheel sweeping up into the air, and the minstrel show. Then he remembered Benbow’s dance a few weeks ago and how his Aunt Harriett had stood sullenly the next morning while Hager whipped her—and hadn’t cried at all, until the welts came under her silk stockings. … Then he wondered what Jimmy Lane would do if his sick mother died from the T.B. and he were left with nobody to take care of him, because Jimmy’s stepfather was no good. … Eu‑uuu! His heel hurt! … When school began again, he would be in the fifth grade, but he wished he’d hurry up and get to high school, like Harriett was. … When he got to be a man, he was going to be a railroad engineer. … Gee, he wasn’t sleepy—and his heel throbbed painfully.
@@ -2739,13 +2723,13 @@ Finally she rose and closed the bureau-drawers, tidied up the confusion she had 
 ===Chinese===
 末了她站起来，关上五斗柜的抽屉，把弄乱的屋子收拾利落，又把扔在地上的不要的物件归拢到一处。随后桑迪听见她出到后院，朝垃圾堆那边去了。回来的时候，她戴上一顶绷得紧紧的小帽，进厨房洗了手，把水从后门泼出去。然后她踮着脚尖走进桑迪躺着的屋子，在他头上轻轻亲了一下。桑迪知道她当他睡着了，可他还是不由自主，猛地张开胳膊紧紧搂住了她的脖子。他忍不住。
 
-「你要上哪儿去，哈丽雅特小姨？」他坐起身，紧紧攥着她，说。
+“你要上哪儿去，哈丽雅特小姨？”他坐起身，紧紧攥着她，说。
 
-「宝贝，你不会去告我的状吧，啊？」哈丽雅特问。
+“宝贝，你不会去告我的状吧，啊？”哈丽雅特问。
 
-「不会，」他答道。她也知道他不会。「可你要上哪儿去呀，哈丽雅特小姨？」
+“不会，”他答道。她也知道他不会。“可你要上哪儿去呀，哈丽雅特小姨？”
 
-「外婆回来之前，你自个儿在这儿待着，不害怕吧？」
+“外婆回来之前，你自个儿在这儿待着，不害怕吧？”
 
 ===Original===
 “No,” burying his face on her breast. “I won’t be afraid.”
@@ -2759,13 +2743,13 @@ Finally she rose and closed the bureau-drawers, tidied up the confusion she had 
 For a moment they sat close together on the bed. Then she kissed him, went into the other room and picked up her suitcases—and the door closed.
 
 ===Chinese===
-「不怕，」他把脸埋在她胸口。「我不害怕。」
+“不怕，”他把脸埋在她胸口。“我不害怕。”
 
-「你也不会忘了哈丽雅特小姨吧？」
+“你也不会忘了哈丽雅特小姨吧？”
 
-「才不会呢。」
+“才不会呢。”
 
-「我要跟游乐场一块儿走了，」她对他说。
+“我要跟游乐场一块儿走了，”她对他说。
 
 两人在床上紧紧偎着坐了一会儿。然后她吻了吻他，走进隔壁屋子，提起那两只提箱——门关上了。
 
@@ -2783,7 +2767,7 @@ They went to bed early these days, and after that eventful week of carnival and 
 
 哈丽雅特没有回来，桑迪便不再睡地板上的地铺，改跟黑格外婆睡大床了。往后的傍晚也不那么快活了——小姨跟着游乐场走了，吉姆博伊大半工夫泡在台球房里，要不就在车站月台上闲晃，看火车一趟趟过境——后院里再没有人奏乐了。
 
-这些天他们早早便上了床。经过了游乐场和布道会齐闹的那多事的一星期——加上肿痛的脚后跟、失踪的哈丽雅特小姨——桑迪小小的身子在睡梦里肌肉常常抽动、痉挛，他会猛然惊醒，梦见自己听见凄凉的、拉格泰姆味道的音乐在响：福音帐篷里一个女人为耶稣呼喊，一个穿红丝袜的姑娘哭叫着，柳条正抽在她腿上。有时他会睁着眼在黑暗里躺上许久，黑格外婆在身边打着鼾。有时在隔壁安吉和吉姆博伊的屋里，他能听见床簧缓慢而带节奏的吱呀声和母亲低低的呻吟——他早已晓得，那是大人肉身相爱时的拥抱。有时透过窗户，他能看见月光闪耀在园子里高高的、顶着穗子的玉米秆上。兴许他翻来覆去，直到把黑格外婆闹醒，她便睡意蒙眬地说：「娃儿，你这是咋的啦？再不安生，俺就把你搁回地板上去睡！」于是他重新睡着，不知不觉间，太阳已经把暖融融的光泼满一屋，咖啡在厨房炉子上滚着，安吉已经上工去了。
+这些天他们早早便上了床。经过了游乐场和布道会齐闹的那多事的一星期——加上肿痛的脚后跟、失踪的哈丽雅特小姨——桑迪小小的身子在睡梦里肌肉常常抽动、痉挛，他会猛然惊醒，梦见自己听见凄凉的、拉格泰姆味道的音乐在响：福音帐篷里一个女人为耶稣呼喊，一个穿红丝袜的姑娘哭叫着，柳条正抽在她腿上。有时他会睁着眼在黑暗里躺上许久，黑格外婆在身边打着鼾。有时在隔壁安吉和吉姆博伊的屋里，他能听见床簧缓慢而带节奏的吱呀声和母亲低低的呻吟——他早已晓得，那是大人肉身相爱时的拥抱。有时透过窗户，他能看见月光闪耀在园子里高高的、顶着穗子的玉米秆上。兴许他翻来覆去，直到把黑格外婆闹醒，她便睡意蒙眬地说：“娃儿，你这是咋的啦？再不安生，俺就把你搁回地板上去睡！”于是他重新睡着，不知不觉间，太阳已经把暖融融的光泼满一屋，咖啡在厨房炉子上滚着，安吉已经上工去了。
 
 ===Original===
 Summer days were long and drowsy for grownups, but for Sandy they were full of interest. In the mornings he helped Aunt Hager by feeding the chickens, bringing in the water for her washtubs, and filling the buckets from which they drank. He chopped wood, too, and piled it behind the kitchen-stove; then he would take the broom and sweep dust-clean the space around the pump and under the apple-tree where he played. Perhaps by that time Willie-Mae would come over or Buster would be there to shoot marbles. Or maybe his grandmother would send him to the store to get a pound of sugar or ten cents’ worth of meal for dinner, and on the way there was certain to be an adventure. Yesterday he had seen two bad little boys from the Bottoms, collecting scrap-iron and junk in the alleys, get angry at each other and pretend to start a fight.
@@ -2799,13 +2783,13 @@ The tall kid said finally: “Aw, go on, you little clay-colored nigger, you loo
 ===Chinese===
 夏天的白昼对大人们漫长而困倦，对桑迪却桩桩件件都有趣。早晨他帮黑格外婆喂鸡，替她的洗衣盆提水，把一家人喝水的桶灌满。他还劈柴，劈好堆在灶后；然后拿起扫帚，把水泵四周和苹果树底下他玩耍的那块地扫得干干净净。到那会儿，薇莉-梅多半会过来，或者巴斯特已经在等着打弹子了。也可能外婆打发他上铺子，去买一磅糖，或是买一毛钱的玉米面回来做饭，一路上准保有桩奇遇。昨天他就看见洼地区来的两个坏小子在巷子里捡废铁收破烂，两人彼此动了气，装模作样要打架。
 
-大的对小的说：「俺可是个麻利黑人，你晓得俺准不会跑！你就去捡那块属于俺的铁试试。来呀，你就试试！」
+大的对小的说：“俺可是个麻利黑人，你晓得俺准不会跑！你就去捡那块属于俺的铁试试。来呀，你就试试！”
 
-矮个子回嘴道：「俺正是配你的那根火柴，瘦长条儿！你来划划看，不把你烧成灰才怪！」接着两人就斗起嘴来，玩起骂娘的把戏（the dozens）；桑迪站在旁边，学了好几个骂别人娘时用的新词儿，粗俗得了不得。
+矮个子回嘴道：“俺正是配你的那根火柴，瘦长条儿！你来划划看，不把你烧成灰才怪！”接着两人就斗起嘴来，玩起骂娘的把戏（the dozens）；桑迪站在旁边，学了好几个骂别人娘时用的新词儿，粗俗得了不得。
 
-高个子末了说：「去你的吧，你这个小泥巴色黑人，反正俺看你黄得活像芥末酱！」他捡起那块起了争执的废铁，继续寻他的破烂，一路扒看巷子里的垃圾堆和垃圾桶；矮的那个背起麻袋，独自往相反的方向去了。
+高个子末了说：“去你的吧，你这个小泥巴色黑人，反正俺看你黄得活像芥末酱！”他捡起那块起了争执的废铁，继续寻他的破烂，一路扒看巷子里的垃圾堆和垃圾桶；矮的那个背起麻袋，独自往相反的方向去了。
 
-「留神点儿，娘娘腔，别把你的碗碟打了，」先前的同伴冲着他远去的背影喊道。桑迪把这句话用心记下，预备哪天拿去试试吉米·莱恩——前提是吉米的娘能好起来，因为莱恩太太如今已是痨病晚期。可她要是真好了，桑迪就要告诉她儿子：当心点儿，别把碗碟打了——整天穿他娘的鞋，跟个丫头片子似的。
+“留神点儿，娘娘腔，别把你的碗碟打了，”先前的同伴冲着他远去的背影喊道。桑迪把这句话用心记下，预备哪天拿去试试吉米·莱恩——前提是吉米的娘能好起来，因为莱恩太太如今已是痨病晚期。可她要是真好了，桑迪就要告诉她儿子：当心点儿，别把碗碟打了——整天穿他娘的鞋，跟个丫头片子似的。
 
 ===Original===
 By that time he had forgotten what Hager sent him to the store to buy, and instead of getting meal he bought washing-powder. When he came home, after nearly an hour’s absence, his grandmother threatened to cut an elm switch, but she satisfied herself instead by scolding him for staying so long, and then sending him back to exchange the washing-powder for meal﻿—and she waiting all that time to make corn dumplings to put in the greens!
@@ -2819,11 +2803,11 @@ Sometimes in the late afternoon the children would go next door to Madam de Cart
 ===Chinese===
 等他到了铺子，早把黑格打发他来买什么忘了个精光，玉米面没买，买回来一包洗衣粉。他人不见了将近一个钟头才到家，外婆扬言要砍根榆树条，可骂了他一顿耽搁这么久也就算了，又打发他回去把洗衣粉换成玉米面——而她一直眼巴巴等着拿它捏玉米面团子下青菜呢！
 
-下午桑迪在自家后院玩，或者到隔壁约翰逊家玩，可黑格从来不许他出这个街区。街对面的白人孩子张口动不动就爱喊「黑鬼」，所以不许他上那边玩。平常陪他玩的是巴斯特和薇莉-梅——前者看上去活脱一个白人孩子，后者黑得不能再黑。三个孩子在高高的玉米地里捉迷藏，或是在大院子里互相追逐，再不就在苹果树底下过家家。
+下午桑迪在自家后院玩，或者到隔壁约翰逊家玩，可黑格从来不许他出这个街区。街对面的白人孩子张口动不动就爱喊“黑鬼”，所以不许他上那边玩。平常陪他玩的是巴斯特和薇莉-梅——前者看上去活脱一个白人孩子，后者黑得不能再黑。三个孩子在高高的玉米地里捉迷藏，或是在大院子里互相追逐，再不就在苹果树底下过家家。
 
 有一回他们在垃圾堆里翻找能捡的东西，桑迪翻出一张当票，拿到厨房交给黑格。那是哈丽雅特小姨出逃的那个星期六当掉的一块手表的当票。
 
-有时傍晚时分，孩子们会上隔壁德·卡特夫人家去，她会给他们姜汁饼干，念《圣经故事读本》（Bible Story Reader）给他们听。德·卡特夫人穿着绸上衣，戴上夹鼻眼镜，一副煞是气派、煞是要紧的样子，说：「好了，孩子们，都落座，保持肃静，听我给你们诸位念这段参孙那头叛卖头发的劝善史。巴斯特，你说说，参孙是谁呀？薇莉-梅，你可听说过大利拉？」
+有时傍晚时分，孩子们会上隔壁德·卡特夫人家去，她会给他们姜汁饼干，念《圣经故事读本》（Bible Story Reader）给他们听。德·卡特夫人穿着绸上衣，戴上夹鼻眼镜，一副煞是气派、煞是要紧的样子，说：“好了，孩子们，都落座，保持肃静，听我给你们诸位念这段参孙那头叛卖头发的劝善史。巴斯特，你说说，参孙是谁呀？薇莉-梅，你可听说过大利拉？”
 
 ===Original===
 Sometimes, if Jimboy was home, he would take down his old guitar and start the children to dancing in the sunlight﻿—but then Hager would always call Sandy to pump water or go to the store as soon as she heard the music.
@@ -2839,13 +2823,13 @@ Sandy didn’t think much of Sunday School, and frequently instead of putting hi
 ===Chinese===
 有时吉姆博伊若是在家，会取下那把旧吉他，逗得孩子们在太阳地里跳起舞来——可黑格一听见琴声，准会把桑迪叫去压水，要不就打发他上铺子。
 
-「在外头蹦跶得跟没人管教过似的！」她会说。「俺跟吉姆博伊说过，别在这儿弹那老掉牙的拉格泰姆！毁掉哈丽雅特的就是它！」
+“在外头蹦跶得跟没人管教过似的！”她会说。“俺跟吉姆博伊说过，别在这儿弹那老掉牙的拉格泰姆！毁掉哈丽雅特的就是它！”
 
 到了星期天，桑迪就上示罗浸信会（Shiloh Baptist Church）的主日学校去，在那里领到一张印着经文的彩色画片。冗长乏味的课由弗洛拉·加登姊妹（Sister Flora Garden）来上，她上过俄亥俄州的威尔伯福斯学院（Wilberforce College）。桑迪那个班上有十个男孩子，从九岁到十四岁不等，一个个皮得没边，因为这位在蟑螂色的脸上架着厚镜片眼镜的弗洛拉·加登小姐，压根儿不懂小男孩是怎么回事。
 
-「灯灭了的时候，摩西在哪儿？」格里蒂·史密斯（Gritty Smith）每个星期天都这么问她，而她连答案都不知道。
+“灯灭了的时候，摩西在哪儿？”格里蒂·史密斯（Gritty Smith）每个星期天都这么问她，而她连答案都不知道。
 
-桑迪不觉得主日学校有什么意思，常常不把那枚五分镍币投进奉献篮，而是拿去买糖，跟巴斯特分着吃——直到一个热得要命的星期天，事情叫黑格发觉了。他把一块黏糊糊的糖搁在衬衫口袋里，糖化了，粘住了，把他干净衣裳的前襟糊污了一大片。他回到家，巴斯特跟在后头，黑格头一句话就是：「你口袋里黏黏糊糊粘的这都是啥？」巴斯特咯咯笑起来，说桑迪买了糖。
+桑迪不觉得主日学校有什么意思，常常不把那枚五分镍币投进奉献篮，而是拿去买糖，跟巴斯特分着吃——直到一个热得要命的星期天，事情叫黑格发觉了。他把一块黏糊糊的糖搁在衬衫口袋里，糖化了，粘住了，把他干净衣裳的前襟糊污了一大片。他回到家，巴斯特跟在后头，黑格头一句话就是：“你口袋里黏黏糊糊粘的这都是啥？”巴斯特咯咯笑起来，说桑迪买了糖。
 
 ===Original===
 “Where’d you get the money, sir?” demanded Aunt Hager searchingly of her grandson.
@@ -2861,15 +2845,15 @@ Sandy didn’t think much of Sunday School, and frequently instead of putting hi
 The little boy, guilt written all over his face, came in from the front porch, where he had been sitting with his father after Buster went home.
 
 ===Chinese===
-「钱是打哪儿弄来的，小子？」黑格外婆紧盯追问孙子。
+“钱是打哪儿弄来的，小子？”黑格外婆紧盯追问外孙。
 
-「我——我们——呃——卡特夫人给了我一枚五分镍币，」桑迪结结巴巴地答，随口抓了个最先想到的名字。这本可以蒙混过去，偏偏过了没多大工夫，德·卡特夫人本人做完礼拜回家，顺脚进了他们家门。
+“我——我们——呃——卡特夫人给了我一枚五分镍币，”桑迪结结巴巴地答，随口抓了个最先想到的名字。这本可以蒙混过去，偏偏过了没多大工夫，德·卡特夫人本人做完礼拜回家，顺脚进了他们家门。
 
-「今儿早上你给过桑迪五分镍币买糖没？」她一进客厅，黑格就问。
+“今儿早上你给过桑迪五分镍币买糖没？”她一进客厅，黑格就问。
 
-「哎呀，没有，威廉斯姊妹，我没给。今儿早上做礼拜，我身上压根儿一个子儿也没带。」
+“哎呀，没有，威廉斯姊妹，我没给。今儿早上做礼拜，我身上压根儿一个子儿也没带。”
 
-「嗯哼！俺就晓得！」黑格说。「桑迪，你过来！」
+“嗯哼！俺就晓得！”黑格说。“桑迪，你过来！”
 
 小男孩满脸上都写着心虚，从前面门廊进了屋——巴斯特回家之后，他一直跟父亲坐在那儿。
 
@@ -2885,15 +2869,15 @@ The little boy, guilt written all over his face, came in from the front porch, w
 “How you gwine get so much candy fo’ a penny that you has some left to gum up in yo’ pocket? Tell me that, how you gonna do it?”
 
 ===Chinese===
-「你跟俺说，那枚五分镍币今儿早上打哪儿来的？」他还没来得及答话，她脱口就骂：「俺要抽你！」
+“你跟俺说，那枚五分镍币今儿早上打哪儿来的？”他还没来得及答话，她脱口就骂：“俺要抽你！”
 
-「耶和华保佑！如今的孩子可真是坏得没治喽，」德·卡特夫人摇着头说，起身回隔壁自家去。「他们确实很坏，」她又补了一句，自觉地把英文纠正得规整了。
+“耶和华保佑！如今的孩子可真是坏得没治喽，”德·卡特夫人摇着头说，起身回隔壁自家去。“他们确实很坏，”她又补了一句，自觉地把英文纠正得规整了。
 
-「俺要抽你，」黑格接着说，又气又惊，坐进她的长毛绒椅子里。「好哇，竟敢把你主日学校的钱昧下来不给主，倒拿去买糖吃。」
+“俺要抽你，”黑格接着说，又气又惊，坐进她的长毛绒椅子里。“好哇，竟敢把你主日学校的钱昧下来不给主，倒拿去买糖吃。”
 
-「我只花了一分钱，」桑迪扭动着身子撒谎。
+“我只花了一分钱，”桑迪扭动着身子撒谎。
 
-「一分钱你咋能买来那么多糖，还有富余粘到口袋里去？你倒说说，咋弄的？」
+“一分钱你咋能买来那么多糖，还有富余粘到口袋里去？你倒说说，咋弄的？”
 
 ===Original===
 Sandy, at a loss for an answer, was standing with lowered eyelids, when the screen-door opened and Jimboy came in. Sandy looked up at him for aid, but his father’s usually amiable face was stern this time.
@@ -2909,11 +2893,11 @@ Sandy nodded his head. He couldn’t lie to his father, and had he spoken now, t
 ===Chinese===
 桑迪答不上来，垂着眼皮站着，纱门一响，吉姆博伊进来了。桑迪仰起脸向他求援，可父亲平日和和气气的那张脸，这回板得紧紧的。
 
-「过来！」他说。高大的男人在小家伙头顶上高高矗立，小家伙无助地仰望着他。
+“过来！”他说。高大的男人在小家伙头顶上高高矗立，小家伙无助地仰望着他。
 
-「俺来抽他！」黑格插嘴道。
+“俺来抽他！”黑格插嘴道。
 
-「是真的吗——你把主日学校的那枚五分镍币拿去买糖了？」吉姆博伊沉下脸问。
+“是真的吗——你把主日学校的那枚五分镍币拿去买糖了？”吉姆博伊沉下脸问。
 
 桑迪点了点头。他没法对父亲撒谎，这会儿要是开口，哭腔就该涌上来了。
 
@@ -2929,15 +2913,15 @@ The boy nodded silently, with the tears trickling down his chin.
 “And don’t I go with you to the store and buy you ice-cream and soda-pop any time you ask me?”
 
 ===Chinese===
-「那你就是对你外婆撒了谎——我为你害臊，」父亲说。
+“那你就是对你外婆撒了谎——我为你害臊，”父亲说。
 
 桑迪想把头扭开，躲开吉姆博伊眼睛里那道慢悠悠的盯视，可躲不开。要是黑格外婆肯抽他一顿倒还好些，那样父亲兴许就不再说了。可直挺挺站着听吉姆博伊这样数落他，实在难受——他就那么站着，硬憋着不哭出声。
 
-「拿了钱，花在不该花的地方，这就跟偷一样，」吉姆博伊继续板着脸对儿子说。「你今天干的就是这号事，回到家还要撒谎瞒人。天底下没有比撒谎的家伙更丑的了，这你知道！……我没什么了不起，兴许是。我不是说我了不起。活儿我不爱多干，可我干的都是干净的活儿。白人靠撒谎偷窃发起财来——有些老黑也靠这条路发财——可要是钱来路不干净，得拖着一串谎话跟在屁股后头，见人连正眼都不敢瞧，那我要这种钱干什么。那叫你觉得自个儿脏！没一点好处！……你要吃糖，我哪回没给过你五分镍币？」
+“拿了钱，花在不该花的地方，这就跟偷一样，”吉姆博伊继续板着脸对儿子说。“你今天干的就是这号事，回到家还要撒谎瞒人。天底下没有比撒谎的家伙更丑的了，这你知道！……我没什么了不起，兴许是。我不是说我了不起。活儿我不爱多干，可我干的都是干净的活儿。白人靠撒谎偷窃发起财来——有些老黑也靠这条路发财——可要是钱来路不干净，得拖着一串谎话跟在屁股后头，见人连正眼都不敢瞧，那我要这种钱干什么。那叫你觉得自个儿脏！没一点好处！……你要吃糖，我哪回没给过你五分镍币？”
 
 男孩默默点头，眼泪顺着下巴往下淌。
 
-「还有，你哪回开口，我不是陪你上铺子，给你买冰淇淋、买汽水？」
+“还有，你哪回开口，我不是陪你上铺子，给你买冰淇淋、买汽水？”
 
 ===Original===
 The child nodded again.
@@ -2949,9 +2933,9 @@ Jimboy turned his back and went out on the porch, slamming the screen-door behin
 ===Chinese===
 孩子又点了点头。
 
-「结果你倒好，把你外婆辛辛苦苦干了一星期才挣下的那枚主日学校五分镍币拿去，花在糖上，回了家还要撒谎。你干的好事！撒了谎还瞒着！」
+“结果你倒好，把你外婆辛辛苦苦干了一星期才挣下的那枚主日学校五分镍币拿去，花在糖上，回了家还要撒谎。你干的好事！撒了谎还瞒着！”
 
-吉姆博伊转过身，出门廊去了，纱门在他身后砰地一响。黑格外婆没有抽孙子，自回厨房去了，把他一个人丢在客厅里，灰头土脸地站着。桑迪这才哭起来，一只手塞在嘴里，好叫没人听见。傍晚安吉下工回家，见他横躺在她床上，脑袋埋在枕头底下，还在一抽一抽地哭——因为吉姆博伊说他是个撒谎的孩子。
+吉姆博伊转过身，出门廊去了，纱门在他身后砰地一响。黑格外婆没有抽外孙，自回厨房去了，把他一个人丢在客厅里，灰头土脸地站着。桑迪这才哭起来，一只手塞在嘴里，好叫没人听见。傍晚安吉下工回家，见他横躺在她床上，脑袋埋在枕头底下，还在一抽一抽地哭——因为吉姆博伊说他是个撒谎的孩子。
 
 ## XI School / 十一 学校
 
@@ -3042,8 +3026,6 @@ Still they managed to spend a half-day twanging at the old instrument, with Sand
 “行，你瞧这儿！……你把大拇指这么放。……”吉姆博伊开始讲解。“可是，乖乖，你的手指头还不够长呐！”
 
 话虽这么说，爷儿俩还是在这把旧琴上叮叮咚咚弹了半天，桑迪憋着劲儿要学会一支简单的曲子。
-
----
 
 ===Original===
 The sunny August mornings had become September mornings, and most of Aunt Hager’s “white folks” had returned from their vacations; her kitchen was once more a daily laundry. Great boilers of clothes steamed on the stove and, beside the clothes, pans of apple juice boiled to jelly, and the peelings of peaches simmered to jam.
@@ -3195,11 +3177,11 @@ But in spite of daily disappointments from the postal service Annjee continued t
 “You’s a fool,” said her mother, whose tongue was often much sharper than the meaning behind it. “Mooning after a worthless nigger like Jimboy. I tole you years ago he was no good, when he first come, lookin’ like he ought to be wearin’ short pants, an’ out here courtin’ you. Ain’t none o’ them bellhoppin’, racehoss-followin’ kind o’ darkies worth havin’, an’ that’s all Jimboy was when you married him an’ he ain’t much mo’n that now. An’ you older’n he is, too!”
 
 ===Chinese===
-九月过去了，园子里的玉米秆也砍倒了。树上再没留下一个苹果，寒凉的雨一场接一场，把枫树、榆树上正往下落的叶子打落在地。阴冷湿漉漉的十月也过去了，没有一丝小阳春的气息，也不见金黄的林色。而离家出走的吉姆博伊，至今音信全无。安吉照例愁得要命，天天盼着这个她深爱的、四处漂泊的丈夫能来一封信。每晚上她从赖斯太太家赶回来，先到客厅桌上找信，回回都扑空。哈丽雅特自打跟游乐场走了，也没来过一封信，黑格呢，从来绝口不提小女儿的名字。黑格也不提吉姆博伊，除非安吉憋到再也憋不住，问她：「你敢肯定今儿邮差没给我留信？」黑格外婆便不耐烦地回她：「他留了信，你当俺会把它吃了？你晓得那个不中用、招人心烦的混账根本没写信！」
+九月过去了，园子里的玉米秆也砍倒了。树上再没留下一个苹果，寒凉的雨一场接一场，把枫树、榆树上正往下落的叶子打落在地。阴冷湿漉漉的十月也过去了，没有一丝小阳春的气息，也不见金黄的林色。而离家出走的吉姆博伊，至今音信全无。安吉照例愁得要命，天天盼着这个她深爱的、四处漂泊的丈夫能来一封信。每晚上她从赖斯太太家赶回来，先到客厅桌上找信，回回都扑空。哈丽雅特自打跟游乐场走了，也没来过一封信，黑格呢，从来绝口不提小女儿的名字。黑格也不提吉姆博伊，除非安吉憋到再也憋不住，问她：“你敢肯定今儿邮差没给我留信？”黑格外婆便不耐烦地回她：“他留了信，你当俺会把它吃了？你晓得那个不中用、招人心烦的混账根本没写信！”
 
 可是尽管邮局天天让她失望，安吉还是一吃过饭，能多早就多早地从赖斯太太家热烘烘的厨房里脱身，顶着十月里的冷雨一路跋涉，急巴巴地去摸门外的信箱，再抱着万一的指望，巴望前面小屋的桌上能有封信——那张桌子却永远是空的。她在湿漉漉的街上跑来跑去，害了一场重感冒：出门忘了扣斗篷，回到家又穿着湿鞋坐下，眼里含着一句话也说不出的失望，又累又烦，连衣服都懒得脱。
 
-「你呀，就是个傻子，」她妈说——她这张嘴，常常比心里头的意思狠得多。「成天痴痴地惦着吉姆博伊这么个没出息的黑人。老早以前俺就跟你说过，他不是个东西——刚来那会儿，看着像个还该穿短裤的毛孩子，就上这儿来跟你谈情说爱。那种当茶房、追赛马一路货的黑男人，就没一个值得要的，你嫁他的时候他就是这么号人，如今也没强到哪儿去。再说你还比他大呢！」
+“你呀，就是个傻子，”她妈说——她这张嘴，常常比心里头的意思狠得多。“成天痴痴地惦着吉姆博伊这么个没出息的黑人。老早以前俺就跟你说过，他不是个东西——刚来那会儿，看着像个还该穿短裤的毛孩子，就上这儿来跟你谈情说爱。那种当茶房、追赛马一路货的黑男人，就没一个值得要的，你嫁他的时候他就是这么号人，如今也没强到哪儿去。再说你还比他大呢！”
 
 ===Original===
 “But you know why I married, don’t you?”
@@ -3211,13 +3193,13 @@ But in spite of daily disappointments from the postal service Annjee continued t
 “Umn-huh! Try an’ live on love, daughter! Just try an’ live on love. … You’s made a mistake, that’s all, honey. … But I guess there ain’t no use talkin’ ’bout it now. Take off yo’ wet shoes ’fore you catch yo’ death o’ cold!”
 
 ===Chinese===
-「可你晓得我是为什么嫁的，不是吗？」
+“可你晓得我是为什么嫁的，不是吗？”
 
-「你，桑迪，上外头去给俺拣点柴，烧炉子使。……是，俺是晓得为什么——因为他是你眼看待要生下来的那个娃儿的爹呗。可俺就不明白，那时候同时向你求亲的，明明还有城里几个踏实肯干的斯坦顿小伙子，你怎么就不能偏偏是他们里头的一个。……可那时候啊，有没有娃儿是一回事，俺耳朵里就只听得见吉姆博伊、吉姆博伊、吉姆博伊！俺跟你说过，你顶好留在中学念书，受你的教育，可你不，你非得嫁这个吉姆博伊。如今你瞧见自己得着什么了吧，嗯？」
+“你，桑迪，上外头去给俺拣点柴，烧炉子使。……是，俺是晓得为什么——因为他是你眼看待要生下来的那个娃儿的爹呗。可俺就不明白，那时候同时向你求亲的，明明还有城里几个踏实肯干的斯坦顿小伙子，你怎么就不能偏偏是他们里头的一个。……可那时候啊，有没有娃儿是一回事，俺耳朵里就只听得见吉姆博伊、吉姆博伊、吉姆博伊！俺跟你说过，你顶好留在中学念书，受你的教育，可你不，你非得嫁这个吉姆博伊。如今你瞧见自己得着什么了吧，嗯？”
 
-「唉，他也没那么坏嘛，妈！我不在乎，我就是爱他！」
+“唉，他也没那么坏嘛，妈！我不在乎，我就是爱他！”
 
-「嗯哼！那你就靠爱情过活试试，闺女！就靠爱情过活试试。……你是走错了一步，就这么回事，宝贝。……不过俺看，如今再念叨这些也没用了。把你的湿鞋脱了，免得冻出一场要命的感冒！」
+“嗯哼！那你就靠爱情过活试试，闺女！就靠爱情过活试试。……你是走错了一步，就这么回事，宝贝。……不过俺看，如今再念叨这些也没用了。把你的湿鞋脱了，免得冻出一场要命的感冒！”
 
 ===Original===
 On Thanksgiving at Mrs. Rice’s, so Annjee reported, they had turkey with chestnut dressing; but at Aunt Hager’s she and Sandy had a nice juicy possum, a present from old man Logan, parboiled and baked sweet and brown with yams in the pan. Aunt Hager opened a jar of peach preserves. And she told Sandy to ask Jimmy Lane in to dinner because, since his mother died, he wasn’t faring so well and the people he was staying with didn’t care much about him. But since Jimmy had quit school, Sandy didn’t see him often; and the day before Thanksgiving he couldn’t find him at all, so they had no company to help them eat the possum.
@@ -3233,7 +3215,7 @@ Hager’s home now was like a steam laundry. The kitchen was always hung with li
 
 感恩节后那个星期，安吉病倒了，只得上了床。黑格外婆说她是害了流感，便开始给她服奎宁，往她背上贴热芥末膏，又让她喝洋葱糖浆，可好像都不大顶事，末了只好打发桑迪去请麦克迪勒斯医生（Dr. McDillors）。
 
-「身子骨整个亏空了，」医生说。「胸口积了重寒——得当心。卧在床上别起来！」可这叮嘱是多余的。安吉又累又虚，压根儿起不了身；只有邮差的哨子在别人家门口吹响的时候，她才肯试着抬一抬头，然后有气无力地问一句：「他上咱们这儿来了没有？」
+“身子骨整个亏空了，”医生说。“胸口积了重寒——得当心。卧在床上别起来！”可这叮嘱是多余的。安吉又累又虚，压根儿起不了身；只有邮差的哨子在别人家门口吹响的时候，她才肯试着抬一抬头，然后有气无力地问一句：“他上咱们这儿来了没有？”
 
 黑格的家如今活像一间蒸汽洗衣坊。厨房里总是扯起一道道晾衣绳，挂满晾晒的衣裳；傍晚和夜里，烫衣板便从桌上搭到椅背上，横在屋子当中。一入冬，老主顾们又都把衣裳送回黑格这儿来洗。安吉一病，星期六往家里带不回工钱，老太太便又多揽了一份洗活。一家子里她是唯一挣饭吃的，黑格成天把肥皂沫子甩得飞溅——可赶上这阴雨天气，衣裳多半只能在厨房里晾干；桑迪中午放学回家吃饭，就坐在滴滴答答往下滴水的白人衣裳底下吃，一边听着他妈在隔壁屋里咳嗽。
 
@@ -3251,9 +3233,9 @@ In the afternoons when Sandy came home from school he would usually find Sister 
 
 下午桑迪放学回家，多半会看见约翰逊姊妹在帮黑格烫衣裳，两人絮絮叨叨闲话个不停。
 
-「今年准是个难熬的冬天。报上说到处都是没了活儿干的人，再加上又是冻雨又是雨的，穷人的日子可有的受咧，俺跟你说！俺家汤姆呢，在博览会大楼（Fair Building）看锅炉，得了份好差事，所以他干着活的当口，俺也不大揽洗活——可这城里没活儿干的有色人种男人那么多，眼看圣诞节又要到了，真是糟心透了！你呢，威廉斯姊妹，闺女还病在床上！哪天你的衣裳要是嫌沉了，俺不嫌帮你分担些。只管打发这娃儿上俺家叫俺，或是隔着院子嚷一嗓子，只要你嚷得俺听得见！……这条裙子你打算怎么烫，领子翘起来还是塌下去？邓塞特太太（Mis' Dunset）喜欢哪一种？」
+“今年准是个难熬的冬天。报上说到处都是没了活儿干的人，再加上又是冻雨又是雨的，穷人的日子可有的受咧，俺跟你说！俺家汤姆呢，在博览会大楼（Fair Building）看锅炉，得了份好差事，所以他干着活的当口，俺也不大揽洗活——可这城里没活儿干的有色人种男人那么多，眼看圣诞节又要到了，真是糟心透了！你呢，威廉斯姊妹，闺女还病在床上！哪天你的衣裳要是嫌沉了，俺不嫌帮你分担些。只管打发这娃儿上俺家叫俺，或是隔着院子嚷一嗓子，只要你嚷得俺听得见！……这条裙子你打算怎么烫，领子翘起来还是塌下去？邓塞特太太（Mis' Dunset）喜欢哪一种？”
 
-「俺回回都给它烫塌下去，」黑格回话说，她正在桌上烫手绢和毛巾。「这条还是让俺来烫吧，你去烫这些毛巾。」
+“俺回回都给它烫塌下去，”黑格回话说，她正在桌上烫手绢和毛巾。“这条还是让俺来烫吧，你去烫这些毛巾。”
 
 ===Original===
 “All right,” agreed Sister Johnson, “ ’cause you knows how yo’ white folks likes dey things, an’ I don’t. Folks have so many different ways!”
@@ -3267,15 +3249,15 @@ In the afternoons when Sandy came home from school he would usually find Sister 
 “When you tries to do yo’ work right, you means. Dey ain’t carin’ nothin’ ’bout you ’yond workin’ fo’ ’em. Ain’t dey got all de little niggers settin’ off in one row at dat school whar Sandy an’ Willie-Mae go at? I’s like Harriett—ain’t got no time fo’ white folks maself, ’ceptin’ what little money dey pays me. You ain’t been run out o’ yo’ home like I is, Hager. … Sandy, make haste, go fetch my pipe from over to de house, an’ don’t stay all day playin’ wid Willie-Mae! Tote it here quick! … An’ you oughter hear de way white folks talks ’bout niggers. Says dey’s lazy, an’ says dey stinks, an’ all. Huh! Dey ought to smell dey-selves! You’s smelled white peoples when dey gets to sweatin’ ain’t you? Smells jest like sour cream, only worser, kinder sickenin’ like. And some o’ dese foriners what’s been eating garlic—phew! Lawdy!”
 
 ===Chinese===
-「也好，」约翰逊姊妹应承道，「你摸得准你的白人主顾喜欢东西怎么个弄法，俺摸不准。各家有各家的讲究，花样多着呢！」
+“也好，”约翰逊姊妹应承道，“你摸得准你的白人主顾喜欢东西怎么个弄法，俺摸不准。各家有各家的讲究，花样多着呢！”
 
-「可不是，」黑格说。「俺从前给一位太太洗过衣裳，她连床单都要浆。」
+“可不是，”黑格说。“俺从前给一位太太洗过衣裳，她连床单都要浆。”
 
-「不过你当洗衣妇的名声可是响当当的，威廉斯姊妹。俺帮工的一位白人太太就说，你洗的衣裳漂亮得很。」
+“不过你当洗衣妇的名声可是响当当的，威廉斯姊妹。俺帮工的一位白人太太就说，你洗的衣裳漂亮得很。”
 
-「俺估摸着，白人的确高看俺一眼，」黑格不无得意地说。「你一心往好里做，他们就总喜欢你。」
+“俺估摸着，白人的确高看俺一眼，”黑格不无得意地说。“你一心往好里做，他们就总喜欢你。”
 
-「你是说把活计往好里做。除了你替他们干活，他们才不管你的死活呢。桑迪和薇莉-梅上的那所学堂，小黑孩儿们不全是叫他们单摆一排坐着吗？俺跟哈丽雅特一个脾气——白人那儿，除了他们付的那几个小钱，俺自个儿才没工夫搭理。你可是没像俺这样叫人撵出过家门，黑格。……桑迪，赶紧的，上俺家去把俺的烟斗取来，别跟薇莉-梅一玩就是一整天！快快给俺拿来！……还有，白人背后怎么编排黑人，你真该听听。说他们懒，说他们臭，什么都编。哼！他们倒该闻闻自己那股味儿！白人出一身汗的时候你闻过吧？跟酸奶油一个味儿，还更冲些，熏得人发腻似的。还有些吃了一嘴大蒜的外国佬——呸！老天爷！」
+“你是说把活计往好里做。除了你替他们干活，他们才不管你的死活呢。桑迪和薇莉-梅上的那所学堂，小黑孩儿们不全是叫他们单摆一排坐着吗？俺跟哈丽雅特一个脾气——白人那儿，除了他们付的那几个小钱，俺自个儿才没工夫搭理。你可是没像俺这样叫人撵出过家门，黑格。……桑迪，赶紧的，上俺家去把俺的烟斗取来，别跟薇莉-梅一玩就是一整天！快快给俺拿来！……还有，白人背后怎么编排黑人，你真该听听。说他们懒，说他们臭，什么都编。哼！他们倒该闻闻自己那股味儿！白人出一身汗的时候你闻过吧？跟酸奶油一个味儿，还更冲些，熏得人发腻似的。还有些吃了一嘴大蒜的外国佬——呸！老天爷！”
 
 ===Original===
 When Sandy returned with the pipe, the conversation had shifted to the deaths in the colored community. “Hager, folks dyin’ right an’ left already dis winter. We’s had such a bad fall, dat’s de reason why. You know dat no-’count Jack Smears passed away last Sunday. Dey had his funeral yesterday an’ I went. Good thing he belonged to the lodge, too, else he’d been buried in de po’-field, ’cause he ain’t left even de copper cents to put on his eyes. Lodge beared his funeral bill, but I heard more’n one member talkin’ ’bout how dey was puttin’ a ten-dollar nigger in a hundred-dollar coffin! … An’ his wife were at de funeral. Yes, sir! A hussy! After she done left him last year wid de little chillens to take care of an’ she runnin’ round de streets showin’ off. Dere she sot, big as life, in front wid de moaners, long black veil on her face and done dyed her coat black, an’ all de time Reverend Butler been preachin’ ’bout how holy Jack were, she turn an’ twist an’ she coughed an’ she whiffled an’ she blowed an’ she wiped—tryin’ her best to cry an’ couldn’t, deceitful as she is! Then she jest broke out to screamin’, but warn’t a tear in her eye; makin’ folks look at her, dat’s all, ’cause she ain’t cared nothin’ ’bout Jack. She been livin’ in de Bottoms since last Feb’ary wid a young bellhop ain’t much older’n her own son, Bert!”
@@ -3287,13 +3269,13 @@ When Sandy returned with the pipe, the conversation had shifted to the deaths in
 “Truth!” said Sandy’s grandmother. “An’ we ain’t gwine have no money a-tall. Ain’t no mo’n got through payin’ ma taxes good, an’ de interest on ma mortgage, when Annjee get sick here! Lawd, I tells you, po’ colored womens have it hard!”
 
 ===Chinese===
-桑迪取了烟斗回来，话头已经转到有色人这边的死人生事上头了。「黑格，今年冬天人可是接二连三地死。都怪咱们过了一个多灾多难的秋天，就为这个。你晓得那个没出息的杰克·斯米尔斯（Jack Smears）上礼拜天咽了气吧。昨儿出殡，俺去了。亏得他入了社团，要不然就得埋到埋穷人的义冢地里去，他可是连一枚给死人压眼睛的铜子儿都没攒下。丧葬费是社团替他担的，可俺不止听见一个会员嘀咕，说这是拿一百块钱的棺材，装一个十块钱的黑人！……他那老婆还去送殡了呢。可不嘛！一个骚货！去年她扔下他和一帮小娃儿撒手不管，自个儿满大街招摇。出殡那会儿她就那么大模大样坐在前排哀哭的人堆里，脸上蒙着长长的黑纱，外套也现染成了黑的；巴特勒牧师在台上讲杰克多么圣洁的那阵子，她扭啊挪啊，又是咳嗽，又是抽气，又是擤鼻子，又是抹眼睛——憋足了劲儿想哭出个样子来，愣是一滴眼泪也没有，她就这么个虚情假意的东西！后来她索性放声嚎了起来，可眼窝里还是没有泪；无非是招人看她罢了，她哪把杰克放在过心上。打去年二月起，她就跟一个年轻茶房住在洼地区——那小子比她亲儿子伯特（Bert）大不了多少！」
+桑迪取了烟斗回来，话头已经转到有色人这边的死人生事上头了。“黑格，今年冬天人可是接二连三地死。都怪咱们过了一个多灾多难的秋天，就为这个。你晓得那个没出息的杰克·斯米尔斯（Jack Smears）上礼拜天咽了气吧。昨儿出殡，俺去了。亏得他入了社团，要不然就得埋到埋穷人的义冢地里去，他可是连一枚给死人压眼睛的铜子儿都没攒下。丧葬费是社团替他担的，可俺不止听见一个会员嘀咕，说这是拿一百块钱的棺材，装一个十块钱的黑人！……他那老婆还去送殡了呢。可不嘛！一个骚货！去年她扔下他和一帮小娃儿撒手不管，自个儿满大街招摇。出殡那会儿她就那么大模大样坐在前排哀哭的人堆里，脸上蒙着长长的黑纱，外套也现染成了黑的；巴特勒牧师在台上讲杰克多么圣洁的那阵子，她扭啊挪啊，又是咳嗽，又是抽气，又是擤鼻子，又是抹眼睛——憋足了劲儿想哭出个样子来，愣是一滴眼泪也没有，她就这么个虚情假意的东西！后来她索性放声嚎了起来，可眼窝里还是没有泪；无非是招人看她罢了，她哪把杰克放在过心上。打去年二月起，她就跟一个年轻茶房住在洼地区——那小子比她亲儿子伯特（Bert）大不了多少！”
 
-「耶稣啊！」黑格说。「有些女人，可真是够呛。」
+“耶稣啊！”黑格说。“有些女人，可真是够呛。”
 
-「比够呛还糟，」约翰逊姊妹说。……「老天爷！你听这冻雨打窗户的动静！这回准是个地道的寒冬了！日子过得可真快。再有三个礼拜就到圣诞节啦！」
+“比够呛还糟，”约翰逊姊妹说。……“老天爷！你听这冻雨打窗户的动静！这回准是个地道的寒冬了！日子过得可真快。再有三个礼拜就到圣诞节啦！”
 
-「可不是！」桑迪的外婆说。「咱们是一分钱也攒不下了。俺刚缴清俺的税、付完俺的抵押利息没几天，安吉又病倒在这儿！主啊，俺跟你说，穷黑人女人的日子难哪！」
+“可不是！”桑迪的外婆说。“咱们是一分钱也攒不下了。俺刚缴清俺的税、付完俺的抵押利息没几天，安吉又病倒在这儿！主啊，俺跟你说，穷黑人女人的日子难哪！”
 
 ===Original===
 “Sho do!” said Sister Johnson, sucking at her pipe as she ironed. “How long you been had this house, Sis Williams?”
@@ -3303,11 +3285,11 @@ When Sandy returned with the pipe, the conversation had shifted to the deaths in
 “O, don’t say that, ma,” Annjee cried weakly from her bed in the other room. “Jimboy’s all right, but he’s just too smart to do this heavy ditch-digging labor, and that’s all white folks gives the colored a chance at here in Stanton; so he had to leave.”
 
 ===Chinese===
-「可不是！」约翰逊姊妹一边烫衣裳，一边咂着烟斗，说。「这房子你住多久了，威廉斯姊妹？」
+“可不是！”约翰逊姊妹一边烫衣裳，一边咂着烟斗，说。“这房子你住多久了，威廉斯姊妹？”
 
-「快四十年喽，打俺和卡奇（Cudge）从蒙哥马利（Montgomery）搬来那会儿算起。俺来了这儿以后，主赐下的每个礼拜，俺都在给白人洗衣裳。这房子是洗衣裳挣下的，俺自己缴的分期款，跟卡奇缴的不相上下；俺的几个娃儿是洗衣裳拉扯大的；卡奇病倒、一躺就是一年多的时候，是俺靠洗衣裳照应他；他死了，丧葬费也是俺洗衣裳付的，因为他没入过什么社团。坦皮念完中学是俺供的，安吉也是俺一直供到她嫁了吉姆博伊那条犟脾气的狗崽子，哈丽雅特供到她离家为止。可不，先生。洗衣裳，洗衣裳，如今俺这双胳膊还泡在洗衣盆里呢！……不过还有一个要念书的呢，就是俺的小桑迪。只要主容俺活下去，俺就要把他供成个有学问的人。他要成为又一个布克·T·华盛顿（Booker T. Washington）。」黑格把一条肥大的白衬裙翻过烫衣板，细细地烫着那道绣花的裙边。「俺自个儿从来没有养过儿子，所以安吉这一个，俺想叫他成个大器。俺要他把天底下的学问都学个遍，好叫咱们这个黑人民族抬起头来，见着天光，在世上取得他们应有的位置。俺要他做个弗雷德·道格拉斯（Fred Douglass），领着大伙儿往前走，就是这个意思——可不要踩着他那不中用老子的脚印走，像吉姆博伊似的，又没出息，又四处漂。」
+“快四十年喽，打俺和卡奇（Cudge）从蒙哥马利（Montgomery）搬来那会儿算起。俺来了这儿以后，主赐下的每个礼拜，俺都在给白人洗衣裳。这房子是洗衣裳挣下的，俺自己缴的分期款，跟卡奇缴的不相上下；俺的几个娃儿是洗衣裳拉扯大的；卡奇病倒、一躺就是一年多的时候，是俺靠洗衣裳照应他；他死了，丧葬费也是俺洗衣裳付的，因为他没入过什么社团。坦皮念完中学是俺供的，安吉也是俺一直供到她嫁了吉姆博伊那条犟脾气的狗崽子，哈丽雅特供到她离家为止。可不，先生。洗衣裳，洗衣裳，如今俺这双胳膊还泡在洗衣盆里呢！……不过还有一个要念书的呢，就是俺的小桑迪。只要主容俺活下去，俺就要把他供成个有学问的人。他要成为又一个布克·T·华盛顿（Booker T. Washington）。”黑格把一条肥大的白衬裙翻过烫衣板，细细地烫着那道绣花的裙边。“俺自个儿从来没有养过儿子，所以安吉这一个，俺想叫他成个大器。俺要他把天底下的学问都学个遍，好叫咱们这个黑人民族抬起头来，见着天光，在世上取得他们应有的位置。俺要他做个弗雷德·道格拉斯（Fred Douglass），领着大伙儿往前走，就是这个意思——可不要踩着他那不中用老子的脚印走，像吉姆博伊似的，又没出息，又四处漂。”
 
-「噢，别这么说，妈，」安吉在隔壁屋里的床上虚弱地喊道。「吉姆博伊没什么不好，他只是太精明了，不肯干挖沟这种卖死力气的重活——在斯坦顿，白人肯给有色人种的机会也就这么一丁点儿，所以他只好走。」
+“噢，别这么说，妈，”安吉在隔壁屋里的床上虚弱地喊道。“吉姆博伊没什么不好，他只是太精明了，不肯干挖沟这种卖死力气的重活——在斯坦顿，白人肯给有色人种的机会也就这么一丁点儿，所以他只好走。”
 
 ===Original===
 “There you go excitin’ yo’self agin, an’ you sick. I thought you was asleep. I ain’t meant nothin’, honey. Course he’s all right,” Hager said to quiet her daughter, but she couldn’t resist mumbling: “But I ain’t seen him doin’ you no good.”
@@ -3317,11 +3299,11 @@ When Sandy returned with the pipe, the conversation had shifted to the deaths in
 “Annjee, is you taken yo’ medicine yet? It’s past fo’ o’clock,” Hager called. “Sandy, here, take this fifteen cents, chile, and run to de store an’ get me a soup bone. I gwine try an’ make a little broth for yo’ mother. An’ don’t be gone all day neither, ’cause I got to send these clothes back to Mis’ Dunset.” Hager was pressing out the stockings as she turned her attention to the conversation again. “They tells me, Sister Johnson, that Seth Jones done beat up his wife something terrible.”
 
 ===Chinese===
-「你瞧，又激动起来了，你还病着呢。俺还当你睡着了。俺没别的意思，宝贝。他当然没什么不好，」黑格这么说宽慰女儿，却还是忍不住低声嘟囔：「可俺就没见他给你带来过什么好处。」
+“你瞧，又激动起来了，你还病着呢。俺还当你睡着了。俺没别的意思，宝贝。他当然没什么不好，”黑格这么说宽慰女儿，却还是忍不住低声嘟囔：“可俺就没见他给你带来过什么好处。”
 
-「嗐，他总没打过她吧，啊？」约翰逊姊妹问——为了把话聊下去，她常常爱唱反调。「打过老婆的男人，俺见得多了。汤姆从前也敲过俺几下，后来俺寻出个法子治住他，这才拉倒——不过那都是闲篇儿，不值一提！」她干脆利落地叠好一条毛巾，又拿热熨斗在上面结结实实轧了几遍。「俺们从前在开罗住的隔壁那个男人，俺跟你讲过没有？他拿剃刀把他老婆的肚子豁开了，医生给她缝针的时候，他就站在她跟前哼哼唧唧：『俺不明白俺干吗豁她的肚子！噢，主啊！她不是一直跟俺说，她不愿意叫人豁肚子吗！』……打那以后不出俩月，他老婆正要逃，他又把她的肚子豁了一回！那男人才真是个歹毒的黑人，就是这么个东西！」
+“嗐，他总没打过她吧，啊？”约翰逊姊妹问——为了把话聊下去，她常常爱唱反调。“打过老婆的男人，俺见得多了。汤姆从前也敲过俺几下，后来俺寻出个法子治住他，这才拉倒——不过那都是闲篇儿，不值一提！”她干脆利落地叠好一条毛巾，又拿热熨斗在上面结结实实轧了几遍。“俺们从前在开罗住的隔壁那个男人，俺跟你讲过没有？他拿剃刀把他老婆的肚子豁开了，医生给她缝针的时候，他就站在她跟前哼哼唧唧：‘俺不明白俺干吗豁她的肚子！噢，主啊！她不是一直跟俺说，她不愿意叫人豁肚子吗！’……打那以后不出俩月，他老婆正要逃，他又把她的肚子豁了一回！那男人才真是个歹毒的黑人，就是这么个东西！”
 
-「安吉，你的药吃了没有？都过四点了，」黑格喊了一声。「桑迪，过来，拿着这一毛五分钱，娃儿，跑一趟铺子，给俺买块熬汤的骨头。俺想给你妈做点儿肉汤。也别一去一整天，这堆衣裳俺还得给邓塞特太太送回去呢。」黑格烫着长袜子，一边又把心思转回到闲话上来。「约翰逊姊妹，人家跟我说，塞思·琼斯（Seth Jones）把他老婆打得可不善。」
+“安吉，你的药吃了没有？都过四点了，”黑格喊了一声。“桑迪，过来，拿着这一毛五分钱，娃儿，跑一趟铺子，给俺买块熬汤的骨头。俺想给你妈做点儿肉汤。也别一去一整天，这堆衣裳俺还得给邓塞特太太送回去呢。”黑格烫着长袜子，一边又把心思转回到闲话上来。“约翰逊姊妹，人家跟我说，塞思·琼斯（Seth Jones）把他老婆打得可不善。”
 
 ===Original===
 “He did, an’ he oughter! She was always stayin’ way from home an’ settin’ up in de church, not even cookin’ his meals, an’ de chillens runnin’ ragged in de street.”
@@ -3333,13 +3315,13 @@ When Sandy returned with the pipe, the conversation had shifted to the deaths in
 “Sadie Butler’s in my school,” said Sandy, putting on his stocking cap. “Reverend Butler’s her stepfather.”
 
 ===Chinese===
-「打了，也该打！她总是不着家，成天泡在教堂里，连他的饭都不给做，娃儿们破衣烂衫地在街上疯跑。」
+“打了，也该打！她总是不着家，成天泡在教堂里，连他的饭都不给做，娃儿们破衣烂衫地在街上疯跑。”
 
-「她是个信教信得走火入魔的，不是吗？」黑格问。……「说你呢，桑迪，赶紧的，小先生！买汤骨头去！」
+“她是个信教信得走火入魔的，不是吗？”黑格问。……“说你呢，桑迪，赶紧的，小先生！买汤骨头去！”
 
-「不是那么回事哟，」约翰逊姊妹说。「她倒不见得把教门看得多重。她追的是巴特勒牧师本人。教堂的门一开，她就贴着牧师的鼻子底下坐着，一门心思要把牧羊人从羊群里勾引走。牧师手里那根金头手杖，就是她拿她男人的钱买的。她拿男人的钱给牧师买手杖，塞思照她脑壳敲那么一下，俺一点儿也不怪他！」
+“不是那么回事哟，”约翰逊姊妹说。“她倒不见得把教门看得多重。她追的是巴特勒牧师本人。教堂的门一开，她就贴着牧师的鼻子底下坐着，一门心思要把牧羊人从羊群里勾引走。牧师手里那根金头手杖，就是她拿她男人的钱买的。她拿男人的钱给牧师买手杖，塞思照她脑壳敲那么一下，俺一点儿也不怪他！”
 
-「赛迪·巴特勒（Sadie Butler）跟我在一个学校，」桑迪一边戴绒线帽一边说。「巴特勒牧师是她的继父。」
+“萨迪·巴特勒（Sadie Butler）跟我在一个学校，”桑迪一边戴绒线帽一边说。“巴特勒牧师是她的继父。”
 
 ===Original===
 “Shut up! You hears too much,” said Hager. “Ain’t I told you to go on an’ get that soup bone?”
@@ -3351,11 +3333,11 @@ When Sandy returned with the pipe, the conversation had shifted to the deaths in
 Sandy started to the store, and Sister Johnson, with on old coat over her head, scooted across the backyard to her door. It was a chill December afternoon and the steady sleet stung Sandy in the face as he ran along, but the air smelled good after the muggy kitchen and the stale scent of Annjee’s sickroom. Near the corner Sandy met the mailman, his face red with cold.
 
 ===Chinese===
-「住嘴！你耳朵里灌的闲话太多了，」黑格说。「俺不是叫你去买汤骨头了吗？」
+“住嘴！你耳朵里灌的闲话太多了，”黑格说。“俺不是叫你去买汤骨头了吗？”
 
-「哎，外婆。这就去。」
+“哎，外婆。这就去。”
 
-「俺看俺也该动身了，」约翰逊姊妹说着，把熨斗搁回炉子上。「差不多该给汤姆张罗晚饭了。俺过来以前就吩咐薇莉-梅削土豆，可俺料着她准没削。天底下最难支使得动的黑丫头就数她！饭一进肚，人就往外头茅房跑，为的是躲着不洗碗！」
+“俺看俺也该动身了，”约翰逊姊妹说着，把熨斗搁回炉子上。“差不多该给汤姆张罗晚饭了。俺过来以前就吩咐薇莉-梅削土豆，可俺料着她准没削。天底下最难支使得动的黑丫头就数她！饭一进肚，人就往外头茅房跑，为的是躲着不洗碗！”
 
 桑迪往铺子去了；约翰逊姊妹往头上一搭旧外套，一溜小跑穿过后院，回了自家的门。这是十二月一个阴冷的下午，冻雨下个不停，桑迪一路跑着，雪子儿扎在脸上生疼，可从那闷热湿重的厨房、从安吉病房里那股浊闷的病气味里出来，这冷空气闻着倒清爽。快到街角，桑迪迎面碰上邮差，脸冻得通红。
 
@@ -3369,13 +3351,13 @@ Sandy wished his mother would get well soon. She looked so sad lying there in be
 “You want me to wear old women’s shoes like Jimmy Lane?” Sandy objected. “I won’t catch cold with my feet wet.”
 
 ===Chinese===
-「有我们的信没有？」小男孩问。
+“有我们的信没有？”小男孩问。
 
-「没有，」那人脚步不停，径自走了过去。
+“没有，”那人脚步不停，径自走了过去。
 
-桑迪盼着他妈快点好起来。她躺在床上，瞧着那么愁。黑格外婆又总是洗衣烫衣忙个不停。外婆连给他补袜子的工夫都没有了，他上学去的时候，袜子后跟尽是大窟窿，鞋底也磨穿了。昨天他妈说：「宝贝儿，你顶好把床底下妈那双棕黄皮鞋拿出来穿上，这种湿天好歹保住脚不湿。妈眼下给你买不起新的，你又没有雨鞋。」
+桑迪盼着他妈快点好起来。她躺在床上，瞧着那么愁。黑格外婆又总是洗衣烫衣忙个不停。外婆连给他补袜子的工夫都没有了，他上学去的时候，袜子后跟尽是大窟窿，鞋底也磨穿了。昨天他妈说：“宝贝儿，你顶好把床底下妈那双棕黄皮鞋拿出来穿上，这种湿天好歹保住脚不湿。妈眼下给你买不起新的，你又没有雨鞋。”
 
-「你要我穿老娘们儿的鞋，像吉米·莱恩那样？」桑迪不服。「我脚湿了也不会感冒的。」
+“你要我穿老娘们儿的鞋，像吉米·莱恩那样？”桑迪不服。“我脚湿了也不会感冒的。”
 
 ===Original===
 But Hager from the kitchen overruled his objections. “Put on them shoes, sir, an’ don’t argue with yo’ mother, an’ she sick in de bed! Put ’em on an’ hush yo’ mouth, till you get something better.”
@@ -3389,17 +3371,15 @@ When he told Aunt Hager about it, all she said was: “Boy, is you crazy?” But
 “Fifteen cents’ worth of hamburger,” he said absentmindedly to the butcher when he reached the market. … And when Sandy came home his grandmother whipped him for bringing ground meat instead of the soup bone for which she had sent him.
 
 ===Chinese===
-可厨房里的黑格一票否决了他的抗议。「把鞋穿上，小先生，别跟你妈犟嘴，她还病在床上呢！穿上，闭上你的嘴，等往后有了好的再说。」
+可厨房里的黑格一票否决了他的抗议。“把鞋穿上，小先生，别跟你妈犟嘴，她还病在床上呢！穿上，闭上你的嘴，等往后有了好的再说。”
 
-于是今天早晨课间休息，就因为他脚上穿着他妈的鞋，有个男孩骂他「娘娘腔」，桑迪只好跟他干了一架。
+于是今天早晨课间休息，就因为他脚上穿着他妈的鞋，有个男孩骂他“娘娘腔”，桑迪只好跟他干了一架。
 
-可再有一个半礼拜，圣诞假期就要到了！商业区的橱窗里已经摆满了玩具、洋娃娃、冰鞋和雪橇。桑迪想要一架「金色飞人」雪橇（Golden Flyer）当圣诞礼物。他就要这一样——一架带活络转向舵的「金色飞人」，操纵起来顺顺溜溜。好家伙！从山核桃林旁边那道山坡上——小伙子们年年都在那儿放雪橇——他一溜烟冲下去，那该有多痛快！才四块九毛五，就算他妈病着、外婆刚缴完税，这点钱外婆总还出得起吧。四块九毛五——只要外婆肯买下那架雪橇，让圣诞老人给他送来，别的他什么都不要了！每天放学他都绕到那家铺子跟前，橱窗里陈列着许多雪橇，他就久久地站在那儿，望着那架「金色飞人」：窄窄的硬木板条漆得油亮金黄，配着鲜红的滑轨，还有一根漂亮的操纵杆。
+可再有一个半礼拜，圣诞假期就要到了！商业区的橱窗里已经摆满了玩具、洋娃娃、冰鞋和雪橇。桑迪想要一架“金色飞驰”雪橇（Golden Flyer）当圣诞礼物。他就要这一样——一架带活络转向舵的“金色飞驰”，操纵起来顺顺溜溜。好家伙！从山核桃林旁边那道山坡上——小伙子们年年都在那儿放雪橇——他一溜烟冲下去，那该有多痛快！才四块九毛五，就算他妈病着、外婆刚缴完税，这点钱外婆总还出得起吧。四块九毛五——只要外婆肯买下那架雪橇，让圣诞老人给他送来，别的他什么都不要了！每天放学他都绕到那家铺子跟前，橱窗里陈列着许多雪橇，他就久久地站在那儿，望着那架“金色飞驰”：窄窄的硬木板条漆得油亮金黄，配着鲜红的滑轨，还有一根漂亮的操纵杆。
 
-他跟黑格外婆说了，外婆只回一句：「小子，你疯啦？」安吉却在床上笑着说：「等着瞧吧。」兴许他们真会买给他——可圣诞老人有时候对穷孩子挺刻薄的，桑迪心里明白，尤其是当爹妈没钱的时候。
+他跟黑格外婆说了，外婆只回一句：“小子，你疯啦？”安吉却在床上笑着说：“等着瞧吧。”兴许他们真会买给他——可圣诞老人有时候对穷孩子挺刻薄的，桑迪心里明白，尤其是当爹妈没钱的时候。
 
-到了肉市，他心不在焉地对卖肉的说：「来一毛五分钱的牛肉末。」……等桑迪回到家，外婆却揍了他一顿——他没买打发他买的汤骨头，买回来的是绞碎的牛肉。
-
----
+到了肉市，他心不在焉地对卖肉的说：“来一毛五分钱的牛肉末。”……等桑迪回到家，外婆却揍了他一顿——他没买打发他买的汤骨头，买回来的是绞碎的牛肉。
 
 ===Original===
 So the cold days passed, heavy and cloudy, with Annjee still in bed, and the kitchen full of garments hanging on lines to dry because, out of doors, the frozen rain kept falling. Always in Hager’s room a great pile of rough-dried clothes eternally waited to be ironed. Sandy helped his grandmother as much as he could, running errands, bringing in coal and wood, pumping water in the mornings before school, and sitting by his mother in the evenings, reading to her from his *Nature Story Reader* when it wasn’t too cold in her bedroom.
@@ -3415,7 +3395,7 @@ But one Sunday morning, ten days before Christmas, the doorbell rang violently a
 
 安吉如今能坐起来了，自己也说觉得好些了，可脸色灰败，一脸倦容。她想回去上工，好攒点儿过圣诞节的零钱，也能帮黑格分担医生的账单，可她估摸着还不成。她还在为吉姆博伊揪着心。他走了三个月了——这么久不来信，比往常哪一回都长。说不定他真的出了什么事。说不定他没了活儿干，正饿着肚子，因为这是个难熬的冬天。说不定他已经死了！
 
-「噢，我的上帝，可别！」这念头一撞上心头，安吉便喊出了声。
+“噢，我的上帝，可别！”这念头一撞上心头，安吉便喊出了声。
 
 可就在圣诞节前十天的一个礼拜天早晨，门铃猛地响起来，一个专送快信的邮差站在前廊上。安吉在床上坐起身，心猛地一跳。她是从窗口望见那小伙子走过来的。准是吉姆博伊来信了——要么，就是关于他的消息！
 
@@ -3437,13 +3417,13 @@ A scrap of dirty tablet-paper fell on the quilt, and Annjee quickly picked it up
 **Harriett**
 
 ===Chinese===
-「妈！桑迪！快去看看是什么！」
+“妈！桑迪！快去看看是什么！”
 
-「安杰莉卡·罗杰斯太太的信，」那孩子跺着鞋上的雪，说。「在这儿签字。」
+“安杰莉卡·罗杰斯太太的信，”那孩子跺着鞋上的雪，说。“在这儿签字。”
 
 桑迪扶着门，任凭冷风灌进屋里，黑格在那孩子的粉色签收簿上颤颤地划拉了几个字。然后，老太太拿着那只白信封，孩子在身后跟着，急急赶到女儿床前。
 
-「是他来的！」安吉喊道；「我知道是吉姆博伊，」手指哆嗦着撕开了信。
+“是他来的！”安吉喊道；“我知道是吉姆博伊，”手指哆嗦着撕开了信。
 
 一小片脏兮兮的拍纸簿纸飘落在被子上，安吉赶紧拾起来。上面是铅笔写的，一笔女人的字迹。
 
@@ -3467,15 +3447,15 @@ Annjee lay limply back on her pillows staring out of the window at the falling s
 "But never mind," her mother went on, "I's gwine see Mr. John Frank tomorrow an' see can't I borry a little mo' money on this mortgage we's got with him."
 
 ===Chinese===
-「可怜的小东西，」黑格说。「可怜的小东西。可俺们这儿连一个钱也没有。」
+“可怜的小东西，”黑格说。“可怜的小东西。可俺们这儿连一个钱也没有。”
 
 头天是星期六，黑格买了一袋面粉、一大块咸猪肉，还有几样日用杂货。老麦克迪勒斯医生下午来出诊，诊金她也照付了。
 
-「俺估摸着，要把哈丽雅特接回来，三十块钱怕都打不住，可老天爷知道，俺们家里连三块钱也凑不出。」
+“俺估摸着，要把哈丽雅特接回来，三十块钱怕都打不住，可老天爷知道，俺们家里连三块钱也凑不出。”
 
 安吉有气无力地仰在枕头上，望着窗外的落雪出神。她哭过了。
 
-「不过不要紧，」她妈接着说，「俺明儿去找约翰·弗兰克先生（Mr. John Frank），瞧瞧俺们押在他手里的那张抵押契，还能不能再添着借几个钱。」
+“不过不要紧，”她妈接着说，“俺明儿去找约翰·弗兰克先生（Mr. John Frank），瞧瞧俺们押在他手里的那张抵押契，还能不能再添着借几个钱。”
 
 ===Original===
 So on Monday morning the old lady left her washing and went uptown to the office of the moneylender, but the clerk there said Mr. Frank had gone to Chicago and would not be back for two weeks. There was nothing the clerk could do about it, since he himself could not lend money.
@@ -3491,11 +3471,9 @@ That afternoon Annjee sat up in bed and wrote a long letter to Harriett, telling
 
 那天下午，安吉撑起身子，靠在床上给哈丽雅特写了封长信，把家里的难处都对她说了。封口之前，桑迪看见母亲把一直压在枕头底下守着的三张一块钱钞票，悄悄塞进了信封。
 
-「你的圣诞老人这就走喽，」她对儿子说，「可哈丽雅特兴许正饿着肚子呢。你总不忍心叫哈丽小姨挨饿，对不对？」
+“你的圣诞老人这就走喽，”她对儿子说，“可哈丽雅特兴许正饿着肚子呢。你总不忍心叫哈丽小姨挨饿，对不对？”
 
-「不忍，」桑迪说。
-
----
+“不忍，”桑迪说。
 
 ===Original===
 The grey days passed and Annjee was able to get up and sit beside the kitchen-stove while her mother ironed. Every afternoon Sandy went downtown to look at the shop widows, gay with Christmas things. And he would stand and stare at the Golden Flyer sleds in Edmondson's hardware-shop. He could feel himself coasting down a long hill on one of those light, swift, red and yellow coasters, the envy of all the other boys, white and colored, who looked on.
@@ -3507,13 +3485,13 @@ One day Annjee gathered her strength together, put a woollen dress over her kimo
 "I'm mighty weak yet," she said to Hager, "but I'm sure much better than I was. I don't want to have the grippe no more. … Sandy, look in the mailbox and see has the mailman come by yet."
 
 ===Chinese===
-阴沉灰暗的日子一天天过去，安吉能起身了，坐在厨房炉边看她妈熨衣裳。每天下午桑迪都要上街去看商店橱窗——里头装点着喜气洋洋的圣诞货色。他会站在埃德蒙森五金店（Edmondson's）里，直勾勾盯着那些「金色飞驰」雪橇（Golden Flyer）。他能觉出自己正驾着那种又轻又快的红黄两色雪橇，从一道长长的山坡上呼啸而下，叫旁边看着的男孩们——白人的、有色人种的——个个眼红。
+阴沉灰暗的日子一天天过去，安吉能起身了，坐在厨房炉边看她妈熨衣裳。每天下午桑迪都要上街去看商店橱窗——里头装点着喜气洋洋的圣诞货色。他会站在埃德蒙森五金店（Edmondson's）里，直勾勾盯着那些“金色飞驰”雪橇（Golden Flyer）。他能觉出自己正驾着那种又轻又快的红黄两色雪橇，从一道长长的山坡上呼啸而下，叫旁边看着的男孩们——白人的、有色人种的——个个眼红。
 
-回到家，他就把那雪橇一五一十讲给安吉和黑格外婆听，嘴里念叨着：兴许这就是他圣诞节会得到的礼物。可黑格总是那句：「圣诞老人跟旁人一个样。白出力的事他可不干！」他母亲便从椅子上有气无力地补一句：「今年圣诞要寒碜喽，宝贝儿，可妈妈总得想想办法。」她知道他一门心思拴在雪橇上，他也看得出她知道；所以兴许，他还真能盼到呢。
+回到家，他就把那雪橇一五一十讲给安吉和黑格外婆听，嘴里念叨着：兴许这就是他圣诞节会得到的礼物。可黑格总是那句：“圣诞老人跟旁人一个样。白出力的事他可不干！”他母亲便从椅子上有气无力地补一句：“今年圣诞要寒碜喽，宝贝儿，可妈妈总得想想办法。”她知道他一门心思拴在雪橇上，他也看得出她知道；所以兴许，他还真能盼到呢。
 
 一天，安吉攒足了力气，在晨衣外头套上一条毛料裙，又裹了件厚斗篷，走到后院去。桑迪从窗口望着她在冻硬的地上一脚深一脚浅，慢慢朝屋外的茅房挪去。到了巷边栅栏旁的垃圾堆那儿，她停住脚，弯下腰，从一小垛木料里往外抽短短的木板木条——那是去年夏天搭门廊的木匠们剩下的，一直撂在那儿。干活的当口她好几回直起身，虚弱地靠在后栅栏上撑住自己；有一回桑迪跑出去想搭把手，却被她没好气地轰回屋里去避寒，说不然就罚他晚饭不吃就上床。随后，她把刨出来的木板顺着小路码成一垛，又乏又倦地回到厨房，冻得直打哆嗦。
 
-「我还虚得厉害呢，」她对黑格说，「不过确实比先前强多了。我可不想再害一场流感。……桑迪，去瞧瞧信箱，看邮差打这儿过了没有。」
+“我还虚得厉害呢，”她对黑格说，“不过确实比先前强多了。我可不想再害一场流感。……桑迪，去瞧瞧信箱，看邮差打这儿过了没有。”
 
 ===Original===
 As the little boy returned empty-handed, he heard his mother talking about old man Logan, who used to be a carpenter.
@@ -3529,13 +3507,13 @@ After supper that night Aunt Hager said casually: "Well, I reckon I'll run down 
 ===Chinese===
 小男孩空着手回来时，听见母亲正说起老洛根——他从前当过木匠。
 
-「兴许他能做得出来，」她正说着，察觉桑迪到了身后，便住了口。「我想我还是再躺回去吧。」
+“兴许他能做得出来，”她正说着，察觉桑迪到了身后，便住了口。“我想我还是再躺回去吧。”
 
-黑格外婆把最后一件涮好的衣裳拧干。「好嘞，娃儿，」她说，「你去躺着吧，过一会儿俺给你沏点茶。」老太太便出了门，去收晾衣绳上那些冻硬的衣裳——凛冽的北风刮得它们直飘。
+黑格外婆把最后一件涮好的衣裳拧干。“好嘞，娃儿，”她说，“你去躺着吧，过一会儿俺给你沏点茶。”老太太便出了门，去收晾衣绳上那些冻硬的衣裳——凛冽的北风刮得它们直飘。
 
-那天晚上吃过晚饭，黑格外婆随口说：「唉，趁这会儿得空，俺去洛根老爹那儿坐一坐。桑迪，别叫炉火灭了，照应好你妈。」
+那天晚上吃过晚饭，黑格外婆随口说：“唉，趁这会儿得空，俺去洛根老爹那儿坐一坐。桑迪，别叫炉火灭了，照应好你妈。”
 
-「哎，」小男孩应着，正拿一枚别针在铺油布的桌面上画图。外婆出了后门，他隔着结霜的窗玻璃看她往哪边去。老太太抱起他母亲码在巷边栅栏旁的那垛木板，搂在怀里，一转身就消失在黑洞洞的巷子深处。
+“哎，”小男孩应着，正拿一枚别针在铺油布的桌面上画图。外婆出了后门，他隔着结霜的窗玻璃看她往哪边去。老太太抱起他母亲码在巷边栅栏旁的那垛木板，搂在怀里，一转身就消失在黑洞洞的巷子深处。
 
 ===Original===
 After a little, Aunt Hager returned puffing and blowing.
@@ -3549,9 +3527,9 @@ That night it began to snow again. The great heavy flakes fell with languid gent
 ===Chinese===
 过了一小会儿，黑格外婆喘着粗气、呼哧带喘地回来了。
 
-「他做得成吗？」安吉听见母亲进门，在卧室里急切地问。
+“他做得成吗？”安吉听见母亲进门，在卧室里急切地问。
 
-「做得成，娃儿，」黑格答道。「主啊，外头可真叫冷！嚯！让俺挨着这炉子烤烤！」
+“做得成，娃儿，”黑格答道。“主啊，外头可真叫冷！嚯！让俺挨着这炉子烤烤！”
 
 当夜又下起雪来。大团大团的雪片慢条斯理、斯斯文文地飘落在镇子上，一片白悄没声儿地盖住了一切。第二天早上，雪在屋顶上、地面上冻成一层硬邦邦、亮闪闪的雪壳。傍晚桑迪去赖因哈特家送还衣裳时，人已经能踩在雪面上走而不往下陷了。
 
@@ -3583,7 +3561,7 @@ he had added with great earnestness: "And let Santa bring me a Golden Flyer sled
 >
 > 求主带走我的灵魂。……
 
-过后他总还要格外郑重地添上一句：「还有，求主叫圣诞老人给我带来一架金色飞驰雪橇吧。阿门。」
+过后他总还要格外郑重地添上一句：“还有，求主叫圣诞老人给我带来一架金色飞驰雪橇吧。阿门。”
 
 ===Original===
 But Sandy knew very well that there wasn't really any Santa Claus! He knew in his heart that Hager and his mother were Santa Claus—and that they didn't have any money. They were poor people. He was wearing his mama's shoes, as Jimmy Lane had once done. And his father and Harriett, who used to make the house gay, laughing and singing, were far away somewhere. … There wasn't any Santa Claus.
@@ -3599,7 +3577,7 @@ Annjee had been about all day, still weak, but this afternoon she had made a tri
 ===Chinese===
 可桑迪心里透亮得很：根本没有什么圣诞老人！他打心底里晓得，黑格和母亲就是圣诞老人——而他们没有钱。他们是穷人。他脚上正穿着他妈妈的鞋，就像吉米·莱恩从前那样。还有他父亲和哈丽雅特，那两个从前又说又笑、把家里闹得热热闹闹的人，都在老远的什么地方。……没有什么圣诞老人。
 
-「我不管，」他说，一边从赖因哈特家回来，在暮色里蹬着雪走。
+“我不管，”他说，一边从赖因哈特家回来，在暮色里蹬着雪走。
 
 平安夜。蜡烛和一品红。常青花环。一株株小小的圣诞树，挂着一绺绺长长的金银箔和彩色玻璃的脆亮挂饰。桑迪走过许多白人家的窗前：窗帘高高撩起，暖融融的电灯光把舒适安逸的屋子照得亮堂堂。黑人的小板屋里，也有油灯和圣诞蜡烛幽幽的暖光在亮着。可他家里连一个冬青花环也没有。地上的雪，比先前更白、更硬了。
 
@@ -3621,13 +3599,13 @@ A sleigh slid by with jingling bells and shouts of laughter from the occupants, 
 ===Chinese===
 小厨房里倒够暖和，两间卧室却冷飕飕的，前屋更是冷得像冰窖——那扇门成天到晚关着。黑格外婆总念叨：全家除了她没有一个人挣钱，一个炉子都烧不起，更别说两个了。
 
-吃过平安夜的晚饭，她坐在炉火前的摇椅上摇着，说：「俺心里正惦记哈丽雅特呢，惦记俺这些年是咋一心想把她往正道上拉扯的。」
+吃过平安夜的晚饭，她坐在炉火前的摇椅上摇着，说：“俺心里正惦记哈丽雅特呢，惦记俺这些年是咋一心想把她往正道上拉扯的。”
 
-「我想的是——唉，提他也白搭，」安吉说。
+“我想的是——唉，提他也白搭，”安吉说。
 
 一架雪橇滑过去，铃铛叮当，橇上的人一路笑闹；一伙年轻人唱着圣诞颂歌，往教堂去了。过了一会儿，又一架雪橇带着欢欢喜喜的铃响过去了。
 
-「圣诞老人来喽！」安吉朝她一本正经的小儿子笑着说。「你快些上床，他可就快来喽。千万记得把你的长袜挂起来。」
+“圣诞老人来喽！”安吉朝她一本正经的小儿子笑着说。“你快些上床，他可就快来喽。千万记得把你的长袜挂起来。”
 
 ===Original===
 But Sandy was afraid that she was fooling, and, as he pulled off his clothes, he left his stockings on the floor, stuck into the women's shoes he had been wearing. Then, leaving the bedroom door half open so that the heat and a little light from the kitchen would come in, he climbed into his mother's bed. But he wasn't going to close his eyes yet. Sandy had discovered long ago that you could hear and see many things by not going to sleep when the family expected you to; therefore he remained awake tonight.
@@ -3641,7 +3619,7 @@ Where could she be going, he wondered, this time of night? He heard her footstep
 ===Chinese===
 可桑迪怕她是在哄他。脱衣裳的时候，他把长袜留在了地板上，塞进他一直穿着的那双女式鞋里。随后他让卧室门半开着，好让厨房的热气和一点灯光透进来，自己爬上了母亲的床。可他还不打算合眼。桑迪早就发现：全家都指望你睡着的时候偏不睡，就能听见许多、看见许多；所以今夜他一直醒着。
 
-这时母亲正跟黑格外婆说话：「我想他不会收咱们钱的，你说呢，妈？」老太太答道：「不会的，娃儿。洛根老爹想给俺当情郎，都想了二十年了，他断不会收俺们一个子儿。」
+这时母亲正跟黑格外婆说话：“我想他不会收咱们钱的，你说呢，妈？”老太太答道：“不会的，娃儿。洛根老爹想给俺当情郎，都想了二十年了，他断不会收俺们一个子儿。”
 
 安吉走进半明半暗的卧室，看了看桑迪——他直挺挺躺在床里侧靠窗那头。然后她从墙上取下厚大衣，坐在椅子边上套雨鞋。不多时，他听见前门轻轻合上了。母亲出去了。
 
@@ -3659,7 +3637,7 @@ Then a woman's cloaked figure came slowly back past Sister Johnson's house in th
 Before Annjee's feet touched the porch, he was lying still as though he had been asleep a long time.
 
 ===Chinese===
-「妈妈还病着呢，」孩子想，鼻子抵在冰凉的窗玻璃上。「今天我要是能给她买件礼物就好了。」
+“妈妈还病着呢，”孩子想，鼻子抵在冰凉的窗玻璃上。“今天我要是能给她买件礼物就好了。”
 
 不多时，厨房里传来断断续续的鼾声，桑迪知道黑格在炉边的摇椅里睡踏实了。他从床上坐起来，拿床被子裹住肩膀，就这么望着窗外，遮光帘垂在他背后。
 
@@ -3681,11 +3659,11 @@ But he didn't want to get up. He knew what Santa Claus had brought him and he wa
 ===Chinese===
 桑迪睁开眼时，清晨的阳光正明晃晃地涌进窗来，他对着外头那个白色的世界眨了眨眼。
 
-「你还起不起来啦？」安吉俯身看着他，怯怯地笑着问。「今儿是圣诞早上，宝贝儿。快来看圣诞老人给你带来什么了。快起来。」
+“你还起不起来啦？”安吉俯身看着他，怯怯地笑着问。“今儿是圣诞早上，宝贝儿。快来看圣诞老人给你带来什么了。快起来。”
 
-可他不想起来。圣诞老人给他带来了什么，他心里有数，只想脸冲着墙赖在床上。那不是金色飞驰——如今，他连盼头都彻底没有了。他想把被子蒙上头哭一场，可是「小子！你还没起呢？」黑格外婆在厨房里快活地喊。「小主耶稣正躺在马槽里，把光明洒满全世界呢。老圣诞老人已经来过又走啦！快出来，娃儿，快出来瞧！」
+可他不想起来。圣诞老人给他带来了什么，他心里有数，只想脸冲着墙赖在床上。那不是金色飞驰——如今，他连盼头都彻底没有了。他想把被子蒙上头哭一场，可是“小子！你还没起呢？”黑格外婆在厨房里快活地喊。“小主耶稣正躺在马槽里，把光明洒满全世界呢。老圣诞老人已经来过又走啦！快出来，娃儿，快出来瞧！”
 
-「就来，外婆，」桑迪慢吞吞地说，抹了抹含泪的眼睛，翻身下床，硬是冲着地板上那几样小礼物咧开嘴，笑得又宽又稳——因为孩子知道，大人都指着他笑呢。
+“就来，外婆，”桑迪慢吞吞地说，抹了抹含泪的眼睛，翻身下床，硬是冲着地板上那几样小礼物咧开嘴，笑得又宽又稳——因为孩子知道，大人都指着他笑呢。
 
 ===Original===
 "O! A sled!" he cried in a voice of mock surprise that wasn't his own at all; for there it stood, heavy and awkward, against the wall and beside it on the floor lay two picture-books from the ten-cent store and a pair of white cotton gloves. Above the sled his stocking, tacked to the wall, was partly filled with candy, and the single orange peeped out from the top.
@@ -3697,13 +3675,13 @@ But the sled! Homemade by some rough carpenter, with strips of rusty tin nailed 
 "It's a nice sled, grandma," he lied. "I like it, mama."
 
 ===Chinese===
-「哦！雪橇！」他叫道，那副假装惊喜的腔调，一点儿也不像他自己的。雪橇果然立在那儿，又沉又笨，靠在墙边；旁边的地板上是两本一角钱商店买的图画书，还有一双白棉手套。雪橇上方，他的长袜钉在墙上，装了半截糖果，那只孤零零的橙子从袜口里探出头来。
+“哦！雪橇！”他叫道，那副假装惊喜的腔调，一点儿也不像他自己的。雪橇果然立在那儿，又沉又笨，靠在墙边；旁边的地板上是两本一角钱商店买的图画书，还有一双白棉手套。雪橇上方，他的长袜钉在墙上，装了半截糖果，那只孤零零的橙子从袜口里探出头来。
 
 可这雪橇！不知是哪个手糙的木匠自己敲出来的：木滑板上钉着一条条生了锈的铁皮，拉它用的，是一截晾衣绳！
 
-「真好，」桑迪扯了个谎，一边试着把它提起来，像滑雪橇时那样放到地上。可它沉得很，又太宽，男孩子提在手里根本跑不起来，永远别想冲出一个利落的起速。中间还有一块板翘着。
+“真好，”桑迪扯了个谎，一边试着把它提起来，像滑雪橇时那样放到地上。可它沉得很，又太宽，男孩子提在手里根本跑不起来，永远别想冲出一个利落的起速。中间还有一块板翘着。
 
-「这雪橇真好，外婆，」他又撒了个谎。「我喜欢，妈妈。」
+“这雪橇真好，外婆，”他又撒了个谎。“我喜欢，妈妈。”
 
 ===Original===
 "Mr. Logan made it for you," his mother answered proudly, happy that he was pleased. "I knew you wanted a sled all the time."
@@ -3713,13 +3691,11 @@ But the sled! Homemade by some rough carpenter, with strips of rusty tin nailed 
 "Well, make haste and look at de gloves, and de candy, and them pretty books, too," called Hager from the kitchen, where she was frying strips of salt pork. "My, you sho is a slow chile on Christmas mawin'! Come 'ere and lemme kiss you." She came to the bedroom and picked him up in her arms. "Christmas gift to Hager's baby chile! Come on, Annjee, bring his clothes out here behind de stove an' bring his books, too. … This here's Little Red Riding Hood and the Wolf, and this here's Hansee and Gretsle on de cover—but I reckon you can read 'em better'n I can. … Daughter, set de table. Breakfast's 'bout ready now. Look in de oven an' see 'bout that cornbread. … Lawd, this here Sandy's just like a baby lettin' ole Hager hold him and dress him. … Put yo' foot in that stocking, boy!" And Sandy began to feel happier, sitting on his grandmother's lap behind the stove.
 
 ===Chinese===
-「洛根先生给你做的，」母亲骄傲地答道，见儿子喜欢，她高兴。「我早知道你一直就想有一架雪橇。」
+“洛根先生给你做的，”母亲骄傲地答道，见儿子喜欢，她高兴。“我早知道你一直就想有一架雪橇。”
 
-「这雪橇真好，」桑迪又说了一遍，手里抱着那件沉家伙，咧着嘴一个劲儿地笑。「真是好得不得了的雪橇。」
+“这雪橇真好，”桑迪又说了一遍，手里抱着那件沉家伙，咧着嘴一个劲儿地笑。“真是好得不得了的雪橇。”
 
-「快着点，再看看手套，还有糖，还有那两本俊书，」黑格在厨房里喊，她正煎着一条条咸猪肉。「天哪，圣诞一大早你这娃儿可真能磨蹭！过来，让俺亲一口。」她走进卧室，把他抱进怀里。「圣诞礼物哟，给黑格的心肝娃儿！来呀安吉，把他的衣裳拿到炉子后头来，书也捎来。……这本是《小红帽和大灰狼》，这本封皮上印的是汉森和格蕾托（Hansee and Gretsle）——不过俺估摸，你念得比俺强。……闺女，摆桌子，早饭这就得了。揭开烤箱瞧瞧那玉米面包咋样了。……主啊，这桑迪活脱脱一个小奶娃儿，由着老黑格抱他、给他穿衣裳。……把脚往袜子里伸，小子！」坐在炉子后头外婆的腿上，桑迪渐渐觉得快活起来了。
-
----
+“快着点，再看看手套，还有糖，还有那两本俊书，”黑格在厨房里喊，她正煎着一条条咸猪肉。“天哪，圣诞一大早你这娃儿可真能磨蹭！过来，让俺亲一口。”她走进卧室，把他抱进怀里。“圣诞礼物哟，给黑格的心肝娃儿！来呀安吉，把他的衣裳拿到炉子后头来，书也捎来。……这本是《小红帽和大灰狼》，这本封皮上印的是汉森和格蕾托（Hansee and Gretsle）——不过俺估摸，你念得比俺强。……闺女，摆桌子，早饭这就得了。揭开烤箱瞧瞧那玉米面包咋样了。……主啊，这桑迪活脱脱一个小奶娃儿，由着老黑格抱他、给他穿衣裳。……把脚往袜子里伸，小子！”坐在炉子后头外婆的腿上，桑迪渐渐觉得快活起来了。
 
 ===Original===
 Before noon Buster had come and gone, showing off his new shoes and telling his friend about the train he had gotten that ran on a real track when you wound it up. After dinner Willie-Mae appeared bringing a naked rag doll and a set of china dishes in a blue box. And Sister Johnson sent them a mince pie as a Christmas gift.
@@ -3735,7 +3711,7 @@ Tempy hugged Annjee, too, before she sat down, stiffly, as though the house she 
 
 上黑格外婆家串门的，差不多都敲后门；可傍晚时分前门的铃响了，安吉让桑迪穿过冷冰冰的客厅去开门。门廊上站着他大姨坦皮，怀里抱着几个包装鲜亮的盒子。对桑迪来说，她差不多算个生人了，可他站在门口，她不由分说就在他脑门上亲了一口。随后她穿过屋子走进厨房，那派头，活像庄园女主人驾临仆人的下房。
 
-「哎哟，我的老天爷！」黑格说着，起身来亲她。
+“哎哟，我的老天爷！”黑格说着，起身来亲她。
 
 坦皮也抱了抱安吉，才僵直板正地坐下，仿佛眼下这屋子从来就不曾当过她的家。对小薇莉-梅，她一句话也没说。
 
@@ -3751,13 +3727,13 @@ Tempy hugged Annjee, too, before she sat down, stiffly, as though the house she 
 There was an awkward silence; then Tempy distributed her gifts, kissed them all as though it were her Christian duty, and went her way, saying that she had calls to make at Lawyer and Mrs. Moore's, and Professor Booth's, and Madam Temple's before she returned home. When she had gone, everybody felt relieved—as though a white person had left the house. Willie-Mae began to play again, and Hager pushed her feet out of her shoes once more, while Annjee went into the bedroom and lay down.
 
 ===Chinese===
-「很抱歉，今天没能请你们过来吃圣诞大餐，不过您几位是知道的，斯梅德利先生就是那个脾气，」坦皮开始向母亲和妹妹解释。「我丈夫难得在家，他也不喜欢满屋子客人。不过当然了，晚上晚些时候格伦·米切尔医生（Dr. Glenn Mitchell）和夫人要过来，他们随时光临。……可我总得跑这一趟，给你们送几件礼物来。……您还没见过我的新钢琴吧，妈妈？赶哪个好天儿的下午，我一定来接您去我家住几天。」她笑得恰到好处，话音却是硬邦邦的。
+“很抱歉，今天没能请你们过来吃圣诞大餐，不过您几位是知道的，赛尔斯先生就是那个脾气，”坦皮开始向母亲和妹妹解释。“我丈夫难得在家，他也不喜欢满屋子客人。不过当然了，晚上晚些时候格伦·米切尔医生（Dr. Glenn Mitchell）和夫人要过来，他们随时光临。……可我总得跑这一趟，给你们送几件礼物来。……您还没见过我的新钢琴吧，妈妈？赶哪个好天儿的下午，我一定来接您去我家住几天。”她笑得恰到好处，话音却是硬邦邦的。
 
-「你跟你那新教会处得咋样啊？」黑格问。在这位衣着体面、讲究排场的大女儿跟前，她微微有些局促。
+“你跟你那新教会处得咋样啊？”黑格问。在这位衣着体面、讲究排场的大女儿跟前，她微微有些局促。
 
-「好极了！」坦皮答道。「好极了！希尔神父多么有气派，礼拜仪式绝对雅致！那儿从来沾不上半点老黑气——所以您知道的，妈妈，那正合我意。」
+“好极了！”坦皮答道。“好极了！希尔神父多么有气派，礼拜仪式绝对雅致！那儿从来沾不上半点老黑气——所以您知道的，妈妈，那正合我意。”
 
-「你喜欢就好，」黑格说。
+“你喜欢就好，”黑格说。
 
 一阵尴尬的沉默；随后坦皮把礼物一一分送，挨个儿亲了亲大家，仿佛那是她基督徒的本分，便起身告辞，说她回家之前还要到摩尔律师和太太（Lawyer and Mrs. Moore）家、布思教授（Professor Booth）家、坦普尔夫人（Madam Temple）府上拜会。她走后，人人都松了口气——就像家里走了个白人似的。薇莉-梅重新玩了起来，黑格把两只脚又从鞋里退了出来，安吉则进了卧室，躺下了。
 
@@ -3773,11 +3749,11 @@ Hager gasped in astonishment. "Pick that up, sir," she cried, amazed. "Yo' Aunt 
 ===Chinese===
 桑迪坐在地板上，解开他那件礼物——外头裹了好几层粉红薄纸——在一只鲜亮的圣诞礼盒里，发现一部烫着金字、带插图的大部头《安徒生童话》（Andersen's Fairy Tales）。那厚实的书页、精美的图画，衬得黑格买给他的两本一角钱商店的书又廉价又单薄。它也衬得母亲那架雪橇寒碜，叫他心爱的人送的其余礼物，一概脸上无光。
 
-「我不要它，」他忽然开了口，嗓门放到最大。「我不要坦皮的破书！」他就地抡圆了胳膊，使出全身的劲儿把它往炉子底下扔去。
+“我不要它，”他忽然开了口，嗓门放到最大。“我不要坦皮的破书！”他就地抡圆了胳膊，使出全身的劲儿把它往炉子底下扔去。
 
-黑格倒抽一口冷气。「把它捡起来，小家伙，」她惊得叫起来。「你坦皮大姨给你买了多好、多俊的一本书，你倒把它往炉子底下的灰里扔！主啊可怜见！捡起来，俺说，马上捡！」
+黑格倒抽一口冷气。“把它捡起来，小家伙，”她惊得叫起来。“你坦皮大姨给你买了多好、多俊的一本书，你倒把它往炉子底下的灰里扔！主啊可怜见！捡起来，俺说，马上捡！”
 
-「我不捡！」桑迪犟着嗓子叫。「我不！我喜欢你们送我的雪橇，可我不要坦皮的破书！我就不捡！」
+“我不捡！”桑迪犟着嗓子叫。“我不！我喜欢你们送我的雪橇，可我不要坦皮的破书！我就不捡！”
 
 ===Original===
 Then the astonished Hager grabbed him by the scruff of the neck and jerked him to his feet.
@@ -3791,11 +3767,11 @@ She gave him a startled rap on the head with the back of her hand. "Talkin' sass
 ===Chinese===
 惊呆了的黑格一把揪住他的后脖颈，猛地把他拽得站了起来。
 
-「这神圣的日子，俺还得动手揍你一顿不成？……把那本书捡起来，小家伙！」
+“这神圣的日子，俺还得动手揍你一顿不成？……把那本书捡起来，小家伙！”
 
-「就不！」他嚷道。
+“就不！”他嚷道。
 
-她一怔，用手背在他头上拍了一下。「跟你老外婆犟嘴，还敢跟她说不！」
+她一怔，用手背在他头上拍了一下。“跟你老外婆犟嘴，还敢跟她说不！”
 
 ===Original===
 "What is it?" Annjee called from the bedroom, as Sandy began to wail.
@@ -3805,9 +3781,9 @@ She gave him a startled rap on the head with the back of her hand. "Talkin' sass
 But Sandy was not hurt by his grandmother's easy rap. He was used to being struck on the back of the head for misdemeanors, and this time he welcomed the blow because it gave him, at last, what he had been looking for all day—a sufficient excuse to cry. Now his pent-up tears flowed without ceasing while Willie-Mae sat in a corner clutching her rag doll to her breast, and Tempy's expensive gift lay in the ashes beneath the stove.
 
 ===Chinese===
-「怎么回事？」桑迪哭嚎起来时，安吉在卧室里喊。
+“怎么回事？”桑迪哭嚎起来时，安吉在卧室里喊。
 
-「没啥，」黑格答道，「就是这娃儿犯了魔怔，俺不得不敲他一下——就这么回事！」
+“没啥，”黑格答道，“就是这娃儿犯了魔怔，俺不得不敲他一下——就这么回事！”
 
 不过外婆这随手一拍并不疼。为着种种过错挨后脑勺的拍子，他早就惯了；这一回他反倒巴不得挨这一下，因为它终于给了他一整天都在找的东西——一个痛痛快快哭一场的充分理由。这时，他憋了整天的眼泪流个不住：薇莉-梅抱着她的布娃娃缩在墙角，坦皮那件贵重的礼物，躺在炉子底下的灰里。
 
@@ -3823,7 +3799,7 @@ At school Sandy passed all of his midyear tests and, along with Sadie Butler, wa
 ===Chinese===
 圣诞节过后是一段严寒的日子，冬日的太阳照在冻得又硬又结壳的积雪上，把天色映得明亮——孩子们在雪上滑呀滚呀，乡下进城的干草车装上又大又沉的雪橇滑板改成了雪橇，叮叮当当地从乡下赶进城里来。封冻的河面上可以滑冰，林子那边的山坡上是玩雪橇的好去处，可桑迪从来不带着他的雪橇到人多的地方去，因为他嫌它寒碜。
 
-新年过后，安吉回赖斯太太家上工去了，还有点咳嗽，身子还虚。可账单等着要付，桑迪上学要添鞋子、袜子和衣裳，她再也不能闲待下去了。即便有外婆天天浆洗熨烫——除了主日没有歇过一天——日子还是紧巴巴的，而黑格外婆上了年纪，再这么苦干下去，也着实吃不消了。安吉心想，坦皮好歹该帮衬一点，可她自尊心太强，开不了这个口。再说，坦皮从小跟妹妹们一处做姑娘的时候，就待她们不亲热——可她总该帮着照看照看她们的妈呀。然而安吉一提让坦皮搭把手的事，黑格就说，她谢天谢地还洗得动衣裳，什么都不靠她的任何一个儿女——只要白人还穿一天衣裳。
+新年过后，安吉回赖斯太太家上工去了，还有点咳嗽，身子还虚。可账单等着要付，桑迪上学要添鞋子、袜子和衣裳，她再也不能闲待下去了。即便有母亲天天浆洗熨烫——除了主日没有歇过一天——日子还是紧巴巴的，而黑格外婆上了年纪，再这么苦干下去，也着实吃不消了。安吉心想，坦皮好歹该帮衬一点，可她自尊心太强，开不了这个口。再说，坦皮从小跟妹妹们一处做姑娘的时候，就待她们不亲热——可她总该帮着照看照看她们的妈呀。然而安吉一提让坦皮搭把手的事，黑格就说，她谢天谢地还洗得动衣裳，什么都不靠她的任何一个儿女——只要白人还穿一天衣裳。
 
 学校里，桑迪期中考试门门都过了，同萨迪·巴特勒一起升进了五年级甲班（fifth A）；可班里另一个有色孩子、一个叫玛丽·琼斯（Mary Jones）的小胖丫头没及格，只好留了级。玛丽的妈妈是个身材高大的硫磺黄皮（sulphur-yellow，肤色等级语）女人，在德拉默斯旅馆（Drummer’s Hotel）掌厨。她跑到学校，当着全体孩子的面，把老师狠狠数落了一通，说她是怎生办的学、怎么让玛丽落了榜——她那些话，对这位板着脸的中年白人女教师可不大客气。吵着吵着，肤色的问题也给翻了出来。
 
@@ -3993,7 +3969,7 @@ A tiny perfume-bottle in the bag had broken from the fall, and as she went throu
 
 最后哈丽雅特开口说：“我该走了。”她站起身来，扣上大衣，戴好帽子，又从桌上拿起她那只金属小钱包。
 
-“莫德尔该等急了，不过我想，咱们很快又会见面的。再见，桑迪宝贝！我得走了。……安吉，我这就得走了。……再见，妈！”她浑身在发抖。她弯下腰去亲黑格的时候，钱包从手里滑脱，小金属材料堆似的散落在地板上。她俯下身把它捡了起来。
+“莫德尔该等急了，不过我想，咱们很快又会见面的。再见，桑迪宝贝！我得走了。……安吉，我这就得走了。……再见，妈！”她浑身在发抖。她弯下腰去亲黑格的时候，钱包从手里滑脱，塌成一小堆金属落在地板上。她俯下身把它捡了起来。
 
 “我这就得走了。”
 
@@ -4017,13 +3993,13 @@ Sandy ran almost all the way to Mrs. Rice’s, dropping the letter more than on
 ===Chinese===
 都闻得见春天的气息了。
 
-「这还得好几个礼拜才暖和得了呢！」黑格说。
+“这还得好几个礼拜才暖和得了呢！”黑格说。
 
 话虽这么说，春天的气息还是闻得见。小男孩们已经不穿大衣满街跑了，土拨鼠也瞧见自己的影子了（美国民间说法，这预示着冬天还要拖上好一阵）。篱笆拐角里还积着雪，屋顶上的却都化尽了。各家院子里湿漉漉、泥泞泞的，只是再不是白茫茫一片了。
 
 三月末一个晴朗的午后，一封信来了。邮差跑最后一趟的时候停了脚，把信投进信箱——恰巧让桑迪瞧见了。信是写给他妈妈的，他晓得准是吉姆博伊来的。
 
-「去呀，给她送去。」他外婆一见孩子手里攥着信跑来，就说。「俺晓得你就是要送去。去呀，去吧。」说完又弯下腰熨她的衣裳。
+“去呀，给她送去。”他外婆一见孩子手里攥着信跑来，就说。“俺晓得你就是要送去。去呀，去吧。”说完又弯下腰熨她的衣裳。
 
 桑迪去赖斯太太家，一路上几乎全是跑着的，兴奋得压根没想到把信揣进兜里，那封信在泥泞的人行道上掉了一回又一回。他一溜烟窜进大院子，绕到白人太太的后门口——门却锁着！他咚咚咚大声敲了老半天，末了楼上一扇窗子开了，安吉头上包着块掸灰的抹布，在太阳地里眯着眼往下瞧。
 
@@ -4041,15 +4017,15 @@ Sandy stood on the steps looking at his mother, her bosom heaving, her sleeves r
 Annjee did her best to hold the letter with one hand and pick up Sandy with the other, but he had grown considerably during the winter and she was still a little weak from her illness; so she bent down to his level and kissed him several times before she reread the letter.
 
 ===Chinese===
-「谁呀？」她尖着嗓子喊，心里当是来了个货郎或是误了钟点的生意人，她可不想为这号人停下手里的大扫除。
+“谁呀？”她尖着嗓子喊，心里当是来了个货郎或是误了钟点的生意人，她可不想为这号人停下手里的大扫除。
 
 桑迪气喘吁吁地举着信，正要开口，那扇窗砰地关上了。他听得见妈妈几乎是连滚带跌地冲下后楼梯——她跑得那么急。接着钥匙在锁眼里飞快一转，门开了，安吉连门也顾不上带，从他手里接过信，站在原地就撕了开来。
 
-「是吉姆博伊来的！」
+“是吉姆博伊来的！”
 
 桑迪站在台阶上望着妈妈：她胸口起伏，袖子高高挽起，头上扎的那块白布，衬着她那张深棕色的脸，白上加白。
 
-「信上说他在底特律。……嗯！我可从没见他写过这么长的信。上面写着：『我这个冬天一直够呛，直到落脚到这儿才算安顿下来。如今光景看着挺不坏，到处都在盖房子，汽车厂里正开出好多好多活计……这儿的黑人真不少……但愿你和桑迪都好。对不住，圣诞节没能给你们捎点什么，那阵子我在圣保罗，穷得精光。……替我亲亲咱的儿子。……替我向妈问好，哪怕她不爱听呢。爱你的丈夫，吉姆博伊·罗杰斯。』」
+“信上说他在底特律。……嗯！我可从没见他写过这么长的信。上面写着：‘我这个冬天一直够呛，直到落脚到这儿才算安顿下来。如今光景看着挺不坏，到处都在盖房子，汽车厂里正开出好多好多活计……这儿的黑人真不少……但愿你和桑迪都好。对不住，圣诞节没能给你们捎点什么，那阵子我在圣保罗，穷得精光。……替我亲亲咱的儿子。……替我向妈问好，哪怕她不爱听呢。爱你的丈夫，吉姆博伊·罗杰斯。’”
 
 安吉一手擎着信，一手使劲要把桑迪抱起来，可他一冬里蹿了个子，她又才病了一场，身上还有几分虚；于是她弯下腰，就着他那个头，一连亲了他好几口，才重新去读那封信。
 
@@ -4065,15 +4041,15 @@ It was a dime. Sandy skipped around the house and down the street in the chilly 
 Buster’s mother was a seamstress, and, after opening the front door and greeting Sandy with a cheery “Hello,” she returned to her machine and a friend who was calling on her. She was a tall young light-mulatto woman, with skin like old ivory. Maybe that was why Buster was so white. But her husband was a black man who worked on the city’s garbage-trucks and was active politically when election time came, getting colored men to vote Republican. Everybody said he made lots of money, but that he wasn’t really Buster’s father.
 
 ===Chinese===
-「你爸爸来的信！」她说。「嗯——嗯。……进屋里来，暖和暖和。让我再瞧瞧他写了啥！」……她点着白人家厨房里的煤气烤炉，捧着信在炉子跟前坐下来，忘了钟点，忘了赖斯太太家的晚饭时候眼看就到，什么都忘了。「我爸爸来的信！我那远在天边的糖爸爸来的信！」
+“你爸爸来的信！”她说。“嗯——嗯。……进屋里来，暖和暖和。让我再瞧瞧他写了啥！”……她点着白人家厨房里的煤气烤炉，捧着信在炉子跟前坐下来，忘了钟点，忘了赖斯太太家的晚饭时候眼看就到，什么都忘了。“我爸爸来的信！我那远在天边的糖爸爸来的信！”
 
-「是我爸爸来的信，」桑迪纠正道。……「哎，妈，给我五分钱买弹珠吧。我想玩儿去。」
+“是我爸爸来的信，”桑迪纠正道。……“哎，妈，给我五分钱买弹珠吧。我想玩儿去。”
 
-安吉眼睛一刻不离那封宝贝信，手在围裙兜里摸索了半天，摸出一枚硬币。「拿去玩吧！」她说。
+安吉眼睛一刻不离那封宝贝信，手在围裙兜里摸索了半天，摸出一枚硬币。“拿去玩吧！”她说。
 
 是一毛钱。桑迪蹦蹦跳跳地绕过那座宅子，顶着凉丝丝的太阳沿街跑下去。反正回家也得路过巴斯特家，他决定先进去待上一会儿，只见他的朋友正在屋里，拿一把生了锈的折刀，想把晾衣夹子削成小船。
 
-巴斯特的妈妈是个做针线活的女裁缝。她开了前门，欢欢喜喜地招呼了桑迪一声「你好」，就回到缝纫机和一位来做客的女友那边去了。她是个高挑年轻的浅肤色混血女人，皮肤像陈年老象牙。巴斯特那么白，也许就是这个缘故。可她丈夫是个黑人，在城里开垃圾车，一到选举就积极张罗政治上的事，发动黑人男人们投共和党的票。人人都说他挣了大钱，又说巴斯特其实并不是他的儿子。
+巴斯特的妈妈是个做针线活的女裁缝。她开了前门，欢欢喜喜地招呼了桑迪一声“你好”，就回到缝纫机和一位来做客的女友那边去了。她是个高挑年轻的浅肤色混血女人，皮肤像陈年老象牙。巴斯特那么白，也许就是这个缘故。可她丈夫是个黑人，在城里开垃圾车，一到选举就积极张罗政治上的事，发动黑人男人们投共和党的票。人人都说他挣了大钱，又说巴斯特其实并不是他的儿子。
 
 ===Original===
 The golden-haired child gave Sandy a butcher-knife and together they whacked at the clothespins. You could hear the two women talking plainly in the little sewing-room, where the machine ran between snatches of conversation.
@@ -4089,13 +4065,13 @@ The machine started to whir, making the conversation inaudible for a few minutes
 ===Chinese===
 金头发的孩子递给桑迪一把切肉刀，两个人便对着那些晾衣夹子一顿猛剁。小缝纫间里两个女人说话的声音听得清清楚楚，缝纫机在说话的空当里嗒嗒地转。
 
-「是呀，」巴斯特的妈妈正说着，「要叫这孩子守着他黑人的本分，可真要我的命！他那一举一动，活得跟个白人一模一样。你知道他上礼拜干了什么？把我屋里天竺葵的花全剪了，带到学校去，送给了同年级的多萝西·马洛（Dorothy Marlow）。你知道多萝西是谁吧？马洛参议员的千金！……我就说：『巴斯特，你要是再剪我的花去送哪个小姑娘，我就狠狠罚你；可你要是剪了去送小白人姑娘，我真不知道会拿你怎么着。……你不知道黑人男孩为这种事是要叫人家吊死的吗？』我是想吓唬吓唬他——因为你知道，这种事哪怕在学校的孩子堆里，也可能惹出乱子。……可我还是没忍住，笑了。」
+“是呀，”巴斯特的妈妈正说着，“要叫这孩子守着他黑人的本分，可真要我的命！他那一举一动，活得跟个白人一模一样。你知道他上礼拜干了什么？把我屋里天竺葵的花全剪了，带到学校去，送给了同年级的多萝西·马洛（Dorothy Marlow）。你知道多萝西是谁吧？马洛参议员的千金！……我就说：‘巴斯特，你要是再剪我的花去送哪个小姑娘，我就狠狠罚你；可你要是剪了去送小白人姑娘，我真不知道会拿你怎么着。……你不知道黑人男孩为这种事是要叫人家吊死的吗？’我是想吓唬吓唬他——因为你知道，这种事哪怕在学校的孩子堆里，也可能惹出乱子。……可我还是没忍住，笑了。”
 
-她那位朋友也笑了。「这小家伙可真够辣的，这么早就晓得给女人送花了，送的还偏是个白人姑娘！伊尔维拉，你这个儿子手脚可真够快的，我说真的。……不过你知道吗，你们刚搬来那会儿，我瞧见你带着孩子进进出出，还当你们娘儿俩都是白人呢。直到我男人说：『那是埃迪的媳妇！』我才知道你们是有色人。在我眼里，你们当时可真是白人模样。」
+她那位朋友也笑了。“这小家伙可真够辣的，这么早就晓得给女人送花了，送的还偏是个白人姑娘！伊尔维拉，你这个儿子手脚可真够快的，我说真的。……不过你知道吗，你们刚搬来那会儿，我瞧见你带着孩子进进出出，还当你们娘儿俩都是白人呢。直到我男人说：‘那是埃迪的媳妇！’我才知道你们是有色人。在我眼里，你们当时可真是白人模样。”
 
 缝纫机呼呼地转起来，有几分钟听不清她们说什么了。等桑迪再接上她们的话音，她们已经在谈黑人们打算兴建的麋鹿会（Elks）会所了。
 
-「你能出来吗？」桑迪问巴斯特——他看准了，凭这些硬邦邦的衣夹子和两把钝刀子，他们是怎么也刻不出个名堂来的。
+“你能出来吗？”桑迪问巴斯特——他看准了，凭这些硬邦邦的衣夹子和两把钝刀子，他们是怎么也刻不出个名堂来的。
 
 ===Original===
 “Maybe,” said Buster. “I’ll go see.” And he went into the other room and asked his mother.
@@ -4109,11 +4085,11 @@ The two children went to Mrs. Rumford’s shop on the corner and bought three c
 Aunt Hager was making mush for supper. She sent him to the store for a pint bottle of milk as soon as he arrived, but he forgot to take the bottle and had to come back for it.
 
 ===Chinese===
-「兴许吧，」巴斯特说。「我去问问。」他就到那边屋里问他妈妈去了。
+“兴许吧，”巴斯特说。“我去问问。”他就到那边屋里问他妈妈去了。
 
-「把大衣穿上，」她吩咐道。「还没到夏天呢。天黑以前给我回屋里来。」
+“把大衣穿上，”她吩咐道。“还没到夏天呢。天黑以前给我回屋里来。”
 
-「好的，薇拉，」孩子说。
+“好的，薇拉，”孩子说。
 
 两个孩子到街角拉姆福德太太的铺子里，买了三分钱的糖果，又买了七分钱的小弹子（peewees，弹珠游戏用的小号弹珠），等天暖了好拿出来玩。随后桑迪陪巴斯特走回他家，两人在街上又玩了一会儿，桑迪才转身一路跑回家去。
 
@@ -4131,15 +4107,15 @@ They were just finishing supper when Annjee got home with two chocolate eclairs 
 “I said I’m going to him, ma! I got to!” Annjee stood with her coat and hat still on, holding the sticky letter. “I’m going where my heart is, ma!﻿ ﻿… Oh, not today.” She put her arms around her mother’s neck. “I don’t mean today, mama, nor next week. I got to save some money first. I only got a little now. But I mean I’m going to him soon’s I can. I can’t help it, ma﻿—I love him!”
 
 ===Chinese===
-「脑袋要不是长在你脖子上，你连脑袋都要忘了带！」老太太数落他。
+“脑袋要不是长在你脖子上，你连脑袋都要忘了带！”老太太数落他。
 
 他们正要吃完晚饭，安吉到家了，大衣口袋里揣着两只巧克力闪电泡芙（chocolate eclairs），跟吉姆博伊的那封信挤作一团，都压烂了。
 
-「嗨！瞧我这糊涂劲儿！」她说着，一只手伸进那黏糊糊的一摊里。「可是你听着，妈！吉姆博伊找着活了，在底特律干得不赖，信上说的。……我要去他那儿！」
+“嗨！瞧我这糊涂劲儿！”她说着，一只手伸进那黏糊糊的一摊里。“可是你听着，妈！吉姆博伊找着活了，在底特律干得不赖，信上说的。……我要去他那儿！”
 
-「你说啥？」黑格倒抽一口气，勺子当啷掉进玉米糊碗里。「你说的啥？」
+“你说啥？”黑格倒抽一口气，勺子当啷掉进玉米糊碗里。“你说的啥？”
 
-「我说了我要去他那儿，妈！我非去不可！」安吉站在那儿，大衣帽子还没脱，手里攥着那封黏糊糊的信。「我要到我心尖上的人在的地方去，妈！……哦，不是今天。」她搂住妈妈的脖子。「我不是说今天，妈，也不是下礼拜。我得先攒点钱。眼下我手里只有一点点。可我的意思是，我一能动身就去找他。我管不住自己，妈——我爱他！」
+“我说了我要去他那儿，妈！我非去不可！”安吉站在那儿，大衣帽子还没脱，手里攥着那封黏糊糊的信。“我要到我心尖上的人在的地方去，妈！……哦，不是今天。”她搂住妈妈的脖子。“我不是说今天，妈，也不是下礼拜。我得先攒点钱。眼下我手里只有一点点。可我的意思是，我一能动身就去找他。我管不住自己，妈——我爱他！”
 
 ===Original===
 “Lawd, is you foolish?” cried Hager. “What’s you gwine do with this chile, trapesin’ round after Jimboy? What you gwine do if he leaves you in Detroiter or wherever he are? What you gwine do then? You loves him! Huh!”
@@ -4151,13 +4127,13 @@ They were just finishing supper when Annjee got home with two chocolate eclairs 
 “Couldn’t he stay with you, mama? And then maybe we’d come back here and live, Jimboy and me, some time, when we get a little money ahead, and could pay off the mortgage on the house.﻿ ﻿… But there ain’t no use arguing, mama, I got to go!”
 
 ===Chinese===
-「主啊，你是犯傻了吗？」黑格喊道。「跟在吉姆博伊后头东跑西颠，这个娃儿你打算咋办？他要是把你撂在底特律还是别的什么鬼地方，你咋办？到那时候你咋办？你爱他！哼！」
+“主啊，你是犯傻了吗？”黑格喊道。“跟在吉姆博伊后头东跑西颠，这个娃儿你打算咋办？他要是把你撂在底特律还是别的什么鬼地方，你咋办？到那时候你咋办？你爱他！哼！”
 
-「可他不会把我撂在底特律的，因为他到哪儿，我就跟到哪儿，」她说，眼睛亮晶晶的。「他再也不会丢下我了！」
+“可他不会把我撂在底特律的，因为他到哪儿，我就跟到哪儿，”她说，眼睛亮晶晶的。“他再也不会丢下我了！”
 
-「那桑迪呢？」
+“那桑迪呢？”
 
-「他不能留下跟着您吗，妈？往后说不定我和吉姆博伊攒下几个钱，手头宽裕了，把房子上的押款还清，还会回这儿来住的。……可是争也没用，妈，我非去不可！」
+“他不能留下跟着您吗，妈？往后说不定我和吉姆博伊攒下几个钱，手头宽裕了，把房子上的押款还清，还会回这儿来住的。……可是争也没用，妈，我非去不可！”
 
 ===Original===
 Hager had never seen Annjee so positive before; she sat speechless, looking at the bowl of mush.
@@ -4175,17 +4151,15 @@ The youngster looked at Hager, moving slowly about the kitchen putting away the 
 ===Chinese===
 黑格从没见过安吉这么拿得定主意；她坐在那儿一句话也说不出，眼睛望着那碗玉米糊。
 
-「我得去一个不冷清、也不憋闷的地方——那就是吉姆博伊在的地方！我一能走就得走。」
+“我得去一个不冷清、也不憋闷的地方——那就是吉姆博伊在的地方！我一能走就得走。”
 
 黑格站起身来，往炉子上坐了锅水，烧热了预备洗碗。
 
-「一个接一个，你们都要离开俺——坦皮，接着是哈丽雅特，如今是你，」她说。「可桑迪会守着俺的，是不是，娃儿？他是不会丢下他外婆的。」
+“一个接一个，你们都要离开俺——坦皮，接着是哈丽雅特，如今是你，”她说。“可桑迪会守着俺的，是不是，娃儿？他是不会丢下他外婆的。”
 
 孩子望着黑格在厨房里慢腾腾地走来走去，收拾晚饭的家什。
 
-「俺还要把你栽培成个体面人呢，桑迪。只要主肯留俺这条老命，俺总要正正经经拉扯成器一个娃儿——就一个，拉扯成器！」她喃喃地说。
-
----
+“俺还要把你栽培成个体面人呢，桑迪。只要主肯留俺这条老命，俺总要正正经经拉扯成器一个娃儿——就一个，拉扯成器！”她喃喃地说。
 
 ===Original===
 That night the March wind began to blow and the windowpanes rattled. Sandy woke up in the dark, lying close and warm beside his mother. When he went back to sleep again, he dreamed that his Aunt Tempy’s Christmas book had been turned into a chariot, and that he was riding through the sky with Tempy standing very dignifiedly beside him as he drove. And he couldn’t see anybody down on earth, not even Hager.
@@ -4195,11 +4169,11 @@ When his mother rolled out at six o’clock to go to work, he woke up again, and
 He wondered sometimes whether if he washed and washed his face and hands, he would ever be white. Someone had told him once that blackness was only skin-deep.﻿ ﻿… And would he ever have a big house with electric lights in it, like his Aunt Tempy﻿—but it was mostly white people who had such fine things, and they were mean to colored.﻿ ﻿… Some white folks were nice, though. Earl was nice at school, but not the little boys across the street, who called him “nigger” every day﻿ ﻿… and not Mrs. Rice, who scolded his mother.﻿ ﻿… Aunt Harrie didn’t like any white folks at all.﻿ ﻿… But Jesus was white and wore a long, white robe, like a woman’s, on the Sunday-school cards.﻿ ﻿… Once Jimmy Lane said: “God damn Jesus” when the teacher scolded him for not knowing his Bible lesson. He said it out loud in church, too, and the church didn’t fall down on him, as Sandy thought it might.﻿ ﻿… Grandma said it was a sin to cuss and swear, but all the fellows at school swore﻿—and Jimboy did, too. But every time Sandy said “God damn,” he felt bad, because Aunt Hager said God was mighty good and it was wrong to take His name in vain. But he would like to learn to say “God damn” without feeling anything like most boys said it﻿—just “God damn!﻿ ﻿… God damn!﻿ ﻿… God damn!” without being ashamed of himself.﻿ ﻿… The Lord never seemed to notice, anyhow.﻿ ﻿… And when he got big, he wanted to travel like Jimboy. He wanted to be a railroad engineer, but Harriett had said there weren’t any colored engineers on trains.﻿ ﻿… What would he be, then? Maybe a doctor; but it was more fun being an engineer and travelling far away.
 
 ===Chinese===
-这天夜里，三月的风刮了起来，窗玻璃哐啷哐啷直响。桑迪在黑暗里醒来，紧挨着妈妈躺着，暖烘烘的。再睡过去之后，他梦见坦皮小姨那本圣诞节的书变成了一驾四轮马车，他赶着车在天上跑，坦皮端端正正、煞有派头地站在他身旁。往地上望，一个人影也瞧不见，连黑格外婆也瞧不见。
+这天夜里，三月的风刮了起来，窗玻璃哐啷哐啷直响。桑迪在黑暗里醒来，紧挨着妈妈躺着，暖烘烘的。再睡过去之后，他梦见坦皮大姨那本圣诞节的书变成了一驾四轮马车，他赶着车在天上跑，坦皮端端正正、煞有派头地站在他身旁。往地上望，一个人影也瞧不见，连黑格外婆也瞧不见。
 
 六点钟妈妈翻身下床去上工，他又醒了一回。她穿衣裳的时候，他躺着，看自己呼出的气在冷屋子里一团一团地往上飘。窗外是一片荒寒的灰色，三月的风在光秃秃的树枝间呜呜地灌，刮得凶极了。他听见黑格外婆在厨房里捅炉子，生起一炉旺火，好烧水煮咖啡。随后前门一响，妈妈出去了，门砰地关上时，风声猛烈地呼号起来。被窝里又舒服又暖和，他就躺在厚被子底下，半做梦半琢磨，直到外婆摇醒他叫他起床。多少希奇古怪、带着睡意的念头就这么漂过他的脑子——不光那天早晨，几乎每天早晨，他躺在暖被窝里，等黑格喊上他三遍四遍、催他起来准备上学的时候，都是这样。
 
-他有时候琢磨，要是把脸和手洗了又洗、洗了又洗，到底能不能洗成白的。有人跟他说过，黑不过是一层皮。……他往后能不能也有一座装着电灯的大房子，就像坦皮小姨家的那样——不过那样好的东西多半在白人手里，而且他们待黑人可凶着呢。……不过也有些白人是好的。学校里的厄尔就不错，可街对面那几个小男孩不行，他们天天喊他「黑鬼」……赖斯太太也不行，她净骂他妈妈。……哈丽小姨呢，是什么白人都讨厌的。……可是耶稣是白人，主日学校的画片上，他穿着一件长长的白袍子，跟女人的衣裳似的。……有一回吉米·莱恩因为答不上圣经功课挨了老师的骂，冒出一句「该死的耶稣」。他还在教堂里大声说了出来，教堂也没有塌下来砸他，桑迪原先还当要塌呢。……外婆说，骂人赌咒是罪过，可学校里的家伙们个个都骂——吉姆博伊也骂。可桑迪每回说「该死」，心里就难受，因为黑格外婆说过，上帝好得不得了，没事妄称他的名字是不对的。可他倒真想学会像大多数男孩子那样，说「该死」的时候心里一点不当事——就是「该死！……该死！……该死！」说得不臊得慌。……反正主好像压根儿没理会过。……等他长大了，他要像吉姆博伊那样到处闯荡。他想当火车司机，可哈丽雅特说过，火车上根本没有黑人当司机的。……那他将来做什么好呢？兴许当医生；不过当司机、跑得远远的，才更有意思。
+他有时候琢磨，要是把脸和手洗了又洗、洗了又洗，到底能不能洗成白的。有人跟他说过，黑不过是一层皮。……他往后能不能也有一座装着电灯的大房子，就像坦皮大姨家的那样——不过那样好的东西多半在白人手里，而且他们待黑人可凶着呢。……不过也有些白人是好的。学校里的厄尔就不错，可街对面那几个小男孩不行，他们天天喊他“黑鬼”……赖斯太太也不行，她净骂他妈妈。……哈丽小姨呢，是什么白人都讨厌的。……可是耶稣是白人，主日学校的画片上，他穿着一件长长的白袍子，跟女人的衣裳似的。……有一回吉米·莱恩因为答不上圣经功课挨了老师的骂，冒出一句“该死的耶稣”。他还在教堂里大声说了出来，教堂也没有塌下来砸他，桑迪原先还当要塌呢。……外婆说，骂人赌咒是罪过，可学校里的家伙们个个都骂——吉姆博伊也骂。可桑迪每回说“该死”，心里就难受，因为黑格外婆说过，上帝好得不得了，没事妄称他的名字是不对的。可他倒真想学会像大多数男孩子那样，说“该死”的时候心里一点不当事——就是“该死！……该死！……该死！”说得不臊得慌。……反正主好像压根儿没理会过。……等他长大了，他要像吉姆博伊那样到处闯荡。他想当火车司机，可哈丽雅特说过，火车上根本没有黑人当司机的。……那他将来做什么好呢？兴许当医生；不过当司机、跑得远远的，才更有意思。
 
 ===Original===
 Sandy wished Annjee would take him with her when she went to join Jimboy﻿—but then Aunt Hager would be all by herself, and grandma was so nice to him he would hate to leave her alone. Who would cut wood for her then?﻿ ﻿… But when he got big, he would go to Detroit. And maybe New York, too, where his geography said they had the tallest buildings in the world, and trains that ran under the river.﻿ ﻿… He wondered if there were any colored people in New York.﻿ ﻿… How ugly African colored folks looked in the geography﻿—with bushy heads and wild eyes! Aunt Hager said her mother was an African, but she wasn’t ugly and wild; neither was Aunt Hager; neither was little dark Willie-Mae, and they were all black like Africans.﻿ ﻿… And Reverend Braswell was as black as ink, but he knew God.﻿ ﻿… God didn’t care if people were black, did He?﻿ ﻿… What was God? Was He a man or a lamb or what? Buster’s mother said God was a light, but Aunt Hager said He was a King and had a throne and wore a crown﻿—she intended to sit down by His side by and by.﻿ ﻿… Was Buster’s father white? Buster was white and colored both. But he didn’t look like he was colored. What made Buster not colored?﻿ ﻿… And what made girls different from boys?﻿ ﻿… Once when they were playing house, Willie-Mae told him how girls were different from boys, but they didn’t know why. Now Willie-Mae was in the seventh grade and had hard little breasts that stuck out sharp-like, and Jimmy Lane said dirty things about Willie-Mae.﻿ ﻿… Once he asked his mother what his navel was for and she said, “Layovers to catch meddlers.” What did that mean?﻿ ﻿… And how come ladies got sick and stayed in bed when they had babies? Where did babies come from, anyhow? Not from storks﻿—a fairy-story like Santa Claus.﻿ ﻿… Did God love people who told fairy-stories and lied to kids about storks and Santa Claus?﻿ ﻿… Santa Claus was no good, anyhow! God damn Santa Claus for not bringing him the sled he wanted Christmas! It was all a lie about Santa Claus!
@@ -4213,17 +4187,15 @@ The sound of Hager pouring coal on the fire and dragging her washtubs across the
 “Yes’m.” So with a kick of the feet his covers went flying back and Sandy ran to the warmth of the little kitchen, where he dressed, washed, and ate. Then he yelled for Willie-Mae﻿—when he felt like it﻿—or else went on to school without her, joining some of the boys on the way.
 
 ===Chinese===
-桑迪巴不得安吉去投奔吉姆博伊的时候把他也带上——可那样黑格外婆就要孤零零一个人了，外婆待他那么好，他真不忍心撂下她不管。到那时候，谁替她劈柴呢？……可等他长大了，他要到底特律去。说不定还去纽约，地理课本上说，那儿有世界上最高的房子，还有从河底下开的火车。……他不知道纽约有没有黑人。……地理课本上的非洲黑人画得多丑啊——蓬着脑袋，瞪着一双野蛮的眼睛！黑格外婆说她的妈妈就是个非洲人，可她既不丑，也不野蛮；黑格外婆也不丑不野蛮；黑黑的小薇莉-梅也不丑不野蛮，而她们全都黑得像非洲人一样。……布拉斯韦尔牧师黑得像墨汁，可他认识上帝。……上帝并不嫌人黑，对不对？……上帝到底是什么呢？是个人，是只羔羊，还是别的什么？巴斯特的妈妈说上帝是一束光，黑格外婆却说他是位国王，有宝座，戴王冠——她打算往后就坐到上帝身边去。……巴斯特的爸爸是白人吗？巴斯特既是白人，又是黑人。可他看上去不像黑人。是什么让巴斯特不算黑人的呢？……女孩和男孩又差在哪儿呢？……有一回过家家，薇莉-梅告诉过他女孩和男孩差在哪儿，可他们俩也说不出个为什么。如今薇莉-梅上了七年级，胸前尖尖地挺出两个硬硬的小乳房，吉米·莱恩净拿她说下流话。……有一回他问妈妈，肚脐是干什么用的，她回答说：「那是专给爱管闲事的人预备的。」这是什么意思？……女人家怎么会一生了娃娃就害病躺倒？娃娃到底是从哪儿来的呢？总不会是鹳鸟衔来的——那跟圣诞老人一样，是哄孩子的童话。……上帝喜不喜欢那些编童话、拿鹳鸟和圣诞老人骗孩子的人呢？……反正圣诞老人不是个好东西！该死的圣诞老人，圣诞节连他心心念念的雪橇都不送！圣诞老人那一套，全是谎话！
+桑迪巴不得安吉去投奔吉姆博伊的时候把他也带上——可那样黑格外婆就要孤零零一个人了，外婆待他那么好，他真不忍心撂下她不管。到那时候，谁替她劈柴呢？……可等他长大了，他要到底特律去。说不定还去纽约，地理课本上说，那儿有世界上最高的房子，还有从河底下开的火车。……他不知道纽约有没有黑人。……地理课本上的非洲黑人画得多丑啊——蓬着脑袋，瞪着一双野蛮的眼睛！黑格外婆说她的妈妈就是个非洲人，可她既不丑，也不野蛮；黑格外婆也不丑不野蛮；黑黑的小薇莉-梅也不丑不野蛮，而她们全都黑得像非洲人一样。……布拉斯韦尔牧师黑得像墨汁，可他认识上帝。……上帝并不嫌人黑，对不对？……上帝到底是什么呢？是个人，是只羔羊，还是别的什么？巴斯特的妈妈说上帝是一束光，黑格外婆却说他是位国王，有宝座，戴王冠——她打算往后就坐到上帝身边去。……巴斯特的爸爸是白人吗？巴斯特既是白人，又是黑人。可他看上去不像黑人。是什么让巴斯特不算黑人的呢？……女孩和男孩又差在哪儿呢？……有一回过家家，薇莉-梅告诉过他女孩和男孩差在哪儿，可他们俩也说不出个为什么。如今薇莉-梅上了七年级，胸前尖尖地挺出两个硬硬的小乳房，吉米·莱恩净拿她说下流话。……有一回他问妈妈，肚脐是干什么用的，她回答说：“那是专给爱管闲事的人预备的。”这是什么意思？……女人家怎么会一生了娃娃就害病躺倒？娃娃到底是从哪儿来的呢？总不会是鹳鸟衔来的——那跟圣诞老人一样，是哄孩子的童话。……上帝喜不喜欢那些编童话、拿鹳鸟和圣诞老人骗孩子的人呢？……反正圣诞老人不是个好东西！该死的圣诞老人，圣诞节连他心心念念的雪橇都不送！圣诞老人那一套，全是谎话！
 
-黑格往炉子里添煤、又把洗衣盆一只只拖过厨房地板预备开工的声响，把桑迪从迷迷糊糊的半梦半醒里搅醒了。他在床上翻了个身，床板弹簧一响，外婆听见了，大声喊道：「桑迪！还不起来！都七点过了！你想上学迟到咋的？」
+黑格往炉子里添煤、又把洗衣盆一只只拖过厨房地板预备开工的声响，把桑迪从迷迷糊糊的半梦半醒里搅醒了。他在床上翻了个身，床板弹簧一响，外婆听见了，大声喊道：“桑迪！还不起来！都七点过了！你想上学迟到咋的？”
 
-「哎，就来，外婆！」他在被子底下应道。「可是这屋里冷呀。」
+“哎，就来，外婆！”他在被子底下应道。“可是这屋里冷呀。”
 
-「你晓得不能在那头屋里穿衣裳！把衣裳抱出来，到炉子后头穿，小子。」
+“你晓得不能在那头屋里穿衣裳！把衣裳抱出来，到炉子后头穿，小子。”
 
-「哎。」于是他两脚一蹬，被子哗地掀飞，桑迪一溜烟跑进小厨房的暖和气里，在那儿穿衣裳、洗脸、吃饭。然后，高兴的时候，他就扯着嗓子喊薇莉-梅一起走——不然就自个儿先上学去，路上跟几个男孩子搭伴。
-
----
+“哎。”于是他两脚一蹬，被子哗地掀飞，桑迪一溜烟跑进小厨房的暖和气里，在那儿穿衣裳、洗脸、吃饭。然后，高兴的时候，他就扯着嗓子喊薇莉-梅一起走——不然就自个儿先上学去，路上跟几个男孩子搭伴。
 
 ===Original===
 So spring was coming and Annjee worked diligently at Mrs. Rice’s day after day. Often she did something extra for Mrs. Rice’s sister and her children﻿—pressed a shirtwaist or ironed some stockings﻿—and so added a few quarters or maybe even a dollar to her weekly wages, all of which she saved to help carry her to Jimboy in Detroit.
@@ -4237,11 +4209,11 @@ So before the first buds opened on the apple-tree in the backyard, Annjee had go
 ===Chinese===
 春天就这样一天天近了，安吉在赖斯太太家日复一日地勤谨做活。她常给赖斯太太的妹妹和那两个孩子额外干点活——熨一件女式衬衫呀，烫几双长袜呀——这样每礼拜的工钱里就能添上几个两毛五，有时兴许还能多出一块钱。这些钱她一个子儿一个子儿地攒着，好凑足去底特律投奔吉姆博伊的路费。
 
-十年来，她做饭、洗衣、熨衣、擦洗——图的是什么？图的不过是一年里那几个礼拜、或者那么半年：吉姆博伊从什么陌生地方回到家，用他那结实的胳膊搂住她，亲她，低低地唤一声：「安吉，宝贝儿！」她干活为的就是这个——有这个盼头，那些阴沉沉的月份就算不了什么，苦熬的年头也都淡过去了。可如今他走了整整一个冬天，而且照那封信看，一时半会儿还未必回来，因为他说底特律对黑人来说是个好地方。……至于斯坦顿——唉，安吉心想，天下总还有更好的城镇吧，女人家不至于为了活下去就得这么没死没活地干。……再说，那也是吉姆博伊在的地方。
+十年来，她做饭、洗衣、熨衣、擦洗——图的是什么？图的不过是一年里那几个礼拜、或者那么半年：吉姆博伊从什么陌生地方回到家，用他那结实的胳膊搂住她，亲她，低低地唤一声：“安吉，宝贝儿！”她干活为的就是这个——有这个盼头，那些阴沉沉的月份就算不了什么，苦熬的年头也都淡过去了。可如今他走了整整一个冬天，而且照那封信看，一时半会儿还未必回来，因为他说底特律对黑人来说是个好地方。……至于斯坦顿——唉，安吉心想，天下总还有更好的城镇吧，女人家不至于为了活下去就得这么没死没活地干。……再说，那也是吉姆博伊在的地方。
 
 就这样，不等后院苹果树绽出头一个花苞，安吉已经去了底特律，把桑迪留给了外婆。等到苹果花开得满树满枝，小屋里住着的，就只剩下一个白头发的老太婆和她的外孙了。
 
-「一个接一个，他们都离开你了，」黑格慢慢地说。「一个接一个，你的娃儿们都走光了。」
+“一个接一个，他们都离开你了，”黑格慢慢地说。“一个接一个，你的娃儿们都走光了。”
 
 ## XVI Nothing but Love / 十六 唯有爱
 
@@ -4258,8 +4230,6 @@ Sandy was getting to be too big a boy to sit in his grandmother’s lap and be r
 这些孤单的日子，黑格把安慰和陪伴都寄托在了桑迪身上。漫长的夏夜，他们一块儿坐在前门廊上，她给外孙讲故事。有时约翰逊姊妹过来，陪他们坐一会儿，抽着烟。有时德·卡特夫人也在座，满嘴闲篇儿和大词儿，三句不离社团啦、种族啦。可更多的时候只有他们俩——灰头发的黑人洗衣妇，和棕色皮肤的小男孩。奴隶时代的故事、神话、民间传说，像兔子大哥和柏油娃娃（the Rabbit and the Tar Baby）的故事；内战、亚伯·林肯（Abe Lincoln）、自由；见到主的异象；还有经年累月的信仰与劳作、爱与挣扎——都装满了黑格外婆夏夜的话语，萤火虫明明灭灭地闪，纺织娘唧唧地叫，星星在遥远的天幕上眨着眼。
 
 桑迪渐渐长大了，再不能像往年夏天那样坐到外婆膝头上，摇一摇便睡着；如今他坐在她身旁的小板凳上，累了就把脑袋靠在她腿上。要不然就平躺在门廊的地板上听着，仰脸望着星星。这天夜里，黑格讲起了爱。
-
----
 
 ===Original===
 “These young ones what’s comin’ up now, they calls us ole fogies, an' handkerchief heads, an' white folks' niggers ’cause we don’t get mad an' rar’ up in arms like they does ’cause things is kinder hard, but, honey, when you gets old, you knows they ain’t no sense in gettin’ mad an' sourin’ yo’ soul with hatin’ peoples. White folks is white folks, an' colored folks is colored, an' neither one of ’em is bad as t’other make out. For mighty nigh seventy years I been knowin’ both of ’em, an' I ain’t never had no room in ma heart to hate neither white nor colored. When you starts hatin’ people, you gets uglier than they is—an' I ain’t never had no time for ugliness, ’cause that’s where de devil comes in—in ugliness!
@@ -4343,11 +4313,9 @@ One Saturday night he wet the bed, and when Hager went to make it up on the Sabb
 ===Chinese===
 洛根老爹听说黑格外婆的几个女儿都走了，家里空出一间屋子，一天傍晚给她领来个新进城找住处的客人。此人名叫威姆·多格伯里（Wim Dogberry），是个砌砖匠兼挑灰浆的，高个子，话不多，微微驼背，年纪不老也不小。他以一礼拜两块半钱的租金住下了安吉原先那间屋，黑格给了他一把大门钥匙。
 
-威姆·多格伯里那时正在一座新建的电影院工地上挑灰浆。他起得早，回来得晚，脸、手和工装裤上落满灰浆末子。他在压水井边的白铁盆里洗一洗就上床，对黑格外婆和桑迪说来道去，无非一句「早上好」、一句「晚上好」，偶尔磕磕绊绊来一声「你咋样？」不过星期天早上，只要他起得及时，黑格照例会叫他一块儿吃早饭——因为每逢星期六夜里威姆总要喝上几口酒，比平常日子晚上更迟一点、嘴里嘟嘟囔囔地回家，所以星期天他有时一觉睡到晌午。
+威姆·多格伯里那时正在一座新建的电影院工地上挑灰浆。他起得早，回来得晚，脸、手和工装裤上落满灰浆末子。他在压水井边的白铁盆里洗一洗就上床，对黑格外婆和桑迪说来道去，无非一句“早上好”、一句“晚上好”，偶尔磕磕绊绊来一声“你咋样？”不过星期天早上，只要他起得及时，黑格照例会叫他一块儿吃早饭——因为每逢星期六夜里威姆总要喝上几口酒，比平常日子晚上更迟一点、嘴里嘟嘟囔囔地回家，所以星期天他有时一觉睡到晌午。
 
-有一个星期六夜里他尿了床，安息日早晨黑格去铺床，见床当间儿洇湿了一块黄印子。为着这事，多格伯里臊得连着好几天「早上好」都说不出口；黄昏往家走时，要是打街角瞥见黑格外婆和她外孙还坐在廊子上，他就宁可绕过自家那条街，再兜上一截路，估摸着他们进屋睡了才回来。不过他是个安静的房客，不给谁添麻烦，房钱也照付不误。黑格的日子容不得她小看每个礼拜这两块半钱，所以她倒挺喜欢多格伯里。
-
----
+有一个星期六夜里他尿了床，安息日早晨黑格去铺床，见床当间儿洇湿了一块黄印子。为着这事，多格伯里臊得连着好几天“早上好”都说不出口；黄昏往家走时，要是打街角瞥见黑格外婆和她外孙还坐在廊子上，他就宁可绕过自家那条街，再兜上一截路，估摸着他们进屋睡了才回来。不过他是个安静的房客，不给谁添麻烦，房钱也照付不误。黑格的日子容不得她小看每个礼拜这两块半钱，所以她倒挺喜欢多格伯里。
 
 ===Original===
 Now Hager kept the growing Sandy close by her all the time to help her while she washed and ironed and to talk to her while she sat on the porch in the evenings. Of course, he played sometimes in his own yard whenever Willie-Mae or Buster or, on Sundays, Jimmy Lane came to the house. But Jimmy Lane was running wild since his mother died, and Hager didn’t like him to visit her grandson any more. He was bad.
@@ -4359,9 +4327,9 @@ So he grew accustomed to remaining near his grandmother, and at night, when the 
 ===Chinese===
 这些日子，渐渐长大的桑迪整天被黑格拴在身边：她洗衣烫衣时搭把手，傍晚她坐在廊子上时陪她说话。当然，薇莉-梅或巴斯特来家里的时候，或是星期天吉米·莱恩来的时候，他也在自家院子里玩上一阵。可是自打母亲去世，吉米·莱恩就野得没了笼头，黑格不愿他再登门找她外孙。那孩子学坏了。
 
-桑迪想到那块空场子去跟邻家男孩打棒球，外婆多半不放他走。「就在这儿待着，小家伙，陪着黑格。俺还要你替俺压水、把这几口大盆灌满呢。」她会这样说。再不然就嚷：「俺不是跟你说过，跟那帮粗野的白人男孩混在一处会磕着碰着吗？就在自家院子里待着，省得惹祸。」
+桑迪想到那块空场子去跟邻家男孩打棒球，外婆多半不放他走。“就在这儿待着，小家伙，陪着黑格。俺还要你替俺压水、把这几口大盆灌满呢。”她会这样说。再不然就嚷：“俺不是跟你说过，跟那帮粗野的白人男孩混在一处会磕着碰着吗？就在自家院子里待着，省得惹祸。”
 
-于是他惯于守在外婆身边了。夜里，别的孩子在街角弧光灯底下玩「石上鸭」游戏（duck-on-the-rock）的时候，他却坐在前廊上，听黑格外婆讲奴隶时代的老故事，讲她自己遥远的青春。秋天开学的时候，老太太说：「桑迪，没了你，俺一整天可咋办哟。俺自己那几个娃儿都走光了，你可真是俺的伴儿。」不过桑迪能回到满屋子男孩女孩中间去，倒是高兴的。
+于是他惯于守在外婆身边了。夜里，别的孩子在街角弧光灯底下玩“石上鸭”游戏（duck-on-the-rock）的时候，他却坐在前廊上，听黑格外婆讲奴隶时代的老故事，讲她自己遥远的青春。秋天开学的时候，老太太说：“桑迪，没了你，俺一整天可咋办哟。俺自己那几个娃儿都走光了，你可真是俺的伴儿。”不过桑迪能回到满屋子男孩女孩中间去，倒是高兴的。
 
 ===Original===
 One Indian-summer afternoon when Aunt Hager was hanging up clothes in the backyard while the boy held the basket of clothespins, old man Logan drove past on his rickety trash-wagon and bowed elaborately to Hager. She went to the back fence to joke and gossip with him as usual, while his white mule switched off persistent flies with her tail.
@@ -4377,13 +4345,13 @@ Before the old beau drove away, he said: “Say, Hager, does you want that there
 ===Chinese===
 一个小阳春的午后，黑格外婆正在后院晾衣裳，桑迪替她捧着一篮衣夹，洛根老爹赶着那辆破破烂烂的垃圾车打门前过，朝黑格郑重其事地鞠了一躬。她照例走到后院栅栏边，跟他有说有笑地闲扯起来；他那头白骡子一个劲儿甩着尾巴，赶那些缠磨不散的苍蝇。
 
-这位老情郎赶车走之前，说：「喂，黑格，你想不想叫你家那个小的干点活儿？你要是想，俺倒知道有个小差事他能干。」说着朝桑迪一指。
+这位老情郎赶车走之前，说：“喂，黑格，你想不想叫你家那个小的干点活儿？你要是想，俺倒知道有个小差事他能干。”说着朝桑迪一指。
 
-「他得干些啥？」黑格问。
+“他得干些啥？”黑格问。
 
-「是这么回事，皮特·斯科特（Pete Scott）说，他那边珀尔街的理发店逢星期六缺个小子，扫扫落在地上的头发茬儿，再给客人们擦擦皮鞋。活计一点不重，俺寻思这正配桑迪干。他一个礼拜好歹能挣几个铜子儿，贴补贴补家用。」
+“是这么回事，皮特·斯科特（Pete Scott）说，他那边珀尔街的理发店逢星期六缺个小子，扫扫落在地上的头发茬儿，再给客人们擦擦皮鞋。活计一点不重，俺寻思这正配桑迪干。他一个礼拜好歹能挣几个铜子儿，贴补贴补家用。”
 
-「可不是，他准能行，」黑格说。「俺这就叫他去见皮特。」
+“可不是，他准能行，”黑格说。“俺这就叫他去见皮特。”
 
 ===Original===
 So Sandy went to see Mr. Peter Scott at the colored barbershop on Pearl Street that evening and was given his first regular job. Every Saturday, which was the barbershop’s only busy day, when the workingmen got paid off, Sandy went on the job at noon and worked until eight or nine in the evening. His duties were to keep the place swept clean of the hair that the three barbers sheared and to shine the shoes of any customer who might ask for a shine. Only a few customers permitted themselves that last luxury, for many of them came to the shop in their working-shoes, covered with mud or lime, and most of them shined their own boots at home on Sunday mornings before church. But occasionally Cudge Windsor, who owned a pool hall, or some of the dressed-up bootleggers, might climb on the stand and permit their shoes to be cleaned by the brown youngster, who asked shyly: “Shine, mister?”
@@ -4393,9 +4361,9 @@ The barbershop was a new world to Sandy, who had lived thus far tied to Aunt Hag
 Sometimes the boy earned one or two dollars from shines, but on damp or snowy days he might not make anything except the fifty cents Pete Scott paid him for sweeping up. Or perhaps one of the barbers, too busy to go out for supper, would send Sandy for a sandwich and a bottle of milk, and thus he would make an extra nickel or dime.
 
 ===Chinese===
-当天晚上，桑迪就到珀尔街上那家有色人种的理发店去见彼得·斯科特先生，领到了他头一份正经差事。每逢星期六，工人们领了工钱，那是理发店一礼拜里唯一忙活的日子，桑迪晌午上工，一直干到晚上八九点。他的活计，是把三位理发师剪落的一地头发扫掇干净，再有哪位客人要擦鞋，就给擦擦。肯赏光受用这最后一桩奢侈的客人没有几个，因为好些人进店时脚上还蹬着沾满烂泥或石灰的干活鞋，大多数人星期天早上上教堂之前，都在家里自己把靴子擦亮了。不过偶尔也有开台球厅的卡奇·温莎（Cudge Windsor），或是哪个穿得溜光水滑的私酒贩子，踩上擦鞋台，让这个棕色皮肤的小家伙伺候一双鞋，孩子则怯生生地问一句：「擦鞋吗，先生？」
+当天晚上，桑迪就到珀尔街上那家有色人种的理发店去见彼得·斯科特先生，领到了他头一份正经差事。每逢星期六，工人们领了工钱，那是理发店一礼拜里唯一忙活的日子，桑迪晌午上工，一直干到晚上八九点。他的活计，是把三位理发师剪落的一地头发扫掇干净，再有哪位客人要擦鞋，就给擦擦。肯赏光受用这最后一桩奢侈的客人没有几个，因为好些人进店时脚上还蹬着沾满烂泥或石灰的干活鞋，大多数人星期天早上上教堂之前，都在家里自己把靴子擦亮了。不过偶尔也有开台球厅的卡奇·温莎（Cudge Windsor），或是哪个穿得溜光水滑的私酒贩子，踩上擦鞋台，让这个棕色皮肤的小家伙伺候一双鞋，孩子则怯生生地问一句：“擦鞋吗，先生？”
 
-对桑迪来说，理发店是一个崭新的世界——长到如今，他一直是拴在黑格外婆的围裙带上的。他是个满眼睛梦的男孩，长到眼下这个岁数，大半是在女人们的支配性影响之下：安吉、哈丽雅特、外婆——因为吉姆博伊难得在家。而理发店却是个男人的世界。一到星期六，十来个乃至更多五大三粗的劳工排队等着轮到自己，满屋子响着男人扯开的大嗓门、烟雾和笑声。棒球、杰克·约翰逊（Jack Johnson）、赛马、白人、泰迪·罗斯福（Teddy Roosevelt）、街坊八卦、布克·华盛顿、女人、托皮卡（Topeka）、堪萨斯城、奥马哈的活计行情、宗教、政治、女人、上帝——辩论和抬杠从午后一直绵延到深夜；一绺绺焦脆的鬈发滚落在地上，纸烟头和雪茄蒂丢进小圆火炉（monkey-stove）的炉膛，桑迪一声接一声地招呼：「擦鞋吗，先生？」
+对桑迪来说，理发店是一个崭新的世界——长到如今，他一直是拴在黑格外婆的围裙带上的。他是个满眼睛梦的男孩，长到眼下这个岁数，大半是在女人们的支配性影响之下：安吉、哈丽雅特、外婆——因为吉姆博伊难得在家。而理发店却是个男人的世界。一到星期六，十来个乃至更多五大三粗的劳工排队等着轮到自己，满屋子响着男人扯开的大嗓门、烟雾和笑声。棒球、杰克·约翰逊（Jack Johnson）、赛马、白人、泰迪·罗斯福（Teddy Roosevelt）、街坊八卦、布克·华盛顿、女人、托皮卡（Topeka）、堪萨斯城、奥马哈的活计行情、宗教、政治、女人、上帝——辩论和抬杠从午后一直绵延到深夜；一绺绺焦脆的鬈发滚落在地上，纸烟头和雪茄蒂丢进小圆火炉（monkey-stove）的炉膛，桑迪一声接一声地招呼：“擦鞋吗，先生？”
 
 有时候孩子擦鞋能挣一两块钱，可碰上阴潮天、落雪天，兴许除了皮特·斯科特付的扫地五毛钱，他就一个子儿也挣不着。又或者哪位理发师忙得脱不开身出去吃晚饭，打发桑迪跑腿买一份三明治、一瓶牛奶，这样他还能多落一个五分镍币或者一毛银角子。
 
@@ -4407,11 +4375,11 @@ After a winter of Saturday nights at Pete’s shop Sandy himself became pretty a
 Madam Walker’s—a thick yellow pomade—and a good wetting with water proved most efficacious to the boy’s hair, when aided with a stocking cap—the top of a woman’s stocking cut off and tied in a knot at one end so as to fit tightly over one’s head, pressing the hair smooth. Thereafter Sandy appeared with his hair slick and shiny. And the salve and water together made it seem a dark brown, just the color of his skin, instead of the peculiar sandy tint it possessed in its natural state. Besides, he soon advanced far enough in the art of “kidding” to say: “So’s your pa’s,” to people who informed him that his head was nappy.
 
 ===Chinese===
-主顾们都喜欢他，常拿他那一头沙色头发打趣。「小子，你这皮色这么深，就不该长这么一头头发。天底下除了白人，谁也不该长沙色的头发。你这偏偏还是一头鬈毛呢！」这时桑迪就臊得脸红——如果从干巧克力变成湿巧克力也算脸红的话，反正他是发热冒汗了——因为他不喜欢人家拿他的头发取笑。而且在粗人堆里混的日子还不够久，还没学会回敬玩笑这门护身的本事。不过他已经发现：所谓的玩笑，往往根本算不得玩笑，倒是些伤人的难堪实话，除非你想得出同样又逗又难听的话回敬过去。可是光顾皮特·斯科特理发店的男人们，对这种冒充幽默的硬邦邦的俏皮话难得动气；他们玩斗嘴骂娘的把戏，能一连玩上几个钟头不动怒，除非哪两位当了真——那就请出门外头解决去。真到了那步田地，打一架也是乐子。
+主顾们都喜欢他，常拿他那一头沙色头发打趣。“小子，你这皮色这么深，就不该长这么一头头发。天底下除了白人，谁也不该长沙色的头发。你这偏偏还是一头鬈毛呢！”这时桑迪就臊得脸红——如果从干巧克力变成湿巧克力也算脸红的话，反正他是发热冒汗了——因为他不喜欢人家拿他的头发取笑。而且在粗人堆里混的日子还不够久，还没学会回敬玩笑这门护身的本事。不过他已经发现：所谓的玩笑，往往根本算不得玩笑，倒是些伤人的难堪实话，除非你想得出同样又逗又难听的话回敬过去。可是光顾皮特·斯科特理发店的男人们，对这种冒充幽默的硬邦邦的俏皮话难得动气；他们玩斗嘴骂娘的把戏，能一连玩上几个钟头不动怒，除非哪两位当了真——那就请出门外头解决去。真到了那步田地，打一架也是乐子。
 
-在皮特店里过了一个冬天的星期六之夜，桑迪自己也成了「打趣」的行家；可起初他还怯生生的，不敢跟大人闹着玩，生人拿他那颗鬈毛沙色的脑袋逗他，他也不敢还嘴。不过有一天，一位理发师给了他一罐沃克夫人牌发蜡（Madam Walker's），对他说：「把那头发抹伏帖了，省得这帮老黑笑话你。」桑迪听了他的话。
+在皮特店里过了一个冬天的星期六之夜，桑迪自己也成了“打趣”的行家；可起初他还怯生生的，不敢跟大人闹着玩，生人拿他那颗鬈毛沙色的脑袋逗他，他也不敢还嘴。不过有一天，一位理发师给了他一罐沃克夫人牌发蜡（Madam Walker's），对他说：“把那头发抹伏帖了，省得这帮老黑笑话你。”桑迪听了他的话。
 
-沃克夫人牌发蜡——一种黏稠的黄色头油——再加上好好抹一遍水，配一顶长袜帽（stocking cap）——就是剪下一截女式长袜的袜筒，一头打个结，正好紧紧箍在脑袋上，把头发压伏贴——对这孩子的头发着实灵验。从此桑迪出来进去，头发总是抹得油光水滑。发蜡加水把头发润成深棕色，跟他自己的肤色正是一色，再不是自然状态下那种怪里怪气的沙黄了。何况他在「打趣」这门艺术上突飞猛进，没过多久，谁要是告诉他他那脑袋是鬈毛，他就回敬一句：「你爹的也一个样！」
+沃克夫人牌发蜡——一种黏稠的黄色头油——再加上好好抹一遍水，配一顶长袜帽（stocking cap）——就是剪下一截女式长袜的袜筒，一头打个结，正好紧紧箍在脑袋上，把头发压伏贴——对这孩子的头发着实灵验。从此桑迪出来进去，头发总是抹得油光水滑。发蜡加水把头发润成深棕色，跟他自己的肤色正是一色，再不是自然状态下那种怪里怪气的沙黄了。何况他在“打趣”这门艺术上突飞猛进，没过多久，谁要是告诉他他那脑袋是鬈毛，他就回敬一句：“你爹的也一个样！”
 
 ===Original===
 During the autumn Harriett had been home once to see her mother and had said that she was working as chambermaid with Maudel at the hotel. But in the barbershop that winter Sandy often heard his aunt’s name mentioned in less proper connections. Sometimes the boy pretended not to hear, and if Pete Scott was there, he always stopped the men from talking.
@@ -4429,15 +4397,15 @@ During the autumn Harriett had been home once to see her mother and had said tha
 ===Chinese===
 秋天里哈丽雅特回过一趟家看她妈，说是她和莫德尔一起在旅馆里当客房女侍。可是那年冬天在理发店里，桑迪常常听见有人拿他小姨的名字，在不大体面的瓜葛里提起。有时孩子只当没听见；要是皮特·斯科特在场，他总要喝住那些人，不叫他们说下去。
 
-「俺店里这种糟践女人的脏话，俺听腻了，」一个星期六夜里他说。「你们这帮爷们儿，家里有女人的，最好先看管好自家的。」
+“俺店里这种糟践女人的脏话，俺听腻了，”一个星期六夜里他说。“你们这帮爷们儿，家里有女人的，最好先看管好自家的。”
 
-「嗐，天底下的女人，俩铜子儿也不值，」坐在正中那把椅子上的一个侍者说，满脸都糊着剃须皂沫。「除了俺娘，俺谁也不敬。」
+“嗐，天底下的女人，俩铜子儿也不值，”坐在正中那把椅子上的一个侍者说，满脸都糊着剃须皂沫。“除了俺娘，俺谁也不敬。”
 
-「俺也一样，」格林斯伯里·琼斯（Greensbury Jones）应道。「女人个个是祸水，尤其是黑皮肤、还长着蓝牙龈（blue gums）的。」
+“俺也一样，”格林斯伯里·琼斯（Greensbury Jones）应道。“女人个个是祸水，尤其是黑皮肤、还长着蓝牙龈（blue gums）的。”
 
-「俺已经叫你们闭嘴了，」皮特·斯科特在头一把椅子后头说，他正给贾普·洛根（Jap Logan）剪头发。「俺老婆自己就是黑皮肤，少来扯什么蓝牙龈！这种娘儿们的话俺横竖听腻了。这是俺的店，俺的剃刀除了头发，可也割得动别的——行了，接着说蓝牙龈呀！」
+“俺已经叫你们闭嘴了，”皮特·斯科特在头一把椅子后头说，他正给贾普·洛根（Jap Logan）剪头发。“俺老婆自己就是黑皮肤，少来扯什么蓝牙龈！这种娘儿们的话俺横竖听腻了。这是俺的店，俺的剃刀除了头发，可也割得动别的——行了，接着说蓝牙龈呀！”
 
-「俺瞧见报上说，布莱恩特（Bryant）又要竞选总统了，」格林斯伯里·琼斯说。
+“俺瞧见报上说，布莱恩特（Bryant）又要竞选总统了，”格林斯伯里·琼斯说。
 
 ===Original===
 But one Saturday, while the proprietor was out to snatch a bite to eat, a discussion came up as to who was the prettiest colored girl in town. Was she yellow, high-brown, chocolate, or black? Of course, there was no agreement, but names were mentioned and qualities were described. One girl had eyes like Eve herself; another had hips like Miss Cleopatra; one smooth brown-skin had legs like—like—like—
@@ -4449,9 +4417,9 @@ But one Saturday, while the proprietor was out to snatch a bite to eat, a discus
 ===Chinese===
 不过有一个星期六，趁店主出去扒拉两口饭的工夫，一场讨论抬起来了：城里最漂亮的有色姑娘是谁？她是浅皮儿、深棕色、巧克力色，还是黑皮？当然，谁也说不服谁，可名字一个个点了出来，品貌一条条描了开去。一个姑娘长着夏娃本人的眼睛；另一个的胯骨赛过克娄巴特拉小姐；还有个皮肤光溜的棕姑娘，两条腿活像——活像——活像——
 
-「嘿，老兄！自由女神像！」说话人一时想不起哪位名美人的芳名，有人替他出了主意。
+“嘿，老兄！自由女神像！”说话人一时想不起哪位名美人的芳名，有人替他出了主意。
 
-「可是，老哥，彩虹似的那几档子皮色，统统不顶事，」一个年轻的赶车郎跟丹·吉文斯大叔（Uncle Dan Givens）抬杠——老头独偏爱浅皮儿。「要俺挑，回回都挑清清爽爽的黑姑娘！她们黑得褪不了色——她们要是好看，那*就是*真好看！俺说的还有哈丽雅特·威廉斯呢！俺说的就是她！来，你倒找出个比她更好看的姑娘来！」
+“可是，老哥，彩虹似的那几档子皮色，统统不顶事，”一个年轻的赶车郎跟丹·吉文斯大叔（Uncle Dan Givens）抬杠——老头独偏爱浅皮儿。“要俺挑，回回都挑清清爽爽的黑姑娘！她们黑得褪不了色——她们要是好看，那*就是*真好看！俺说的还有哈丽雅特·威廉斯呢！俺说的就是她！来，你倒找出个比她更好看的姑娘来！”
 
 ===Original===
 “I admits Harrietta’s all right,” said the old man; “all right to look at but—sput-t-tsss!” He spat contemptuously at the stove.
@@ -4465,15 +4433,15 @@ But one Saturday, while the proprietor was out to snatch a bite to eat, a discus
 “That’s all right, you young whip-snapper,” squeaked Uncle Dan heatedly. “Might have whiskers round ma head, but I ain’t wore out!”
 
 ===Chinese===
-「俺承认，哈丽雅特是不错，」老头说。「看着是不错，可是——呸——噗噗！」他朝火炉鄙夷地啐了一口。
+“俺承认，哈丽雅特是不错，”老头说。“看着是不错，可是——呸——噗噗！”他朝火炉鄙夷地啐了一口。
 
-「哦，这个俺知道！」赶车郎说。「俺又没说她是个啥人！俺说的是她那副模样。再说了，像她那样天上少有、地下无双的一副唱口，哪管她是不是个——！」
+“哦，这个俺知道！”赶车郎说。“俺又没说她是个啥人！俺说的是她那副模样。再说了，像她那样天上少有、地下无双的一副唱口，哪管她是不是个——！”
 
-「嘘——嘘——嘘！话放轻点儿，老弟。」一个男人用胳膊肘捣了捣说话的。「这儿就有位威廉斯家的人呢——那边那个擦鞋的娃儿，是哈丽雅特的外甥还是甚么来着。」
+“嘘——嘘——嘘！话放轻点儿，老弟。”一个男人用胳膊肘捣了捣说话的。“这儿就有位威廉斯家的人呢——那边那个擦鞋的娃儿，是哈丽雅特的外甥还是甚么来着。”
 
-「你们这帮老黑说话也太没个把门的，」一位理发师补了一句。「早晚有一天有人把你们的嘴唇割下来。丹·吉文斯老爹一把胡子围着头长了一整圈，活像块磨秃了的奶酪，居然还争论起女人来了。」
+“你们这帮老黑说话也太没个把门的，”一位理发师补了一句。“早晚有一天有人把你们的嘴唇割下来。丹·吉文斯老爹一把胡子围着头长了一整圈，活像块磨秃了的奶酪，居然还争论起女人来了。”
 
-「那没啥，你个毛头小子，」丹大叔气得尖声尖气。「俺脑袋上兴许是长了一圈胡子，可俺没磨秃！」
+“那没啥，你个毛头小子，”丹大叔气得尖声尖气。“俺脑袋上兴许是长了一圈胡子，可俺身子骨可没报废！”
 
 ===Original===
 Laughter and smoke filled the little shop, while the winter wind blew sleet against the big plate-glass window and whistled through the cracks in the doorway, making the gas lights flicker overhead. Sandy smacked his polishing cloth on the toes of a gleaming pair of brown button shoes belonging to a stranger in town, then looked up with a grin and said: “Yes, sir!” as the man handed him a quarter.
@@ -4485,13 +4453,13 @@ Laughter and smoke filled the little shop, while the winter wind blew sleet agai
 “Yes, and miss all the good shows,” countered a little red-eyed porter. “Just as well say if you can’t eat in a restaurant where white folks eat, you ain’t gonna eat.”
 
 ===Chinese===
-笑声和烟雾灌满了小店；冬风把雨夹雪刮在大块平板玻璃窗上，又打门缝里呼哨灌进来，吹得头顶的煤气灯忽明忽暗。桑迪把擦鞋布往一双油光锃亮的棕色扣绊皮鞋的鞋头上一掸——鞋的主人是进城来的一个生面孔——随即咧嘴一笑，抬头说：「好嘞，先生！」那人递给他一枚两毛五的硬币。
+笑声和烟雾灌满了小店；冬风把雨夹雪刮在大块平板玻璃窗上，又打门缝里呼哨灌进来，吹得头顶的煤气灯忽明忽暗。桑迪把擦鞋布往一双油光锃亮的棕色扣绊皮鞋的鞋头上一掸——鞋的主人是进城来的一个生面孔——随即咧嘴一笑，抬头说：“好嘞，先生！”那人递给他一枚两毛五的硬币。
 
-「不用找了，」新来的客人好大气派地说。
+“不用找了，”新来的客人好大气派地说。
 
-「那家伙是个戏子，」那人出门之后，一位理发师说。「他今晚跟斯马特塞特剧团（Smart Set）在歌剧院（Opery House）登台。我打赌顶层楼座准会塞满老黑，毕竟演的是黑人戏（jig show）；可我自己才不往跟前凑，去受吉姆·克劳（Jim Crow）那道隔离罪呢——凡是不能让我跟大家伙儿坐一块儿的地方，我都不爱去。宁当桌布，不当擦碗布——这就是我的座右铭。看戏要是买不着我想坐的座，我那笔钱准能省下来——老天爷作证！」
+“那家伙是个戏子，”那人出门之后，一位理发师说。“他今晚跟斯马特塞特剧团（Smart Set）在歌剧院（Opery House）登台。我打赌顶层楼座准会塞满老黑，毕竟演的是黑人戏（jig show）；可我自己才不往跟前凑，去受吉姆·克劳（Jim Crow）那道隔离罪呢——凡是不能让我跟大家伙儿坐一块儿的地方，我都不爱去。宁当桌布，不当擦碗布——这就是我的座右铭。看戏要是买不着我想坐的座，我那笔钱准能省下来——老天爷作证！”
 
-「是啊，那就把好戏全错过了，」一个小个子红眼睛的茶房反唇相讥。「照这么说，白人吃饭的馆子你进不去，你干脆就别吃了。」
+“是啊，那就把好戏全错过了，”一个小个子红眼睛的茶房反唇相讥。“照这么说，白人吃饭的馆子你进不去，你干脆就别吃了。”
 
 ===Original===
 “Anybody want a shine?” yelled Sandy above the racket. “And if you don’t want a shine, stay out of my chair and do your arguing on the floor!”
@@ -4507,17 +4475,17 @@ A brown-skin chorus girl, on her way to the theatre, stepped into the shop and a
 “Yes,” muttered one of the barbers, “that’s just what’s the matter now—you ain’t got no race-pride! You niggers ain’t got no shame!”
 
 ===Chinese===
-「有人擦鞋吗？」桑迪顶着满屋子的喧闹嚷道。「不擦鞋的，别占我的椅子，抬杠请到地板上抬去！」
+“有人擦鞋吗？”桑迪顶着满屋子的喧闹嚷道。“不擦鞋的，别占我的椅子，抬杠请到地板上抬去！”
 
 一位棕色皮肤的女歌舞演员在去剧院的路上拐进店来，问能不能在这儿买一份《芝加哥捍卫者报》。理发师指点她上那家有色人种餐馆去买；满店的男人霎时都住了嘴，直勾勾盯着她，直到她出门去了。
 
-「嚯！……瞧那双腿！」丝袜的倩影随着门扇合上消失了，赶车郎嚷了起来。「小子，给这么个高挑甜美、棕皮细肉的娘们儿擦擦鞋，你乐意不乐意呀？」
+“嚯！……瞧那双腿！”丝袜的倩影随着门扇合上消失了，赶车郎嚷了起来。“小子，给这么个高挑甜美、棕皮细肉的娘们儿擦擦鞋，你乐意不乐意呀？”
 
-「她都不用付我钱！」桑迪说。
+“她都不用付我钱！”桑迪说。
 
-「好哇！管他楼座不楼座，」贾普·洛根嚷道，「这出戏俺看定了！哪怕是白人的歌剧院里拿吉姆·克劳那一套隔离老黑，俺也不在乎！」
+“好哇！管他楼座不楼座，”贾普·洛根嚷道，“这出戏俺看定了！哪怕是白人的歌剧院里拿吉姆·克劳那一套隔离老黑，俺也不在乎！”
 
-「哼，」一位理发师咕哝道，「毛病就出在这儿——你们这帮人一点种族自尊都没有！你们这帮老黑，脸都不要了！」
+“哼，”一位理发师咕哝道，“毛病就出在这儿——你们这帮人一点种族自尊都没有！你们这帮老黑，脸都不要了！”
 
 ## XVIII Children’s Day / 十八 儿童节
 
@@ -4535,8 +4503,6 @@ The spring came early and the clear balmy days found Hager’s backyard billowin
 
 那年春天来得早，晴暖的日子里，黑格的后院里晾衣绳上挂满洗得干干净净的白衣裳，在太阳底下鼓荡。电影院盖成以后，她的房客搬走了，到河上游什么地方修大坝去了，安吉那间屋子又空了下来。冷天里桑迪跟着外婆睡，到了夏天，他就睡地铺。
 
----
-
 ===Original===
 The boy did not miss his mother. When she had been home, Annjee had worked out all day, and she was quiet at night because she was always tired. Harriett had been the one to keep the fun and laughter going—Harriett and Jimboy, whenever he was in town. Sandy wished Harrie would live at home instead of staying at Maudel’s house, but he never said anything about it to his grandmother. He went to school regularly, went to work at the barbershop on Saturdays and to Sunday School on Sundays, and remained with Aunt Hager the rest of his time. She was always worried if she didn’t know where he was.
 
@@ -4551,8 +4517,6 @@ Sandy did hear her, and he knew what she meant. She meant a man like Booker T. W
 
 桑迪听见了，也懂她的意思。她指的是布克·T·华盛顿那样的人，或者弗雷德里克·道格拉斯（Frederick Douglass），或者写诗的保罗·劳伦斯·邓巴（Paul Lawrence Dunbar）。再不然，就是杰克·约翰逊（Jack Johnson）。可黑格说，杰克·约翰逊那种伟大是魔鬼那一边的伟大，不是上帝那一边的。
 
----
-
 ===Original===
 “That’s what you get from workin’ round that old barbershop where all they talks ’bout is prize-fightin’ an’ hoss-racin’. Jack Johnson done married a white woman, anyhow! What he care ’bout de race?”
 
@@ -4566,8 +4530,6 @@ In the summer a new amusement park opened in Stanton, the first of its kind in t
 小男孩心里琢磨，不知道杰克·约翰逊的孩子们长得像不像巴斯特。可兴许他压根儿没有孩子。星期六回去上工的时候，得拿这事问问皮特·斯科特。
 
 夏天，斯坦顿新开了一座游乐园，是城里头一份，园里有旋转木马、滑水车（shoot-the-shoots）、摩天轮，有舞厅，还有一座周末音乐会用的露天音乐台。游乐园远在城北边上，为了替它聚人气，《每日导报》宣布由报社做东，办一场号称“免费儿童节联欢会”（Free Children’s Day Party）的活动，凡是该报的读者都可参加——只要把每期报上登的赠券剪下来。7 月 26 日那天，把这些赠券在门口一亮，斯坦顿的每个孩子就能免费进园，白吃爆米花，白喝柠檬水，每样游乐玩意儿还能白坐一回——旋转木马、滑水车、摩天轮。你要做的只有一条：当《每日导报》的读者，把报上剪下的赠券递上去。
-
----
 
 ===Original===
 Aunt Hager and Sister Johnson both took the *Leader* regularly, as did almost everybody else in Stanton, so Sandy and Willie-Mae started to clip coupons. All the children in the neighborhood were doing the same thing. The Children’s Day would be a big event for all the little people in town. None of them had ever seen a shoot-the-shoots before, a contrivance that pulled little cars full of folks high into the air and then let them come whizzing down an incline into an artificial pond, where the cars would float like boats. Sandy and Willie-Mae looked forward to thrill after thrill.
@@ -4587,8 +4549,6 @@ They started out.
 
 两人出发了。
 
----
-
 ===Original===
 “Here!” called Aunt Hager. “Ain’t you gwine to take yo’ coupons?” In his rush to get away, Sandy had forgotten them.
 
@@ -4602,8 +4562,6 @@ It was a long walk to the park, and Willie-Mae stopped and took off her shoes an
 去游乐园要走一大截路，薇莉-梅半道停下来，脱了鞋袜拎在手里，一直走到园门跟前才重新穿上，攥着她那几片宝贝报纸，忍着疼一瘸一拐地往前挪。他们听得见乐队在演奏，孩子们在喊在叫——那是滑水车正载着人一头冲下斜坡，哗啦一声溅进池子。他们还望得见那巨大的摩天轮，比那年游乐大会带来的一座还要大，高高地在天上转着圈。
 
 “我要头一个坐那个。”桑迪说。
-
----
 
 ===Original===
 There were crowds of children under the bright red and white wooden shelter at the park entrance. They were lining up at the gate—laughing, merry, clean little white children, pushing and yelling and giggling amiably. Sandy let Willie-Mae go first and he got in line behind her. The band was playing gaily inside. … They were almost to the entrance now. … There were just two boys in front of them… Willie-Mae held out her black little hand clutching the coupons. They moved forward. The man looked down.
@@ -4623,8 +4581,6 @@ Willie-Mae did not understand. She stood holding out the coupons, waiting for th
 
 “退后，你们两个，”他说，眼睛把桑迪也扫了进去。“早跟你们这些小黑鬼说过了，这不是你们的联欢会。……来——下一个小姑娘。”白人孩子的队伍从薇莉-梅和桑迪身边挤过去，进了园子。两个黑黑的孩子愣愣地退到一旁。这才看见旁边还有十来个别的有色孩子，让大太阳晒着，站在鲜亮的入口凉棚外头，当中就有桑迪的同学萨迪·巴特勒。有三四个有色孩子在哭，多数都绷着脸、憋着火，有几个已经转过身要回家了。
 
----
-
 ===Original===
 “My papa takes the *Leader*,” Sadie Butler was saying. “And you see what it says here on the coupons, too—‘Free Admittance to Every Child in Stanton.’ Can’t you read it, Sandy?”
 
@@ -4638,8 +4594,6 @@ Willie-Mae, between the painful shoes and the hurt of her disappointment, was on
 “字我当然认识，可我猜人家没算上有色孩子，”他答道，眼睛望着白人孩子一个个走进园门。“他们不会放咱们进去的。”
 
 薇莉-梅脚上的鞋勒得疼，心里又空落落地失望，两下夹攻，眼泪就要涌上来。人堆里有个小男孩，珀尔街来的一个一脸横相的小家伙，正孩子气地骂着脏话。
-
----
 
 ===Original===
 “God damn old sons of biscuit-eaters, that what they are! I wish I was a big man, dog-gone, I’d shoot ’em all, that’s what I’d do!”
@@ -4659,8 +4613,6 @@ She walked away, followed by five or six other little girls in their Sunday dres
 
 她走了，后头跟着五六个同样穿着礼拜天裙子的别的小姑娘。薇莉-梅坐在地上，又把鞋脱了下来，汗水和眼泪顺着黑黑的脸蛋往下淌。桑迪看见他的白人同学厄尔走过来了。
 
----
-
 ===Original===
 “What’s matter, Sandy? Ain’t you goin’ in?” Earl demanded, looking at his friend’s worried face. “Did the little girl hurt her foot?”
 
@@ -4675,8 +4627,6 @@ The white boy, puzzled, accepted the proffered coupons, stood dumbly for a momen
 
 白人男孩一头雾水，接过了递上来的赠券，呆呆地站了一会儿，不知道该对他的棕色皮肤的朋友说点什么，便接着往园子里去了。
 
----
-
 ===Original===
 “It’s yo’ party, white chile!” a little tan-skin girl called after him, mimicking the way the man at the gate had talked. “Whoa! Stay out! You’s a nigger!” she said to Sandy.
 
@@ -4690,8 +4640,6 @@ When Willie-Mae and Sandy got home and told their story, Sister Johnson was angr
 别的孩子不由得都笑了——她这滑稽的模仿学得实在太像。随后，高栅栏那边旋转木马的音乐、快活的孩子们的笑声一路跟着他们，这一群黑皮肤的孩子一块儿顺着尘土飞扬的大路往回走——路上但凡碰见有色孩子，他们就冲人家喊：“没用啦，老黑们！那联欢会是白人开的！”
 
 薇莉-梅和桑迪到了家，把事情一说，约翰逊姊妹气得暴跳如雷。
-
----
 
 ===Original===
 “Crackers is devils,” she cried. “I ’spected as much! Dey ain’t nary hell hot ’nough to burn ole white folks, ’cause dey’s devils dey-selves! De dirty hounds!”
@@ -4711,8 +4659,6 @@ But all Hager said was: “They’s po’ trash owns that park what don’t know
 
 “是呢，外婆，”桑迪回来说。“真是邮差，妈妈来了封信。”孩子在草地上坐下读信，急着要知道安吉写了些什么。后来客人走了，他又把信念给黑格外婆听。
 
----
-
 ===Original===
 > Dear Little Son:
 > How have you all been? how is grandma? I get worried about you when I do not hear. You know Aunt Hager is old and can’t write much so you must do it for her because she is not used to adress letters and the last one was two weeks getting here and had went all around everywhere. Your father says tell you hello. I got a job in a boarding house for old white folks what are cranky about how they beds is made. There are white and colored here in the auto business and women to. Tell Madam de Carter I will send my Lodge dues back because I do not want to be transfer as I might come home sometime. I ain’t seen you all now for more’n a year. Jimboy he keeps changing jobs from one thing to another but he likes this town pretty well. You know he broke his guitar carrying it in a crowded streetcar. Ma says you are growing and have bought yourself a new suit last Easter. Mama certainly does right well to keep on washing and ironing at her age and worrying with you besides. Tempy ought to help ma but seem like she don’t think so. Do you ever see your Aunt Harrie? I hope she is settling down in her ways. If ma wasn’t all by herself maybe I could send for you to come live with us in Detroit but maybe I will be home to see you if I ever get any money ahead. Rent is so high here I never wittnessed so many folks in one house, rooming five and six together, and nobody can save a dime. Are you still working at the barbershop. I heard Sister Johnson was under the weather but I couldn’t make out from ma’s scribbling what was the matter with her. Did she have a physicianer? You behave yourself with Willie-Mae because you are getting to be a big boy now and she is a girl older then you are. I am going to send you some pants next time I go down town but I get off from work so late I don’t have a chance to do nothing and your father eats in the restaurant count of me not home to fix for him and I don’t care where you go colored folks has a hard time. I want you to mind your grandma and help her work. She is too old to be straining at the pump drawing water to wash clothes with. Now write to me. Love to you all both and seven kisses XXXXXXX right here on the paper,
@@ -4722,12 +4668,10 @@ But all Hager said was: “They’s po’ trash owns that park what don’t know
 
 ===Chinese===
 > 亲爱的小儿子：
-> 你们都好吗？外婆好吗？收不到信我就惦记你。你知道黑格外婆上了年纪，写不了多少字，这事就得你替她做，她不惯得写信封，上回那封信走了两个礼拜才到，在上头绕遍了各处地方才转到这里。你爸爸说叫跟你问好。我在一家专住年老白人的供膳宿舍找了份活儿，那些人对床铺怎么铺都挑剔得要命。这儿的汽车行里白人黑人都有，女人做工的也有。告诉德·卡特夫人，社团的会费我会寄回去，因为我不想把会籍转走，说不定我哪天就回家了。如今我都一年多没见着你们了。吉姆博伊他活计换了一样又一样，可他挺喜欢这个镇子。你知道吧，他把吉他弄断了——在挤满人的电车上抱着，挤断的。妈说你长个儿了，今年复活节还自己买了套新西装。妈那把年纪还一直洗呀烫呀，又带着操心你，实在是难得。坦皮本该帮帮妈，可她看样子不这么想。你还常见得着你的哈丽小姨吗？盼着她性子能安顿下来。要是妈不是孤零零一个人，我说不定就能捎信叫你来底特律跟我们一起过；不过等我哪回手头攒下钱，兴许能回家看你。这儿房租贵得出奇，一栋房子里住那么些人，我从来没见过这阵势——五六个挤在一块儿搭伙住，谁也攒不下一毛钱。你还在理发店做工吗。听说约翰逊姊妹身上不爽快，可妈的信涂涂写写，我认不出她到底怎么了。她请大夫瞧了没有？你跟薇莉-梅相处要守规矩，因为你眼看是大孩子了，她又是个比你大的姑娘家。下回我进城，打算给你捎几条裤子去，可我下班下得太晚，什么都来不及办，你爸净在饭馆里吃，因为我不在家给他做饭。还有，随你走到哪儿，黑人过日子都是难的。我要你听外婆的话，帮她干活。她那么大年纪，不该再在压水井上咬着牙费劲，压水洗衣裳了。这就给我写信吧。爱你们两个，七个吻 XXXXXXX 就亲在这儿纸上，
+> 你们都好吗？外婆好吗？收不到信我就惦记你。你知道黑格外婆上了年纪，写不了多少字，这事就得你替她做，她不惯写信封，上回那封信走了两个礼拜才到，在上头绕遍了各处地方才转到这里。你爸爸说叫跟你问好。我在一家专住年老白人的供膳宿舍找了份活儿，那些人对床铺怎么铺都挑剔得要命。这儿的汽车行里白人黑人都有，女人做工的也有。告诉德·卡特夫人，社团的会费我会寄回去，因为我不想把会籍转走，说不定我哪天就回家了。如今我都一年多没见着你们了。吉姆博伊他活计换了一样又一样，可他挺喜欢这个镇子。你知道吧，他把吉他弄断了——在挤满人的电车上抱着，挤断的。妈说你长个儿了，今年复活节还自己买了套新西装。妈那把年纪还一直洗呀烫呀，又带着操心你，实在是难得。坦皮本该帮帮妈，可她看样子不这么想。你还常见得着你的哈丽小姨吗？盼着她性子能安顿下来。要是妈不是孤零零一个人，我说不定就能捎信叫你来底特律跟我们一起过；不过等我哪回手头攒下钱，兴许能回家看你。这儿房租贵得出奇，一栋房子里住那么些人，我从来没见过这阵势——五六个挤在一块儿搭伙住，谁也攒不下一毛钱。你还在理发店做工吗。听说约翰逊姊妹身上不爽快，可妈的信涂涂写写，我认不出她到底怎么了。她请大夫瞧了没有？你跟薇莉-梅相处要守规矩，因为你眼看是大孩子了，她又是个比你大的姑娘家。下回我进城，打算给你捎几条裤子去，可我下班下得太晚，什么都来不及办，你爸净在饭馆里吃，因为我不在家给他做饭。还有，随你走到哪儿，黑人过日子都是难的。我要你听外婆的话，帮她干活。她那么大年纪，不该再在压水井上咬着牙费劲，压水洗衣裳了。这就给我写信吧。爱你们两个，七个吻 XXXXXXX 就亲在这儿纸上，
 > 你亲爱的妈妈，
 
 **安杰莉卡·罗杰斯（Annjelica Rodgers）**
-
----
 
 ===Original===
 Sandy laughed at the clumsy cross-mark kisses. He was glad to get a letter from his mother, and word in it about Jimboy. And he was sorry his father had broken his guitar. But not even watermelon and the long letter could drive away his sick feeling about the park.
@@ -4755,8 +4699,6 @@ But Aunt Hager gave him no answer. In silence they watched the sunset fade from 
 
  星星之外！
 
----
-
 ===Original===
 And Sandy, as he stood beside his grandmother on the porch, heard a great chorus out of the black past—singing generations of toil-worn Negroes, echoing Hager’s voice as it deepened and grew in volume:
 
@@ -4781,11 +4723,11 @@ Sandy thought quick. With Christmas not far off, his shoes about worn out, and t
 “Hell, naw, not now! I’ll keep my eye on yuh, and yuh can just slip me a little change now and then down to the hotel when you start workin’. Other boy ain’t quittin’ nohow till next week. S’pose yuh come round there Sunday morning and I’ll kinder show yuh what to do. And don’t pay no mind to Willis when he hollers at yuh. He’s all right﻿—just got a hard way about him with the help, that’s all﻿—but he ain’t a bad boss. I’ll see yuh, then! Drop by Sunday and lemme know for sure. So long!”
 
 ===Chinese===
-秋天，桑迪寻着了一份活儿，放学后的钟点加上星期六、星期天都占得满满的。一天下午在理发店里，来剪头的旅馆茶房查理·纳特（Charlie Nutter）请桑迪到外头去待一小会儿。到了店里那帮理发师和闲汉听不见的地方，查理开了腔：「哎，小子，我这儿有个活儿的门道要跟你念叨念叨。我干活的那家旅馆，当家的白人乔·威利斯（Joe Willis）正想找个小伙儿，每天在大堂里扫扫撮撮、掸掸灰，时不时再搭把手帮帮茶房们。没什么累人的硬活，你要是愿意，还可以把你的擦鞋箱捎上，就在大堂里给人擦皮鞋。我想着你兴许乐意要这活儿。挣的比你在理发店这儿多。等你摸清了门道，还能挣得更多。当然啦，活儿是我给你谋的，你得给我意思意思，凑个两三块钱。你要是想要，言语一声，我去跟老板说定。是他叫我物色人手，我这不正物色着嘛。」查理·纳特只顾自己往下说，也不停下来等个回话。「当然喽，像你这样的小子，旅馆里的活儿一窍不通，可学东西不怕年纪小，这可是条挺不赖的轻省起步路子。说不定哪天你还能熬到我这位置呢——谁说得准——茶房头儿！反正我是不会一辈子窝在这个破镇子上；我琢磨着，要是我在这儿跑得了茶房，那芝加哥或者别的什么值得待的地方，我照样跑得了。不过德拉默斯旅馆那边的赏钱倒也不赖——有的是干风流营生的娘们儿和这一路人，随便什么时候都乐意赏你个两毛五。……你自己隔三差五也能落点儿好处。你说咋样？想要不？」
+秋天，桑迪寻着了一份活儿，放学后的钟点加上星期六、星期天都占得满满的。一天下午在理发店里，来剪头的旅馆茶房查理·纳特（Charlie Nutter）请桑迪到外头去待一小会儿。到了店里那帮理发师和闲汉听不见的地方，查理开了腔：“哎，小子，我这儿有个活儿的门道要跟你念叨念叨。我干活的那家旅馆，当家的白人乔·威利斯（Joe Willis）正想找个小伙儿，每天在大堂里扫扫撮撮、掸掸灰，时不时再搭把手帮帮茶房们。没什么累人的硬活，你要是愿意，还可以把你的擦鞋箱捎上，就在大堂里给人擦皮鞋。我想着你兴许乐意要这活儿。挣的比你在理发店这儿多。等你摸清了门道，还能挣得更多。当然啦，活儿是我给你谋的，你得给我意思意思，凑个两三块钱。你要是想要，言语一声，我去跟老板说定。是他叫我物色人手，我这不正物色着嘛。”查理·纳特只顾自己往下说，也不停下来等个回话。“当然喽，像你这样的小子，旅馆里的活儿一窍不通，可学东西不怕年纪小，这可是条挺不赖的轻省起步路子。说不定哪天你还能熬到我这位置呢——谁说得准——茶房头儿！反正我是不会一辈子窝在这个破镇子上；我琢磨着，要是我在这儿跑得了茶房，那芝加哥或者别的什么值得待的地方，我照样跑得了。不过德拉默斯旅馆那边的赏钱倒也不赖——有的是干风流营生的娘们儿和这一路人，随便什么时候都乐意赏你个两毛五。……你自己隔三差五也能落点儿好处。你说咋样？想要不？”
 
-桑迪脑子飞快地转。圣诞节不远了，脚上的鞋也快穿烂了，他还想帮衬黑格外婆一把——「我看我还是应下吧，」他说。「可我现在就得给你钱吗？」
+桑迪脑子飞快地转。圣诞节不远了，脚上的鞋也快穿烂了，他还想帮衬黑格外婆一把——“我看我还是应下吧，”他说。“可我现在就得给你钱吗？”
 
-「嗐，不用，这会儿不用！我会给你盯着点儿，等你上了工，隔三差五到旅馆来，塞给我点儿零钱就成。原先那个小伙儿横竖要干到下礼拜才走人。你礼拜天上午到那儿来一趟，我大致教教你该干些啥。威利斯冲你嚷嚷的时候，你别往心里去。他人不赖——就是对底下干活的伙计脾气冲点儿，就这么个毛病——不算个坏老板。那就这么说定了！礼拜天过来给个准信儿。回见！」
+“嗐，不用，这会儿不用！我会给你盯着点儿，等你上了工，隔三差五到旅馆来，塞给我点儿零钱就成。原先那个小伙儿横竖要干到下礼拜才走人。你礼拜天上午到那儿来一趟，我大致教教你该干些啥。威利斯冲你嚷嚷的时候，你别往心里去。他人不赖——就是对底下干活的伙计脾气冲点儿，就这么个毛病——不算个坏老板。那就这么说定了！礼拜天过来给个准信儿。回见！”
 
 ===Original===
 But Aunt Hager was not much pleased when Sandy came home that night and she heard the news. “I ain’t never wanted none o’ my chillens to work in no ole hotels,” she said. “They’s evil, full o’ nastiness, an’ you don’t learn nothin’ good in ’em. I don’t want you to go there, chile.”
@@ -4795,11 +4737,11 @@ But Aunt Hager was not much pleased when Sandy came home that night and she hear
 “I reckons you does, but I hates to see you workin’ in hotels, chile, with all them low-down Bottoms niggers, and bad womens comin’ an’ goin’. But I reckon you does need de job. Yo’ mammy ain’t sent no money here fo’ de Lawd knows when, an’ I ain’t able to buy you nice clothes an’ all like you needs to go to school in.﻿ ﻿… But don’t forget, honey, no matter where you works﻿—you be good an’ do right.﻿ ﻿… I reckon you’ll get along.”
 
 ===Chinese===
-可是桑迪那天夜里回到家、黑格外婆听了这消息，心里却不怎么乐意。「俺从来就没想让俺哪个娃儿去那号老旅馆里干活，」她说。「那地方邪性，腌臜事一箩筐，你在里头一样好东西也学不着。俺不想叫你去那儿，娃儿。」
+可是桑迪那天夜里回到家、黑格外婆听了这消息，心里却不怎么乐意。“俺从来就没想让俺哪个娃儿去那号老旅馆里干活，”她说。“那地方邪性，腌臜事一箩筐，你在里头一样好东西也学不着。俺不想叫你去那儿，娃儿。”
 
-「可是外婆，」桑迪争辩道，「我想给妈妈寄份圣诞礼物。再瞧瞧我这鞋，都穿烂了！自打那家新开的有色人理发店开了张，我就挣不着几个钱了。人家里头装修得一片白亮，五位理发师，客人不用干等那么久。吉米·莱恩在那儿谋了个打杂的活儿……再说，我总有一日得开始正经上工吧，不是吗？」
+“可是外婆，”桑迪争辩道，“我想给妈妈寄份圣诞礼物。再瞧瞧我这鞋，都穿烂了！自打那家新开的有色人理发店开了张，我就挣不着几个钱了。人家里头装修得一片白亮，五位理发师，客人不用干等那么久。吉米·莱恩在那儿谋了个打杂的活儿……再说，我总有一日得开始正经上工吧，不是吗？”
 
-「俺寻思也是，可俺看不惯你在旅馆里做事呀，娃儿，成天跟洼地区那些下三滥的老黑搅在一块儿，还有那些进进出出的坏女人。不过俺寻思，这活儿你也确是用得着。你妈老久没往家里寄钱了，主啊才知道有多久，俺也没本事给你添置上学该有的好衣裳什么的。……可你别忘了，宝贝儿，不管在哪儿干活——都要学好、走正道。……俺想，你会好好儿的。」
+“俺寻思也是，可俺看不惯你在旅馆里做事呀，娃儿，成天跟洼地区那些下三滥的老黑搅在一块儿，还有那些进进出出的坏女人。不过俺寻思，这活儿你也确是用得着。你妈老久没往家里寄钱了，主啊才知道有多久，俺也没本事给你添置上学该有的好衣裳什么的。……可你别忘了，宝贝儿，不管在哪儿干活——都要学好、走正道。……俺想，你会好好儿的。”
 
 ===Original===
 So Sandy found Charlie Nutter on Sunday and told him for sure he would take the job. Then he told Pete Scott he was no longer coming to work at his barbershop, and Pete got mad and told him to go to hell, quitting when business was bad after all he had done for Sandy, besides letting him shine shoes and keep all his earnings. At other shops he couldn’t have done that; besides he had intended to teach Sandy to be a barber when he got big enough.
@@ -4811,7 +4753,7 @@ The long Indian summer lingered until almost Thanksgiving, and the weather was s
 ===Chinese===
 就这样，礼拜天桑迪找到查理·纳特，定死了要接这份活儿。跟着他去告诉皮特·斯科特（Pete Scott），说自己往后不去他的理发店干活了。皮特登时火冒三丈，骂他见鬼去吧——生意正不济的时候就撂挑子，亏他平日待桑迪那么好，容他在店里擦鞋，挣的钱还一个子儿不留全归他自己。这种待遇换了别家店想都别想；再说，他原还盘算着等桑迪再大些，就教他学理发呢。
 
-「走你的吧！」皮特·斯科特说。「走吧走吧！我用不着你。想给我干活的小子有的是。可我把话撂这儿——你在那家德拉默斯旅馆保管待不长，你就记住吧！」
+“走你的吧！”皮特·斯科特说。“走吧走吧！我用不着你。想给我干活的小子有的是。可我把话撂这儿——你在那家德拉默斯旅馆保管待不长，你就记住吧！”
 
 漫长的小阳春（Indian summer，深秋回暖时节）几乎一直流连到感恩节，天气晴朗暖和。上新工的前一天，桑迪放学回家，把炉子烧的柴火搬进屋，还给白人家送了一篮子刚熨好的衣裳。回来时，他看见外婆正立在夕照里的前廊上，读着晚报——那报纸还是这孩子方才送来的。桑迪在暮色里挨着黑格站住，吸着清冽的凉气，心里盘算着晚饭他们会吃点什么。
 
@@ -4823,7 +4765,7 @@ Sandy, frightened, picked up the paper from the porch and found on the front pag
 > Harrietta Williams and Maudel Smothers, two young negresses, were arrested last night on Pearl Street for streetwalking. They were brought before Judge Brinton and fined ten dollars and costs.
 
 ===Chinese===
-突然，外婆深深叫了一声，整个身子重重靠在门框上，报纸从手里滑落下去。「哦，俺的主啊！」她呻吟着。「哦，俺的主啊！」一种痛到极处的神情，让老太太惊恐地瞪圆了眼睛。「俺没看错那个名字吧？」
+突然，外婆深深叫了一声，整个身子重重靠在门框上，报纸从手里滑落下去。“哦，俺的主啊！”她呻吟着。“哦，俺的主啊！”一种痛到极处的神情，让老太太惊恐地瞪圆了眼睛。“俺没看错那个名字吧？”
 
 桑迪吓了一跳，从廊子上拾起报纸，在头版找到了外婆方才读到的那则四行小简讯：
 
@@ -4843,17 +4785,17 @@ In the dusk Sandy saw that his grandmother was trying hard to make her lips spea
 She dropped on her knees near the kitchen-stove with her arms on the seat of a chair and her head bowed. Sandy got on his knees, too, and while his grandmother prayed aloud for the body and soul of her daughter, the boy repeated over and over in his mind: “I wish you’d come home, Aunt Harrie. It’s lonesome around here! Gee, I wish you’d come home.”
 
 ===Chinese===
-「这是啥意思呀，外婆——拉客卖淫？」孩子问。可外婆把围裙掩到眼睛上，踉踉跄跄进了屋。桑迪怔在那里，为那篇简讯的意思、为小姨被捕、为外婆的惊痛，弄得糊里糊涂。随后他跟着黑格走进去，手里还攥着摊开的报纸，见她立在厨房的窗前哭泣。剧烈的抽泣撼动着她的身子，这孩子从没见过老人这么哭过，吓得要命。他不晓得大人也会哭，除了在葬礼上——那种场合哭才是合规矩的。他不晓得他们还会独自一个人、在自个儿家里哭。
+“这是啥意思呀，外婆——拉客卖淫？”孩子问。可外婆把围裙掩到眼睛上，踉踉跄跄进了屋。桑迪怔在那里，为那篇简讯的意思、为小姨被捕、为外婆的惊痛，弄得糊里糊涂。随后他跟着黑格走进去，手里还攥着摊开的报纸，见她立在厨房的窗前哭泣。剧烈的抽泣撼动着她的身子，这孩子从没见过老人这么哭过，吓得要命。他不晓得大人也会哭，除了在葬礼上——那种场合哭才是合规矩的。他不晓得他们还会独自一个人、在自个儿家里哭。
 
-「我去叫约翰逊姊妹，」他说，报纸掉在了地板上。「我这就去叫约翰逊姊妹，快去！」
+“我去叫约翰逊姊妹，”他说，报纸掉在了地板上。“我这就去叫约翰逊姊妹，快去！”
 
-「别，宝贝儿，别去叫她，」老太太结结巴巴地说。「她帮不上咱们一点忙，娃儿。谁也帮不上咱们……只有主啊。」
+“别，宝贝儿，别去叫她，”老太太结结巴巴地说。“她帮不上咱们一点忙，娃儿。谁也帮不上咱们……只有主啊。”
 
 暮色里，桑迪看见外婆正竭力让嘴唇吐字清楚，想把抽泣压下去。
 
-「咱们祷告吧，儿子，为你那可怜的、迷了路的哈丽雅特小姨——也为俺自个儿的亲闺女、俺的心头肉，她已经背离了光明，行在黑暗里。」
+“咱们祷告吧，儿子，为你那可怜的、迷了路的哈丽雅特小姨——也为俺自个儿的亲闺女、俺的心头肉，她已经背离了光明，行在黑暗里。”
 
-她在厨房炉子边跪下来，两臂搭在椅座上，垂着头。桑迪也跪下了。外婆放声为她女儿的肉身与灵魂祷告，孩子在心里一遍又一遍地念叨：「哈丽小姨，你要是回家来该多好。这家里冷冷清清的！哎呀，你要是回家来该多好。」
+她在厨房炉子边跪下来，两臂搭在椅座上，垂着头。桑迪也跪下了。外婆放声为她女儿的肉身与灵魂祷告，孩子在心里一遍又一遍地念叨：“哈丽小姨，你要是回家来该多好。这家里冷冷清清的！哎呀，你要是回家来该多好。”
 
 ## XX Hey, Boy! / 二十 嘿，小子！
 
@@ -4883,8 +4825,6 @@ There was no dining-room attached to the hotel, and, aside from Sandy, there wer
 
 旅馆不带饭堂，除了桑迪，拢共只有五个雇工。老板乔·威利斯本人多半守在柜台里。有两个每早来干活的女清扫工，有一个每礼拜来一两回干重活刷地的老头儿，还有两个茶房——照说是该一个上夜班、一个上白班，可两个茶房都在这儿干得太久，钟点全由着他们自己排。查理·纳特当年也是像桑迪这样小小的年纪进来的，就在这家旅馆里长大成人。另一个茶房其实压根儿算不得小伙子了，是个老头儿，打旅馆开张那天起就在这儿，桑迪怕他，就跟怕老板一样。
 
----
-
 ===Original===
 This bellman’s name was Mr. George Clark. His uniform was frayed and greasy, but he wore it with the air of a major, and he acted as though all the burdens of running the hotel were on his shoulders. He knew how everything was to be done, where everything was kept, what every old guest liked. And he could divine the tastes of each new guest before he had been there a day. Subservient and grinning to white folks, evil and tyrannical to the colored help, George was the chief authority, next to Joe Willis, in the Drummer’s Hotel. It was he who found some fault with Sandy’s work every day until he learned to like the child because Sandy never answered back or tried to be fly, as George said most young niggers were. After a time the old fellow seldom bothered to inspect Sandy’s spittoons or to look in the corners for dust, but, nevertheless, he remained a person to be humored and obeyed if one wished to work at the Drummer’s Hotel.
 
@@ -4903,15 +4843,13 @@ Then she went on through the snow, looking very pretty in a cheap fur coat and b
 
 乔治·克拉克除了是老板的左右手，还是这家旅馆的正牌私酒贩子。说实在的，他的存货就放在旅馆地窖里。他歇班的时候，楼上客房若有人叫酒，就由另一个茶房查理替他卖。他们只做本店客人的生意，可这样的买卖着实不少。有几位来开房的白人女人，替乔治向她们的男客卖成了酒，还能从中抽一份佣钱。
 
-旅馆活计的种种窍道，桑迪学了老半天。「你可真是个不吭声的小傻蛋，」查理不住地点拨他。「不过就在这儿多待一阵子，你就摸着门道了。」
+旅馆活计的种种窍道，桑迪学了老半天。“你可真是个不吭声的小傻蛋，”查理不住地点拨他。“不过就在这儿多待一阵子，你就摸着门道了。”
 
 圣诞节到了，桑迪给远在底特律的母亲寄去一大盒药铺糖果。他本想花五毛钱给黑格外婆买一副长长的绿耳环，又怕她未必喜欢，便改买了白手绢儿。他还给哈丽雅特寄了一张漂亮的贺卡，因为十二月里一个落雪的日子，小姨隔着窗户瞧见他正在扫旅馆的大堂，把他叫到门口说了几句话，往他手里塞了一张小纸条，上头写着她的新地址。
 
-「莫德尔搬去堪萨斯城了，」她说，「所以我不住那儿了。这地址你自己收好，万一妈要用得着我，你就知道到哪儿找我。」
+“莫德尔搬去堪萨斯城了，”她说，“所以我不住那儿了。这地址你自己收好，万一妈要用得着我，你就知道到哪儿找我。”
 
 说完她就踏着雪走了，一件廉价皮草大衣，黑色高跟拖鞋，灰色丝袜，模样出落得真好看。桑迪常瞧见她跟不同的男人打旅馆门前过。有时她是跟台球厅老板卡奇·温莎一道，有时是同比利·桑德利。她身边差不多老是些戴圆顶礼帽、镶金牙、一副花花公子做派的男人。桑迪留意到，她并没有叫他上这个新门牌去看她，便把纸条揣进兜里，回去接着扫地——不管怎么说，见着了小姨哈丽雅特，他心里总是高兴的。
-
----
 
 ===Original===
 One Saturday afternoon several white men were sitting in the lobby smoking and reading the papers. Sandy swept around their chairs, dusted, and then took the spittoons out to clean. This work did not require his attention; while he applied the polish with a handful of soft rags, he could let his mind wander to other things. He thought about Harriett. Then he thought about school and what he would do when he was a man; about Willie-Mae, who had a job washing dinner dishes for a white family; about Jimmy Lane, who had no mama; and Sandy wondered what his own mother and father were doing in another town, and if they wanted him with them. He thought how old and tired and grey-headed Aunt Hager had become; how she puffed and blowed over the washtubs now, but never complained; how she waited for him on Saturday nights with the kitchen-stove blazing, so he would be warm after walking so far in the cold; and how she prayed he would be a great man some day.﻿ ﻿… Sitting there in the back room of the hotel, Sandy wondered how people got to be great, as, one by one, he made the spittoons bright and beautiful. He wondered how people made themselves great.
@@ -4927,8 +4865,6 @@ Things were pretty busy tonight. Several men had their shoes shined as they sat 
 
 这天晚上事头儿挺忙。好几位先生仰在大堂的椅子里，让桑迪带着擦鞋箱，把脚一只只翘起来擦。一个高个子庄稼汉赏了他两毛五的小费，还拍了拍他的脑袋。
 
----
-
 ===Original===
 “Bright little feller, that,” he remarked to the boss.
 
@@ -4943,19 +4879,17 @@ Sandy opened the door and saw Miss McKay standing naked in the middle of the flo
 Sandy scampered away, and when he found Charlie, he told him about Miss McKay. The child was scared because he had often heard of colored boys’ being lynched for looking at white women, even with their clothes on﻿—but the bellboy only laughed.
 
 ===Chinese===
-「这小家伙挺伶俐的。」他对老板说。
+“这小家伙挺伶俐的。”他对老板说。
 
 十点来钟，金发的玛西娅·麦凯小姐（Miss Marcia McKay）房里的铃响了，查理正脱不开身，乔·威利斯便打发桑迪上去看她要什么。不多时前，麦凯小姐才同一个敦实汉子从外面雪地里回来，两个人都喝醉了。桑迪在她门外怯生生地敲了敲门。
 
-「进来。」是那汉子的嗓音，瓮声瓮气。
+“进来。”是那汉子的嗓音，瓮声瓮气。
 
 桑迪推开门，只见麦凯小姐光着身子站在屋子正当中梳头。他钉在了门槛上。
 
-「嗐，进来呀，」那汉子说。「她又不会咬你！另一个茶房上哪儿去了？我们要酒！……该死！喂，打发查理上来！他知道我要什么！」
+“嗐，进来呀，”那汉子说。“她又不会咬你！另一个茶房上哪儿去了？我们要酒！……该死！喂，打发查理上来！他知道我要什么！”
 
 桑迪一溜烟跑开，寻见查理，把麦凯小姐的事对他一说。孩子心里直发怵，因为他常听说有色孩子就因为看了白人女人一眼就被私刑处死，哪怕人家衣裳穿得好好的——可茶房只是笑。
-
----
 
 ===Original===
 “Yuh’re a dumb little joker!” he said. “Just stay around here awhile and yuh’ll see lots more’n that!” He winked and gave Sandy a nudge in the ribs. “Boy, I done sold ten quarts o’ licker tonight,” he whispered jubilantly. “And some a it was mine, too!”
@@ -4971,19 +4905,17 @@ A roar of laughter greeted his first effort and he was encouraged to tell anothe
 “Old darky caught a gal on the levee﻿ ﻿…” he commenced.
 
 ===Chinese===
-「真是个不吭声的小傻蛋！」他说。「就在这儿多待一阵子，你见着的比这多着呢！」他挤了挤眼，用胳膊肘捅了捅桑迪的肋条。「小子，俺今晚卖出去十夸脱酒，」他喜滋滋地压低嗓门说。「这里头有些还是俺自个儿的呢！」
+“真是个不吭声的小傻蛋！”他说。“就在这儿多待一阵子，你见着的比这多着呢！”他挤了挤眼，用胳膊肘捅了捅桑迪的肋条。“小子，俺今晚卖出去十夸脱酒，”他喜滋滋地压低嗓门说。“这里头有些还是俺自个儿的呢！”
 
-桑迪回到大堂，接着擦鞋。一个大块头、红脖子的陌生汉子正同角落里一帮跑码头的行商喷云吐雾地喝酒，朝他喊：「嘿，小子！上这儿来给我擦擦！」桑迪便挎着擦鞋箱侧身挤进那堆男人当中，在那大汉跟前跪下，掏出铁罐和擦鞋布，干起活来。
+桑迪回到大堂，接着擦鞋。一个大块头、红脖子的陌生汉子正同角落里一帮跑码头的行商喷云吐雾地喝酒，朝他喊：“嘿，小子！上这儿来给我擦擦！”桑迪便挎着擦鞋箱侧身挤进那堆男人当中，在那大汉跟前跪下，掏出铁罐和擦鞋布，干起活来。
 
 白人们讲着下流故事，比桑迪在有色理发店里听过的哪一段都腌臜，也不怎么逗乐——有几段听得他胃里直翻腾。
 
-桑迪正擦着鞋的那条大汉开了腔：「这回我来讲一个。」他说话带着南方拖腔，词尾含含混混地吞音，倒像有些老年有色人说话。他也喝下了不少酒。「说的是一个黑鬼，有天夜里去看汉纳大婶（Aunt Hanner）。……」
+桑迪正擦着鞋的那条大汉开了腔：“这回我来讲一个。”他说话带着南方拖腔，词尾含含混混地吞音，倒像有些老年有色人说话。他也喝下了不少酒。“说的是一个黑鬼，有天夜里去看汉纳大婶（Aunt Hanner）。……”
 
 头一个笑话博得满堂哄笑，众人便撺掇他再讲一个。
 
-「一个老黑鬼在河堤上逮住个小妞……」他起了个头。
-
----
+“一个老黑鬼在河堤上逮住个小妞……”他起了个头。
 
 ===Original===
 Sandy finished polishing the shoes and put the cloths inside his wooden box and stood up waiting for his pay, but the speaker did not notice the colored boy until he had finished his tale and laughed heartily with the other men. Then he looked at Sandy. Suddenly he grinned.
@@ -5001,17 +4933,15 @@ He turned to the men around him for approbation, while Sandy still waited uncomf
 ===Chinese===
 桑迪把鞋擦完，将布片收进木箱，站起身来等着领工钱。可讲故事的人直到把故事讲完、同旁人一道开怀大笑过了，才留意到这个有色孩子。于是他朝桑迪看过去，忽然咧嘴一笑。
 
-「喂，小黑崽子，给爷儿几个跳个舞步瞧瞧！……在我住的那地界，各位，我们的黑鬼个个都会跳舞！……来吧，小子，麻利点儿！」
+“喂，小黑崽子，给爷儿几个跳个舞步瞧瞧！……在我住的那地界，各位，我们的黑鬼个个都会跳舞！……来吧，小子，麻利点儿！”
 
-「我不会。」桑迪说，眉头皱着，没有笑；站在那圈喷云吐雾、咧着嘴笑的白人当中，他脸上直发烧。「我不懂怎么跳舞。」
+“我不会。”桑迪说，眉头皱着，没有笑；站在那圈喷云吐雾、咧着嘴笑的白人当中，他脸上直发烧。“我不懂怎么跳舞。”
 
-「嗬，你就是那种犟头犟脑的堪萨斯小黑崽子，嗯？」红脖子汉子一脸嫌恶地说，舌头上压着威士忌的黏重酒气。「反正你们北方的黑鬼一个个蠢得要命！」接着他转向大堂里那伙被逗乐的闲人，宣布道：「在我们密西西比老家，你赏给哪个黑鬼一毛钱，他能把屁股都给你跳飞了……而且他们最好是跳，懂我的意思吧！」
+“嗬，你就是那种犟头犟脑的堪萨斯小黑崽子，嗯？”红脖子汉子一脸嫌恶地说，舌头上压着威士忌的黏重酒气。“反正你们北方的黑鬼一个个蠢得要命！”接着他转向大堂里那伙被逗乐的闲人，宣布道：“在我们密西西比老家，你赏给哪个黑鬼一毛钱，他能把屁股都给你跳飞了……而且他们最好是跳，懂我的意思吧！”
 
 他转向周围那圈男人讨赞许，桑迪却还浑身不自在地站在那儿等着收擦鞋钱。可那汉子只管叫他站着，醉眼醺醺地一会儿瞅瞅他，一会儿瞅瞅那群星期六夜里找乐子的闲人。
 
-「瞧着吧，在南方，像他这么大的黑鬼，白人叫他跳舞，他绝不会动不跳的念头，就跟不会动上天的念头一样。这小子不过是要充聪明，就这么回事。你们这儿把黑鬼惯坏了，叫他们真当自己是号人物了。可在我们老家，我们叫他们各安本分。」他又把心思转回桑迪身上。「小子！我要看你跳舞！」他命令道。
-
----
+“瞧着吧，在南方，像他这么大的黑鬼，白人叫他跳舞，他绝不会动不跳的念头，就跟不会动上天的念头一样。这小子不过是要充聪明，就这么回事。你们这儿把黑鬼惯坏了，叫他们真当自己是号人物了。可在我们老家，我们叫他们各安本分。”他又把心思转回桑迪身上。“小子！我要看你跳舞！”他命令道。
 
 ===Original===
 But Sandy picked up his blacking-box and had begun to push through the circle of chairs, not caring any longer about his pay, when the Southerner rose and grabbed him roughly by the arm, exhaling alcoholic breath in the boy’s face as he jokingly pulled him back.
@@ -5025,11 +4955,11 @@ Everyone in the lobby turned to see what had happened, but before Joe Willis got
 ===Chinese===
 桑迪却拎起擦鞋箱，再顾不得那点工钱，开始从椅子围成的圈子里往外挤。这时那南方佬站起身，一把狠狠攥住他的胳膊，嬉皮笑脸地把他往回拽，喷了孩子一脸的酒气。
 
-「过来，你个小——」可他再没能说下去，因为那白人的手一搭上来，一股怒火猛地攫住了桑迪，怒火给他添了力气，他发出一声隔着几条街都听得见的尖叫。
+“过来，你个小——”可他再没能说下去，因为那白人的手一搭上来，一股怒火猛地攫住了桑迪，怒火给他添了力气，他发出一声隔着几条街都听得见的尖叫。
 
 大堂里人人都扭过头来看出了什么事，可不等乔·威利斯从柜台后面绕出来，那孩子已经挣脱身子，抢到了临街大门口。桑迪在那儿转过身，把擦鞋箱狠狠举过头顶，使出全身力气朝那群嘻笑的白人——醉醺醺的南方佬正站在人堆里——扔了过去。箱子嗖地飞出去，鞋油瓶、刷子、铁罐从那头一路丁零当啷撒过大堂，桑迪却已经钻出大门，在漫天落雪里撒开两腿，能跑多快跑多快。
 
-「嘿！你这黑杂种！」乔·威利斯在旅馆门口大喊，可他的嗓音叫黑暗吹散了。桑迪一路跑着，觉出雪花正扑落在他的脸上。
+“嘿！你这黑杂种！”乔·威利斯在旅馆门口大喊，可他的嗓音叫黑暗吹散了。桑迪一路跑着，觉出雪花正扑落在他的脸上。
 
 ## XXI Note to Harriett / 二十一 致哈丽雅特的便条
 
@@ -5049,7 +4979,7 @@ To those who lived on the other side of the railroad and never realized the utte
 
 夜里，洼地区的留声机（victrola）呜呜咽咽，班卓琴在黑暗里忘情地哭喊。夏天的傍晚，穿粉红或浅蓝家常罩裙（bungalow apron）的小姑娘们——浅肤色的、棕色的、黑皮肤的——在门口娇滴滴地笑着招揽人；后屋里长长的桌面上，骰子应着爵士乐断断续续的欢快节拍哗啦啦地响。拉皮条的打台球；私酒贩子窝在大红汽车里；孩子们在街上疯跑到半夜，没有哪一声爹妈的管教逼他们早早睡觉；年轻黑人斗鸡似的打架，还打得来劲；白人小伙子在街上逛，朝有色姑娘挤眉弄眼；男人们坐着汽车来；老太太们啃猪脚、吃西瓜、灌啤酒；威士忌淌成河；杜松子酒跟白水一样；软塌塌、懒洋洋的笑声什么都不放在心上；而那一副副早已不再跟这世道较劲的黑人粗喉咙深嗓门，唱起歌来。
 
-对住在铁路那一边、从来没领悟过「罪」这个字眼儿有多愚蠢的人来说，洼地区下流邪恶。可对住在那儿的姑娘们、对在那儿拉皮条、打架、贩卖私酒的男孩们来说，「罪」是个犯傻的词儿，压根钻不进他们脑子。他们从没透过主日学校的眼镜看过生活。好人们戴的那副镜片，搁他们眼睛上不合度数，因为他们不在自己与现实之间挂一道字眼儿做的帘子。在他们看来，事情是啥样——就是啥样。
+对住在铁路那一边、从来没领悟过“罪”这个字眼儿有多愚蠢的人来说，洼地区下流邪恶。可对住在那儿的姑娘们、对在那儿拉皮条、打架、贩卖私酒的男孩们来说，“罪”是个犯傻的词儿，压根钻不进他们脑子。他们从没透过主日学校的眼镜看过生活。好人们戴的那副镜片，搁他们眼睛上不合度数，因为他们不在自己与现实之间挂一道字眼儿做的帘子。在他们看来，事情是啥样——就是啥样。
 
 ===Original===
 > Ma bed is hard, but I’m layin’ in it jest de same!
@@ -5079,13 +5009,13 @@ There were heavy velvet draperies at the windows and doors in this front room wh
 Sandy sat down to wait for his aunt. It was very quiet in the house, although it was almost ten o’clock. A man came down the stairs with his coat on his arm, blinking sleepily. He passed through the hall and out into the street. Bedroom-slippered feet shuffled to the head of the steps on the second floor, and the lazy woman’s voice called: “She’ll be down in a minute, darling. Just wait there.”
 
 ===Chinese===
-「哈丽雅特·威廉斯住在这儿吗？」他喘着气问。
+“哈丽雅特·威廉斯住在这儿吗？”他喘着气问。
 
-「你说的是哈丽雅特？」开门的女人高大滋润、油光水滑，是个浅肤色女子，身穿一件蓝绸和服式晨衣。「进来吧，宝贝儿，坐下。我去瞧瞧她起来没有。」说完，女人把桑迪撂在客厅里，自己上楼去了，一路用清亮又懒洋洋的嗓音喊着他的小姨。
+“你说的是哈丽雅特？”开门的女人高大滋润、油光水滑，是个浅肤色女子，身穿一件蓝绸和服式晨衣。“进来吧，宝贝儿，坐下。我去瞧瞧她起来没有。”说完，女人把桑迪撂在客厅里，自己上楼去了，一路用清亮又懒洋洋的嗓音喊着他的小姨。
 
 桑迪坐的这间前屋里，门窗上挂着厚重的丝绒帷帘，地板上铺着一块磨旧的厚地毯。屋里有一张长榻、一张堆满靠垫的大沙发、一张居中的桌子，还有几把椅子。透过通到隔壁那间屋的双扇门上的门帘，桑迪瞧见一架钢琴、更多的沙发和椅子，还有一块擦了油、腾空了的地板，兴许是留着跳舞用的。两间屋子都乱作一团，屋里的空气一股子陈味儿、啤酒味儿。烧酒瓶和姜汁汽水瓶，有的搁在中间桌子底下，有的在沙发底下，有的在钢琴顶上。烟灰缸到处都是，雪茄头和烟屁股满得冒尖——地板上、椅子底下、沙发靠垫中间翻倒着。一张沙发底下有个小铜托盘，盛着六只小酒杯，有几只里头还剩着半口威士忌或者杜松子酒。
 
-桑迪坐下来等他的小姨。虽说快十点了，屋里静得很。一个男人胳膊上搭着外衣走下楼梯，睡眼惺忪地眨着。他穿过门厅，上街去了。趿拉着卧室拖鞋的一双脚蹭到二楼楼梯口，那个懒洋洋的女人的嗓音喊下来：「她一会儿就下来，宝贝儿。你就在那儿等着。」
+桑迪坐下来等他的小姨。虽说快十点了，屋里静得很。一个男人胳膊上搭着外衣走下楼梯，睡眼惺忪地眨着。他穿过门厅，上街去了。趿拉着卧室拖鞋的一双脚蹭到二楼楼梯口，那个懒洋洋的女人的嗓音喊下来：“她一会儿就下来，宝贝儿。你就在那儿等着。”
 
 ===Original===
 Sandy waited. He heard the splash of water above and the hoarse gurgling of a bathtub being emptied. Presently Harriett appeared in a little pink wash dress such as a child wears, the skirt striking her just above the knees. She smelled like cashmere-bouquet soap, and her face was not yet powdered, nor her hair done up, but she was smiling broadly, happy to see her nephew, as her arms went round his neck.
@@ -5103,15 +5033,15 @@ The girl opened the letter. It read:
 ===Chinese===
 桑迪等着。他听见楼上一阵泼啦水响，浴盆放水，咕噜咕噜沙哑地响着。不多会儿哈丽雅特出来了，穿着小孩子穿的那种小小的粉色布衫裙，裙摆正打在膝盖上头一截。她身上一股羊绒花束香皂（cashmere-bouquet）的气味，脸还没扑粉，头发也没盘好，可她咧开嘴笑着，见了外甥欢喜得很，两条胳膊已经搂上了他的脖子。
 
-「哎呀！可见着你啦，宝贝儿！你怎么想着到这儿来的？你怎么找着我的？」
+“哎呀！可见着你啦，宝贝儿！你怎么想着到这儿来的？你怎么找着我的？”
 
-「外婆病了，」桑迪说。「病得厉害，坦皮大姨叫捎张条子给你。」
+“外婆病了，”桑迪说。“病得厉害，坦皮大姨叫捎张条子给你。”
 
 姑娘拆开了信。信上写道：
 
 > 你母亲病危，恐不久于人世。她既已开口要见你，你最好回来一趟。**坦皮。**
 
-「哦！……等一下，」哈丽雅特轻声说。「我快些就来。」
+“哦！……等一下，”哈丽雅特轻声说。“我快些就来。”
 
 ===Original===
 Sandy sat down again in the room full of ashtrays and licker-bottles. Many feet pattered upstairs, and, as doors opened and closed, women’s voices were heard: “Can I help you, girlie? Can I lend you anything? Does you need a veil?”
@@ -5129,11 +5059,11 @@ As they went out, they heard a man’s voice in a shabby house across the street
 While outside, on his front doorstep, two nappy-headed little yellow kids were solemnly balling-the-jack.
 
 ===Chinese===
-桑迪在这满屋子烟灰缸和烧酒瓶子中间重新坐下。楼上好多双脚嗒嗒地小跑着，门开了又关，女人们的嗓门一串串传出来：「要不要俺搭把手，妹子？要不要借你点什么？你用得着面纱不？」
+桑迪在这满屋子烟灰缸和烧酒瓶子中间重新坐下。楼上好多双脚嗒嗒地小跑着，门开了又关，女人们的嗓门一串串传出来：“要不要俺搭把手，妹子？要不要借你点什么？你用得着面纱不？”
 
 哈丽雅特下楼来时，穿了一身棕褐色的套裙，头上紧紧裹着一条白头巾。脸扑了粉，嘴唇抹了极淡的一点口红。她拎的手包缀着珠子，蓝的金的。
 
-「走吧，桑迪，」她说。「我这就齐备了。」
+“走吧，桑迪，”她说。“我这就齐备了。”
 
 两人往外走的时候，听得见街对面一所破房子里，一个男人就着两根手指头弹的钢琴伴奏，轻轻地唱：
 
@@ -5142,8 +5072,6 @@ While outside, on his front doorstep, two nappy-headed little yellow kids were s
 > 用不了多久啦。……
 
 而外头，就在他自家门前的台阶上，两个鬈毛脑袋的浅肤色小娃娃正一本正经地撒欢狂舞。
-
----
 
 ===Original===
 Two days before, Sandy had come home from school and found his grandmother lying across the bed, the full tubs still standing in the kitchen, her clothes not yet hung out to dry.
@@ -5159,13 +5087,13 @@ But Sandy knew that there must be something else wrong with Aunt Hager, because 
 ===Chinese===
 两天前，桑迪放学回家，见外婆横躺在床上，厨房里满满几盆衣裳水还搁在那儿，衣裳也没晾出去。
 
-「咋啦？」他问。
+“咋啦？”他问。
 
-「俺是洗得脱了力，娃儿，」老太太喘着气说。「就是觉着有点儿乏，就这一条。」
+“俺是洗得脱了力，娃儿，”老太太喘着气说。“就是觉着有点儿乏，就这一条。”
 
 可桑迪晓得黑格外婆准是还有别的毛病，因为他从没见过她大天白日躺在床上、衣裳还泡在盆里的时候。
 
-「你是背疼吗？」孩子问。
+“你是背疼吗？”孩子问。
 
 ===Original===
 “I does feel a little misery,” sighed Aunt Hager. “But seems to be mo’ ma side an’ not ma back this time. But ’tain’t nothin’. I’s just tired.”
@@ -5177,11 +5105,11 @@ But Sandy was scared. “You want some soda and water, grandma?”
 It was nearly five o’clock when the boy came in again. Aunt Hager was sitting in the rocker near the stove then, her face drawn and ashy. She had been trying to finish her washing.
 
 ===Chinese===
-「俺这身上是有点儿不得劲儿，」黑格外婆叹了口气。「可这回像是俺这半边腰身，不是背。没啥事儿，俺就是乏了。」
+“俺这身上是有点儿不得劲儿，”黑格外婆叹了口气。“可这回像是俺这半边腰身，不是背。没啥事儿，俺就是乏了。”
 
-可桑迪吓着了。「外婆，你要不要来点苏打水？」
+可桑迪吓着了。“外婆，你要不要来点苏打水？”
 
-「不要，宝贝儿。」接着又是她惯常装出来的气恼腔调：「去去，上那边去，让老婆子歇口气。俺不是跟你说了嘛，除了浑身洗得脱了力、得躺一小会儿，啥事儿都没有？去把你的柴火抱进来……上外头找巴斯特他们一帮玩陀螺去。去吧！」
+“不要，宝贝儿。”接着又是她惯常装出来的气恼腔调：“去去，上那边去，让老婆子歇口气。俺不是跟你说了嘛，除了浑身洗得脱了力、得躺一小会儿，啥事儿都没有？去把你的柴火抱进来……上外头找巴斯特他们一帮玩陀螺去。去吧！”
 
 临近五点钟，孩子又进了屋。那时黑格外婆正坐在炉子边的摇椅里，脸抽缩着，灰扑扑的。她方才一直想把手里的衣裳洗完。
 
@@ -5195,11 +5123,11 @@ Sandy ran towards the door.
 Not only did Sister Johnson come at once and hang out the washing, but she made Hager get in bed, with a hot-water bottle on her paining side. And she gave her a big dose of peppermint and water.
 
 ===Chinese===
-「娃儿，去把约翰逊姊妹请来，问问她能不能替俺把衣裳拧出来——邓塞特太太这个礼拜没送几件活儿来，你搭把手帮她晾上。俺寻思今儿夜里下不了雨，赶明儿早上就能干。」
+“娃儿，去把约翰逊姊妹请来，问问她能不能替俺把衣裳拧出来——邓塞特太太这个礼拜没送几件活儿来，你搭把手帮她晾上。俺寻思今儿夜里下不了雨，赶明儿早上就能干。”
 
 桑迪朝门口跑去。
 
-「哎哎，别慌得把脑袋磕破了！」老太太说。「用不着跑。」
+“哎哎，别慌得把脑袋磕破了！”老太太说。“用不着跑。”
 
 约翰逊姊妹不光马上过来把衣裳晾了，还硬叫黑格上了床，在疼的那半边身子搁了个热水袋，又给她灌了一大剂薄荷水。
 
@@ -5215,15 +5143,15 @@ Sister Johnson took Sandy to her house for supper that evening and he and Willie
 About nine o’clock the boy went to bed with his grandmother, and all that night Hager tossed and groaned, in spite of her efforts to lie quiet and not keep Sandy awake. In the morning she said: “Son, I reckon you better stay home from school, ’cause I’s feelin’ mighty po’ly. Seems like that cabbage ain’t digested yet. Feels like I done et a stone. … Go see if you can’t make de fire up an’ heat me a cup o’ hot water.”
 
 ===Chinese===
-「俺估摸是打你肚子里闹起来的，」她说。「俺知道你晌午吃的是洋白菜！」
+“俺估摸是打你肚子里闹起来的，”她说。“俺知道你晌午吃的是洋白菜！”
 
-「兴许是呢，」黑格说。
+“兴许是呢，”黑格说。
 
 那天傍晚，约翰逊姊妹把桑迪领到自家吃晚饭，他和薇莉-梅一人啃了五个红薯。
 
-「你们俩要撑破肚皮喽！」汤姆·约翰逊说。
+“你们俩要撑破肚皮喽！”汤姆·约翰逊说。
 
-九点来钟，孩子和外婆一块儿睡了。那一整夜，黑格尽管竭力想静静躺着、不搅醒桑迪，还是翻来覆去地呻吟。早上她说：「儿啊，俺寻思你今儿别去上学了，俺身上难受得很。像是那洋白菜还没化下去，跟吞了块石头似的。……你去瞧瞧能不能把炉子生上，给俺热杯热水。」
+九点来钟，孩子和外婆一块儿睡了。那一整夜，黑格尽管竭力想静静躺着、不搅醒桑迪，还是翻来覆去地呻吟。早上她说：“儿啊，俺寻思你今儿别去上学了，俺身上难受得很。像是那洋白菜还没化下去，跟吞了块石头似的。……你去瞧瞧能不能把炉子生上，给俺热杯热水。”
 
 ===Original===
 About eleven o’clock Madam de Carter came over. “I thought I didn’t perceive you nowhere in the yard this morning and the sun ’luminating so bright and cheerful. You ain’t indispensed, are you? Sandy said you was kinder ill.” She chattered away. “You know it don’t look natural not to see you hanging out clothes long before the noon comes.”
@@ -5239,15 +5167,15 @@ In spite of herself a groan came from the old woman’s lips as she tried to tur
 Madam de Carter, proud and important at the prospect of using her white neighbor’s phone, rushed away.
 
 ===Chinese===
-十一点来钟，德·卡特夫人过来了。「俺还寻思今儿个早上咋没在院子里瞧见你呢，日头照得又这么亮堂喜人。你该不是贵体违和了吧？桑迪说你像是有点儿欠安。」她絮絮叨叨说个没完。「你是知道的，往常还没到晌午就该瞧见你晾出衣裳来，今儿没瞧见，瞧着可不像话呢。」
+十一点来钟，德·卡特夫人过来了。“俺还寻思今儿个早上咋没在院子里瞧见你呢，日头照得又这么亮堂喜人。你该不是贵体违和了吧？桑迪说你像是有点儿欠安。”她絮絮叨叨说个没完。“你是知道的，往常还没到晌午就该瞧见你晾出衣裳来，今儿没瞧见，瞧着可不像话呢。”
 
-「俺今儿早起一点儿都不舒坦，」黑格等她住嘴才插上话。「俺难受得厉害。俺这半边身子疼啊；像是没见好。约翰逊姊妹方才才揉完走，可俺还是疼得受不住，啥也吃不下。……卡特姊妹，你会使电话，是不？」
+“俺今儿早起一点儿都不舒坦，”黑格等她住嘴才插上话。“俺难受得厉害。俺这半边身子疼啊；像是没见好。约翰逊姊妹方才才揉完走，可俺还是疼得受不住，啥也吃不下。……卡特姊妹，你会使电话，是不？”
 
-「哎呀，会！可不是嘛！俺常打佩蒂太太（Mis' Petit）家那头的电话。你寻思着要不要请个医师老爷（physicianer）？」
+“哎呀，会！可不是嘛！俺常打佩蒂太太（Mis' Petit）家那头的电话。你寻思着要不要请个医师老爷（physicianer）？”
 
 老太太想朝她的朋友那边转过身去，嘴里还是不由自主地漏出一声呻吟。黑格外婆从前受点小伤小痛从不哼哼，这一回也没打算叫屈——可这疼啊！
 
-「疼得俺像要裂成两半了。」她倒抽着气说。「打发人去请老麦克迪勒斯医生，他会来的。」
+“疼得俺像要裂成两半了。”她倒抽着气说。“打发人去请老麦克迪勒斯医生，他会来的。”
 
 德·卡特夫人一想到能用上白人邻居家的电话，又得意又觉得肩负重任，风风火火地去了。
 
@@ -5265,17 +5193,17 @@ The doctor came—the kind old white man who had known Hager for years and in wh
 Ten minutes later he said frankly, but with great kindness in his tones: “You’re a sick woman, Hager, a very sick woman.”
 
 ===Chinese===
-「我不知道你病得这么厉害，外婆！」桑迪的眼睛瞪得老大，又是害怕又是心疼。「我去叫约翰逊姊妹再来给你揉揉。」
+“我不知道你病得这么厉害，外婆！”桑迪的眼睛瞪得老大，又是害怕又是心疼。“我去叫约翰逊姊妹再来给你揉揉。”
 
-「哦！……哦，主啊，救救俺！」独自待了那么一小会儿，没人听得见，她再也压不住呻吟了。冷汗沁在她额头上。
+“哦！……哦，主啊，救救俺！”独自待了那么一小会儿，没人听得见，她再也压不住呻吟了。冷汗沁在她额头上。
 
 医生来了——就是那位心地善良的白人老头，认识黑格多年，她也信得过他。
 
-「哟，」他说，「瞧见你躺在了床上，真叫人意外，老太太。」随后他摆出十分严肃、十分专业的神情，给她号了脉。
+“哟，”他说，“瞧见你躺在了床上，真叫人意外，老太太。”随后他摆出十分严肃、十分专业的神情，给她号了脉。
 
-「你们出去，把门关上，」他轻声对德·卡特夫人、约翰逊姊妹、薇莉-梅和桑迪说——他们全围在这间小屋的病床边。「谁去烧点水。」他掀开她身上的棉被，解开了她睡衣的扣子。
+“你们出去，把门关上，”他轻声对德·卡特夫人、约翰逊姊妹、薇莉-梅和桑迪说——他们全围在这间小屋的病床边。“谁去烧点水。”他掀开她身上的棉被，解开了她睡衣的扣子。
 
-十分钟后，他坦率地说了，语气里满是慈和：「你病得不轻啊，黑格，病得很重啊。」
+十分钟后，他坦率地说了，语气里满是慈和：“你病得不轻啊，黑格，病得很重啊。”
 
 ===Original===
 That afternoon Tempy came, like a stranger to the house, and took charge of things. Sandy felt uncomfortable and shy in her presence. This aunt of his had a hard, cold, correct way of talking that resembled Mrs. Rice’s manner of speaking to his mother when Annjee used to work there. But Tempy quickly put the house in order, bathed her mother, and spread the bed with clean sheets and a white counterpane. Before evening, members of Hager’s lodge began to drop in bringing soups and custards. White people of the neighborhood stopped, too, to inquire if there was anything they could do for the old woman who had so often waited on them in their illnesses. About six o’clock old man Logan drove up the alley and tied his white mule to the back fence.
@@ -5289,7 +5217,7 @@ Sandy took the written sheet of paper and the money that his aunt gave him. Then
 ===Chinese===
 当天下午，坦皮来了，像个生人似的进了这所屋子，随即把一应事务接管过去。桑迪在她跟前只觉得拘束、发怵。他这位大姨说起话来一副硬邦邦、冷冰冰、字正腔圆的做派，活像当年安吉在赖斯太太家帮佣时，赖斯太太跟他母亲说话的那个腔调。可坦皮很快把屋子收拾得井井有条，给她母亲擦了身，床上铺了干净的被单和一条白床罩。天擦黑之前，黑格社团里的会友们开始陆续上门，端来热汤和蛋奶冻。街坊的白人们也停步来问，看能为这位在他们害病时常伺候他们的老太太做点什么。六点来钟，洛根老爹把车赶进后巷，把他的白骡子拴在了后栅栏上。
 
-太阳落山的时候，坦皮把桑迪从后院叫了进来——他正在后院给炉子劈柴。她说：「詹姆斯」——从这位冷冰冰的大姨嘴里掉出来的学名，落在耳朵里多么别扭！——「詹姆斯，你最好去替你母亲把这封电报发了。喏，这是一张一块钱的票子，找回来的零钱你带回来。照她上一封信把准确地址抄下来。」
+太阳落山的时候，坦皮把桑迪从后院叫了进来——他正在后院给炉子劈柴。她说：“詹姆斯”——从这位冷冰冰的大姨嘴里掉出来的学名，落在耳朵里多么别扭！——“詹姆斯，你最好去替你母亲把这封电报发了。喏，这是一张一块钱的票子，找回来的零钱你带回来。照她上一封信把准确地址抄下来。”
 
 桑迪接过他大姨写好的那张纸和给的钱。接着他把家里大大小小的抽屉翻了个遍，找他母亲的上一封信。他们都快一个月没听到她的音信了，可孩子最后还是在碗柜里找着了那封信，压在一满杯零钱底下——那杯钢镚儿是外婆搁在那儿的。他揣上信封去了电报局，在那儿花钱给底特律的安吉发了一封电报：
 
@@ -5311,7 +5239,7 @@ Tonight inside, there were so many old sisters from the lodge that Sandy couldn�
 
 今儿晚上屋里社团来的老姊妹太多，桑迪连到床边跟外婆说句话都不能。她们不停地进出病房，在厨房里喝咖啡，在客厅里唠闲嗑。他真盼着她们全都走掉。外婆好起来之前，他自己就能照应她——他和约翰逊姊妹两个人就行。她们连坦皮都用不着；他觉着坦皮就不该在这儿，因为他不喜欢她。
 
-「他们在喊你进去呢，」薇莉-梅出来对他说——他正独自个儿坐在冷天里的井沿上。她如今个子比桑迪还高了，有了份正经差事，给一位白人太太看孩子。她不再梳辫子，把头发盘了起来，胳膊上像个大女人似的挎着个大皮夹。礼拜六晚上有小伙子来约她去看电影。「他们要你进去。」
+“他们在喊你进去呢，”薇莉-梅出来对他说——他正独自个儿坐在冷天里的井沿上。她如今个子比桑迪还高了，有了份正经差事，给一位白人太太看孩子。她不再梳辫子，把头发盘了起来，胳膊上像个大女人似的挎着个大皮夹。礼拜六晚上有小伙子来约她去看电影。“他们要你进去。”
 
 ===Original===
 Sandy got up, his legs stiff and numb, and went into the kitchen. An elderly brown woman, dressed in black silk that swished as she moved, opened the door to Hager’s bedroom and whispered to him loudly: “Be quiet, chile.”
@@ -5325,15 +5253,15 @@ She couldn’t seem to lift her head, so Sandy sat down on the bed and kissed he
 The air in the house was close and stuffy and the boy soon became groggy with sleep. He fell across the bed that had been Annjee’s, and later Dogberry’s, with all his clothes on. One of the lodge women in the room said: “You better take off yo’ things, chile, an’ go to sleep right.” Then she said to the other sisters: “Come on in de kitchen, you-all, an’ let this chile go to bed.”
 
 ===Chinese===
-桑迪站起身，两条腿僵麻了，走进厨房。一位上了年纪的棕色皮肤老妇人——穿一身黑绸衣裳，一动就窸窣作响——打开黑格卧室的门，冲他大声地咬耳朵：「轻点儿，娃儿。」
+桑迪站起身，两条腿僵麻了，走进厨房。一位上了年纪的棕色皮肤老妇人——穿一身黑绸衣裳，一动就窸窣作响——打开黑格卧室的门，冲他大声地咬耳朵：“轻点儿，娃儿。”
 
 桑迪从老妇人们让出的一条夹道中间走进去。黑格抬眼望着他，笑了——他瞧着那么严肃、那么郑重。
 
-「他们照应着你的吧？」她有气无力地问。「到睡觉的钟点了吧，宝贝儿？你吃过什么没有？来，睡前亲亲你老外婆。她明儿早上就会好些的。」
+“他们照应着你的吧？”她有气无力地问。“到睡觉的钟点了吧，宝贝儿？你吃过什么没有？来，睡前亲亲你老外婆。她明儿早上就会好些的。”
 
-她像是抬不起头来，桑迪便坐到床沿上亲了亲她。他只说了一句：「我挺好的，外婆。」因为屋里老妇人太多，他说不出旁的话来。随后他到另一间屋去了。
+她像是抬不起头来，桑迪便坐到床沿上亲了亲她。他只说了一句：“我挺好的，外婆。”因为屋里老妇人太多，他说不出旁的话来。随后他到另一间屋去了。
 
-屋里的空气又闷又浊，孩子不多时便困得迷迷糊糊。他和衣横倒在那张床上——这张床先是安吉睡的，后来多格伯里睡。屋里一位社团妇人说道：「你最好把衣裳脱了，娃儿，好好儿睡。」随后她对别的姊妹们说：「你们都上厨房来吧，让这娃儿上床。」
+屋里的空气又闷又浊，孩子不多时便困得迷迷糊糊。他和衣横倒在那张床上——这张床先是安吉睡的，后来多格伯里睡。屋里一位社团妇人说道：“你最好把衣裳脱了，娃儿，好好儿睡。”随后她对别的姊妹们说：“你们都上厨房来吧，让这娃儿上床。”
 
 ===Original===
 In the morning Tempy woke him. “Are you sure you had Annjee’s address correct last night?” she demanded. “The telegraph office says she couldn’t be found, so the message was not delivered. Let me see the letter.”
@@ -5349,15 +5277,15 @@ Sandy found the letter again, and the address was verified.
 So Sandy went to the big grey house in the Bottoms that morning to deliver Tempy’s message, before the girls there had risen from their beds.
 
 ===Chinese===
-早上，坦皮把他叫醒了。「你敢肯定昨晚安吉的地址写得对？」她质问道。「电报局说找不到这个人，电报没送出去。信拿来我看看。」
+早上，坦皮把他叫醒了。“你敢肯定昨晚安吉的地址写得对？”她质问道。“电报局说找不到这个人，电报没送出去。信拿来我看看。”
 
 桑迪重新找出了那封信，地址核对无误。
 
-「嗯，这可怪了，」坦皮说。「依我看，吉姆博伊那副马虎大意、没个正经的做派，准是他们俩弄岔了地址，要不就是搬家了。……你知道哈丽雅特会在哪儿吗？谅你也不知道。可妈整夜整夜地念叨她。依我看，不管她在哪儿，我们都得想法子把她找回来。」
+“嗯，这可怪了，”坦皮说。“依我看，吉姆博伊那副马虎大意、没个正经的做派，准是他们俩弄岔了地址，要不就是搬家了。……你知道哈丽雅特会在哪儿吗？谅你也不知道。可妈整夜整夜地念叨她。依我看，不管她在哪儿，我们都得想法子把她找回来。”
 
-「我有她的地址，」桑迪说。「今年冬天我在旅馆上工那阵子，她给我写下的。我能找着她。」
+“我有她的地址，”桑迪说。“今年冬天我在旅馆上工那阵子，她给我写下的。我能找着她。”
 
-「那我给你写张便条，」坦皮说。「给她送去。」
+“那我给你写张便条，”坦皮说。“给她送去。”
 
 于是那天早上，趁洼地区那所大灰房子里的姑娘们还没起床，桑迪去送了坦皮的口信。
 
@@ -5373,11 +5301,9 @@ During the day the lodge members went to their work in the various kitchens and 
 ===Chinese===
 白天，社团的会员们各自到城里各处的厨房、餐馆和洗衣房上工去了。德·卡特夫人则受命前往俄克拉荷马州的塔尔萨——总会干部改选，她的组织眼看要闹分裂。黑格歇得安安稳稳，如今已不觉得疼，只是虚弱得很。
 
-「也就是早晚的事了。」医生说。「药还是照常给她吃，省得她心里犯愁，其实已经不顶用了。我们无能为力。」
+“也就是早晚的事了。”医生说。“药还是照常给她吃，省得她心里犯愁，其实已经不顶用了。我们无能为力。”
 
-「外婆要死了！」桑迪心里想。
-
----
+“外婆要死了！”桑迪心里想。
 
 ===Original===
 Harriett sat by the bedside holding her mother’s hand as the afternoon sunlight fell on the white spread. Hager had been glad to see the girl again, and the old woman held nothing against her daughter for no longer living at home.
@@ -5389,11 +5315,9 @@ The child found it and gave it to her, a small, white box from a cheap jeweller�
 ===Chinese===
 哈丽雅特坐在床边，握着母亲的手，午后的阳光落在白色的床罩上。黑格重新见着了女儿，心里欢喜；女儿不再住在家里，老太太心里没有一点怪罪。
 
-「你过得快活吗，娃儿？」黑格问。「你瞧着多好啊。你这身衣裳可真俊。俺盼着你寻着了你这辈子里想要的东西。你还年轻哪，宝贝儿，就该快快活活的。……桑迪！」她唤得那样轻，他险些听不见，虽然他就站在床头。「桑迪，娃儿，去瞧瞧那个抽屉，俺的睡衣跟那些物件底下，把你瞅见的窝在角儿里的那只小盒子递给俺。」
+“你过得快活吗，娃儿？”黑格问。“你瞧着多好啊。你这身衣裳可真俊。俺盼着你寻着了你这辈子里想要的东西。你还年轻哪，宝贝儿，就该快快活活的。……桑迪！”她唤得那样轻，他险些听不见，虽然他就站在床头。“桑迪，娃儿，去瞧瞧那个抽屉，俺的睡衣跟那些物件底下，把你瞅见的窝在角儿里的那只小盒子递给俺。”
 
 孩子找着了，递给她——那是家廉价珠宝店的小小的白盒子，仔仔细细包在一方软手绢里。老太太急切地接过来，往女儿那边递。哈丽雅特解开手绢，掀开盒盖，看见里面装的正是母亲在她十六岁生日那天送她的那块小小的金表——几个月前她跟着流动游乐会出走时，把它当掉了。姑娘的眼泪一下子涌了上来。
-
----
 
 ===Original===
 “I got it out o’ pawn fo’ you,” Hager said, “ ’cause I wanted you to have it fo’ yo’self, chile. You know yo’ mammy bought it fo’ you.”
@@ -5403,13 +5327,11 @@ It was such a little watch! Old-timey, with a breastpin on it. Harriett quickly 
 That night Hager died. The undertakers came at dawn with their wagon and carried the body away to embalm it. Sandy stood on the front porch looking at the morning star as the clatter of the horses’ hoofs echoed in the street. A sleepy young white boy was driving the undertaker’s wagon, and the horse that pulled it was white.
 
 ===Chinese===
-「俺替你把它从当铺里赎出来了，」黑格说，「俺要它归你自己留着，娃儿。你晓得，是你妈买给你的。」
+“俺替你把它从当铺里赎出来了，”黑格说，“俺要它归你自己留着，娃儿。你晓得，是你妈买给你的。”
 
 多么小的一块表啊！老式的，上头还带着一枚胸针。哈丽雅特赶紧把手绢搭在手腕上，遮住金链子上戴的那块亮闪闪的新表。
 
 当天夜里，黑格去世了。天一亮，殡仪馆的人赶着车来，把遗体运去防腐。桑迪站在前门廊上，望着晨星，马蹄的嘚嘚声在街上回荡。赶殡葬车的是个睡眼惺忪的白人小伙子，拉车的马是匹白马。
-
----
 
 ===Original===
 The women who had been sitting up all night began to go home now to get their husbands’ breakfasts and to prepare to go to work themselves.
@@ -5421,11 +5343,9 @@ Sister Johnson called him to the kitchen to drink a cup of coffee. Harriett was 
 ===Chinese===
 守了一整夜的女人们这会儿开始各自回家，给自家男人做早饭，张罗着自家上工去。
 
-「今天是星期三，」桑迪想。「本来该今天去取赖因哈特太太的衣裳，可外婆死了。我看是取不成了。没人洗了。」
+“今天是星期三，”桑迪想。“本来该今天去取赖因哈特太太的衣裳，可外婆死了。我看是取不成了。没人洗了。”
 
 约翰逊姊妹唤他到厨房去，喝杯咖啡。哈丽雅特正在那儿低声啜泣。坦皮在里头忙着打扫抬走遗体的那间屋子，她把所有的窗子都敞开了，给全屋透气。
-
----
 
 ===Original===
 Out in the yard a rooster flapped his wings and crowed shrilly at the rising sun. The fire crackled, and the coffee boiling sent up a fragrant aroma. Sister Johnson opened a can of condensed milk by punching it with the butcher-knife. She put some cups and saucers on the table.
@@ -5437,11 +5357,9 @@ Out in the yard a rooster flapped his wings and crowed shrilly at the rising sun
 ===Chinese===
 院子里，一只公鸡扑扇着翅膀，朝着初升的太阳尖声啼叫。炉火噼啪响着，滚沸的咖啡腾起一股香味。约翰逊姊妹拿菜刀在炼乳罐头上凿开一个眼儿，把罐头打开，又在桌上摆出几副杯碟。
 
-「坦皮，你也来一点儿？」
+“坦皮，你也来一点儿？”
 
-「不了，谢谢你，约翰逊太太。」她从亡人的卧房里应声道。
-
----
+“不了，谢谢你，约翰逊太太。”她从亡人的卧房里应声道。
 
 ===Original===
 When Aunt Hager was brought back to her house, she was in a long box covered with black plush. They placed it on a folding stand by the window in the front room. There was a crepe on the door, and the shades were kept lowered, and people whispered in the house as though someone were asleep. Flowers began to be delivered by boys on bicycles, and the lodge members came to sit up again that night. The time was set for burial, and the *DailyLeader* carried this paragraph in small type on its back page:
@@ -5455,9 +5373,7 @@ They tried again to reach Annjee in Detroit by telegram, but without success. On
 
 > 西普拉街 419 号的老黑人洗衣妇黑格·威廉斯，昨夜于家中辞世。她为本城许多白人家庭所熟识敬重。遗有女儿三人、外孙一人。
 
-他们又试着拍电报到底特律找安吉，仍是没有找着。出殡那天下午，天冷，下着雨。小小的浸信会教堂里挤满了人。社团的姊妹们全副盛装赶来，带着旗帜和徽章，弟兄们也与她们一同到场。黑格的棺木四周鲜花堆拥。有她多年帮着洗衣的那些人家送来的漂亮花件，也有她患病时照看过的白人街坊送的；有坦皮那班自命体面的朋友送的，也有洼地区那所房子里哈丽雅特的姑娘同伴们送的。许多茶房、脚夫和私酒贩子送来花圈和十字架，上头缀着金字：「在耶稣里安息」「约旦河彼岸」，或者干脆就是：「回家了」。还有巴斯特的妈妈送的一束紫罗兰，坦皮自己送的一幅玫瑰花毯。这些都很好看，可是对桑迪来说，在这逼仄的小教堂里，那香气熏得人直想吐。
-
----
+他们又试着拍电报到底特律找安吉，仍是没有找着。出殡那天下午，天冷，下着雨。小小的浸信会教堂里挤满了人。社团的姊妹们全副盛装赶来，带着旗帜和徽章，弟兄们也与她们一同到场。黑格的棺木四周鲜花堆拥。有她多年帮着洗衣的那些人家送来的漂亮花件，也有她患病时照看过的白人街坊送的；有坦皮那班自命体面的朋友送的，也有洼地区那所房子里哈丽雅特的姑娘同伴们送的。许多茶房、脚夫和私酒贩子送来花圈和十字架，上头缀着金字：“在耶稣里安息”“约旦河彼岸”，或者干脆就是：“回家了”。还有巴斯特的妈妈送的一束紫罗兰，坦皮自己送的一幅玫瑰花毯。这些都很好看，可是对桑迪来说，在这逼仄的小教堂里，那香气熏得人直想吐。
 
 ===Original===
 The Baptist minister preached, but Tempy had Father Hill from her church to say a few words, too. The choir sang “Shall We Meet Beyond the River?” People wept and fainted. The services seemed interminable. Then came the long drive to the cemetery in horse-drawn hacks, with a few automobiles in line behind. In at the wide gates and through a vast expanse of tombstones the procession passed, across the graveyard, towards the far, lonesome corner where most of the Negroes rested. There Sandy saw the open grave. Then he saw the casket going down… down… down, into the earth.
@@ -5471,9 +5387,7 @@ The boy stood quietly between his Aunt Tempy and his Aunt Harriett at the edge o
 
 孩子静悄悄地站在坟沿上，夹在坦皮大姨和哈丽雅特小姨中间；蒙蒙细雨里，坦皮直勾勾地望着前方，哈丽雅特哭着，泪水把脸颊上的脂粉冲出一道道印子。
 
-「不要紧的，妈妈，」哈丽雅特对着黑长匣里的遗体抽抽噎噎地说。「你在这儿不会孤单的。哈丽明天就回来看你。哈丽天天都回来，给你带花儿来。你不会孤单的，妈妈。」
-
----
+“不要紧的，妈妈，”哈丽雅特对着黑长匣里的遗体抽抽噎噎地说。“你在这儿不会孤单的。哈丽明天就回来看你。哈丽天天都回来，给你带花儿来。你不会孤单的，妈妈。”
 
 ===Original===
 They were throwing wet dirt on the coffin as the mourners walked away through the sticky clay towards their carriages. Some old sister at the grave began to sing:
@@ -5495,8 +5409,6 @@ in a high weird monotone. Others took it up, and, as the mourners drove away, th
 
 那调子又高又怪，直直地拖着。别的老姊妹跟着接了上去，送葬的车马驶远时，空气中满是老太太们小调般的哀哭。哈丽雅特身上正带着黑格的礼物，那块小金表，别在大衣里头。
 
----
-
 ===Original===
 When they got back to the house where Aunt Hager had lived for so long, Sister Johnson said the mailman had left a letter under the door that afternoon addressed to the dead woman. Harriett was about to open it when Tempy took it from her. It was from Annjee.
 
@@ -5508,12 +5420,10 @@ When they got back to the house where Aunt Hager had lived for so long, Sister J
 ===Chinese===
 他们回到黑格外婆住了这么多年的老屋，约翰逊姊妹说，下午邮差从门底下塞进来一封信，收信的正是这位亡人。哈丽雅特正要拆，坦皮从她手里拿了过去。是安吉写来的。
 
-信是这样开头的：「亲爱的妈妈。」
+信是这样开头的：“亲爱的妈妈。”
 
 > 我们搬到托莱多来了，因为吉姆博伊觉得在这儿日子能过得好些。一直没给你写信，是这么久都在安家，总安顿不下来。我失了一阵子业，如今我们俩都找着活了，兴许过不了多久就能给你捎点钱去。妈妈，我盼着你身子硬朗，一切都好。替我亲亲桑迪，你自己多保重。怀着爱和上帝的祝福，你的女儿
 > 安吉
-
----
 
 ===Original===
 Tempy immediately turned the letter over and wrote on the back:
@@ -5529,9 +5439,7 @@ Then she turned to the boy, who stood dazed beside Sister Johnson in the silent,
 > 我们今天安葬了你的母亲。我设法在底特律联络你，却没有联络上，因为你已经不在那儿了，又疏忽了没把新地址寄给我们。你没来参加葬礼，实在太糟了。你的孩子先由我照看，等你的来信。
 > 坦皮
 
-然后她转向孩子，他正怔怔地站在约翰逊姊妹身旁，站在这寂静而熟悉的老屋里。「你跟我回家去，詹姆斯。」她说。「咱们得先把这屋子锁好。你去把所有的窗户都试一遍，我来闩门；然后从前门出去。……约翰逊太太，难为您在我们遭难的时候来帮忙。谢谢您。」
-
----
+然后她转向孩子，他正怔怔地站在约翰逊姊妹身旁，站在这寂静而熟悉的老屋里。“你跟我回家去，詹姆斯。”她说。“咱们得先把这屋子锁好。你去把所有的窗户都试一遍，我来闩门；然后从前门出去。……约翰逊太太，难为您在我们遭难的时候来帮忙。谢谢您。”
 
 ===Original===
 Sister Johnson went home, leaving Harriett in the parlor. When Sandy and Tempy returned from locking the back windows and doors, they found the girl still standing there, and for a moment the two sisters looked at one another in silence. Then Tempy said coldly: “We’re going.”
@@ -5541,13 +5449,11 @@ Harriett went out alone into the drizzling rain. Tempy tried the parlor windows 
 “Come on,” she said.
 
 ===Chinese===
-约翰逊姊妹回家去了，把哈丽雅特一个人留在客厅里。桑迪和坦皮锁好后窗后门回来，见姑娘还站在那儿，姊妹俩默默地对望了片刻。然后坦皮冷冷地说：「我们走了。」
+约翰逊姊妹回家去了，把哈丽雅特一个人留在客厅里。桑迪和坦皮锁好后窗后门回来，见姑娘还站在那儿，姊妹俩默默地对望了片刻。然后坦皮冷冷地说：“我们走了。”
 
 哈丽雅特独自一人走进蒙蒙细雨里去了。坦皮又推试了客厅的窗子，确信都关得严严实实，这才跨出门廊，锁上门，把钥匙放进手提包里。
 
-「走吧。」她说。
-
----
+“走吧。”她说。
 
 ===Original===
 Sandy looked up and down the street, but in the thick twilight of fog and rain Harriett had disappeared, so he followed his aunt into the waiting cab. As the hack clattered off, the boy gave an involuntary shiver.
@@ -5559,9 +5465,9 @@ Sandy looked up and down the street, but in the thick twilight of fog and rain H
 ===Chinese===
 桑迪朝街两头望了望，可在雨雾沉沉的浓暮里，哈丽雅特已经不见了，于是他跟着大姨上了那辆等着的马车。马车嘚嘚地驶去时，孩子不由得打了个寒噤。
 
-「想不想拉着我的手？」坦皮问，语气放软了些。
+“想不想拉着我的手？”坦皮问，语气放软了些。
 
-「不想。」桑迪说。于是两人默默坐着，一路无言。
+“不想。”桑迪说。于是两人默默坐着，一路无言。
 
 ## XXIII Tempy’s House / 二十三 坦皮的家
 
@@ -5577,7 +5483,7 @@ The thing that impressed him most about the second floor was the bathroom. He ha
 When he came downstairs for breakfast, he found the table set for two. Mr. Siles, being in the railway postal service, was out on a trip. The grapefruit was waiting as Sandy slid shyly into his place opposite the ash-brown woman who had become his guardian since his grandma’s death. She bowed her head to say a short grace; then they ate.
 
 ===Chinese===
-「詹姆斯，在这个家里，你必须按时起床。早饭已经备好二十分钟了。我不能每天早晨都上楼来叫你。你如今年纪不小，该自己醒了，也必须学会自己醒——上学的路那么远，可由不得你赖床。」
+“詹姆斯，在这个家里，你必须按时起床。早饭已经备好二十分钟了。我不能每天早晨都上楼来叫你。你如今年纪不小，该自己醒了，也必须学会自己醒——上学的路那么远，可由不得你赖床。”
 
 桑迪一骨碌爬了起来。坦皮退出房去，好让他自自在在地穿衣裳，不多会儿他就下楼吃早饭来了。
 
@@ -5585,9 +5491,7 @@ When he came downstairs for breakfast, he found the table set for two. Mr. Siles
 
 二楼最叫他叹服的是那间浴室。他从没住过屋里装有自来水的地方。而这间屋子里，样样东西也都干净得一尘不染，桑迪都不敢挪动，生怕碰乱了什么，或是把水溅到墙上。
 
-他下楼来吃早饭，见桌上摆的是两副餐具。斯梅德利先生在铁路邮车上当差，出车在外。桑迪腼腆地溜进自己的座位，对面坐着那位自打外婆去世后成了他监护人的灰褐皮肤女人，西柚已经摆在那里等着了。她低下头做了简短的谢饭祷告；然后两人用饭。
-
----
+他下楼来吃早饭，见桌上摆的是两副餐具。赛尔斯先生在铁路邮车上当差，出车在外。桑迪腼腆地溜进自己的座位，对面坐着那位自打外婆去世后成了他监护人的灰褐皮肤女人，西柚已经摆在那里等着了。她低下头做了简短的谢饭祷告；然后两人用饭。
 
 ===Original===
 “Have you been accustomed to drinking milk in the mornings?” Tempy asked as they were finishing the meal. “If you have, the milkman can leave another bottle. Young people should have plenty of milk.”
@@ -5599,15 +5503,13 @@ When he came downstairs for breakfast, he found the table set for two. Mr. Siles
 “It don’t stay fastened.”
 
 ===Chinese===
-「你早晨习惯喝牛奶吗？」快吃完的时候坦皮问。「要是习惯，叫送奶的以后多留一瓶。年轻人应该多喝牛奶。」
+“你早晨习惯喝牛奶吗？”快吃完的时候坦皮问。“要是习惯，叫送奶的以后多留一瓶。年轻人应该多喝牛奶。”
 
-「是咧，太太，俺想喝，可俺们在家只喝咖啡。」
+“是咧，太太，俺想喝，可俺们在家只喝咖啡。”
 
-「在这个家里，用不着『是咧，太太』的。我们这儿不兴奴才腔。你要是爱喝牛奶，我就给你弄。……我说，你的衣裳怎么样了？我看见你袜子上破了个洞，一条裤脚也吊着。」
+“在这个家里，用不着‘是咧，太太’的。我们这儿不兴奴才腔。你要是爱喝牛奶，我就给你弄。……我说，你的衣裳怎么样了？我看见你袜子上破了个洞，一条裤脚也吊着。”
 
-「它就是扣不住哩。」
-
----
+“它就是扣不住哩。”
 
 ===Original===
 “It *doesn’t*, James! I’ll buy you some more pants tomorrow. What else do you need?”
@@ -5617,13 +5519,11 @@ Sandy told her, and in a few days she took him to Wertheimer’s, the city’s l
 “I want white people to know that Negroes have a little taste; that’s why I always trade at good shops. … And if you’re going to live with me, you’ll have to learn to do things right, too.”
 
 ===Chinese===
-「不是『扣不住哩』——是『扣不住』，詹姆斯！明天我再给你买几条裤子。你还需要些什么？」
+“不是‘扣不住哩’——是‘扣不住’，詹姆斯！明天我再给你买几条裤子。你还需要些什么？”
 
 桑迪说了。过了几天，她带他上沃特海默商店（Wertheimer's）——全城最大的铺子——从头到脚给他置办了一整套。一边买东西，她一边告诉他：全城只有她一个有色女人能在那儿赊账。
 
-「我要让白人知道，黑人也有几分品位；所以我总是在体面的铺子里买东西。……你要是打算跟我一起过，也得学着把事情做得规规矩矩。」
-
----
+“我要让白人知道，黑人也有几分品位；所以我总是在体面的铺子里买东西。……你要是打算跟我一起过，也得学着把事情做得规规矩矩。”
 
 ===Original===
 The tearful letter that came from Annjee when she heard of her mother’s death said that Toledo was a very difficult place to get work in, and that she had no money to send railroad fare for Sandy, but that she would try to send for him as soon as she could. Jimboy was working on a lake steamer and was seldom home, and she couldn’t have Sandy with her anyway until they got a nicer place to stay; so would Tempy please keep him a little while?
@@ -5637,13 +5537,11 @@ Tempy, when she married, had owned houses too, one of which had been willed her 
 ===Chinese===
 安吉接到母亲去世的消息，来了一封泪痕斑斑的信，说托莱多（Toledo）这地方活计难找，她也没有钱给桑迪寄火车路费，不过她会尽早想法子来接他。吉姆博伊在一条湖上轮船上做工，难得回家；再说，不等他们搬进像样些的住处，桑迪反正也没法跟着她过；所以可否请坦皮先照管他一阵子？
 
-坦皮立刻回了信，说安吉要是有几分见识，就该让桑迪留在斯坦顿，在这儿他能受到良好的教育，而不是跟着他那个没出息的爹满国跑。她和斯梅德利先生没有孩子，桑迪看着是个安静、正派的孩子，功课也灵光。有色人种应当扶植人才，好叫白人种族明白，黑人并不全是些弹吉他的和当女佣的。只要教养得法，桑迪是能给门庭添光的。当然，坦皮知道他起步的环境就不对头——跟吉姆博伊、哈丽雅特住在一块儿，上的又是浸信会教堂——不过毫无疑问，他是可以调教出来的。他还年轻。「而且我想，你让孩子留在我们身边，对孩子才算公平，因为，安吉，要论把他照应有的样子抚养成人，你肯定不是那个合适的人。」信的落款是「你的姐姐，坦皮」，用钢笔蘸墨水端端正正写就。
+坦皮立刻回了信，说安吉要是有几分见识，就该让桑迪留在斯坦顿，在这儿他能受到良好的教育，而不是跟着他那个没出息的爹满国跑。她和赛尔斯先生没有孩子，桑迪看着是个安静、正派的孩子，功课也灵光。有色人种应当扶植人才，好叫白人种族明白，黑人并不全是些弹吉他的和当女佣的。只要教养得法，桑迪是能给门庭添光的。当然，坦皮知道他起步的环境就不对头——跟吉姆博伊、哈丽雅特住在一块儿，上的又是浸信会教堂——不过毫无疑问，他是可以调教出来的。他还年轻。“而且我想，你让孩子留在我们身边，对孩子才算公平，因为，安吉，要论把他照应有的样子抚养成人，你肯定不是那个合适的人。”信的落款是“你的姐姐，坦皮”，用钢笔蘸墨水端端正正写就。
 
-于是桑迪就住到了阿金斯·斯梅德利（Arkins Siles）先生和太太家里——在城里的黑人社交界，他的姨父姨母正是以这个名姓见称的。斯梅德利先生是铁路上的邮务员——在有色人看来，这是份高职位，因为你这是在给「山姆大叔」当差。他四十八岁，肤色浅白得像浆糊，从父亲手里继承了三幢房子。
+于是桑迪就住到了阿金斯·赛尔斯（Arkins Siles）先生和太太家里——在城里的黑人社交界，他的姨父姨母正是以这个名姓见称的。赛尔斯先生是铁路上的邮务员——在有色人看来，这是份高职位，因为你这是在给“山姆大叔”当差。他四十八岁，肤色浅白得像浆糊，从父亲手里继承了三幢房子。
 
 坦皮出嫁时名下也有房子，其中一幢是巴尔-格兰特太太（Mrs. Barr-Grant）遗嘱赠她的——她给这位太太当了多年贴身女仆。这份差事是她还在念中学时就谋到的；巴尔-格兰特太太热心妇女参政和禁酒运动，常年四处奔波，把坦皮也带去了东部。回到斯坦顿后，她让这有色女仆总管家宅，家里另雇着一名厨娘和一个客厅侍女。主妇就这样腾出了身子，专心写小册子、预备讲演，论世上种种亟待匡正的弊端。
-
----
 
 ===Original===
 Tempy pleased Mrs. Barr-Grant by being prompt and exact in obeying orders and by appearing to worship her Puritan intelligence. In truth Tempy did worship her mistress, for the colored girl found that by following Mrs. Barr-Grant’s early directions she had become an expert housekeeper; by imitating her manner of speech she had acquired a precise flow of language; and by reading her books she had become interested in things that most Negro girls never thought about. Several times the mistress had remarked to her maid: “You’re so smart and such a good, clean, quick little worker, Tempy, that it’s too bad you aren’t white.” And Tempy had taken this to heart, not as an insult, but as a compliment.
@@ -5653,13 +5551,11 @@ When the white lady died, she left one of her small houses to her maid as a toke
 Tempy no longer worked out, but stayed home, keeping house, except that she went each month to collect her rents and those of her husband. She had a woman to do the laundry and help with the cleaning, but Tempy herself did the cooking, and all her meals were models of economical preparation. Just enough food was prepared each time for three people. Sandy never had a third helping of dessert in her house. No big pots of black-eyed peas and pigtails scented her front hall, either. She got her recipes from *The Ladies’ Home Journal*—and she never bought a watermelon.
 
 ===Chinese===
-坦皮奉命行事又麻利又周全，又装出一副敬慕她那清教徒式智慧的模样，很讨巴尔-格兰特太太欢心。其实坦皮也真敬慕她的主子，因为这有色姑娘发现：照着巴尔-格兰特太太早年的调教行事，她成了理家的一把好手；模仿她说话的派头，她练出了一口字斟句酌的流利言辞；读她的书，她对大多数黑人姑娘从来想都不想的事情也关心起来。有好几回，主子对女仆说过：「坦皮，你这么伶俐，又是个这么干净麻利的好帮工，可惜你不是白人。」坦皮把这话记在了心上，不当作侮辱，倒当作恭维。
+坦皮奉命行事又麻利又周全，又装出一副敬慕她那清教徒式智慧的模样，很讨巴尔-格兰特太太欢心。其实坦皮也真敬慕她的主子，因为这有色姑娘发现：照着巴尔-格兰特太太早年的调教行事，她成了理家的一把好手；模仿她说话的派头，她练出了一口字斟句酌的流利言辞；读她的书，她对大多数黑人姑娘从来想都不想的事情也关心起来。有好几回，主子对女仆说过：“坦皮，你这么伶俐，又是个这么干净麻利的好帮工，可惜你不是白人。”坦皮把这话记在了心上，不当作侮辱，倒当作恭维。
 
-白人太太去世时，把一幢小房子遗赠给女仆，作为对她忠心效力的一点谢意。凭着省吃俭用，又一直住在主子家、不花一文生活费，坦皮又攒钱买下了另一幢房子。斯梅德利先生向她求婚时，人人都说这门亲事结得好：两人都有产业，都到了知道自己要什么的年纪，又都极其体面。……如今两口子一道兴旺。
+白人太太去世时，把一幢小房子遗赠给女仆，作为对她忠心效力的一点谢意。凭着省吃俭用，又一直住在主子家、不花一文生活费，坦皮又攒钱买下了另一幢房子。赛尔斯先生向她求婚时，人人都说这门亲事结得好：两人都有产业，都到了知道自己要什么的年纪，又都极其体面。……如今两口子一道兴旺。
 
 坦皮不再出门帮工了，只在家操持家务，只是每月出去一趟，收自己的房租和丈夫的房租。她雇了个女人洗衣裳、帮着打扫，饭却由坦皮亲手来做，每一顿都是精打细算的典范。每回做饭，分量掐得恰恰够三个人吃。在她家，桑迪从来没吃过第三份甜点。她家前厅也从没有过大锅黑眼豆炖猪尾巴的香气。她的菜谱全出自《妇女家庭杂志》（The Ladies' Home Journal）——她也从来不买西瓜。
-
----
 
 ===Original===
 White people were forever picturing colored folks with huge slices of watermelon in their hands. Well, she was one colored woman who did not like them! Her favorite fruits were tangerines and grapefruit, for Mrs. Barr-Grant had always eaten those, and Tempy had admired Mrs. Barr-Grant more than anybody else—more, of course, than she had admired Aunt Hager, who spent her days at the washtub, and had loved watermelon.
@@ -5671,11 +5567,9 @@ In Tempy this feeling was an emotional reaction, born of white admiration, but i
 ===Chinese===
 白人总爱把有色人画成手里捧着一大牙西瓜的模样。哼，她就是那种不稀罕西瓜的有色女人！她偏爱的水果是橘子和西柚，因为巴尔-格兰特太太一向吃这两样，而坦皮平生最钦佩的人就是巴尔-格兰特太太——自然，比她钦佩黑格外婆多得多，那可是成天守着洗衣盆、还爱吃西瓜的人。
 
-有色人种的确需要往上走，坦皮想，走到白人那个水准上——穿得像白人，说话像白人，想事情也像白人——那样，他们就再不会被叫作「黑鬼」了。
+有色人种的确需要往上走，坦皮想，走到白人那个水准上——穿得像白人，说话像白人，想事情也像白人——那样，他们就再不会被叫作“黑鬼”了。
 
-在坦皮，这心思是出于崇拜白人的一种情感反应；可在与她所见相同的斯梅德利先生身上，同样的态度却出自务实的盘算。白人手里有钱；黑人要是也想要钱，那就越早学会处处像白人越好。别再懒散了，别再一天到晚唱歌了，别再赶奋兴布道会了，学着去挣美元——因为钱什么都买得来，连白人的尊敬也买得来。
-
----
+在坦皮，这心思是出于崇拜白人的一种情感反应；可在与她所见相同的赛尔斯先生身上，同样的态度却出自务实的盘算。白人手里有钱；黑人要是也想要钱，那就越早学会处处像白人越好。别再懒散了，别再一天到晚唱歌了，别再赶奋兴布道会了，学着去挣美元——因为钱什么都买得来，连白人的尊敬也买得来。
 
 ===Original===
 Blues and spirituals Tempy and her husband hated because they were too Negro. In their house Sandy dared not sing a word of “Swing Low, Sweet Chariot,” for what had darky slave songs to do with respectable people? And ragtime belonged in the Bottoms with the sinners. (It was ironically strange that the Bottoms should be the only section of Stanton where Negroes and whites mingled freely on equal terms.) That part of town, according to Tempy, was lost to God, and the fact that she had a sister living there burned like a hidden cancer in her breast. She never mentioned Harriett to anyone.
@@ -5685,13 +5579,11 @@ Tempy’s friends were all people of standing in the darker world—doctors, sch
 “But back in Washington, where I was born,” said Mrs. Doctor Mitchell once, “we really have blood! All the best people at the capital come from noted ancestry—Senator Bruce, John M. Langston, Governor Pinchback, Frederick Douglass. Why, one of our colored families on their white side can even trace its lineage back to George Washington! … O, yes, we have a background! But, of course, we are too refined to boast about it.”
 
 ===Chinese===
-布鲁斯和灵歌，坦皮和她丈夫都恨，因为它们太「黑人」了。在他们家里，桑迪连一句《摇下来吧，甜蜜的灵车》（Swing Low, Sweet Chariot）也不敢唱——黑鬼唱的奴隶歌，跟体面人有什么相干？拉格泰姆呢，只配归到洼地区（the Bottoms）那帮罪人堆里去。（说来荒诞得出奇，洼地区偏偏是斯坦顿全城唯一一处黑人与白人以平等身份自由往来的地界。）照坦皮的说法，城里那一带是上帝抛弃的地方，而自己有个妹妹住在那儿这件事，像一颗埋在她胸中的暗癌，日夜灼烧。她对谁都不提哈丽雅特。
+布鲁斯和灵歌，坦皮和她丈夫都恨，因为它们太“黑人”了。在他们家里，桑迪连一句《摇下来吧，甜蜜的灵车》（Swing Low, Sweet Chariot）也不敢唱——黑鬼唱的奴隶歌，跟体面人有什么相干？拉格泰姆呢，只配归到洼地区（the Bottoms）那帮罪人堆里去。（说来荒诞得出奇，洼地区偏偏是斯坦顿全城唯一一处黑人与白人以平等身份自由往来的地界。）照坦皮的说法，城里那一带是上帝抛弃的地方，而自己有个妹妹住在那儿这件事，像一颗埋在她胸中的暗癌，日夜灼烧。她对谁都不提哈丽雅特。
 
 坦皮的朋友，全是黑人世界里那些有头有脸的人物——医生、学校教师、一位牙医、一位律师、一位美发师。她周旋于这些朋友之间，那份气派，不亚于巴尔-格兰特太太当年周旋于白人种族里同样一圈人物之间。他们中间，多的是母亲当洗衣妇、父亲打日工出身的人；可是谁也从不提这一茬。黑格外婆在世时，坦皮自从得了巴尔-格兰特太太家的差事，就很少让人瞧见她跟老太太在一处。婚后她更以娘家亲人为耻——一个小妹妹野跑在外，另一个妹妹为爱情嫁了人——坦皮怎么也容不下吉姆博伊，也始终闹不明白安吉怎么会跟一个南方来的浪荡子好上。不过，拿自家的家世当谈资，在上流圈子里并不时兴，因为斯坦顿的黑人上流社会里，太多人都是从寒微的家门、低贱的黑人底层里发迹出来的。
 
-「不过在我出生的华盛顿，」米切尔医生夫人有一回说，「我们才真有血统！首都的体面人物个个出自名门——布鲁斯参议员（Senator Bruce）、约翰·M·兰斯顿（John M. Langston）、平奇巴克州长（Governor Pinchback），还有弗雷德里克·道格拉斯。嗐，我们有一户有色人家，顺着白人那一支，家世竟能一直追溯到乔治·华盛顿！……哦，是的，我们有背景！当然喽，我们太文雅了，是不屑于夸耀这个的。」
-
----
+“不过在我出生的华盛顿，”米切尔医生夫人有一回说，“我们才真有血统！首都的体面人物个个出自名门——布鲁斯参议员（Senator Bruce）、约翰·M·兰斯顿（John M. Langston）、平奇巴克州长（Governor Pinchback），还有弗雷德里克·道格拉斯。嗐，我们有一户有色人家，顺着白人那一支，家世竟能一直追溯到乔治·华盛顿！……哦，是的，我们有背景！当然喽，我们太文雅了，是不屑于夸耀这个的。”
 
 ===Original===
 Tempy thought of her mother then and wished that black Aunt Hager had not always worn her apron in the streets, uptown and everywhere! Of course, it was clean and white and seemed to suit the old lady, but aprons weren’t worn by the best people. When Tempy was in the hospital for an operation shortly after her marriage, they wouldn’t let Hager enter by the front door—and Tempy never knew whether it was on account of her color or the apron! The Presbyterian Hospital was prejudiced against Negroes and didn’t like them to use the elevator, but certainly her mother should not have come there in an apron!
@@ -5707,9 +5599,9 @@ Well, Aunt Hager had meant well, Tempy thought, even if she didn’t dress right
 
 也罢，黑格外婆心眼儿是好的，坦皮想，哪怕她穿得不合规矩。如今轮到这个孩子，桑迪——詹姆斯才是他正经的名字！两人一起吃头一顿早饭那回，她问过他，有没有自己的一把梳子和一把发刷。
 
-「不，太太，俺没有。」桑迪说。
+“不，太太，俺没有。”桑迪说。
 
-「不是『俺没有』，是『我没有』。」她纠正他。「我实在不愿意让我的白人街坊听见你说『俺』。……你如今来跟我一起过日子了，说话必须像个绅士。」
+“不是‘俺没有’，是‘我没有’。”她纠正他。“我实在不愿意让我的白人街坊听见你说‘俺’。……你如今来跟我一起过日子了，说话必须像个绅士。”
 
 ## XXIV A Shelf of Books / 二十四 一书架的书
 
@@ -5724,7 +5616,7 @@ Sandy had heard of that magazine, but he had never seen a copy; so he went throu
 
 这份杂志桑迪听说过，可从来没见过一本，于是他把那一摞全翻了个遍，看那些知名黑人的照片，读全国各地黑人活动的消息，读南方种族压迫下的桩桩冤屈。每一期里，他还找得到几篇激动人心、文笔漂亮的社论，写黑人种族被压抑的渴望，写黑人灵魂深处藏着的美。写这些社论的，是一个名叫杜波依斯（Du Bois）的人。
 
-「威廉·爱德华·伯格哈特·杜波依斯博士（Dr. William Edward Burghardt Du Bois），」坦皮说，「他可是个伟人。」
+“威廉·爱德华·伯格哈特·杜波依斯博士（Dr. William Edward Burghardt Du Bois），”坦皮说，“他可是个伟人。”
 
 ===Original===
 “Great like Booker T. Washington?” asked Sandy.
@@ -5733,11 +5625,11 @@ Sandy had heard of that magazine, but he had never seen a copy; so he went throu
 
 “Well, Aunt Hager said﻿—” then Sandy stopped. His grandmother had thought that Booker T. was the greatest of men, but maybe she had been wrong. Anyway, this Du Bois could write! Gee, it made you burn all over to read what he said about a lynching. But Sandy did not mention Booker Washington again to Tempy, although, months later, at the library he read his book called *Up from Slavery*, and he was sure that Aunt Hager hadn’t been wrong. “I guess they are both great men,” he thought.
 ===Chinese===
-「跟布克·T·华盛顿一样伟大吗？」桑迪问。
+“跟布克·T·华盛顿一样伟大吗？”桑迪问。
 
-「教黑人当仆役，华盛顿干的就这点事儿！」坦皮嗤了一声，那口气酸得桑迪当下没了言语。「杜波依斯要的是咱们的权利。他要咱们做堂堂正正的男人和女人。他信奉社会平等。可华盛顿——哼！」华盛顿办过一所工业学校，光凭这一条，他在坦皮眼里就算毁了，因为有色的干活人手已经够多了。可杜波依斯是位哲学博士，还在欧洲留过学！……黑人要办的正是这个：学精明，念书，上欧洲去！「别跟我提华盛顿，」坦皮火气直冒。「要学就学杜波依斯，别学那种白人跟前的老黑。」
+“教黑人当仆役，华盛顿干的就这点事儿！”坦皮嗤了一声，那口气酸得桑迪当下没了言语。“杜波依斯要的是咱们的权利。他要咱们做堂堂正正的男人和女人。他信奉社会平等。可华盛顿——哼！”华盛顿办过一所工业学校，光凭这一条，他在坦皮眼里就算毁了，因为有色的干活人手已经够多了。可杜波依斯是位哲学博士，还在欧洲留过学！……黑人要办的正是这个：学精明，念书，上欧洲去！“别跟我提华盛顿，”坦皮火气直冒。“要学就学杜波依斯，别学那种白人跟前的老黑。”
 
-「可是，黑格外婆说过——」桑迪话到嘴边又咽了回去。外婆生前认为布克·T是天底下顶了不起的人物，可兴许她错了呢。再说了，这位杜波依斯文章写得真好！嚯，读他写私刑的那几句话，能叫你浑身上下烧起来。不过桑迪再没在坦皮跟前提起布克·华盛顿，虽然几个月之后，他在图书馆里读了华盛顿写的那本《超越奴役》（Up from Slavery），而且他确信外婆并没有错。「我琢磨，他们俩都是伟人。」他想。
+“可是，黑格外婆说过——”桑迪话到嘴边又咽了回去。外婆生前认为布克·T是天底下顶了不起的人物，可兴许她错了呢。再说了，这位杜波依斯文章写得真好！嚯，读他写私刑的那几句话，能叫你浑身上下烧起来。不过桑迪再没在坦皮跟前提起布克·华盛顿，虽然几个月之后，他在图书馆里读了华盛顿写的那本《超越奴役》（Up from Slavery），而且他确信外婆并没有错。“我琢磨，他们俩都是伟人。”他想。
 
 ===Original===
 Sandy’s range of reading increased, too, when his aunt found a job for him that winter in Mr. Prentiss’s gift-card and printing-shop, where he kept the place clean and acted as delivery boy. This shop kept a shelf of current novels and some volumes of the new poetry﻿—Sandburg, Lindsay, Masters﻿—which the Young Women’s Club of Stanton was then studying, to the shocked horror of the older white ladies of the town. Sandy knew of this because Mr. Prentiss’s daughter, a student at Goucher College, used to keep shop and she pointed out volumes for the boy to read and told him who their authors were and what the books meant. She said that none of the colored boys they had employed before had ever been interested in reading; so she often lent him, by way of encouragement, shopworn copies to be taken home at night and returned the next day. Thus Sandy spent much of his first year with Tempy deep in novels too mature for a fourteen-year-old boy. But Tempy was very proud of her studious young nephew. She began to decide that she had made no mistake in keeping him with her, and when he entered the high school, she bought him his first long-trouser suit as a spur towards further application.
@@ -5763,11 +5655,11 @@ From the first moment in school that he saw Pansetta, he knew that he liked her,
 ===Chinese===
 在学校里，桑迪打第一眼看见潘塞塔，就知道自己喜欢她。两人一起上的课，他堂堂都能坐在那儿瞅她几个钟头——因为她是个洋娃娃似的小姑娘，一双黑黑的大眼睛，皮肤细滑、棕里透粉，头顶上的头发打着卷儿。她寡居的母亲在高彻学院食堂掌厨；她还是个孤零零的小姑娘，因为潘塞塔没有兄弟姐妹。感恩节过后，桑迪开始每天陪她走一段路回家。他没法一路送到底，因为还得上普伦蒂斯先生的铺子里做工。圣诞节他给她买了一盒糖——还是邮寄给她的。到了复活节，她送了他一枚巧克力蛋。
 
-四月里的一个下午，巴斯特撞见桑迪站在中学门口等潘塞塔出来，便打趣道：「嗯哼！你如今交上姑娘了，是不是？」
+四月里的一个下午，巴斯特撞见桑迪站在中学门口等潘塞塔出来，便打趣道：“嗯哼！你如今交上姑娘了，是不是？”
 
-「去去去，一边儿去！」桑迪说。巴斯特提起姑娘来总免不了下道，桑迪就怕他又拿潘塞塔编排那些；不过今天这位朋友倒把话头岔开了。
+“去去去，一边儿去！”桑迪说。巴斯特提起姑娘来总免不了下道，桑迪就怕他又拿潘塞塔编排那些；不过今天这位朋友倒把话头岔开了。
 
-「哎，今晚到台球厅来吧，我教你打台球。」
+“哎，今晚到台球厅来吧，我教你打台球。”
 
 ===Original===
 “Don’t think I’d better, Bus. Aunt Tempy might get sore,” Sandy replied, shaking his head. “Besides, I have to study.”
@@ -5782,17 +5674,17 @@ Sandy thought for a moment.
 
 “Little apron-string boy!” teased Buster.
 ===Chinese===
-「我看还是别去的好，巴斯特。坦皮大姨要恼的，」桑迪摇着头答道。「再说，我还得念书呢。」
+“我看还是别去的好，巴斯特。坦皮大姨要恼的，”桑迪摇着头答道。“再说，我还得念书呢。”
 
-「你是想把自个儿读死咋的？」巴斯特气冲冲地质问。「伙计，人总得出来玩玩啊！就跟她说是去看电影，咱俩转头下卡奇那儿去。」
+“你是想把自个儿读死咋的？”巴斯特气冲冲地质问。“伙计，人总得出来玩玩啊！就跟她说是去看电影，咱俩转头下卡奇那儿去。”
 
 桑迪寻思了一会儿。
 
-「晚上男孩子们可都上那儿去。」
+“晚上男孩子们可都上那儿去。”
 
-「那……兴许去。」
+“那……兴许去。”
 
-「围裙带小乖娃！」巴斯特取笑他。
+“围裙带小乖娃！”巴斯特取笑他。
 
 ===Original===
 “If I hit you a couple of times, you’ll find out I’m not!” Sandy doubled up his fists in pretended anger. “I’ll black your blues eyes for you!”
@@ -5801,9 +5693,9 @@ Sandy thought for a moment.
 
 And that evening Sandy didn’t finish reading, as he had planned, *Moby Dick*, which Mr. Prentiss’s daughter had lent him. Instead he practised handling a cue-stick under the tutelage of Buster.
 ===Chinese===
-「要是给你两下，你就知道我是不是了！」桑迪装出动了气的样子，攥起双拳。「看我不把你那双蓝眼睛打出乌青来！」
+“要是给你两下，你就知道我是不是了！”桑迪装出动了气的样子，攥起双拳。“看我不把你那双蓝眼睛打出乌青来！”
 
-「呀——啊啊！」他的朋友顺着大街边跑边喊。「今晚卡奇那儿见——围裙带小乖娃！」
+“呀——啊啊！”他的朋友顺着大街边跑边喊。“今晚卡奇那儿见——围裙带小乖娃！”
 
 那天晚上，桑迪没能照原定的计划读完普伦蒂斯先生的女儿借给他的那本《白鲸》（Moby Dick）——他是在巴斯特的调教之下，练起球杆来了。
 
@@ -5841,11 +5733,11 @@ Adventurers and vagabonds who passed through Stanton on the main line would ofte
 ===Chinese===
 斯坦顿城里没有社区会馆，也没有供年轻人消遣的游乐场所，只有一座基督教青年会——可你要不是白人男孩，那扇门就对你关着。于是，对城里的黑人小伙子来说，卡奇·温莎的台球厅便是傍晚聚头的地界。在那儿，可以打打台球，到后屋掷掷骰子，夏天还可以坐到门外的两条长凳上，一边闲扯，一边瞧打眼前经过的姑娘们。天气好的时候，那两条长凳总是坐得满满当当。
 
-台球厅隔壁是卡奇·温莎的小吃店。当然了，最体面的有色人是不光顾卡奇这儿的，虽说他的买卖并不开在洼地区。铺面坐落在珀尔街上，离这条大街一头扎过铁道、扎进那叮当琴响、姑娘们拿爱情换现钱的低洼地界，还隔着三四个街区。可是卡奇招待的主顾，用斯梅德利先生的话说，尽是些「下等成分」，体面人便都躲得远远的。
+台球厅隔壁是卡奇·温莎的小吃店。当然了，最体面的有色人是不光顾卡奇这儿的，虽说他的买卖并不开在洼地区。铺面坐落在珀尔街上，离这条大街一头扎过铁道、扎进那叮当琴响、姑娘们拿爱情换现钱的低洼地界，还隔着三四个街区。可是卡奇招待的主顾，用赛尔斯先生的话说，尽是些“下等成分”，体面人便都躲得远远的。
 
-一连好几个月埋在书本里，又任凭坦皮为他的「长进」订下一套套一板一眼的计划，如今桑迪觉得，台球厅真是个又自在又痛快的消磨时光的去处。这比看电影强——银幕上的人物不过是些影子。更比那座由驼背牧师主持的圣公会教堂强得多——因为在卡奇这儿，人人都活得鲜活：打门前经过的姑娘们甩着胳膊、朝男人们嘻嘻直笑，身子暖烘烘、兴冲冲的；后屋里掷骰子、球台边打台球的小伙子们，则个个大嗓门、没心没肺。日子稳稳当当地骑在他们结实的肩膀上。
+一连好几个月埋在书本里，又任凭坦皮为他的“长进”订下一套套一板一眼的计划，如今桑迪觉得，台球厅真是个又自在又痛快的消磨时光的去处。这比看电影强——银幕上的人物不过是些影子。更比那座由驼背牧师主持的圣公会教堂强得多——因为在卡奇这儿，人人都活得鲜活：打门前经过的姑娘们甩着胳膊、朝男人们嘻嘻直笑，身子暖烘烘、兴冲冲的；后屋里掷骰子、球台边打台球的小伙子们，则个个大嗓门、没心没肺。日子稳稳当当地骑在他们结实的肩膀上。
 
-顺着干线铁路路过斯坦顿的冒险家和流浪汉，常到卡奇这儿来打上一局，或是随便垫垫肚子；多少个夏夜里，那些离家千里、无法无天的黑人小伙子，用路上的见闻逗得本地人入迷——讲搭「侧门普尔曼」（side-door Pullmans，流浪汉对货运棚车的戏称）的旅行，讲远处那些钱财好挣、女人大方的城市。他们有一支歌这么唱：
+顺着干线铁路路过斯坦顿的冒险家和流浪汉，常到卡奇这儿来打上一局，或是随便垫垫肚子；多少个夏夜里，那些离家千里、无法无天的黑人小伙子，用路上的见闻逗得本地人入迷——讲搭“侧门普尔曼”（side-door Pullmans，流浪汉对货运棚车的戏称）的旅行，讲远处那些钱财好挣、女人大方的城市。他们有一支歌这么唱：
 
 > 噢，得克萨斯的姑娘们，
 
@@ -5863,12 +5755,6 @@ Adventurers and vagabonds who passed through Stanton on the main line would ofte
 
  连果冻卷（jelly roll）也不给你一口。
 
----
-
----
-
----
-
 ===Original===
 Then, often, arguments would begin﻿—boastings, proving and fending; or telling of exploits with guns, knives, and razors, with cops and detectives, with evil women and wicked men; out-bragging and out-lying one another, all talking at once. Sometimes they would create a racket that could be heard for blocks. To the uninitiated it would seem that a fight was imminent. But underneath, all was good-natured and friendly﻿—and through and above everything went laughter. No matter how belligerent or lewd their talk was, or how sordid the tales they told﻿—of dangerous pleasures and strange perversities﻿—these black men laughed. That must be the reason, thought Sandy, why poverty-stricken old Negroes like Uncle Dan Givens lived so long﻿—because to them, no matter how hard life might be, it was not without laughter.
 Uncle Dan was the world’s champion liar, Cudge Windsor said, and the jolly old man’s unending flow of fabulous reminiscences were entertaining enough to earn him a frequent meal in Cudge’s lunchroom or a drink of licker from the patrons of the pool hall, who liked to start the old fellow talking.
@@ -5881,41 +5767,23 @@ One August evening when Tempy was away attending a convention of the Midwest Col
 
 八月里的一个晚上，坦皮出门到中西部有色妇女俱乐部（Midwest Colored Women's Clubs）的年会开会去了，桑迪和巴斯特、丹大叔、吉米·莱恩、贾普·洛根，跟一大帮小伙子坐在台球厅门口，看姑娘们打眼前走过，一直坐到深夜。一个格外俊俏的浅皮儿姑娘走了过去，穿一身印花薄纱的清凉裙子，身后拖着一缕香粉和香水的甜味儿。
 
----
-
----
-
----
-
 ===Original===
 “Dog-gone my soul!” yelled Jimmy Lane. “Just gimme a bone and lemme be your dog﻿—I mean your salty dog!” But the girl, pretending not to hear, strolled leisurely on, followed by a train of compliments from the pool-hall benches.
 “Sweet mama Venus!” cried a tall raw-bony boy, gazing after her longingly.
 “If angels come like that, lemme go to heaven﻿—and if they don’t, lemme be lost to glory!” Jap exclaimed.
 
 ===Chinese===
-「老天爷作证哪！」吉米·莱恩嚷道。「赏俺一根骨头，让俺做你的狗儿吧——俺是说，做你的咸狗儿（salty dog）！」可那姑娘装作没听见，慢悠悠地信步走远，身后跟着台球厅长凳上甩过来的一长串甜话。
+“老天爷作证哪！”吉米·莱恩嚷道。“赏俺一根骨头，让俺做你的狗儿吧——俺是说，做你的咸狗儿（salty dog）！”可那姑娘装作没听见，慢悠悠地信步走远，身后跟着台球厅长凳上甩过来的一长串甜话。
 
-「甜心维纳斯小妈妈！」一个瘦骨嶙峋的高个子小伙子喊道，眼巴巴地望着她的背影。
+“甜心维纳斯小妈妈！”一个瘦骨嶙峋的高个子小伙子喊道，眼巴巴地望着她的背影。
 
-「天使要是都长这模样，让俺上天堂吧——要不是这么长的，俺宁可把那份天福丢了！」贾普喊道。
-
----
-
----
-
----
+“天使要是都长这模样，让俺上天堂吧——要不是这么长的，俺宁可把那份天福丢了！”贾普喊道。
 
 ===Original===
 “Shut up, Jap! What you know ’bout women?” asked Uncle Dan, leaning forward on his cane to interrupt the comments. “Here you-all is, ain’t knee-high to ducks yit, an’ talkin’ ’bout womens! Shut up, all o’ you! Nary one o’ you’s past sebenteen, but when I were yo’ age﻿—Hee! Hee! You-all want to know what dey called me when I were yo’ age?” The old man warmed to his tale. “Dey called me de ‘stud nigger’! Yes, dey did! On ’count o’ de kind o’ slavery-time work I was doin’﻿—I were breedin’ babies fo’ to sell!”
 
 ===Chinese===
-「闭嘴，贾普！女人是啥，你懂吗？」丹大叔拄着手杖探起身子，打断了这片七嘴八舌。「你们这帮小子，个头才齐得着鸭子呢，就敢谈论起女人来了！都给我闭上嘴！你们哪一个过了十七岁？可俺像你们这么大的时候——嘿嘿！嘿嘿！你们想知道俺像你们这么大的时候，人家管俺叫啥不？人家管俺叫『种马老黑』（stud nigger）！可不，真是这么叫的！就凭俺奴隶那时候干的差事——俺是配了娃儿好出卖的！」
-
----
-
----
-
----
+“闭嘴，贾普！女人是啥，你懂吗？”丹大叔拄着手杖探起身子，打断了这片七嘴八舌。“你们这帮小子，个头才齐得着鸭子呢，就敢谈论起女人来了！都给我闭上嘴！你们哪一个过了十七岁？可俺像你们这么大的时候——嘿嘿！嘿嘿！你们想知道俺像你们这么大的时候，人家管俺叫啥不？人家管俺叫‘种马老黑’（stud nigger）！可不，真是这么叫的！就凭俺奴隶那时候干的差事——俺是配了娃儿好出卖的！”
 
 ===Original===
 “Another lie!” said Jap.
@@ -5923,44 +5791,26 @@ One August evening when Tempy was away attending a convention of the Midwest Col
 “Yes, we believe you,” drawled Jimmy.
 
 ===Chinese===
-「又瞎编！」贾普说。
+“又瞎编！”贾普说。
 
-「不是瞎编，小子！你竖起耳朵听俺要跟你说的。俺是俺们白人老爷家庄园里独一份儿真正壮实的黑汉子（nigger buck），而那是一户买不起几个黑奴的穷白佬，就盘算着多养上一窝黑人娃儿，往后好卖钱——所以才叫俺当了配种的。……嘿嘿！嘿嘿！……俺还真配下了一大帮黑娃儿（pickaninnies）！不过那时候俺也年轻，跟你们如今一个样，连一丁点儿脑子都没有——整夜整夜地跟娘儿们睡在一处，夜夜不落。」
+“不是瞎编，小子！你竖起耳朵听俺要跟你说的。俺是俺们白人老爷家庄园里独一份儿真正壮实的黑汉子（nigger buck），而那是一户买不起几个黑奴的穷白佬，就盘算着多养上一窝黑人娃儿，往后好卖钱——所以才叫俺当了配种的。……嘿嘿！嘿嘿！……俺还真配下了一大帮黑娃儿（pickaninnies）！不过那时候俺也年轻，跟你们如今一个样，连一丁点儿脑子都没有——整夜整夜地跟娘儿们睡在一处，夜夜不落。”
 
-「是是，我们信你的。」吉米拖长了调子说。
-
----
-
----
-
----
+“是是，我们信你的。”吉米拖长了调子说。
 
 ===Original===
 “An’ it warn’t no time befo’ little yaller chillens an’ black chillens an’ red chillens an’ all kinds o’ chillens was runnin’ round de yard eatin’ out o’ de hog-pen an’ a-callin’ me pappy.﻿ ﻿… An’ here I is today gwine on ninety-three year ole an’ I done outlived ’em all. Dat is, I done outlived all I ever were able to keep track on after de war, ’cause we darkies sho scattered once we was free! Yes, sah! But befo’ de fightin’ ended I done been pappy to forty-nine chillens﻿—an’ thirty-three of ’em were boys!”
 
 ===Chinese===
-「没过多久，浅皮的娃儿、黑皮的娃儿、红皮的娃儿，各色各样的娃儿就在院子里满世界跑了，围着猪食槽抢食吃，一口一个爹地喊俺。……俺今儿个还活着，眼瞅着就九十三了，把他们全都熬死啦。就是说，凡是打完仗俺还追得着踪影的，俺全给熬死了——咱们黑人一得了自由，那可是真真的四散奔逃啊！可不是嘛！不过还没等仗打完，俺已经当上了四十九个娃儿的爹——其中三十三个还是小子哩！」
-
----
-
----
-
----
+“没过多久，浅皮的娃儿、黑皮的娃儿、红皮的娃儿，各色各样的娃儿就在院子里满世界跑了，围着猪食槽抢食吃，一口一个爹地喊俺。……俺今儿个还活着，眼瞅着就九十三了，把他们全都熬死啦。就是说，凡是打完仗俺还追得着踪影的，俺全给熬死了——咱们黑人一得了自由，那可是真真的四散奔逃啊！可不是嘛！不过还没等仗打完，俺已经当上了四十九个娃儿的爹——其中三十三个还是小子哩！”
 
 ===Original===
 “Aw, I know you’re lying now, Uncle Dan,” Jimmy laughed.
 “No, I ain’t, sah!﻿ ﻿… Hee! Hee!﻿ ﻿… I were a great one when I were young! Yes, sah!” The old man went on undaunted. “I went an’ snuck off to a dance one night, me an’ nudder boy, went ’way ovah in Macon County at ole man Laird’s plantation, who been a bitter enemy to our white folks. Did I ever tell you ’bout it? We took one o’ ole massa’s best hosses out de barn to ride, after he done gone to his bed.﻿ ﻿… Well, sah! It were late when we got started, an’ we rid dat hoss lickety-split uphill an’ down holler, ovah de crick an’ past de mill, me an’ ma buddy both on his back, through de canebrake an’ up anudder hill, till he wobble an’ foam at de mouth like he’s ’bout to drap. When we git to de dance, long ’bout midnight, we jump off dis hoss an’ ties him to a post an’ goes in de cabin whar de music were﻿—an’ de function were gwine on big. Man! We grabs ourselves a gal an’ dance till de moon riz, kickin’ up our heels an’ callin’ figgers, an’ jest havin’ a scrumptious time. Ay, Lawd! We sho did dance!﻿ ﻿… Well, come ’long ’bout two o’clock in de mawnin’, niggers all leavin’, an’ we goes out in de yard to git on dis hoss what we had left standin’ at de post.﻿ ﻿… An’ Lawd have mercy﻿—de hoss were dead! Yes, sah! He done fell down right whar he were tied, eyeballs rolled back, mouth a-foamin’, an’ were stone-dead!﻿ ﻿… Well, we ain’t knowed how we gwine git home ner what we gwine do ’bout massa’s hoss﻿—an’ we was skeered, Lawdy! ’Cause we know he beat us to death if he find out we done rid his best hoss anyhow﻿—let lone ridin’ de crittur to death.﻿ ﻿… An’ all de low-down Macon niggers what was at de party was whaw-whawin’ fit to kill, laughin’ ’cause it were so funny to see us gittin’ ready to git on our hoss an’ de hoss were dead!﻿ ﻿… Well, sah, me an’ ma buddy ain’t wasted no time. We took dat animule up by de hind legs an’ we drug him all de way home to massa’s plantation befo’ day! We sho did! Uphill an’ down holler, sixteen miles! Yes, sah! An’ put dat damn hoss back in massa’s barn like he war befo’ we left. An’ when de sun riz, me an’ ma buddy were in de slavery quarters sleepin’ sweet an’ lowly-like as if we ain’t been nowhar.﻿ ﻿… De next day old massa ’maze how dat hoss die all tied up in his stall wid his halter on! An’ we niggers ’maze, too, when we heard dat massa’s hoss been dead, ’cause we ain’t knowed a thing ’bout it. No, sah! Ain’t none o’ us niggers knowed a thing! Hee! Hee! Not a thing!”
 
 ===Chinese===
-「哎哟，俺知道你这会儿可真是编上了，丹大叔。」吉米笑了。
+“哎哟，俺知道你这会儿可真是编上了，丹大叔。”吉米笑了。
 
-「俺才没编哩，先生们！……嘿嘿！嘿嘿！……俺年轻那阵儿，可是个人物！真的哩！」老头儿毫不气馁，接着往下讲。「有天夜里，俺跟另一个小子偷偷溜出去跳舞，一口气跑到梅肯县（Macon County）莱尔德老头（ole man Laird）的庄园上——那老爷跟我们白人老爷是死冤家。俺跟你们讲过这段没有？等老爷上了床睡下，我们从马棚里牵出他顶好的一匹马，骑上就跑。……哎呀，先生们！我们动身动得晚，俺跟俺那伙伴俩人合骑一匹马，风驰电掣地上坡下谷，过小河、绕磨坊，穿过甘蔗林，再翻一座山，直骑得那马脚步直打晃、嘴角吐白沫，眼看就要栽倒。等我们赶到舞会，都半夜了，我们跳下那马，把它拴到桩子上，一头钻进奏乐的木屋——里面正闹得热火朝天。好家伙！我们一人拽过一个姑娘，直跳到月亮升起，跺着脚后跟，喊着舞步号子，玩得那叫一个痛快。哎呀老天爷！我们可真跳了个够！……后来到了后半夜两点来钟，黑人们纷纷散场，我们出到院子里，去牵那匹拴在桩上的马。……主啊开恩吧——马死了！千真万确，先生们！它就在拴它的地方倒下了，眼珠子翻到后脑，嘴里吐着白沫，死得透透的！……这下我们不知道怎么回家，也不知道怎么跟老爷的马交代——俺们吓坏了，老天爷！俺们知道，老爷要是发现俺们骑过他顶好的马，非把俺们活活打死不可——何况还把这牲口给活活骑死了。……舞会上那些下作的梅肯老黑，一个个笑得死去活来——眼看俺们要牵马、马却死了，他们乐得直打滚！……好嘛，先生们，俺跟俺那伙伴可没耽搁工夫。我们抬起那牲口的两条后腿，一路把它拖回老爷的庄园，赶在天亮前到了！真事儿！上坡下谷，整整十六英里！可不是嘛！把那匹该死的马照原样放回老爷的马棚。等太阳升起来，俺跟俺那伙伴已经在奴隶棚里睡得又香又甜、安安稳稳，就像压根儿没挪过窝似的。……第二天，老爷直纳闷：那马笼头都没摘、好端端拴在栏里，怎么就死了！俺们这些黑人听说老爷的马死了，也跟着纳闷，因为俺们对这事一点都不知道。不知道，先生们！俺们老黑哪个都不知道一星半点儿！嘿嘿！嘿嘿！一星半点儿都不知道！」
-
----
-
----
-
----
+“俺才没编哩，先生们！……嘿嘿！嘿嘿！……俺年轻那阵儿，可是个人物！真的哩！”老头儿毫不气馁，接着往下讲。“有天夜里，俺跟另一个小子偷偷溜出去跳舞，一口气跑到梅肯县（Macon County）莱尔德老头（ole man Laird）的庄园上——那老爷跟我们白人老爷是死冤家。俺跟你们讲过这段没有？等老爷上了床睡下，我们从马棚里牵出他顶好的一匹马，骑上就跑。……哎呀，先生们！我们动身动得晚，俺跟俺那伙伴俩人合骑一匹马，风驰电掣地上坡下谷，过小河、绕磨坊，穿过甘蔗林，再翻一座山，直骑得那马脚步直打晃、嘴角吐白沫，眼看就要栽倒。等我们赶到舞会，都半夜了，我们跳下那马，把它拴到桩子上，一头钻进奏乐的木屋——里面正闹得热火朝天。好家伙！我们一人拽过一个姑娘，直跳到月亮升起，跺着脚后跟，喊着舞步号子，玩得那叫一个痛快。哎呀老天爷！我们可真跳了个够！……后来到了后半夜两点来钟，黑人们纷纷散场，我们出到院子里，去牵那匹拴在桩上的马。……主啊开恩吧——马死了！千真万确，先生们！它就在拴它的地方倒下了，眼珠子翻到后脑，嘴里吐着白沫，死得透透的！……这下我们不知道怎么回家，也不知道怎么跟老爷的马交代——俺们吓坏了，老天爷！俺们知道，老爷要是发现俺们骑过他顶好的马，非把俺们活活打死不可——何况还把这牲口给活活骑死了。……舞会上那些下作的梅肯老黑，一个个笑得死去活来——眼看俺们要牵马、马却死了，他们乐得直打滚！……好嘛，先生们，俺跟俺那伙伴可没耽搁工夫。我们抬起那牲口的两条后腿，一路把它拖回老爷的庄园，赶在天亮前到了！真事儿！上坡下谷，整整十六英里！可不是嘛！把那匹该死的马照原样放回老爷的马棚。等太阳升起来，俺跟俺那伙伴已经在奴隶棚里睡得又香又甜、安安稳稳，就像压根儿没挪过窝似的。……第二天，老爷直纳闷：那马笼头都没摘、好端端拴在栏里，怎么就死了！俺们这些黑人听说老爷的马死了，也跟着纳闷，因为俺们对这事一点都不知道。不知道，先生们！俺们老黑哪个都不知道一星半点儿！嘿嘿！嘿嘿！一星半点儿都不知道！”
 
 ===Original===
 “Weren’t you scared?” asked Sandy.
@@ -5969,19 +5819,13 @@ One August evening when Tempy was away attending a convention of the Midwest Col
 “I mean!” said Buster.
 
 ===Chinese===
-「你们就不害怕吗？」桑迪问。
+“你们就不害怕吗？”桑迪问。
 
-「怕，咋能不怕，」丹大叔说，「可俺们脸上不露。那时候的黑人可机灵着咧。」
+“怕，咋能不怕，”丹大叔说，“可俺们脸上不露。那时候的黑人可机灵着咧。”
 
-「如今也还机灵，」贾普·洛根说，「要是都能像你这么编瞎话的话。」
+“如今也还机灵，”贾普·洛根说，“要是都能像你这么编瞎话的话。”
 
-「可不是咋的！」巴斯特说。
-
----
-
----
-
----
+“可不是咋的！”巴斯特说。
 
 ===Original===
 “Uncle Dan’s the world’s champeen liar,” drawled a tall lanky boy. “Come on, let’s chip in and buy him a sandwich, ’cause he’s lied enough fo’ one evening.”
@@ -5990,19 +5834,13 @@ They soon crowded into the lunchroom and sat on stools at the counter ordering s
 “All right, keep yo’ collar on,” said Mattie. “De steak’s got to be cooked.”
 
 ===Chinese===
-「丹大叔是天底下头一号吹牛冠军，」一个瘦高挑的小伙子拖长调子说。「来吧，大伙凑份子给他买个三明治——他这一晚上吹的牛够本儿啦。」
+“丹大叔是天底下头一号吹牛冠军，”一个瘦高挑的小伙子拖长调子说。“来吧，大伙凑份子给他买个三明治——他这一晚上吹的牛够本儿啦。”
 
 不一会儿他们就挤进了小吃店，坐上柜台前的高脚凳，跟那位胖乎乎、好脾气的女招待要了汽水或是冰淇淋。正吃着，一个赌徒从台球厅后屋一头闯了进来，手里攥着刚赢来的一把硬币。
 
-「钱还攥在俺手里，先喂饱俺的肚皮，」他嚷嚷道。「啥时候输光可说不准，今晚骰子正由着俺掷呢。哎，玛蒂（Mattie），」他喊，「叫厨子给俺来一份牛排，捶打得像吉姆·杰弗里斯（Jim Jeffries）那样稀烂；一杯咖啡，浓得跟杰克·约翰逊一个样；再叫他们端起飞艇一样飞着送来，俺好赶回去接着开局。告诉厨房里那家伙——甜爹史汀加里（sweet-papa Stingaree）在外头候着呢！」
+“钱还攥在俺手里，先喂饱俺的肚皮，”他嚷嚷道。“啥时候输光可说不准，今晚骰子正由着俺掷呢。哎，玛蒂（Mattie），”他喊，“叫厨子给俺来一份牛排，捶打得像吉姆·杰弗里斯（Jim Jeffries）那样稀烂；一杯咖啡，浓得跟杰克·约翰逊一个样；再叫他们端起飞艇一样飞着送来，俺好赶回去接着开局。告诉厨房里那家伙——甜爹史汀加里（sweet-papa Stingaree）在外头候着呢！”
 
-「好啦，先消停点儿，」玛蒂说。「牛排总得煎煎才熟嘛。」
-
----
-
----
-
----
+“好啦，先消停点儿，”玛蒂说。“牛排总得煎煎才熟嘛。”
 
 ===Original===
 “What you want, Uncle Dan?” yelled the gambler to the old man. “While I’s winnin’, might as well feed you, too. Take some ham and cabbage or something. That sandwich ain’t ’nough to fill you up.”
@@ -6010,17 +5848,11 @@ Uncle Dan accepted a plate of spareribs, and Stingaree threw down a pile of nick
 “Injuns an’ buffaloes,” he said loudly. “Two things de white folks done killed, so they puts ’em on de backs o’ nickels.﻿ ﻿… Rush up that steak there, gal, I’s hongry!”
 
 ===Chinese===
-「你要来点啥，丹大叔？」赌徒冲老头喊。「俺这会儿正赢着呢，索性也管你一顿。来点火腿炖卷心菜什么的吧。光一个三明治可填不饱你。」
+“你要来点啥，丹大叔？”赌徒冲老头喊。“俺这会儿正赢着呢，索性也管你一顿。来点火腿炖卷心菜什么的吧。光一个三明治可填不饱你。”
 
 丹大叔收下一盘排骨，史汀加里往柜台上拍下一小堆五分镍币。
 
-「印第安佬和野牛，」他大嗓门说着。「白人杀绝了的两样东西，就把他们印到五分镍币的背面。……快把那牛排端上来吧，姑娘，俺饿咧！」
-
----
-
----
-
----
+“印第安佬和野牛，”他大嗓门说着。“白人杀绝了的两样东西，就把他们印到五分镍币的背面。……快把那牛排端上来吧，姑娘，俺饿咧！”
 
 ===Original===
 Sandy finished his drink and bought a copy of the *Chicago Defender*, the World’s Greatest Negro Weekly, which was sold at the counter. Across the front in big red letters there was a headline: *Negro Boy Lynched*. There was also an account of a race riot in a Northern industrial city. On the theatrical page a picture of pretty Baby Alice Whitman, the tap-dancer, attracted his attention, and he read a few of the items there concerning colored shows; but as he was about to turn the page, a little article in the bottom corner made him pause and put the paper down on the counter.
@@ -6032,12 +5864,6 @@ Sandy finished his drink and bought a copy of the *Chicago Defender*, the World�
 
 > 密苏里州圣路易斯，8月3日讯：一鸣惊人的年轻布鲁斯歌手哈丽雅特·威廉斯本周场场客满，把这里的布克·华盛顿剧院（Booker Washington Theatre）一直挤到大门口。这台全有色杂耍歌舞演出的挂头牌本是琼斯与琼斯（Jones and Jones），但最叫座的金字招牌却是威廉斯小姐的歌唱。她已应邀续演，钢琴伴奏仍是比利·桑德利。
 
----
-
----
-
----
-
 ===Original===
 “Billy Sanderlee,” said Buster, who was looking over Sandy’s shoulder. “That’s that freckled-faced yellow guy who used to play for dances around here, isn’t it? He could really beat a piano to death, all right!”
 “Sure could,” replied Sandy. “Gee, they must make a great team together, ’cause my Aunt Harrie can certainly sing and dance!”
@@ -6045,13 +5871,13 @@ Sandy finished his drink and bought a copy of the *Chicago Defender*, the World�
 “Shut yo’ mouth!” said Uncle Dan.
 
 ===Chinese===
-「比利·桑德利，」巴斯特说——他正从桑迪肩膀后头探着看。「就是从前常在这一带舞会上弹琴的那个满脸雀斑的浅肤色小子，对不对？他真能把一架钢琴活活弹死，一点儿不假！」
+“比利·桑德利，”巴斯特说——他正从桑迪肩膀后头探着看。“就是从前常在这一带舞会上弹琴的那个满脸雀斑的浅肤色小子，对不对？他真能把一架钢琴活活弹死，一点儿不假！”
 
-「可不，」桑迪答道。「嗬，他俩搭伙准是绝配，俺哈丽小姨唱起歌、跳起舞来可真有两下子！」
+“可不，”桑迪答道。“嗬，他俩搭伙准是绝配，俺哈丽小姨唱起歌、跳起舞来可真有两下子！”
 
-「她会的可不止这一样呢！」赌徒吞下一大块牛排，扯着嗓子吼道。「你那哈丽小姨够劲儿得很哪，小子！」
+“她会的可不止这一样呢！”赌徒吞下一大块牛排，扯着嗓子吼道。“你那哈丽小姨够劲儿得很哪，小子！”
 
-「闭上你的臭嘴！」丹大叔说。
+“闭上你的臭嘴！”丹大叔说。
 
 ## XXVI The Doors of Life / 二十六 人生之门
 
@@ -6065,11 +5891,9 @@ One day a letter came from Annjee, who had moved to Chicago. She said that Sandy
 ===Chinese===
 桑迪上高中二年级那年，坦皮忙着替本地红十字会做针线，又在斯坦顿的有色人种中间张罗组织自由公债会（Liberty Bond clubs）。她一片至诚地相信，等到战争结束，这个世界当真能变得让民主站得安稳——就连美国也不例外——而有色人种也再不会私下里遭人白眼、公共场合受人歧视了。
 
-「有色孩子正在那边打仗，」她说。「我们的男人成百上千块地买公债，有色妇女在支援红十字会，我们的社团正往兵营和前线寄慰问包裹。白人们会看到，黑人无论打仗还是太平年月都靠得住。打这以后，我们大家的日子都会好过些。」
+“有色孩子正在那边打仗，”她说。“我们的男人成百上千块地买公债，有色妇女在支援红十字会，我们的社团正往兵营和前线寄慰问包裹。白人们会看到，黑人无论打仗还是太平年月都靠得住。打这以后，我们大家的日子都会好过些。”
 
 有一天，搬去了芝加哥的安吉来了封信。她说，桑迪的爸爸在军营里没待多久，一入伍几乎马上就给送去了法国；她不知道自己往后可怎么办，她又是发愁又是孤单！吉姆博伊走后统共来过一封信。如今她需要桑迪守在身边，可一时还没法子接他过去。她说她盼着、祷告着孩子的爸爸在前线平安无事，可每天的伤亡名单上，都登着有色士兵的名字。
-
----
 
 ===Original===
 “Good thing he’s gone,” grunted Tempy when she read the letter as they were seated at the supper-table. Then, suddenly changing the subject, she asked Sandy: “Did you see Dr. Frank Crane’s beautiful article this morning?”
@@ -6079,13 +5903,11 @@ One day a letter came from Annjee, who had moved to Chicago. She said that Sandy
 “You certainly don’t read as much as you did last winter,” complained his aunt. “And you’re staying out entirely too late to suit me. I’m quite sure you’re not at the movies all that time, either. I want these late hours stopped, young man. Every night in the week out somewhere until ten and eleven o’clock!”
 
 ===Chinese===
-「他走了倒好。」坦皮读着信，从鼻子里哼了一声——这时两人正坐在晚饭桌旁。接着她忽然岔开话头，问桑迪：「今天早上弗兰克·克莱恩博士（Dr. Frank Crane）那篇漂亮文章，你瞧了没有？」
+“他走了倒好。”坦皮读着信，从鼻子里哼了一声——这时两人正坐在晚饭桌旁。接着她忽然岔开话头，问桑迪：“今天早上弗兰克·克莱恩博士（Dr. Frank Crane）那篇漂亮文章，你瞧了没有？”
 
-「没，俺没瞧。」男孩说。
+“没，俺没瞧。”男孩说。
 
-「你读书实在不如去年冬天勤了，」大姨抱怨道。「还有，你在外头待到那么晚，我实在看不下去。我可以肯定，那么些工夫你也并不是全花在看电影上。把这些晚归的钟点给我收起来，年轻人。一个礼拜天天夜里在外头什么地方逛到十点十一点！」
-
----
+“你读书实在不如去年冬天勤了，”大姨抱怨道。“还有，你在外头待到那么晚，我实在看不下去。我可以肯定，那么些工夫你也并不是全花在看电影上。把这些晚归的钟点给我收起来，年轻人。一个礼拜天天夜里在外头什么地方逛到十点十一点！”
 
 ===Original===
 “Well, boys do have to get around a little, Tempy,” Mr. Siles objected. “It’s not like when you and I were coming up.”
@@ -6095,13 +5917,11 @@ One day a letter came from Annjee, who had moved to Chicago. She said that Sandy
 “When I come in,” said Sandy, which was true. His light was on until after twelve almost every night. And when he did not study late, his old habit of lying awake clung to him and he could not go to sleep early.
 
 ===Chinese===
-「唉，男孩子嘛，总得往外头跑一跑，坦皮。」斯梅德利先生不以为然。「如今不比你我长大那阵子喽。」
+“唉，男孩子嘛，总得往外头跑一跑，坦皮。”赛尔斯先生不以为然。“如今不比你我长大那阵子喽。”
 
-「这个孩子是我抚养的，斯梅德利先生。」坦皮厉声说。「你什么时候念书，詹姆斯？我倒想知道知道。」
+“这个孩子是我抚养的，赛尔斯先生。”坦皮厉声说。“你什么时候念书，詹姆斯？我倒想知道知道。”
 
-「回屋就念。」桑迪说——这倒是实话。几乎每天夜里，他屋里的灯都要亮到十二点以后。赶上不熬夜念书的时候，那份干睁着眼躺着的老毛病也还缠着他，早早上床照样睡不着。
-
----
+“回屋就念。”桑迪说——这倒是实话。几乎每天夜里，他屋里的灯都要亮到十二点以后。赶上不熬夜念书的时候，那份干睁着眼躺着的老毛病也还缠着他，早早上床照样睡不着。
 
 ===Original===
 “You think too much,” Buster once said. “Stop being so smart; then you’ll sleep better.”
@@ -6113,15 +5933,13 @@ One day a letter came from Annjee, who had moved to Chicago. She said that Sandy
 “Sure, keep on thinking,” jeered Buster, “and turn right ashy after while and be all stoop-shouldered like Father Hill.” (The Episcopalian rector was said to be the smartest colored man in town.) “But I’m not gonna worry about being smart myself. A few more years, boy, and I’ll be in some big town passing for white, making money, and getting along swell. And I won’t need to be smart, either—I’ll be ofay! So if you see me some time in St. Louis or Chi with a little blond on my arm—don’t recognize me, hear! I want my kids to be so yellow-headed they won’t have to think about a color line.”
 
 ===Chinese===
-「你想得太多啦，」巴斯特有一回说。「少那么鬼聪明，觉就睡得香了。」
+“你想得太多啦，”巴斯特有一回说。“少那么鬼聪明，觉就睡得香了。”
 
-「可不，」吉米·莱恩跟着说。「身子骨结实、脑子笨点儿，总比聪明伶俐却病病歪歪强——俺瞧见有些上了大学的老黑，架着副眼镜，一嘴的臭气。」
+“可不，”吉米·莱恩跟着说。“身子骨结实、脑子笨点儿，总比聪明伶俐却病病歪歪强——俺瞧见有些上了大学的老黑，架着副眼镜，一嘴的臭气。”
 
-「嗐，俺没病，」桑迪分辩道，「就是夜里总爱琢磨事儿——战争啊，白人啊，上帝啊，姑娘啊，还有——嗐，俺也说不清——反正什么都琢磨。」
+“嗐，俺没病，”桑迪分辩道，“就是夜里总爱琢磨事儿——战争啊，白人啊，上帝啊，姑娘啊，还有——嗐，俺也说不清——反正什么都琢磨。”
 
-「行啊，接着琢磨吧，」巴斯特讥笑道，「琢磨着琢磨着，过不了多久就熬得一脸灰败、驼背弓肩，跟希尔神父一个样。」（据说这位圣公会的神父是全城最有学问的有色人。）「不过俺自个儿可犯不着为聪明操心。再过几年，小子，俺就上哪个大城里冒充白人去啦，挣大钱，混得风生水起。到那时候俺连聪明都不用聪明——俺就是白人（ofay）啦！所以哪天你要是在圣路易斯或是芝加哥瞧见俺胳膊上挽着个金发小妞——可别认俺，听见没！俺要俺的娃儿们一个个头发黄得压根儿不用去想什么肤色界线。」
-
----
+“行啊，接着琢磨吧，”巴斯特讥笑道，“琢磨着琢磨着，过不了多久就熬得一脸灰败、驼背弓肩，跟希尔神父一个样。”（据说这位圣公会的神父是全城最有学问的有色人。）“不过俺自个儿可犯不着为聪明操心。再过几年，小子，俺就上哪个大城里冒充白人去啦，挣大钱，混得风生水起。到那时候俺连聪明都不用聪明——俺就是白人（ofay）啦！所以哪天你要是在圣路易斯或是芝加哥瞧见俺胳膊上挽着个金发小妞——可别认俺，听见没！俺要俺的娃儿们一个个头发黄得压根儿不用去想什么肤色界线。”
 
 ===Original===
 And Sandy knew that Buster meant what he said, for his light-skinned friend was one of those people who always go directly towards the things they want, as though the road is straight before them and they can see clearly all the way. But to Sandy himself nothing ever seemed quite that clear. Why was his country going stupidly to war? … Why were white people and colored people so far apart? … Why was it wrong to desire the bodies of women? … With his mind a maelstrom of thoughts as he lay in bed night after night unable to go to sleep quickly, Sandy wondered many things and asked himself many questions.
@@ -6133,11 +5951,9 @@ Sometimes he would think about Pansetta Young, his classmate with the soft brown
 ===Chinese===
 桑迪知道巴斯特这话是打心眼里说的，因为他这位浅肤色的朋友属于那种人：想要什么，就径直朝什么奔去，仿佛眼前的路是一条直道，一路望到底清清楚楚。可对桑迪自己来说，什么事都没那么清楚过。他的国家为什么稀里糊涂地跑去打仗？……白人和有色人种为什么隔得那么远？……想望女人的身体，为什么就是罪过？……一夜一夜躺在床上，脑子里万念翻腾如漩涡，怎么也睡不利索，桑迪琢磨着许许多多的事，问着自己许许多多的问题。
 
-有时候他会想起潘塞塔·杨，想起这个棕色皮肤软软的同班女生，想起她那洋娃娃似的身子上尖尖的、娇嫩的一对小乳胸。他从来没有单独跟潘塞塔待在一处过，连吻都没吻过她，可她是「他的姑娘」，他也实实在在地喜欢她。说不定他是在爱她呢！……可爱一个姑娘到底意味着什么？是不是就得娶她，跟她过一辈子？……他爸爸娶了他妈妈——好脾气的、弹吉他的吉姆博伊——可他俩并不总在一块儿，桑迪也知道，吉姆博伊这会儿正享受着这场战争呢，就像他向来享受一切别的那样。
+有时候他会想起潘塞塔·杨，想起这个棕色皮肤软软的同班女生，想起她那洋娃娃似的身子上尖尖的、娇嫩的一对小乳胸。他从来没有单独跟潘塞塔待在一处过，连吻都没吻过她，可她是“他的姑娘”，他也实实在在地喜欢她。说不定他是在爱她呢！……可爱一个姑娘到底意味着什么？是不是就得娶她，跟她过一辈子？……他爸爸娶了他妈妈——好脾气的、弹吉他的吉姆博伊——可他俩并不总在一块儿，桑迪也知道，吉姆博伊这会儿正享受着这场战争呢，就像他向来享受一切别的那样。
 
-「嗬，他准是早早结的婚，不然怎么做俺的爸爸，人还显得这么年轻！」他想。「要是俺这会儿就娶潘塞塔呢！」可是关于婚姻，除了从吉米和巴斯特、从台球厅那帮弟兄嘴里捡来的那些下作零碎，他又真懂得什么呢？
-
----
+“嗬，他准是早早结的婚，不然怎么做俺的爸爸，人还显得这么年轻！”他想。“要是俺这会儿就娶潘塞塔呢！”可是关于婚姻，除了从吉米和巴斯特、从台球厅那帮弟兄嘴里捡来的那些下作零碎，他又真懂得什么呢？
 
 ===Original===
 On his fifteenth birthday Tempy had given him a book written for young men on the subject of love and living, called *The Doors of Life*, addressed to all Christian youths in their teens—but it had been written by a white New England minister of the Presbyterian faith who stood aghast before the flesh; so its advice consisted almost entirely in how to pray in the orthodox manner, and in how not to love.
@@ -6149,11 +5965,9 @@ But who were nice people anyway? Sandy hated the word “nice.” His Aunt Tempy
 ===Chinese===
 桑迪十五岁生日那天，坦皮送过他一本书，是写给年轻人看的、专谈爱情与生活的书，名叫《人生之门》（The Doors of Life），题献给所有十几岁的基督教青年——可写书的是新英格兰一位长老会里的白人牧师，此人在肉身面前吓得魂不附体；于是书里的忠告几乎全是怎么照正统的路数祷告，以及怎么不去爱。
 
-「避开恶伴，免得他们坏了你（见《诗篇》119:115–20）；谨防淫妇，因为她们的脚步直通地狱（见《箴言》7:25–7）。」书上这么说，而这也就是它关于性的全部教诲了，只除了劝人人早早成婚，安下家来过一种健康、端正的基督徒日子。……可是，一个钱也没有、连个带媳妇回家的屋子都没有的人，怎么个早婚法呢？桑迪纳闷。再说，谁又算恶伴呢？黑格外婆和安吉，从来没跟桑迪讲过肉体意义上的爱；吉姆博伊走得太早，来不及跟他谈；坦皮和她丈夫又太规矩，绝不会碰这种题目；于是这孩子关于性的全部见识，就只剩下小年轻们咬着耳朵传的那些走了样的说法；他在旅馆大堂里当差时听来的那些脏故事；还有药店里卖着一些体面人跟前提都不提的东西——就这么点儿事。
+“避开恶伴，免得他们坏了你（见《诗篇》119:115–20）；谨防淫妇，因为她们的脚步直通地狱（见《箴言》7:25–7）。”书上这么说，而这也就是它关于性的全部教诲了，只除了劝人人早早成婚，安下家来过一种健康、端正的基督徒日子。……可是，一个钱也没有、连个带媳妇回家的屋子都没有的人，怎么个早婚法呢？桑迪纳闷。再说，谁又算恶伴呢？黑格外婆和安吉，从来没跟桑迪讲过肉体意义上的爱；吉姆博伊走得太早，来不及跟他谈；坦皮和她丈夫又太规矩，绝不会碰这种题目；于是这孩子关于性的全部见识，就只剩下小年轻们咬着耳朵传的那些走了样的说法；他在旅馆大堂里当差时听来的那些脏故事；还有药店里卖着一些体面人跟前提都不提的东西——就这么点儿事。
 
-可是，到底什么样的人才算体面人呢？桑迪讨厌「体面」这个词。坦皮大姨就总把它挂在嘴上。她说，她的朋友个个体面，又正派又有教养。他们一个个鼻孔朝天，从不搭理脚夫和洗衣妇——虽说他们远不如他们竭力瞧不上眼的那些人有趣。桑迪喜欢卡奇·温莎、贾普·洛根，胜过喜欢那位上过大学——而且一天也没忘记过——的米切尔医生。
-
----
+可是，到底什么样的人才算体面人呢？桑迪讨厌“体面”这个词。坦皮大姨就总把它挂在嘴上。她说，她的朋友个个体面，又正派又有教养。他们一个个鼻孔朝天，从不搭理脚夫和洗衣妇——虽说他们远不如他们竭力瞧不上眼的那些人有趣。桑迪喜欢卡奇·温莎、贾普·洛根，胜过喜欢那位上过大学——而且一天也没忘记过——的米切尔医生。
 
 ===Original===
 Sandy wondered if Booker T. Washington had been like Tempy’s friends? Or if Dr. Du Bois was a snob just because he was a college man? He wondered if those two men had a good time being great. Booker T. was dead, but he had left a living school in the South. Maybe he could teach in the South, too, Sandy thought, if he ever learned enough. Did colored folks need to know the things he was studying in books now? Did French and Latin and Shakespeare make people wise and happy? Jap Logan never went beyond the seventh grade and he was happy. And Jimboy never attended school much either. Maybe school didn’t matter. Yet to get a good job you had to be smart—and white, too. That was the trouble, you had to be white!
@@ -6165,11 +5979,9 @@ Sandy wondered if Booker T. Washington had been like Tempy’s friends? Or if Dr
 ===Chinese===
 桑迪纳闷：布克·T·华盛顿会不会也像坦皮的朋友那一路人？杜波依斯博士会不会就因为上过大学，也成了个势利眼？他琢磨着，这两位当伟人当得快活不快活。布克·T·华盛顿人已经不在了，可在南方留下一所活生生的学校。说不定他将来也能到南方去教书呢，桑迪想，只要他学得够多。有色人种用得着懂他如今在书本里啃的这些东西吗？法语、拉丁语、莎士比亚，真能叫人又聪明又快活吗？贾普·洛根连七年级都没念完，可他快活。吉姆博伊也没正经上过几天学。说不定上学根本不打紧。可是要找一份好差事，你得聪明——还得白。麻烦就麻烦在这儿：你得是白人！
 
-「可是俺想学！」夜里上了床，桑迪睁着眼躺在黑地里想。「俺想上大学。俺想去欧洲念书。」第一国民银行（First National Bank）赠送的日历上，林肯像底下印着一行字：「干活吧，做好准备，机会兴许就来了。」他的白人朋友厄尔还没出校门，那银行就已经许下他一份差事了。……白人男孩的日子可远没有那么难。他们什么活儿都干得——进铺子、进报馆、坐写字间。只要脑子够使，他们连美利坚合众国的总统都当得上。可一个有色孩子呢。……难怪巴斯特打算一离开斯坦顿，就去冒充白人。
+“可是俺想学！”夜里上了床，桑迪睁着眼躺在黑地里想。“俺想上大学。俺想去欧洲念书。”第一国民银行（First National Bank）赠送的日历上，林肯像底下印着一行字：“干活吧，做好准备，机会兴许就来了。”他的白人朋友厄尔还没出校门，那银行就已经许下他一份差事了。……白人男孩的日子可远没有那么难。他们什么活儿都干得——进铺子、进报馆、坐写字间。只要脑子够使，他们连美利坚合众国的总统都当得上。可一个有色孩子呢。……难怪巴斯特打算一离开斯坦顿，就去冒充白人。
 
-「俺不怪他，」桑迪想。「有时候俺也恨白人，就像哈丽雅特小姨从前说她恨的那样。不过白人里头也有几个挺正派的——俺的英语老师，还有俺打工那儿的普伦蒂斯先生（Mr. Prentiss）。可就连普伦蒂斯先生，也不肯给俺个在他铺子里当伙计的位置。俺在那儿能干的，无非是跑腿送货，等人都走净了再拖地板。有色小伙子是没有什么高升指望的。要是从脚夫干起，那就一辈子是脚夫，再也上不来。做有色人，就像生在人生的地下室里，通向亮光的那扇门上了锁、加了闩——白人住在楼上。他们不要俺们上楼去跟他们待在一块儿，哪怕俺们体面得像米切尔医生、聪明得像杜波依斯博士，也不要。……至于贾普·洛根那号人——嗨，反正贾普压根儿不往心里去！说不定不往心里去才最好，守着穷、温温顺顺地等天堂，就像黑格外婆从前那样。……可俺不要天堂！俺要先活一场！」桑迪想。「俺要活！」
-
----
+“俺不怪他，”桑迪想。“有时候俺也恨白人，就像哈丽雅特小姨从前说她恨的那样。不过白人里头也有几个挺正派的——俺的英语老师，还有俺打工那儿的普伦蒂斯先生（Mr. Prentiss）。可就连普伦蒂斯先生，也不肯给俺个在他铺子里当伙计的位置。俺在那儿能干的，无非是跑腿送货，等人都走净了再拖地板。有色小伙子是没有什么高升指望的。要是从脚夫干起，那就一辈子是脚夫，再也上不来。做有色人，就像生在人生的地下室里，通向亮光的那扇门上了锁、加了闩——白人住在楼上。他们不要俺们上楼去跟他们待在一块儿，哪怕俺们体面得像米切尔医生、聪明得像杜波依斯博士，也不要。……至于贾普·洛根那号人——嗨，反正贾普压根儿不往心里去！说不定不往心里去才最好，守着穷、温温顺顺地等天堂，就像黑格外婆从前那样。……可俺不要天堂！俺要先活一场！”桑迪想。“俺要活！”
 
 ===Original===
 He understood then why many old Negroes said: “Take all this world and give me Jesus!” It was because they couldn’t get this world anyway—it belonged to the white folks. They alone had the power to give or withhold at their back doors. Always back doors—even for Tempy and Dr. Mitchell if they chose to go into Wright’s Hotel or the New Albert Restaurant. And no door at all for Negroes if they wanted to attend the Rialto Theatre, or join the Stanton Y.M.C.A., or work behind the grilling at the National Bank.
@@ -6177,7 +5989,7 @@ He understood then why many old Negroes said: “Take all this world and give me
 *The Doors of Life*.… God damn that simple-minded book that Tempy had given him! What did an old white minister know about the doors of life for him and Pansetta and Jimmy Lane, for Willie-Mae and Buster and Jap Logan and all the black and brown and yellow youngsters standing on the threshold of the great beginning in a Western town called Stanton? What did an old white minister know about the doors of life anywhere? And, least of all, the doors to a Negro’s life?… Black youth.… Dark hands knocking, knocking! Pansetta’s little brown hands knocking on the doors of life! Baby-doll hands, tiny autumn-leaf girl-hands!… Gee, Pansetta!… The Doors of Life… the great big doors.… Sandy was asleep… of life.
 
 ===Chinese===
-这下他明白了，为什么许多黑人老人家总说：「这整个世界你都拿去，把耶稣给俺！」那是因为这个世界他们横竖怎么也到不了手——世界是白人的。只有白人，才握着在自家后门口给或者不给的权柄。永远是后门——哪怕坦皮和米切尔医生想进赖特旅馆（Wright’s Hotel）或新阿尔伯特餐馆，走的也是后门。而黑人要想上里亚尔托影院（Rialto Theatre）看电影、想加入斯坦顿基督教青年会、想坐到国民银行的铁栅栏后头当差——那就连门都没有。
+这下他明白了，为什么许多黑人老人家总说：“这整个世界你都拿去，把耶稣给俺！”那是因为这个世界他们横竖怎么也到不了手——世界是白人的。只有白人，才握着在自家后门口给或者不给的权柄。永远是后门——哪怕坦皮和米切尔医生想进赖特旅馆（Wright’s Hotel）或新阿尔伯特餐馆，走的也是后门。而黑人要想上里亚尔托影院（Rialto Theatre）看电影、想加入斯坦顿基督教青年会、想坐到国民银行的铁栅栏后头当差——那就连门都没有。
 
 《人生之门》。……坦皮给他的那本缺心眼儿的书，去他妈的！一个白人老牧师，懂得什么他和潘塞塔、和吉米·莱恩的人生之门？懂得什么薇莉-梅、巴斯特、贾普·洛根，懂得什么斯坦顿这座西部小城里、站在伟大开端门槛上的所有黑皮肤、棕皮肤、黄皮肤少年的人生之门？一个白人老牧师，又懂得世上任何角落的人生之门？更别说一个黑人的人生之门了？……黑色的青春。……黑黑的手在敲啊，敲啊！潘塞塔那双褐色的小手，敲在人生之门上！洋娃娃似的手，秋叶般小小的姑娘的手！……嗬，潘塞塔！……《人生之门》……好大一扇一扇的门。……桑迪睡着了……人生……之门。
 
@@ -6190,11 +6002,11 @@ He understood then why many old Negroes said: “Take all this world and give me
 
 “Lessons! Yes, I know it’s lessons,” said Tempy sarcastically. “If she were a girl of our own kind, it would be all right. I don’t see why you don’t associate more with the young people of the church. Marie Steward or Grace Mitchell are both nice girls and you don’t notice them. No, you have to take up with this Pansetta, whose mother works out all day, leaving her daughter to do as she chooses. Well, she’s not going to ruin you, after all I’ve done to try to make something out of you.”
 ===Chinese===
-「我不许可，」坦皮说。「这种事我不能容忍。你得给我收敛收敛了，年轻人！天天下了学泡在温莎的台球厅里，跟一帮没人管教的野孩子满街疯跑，里头还有那个吉米·莱恩。只要你还在我屋里住着，我就容不得这个。……可这还不算最要紧的。普伦蒂斯先生告诉我，这个星期你有三天放学后上工迟到。你都干什么去了？哼，别当我不知道！昨天我亲眼看见你跟潘塞塔·杨那个丫头一道走路回家！……好，我告诉你，你得明白，这事我绝不容许！」
+“我不许可，”坦皮说。“这种事我不能容忍。你得给我收敛收敛了，年轻人！天天下了学泡在温莎的台球厅里，跟一帮没人管教的野孩子满街疯跑，里头还有那个吉米·莱恩。只要你还在我屋里住着，我就容不得这个。……可这还不算最要紧的。普伦蒂斯先生告诉我，这个星期你有三天放学后上工迟到。你都干什么去了？哼，别当我不知道！昨天我亲眼看见你跟潘塞塔·杨那个丫头一道走路回家！……好，我告诉你，你得明白，这事我绝不容许！”
 
-「我没有送她回家，」桑迪说。「我不过是每天陪她走一段。她在中学跟我同班，我们得商量功课。班里有色的孩子就她一个，我不跟她说话跟谁说。」
+“我没有送她回家，”桑迪说。“我不过是每天陪她走一段。她在中学跟我同班，我们得商量功课。班里有色的孩子就她一个，我不跟她说话跟谁说。”
 
-「功课！是，我知道是功课，」坦皮讥讽地说。「她要是咱们这等人家的姑娘，倒也罢了。我不明白，你为什么不多跟教会里的年轻人来往。玛丽·斯图尔德（Marie Steward）、格蕾丝·米切尔（Grace Mitchell）都是好姑娘，你却看都不看她们一眼。偏不，你非要跟这个潘塞塔搅在一起——她娘整天出去给人帮佣，随她这闺女爱怎么着怎么着。好啊，我费了这么大心思，就想把你造就成个像样的人，她休想把你毁了。」
+“功课！是，我知道是功课，”坦皮讥讽地说。“她要是咱们这等人家的姑娘，倒也罢了。我不明白，你为什么不多跟教会里的年轻人来往。玛丽·斯图尔德（Marie Steward）、格蕾丝·米切尔（Grace Mitchell）都是好姑娘，你却看都不看她们一眼。偏不，你非要跟这个潘塞塔搅在一起——她娘整天出去给人帮佣，随她这闺女爱怎么着怎么着。好啊，我费了这么大心思，就想把你造就成个像样的人，她休想把你毁了。”
 
 ===Original===
 “Beware of women, son,” said Mr. Siles pontifically from his deep morris-chair. It was one of his few evenings home and Tempy had asked him to talk to her nephew, who had gotten beyond her control, for Sandy no longer remained in at night even when she expressly commanded it; and he no longer attended church regularly, but slept on Sunday mornings instead. He kept up his schoolwork, it was true, but he seemed to have lost all interest in acquiring the respectable bearing and attitude towards life that Tempy thought he should have. She bought him fine clothes and he went about with ruffians.
@@ -6203,11 +6015,11 @@ He understood then why many old Negroes said: “Take all this world and give me
 
 “Pansetta’s a nice girl,” said Sandy. “And she’s smart in school, too. She helps me get my Latin every day, and I might fail if she didn’t.”
 ===Chinese===
-「当心女人，孩子，」斯梅德利先生窝在他那把宽大的莫里斯安乐椅（morris-chair）里，拿出训导的口气说。这是他难得在家的一个晚上，坦皮便请他来开导开导外甥——这孩子已经管不住了：桑迪晚上不再肯待在家里，哪怕她明明白白地下死命令；上教堂也不按礼拜来了，主日早晨净睡懒觉。功课倒是一直没撂下，这不假，可他好像全然没了心思，去学坦皮认为他该有的那副体面举止、那套对人生的端正态度。她给他买好衣裳，他偏跟一帮小流氓厮混。
+“当心女人，孩子，”赛尔斯先生窝在他那把宽大的莫里斯安乐椅（morris-chair）里，拿出训导的口气说。这是他难得在家的一个晚上，坦皮便请他来开导开导外甥——这孩子已经管不住了：桑迪晚上不再肯待在家里，哪怕她明明白白地下死命令；上教堂也不按礼拜来了，主日早晨净睡懒觉。功课倒是一直没撂下，这不假，可他好像全然没了心思，去学坦皮认为他该有的那副体面举止、那套对人生的端正态度。她给他买好衣裳，他偏跟一帮小流氓厮混。
 
-「换句话说，他这做派活脱脱就是个老黑，斯梅德利先生！」她对丈夫说。「他还跟一个顶不怎么样的姑娘勾搭上了——往客气里说也是这样，别看她上着中学。住在她家附近的弗朗西丝·卡农太太（Mrs. Francis Cannon）告诉我，这个潘塞塔家里成天有男孩子出入，她娘不到天黑从不着家。好像是给谁家掌厨还是干什么的。……咱们家的外甥，就跟她这么个潘西丫头混在一块儿，可真挑得好人啊！」
+“换句话说，他这做派活脱脱就是个老黑，赛尔斯先生！”她对丈夫说。“他还跟一个顶不怎么样的姑娘勾搭上了——往客气里说也是这样，别看她上着中学。住在她家附近的弗朗西丝·卡农太太（Mrs. Francis Cannon）告诉我，这个潘塞塔家里成天有男孩子出入，她娘不到天黑从不着家。好像是给谁家掌厨还是干什么的。……咱们家的外甥，就跟她这么个潘西丫头混在一块儿，可真挑得好人啊！”
 
-「潘塞塔是个好姑娘，」桑迪说。「功课也灵。她天天帮我啃拉丁文，没有她我说不定要不及格。」
+“潘塞塔是个好姑娘，”桑迪说。“功课也灵。她天天帮我啃拉丁文，没有她我说不定要不及格。”
 
 ===Original===
 “Huh! It’s little help you need with your Latin, young man! Bring it here and I’ll help you. I had Latin when I was in school. And certainly you don’t need to walk on the streets with her in order to study Latin, do you? First thing you know you’ll be getting in trouble with her and she’ll be having a baby﻿—I see I have to be plain﻿—and whether it’s yours or not, she’ll say it is. Common girls like that always want to marry a boy they think is going to amount to something﻿—going to college and be somebody in the world. Besides, you’re from the Williams family and you’re good-looking! But I’m going to stop this affair right now.﻿ ﻿… From now on you are to leave that girl alone, do you understand me? She’s dangerous!”
@@ -6216,9 +6028,9 @@ He understood then why many old Negroes said: “Take all this world and give me
 
 Angry and confused, Sandy left the room and went upstairs to bed, but he could not sleep. What right had they to talk that way about his friends? Besides, what did they mean about her being dangerous? About his getting in trouble with her? About her wanting to marry him because her mother was a cook and he was going to college?
 ===Chinese===
-「哼！你那拉丁文用不着人帮，年轻人！拿到我这儿来，我教你。我上学那会儿也念过拉丁文。再说，学拉丁文也犯不上陪她满街走，对不对？头一件你知道的事，就是要跟她惹出事来，她就要怀孩子了——看来我得把话说透——是不是你的都说不定，她会一口咬定就是你的。那种下等丫头，见了一个她们觉得往后有出息的男孩——要上大学、要在世上成个人物的——就总想着嫁给他。何况你又是威廉斯家的人，人又长得俊！可这桩事，我现在就要给它断了。……打今儿起，你给我离那丫头远远的，听明白了没有？她危险！」
+“哼！你那拉丁文用不着人帮，年轻人！拿到我这儿来，我教你。我上学那会儿也念过拉丁文。再说，学拉丁文也犯不上陪她满街走，对不对？头一件你知道的事，就是要跟她惹出事来，她就要怀孩子了——看来我得把话说透——是不是你的都说不定，她会一口咬定就是你的。那种下等丫头，见了一个她们觉得往后有出息的男孩——要上大学、要在世上成个人物的——就总想着嫁给他。何况你又是威廉斯家的人，人又长得俊！可这桩事，我现在就要给它断了。……打今儿起，你给我离那丫头远远的，听明白了没有？她危险！”
 
-「是啊，」斯梅德利先生哼了一声。「她危险。」
+“是啊，”赛尔斯先生哼了一声。“她危险。”
 
 桑迪又气又糊涂，走出客厅上楼睡觉去了，却怎么也睡不着。他们凭什么那样议论他的朋友？再说，说她危险，是什么意思？说他要跟她惹出事来，是什么意思？说她因为她娘是厨娘、他要上大学，就想嫁给他，又是什么意思？
 
@@ -6233,11 +6045,11 @@ Pansetta hadn’t said a word to him about babies, or anything like that, but sh
 
 > Goes to your head like wine!
 ===Chinese===
-桑迪班上有个白人男孩跟一个意大利裔姑娘「惹出了事」，两家只好上少年法庭去了结，不过这事捂得严严实实，没声张出去。直到现在，桑迪也说不清楚跟姑娘「惹出事来」究竟是个什么意思。难道一个男的光送姑娘走回家、连门都没进，她就得生孩子吗？潘塞塔常请他进屋去坐，可他总得赶回城那头的铺子上工。他四点钟就该到店里——再说他也知道，人家母亲不在家就上门拜访一位年轻小姐，总归不大妥当。可这也未必就是坏事，不是吗？再说了，一个姑娘怎么能够生下孩子、明明不是他的还硬说是他的呢？为什么他不能跟坦皮大姨把这种事摆开了问个明白、得个清清楚楚的答复，偏要塞给他一本《人生之门》（The Doors of Life）那样啥也讲不明白的旧书呢？
+桑迪班上有个白人男孩跟一个意大利裔姑娘“惹出了事”，两家只好上少年法庭去了结，不过这事捂得严严实实，没声张出去。直到现在，桑迪也说不清楚跟姑娘“惹出事来”究竟是个什么意思。难道一个男的光送姑娘走回家、连门都没进，她就得生孩子吗？潘塞塔常请他进屋去坐，可他总得赶回城那头的铺子上工。他四点钟就该到店里——再说他也知道，人家母亲不在家就上门拜访一位年轻小姐，总归不大妥当。可这也未必就是坏事，不是吗？再说了，一个姑娘怎么能够生下孩子、明明不是他的还硬说是他的呢？为什么他不能跟坦皮大姨把这种事摆开了问个明白、得个清清楚楚的答复，偏要塞给他一本《人生之门》（The Doors of Life）那样啥也讲不明白的旧书呢？
 
 潘塞塔可从来没跟他说过一句关于孩子的话，或者那一类的事，不过在萨迪·巴特勒家的圣诞晚会上，她让他吻过一回，还让他把她抱坐在膝上过。嚯，她可真会吻——还吻那么老半天！就算她真逼他娶她，他也不在乎，只是他想先出去闯闯世界。要是妈妈这会儿捎信来接他，他倒愿意上芝加哥去。坦皮大姨脾气太坏，又太讲究规矩。他的朋友她一个都不喜欢，台球厅她更是恨透了。可一个小伙子不去台球厅，还能上哪儿玩去？谁乐意上米切尔家那种高门大户去干坐着受罪，瞧他们把卡鲁索（Caruso）的意大利语唱片一张张搁上新留声机？就算那台留声机像他们总不忘告诉你的一样，是全斯坦顿黑人里头最讲究的一台，桑迪也听腻了那种他们谁也听不懂的唱片。
 
-「可这是歌剧呀！」他们说。好吧，兴许是歌剧，可他觉着他爸爸和哈丽雅特从前唱得比这好。他们唱的歌也比这好听。有一支是这样的：
+“可这是歌剧呀！”他们说。好吧，兴许是歌剧，可他觉着他爸爸和哈丽雅特从前唱得比这好。他们唱的歌也比这好听。有一支是这样的：
 
 > 爱情啊，爱情啊，漫不经心的爱情——
 
@@ -6250,11 +6062,11 @@ Pansetta hadn’t said a word to him about babies, or anything like that, but sh
 
 Let ’em talk! Sandy liked Pansetta anyhow.﻿ ﻿… But maybe his Aunt Tempy was right! Maybe he had better stop walking home with her. He didn’t want to “get in trouble” and not be able to travel to Chicago some time, where his mother was. Maybe he could go to Chicago next summer if he began to save his money now. He wanted to see the big city, where the buildings were like towers, the trains ran overhead, and the lake was like a sea. He didn’t want to “get in trouble” with Pansetta even if he did like her. Besides, he had to live with Tempy for a while yet and he hated to be quarrelling with his aunt all the time. He’d stop going to the pool hall so much and stay home at night and study.﻿ ﻿… But, heck! it was too beautiful out of doors to stay in the house﻿—especially since spring had come!
 ===Chinese===
-「兴许我是真的爱上潘塞塔了。……可她要是以为能哄着我、趁我还没像我爸那样把全世界逛个遍就结婚，那她可打错了算盘，」桑迪想。「她糊弄不了我，这小子可糊弄不了！」随即他又立刻懊悔起来，懊悔自己竟让坦皮那些含沙射影的话搅乱了心思。
+“兴许我是真的爱上潘塞塔了。……可她要是以为能哄着我、趁我还没像我爸那样把全世界逛个遍就结婚，那她可打错了算盘，”桑迪想。“她糊弄不了我，这小子可糊弄不了！”随即他又立刻懊悔起来，懊悔自己竟让坦皮那些含沙射影的话搅乱了心思。
 
-「漂亮的脸蛋娃娃似的潘塞塔！嗐，她才不会耍花招哄骗谁呢。她要是想让我爱她，她自会让我爱，可她绝不会算计一个小伙子。反正她也不会让我那样地爱她——不像坦皮影射的那种。嚯，坦皮大姨说那种话，可真难听！……可巴斯特说她会的。……唉，他说起姑娘来老是那副腔调！他说女人没一个好东西——好像他多懂似的！吉米·莱恩还说白人女人比有色女人更坏——可旅馆里干活的男孩们个个都这么说。」
+“漂亮的脸蛋娃娃似的潘塞塔！嗐，她才不会耍花招哄骗谁呢。她要是想让我爱她，她自会让我爱，可她绝不会算计一个小伙子。反正她也不会让我那样地爱她——不像坦皮影射的那种。嚯，坦皮大姨说那种话，可真难听！……可巴斯特说她会的。……唉，他说起姑娘来老是那副腔调！他说女人没一个好东西——好像他多懂似的！吉米·莱恩还说白人女人比有色女人更坏——可旅馆里干活的男孩们个个都这么说。”
 
-随他们说去！桑迪反正喜欢潘塞塔。……可兴许坦皮大姨是对的！兴许他还是不再送她回家为好。他可不想「惹出事来」，落得日后去不成芝加哥——他妈妈在那儿呢。要是这会儿就开始攒钱，兴许明年夏天他就能上芝加哥去。他想看看那座大城市，那儿的楼房像塔一样，火车在高架上跑，湖大得像海。就算他真喜欢潘塞塔，他也不想跟她「惹出事来」。再说，他还得在坦皮家住上一阵子，他不愿意成天跟大姨怄气。他要少去台球厅，晚上待在家里念书。……可是，见鬼！外头天色这么好，关在屋里多憋得慌——何况春天已经来了！
+随他们说去！桑迪反正喜欢潘塞塔。……可兴许坦皮大姨是对的！兴许他还是不再送她回家为好。他可不想“惹出事来”，落得日后去不成芝加哥——他妈妈在那儿呢。要是这会儿就开始攒钱，兴许明年夏天他就能上芝加哥去。他想看看那座大城市，那儿的楼房像塔一样，火车在高架上跑，湖大得像海。就算他真喜欢潘塞塔，他也不想跟她“惹出事来”。再说，他还得在坦皮家住上一阵子，他不愿意成天跟大姨怄气。他要少去台球厅，晚上待在家里念书。……可是，见鬼！外头天色这么好，关在屋里多憋得慌——何况春天已经来了！
 
 ===Original===
 Through his open window, as he lay in bed after Tempy’s tirade about the girl, he could see the stars and the tops of the budding maple-trees. A cool earth-smelling breeze lifted the white curtains, scattering the geometry papers that he had left lying on his study table. He got out of bed to pick up the papers and put them away, and stood for a moment in his pyjamas looking out of the window at the roofs of the houses and the tops of the trees under the night sky.
@@ -6265,7 +6077,7 @@ The next day after school he walked nearly home with Pansetta as usual, although
 ===Chinese===
 坦皮数落完那姑娘之后，他躺在床上，从敞开的窗口望得见星星，望得见正在抽芽的枫树的树梢。一阵带着泥土气息的凉风掀起白窗帘，吹散了他摊在书桌上的几何课作业纸。他下床把纸捡起来收好，穿着睡衣在窗前站了一会儿，望着夜空下人家的屋顶和树梢。
 
-「我要是有个兄弟就好了，」桑迪站在那儿想。「兴许我能跟他说说这些事，也就用不着自个儿想这么多。家里就你一个孩子，爸爸又老不着家，怪没意思的。……等我成了家，我要生一大帮孩子；那他们就不必孤零零地自己长大了。」
+“我要是有个兄弟就好了，”桑迪站在那儿想。“兴许我能跟他说说这些事，也就用不着自个儿想这么多。家里就你一个孩子，爸爸又老不着家，怪没意思的。……等我成了家，我要生一大帮孩子；那他们就不必孤零零地自己长大了。”
 
 第二天放学，他还是照旧陪潘塞塔走了差不多一路，虽然心里还转着坦皮那番话，可他还没打定主意要不要听大姨的。到了姑娘住的那片街区的拐角上，他把书递还给她。
 
@@ -6282,19 +6094,17 @@ The next day after school he walked nearly home with Pansetta as usual, although
 
 “Yes,” laughed Pansetta; “but I didn’t tell him you wouldn’t ever come in.”
 ===Chinese===
-「我这会儿得赶紧回铺子去了。就因为我迟到，普伦蒂斯老头那儿准堆着一打要送的活儿等着我呢。」
+“我这会儿得赶紧回铺子去了。就因为我迟到，普伦蒂斯老头那儿准堆着一打要送的活儿等着我呢。”
 
-「好吧，」潘塞塔用她那甜甜的小嗓音说。「真可惜，你不能下来到我家坐一会儿。哎，我说，你干吗不去旅馆干活呢？在那儿挣的不是更多吗？」
+“好吧，”潘塞塔用她那甜甜的小嗓音说。“真可惜，你不能下来到我家坐一会儿。哎，我说，你干吗不去旅馆干活呢？在那儿挣的不是更多吗？”
 
-「我猜是吧，」男孩答道。「可我大姨觉得我现在待的地方更好。」
+“我猜是吧，”男孩答道。“可我大姨觉得我现在待的地方更好。”
 
-「哦，」潘塞塔说。「是这样，昨晚我看见吉米·莱恩了，他在旅馆挣大钱呢。他想今天下午到学校那头来等我，我跟他说了不行。我说有你送我回家。」
+“哦，”潘塞塔说。“是这样，昨晚我看见吉米·莱恩了，他在旅馆挣大钱呢。他想今天下午到学校那头来等我，我跟他说了不行。我说有你送我回家。”
 
-「我是送的。」桑迪说。
+“我是送的。”桑迪说。
 
-「是呀，」潘塞塔笑了；「可我没告诉他，你压根儿从来不进我家的门。」
-
----
+“是呀，”潘塞塔笑了；“可我没告诉他，你压根儿从来不进我家的门。”
 
 ===Original===
 During the sunny spring weeks that followed, Sandy did not walk home with her any more after school. Having to go to work earlier was the excuse he gave, but at first Pansetta seemed worried and puzzled. She asked him if he was mad at her, or something, but he said he wasn’t. Then in a short time other boys were meeting her on the corner near the school, buying her cones when the ice-cream wagon passed, and taking her home in the afternoons. To see other fellows buying her ice-cream and walking home with her made Sandy angry, but it was his own fault, he thought. And he felt lonesome having no one to walk with after classes.
@@ -6316,11 +6126,11 @@ One Friday afternoon she left school with a great armful of books. They had to w
 
 “I’m going to see her right now,” he thought, “before I go home to supper. Gee, but I’m ashamed of the way I’ve treated her.”
 ===Chinese===
-「她就是个守旧的老黑圣公会徒，坦皮就是这么个人！她要我甩掉潘塞塔，就因为人家母亲不在邓巴惠斯特牌会（Dunbar Whist Club）里。嚯，我真替自己害臊。我是个下流坯，是个势利眼，就这号人，我要去赔个不是。」他这是在潜意识里重演他在印刷铺读过的一部英国小说里的场景：那位勋爵为了攀一位贵夫人，抛下了乡绅的千金，后来又回到初恋身边。「下流坯」和「势利眼」这两个词就此留在了桑迪的词汇里，不过这会儿他想的可不是那部小说。眼看着潘塞塔跟别的男孩走了三个星期的路，他真心相信自己错了，相信这一局里的反派婆娘正是坦皮。这事让他愁得不行；他打定主意，要想法子跟潘塞塔和好。
+“她就是个守旧的老黑圣公会徒，坦皮就是这么个人！她要我甩掉潘塞塔，就因为人家母亲不在邓巴惠斯特牌会（Dunbar Whist Club）里。嚯，我真替自己害臊。我是个下流坯，是个势利眼，就这号人，我要去赔个不是。”他这是在潜意识里重演他在印刷铺读过的一部英国小说里的场景：那位勋爵为了攀一位贵夫人，抛下了乡绅的千金，后来又回到初恋身边。“下流坯”和“势利眼”这两个词就此留在了桑迪的词汇里，不过这会儿他想的可不是那部小说。眼看着潘塞塔跟别的男孩走了三个星期的路，他真心相信自己错了，相信这一局里的反派婆娘正是坦皮。这事让他愁得不行；他打定主意，要想法子跟潘塞塔和好。
 
 一个星期五的下午，她抱了一大摞书出了校门。星期一要交一篇英文作文，她从学校图书馆借了几本书做参考。他本来可以上前替她抱书的，可他没有。他照旧上工去了——她出来的时候，街角上也没有别的有色男孩等她。这会儿，他一边打扫普伦蒂斯先生贺卡铺的后屋，一边想，自己这样怠慢人家，真想踹自己两脚。忽然他撂下手里正扫着的扫帚，抓起帽子就离开了铺子，因为想跟潘塞塔和好的念头前所未有地攫住了他，工作什么的他再也顾不上了。
 
-「我这会儿就去看她，」他想，「赶在回家吃晚饭前。嚯，我那样待她，真丢人。」
+“我这会儿就去看她，”他想，“赶在回家吃晚饭前。嚯，我那样待她，真丢人。”
 
 ===Original===
 On the way to Pansetta’s house the lawns looked fresh and green and on some of them tulips were blooming. The late afternoon sky was aglow with sunset. Little boys were out in the streets with marbles and tops, and little girls were jumping rope on the sidewalks. Workmen were coming home, empty dinner-pails in their hands, and a band of Negro laborers passed Sandy, singing softly together.
@@ -6331,9 +6141,9 @@ On the way to Pansetta’s house the lawns looked fresh and green and on some of
 ===Chinese===
 去潘塞塔家的路上，一片片草坪看着又鲜又绿，有几块草坪上郁金香开了。傍晚的天空燃着落日的红光。小男孩们在街上玩弹珠和陀螺，小姑娘们在人行道上跳绳。工人们拎着空饭盒往家走，一伙黑人劳工打桑迪身边走过，轻轻地齐声唱着歌。
 
-「我得赶紧，」男孩想。「快到我们家吃晚饭的点儿了。」他一口气跑到潘塞塔家——接着就犹豫起来了：进去？还是不进去？他为自己怠慢她的事又愧又窘。要不要装作本来就没打算拜访、径直走过去算了？万一她当面把门摔上呢！或者更糟，万一她开口留他坐一会儿呢！坐不坐？坦皮说过什么，如今都不要紧了。他要重新跟潘塞塔做朋友。他要让她知道，他仍旧喜欢她，仍旧想送她回家。可这话怎么开口呢？她会不会已经从窗口瞧见他了？要不他还是转身回去，星期一到学校再见她？
+“我得赶紧，”男孩想。“快到我们家吃晚饭的点儿了。”他一口气跑到潘塞塔家——接着就犹豫起来了：进去？还是不进去？他为自己怠慢她的事又愧又窘。要不要装作本来就没打算拜访、径直走过去算了？万一她当面把门摔上呢！或者更糟，万一她开口留他坐一会儿呢！坐不坐？坦皮说过什么，如今都不要紧了。他要重新跟潘塞塔做朋友。他要让她知道，他仍旧喜欢她，仍旧想送她回家。可这话怎么开口呢？她会不会已经从窗口瞧见他了？要不他还是转身回去，星期一到学校再见她？
 
-「不！我不是胆小鬼，」他给自己壮胆。「还怕一个姑娘！我就大步走上前廊去敲门！」可那小房子看着静悄悄的，窗子上的花边窗帘拉得严严实实。……他又敲了一回。兴许家里没人吧。……不，他听见里头有声响了。
+“不！我不是胆小鬼，”他给自己壮胆。“还怕一个姑娘！我就大步走上前廊去敲门！”可那小房子看着静悄悄的，窗子上的花边窗帘拉得严严实实。……他又敲了一回。兴许家里没人吧。……不，他听见里头有声响了。
 
 ===Original===
 Finally Pansetta peeped through the curtains of the glass in the front door. Then she opened the door and smiled surprisingly, her hair mussed and her creamy-brown skin pink from the warm blood pulsing just under the surface. Her eyes were dark and luminous, and her lips were moist and red.
@@ -6344,9 +6154,9 @@ Finally Pansetta peeped through the curtains of the glass in the front door. The
 ===Chinese===
 末了，潘塞塔从前门玻璃的窗帘后头往外张了张。接着她开了门，出人意料地笑了——她的头发乱蓬蓬的，奶油般棕色的皮肤透着粉红，那是温热的血液正在皮肤底下涌动。她的眼睛黑亮黑亮的，嘴唇湿润鲜红。
 
-「是桑迪！」她说着，转身朝前屋里头的什么人打了个招呼。
+“是桑迪！”她说着，转身朝前屋里头的什么人打了个招呼。
 
-「哦，进来吧，老伙计，」一个男孩的声音拿硬挤出来的客气腔喊道，桑迪看见吉米·莱恩坐在长沙发上，不自然地正着衣领。「一切都好啊，老哥们儿？」
+“哦，进来吧，老伙计，”一个男孩的声音拿硬挤出来的客气腔喊道，桑迪看见吉米·莱恩坐在长沙发上，不自然地正着衣领。“一切都好啊，老哥们儿？”
 
 ===Original===
 “All right,” Sandy stammered. “Say, Pansy, I﻿—I﻿—Do you know﻿—I mean, what is the subject we’re supposed to write on for English Monday? I must of forgotten to take it down.”
@@ -6355,11 +6165,11 @@ Finally Pansetta peeped through the curtains of the glass in the front door. The
 
 “No, thanks, I’ve﻿—I guess I got to get back to supper.”
 ===Chinese===
-「挺好，」桑迪结结巴巴地说。「哎，潘西，我——我——你知不知道——我是说，星期一英文课我们要写的那篇作文，题目是什么来着？我准是忘了记下来了。」
+“挺好，”桑迪结结巴巴地说。“哎，潘西，我——我——你知不知道——我是说，星期一英文课我们要写的那篇作文，题目是什么来着？我准是忘了记下来了。”
 
-「嗐，《莎士比亚的英格兰之旅》（A Trip to Shakespeare's England）呀。这题目多好记，傻瓜。你八成是睡着了。……坐一会儿吧？」
+“嗐，《莎士比亚的英格兰之旅》（A Trip to Shakespeare's England）呀。这题目多好记，傻瓜。你八成是睡着了。……坐一会儿吧？”
 
-「不了，谢谢，我——我估摸着得回去吃晚饭了。」
+“不了，谢谢，我——我估摸着得回去吃晚饭了。”
 
 ===Original===
 “Jesus!” cried Jimmy, jumping up from the sofa. “Is it that late? I’m due on bells at six o’clock. Wait a minute, Sandy, and I’ll walk up with you as far as the hotel. Boy, I’m behind time!” He picked up his coat from the floor, and Pansetta held it for him while he thrust his arms into the sleeves, glancing around meanwhile for his cap, which lay among the sofa-pillows. Then he kissed the girl carelessly on the lips as he slid one arm familiarly around her waist.
@@ -6368,9 +6178,9 @@ Finally Pansetta peeped through the curtains of the glass in the front door. The
 
 Jimmy Lane looked and acted as if he were much older than his companion, but Jimmy had been out of school several years, and hopping bells taught a fellow a great deal more about life than books did﻿—and also about women. Besides, he was supporting himself now, which gave him an air of independence that boys who still lived at home didn’t have.
 ===Chinese===
-「天哪！」吉米从沙发上一跃而起。「都这么晚了？六点我就该上铃当班了。等一下，桑迪，我跟你一道走到旅馆去。伙计，我要迟到了！」他从地板上拾起外衣，潘塞塔替他撑着，他把两条胳膊往袖子里一伸，眼睛还在四处找帽子——帽子就混在沙发垫子中间。然后他满不在乎地吻了吻姑娘的嘴唇，一条胳膊熟门熟路地滑过去搂住了她的腰。
+“天哪！”吉米从沙发上一跃而起。“都这么晚了？六点我就该上铃当班了。等一下，桑迪，我跟你一道走到旅馆去。伙计，我要迟到了！”他从地板上拾起外衣，潘塞塔替他撑着，他把两条胳膊往袖子里一伸，眼睛还在四处找帽子——帽子就混在沙发垫子中间。然后他满不在乎地吻了吻姑娘的嘴唇，一条胳膊熟门熟路地滑过去搂住了她的腰。
 
-「回见，宝贝儿，」他说，两个男孩便出了门。在门廊上，吉米点了根烟，把烟盒递给桑迪。
+“回见，宝贝儿，”他说，两个男孩便出了门。在门廊上，吉米点了根烟，把烟盒递给桑迪。
 
 吉米·莱恩的模样做派，看着比他的同伴老成得多——不过吉米离开学校已经好几年，应铃跑腿这一行教给人的世事，可比书本多得多——教给人的女人经也一样。再说，他如今自食其力，身上自有一股还住在家里吃爹妈的男孩们没有的独立气概。
 
@@ -6381,11 +6191,11 @@ When they had walked about a block, the bellboy said carelessly: “Pansetta can
 
 “Aw, boy, you’re lying,” Jimmy Lane returned. “Don’t try to hand me that kid stuff! You had her for a year, didn’t you?”
 ===Chinese===
-走出大约一个街区，茶房漫不经心地说：「潘塞塔这丫头，够带劲儿的吧？嗯，伙计？」
+走出大约一个街区，茶房漫不经心地说：“潘塞塔这丫头，够玩得开的吧？嗯，伙计？”
 
-「我不知道。」桑迪说。
+“我不知道。”桑迪说。
 
-「嗨，伙计，你撒谎，」吉米·莱恩回道。「少拿小孩子那套糊弄我！她跟了你一年了，对不对？」
+“嗨，伙计，你撒谎，”吉米·莱恩回道。“少拿小孩子那套糊弄我！她跟了你一年了，对不对？”
 
 ===Original===
 “Yes,” replied Sandy slowly, “but not like you mean.”
@@ -6396,13 +6206,13 @@ When they had walked about a block, the bellboy said carelessly: “Pansetta can
 
 Jimmy opened his mouth astonished. “What!” he exclaimed, “and her old lady out working till eight and nine every night! Say, Sandy, we’re friends, but you’re either just a big liar﻿—or else a God damn fool!” He threw his cigarette away and put both hands in his pockets. “Pansetta’s easy as hell, man!”
 ===Chinese===
-「是跟了一年，」桑迪慢吞吞地答道，「可不是你说的那个意思。」
+“是跟了一年，”桑迪慢吞吞地答道，“可不是你说的那个意思。”
 
-「少来这套，」吉米一口咬定。
+“少来这套，”吉米一口咬定。
 
-「不，说真的，我从没碰过她那样儿，」男孩说。「她家我从前也一次没来过。」
+“不，说真的，我从没碰过她那样儿，”男孩说。“她家我从前也一次没来过。”
 
-吉米惊讶得张大了嘴。「什么！」他叫起来，「她老娘天天夜里在外头帮工到八九点！我说桑迪，咱们是朋友，可你要么就是个天大的骗子——要么就是个天杀的大傻瓜！」他把烟一扔，两手插进裤兜。「潘塞塔这丫头，容易上手得很哪，伙计！」
+吉米惊讶得张大了嘴。“什么！”他叫起来，“她老娘天天夜里在外头帮工到八九点！我说桑迪，咱们是朋友，可你要么就是个天大的骗子——要么就是个天杀的大傻瓜！”他把烟一扔，两手插进裤兜。“潘塞塔这丫头，容易上手得很哪，伙计！”
 
 ## XXVIII Chicago / 二十八 芝加哥
 
@@ -6421,20 +6231,18 @@ In the stuffy coach papers littered the floor and the scent of bananas and human
 Annjee’s special-delivery letter had come that morning. Sandy had discovered it when he came home for lunch, and upon his return to the high school for the afternoon classes he went at once to the principal to inquire if he might be excused from the remaining days of the spring term.
 
 ===Chinese===
-> 我刚下了工回到家，累得很，可想趁这会儿有工夫、还不困，先给你写这封信。你是大孩子了，我想你也能帮衬我一把了。我不愿你再待在斯坦顿，给你坦皮大姨添累赘。她信里说，你近来夜里老往外跑，跑到大半夜，把她的话当耳旁风。你如今该守在娘身边了，因为你爹在法国吉凶如何，我也不知道，我身边就只剩你一个了。这仗打得可怕，死的人可多了。吉姆博伊从「那边」已经七个月没来一个字了，我愁得都要病了。我想法子在月底前把你要的路费寄给你，等六月放了学你就能动身。你攒下多少钱告诉我，剩下的我给你补上，好叫你来芝加哥，因为我借住在这儿的哈里斯先生（Mr. Harris）在卢普区（the Loop）一家大旅馆里当开电梯的头儿，他说七月里能把你安插进去。那对你是个好差事，兴许你省着点花，九月还能回去念书。我能帮就帮，可你也得帮着我点儿，因为我这日子也不大好过。我在一位有色太太的美发厅里做工，自个儿也学着做美发的手艺——洗头呀，拉直头发呀，脸上做做按摩呀，什么都学。可给有色人当伙计，真难伺候。金夫人（Madam King）是南边什么地方的人，这些南边的黑人，做派性情都跟咱们不一样，不过她倒像是挺喜欢我。哈里斯先生也是南边人，老家在一个叫巴吞鲁日的地方。他们家成天吃米饭。好了，我得搁笔了，巴望着很快能再见到你，因为我已经五年没瞧见我的孩子了。爱你，也问候坦皮。要乖，
+> 我刚下了工回到家，累得很，可想趁这会儿有工夫、还不困，先给你写这封信。你是大孩子了，我想你也能帮衬我一把了。我不愿你再待在斯坦顿，给你坦皮大姨添累赘。她信里说，你近来夜里老往外跑，跑到大半夜，把她的话当耳旁风。你如今该守在娘身边了，因为你爹在法国吉凶如何，我也不知道，我身边就只剩你一个了。这仗打得可怕，死的人可多了。吉姆博伊从“那边”已经七个月没来一个字了，我愁得都要病了。我想法子在月底前把你要的路费寄给你，等六月放了学你就能动身。你攒下多少钱告诉我，剩下的我给你补上，好叫你来芝加哥，因为我借住在这儿的哈里斯先生（Mr. Harris）在卢普区（the Loop）一家大旅馆里当开电梯的头儿，他说七月里能把你安插进去。那对你是个好差事，兴许你省着点花，九月还能回去念书。我能帮就帮，可你也得帮着我点儿，因为我这日子也不大好过。我在一位有色太太的美发厅里做工，自个儿也学着做美发的手艺——洗头呀，拉直头发呀，脸上做做按摩呀，什么都学。可给有色人当伙计，真难伺候。金夫人（Madam King）是南边什么地方的人，这些南边的黑人，做派性情都跟咱们不一样，不过她倒像是挺喜欢我。哈里斯先生也是南边人，老家在一个叫巴吞鲁日的地方。他们家成天吃米饭。好了，我得搁笔了，巴望着很快能再见到你，因为我已经五年没瞧见我的孩子了。爱你，也问候坦皮。要乖，
 > 你的娘，
 
 **安杰莉卡·罗杰斯**。
 
-一星期后，桑迪的母亲又来了一封信。这回是一封挂号的特快专递，信上说：「你要是马上动身，差事一到位就能上工。哈里斯先生说，星期六有个空缺，因为有个开电梯的孩子要辞工不干了。」足够付桑迪路费的一沓钞票，跟着从信封里抖落了出来。
+一星期后，桑迪的母亲又来了一封信。这回是一封挂号的特快专递，信上说：“你要是马上动身，差事一到位就能上工。哈里斯先生说，星期六有个空缺，因为有个开电梯的孩子要辞工不干了。”足够付桑迪路费的一沓钞票，跟着从信封里抖落了出来。
 
 长长的列车发出惊天动地的吱嘎声、摩擦声，还有车轮匀匀的哐当声，一路吼着穿过黑夜，朝芝加哥奔去。桑迪坐在普通车厢里，从兜里掏出安吉的那两封信——离开斯坦顿以来，这已经是他第十遍重读了。他简直不敢相信，此时此刻，自己当真是在去芝加哥的路上！
 
 闷罐似的车厢里，废纸扔得满地都是，一股香蕉和人脚丫子的气味弥漫全车。灯光昏暗，大半乘客都在绿呢硬背座椅里打瞌睡，唯独桑迪还醒着。平生头一回坐整夜的火车，那份激动，加上对大城市的种种梦想和盼头，叫一个十六岁的孩子怎么也睡不踏实——虽说旁边那人早就鼾声如雷了。
 
 安吉那封特快信是当天早上到的。桑迪回家吃午饭时才发现；下午回中学上课，他就径直去找校长，问春季学期剩下的日子能不能准他的假。
-
----
 
 ===Original===
 “Let me see! Your record’s pretty good, isn’t it, Rodgers?” said Professor Perkins looking over his glasses at the young colored fellow standing before him. “Going to Chicago, heh? Well, I guess we can let you transfer and give you full credit for this year’s work without your waiting here for the examinations﻿—there are only ten days or so of the term remaining. You are an honor student and would get through your exams all right. Now, if you’ll just send us your address when you get to Chicago, we’ll see that you get your report.﻿ ﻿… Intending to go to school there, are you?﻿ ﻿… That’s right! I like to see your people get ahead.﻿ ﻿… Well, good luck to you, James.” The old gentleman rose and held out his hand.
@@ -6448,17 +6256,15 @@ Stanton, Sandy’s Kansas home, was back in the darkness, and the train sped tow
 “I’m going now!” thought Sandy. “Chicago now!”
 
 ===Chinese===
-「让我想想！你的成绩单挺不错的，是不是，罗杰斯？」珀金斯教授（Professor Perkins）的目光越过镜片，落在站在他面前的这个有色小伙子身上。「要去芝加哥了，呃？好，我看我们可以让你转学，这一学年的功课照数给你记学分，不必留在这儿等考试了……学期统共也只剩十天上下了。你是个优等生，考试对你不在话下。这样吧，你到了芝加哥，把地址给我们寄来，成绩单我们保管给你寄到。……打算在那边接着念书，是吧？……这就对了！我很乐意看到你们的人往前奔。……好吧，祝你好运，詹姆斯。」老先生站起身来，伸出了手。
+“让我想想！你的成绩单挺不错的，是不是，罗杰斯？”珀金斯教授（Professor Perkins）的目光越过镜片，落在站在他面前的这个有色小伙子身上。“要去芝加哥了，呃？好，我看我们可以让你转学，这一学年的功课照数给你记学分，不必留在这儿等考试了……学期统共也只剩十天上下了。你是个优等生，考试对你不在话下。这样吧，你到了芝加哥，把地址给我们寄来，成绩单我们保管给你寄到。……打算在那边接着念书，是吧？……这就对了！我很乐意看到你们的人往前奔。……好吧，祝你好运，詹姆斯。”老先生站起身来，伸出了手。
 
-「真是个好老头儿，」桑迪想。「弗赖小姐也是位好老师！有些白人确实挺好，没说的！他们也不个个都刻薄。……嗬，普伦蒂斯老头见俺辞了他那儿的活儿，还挺舍不得的。他说俺是他那儿使过的最好的孩子，虽说俺偶尔也迟到一两回。可离开斯坦顿，俺不心疼。嗬，芝加哥准棒极了！能躲开坦皮家，俺甭提多高兴。她管人管得太死啦！」
+“真是个好老头儿，”桑迪想。“弗赖小姐也是位好老师！有些白人确实挺好，没说的！他们也不个个都刻薄。……嗬，普伦蒂斯老头见俺辞了他那儿的活儿，还挺舍不得的。他说俺是他那儿使过的最好的孩子，虽说俺偶尔也迟到一两回。可离开斯坦顿，俺不心疼。嗬，芝加哥准棒极了！能躲开坦皮家，俺甭提多高兴。她管人管得太死啦！”
 
-可是坦皮眼看外甥要走，心里并不好受。尽管近来她几乎夜夜数落他的行止，尽管他到底也没长成她理想中的模范青年，她却实实在在疼上这孩子了。倒不是说他坏，可他本可以好出多少去呀！她原想给白人街坊们看看一个十全十美的有色男孩——这样的男孩，自然嘴里不带俚语，不恋台球厅，也没有那些不合圣公会体统的做派。坦皮给过桑迪一个个机会，让他在最上等的有色人交际圈里走动，他却没有领情。话虽如此，给他收拾火车上吃的饭食时，她还是掉了几滴眼泪。她能做的都做了。他是个模样周正的孩子，人也相当聪明。如今他既然要去投奔母亲，那好吧——「我只能盼着芝加哥别把你带坏了，」她说。「那是个邪恶的城市！再见，詹姆斯。记住我一直想教给你的话。把腰杆挺得直直的，让人一看就知道你是个人物！」
+可是坦皮眼看外甥要走，心里并不好受。尽管近来她几乎夜夜数落他的行止，尽管他到底也没长成她理想中的模范青年，她却实实在在疼上这孩子了。倒不是说他坏，可他本可以好出多少去呀！她原想给白人街坊们看看一个十全十美的有色男孩——这样的男孩，自然嘴里不带俚语，不恋台球厅，也没有那些不合圣公会体统的做派。坦皮给过桑迪一个个机会，让他在最上等的有色人交际圈里走动，他却没有领情。话虽如此，给他收拾火车上吃的饭食时，她还是掉了几滴眼泪。她能做的都做了。他是个模样周正的孩子，人也相当聪明。如今他既然要去投奔母亲，那好吧——“我只能盼着芝加哥别把你带坏了，”她说。“那是个邪恶的城市！再见，詹姆斯。记住我一直想教给你的话。把腰杆挺得直直的，让人一看就知道你是个人物！”
 
 斯坦顿——桑迪的堪萨斯老家——已经落在身后的黑暗里，列车正朝那个大都会飞驰而去：全中西部的小镇男孩，个个都想去那儿。
 
-「俺这就走啦！」桑迪想。「这就去芝加哥啦！」
-
----
+“俺这就走啦！”桑迪想。“这就去芝加哥啦！”
 
 ===Original===
 A few weeks past he had gone to see Sister Johnson, who was quite feeble with the rheumatism. As she sat in the corner of her kitchen smoking a corncob pipe, no longer able to wash clothes, but still able to keep up a rapid flow of conversation, she told him all the news.
@@ -6474,15 +6280,13 @@ Sandy liked to listen to the rambling talk of old colored folks. “I guess ther
 ===Chinese===
 动身前几个星期，他去看望了约翰逊姊妹。老太太风湿缠身，身子骨已经很虚弱了。她坐在厨房角落里抽着玉米芯烟斗，衣裳已经洗不动了，一张嘴却还跟从前一样利索，滔滔不断地把各样新闻讲给他听。
 
-「汤姆呢，还在银行里守着锅炉烧火，捎带着打个杂。……薇莉-梅呢，俺琢磨着你也晓得了，打算下个月嫁人，嫁给莫斯·詹金斯（Mose Jenkins）。俺跟她说，年纪轻轻的，顶好还单着，可她把俺的话当耳旁风。哼嗯！随她去！……你可听说了？怀特赛德姊妹家的闺女，把第三任丈夫领回娘家来住了——还捎带头一任丈夫的五个娃儿！如今这些丫头们，心里哪还有老人家。怀特赛德姊妹说，要不是她心里头是个基督徒，她真当不住这个！……俺跟薇莉-梅说，她顶好别往俺这儿领什么丈夫来一块儿住——敢领来，俺就把他撵出去！这些个大男人，跑到女人身上吃住，也不嫌臊得慌。」
+“汤姆呢，还在银行里守着锅炉烧火，捎带着打个杂。……薇莉-梅呢，俺琢磨着你也晓得了，打算下个月嫁人，嫁给莫斯·詹金斯（Mose Jenkins）。俺跟她说，年纪轻轻的，顶好还单着，可她把俺的话当耳旁风。哼嗯！随她去！……你可听说了？怀特赛德姊妹家的闺女，把第三任丈夫领回娘家来住了——还捎带头一任丈夫的五个娃儿！如今这些丫头们，心里哪还有老人家。怀特赛德姊妹说，要不是她心里头是个基督徒，她真当不住这个！……俺跟薇莉-梅说，她顶好别往俺这儿领什么丈夫来一块儿住——敢领来，俺就把他撵出去！这些个大男人，跑到女人身上吃住，也不嫌臊得慌。”
 
-老太太絮絮说着，桑迪想起外婆，望着窗外隔壁那座房子出了神——他从前跟着黑格外婆住的就是那座房子。几个小孩子正在后院里疯跑疯叫，是坦皮把房子租出去的那家南方人的孩子。……至今还握着第二座房子的德·卡特夫人，当上了社团妇女界的全国大典官，会里许多会员家的墙上，如今都挂起一张她一身大礼服的照片，题着「愿主恩与您同在」，落款是：「范妮·罗莎莉·德·卡特夫人（Madam Fannie Rosalie de Carter）」。
+老太太絮絮说着，桑迪想起外婆，望着窗外隔壁那座房子出了神——他从前跟着黑格外婆住的就是那座房子。几个小孩子正在后院里疯跑疯叫，是坦皮把房子租出去的那家南方人的孩子。……至今还握着第二座房子的德·卡特夫人，当上了社团妇女界的全国大典官，会里许多会员家的墙上，如今都挂起一张她一身大礼服的照片，题着“愿主恩与您同在”，落款是：“范妮·罗莎莉·德·卡特夫人（Madam Fannie Rosalie de Carter）”。
 
-「她还没发迹的时候，就是普普通通一个老罗丝·卡特，」约翰逊姊妹替邻居这一长串名字解释道。「这些个女人哪，娘老子给起的名字本是简哪、玛丽呀、科拉呀，手里一稍有俩钱，就把名字改成珍妮特啦、玛丽安娜啦、科琳娜啦，总要比原先那个花哨些。薇莉-梅说，她要把名字改成威莱塔-梅奥拉，俺告诉她，她敢改俺就揍她——多大岁数都照揍不误！」
+“她还没发迹的时候，就是普普通通一个老罗丝·卡特，”约翰逊姊妹替邻居这一长串名字解释道。“这些个女人哪，娘老子给起的名字本是简哪、玛丽呀、科拉呀，手里一稍有俩钱，就把名字改成珍妮特啦、玛丽安娜啦、科琳娜啦，总要比原先那个花哨些。薇莉-梅说，她要把名字改成威莱塔-梅奥拉，俺告诉她，她敢改俺就揍她——多大岁数都照揍不误！”
 
-桑迪就爱听有色老人家们这种想到哪儿说到哪儿的话。「俺琢磨着，芝加哥那儿这号人怕是不多了，」他一面想，一面把两条长腿盘收回绿呢座椅底下。「俺还是想法子睡一觉吧——离天亮还早着呢。」
-
----
+桑迪就爱听有色老人家们这种想到哪儿说到哪儿的话。“俺琢磨着，芝加哥那儿这号人怕是不多了，”他一面想，一面把两条长腿盘收回绿呢座椅底下。“俺还是想法子睡一觉吧——离天亮还早着呢。”
 
 ===Original===
 Although it was not yet June, the heat was terrific when, with the old bags that Tempy had given him, Sandy got out of the dusty train in Chicago and walked the length of the sheds into the station. He caught sight of his mother waiting in the crowd, a fatter and much older woman than he had remembered her to be; and at first she didn’t know him among the stream of people coming from the train. Perhaps, unconsciously, she was looking for the little boy she left in Stanton; but Sandy was taller than Annjee now and he looked quite a young man in his blue serge suit with long trousers. His mother threw both plump arms around him and hugged and kissed him for a long time.
@@ -6502,11 +6306,9 @@ But Sandy was not thinking of his mother as they rode uptown on the streetcar. H
 
 可是电车一路走着，桑迪心里想的并不是母亲。他望着窗外，沿街尽是一大片一大片灰扑扑的脏仓库。他没料到大城市竟是这样单调、这样丑陋，心里隐隐地失望起来。没有高楼入云，没有美梦成真！他原先怀抱的那些叫人心颤的壮丽景象都上哪儿去了？藏在尘土飞扬的街道里了？藏在那些又长又燥热的胡同深处了？——透过那些胡同，他远远能望见高架铁道的轨道。
 
-「电车是慢点儿，可我还没坐惯那些高架线呢，」安吉搜肠刮肚地找话说。「我老琢磨着，那些高架电车说不定哪会儿就会从上头掉下来。它们跑得多快呀！」
+“电车是慢点儿，可我还没坐惯那些高架线呢，”安吉搜肠刮肚地找话说。“我老琢磨着，那些高架电车说不定哪会儿就会从上头掉下来。它们跑得多快呀！”
 
-「俺倒宁愿坐那个，」桑迪说，一面望着地面上火柴盒似的成排公寓和灰溜溜的胡同。没有树，没有院子，没有他在家乡看惯的草地；可话又说回来，紧巴着人行道的那些冷清清的仓库、寒碜的铺子，也谈不上有什么气派、有什么好看。不过渐渐地，这条街开始带上种族的面目，黑黢黢地活泛起来。黑人们蓬着头从窗口探出身来，或是叉着腿坐在门口扇风，穿着和服式晨衣聊天，套着工装裤懒懒散散地晃悠——他们越来越多地融进了这幅流动的街景。
-
----
+“俺倒宁愿坐那个，”桑迪说，一面望着地面上火柴盒似的成排公寓和灰溜溜的胡同。没有树，没有院子，没有他在家乡看惯的草地；可话又说回来，紧巴着人行道的那些冷清清的仓库、寒碜的铺子，也谈不上有什么气派、有什么好看。不过渐渐地，这条街开始带上种族的面目，黑黢黢地活泛起来。黑人们蓬着头从窗口探出身来，或是叉着腿坐在门口扇风，穿着和服式晨衣聊天，套着工装裤懒懒散散地晃悠——他们越来越多地融进了这幅流动的街景。
 
 ===Original===
 “This is State Street,” said Annjee. “They call it the Black Belt. We have to get off in a minute. You got your suitcase?”
@@ -6522,19 +6324,17 @@ They went down the completely dark hall on the second floor, and his mother open
 “It’s nice, mama,” Sandy said, but he had to repeat his statement twice, because another L train thundered past so that he couldn’t hear his own words as he uttered them. “It’s awful nice, mama!”
 
 ===Chinese===
-「这就是州街（State Street），」安吉说。「人家管这一带叫黑人地带（Black Belt）。咱们一会儿就得下车。你的手提箱在手上吧？」
+“这就是州街（State Street），”安吉说。“人家管这一带叫黑带区（Black Belt）。咱们一会儿就得下车。你的手提箱在手上吧？”
 
 她拉了铃，到三十七街，两人下了车，走到瓦巴什大道（Wabash Avenue）上。安吉登上那方小门廊，里头一片荫凉，真是求之不得；她掏出钥匙开前门的当儿，桑迪坐在台阶上，拿一条脏手绢抹着脑门。屋里的门厅昏昏沉沉的，一股生发油味儿，还混着蒸圆白菜的味儿。
 
-「我猜哈里斯太太这会儿在厨房，」安吉说。「来——咱们上楼，我领你看看咱们的屋子。我寻思娘儿俩先挤在一块儿住着，等宽裕些再说。你还能跟娘一块儿睡，是不是？」
+“我猜哈里斯太太这会儿在厨房，”安吉说。“来——咱们上楼，我领你看看咱们的屋子。我寻思娘儿俩先挤在一块儿住着，等宽裕些再说。你还能跟娘一块儿睡，是不是？”
 
 二楼上，他们摸黑走过一条全黑的前廊，母亲推开一扇门，里面是间后屋，两扇窗正对着胡同，高架铁道近得就在眼前——一列往城里去的火车忽然从上面冲过，吼声震耳欲聋，整座房子都跟着颤，窗框哗啦啦地响。屋里有一张带白瓷盆和白水壶的洗脸架，安吉的衣箱，一把椅子，一张铜床；床上铺了新床罩，枕套浆得挺挺的——都是为迎接桑迪的到来。
 
-「瞧，」安吉说。「咱们俩住，地方尽够，还能省下一份房租。没有衣柜，可在门背后多钉几个钉子也就行了。有两扇窗，这么热的晚上，风也透得足。」
+“瞧，”安吉说。“咱们俩住，地方尽够，还能省下一份房租。没有衣柜，可在门背后多钉几个钉子也就行了。有两扇窗，这么热的晚上，风也透得足。”
 
-「挺好，妈，」桑迪说。可这话他只得一说再说，因为又一列高架电车轰隆隆碾过，话出了口，连他自己都听不见。「真是好得很呐，妈！」
-
----
+“挺好，妈，”桑迪说。可这话他只得一说再说，因为又一列高架电车轰隆隆碾过，话出了口，连他自己都听不见。“真是好得很呐，妈！”
 
 ===Original===
 He took off his coat and sat down on the trunk between the two windows. Annjee came over and kissed him, rubbing her hand across his crinkly brown hair.
@@ -6550,15 +6350,13 @@ When they came back to the house that evening, Sandy was introduced to Mrs. Har
 ===Chinese===
 他脱了外衣，在两扇窗之间的衣箱上坐下。安吉走过来亲了亲他，一只手在他那头褐色鬈发上来回摩挲。
 
-「嗬，你如今是个大小伙子了。……娘的娃娃——穿上长裤了。还这么俊，跟你爸一个模子刻的！」洗脸架一角插着吉姆博伊的照片——一张穿军装的明信片相片，相片上他一脸孩子气，又神气得很，是他那一连开拔去法国之前从训练营寄回来的。「可我没工夫坐在这儿疼你了，桑迪，哪怕你才刚到。我得赶回美发厅挣钱去。」
+“嗬，你如今是个大小伙子了。……娘的娃娃——穿上长裤了。还这么俊，跟你爸一个模子刻的！”洗脸架一角插着吉姆博伊的照片——一张穿军装的明信片相片，相片上他一脸孩子气，又神气得很，是他那一连开拔去法国之前从训练营寄回来的。“可我没工夫坐在这儿疼你了，桑迪，哪怕你才刚到。我得赶回美发厅挣钱去。”
 
 于是安吉又上工去了——她统共只歇了接火车这一会儿工夫——桑迪往床上一躺，把个火热的下午睡了个透。那天傍晚，娘儿俩上馆子吃晚饭，算是犒劳；安吉对着廉价的菜单仔细掂量，好叫账单别太大。
 
-「可你别当这是常例。咱们吃不起这个，」她说。「我都是把东西买了带回家，在屋里的煤油炉上做着吃，往衣箱上铺几张纸就当桌子。上馆子吃这顿晚饭，是专为你接风的。」
+“可你别当这是常例。咱们吃不起这个，”她说。“我都是把东西买了带回家，在屋里的煤油炉上做着吃，往衣箱上铺几张纸就当桌子。上馆子吃这顿晚饭，是专为你接风的。”
 
 那天晚上回到住处，桑迪被引见给房东哈里斯太太，还有她那位开电梯的领班丈夫——旅馆里那份差事，就指望他来安插。
-
----
 
 ===Original===
 “That’s a fine-looking boy you got there, Mis’ Rodgers,” he said, appraising Sandy. “He’ll do pretty well for one of them main lobby cars, since we don’t use nothing but first-class intelligent help down where I am, like I told you. And we has only the best class o’ white folks stoppin’ there, too.﻿ ﻿… Be up at six in the mornin’, buddy, and I’ll take you downtown with me.”
@@ -6572,17 +6370,15 @@ At the corner Sandy stopped and looked around to be sure of his bearings when he
 “Nice evening?” said a small yellow man with a womanish kind of voice, smiling at Sandy.
 
 ===Chinese===
-「你养的这个小子，模样真不赖哩，罗杰斯太太，」他一面打量桑迪一面说。「让他管正门大堂那几部电梯，保管使得住。我早跟你说过的，俺们那块儿用的，都是头一等、有脑子的帮手，别的概不留用。俺们那儿落脚的白人，也都是最上等的一路人。……明儿早上六点起来，小家伙，俺带你进城。」
+“你养的这个小子，模样真不赖哩，罗杰斯太太，”他一面打量桑迪一面说。“让他管正门大堂那几部电梯，保管使得住。我早跟你说过的，俺们那块儿用的，都是头一等、有脑子的帮手，别的概不留用。俺们那儿落脚的白人，也都是最上等的一路人。……明儿早上六点起来，小家伙，俺带你进城。”
 
 安吉累了，两人便上楼回到后屋，点亮了床头上方的煤气灯。可高架电车一趟一趟地吼，话说得断断续续；每一长串车厢轰隆隆碾过，桑迪都要吓一跳。他还没习惯这个，也没习惯这座城市浩大的嗡嗡声——这声音落进小镇长大的耳朵里，实在陌生。他还想出去转一转，夜里在街上走上几个来回，看看这些街道到底是什么模样。
 
-「那你想去就去吧，」母亲说，「可别忘了这儿的门牌号码。我躺一躺，等你回来，我大概还醒着。要不，门廊上总有人坐着，门也开着。」
+“那你想去就去吧，”母亲说，“可别忘了这儿的门牌号码。我躺一躺，等你回来，我大概还醒着。要不，门廊上总有人坐着，门也开着。”
 
 在街角，桑迪站住脚，四下里张望，认好回头认路的标记。他心里记下了那块打切斯特菲尔德（Chesterfields）香烟广告的招牌，还有那座外头木楼梯破破烂烂的木板房。街上，几个孩子在弧光灯底下跳房子。有个人在他身边站住了。
 
-「晚上真好啊，嗯？」一个浅肤色的小个子男人开了口，嗓音带点儿女人腔，冲着桑迪直笑。
-
----
+“晚上真好啊，嗯？”一个浅肤色的小个子男人开了口，嗓音带点儿女人腔，冲着桑迪直笑。
 
 ===Original===
 “Yes,” said the boy, starting across the street, but the stranger followed him, offering Pall Malls. He smelled of perfume, and his face looked as though it had been powdered with white talcum as he lit a tiny pocket-lighter.
@@ -6598,19 +6394,17 @@ At the corner Sandy stopped and looked around to be sure of his bearings when he
 “Oh, out west where the girls are raring to go! I know! Just like wild horses out there﻿—so passionate, aren’t they?”
 
 ===Chinese===
-「嗯。」男孩应了一声，抬脚往街对面走，那生人却跟了上来，递上帕尔马尔（Pall Malls）香烟。他身上一股香水味，掏出一只小小的打火机点烟时，那张脸看着像扑了一层白爽身粉。
+“嗯。”男孩应了一声，抬脚往街对面走，那生人却跟了上来，递上帕尔马尔（Pall Malls）香烟。他身上一股香水味，掏出一只小小的打火机点烟时，那张脸看着像扑了一层白爽身粉。
 
-「外地来的？」那软软的声音咕哝着，替桑迪点着了烟。
+“外地来的？”那软软的声音咕哝着，替桑迪点着了烟。
 
-「俺从斯坦顿来。」他答道，心里巴不得这人别跟着自己走。
+“俺从斯坦顿来。”他答道，心里巴不得这人别跟着自己走。
 
-「啊，肯塔基，」喷香水的家伙欢叫起来。「我到过那儿。那城里的女人不错，嗯？」
+“啊，肯塔基，”喷香水的家伙欢叫起来。“我到过那儿。那城里的女人不错，嗯？”
 
-「那可不是肯塔基，」桑迪分辩道。「是堪萨斯。」
+“那可不是肯塔基，”桑迪分辩道。“是堪萨斯。”
 
-「哦，大西部呀，那儿的姑娘一个个急得跟什么似的！我知道！就跟野马一个样——火辣辣的，是不是？」
-
----
+“哦，大西部呀，那儿的姑娘一个个急得跟什么似的！我知道！就跟野马一个样——火辣辣的，是不是？”
 
 ===Original===
 “I guess so,” Sandy ventured. The powdered voice was softly persistent.
@@ -6626,19 +6420,17 @@ But Sandy was beginning to understand. A warm sweat broke out on his neck and fo
 “He thinks I’m dumb,” thought Sandy, “but I’m wise to him!” Yet he wondered what such men did with the boys who accompanied them. Curious, he’d like to find out﻿—but he was afraid; so at the next corner he turned and started rapidly towards State Street, but the queer fellow kept close beside him, begging.
 
 ===Chinese===
-「大概是吧。」桑迪试着搭了一句。那副扑粉的嗓音，软软地缠着人不放。
+“大概是吧。”桑迪试着搭了一句。那副扑粉的嗓音，软软地缠着人不放。
 
-「哎，小家伙，」那声音又轻又滑地耳语着，碰了碰男孩的胳膊，「听着，我屋里藏着几张顶呱呱的法国画片——光身子的女人，什么都有！想不想上来看看？」
+“哎，小家伙，”那声音又轻又滑地耳语着，碰了碰男孩的胳膊，“听着，我屋里藏着几张顶呱呱的法国画片——光身子的女人，什么都有！想不想上来看看？”
 
-「不，」桑迪说，脚下加快了。「俺还有地方要去。」
+“不，”桑迪说，脚下加快了。“俺还有地方要去。”
 
-「可我住的屋子就在拐角上呀，」那声音缠住不放。「来坐坐嘛。你是个可人的小家伙，你自己知道不？听着，别走这么快。站住，让我跟你说说话。」
+“可我住的屋子就在拐角上呀，”那声音缠住不放。“来坐坐嘛。你是个可人的小家伙，你自己知道不？听着，别走这么快。站住，让我跟你说说话。”
 
 可桑迪渐渐咂摸出味儿来了。脖子上、脑门上，沁出一层热汗。在斯坦顿的台球厅里，他有时听人们说起过那路邪门的怪家伙——在街上拦住男孩子，连哄带骗往自己屋里拽。
 
-「他当俺是个傻小子，」桑迪想，「可俺把他看透了！」话虽这么说，这种男人会把跟他们走的男孩怎么样，他还真纳闷，好奇得想弄个明白——可他害怕；于是到了下一个街角，他一拐弯，快步朝州街奔去，那怪家伙却紧紧贴在旁边，一路央告。
-
----
+“他当俺是个傻小子，”桑迪想，“可俺把他看透了！”话虽这么说，这种男人会把跟他们走的男孩怎么样，他还真纳闷，好奇得想弄个明白——可他害怕；于是到了下一个街角，他一拐弯，快步朝州街奔去，那怪家伙却紧紧贴在旁边，一路央告。
 
 ===Original===
 “… and we’ll have a nice time.﻿ ﻿… I got wine in the room, if you want some, and a vic, too.”
@@ -6654,19 +6446,17 @@ But suddenly the man was no longer beside him﻿—for Sandy commenced to run. O
 “Gee, that’s nice,” panted Sandy, grinning as he stood looking at the pictures in front of the vaudeville house, while hundreds of dark people passed up and down on the sidewalk behind him. Lots of folks were going into the theatre, laughing and pushing, for one of the great blues-singing Smiths was appearing there. Sandy walked towards the ticket-booth to see what the prices were.
 
 ===Chinese===
-「……咱们会痛痛快快玩一场的。……屋里还有酒，你想喝就喝，还有一架留声机呢。」
+“……咱们会痛痛快快玩一场的。……屋里还有酒，你想喝就喝，还有一架留声机呢。”
 
-「滚开，行不行！」
+“滚开，行不行！”
 
 他们到了州街。这儿灯火通明，行人来来往往，就没个断的时候。那家伙一脸急切，桑迪如今看得清清楚楚。
 
-「听着，小家伙……你……」
+“听着，小家伙……你……”
 
-可忽然之间，那人已经不在他身边了——桑迪撒腿跑起来了。在灯彩通明的大街上，一阵惊惶攫住了他。他必须躲开肩头这张扑粉的脸。那呜呜咽咽的嗓音叫他心里发呕——他自己几乎都没觉出来，两条腿已经在道边的人群里飞快地左躲右闪。等跑到两个街区开外、在莫诺格拉姆剧院（Monogram Theatre）门前收住脚，他才算甩脱了那位「同伴」。
+可忽然之间，那人已经不在他身边了——桑迪撒腿跑起来了。在灯彩通明的大街上，一阵惊惶攫住了他。他必须躲开肩头这张扑粉的脸。那呜呜咽咽的嗓音叫他心里发呕——他自己几乎都没觉出来，两条腿已经在道边的人群里飞快地左躲右闪。等跑到两个街区开外、在莫诺格拉姆剧院（Monogram Theatre）门前收住脚，他才算甩脱了那位“同伴”。
 
-「嗬，真好，」桑迪喘着气，咧着嘴笑，站在那家杂耍剧场前头看剧照，身后的人行道上，成百的黑皮肤的人来来往往。不少人正又说又笑、你推我搡地往剧场里涌，因为史密斯家（the Smiths）一位响当当的布鲁斯大家正在这儿登台。桑迪朝票房走去，看看票价是多少。
-
----
+“嗬，真好，”桑迪喘着气，咧着嘴笑，站在那家杂耍剧场前头看剧照，身后的人行道上，成百的黑皮肤的人来来往往。不少人正又说又笑、你推我搡地往剧场里涌，因为史密斯家（the Smiths）一位响当当的布鲁斯大家正在这儿登台。桑迪朝票房走去，看看票价是多少。
 
 ===Original===
 “Buy me a ticket, will you?” said a feminine voice beside him. This time it was a girl﻿—a very ugly, skinny girl, whose smile revealed a row of dirty teeth. She sidled up to the startled boy whom she had accosted and took his hand.
@@ -6682,19 +6472,17 @@ So this was Chicago where the buildings were like towers and the lake was like a
 “I guess I didn’t walk the right way. But maybe tomorrow I’ll see other things,” Sandy thought, “the Loop and the lake and the museum and the library. Maybe they’ll be better.”
 
 ===Chinese===
-「给俺买张票，行不？」身旁一个女人的声音说。这回是个姑娘——一个要多难看有多难看的瘦姑娘，一笑露出一口脏牙。她朝这个被她搭讪得一愣的男孩挨挨蹭蹭地凑过来，拉起了他的手。
+“给俺买张票，行不？”身旁一个女人的声音说。这回是个姑娘——一个要多难看有多难看的瘦姑娘，一笑露出一口脏牙。她朝这个被她搭讪得一愣的男孩挨挨蹭蹭地凑过来，拉起了他的手。
 
-「俺不进去。」桑迪没好气地说，一面往后退，把手心在外衣袖子上擦了擦。
+“俺不进去。”桑迪没好气地说，一面往后退，把手心在外衣袖子上擦了擦。
 
-「不给拉倒，小气鬼！」姑娘嘶着嗓子骂道，胯骨一扭一扭的，自个儿掏出钱包，摸出钢镚儿买了张票。「俺有的是钱。」
+“不给拉倒，小气鬼！”姑娘嘶着嗓子骂道，胯骨一扭一扭的，自个儿掏出钱包，摸出钢镚儿买了张票。“俺有的是钱。”
 
 桑迪沿街往前走，几个人站在人行道边上哈哈大笑。他前头，一个小黑孩子在人流里摇摇摆摆地走着，看上去像是自个儿一个人，舔着一支大个儿的巧克力蛋筒，冰淇淋顺着小裙子的前襟滴滴答答往下淌。
 
 这就是芝加哥了——楼房高得像塔、湖大得像海的芝加哥……这就是州街，全世界首屈一指的黑人大街，那儿的人永远快活，灯火永远通明；天下最标致的棕皮肤女人，就数这儿能找着——斯坦顿的人们是这么说的。
 
-「俺八成是走的道儿不对。兴许明天，俺就能见着别的了，」桑迪想，「卢普区呀，湖呀，博物馆呀，图书馆呀。兴许那些要好些。」
-
----
+“俺八成是走的道儿不对。兴许明天，俺就能见着别的了，”桑迪想，“卢普区呀，湖呀，博物馆呀，图书馆呀。兴许那些要好些。”
 
 ===Original===
 He turned into a side street going back towards Wabash Avenue. It was darker there, and near the alley a painted woman called him, stepping out from among the shadows.
@@ -6708,13 +6496,11 @@ Sandy turned into Wabash Avenue and cut across the street. As he approached the 
 ===Chinese===
 他拐进一条小街，往瓦巴什大道走回去。那儿更黑些，胡同口附近，一个涂脂抹粉的女人从暗影里跨出身来，招呼他。
 
-「哎，宝贝儿，过来！」男孩却只管走他的。
+“哎，宝贝儿，过来！”男孩却只管走他的。
 
 头顶上，一列高架电车轰隆隆驶过，把一道流动的黄光洒在下面的路面上。
 
-桑迪拐上瓦巴什大道，横穿过街。快到有色人种基督教青年会的时候，三个男孩从里面出来，胳膊上搭着游泳衣，其中一个说：「见鬼，这天真热！」他们说说笑笑、亲亲热热地沿街走上去，到街角拐了弯。
-
----
+桑迪拐上瓦巴什大道，横穿过街。快到有色人种基督教青年会的时候，三个男孩从里面出来，胳膊上搭着游泳衣，其中一个说：“见鬼，这天真热！”他们说说笑笑、亲亲热热地沿街走上去，到街角拐了弯。
 
 ===Original===
 “I must be nearly home,” Sandy thought, as he made out a group of kids still playing under the streetlight. Then he distinguished, among the other shabby buildings, the brick house where he lived. The front porch was still crowded with roomers trying to keep cool, and as the boy came up to the foot of the steps, some of the fellows seated there moved to let him pass.
@@ -6724,9 +6510,9 @@ Sandy turned into Wabash Avenue and cut across the street. As he approached the 
 Upstairs he found his mother sleeping deeply on one side of the bed. He undressed, keeping on his underwear, and crawled in on the other side, but he lay awake a long while because it was suffocatingly hot, and very close in their room. The bedbugs bit him on the legs. Every time he got half asleep, an L train roared by, shrieking outside their open windows, lighting up the room, and shaking the whole house. Each time the train came, he started and trembled as though a sudden dragon were rushing at the bed. But then, after midnight, when the elevated cars passed less frequently, and he became more used to their passing, he went to sleep.
 
 ===Chinese===
-「俺这该到家了，」桑迪想，一面认出一伙还在街灯底下玩的孩子。接着，在一片寒碜的楼群里，他认出了自己住的那座砖楼。前头的门廊上还挤满了乘凉的房客，男孩走到台阶脚下，坐在那儿的几个家伙挪了挪，让他过去。
+“俺这该到家了，”桑迪想，一面认出一伙还在街灯底下玩的孩子。接着，在一片寒碜的楼群里，他认出了自己住的那座砖楼。前头的门廊上还挤满了乘凉的房客，男孩走到台阶脚下，坐在那儿的几个家伙挪了挪，让他过去。
 
-「晚上好啊，罗杰斯先生！」哈里斯太太招呼道。桑迪长这么大，还从没人管他叫过罗杰斯先生，这一声叫他觉得自己十足是个男子汉了，又有点儿不好意思，便从门廊上那群人里侧身挤了过去。
+“晚上好啊，罗杰斯先生！”哈里斯太太招呼道。桑迪长这么大，还从没人管他叫过罗杰斯先生，这一声叫他觉得自己十足是个男子汉了，又有点儿不好意思，便从门廊上那群人里侧身挤了过去。
 
 上了楼，他见母亲在床那边睡得正沉。他脱了衣裳，只留着内衣，从另一边爬上床，却睁着眼躺了好半天——屋里热得憋闷，气都透不过来。臭虫咬他的腿。他刚有几分睡着，就有一列高架电车吼着扑过，在敞开的窗子外头尖叫，把屋里照得雪亮，震得整座房子直颤。每回车一来，他都猛地一惊、直打哆嗦，好像一条突然朝床扑来的巨龙。可是过了半夜，高架电车来得稀了，他也渐渐惯了那过往的声浪，便睡着了。
 
@@ -6738,17 +6524,11 @@ The following day Sandy went to work as elevator-boy at the hotel in the Loop wh
 That summer the heat was unbearable. Uptown in the Black Belt the air was like a steaming blanket around your head. In the Loop the sky was white-hot metal. Even on the lake front there was no relief unless you hurried into the crowded water. And there were long stretches of beach where the whites did not want Negroes to swim; so it was often dangerous to bathe if you were colored.
 
 ===Chinese===
-第二天，桑迪便去卢普区（the Loop）一家旅馆上工当了电梯男孩（elevator-boy），哈里斯先生（Mr. Harris）是那家旅馆的茶房头儿。此后那几个炎热的月份里，他在芝加哥的日子渐渐套进了「上工、回家」的一道辙——上了工，便回到安吉那间紧贴高架铁道、闷热难当的小屋去；夜里母亲读着战报，因为始终没有吉姆博伊的来信而落泪。桑迪的父亲眼下是在布雷斯特（Brest）还是圣纳泽尔（Saint-Nazaire）的劳工营里，抑或已开上了前线，她无从知晓。《芝加哥捍卫者报》说，有色人种部队正在香槟战区（Champagne）奋勇作战、战功赫赫，可安吉读到这些，又哭了一场。
+第二天，桑迪便去卢普区（the Loop）一家旅馆上工当了电梯男孩（elevator-boy），哈里斯先生（Mr. Harris）是那家旅馆的茶房头儿。此后那几个炎热的月份里，他在芝加哥的日子渐渐套进了“上工、回家”的一道辙——上了工，便回到安吉那间紧贴高架铁道、闷热难当的小屋去；夜里母亲读着战报，因为始终没有吉姆博伊的来信而落泪。桑迪的父亲眼下是在布雷斯特（Brest）还是圣纳泽尔（Saint-Nazaire）的劳工营里，抑或已开上了前线，她无从知晓。《芝加哥捍卫者报》说，有色人种部队正在香槟战区（Champagne）奋勇作战、战功赫赫，可安吉读到这些，又哭了一场。
 
-「没消息就是好消息，」桑迪每天夜里都这样宽慰母亲，因为他怎么也想象不出吉姆博伊死了。「爸爸好好的！」可安吉还是又愁又哭，身子老是半病半恹的，一遍又一遍读着阵亡名单，提心吊胆地搜寻她丈夫的名字。
+“没消息就是好消息，”桑迪每天夜里都这样宽慰母亲，因为他怎么也想象不出吉姆博伊死了。“爸爸好好的！”可安吉还是又愁又哭，身子老是半病半恹的，一遍又一遍读着阵亡名单，提心吊胆地搜寻她丈夫的名字。
 
-那年夏天热得让人受不了。黑人地带（the Black Belt）的住区那头，空气像一床蒸腾的毯子裹在你头上。卢普区的天空是烧得发白的金属。就连湖滨也解不了暑，除非你赶紧扎进挤满了人的水里。湖边还有一段一段长长的沙滩，白人不愿意黑人去那儿游泳；所以你要是个有色人，下水洗澡常常是有性命之危的。
-
----
-
----
-
----
+那年夏天热得让人受不了。黑带区（the Black Belt）的住区那头，空气像一床蒸腾的毯子裹在你头上。卢普区的天空是烧得发白的金属。就连湖滨也解不了暑，除非你赶紧扎进挤满了人的水里。湖边还有一段一段长长的沙滩，白人不愿意黑人去那儿游泳；所以你要是个有色人，下水洗澡常常是有性命之危的。
 
 ===Original===
 Sandy sweltered as he stood at the door of his boxlike, mirrored car in the big hotel lobby. He wore a red uniform with brass buttons and a tight coat that had to be kept fastened no matter how warm it was. But he felt very proud of himself holding his first full-time job, helping his mother with the room rent, and trying to save a little money out of each pay in order to return to high school in the fall.
@@ -6762,29 +6542,17 @@ At the hotel Sandy's hours on duty were long, and his legs and back ached with w
 
 旅馆里桑迪当班的钟点很长；老是直挺挺站在一处、开开关关电梯的青铜门，两条腿和腰背都累得发疼。他被分到一排六部电梯里最末尾的那部；每一部都由一个有色人小伙子看管，穿着红制服站在各自的铁匣子里，扳着操纵杆，让电梯从地下层的餐馆升上十五层的屋顶花园餐厅，再落回来，一整天都是如此。上——下、上——下、上——下无休无止地重复着，载的全是白人客人。
 
----
-
----
-
----
-
 ===Original===
 After two months of this there were times when Sandy felt as though he could stand it no longer. The same flow of people week after week﻿—fashionable women, officers, business men; the fetid air of the elevator-shaft, heavy with breath and the perfume of bodies; the same doors opening at the same unchanging levels hundreds of times each innumerable, monotonous day. The L in the morning; the L again at night. The street or the porch for a few minutes of air. Then bed. And the same thing tomorrow.
 "I've got to get out of this," Sandy thought. "It's an awful job." Yet some of the fellows had been there for years. Three of the elevator-men on Sandy's shift were more than forty years old﻿—and had never gotten ahead in life. Mr. Harris had been a bellhop since his boyhood, doing the same thing day after day﻿—and now he was very proud of being head bellboy in Chicago.
 "I've got to get out of this," Sandy kept repeating. "Or maybe I'll get stuck here, too, like they are, and never get away. I've got to go back to school."
 
 ===Chinese===
-这样干了两个月之后，桑迪有时觉得自己再也撑不住了。一礼拜接一礼拜，总是那一股人流——时髦女人、军官、生意人；电梯井里浊臭的空气，闷着一团团呼吸和人身上的香水味，沉甸甸的；在那一个个数不清的单调日子里，同样几扇门在同样一成不变的楼层上，每天开上几百回。早上赶「L」高架电车，晚上再赶「L」高架电车。到街上或门廊上透几分钟空气。然后上床。明天还是这一套。
+这样干了两个月之后，桑迪有时觉得自己再也撑不住了。一礼拜接一礼拜，总是那一股人流——时髦女人、军官、生意人；电梯井里浊臭的空气，闷着一团团呼吸和人身上的香水味，沉甸甸的；在那一个个数不清的单调日子里，同样几扇门在同样一成不变的楼层上，每天开上几百回。早上赶“L”高架电车，晚上再赶“L”高架电车。到街上或门廊上透几分钟空气。然后上床。明天还是这一套。
 
-「我非得跳出这个行当不可，」桑迪想。「这活儿太苦了。」可有些伙计在这儿一干就是好些年。跟桑迪同班的开电梯工人里有三个都四十开外了——一辈子也没往上混出个名堂。哈里斯先生打少年起就当茶房，日复一日干着同一件事——如今他对自己在芝加哥当上茶房头儿，得意得很呢。
+“我非得跳出这个行当不可，”桑迪想。“这活儿太苦了。”可有些伙计在这儿一干就是好些年。跟桑迪同班的开电梯工人里有三个都四十开外了——一辈子也没往上混出个名堂。哈里斯先生打少年起就当茶房，日复一日干着同一件事——如今他对自己在芝加哥当上茶房头儿，得意得很呢。
 
-「我非得跳出这个行当不可，」桑迪一遍又一遍地念叨。「要不然，我兴许也会跟他们一样陷死在这儿，永远脱不了身。我得回学校去。」
-
----
-
----
-
----
+“我非得跳出这个行当不可，”桑迪一遍又一遍地念叨。“要不然，我兴许也会跟他们一样陷死在这儿，永远脱不了身。我得回学校去。”
 
 ===Original===
 Yet he knew that his mother was making very little money﻿—serving more or less as an apprentice in the hairdressing-shop, trying to learn the trade. And if he quit work, how would he live? Annjee did not favor his returning to school. And could he study if he were hungry? Could he study if he were worried about having no money? Worried about Annjee's displeasure?
@@ -6794,15 +6562,9 @@ Jimboy! Jimboy! Like Jimboy! something inside him warned, quitting work with no 
 ===Chinese===
 可他知道母亲挣的钱少得很——在美发店里多少算个学徒，正学着这门手艺。他要是辞了工，拿什么过活呢？安吉不赞成他回学校。再说，饿着肚子能念书吗？愁着没钱能念书吗？愁着惹安吉不痛快呢？
 
-「能！我念得下去！」他说。「我要念书！」他想到布克·华盛顿当年在里士满（Richmond）睡在木板人行道底下——因为他上汉普顿（Hampton）求学，一路投宿无门。他想到弗雷德里克·道格拉斯——一个逃亡的黑奴，连自己这个人都不归自己所有，却偏偏是个读书人。「他们能念，我也能！一开学我就辞了这份工。兴许晚上或是傍晚我还能另找一份——不管它——九月我就回我的课堂上去。……我受够电梯了。」
+“能！我念得下去！”他说。“我要念书！”他想到布克·华盛顿当年在里士满（Richmond）睡在木板人行道底下——因为他上汉普顿（Hampton）求学，一路投宿无门。他想到弗雷德里克·道格拉斯——一个逃亡的黑奴，连自己这个人都不归自己所有，却偏偏是个读书人。“他们能念，我也能！一开学我就辞了这份工。兴许晚上或是傍晚我还能另找一份——不管它——九月我就回我的课堂上去。……我受够电梯了。”
 
 吉姆博伊！吉姆博伊！学吉姆博伊的样儿！他心里有个声音在警告他：身无分文就把工辞了，什么都不管不顾。
-
----
-
----
-
----
 
 ===Original===
 "Not like Jimboy," Sandy countered against himself. "Not like my father, always wanting to go somewhere. I'd get as tired of travelling all the time as I do of running this elevator up and down day after day.﻿ ﻿… I'm more like Harriett﻿—not wanting to be a servant at the mercies of white people forever.﻿ ﻿… I want to do something for myself, by myself.﻿ ﻿… Free.﻿ ﻿… I want a house to live in, too, when I'm older﻿—like Tempy's and Mr. Siles's.﻿ ﻿… But I wouldn't want to be like Tempy's friends﻿—or her husband, dull and colorless, putting all his money away in a white bank, ashamed of colored people."
@@ -6810,17 +6572,11 @@ Jimboy! Jimboy! Like Jimboy! something inside him warned, quitting work with no 
 Clowns! Jazzers! Band of dancers!﻿ ﻿… Harriett! Jimboy! Aunt Hager!﻿ ﻿… A band of dancers!﻿ ﻿… Sandy remembered his grandmother whirling around in front of the altar at revival meetings in the midst of the other sisters, her face shining with light, arms outstretched as though all the cares of the world had been cast away; Harriett in the backyard under the apple-tree, eagle-rocking in the summer evenings to the tunes of the guitar; Jimboy singing.﻿ ﻿… But was that why Negroes were poor, because they were dancers, jazzers, clowns?﻿ ﻿… The other way round would be better: dancers because of their poverty; singers because they suffered; laughing all the time because they must forget.﻿ ﻿… It's more like that, thought Sandy.
 
 ===Chinese===
-「才不像吉姆博伊，」桑迪跟自己顶起嘴来。「不像我父亲，老想往别处跑。一年到头在外头跑，我会跟一天到晚开这电梯上上下下一样腻味的。……我更像哈丽雅特小姨——不愿一辈子当仆役、任白人摆布。……我要自己给自己做成一件事。……自由。……等将来年纪大了，我也要有一幢自己住的房子——像坦皮和斯梅德利先生那样的。……可我不想学坦皮那班朋友——也不想学她丈夫，又乏味又没颜色，把挣的钱全存进白人的银行，以身为有色人种为耻。」
+“才不像吉姆博伊，”桑迪跟自己顶起嘴来。“不像我父亲，老想往别处跑。一年到头在外头跑，我会跟一天到晚开这电梯上上下下一样腻味的。……我更像哈丽雅特小姨——不愿一辈子当仆役、任白人摆布。……我要自己给自己做成一件事。……自由。……等将来年纪大了，我也要有一幢自己住的房子——像坦皮和赛尔斯先生那样的。……可我不想学坦皮那班朋友——也不想学她丈夫，又乏味又没颜色，把挣的钱全存进白人的银行，以身为有色人种为耻。”
 
-「一大帮吟游艺人——黑鬼就这点出息！」斯梅德利先生有一回这么说。「小丑，爵士佬，不过是一班跳舞的——所以他们永远啥也捞不着。永远只能给白人当仆役。」
+“一大帮吟游艺人——黑鬼就这点出息！”赛尔斯先生有一回这么说。“小丑，爵士佬，不过是一班跳舞的——所以他们永远啥也捞不着。永远只能给白人当仆役。”
 
 小丑！爵士佬！一班跳舞的！……哈丽雅特！吉姆博伊！黑格外婆！……一班跳舞的！……桑迪想起外婆在奋兴布道会上、夹在众姊妹中间绕着圣坛打旋，脸上放着光，两臂张开，仿佛把人世间的一切烦忧都抛了个干净；想起哈丽雅特在后院苹果树下，夏天的傍晚合着吉他的曲调跳鹰摇摆；想起吉姆博伊唱歌。……可是黑人穷，就因为他们是跳舞的、玩爵士的、小丑吗？……倒过来说才更对：因为穷，才跳舞；因为受苦，才唱歌；因为必须忘掉，才总是笑。……多半是这样，桑迪想。
-
----
-
----
-
----
 
 ===Original===
 A band of dancers.﻿ ﻿… Black dancers﻿—captured in a white world.﻿ ﻿… Dancers of the spirit, too. Each black dreamer a captured dancer of the spirit.﻿ ﻿… Aunt Hager's dreams for Sandy dancing far beyond the limitations of their poverty, of their humble station in life, of their dark skins.
@@ -6830,9 +6586,9 @@ A band of dancers.﻿ ﻿… Black dancers﻿—captured in a white world.﻿�
 ===Chinese===
 一班跳舞的。……黑色的舞者——被困在一个白色的世界里。……也是心灵的舞者。每一个黑皮肤的梦想家，都是一个被困的心灵舞者。……黑格外婆对桑迪怀的那些梦，翩翩起舞，远远舞出了他们的贫穷、他们卑微的出身、他们黝黑肤色的重重限囿。
 
-「俺要你做个大人物，娃儿，」她常在黑夜里坐在门廊上这样对他说，一面唱着，一面梦着，把深深的往昔唤上来，在孩子心里造出一个个梦。「俺要你做个大人物。」
+“俺要你做个大人物，娃儿，”她常在黑夜里坐在门廊上这样对他说，一面唱着，一面梦着，把深深的往昔唤上来，在孩子心里造出一个个梦。“俺要你做个大人物。”
 
-「我不会让您失望的！」在那个火热的芝加哥夏天，桑迪这样应着，就仿佛黑格还在人世，还在替他打算。「我不会让您失望的！」他挺直身子站在旅馆电梯的铁笼里、站在汗津津的红制服里这样说。「我不会让您失望的，黑格外婆，」夜里在芝加哥广大的黑人地带那间闷热的小屋里做着梦这样说。「我现在就不会让您失望，」清晨安吉摇他起来再上工去、他睁开眼睛时这样说。
+“我不会让您失望的！”在那个火热的芝加哥夏天，桑迪这样应着，就仿佛黑格还在人世，还在替他打算。“我不会让您失望的！”他挺直身子站在旅馆电梯的铁笼里、站在汗津津的红制服里这样说。“我不会让您失望的，黑格外婆，”夜里在芝加哥广大的黑带区那间闷热的小屋里做着梦这样说。“我现在就不会让您失望，”清晨安吉摇他起来再上工去、他睁开眼睛时这样说。
 
 ## XXX Princess of the Blues / 三十 布鲁斯公主
 
@@ -6851,7 +6607,7 @@ they moaned reverently, with their thighs shaking.
 
 “Aw, step it, sweet gals!” the men and boys in the audience called approvingly. “We’ll be yo’ mammy and yo’ pappy, too! Do it, pretty mamas!”
 ===Chinese===
-八月里一个炎热的星期一，哈丽雅特·威廉斯以「布鲁斯公主」（The Princess of the Blues）的名头，在州街（State Street）的莫诺格拉姆剧院（Monogram Theatre）登台开演。头一个星期，银幕上就映过她节目的幻灯片，所以桑迪知道她要来，他和妈妈都眼巴巴盼着她露面。开演之前，他们打听不到她人进了城没有，也打听不到她要住在哪里，不过那天星期一的傍晚，桑迪早早下了工赶回家，母子俩总算在剧院里坐到了位子，虽然不多会儿场子就挤得满满当当，连过道上都站满了人。
+八月里一个炎热的星期一，哈丽雅特·威廉斯以“布鲁斯公主”（The Princess of the Blues）的名头，在州街（State Street）的莫诺格拉姆剧院（Monogram Theatre）登台开演。头一个星期，银幕上就映过她节目的幻灯片，所以桑迪知道她要来，他和妈妈都眼巴巴盼着她露面。开演之前，他们打听不到她人进了城没有，也打听不到她要住在哪里，不过那天星期一的傍晚，桑迪早早下了工赶回家，母子俩总算在剧院里坐到了位子，虽然不多会儿场子就挤得满满当当，连过道上都站满了人。
 
 这是黑带区（Black Belt，芝加哥南区黑人聚居地带）典型的观众：放声大笑，跟着音乐跺脚，拿台上的演员打趣，自己也跟着掺和进演出里去。一排排油光发亮的黑脸膛，一口口喜气洋洋的白牙，一颗颗颠个不停的脑袋。节奏轻快、逗人发笑的歌舞杂耍（vaudeville）看得人人开怀。一个年轻的踢踏舞演员双脚在台上敲出押韵的点子，咧着嘴笑个不停，踩着撩人的音乐舞步，末了一连串繁复惊人的扭摆动作，博得满堂彩。接着上来一对姊妹档，攒了一摞抒情老歌，唱法却是十足的爵士腔。连一支顶伤感的嬷嬷歌，她们都唱得胯骨随着每一拍欢快地摆动。
 
@@ -6863,7 +6619,7 @@ they moaned reverently, with their thighs shaking.
 
 她们一脸虔敬地呻吟着唱，大腿直发颤。
 
-「嗬，走起来呀，俏姑娘们！」观众里的男人和男孩们赞许地叫喊。「俺们给你当嬷嬷，再给你当爹爹！跳吧，漂亮的小妈妈们！」
+“嗬，走起来呀，俏姑娘们！”观众里的男人和男孩们赞许地叫喊。“俺们给你当嬷嬷，再给你当爹爹！跳吧，漂亮的小妈妈们！”
 
 ===Original===
 A pair of blackfaced comedians tumbled on the stage as the girls went off, and began the usual line of old jokes and razor comedy.
@@ -6878,13 +6634,13 @@ Finally the two blacked-up fellows broke into a song called “Walking the Dog,�
 ===Chinese===
 姑娘们下场时，一对涂黑脸的滑稽演员连滚带爬地上台，照例搬出那套老掉牙的笑话和剃刀滑稽戏（razor comedy）。
 
-「哎呀，真盼着哈丽雅特小姨的节目快点上，」桑迪说；他和安吉被滑稽演员逗得笑也不是、不笑也不是。
+“哎呀，真盼着哈丽雅特小姨的节目快点上，”桑迪说；他和安吉被滑稽演员逗得笑也不是、不笑也不是。
 
 好容易，那两个涂黑脸的家伙唱起一支叫《遛狗》（Walking the Dog）的曲子，长脚趾的鞋片乱扇，腰眼转得像打蛋器，在一片哄笑和掌声里退了场。随后帆布街景升了起来，露出一大幅华丽的蓝丝绒背景，台中央摆着一架钢琴、一盏落地灯。
 
-「这就轮到哈丽雅特的节目了，」当一个高挑、浅肤色、头发抿得油光水滑的年轻男人走上台、随即弹起钢琴时，桑迪激动地低声说。「妈，那就是比利·桑德利！」
+“这就轮到哈丽雅特的节目了，”当一个高挑、浅肤色、头发抿得油光水滑的年轻男人走上台、随即弹起钢琴时，桑迪激动地低声说。“妈，那就是比利·桑德利！”
 
-「可不是嘛！」安吉说。
+“可不是嘛！”安吉说。
 
 ===Original===
 Suddenly the footlights were lowered and the spotlight flared, steadied itself at the right of the stage, and waited. Then, stepping out from among the blue curtains, Harriett entered in a dress of glowing orange, flame-like against the ebony of her skin, barbaric, yet beautiful as a jungle princess. She swayed towards the footlights, while Billy teased the keys of the piano into a hesitating delicate jazz. Then she began to croon a new song—a popular version of an old Negro melody, refashioned with words from Broadway.
@@ -6899,13 +6655,13 @@ Suddenly the footlights were lowered and the spotlight flared, steadied itself a
 ===Chinese===
 脚灯忽然压暗，聚光灯一闪，稳稳落在舞台右侧，等着。这时哈丽雅特从蓝丝绒帷幕间走出来，一身灼亮的橙红裙衫，衬着她乌木般的黑皮肤像一团火，野艳，却又美得像一个丛林公主。她摇曳着朝脚灯走来，比利则把琴键撩拨出一串迟疑、细巧的爵士乐音。接着她开始低吟一支新歌——一支老黑人曲调的流行版，重新填上了百老汇的词。
 
-「哎呀，哈丽小姨比什么时候都好看！」桑迪对妈妈赞叹道。
+“哎呀，哈丽小姨比什么时候都好看！”桑迪对妈妈赞叹道。
 
-「还是那个哈丽雅特，」安吉说，「就是嗓子哑了点儿。」
+“还是那个哈丽雅特，”安吉说，“就是嗓子哑了点儿。”
 
-「可唱得真好，」桑迪叫道；哈丽雅特打起了响指，往副歌里放进一种缓慢摇荡的劲儿，一双亮眼睛随着曲调滴溜溜转，钢琴在比利·桑德利飞快的十指底下涟漪似的呜咽。
+“可唱得真好，”桑迪叫道；哈丽雅特打起了响指，往副歌里放进一种缓慢摇荡的劲儿，一双亮眼睛随着曲调滴溜溜转，钢琴在比利·桑德利飞快的十指底下涟漪似的呜咽。
 
-「她还是那个哈丽，」安吉喃喃道。
+“她还是那个哈丽，”安吉喃喃道。
 
 ===Original===
 When she appeared again, in an apron of blue calico, with a bandana handkerchief knotted about her head, she walked very slowly. The man at the piano had begun to play blues—the old familiar folk-blues—and the audience settled into a receptive silence broken only by a “Lawdy!… Good Lawdy! Lawd!” from some Southern lips at the back of the house, as Harriett sang:
@@ -6926,7 +6682,7 @@ A few rows ahead of Annjee a woman cried out: “True, Lawd!” and swayed her b
 
 “Whee-ee-e!… Hab mercy!… Moan it, gal!” exclamations and shouts broke loose in the understanding audience.
 ===Chinese===
-待她再次出场，换了条蓝印花布围裙，头上扎着花布大头巾，走得极慢。弹钢琴的弹起了布鲁斯——那支古老而熟悉的民歌布鲁斯——观众沉入一种听得入神的静默，只有剧场后排哪张南方口音的嘴唇迸出一声「天呐！……好天呐！主啊！」这时哈丽雅特唱道：
+待她再次出场，换了条蓝印花布围裙，头上扎着花布大头巾，走得极慢。弹钢琴的弹起了布鲁斯——那支古老而熟悉的民歌布鲁斯——观众沉入一种听得入神的静默，只有剧场后排哪张南方口音的嘴唇迸出一声“天呐！……好天呐！主啊！”这时哈丽雅特唱道：
 
 > 红太阳，红太阳，今天你怎么还不升起来？
 
@@ -6934,7 +6690,7 @@ A few rows ahead of Annjee a woman cried out: “True, Lawd!” and swayed her b
 
 > 俺的心都碎啦——俺的宝贝已经离开。
 
-安吉前面几排，一个女人喊出声来：「真的呀，主啊！」身子便摇晃起来。
+安吉前面几排，一个女人喊出声来：“真的呀，主啊！”身子便摇晃起来。
 
 > 小鸟儿，小鸟儿，今儿早上你们怎么不歌唱？
 
@@ -6942,7 +6698,7 @@ A few rows ahead of Annjee a woman cried out: “True, Lawd!” and swayed her b
 
 > 俺睡不着——俺心爱的男人不知去向。
 
-「咿——哟！……主啊，怜悯！……把苦水唱出来吧，姑娘！」叫好声和呼喊在这一群听得懂滋味儿的观众中间炸开了。
+“咿——哟！……主啊，怜悯！……把苦水唱出来吧，姑娘！”叫好声和呼喊在这一群听得懂滋味儿的观众中间炸开了。
 
 ===Original===
 “Just like when papa used to play for her,” said Sandy. But Annjee was crying, remembering Jimboy, and fumbling in her bag for a handkerchief. On the stage the singer went on—as though singing to herself—her voice sinking to a bitter moan as the listeners rocked and swayed.
@@ -6957,7 +6713,7 @@ Her final number was a dance-song which she sang in a sparkling dress of white s
 
 The audience yelled and clapped and whistled for more, stamping their feet and turning to one another with shouted comments of enjoyment.
 ===Chinese===
-「就跟从前爸爸给她伴奏那会儿一个样，」桑迪说。可安吉已经哭了，想起了吉姆博伊，正在提包里摸索手绢。台上的歌者接着唱——像是唱给自己听——声音沉成一腔苦涩的呜咽，听众们摇着晃着。
+“就跟从前爸爸给她伴奏那会儿一个样，”桑迪说。可安吉已经哭了，想起了吉姆博伊，正在提包里摸索手绢。台上的歌者接着唱——像是唱给自己听——声音沉成一腔苦涩的呜咽，听众们摇着晃着。
 
 > 你的男人离开你的床，那是个多忧郁的早晨。
 
@@ -6978,11 +6734,11 @@ The audience yelled and clapped and whistled for more, stamping their feet and t
 
 When they got backstage, they found Harriett standing in the dressing-room door laughing with one of the blackface comedians, a summer fur over her shoulders, ready for the street. Billy Sanderlee and the tap-dancing boy were drinking gin from a bottle that Billy held, and Harriett was holding her glass, when she saw Sandy coming.
 ===Chinese===
-「哎呀！她真棒，」桑迪说。哈丽雅特加唱了几支，等下一个节目终于上了台，他就急着要去后台的化妆间看她。
+“哎呀！她真棒，”桑迪说。哈丽雅特加唱了几支，等下一个节目终于上了台，他就急着要去后台的化妆间看她。
 
-「人家兴许不让咱们进去呢，」安吉怯怯地说。
+“人家兴许不让咱们进去呢，”安吉怯怯地说。
 
-「试试去嘛，」桑迪非要去，把妈妈拉了起来。「那个胖女人举着旗子唱《在那边》（Over There），咱们不听她那个。反正你横竖又要哭鼻子。走吧，妈。」
+“试试去嘛，”桑迪非要去，把妈妈拉了起来。“那个胖女人举着旗子唱《在那边》（Over There），咱们不听她那个。反正你横竖又要哭鼻子。走吧，妈。”
 
 到了后台，他们看见哈丽雅特站在化妆间门口，正跟一个涂黑脸的滑稽演员说笑，肩上披着夏天披的皮草，已经收拾停当要上街了。比利·桑德利和那个跳踢踏舞的男孩正就着比利手里的瓶子喝金酒，哈丽雅特端着自己的杯子——就在这当口，她看见了走过来的桑迪。
 
@@ -6995,13 +6751,13 @@ Beyond the drop curtain Sandy could hear the audience laughing in the theatre, a
 
 “Come on! Let’s go and get a bite to eat,” Harriett suggested when they had finally calmed down enough to decide to move on. “Billy and me are always hungry.… Where’s Jimboy, Annjee? In the war, I suppose! It’d be just like that big jigaboo to go and enlist first thing, whether he had to or not. Billy here was due to go, too, but licker kept him out. This white folks’ war for democracy ain’t so hot, nohow!… Say, how’d you like to have some chop suey instead of going to a regular restaurant?”
 ===Chinese===
-皮草从她肩头滑落在地。「我的天！」她叫起来，搂住他们亲了又亲。「安吉，你到芝加哥来干什么呀？哎呀，桑迪，见到你我可真高兴！……我真是万万没想到——欢喜得都要哭了。……今晚你们看我们的节目了？比利这钢琴弹得棒不棒？……老天爷！桑迪，你都比我高出一倍啦！什么时候离家的？俺那个长脸姐姐坦皮怎么样？」
+皮草从她肩头滑落在地。“我的天！”她叫起来，搂住他们亲了又亲。“安吉，你到芝加哥来干什么呀？哎呀，桑迪，见到你我可真高兴！……我真是万万没想到——欢喜得都要哭了。……今晚你们看我们的节目了？比利这钢琴弹得棒不棒？……老天爷！桑迪，你都比我高出一倍啦！什么时候离家的？俺那个长脸姐姐坦皮怎么样？”
 
-搂抱了好几轮之后，新来的母子被介绍给周围的人。桑迪觉出小姨的嗓音里带了一点沙哑发毛。「烟抽得太凶，」她后来解释说。「酒大概也没少喝。不过唱布鲁斯的，本来就该唱得又沉又哑，这样正合适。」
+搂抱了好几轮之后，新来的母子被介绍给周围的人。桑迪觉出小姨的嗓音里带了一点沙哑发毛。“烟抽得太凶，”她后来解释说。“酒大概也没少喝。不过唱布鲁斯的，本来就该唱得又沉又哑，这样正合适。”
 
 幕布那边，桑迪听得见剧场里观众的笑声，时不时还有人朝台上的演员喊话。
 
-「走！咱们找点东西吃去，」等大家终于平静得能拿主意动身了，哈丽雅特提议。「比利跟我老是肚子饿。……吉姆博伊呢，安吉？我猜是打仗去了吧！那个大块头老黑就那副德行，不管轮不轮得着他，头一件事准是跑去报名参军。这儿这位比利本来也轮着要去，倒是烧酒把他给留下了。白人打的这场民主仗，怎么着也没多大意思！……哎，别上正经馆子了，去吃盘炒杂碎（chop suey）怎么样？」
+“走！咱们找点东西吃去，”等大家终于平静得能拿主意动身了，哈丽雅特提议。“比利跟我老是肚子饿。……吉姆博伊呢，安吉？我猜是打仗去了吧！那个大块头老黑就那副德行，不管轮不轮得着他，头一件事准是跑去报名参军。这儿这位比利本来也轮着要去，倒是烧酒把他给留下了。白人打的这场民主仗，怎么着也没多大意思！……哎，别上正经馆子了，去吃盘炒杂碎（chop suey）怎么样？”
 
 ===Original===
 In a Chinese café they found a quiet booth, where the two sisters talked until past midnight—with Sandy and Billy silent for the most part. Harriett told Annjee about Aunt Hager’s death and the funeral that chill rainy day, and how Tempy had behaved so coldly when it was all over.
@@ -7012,7 +6768,7 @@ But the conversation went back to Stanton, when Hager and Jimboy and all of them
 ===Chinese===
 在一家中国馆子里，他们找了个清静的火车座，姊妹俩一直聊到后半夜——桑迪和比利多半时候不作声。哈丽雅特跟安吉讲起黑格外婆的去世，讲起那个阴冷雨天里的葬礼，讲起事情办完之后坦皮表现得多么冷淡。
 
-「打那以后一个礼拜，我就离开了斯坦顿，」哈丽雅特说，「从此再没回去过。苦头也吃过，可如今我跟比利运气不赖——不久就在奥菲厄姆巡回线（Orpheum circuit）上订下了几场。说不定哪天，咱们就能唱上百老汇的皇宫剧院（the Palace）去呢。谁说得准！眼下黑人戏的行情正看好——犹太人不比其余的白人。只要你有几手叫座的玩意儿给他们看，不管你是不是有色人种，他们都肯给你个机会。再说，戏院都攥在犹太人手里。」
+“打那以后一个礼拜，我就离开了斯坦顿，”哈丽雅特说，“从此再没回去过。苦头也吃过，可如今我跟比利运气不赖——不久就在奥菲厄姆巡回线（Orpheum circuit）上订下了几场。说不定哪天，咱们就能唱上百老汇的皇宫剧院（the Palace）去呢。谁说得准！眼下黑人戏的行情正看好——犹太人不比其余的白人。只要你有几手叫座的玩意儿给他们看，不管你是不是有色人种，他们都肯给你个机会。再说，戏院都攥在犹太人手里。”
 
 可话头总是又绕回斯坦顿，绕回黑格、吉姆博伊和一家人住在一块儿的那段日子，又笑又吵又弹吉他的日子——茶凉了，炒杂碎结成了一摊黏疙瘩，姊妹俩哭了一场又一场。这工夫，比利拿着一截秃铅笔在桌布上忙着写画，给桑迪讲解他新琢磨出的一套繁复的数字彩票（numbers）押注法。
 
@@ -7027,15 +6783,15 @@ But the conversation went back to Stanton, when Hager and Jimboy and all of them
 
 “Third year,” said Sandy slowly, dreading a new argument with his mother.
 ===Chinese===
-「哈丽跟我天天玩。上礼拜在克利夫兰（Cleveland）赢了一百四十块。」他说。
+“哈丽跟我天天玩。上礼拜在克利夫兰（Cleveland）赢了一百四十块。”他说。
 
-「哎呀！我也该玩起来，」桑迪叫道。「一个号你们押多少钱？」
+“哎呀！我也该玩起来，”桑迪叫道。“一个号你们押多少钱？”
 
-「呃，五分钱就能中……」
+“呃，五分钱就能中……”
 
-「不行，你可不能玩，」哈丽雅特拦住话头，这才留意到比利在跟桑迪说什么，掏出手绢按了按眼睛，转向桑迪。「宝贝儿，可别去沾那些数字彩票！……你安的什么心哪，比利，要把这孩子往你那条道上带？……你得念书，桑迪，得成个器。……我猜你这会儿上中学了吧，孩子？」
+“不行，你可不能玩，”哈丽雅特拦住话头，这才留意到比利在跟桑迪说什么，掏出手绢按了按眼睛，转向桑迪。“宝贝儿，可别去沾那些数字彩票！……你安的什么心哪，比利，要把这孩子往你那条道上带？……你得念书，桑迪，得成个器。……我猜你这会儿上中学了吧，孩子？”
 
-「三年级了，」桑迪慢吞吞地说，生怕跟妈妈又起一场争执。
+“三年级了，”桑迪慢吞吞地说，生怕跟妈妈又起一场争执。
 
 ===Original===
 “And determined to keep on going here this fall, in spite o’ my telling him I don’t see how,” put in Annjee. “Jimboy’s over yonder, Lord knows where, and I certainly can’t take care of Sandy and send him to school, too. No need of my trying—since he’s big enough and old enough to hold a job and make his own living. He ought to be wanting to help me, anyway. Instead of that, he’s determined to go back to school.”
@@ -7048,15 +6804,15 @@ But the conversation went back to Stanton, when Hager and Jimboy and all of them
 
 “Fourteen dollars.”
 ===Chinese===
-「还铁了心今年秋天要在这儿接着念呢，任凭我说我不知道这日子怎么撑，」安吉插嘴道。「吉姆博伊在大洋那头，天知道在哪儿，我实在没法子又照应桑迪又供他念书。我也犯不上硬撑——他这么大这么高了，能挣一份工钱，自己养活自己了。不管怎么说，他也该想着帮衬我。他倒好，一门心思要回去念书。」
+“还铁了心今年秋天要在这儿接着念呢，任凭我说我不知道这日子怎么撑，”安吉插嘴道。“吉姆博伊在大洋那头，天知道在哪儿，我实在没法子又照应桑迪又供他念书。我也犯不上硬撑——他这么大这么高了，能挣一份工钱，自己养活自己了。不管怎么说，他也该想着帮衬我。他倒好，一门心思要回去念书。”
 
-「自己养活自己！」哈丽雅特叫起来，愕然望着安吉。「你是说，你要桑迪不念书来帮你？他那几个小钱对你顶什么用？」
+“自己养活自己！”哈丽雅特叫起来，愕然望着安吉。“你是说，你要桑迪不念书来帮你？他那几个小钱对你顶什么用？”
 
-「呃，房租他帮着出呢，」他妈妈说。「饭也在干活的人家吃。总比他念着书、样样指望我来撑强吧。」
+“呃，房租他帮着出呢，”他妈妈说。“饭也在干活的人家吃。总比他念着书、样样指望我来撑强吧。”
 
-「强在哪儿？」哈丽雅特喊起来，激动地瞪着姐姐，全忘了五分钟前姊妹俩还抱头哭过一场。「我的老天爷——还强呢！哼，黑格外婆要是听见你这么平心静气地说桑迪不念了书，她在坟里都要翻身啦——她多想把这孩子造就成个人物啊。……你一个礼拜挣多少？」哈丽雅特忽然隔着桌子望着外甥问。
+“强在哪儿？”哈丽雅特喊起来，激动地瞪着姐姐，全忘了五分钟前姊妹俩还抱头哭过一场。“我的老天爷——还强呢！哼，黑格外婆要是听见你这么平心静气地说桑迪不念书了，她在坟里都要翻身啦——她多想把这孩子造就成个人物啊。……你一个礼拜挣多少？”哈丽雅特忽然隔着桌子望着外甥问。
 
-「十四块。」
+“十四块。”
 
 ===Original===
 “Pshaw! Is that all? I can give you that much myself,” Harriett said. “We’ve got straight bookings until Christmas—then cabaret work’s good around here. Bill and I can always make the dough—and you go to school.”
@@ -7067,13 +6823,13 @@ But the conversation went back to Stanton, when Hager and Jimboy and all of them
 
 “Well,” Annjee began, “what about…”
 ===Chinese===
-「呸！就这点儿？这个数我自己就给得起，」哈丽雅特说。「咱们的演出合同直排到圣诞节——过后这一带的夜总会活计也多。比利跟我总有法子挣到钱——你就去念书。」
+“呸！就这点儿？这个数我自己就给得起，”哈丽雅特说。“咱们的演出合同直排到圣诞节——过后这一带的夜总会活计也多。比利跟我总有法子挣到钱——你就去念书。”
 
-「我正想念呢，哈丽小姨，」桑迪说，心里一下子踏实了。
+“我正想念呢，哈丽小姨，”桑迪说，心里一下子踏实了。
 
-「对喽，老弟，」比利插嘴。「我自己也塞给你点零花——好去玩数字彩票，」他补了一句，挤了挤眼。
+“对喽，老弟，”比利插嘴。“我自己也塞给你点零花——好去玩数字彩票，”他补了一句，挤了挤眼。
 
-「可是，」安吉开口道，「那……」
+“可是，”安吉开口道，“那……”
 
 ===Original===
 But Harriett ignored Billy’s interjection as well as her sister’s open mouth. “Running an elevator for fourteen dollars a week and losing your education!” she cried. “Good Lord! Annjee, you ought to be ashamed, wanting him to keep that up. This boy’s gotta get ahead—all of us niggers are too far back in this white man’s country to let any brains go to waste! Don’t you realize that?… You and me was foolish all right, breaking mama’s heart, leaving school, but Sandy can’t do like us. He’s gotta be what his grandma Hager wanted him to be—able to help the black race, Annjee! You hear me? Help the whole race!”
@@ -7088,19 +6844,17 @@ But Harriett ignored Billy’s interjection as well as her sister’s open mouth
 
 “For your books,” she said.
 ===Chinese===
-可哈丽雅特没理会比利的插话，也不管姐姐张着嘴要说什么。「一个礼拜十四块钱开电梯，把学业给丢了！」她喊道。「老天爷！安吉，你想让他这么干下去，真该害臊。这孩子得往前奔——在这个白人的国家里，咱们黑人都落在后头太远了，一点儿头脑也不能白白糟蹋！你不明白吗？……你跟我当年是糊涂，伤了妈的心，书也不念了，可桑迪不能学咱们的样。他得长成他外婆黑格盼他长成的人——长成能帮得上黑人的种族的人，安吉！你听见没有？帮整个种族！」
+可哈丽雅特没理会比利的插话，也不管姐姐张着嘴要说什么。“一个礼拜十四块钱开电梯，把学业给丢了！”她喊道。“老天爷！安吉，你想让他这么干下去，真该害臊。这孩子得往前奔——在这个白人的国家里，咱们黑人都落在后头太远了，一点儿头脑也不能白白糟蹋！你不明白吗？……你跟我当年是糊涂，伤了妈的心，书也不念了，可桑迪不能学咱们的样。他得长成他外婆黑格盼他长成的人——长成能帮得上黑人种族的人，安吉！你听见没有？帮整个种族！”
 
-「我想帮，」桑迪说。
+“我想帮，”桑迪说。
 
-「那你就留在学校里念书！」哈丽雅特一锤定音，眼睛仍望着安吉。「你总不至于愿意他一辈子困在电梯里——光为了帮你吧，姐姐？」
+“那你就留在学校里念书！”哈丽雅特一锤定音，眼睛仍望着安吉。“你总不至于愿意他一辈子困在电梯里——光为了帮你吧，姐姐？”
 
-「我想我不愿意，」安吉喃喃道，摇着头。
+“我想我不愿意，”安吉喃喃道，摇着头。
 
-「你心里明明白白是不愿意，」哈丽雅特下了断语。临分手之前，她把一张十块的票子塞进外甥手里。
+“你心里明明白白是不愿意，”哈丽雅特下了断语。临分手之前，她把一张十块的票子塞进外甥手里。
 
-「买书去。」她说。
-
----
+“买书去。”她说。
 
 ===Original===
 When Sandy and his mother started home, it was very late, but in a little Southern church in a side street, some old black worshippers were still holding their nightly meeting. High and fervently they were singing:
@@ -7121,7 +6875,7 @@ As the deep volume of sound rolled through the open door, Annjee and her son sto
 
 深沉洪亮的歌声从敞开的大门里滚滚涌出，安吉和儿子停下脚步听着。
 
-「真像斯坦顿，」桑迪说，「像山核桃林里的那顶帐篷。」
+“真像斯坦顿，”桑迪说，“像山核桃林里的那顶帐篷。”
 
 ===Original===
 “Sure is!” his mother exclaimed. “Them old folks are still singing—even in Chicago!… Funny how old folks like to sing that way, ain’t it?”
@@ -7130,8 +6884,8 @@ As the deep volume of sound rolled through the open door, Annjee and her son sto
 
 > An we’ll understand it better by an’ by!
 ===Chinese===
-「可不是嘛！」他妈妈叫道。「这些老人们还在唱呢——连芝加哥也在唱！……老人们就爱那么个唱法，怪不怪？」
+“可不是嘛！”他妈妈叫道。“这些老人们还在唱呢——连芝加哥也在唱！……老人们就爱那么个唱法，怪不怪？”
 
-「真好听啊！」桑迪喊道——因为那歌声像一道活生生的信仰之流，颤动而沉稳，灌满了整个夜晚：
+“真好听啊！”桑迪喊道——因为那歌声像一道活生生的信仰之流，颤动而沉稳，灌满了整个夜晚：
 
 > 到头来，咱们就更能明白啦！

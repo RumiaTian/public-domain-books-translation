@@ -1,4 +1,4 @@
-## XXIV
+## XXIV / 第二十四章
 
 ===Original===
 Peter wrote to tell of the invitation which Legge had extended to him. Johnny Gray had the letter by the first post. He sat in his big armchair, his silk dressing-gown wrapped around him, his chin on his fists; and seeing him thus, the discreet Parker did not intrude upon his thoughts until Johnny, reading the letter again, tore it in pieces and threw it into the wastepaper-basket.
@@ -8,7 +8,7 @@ He had a whimsical practice of submitting most of his problems, either in parabl
 ===Chinese===
 彼得写信告知莱格给他发了邀请。约翰尼·格雷一大早就收到了这封信。他坐在大扶手椅里，丝质晨袍裹着身子，下巴搁在拳头上；看到他这副样子，谨慎的帕克没有打扰他的思绪——直到约翰尼重读了一遍信，把它撕成碎片扔进了废纸篓。
 他有一个奇特的习惯，喜欢把大部分难题——要么用寓言形式，要么更直接地——提交给他那处变不惊的贴身男仆。
-"帕克，如果有人请你去狮穴赴宴，你会穿什么衣服？"
+「帕克，如果有人请你去狮穴赴宴，你会穿什么衣服？」
 
 ===Original===
 Parker looked down at him thoughtfully, biting his lip.
@@ -18,9 +18,9 @@ Johnny groaned.
 
 ===Chinese===
 帕克若有所思地低头看着他，咬着嘴唇。
-"这在很大程度上取决于，先生，是否有女士在场，"他说，"在那种非常情况下，应该穿全套晚礼服、系白领结。"
+「这在很大程度上取决于，先生，是否有女士在场，」他说，「在那种非常情况下，应该穿全套晚礼服、系白领结。」
 约翰尼呻吟了一声。
-"确实有过这样的晚宴，先生，"帕克赶紧一脸严肃地向他保证，"我记得小时候，有个巡回马戏团来过我们镇上，其中一项新鲜事就是在一个凶猛的狮穴里用餐；我清楚地记得，驯狮师戴了一个白色晚宴蝴蝶结，穿了件长尾礼服。他还穿了高筒靴，"他想了一下又说，"当然，任何绅士在晚礼服下面都不可能穿那种靴子。不过话说回来，他是个演员。"
+「确实有过这样的晚宴，先生，」帕克赶紧一脸严肃地向他保证，「我记得小时候，有个巡回马戏团来过我们镇上，其中一项新鲜事就是在一个凶猛的狮穴里用餐；我清楚地记得，驯狮师戴了一个白色晚宴蝴蝶结，穿了件长尾礼服。他还穿了高筒靴，」他想了一下又说，「当然，任何绅士在晚礼服下面都不可能穿那种靴子。不过话说回来，他是个演员。」
 
 ===Original===
 "But supposing the lion-tamer had a working arrangement with the lions? Wouldn't you suggest a suit of armour?" asked Johnny without smiling, and Parker considered the problem for a moment.
@@ -28,9 +28,9 @@ Johnny groaned.
 "That's the answer I've been waiting for; it is the most intelligent thing you've said this morning," said Johnny. "Nevertheless, I shall not follow your excellent advice. I will be dining at the Highlow Club on Thursday. Get me the morning newspaper: I haven't seen it."
 
 ===Chinese===
-"不过要是那个驯狮师跟狮子达成了某种默契呢？你不会建议穿一套盔甲吧？"约翰尼面无表情地问。帕克思索了片刻这个问题。
-"那倒有点像化装舞会了，先生，"他说，"在化装舞会上，当然什么服装都可以。就我个人而言，"他补充道，"我做梦也不会想在任何情况下到狮穴里去吃饭。"
-"这正是我一直在等的答案；这是你今天早上说过的最有见地的话，"约翰尼说，"不过我不会听从你那极好的建议。我周四会在海洛俱乐部（Highlow Club）用餐。把早报给我拿来：我还没看过。"
+「不过要是那个驯狮师跟狮子达成了某种默契呢？你不会建议穿一套盔甲吧？」约翰尼面无表情地问。帕克思索了片刻这个问题。
+「那倒有点像化装舞会了，先生，」他说，「在化装舞会上，当然什么服装都可以。就我个人而言，」他补充道，「我做梦也不会想在任何情况下到狮穴里去吃饭。」
+「这正是我一直在等的答案；这是你今天早上说过的最有见地的话，」约翰尼说，「不过我不会听从你那极好的建议。我周四会在海洛俱乐部（Highlow Club）用餐。把早报给我拿来：我还没看过。」
 
 ===Original===
 He turned the pages apathetically, for the events which were at the moment agitating political London meant nothing in his life. On an inner page he found a brief paragraph which, however, did interest him. It was in the latest news column, and related to the arrest of a burglar, who had been caught red handed breaking into a house in Berkeley Square. The man had given his name as Fenner. Johnny shook his head sadly. He had no doubt as to the identity of the thief, for burglary was Fenner's graft. Since the news had come in the early hours of the morning, there were no details, and he put the paper aside and fell into a train of thought.
@@ -46,7 +46,7 @@ Johnny had that sixth sense which is alike the property of the scientist, the de
 
 ===Chinese===
 自从出达特穆尔以来，约翰尼一直没有机会和那女孩安静地谈谈。今天看来将是他生命中值得铭记的一天。他等了一些时候，因为火车晚点了。他站在宽阔的大厅里，心不在焉地看着周围川流不息的人群、永不停歇的运动和蓬勃的生活，余光里瞥见一个人正朝他悄悄靠拢。
-约翰尼拥有那种科学家、侦探和窃贼共有的第六感。他立刻察觉到了他所说的"逼近的气息"，早在那个衣衫褴褛的陌生人开口之前，他就知道对方是冲自己来的。走近一些后，他认出此人是他在达特穆尔见过的一个犯人，记得他和芬纳同时入狱、犯的是同样的罪，不过在约翰尼穿过那扇阴森的大门后不久就被释放了。
+约翰尼拥有那种科学家、侦探和窃贼共有的第六感。他立刻察觉到了他所说的「逼近的气息」，早在那个衣衫褴褛的陌生人开口之前，他就知道对方是冲自己来的。走近一些后，他认出此人是他在达特穆尔见过的一个犯人，记得他和芬纳同时入狱、犯的是同样的罪，不过在约翰尼穿过那扇阴森的大门后不久就被释放了。
 
 ===Original===
 "I followed you down here, Mr. Gray, but I didn't like to talk to you in the street," said the stranger, apparently immersed in an evening newspaper, and talking, as such men talk, without moving his lips.
@@ -55,10 +55,10 @@ Johnny waited, wondering what was the communication, and not doubting that it ha
 "How do you know Legge shopped him?" asked Johnny, interested.
 
 ===Chinese===
-"我一路跟您到这儿的，格雷先生，但在街上跟您说话不太方便，"陌生人说。他表面上埋头在看一份晚报，像这类人说话那样嘴唇一动不动。
+「我一路跟您到这儿的，格雷先生，但在街上跟您说话不太方便，」陌生人说。他表面上埋头在看一份晚报，像这类人说话那样嘴唇一动不动。
 约翰尼等着，猜测对方要传递什么消息，毫不怀疑此事与芬纳有关。
-"老芬纳被莱格给'点了'（出卖了），"那人说，"他去伯克利广场的一家宅子偷银器，结果希尔托（Shilto）在大厅里等着他。"
-"你怎么知道是莱格出卖了他？"约翰尼来了兴趣。
+「老芬纳被莱格给『点了』（出卖了），」那人说，「他去伯克利广场的一家宅子偷银器，结果希尔托（Shilto）在大厅里等着他。」
+「你怎么知道是莱格出卖了他？」约翰尼来了兴趣。
 
 ===Original===
 "It was a 'shop' all right," said the other without troubling to explain. "If you can put in a good word for Fenner, he'd be much obliged."
@@ -66,8 +66,8 @@ Johnny waited, wondering what was the communication, and not doubting that it ha
 There was no need to tell the furtive man to go. With all a thief's keen perceptions he had seen the eyes of Johnny Gray light up, and with a sidelong glance assured himself as to the cause. Johnny went toward the girl with long strides, and, oblivious to curious spectators and Peter Kane alike, took both her hands in his. Her loveliness always came to him in the nature of a glorious surprise. The grace and poise of her were indefinite quantities that he could not keep exactly in his mind, and inevitably she surpassed his impressions of her.
 
 ===Chinese===
-"肯定是一次'出卖'，"对方懒得解释，"要是您能帮芬纳说句好话，他会感激不尽。"
-"可是，我亲爱的朋友，"约翰尼微微一笑，说，"我又能帮他说谁的好话呢？眼下的情况，我连替自己未婚的姑妈说句话都做不到。我尽力而为吧。"
+「肯定是一次『出卖』，」对方懒得解释，「要是您能帮芬纳说句好话，他会感激不尽。」
+「可是，我亲爱的朋友，」约翰尼微微一笑，说，「我又能帮他说谁的好话呢？眼下的情况，我连替自己未婚的姑妈说句话都做不到。我尽力而为吧。」
 不需要示意那个鬼鬼祟祟的人离开。凭着窃贼特有的敏锐嗅觉，他看到约翰尼·格雷的眼睛亮了起来，斜眼一瞥便确认了原因。约翰尼迈开长腿朝那女孩走去，无视好奇的旁观者和彼得·凯恩，双手握住了她的双手。她的可爱每次给他带来的都是一种绚丽的惊喜。她的优雅和端庄是他无法在心中精确保存的模糊印象，而她总是超出他的记忆。
 
 ===Original===
@@ -78,9 +78,9 @@ Johnny nodded.
 
 ===Chinese===
 他把女孩扶上出租车后，年长的那位将他拉到一边。
-"我对这次海洛俱乐部的晚餐不太放心，"他说，"鸿门宴可不是伊曼纽尔的拿手好戏，约翰尼，这里面肯定有猫腻。你有所准备了吧？"
+「我对这次海洛俱乐部的晚餐不太放心，」他说，「鸿门宴可不是伊曼纽尔的拿手好戏，约翰尼，这里面肯定有猫腻。你有所准备了吧？」
 约翰尼点了点头。
-"伊曼纽尔通常不会这么直白，"他说，"事实上，整件事如此昭然若揭、如此拙劣，我不觉得除了在玛妮的问题上试图把事情摆平之外还有什么别的企图。"
+「伊曼纽尔通常不会这么直白，」他说，「事实上，整件事如此昭然若揭、如此拙劣，我不觉得除了在玛妮的问题上试图把事情摆平之外还有什么别的企图。」
 
 ===Original===
 Peter's face clouded.
@@ -90,9 +90,9 @@ He turned away with a wave of his hand, and Johnny returned to the girl.
 
 ===Chinese===
 彼得的脸色阴沉下来。
-"在这件事上没有什么好摆平的，"他干脆地说，"如果他犯了重婚罪，他就得进去。听明白了，约翰尼。玛妮的名字被拖到光天化日之下会很不好受，但这件事我要一追到底。"
+「在这件事上没有什么好摆平的，」他干脆地说，「如果他犯了重婚罪，他就得进去。听明白了，约翰尼。玛妮的名字被拖到光天化日之下会很不好受，但这件事我要一追到底。」
 他一挥手转身走了，约翰尼回到女孩身边。
-"爸爸怎么了？"出租车驶出车站时她问道，"他这几天总是那么沉默、那么心事重重。我猜那个可怜的老爹在为我操心，其实没必要，因为我从来没这么快乐过。"
+「爸爸怎么了？」出租车驶出车站时她问道，「他这几天总是那么沉默、那么心事重重。我猜那个可怜的老爹在为我操心，其实没必要，因为我从来没这么快乐过。」
 
 ===Original===
 "Why?" asked Johnny, indiscreetly.
@@ -100,9 +100,9 @@ He turned away with a wave of his hand, and Johnny returned to the girl.
 "Was it a great shock to you, Marney?" interrupted the young man quietly.
 
 ===Chinese===
-"为什么？"约翰尼不知轻重地问。
-"因为——哦，嗯，就是，"她说，脸泛起最浅淡的红晕，"首先因为我还没结婚。我讨厌这主意，约翰尼。你不知道我有多讨厌。我现在理解可怜的爸爸为什么那么急着把我嫁进体面人家了。"她那永远压不住的幽默感战胜了她的忧虑，"你知不知道，发现可怜的爸爸干了那么多违法的事，我心里竟有种不道德的自豪感！我想这就是他遗传给我的那种怪癖。"
-"这事对你打击很大吗，玛妮？"年轻人轻声打断了她。
+「为什么？」约翰尼不知轻重地问。
+「因为——哦，嗯，就是，」她说，脸泛起最浅淡的红晕，「首先因为我还没结婚。我讨厌这主意，约翰尼。你不知道我有多讨厌。我现在理解可怜的爸爸为什么那么急着把我嫁进体面人家了。」她那永远压不住的幽默感战胜了她的忧虑，「你知不知道，发现可怜的爸爸干了那么多违法的事，我心里竟有种不道德的自豪感！我想这就是他遗传给我的那种怪癖。」
+「这事对你打击很大吗，玛妮？」年轻人轻声打断了她。
 
 ===Original===
 She nodded.
@@ -112,9 +112,9 @@ She nodded.
 
 ===Chinese===
 她点了点头。
-"是的，但打击就像拳头——会痛，也会消退。被猛力扭转到另一个角度看问题并不好受。真的很痛，约翰尼。不过我觉得当我发现——"她犹豫了。
-"当你发现我是个贼。"
-"当我发现你是——哦，约翰尼，你为什么要那样？你有那么多优势；你是大学毕业生，是个绅士——约翰尼，你真不该那样。爸爸还有个借口；他跟我说过他年轻时的奋斗和生活有多艰难。可你有他从未有过的机会。不义之财不是好财，对吧，约翰尼？"
+「是的，但打击就像拳头——会痛，也会消退。被猛力扭转到另一个角度看问题并不好受。真的很痛，约翰尼。不过我觉得当我发现——」她犹豫了。
+「当你发现我是个贼。」
+「当我发现你是——哦，约翰尼，你为什么要那样？你有那么多优势；你是大学毕业生，是个绅士——约翰尼，你真不该那样。爸爸还有个借口；他跟我说过他年轻时的奋斗和生活有多艰难。可你有他从未有过的机会。不义之财不是好财，对吧，约翰尼？」
 
 ===Original===
 He was silent, and then, with a quick, breath-catching sigh, she smiled again.
@@ -123,8 +123,8 @@ He was silent, and then, with a quick, breath-catching sigh, she smiled again.
 
 ===Chinese===
 他沉默着。然后她快速而轻轻叹了口气，又露出了笑容。
-"我不是来给你上课的，甚至也不会要求你为了我从此走正道。因为，约翰尼——"她将一只微凉的手掌覆在他的手背上——"我不会像故事书里的善良仙女那样，试图把你从你自己手里救出来。"
-"我已经得救了，"约翰尼带着戏谑的微笑说，"你说得完全对：我没有理由去当贼。我是环境的牺牲品。也许是这个游戏的诱惑——不，不，不是那个。改天我会告诉你为什么离开了正直的路。那是一个漫长而离奇的故事。"
+「我不是来给你上课的，甚至也不会要求你为了我从此走正道。因为，约翰尼——」她将一只微凉的手掌覆在他的手背上——「我不会像故事书里的善良仙女那样，试图把你从你自己手里救出来。」
+「我已经得救了，」约翰尼带着戏谑的微笑说，「你说得完全对：我没有理由去当贼。我是环境的牺牲品。也许是这个游戏的诱惑——不，不，不是那个。改天我会告诉你为什么离开了正直的路。那是一个漫长而离奇的故事。」
 
 ===Original===
 She made no further reference to his fall, and throughout the lunch was her own gay self. Looking down at her hand, Johnny saw, with satisfaction, that the platinum wedding-ring she had worn had been replaced by a small, plain gold ring, ornamented with a single turquoise, and his breath came faster. He had first met her at a gymkhana, a country fair which had been organised for charity, and the ring had been the prize he had won at a shooting match, one of the gymkhana features—though it was stretching terminology to absurd lengths so to describe the hotch-potch of contests which went to the making of the programme—and had offered it to her as whimsically as it had been accepted. Its value was something under a pound. To Johnny, all the millions in the world would not have given him the joy that its appearance upon her finger gave him now.
@@ -141,7 +141,7 @@ She met his eyes steadily and nodded. It was the strangest of all proposals, and
 
 ===Chinese===
 午餐过后，她又回到了不愉快的话题上。
-"约翰尼，你会很小心的，对吧？爸爸说杰夫·莱格恨你，他可不是在开玩笑。他说杰弗里和他父亲什么事都干得出来，会伤害你——还有我，"她补充道。
+「约翰尼，你会很小心的，对吧？爸爸说杰夫·莱格恨你，他可不是在开玩笑。他说杰弗里和他父亲什么事都干得出来，会伤害你——还有我，」她补充道。
 约翰尼俯身靠近桌子，压低了声音。
-"玛妮，等这事了结——我是说，你解除婚姻之后——你会接受我吗——不管我是什么人？"
+「玛妮，等这事了结——我是说，你解除婚姻之后——你会接受我吗——不管我是什么人？」
 她坦然地迎着他的目光，点了点头。这是所有求婚中最奇特的一次。而杰弗里·莱格——他在车站目睹了他们的会面，一路跟踪她到了这里——此刻正从餐厅的一处阳台上俯视着他们，脸色涨得更红了，猜透了那一幕意味着什么。

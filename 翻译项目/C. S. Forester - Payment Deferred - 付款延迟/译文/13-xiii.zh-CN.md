@@ -1,6 +1,6 @@
-## XIII
-
-===Original===The peace that had been so rudely disturbed was only with difficulty regained. The Marbles found it hard to settle down once more into the old groove. And no sooner had they begun to do so than another interruption to their peace﻿—if their panic-stricken existence can be so called﻿—occurred, this time at the hands of a more dangerous person, Madame Collins.
+## XIII / XIII
+===Original===
+The peace that had been so rudely disturbed was only with difficulty regained. The Marbles found it hard to settle down once more into the old groove. And no sooner had they begun to do so than another interruption to their peace﻿—if their panic-stricken existence can be so called﻿—occurred, this time at the hands of a more dangerous person, Madame Collins.
 
 She had come to the limit of her patience. Nearly six months had elapsed since she had paid into her account a little roll of banknotes which might have been traced, had anyone taken the trouble, to Mr. Marble. After that last terrible occurrence, when that silly boy John had met with the motorcycling accident, she had indeed been content to wait a while, until matters should be quieter again, but this wait was too long altogether. Dressmaking in a back street in Dulwich with an automaton of a husband began to annoy her exceedingly. Anything was better than that, she decided. Even at Christmas time she had meditated action, but Winnie had been there when she called, and Winnie had looked her up and down with cool insolence and even Marguerite Collins had been abashed﻿—or, rather, had decided that it would be better if Winnie were not her enemy. She bided her time awaiting a more favourable moment.
 
@@ -17,7 +17,8 @@ Marguerite Collins was determined to have no nonsense. As the door opened she st
 
 玛格丽特·科林斯打定主意，容不得半点含糊。门一开她就跨了进来，不等马布尔把门重新带上，人已经穿进客厅，坐下了。马布尔走到她跟前站定，一脸疲惫，一脸木然。眼见得要出乱子了，而马布尔先生实在没有应付乱子的心气。
 
-===Original===“Well, what is it?” asked Marble.
+===Original===
+“Well, what is it?” asked Marble.
 
 Marguerite did not answer at once. She threw back the fur from round her neck and drew off her gloves with slow, deliberate movements. With a gesture she made much of her round, white throat and her plump hands. Six months ago this alone would have stirred Marble into action, but now it left him unmoved. Those six months had been spent in sluggish over-drinking and in frothy anxiety. Besides, he had had his will of her, and Marguerite was not of the type to revive dead passion. All this Marguerite realized as she watched, keenly but covertly, his unshaved face and the expressionless blue eyes. It was as she feared. Well, it would have to be pure business, then, without the frail disguise of anything else.
 
@@ -34,7 +35,8 @@ Marguerite did not answer at once. She threw back the fur from round her neck an
 
 “不高兴。”马布尔说，懒得讲什么客套。说实在的，除了外面那个阴沉沉的后院泥土底下埋着的东西，他很快就要想不动任何别的事情了。
 
-===Original===But the monosyllable roused Madame Collins to fury. It hurt, the more so as she had realized it previously.
+===Original===
+But the monosyllable roused Madame Collins to fury. It hurt, the more so as she had realized it previously.
 
 “You are not polite,” she said, a faint flush appearing on her soft﻿—over-soft﻿—cheeks.
 
@@ -55,7 +57,8 @@ Marguerite did not answer at once. She threw back the fur from round her neck an
 
 “不记得。”马布尔说。
 
-===Original===“No, no, no! Have you nothing else to say to me except ‘no’?”
+===Original===
+“No, no, no! Have you nothing else to say to me except ‘no’?”
 
 “No,” said Marble. He could hardly be said to be intentionally rude; but a man whose mind chooses that particular moment to run off on its favourite track towards arrest and execution is in no fit state to argue any point whatever with a hot-tempered woman﻿—especially when he is in the wrong.
 
@@ -76,7 +79,8 @@ She spoke calmly, and she allowed just as much of the old sweetness to creep int
 
 “你听着，威尔（Will）。我有难处了。天大的难处。我丈夫——你知道他那个人，我对你讲过的，啊，讲了不知多少回——他简直叫人忍无可忍。我恨他。如今我想——他也恨我了。我必须离开他。我必须走。我要回诺曼底（Normandy）去，回鲁昂（Rouen）去。可我必须有钱。他一个子儿也没有。我也没有。威尔，亲爱的——”
 
-===Original===Marble made one of the greatest mistakes of his life when he said “no” for the fifth time that morning. The flush on Marguerite’s cheeks became deeper; she was scarlet with indignation. It is doubtful why Marble should have said it; a single one of those unspent hundreds from his annual income would have ended the matter for the time. But the refusal slipped out of his mouth before he was aware of it; he was only trying to temporize. City caution told him that this was blackmail, and that it is fatal to yield to a blackmailer; he also realized at the back of his mind that he most certainly had not in the house at that moment enough ready money to satisfy her, and he was not going to give her a cheque﻿—not he. So he said “no” really meaning “yes,” and had he not been so dull-witted that morning he would have bitten his tongue out rather than have said it.
+===Original===
+Marble made one of the greatest mistakes of his life when he said “no” for the fifth time that morning. The flush on Marguerite’s cheeks became deeper; she was scarlet with indignation. It is doubtful why Marble should have said it; a single one of those unspent hundreds from his annual income would have ended the matter for the time. But the refusal slipped out of his mouth before he was aware of it; he was only trying to temporize. City caution told him that this was blackmail, and that it is fatal to yield to a blackmailer; he also realized at the back of his mind that he most certainly had not in the house at that moment enough ready money to satisfy her, and he was not going to give her a cheque﻿—not he. So he said “no” really meaning “yes,” and had he not been so dull-witted that morning he would have bitten his tongue out rather than have said it.
 
 Marguerite condescended to use a threat or two.
 
@@ -85,7 +89,8 @@ Marguerite condescended to use a threat or two.
 Marble’s face had turned from pale to flushed and back again to pallor.
 
 ===Chinese===
-那天上午，马布尔第五次说出那个“不”字，铸成了他一生中最重大的错误之一。玛格丽特脸颊上的红晕加深了，她气得满脸通红。为什么马布尔偏要说这个“不”字，实在说不清；他年收入里还没动用的那几百英镑，只消随手拿出一张，就足以把眼下这桩事暂时了结。可是拒绝的话没等他省悟便溜出了口——他本只想拖延周旋。伦敦金融城（the City）式的谨慎告诫他：这是敲诈，而对敲诈者让步是致命的；他心底还明白，此刻家里断然凑不出够打发她的现钱，而支票他是决计不给的——他才不给呢。于是他嘴上说“不”，心里想的其实是“行”，倘若那天上午他不是那么昏聩，他宁可把舌头咬下来，也决不说出那个字。
+
+那天上午，马布尔第五次说出那个“不”字，铸成了他一生中最重大的错误之一。玛格丽特脸颊上的红晕加深了，她气得满脸通红。为什么马布尔偏要说这个“不”字，实在说不清；他年收入里还没动用的那几百英镑，只消随手拿出一百，就足以把眼下这桩事暂时了结。可是拒绝的话没等他省悟便溜出了口——他本只想拖延周旋。伦敦金融城（the City）式的谨慎告诫他：这是敲诈，而对敲诈者让步是致命的；他心底还明白，此刻家里断然凑不出够打发她的现钱，而支票他是决计不给的——他才不给呢。于是他嘴上说“不”，心里想的其实是“行”，倘若那天上午他不是那么昏聩，他宁可把舌头咬下来，也决不说出那个字。
 
 玛格丽特屈尊施展出那么一两句威胁。
 
@@ -93,7 +98,8 @@ Marble’s face had turned from pale to flushed and back again to pallor.
 
 马布尔的脸由白转红，又由红转回惨白。
 
-===Original===The stab had gone home. Anything rather than let Annie know. Annie held the key of his life in her hand; she had guessed his secret, he was sure of it. The knowledge had troubled him little up to the moment. She had been a cipher in his life for so long that he had hardly cared, save that it had made it uncomfortable to meet her eyes. But if Annie were to know of this! His drink-dazed mind realized for the first time how desperately necessary it was that Annie should be kept in a good humour. The terror in his breast made him lose control over himself.
+===Original===
+The stab had gone home. Anything rather than let Annie know. Annie held the key of his life in her hand; she had guessed his secret, he was sure of it. The knowledge had troubled him little up to the moment. She had been a cipher in his life for so long that he had hardly cared, save that it had made it uncomfortable to meet her eyes. But if Annie were to know of this! His drink-dazed mind realized for the first time how desperately necessary it was that Annie should be kept in a good humour. The terror in his breast made him lose control over himself.
 
 “All right, I’ll pay you,” he said. “How much is it?”
 
@@ -114,7 +120,8 @@ He had cut the ground from under his feet. He had shown her which was the best c
 
 “我——我可拿不出这么多！”
 
-===Original===The surprise in Mr. Marble’s voice was obvious and genuine; but Marguerite was quick-witted enough to see that he really could afford the huge sum.
+===Original===
+The surprise in Mr. Marble’s voice was obvious and genuine; but Marguerite was quick-witted enough to see that he really could afford the huge sum.
 
 “Three hundred pounds,” she said again.
 
@@ -135,7 +142,8 @@ Marble went over to the gilt bureau and wrote out the cheque.
 
 马布尔走到那架镀金写字台跟前，把支票开了出来。
 
-===Original===She was just re-clasping her handbag when they heard Annie Marble’s key in the door. When she entered the room Marble was the one that was obviously discomposed. She herself was honey-sweet as usual, calm and self-possessed.
+===Original===
+She was just re-clasping her handbag when they heard Annie Marble’s key in the door. When she entered the room Marble was the one that was obviously discomposed. She herself was honey-sweet as usual, calm and self-possessed.
 
 “I have come to say goodbye,” she said. “Tomorrow I go to France.”
 
@@ -156,7 +164,8 @@ With that she was gone. It was rather a pity that Mr. Marble should have been s
 
 说完这话她就走了。只是马布尔先生那副巴不得她快走的焦急未免太露骨，不能不说是一桩憾事。可不是么，她自己才急着离开这所房子呢，好赶紧抢在马布尔止付之前把那张支票兑成现钱——倘若他碰巧缓过劲儿来、真会去止付的话——不过她自己的这份急切，倒是一点儿也没有外露。当时马布尔太太确实没有留意丈夫的紧张，可是这一类小事，正如时间已经证明的那样，自有法子留在马布尔太太的记忆里，专挑不凑巧的当口重新浮上来。
 
-===Original===After Madame Collins’ departure Mr. Marble eyed his wife anxiously. He had realized now that she was a person of immense importance to his affairs, and, what was more, that she was, after all, someone who might, should it so happen, act independently. He had grown so used all his life to regarding her as the very reverse of a free agent, as obedient to himself almost as one of his own limbs, that the reflection that she might not be so startled him. There was only one thing, Marble knew, that would make her break out contrary to his wishes, but that was the least accountable of all factors. If Annie got to know that he had been unfaithful to her; if she had it forced home upon her that his love for her﻿—if ever it had existed; and it had in her imagination, which was all that mattered﻿—was dead, then she would be capable of doing the most unexpected things. She would not deliberately betray him﻿—not even terror-maddened Marble thought that﻿—but she might in her consternation allow something to escape her that would set in action that swarm of rumours and the resultant investigation that Mr. Marble so dreaded. It was of the first importance that she should continue to think he loved her. And the fact that he endowed this circumstance with its full importance was directly due to Madame Collins. At the moment he felt almost grateful to the latter for showing him this. But he eyed his wife anxiously, for all that. It was an added complication, and the burden of his troubles was already almost more than he could bear.
+===Original===
+After Madame Collins’ departure Mr. Marble eyed his wife anxiously. He had realized now that she was a person of immense importance to his affairs, and, what was more, that she was, after all, someone who might, should it so happen, act independently. He had grown so used all his life to regarding her as the very reverse of a free agent, as obedient to himself almost as one of his own limbs, that the reflection that she might not be so startled him. There was only one thing, Marble knew, that would make her break out contrary to his wishes, but that was the least accountable of all factors. If Annie got to know that he had been unfaithful to her; if she had it forced home upon her that his love for her﻿—if ever it had existed; and it had in her imagination, which was all that mattered﻿—was dead, then she would be capable of doing the most unexpected things. She would not deliberately betray him﻿—not even terror-maddened Marble thought that﻿—but she might in her consternation allow something to escape her that would set in action that swarm of rumours and the resultant investigation that Mr. Marble so dreaded. It was of the first importance that she should continue to think he loved her. And the fact that he endowed this circumstance with its full importance was directly due to Madame Collins. At the moment he felt almost grateful to the latter for showing him this. But he eyed his wife anxiously, for all that. It was an added complication, and the burden of his troubles was already almost more than he could bear.
 
 And yet perhaps, although Mr. Marble did not appreciate it, this new complication was for the time at least a blessing in disguise. It took Mr. Marble’s mind off the main point of his troubles, and that was more than anything else had done during the last year. The situation reacted upon him in such a way that for twenty-four hours Mr. Marble hardly drank any whisky at all.
 
@@ -173,7 +182,8 @@ He made no progress in his own estimation, that is to say. Thirty-six hours afte
 
 这是说，照他自己的估量，他没有进展。打定这个主意之后三十六个小时，马布尔先生在妻子面前仍旧感到近乎羞怯、近乎窘迫。可马布尔太太已经察觉出些什么了。首先，当然，她察觉出他没有喝醉。这是明摆着的。这份节制，一半出于有意，一半出于本能，全仗着马布尔先生心里明白：脑子最好保持清醒，在妻子眼里也要显得尽量有魅力。可还有一半是因为，心里挂着这个新难题，马布尔先生腾不出工夫去想别的烦恼，自然也就用不着拿酒把心思灌麻了。
 
-===Original===But Mrs. Marble noticed more than his soberness. She caught him repeatedly looking at her with an anxious air﻿—the same manner as a courting lover might display. And he made one or two tentative attempts at conversation with her too. Seeing that he had said nothing to her for months save the one or two words that had to be said this was an enormous difference. He looked at her, he spoke to her, with a shyness that set her fluttering, and more than once he opened his mouth as though to say something to her and then held back at the last minute, obviously embarrassed. Mrs. Marble felt strangely pleased. After all, dear Will was her whole life, especially now that John was no longer with her, and, secret or no secret, this new wooing in this strange shy fashion was grateful to her and gave her a warm, comforted, feeling.
+===Original===
+But Mrs. Marble noticed more than his soberness. She caught him repeatedly looking at her with an anxious air﻿—the same manner as a courting lover might display. And he made one or two tentative attempts at conversation with her too. Seeing that he had said nothing to her for months save the one or two words that had to be said this was an enormous difference. He looked at her, he spoke to her, with a shyness that set her fluttering, and more than once he opened his mouth as though to say something to her and then held back at the last minute, obviously embarrassed. Mrs. Marble felt strangely pleased. After all, dear Will was her whole life, especially now that John was no longer with her, and, secret or no secret, this new wooing in this strange shy fashion was grateful to her and gave her a warm, comforted, feeling.
 
 It was the evening after Madame Collins’ visit that it really began over again. They were sitting together in the back room, trying to talk, when Collins himself called. Mrs. Marble brought him in. He was a frail, pale, fair man, and he looked white and fagged. He sat down on the chair offered him with a sigh.
 
@@ -190,7 +200,8 @@ It was the evening after Madame Collins’ visit that it really began over again
 
 “怎么，玛格丽特？嗐，是啊，她昨天来过这儿。她说她正要去度假。她说她要去的是哪儿来着，威尔？”
 
-===Original===“Normandy, of course,” said Marble. He wanted to appear to know as little as possible about the business.
+===Original===
+“Normandy, of course,” said Marble. He wanted to appear to know as little as possible about the business.
 
 “I thought as much,” sighed Collins.
 
@@ -211,7 +222,8 @@ Neither of the Marbles spoke, and after a moment Collins went on:
 
 “可她没说她要上哪儿去吗？”这天晚上马布尔太太的话兴怎么也按不住，全是让丈夫的殷勤给抬起来的。
 
-===Original===“No. I didn’t know that she was going. She took good care of that. She has taken everything with her.”
+===Original===
+“No. I didn’t know that she was going. She took good care of that. She has taken everything with her.”
 
 “Everything?” Mrs. Marble did not understand.
 
@@ -232,7 +244,8 @@ The Marbles felt the uselessness of trying to console him. No word was said for 
 
 “对不起，打扰你们了。”他有气无力地说，“可是我——我就是想知道。”接着，心头一阵冲动，他又添上一句：“自己的妻子，倒要来问旁人，这滋味真不是人受的。可是——我本不想让她走的。我不想让她走啊。”
 
-===Original===He almost broke down, but turned away and began to stumble to the door. Marble followed him. Halfheartedly, but in a man-of-the-world tone, he offered his help.
+===Original===
+He almost broke down, but turned away and began to stumble to the door. Marble followed him. Halfheartedly, but in a man-of-the-world tone, he offered his help.
 
 “If there’s anything I can do, Collins﻿—”
 
@@ -253,7 +266,8 @@ The Marbles felt the uselessness of trying to console him. No word was said for 
 
 “不，我用不着钱。要用钱的是她。”
 
-===Original===Collins was feeling his way blindly, weakly, down the passage. His shoulders drooped. Clearly he was quite broken down by the desertion of his wife﻿—much more than Marble had expected. It became obvious that Marguerite’s tales of their unhappiness together had been one-sided.
+===Original===
+Collins was feeling his way blindly, weakly, down the passage. His shoulders drooped. Clearly he was quite broken down by the desertion of his wife﻿—much more than Marble had expected. It became obvious that Marguerite’s tales of their unhappiness together had been one-sided.
 
 “Well, if there *is* anything I can do﻿—” said Marble again.
 
@@ -274,7 +288,8 @@ Marble nodded.
 
 马布尔点了点头。
 
-===Original===“And what a hateful woman she must be!” she went on. “I thought the first time I saw her that she was﻿—well, you know, like that.”
+===Original===
+“And what a hateful woman she must be!” she went on. “I thought the first time I saw her that she was﻿—well, you know, like that.”
 
 Mrs. Marble had not thought anything of the kind; but she thought she did, after the event.
 
@@ -291,7 +306,8 @@ Mrs. Marble had not thought anything of the kind; but she thought she did, afte
 
 “他从前一定爱她爱得很深。可怜的人！如今她走了，把他孤零零一个人撂下了。蛇蝎心肠的女人！”
 
-===Original===The tears were even more imminent in her eyes now, as she stood by him, and there was a strange surge of emotion in her breast. Marble looked at her queerly. Both their hearts were throbbing tumultuously.
+===Original===
+The tears were even more imminent in her eyes now, as she stood by him, and there was a strange surge of emotion in her breast. Marble looked at her queerly. Both their hearts were throbbing tumultuously.
 
 “You wouldn’t do a thing like that, would you?” said Marble, his hands playing with her sleeves.
 

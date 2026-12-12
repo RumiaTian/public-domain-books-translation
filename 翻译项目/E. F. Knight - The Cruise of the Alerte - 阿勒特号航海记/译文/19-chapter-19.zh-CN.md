@@ -154,9 +154,8 @@ February 3.﻿—This morning very clear; so see distinctly for first time the t
 February 4.﻿—Sail into bay. Still high surf. A signal flying on shore which we cannot distinguish, so sail somewhat nearer in. Are becalmed under Sugarloaf. Then a squall﻿—then taken aback by another squall﻿—then calm again. We drift towards Noah’s Ark, up whose face the sea is breaking fifty or sixty feet high. Another squall; wear vessel and clear out of bay. A very squally day, with baffling winds making it more than usually dangerous to enter the bay.
 
 ===Chinese===
-2 月 4 日——驶入湾中。碎浪依然高猛。岸上飘着一面我们辨不出的信号旗，于是稍稍驶近了些。到了糖面包山脚下便陷入无风。接着一阵狂风——又被另一阵狂风顶反了帆——复归于无风。我们朝「诺亚方舟」漂去，海浪正扑上它那面崖壁，掀起五六十英尺高。又来一阵狂风；掉转船头，驶出湾去。这日狂风阵阵，乱风离谱，进湾比平常凶险得多。
 
----
+2 月 4 日——驶入湾中。碎浪依然高猛。岸上飘着一面我们辨不出的信号旗，于是稍稍驶近了些。到了糖面包山脚下便陷入无风。接着一阵狂风——又被另一阵狂风顶反了帆——复归于无风。我们朝「诺亚方舟」漂去，海浪正扑上它那面崖壁，掀起五六十英尺高。又来一阵狂风；掉转船头，驶出湾去。这日狂风阵阵，乱风离谱，进湾比平常凶险得多。
 
 ===Original===
 At last, on February 5, after having made three vain attempts to cross the barrier of tumbling surf, the whaleboat was successfully launched, and we saw her come out safely from the line of breakers at the end of the bay; then the men pulled away towards us, visible one moment as the boat rose to the top of the swell, and hidden the next moment from our sight by the rollers as she sank into the valleys between them.

@@ -6,7 +6,7 @@ We heard nothing more from Bish Ware that evening. Joe and Tom Kivelson and Osca
 He was grateful for that, and he didn’t lift an eyebrow when he saw the artillery we had with us. He knew, already, what the score was, and the rules, or absence thereof, of the game, and accepted us as members of his team. We dropped to the Bottom Level and went, avoiding traffic, to where the wax was stored. There were close to a dozen guards there now, all heavily armed.
 
 ===Chinese===
-那天晚上，我们再没听到比什·韦尔的任何消息。乔·基维尔森、汤姆·基维尔森和奥斯卡·藤泽都在《时报》大楼过的夜；早饭后，爸爸打电话到航天港医院询问穆雷尔的情形。他一夜安睡，经皮肤吸收进去的毒物似乎已经排尽。爸爸同他谈了话，劝他在有人来接之前别急着离开。汤姆和我开了一辆车——还各自带了一支手枪、外加一支冲锋枪——去接他。临动身前的最后一刻，我想起自己对他那条裤子干过的好事，便打开他的行李，给他另取了一套衣裳。
+那天晚上，我们再没听到比什·韦尔的任何消息。乔·基维尔森、汤姆·基维尔森和奥斯卡·藤泽都在《时报》大楼过的夜；早饭后，爸爸打电话到太空港医院询问穆雷尔的情形。他一夜安睡，经皮肤吸收进去的毒物似乎已经排尽。爸爸同他谈了话，劝他在有人来接之前别急着离开。汤姆和我开了一辆车——还各自带了一支手枪、外加一支冲锋枪——去接他。临动身前的最后一刻，我想起自己对他那条裤子干过的好事，便打开他的行李，给他另取了一套衣裳。
 
 他对此很是感激，而看见我们随身携带的这一批「重家伙」，他连眉毛也没抬一下。他早已明白眼下是什么局面，也明白了这场游戏的规则——或者说，明白了这游戏压根儿没有规则——并且把我们当作了自己一伙的人。我们降到城市底层（Bottom Level），避开主干车流，驶往存放蜡的地方。那儿如今有将近十二名守卫，个个全副重装武备。
 
@@ -26,11 +26,9 @@ After Murell had finished his inspection and we’d gotten back in the car and w
 “Eighty centisols a pound,” he said. Nice and definite; quite a difference from the way he stumbled around over listing his previous publications. “Seventy-five’s the Kapstaad price, regardless of what you people here have been getting from that crook of a Belsher. We’ll have to go far enough beyond that to make him have to run like blazes to catch up. You can put it in the *Times* that the day of monopolistic marketing on Fenris is over.”
 
 ===Chinese===
-穆雷尔查验完毕，我们回到车里升空。我问他打算出个什么价，那口气倒好像我是桑多尔港最大一条船的船长似的。可不，这事对我们和对猎怪手们一样要紧。蜡卖得越贵，我们卖给商家们的广告就越多，向我们租用电传打字机的人也就越多。
+穆雷尔查验完毕，我们回到车里升空。我问他打算出个什么价，那口气倒好像我是桑多尔港最大一条船的船长似的。可不，这事对我们和对猎怪手们一样要紧。蜡卖得越贵，我们卖给商家们的广告就越多，向我们租用电传印报机的人也就越多。
 
 「八十厘索尔一磅，」他说。干脆利落，毫不含糊；比起他列举自己从前那些大作时的磕磕绊绊，简直判若两人。「卡普斯塔德（Kapstaad）的行情是七十五，不管你们本地人一直从贝尔歇那个骗子手里拿到的是多少。我们必须把价抬得足够高，让他得玩儿了命才追得上。你们尽管在《时报》上登出来：芬尼斯垄断经营的日子，到头了。」
-
----
 
 ===Original===
 When we got back to the *Times*, I asked Dad if he’d heard anything more from Bish.
@@ -100,7 +98,7 @@ Llewellyn shrugged. “Probably didn’t want to bother taking a couple of steps
 
 这我信。那种玩意儿一枚足有二百来磅重。乔·基维尔森骂了一句粗口。
 
-「他把这儿当成原子时代之前的第一世纪了？船上难道连一台升举器都没有？」
+「他把这儿当成原子纪元之前的第一世纪了？船上难道连一台升举器都没有？」
 
 卢埃林耸了耸肩。「多半是懒得费那几步路去取一台。医生嘱咐他接受治疗、留院观察一天上下。」
 

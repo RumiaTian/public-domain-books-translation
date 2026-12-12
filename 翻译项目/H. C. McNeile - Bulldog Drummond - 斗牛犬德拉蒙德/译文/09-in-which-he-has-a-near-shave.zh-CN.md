@@ -4,7 +4,8 @@
 “Captain, you have me guessing.” The American bit the end off another cigar, and leaned back in his chair. “You say that swell Frenchman with the waiters hovering about like fleas round a dog’s tail is the reason you came to Paris. Is he kind of friendly with Hiram C. Potts?”
 
 ===Chinese===
-「上尉，您可真把我考住了。」那美国人咬掉又一支雪茄的烟头，朝椅背上一靠。「您是说，那位气派的法国人——侍者围着他团团转，活像狗尾巴上的一群跳蚤——就是您来巴黎的缘由。他跟海勒姆·C·波茨是不是有点儿交情？
+
+「上尉，您可真把我考住了。」那美国人咬掉又一支雪茄的烟头，朝椅背上一靠。「您是说，那位气派的法国人——侍者围着他团团转，活像狗尾巴上的一群跳蚤——就是您来巴黎的缘由。他跟海勒姆·C·波茨是不是有点儿交情？」
 
 ===Original===
 Drummond laughed.

@@ -274,7 +274,7 @@ The young man put down the tray. Something in the way he looked at it prompted R
 
 年轻人放下托盘。他望着那份饭菜的神情促使罗斯向他发出邀请：「跟我一起吃点？我一个人吃不完。」
 
-「谢谢；那我就不客气了。我，呃，送完这趟本来就到了歇班的时候。」他把冒着热气的饮料倒进扣在壶口的杯子里，客气地推给罗斯，自己抱着壶嘴对嘴灌了一大口。「你是星际飞船上的？」他嘴里塞着三明治问。
+「谢谢；那我就不客气了。我，呃，送完这趟本来就到了歇班的时候。」他把冒着热气的饮料倒进扣在壶口的杯子里，客气地推给罗斯，自己抱着壶嘴对嘴灌了一大口。「你是星舰上的？」他嘴里塞着三明治问。
 
 ===Original===
 “Yes. I﻿—the captain, that is﻿—wants to contact an outfit called Cavallo Machine-Tool. You know where they are?”
@@ -646,7 +646,7 @@ Miss Cavallo dropped all traces of a smile. Her face was like flint as she stood
 
 卡瓦洛小姐脸上笑容的痕迹一扫而空。她站起来，指着窗户，脸像燧石一样。「年轻人，」她冷冰冰地说，「朝外头看看。那是卡瓦洛机床公司。它看着像我们要完蛋的样子吗？」
 
-「我知道，可是克莱德、塞尔纳斯一号、拉根斯世界——我至少能数出一打行星——都*没了*。您就没想过，下一个也许就是您？」
+「我知道，可是克莱德、瑟努斯一号、拉根斯世界——我至少能数出一打行星——都*没了*。您就没想过，下一个也许就是您？」
 
 ===Original===
 Miss Cavallo kept her voice level, but only with a visible effort.

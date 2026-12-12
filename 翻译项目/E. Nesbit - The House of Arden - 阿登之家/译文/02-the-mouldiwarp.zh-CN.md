@@ -208,6 +208,7 @@ The mole paused.
 Edred thought of “The Lays of Ancient Rome.”
 
 ===Chinese===
+
 鼹鼠停了下来。
 
 「俺*总得*让你们再找得着俺。别自个儿折磨自个儿了。」它辛酸地说。「你们要找俺，就上丘顶上来，念一首诗唤俺，俺就来。」说完它又动身了。
@@ -216,7 +217,7 @@ Edred thought of “The Lays of Ancient Rome.”
 
 「嗷，什么都行。随你们挑，随你们选。」
 
-埃德雷德想起了《古罗马谣曲》（“The Lays of Ancient Rome”）。
+埃德雷德想起了《古罗马谣曲》（*The Lays of Ancient Rome*）。
 
 ===Original===
 “Only ’tain’t no good without you makes it up yourselves,” said the Mouldiwarp.
@@ -737,9 +738,10 @@ And instantly there was the white mole.
 “What do you want now?” it said very crossly indeed. “And call that poetry?”
 
 ===Chinese===
+
 埃德雷德掏出一截粉红色粉笔，可他没有纸，埃尔弗丽达只好扯出她的白衬裙，裙摆上压一块大石头，两只手绷紧了举着，让埃德雷德照她的口授写。
 
-随后埃德雷德用起功来，把那几句诗翻来覆去念了一遍又一遍，就像他惯常背《伊夫里之战》（“The Battle of Ivry”）那样，直到最后他能站起身来念——
+随后埃德雷德用起功来，把那几句诗翻来覆去念了一遍又一遍，就像他惯常背《伊夫里之战》（*The Battle of Ivry*）那样，直到最后他能站起身来念——
 
 > 「『噢，穆迪沃普，求你快出来，
 > 指点我该怎么办、从哪儿开
@@ -1030,9 +1032,10 @@ So Elfrida was blindfolded with her best silk scarf—the blue one with the hems
 “We’ve looked everywhere here,” said Edred, but Elfrida did not stop for that.
 
 ===Chinese===
+
 「我*敢肯定*有。」埃尔弗丽达说，焦心焦得太久，鼻子里抽了抽。「这样吧——咱们就照『意念游戏』（willing game）的玩法来玩。我蒙上眼睛，你牵着我的手，用意念引导我找到那扇门。」
 
-「我可不信心念游戏这一套。」埃德雷德没好气地说。
+「我可不信意念游戏这一套。」埃德雷德没好气地说。
 
 「我也不信。」埃尔弗丽达说；「可咱们总得想点办法呀。一屁股坐下光嚷着没有门，顶什么用。」
 

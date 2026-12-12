@@ -223,6 +223,6 @@ The rough roadway began to climb, and this gave him an additional advantage, for
 What followed he could only guess. There was a scream from Stalletti, and suddenly the car lurched violently to the left and broke through a clump of bushes. For a second there was silence, and then a horrible crash. Dick ran to the edge of the quarry and saw the car tumbling over and over down the almost precipitous slope. Down, down, down it went, into the deep, still pool in which the moon was reflected.
 
 ===Chinese===
-崎岖的路开始上坡，这又给了他一层便宜：车上载得沉——比握着方向盘的斯塔莱蒂所想象的更沉——车速眼见得慢了下来，他正一寸一寸逼近，忽见那个攀在车尾的人猛地翻上了引擎罩。
+崎岖的路开始上坡，这又给了他一层便宜：车上载得沉——比握着方向盘的斯塔莱蒂所想象的更沉——车速眼见得慢了下来，他正一寸一寸逼近，忽见那个攀在车尾的人猛地翻上了车篷。
 
 随后的事，他只能凭猜测了。斯塔莱蒂发出一声尖叫，汽车猛地向左一挫，撞穿了一丛灌木。先是一秒钟的寂静，接着是一声可怕的巨响。迪克奔到采石场边缘，眼看着汽车在近乎陡直的坡壁上一路翻滚而下。掉啊，掉啊，掉啊，一直坠进那泓映着月亮的幽深止水里。

@@ -1,4 +1,4 @@
-## VIII / 第八章
+## VIII / 八
 
 ===Original===
 For over two years now had Black-No-More, Incorporated, been carrying on its self-appointed task of turning Negroes into Caucasians. The job was almost complete, except for the black folk in prisons, orphan asylums, insane asylums, homes for the aged, houses of correction and similar institutions. Those who had always maintained that it was impossible to get Negroes together for anything but a revival, a funeral or a frolic, now had to admit that they had cooperated well in getting white. The poor had been helped by the well-to-do, brothers had helped sisters, children had assisted parents. There had been revived some of the same spirit of adventure prevalent in the days of the Underground Railroad. As a result, even in Mississippi, Negroes were quite rare. In the North the only Negroes to be seen were mulatto babies whose mothers, charmed by the beautiful color of their offspring, had defied convention and not turned them white. As there had never been more than two million Negroes in the North, the whitening process had been viewed indifferently by the masses because those who controlled the channels of opinion felt that the country was getting rid of a very vexatious problem at absolutely no cost; but not so in the South.
@@ -22,7 +22,7 @@ The deep concern of the Southern Caucasians with chivalry, the protection of whi
 The economic loss to the South by the ethnic migration was considerable. Hundreds of wooden railroad coaches, long since condemned as death traps in all other parts of the country, had to be scrapped by the railroads when there were no longer any Negroes to Jim Crow. Thousands of railroad waiting rooms remained unused because, having been set aside for the use of Negroes, they were generally too dingy and unattractive for white folk or were no longer necessary. Thousands of miles of streets located in the former Black Belts, and thus without sewers or pavement, were having to be improved at the insistent behest of the rapidly increased white population, real and imitation. Real estate owners who had never dreamed of making repairs on their tumbledown property when it was occupied by the docile Negroes, were having to tear down, rebuild and alter to suit white tenants. Shacks and drygoods boxes that had once sufficed as schools for Negro children, had now to be condemned and abandoned as unsuitable for occupation by white youth. Whereas thousands of school teachers had received thirty and forty dollars a month because of their Negro ancestry, the various cities and counties of the Southland were now forced to pay the standard salaries prevailing elsewhere.
 
 ===Chinese===
-这场族群大迁徙给南方造成的经济损失着实可观。几百节木制客车车厢——早在国内其他地方就被判定是死亡陷阱——如今再没有黑人可供他们施行吉姆·克劳（种族隔离），铁路公司只好把她们报废了事。几千间火车站候车室闲置下来：这些屋子本是划给黑人用的，一般又脏又寒碜，白人不屑一顾，要不然就是根本用不着了。位于原黑人区（Black Belt）的成千上万英里街道，向来没有下水道、没有路面铺装，如今白人人口——货真价实的和冒名顶替的都算上——迅速膨胀，逼得当局不得不动手整修。那些收着顺从的黑人房客时做梦也不想着维修破烂房产的业主，如今只好拆的拆、盖的盖、改的改，好合白人房客的心意。从前给黑人孩子当学堂都嫌将就的窝棚和杂货木箱，如今也得判定不堪人居、弃置不用了——总不能叫白人少年委屈在那里面。从前成千上万的小学教师因为有黑人血统，月薪只有三十块、四十块；如今南方各地的城镇县治，都被迫按别处通行的标准发薪水了。
+这场族群大迁徙给南方造成的经济损失着实可观。几百节木制客车车厢——早在国内其他地方就被判定是死亡陷阱——如今再没有黑人可供他们施行吉姆·克劳（种族隔离），铁路公司只好把它们报废了事。几千间火车站候车室闲置下来：这些屋子本是划给黑人用的，一般又脏又寒碜，白人不屑一顾，要不然就是根本用不着了。位于原黑人区（Black Belt）的成千上万英里街道，向来没有下水道、没有路面铺装，如今白人人口——货真价实的和冒名顶替的都算上——迅速膨胀，逼得当局不得不动手整修。那些收着顺从的黑人房客时做梦也不想着维修破烂房产的业主，如今只好拆的拆、盖的盖、改的改，好合白人房客的心意。从前给黑人孩子当学堂都嫌将就的窝棚和杂货木箱，如今也得判定不堪人居、弃置不用了——总不能叫白人少年委屈在那里面。从前成千上万的小学教师因为有黑人血统，月薪只有三十块、四十块；如今南方各地的城镇县治，都被迫按别处通行的标准发薪水了。
 
 ===Original===
 Naturally taxes increased. Chambers of Commerce were now unable to send out attractive advertising to Northern business firms offering no or very low taxation as an inducement to them to move South nor were they able to offer as many cheap building sites. Only through the efforts of the Grand Exalted Giraw of the Knights of Nordica were they still able to point to their large reserves of docile, contented, Anglo-Saxon labor, and who knew how long that condition would last?
@@ -30,7 +30,7 @@ Naturally taxes increased. Chambers of Commerce were now unable to send out attr
 Consequently, the upper classes faced the future with some misgivings. As if being deprived of the pleasure of black mistresses were not enough, there was a feeling that there would shortly be widespread revolt against the existing medieval industrial conditions and resultant reduction of profits and dividends. The mill barons viewed with distaste the prospect of having to do away with child labor. Rearing back in their padded swivel chairs, they leaned fat jowls on well-manicured hands and mourned the passing of the halcyon days of yore.
 
 ===Chinese===
-税收自然见涨。商会再也没法子向北方企业寄出诱人的广告，吹嘘此地免税或税负极低，招他们南迁；廉价的建房地皮也拿不出那么多块了。多亏北欧骑士团的大吉罗（Grand Exalted Giraw）卖力，他们还能夸口本地蓄有大批温驯知足的盎格鲁-撒克逊劳工储备——只是这样的好光景还能撑多久，天晓得。
+税收自然见涨。商会再也没法子向北方企业寄出诱人的广告，吹嘘此地免税或税负极低，招他们南迁；廉价的建房地皮也拿不出那么多块了。多亏北欧骑士团的至尊大吉罗（Grand Exalted Giraw）卖力，他们还能夸口本地蓄有大批温驯知足的盎格鲁-撒克逊劳工储备——只是这样的好光景还能撑多久，天晓得。
 
 于是，上层阶级面对前程，心里直打鼓。失了黑人情妇的乐趣犹在其次，更让他们不安的是一种预感：用不了多久，就会有人群起反抗现下这种中世纪式的工业条件，利润和股息势必跟着缩水。纱厂大王们一想到早晚非取缔童工不可，就满心的不痛快。他们朝后靠在软垫转椅里，肥腮帮搁在修剪齐整的手上，哀悼昔日太平岁月的一去不返。
 
@@ -194,7 +194,7 @@ Matthew and Bunny retired to the private office of the Grand Exalted Giraw.
 
 「难道不高？」
 
-「这个伤心话题就别提了。」马修央道。「说说不怎么治吧。」
+「这个伤心话题就别提了。」马修央道。「说说怎么治吧。」
 
 ===Original===
 “She don’t have to know that she’s going to one of Crookman’s places, does she?”
@@ -272,7 +272,7 @@ Bunny Brown was a man of action. That evening he entered the popular Niggerhead 
 When the music ceased and the dancers returned to their tables, Bunny began to look around. In a far corner he saw a waiter whose face seemed familiar. He waited until the fellow came close when he hailed him. As the waiter bent over to get his order, he studied him closely. He had seen this fellow somewhere before. Who could he be? Suddenly with a start he remembered. It was Dr. Joseph Bonds, former head of the Negro Data League in New York. What had brought him here and to this condition? The last time he had seen Bonds, the fellow was a power in the Negro world, with a country place in Westchester County and a swell apartment in town. It saddened Bunny to think that catastrophe had overtaken such a man. Even getting white, it seemed, hadn’t helped him much. He recalled that Bonds in his heyday had collected from the white philanthropists with the slogan: “Work, Not Charity,” and he smiled as he thought that Bonds would be mighty glad now to get a little charity and not so much work.
 
 ===Chinese===
-曲子一停，跳舞的人各回各桌，邦尼便开始四下打量。在远远一个角落，他看见一个侍者，面相好生眼熟。他一直捱到那家伙走近才招呼他。侍者俯身听他点酒时，他细细端详。这人他从前准在哪儿见过。会是谁呢？猛地他心里一激灵，想起来了。是约瑟夫·邦兹（Joseph Bonds）博士，纽约黑人资料同盟（Negro Data League）的前任头目。是什么把他弄到这儿来，落到这步田地？上回见邦兹的时候，这家伙在黑人世界里还是响当当的人物，在韦斯特切斯特县有座乡间别墅，城里有一套气派的公寓。想到这样一号人物也遭了大难，邦尼心里发沉。看来，就连变白也没帮上他多少忙。他记起邦兹当年走红时，向白人慈善家募捐的口号是「要工作，不要施舍」，如今一想，邦兹只怕巴不得少来点工作、多来点施舍，不由得笑了。
+曲子一停，跳舞的人各回各桌，邦尼便开始四下打量。在远远一个角落，他看见一个侍者，面相好生眼熟。他一直捱到那家伙走近才招呼他。侍者俯身听他点酒时，他细细端详。这人他从前准在哪儿见过。会是谁呢？猛地他心里一激灵，想起来了。是约瑟夫·邦兹（Joseph Bonds）博士，纽约黑人数据同盟（Negro Data League）的前任头目。是什么把他弄到这儿来，落到这步田地？上回见邦兹的时候，这家伙在黑人世界里还是响当当的人物，在韦斯特切斯特县有座乡间别墅，城里有一套气派的公寓。想到这样一号人物也遭了大难，邦尼心里发沉。看来，就连变白也没帮上他多少忙。他记起邦兹当年走红时，向白人慈善家募捐的口号是「要工作，不要施舍」，如今一想，邦兹只怕巴不得少来点工作、多来点施舍，不由得笑了。
 
 ===Original===
 “Would a century note look good to you right now?” he asked the former Negro leader when he returned with his drink.

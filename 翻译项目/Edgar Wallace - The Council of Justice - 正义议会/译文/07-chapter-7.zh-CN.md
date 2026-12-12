@@ -74,17 +74,18 @@ Thus, the *Times*—
 “One unusual feature of the case is understood to be contained in a letter found in the room accepting, on behalf of an organization known as the Four Just Men, full responsibility for the killing of the two foreigners, and another, writes a correspondent, is the extraordinary structural damage to the room itself. The tenant, the Countess Slienvitch, had not, up to a late hour last night, been traced.”
 
 ===Chinese===
-“昨日下午一时刚过，根据获得的线报，刑事侦缉部的法尔茅斯警司在侦缉警士博伊尔与劳利的陪同下，进入卡尔比公寓69号——宅中住户为斯利恩维奇伯爵夫人，一位经济独立的俄国年轻女士。地板上躺着三具男尸，其后经查明身份为——
 
-“劳德·巴塞洛缪，三十三岁，曾在库恩多普骑步枪队服役；
+「昨日下午一时刚过，根据获得的线报，刑事侦缉部的法尔茅斯警司在侦缉警士博伊尔与劳利的陪同下，进入卡尔比公寓69号——宅中住户为斯利恩维奇伯爵夫人，一位经济独立的俄国年轻女士。地板上躺着三具男尸，其后经查明身份为——
 
-“鲁道夫·斯塔克，四十岁，据信为奥地利人，知名革命宣传家；
+『劳德·巴塞洛缪，三十三岁，曾在库恩多普骑步枪队服役；
 
-“亨利·德莱耶·弗朗索瓦，三十六岁，法国人，据信亦从事宣传活动。
+『鲁道夫·斯塔克，四十岁，据信为奥地利人，知名革命宣传家；
 
-“巴塞洛缪一案的死因似乎显而易见，但另外两人尚存疑问。警方态度严守缄默，将等验尸之后再作任何声明。
+『亨利·德莱耶·弗朗索瓦，三十六岁，法国人，据信亦从事宣传活动。
 
-“据悉，本案一处不寻常之点，是在房中发现的一封信，信中代表一个名为『四义人』的组织，对杀害两名外国人之事承担全部责任；另据一位记者来讯，本案还有一桩异象，即房间本身遭受了非同寻常的结构性损毁。住户斯利恩维奇伯爵夫人直至昨夜深夜仍未寻获行踪。”
+『巴塞洛缪一案的死因似乎显而易见，但另外两人尚存疑问。警方态度严守缄默，将等验尸之后再作任何声明。
+
+『据悉，本案一处不寻常之点，是在房中发现的一封信，信中代表一个名为『四义人』的组织，对杀害两名外国人之事承担全部责任；另据一位记者来讯，本案还有一桩异象，即房间本身遭受了非同寻常的结构性损毁。住户斯利恩维奇伯爵夫人直至昨夜深夜仍未寻获行踪。」
 
 ===Original===
 Superintendent Falmouth, standing in the centre of the room, from which most traces of the tragedy had been removed, was mainly concerned with the “structural damage” that the *Times* so lightly passed over.
@@ -248,6 +249,7 @@ He looked up at the detective in perplexity, then a light broke upon him and he 
 “The Government,” said Falmouth in his best official manner, smoothing the nap of his hat the while—“the Government regard the circumstances as unusual, but they have accepted the situation with great philosophy.”
 
 ===Chinese===
+
 「我要是你，」法尔茅斯平静地说，「就不会去纠缠杰森；你知道他是什么人，也知道他以什么身份为政府效力。跟我来吧。」
 
 对查尔斯一路上提出的种种问题，他一概不答，直到两人穿过卡尔比公寓那气派的门廊，一部电梯把他们送到那套公寓门前。
@@ -263,8 +265,6 @@ He looked up at the detective in perplexity, then a light broke upon him and he 
 「好家伙，我——」他说，接着又轻声补了一句——「可是政府对此怎么说？」
 
 「政府嘛，」法尔茅斯以他最地道的官腔说道，一边捋平帽子的绒面——「政府认为事出非常，但已以极豁达的态度接受了这一局面。」
-
----
 
 ===Original===
 That night Mr. Long (or Jessen) reappeared at the Guild as though nothing whatever had happened, and addressed his audience for half an hour on the subject of “Do burglars make good caretakers?”

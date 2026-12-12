@@ -1,4 +1,4 @@
-## XIX
+## XIX / 第十九章
 
 ===Original===
 Dis was a floating golden ball, looking like a schoolroom globe in space. No clouds obscured its surface, and from this distance it seemed warm and attractive set against the cold darkness. Brion almost wished he were back there now, as he sat shivering inside the heavy coat. He wondered how long it would be before his confused body-temperature controls decided to turn off the summer adjustment. He hoped it wouldn’t be as sudden or as drastic as turning it on had been.

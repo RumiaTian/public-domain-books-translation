@@ -198,7 +198,7 @@ As they turned the corner and the purpose of the visit became apparent to Domlio
 
 ===Chinese===
 
-「我确信在此情形之下，您是不会拒绝的。先把手点蜡烛的风灯放下去，警士，再叫人下去。得先弄准井里的空气没有问题。」
+「我确信在此情形之下，您是不会拒绝的。先把点蜡烛的风灯放下去，警士，再叫人下去。得先弄准井里的空气没有问题。」
 
 ===Original===
 
@@ -649,7 +649,9 @@ Domlio had the necessary qualifications for partnership in the crime. He knew th
 
 ===Chinese===
 
-- 多姆利奥具备伙同作案的必要条件。他认识剧中一班人马，也熟门熟路进出工厂。复印机可以由他订购，伯林和派克案发当晚的塔维斯托克之行也可以由他安排。
+-
+
+多姆利奥具备伙同作案的必要条件。他认识剧中一班人马，也熟门熟路进出工厂。复印机可以由他订购，伯林和派克案发当晚的塔维斯托克之行也可以由他安排。
 
 ===Original===
 
@@ -660,7 +662,9 @@ He was out in his car on that night at the time and for the distance required.
 
 ===Chinese===
 
-- 案发当晚，他恰在所需的时间把车开了出去，跑的又恰是所需的距离。
+-
+
+案发当晚，他恰在所需的时间把车开了出去，跑的又恰是所需的距离。
 
 ===Original===
 
@@ -671,7 +675,9 @@ He had denied this.
 
 ===Chinese===
 
-- 对此他曾矢口否认。
+-
+
+对此他曾矢口否认。
 
 ===Original===
 
@@ -682,7 +688,9 @@ When cornered he had told a false story of a search for a lost locket.
 
 ===Chinese===
 
-- 被问得走投无路时，他又编出了寻找丢失小画像的假话。
+-
+
+被问得走投无路时，他又编出了寻找丢失小画像的假话。
 
 ===Original===
 
@@ -693,7 +701,9 @@ The clothes of the dead man had been found in the very place where French imagin
 
 ===Chinese===
 
-- 死者的衣裳，恰恰是在弗伦奇设想多姆利奥会藏匿的地方找到的。
+-
+
+死者的衣裳，恰恰是在弗伦奇设想多姆利奥会藏匿的地方找到的。
 
 ===Original===
 
@@ -704,7 +714,9 @@ There was a quite adequate motive if, as might well be, Domlio was really attach
 
 ===Chinese===
 
-- 倘若多姆利奥当真心系伯林太太——这大有可能——那动机便十分充足。
+-
+
+倘若多姆利奥当真心系伯林太太——这大有可能——那动机便十分充足。
 
 ===Original===
 
@@ -715,7 +727,9 @@ There was no other person whom French knew of who could have been Berlyn’s con
 
 ===Chinese===
 
-- 弗伦奇所知的人中，再无别人能充当伯林的同伙。
+-
+
+弗伦奇所知的人中，再无别人能充当伯林的同伙。
 
 ===Original===
 

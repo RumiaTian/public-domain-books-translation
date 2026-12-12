@@ -65,10 +65,11 @@ It was maddening not to be able to make inquiries. He had almost decided to go a
 He could not help seeing that this made his position a great deal more difficult. In ten minutes he could have explained matters to Drummond if he had found him in his study. But it would be a more difficult task to put the thing clearly in a letter.
 Meanwhile, it was bedtime, and he soon found his hands too full with his dormitory to enable him to think out the phrasing of that letter. The dormitory, which was recruited entirely from the junior day-room, had heard of Drummond’s departure with rejoicings. They liked Drummond, but he was a good deal too fond of the iron hand for their tastes. A night with Sheen in charge should prove a welcome change.
 ===Chinese===
+
 晚自习开始后，希恩去了德拉蒙德的书房，却惊愕地发现人不在。由于跟全宿舍没有一个人说话的交情，凡学校里的新闻，他向来是最后知道的那批。通常总要等杰克·布鲁斯讲给他听，他才能得知任何值得一提的事。他根本没想到腮腺炎是德拉蒙德缺席的原因，便坐在人家书房里耐心干等，一直等到晚祷的钟响。他所能想到的唯一可能的解释，是德拉蒙德在别人书房里，而这猜想又没法登门验证。直到晚祷时德拉蒙德仍然没有露面，希恩才开始疑心出了什么事。
 打听不着消息，简直叫人发疯。他几乎已经打定主意去找林顿问，豁出去这一步可能招来什么后果算了，忽然想起护士长（matron）必定知情。他去找了她，得知德拉蒙德进了医务室。
 他不能不看到，这使他的处境难办了许多。倘若在书房里堵到德拉蒙德，十分钟他便能把事情讲清。可是要在信里把话说明白，这难度就大得多了。
-这时已到就寝时间，他很快便发现，宿舍里的事已经够他忙得四脚朝天，根本腾不出脑子去斟酌那封信的措辞。这间宿舍的成员清一色来自低年级走读生自习室，他们听说德拉蒙德走了，一片欢腾。他们喜欢德拉蒙德，只是依他们的口味，他太爱用铁腕了些。换希恩来管一晚上，理当是个受欢迎的变化。
+这时已到就寝时间，他很快便发现，宿舍里的事已经够他忙得四脚朝天，根本腾不出脑子去斟酌那封信的措辞。这间宿舍的成员清一色来自低年级活动室，他们听说德拉蒙德走了，一片欢腾。他们喜欢德拉蒙德，只是依他们的口味，他太爱用铁腕了些。换希恩来管一晚上，理当是个受欢迎的变化。
 
 ===Original===
 A deafening uproar was going on when Sheen arrived, and as he came into the room somebody turned the gas out. He found some matches on the chest of drawers, and lit it again just in time to see a sportive youth tearing the clothes off his bed and piling them on the floor. A month before he would not have known how to grapple with such a situation, but his evenings with Joe Bevan had given him the habit of making up his mind and acting rapidly. Drummond was wont to keep a swagger-stick by his bedside for the better observance of law and order. Sheen possessed himself of this swagger-stick, and reasoned with the sportive youth. The rest of the dormitory looked on in interested silence. It was a critical moment, and on his handling of it depended Sheen’s victory or defeat. If he did not keep his head he was lost. A dormitory is merciless to a prefect whose weakness they have discovered.

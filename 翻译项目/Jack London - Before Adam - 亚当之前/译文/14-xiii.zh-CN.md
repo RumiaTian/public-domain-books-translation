@@ -36,7 +36,7 @@ For a much longer time Lop-Ear and I remained and watched. Now and again we coul
 In the morning, after having had our sleep, we crept back to the fire. It was still smouldering, and the Fire-men were gone. We made a circle through the forest to make sure, and then we ran to the fire. I wanted to see what it was like, and between thumb and finger I picked up a glowing coal. My cry of pain and fear, as I dropped it, stampeded Lop-Ear into the trees, and his flight frightened me after him.
 
 ===Chinese===
-有一回，一头狮子和一头母狮站在我们树下，毛乍着，眼睛眨着，朝外张望。狮子舔着嘴，急得不安，仿佛想冲上去吃一顿。可母狮更谨慎。是她发现了我们。这一对站着仰头看我们，不出声，鼻翼一抽一抽地嗅。然后他们低吼了一声，又望了一眼火，转身进了森林。
+有一回，一头狮子和一头母狮站在我们树下，毛乍着，眼睛眨着，朝外张望。狮子舔着嘴，急得不安，仿佛想冲上去吃一顿。可母狮更谨慎。是她发现了我们。这一对站着仰头看我们，不出声，鼻翼一抽一抽地嗅。然后它们低吼了一声，又望了一眼火，转身进了森林。
 
 垂耳和我又逗留了很久很久。我们不时听见灌木丛和下层林莽里沉重的身躯撞断枝条的声响，圈子对面黑暗里，看得见一双双在火光中发亮的眼睛。远处有狮子吼，更远处传来某只被袭击的动物的惨叫，在饮水处扑腾挣扎。还有，河那边传来犀牛们沉重的哼哼。
 
@@ -50,7 +50,7 @@ It was inevitable that we should imitate the Fire-men in replenishing the fire. 
 The dried grass and underbrush caught fire, but we did not notice it. Suddenly a great tree on the edge of the open space burst into flames.
 
 ===Chinese===
-下一次我们回来得谨慎多了，避开那些红炭。我们学起火人的样子来。我们蹲在火边，头伏在膝上，装作睡觉。然后我们模仿他们说话，用他们的腔调彼此交谈，叽里咕噜一大通。我记得见过那个干瘪的老猎人拿棍子拨火。我也拿棍子拨火，拨起大团大团的活炭和一股股白灰。这真是好玩极了，不一会儿我们俩就浑身裹满了白灰。
+下一次我们回来得谨慎多了，避开那些红炭。我们学起火人的样子来。我们蹲在火边，头伏在膝上，装作睡觉。然后我们模仿他们说话，用他们的腔调彼此交谈，叽里咕噜一大通。我记得见过那个干瘪瘦小的老猎人拿棍子拨火。我也拿棍子拨火，拨起大团大团的活炭和一股股白灰。这真是好玩极了，不一会儿我们俩就浑身裹满了白灰。
 
 接着，学火人添火是不可避免的。我们先试小木片。成功了。木头燃起来，噼啪作响，我们高兴得手舞足蹈、乱叫乱嚷。然后我们开始往里扔大些的木头。越添越多，直到烧起一大堆旺火。我们兴奋地跑来跑去，从森林里拖来枯枝。火焰越蹿越高，烟柱高过了树顶。噼啪声、爆裂声、吼啸声震天动地。这是我们双手干过的最宏伟的工程，我们为它骄傲。我们也是火人了，我们想——在烈焰中跳舞的两个白色小矮妖。
 
@@ -86,7 +86,7 @@ This time the idea occurred simultaneously to us. We were trying to escape out o
 
 垂耳和我没多留。看见几个半大孩子正在射弓箭，我们便溜回较密的林子，朝河边走去。就在那里我们发现了一只双体筏——一只真正的双体筏，显然是哪个火人做的。两根木头又小又直，用韧根和木横档捆在一起。
 
-这回主意同时来到我们俩脑子里。我们要逃出火族的地界，还有什么法子比踩着这木头过河更好？我们爬上去，撑离了岸。突然有什么攥住了筏子，猛地把它往下游甩去，撞在岸上。这急停差点把我们俩甩进水里。筏子原是用一根拧成的根绳拴在树上的。这一回，我们先解开再撑的。
+这回主意同时来到我们俩脑子里。我们要逃出火族的地界，还有什么法子比踩着这木头过河更好？我们爬上去，撑离了岸。突然有什么攥住了双体筏，猛地把它往下游甩去，撞在岸上。这急停差点把我们俩甩进水里。双体筏原是用一根拧成的根绳拴在树上的。这一回，我们先解开再撑的。
 
 ===Original===
 By the time we had paddled well out into the current, we had drifted so far downstream that we were in full view of the Fire People’s abiding-place. So occupied were we with our paddling, our eyes fixed upon the other bank, that we knew nothing until aroused by a yell from the shore. We looked around. There were the Fire People, many of them, looking at us and pointing at us, and more were crawling out of the caves. We sat up to watch, and forgot all about paddling. There was a great hullabaloo on the shore. Some of the Fire-men discharged their bows at us, and a few of the arrows fell near us, but the range was too great.
@@ -104,8 +104,8 @@ We landed, and of course we neglected to tie up the catamaran, which floated off
 
 这对垂耳和我是个大日子。东边，我们点起的那场大火正用烟遮满半个天。而我们呢，安然无恙地坐在大河中央，环着火族的老巢。我们一路冲过，冲他们大笑，先向南，再从东南到东，甚至到东北，然后又折回东、东南、南，再绕到西——河道在这儿几乎给自己打了个结，画出一道大大的双曲线。
 
-我们向西游去，火族远远抛在后面，一幕熟悉的景象闪进眼里。
+我们向西漂去，火族远远抛在后面，一幕熟悉的景象闪进眼里。
 
 是那个大饮水处——我们从前有一两回游荡到那里，看野兽下来喝水时的盛况。我们知道，那过去是胡萝卜地，再过去就是洞穴和族人的居所。我们开始朝那飞快滑过的岸划去，不知不觉已到了族人使用的那些饮水处跟前。女人和孩子们正在那里，好些运水的人，正灌着他们的葫芦。一看见我们，他们发疯似的冲上坡道逃了，身后丢下一路葫芦。
 
-我们上了岸，当然忘了拴筏子，它顺流漂走了。我们高度警觉地沿一条坡道往上爬。族人全都躲进了洞，不过这里那里看得见探出来打量我们的脸。没有红眼的影子。我们又到家了。当夜我们就睡回崖上高处自己的小洞里——虽然得先赶走两个占着洞的好斗的小家伙。
+我们上了岸，当然忘了拴双体筏，它顺流漂走了。我们高度警觉地沿一条坡道往上爬。族人全都躲进了洞，不过这里那里看得见探出来打量我们的脸。没有红眼的影子。我们又到家了。当夜我们就睡回崖上高处自己的小洞里——虽然得先赶走两个占着洞的好斗的小家伙。

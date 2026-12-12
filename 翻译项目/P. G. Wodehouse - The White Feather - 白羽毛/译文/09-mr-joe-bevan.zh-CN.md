@@ -83,7 +83,8 @@ Mr. Bevan cut in on his reflections as if he had heard them by some process of 
 “Now, look here, sir,” he said, “you should let me give you a few lessons. You’re plucky, but you don’t know the game as yet. And boxing’s a thing everyone ought to know. Supposition is, you’re crossing a field or going down a street with your sweetheart or your wife”﻿—
 Sheen was neither engaged nor married, but he let the point pass.
 ===Chinese===
-“不打了，”贝文先生说，“我撂下了。俗话说，人一上年纪，自己就觉出来了，这行干得太久不行。如今我教拳、做训练指导，可不上场打了。
+
+“不打了，”贝文先生说，“我撂下了。俗话说，人一上年纪，自己就觉出来了，这行干得太久不行。如今我教拳、做训练指导，可不上场打了。”
 一个念头倏地闪过希恩的脑海。惯于脑力劳动的人，一旦老老实实干了番体力活，会泛起一股自豪的暖意——此刻他正被这股暖意烘炙着。这会儿他觉得自己能跟全世界打一架，而且能打赢。至于那个小小的事实——阿尔伯特不到一分钟就把他打得不省人事——丝毫没有扫他的兴。他已经走上正路。他干成了点什么。他挺身面对对手，一直挺到再也站不住为止。无限宽广的行动前景在他面前铺开。他尝到了打斗的乐趣，还想要更多。
 何不，他想，借乔·贝文的指点，帮自己在宿舍众人眼里把名声扳回来呢？学期末，奥尔德肖特公学锦标赛前不久，雷金要举行宿舍间拳击杯赛。倘若他能为宿舍捧回轻量级奖杯，那将是对宿舍何等漂亮的补偿。他的想象力一步跨过重重沟壑，压根不容许“自己本事不够、赢不了”这种可能。在他脑中幻出的那幕场景里，他轻取胜利。毕竟，还有大半个学期可以学，而且教他的将是一位世界冠军。
 贝文先生打断了他的思绪，仿佛借着某种无线电报听见了它们似的。

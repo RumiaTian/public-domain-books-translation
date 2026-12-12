@@ -16,6 +16,7 @@ He yawned and sauntered down the hall. He yawned again, wondering what made him 
 He slumped limply to the floor and lay there breathing ever more and more slowly.
 
 ===Chinese===
+
 午后深蓝的天空高处，飘着一点闪亮的金属，在耀眼的阳光下几乎看不清。下方机器上的工人们抬头瞟了一眼，又低头干活——其实在这些自动耕作机上，他们本来也没什么活可干。在一片单调乏味的绿色里，连这点小小的消遣也颇有意思。这一望无际的蓖麻田总得有人耕作，但有了干活的巨型机器，耕遍整个县也只需几十个人。
 
 高空中巨机里的乘客们无暇顾及脚下掠过的一切，他们或埋头看报读书，或闲聊消遣。对大多数人来说，这段单调的旅程无聊透顶。短短 3,500 英里的路要花上整整六个钟头，简直是浪费时间。无所事事，也无景可看——只有十英里之下缓缓后退的大地。什么细节都分辨不出来，引擎低沉平稳的搏动、巨型螺旋桨的呼啸、还有气流掠过机身时闷雷般的轰响，交织成一首由力量谱成的安眠曲。对寻欢作乐的游客和度假客来说倒也罢了，可忙生意的人等不起。
@@ -27,8 +28,6 @@ He slumped limply to the floor and lay there breathing ever more and more slowly
 他打了个哈欠，信步走进走廊。他又打了个哈欠，奇怪自己怎么这么困。
 
 他浑身一软，瘫倒在地板上，躺在那里，呼吸越来越慢，越来越慢。
-
----
 
 ===Original===
 The officials of the San Francisco terminus of the Transcontinental Airways company were worried. The great Transcontinental express had come to the field, following the radio beam, and now it was circling the field with its instruments set on the automatic signal for an emergency pilot. They were worried and with good reason, for this flight carried over 900,000 dollars worth of negotiable securities. But what could attack one of those giant ships? It would take a small army to overcome the crew of seventy and the three thousand passengers!
@@ -87,8 +86,9 @@ Inside was a short message, printed in the same sharp, black letters:
 > The Pirate
 
 ===Chinese===
+
 > 诸位先生：
-> 这架飞机应当能安全降落。倘若没有，那是你们的过失，不是我的——它携带的仪表足以做到这一点。乘客们**并**没有死！他们只是被置入了暂时的假死状态。任何医生都能轻易让他们苏醒：每 100 磅体重注射 7 cc 十分之一当量碘化钾溶液即可。**切勿**使用更高浓度。浓度低些则起效较慢。
+> 这架飞机应当能安全降落。倘若没有，那是你们的过失，不是我的——它携带的仪表足以做到这一点。乘客们**并**没有死！他们只是被置入了暂时的假死状态。任何医生都能轻易让他们苏醒：每 100 磅体重注射 7 立方厘米 十分之一当量碘化钾溶液即可。**切勿**使用更高浓度。浓度低些则起效较慢。
 > 你们会发现，麻风或癌症的任何苗头都已被清除。它能杀灭既成的癌变，约一周即可治愈。麻风我没有试验过，只知它痊愈得极快。
 > 这是外部作案。别拿问题去烦扰乘客。
 > 我所用的毒气，据我所知没有任何材料能挡得住。你们可以用任何面罩试试——但别用 C-32L。它会与毒气反应，足以致死。我建议你们先拿动物试一试，让自己信服。
@@ -106,6 +106,7 @@ The doctor shook his head. “I’ve been examining your passengers. I’m afrai
 “In this case, Doctor, I hope and believe you are wrong. Read this note!”
 
 ===Chinese===
+
 字条下方的桌上放着一个小包裹，里面是一沓股票凭证。共计票面价值 900,000 美元的「海盗优先股」（Piracy Preferred）——一家名为「海盗公司」（Piracy, Inc.）的企业的优先股。
 
 「海盗！空中海盗！」场务经理挤出一声不自然的笑。「2126 年了，居然还有海盗袭击我们的航线。*海盗优先股*！要我说，我自己宁可要债券。不过感谢上帝，他没有把那些人全害死。医生，您看上去愁眉不展！振作点。要是这海盗说的属实，我们能把他们救回来，他们经此一遭反倒要因祸得福了！」
@@ -113,8 +114,6 @@ The doctor shook his head. “I’ve been examining your passengers. I’m afrai
 医生摇了摇头。「我检查过您的乘客了。先生，恐怕您永远没法让这些人起死回生了。就连用放大听诊器，我也听不到任何心跳。正常的心跳经过这仪器，听起来该像大瀑布一样轰鸣。我看血液没有什么异样；它不像我预想的那样凝固，也还没有出现明显的水解。可我怕是得给所有这些男男女女开具死亡证明了。机上本来有位乘客是要来找我看病的，所以我才恰好在场。对她来说，这样也许反倒好些。可怜的女人，正受着不治的癌症煎熬。」
 
 「这一回，医生，我希望——也相信——您错了。看看这张字条！」
-
----
 
 ===Original===
 It was two hours before the work of reviving the passengers could be started. Despite all the laws of physics, their body temperature had remained constant after it had reached seventy-four, showing that some form of very slow metabolism was going on. One by one they were put into large electric blankets, and each was given the correct dose of the salt. The men waited anxiously for results—and within ten minutes of the injection the first had regained consciousness!
@@ -250,13 +249,12 @@ Now Arcot shook his head. “I don’t know what the gas is, but have a lead on 
 “Hope it works. It would help if we knew what we were bucking.”
 
 ===Chinese===
+
 「这胃口不小啊，迪克。你打算怎么弄？又怎么把它装进你的仪器？」
 
 「取样这步容易。取样瓶我已经叫人做好了几只，实验室里就有一只——等我一下。」阿科特出了房门，几分钟后拿着一只密闭的大铝瓶回来了。「这瓶里抽成了高度真空，然后我用氦气吹扫过一遍，接着又抽了一次真空。我要带着它进入毒气弥漫的区域，好让毒气渗得进去，空气却进不去。再往外走时，毒气就得顶着空气压力，多半就留在瓶里了。」
 
 「但愿灵验。要是知道对手是什么，总好办些。」
-
----
 
 ===Original===
 The next morning Arcot had a long conference with President Morey. At the end of it, he left the office, ascended to the roof, and climbed into his small helicopter. He rose to the local traffic level, and waiting his chance, broke into the stream of planes bound for the great airfields over in the Jersey district. A few minutes later he landed on the roof of the Transcontinental Airways shops, entered them, and went to the office of the Designing Engineer, John Fuller, an old schoolmate. They had been able to help each other before, for Fuller had not paid as much attention to theoretical physics as he might have, and though he was probably one of the outstanding aeronautical designers, he often consulted Arcot on the few theoretical details that he needed. Probably it was Arcot who derived the greatest benefit from this association, for the ability of the designer had many times brought his theoretical successes to practical commercial production. Now, however, he was consulting Fuller, because the plane he was to take that afternoon for San Francisco was to be slightly changed for him.
@@ -436,6 +434,7 @@ Again there appeared a picture of the room, the window beyond, the mail clerk as
 “Well, Dad, I have, but I want to wait till tomorrow night to demonstrate them. Let’s adjourn this meeting, if you can all come tomorrow.”
 
 ===Chinese===
+
 画面上又出现了那间屋子、远处的窗户、伏在桌上酣睡的邮件员，一切如旧，唯独保险柜原先所在的位置上，*立着一只影影绰绰、隐约可见的保险柜*，金属烧得通亮。柜旁显出一个人影，正用一根影影绰绰的杠杆似的家伙撬着柜子。透过这两样东西，窗框看得一清二楚，而且——颇具讽刺意味——还有一架空军卫队的飞机。
 
 「看来有那么一瞬，他的隐身术失灵了。多半就是接触保险柜那一瞬引起的。爸爸，您说呢？」小阿科特问。
@@ -443,8 +442,6 @@ Again there appeared a picture of the room, the window beyond, the mail clerk as
 「确实说得通。可我一时还想不通，他的隐身术在理论上怎么可能成立。你有什么头绪吗？」
 
 「这个嘛，爸爸，我有，不过我想等到明晚再演示。咱们今天先散会吧，如果各位明晚都来的话。」
-
----
 
 ===Original===
 The next evening, however, it seemed that it was Arcot himself who could not be there. He asked Morey, junior, to tell them he would be there later, when he had finished in the lab.
@@ -548,6 +545,7 @@ There was another snap as the switch of the disrupter beam was turned on. At onc
 “I meant to say that his machine is not a true glider, but a semi-glider. He probably goes up ten miles or more with the aid of a small engine, one so small it probably takes him half a day to get there. And it would be easy for a plane to pass through the lower traffic lanes, then, being invisible, mount high and wait for the air liner. He can’t use a very large engine, for it would drag him down, but one of the new hundred horsepower jobs would weigh only about fifty pounds. I think we can draw a pretty good picture of his plane from scientific logic. It probably has a tremendous wingspread and a very high angle of incidence to make it possible to glide at that height, and the engine and prop will be almost laughably small.”
 
 ===Chinese===
+
 「现在你们该明白，我们打算怎样搜寻这位隐身大盗了。当然，方向得靠无线电扰动定向探测装置来确定，再让隐身干扰射线照过去。不过诸位大概正在惊叹：哪位天才能在一天之内设计并造出这套装置？我来揭穿这个奇迹。短波现象我研究了有些年头。实际上，隐身机我早真造出来过——莫雷可以作证——只是我看它无利可图，做到实验室玩票的地步就再没往下试。我把部分理论发表在《国际物理学会会刊》（Journal of the International Physical Society）上——要是得知海盗的发现正是踩着我那篇报告，我一点也不会吃惊。
 
 「我还在捣鼓一件不大一样的装置，我相信它跟这桩案子大有干系。今晚散会之后，请各位再给我二十四小时，容我把手头这台机器做完。富勒，你务必到场，这非常重要。接下来的工作我要用得上你。如果事情像我指望的那样成，等着你的又是一道设计难题。」
@@ -559,8 +557,6 @@ There was another snap as the switch of the disrupter beam was turned on. At onc
 「冲这句话，我一定到。不过我看那位海盗倒能给咱们透露点设计诀窍。他怎么把滑翔机弄上十英里高空的？高空滑翔人家早玩过了。2009 年那项距离纪录，不是有人横越了大西洋吗？可十英里直上直下，对滑翔机来说未免太陡了。那个高度可没有垂直气流。」
 
 「我想说的是，他的飞行器不是真正的滑翔机，而是半滑翔机。他多半靠一台小发动机爬上十英里开外的高度——那发动机小得很，多半得花他半天工夫才爬得到。先从下层航线穿过，然后仗着隐形爬升到高空，守候客机，这就容易了。发动机不能大，否则反把它拖坠了；不过新式的百马力机型只有五十磅上下重。凭科学推理，咱们不难把他的飞行器描个八九不离十：翼展多半大得吓人，安装角很高，好在那样的高度滑翔；发动机和螺旋桨则小得近乎可笑。」
-
----
 
 ===Original===
 The next evening the men got together for dinner, and there was considerable speculation as to the nature of the discovery that Arcot was going to announce, for even his father had no knowledge of what it was. The two men worked in separate laboratories, except when either had a particularly difficult problem that might be solved by the other. All knew that the new development lay in the field of short wave research, but they could not find out in what way it concerned the problem in hand.
@@ -686,13 +682,14 @@ He turned sharply to Fuller. “Fuller, I want you to help Arcot with the ship t
 “It’s done,” Morey snapped.
 
 ===Chinese===
+
 「我相信，我们能把车厢在极高的高度上迅速加速到每秒几英里；又因为可以用完全封闭的流线型车厢，速度还能更惊人。当然用不着机翼——只要装一台竖直指向的小机组，就能把车厢托在空中。它还让倒着飞的机器成为可能，说来就来个急停。它能替我们掌舵，也能供电：只消在发电机周围排上一圈小金属棒，就得到一台力大无穷的发动机。
 
 「至于眼下的需要，它意味着一台大马力的发动机——而且是我们能使之隐形的一台。
 
 「刚才那阵凉风打哪儿来，我想诸位猜得到了吧？拿它做空调，再妙不过。」
 
-「迪克·阿科特，」莫雷开口了，声音因强抑的兴奋而发紧，「我盼着能用上这项发明。这东西的科学我是门外汉，经济学我却懂几分——足以往这儿这台装置是无价之宝。它的专利权我买不起，可只要你肯，我要用它。它意味着洲际空运的新纪元！」
+「迪克·阿科特，」莫雷开口了，声音因强抑的兴奋而发紧，「我盼着能用上这项发明。这东西的科学我是门外汉，经济学我却懂几分——足以看出眼前这台装置是无价之宝。它的专利权我买不起，可只要你肯，我要用它。它意味着洲际空运的新纪元！」
 
 他猛地转向富勒。「富勒，我要你帮阿科特造追海盗的飞船。新客机的设计合同归你。成本见鬼去吧。要花几十亿——可从此再没有燃料账单，没有机油账单，运营成本微不足道。要买的只有阿科特短波管——每只保用两万五千小时！」
 
@@ -734,11 +731,12 @@ His thoughts began moving more rapidly than his words. “We’ll want the gener
 “But let’s set down some actual figures on this.”
 
 ===Chinese===
+
 「可是，」莫雷提出异议，「挡住毒气的真空，同样也挡住了热量！咱们的发电机靠热能运转，不想法补救，舱里可要冷得够呛。当然，动力机组可以放到外面，让气流吹着保暖，可要是把一台大发电机吊在外头，流线型就谈不上了。」
 
 「这个我也想到了，」阿科特答道，「答案明摆着——发电机既然请不到空气跟前，就把空气请到发电机跟前。」他在面前的拍纸簿上飞快地画起来，「全部动力设备安在尾部这个舱里，控制舱在前头这儿。控制继电器放在后面，咱们就可以坐在暖和的气密舱里，用电控制动力设备的运转。舱里太热，就分一点热去帮着推船；太冷，就开一台发电机带动的电热器。发电机的空气从顶上一个小进气口进来，从尾部一个小口出去。尾部的真空保证空气循环飞快，就算封闭式发电机的离心泵作用不够用也不怕。」
 
-他的思路跑得比嘴还快。「发电机要大大超配，好做大范围的测试。总共用不了 100 千瓦，但不妨装上 1,000 千瓦上下——交流电，当然。龙骨里放蓄电池供启动……翻滚时也能自稳……
+他的思路跑得比嘴还快。「发电机要大大超配，好做大范围的测试。总共用不了 100 千瓦，但不妨装上 1,000 千瓦上下——交流电，当然。龙骨里放蓄电池供启动……转起来之后就能自给自足……
 
 「不过，咱们来落几个实际数字吧。」
 
@@ -988,6 +986,7 @@ The cold of the cabin became unbearable, for every kilowatt of power that the ge
 It was night when they returned to the little field in Vermont. They had established a new record in every form of aeronautical achievement except endurance! The altitude record, the speed record, the speed of climb, the acceleration record—all that Arcot could think of had been passed. Now the ship was coming to dock for the night. In the morning it would be out again. But now Arcot was sufficiently expert with the controls to maneuver the ship safely on the ground. They finally solved the wind difficulty by decreasing the weight of the ship to about fifty pounds, thus enabling the three men to carry it into the hangar!
 
 ===Chinese===
+
 舱内冷得难耐，因为发电机从外面空气里抠出的每一千瓦都得喂给动力机组。空气也变得浑浊滞重——外面的近真空里无气可换，泵无能为力。这趟没带氧气瓶。等发电机重新腾出功率给舱里供暖时，他们已经开始下坠。机身虽被陀螺仪稳住，坠落却是自由落体；好在有五十英里好落，随着稠密空气的阻力渐增，体重的感觉也回来了。
 
 「您通过了——机动科目另算，阿科特博士！」空巡督察心悦诚服。「规定高度早甩在后头了——这会儿咱们还比它高着好几英里呢！现在下落多快？」
@@ -995,8 +994,6 @@ It was night when they returned to the little field in Vermont. They had establi
 「不把机头压下去，我说不准，这仪器只朝机头指向的方向测。各位抓稳，我要开功率刹车了。」
 
 回到佛蒙特的那片小场地时，天已擦黑。除续航一项外，他们把航空史上各种纪录破了个遍！高度纪录、速度纪录、爬升速率、加速度纪录——阿科特想得起来的全数告破。眼下飞船进棚过夜，明早再战。此时阿科特操持控制器已经烂熟，地面调度游刃有余。风闹的难题，他们把船重减到五十磅上下，三个人一抬就进了机棚！
-
----
 
 ===Original===
 The next two days were devoted to careful tests of the power factors of the machine, the best operating frequency, the most efficient altitude of operation, and as many other tests as they had time for. Each of the three younger men took turns operating, but so great were the strains of the sudden acceleration, that Arcot senior decided it would be wisest for him to stay on the ground and watch.
@@ -1190,11 +1187,12 @@ There was a low buzz, repeated twice. Instantly Morey turned the dials of the ra
 “I’m Wade—the Pirate—help if you can. Can you get outside the atmosphere? Exceed orbital speed and fall out? Am in an orbit and can’t get out. Fuel reserve gage stuck, and used all my rockets. No more power. Can not slow down and fall. I am running out of compressed air and the generator for this set is going—will take animation suspending gas—will you be able to reach me before entering night?”
 
 ===Chinese===
+
 阿科特掏出怀表，撒了手。怀表在半空悬停了一瞬，随即缓缓向舱室后方飘去。「我正用着一点加速度——比维持速度所需的略多一点。咱们的高度够了，哪怕这速度，空气阻力也几乎为零，可多少还得费点功率。我说不好——」
 
 一声低低的嗡响，又重复了两回。莫雷立刻拧动无线电接收机的旋钮——呼号又响了。片刻，一个声音传来——低，却清晰。功率似乎在飞快衰竭。
 
-「我是韦德（Wade）——海盗——能帮就帮。你们能出大气层吗？超过轨道速度再坠出来？我在轨道上，出不去了。燃料备用表卡死了，火箭用光了。没动力了。减不了速，落不下去。压缩空气快见底，这台发报机的发电机也快完了——愿意接受假死毒气——你们能在我进黑夜之前赶到吗？」
+「我是韦德（Wade）——海盗——能帮就帮。你们能出大气层吗？超过轨道速度再坠出来？我在轨道上，出不去了。燃料备用表卡死了，火箭用光了。没动力了。减不了速，落不下去。压缩空气快见底，这台发报机的发电机也快完了——我这就吸入假死毒气——你们能在我进黑夜之前赶到吗？」
 
 ===Original===
 “Quick, Morey—answer that we will.”
@@ -1314,6 +1312,7 @@ At last the great skyscrapers of San Francisco appeared on their horizon, and th
 The landing was made safely in the circle of Air Guardsmen. There was a small hospital plane standing beside it in a moment, and as Arcot’s ship released it, and then hung motionless, soundless above it, the people watched it in wonder and excitement. They wanted to see Arcot perform; they clamored to see the wonderful powers of this ship in operation. Air Guardsmen who had witnessed the flying game of tag between these two super-air machines had told of it through the press and over the radio.
 
 ===Chinese===
+
 「我就知道电瓶亏了，可没想到亏成那样！我察觉磁铁在减弱，还当是空气阻力加大的缘故。我这就让船头朝下俯冲，放滑翔机自己下去。只要给它机会，我知道它会好好落地。我当然会跟着它，眼下咱们在西伯利亚正中，得往回走了。」
 
 归程只能走低层大气，好让滑翔机保住温度。在区区两英里高的湍流大气里，滑翔机被缓缓牵回家。短短一万二千英里的路，他们飞了将近二十个钟头，两人轮班操舵。滑翔机的空气阻力逼得他们快不起来——尽管随便哪台机器单飞都能超过每小时一千二百英里，他们却快不过平均六百。
@@ -1321,8 +1320,6 @@ The landing was made safely in the circle of Air Guardsmen. There was a small ho
 旧金山的摩天楼群终于出现在地平线上，成千上万架私人飞机迎面涌来。阿科特拼命警告他们散开，生怕旋翼的风把滑翔机从磁铁上扯下来。末了还是空军卫队把人赶到了安全距离，在城市航运的低层清出一条道。洲际公司的大机场挤满了激动的人群，等着一睹这个世纪全国闻名的两桩大事——阿科特的分子运动机器，和空中海盗！
 
 飞船在空军卫队的合围中安全落地。一架小型医用机顷刻停在旁边；阿科特的飞船松开滑翔机，悬停在它上方，无声无息，人群又是惊叹又是激动。他们想看阿科特露一手；嚷嚷着要看这条飞船施展它的神奇威力。空军卫队里目睹过这两台超级飞行器追逐戏的士兵，早已透过报纸和电台把那故事讲遍了。
-
----
 
 ===Original===
 Two weeks later, Arcot stepped into the office of Mr. Morey, senior.

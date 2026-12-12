@@ -1,4 +1,4 @@
-## XXXII The Chinese New Year—Official Audience / 三十二 中国年——百官觐见
+## XXXII The Chinese New Year—Official Audience / 第三十二章 中国年——百官觐见
 
 ===Original===
 The Chinese New Year, the greatest of the popular festivals, is, of course, celebrated with much pomp and enthusiasm at the Palace. Splendid decorations, hundreds of beautiful horn lanterns, with their long, red silk tassels, the great red "Sho" emblazoned on their sides, made the courts and verandahs gay with color. Painted figures of red-clothed gods regarded one at every turn. Hideous monsters with vermilion faces, painted on the outside doors, brandished spears to frighten away the bad spirits. There were the usual gala representations at the Theater; and the Palace, as at all festivals, was filled with visitors.
@@ -12,7 +12,7 @@ Their Majesties not only gave to all the Ladies and Princesses, but to every inm
 
 中国人过年都要清偿一切债务。若手头没有现钱，便变卖一切值钱之物，务求清清爽爽地过年。若非如此，便算是冒犯上天。此时节还要兑换大量的银色纸钱。这是一桩旧俗，据说能保一年丰足。在中国，过年时的馈赠之风臻于极盛。无论贫富贵贱，人人都在这时送礼。
 
-两位陛下不仅赏赐众位宫眷和福晋格格，连宫中上上下下人等都有份，便是门前的乞丐也不曾被遗漏；只是过年相赠的礼物，总不及贺寿时所送的那般贵重。皇太后此番收到的贺礼以花为多（她的宝座间里摆满了花，私宅之中亦然）——虬枝盘曲、形态古怪的矮种果树，缀满幽香的花朵，还有开得正盛的雍容牡丹，以及无数瓶中国水仙——他们在中国管水仙（Narcissus）就叫「水仙花」。皇太后强打精神，不愿以自己的忧惧扫了节日的兴致，然而俄日之间那场早有预料、令人忧惧的战争，其时竟当真打了起来，太后真是忧心如焚！日本人已开进满洲，谁也说不准这件事会怎样牵连中国！
+两位陛下不仅赏赐众位宫眷和福晋格格，连宫中上上下下人等都有份，便是门前的乞丐也不曾被遗漏；只是过年相赠的礼物，总不及贺寿时所送的那般贵重。皇太后此番收到的贺礼以花为多（她的宝座殿里摆满了花，私宅之中亦然）——虬枝盘曲、形态古怪的矮种果树，缀满幽香的花朵，还有开得正盛的雍容牡丹，以及无数瓶中国水仙——他们在中国管水仙（Narcissus）就叫「水仙花」。皇太后强打精神，不愿以自己的忧惧扫了节日的兴致，然而俄日之间那场早有预料、令人忧惧的战争，其时竟当真打了起来，太后真是忧心如焚！日本人已开进满洲，谁也说不准这件事会怎样牵连中国！
 
 ### Slave Girls / 丫头
 
@@ -46,9 +46,9 @@ A few days after the Court moved to the Sea Palace, the members of the Corps Dip
 As this was to be a formal reception, several members of the Wai-Wu-Pu were present as interpreters. The ladies of the Legation were presented by the Baron Czikan, the Austrian Minister, Doyen of the Corps. He made a graceful address in French, wishing Their Majesties a Happy New Year, and China much prosperity. This was translated into Chinese by one of the Secretaries of the Wai-Wu-Pu. The Empress Dowager replied for herself and the Emperor, in Chinese. Her Majesty's words were interpreted by His Excellency Liang Fang, a good French scholar. Then the Doyen presented the ladies individually, and the usual order of ceremonies followed. When the presentations were over, the Doyen, foreign attachés and interpreters, with the Chinese officials, repaired to the hall which had been set aside for their luncheon, while the ladies, accompanied by the Princesses, went to their repast in another part of the Palace!
 
 ===Chinese===
-朝廷迁至西苑数日后，外交使团蒙皇上、皇太后召见觐见，恭贺中国新年。觐见在正大殿举行；而各国公使夫人则在次日接见，地点是皇太后的宝座间——那间屋子正通着西苑大戏台的庭院。其时天寒，戏台与其庭院一并用玻璃封顶围合，所用的玻璃约一英尺半见方。每一块玻璃上，都用红色描着那无处不在的「寿」字，四周环以五只蝙蝠。庭院的大理石地坪以及通向宝座间的台阶，都铺上了红毯；待到两扇大门洞开，倒也显出几分阔大的气象，虽说这间宝座间原是西苑最小的一间。
+朝廷迁至西苑数日后，外交使团蒙皇上、皇太后召见觐见，恭贺中国新年。觐见在大朝殿举行；而各国公使夫人则在次日接见，地点是皇太后的宝座殿——那间屋子正通着西苑大戏台的庭院。其时天寒，戏台与其庭院一并用玻璃封顶围合，所用的玻璃约一英尺半见方。每一块玻璃上，都用红色描着那无处不在的「寿」字，四周环以五只蝙蝠。庭院的大理石地坪以及通向宝座殿的台阶，都铺上了红毯；待到两扇大门洞开，倒也显出几分阔大的气象，虽说这间宝座殿原是西苑最小的一间。
 
-因这是正式的礼节性接见，外务部派了数位官员在场充当通译。各国公使夫人由使团团长、奥地利公使齐坎男爵（Baron Czikan）引领进见。他用流畅的法文致祝辞，祝两位陛下新年安康，亦祝中国国运昌盛。这祝辞由外务部的一位秘书译成中文。皇太后以中文作答，所言系为己也代皇上而发。太后之言又由梁诚（Liang Fang）大人转译——梁大人是一位通晓法文的饱学之士。随后团长便将各位夫人一一引见，接着便照例行的礼节行事。引见既毕，团长与各国参赞、通译，连同中国官员们，一起到专为他们设午宴的厅中入席，夫人们则在福晋格格的陪同下，到宫中另一处赴宴去了！
+因这是正式的礼节性接见，外务部派了数位官员在场充当通译。各国公使夫人由使团团长、奥地利公使齐坎男爵（Baron Czikan）引领进见。他用流畅的法文致祝辞，祝两位陛下新年安康，亦祝中国国运昌盛。这祝辞由外务部的一位秘书译成中文。皇太后以中文作答，所言系为己也代皇上而发。太后之言又由联芳（Liang Fang）大人转译——联大人是一位通晓法文的饱学之士。随后团长便将各位夫人一一引见，接着便照例行的礼节行事。引见既毕，团长与各国参赞、通译，连同中国官员们，一起到专为他们设午宴的厅中入席，夫人们则在福晋格格的陪同下，到宫中另一处赴宴去了！
 
 ===Original===
 Only a few days after this, came the lantern festival; but this was not an interruption to my work, for I painted all day, and only went to the Theater for the final piece and the spectacular tableau. We dined in the Imperial loge, and after dinner there were beautiful lantern and torchlight processions. In the court opposite the Throne-room where we dined, there was a beautiful pai-lou of transparent gauze, painted in charming designs, illuminated from within, and hung with luminous flowers and quaint lanterns. Tall eunuchs, in gala red, stood around the courts, holding great lanterns aloft, like huge caryatides with luminous burdens. Others with fanciful vermilion lanterns wound in and out through corridors and courts. When they reached the court of the softly glowing pai-lou, they maneuvered and made intricate designs and luminous tableaux, holding aloft their red-globed lanterns to form characters and phrases of "felicitous omen." These huge, luminous characters were wonderfully accurate.
@@ -56,7 +56,7 @@ Only a few days after this, came the lantern festival; but this was not an inter
 After the torch- and lantern-lit processions, and the glowing tableaux, a pair of illuminated dragons writhed into the court and struggled for the "flaming pearl," which flitted around with elusive fantastic movements, ever beyond their grasp. I was not able to find out the origin of the Imperial legend of the Double Dragon and the Flaming Pearl, representations of which appear everywhere at the Palace on whatever is meant for Imperial use, or for any official function over which the Emperor is supposed to preside. It is on all the Thrones of the Dynasty; it adorns the Imperial pennant; it is cut into stone, carved into wood, and painted in pictures. It decorates the gowns of the higher officials, and is embroidered upon the Court dresses of the Ladies of the Palace. At the Birthdays of the Emperor and Empress, and at all Dynastic celebrations there are realistic representations of the immortal struggle where the Double Dragon strives to absorb the "flaming pearl." The significance of the legend seems to be: The Double Dragon represents the Powers of Earth or Evil which try ever to absorb the Flaming Pearl, Emblem of the Dynasty, symbol of Heaven or Perfection. The Flaming Pearl, the Unattainable, keeps ever beyond and above their grasp, seeming to serve always as an incentive for further effort.
 
 ===Chinese===
-此后不过几日，便是灯节；然而这一回倒不致耽误我的活计，我白天整日作画，只到戏台去看末一出和那排场宏大的灯彩戏。我们在御用看阁里用了膳，饭罢便有那华美的灯笼火把游行。与我们用膳的宝座间相对的那个庭院里，立着一座精美的牌楼，系用透明纱罗扎成，上绘悦目的花样，内里点灯，又悬着明光烁烁的花朵和古趣盎然的彩灯。高高的太监们身穿节庆吉服的红袍，立在四周的庭院里，将大灯笼高高擎起，宛如一根根顶着光亮重担的巨大人像柱。另一些太监手执式样精巧的朱红灯笼，在游廊与庭院间穿进穿出。待他们行到那座柔光熠熠的牌楼所在的庭院，便操演起来，排出种种繁复的阵势和光灿灿的画面，他们将红球灯笼高高擎起，拼成种种「吉祥话」的字句。这些巨大的灯字，竟精确得出奇。
+此后不过几日，便是灯节；然而这一回倒不致耽误我的活计，我白天整日作画，只到戏台去看末一出和那排场宏大的灯彩戏。我们在御用看阁里用了膳，饭罢便有那华美的灯笼火把游行。与我们用膳的宝座殿相对的那个庭院里，立着一座精美的牌楼，系用透明纱罗扎成，上绘悦目的花样，内里点灯，又悬着明光烁烁的花朵和古趣盎然的彩灯。高高的太监们身穿节庆吉服的红袍，立在四周的庭院里，将大灯笼高高擎起，宛如一根根顶着光亮重担的巨大人像柱。另一些太监手执式样精巧的朱红灯笼，在游廊与庭院间穿进穿出。待他们行到那座柔光熠熠的牌楼所在的庭院，便操演起来，排出种种繁复的阵势和光灿灿的画面，他们将红球灯笼高高擎起，拼成种种「吉祥话」的字句。这些巨大的灯字，竟精确得出奇。
 
 火把与灯笼游行既罢，光彩熠熠的灯彩戏散过，一对灯扎的龙蜿蜒游入庭院，争夺那颗「火珠」——火珠在四下里忽隐忽现，行动诡谲莫测，总在他们掌握之外。皇室「二龙戏珠」的传说，其源流如何，我未能考究清楚；然而宫中但凡御用之物，或皇上理应主持的任何典礼，处处都见得到这个图样的踪迹。本朝历代宝座之上，皆有此纹；御用旗帜上也以此作饰；或刻于石，或雕于木，或绘于画。高级官员的袍褂以此作饰，宫眷们的朝服上也以此绣为纹。每逢皇上、皇后的万寿，以及一切本朝庆典，都要把二龙争夺「火珠」的那场千古之争如实地演上一回。这一传说的寓意，似乎是这样的：二龙代表尘世之力，亦即邪恶之力，时时想要吞下那颗火珠——火珠乃是本朝的徽识，是上天或曰圆满的象征。然而火珠终归是求之不得之物，永远在他们伸手莫及之处高悬，仿佛始终是一种鞭策，催人不断精进。
 
@@ -68,7 +68,7 @@ The fireworks were superb. There were beautiful set pieces, pagodas, with ladies
 Formerly, at these fireworks in the Palace to celebrate the lantern festival, the public was admitted into the Enclosure, but this practice stopped when the two Empresses were Co-Regents for the first boy emperor, Tung-Chih. As this was coincident with the establishment of the first Foreign Legations in Peking, the latter fact may have had some influence in changing the custom. The Chinese people were shut out because it was feared that the foreigners might also come into the Precincts. These beautiful fireworks I could enjoy without any qualms of conscience, for I could not paint at night, and they were consequently no interruption to my work.
 
 ===Chinese===
-灯节之后整整半个月，夜夜都在湖畔放烟火。我们往往在宝座间里用罢晚膳，皇太后与皇上便由宫眷们随侍，照例由一众太监（每人各执一盏透明角灯）簇拥着，穿过一道道庭院、一条条花园小径，来到湖畔——烟火便在湖岸上施放。这里正对着那些排设的烟火盒子，摆着四架宽大的雪橇。待到湖面封冻之时，这雪橇便用来推着两位陛下与众位宫眷在光洁如镜的冰面上滑行。这一年冬天，雪橇倒不曾当作雪橇来用，因冰冻得不够结实——这一个冬天算来尚算和暖。然而待到湖面冻得结结实实——在北京，这个时节本是如此——两位陛下便在这雪橇上，一面在光洁的冰面上轻快地滑行，一面观看烟火。两位陛下各乘一架——皇后与二夫人合一架，福晋格格们合一架。雪橇外蒙布面，内衬毛皮，里头还铺着厚厚的毛皮毯。三面都设有座位；那面挂着的大方平板玻璃的棉门帘，为看烟火便被卸下。两位陛下各自独坐一橇，皇后那橇里却带了好几位宫眷。
+灯节之后整整半个月，夜夜都在湖畔放烟火。我们往往在宝座殿里用罢晚膳，皇太后与皇上便由宫眷们随侍，照例由一众太监（每人各执一盏透明角灯）簇拥着，穿过一道道庭院、一条条花园小径，来到湖畔——烟火便在湖岸上施放。这里正对着那些排设的烟火盒子，摆着四架宽大的雪橇。待到湖面封冻之时，这雪橇便用来推着两位陛下与众位宫眷在光洁如镜的冰面上滑行。这一年冬天，雪橇倒不曾当作雪橇来用，因冰冻得不够结实——这一个冬天算来尚算和暖。然而待到湖面冻得结结实实——在北京，这个时节本是如此——两位陛下便在这雪橇上，一面在光洁的冰面上轻快地滑行，一面观看烟火。两位陛下各乘一架——皇后与侧妃合一架，福晋格格们合一架。雪橇外蒙布面，内衬毛皮，里头还铺着厚厚的毛皮毯。三面都设有座位；那面挂着的大方平板玻璃的棉门帘，为看烟火便被卸下。两位陛下各自独坐一橇，皇后那橇里却带了好几位宫眷。
 
 烟火实在精彩。有种种华美的烟火盒子，有宝塔、带阳台上的仕女，有葡萄藤缠绕的亭阁、紫藤花架，还有那一片片花圃，活灵活现，竟像是从那光灿灿的瀑布边生出来的一般，又有许多我在烟火里从未见过的花样。灯节期间有一天，我们在耀眼的日光底下放了一回烟火。这些白昼火箭炸开时，各式各样的纸制玩意儿纷纷坠地——鱼、龙、走兽，也有旗子和花篮。若有什么有趣的物事落下，皇太后便差太监去捡拾起来呈上，好让她细细赏鉴。有许多落到了宫墙之外，她说这些正可给「外头的穷苦人」增添几分乐趣。
 

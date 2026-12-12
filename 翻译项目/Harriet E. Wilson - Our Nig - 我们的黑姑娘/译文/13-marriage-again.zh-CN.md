@@ -23,7 +23,7 @@
  对财富、名望和权势的爱，
  
 
- 还有爱，﻿——都已同钉十字架。
+ 还有爱，——都已同钉十字架。
 > ——C. E.
 
 ===Original===
@@ -70,7 +70,7 @@ He cared not so long as the complaints were piercing his own ears. He would not 
 
 “杰克！你把这么个穷酸货带进家里来做什么？你顶好待在这儿家里，把老婆打发走。你怎么就不能争口气，别叫爹娘丢人？”
 
-“见着人再下断语吧。”杰克回了这么一句，随即岔开了话头。这话在母亲那里起不到荐引的作用，如今他要携妻同来，她也不打算热络络地相迎。母亲竟劝他抛弃妻子，这叫他愤懑不平。单是这么一句暗示，便在他心头狠狠地扎着。他还有话要带来。这一回他还带着个孩子。他决意离开西部，却不离开他的家小。
+“见着人再下断语吧。”杰克回了这么一句，随即岔开了话头。这话在母亲那里起不到荐引的作用，如今他要携妻同来，她也不打算热络络地相迎。母亲竟劝他抛弃妻子，这叫他愤懑不平。单是这么一句暗示，便在他心头狠狠地扎着。他要带来的还不止一个。这一回他还带着个孩子。他决意离开西部，却不离开他的家小。
 
 他们一到，贝尔蒙特太太便给新媳妇一个冷冰冰的欢迎，把她那身穿戴上上下下打量了个遍。在她眼里，贫穷就是耻辱，凡沾了这污名的人，她一概不屑为伍。这份冷淡，杰克那位贤惠的妻子感觉得出，只是愈发殷勤和悦，努力讨人欢心。
 
@@ -214,7 +214,7 @@ His coming was longed for by Frado, who had known him well during her long sojou
 A few kind words of consolation, and she was once more alone in the darkness which enveloped her previous days. Yet she felt sure they owed her a shelter and attention, when disabled, and she resolved to feel patient, and remain till she could help herself. Mrs. B. would not attend her, nor permit her domestic to stay with her at all. Aunt Abby was her sole comforter. Aunt Abby's nursing had the desired effect, and she slowly improved. As soon as she was able to be moved, the kind Mrs. Moore took her to her home again, and completed what Aunt Abby had so well commenced. Not that she was well, or ever would be; but she had recovered so far as rendered it hopeful she might provide for her own wants. The clergyman at whose house she was taken sick, was now seeking someone to watch his sick children, and as soon as he heard of her recovery, again asked for her services.
 
 ===Chinese===
-“是啊，都是在摩尔太太那儿落下的病。”贝尔蒙特太太说，“她在这儿的后半晌子，可没干什么活。”
+“是啊，都是在摩尔太太那儿落下的病。”贝尔蒙特太太说，“她在这儿的后半段日子，可没干什么活。”
 
 “病根子比去年夏天早得多。好好照看她吧；她未必好得起来。”医生说。
 

@@ -26,8 +26,6 @@ There was no dining-room attached to the hotel, and, aside from Sandy, there wer
 
 旅馆不带饭堂，除了桑迪，拢共只有五个雇工。老板乔·威利斯本人多半守在柜台里。有两个每早来干活的女清扫工，有一个每礼拜来一两回干重活刷地的老头儿，还有两个茶房——照说是该一个上夜班、一个上白班，可两个茶房都在这儿干得太久，钟点全由着他们自己排。查理·纳特当年也是像桑迪这样小小的年纪进来的，就在这家旅馆里长大成人。另一个茶房其实压根儿算不得小伙子了，是个老头儿，打旅馆开张那天起就在这儿，桑迪怕他，就跟怕老板一样。
 
----
-
 ===Original===
 This bellman’s name was Mr. George Clark. His uniform was frayed and greasy, but he wore it with the air of a major, and he acted as though all the burdens of running the hotel were on his shoulders. He knew how everything was to be done, where everything was kept, what every old guest liked. And he could divine the tastes of each new guest before he had been there a day. Subservient and grinning to white folks, evil and tyrannical to the colored help, George was the chief authority, next to Joe Willis, in the Drummer’s Hotel. It was he who found some fault with Sandy’s work every day until he learned to like the child because Sandy never answered back or tried to be fly, as George said most young niggers were. After a time the old fellow seldom bothered to inspect Sandy’s spittoons or to look in the corners for dust, but, nevertheless, he remained a person to be humored and obeyed if one wished to work at the Drummer’s Hotel.
 
@@ -46,15 +44,13 @@ Then she went on through the snow, looking very pretty in a cheap fur coat and b
 
 乔治·克拉克除了是老板的左右手，还是这家旅馆的正牌私酒贩子。说实在的，他的存货就放在旅馆地窖里。他歇班的时候，楼上客房若有人叫酒，就由另一个茶房查理替他卖。他们只做本店客人的生意，可这样的买卖着实不少。有几位来开房的白人女人，替乔治向她们的男客卖成了酒，还能从中抽一份佣钱。
 
-旅馆活计的种种窍道，桑迪学了老半天。「你可真是个不吭声的小傻蛋，」查理不住地点拨他。「不过就在这儿多待一阵子，你就摸着门道了。」
+旅馆活计的种种窍道，桑迪学了老半天。“你可真是个不吭声的小傻蛋，”查理不住地点拨他。“不过就在这儿多待一阵子，你就摸着门道了。”
 
 圣诞节到了，桑迪给远在底特律的母亲寄去一大盒药铺糖果。他本想花五毛钱给黑格外婆买一副长长的绿耳环，又怕她未必喜欢，便改买了白手绢儿。他还给哈丽雅特寄了一张漂亮的贺卡，因为十二月里一个落雪的日子，小姨隔着窗户瞧见他正在扫旅馆的大堂，把他叫到门口说了几句话，往他手里塞了一张小纸条，上头写着她的新地址。
 
-「莫德尔搬去堪萨斯城了，」她说，「所以我不住那儿了。这地址你自己收好，万一妈要用得着我，你就知道到哪儿找我。」
+“莫德尔搬去堪萨斯城了，”她说，“所以我不住那儿了。这地址你自己收好，万一妈要用得着我，你就知道到哪儿找我。”
 
 说完她就踏着雪走了，一件廉价皮草大衣，黑色高跟拖鞋，灰色丝袜，模样出落得真好看。桑迪常瞧见她跟不同的男人打旅馆门前过。有时她是跟台球厅老板卡奇·温莎一道，有时是同比利·桑德利。她身边差不多老是些戴圆顶礼帽、镶金牙、一副花花公子做派的男人。桑迪留意到，她并没有叫他上这个新门牌去看她，便把纸条揣进兜里，回去接着扫地——不管怎么说，见着了小姨哈丽雅特，他心里总是高兴的。
-
----
 
 ===Original===
 One Saturday afternoon several white men were sitting in the lobby smoking and reading the papers. Sandy swept around their chairs, dusted, and then took the spittoons out to clean. This work did not require his attention; while he applied the polish with a handful of soft rags, he could let his mind wander to other things. He thought about Harriett. Then he thought about school and what he would do when he was a man; about Willie-Mae, who had a job washing dinner dishes for a white family; about Jimmy Lane, who had no mama; and Sandy wondered what his own mother and father were doing in another town, and if they wanted him with them. He thought how old and tired and grey-headed Aunt Hager had become; how she puffed and blowed over the washtubs now, but never complained; how she waited for him on Saturday nights with the kitchen-stove blazing, so he would be warm after walking so far in the cold; and how she prayed he would be a great man some day.﻿ ﻿… Sitting there in the back room of the hotel, Sandy wondered how people got to be great, as, one by one, he made the spittoons bright and beautiful. He wondered how people made themselves great.
@@ -70,8 +66,6 @@ Things were pretty busy tonight. Several men had their shoes shined as they sat 
 
 这天晚上事头儿挺忙。好几位先生仰在大堂的椅子里，让桑迪带着擦鞋箱，把脚一只只翘起来擦。一个高个子庄稼汉赏了他两毛五的小费，还拍了拍他的脑袋。
 
----
-
 ===Original===
 “Bright little feller, that,” he remarked to the boss.
 
@@ -86,19 +80,17 @@ Sandy opened the door and saw Miss McKay standing naked in the middle of the flo
 Sandy scampered away, and when he found Charlie, he told him about Miss McKay. The child was scared because he had often heard of colored boys’ being lynched for looking at white women, even with their clothes on﻿—but the bellboy only laughed.
 
 ===Chinese===
-「这小家伙挺伶俐的。」他对老板说。
+“这小家伙挺伶俐的。”他对老板说。
 
 十点来钟，金发的玛西娅·麦凯小姐（Miss Marcia McKay）房里的铃响了，查理正脱不开身，乔·威利斯便打发桑迪上去看她要什么。不多时前，麦凯小姐才同一个敦实汉子从外面雪地里回来，两个人都喝醉了。桑迪在她门外怯生生地敲了敲门。
 
-「进来。」是那汉子的嗓音，瓮声瓮气。
+“进来。”是那汉子的嗓音，瓮声瓮气。
 
 桑迪推开门，只见麦凯小姐光着身子站在屋子正当中梳头。他钉在了门槛上。
 
-「嗐，进来呀，」那汉子说。「她又不会咬你！另一个茶房上哪儿去了？我们要酒！……该死！喂，打发查理上来！他知道我要什么！」
+“嗐，进来呀，”那汉子说。“她又不会咬你！另一个茶房上哪儿去了？我们要酒！……该死！喂，打发查理上来！他知道我要什么！”
 
 桑迪一溜烟跑开，寻见查理，把麦凯小姐的事对他一说。孩子心里直发怵，因为他常听说有色孩子就因为看了白人女人一眼就被私刑处死，哪怕人家衣裳穿得好好的——可茶房只是笑。
-
----
 
 ===Original===
 “Yuh’re a dumb little joker!” he said. “Just stay around here awhile and yuh’ll see lots more’n that!” He winked and gave Sandy a nudge in the ribs. “Boy, I done sold ten quarts o’ licker tonight,” he whispered jubilantly. “And some a it was mine, too!”
@@ -114,19 +106,17 @@ A roar of laughter greeted his first effort and he was encouraged to tell anothe
 “Old darky caught a gal on the levee﻿ ﻿…” he commenced.
 
 ===Chinese===
-「真是个不吭声的小傻蛋！」他说。「就在这儿多待一阵子，你见着的比这多着呢！」他挤了挤眼，用胳膊肘捅了捅桑迪的肋条。「小子，俺今晚卖出去十夸脱酒，」他喜滋滋地压低嗓门说。「这里头有些还是俺自个儿的呢！」
+“真是个不吭声的小傻蛋！”他说。“就在这儿多待一阵子，你见着的比这多着呢！”他挤了挤眼，用胳膊肘捅了捅桑迪的肋条。“小子，俺今晚卖出去十夸脱酒，”他喜滋滋地压低嗓门说。“这里头有些还是俺自个儿的呢！”
 
-桑迪回到大堂，接着擦鞋。一个大块头、红脖子的陌生汉子正同角落里一帮跑码头的行商喷云吐雾地喝酒，朝他喊：「嘿，小子！上这儿来给我擦擦！」桑迪便挎着擦鞋箱侧身挤进那堆男人当中，在那大汉跟前跪下，掏出铁罐和擦鞋布，干起活来。
+桑迪回到大堂，接着擦鞋。一个大块头、红脖子的陌生汉子正同角落里一帮跑码头的行商喷云吐雾地喝酒，朝他喊：“嘿，小子！上这儿来给我擦擦！”桑迪便挎着擦鞋箱侧身挤进那堆男人当中，在那大汉跟前跪下，掏出铁罐和擦鞋布，干起活来。
 
 白人们讲着下流故事，比桑迪在有色理发店里听过的哪一段都腌臜，也不怎么逗乐——有几段听得他胃里直翻腾。
 
-桑迪正擦着鞋的那条大汉开了腔：「这回我来讲一个。」他说话带着南方拖腔，词尾含含混混地吞音，倒像有些老年有色人说话。他也喝下了不少酒。「说的是一个黑鬼，有天夜里去看汉纳大婶（Aunt Hanner）。……」
+桑迪正擦着鞋的那条大汉开了腔：“这回我来讲一个。”他说话带着南方拖腔，词尾含含混混地吞音，倒像有些老年有色人说话。他也喝下了不少酒。“说的是一个黑鬼，有天夜里去看汉纳大婶（Aunt Hanner）。……”
 
 头一个笑话博得满堂哄笑，众人便撺掇他再讲一个。
 
-「一个老黑鬼在河堤上逮住个小妞……」他起了个头。
-
----
+“一个老黑鬼在河堤上逮住个小妞……”他起了个头。
 
 ===Original===
 Sandy finished polishing the shoes and put the cloths inside his wooden box and stood up waiting for his pay, but the speaker did not notice the colored boy until he had finished his tale and laughed heartily with the other men. Then he looked at Sandy. Suddenly he grinned.
@@ -144,17 +134,15 @@ He turned to the men around him for approbation, while Sandy still waited uncomf
 ===Chinese===
 桑迪把鞋擦完，将布片收进木箱，站起身来等着领工钱。可讲故事的人直到把故事讲完、同旁人一道开怀大笑过了，才留意到这个有色孩子。于是他朝桑迪看过去，忽然咧嘴一笑。
 
-「喂，小黑崽子，给爷儿几个跳个舞步瞧瞧！……在我住的那地界，各位，我们的黑鬼个个都会跳舞！……来吧，小子，麻利点儿！」
+“喂，小黑崽子，给爷儿几个跳个舞步瞧瞧！……在我住的那地界，各位，我们的黑鬼个个都会跳舞！……来吧，小子，麻利点儿！”
 
-「我不会。」桑迪说，眉头皱着，没有笑；站在那圈喷云吐雾、咧着嘴笑的白人当中，他脸上直发烧。「我不懂怎么跳舞。」
+“我不会。”桑迪说，眉头皱着，没有笑；站在那圈喷云吐雾、咧着嘴笑的白人当中，他脸上直发烧。“我不懂怎么跳舞。”
 
-「嗬，你就是那种犟头犟脑的堪萨斯小黑崽子，嗯？」红脖子汉子一脸嫌恶地说，舌头上压着威士忌的黏重酒气。「反正你们北方的黑鬼一个个蠢得要命！」接着他转向大堂里那伙被逗乐的闲人，宣布道：「在我们密西西比老家，你赏给哪个黑鬼一毛钱，他能把屁股都给你跳飞了……而且他们最好是跳，懂我的意思吧！」
+“嗬，你就是那种犟头犟脑的堪萨斯小黑崽子，嗯？”红脖子汉子一脸嫌恶地说，舌头上压着威士忌的黏重酒气。“反正你们北方的黑鬼一个个蠢得要命！”接着他转向大堂里那伙被逗乐的闲人，宣布道：“在我们密西西比老家，你赏给哪个黑鬼一毛钱，他能把屁股都给你跳飞了……而且他们最好是跳，懂我的意思吧！”
 
 他转向周围那圈男人讨赞许，桑迪却还浑身不自在地站在那儿等着收擦鞋钱。可那汉子只管叫他站着，醉眼醺醺地一会儿瞅瞅他，一会儿瞅瞅那群星期六夜里找乐子的闲人。
 
-「瞧着吧，在南方，像他这么大的黑鬼，白人叫他跳舞，他绝不会动不跳的念头，就跟不会动上天的念头一样。这小子不过是要充聪明，就这么回事。你们这儿把黑鬼惯坏了，叫他们真当自己是号人物了。可在我们老家，我们叫他们各安本分。」他又把心思转回桑迪身上。「小子！我要看你跳舞！」他命令道。
-
----
+“瞧着吧，在南方，像他这么大的黑鬼，白人叫他跳舞，他绝不会动不跳的念头，就跟不会动上天的念头一样。这小子不过是要充聪明，就这么回事。你们这儿把黑鬼惯坏了，叫他们真当自己是号人物了。可在我们老家，我们叫他们各安本分。”他又把心思转回桑迪身上。“小子！我要看你跳舞！”他命令道。
 
 ===Original===
 But Sandy picked up his blacking-box and had begun to push through the circle of chairs, not caring any longer about his pay, when the Southerner rose and grabbed him roughly by the arm, exhaling alcoholic breath in the boy’s face as he jokingly pulled him back.
@@ -168,8 +156,8 @@ Everyone in the lobby turned to see what had happened, but before Joe Willis got
 ===Chinese===
 桑迪却拎起擦鞋箱，再顾不得那点工钱，开始从椅子围成的圈子里往外挤。这时那南方佬站起身，一把狠狠攥住他的胳膊，嬉皮笑脸地把他往回拽，喷了孩子一脸的酒气。
 
-「过来，你个小——」可他再没能说下去，因为那白人的手一搭上来，一股怒火猛地攫住了桑迪，怒火给他添了力气，他发出一声隔着几条街都听得见的尖叫。
+“过来，你个小——”可他再没能说下去，因为那白人的手一搭上来，一股怒火猛地攫住了桑迪，怒火给他添了力气，他发出一声隔着几条街都听得见的尖叫。
 
 大堂里人人都扭过头来看出了什么事，可不等乔·威利斯从柜台后面绕出来，那孩子已经挣脱身子，抢到了临街大门口。桑迪在那儿转过身，把擦鞋箱狠狠举过头顶，使出全身力气朝那群嘻笑的白人——醉醺醺的南方佬正站在人堆里——扔了过去。箱子嗖地飞出去，鞋油瓶、刷子、铁罐从那头一路丁零当啷撒过大堂，桑迪却已经钻出大门，在漫天落雪里撒开两腿，能跑多快跑多快。
 
-「嘿！你这黑杂种！」乔·威利斯在旅馆门口大喊，可他的嗓音叫黑暗吹散了。桑迪一路跑着，觉出雪花正扑落在他的脸上。
+“嘿！你这黑杂种！”乔·威利斯在旅馆门口大喊，可他的嗓音叫黑暗吹散了。桑迪一路跑着，觉出雪花正扑落在他的脸上。

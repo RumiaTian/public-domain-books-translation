@@ -6,8 +6,6 @@
 ===Chinese===
 > 如同钻石，我们是被自己的粉末割开的。（译注：韦伯斯特《白魔》。）
 
----
-
 ===Original===
 Cretans have eyes under their back hair, or let’s face it, Entertainers aren’t Soldiers. Kaby weaved to one side and flicked a helpful hand and poor old Maud went where she’d been going to send Kaby. It sickened me to see the gravity take hold and yank her down.
 
@@ -45,8 +43,6 @@ Lili looked as if half her face were about to start bleeding, but she didn’t l
 「有一种东西，叫逆置器（Invertor），」卡比说，跟我料得分毫不差——不过那一刻我并没有真听见，这层精神上的分岔，我过一刻再解释。「它把你打开，好让人治你的内里，不切你的皮，不让你任何地方出血。它把你身上大的部件翻到外面，血管除外。你全部的皮肤——你的眼睛、耳朵、鼻子、脚趾，全部——变成一个小洞的内衬，洞里半填着你的头发。
 
 「与此同时，你的内里敞开着，任凭治你的人处置。你靠洞里的空气活上一阵。治人的先给你一种让你睡着的空气，不然你约莫五十次心跳之内就会疯。咱们来看看，不给你睡气，十次心跳能把你怎样。现在你肯说了吗？」
-
----
 
 ===Original===
 I hadn’t been listening to her, though, not the real me, or I’d have gone mad without getting the treatment. I once heard Doc say your liver is more mysterious and farther away from you than the stars, because although you live with your liver all your life, you never see it or learn to point to it instinctively, and the thought of someone messing around with that intimate yet unknown part of you is just too awful.
@@ -86,8 +82,6 @@ So a left-hand glove had disappeared—the last I’d seen of it, Lili had been 
 
 于是一只左手套消失了——我末一眼见它，是莉莉把它放上托盘——而一只右手套出现了。这只能归结为一件事：莉莉把那只左手套变成了一只一模一样的右手套。用寻常里外翻面的法子她办不到，因为衬里对不上。
 
----
-
 ===Original===
 But as I knew only too sickeningly well, there was an extraordinary way to turn things inside out, things like human beings. You merely had to put them on the Invertor in Surgery and flick the switch for full Inversion.
 
@@ -104,7 +98,7 @@ What Doc had been trying to say with his “Inversh … bosh …” was “Inver
 
 或者拨到半逆置，把一件东西变成它自己的完美三维镜像——右手套之于左手套，正是如此。科学小子们管这叫「经第四维旋转」；我听说它用在过高度不对称的火星人身上做手术，甚至有人丢了右手，把截下来的右臂变成截下来的左臂，好给他安一只体面无懈可击的右手。
 
-照规矩，手术区里从来只有活物才被逆置，谁也不会想到对一件死物下手，尤其在一个大夫是酒鬼、手术区几百年入眠没开过张的场所。
+照规矩，手术区里从来只有活物才被逆置，谁也不会想到对一件死物下手，尤其在一个大夫是酒鬼、手术区几百次入眠没开过张的场所。
 
 可人刚堕入爱河的时候，就会想出种种美妙的疯点子来讨人欢心。莉莉醉在爱里，把布鲁斯多出来的那只左手套带进手术区，半逆置了一下，得到一只右手套送他。
 
@@ -123,8 +117,6 @@ I said to myself, “Greta, this is going to give you a major psychosis, but you
 我看着离我鼻子一英尺的那座抽象雕塑，看着那团聚成堆的、高尔夫球大小的灰球体。我早知道维持器的内部由坚韧无比、坚硬无比的巨型分子构成，可我没意识到它们竟有*那*么大。
 
 我对自己说：「格蕾塔，这一下够你得一场重型精神病了，可这事非你不可，因为他们个个实际上已经活在负时间里，没人会来听你的推理。」
-
----
 
 ===Original===
 I got up as quietly as if I were getting out of a bed I shouldn’t have been in—there are some things Entertainers are good at—and Kaby was just saying “you go mad in about fifty heartbeats.” Everybody on their feet was looking at Lili. Sid seemed to have moved, but I had no time for him except to hope he hadn’t done anything that might attract attention to me.

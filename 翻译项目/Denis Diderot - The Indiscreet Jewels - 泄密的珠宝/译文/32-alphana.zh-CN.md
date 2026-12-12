@@ -1,4 +1,4 @@
-## XXXII The Fifteenth Trial of the Ring / 戒指的第十五次试验
+## XXXII The Fifteenth Trial of the Ring / 指环的第十五次试验
 ===Original===
 
 The Sultan was not ignorant, that the young lords of the court had private lodges; but he was lately informed, that those retreats were likewise used by some senators. He was much surprised at this. “What do they do there?” said he to himself. (For in this volume he will keep up the custom of monology, which he contracted in the first.)1 “I should think, that a man, whom I have entrusted with the tranquillity, fortune, liberty, and lives of my people, ought not to have a private lodge. But perhaps a senator’s private lodge is quite different from that of a Petit-Maître. Can a magistrate, before whom the interests of the greatest of my subjects are discussed, who holds the fatal urn, out of which he is to draw the widow’s lot, can he, I say, forget the dignity of his state, and the importance of his duty; and while Cochin fatigues his lungs in vain by carrying the cries of the orphan to his ear, can he be studying subjects of gallantry, which are to be ornaments over the door of a place of secret debauchery? That cannot be.﻿—However, let us see.”
@@ -7,11 +7,11 @@ He said, and departed for Alcanto, where the senator Hippomanes has his private 
 
 ===Chinese===
 
-苏丹并非不知道，宫里的少爷们各有私宅；可他新近还听说，某几位元老也有。他大出意外。“他们在那里做什么？”他自问。（他在这本书里，要保持头一本里养成的独白习惯。1）“依我想，一个受我重托、掌着我百姓的安宁、财产、自由同性命的人，不该有私宅。不过元老的私宅，或许同纨绔子的全然两样。一位法官，我最大臣民的利益在他面前争讼，他握着那只要命的签瓮——寡妇的前程要从里面抽出来——他，我说，能忘记他的官体、他的重任么？科尚把孤儿的哭喊朝他耳边白送，喊破了肺；他却在研究风月的题目，预备拿去装点一处秘密放荡之所的门楣？那不可能。——不过，且去看看。”
+苏丹并非不知道，宫里的少爷们各有私宅；可他新近还听说，某几位元老也有。他大出意外。“他们在那里做什么？”他自问。（他在这本书里，要保持头一本里养成的独白习惯。1）“依我想，一个受我重托、掌着我百姓的安宁、财产、自由同性命的人，不该有私宅。不过元老的私宅，或许同纨绔子弟的全然两样。一位法官，我最大臣民的利益在他面前争讼，他握着那只要命的签瓮——寡妇的前程要从里面抽出来——他，我说，能忘记他的官体、他的重任么？科尚把孤儿的哭喊朝他耳边白送，喊破了肺；他却在研究风月的题目，预备拿去装点一处秘密放荡之所的门楣？那不可能。——不过，且去看看。”
 
-他说着便动身去阿尔坎托，元老希波墨涅斯（Hippomanes）的私宅在那里。他进去，把各屋走了一圈，察看家具。样样透着欢快气象。连阿格菲拉斯——他朝臣里最讲究、最淫逸的一位——的私宅，也不见得更雅致。他正要打主意离开、还不知作何感想（因为撇开那些华贵的床、带镜的凹龛、柔软的沙发不论，那柜精美酒浆同其余一切，都是他想知道之事的沉默证人：）忽见一个肥硕的身形摊在榻上，沉入酣睡。他把戒指转向她，从她的玩具嘴里，得着下面这段轶事。
+他说着便动身去阿尔坎托，元老希波墨涅斯（Hippomanes）的私宅在那里。他进去，把各屋走了一圈，察看家具。样样透着欢快气象。连阿格菲拉斯——他朝臣里最讲究、最淫逸的一位——的私宅，也不见得更雅致。他正要打主意离开、还不知作何感想（因为撇开那些华贵的床、带镜的凹龛、柔软的沙发不论，那柜精美酒浆同其余一切，都是他想知道之事的沉默证人：）忽见一个肥硕的身形摊在榻上，沉入酣睡。他把指环转向她，从她的玩意嘴里，得着下面这段轶事。
 
-““阿尔法娜（Alphana）是元老之女。她母亲若死得再早些，我就到不了这儿。这一家的泼天家财，叫那老糊涂糟蹋光了：留给四个儿女——三男一女——的，所余无几或竟没有；女儿那只玩具就是我，唉！是我的大不幸，多半也是我的罪。多少羞辱我忍过了！多少还在后头！
+“阿尔法娜（Alphana）是元老之女。她母亲若死得再早些，我就到不了这儿。这一家的泼天家财，叫那老糊涂糟蹋光了：留给四个儿女——三男一女——的，所余无几或竟没有；女儿那只玩意就是我，唉！是我的大不幸，多半也是我的罪。多少羞辱我忍过了！多少还在后头！
 
 ===Original===
 
@@ -27,11 +27,11 @@ Alphana putting on a bashful, shy, distressed air, “as if we had never seen a 
 
 ===Chinese===
 
-““世人说，修院同我女主人的财产与品貌正相宜；可我发现它同我不相宜：我爱武行胜过修道，头几场仗是随阿扎拉夫埃米尔打的。我又在大长崎麾下学成了。无奈军中的负义叫我倒了胃口，我便弃剑袍而易长袍。于是就要归一个小无赖元老了——他叫他的人才气、机智、品貌、车马、门第撑得饱饱的。如今我等他两个钟头了。他准来，因为他那位先生已通知我：他一到，就爱叫人久等，这是他的疯病。”
+“世人说，修院同我女主人的财产与品貌正相宜；可我发现它同我不相宜：我爱武行胜过修道，头几场仗是随阿扎拉夫埃米尔打的。我又在大长崎麾下学成了。无奈军中的负义叫我倒了胃口，我便弃剑袍而易长袍。于是就要归一个小无赖元老了——他叫他的人才气、机智、品貌、车马、门第撑得饱饱的。如今我等他两个钟头了。他准来，因为他那位先生已通知我：他一到，就爱叫人久等，这是他的疯病。”
 
-阿尔法娜的玩具讲到这儿，希波墨涅斯到了。前呼后拥的响动，加上他对他那只宠灵提的爱抚，把阿尔法娜吵醒了。“哦！您在这儿，我的王后？”小院长说。“见您一面可真难。我这小宅您中意么？不输别家的，对吧？”
+阿尔法娜的玩意讲到这儿，希波墨涅斯到了。前呼后拥的响动，加上他对他那只宠灵缇的爱抚，把阿尔法娜吵醒了。“哦！您在这儿，我的王后？”小院长说。“见您一面可真难。我这小宅您中意么？不输别家的，对吧？”
 
-阿尔法娜摆出一副羞怯、怕生、为难的样子——“倒像从前没见过私宅似的，”她的玩具说，“又像她的艳遇里没有我一份似的”——哀声演说起来：“院长大人，我为您迈出的是怎样一步啊！拖我到您这儿来的情热必是极猛，才闭了我的眼，看不见我冒的危险。万一走漏风声，世人会怎么说？”
+阿尔法娜摆出一副羞怯、怕生、为难的样子——“倒像从前没见过私宅似的，”她的玩意说，“又像她的艳遇里没有我一份似的”——哀声演说起来：“院长大人，我为您迈出的是怎样一步啊！拖我到您这儿来的情热必是极猛，才闭了我的眼，看不见我冒的危险。万一走漏风声，世人会怎么说？”
 
 “您说得是，”希波墨涅斯答；“您此举容易遭人误解。可我的口风，您只管放心。”
 
@@ -41,7 +41,7 @@ Alphana putting on a bashful, shy, distressed air, “as if we had never seen a 
 
 “得了，”阿尔法娜说，“这就毁约了。”
 
-“哪里，”院长答：“可您还没答我的话。这家具您看如何？”随即转向他的灵提：“过来，‘蠢货’，给我爪子，乖孩子。蠢货是个好姑娘。——夫人可愿去园中散散步？到平台上去走走，那平台可人心。有几位邻人望得见我，不过他们多半认不得您。——”
+“哪里，”院长答：“可您还没答我的话。这家具您看如何？”随即转向他的灵缇：“过来，‘蠢货’，给我爪子，乖孩子。蠢货是个好姑娘。——夫人可愿去园中散散步？到平台上去走走，那平台可人心。有几位邻人望得见我，不过他们多半认不得您。——”
 
 “院长大人，我不好奇，”阿尔法娜愠恼地说。“我看还是这儿好。”
 

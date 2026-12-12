@@ -37,9 +37,6 @@ She wished she could place her hands on either side of its slenderness and feel 
 弗劳莱恩柔声打趣着她的孩子们和他们的沐浴。格特鲁德和吉米回忆起从前洗澡的种种轶事——故事一段接一段，早饭拖成了快活的冒险家们的一场坐谈。房间里很暖，满是咖啡的香气。克拉拉在她的角落里坐着，一条手臂伸出去，几乎碰到普法夫小姐——小姐坐在前面，容光焕发，把那双黑亮的年轻眼睛的光轮流洒向每一个人。许多胳膊肘支在桌上。朱迪的头扬着，舒舒服服。米丽亚姆注意到，她脖颈的白，比睫毛闪亮处那些奇异的亮斑还要白。乌尔丽卡听着，眼睛从一张脸移到另一张脸，米丽亚姆则细细饱览着她头颅的轮廓。
 
 她多想把双手捧住那纤细的两侧，摸一摸那精巧的头骨，不受搅扰地凝望那双眼睛。
-
----
-
 ===Original===
 Fräulein Pfaff rose at last from the table.
 
@@ -121,9 +118,6 @@ Ulrica sat drooping, her head bent, her great eyes veiled, her hands entwined on
 明娜放下针线，把她那双和善的蓝眼睛转向普法夫小姐的脸。
 
 乌尔丽卡颓然坐着，头低垂，大眼睛掩着，双手交叠在膝上。……小径通向一片树林。辽阔的景色消失了。弗劳莱恩的声音停了。
-
----
-
 ===Original===
 She handed the book to Ulrica, indicating the place and Ulrica read. Her voice sounded a higher pitch than Fräulein’s. It sounded out rich and full and liquid, and seemed to shake her slight body and echo against the walls of her face. It filled the room with a despairing ululation. Fräulein seemed by contrast to have been whispering piously in a corner. Listening to the beseeching tones, hearing no words, Miriam wished that the eyes could be raised, when the reading ceased, to hers and that she could go and put her hands about the beautiful head, scarcely touching it and say, “It is all right. I will stay with you always.”
 
@@ -145,9 +139,6 @@ She watched the little hand that was not engaged with the book and lay abandoned
 “哦……”米丽亚姆客气地应了一声。
 
 “Sie, nun, Miss Henderson（那么，亨德森小姐），”弗劳莱恩总结似地把书递给她，指着乌尔丽卡刚读过的一段。“Nun Sie（该你了）。”她轻快地重复道，明娜把椅子挪近了些，围成小小的一圈。
-
----
-
 ===Original===
 “Schiller” she saw at the top of the page and the title of the poem “Der Spaziergang.” Miriam laid the book on the end of her knee, and leaning over it, read nervously. Her tones reassured her. She noticed that she read very slowly, breaking up the rhythm into sentences—and authoritatively as if she were recounting an experience of her own. She knew at first that she was reading like a cultured person and that Fräulein would recognise this at once, she knew that the perfect assurance of her pronunciation would make it seem that she understood every word, but soon these feelings gave way to the sense half grasped of the serpentine path winding and mounting through a wood, of a glimpse of a distant valley, of flocks and villages, and of her unity with Fräulein and Minna seeing and feeling all these things together. She finished the passage—Fräulein quietly commended her reading and Minna said something about her earnestness.
 
@@ -157,9 +148,6 @@ She watched the little hand that was not engaged with the book and lay abandoned
 页首是“席勒”（Schiller），诗题是《散步》（Der Spaziergang）。米丽亚姆把书搁在膝头末端，俯身上去，紧张地读起来。自己的语调让她安了心。她注意到自己读得很慢，把韵律拆成一句一句——而且带着权威，仿佛在讲述自己的亲身经历。起初她知道自己读得像个有教养的人，弗劳莱恩立刻就会听出来；她知道自己发音十足的把握，会显得她每个词都懂。可不久这些念头就让位给一种半抓住的感觉——那条蛇曲的小径蜿蜒着、攀升着穿过树林，瞥见远处的山谷、羊群和村落，还有她与弗劳莱恩、与明娜的融为一体，一同看见、一同感受这一切。她读完了那段——弗劳莱恩静静地称许了她的诵读，明娜说了些她如何认真之类的话。
 
 “亨德森小姐总是有点儿认真。”弗劳莱恩慈爱地说。
-
----
-
 ===Original===
 “Are you dressed, Hendy?”
 
@@ -189,9 +177,6 @@ Miriam paused under the overhanging gallery. Her eyes went, incredulously, up to
 看不见任何能认作毛巾的东西，她便去拽一大块帷布，它像床罩似的挂在一盘管道前面，管道直伸到半天花板高。管道烫得碰不得，厚帷布也不止是温热，分明是用来烘干的。她裹在它的褶子里坐着，晕晕沉沉、透不过气，渴望一条粗毛巾痛快的挥擦和一扇顶上开着的窗。她那间白晃晃的小间里看不出任何通风的地方。等笨重的出门衣裳都上了身，她已经累得发虚，匆匆穿过走廊，朝那座敞亮的大玻璃顶泳池里回荡的喊声和水声赶去。她到得正巧，看见一个红白衣裳的身影，立在高高的看台尽头、突出的一块跳板尖端——跳板截断了白色的小栏杆——双臂一扬，跃了出去，一闪——并拢的双手朝水面直指下去，白净的双脚像俯冲鸟儿的尾巴般向上收拢——劈开绿水，不见了。巨大的泳池里没有别的浴者，水面平滑地漾着细波，只有那飞身劈过之处留下一圈圈涟漪和气泡。姑娘们——多半还穿着出门的衣裳——聚成一小群，在离跳水者落水最远的那道下入水中的大理石阶附近，骚动着、惊叹着。米丽亚姆正走向她们，一颗戴红帽的脑袋利利索索地从台阶边的水里钻出来，她认出了格特鲁德那副结实的下颚和闪亮的牙齿。她既不呛水，也不甩头。她眼睛睁得大大的，笑盈盈的，沙哑的笑声压过了姑娘们一群的喝彩。
 
 米丽亚姆在悬挑的看台下停住脚步。她难以置信地朝跳板望去。那似乎不可能……还在水面上那么高的地方。……她的目光被看台边一排小隔间里某一幅帘子的拂动吸引了过去。
-
----
-
 ===Original===
 “Hullo, Hendy, let me get into my cubicle.” Gertrude stood before her dripping and smiling.
 
@@ -284,14 +269,11 @@ Miriam turned away. Gertrude half-dressed behind the curtains was too clever for
 
 “夏天很快活，不是吗？”她不安地说。
 
-“说得对，我的朋友。喂！爱玛在找你呢。我猜德国人刚考完她们的年考。她们从不进游泳池（Schwimmbad），总是太迟。我看你最好送这些宝贝回家去，亨迪——小可爱们别着了凉。”
+“说得对，我的朋友。喂！小爱玛在找你呢。我猜德国姑娘们刚洗完她们的“年度大澡”。她们从不进游泳池（Schwimmbad），总是太迟。我看你最好送这些宝贝回家去，亨迪——小可爱们别着了凉。”
 
 “我们不一块儿走吗？”
 
 “谁准备好谁走，从本店出发，随随便便，只要不是一两个——莉莉不许成双成对，你大概看出来了。要乖啊，我的孩——子，”她热热诚诚地说，套上第二只靴子，“你就快活——sehr sehr happy（非常非常快活），我希望，亨迪。”
-
----
-
 ===Original===
 “Thank you,” laughed Miriam. Emma’s hands were on her muff, stroking it eagerly. “Hendchen, Hendchen,” she cooed in her consoling tones, “to house to house, I am so angry—hangry.”
 
@@ -310,7 +292,7 @@ As the little party of four making its way home, cleansed and hungry, united and
 “Dear Hendchen! We are alone! Just we nice four! Just only one most little small glass! Just one! Kind best, Hendchen!” she heard. She pushed her way through the little group pretending to ignore their pleadings and to look for obstacles to their passage to the opposite curb. She felt her disgust was absurd and was asking herself why the girls should not have their beer. She would like to watch them, she knew; these little German Fraus-to-be serenely happy at their *Bier* table on this bright afternoon. They closed in on her again. Emma in the gutter in front of her. She felt arms and hands, and the pleading voices besieged her again. Emma’s upturned tragic face, her usually motionless lips a beseeching tunnel, her chin and throat moving to her ardent words made Miriam laugh. It *was* disgusting. “No, no,” she said hastily, backing away from them to the end of the island. “Of course not. Come along. Don’t be silly.” The elder girls gave in. Emma kept up a little solo of reproach hanging on Miriam’s arm. “Very strict. Cold English. No Bier. I want to home. I have Bier to home” until they were in sight of the high walls of Waldstraße.
 
 ===Chinese===
-“谢谢。”米丽亚姆笑道。爱玛的双手搭在她的暖手筒上，急切地摩挲着。“亨迪，亨迪，”她用哄慰的调子咕咕地说，“一家一家地走，我好生气—— hangry（气饿）。”
+“谢谢。”米丽亚姆笑道。爱玛的双手搭在她的暖手筒上，急切地摩挲着。“亨迪，亨迪，”她用哄慰的调子咕咕地说，“回家，回家，我好生气——hangry（气饿）。”
 
 “饿了（Hungry）。”
 
@@ -325,8 +307,6 @@ As the little party of four making its way home, cleansed and hungry, united and
 一行四人，洗得干干净净、饿着肚子、和和睦睦、快快活活地往家走，在穿过一片开阔地时，在一座植树的小岛上站了一会儿，明娜带着急切的笑，凝望着说：“哦，我想来一杯啤酒（Bier）。”米丽亚姆清清楚楚地看见明朗的阳光照在树干上，每一条棱、每一层色都显出来，同早晨照在尖顶凉亭门廊上一模一样。姑娘们在那一阵令她拖延了回答的嫌恶里围拢上来。
 
 “亲爱的亨迪！就我们几个！就我们四个好的！只要一杯最小最小的酒！就一杯！最好心的人，亨迪！”她听见。她从那一小群里挤出去，假装不理会她们的恳求，只顾寻找通往对面路缘的阻碍。她觉得自己的嫌恶荒唐，一面自问，姑娘们为什么就不该喝她们的啤酒。她愿意看着她们，她知道；看这些小小的、未来的德国主妇们，在这个明亮的下午，安详快活地守着她们的*啤酒*桌。她们又围拢上来。爱玛在她前面的街沟里。她感到臂膀和手，恳求的声音再度围攻她。爱玛仰起的悲怆的脸，平日纹丝不动的双唇此刻成了一条恳求的隧道，下巴和喉咙随着她热烈的话语起伏，逗得米丽亚姆笑了出来。这*确实*不像话。“不，不行。”她急忙说，从她们中间退到小岛的尽头。“当然不行。走吧。别傻了。”大姑娘们让了步。爱玛吊着米丽亚姆的胳膊，独自一人一小段一小段地数落下去。“好严呐。冷冰冰的英国人。不给啤酒。我要回家。我家里有啤酒（Bier）。”一直数落到望见瓦尔德街的高墙为止。
-
----
 ===Original===
 Pastor Lahmann gave a French lesson the next afternoon.
 
@@ -365,7 +345,7 @@ Gertrude laughed.
 
 “Ja（是）！Wütend（气疯啦）！”
 
-“难怪那可怜的小个子没被烧成灰。”
+“真奇怪那可怜的小个子居然没被烧成灰。”
 
 “快点，姑娘们（mädshuns），我们去痛痛快快散一回步。看看能不能走走动物园街（Tiergartenstraße）。”
 
@@ -376,9 +356,6 @@ Gertrude laughed.
 “她的脾气准坏透了。”米丽亚姆追问。
 
 格特鲁德笑了。
-
----
-
 ===Original===
 Breakfast the next morning was a gay feast. The mood which had seized the girls at the lavishly decked tea table awaiting them on their return from their momentous walk the day before, still held them. They all had come in feeling a little apprehensive, and Fräulein behind her tea urn had met them with the fullest expansion of smiling indulgence Miriam had yet seen. After tea she had suggested an evening’s entertainment and had permitted the English girls to act charades.
 
@@ -428,9 +405,6 @@ Bertha Martin’s pale profile, with her fair hair drawn back and tied at the na
 “你只要站着，往下看——别的什么都不用。”——在昏暗里登上教室的长桌，双手搭在一张蒙布椅子的椅背上，俯视罗密欧仰起的脸。
 
 大家一致认定，贝莎·马丁苍白的侧影——金发向后拢起，结在颈窝，肩上松松披一件斗篷——是她们所能排演出的最像少年的呈现，米丽亚姆安顿好她，把她仰起的脸转过来，好让观众看清那明晰的轮廓。可到了最后一刻，所罗门不赞成这场面，贝莎也退了出去。米丽亚姆披上斗篷，竖起领子遮住头发，背对观众站着，朝乌尔丽卡高高扬起双手，教室小门后面的煤气灯缓缓旋亮。她一动不动地站着，凝望昏暗里朝她肃然俯下来的那张苍白的鹅蛋脸，有一瞬间，她感到星辰的光芒在头顶闪耀，听见树叶的沙沙声。随后猜谜的声音从*大厅*里爆发出来。“Ach（啊）！啊！Wie schön（多美呀）！罗密欧！That is beautifoll（真是太美了）。罗密欧！我们的罗密欧是谁呀？”还有弗劳莱恩那笑吟吟、唱着歌似的、慈爱的声音：“罗密欧是谁呀！这个小坏蛋！”
-
----
-
 ===Original===
 Taking the top flight three stairs at a time Miriam reached the garret first and began running about the room at a quick trot with her fists closed, arms doubled and elbows back. The high garret looked wonderfully friendly and warm in the light of her single candle. It seemed full of approving voices. Perhaps one day she would go on the stage. Eve always said so.
 
@@ -465,7 +439,7 @@ They blew out the candle when the bell sounded and got into bed. Miriam imagined
 
 在瓦尔德街多快活啊。
 
-“Qu’est-ce que vous avez（您这是怎么啦）？”小姐笑着出现在门口，一脸开朗。米丽亚姆继续小跑。小姐把蜡烛搁在梳妆台上，也跑了起来，细碎轻快的舞步，她的温茜呢裙四面鼓荡。她俩的影子在灰泥墙上蹦跳、疾闪，胀大又缩小。很快喘不上气了，小姐跌坐在自己床沿上，气喘吁吁，朝米丽亚姆连珠炮地打趣、发出一阵阵碎银似的轻笑——米丽亚姆正撑着一柄张开的高伞举在头顶，在草席条上走正步。喘匀了气，她开始哀叹。……整个化装的晚上，米丽亚姆都没能见到马丁家的夏帽。……那真是妙极了。米丽亚姆收了伞，走到梳妆台的抽屉边。……不可能，绝对不可能……想象不出比那更美的帽子。……米丽亚姆坐在自己床上，用一把纸齿梳子在一旁应和。……小姐不依不饶……*non, écoutez—figurez-vous*（不，您听着——您想想看）——帽子是浅草秆色……胡椒的颜色……“毕……”梳子短短地低低嗡了一声。“还有那镶边——哦，那种妩媚没人说得清。”……“毕姆！”梳子吱了一声……“一茎茎大麦”……“毕姆-毕姆”……“自然得不能再自然”……“还有那些花，罂粟花，美极了”——“毕——嗯——毕姆”……“哦，哦，vraiment（真的呀）”——小姐把脸埋进枕头，手指堵住了耳朵。
+“Qu’est-ce que vous avez（您这是怎么啦）？”小姐笑着出现在门口，一脸开朗。米丽亚姆继续小跑。小姐把蜡烛搁在梳妆台上，也跑了起来，细碎轻快的舞步，她的温西呢裙四面鼓荡。她俩的影子在灰泥墙上蹦跳、疾闪，胀大又缩小。很快喘不上气了，小姐跌坐在自己床沿上，气喘吁吁，朝米丽亚姆连珠炮地打趣、发出一阵阵碎银似的轻笑——米丽亚姆正撑着一柄张开的高伞举在头顶，在草席条上走正步。喘匀了气，她开始哀叹。……整个化装的晚上，米丽亚姆都没能见到马丁家的夏帽。……那真是妙极了。米丽亚姆收了伞，走到梳妆台的抽屉边。……不可能，绝对不可能……想象不出比那更美的帽子。……米丽亚姆坐在自己床上，用一把纸齿梳子在一旁应和。……小姐不依不饶……*non, écoutez—figurez-vous*（不，您听着——您想想看）——帽子是浅草秆色……胡椒的颜色……“毕……”梳子短短地低低嗡了一声。“还有那镶边——哦，那种妩媚没人说得清。”……“毕姆！”梳子吱了一声……“一茎茎大麦”……“毕姆-毕姆”……“自然得不能再自然”……“还有那些花，罂粟花，美极了”——“毕——嗯——毕姆”……“哦，哦，vraiment（真的呀）”——小姐把脸埋进枕头，手指堵住了耳朵。
 
 米丽亚姆开始轻轻弹出《哈莱赫男人进行曲》（The March of the Men of Harlech），站起身，沿着墙边轻轻地绕房间行军。小姐坐起来听。不一会儿她把眼睛瞪圆了，伸出一根手指指向阁楼昏暗的屋顶。
 
@@ -484,9 +458,6 @@ They blew out the candle when the bell sounded and got into bed. Miriam imagined
 “哦，那是能读到的最美的书。”吸了一口气，“《奥德利夫人的秘密》（Le Secret de Lady Audley）。”
 
 “是的。”米丽亚姆睡意朦胧地应道。
-
----
-
 ===Original===
 After the gay breakfast Miriam found herself alone in the schoolroom listening inadvertently to a conversation going on apparently in Fräulein Pfaff’s room beyond the little schoolroom. The voices were low, but she knew neither of them, nor could she distinguish words. The sound of the voices, boxed in, filling a little space shut off from the great empty hall made the house seem very still. The *Saal* was empty, the girls were upstairs at their housework. Miriam restlessly rising early had done her share before breakfast. She took Harriett’s last letter from her pocket and fumbled the disarranged leaves for the conclusion.
 
@@ -508,9 +479,6 @@ One of the voices rose to a sawing like the shrill whir of wood being cut by mac
 其中一个声音扬了起来，像机器锯木发出的尖啸。……一声讥笑破进那怪声里。那是普法夫小姐的笑，跟着是她的嗓音，比另一个更细、更尖、更高。米丽亚姆听着。能出什么事呢？……两个声音几乎都在尖叫……一起……一个压一个……像疯女人。……一扇门随着一声尖叫砰然洞开。米丽亚姆跳到教室门口，开门正赶上看见安娜跌跌撞撞、又喊又骂地冲下半截地下室楼梯。她转过身，背抵着墙，两眼半闭，朝弗劳莱恩的方向挥着双拳锯来锯去，弗劳莱恩则站在自己房门口笑着。看了一眼，米丽亚姆便缩了回来。她们没有看见她。
 
 “Ja（是）——”弗劳莱恩尖声喊，“Sie können Ihre paar Groschen haben（你那几个格罗申都拿去）！——Ihre paar Groschen（你那几个格罗申）！你那几个格罗申！”随后两个声音语无伦次地一齐尖叫，直到弗劳莱恩的房门砰地关上，安娜叫骂的嗓音朝地下室一路消逝。
-
----
-
 ===Original===
 Miriam had crept back to the schoolroom window. She stood shivering, trying to forget the taunting words, and the cruel laughter. “You can have your ha’pence!” Poor Anna. Her poor wages. Her bony face.﻿﻿ …
 
@@ -544,8 +512,6 @@ Upstairs the other girls were getting ready for the outing.
 米丽亚姆跟下去，发冷、发呕、发抖，随后又庆幸能在空荡荡的厨房里给她当下手，看她忙前忙后。
 
 楼上，别的姑娘们正为出游穿戴。
-
----
 ===Original===
 Starting out along the dusty field-girt roadway leading from the railway station to the little town of Hoddenheim through the hot sunshine, Miriam was already weary and fearful of the hours that lay ahead. They would bring tests; and opportunities for Fräulein to see all her incapability. Fräulein had thrown her thick gauze veil back over her large hat and was walking with short footsteps, quickly along the centre of the roadway throwing out exclamations of delight, calling to the girls in a singing voice to cast away the winter, to fill their lungs, fill their hearts with spring.
 
@@ -571,9 +537,6 @@ Fräulein passed on leading the way, down the road hand-in-hand with Emma. The g
 在这里她松了一口气。她可以从从容容地看四散的家禽，看小猪在院里一路小跑、哼哼唧唧。她同最近的一个德国姑娘谈起这些，谈起避在草垛荫里站着的小牛，仔细地重复着那些英文名字。等她的眼睛落到草垛上，她发现自己不知道该说什么了。那是干草还是麦秸？有什么分别？她对这一天的恐惧越来越深。
 
 弗劳莱恩牵着爱玛的手走在前头带路。姑娘们零零落落地跟在后面。
-
----
-
 ===Original===
 Making some remark to Minna, Miriam secured her companionship and dropped a little behind the group. Minna gave her one eager beam from behind her nose, which was shining rosily in the clear air, and they walked silently along side by side bringing up the rear.
 
@@ -594,14 +557,11 @@ They overtook the others drawn up in the roadway before a long low wooden house.
 
 米丽亚姆注意到地平线上又圆又白的云朵，一团团站得分明而静止。路边开始出现村舍。
 
-温软的空气里立着、流动着烤黑麦面包（*Schwarzbrot*）的浓酸味。一个大骨头眉毛的女人从幽暗的村舍里出来，一动不动站在低矮的门口，用和善的身体注视她们。米丽亚姆瞥了一眼她的脸——她眼睛细小、没有表情，像安娜的……一脸凶相。
+温软的空气里立着、流动着烤黑麦面包（*Schwarzbrot*）的浓酸味。一个眉骨高耸的大个子女人从幽暗的村舍里出来，一动不动站在低矮的门口，用和善的身体注视她们。米丽亚姆瞥了一眼她的脸——她眼睛细小、没有表情，像安娜的……一脸凶相。
 
 不多时她们进了一条窄街。米丽亚姆的脚步急起来。她几乎要叫出声。两侧缓缓退去的住屋立面一座比一座高，这里那里一座耸起高高的尖顶，被小小的窗子凿得方方正正。街道在前方展宽，露出一块鹅卵石的空场和十字路口。每个转角上都立着高而安静的尖顶房屋，墙面泛着暖奶油色和乳白，缀满窗格的图样。
 
 她们赶上了其他人，正列在路上一座低矮的长木屋前。米丽亚姆在队伍后面带着怦怦跳的心站定的一刻，来得及看清沿立面一排排壁龛里凸出的小小鎏金人像，和一列列彩绘黯淡的涡卷花纹。她听见弗劳莱恩用英语讲着市议员们和多少多少世纪，弗劳莱恩的目光扫过她时，她一时间装出一副了然的神情；随后大家又一同往小镇更深处去了。她攀着明娜，东拉西扯地说话……她喜欢不喜欢霍登海姆……明娜竭力应答，帮衬着她，恳切而用力地谈着食物和阳光，把她们两人孤立出来；大家一起走到鹅卵石空场上站定，尖顶的房屋四面立着，围住了她们。
-
----
-
 ===Original===
 “You like old-time Germany, Miss Henderson?”
 
@@ -740,7 +700,7 @@ No one seemed ready to take up this challenge.
 
 一阵停顿。格特鲁德笑着，没有再接话。
 
-“皮克丘（Peectures）。”明娜咕哝道。“皮克丘总是美的。也许所有的城都是美的。不是吗？”
+“图——片（Peectures）。”明娜咕哝道。“图——片总是美的。也许所有的城都是美的。不是吗？”
 
 “也许有些零星的地方吧，”米丽亚姆冲口而出，“可整座的城是没有的，任何地方都没有一丁点儿像霍登海姆的，我完全确定。”
 
@@ -786,7 +746,7 @@ No one seemed ready to take up this challenge.
 
 “所罗门不喜欢德国人。”
 
-“接着说呀，埃尔莎。”贝莎噼里啪啦地说。“德国人挺好的，亲爱的。她们扯着嗓子喊英国女人的时候，我觉得挺逗。我总想喊一声‘Ya（呀）！’
+“接着说呀，埃尔莎。”贝莎噼里啪啦地说。“德国人挺好的，亲爱的。她们扯着嗓子喊英国女人的时候，我觉得挺逗。我总想喊一声‘Ya（呀）！’”
 
 “还得喊一声‘Boo（噗）！’。快说吧，米莉，我们都等着呢。”
 
@@ -823,9 +783,6 @@ No one seemed ready to take up this challenge.
 “《强盗》（Die Räuber）。了不起的东西。话剧。去年冬天我们看过。”
 
 “我看她根本算不上喜欢它。”米丽亚姆心里评道。她心里对米莉暖暖的——她坐在这座小小的德国啤酒园里，一身英国牧师住宅的气质，显得那样格格不入，怀着对德国古怪的爱。英国当然没有一丁点儿像德国的东西。……作比较多傻。“比较是可憎的。”千真万确。
-
----
-
 ===Original===
 They made their way back to the street through a long low roomful of men drinking at little tables. Heavy clouds of smoke hung and moved in the air and mingled with the steady odour of German food, *Braten*, onion and butter-sodden, beer and rich sour bread. A tinkling melody supported by rhythmic time-marking bass notes that seemed to thump the wooden floor came from a large glass-framed musical box. The dark rafters ran low, just above them. Faces glanced towards them as they all filed avertedly through the room. There were two or three guttural greetings—“N’ Morgen, meine Damen.﻿﻿ …” A large limber woman met them in the front room with their bill and stood talking to Fräulein as the girls straggled out into the sunshine. She was wearing a neat short-skirted crimson-and-brown check dress and a large blue apron and her haggard face was lit with radiantly kind strong dark eyes. Miriam envied her. She would like to pour out beer for those simple men and dispense their food﻿﻿ … quietly and busily.﻿﻿ … No need to speak to them, or be clever. They would like her care and would understand. “Meine Damen” hurt her. She was not *Dame*—Was Fräulein? Elsa? Millie was. Millie would condescend to these men without feeling uncomfortable. She could see Millie at village teas.﻿﻿ … The girls looked very small as they stood in groups about the roadway.﻿﻿ … Their clothes﻿﻿ … their funny confidence﻿﻿ … being so sure of themselves﻿﻿ … what was it﻿﻿ … what were they so sure of? There was nothing﻿﻿ … and she was afraid of them all, even of Minna and Emma sometimes.
 
@@ -856,7 +813,7 @@ The minutes were passing; soon they must go. She wanted to stay﻿﻿ … more t
 
 她们拐上一条缓缓上行的小街，鱼贯走进一座教堂墓园。弗劳莱恩试着推开了教堂巨大的雕花门……香。……她们要进一座罗马天主教堂了。多么容易；就这样走进去。从前怎么从来没有做过？罗汉普顿就有一座。可在英国就不一样了。
 
-“Pas convenable（不合适）。”她听见小姐就在身后说，“non, je connais ces gens-là, je vous promets（不，我了解这类人，我向您保证）……vraiment j’en ai peur（说真的，我怕它们）……”埃尔莎兴奋地问这问那。大家轻轻鱼贯而入，大门在她们身后合上了。
+“Pas convenable（不合适）。”她听见小姐就在身后说，“non, je connais ces gens-là, je vous promets（不，我了解这类人，我向您保证）……vraiment j’en ai peur（说真的，我怕他们）……”埃尔莎兴奋地问这问那。大家轻轻鱼贯而入，大门在她们身后合上了。
 
 “Vraiment j’ai peur（说真的，我怕）。”小姐耳语。
 
@@ -871,9 +828,6 @@ The minutes were passing; soon they must go. She wanted to stay﻿﻿ … more t
 米丽亚姆躲开小姐的身边，挤进磨砂窗和灰泥墙之间的一个夹角。空气静止而霉腐——地是石头的，天花板又低又白。房间里除了橡木橱什么也没有。神父正展示一架十字架，珠宝密密地结了壳，连镶嵌的底座都看不见了。米丽亚姆看见他从橱内的包裹里把它捧起来。它让她觉得眼熟。她不想凑近了看，也不想碰它。一件又一件东西从橱里取出来时，她站在那里，在自己的角落里等着她们必须离开的那一刻。她不时上前一步，装作看一看，微笑，低语。小镇的声音不时隐隐传上来。
 
 时间一分钟一分钟过去；很快就得走了。她想留下……她一生中从未这样想要过什么，想留在这座安静幽暗的教堂后面、这座小镇上这间小小的霉腐的房间里。
-
----
-
 ===Original===
 At sunset they stood on a hill outside the town and looked across at it lying up its own hillside, its buildings peaking against the sky. They counted the rich green copper cupolas and sighed and exulted over the whole picture, the coloured sky, the coloured town, the shimmering of the trees.
 
@@ -891,9 +845,6 @@ Presently the girls crossed a little high bridge over a stream, and from the cre
 不久姑娘们跨过一道小溪上的高桥，从桥脊上、越过一座高墙环抱的花园，望见一座阶状的建筑。上面点点缀着穿黑衣的女人。一个人影站起来挥动手帕。“挥挥手，孩子们，”弗劳莱恩发颤的声音说，“挥手”——姑娘们在桥脊上聚成一小群，举着胳膊挥手。
 
 “吓人，是不是？”走动起来时格特鲁德瞥了米丽亚姆一眼。米丽亚姆惧得发冷。“她们是疯子吗？”她耳语。
-
----
-
 ===Original===
 For a week the whole of the housework and cooking was done by the girls under the superintendence of Gertrude, who seemed to be all over the house acting as forewoman to little gangs of workers. Miriam took but a small part in the work—Minna was paying long visits to the aurist every day—but she shared the depleted table and knew that the whole school was taking part in weathering the storm of Fräulein’s ill-humour that had broken first upon Anna. She once caught a glimpse of Gertrude flushed and downcast, confronting Fräulein’s reproachful voice upon the stairs; and one day in the basement she heard Ulrica tearfully refuse to clean her own boots and saw Fräulein stand before her bowing and smiling, and with the girls gathered round, herself brush and polish the slender boots.
 
@@ -911,8 +862,6 @@ The blouse bulged back and front shapelessly and seemed to be one with the shape
 她的上衣是那个星期开头寄到的。她把它们抱上楼。她的双手难以置信地把它们从包裹纸里取出来。那件“压碎的草莓”放在最上面，柔和、温暖、纯净的茜红玫瑰色，覆着黑色的小叶和卷须织成的阿拉伯花纹。它紧凑地折着，只露出翻下来的领子、肩和胸。她把它同浅黄褐色的那件并排放在床上，又抖开底下那条裙子。……她们把东西寄来，多贴心啊……她站在小小的穿衣镜前，裙子贴着身子，两件上衣轮流举在上面……眼中涌起了泪……两件都同这条浅色裙子配极了。……她把它们展开、抖开，捏着肩缝伸直了臂举起来。她的心沉了下去。它们同她平生穿过的任何东西没有一丝相像。它们没有形状。方方正正，袖子像口袋。她把它们翻来翻去，想起学校里穿过的那些针织紧身衣——打褶抽褶的、小小的、贴身合体的。倘若这些就是上衣，那她一辈子也穿不来上衣。……“真是花哨飘飘的（flountery）！”她皱着眉说。她试了那件玫瑰色的。它的鲜亮吓了她一跳。……“不行，不行的。”她的手摸索着纽钩时她说。领口有一只钩扣；仅此而已。吓人……她扣上它，领子翻成柔软的一道卷，前面却一直开到颈根。上衣的其余部分四面支棱在她身上……“它没有剪裁……她们根本没看过它一眼。”……她无助地转来转去，用手镜照前照后，皱着眉，绝望了。不一会儿她看见哈丽特那双揶揄的眼睛，凄然笑了，揪着支棱出来的那圈料子。“说得倒好听，”她忿忿地喃喃说，“可我*就*有这个。”……她多希望萨拉在。萨拉会有办法，改一改或者怎么样。她听见她鼓劲的声音说：“你还没穿上去一半呢。会好的。”她解开黑裙子，把扑腾腾的衣摆一把塞进裙腰，系上缀珠的黑料腰带。
 
 上衣前后没形地鼓着，同没形的袖子连成了一体，袖口收成松松的硬圈，毛边也不锁，随着两手的动作在腕上滑来滑去。……“像件睡衣。”她怒冲冲地说，把四面的松垮使劲往下拽，塞进裙腰里。前面这样看着好些了；可她举着手镜一转身，衣摆又随着胳膊的动作从侧面和后面拱上来。
-
----
 ===Original===
 Minna was calling to her from the stairs. She went on to the landing to answer her and found her on the top flight dressed to go out.
 
@@ -962,9 +911,6 @@ Jimmie was sweeping the basement floor with a duster tied round her hair.
 “是*怪吧*，不是吗？一点也不是我想要的那一种。”
 
 “上衣挺好的，亲爱的，可是它全堆到耳朵边了，松垮劲儿也全放错了地方。瞧。……老天爷，你居然没装抽带！后背一定要用别针别住！还有，你没有一条像样的皮带吗？”
-
----
-
 ===Original===
 Minna and Miriam ambled gently along together. Miriam had discarded her little fur pelerine and her double-breasted jacket bulged loosely over the thin fabric of her blouse. She breathed in the leaf-scented air and felt it playing over her breast and neck. She drew deep breaths as they went slowly along under the Waldstraße lime trees and looked up again and again at the leaves brilliant opaque green against white plaster with sharp black shadows behind them, or brilliant transparent green on the hard blue sky. She felt that the scent of them must be visible. Every breath she drew was like a long yawning sigh. She felt the easy expansion of her body under her heavy jacket.﻿﻿ … “Perhaps I won’t have any more fitted bodices,” she mused and was back for a moment in the stale little sitting room of the Barnes dressmaker. She remembered deeply breathing in the odour of fabrics and dust and dankness and cracking her newly fitted lining at the pinholes and saying, “It is too tight there”—crack-crack. “I can’t go like that.”﻿﻿ …
 
@@ -987,9 +933,9 @@ She glanced at Minna—the cheerful pink face and the pink bulb of nose came rou
 ===Chinese===
 明娜和米丽亚姆缓缓地并肩闲步。米丽亚姆撂下了她的小毛皮披肩，双排扣的外衣松松地鼓在薄薄的上衣外面。她呼吸着带树叶香的空气，感到它在胸颈上抚过。沿着瓦尔德街的椴树慢慢走着，她一口一口深吸着气，一遍一遍仰头看那些叶子——衬着白灰墙、背后拖着尖锐黑影的，是不透明的亮绿；映在硬蓝天空上的，是透明的亮绿。她觉得它们的香气一定是看得见的。她的每一口气都像一声长长的、打哈欠似的叹息。她感到身体在沉重的外衣底下自在地舒张。……“也许我再也不穿紧腰身的上衣了。”她寻思着，一时又回到巴恩斯裁缝铺那间憋闷的小客厅里。她想起自己深深吸进布料、灰尘和潮气的味道，把新试好的衬里在针孔处绷得咔咔作响，说“这儿太紧了”——咔、咔。“我不能这样出去。”……
 
-“可您从来也不想这样出去呀，亲爱的孩子。”奥特里奇老小姐笑道，重新别了别针；“照您平常的样子呼吸——喏，看见没？这就对了。”
+“可您从来也不想这样出去呀，亲爱的孩子。”老奥特里奇小姐笑道，重新别了别针；“照您平常的样子呼吸——喏，看见没？这就对了。”
 
-也许莉拉的妈妈对上衣的看法是对的……也许它们就是“邋遢”。她想起听人说过的人们身材的那些话……“散架子”……“中年的摊塌”……她年纪这么轻就这么操劳，这些怕是要早早找上门来……也许正因如此才得穿缀骨的紧身上衣……再不能像这样大口大口地吸气？……仿佛所有的烦忧正从她的太阳穴里被取出去。她感到眼睛变得清明有力；一股清凉流遍全身——只在她感到后脑别着的那一垫沉沉的头发、帽檐的一圈、腰上箍着的热热的一道、和不肯屈伸的靴子的紧束时，才受了阻碍。
+也许莉拉的妈妈对上衣的看法是对的……也许它们就是“邋遢”。她想起听人说过的人们身材的那些话……“散架子”……“中年的摊塌”……她这么老成持重、又忧心忡忡，这些怕是要早早找上门来……也许正因如此才得穿缀骨的紧身上衣……再不能像这样大口大口地吸气？……仿佛所有的烦忧正从她的太阳穴里被取出去。她感到眼睛变得清明有力；一股清凉流遍全身——只在她感到后脑别着的那一垫沉沉的头发、帽檐的一圈、腰上箍着的热热的一道、和不肯屈伸的靴子的紧束时，才受了阻碍。
 
 她们渐渐走近格奥尔格大街，长长的街景宽宽地铺开去，商店、咖啡馆、行人。一位穿浅蓝普鲁士军装的军官走过，对她们两个挨个闪过一记冷硬的、心不在焉的注视。在米丽亚姆看来，他的眼睛像不透明的蓝玻璃。她不记得英国有这样的眼睛。她们开始走得快了些。米丽亚姆心不在焉地听着明娜的憧憬：周末回家探望父母之后，要在一位朋友家里住上三天。明娜的父母、她在小镇边缘的遥远的家、家里的花园、他们的小马车、春天、美丽的乡野，都显得不真实；她努力应答、努力表示兴趣，感觉起来倒像是对眼下这份幸福的一种背叛。……每个人，连温顺的明娜，好像总想谈点别的什么。……
 
@@ -1002,9 +948,6 @@ She glanced at Minna—the cheerful pink face and the pink bulb of nose came rou
 她瞥了明娜一眼——那张快活的粉红脸和粉红的蒜头鼻转过来对着她，压低嗓门兴奋地咕哝了句关于*药剂师*（Apotheker）的什么。
 
 “我愿意来——简直太愿意了。”米丽亚姆热热诚诚地说，心里并不想就此把念头全然放弃。她不想关上这扇递过来的避难所。留作一个备用的计划也好。明娜低语时，她被一幅图景慑住了：明娜同她在那座偏远的花园里——她听着关于*药剂师*的知心话——别无他人——瓦尔德街的一家人被抹去了——她自己同明娜，一天又一天地找着借口，去小镇上的药房。
-
----
-
 ===Original===
 Miriam almost ran home from seeing Minna into the three o’clock train﻿﻿ … dear beautiful, beautiful Hanover﻿﻿ … the sunlight blazed from the rain-sprinkled streets. Everything shone. Bright confident shops, happy German cafés moved quickly by as she fled along. Sympathetic eyes answered hers. She almost laughed once or twice when she met an eye and thought how funny she must look “tearing along” with her long, thick, black jacket bumping against her.﻿﻿ … She would leave it off tomorrow and go out in a blouse and her long black lace scarf.﻿﻿ … She imagined Harriett at her side—Harriett’s long scarf and longed to do the “crab walk” for a moment or the halfpenny dip, hippety-hop. She did them in her mind.
 
@@ -1038,9 +981,6 @@ The empty house spread round her and towered above her as she took off her thing
 她在地下室卸衣装时，空宅四面围着她、高高耸在她头上；走上楼上的门厅时，教室明亮地打着哈欠，空空的。她在门边犹豫。四处没有一点声音。……她要弹琴……用*大厅*的那架钢琴。
 
 “我不是个女教师（Lehrerin）——我不是——我不是——”她一面收乐谱一面哼着……她要把歌也带去。……“我要去波——波——波美拉——尼亚。”
-
----
-
 ===Original===
 “Pom‑erain‑eeya,” she hummed, swinging herself round the great door into the *Saal*. Pastor Lahmann was standing near one of the windows. The rush of her entry carried her to the middle of the room and he met her there smiling quietly. She stared easily and comfortably up into his great mild eyes, went into them as they remained quietly and gently there, receiving her. Presently he said in a soft low tone, “You are vairy happy, mademoiselle.”
 
@@ -1159,7 +1099,7 @@ The sunlight was streaming across the hall. It seemed gay and homelike. Pastor L
 
 他双手交叠、站在她的乐谱旁的小柜边，米丽亚姆瞥了瞥他那副坚实的白色侧影。她再次注意到他脸的下部那种奇异的扁平。
 
-“我也是从土地上下来的。我在农场上长大。我爱土地，想着回去——等我一自由——等我的男孩子们念完书——就回去要上我小小的一条。我会回去的。”
+“我也是从土地上下来的。我在农场上长大。我爱土地，想着回去——等我一自由——等我的男孩子们念完书——就回去要回我小小的一块地。我会回去的。”
 
 他朝她转过身来，米丽亚姆对着那双温柔的棕色眼睛微笑，努力想找一句话说。
 
@@ -1205,9 +1145,9 @@ The sunlight was streaming across the hall. It seemed gay and homelike. Pastor L
 
 “哎呀……我不知道这眼镜是否真的必要。……能让我看看吗？……眼睛的事我略知一二。”
 
-米丽亚姆摘下夹得紧紧的夹鼻眼镜，交出去之后，手里握着乐谱，不安地站在一旁看着。眼镜一去，她一半的视力也没了，只看见近在手边的一团模糊的黑衣的知识，也许要去帮助她。
+米丽亚姆摘下夹得紧紧的夹鼻眼镜，交出去之后，手里握着乐谱，不安地站在一旁看着。眼镜一去，她一半的视力也没了，只看见近在手边一团穿着黑衣的、模糊的存在，也许要去帮助她。
 
-“您一直戴着——戴了多久？
+“您一直戴着——戴了多久？”
 
 “可怜的孩子，可怜的孩子，您整个求学期间，想必就是靠这双跛了的、跛了的眼睛熬过来的……让我看看眼睛……朝光转一转……对，这样。”
 

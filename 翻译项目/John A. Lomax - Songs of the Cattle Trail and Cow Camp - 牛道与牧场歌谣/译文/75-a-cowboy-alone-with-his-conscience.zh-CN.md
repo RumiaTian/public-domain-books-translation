@@ -1,4 +1,4 @@
-### A Cowboy Alone with His Conscience / 牛仢单独面对良心
+### A Cowboy Alone with His Conscience / 牛仔单独面对良心
 
 ===Original===
 When I ride into the mountains on my little broncho bird,

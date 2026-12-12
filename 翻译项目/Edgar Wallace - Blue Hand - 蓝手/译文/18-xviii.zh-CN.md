@@ -7,9 +7,9 @@ Eunice closed the door and pulled the curtains across. She was not tired enough 
 
 She finished the last account, and fixing a rubber band round them, rose and stretched herself, and then she heard a sound; a stealthy foot upon the stone of the balcony floor. There was no mistaking it. She had never heard it before on the occasion of the earlier visits. She switched out the light, drew back the curtains noiselessly and softly unlocked the French window. She listened. There it was again. She felt no fear, only the thrill of impending discovery. Suddenly she jerked open the window and stepped out, and for a time saw nothing, then as her eyes grew accustomed to the darkness, she saw something crouching against the wall.
 ===Chinese===
-当夜十二点，尤妮丝听见一辆汽车在宅子前面停了下来。她尚未就寝，便走上阳台，正赶上迪格比·格罗特拾级而上。
+当夜十二点，尤妮斯听见一辆汽车在宅子前面停了下来。她尚未就寝，便走上阳台，正赶上迪格比·格罗特拾级而上。
 
-尤妮丝关上门，拉拢窗帘。她还不困。那天下午，她一时糊涂，没抵住打盹的诱惑睡了一觉；为了消磨时光，她把从酒窖一只箱子里翻出的最后一捆账目搬上楼来，整个晚上都在忙着把它们誊列成表。
+尤妮斯关上门，拉拢窗帘。她还不困。那天下午，她一时糊涂，没抵住打盹的诱惑睡了一觉；为了消磨时光，她把从酒窖一只箱子里翻出的最后一捆账目搬上楼来，整个晚上都在忙着把它们誊列成表。
 
 她誊完最后一份账目，用橡皮筋把它们箍好，站起身来伸了个懒腰，就在这时，她听见一个声响：一只蹑手蹑脚的脚，踏在阳台的石板上。错不了。以前几次夜访，她可从未听到过这种声音。她关掉灯，无声地拉开窗帘，轻轻拧开落地窗的锁。她侧耳细听。那声音又响起来了。她并不害怕，只觉着一阵即将揭开谜底的战栗。她猛地推开窗子跨了出去，一时间什么也看不见，待到眼睛习惯了黑暗，才看见有什么东西蹲伏在墙根。
 
@@ -28,7 +28,7 @@ It was Jim Steele.
 
 半晌没有回音；随后那声音开口了：
 
-「实在抱歉，吓着你了，尤妮丝。」
+「实在抱歉，吓着你了，尤妮斯。」
 
 是吉姆·斯蒂尔。
 
@@ -45,7 +45,7 @@ She went back to her room with a wildly beating heart. She could have wept for v
 ===Chinese===
 「我看你还是走吧。」她冷冷地说。
 
-「让我解释一下，尤妮丝。」
+「让我解释一下，尤妮斯。」
 
 「我看没有必要解释什么了，」她说。「说真的，吉姆，你这么做太卑鄙了。」
 

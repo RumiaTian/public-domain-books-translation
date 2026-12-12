@@ -22,7 +22,7 @@ It was not difficult to see that the third member of the party, a girl of ninete
 
 三个人里的第二个，是一个看去约莫十七岁的少年——一个身材匀称、相貌英俊的高年级学生模样的孩子，他正一本正经地同时埋头于两件截然不同的事：一是消灭鸡蛋、咸肉和干吐司；二是研读一本拉丁文课本，那书被他撑开竖在面前，靠在一只老式的银调味架上。他机敏的目光在书本与盘子之间来回游移；时不时还低声自语上一两句。同伴们对他这吃与学合二为一的做派毫不理会：凭经验他们知道，他一向如此，总在早餐时分把前一天夜里从功课里偷来的工夫补上。
 
-不难看出，这桌上的第三个人——一个十九或二十岁的姑娘——是那少年的姐姐。两人都有一头浓密的棕发，只不过姑娘的发色偏深，里头还带着几分金色的光泽；两人都有一双灰眼睛，眼中掺着一抹蓝；两人都面色明艳红润；两人都无疑生得好看，而且极是健康。谁都不会怀疑，这两个孩子大半的日子都是在户外度过的：少年已然肌肉结实、筋骨强健；姑娘则看去像是同网球拍和高尔夫球杆打惯了交道的。同样，谁也不会犯这样的错误，以为这两个孩子是桌上那位男主人的血亲——他们与他之间，在容貌、肤色还是举止上，都没有半分相似之处。
+不难看出，这桌上的第三个人——一个十九或二十岁的姑娘——是那少年的姐姐。两人都有一头浓密的棕发，只不过姑娘的发色里还透着几分金色的光泽；两人都有一双灰眼睛，眼中掺着一抹蓝；两人都面色明艳红润；两人都无疑生得好看，而且极是健康。谁都不会怀疑，这两个孩子大半的日子都是在户外度过的：少年已然肌肉结实、筋骨强健；姑娘则看去像是同网球拍和高尔夫球杆打惯了交道的。同样，谁也不会犯这样的错误，以为这两个孩子是桌上那位男主人的血亲——他们与他之间，在容貌、肤色还是举止上，都没有半分相似之处。
 
 ===Original===
 While the boy learnt the last lines of his Latin, and the doctor turned over the newspaper, the girl read a letter—evidently, from the large sprawling handwriting, the missive of some girlish correspondent. She was deep in it when, from one of the turrets of the Cathedral, a bell began to ring. At that, she glanced at her brother.
@@ -282,11 +282,11 @@ He had never liked this assistant of his, although he had then had him in employ
 “I want a word with you,” he said curtly. “I’d better say it now.”
 
 ===Chinese===
-彭伯顿·布赖斯（Pemberton Bryce）有个特点：他每次走进一间屋子，总像是当心屋里的人正在安睡、唯恐惊醒了对方似的。他步履轻盈，轻却不鬼祟；一举一动都悄然无声，总能在旁人尚未察觉他到来之前，便已悄无声息地出现在人家身侧。兰斯福德（Ransford）尚未发觉他进了诊室，他便已立在兰斯福德的书案跟前——兰斯福德骤然意识到他在场，心头顿时涌上一股烦躁，随即又极力按捺下去——跟一个你正打算打发走的人犯不上动肝火，他暗自说道。于是，应过助手那句与进门同样轻悄的招呼之后，他便继续看他的信；布赖斯则转身走向诊室里存放药品的那一角，自顾忙着配起一张处方来。十分钟在沉默中流逝而过；兰斯福德把信件往旁一推，压上一方镇纸，将转椅一旋，打量起这个他即将要说些不快话的人来。他心里暗自盘旋着一个问题——布赖斯会怎样领受这番话？
+彭伯顿·布赖斯有个特点：他每次走进一间屋子，总像是当心屋里的人正在安睡、唯恐惊醒了对方似的。他步履轻盈，轻却不鬼祟；一举一动都悄然无声，总能在旁人尚未察觉他到来之前，便已悄无声息地出现在人家身侧。兰斯福德尚未发觉他进了诊室，他便已立在兰斯福德的书案跟前——兰斯福德骤然意识到他在场，心头顿时涌上一股烦躁，随即又极力按捺下去——跟一个你正打算打发走的人犯不上动肝火，他暗自说道。于是，应过助手那句与进门同样轻悄的招呼之后，他便继续看他的信；布赖斯则转身走向诊室里存放药品的那一角，自顾忙着配起一张处方来。十分钟在沉默中流逝而过；兰斯福德把信件往旁一推，压上一方镇纸，将转椅一旋，打量起这个他即将要说些不快话的人来。他心里暗自盘旋着一个问题——布赖斯会怎样领受这番话？
 
 他从来就没喜欢过这个助手，虽说那时已雇用了他将近两年。彭伯顿·布赖斯身上有某种他看不透也摸不准的东西。布赖斯初来时带着极出色的鉴定书与上佳的荐函；他精通业务，颇得病人信赖，作为一名全科医生完全胜任——无论从哪一专业角度都挑不出他的毛病。可在兰斯福德看来，他这个人就是叫人反感——至于为何反感，他说不大清楚。单论外表，布赖斯非但体面，还算得上颇为出众——一个高个子、相貌端正的男子，二十八或三十岁光景，有些人——尤其是女人——会称他英俊；他是那种深谙好衣着与利落外表之价值的年轻人，其职业做派也无可挑剔。然而兰斯福德却不禁把身为医生的布赖斯与身为人的布赖斯区分开来看待——而身为人的那个布赖斯，他不喜欢。撇开专业那一面不谈，布赖斯在他看来无疑是城府深沉、狡黠阴险的——他给人的印象，恰是那种永远竖着耳朵、什么都往肚里吞却什么也不往外吐的人。他在私事上笼罩着一种古怪的戒备与隐秘气息，这气息——在兰斯福德看来——既叫人厌憎，又难以解释。总之，在私人事务上，他不喜欢这个助手；而此刻打量着他，比以往任何时候都更不喜欢。
 
-"我有句话跟你说，"他直截了当地道，"趁现在说了吧。"
+“我有句话跟你说，”他直截了当地道，“趁现在说了吧。”
 
 ===Original===
 Bryce, who was slowly pouring some liquid from one bottle into another, looked quietly across the room and did not interrupt himself in his work. Ransford knew that he must have recognized a certain significance in the words just addressed to him—but he showed no outward sign of it, and the liquid went on trickling from one bottle to the other with the same uniform steadiness.
@@ -298,7 +298,7 @@ He finished his task calmly, put the corks in the bottles, labelled one, restore
 ===Chinese===
 布赖斯正缓缓地将一种液体从一个瓶里倒入另一个，闻言只安安静静地隔着屋子望过来，手中活计并不停顿。兰斯福德知道他必定听出了方才那番话里某种弦外之音——可他面上毫无外露之色，液体依旧以同样的匀速从一只瓶注入另一只瓶中。
 
-"什么事？"布赖斯探询道，"稍等一下。"
+“什么事？”布赖斯探询道，“稍等一下。”
 
 他从容不迫地做完手头的事，给两只瓶塞上塞子，给其中一只贴好标签，另一只放回架上，这才转过身来。不是一个轻易就会受惊的人——也不是轻易就能被劝离目标的人，兰斯福德暗忖，一面打量着布赖斯那双眼睛——那双眼睛有个毛病，总爱以一种古怪而令人发窘的执拗，死死盯住人不放。
 
@@ -310,11 +310,11 @@ Bryce made no immediate response. Instead, leaning almost carelessly and indiffe
 “Yes?” he said, after a pause. “Well?”
 
 ===Chinese===
-"不得不说这些不中听的话，实在抱歉，"他开口道，"可是——你这是自取其咎。前些时候我已点拨过你，你对那位比尤里小姐（Miss Bewery）的殷勤并不受欢迎。"
+“不得不说这些不中听的话，实在抱歉，”他开口道，“可是——你这是自取其咎。前些时候我已点拨过你，你对那位比尤里小姐的殷勤并不受欢迎。”
 
 布赖斯没有立刻回应。相反，他几乎是漫不经心、毫不在意地靠着方才配药弄瓶的那张桌子，从马甲口袋里摸出一把小锉刀，慢条斯理地修起他那修剪得整整齐齐的指甲来。
 
-"嗯？"过了一会儿他说道，"怎么呢？"
+“嗯？”过了一会儿他说道，“怎么呢？”
 
 ===Original===
 “In spite of it,” continued Ransford, “you’ve since addressed her again on the matter—not merely once, but twice.”
@@ -326,13 +326,13 @@ Bryce put his file away, and thrusting his hands in his pockets, crossed his fee
 “None,” said Ransford, “provided he only does it once—and takes the answer he gets as final.”
 
 ===Chinese===
-"可你不听，"兰斯福德接着道，"此后竟又对她旧事重提——不止一次，而是两次。"
+“可你不听，”兰斯福德接着道，“此后竟又对她旧事重提——不止一次，而是两次。”
 
 布赖斯收起锉刀，双手插进衣袋，倚着桌子翘起腿来——他这副姿态，不管有意还是无意，都分明在表示他从容得很。
 
-"这件事说来话可就长了，"他评论道，"一个男人若是希望某位姑娘嫁他为妻，别的什么人——或者那位姑娘自己——又凭什么说他不可以向她表达自己的心意呢？"
+“这件事说来话可就长了，”他评论道，“一个男人若是希望某位姑娘嫁他为妻，别的什么人——或者那位姑娘自己——又凭什么说他不可以向她表达自己的心意呢？”
 
-"凭什么不可以，"兰斯福德说，"前提是他只说一次——并且把所得到的答复当作定论。"
+“凭什么不可以，”兰斯福德说，“前提是他只说一次——并且把所得到的答复当作定论。”
 
 ===Original===
 “I disagree with you entirely,” retorted Bryce. “On the last particular, at any rate. A man who considers any word of a woman’s as being final is a fool. What a woman thinks on Monday she’s almost dead certain not to think on Tuesday. The whole history of human relationship is on my side there. It’s no opinion—it’s a fact.”
@@ -344,13 +344,13 @@ Ransford stared at this frank remark, and Bryce went on, coolly and imperturbabl
 “I’ll tell you what it is!” suddenly exclaimed Ransford, after remaining silent for a moment under this flow of philosophy. “I’m not going to discuss theories and ideas. I know one young woman, at any rate, who is certain of herself. Miss Bewery does not feel any inclination to you—now, nor at any time to be! She’s told you so three times. And—you should take her answer and behave yourself accordingly!”
 
 ===Chinese===
-"我完全不能同意你的看法，"布赖斯反驳道，"至少在后一点上不能同意。一个男人要是把女人随便哪句话都当作定论，那就是个蠢货。一个女人星期一所想的，到了星期二几乎可以十拿九稳地说她已不再那么想了。整个人类交往的历史都站在我这一边。这不是什么见解——这是事实。"
+“我完全不能同意你的看法，”布赖斯反驳道，“至少在后一点上不能同意。一个男人要是把女人随便哪句话都当作定论，那就是个蠢货。一个女人星期一所想的，到了星期二几乎可以十拿九稳地说她已不再那么想了。整个人类交往的历史都站在我这一边。这不是什么见解——这是事实。”
 
 兰斯福德听了这番直白的言论，直瞪着眼；布赖斯却若无其事、不慌不忙地接着说了下去，仿佛在讨论一道医学问题似的。
 
-"把一个女人的头一个回答当作定论的男人，"他继续说，"我再说一遍，是个蠢货。一个女人在头一次被问及的时候不知道自己的心意，理由多得很。她可能太过意外。她可能还没拿定主意。她嘴上说的一回事，心里想的又是另一回事。这等事屡见不鲜。到了第二次被问，她也未必高明多少。还有些女人——年轻的女人——到了第三次，其实仍拿不准自己的心思。这些都是常识。"
+“把一个女人的头一个回答当作定论的男人，”他继续说，“我再说一遍，是个蠢货。一个女人在头一次被问及的时候不知道自己的心意，理由多得很。她可能太过意外。她可能还没拿定主意。她嘴上说的一回事，心里想的又是另一回事。这等事屡见不鲜。到了第二次被问，她也未必高明多少。还有些女人——年轻的女人——到了第三次，其实仍拿不准自己的心思。这些都是常识。”
 
-"我告诉你怎么回事！"兰斯福德耐着这一通宏论沉默了片刻，忽地嚷了起来，"我不想跟你讨论什么理论和看法。至少有一个姑娘，我是知道她拿得准主意的。比尤里小姐对你毫无情意——现在没有，将来任何时候也不会有！她已经跟你说了三回了。你应当接受她的答复，本分行事！"
+“我告诉你怎么回事！”兰斯福德耐着这一通宏论沉默了片刻，忽地嚷了起来，“我不想跟你讨论什么理论和看法。至少有一个姑娘，我是知道她拿得准主意的。比尤里小姐对你毫无情意——现在没有，将来任何时候也不会有！她已经跟你说了三回了。你应当接受她的答复，本分行事！”
 
 ===Original===
 Bryce favoured his senior with a searching look.
@@ -364,11 +364,11 @@ Bryce favoured his senior with a searching look.
 ===Chinese===
 布赖斯拿一道探究的目光端详着他的上司。
 
-"比尤里小姐怎么知道她将来也不会——对我有意？"他问，"她也许会渐渐对我另眼相看呢。"
+“比尤里小姐怎么知道她将来也不会——对我有意？”他问，“她也许会渐渐对我另眼相看呢。”
 
-"不，她不会！"兰斯福德断然道，"你还是听了实话、死了这条心的好。她不喜欢你——也不想喜欢。你为何不能像个男人那样接受答复？"
+“不，她不会！”兰斯福德断然道，“你还是听了实话、死了这条心的好。她不喜欢你——也不想喜欢。你为何不能像个男人那样接受答复？”
 
-"你对'男人'的定义是什么？"布赖斯问。
+“你对‘男人’的定义是什么？”布赖斯问。
 
 ===Original===
 “That!—and a good one,” exclaimed Ransford.
@@ -378,11 +378,11 @@ Bryce favoured his senior with a searching look.
 “You’re not going to get my ward,” suddenly said Ransford. “That’s flat! She doesn’t want you—and she’s now said so three times. And—I support her.”
 
 ===Chinese===
-"就是这个！——并且是个好男人，"兰斯福德高声道。
+“就是这个！——并且是个好男人，”兰斯福德高声道。
 
-"这也许能满足你——但满足不了我，"布赖斯说，"我的定义不同。我所谓男人，是有几分锲而不舍之气的生灵。在这世上你想要什么就能得到什么——什么都行！——只要咬死不放地干下去。"
+“这也许能满足你——但满足不了我，”布赖斯说，“我的定义不同。我所谓男人，是有几分锲而不舍之气的生灵。在这世上你想要什么就能得到什么——什么都行！——只要咬死不放地干下去。”
 
-"你别想得到我的被监护人，"兰斯福德突然说，"这是铁板钉钉的事！她不要你——她已经三番说了。而且——我支持她。"
+“你别想得到我的被监护人，”兰斯福德突然说，“这是铁板钉钉的事！她不要你——她已经三番说了。而且——我支持她。”
 
 ===Original===
 “What have you against me?” asked Bryce calmly. “If, as you say, you support her in her resolution not to listen to my proposals, you must have something against me. What is it?”
@@ -396,15 +396,15 @@ Bryce favoured his senior with a searching look.
 “In that case,” continued Bryce, more coolly than ever, “I shall certainly want to know what you have against me—or what Miss Bewery has against me. Why am I objected to as a suitor? You, at any rate, know who I am—you know that my father is of our own profession, and a man of reputation and standing, and that I myself came to you on high recommendation. Looked at from my standpoint, I’m a thoroughly eligible young man. And there’s a point you forget—there’s no mystery about me!”
 
 ===Chinese===
-"你对我有什么不满？"布赖斯平静地问，"你既然说支持她不肯听我求婚的主意，那就一定对我有什么不满。是什么？"
+“你对我有什么不满？”布赖斯平静地问，“你既然说支持她不肯听我求婚的主意，那就一定对我有什么不满。是什么？”
 
-"这个问题你没有资格问，"兰斯福德答道，"因为毫无必要。所以我也不打算回答。在业务方面我对你毫无不满——一点也没有！我乐意给你一份极好的鉴定书。"
+“这个问题你没有资格问，”兰斯福德答道，“因为毫无必要。所以我也不打算回答。在业务方面我对你毫无不满——一点也没有！我乐意给你一份极好的鉴定书。”
 
-"哦！"布赖斯不动声色地说，"那就是——你想让我走？"
+“哦！”布赖斯不动声色地说，“那就是——你想让我走？”
 
-"我确实认为那样最好，"兰斯福德说。
+“我确实认为那样最好，”兰斯福德说。
 
-"既然如此，"布赖斯比先前更加从容地接下去，"我当然很想知道你到底对我不满什么——或者比尤里小姐对我不满什么。我为什么不够格做个求婚人？至少你是知道我的底细的——你知道我父亲与我们同行，是位有声望、有地位的人；你也知道我当初是带着极高的荐函来到你这里的。从我的立场来看，我是一个各方面都够格的年轻人。还有一点你别忘了——我身上没有谜团！"
+“既然如此，”布赖斯比先前更加从容地接下去，“我当然很想知道你到底对我不满什么——或者比尤里小姐对我不满什么。我为什么不够格做个求婚人？至少你是知道我的底细的——你知道我父亲与我们同行，是位有声望、有地位的人；你也知道我当初是带着极高的荐函来到你这里的。从我的立场来看，我是一个各方面都够格的年轻人。还有一点你别忘了——我身上没有谜团！”
 
 ===Original===
 Ransford turned sharply in his chair as he noticed the emphasis which Bryce put on his last word.
@@ -418,9 +418,9 @@ Ransford, in years gone by, had practised himself in the art of restraining his 
 ===Chinese===
 兰斯福德注意到布赖斯在最后这个词上所加的重音，猛地在椅子里转过身来。
 
-"你什么意思？"他质问。
+“你什么意思？”他质问。
 
-"就是方才说的，"布赖斯答道，"我身上没有任何谜团。关于我的任何问题都能答得出来。至于你的被监护人嘛——这话你可说不了。这是事实，兰斯福德医生。"
+“就是方才说的，”布赖斯答道，“我身上没有任何谜团。关于我的任何问题都能答得出来。至于你的被监护人嘛——这话你可说不了。这是事实，兰斯福德医生。”
 
 兰斯福德在过去的年头里，早已苦练过克制脾气的功夫——他的性子天生是有些急的。此刻他朝着这方向使了使劲，因为他听出助手最后那句话背后别有文章，而布赖斯是有意让他知道那层意思的。
 
@@ -436,15 +436,15 @@ Ransford, in years gone by, had practised himself in the art of restraining his 
 “They’d better not begin gossiping about my affairs,” said Ransford. “Otherwise—”
 
 ===Chinese===
-"我把方才的话再说一遍，"他回答道，"你这话什么意思？"
+“我把方才的话再说一遍，”他回答道，“你这话什么意思？”
 
-"我听到些风声，"布赖斯说，"人总是要说话的——就连大夫也没法堵上耳朵不听那些爱嚼舌头的病人絮叨。自从她一年前从学校来到你这里，赖彻斯特（Wrychester）的人一直对这位比尤里小姐十分感兴趣，对她弟弟也一样。教堂区（the Close）里好多住户——你知道他们那种爱好打探的脾气！——都很想知道这对姐弟究竟是什么来历——他们跟你又是什么关系！"
+“我听到些风声，”布赖斯说，“人总是要说话的——就连大夫也没法堵上耳朵不听那些爱嚼舌头的病人絮叨。自从她一年前从学校来到你这里，赖彻斯特的人一直对这位比尤里小姐十分感兴趣，对她弟弟也一样。教堂区里好多住户——你知道他们那种爱好打探的脾气！——都很想知道这对姐弟究竟是什么来历——他们跟你又是什么关系！”
 
-"这帮人真是多管闲事！"兰斯福德低声怒骂。
+“这帮人真是多管闲事！”兰斯福德低声怒骂。
 
-"可不是嘛，"布赖斯附和道，"依我说——随他们去吧，管他呢。可你要是以为大教堂城里那些精选的、挑剔的小圈子——那些主要由已故教长、教士、受俸牧师之辈的遗孀，以及未嫁的姑姨、上了年纪的老姑娘、还有泡在茶桌旁的副牧师所组成的圈子——会少了嚼舌根的事，那你可真是个天真得出奇的人了！"
+“可不是嘛，”布赖斯附和道，“依我说——随他们去吧，管他呢。可你要是以为大教堂城里那些精选的、挑剔的小圈子——那些主要由已故教长、教士、受俸牧师之辈的遗孀，以及未嫁的姑姨、上了年纪的老姑娘、还有泡在茶桌旁的副牧师所组成的圈子——会少了嚼舌根的事，那你可真是个天真得出奇的人了！”
 
-"他们最好别嚼我的舌根，"兰斯福德说，"否则——"
+“他们最好别嚼我的舌根，”兰斯福德说，“否则——”
 
 ===Original===
 “You can’t stop them from gossiping about your affairs,” interrupted Bryce cheerfully. “Of course they gossip about your affairs; have gossiped about them; will continue to gossip about them. It’s human nature!”
@@ -458,15 +458,15 @@ Ransford, in years gone by, had practised himself in the art of restraining his 
 “Just so,” agreed Bryce. “But—that’s the sort of thing. Do you want more? I can supply an unlimited quantity in the piece if you like. But it’s all according to sample.”
 
 ===Chinese===
-"你拦不住他们嚼你的舌根，"布赖斯愉快地打断他，"他们当然在嚼你的舌根；已经嚼过了；今后还会继续嚼下去。人之常情嘛！"
+“你拦不住他们嚼你的舌根，”布赖斯愉快地打断他，“他们当然在嚼你的舌根；已经嚼过了；今后还会继续嚼下去。人之常情嘛！”
 
-"你亲耳听到了？"兰斯福德问，他气得按捺不住好奇心，"你亲自？"
+“你亲耳听到了？”兰斯福德问，他气得按捺不住好奇心，“你亲自？”
 
-"你也知道，我常常被请去喝茶，"布赖斯答道，"还常去游园会、网球会，以及副牧师们做东的、总少不了烤面饼的精致温馨聚会。我亲耳听见的——用这两只耳朵。我甚至能把我听到的那种话学给你听：'那位可爱迷人的比尤里小姐——多标致的姑娘啊！还有她那个英俊的弟弟——真是可人儿！你说他们究竟是什么来历呢？当然是兰斯福德医生的被监护人啰！哎呀，多么浪漫啊！——只是未免也有一丁点——嗯？——不大寻常吧？这么年轻的一位先生，竟有这么一位真正标致的姑娘做被监护人！他自己总不过四十五吧，她才二十——可真是太、太浪漫了！说真的，照理总该有个女长辈陪着她才是呢！'"
+“你也知道，我常常被请去喝茶，”布赖斯答道，“还常去游园会、网球会，以及副牧师们做东的、总少不了烤面饼的精致温馨聚会。我亲耳听见的——用这两只耳朵。我甚至能把我听到的那种话学给你听：‘那位可爱迷人的比尤里小姐——多标致的姑娘啊！还有她那个英俊的弟弟——真是可人儿！你说他们究竟是什么来历呢？当然是兰斯福德医生的被监护人啰！哎呀，多么浪漫啊！——只是未免也有一丁点——嗯？——不大寻常吧？这么年轻的一位先生，竟有这么一位真正标致的姑娘做被监护人！他自己总不过四十五吧，她才二十——可真是太、太浪漫了！说真的，照理总该有个女长辈陪着她才是呢！’”
 
-"该死！"兰斯福德压低声音骂了一声。
+“该死！”兰斯福德压低声音骂了一声。
 
-"可不是，"布赖斯赞同道，"不过——就是那么回事。还想知道更多吗？你要是乐意，我可以一口气给你来上一大段。但都是一个模子里出来的。"
+“可不是，”布赖斯赞同道，“不过——就是那么回事。还想知道更多吗？你要是乐意，我可以一口气给你来上一大段。但都是一个模子里出来的。”
 
 ===Original===
 “So—in addition to your other qualities,” remarked Ransford, “you’re a gossiper?”
@@ -480,15 +480,15 @@ Bryce smiled slowly and shook his head.
 “I’m not inferring anything,” said Bryce. “I am speaking for myself, of myself. Pressing my own claim, if you like, on you, the guardian. You might do much worse than support my claims, Dr. Ransford.”
 
 ===Chinese===
-"这么说——除了你那些别的本事之外，"兰斯福德道，"你还是个嚼舌根的？"
+“这么说——除了你那些别的本事之外，”兰斯福德道，“你还是个嚼舌根的？”
 
 布赖斯慢悠悠地笑了笑，摇了摇头。
 
-"不，"他答道，"我是个听众。一个很不错的听众。但你明白我的意思了吧？我说——我身上没有谜团。比尤里小姐若肯赏光嫁我，她所嫁的人，其来历经得起最严格的盘查。"
+“不，”他答道，“我是个听众。一个很不错的听众。但你明白我的意思了吧？我说——我身上没有谜团。比尤里小姐若肯赏光嫁我，她所嫁的人，其来历经得起最严格的盘查。”
 
-"你这是在暗示她的来历经不起盘查？"兰斯福德质问。
+“你这是在暗示她的来历经不起盘查？”兰斯福德质问。
 
-"我不是在暗示什么，"布赖斯说，"我是为自己说话，说自己的事。是向你这位监护人提出我自己的请求，随你怎么叫。你大可支持我的请求，兰斯福德医生，再差也差不到哪里去。"
+“我不是在暗示什么，”布赖斯说，“我是为自己说话，说自己的事。是向你这位监护人提出我自己的请求，随你怎么叫。你大可支持我的请求，兰斯福德医生，再差也差不到哪里去。”
 
 ===Original===
 “Claims, man!” retorted Ransford. “You’ve got no claims! What are you talking about? Claims!”
@@ -502,13 +502,13 @@ Bryce smiled slowly and shook his head.
 There was a moment’s silence, during which the two men looked attentively at each other.
 
 ===Chinese===
-"要求！老兄！"兰斯福德反唇相讥，"你有什么要求！你说的什么？要求！"
+“要求！老兄！”兰斯福德反唇相讥，“你有什么要求！你说的什么？要求！”
 
-"那就说我的奢望吧，"布赖斯答道，"倘若真如赖彻斯特人所言——比尤里小姐身上确有谜团，这谜团交在我手里是安全的。不管你怎么想，我是一个绝对靠得住的人——当事情牵涉我自身利益的时候。"
+“那就说我的奢望吧，”布赖斯答道，“倘若真如赖彻斯特人所言——比尤里小姐身上确有谜团，这谜团交在我手里是安全的。不管你怎么想，我是一个绝对靠得住的人——当事情牵涉我自身利益的时候。”
 
-"那么——当事情不牵涉你自身利益的时候呢？"兰斯福德问，"你那时又是什么人？——既然你这么坦白。"
+“那么——当事情不牵涉你自身利益的时候呢？”兰斯福德问，“你那时又是什么人？——既然你这么坦白。”
 
-"我可以做一个很坏的敌人，"布赖斯答道。
+“我可以做一个很坏的敌人，”布赖斯答道。
 
 沉默了片刻，两人都仔细地打量着对方。
 
@@ -524,15 +524,15 @@ There was a moment’s silence, during which the two men looked attentively at e
 “You’ll never see any change of mind,” declared Ransford. “That’s certain. Is that your fixed determination?”
 
 ===Chinese===
-"我已经跟你说了实话，"兰斯福德终于说道，"比尤里小姐断然拒绝考虑任何与你成婚的可能，无论何时。她恳切地希望今后再也不要有人向她提起这件事。你愿不愿意以名誉担保，尊重她的意愿？"
+“我已经跟你说了实话，”兰斯福德终于说道，“比尤里小姐断然拒绝考虑任何与你成婚的可能，无论何时。她恳切地希望今后再也不要有人向她提起这件事。你愿不愿意以名誉担保，尊重她的意愿？”
 
-"不！"布赖斯答道，"我不愿意！"
+“不！”布赖斯答道，“我不愿意！”
 
-"为什么？"兰斯福德带着隐隐的怒意问，"一个姑娘的意愿！"
+“为什么？”兰斯福德带着隐隐的怒意问，“一个姑娘的意愿！”
 
-"因为我也许会认为我看出了她回心转意的迹象，"布赖斯说，"这就是为什么。"
+“因为我也许会认为我看出了她回心转意的迹象，”布赖斯说，“这就是为什么。”
 
-"你永远看不到她回心转意，"兰斯福德断言，"这是铁定的。这就是你不可更改的决心了？"
+“你永远看不到她回心转意，”兰斯福德断言，“这是铁定的。这就是你不可更改的决心了？”
 
 ===Original===
 “It is,” answered Bryce. “I’m not the sort of man who is easily repelled.”
@@ -546,13 +546,13 @@ There was a moment’s silence, during which the two men looked attentively at e
 Bryce made no reply. He remained leaning against the table, watching Ransford write the cheque. And when Ransford laid the cheque down at the edge of the desk he made no movement towards it.
 
 ===Chinese===
-"是我的决心，"布赖斯答道，"我不是那种轻易就知难而退的人。"
+“是我的决心，”布赖斯答道，“我不是那种轻易就知难而退的人。”
 
-"既然如此，"兰斯福德说，"那我们最好分道扬镳。"他从书案前站起身来，走到角落里的一只保险柜前，打开锁，从里面的抽屉里取出几份文件。他查阅了其中一份，转向布赖斯。"你还记得我们的约定吧？"他继续说，"你的聘约以任何一方提前三个月通知为终止条件，或者，依我的意愿，随时以支付三个月薪水的方式终止？"
+“既然如此，”兰斯福德说，“那我们最好分道扬镳。”他从书案前站起身来，走到角落里的一只保险柜前，打开锁，从里面的抽屉里取出几份文件。他查阅了其中一份，转向布赖斯。“你还记得我们的约定吧？”他继续说，“你的聘约以任何一方提前三个月通知为终止条件，或者，依我的意愿，随时以支付三个月薪水的方式终止？”
 
-"完全正确，"布赖斯同意道，"我当然记得。"
+“完全正确，”布赖斯同意道，“我当然记得。”
 
-"那我现在就给你开一张三个月薪水的支票，"兰斯福德说着，在书案前重新坐下，"这样就把事情彻底了结了——但愿是和和气气地了结。"
+“那我现在就给你开一张三个月薪水的支票，”兰斯福德说着，在书案前重新坐下，“这样就把事情彻底了结了——但愿是和和气气地了结。”
 
 布赖斯没有答话。他依旧倚着桌子，看着兰斯福德开那张支票。等兰斯福德把支票搁在书案边上时，他也没有伸手去取。
 
@@ -568,15 +568,15 @@ Ransford allowed himself to take a long and steady look at Bryce. The thing was 
 “Not the last, anyway,” interrupted Bryce. “I assure you of that!”
 
 ===Chinese===
-"你得明白，"兰斯福德半带歉意地说，"这是我唯一能做的事。我总不能让一个对她来说并不——说得直白些——不受她欢迎的人，来烦扰我的被监护人。我再说一遍，布赖斯——你应当明白！"
+“你得明白，”兰斯福德半带歉意地说，“这是我唯一能做的事。我总不能让一个对她来说并不——说得直白些——不受她欢迎的人，来烦扰我的被监护人。我再说一遍，布赖斯——你应当明白！”
 
-"你怎么看跟我无关，"布赖斯答道，"你的看法不是我的看法，我的看法也不是你的。你这分明是在把我赶走——好比辞退一个手脚不干净的工头！——只因为在我看来，比尤里小姐若是肯答应嫁给我，对她对我都是一桩大好事。事实就是这么简单。"
+“你怎么看跟我无关，”布赖斯答道，“你的看法不是我的看法，我的看法也不是你的。你这分明是在把我赶走——好比辞退一个手脚不干净的工头！——只因为在我看来，比尤里小姐若是肯答应嫁给我，对她对我都是一桩大好事。事实就是这么简单。”
 
 兰斯福德稳稳地端详了布赖斯好一会儿。事已至此，这个被辞退的助手倒似乎处之泰然——兰斯福德的好奇心倒被勾了起来。
 
-"我真看不透你！"他嚷道，"我不知道你是我见过的最愤世嫉俗的年轻人，还是最迟钝的——"
+“我真看不透你！”他嚷道，“我不知道你是我见过的最愤世嫉俗的年轻人，还是最迟钝的——”
 
-"至少不是后者，"布赖斯打断他，"这一点我可以向你保证！"
+“至少不是后者，”布赖斯打断他，“这一点我可以向你保证！”
 
 ===Original===
 “Can’t you see for yourself, then, man, that the girl doesn’t want you!” said Ransford. “Hang it!—for anything you know to the contrary, she may have—might have—other ideas!”
@@ -590,17 +590,17 @@ Bryce, who had been staring out of a side window for the last minute or two, sud
 Bryce nodded silently, and Ransford, picking up his hat and gloves, left the surgery by the side door. A moment later, Bryce saw him crossing the Close.
 
 ===Chinese===
-"那你何不自己瞧瞧，伙计，那姑娘压根不想要你！"兰斯福德说，"见鬼！——就你所知，她说不定已经——或者说可能已经——另有意中人了！"
+“那你何不自己瞧瞧，伙计，那姑娘压根不想要你！”兰斯福德说，“见鬼！——就你所知，她说不定已经——或者说可能已经——另有意中人了！”
 
-此前一两分钟一直望着侧窗外出神的布赖斯忽然笑了起来，抬起一只手朝花园那头一指。兰斯福德扭头一看——只见玛丽·比尤里（Mary Bewery）正与一个高个子少年在花园里散步，他认出那人正是萨克维尔·博纳姆（Sackville Bonham），福利奥特先生（Mr. Folliot）的继子——福利奥特先生是教堂区里一位殷实的住户。那两个年轻人正有说有笑，分明十分亲热。
+此前一两分钟一直望着侧窗外出神的布赖斯忽然笑了起来，抬起一只手朝花园那头一指。兰斯福德扭头一看——只见玛丽·比尤里正与一个高个子少年在花园里散步，他认出那人正是萨克维尔·博纳姆（Sackville Bonham），福利奥特先生（Mr. Folliot）的继子——福利奥特先生是教堂区里一位殷实的住户。那两个年轻人正有说有笑，分明十分亲热。
 
-"也许，"布赖斯安安静静地说，"她的心思倒往——那个方向去了？那样的话，兰斯福德医生，你可要有麻烦了。因为那边那个乳臭未干的小子——福利奥特太太（Mrs. Folliot）的心头肉——正是我方才跟你说的那批好事的太太之一，她儿子若是跟什么人结合了，她非得把那人的来龙去脉查个一清二楚不可。你当初倒不如支持我这个求婚人！罢了——我想也没什么可说的了。"
+“也许，”布赖斯安安静静地说，“她的心思倒往——那个方向去了？那样的话，兰斯福德医生，你可要有麻烦了。因为那边那个乳臭未干的小子的母亲——福利奥特太太，把他视作心头肉——正是我方才跟你说的那批好事的太太之一，她儿子若是跟什么人结合了，她非得把那人的来龙去脉查个一清二楚不可。你当初倒不如支持我这个求婚人！罢了——我想也没什么可说的了。”
 
-"没有了！"兰斯福德答道，"只说一句日安——再会了。你不必再留下——一切我来照应。我现在就出门。我想你最好不必跟任何人道别。"
+“没有了！”兰斯福德答道，“只说一句日安——再会了。你不必再留下——一切我来照应。我现在就出门。我想你最好不必跟任何人道别。”
 
 布赖斯默默点了点头。兰斯福德拿起帽子和手套，从侧门离开了诊室。片刻之后，布赖斯便看见他正穿过教堂区。
 
-## III — St. Wrytha's Stair / 第三章　圣赖瑟阶梯
+## III — St. Wrytha's Stair / 第三章　圣赖莎阶梯
 
 ===Original===
 The summarily dismissed assistant, thus left alone, stood for a moment in evident deep thought before he moved towards Ransford's desk and picked up the cheque. He looked at it carefully, folded it neatly, and put it away in his pocketbook; after that he proceeded to collect a few possessions of his own, instruments, books from various drawers and shelves. He was placing these things in a small handbag when a gentle tap sounded on the door by which patients approached the surgery.
@@ -616,13 +616,13 @@ A man stood outside—an elderly, slight-figured, quiet-looking man, who looked 
 ===Chinese===
 这位被当场辞退的助手就这样被独自留在了屋里。他站了片刻，显然在凝神深思，然后才走向兰斯福德的书桌，拿起那张支票。他仔细端详了一番，齐齐地折好，收进随身的皮夹里；随后便动手归拢几样自己的物件——器械、书籍，从各个抽屉和搁板上取出来。他正把这些东西往一只小手提包里装，忽然，病人进诊室所走的那扇门上传来了轻轻的叩击声。
 
-"进来！"他唤道。
+“进来！”他唤道。
 
 门明明虚掩着一道缝，却无人应声；叩门声反倒又响了一次。于是布赖斯穿过房间，一把拉开门。
 
 门外站着一个人——一个上了年纪、身形瘦削、神色安静的男人，他望着布赖斯，神情里一半是赔笑，一半是局促；那是生性腼腆的人特有的神情，分明怕显得自己冒昧造次。布赖斯那双机敏而善于观察的眼睛只一瞥便把他看了个通透：一张饱经风霜、皱纹密布的脸，稀疏的花白头发，一双疲惫的眼睛——他在心里断定，这是个饱尝过忧患的人。然而，若从整体装束来看，他又绝非穷汉——他衣着考究，甚至称得上华贵，正是富商和城里体面人爱穿的那种式样；衣料剪裁时髦，丝质礼帽是崭新的，内衣和皮靴无可挑剔，精心打好的领巾上别着一枚亮闪闪的精致钻石饰针。那么，他这一副遮遮掩掩、半带惊惶的神气——究竟所为何来？而且这神气在瞧见布赖斯之后，似乎还松了几分。
 
-"请问——兰斯福德医生在家吗？"陌生人问，"人家告诉我，这儿就是他的住处。"
+“请问——兰斯福德医生在家吗？”陌生人问，“人家告诉我，这儿就是他的住处。”
 
 ===Original===
 "Dr. Ransford is out," replied Bryce. "Just gone out—not five minutes ago. This is his surgery. Can I be of use?"
@@ -634,11 +634,11 @@ The man hesitated, looking beyond Bryce into the room.
 Bryce stepped outside and pointed across the Close.
 
 ===Chinese===
-"兰斯福德医生出去了，"布赖斯答道，"刚出去——还不到五分钟。这儿是他的诊室。我能为您效劳吗？"
+“兰斯福德医生出去了，”布赖斯答道，“刚出去——还不到五分钟。这儿是他的诊室。我能为您效劳吗？”
 
 那人犹豫着，目光越过布赖斯，望进屋里。
 
-"不了，谢谢你，"他终于说道，"我——不，我不看病——我只是来拜访一下兰斯福德医生——我——实情是这样的，我从前的确认识一位姓这个姓的人。眼下——倒也谈不上什么要紧事。"
+“不了，谢谢你，”他终于说道，“我——不，我不看病——我只是来拜访一下兰斯福德医生——我——实情是这样的，我从前的确认识一位姓这个姓的人。眼下——倒也谈不上什么要紧事。”
 
 布赖斯走到门外，朝教堂区那头指了指。
 
@@ -652,11 +652,12 @@ The stranger followed Bryce's outstretched finger.
 Bryce pointed to a long stretch of grey wall which projected from the south wall of the Cathedral into the Close.
 
 ===Chinese===
-"兰斯福德医生，"他说，"往那边去了——我料想他是去了教长宅邸（the Deanery）——那儿有他一位病人。您要是穿过「乐园」，十有八九能迎上他回来——教长宅邸就是远处那个角落里那座大宅子。"
+
+“兰斯福德医生，”他说，“往那边去了——我料想他是去了教长宅（the Deanery）——那儿有他一位病人。您要是穿过“乐园”，十有八九能迎上他回来——教长宅就是远处那个角落里那座大宅子。”
 
 陌生人顺着布赖斯伸出的手指望过去。
 
-"「乐园」？"他诧异地问，"那是什么地方？"
+““乐园”？”他诧异地问，“那是什么地方？”
 
 布赖斯指了指一长段灰色的围墙，那墙从大教堂的南墙伸出来，一直探进教堂区里头。
 
@@ -674,17 +675,18 @@ The stranger shook his head.
 "It's immaterial," he answered. "I'll see him—somewhere—or later. Many thanks."
 
 ===Chinese===
-"那是一片围起来的地界——在南门廊和耳堂（transept）之间，"他说，"里头尽是古墓和树木——一片荒园子似的——为什么叫「乐园」，我也说不上来。穿过那儿去教长宅邸和教堂区那一带，倒是一条近道——从您那边看到的那个拱门进去便是。您要是抄这条近路过去，差不多准能碰上兰斯福德医生。"
 
-"多谢您了，"陌生人说，"谢谢。"
+“那是一片围起来的地界——在南门廊和耳堂之间，”他说，“里头尽是古墓和树木——一片荒园子似的——为什么叫“乐园”，我也说不上来。穿过那儿去教长宅和教堂区那一带，倒是一条近道——从您那边看到的那个拱门进去便是。您要是抄这条近路过去，差不多准能碰上兰斯福德医生。”
+
+“多谢您了，”陌生人说，“谢谢。”
 
 他顺着布赖斯所指的方向转身走了。布赖斯折回屋里——可转眼又追了出来，朝他喊道：
 
-"您要是没碰上他，要不要我替您传话，说您改日再来？"他问，"还有——尊姓大名？"
+“您要是没碰上他，要不要我替您传话，说您改日再来？”他问，“还有——尊姓大名？”
 
 陌生人摇了摇头。
 
-"这倒不打紧，"他答道，"我总会在——什么地方——或是改日见到他的。多谢了。"
+“这倒不打紧，”他答道，“我总会在——什么地方——或是改日见到他的。多谢了。”
 
 ===Original===
 He went on his way towards Paradise, and Bryce returned to the surgery and completed his preparations for departure. And in the course of things, he more than once looked through the window into the garden and saw Mary Bewery still walking and talking with young Sackville Bonham.
@@ -692,9 +694,10 @@ He went on his way towards Paradise, and Bryce returned to the surgery and compl
 "No," he muttered to himself. "I won't trouble to exchange any farewells—not because of Ransford's hint, but because there's no need. If Ransford thinks he's going to drive me out of Wrychester before I choose to go he's badly mistaken—it'll be time enough to say farewell when I take my departure—and that won't be just yet. Now I wonder who that old chap was? Knew someone of Ransford's name once, did he? Probably Ransford himself—in which case he knows more of Ransford than anybody in Wrychester knows—for nobody in Wrychester knows anything beyond a few years back. No, Dr. Ransford!—no farewells—to anybody! A mere departure—till I turn up again."
 
 ===Chinese===
-他朝「乐园」那边走去了。布赖斯回到诊室，把动身前的诸般准备料理停当。这其间，他不止一次隔着窗子朝花园里张望，看见玛丽·比尤里仍在同年轻的萨克维尔·博纳姆（Sackville Bonham）一边散步一边说话。
 
-"不，"他暗自嘀咕，"我才不费那个神去跟谁道什么别呢——倒不是因为兰斯福德点过那句话，而是没那个必要。兰斯福德要是以为他能在我自己情愿走之前，就把我赶出赖彻斯特，那他可是大错特错了——等我真正动身的那天再道别也不迟——而那一天，眼下还早着呢。我倒纳闷，那老家伙究竟是谁？从前认识一个姓兰斯福德的人，是吗？多半就是兰斯福德本人——若是那样，那他可比赖彻斯特任何一个人都更了解兰斯福德——因为赖彻斯特这地方，谁也说不出几年以前的事。不，兰斯福德医生！——用不着道别——跟谁都用不着！权当是一次普通的离去——等我再露面的时候再说。"
+他朝“乐园”那边走去了。布赖斯回到诊室，把动身前的诸般准备料理停当。这其间，他不止一次隔着窗子朝花园里张望，看见玛丽·比尤里仍在同年轻的萨克维尔·博纳姆一边散步一边说话。
+
+“不，”他暗自嘀咕，“我才不费那个神去跟谁道什么别呢——倒不是因为兰斯福德点过那句话，而是没那个必要。兰斯福德要是以为他能在我自己情愿走之前，就把我赶出赖彻斯特，那他可是大错特错了——等我真正动身的那天再道别也不迟——而那一天，眼下还早着呢。我倒纳闷，那老家伙究竟是谁？从前认识一个姓兰斯福德的人，是吗？多半就是兰斯福德本人——若是那样，那他可比赖彻斯特任何一个人都更了解兰斯福德——因为赖彻斯特这地方，谁也说不出几年以前的事。不，兰斯福德医生！——用不着道别——跟谁都用不着！权当是一次普通的离去——等我再露面的时候再说。”
 
 ===Original===
 But Bryce was not to get away from the old house without something in the nature of a farewell. As he walked out of the surgery by the side entrance, Mary Bewery, who had just parted from young Bonham in the garden and was about to visit her dogs in the stable yard, came along: she and Bryce met, face to face. The girl flushed, not so much from embarrassment as from vexation; Bryce, cool as ever, showed no sign of any embarrassment. Instead, he laughed, tapping the handbag which he carried under one arm.
@@ -712,21 +715,22 @@ But Bryce was not to get away from the old house without something in the nature
 ===Chinese===
 然而，布赖斯想离开这座老宅而不沾上一点儿告别的意味，却办不到。他从侧门走出诊室时，玛丽·比尤里——她刚刚在花园里同小博纳姆分手，正要去马厩院子里看她的几条狗——恰好走了过来：两人打了个照面。姑娘脸上一红，与其说是难堪，不如说是恼怒；布赖斯却一如既往地从容，毫无窘态。相反，他笑了笑，拍了拍夹在臂下的手提包。
 
-"一纸辞退——倒好像我偷了银调羹似的，"他说，"我走——带着我这点儿零碎家当。这便是我一片殷勤的头一份酬劳。"
+“一纸辞退——倒好像我偷了银调羹似的，”他说，“我走——带着我这点儿零碎家当。这便是我一片殷勤的头一份酬劳。”
 
-"我跟你没什么好说的，"玛丽答道，满含不悦地瞟了他一眼，便径直从他身边走过，"除了这一句——你这都是自作自受。"
+“我跟你没什么好说的，”玛丽答道，满含不悦地瞟了他一眼，便径直从他身边走过，“除了这一句——你这都是自作自受。”
 
-"好一句颇有女人味的还击！"布赖斯评论道，"不过——这话里头没有恶意吧？你这口气——至多不过一天就消了吧？"
+“好一句颇有女人味的还击！”布赖斯评论道，“不过——这话里头没有恶意吧？你这口气——至多不过一天就消了吧？”
 
-"你爱怎么说就怎么说，"她答道，"我方才说了，我跟你没什么好说的——现在没有，往后也永远没有。"
+“你爱怎么说就怎么说，”她答道，“我方才说了，我跟你没什么好说的——现在没有，往后也永远没有。”
 
-"这可还两说着呢，"布赖斯说，"这话的弹性可大得很。不过眼下嘛——我走了！"
+“这可还两说着呢，”布赖斯说，“这话的弹性可大得很。不过眼下嘛——我走了！”
 
 ===Original===
 He walked out into the Close, and without as much as a backward look struck off across the sward in the direction in which, ten minutes before, he had sent the strange man. He had rooms in a quiet lane on the farther side of the Cathedral precinct, and his present intention was to go to them to leave his bag and make some further arrangements. He had no idea of leaving Wrychester—he knew of another doctor in the city who was badly in need of help: he would go to him—would tell him, if need be, why he had left Ransford. He had a multiplicity of schemes and ideas in his head, and he began to consider some of them as he stepped out of the Close into the ancient enclosure which all Wrychester folk knew by its time-honoured name of Paradise. This was really an outer court of the old cloisters; its high walls, half-ruinous, almost wholly covered with ivy, shut in an expanse of turf, liberally furnished with yew and cypress and studded with tombs and gravestones. In one corner rose a gigantic elm; in another a broken stairway of stone led to a doorway set high in the walls of the nave; across the enclosure itself was a pathway which led towards the houses in the southeast corner of the Close. It was a curious, gloomy spot, little frequented save by people who went across it rather than follow the gravelled paths outside, and it was untenanted when Bryce stepped into it. But just as he walked through the archway he saw Ransford. Ransford was emerging hastily from a postern door in the west porch—so hastily that Bryce checked himself to look at him. And though they were twenty yards apart, Bryce saw that Ransford's face was very pale, almost to whiteness, and that he was unmistakably agitated. Instantly he connected that agitation with the man who had come to the surgery door.
 
 ===Chinese===
-他步出教堂区，头也不回地穿过草坪，朝着十分钟前他指给那个陌生人的方向走去。他在大教堂辖区另一侧一条幽静的小巷里有住处，眼下的打算便是先回那儿放下提包，再作进一步的安排。他压根儿没打算离开赖彻斯特——他知道城里另有一位医生正急需帮手：他可以投奔此人——必要时，也不妨把离开兰斯福德的原委告诉人家。他脑子里装着一大堆盘算和主意；当他迈出教堂区、走进那片全赖彻斯特人世代口口相传、唤作「乐园」的古老围地时，便开始盘算起其中的几桩来。这片地方其实是古时回廊的一座外院；它高高的围墙已然半倾，几乎爬满了常春藤，围出一片草坪，其间紫杉与扁柏成荫，处处点缀着坟茔和墓碑。一个角落里耸着一棵巨大的榆树；另一个角落里，一道残破的石阶通向开在中殿高墙高处的一扇门；围地中央横穿着一条小径，通往教堂区东南角上的几座宅邸。这是一处古怪而幽暗的地方，平日里少有人至，只有那些宁可抄近路、不愿绕外面碎石小径的人才打这儿过。布赖斯走进去时，里头空无一人。可就在他穿过拱门的一刹那，他看见了兰斯福德。兰斯福德正匆匆从西门廊的一扇边门里出来——出来得那样急，惹得布赖斯不由得停下脚步看他。尽管两人相隔足有二十码远，布赖斯仍看出兰斯福德脸色惨白，白得几乎没有血色，而且分明是受了极大的震动。他当即把这份震动，与方才到诊室门前来的那个男人联系在了一起。
+
+他步出教堂区，头也不回地穿过草坪，朝着十分钟前他指给那个陌生人的方向走去。他在大教堂辖区另一侧一条幽静的小巷里有住处，眼下的打算便是先回那儿放下提包，再作进一步的安排。他压根儿没打算离开赖彻斯特——他知道城里另有一位医生正急需帮手：他可以投奔此人——必要时，也不妨把离开兰斯福德的原委告诉人家。他脑子里装着一大堆盘算和主意；当他迈出教堂区、走进那片全赖彻斯特人世代口口相传、唤作“乐园”的古老围地时，便开始盘算起其中的几桩来。这片地方其实是古时回廊的一座外院；它高高的围墙已然半倾，几乎爬满了常春藤，围出一片草坪，其间紫杉与扁柏成荫，处处点缀着坟茔和墓碑。一个角落里耸着一棵巨大的榆树；另一个角落里，一道残破的石阶通向开在中殿高墙高处的一扇门；围地中央横穿着一条小径，通往教堂区东南角上的几座宅邸。这是一处古怪而幽暗的地方，平日里少有人至，只有那些宁可抄近路、不愿绕外面碎石小径的人才打这儿过。布赖斯走进去时，里头空无一人。可就在他穿过拱门的一刹那，他看见了兰斯福德。兰斯福德正匆匆从西门廊的一扇边门里出来——出来得那样急，惹得布赖斯不由得停下脚步看他。尽管两人相隔足有二十码远，布赖斯仍看出兰斯福德脸色惨白，白得几乎没有血色，而且分明是受了极大的震动。他当即把这份震动，与方才到诊室门前来的那个男人联系在了一起。
 
 ===Original===
 "They've met!" mused Bryce, and stopped, staring after Ransford's retreating figure. "Now what is it in that man's mere presence that's upset Ransford? He looks like a man who's had a nasty, unexpected shock—a bad 'un!"
@@ -734,9 +738,10 @@ He walked out into the Close, and without as much as a backward look struck off 
 He remained standing in the archway, gazing after the retreating figure, until Ransford had disappeared within his own garden; still wondering and speculating, but not about his own affairs, he turned across Paradise at last and made his way towards the farther corner. There was a little wicket-gate there, set in the ivied wall; as Bryce opened it, a man in the working dress of a stonemason, whom he recognized as being one of the master-mason's staff, came running out of the bushes. His face, too, was white, and his eyes were big with excitement. And recognizing Bryce, he halted, panting.
 
 ===Chinese===
-"两人碰上了！"布赖斯暗自沉吟，停下脚步，目送兰斯福德的背影远去，"那么，那个人身上到底有什么，竟单凭露个面就把兰斯福德惊扰成这样？他瞧着就像一个猝不及防、挨了重重一下的人——挨了一记狠的！"
 
-他伫立在拱门下，望着那远去的身影，直到兰斯福德消失在自家的花园里；他仍是满腹狐疑、胡乱揣测——所想的却已不是自己的事——这才终于转身穿过「乐园」，朝远处那个角落走去。那儿有一道小角门，开在爬满常春藤的围墙上；布赖斯刚把门推开，一个身着石匠工作服的男人便从灌木丛里奔了出来——他认出这是总石匠手下的一个人。这人的脸也白得吓人，一双眼睛因激动而瞪得老大。他认出了布赖斯，便停下脚步，气喘吁吁。
+“两人碰上了！”布赖斯暗自沉吟，停下脚步，目送兰斯福德的背影远去，“那么，那个人身上到底有什么，竟单凭露个面就把兰斯福德惊扰成这样？他瞧着就像一个猝不及防、挨了重重一下的人——挨了一记狠的！”
+
+他伫立在拱门下，望着那远去的身影，直到兰斯福德消失在自家的花园里；他仍是满腹狐疑、胡乱揣测——所想的却已不是自己的事——这才终于转身穿过“乐园”，朝远处那个角落走去。那儿有一道便门，开在爬满常春藤的围墙上；布赖斯刚把门推开，一个身着石匠工作服的男人便从灌木丛里奔了出来——他认出这是首席石匠手下的一个人。这人的脸也白得吓人，一双眼睛因激动而瞪得老大。他认出了布赖斯，便停下脚步，气喘吁吁。
 
 ===Original===
 "What is it, Varner?" asked Bryce calmly. "Something happened?"
@@ -754,19 +759,19 @@ Bryce seized Varner's arm and gave it a shake.
 "You saw him—thrown!" he exclaimed. "Thrown—down there? Impossible, man!"
 
 ===Chinese===
-"出什么事了，瓦纳（Varner）？"布赖斯镇定地问，"出了什么事？"
+“出什么事了，瓦纳（Varner）？”布赖斯镇定地问，“出了什么事？”
 
 那人抬手在额上抹了一把，仿佛还有些发懵，然后竖起拇指朝肩后一指。
 
-"一个人！"他喘着粗气说，"圣赖瑟阶梯（St. Wrytha's Stair）脚下，医生。死了——就算没死，也差不多了。我亲眼看见的！"
+“一个人！”他喘着粗气说，“圣赖莎阶梯（St. Wrytha's Stair）脚下，医生。死了——就算没死，也差不多了。我亲眼看见的！”
 
 布赖斯一把抓住瓦纳的胳膊，摇了摇。
 
-"你看见——什么了？"他追问。
+“你看见——什么了？”他追问。
 
-"看见他——摔下来。不——是被人扔下来的！"瓦纳喘着气说，"有人——看不清是谁——把他从上头那扇门里直直地扔了出来！他一个跟头翻过台阶——啪地一声摔下来！"布赖斯越过紫杉和扁柏的树梢，望向瓦纳所指的、高侧窗层上的那扇门——一道低矮的敞开拱门，须得沿着那道半已倾圮的石阶才能上去。那门离地面少说也有四十英尺。
+“看见他——摔下来。不——是被人扔下来的！”瓦纳喘着气说，“有人——看不清是谁——把他从上头那扇门里直直地扔了出来！他一个跟头翻过台阶——啪地一声摔下来！”布赖斯越过紫杉和扁柏的树梢，望向瓦纳所指的、高侧窗层上的那扇门——一道低矮的敞开拱门，须得沿着那道半已倾圮的石阶才能上去。那门离地面少说也有四十英尺。
 
-"你是说——你看见他被人扔了下来！"他失声道，"扔下来——从那上头？不可能，老兄！"
+“你是说——你看见他被人扔了下来！”他失声道，“扔下来——从那上头？不可能，老兄！”
 
 ===Original===
 "Tell you I saw it!" asserted Varner doggedly. "I was looking at one of those old tombs yonder—somebody wants some repairs doing—and the jackdaws were making such a to-do up there by the roof I glanced up at them. And I saw this man thrown through that door—fairly flung through it! God!—do you think I could mistake my own eyes?"
@@ -784,19 +789,19 @@ Bryce pushed him towards the bushes by which they were standing.
 "Take me to him," he said. "Come on!"
 
 ===Chinese===
-"我告诉你，我亲眼瞧见的！"瓦纳倔强地坚持道，"我原在打量那边一座古墓——有人要请人修一修——那帮寒鸦在屋顶那头闹得厉害，我就抬头瞅了它们一眼。这一瞅不要紧，我就瞧见这个人被从那扇门里扔了出来——实打实地给抛了出来！老天——你以为我会看错自己的眼睛不成？"
+“我告诉你，我亲眼瞧见的！”瓦纳倔强地坚持道，“我原在打量那边一座古墓——有人要请人修一修——那帮寒鸦在屋顶那头闹得厉害，我就抬头瞅了它们一眼。这一瞅不要紧，我就瞧见这个人被从那扇门里扔了出来——实打实地给抛了出来！老天——你以为我会看错自己的眼睛不成？”
 
-"你看清是谁扔的他了吗？"布赖斯问。
+“你看清是谁扔的他了吗？”布赖斯问。
 
-"没有；我瞧见一只手——就一眨眼的工夫，在那门沿边上——一闪而过，"瓦纳答道，"我那会儿只顾着看他了！他在门外那级台阶上晃了一晃，翻了个身，惨叫了一声——那声音这会儿还在我耳朵里！——就摔在下头石板上了。"
+“没有；我瞧见一只手——就一眨眼的工夫，在那门沿边上——一闪而过，”瓦纳答道，“我那会儿只顾着看他了！他在门外那级台阶上晃了一晃，翻了个身，惨叫了一声——那声音这会儿还在我耳朵里！——就摔在下头石板上了。”
 
-"多久以前的事？"布赖斯追问。
+“多久以前的事？”布赖斯追问。
 
-"五六分钟，"瓦纳说，"我冲到他跟前——一直尽力施救。可我看出来没救了，就跑去叫人——"
+“五六分钟，”瓦纳说，“我冲到他跟前——一直尽力施救。可我看出来没救了，就跑去叫人——”
 
 布赖斯把他朝两人身旁的灌木丛一推。
 
-"带我去，"他说，"走！"
+“带我去，”他说，“走！”
 
 ===Original===
 Varner turned back, making a way through the cypresses. He led Bryce to the foot of the great wall of the nave. There in the corner formed by the angle of nave and transept, on a broad pavement of flagstones, lay the body of a man crumpled up in a curiously twisted position. And with one glance, even before he reached it, Bryce knew what body it was—that of the man who had come, shyly and furtively, to Ransford's door.
@@ -812,13 +817,13 @@ The mason bent down and looked, half-curiously, half-fearfully, at the dead man.
 ===Chinese===
 瓦纳转身在前，从扁柏丛中蹚出一条路来。他把布赖斯领到中殿那面大墙的墙根下。就在中殿与耳堂交汇而成的那个角落里，一片宽阔的石板铺地上，蜷着一具男人的尸体，身子扭曲得怪异而离奇。布赖斯只消一眼——还没走到跟前便已认出这是谁：正是方才那个怯生生、鬼鬼祟祟地上兰斯福德家门的人。
 
-"瞧！"瓦纳忽然指着叫道，"他动了！"
+“瞧！”瓦纳忽然指着叫道，“他动了！”
 
-布赖斯的目光正死死钉在那具扭曲的身躯上，只见它微微一动，随即又像那动静刚起时一样，骤然松垮下来。接着便是死寂。"完了！"他低声道，"人死了！我不用碰他就能打包票。死透了！"他一边说，一边走到尸体旁，单膝跪下，"他的脖子断了。"
+布赖斯的目光正死死钉在那具扭曲的身躯上，只见它微微一动，随即又像那动静刚起时一样，骤然松垮下来。接着便是死寂。“完了！”他低声道，“人死了！我不用碰他就能打包票。死透了！”他一边说，一边走到尸体旁，单膝跪下，“他的脖子断了。”
 
 石匠弯下腰，半是好奇、半是害怕地端详着死人。然后他抬头望上去——望向他们头顶高处、开在墙上的那扇敞着的门。
 
-"那一跤摔得可真够呛啊，先生，"他说，"他落下来时劲儿那么大。您肯定他已经没救了吗？"
+“那一跤摔得可真够呛啊，先生，”他说，“他落下来时劲儿那么大。您肯定他已经没救了吗？”
 
 ===Original===
 "He died just as we came up," answered Bryce. "That movement we saw was the last effort—involuntary, of course. Look here, Varner!—you'll have to get help. You'd better fetch some of the cathedral people—some of the vergers. No!" he broke off suddenly, as the low strains of an organ came from within the great building. "They're just beginning the morning service—of course, it's ten o'clock. Never mind them—go straight to the police. Bring them back—I'll stay here."
@@ -826,9 +831,9 @@ The mason bent down and looked, half-curiously, half-fearfully, at the dead man.
 The mason turned off towards the gateway of the Close, and while the strains of the organ grew louder, Bryce bent over the dead man, wondering what had really happened. Thrown from an open doorway in the clerestory over St. Wrytha's Stair?—it seemed almost impossible! But a sudden thought struck him: supposing two men, wishing to talk in privacy unobserved, had gone up into the clerestory of the Cathedral—as they easily could, by more than one door, by more than one stair—and supposing they had quarrelled, and one of them had flung or pushed the other through the door above—what then? And on the heels of that thought hurried another—this man, now lying dead, had come to the surgery, seeking Ransford, and had subsequently gone away, presumably in search of him, and Bryce himself had just seen Ransford, obviously agitated and pale of cheek, leaving the west porch; what did it all mean? what was the apparently obvious inference to be drawn? Here was the stranger dead—and Varner was ready to swear that he had seen him thrown, flung violently, through the door forty feet above. That was—murder! Then—who was the murderer?
 
 ===Chinese===
-"我们赶过来的时候，他才咽的气，"布赖斯答道，"我们看见的那一下动静，是最后的挣扎——当然是不由自主的。听我说，瓦纳！——你得去叫人来帮把手。你最好去叫几位大教堂的人——几位教堂司事来。不！"他蓦地改口，此时那座大建筑里正传来一阵低沉的管风琴声，"他们刚开始做晨祷——可不是嘛，十点了。别去麻烦他们了——直接去报警。把他们带来——我留在这儿。"
+“我们赶过来的时候，他才咽的气，”布赖斯答道，“我们看见的那一下动静，是最后的挣扎——当然是不由自主的。听我说，瓦纳！——你得去叫人来帮把手。你最好去叫几位大教堂的人——几位教堂司事来。不！”他蓦地改口，此时那座大建筑里正传来一阵低沉的管风琴声，“他们刚开始做晨祷——可不是嘛，十点了。别去麻烦他们了——直接去报警。把他们带来——我留在这儿。”
 
-石匠转身朝教堂区的大门跑去。管风琴的乐声愈来愈响，布赖斯俯身看着死者，心里琢磨着方才究竟出了什么事。被人从圣赖瑟阶梯上方、高侧窗层那扇敞开的门里扔出来？——这简直近乎不可能！可一个念头猛地攫住了他：倘若有两个男人，图个无人窥见的清静地方密谈，便一同上了大教堂的高侧窗层——这事他们轻而易举便做得到，上去的门不止一道，楼梯也不止一条——倘若两人在上头起了争执，其中一个把另一个从那扇门里扔了、或是推了下去——那会怎样？这个念头刚起，另一个念头便紧跟着涌了上来——眼前这具死尸，方才到过诊室，找的是兰斯福德，随后便离开了，想必是去找他了；而他布赖斯，刚刚才亲眼瞧见兰斯福德从西门廊出来，面色惨白、分明受了极大的震动；这一切意味着什么？显而易见可作的推论又是什么？如今这陌生人死了——而瓦纳敢起誓说他亲眼看见他是被人从四十英尺高空的门里、狠狠地扔下来的。那么——这是谋杀！既如此——凶手又是谁？
+石匠转身朝教堂区的大门跑去。管风琴的乐声愈来愈响，布赖斯俯身看着死者，心里琢磨着方才究竟出了什么事。被人从圣赖莎阶梯上方、高侧窗层那扇敞开的门里扔出来？——这简直近乎不可能！可一个念头猛地攫住了他：倘若有两个男人，图个无人窥见的清静地方密谈，便一同上了大教堂的高侧窗层——这事他们轻而易举便做得到，上去的门不止一道，楼梯也不止一条——倘若两人在上头起了争执，其中一个把另一个从那扇门里扔了、或是推了下去——那会怎样？这个念头刚起，另一个念头便紧跟着涌了上来——眼前这具死尸，方才到过诊室，找的是兰斯福德，随后便离开了，想必是去找他了；而他布赖斯，刚刚才亲眼瞧见兰斯福德从西门廊出来，面色惨白、分明受了极大的震动；这一切意味着什么？显而易见可作的推论又是什么？如今这陌生人死了——而瓦纳敢起誓说他亲眼看见他是被人从四十英尺高空的门里、狠狠地扔下来的。那么——这是谋杀！既如此——凶手又是谁？
 
 ===Original===
 Bryce looked carefully and narrowly around him. Now that Varner had gone away, there was not a human being in sight, nor anywhere near, so far as he knew. On one side of him and the dead man rose the grey walls of nave and transept; on the other, the cypresses and yews rising amongst the old tombs and monuments. Assuring himself that no one was near, no eye watching, he slipped his hand into the inner breast pocket of the dead man's smart morning coat. Such a man must carry papers—papers would reveal something. And Bryce wanted to know anything—anything that would give information and let him into whatever secret there might be between this unlucky stranger and Ransford.
@@ -854,17 +859,17 @@ Mitchington, a sharp-eyed, dark-complexioned man, quick of movement, nodded, and
 "Sort of gallery, that runs all round the nave," replied Varner. "Clerestory gallery—that's what it is. People can go up there and walk around—lots of 'em do—tourists, you know. There's two or three ways up to it—staircases in the turrets."
 
 ===Chinese===
-"死了！"他压低了声音说，"我们赶到时刚咽的气。摔散了架——我是说，全碎了——颈椎和脊椎肯定都断了。瓦纳把他看见的，都告诉你了吧。"
+“死了！”他压低了声音说，“我们赶到时刚咽的气。摔散了架——我是说，全碎了——颈椎和脊椎肯定都断了。瓦纳把他看见的，都告诉你了吧。”
 
 米钦顿是个目光锐利、肤色黝黑、动作利落的人，他点了点头，朝尸体看了一眼，便抬头望向他们头顶高处那扇敞着的门。
 
-"就是那扇门？"他转向瓦纳问，"而且——当时就开着？"
+“就是那扇门？”他转向瓦纳问，“而且——当时就开着？”
 
-"那扇门向来是开着的，"瓦纳答道，"起码据我所知，今年开春以来，它就一直这么开着。"
+“那扇门向来是开着的，”瓦纳答道，“起码据我所知，今年开春以来，它就一直这么开着。”
 
-"门后头是什么地方？"米钦顿问。
+“门后头是什么地方？”米钦顿问。
 
-"是一道回廊，沿着中殿四面兜转过去，"瓦纳答道，"高侧窗层的回廊——就是这么个所在。人能上去，在上头溜达——好些人都上去过——你知道的，那些游客。上去的路有两三条——就在那些塔楼里的楼梯。"
+“是一道回廊，沿着中殿四面兜转过去，”瓦纳答道，“高侧窗层的回廊——就是这么个所在。人能上去，在上头溜达——好些人都上去过——你知道的，那些游客。上去的路有两三条——就在那些塔楼里的楼梯。”
 
 ===Original===
 Mitchington turned to one of the two constables who had followed him.
@@ -880,9 +885,9 @@ But he was to know something before that. He opened the door of the surgery sudd
 ===Chinese===
 米钦顿转向跟着他同来的两名巡警中的一个。
 
-"让瓦纳领你上去，"他说，"脚步放轻些——别弄出动静——晨祷刚开始。什么人也别说——只管悄悄上去，沿着那道回廊四处瞧瞧，尤其是那扇门附近——再回来。"石匠和巡警走开之后，他又低头看了看死者。"是个外乡人，我猜，医生——多半是个游客。可是——被人扔下来的！那个叫瓦纳的把话说得死死的。这看上去像是桩命案。"
+“让瓦纳领你上去，”他说，“脚步放轻些——别弄出动静——晨祷刚开始。什么人也别说——只管悄悄上去，沿着那道回廊四处瞧瞧，尤其是那扇门附近——再回来。”石匠和巡警走开之后，他又低头看了看死者。“是个外乡人，我猜，医生——多半是个游客。可是——被人扔下来的！那个叫瓦纳的把话说得死死的。这看上去像是桩命案。”
 
-"嗳，这还用说！"布赖斯一口咬定，"这案子你们得好好深究一番。可大教堂里头简直就是个兔穴迷宫，把人从那扇门里扔下去的家伙，无疑早就摸清了怎样才能悄没声息地溜走。现在嘛，你们当然得把尸体移到停尸房去——不过先容我去把兰斯福德医生叫来。移尸之前，我希望除我之外再有位医生过目一下他——我五分钟内就把他带来。"
+“嗳，这还用说！”布赖斯一口咬定，“这案子你们得好好深究一番。可大教堂里头简直就是个兔穴迷宫，把人从那扇门里扔下去的家伙，无疑早就摸清了怎样才能悄没声息地溜走。现在嘛，你们当然得把尸体移到停尸房去——不过先容我去把兰斯福德医生叫来。移尸之前，我希望除我之外再有位医生过目一下他——我五分钟内就把他带来。”
 
 他转身穿过灌木丛，一出教堂区，便朝那座——不到二十分钟前他才离开的——宅子，越过草坪飞奔而去。他一边跑，心里只有一个念头——他要亲眼看着兰斯福德与这具死尸照面——要盯着他，观察他，看他的脸色，看他的举止。到那时，他布赖斯便会知道——一些事。
 
@@ -900,13 +905,14 @@ Bryce affected to have seen nothing.
 “I came to fetch you,” he answered. “There’s been an accident in Paradise—man fallen from that door at the head of St. Wrytha’s Stair. I wish you’d come—but I may as well tell you that he’s past help—dead!”
 
 ===Chinese===
+
 在兰斯福德察觉到布赖斯存在的这几秒钟里，布赖斯飞快却又仔仔细细地打量了一番他这位前任东家。兰斯福德分明被什么事惊扰得心神不宁，这再清楚不过了：他脸色依旧苍白，嘴里喃喃自语，一只攥紧的拳头不住地捶着另一只摊开的手掌——一言以蔽之，他那副模样，活像个猝然间被某种可怕的难题逼到眼前的人。待布赖斯看了个够，轻轻地咳嗽了一声，他竟猛地一激灵，那神态分明透出：他的神经已然绷到了极点。
 
 “什么事？——你在那儿做什么？”他近乎厉声地问，“你这般闯进来是什么意思？”
 
 布赖斯装出一副什么也没看见的样子。
 
-“我来叫您的，”他答道，“「乐园」里出了事——有个人从圣赖莎楼梯（St. Wrytha’s Stair）顶上那道门那儿摔了下来。希望您能去一趟——不过我不妨直说，他已经没救了——死了！”
+“我来叫您的，”他答道，““乐园”里出了事——有个人从圣赖莎阶梯顶上那道门那儿摔了下来。希望您能去一趟——不过我不妨直说，他已经没救了——死了！”
 
 ===Original===
 “Dead! A man?” exclaimed Ransford. “What man? A workman?”
@@ -918,13 +924,14 @@ Bryce had already made up his mind about telling Ransford of the stranger’s ca
 Ransford, who had turned to his desk to master himself, looked round with a sudden sharp glance—and for the moment Bryce was taken aback. For he had condemned Ransford—and yet that glance was one of apparently genuine surprise, a glance which almost convinced him, against his will, against only too evident facts, that Ransford was hearing of the Paradise affair for the first time.
 
 ===Chinese===
+
 “死了！一个人？”兰斯福德失声道，“什么人？是个工人吗？”
 
 那个陌生人先前到诊室来找过兰斯福德一事，布赖斯已经拿定了主意，暂不告诉兰斯福德。他什么也不会说——至少眼下不会。那次的拜访除了他自己，不大可能有第二个人知晓：诊室的侧门外面有一片灌木丛，恰好将它与教堂区遮隔开来；极不可能有过路的人瞧见那人来过又离去。不——他要把这条情报秘而不宣，留待日后派上更好的用场。
 
 “不是工人——也不是本城人——是个外乡客，”他答道，“看样子是个殷实的游客。身材瘦削、上了年纪——头发花白。”
 
-兰斯福德原本转身向着书桌好让自己镇定下来，这时却猛然回头，目光锐利地一扫——布赖斯一时竟有些猝不及防。因为他已经在心里给兰斯福德定了罪——然而那一眼，分明是一种再真切不过的惊讶；这一眼几乎要说服他——有违他的本意、也有违那些再清楚不过的事实——兰斯福德竟是头一回听闻「乐园」这桩事。
+兰斯福德原本转身向着书桌好让自己镇定下来，这时却猛然回头，目光锐利地一扫——布赖斯一时竟有些猝不及防。因为他已经在心里给兰斯福德定了罪——然而那一眼，分明是一种再真切不过的惊讶；这一眼几乎要说服他——有违他的本意、也有违那些再清楚不过的事实——兰斯福德竟是头一回听闻“乐园”这桩事。
 
 ===Original===
 “An elderly man—grey-haired—slightly built?” said Ransford. “Dark clothes—silk hat?”
@@ -936,13 +943,14 @@ Ransford, who had turned to his desk to master himself, looked round with a sudd
 He had fully recovered his self-possession by that time, and he led the way from the surgery and across the Close as if he were going on an ordinary professional visit. He kept silence as they walked rapidly towards Paradise, and Bryce was silent, too. He had studied Ransford a good deal during their two years’ acquaintanceship, and he knew Ransford’s power of repressing and commanding his feelings and concealing his thoughts. And now he decided that the look and start which he had at first taken to be of the nature of genuine astonishment were cunningly assumed, and he was not surprised when, having reached the group of men gathered around the body, Ransford showed nothing but professional interest.
 
 ===Chinese===
+
 “上了年纪——头发花白——身材瘦削？”兰斯福德说，“深色衣服——丝织礼帽？”
 
 “正是，”布赖斯答道，这会儿他颇为吃惊，“您认识他？”
 
 “方才我看见这么个人走进大教堂，”兰斯福德答道，“确实是个生面孔。那就走吧。”
 
-此时他已完全恢复了镇定，便领头走出诊室，穿过教堂区，那神态仿佛是去应一桩寻常的出诊。他快步朝「乐园」走去，一路一言不发；布赖斯也默不作声。两年的相处下来，他对兰斯福德早已多有揣摩，深知兰斯福德克制、驾驭自己情绪、掩藏心思的本事。于是他此刻断定：自己起初当作真情惊讶的那副神情和那一激灵，其实是煞费苦心装出来的；及至他们走到围着尸首的那群人跟前，兰斯福德脸上只流露出一种医生的职业关切，他便也丝毫不觉意外了。
+此时他已完全恢复了镇定，便领头走出诊室，穿过教堂区，那神态仿佛是去应一桩寻常的出诊。他快步朝“乐园”走去，一路一言不发；布赖斯也默不作声。两年的相处下来，他对兰斯福德早已多有揣摩，深知兰斯福德克制、驾驭自己情绪、掩藏心思的本事。于是他此刻断定：自己起初当作真情惊讶的那副神情和那一激灵，其实是煞费苦心装出来的；及至他们走到围着尸首的那群人跟前，兰斯福德脸上只流露出一种医生的职业关切，他便也丝毫不觉意外了。
 
 ===Original===
 “Have you done anything towards finding out who this unfortunate man is?” asked Ransford, after a brief examination, as he turned to Mitchington. “Evidently a stranger—but he probably has papers on him.”
@@ -956,7 +964,7 @@ Mitchington looked at Bryce.
 “Haven’t you told Dr. Ransford how it was?” he asked.
 
 ===Chinese===
-“这不幸的人是谁，你们可曾着手查过？”兰斯福德草草验过之后，转向米钦顿探长（Inspector Mitchington）问道，“分明是个外乡客——不过他身上多半带着证件。”
+“这不幸的人是谁，你们可曾着手查过？”兰斯福德草草验过之后，转向米钦顿探长问道，“分明是个外乡客——不过他身上多半带着证件。”
 
 “他身上什么也没有——除了一只钱袋，里头钱还不少，”米钦顿答道，“他身上的口袋我亲自翻过了：一片纸屑也没有——连一封旧信都没有。不过他分明是个游客之类的人物，那么昨夜多半在城里住过，我这就去各家旅馆打听打听。”
 
@@ -978,7 +986,7 @@ Ransford’s cheek flushed, and he was unable to repress a slight start. He look
 Ransford was watching Varner with a set, concentrated look.
 
 ===Chinese===
-“没有，”布赖斯答道。他瞟了兰斯福德一眼，又朝瓦纳（Varner）示意——瓦纳是同警察一道回来的，这会儿正站在一旁。“他不是摔下来的，”他紧盯着兰斯福德接着说，“他是被人狠狠地从那道门里摔出来的。这位瓦纳亲眼看见了。”
+“没有，”布赖斯答道。他瞟了兰斯福德一眼，又朝瓦纳示意——瓦纳是同警察一道回来的，这会儿正站在一旁。“他不是摔下来的，”他紧盯着兰斯福德接着说，“他是被人狠狠地从那道门里摔出来的。这位瓦纳亲眼看见了。”
 
 兰斯福德脸颊一红，忍不住微微一激灵。他望向那个石匠。
 
@@ -1026,7 +1034,7 @@ This was precisely what Bryce desired—he was already anxious to acquire all th
 
 “那我就过去一趟，”米钦顿说，“您要是愿意，就一块儿来吧，布赖斯医生。”
 
-这正中布赖斯下怀——他正急于一股脑儿地把能打听到的情报都弄到手。他便随探长穿过街去，来到那家古雅的老派客栈；这客栈几乎占去了名叫周一集市（Monday Market）的那个小广场的一整边。两人走进院子，只见米特旅馆的女主人帕廷利太太（Mrs. Partingley）正从一扇弓形凸窗里朝外张望——这扇窗子在驿车盛行的年代原是当作外吧台用的。布赖斯一看便知，她已经听说了这消息。
+这正中布赖斯下怀——他正急于一股脑儿地把能打听到的情报都弄到手。他便随探长穿过街去，来到那家古雅的老派客栈；这客栈几乎占去了名叫周一集市（Monday Market）的那个小广场的一整边。两人走进院子，只见米特旅馆的女主人帕丁利太太（Mrs. Partingley）正从一扇弓形凸窗里朝外张望——这扇窗子在驿车盛行的年代原是当作外吧台用的。布赖斯一看便知，她已经听说了这消息。
 
 “这是怎么回事，米钦顿先生？”她隔着那鹅卵石铺的院子，朝走近来的两人问道，“有人进来报信说，有位先生、一位外乡客出了事——但愿不是我们店里住着的那两位中的一位吧？”
 
@@ -1048,7 +1056,7 @@ Mrs. Partingley uttered another exclamation of distress and astonishment, liftin
 
 “人已经没了，太太，”米钦顿面色凝重地答道，“我们要弄清楚他是谁。您有他的姓名吗——还有那位先生的姓名？”
 
-帕廷利太太又发出一声又惊又痛的叫唤，惊恐地扬起她那双丰腴的手。可她那做买卖的精明劲儿丝毫未减，赶紧取来一本大大的旅客登记簿，摊开在两位来客面前。
+帕丁利太太又发出一声又惊又痛的叫唤，惊恐地扬起她那双丰腴的手。可她那做买卖的精明劲儿丝毫未减，赶紧取来一本大大的旅客登记簿，摊开在两位来客面前。
 
 ===Original===
 “There it is!” she said, pointing to the two last entries. “That’s the short gentleman’s name—Mr. John Braden, London. And that’s the tall one’s—Mr. Christopher Dellingham—also London. Tourists, of course—we’ve never seen either of them before.”
@@ -1060,11 +1068,11 @@ Mrs. Partingley uttered another exclamation of distress and astonishment, liftin
 “Saxonsteade, eh?” remarked Mitchington. “Did he say anything about his reasons for going there?”
 
 ===Chinese===
-“这不是嘛！”她指着最末尾的两条登记说，“这位矮个先生的名字——约翰·布雷登先生（Mr. John Braden，真名约翰·布雷克 John Brake），伦敦人。那位高个的——克里斯托弗·德林厄姆先生（Mr. Christopher Dellingham）——也是伦敦人。当然是游客——这两位我们以前都没见过。”
+“这不是嘛！”她指着最末尾的两条登记说，“这位矮个先生的名字——约翰·布雷登先生（Mr. John Braden，真名约翰·布雷克 John Brake），伦敦人。那位高个的——克里斯托弗·德灵厄姆先生（Mr. Christopher Dellingham）——也是伦敦人。当然是游客——这两位我们以前都没见过。”
 
-“您说他们是一块儿来的，帕廷利太太？”米钦顿问，“那是什么时候的事？”
+“您说他们是一块儿来的，帕丁利太太？”米钦顿问，“那是什么时候的事？”
 
-“昨儿晚饭前，”女主人答道，“他们显然是搭伦敦那班车来的——那班车六点四十到，您是知道的。他们一道上这儿来，一道用的晚餐，又一道消磨了一个晚上。我们自然当他们是要好的朋友。可今儿早上他们没一块儿出门，虽说早饭是在一块儿吃的。早饭过后，德林厄姆先生向我打听去老庄园磨坊（the old Manor Mill）怎么走，便动身往那边去了——我是这么估摸的。布雷登先生呢，在屋里磨蹭了一阵，翻着我借给他的一本本地行名录；过了一会儿，他问我今儿下午能不能雇一辆轻便马车，载他出去到萨克森斯蒂德（Saxonsteade）。我自然说可以，他便定下两点半把车备好。随后他也出了门，穿过集市往大教堂那边去了。这些个，”帕廷利太太总结道，“差不多就是我所知道的全部了，两位先生。”
+“昨儿晚饭前，”女主人答道，“他们显然是搭伦敦那班车来的——那班车六点四十到，您是知道的。他们一道上这儿来，一道用的晚餐，又一道消磨了一个晚上。我们自然当他们是要好的朋友。可今儿早上他们没一块儿出门，虽说早饭是在一块儿吃的。早饭过后，德灵厄姆先生向我打听去老庄园磨坊（the old Manor Mill）怎么走，便动身往那边去了——我是这么估摸的。布雷登先生呢，在屋里磨蹭了一阵，翻着我借给他的一本本地行名录；过了一会儿，他问我今儿下午能不能雇一辆轻便马车，载他出去到萨克森斯蒂德（Saxonsteade）。我自然说可以，他便定下两点半把车备好。随后他也出了门，穿过集市往大教堂那边去了。这些个，”帕丁利太太总结道，“差不多就是我所知道的全部了，两位先生。”
 
 “萨克森斯蒂德，嗯？”米钦顿说，“他有没有说起上那儿去的缘由？”
 
@@ -1082,9 +1090,9 @@ Bryce turned to see a tall, broad-shouldered, bearded man pass the window—the 
 
 “他没跟您说他找公爵有什么事？”米钦顿问。
 
-“一个字也没说！”女主人道，“嗳，没的事！——就那么一句，再没别的。不过——德林厄姆先生来了。”
+“一个字也没说！”女主人道，“嗳，没的事！——就那么一句，再没别的。不过——德灵厄姆先生来了。”
 
-布赖斯回过头，只见一个高个子、宽肩膀、蓄着胡须的男人从窗前走过——门一开，他走了进来，满眼探询地打量着探长。他随即转向帕廷利太太。
+布赖斯回过头，只见一个高个子、宽肩膀、蓄着胡须的男人从窗前走过——门一开，他走了进来，满眼探询地打量着探长。他随即转向帕丁利太太。
 
 ===Original===
 “I hear there’s been an accident to that gentleman I came in with last night?” he said. “Is it anything serious? Your ostler says—”
@@ -1120,15 +1128,15 @@ Mr. Dellingham looked at the landlady.
 “I should like to see whatever he had,” said Mitchington. “We’d better examine his room, Mrs. Partingley.”
 
 ===Chinese===
-“老天爷保佑！没了？您不是说着玩的吧！”德林厄姆先生失声叫道，“哎呀，哎呀！这我可帮不上忙——对他简直一无所知，素昧平生。倒是个讨人喜欢、见闻广博的人——看样子在国外走过不少地方。不过有一点我倒可以告诉你们，”他接着说，像是蓦地想起一桩事，“我听他的口气，才刚回到英格兰——实际上，这会儿我细想，他确实是这么说的来着。在车上他随口讲了一句英格兰风光如何宜人，您知道吧？——我便觉着他刚从一个树木、篱笆、绿野都不大见得着的国度回来。可——您要是想知道他是谁，警官，何不搜搜他身上？他身上总该带着证件、名片什么的。”
+“老天爷保佑！没了？您不是说着玩的吧！”德灵厄姆先生失声叫道，“哎呀，哎呀！这我可帮不上忙——对他简直一无所知，素昧平生。倒是个讨人喜欢、见闻广博的人——看样子在国外走过不少地方。不过有一点我倒可以告诉你们，”他接着说，像是蓦地想起一桩事，“我听他的口气，才刚回到英格兰——实际上，这会儿我细想，他确实是这么说的来着。在车上他随口讲了一句英格兰风光如何宜人，您知道吧？——我便觉着他刚从一个树木、篱笆、绿野都不大见得着的国度回来。可——您要是想知道他是谁，警官，何不搜搜他身上？他身上总该带着证件、名片什么的。”
 
 “我们搜过了，”米钦顿答道，“他身上一张纸、一封信，连一张名片都没有。”
 
-德林厄姆先生望向女主人。
+德灵厄姆先生望向女主人。
 
 “我的天！”他说，“稀奇！可他有一只手提箱，或是诸如此类的东西——挺轻巧的——是他自己从火车站拎来的。没准在那里头——”
 
-“我想看看他的随身物品，”米钦顿说，“我们最好查一查他的房间，帕廷利太太。”
+“我想看看他的随身物品，”米钦顿说，“我们最好查一查他的房间，帕丁利太太。”
 
 ===Original===
 Bryce presently followed the landlady and the inspector upstairs—Mr. Dellingham followed him. All four went into a bedroom which looked out on Monday Market. And there, on a side-table, lay a small leather suitcase, one which could easily be carried, with its upper half thrown open and back against the wall behind.
@@ -1140,9 +1148,9 @@ The landlady, Mr. Dellingham and Bryce stood silently by while the inspector exa
 He deftly examined the various articles as he took them out, and in the end shook his head.
 
 ===Chinese===
-布赖斯随即跟着女主人和探长上了楼——德林厄姆先生跟在他后头。四个人走进一间朝向周一集市的卧室。只见那儿的一张边桌上放着一只小小的皮手提箱，拎起来毫不费劲，上半截掀开着，朝身后的墙壁翻倒过去。
+布赖斯随即跟着女主人和探长上了楼——德灵厄姆先生跟在他后头。四个人走进一间朝向周一集市的卧室。只见那儿的一张边桌上放着一只小小的皮手提箱，拎起来毫不费劲，上半截掀开着，朝身后的墙壁翻倒过去。
 
-女主人、德林厄姆先生和布赖斯默不作声地站在一旁，看探长查验这间房里唯一的这件行李。能看的东西少得可怜——那位客人带来的盥洗杂物都摊在梳妆台上——刷子、梳子、一盒剃刀之类。米钦顿一边从手提箱里往外取东西，一边朝他们侧过脸点了点头。
+女主人、德灵厄姆先生和布赖斯默不作声地站在一旁，看探长查验这间房里唯一的这件行李。能看的东西少得可怜——那位客人带来的盥洗杂物都摊在梳妆台上——刷子、梳子、一盒剃刀之类。米钦顿一边从手提箱里往外取东西，一边朝他们侧过脸点了点头。
 
 “有一桩我一眼就留意到了，”他说，“我想几位先生也注意到了。这些东西全是新的！这只手提箱没用多久——瞧，皮子几乎没磨过——梳妆台上那些也是新的。这里头的物件看着也是新的。东西不多，您瞧——他显然没打算久住。多一条裤子——几件衬衣——袜子——硬领——领带——拖鞋——手帕——差不多就这些。头一件事，就是瞧瞧这些衣物上有没有姓名或姓名缩写。”
 
@@ -1160,11 +1168,11 @@ He deftly examined the various articles as he took them out, and in the end shoo
 ===Chinese===
 “没姓名——没缩写，”他说，“可您瞧这儿——几位先生瞧见这些硬领是在哪儿买的了吗？半打，装在一只盒子里。巴黎！这不——领子内侧印着店家的名字，跟英格兰一个样。阿里斯蒂德·皮若尔（Aristide Pujol），卡普西纳街（Rue des Capucines）八十二号。而且——瞧这成色——我敢说这些衬衣也是在那儿买的——手帕也是——领带也是——都带着一股外国味儿。这没准是条线索——要是在英格兰查不出，兴许能在法国查出他的来历。说不定他是个法国人。”
 
-“我敢发誓他绝不是！”德林厄姆先生叫道，“不管他离开英格兰多久，那北部口音可一点没丢！他是北部人——约克郡（Yorkshire）还是兰开郡（Lancashire）的，我敢打赌。绝不是法国人，警官——他才不是！”
+“我敢发誓他绝不是！”德灵厄姆先生叫道，“不管他离开英格兰多久，那北部口音可一点没丢！他是北部人——约克郡（Yorkshire）还是兰开郡（Lancashire）的，我敢打赌。绝不是法国人，警官——他才不是！”
 
 “唉，不管怎样，这儿是没什么证件文书了，”这会儿已经把手提箱倒空的米钦顿说，“没有一样能证明他是谁。您瞧，这儿的纸张之类就只这本旧书——什么来着——《巴索普志》（History of Barthorpe）。”
 
-“在车上他给我看过这本，”德林厄姆先生说道，“我对古物和考古一向有兴趣，谁跟我处得稍久便会发觉这一点。我们聊起了这类事，他便掏出那本书，颇为得意地告诉我，这是他在伦敦哪条街上一个书摊上淘来的，花了一先令六便士。依我看，”他若有所思地补了一句，“吸引他的不过是那老旧的牛皮装帧和钢刻的卷首插图罢了——他肯定对古物没什么大见识。”
+“在车上他给我看过这本，”德灵厄姆先生说道，“我对古物和考古一向有兴趣，谁跟我处得稍久便会发觉这一点。我们聊起了这类事，他便掏出那本书，颇为得意地告诉我，这是他在伦敦哪条街上一个书摊上淘来的，花了一先令六便士。依我看，”他若有所思地补了一句，“吸引他的不过是那老旧的牛皮装帧和钢刻的卷首插图罢了——他肯定对古物没什么大见识。”
 
 ===Original===
 Mitchington laid the book down, and Bryce picked it up, examined the title page, and made a mental note of the fact that Barthorpe was a market-town in the Midlands. And it was on the tip of his tongue to say that if the dead man had no particular interest in antiquities and archaeology, it was somewhat strange that he should have bought a book which was mainly antiquarian, and that it might be that he had so bought it because of a connection between Barthorpe and himself. But he remembered that it was his own policy to keep pertinent facts for his own private consideration, so he said nothing. And Mitchington presently remarking that there was no more to be done there, and ascertaining from Mr. Dellingham that it was his intention to remain in Wrychester for at any rate a few days, they went downstairs again, and Bryce and the inspector crossed over to the police-station.
@@ -1178,15 +1186,15 @@ The news had spread through the heart of the city, and at the police-station doo
 Bryce heard this and turned away, making a calculation for himself. It had been on the stroke of ten when he saw Ransford hurrying out of the west porch. There was a stairway from the gallery down to that west porch. What, then, was the inference? But for the moment he drew none—instead, he went home to his rooms in Friary Lane, and shutting himself up, drew from his pocket the scrap of paper he had taken from the dead man.
 
 ===Chinese===
-米钦顿把书放下，布赖斯却拿了起来，细细看了扉页，暗暗记下了一桩事：巴索普（Barthorpe）是中部地区的一个集镇。他话都快到嘴边了——倘若死者对古物和考古并无特别的兴致，那他买下这样一本主要谈古物的旧书，未免有些蹊跷；多半他之所以买它，是因为巴索普这地方与他本人之间有着什么瓜葛。可他转念想起，把要紧的线索留作私下独享、独自盘算，原是他自己定下的章程，于是便闭口不言。米钦顿随即说这儿没什么可做的了，又向德林厄姆先生确认了他打算至少在赖彻斯特再住上几天，众人便下了楼；布赖斯和探长穿过街去，到了警察局。
+米钦顿把书放下，布赖斯却拿了起来，细细看了扉页，暗暗记下了一桩事：巴索普（Barthorpe）是中部地区的一个集镇。他话都快到嘴边了——倘若死者对古物和考古并无特别的兴致，那他买下这样一本主要谈古物的旧书，未免有些蹊跷；多半他之所以买它，是因为巴索普这地方与他本人之间有着什么瓜葛。可他转念想起，把要紧的线索留作私下独享、独自盘算，原是他自己定下的章程，于是便闭口不言。米钦顿随即说这儿没什么可做的了，又向德灵厄姆先生确认了他打算至少在赖彻斯特再住上几天，众人便下了楼；布赖斯和探长穿过街去，到了警察局。
 
 消息已经传遍了全城腹地，警察局门口围上了一群人。门里头，两三位本城要紧的士绅正与警司（Superintendent）说话——其中一位便是斯蒂芬·福利奥特先生（Mr. Stephen Folliot，化名福尔基纳·雷 Falkiner Wraye），也就是小博纳姆的继父——一个身材魁伟、面庞厚重的汉子，在教堂区住了有些年头，素以家资丰厚著称，又因培植珍奇玫瑰而颇有名气。他正告诉警司一桩事——警司便朝米钦顿招了招手。
 
 “福利奥特先生说，他在大教堂里见过这位先生，”他说，“照您所说，福利奥特先生，那距出事该没多久啊。”
 
-“我估摸着，大约是差五分十点，”福利奥特先生答道，“我之所以这么断定，是因为我是进去参加晨祷的，晨祷十点开始。我瞧见他顺着里面的楼梯走上高侧窗层回廊（clerestory gallery）——他正四处张望。差五分十点——那事必然是紧接着之后发生的。”
+“我估摸着，大约是差五分十点，”福利奥特先生答道，“我之所以这么断定，是因为我是进去参加晨祷的，晨祷十点开始。我瞧见他顺着里面的楼梯走上高侧窗层回廊——他正四处张望。差五分十点——那事必然是紧接着之后发生的。”
 
-布赖斯听了这话，便转过身去，暗自盘算起来。他瞧见兰斯福德匆匆走出大教堂西门廊（the west porch）时，正敲过十点。而从那道回廊有一道楼梯直通西门廊。那么，推论该是什么呢？可眼下一时他还不想妄下推论——他反而回了家，回到修道院巷（Friary Lane）自己的住处，关上门，从衣袋里掏出那张从死者身上取来的纸片。
+布赖斯听了这话，便转过身去，暗自盘算起来。他瞧见兰斯福德匆匆走出大教堂西门廊时，正敲过十点。而从那道回廊有一道楼梯直通西门廊。那么，推论该是什么呢？可眼下一时他还不想妄下推论——他反而回了家，回到弗里亚里巷（Friary Lane）自己的住处，关上门，从衣袋里掏出那张从死者身上取来的纸片。
 
 ## V — The Scrap of Paper / 第五章　那张纸片
 
@@ -1219,13 +1227,14 @@ Bryce at first sight took them to be a copy of some inscription but his knowledg
 - Was that the real reason of the agitation in which he, Bryce, had found Ransford a few moments after the discovery of the body?
 
 ===Chinese===
-乍看之下，布赖斯还以为这是某处铭文的抄录，但他那点拉丁文修养随即告诉他：这不是铭文，而是一个指示方位的说明。而且是个再清楚不过的说明！——他毫不费力地读了出来。「在「乐园」（Paradise），在赖彻斯特，紧邻或靠近理查德·詹金斯（Richard Jenkins）的墓」——也可能是詹金森（Jenkinson）——「从头端，或者说从墓碑后方，二十三，十五」——多半是英寸。这些字的意思毫无疑问便是如此。那么，赖彻斯特「乐园」里理查德·詹金斯——或詹金森——的墓后面，究竟藏着什么？——十有八九是从墓碑量起二十三英寸、埋入地下十五英寸之处。这是布赖斯当即下定决心非查个水落石出不可的一个问题；与此同时，他还在心里将另外几个问题一一排好次序，记在心头。它们是：
 
-- 那个在米特旅馆以约翰·布雷登（John Braden）之名登记入住的人，究竟是谁？
+乍看之下，布赖斯还以为这是某处铭文的抄录，但他那点拉丁文修养随即告诉他：这不是铭文，而是一个指示方位的说明。而且是个再清楚不过的说明！——他毫不费力地读了出来。“在“乐园”，在赖彻斯特，紧邻或靠近理查德·詹金斯（Richard Jenkins）的墓”——也可能是詹金森（Jenkinson）——“从头端，或者说从墓碑后方，二十三，十五”——多半是英寸。这些字的意思毫无疑问便是如此。那么，赖彻斯特“乐园”里理查德·詹金斯——或詹金森——的墓后面，究竟藏着什么？——十有八九是从墓碑量起二十三英寸、埋入地下十五英寸之处。这是布赖斯当即下定决心非查个水落石出不可的一个问题；与此同时，他还在心里将另外几个问题一一排好次序，记在心头。它们是：
+
+- 那个在米特旅馆以约翰·布雷登之名登记入住的人，究竟是谁？
 - 他为什么想亲自登门拜访萨克森斯蒂德公爵（the Duke of Saxonsteade）？
 - 他是不是从前与兰斯福德相识的某个人——而兰斯福德不愿再见到他？
 - 兰斯福德在大教堂里与他会过面吗？
-- 把他从圣赖莎楼梯（St. Wrytha's Stair）摔下去致他于死地的，是不是兰斯福德？
+- 把他从圣赖莎阶梯摔下去致他于死地的，是不是兰斯福德？
 - 布赖斯自己在发现尸体后片刻便撞见兰斯福德心慌意乱——那究竟是不是真正的原因？
 
 ===Original===
@@ -1236,7 +1245,7 @@ Bryce had used eyes and ears in relation to the two young people. He had been wi
 ===Chinese===
 布赖斯暗想，这些谜团他有的是时间去一一破解——此外还有另一个或许与这些谜团不无关联的问题：兰斯福德与他那两个被监护人之间究竟是什么关系。这天早上，布赖斯把大教堂城那些茶桌边的闲言碎语告诉兰斯福德时，是故意只讲了半截故事。他心里清楚——而且早就清楚了好几个月——教堂区的社交圈对兰斯福德家中的这番格局议论纷纷。兰斯福德是个单身汉，保养得宜、精力充沛、机敏干练，分明不过中年，看上去还不到那年纪；他几年前才来到赖彻斯特，从未流露出任何要告别单身的迹象。谁也没听他提起过自己的家人或亲戚；后来，忽然之间，毫无征兆地，他把玛丽·比尤里接进了家门——一个十九岁的标致姑娘，据说才刚离校不久——还有她的弟弟理查德，当时一个十六岁的少年，显然上过一所颇有名气的公学，一搬到新家便被送进了赫赫有名的赖彻斯特教长学校（Dean's School）。兰斯福德医生只说这两个孩子是他的被监护人，再无别的解释；教堂区的社交圈却开始想要一个详尽得多的说法。这两个年轻人究竟是谁？兰斯福德医生是他们的伯父、表亲——他跟他们到底是什么关系？不管怎样，在那几位为赖彻斯特社交圈定调子的老太太看来，比尤里小姐年纪太轻，生得又太漂亮，断不该没有年长女伴照应着。可直到那时，还没有人敢当面对兰斯福德医生这么说——众人只在他背后畅所欲言。
 
-关于这两个年轻人，布赖斯早已处处留心、竖着耳朵。他们来的时候，他跟兰斯福德已经共事了一年；他可以随意出入他们的圈子，很快便发现：不论他们和兰斯福德之间是什么关系，他们跟别的任何人——就他们自己所知——都没有关系。没有叔伯、姨妈、姑母、表亲、祖父、外祖母的来信寄给他们。他们似乎对亲戚没有任何记忆或往事可谈，对父亲或母亲也是如此；他们周身笼罩着一种奇特的与世隔绝的气息。对于所谓的「现在」——近来的学校生活、少年时代的种种经历、游戏和爱好——他们有说不完的话；但对于无论在何种情况下都不可能太久远的「过去」，他们却只字不提。布赖斯那双敏锐而专注的耳朵探听到了一些事情——比如说，许多年来，兰斯福德一直惯于把每年两个月的假期花在这两个孩子身上。年复一年——至少从那男孩十岁起——他便带着他们四处旅行；布赖斯听到过只言片语的回忆，讲到在法兰西、在瑞士、在爱尔兰、在苏格兰的游历——甚至还远赴挪威的极北之地。不难看出，两个孩子对兰斯福德都怀有深深的敬仰；同样不难看出，兰斯福德费尽心思，要让两个孩子的生活不只是快乐舒适而已。而布赖斯这种人，向来坚信天下没有人会无缘无故地做事，利己之心才是人生的主要动力，于是他一遍又一遍地问自己那个同样困扰着教堂区太太们的问题：这两个孩子究竟是谁？他们同这个仿佛神仙教父般的监护人之间，究竟是什么羁绊？
+关于这两个年轻人，布赖斯早已处处留心、竖着耳朵。他们来的时候，他跟兰斯福德已经共事了一年；他可以随意出入他们的圈子，很快便发现：不论他们和兰斯福德之间是什么关系，他们跟别的任何人——就他们自己所知——都没有关系。没有叔伯、姨妈、姑母、表亲、祖父、外祖母的来信寄给他们。他们似乎对亲戚没有任何记忆或往事可谈，对父亲或母亲也是如此；他们周身笼罩着一种奇特的与世隔绝的气息。对于所谓的“现在”——近来的学校生活、少年时代的种种经历、游戏和爱好——他们有说不完的话；但对于无论在何种情况下都不可能太久远的“过去”，他们却只字不提。布赖斯那双敏锐而专注的耳朵探听到了一些事情——比如说，许多年来，兰斯福德一直惯于把每年两个月的假期花在这两个孩子身上。年复一年——至少从那男孩十岁起——他便带着他们四处旅行；布赖斯听到过只言片语的回忆，讲到在法兰西、在瑞士、在爱尔兰、在苏格兰的游历——甚至还远赴挪威的极北之地。不难看出，两个孩子对兰斯福德都怀有深深的敬仰；同样不难看出，兰斯福德费尽心思，要让两个孩子的生活不只是快乐舒适而已。而布赖斯这种人，向来坚信天下没有人会无缘无故地做事，利己之心才是人生的主要动力，于是他一遍又一遍地问自己那个同样困扰着教堂区太太们的问题：这两个孩子究竟是谁？他们同这个仿佛神仙教父般的监护人之间，究竟是什么羁绊？
 
 ===Original===
 And now, as he put away the scrap of paper in a safely-locked desk, Bryce asked himself another question: Had the events of that morning anything to do with the mystery which hung around Dr. Ransford's wards? If it had, then all the more reason why he should solve it. For Bryce had made up his mind that, by hook or by crook, he would marry Mary Bewery, and he was only too eager to lay hands on anything that would help him to achieve that ambition. If he could only get Ransford into his power—if he could get Mary Bewery herself into his power—well and good. Once he had got her, he would be good enough to her—in his way.
@@ -1246,7 +1255,7 @@ Having nothing to do, Bryce went out after a while and strolled round to the Wry
 ===Chinese===
 此刻，当他把那张纸片收进一张稳妥上了锁的书桌里时，布赖斯又问了自己另一个问题：今早发生的事，同笼罩在兰斯福德医生那两个被监护人身上的谜团，会不会有什么干系？倘若有的话，那就更有理由由他来破解它了。因为布赖斯早已拿定主意，无论如何——不择手段——他都要娶玛丽·比尤里为妻，而但凡有助他实现这一野心的东西，他都急不可耐地想抓在手里。只要能把兰斯福德攥在手心——只要能把玛丽·比尤里本人攥在手心——那就再好不过。一旦得到了她，他自会好好待她——以他自己的方式。
 
-闲来无事，布赖斯过了一阵便出了门，溜达着往赖彻斯特俱乐部（Wrychester Club）走去——这是个颇为排外的会所，会员都是从这座老城的有闲阶层、专业人士、教士和军人圈子里挑选出来的。果然不出他所料，那里正三五成群地议论着今早的惨剧；他便凑进其中一拨，那拨人里有萨克维尔·博纳姆（Sackville Bonham）——他假定的情敌——正滔滔不绝地向三四个别的年轻人转述他继父福利奥特先生对此事的看法。
+闲来无事，布赖斯过了一阵便出了门，溜达着往赖彻斯特俱乐部（Wrychester Club）走去——这是个颇为排外的会所，会员都是从这座老城的有闲阶层、专业人士、教士和军人圈子里挑选出来的。果然不出他所料，那里正三五成群地议论着今早的惨剧；他便凑进其中一拨，那拨人里有萨克维尔·博纳姆——他假定的情敌——正滔滔不绝地向三四个别的年轻人转述他继父福利奥特先生对此事的看法。
 
 ===Original===
 "My stepfather says—and I tell you he saw the man," said Sackville, who was noted in Wrychester circles as a loquacious and forward youth; "he says that whatever happened must have happened as soon as ever the old chap got up into that clerestory gallery. Look here!—it's like this. My stepfather had gone in there for the morning service—strict old churchgoer he is, you know—and he saw this stranger going up the stairway. He's positive, Mr. Folliot, that it was then five minutes to ten. Now, then, I ask you—isn't he right, my stepfather, when he says that it must have happened at once—immediately?"
@@ -1260,15 +1269,15 @@ One of the group nodded at Bryce.
 "After Varner," answered Bryce laconically. "As to the time—I could fix it in this way—the organist was just beginning a voluntary or something of the sort."
 
 ===Chinese===
-「我继父说——我跟你们说，他亲眼瞧见那人的，」萨克维尔说道——此人在赖彻斯特的圈子里是出了名的话多、爱抢风头的少年；「他说，不管出了什么事，必定是那老家伙一爬上高侧窗层回廊（clerestory gallery）就发生了。你们听着！——是这么回事。我继父是进去参加晨祷的——他是个顶虔诚的老教徒，这你们知道——他瞧见这个陌生人走上楼梯。福利奥特先生一口咬定，当时正是差五分十点。那么我问你们——我继父说那事必然是紧接着就发生了——立刻就发生了——他说得难道不对吗？」
+“我继父说——我跟你们说，他亲眼瞧见那人的，”萨克维尔说道——此人在赖彻斯特的圈子里是出了名的话多、爱抢风头的少年；“他说，不管出了什么事，必定是那老家伙一爬上高侧窗层回廊就发生了。你们听着！——是这么回事。我继父是进去参加晨祷的——他是个顶虔诚的老教徒，这你们知道——他瞧见这个陌生人走上楼梯。福利奥特先生一口咬定，当时正是差五分十点。那么我问你们——我继父说那事必然是紧接着就发生了——立刻就发生了——他说得难道不对吗？”
 
-「因为那个叫瓦纳（Varner）的石匠说，他瞧见那人摔下来是在十点以前。怎么样？」
+“因为那个叫瓦纳的石匠说，他瞧见那人摔下来是在十点以前。怎么样？”
 
 人群中有人朝布赖斯点了点头。
 
-「我想，布赖斯对出事的时间总跟旁人一样清楚吧，」他说，「你最先赶到现场的，是吧，布赖斯？」
+“我想，布赖斯对出事的时间总跟旁人一样清楚吧，”他说，“你最先赶到现场的，是吧，布赖斯？”
 
-「在瓦纳之后，」布赖斯简短地答道，「至于时间嘛——我可以这么来确定——风琴师正要弹一首即兴曲什么的。」
+“在瓦纳之后，”布赖斯简短地答道，“至于时间嘛——我可以这么来确定——风琴师正要弹一首即兴曲什么的。”
 
 ===Original===
 "That means ten o'clock—to the minute—when he was found!" exclaimed Sackville triumphantly. "Of course, he'd fallen a minute or two before that—which proves Mr. Folliot to be right. Now what does that prove? Why, that the old chap's assailant, whoever he was, dogged him along that gallery as soon as he entered, seized him when he got to the open doorway, and flung him through! Clear as—as noonday!"
@@ -1278,11 +1287,11 @@ One of the group, a rather older man than the rest, who was leaning back in a ti
 "You're taking something for granted, Sackie, my son!" he said. "You're adopting the mason's tale as true. But I don't believe the poor man was thrown through that doorway at all—not I!"
 
 ===Chinese===
-「那就是说，十点钟——一分不差——他被发现！」萨克维尔得意洋洋地叫道，「当然，他在那之前一两分钟就摔下来了——这便证明了福利奥特先生说得没错。这又证明了什么呢？哼，那老家伙的凶手——不管他是谁——一等他走进回廊就一路尾随，趁他到了那道敞开的门口便一把抓住，把他摔了出去！清楚得跟——跟大白昼一样！」
+“那就是说，十点钟——一分不差——他被发现！”萨克维尔得意洋洋地叫道，“当然，他在那之前一两分钟就摔下来了——这便证明了福利奥特先生说得没错。这又证明了什么呢？哼，那老家伙的凶手——不管他是谁——一等他走进回廊就一路尾随，趁他到了那道敞开的门口便一把抓住，把他摔了出去！清楚得跟——跟大白昼一样！”
 
 人群中有一个比其余人年长些的男子，正仰靠在后倾的椅子里，双手插在衣袋中，笑眯眯地望着萨克维尔·博纳姆；他摇了摇头，轻轻笑了一声。
 
-「你这是把一桩事情当成理所当然啦，我的小萨基（Sackie）！」他说，「你把那石匠的说法当成真的了。可我不信那可怜人是被人从那道门里摔出来的——我才不信呢！」
+“你这是把一桩事情当成理所当然啦，我的小萨基（Sackie）！”他说，“你把那石匠的说法当成真的了。可我不信那可怜人是被人从那道门里摔出来的——我才不信呢！”
 
 ===Original===
 Bryce turned sharply on this speaker—young Archdale, a member of a well-known firm of architects.
@@ -1294,9 +1303,9 @@ Bryce turned sharply on this speaker—young Archdale, a member of a well-known 
 ===Chinese===
 布赖斯猛地转向说话的人——年轻的阿奇代尔（Archdale），一家赫赫有名的建筑事务所的成员。
 
-「你不信？」他叫道，「可瓦纳说他亲眼看见他是被摔出来的！」
+“你不信？”他叫道，“可瓦纳说他亲眼看见他是被摔出来的！”
 
-「很可能，」阿奇代尔答道，「可这一切发生得太快，瓦纳很容易看走眼。我说的是我了解的情况。大教堂的每一寸建筑我都了如指掌——理应如此，因为出于职业需要，我们总在反复检查它。就在那道门口，圣赖莎楼梯的顶端，高侧窗层回廊的地板磨得光滑无比，简直像一块玻璃——而且它是倾斜的！朝门口方向倾斜的角度还非常陡。一个陌生人走在那里很容易滑倒，倘若那扇门正如当时那样是开着的，他还没弄清怎么回事，就会被弹射出去、坠入半空。」
+“很可能，”阿奇代尔答道，“可这一切发生得太快，瓦纳很容易看走眼。我说的是我了解的情况。大教堂的每一寸建筑我都了如指掌——理应如此，因为出于职业需要，我们总在反复检查它。就在那道门口，圣赖莎阶梯的顶端，高侧窗层回廊的地板磨得光滑无比，简直像一块玻璃——而且它是倾斜的！朝门口方向倾斜的角度还非常陡。一个陌生人走在那里很容易滑倒，倘若那扇门正如当时那样是开着的，他还没弄清怎么回事，就会被弹射出去、坠入半空。”
 
 ===Original===
 This theory produced a moment's silence—broken at last by Sackville Bonham.
@@ -1308,9 +1317,9 @@ This theory produced a moment's silence—broken at last by Sackville Bonham.
 ===Chinese===
 这套说法令众人沉默了片刻——最终是萨克维尔·博纳姆打破了沉默。
 
-「瓦纳说他看见——亲眼看见！——一只男人的手，一位绅士的手，」萨克维尔执拗地说，「他瞧见了一只白衬衫袖口，还有一截外衣的袖子。这一点你可没法推翻，你知道。他对此确定无疑！」
+“瓦纳说他看见——亲眼看见！——一只男人的手，一位绅士的手，”萨克维尔执拗地说，“他瞧见了一只白衬衫袖口，还有一截外衣的袖子。这一点你可没法推翻，你知道。他对此确定无疑！”
 
-「瓦纳爱怎么确定就怎么确定好了，」阿奇代尔几乎是漫不经心地答道，「他照样可能搞错。很可能瓦纳是被自己看到的东西弄糊涂了。一只白衬衫袖口和一截黑色衣袖，也许在一瞬间深深印在了他的脑海里——而那十有八九正是死者自己的。如果事情如我所说，那人是滑了一跤、从那扇敞开的门里弹射出去的，那么在拼命自救的过程中，他会做出一些剧烈而古怪的动作，其中双臂会扮演重要角色。比方说，他一定会猛地伸出一条胳膊——想去抓住任何东西。瓦纳最有可能看见的就是这个。根本没有任何证据表明那人是被人摔下去的。」
+“瓦纳爱怎么确定就怎么确定好了，”阿奇代尔几乎是漫不经心地答道，“他照样可能搞错。很可能瓦纳是被自己看到的东西弄糊涂了。一只白衬衫袖口和一截黑色衣袖，也许在一瞬间深深印在了他的脑海里——而那十有八九正是死者自己的。如果事情如我所说，那人是滑了一跤、从那扇敞开的门里弹射出去的，那么在拼命自救的过程中，他会做出一些剧烈而古怪的动作，其中双臂会扮演重要角色。比方说，他一定会猛地伸出一条胳膊——想去抓住任何东西。瓦纳最有可能看见的就是这个。根本没有任何证据表明那人是被人摔下去的。”
 
 ===Original===
 Bryce turned away from the group of talkers to think over Archdale's suggestion. If that suggestion had a basis of fact, it destroyed his own theory that Ransford was responsible for the stranger's death. In that case, what was the reason of Ransford's unmistakable agitation on leaving the west porch, and of his attack—equally unmistakable—of nerves in the surgery? But what Archdale had said made him inquisitive, and after he had treated himself—in celebration of his freedom—to an unusually good lunch at the Club, he went round to the Cathedral to make a personal inspection of the gallery in the clerestory.
@@ -1324,11 +1333,11 @@ There was a stairway to that gallery in the corner of the south transept, and Br
 ===Chinese===
 布赖斯从那群议论纷纷的人身边走开，暗自思量阿奇代尔的这番话。倘若这番话有事实依据，那就推翻了他自己的推断——即兰斯福德应对那个陌生人之死负责。若果真如此，兰斯福德走出大教堂西门廊时那再分明不过的慌乱，以及在诊室里那同样再分明不过的神经紧张，又该作何解释？但阿奇代尔的话勾起了他的好奇心，于是在俱乐部犒劳了自己一顿格外丰盛的午餐——庆祝自己重获自由——之后，他便绕到大教堂去，打算亲自查看一番高侧窗层的那道回廊。
 
-通往那道回廊的楼梯在南耳堂的角落里，布赖斯径直走了过去——却见一个警察守在那儿，指了指角塔门上的一张告示。「关闭了，医生——奉教长与教士会之命，」他宣布道，「直至另行通知。实情是这样的，先生，」他压低声音接着说，「消息传出去之后，涌进这里、爬上那道回廊的人实在太多了，教长便下令把所有入口立刻关闭——从中午起就不许任何人上去了。」
+通往那道回廊的楼梯在南耳堂的角落里，布赖斯径直走了过去——却见一个警察守在那儿，指了指角塔门上的一张告示。“关闭了，医生——奉教长与教士会之命，”他宣布道，“直至另行通知。实情是这样的，先生，”他压低声音接着说，“消息传出去之后，涌进这里、爬上那道回廊的人实在太多了，教长便下令把所有入口立刻关闭——从中午起就不许任何人上去了。”
 
-「今早有没有听说有什么形迹可疑的人在楼上那一带出没？」布赖斯问。
+“今早有没有听说有什么形迹可疑的人在楼上那一带出没？”布赖斯问。
 
-「没有，先生。不过我同几位教堂司事聊过一阵，」警察答道，「他们说有一桩再稀奇不过的事：他们谁也没有瞧见这位陌生的先生走上去，甚至连一点挣扎的声响都没听到。那些教堂司事说，当时他们都在各处忙着准备晨祷，既没看见也没听见。古怪吧，先生，是不是？」
+“没有，先生。不过我同几位教堂司事聊过一阵，”警察答道，“他们说有一桩再稀奇不过的事：他们谁也没有瞧见这位陌生的先生走上去，甚至连一点挣扎的声响都没听到。那些教堂司事说，当时他们都在各处忙着准备晨祷，既没看见也没听见。古怪吧，先生，是不是？”
 
 ===Original===
 "The whole thing's odd," agreed Bryce, and left the Cathedral. He walked round to the wicket gate which admitted to that side of Paradise—to find another policeman posted there. "What!—is this closed, too?" he asked.
@@ -1338,9 +1347,10 @@ There was a stairway to that gallery in the corner of the south transept, and Br
 Bryce nodded, and was turning away, when Dick Bewery came round a corner from the Deanery Walk, evidently keenly excited. With him was a girl of about his own age—a certain characterful young lady whom Bryce knew as Betty Campany, daughter of the librarian to the Dean and Chapter and therefore custodian of one of the most famous cathedral libraries in the country. She, too, was apparently brimming with excitement, and her pretty and vivacious face puckered itself into a frown as the policeman smiled and shook his head.
 
 ===Chinese===
-「整件事都古怪，」布赖斯表示赞同，便离开了大教堂。他绕到通往「乐园」那一侧的那扇小边门——却发现那里也驻着一个警察。「怎么！——这儿也关了？」他问。
 
-「也该关了，先生，」那人说，「要不是下了命令，他们非得把这地方的花木全都踩烂不可！他们发了疯似的想看那位先生摔下来的地方——午饭时间成群结队地涌来。」
+“整件事都古怪，”布赖斯表示赞同，便离开了大教堂。他绕到通往“乐园”那一侧的那扇便门——却发现那里也驻着一个警察。“怎么！——这儿也关了？”他问。
+
+“也该关了，先生，”那人说，“要不是下了命令，他们非得把这地方的花木全都踩烂不可！他们发了疯似的想看那位先生摔下来的地方——午饭时间成群结队地涌来。”
 
 布赖斯点了点头，正要转身走开，迪克·比尤里从教长步道（Deanery Walk）那头拐过弯来，一副兴致勃勃、激动不已的模样。和他一起的是一个跟他年纪相仿的姑娘——一个颇有主见的年轻小姐，布赖斯知道她叫贝蒂·坎帕尼（Betty Campany），是教长与教士会那位图书馆员的女儿，因而也是全国最著名的大教堂图书馆之一的守护者。她显然也满心兴奋，当警察微笑着摇头时，她那张漂亮而活泼的脸蛋皱起了眉头。
 
@@ -1354,13 +1364,13 @@ Dick, who knew nothing of the recent passages between his guardian and the dismi
 "You were on the spot first, weren't you?" he asked: "Do you think it really was murder?"
 
 ===Chinese===
-「嘿，我说，这是干什么？」迪克·比尤里叫道，「关了？——真无聊！我说！——你就不能让我们进去——就一分钟？」
+“嘿，我说，这是干什么？”迪克·比尤里叫道，“关了？——真无聊！我说！——你就不能让我们进去——就一分钟？”
 
-「给我养老金我也不敢放，先生！」警察和气地答道，「你没看见告示吗？我要是违抗命令，教长明天就会把我革出警队。不许进入，哪儿都不行，想都别想！不过老天保佑！」他瞥了那两个年轻人一眼，又补了一句，「也没什么可看的——什么都没有！——那边的布赖斯医生可以告诉你们。」
+“给我养老金我也不敢放，先生！”警察和气地答道，“你没看见告示吗？我要是违抗命令，教长明天就会把我革出警队。不许进入，哪儿都不行，想都别想！不过老天保佑！”他瞥了那两个年轻人一眼，又补了一句，“也没什么可看的——什么都没有！——那边的布赖斯医生可以告诉你们。”
 
 迪克对自己监护人与这位被辞退的助手之间近来发生的事毫不知情，饶有兴致地看了看布赖斯。
 
-「你最先到场的，是吧？」他问，「你觉得真的是谋杀吗？」
+“你最先到场的，是吧？”他问，“你觉得真的是谋杀吗？”
 
 ===Original===
 "I don't know what it was," answered Bryce. "And I wasn't first on the spot. That was Varner, the mason—he called me." He turned from the lad to glance at the girl, who was peeping curiously over the gate into the yews and cypresses. "Do you think your father's at the Library just now?" he asked. "Shall I find him there?"
@@ -1370,11 +1380,11 @@ Dick, who knew nothing of the recent passages between his guardian and the dismi
 "Also closed, miss," said the policeman, shaking his head. "No admittance there, neither. The public firmly warned off—so to speak. 'I won't have the Cathedral turned into a peepshow!' that's precisely what I heard the Dean say with my own ears. So—closed!"
 
 ===Chinese===
-「我不知道是怎么回事，」布赖斯答道，「我也不是最先到场的。最先到场的是石匠瓦纳——是他叫的我。」他从少年身上移开目光，瞥了那姑娘一眼——她正好奇地从门上方探出头去，朝里面的紫杉和扁柏张望。「你父亲这会儿在图书馆吗？」他问，「我能找到他吗？」
+“我不知道是怎么回事，”布赖斯答道，“我也不是最先到场的。最先到场的是石匠瓦纳——是他叫的我。”他从少年身上移开目光，瞥了那姑娘一眼——她正好奇地从门上方探出头去，朝里面的紫杉和扁柏张望。“你父亲这会儿在图书馆吗？”他问，“我能找到他吗？”
 
-「我想他应该在，」贝蒂·坎帕尼答道，「他一般在这个时候过去。」她转过身，拉了拉迪克·比尤里的袖子。「咱们上高侧窗层去看看吧，」她说，「好歹那个能看。」
+“我想他应该在，”贝蒂·坎帕尼答道，“他一般在这个时候过去。”她转过身，拉了拉迪克·比尤里的袖子。“咱们上高侧窗层去看看吧，”她说，“好歹那个能看。”
 
-「也关了，小姐，」警察摇着头说，「那儿也不许进。公众被坚决挡在外面——可以这么说吧。『我绝不允许大教堂变成供人围观的西洋镜！』这正是我亲耳听见教长说的。所以——关了！」
+“也关了，小姐，”警察摇着头说，“那儿也不许进。公众被坚决挡在外面——可以这么说吧。‘我绝不允许大教堂变成供人围观的西洋镜！’这正是我亲耳听见教长说的。所以——关了！”
 
 ===Original===
 The boy and the girl turned away and went off across the Close, and the policeman looked after them and laughed.
@@ -1390,13 +1400,13 @@ Bryce, who had half-turned in the direction of the Library, at the other side of
 ===Chinese===
 一男一女转身离去，穿过教堂区走远了，警察望着他们的背影笑了起来。
 
-「这对年轻人真精神，先生！」他说，「我想这就是他们说的健康的好奇心吧？今天城里到处都是这股劲儿。」
+“这对年轻人真精神，先生！”他说，“我想这就是他们说的健康的好奇心吧？今天城里到处都是这股劲儿。”
 
 布赖斯本已朝教堂区另一侧的图书馆方向转过半个身子，这时又转了回来。
 
-「你们那边有没有着手查认死者的身份？」他问，「中午的时候你听到什么了吗？」
+“你们那边有没有着手查认死者的身份？”他问，“中午的时候你听到什么了吗？”
 
-「只听说要通过报纸发布寻人启事，先生，」警察答道，「那是打听出消息最可靠的办法。我倒是听米钦顿探长说，他们得去问问公爵，看他对这可怜人是否知情——我想是那人流露过什么想上萨克森斯蒂德去的意思。」
+“只听说要通过报纸发布寻人启事，先生，”警察答道，“那是打听出消息最可靠的办法。我倒是听米钦顿探长说，他们得去问问公爵，看他对这可怜人是否知情——我想是那人流露过什么想上萨克森斯蒂德去的意思。”
 
 ===Original===
 Bryce went off in the direction of the Library thinking. The newspapers?—yes, no better channel for spreading the news. If Mr. John Braden had relations and friends, they would learn of his sad death through the newspapers, and would come forward. And in that case—
@@ -1410,11 +1420,11 @@ The famous Library of the Dean and Chapter of Wrychester was housed in an ancien
 ===Chinese===
 布赖斯朝图书馆的方向走去，一路盘算着。报纸？——对，没有比这更好的传播渠道了。倘若约翰·布雷登先生有亲属和朋友，他们便会从报纸上得知他惨死的消息，从而站出来。到那时——
 
-「不过，」布赖斯暗自琢磨，「要是在米特旅馆登记的那个名字是个化名，我也不会感到意外。不知道阿奇代尔那套说法对不对？——反正明天验尸聆讯上还会有更多的说法。眼下嘛——让我先查一查理查德·詹金斯——或詹金森——不管他到底是谁——的那座墓吧。」
+“不过，”布赖斯暗自琢磨，“要是在米特旅馆登记的那个名字是个化名，我也不会感到意外。不知道阿奇代尔那套说法对不对？——反正明天验尸聆讯上还会有更多的说法。眼下嘛——让我先查一查理查德·詹金斯——或詹金森——不管他到底是谁——的那座墓吧。”
 
-赖彻斯特教长与教士会那座著名的图书馆，坐落在教堂区一角的一栋古雅如画的老建筑里。日复一日，在那价值连城的卷帙和手稿、硕大的对开本和厚重的四开本、旧版画和中世纪的遗物之间，几乎总能找到图书馆员安布罗斯·坎帕尼（Ambrose Campany）；他随时乐意向来自世界各地的参观者和游客展示他的珍藏——这批藏书在爱书之人中久负盛名。安布罗斯·坎帕尼此刻便在那里——一个面色和悦的中年人，浑身上下都透着书痴和古物癖的气质，头发蓬乱，鼻梁上架着蓝色镜片的眼镜——正同一位老人说话。布赖斯认出那老人是自己在修道院巷（Friary Lane）的邻居——一个叫辛普森·哈克（Simpson Harker）的人，是个安静而好沉思的老头，据传是个退了休的生意人，成天在这城里悠悠然地闲逛溜达。布赖斯走进去时，正好听到坎帕尼正在说的那句话。
+赖彻斯特教长与教士会那座著名的图书馆，坐落在教堂区一角的一栋古雅如画的老建筑里。日复一日，在那价值连城的卷帙和手稿、硕大的对开本和厚重的四开本、旧版画和中世纪的遗物之间，几乎总能找到图书馆员安布罗斯·坎帕尼（Ambrose Campany）；他随时乐意向来自世界各地的参观者和游客展示他的珍藏——这批藏书在爱书之人中久负盛名。安布罗斯·坎帕尼此刻便在那里——一个面色和悦的中年人，浑身上下都透着书痴和古物癖的气质，头发蓬乱，鼻梁上架着蓝色镜片的眼镜——正同一位老人说话。布赖斯认出那老人是自己在弗里亚里巷的邻居——一个叫辛普森·哈克（Simpson Harker）的人，是个安静而好沉思的老头，据传是个退了休的生意人，成天在这城里悠悠然地闲逛溜达。布赖斯走进去时，正好听到坎帕尼正在说的那句话。
 
-「我所听到的最要紧的一桩事，」坎帕尼说，「就是——他们在那人留在米特旅馆的手提箱里发现的那本书。我虽然不是侦探——可那是一条线索！」
+“我所听到的最要紧的一桩事，”坎帕尼说，“就是——他们在那人留在米特旅馆的手提箱里发现的那本书。我虽然不是侦探——可那是一条线索！”
 
 ## VI — By Misadventure / 第六章　意外之死
 
@@ -1428,11 +1438,11 @@ Old Simpson Harker, who sat near the librarian’s table, his hands folded on th
 “Why this,” answered the librarian. “Here’s a man in possession of an old history of Barthorpe. Barthorpe is a small market-town in the Midlands﻿—Leicestershire, I believe, of no particular importance that I know of, but doubtless with a story of its own. Why should anyone but a Barthorpe man, past or present, be interested in that story so far as to carry an old account of it with him? Therefore, I conclude this stranger was a Barthorpe man. And it’s at Barthorpe that I should make inquiries about him.”
 
 ===Chinese===
-老辛普森·哈克（Old Simpson Harker）坐在图书馆员的桌子旁边，双手交叠着搁在那根粗手杖的弯柄上，用一对格外精明发亮的眼睛，瞧着布赖斯穿过屋子、朝这两个闲谈的人走来。
+老辛普森·哈克坐在图书馆员的桌子旁边，双手交叠着搁在那根粗手杖的弯柄上，用一对格外精明发亮的眼睛，瞧着布赖斯穿过屋子、朝这两个闲谈的人走来。
 
 “你们说的那本书找出来的时候，我想医生是在场的，”他说，“米钦顿探长是这么跟我说的。”
 
-“是的，我当时在场，”布赖斯说道——他倒并不介意加入这场谈话。他转向坎帕尼（Campany）。“你怎么觉得那里头——有什么线索？”他问。
+“是的，我当时在场，”布赖斯说道——他倒并不介意加入这场谈话。他转向坎帕尼。“你怎么觉得那里头——有什么线索？”他问。
 
 “理由是这样的，”图书馆员答道，“有个人随身带着一本旧的巴索普地方志。巴索普是中部地区一个小小的集镇——我想是在莱斯特郡（Leicestershire），据我所知没什么特别要紧之处，不过它当然自有其一段来历。除了巴索普人——从前的也好、现在的也好——谁还会对那段来历如此上心，以至于随身带着一本讲它的旧书呢？所以我断定，这个陌生人是个巴索普人。要查他的来历，我就会上巴索普去打听。”
 
@@ -1444,7 +1454,7 @@ Simpson Harker made no remark, and Bryce remembered what Mr. Dellingham had sai
 “All the same,” retorted Campany, “I should make inquiry at Barthorpe. You’ve got to go on probabilities. The probabilities in this case are that the man was interested in the book because it dealt with his own town.”
 
 ===Chinese===
-辛普森·哈克没有作声，而布赖斯想起了那本书被发现时德林厄姆先生说过的话。
+辛普森·哈克没有作声，而布赖斯想起了那本书被发现时德灵厄姆先生说过的话。
 
 “嗳，这我可说不好！”他漫不经心地答道，“我看不出这之间有什么必然。那本书我见过——装帧古怪，还有些稀奇的老铜版画。那人说不定就是冲着这个才买下的——我自己就曾为比这更不足道的由头买过旧书。”
 
@@ -1460,13 +1470,14 @@ Campany lifted his quill pen and pointed to a case of big leather-bound volumes 
 “Third shelf from the bottom, doctor,” he replied. “You’ll see two books there﻿—one’s the register of all burials within the Cathedral itself up to date: the other’s the register of those in Paradise and the cloisters. What names are you wanting to trace?”
 
 ===Chinese===
+
 布赖斯转过身，朝一面墙走去——墙上挂着好几幅赖彻斯特大教堂及其四周的图表与平面图，他到图书馆来原是为着查看其中一幅。可他忽然想起，有一个问题他尽可以问出口，而又不至于引起任何猜疑或揣测，便又转过身来面对着图书馆员。
 
 “大教堂里头，是不是有一本墓葬登记册？”他打听道，“就是那种把下葬的人记在上头的本子？前两天我翻《赖彻斯特纪念录》（Memorials of Wrychester），瞧见几个名字，想查一查。”
 
 坎帕尼举起手里的羽毛笔，朝屋子远处角落里一柜子皮面精装的大部头指了指。
 
-“从底下数第三层，医生，”他答道，“您会在那儿瞧见两本——一本是大教堂本堂内迄今所有下葬者的登记册；另一本是「乐园」和回廊那边的下葬登记册。您要查的是哪几个名字？”
+“从底下数第三层，医生，”他答道，“您会在那儿瞧见两本——一本是大教堂本堂内迄今所有下葬者的登记册；另一本是“乐园”和回廊那边的下葬登记册。您要查的是哪几个名字？”
 
 ===Original===
 But Bryce affected not to hear the last question; he walked over to the place which Campany had indicated, and taking down the second book carried it to an adjacent table. Campany called across the room to him.
@@ -1478,13 +1489,14 @@ Bryce turned to the index at the end of his book﻿—an index written out in va
 But here Bryce met his first check. Down each side of the old chart﻿—dated 1850﻿—there was a tabulated list of the tombs in Paradise. The names of families and persons were given in this list﻿—against each name was a number corresponding with the same number, marked on the various divisions of the chart. And there was no Richard Jenkins on that list﻿—he went over it carefully twice, thrice. It was not there. Obviously, if the tomb of Richard Jenkins, who was buried in Paradise in 1715, was still there, amongst the cypresses and yew trees, the name and inscription on it had vanished, worn away by time and weather, when that chart had been made, a hundred and thirty-five years later. And in that case, what did the memorandum mean which Bryce had found in the dead man’s purse?
 
 ===Chinese===
+
 可是布赖斯装作没听见最后那一问；他走到坎帕尼所指的地方，抽出第二本书，拿到旁边一张桌子上。坎帕尼隔着屋子朝他喊道：
 
 “书后头有很有用的索引，”他说，“全都补到了眼下——差不多从四百年前起，一直到今。”
 
-布赖斯翻到书后的索引——那索引是用各种笔迹抄录而成的。不出一分钟，他便找到了他要的名字——那名字就清清楚楚地摆在他眼前——理查德·詹金斯（Richard Jenkins），卒于一七一五年三月八日：葬于「乐园」，三月十日。起初这似乎是桩颇难查究的事，如今追踪起来竟如此顺手，他险些笑出声来。但为了不让这差事显得太容易，他继续翻动那本对开大书的书页，又为了预备图书馆员再问他什么时有个说辞，便把瞥见的几个名字也暗暗记下。过了一阵，他把书放回原处，转身走向挂着图表和地图的那面墙。其中有一幅是「乐园」的图，上面标着那片古老围地里所有坟茔墓冢的位置与名称；他指望借此查明理查德·詹金斯那座坟的准确方位与所在。
+布赖斯翻到书后的索引——那索引是用各种笔迹抄录而成的。不出一分钟，他便找到了他要的名字——那名字就清清楚楚地摆在他眼前——理查德·詹金斯，卒于一七一五年三月八日：葬于“乐园”，三月十日。起初这似乎是桩颇难查究的事，如今追踪起来竟如此顺手，他险些笑出声来。但为了不让这差事显得太容易，他继续翻动那本对开大书的书页，又为了预备图书馆员再问他什么时有个说辞，便把瞥见的几个名字也暗暗记下。过了一阵，他把书放回原处，转身走向挂着图表和地图的那面墙。其中有一幅是“乐园”的图，上面标着那片古老围地里所有坟茔墓冢的位置与名称；他指望借此查明理查德·詹金斯那座坟的准确方位与所在。
 
-然而到了这里，布赖斯头一回碰了壁。那张老图——标注的年份是一八五〇年——两侧各列着一张「乐园」墓冢的表。表上开列着各家族和各人的姓名——每个姓名后面注着一个编号，与图上各处标着的同一编号相对应。可那张表上根本没有理查德·詹金斯——他仔仔细细地从头到尾看了两遍、三遍。确实没有。显然，理查德·詹金斯既于一七一五年葬入「乐园」，倘若他那座坟至今仍在，掩映在柏树与紫杉之间，那么坟上的姓名和碑铭早在那张图绘制之时——也就是一百三十五年之后——便已字迹磨灭，被岁月与风雨销蚀净尽了。倘若当真如此，那布赖斯从死者钱袋里找到的那张字条，又该作何解呢？
+然而到了这里，布赖斯头一回碰了壁。那张老图——标注的年份是一八五〇年——两侧各列着一张“乐园”墓冢的表。表上开列着各家族和各人的姓名——每个姓名后面注着一个编号，与图上各处标着的同一编号相对应。可那张表上根本没有理查德·詹金斯——他仔仔细细地从头到尾看了两遍、三遍。确实没有。显然，理查德·詹金斯既于一七一五年葬入“乐园”，倘若他那座坟至今仍在，掩映在柏树与紫杉之间，那么坟上的姓名和碑铭早在那张图绘制之时——也就是一百三十五年之后——便已字迹磨灭，被岁月与风雨销蚀净尽了。倘若当真如此，那布赖斯从死者钱袋里找到的那张字条，又该作何解呢？
 
 ===Original===
 He turned away at last from the chart, at a loss﻿—and Campany glanced at him.
@@ -1500,13 +1512,14 @@ He turned away at last from the chart, at a loss﻿—and Campany glanced at him
 “Ought to,” answered the librarian. “I’ve been fed on it, man and boy, for five-and-forty years.”
 
 ===Chinese===
+
 他终于从那张图前转过身来，一时没了主意——坎帕尼瞟了他一眼。
 
 “找到您要找的了？”他问。
 
 “噢，找到了！”布赖斯答道，他早已备好了一套现成的话，“我不过想瞧瞧斯佩尔班克一家（the Spelbanks）葬在哪儿——还挺多人的呢。”
 
-“「乐园」的东南角，”坎帕尼说，“有好几座坟呢。这点儿事我本可以替您省了的。”
+““乐园”的东南角，”坎帕尼说，“有好几座坟呢。这点儿事我本可以替您省了的。”
 
 “你这人简直就是这座城的活百科全书，”布赖斯笑道，“我猜每一道水嘴、每一个滴水兽，你都门儿清吧！”
 
@@ -1524,7 +1537,7 @@ The evidence given in the first stages of the inquiry was all known to Bryce, an
 “In consequence of finding the book about Barthorpe in the suitcase,” said Mitchington, “we sent a long telegram yesterday to the police there, telling them what had happened, and asking them to make the most careful inquiries at once about any townsman of theirs of the name of John Braden, and to wire us the result of such inquiries this morning. This is their reply, received by us an hour ago. Nothing whatever is known at Barthorpe﻿—which is a very small town﻿—of any person of that name.”
 
 ===Chinese===
-聆讯头几个阶段所出的证词，布赖斯早已全部知晓，法庭里多数人也是如此。德林厄姆先生讲述了他在火车上如何与死者相遇——那趟车是从伦敦开往赖彻斯特的。帕廷格利太太（Mrs. Partingley）讲述了死者如何下榻米特旅馆，在她的登记簿上写下约翰·布雷登先生的名字，又如何在次日早晨打听能否在下午雇到一辆车去萨克森斯蒂德，因为他想见公爵。福利奥特先生作证说，他在大教堂里见过死者，正朝着一道通往回廊的楼梯走去。瓦纳——到此时为止最重要的证人——讲述了他所见到的情形。布赖斯本人，以及随后的兰斯福德，提供了医学方面的证词；米钦顿则讲述了他如何查验了死者留在米特旅馆房间里的衣物和随身物品。而米钦顿又补充了头一条对布赖斯而言是全新的消息。
+聆讯头几个阶段所出的证词，布赖斯早已全部知晓，法庭里多数人也是如此。德灵厄姆先生讲述了他在火车上如何与死者相遇——那趟车是从伦敦开往赖彻斯特的。帕丁利太太讲述了死者如何下榻米特旅馆，在她的登记簿上写下约翰·布雷登先生的名字，又如何在次日早晨打听能否在下午雇到一辆车去萨克森斯蒂德，因为他想见公爵。福利奥特先生作证说，他在大教堂里见过死者，正朝着一道通往回廊的楼梯走去。瓦纳——到此时为止最重要的证人——讲述了他所见到的情形。布赖斯本人，以及随后的兰斯福德，提供了医学方面的证词；米钦顿则讲述了他如何查验了死者留在米特旅馆房间里的衣物和随身物品。而米钦顿又补充了头一条对布赖斯而言是全新的消息。
 
 “由于在那只手提箱里发现了那本关于巴索普的书，”米钦顿说，“我们昨天给当地警方发去了一封长电报，把事情经过告诉了他们，请他们立即着手仔细查访，看看他们镇上有没有一个叫约翰·布雷登的人，并要在今早把查访结果电告我们。这是他们的回电，一小时前刚收到。巴索普——那是个很小的镇子——根本没人知道有叫这个名字的人。”
 
@@ -1534,7 +1547,7 @@ So much for that, thought Bryce. He turned with more interest to the next witnes
 But his Grace knew nothing. He had never heard the name of John Braden in his life﻿—so far as he remembered. He had just seen the body of the unfortunate man and had looked carefully at the features. He was not a man of whom he had any knowledge whatever﻿—he could not recollect ever having seen him anywhere at any time. He knew literally nothing of him﻿—could not think of any reason at all why this Mr. John Braden should wish to see him.
 
 ===Chinese===
-那条线索到此为止，算白费了——布赖斯心想。他带着更大的兴致转向下一位证人——萨克森斯蒂德公爵，本地首屈一指的大人物，一个身材魁梧、性情豪爽的汉子，从开审起便一直到场旁听，显然对此案极感兴趣。他也许说得出一些要紧的情况——毕竟，这个显然颇为神秘的陌生人，说不定他是知道些什么的；任凭帕廷格利太太或别的什么人怎么往反面说，这陌生人都可能是同他有约、有事相商的。
+那条线索到此为止，算白费了——布赖斯心想。他带着更大的兴致转向下一位证人——萨克森斯蒂德公爵，本地首屈一指的大人物，一个身材魁梧、性情豪爽的汉子，从开审起便一直到场旁听，显然对此案极感兴趣。他也许说得出一些要紧的情况——毕竟，这个显然颇为神秘的陌生人，说不定他是知道些什么的；任凭帕丁利太太或别的什么人怎么往反面说，这陌生人都可能是同他有约、有事相商的。
 
 可是公爵大人一无所知。就他所记得的，他这辈子从未听见过约翰·布雷登这个名字。他刚刚看过那不幸死者的遗体，也仔细端详过他的容貌。他对这个人毫无所知——记不起自己何时何地曾见过他。他对他是当真一无所知——根本想不出这位约翰·布雷登先生有任何理由要来见他。
 
@@ -1552,7 +1565,7 @@ But his Grace knew nothing. He had never heard the name of John Braden in his li
 “Just so﻿—nothing!” agreed the Duke and stepped down again.
 
 ===Chinese===
-“公爵大人想必多年来与不少人都曾有过生意上的往来，”验尸官提示道，“其中有些人，也许大人只见过后短短一程——兴许不过几分钟。您记不记得曾经这样见过这个人？”
+“公爵大人想必多年来与不少人都曾有过生意上的往来，”验尸官提示道，“其中有些人，也许大人只见过短短一程——兴许不过几分钟。您记不记得曾经这样见过这个人？”
 
 “人家都说我记人脸的本事格外好，”公爵答道，“而且——恕我自夸一句——确是如此。可我一点儿都不记得这个人——说实话，我敢一口咬定，我这辈子从未——据我所知——见过他一面。”
 
@@ -1608,7 +1621,7 @@ But the witness had no more to say﻿—except to suggest that the bank’s Melb
 “So the city’s cleared of the stain of murder!” said a man who sat next to Bryce. “That’s a good job, anyway! Nasty thing, doctor, to think of a murder being committed in a cathedral. There’d be a question of sacrilege, of course﻿—and all sorts of complications.”
 
 ===Chinese===
-可证人再没什么可说的了——只是建议给银行的墨尔本代理处拍电报查问一番，因为想在英格兰再多查出什么，恐怕是没多大指望了。聆讯的中段到此便告结束——最后一段随之开始，布赖斯怀着越来越焦灼的心情注视着。因为验尸官说出的某些话很快就让人看出，前一天阿奇代尔（Archdale）在俱乐部里当着布赖斯的面提出的那套说法，已经得了当局的青睐，而陪审员们被带去出事现场那一趟，本是验尸官有意安排、好让他们先入为主地偏向那套说法的。于是阿奇代尔本人——他代表领取教堂聘金的那些建筑师——被传上来陈述意见，而他陈述的内容，与布赖斯二十四小时前听他说过的几乎一字不差。他之后是石匠工头，表达了同样斩钉截铁的看法——真正的实情是：回廊那处的地坪在那一个特定位置已经磨得太光，又以那样一个陡峭的角度向着那道敞开的门洞倾斜，以致那不幸的人在上面失了脚，还来不及稳住身子，便从拱门里摔了出去，越过圣赖莎阶梯（St. Wrytha’s Stair）那残破的顶端坠了下去。尽管应一位陪审员的要求，瓦纳被重新传唤，并且一口咬定他原先的说法——他看见了一只手，他坚称那绝不是死者的手——但事情很快就清楚了：陪审团和验尸官一样，都认为瓦纳是在惊恐与激动之中看花了眼。于是，当陪审长与同僚们极简短地商议一番之后，宣布裁断为“意外死亡”时，在场的人谁也不觉得意外。
+可证人再没什么可说的了——只是建议给银行的墨尔本代理处拍电报查问一番，因为想在英格兰再多查出什么，恐怕是没多大指望了。聆讯的中段到此便告结束——最后一段随之开始，布赖斯怀着越来越焦灼的心情注视着。因为验尸官说出的某些话很快就让人看出，前一天阿奇代尔在俱乐部里当着布赖斯的面提出的那套说法，已经得了当局的青睐，而陪审员们被带去出事现场那一趟，本是验尸官有意安排、好让他们先入为主地偏向那套说法的。于是阿奇代尔本人——他代表领取教堂聘金的那些建筑师——被传上来陈述意见，而他陈述的内容，与布赖斯二十四小时前听他说过的几乎一字不差。他之后是首席石匠，表达了同样斩钉截铁的看法——真正的实情是：回廊那处的地坪在那一个特定位置已经磨得太光，又以那样一个陡峭的角度向着那道敞开的门洞倾斜，以致那不幸的人在上面失了脚，还来不及稳住身子，便从拱门里摔了出去，越过圣赖莎阶梯那残破的顶端坠了下去。尽管应一位陪审员的要求，瓦纳被重新传唤，并且一口咬定他原先的说法——他看见了一只手，他坚称那绝不是死者的手——但事情很快就清楚了：陪审团和验尸官一样，都认为瓦纳是在惊恐与激动之中看花了眼。于是，当陪审长与同僚们极简短地商议一番之后，宣布裁断为“意外死亡”时，在场的人谁也不觉得意外。
 
 “这么说，咱们这座城总算洗清了杀人命的嫌疑啦！”坐在布赖斯旁边的一个人说道，“这总归是桩好事！医生您想，大教堂里头要是出了桩凶杀案，那多难听。那还要扯上亵渎神明一类的罪名呢——种种麻烦事就都来了。”
 
@@ -1616,7 +1629,7 @@ But the witness had no more to say﻿—except to suggest that the bank’s Melb
 Bryce made no answer. He was watching Ransford, who was talking to the Coroner. And he was not mistaken now﻿—Ransford’s face bore all the signs of infinite relief. From﻿—what? Bryce turned, to leave the stuffy, rapidly-emptying court. And as he passed the centre table he saw old Simpson Harker, who, after sitting in attentive silence for three hours had come up to it, picked up the *History of Barthorpe* which had been found in Braden’s suitcase and was inquisitively peering at its title page.
 
 ===Chinese===
-布赖斯没有作答。他正留意着兰斯福德——兰斯福德正在同验尸官说话。这一回他绝没有看错——兰斯福德的脸上满是如释重负的神情。那是从——什么当中解脱出来的呢？布赖斯转过身，打算离开这闷浊的、正在迅速散场的法庭。他从屋子中央那张桌子旁经过时，瞥见老辛普森·哈克——这老人一言不发、全神贯注地坐了整整三个钟头之后，这会儿走到了桌前，拿起那本在布雷登手提箱里发现的《巴索普志》（History of Barthorpe），正好奇地端详着它的扉页。
+布赖斯没有作答。他正留意着兰斯福德——兰斯福德正在同验尸官说话。这一回他绝没有看错——兰斯福德的脸上满是如释重负的神情。那是从——什么当中解脱出来的呢？布赖斯转过身，打算离开这闷浊的、正在迅速散场的法庭。他从屋子中央那张桌子旁经过时，瞥见老辛普森·哈克——这老人一言不发、全神贯注地坐了整整三个钟头之后，这会儿走到了桌前，拿起那本在布雷登手提箱里发现的《巴索普志》，正好奇地端详着它的扉页。
 
 ## VII — The Double Trail / 第七章　双重线索
 
@@ -1628,7 +1641,8 @@ Pemberton Bryce was not the only person in Wrychester who was watching Ransford 
 “In the state of mind in which Varner was at that moment,” replied Ransford, “he wouldn’t be very well able to decide definitely on what he really did see. His vision would retain confused images. Probably he saw the dead man’s hand—he was wearing a black coat and white linen. The verdict was a most sensible one.”
 
 ===Chinese===
-在这桩事的整个经过中，赖彻斯特城里密切留意着兰斯福德的，并非只有彭伯顿·布赖斯一人。玛丽·比尤里这个姑娘，观察与洞察之力都超出常人，很快就看出她的监护人对「乐园」那桩事所感到的烦忧异乎寻常。她深知兰斯福德是个心肠极软的人，天性里颇有一股多情的成分：他对贫苦病人所怀的关切向来超出一个医者的本分，城里也因此公认他照料这类病人是尽心尽力、名副其实的。然而即便在玛丽看来，他竟会因一个素不相识之人的死而如此失态——茶饭不思，至少有两三日心神不宁，连她和弟弟都看得出反常——这也未免叫人意外。他对这桩惨剧的言谈倒是得体而寻常——一桩极令人痛心的事——这可怜人命运悲惨——委实费解、扑朔迷离，诸如此类——可他心底的挂念显然不止于此。她一问起案子的详情，他便坐立不安；迪克·比尤里带着学生气，追问那些属于专业范围的细节时，他简直有些恼火；验尸聆讯那天早晨他下楼用早餐时，眼角的皱纹和脸上的憔悴之色让她确信，他一夜未曾安眠。可他从验尸聆讯回来，她便察觉了变化——以她的机敏，一眼便看出兰斯福德如释重负。那晚用晚餐时他果真把这份轻松说了出来，说陪审团所作的裁定已驱散了一重可怖的嫌疑；他说，赖彻斯特大教堂倘若因成一桩命案的现场而落得个不好的名声，那可不是什么愉快的事。
+
+在这桩事的整个经过中，赖彻斯特城里密切留意着兰斯福德的，并非只有彭伯顿·布赖斯一人。玛丽·比尤里这个姑娘，观察与洞察之力都超出常人，很快就看出她的监护人对“乐园”那桩事所感到的烦忧异乎寻常。她深知兰斯福德是个心肠极软的人，天性里颇有一股多情的成分：他对贫苦病人所怀的关切向来超出一个医者的本分，城里也因此公认他照料这类病人是尽心尽力、名副其实的。然而即便在玛丽看来，他竟会因一个素不相识之人的死而如此失态——茶饭不思，至少有两三日心神不宁，连她和弟弟都看得出反常——这也未免叫人意外。他对这桩惨剧的言谈倒是得体而寻常——一桩极令人痛心的事——这可怜人命运悲惨——委实费解、扑朔迷离，诸如此类——可他心底的挂念显然不止于此。她一问起案子的详情，他便坐立不安；迪克·比尤里带着学生气，追问那些属于专业范围的细节时，他简直有些恼火；验尸聆讯那天早晨他下楼用早餐时，眼角的皱纹和脸上的憔悴之色让她确信，他一夜未曾安眠。可他从验尸聆讯回来，她便察觉了变化——以她的机敏，一眼便看出兰斯福德如释重负。那晚用晚餐时他果真把这份轻松说了出来，说陪审团所作的裁定已驱散了一重可怖的嫌疑；他说，赖彻斯特大教堂倘若因成一桩命案的现场而落得个不好的名声，那可不是什么愉快的事。
 
 “话虽如此，”通晓满城风言风语的迪克说道，“瓦纳可一直咬着他当初那套说法不放。瓦纳说——今天下午验尸聆讯结束之后他还说——他对自己所见的事绝对确信，他不仅看见了一只戴着白袖口、伸在黑衣袖里的手，还看见阳光在那袖口的链扣上闪了一下，仿佛那是金子或钻石。这可是相当过硬的证据了，先生，是不是？”
 
@@ -1644,7 +1658,7 @@ No more was said after that, and that evening Ransford was almost himself again.
 ===Chinese===
 此后再无人提起这事，那天傍晚兰斯福德几乎又恢复如常了。可也只是几乎。玛丽不止一次撞见他神色凝重、显然心事重重的样子；也不止一次听见他重重地叹气。可直到两天之后，他才在早餐时重新提起这事，说他要去参加约翰·布雷登的葬礼——葬礼就在那天上午举行。
 
-“我已吩咐马车十一点来，”他说，“我也跟尼科尔森医生（Dr. Nicholson）说好了，十一点到正午之间若有紧急出诊，便由他代为照应——所以万一有这样的召唤，你们可以打电话给他。我们几个人要去送送这可怜人——让一个外乡人这样孤零零地下葬未免太不像话，更何况是遭了这样一桩横祸。教长与教士会（the Dean and Chapter）会有人到场，城里也有三四位主要士绅，因此他还不至于太过冷清。还有——”说到这里他顿了一下，有些不安地望了玛丽一眼（迪克已经上学去了，这些话他都是对玛丽一个人说的）——“有一桩小事，我想托你去办——你办起来要比我妥当。这人似乎一个亲友也没有；至少在这里是如此——尽管闹得满城皆知，却没有任何亲属露面——所以——你不觉得，倘若——稍微周到些，嗯？——在他的坟上放个花圈，或者一个花十字，或诸如此类的东西——也算表示——你明白吧？”
+“我已吩咐马车十一点来，”他说，“我也跟尼科尔森医生（Dr. Nicholson）说好了，十一点到正午之间若有紧急出诊，便由他代为照应——所以万一有这样的召唤，你们可以打电话给他。我们几个人要去送送这可怜人——让一个外乡人这样孤零零地下葬未免太不像话，更何况是遭了这样一桩横祸。教长与教士会会有人到场，城里也有三四位主要士绅，因此他还不至于太过冷清。还有——”说到这里他顿了一下，有些不安地望了玛丽一眼（迪克已经上学去了，这些话他都是对玛丽一个人说的）——“有一桩小事，我想托你去办——你办起来要比我妥当。这人似乎一个亲友也没有；至少在这里是如此——尽管闹得满城皆知，却没有任何亲属露面——所以——你不觉得，倘若——稍微周到些，嗯？——在他的坟上放个花圈，或者一个花十字，或诸如此类的东西——也算表示——你明白吧？”
 
 “你能想到这个，真是太周到了，”玛丽说，“你要我怎么做呢？”
 
@@ -1660,13 +1674,13 @@ She would do anything that seemed good to Ransford—but all the same she wonder
 
 “当然，”玛丽答道，“我会办妥的。”
 
-凡是兰斯福德觉得妥当的事，她没有不照办的——可她仍旧纳闷，他对一个素昧平生之人何以表现出这样异乎寻常的关切。她最终把这归之于兰斯福德那份无可否认的多情——这人的悲惨命运触动了他。那天下午，圣威伯特教堂的掘墓人把那座新坟指给比尤里小姐和萨克维尔·博纳姆先生（Mr. Sackville Bonham）看：一个捧着花圈，另一个抱了一大束百合。萨克维尔是在花店里偶然碰见玛丽的——他原是去替母亲办事——听说了她的来意之后，顿时被这个念头打动——抑或是被讨好比尤里小姐的念头打动——当即自己也买了花——记在她的账上——并且执意要陪玛丽一同前往墓地。
+凡是兰斯福德觉得妥当的事，她没有不照办的——可她仍旧纳闷，他对一个素昧平生之人何以表现出这样异乎寻常的关切。她最终把这归之于兰斯福德那份无可否认的多情——这人的悲惨命运触动了他。那天下午，圣威伯特教堂的教堂工役把那座新坟指给比尤里小姐和萨克维尔·博纳姆先生看：一个捧着花圈，另一个抱了一大束百合。萨克维尔是在花店里偶然碰见玛丽的——他原是去替母亲办事——听说了她的来意之后，顿时被这个念头打动——抑或是被讨好比尤里小姐的念头打动——当即自己也买了花——记在她的账上——并且执意要陪玛丽一同前往墓地。
 
 ===Original===
 Bryce heard of this tribute to John Braden next day—from Mrs. Folliot, Sackville Bonham’s mother, a large lady who dominated certain circles of Wrychester society in several senses. Mrs. Folliot was one of those women who have been gifted by nature with capacity—she was conspicuous in many ways. Her voice was masculine; she stood nearly six feet in her stoutly-soled shoes; her breadth corresponded to her height; her eyes were piercing, her nose Roman; there was not a curate in Wrychester who was not under her thumb, and if the Dean himself saw her coming, he turned hastily into the nearest shop, sweating with fear lest she should follow him. Endued with riches and fortified by assurance, Mrs. Folliot was the presiding spirit in many movements of charity and benevolence; there were people in Wrychester who were unkind enough to say—behind her back—that she was as meddlesome as she was most undoubtedly autocratic, but, as one of her staunchest clerical defenders once pointed out, these grumblers were what might be contemptuously dismissed as five-shilling subscribers. Mrs. Folliot, in her way, was undoubtedly a power—and for reasons of his own Pemberton Bryce, whenever he met her—which was fairly often—was invariably suave and polite.
 
 ===Chinese===
-第二天，布赖斯便听说了献给约翰·布雷登的这份悼念——消息来自萨克维尔·博纳姆的母亲福利奥特太太（Mrs. Folliot），这位体格壮硕的夫人从好几个意义上说，都主宰着赖彻斯特社交界的某些圈子。福利奥特太太属于那种天分过人的女人——她在许多方面都十分惹眼。她的嗓音带着男气；脚踩厚底鞋，身高将近六英尺（six feet）；身板横阔，与身高相称；目光犀利，鼻梁是罗马式的；全赖彻斯特没有一个助理牧师不捏在她手心里，就连教长本人若是远远瞧见她走来，也会慌忙闪进最近的一家店铺，直冒冷汗，生怕她尾随而至。福利奥特太太财力雄厚、底气十足，是许多慈善与公益事业的牵头人；赖彻斯特有些人刻薄得很——自然是在背后——说她专断独行为人所共知，也好管闲事得与之旗鼓相当；可正如她最忠心的一位教士辩护者所指出的，这些怨言满腹的人，不过是些只肯捐五先令（five-shilling）的主儿，大可鄙夷地不予理会。福利奥特太太无疑也是个有势力的人物——而彭伯顿·布赖斯出于自己的盘算，每逢遇见她——这倒也不算少见——总是百般殷勤、彬彬有礼。
+第二天，布赖斯便听说了献给约翰·布雷登的这份悼念——消息来自萨克维尔·博纳姆的母亲福利奥特太太，这位体格壮硕的夫人从好几个意义上说，都主宰着赖彻斯特社交界的某些圈子。福利奥特太太属于那种天分过人的女人——她在许多方面都十分惹眼。她的嗓音带着男气；脚踩厚底鞋，身高将近六英尺；身板横阔，与身高相称；目光犀利，鼻梁是罗马式的；全赖彻斯特没有一个助理牧师不捏在她手心里，就连教长本人若是远远瞧见她走来，也会慌忙闪进最近的一家店铺，直冒冷汗，生怕她尾随而至。福利奥特太太财力雄厚、底气十足，是许多慈善与公益事业的牵头人；赖彻斯特有些人刻薄得很——自然是在背后——说她专断独行为人所共知，也好管闲事得与之旗鼓相当；可正如她最忠心的一位教士辩护者所指出的，这些怨言满腹的人，不过是些只肯捐五先令的主儿，大可鄙夷地不予理会。福利奥特太太无疑也是个有势力的人物——而彭伯顿·布赖斯出于自己的盘算，每逢遇见她——这倒也不算少见——总是百般殷勤、彬彬有礼。
 
 ===Original===
 “Most mysterious thing, this, Dr. Bryce,” remarked Mrs. Folliot in her deepest tones, encountering Bryce, the day after the funeral, at the corner of a back street down which she was about to sail on one of her charitable missions, to the terror of any of the women who happened to be caught gossiping. “What, now, should make Dr. Ransford cause flowers to be laid on the grave of a total stranger? A sentimental feeling? Fiddle-de-dee! There must be some reason.”
@@ -1704,11 +1718,11 @@ Bryce heard of this tribute to John Braden next day—from Mrs. Folliot, Sackvil
 “Mrs. Deramore, who lives, as you know, next to Dr. Ransford,” replied Mrs. Folliot, “told me this morning that on the morning of the accident, happening to look out of one of her upper windows, she saw a man whom, from the description given in the newspapers, was, Mrs. Deramore feels assured, was the mysterious stranger, crossing the Close towards the Cathedral in, Mrs. Deramore is positive, a dead straight line from Dr. Ransford’s garden—as if he had been there. Dr. Bryce!—a direct question should have been asked of Dr. Ransford—had he ever seen that man before?”
 
 ===Chinese===
-“这事我也听说了——是从别的出席验尸聆讯的人那里听来的，”福利奥特太太应道。“依我看，咱们这位验尸官（Coroner）——别的不说，倒是个正派人——办起事来却不够较真。今早我看了报纸，就对福利奥特先生说，依我之见，那场聆讯本该押后，等查清更多详情再办。我就知道有一桩详情，那聆讯上提都没人提起！”
+“这事我也听说了——是从别的出席验尸聆讯的人那里听来的，”福利奥特太太应道。“依我看，咱们这位验尸官——别的不说，倒是个正派人——办起事来却不够较真。今早我看了报纸，就对福利奥特先生说，依我之见，那场聆讯本该押后，等查清更多详情再办。我就知道有一桩详情，那聆讯上提都没人提起！”
 
 “哦？”布赖斯说，“什么详情？”
 
-“德拉莫尔太太（Mrs. Deramore），您知道的，就住在兰斯福德医生隔壁，”福利奥特太太答道，“今天早上告诉我，说那天早晨出事的时候，她恰巧从楼上一扇窗户朝外张望，看见一个男人——德拉莫尔太太确信，从报纸上所写的形貌来看，那人正是那个神秘的陌生人——正穿过教堂区（the Close）朝大教堂走去，而且德拉莫尔太太敢肯定，他走的是一条笔直的线，正来自兰斯福德医生家花园那个方向——仿佛他刚从那儿出来似的。布赖斯医生！——本来该直接向兰斯福德医生问一个问题——他从前可曾见过那个人？”
+“德拉莫尔太太（Mrs. Deramore），您知道的，就住在兰斯福德医生隔壁，”福利奥特太太答道，“今天早上告诉我，说那天早晨出事的时候，她恰巧从楼上一扇窗户朝外张望，看见一个男人——德拉莫尔太太确信，从报纸上所写的形貌来看，那人正是那个神秘的陌生人——正穿过教堂区朝大教堂走去，而且德拉莫尔太太敢肯定，他走的是一条笔直的线，正来自兰斯福德医生家花园那个方向——仿佛他刚从那儿出来似的。布赖斯医生！——本来该直接向兰斯福德医生问一个问题——他从前可曾见过那个人？”
 
 ===Original===
 “Ah, but you see, Mrs. Folliot, the Coroner didn’t know what Mrs. Deramore saw, so he couldn’t ask such a question, nor could anyone else,” remarked Bryce, who was wondering how long Mrs. Deramore remained at her upper window and if she saw him follow Braden. “But there are circumstances, no doubt, which ought to be inquired into. And it’s certainly very curious that Dr. Ransford should send a wreath to the grave of—a stranger.”
@@ -1718,11 +1732,12 @@ He went away convinced that Mrs. Folliot’s inquisitiveness had been aroused, a
 The question of the scrap of paper found in Braden’s purse, and of the exact whereabouts of Richard Jenkins’s grave in Paradise, he left for the time being. What was now interesting him chiefly was the advertisement in the *Times* to which the bank-manager from London had drawn attention. He had made haste to buy a copy of the *Times* and to cut out the advertisement. There it was—old friend Marco was wanted by (presumably old friend) Sticker, and whoever Sticker might be he could certainly be found under care of J. Braden. It had never been in doubt a moment, in Bryce’s mind, that Sticker was J. Braden himself. Who, now, was Marco? Who—a million to one on it!—but Ransford, whose Christian name was Mark?
 
 ===Chinese===
+
 “啊，可是您瞧，福利奥特太太，验尸官并不知道德拉莫尔太太看见的情形，所以他也无从问出这样的问题，旁人就更不行了，”布赖斯说道，心里却暗自琢磨，德拉莫尔太太在楼上窗前逗留了多久，又是否瞧见他跟着布雷登。“不过确有些情形，无疑是该查一查的。兰斯福德医生竟会给一个——陌生人的坟上送去花圈，这也确实古怪得很。”
 
 他走开时心里笃定：福利奥特太太的好奇心已被撩拨起来，她的舌头是闲不住的——福利奥特太太一旦无人拦阻，天生就有制造舆论氛围的本事，只要她脑子里认定了兰斯福德医生与那死者之间有什么神秘瓜葛，她不把这疑心四处传扬开去，是决计不会罢休的。至于布赖斯自己，他要的却不止是疑心——他要的是事实、是详情、是确凿的材料。于是他又把迄今所积攒的种种证据，从头到尾盘算了一遍。
 
-布雷登钱袋里发现的那张纸片、「乐园」中理查德·詹金斯（Richard Jenkins）墓的确切位置——这两个问题他暂且搁下。眼下最教他上心的，是从伦敦来的那位银行经理所提起的、《泰晤士报》（*Times*）上的一则启事。他赶忙买了一份《泰晤士报》，把那则启事剪了下来。启事就在那儿——老朋友马可（Marco）被（想必也是老朋友的）斯蒂克（Sticker）寻觅；而斯蒂克无论是什么人，只消由「J. 布雷登」转交便必定能找到。在布赖斯心里，斯蒂克便是 J. 布雷登本人——这事他一刻也不曾怀疑过。那么，马可是谁呢？——百万分之九十九的可能——除了兰斯福德，还能是谁？兰斯福德的名字，正是马克（Mark）啊。
+布雷登钱袋里发现的那张纸片、“乐园”中理查德·詹金斯墓的确切位置——这两个问题他暂且搁下。眼下最教他上心的，是从伦敦来的那位银行经理所提起的、《泰晤士报》上的一则启事。他赶忙买了一份《泰晤士报》，把那则启事剪了下来。启事就在那儿——老朋友马科被（想必也是老朋友的）斯蒂克寻觅；而斯蒂克无论是什么人，只消由“J. 布雷登”转交便必定能找到。在布赖斯心里，斯蒂克便是 J. 布雷登本人——这事他一刻也不曾怀疑过。那么，马科是谁呢？——十拿九稳、百无一失——除了兰斯福德，还能是谁？兰斯福德的名字，正是马克（Mark）啊。
 
 ===Original===
 He reckoned up his chances of getting at the truth of the affair anew that night. As things were, it seemed unlikely that any relations of Braden would now turn up. The Wrychester Paradise case, as the reporters had aptly named it, had figured largely in the newspapers, London and provincial; it could scarcely have had more publicity—yet no one, save this bank-manager, had come forward. If there had been anyone to come forward the bank-manager’s evidence would surely have proved an incentive to speed—for there was a sum of ten thousand pounds awaiting John Braden’s next-of-kin. In Bryce’s opinion the chance of putting in a claim to ten thousand pounds is not left waiting forty-eight hours—whoever saw such a chance would make instant use of telegraph or telephone. But no message from anybody professing relationship with the dead man had so far reached the Wrychester police.
@@ -1734,9 +1749,9 @@ Therefore, information about Braden, leading to knowledge of his association or 
 ===Chinese===
 那天夜里，他重新估量了一遍自己探得此事真相的胜算。就目前情形看，布雷登的亲属恐怕是不会再露面了。记者们很贴切地把这案子称作“赖彻斯特‘乐园’案”，伦敦和外省的报纸都大登特登；这事闹得几乎尽人皆知——可除了那位银行经理，再无一人现身。倘若真有什么人要现身，银行经理的证词理当是一桩催促他们赶早的动因——因为有一万英镑的款项，正等着约翰·布雷登的最近亲属来领。在布赖斯看来，能够认领一万英镑的机会，断不会搁上四十八个钟头没人理会——谁瞧见这样的机会，都会立刻拍电报、打电话。然而赖彻斯特警方至今没有收到任何自称与死者有亲故之人的音讯。
 
-通盘权衡之后，布赖斯觉得，眼下再没有比安布罗斯·坎帕尼（Ambrose Campany）所提的那条更好的线索了——巴索普（Barthorpe）。布赖斯心想，安布罗斯·坎帕尼虽是个书蠹，却是个精明干练的家伙——是个有主意的人。他那个说法确实大有道理：一个人若不是与巴索普有什么干系，多半不会去买一本专讲巴索普这种不起眼小镇的旧书——倘若坎帕尼的推断成立，巴索普很可能就是约翰·布雷登的故乡。
+通盘权衡之后，布赖斯觉得，眼下再没有比安布罗斯·坎帕尼所提的那条更好的线索了——巴索普。布赖斯心想，安布罗斯·坎帕尼虽是个书蠹，却是个精明干练的家伙——是个有主意的人。他那个说法确实大有道理：一个人若不是与巴索普有什么干系，多半不会去买一本专讲巴索普这种不起眼小镇的旧书——倘若坎帕尼的推断成立，巴索普很可能就是约翰·布雷登的故乡。
 
-因此，关于布雷登的消息——能进而揭示他与兰斯福德之间交往或瓜葛的消息——或许能在巴索普找到。诚然，巴索普警方此前已经回报说，他们对什么布雷登一无所知，但布赖斯觉得这压根算不了什么——他早已断定，布雷登是个假名。况且他若去巴索普，并不打算惊动警方——他另有一些比这高明的打听事情的法子。去不去呢？——值不值得费这个事？稍一思索，他便拿定了主意——凡是能助他紧紧攥住马克·兰斯福德的事，都值得一做。他向来是个说干就干的人，当即绕到公共图书馆（Free Library），借来一本地名辞典（gazeteer），查到了巴索普的详情。他从书上得知：巴索普是莱斯特郡（Leicestershire）北部一座古老的集镇，居民两千，除曾是玫瑰战争（the Wars of the Roses）时期一场战役的战场之外，别无可称；其主要营生是农业与织袜业——显然是个迟缓、慵懒的老地方。
+因此，关于布雷登的消息——能进而揭示他与兰斯福德之间交往或瓜葛的消息——或许能在巴索普找到。诚然，巴索普警方此前已经回报说，他们对什么布雷登一无所知，但布赖斯觉得这压根算不了什么——他早已断定，布雷登是个假名。况且他若去巴索普，并不打算惊动警方——他另有一些比这高明的打听事情的法子。去不去呢？——值不值得费这个事？稍一思索，他便拿定了主意——凡是能助他紧紧攥住马克·兰斯福德的事，都值得一做。他向来是个说干就干的人，当即绕到公共图书馆（Free Library），借来一本地名辞典（gazeteer），查到了巴索普的详情。他从书上得知：巴索普是莱斯特郡北部一座古老的集镇，居民两千，除曾是玫瑰战争（the Wars of the Roses）时期一场战役的战场之外，别无可称；其主要营生是农业与织袜业——显然是个迟缓、慵懒的老地方。
 
 ===Original===
 That night Bryce packed a handbag with small necessaries for a few days’ excursion, and next morning he took an early train to London; the end of that afternoon found him in a Midland northern-bound express, looking out on the undulating, green acres of Leicestershire. And while his train was making a three minutes’ stop at Leicester itself, the purpose of his journey was suddenly recalled to him by hearing the strident voices of the porters on the platform.
@@ -1762,7 +1777,7 @@ One of two other men who shared a smoking compartment with Bryce turned to his c
 “Well—it’s an odd case—a very odd case,” said the first speaker. “And—as there’s ten thousand pounds in question, more will be heard of it. Somebody’ll be after that, you may be sure!”
 
 ===Chinese===
-“嗯，我倒不觉得这事有什么特别稀奇的，”另一个人答道，“那本旧书嘛，他可能是出于许多种说得通的缘故才买下的。不——这案子我在报上全读过，那本旧书一节，我并不怎么上心。不过我跟您说——倒有一件事让我留意上了。这片巴索普地方我熟——再过几分钟咱们就到了——我来来回回走过不少。报上说这陌生人的名字叫约翰·布雷登。可就在巴索普边上——城外一两英里（a mile or two）的地方——有个村子正叫这名字——布雷登梅德沃斯（Braden Medworth）。这可是个古怪的巧合——再联系到这人还随身带着一本关于巴索普的旧书——嘿，这里头说不定真有文章——兴许比我起初想的还多些。”
+“嗯，我倒不觉得这事有什么特别稀奇的，”另一个人答道，“那本旧书嘛，他可能是出于许多种说得通的缘故才买下的。不——这案子我在报上全读过，那本旧书一节，我并不怎么上心。不过我跟您说——倒有一件事让我留意上了。这片巴索普地方我熟——再过几分钟咱们就到了——我来来回回走过不少。报上说这陌生人的名字叫约翰·布雷登。可就在巴索普边上——城外一两英里的地方——有个村子正叫这名字——布雷登梅德沃斯（Braden Medworth）。这可是个古怪的巧合——再联系到这人还随身带着一本关于巴索普的旧书——嘿，这里头说不定真有文章——兴许比我起初想的还多些。”
 
 “嗯——这案子是古怪——很古怪，”先前说话的那位说道，“而且——既然里头牵着一万英镑，后头必定还有下文。准会有人冲着这笔钱来的，您放心好了！”
 
@@ -1774,7 +1789,7 @@ It was too late to attempt any investigations that evening, and when Bryce had f
 ===Chinese===
 布赖斯在巴索普下了车，暗自庆幸运气不错——坐在远处角落里的那个人无意中给了他一个提示。他要到布雷登梅德沃斯去一趟——这巧合太醒目了，断不容错过。不过先得看看巴索普本身——一座古雅的老派小集镇，就连一些主要宅邸的屋顶至今还盖着茅草，鸣晚钟（curfew bell）的古老习俗也仍旧保留着。他在集市上、本堂教堂的阴影之下，寻见一家老式旅馆；在那间镶着橡木护墙板、四壁挂满猎狐犬主人画像和狩猎与驿站时代古怪旧版画的餐厅里，他舒舒服服地吃了一顿丰盛的晚餐。
 
-这天晚上要想着手查探什么，已经太迟了。布赖斯慢条斯理地吃完晚餐，便踱进了吸烟室——一间比餐厅还要古老、还要古怪的屋子。这种房间，只有在年代久远的老宅子里才见得到——一间满是凹角与旮旯的屋子，一座宽大的敞口壁炉，陈设着旧家具、旧画和各色古董摆件——小城外省里那些守旧派的生意人，晚上仍爱聚到这样的地方来，而不屑光顾时髦的政治俱乐部。布赖斯走进去时，屋里已有好几个这路人，正彼此谈着地方政治；他觅了个僻静的角落坐下吸烟，指望从周遭的闲谈里觅些乐子——凡事都能让他觉出兴味和趣味来，原是他的脾性。可他刚刚在一张软垫厚实的扶手椅里坐稳，门又开了，走进屋来的，竟是老辛普森·哈克（Simpson Harker，绰号老哈克）。
+这天晚上要想着手查探什么，已经太迟了。布赖斯慢条斯理地吃完晚餐，便踱进了吸烟室——一间比餐厅还要古老、还要古怪的屋子。这种房间，只有在年代久远的老宅子里才见得到——一间满是凹角与旮旯的屋子，一座宽大的敞口壁炉，陈设着旧家具、旧画和各色古董摆件——小城外省里那些守旧派的生意人，晚上仍爱聚到这样的地方来，而不屑光顾时髦的政治俱乐部。布赖斯走进去时，屋里已有好几个这路人，正彼此谈着地方政治；他觅了个僻静的角落坐下吸烟，指望从周遭的闲谈里觅些乐子——凡事都能让他觉出兴味和趣味来，原是他的脾性。可他刚刚在一张软垫厚实的扶手椅里坐稳，门又开了，走进屋来的，竟是老辛普森·哈克。
 
 ## VIII — The Best Man / 第八章　伴郎
 
@@ -1788,7 +1803,7 @@ Old Harker’s shrewd eyes, travelling round the room as if to inspect the compa
 He had the lie ready as soon as he set eyes on Harker, and whether the old man believed it or not, he showed no sign of either belief or disbelief. He took the chair which Bryce drew forward and pulled out an old-fashioned cigar-case, offering it to his companion.
 
 ===Chinese===
-老哈克那双精明的眼睛，把屋子四下里扫了一圈，仿佛在审视自己落入的这拨人，几乎立刻便落到了布赖斯身上——只是布赖斯已然抢在前头，摆出一副无辜而由衷惊讶的神情与模样。哈克倒装作毫不惊讶——他满脸都是心头那份惊愕：只见那年轻人站起身来，把他让到一张舒适安乐椅里——而那张椅子，方才正是布赖斯自己坐着的。
+老哈克那双精明的眼睛，把屋子四下里扫了一圈，仿佛在审视自己落入的这拨人，几乎立刻便落到了布赖斯身上——只是布赖斯已然抢在前头，摆出一副无辜而由衷惊讶的神情与模样。哈克丝毫没有故作惊讶——他满脸流露的正是心头实实在在的惊愕：只见那年轻人站起身来，把他让到一张舒适安乐椅里——而那张椅子，方才正是布赖斯自己坐着的。
 
 “哎呀！”他一面点头致谢一面说道，“我万万没想到会在这么偏远的地方碰见您，布赖斯医生！从赖彻斯特出来，这么远的路，两个赖彻斯特人竟然在这儿碰上了，先生。”
 
@@ -1832,6 +1847,7 @@ If Bryce had risen earlier next morning, and had taken the trouble to track old 
 “And now as regards this young fellow who’s staying across there at the Peacock,” he was saying in conclusion, at the very time that Bryce was leisurely munching his second mutton chop in the Peacock coffee-room, “he’s after something or other﻿—his talk about coming here to see after a practice is all lies!﻿—and you’ll keep an eye on him while he’s in your neighbourhood. Put your best plainclothes man on to him at once﻿—he’ll easily know him from the description I gave you﻿—and let him shadow him wherever he goes. And then let me know of his movement﻿—he’s certainly on the track of something, and what he does may be useful to me﻿—I can link it up with my own work. And as regards the other matter﻿—keep me informed if you come on anything further. Now I’ll go out by your garden and down the back of the town to the station. Let me know, by the by, when this young man at the Peacock leaves here, and, if possible﻿—and you can find out﻿—for where.”
 
 ===Chinese===
+
 两个旅客坐着闲谈，一直聊到就寝时分——可是谁也没有提起那桩近来搅得全赖彻斯特为之骚动的事。布赖斯却始终在心里琢磨，同伴所谓在巴索普有个朋友，是不是不过是个借口；待他独自回到自己卧室里、认真一想，便断定：老哈克是在打着什么与“乐园”之谜有关的自己的算盘。
 
 “安布罗斯·坎帕尼说巴索普那本地方志里藏着线索的时候，那老家伙就在图书馆里，”他暗自盘算，“验尸聆讯之后，我还亲眼看见他在翻那本书。不，不，哈克先生！——事实太明白了——证据太显眼了。可是——赖彻斯特一个退了休的老生意人，跟这桩事有什么相干？我倒不惜出大价钱，想知道哈克到底到这儿来做什么——还有，他在巴索普的朋友是谁。”
@@ -1848,7 +1864,7 @@ The man who had spent a very lazy day in keeping an eye on Bryce, as he visited 
 ===Chinese===
 十一点刚过，布赖斯踱步走进巴索普的集市时，浑然不觉有谁会留意他的行踪。他随口向侍者问了一句，得知那位老先生已经走了——于是他便以为自己已无人监视了。随即，他便按照自己的路数着手查探起来。他可不打算去问当下的居民什么问题，以免招来人家好奇的目光；他有比这高明的法子。每一座城镇，布赖斯心里盘算，都有公共档案——教区登记册、市民名册、选民名册；即便是小城，也有或详或略的行名录——他尽可以在这些材料里，搜找任何提及布雷登这一姓氏之人或家族的记载。他那一整天都花在了这番搜找上，查阅了数不清的文书、册籍和簿子；到了傍晚，他对巴索普的姓氏谱系已是了如指掌，他敢打赌，过去半个世纪之内，这里绝没有住过任何姓布雷登的人。在所有的翻检之中，他一次也没有碰见过这个姓氏。
 
-那个花了整整一个懒散的日子、一路盯着布赖斯在各处公共机构出入查探的人，第二天早晨仍旧盯着他——其时布赖斯比平日早些吃了早饭，正准备第二天的劳作。他跟着他的猎物离开了那座小城：布赖斯正步行往布雷登梅德沃斯去。在布赖斯看来，跑这一趟多少有点白费气力的味道，但村名与赖彻斯特那个死者的姓氏如此相似，也许并非毫无意义，况且从巴索普走去不过两英里（two miles）的路。他发现布雷登梅德沃斯是个极小、极安静、风景如画的地方，一条河的岸边立着一座老教堂，那河看上去倒是垂钓的好去处。在那里，他故技重施，径直找到牧师住宅和牧师本人，请求准许他查阅教区登记册。牧师对赚一笔检索费并无异议，连忙答应布赖斯的请求，问他要往前查多少年，要查的又是什么特定条目。
+那个花了整整一个懒散的日子、一路盯着布赖斯在各处公共机构出入查探的人，第二天早晨仍旧盯着他——其时布赖斯比平日早些吃了早饭，正准备第二天的劳作。他跟着他的猎物离开了那座小城：布赖斯正步行往布雷登梅德沃斯去。在布赖斯看来，跑这一趟多少有点白费气力的味道，但村名与赖彻斯特那个死者的姓氏如此相似，也许并非毫无意义，况且从巴索普走去不过两英里的路。他发现布雷登梅德沃斯是个极小、极安静、风景如画的地方，一条河的岸边立着一座老教堂，那河看上去倒是垂钓的好去处。在那里，他故技重施，径直找到牧师住宅和牧师本人，请求准许他查阅教区登记册。牧师对赚一笔检索费并无异议，连忙答应布赖斯的请求，问他要往前查多少年，要查的又是什么特定条目。
 
 ===Original===
 “No particular entry,” answered Bryce, “and as to period﻿—fairly recent. The fact is, I am interested in names. I am thinking”﻿—here he used one more of his easily found inventions﻿—“of writing a book on English surnames, and am just now inspecting parish registers in the Midlands for that purpose.”
@@ -1866,7 +1882,7 @@ The vicar replied that that was precisely what he had been about to suggest, and
 
 “住在附近，是的；至于村里嘛，不过是到那边客栈里吃顿午饭的工夫罢了，”布赖斯答道，从一扇敞开的窗子朝下面山谷里点头示意——谷中一座古老酒栈紧挨着一座石桥矗立着。“您能不能把这本书借我一个钟头？——这样的话，我要是在索引里瞧出什么特别值得注意的，回头还书时再看原始登记册也来得及。”
 
-牧师答说，这恰恰正是他方才要提的建议，布赖斯便把书带走了。他在客栈的堂屋里坐下等候午饭，随手翻开那编得一丝不苟的索引，迅速浏览起来。翻到第三页，他看见了比尤里（Bewery）这个姓氏。
+牧师答说，这恰恰正是他方才要提的建议，布赖斯便把书带走了。他在客栈的堂屋里坐下等候午饭，随手翻开那编得一丝不苟的索引，迅速浏览起来。翻到第三页，他看见了比尤里这个姓氏。
 
 ===Original===
 If the man who had followed Bryce from Barthorpe to Braden Medworth had been with him in the quiet inn parlour he would have seen his quarry start, and heard him let a stifled exclamation escape his lips. But the follower, knowing his man was safe for an hour, was in the bar outside eating bread and cheese and drinking ale, and Bryce’s surprise was witnessed by no one. Yet he had been so much surprised that if all Wrychester had been there he could not, despite his self-training in watchfulness, have kept back either start or exclamation.
@@ -1880,15 +1896,16 @@ June 19th, 1891. John Brake, bachelor, of the parish of St. Pancras, London, to
 Twenty-two years ago! The Mary Bewery whom Bryce knew in Wrychester was just about twenty﻿—this Mary Bewery, spinster, of Braden Medworth, was, then, in all probability, her mother. But John Brake who married that Mary Bewery﻿—who was he? Who indeed, laughed Bryce, but John Braden, who had just come by his death in Wrychester Paradise? And there was the name of Mark Ransford as witness. What was the further probability? That Mark Ransford had been John Brake’s best man; that he was the Marco of the recent *Times* advertisement; that John Braden, or Brake, was the Sticker of the same advertisement. Clear!﻿—clear as noonday! And﻿—what did it all mean, and imply, and what bearing had it on Braden or Brake’s death?
 
 ===Chinese===
+
 倘若那个从巴索普一路跟踪布赖斯到布雷登梅德沃斯的人，此刻就在这间安静的客栈堂屋里陪着他，便会看见他的猎物猛地一震，听见他喉间漏出一声强压下去的惊呼。然而那个跟踪者，晓得自己的对象这一时半刻跑不了，正待在外面的酒吧间里吃面包奶酪、喝麦芽酒呢，布赖斯的惊愕便没有任何人瞧见。可是他惊得那样厉害，就算全赖彻斯特的人都挤在这里，凭他平素那份养就的警慎工夫，也压不住那一震、那一声。
 
 比尤里！这样一个不常见的姓氏——在这里，在这个偏僻的中部小村子里！——必定与他此番查探的对象有什么瓜葛。那个姓氏赫然映入他眼帘，盖过了一切别的姓氏——比尤里——旁边只有一行页码。他怀着一股笃定有所发现的心情，翻到了第三百八十七页。
 
 那上面有一条记载立刻攫住了他的目光——他明白，自己查到了远超平生所望的东西。他一遍又一遍地读着，满心贪喜地咂摸着自己这份好得出奇的运气。
 
-一八九一年六月十九日。伦敦圣潘克拉斯（St. Pancras）教区之约翰·布雷克（John Brake），未婚，与本文区之玛丽·比尤里，未婚，由本堂牧师主持成婚。见证人：查尔斯·克莱伯恩（Charles Claybourne）、塞利娜·沃默斯利（Selina Womersley）、马克·兰斯福德。
+一八九一年六月十九日。伦敦圣潘克拉斯（St. Pancras）教区之约翰·布雷克（John Brake），未婚，与本教区之玛丽·比尤里，未婚，由本堂牧师主持成婚。见证人：查尔斯·克莱伯恩（Charles Claybourne）、塞利娜·沃默斯利（Selina Womersley）、马克·兰斯福德。
 
-二十二年之前！布赖斯在赖彻斯特认识的那个玛丽·比尤里，眼下恰是二十岁上下——那么，布雷登梅德沃斯的这位“玛丽·比尤里，未婚女子”，十之八九便是她的母亲了。可是娶了那位玛丽·比尤里的约翰·布雷克——他是谁呢？还能是谁呢，布赖斯暗自好笑——除了约翰·布雷登，即刚刚在赖彻斯特“乐园”里送了命的那个人，还能是谁？而马克·兰斯福德的名字赫然在见证人之列。进一步的推论又是什么呢？——马克·兰斯福德便是约翰·布雷克的伴郎；他便是近日《泰晤士报》（*Times*）那则启事里的马可；而约翰·布雷登，亦即布雷克，便是同一则启事里的斯蒂克。再明白不过了！——清楚得如同正午的白日！可是——这一切究竟意味着什么、暗含着什么？它与布雷登——或布雷克——的死又有什么干系？
+二十二年之前！布赖斯在赖彻斯特认识的那个玛丽·比尤里，眼下恰是二十岁上下——那么，布雷登梅德沃斯的这位“玛丽·比尤里，未婚女子”，十之八九便是她的母亲了。可是娶了那位玛丽·比尤里的约翰·布雷克——他是谁呢？还能是谁呢，布赖斯暗自好笑——除了约翰·布雷登，即刚刚在赖彻斯特“乐园”里送了命的那个人，还能是谁？而马克·兰斯福德的名字赫然在见证人之列。进一步的推论又是什么呢？——马克·兰斯福德便是约翰·布雷克的伴郎；他便是近日《泰晤士报》那则启事里的马科；而约翰·布雷登，亦即布雷克，便是同一则启事里的斯蒂克。再明白不过了！——清楚得如同正午的白日！可是——这一切究竟意味着什么、暗含着什么？它与布雷登——或布雷克——的死又有什么干系？
 
 ===Original===
 Before he ate his cold beef, Bryce had copied the entry from the reprinted register, and had satisfied himself that Ransford was not a name known to that village﻿—Mark Ransford was the only person of the name mentioned in the register. And his lunch done, he set off for the vicarage again, intent on getting further information, and before he reached the vicarage gates noticed, by accident, a place whereat he was more likely to get it than from the vicar﻿—who was a youngish man. At the end of the few houses between the inn and the bridge he saw a little shop with the name Charles Claybourne painted roughly above its open window. In that open window sat an old, cheery-faced man, mending shoes, who blinked at the stranger through his big spectacles.
@@ -2042,13 +2059,13 @@ Bryce made his best bow and assumed his suavest and most ingratiating manner.
 “I don’t know the present vicar,” remarked Mr. Gilwaters, motioning Bryce to a chair, and taking another close by. “Clayborne, of course, I remember very well indeed﻿—he must be getting an old man now﻿—like myself! What is it you want to know, now?”
 
 ===Chinese===
-第二天上午十一点钟，布赖斯发觉自己已置身于一所小宅子里那间四壁皆书的客厅之中；那宅子坐落在韦斯特本格罗夫（Westbourne Grove）附近一条僻静的街上。壁炉架的上方，在一堆杂七杂八的画作与照片中间，挂着一幅布雷登梅德沃斯（Braden Medworth）的水彩画——不多时，一位白发如银的老教士走了进来，布赖斯当即断定此人便是布雷登梅德沃斯的前任牧师；老人满眼探究地打量了一番这位访客，又看了看布赖斯递名求见的那张名片。
+第二天上午十一点钟，布赖斯发觉自己已置身于一所小宅子里那间四壁皆书的客厅之中；那宅子坐落在韦斯特本格罗夫（Westbourne Grove）附近一条僻静的街上。壁炉架的上方，在一堆杂七杂八的画作与照片中间，挂着一幅布雷登梅德沃斯的水彩画——不多时，一位白发如银的老教士走了进来，布赖斯当即断定此人便是布雷登梅德沃斯的前任牧师；老人满眼探究地打量了一番这位访客，又看了看布赖斯递名求见的那张名片。
 
 “布赖斯医生？”他探询地问，“彭伯顿·布赖斯医生？”
 
 布赖斯极尽恭敬地鞠了一躬，端出他最为温文尔雅、最惹人好感的做派。
 
-“但愿不曾占用您太多的工夫，吉尔沃特斯先生（Mr. Gilwaters）？”他说，“事情是这样的，昨天有人指引我来拜访您——是布雷登梅德沃斯现任的那位牧师；他和那里那位教堂工役（sexton）克莱伯恩（Claybourne）——您当然还记得他——都认为您能够就一桩对我极其要紧的事，给我提供一些消息。”
+“但愿不曾占用您太多的工夫，吉尔沃特斯先生？”他说，“事情是这样的，昨天有人指引我来拜访您——是布雷登梅德沃斯现任的那位牧师；他和那里那位教堂工役克莱伯恩——您当然还记得他——都认为您能够就一桩对我极其要紧的事，给我提供一些消息。”
 
 “现任的那位牧师，我不认识，”吉尔沃特斯先生说着，示意布赖斯落座，自己也在近旁一张椅子上坐下，“克莱伯恩嘛，我当然记得清清楚楚——他如今想必也上了年纪了——和我一样！那么，您到底想知道些什么呢？”
 
@@ -2064,13 +2081,13 @@ The old clergyman started, and looked at his visitor with unusual interest. He g
 The old man sat upright again, with a little toss of his head.
 
 ===Chinese===
-“我不得不把一桩隐情向您和盘托出，”布赖斯答道——他早已把计划定得妥妥帖帖，把说辞也预备得周周全全，“而我相信，吉尔沃特斯先生，您定会替我守密。我在赖彻斯特（Wrychester）行医已有两年，在那里结识了一位年轻的姑娘，我诚心诚意地想娶她为妻。她是我的东家、亦即我充任助手的那位先生的被监护人。等我道出这位姑娘的名字叫——玛丽·比尤里（Mary Bewery），我想您便该开始明白我何以要登门求见了。”
+“我不得不把一桩隐情向您和盘托出，”布赖斯答道——他早已把计划定得妥妥帖帖，把说辞也预备得周周全全，“而我相信，吉尔沃特斯先生，您定会替我守密。我在赖彻斯特行医已有两年，在那里结识了一位年轻的姑娘，我诚心诚意地想娶她为妻。她是我的东家、亦即我充任助手的那位先生的被监护人。等我道出这位姑娘的名字叫——玛丽·比尤里，我想您便该开始明白我何以要登门求见了。”
 
 老教士猛地一惊，带着异乎寻常的专注端详着这位访客。他紧紧抓住扶手椅的扶手，身子向前探了过来。
 
 “玛丽·比尤里！”他低低地、几近耳语般地说，“那个做她——监护人——的男人，叫什么名字？”
 
-“马克·兰斯福德医生（Dr. Mark Ransford），”布赖斯应声而答。
+“马克·兰斯福德医生，”布赖斯应声而答。
 
 老人重新坐直了身子，微微把头一扬。
 
@@ -2090,7 +2107,7 @@ Bryce made no remark. He knew at once that he had struck on something, and it wa
 
 “您想知道的，究竟是什么？”他问道，把先头那句问话又重复了一遍，“莫非——莫非这里头有什么——什么隐情？”
 
-“不错！”布赖斯答道，“一桩我非得查个水落石出的隐情，先生。我斗胆说一句，您是能够帮我的忙的——倘若您肯赏脸的话。我确信——其实我深知！——这位姑娘对自己父母的家世一无所知，兰斯福德向她隐瞒了某一桩事实、某一层真相——而我要把它查个明白。昨日我在布雷登梅德沃斯纯属偶然地——其实是机缘巧合——发现：大约二十二年前，您曾为一位玛丽·比尤里与一位约翰·布雷克（John Brake）主持婚礼，据说那位玛丽·比尤里就是您府上的家庭女教师，而马克·兰斯福德正是约翰·布雷克的男傧相，亦是这场婚礼的证人之一。那么，吉尔沃特斯先生，这几个名字如此惊人的相似，绝不可能毫无干系。所以——这于我至关重要！——您能不能、肯不肯告诉我：您主持其婚事的那位玛丽·比尤里，究竟是什么人？约翰·布雷克又是何许人也？而马克·兰斯福德对他们中任何一个、或对他们两人，又究竟是什么关系？”
+“不错！”布赖斯答道，“一桩我非得查个水落石出的隐情，先生。我斗胆说一句，您是能够帮我的忙的——倘若您肯赏脸的话。我确信——其实我深知！——这位姑娘对自己父母的家世一无所知，兰斯福德向她隐瞒了某一桩事实、某一层真相——而我要把它查个明白。昨日我在布雷登梅德沃斯纯属偶然地——其实是机缘巧合——发现：大约二十二年前，您曾为一位玛丽·比尤里与一位约翰·布雷克主持婚礼，据说那位玛丽·比尤里就是您府上的家庭女教师，而马克·兰斯福德正是约翰·布雷克的男傧相，亦是这场婚礼的证人之一。那么，吉尔沃特斯先生，这几个名字如此惊人的相似，绝不可能毫无干系。所以——这于我至关重要！——您能不能、肯不肯告诉我：您主持其婚事的那位玛丽·比尤里，究竟是什么人？约翰·布雷克又是何许人也？而马克·兰斯福德对他们中任何一个、或对他们两人，又究竟是什么关系？”
 
 ===Original===
 He was wondering, all the time during which he reeled off these questions, if Mr. Gilwaters was wholly ignorant of the recent affair at Wrychester. He might be﻿—a glance round his book-filled room had suggested to Bryce that he was much more likely to be a bookworm than a newspaper reader, and it was quite possible that the events of the day had small interest for him. And his first words in reply to Bryce’s questions convinced Bryce that his surmise was correct and that the old man had read nothing of the Wrychester Paradise mystery, in which Ransford’s name had, of course, figured as a witness at the inquest.
@@ -2100,9 +2117,10 @@ He was wondering, all the time during which he reeled off these questions, if Mr
 “Did you ever see Brake again?” asked Bryce. The old clergyman shook his head.
 
 ===Chinese===
-他一连串抛出这些问题的时候，心里一直琢磨着：吉尔沃特斯先生是否对近日赖彻斯特发生的那桩案子全然不知？这倒也说不定——环顾这间满屋皆书的屋子，布赖斯便觉得，老人与其说是读报的人，不如说更像个书虫，当下发生的那些事，他多半是没什么兴趣的。而老人答话时开口的头几句，便叫布赖斯确信自己猜得不错——这位老人压根儿没读过赖彻斯特“乐园”（the Paradise）那桩谜案的报道；而在那案子的验尸聆讯（inquest）上，兰斯福德的名字自然曾作为证人出现过。
 
-“我已有将近二十年没听过他们当中任何一个人的名字了，”吉尔沃特斯先生说道，“将近二十年——日子可不短！不过，我自然答得上您。玛丽·比尤里原是我们在布雷登梅德沃斯的家庭女教师。她十九岁那年来到我们府上——四年后成了亲。这姑娘无亲无眷——她是在北方一所学校里受的教育——我就是从那所学校聘了她；据我所知，她自幼便在那所学校里生活。再说布雷克和兰斯福德吧。他们是两个从伦敦来的年轻人，常到莱斯特郡（Leicestershire）来钓鱼。兰斯福德小上几岁——他要么是医学院最后一年的学生，要么就是在伦敦什么地方做着助手。布雷克嘛——是伦敦一家大银行某家分行的经理。两个都是讨人喜欢的年轻人，我时常请他们到牧师寓所来坐。到后来，玛丽·比尤里和约翰·布雷克订了婚。我内人和我都颇为意外——我们原以为，不知怎的总觉得，得蒙青睐的会是兰斯福德。然而终归是布雷克——她嫁的也是布雷克，而正如您所言，兰斯福德做了男傧相。布雷克自然把妻子带到伦敦去了——自她成亲那日起，我再没见过她。”
+他一连串抛出这些问题的时候，心里一直琢磨着：吉尔沃特斯先生是否对近日赖彻斯特发生的那桩案子全然不知？这倒也说不定——环顾这间满屋皆书的屋子，布赖斯便觉得，老人与其说是读报的人，不如说更像个书虫，当下发生的那些事，他多半是没什么兴趣的。而老人答话时开口的头几句，便叫布赖斯确信自己猜得不错——这位老人压根儿没读过赖彻斯特“乐园”那桩谜案的报道；而在那案子的验尸聆讯上，兰斯福德的名字自然曾作为证人出现过。
+
+“我已有将近二十年没听过他们当中任何一个人的名字了，”吉尔沃特斯先生说道，“将近二十年——日子可不短！不过，我自然答得上您。玛丽·比尤里原是我们在布雷登梅德沃斯的家庭女教师。她十九岁那年来到我们府上——四年后成了亲。这姑娘无亲无眷——她是在北方一所学校里受的教育——我就是从那所学校聘了她；据我所知，她自幼便在那所学校里生活。再说布雷克和兰斯福德吧。他们是两个从伦敦来的年轻人，常到莱斯特郡来钓鱼。兰斯福德小上几岁——他要么是医学院最后一年的学生，要么就是在伦敦什么地方做着助手。布雷克嘛——是伦敦一家大银行某家分行的经理。两个都是讨人喜欢的年轻人，我时常请他们到牧师寓所来坐。到后来，玛丽·比尤里和约翰·布雷克订了婚。我内人和我都颇为意外——我们原以为，不知怎的总觉得，得蒙青睐的会是兰斯福德。然而终归是布雷克——她嫁的也是布雷克，而正如您所言，兰斯福德做了男傧相。布雷克自然把妻子带到伦敦去了——自她成亲那日起，我再没见过她。”
 
 “那您后来可曾再见过布雷克？”布赖斯问。老教士摇了摇头。
 
@@ -2212,7 +2230,7 @@ Bryce read this over twice before handing back the book.
 
 “比如说——什么？”布赖斯问。
 
-“比如说，亏空的数目其实远比公开出来的要大得多，”吉尔沃特斯先生答道，“比如说，布雷克是个十分精明的恶棍，早已把钱稳稳当当藏到了国外某处，而他的妻子也跑到什么地方——澳大利亚（Australia），或加拿大（Canada），或别的什么遥远的角落——去等他放出来了。当然，这些话我一个字也不信。可事实摆在眼前——她确是消失了！到后来，我想起了兰斯福德，念及他原是布雷克最要好的朋友，便设法去找他。谁知我发现，他——此前一直在伦敦近郊的斯特里瑟姆（Streatham）行医——竟也失踪了。就在布雷克被捕之后不久，兰斯福德忽然卖掉了诊所，走得不知去向——谁也不知道他去了哪里，只道是——出了国。无论如何，我没能寻到他的踪迹。再不久，我便害了一场大病，两三年里缠绵病榻，于是——唉，这事也就此了结，正如我方才所说，这些年来，他们当中任何一个人的消息，我再不曾听过半点。可如今！——如今您却告诉我，有一位玛丽·比尤里，是赖彻斯特一位马克·兰斯福德医生的被监护人——您说的是哪儿来着？”
+“比如说，亏空的数目其实远比公开出来的要大得多，”吉尔沃特斯先生答道，“比如说，布雷克是个十分精明的恶棍，早已把钱稳稳当当藏到了国外某处，而他的妻子也跑到什么地方——澳大利亚，或加拿大（Canada），或别的什么遥远的角落——去等他放出来了。当然，这些话我一个字也不信。可事实摆在眼前——她确是消失了！到后来，我想起了兰斯福德，念及他原是布雷克最要好的朋友，便设法去找他。谁知我发现，他——此前一直在伦敦近郊的斯特里瑟姆（Streatham）行医——竟也失踪了。就在布雷克被捕之后不久，兰斯福德忽然卖掉了诊所，走得不知去向——谁也不知道他去了哪里，只道是——出了国。无论如何，我没能寻到他的踪迹。再不久，我便害了一场大病，两三年里缠绵病榻，于是——唉，这事也就此了结，正如我方才所说，这些年来，他们当中任何一个人的消息，我再不曾听过半点。可如今！——如今您却告诉我，有一位玛丽·比尤里，是赖彻斯特一位马克·兰斯福德医生的被监护人——您说的是哪儿来着？”
 
 ===Original===
 “At Wrychester,” answered Bryce. “She is a young woman of twenty, and she has a brother, Richard, who is between seventeen and eighteen.”
@@ -2226,7 +2244,7 @@ Bryce read this over twice before handing back the book.
 “Said to be dead﻿—long since,” answered Bryce. “And their father, too. They know nothing. Ransford won’t tell them anything. But, as you say﻿—I’ve no doubt of it myself now﻿—they must be the children of John Brake.”
 
 ===Chinese===
-“在赖彻斯特，”布赖斯答道，“是个二十岁的年轻姑娘，她还有一个弟弟理查德（Richard），十七八岁。”
+“在赖彻斯特，”布赖斯答道，“是个二十岁的年轻姑娘，她还有一个弟弟理查德，十七八岁。”
 
 “那一定是布雷克的孩子，毫无疑问！”老人叫道，“我说过的那个婴孩，正是个男孩。天哪！——真是太不可思议了。他们在赖彻斯特有多久了？”
 
@@ -2292,7 +2310,7 @@ This was one of Pemberton Bryce’s ready inventions. He had not the least inten
 
 “我绝不会贸然行事，”布赖斯答道，“凡事体恤她的心情，这一点您尽可放心。承您这般热心，日后事态如何，我会再告知您的。”
 
-这一番话，不过是彭伯顿·布赖斯顺口编出来的托辞罢了。他压根儿不打算再与布雷登梅德沃斯这位前任牧师见面或通什么音信；吉尔沃特斯先生于他，眼下已尽到了用处。他离开了贝斯沃特（Bayswater），一个钟头之后，又离开了伦敦，心满意足。依他看来，十七年前，马克·兰斯福德是趁着朋友落难，拐走了朋友的妻子；而当布雷克——亦即化名布雷登（alias Braden）的那个人——出人意料地在赖彻斯特现身之时，他更在旧日的罪孽之上，又添了一桩远为深重的罪行。
+这一番话，不过是彭伯顿·布赖斯顺口编出来的托辞罢了。他压根儿不打算再与布雷登梅德沃斯这位前任牧师见面或通什么音信；吉尔沃特斯先生于他，眼下已尽到了用处。他离开了贝斯沃特，一个钟头之后，又离开了伦敦，心满意足。依他看来，十七年前，马克·兰斯福德是趁着朋友落难，拐走了朋友的妻子；而当布雷克——亦即化名布雷登的那个人——出人意料地在赖彻斯特现身之时，他更在旧日的罪孽之上，又添了一桩远为深重的罪行。
 
 ## X — Diplomacy / 第十章　外交手腕
 
@@ -2300,7 +2318,7 @@ This was one of Pemberton Bryce’s ready inventions. He had not the least inten
 Bryce went back to Wrychester firmly convinced that Mark Ransford had killed John Braden. He reckoned things up in his own fashion. Some years must have elapsed since Braden, or rather Brake’s release. He had probably heard, on his release, that Ransford and his, Brake’s, wife had gone abroad—in that case he would certainly follow them. He might have lost all trace of them; he might have lost his original interest in his first schemes of revenge; he might have begun a new life for himself in Australia, whence he had undoubtedly come to England recently. But he had come, at last, and he had evidently tracked Ransford to Wrychester—why, otherwise, had he presented himself at Ransford’s door on that eventful morning which was to witness his death? Nothing, in Bryce’s opinion, could be clearer. Brake had turned up. He and Ransford had met—most likely in the precincts of the Cathedral. Ransford, who knew all the quiet corners of the old place, had in all probability induced Brake to walk up into the gallery with him, had noticed the open doorway, had thrown Brake through it. All the facts pointed to that conclusion—it was a theory which, so far as Bryce could see, was perfect. It ought to be enough—proved—to put Ransford in a criminal dock. Bryce resolved it in his own mind over and over again as he sped home to Wrychester—he pictured the police listening greedily to all that he could tell them if he liked. There was only one factor in the whole sum of the affair which seemed against him—the advertisement in the *Times*. If Brake desired to find Ransford in order to be revenged on him, why did he insert that advertisement, as if he were longing to meet a cherished friend again? But Bryce gaily surmounted that obstacle—full of shifts and subtleties himself, he was ever ready to credit others with trading in them, and he put the advertisement down as a clever ruse to attract, not Ransford, but some person who could give information about Ransford. Whatever its exact meaning might have been, its existence made no difference to Bryce’s firm opinion that it was Mark Ransford who flung John Brake down St. Wrytha’s Stair and killed him. He was as sure of that as he was certain that Braden was Brake. And he was not going to tell the police of his discoveries—he was not going to tell anybody. The one thing that concerned him was—how best to make use of his knowledge with a view to bringing about a marriage between himself and Mark Ransford’s ward. He had set his mind on that for twelve months past, and he was not a man to be baulked of his purpose. By fair means, or foul—he himself ignored the last word and would have substituted the term skilful for it—Pemberton Bryce meant to have Mary Bewery.
 
 ===Chinese===
-布赖斯回到赖彻斯特，心中笃定马克·兰斯福德杀了约翰·布雷登。他按自己的路数把事情盘算了一遍。自布雷登——或者不如说布雷克——获释以来，想必已经过了好些年。他获释时，多半听说兰斯福德和他的妻子——也就是布雷克的妻子——已经出了国；果真如此，他一定会循迹追去。他也许早已失去了他们的一切踪迹；也许早已淡忘了最初那番复仇的盘算；也许在澳大利亚另起了一段新的生活——而不久前他来到英国，无疑正是从那里启程的。可他到底来了，而且显然一路追查到了兰斯福德所在的赖彻斯特——否则，在那个注定要送他性命的多事之晨，他又怎会上门到兰斯福德家去呢？在布赖斯看来，事情再清楚不过了。布雷克露面了。他和兰斯福德见了面——多半是在大教堂的院墙之内。兰斯福德熟悉这座古老建筑每一处僻静的角落，十之八九是引着布雷克一同登上了回廊层，发现了那扇敞开的门洞，便把他推了下去。所有事实都指向这个结论——就布赖斯所能判断的而言，这一推断天衣无缝。一经坐实，便足以叫兰斯福德站上刑事被告席。在赶回赖彻斯特的一路上，布赖斯在心头反反复复地咂摸着这件事——他想象警方会如何贪馋地听他道出一切，只要他高兴开口。整桩事情里，只有一个环节似乎与他作对——《泰晤士报》（*Times*）上那则启事。倘若布雷克一心要找到兰斯福德以图报复，他又为何要刊登那样一则启事，活像正急切地盼着与一位珍重的旧友重逢？可布赖斯轻巧地便越过了这道坎——他自己满腹的机变与圆滑，便总爱以为旁人也都惯于玩弄这一套，于是他把那则启事算作一个巧妙的障眼法，意在招引的并不是兰斯福德本人，而是某个能提供兰斯福德消息的人。无论那则启事的确切用意究竟为何，它的存在都丝毫动摇不了布赖斯那个坚定的看法：将约翰·布雷克推下圣赖瑟阶梯、致其丧命的，正是马克·兰斯福德。对此他确信无疑，一如他确信布雷登便是布雷克。而他并不打算把自己的发现告诉警方——也不打算告诉任何人。他所挂心的唯有这一桩——怎样将自己掌握的内情加以最巧妙的利用，好促成自己与马克·兰斯福德那位被监护人的婚事。整整十二个月来，他一心都扑在这上头，他可不是那种被人横上一杠子便肯善罢甘休的人。不择手段也好——他本人对"卑鄙"二字是不屑一顾的，宁可换作"巧妙"二字——彭伯顿·布赖斯是铁了心要娶到玛丽·比尤里的。
+布赖斯回到赖彻斯特，心中笃定马克·兰斯福德杀了约翰·布雷登。他按自己的路数把事情盘算了一遍。自布雷登——或者不如说布雷克——获释以来，想必已经过了好些年。他获释时，多半听说兰斯福德和他的妻子——也就是布雷克的妻子——已经出了国；果真如此，他一定会循迹追去。他也许早已失去了他们的一切踪迹；也许早已淡忘了最初那番复仇的盘算；也许在澳大利亚另起了一段新的生活——而不久前他来到英国，无疑正是从那里启程的。可他到底来了，而且显然一路追查到了兰斯福德所在的赖彻斯特——否则，在那个注定要送他性命的多事之晨，他又怎会上门到兰斯福德家去呢？在布赖斯看来，事情再清楚不过了。布雷克露面了。他和兰斯福德见了面——多半是在大教堂的院墙之内。兰斯福德熟悉这座古老建筑每一处僻静的角落，十之八九是引着布雷克一同登上了回廊层，发现了那扇敞开的门洞，便把他推了下去。所有事实都指向这个结论——就布赖斯所能判断的而言，这一推断天衣无缝。一经坐实，便足以叫兰斯福德站上刑事被告席。在赶回赖彻斯特的一路上，布赖斯在心头反反复复地咂摸着这件事——他想象警方会如何贪馋地听他道出一切，只要他高兴开口。整桩事情里，只有一个环节似乎与他作对——《泰晤士报》上那则启事。倘若布雷克一心要找到兰斯福德以图报复，他又为何要刊登那样一则启事，活像正急切地盼着与一位珍重的旧友重逢？可布赖斯轻巧地便越过了这道坎——他自己满腹的机变与圆滑，便总爱以为旁人也都惯于玩弄这一套，于是他把那则启事算作一个巧妙的障眼法，意在招引的并不是兰斯福德本人，而是某个能提供兰斯福德消息的人。无论那则启事的确切用意究竟为何，它的存在都丝毫动摇不了布赖斯那个坚定的看法：将约翰·布雷克推下圣赖莎阶梯、致其丧命的，正是马克·兰斯福德。对此他确信无疑，一如他确信布雷登便是布雷克。而他并不打算把自己的发现告诉警方——也不打算告诉任何人。他所挂心的唯有这一桩——怎样将自己掌握的内情加以最巧妙的利用，好促成自己与马克·兰斯福德那位被监护人的婚事。整整十二个月来，他一心都扑在这上头，他可不是那种被人横上一杠子便肯善罢甘休的人。不择手段也好——他本人对“卑鄙”二字是不屑一顾的，宁可换作“巧妙”二字——彭伯顿·布赖斯是铁了心要娶到玛丽·比尤里的。
 
 ===Original===
 Mary Bewery herself had no thought of Bryce in her head when, the morning after that worthy’s return to Wrychester, she set out, alone, for the Wrychester Golf Club. It was her habit to go there almost every day, and Bryce was well acquainted with her movements and knew precisely where to waylay her. And empty of Bryce though her mind was, she was not surprised when, at a lonely place on Wrychester Common, Bryce turned the corner of a spinney and met her face to face.
@@ -2308,7 +2326,7 @@ Mary Bewery herself had no thought of Bryce in her head when, the morning after 
 Mary would have passed on with no more than a silent recognition—she had made up her mind to have no further speech with her guardian’s dismissed assistant. But she had to pass through a wicket gate at that point, and Bryce barred the way, with unmistakable purpose. It was plain to the girl that he had laid in wait for her. She was not without a temper of her own, and she suddenly let it out on the offender.
 
 ===Chinese===
-就在那位"体面人物"返回赖彻斯特的次日清晨，玛丽·比尤里独自出门，往赖彻斯特高尔夫俱乐部（Wrychester Golf Club）去，那时她脑子里可丝毫没有布赖斯的影子。她几乎每天都要上那儿去，这早已成了习惯；布赖斯对她的行踪了如指掌，也清楚该在何处拦截她。虽说她脑子里全无布赖斯这个人，可当她在赖彻斯特公地（Wrychester Common）上一处僻静之地，看见布赖斯从一片小树林的拐角转出来、与她打了个照面时，她竟也不觉得意外。
+就在那位“体面人物”返回赖彻斯特的次日清晨，玛丽·比尤里独自出门，往赖彻斯特高尔夫俱乐部（Wrychester Golf Club）去，那时她脑子里可丝毫没有布赖斯的影子。她几乎每天都要上那儿去，这早已成了习惯；布赖斯对她的行踪了如指掌，也清楚该在何处拦截她。虽说她脑子里全无布赖斯这个人，可当她在赖彻斯特公地（Wrychester Common）上一处僻静之地，看见布赖斯从一片小树林的拐角转出来、与她打了个照面时，她竟也不觉得意外。
 
 玛丽本想只默默地点个头便走过去——她已拿定主意，不再同这位被监护人辞退的助手多说什么。可她走到那里正要穿过一道便门，布赖斯却横身挡住了去路，用意再明白不过。姑娘一看便明白，他是在此地埋伏好了等她的。她自有她的脾气，登时便朝着这个冒犯她的人发作起来。
 
@@ -2320,11 +2338,11 @@ But Bryce kept a hand on the little gate, and when he spoke there was that in hi
 “I’m not here on my own behalf,” he said quickly. “I give you my word I won’t say a thing that need offend you. It’s true I waited here for you—it’s the only place in which I thought I could meet you, alone. I want to speak to you. It’s this—do you know your guardian is in danger?”
 
 ===Chinese===
-"您管这叫男子汉的行径吗，布赖斯医生？"她质问道，涨红了脸，愤愤地转向他，"明明知道我不想再跟您有任何瓜葛，却在这种地方堵我。劳驾让开——请您走开！"
+“您管这叫男子汉的行径吗，布赖斯医生？”她质问道，涨红了脸，愤愤地转向他，“明明知道我不想再跟您有任何瓜葛，却在这种地方堵我。劳驾让开——请您走开！”
 
 可布赖斯一只手仍按在那扇小门上，待他开口时，语气里带着一种叫姑娘不由自主要听下去的东西。
 
-"我不是为着自己的事来的，"他急急说道，"我向您保证，我不会说一句招您不快的话。我确实是在这里等您——因为这是唯一一处我觉着能单独见到您的地方。我有话要跟您说。是这么回事——您可知道，您的监护人正身陷险境？"
+“我不是为着自己的事来的，”他急急说道，“我向您保证，我不会说一句招您不快的话。我确实是在这里等您——因为这是唯一一处我觉着能单独见到您的地方。我有话要跟您说。是这么回事——您可知道，您的监护人正身陷险境？”
 
 ===Original===
 Bryce had the gift of plausibility—he could convince people, against their instincts, even against their wills, that he was telling the truth. And Mary, after a swift glance, believed him.
@@ -2336,9 +2354,9 @@ Bryce had the gift of plausibility—he could convince people, against their ins
 ===Chinese===
 布赖斯天生有一副能言善辩、取信于人的本事——他能让别人违背直觉、甚至违背本愿地相信他说的是真话。玛丽飞快地瞥了他一眼，便信了他。
 
-"什么险境？"她问，"如果他真有危险，如果您又知道他有——那您为什么不直接去找他？"
+“什么险境？”她问，“如果他真有危险，如果您又知道他有——那您为什么不直接去找他？”
 
-"那可是天底下最要命的做法！"布赖斯叫道，"您是了解他的——他发起脾气来可不好惹。那会把事情逼到摊牌的地步。而为了他好，恰恰不能让事情走到那一步。"
+“那可是天底下最要命的做法！”布赖斯叫道，“您是了解他的——他发起脾气来可不好惹。那会把事情逼到摊牌的地步。而为了他好，恰恰不能让事情走到那一步。”
 
 ===Original===
 “I don’t understand you,” said Mary.
@@ -2348,11 +2366,11 @@ Bryce leaned nearer to her—across the gate.
 “You know what happened last week,” he said in a low voice. “The strange death of that man—Braden.”
 
 ===Chinese===
-"我不明白您的意思。"玛丽说。
+“我不明白您的意思。”玛丽说。
 
 布赖斯隔着那道门，朝她凑近了些。
 
-"您知道上个礼拜出了什么事，"他压低声音说，"那个人——布雷登——死得不明不白。"
+“您知道上个礼拜出了什么事，”他压低声音说，“那个人——布雷登——死得不明不白。”
 
 ===Original===
 “Well?” she asked, with a sudden look of uneasiness. “What of it?”
@@ -2362,11 +2380,11 @@ Bryce leaned nearer to her—across the gate.
 “Impossible!” exclaimed Mary with a heightening colour. “What could he have to do with it? What could give rise to such foolish—wicked—rumours?”
 
 ===Chinese===
-"嗯？"她问，神色忽然不安起来，"那又怎样？"
+“嗯？”她问，神色忽然不安起来，“那又怎样？”
 
-"城里正在风传——交头接耳地——说兰斯福德医生同那桩事脱不了干系，"布赖斯答道，"叫人不快——也叫人难堪——可这是实情。"
+“城里正在风传——交头接耳地——说兰斯福德医生同那桩事脱不了干系，”布赖斯答道，“叫人不快——也叫人难堪——可这是实情。”
 
-"不可能！"玛丽失声叫道，脸上的红晕更深了，"他跟那能有什么干系？这样无聊的——恶毒的——流言，又是从何而起？"
+“不可能！”玛丽失声叫道，脸上的红晕更深了，“他跟那能有什么干系？这样无聊的——恶毒的——流言，又是从何而起？”
 
 ===Original===
 “You know as well as I do how people talk, how they will talk,” said Bryce. “You can’t stop them, in a place like Wrychester, where everybody knows everybody. There’s a mystery around Braden’s death—it’s no use denying it. Nobody knows who he was, where he came from, why he came. And it’s being hinted—I’m only telling you what I’ve gathered—that Dr. Ransford knows more than he’s ever told. There are, I’m afraid, grounds.”
@@ -2374,9 +2392,10 @@ Bryce leaned nearer to her—across the gate.
 “What grounds?” demanded Mary. While Bryce had been speaking, in his usual slow, careful fashion, she had been reflecting—and remembering Ransford’s evident agitation at the time of the Paradise affair—and his relief when the inquest was over—and his sending her with flowers to the dead man’s grave and she began to experience a sense of uneasiness and even of fear. “What grounds can there be?” she added. “Dr. Ransford didn’t know that man—had never seen him!”
 
 ===Chinese===
-"别人是怎么嚼舌根的，您跟我一样清楚，他们就是这样、也非这样不可，"布赖斯说，"在赖彻斯特这种地方，人人彼此相识，您是拦不住他们的。布雷登的死笼罩着一团迷雾——这是赖不掉的。他是谁、从哪儿来、为什么来，谁都不知道。而有人正暗示——我只是把道听途说转告给您——说兰斯福德医生所知道的，远比他吐露出来的要多。只怕，这话是有根据的。"
 
-"什么根据？"玛丽追问。布赖斯用他惯常那种慢吞吞、字斟句酌的口吻说着话的当儿，她一直在思忖——在回想「乐园」那桩事发生时兰斯福德明显的惊惶失措——回想验尸聆讯一结束他便如释重负——又回想他打发她带着花到那死者的坟前——于是她渐渐感到一种不安，甚至恐惧。"能有什么根据呢？"她接着说，"兰斯福德医生并不认识那个人——从来没见过他！"
+“别人是怎么嚼舌根的，您跟我一样清楚，他们就是这样、也非这样不可，”布赖斯说，“在赖彻斯特这种地方，人人彼此相识，您是拦不住他们的。布雷登的死笼罩着一团迷雾——这是赖不掉的。他是谁、从哪儿来、为什么来，谁都不知道。而有人正暗示——我只是把道听途说转告给您——说兰斯福德医生所知道的，远比他吐露出来的要多。只怕，这话是有根据的。”
+
+“什么根据？”玛丽追问。布赖斯用他惯常那种慢吞吞、字斟句酌的口吻说着话的当儿，她一直在思忖——在回想“乐园”那桩事发生时兰斯福德明显的惊惶失措——回想验尸聆讯一结束他便如释重负——又回想他打发她带着花到那死者的坟前——于是她渐渐感到一种不安，甚至恐惧。“能有什么根据呢？”她接着说，“兰斯福德医生并不认识那个人——从来没见过他！”
 
 ===Original===
 “That’s not certain,” replied Bryce. “It’s said—remember, I’m only repeating things—it’s said that just before the body was discovered, Dr. Ransford was seen—seen, mind you!—leaving the west porch of the Cathedral, looking as if he had just been very much upset. Two persons saw this.”
@@ -2386,11 +2405,11 @@ Bryce leaned nearer to her—across the gate.
 “That I’m not allowed to tell you,” said Bryce, who had no intention of informing her that one person was himself and the other imaginary. “But I can assure you that I am certain—absolutely certain!—that their story is true. The fact is—I can corroborate it.”
 
 ===Chinese===
-"那可不一定，"布赖斯答道，"据说——您记着，我只是转述——据说就在那具尸体被人发现之前不一会儿，有人看见兰斯福德医生——您注意，是看见！——从大教堂的西门廊里走出来，神情像是刚刚受了极大的震动。有两个人都瞧见了。"
+“那可不一定，”布赖斯答道，“据说——您记着，我只是转述——据说就在那具尸体被人发现之前不一会儿，有人看见兰斯福德医生——您注意，是看见！——从大教堂的西门廊里走出来，神情像是刚刚受了极大的震动。有两个人都瞧见了。”
 
-"他们是谁？"玛丽问。
+“他们是谁？”玛丽问。
 
-"这个我可不便告诉您，"布赖斯说——他才不打算让她知道，那两个人里头，一个是他自己，另一个则是他凭空捏造出来的。"但我可以向您保证，我确信——确信无疑！——他们所说的句句属实。事实上——我自己就能作证。"
+“这个我可不便告诉您，”布赖斯说——他才不打算让她知道，那两个人里头，一个是他自己，另一个则是他凭空捏造出来的。“但我可以向您保证，我确信——确信无疑！——他们所说的句句属实。事实上——我自己就能作证。”
 
 ===Original===
 “You!” she exclaimed.
@@ -2400,11 +2419,11 @@ Bryce leaned nearer to her—across the gate.
 “Not—that man?” asked Mary fearfully.
 
 ===Chinese===
-"您！"她失声道。
+“您！”她失声道。
 
-"我！"布赖斯答道，"我要告诉您一桩我至今从未告诉过任何人的事。我也不会开口请您替我保密——我对您信得过，知道您不用我多嘱咐自会守口如瓶。听着！——那天早晨，兰斯福德医生从诊室出门，往教长宅（the Deanery）那边去了，留下我一个人在里头。过了几分钟，有人来敲门。我把门打开——只见——门外站着一个男人！"
+“我！”布赖斯答道，“我要告诉您一桩我至今从未告诉过任何人的事。我也不会开口请您替我保密——我对您信得过，知道您不用我多嘱咐自会守口如瓶。听着！——那天早晨，兰斯福德医生从诊室出门，往教长宅那边去了，留下我一个人在里头。过了几分钟，有人来敲门。我把门打开——只见——门外站着一个男人！”
 
-"该不会——就是那个人吧？"玛丽惧怕地问。
+“该不会——就是那个人吧？”玛丽惧怕地问。
 
 ===Original===
 “That man—Braden,” replied Bryce. “He asked for Dr. Ransford. I said he was out—would the caller leave his name? He said no—he had called because he had once known a Dr. Ransford, years before. He added something about calling again, and he went away—across the Close towards the Cathedral. I saw him again—not very long afterwards—lying in the corner of Paradise—dead!”
@@ -2414,11 +2433,12 @@ Mary Bewery was by this time pale and trembling—and Bryce continued to watch h
 “Why didn’t you tell all this at the inquest?” she asked in a whisper.
 
 ===Chinese===
-"就是那个人——布雷登，"布赖斯答道，"他找兰斯福德医生。我说医生出去了——来客可否留下姓名？他说不必——他之所以登门，是因为多年前曾经认识一位兰斯福德医生。他又含含糊糊地说了句改日再来之类的话，便走开了——穿过教堂区，朝大教堂那边去了。后来我又见到了他——没过多久——他躺在「乐园」的一角——已经死了！"
+
+“就是那个人——布雷登，”布赖斯答道，“他找兰斯福德医生。我说医生出去了——来客可否留下姓名？他说不必——他之所以登门，是因为多年前曾经认识一位兰斯福德医生。他又含含糊糊地说了句改日再来之类的话，便走开了——穿过教堂区，朝大教堂那边去了。后来我又见到了他——没过多久——他躺在“乐园”的一角——已经死了！”
 
 这会儿玛丽·比尤里已面色惨白、浑身发抖——布赖斯仍旧目不转睛地端详着她。她偷偷地、怯怯地瞟了他一眼。
 
-"这些您为什么不在验尸聆讯上说出来？"她低声问。
+“这些您为什么不在验尸聆讯上说出来？”她低声问。
 
 ===Original===
 “Because I knew how damning it would be to—Ransford,” replied Bryce promptly. “It would have excited suspicion. I was certain that no one but myself knew that Braden had been to the surgery door—therefore, I thought that if I kept silence, his calling there would never be known. But—I have since found that I was mistaken. Braden was seen—going away from Dr. Ransford’s.”
@@ -2428,11 +2448,11 @@ Mary Bewery was by this time pale and trembling—and Bryce continued to watch h
 “Mrs. Deramore—at the next house,” answered Bryce. “She happened to be looking out of an upstairs window. She saw him go away and cross the Close.”
 
 ===Chinese===
-"因为我清楚那将会对——兰斯福德——多么不利，"布赖斯立刻答道，"那是要惹起嫌疑的。我断定除了我之外，再没有人知道布雷登到过诊室门口——所以我想，只要我守口如瓶，他上门这件事就永远不会败露。可是——后来我才发现自己想错了。布雷登被人瞧见了——从兰斯福德医生家走出来。"
+“因为我清楚那将会对——兰斯福德——多么不利，”布赖斯立刻答道，“那是要惹起嫌疑的。我断定除了我之外，再没有人知道布雷登到过诊室门口——所以我想，只要我守口如瓶，他上门这件事就永远不会败露。可是——后来我才发现自己想错了。布雷登被人瞧见了——从兰斯福德医生家走出来。”
 
-"被——谁瞧见的？"玛丽问。
+“被——谁瞧见的？”玛丽问。
 
-"德拉莫尔太太——就住在隔壁，"布赖斯答道，"她那会儿恰巧正站在楼上一扇窗前朝外张望。她看见他走出来，穿过了教堂区。"
+“德拉莫尔太太——就住在隔壁，”布赖斯答道，“她那会儿恰巧正站在楼上一扇窗前朝外张望。她看见他走出来，穿过了教堂区。”
 
 ===Original===
 “Did she tell you that?” demanded Mary, who knew Mrs. Deramore for a gossip.
@@ -2442,11 +2462,11 @@ Mary Bewery was by this time pale and trembling—and Bryce continued to watch h
 “So—it is talked about!” exclaimed Mary.
 
 ===Chinese===
-"这话是她亲口跟您说的？"玛丽追问——她深知德拉莫尔太太是个长舌妇。
+“这话是她亲口跟您说的？”玛丽追问——她深知德拉莫尔太太是个长舌妇。
 
-"咱俩私下说说，"布赖斯道，"她没有！她跟福利奥特太太说了——福利奥特太太又告诉了我。"
+“咱俩私下说说，”布赖斯道，“她没有！她跟福利奥特太太说了——福利奥特太太又告诉了我。”
 
-"这么说——这事已经传开了！"玛丽失声叫道。
+“这么说——这事已经传开了！”玛丽失声叫道。
 
 ===Original===
 “I said so,” assented Bryce. “You know what Mrs. Folliot’s tongue is.”
@@ -2456,11 +2476,11 @@ Mary Bewery was by this time pale and trembling—and Bryce continued to watch h
 “He will be the last person to get to hear of it,” affirmed Bryce. “These things are talked of, hole-and-corner fashion, a long time before they reach the ears of the person chiefly concerned.”
 
 ===Chinese===
-"我方才不就说了嘛，"布赖斯附和道，"您是知道福利奥特太太那张嘴的。"
+“我方才不就说了嘛，”布赖斯附和道，“您是知道福利奥特太太那张嘴的。”
 
-"那兰斯福德医生迟早会听到风声的。"玛丽说。
+“那兰斯福德医生迟早会听到风声的。”玛丽说。
 
-"他会是最后一个听到的，"布赖斯断言，"这类事情总是躲躲闪闪、鬼鬼祟祟地流传着，要经过好长一阵子，才会传进当事人本人的耳朵里。"
+“他会是最后一个听到的，”布赖斯断言，“这类事情总是躲躲闪闪、鬼鬼祟祟地流传着，要经过好长一阵子，才会传进当事人本人的耳朵里。”
 
 ===Original===
 Mary hesitated a moment before she asked her next question.
@@ -2472,9 +2492,9 @@ Mary hesitated a moment before she asked her next question.
 ===Chinese===
 玛丽犹豫了一下，才问出下一个问题。
 
-"您为什么要把这些都告诉我？"她终于问道。
+“您为什么要把这些都告诉我？”她终于问道。
 
-"因为我不想让您猝不及防地吃一惊，"布赖斯答道，"这事——不管它究竟是什么——说不定会猝然爆发——而且是让人不痛快的那种爆发。这些流言会越传越广——而警方眼下还在一门心思地查探有关这个死者的种种。一旦他们认定兰斯福德医生认识此人——"
+“因为我不想让您猝不及防地吃一惊，”布赖斯答道，“这事——不管它究竟是什么——说不定会猝然爆发——而且是让人不痛快的那种爆发。这些流言会越传越广——而警方眼下还在一门心思地查探有关这个死者的种种。一旦他们认定兰斯福德医生认识此人——”
 
 ===Original===
 Mary laid her hand on the gate between them—and Bryce, who had done all he wished to do at that time, instantly opened it, and she passed through.
@@ -2486,9 +2506,9 @@ Bryce stood aside and lifted his hat, and Mary, with no more than a nod, walked 
 ===Chinese===
 玛丽把手搭在两人之间那道门上——而布赖斯此时已经达到了他此刻想要达到的全部目的，便立刻把门拉开，让她走了过去。
 
-"多谢您了，"她说，"我不知道这一切意味着什么——不过这是兰斯福德医生的事——如果真有什么事的话，我可不大信。现在可以放我走了吧，劳驾？"
+“多谢您了，”她说，“我不知道这一切意味着什么——不过这是兰斯福德医生的事——如果真有什么事的话，我可不大信。现在可以放我走了吧，劳驾？”
 
-布赖斯侧身让到一旁，举了举帽子；玛丽只点了点头，便穿过公地，朝高尔夫俱乐部会所走去，布赖斯则转身往城里去了，对自己这一上午的"功课"颇为得意。他已把不安与疑心的种子撒得漫天遍野——他知道，其中总有几粒会生根发芽。
+布赖斯侧身让到一旁，举了举帽子；玛丽只点了点头，便穿过公地，朝高尔夫俱乐部会所走去，布赖斯则转身往城里去了，对自己这一上午的“功课”颇为得意。他已把不安与疑心的种子撒得漫天遍野——他知道，其中总有几粒会生根发芽。
 
 ===Original===
 Mary Bewery played no golf that morning. In fact, she only went on to the clubhouse to rid herself of Bryce, and presently she returned home, thinking. And indeed, she said to herself, she had abundant food for thought. Naturally candid and honest, she did not at that moment doubt Bryce’s good faith; much as she disliked him in most ways she knew that he had certain commendable qualities, and she was inclined to believe him when he said that he had kept silence in order to ward off consequences which might indirectly be unpleasant for her. But of him and his news she thought little—what occupied her mind was the possible connection between the stranger who had come so suddenly and disappeared so suddenly—and forever!—and Mark Ransford. Was it possible—really possible—that there had been some meeting between them in or about the Cathedral precincts that morning? She knew, after a moment’s reflection, that it was very possible—why not? And from that her thoughts followed a natural trend—was the mystery surrounding this man connected in any way with the mystery about herself and her brother?—that mystery of which (as it seemed to her) Ransford was so shy of speaking. And again—and for the hundredth time—she asked herself why he was so reticent, so evidently full of dislike of the subject, why he could not tell her and Dick whatever there was to tell, once for all?
@@ -2504,7 +2524,7 @@ She had to pass the Folliots’ house in the far corner of the Close on her way 
 ===Chinese===
 回家的路上，她要经过教堂区最远处那个角落上的福利奥特家宅子——一座精美的古老大宅，坐落在树木葱茏的庭院之中，四周围着一道高高的旧红砖墙。墙上有一扇门正敞开着，门里头，福利奥特先生正同他的一名花匠说话——他身后的层层景致里繁花似锦，尽是他整日浸淫其中、精心培植的玫瑰。他从那敞开的门洞里瞥见了路过的玛丽，便把她叫住了。
 
-"进来瞧瞧我新弄到的几株玫瑰吧，"他说，"都是顶好的品种！我给你捧一大捧带回去。"
+“进来瞧瞧我新弄到的几株玫瑰吧，”他说，“都是顶好的品种！我给你捧一大捧带回去。”
 
 ===Original===
 Mary rather liked Mr. Folliot. He was a big, half-asleep sort of man, who had few words and could talk about little else than his hobby. But he was a passionate lover of flowers and plants, and had a positive genius for rose-culture, and was at all times highly delighted to take flower-lovers round his garden. She turned at once and walked in, and Folliot led her away down the scented paths.
@@ -2516,9 +2536,9 @@ Mary rather liked Mr. Folliot. He was a big, half-asleep sort of man, who had f
 ===Chinese===
 玛丽对福利奥特先生倒是颇有好感。他是个大块头、半睡不醒似的人物，话不多，除了他那桩癖好之外几乎什么也谈不来。可他痴爱花木，对玫瑰栽培尤有一种近乎天赋的能耐，无论何时，只要能领着爱花之人逛逛他的园子，便总是喜不自胜。她当即转身走了进去，福利奥特便领着她沿着花香馥郁的小径往前走去。
 
-"这是我一直在试的一桩实验，"他说着，把她领到一丛花前——那花的大小和颜色，都是她前所未见的。"你觉得成果如何？"
+“这是我一直在试的一桩实验，”他说着，把她领到一丛花前——那花的大小和颜色，都是她前所未见的。“你觉得成果如何？”
 
-"太出色了！"玛丽惊呼，"我从没见过这么漂亮的花！"
+“太出色了！”玛丽惊呼，“我从没见过这么漂亮的花！”
 
 ===Original===
 “No!” agreed Folliot, with a quiet chuckle. “Nor anybody else—because there’s no such rose in England. I shall have to go to some of these learned parsons in the Close to invent me a Latin name for this—it’s the result of careful experiments in grafting—took me three years to get at it. And see how it blooms—scores on one standard.”
@@ -2528,11 +2548,11 @@ He pulled out a knife and began to select a handful of the finest blooms, which 
 “By the by,” he remarked as she thanked him and they turned away along the path, “I wanted to have a word with you—or with Ransford. Do you know—does he know—that that confounded silly woman who lives near to your house—Mrs. Deramore—has been saying some things—or a thing—which—to put it plainly—might make some unpleasantness for him?”
 
 ===Chinese===
-"可不是嘛！"福利奥特赞同道，轻轻地咯咯笑了，"别人也没见过——因为全英国也找不出这样的玫瑰来。我得去请教区里哪位有学问的牧师，替我这一株拟个拉丁文名字——这是我反复嫁接试验的成果——花了我整整三年才弄出来。你瞧它开得多旺——一根独干上足足开了几十朵。"
+“可不是嘛！”福利奥特赞同道，轻轻地咯咯笑了，“别人也没见过——因为全英国也找不出这样的玫瑰来。我得去请教区里哪位有学问的牧师，替我这一株拟个拉丁文名字——这是我反复嫁接试验的成果——花了我整整三年才弄出来。你瞧它开得多旺——一根独干上足足开了几十朵。”
 
 他掏出一把小刀，动手挑出满满一把开得最好的花朵，不多一会儿便塞进了玛丽手里。
 
-"对了，"她道了谢、两人转身沿小径往回走时，他开口道，"我本想跟你说句话——或者跟兰斯福德说。你可知道——他可知道——住在你们家隔壁的那个该死的蠢婆娘——德拉莫尔太太——近来一直在说些话——或者说一桩话——这——明说吧——没准儿会给他招来些不痛快？"
+“对了，”她道了谢、两人转身沿小径往回走时，他开口道，“我本想跟你说句话——或者跟兰斯福德说。你可知道——他可知道——住在你们家隔壁的那个该死的蠢婆娘——德拉莫尔太太——近来一直在说些话——或者说一桩话——这——明说吧——没准儿会给他招来些不痛快？”
 
 ===Original===
 Mary kept a firm hand on her wits—and gave him an answer which was true enough, so far as she was aware.
@@ -2544,9 +2564,9 @@ Mary kept a firm hand on her wits—and gave him an answer which was true enough
 ===Chinese===
 玛丽紧紧稳住自己的心神——给了他一个就她所知还算实在的回答。
 
-"我敢肯定他什么都不知道，"她说，"是什么事啊，福利奥特先生？"
+“我敢肯定他什么都不知道，”她说，“是什么事啊，福利奥特先生？”
 
-"嗨，你知道上礼拜出的事，"福利奥特接着说，心照不宣地瞟了她一眼，"那个外地人出的意外。这位德拉莫尔太太，不过是个上了年纪的碎嘴婆子，她到处乱讲，说兰斯福德医生竟对此人之事一无所知、说不出半个字来，这可真是蹊跷得很，因为据她自己说，就在出事前不久，她亲眼瞧见这个人从兰斯福德医生家走出来。"
+“嗨，你知道上礼拜出的事，”福利奥特接着说，心照不宣地瞟了她一眼，“那个外地人出的意外。这位德拉莫尔太太，不过是个上了年纪的碎嘴婆子，她到处乱讲，说兰斯福德医生竟对此人之事一无所知、说不出半个字来，这可真是蹊跷得很，因为据她自己说，就在出事前不久，她亲眼瞧见这个人从兰斯福德医生家走出来。”
 
 ===Original===
 “I am not aware that he ever called at Dr. Ransford’s,” said Mary. “I never saw him—and I was in the garden, about that very time, with your stepson, Mr. Folliot.”
@@ -2556,11 +2576,11 @@ Mary kept a firm hand on her wits—and gave him an answer which was true enough
 “Never!” answered Mary.
 
 ===Chinese===
-"我并不知道他到兰斯福德医生家来过，"玛丽说，"我从没见过他——而且大约就在那个时候，我正同您的继子在花园里呢，福利奥特先生。"
+“我并不知道他到兰斯福德医生家来过，”玛丽说，“我从没见过他——而且大约就在那个时候，我正同您的继子在花园里呢，福利奥特先生。”
 
-"萨克维尔（Sackville）也是这么跟我说的，"福利奥特道，"昨天德拉莫尔太太在我家嚼这件事的时候，他也在场——我也在场。他当时就说，他从没见过那人上你们家去。你们家的仆人可曾有过什么议论？"
+“萨克维尔也是这么跟我说的，”福利奥特道，“昨天德拉莫尔太太在我家嚼这件事的时候，他也在场——我也在场。他当时就说，他从没见过那人上你们家去。你们家的仆人可曾有过什么议论？”
 
-"从来没有！"玛丽答道。
+“从来没有！”玛丽答道。
 
 ===Original===
 “I told Mrs. Deramore she’d far better hold her tongue,” continued Folliot. “Tittle-tattle of that sort is apt to lead to unpleasantness. And when it came to it, it turned out that all she had seen was this stranger strolling across the Close as if he’d just left your house. If—there’s always some if! But I’ll tell you why I mentioned it to you,” he continued, nudging Mary’s elbow and glancing covertly first at her and then at his house on the far side of the garden. “Ladies that are—getting on a bit in years, you know—like my wife, are apt to let their tongues wag, and between you and me, I shouldn’t wonder if Mrs. Folliot has repeated what Mrs. Deramore said—eh? And I don’t want the doctor to think that—if he hears anything, you know, which he may, and, again, he might—to think that it originated here. So, if he should ever mention it to you, you can say it sprang from his next-door neighbour. Bah!—they’re a lot of old gossips, these Close ladies!”
@@ -2568,9 +2588,9 @@ Mary kept a firm hand on her wits—and gave him an answer which was true enough
 “Thank you,” said Mary. “But—supposing this man had been to our house—what difference would that make? He might have been for half a dozen reasons.”
 
 ===Chinese===
-"我跟德拉莫尔太太说了，她最好把嘴闭紧点儿，"福利奥特接着说，"那种飞短流长最容易招惹是非。追到末了才知道，她所瞧见的全部，不过就是这个陌生人溜溜达达地穿过教堂区，像是刚从你们家出来似的。要是——这世上总免不了有个'要是'！不过，我之所以跟你提起这事，是有缘故的，"他接着说，用胳膊肘轻轻碰了碰玛丽，先是鬼鬼祟祟地瞟瞟她，又瞟瞟花园那头他自家的宅子。"那些——上了点年纪的太太们，你知道——就像我太太那样，舌头总是管不住，咱俩私下说句实在话，福利奥特太太把德拉莫尔太太那番话又传了出去，我也一点不觉得奇怪——嗯？我可不愿让医生以为——万一他听到些什么风声，你知道，这是有可能的，再说，也确实没准儿——以为这话是从我们这儿传出去的。所以，日后他要是跟你提起这事，你尽可说，这是从他隔壁邻居那儿起的头。呸！——教堂区这些太太，都是一帮上了年纪的长舌妇！"
+“我跟德拉莫尔太太说了，她最好把嘴闭紧点儿，”福利奥特接着说，“那种飞短流长最容易招惹是非。追到末了才知道，她所瞧见的全部，不过就是这个陌生人溜溜达达地穿过教堂区，像是刚从你们家出来似的。要是——这世上总免不了有个‘要是’！不过，我之所以跟你提起这事，是有缘故的，”他接着说，用胳膊肘轻轻碰了碰玛丽，先是鬼鬼祟祟地瞟瞟她，又瞟瞟花园那头他自家的宅子。“那些——上了点年纪的太太们，你知道——就像我太太那样，舌头总是管不住，咱俩私下说句实在话，福利奥特太太把德拉莫尔太太那番话又传了出去，我也一点不觉得奇怪——嗯？我可不愿让医生以为——万一他听到些什么风声，你知道，这是有可能的，再说，也确实没准儿——以为这话是从我们这儿传出去的。所以，日后他要是跟你提起这事，你尽可说，这是从他隔壁邻居那儿起的头。呸！——教堂区这些太太，都是一帮上了年纪的长舌妇！”
 
-"谢谢您，"玛丽说，"可是——就算这人当真到过我们家——那又有什么要紧？他来嘛，理由可以有一大把。"
+“谢谢您，”玛丽说，“可是——就算这人当真到过我们家——那又有什么要紧？他来嘛，理由可以有一大把。”
 
 ===Original===
 Folliot looked at her out of his half-shut eyes.
@@ -2582,7 +2602,7 @@ He nodded—as if reassuringly—and went off to rejoin his gardener, and Mary w
 ===Chinese===
 福利奥特眯缝着眼睛瞅了瞅她。
 
-"有些人就会要问，兰斯福德为什么不在验尸聆讯上把这事说出来，"他答道，"就这么回事。一沾上点儿神秘兮兮的味道，你知道——嗯？"
+“有些人就会要问，兰斯福德为什么不在验尸聆讯上把这事说出来，”他答道，“就这么回事。一沾上点儿神秘兮兮的味道，你知道——嗯？”
 
 他点了点头——仿佛是宽慰她似的——便走开去寻他的花匠了。玛丽捧着那一束玫瑰走回家去，心事比先前更重了。谜团？——一点儿谜团？分明是一团浓重压抑的疑云笼罩着，她心里清楚，这团云一日拨不开，她便一日不得安宁。
 
@@ -2716,7 +2736,7 @@ The two men looked at each other. And this time it was Ransford who spoke first.
 “It seems to me,” he said, “that there is no great reason for privacy. If rumours are flying about in Wrychester, there is an end of privacy. Dick tells me they are saying at the school that it is known that Braden called on me at my house shortly before he was found dead. I know nothing whatever of any such call! But—I left you in my surgery that morning. Do you know if he came there?”
 
 ===Chinese===
-布赖斯自打来到赖彻斯特，便一直住在教堂区背后弗里亚里巷（Friary Lane）一座老宅子里，占着几个房间。他住得颇为舒坦。楼下有一间前后贯通的双间起居室，前窗望得见一处花园，后窗对着另一处。他刚在前半间屋里用过午餐，正凭窗眺望，盘算着这天下午该如何打发，便瞧见兰斯福德和玛丽·比尤里朝这边走来。他一下子便猜到了他们登门的来意，径直走到前门迎他们进来，一言不发地示意他们随他进自己的住处。他这个人向来如此——抢在两位来客开口之前，先拿过了话头。
+布赖斯自打来到赖彻斯特，便一直住在教堂区背后弗里亚里巷一座老宅子里，占着几个房间。他住得颇为舒坦。楼下有一间前后贯通的双间起居室，前窗望得见一处花园，后窗对着另一处。他刚在前半间屋里用过午餐，正凭窗眺望，盘算着这天下午该如何打发，便瞧见兰斯福德和玛丽·比尤里朝这边走来。他一下子便猜到了他们登门的来意，径直走到前门迎他们进来，一言不发地示意他们随他进自己的住处。他这个人向来如此——抢在两位来客开口之前，先拿过了话头。
 
 “我知道你们为何而来，”他一面关上门，一面瞟了玛丽一眼，说道，“你们要么是想求得我的许可，由你把今早我告诉你的话转告兰斯福德医生，要么就是想让我亲口告诉他。我可说对了？”
 
@@ -2836,7 +2856,7 @@ The two listeners behind the curtains glanced at each other. Ransford’s glance
 ===Chinese===
 “哦？”布赖斯说，“还有别的？是那桩事？”
 
-“正是，”米钦顿附和道，“头一桩，那个石匠瓦纳，嘴就没停过。据他说他成天都在讲——总而言之，验尸聆讯上陪审团的裁定全错了，他的证词被一脚踢开。他一口咬定他确实瞧见了——他发誓瞧见的那些。”
+“正是，”米钦顿附和道，“头一桩，那个石匠瓦纳，嘴就没停过。据人说他成天都在讲——总而言之，验尸聆讯上陪审团的裁定全错了，他的证词被一脚踢开。他一口咬定他确实瞧见了——他发誓瞧见的那些。”
 
 “这事他会咬定到进棺材那天的，”布赖斯漫不经心地说，“要是就这些——”
 
@@ -2896,7 +2916,7 @@ The two listeners behind the curtains glanced at each other. Ransford’s glance
 “Of course!” replied Mitchington, with a confident laugh. “And—I shall! Keep it to yourself, doctor.”
 
 ===Chinese===
-“我记得咱们从帕丁利太太（Mrs. Partingley）那儿听说，他和另外那个人，德灵厄姆（Dellingham），那晚是一起度过的？”布赖斯说。
+“我记得咱们从帕丁利太太那儿听说，他和另外那个人，德灵厄姆，那晚是一起度过的？”布赖斯说。
 
 “是听她那么说来着——可事实并非如此，”米钦顿答道，“布雷登将近九点时出了米特旅馆，直到十一点过几分才回来。那么，他上哪儿去了？”
 
@@ -2950,7 +2970,8 @@ Then he motioned Mary to follow him, and they went away, and Bryce, having watch
 It was towards noon of the very next day that Bryce made a forward step in the matter of solving the problem of Richard Jenkins and his tomb in Paradise. Ever since his return from Barthorpe he had been making attempts to get at the true meaning of this mystery. He had paid so many visits to the Cathedral Library that Ambrose Campany had asked him jestingly if he was going in for archaeology; Bryce had replied that having nothing to do just then he saw no reason why he shouldn’t improve his knowledge of the antiquities of Wrychester. But he was scrupulously careful not to let the librarian know the real object of his prying and peeping into the old books and documents. Campany, as Bryce was very well aware, was a walking encyclopaedia of information about Wrychester Cathedral: he was, in fact, at that time, engaged in completing a history of it. And it was through that history that Bryce accidentally got his precious information. For on the day following the interview with Mary Bewery and Ransford, Bryce being in the library was treated by Campany to an inspection of certain drawings which the librarian had made for illustrating his work—drawings, most of them, of old brasses, coats of arms, and the like—And at the foot of one of these, a drawing of a shield on which was sculptured three crows, Bryce saw the name Richard Jenkins, armiger. It was all he could do to repress a start and to check his tongue. But Campany, knowing nothing, quickly gave him the information he wanted.
 
 ===Chinese===
-就在第二天将近正午时分，布赖斯在破解理查德·詹金斯及其「乐园」之墓这一谜题上，向前迈进了一步。自打从巴索普回来以后，他一直在多方设法探求这桩疑案的真相。他往大教堂图书馆跑得实在太勤，以至于安布罗斯·坎帕尼（Ambrose Campany）打趣地问他是不是打算钻研考古学了；布赖斯回答说，眼下他反正闲着没事，增进一下自己对赖彻斯特古迹的了解，原也没有什么不可以。可他极为小心，绝不让这位图书馆员察觉他翻检旧书旧档的真正用意。布赖斯心里十分清楚，坎帕尼就是一部活百科全书，凡是有关赖彻斯特大教堂的事，他无所不知——事实上，那时他正埋头完成一部大教堂的史书。而正是经由这部史书，布赖斯偶然得到了那条无比珍贵的信息。因为就在与玛丽·比尤里和兰斯福德谈话的第二天，布赖斯在图书馆里，坎帕尼兴冲冲地拿出一批他为这部著作所作的插图给他看——大多是些古老的铜牌纪念像、纹章之类的东西——在其中一幅画的下方——那画画的是一面刻着三只乌鸦的盾牌——布赖斯看见了「理查德·詹金斯，乡绅（armiger）」这个名号。他费了好大的劲儿，才压住心头那一震，把到了嘴边的话咽了回去。可坎帕尼对此一无所知，反倒很快便把他想知道的事和盘托了出来。
+
+就在第二天将近正午时分，布赖斯在破解理查德·詹金斯及其“乐园”之墓这一谜题上，向前迈进了一步。自打从巴索普回来以后，他一直在多方设法探求这桩疑案的真相。他往大教堂图书馆跑得实在太勤，以至于安布罗斯·坎帕尼打趣地问他是不是打算钻研考古学了；布赖斯回答说，眼下他反正闲着没事，增进一下自己对赖彻斯特古迹的了解，原也没有什么不可以。可他极为小心，绝不让这位图书馆员察觉他翻检旧书旧档的真正用意。布赖斯心里十分清楚，坎帕尼就是一部活百科全书，凡是有关赖彻斯特大教堂的事，他无所不知——事实上，那时他正埋头完成一部大教堂的史书。而正是经由这部史书，布赖斯偶然得到了那条无比珍贵的信息。因为就在与玛丽·比尤里和兰斯福德谈话的第二天，布赖斯在图书馆里，坎帕尼兴冲冲地拿出一批他为这部著作所作的插图给他看——大多是些古老的铜牌纪念像、纹章之类的东西——在其中一幅画的下方——那画画的是一面刻着三只乌鸦的盾牌——布赖斯看见了“理查德·詹金斯，乡绅（armiger）”这个名号。他费了好大的劲儿，才压住心头那一震，把到了嘴边的话咽了回去。可坎帕尼对此一无所知，反倒很快便把他想知道的事和盘托了出来。
 
 ===Original===
 “All these drawings,” he said, “are of old things in and about the Cathedral. Some of them, like that, for instance, that Jenkins shield, are of ornamentations on tombs which are so old that the inscriptions have completely disappeared—tombs in the Cloisters, and in Paradise. Some of those tombs can only be identified by these sculptures and ornaments.”
@@ -2958,7 +2979,8 @@ It was towards noon of the very next day that Bryce made a forward step in the m
 “How do you know, for instance, that any particular tomb or monument is, we’ll say, Jenkins’s?” asked Bryce, feeling that he was on safe ground. “Must be a matter of doubt if there’s no inscription left, isn’t it?”
 
 ===Chinese===
-“这些画，”他说，“画的都是大教堂内外各处的旧物。其中有一些，就像这一张——詹金斯那面盾牌——画的是坟上的装饰雕饰，那些坟年代太过久远，铭文已磨蚀殆尽——都在回廊（Cloisters）里，以及「乐园」里。有些坟就只能靠这些雕塑和纹饰来辨认了。”
+
+“这些画，”他说，“画的都是大教堂内外各处的旧物。其中有一些，就像这一张——詹金斯那面盾牌——画的是坟上的装饰雕饰，那些坟年代太过久远，铭文已磨蚀殆尽——都在回廊里，以及“乐园”里。有些坟就只能靠这些雕塑和纹饰来辨认了。”
 
 “那您又是凭什么断定某一座坟或纪念碑，比方说，就是詹金斯的呢？”布赖斯问道，自觉这下已是稳操胜券，“铭文要是一点不剩了，那岂不是难免有几分拿不准吗？”
 
@@ -2966,7 +2988,8 @@ It was towards noon of the very next day that Bryce made a forward step in the m
 “No!” replied Campany. “No doubt at all. In that particular case, there’s no doubt that a certain tomb out there in the corner of Paradise, near the east wall of the south porch, is that of one Richard Jenkins, because it bears his coat-of-arms, which, as you see, bore these birds—intended either as crows or ravens. The inscription’s clean gone from that tomb—which is why it isn’t particularized in that chart of burials in Paradise—the man who prepared that chart didn’t know how to trace things as we do nowadays. Richard Jenkins was, as you may guess, a Welshman, who settled here in Wrychester in the seventeenth century: he left some money to St. Hedwige’s Church, outside the walls, but he was buried here. There are more instances—look at this, now—this coat-of-arms—that’s the only means there is of identifying another tomb in Paradise—that of Gervase Tyrrwhit. You see his armorial bearings in this drawing? Now those—”
 
 ===Chinese===
-“不！”坎帕尼答道，“一点也不含糊。就拿这一座来说，「乐园」里南门廊东墙附近那个角落上的某一座坟，千真万确就是理查德·詹金斯的，因为那坟上刻着他的纹章——正如您所见，纹章上便是这种鸟——画的要么是乌鸦，要么是渡鸦。那坟上的铭文已经磨得一干二净——正因如此，那份「乐园」墓葬一览表上才没有逐一标明它——当年编那份表的人，可没有我们今天这样考证的本事。理查德·詹金斯，您也猜得到，是个威尔士人，十七世纪时定居于赖彻斯特：他把一笔钱捐给了城墙外的圣赫德维格教堂（St. Hedwige’s Church），但他自己却葬在这儿。这样的例子还多着呢——您瞧这幅——这面纹章——这是辨认「乐园」里另一座坟的唯一依据——那是杰维斯·蒂里特（Gervase Tyrrwhit）之墓。您在这幅画里看见他的纹章了吧？那么这些——”
+
+“不！”坎帕尼答道，“一点也不含糊。就拿这一座来说，“乐园”里南门廊东墙附近那个角落上的某一座坟，千真万确就是理查德·詹金斯的，因为那坟上刻着他的纹章——正如您所见，纹章上便是这种鸟——画的要么是乌鸦，要么是渡鸦。那坟上的铭文已经磨得一干二净——正因如此，那份“乐园”墓葬一览表上才没有逐一标明它——当年编那份表的人，可没有我们今天这样考证的本事。理查德·詹金斯，您也猜得到，是个威尔士人，十七世纪时定居于赖彻斯特：他把一笔钱捐给了城墙外的圣赫德维格教堂（St. Hedwige’s Church），但他自己却葬在这儿。这样的例子还多着呢——您瞧这幅——这面纹章——这是辨认“乐园”里另一座坟的唯一依据——那是杰维斯·蒂里特（Gervase Tyrrwhit）之墓。您在这幅画里看见他的纹章了吧？那么这些——”
 
 ===Original===
 Bryce let the librarian go on talking and explaining, and heard all he had to say as a man hears things in a dream—what was really active in his own mind was joy at this unexpected stroke of luck: he himself might have searched for many a year and never found the last resting-place of Richard Jenkins. And when, soon after the great clock of the Cathedral had struck the hour of noon, he left Campany and quitted the Library, he walked over to Paradise and plunged in amongst its yews and cypresses, intent on seeing the Jenkins tomb for himself. No one could suspect anything from merely seeing him there, and all he wanted was one glance at the ancient monument.
@@ -2974,7 +2997,8 @@ Bryce let the librarian go on talking and explaining, and heard all he had to sa
 But Bryce was not to give even one look at Richard Jenkins’s tomb that day, nor the next, nor for many days—death met him in another form before he had taken many steps in the quiet enclosure where so much of Wrychester mortality lay sleeping.
 
 ===Chinese===
-布赖斯任由这位图书馆员滔滔不绝地讲解下去，把他要讲的话一股脑儿听完，那神情如同梦中之人听着梦中之语——他脑中真正翻腾着的，是这桩天降好运所带来的狂喜：他自己只怕寻上许多年，也未必能寻到理查德·詹金斯最后的安息之所。待到大教堂的大钟敲响正午时分不久，他便辞别坎帕尼，出了图书馆，径直走到「乐园」，一头扎进那片紫杉与扁柏之间，一心要亲眼瞧一瞧那座詹金斯墓。光是瞧见他置身其间，谁也不会起什么疑心，而他所求的，不过是对那座古墓看上去一眼罢了。
+
+布赖斯任由这位图书馆员滔滔不绝地讲解下去，把他要讲的话一股脑儿听完，那神情如同梦中之人听着梦中之语——他脑中真正翻腾着的，是这桩天降好运所带来的狂喜：他自己只怕寻上许多年，也未必能寻到理查德·詹金斯最后的安息之所。待到大教堂的大钟敲响正午时分不久，他便辞别坎帕尼，出了图书馆，径直走到“乐园”，一头扎进那片紫杉与扁柏之间，一心要亲眼瞧一瞧那座詹金斯墓。光是瞧见他置身其间，谁也不会起什么疑心，而他所求的，不过是对那座古墓看上去一眼罢了。
 
 然而布赖斯那天竟连一眼也没看成理查德·詹金斯的墓——第二天没看成，此后许多天也没看成——在这片多少赖彻斯特亡魂长眠不醒的幽静围地里，他还没走上几步，死亡便换了一种模样迎面撞上了他。
 
@@ -2982,7 +3006,7 @@ But Bryce was not to give even one look at Richard Jenkins’s tomb that day, no
 From over the topmost branches of the old yew trees a great shaft of noontide sunlight fell full on a patch of the grey walls of the high-roofed nave. At the foot of it, his back comfortably planted against the angle of a projecting buttress, sat a man, evidently fast asleep in the warmth of those powerful rays. His head leaned down and forward over his chest, his hands were folded across his waist, his whole attitude was that of a man who, having eaten and drunken in the open air, has dropped off to sleep. That he had so dropped off while in the very act of smoking was evident from the presence of a short, well-blackened clay pipe which had fallen from his lips and lay in the grass beside him. Near the pipe, spread on a coloured handkerchief, were the remains of his dinner—Bryce’s quick eye noticed fragments of bread, cheese, onions. And close by stood one of those tin bottles in which labouring men carry their drink; its cork, tied to the neck by a piece of string, dangled against the side. A few yards away, a mass of fallen rubbish and a shovel and wheelbarrow showed at what the sleeper had been working when his dinner-hour and time for rest had arrived.
 
 ===Chinese===
-一道宽阔的正午阳光，越过古紫杉树最高处的枝桠倾泻下来，正正落在大屋顶高耸的中殿（nave）那一片灰墙之上。墙脚下，坐着一个人，背脊舒舒服服地抵在一根突出的扶壁的转角处，在那强烈的暖意里显然睡得正酣。他的头低低地、向前垂在胸前，双手交叠放在腰间，整个姿态，分明是一个在露天之下吃饱喝足之后困盹入睡之人的模样。他显然是在抽烟的当口睡过去的——这一点从一支短小、熏得乌黑的陶土烟斗便可看出：那烟斗从他嘴上滑落，此刻正掉在他身边的草丛里。烟斗旁边，摊开在一块花布手帕上的，是他那顿午饭的残局——布赖斯眼尖，一眼便瞥见几块面包、干酪、洋葱的碎块。紧挨着立着一只那种做工下力的汉子随身带酒水用的铁皮壶；壶塞用一根细绳拴在壶颈上，此刻正晃晃荡荡地吊在壶身一侧。几步开外，一堆刨下来的碎料、一把铁铲、一辆手推车，表明这位酣睡者午饭和歇晌的时辰一到，正在干着什么活计。
+一道宽阔的正午阳光，越过古紫杉树最高处的枝桠倾泻下来，正正落在大屋顶高耸的中殿那一片灰墙之上。墙脚下，坐着一个人，背脊舒舒服服地抵在一根突出的扶壁的转角处，在那强烈的暖意里显然睡得正酣。他的头低低地、向前垂在胸前，双手交叠放在腰间，整个姿态，分明是一个在露天之下吃饱喝足之后困盹入睡之人的模样。他显然是在抽烟的当口睡过去的——这一点从一支短小、熏得乌黑的陶土烟斗便可看出：那烟斗从他嘴上滑落，此刻正掉在他身边的草丛里。烟斗旁边，摊开在一块花布手帕上的，是他那顿午饭的残局——布赖斯眼尖，一眼便瞥见几块面包、干酪、洋葱的碎块。紧挨着立着一只那种做工下力的汉子随身带酒水用的铁皮壶；壶塞用一根细绳拴在壶颈上，此刻正晃晃荡荡地吊在壶身一侧。几步开外，一堆刨下来的碎料、一把铁铲、一辆手推车，表明这位酣睡者午饭和歇晌的时辰一到，正在干着什么活计。
 
 ===Original===
 Something unusual, something curiously noticeable—yet he could not exactly tell what—made Bryce go closer to the sleeping man. There was a strange stillness about him—a rigidity which seemed to suggest something more than sleep. And suddenly, with a stifled exclamation, he bent forward and lifted one of the folded hands. It dropped like a leaden weight when Bryce released it, and he pushed back the man’s face and looked searchingly into it. And in that instant he knew that for the second time within a fortnight he had found a dead man in Wrychester Paradise.
@@ -2990,7 +3014,8 @@ Something unusual, something curiously noticeable—yet he could not exactly tel
 There was no doubt whatever that the man was dead. His hands and body were warm enough—but there was not a flicker of breath; he was as dead as any of the folk who lay six feet beneath the old gravestones around him. And Bryce’s practised touch and eye knew that he was only just dead—and that he had died in his sleep. Everything there pointed unmistakably to what had happened. The man had eaten his frugal dinner, washed it down from his tin bottle, lighted his pipe, leaned back in the warm sunlight, dropped asleep—and died as quietly as a child taken from its play to its slumbers.
 
 ===Chinese===
-有一种异样，一种古怪得令人注目的异样——可他又说不准究竟异样在哪里——驱使布赖斯朝那个睡着的人走近了些。那人身上有一种奇怪的僵滞——一种似乎不只是酣睡的、说不出的死硬。突然，他憋住一声惊呼，俯下身去，托起那人交叠着的一只手。布赖斯一松手，那手便像铅坠一般直直落下；他扳过那人的脸，细细端详。就在这一瞬间他明白了：这是半月之内，他第二次在赖彻斯特的「乐园」里发现一个死人。
+
+有一种异样，一种古怪得令人注目的异样——可他又说不准究竟异样在哪里——驱使布赖斯朝那个睡着的人走近了些。那人身上有一种奇怪的僵滞——一种似乎不只是酣睡的、说不出的死硬。突然，他憋住一声惊呼，俯下身去，托起那人交叠着的一只手。布赖斯一松手，那手便像铅坠一般直直落下；他扳过那人的脸，细细端详。就在这一瞬间他明白了：这是半月之内，他第二次在赖彻斯特的“乐园”里发现一个死人。
 
 这人是断断没有活命的可能了。他的手和身体尚有余温——可一丝气息也无；他和周围那些旧墓碑底下埋着六尺深的人一样，已经死透了。布赖斯凭着那双久经训练的手和眼，断定他刚死不久——而且是睡梦中死去的。眼前的一切都清清楚楚地指向那桩已然发生的事：这人吃完了他那顿粗陋的午饭，就着铁皮壶里的水把饭冲下肚，点上烟斗，往温暖的阳光里一靠，便睡过去——然后悄无声息地死去，安安静静得如同一个被从嬉戏中抱去睡觉的孩子。
 
@@ -3078,7 +3103,7 @@ Mitchington glanced at the simple matters which Bryce indicated. And suddenly he
 
 “您该不是说——您怀疑他是被人毒死的吧？”他问，“老天爷，要是当真如此——”
 
-“我想，到头来这一点只怕没什么可怀疑的，”布赖斯答道，“不过这事很快便能见分晓。您最好立刻去通知验尸官（the Coroner），米钦顿，他会正式下一条命令，叫科茨医生做一次验尸。还有，”他意味深长地补了一句，“倘若结果不是我所说的那样——中毒！——那我倒要大大地吃惊了。”
+“我想，到头来这一点只怕没什么可怀疑的，”布赖斯答道，“不过这事很快便能见分晓。您最好立刻去通知验尸官，米钦顿，他会正式下一条命令，叫科茨医生做一次验尸。还有，”他意味深长地补了一句，“倘若结果不是我所说的那样——中毒！——那我倒要大大地吃惊了。”
 
 ===Original===
 “If that’s so,” observed Mitchington, with a grim shake of his head, “if that really is so, then I know what I shall think! This!” he went on, pointing to the dead man, “this is—a sort of sequel to the other affair. There’s been something in what the poor chap said—he did know something against somebody, and that somebody’s got to hear of it—and silenced him. But, Lord, doctor, how can it have been done?”
@@ -3200,7 +3225,7 @@ Mitchington spread out his hands.
 ===Chinese===
 “验尸的事办得怎么样了？”布赖斯问。
 
-“科茨医生和埃弗雷斯特医生（Dr. Everest）今天下午就做，”米钦顿答道，“我一告诉验尸官，他马上就去找他们了。”
+“科茨医生和埃弗里斯特医生（Dr. Everest）今天下午就做，”米钦顿答道，“我一告诉验尸官，他马上就去找他们了。”
 
 “他们多半还得从伦敦请一位专家来，”布赖斯说，“不过，结果没出来之前，您也定不了什么。这些话，您可别对任何人提起。晚些时候我再到您那儿去一趟，听听科茨有没有什么真正拿得准的话。”
 
@@ -3232,11 +3257,11 @@ Mitchington stepped aside into a private room, motioning Bryce to follow him. He
 ===Chinese===
 米钦顿侧身走进一间私室，示意布赖斯跟上来。他小心翼翼地带上门，意味深长地看了同伴一眼，摇着头，把方才最后那句话又重复了一遍。
 
-“中了毒！——这是毫无疑义的，”他压低声音说，“氢氰酸（hydrocyanic acid）——据我所知，也就是俗称的普鲁士酸（prussic acid）。他们说，查出这一点来简直毫不费力！就是这么回事。”
+“中了毒！——这是毫无疑义的，”他压低声音说，“氢氰酸——据我所知，也就是俗称的普鲁士酸（prussic acid）。他们说，查出这一点来简直毫不费力！就是这么回事。”
 
-“这当然是科茨（Coates）告诉您的了？”布赖斯问，“尸检之后？”
+“这当然是科茨告诉您的了？”布赖斯问，“尸检之后？”
 
-“两个人都跟我说了——科茨，还有帮他忙的埃弗里斯特（Everest），”米钦顿答道，“他们说，从一开始就一目了然。而且——我说！”
+“两个人都跟我说了——科茨，还有帮他忙的埃弗里斯特，”米钦顿答道，“他们说，从一开始就一目了然。而且——我说！”
 
 ===Original===
 “Well?” said Bryce.
@@ -3252,13 +3277,13 @@ Mitchington stepped aside into a private room, motioning Bryce to follow him. He
 ===Chinese===
 “怎么样？”布赖斯说。
 
-“反正不在那只铁皮瓶子里，”米钦顿说道，他显然被这一团迷雾压得心事重重。
+“反正不在那只铁皮壶里，”米钦顿说道，他显然被这一团迷雾压得心事重重。
 
 “自然不在！”布赖斯断言道，“老天爷，伙计——这我还不知道！”
 
 “您怎么知道的？”米钦顿问。
 
-“因为我头一回发现科利肖的时候，就往手心里倒了几滴尝了尝，”布赖斯不假思索地答道，“凉茶！糖还搁多了。那里面根本没有什么氢氰酸；再说，这东西无论藏在哪儿，总有一股或浓或淡的苦杏仁味儿。那瓶子周围一点也没有。”
+“因为我头一回发现科利肖的时候，就往手心里倒了几滴尝了尝，”布赖斯不假思索地答道，“凉茶！糖还搁多了。那里面根本没有什么氢氰酸；再说，这东西无论藏在哪儿，总有一股或浓或淡的苦杏仁味儿。那壶周围一点也没有。”
 
 ===Original===
 “Yet you were very anxious that we should take care of the bottle?” observed Mitchington.
@@ -3270,7 +3295,7 @@ Mitchington stepped aside into a private room, motioning Bryce to follow him. He
 “Who did it?” interrupted Bryce. “Precisely! Well—I’ll say this much at once, Mitchington. Whoever did it was either a big bungler—or damned clever! That’s what I say!”
 
 ===Chinese===
-“可您方才还那么要紧地嘱咐我们务必收好那瓶子？”米钦顿说道。
+“可您方才还那么要紧地嘱咐我们务必收好那只壶？”米钦顿说道。
 
 “那当然！——因为我疑心用的是某种比那稀罕得多的毒药，”布赖斯反驳道，“呸！——拿这东西去毒人，未免太拙劣了！——虽说见效快。”
 
@@ -3580,9 +3605,10 @@ Ransford, who was still marching about the room, came to a halt, and leaning his
 Bryce had gone away to continue his game—or another line of it. The Collishaw matter had not made him forget the Richard Jenkins tomb, and now, after leaving Ransford’s house, he crossed the Close to Paradise with the object of doing a little more investigation. But at the archway of the ancient enclosure he met old Simpson Harker, pottering about in his usual apparently aimless fashion. Harker smiled at sight of Bryce.
 
 ===Chinese===
+
 “我才不至于为了彭伯顿·布赖斯的缘故跟自己过不去，”兰斯福德说，“随他去玩他的把戏吧——他确有一个把戏，这一点我深信不疑。”
 
-布赖斯已经走开，去继续下他那盘棋了——或者换一条路子接着下。科利肖的事并没有叫他忘了理查德·詹金斯的那座坟；这会儿离开了兰斯福德家，他便穿过教堂区，朝「乐园」走去，打算再多查探一番。可就在那片古老围地的拱门处，他迎面遇见了辛普森·哈克老先生——正照他平素那副似乎毫无目的的样子，慢悠悠地在那里东转西晃。哈克一瞧见布赖斯，便笑了。
+布赖斯已经走开，去继续下他那盘棋了——或者换一条路子接着下。科利肖的事并没有叫他忘了理查德·詹金斯的那座坟；这会儿离开了兰斯福德家，他便穿过教堂区，朝“乐园”走去，打算再多查探一番。可就在那片古老围地的拱门处，他迎面遇见了辛普森·哈克老先生——正照他平素那副似乎毫无目的的样子，慢悠悠地在那里东转西晃。哈克一瞧见布赖斯，便笑了。
 
 ===Original===
 “Ah, I was wanting to have a word with you, doctor!” he said. “Something important. Have you got a minute or two to spare, sir? Come round to my little place, then—we shall be quiet there.”
@@ -3628,13 +3654,13 @@ Harker laughed﻿—almost gleefully.
 ===Chinese===
 倘若此时此刻，有一位极其敏锐、极善观察人情百态的观察者，正坐在哈克那间小起居室里，注视着他和他的来客，那么，当老头子向年轻人劈头抛出这个突如其来的、直截了当的问题时，所发生的一幕必定叫他大为惊叹。因为哈克虽然压低了声音问出这话，语气却不过是随口一提，甚至带着几分近乎友善的推心置腹；而布赖斯呢，手指不曾弹动一下，睫毛不曾颤动一下，丝毫没有流露出他心中明明知道的——这是人家向他提出过的、最出乎意料、最叫人震惊的一个问题。相反，他平静地直视着提问者的眼睛，反过来问了一个问题。
 
-"您是什么人，哈克先生？"布赖斯不动声色地问。
+“您是什么人，哈克先生？”布赖斯不动声色地问。
 
 哈克笑了起来——几乎是幸灾乐祸地笑了。
 
-"不错，你完全有资格这么问！"他说，"当然！——很高兴你这个态度。你这人，行！"
+“不错，你完全有资格这么问！”他说，“当然！——很高兴你这个态度。你这人，行！”
 
-"那我换个问法，"布赖斯补充道，"不是问您是谁——是问您做什么行当的！"
+“那我换个问法，”布赖斯补充道，“不是问您是谁——是问您做什么行当的！”
 
 ===Original===
 Harker waved his cigar at the bookshelves in front of which his visitor sat.
@@ -3652,15 +3678,15 @@ Harker laughed again.
 ===Chinese===
 哈克朝来客身后那一排书架挥了挥雪茄。
 
-"瞧瞧我收藏的这些书，医生，"他说，"你觉得怎么样？"
+“瞧瞧我收藏的这些书，医生，”他说，“你觉得怎么样？”
 
 布赖斯转过身，不慌不忙地逐一打量着那些书架。
 
-"似乎除了刑事案件和法律手册之外，再没别的了，"他不动声色地说，"我开始怀疑您了，哈克先生。赖彻斯特的人都说您是个退休的买卖人。我看您是退休的警察——刑侦部门的。"
+“似乎除了刑事案件和法律手册之外，再没别的了，”他不动声色地说，“我开始怀疑您了，哈克先生。赖彻斯特的人都说您是个退休的买卖人。我看您是退休的警察——刑侦部门的。”
 
 哈克又笑了。
 
-"自我来这儿定居以来，从没有一个赖彻斯特本地人迈进过我家的门槛，"他说，"你是头一个我请进来的——只有一个值得一提的例外。我连坎帕尼（Campany）——那个图书馆管理员——都没请来过。我是个隐士。"
+“自我来这儿定居以来，从没有一个赖彻斯特本地人迈进过我家的门槛，”他说，“你是头一个我请进来的——只有一个值得一提的例外。我连坎帕尼——那个图书馆管理员——都没请来过。我是个隐士。”
 
 ===Original===
 “But﻿—you were a detective?” suggested Bryce.
@@ -3674,15 +3700,15 @@ Harker laughed again.
 “You knew Braden?” asked Bryce.
 
 ===Chinese===
-"不过——您从前是干侦探的？"布赖斯试探道。
+“不过——您从前是干侦探的？”布赖斯试探道。
 
-"是啊，足足干了二十五年呢！"哈克答道，"而且名气还不小呢，先生。不过——医生，我的问题呢。咱们之间的话！"
+“是啊，足足干了二十五年呢！”哈克答道，“而且名气还不小呢，先生。不过——医生，我的问题呢。咱们之间的话！”
 
-"那我也问您一个，"布赖斯说，"您怎么知道我从布雷登的钱袋里拿走了一张纸片？"
+“那我也问您一个，”布赖斯说，“您怎么知道我从布雷登的钱袋里拿走了一张纸片？”
 
-"因为我知道，他来米特旅馆投宿的那天夜里，钱袋里就有这么一张纸，第二天早上自然也还在；我还知道，瓦纳把您叫到尸体跟前之后，您独自和那尸体待了好几分钟；而米钦顿搜查布雷登的衣物和遗物时，那张纸已经不在了。所以，自然是您拿走了！您拿不拿走，对我无所谓——只不过我由此知道，您跟我在玩同一套把戏——这也是您跑到莱斯特郡去的原因。"
+“因为我知道，他来米特旅馆投宿的那天夜里，钱袋里就有这么一张纸，第二天早上自然也还在；我还知道，瓦纳把您叫到尸体跟前之后，您独自和那尸体待了好几分钟；而米钦顿搜查布雷登的衣物和遗物时，那张纸已经不在了。所以，自然是您拿走了！您拿不拿走，对我无所谓——只不过我由此知道，您跟我在玩同一套把戏——这也是您跑到莱斯特郡去的原因。”
 
-"您认识布雷登？"布赖斯问。
+“您认识布雷登？”布赖斯问。
 
 ===Original===
 “I knew him!” answered Harker.
@@ -3694,11 +3720,11 @@ Harker laughed again.
 Bryce, who was quietly appreciating the Havana cigar which the old man had given him, picked up his glass, took a drink, and settled himself in his easy chair as if he meant to stay there awhile.
 
 ===Chinese===
-"我认识他！"哈克答道。
+“我认识他！”哈克答道。
 
-"您见过他——跟他交谈过——就在这赖彻斯特？"布赖斯追问。
+“您见过他——跟他交谈过——就在这赖彻斯特？”布赖斯追问。
 
-"他来过这儿——就在这间屋子里——就坐在那把椅子上——从九点零五分一直待到将近十点，就在他死的前一天晚上，"哈克答道。
+“他来过这儿——就在这间屋子里——就坐在那把椅子上——从九点零五分一直待到将近十点，就在他死的前一天晚上，”哈克答道。
 
 布赖斯正不动声色地品味着老人给他的那支哈瓦那雪茄，这时端起酒杯，抿了一口，在安乐椅里换了个更舒服的姿势，一副打算在这儿坐上好一阵的模样。
 
@@ -3716,17 +3742,17 @@ Bryce, who was quietly appreciating the Havana cigar which the old man had given
 “Yes,” said Harker. “The boy and girl who live with Ransford﻿—they’re Brake’s son and daughter.”
 
 ===Chinese===
-"我看咱们最好坦诚相见，哈克先生，"他说。
+“我看咱们最好坦诚相见，哈克先生，”他说。
 
-"我们正在做的，恰恰就是这个，布赖斯医生，"哈克答道。
+“我们正在做的，恰恰就是这个，布赖斯医生，”哈克答道。
 
-"很好，我的朋友，"布赖斯言简意赅地说，"现在咱们彼此心知肚明了。那么——您知道约翰·布雷登到底是谁吗？"
+“很好，我的朋友，”布赖斯言简意赅地说，“现在咱们彼此心知肚明了。那么——您知道约翰·布雷登到底是谁吗？”
 
-"知道！"哈克不假思索地答道，"他其实就是约翰·布雷克（John Brake，布雷登的真名）——从前是银行经理，前科犯。"
+“知道！”哈克不假思索地答道，“他其实就是约翰·布雷克（John Brake，布雷登的真名）——从前是银行经理，前科犯。”
 
-"您知不知道他在赖彻斯特有没有亲戚？"布赖斯问。
+“您知不知道他在赖彻斯特有没有亲戚？”布赖斯问。
 
-"有，"哈克说，"跟兰斯福德住在一起的那一男一女——他们就是布雷克的一双儿女。"
+“有，”哈克说，“跟兰斯福德住在一起的那一男一女——他们就是布雷克的一双儿女。”
 
 ===Original===
 “Did Brake know that﻿—when he came here?” continued Bryce.
@@ -3740,15 +3766,15 @@ Bryce, who was quietly appreciating the Havana cigar which the old man had given
 “You found it out at Barthorpe?” suggested Bryce.
 
 ===Chinese===
-"布雷克来这儿的时候，知道这件事吗？"布赖斯追问道。
+“布雷克来这儿的时候，知道这件事吗？”布赖斯追问道。
 
-"不，他不知道——他一点儿都不知情，"哈克答道。
+“不，他不知道——他一点儿都不知情，”哈克答道。
 
-"那您呢——当时知道吗？"布赖斯问。
+“那您呢——当时知道吗？”布赖斯问。
 
-"也不知道——直到后来才知道——过了不多久，"哈克答道。
+“也不知道——直到后来才知道——过了不多久，”哈克答道。
 
-"您是在巴索普打听出来的？"布赖斯试探道。
+“您是在巴索普打听出来的？”布赖斯试探道。
 
 ===Original===
 “Not a bit of it; I worked it out here﻿—after Brake was dead,” said Harker. “I went to Barthorpe on quite different business﻿—Brake’s business.”
@@ -3762,13 +3788,13 @@ Bryce, who was quietly appreciating the Havana cigar which the old man had given
 Harker smoked thoughtfully for a moment and seemed to be thinking.
 
 ===Chinese===
-"压根不是；我是在这儿查出来的——在布雷克死后，"哈克说，"我去巴索普是办完全不同的事——布雷克交办的事。"
+“压根不是；我是在这儿查出来的——在布雷克死后，”哈克说，“我去巴索普是办完全不同的事——布雷克交办的事。”
 
-"哦！"布赖斯说。他平静地直视着老侦探的眼睛。"您还是从头到尾跟我说了吧，"他补了一句。
+“哦！”布赖斯说。他平静地直视着老侦探的眼睛。“您还是从头到尾跟我说了吧，”他补了一句。
 
-"那就得咱们两个彼此都和盘托出才行，"哈克开出条件。
+“那就得咱们两个彼此都和盘托出才行，”哈克开出条件。
 
-"一言为定，"布赖斯应道。
+“一言为定，”布赖斯应道。
 
 哈克若有所思地抽了一会儿烟，似乎在整理思绪。
 
@@ -3780,11 +3806,11 @@ Harker smoked thoughtfully for a moment and seemed to be thinking.
 “Well, as long as you know all that, there’s a common basis and a common starting-point,” remarked Harker, “so I’ll begin at Brake’s trial. It was I who arrested Brake. There was no trouble, no bother. He’d been taken unawares, by an inspector of the bank. He’d a considerable deficiency﻿—couldn’t make it good﻿—couldn’t or wouldn’t explain except by half-sullen hints that he’d been cruelly deceived. There was no defence﻿—couldn’t be. His counsel said that he could﻿—”
 
 ===Chinese===
-"我还是从头说起吧，"他说，"不过，先问你一句——关于布雷克，你都知道些什么？我知道你跑到巴索普去打听了——你查到了什么程度？"
+“我还是从头说起吧，”他说，“不过，先问你一句——关于布雷克，你都知道些什么？我知道你跑到巴索普去打听了——你查到了什么程度？”
 
-"我知道布雷克娶了一个布雷登梅德沃斯（Braden Medworth）的姑娘，把她带到了伦敦，在伦敦当一家分行的经理；后来出了事，被判了十年苦役，"布赖斯答道，"此外还有一些细枝末节，眼下不必细说。"
+“我知道布雷克娶了一个布雷登梅德沃斯的姑娘，把她带到了伦敦，在伦敦当一家分行的经理；后来出了事，被判了十年苦役，”布赖斯答道，“此外还有一些细枝末节，眼下不必细说。”
 
-"好吧，既然这些你都知道了，那咱们就有了一个共同的基础和共同的起点，"哈克说道，"那我就从布雷克的审判说起。逮捕布雷克的，正是我。没有费什么事，也没有什么周折。他是被银行的一位稽查员打了个措手不及。他有一笔相当大的亏空——补不上——也说不清，或者说是不肯说清，只是半阴沉着脸暗示自己被人狠狠地骗了。他无从辩白——根本没法辩白。他的律师说他能——"
+“好吧，既然这些你都知道了，那咱们就有了一个共同的基础和共同的起点，”哈克说道，“那我就从布雷克的审判说起。逮捕布雷克的，正是我。没有费什么事，也没有什么周折。他是被银行的一位稽查员打了个措手不及。他有一笔相当大的亏空——补不上——也说不清，或者说是不肯说清，只是半阴沉着脸暗示自己被人狠狠地骗了。他无从辩白——根本没法辩白。他的律师说他能——”
 
 ===Original===
 “I’ve read the account of the trial,” interrupted Bryce.
@@ -3794,9 +3820,9 @@ Harker smoked thoughtfully for a moment and seemed to be thinking.
 Bryce was all attention now﻿—for once he was devoting all his faculties to tense and absorbed concentration on what another man could tell, leaving reflections and conclusions on what he heard until all had been told.
 
 ===Chinese===
-"审判的经过我已经读过了，"布赖斯打断道。
+“审判的经过我已经读过了，”布赖斯打断道。
 
-"也好——那这一点上你能知道的，我也就没有更多可说的了，"哈克说，"如你所言，他判了十年。在他被押走之前，我见了他一面，问他妻儿那边有没有什么我能帮忙的。我从没见过他们——我是在银行逮捕他的，自那以后他当然一直没离开过看押。他回答得古怪而简短，说他的妻儿有人照应着。我顺带听说，他妻子已经离开了家，或者说不在家——这其中有几分蹊跷——不是在他被捕后马上走的，就是在此以前走的。无论如何，他什么也没多说，而从那一刻起，我再也没有见过他——直到前几天夜里，他在这里、在赖彻斯特的街上，也就是他来米特旅馆投宿的那一回。我一眼就认出了他——他也认出了我。我们在集市广场上的一盏大灯柱底下碰上了——我临睡前照例要出来散个步。我们站住了，你看着我，我看着你。然后他走上前来，伸出手，我们握了握手。'真巧啊！'他说，'我正要找的就是你！找个清静的地方，让我跟你说句话。'于是——我就把他带到了这儿。"
+“也好——那这一点上你能知道的，我也就没有更多可说的了，”哈克说，“如你所言，他判了十年。在他被押走之前，我见了他一面，问他妻儿那边有没有什么我能帮忙的。我从没见过他们——我是在银行逮捕他的，自那以后他当然一直没离开过看押。他回答得古怪而简短，说他的妻儿有人照应着。我顺带听说，他妻子已经离开了家，或者说不在家——这其中有几分蹊跷——不是在他被捕后马上走的，就是在此以前走的。无论如何，他什么也没多说，而从那一刻起，我再也没有见过他——直到前几天夜里，他在这里、在赖彻斯特的街上，也就是他来米特旅馆投宿的那一回。我一眼就认出了他——他也认出了我。我们在集市广场上的一盏大灯柱底下碰上了——我临睡前照例要出来散个步。我们站住了，你看着我，我看着你。然后他走上前来，伸出手，我们握了握手。‘真巧啊！’他说，‘我正要找的就是你！找个清静的地方，让我跟你说句话。’于是——我就把他带到了这儿。”
 
 此刻布赖斯全神贯注——他这回破天荒地把自己全部的心思，都紧绷着、凝神聚敛在倾听另一个人讲述上，至于听了之后的思索和推断，他打算等对方全部讲完了再说。
 
@@ -3804,7 +3830,7 @@ Bryce was all attention now﻿—for once he was devoting all his faculties to t
 “I brought him here,” repeated Harker. “I told him I’d been retired and was living here, as he saw, alone. I asked him no questions about himself﻿—I could see he was a well-dressed, apparently well-to-do man. And presently he began to tell me about himself. He said that after he’d finished his term he left England and for some time travelled in Canada and the United States, and had gone then﻿—on to New Zealand and afterwards to Australia, where he’d settled down and begun speculating in wool. I said I hoped he’d done well. Yes, he said, he’d done very nicely﻿—and then he gave me a quiet dig in the ribs. ‘I’ll tell you one thing I’ve done, Harker,’ he said. ‘You were very polite and considerate to me when I’d my trouble, so I don’t mind telling you. I paid the bank every penny of that money they lost through my foolishness at that time﻿—every penny, four years ago, with interest, and I’ve got their receipt.’ ‘Delighted to hear it, Mr.﻿—Is it the same name still?’ I said. ‘My name ever since I left England,’ he said, giving me a look, ‘is Braden﻿—John Braden.’ ‘Yes,’ he went on, ‘I paid ’em﻿—though I never had one penny of the money I was fool enough to take for the time being﻿—not one halfpenny!’ ‘Who had it, Mr. Braden?’ I asked him, thinking that he’d perhaps tell after all that time. ‘Never mind, my lad!’ he answered. ‘It’ll come out﻿—yet. Never mind that, now. I’ll tell you why I wanted to see you. The fact is, I’ve only been a few hours in England, so to speak, but I’d thought of you, and wondered where I could get hold of you﻿—you’re the only man of your profession I ever met, you see,’ he added, with a laugh. ‘And I want a bit of help in that way.’ ‘Well, Mr. Braden,’ I said, ‘I’ve retired, but if it’s an easy job﻿—’ ‘It’s one you can do, easy enough,’ he said. ‘It’s just this﻿—I met a man in Australia who’s extremely anxious to get some news of another man, named Falkiner Wraye, who hails from Barthorpe, in Leicestershire. I promised to make inquiries for him. Now, I have strong reasons why I don’t want to go near Barthorpe﻿—Barthorpe has unpleasant memories and associations for me, and I don’t want to be seen there. But this thing’s got to be personal investigation﻿—will you go here, for me? I’ll make it worth your while. All you’ve got to do,’ he went on, ‘is to go there﻿—see the police authorities, town officials, anybody that knows the place, and ask them if they can tell you anything of one Falkiner Wraye, who was at one time a small estate agent in Barthorpe, left the place about seventeen years ago﻿—maybe eighteen﻿—and is believed to have recently gone back to the neighbourhood. That’s all. Get what information you can, and write it to me, care of my bankers in London. Give me a sheet of paper and I’ll put down particulars for you.’ ”
 
 ===Chinese===
-"我把他带到了这儿，"哈克又重复了一遍，"我告诉他我已经退休了，独自一人住在这里，正如他所见。我没有问任何关于他本人的问题——我看得出来，他衣着讲究，显然是个颇为殷实的人。不多会儿，他便开始跟我讲起自己的经历来。他说，他服满刑期之后便离开了英国，先是在加拿大和美国游历了一阵，然后——又去了新西兰（New Zealand），之后到了澳大利亚，在那里定居下来，做起了羊毛投机生意。我说但愿他发了财。是啊，他说，混得还不错——说着他用手肘轻轻捅了我一下。'有件事我跟你说吧，哈克，'他说，'当年我摊上那档子事的时候，你对我很有礼貌，也很体谅，所以我不介意告诉你。银行因为我的愚蠢损失的那笔钱，我一便士不差地全还了——每一便士，四年前就还清了，连本带利，我还收着他们的收据呢。''听你这么说真是太好了，先生——您还用原来的姓吗？'我说。'我离开英国以后，'他看了我一眼说，'就一直姓布雷登——约翰·布雷登。''是啊，'他接着说，'我全还给他们了——尽管我当年傻乎乎地暂时挪用的那笔钱，我一个便士也没捞着——连半个便士都没有！''那钱到谁手里了，布雷登先生？'我问他，心想过了这么多年，他也许愿意说了。'别管这个了，老弟！'他答道，'总有一天会真相大白的——先别提这个。我跟你说说为什么非要找你不可。实情是这样的，我在英国才待了几个钟头，可我一路上都在想你，琢磨着上哪儿才能找到你——你明白，你是我这辈子碰见过的唯一一个干你那行的，'他笑着补了一句，'而我正需要那方面的帮衬。''好吧，布雷登先生，'我说，'我已经退休了，不过要是不算太麻烦的话——''这活儿你做得来，轻松得很，'他说，'事情是这样的——我在澳大利亚碰到一个人，那人急得不得了，非要打听另一个人的下落，那人叫福尔基纳·雷（Falkiner Wraye），是莱斯特郡巴索普的人。我答应替他打听打听。可是，我有不得已的苦衷，不能靠近巴索普——巴索普对我来说有不堪回首的回忆和牵连，我不愿意在那儿露面。但这件事又非得有人亲自去查——你肯替我跑一趟吗？我不会亏待你。你要做的，'他接着说，'就是到那儿去——见见警察方面的人，市政方面的人，凡是熟悉那个地方的人，问他们能不能告诉你一个叫福尔基纳·雷的人的消息。这人从前在巴索普当过一个小地产经纪人，大约十七八年前离开了那个地方——据说最近又回到了那一带。就这些。你能打听到多少就打听到多少，写信寄给我，转到我在伦敦的银行。给我一张纸，我把具体情形写给你。'"
+“我把他带到了这儿，”哈克又重复了一遍，“我告诉他我已经退休了，独自一人住在这里，正如他所见。我没有问任何关于他本人的问题——我看得出来，他衣着讲究，显然是个颇为殷实的人。不多会儿，他便开始跟我讲起自己的经历来。他说，他服满刑期之后便离开了英国，先是在加拿大和美国游历了一阵，然后——又去了新西兰（New Zealand），之后到了澳大利亚，在那里定居下来，做起了羊毛投机生意。我说但愿他发了财。是啊，他说，混得还不错——说着他用手肘轻轻捅了我一下。‘有件事我跟你说吧，哈克，’他说，‘当年我摊上那档子事的时候，你对我很有礼貌，也很体谅，所以我不介意告诉你。银行因为我的愚蠢损失的那笔钱，我一便士不差地全还了——每一便士，四年前就还清了，连本带利，我还收着他们的收据呢。’‘听你这么说真是太好了，先生——您还用原来的姓吗？’我说。‘我离开英国以后，’他看了我一眼说，‘就一直姓布雷登——约翰·布雷登。’‘是啊，’他接着说，‘我全还给他们了——尽管我当年傻乎乎地暂时挪用的那笔钱，我一个便士也没捞着——连半个便士都没有！’‘那钱到谁手里了，布雷登先生？’我问他，心想过了这么多年，他也许愿意说了。‘别管这个了，老弟！’他答道，‘总有一天会真相大白的——先别提这个。我跟你说说为什么非要找你不可。实情是这样的，我在英国才待了几个钟头，可我一路上都在想你，琢磨着上哪儿才能找到你——你明白，你是我这辈子碰见过的唯一一个干你那行的，’他笑着补了一句，‘而我正需要那方面的帮衬。’‘好吧，布雷登先生，’我说，‘我已经退休了，不过要是不算太麻烦的话——’‘这活儿你做得来，轻松得很，’他说，‘事情是这样的——我在澳大利亚碰到一个人，那人急得不得了，非要打听另一个人的下落，那人叫福尔基纳·雷（Falkiner Wraye），是莱斯特郡巴索普的人。我答应替他打听打听。可是，我有不得已的苦衷，不能靠近巴索普——巴索普对我来说有不堪回首的回忆和牵连，我不愿意在那儿露面。但这件事又非得有人亲自去查——你肯替我跑一趟吗？我不会亏待你。你要做的，’他接着说，‘就是到那儿去——见见警察方面的人，市政方面的人，凡是熟悉那个地方的人，问他们能不能告诉你一个叫福尔基纳·雷的人的消息。这人从前在巴索普当过一个小地产经纪人，大约十七八年前离开了那个地方——据说最近又回到了那一带。就这些。你能打听到多少就打听到多少，写信寄给我，转到我在伦敦的银行。给我一张纸，我把具体情形写给你。’”
 
 ===Original===
 Harker paused at this point and nodded his head at an old bureau which stood in a corner of his room.
@@ -3814,7 +3840,7 @@ Harker paused at this point and nodded his head at an old bureau which stood in 
 ===Chinese===
 说到这里，哈克停了一下，朝房间角落里的一张旧写字台点了点头。
 
-"那张纸就在那儿，"他说，"上面是他亲笔写的，简略记着他要我办的事，还有他伦敦银行的地址。他把纸交给我之后，便伸手到口袋里掏出一只钱袋——我看得见里头装着不少钱。他抽出几张钞票。'这是二十五英镑，先预付着，哈克，'他说，'你路上兴许得花一些。别舍不得花——多的有的是。你很快就能办妥吧？'他问。'行，我办，布雷登先生，'我答道，'就当给自己放个假了。''那好，'他说，'遇见你真是太好了。''嗐，你遇见我再高兴，也抵不上我看见你那么吃惊，'我说，'我万万没想到会在赖彻斯特见到你。请问是什么风把你吹到这儿来的——来观光的？'他听了笑了起来，又掏出了钱袋。'我给你看一样东西——一个秘密，'他说着，从钱袋里取出一张折叠的纸片。'你看看这是什么？'他问，'你识拉丁文吗？''不识——只认得一两个词，'我说，'可我认识一个识的人。''哦，那不要紧，'他说，'这一点拉丁文我还应付得了——而且是个秘密。不过，这秘密也保不了多久了，到时候你自会知道一切。'说着他又把那张纸片放回钱袋里，我们便谈起别的事来。没多久，他说他答应了米特旅馆一位同车来的先生要去跟他聊聊，说罢便走了，临走说离开本城之前还要再见我一面。"
+“那张纸就在那儿，”他说，“上面是他亲笔写的，简略记着他要我办的事，还有他伦敦银行的地址。他把纸交给我之后，便伸手到口袋里掏出一只钱袋——我看得见里头装着不少钱。他抽出几张钞票。‘这是二十五英镑，先预付着，哈克，’他说，‘你路上兴许得花一些。别舍不得花——多的有的是。你很快就能办妥吧？’他问。‘行，我办，布雷登先生，’我答道，‘就当给自己放个假了。’‘那好，’他说，‘遇见你真是太好了。’‘嗐，你遇见我再高兴，也抵不上我看见你那么吃惊，’我说，‘我万万没想到会在赖彻斯特见到你。请问是什么风把你吹到这儿来的——来观光的？’他听了笑了起来，又掏出了钱袋。‘我给你看一样东西——一个秘密，’他说着，从钱袋里取出一张折叠的纸片。‘你看看这是什么？’他问，‘你识拉丁文吗？’‘不识——只认得一两个词，’我说，‘可我认识一个识的人。’‘哦，那不要紧，’他说，‘这一点拉丁文我还应付得了——而且是个秘密。不过，这秘密也保不了多久了，到时候你自会知道一切。’说着他又把那张纸片放回钱袋里，我们便谈起别的事来。没多久，他说他答应了米特旅馆一位同车来的先生要去跟他聊聊，说罢便走了，临走说离开本城之前还要再见我一面。”
 
 ===Original===
 “Did he say how long he was going to stop here?” asked Bryce.
@@ -3826,13 +3852,13 @@ Harker paused at this point and nodded his head at an old bureau which stood in 
 “Never!” said Harker.
 
 ===Chinese===
-"他说过打算在这里待多久吗？"布赖斯问。
+“他说过打算在这里待多久吗？”布赖斯问。
 
-"两三天，"哈克答道。
+“两三天，”哈克答道。
 
-"他提过兰斯福德吗？"布赖斯问。
+“他提过兰斯福德吗？”布赖斯问。
 
-"从未提起！"哈克说。
+“从未提起！”哈克说。
 
 ===Original===
 “Did he make any reference to his wife and children?”
@@ -3844,13 +3870,13 @@ Harker paused at this point and nodded his head at an old bureau which stood in 
 “Never referred to that time except in the way I told you﻿—that he hadn’t a penny of the money, himself and that he’d himself refunded it.”
 
 ===Chinese===
-"他有没有提到过他的妻儿？"
+“他有没有提到过他的妻儿？”
 
-"只字未提！"
+“只字未提！”
 
-"那他律师在审判时暗示的那些话，他也没提过？"
+“那他律师在审判时暗示的那些话，他也没提过？”
 
-"除了我方才跟你说的那样，他再没提过那段日子——只说自己一个便士也没拿到，而且是他自己把钱还上的。"
+“除了我方才跟你说的那样，他再没提过那段日子——只说自己一个便士也没拿到，而且是他自己把钱还上的。”
 
 ===Original===
 Bryce meditated awhile. He was somewhat puzzled by certain points in the old detective’s story, and he saw now that there was much more mystery in the Braden affair than he had at first believed.
@@ -3862,9 +3888,9 @@ Bryce meditated awhile. He was somewhat puzzled by certain points in the old det
 ===Chinese===
 布赖斯沉思了一会儿。老侦探讲述中的某些环节叫他有些迷惑，他现在才看出来，布雷登这桩案子里藏着的秘密，远比他起初想象的要多得多。
 
-"那么，"过了一会儿他问，"后来您再见过他吗？"
+“那么，”过了一会儿他问，“后来您再见过他吗？”
 
-"活着的没有再见了！"哈克答道，"我见到他的时候，他已经死了——我当时守口如瓶，至今也是如此。可是——那天出了点别的事。我听说了那场意外之后，走进了王冠与软垫酒馆（Crown and Cushion）——其实呢，我是去喝一口威士忌的，那消息把我搅得心神不宁。就在他们那间长长的酒吧里，我看见了一个我认识的人——一个我确定无疑认识的人，此人是布雷克的狱友。名字叫格拉斯代尔（Glassdale）——伪造罪。他和布雷克判了一样的刑，差不多同一时间，关在同一座监狱里，两人的释放日期也前后脚。错不了——我从不忘记一张脸，哪怕是三十年后，我照样认得出来。在那酒吧里，他还没看见我，我就先瞧见了他，仔仔细细地打量了他一番。他也和布雷克一样，衣着体面，一副发了财的样子。他放下酒杯转过身来，一眼瞥见了我——他认出了我。你想想，他当年可是从我手里过过的！他立马闪身朝一扇侧门走去——就没了影。我追出去四下张望——人已经没了。后来我悄悄打听了一下，才知道他直奔火车站，跳上了头一班火车——正好有一班刚要发车，是去枢纽站的——就这么离开了本城。不过，我迟早能逮住他！"
+“活着的没有再见了！”哈克答道，“我见到他的时候，他已经死了——我当时守口如瓶，至今也是如此。可是——那天出了点别的事。我听说了那场意外之后，走进了王冠与软垫酒馆（Crown and Cushion）——其实呢，我是去喝一口威士忌的，那消息把我搅得心神不宁。就在他们那间长长的酒吧里，我看见了一个我认识的人——一个我确定无疑认识的人，此人是布雷克的狱友。名字叫格拉斯代尔（Glassdale）——伪造罪。他和布雷克判了一样的刑，差不多同一时间，关在同一座监狱里，两人的释放日期也前后脚。错不了——我从不忘记一张脸，哪怕是三十年后，我照样认得出来。在那酒吧里，他还没看见我，我就先瞧见了他，仔仔细细地打量了他一番。他也和布雷克一样，衣着体面，一副发了财的样子。他放下酒杯转过身来，一眼瞥见了我——他认出了我。你想想，他当年可是从我手里过过的！他立马闪身朝一扇侧门走去——就没了影。我追出去四下张望——人已经没了。后来我悄悄打听了一下，才知道他直奔火车站，跳上了头一班火车——正好有一班刚要发车，是去枢纽站的——就这么离开了本城。不过，我迟早能逮住他！”
 
 ===Original===
 “You’ve kept this quiet, too?” asked Bryce.
@@ -3872,9 +3898,9 @@ Bryce meditated awhile. He was somewhat puzzled by certain points in the old det
 “Just so﻿—I’ve my own game to play,” replied Harker. “This talk with you is part of it﻿—you come in, now﻿—I’ll tell you why, presently. But first, as you know, I went to Barthorpe. For, though Brake was dead, I felt I must go﻿—for this reason. I was certain that he wanted that information for himself﻿—the man in Australia was a fiction. I went, then﻿—and learned nothing. Except that this Falkiner Wraye had been, as Brake said, a Barthorpe man, years ago. He’d left the town eighteen years since, and nobody knew anything about him. So I came home. And now then, doctor﻿—your turn! What were you after, down there at Barthorpe?”
 
 ===Chinese===
-"这件事您也一直瞒着没说？"布赖斯问。
+“这件事您也一直瞒着没说？”布赖斯问。
 
-"正是如此——我有自己的棋要下，"哈克答道，"眼下这番跟你的谈话就是其中一环——从现在起你入伙了——为什么，我待会儿告诉你。不过，你也知道的，我先去了巴索普。因为，虽然布雷克已经死了，我觉得还是非去不可——原因是这样：我断定他要那情报是为他自己用的——澳大利亚那个人纯属子虚乌有。于是我去了——结果什么也没查到。只查到那个福尔基纳·雷确如布雷克所说，多年前是巴索普人。他十八年前离开了那个镇子，此后再没人知道他的半点消息。于是我就回来了。好了，现在轮到你了，医生——你跑到巴索普去，图的是什么？"
+“正是如此——我有自己的棋要下，”哈克答道，“眼下这番跟你的谈话就是其中一环——从现在起你入伙了——为什么，我待会儿告诉你。不过，你也知道的，我先去了巴索普。因为，虽然布雷克已经死了，我觉得还是非去不可——原因是这样：我断定他要那情报是为他自己用的——澳大利亚那个人纯属子虚乌有。于是我去了——结果什么也没查到。只查到那个福尔基纳·雷确如布雷克所说，多年前是巴索普人。他十八年前离开了那个镇子，此后再没人知道他的半点消息。于是我就回来了。好了，现在轮到你了，医生——你跑到巴索普去，图的是什么？”
 
 ===Original===
 Bryce meditated his answer for a good five minutes. He had always intended to play the game off his own bat, but he had heard and seen enough since entering Harker’s little room to know that he was in company with an intellect which was keener and more subtle than his, and that it would be all to his advantage to go in with the man who had vast and deep experience. And so he made a clean breast of all he had done in the way of investigation, leaving his motive completely aside.
@@ -3892,15 +3918,15 @@ Bryce meditated his answer for a good five minutes. He had always intended to pl
 ===Chinese===
 布赖斯足足斟酌了五分钟才作答。他本来打定主意要独自单干，可自从进了哈克这间小屋，他所听到和看到的已经足以让他明白：此刻同他相对而坐的，是一个比他更敏锐、更精明的头脑；而与这样一个阅历深厚、经验老到的人联手，对他只会有百利而无一害。于是他把自己在调查中所做的一切和盘托出，只是把动机完全撇开不提。
 
-"你当然有一套推想了？"哈克静静地听完了布赖斯所能讲的一切之后说道，"这是自然的！你不可能积累了那么多东西，脑子里却还没成型的想法。"
+“你当然有一套推想了？”哈克静静地听完了布赖斯所能讲的一切之后说道，“这是自然的！你不可能积累了那么多东西，脑子里却还没成型的想法。”
 
-"说实话，"布赖斯承认道，"我还真不敢说我有一套。不过我能想见那会是一套怎样的推想。是这样的——兰斯福德就是当年欺骗了布雷克的那个人，他拐走了布雷克的妻子，那妻子后来死了，而他则把两个孩子蒙在鼓里抚养长大——因此——"
+“说实话，”布赖斯承认道，“我还真不敢说我有一套。不过我能想见那会是一套怎样的推想。是这样的——兰斯福德就是当年欺骗了布雷克的那个人，他拐走了布雷克的妻子，那妻子后来死了，而他则把两个孩子蒙在鼓里抚养长大——因此——”
 
-"因此，"哈克微笑着打断他，"当他和布雷克碰了面——你似乎认定他们碰过面——兰斯福德就把布雷克从那扇敞开的门洞里推了下去；科利肖目击了这一幕，兰斯福德发觉科利肖知道了内情，于是科利肖就被兰斯福德毒杀了。对吧？"
+“因此，”哈克微笑着打断他，“当他和布雷克碰了面——你似乎认定他们碰过面——兰斯福德就把布雷克从那扇敞开的门洞里推了下去；科利肖目击了这一幕，兰斯福德发觉科利肖知道了内情，于是科利肖就被兰斯福德毒杀了。对吧？”
 
-"这是一套似乎有事实佐证的推想，"布赖斯说。
+“这是一套似乎有事实佐证的推想，”布赖斯说。
 
-"这套推想，想必正合米钦顿那类人的胃口，"老侦探又笑了笑说道，"可是——不合我的胃口，先生！你别误会，我不是说这里头没有一点道理——这里头八成有不少道理。但是——这案子的迷雾，可比那要浓得多。布雷克来这儿，不是为了找兰斯福德。他来，是因为那张纸片里的秘密。既然纸片在你手上，医生——拿出来吧！"
+“这套推想，想必正合米钦顿那类人的胃口，”老侦探又笑了笑说道，“可是——不合我的胃口，先生！你别误会，我不是说这里头没有一点道理——这里头八成有不少道理。但是——这案子的迷雾，可比那要浓得多。布雷克来这儿，不是为了找兰斯福德。他来，是因为那张纸片里的秘密。既然纸片在你手上，医生——拿出来吧！”
 
 ===Original===
 Bryce saw no reason for concealment and producing the scrap of paper laid it on the table between himself and his host. Harker peered inquisitively at it.
@@ -3918,15 +3944,15 @@ Harker was looking hard at the two lines of writing.
 ===Chinese===
 布赖斯觉得没有隐瞒的必要，便取出那张纸片，搁在自己和主人之间的桌上。哈克好奇地凑过去端详。
 
-"拉丁文！"他说，"你当然读得出来。上面写的什么？"
+“拉丁文！”他说，“你当然读得出来。上面写的什么？”
 
 布赖斯把字面译文念了一遍。
 
-"我已经找到了那个地方，"他补充道，"今天早上找到的。那么，您觉得这是什么意思？"
+“我已经找到了那个地方，”他补充道，“今天早上找到的。那么，您觉得这是什么意思？”
 
 哈克正目不转睛地盯着那两行字。
 
-"这个问题可不简单，医生，"他答道，"不过我不妨把话撂在这儿——等我们弄明白了它的真正含义，我们会比现在知道的多得多！"
+“这个问题可不简单，医生，”他答道，“不过我不妨把话撂在这儿——等我们弄明白了它的真正含义，我们会比现在知道的多得多！”
 
 ## XV — The Double Offer / 第十五章　双重悬赏
 
@@ -3984,6 +4010,7 @@ Bryce silently considered this suggestion for awhile.
 “Not yet,” said Harker. “There’s things to do before that. And the first thing is—let’s get to know what the mystery of that scrap of paper is. You say you’ve found Richard Jenkins’s tomb? Very well—then the thing to do is to find out if anything is hidden there. Try it tomorrow night. Better go by yourself—after dark. If you find anything, let me know. And then—then we can decide on a next step. But between now and then, there’ll be the inquest on this man Collishaw. And, about that—a word in your ear! Say as little as ever you can!—after all, you know nothing beyond what you saw. And—we mustn’t meet and talk in public—after you’ve done that bit of exploring in Paradise tomorrow night, come round here and we’ll consider matters.”
 
 ===Chinese===
+
 布赖斯默默地琢磨了这个推测一阵子。
 
 “你刚才说，格拉斯代尔是可以追查得到下落的？”他终于开口道。
@@ -3992,19 +4019,20 @@ Bryce silently considered this suggestion for awhile.
 
 “那何不着手去查？”布赖斯提议。
 
-“还不行，”哈克说，“在那之前还有别的事要做。头一件就是——咱们得先弄清楚那张小纸片儿到底藏着什么秘密。你说你找到了理查德·詹金斯的那座坟？很好——那么接下来要做的，就是查清楚那儿是不是藏着什么东西。明儿夜里去试试。最好你一个人去——等天黑以后。要是发现了什么，就告诉我。到那时候——到那时候咱们再定下一步。不过从现在到那时候，还要开那个科利肖的验尸聆讯。关于这件事——我跟你说句私话！你能少说就尽量少说！——毕竟除了你亲眼所见的，你什么都不知道。还有——咱们不能在公开场合会面、交谈——明儿夜里你在「乐园」探查完了之后，就到我这儿来，咱们再合计。”
+“还不行，”哈克说，“在那之前还有别的事要做。头一件就是——咱们得先弄清楚那张小纸片儿到底藏着什么秘密。你说你找到了理查德·詹金斯的那座坟？很好——那么接下来要做的，就是查清楚那儿是不是藏着什么东西。明儿夜里去试试。最好你一个人去——等天黑以后。要是发现了什么，就告诉我。到那时候——到那时候咱们再定下一步。不过从现在到那时候，还要开那个科利肖的验尸聆讯。关于这件事——我跟你说句私话！你能少说就尽量少说！——毕竟除了你亲眼所见的，你什么都不知道。还有——咱们不能在公开场合会面、交谈——明儿夜里你在“乐园”探查完了之后，就到我这儿来，咱们再合计。”
 
 ===Original===
 There was little that Bryce could say or could be asked to say at the inquest on the mason’s labourer next morning. Public interest and excitement was as keen about Collishaw’s mysterious death as about Braden’s, for it was already rumoured through the town that if Braden had not met with his death when he came to Wrychester, Collishaw would still be alive. The Coroner’s court was once more packed; once more there was the same atmosphere of mystery. But the proceedings were of a very different nature to those which had attended the inquest on Braden. The foreman under whose orders Collishaw had been working gave particulars of the dead man’s work on the morning of his death. He had been instructed to clear away an accumulation of rubbish which had gathered at the foot of the south wall of the nave in consequence of some recent repairs to the masonry—there was a full day’s work before him. All day he would be in and out of Paradise with his barrow, wheeling away the rubbish he gathered up. The foreman had looked in on him once or twice; he had seen him just before noon, when he appeared to be in his usual health—he had made no complaint, at any rate. Asked if he had happened to notice where Collishaw had set down his dinner basket and his tin bottle while he worked, he replied that it so happened that he had—he remembered seeing both bottle and basket and the man’s jacket deposited on one of the box-tombs under a certain yew-tree—which he could point out, if necessary.
 
 ===Chinese===
-第二天上午，在那位石匠帮工的验尸聆讯上，布赖斯没有什么可说的，也没有什么会被要求说的。公众对科利肖神秘之死的关切与亢奋，一如对布雷登之死那般强烈；因为城里早已传开了一种说法：倘若布雷登来到赖彻斯特时没有横遭不测，科利肖原本还会活着。验尸官的法庭又一次挤得水泄不通；又一次弥漫着同样神秘的气氛。然而这一回的程序，与审理布雷登案时大不相同。科利肖生前在其手下干活的那个工头，交代了死者遇害那天上午的活计情况。他奉命清理中殿南墙根一带因近日修缮石作而堆积起来的一堆废料——这够他干上一整天的。他一整天都要推着独轮车在「乐园」里进进出出，把收拾起来的废料一车车运走。工头中途去看过他一两回；将近正午时还见过他，当时他看上去身体如常——至少没听他有一句怨言。被问及是否碰巧留意到科利肖干活时把饭篮和锡瓶搁在了哪儿，他回答说，巧得很，他留意到了——他记得清清楚楚，看见那只瓶子和饭篮，还有那人的外套，都搁在某棵紫杉树底下的一座箱形石墓上——必要的话，他可以指出来是哪一座。
+
+第二天上午，在那位石匠帮工的验尸聆讯上，布赖斯没有什么可说的，也没有什么会被要求说的。公众对科利肖神秘之死的关切与亢奋，一如对布雷登之死那般强烈；因为城里早已传开了一种说法：倘若布雷登来到赖彻斯特时没有横遭不测，科利肖原本还会活着。验尸官的法庭又一次挤得水泄不通；又一次弥漫着同样神秘的气氛。然而这一回的程序，与审理布雷登案时大不相同。科利肖生前在其手下干活的那个工头，交代了死者遇害那天上午的活计情况。他奉命清理中殿南墙根一带因近日修缮石作而堆积起来的一堆废料——这够他干上一整天的。他一整天都要推着独轮车在“乐园”里进进出出，把收拾起来的废料一车车运走。工头中途去看过他一两回；将近正午时还见过他，当时他看上去身体如常——至少没听他有一句怨言。被问及是否碰巧留意到科利肖干活时把饭篮和铁皮壶搁在了哪儿，他回答说，巧得很，他留意到了——他记得清清楚楚，看见那只壶和饭篮，还有那人的外套，都搁在某棵紫杉树底下的一座匣形墓上——必要的话，他可以指出来是哪一座。
 
 ===Original===
 Bryce’s account of his finding of Collishaw amounted to no more than a bare recital of facts. Nor was much time spent in questioning the two doctors who had conducted the postmortem examination. Their evidence, terse and particular, referred solely to the cause of death. The man had been poisoned by a dose of hydrocyanic acid, which, in their opinion, had been taken only a few minutes before his body was discovered by Dr. Bryce. It had probably been a dose which would cause instantaneous death. There were no traces of the poison in the remains of his dinner, nor in the liquid in his tin bottle, which was old tea. But of the cause of his sudden death there was no more doubt than of the effects. Ransford had been in the court from the outset of the proceedings, and when the medical evidence had been given he was called. Bryce, watching him narrowly, saw that he was suffering from repressed excitement—and that that excitement was as much due to anger as to anything else. His face was set and stern, and he looked at the Coroner with an expression which portended something not precisely clear at that moment. Bryce, trying to analyse it, said to himself that he shouldn’t be surprised if a scene followed—Ransford looked like a man who is bursting to say something in no unmistakable fashion. But at first he answered the questions put to him calmly and decisively.
 
 ===Chinese===
-布赖斯对发现科利肖经过的陈述，无非是把事实干巴巴地复述了一遍。对那两位主持尸检的医生，也没花多少时间去盘问。他们的证词简明而具体，只涉及死因。死者是因一剂氢氰酸（hydrocyanic acid）中毒身亡的；据他们判断，这剂毒药是在布赖斯医生发现尸体之前几分钟才服下的。那很可能是服下后立时致命的一剂。在他吃剩的饭菜里、在他那只锡瓶里所装的陈茶中，都找不到毒药的痕迹。但他猝然毙命的原因，却与其效果一样不容置疑。兰斯福德从一开始就坐在法庭里；待医学证词供毕，他便被传唤。布赖斯紧紧盯着他，看出他正按捺着一股激动——而那激动之中，怒气至少不比别的成分少。他面色凝重而冷峻，望着验尸官的神情预示着某种此时还不甚分明的事态。布赖斯暗自揣度，心说要是接下来不出一场风波那才怪呢——兰斯福德那副模样，活脱脱是一个憋着一肚子话、非要用最不含糊的方式一吐为快的人。不过起初，他回答那些向他提出的问题时，倒还算镇定果断。
+布赖斯对发现科利肖经过的陈述，无非是把事实干巴巴地复述了一遍。对那两位主持尸检的医生，也没花多少时间去盘问。他们的证词简明而具体，只涉及死因。死者是因一剂氢氰酸中毒身亡的；据他们判断，这剂毒药是在布赖斯医生发现尸体之前几分钟才服下的。那很可能是服下后立时致命的一剂。在他吃剩的饭菜里、在他那只铁皮壶里所装的陈茶中，都找不到毒药的痕迹。但他猝然毙命的原因，却与其效果一样不容置疑。兰斯福德从一开始就坐在法庭里；待医学证词供毕，他便被传唤。布赖斯紧紧盯着他，看出他正按捺着一股激动——而那激动之中，怒气至少不比别的成分少。他面色凝重而冷峻，望着验尸官的神情预示着某种此时还不甚分明的事态。布赖斯暗自揣度，心说要是接下来不出一场风波那才怪呢——兰斯福德那副模样，活脱脱是一个憋着一肚子话、非要用最不含糊的方式一吐为快的人。不过起初，他回答那些向他提出的问题时，倒还算镇定果断。
 
 ===Original===
 “When this man’s clothing was searched,” observed the Coroner, “a box of pills was found, Dr. Ransford, on which your writing appears. Had you been attending him—professionally?”
@@ -4062,7 +4090,7 @@ The Coroner looked round him, and waited a moment.
 
 “您尽可以解释——最后那句话，”他终于说道，“前提是——您愿意的话。”
 
-“当然愿意！”兰斯福德爽快地答道，“各位都看到了，那些药丸是包着糖衣的，那人会把整颗吞下去——一吃完饭就吞。而一颗药丸要溶开、崩解、被消化掉，总得花上一阵子工夫。假如科利肖照吩咐，一吃完午饭便服下我的一颗药丸，又假如那颗药丸里藏着毒药，他绝不会当场毙命——可他显然是当场毙命的。死亡多半会推迟一些时候，直到药丸溶开为止。然而，根据你们已经听到的证词，他是在吃饭当中——或刚吃完之后——猝然倒毙的。我在这里并没有律师代表——我也认为完全没有必要——但我请求你们把科茨医生（Dr. Coates）重新传来，问他这样一个问题：他在这人的胃里，有没有找到过一颗那样的助消化药丸？”
+“当然愿意！”兰斯福德爽快地答道，“各位都看到了，那些药丸是包着糖衣的，那人会把整颗吞下去——一吃完饭就吞。而一颗药丸要溶开、崩解、被消化掉，总得花上一阵子工夫。假如科利肖照吩咐，一吃完午饭便服下我的一颗药丸，又假如那颗药丸里藏着毒药，他绝不会当场毙命——可他显然是当场毙命的。死亡多半会推迟一些时候，直到药丸溶开为止。然而，根据你们已经听到的证词，他是在吃饭当中——或刚吃完之后——猝然倒毙的。我在这里并没有律师代表——我也认为完全没有必要——但我请求你们把科茨医生重新传来，问他这样一个问题：他在这人的胃里，有没有找到过一颗那样的助消化药丸？”
 
 ===Original===
 The Coroner turned, somewhat dubiously, to the two doctors who had performed the autopsy. But before he could speak, the superintendent of police rose and began to whisper to him, and after a conversation between them, he looked round at the jury, every member of which had evidently been much struck by Ransford’s suggestion.
@@ -4194,7 +4222,8 @@ But before Bryce could engage in his secret task of excavating a small portion o
 “I haven’t been out since lunch,” remarked Bryce. “What are they?”
 
 ===Chinese===
-然而，还没等布赖斯着手执行他那个秘密任务——在理查德·詹金斯墓后头的那一块「乐园」里刨开一小片土地——又冒出了一桩离奇的变故。那天夜里，当暮色笼罩住这座古城、他正打算动身去办差的时候，米钦顿走了进来，手里拿着两张纸，显然刚从印刷机上取下来，还透着湿气。他带着一脸惊奇望着布赖斯。
+
+然而，还没等布赖斯着手执行他那个秘密任务——在理查德·詹金斯墓后头的那一块“乐园”里刨开一小片土地——又冒出了一桩离奇的变故。那天夜里，当暮色笼罩住这座古城、他正打算动身去办差的时候，米钦顿走了进来，手里拿着两张纸，显然刚从印刷机上取下来，还透着湿气。他带着一脸惊奇望着布赖斯。
 
 “这事儿真怪！”他说，“我怎么也琢磨不透！您瞧瞧这些大张的招贴——不过也许您已经见过了？它们正被张贴得满城都是——有人朝我们这儿也扔进了一捆。”
 
@@ -4226,7 +4255,7 @@ Bryce read and reread the contents of the two bills. And then he thought for awh
 ===Chinese===
 布赖斯把两张招贴的内容读了一遍又一遍。然后他思索了好一阵才开口。
 
-“嗯，”他终于说道，“这里头大概有这么一层——福利奥特家是有钱人。众所周知，福利奥特太太想让她儿子娶比尤里小姐——也就是兰斯福德医生的被监护人。她多半不愿意这家人头上悬着什么嫌疑。我能想到的就这些。至于另一份嘛，兰斯福德是想替自己洗刷。你别忘了这一点，米钦顿！——在什么地方，也许有人知道些什么！哪怕只是一点点。可那一点点，也许就能把毫无疑问已经落到兰斯福德头上的嫌疑洗清。你要是指望攒出一桩对付兰斯福德的铁案，那你可有得忙了。今儿早上，他就凭关于那颗药丸的寥寥几句话，把你们那套理论狠狠将了一军。那么，科茨和埃弗里斯特（Everest）到底有没有找出药丸来呢？”
+“嗯，”他终于说道，“这里头大概有这么一层——福利奥特家是有钱人。众所周知，福利奥特太太想让她儿子娶比尤里小姐——也就是兰斯福德医生的被监护人。她多半不愿意这家人头上悬着什么嫌疑。我能想到的就这些。至于另一份嘛，兰斯福德是想替自己洗刷。你别忘了这一点，米钦顿！——在什么地方，也许有人知道些什么！哪怕只是一点点。可那一点点，也许就能把毫无疑问已经落到兰斯福德头上的嫌疑洗清。你要是指望攒出一桩对付兰斯福德的铁案，那你可有得忙了。今儿早上，他就凭关于那颗药丸的寥寥几句话，把你们那套理论狠狠将了一军。那么，科茨和埃弗里斯特到底有没有找出药丸来呢？”
 
 ===Original===
 “Not at liberty to say, sir,” answered Mitchington. “At present, anyway. Um! I dislike these private offers of reward—it means that those who make ’em get hold of information which is kept back from us, d’you see! They’re inconvenient.”
@@ -4234,9 +4263,10 @@ Bryce read and reread the contents of the two bills. And then he thought for awh
 Then he went away, and Bryce, after waiting awhile, until night had settled down, slipped quietly out of the house and set off for the gloom of Paradise.
 
 ===Chinese===
+
 “这个不便透露，先生，”米钦顿答道，“至少眼下不便。嗯！我不喜欢这种私人悬赏——这意味着悬赏的人会弄到一些对我们隐瞒的消息，您明白吗！这叫人不便行事。”
 
-随后他便走了。布赖斯又等了一阵，等到夜色完全落定，便悄悄溜出屋子，朝「乐园」那一片幽暗走了过去。
+随后他便走了。布赖斯又等了一阵，等到夜色完全落定，便悄悄溜出屋子，朝“乐园”那一片幽暗走了过去。
 
 ## XVI — Beforehand / 第十六章　抢先一步
 
@@ -4244,13 +4274,15 @@ Then he went away, and Bryce, after waiting awhile, until night had settled down
 In accordance with his undeniable capacity for contriving and scheming, Bryce had made due and careful preparations for his visit to the tomb of Richard Jenkins. Even in the momentary confusion following upon his discovery of Collishaw’s dead body, he had been sufficiently alive to his own immediate purposes to notice that the tomb﻿—a very ancient and dilapidated structure﻿—stood in the midst of a small expanse of stone pavement between the yew-trees and the wall of the nave; he had noticed also that the pavement consisted of small squares of stone, some of which bore initials and dates. A sharp glance at the presumed whereabouts of the particular spot which he wanted, as indicated in the scrap of paper taken from Braden’s purse, showed him that he would have to raise one of those small squares﻿—possibly two or three of them. And so he had furnished himself with a short crowbar of tempered steel, specially purchased at the ironmonger’s, and with a small bull’s-eye lantern. Had he been arrested and searched as he made his way towards the cathedral precincts he might reasonably have been suspected of a design to break into the treasury and appropriate the various ornaments for which Wrychester was famous. But Bryce feared neither arrest nor observation. During his residence in Wrychester he had done a good deal of prowling about the old city at night, and he knew that Paradise, at any time after dark, was a deserted place. Folk might cross from the close archway to the wicket-gate by the outer path, but no one would penetrate within the thick screen of yew and cypress when night had fallen. And now, in early summer, the screen of trees and bushes was so thick in leaf, that once within it, foliage on one side, the great walls of the nave on the other, there was little likelihood of any person overlooking his doings while he made his investigation. He anticipated a swift and quiet job, to be done in a few minutes.
 
 ===Chinese===
-凭着那不容否认的筹谋算计的本事，布赖斯为这一趟前往理查德·詹金斯墓地的查探，作了周密而细致的准备。即便在发现科利肖尸体后那一阵短暂的慌乱里，他也仍惦记着自己眼下的目的，留意到那座墓——一座极为古老、破败不堪的建筑——坐落于紫杉树与中殿高墙之间一片不大的石板铺地上；他还留意到，那片铺地是由一方一方的小石板拼成的，其中几块上面刻着姓名首字母和年月。他从布雷登钱袋里拿走的那张纸片上标明了所要找的那个具体方位；他对着那大概的位置利落一瞥，便看出自己得撬起其中一块小石板——也许要撬两三块。于是他给自己备好了一根淬火钢的短撬棍——是特地在五金店里买来的——还有一盏小小的牛眼灯。倘若他在前往大教堂辖地的路上被捕遭搜身，人家满有理由怀疑他意图闯入宝库，把赖彻斯特素负盛名的各色教堂珍宝据为己有。可布赖斯既不怕被捕，也不怕被人撞见。在赖彻斯特居住的这段日子，他夜里常在这座古城里四处逡巡，深知「乐园」一入夜便是个无人问津的荒寂去处。行人也许会沿着外头那条小径，从教堂区的拱门穿到便门那一头去，可天一黑，便再无一人肯钻进那道紫杉与丝柏织成的厚厚屏障里去。而眼下正值初夏，那一带树木灌丛枝叶正密，一旦钻进去，一侧是层层叠叠的树叶，另一侧是中殿高大的石墙，他尽可放手查探，几乎不必担心有人窥见。他预计这活儿干起来又快又静，几分钟便可了事。
+
+凭着那不容否认的筹谋算计的本事，布赖斯为这一趟前往理查德·詹金斯墓地的查探，作了周密而细致的准备。即便在发现科利肖尸体后那一阵短暂的慌乱里，他也仍惦记着自己眼下的目的，留意到那座墓——一座极为古老、破败不堪的建筑——坐落于紫杉树与中殿高墙之间一片不大的石板铺地上；他还留意到，那片铺地是由一方一方的小石板拼成的，其中几块上面刻着姓名首字母和年月。他从布雷登钱袋里拿走的那张纸片上标明了所要找的那个具体方位；他对着那大概的位置利落一瞥，便看出自己得撬起其中一块小石板——也许要撬两三块。于是他给自己备好了一根淬火钢的短撬棍——是特地在五金店里买来的——还有一盏小小的牛眼灯。倘若他在前往大教堂辖地的路上被捕遭搜身，人家满有理由怀疑他意图闯入宝库，把赖彻斯特素负盛名的各色教堂珍宝据为己有。可布赖斯既不怕被捕，也不怕被人撞见。在赖彻斯特居住的这段日子，他夜里常在这座古城里四处逡巡，深知“乐园”一入夜便是个无人问津的荒寂去处。行人也许会沿着外头那条小径，从教堂区的拱门穿到便门那一头去，可天一黑，便再无一人肯钻进那道紫杉与丝柏织成的厚厚屏障里去。而眼下正值初夏，那一带树木灌丛枝叶正密，一旦钻进去，一侧是层层叠叠的树叶，另一侧是中殿高大的石墙，他尽可放手查探，几乎不必担心有人窥见。他预计这活儿干起来又快又静，几分钟便可了事。
 
 ===Original===
 But there was another individual in Wrychester who knew just as much of the geography of Paradise as Pemberton Bryce knew. Dick Bewery and Betty Campany had of late progressed out of the schoolboy and schoolgirl hail-fellow-well-met stage to the first dawnings of love, and in spite of their frequent meetings had begun a romantic correspondence between each other, the joy and mystery of which was increased a hundredfold by a secret method of exchange of these missives. Just within the wicket-gate entrance of Paradise there was an old monument wherein was a convenient cavity﻿—Dick Bewery’s ready wits transformed this into love’s post-office. In it he regularly placed letters for Betty: Betty stuffed into it letters for him. And on this particular evening Dick had gone to Paradise to collect a possible mail, and as Bryce walked leisurely up the narrow path, enclosed by trees and old masonry which led from Friary Lane to the ancient enclosure, Dick turned a corner and ran full into him. In the light of the single lamp which illumined the path, the two recovered themselves and looked at each other.
 
 ===Chinese===
-可在赖彻斯特，还有另一个人，对「乐园」的地形了如指掌，丝毫不亚于彭伯顿·布赖斯。迪克·比尤里和贝蒂·坎帕尼（Betty Campany）近来已从少男少女那种嘻嘻哈哈、不分彼此的阶段，走到了情窦初开的边上；两人虽然时时见面，却彼此开始了一种罗曼蒂克的通信，而借由一套秘密传递信件的法子，这通信的甜蜜与神秘更增了百倍。「乐园」便门入口的内侧立着一座古老的纪念碑，碑上有一个现成的小洞——迪克·比尤里脑子一转，便把它改造成了爱情的邮局。他按时把写给贝蒂的信放进去：贝蒂也把写给他的信塞进去。就在这个特别的傍晚，迪克到「乐园」来看看有没有信可取；布赖斯正慢悠悠地沿着一条窄窄的小径走着——那条小径两侧夹着树木与古老的砖石建筑，从弗里亚里巷一路通向那片古老的围地——这时迪克拐过一个弯，一头撞进了他怀里。在照亮小径的唯一一盏路灯的光下，两人各自站稳，对视了一眼。
+
+可在赖彻斯特，还有另一个人，对“乐园”的地形了如指掌，丝毫不亚于彭伯顿·布赖斯。迪克·比尤里和贝蒂·坎帕尼近来已从少男少女那种嘻嘻哈哈、不分彼此的阶段，走到了情窦初开的边上；两人虽然时时见面，却彼此开始了一种罗曼蒂克的通信，而借由一套秘密传递信件的法子，这通信的甜蜜与神秘更增了百倍。“乐园”便门入口的内侧立着一座古老的纪念碑，碑上有一个现成的小洞——迪克·比尤里脑子一转，便把它改造成了爱情的邮局。他按时把写给贝蒂的信放进去：贝蒂也把写给他的信塞进去。就在这个特别的傍晚，迪克到“乐园”来看看有没有信可取；布赖斯正慢悠悠地沿着一条窄窄的小径走着——那条小径两侧夹着树木与古老的砖石建筑，从弗里亚里巷一路通向那片古老的围地——这时迪克拐过一个弯，一头撞进了他怀里。在照亮小径的唯一一盏路灯的光下，两人各自站稳，对视了一眼。
 
 ===Original===
 “Hullo!” said Bryce. “What’s your hurry, young Bewery?”
@@ -4266,6 +4298,7 @@ Dick, who was panting for breath, more from excitement than haste, drew back and
 “In﻿—there!” exclaimed Bryce. “Good Lord, no!﻿—dreary enough in the daytime! What should I be going in there for?”
 
 ===Chinese===
+
 “喂！”布赖斯说，“你这么急着赶路，小比尤里？”
 
 迪克正喘着粗气——倒多半是激动，而非赶路所致——他退后一步，望着布赖斯。在此之前，他并不觉得布赖斯有什么不好，反而挺喜欢他，正像男孩子有时会喜欢自己的年长一辈那样；他倒并不排斥对他推心置腹。
@@ -4274,7 +4307,7 @@ Dick, who was panting for breath, more from excitement than haste, drew back and
 
 “哪儿也不去！——随便逛逛，”布赖斯答道，“没特别的事，怎么啦？”
 
-“你该不是要进去——到那里面去？”迪克问，朝「乐园」那边竖了竖大拇指。
+“你该不是要进去——到那里面去？”迪克问，朝“乐园”那边竖了竖大拇指。
 
 “到——那里面去！”布赖斯失声叫道，“老天爷，才不呢！——那地方大白天就够阴森了！我进去做什么？”
 
@@ -4426,7 +4459,8 @@ He led Harker back to Paradise and to the place where he had left Dick Bewery, w
 Bryce started for the third time. Glassdale!﻿—the man whom Harker had seen in Wrychester within an hour or so of Braden’s death: the ex-convict, the forger, who had forged the Duke of Saxonsteade’s name! And there! standing, apparently quite at his ease, by the Duke’s side. What did it all mean?
 
 ===Chinese===
-他领着哈克回到「乐园」，回到他留下迪克·比尤里的那个地方。两人走得极轻，布赖斯已到了少年身边，迪克才察觉他回来了。哈克只朝围成一圈的那几张脸瞥了一眼，便把布赖斯拉到一边，嘴唇凑近他的耳朵，用一个几不可闻却清晰分明的气声，吐出了一个名字。
+
+他领着哈克回到“乐园”，回到他留下迪克·比尤里的那个地方。两人走得极轻，布赖斯已到了少年身边，迪克才察觉他回来了。哈克只朝围成一圈的那几张脸瞥了一眼，便把布赖斯拉到一边，嘴唇凑近他的耳朵，用一个几不可闻却清晰分明的气声，吐出了一个名字。
 
 “格拉斯代尔！”
 
@@ -4534,7 +4568,7 @@ Ransford snapped his fingers.
 ===Chinese===
 “布赖斯那位少爷，”沉默了一阵之后，兰斯福德开口道，“在玩一套把戏！什么把戏，我不知道——可这一点我拿得准。嗯，咱们走着瞧！这一阵子你被这些事搅得心神不宁，”他顿了顿，又接着说，“而知道你心神不宁，也叫我忧心得不得了！不过，再稍微——只要再稍微——耐着点儿性子，事情便会水落石出——我心里盘算的种种，就是对你，我也不能和盘托出。”
 
-方才兰斯福德照着他每晚的习惯，把《泰晤士报》（*Times*）读给玛丽听，玛丽一直在做针线活；这时她低下头，看着自己手里的活计。
+方才兰斯福德照着他每晚的习惯，把《泰晤士报》读给玛丽听，玛丽一直在做针线活；这时她低下头，看着自己手里的活计。
 
 “我才不在乎呢，只要城里那些——关于你的——风言风语能被压下去！”她说，“这些话太狠毒、太下作了，叫人说这样的话——”
 
@@ -4638,11 +4672,12 @@ Mitchington glanced at the door and lowered his voice. “I may as well tell you
 “Well?” said Ransford.
 
 ===Chinese===
+
 米钦顿瞥了一眼门，压低了声音。“我不妨跟您说，医生，”他凑近了道，“今晚有了一桩极为惊人的发现，与布雷登一案有关。几年前萨克森斯蒂德公爵府上那桩失窃大案，至今仍是一桩悬案，我想您总听说过吧？”
 
 “我听说过。”兰斯福德答道。
 
-“那好——今晚，那些珠宝——整整一批！——在彼处的「乐园」里被发现了，正是当年案发时由那个窃贼埋在那儿的，”米钦顿接着说，“刚刚验看过，此刻已重新回到公爵本人手里了——隔了这么多年！还有——我不妨一并告诉您——我们现在知道了，布雷登此番来赖彻斯特，目的就是要把珠宝藏匿之处告诉公爵。布雷登——还有另一个人——是从真正的窃贼那里得知这个秘密的，那窃贼已经在澳大利亚死了。这些，医生，我都可以告诉您——因为到了明天，这就是满城皆知的事了。”
+“那好——今晚，那些珠宝——整整一批！——在彼处的“乐园”里被发现了，正是当年案发时由那个窃贼埋在那儿的，”米钦顿接着说，“刚刚验看过，此刻已重新回到公爵本人手里了——隔了这么多年！还有——我不妨一并告诉您——我们现在知道了，布雷登此番来赖彻斯特，目的就是要把珠宝藏匿之处告诉公爵。布雷登——还有另一个人——是从真正的窃贼那里得知这个秘密的，那窃贼已经在澳大利亚死了。这些，医生，我都可以告诉您——因为到了明天，这就是满城皆知的事了。”
 
 “然后呢？”兰斯福德说。
 
@@ -4764,7 +4799,7 @@ Ransford touched a bell and summoning the parlourmaid told her to fetch whisky, 
 “Very well,” continued Ransford. “Then—this is between ourselves, until such time as I say something more about it. First of all, I am not going to tell you anything whatever about Braden’s antecedents—at present! Secondly—I am not sure that your theory, Mr. Jettison, is entirely correct, though I think it is by way of coming very near to the right one—which is sure to be worked out before long. But—on the understanding of secrecy for the present I can tell you something which I should not have been able to tell you but for the events of tonight, which have made me put together certain facts. Now attention! To begin with, I know where Braden was for at any rate some time on the evening of the day on which he came to Wrychester. He was with the old man whom we all know as Simpson Harker.”
 
 ===Chinese===
-“现在，听我说！”他道，“我若是以警察官的身份，把我的底细向你们和盘托出，你们能不能向我保证：在我许可之前——或者在你们进一步与我商议之前——绝不利用我提供的这些情况？我可全指望你们一句话了，记住！”
+“现在，听我说！”他道，“鉴于二位的警官身份，我若是把秘密托付给你们，你们能不能向我保证：在我许可之前——或者在你们进一步与我商议之前——绝不利用我提供的这些情况？我可全指望你们一句话了，记住！”
 
 “我答应，医生，”米钦顿答道。
 
@@ -4902,11 +4937,12 @@ The boy went off again, and Mitchington shook his head.
 “Bryce it was who discovered Collishaw—in Paradise,” said Ransford. “That’s fact two. And fact three—Bryce evidently had a motive in fetching Harker tonight—to overlook your operations. What was his motive? And taking things altogether; what are, or have been, these secret affairs which Bryce and Harker have evidently been engaged in?”
 
 ===Chinese===
+
 “那么，容我请你们注意一两桩蹊跷的事实——而且是确凿无疑的事实，”兰斯福德接着说，“瓦纳去叫警察的那阵子，布赖斯独自和布雷登的尸体待了几分钟。这是其一。”
 
 “这倒不假，”米钦顿喃喃道，“他确实——待了好几分钟！”
 
-“在「乐园」里发现科利肖的，正是布赖斯，”兰斯福德说，“这是其二。其三——今夜布赖斯去叫哈克，分明是别有用心——好监视你们的举动。他的用意何在？再把种种事归到一处看：布赖斯和哈克分明一直在暗中进行的，究竟是怎样一些勾当，或曾经是些什么勾当？”
+“在“乐园”里发现科利肖的，正是布赖斯，”兰斯福德说，“这是其二。其三——今夜布赖斯去叫哈克，分明是别有用心——好监视你们的举动。他的用意何在？再把种种事归到一处看：布赖斯和哈克分明一直在暗中进行的，究竟是怎样一些勾当，或曾经是些什么勾当？”
 
 ===Original===
 Jettison suddenly rose, buttoning his light overcoat. The action seemed to indicate a newly-formed idea, a definite conclusion. He turned sharply to Mitchington.
@@ -5016,9 +5052,10 @@ The forestalling of his plans about the hiding-place in Paradise had upset Bryce
 And just before Mitchington and the detective came up the path to his door, Bryce had put his notions into clear phraseology. His aim was definite﻿—he wanted to get Ransford completely into his power, through suspicion of Ransford’s guilt in the affairs of Braden and Collishaw. He wanted, at the same time, to have the means of exonerating him﻿—whether by fact or by craft﻿—so that, as an ultimate method of success for his own projects he would be able to go to Mary Bewery and say “Ransford’s very life is at my mercy: if I keep silence, he’s lost: if I speak, he’s saved: it’s now for you to say whether I’m to speak or hold my tongue﻿—and you’re the price I want for my speaking to save him!” It was in accordance with his views of human nature that Mary Bewery would accede to his terms: he had not known her and Ransford for nothing, and he was aware that she had a profound gratitude for her guardian, which might even be akin to a yet unawakened warmer feeling. The probability was that she would willingly sacrifice herself to save Ransford﻿—and Bryce cared little by what means he won her, fair or foul, so long as he was successful. So now, he said to himself, he must make a still more definite move against Ransford. He must strengthen and deepen the suspicions which the police already had: he must give them chapter and verse and supply them with information, and get Ransford into the tightest of corners, solely that, in order to win Mary Bewery, he might have the credit of pulling him out again. That, he felt certain, he could do﻿—if he could make a net in which to enclose Ransford he could also invent a two-edged sword which would cut every mesh of that net into fragments. That would be﻿—child’s play﻿—mere statecraft﻿—elementary diplomacy. But first﻿—to get Ransford fairly bottled up﻿—that was the thing! He determined to lose no more time﻿—and he was thinking of visiting Mitchington immediately after breakfast next morning when Mitchington knocked at his door.
 
 ===Chinese===
+
 米钦顿对布赖斯起居习惯的描述一点不错——布赖斯极少在凌晨一点以前上床。他爱熬夜看书。他最对胃口的精神食粮，是政治家与外交官们的传记，其中大半是以权谋诡诈闻名的那一类——他不但仔细琢磨这些人物的手段，还把那些格外打动他的段落抄成笔记和摘录。米钦顿和杰蒂森望见他的窗口时，他的灯还亮着——可那一夜，布赖斯根本没在琢磨什么治国之术：他的心神全放在自己的事情上。他一回家就生了火，伸开两腿搁在炉挡上，坐了足足一个钟头，仔细地权衡着种种利害。今夜这一场变故让他确信，他眼下的这番冒险正到了一个紧要关头，他身为一名合格的统帅，理当检阅一番自己的兵力。
 
-他在「乐园」藏宝处一役被抢了先，这一来全套算盘便全被打乱了——他原盘算着，无论那秘密究竟是什么，总能拿来为己所用。此刻他一边琢磨，一边发觉自己其实从未想清楚到底指望从那秘密里得到什么——可他原本盼着，那会是某种能让他在兰斯福德周围慢慢织就的罗网上、再多上几道结实绷紧的网眼的东西。眼下摆在面前的事实却是：这事再不能给他任何助力了——那已经不成其为秘密，而且除了让他晓得约翰·布雷登——也就是真名叫约翰·布雷克的那人——曾把这秘密带到赖彻斯特、要在适当之处把它揭开来之外，什么也没留下。这事帮不了布赖斯——至少他想不出怎么帮。因此，他必须把自己的案情向自己重新陈述一遍；清点一番；看看自己身处何地——更要紧的，是清清楚楚地把自己到底要什么，摆到自己的心头。
+他在“乐园”藏宝处一役被抢了先，这一来全套算盘便全被打乱了——他原盘算着，无论那秘密究竟是什么，总能拿来为己所用。此刻他一边琢磨，一边发觉自己其实从未想清楚到底指望从那秘密里得到什么——可他原本盼着，那会是某种能让他在兰斯福德周围慢慢织就的罗网上、再多上几道结实绷紧的网眼的东西。眼下摆在面前的事实却是：这事再不能给他任何助力了——那已经不成其为秘密，而且除了让他晓得约翰·布雷登——也就是真名叫约翰·布雷克的那人——曾把这秘密带到赖彻斯特、要在适当之处把它揭开来之外，什么也没留下。这事帮不了布赖斯——至少他想不出怎么帮。因此，他必须把自己的案情向自己重新陈述一遍；清点一番；看看自己身处何地——更要紧的，是清清楚楚地把自己到底要什么，摆到自己的心头。
 
 就在米钦顿和那侦探沿着小径走到他家门口之前，布赖斯已经把自己的想法化作了清楚的措辞。他的目标十分明确——他要借布雷登和科利肖两桩案子，把兰斯福德涉嫌有罪的疑心攥在手里，使兰斯福德彻底落入他的掌心。与此同时，他还要握住替兰斯福德洗脱罪名的门径——无论是凭借事实还是凭借手腕——这样一来，作为他自己那盘棋最终取胜的手段，他便能走到玛丽·比尤里面前说：“兰斯福德的身家性命，捏在我手心里：我若不开口，他便完了；我一开口，他便得救；现在该由你来定，我是开口还是闭嘴——而我要的、替我开口救他的代价，就是你！”依他对人性的看法，玛丽·比尤里是会答应他的条件的：他和她、和兰斯福德打交道不是白打的，他深知她对那位监护人怀着深深的感激，这份感激甚至可能近乎一种尚未觉醒的、更炽热的情愫。十之八九，她会甘愿牺牲自己来救兰斯福德——而布赖斯全不在乎用什么法子赢取她，光明也好，卑鄙也罢，只要能成事便行。所以这会儿，他暗自盘算，他必须对兰斯福德再走一步更为明确的棋。他必须把警方已有的疑心加深加重：他得给他们确凿详尽的凭据，源源不断地递上情报，把兰斯福德逼到最窄的死胡同里去，唯一的目的，便是为了赢取玛丽·比尤里，好让自己担起把他从那胡同里搭救出来的功劳。这事，他笃定自己办得到——他既能织一张把兰斯福德兜进去的网，也就能造出一把双刃剑，把那网上的每一根网眼都斩成碎片。那不过是——小孩子的把戏——区区权术——入门级的外交手腕罢了。可头一桩——得先把兰斯福德结结实实地困进瓮里——这才是要紧的！他决心不再耽搁——正盘算着明早一吃过早饭便去拜访米钦顿，米钦顿便来敲他的门了。
 
@@ -5052,15 +5089,16 @@ Bryce gave the detective a half-sharp, half-careless look and nodded.
 “It came out,” continued Mitchington, “through a man who, with Braden﻿—Braden, mark you!﻿—got in possession of it﻿—it’s a long story﻿—and, with Braden, was going to reveal it to the Duke that very day Braden was killed. This man waited until this very morning and then told his Grace﻿—his Grace came with him to us this afternoon, and tonight we made a search and found﻿—everything! Buried﻿—there in Paradise! Dug ’em up, doctor!”
 
 ===Chinese===
+
 “确实不是一桩轻松的案子，先生，这是实在的，”杰蒂森附和道，“盘根错节哪！”
 
 “错综复杂极了！”布赖斯附和道。他打了个哈欠，瞟了探长一眼。“你带来什么消息，米钦顿？”他几乎漫不经心地问。
 
-“嗳，是这样！”米钦顿答道，“《先驱报》（*Herald*）明天要出的，您明儿就能在那上头瞧见，医生——我给这一周的报纸写了篇稿子；不长——可我想您还是乐意知道的。几年前公爵府上那桩轰动一时的珠宝盗案，您听说过吧？听说过？——好哇，今儿夜里我们把那一整包东西全找着了——就埋在「乐园」里！您猜这秘密是怎么露出来的？”
+“嗳，是这样！”米钦顿答道，“《先驱报》（*Herald*）明天要出的，您明儿就能在那上头瞧见，医生——我给这一周的报纸写了篇稿子；不长——可我想您还是乐意知道的。几年前公爵府上那桩轰动一时的珠宝盗案，您听说过吧？听说过？——好哇，今儿夜里我们把那一整包东西全找着了——就埋在“乐园”里！您猜这秘密是怎么露出来的？”
 
 “我可不擅猜谜，”布赖斯说。
 
-“是这样露出来的，”米钦顿接着说，“有个人，跟布雷登——您听着，是布雷登！——一道得了这个秘密——说来话长——本来和布雷登打算，就在布雷登被害的那天，去把这事儿告诉公爵。这人一直等到今儿早上才禀明了公爵大人——公爵大人今天下午陪他到了我们这儿，今夜我们就搜了一回，结果——一应俱全！全埋着——就在「乐园」里头！把它们挖出来啦，医生！”
+“是这样露出来的，”米钦顿接着说，“有个人，跟布雷登——您听着，是布雷登！——一道得了这个秘密——说来话长——本来和布雷登打算，就在布雷登被害的那天，去把这事儿告诉公爵。这人一直等到今儿早上才禀明了公爵大人——公爵大人今天下午陪他到了我们这儿，今夜我们就搜了一回，结果——一应俱全！全埋着——就在“乐园”里头！把它们挖出来啦，医生！”
 
 ===Original===
 Bryce showed no great interest. He took a leisurely sip at his liquor and set down the glass and pulled out his cigarette case. The two men, watching him narrowly, saw that his fingers were steady as rocks as he struck the match.
@@ -5180,9 +5218,10 @@ Bryce accompanied this candid admission with a look which seemed to say: Here we
 “To be sure, doctor, to be sure!” he said. “And accordingly—what’s their affair, is yours! Of course!”
 
 ===Chinese===
+
 布赖斯示意两位来客把椅子挪近一些；待他开口时，那低沉而专注的语调，分明是一个要谈正事——而且是机密正事——的人。
 
-“我说，米钦顿，”他道，“还有你，杰蒂森先生，既然你们俩都插手了这桩差事——我要跟你们两位打开天窗说亮话。首先，我要下一句大胆的断言——关于这桩赖彻斯特「乐园」之谜，也就是牵涉到布雷登和科利肖两人之死的那桩案子，我比世上任何活人都知道得多——因为，米钦顿，你虽不知情，我可是把这事彻头彻尾地查过了一遍。至于我为什么要查它，我可以私下告诉你们——我想娶兰斯福德医生的被监护人比尤里小姐！”
+“我说，米钦顿，”他道，“还有你，杰蒂森先生，既然你们俩都插手了这桩差事——我要跟你们两位打开天窗说亮话。首先，我要下一句大胆的断言——关于这桩赖彻斯特“乐园”之谜，也就是牵涉到布雷登和科利肖两人之死的那桩案子，我比世上任何活人都知道得多——因为，米钦顿，你虽不知情，我可是把这事彻头彻尾地查过了一遍。至于我为什么要查它，我可以私下告诉你们——我想娶兰斯福德医生的被监护人比尤里小姐！”
 
 布赖斯说出这番坦率的自白时，配上了那样一种神情，仿佛在说：咱们这儿坐着三个见过世面的人，都懂得人情世故——彼此心照不宣！杰蒂森只是心领神会地点了点头，米钦顿却把心里话说了出来。
 
@@ -5198,11 +5237,12 @@ Bryce accompanied this candid admission with a look which seemed to say: Here we
 Bryce paused awhile, as if marshalling his facts.
 
 ===Chinese===
+
 “差不多就是这个意思，”布赖斯附和道，“一个男人，自然非得把自己想娶的那个女人——她的家世、出身、种种情形——尽可能地打听清楚了，才肯娶她。如今，赖彻斯特凡是认识他们的人，几乎都知道兰斯福德医生和他那两个被监护人身上有桩蹊跷事——这事在教堂区那些老命妇和长舌妇中间，早就被嚼烂了舌根——你是晓得她们那帮人的！比尤里小姐本人，还有她弟弟小迪克，程度上轻些，也知道有这么一桩蹊跷。倘若这世上只有一个人知道这其中的秘密，那就是兰斯福德。可是，直到如今，兰斯福德就是不肯说——他甚至连比尤里小姐都不肯告诉。我知道她已经问过他——他却一味固执地保持沉默。于是——我决心自己把事情查个水落石出。”
 
 “哦——那你是什么时候开始玩这一手的呢，医生？”米钦顿问，“是在这桩命案发生之前，还是之后？”
 
-“真正认真地查——是在那之后，”布赖斯答道，“布雷登死的那天所发生的事，促使我把整桩事情彻查了一遍。那么，那天究竟发生了什么？米钦顿，我如今坦白告诉你，上回咱们谈起这桩案子时，我并没有把本可以说的都告诉你。我当时有所保留，自有我的道理。可现在，我要把那天早晨据我所知发生的一切，原原本本地讲给你们听——你俩仔细听着，便会明白一桩桩事是如何环环相扣的。那天早晨，约莫九点半钟，兰斯福德离开诊室，穿过教堂区去了。他走后不久，布雷登这个人来到门口，问我兰斯福德医生在不在。我说不在——他刚出去，并指给他医生走的方向。他说他从前认识一位兰斯福德医生，便走开了。过了一会儿，我跟了出去。在「乐园」入口附近，我看见兰斯福德正从大教堂的西门廊里走出来。他无可争辩地处于一种激动不安的状态——脸色发白，神情紧张。他没有看见我。我继续往前走，遇见了瓦纳，他告诉了我那桩意外。我随他来到圣赖莎阶梯脚下，找到了那个刚才还到诊室来过的男人。我赶到他身边时，他刚好咽了气。我派人去叫你。你来之后，我回到诊室——发现兰斯福德也在那里，激动得异乎寻常——他那副模样，活像一个刚受了可怕打击的人。这些便是当时种种事件的全貌。你把它们串起来看吧。”
+“真正认真地查——是在那之后，”布赖斯答道，“布雷登死的那天所发生的事，促使我把整桩事情彻查了一遍。那么，那天究竟发生了什么？米钦顿，我如今坦白告诉你，上回咱们谈起这桩案子时，我并没有把本可以说的都告诉你。我当时有所保留，自有我的道理。可现在，我要把那天早晨据我所知发生的一切，原原本本地讲给你们听——你俩仔细听着，便会明白一桩桩事是如何环环相扣的。那天早晨，约莫九点半钟，兰斯福德离开诊室，穿过教堂区去了。他走后不久，布雷登这个人来到门口，问我兰斯福德医生在不在。我说不在——他刚出去，并指给他医生走的方向。他说他从前认识一位兰斯福德医生，便走开了。过了一会儿，我跟了出去。在“乐园”入口附近，我看见兰斯福德正从大教堂的西门廊里走出来。他无可争辩地处于一种激动不安的状态——脸色发白，神情紧张。他没有看见我。我继续往前走，遇见了瓦纳，他告诉了我那桩意外。我随他来到圣赖莎阶梯脚下，找到了那个刚才还到诊室来过的男人。我赶到他身边时，他刚好咽了气。我派人去叫你。你来之后，我回到诊室——发现兰斯福德也在那里，激动得异乎寻常——他那副模样，活像一个刚受了可怕打击的人。这些便是当时种种事件的全貌。你把它们串起来看吧。”
 
 布赖斯停了一阵子，像是在梳理自己的头绪。
 
@@ -5266,7 +5306,7 @@ Once more Bryce paused—and once more the two listeners showed their attention 
 “Now we come to the question—how was Collishaw poisoned?” continued Bryce. “For poisoned he was, without doubt. Here we go back to theory and supposition once more. I haven’t the least doubt that the hydrocyanic acid which caused his death was taken by him in a pill—a pill that was in that box which they found on him, Mitchington, and showed me. But that particular pill, though precisely similar in appearance, could not be made up of the same ingredients which were in the other pills. It was probably a thickly coated pill which contained the poison;—in solution of course. The coating would melt almost as soon as the man had swallowed it—and death would result instantaneously. Collishaw, you may say, was condemned to death when he put that box of pills in his waistcoat pocket. It was mere chance, mere luck, as to when the exact moment of death came to him. There had been six pills in that box—there were five left. So Collishaw picked out the poisoned pill—first! It might have been delayed till the sixth dose, you see—but he was doomed.”
 
 ===Chinese===
-“科利肖目睹了事情经过？”他重复道，“这当然只是推断——是揣测。可现在，我们要从推断回到确凿的事实上来。米钦顿，我现在要告诉你一桩事，我敢说你从没听说过。科利肖死后，我设法悄悄地从他遗孀那里弄到了一些消息——他那位遗孀，就她那个阶层而言，算是个相当精明、相当有脑子的女人。这位遗孀在清理亡夫遗物时，在他存放各种私人杂件的一个抽屉里，翻出了一本友谊会（Friendly Society）的存款簿——科利肖加入这家友谊会已有好些年了。看来科利肖这人倒颇有些储蓄的习惯，每年总能从工钱里攒下一点钱，一年里总要拿上两三回——数目都不大，不过一两英镑——存进这家友谊会；这家友谊会，似乎便是以这种办法接收会员存款的。可就在这本存款簿上，有一条记录——我亲眼见过——上面显示，就在科利肖死前两天，他往友谊会里存了五十英镑——五十英镑，注意！——科利肖从哪儿一下子能弄来五十英镑？他不过是个石匠帮工，每周工钱撑死也不过二十六到二十八先令。据他妻子说，并无任何亲属会留遗产给他。这笔钱的来路，她从任何渠道都未曾听说。可是——事实就摆在那儿！作何解释？我的推断是——科利肖多灌了几品脱黄汤之后，曾口出风声，说他只要愿意，就能道出一些关于布雷登之死的内情；这话传到了袭击布雷登的那人耳中；那人便专程去找了科利肖，把那五十英镑当作封口费付给了他——再后来，又决定索性把科利肖这个祸根除掉，正如他毫无疑问所做的那样，用的手段是下毒。”
+“科利肖目睹了事情经过？”他重复道，“这当然只是推断——是揣测。可现在，我们要从推断回到确凿的事实上来。米钦顿，我现在要告诉你一桩事，我敢说你从没听说过。科利肖死后，我设法悄悄地从他遗孀那里弄到了一些消息——他那位遗孀，就她那个阶层而言，算是个相当精明、相当有脑子的女人。这位遗孀在清理亡夫遗物时，在他存放各种私人杂件的一个抽屉里，翻出了一本互助会（Friendly Society）的存款簿——科利肖加入这家互助会已有好些年了。看来科利肖这人倒颇有些储蓄的习惯，每年总能从工钱里攒下一点钱，一年里总要拿上两三回——数目都不大，不过一两英镑——存进这家互助会；这家互助会，似乎便是以这种办法接收会员存款的。可就在这本存款簿上，有一条记录——我亲眼见过——上面显示，就在科利肖死前两天，他往互助会里存了五十英镑——五十英镑，注意！——科利肖从哪儿一下子能弄来五十英镑？他不过是个石匠帮工，每周工钱撑死也不过二十六到二十八先令。据他妻子说，并无任何亲属会留遗产给他。这笔钱的来路，她从任何渠道都未曾听说。可是——事实就摆在那儿！作何解释？我的推断是——科利肖多灌了几品脱黄汤之后，曾口出风声，说他只要愿意，就能道出一些关于布雷登之死的内情；这话传到了袭击布雷登的那人耳中；那人便专程去找了科利肖，把那五十英镑当作封口费付给了他——再后来，又决定索性把科利肖这个祸根除掉，正如他毫无疑问所做的那样，用的手段是下毒。”
 
 布赖斯又停了下来——两位听众再一次以彻底的沉默，表示他们正全神贯注。
 
@@ -5380,15 +5420,15 @@ By breakfast time next morning the man from New Scotland Yard had accomplished a
 “Dr. Bryce, says his landlady, went out on his bicycle at half-past eight﻿—where, she didn’t know, but, she fancied, into the country. However, I ascertained that Ransford is expected back this evening, and Bryce gave orders for his usual dinner to be ready at seven o’clock, and so﻿—”
 
 ===Chinese===
-到了第二天早晨用早餐的时候，那位来自新苏格兰场（New Scotland Yard）的人，已经就昨夜对他和米钦顿吐露的那些秘密反复思量了一番，并至少定下了一步棋。但在付诸实施之前，他还有一两封要紧的信要写，措辞起来颇费思量与周折；待他写完，又亲自送往邮政总局投递了，时辰已近正午——事实上，当杰蒂森拐进警察局、到办公室里找米钦顿的时候，大教堂那口大钟正敲响正午，向全赖彻斯特报时。
+到了第二天早晨用早餐的时候，那位来自新苏格兰场的人，已经就昨夜对他和米钦顿吐露的那些秘密反复思量了一番，并至少定下了一步棋。但在付诸实施之前，他还有一两封要紧的信要写，措辞起来颇费思量与周折；待他写完，又亲自送往邮政总局投递了，时辰已近正午——事实上，当杰蒂森拐进警察局、到办公室里找米钦顿的时候，大教堂那口大钟正敲响正午，向全赖彻斯特报时。
 
-「我正要过去瞧瞧你是不是睡过头了呢，」米钦顿和颜悦色地说，「咱们昨夜熬得可不早——或者说，今儿一大早才睡。」
+“我正要过去瞧瞧你是不是睡过头了呢，”米钦顿和颜悦色地说，“咱们昨夜熬得可不早——或者说，今儿一大早才睡。”
 
-「我有几封信要写，」杰蒂森说。他坐下来，拿起一份报纸，随手翻了翻。「有什么新消息没有？」
+“我有几封信要写，”杰蒂森说。他坐下来，拿起一份报纸，随手翻了翻。“有什么新消息没有？”
 
-「嗯，倒有这么些，」米钦顿答道，「昨晚跟咱们讲了那么多话的两位先生，都出城去了。今天一大早我找了个由头去拜访他俩——刚好九点。兰斯福德医生搭八点一刻的车上伦敦去了。
+“嗯，倒有这么些，”米钦顿答道，“昨晚跟咱们讲了那么多话的两位先生，都出城去了。今天一大早我找了个由头去拜访他俩——刚好九点。兰斯福德医生搭八点一刻的车上伦敦去了。
 
-「布赖斯医生呢，据他的房东太太说，八点半就骑自行车出去了——去哪儿她不清楚，不过她猜是下乡去了。话虽如此，我已打听明白，兰斯福德今夜就要回来；而布赖斯也吩咐过，照常在七点把他的晚饭预备好，所以——」
+“布赖斯医生呢，据他的房东太太说，八点半就骑自行车出去了——去哪儿她不清楚，不过她猜是下乡去了。话虽如此，我已打听明白，兰斯福德今夜就要回来；而布赖斯也吩咐过，照常在七点把他的晚饭预备好，所以——”
 
 ===Original===
 Jettison flung away the newspaper and pulled out his pipe.
@@ -5406,15 +5446,15 @@ Jettison flung away the newspaper and pulled out his pipe.
 ===Chinese===
 杰蒂森把报纸一扔，掏出烟斗来。
 
-「嗳，我看他俩谁也不会跑——」他满不在乎地说，「两人都太自以为是，笃信自己看事情的那一套了。」
+“嗳，我看他俩谁也不会跑——”他满不在乎地说，“两人都太自以为是，笃信自己看事情的那一套了。”
 
-「你又琢磨过他俩了？」米钦顿问。
+“你又琢磨过他俩了？”米钦顿问。
 
-「琢磨过一点——是的，」侦探答道，「这桩案子错综复杂啊，老弟！里头的名堂，比乍一看要多得多。这一点我敢肯定——撇开布雷登那桩事和科利肖被杀的案子里头的种种谜团不谈——还有些人在什么地方、由什么人，一直在暗中策划盘算——而且至今仍在策划盘算！——明白吗，是见不得人的勾当。不过，我手头管的是科利肖这桩案子——有一桩消息，我想立马弄到手。昨晚听说的那个互助会（Friendly Society），办公地点在哪儿？」
+“琢磨过一点——是的，”侦探答道，“这桩案子错综复杂啊，老弟！里头的名堂，比乍一看要多得多。这一点我敢肯定——撇开布雷登那桩事和科利肖被杀的案子里头的种种谜团不谈——还有些人在什么地方、由什么人，一直在暗中策划盘算——而且至今仍在策划盘算！——明白吗，是见不得人的勾当。不过，我手头管的是科利肖这桩案子——有一桩消息，我想立马弄到手。昨晚听说的那个互助会，办公地点在哪儿？”
 
-「那该是赖彻斯特第二互助会，」米钦顿答道，「城里这样的会社有两家——头一家做的是小商人那一类的生意；第二家则是做工的人去的。第二家确实收会员的存款。办公地点在弗拉德盖特——门外挂着秘书的姓名牌——斯特宾先生。你打听这个做什么？」
+“那该是赖彻斯特第二互助会，”米钦顿答道，“城里这样的会社有两家——头一家做的是小商人那一类的生意；第二家则是做工的人去的。第二家确实收会员的存款。办公地点在弗拉德盖特——门外挂着秘书的姓名牌——斯特宾先生。你打听这个做什么？”
 
-「回头再告诉你，」杰蒂森说，「不过是心里起了个念头。」
+“回头再告诉你，”杰蒂森说，“不过是心里起了个念头。”
 
 ===Original===
 He went leisurely out and across the market square and into the narrow, old-world street called Fladgate, along which he strolled as if doing no more than looking about him until he came to an ancient shop which had been converted into an office, and had a wire blind over the lower half of its front window, wherein was woven in conspicuous gilt letters Wrychester Second Friendly Society﻿—George Stebbing, Secretary. Nothing betokened romance or mystery in that essentially humble place, but it was in Jettison’s mind that when he crossed its threshold he was on his way to discovering something that would possibly clear up the problem on which he was engaged.
@@ -5424,11 +5464,11 @@ The staff of the Second Friendly was inconsiderable in numbers﻿—an outer off
 “All safe, here, sir!” he whispered. “Well fitting doors in these old houses﻿—knew how to make ’em in those days. No chance of being overheard here﻿—what can I do for you, sir?”
 
 ===Chinese===
-他不慌不忙地走出来，穿过集市广场，拐进一条名叫弗拉德盖特的狭窄古街。他沿街信步而行，仿佛不过四处张望一番，直走到一间由老铺面改成的办公室前——那临街窗户的下半截装着一幅金属丝帘子，上面用醒目的镀金大字织着：赖彻斯特第二互助会——秘书乔治·斯特宾（George Stebbing）。这地方本质上朴素寒素，丝毫看不出什么浪漫或神秘；然而杰蒂森心里却觉得，待他跨过那道门槛，便有望发现一些线索，也许能把他手头这桩案子理出个头绪来。
+他不慌不忙地走出来，穿过集市广场，拐进一条名叫弗拉德盖特的狭窄古街。他沿街信步而行，仿佛不过四处张望一番，直走到一间由老铺面改成的办公室前——那临街窗户的下半截装着一幅金属丝帘子，上面用醒目的镀金大字织着：赖彻斯特第二互助会——秘书乔治·斯特宾（George Stebbing）。这地方本质上朴素简陋，丝毫看不出什么浪漫或神秘；然而杰蒂森心里却觉得，待他跨过那道门槛，便有望发现一些线索，也许能把他手头这桩案子理出个头绪来。
 
 第二互助会的人手不多——外间办公室里有一个小厮和一个高个子年轻人；里间则坐着斯特宾先生，同样是个年轻人，沙色头发，满脸雀斑。他仔细验过杰蒂森侦探警长的公务证件之后，把屋里最好的一把椅子让给客人，然后既敬畏又好奇地盯着他瞧——显然他从没接待过侦探。为了向客人表明自己懂得眼下这场面的分量，他还朝自己的房门意味深长地点了点头。
 
-「这里头保险得很，先生！」他压低了嗓子说，「这些老宅子的门做工严实——那年月的人懂得怎么造门。在这儿绝无被人偷听之虞——先生有何见教？」
+“这里头保险得很，先生！”他压低了嗓子说，“这些老宅子的门做工严实——那年月的人懂得怎么造门。在这儿绝无被人偷听之虞——先生有何见教？”
 
 ===Original===
 “Thank you﻿—much obliged to you,” said Jettison. “No objection to my pipe, I suppose? Just so. Ah!﻿—well, between you and me, Mr. Stebbing, I’m down here in connection with that Collishaw case﻿—you know.”
@@ -5440,13 +5480,13 @@ The staff of the Second Friendly was inconsiderable in numbers﻿—an outer off
 Stebbing nodded and winked, as if he had been doing business with detectives all his life. “To be sure, sir, to be sure!” he responded with alacrity. “Just between you and me and the door post!﻿—all right. Anything I can do, Mr. Jettison, shall be done. But it’s more in the way of what I can tell, I suppose?”
 
 ===Chinese===
-「多谢——麻烦你了，」杰蒂森说，「我抽烟斗不碍事吧？这就好。嗳！——这么说吧，斯特宾先生，天知地知你知我知，我此番下来，是为着科利肖那桩案子——你是知道的。」
+“多谢——麻烦你了，”杰蒂森说，“我抽烟斗不碍事吧？这就好。嗳！——这么说吧，斯特宾先生，天知地知你知我知，我此番下来，是为着科利肖那桩案子——你是知道的。”
 
-「我知道，先生——可怜的人！」秘书说，「要是这人是被人害死的，那可太狠毒了，先生。科利肖，是我们会的会员呢，先生。」
+“我知道，先生——可怜的人！”秘书说，“要是这人是被人害死的，那可太狠毒了，先生。科利肖，是我们会的会员呢，先生。”
 
-「我也听说了，」杰蒂森道，「我正是为这个来的。想打听一点消息，悄悄的，嗯？眼下只限你我两人之间，严守秘密。」
+“我也听说了，”杰蒂森道，“我正是为这个来的。想打听一点消息，悄悄的，嗯？眼下只限你我两人之间，严守秘密。”
 
-斯特宾点头眨眼，一副这辈子都在跟侦探打交道的神气。「那是自然，先生，那是自然！」他连忙应道，「就你知我知，再加一根门柱子！——成。杰蒂森先生，凡是我能效劳的，一定办到。不过，想必更主要的，是我能告诉您些什么吧？」
+斯特宾点头眨眼，一副这辈子都在跟侦探打交道的神气。“那是自然，先生，那是自然！”他连忙应道，“就你知我知，再加一根门柱子！——成。杰蒂森先生，凡是我能效劳的，一定办到。不过，想必更主要的，是我能告诉您些什么吧？”
 
 ===Original===
 “Something of that sort,” replied Jettison in his slow, easygoing fashion. “I want to know a thing or two. Yours is a workingman’s society, I think? Aye﻿—and I understand you’ve a system whereby such a man can put his bits of savings by in your hands?”
@@ -5458,13 +5498,13 @@ Stebbing nodded and winked, as if he had been doing business with detectives all
 “Collishaw,” he answered, “had been a member of our society ever since it started﻿—fourteen years ago. And he’d been putting in savings for some eight or nine years. Not much, you’ll understand. Say, as an average, two to three pounds every half-year﻿—never more. But, just before his death, or murder, or whatever you like to call it, he came in here one day with fifty pounds! Fairly astounded me, sir! Fifty pounds﻿—all in a lump!”
 
 ===Chinese===
-「差不多是这么回事，」杰蒂森以他那慢条斯理、不疾不徐的口吻答道，「我想知道一两件事。你们这是个工人互助会，是吧？嗯——我还听说，你们这儿有一套办法，好让这样的人把零星攒下的积蓄存到你们手里？」
+“差不多是这么回事，”杰蒂森以他那慢条斯理、不疾不徐的口吻答道，“我想知道一两件事。你们这是个工人互助会，是吧？嗯——我还听说，你们这儿有一套办法，好让这样的人把零星攒下的积蓄存到你们手里？”
 
-「而且是顶呱呱的一套办法！」秘书答道，一把抓起一本小册子塞到客人手里，「全英国再找不出更好的了！您瞧瞧这个——」
+“而且是顶呱呱的一套办法！”秘书答道，一把抓起一本小册子塞到客人手里，“全英国再找不出更好的了！您瞧瞧这个——”
 
-「回头我有空再瞧，」杰蒂森说着，把小册子揣进口袋，「那么，我又听说，科利肖素来有时不时带点积蓄上你这儿来的习惯——他这人算是挺俭省的吧？」斯特宾点头称是，伸手去够桌案另一头的一本账册。
+“回头我有空再瞧，”杰蒂森说着，把小册子揣进口袋，“那么，我又听说，科利肖素来有时不时带点积蓄上你这儿来的习惯——他这人算是挺俭省的吧？”斯特宾点头称是，伸手去够桌案另一头的一本账册。
 
-「科利肖，」他答道，「我会一开办他就入会了——那是十四年前的事。他往里头存钱，也有八九个年头了。数目不多，这您要明白。平均下来，每半年两三镑——从没多过。可是，就在他死——或者说被谋害，或随您怎么叫法——之前没多久，有一天他上这儿来，带来了五十镑！可把我吓了一跳，先生！五十镑——整整齐齐一笔！」
+“科利肖，”他答道，“我会一开办他就入会了——那是十四年前的事。他往里头存钱，也有八九个年头了。数目不多，这您要明白。平均下来，每半年两三镑——从没多过。可是，就在他死——或者说被谋害，或随您怎么叫法——之前没多久，有一天他上这儿来，带来了五十镑！可把我吓了一跳，先生！五十镑——整整齐齐一笔！”
 
 ===Original===
 “It’s about that fifty pounds I want to know something,” said Jettison. “He didn’t tell you how he’d come by it? Wasn’t a legacy, for instance?”
@@ -5476,13 +5516,13 @@ Jettison glanced at the ledger and resumed his seat.
 “Now, then, Mr. Stebbing, I want you to tell me something very definite,” he said. “It’s not so long since this happened, so you’ll not have to tax your memory to any great extent. In what form did Collishaw pay that fifty pounds to you?”
 
 ===Chinese===
-「我正是想打听这五十镑的事，」杰蒂森说，「他没跟你说这笔钱是怎么到手的？比方说，是不是一笔遗产？」
+“我正是想打听这五十镑的事，”杰蒂森说，“他没跟你说这笔钱是怎么到手的？比方说，是不是一笔遗产？”
 
-「他什么也没说，只说是走了点运，」斯特宾答道，「我也没多问。遗产吗？——不，他没提这个。在这儿呢，」他一边翻着账册，一边接着说，「瞧！五十镑。您看这个日子——那是他死前两天。」
+“他什么也没说，只说是走了点运，”斯特宾答道，“我也没多问。遗产吗？——不，他没提这个。在这儿呢，”他一边翻着账册，一边接着说，“瞧！五十镑。您看这个日子——那是他死前两天。”
 
 杰蒂森瞧了一眼账册，重新坐下。
 
-「那么，斯特宾先生，我要你给我一个十分确切的答复，」他说，「这事发生至今为时不长，你不必太费神去回忆。科利肖交那五十镑给你，是用什么形式交的？」
+“那么，斯特宾先生，我要你给我一个十分确切的答复，”他说，“这事发生至今为时不长，你不必太费神去回忆。科利肖交那五十镑给你，是用什么形式交的？”
 
 ===Original===
 “That’s easy answered, sir,” said the secretary. “It was in gold. Fifty sovereigns﻿—he had ’em in a bit of a bag.” Jettison reflected on this information for a moment or two. Then he rose.
@@ -5494,13 +5534,13 @@ Jettison glanced at the ledger and resumed his seat.
 “Much obliged,” said Jettison. “And﻿—for the present﻿—not a word of what we’ve talked about. You’ll be hearing more﻿—later.”
 
 ===Chinese===
-「这个好答，先生，」秘书说，「是金币。五十枚沙弗林（sovereign）——他装在一个小布袋里提来的。」杰蒂森把这条消息琢磨了一两下，随即站起身来。
+“这个好答，先生，”秘书说，“是金币。五十枚沙弗林（sovereign）——他装在一个小布袋里提来的。”杰蒂森把这条消息琢磨了一两下，随即站起身来。
 
-「多谢你了，斯特宾先生，」他说，「这一条很值得知道。既然来了，还有一桩事你也可以告诉我——虽说，老实讲，我自己瞧瞧也省得麻烦你。你们这座小城里有几家银行？」
+“多谢你了，斯特宾先生，”他说，“这一条很值得知道。既然来了，还有一桩事你也可以告诉我——虽说，老实讲，我自己瞧瞧也省得麻烦你。你们这座小城里有几家银行？”
 
-「三家，」斯特宾脱口而出，「老银行（Old Bank），在星期一集市（Monday Market）；波帕姆与哈格里夫斯（Popham & Hargreaves），在广场上；赖彻斯特银行，在斯珀里尔门（Spurriergate）。就这三家。」
+“三家，”斯特宾脱口而出，“老银行（Old Bank），在星期一集市（Monday Market）；波帕姆与哈格里夫斯（Popham & Hargreaves），在广场上；赖彻斯特银行，在斯珀里尔门（Spurriergate）。就这三家。”
 
-「多谢，」杰蒂森说，「还有——眼下暂且——咱们谈的这些，一个字也别往外说。往后——你还会听到消息的。」
+“多谢，”杰蒂森说，“还有——眼下暂且——咱们谈的这些，一个字也别往外说。往后——你还会听到消息的。”
 
 ===Original===
 He went away, memorizing the names of the three banking establishments﻿—ten minutes later he was in the private parlour of the first, in serious conversation with its manager. Here it was necessary to be more secret, and to insist on more secrecy than with the secretary of the Second Friendly, and to produce all his credentials and give all his reasons. But Jettison drew that covert blank, and the next, too, and it was not until he had been closeted for some time with the authorities of the third bank that he got the information he wanted. And when he had got it, he impressed secrecy and silence on his informants in a fashion which showed them that however easygoing his manner might be, he knew his business as thoroughly as they knew theirs.
@@ -5514,7 +5554,7 @@ It was by that time past one o’clock, and Jettison turned into the small hotel
 
 这时已过了一点钟，杰蒂森回到他下榻的那家小旅馆。吃饭时他心事重重地思虑着；饭后抽烟斗时，他想得更多。三点钟，他走进米钦顿的办公室，见探长独自一人在，便关上门，拉过一把椅子坐到米钦顿的桌前——这时他脸上仍是一副心事沉重的神色。
 
-「好了，」他说，「我这一上午干得可真不少，有了一个发现。咱们俩，老弟，得好好谈一谈，这番谈话的分量，怕是打我到这儿以来头一遭。」
+“好了，”他说，“我这一上午干得可真不少，有了一个发现。咱们俩，老弟，得好好谈一谈，这番谈话的分量，怕是打我到这儿以来头一遭。”
 
 ===Original===
 Mitchington pushed his papers aside and showed his keen attention.
@@ -5528,11 +5568,11 @@ Mitchington, whose work hitherto had not led him into the mysteries of detective
 ===Chinese===
 米钦顿把文件推到一边，凝神细听。
 
-「你还记得昨夜那个年轻人跟咱们说的，科利肖死前两天往第二互助会存了五十镑那事，」杰蒂森说，「嗯，今天一清早我把这事翻来覆去想了好久，觉得自己瞧出了个门道，兴许能查出点什么来。我也确实查到了——极其隐秘地查到的。这就是我上互助会去的原因。事情是——我想知道科利肖交那五十镑，是用什么形式交的。我弄清楚了。金币！」
+“你还记得昨夜那个年轻人跟咱们说的，科利肖死前两天往第二互助会存了五十镑那事，”杰蒂森说，“嗯，今天一清早我把这事翻来覆去想了好久，觉得自己瞧出了个门道，兴许能查出点什么来。我也确实查到了——极其隐秘地查到的。这就是我上互助会去的原因。事情是——我想知道科利肖交那五十镑，是用什么形式交的。我弄清楚了。金币！”
 
 米钦顿——他以往的工作还从未涉足侦探行当这一类的奥秘——高兴得直点头。
 
-「好！」他说，「好主意！我可想不到这一着！那么——你从中琢磨出什么来了？」
+“好！”他说，“好主意！我可想不到这一着！那么——你从中琢磨出什么来了？”
 
 ===Original===
 “Nothing,” replied Jettison. “But﻿—a good deal out of what I’ve learned since that bit of a discovery. Now, put it to yourself﻿—whoever it was that paid Collishaw that fifty pounds in gold did it with a motive. More than one motive, to be exact﻿—but we’ll stick to one, to begin with. The motive for paying in gold was﻿—avoidance of discovery. A cheque can be readily traced. So can banknotes. But gold is not easily traced. Therefore the man who paid Collishaw fifty pounds took care to provide himself with gold. Now then﻿—how many men are there in a small place like this who are likely to carry fifty pounds in gold in their pockets, or to have it at hand?”
@@ -5542,11 +5582,11 @@ Mitchington, whose work hitherto had not led him into the mysteries of detective
 “Just so﻿—and therefore I’ve been doing a bit of secret inquiry amongst the bankers, as to who supplied himself with gold about that date,” continued Jettison. “I’d to convince ’em of the absolute necessity of information, too, before I got any! But I got some﻿—at the third attempt. On the day previous to that on which Collishaw handed that fifty pounds to Stebbing, a certain Wrychester man drew fifty pounds in gold at his bank. Who do you think he was?”
 
 ===Chinese===
-「没什么，」杰蒂森答道，「不过——自打那一丁点发现之后我又查到的，倒是大有文章。你且这么想——无论是什么人付了科利肖那五十镑金币，都是带着动机的。确切地说，动机不止一个——可咱们先抓一个说。付金币的动机是——免得被人查出。支票很容易追查。钞票也一样。可金币不容易追。所以，付科利肖五十镑的那个人，特意备足了金币。那么——在这么个小地方，口袋里揣着、或是手头备着五十镑金币的人，能有几个？」
+“没什么，”杰蒂森答道，“不过——自打那一丁点发现之后我又查到的，倒是大有文章。你且这么想——无论是什么人付了科利肖那五十镑金币，都是带着动机的。确切地说，动机不止一个——可咱们先抓一个说。付金币的动机是——免得被人查出。支票很容易追查。钞票也一样。可金币不容易追。所以，付科利肖五十镑的那个人，特意备足了金币。那么——在这么个小地方，口袋里揣着、或是手头备着五十镑金币的人，能有几个？”
 
-「不多，」米钦顿赞同道。
+“不多，”米钦顿赞同道。
 
-「正是——所以我在那几家银行里暗地里查了一遭，查的是谁在前后那段日子里兑过金币，」杰蒂森接着说，「还得先让他们相信，提供消息是绝对必要的事，这才问出一点来！我到底问到了——问到了第三家。在科利肖把那五十镑交给斯特宾的前一天，赖彻斯特有一个男子，在他开户的银行里兑了五十镑金币。你猜这人是谁？」
+“正是——所以我在那几家银行里暗地里查了一遭，查的是谁在前后那段日子里兑过金币，”杰蒂森接着说，“还得先让他们相信，提供消息是绝对必要的事，这才问出一点来！我到底问到了——问到了第三家。在科利肖把那五十镑交给斯特宾的前一天，赖彻斯特有一个男子，在他开户的银行里兑了五十镑金币。你猜这人是谁？”
 
 ===Original===
 “Who﻿—who?” demanded Mitchington.
@@ -5558,11 +5598,11 @@ Jettison leaned half-across the desk.
 Mitchington sat up in his chair and opened his mouth in sheer astonishment.
 
 ===Chinese===
-「谁——是谁？」米钦顿追问。
+“谁——是谁？”米钦顿追问。
 
 杰蒂森把身子探过半张桌子。
 
-「布赖斯！」他压低嗓子说，「布赖斯！」
+“布赖斯！”他压低嗓子说，“布赖斯！”
 
 米钦顿在椅子上猛地坐直了，惊得张大了嘴。
 
@@ -5576,13 +5616,13 @@ The two men looked at each other as if each were asking his companion a question
 “Well?” said Mitchington at last. “You’re a cut above me, Jettison. What do you make of it?”
 
 ===Chinese===
-「老天爷！」他沉默了一瞬，喃喃道，「你不是当真的吧？」
+“老天爷！”他沉默了一瞬，喃喃道，“你不是当真的吧？”
 
-「事实！」杰蒂森答道，「明明白白、铁证如山的事实，老弟。布赖斯医生在赖彻斯特银行开了户。就在我说那天，他兑现了一张抬头写『本人』的五十镑支票，全部兑成了金币。」
+“事实！”杰蒂森答道，“明明白白、铁证如山的事实，老弟。布赖斯医生在赖彻斯特银行开了户。就在我说那天，他兑现了一张抬头写‘本人’的五十镑支票，全部兑成了金币。”
 
 两人面面相觑，仿佛都在拿同一个问题问对方。
 
-「那么？」米钦顿终于开口，「你比我高明，杰蒂森。你怎么看这事？」
+“那么？”米钦顿终于开口，“你比我高明，杰蒂森。你怎么看这事？”
 
 ===Original===
 “I said last night that the young man was playing a deep game,” replied Jettison. “But﻿—what game? What’s he building up? For mark you, Mitchington, if﻿—I say if, mind!﻿—if that fifty pounds which he drew in gold is the identical fifty paid to Collishaw, Bryce didn’t pay it as hush-money!”
@@ -5592,11 +5632,11 @@ The two men looked at each other as if each were asking his companion a question
 “It wasn’t hush-money, for this reason,” interrupted Jettison. “We know that whatever else he knew, Bryce didn’t know of the accident to Braden until Varner fetched him to Braden. That’s established﻿—on what you’ve put before me. Therefore, whatever Collishaw saw, before or at the time that accident happened, it wasn’t Bryce who was mixed up in it. Therefore, why should Bryce pay Collishaw hush-money?”
 
 ===Chinese===
-「我昨夜就说了，那年轻人是在下一盘很深的棋，」杰蒂森答道，「可——是什么棋？他在图什么？你要知道，米钦顿，如果——我说的是如果，注意！——如果他兑出来的那五十镑金币，正是付给科利肖的那五十镑，那么布赖斯这笔钱就不是封口费！」
+“我昨夜就说了，那年轻人是在下一盘很深的棋，”杰蒂森答道，“可——是什么棋？他在图什么？你要知道，米钦顿，如果——我说的是如果，注意！——如果他兑出来的那五十镑金币，正是付给科利肖的那五十镑，那么布赖斯这笔钱就不是封口费！”
 
-「你这么认为？」米钦顿说，显然很诧异，「这倒怪了，我起初正是这么想的。要不是封口费——」
+“你这么认为？”米钦顿说，显然很诧异，“这倒怪了，我起初正是这么想的。要不是封口费——”
 
-「这不是封口费，理由在此，」杰蒂森打断他，「我们知道，布赖斯不论还知道别的什么，在瓦纳跑去叫他来治布雷登之前，他并不知道布雷登出了事。这一点是确凿的——就凭你给我看的那些。所以，无论科利肖在那场事故发生之前或当时看见了什么，牵涉在里头的人都绝不是布赖斯。那么，布赖斯何必付科利肖封口费呢？」
+“这不是封口费，理由在此，”杰蒂森打断他，“我们知道，布赖斯不论还知道别的什么，在瓦纳跑去叫他来治布雷登之前，他并不知道布雷登出了事。这一点是确凿的——就凭你给我看的那些。所以，无论科利肖在那场事故发生之前或当时看见了什么，牵涉在里头的人都绝不是布赖斯。那么，布赖斯何必付科利肖封口费呢？”
 
 ===Original===
 Mitchington, who had evidently been thinking, suddenly pulled out a drawer in his desk and took some papers from it which he began to turn over.
@@ -5608,13 +5648,14 @@ Mitchington, who had evidently been thinking, suddenly pulled out a drawer in hi
 “Well,” observed Jettison, “that proves what I’m saying. It wasn’t hush-money. For whoever it was that Collishaw saw lay hands on Braden, it wasn’t Bryce﻿—Bryce, we know, was at that time coming across the Close or crossing that path through the part you call Paradise: Varner’s evidence proves that. So﻿—if the fifty pounds wasn’t paid for hush-money, what was it paid for?”
 
 ===Chinese===
+
 米钦顿显然一直在思索，这时猛地拉开书桌的一个抽屉，从中取出几份文件，翻找起来。
 
-「且慢，」他说，「我这儿有一份摘录——是大教堂石匠场的工头告诉我的，关于事故发生那天早上科利肖在哪儿干活，他所知道的情况——科利肖死后我盘问他时记下的。你瞧：
+“且慢，”他说，“我这儿有一份摘录——是大教堂石匠场的工头告诉我的，关于事故发生那天早上科利肖在哪儿干活，他所知道的情况——科利肖死后我盘问他时记下的。你瞧：
 
-『工头称：布雷登出事那天早晨，科利肖在高侧窗层的北侧回廊干活，清理木匠们留下的木料。那天上午九点到十一点过后，科利肖确实一直在干这活。*备考*。此节本人已亲往查证。从科利肖清理木料的确切位置望去，可一览无余地望见中殿南侧的回廊，以及圣赖莎阶梯（St. Wrytha's Stair）顶端的拱门。』」
+‘工头称：布雷登出事那天早晨，科利肖在高侧窗层的北侧回廊干活，清理木匠们留下的木料。那天上午九点到十一点过后，科利肖确实一直在干这活。*备考*。此节本人已亲往查证。从科利肖清理木料的确切位置望去，可一览无余地望见中殿南侧的回廊，以及圣赖莎阶梯顶端的拱门。’”
 
-「嗯，」杰蒂森道，「这便证明了我说的话。这不是封口费。因为无论科利肖看见对布雷登下手的究竟是谁，那人都不是布赖斯——我们知道，当时布赖斯正穿过教堂区，或是穿过你们叫做「乐园」的那片园子里的那条小径：瓦纳的证词可以证明。所以——要是这五十镑不是封口费，那是为什么付的？」
+“嗯，”杰蒂森道，“这便证明了我说的话。这不是封口费。因为无论科利肖看见对布雷登下手的究竟是谁，那人都不是布赖斯——我们知道，当时布赖斯正穿过教堂区，或是穿过你们叫做“乐园”的那片园子里的那条小径：瓦纳的证词可以证明。所以——要是这五十镑不是封口费，那是为什么付的？”
 
 ===Original===
 “Do you suggest anything?” asked Mitchington.
@@ -5626,13 +5667,13 @@ Mitchington, who had evidently been thinking, suddenly pulled out a drawer in hi
 “It mayn’t be right,” said Jettison. “But it’s one. And there’s another﻿—supposing he paid Collishaw that money on behalf of somebody else? I’ve thought this business out right and left, topside and bottom-side, and hang me if I don’t feel certain there is somebody else! What did Ransford tell us about Bryce and this old Harker﻿—think of that! And yet, according to Bryce, Harker is one of our old Yard men!﻿—and therefore ought to be above suspicion.”
 
 ===Chinese===
-「你有什么看法？」米钦顿问。
+“你有什么看法？”米钦顿问。
 
-「我想过两三种可能，」侦探答道，「其一——这五十镑是买消息的吗？如果是，而布赖斯又已拿到那消息，那他为什么不更明白地摊牌？要是他用五十镑贿买科利肖，让他说出对布雷登下手的人是谁，那么他现在已经知道了！——那他为什么不干脆抖出来，一了百了？」
+“我想过两三种可能，”侦探答道，“其一——这五十镑是买消息的吗？如果是，而布赖斯又已拿到那消息，那他为什么不更明白地摊牌？要是他用五十镑贿买科利肖，让他说出对布雷登下手的人是谁，那么他现在已经知道了！——那他为什么不干脆抖出来，一了百了？”
 
-「那是他棋局里的一着——要是这推测成立的话，」米钦顿喃喃道。
+“那是他棋局里的一着——要是这推测成立的话，”米钦顿喃喃道。
 
-「这推测未必成立，」杰蒂森说，「但终归是一种。还有一种——倘若他是替别人付科利肖这笔钱呢？我把这事前后左右、上上下下都想遍了，可我敢拿脑袋打赌，这里头一定还有一个人！兰斯福德跟咱们讲的，关于布赖斯和那个老哈克的事——你想想看！可是照布赖斯的说法，哈克是我们苏格兰场的老人！——那就不该受到怀疑了。」
+“这推测未必成立，”杰蒂森说，“但终归是一种。还有一种——倘若他是替别人付科利肖这笔钱呢？我把这事前后左右、上上下下都想遍了，可我敢拿脑袋打赌，这里头一定还有一个人！兰斯福德跟咱们讲的，关于布赖斯和那个老哈克的事——你想想看！可是照布赖斯的说法，哈克是我们苏格兰场的老人！——那就不该受到怀疑了。”
 
 ===Original===
 Mitchington suddenly started as if an idea had occurred to him.
@@ -5644,9 +5685,9 @@ Mitchington suddenly started as if an idea had occurred to him.
 ===Chinese===
 米钦顿猛地一激灵，像是忽然想到了什么。
 
-「哎，我说！」他叫起来，「哈克以前是侦探，这话只是布赖斯一面之词啊。我可从没听说他是——他要是的话，也把这事儿瞒得紧得很呢。你们原该以为，他上我们这儿来，会把自己从前干的那一行告诉我们才对——我还从没见过哪一个警察，不论官阶大小，不喜欢跟同行聊聊本行的事的。」
+“哎，我说！”他叫起来，“哈克以前是侦探，这话只是布赖斯一面之词啊。我可从没听说他是——他要是的话，也把这事儿瞒得紧得很呢。你原该以为，他上我们这儿来，会把自己从前干的那一行告诉我们才对——我还从没见过哪一个警察，不论官阶大小，不喜欢跟同行聊聊本行的事的。”
 
-「我也没见过，」杰蒂森附和道，「而且如你所说，只是布赖斯一面之词。这事我想得越多，就越相信还有一个人——一个你似乎毫无概念的人——卷在里头。而布赖斯可能跟他是同伙。不过——有一件事我马上要办。布赖斯把那五十镑的消息告诉了我们。如今我要直截了当地告诉布赖斯，我已经按我自己的法子去查了那件事——一种他显然没想到的法子——然后叫他说清楚，他干吗也兑了同等数目的金币。走，到他寓所去。」
+“我也没见过，”杰蒂森附和道，“而且如你所说，只是布赖斯一面之词。这事我想得越多，就越相信还有一个人——一个你似乎毫无概念的人——卷在里头。而布赖斯可能跟他是同伙。不过——有一件事我马上要办。布赖斯把那五十镑的消息告诉了我们。如今我要直截了当地告诉布赖斯，我已经按我自己的法子去查了那件事——一种他显然没想到的法子——然后叫他说清楚，他干吗也兑了同等数目的金币。走，到他寓所去。”
 
 ===Original===
 But Bryce was not to be found at his rooms﻿—had not been back to his rooms, said his landlady, since he had ridden away early in the morning: all she knew was that he had ordered his dinner to be ready at his usual time that evening. With that the two men had to be content, and they went back to the police-station still discussing the situation. And they were still discussing it an hour later when a telegram was handed to Mitchington, who tore it open, glanced over its contents and passed it to his companion who read it aloud.
@@ -5660,11 +5701,11 @@ Jettison handed the telegram back.
 ===Chinese===
 可布赖斯并不在寓所——据他的房东太太说，他清早骑车走后就没回来过：她所知的全部，只是他吩咐过当晚照常把晚饭预备好。两位只得作罢，一边折回警察局，一边还在商量着局势。一个钟头之后，他们仍在讨论，这时有人递给米钦顿一封电报，他撕开一看，便递给同伴，同伴把电报念出声来：
 
-「偕杰蒂森赖彻斯特车站接我 五时二十伦敦快车抵 谜底已破 凶手们已知——**兰斯福德**。」
+“偕杰蒂森赖彻斯特车站接我 五时二十伦敦快车抵 谜底已破 凶手们已知——**兰斯福德**。”
 
 杰蒂森把电报递了回去。
 
-「他说到做到！」他说，「他原说两天——一天就办成了！而且现在，老弟——你注意到了吗？——他说的是『凶手们』，不是『凶手』！果然不出我所料——这桩案子里不止一个人。那么——他们是谁呢？」
+“他说到做到！”他说，“他原说两天——一天就办成了！而且现在，老弟——你注意到了吗？——他说的是‘凶手们’，不是‘凶手’！果然不出我所料——这桩案子里不止一个人。那么——他们是谁呢？”
 
 ## XXI — The Saxonsteade Arms / 第二十一章　萨克森斯蒂德纹章
 
@@ -5728,7 +5769,7 @@ Glassdale, who had looked somewhat mystified at the beginning of this address, s
 ===Chinese===
 “哦，那当然，医生，”他说，“要只是为这个——不过，当然——先说一句！——这客栈里的人既不知我是谁，也不知我在那桩事上跟公爵有什么干系。我在这一带用的是戈登先生（Mr. Gordon）的名号——不过是暂住几天。”
 
-“这没问题，”布赖斯心照不宣地笑了笑，答道，“这些都只在你我之间。昨夜我瞧见您跟公爵他们一处在一块儿，方才也认出了您。我所求的，不过是就布雷登聊上几句。近年来您跟他挺熟吧？”
+“这没问题，”布赖斯心照不宣地笑了笑，答道，“这些都只在你我之间。昨夜我瞧见您跟公爵他们在一块儿，方才也认出了您。我所求的，不过是就布雷登聊上几句。近年来您跟他挺熟吧？”
 
 “认识他好些年了，”格拉斯代尔回答。他细细地打量着来客。“我想，他的底细——还有我的底细——您都知道了吧？”他问，“都是些陈年旧事了，嗯？”
 
@@ -5884,7 +5925,7 @@ Bryce had suddenly let his pipe fall from his lips. He took some time in picking
 
 “什么事？”布赖斯追问。
 
-“喏，就是这件事！”格拉斯代尔答道，“那个自称德灵厄姆的人——跟布雷克一道到赖彻斯特米特旅馆落脚的那个人——他如今在哪儿？布雷克在哪儿遇见他的？他又去了哪儿？依我看，警方在这上头疏忽得离奇！据我读到的报道来看，大家伙儿都毫不追问地照单全收了这个德灵厄姆头一回的自陈，信了他的话，便任他——消失了！据我所知，没有一个人核实过他自报的身份。一个生人哪！”
+“喏，就是这件事！”格拉斯代尔答道，“那个自称德灵厄姆的人——跟布雷克一道到赖彻斯特米特旅馆落脚的那个人——他究竟是谁？布雷克在哪儿遇见他的？他又去了哪儿？依我看，警方在这上头疏忽得离奇！据我读到的报道来看，大家伙儿都毫不追问地照单全收了这个德灵厄姆头一回的自陈，信了他的话，便任他——消失了！据我所知，没有一个人核实过他自报的身份。一个生人哪！”
 
 ===Original===
 Bryce, who was already in one of his deep moods of reflection, got up from his chair as if to go.
@@ -5902,7 +5943,7 @@ Bryce silently drew some papers from his pocket. From them he extracted the two 
 
 “不错，”他说，“您这提醒也许有些道理。他们确实是不加查问就信了他的话。这话不假——他未必就是他自己所说的那个人。”
 
-“可不是嘛，而且据我所读的，那天早上他的行踪，他们也压根儿没去追查过！”格拉斯代尔说道，“整桩事古怪透顶！医生，不是悬了什么赏吗？我听人说起过什么招贴之类的，可我从来没见过；当然啦，我从前天早上才到这儿。”
+“可不是嘛，而且据我所读的，那天早上他的行踪，他们也压根儿没去追查过！”格拉斯代尔说道，“整桩事古怪透顶！医生，不是悬了什么赏吗？我听人说起过什么招贴之类的，可我从来没见过；当然啦，我昨天早上才到这儿。”
 
 布赖斯默不作声地从口袋里抽出几张纸。他从中拣出米钦顿给他的那两张招贴，递了过去。
 
@@ -6082,13 +6123,14 @@ Folliot rose from his chair again, as if he had changed his mind about lingering
 But to this direct question Folliot made no answer. He muttered something about the advisability of somebody doing something and went away, to Mary’s relief. She had no desire to discuss the Paradise mysteries with anybody, especially after Ransford’s assurance of the previous evening. But in the middle of the afternoon in walked Mrs. Folliot, a rare caller, and before she had been closeted with Mary five minutes brought up the subject again.
 
 ===Chinese===
+
 福利奥特又从椅子里站起身来，仿佛打消了再逗留下去的念头，摇了摇头。
 
 “我的律师们听见了什么、或者做了什么，我可说不上来，”他答道，“不过——这事可真蹊跷，你知道——也该有个了结。兰斯福德头上哪怕罩着一丁点阴云，对他都不妙。看着真叫人惋惜。”
 
 “你悬出赏金，就是为了这个缘故吗？”玛丽问。
 
-但这一句直截了当的问话，福利奥特却没有作答。他咕哝了几句什么总该有人做点什么的废话，便告辞走了——玛丽如释重负。她无意与任何人谈论「乐园」的种种谜团，尤其是在兰斯福德前一日傍晚向她作过那番保证之后。然而到了下午过半，福利奥特太太走了进来——这是位难得登门的客人——她与玛丽关起门来还不到五分钟，便又把那桩事重新提起。
+但这一句直截了当的问话，福利奥特却没有作答。他咕哝了几句什么总该有人做点什么的废话，便告辞走了——玛丽如释重负。她无意与任何人谈论“乐园”的种种谜团，尤其是在兰斯福德前一日傍晚向她作过那番保证之后。然而到了下午过半，福利奥特太太走了进来——这是位难得登门的客人——她与玛丽关起门来还不到五分钟，便又把那桩事重新提起。
 
 ===Original===
 “I want to speak to you on a very serious matter, my dear Miss Bewery,” she said. “You must allow me to speak plainly on account of—of several things. My—my superiority in—in age, you know, and all that!”
@@ -6202,7 +6244,7 @@ Five minutes later Mrs. Folliot, heightened in colour, had gone. And presently M
 
 “福利奥特太太！”她终于开口，“你是不是以为，我打算嫁给你儿子？”
 
-“我想我有十足的理由相信如此！”福利奥特太太平道。
+“我想我有十足的理由相信如此！”福利奥特太太答道。
 
 “你一点儿理由都没有！”玛丽反驳，一边收拾起活计，一边朝门口走去，“我嫁给萨克维尔·博纳姆先生的心思，比起我跟主教私奔的心思来，半分不多！这念头荒唐得——连想一想都可笑！”
 
@@ -6224,13 +6266,13 @@ Mary hesitated. She continued to regard Bryce steadily, and Bryce did not like t
 ===Chinese===
 玛丽一见彭伯顿·布赖斯走近——此人正是她最不想见到的人——头一个本能便是退到屋子后头，差遣客厅女仆到门口去回说女主人不在家。可她近来已渐渐领教了布赖斯那股异乎寻常的锲而不舍——但凡他盯上了什么，便死咬住不放；她暗想，这回若是把他打发走了，他必定还会一而再、再而三地登门，直到弄到他所要的东西方才罢休。于是又略一思忖，她便径自走出了前门，在花园里斩钉截铁地迎上了他。
 
-"兰斯福德医生不在家，"她说，口吻几乎不必这般生硬。"他出门了，要到晚上才回来。"
+“兰斯福德医生不在家，”她说，口吻几乎不必这般生硬。“他出门了，要到晚上才回来。”
 
-"我不是来找他的，"布赖斯答得同样生硬。"我是来找你的。"
+“我不是来找他的，”布赖斯答得同样生硬。“我是来找你的。”
 
 玛丽迟疑了一下。她仍旧目不转睛地端详着布赖斯，而布赖斯却很不喜欢她打量他的那副神气。他赶紧抢在她离开或是下逐客令之前开了口。
 
-"你最好给我几分钟，"他说，话音里透出一丝警告的味道。"我此来是为你着想——或者说是为兰斯福德着想。我不妨直说了吧，兰斯福德正处在严重而迫在眉睫的危险之中！这是实情。"
+“你最好给我几分钟，”他说，话音里透出一丝警告的味道。“我此来是为你着想——或者说是为兰斯福德着想。我不妨直说了吧，兰斯福德正处在严重而迫在眉睫的危险之中！这是实情。”
 
 ===Original===
 "Danger of what?" she demanded.
@@ -6242,13 +6284,13 @@ Mary stood before him on the path, hesitating. She knew enough to know that Bryc
 "But if that's so," she said at last, "what's the good of coming to me? I can't do anything!"
 
 ===Chinese===
-"什么危险？"她追问。
+“什么危险？”她追问。
 
-"被捕——立即被捕！"布赖斯答道。"我跟你说的是实话。他大概今晚一回来就会被捕。这绝非凭空臆想——我说的都是我确切知道的事。说来也怪——我不知不觉便卷进了这些案子，绝非我自己招惹的，可幕后的种种我都知道。要是让人知道我在向你泄密，我可要吃不了兜着走。可是，我要提醒你！"
+“被捕——立即被捕！”布赖斯答道。“我跟你说的是实话。他大概今晚一回来就会被捕。这绝非凭空臆想——我说的都是我确切知道的事。说来也怪——我不知不觉便卷进了这些案子，绝非我自己招惹的，可幕后的种种我都知道。要是让人知道我在向你泄密，我可要吃不了兜着走。可是，我要提醒你！”
 
 玛丽在小径上站着，面对着他，犹疑不定。她知道得够多了，足以判断布赖斯说的是某种实情：他显然掺和进了近来的种种谜案之中，而他话音里那股确凿无疑的笃定也打动了她。忽然间，她眼前浮现出兰斯福德被捕的景象——被拖进牢狱去面对一桩残酷的指控，那种羞辱与耻辱——她愈发犹豫起来。
 
-"可即便如此，"她终于说道，"你来找我又有何用？我什么都做不了！"
+“可即便如此，”她终于说道，“你来找我又有何用？我什么都做不了！”
 
 ===Original===
 "I can!" said Bryce significantly. "I know more—much more—than the police know—more than anybody knows. I can save Ransford. Understand that!"
@@ -6262,15 +6304,15 @@ Mary glanced at an open summerhouse which stood beneath the beech trees on one s
 "Well—" she said.
 
 ===Chinese===
-"我能！"布赖斯意味深长地说。"我知道的比警方多——多得多——比任何人知道的都多。我能救兰斯福德。你记住这一点！"
+“我能！”布赖斯意味深长地说。“我知道的比警方多——多得多——比任何人知道的都多。我能救兰斯福德。你记住这一点！”
 
-"那你现在想怎样？"她问。
+“那你现在想怎样？”她问。
 
-"跟你谈谈——把事情的来龙去脉告诉你，"布赖斯答道。"这有什么不好呢？让你看清事情是怎么回事，然后再让你瞧瞧我能怎样把一切摆平。"
+“跟你谈谈——把事情的来龙去脉告诉你，”布赖斯答道。“这有什么不好呢？让你看清事情是怎么回事，然后再让你瞧瞧我能怎样把一切摆平。”
 
 玛丽瞟了一眼花园一侧山毛榉树下那座敞着门的凉亭。她朝那边走去，在里头坐下，布赖斯跟着她，也在一旁落座。
 
-"好吧——"她说。
+“好吧——”她说。
 
 ===Original===
 Bryce realized that his moment had arrived. He paused, endeavouring to remember the careful preparations he had made for putting his case. Somehow, he was not so clear as to his line of attack as he had been ten minutes previously—he realized that he had to deal with a young woman who was not likely to be taken in nor easily deceived. And suddenly he plunged into what he felt to be the thick of things.
@@ -6286,13 +6328,13 @@ Mary, who had carried her work into the garden, had now resumed it, and as Bryce
 ===Chinese===
 布赖斯意识到，他的时机到了。他停了停，竭力回想着自己为陈述此案而精心准备的那一套说辞。不知怎的，他此刻对进攻路线已不似十分钟前那般胸有成竹——他意识到，面前这个年轻女子未必那么容易上当受骗。于是他索性一头扎进他自认为是事情要害的地方。
 
-"无论你，还是兰斯福德——无论你们俩知不知道，或者你们当中哪一个知不知道，"他说，"自打科利肖那桩事之后，警方就一直在盯兰斯福德！是暗地里查的，你懂吧。米钦顿从那时起便一直在掘地三尺，近来他还找了个伦敦的侦探来帮忙。"
+“无论你，还是兰斯福德——无论你们俩知不知道，或者你们当中哪一个知不知道，”他说，“自打科利肖那桩事之后，警方就一直在盯兰斯福德！是暗地里查的，你懂吧。米钦顿从那时起便一直在掘地三尺，近来他还找了个伦敦的侦探来帮忙。”
 
 玛丽原本就把针线活带到了花园里，此时又拿了起来；布赖斯一开口说话，她便俯下身去，埋头一针一针地缝着。
 
-"然后呢？"她说。
+“然后呢？”她说。
 
-"你听着！"布赖斯接着说。"你难道从没觉得——一定觉得过的！——兰斯福德身上有相当大的蹊跷？不管你觉没觉得，蹊跷是确确实实在那儿的，而且深深触动了警方。那是与他有关的谜——早在——很久以前——他来这儿之前就存在了。而且，多少跟布雷登那个人有些牵连。不是近来才有的事——而是好些年前的事。警方自然想查清那到底是什么。"
+“你听着！”布赖斯接着说。“你难道从没觉得——一定觉得过的！——兰斯福德身上有相当大的蹊跷？不管你觉没觉得，蹊跷是确确实实在那儿的，而且深深触动了警方。那是与他有关的谜——早在——很久以前——他来这儿之前就存在了。而且，多少跟布雷登那个人有些牵连。不是近来才有的事——而是好些年前的事。警方自然想查清那到底是什么。”
 
 ===Original===
 "What have they found out?" asked Mary quietly.
@@ -6308,17 +6350,17 @@ Bryce hesitated a moment. He had a suspicion that this self-possessed young woma
 "Vague!" murmured Mary. "Extremely vague!"
 
 ===Chinese===
-"他们查出了什么？"玛丽平静地问。
+“他们查出了什么？”玛丽平静地问。
 
-"这个我可不便透露，"布赖斯答道。"但有一层我可以告诉你——米钦顿和那个伦敦来的人都知道，多年前兰斯福德和布雷登之间有过往来。"
+“这个我可不便透露，”布赖斯答道。“但有一层我可以告诉你——米钦顿和那个伦敦来的人都知道，多年前兰斯福德和布雷登之间有过往来。”
 
-"多少年前？"玛丽打断道。
+“多少年前？”玛丽打断道。
 
 布赖斯迟疑了片刻。他暗自怀疑，这个沉着镇定的年轻女子处事之从容远超他的预料，她知道的东西说不定比他以为的要多得多。自从在凉亭里坐下，他一直在留意她的手指；他那双锐利的眼睛看出，那双手稳稳当当，和树梢之上大教堂的尖塔一样纹丝不动——他由此知道，她既不害怕，也不焦急。
 
-"嗳，这个嘛——十七到二十年前，"他答道。"大约那个时候。我说了，有过来往，而且那种来往的性质足以表明：布雷登若是再度出现在兰斯福德如今的生活舞台上，对兰斯福德而言将是极度难堪、极不受欢迎的事。"
+“嗳，这个嘛——十七到二十年前，”他答道。“大约那个时候。我说了，有过来往，而且那种来往的性质足以表明：布雷登若是再度出现在兰斯福德如今的生活舞台上，对兰斯福德而言将是极度难堪、极不受欢迎的事。”
 
-"含糊其辞！"玛丽低声道。"含糊之极！"
+“含糊其辞！”玛丽低声道。“含糊之极！”
 
 ===Original===
 "But quite enough," retorted Bryce, "to give the police the suggestion of motive. I tell you the police know quite enough to know that Braden was, of all men in the world, the last man Ransford desired to see cross his path again. And—on that morning on which the Paradise affair occurred—Braden did cross his path. Therefore, in the conventional police way of thinking and looking at things, there's motive."
@@ -6334,17 +6376,18 @@ Bryce arrived here at one of his critical stages, and he paused a moment in orde
 "They've found out something—perhaps a good deal—about what happened between Braden and Ransford some years ago," replied Bryce. "And their theory is—if you want to know the truth—that Ransford ran away with Braden's wife, and that Braden had been looking for him ever since."
 
 ===Chinese===
-"可也绰绰有余了，"布赖斯反驳道，"足以让警方嗅出作案动机的味道。我告诉你，警方知道得够多了，他们清楚布雷登是世界上所有男人当中，兰斯福德最不愿再在路上撞见的一个。而——就在'乐园'那桩事发生的那天早上——布雷登偏偏就撞上了他。因此，按警方那套惯常的思路和看法，动机是现成的。"
 
-"什么动机？"玛丽问。
+“可也绰绰有余了，”布赖斯反驳道，“足以让警方嗅出作案动机的味道。我告诉你，警方知道得够多了，他们清楚布雷登是世界上所有男人当中，兰斯福德最不愿再在路上撞见的一个。而——就在“乐园”那桩事发生的那天早上——布雷登偏偏就撞上了他。因此，按警方那套惯常的思路和看法，动机是现成的。”
+
+“什么动机？”玛丽问。
 
 布赖斯在此处又到了一个要紧的关口，他顿了顿，字斟句酌起来。
 
-"你可别产生什么错误的念头或印象，"他终于说道。"我不是在指控兰斯福德什么。我不过是把我所知警方所想、以及他们正要控告他的事告诉你罢了。直说了吧——谋杀。他们说他有杀害布雷登的动机——而对他们来说，动机就是一切。那似乎是他们头一个想到的事；他们头一个自问的问题。'这个人为什么要杀那个人？'——你明白吧！'他有什么动机？——这才是关键。'他们认为——米钦顿和那个伦敦来的人这号角色——兰斯福德在他们碰面时，确实有除掉布雷登的动机。"
+“你可别产生什么错误的念头或印象，”他终于说道。“我不是在指控兰斯福德什么。我不过是把我所知警方所想、以及他们正要控告他的事告诉你罢了。直说了吧——谋杀。他们说他有杀害布雷登的动机——而对他们来说，动机就是一切。那似乎是他们头一个想到的事；他们头一个自问的问题。‘这个人为什么要杀那个人？’——你明白吧！‘他有什么动机？——这才是关键。’他们认为——米钦顿和那个伦敦来的人这号角色——兰斯福德在他们碰面时，确实有除掉布雷登的动机。”
 
-"那动机是什么？"玛丽问。
+“那动机是什么？”玛丽问。
 
-"他们查到了一些——也许查到了不少——关于几年前布雷登和兰斯福德之间所发生的事，"布赖斯答道。"而他们的推论是——你要是想知道真相的话——兰斯福德当年拐走了布雷登的妻子，而布雷登此后便一直在找他。"
+“他们查到了一些——也许查到了不少——关于几年前布雷登和兰斯福德之间所发生的事，”布赖斯答道。“而他们的推论是——你要是想知道真相的话——兰斯福德当年拐走了布雷登的妻子，而布雷登此后便一直在找他。”
 
 ===Original===
 Bryce had kept his eyes on Mary's hands, and now at last he saw the girl's fingers tremble. But her voice was steady enough when she spoke.
@@ -6360,11 +6403,11 @@ Bryce disliked that ready retort. He was beginning to feel that he was being met
 ===Chinese===
 布赖斯一直盯着玛丽的手，此刻终于看见姑娘的手指颤抖了一下。但她开口时，声音却足够平稳。
 
-"这只是他们的臆测呢，还是有什么事实根据？"她问。
+“这只是他们的臆测呢，还是有什么事实根据？”她问。
 
-"他们的全部秘密我并不尽知，"布赖斯答道，"但我听到的已足够让我明白，他们所依据的，是确凿无疑的事实基础。比方说，我确切无疑地知道，布雷登和兰斯福德多年前是莫逆之交，布雷登娶的正是兰斯福德曾想娶的姑娘；几年之后，布雷登的妻子忽然离他而去，莫名其妙地消失了，而与此同时，兰斯福德也同样莫名其妙地失踪了。警方对此全都一清二楚。由此能得出什么推论呢？任何人——比方说你自己——会得出什么推论？"
+“他们的全部秘密我并不尽知，”布赖斯答道，“但我听到的已足够让我明白，他们所依据的，是确凿无疑的事实基础。比方说，我确切无疑地知道，布雷登和兰斯福德多年前是莫逆之交，布雷登娶的正是兰斯福德曾想娶的姑娘；几年之后，布雷登的妻子忽然离他而去，莫名其妙地消失了，而与此同时，兰斯福德也同样莫名其妙地失踪了。警方对此全都一清二楚。由此能得出什么推论呢？任何人——比方说你自己——会得出什么推论？”
 
-"什么推论也不下，除非等我听了兰斯福德医生怎么说，"玛丽答道。
+“什么推论也不下，除非等我听了兰斯福德医生怎么说，”玛丽答道。
 
 布赖斯很不满意这句利落的回击。他开始感到，自己正遇到一股比他更加强大的力量。
 
@@ -6378,11 +6421,11 @@ Bryce disliked that ready retort. He was beginning to feel that he was being met
 Mary made no immediate answer, and Bryce sat watching her. Somehow—he was at a loss to explain it to himself—things were not going as he had expected. He had confidently believed that the girl would be frightened, scared, upset, ready to do anything that he asked or suggested. But she was plainly not frightened. And the fingers which busied themselves with the fancywork had become steady again, and her voice had been steady all along.
 
 ===Chinese===
-"话是这么说，"他道，"换了我，我也未必不会这样做。可我不过是在解释警方的立场，让你看清由此可能滋生的危险。据我所知，警方的推论是这样的：兰斯福德多年前对布雷登做了一件亏心事，而布雷登一旦找到他，定要发誓报仇。种种情势使布雷登一时无法紧追不舍地寻觅他；最终他们却在这里偶然相遇了。在这一层上警方尚无定论。一种说法是：双方发生了口角、动了拳头、扭打起来，布雷登在混乱中丧了命；另一种说法是：兰斯福德蓄意把布雷登带到回廊层，然后把他从那扇敞开的门口推了下去——"
+“话是这么说，”他道，“换了我，我也未必不会这样做。可我不过是在解释警方的立场，让你看清由此可能滋生的危险。据我所知，警方的推论是这样的：兰斯福德多年前对布雷登做了一件亏心事，而布雷登一旦找到他，定要发誓报仇。种种情势使布雷登一时无法紧追不舍地寻觅他；最终他们却在这里偶然相遇了。在这一层上警方尚无定论。一种说法是：双方发生了口角、动了拳头、扭打起来，布雷登在混乱中丧了命；另一种说法是：兰斯福德蓄意把布雷登带到回廊层，然后把他从那扇敞开的门口推了下去——”
 
-"这，"玛丽说道，语气近乎嘲讽，"听起来如此合理，我倒觉得除了你所说的那类人，谁也不会生出这种念头！任何一个稍有头脑的人都不会相信上一分一秒！"
+“这，”玛丽说道，语气近乎嘲讽，“听起来如此合理，我倒觉得除了你所说的那类人，谁也不会生出这种念头！任何一个稍有头脑的人都不会相信上一分一秒！”
 
-"一些头脑明白、讲求常识的人偏偏就信了！"布赖斯反驳道。"因为这事并非不可能。可我再说一遍，我不过是转述罢了。当然，其余的事便由此衍生。警方推断科利肖目睹了布雷登死在兰斯福德手上，兰斯福德后来得知科利肖知道此事，便不动声色地除了科利肖。他们正是凭着这一切在推进，而且还要继续推进下去。别问我他们是对是错！我不过是把自己知道的告诉你，好让你看清兰斯福德处境之险。"
+“一些头脑明白、讲求常识的人偏偏就信了！”布赖斯反驳道。“因为这事并非不可能。可我再说一遍，我不过是转述罢了。当然，其余的事便由此衍生。警方推断科利肖目睹了布雷登死在兰斯福德手上，兰斯福德后来得知科利肖知道此事，便不动声色地除了科利肖。他们正是凭着这一切在推进，而且还要继续推进下去。别问我他们是对是错！我不过是把自己知道的告诉你，好让你看清兰斯福德处境之险。”
 
 玛丽没有立刻作答，布赖斯坐在那儿打量着她。不知怎的——他自己也说不清楚——事情并不如他所预料的那般发展。他本笃定地以为这姑娘会被吓住、惶恐不安、方寸大乱，对他提出的任何要求或建议都会言听计从。可她分明并不害怕。那双忙着做针线活的手指又恢复了平稳，而她的声音自始至终都是稳稳的。
 
@@ -6396,13 +6439,13 @@ Mary suddenly turned on him with a flash of the eye which might have warned Bryc
 "And what have you learnt that makes you come here and tell me all this?" she exclaimed. "Do you think I'm a simpleton, Dr. Bryce? You set out by saying that Dr. Ransford is in danger from the police, and that you know more—much more than the police! what does that mean? Shall I tell you? It means that you—you!—know that the police are wrong, and that if you like you can prove to them that they are wrong! Now, then isn't that so?"
 
 ===Chinese===
-"请问，"她忽然开口，话音里带着一丝讥讽的抑扬——布赖斯立刻便察觉了——"请问，你——既不是警察，又不是侦探！——是怎么知道这一切的？你何时被米钦顿和那个神秘的伦敦来的人引为心腹了？"
+“请问，”她忽然开口，话音里带着一丝讥讽的抑扬——布赖斯立刻便察觉了——“请问，你——既不是警察，又不是侦探！——是怎么知道这一切的？你何时被米钦顿和那个神秘的伦敦来的人引为心腹了？”
 
-"你和我一样清楚，我是被硬拽进这个案子里的，并非出于自愿，"布赖斯几乎是闷闷不乐地答道。"布雷登出事时是我被叫去的——我亲眼看着他咽气的。科利肖的尸体也是我发现的。我当然被卷了进去，想躲也躲不掉，不得不跟警方打了许许多多交道，自然也就知道了些事情。"
+“你和我一样清楚，我是被硬拽进这个案子里的，并非出于自愿，”布赖斯几乎是闷闷不乐地答道。“布雷登出事时是我被叫去的——我亲眼看着他咽气的。科利肖的尸体也是我发现的。我当然被卷了进去，想躲也躲不掉，不得不跟警方打了许许多多交道，自然也就知道了些事情。”
 
 玛丽忽然转过身来逼视着他，眼中一道锋芒闪过——这本该让布赖斯明白，他此番图谋的主旨已彻底落空。
 
-"那你究竟知道了什么，才跑到这儿来把这一切都告诉我？"她大声道，"你以为我是傻子吗，布赖斯医生？你一上来就说兰斯福德医生正遭警方威胁，而你知道的比警方多——多得多！这是什么意思？要我来告诉你吗？意思就是：你——就是你！——明知道警方搞错了，而且只要你愿意，就能向他们证明他们错了！怎么样，难道不是这样吗？"
+“那你究竟知道了什么，才跑到这儿来把这一切都告诉我？”她大声道，“你以为我是傻子吗，布赖斯医生？你一上来就说兰斯福德医生正遭警方威胁，而你知道的比警方多——多得多！这是什么意思？要我来告诉你吗？意思就是：你——就是你！——明知道警方搞错了，而且只要你愿意，就能向他们证明他们错了！怎么样，难道不是这样吗？”
 
 ===Original===
 "I am in possession of certain facts," began Bryce. "I—"
@@ -6416,13 +6459,13 @@ Mary stopped him with a look.
 Mary gave him another look and dropping her needlework continued to watch him steadily.
 
 ===Chinese===
-"我确实掌握了一些事实，"布赖斯开口道。"我——"
+“我确实掌握了一些事实，”布赖斯开口道。“我——”
 
 玛丽一个眼神便止住了他。
 
-"该我了！"她说。"你掌握了一些事实。那么，难道不是实情吗——你所掌握的那些事实，足以向你证明兰斯福德医生跟我一样清白无辜？你想骗我是没用的！难道不是这样吗？"
+“该我了！”她说。“你掌握了一些事实。那么，难道不是实情吗——你所掌握的那些事实，足以向你证明兰斯福德医生跟我一样清白无辜？你想骗我是没用的！难道不是这样吗？”
 
-"我确实能把警方从他身上引开，"布赖斯承认道，他正越来越不自在。"我可以转移——"
+“我确实能把警方从他身上引开，”布赖斯承认道，他正越来越不自在。“我可以转移——”
 
 玛丽又看了他一眼，放下针线活，继续目不转睛地盯着他。
 
@@ -6440,15 +6483,15 @@ Mary gave him another look and dropping her needlework continued to watch him st
 Bryce had risen to his feet when Mary rose, and he now stood staring at her. Ever since his boyhood he had laughed and sneered at the mere idea of the finer feelings—he believed that every man has his price—and that honesty and honour are things useful as terms but of no real existence. And now he was wondering—really wondering—if this girl meant the things she said: if she really felt a mental loathing of such minds and purposes as he knew his own were, or if it were merely acting on her part. Before he could speak she turned on him again more fiercely than before.
 
 ===Chinese===
-"你自认是个正人君子吗？"她平静地问。"或者我们抛开这个词不谈。你自认哪怕还算得上是个像样的正派之人吗？因为你要是自认的话，你怎么有这般的厚颜无耻——不止如此，简直是放肆！——明知道警方搞错了、而你又能够——用你自己的说法，也就是你那种说法——把他们从错误的轨道上引开，居然还跑到这里来跟我说这些？你到底是个什么东西？你想不想用大白话听一听我对你的看法？"
+“你自认是个正人君子吗？”她平静地问。“或者我们抛开这个词不谈。你自认哪怕还算得上是个像样的正派之人吗？因为你要是自认的话，你怎么有这般的厚颜无耻——不止如此，简直是放肆！——明知道警方搞错了、而你又能够——用你自己的说法，也就是你那种说法——把他们从错误的轨道上引开，居然还跑到这里来跟我说这些？你到底是个什么东西？你想不想用大白话听一听我对你的看法？”
 
-"不管怎样，你倒是急不可耐地想说，"布赖斯回嘴道。
+“不管怎样，你倒是急不可耐地想说，”布赖斯回嘴道。
 
-"我就说，而且说不定这就能了结这一切了，"玛丽答道。"如果你掌握了任何能够证明兰斯福德医生清白的证据，却蓄意加以隐瞒，那你便是恶劣的、邪恶的、卑鄙的、残忍的，根本不配与任何正派之人来往！而且，"她一边拾起活计站起身来，一边补了一句，"你也休想再同我往来！"
+“我就说，而且说不定这就能了结这一切了，”玛丽答道。“如果你掌握了任何能够证明兰斯福德医生清白的证据，却蓄意加以隐瞒，那你便是恶劣的、邪恶的、卑鄙的、残忍的，根本不配与任何正派之人来往！而且，”她一边拾起活计站起身来，一边补了一句，“你也休想再同我往来！”
 
-"且慢！"布赖斯说。他意识到自己不知怎的把一手牌打得一塌糊涂，他想再寻个突破口。"你完全误会我了！我从未说过——从未暗示过——我不肯救兰斯福德。"
+“且慢！”布赖斯说。他意识到自己不知怎的把一手牌打得一塌糊涂，他想再寻个突破口。“你完全误会我了！我从未说过——从未暗示过——我不肯救兰斯福德。”
 
-"那么，若有此必要——我不承认有——你便承认你是能救他的了？"她尖锐地追问。"果然不出我所料。那么，你要算个诚实之人，一个多少还有些荣誉感的人，为什么不立刻就去救！任何一个有我刚才所说的那种品格的人，都会毫不犹豫的。可你——你！——你跑来——空谈！好像这是一场游戏似的！布赖斯医生，你让我恶心——从精神上、道德上让我恶心。"
+“那么，若有此必要——我不承认有——你便承认你是能救他的了？”她尖锐地追问。“果然不出我所料。那么，你要算个诚实之人，一个多少还有些荣誉感的人，为什么不立刻就去救！任何一个有我刚才所说的那种品格的人，都会毫不犹豫的。可你——你！——你跑来——空谈！好像这是一场游戏似的！布赖斯医生，你让我恶心——从精神上、道德上让我恶心。”
 
 布赖斯在玛丽起身时也跟着站了起来，此刻怔怔地盯着她。自少年时代起，他便对所谓高尚情操一笑置之、嗤之以鼻——他信奉的是：每个人都有他的价码——诚实与荣誉不过是些好听的字眼，全无半分真实的存在。可此刻他不禁纳闷——当真纳闷——这姑娘说的是不是肺腑之言：她是否当真对像他自知的那样的心思和图谋怀着一种发自心底的憎恶，抑或不过是在她那一方做戏罢了。他还来不及开口，她又比先前更加凌厉地转向了他。
 
@@ -6464,13 +6507,13 @@ Bryce made no answer. He had listened, with an attempt at a smile, to all this f
 Without a word, Bryce snatched up his hat from the table of the summerhouse, and went swiftly away—a new scheme, a new idea in his mind.
 
 ===Chinese===
-"要不要我再用大白话告诉你一件事？"她问。"你显然对女人知之甚少——简直少得可怜——倘若你对女人有任何了解的话！——而且你显然不把她们的心智才具放在眼里。让我告诉你，我可不像你以为的那么蠢！你今天下午上这儿来，是要跟我做一桩交易！你碰巧知道我是多么敬重我的监护人，知道为了他对我和我弟弟的悉心照料，我欠他多大的恩情。你便想拿这个来要挟！你以为你能跟我做一桩买卖：由你来救兰斯福德医生，而报酬——就是得到我！你不敢否认。布赖斯医生——我看透你了！"
+“要不要我再用大白话告诉你一件事？”她问。“你显然对女人知之甚少——简直少得可怜——倘若你对女人有任何了解的话！——而且你显然不把她们的心智才具放在眼里。让我告诉你，我可不像你以为的那么蠢！你今天下午上这儿来，是要跟我做一桩交易！你碰巧知道我是多么敬重我的监护人，知道为了他对我和我弟弟的悉心照料，我欠他多大的恩情。你便想拿这个来要挟！你以为你能跟我做一桩买卖：由你来救兰斯福德医生，而报酬——就是得到我！你不敢否认。布赖斯医生——我看透你了！”
 
-"不管怎样，我可从没说过这话，"布赖斯答道。
+“不管怎样，我可从没说过这话，”布赖斯答道。
 
-"我再说一遍，我不是傻子！"玛丽高声道。"我早就看透你了。而你失败了！你说的话一点儿也吓不倒我。就算警方逮捕了兰斯福德医生，兰斯福德医生也知道怎样为自己辩护。而你根本就不是替他担心！你自己心里清楚。就算他明天就被绞死，对你来说也无关痛痒，因为你恨他。可你当心你自己！像你这般欺诈、算计、密谋、筹谋的人，到头来绝没有好下场。当心你自己！当心那命运之轮兜转一圈又转回到你头上。现在，劳驾，你走吧，以后再也别胆敢靠近我！"
+“我再说一遍，我不是傻子！”玛丽高声道。“我早就看透你了。而你失败了！你说的话一点儿也吓不倒我。就算警方逮捕了兰斯福德医生，兰斯福德医生也知道怎样为自己辩护。而你根本就不是替他担心！你自己心里清楚。就算他明天就被绞死，对你来说也无关痛痒，因为你恨他。可你当心你自己！像你这般欺诈、算计、密谋、筹谋的人，到头来绝没有好下场。当心你自己！当心那命运之轮兜转一圈又转回到你头上。现在，劳驾，你走吧，以后再也别胆敢靠近我！”
 
-布赖斯没有答话。他强作笑意，听完了这一番激烈的义愤之词；可就在玛丽说出最后那几句话时，他忽然注意到了一件事，将他的注意力从她和那些话上引开了。透过兰斯福德家花园篱笆的一个缺口，他能望见对面教堂区里福利奥特家那扇通向花园的门。就在那一刻，门里走出了福利奥特本人，正与格拉斯代尔（Glassdale）说着话！
+布赖斯没有答话。他强作笑意，听完了这一番激烈的义愤之词；可就在玛丽说出最后那几句话时，他忽然注意到了一件事，将他的注意力从她和那些话上引开了。透过兰斯福德家花园篱笆的一个缺口，他能望见对面教堂区里福利奥特家那扇通向花园的门。就在那一刻，门里走出了福利奥特本人，正与格拉斯代尔说着话！
 
 布赖斯一言不发，一把从凉亭桌上抓起帽子，快步离去——一个崭新的图谋、一个崭新的念头，已在他心中成形。
 
@@ -6486,7 +6529,7 @@ He pointed to a copy of the weekly newspaper, lying on his desk, and to a formal
 “The same,” he answered. “But I didn’t call here on that matter﻿—though what I did call about is certainly relative to it. You’ve offered a reward for any information that would lead to the solution of that mystery about Braden﻿—and the other man, Collishaw.”
 
 ===Chinese===
-布赖斯在萨克森斯蒂德纹章旅馆与格拉斯代尔分手之后，过了半个钟头，格拉斯代尔才动身前往赖彻斯特；这一路骑马穿过乡野，他一路琢磨着布赖斯交给他的那两张传单各有几分分量。一张宣布悬赏五百英镑，征求有关布雷登—科利肖案的线索；另一张则悬赏一千英镑。两道悬赏并存，他心里觉得颇为蹊跷——这分明在暗示，在这桩案子里陷得极深的，不止一人。可那些人究竟是谁呢？——传单上对此没有半点交代，两张各自由赖彻斯特的律师署名。格拉斯代尔一抵达这座古城，便径直奔其中一位而去——他选中了悬赏数目更大的那位。不多时，他便被领到一个模样精明的人跟前；这位先生已由仆人通报过客人的姓名，此刻正带着再明显不过的好奇打量着格拉斯代尔。
+布赖斯在萨克森斯蒂德纹章旅馆与格拉斯代尔分手之后，过了半个钟头，格拉斯代尔才动身前往赖彻斯特；这一路乘车穿过乡野，他一路琢磨着布赖斯交给他的那两张传单各有几分分量。一张宣布悬赏五百英镑，征求有关布雷登—科利肖案的线索；另一张则悬赏一千英镑。两道悬赏并存，他心里觉得颇为蹊跷——这分明在暗示，在这桩案子里陷得极深的，不止一人。可那些人究竟是谁呢？——传单上对此没有半点交代，两张各自由赖彻斯特的律师署名。格拉斯代尔一抵达这座古城，便径直奔其中一位而去——他选中了悬赏数目更大的那位。不多时，他便被领到一个模样精明的人跟前；这位先生已由仆人通报过客人的姓名，此刻正带着再明显不过的好奇打量着格拉斯代尔。
 
 “格拉斯代尔先生？”他探询地问，来客已在一把让出来的椅子上落座，“您莫非就是那位与昨夜那桩奇案牵扯在一起、被提到名字的格拉斯代尔先生？”
 
@@ -6556,11 +6599,12 @@ The solicitor smiled again.
 “Wise man!” observed Glassdale. “That’s just what I feel about it. It’s a mistake to share secrets with more than one person.”
 
 ===Chinese===
+
 “我所能提供的任何线索，”他说，“我只肯讲给本人——当事的本主儿听。从我亲眼所见、亲耳所闻的这一切来看，这事水面底下大有文章。我能讲出一些东西。约翰·布雷登——他当然就是约翰·布雷克——我同他相识多年，交情匪浅。自然，我是他的心腹之交。”
 
 “您是说，比萨克森斯蒂德的珠宝还多？”律师问。
 
-“比那还多，”格拉斯代尔表示赞同，“是些私事。这桩赖彻斯特「乐园」案，我能为它拨开几分迷雾——几分！——这一点我毫不怀疑。可是，正如我方才所说，我只同本主打交道。比方说，我就不会告诉您——尽管您是本主的律师。”
+“比那还多，”格拉斯代尔表示赞同，“是些私事。这桩赖彻斯特“乐园”案，我能为它拨开几分迷雾——几分！——这一点我毫不怀疑。可是，正如我方才所说，我只同本主打交道。比方说，我就不会告诉您——尽管您是本主的律师。”
 
 律师又笑了一笑。
 
@@ -6862,13 +6906,14 @@ Glassdale leaned a little nearer to his companion on the rose-screened bench.
 He walked with Glassdale to the garden door, and stood there watching his visitor go away up the side of the high wall until he turned into the path across Paradise. And then, as Folliot was retreating to his roses, he saw Bryce coming over the Close﻿—and Bryce beckoned to him.
 
 ===Chinese===
+
 格拉斯代尔在那条被玫瑰花遮掩的长凳上，把身子朝同伴凑近了些。
 
 “他说过——对我说的！”他悄声道，“一个叫福尔基纳·雷，另一个叫弗拉德。这够了吗？”
 
 “我看您今儿晚上还是来见我一趟的好，”福利奥特答道，“天擦黑的时候，到那扇门那儿来——我在那儿等您。我这些玫瑰养得不错吧，啊？”他们站起身时，他又接着说，“我一门心思全扑在它们上头。”
 
-他陪着格拉斯代尔走到花园门口，站在那儿看着来客沿高墙根那条道走远，直到他拐上了横穿「乐园」的小径。而这时，福利奥特正要转身回到他的玫瑰那里去，一眼瞧见布赖斯正穿过教堂区朝这边走来——布赖斯朝他招了招手。
+他陪着格拉斯代尔走到花园门口，站在那儿看着来客沿高墙根那条道走远，直到他拐上了横穿“乐园”的小径。而这时，福利奥特正要转身回到他的玫瑰那里去，一眼瞧见布赖斯正穿过教堂区朝这边走来——布赖斯朝他招了招手。
 
 ## XXV — The Old Well House / 第二十五章　老井屋
 
@@ -6882,7 +6927,7 @@ Without replying in words to this suggestion, Folliot led the way through his ro
 “Quiet enough in here, doctor,” he observed. “You’ve never seen this place—bit of a fancy of mine.”
 
 ===Chinese===
-布赖斯匆匆赶上前去时，福利奥特正站在自家花园门口，双手插在外套后摆底下——活脱脱一幅慈善而悠闲的绅士画像，无所事事，倒也乐意把自己的时间分给任何人。他像先前瞟格拉斯代尔（Glassdale）那样瞟了布赖斯一眼——目光越过眼镜上方，那神情里不过带着几分淡淡的探究。可要是布赖斯没那么激动，他本会察觉：福利奥特招呼他进花园时，一双眼睛已飞快地扫过整个教堂区（the Close），确信四下无人、布赖斯的进来并未被人瞧见。除了一道大门附近那些高高的榆树下有一两个孩子在玩耍，远处的小径上有一个教士模样的人踱着步，偌大的教堂区再无半个人影。而福利奥特那大花园的这一头，同样也空无一人。
+布赖斯匆匆赶上前去时，福利奥特正站在自家花园门口，双手插在外套后摆底下——活脱脱一幅慈善而悠闲的绅士画像，无所事事，倒也乐意把自己的时间分给任何人。他像先前瞟格拉斯代尔那样瞟了布赖斯一眼——目光越过眼镜上方，那神情里不过带着几分淡淡的探究。可要是布赖斯没那么激动，他本会察觉：福利奥特招呼他进花园时，一双眼睛已飞快地扫过整个教堂区，确信四下无人、布赖斯的进来并未被人瞧见。除了一道大门附近那些高高的榆树下有一两个孩子在玩耍，远处的小径上有一个教士模样的人踱着步，偌大的教堂区再无半个人影。而福利奥特那大花园的这一头，同样也空无一人。
 
 布赖斯趁福利奥特关上院门、拐上一条通往更为幽僻之处的小径时说道：“我想跟你谈几句。私下谈谈。找个清静的地方吧。”
 
@@ -6958,13 +7003,14 @@ Bryce, who would have cheerfully hobnobbed with a man whom he was about to condu
 “I mean about recent matters,” replied Bryce. “I’ve interested myself in them—for reasons of my own. Ever since Braden was found at the foot of those stairs in Paradise, and I was fetched to him, I’ve interested myself. And—I’ve discovered a great deal—more, much more than’s known to anybody.”
 
 ===Chinese===
+
 布赖斯这个人，哪怕是要把一个人送上绞架，也能同他亲热地碰杯对饮；他端起杯子，喝了一口。
 
 “相当不少，”他放下杯子答道，“实话说——我正是来告诉您这个的！——我对每一件事，都知道得相当不少。”
 
 “这个词可太宽了！”福利奥特说道，“我猜总该有几分限定吧。你说的——每一件事，指的是什么？”
 
-“我是说最近那些事，”布赖斯答道，“我对此生了兴趣——出于我自己的缘故。自从布雷登被发现摔在「乐园」那道楼梯底下、而我被人叫去救他那天起，我就一直在留心。而且——我发现了很多——比任何别人所知道的都多，多得多。”
+“我是说最近那些事，”布赖斯答道，“我对此生了兴趣——出于我自己的缘故。自从布雷登被发现摔在“乐园”那道楼梯底下、而我被人叫去救他那天起，我就一直在留心。而且——我发现了很多——比任何别人所知道的都多，多得多。”
 
 ===Original===
 Folliot threw one leg over the other and began to jog his foot.
@@ -7012,7 +7058,7 @@ He paused there, watching Folliot. But Folliot showed no more than close attenti
 
 “那么，你都知道些什么呢？”他又停了片刻才问。
 
-“我这个人，有几分刨根问底的本事，”布赖斯大着胆子答道，“而且我把这本事练得更精了。我想要弄清布雷登的一切——弄清是谁杀了他——又是为什么。干这种事，你知道的，只有一条路子。你得往回追——追到很远很远——追到最开头的源头。我追了回去——追到布雷登成婚的那段日子。当然，不是作为布雷登——而是作为他真正的身份——约翰·布雷克（John Brake）。那是在莱斯特郡（Leicestershire）巴索普（Barthorpe）附近，一个叫布雷登梅德沃斯（Braden Medworth）的地方。”
+“我这个人，有几分刨根问底的本事，”布赖斯大着胆子答道，“而且我把这本事练得更精了。我想要弄清布雷登的一切——弄清是谁杀了他——又是为什么。干这种事，你知道的，只有一条路子。你得往回追——追到很远很远——追到最开头的源头。我追了回去——追到布雷登成婚的那段日子。当然，不是作为布雷登——而是作为他真正的身份——约翰·布雷克。那是在莱斯特郡巴索普附近，一个叫布雷登梅德沃斯的地方。”
 
 他停在这里，观察着福利奥特。可福利奥特除了凝神细听之外，别无表示，布赖斯便接着说了下去。
 
@@ -7028,7 +7074,7 @@ He paused there, watching Folliot. But Folliot showed no more than close attenti
 
 “你倒不妨说说——要是你知道的话，”福利奥特答道。
 
-“那个下手尤重的，姓雷——福尔基纳·雷（Falkiner Wraye），”布赖斯立刻答道，“另一个人——那个次要些的——弗拉德（Flood）。”
+“那个下手尤重的，姓雷——福尔基纳·雷，”布赖斯立刻答道，“另一个人——那个次要些的——弗拉德。”
 
 ===Original===
 The two men looked quietly at each other for a full moment’s silence. And it was Bryce who first spoke with a ring of confidence in his tone which showed that he knew he had the whip hand.
@@ -7064,7 +7110,7 @@ Bryce hesitated, giving Folliot a searching look. And Folliot nodded solemnly. �
 ===Chinese===
 “还没到那一步，”布赖斯反驳道，“您有点儿弄错了。我纵然有我的价钱，也跟格拉斯代尔想要的不是一路货色。可是在我们谈那类事情之前，我还想再多掌握些情况。听着！咱们打开天窗说亮话。布雷克也好，布雷登也罢，他死了，我才懒得分毫理会；科利肖死了，我也不在乎——一个摔断了脖子，另一个中了毒，我才不放在心上呢——可是，那天早晨布雷克被人从那道门里扔出去的时候，石匠瓦纳看见的那只手，究竟是谁的手？来，说吧！——究竟是谁的？”
 
-“不是我的，小子！”福利奥特笃定地答道。“当真？”
+“不是我的，小子！”福利奥特笃定地答道，“千真万确！”
 
 布赖斯迟疑了一下，用探究的目光审视着福利奥特。福利奥特则郑重其事地点了点头。“我跟你说，不是我的！”他重申道，“这事跟我毫无干系！”
 
@@ -7122,7 +7168,7 @@ Folliot replied with a shrewd glance.
 
 “一个人要是出卖了别人，反倒把自己也给卖了，那他就是个天字第一号的大傻瓜！”他答道，“倘若真有这么另一个人——”
 
-“说得好像必定有这么个人似的！”布赖斯打断他。
+“那还用说，必定有这么个人！”布赖斯打断他。
 
 “那他就稳如泰山了！”福利奥特断言，“休想从我嘴里套出关于他的半个字！”
 
@@ -7370,7 +7416,7 @@ He paused, still looking from one to another of his audience as if entreating th
 
 他停了下来，目光仍在一干听众之间来回逡巡，仿佛在恳求他们相信。
 
-“我是一条活生生的人命在说话，诸位先生！”他忽然迸出声来，“布雷克先生的死，我绝不是心甘情愿插了一手的！我把原原本本的真相告诉你们，你们随时要我起誓，我都愿意。我本来巴不得不说出来，不知有多少回了，要不是——要不是为了雷。起初他不让我说，后来事情越缠越复杂。事情是这样的。那天早上——布雷克先生被发现身亡的那天——我恰好有事要上到高侧窗层下面的那个回廊层去。我猛不防和他打了个照面。他认出了我。而且——我向你们说的是庄严的、千真万确的实话，诸位先生！——他一认出我，便朝我扑了过来，一把抓住了我的胳膊。起先我还没认出他，等他揪住我了，我才认出来。我拼命想甩开他，想让他安静下来；他挣扎着——我不知道他要干什么——他开始喊叫——他竟没有惊动下面教堂里的人，真是奇迹，若不是当时风琴弹得正响，他是一定会被听见的。就在扭打中他脚下一滑——恰好就在那个敞开的门口——我还没来得及拽住他，他便从那豁口处直直地栽了下去，摔了下去！这完完全全是一场意外，诸位先生！我以灵魂起誓，我丝毫没有伤害他的意思。”
+“我是一条活生生的人命在说话，诸位先生！”他忽然迸出声来，“布雷克先生的死，我绝不是心甘情愿插了一手的！我把原原本本的真相告诉你们，你们随时要我起誓，我都愿意。我本来巴不得早点说出来，不知有多少回了，要不是——要不是因为雷。起初他不让我说，后来事情越缠越复杂。事情是这样的。那天早上——布雷克先生被发现身亡的那天——我恰好有事要上到高侧窗层下面的那个回廊层去。我猛不防和他打了个照面。他认出了我。而且——我向你们说的是庄严的、千真万确的实话，诸位先生！——他一认出我，便朝我扑了过来，一把抓住了我的胳膊。起先我还没认出他，等他揪住我了，我才认出来。我拼命想甩开他，想让他安静下来；他挣扎着——我不知道他要干什么——他开始喊叫——他竟没有惊动下面教堂里的人，真是奇迹，若不是当时风琴弹得正响，他是一定会被听见的。就在扭打中他脚下一滑——恰好就在那个敞开的门口——我还没来得及拽住他，他便从那豁口处直直地栽了下去，摔了下去！这完完全全是一场意外，诸位先生！我以灵魂起誓，我丝毫没有伤害他的意思。”
 
 ===Original===
 “And after that?” asked Mitchington, at the end of a brief silence.
@@ -7590,9 +7636,10 @@ He pointed to a sofa near the hearth, and the brother and sister sat down, looki
 “I shall have to tell you some sad things,” he said diffidently. “The only consolation is that it’s all over now, and certain matters are, or can be, cleared and you’ll have no more secrets. Nor shall I! I’ve had to keep this one jealously guarded for seventeen years! And I never thought it could be released as it has been, in this miserable and terrible fashion! But that’s done now, and nothing can help it. And now, to make everything plain, just prepare yourselves to hear something that, at first, sounds very trying. The man whom you’ve heard of as John Braden, who came to his death﻿—by accident, as I now firmly believe﻿—there in Paradise, was, in reality, John Brake﻿—your father!”
 
 ===Chinese===
+
 他指了指壁炉旁的一张沙发，姐弟俩坐了下来，纳罕地望着他。他自己并没有坐下，而是倚着桌沿，低头看着他们。
 
-“我得跟你们说一些叫人难过的事，”他带着几分迟疑地说，“唯一的安慰是，这一切如今都过去了，有些事情已经、或者马上就能弄清楚，你们再也不会有什么秘密了——我也一样！这一个秘密，我不得不严严实实地守了整整十七年！我从没想到它竟会以这般悲惨可怕的方式被揭开！可事已至此，再也无法挽回。现在，为了把一切都讲明白，你们先要做好心理准备，去听一件乍听起来很叫人难受的事。你们听说过、化名约翰·布雷登的那个人——在「乐园」里送了命——我现在坚信那是一场意外——其实正是约翰·布雷克（John Brake）——你们的父亲！”
+“我得跟你们说一些叫人难过的事，”他带着几分迟疑地说，“唯一的安慰是，这一切如今都过去了，有些事情已经、或者马上就能弄清楚，你们再也不会有什么秘密了——我也一样！这一个秘密，我不得不严严实实地守了整整十七年！我从没想到它竟会以这般悲惨可怕的方式被揭开！可事已至此，再也无法挽回。现在，为了把一切都讲明白，你们先要做好心理准备，去听一件乍听起来很叫人难受的事。你们听说过、化名约翰·布雷登的那个人——在“乐园”里送了命——我现在坚信那是一场意外——其实正是约翰·布雷克——你们的父亲！”
 
 ===Original===
 Ransford looked at his two listeners anxiously as he told this. But he met no sign of undue surprise or emotion. Dick looked down at his toes with a little frown, as if he were trying to puzzle something out; Mary continued to watch Ransford with steady eyes.
@@ -7602,7 +7649,7 @@ Ransford looked at his two listeners anxiously as he told this. But he met no si
 ===Chinese===
 兰斯福德说出这番话时，不安地看着面前的两个听众。然而他看不出他们有过分的惊诧或激动。迪克微微皱着眉头，低头看着自己的脚尖，像是在苦苦地想理出个头绪来；玛丽则始终目光沉稳地注视着兰斯福德。
 
-“你们的父亲——约翰·布雷克，”兰斯福德又重复了一遍，最难启齿的话既然已经说出口，他的呼吸也顺畅了些，“关于他、还有你们母亲的事，我必须从头说起，才能给你们讲清楚。当年我们在伦敦还是年轻人的时候，他是我至交的好友；他是一家银行的经理；我则刚刚开始行医。我们常常一道去莱斯特郡（Leicestershire）度假。我们就是在那里遇见你们母亲的，她当时的名字就叫玛丽·比尤里。他娶了她；我是他的伴郎。婚后他们搬到伦敦去住，从那以后我见他们就不那么多了，只是偶尔走动。就在他婚后头几年里，布雷克结识了一个男人，那人正是从我们遇见你们母亲的那个莱斯特郡的地方来的——一个名叫福尔基纳·雷（Falkiner Wraye）的人。我不妨告诉你们：福尔基纳·雷和斯蒂芬·福利奥特，根本就是同一个人。”
+“你们的父亲——约翰·布雷克，”兰斯福德又重复了一遍，最难启齿的话既然已经说出口，他的呼吸也顺畅了些，“关于他、还有你们母亲的事，我必须从头说起，才能给你们讲清楚。当年我们在伦敦还是年轻人的时候，他是我至交的好友；他是一家银行的经理；我则刚刚开始行医。我们常常一道去莱斯特郡度假。我们就是在那里遇见你们母亲的，她当时的名字就叫玛丽·比尤里。他娶了她；我是他的伴郎。婚后他们搬到伦敦去住，从那以后我见他们就不那么多了，只是偶尔走动。就在他婚后头几年里，布雷克结识了一个男人，那人正是从我们遇见你们母亲的那个莱斯特郡的地方来的——一个名叫福尔基纳·雷的人。我不妨告诉你们：福尔基纳·雷和斯蒂芬·福利奥特，根本就是同一个人。”
 
 ===Original===
 Ransford paused, observing that Mary wished to ask a question.
@@ -7616,7 +7663,7 @@ Ransford paused, observing that Mary wished to ask a question.
 
 “这件事，你才知道多久？”她问。
 
-“直到今天才知道，”兰斯福德毫不犹豫地答道，“从前连半点影子都没觉察到！我要是早知道就好了——可是，我并不知道！不过，话再说回来——这个姓雷的人，看去向来是个巧舌如簧的能手，能把人玩弄于股掌之上，不知怎的就和你父亲在钱财的事上搭上了密切的关系。那时雷在伦敦做一个半吊子的财务经纪人，干着种种营生，据我猜想，都带有几分投机的性质。在这些事上帮他打理的，有一个男人，不是他的合伙人，便是他极亲信的文书或代办——一个名叫弗拉德（Flood）的人，也就是你们近来认识的那个教堂司事弗拉德盖特。这两个人一唱一和，看来时常花言巧语地哄骗、劝说你们的父亲，使他做出一些极为愚蠢、极为失策的事——简明扼要地说，就是把一笔笔钱作为短期借贷，借给他们去做那些买卖。有一段日子，他们对他倒是一向信守承诺，预支的钱总能很快归还。可到后来，当他们从他手里借去一大笔款子——足有数千镑——说是去做一桩两日内便能了结的买卖时，他们却携款潜逃，消失得无影无踪，把你父亲留下来独自承担一切后果。接下来发生的事，你们不难想见。布雷克借给他们的，是银行的钱。银行突然来催他结清账目，整件事便败露了，他于是被起诉。他无从申辩——就法律条文而言，他当然是有罪的——他被判了苦役流放。”
+“直到今天才知道，”兰斯福德毫不犹豫地答道，“从前连半点影子都没觉察到！我要是早知道就好了——可是，我并不知道！不过，话再说回来——这个姓雷的人，看去向来是个巧舌如簧的能手，能把人玩弄于股掌之上，不知怎的就和你父亲在钱财的事上搭上了密切的关系。那时雷在伦敦做一个半吊子的财务经纪人，干着种种营生，据我猜想，都带有几分投机的性质。在这些事上帮他打理的，有一个男人，不是他的合伙人，便是他极亲信的文书或代办——一个名叫弗拉德的人，也就是你们近来认识的那个教堂司事弗拉德盖特。这两个人一唱一和，看来时常花言巧语地哄骗、劝说你们的父亲，使他做出一些极为愚蠢、极为失策的事——简明扼要地说，就是把一笔笔钱作为短期借贷，借给他们去做那些买卖。有一段日子，他们对他倒是一向信守承诺，预支的钱总能很快归还。可到后来，当他们从他手里借去一大笔款子——足有数千镑——说是去做一桩两日内便能了结的买卖时，他们却携款潜逃，消失得无影无踪，把你父亲留下来独自承担一切后果。接下来发生的事，你们不难想见。布雷克借给他们的，是银行的钱。银行突然来催他结清账目，整件事便败露了，他于是被起诉。他无从申辩——就法律条文而言，他当然是有罪的——他被判了苦役流放。”
 
 ===Original===
 Ransford had dreaded the telling of this but Mary made no sign, and Dick only rapped out a sharp question.
@@ -7630,7 +7677,7 @@ Ransford had dreaded the telling of this but Mary made no sign, and Dick only ra
 
 “反正他当初并不是想为自己去偷银行的钱，是吧？”他问。
 
-“不，不！绝不是！”兰斯福德急忙答道，“迪克，那只是他一时判断失误，可他——他太信任那两个人了，尤其是雷，那人是一切的主谋。好吧，这便是你们父亲的可悲命运。现在再说你们的母亲和你们自己的遭遇。就在你们父亲被捕之前，他知道一切都已经无可挽回、自己已无能为力的时候，他急忙把我找去，当着你们母亲的面，把一切都告诉了我。他求我立刻把她和你们两个孩子带得远远的。她不肯；他执意坚持。我把你们都带到了乡下一个僻静的地方，你们的母亲在那里恢复了娘家的姓氏。不到一年，她就在那里去世了。她本就是个身子骨不强健的女人。从那以后——嗯，自从你们开始记事以来，日子是怎样一天天过来的，你们俩也大致清楚。这个就不去说它了，跟这桩事没什么相干。我想回过头再说你们的父亲。他定罪之后，我去看过他。当我让他确信你和你们母亲都已平安无事，他便恳求我务必设法找到那两个毁了他的人。我立刻着手寻访。可他们连半点踪迹都没有——他们消失得干干净净，仿佛已经死了。我想尽了种种法子去追查——全无结果。等到你们父亲刑期届满、我去看他出狱的时候，我不得不告诉他，到那时为止，我一切的努力都白费了。我劝他放下这件事，重新开始生活。可他心意已决。他非要找到这两个人不可，尤其是雷！他断然拒绝见自己的两个孩子，除非先找到这两个人，逼他们承认对他做下的那些勾当——因为那当然能在某种程度上为他洗刷清白。无论我怎么劝，他当场就动身出国寻他们去了——他得到了一点关于雷人身在隐约而模糊的线索，却确确实实地存在着，他便追踪而去。从那时起，直到他在赖彻斯特此地送命的那个早晨，我再也没有见过他！”
+“不，不！绝不是！”兰斯福德急忙答道，“迪克，那只是他一时判断失误，可他——他太信任那两个人了，尤其是雷，那人是一切的主谋。好吧，这便是你们父亲的可悲命运。现在再说你们的母亲和你们自己的遭遇。就在你们父亲被捕之前，他知道一切都已经无可挽回、自己已无能为力的时候，他急忙把我找去，当着你们母亲的面，把一切都告诉了我。他求我立刻把她和你们两个孩子带得远远的。她不肯；他执意坚持。我把你们都带到了乡下一个僻静的地方，你们的母亲在那里恢复了娘家的姓氏。不到一年，她就在那里去世了。她本就是个身子骨不强健的女人。从那以后——嗯，自从你们开始记事以来，日子是怎样一天天过来的，你们俩也大致清楚。这个就不去说它了，跟这桩事没什么相干。我想回过头再说你们的父亲。他定罪之后，我去看过他。当我让他确信你和你们母亲都已平安无事，他便恳求我务必设法找到那两个毁了他的人。我立刻着手寻访。可他们连半点踪迹都没有——他们消失得干干净净，仿佛已经死了。我想尽了种种法子去追查——全无结果。等到你们父亲刑期届满、我去看他出狱的时候，我不得不告诉他，到那时为止，我一切的努力都白费了。我劝他放下这件事，重新开始生活。可他心意已决。他非要找到这两个人不可，尤其是雷！他断然拒绝见自己的两个孩子，除非先找到这两个人，逼他们承认对他做下的那些勾当——因为那当然能在某种程度上为他洗刷清白。无论我怎么劝，他当场就动身出国寻他们去了——他得到了一点关于雷身在美国的线索，虽然隐约而模糊，却确确实实存在，他便追踪而去。从那时起，直到他在赖彻斯特此地送命的那个早晨，我再也没有见过他！”
 
 ===Original===
 “You did see him that morning?” asked Mary.
@@ -7650,7 +7697,7 @@ Ransford paused and looked at his two listeners as if inviting question or comme
 ===Chinese===
 兰斯福德停了停，望着面前的两个听众，仿佛在等他们发问或评论。但两人都没有作声，他便接着说了下去。
 
-“后来发生的事，你们是知道的，”他接着说，“我很快就觉察出来，暗地里正进行着一些阴险诡秘的勾当。先是那个帮工——科利肖——的死。还有别的一些事。可即便在那时，我也丝毫没有疑心到真相上——事实上，我反倒对布赖斯和老哈克起过一些古怪的疑心——那是根据我偶然得到的一点证据。但这一段时间里，我始终没有停止对雷和弗拉德的追查，等到布雷克当初在伦敦拜访过的那位银行经理来这里出席验尸聆讯时，我私下把事情的原委全告诉了他，并请他在我那时正在追的一条线索上从旁协助。那条线索突然撞上了弗拉德这个人——也就是弗拉德盖特。然而直到这个星期，我雇的调查员才确切地查明弗拉德盖特就是弗拉德，又——顺着追查弗拉德的来路——查出福利奥特就是雷。今天，在伦敦，在布雷克把从澳大利亚带回的钱存进去的那家银行里，我见到了老哈克；整件事由我那位一直负责此项查访的最后一位调查员，向我交代得清清楚楚。由此可见，一个人是多么容易从某种生活圈子里销声匿迹，几年之后又在另一个圈子里冒出头来！当年那两个人骗走你父亲那笔钱之后，便分头远走高飞——各人无疑都带走了自己那一份。弗拉德跑到英格兰北部某个偏僻的地方去了；雷则远走美国。他显然在那边发了财；在世间闯荡了一阵；改姓福利奥特，用这个名字娶了一位富有的寡妇，便在此地的赖彻斯特安顿下来，种起玫瑰来了！他是在何时何地又与弗拉德重逢的，还不十分清楚，但我们知道，几年前弗拉德流落伦敦，境况十分窘迫，多半正是在那时，这两个老相识又碰上了头。我们确知的是，福利奥特凭着本城有势力人物的身分，给弗拉德谋到了他一直做着的那份差事，于是事情便一步步演变成了今天这个样子。就这些了！——眼下我需要告诉你们的，也就这些。细节还有一些，但都无关紧要。”
+“后来发生的事，你们是知道的，”他接着说，“我很快就觉察出来，暗地里正进行着一些阴险诡秘的勾当。先是那个帮工——科利肖——的死。还有别的一些事。可即便在那时，我也丝毫没有疑心到真相上——事实上，我反倒对布赖斯和老哈克起过一些古怪的疑心——那是根据我偶然得到的一点证据。但这一段时间里，我始终没有停止对雷和弗拉德的追查，等到布雷克当初在伦敦拜访过的那位银行经理来这里出席验尸聆讯时，我私下把事情的原委全告诉了他，并请他在我那时正在追的一条线索上从旁协助。那条线索突然撞上了弗拉德这个人——也就是弗拉德盖特。然而直到这个星期，我雇的调查员才确切地查明弗拉德盖特就是弗拉德，又——顺着追查弗拉德的来路——查出福利奥特就是雷。今天，在伦敦，在布雷克把从澳大利亚带回的钱存进去的那家银行里，我见到了老哈克；整件事由我那位一直负责此项查访的最后一位调查员，向我交代得清清楚楚。由此可见，一个人是多么容易从某种生活圈子里销声匿迹，几年之后又在另一个圈子里冒出头来！当年那两个人骗走你父亲那笔钱之后，便分头远走高飞——各人无疑都带走了自己那一份。弗拉德跑到英格兰北部某个偏僻的地方去了；雷则远走美国。他显然在那边发了财；在世间闯荡了一阵；改姓福利奥特，用这个名字娶了一位富有的寡妇，便在此地的赖彻斯特安顿下来，种起玫瑰来了！他是在何时何地又与弗拉德重逢的，还不十分清楚，但我们知道，几年前弗拉德流落伦敦，境况十分窘迫，多半正是在那时，这两个老相识又碰上了头。我们确知的是，福利奥特凭着本城有势力人物的身份，给弗拉德谋到了他一直做着的那份差事，于是事情便一步步演变成了今天这个样子。就这些了！——眼下我需要告诉你们的，也就这些。细节还有一些，但都无关紧要。”
 
 ===Original===
 Mary remained silent, but Dick got up with his hands in his pockets.
@@ -7673,9 +7720,6 @@ Dick turned away to leave the room.
 迪克转过身去，要走出门。
 
 “好吧，福利奥特是完蛋了！”他说道，“他的事我倒不在乎，可另一桩我非得弄个水落石出不可。”
-
----
-
 ===Original===
 When Dick had gone, and Ransford and Mary were left alone, a deep silence fell on the room. Mary was apparently deep in thought, and Ransford, after a glance at her, turned away and looked out of the window at the sunlit Close, thinking of the tragedy he had just witnessed. And he had become so absorbed in his thoughts of it that he started at feeling a touch on his arm and looking round saw Mary standing at his side.
 

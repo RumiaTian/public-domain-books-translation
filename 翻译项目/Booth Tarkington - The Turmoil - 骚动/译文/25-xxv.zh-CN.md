@@ -166,9 +166,10 @@ A stricken George, muttering hoarsely, admitted him, and Bibbs became aware of a
 Gazing down the hall, Bibbs saw heroic wreckage, seemingly Byzantine﻿—painted colossal fragments of the shattered torso, appallingly human; and gilded and silvered heaps of magnificence strewn among ruinous palms like the spoil of a barbarians’ battle. There had been a massacre in the oasis﻿—the Moor had been hurled headlong from his pedestal.
 
 ===Chinese===
+
 给他开门的是乔治，一脸遭了大难的神气，哑着嗓子咕哝个不停；比布斯一进门便觉出，这座宅子里正发作着一场狂乱。图书室里传出可怕的声音：谢里丹在咒骂，骂得比哪一回都凶；他的老婆在啜泣，而那一连串闷闷的爆响——那只缠了绷带的手对木头捶下去的放肆闷响——每一记都逼得她的嗓音拔成一声痛苦的、抗议的尖叫；随后是格尼，又急又厉：“手放回吊带里去！我说了，手放回吊带里去！”
 
-“*瞧！*”乔治喘着气说——能为这样一桩了不得的惨祸充当报信人，他乐得很；脸上重新摆出那副惨白的神情，正是他头一眼望见那片废墟时的神情——那片废墟，正是他那只闯了祸的手摆到比布斯眼前来的。“瞧那座拉米达尔像！”
+“*瞧！*”乔治喘着气说——能为这样一桩了不得的惨祸充当报信人，他乐得很；脸上重新摆出那副惨白的神情，正是他头一眼望见那片废墟时的神情——此刻他正用充满灾难感的手势，将这片废墟指给比布斯看。“瞧那座拉米达尔像！”
 
 比布斯顺着门厅望进去，望见一派英雄气概的残骸，看上去俨然拜占庭的遗物——躯干碎裂的巨大彩绘残片，人形逼真得骇人；一堆堆鎏金镀银的华彩物件，散乱在倾倒的棕榈之间，就像蛮族一场恶战掳来的战利品。绿洲里遭过一场屠杀——摩尔人像已经从座台上被一头掀翻在地。
 
@@ -180,11 +181,12 @@ Gazing down the hall, Bibbs saw heroic wreckage, seemingly Byzantine﻿—painte
 “*Yes*suh! *Pow!* he hit ’er! An’ you’ ma run tell me git doctuh quick ’s I kin telefoam﻿—she sho’ you’ pa goin’ bus’ a blood-vessel. He ain’t takin’ on ’tall *now*. He ain’t nothin’ ’tall to what he was ’while ago. You done miss’ it, Mist’ Bibbs. Doctuh got him all quiet’ down, to what he was. *Pow!* he hit’er! Yessuh!” He took Bibbs’s coat and proffered a crumpled telegraph form. “Here what come,” he said. “I pick ’er up when he done stompin’ on ’er. You read ’er, Mist’ Bibbs﻿—you’ ma tell me tuhn ’er ovuh to you soon’s you come in.”
 
 ===Chinese===
+
 “他揍了那座老拉米达尔像，”乔治说。“*砰！*”
 
 “我父亲？”
 
-“*是啦*，少爷！*砰*！他揍了它！您妈妈跑来叫俺快打电话去请大夫——她说您爸爸非爆了血管不可。他*这会儿*倒不闹了。比起刚才那一阵，他如今这算不了一回事儿。您没赶上瞧，比布斯少爷。大夫把他安抚得平平的，比先前好多了。*砰*！他揍了它！是啦，少爷！”他接过比布斯的外套，递上一张揉皱的电报单。“来的就是这个，”他说。“他把它踩够了，俺才捡起来的。您念吧，比布斯少爷——您妈妈交代了，您一进门就把她交给您。”
+“*是啦*，少爷！*砰*！他揍了它！您妈妈跑来叫俺快打电话去请大夫——她说您爸爸非爆了血管不可。他*这会儿*倒不闹了。比起刚才那一阵，他如今这算不了一回事儿。您没赶上瞧，比布斯少爷。大夫把他安抚得平平的，比先前好多了。*砰*！他揍了它！是啦，少爷！”他接过比布斯的外套，递上一张揉皱的电报单。“来的就是这个，”他说。“他把它踩够了，俺才捡起来的。您念吧，比布斯少爷——您妈妈交代了，您一进门就把它交给您。”
 
 ===Original===
 Bibbs read the telegram quickly. It was from New York and addressed to Mrs. Sheridan.
@@ -193,7 +195,8 @@ Bibbs read the telegram quickly. It was from New York and addressed to Mrs. She
 > Edith Lamhorn.
 
 ===Chinese===
+
 比布斯把电报很快读完了。电报从纽约打来，收报人是谢里丹太太。
 
 > 深信你们全家必都赞许我所采取的步骤因我实在苦恼不堪健康势必大受损害罗伯特与我已于今日午后成婚认为最好办一个安静的婚礼等你们更了解罗伯特之后必定明白此举的明智我是世上最幸福的女人我们即动身去佛罗里达安顿后再电告地址将住到春天向全家问好父亲像我这样了解他之后也会喜欢他的他正是理想中人
-> 伊迪丝·拉姆霍恩
+> 伊迪丝·拉姆霍恩。

@@ -92,7 +92,7 @@ Old Farmer Lew was one of that sect who insist that baptism shall be but once ad
 
 ===Chinese===
 "我就料着迟早要出点事的，"她自语道，"卢老汉下个礼拜天可得把这事办了。这老糊涂！"
-老汉卢农夫（Farmer Lew）属于那一派教徒，他们坚持洗礼只可行一次，且非等到信徒长大成人不可。这姑娘的年纪，按这派的说法，其实早已不只该受洗，便是嫁人也使得了。
+卢农夫（Farmer Lew）属于那一派教徒，他们坚持洗礼只可行一次，且非等到信徒长大成人不可。这姑娘的年纪，按这派的说法，其实早已不只该受洗，便是嫁人也使得了。
 
 ===Original===
 Her story was a sad little romance. A lady some seventeen years before had come down and paid Farmer Lew for two rooms in his house. She told him that her husband would follow her in a fortnight, and that he was in the meantime delayed by business in Liverpool.
@@ -202,7 +202,7 @@ They entered the dark kitchen of the cottage, and the old woman stood by the doo
 "那路我熟悉得很，那条道阴森森的；这些日子你夜里可得乖乖待在屋里，不然要懊悔的。你看见了什么？"
 "别吓唬人，老妈；没什么叫我害怕的。"
 "你可听见有人唤你的名字？"
-"我尽听见些不阴森的东西，除了老城垣里那阵呜呜的风声，"俊俏的姑娘答道，"我既没听见、也没看见什么阴森的东西，倒瞧见、听见不少又俊俏又热闹的。我恍惚听见远处又唱又笑，便停了一会儿听着。后来我又往前走了两步，果不其然，就在城堡墙底下那块喜鹊地（Pie-Mag field）里，不出二十步远，我瞧见了一群气派非凡的人：绫罗绸缎，男人们穿着金线滚边的天鹅绒外套，贵妇们戴着晃得人睁不开眼的项链，扇子大得像烙饼的平底锅；还有扑粉的男仆，跟在治安官马车后头的那种一样，只是这些还要气派十倍。"
+"我没听见什么阴森的东西，除了老城垣里那阵呜呜的风声，"俊俏的姑娘答道，"我既没听见、也没看见什么阴森的东西，倒瞧见、听见不少又俊俏又热闹的。我恍惚听见远处又唱又笑，便停了一会儿听着。后来我又往前走了两步，果不其然，就在城堡墙底下那块喜鹊地（Pie-Mag field）里，不出二十步远，我瞧见了一群气派非凡的人：绫罗绸缎，男人们穿着金线滚边的天鹅绒外套，贵妇们戴着晃得人睁不开眼的项链，扇子大得像烙饼的平底锅；还有扑粉的男仆，跟在治安官马车后头的那种一样，只是这些还要气派十倍。"
 
 ===Original===
 "It was full moon last night," said the old woman.
@@ -214,7 +214,7 @@ They entered the dark kitchen of the cottage, and the old woman stood by the doo
 "昨儿夜里是满月，"老妇人说。
 "月亮亮得能叫人直眼瞎呢，"姑娘说。
 "凡是这种祸祟之兆，魔鬼总能给照得通明，"老妇人道，"那儿有一条小溪——你在这岸，他们在那岸；他们可曾叫你过去？"
-"哎呀！怎么没有？不过尽是些客气殷勤的话。可你可得容我照着自己的讲法讲。他们又说又笑，吃着喝着，从高脚杯和金盏里喝酒，坐在草地上，还有奏乐的；我躲在一丛灌木后头偷看这热闹场面；后来他们站起来跳舞；有一个我先前没瞧见的高个子说：'你得过来，跟一个爱上你的年轻贵族跳个舞，那人就是我。'可不嘛，我从睫毛底下偷偷瞧他，倒正合我的意，是个俊后生，虽说一身黑衣裳，带着剑、佩着绶带，那天鹅绒比金衣修士（Gouden Friars）铺子里卖的还要精致一倍；他也从眼角里偷瞧我。那同一个家伙对我说，他为我神魂颠倒，他爹也在，他妹妹也在，他们从猫石城堡（Catstean Castle）大老远赶来，就为那夜来看我；那地方在金衣修士的那一头。"
+"哎呀！怎么没有？不过尽是些客气殷勤的话。可你可得容我照着自己的讲法讲。他们又说又笑，吃着喝着，从高脚杯和金盏里喝酒，坐在草地上，还有奏乐的；我躲在一丛灌木后头偷看这热闹场面；后来他们站起来跳舞；有一个我先前没瞧见的高个子说：'你得过来，跟一个爱上你的年轻贵族跳个舞，那人就是我。'可不嘛，我从睫毛底下偷偷瞧他，倒正合我的意，是个俊后生，虽说一身黑衣裳，带着剑、佩着绶带，那天鹅绒比金修士镇（Gouden Friars）铺子里卖的还要精致一倍；他也从眼角里偷瞧我。那同一个家伙对我说，他为我神魂颠倒，他爹也在，他妹妹也在，他们从猫石城堡（Catstean Castle）大老远赶来，就为那夜来看我；那地方在金修士镇的那一头。"
 
 ===Original===
 "Come, lass, yer no mafflin; tell me true. What was he like? Was his feyace grimed wi' sut? a tall fella wi' wide shouthers, and lukt like an ill-thing, wi' black clothes amaist in rags?"
@@ -252,7 +252,7 @@ They entered the dark kitchen of the cottage, and the old woman stood by the doo
 
 ===Chinese===
 "这事不用你操心。那位年轻贵族说他为我差点疯了。他要给我一枚好看的戒指，上头镶着一块漂亮的宝石。可是，见鬼，我这傻丫头竟不肯收，人家可是位年轻贵族呢！"
-"贵族，呸！你是疯了还是做梦？那些个阔人，他们是些什么东西？我告诉你。是妖尸和仙灵（fairies）；你要是不听话，他们就把你抓了去，只要这世上还长青草，你就再也别想从他们手里脱身，"老妇人阴沉地说。
+"贵族，呸！你是疯了还是做梦？那些个阔人，他们是些什么东西？我告诉你。是精怪和仙灵（fairies）；你要是不听话，他们就把你抓了去，只要这世上还长青草，你就再也别想从他们手里脱身，"老妇人阴沉地说。
 "老天哪！"姑娘不耐烦地答道，"现在到底是谁疯了、是谁在做梦？要是真有这么回事，我早就活活吓死了。那怎么可能；一切都是那么讨人喜欢，那么漂亮，那么齐整。"
 "那么，姑娘，你找我做什么？"老妇人尖刻地问。
 
@@ -370,7 +370,7 @@ The heart of the dead animal, stuck all over with pins, was burnt in the fire; t
 ===Chinese===
 就在这当口，马尔·卡克的一只山羊死了，她心疑是达德尔沼那一头另一个与她作对的巫婆下了嫉妒的歹手。
 老妇人独自在她那石头小屋里，备下了她那套法术，要查出来到底是谁害了她。
-那死畜牲的心，被密密麻麻地插满了针，放在火里焚烧；事先已把屋子的窗、门以及其余一切窟窿都严严实实地堵好。如此依着相应的咒语备办的心，在火里烧化之后，头一个上门或打门口经过的人，便是那行凶的术士。
+那死畜生的心，被密密麻麻地插满了针，放在火里焚烧；事先已把屋子的窗、门以及其余一切窟窿都严严实实地堵好。如此依着相应的咒语备办的心，在火里烧化之后，头一个上门或打门口经过的人，便是那行凶的术士。
 
 ===Original===
 Mother Carke completed these lonely rites at dead of night. It was a dark night, with the glimmer of the stars only, and a melancholy night-wind was soughing through the scattered woods that spread around.
@@ -394,7 +394,7 @@ He encourages her. The moon has risen above the edge of the horizon, and she see
 ===Chinese===
 莱尔德尔夫人！她可从来没听见过这名字。
 "有多远？"
-"沿去金衣修士（Golden Friars）的老路十二英里。"
+"沿去金修士镇（Golden Friars）的老路十二英里。"
 她的贪心被勾了起来，便上了马车。男仆啪地关上车门；车窗玻璃叮当一响，听上去像是一声冷笑。那高个子、黑面庞、穿黑衣的绅士坐在她对面；马车风驰电掣地奔着；他们已经从大路折入一条更窄的路，两旁的林木比她寻常所见更高更密，阴沉沉的。她心里不安起来；因为这周遭的大路小径她无一不熟，这条路她却从未见过。
 他一路上安抚她。月亮已升上地平线，她望见一座气派非凡的古堡。堡上塔楼、瞭望塔、城堞的顶端在月色里隐隐约约地闪着微光。这便是他们的目的地。
 

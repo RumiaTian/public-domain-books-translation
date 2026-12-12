@@ -1,4 +1,4 @@
-## III
+## III / 第三章
 
 ===Original===
 This time there was no way to hold the door. Ihjel didn’t try. He stepped aside and two men stumbled into the room. He walked out behind their backs without saying a word.
@@ -448,6 +448,9 @@ and **dead** they would be seven million blackened corpses that would blacken yo
 					
 
 					他们
+					
+
+					就
 					
 
 					将

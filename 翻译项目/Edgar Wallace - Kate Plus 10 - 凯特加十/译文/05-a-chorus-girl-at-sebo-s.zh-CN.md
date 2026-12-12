@@ -55,10 +55,11 @@ Reggie Boltover’s face creased alarmingly﻿—he, too, was smiling.
 His conversational powers were not brilliant but his heart was pure. He was not really a wicked young man about town and his chief wickedness lay in his implicit belief that he was. He had met the girl one night by accident. A more daring friend of his, and nearer approaching Reggie’s own ideal of doggishness, had induced him (he protesting feebly) to call at a stage-door where he was meeting a charming friend to take her to supper. The charming friend in the generous large-hearted way of chorus girls had introduced *her* friend, Vera Flemming, a newcomer to the ranks of the chorus, and they had all supped together and Vera had been very charming to Mr. Reggie Boltover and he had asked her to go with him up the river and had serious thoughts, because of her evident refinement, of introducing her to his mother, which shows that Reggie had reached the most dangerous stage of infatuation. There was really nothing wrong about Reggie Boltover and nothing remarkably terrible about this strangely initiated friendship.
 
 ===Chinese===
+
 “原来这就是塞博。”她说，“这地方坏得吓人吧？”
 雷吉·博尔托弗的脸起了吓人的褶子——他自己也在笑。
 “亲爱的弗莱明小姐——亲爱的维拉，”他壮起胆子说，“您说，我会带您去不良场所吗？我问您呢；我会带您去不良场所吗，会吗？”
-他的谈吐说不上高明，心地却纯正。他其实并非当真是城里寻欢作乐的恶少；他最大的恶，在于笃信自己就是。他和这姑娘是一天晚上偶然相识的。他有个朋友胆子大得多，也更接近雷吉自己心摹神追的“浪荡”理想，撺掇着他（他还软塌塌地推让了几句）到一处舞台后门去——那位朋友要在那儿接一位可爱的朋友去吃夜宵。那位可爱的朋友本着歌舞女郎慷慨大方的心肠，介绍了自己的朋友维拉·弗莱明——歌队伍里的新丁——于是四人同吃了一顿夜宵；维拉对雷吉·博尔托弗先生非常亲切，他便约她同去河上游玩，还因为她显然知书达礼，认真考虑把她引见给自己的母亲——可见雷吉已到了痴迷最危险的阶段。雷吉·博尔托弗实在没有半点不轨，这段起因古怪的友谊也没有什么了不得的可怕之处。
+他的谈吐说不上高明，心地却纯正。他其实并非当真是城里寻欢作乐的恶少；他最大的恶，在于笃信自己就是。他和这姑娘是一天晚上偶然相识的。他有个朋友胆子大得多，也更接近雷吉自己心摹神追的“浪荡”理想，撺掇着他（他还软塌塌地推让了几句）到一处舞台后门去——那位朋友要在那儿接一位可爱的朋友去吃夜宵。那位可爱的朋友本着歌舞女郎慷慨大方的心肠，介绍了自己的朋友维拉·弗莱明——歌舞队里的新丁——于是四人同吃了一顿夜宵；维拉对雷吉·博尔托弗先生非常亲切，他便约她同去河上游玩，还因为她显然知书达礼，认真考虑把她引见给自己的母亲——可见雷吉已到了痴迷最危险的阶段。雷吉·博尔托弗实在没有半点不轨，这段起因古怪的友谊也没有什么了不得的可怕之处。
 
 ===Original===
 Chorus girls are merely shopgirls with a taste for caviar and peaches. They are no more sinful than their sisters in the same social strata and the only difference between them is that, whilst they are exposed to similar temptations, the chorus girl has a larger field to pick from and the candidates are much more presentable. A shopgirl accepts the hospitality of a teashop, the chorus-girl goes to the Ritz. Both have one consuming passion, a desire for good food, for which they do not have to pay.

@@ -1,4 +1,4 @@
-## XVI
+## XVI / 第十六章
 
 ===Original===
 When, I know not how long after, the idea of life dawned once more on my darkened spirit, I was conscious only of being miserably cold; indeed, this was the only fact that made me aware of my own existence, for I remembered nothing whatever of all that had happened and had not the slightest idea of where I was. When my mind began to get clearer and my senses recovered their functions I found that I was lying on the beach; some men were standing round me and watching me with interest. The first thing I heard was: “Poor little fellow!—he is coming round.”
@@ -18,11 +18,12 @@ By degrees I recovered my wits and, with them, my recollection of past events. M
 “Well, I have had enough of it for my part,” said the sailor. “I do not want to see any more fighting at sea. The King pays us badly, and then, if you are maimed or crippled—goodbye to you—I know nothing about you—I never set eyes on you in my life.—Perhaps you don’t believe me when I tell you the King pays his men so badly? But I can tell you this: most of the officers in command of the ships that went into action on the 21st had seen no pay for months. Only last year there was a navy captain at Cádiz who went as waiter in an inn because he had no other way of keeping himself or his children. His friends found him out though he tried to conceal his misery, and they succeeded at last in getting him out of his degrading position. Such things do not happen in any other country in the world; and then we are horrified at finding ourselves beaten by the English! As to the arsenals, I will say nothing about them; they are empty and it is of no use to hope for money from Madrid—not a *cuarto* comes this way. All the King’s revenues are spent in paying the court officials, and chief among them the Prince of Peace; who gets 40,000 dollars as Counsellor of the Realm, Secretary of State, Captain-General, and Sergeant-Major of the Guards.—No, say I, I have had enough of serving the King. I am going home to my wife and children, for I have served my time and in a few days they must give me my papers.”
 
 ===Chinese===
+
 “那个老瘸子倒真是条好水手，”我的同伴说，“可是背上都压着六十多年了，是什么鬼迷了心窍，还要再下海？落得个坏下场，也是他活该。”
 
 “他是个勇敢的水手，”我说，“他嗜战成癖，一旦打定主意要投舰队，连一身伤残都拴他不住。”
 
-“唉，要说我，可是受够了，”水手说，“海上打仗，我再也不想见了。国王给我们的饷本来就菲薄，再说，你要是缺了胳膊少了腿——那就再会吧——我不认得你——我这辈子没见过你这号人。——我跟你讲国王给手下人的饷多么菲薄，你兴许不信？可有一样我能告诉你：二十一日临阵的各条军舰，统兵的军官大半有好几个月没见着饷银了。就在去年，加的斯有个海军上校，因为再没有别的法子养活自己和儿女，进客店当跑堂去了。朋友们虽然他百般遮掩窘况，还是识破了，末了总算把他从那丢人的差事里搭救出来。这种事在世界上别的哪一国都不会有；到头来我们叫英国人打败了，还大惊小怪！至于各处军械库，我干脆不提也罢；都是空的，指望马德里拨钱也是白指望——连一个*夸尔托*也到不了这边。国王的全部进项都拿去支付宫廷官员的薪俸了，头一份就是那位和平亲王；他兼着王国枢密官、国务大臣、大将军和近卫军军士长，一年拿四万银元。——不，我说，替国王当差我算当够了。我要回家守着老婆孩子去，我的兵役已经服满，过不了几天，他们就得把退役文书发给我。”
+“唉，要说我，可是受够了，”水手说，“海上打仗，我再也不想见了。国王给我们的饷本来就菲薄，再说，你要是缺了胳膊少了腿——那就再会吧——我不认得你——我这辈子没见过你这号人。——我跟你讲国王给手下人的饷多么菲薄，你兴许不信？可有一样我能告诉你：二十一日临阵的各条军舰，统兵的军官大半有好几个月没见着饷银了。就在去年，加的斯有个海军上校，因为再没有别的法子养活自己和儿女，进客店当跑堂去了。尽管他百般遮掩窘况，朋友们还是识破了，末了总算把他从那丢人的差事里搭救出来。这种事在世界上别的哪一国都不会有；到头来我们叫英国人打败了，还大惊小怪！至于各处军械库，我干脆不提也罢；都是空的，指望马德里拨钱也是白指望——连一个*夸尔托*也到不了这边。国王的全部进项都拿去支付宫廷官员的薪俸了，头一份就是那位和平亲王；他兼着王国枢密官、国务大臣、大将军和近卫军军士长，一年拿四万银元。——不，我说，替国王当差我算当够了。我要回家守着老婆孩子去，我的兵役已经服满，过不了几天，他们就得把退役文书发给我。”
 
 ===Original===
 “But you have nothing to complain of friend,” said I, “since you were on board the *Rayo* which hardly did any fighting.”
@@ -126,10 +127,11 @@ But in spite of all these disasters, Spain had paid dearer for the war than her 
 These triumphs consoled France for the defeat of Trafalgar; Napoleon silenced the newspapers, forbidding them to discuss the matter; and when the victory of his implacable enemies, the English, was reported to him he simply shrugged his shoulders and said: “I cannot be everywhere at once.”
 
 ===Chinese===
+
 英国人也损失了几条好船，他们不少英勇的军官，也落得纳尔逊那般光荣的下场。
 
 至于法国人，不必说，他们受的创痛同我们一样深重。除了迪马努瓦麾下不发一炮便撤走的那四条船——帝国海军久久洗刷不掉的一桩污点——我们的盟友打得极其出色。维尔纳夫一心只想在一天之内抹尽平生过失的记忆，殊死战斗到最后，被当作俘虏押往直布罗陀。他们的许多军官同他一道被俘，更有许许多多人阵亡。他们的军舰分担了我们全部的风险与危难：有的随格拉维纳脱身，有的被俘，有几条在海岸失事。*阿希尔号*呢，如我所说，在海战正酣之际炸毁了。
 
-然而，尽管遭了这一切灾殃，西班牙为这场战争付的代价，还是比较那骄横的盟友更为惨重。法国固然损失了它的海军精华，可恰在此时，拿破仑在陆上赢了一场辉煌的大捷。他的大军以惊人的神速从英吉利海峡边横贯欧洲而来，正在对奥地利的战事中推行他那宏大的方略。就在十月二十日、特拉法尔加的前一天，拿破仑在乌尔姆（Ulm）军营里，眼看奥地利军队列队走过，他们的军官纷纷呈上佩剑；仅仅两个月之后，十二月二日，他又在奥斯特利茨（Austerlitz）战场上，赢了他无数大捷中最伟大的一仗。
+然而，尽管遭了这一切灾殃，西班牙为这场战争付的代价，还是比那骄横的盟友更为惨重。法国固然损失了它的海军精华，可恰在此时，拿破仑在陆上赢了一场辉煌的大捷。他的大军以惊人的神速从英吉利海峡边横贯欧洲而来，正在对奥地利的战事中推行他那宏大的方略。就在十月二十日、特拉法尔加的前一天，拿破仑在乌尔姆（Ulm）军营里，眼看奥地利军队列队走过，他们的军官纷纷呈上佩剑；仅仅两个月之后，十二月二日，他又在奥斯特利茨（Austerlitz）战场上，赢了他无数大捷中最伟大的一仗。
 
 这些凯旋安慰了法国在特拉法尔加的失败；拿破仑封了各报的口，不许他们议论这件事；当他那不共戴天的仇敌英国人得胜的消息报了上来，他只是耸了耸肩，说：“我不可能同时处处都在。”

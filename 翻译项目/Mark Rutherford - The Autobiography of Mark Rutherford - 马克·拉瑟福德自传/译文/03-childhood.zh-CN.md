@@ -12,7 +12,7 @@ In the next place, I have observed that the mere knowing that other people have 
 
 然而我已决定让这部手稿留存下来。我不会毁掉它，尽管我也不愿承担将它付印的责任。或许有人会觉得它值得保存；即便再无别的理由，也有两条理由会让人这样想。其一，它多少有一点史料价值，因为我日益感觉到，我所隶属的那一族人正在迅速消逝，如今的不奉国教派（Dissenting）牧师，与四十年前的不奉国教派牧师已是截然不同的人。
 
-其二，我注意到，仅仅知道别人也曾经受我们所受的磨炼，对我们就是一种安慰；而确信自己的苦难并非独独属于自己的特殊遭遇，而是与许多人共有的，也让我们如释重负。死亡于我向来是恐怖之事，宗教与哲学往往——不，通常是——全然无助于减轻这种恐怖分毫。但想到无论死亡是什么，它都是全人类共同的遗产；想到我并非被单独拣出，不过要走一走连最弱者在我之前都已走过的路，我便得了安慰。在那些最糟糕的疾病里——至少于我是最糟，即疑病症（hypochondriacal）一类——一位朋友来访，只消说一句「这一切我都经历过」，其疗愈之效最为显著。因此，少数经历与我相似的人，或许能借我的例子，从那种令他们深感压抑的孤独之感中解脱出来，这并非没有可能。
+其二，我注意到，仅仅知道别人也曾经受我们所受的磨炼，对我们就是一种安慰；而确信自己的苦难并非独独属于自己的特殊遭遇，而是与许多人共有的，也让我们如释重负。死亡于我向来是恐怖之事，宗教与哲学往往——不，通常是——全然无助于减轻这种恐怖分毫。但想到无论死亡是什么，它都是全人类共同的遗产；想到我并非被单独拣出，不过要走一走连最弱者在我之前都已走过的路，我便得了安慰。在那些最糟糕的疾病里——至少于我是最糟，即疑病症（hypochondriacal）一类——一位朋友来访，只消说一句“这一切我都经历过”，其疗愈之效最为显著。因此，少数经历与我相似的人，或许能借我的例子，从那种令他们深感压抑的孤独之感中解脱出来，这并非没有可能。
 
 ===Original===
 I was born, just before the Liverpool and Manchester Railway was opened, in a small country town in one of the Midland shires. It is now semi-manufacturing, at the junction of three or four lines of railway, with hardly a trace left of what it was fifty years ago. It then consisted of one long main street, with a few other streets branching from it at right-angles. Through this street the mail-coach rattled at night, and the huge wagon rolled through it, drawn by four horses, which twice a week travelled to and from London and brought us what we wanted from the great and unknown city.
@@ -54,11 +54,11 @@ There were three services every Sunday, besides intermitting prayer-meetings, bu
 The first, or long prayer, as it was called, was a horrible hypocrisy, and it was a sore tax on the preacher to get through it. Anything more totally unlike the model recommended to us in the New Testament cannot well be imagined. It generally began with a confession that we were all sinners, but no individual sins were ever confessed, and then ensued a kind of dialogue with God, very much resembling the speeches which in later years I have heard in the House of Commons from the movers and seconders of addresses to the Crown at the opening of Parliament.
 
 ===Chinese===
-家庭晨祷和早饭之后，一天的正事从九点钟的主日学校（Sunday-school）开始。我们在那里学《教义问答》（Catechism）和《圣经》，一直学到十点一刻，然后列队穿过马路进入教堂。那是一座老式的大建筑，建于查理二世（Charles II）时代。堂内地面布满高高的长椅席位。屋顶由三四根从地面直抵天花板的高大木柱支撑，楼廊则由较短的柱子撑着。一侧靠墙立着一座巨大的橡木讲坛，讲坛下方、正对牧师的地方是「唱诗席」，歌手和乐师们坐在那里——乐师们吹奏单簧管、长笛，拉小提琴和大提琴。正前方是一道长长的围栏席位，称作圣餐席，通常坐着一群会众中较贫穷的成员。
+家庭晨祷和早饭之后，一天的正事从九点钟的主日学校（Sunday-school）开始。我们在那里学《教义问答》（Catechism）和《圣经》，一直学到十点一刻，然后列队穿过马路进入教堂。那是一座老式的大建筑，建于查理二世（Charles II）时代。堂内地面布满高高的长椅席位。屋顶由三四根从地面直抵天花板的高大木柱支撑，楼廊则由较短的柱子撑着。一侧靠墙立着一座巨大的橡木讲坛，讲坛下方、正对牧师的地方是“唱诗席”，歌手和乐师们坐在那里——乐师们吹奏单簧管、长笛，拉小提琴和大提琴。正前方是一道长长的围栏席位，称作圣餐席，通常坐着一群会众中较贫穷的成员。
 
 每个星期日有三场礼拜，此外还有间歇举行的祷告会，不过那些我当时还不参加。每场礼拜的程序是：一首圣诗，诵读《圣经》，又一首圣诗，一段祷告，讲道，第三首圣诗，最后一段简短的祷告。《圣经》的诵读不带任何评注或讲解，我也不记得有哪一次听到过对误译之处的更正。
 
-头一场祷告，即所谓「长祷告」，是一场可怕的虚礼，讲道人要把它熬完，实在是一桩苦差。再也想不出什么东西，能比它更全然不像《新约》里教导我们的那个典范了。它通常以承认我们众人皆是罪人开场，却从不承认任何一件具体的罪，接着便是与上帝的一番对话，同我多年后在下议院（House of Commons）听到的极为相似——每逢议会开幕，动议和附议致君主答词的议员们发表的演说，便是那种腔调。
+头一场祷告，即所谓“长祷告”，是一场可怕的虚礼，讲道人要把它熬完，实在是一桩苦差。再也想不出什么东西，能比它更全然不像《新约》里教导我们的那个典范了。它通常以承认我们众人皆是罪人开场，却从不承认任何一件具体的罪，接着便是与上帝的一番对话，同我多年后在下议院（House of Commons）听到的极为相似——每逢议会开幕，动议和附议致君主答词的议员们发表的演说，便是那种腔调。
 
 ===Original===
 In all the religion of that day nothing was falser than the long prayer. Direct appeal to God can only be justified when it is passionate. To come maundering into His presence when we have nothing particular to say is an insult, upon which we should never presume if we had a petition to offer to any earthly personage. We should not venture to take up His time with commonplaces or platitudes; but our minister seemed to consider that the Almighty, who had the universe to govern, had more leisure at His command that the idlest lounger at a club. Nobody ever listened to this performance. I was a good child on the whole, but I am sure I did not; and if the chapel were now in existence, there might be traced on the flap of the pew in which we sat many curious designs due to these dreary performances.
@@ -70,7 +70,7 @@ The evening service was the most trying to me of all these. I never could keep a
 ===Chinese===
 在那时的一切宗教仪节里，没有比长祷告更虚假的了。直接向上帝呼求，唯有出于炽热的情感时才站得住脚。若无甚可说却到祂面前絮絮不休，是一种冒犯；这种冒犯，我们即便向世上任何一位权贵递呈请愿，也决不敢造次。我们不该拿陈词滥调去占用祂的时间；可我们的牧师似乎认为，这位统辖宇宙的全能者，手头的闲暇竟比俱乐部里最闲散的懒汉还多。这种表演从来无人聆听。我大体上算个乖孩子，但我敢肯定自己没有听；倘若那座教堂至今还在，我们家座位的那块翻板上，也许还能找到许多奇奇怪怪的花样图样，都是这些沉闷表演的产物。
 
-讲道也好不了多少。它通常由一节经文起头，那不过是挂一篇讲章的钉子，而讲章从一月到十二月几乎千篇一律。牧师总是从人的堕落讲起，铺陈救赎的方案，末了在上午描绘圣徒的福乐，在晚上描绘沉沦者的下场。按老传统，上午应当讲「经历」——就是说，给蒙拣选的人以安慰——晚上则留给他们那些不那么幸运的弟兄。
+讲道也好不了多少。它通常由一节经文起头，那不过是挂一篇讲章的钉子，而讲章从一月到十二月几乎千篇一律。牧师总是从人的堕落讲起，铺陈救赎的方案，末了在上午描绘圣徒的福乐，在晚上描绘沉沦者的下场。按老传统，上午应当讲“经历”——就是说，给蒙拣选的人以安慰——晚上则留给他们那些不那么幸运的弟兄。
 
 晚礼拜是我最难熬的一场。我总也撑不住瞌睡，而又知道在福音布道之下睡着是一桩罪。冬天，教堂里点着巨大的枝形吊灯，四周一圈圈全是蜡烛。蜡烛需要不停地剪芯，我至今还能看见那老人在礼拜进行到一半时提着一把硕大的剪芯剪绕着吊灯走动，剪刀开合，咔哒作响。我多么羡慕他啊——他有这半属俗务的差事，可以挡住那可怕的睡意！我又多么羡慕引座员，他获准站在法衣室门口，时不时可以溜进法衣室去，倘若听见不敬的男孩在墓地里玩耍，甚至还能溜进墓园！炎热夜晚教堂里的空气污浊不堪，更添我的难受。冬天里，门窗紧闭之时，我常看见玻璃窗内侧淌着水汽，妇人们被抬出去时已昏厥过去。
 
@@ -112,7 +112,7 @@ However, the end of it was, that I was proposed for acceptance, and two deacons 
 ===Chinese===
 可以想见，在保罗（Paul）的布道之下，人可能骤然痛悟一生蹉跎，同时又对那位直到那时还被人轻看的加利利人（Galilean）骤然生出依恋。未被发现的力量可能随即释放出来，同样地，种种卑下的软弱与倾向也可能随即被永远禁锢；其结果真正是脱去旧人、穿上新人。爱向来有大能造成这样的转变；使徒们所理解的那种皈依，其确切的对应之物，每当一个男人因挚爱某个他敬慕的女子而从恶行中得救赎，或一个女孩因做了母亲而从懒散虚荣中回转时，都能见到。
 
-但皈依这件事，按我当年的理解、也按如今通行的理解，是全然没有意义的。我知道自己必须成为「上帝的儿女」，过了一些时候也自称是了；可我想不起自己成了什么与从前不同的东西，顶多不过比先前更虚伪了些——不是对别人宣称我自己明知不信的东西，而是对我自己这样宣称。我不得不声明自己确知有罪；确知救赎之功有效；确知我已蒙赦免；确知圣灵已浇灌在我心里；还得确知一大堆别的、纯粹空话的事情。
+但皈依这件事，按我当年的理解、也按如今通行的理解，是全然没有意义的。我知道自己必须成为“上帝的儿女”，过了一些时候也自称是了；可我想不起自己成了什么与从前不同的东西，顶多不过比先前更虚伪了些——不是对别人宣称我自己明知不信的东西，而是对我自己这样宣称。我不得不声明自己确知有罪；确知救赎之功有效；确知我已蒙赦免；确知圣灵已浇灌在我心里；还得确知一大堆别的、纯粹空话的事情。
 
 不过，事情的结果是：有人提名接纳我为教会成员，照惯例派了两位执事来见我，考察我是否合乎教友的资格。他们说了什么、我说了什么，如今已忘得一干二净；但我清清楚楚记得被接纳的那一天。按惯例，每位申请人都要陈述一番自己的经历。我没有什么经历可讲；但人们豁免了我，理由是我生在虔诚的父母之家，因此不曾经历那些不像我这样蒙福的人在蒙召之时所必经的那场激变。
 

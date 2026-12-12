@@ -270,6 +270,7 @@ Half an hour later, Gurney touched him on the shoulder and beckoned him outside,
 “You do beat the devil!” exclaimed Gurney. “Your father’s right when he tells me you’re a mystery. Perhaps the Almighty knew what He was doing when He made you, but it takes a lot of faith to believe it! Well, I’m off. Go on back to your murdering old machine.” He climbed into his car, which he operated himself, but he refrained from setting it immediately in motion. “Well, I rubbed it in on the old man that you had warned him not to slide his hand along too far, and that he got hurt because he didn’t pay attention to your warning, and because he was trying to show you how to do something you were already doing a great deal better than he could. You tell him I’ll be around to look at it and change the dressing tomorrow morning. Goodbye.”
 
 ===Chinese===
+
 “瞧瞧，瞧瞧！”医生伸了伸懒腰，连连跺着脚。“跟我一道兜风去吧。他准了你做检查的这点工夫，你尽管歇着，还有——”
 
 “哪儿的话，”比布斯说。“我要陪我那台老吞锌的家伙守到五点钟。跟你说了，我*喜欢*它！”
@@ -278,7 +279,7 @@ Half an hour later, Gurney touched him on the shoulder and beckoned him outside,
 
 “这我说不好，”比布斯沉吟道；“不过至少，吞锌的家伙不打扰我思想。比起做买卖来，这日子强；这一点我有把握。我什么都不想改变。眼下这种日子让我照这样过到寿命的尽头，我也心满意足。”
 
-“你可真叫人没辙！”格尼大声说。“你父亲对我说你是个谜，他说得一点不差。造你的那会儿，全能的主也许知道自己在干什么，可要人信这句话，得有多的大的信心才成！好了，我走啦。回去陪你那台要人命的老机器吧。”他爬进自己那辆亲自驾驶的汽车，却没有立刻发动。“方才我在老爷子跟前把话敲死了：你早警告过他，手别顺着料送得太远，他不听你的警告，又偏要教你一样你干得比他强得多的活，这才受了伤。你转告他，明天早上我过来看伤、换药。再见。”
+“你可真叫人没辙！”格尼大声说。“你父亲对我说你是个谜，他说得一点不差。造你的那会儿，全能的主也许知道自己在干什么，可要人信这句话，得有多大的信心才成！好了，我走啦。回去陪你那台要人命的老机器吧。”他爬进自己那辆亲自驾驶的汽车，却没有立刻发动。“方才我在老爷子跟前把话敲死了：你早警告过他，手别顺着料送得太远，他不听你的警告，又偏要教你一样你干得比他强得多的活，这才受了伤。你转告他，明天早上我过来看伤、换药。再见。”
 
 ===Original===
 But when he paid the promised visit, the next morning, he did more than change the dressing upon the damaged hand. The injury was severe of its kind, and Gurney spent a long time over it, though Sheridan was rebellious and scornful, being brought to a degree of tractability only by means of horrible threats and talk of amputation. However, he appeared at the dinner-table with his hand supported in a sling, which he seemed to regard as an indignity, while the natural inquiries upon the subject evidently struck him as deliberate insults. Mrs. Sheridan, having been unable to contain her solicitude several times during the day, and having been checked each time in a manner that blanched her cheek, hastened to warn Roscoe and Sibyl, upon their arrival at five, to omit any reference to the injury and to avoid even looking at the sling if they possibly could.
@@ -392,9 +393,10 @@ As the second reached its conclusion, George appeared in the broad doorway, seem
 Sibyl stiffened in her chair; her lips parted, and she watched with curious eyes the vanishing back of the white jacket.
 
 ===Chinese===
+
 比布斯退了出去。“你有时候可真像是个硬心肠的人！”他说。
 
-不过他还是乖乖地去了那间金漆锦缎的屋子，母亲、妹妹和嫂子按安息日的老例，无可奈何地退守在那里。伊迪丝坐在一个角落里，两只脚尖磕来磕去，眼睛看着脚；西比尔坐在屋子正中，端详一枚刚从领口摘下的胸针；谢里丹太太则在一堆唱片里翻拣，那堆唱片清一色全是卡鲁索（Caruso）和拉格泰姆。她挑了一张后者，嘴上说觉得它“蛮好看的”，跟着又放了一张前者，说了同一句评语。
+不过他还是乖乖地去了那间金漆锦缎的屋子，母亲、妹妹和嫂子按安息日的老例，无可奈何地退守在那里。伊迪丝坐在一个角落里，两只脚尖磕来磕去，眼睛看着脚；西比尔坐在屋子正中，端详一枚刚从领口摘下的胸针；谢里丹太太则在一堆唱片里翻拣，那堆唱片清一色全是卡鲁索（Caruso）和拉格泰姆。她挑了一张后者，嘴上说觉得它“蛮好听的”，跟着又放了一张前者，说了同一句评语。
 
 第二张唱到收梢，乔治出现在宽大的门口，看上去像是有事来传，却不开口。他只是朝伊迪丝慈眉善目地一笑，伊迪丝立刻离屋出去，乔治侧身让她先行，随后跟着她在门厅里一道隐去，一派外交得手的神气。他把一件事表明得再清楚不过：伊迪丝给了他秘密吩咐，而一丝不苟地照办，正是他的得意与乐事。
 
@@ -412,9 +414,10 @@ Sibyl bit her lip and began to tap her chin with the brooch. After a little whil
 “Edith?” he repeated, opening his eyes blankly. “Is she gone?”
 
 ===Chinese===
+
 “这是怎么回事？”她低声问，语气却尖利。
 
-“这儿还有一张蛮好看的唱片，”谢里丹太太说，分明紧张得很，却装作没听见。说着她把那音乐放了出去。
+“这儿还有一张蛮好听的唱片，”谢里丹太太说，分明紧张得很，却装作没听见。说着她把那音乐放了出去。
 
 西比尔咬住嘴唇，开始用那枚胸针轻点自己的下巴。过了一小会儿，她转向比布斯——他半躺半倚在一张金椅子里，眼睛闭着。
 
@@ -556,13 +559,14 @@ There was, in fact, a spreading red stain upon the bandages at the tips of the f
 “Yes, I’ll look out! I’d ’a’ told you today he wasn’t to be allowed on the premises, but I had other things on my mind. I had Abercrombie look up this young man privately, and he’s no ’count. He’s no ’count on earth! He’s no good! He’s *nothin’*! But it wouldn’t matter if he was George Washington, after what’s happened and what I’ve heard tonight!”
 
 ===Chinese===
+
 “就*不*是一刀两断！”伊迪丝喊道，从母亲手里挣脱出来。“你*瞧着*吧！你会明白的！你会明白会出什么样的事！*他*干什么了？我看我要是都能受得了，就轮不着*你*来管，对不对？*他*到底干什么了，我倒想请教？你什么都不知道。你当他不会告诉我*吗*？他刚上那边去走动，她就为他神魂颠倒，他跟她调过一点点情。他干的全部就是这个，而且那还是在遇见*我*以前！打那以后他就不肯了，再说那本来也算不了什么——他对那件事从头到尾没认真过一分钟。*她*倒一心要它认真，铁了心不肯撒手。他早就告诉过她，他心里有的是我，可她一直揪住他不放，还——”
 
 “行了，”谢里丹厉声说；“这是*他*那一头的说法！够了！他再不许进这座房子！”
 
 “你给我当心！”伊迪丝喊。
 
-“是，我会当心的！今天我本就要告诉你，不许他踏上这里的地界，可我心里搁着别的事。我私下里叫阿伯克龙比（Abercrombie）查过这个年轻人，他是个不成器的东西。他是天底下顶顶不成器的！他没一样好的！他*什么都不是*！可就算他是乔治·华盛顿（George Washington），出了今晚这些事、听了我今晚听来的这些话，也全一样的白搭！”
+“是，我会当心的！今天我本就要告诉你，不许他踏上这里的地界，可我心里搁着别的事。我私下里叫阿伯克龙比查过这个年轻人，他是个不成器的东西。他是天底下顶顶不成器的！他没一样好的！他*什么都不是*！可就算他是乔治·华盛顿（George Washington），出了今晚这些事、听了我今晚听来的这些话，也全一样的白搭！”
 
 ===Original===
 “But, papa,” Mrs. Sheridan began, “if Edie says it was all Sibyl’s fault, makin’ up to him, and he never encouraged her much, nor﻿—”

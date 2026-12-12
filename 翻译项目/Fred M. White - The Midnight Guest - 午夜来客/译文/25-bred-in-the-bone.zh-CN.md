@@ -28,7 +28,8 @@ Still, the miscreant must be near at hand. He might even be watching the solitar
 This being done, Walter crept back again and took up a position at the foot of an acacia. If Valdo entered the studio at all he was bound to come that way. Doubtless he had made his way over the roof, and presently it would be an easy matter to flutter from the dome on to the top of the acacia. Such a plan as this would present no difficulties to the flying man. Therefore, Walter braced himself for the effort which would be required of him presently.
 
 ===Chinese===
-做完这一切，沃尔特又悄悄摸了回去，在一株洋槐脚下站定。瓦尔多若要进画室，就非打这条路经过不可。无疑他是打屋顶上过来的，待会儿从穹顶飘落到洋槐树顶上，也是一桩轻而易举的事。这样的路数，对‘飞人’来说毫无难处。于是沃尔特振作精神，准备迎接转眼便要落到他头上的那场搏斗。
+
+做完这一切，沃尔特又悄悄摸了回去，在一株洋槐脚下站定。瓦尔多若要进画室，就非打这条路经过不可。无疑他是打屋顶上过来的，待会儿从穹顶飘落到洋槐树顶上，也是一桩轻而易举的事。这样的路数，对“飞人”来说毫无难处。于是沃尔特振作精神，准备迎接转眼便要落到他头上的那场搏斗。
 
 ===Original===
 He had not much doubt as to the issue. From the point of physical strength he was a match and more than a match for the Italian. There was just the chance that the latter might make use of his knife, but that had to be risked. A quarter of an hour passed slowly, and Walter was beginning to get impatient. What he most feared now was that Lord Ravenspur might return and demand to know why the studio was in darkness. This would probably have the effect of scaring Valdo away, and Walter would have all his trouble for his pains.
@@ -100,7 +101,8 @@ With a defiant air the Italian took and lighted a cigarette. He did not appear i
 “Why play with me?” Walter asked contemptuously. “It is some days since you were here last. To refresh your memory, I am alluding to the night when you came here by way of the ventilator in the dome, and made a murderous attack upon my uncle, who owes his life to the fact that I was not very far away. It is no use your denying this, because I am in a position to prove it. I dare say you congratulated yourself upon the fact that you got clear away. You would chuckle to think how mystified we all were. Here is a murderous onslaught made upon a public man in his own studio, from which there is no exit but the door; and on the night of the strange affair the door was locked. No one but a bird could have escaped through the ventilator. You can picture to yourself what a sensation the business would have caused if the police had been called in and the affair made known to the Press. Now I dare say you wonder why the police were not called in at once?”
 
 ===Chinese===
-“何必拿我耍着玩呢？”沃尔特轻蔑地问，“你上一回来此地，还不过是几天前的事。帮你把记忆提一提：我说的是那一夜，你从穹顶的通风口钻进来，对我叔父下了凶手的毒手，他老人家能保住性命，全亏我当时离得不算远。你抵赖这个也无用，因为我有本事证实它。我料想你曾暗自庆幸，居然脱身得干干净净。你想到我们大家如何一头雾水，准会偷着乐。瞧吧：一位社会名流，在自己那间除了房门再无出口的画室里，遭了凶杀式的猛袭；而那桩怪事发生的当晚，房门偏偏是锁着的。除了鸟儿，谁也别想从通风口里逃出去。你不妨自己设想一下，倘若当时叫来警察、把事情捅给报界，这桩案子会掀起多大的风波。这下我料想你又要问了：为什么当时没有立刻叫警察？”
+
+“何必拿我耍着玩呢？”沃尔特轻蔑地问，“你上一回来此地，还不过是几天前的事。帮你把记忆提一提：我说的是那一夜，你从穹顶的通风口钻进来，对我叔父下了毒手，他老人家能保住性命，全亏我当时离得不算远。你抵赖这个也无用，因为我有本事证实它。我料想你曾暗自庆幸，居然脱身得干干净净。你想到我们大家如何一头雾水，准会偷着乐。瞧吧：一位社会名流，在自己那间除了房门再无出口的画室里，遭了凶杀式的猛袭；而那桩怪事发生的当晚，房门偏偏是锁着的。除了鸟儿，谁也别想从通风口里逃出去。你不妨自己设想一下，倘若当时叫来警察、把事情捅给报界，这桩案子会掀起多大的风波。这下我料想你又要问了：为什么当时没有立刻叫警察？”
 
 ===Original===
 Silva pulled at his cigarette savagely, but made no reply.

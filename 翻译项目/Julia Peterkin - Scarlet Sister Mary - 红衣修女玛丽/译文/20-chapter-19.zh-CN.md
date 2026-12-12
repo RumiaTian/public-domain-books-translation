@@ -1,4 +1,4 @@
-## XIX / 十九
+## XIX / 第十九章
 
 ===Original===
 Peach buds were swelling, trees were in bloom, birds chirped around them, but Mary and crippled Budda Ben sat on the woodpile talking so earnestly she completely forgot to enjoy the morning’s bright sunshine. Misery filled his dull red-rimmed eyes. His high-pitched outbursts of fury were pitiful. Mary begged him to be quiet, not to make himself sick. Ranting could do no good in the world; what was done was done.

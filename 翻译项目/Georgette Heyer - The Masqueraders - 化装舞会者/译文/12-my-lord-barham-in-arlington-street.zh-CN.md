@@ -104,7 +104,8 @@ He looked at her affectionately. “For you, my beautiful Prue, I plan a great m
 “A Royal Prince, belike?” said Prudence, unimpressed.
 
 ===Chinese===
-「眼下嘛，*mes enfants*，你们是梅里奥特先生和梅里奥特小姐。我恭维你们一句：演得妙极了。我看得出，你们继承了我的一部分天纵之才。」他朝他们飞了个指尖吻。「等我理妥一切，你们便是尊贵的罗宾·特雷梅因和尊贵的普鲁登丝·特雷梅因了。」
+
+「眼下嘛，*mes enfants*，你们是梅里奥特先生和梅里奥特小姐。我恭维你们一句：演得妙极了。我看得出，你们继承了我的一部分天纵之才。」他朝他们飞了个指尖吻。「等我理妥一切，你们便是尊敬的罗宾·特雷梅因和尊敬的普鲁登丝·特雷梅因了。」
 
 「巴勒姆的。」普鲁登丝插话道。
 

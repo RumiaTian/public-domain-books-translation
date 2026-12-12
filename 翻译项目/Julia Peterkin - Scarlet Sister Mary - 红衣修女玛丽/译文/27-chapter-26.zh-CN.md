@@ -217,8 +217,6 @@ He picked up his suitcase and walked away.
 「再会了，朱利。」
 
 他提起提箱，走开了。
-
----
 			
 
 ===Original===
@@ -242,8 +240,6 @@ Mary turned one of the smoking hot cakes over before she answered. “I don’ k
 「他从哪儿来的，玛丽妹子？」另一个问。
 
 玛丽先把一张冒着热气的热饼翻了个面，才答话：「我不知道他从哪儿来，也不知道他要往哪儿去；再说呢，我也不管。」她听着挺有胆气，心里那颗心却在胸口狂跳，滚烫的眼泪刺得她眼睛生疼。
-
----
 			
 
 ===Original===

@@ -256,6 +256,7 @@ They exchanged glances.
 
 “Unless I am mistaken” said carefully, “this is the late Mr. Willie Jakobs.”
 ===Chinese===
+
 「行。」他说，「我去把手术台备好。」
 
 几分钟后，六条汉子抬进来那不省人事的伤者。那是一张两人都熟的脸。
@@ -268,7 +269,6 @@ They exchanged glances.
 
 「如果我没认错，」他斟酌着说，「这位就是已故的威利·雅各布斯先生。」
 
----
 ===Original===
 That evening May Sandford sat alone in her room reading. Her father, when he had come in to say goodbye to May before going to a directors’ dinner, had left her ostensibly studying an improving book, but the volume now lay unheeded at her side.
 

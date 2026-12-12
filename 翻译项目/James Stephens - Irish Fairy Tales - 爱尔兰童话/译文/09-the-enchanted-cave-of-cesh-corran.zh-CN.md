@@ -19,9 +19,6 @@ Goll mac Morna did not admit so much in words, but he admitted it in all his act
 
 ===Chinese===
 戈尔·麦克·莫尔纳（Goll mac Morna）嘴上不肯承认这么多，行动上却全认了：虽然他从不错过任何一个杀芬恩族人的机会——巴斯克内氏族（clann-Baiscne）与莫尔纳氏族（clann-Morna）之间，结着血海世仇——可芬恩一声召唤，戈尔便会咆哮着扑来相助，像守在伴侣身旁温柔发威的狮子。其实连召唤都用不着，因为芬恩一受威胁，戈尔心里便有感应；哪怕正把芬恩的亲兄弟打到只剩半条命，他也会撂下那人，飞身赶往用得着他臂膀的地方。当然，他从没得过一声道谢，因为芬恩虽然爱戈尔，却不欢喜他——而戈尔对芬恩，怀的也是同一样心思。
-
----
-
 ===Original===
 Fionn, with Conán the Swearer and the dogs Bran and Sceólan, was sitting on the hunting-mound at the top of Cesh Corran. Below and around on every side the Fianna were beating the coverts in Legney and Brefny, ranging the fastnesses of Glen Dallan, creeping in the nut and beech forests of Carbury, spying among the woods of Kyle Conor, and ranging the wide plain of Moy Conal.
 
@@ -350,7 +347,7 @@ The three sisters then tied the heroes with every kind of loop and twist and kno
 “What a place you must hunt whiskers in!” he mumbled savagely. “Who wants whiskers?” he groaned.
 
 ===Chinese===
-“找颊须居然要到这种地方来！”他凶巴巴地嘟囆。“谁稀罕颊须啊？”他哀叹道。
+“找颊须居然要到这种地方来！”他凶巴巴地嘟囔。“谁稀罕颊须啊？”他哀叹道。
 
 ===Original===
 But Fionn was thinking of other things.
@@ -709,9 +706,6 @@ As the Fianna turned homewards Fionn spoke to his great champion and enemy.
 
 ===Chinese===
 “她便是你的妻子了。”芬恩说。
-
----
-
 ===Original===
 But that did not prevent Goll from killing Fionn’s brother Cairell later on, nor did it prevent Fionn from killing Goll later on again, and the last did not prevent Goll from rescuing Fionn out of hell when the Fianna-Finn were sent there under the new God. Nor is there any reason to complain or to be astonished at these things, for it is a mutual world we llve in, a give-and-take world, and there is no great harm in it.
 

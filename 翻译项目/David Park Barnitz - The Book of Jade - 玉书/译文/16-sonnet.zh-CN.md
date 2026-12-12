@@ -50,13 +50,14 @@ Past his few days in anguish and despair;
  Until Peace found him in his glory dead.
 
 ===Chinese===
+
 其中也有神圣的波德莱尔（Baudelaire），
 
  尽管他蒙受了至高的命运，
 
  得以聆听蒙福的缪斯在天上歌唱，
 
- 他仍将在剧痛与绝望中度尽短短时日；
+他仍在剧痛与绝望中度过了短短时日；
 
  但他从不曾低垂他哀愁的头颅，
 

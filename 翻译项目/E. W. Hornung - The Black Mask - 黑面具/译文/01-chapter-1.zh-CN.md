@@ -278,13 +278,14 @@ I raised one of the blinds, I sat upon the bed, and I had that look. It left me 
 “Rather! It’s the European paradise for such as our noble selves. But there’s no place that’s a patch on little London as a nonconductor of heat; it never need get too hot for a fellow here; if it does it’s his own fault. It’s the kind of wicket you don’t get out on, unless you get yourself out. So here I am again, and have been for the last six weeks. And I mean to have another knock.”
 
 ===Chinese===
+
 “老了些，”我承认，“不过主要是头发。”
 
 “这里头吊着一段故事，等咱们把话谈尽了再讲；虽说我常想，根子还是那场长泳。不过话说回来，厄尔巴岛（Island of Elba）这地方实在古怪，我向你担保。那不勒斯（Naples）更是古怪到底！”
 
 “你到底还是去了？”
 
-“可不！那是咱们这等高贵人物在欧洲的天堂。不过，说到不传热，天下没有一处赶得上小伦敦；在这儿，一个人永远不必“热”得受不了；当真“热”了，那是他自己招的。这儿的三柱门，你不自取出局，谁也请你不动。于是我又回来了，回来已六个星期。而且我打算再击一记。”
+“可不！那是咱们这等高贵人物在欧洲的天堂。不过，说到不传热，天下没有一处赶得上小伦敦；在这儿，一个人永远不必‘热’得受不了；当真‘热’了，那是他自己招的。这儿的三柱门，你不自取出局，谁也请你不动。于是我又回来了，回来已六个星期。而且我打算再击一记。”
 
 ===Original===
 “But surely, old fellow, you’re not awfully fit, are you?”
@@ -470,9 +471,10 @@ It was half-past ten when we left the flat, in an interval of silence on the noi
 “There are two entrances to these mansions,” he explained between stars and chimney-stacks: “one to our staircase, and another round the corner. But there’s only one porter, and he lives on the basement underneath us, and affects the door nearest home. We miss him by using the wrong stairs, and we run less risk of old Theobald. I got the tip from the postmen, who come up one way and down the other. Now, follow me, and look out!”
 
 ===Chinese===
+
 我们离开公寓时是十点半，正赶上那嘈杂楼梯上一段空窗。我们谨慎的脚步没有惊破这段空窗。然而在平台上，一桩意外正等着我。拉夫尔斯没有领我下楼，反而带我上了两层，一路走到一片平坦的屋顶上。
 
-“这幢楼有两个入口，”他在星子与烟囱之间解说，“一个通咱们的楼梯，另一个在拐角上。门房却只有一个，住在咱们底下的地下室，惯守离家最近的那扇门。咱们走那“错的”楼梯便避开了他，撞上老西奥博尔德的风险也小些。这诀窍是跟邮差学的：他们从一边上，从另一边下。来，跟着我，脚下留神！”
+“这幢楼有两个入口，”他在星子与烟囱之间解说，“一个通咱们的楼梯，另一个在拐角上。门房却只有一个，住在咱们底下的地下室，惯守离家最近的那扇门。咱们走那‘错的’楼梯便避开了他，撞上老西奥博尔德的风险也小些。这诀窍是跟邮差学的：他们从一边上，从另一边下。来，跟着我，脚下留神！”
 
 ===Original===
 There was indeed some necessity for caution, for each half of the building had its L-shaped well dropping sheer to the base, the parapets so low that one might easily have tripped over them into eternity. However, we were soon upon the second staircase, which opened on the roof like the first. And twenty minutes of the next twenty-five we spent in an admirable hansom, skimming east.

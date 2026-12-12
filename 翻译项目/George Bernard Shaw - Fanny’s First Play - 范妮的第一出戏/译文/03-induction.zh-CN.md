@@ -231,13 +231,13 @@ The end of a saloon in an old-fashioned country house (Florence Towers, the prop
 
 **伯爵**：*（耸耸肩。）* 我猜不着。
 
-**萨沃亚德**：十几尼，外加车马费。弗劳纳·班纳尔那十几个尼，我不能不给。少了他不来；他开口还要五十呢。我只好照给，因为请不到他，就等于一位也没请。
+**萨沃亚德**：十几尼，外加车马费。弗劳纳·班纳尔那十几尼，我不能不给。少了他不来；他开口还要五十呢。我只好照给，因为请不到他，就等于一位也没请。
 
 **伯爵**：可要是弗拉内尔先生——
 
 **萨沃亚德**：*（骇然。）* 是弗劳纳·班纳尔。
 
-**伯爵**：——要是班纳尔先生独吞了这十几个尼，其余几位怎么办？
+**伯爵**：——要是班纳尔先生独吞了这十几尼，其余几位怎么办？
 
 **萨沃亚德**：哦，那个我有法子。既是这么一桩高级事体，我头一个去请的是特罗特。
 
@@ -335,7 +335,7 @@ The end of a saloon in an old-fashioned country house (Florence Towers, the prop
 
 **Savoyard**：Pleased to meet you, Miss O'Dowda. The cocked hat is all right. Trotter is a member of the new Academic Committee. He induced them to go in for a uniform like the French Academy; and I asked him to wear it.
 ===Chinese===
-***范妮·奥多达**（Fanny O'Dowda）急匆匆穿过幕布出来，又兴奋又紧张。一位十九岁的姑娘，衣装同她父亲的正相配。
+***范妮·奥多达**（Fanny O'Dowda）急匆匆穿过幕布出来，又兴奋又紧张。一位十九岁的姑娘，衣装同她父亲的正相配。*
 
 **范妮**：爸爸，爸爸，评论家们到了。有一位还戴着三角帽、挎着佩剑，像个——*（她看见了萨沃亚德）* 哦，对不住。
 

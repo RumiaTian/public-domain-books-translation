@@ -14,10 +14,7 @@ There was one drawback, however, to this satisfaction, and that was, that neithe
 “I shall be glad to see him, Robert. I thought him a mere boy, very young, but frank and pleasant as a boy should be.”
 
 ===Chinese===
-
-不过这满意里有一桩缺憾：伊迪丝对谁被引见给她、谁同她跳舞、谁带她入席，一概「毫不在意」——无论堂堂的年轻贵族还是身无分文的次子；更要命的是，她母亲也不曾对此给予应有的留意，不曾像应做的那样，看顾好女儿的笑不至虚掷。据知有一回，她竟——糊涂得不可想象！——当真把一位才华出众的年轻艺术家引见给伊迪丝，在那满堂合格佳偶的舞厅里，一个「画画的家伙」，天底下最不该送到姑娘跟前来的人。「姑娘自己走了岔、自己犯傻，你还可以说，那怪她不懂事，」林图尔说，「可这回是她母亲！」那位年轻画家舞跳得极好，人又俊爽有趣，想必超出了一般水准；整晚他都在两位夫人身边转，离开谁也不久。林图尔觉得，这种事只要再出一晚，全世界都要说这里头有名堂了，说不定哪家交际小报还要向它焦急的读者宣布：「一门婚事已定。」另一面，那一晚却值得刻下一块白石头：拉文德公爵之子、年轻的米勒弗勒侯爵，作为伊迪丝的爱慕者之一大出风头，她走到哪儿他追到哪儿，追得这傻姑娘都动了气；好在林多雷斯夫人这回还识趣，替他开脱说年纪太轻，又补一句他看着「是个不坏的孩子」——拿这话去把这样一位如意郎君荐给一个爱想入非非的姑娘，当然不是路数；不过就情形而论，能指望的大概也只此而已。
-
-几天后，丈夫宣布他已请那少年来吃饭，林多雷斯夫人极为平静地受了。她面色不动地重复了自己的称赞——
+不过这满意里有一桩缺憾：伊迪丝对谁被引见给她、谁同她跳舞、谁带她入席，一概「毫不在意」——无论堂堂的年轻贵族还是身无分文的次子；更要命的是，她母亲也不曾对此给予应有的留意，不曾像应做的那样，看顾好女儿的笑不至虚掷。据知有一回，她竟——糊涂得不可想象！——当真把一位才华出众的年轻艺术家引见给伊迪丝，在那满堂合格佳偶的舞厅里，一个「画画的家伙」，天底下最不该送到姑娘跟前来的人。「姑娘自己走了岔、自己犯傻，你还可以说，那怪她不懂事，」林图尔说，「可这回是她母亲！」那位年轻画家舞跳得极好，人又俊爽有趣，想必超出了一般水准；整晚他都在两位夫人身边转，离开谁也不久。林图尔觉得，这种事只要再出一晚，全世界都要说这里头有名堂了，说不定哪家交际小报还要向它焦急的读者宣布：「一门婚事已定。」另一面，那一晚却值得刻下一块白石头：拉文德公爵之子、年轻的米勒弗勒侯爵，作为伊迪丝的爱慕者之一大出风头，她走到哪儿他追到哪儿，追得这傻姑娘都动了气；好在林多雷斯夫人这回还识趣，替他开脱说年纪太轻，又补一句他看着「是个不坏的孩子」——拿这话去把这样一位如意郎君荐给一个爱想入非非的姑娘，当然不是路数；不过就情形而论，能指望的大概也只此而已。几天后，丈夫宣布他已请那少年来吃饭，林多雷斯夫人极为平静地受了。她面色不动地重复了自己的称赞——
 
 「我很愿意见他，罗伯特。我只当他是个孩子，年纪很小，可是坦率可爱，正该是孩子的样子。」
 
@@ -40,10 +37,7 @@ The Earl actually hesitated, stammered, almost blushed, so far as a man of fifty
 “I did not know you had been such a fool,” he cried, reddening; then after a pause, “I see no reason why Carry should be called poor. Her position at home is in some points better than our own. And it is not necessary to tell Carry of everyone who enters this house, which is so much out of her way.”
 
 ===Chinese===
-
-「我不知道你所谓的孩子是什么。我看他二十四了。」林多雷斯勋爵带着几分气恼说；随后又压低声音加了一句，像自知有件更难开口的事：「我还请了另一个人，你多半不会同样看待。我巴不得把他撇下，可要请米勒弗勒就绕不开他。他一直同他结伴旅行，算是师傅兼伴侣一类的角色，我想。」
-
-说到这里他像是停了停，攒一攒勇气；这情形太反常，妻子的疑心顿时起来了。她转过身来，一脸警觉。
+「我不知道你所谓的孩子是什么。我看他二十四了。」林多雷斯勋爵带着几分气恼说；随后又压低声音加了一句，像自知有件更难开口的事：「我还请了另一个人，你多半不会同样看待。我巴不得把他撇下，可要请米勒弗勒就绕不开他。他一直同他结伴旅行，算是师傅兼伴侣一类的角色，我想。」说到这里他像是停了停，攒一攒勇气；这情形太反常，妻子的疑心顿时起来了。她转过身来，一脸警觉。
 
 「我不怕说，让这人再同这一家照面，我心里抱歉。那桩事从头到尾当然是一场胡闹。可那年轻人自己行止无可挑剔。他个人没什么可指摘的，我倒情愿让他看看，这事在我们心里早已一笔勾销。」
 
@@ -93,7 +87,7 @@ Lady Lindores made no reply, nor was there anything further said between them on
 
 ===Chinese===
 
-林多雷斯夫人没有回答，两人之间这事也没再提起。可这知会几乎把这女人压垮了——近年来，她已学会用何等不同的眼光看待丈夫。那种撕裂至亲骨肉、如人们所说靠杀死敬意来杀死爱情的悲剧性的卑劣，前面说得够多了。杀死爱情是可怕的，但从某种意义上说也是一种解脱；一个人若已不再爱，那人的卑劣便伤不了他多少；而那些我们永不能不爱的人们堕入邪恶时，我们感到的痛，是任何别的痛都近不了的。而爱情又那样要命地顽壮，经得起那么多次戕害！林多雷斯夫人揣度出了丈夫的动机，揣度出他那种不择手段、一条道走到黑、无所顾忌的执着；这一层，连同他不是她心目中那人的每一层新发现，都让她受着苦痛的煎熬——倘若他已不再是她感情的第一对象，她本可以免了这苦。可这一点永远不会变；他的种种劣处，像烧红的铁钳撕扯着她。她不忍想它，却又不得不想它，忘也忘不掉。他既然觉得对自己的目的有用，便对重续这样一段破碎的旧交所带来的难堪与创痛毫不退缩——这在她比什么都要重，甚至重过她亲自接待那个本可能做卡丽丈夫的人的痛——那人，照世人的说法，是被卡丽用了、好去嫁个更有钱的对手的。知道这一切，她怎能看他的脸？怎能同他说话而不触到过去？可这虽然已经够糟，更揪心的是想到他何以被请来。这还得对伊迪丝交代，伊迪丝吓呆了。「爱德华！你不会是说爱德华吧，妈妈？」「是的，宝贝，我说的就是爱德华，不是别人。往后他不能叫爱德华了，对你对我，他都只是博福特先生。你父亲不得不请他，因为他同米勒弗勒勋爵在一起。」「可他要米勒弗勒勋爵做什么？我宁肯回家之前家里一个人不来，也不请爱德华。还有，妈妈，哦，您要对卡丽怎么说？」「咱们什么也不说，」母亲颤着嘴唇喊道，「一个字也不能透给她。谢天谢地，咱们没有老仆人！
+林多雷斯夫人没有回答，两人之间这事也没再提起。可这知会几乎把这女人压垮了——近年来，她已学会用何等不同的眼光看待丈夫。那种撕裂至亲骨肉、如人们所说靠杀死敬意来杀死爱情的悲剧性的卑劣，前面说得够多了。杀死爱情是可怕的，但从某种意义上说也是一种解脱；一个人若已不再爱，那人的卑劣便伤不了他多少；而那些我们永不能不爱的人们堕入邪恶时，我们感到的痛，是任何别的痛都近不了的。而爱情又那样要命地顽壮，经得起那么多次戕害！林多雷斯夫人揣度出了丈夫的动机，揣度出他那种不择手段、一条道走到黑、无所顾忌的执着；这一层，连同他不是她心目中那人的每一层新发现，都让她受着苦痛的煎熬——倘若他已不再是她感情的第一对象，她本可以免了这苦。可这一点永远不会变；他的种种劣处，像烧红的铁钳撕扯着她。她不忍想它，却又不得不想它，忘也忘不掉。他既然觉得对自己的目的有用，便对重续这样一段破碎的旧交所带来的难堪与创痛毫不退缩——这在她比什么都要重，甚至重过她亲自接待那个本可能做卡丽丈夫的人的痛——那人，照世人的说法，是被卡丽甩了、好去嫁个更有钱的对手的。知道这一切，她怎能看他的脸？怎能同他说话而不触到过去？可这虽然已经够糟，更揪心的是想到他何以被请来。这还得对伊迪丝交代，伊迪丝吓呆了。「爱德华！你不会是说爱德华吧，妈妈？」「是的，宝贝，我说的就是爱德华，不是别人。往后他不能叫爱德华了，对你对我，他都只是博福特先生。你父亲不得不请他，因为他同米勒弗勒勋爵在一起。」「可他要米勒弗勒勋爵做什么？我宁肯回家之前家里一个人不来，也不请爱德华。还有，妈妈，哦，您要对卡丽怎么说？」「咱们什么也不说，」母亲颤着嘴唇喊道，「一个字也不能透给她。谢天谢地，咱们没有老仆人！
 
 ===Original===
 
@@ -106,14 +100,7 @@ At all costs Carry must not know.” “I thought you said, mamma, that there ne
 “Oh, trust them for that,” said Rintoul, with a laugh. “Of course it is said of everybody. It will be said of you just the same; we can’t help that. But surely you can see yourself﻿—even *you* can see﻿—that when a fellow like Millefleurs actually puts himself out of the way to come after a girl like Edith﻿—”
 
 ===Chinese===
-
-无论如何不能叫卡丽知道。」「妈妈，我记得您说过，世上根本没有秘密这回事——什么事都会传开？」「我说过的，」林多雷斯夫人六神无主地喊，「你何必翻我旧话？我又不是有法子。咱们只能站稳了，尽力把它熬过去，往后的祸福少想一点。没有别的路。」
-
-林多雷斯夫人就是这样挡下了孩子的一连串追问。至于林图尔勋爵，他宣称自己完全理解父亲。「要是把博福特撇在外头，他准往米勒弗勒脑袋里灌满各色成见。我自己也不想见那家伙；可没法子的事，也只好办了。」他说。
-
-「他什么也不会说，这倒笃定。再说那孩子的看法，于我们算什么？」林多雷斯夫人说。儿子睁大眼睛瞪了她片刻。「妈妈，您真是我见过的最不可思议的女人，」他说，「您要是装傻，这傻装得高明极了；您要是真傻，那这份天真也是天下少有。怎么，您不知道人人都在追米勒弗勒？他是本社交季头号的好姻缘。但愿伊迪丝还有点指望。」
-
-林多雷斯夫人双手掩面，恨这光亮。连她的男孩也这样！他们同她并排走着那条不体面的路，几乎不信她居然看不出、居然不与他们同心，居然心里不赞成他们的一切努力。
+无论如何不能叫卡丽知道。」「妈妈，我记得您说过，世上根本没有秘密这回事——什么事都会传开？」「我说过的，」林多雷斯夫人六神无主地喊，「你何必翻我旧话？我又不是有法子。咱们只能站稳了，尽力把它熬过去，往后的祸福少想一点。没有别的路。」林多雷斯夫人就是这样挡下了孩子的一连串追问。至于林图尔勋爵，他宣称自己完全理解父亲。「要是把博福特撇在外头，他准往米勒弗勒脑袋里灌满各色成见。我自己也不想见那家伙；可没法子的事，也只好办了。」他说。「他什么也不会说，这倒笃定。再说那孩子的看法，于我们算什么？」林多雷斯夫人说。儿子睁大眼睛瞪了她片刻。「妈妈，您真是我见过的最不可思议的女人，」他说，「您要是装傻，这傻装得高明极了；您要是真傻，那这份天真也是天下少有。怎么，您不知道人人都在追米勒弗勒？他是本社交季头号的好姻缘。但愿伊迪丝还有点指望。」林多雷斯夫人双手掩面，恨这光亮。连她的男孩也这样！他们同她并排走着那条不体面的路，几乎不信她居然看不出、居然不与他们同心，居然心里不赞成他们的一切努力。
 
 「这又是怎么了？」林图尔说，「说真的，我都不知道该怎么说话了。有时候您什么事都看得开。有时候没事也要炸。」
 
@@ -150,12 +137,9 @@ As he sat stroking that moustache which was not very mature yet, but rather youn
 Rintoul, arrested in his speech, stared for a moment open-mouthed; and then he shook his head with a look of impatient toleration, and uttered a weary sigh. “If you will not hear reason, of course it’s in vain my arguing with you,” he said.
 
 ===Chinese===
-
 「这个嘛，」林图尔捻着小胡子说，「照您说的，比不得那么盛，路数或许也不同。米勒弗勒在场时，我当然算不得什么；可是您知道，天边没有米勒弗勒的时候——嘿，一个人也有一个人的行情，母亲。头一样，这是个老封号，还有苏格兰的田产——人们或许把它们想得比实际好。女继承人还不至于朝我头上扔；可总归，您知道，大体上——」
 
-他坐在那里捻着那撇还不见老成、就年岁而言嫌嫩嫌稀的小胡子，嘴角挂一丝收敛的得意，一副把自己的好处满不在乎的做派——哪个女人忍得住不笑？可母亲笑自己的男孩时，那可笑刺痛她的地方，比逗乐她的多。
-
-「明白了，」她说，「那么罗宾，你这样眼明心亮，你想不想：这位年轻人若受了咱们的殷勤，会不会把咱们的用心看穿，笑话咱们——抓他（是这个词吧？）的努力，笑得同你自己一样？」
+他坐在那里捻着那撇还不见老成、就年岁而言嫌嫩嫌稀的小胡子，嘴角挂一丝收敛的得意，一副把自己的好处满不在乎的做派——哪个女人忍得住不笑？可母亲笑自己的男孩时，那可笑刺痛她的地方，比逗乐她的多。「明白了，」她说，「那么罗宾，你这样眼明心亮，你想不想：这位年轻人若受了咱们的殷勤，会不会把咱们的用心看穿，笑话咱们——抓他（是这个词吧？）的努力，笑得同你自己一样？」
 
 「没错，」林图尔说，「他当然会看穿；可一个人起了意，那有什么要紧？他自然知道你们想抓就尽量抓——这还用说——人人都想抓他；可他要是喜欢伊迪丝，就满不在乎——只要他喜欢伊迪丝——」
 
@@ -168,14 +152,7 @@ Rintoul, arrested in his speech, stared for a moment open-mouthed; and then he s
 These several encounters, and the heavy thought of what might be to come soon, took away all the gloss of pleasure that had been upon Lady Lindores’s first entrance into society. She thought, indeed, there had never been any pleasure at all in it; but this was an unintentional self-deception. She thought that Carry’s pale image had come between her and every lighter emotion. She did not herself know how natural she was﻿—her mood changing, her heart rising in spite of herself, a bright day, a pleasant company, the consciousness of being approved, and even admired, giving her some moments of gratification in spite of all; but after these discussions, she was so twisted and turned the wrong way, so irritated and disenchanted by her husband and son, that she felt herself sick and disgusted with London and all the world. If she could but get home! but yet at home there was poor Carry, who would ask after everything, and from whom it would be so difficult to conceal the reappearance of her old lover: if she had but wings like a dove!﻿—but oh, whither to go to be at rest! One must be alone, and free of all loves and relationships, to hope for that anywhere by flight. And what was before her was appalling to her: to meet the man whom she had thought of as her son, to keep a calm countenance, and talk to him as if no different kind of intercourse had ever been between them﻿—to avoid all confidence, all *épanchements*, and to keep him at the safe distance of acquaintanceship: how was she to do it? She said to herself that she did not know how to look him in the face, he who had been so deeply wronged. And then she began to hope that he, full of delicacy and fine feeling as he used to be, would see how impossible it was that they should meet, and would refuse to come. This hope kept her up till the last moment. When the evening came, it was with a quivering emotion which she could scarcely restrain, that she waited to receive her guests, hoping more strenuously every moment, and trying to persuade herself, that Beaufort would not come. He had accepted the invitation; but what was that? He would accept, no doubt, in order to show them that he had got over it﻿—that he bore no malice﻿—and then he would send his excuses. Her eyes were feverish with eagerness and suspense when the door opened.
 
 ===Chinese===
-
-这几场交锋，加上对不久将临之事的沉重思虑，把林多雷斯夫人初入社交界的那层欢愉的光泽剥了个干净。她当真觉得这里头从来就没有过什么欢愉；可这是不自知的自欺。她以为卡丽那张苍白的脸隔在了她同一切轻快情绪之间。她不知道自己其实多么顺乎天性——心绪流转，心气不由自主地扬起，一个晴朗的日子，一席愉快的伴侣，被人认可、甚至被人爱慕的自觉，都在给她片刻的满足，不顾一切；可是经过这几番谈论，她被丈夫和儿子拧得转错了方向，气恼得幻灭，只觉得自己对伦敦、对整个世界都腻透了。
-
-她要是能回家就好了！可家里又有可怜的卡丽，样样都要问，旧情人重现这事，瞒她何其难：她要有鸽子的翅膀多好！——可是哦，飞到哪儿才得安息！人只有孑然一身、摆脱一切情缘牵挂，才敢指望逃到哪里都寻得着安息。
-
-而摆在她面前的事令她胆寒：见那个她曾当作儿子的人，面容镇定，同他交谈，仿佛他们之间从未有过别样的亲密——避开一切知心话、一切情感的倾诉，把他保持在熟人的安全距离上：这叫她怎么做得到？她对自己说，她不知道怎样看他的脸——他，那个受了那么深冤屈的人。
-
-随后她开始希望：他，像当年那样细腻多感的人，会看出他们相见多么不妥，会辞谢不来。这个指望撑她到最后关头。到晚上，她强抑着颤巍巍的情绪等候迎客，一刻比一刻更切地盼着、也劝着自己相信：博福特不会来。他接受了邀请；可那算什么？他接受，无疑是为了向他们表明他迈过去了这道坎——他不记仇——过后他自会送来告罪的条子。门开时，她的眼睛急切悬虑得发烫。
+这几场交锋，加上对不久将临之事的沉重思虑，把林多雷斯夫人初入社交界的那层欢愉的光泽剥了个干净。她当真觉得这里头从来就没有过什么欢愉；可这是不自知的自欺。她以为卡丽那张苍白的脸隔在了她同一切轻快情绪之间。她不知道自己其实多么顺乎天性——心绪流转，心气不由自主地扬起，一个晴朗的日子，一席愉快的伴侣，被人认可、甚至被人爱慕的自觉，都在给她片刻的满足，不顾一切；可是经过这几番谈论，她被丈夫和儿子拧得转错了方向，气恼得幻灭，只觉得自己对伦敦、对整个世界都腻透了。她要是能回家就好了！可家里又有可怜的卡丽，样样都要问，旧情人重现这事，瞒她何其难：她要有鸽子的翅膀多好！——可是哦，飞到哪儿才得安息！人只有孑然一身、摆脱一切情缘牵挂，才敢指望逃到哪里都寻得着安息。而摆在她面前的事令她胆寒：见那个她曾当作儿子的人，面容镇定，同他交谈，仿佛他们之间从未有过别样的亲密——避开一切知心话、一切情感的倾诉，把他保持在熟人的安全距离上：这叫她怎么做得到？她对自己说，她不知道怎样看他的脸——他，那个受了那么深冤屈的人。随后她开始希望：他，像当年那样细腻多感的人，会看出他们相见多么不妥，会辞谢不来。这个指望撑她到最后关头。到晚上，她强抑着颤巍巍的情绪等候迎客，一刻比一刻更切地盼着、也劝着自己相信：博福特不会来。他接受了邀请；可那算什么？他接受，无疑是为了向他们表明他迈过去了这道坎——他不记仇——过后他自会送来告罪的条子。门开时，她的眼睛急切悬虑得发烫。
 
 ===Original===
 

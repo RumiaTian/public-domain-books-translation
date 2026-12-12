@@ -216,11 +216,12 @@ On the night when William first saw her she wore, as a steward, a white dress, a
 She introduced herself to William after the meeting with a compliment on his speech, which had been fiery enough even for her; they both considered the compliment graceful and for a few minutes exchanged sympathetic platitudes on martyrdom, civil war and the scoundrelly behaviour of the Government. Even in those first few minutes they were conscious of attraction for each other and pleased to discover, in the course of their talk, that they should meet again next week on another militant platform.
 
 ===Chinese===
+
 格丽泽尔达·沃特金斯当时二十五岁不到一点，简直是穿了裙子的他的翻版：一块心灵空白的郊区少女料子，被激进参政运动裹挟了进去，还自得其乐。她身材略嫌丰腴，面色红润，嘴巴微微张着，透着一股腺样体肥大的意味，脸上挂着心神安定时才有的那种满足表情。同威廉一样，她也在痛痛快快地谴责异见者当中，觅得了心境的安宁和常年的兴味。
 
 威廉初见她的那个晚上，她担任会场干事，一身白裙，斜披着本会颜色的绶带，佩着一枚徽章，表明她曾为事业在霍洛韦（Holloway）受过难。她的举止极度地自觉又笃定，但同时又近乎炫耀地和蔼可亲、女人味十足；她所属的参政运动那个特别支部的方针，便是压制成员身上男性化的做派，鼓励衣装的蓬松柔美与仪态的动人。格丽泽尔达天生偏爱廉价的花哨衣饰，对这条方针热烈拥护；她戴着阔边花帽出去砸橱窗，勤修淑女风致。
 
-会后台主动向威廉作了自我介绍，称赞了他的演说——那场演说即便以她的标准也够火辣；两人都觉得这句恭维说得漂亮，随后几分钟里，就殉道、内战和政府的无耻行径交换了几句情投意合的陈词滥调。即便在最初那几分钟里，两人也已觉出彼此相吸，并且在交谈中发现，下星期他们还将在另一个激进派的讲坛上重逢——这发现令他们皆大欢喜。
+会后她主动向威廉作了自我介绍，称赞了他的演说——那场演说即便以她的标准也够火辣；两人都觉得这句恭维说得漂亮，随后几分钟里，就殉道、内战和政府的无耻行径交换了几句情投意合的陈词滥调。即便在最初那几分钟里，两人也已觉出彼此相吸，并且在交谈中发现，下星期他们还将在另一个激进派的讲坛上重逢——这发现令他们皆大欢喜。
 
 ===Original===
 They met and re-met﻿—at first only on platforms, afterwards more privately and pleasantly. William, when his own meetings did not claim him, took to following Griselda about to hers, that he might listen entranced to the words of enthusiastic abuse that flowed from her confident lips; he had heard them all before and from speakers as confident, but never before had they seemed so inspired and inspiring, never before had he desired with trembling to kiss the lips that uttered them. Griselda, touched as a woman and flattered as an orator by his persistent presence in her audience, invited him to tea at her aunt’s house in Balham; the visit was a success, and from that evening (in early March) the end was a foregone conclusion. Their friendship ripened so fast that one night at the beginning of April (1914) William, escorting her home from a meeting, proposed to her on the top of an otherwise empty bus, and was duly and sweetly accepted.
@@ -228,7 +229,8 @@ They met and re-met﻿—at first only on platforms, afterwards more privately a
 There were none of the customary obstacles in the way of the happy pair﻿—on the contrary, all was plain sailing. William’s original income had for some years been augmented by his earnings as a speaker, and Griselda’s parents had left her modestly provided for. Her aunt, long since converted to the Movement (to the extent of being unable to talk of anything but forcible feeding), smiled blessings on so suitable a match and proceeded to consider the trousseau; and after a little persuasion on part the wedding was fixed for July.
 
 ===Chinese===
-他们见了面，又一见再见——起初只在讲坛上，后来便更私密、更愉快了。每逢自己的集会腾不出他，威廉便开始追着格丽泽尔达赶她的一场场集会，好听得入迷地领受从她那笃定的双唇间奔涌而出的热烈咒骂；这些话他从前全听过，而且出自同样笃定的演说家之口，可它们从未显得这般如有神助、这般鼓舞人心，他也从未这般颤巍巍地渴望去吻那吐出这些话的嘴唇。格丽泽尔达身为女人被他打动，身为演说家被他捧得受用——他屡屡现身她的听众席——便请他去巴勒姆（Balham）她姨妈家喝茶；这一拜访大获成功，从那天傍晚（三月初）起，结局已是板上钉钉。两人的友谊成熟得飞快，四月头上（1914 年）的一个夜晚，威廉送她开完会回家，在一辆别无他人的公共汽车顶层上向她求婚，顺理成章、甜甜蜜蜜地被接受了。
+
+他们见了面，又一见再见——起初只在讲坛上，后来便更私密、更愉快了。每逢自己的集会没占住他，威廉便开始追着格丽泽尔达赶她的一场场集会，好听得入迷地领受从她那笃定的双唇间奔涌而出的热烈咒骂；这些话他从前全听过，而且出自同样笃定的演说家之口，可它们从未显得这般如有神助、这般鼓舞人心，他也从未这般颤巍巍地渴望去吻那吐出这些话的嘴唇。格丽泽尔达身为女人被他打动，身为演说家被他捧得受用——他屡屡现身她的听众席——便请他去巴勒姆（Balham）她姨妈家喝茶；这一拜访大获成功，从那天傍晚（三月初）起，结局已是板上钉钉。两人的友谊成熟得飞快，四月头上（1914 年）的一个夜晚，威廉送她开完会回家，在一辆别无他人的公共汽车顶层上向她求婚，顺理成章、甜甜蜜蜜地被接受了。
 
 这对幸福的人儿面前，惯常的障碍一桩也没有——恰恰相反，一路顺风顺水。威廉原本的进项，几年来又添上了他演讲挣来的钱；格丽泽尔达的父母也给她留下了一份不算丰厚、却也足够的衣食之资。她姨妈早早皈依了运动（皈依到除了强制灌食再谈不了别的的地步），笑吟吟地为这桩般配的姻缘祝福，随即着手筹划嫁妆；又稍稍劝说了几句，婚期便定在了七月。
 
@@ -448,7 +450,8 @@ There was something, probably, in the frame of mind in which they approached the
 For half-an-hour or so it was only the birds and themselves; then at a turn in the narrowing valley they came in sight of cows nuzzling the pastures. Several cows, parti-coloured black and white like the cows of a Noah’s Ark; and, further on, a tiny farm house standing close up to the trees in its patch of vegetable garden. They knew from Madame Amberg of the existence of the tiny farmhouse; it was an old woman living there who would “do” for them during their stay at the neighbouring cottage﻿—cook and clean and make tidy in return for a moderate wage. The barking of a kennelled nondescript brought the old woman shuffling to the door﻿—to welcome them (presumably) in her native tongue and to take their measure from head to heel with a pair of shrewd, sunken eyes. Of her verbal greetings they understood nothing but the mention of Madame Amberg; but, having looked them up and down enough, the old lady shuffled back into her kitchen for the key of the revolutionist’s property. She reappeared with the key in one hand and a copper stewpan in the other﻿—wherewith she waved the signal to advance, and shuffled off in guidance, ahead of her grandson and the visitors. A quarter of an hour’s more walking on a dwindling path brought them in sight of their sylvan honeymoon abode; it had originally been built for the use of a woodman, and was a four-roomed cottage on the edge of the wood overlooking the stream and the pasture of the black-and-white cows. Madame Peys (they knew at least her name) unlocked the door and ushered them into the kitchen, where the boy deposited their bags.
 
 ===Chinese===
-如此走了约莫半个钟头，一路只有鸟儿和他们俩；随后，在渐窄山谷的一个转弯处，他们望见了在牧地上拱嘴的奶牛。好几头奶牛，黑白花斑，像诺亚方舟里的玩具牛；再往前，一座小小的农舍紧挨着树丛，立在它那一畦菜园里。从安伯格夫人处他们已知有这座小农舍；住在里面的是位老妇人，他们逗留邻近小屋期间，将由她来替他们「打理」——做饭、打扫、收拾，换取一份适中的工钱。一条拴着的不知什么狗叫了几声，把老妇人召唤到门口——她拖着步子出来，用她的母语（想必是）欢迎他们，一双精明凹陷的眼睛把他们从头到脚打量了一遍。她口头的话他们一句不懂，只听出「安伯格夫人」几个字；老太太把他们上上下下瞧够了，便拖着步子回厨房去取那位革命家产业的钥匙。她再露面时，一手钥匙，一手一只铜炖锅——用锅一挥，示意前进，随即拖拖着步子领头，走在孙子和客人前头。沿一条越走越窄的小径再走一刻钟，他们便望见了林中蜜月的居所；它起初本是给一个伐木工住的，是林子边上的一座四间小屋，俯临溪流和黑白花牛的牧场。佩斯夫人（Madame Peys）——他们至少知道她的名字——开了锁，引他们进厨房，小子把行李撂在了那儿。
+
+如此走了约莫半个钟头，一路只有鸟儿和他们俩；随后，在渐窄山谷的一个转弯处，他们望见了在牧地上拱嘴的奶牛。好几头奶牛，黑白花斑，像诺亚方舟里的玩具牛；再往前，一座小小的农舍紧挨着树丛，立在它那一畦菜园里。从安伯格夫人处他们已知有这座小农舍；住在里面的是位老妇人，他们逗留邻近小屋期间，将由她来替他们「打理」——做饭、打扫、收拾，换取一份适中的工钱。一条拴着的不知什么狗叫了几声，把老妇人召唤到门口——她拖着步子出来，用她的母语（想必是）欢迎他们，一双精明凹陷的眼睛把他们从头到脚打量了一遍。她口头的话他们一句不懂，只听出「安伯格夫人」几个字；老太太把他们上上下下瞧够了，便拖着步子回厨房去取那位革命家产业的钥匙。她再露面时，一手钥匙，一手一只铜炖锅——用锅一挥，示意前进，随即拖着步子领头，走在孙子和客人前头。沿一条越走越窄的小径再走一刻钟，他们便望见了林中蜜月的居所；它起初本是给一个伐木工住的，是林子边上的一座四间小屋，俯临溪流和黑白花牛的牧场。佩斯夫人（Madame Peys）——他们至少知道她的名字——开了锁，引他们进厨房，小子把行李撂在了那儿。
 
 ## IV / IV
 
@@ -490,9 +493,10 @@ William sighed a gentle sigh of relief, and his hand went out to his wife’s in
 And the unconscious little humbug clasped her hands and, from force of habit, rose to her feet, addressing an imaginary audience. William, an equally unconscious humbug, also rose to his feet and kissed her. It was one of those happy and right-minded moments in which inclination agrees with duty, and they were able to admire themselves and each other for a sacrifice which had cost them nothing.
 
 ===Chinese===
+
 「我自己也一直在想这个，」他说。「不止一回想到过。正如你说的，在这乡野腹地，真美——再没有更美的了。可我一直在嘀咕，尤其最近：这是不是消磨人的志气。对某些人也许有益；可当你胸中有个人生的目标、有一股斗志——」
 
-「正是，」格丽泽尔达应声烧了起来，「就是那股斗志——还有事业在召唤我们。我一直听着那召唤声越来越响；我们再不能袖手旁观了，我们没有袖手旁观的权力。当高贵的妇女们正在为自由而斗争、为自由而受苦、让旗帜高高飘扬的时候，我怎么能——我怎么敢——歇着享福——？」
+「正是，」格丽泽尔达应声烧了起来，「就是那股斗志——还有事业在召唤我们。我一直听着那召唤声越来越响；我们再不能袖手旁观了，我们没有袖手旁观的权利。当高贵的妇女们正在为自由而斗争、为自由而受苦、让旗帜高高飘扬的时候，我怎么能——我怎么敢——歇着享福——？」
 
 于是这个不自知的小骗子双手一扣，习惯成自然地站起身来，对着一群假想的听众演说。威廉，一个同样不自知的骗子，也站起身来吻了她。这正是那种天从人愿、心安理得的幸福时刻：意愿与责任不谋而合，他们得以为自己、也为对方那桩一无所出的牺牲暗暗喝彩。
 
@@ -502,9 +506,10 @@ The decision taken, there remained only the details of their speedy departure to
 “I hope,” Griselda meditated, “that I shall be able to make Madame Peys understand that we want the boy the first thing in the morning. I expect she will see what I mean if I show her the train in the timetable and say ‘Philippe,’ and point to the bags. That ought to make it clear. It rather detracts from the enjoyment of being abroad﻿—not being able to make people understand what you say. Interlaken was much more convenient in that way; all the waiters spoke English quite nicely. And the understanding is even more difficult than the speaking. Tonight Madame was talking away hard to me all the time she was cooking our supper, but I couldn’t make out one word she said﻿—only that she was very excited. I said, ‘Oui, oui,’ every now and then, because she seemed to expect it, and I was sorry to see her upset. I thought perhaps one of the people at the farm was ill, but I’ve seen her son and his wife and the boy since, so it can’t be that. Of course, she may have other relations in some other part of the country﻿—or perhaps something has happened to one of the cows. I could see she was worried.”
 
 ===Chinese===
+
 主意既定，只剩赶紧动身的种种细节要安排。他们心急的头一个冲动是明天就动身去布鲁塞尔，可再一斟酌，又觉得明天未免太仓促。查了查本地火车时刻表，发现去布鲁塞尔的车次——唯一过得去的车次——意味着天不亮就得动身；可一大早动身，就得连夜知会农场小子菲利普（Philippe），请他帮忙把行李扛到车站——而庄稼人一家，太阳落山不久就上了床，此刻想必早已睡熟。再者，银钱上还得同老太太结账，而她那笔龙飞凤舞的账单，认起来总要费些工夫。因此他们思前想后，定在了后天。
 
-「但愿，」格丽泽尔达沉吟道，「我能叫佩斯夫人明白，我们明天一早就要那小子来。我想，只要我把时刻表上的火车指给她看，再说声『菲利普』，再指指行李，她就该懂了。这总该说得清了。出门在外，说的话人家听不懂——这实在减了游兴。因特拉肯就方便多了，侍者个个英文说得怪好。听懂比开口还要难。今晚夫人一边做晚饭，一边同我拼命说话，可她说的我一个字也听不出来——只听出她激动得很。我不时答应一声『oui，oui』，因为她好像等着我答应，再说，看她那样难过，我心里也不忍。我起先想，莫不是农场里谁病了；可后来我见过她儿子、儿媳妇和那小子了，可见不是。当然，她在这国家别处也许还有亲戚——要不就是哪头奶牛出了事。我看得出来，她心里正烦着呢。」
+「但愿，」格丽泽尔达沉吟道，「我能叫佩斯夫人明白，我们一大早就要那小子来。我想，只要我把时刻表上的火车指给她看，再说声『菲利普』，再指指行李，她就该懂了。这总该说得清了。出门在外，说的话人家听不懂——这实在减了游兴。因特拉肯就方便多了，侍者个个英文说得怪好。听懂比开口还要难。今晚夫人一边做晚饭，一边同我拼命说话，可她说的我一个字也听不出来——只听出她激动得很。我不时答应一声『oui，oui』，因为她好像等着我答应，再说，看她那样难过，我心里也不忍。我起先想，莫不是农场里谁病了；可后来我见过她儿子、儿媳妇和那小子了，可见不是。当然，她在这国家别处也许还有亲戚——要不就是哪头奶牛出了事。我看得出来，她心里正烦着呢。」
 
 ===Original===
 They sat until late side by side by the open window and talked in snatches of the world they were going back to﻿—the dear, familiar, self-important world of the agitated and advanced. Its dust was already in their nostrils, its clamour already in their ears; in three days more they would be in it once again with their own little turbulent folk. The mere thought increased their sense of their own value, and they grew gay and excited as they talked and planned, instinctively turning their backs on the window and shutting out sight and sound of the country peace, the oppressive peace in which they had no part.
@@ -668,7 +673,8 @@ They need not have troubled to observe the minor proprieties; not a soul stirred
 “They’re sure to,” his wife said hopefully. “Besides, Madame Peys would never leave us without milk or provisions for the morning﻿—she’s much too considerate. I daresay the new farm isn’t far off, and she’ll either come herself or send Philippe. Then we must explain about the train tomorrow morning.”
 
 ===Chinese===
-「公鸡母鸡都哪儿去了？」格丽泽尔达忽然说。仿佛回答她的疑问似的，一只正处在尴尬年龄、瘦筋筋的小母鸡跳上农家院子的门顶，扑棱着落到地上，随即一嘴一嘴、认认真真地豚起近旁的泥土来。两人的目光转向小鸡出来的那个院子，寻找她平日那群羽族伙伴；可那鸟儿尝到一粒种子，满意地咯了一声，四下里竟无一声回应，也无一只同伴闻声赶来。显然，全家出游总不至于带上浩浩荡荡一队家禽；威廉和格丽泽尔达被同一阵疑惑驱使着，走到大门口，向院里张望……牛棚和马厩的门都敞着，马和牛一头不见，两辆农用大车也无影无踪。院子角落里有一小块深色的方印子，标着昨天还有一位被囚的母亲在那儿看守着一窝——足足十三只——可爱的黄绒球的位置；如今那块深色的方印子，是母鸡、雏鸡和囚笼留下的唯一痕迹。
+
+「公鸡母鸡都哪儿去了？」格丽泽尔达忽然说。仿佛回答她的疑问似的，一只正处在尴尬年龄、瘦筋筋的小母鸡跳上农家院子的门顶，扑棱着落到地上，随即一嘴一嘴、认认真真地啄起近旁的泥土来。两人的目光转向小鸡出来的那个院子，寻找她平日那群羽族伙伴；可那鸟儿尝到一粒种子，满意地咯了一声，四下里竟无一声回应，也无一只同伴闻声赶来。显然，全家出游总不至于带上浩浩荡荡一队家禽；威廉和格丽泽尔达被同一阵疑惑驱使着，走到大门口，向院里张望……牛棚和马厩的门都敞着，马和牛一头不见，两辆农用大车也无影无踪。院子角落里有一小块深色的方印子，标着昨天还有一位被囚的母亲在那儿看守着一窝——足足十三只——可爱的黄绒球的位置；如今那块深色的方印子，是母鸡、雏鸡和囚笼留下的唯一痕迹。
 
 「可惜咱们认不得那张纸上写的什么，」威廉说。「他们全体到底出了什么事？」
 
@@ -722,7 +728,8 @@ They stood looking down at it in silence﻿—dumb and uneasily fearful in the p
 As they stood at the graveside in the peace of the evening, the constant mutter of distant guns sent a low-spoken threat along the valley; but they were too much engrossed in their thoughts and surroundings to give it ear or heed, and it was the pullet who roused them from their stupor of dumb astonishment. Encouraged by their stillness, she drew near, surveyed the mound and with a flap of her clipped wings alighted under the cross. William instinctively bent forward to “shoo” her away, and as she fled protesting to a safer neighbourhood the husband and wife for the first time moved and spoke.
 
 ===Chinese===
-他顺着她指的方向望去，觉出他浑身一激灵——正如她方才伸手抓他胳膊时自己那一激灵；两人朝菜园尽头走去，谁也没说话，脚步不由自主地放轻了……醋栗丛那边的松软泥土堆起了一道长长的土埂，那只孤零零的小母鸡正在一座新坟旁边咯咯地啄食。
+
+他顺着她指的方向望去，她觉出他浑身一激灵——正如她方才伸手抓他胳膊时自己那一激灵；两人朝菜园尽头走去，谁也没说话，脚步不由自主地放轻了……醋栗丛那边的松软泥土堆起了一道长长的土埂，那只孤零零的小母鸡正在一座新坟旁边咯咯地啄食。
 
 他们站在坟前低头望着，一言不发——面对一桩远非他们的智力所能参透的悬案，哑口无言，忐忑不安。身后那座空空荡荡、乱七八糟的房子，霎时成了一个威胁、一道阴影；山谷的荒僻和四面围拢的寂静也是……园里的湿土新翻过，还黑得新鲜；底下躺着的人，躺下去至多不过一两个钟头；生怕那土埂的形状还不足以说明它盖着什么，有人又在坟上放了一枝从玫瑰丛上扯下的红玫瑰，还用一根棍子和一节绳子，在坟头扎了个十字架。两根交叉的榛树枝和一把玫瑰，表明有一个灵魂已回归赐予它的上帝那里去了。
 
@@ -818,7 +825,8 @@ As she whispered the soldier rapped out a loud monosyllable; it was enunciated s
 “Well,” said Griselda, “we have stopped.” Her tone was nettled and embittered. It annoyed her to realize that, involuntarily and instinctively, she had obeyed an official order; it was not, she felt, what her Leaders would expect from a woman of her training and calibre. It was that and not fear that disconcerted her﻿—for, after the first shock of surprise at the man’s rough manner, neither she nor her husband were in the least overawed; on the contrary, as they stood side by side with their baggage in their hands, gazing into the sunburnt face of the soldier, something of the contempt they felt for his species was reflected in their light-blue eyes. Of the two pairs of light-blue eyes William’s perhaps were the more contemptuous: his anti-militarism was more habitual and ingrained than Griselda’s.
 
 ===Chinese===
-她低语未落，那士兵大声迸出一个单音节词；那词吐得又急又硬，两人第二次吓跳，不由自主地站住了。有那么一两秒，他们张着嘴，慌作一团——随后格丽泽尔达定下神来，发表了她的愤慨。
+
+她低语未落，那士兵大声迸出一个单音节词；那词吐得又急又硬，两人第二次吓了一跳，不由自主地站住了。有那么一两秒，他们张着嘴，慌作一团——随后格丽泽尔达定下神来，发表了她的愤慨。
 
 「粗鲁无礼！」她说。「他冲咱们这么嚷嚷干什么？」
 
@@ -1002,7 +1010,8 @@ He came through the gate and clambered into his saddle, his companions following
 “Get on,” Heinz repeated﻿—adding, “damn you!” and worse﻿—as the blade went up again; and William and Griselda obeyed him without further hesitation. Their heads were whirling and their hearts throbbing with rage; but they choked back its verbal expression and stumbled down the valley path﻿—in the clutch of brute force and with their world crumbling about them. It was a most unpleasant walk﻿—or rather trot; they were bruised, they were aching from the handling they had received, and their breath came in sobs from the pace they were forced to keep up. Did they slacken it even for an instant and fall level with the walking horses, Heinz shouted an order to “Hurry, you swine!” and flashed up his threatening sword; whereupon, to keep out of its painful and possibly dangerous reach, they forced themselves to a further effort and broke into a shambling canter. The sweat poured off them as they shambled and gasped, casting anxious glances at the horses’ heads behind them; and their visible distress, their panting and their impotent anger, was a source of obvious and unrestrained gratification to Heinz and his jovial companions. They jeered at the captives’ clumsy running and urged them to gallop faster. When Griselda tripped over a tussock and sprawled her length on the grass, they applauded her downfall long and joyously and begged her to repeat the performance. The jeers hurt more than the shaking, and she staggered to her feet with tears of wretchedness and outraged dignity running openly down her nose﻿—seeking in vain for that sense of moral superiority and satisfaction in martyrdom which had always sustained her en route to the cells of Bow Street. She hated the three men who jeered at her miseries and could have killed them with pleasure; every fibre of her body was quivering with wrath and amazement. Neither she nor William could speak﻿—they had no breath left in them to speak; but every now and then as they shambled along they turned their hot faces to look at each other﻿—and saw, each, a beloved countenance red with exertion and damp with perspiration, a pair of bewildered blue eyes and a gasping open mouth.﻿ ﻿… So they trotted down the valley, humiliated, dishevelled, indignant, but still incredulous﻿—while their world crumbled about them and Europe thundered and bled.
 
 ===Chinese===
-爱看热闹被人搅了兴头的男人不多，海因茨偏是其中一个。他这颗炸雷没炸响，恼得涨红了脸。
+
+爱看热闹而甘愿被搅了兴头的男人本就不多，海因茨更不在此列。他这颗炸雷没炸响，恼得涨红了脸。
 
 「你们不信，」他说。「你们不信我们勇敢的德军已经拿下比利时、不久还要拿下巴黎和伦敦？很好，我来教你们信。我做给你们看。你们跟我们走，去见我们的军官，然后你们就以间谍罪枪毙。」
 
@@ -1038,13 +1047,14 @@ The civilians of the village, with hardly an exception, were invisible. The land
 They stood, the two women, a few yards away on the further side of the road; almost opposite the door by which Heinz had disappeared and with their eyes continually fixed on it. One﻿—the elder﻿—was stout and grey-headed, very neatly dressed in black with a black woollen scarf on her shoulders; her hands were folded, meeting on her breast, and every now and then she bent her head over them while her lips moved slowly and soundlessly. At such moments she closed her eyes, but when she lifted her head again they turned steadily to the door. The woman who stood beside her was taller and younger, middle-aged, upright, and angular; she also wore a black dress, and above her sharp and yellowish features an unbecoming black hat﻿—a high-crowned hat with upstanding and rusty black bows. What struck you about her at the first glance was her extreme respectability﻿—in the line of her lean shoulders, in the dowdily conventional hat; at a second, the fact that her mouth was a line, so tightly were her lips compressed. She also stood with her eyes fixed on the door. William and Griselda looked at the pair curiously; it was odd and uncomfortable to see them standing at the side of the road, their clothes dusted by passing cars, not moving or speaking to each other.
 
 ===Chinese===
+
 威廉和格丽泽尔达四下张望。这地方他们进出过好几回，往常的模样看熟了，所以一眼便觉出它已面目全非。他们一路尾随辘辘作响的灰车，此刻车已到了村尾；整条街的向阳长度尽收眼底，那种从头到尾填满了它的、陌生的全新生活，也可以一一清点。
 
-那是一种男性的、军旅的生活；铁的秩序与乱七八糟的古怪混合；当差的士兵和悠哉的士兵的古怪混合。街道本身邋遢凌乱，前所未见；路面中央已扫出一条净道，好叫车辆通行无阻，可路两侧尽是被冲刷上岸的碎木头破家什。一辆缺了轮子的乡下大车笨拙地歪在教堂前，旁边一堆碎陶器；一把四脚朝天的椅子，挨着几捆稻草。沿街的门户全都大开——间或有一两扇窗户星碎崩裂的屋子，显得蓬头垢面、破败凄凉。除了发抖的窗玻璃和偶尔一堆摔坏的碗碟家具，倒看不出真动过什么手；那儿发生过的那场遭遇——撤退的比利时骑兵同推进的德国骑兵的一场小接火——没留下多少痕迹。
+那是一种男性的、军旅的生活；铁的秩序与乱七八糟的古怪混合；当差的士兵和悠哉的士兵的古怪混合。街道本身邋遢凌乱，前所未见；路面中央已扫出一条净道，好叫车辆通行无阻，可路两侧尽是被冲刷上岸的碎木头破家什。一辆缺了轮子的乡下大车笨拙地歪在教堂前，旁边一堆碎陶器；一把四脚朝天的椅子，挨着几捆稻草。沿街的门户全都大开——间或有一两扇窗户星碎崩裂的屋子，显得蓬头垢面、破败凄凉。除了碎裂的窗玻璃和偶尔一堆摔坏的碗碟家具，倒看不出真动过什么手；那儿发生过的那场遭遇——撤退的比利时骑兵同推进的德国骑兵的一场小接火——没留下多少痕迹。
 
 村里的平民，几乎没有例外，一概看不见。咖啡馆老板正在伺候他的大兵主顾；两个劳工在一个看守的眼皮底下，从磨坊的马车上卸麻袋；威廉和格丽泽尔达等了几分钟之后，有个老头急匆匆横穿马路、从对面的一个门洞窜进另一个门洞——像兔子出洞似的从藏身处探出，一瘸一拐地小跑着，一晃就没影了。至于女人，他们只见到两个——那是他们轻易忘不掉的。
 
-那两个女人，站在几码外马路对面；几乎正对着海因茨进去的那扇门，眼睛始终钉在门上。一个——年长的那个——身材敦实，头发花白，一身黑衣穿得干干净净，肩上搭一条黑羊毛披巾；她双手交叠在胸前，不时俯首对着双手，嘴唇缓慢地无声翕动。这样的时刻她阖着眼，可再抬起头来，目光又稳稳地转向那扇门。立在她身旁的那个女人高些、年轻些，人到中年，腰板笔直，棱角分明；她也穿一身黑裙，那张尖瘦蜡黄的脸扣着一顶不衬的黑帽——高帽筒，缀着几朵立着的、锈黑色的蝴蝶结。她给人的第一眼印象是极度的体面——在那对瘦削的肩线里，在那顶寒酸刻板的帽子里；第二眼，便是她那抿得死紧、抿成一条线的嘴。她也是眼睛钉着门站着。威廉和格丽泽尔达好奇地打量这一对；看她们立在路边任过路的汽车扬灰蒙面、一动不动、彼此一言不发，只觉得又古怪又不舒服。
+那两个女人，站在几码外马路对面；几乎正对着海因茨进去的那扇门，眼睛始终钉在门上。一个——年长的那个——身材敦实，头发花白，一身黑衣穿得干干净净，肩上搭一条黑羊毛披巾；她双手交叠在胸前，不时俯首对着双手，嘴唇缓慢地无声翕动。这样的时刻她阖着眼，可再抬起头来，目光又稳稳地转向那扇门。立在她身旁的那个女人高些、年轻些，人到中年，腰板笔直，棱角分明；她也穿一身黑裙，那张尖瘦蜡黄的脸上方扣着一顶不衬的黑帽——高帽筒，缀着几朵立着的、锈黑色的蝴蝶结。她给人的第一眼印象是极度的体面——在那对瘦削的肩线里，在那顶寒酸刻板的帽子里；第二眼，便是她那抿得死紧、抿成一条线的嘴。她也是眼睛钉着门站着。威廉和格丽泽尔达好奇地打量这一对；看她们立在路边任过路的汽车扬灰蒙面、一动不动、彼此一言不发，只觉得又古怪又不舒服。
 
 ===Original===
 For the rest, from end to end of the street there were only soldiers in sight. Soldiers taking their noisy ease at the tables outside the café﻿—any number of them crowded round the little green tables while the sweating landlord ran to and fro with a jug or a tray of glasses and an obvious desire to propitiate. Other soldiers, less noisy, led a string of horses to water; and a rigid file of them with rifles grounded, was drawn up on the further side of the street not far from the waiting women; some ten or a dozen of motionless helmeted automata, with a young officer, a ruddy-faced boy, pacing up and down the road in front of them. Through a gap in the row of white houses William and Griselda saw another group of men in their shirtsleeves at work on the railway line﻿—the line that should have taken them to Brussels; they seemed to be repairing some damage to the permanent way; and further down the village two or three soldier mechanics were busied inquisitively at the bonnet of a heavy grey car drawn up at the side of the road. While they waited and watched other heavy grey cars of the same pattern rumbled into the street and along it; and motor cycles one after another hooted and clanked past them to vanish in a smothering trail of dust.
@@ -1090,13 +1100,14 @@ They bandaged the eyes of the two prisoners﻿—the rotund pompous little mayor
 He did not know whether it was his appeal or her own terror and amazement that restrained her from speech﻿—but she stood in silence with her fingers tightened on his wrist. He wished she would look away, he wished he could look away himself; he tried for an instant to close his eyes, but the not-seeing was worse than sight, and he had to open them again. As he opened them a car roared by raising a smother of dust; but as the cloud of its passage settled he saw that the two blindfolded men were standing with their backs to a blank wall﻿—a yellow-washed, eight-foot garden wall with the boughs of a pear-tree drooping over it. It was opposite the yellow-washed wall, across the road, that the file of soldiers was drawn up; the captives were facing the muzzles of their rifles and the red-faced boy-officer had stationed himself stiffly at the farther end of the file. The dust settled and died down﻿—and there followed (so it seemed to William) an agony of waiting for something that would not happen. Long beating seconds (three or four of them at most) while two men stood upright with bandaged eyes and rifles pointed at their hearts; long beating seconds, while a bird fluted in the pear-tree﻿—a whistle-note infinitely careless.﻿ ﻿… And then (thank God for it!) a voice and a report that were as one.﻿ ﻿… The man with the grizzled hair threw out an arm and toppled with his face in the dust; the mayor slid sideways against the wall with the blood dribbling from his mouth.
 
 ===Chinese===
+
 平生第一次，要命的恐惧掐住了他的喉咙，把他摇了个透。他现在明白了：他正站在死亡本身、站在能施加死亡的权柄面前；他的心在腔子里化成了一汪水。他的妻子就在身边——等他后来（带着羞愧地）意识到，在最初领悟的那几秒里，恐惧的抽搐竟强过怜悯的抽搐时，他便拿她在场这一条来替自己开脱。他的恐惧在祸事的预感里有了具体的形状。格丽泽尔达在他肘边，眼睛嘴都张得老大；她全神贯注，看得入了魔——而他怕，怕得要死，怕她在惊愕之下、在那份理直气壮的怜悯之下，说出什么话、做出什么事，把大祸引到他们头上。他记得她在人群面前是何等大胆，被神圣的热情抬得何等高昂！……他低声劝她别看时，扯了扯她的袖子——可她还在瞪着，眼睛嘴都张得大大的，头一回对他的触碰、对他的声音毫无反应。
 
 他们给两个囚犯蒙上了眼——圆滚滚、好摆谱的小个子市长，和那个或许是小学教员的男人。威廉一辈子都记得小个子市长蒙着眼带的样子：布从额头一直包到鼻尖，灰白的髭在布底下颤——一个怕死怕到极点、却还竭力按场合的要求去死的人。他还记得，眼带在市长头上打结的那一刻，那位方才立在路对面、眼睛盯着那扇门祈祷的敦实老太太，怎样静静地走到他跟前。她举起一只小小的十字架，把它贴上那颤抖的灰白髭须。……格丽泽尔达一把攥住威廉的手腕，他以为她要喊出来了。
 
 「别，亲爱的，别！」他低声说。「哦，亲爱的，看在咱们俩的份上！……」
 
-不知是他的恳求，还是她自己的恐惧与惊愕，抑住了她的声音——总之她默默立着，手指在他腕上越攥越紧。他盼她把脸转开，也盼自己能把脸转开；他试着阖了一瞬眼，可那看不见比看见更难熬，只好又睁开。睁眼时，一辆汽车轰然驶过，卷起一蓬尘土；等车尘落定，他看见那两个蒙眼的男人已背抵一面光墙立着——一面刷成黄色的、八英尺高的园墙，墙头探出一树梨枝。列队的士兵就横在马路对面、正对那面黄墙；俘虏们面对着他们的枪口，红脸膛的少年军官僵直地立在队列的远端。尘土落定，平息了——随后（在威廉感觉里）是一阵苦苦的等待，等一件不肯发生的事。搏动的漫长秒（顶多三四秒），两个男人蒙着眼直挺挺立着，步枪对准他们的心口；搏动的漫长秒里，一只鸟在梨树上啭了一声——一声哨音，散漫到无穷。……随后（感谢上帝！）一声口令与一声枪响，齐如同一响。……花白头发的男人扬起一条胳膊，脸朝下栽进尘土；市长侧身滑倒在墙根，血从嘴里一线淌下来。
+不知是他的恳求，还是她自己的恐惧与惊愕，抑住了她的声音——总之她默默立着，手指在他腕上越攥越紧。他盼她把脸转开，也盼自己能把脸转开；他试着阖了一瞬眼，可那看不见比看见更难熬，只好又睁开。睁眼时，一辆汽车轰然驶过，卷起一蓬尘土；等车尘落定，他看见那两个蒙眼的男人已背抵一面光墙立着——一面刷成黄色的、八英尺高的园墙，墙头探出一树梨枝。列队的士兵就横在马路对面、正对那面黄墙；俘虏们面对着他们的枪口，红脸膛的少年军官僵直地立在队列的远端。尘土落定，平息了——随后（在威廉感觉里）是一阵苦苦的等待，等一件不肯发生的事。心悸而漫长的几秒（顶多三四秒），两个男人蒙着眼直挺挺立着，步枪对准他们的心口；心悸而漫长的几秒里，一只鸟在梨树上啭了一声——一声哨音，散漫到无穷。……随后（感谢上帝！）一声口令与一声枪响，齐如同一响。……花白头发的男人扬起一条胳膊，脸朝下栽进尘土；市长侧身滑倒在墙根，血从嘴里一线淌下来。
 
 ## VIII / VIII
 
@@ -1106,7 +1117,8 @@ Fundamentally William was no more of a coward than the majority of his fellow-me
 He did not see what became of the two dead bodies﻿—whither they were taken or by whom they were buried﻿—for they had barely fallen to the ground and his eyes were still closed that he might not look on the blood that was dribbling from the mayor’s moustache when a hand tapped him smartly on the shoulder and he found Heinz standing beside him. He had a glimpse of men moving round the bodies, a glimpse of his wife’s face staring and sickly, another of a passing motorcycle, and then Heinz turned him to the door where the sentries stood on guard. With his captor’s hand on his shoulder he went into the low white house, along a little passage on the ground floor and into a room on the right, at the back of the house; Griselda coming after him, still staring and white-faced and likewise with a hand on her shoulder. In the room﻿—large and sunny with windows looking on to a garden﻿—was a man in uniform and spectacles writing at a table, and, erect and complacent beside him, the fattish moustachioed officer who had watched the execution from the doorstep. He was lighting a cigar with a hand that did not tremble. William and Griselda were escorted by their guards into the middle of the room and planted there, standing in front of him.
 
 ===Chinese===
-论根本，威廉并不比他的大多数同胞更怯懦；真到了那一步，他也会学那个浑身发抖的小个子市长，硬撑着雄赳赳走向自己的末日；人质们被处死时，掐住他喉咙的，与其说是肉体恐惧的下贱，不如说更是纯然的错愕惊愕——那东西叫他恶心、叫他发抖，一时夺走了他的自持。活了二十八年，他从未亲眼见过一个人走向末日；迄今为止，死亡只碰过他一回，还是轻轻地、悄悄地——一个他并不爱的母亲的无声离去；单是这暴烈流血的死状，已足以叫他手脚发软、志气全消。何况在这对惨象的天生畏缩、对残杀无助者的天生惊骇、他的怜悯和生理的作呕之外，又添上了信仰被连根拔起之人那种无能为力、喘不上气的惶乱——他正与匪夷所思之事面对面。不可能的事在他眼前上演了——丑恶而野蛮的不可能——他脚下大地的根基都在打转。那铁口大炮和行军纵队，此前在他眼里不过是一路尘土的仪仗，如今都有了生命和含义；它们是那丑恶的不可能的器具。那座孤坟和那座孤屋也有了含义——屋里的人正是畏惧他亲眼所见的这类场面才逃走的。迄今为止，在他那里，人类残暴的极限，无非是给若干染上殉道热毒、自求一死的年轻女子插管灌食——而如今他亲眼看见了残杀一心想活的人。当时他不能——也不可能——剖析局势的种种元素，也不可能剖析自己对它的态度；但事后他知道了，模糊却确凿地知道了：就在那错愕而无情的一刻，他信仰的心被连根拔起——他对「人民」那个庞大含混的存在物的信仰，对舆论与空谈之威力的信仰，对「善意」之威力的信仰。……直到那一刻，他一直把失误混同于罪行，把认错人混同于居心不良。在他看来，一个人竟会发自肺腑、诚诚实实地同他意见相左，似乎是不可能的；义人竟会义而又误，似乎也是不可能的。现在他知道了，如闪电划过般地知道了：他、法拉第、还有千百个人，在千百个讲坛上讥笑欧战之说，错得那样疯狂、那样离谱、那样可笑——这认知把他震聋了、晃瞎了。他们存心那么好，好得无以复加——可他们预言错了，事实戳穿了他们。直到那一刻，他在他所谓的政治里，一直是个基督教科学派（Christian Scientist）的翻版：蔑视并否认那个如今正得胜大笑、当面嘲弄他的恶。恶既得胜，他也就被迫皈依了。战争是有的：人是被拉到墙跟前枪毙的。皈依了——虽说他还不知道皈依的是哪一种素不相识的信仰。
+
+论根本，威廉并不比他的大多数同胞更怯懦；真到了那一步，他也会学那个浑身发抖的小个子市长，硬撑着雄赳赳走向自己的末日；人质们被处死时，掐住他喉咙的，与其说是肉体恐惧的下贱，不如说更是纯然的茫然惊愕——那东西叫他恶心、叫他发抖，一时夺走了他的自持。活了二十八年，他从未亲眼见过一个人走向末日；迄今为止，死亡只碰过他一回，还是轻轻地、悄悄地——一个他并不爱的母亲的无声离去；单是这暴烈流血的死状，已足以叫他手脚发软、志气全消。何况在这对惨象的天生畏缩、对残杀无助者的天生惊骇、他的怜悯和生理的作呕之外，又添上了信仰被连根拔起之人那种无能为力、喘不上气的惶乱——他正与匪夷所思之事面对面。不可能的事在他眼前上演了——丑恶而野蛮的不可能——他脚下大地的根基都在打转。那铁口大炮和行军纵队，此前在他眼里不过是一路尘土的仪仗，如今都有了生命和含义；它们是那丑恶的不可能的器具。那座孤坟和那座孤屋也有了含义——屋里的人正是畏惧他亲眼所见的这类场面才逃走的。迄今为止，在他那里，人类残暴的极限，无非是给若干染上殉道热毒、自求一死的年轻女子插管灌食——而如今他亲眼看见了残杀一心想活的人。当时他不能——也不可能——剖析局势的种种元素，也不可能剖析自己对它的态度；但事后他知道了，模糊却确凿地知道了：就在那错愕而无情的一刻，他信仰的心被连根拔起——他对「人民」那个庞大含混的存在物的信仰，对舆论与空谈之威力的信仰，对「善意」之威力的信仰。……直到那一刻，他一直把失误混同于罪行，把犯错混同于居心不良。在他看来，一个人竟会发自肺腑、诚诚实实地同他意见相左，似乎是不可能的；义人竟会义而又误，似乎也是不可能的。现在他知道了，如闪电划过般地知道了：他、法拉第、还有千百个人，在千百个讲坛上讥笑欧战之说，错得那样疯狂、那样离谱、那样可笑——这认知把他震聋了、晃瞎了。他们存心那么好，好得无以复加——可他们预言错了，事实戳穿了他们。直到那一刻，他在他所谓的政治里，一直是个基督教科学派（Christian Scientist）的翻版：蔑视并否认那个如今正得胜大笑、当面嘲弄他的恶。恶既得胜，他也就被迫皈依了。战争是有的：人是被拉到墙跟前枪毙的。皈依了——虽说他还不知道皈依的是哪一种素不相识的信仰。
 
 两具尸首后来如何，他没有看见——运去了哪里、又是何人掩埋——因为他们才倒地，他的眼睛还闭着（为的是不看市长髭须上淌下来的血），一只手已在他肩上利落一拍，海因茨站到了他身边。他恍恍惚惚瞥见有人在尸体周围走动，瞥见他妻子那张直瞪瞪、病恹恹的脸，又瞥见一辆驶过的摩托；随后海因茨把他拨向哨兵把守的那扇门。在押他的人一手按肩之下，他走进低矮的白房子，穿过底楼一条小过道，进了右边一间屋子，在房子后部；格丽泽尔达跟在他后面进来，仍旧直瞪瞪、白着脸，肩上同样搭着一只手。屋里——宽敞明亮，窗子对着花园——有个戴眼镜的穿军服的人伏案写着；他身边挺立着那个心满意足的、胖乎乎留髭的军官，就是在台阶上监刑的那位。他正点一支雪茄，手一点儿也不抖。威廉和格丽泽尔达被押解者带到屋子当中立定，站在他面前。
 
@@ -1274,9 +1286,10 @@ There was not a closed door in the length of the street, and nowhere was his ent
 He went in and out desperately, like a creature hunted or hunting; and, having drawn blank in house after house, the deadly thought refused to be thrust and kept under. If they had taken her away, she might be … anywhere! East or west, gone in any direction, and leaving no clue for her following. Anywhere in a blind incomprehensible world, where men killed men and might was right, and life, as he knew it from his childhood up, had ended in an orgy of devilry! He went on running from house to house, while shells screamed and burst and guns clattered by, and no man gave heed to his running or the tumult and torture of his fears. Upstairs and down and out again—upstairs and down and out.
 
 ===Chinese===
+
 确信再没有谁留意他的来来去去之后，威廉·塔利身上恢复了几分镇定，待眼前道路廓清，他便不再遮遮掩掩，径自沿街走去。他挨家挨户地搜寻，要在这个村子里找回他的妻子；她就是在那里被人从他手里夺走的，而那个致命的疑念——她未必还留在她从自己眼前消失的地方——被他硬生生压了回去。
 
-整条街上没有一扇关着的门，也没有一处进路受阻；集合备战的号令已暂时把宿营在这些屋子里的入侵者驱之一空，他畅通无阻地从一家门口奔进另一家，进门便呼唤格丽泽尔达的名字，逐个房间查看，然后出来再重复一遍。头两栋房子从阁楼到地窖空无一人，却留着宿营士兵新近仓皇撤离的痕迹；零零碎碎的军用装备四处散落，椅子翻倒在地无人扶起；有一间屋子——厨房——里，半熄的炉火上，煎锅里一坨烧焦发黑的肉散发着焦糊味，弥漫了满屋。第三栋房子他以为同样空着；楼下是同样的狼藉——翻倒的家具，桌上吃了一半的食物；可是推开楼上一间屋子的门，他撞见一个女人带着 3 个孩子。门一开，那女人霍地站起，一个孩子紧紧搂在怀里，另外两个抓着她的裙子；威廉对一张丰满苍白的脸孔留下匆匆一瞥：嘴唇微张，一双湿漉漉的大眼睛，半是哀求，半是倔强。其中一个孩子正在哭——嘴张得溜圆，放声号啕——可外面喧嚣更响，他那一嗓子响亮的控诉，你一点也听不见。威廉做了个手势，想表示不必惊慌，随即关上门，跑回街上。
+整条街上没有一扇关着的门，也没有一处进路受阻；集合备战的号令已暂时把宿营在这些屋子里的入侵者驱之一空，他畅通无阻地从一家门口奔进另一家，进门便呼唤格丽泽尔达的名字，逐个房间查看，然后出来再重复一遍。头两栋房子从阁楼到地窖空无一人，却留着宿营士兵新近仓皇撤离的痕迹；零零碎碎的军用装备四处散落，椅子翻倒在地无人扶起；有一间屋子——厨房——里，半熄的炉火上，煎锅里一坨烧焦发黑的肉散发着焦糊味，弥漫了满屋。第三栋房子他以为同样空着；楼下是同样的狼藉——翻倒的家具，桌上吃了一半的食物；可是推开楼上一间屋子的门，他撞见一个女人带着三个孩子。门一开，那女人霍地站起，一个孩子紧紧搂在怀里，另外两个抓着她的裙子；威廉对一张丰满苍白的脸孔留下匆匆一瞥：嘴唇微张，一双湿漉漉的大眼睛，半是哀求，半是倔强。其中一个孩子正在哭——嘴张得溜圆，放声号啕——可外面喧嚣更响，他那一嗓子响亮的控诉，你一点也听不见。威廉做了个手势，想表示不必惊慌，随即关上门，跑回街上。
 
 他不顾一切地出出进进，像一头被追猎或正在追猎的生灵；一栋又一栋屋子接连落空之后，那个致命的念头再也压不下、按不住了。倘若他们把她带走了，她可能……在任何地方！东也好西也好，朝哪个方向去都可能，而且不留半点追寻的线索。在这盲目而不可理喻的世界上的任何地方——在这里人与人相杀，强权即公理，而他从小所认识的那种生活，已经在一场群魔乱舞的狂欢中寿终正寝！他继续挨家挨户地奔跑，炮弹尖啸着炸开，火炮辚辚驶过，没有一个人留意他的奔跑，留意他恐惧的翻腾与煎熬。楼上楼下查完再出来——楼上楼下查完再出来。
 
@@ -1288,9 +1301,10 @@ She came with him for a step or two, her head still on his shoulder; then, sudde
 In the end there must have come to him some measure of helpless acquiescence, or perhaps he was quieted and taken out of himself by the need of giving help to Griselda. After how long he knew not he found himself once more with his arms around her; she let him take her hand, he kissed it and stroked her poor hair. This time she came with him when he led her to the door, and they went down the stairway together. Near the street door she hesitated and halted, and he saw she had something to say.
 
 ===Chinese===
+
 他快跑到街尾时，终于找到了她；在熊熊燃烧的那栋楼再过去几码远的一栋小白屋里，楼上的后间，离他们当日眼见人质们死去的地方不远。她独自一人，他猛地推开门，她一动不动；蜷缩在角落里，头埋在膝上，既没看见他，也没听见他。有一瞬间，他觉得狂喜得浑身发软，站都站不稳，踉跄着扶住了门；晕眩过去之后，他奔到她跟前，语无伦次地吐着听不清的宽慰话，把她的双手从脸上拉开。那张脸他只来得及看了一眼：苍白，带着泪痕，嘴唇肿胀，眼睛通红；随后他的手臂环住她，把她从地板上抱起来，那张脸便伏在他肩上，藏了起来。他感到她紧紧攀着他，偎着他发抖，靠着他抽泣，他搂着她——他的整个灵魂燃烧着一片疼爱与感激的激情。……就这样过了一两分钟——也许更久——两个重新团圆的人紧紧相拥：直到威廉重新意识到他们的险境，才设法催促妻子向门口走去。
 
-她跟着他走了一两步，头仍伏在他肩上；忽然间，她一阵哆嗦，在他怀里挣扎起来，把他推开，奔回房间的尽头，靠墙站着，苦痛得浑身发抖。她一条手臂举起来遮住掩着的脸，抵在墙上；于是他看见了先前不曾看见的东西：袖子撕破了，手腕附近的皮肉又青又红。他还看见——此刻他的眼睛睁开了——凌乱的不止她的头发；她周身的衣衫都散乱歪斜。腋下还有一道裂口，袖子就是从那里绷开的，豁口里透出里衣的白色。……他的心大声对他说，她不过是作为一个俘虏挣扎过，是被人用蛮力拦住才没能逃脱——可他自己的眼睛分明看见，她转过脸去避着他，仿佛两人之间横着一道屏障，仿佛有什么要遮掩、却又希望他知道的东西。……有一会儿他同这份确凿搏斗着，随后它像风暴一样劈头压了下来：生平第一次，他的想象力活灵活现，他用心灵的眼睛看得同肉体的眼睛一样清楚。所有的细节，那些兽性的细节，她的哭喊，她那可怜的挣扎；还有「淫虐的乱兵」这个词，化成了那张脸——那个做过格丽泽尔达看守的男人的脸。圆圆的，静下来时透着几分粗鲁的和气，两道黑眉，一圈青黑的胡茬。……他抓住她的双手，对她说着什么——迸出的话结结巴巴，句句是质问——她抽泣着，又把脸扭了过去。……在那之后，他记不得自己的感受，也记不得自己在屋子中央站了多久，浑忘了危险，只盯着她起伏的肩膀和披散其上的乱发；他只觉得自己说着话，比划着手，心里怀着恨——却不知道该做什么。
+她跟着他走了一两步，头仍伏在他肩上；忽然间，她一阵哆嗦，在他怀里挣扎起来，把他推开，奔回房间的尽头，靠墙站着，苦痛得浑身发抖。她一条手臂举起来遮住掩着的脸，抵在墙上；于是他看见了先前不曾看见的东西：袖子撕破了，手腕附近的皮肉又青又红。他还看见——此刻他的眼睛睁开了——凌乱的不止她的头发；她周身的衣衫都散乱歪斜。腋下还有一道裂口，袖子就是从那里绷开的，豁口里透出里衣的白色。……他的心大声对他说，她不过是作为一个俘虏挣扎过，是被人用蛮力拦住才没能逃脱——可他自己的眼睛分明看见，她转过脸去避着他，仿佛两人之间横着一道屏障，仿佛有什么要遮掩、却又希望他知道的东西。……有一会儿他同这份确凿搏斗着，随后它像风暴一样劈头压了下来：生平第一次，他的想象力活灵活现，他用心灵的眼睛看得同肉体的眼睛一样清楚。所有的细节，那些兽性的细节，她的哭喊，她那可怜的挣扎；还有「淫暴的乱兵」这个词，化成了那张脸——那个做过格丽泽尔达看守的男人的脸。圆圆的，静下来时透着几分粗鲁的和气，两道黑眉，一圈青黑的胡茬。……他抓住她的双手，对她说着什么——迸出的话结结巴巴，句句是质问——她抽泣着，又把脸扭了过去。……在那之后，他记不得自己的感受，也记不得自己在屋子中央站了多久，浑忘了危险，只盯着她起伏的肩膀和披散其上的乱发；他只觉得自己说着话，比划着手，心里怀着恨——却不知道该做什么。
 
 末了，他心里想必涌起了一种无可奈何的默认，又或许是照顾格丽泽尔达的需要使他安定下来，忘掉了自己。不知过了多久，他发觉自己的手臂又环住了她；她任由他握住她的手，他吻了那只手，抚着她可怜的头发。这一回他引她向门口走去时，她跟着他来了，两人一同下了楼梯。将近临街的门时，她迟疑地停住，他看出她有话要说。
 
@@ -1332,9 +1346,10 @@ They moved away from the village at a snail's pace, Griselda leaning heavily on 
 He said helplessly that he did not know where, until they reached the entrance to their valley. "It's all cliff—and the river on the other side."
 
 ===Chinese===
+
 「你别碰我的肋侧——我受不了。你要是把手放在我肩上——」
 
-他们以蜗牛的速度离村而去，格丽泽尔达沉沉地倚在丈夫身上。起初身后还映着焚烧房屋的红光；但随着他们缓缓前行，山谷的黑暗渐渐围拢，直到在峭壁阴森的暗影里，威廉只能辨认出妻子的脸——他肩上一小块灰白。她不时呻吟，每每一呻吟他便停下让她缓一缓，可她从不许他站定超过一两分钟；痛苦地喘上几口，她的手指便来扯他的衣襟，那是再度前行的信号。有一两次她低声问有没有人追来，他感觉得到，一想到这个，她整个身子都在恐惧中颤栗。
+他们以蜗牛的速度离村而去，格丽泽尔达沉沉地倚在丈夫身上。起初身后还映着焚烧房屋的红光；但随着他们缓缓前行，山谷的黑暗渐渐围拢，直到在峭壁阴森的暗影里，威廉只能辨认出妻子的脸——他肩上一小块灰白。她不时呻吟，每每一呻吟他便停下让她缓一缓，可她从不许他站定超过一两分钟；痛苦地喘上几口，她的手指便来扯他的衣襟，那是再度前行的信号。有一两次她低声问有没有人追来，他感觉得到，一想到这个，她整个身子都在恐惧中颤栗。右边是峭壁，左边是河，无路可岔，他们只得顺着大路走——不如说，顺着路缘的草皮走。入夜之后，路上的交通并未断绝；汽车一路往上来，大炮一路往上来，整条山谷都在它们辘辘的震动里活着——每有一队经过，格丽泽尔达便瑟缩一下，攥着威廉衣袖的手指也跟着发颤。
 
 「我们就不能躲开他们吗？」她终于低声问。「躲得远远的藏起来——我们就不能拐下大路吗？」
 
@@ -1438,9 +1453,10 @@ What happened, after an interval, was the reappearance of the pail-bearer, this 
 On the floor of the car the two men placed Griselda, laying her down gently and arranging, with kind, dirty hands, some empty sacks as a makeshift couch and a coat as a makeshift pillow. That done, they signed to William to climb in beside his wife, and one of them, noticing his feebleness, lent a hand to him over the tailboard, while the other provided him with a hunk of bread and a large tin mug of red wine. His hunger returned with the taste of food, and he ate with a ravenous enjoyment, gulping down bread and wine together; before he had finished gulping the car had started and was rattling over the road, he knew not whither. Woods went by them and open spaces; they spanned rivers, climbed hills and descended again into valleys. Sometimes the roads were rough, and at the jolting of the car Griselda would whimper and cry out—whereat William would try to soothe her with assurance that the worst was over, they were safe and would soon be in comfort. He did not know if she understood; she never spoke coherently and hardly ever opened her eyes.
 
 ===Chinese===
+
 唤醒他的是近旁一个男人的说话声；不是字句，而是一声惊讶的咕哝，确凿无疑是人的声音。他抬起头，看见发咕哝声的人正从小溪对岸打量他。那人提着一只桶，浑身极脏，多日不曾刮脸；尖顶帽压在后脑勺上，一件深色的沾满泥的外衣，一条曾经是红色的宽松裤子。那张脸尽管污垢满面、胡茬黑黑，那关切的神情却令人心安；他说的话在威廉听来是胡言乱语，可语调是和善的、探问的；威廉摇头、指指妻子时，他把没盛水的桶搁在草地上，蹚过浅溪过来了。他看了看格丽泽尔达，轻轻碰了碰她麻木的手，又咕哝了几句友善的胡话；末了在威廉肩上拍了拍，才蹚水回到对岸，把桶灌得满满当当，提着走了。消失在树丛里之前，他回头做了个许诺的手势；威廉留在原地，呆呆地一动不动望着他的背影，等着一件什么事情——什么事他也不知道——发生。
 
-过了一阵，发生的事是提桶人再度现身，这回没了桶，取而代之，多了个同伴。同伴脏得不相上下，装的也差不多；两人从树间钻出来，哗啦哗啦蹚过小溪，站着俯看格丽泽尔达时，急促地交换了一阵胡话。末了，其中一个冲着威廉，朝对岸什么地方指了指，又鼓励地点点头；于是两人抬起格丽泽尔达，四条胳膊搭成座位，抬着她走。威廉跟在后头，一路虚弱地打晃；走了约莫两百码，这支小小的队伍走上了一条公路，路边停着一辆带篷汽车，同它的看守们一样脏。
+过了一阵，发生的事是提桶人再度现身，这回没了桶，取而代之，多了个同伴。同伴脏得不相上下，穿着也差不多；两人从树间钻出来，哗啦哗啦蹚过小溪，站着俯看格丽泽尔达时，急促地交换了一阵胡话。末了，其中一个冲着威廉，朝对岸什么地方指了指，又鼓励地点点头；于是两人抬起格丽泽尔达，四条胳膊搭成座位，抬着她走。威廉跟在后头，一路虚弱地打晃；走了约莫两百码，这支小小的队伍走上了一条公路，路边停着一辆带篷汽车，同它的看守们一样脏。
 
 两人把格丽泽尔达安置在车厢地板上，轻轻放平，用善意而肮脏的手，铺了几条空麻袋权当卧榻，又拿一件外衣权当枕头。安顿停当，他们示意威廉爬进去坐在妻子旁边；其中一个见他虚弱，从后挡板边拉了他一把，另一个则塞给他一大块面包和一大锡杯红酒。尝到食物的味道，饥饿卷土重来，他吃得津津有味、狼吞虎咽，面包和酒一起往下咽；还没咽完，汽车已经开动，一路咯噔咯噔地驶在路上，驶向他不知道的地方。树林过去了，旷野过去了；他们跨过河流，爬上山冈，又下到谷里。有的路段颠簸，车身一颠，格丽泽尔达便呜咽叫痛——威廉便安慰她，说最坏的都过去了，他们安全了，很快就能安顿舒服了。他不知道她听懂了没有；她从来没有一句连贯的话，眼睛也很少睁开。
 
@@ -1452,11 +1468,12 @@ Their destination—William never knew its name—was a white-walled village, wh
 The man signed to him that they should lift Griselda between them; he obeyed with infinite difficulty, panting at the effort, and together they carried her some yards down the street to a cart that stood pulled up and waiting—a long, most un-English-looking country cart with a man perched in front and inside two women, many bundles, some ducks and a goat. One of the women was shrivelled and helpless with years; her head in a handkerchief and her gnarled fingers holding to her knees, she sat huddled against the protesting goat, a lump of bent, blear-eyed old age. Her companion in discomfort—possibly her daughter—was a stout, elderly peasant woman, the counterpart in petticoats of the grizzled-haired man who guided a solid grey farmhorse. She made room for Griselda, talking rapidly the while, in the straw at the bottom of the cart—thrusting ducks and bundles to one side of the vehicle with her knotted and energetic hands; perhaps she was striving to explain to William that it was impossible to accommodate another passenger and that he must follow on foot. She may have been friend or acquaintance of the dirty Samaritan, for, as the cart moved off at a foot's pace, she waved to him in friendly guise; the dirty Samaritan, for his part, clapping William on the back, pointing after the cart and showing his teeth in a final grin of encouragement. In the days that followed William often regretted that he had not known how to thank him for the bounty of his overflowing charity.
 
 ===Chinese===
+
 起初一两英里林木夹道，路上只他们一辆车；此后便遇见别的车流人流，大半同向而行，多是往南。那是形形色色的车马人流，机械的、牲口的、步行的：火炮和别的汽车，有些漆着日内瓦十字；忽而一支骑兵巡逻队，忽而一队灰头土脸的步兵；中间还夹杂着掉队的散兵，和一小股一小股非军装的赶路人，坐车的、徒步的。车行一英里又一英里，这些越来越多；多到妨碍行进，及至快到目的地时，终于把汽车挤成了蜗行。
 
 他们的目的地——威廉始终不知其名——是一个白墙的村子，唯一的一条长街挤满了人的洪流；同他们在路上经过的那种洪流一样，只是又添了许多停驻不动的马匹、人流和车辆，愈发稠密壅塞。汽车在石板铺的街上颠簸着走到半途，同另外三四辆车一起停了下来；看守们下了车，其中一个——提桶人——从车尾探头望了望，朝威廉友善地点点头，匆匆走了。等了几分钟，这几分钟里没有与他们直接相干的事发生——只有嘈杂的人语，嘈杂的、川流不息的移动声：脚步、车轮和引擎；随后，从车尾点头的那人回来了，身后还跟着几个——同他一样脏的士兵。其中一个对威廉说话，字斟句酌；他摇头答道「我是英国人」，于是便是一阵交谈和比画。（他后来才想到，他们把他当成了说弗拉芒语的比利时人，也许还试着对他用过一两个弗拉芒语词。）在交谈与比画声中，车后挡板放了下来，有人示意请威廉下车踏到地上；随后格丽泽尔达也被抬了出来，放在路边一捆不知谁特地弄来的干草上。她在那儿又躺了十来分钟，人来人往从她身边流过，她对四周浑无所觉——威廉缩在草上她身旁，哑然自问下一步他们将会怎样。他知道自己在朋友中间，不再害怕了；但一切主动性都离开了他，一切行动与思考的能力。他木然存着一点指望，说有人会去请大夫……此刻他只能等待和听从；当他的好撒玛利亚人——那个脏兮兮的小个子士兵——回来拍他肩膀时，他顺从地应声起身。
 
-那人示意两人合力抬起步来；威廉艰难万分地照办，抬得直喘，两人一起把她抬着沿街走了几码，来到一辆停着等候的大车前——一辆长长的、样子极不英国气的乡下大车，前头端坐着一个男人，车斗里坐着两个女人，还有许多包袱、几只鸭子和一只山羊。两个女人里，一个已干缩得老态龙钟、动弹不得；头上包着头巾，嶙峋的手指按着膝盖，蜷缩着坐在那只抗议着的山羊旁边，是一团弯腰驼背、老眼昏花的暮年。同车受苦的另一位——多半是她女儿——是个壮实的乡下老妇人，是那位赶着一匹结实的灰辕马的灰发汉子换了裙子的翻版。她一面飞快地说着话，一面在车斗底的稻草里为格丽泽尔达腾出地方——用那双青筋暴起、劲头十足的手把鸭子和包袱推向车的一侧；也许她正竭力向威廉解释，车里再塞不下一个乘客，他只能步行跟随。她兴许是那脏撒玛利亚人的亲朋故旧，因为大车以步行的速度动身时，她朝他友善地挥了挥手；那脏撒玛利亚人呢，则在威廉背上拍了一记，朝大车的方向指了指，最后咧嘴一笑以示鼓励。此后的许多天里，威廉时常懊悔，自己竟不知该如何感谢那人那满得溢出来的慷慨恩情。
+那人示意两人合力抬起格丽泽尔达；威廉艰难万分地照办，抬得直喘，两人一起把她抬着沿街走了几码，来到一辆停着等候的大车前——一辆长长的、样子极不英国气的乡下大车，前头端坐着一个男人，车斗里坐着两个女人，还有许多包袱、几只鸭子和一只山羊。两个女人里，一个已干缩得老态龙钟、动弹不得；头上包着头巾，嶙峋的手指按着膝盖，蜷缩着坐在那只抗议着的山羊旁边，是一团弯腰驼背、老眼昏花的暮年。同车受苦的另一位——多半是她女儿——是个壮实的乡下老妇人，是那位赶着一匹结实的灰辕马的灰发汉子换了裙子的翻版。她一面飞快地说着话，一面在车斗底的稻草里为格丽泽尔达腾出地方——用那双青筋暴起、劲头十足的手把鸭子和包袱推向车的一侧；也许她正竭力向威廉解释，车里再塞不下一个乘客，他只能步行跟随。她兴许是那脏撒玛利亚人的亲朋故旧，因为大车以步行的速度动身时，她朝他友善地挥了挥手；那脏撒玛利亚人呢，则在威廉背上拍了一记，朝大车的方向指了指，最后咧嘴一笑以示鼓励。此后的许多天里，威廉时常懊悔，自己竟不知该如何感谢那人那满得溢出来的慷慨恩情。
 
 ===Original===
 He walked after the cart as it lumbered through the village and out of it. Nourishment and the sense of relief had given back some of his strength; thus he was able, if with difficulty, to keep up with the plodding of the solid grey farmhorse—often brought to a standstill, moreover, by the traffic that cumbered the road. Sometimes the standstill was a long one, accompanied by confusion and shouting; there was a point where a stream of fugitives flowing southward met reinforcements hurrying north—and a flock of panic-stricken sheep, caught between the two, charged backwards and forwards, to the yells of their sweating drivers and the anger of a captain of cavalry. At almost every crossroads the stream was swollen by a fresh rivulet of fugitives—refugees human and animal; thus at such junctions the pace was slower and a halt frequently called for. When it came William dropped down with thankfulness; sometimes lying torpid till the cart moved on, sometimes satisfying hunger and quenching thirst with fruit from the regiments of orchard trees that lined the sides of the road.
@@ -1606,11 +1623,12 @@ They set out, a funeral procession of three, which at other times would have dra
 The grave was shallow—but, shallow as it was, the body, being coffinless, was lowered with difficulty and the Englishwoman led William a little way aside that he might not watch while the priest and the peasant performed the last service Griselda would require of man; he understood what she meant and stood with his back to the group round the grave, staring at a granite tombstone bedizened with massive bead wreaths. When she touched him on the shoulder, as sign that he might turn, the priest was crossing himself at his prayers and the old man standing by the heap of new turned earth. He went to the edge of the grave, looked down at the crumpled sheet and then stupidly round at his neighbour. He said nothing, but she thought he was expecting something; so, as the priest still prayed with closed eyes in silence, she struggled with the racial shyness where things of the spirit are concerned and, swallowing her tears, spoke the funeral words for Griselda.
 
 ===Chinese===
+
 她之所以问——她解释道——是因为若不是天主教徒，神父便不能为她诵念正规的仪文。如今这样……她希望他明白，他们已尽了最大的努力做到——不失敬意。但有困难——这么多手艺人都正在逃难，或者已经走了。木匠等等。……他呆呆地听着，眼睛盯着那只颤动的蝴蝶，对这甚至要把他从遗体身边拽开的残忍，无声地抗着——直到她领着他穿过宅子走到前门，门前停着一辆大车，神父拉着马头站在那里，他才恍然明白她那些结结巴巴的暗示是什么意思。那是一辆农用大车，神父向邻居借的；车斗里，那个曾经是格丽泽尔达的人躺着，没有棺木，只用一条床单裹着。床单的褶皱上撒着玫瑰，老法国妇人等在门口，手里捧着一只她自己扎的、不成形状的小花环，塞进了威廉的手。
 
 他们出发了，一支三个人的送葬队伍——搁在平日，是要招来许多好奇目光的；神父牵着马走在前头，威廉和英国女子并肩走在大车后面。墓园在村外，离出发点约半英里；一路上他们遇见的行人不少，有的脱帽画十字，有的忙着自家的愁苦，连想也不想死者一眼。墓园的门窄，大车好不容易才从门柱间挪进去。寻常的丧事，灵车本该停在路上；可这不是寻常的丧事，也不是寻常的日子，一辆无人看管的车子摆在那里，还是别去引诱那些走烂了脚的难民为好。于是大车先挪进门去，然后神父、威廉和英国女子抬起格丽泽尔达的遗体，抬到角落里那座墓穴旁。驼背的老雇工已经坐在穴边那堆马上就要填回去的土上；见了他们，他拄着铁锹站起来，对着死者脱下了帽，露出满头灰发。
 
-墓穴很浅——但尽管浅，没有棺木的遗体还是放得艰难；英国女子把威廉引到稍远的一边，免得他看神父和农夫做格丽泽尔达将要人世为她做的最后一桩事；他明白她的意思，背对着墓旁那几个人站着，瞪视一块装饰着粗大玻璃珠花环的花岗岩墓碑。她碰了碰他的肩，示意他可以回头了，神父正在祷告后画十字，老人站在那堆新翻的土旁。他走到墓穴边，低头看看那皱作一团的床单，又傻傻地回头看看身边这个英国女子。他一言不发，可她觉得他在期待什么；于是，趁神父还闭着眼默默祷告，她同自己种族在心灵之事上的羞怯搏斗了一番，咽下眼泪，替格丽泽尔达诵起了葬礼的经文。
+墓穴很浅——但尽管浅，没有棺木的遗体还是放得艰难；英国女子把威廉引到稍远的一边，免得他看神父和农夫操办格丽泽尔达此生要世人替她做的最后一桩事；他明白她的意思，背对着墓旁那几个人站着，瞪视一块装饰着粗大玻璃珠花环的花岗岩墓碑。她碰了碰他的肩，示意他可以回头了，神父正在祷告后画十字，老人站在那堆新翻的土旁。他走到墓穴边，低头看看那皱作一团的床单，又傻傻地回头看看身边这个英国女子。他一言不发，可她觉得他在期待什么；于是，趁神父还闭着眼默默祷告，她同自己种族在心灵之事上的羞怯搏斗了一番，咽下眼泪，替格丽泽尔达诵起了葬礼的经文。
 
 ===Original===
 "I am the Resurrection and the Life, saith the Lord: he that believeth in Me, though he were dead, yet shall he live…"
@@ -1658,11 +1676,12 @@ It was after two when a nearing train slowed down as it reached the station—sl
 There followed a journey that to those who endured it seemed endless, a crawl punctuated with halts. The halts were lengthy as well as frequent; sometimes in sidings where refugees perforce gave place to troop trains, sometimes in junctions where they pulled up indefinitely at a platform and where worn-out officials could give no information as to when a fresh start would be made. The waits, wearisome as they were, were by far more endurable than the wretched stages in between; which were stages of sweating heat and smells, of stifling and cramped discomfort. On the platform, at least, it was possible to stretch and breathe; in the vans it was aching backs and bones and a foulness that thickened with the miles. Children wept and sickened as the hours crawled by and all through the darkness their crying was never stilled; as wretched little wailing or angry howl, it mingled always with the throb and clank of the train.
 
 ===Chinese===
+
 出于种种考虑，威廉和他的守护人避开了人群最稠的站台，坐在铁路边的树篱下。在这疲惫旅居的头一两个钟头里，她断定劝不醒他，便由他去想自己的心事；他坐在她旁边，双手抱膝，似乎没有意识到她在跟前。后来，大约晌午，她拿为旅程备下的干粮喂他吃的时候，试着讲讲自己是怎么到这里来的、是谁，好让他分分心。她姓海恩斯，伊迪丝·海恩斯（Edith Haynes）；她在这附近住了几个星期，住在几位远房法国表亲的乡间宅子里。开战之后不久他们便得到警告，说离边境太近恐怕危险，无奈家里有人生病，走不了。昨天，病人稍见起色，由她母亲带着，弄到一辆好不容易才雇到的汽车送走了；车里还有别人，装不下全体，她——海恩斯小姐——便自告奋勇留下来，坐火车赶去巴黎。威廉听着，不时点点头，表示他在听；某种程度上他感激她在场，可什么似乎都无所谓了……她见时候未到，还不能引他去想别的，便又由他沉默了去。
 
 两点过后，一列渐近的火车进站时放慢了——放慢，在一阵推搡与叫喊的骚乱中停住了。这是一列超乎寻常的长车——两台机车拖着一眼望不到头的三等车厢和棚车——可再长，也长不过候车人们的需要。棚车同客车一样早塞满了人；站台上等得急红了眼的另一群人，朝车门猛扑上去，又挤又打地杀出一条路往里钻。那光景不好看——踩踏、抗议、威胁。愤怒而惊恐的人群顾不得体面了，抢车门有时几乎带着兽性；女人们挨了肘击——也还以肘击——孩子们在挤压中被冲散。威廉和他的朋友——她比他结实，也比他高——爬上一辆篷车的踏级，被后面压上来的人潮顶进了敞开的车门。这辆篷车他们进去一看，又闷又臭又挤；挤得许多人没有坐的地皮，只好站着。抢座位的战斗结束时——结束得并不快——整列车从头到尾塞满了汗涔涔、精疲力竭的旅客。
 
-接下来是一段让身受者觉得没有尽头的旅程——一路爬行，走走停停。停顿既频且长；有时停在被岔道里，难民列车只得给兵车让路，有时停在大站，一靠站台便没了准头，疲惫不堪的铁路职员说不出何时再开。这些等待虽说磨人，倒远比中间那一段段受罪的路好熬；那是汗热与恶臭的路，是窒息与蜷缩的路。站台上好歹还能伸伸腰、透口气；棚车里却是磨得生疼的腰背骨头，和随里程愈积愈浓的浊气。钟点一点点爬过去，孩子们哭着、闹着病，整个黑夜里哭声从未止息；一会儿是可怜的小声呜咽，一会儿是恼怒的嚎啕，始终同火车的轰隆、哐当搅在一起。
+接下来是一段让身受者觉得没有尽头的旅程——一路爬行，走走停停。停顿既频且长；有时停在岔道里，难民列车只得给兵车让路，有时停在大站，一靠站台便没了准头，疲惫不堪的铁路职员说不出何时再开。这些等待虽说磨人，倒远比中间那一段段受罪的路好熬；那是汗热与恶臭的路，是窒息与蜷缩的路。站台上好歹还能伸伸腰、透口气；棚车里却是磨得生疼的腰背骨头，和随里程愈积愈浓的浊气。钟点一点点爬过去，孩子们哭着、闹着病，整个黑夜里哭声从未止息；一会儿是可怜的小声呜咽，一会儿是恼怒的嚎啕，始终同火车的轰隆、哐当搅在一起。
 
 ===Original===
 The delicate chill of morning was as nectar after the stench of the crowded night. By special mercy, just as dawn broke they drew up in a siding with fields to the right and left of them; neither William nor his friend was asleep when the train stopped, and, crawling over recumbent bodies on the floor of the van, they dropped down stiffly from their pen and stood breathing in the clean, cool wind. With their damp clothes sticking to their heated bodies, they sucked the air into their lungs—even William, blind with his misery, conscious of the calm loveliness of morning on stretches of green after the reek of the lantern-lit van. His companion, shuddering at the sight of her hands, went in search of water and discovered a tap on the platform; whereat William, in his turn, drank thirstily and soused hands and face before they settled down in a field at the side of the line. There, on the good green turf, they shared the last remnants of their package of food, some bread and an apple apiece. For all the hours they had spent on the train they had accomplished only some half of the distance to Paris; and as refreshment rooms—closed or cleared out by the troops—could no longer be counted on to supply the needs of the traveller, they had little prospect of further sustenance till they reached their journey's end. They ate their small meal sitting as far as they deemed safe from the train and the crowd it had disgorged—ate it in silence, for William had not yet found speech. His world, for the time being, was formless and void, and, as such, incapable of expression.
@@ -1706,7 +1725,8 @@ He pressed the bell as he had been told to do when he woke; and with the coffee 
 Later, when he had returned to the hotel and changed into his new black suit, a wild fit of useless rage came over him—and alone in his third-floor bedroom he cursed the devils who had killed his wife, the devils who had made the war. Under his breath, lest he should be heard in the corridor, he called down the vengeance of God on their evil heads, breaking inevitably, as his own store of invective gave out into lyrical reminiscence of that Biblical lore with which his mother had imbued him through Sunday after Sunday of his childhood; believing in the God whose existence he had usually ignored (and often doubted) because of his need of an avenger and a present help in his trouble. In that moment the God whom he sought—and it may be found—was the Lord God of Hosts, the Mighty One of Israel, Who was wont to strike the wicked and spare not; and the desire of his shaken and rebellious soul was even as the desire of him who sang out his hatred by the alien waters of Babylon. The hotel chambermaid put an end to his whispered prayer and anathema by tapping on the door to inform him that lunch was waiting on the table.
 
 ===Chinese===
-伊迪丝·海恩斯在巴黎熟门熟路；出租汽车把她和她的同伴卸在一条僻静小街上的一家小旅馆——那是她在往事不那么纷繁紧张的年月里住过的，因此老板娘被请求收留两位一身尘土、邋遢到家的深夜来客时，怀着的是怜悯而非轻蔑。威廉在坐下吃饭之前，换下了身上的破衣裳，改穿旅馆一个不在家的儿子的套装——动员头一天那儿子就被征召走了；尽管哀痛的钝痛与昏沉仍压着他，当他在热水里洗净了身子，他还是尝到了几分身体舒坦的福分。自格丽泽尔达死前那一夜起，他就不曾真正睡过；此刻睡意像一片沉重的乌云压了下来，虽然饥饿同样难忍，晚饭吃到一半他就几乎睁不开眼了。第二天早晨醒来，已近正午——他足足睡过了一昼夜还多。
+
+伊迪丝·海恩斯在巴黎熟门熟路；出租汽车把她和她的同伴卸在一条僻静小街上的一家小旅馆——那是她在往事不那么纷繁紧张的年月里住过的，因此老板娘被请求收留两位一身尘土、邋遢到家的深夜来客时，怀着的是怜悯而非轻蔑。威廉在坐下吃饭之前，换下了身上的破衣裳，改穿旅馆一个不在家的儿子的套装——动员头一天那儿子就被征召走了；尽管哀痛的钝痛与昏沉仍压着他，当他在热水里洗净了身子，他还是尝到了几分身体舒坦的福分。自格丽泽尔达死前那一夜起，他就不曾真正睡过；此刻睡意像一片沉重的乌云压了下来，虽然饥饿同样难忍，晚饭吃到一半他就几乎睁不开眼了。第二天早晨醒来，已近正午——他足足睡了十二个钟头还多。
 
 他按吩咐在醒来时按了铃；应铃而来的咖啡和小圆面包之外，还有他那位保护人的一封铅笔短信。她出门寻她的亲戚去了，还要打听从巴黎去伦敦的旅程的时间和走法；信上说，她也许要好几个钟头才回旅馆，但装信的信封里还妥帖地附了一笔借款，供这位旅伴添置行头的急用。若不是这个提醒，他几乎想不起自己的行头需要更新；这些漫长的日子里，他太习惯于被人吩咐、指引、驱赶，已经失去了支配自己行动的习惯。此刻，他吃了早饭，重新穿上老板娘那位不在家的儿子的套装，又由老板娘亲自指点，到哪儿去理发刮脸、到哪家能说英语的服装店置办东西。他去了，机械地买了东西，拎着一包黑色的新套装回到旅馆。走在巴黎街上，买着付着、说着些无关紧要的话，他觉得失去她的感觉、对格丽泽尔达的渴念，竟比她死后最初几个钟头还要强烈。同文明、同常态的接触使这感觉愈发锋利；格丽泽尔达所属的那个日常世界的声与色，使它愈发锋利。在她死去的那个陌生的法国村子里，她是格格不入的；在拥挤棚车的苦难与龌龊里，她也是格格不入的；可在这里，生活处处看似如常，街道同英国的街道足够相像——在乡野的孤寂与流血的野蛮之后，竟生出一种亲爱故土的错觉：在这里，她本该挽着他的手臂同行。在这里，她本会谈笑，本会在橱窗前驻足流连、讨价还价……而没有她的岁月，以它致命的「再也不」迎面压来，他独自走着自己的路。
 
@@ -1748,7 +1768,8 @@ It was well past midnight when they slid into Folkestone Harbour where again the
 "It seems the only thing to do," he said. "You can't sit down and let it go on; when you've seen what I've seen, you've got to do what you can. And they want men—they're asking for them. The papers say they want all the men they can get … it's got to be stopped—that devilry—somehow or another … and there doesn't seem any other way …"
 
 ===Chinese===
-鲁昂（Rouen）让他们等了一两个钟头，在迪耶普港的渡船上又白白停了许久；因此他们滑出英吉利海峡、转向西北朝福克斯通驶去时，已近日落。这天风平浪静，透着盛夏的静谧，同一个月前的那一天一模一样——那一天，威廉和他的小新娘从多佛尔启航，两张躺椅并排放着，以为没人看见的时候就碰一碰手。想起一个月前那另一道白色峭壁在自己身后渐渐淡去，威廉的心向上帝发出了控诉。
+
+鲁昂（Rouen）让他们等了一两个钟头，在迪耶普港的渡船上又白白停了许久；因此他们滑入英吉利海峡、转向西北朝福克斯通驶去时，已近日落。这天风平浪静，透着盛夏的静谧，同一个月前的那一天一模一样——那一天，威廉和他的小新娘从多佛尔启航，两张躺椅并排放着，以为没人看见的时候就碰一碰手。想起一个月前那另一道白色峭壁在自己身后渐渐淡去，威廉的心向上帝发出了控诉。
 
 驶进福克斯通港时已过午夜，那里又是一番漫长的耽搁；耽搁得如此之久，火车驶离码头时，法国那边的天已经红了。正是在去查令十字（Charing Cross）这两个小时的旅程中，威廉第一次向朋友说出他要从军的打算；车厢里并非只有他们两人，但火车一离开福克斯通，其他乘客便都打起了盹，实际上他和伊迪丝·海恩斯等于单独相处。她听了这个宣布很吃惊，或许比她该有的吃惊更甚——倒不全是由于他先前的立场，而是因为他的相貌和做派全然不像军人。战前的英国士兵是一个类型，一个自成一类的人；威廉·塔利同这个类型和这一类人相去甚远，她简直无法把他这张本质上是平民的脸，安放进一个卡其布领子和一顶军帽之间。她的惊讶想必露在了神色里，因为他开始结结巴巴地解释起来。
 
@@ -1824,11 +1845,12 @@ Among his thirty or forty familiars he passed in William Tully—who had come to
 Perhaps it was a sense of homelessness that drove him to its open doors—for it was not until well towards evening that he had summoned up courage to enter his own dwelling, the little flat he had not yet lived in, made ready for himself and Griselda. If there had been anywhere else to go perhaps he never would have entered it; but his bachelor lodging, he knew, was let to a new tenant, and he had not money enough in his pocket to pay for a lodging elsewhere. His day had been spent on foot; after his refusal at the recruiting station he had walked he knew not whither—here, there, through street after street, that he might not stop and think; and when, in the late afternoon, he found himself sitting on the turf of Primrose Hill, he could not, for the life of him, remember the route by which he had reached it. Sheer weariness of body drove him to shelter, and half an hour later he was dragging his feet up the stairs that led to the flat.
 
 ===Chinese===
+
 威廉抵达伦敦、被英国陆军拒收的那一天，法拉第在布卢姆斯伯里一条小街上的一间会堂里主持一个小会。会议的宗旨，是研讨用什么妥当的法子，把时下可叹的民意状况往好处引一引；集会不对公众开放，到场的清一色是圈内人。三四十名圈内人，多半是那个激进社会主义团体的秘书、主席和各支部干事——法拉第是它的头面人物和会长——大部分是男人，也夹杂着几位女性。他们是被信件和口信召集来的；会议是私下的、磋商性质的，名义上仅限同情者，地点在中伦敦支部的总部——托特纳姆考特路（Tottenham Court Road）附近一间大屋子，稀稀落落摆着些椅子和一座讲台。支部里一个膂力较强的成员在会堂外走廊里把守望门，端详着走近门口的同志，惟恐什么圈外人或捣乱分子混进信众中间；他浑身亢奋，怀着一种模糊而堂皇的确信，深信这次会议干系重大、凶险万分；他放自己的熟人进去——清一色都是他的熟人——时神秘地点点头，把自己比作一处极险哨位上值岗的哨兵。他是个家住汉普斯特德花园郊区（Hampstead Garden Suburb）的年轻人，头发不剪，领带飘垂，还有一份潜在的、只是迄今未曾开发的幽默感；一两年后，等到陆军也把他征了去，他站在伊普尔（Ypres）突出部一处极险的哨位上，在炮弹爆炸的间隙里想起开会的那个夜晚，苦笑了笑。
 
 那三四十个熟人里，他也放进了威廉·塔利——威廉是身不由己地晃到会堂来的，几乎不知道脚步正把自己往哪儿带。开会的事他风声全无，可那地方是他常来常往的窝——中伦敦支部，他是支部主席，每星期在那儿议事一次；再说，那里还是支部的通讯地址，他惯于几乎天天去取公文信件、办点零碎公事。就这样，在这懵懂的一天将尽时，他几乎是凭本能投奔了那里。
 
-驱使他走向那敞开的大门的，或许是种无家可归之感——因为直到天色向晚，他才鼓起勇气踏进自己的住处：那套他还没住过、为他和格丽泽尔达收拾停当的小公寓。倘若另有别处可去，他说不定永远不会踏进去；可他知道，他单身汉的寓所已租给了新房客，而他兜里的钱，又不够另寻一处落脚。这一天他是靠两条腿熬过来的；被征兵站回绝之后，他就走啊走，走到哪儿算哪儿——穿过了街又一条街，好叫自己不停下来、不去想；傍晚时分，他发觉自己坐在樱草山（Primrose Hill）的草坡上，却怎么也想不起自己是打哪条路走来的。纯粹是身体的困乏把他赶进了栖身之所，半小时后，他已经拖着双脚，一级级爬上通往公寓的楼梯。
+驱使他走向那敞开的大门的，或许是种无家可归之感——因为直到天色向晚，他才鼓起勇气踏进自己的住处：那套他还没住过、为他和格丽泽尔达收拾停当的小公寓。倘若另有别处可去，他说不定永远不会踏进去；可他知道，他单身汉的寓所已租给了新房客，而他兜里的钱，又不够另寻一处落脚。这一天他是靠两条腿熬过来的；被征兵站回绝之后，他就走啊走，走到哪儿算哪儿——穿过一条街又一条街，好叫自己不停下来、不去想；傍晚时分，他发觉自己坐在樱草山（Primrose Hill）的草坡上，却怎么也想不起自己是打哪条路走来的。纯粹是身体的困乏把他赶进了栖身之所，半小时后，他已经拖着双脚，一级级爬上通往公寓的楼梯。
 
 ===Original===
 The woman who was to "do" for himself and Griselda had been installed on the premises for some days past; since the outbreak of war she had been in hourly expectation of the arrival of her master and mistress and in some perturbation at the continued lack of news from them. As William was about to walk past the door she had opened to him she stayed him with an inquisitive question—he could not remember the form it took but knew that it must have referred to Griselda's absence, for he told her abruptly that his wife had died in France. She threw up her hands with a screaming exclamation as he hurried past her to shut himself into the bedroom.
@@ -1908,7 +1930,8 @@ There was a gasp, a rustle of movement and a sudden straightening of backs. Ever
 The sudden movement, the chairman's exclamation and the abashed silence that followed it checked William and brought him to a standstill; speech failed him and he stood with his mouth half open while the meeting stared at him motionless. There was a blank period of tension, of awkward stillness in the presence of emotion, and then Faraday coughed uncertainly and moved. Probably he intended to say something, perhaps to adjourn the meeting; but his movement and the breaking of silence with his cough gave William back his voice and he spoke before Faraday began.
 
 ===Chinese===
-「他不懂点东西之前，就没有资格那么讲话。那是小孩子话——可笑的咿呀。我知道我在说什么——我是从那里回来的——我有权利把我所知道的告诉他。你们这里没有一个人见过我见过的——你们全在瞎猜。炮弹一炸……我见过一个人，两条腿成了红冻子，还有一匹马……」他想起那光景，噎住了。「那才叫当兵——让他去打一仗，他就知道了。如今他当的是他方才说的那个——一种他们喜欢的游戏。他说的每一句都是下三滥的浑话——你们怎么敢听，还听了他那些蠢笑话笑？说不该发生，顶什么用？当然不该发生——这我们都知道——当然不该发生，可它就是发生了。冲着士兵和基奇纳冷笑几声，是拦不住它的。……那是地狱，是地狱的洞口——我亲眼见过。他说他一根手指头也不肯抬，不拦他们。你们知道他为什么这么说？因为他想象不出那意味着什么。我肯。我死也肯去拦他们，因为我见过……我见过一个人被枪毙——不是士兵，就是个普通人——推到墙根下枪毙，他老婆像狗一样嚎。两个人——他们的老婆就在旁边站着。他们要是打过来，也会这么对他——他想过这个没有？——那时他妈就得像狗一样嚎。」他一根颤抖的手指，直直戳向张大了嘴的杰-布伦基索普夫人。「还有他的女人们——他们要是对他的女人们随心所欲，他肯么？他们要是打过来就会那样——我这句话他尽管不信。他还会客客气气请他们进来，握手，请喝酒，由着他们么？……他们一来，人们就得跑，丢下全部家当——沦为乞丐。他乐意被人赶、被人打、像奴隶一样被逼着干活么？我尝过了——我被人赶过、打过、逼着干过活。我从他们手里逃过，挨过饿，藏起来，因为我怕。我的妻子死了——是他们杀的——」
+
+「他不懂点东西之前，就没有资格那么讲话。那是小孩子话——可笑的咿呀。我知道我在说什么——我是从那里回来的——我有权利把我所知道的告诉他。你们这里没有一个人见过我见过的——你们全在瞎猜。炮弹一炸……我见过一个人，两条腿成了红冻子，还有一匹马……」他想起那光景，噎住了。「那才叫当兵——让他去打一仗，他就知道了。如今他当的是他方才说的那个——一种他们喜欢的游戏。他说的每一句都是下三滥的浑话——你们怎么敢听，还听了他那些蠢笑话笑？说不该发生，顶什么用？当然不该发生——这我们都知道——当然不该发生，可它就是发生了。冲着士兵和基奇纳冷笑几声，是拦不住它的。……那是地狱，是地狱的洞口——我亲眼见过。他说他一根手指头也不肯抬，不拦他们。你们知道他为什么这么说？因为他想象不出那意味着什么。我肯。我死也肯去拦他们，因为我见过……我见过一个人被枪毙——不是士兵，就是个普通人——推到墙根下枪毙，他老婆像狗一样嚎。两个人——他们的老婆就在旁边站着。他们要是打过来，也会这么对他——他想过这个没有？——那时他妈就得像狗一样嚎。」他一根颤抖的手指，直直戳向张大了嘴的杰-布伦基索普夫人。「还有他的女人们——他们要是对他的女人们随心所欲，他肯么？他们要是打过来就会那样——他尽管信我这话，他们准会那样。他还会客客气气请他们进来，握手，请喝酒，由着他们么？……他们一来，人们就得跑，丢下全部家当——沦为乞丐。他乐意被人赶、被人打、像奴隶一样被逼着干活么？我尝过了——我被人赶过、打过、逼着干过活。我从他们手里逃过，挨过饿，藏起来，因为我怕。我的妻子死了——是他们杀的——」
 
 满堂倒抽冷气，一阵窸窣的骚动，一条条脊背猛地挺直。屋里人人都认得格丽泽尔达·塔利，许多还同她熟得很，赴过她婚礼的也不止一两个；对捣乱分子的惊愕与义愤，让位给了真正的惶骇；窸窣声后的寂静里，威廉听见法拉第那一声「上帝啊！……」他们哑然惶骇地瞪着他，或许隐隐约约意识到：他们正面对着一个永恒的事实；这个拿颤抖的食指戳着他们的小个子男人，正是那种不义与苦痛之感的化身——那种感觉逼得人向苍天呼号求伸冤，苍天不理，便自己拔剑动手。格丽泽尔达的女傧相多莉·默加特罗伊德（Dolly Murgatroyd）——曾两度陪格丽泽尔达进霍洛韦监狱的人——亲眼看见了、也畏缩了：那被折磨出来的反抗是真的，而多年来，她在领袖们大言不惭的鞭策下竭力装出来的，正是这种反抗。……在这个名叫威廉的事实面前，他们的理论蔫了、帮不上忙了；同志塔利身上那套新黑西装，在他们看来就是伯沙撒（Belshazzar）宴席上墙上的字——而且同那面墙上的字一样，恰恰在他们掩面不看的邪恶当真成了事实的时刻，显现出来。每个人心里，都微微映着一点威廉和格丽泽尔达当初世界崩塌时遭过的那场惊骇。
 
@@ -1960,9 +1983,10 @@ For a time his only real human intercourse, and that by letter, was with Edith H
 With the first announcement of the reduction in the standard of height for recruits he tried to enlist again and was again refused—this time by the doctor who seemingly had doubts about his heart. On the way home a fool woman, arrogating to herself the right to make men die for her, offered him a white feather as he stood waiting for his bus—whereupon he turned and swore at her using filthy words that were strange to his lips till her vapid little face grew scarlet. That day, for the first time, his books were no comfort to his soul and he thrust them away and sat brooding—understanding perhaps how personal and revengeful had been his interest in the lore of the past, understanding how strong had been the dreams and ambitions he had cherished in his empty heart. Watson, dropping in for a final chat before starting on foreign service, found him sullen and inert before his fire, and, casting about for a method of comfort, suggested application to another recruiting station; he knew, he said, of more than one man who, refused at a first medical examination, had been passed without trouble at a second. Hope was beaten out of William and he shook his head … all the same, next morning he tubed to the other end of London, there to make his third attempt.
 
 ===Chinese===
+
 有一阵子，他唯一真正的人际往来只有同伊迪丝·海恩斯的通信；他写信告诉了她自己被陆军拒收的事，她的回信相当勤。她安顿在萨默塞特郡的家中忙碌，替一位在法兰德斯作战的兄弟照管产业，当大管家，还亲自下田干农活。格丽泽尔达死后的头几个星期，她一直是威廉在新战争世界里唯一的朋友；直到他在卡姆登镇的寓所住了将近两个月，他才发现，旧日同道中至少有几位同他一样，觉得该重新考量自己的观点、为国从军去了。他撞见其中一位——沃森（Watson），当年他支部里一位火爆的委员——穿着伦敦苏格兰团（London Scottish）的军装；同一个皈依者整整消磨了一个晚上，把心里话倒了个干净，谈战争，谈自己，他才知道自己原来那么孤独。
 
-征兵身高校准一宣布降低，他就再去应征，又被拒了——这回是医生，似乎对他的心脏有疑虑。回家路上，一个愚蠢的女人，妄自尊大地自居有权叫男人为她去死，在他等公共汽车时送了他一根白羽毛；他转过身，用一串到他嘴边还陌生的脏话把她骂了个遍，直骂得她那张寡淡的小脸通红。那一天，书本头一回安慰不了他的灵魂；他把它们推开，坐着发闷——或许明白了，他对往古掌故的兴趣原来何等切己、何等出于复仇之心；明白了在他空虚的心里，那些梦想和野心原来何等强大。沃森出国服役前来道别闲谈，见他窝在炉火前，阴沉而委顿，便四处想法子安慰，提议他换一个征兵站再试；他说，他认识不止一个头回体检被拒、二回体检顺顺当当就过了的人。希望早被打出了威廉的身子，他摇着头……可第二天一早，他还是坐地铁到了伦敦另一头，去做第三次尝试。
+征兵身高标准一宣布降低，他就再去应征，又被拒了——这回是医生，似乎对他的心脏有疑虑。回家路上，一个愚蠢的女人，妄自尊大地自居有权叫男人为她去死，在他等公共汽车时送了他一根白羽毛；他转过身，用一串到他嘴边还陌生的脏话把她骂了个遍，直骂得她那张寡淡的小脸通红。那一天，书本头一回安慰不了他的灵魂；他把它们推开，坐着发闷——或许明白了，他对往古掌故的兴趣原来何等切己、何等出于复仇之心；明白了在他空虚的心里，那些梦想和野心原来何等强大。沃森出国服役前来道别闲谈，见他窝在炉火前，阴沉而委顿，便四处想法子安慰，提议他换一个征兵站再试；他说，他认识不止一个头回体检被拒、二回体检顺顺当当就过了的人。希望早被打出了威廉的身子，他摇着头……可第二天一早，他还是坐地铁到了伦敦另一头，去做第三次尝试。
 
 ===Original===
 He asked his way to the townhall and in a species of dull resignation stood waiting his turn for the ordeal of medical inspection. When it came he went listlessly through the now familiar process, stripped, was weighed and measured, was pummelled, showed his teeth, answered questions. It was the stethoscope that had done the business yesterday, and would do it again today; not that there was anything the matter with him or his heart—it was just the blind cruel stupidity that was always and in everything against him. … While the doctor bent to listen he was wondering what he should do with tomorrow, what he should do with the next day, what he should do with his life!
@@ -1998,9 +2022,10 @@ He held on longer than he could have done unaided, by virtue of much kindly help
 All the same, and in spite of coddling, the breakdown came as it was bound to do in the end; the doctor who refused had been wiser than the man who passed him. There was nothing urgently or seriously wrong with his health; but he was not made soundly enough to stand the violent and sudden change from a sedentary life to a life of unceasing exertion. He had never taken much out-of-door exercise; had always trained or bussed it rather than travel afoot; and of late his days had been spent entirely between the four walls of his Camden Town sitting-room.
 
 ===Chinese===
+
 他只尝了几个星期的滋味，什么叫作在锻造中的英国兵：操练，行军，学持枪，纪律把浑身筋骨操得生疼。夜里躺下，累得睡不着；清晨起来，晕晕乎乎，害怕迎面而来的这一天。别人越练越壮实、越练越硬朗，健康、多肉、晒得黑黑——他咬紧牙关劝自己：这病恹恹、脱了力的阶段只是个阶段，早晚也会同他们一样。力气上缺的，他用火热的甘愿来补；为了不掉队——不落宽肩膀、紧肌肉的人的后头——他不惜透支气力，死不承认身上的苦楚不止是一阵子的不适。不止一个好心的战友劝他去看军医——每每一劝，威廉就红脸，仿佛受了侮辱，冲那多事的人几乎要翻脸。
 
-全仗许多善意的帮衬，他才撑得比孤身一人更久。有一回，一时渴求同情，他把格丽泽尔达的故事和自己倒向军国主义的经过讲给一个同伴听；他自己不知道，这故事在饭桌上转了一圈。从头起，弟兄们对他就怀着强者对弱者的那种本能的好心；从那时起，他们的好心更是超出了本能；在弱者同自身缺陷的搏斗里，他们不言不明地站到了弱者一边。擦擦弄弄的小零活常有人替他干了——常常是悄悄干的，他不知是谁——再累的人也肯把活接过去，好省下他来。他们串通好了要保他不栽跟头——提醒他，替他挡住后果；只要营房生活容许，他们便惯着他，那份又甜又粗的好意，颇像纳尔逊（Nelson）当年被他的舰长们惯着的那样。
+全仗许多善意的帮衬，他才撑得比孤身一人更久。有一回，一时渴求同情，他把格丽泽尔达的故事和自己倒向军国主义的经过讲给一个同伴听；他自己不知道，这故事在饭桌上转了一圈。从头起，弟兄们对他就怀着强者对弱者的那种本能的好心；从那时起，他们的好心更是超出了本能；在弱者同自身缺陷的搏斗里，他们心照不宣地站到了弱者一边。擦擦弄弄的小零活常有人替他干了——常常是悄悄干的，他不知是谁——再累的人也肯把活接过去，好省下他来。他们串通好了要保他不栽跟头——提醒他，替他挡住后果；只要营房生活容许，他们便惯着他，那份又甜又粗的好意，颇像纳尔逊（Nelson）当年被他的舰长们惯着的那样。
 
 尽管如此，尽管众人娇惯，垮掉的那天终究照例来了；当初拒收他的医生，比后来放他过关的那位高明。他的身体并无什么急症重症；只是底子不够结实，经不起从案牍生涯到无尽操劳的猛然一变。他素来少做户外运动；出门总是坐火车、坐公共汽车，懒得走路；而近来，他的光阴更是整日整日耗在卡姆登镇那间客厅的四堵墙里。
 
@@ -2208,9 +2233,10 @@ The only other member of the family with whom he made acquaintance was a delicat
 If she suspected him at first of a drift towards his former "pacifism" she soon discovered her mistake; the one rock on which he stood fast was that conviction of error which had come to him in the Forest of Arden. He hated the war as it affected himself, was weary of the war in general; all he longed for was its ending, which meant his release from imprisonment; but neither hatred nor weariness had blinded his eyes to the folly of that other blindness which had denied that war could be. His contempt for his past dreams of a field-marshal's baton was as nothing to his contempt for those further past dreams wherein fact was dispelled by a theory; and he had, in his own words, "no use for" a pacifist party which had never, as he had, made confession of its fundamental error. He was still in his heart a soldier, even though a soldier disillusioned; his weariness of the military machine, his personal grievance against it, were not to be compared to the fiery conversion that had followed on the outbreak of war. The one concerned matters of detail only; the other his fundamental faith. … So much Edith Haynes understood from their intimate fragmentary talks.
 
 ===Chinese===
+
 威廉再度见到伊迪丝·海恩斯，已是战争过了三周年之后。两人之间的沉寂一经打破，通信便相当规律；他休假的期限将届，便写信问她可否在伦敦相见；回信是一封热诚的邀请，请他把匀得出的假期——肯的话，全部——同她母亲和她一起在萨默塞特过。他的回信是急切的应允；此前他休假，虽说是离开了办公室，同别人的归家一比，总是凄清得多——伊迪丝的邀请，正是猜到了他休假通常是在怎样的孤独里打发的，才发出的。她到车站接他，开车送他回家，两人那点奇特的友谊，就从当年撂下的地方重新拾起。
 
-家里其余的人，他认识的只有一位孱弱苍白的母亲；自打头生的儿子战死在蒂耶普瓦勒（Thiepval），她便惯于长久的沉默和独自的出神；一个小儿子，自库特（Kut）投降后一直做着俘虏；母亲、宅子、田产，都由伊迪丝一手操持。她显得老了，老得不止三岁；战争的铁已经进了她的灵魂，因为阵亡法国的那位兄弟，也是她的心头肉，不单是母亲的；可别的方面，她正是威廉记忆中的样子：一位和善能干的好同志。孱弱苍白的母亲多半守在自己房里，于是这一对便常被撇作彼此的伴——有时同埃迪丝巡着自家的农庄办管家的差事，一路踩过田垄；有时傍着夜晚的炉火对坐。头一两天他不大开口——或许是只顾受用新环境的乐趣了；可即便隔着书信的生硬拘束，她也猜到了几分落在他身上的变化；见他露出从壳里探头的迹象，她便细心地从旁引他说开，摸他的心绪。渐渐地，从他的沉默同他的话语里一样，她知道了那像雾一样落在他灵魂上的倦怠，知道了他那条有纪律的人生之路走得多么无谓。她认得他是一个幻灭之人，当兵以前的种种想象，同他对战前信条的信仰一样，死得干干净净。倘若轮也轮到他，进堑壕挨那一班他不会退缩；心底里，为着格丽泽尔达，永远有一星恨火在焖着；可他对战争这部机器见得多了，痛切地明白自己在里面多么无足轻重；想起自己竟一度以为，他这一条小胳膊、他这一份私仇，会是德意志帝国倾覆的因素——还是重要的因素——他就脸红。而那第一阵疯狂的痛苦的冲动——那本会叫他单枪匹马杀进战场的冲动——照例过去了，本就必然要过去的。
+家里其余的人，他认识的只有一位孱弱苍白的母亲；自打头生的儿子战死在蒂耶普瓦勒（Thiepval），她便惯于长久的沉默和独自的出神；一个小儿子，自库特（Kut）投降后一直做着俘虏；母亲、宅子、田产，都由伊迪丝一手操持。她显得老了，老得不止三岁；战争的铁已经进了她的灵魂，因为阵亡法国的那位兄弟，也是她的心头肉，不单是母亲的；可别的方面，她正是威廉记忆中的样子：一位和善能干的好同志。孱弱苍白的母亲多半守在自己房里，于是这一对便常被撇作彼此的伴——有时同伊迪丝巡着自家的农庄办管家的差事，一路踩过田垄；有时傍着夜晚的炉火对坐。头一两天他不大开口——或许是只顾受用新环境的乐趣了；可即便隔着书信的生硬拘束，她也猜到了几分落在他身上的变化；见他露出从壳里探头的迹象，她便细心地从旁引他说开，摸他的心绪。渐渐地，从他的沉默同他的话语里一样，她知道了那像雾一样落在他灵魂上的倦怠，知道了他那条有纪律的人生之路走得多么无谓。她认得他是一个幻灭之人，当兵以前的种种想象，同他对战前信条的信仰一样，死得干干净净。倘若轮也轮到他，进堑壕挨那一班他不会退缩；心底里，为着格丽泽尔达，永远有一星恨火在焖着；可他对战争这部机器见得多了，痛切地明白自己在里面多么无足轻重；想起自己竟一度以为，他这一条小胳膊、他这一份私仇，会是德意志帝国倾覆的因素——还是重要的因素——他就脸红。而那第一阵疯狂的痛苦的冲动——那本会叫他单枪匹马杀进战场的冲动——照例过去了，本就必然要过去的。
 
 倘若她起初疑心他又漂回昔日的「和平主义」，不久便发现了自己的错误；他立得稳稳的那块礁石，正是在阿登森林里降临给他的那个知错的确信。他恨这场战争之加于他自身，也厌倦这场战争的本身；他一心盼的只是它的结束，也就是他的出狱；可无论恨也罢、倦也罢，都没有蒙住他的眼，叫他看不见先前那种否认战争可能存在的盲目之愚蠢。他对自己昔日元帅权杖之梦的轻蔑，比起对更早那些梦——以为一个理论就能把事实驱散的梦——的轻蔑，算不得什么；用他自己的话说，一个从未像他这样认过根本大错的和平主义党派，他「用不着」。他心里仍是个士兵，虽是个幻灭的士兵；他对军事机器的厌倦、他对它个人的积怨，比不得开战时那场火热的皈依。前者只关细节；后者关他的根本信仰。……这些，伊迪丝·海恩斯从两人亲密而东零西碎的谈话里都明白了。
 
@@ -2274,6 +2300,7 @@ A nearby gun beat down his voice but did not stop it—"at Dunkirk. I was buried
 William tried to stand it—realizing that the man must cling and gibber to someone as a child clings and wails to its nurse. They had turned into a room on the ground floor—there were no cellars, but it was esteemed the safest place in the building by reason of the comparative absence of glass—and the pair of them stood backs against the wall. When Wright stopped talking—which was not often—William could hear his breath as it came whining through his teeth; and he remembered that the man wore the ribbon of the D.C.M.—a man who had once had nerve and to all appearance was sound, but who had not sufficient hold on himself to keep his terror from his tongue. He spoke of it unceasingly; whenever the sounds without died down William could hear him whispering—now of the night when he was bombed in hospital and now of the building they were in. It was no good as a shelter—would crumble like a house of cards. Nothing was any good but a cellar or trenches—there should have been trenches. And they were so damnably close to the station, and the station was just what those devils were trying to hit. There came a moment when William could bear it no more, and wrenched himself free of the clawing fingers on his sleeve; he dared not feel them longer, lest his heart also melted within him.
 
 ===Chinese===
+
 那天夜里公文浩繁，办公室开了夜工；快十一点了，威廉被唤上楼去听录口述信件。传他的那位军官正清嗓子要念第一句，门开了，有人通报：「本地空袭警报，长官。」
 
 「哦，好吧。」军官听天由命地说。「下去吧，塔利，灯一亮再上来。多半又是误报——前两天就误了两回。偏偏赶在我们积压的时候来这套。」
@@ -2284,7 +2311,7 @@ William tried to stand it—realizing that the man must cling and gibber to some
 
 「是我——赖特（Wright）。」一个声音一颠一颠地低语。「我忍不住——天知道我想忍，可忍不住。要是炮弹我受得住，可是——」
 
-近处一门炮压下了他的声音，却压不断它——「在敦刻尔克。我被埋了两个钟头：整整两个要命的钟头他们才把我挖出来——我住院的时候他又飞来，又炸了我们。一颗正砸在我们房顶上，把我从床上掀了出去，病房另一头的人成了碎块。碎块，我告诉你——一块一块恶心的碎肉——」
+近处一门炮压下了他的声音，却压不断它——「在敦刻尔克（Dunkirk）。我被埋了两个钟头：整整两个要命的钟头他们才把我挖出来——我住院的时候他又飞来，又炸了我们。一颗正砸在我们房顶上，把我从床上掀了出去，病房另一头的人成了碎块。碎块，我告诉你——一块一块恶心的碎肉——」
 
 威廉竭力受着——明白这个人必须抓着一个人絮叨颤抖，就像孩子抓着保姆哭喊。他们已经拐进底层的一间屋子——楼里没有地窖，但这间因玻璃相对稀少被视为全楼最稳妥的地方——两人背抵着墙站着。赖特一不开口——他难得不开口——威廉就听得见他的气从牙缝里抽出来的呜呜声；他想起这人胸前佩着杰出操行奖章（D.C.M.）的绶带——一个曾经有过胆气、表面也健全的人，却没有足够的定力把恐怖关在舌头后头。他说个不停；外面声响一低，威廉就听见他在窃窃私语——一会儿说他在医院挨炸的那夜，一会儿说他们此刻待的这栋楼。它当避难所是不顶事的——会像纸牌搭的房子一样塌。除了地窖和堑壕什么都不顶事——本来该挖堑壕的。可他们离车站这么该死地近，车站正是那群魔鬼要打的正着。终于有一刻威廉再也受不住了，猛地挣脱抠住他袖子的手指；他不敢再感觉它们，怕自己的心也在里面化掉。
 

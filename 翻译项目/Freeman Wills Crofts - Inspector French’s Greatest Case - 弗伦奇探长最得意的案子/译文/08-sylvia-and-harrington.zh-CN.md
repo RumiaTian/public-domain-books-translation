@@ -406,7 +406,7 @@ French suddenly remembered that Harrington had entered the office during his vis
 
 「为了尽量不叫他上班迟到。」
 
-弗伦奇猛然想起，案发次日早晨他去商行的时候，哈林顿恰好进门，还为迟到向杜克先生（Mr. Duke）道了歉。当时他并未在意，此刻却记起，杜克先生同他谈起惨案时，说过自己已经听说了。从哪儿听来的？弗伦奇如今纳闷起来。仅是看了晨报，还是*从杜克小姐口中听来的*？抑或——这问题更逼人——他们两位头天晚上就都已经知道了？
+弗伦奇猛然想起，案发次日早晨他去商行的时候，哈林顿恰好进门，还为迟到向杜克先生（Mr. Duke）道了歉。当时他并未在意，此刻却记起，杜克先生同他谈起惨案时，哈林顿曾说自己已经听说了。从哪儿听来的？弗伦奇如今纳闷起来。仅是看了晨报，还是*从杜克小姐口中听来的*？抑或——这问题更逼人——他们两位头天晚上就都已经知道了？
 
 ===Original===
 Suddenly a possible theory flashed into his mind, and he sat for a few moments in silence, considering it. Suppose that on the stop near Hatton Garden, Harrington had mentioned that he wanted for some purpose to call at the office, or suppose Miss Duke had asked him to do so, and that he had left her for that purpose. Next morning at breakfast she hears from her father of the murder, and is at once panic stricken about Harrington. She sees that if he admits his visit he may be suspected of the crime, and she sends for him before he reaches the office in order to warn him. Or could it be that, knowing of this hypothetical visit, Miss Duke had herself suspected Harrington, and had sent for him at the earliest possible moment to hear his explanation? French was not satisfied with these suggestions, but he felt more than ever certain these two young people had conspired to hide vital information.

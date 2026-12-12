@@ -134,7 +134,8 @@ This was at a time before this curious superstition had attained its present joc
 “Sis’ Becky had got sorter useter gittin’ ’long widout her husban’, w’en one day Kunnel Pen’leton went ter de races. Co’se w’en he went ter de races, he tuk his hosses, en co’se he bet on ’is own hosses, en co’se he los’ his money; fer Kunnel Pen’leton didn’ nebber hab no luck wid his hosses, ef he did keep hisse’f po’ projeckin’ wid ’em. But dis time dey wuz a hoss name’ Lightnin’ Bug, w’at b’longed ter ernudder man, en dis hoss won de sweep-stakes; en Kunnel Pen’leton tuk a lackin’ ter dat hoss, en ax’ his owner w’at he wuz willin’ ter take fer ’im.
 
 ===Chinese===
-「贝琪大姐没了男人，渐渐也过得惯了。偏偏有一天，彭伯顿上校跑赛马会去了。上校去赛马会，自然要带上自家的马；自然要在自家的马上下注；也自然是输了钱——因为彭伯顿上校养马从来没交过一回好运，净顾着捣鼓马，把自己都捣鼓穷了。可这一回，有一匹名叫「闪电虫」（Lightnin' Bug）的马，是别人家的，偏偏这匹马赢走了全场头彩。彭伯顿上校一眼相中了这匹马，便问马主人肯要个什么价。
+
+「贝琪大姐没了男人，渐渐也过得惯了。偏偏有一天，彭伯顿上校跑赛马会去了。上校去赛马会，自然要带上自家的马；自然要在自家的马上下注；也自然是输了钱——因为彭伯顿上校养马从来没交过一回好运，净顾着捣鼓马，把自己都捣鼓穷了。可这一回，有一匹名叫『闪电虫』（Lightnin' Bug）的马，是别人家的，偏偏这匹马赢走了全场头彩。彭伯顿上校一眼相中了这匹马，便问马主人肯要个什么价。
 
 ===Original===
 “ ‘I’ll take a thousan’ dollahs fer dat hoss,’ sez dis yer man, who had a big plantation down to’ds Wim’l’ton, whar he raise’ hosses fer ter race en ter sell.
@@ -330,9 +331,10 @@ This was at a time before this curious superstition had attained its present joc
 “ ‘Huh!’ sez Aun’ Peggy, ‘I dunno ’bout dat. I’ll hafter wuk my roots en fin’ out whuther I kin er no. But it’ll take a monst’us heap er wuk, en I can’t was’e my time fer nuffin. Ef you’ll fetch me sump’n ter pay me fer my trouble, I reckon we kin fix it.’
 
 ===Chinese===
+
 「『佩姬大娘，就没个法子，能把贝琪大姐接回家来吗？』
 
-「『哼！』佩姬大娘说，『这我可说不好。俺得先摆弄摆弄俺的草根，看看成不成。可这得费老鼻子的工夫，俺总不能白糟蹋。你要是能捎些东西来，酬谢俺这一番辛苦，俺琢磨着，这事能办成。』
+「『哼！』佩姬大娘说，『这俺可说不好。俺得先摆弄摆弄俺的草根，看看成不成。可这得费老鼻子的工夫，俺总不能白糟蹋。你要是能捎些东西来，酬谢俺这一番辛苦，俺琢磨着，这事能办成。』
 
 ===Original===
 “So nex’ day Aun’ Nancy went down ter see Aun’ Peggy ag’in.

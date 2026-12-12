@@ -110,8 +110,6 @@ From the other room, his wife’s small, thrice-repeated throat-clearing signale
 
 从另一间屋里，传来他妻子小小的、三度清嗓的声音，示意她已穿戴完毕。热尔曼起身朝她走去，心神回到尘世；头顶那只眼无情地一转，消失了。
 
----
-
 ===Original===
 Some miles east of Wheeling, Glenn Tropile—of a class which found it wisest to give itself no special name, and which had devoted much time and thought to shaking the unwelcome name it had been given—awoke on the couch of his apartment.
 
@@ -240,8 +238,6 @@ He did it because it was his life, the attaining of an advantage over anyone he 
 
 他这么做，因为这就是他的生命——对遭逢的任何人取得优势；因为他被人（不情愿却公正地）称作狼之子（Son of the Wolf）。
 
----
-
 ===Original===
 A world away, a Pyramid squatted sullenly on the planed-off top of the highest peak of the Himalayas.
 
@@ -318,7 +314,7 @@ It was there—and it, or the masters it represented, owned the Earth by right o
 
 但在加速。
 
-一个星期之内，天文学家知道出事了。一个月之内，月亮腾起火焰，成了一颗新太阳——已经用得着它了，因为母星太阳眼见着越来越远，没几年，它就只是群里中的一颗星了。
+一个星期之内，天文学家知道出事了。一个月之内，月亮腾起火焰，成了一颗新太阳——已经用得着它了，因为母星太阳眼见着越来越远，没几年，它就只是群星中的一颗星了。
 
 等这颗小太阳烧成一块焦渣，他们——不管「他们」是谁，因为人类只见到那一座金字塔——就会往天上再挂一颗。大约每五个历年一次。还是那颗旧的月转日，可它会烧尽，火需要重燃。
 
@@ -338,6 +334,4 @@ It was there—and it, or the masters it represented, owned the Earth by right o
 
 它和与它同类的东西偷走了地球，而地球不知道为什么。它在那里。而地球上你唯一做不到的事，就是伤害它、影响它、或以任何方式胁迫它。
 
-它在那里——而它，或它所代表的主人们，凭盗窃之权拥有地球。彻底拥有。 beyond 人类挑战或申诉的任何希望。
-
-它就在那里——凭着一桩盗窃，把地球整个握在手里。人类再无挑战或讨还的指望。
+它在那里——而它，或它所代表的主人们，凭盗窃之权拥有地球。彻底拥有。人类再无挑战或讨还的指望。

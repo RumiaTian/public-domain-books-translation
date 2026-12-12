@@ -52,10 +52,6 @@ The magical. In the beginning God created the heaven and the earth.
 
 魔法说。起初，神创造天地。
 
----
-
-			
-
 ===Original===
 
 There are variants and combinations of all these guesses, and objections, mathematical or mystical, to all these guesses, and other guesses. In a word, nobody knows. We only know that a beginning our system must once have had.
@@ -95,10 +91,6 @@ A few, a tiny few, can hope to cover the Psalmist’s span, or beyond; a tiny sp
 ===Chinese===
 
 少数人，极少数的人，能指望活满《诗篇》作者的寿数，或者更长些；长出极小的一段。蝴蝶活一个夏天，老鼠活五载；马活二十年，人活七十年，鹰活八十年；鲑鱼活百年，鲤鱼活两百年，乌龟以迟缓赢得这场赛跑，活三百年。一切上了发条、限定最大行程的钟，除非疾病或灾祸先一步赶上，谁也越不出那行程一步。
-
----
-
-			
 
 ===Original===
 

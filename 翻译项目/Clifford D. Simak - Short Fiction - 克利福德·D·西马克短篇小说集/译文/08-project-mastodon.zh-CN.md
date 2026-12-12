@@ -59,14 +59,13 @@ The secretary turned stone cold. “I’m an extremely busy man.”
 Protocol took Hudson firmly by the arm. “Out you go.”
 
 ===Chinese===
+
 国务卿微微一笑。「那是自然。谁不想呢？」
 「我们也准备有所回报，」哈德森板着脸告诉他，「比如说，我们可以提供庇护所。」
 「庇护所！」
 「据我所知，」哈德森说，「在当前这种国际紧张局势下，一处万无一失的庇护所，可不是可以嗤之以鼻的东西。」
 国务卿的脸色冷得像块石头。「我是个忙得不可开交的人。」
 礼宾司长一把牢牢抓住哈德森的胳膊。「你请出去吧。」
-
----
 
 ===Original===
 General Leslie Bowers put in a call to State and got the secretary.
@@ -113,14 +112,13 @@ General Leslie Bowers put in a call to State and got the secretary.
 “You’re probably right,” said the general, “but this idea sends me. Can you imagine the look on their Iron Curtain faces?”
 
 ===Chinese===
+
 「他提出要提供庇护所，」国务卿愤愤地说，「你想想看！」
 「我看他一直在挨家挨户地跑，」将军说，「他还去过原子能委员会（A.E.C.），给他们讲了套说辞，说他知道哪儿有巨大的铀矿藏。正是原子能委员会告诉我，他正往你那边去。」
 「这种人我们随时都在接待。通常我们能把他们客客气气地打发走。这个哈德森比他们大多数都高明那么一点儿。他见到我了。」
 「他跟那位上校说了些话，大意是他有个计划，能让我们在任何想要的地方建立秘密基地，哪怕是在潜在敌国的领土上。我知道这听起来很疯。……」
 「算了吧，莱斯（Les）。」
 「你多半说得对，」将军说，「可这个主意实在让我着迷。你能想象铁幕那帮人脸上的神情吗？」
-
----
 
 ===Original===
 The scared little government clerk, darting conspiratorial glances all about him, brought the portfolio to the F.B.I.

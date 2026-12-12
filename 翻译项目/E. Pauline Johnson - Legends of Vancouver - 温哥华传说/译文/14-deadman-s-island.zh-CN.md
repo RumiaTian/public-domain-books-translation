@@ -132,7 +132,7 @@ The chief sighed. “We have no such men now, no fighters like those men, no hea
 “ ‘Take me, but release my wife and boy-baby.’
 
 ===Chinese===
-"‘要我的命吧，把我的老父亲还给我。’
+“‘要我的命吧，把我的老父亲还给我。’
 “‘要我的命吧，为我部族留下我的小妹妹。’
 “‘要我的命吧，放了我的妻子和男婴。’
 
@@ -154,6 +154,6 @@ The chief sighed. “We have no such men now, no fighters like those men, no hea
 The clustering pines and the outlines of the island’s margin were now dusky and indistinct. Peace, peace lay over the waters, and the purple of the summer twilight had turned to grey, but I knew that in the depths of the undergrowth on Deadman’s Island there blossomed a flower of flaming beauty; its colours were veiled in the coming nightfall, but somewhere down in the sanctuary of its petals pulsed the heart’s blood of many and valiant men.
 
 ===Chinese===
-"多了不起的人啊！”酋长讲完这个奇异的传说时，我近乎耳语地说。
+“多了不起的人啊！”酋长讲完这个奇异的传说时，我近乎耳语地说。
 “是啊，了不起的人！”他应道。“白人叫它死人岛。那是他们的叫法；但我们斯阔米什人叫它‘死人之岛’。”
 成簇的松树和小岛边缘的轮廓此刻已昏暗模糊。安宁，安宁笼罩着水面，夏日薄暮的紫色已转成灰色；但我知道，在死人岛的灌木深处，有一朵火焰般绚烂的花在开放；它的颜色虽已隐入渐临的夜色，但在它花瓣的圣所深处某处，搏动着许多英勇男儿的心血。

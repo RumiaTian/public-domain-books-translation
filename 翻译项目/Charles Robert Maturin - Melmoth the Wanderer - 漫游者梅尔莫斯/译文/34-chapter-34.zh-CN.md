@@ -20,12 +20,13 @@ The distress of Doña Clara was aggravated by her fear of her husband, of whom s
 
 In this night of distress, she was often tempted to call on her son for advice and assistance; but the recollection of his violent passions deterred her, and she sat in passive despair till day. Then, with an unaccountable impulse, she rose from her seat, and hurried to her daughter’s apartment, as if she imagined that the events of the preceding night were only a fearful and false illusion that would be dispersed by the approach of day.
 ===Chinese===
+
 夫君啊，夫君，我戴着那枚指环，
 正是你今日赐予我的信物；
 你永远归我为伴侣，
 一如我永远嫁与你为妻！
 
-> 利特尔《诗集》（Little’s *Poems*）
+——利特尔《诗集》（Little’s Poems）
 
 伊西多拉失踪那可怕一夜的余下时光，克拉拉夫人几乎是在绝望中熬过来的——她尽管平日严苛刻板、平庸冷漠，心底到底还留存着几分做母亲的天性；而何塞神父亦同样难安——他虽贪图享乐、好发号施令，却生就一副软心肠，凡苦难敲门求助，怜悯总已候在门后随时开门。
 
@@ -82,7 +83,8 @@ The attendant domestic, terrified by the tone of wrath in which the last words w
 ===Original===
 He was roused at an earlier hour than he wished, by a message from Doña Clara, who, in the distress of a weak mind, accustomed always to factitious and external support, now felt as if every step she took without it, must lead to actual and instant perdition. Her fear of her husband, next to her superstitious fears, held the strongest power over her mind, and that morning she called Fra Jose to an early consultation of terror and inquietude.﻿—Her great object was to conceal, if possible, the absence of her daughter on that eventful night; and finding that none of the domestics appeared conscious of it, and that amid the numerous household, only *one aged servant was absent*, of whose absence no one took notice amid the superfluous multitude of a Spanish establishment, her courage began to revive. It was raised still higher by a letter from Aliaga, announcing the necessity of his visiting a distant part of Spain, and of the marriage of his daughter with Montilla being deferred for some months﻿—this sounded like reprieve in the ears of Doña Clara﻿—she consulted with the priest, who answered in words of comfort, that if Doña Isidora’s short absence were known, it was but a slight evil, and if it were not known, it was none at all﻿—and he recommended to her, to ensure the secrecy of the servants by means that he swore by his habit were infallible, as he had known them operate effectively among the servants of a far more powerful and extensive establishment.
 ===Chinese===
-他还远未睡足，便被克拉拉夫人遣人传来的口信吵醒了；这位夫人心志软弱，向来离不了外在的矫揉支撑，此刻只觉若离了神父指点，自己每迈出一步都必将立刻坠入万劫不复。她心中除了对鬼神的迷信恐惧之外，最敬畏的便是自己的丈夫；因此那天一大早她便召来何塞神父，惊惶不安地商议对策。——她的头等大事，便是设法隐瞒女儿在那个惊心动魄的夜晚曾经离家外出一事；见府上仆役似乎无一人察觉，且在西班牙大户人家那冗余庞大的众仆之中，仅仅*少了一名年迈老仆*，压根无人留意他的缺席，她的胆气顿时恢复了几分。紧接着阿利亚加又寄来一封信，告知因商务急需赴西班牙偏远某地，女儿与蒙蒂利亚的婚事将推迟数月——这在克拉拉夫人听来简直如同大赦——她连忙同神父商议，神父宽慰道：伊西多拉小姐短暂外出若被人知晓，也不过是桩微末小事；若根本无人知晓，便算不得半分祸事——他还建议她务必用某种法子封住仆人们的口，并指着自己身上的修道服起誓此法百发百中，因为他亲眼见过它在一家比这更显赫、更庞大的府邸仆役身上立竿见影。
+
+他还远未睡足，便被克拉拉夫人遣人传来的口信吵醒了；这位夫人心志软弱，向来离不了外在的矫揉支撑，此刻只觉若离了神父指点，自己每迈出一步都必将立刻坠入万劫不复。她心中除了对鬼神的迷信恐惧之外，最敬畏的便是自己的丈夫；因此那天一大早她便召来何塞神父，惊惶不安地商议对策。——她的头等大事，便是设法隐瞒女儿在那个惊心动魄的夜晚曾经离家外出一事；见府上仆役似乎无一人察觉，且在西班牙大户人家那冗余庞大的众仆之中，仅仅少了一名年迈老仆，压根无人留意他的缺席，她的胆气顿时恢复了几分。紧接着阿利亚加又寄来一封信，告知因商务急需赴西班牙偏远某地，女儿与蒙蒂利亚的婚事将推迟数月——这在克拉拉夫人听来简直如同大赦——她连忙同神父商议，神父宽慰道：伊西多拉小姐短暂外出若被人知晓，也不过是桩微末小事；若根本无人知晓，便算不得半分祸事——他还建议她务必用某种法子封住仆人们的口，并指着自己身上的修道服起誓此法百发百中，因为他亲眼见过它在一家比这更显赫、更庞大的府邸仆役身上立竿见影。
 
 ===Original===
 “Reverend Father,” said Doña Clara, “I know of no establishment among the grandees of Spain more splendid than ours.”
@@ -112,11 +114,12 @@ There was a weak but harassing tenacity about Doña Clara, that is the general a
 
 “Right, daughter,” said Fra Jose, “imitate her in the only point in which you can flatter yourself with the hope of resemblance.”
 ===Chinese===
+
 话音未落，伊西多拉恰巧走进屋来——母亲与神父顿时双双惊呆在原地。她面容安详、步履平稳、神态镇定自若，仿佛对自己昨夜失踪闹出的惊恐与混乱全然不知。短暂的惊愕沉默过后，克拉拉夫人与何塞神父齐声发起了一场狂风暴雨般的盘问——为什么——去了哪里——究竟为何——干了什么——和谁在一起——怎么出去的——两人嘴里简直只能吐出这一连串问号。可他们实在白费唇舌，因为无论当天还是此后一连多日，母亲的苦口婆心、软硬兼施乃至威吓，外加神父借着神职权威与更焦灼的盘问施压，都没能从她嘴里撬出半个字来解释那个可怕夜晚外出的缘由。每当被逼问得走投无路时，伊西多拉的心性似乎便会焕发出昔日生活习惯与情感赋予她的那种野性却强悍的独立精神。她做了 17 年自己的老师与主人，虽生性温顺柔婉，可一旦那傲慢的平庸企图骑到她头上发号施令，她心底便会涌起一股轻蔑，而她表达这股轻蔑的唯一方式，便是死一般的沉默。
 
 何塞神父恼羞成怒，又生怕自己在这个家的权威旁落，便威胁她若不招出那一夜的秘密就不准她再来告解——「那我便直接向上帝告解！」伊西多拉答道。倒是母亲的纠缠教她更难招架，只因她那颗女性的心总怜惜世间一切女子（哪怕是在最不讨喜的模样下），而母亲那一头的逼迫既单调又没完没了。
 
-克拉拉夫人身上带着一种软弱却磨人的韧劲——当一位女性集智识平庸与墨守成规于一身时，这往往便是其天性的标配。一旦她对某个秘密展开围城，守军倒不如趁早投降省事。——她欠缺气魄与才干，却拿琐碎啃噬般的勤勉补足。她从不敢强攻城堡，却靠死缠烂打的顽固将之困死直到屈服。然而这一回，连*她*的纠缠也失了灵。——伊西多拉始终恭敬却铁了心地保持沉默；见事已至此无可挽回，向来既擅探听秘密又擅保守秘密的克拉拉夫人便与何塞神父商定，对此事只字不向丈夫与儿子提起。
+克拉拉夫人身上带着一种软弱却磨人的韧劲——当一位女性集智识平庸与墨守成规于一身时，这往往便是其天性的标配。一旦她对某个秘密展开围城，守军倒不如趁早投降省事。——她欠缺气魄与才干，却拿琐碎啃噬般的勤勉补足。她从不敢强攻城堡，却靠死缠烂打的顽固将之困死直到屈服。然而这一回，连她的纠缠也失了灵。——伊西多拉始终恭敬却铁了心地保持沉默；见事已至此无可挽回，向来既擅探听秘密又擅保守秘密的克拉拉夫人便与何塞神父商定，对此事只字不向丈夫与儿子提起。
 
 「咱们要让那丫头瞧瞧，」克拉拉夫人自鸣得意、老成持重地点点头说道，「咱们守秘密的本事可一点也不输给她。」
 
@@ -224,9 +227,10 @@ Isidora shook her head. “The presages,” said she, “that visit me, are such
 
 “*Let your conversion be the first miracle on the list*,” said Isidora, with an energy that made Melmoth tremble﻿—it was dark﻿—but she felt that he trembled﻿—she pursued her imagined triumph﻿—“Melmoth,” she exclaimed, “I have a right to demand one promise from you﻿—for you I have sacrificed everything﻿—never was woman more devoted﻿—never did woman give proofs of devotion like mine. I might have been the noble, honoured wife of one who would have laid his wealth and titles at my feet. In this my hour of danger and suffering, the first families in Spain would have been waiting round my door. Alone, unaided, unsustained, unconsoled, I must undergo the terrible struggle of nature﻿—terrible to those whose beds are smoothed by the hands of affection, whose agonies are soothed by the presence of a mother﻿—who hears the first feeble cry of her infant echoed by the joy of exulting noble relatives. Oh Melmoth! what must be mine! I must suffer in secrecy and in silence! I must see my babe torn from me before I have even kissed it﻿—and the chrism-mantle will be one of that mysterious darkness which your fingers have woven! Yet grant me one thing﻿—one thing!” continued the suppliant, growing earnest in her prayer even to agony; “swear to me that my child shall be baptised according to the forms of the Catholic church﻿—that it shall be a Christian as far as those forms can make it﻿—and I shall feel that, if all my fearful presages are fulfilled, I shall leave behind me one who will pray for his father, and whose prayer may be accepted. Promise me﻿—swear to me,” she added, in intenser agony, “that my child shall be a Christian! Alas! if my voice be not worthy to be heard in heaven, that of a cherub may! Christ himself suffered children to come unto him while on earth, and will he repel them in heaven?﻿—Oh! no﻿—no! he will not repel *yours*!”
 ===Chinese===
+
 「我亲爱的圣女，」梅尔莫斯笑着调侃道，故意单膝跪在她面前，「那我可得趁早走走你的门路，托你替我美言几句——替你请封圣徒得花我多少个杜卡特？——但愿你留给我一份货真价实的神迹清单——教廷每个月收到的那些胡说八道，看着真教人替他们脸红。」
 
-「*那就把你的悔改归信列作清单上的头一桩神迹吧*，」伊西多拉说道，语气里的力量教梅尔莫斯猛地一震——屋里黑漆漆的——但她真切感觉到他浑身颤抖了一下——她趁势追击自己以为占了上风的这一仗——「梅尔莫斯，」她喊道，「我有权向你讨一个许诺——为了你我牺牲了一切——世上从未有女子像我这般痴情奉献——从未有女子拿出过像我这般的凭证。我原本可以作一个把万贯家财与显赫爵位捧到我脚下的名门之后高贵尊荣的妻子。在我这九死一生的临产关头，西班牙头等名门望族本该守候在我房门外。可如今我却孤立无援、无人搀扶、无人宽慰，独自承受这场生儿育女的可怖挣扎——哪怕有人用慈爱之手替她抚平床褥、有母亲守在榻前抚慰剧痛、有欢欣鼓舞的贵戚门第迎候婴儿第一声微弱啼哭，这一关尚且如此可怖，更何况我呢！啊，梅尔莫斯！我的遭遇又该何等凄惨！我必须躲在暗处一声不吭地煎熬！我还来不及亲一口自己的宝宝，便得眼睁睁看着它被人从怀里夺走——裹住它的圣油礼袍，也将是你手指织就的那层神秘黑幕！即便如此，求你答应我一件事——就一件事！」这位哀求者恳切得几乎声嘶力竭，「向我起誓，我的孩子必得依照天主教会礼仪受洗——只要那些礼仪能做得到，它就必得成为一名基督徒——这样，纵使我心头一切不祥预感尽数应验，我也能安心自己在这世上留下了这么一个孩子，它会替它父亲祈祷，而它的祷告兴许能蒙垂听。答应我——向我起誓，」她痛苦万状地补充道，「我的孩子定会成为一名基督徒！唉！倘若我的嗓音不配传进天堂，一个小天使的嗓音兴许配得上！基督自己在世时尚且容小孩子到他那里去，难道在天上反倒会拒之门外么？——啊！绝不会——绝不会！他绝不会把*你的孩子*拒之门外！」
+「那就把你的悔改归信列作清单上的头一桩神迹吧，」伊西多拉说道，语气里的力量教梅尔莫斯猛地一震——屋里黑漆漆的——但她真切感觉到他浑身颤抖了一下——她趁势追击自己以为占了上风的这一仗——「梅尔莫斯，」她喊道，「我有权向你讨一个许诺——为了你我牺牲了一切——世上从未有女子像我这般痴情奉献——从未有女子拿出过像我这般的凭证。我原本可以作一个把万贯家财与显赫爵位捧到我脚下的名门之后高贵尊荣的妻子。在我这九死一生的临产关头，西班牙头等名门望族本该守候在我房门外。可如今我却孤立无援、无人搀扶、无人宽慰，独自承受这场生儿育女的可怖挣扎——哪怕有人用慈爱之手替她抚平床褥、有母亲守在榻前抚慰剧痛、有欢欣鼓舞的贵戚门第迎候婴儿第一声微弱啼哭，这一关尚且如此可怖，更何况我呢！啊，梅尔莫斯！我的遭遇又该何等凄惨！我必须躲在暗处一声不吭地煎熬！我还来不及亲一口自己的宝宝，便得眼睁睁看着它被人从怀里夺走——裹住它的圣油礼袍，也将是你手指织就的那层神秘黑幕！即便如此，求你答应我一件事——就一件事！」这位哀求者恳切得几乎声嘶力竭，「向我起誓，我的孩子必得依照天主教会礼仪受洗——只要那些礼仪能做得到，它就必得成为一名基督徒——这样，纵使我心头一切不祥预感尽数应验，我也能安心自己在这世上留下了这么一个孩子，它会替它父亲祈祷，而它的祷告兴许能蒙垂听。答应我——向我起誓，」她痛苦万状地补充道，「我的孩子定会成为一名基督徒！唉！倘若我的嗓音不配传进天堂，一个小天使的嗓音兴许配得上！基督自己在世时尚且容小孩子到他那里去，难道在天上反倒会拒之门外么？——啊！绝不会——绝不会！他绝不会把你的孩子拒之门外！」
 
 ===Original===
 Melmoth listened to her with feelings that it is better to suppress than explain or expatiate on. Thus solemnly adjured, however, he promised that the child should be baptised; and added, with an expression which Isidora’s delight at this concession did not give her time to understand, that it should be a Christian as far as the rites and ceremonies of the Catholic church could make it one. While he added many a bitter hint of the inefficacy of any external rites﻿—and the impotentiality of any hierarchy﻿—and of the deadly and desperate impositions of priests under every dispensation﻿—and exposed them with a spirit at once ludicrous and Satanic﻿—a spirit that mingled ridicule with horror, and seemed like a Harlequin in the infernal regions, flirting with the furies, Isidora still repeated her solemn request that her child, if it survived her, should be baptised.
@@ -248,8 +252,9 @@ At this moment, while Isidora wept the cold tears of despair, without daring to 
 
 “Your child shall be a Christian!” said Melmoth.
 ===Chinese===
+
 恰在此时，当伊西多拉流着绝望的冷泪、却不敢求心上人伸手替她拭去之际，邻近一座正在为亡故修士做追思弥撒的修道院忽然敲响了钟声。伊西多拉趁着连空气都回荡着宗教之声的这一刻，急切想把宗教的威力打动给这个既令她恐惧又令她深爱的神秘之人。「听啊——听啊！」她喊道。钟声缓缓地、静谧地飘来，仿佛成了黑夜总能唤起的那种深沉情怀不由自主的倾诉——恰如当警醒沉思的心灵成为「守夜之人」时，哨兵与哨兵之间彼此呼应的口令回响。钟声之中时不时还夹杂着修士们低沉震撼的合唱声，更添了几分感染力——那些人声与钟鸣何止和谐，简直丝丝入扣、浑然一体，宛如同样出自无形之手的拨弄。
 
-「听啊，」伊西多拉重复道，「用这样音调对你说话的声音里，难道没有半点真理么？唉！倘若宗教里没有真理，这人世间便再无真理了！除非蒙上帝与来世的意识所祝圣，否则连激情本身也终将化作过眼云烟。那颗荒芜得容不下神圣情愫生长的心，对一切温柔慷慨的情意也必定格格不入。*心中无上帝的人，必定也无心肝！*啊，我的爱人，日后当你俯身站在我坟前时，难道你不愿我最后的安眠曾被这样的天籁抚慰——不愿它们也对你自己的灵魂低语一声安息么？至少答应我，你会领着你的孩子走到我的墓碑前——你会容它念一念碑文，知道我死时怀着基督的信仰与永生的盼望。它的眼泪会替我向你苦苦求情，求你别剥夺它那曾在我受苦时辰赐予我慰藉、又即将照亮我临终时刻的信仰之光。啊，至少答应我这一桩吧，准许你的孩子去我的坟前探望——仅此而已。别用诡辩或轻佻去打断、去搅乱它心头的触动，也别用你唇边迸发出的那种不是为了照亮而是为了摧毁的狂野毒辣口才去误导它。你不会落泪，但请你保持沉默——让苍天与天性自由去做它们的工。上帝的声音自会对它的心说话；我的灵魂哪怕身在乐园，目睹那场交锋时也会随之战栗——而当它看见胜利赢得时，即便置身天堂，也会平添一重欢欣。那么答应我吧——向我起誓！」她用痛彻肺腑的语调与手势苦苦哀求道。
+「听啊，」伊西多拉重复道，「用这样音调对你说话的声音里，难道没有半点真理么？唉！倘若宗教里没有真理，这人世间便再无真理了！除非蒙上帝与来世的意识所祝圣，否则连激情本身也终将化作过眼云烟。那颗荒芜得容不下神圣情愫生长的心，对一切温柔慷慨的情意也必定格格不入。心中无上帝的人，必定也无心肝！啊，我的爱人，日后当你俯身站在我坟前时，难道你不愿我最后的安眠曾被这样的天籁抚慰——不愿它们也对你自己的灵魂低语一声安息么？至少答应我，你会领着你的孩子走到我的墓碑前——你会容它念一念碑文，知道我死时怀着基督的信仰与永生的盼望。它的眼泪会替我向你苦苦求情，求你别剥夺它那曾在我受苦时辰赐予我慰藉、又即将照亮我临终时刻的信仰之光。啊，至少答应我这一桩吧，准许你的孩子去我的坟前探望——仅此而已。别用诡辩或轻佻去打断、去搅乱它心头的触动，也别用你唇边迸发出的那种不是为了照亮而是为了摧毁的狂野毒辣口才去误导它。你不会落泪，但请你保持沉默——让苍天与天性自由去做它们的工。上帝的声音自会对它的心说话；我的灵魂哪怕身在乐园，目睹那场交锋时也会随之战栗——而当它看见胜利赢得时，即便置身天堂，也会平添一重欢欣。那么答应我吧——向我起誓！」她用痛彻肺腑的语调与手势苦苦哀求道。
 
 「你的孩子必是一名基督徒！」梅尔莫斯说道。

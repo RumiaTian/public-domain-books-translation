@@ -16,7 +16,8 @@ A grasp of the hand was all the goodbye I could make; and I was soon rattling aw
 I reached London in safety, and slept at the house of an old friend of my father, who treated me with great kindness, and seemed altogether to take a liking to me. Before I left he held out a hope of being able, some day or other, to procure for me what I so much desired﻿—a commission in the army.
 
 ===Chinese===
-紧握了一握，这便是我所能道出的全部道别；不多时我便哐啥上路，去赶那班驶往爱丁堡与伦敦的驿车。我坐在车顶，不多久便沉入一阵遐想，忽被一阵铁器的叮当声所惊起。莫非我那对头正隐着身形，与驿车并辔而行？莫非那是那不祥马蹄铁的叮当声？但我很快便弄清了那声响的来历，不禁自笑这般疑神疑鬼。因为我留意到，每逢车行经过路旁的树木，那声响便复响一回；原来那不过是松垂的链条与马具上的钢铁件，在树间所激起的一种独特的回声。这与路旁房屋抛回的回声截然不同。未等这一日过完，我已对它再熟不过。
+
+紧握了一握，这便是我所能道出的全部道别；不多时我便哐当上路，去赶那班驶往爱丁堡与伦敦的驿车。我坐在车顶，不多久便沉入一阵遐想，忽被一阵铁器的叮当声所惊起。莫非我那对头正隐着身形，与驿车并辔而行？莫非那是那不祥马蹄铁的叮当声？但我很快便弄清了那声响的来历，不禁自笑这般疑神疑鬼。因为我留意到，每逢车行经过路旁的树木，那声响便复响一回；原来那不过是松垂的链条与马具上的钢铁件，在树间所激起的一种独特的回声。这与路旁房屋抛回的回声截然不同。未等这一日过完，我已对它再熟不过。
 
 我平安抵达伦敦，在父亲一位老友的宅中歇宿。这位老友待我极为厚道，且似乎整体上对我颇生好感。临行之前，他给我留下了一线指望：说不定哪一天，他能为我谋得我那样渴盼的东西——军中的一纸委任状。
 

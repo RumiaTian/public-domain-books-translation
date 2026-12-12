@@ -59,7 +59,7 @@ It possesses equal facilities for ascertaining every contemporaneous as well as 
 
 -
 
-一切斜体字母，如 a、c、d、e、A、B，代表可动部件。
+一切斜体字母，如 *a*、*c*、*d*、*e*、*A*、*B*，代表可动部件。
 
 -
 

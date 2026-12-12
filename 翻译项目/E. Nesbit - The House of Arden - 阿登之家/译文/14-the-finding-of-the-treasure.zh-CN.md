@@ -136,13 +136,14 @@ Cousin Richard, still very much too big, stood looking down on them and laughing
 There was something about the moss, or about the fur coats or the fur gloves, that somehow made it seem easier and more natural to follow on all fours—and really their hands were quite as useful to walk on as their feet. Never had they felt so light, so gay, never had walking been such easy work. They followed Richard through the forest till quite abruptly, like the wall at the end of a shrubbery, a great cliff rose in front of them, ending the forest. There was a cleft in it, they saw the darkness of it rising above them as the moon came out from a cloud and shone full on the cliff’s white face—and the face of the cliff and the shape of the cleft were very like that little cleft in the chalk that the Mouldiwarp had made when it had pulled up turf on the Sussex downs at home. And all this time Edred and Elfrida had never looked at each other. There had been so many other things to look at.
 
 ===Chinese===
+
 理查德表哥还是大得过了头，站在一旁俯视着他们笑。他们滚得顾不上互相瞧一眼。
 
 「这个呀，」他说，「叫作顶级的乐子。这就上白垩缝那儿去。要不要我抱你？」他又客气地补了一句，是对穆迪沃普说的。出乎意料，它居然答应了。
 
 「来吧。」他对孩子们说，迈步便走，他们跟了上去。
 
-不知是苔藓的缘故，还是毛皮衣裳、毛皮手套的缘故，四脚着地地跟着走，不知怎么反倒更省力、更自然——况且他们的手当真用起来同脚一样灵便。他们从没觉得这样轻快、这样欢畅，走路从没这样不费劲。他们跟着理查德穿过森林，直到前面陡然像花园灌木丛尽头的一道墙似的，耸起一面大峭壁，截断了森林。壁上有一道裂缝，月亮从云里钻出来，正照在峭壁白晃晃的崖面上，他们看见那道黑黢黢的裂缝在自己头顶上升——那崖面的模样、裂缝的形状，都极像在家里萨塞克斯丘陵上，穆迪沃普揭起草皮抠白垩时抠出来的那道小裂缝。而这一路，埃德雷德和埃尔弗丽达始终没顾上互相看一眼。要看旁的东西实在太多了。
+不知是苔藓的缘故，还是毛皮衣裳、毛皮手套的缘故，四脚着地地跟着走，不知怎么反倒更省力、更自然——况且他们的手当真用起来同脚一样灵便。他们从没觉得这样轻快、这样欢畅，走路从没这样不费劲。他们跟着理查德穿过森林，直到前面陡然像花园灌木丛尽头的一道墙似的，耸起一面大峭壁，截断了森林。壁上有一道裂缝，月亮从云里钻出来，正照在峭壁白晃晃的崖面上，他们看见那道黑黢黢的裂缝在自己头顶上升——那崖面的模样、裂缝的形状，都极像在家里苏塞克斯丘陵上，穆迪沃普揭起草皮抠白垩时抠出来的那道小裂缝。而这一路，埃德雷德和埃尔弗丽达始终没顾上互相看一眼。要看旁的东西实在太多了。
 
 ===Original===
 “That’s the way,” said Cousin Richard, pointing up the dark cleft. Though it was so dark Edred and Elfrida could see quite plainly that there were no steps—only ledges that a very polite goat might have said were a foothold.
@@ -260,7 +261,8 @@ There was a raised stone platform at one end, and on this three chairs. The crow
 “Not a word!” said Cousin Dick, just in time to restrain the voices of the children who were cats. Their actions he could not restrain. Everyone in that Hall saw two white cats spring forward and rub themselves against the legs of the man who sat in the right-hand chair. Compelled to silence as they were by the danger of their position, Edred and Elfrida rubbed their white-cat bodies against their father’s legs in a rapture which I cannot describe and purred enthusiastically. It was a wonderful relief to be able to purr, since they must not speak.
 
 ===Chinese===
-镶嵌细工的大门敞开着，一群衣著各色软料的人挤满了里面的长厅。长厅露着天；一边收拢的打皱的天篷说明，人们想要屋顶的时候，是随时有的。
+
+镶嵌细工的大门敞开着，一群衣着各色软料的人挤满了里面的长厅。长厅露着天；一边收拢的打皱的天篷说明，人们想要屋顶的时候，是随时有的。
 
 厅堂一头有一座石头高台，台上设着三把椅子。人群给牧人一行人让开道，待走近高台，那两只白猫——也就是埃德雷德和埃尔弗丽达——抬头一望，只见正中最大的椅子上坐着一位气宇轩昂、面色深黑的男子，头上缠着一种缀穗的头巾，插着两根长羽毛；在他左右两把椅子上，坐着身穿华美刺绣衣裳、颈间宝石领圈闪闪发光的父亲和吉姆叔叔！
 
@@ -512,6 +514,7 @@ They turned to look at each other.
 “That’s easy. You aren’t either of them,” said Edred.
 
 ===Chinese===
+
 他们转过身来，互相看了看。
 
 「咦，」埃德雷德说，「你不再是猫啦！」
@@ -523,8 +526,6 @@ They turned to look at each other.
 「我*可*知道我自己是哪个。」埃尔弗丽达说。可她也不嫌坐下来歇歇。
 
 「那还不容易。你呀，两样都不是。」埃德雷德说。
-
----
 
 ===Original===
 When, half an hour later, they slowly went down to the castle, still doubtful whether anything magic had ever really happened, or whether all the magic things that had seemed to happen had really been only a sort of double, or twin, dream. They were met at the door by Aunt Edith, pale as the pearl and ivory of the white clock, and with eyes that shone like the dewdrops on the wild flowers that Elfrida had given to the Queen.
@@ -574,13 +575,12 @@ Now, was it the father of Edred and Elfrida who had brain fever and fancied thin
 It is all very wonderful and mysterious, as all life is apt to be if you go a little below the crust, and are not content just to read newspapers and go by the Tube Railway, and buy your clothes ready-made, and think nothing can be true unless it is uninteresting.
 
 ===Chinese===
+
 「他们一路上吃了顶顶可怕的苦头——一个月又一个月又一个月——横穿内陆——没有水，遇上印第安人，还有种种冒险；爸爸发了热病，一口咬定那熊就是咱们的家徽穆迪沃普——知道吧，咱们的族徽——活了，说话跟你我一样，还说有两只白猫，声音是你们的，管他叫爸爸。如今他好了，只是虚弱得很。所以我才把这些全告诉你们。你们千万要安安静静、轻轻柔柔的。哦，我亲爱的们，这事好得不像真的，好得不像真的！」
 
 那么，到底是埃德雷德和埃尔弗丽达的父亲害了脑热病、想出了这一切呢？还是他们俩，热病是清白无涉的，脑子也素来没有多用过，全是自己想象出来的呢？吉姆叔叔能原原本本告诉你这一切是怎么发生的。*他*的故事里没有魔法。父亲——我是说阿登勋爵——不谈他害脑热病时梦见的东西。埃德雷德和埃尔弗丽达呢，也不谈他们没害热病时遇上的一切。其实他们也谈，只是同我谈。
 
 这一切真是奇妙又神秘——生活本来就是这样，只要你肯往表皮底下稍稍探进一层，不满足于只读读报纸、坐坐地下铁道、买现成的衣裳穿、认为凡事必须乏味才算真。
-
----
 
 ===Original===
 “I’ve found the most wonderful photographs of pictures of Arden Castle,” said Aunt Edith, later on. “We can restore the castle perfectly from them. I do wish I knew where the original pictures were.”

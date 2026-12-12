@@ -52,8 +52,6 @@ But Big Boy hurried away.
 
 可大宝急急忙忙走掉了。
 
----
-
 			
 
 ===Original===

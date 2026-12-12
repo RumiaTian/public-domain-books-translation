@@ -70,9 +70,10 @@ I assented.
 “This gentleman’s habits were not expensive in proportion to his means. He had suitable lodgings in Paris; and for a time, society, the theatres, and other reasonable amusements, engrossed him. He did not play. He was a middle-aged man, affecting youth, with the vanities which are usual in such persons; but, for the rest, he was a gentle and polite person, who disturbed nobody﻿—a person, you see, not likely to provoke an enmity.”
 
 ===Chinese===
+
 他捏了一撮鼻烟，目不转睛地看着我。
 
-「始终没有！我们把查明的一切都讲给您听。那位法国贵族，沙托·布拉塞马尔骑士（Chevalier Château Blassemare），与多数逃亡贵族不同，事情赶在了头里：大革命还没闹到叫人变卖家产近乎不可能的地步，他就卖掉了大部分产业，带着一大笔钱退了出来。他随身带回约五十万法郎，大部分投在法国公债里；更大的一笔留在奥地利的地产和证券上。您看得出，这位绅士是有钱人，没有任何传闻说他亏过钱，也没有说他手头短过。您明白？」
+「始终没有！我把查明的一切都讲给您听。那位法国贵族，沙托·布拉塞马尔骑士（Chevalier Château Blassemare），与多数逃亡贵族不同，事情赶在了头里：大革命还没闹到叫人变卖家产近乎不可能的地步，他就卖掉了大部分产业，带着一大笔钱退了出来。他随身带回约五十万法郎，大部分投在法国公债里；更大的一笔留在奥地利的地产和证券上。您看得出，这位绅士是有钱人，没有任何传闻说他亏过钱，也没有说他手头短过。您明白？」
 
 我点头称是。
 
@@ -126,9 +127,10 @@ The harlequin was soon gone, and he resumed.
 “The boy got cautiously by, on tiptoe, with his eyes all the time on the Count Château Blassemare, or the man he mistook for him; his dress was not what he usually wore, but the witness swore that he could not be mistaken as to his identity. He said his face looked grave and stern; but though he did not smile, it was the same face he knew so well. Nothing would make him swerve from that. If that were he, it was the last time he was seen. He has never been heard of since. Nothing could be heard of him in the neighbourhood of Rouen. There has been no evidence of his death; and there is no sign that he is living.”
 
 ===Chinese===
+
 丑角不一会儿就走开了，他又接着讲。
 
-「我说的这份证词，出自一个十二岁上下的男孩，他常给伯爵当信差，认得他的相貌认得极熟。他陈述说，同一夜十二点半前后——您要注意，那晚月色极亮——他母亲突然病了，打发他去请产婆（sage femme），产婆的住处离飞龙旅馆不过一箭之地。他动身的那所父亲的家，离那家客栈有一英里开外，要到那里，他必须绕着拉卡尔克城堡的园林走，从离目的地最远的一头绕过去。路上要经过圣奥班（St. Aubin）的老教堂墓地，墓地同大路只隔着一道很矮的栅栏和两三棵巨大的老树。男孩走近这座古墓园时心里有点发毛；明晃晃的月光下，他看见一个人，一眼就认出是伯爵——那一带的人给他起了个诨名，意思是『笑脸人』。这会儿他一脸愁相，坐在一方墓碑边上，碑上搁着一支手枪，他正往另一支里捣实火药。
+「我说的这份证词，出自一个十二岁上下的男孩，他常给伯爵当信差，认得他的相貌认得极熟。他陈述说，同一夜十二点半前后——您要注意，那晚月色极亮——他母亲突然病了，打发他去请产婆（sage femme），产婆的住处离飞龙旅馆不过一箭之地。他动身的那所父亲的家，离那家客栈有一英里开外，要到那里，他必须绕着拉卡尔克城堡的园林走，从离目的地最远的一头绕过去。路上要经过圣奥班老教堂墓地（churchyard of St. Aubin），墓地同大路只隔着一道很矮的栅栏和两三棵巨大的老树。男孩走近这座古墓园时心里有点发毛；明晃晃的月光下，他看见一个人，一眼就认出是伯爵——那一带的人给他起了个诨名，意思是『笑脸人』。这会儿他一脸愁相，坐在一方墓碑边上，碑上搁着一支手枪，他正往另一支里捣实火药。
 
 「男孩蹑手蹑脚、小心翼翼地走了过去，眼睛一直盯着沙托·布拉塞马尔伯爵——或者他误认成伯爵的那个人；那人穿的不是平日的衣裳，可证人一口咬定，人绝不会认错。他说那人的脸显得又沉又严厉；可虽然不笑，还是他熟悉至极的那张脸。任凭什么也不能叫他改口。如果那真是他，那就是人们最后一次见到他。此后再无音讯。鲁昂一带也打听过，杳无音信。没有他死亡的凭证；也没有他还活着的迹象。」
 

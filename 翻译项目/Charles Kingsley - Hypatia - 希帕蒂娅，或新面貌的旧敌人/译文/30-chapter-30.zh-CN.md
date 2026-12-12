@@ -6,7 +6,8 @@
 It was near midnight. Raphael had been sitting some three hours in Miriam's inner chamber, waiting in vain for her return. To recover, if possible, his ancestral wealth; to convey it, without a day's delay, to Cyrene; and, if possible, to persuade the poor old Jewess to accompany him, and there to soothe, to guide, perhaps to convert her, was his next purpose:—at all events, with or without his wealth, to flee from that accursed city. And he counted impatiently the slow hours and minutes which detained him in an atmosphere which seemed reeking with innocent blood, black with the lowering curse of an avenging God. More than once, unable to bear the thought, he rose to depart, and leave his wealth behind: but he was checked again by the thought of his own past life. How had he added his own sin to the great heap of Alexandrian wickedness! How had he tempted others, pampered others in evil! Good God! how had he not only done evil with all his might, but had pleasure in those who did the same! And now, now he was reaping the fruit of his own devices. For years past, merely to please his lust of power, his misanthropic scorn, he had been making that wicked Orestes wickeder than he was even by his own base will and nature; and his puppet had avenged itself upon him! He, he had prompted him to ask Hypatia's hand. … He had laid, half in sport, half in envy of her excellence, that foul plot against the only human being whom he loved… and he had destroyed her! He, and not Peter, was the murderer of Hypatia! True, he had never meant her death. … No; but had he not meant for her worse than death? He had never foreseen. … No; but only because he did not choose to foresee. He had chosen to be a god; to kill and to make alive by his own will and law; and behold, he had become a devil by that very act. Who can—and who dare, even if he could—withdraw the sacred veil from those bitter agonies of inward shame and self-reproach, made all the more intense by his clear and undoubting knowledge that he was forgiven? What dread of punishment, what blank despair, could have pierced that great heart so deeply as did the thought that the God whom he had hated and defied had returned him good for evil, and rewarded him not according to his iniquities? That discovery, as Ezekiel of old had warned his forefathers, filled up the cup of his self-loathing. … To have found at last the hated and dreaded name of God: and found that it was Love! … To possess Victoria, a living, human likeness, however imperfect, of that God; and to possess in her a home, a duty, a purpose, a fresh clear life of righteous labour, perhaps of final victory. … That was his punishment; that was the brand of Cain upon his forehead; and he felt it greater than he could bear.
 
 ===Chinese===
-将近子夜。拉斐尔在米利暗的内室里已坐了约莫三个钟头，徒然等候她归来。他接下来的打算，是要尽可能地取回祖传的家财，毫不耽搁地运往昔兰尼加（Cyrene），并且尽可能地劝说那可怜的犹太老妪随他同行，到那里去安抚她、引导她，或许还能使她归正：无论如何，无论带着钱财与否，都要逃出这座受咒诅的城。他焦躁地数着那把他羁留于此的迟缓的时与分——这里的空气仿佛散发着无辜者鲜血的腥气，弥漫着一位复仇之神那阴沉可怖的咒诅。他不止一次想到这里便忍受不住，起身要走，把钱财丢下不管：可一念及自己往昔的生平，他便又被拦住了。他怎能把自己那份罪，也加到亚历山大城那座巨大的恶堆之上！他怎样引诱过别人、怎样纵容别人作恶！天哪！他岂止是竭尽全力去作恶，他还以那些同样作恶之人为乐！而如今，如今他正在收割自己筹谋的果子。这些年来，只为满足他那权力的贪欲、他那愤世嫉俗的嘲弄，他一直使那个本已邪恶的俄瑞斯忒斯，比他凭着自身卑下的意志与天性所作所为更坏；而他所操纵的傀儡，竟转过来向他报了仇！是他，是他撺掇他去求娶希帕蒂娅的。……是他，一半出于戏谑、一半出于对她美德的嫉恨，对那唯一他所爱着的人设下了那桩肮脏的圈套……于是他毁了她！是希帕蒂娅的凶手，是他，而不是彼得！诚然，他从未想要她的命。……不错；可他岂不是为她筹谋了比死更甚的事么？他从未预见。……不错；那不过是因为他不愿去预见罢了。他拣选了作一个神，凭自己的意志和律法杀人也使人活；看哪，正因这一桩作为，他竟成了一个魔鬼。谁能——谁又敢，纵使他能——揭开那层神圣的幔子，去窥看那因内心的羞愧与自责而生出的痛苦煎熬呢？何况那煎熬还因他清清楚楚、毫无疑义地知道「自己已被赦免」而愈发酷烈。无论是怎样对刑罚的恐惧，怎样一片死寂的绝望，能像这一个念头那样深深刺透那颗伟大的心——那位他一向恨恶、公然顶撞的上帝，竟以善报恶，没有照他的罪孽报应他？这一发现，正如古时以西结警告他列祖的那样，注满了他那自厌自弃的苦杯。……到头来竟寻见了上帝那令人恨恶、令人恐惧的圣名：而发觉那名竟是「爱」！……竟拥有维多利亚（Victoria），那位上帝的一个活的、属人的形像，纵然并不完全；又在她里面拥有了一个家、一份本分、一个志向、一种由义人之劳作所构成的清新的生命，或许还有最终的胜利。……这就是他的刑罚；这就是他额上该隐的印记；他只觉其重，重得他担当不起。
+
+将近子夜。拉斐尔在米利暗的内室里已坐了约莫三个钟头，徒然等候她归来。他接下来的打算，是要尽可能地取回祖传的家财，毫不耽搁地运往昔兰尼加（Cyrene），并且尽可能地劝说那可怜的犹太老妪随他同行，到那里去安抚她、引导她，或许还能使她归正：无论如何，无论带着钱财与否，都要逃出这座受咒诅的城。他焦躁地数着那把他羁留于此的迟缓的时与分——这里的空气仿佛散发着无辜者鲜血的腥气，弥漫着一位复仇之神那阴沉可怖的咒诅。他不止一次想到这里便忍受不住，起身要走，把钱财丢下不管：可一念及自己往昔的生平，他便又被拦住了。他怎能把自己那份罪，也加到亚历山大城那座巨大的恶堆之上！他怎样引诱过别人、怎样纵容别人作恶！天哪！他岂止是竭尽全力去作恶，他还以那些同样作恶之人为乐！而如今，如今他正在收割自己筹谋的果子。这些年来，只为满足他那权力的贪欲、他那愤世嫉俗的嘲弄，他一直使那个本已邪恶的俄瑞斯忒斯，比他凭着自身卑下的意志与天性所作所为更坏；而他所操纵的傀儡，竟转过来向他报了仇！是他，是他撺掇他去求娶希帕蒂娅的。……是他，一半出于戏谑、一半出于对她美德的嫉恨，对那唯一他所爱着的人设下了那桩肮脏的圈套……于是他毁了她！希帕蒂娅的凶手是他，而不是彼得！诚然，他从未想要她的命。……不错；可他岂不是为她筹谋了比死更甚的事么？他从未预见。……不错；那不过是因为他不愿去预见罢了。他拣选了作一个神，凭自己的意志和律法杀人也使人活；看哪，正因这一桩作为，他竟成了一个魔鬼。谁能——谁又敢，纵使他能——揭开那层神圣的幔子，去窥看那因内心的羞愧与自责而生出的痛苦煎熬呢？何况那煎熬还因他清清楚楚、毫无疑义地知道「自己已被赦免」而愈发酷烈。无论是怎样对刑罚的恐惧，怎样一片死寂的绝望，能像这一个念头那样深深刺透那颗伟大的心——那位他一向恨恶、公然顶撞的上帝，竟以善报恶，没有照他的罪孽报应他？这一发现，正如古时以西结警告他列祖的那样，注满了他那自厌自弃的苦杯。……到头来竟寻见了上帝那令人恨恶、令人恐惧的圣名：而发觉那名竟是「爱」！……竟拥有维多利亚（Victoria），那位上帝的一个活的、属人的形像，纵然并不完全；又在她里面拥有了一个家、一份本分、一个志向、一种由义人之劳作所构成的清新的生命，或许还有最终的胜利。……这就是他的刑罚；这就是他额上该隐的印记；他只觉其重，重得他担当不起。
 
 ===Original===
 But at least there was one thing to be done. Where he had sinned, there he must make amends; not as a propitiation, not even as a restitution; but simply as a confession of the truth which he had found. And as his purpose shaped itself, he longed and prayed that Miriam might return, and make it possible.
@@ -48,9 +49,10 @@ And springing to him, she clasped him in her arms.
 "His wife and I. He craved for a child, the old miser, and we gave him one—a better one than ever came of his family. But he loved you, accepted you, though he did know all. He was afraid of being laughed at after he was dead—afraid of having it known that he was childless, the old dotard! No—he was right—true Jew in that, after all!"
 
 ===Chinese===
+
 「你的儿子？」
 
-「是的，我的儿子！到底平安了！到底归我了！如今我可证明了！是我腹中生的儿子，虽则不是我誓愿所生的儿子！」她歇斯底里地笑起来。「我的孩子，我的继承人，我为你辛劳聚敛了整整三十三年！快！这是我的钥匙。那只柜里是我全部的契据——我一切所有的，都是你的。你的珠宝安然无恙——同我的一起埋着。那个黑皮肤的妇人，欧代蒙（Eudaimon）的妻子，知道下落。我叫她对着她那小小的木头发过誓保密，她虽是基督徒，倒也信实。你供养她一世富足罢。她藏匿了你可怜的老母亲，保她平安，好亲眼看见她的儿子回家。可别给她那矮小的丈夫一个子儿：那是个坏人，常打她。——去，快去！拿了你的财物，就走罢！……不；再留一刻，就留这小小的一刻——好叫这可怜的老东西，在临死以前，再用她这双眼睛把她的心肝饱看一回！」
+「是的，我的儿子！到底平安了！到底归我了！如今我可证明了！是我腹中生的儿子，虽则不是我誓愿所生的儿子！」她歇斯底里地笑起来。「我的孩子，我的继承人，我为你辛劳聚敛了整整三十三年！快！这是我的钥匙。那只柜里是我全部的契据——我一切所有的，都是你的。你的珠宝安然无恙——同我的一起埋着。那个黑皮肤的妇人，欧代蒙（Eudaimon）的妻子，知道下落。我叫她对着她那小小的木头偶像发过誓保密，她虽是基督徒，倒也信实。你供养她一世富足罢。她藏匿了你可怜的老母亲，保她平安，好亲眼看见她的儿子回家。可别给她那矮小的丈夫一个子儿：那是个坏人，常打她。——去，快去！拿了你的财物，就走罢！……不；再留一刻，就留这小小的一刻——好叫这可怜的老东西，在临死以前，再用她这双眼睛把她的心肝饱看一回！」
 
 「在临死以前？你的儿子？我列祖的上帝啊，米利暗，这一切究竟是什么意思？今早我还是安提阿商人以斯拉的儿子呢！」
 
@@ -114,11 +116,12 @@ And he sat down. … "What if this incarnation of all wickedness were really my 
 "Now, let me die! I vowed never to tell this secret but to you: never to tell it to you, until the night I died. Farewell, my son! Kiss me but once—once, my child, my joy! Oh, this makes up for all! Makes up even for that day, the last on which I ever dreamed myself the bride of the Nazarene!"
 
 ===Chinese===
+
 「住口！」拉斐尔说，「我非说不可！母亲！我非说不可！你既爱我，既盼我也爱你，你就回答我！她的死，你有没有份？你说！」
 
 「我不是告诉过你，我早已不是基督徒了么？我若仍是——谁知道我会做出什么事来？我身为犹太人，所敢做的，不过是——我真蠢！我这半天竟忘了那证据——那证据——」
 
-「我不要证据，母亲。你的话已经够了。」拉斐尔说着，便把她的手夹在自己两掌之间，紧紧按在自己发烫的额上。可那老妇人却急急接下去说：「你看！你看你那疯颠时给她的那块黑玛瑙！」
+「我不要证据，母亲。你的话已经够了。」拉斐尔说着，便把她的手夹在自己两掌之间，紧紧按在自己发烫的额上。可那老妇人却急急接下去说：「你看！你看你那疯癫时给她的那块黑玛瑙！」
 
 「你是怎么得来的？」
 
@@ -138,6 +141,7 @@ But to his astonishment, instead of the burst of bigoted indignation which he ha
 Why did her head drop heavily upon his shoulder? He turned—a dark stream of blood was flowing from her lips! He sprang to his feet. The girls rushed in. They tore open her shawl, and saw the ghastly wound, which she had hidden with such iron resolution to the last. But it was too late. Miriam the daughter of Solomon was gone to her own place.
 
 ===Chinese===
+
 拉斐尔觉得此时不说，便再无机会了。纵使要因此失尽家财、招来母亲的咒诅，他也非说不可。他不敢抬头看她，只轻声说——
 
 「人们把祂谎报给你听，母亲：可祂自己向你说过谎么？祂没有对我说谎——祂打发我出去到世上寻找一个人，又把我带回到你这里，带来那好消息：那人已经生到世上了。」
@@ -147,8 +151,6 @@ Why did her head drop heavily upon his shoulder? He turned—a dark stream of bl
 「是祂遣你来此的么？嗯——这倒更像我从前的那个祂了。……这到底是个壮丽的念头——一个犹太人作天地之王！……好罢——我不久便要知道了。……我曾爱过祂，……也许……也许。……」
 
 她的头为何沉甸甸地倒在他肩头？他一转身——一道暗红的血正从她唇间涌出！他霍地站起。女奴们冲了进来。她们扯开她的披肩，看见了那可怖的伤口——她以那样钢铁般的决心一直隐瞒到末了。可已经太迟了。所罗门的女儿米利暗，已归到她自己的地方去了。
-
----
 
 ===Original===
 
@@ -248,7 +250,8 @@ Cyril burst out instantly—
 "Simply that God's kingdom, if it exist at all, must be a sort of kingdom, considering Who is The King of it, which would have established itself without your help some time since; probably, indeed, if the Scriptures of my Jewish forefathers are to be believed, before the foundation of the world; and that your business was to believe that God was King of Alexandria, and had put the Roman law there to crucify all murderers, ecclesiastics included, and that crucified they must be accordingly, as high as Haman himself."
 
 ===Chinese===
-「那么，就让上帝借着他上帝之仆的手来审判他罢。」
+
+「那么，就把他交给上帝之仆，让上帝借此审判他罢。」
 
 「上帝之仆？那个异教徒、叛教的总督？等他补赎了叛教之罪，公开回到教会的怀中，那时再听他未迟：在那以前，他只是魔鬼之仆，不是别的。绝无一个教士要在不信之人的法庭上受罚。《圣经》禁止我们在不义之人面前告状。——任凭世人怎么说罢。我蔑视它和它的统治者。我所要做的，是在这座城里建立上帝的国，我也必作成这事——因为知道除了那已经立好的根基以外，没有人能立别的根基，那根基就是基督。」
 
@@ -288,13 +291,12 @@ And without waiting for an answer, Raphael bowed himself out of the august prese
 And now we will leave Alexandria also, and taking a forward leap of some twenty years, see how all other persons mentioned in this history went, likewise, each to his own place.
 
 ===Chinese===
+
 「我说这话时，实在是诚心祝阁下安好。倘若我的想法在您看来稍嫌世俗，您的想法——恕我直言——倒似乎颇有几分无神论的气味；我且诚诚实实地劝您，当心您忙着要建立上帝之国时，却因闭上眼睛不看那些已经立定了的律法，反倒忘了那国度本是什么模样。我并不怀疑，以阁下的大才，您必能建立起来一个什么东西。我所唯独畏惧的，是等到它建成之时，您将惊恐地发现，那竟是魔鬼之国，而不是上帝之国。」
 
 拉斐尔不待回答，便向那位威严之人鞠躬告退，当日即携欧代蒙及其黑人妻子扬帆前往贝勒尼切（Berenice），归到他自己的地方去了；此后的许多年里，他便在那里劳作、扶危济困——一个忧伤而严峻、却又满怀慈爱、且深受众人爱戴的人。
 
 如今，我们也要离开亚历山大城了，向前跨越大约二十年的光阴，看一看本史所记的其余诸人，又怎样一一各归其所。
-
----
 
 ===Original===
 
@@ -338,7 +340,8 @@ And so found, in due time, the philosophers as well as the ecclesiastics of Alex
 Twenty years after Hypatia's death, philosophy was flickering down to the very socket. Hypatia's murder was its deathblow. In language tremendous and unmistakable, philosophers had been informed that mankind had done with them; that they had been weighed in the balances, and found wanting; that if they had no better Gospel than that to preach, they must make way for those who had. And they did make way. We hear little or nothing of them or their wisdom henceforth, except at Athens, where Proclus, Marinus, Isidore, and others kept up "the golden chain of the Platonic succession," and descended deeper and deeper, one after the other, into the realms of confusion—confusion of the material with the spiritual, of the subject with the object, the moral with the intellectual; self-consistent in one thing only—namely, in their exclusive Pharisaism utterly unable to proclaim any good news for man as man, or even to conceive of the possibility of such, and gradually looking with more and more complacency on all superstitious which did not involve that one idea, which alone they stated—namely, the Incarnation; craving after signs and wonders, dabbling in magic, astrology, and barbarian fetishisms; bemoaning the fallen age, and barking querulously at every form of human thought except their own; writing pompous biographies, full of bad Greek, worse taste, and still worse miracles. …
 
 ===Chinese===
-希帕蒂娅死后二十年，哲学已奄奄一息，将尽到灯芯的尽头。希帕蒂娅之死，便是它的致命一击。哲学家们已被人用惊天动地、了无疑义的语言告知：人类已与他们了结清账；他们已被放在天平上称过，显出亏欠；倘若他们要传的福音不过如此，便该给有更好福音的人让路。他们确也让了路。此后我们几乎听不见他们和他们那智慧的什么消息了，唯独在雅典，普罗克洛、马里努、伊西多等辈还维系着「柏拉图道统的金链」，一个接一个地往那纷乱之域里越陷越深——把物质与灵性、主体与客体、道德与理智，都搅作一团；他们只在一点上自相一致——就是那种排他的法利赛气，全然无法为「人之所以为人」宣告任何好消息，甚至连构想一下这种可能性也办不到；于是渐渐以越来越自得的眼光，看待一切不涉及那唯一理念——也就是他们唯一宣讲的「道成肉身」——的迷信；他们渴慕神迹奇事，玩弄法术、占星与蛮族的偶像崇拜；他们哀叹衰世，对自家以外一切人类思想的形式都噪噪不休地狂吠；他们写下浮夸的传记，里面满是蹩脚的希腊文、更糟的品味，以及还要糟糕的神迹。……
+
+希帕蒂娅死后二十年，哲学已奄奄一息，将尽到灯芯的尽头。希帕蒂娅之死，便是它的致命一击。哲学家们已被人用惊天动地、了无疑义的语言告知：人类已与他们了结清账；他们已被放在天平上称过，显出亏欠；倘若他们要传的福音不过如此，便该给有更好福音的人让路。他们确也让了路。此后我们几乎听不见他们和他们那智慧的什么消息了，唯独在雅典，普罗克洛、马里努、伊西多等辈还维系着「柏拉图道统的金链」，一个接一个地往那纷乱之域里越陷越深——把物质与灵性、主体与客体、道德与理智，都搅作一团；他们只在一点上自相一致——就是那种排他的法利赛气，全然无法为「人之所以为人」宣告任何好消息，甚至连构想一下这种可能性也办不到；于是渐渐以越来越自得的眼光，看待一切不涉及那唯一理念——也就是他们唯独排斥的「道成肉身」——的迷信；他们渴慕神迹奇事，玩弄法术、占星与蛮族的偶像崇拜；他们哀叹衰世，对自家以外一切人类思想的形式都噪噪不休地狂吠；他们写下浮夸的传记，里面满是蹩脚的希腊文、更糟的品味，以及还要糟糕的神迹。……
 
 ===Original===
 —That last drear mood
@@ -359,6 +362,7 @@ Twenty years after Hypatia's death, philosophy was flickering down to the very s
 The last scene of their tragedy was not without a touch of pathos. … In the year 629, Justinian finally closed, by imperial edict, the schools of Athens. They had nothing more to tell the world, but what the world had yawned over a thousand times before: why should they break the blessed silence by any more such noises? The philosophers felt so themselves. They had no mind to be martyrs, for they had nothing for which to testify. They had no message for mankind, and mankind no interest for them. All that was left for them was to take care of their own souls; and fancying that they saw something like Plato's ideal republic in the pure monotheism of the Guebres, their philosophic emperor the Khozroo, and his holy caste of magi, seven of them set off to Persia, to forget the hateful existence of Christianity in that realised ideal. Alas for the facts! The purest monotheism, they discovered, was perfectly compatible with bigotry and ferocity, luxury and tyranny, serails and bowstrings, incestuous marriages and corpses exposed to the beasts of the field and the fowls of the air; and in reasonable fear for their own necks, the last seven Sages of Greece returned home weary-hearted, into the Christian Empire from which they had fled, fully contented with the permission, which the Khozroo had obtained for them from Justinian, to hold their peace, and die among decent people. So among decent people they died, leaving behind them, as their last legacy to mankind, Simplicius's Commentaries on Epictetus's "Enchiridion," an essay on the art of egotism, by obeying which, whosoever list may become as perfect a Pharisee as ever darkened the earth of God. Peace be to their ashes! … They are gone to their own place.
 
 ===Chinese===
+
 ——那最后的阴沉心境，
 
 						嫉妒的怠惰，骄傲的老朽；
@@ -375,9 +379,7 @@ The last scene of their tragedy was not without a touch of pathos. … In the ye
 
 						那些没牙的体系，便瑟瑟战栗着进了坟墓。
 
-他们那出悲剧的最后一幕，倒也不是没有一丝动人之处。……公元 629 年，查士丁尼以一道帝国诏书，终于把雅典的各学派尽数关闭。他们再也没有什么可以告诉世人了，所能说的，不过是世人已打着呵欠听过一千遍的那一套：他们又何必再用这种种声响去打破那可称颂的寂静呢？哲学家们自己也有同感。他们无心作殉道者，因为他们压根儿没有可为之作见证的东西。他们对人类没有信息可传，人类对他们也无兴趣可言。他们所剩下的，只是顾全自己的灵魂罢了；于是他们幻想，在迦巴尔人的纯粹一神论里、在他们那位哲学家的皇帝库斯鲁身上、以及他那圣洁的祭司阶层之中，看见了某种像柏拉图的理想国的东西；他们七人便动身前往波斯，要在那已实现的理想之中，忘却基督教那可憎的存在。可惜事实无情！他们发觉，最纯粹的一神论，竟完全可以与偏执和凶残、奢华与专制、深宫与绞索、乱伦的婚姻，以及任凭尸首抛给田野的走兽和天空的飞鸟之事，并行不悖；于是这希腊最后的七位贤人，为了自家脖子的安危起见——这理由也颇为充分——满怀疲惫地回到了他们当初逃出的那个基督教帝国，对库斯鲁替他们从查士丁尼那里求得的那项允诺——闭口不言、在体面的人中间了此残年——已心满意足。他们便这样在体面的人中间死去了，给人类留下的最后遗产，是辛普利西乌斯对爱比克泰德《手册》的注释，一篇论自大之术的文章，凡是唯愿遵循的人，都可借此成为世上最完全的法利赛人，与古来黑暗上帝大地者并无二致。愿他们的骨灰平安！……他们已归到自己的地方去了。
-
----
+他们那出悲剧的最后一幕，倒也不是没有一丝动人之处。……公元 629 年，查士丁尼以一道帝国诏书，终于把雅典的各学派尽数关闭。他们再也没有什么可以告诉世人了，所能说的，不过是世人已打着呵欠听过一千遍的那一套：他们又何必再用这种种声响去打破那可称颂的寂静呢？哲学家们自己也有同感。他们无心作殉道者，因为他们压根儿没有可为之作见证的东西。他们对人类没有信息可传，人类对他们也无兴趣可言。他们所剩下的，只是顾全自己的灵魂罢了；于是他们幻想，在迦巴尔人的纯粹一神论里、在他们那位哲学家的皇帝科斯罗埃斯（库斯鲁）身上、以及他那圣洁的祭司阶层之中，看见了某种像柏拉图的理想国的东西；他们七人便动身前往波斯，要在那已实现的理想之中，忘却基督教那可憎的存在。可惜事实无情！他们发觉，最纯粹的一神论，竟完全可以与偏执和凶残、奢华与专制、深宫与绞索、乱伦的婚姻，以及任凭尸首抛给田野的走兽和天空的飞鸟之事，并行不悖；于是这希腊最后的七位贤人，为了自家脖子的安危起见——这理由也颇为充分——满怀疲惫地回到了他们当初逃出的那个基督教帝国，对科斯罗埃斯替他们从查士丁尼那里求得的那项允诺——闭口不言、在体面的人中间了此残年——已心满意足。他们便这样在体面的人中间死去了，给人类留下的最后遗产，是辛普利西乌斯对爱比克泰德《手册》的注释，一篇论自大之术的文章，凡是唯愿遵循的人，都可借此成为世上最完全的法利赛人，与古来黑暗上帝大地者并无二致。愿他们的骨灰平安！……他们已归到自己的地方去了。
 
 ===Original===
 
@@ -387,15 +389,14 @@ Wulf, too, had gone to his own place, wheresoever that may be. He died in Spain,
 
 ===Chinese===
 
-			
-
-沃尔夫·奥维达之子（Wulf the son of Ovida）也归到他自己的地方去了，无论那地方在哪里。他死于西班牙，是年高德劭、享尽尊荣而死，死在阿道夫（Adolf）与普拉西迪娅（Placidia）的宫廷之中。他已将自己的统治权交回他合法的首领之手；并且活到了足以看见戈德里克·厄门里克之子（Goderic the son of Ermenic）和他那些年轻的战友，带着亚历山大城的新妇，在被他们驱逐了汪达尔人和苏维汇人的向阳山坡上安顿下来——成为日后「血统最高贵」的卡斯蒂利亚贵族的祖先。沃尔夫至死是个异教徒，正如他平生那样。普拉西迪娅素来爱他，像她爱一切正直高尚的灵魂那样，曾劝动过他一次接受洗礼。阿道夫亲作他的代父之一；那位老战士正要踏进洗礼池，忽然转过头问主教：他那些异教徒列祖的灵魂如今在哪里？「在地狱里，」那位可敬的主教答道。沃尔夫从洗礼池边退了回来，把熊皮斗篷往身上一裹。……「如果阿道夫不反对，他宁可到他自己的人那里去。」⁶ 于是他未受洗而死，归到他自己的地方去了。
+沃尔夫·奥维达之子（Wulf the son of Ovida）也归到他自己的地方去了，无论那地方在哪里。他死于西班牙，是年高德劭、享尽尊荣而死，死在阿道夫（Adolf）与普拉西迪娅（Placidia）的宫廷之中。他已将自己的统治权交回他合法的首领之手；并且活到了足以看见戈德里克·厄门里克之子（Goderic the son of Ermenic）和他那些年轻的战友，带着亚历山大城的新妇，在被他们驱逐了汪达尔人和苏维汇人的向阳山坡上安顿下来——成为日后「血统最高贵」的卡斯蒂利亚贵族的祖先。沃尔夫至死是个异教徒，正如他平生那样。普拉西迪娅素来爱他，像她爱一切正直高尚的灵魂那样，曾劝动过他一次接受洗礼。阿道夫亲作他的代父之一；那位老战士正要踏进洗礼池，忽然转过头问主教：他那些异教徒列祖的灵魂如今在哪里？「在地狱里，」那位可敬的主教答道。沃尔夫从洗礼池边退了回来，把熊皮斗篷往身上一裹。……「如果阿道夫不反对，他宁可到他自己的人那里去。」 于是他未受洗而死，归到他自己的地方去了。
 
 ===Original===
 Victoria was still alive and busy: but Augustine's warning had come true—she had found trouble in the flesh. The day of the Lord had come, and Vandal tyrants were now the masters of the fair corn-lands of Africa. Her father and brother were lying by the side of Raphael Aben-Ezra, beneath the ruined walls of Hippo, slain, long years before, in the vain attempt to deliver their country from the invading swarms. But they had died the death of heroes: and Victoria was content. And it was whispered, among the downtrodden Catholics, who clung to her as an angel of mercy, that she, too, had endured strange misery and disgrace; that her delicate limbs bore the scars of fearful tortures; that a room in her house, into which none ever entered but herself, contained a young boy's grave; and that she passed long nights of prayer upon the spot, where lay her only child, martyred by the hands of Arian persecutors. Nay, some of the few who, having dared to face that fearful storm, had survived its fury, asserted that she herself, amid her own shame and agony, had cheered the shrinking boy on to his glorious death. But though she had found trouble in the flesh, her spirit knew none. Clear-eyed and joyful as when she walked by her father's side on the field of Ostia, she went to and fro among the victims of Vandal rapine and persecution, spending upon the maimed, the sick, the ruined, the small remnants of her former wealth, and winning, by her purity and her piety, the reverence and favour even of the barbarian conquerors. She had her work to do, and she did it, and was content; and, in good time, she also went to her own place.
 
 ===Chinese===
-维多利亚尚在人世，仍然忙碌不息：可是奥古斯丁（Augustine）的警告已应验了——她在肉身上遇上了患难。主的日子到了，汪达尔的暴君如今是非洲那片美丽麦田之地的主人了。她的父亲和兄弟，多年以前，便已躺在希波（Hippo）倾颓的城垣之下，在拉斐尔·阿本-以斯拉的身旁——他们为试图把祖国从入侵的蜂拥蛮族中拯救出来，徒然捐躯。但他们死得像英雄一样：维多利亚心满意足。在那些受压迫的天主教徒之间，他们视她为仁慈的天使，紧紧依附着她，私下传述说，她也受过奇异的苦难和屈辱；说她纤细的肢体上带着酷刑留下的可怖疤痕；说她家中有一间屋子，除了她自己之外谁也不得而入，里面有一座男孩的坟墓；说她在那地方度过一个个长夜的祷告——她的独生子就葬在那里，是死在阿里乌派逼迫者手中的殉道者。不止如此，在少数敢迎着那场可怖风暴而幸存于其狂怒之下的人里，还有人说，她自己在自身的羞辱与苦痛之中，曾鼓励那退缩的孩子去迎他那荣耀的死。纵然她在肉身上遇上了患难，她的灵却一无所苦。她目光清明，心怀喜乐，一如当年在奥斯提亚（Ostia）的田野上走在父亲身侧之时，她在汪达尔人劫掠与逼迫的受难者中间往来奔走，把往日残存的那一点钱财，花在残废的、患病的、倾家荡产的人身上，并以她的纯洁和敬虔，赢得了连蛮族的征服者也对她敬重青睐。她有她当作的工，她作了，便心满意足；到了时候，她也归到她自己的地方去了。
+
+维多利亚尚在人世，仍然忙碌不息：可是奥古斯丁（Augustine）的警告已应验了——她在肉身上遇上了患难。主的日子到了，汪达尔的暴君如今是非洲那片美丽麦田之地的主人了。她的父亲和兄弟，多年以前，便已躺在希波（Hippo）倾颓的城垣之下，在拉斐尔·阿本-以斯拉的身旁——他们为试图把祖国从入侵的蜂拥蛮族中拯救出来，徒然捐躯。但他们死得像英雄一样：维多利亚心满意足。在那些受压迫的大公教会信徒之间，他们视她为仁慈的天使，紧紧依附着她，私下传述说，她也受过奇异的苦难和屈辱；说她纤细的肢体上带着酷刑留下的可怖疤痕；说她家中有一间屋子，除了她自己之外谁也不得而入，里面有一座男孩的坟墓；说她在那地方度过一个个长夜的祷告——她的独生子就葬在那里，是死在阿里乌派逼迫者手中的殉道者。不止如此，在少数敢迎着那场可怖风暴而幸存于其狂怒之下的人里，还有人说，她自己在自身的羞辱与苦痛之中，曾鼓励那退缩的孩子去迎他那荣耀的死。纵然她在肉身上遇上了患难，她的灵却一无所苦。她目光清明，心怀喜乐，一如当年在奥斯提亚（Ostia）的田野上走在父亲身侧之时，她在汪达尔人劫掠与逼迫的受难者中间往来奔走，把往日残存的那一点钱财，花在残废的、患病的、倾家荡产的人身上，并以她的纯洁和敬虔，赢得了连蛮族的征服者也对她敬重青睐。她有她当作的工，她作了，便心满意足；到了时候，她也归到她自己的地方去了。
 
 ===Original===
 Abbot Pambo, as well as Arsenius, had been dead several years; the abbot's place was filled, by his own dying command, by a hermit from the neighbouring deserts, who had made himself famous for many miles round, by his extraordinary austerities, his ceaseless prayers, his loving wisdom, and, it was rumoured, by various cures which could only be attributed to miraculous powers. While still in the prime of his manhood, he was dragged, against his own entreaties, from a lofty cranny of the cliffs to reside over the Laura of Scetis, and ordained a deacon at the advice of Pambo, by the bishop of the diocese, who, three years afterwards, took on himself to command him to enter the priesthood. The elder monks considered it an indignity to be ruled by so young a man: but the monastery throve and grew rapidly under his government. His sweetness, patience, and humility, and above all, his marvellous understanding of the doubts and temptations of his own generation, soon drew around him all whose sensitiveness or waywardness had made them unmanageable in the neighbouring monasteries. As to David in the mountains, so to him, everyone who was discontented, and everyone who was oppressed, gathered themselves. The neighbouring abbots were at first inclined to shrink from him, as one who ate and drank with publicans and sinners: but they held their peace, when they saw those whom they had driven out as reprobates labouring peacefully and cheerfully under Philammon.
@@ -407,7 +408,8 @@ Abbot Pambo, as well as Arsenius, had been dead several years; the abbot's place
 Never was the young abbot heard to speak harshly of any human being. "When thou halt tried in vain for seven years," he used to say, "to convert a sinner, then only wilt thou have a right to suspect him of being a worse man than thyself." That there is a seed of good in all men, a Divine Word and Spirit striving with all men, a gospel and good news which would turn the hearts of all men, if abbots and priests could but preach it aright, was his favourite doctrine, and one which he used to defend, when, at rare intervals, he allowed himself to discuss any subject from the writings of his favourite theologian, Clement of Alexandria. Above all, he stopped, by stern rebuke, any attempt to revile either heretics or heathens. "On the Catholic Church alone," he used to say, "lies the blame of all heresy and unbelief: for if she were but for one day that which she ought to be, the world would be converted before nightfall." To one class of sins, indeed, he was inexorable—all but ferocious; to the sins, namely, of religious persons. In proportion to any man's reputation for orthodoxy and sanctity, Philammon's judgment of him was stern and pitiless. More than once events proved him to have been unjust: when he saw himself to be so, none could confess his mistake more frankly, or humiliate himself for it more bitterly: but from his rule he never swerved; and the Pharisees of the Nile dreaded and avoided him, as much as the publicans and sinners loved and followed him.
 
 ===Chinese===
-这位年轻的院长，从未有人听见他严辞论断过任何人。「你若白白花了七年工夫去感化一个罪人，」他常说，「到那时候，你才有权利疑心他比你更坏。」在一切人里面都有一粒善种，有一位属上帝的道与灵与一切人同在奋争，有一部福音、一条好消息能翻转一切人的心——只要院长和祭司们能传得正确——这是他最钟爱的教义，每逢他难得地允许自己借着最爱读的神学家、亚历山大的克莱门特（Clement）的著作来讨论某一题目时，他便用这话来为它辩护。尤有甚者，凡有人试图咒骂异端或异教徒，他都以严厉的斥责加以阻止。「一切的异端与不信，其咎只在唯独大公教会一身，」他常说，「因为教会只要有一日成为她所当成为的样子，不到天黑世界便都归正了。」唯独对一类罪，他是不留情的——简直是近乎凶猛的；那就是宗教人士所犯的罪。一个人在正统和圣洁上的名声越大，菲拉蒙对他的判断便越严厉、越无情。不止一次，后来的事证明了他判断不公：一旦他发觉自己错了，没有人能比他更坦白地认错，也没有人能比他更为此痛自贬抑：可他的规矩，他从不稍变；尼罗河畔那些法利赛人，惧怕他、回避他，正如税吏和罪人爱他、跟随他一样。
+
+这位年轻的院长，从未有人听见他严辞论断过任何人。「你若白白花了七年工夫去感化一个罪人，」他常说，「到那时候，你才有权利疑心他比你更坏。」在一切人里面都有一粒善种，有一位属上帝的道与灵与一切人同在奋争，有一部福音、一条好消息能翻转一切人的心——只要院长和祭司们能传得正确——这是他最钟爱的教义，每逢他难得地允许自己借着最爱读的神学家、亚历山大的克莱门特（Clement）的著作来讨论某一题目时，他便用这话来为它辩护。尤有甚者，凡有人试图咒骂异端或异教徒，他都以严厉的斥责加以阻止。「一切的异端与不信，其咎唯在大公教会一身，」他常说，「因为教会只要有一日成为她所当成为的样子，不到天黑世界便都归正了。」唯独对一类罪，他是不留情的——简直是近乎凶猛的；那就是宗教人士所犯的罪。一个人在正统和圣洁上的名声越大，菲拉蒙对他的判断便越严厉、越无情。不止一次，后来的事证明了他判断不公：一旦他发觉自己错了，没有人能比他更坦白地认错，也没有人能比他更为此痛自贬抑：可他的规矩，他从不稍变；尼罗河畔那些法利赛人，惧怕他、回避他，正如税吏和罪人爱他、跟随他一样。
 
 ===Original===
 One thing only in his conduct gave some handle for scandal, among the just persons who needed no repentance. It was well known that in his most solemn devotions, on those long nights of unceasing prayer and self-discipline, which won him a reputation for superhuman sanctity, there mingled always with his prayers the names of two women. And, when some worthy elder, taking courage from his years, dared to hint kindly to him that such conduct caused some scandal to the weaker brethren, "It is true," answered he; "tell my brethren that I pray nightly for two women both of them young; both of them beautiful; both of them beloved by me more than I love my own soul; and tell them, moreover, that one of the two was a harlot, and the other a heathen." The old monk laid his hand on his mouth, and retired.
@@ -443,11 +445,12 @@ The remainder of his history it seems better to extract from an unpublished frag
 "For in the open grave lay the body of Philammon the abbot: and by his side, wrapped in his cloak, the corpse of a woman of exceeding beauty, such as the Moors had described. Whom embracing straitly, as a brother a sister, and joining his lips to hers, he had rendered up his soul to God; not without bestowing on her, as it seemed, the most holy sacrament; for by the grave-side stood the paten and the chalice emptied of their divine contents.
 
 ===Chinese===
+
 「两位弟兄听了这话，疑心了一会儿：但末了决意前行，到了日落时分，便抵达了上述那座山的山顶。
 
 「在那里，看哪，一大奇事。原来在一个在沙地里新挖的、敞开的坟上，盘旋着一群秃鹫和污秽之鸟，有两只狮子凶猛搏斗，用爪把它们驱开，仿佛在守护坟中所供奉的某一圣物。两位弟兄画了圣十字为印记，壮着胆子上去。于是那两只狮子，仿佛守卫之责已尽，便退去了；给两位弟兄留下了一个他们目瞪口呆、且不禁流泪所看见的景象。
 
-「因为那敞开的坟里，躺着菲拉蒙院长的身体：在他身侧，裹着他的斗篷，是一位美貌非凡的女子的遗体，正如摩尔人所形容的那样。他紧紧搂着她，如兄搂妹，将自己的唇贴在她的唇上，便将灵魂交托与上帝；他似乎还给她分了至圣的圣餐；因为坟旁立着那只圣盘和那只圣杯，里面所盛的圣物都已空了。
+「因为那敞开的坟里，躺着菲拉蒙院长的身体：在他身侧，裹着他的斗篷，是一位美貌非凡的女子的遗体，正如摩尔人所形容的那样。他紧紧搂着她，如弟搂姐，将自己的唇贴在她的唇上，便将灵魂交托与上帝；他似乎还给她分了至圣的圣餐；因为坟旁立着那只圣盘和那只圣杯，里面所盛的圣物都已空了。
 
 ===Original===
 "Having beheld which things awhile in silence, they considered that the right understanding of such matters pertained to the judgment seat above, and was unnecessary to be comprehended by men consecrated to God. Whereon, filling in the grave with all haste, they returned weeping to the Laura, and declared to them the strange things which they had beheld, and whereof I the writer, having collected these facts from sacrosanct and most trustworthy mouths, can only say that wisdom is justified of all her children.
@@ -459,15 +462,14 @@ The remainder of his history it seems better to extract from an unpublished frag
 Wherein whether they spoke truth or not, yet their sacrilege did not remain unpunished; for attempting to return homeward toward the sea by way of the Nile, they were set upon while weighed down with wine and sleep, by the country people, and to a man miserably destroyed. But the pious folk, restoring the holy gold to its pristine sanctuary, were not unrewarded: for since that day it grows glorious with ever fresh miracles—as of blind restored to sight, paralytics to strength, demoniacs to sanity—to the honour of the orthodox Catholic Church, and of its ever-blessed saints."
 
 ===Chinese===
+
 「默然观看这事一会儿之后，他们以为，对此类事情的正当理解，乃属天上审判之台所管，并非献身于上帝之人所必须洞悉。于是他们赶紧把坟填上，哭泣着回到劳拉，把所看见的奇事告诉了众人；这些奇事，我作此书的，既是从至圣至可信的口中搜集而来，便只能说：智慧是从她一切儿女得称为义的。
 
-「还有，他们回去之前，有一位弟兄搜索那位圣妇所住的洞穴，发现其中既无食物、亦无家具、又无别物；唯有一只金镯，形制甚大而工艺奇特，上面刻着无人能辨识的异邦文字。这只金镯被带回塞提斯的劳拉，在小礼拜堂中奉献给圣阿妈以作纪念，它所显的功效所行的神迹，便无可置疑地证明了它旧主之圣洁；这名声传遍了整个底比斯荒漠，引来无数求恩的人群到那件圣物之前。可是后来，汪达尔王胡内里克与根塞里克蹂躏非洲，以无数殉道者丰富了天主教会之后，又有些汪达尔种族的流浪蛮族，染有阿里乌派的邪僻，因得势而骄纵，从毛里塔尼亚之地涌入了底比斯地区。他们劫掠焚烧一切修院，凌辱献身的童贞女，末了竟到了塞提斯的修院；在那里他们不仅照例亵渎了祭坛、劫走了圣器，还夺去了那件至圣之物、劳拉首屈一指的荣耀——也就是圣阿妈的金镯——亵渎地声称它原属他们部落中一位战士所有，并把其上所刻的文字作这样的解释——
+「还有，他们回去之前，有一位弟兄搜索那位圣妇所住的洞穴，发现其中既无食物、亦无家具、又无别物；唯有一只金镯，形制甚大而工艺奇特，上面刻着无人能辨识的异邦文字。这只金镯被带回塞提斯的劳拉，在小礼拜堂中奉献给圣阿妈以作纪念，它所显的功效所行的神迹，便无可置疑地证明了它旧主之圣洁；这名声传遍了整个底比斯荒漠，引来无数求恩的人群到那件圣物之前。可是后来，汪达尔王胡内里克与根塞里克蹂躏非洲，以无数殉道者丰富了大公教会之后，又有些汪达尔种族的流浪蛮族，染有阿里乌派的邪僻，因得势而骄纵，从毛里塔尼亚之地涌入了底比斯地区。他们劫掠焚烧一切修院，凌辱献身的童贞女，末了竟到了塞提斯的修院；在那里他们不仅照例亵渎了祭坛、劫走了圣器，还夺去了那件至圣之物、劳拉首屈一指的荣耀——也就是圣阿妈的金镯——亵渎地声称它原属他们部落中一位战士所有，并把其上所刻的文字作这样的解释——
 
-『乃阿玛尔里克·阿玛尔之子、斯密德·特罗尔之子，造我。』
+『为阿玛尔之子阿玛尔里克，特罗尔之子斯密德造我。』
 
 他们这话是真是假，姑且不论；可他们的亵渎并未逃脱惩罚：他们试图由尼罗河取道回乡到海边去，途中因酒醉沉睡而身重不支，被乡民袭杀，无一幸免，死状甚惨。而那些敬虔之人将圣金归还于其原初的圣所，也未不得报：因为自那日以来，它便以日新又新的神迹大放荣光——瞎子复明、瘫子有力、疯人复常——以归荣耀于正统的大公教会，及其中永远蒙福的众圣徒。」
-
----
 
 ===Original===
 So be it. Pelagia and Philammon, like the rest, went to their own place; to the only place where such in such days could find rest; to the desert and the hermit's cell, and then forward into that fairy land of legend and miracle, wherein all saintly lives were destined to be enveloped for many a century thenceforth.

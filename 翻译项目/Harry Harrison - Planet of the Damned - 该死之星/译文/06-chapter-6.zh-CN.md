@@ -1,4 +1,4 @@
-## VI
+## VI / 第六章
 
 ===Original===
 “Identify yourself, please.” The quiet words from the speaker in no way appeared to coincide with the picture on the screen. The spacer that had matched their orbit over Dis had recently been a freighter. A quick conversion had tacked the hulking shape of a primary weapons turret on top of her hull. The black disc of the immense muzzle pointed squarely at them. Ihjel switched open the ship-to-ship communication channel.
@@ -10,13 +10,13 @@
 “Recording and out,” Ihjel said. “Damn! Trouble already, and four days to blowup. Prime-four is our headquarters on Dis. This ship carries a cover cargo so we can land at the spaceport. This is probably a change of plan and I don’t like the smell of it.”
 
 ===Chinese===
-“请表明身份。”扬声器里传来的平静话语，与屏幕上的画面怎么也对不上号。那艘在迪斯（Dis）上空与他们同步进入轨道的飞船，前不久还是一艘货船。一番仓促改装，把一座庞然的主武器炮塔焊上了它的船身。巨大炮口那团乌黑的圆盘，端端正正地对准了他们。伊杰尔（Ihjel）接通了船对船的通讯频道。
+「请表明身份。」扬声器里传来的平静话语，与屏幕上的画面怎么也对不上号。那艘在迪斯（Dis）上空与他们同步进入轨道的飞船，前不久还是一艘货船。一番仓促改装，把一座庞然的主武器炮塔焊上了它的船身。巨大炮口那团乌黑的圆盘，端端正正地对准了他们。伊杰尔（Ihjel）接通了船对船的通讯频道。
 
-“我是伊杰尔。视网膜纹型 490‒Bj4‒67——这串代码本该能放我通过你们的封锁线。要核对一下纹型吗？”
+「我是伊杰尔。视网膜纹型 490‒Bj4‒67——这串代码本该能放我通过你们的封锁线。要核对一下纹型吗？」
 
-“不必了，谢谢。请打开你的记录器，我这边有一份普莱姆四号（Prime-four）转发给你的电文。”
+「不必了，谢谢。请打开你的记录器，我这边有一份普莱姆四号（Prime-four）转发给你的电文。」
 
-“记录中，通话完毕。”伊杰尔说。“该死！麻烦这就来了，离起爆只剩四天。普莱姆四号是我们在迪斯的总部。这艘船装着掩护用的货物，好让我们能在太空港降落。这多半是计划有变，我闻着不是味儿。”
+「记录中，通话完毕。」伊杰尔说。「该死！麻烦这就来了，离起爆只剩四天。普莱姆四号是我们在迪斯的总部。这艘船装着掩护用的货物，好让我们能在太空港降落。这多半是计划有变，我闻着不是味儿。」
 
 ===Original===
 There was something behind Ihjel’s grumbling this time, and without conscious effort Brion could sense the chilling touch of the other man’s *angst*. Trouble was waiting for them on the planet below. When the message was typed by the decoder Ihjel hovered over it, reading each word as it appeared on the paper. When it was finished he only snorted and went below to the galley. Brion pulled the message out of the machine and read it.
@@ -42,13 +42,13 @@ Dropping into the darkness was safe enough. It was done on instruments, and the 
 “Dis is hotter than this cabin,” he said, changing the subject. “By raising the interior temperature we can at least prevent any sudden shock when we go out—”
 
 ===Chinese===
-“我们先到了。”伊杰尔说着，把舷窗调成不透明，打开了舱内灯光。两人对着眨了眨眼，脸上汗津津的。
+「我们先到了。」伊杰尔说着，把舷窗调成不透明，打开了舱内灯光。两人对着眨了眨眼，脸上汗津津的。
 
-“非得把船上弄得这么热吗？”莉娅（Lea）问道，用一方已经湿透的手帕按着额头。脱去了厚重的衣物，她在布里恩眼里显得更加娇小。可那件薄薄的布上衣——勉强遮到膝上一半处——掩不住多少东西。在他看来她或许显得瘦小，却绝无半点不女人味。她胸脯丰满挺拔，腰肢纤细，恰好衬出臀部向外舒展的曲线。
+「非得把船上弄得这么热吗？」莉娅（Lea）问道，用一方已经湿透的手帕按着额头。脱去了厚重的衣物，她在布里恩眼里显得更加娇小。可那件薄薄的布上衣——勉强遮到膝上一半处——掩不住多少东西。在他看来她或许显得瘦小，却绝无半点不女人味。她胸脯丰满挺拔，腰肢纤细，恰好衬出臀部向外舒展的曲线。
 
-“要不要我转过身去，让你把背面也看个够？”她问布里恩。五天的相处让他明白，这类话最好是置之不理。他要是想聪明地作答，只会更糟。
+「要不要我转过身去，让你把背面也看个够？」她问布里恩。五天的相处让他明白，这类话最好是置之不理。他要是想聪明地作答，只会更糟。
 
-“迪斯比这间舱室还热。”他换了个话题。“把舱内温度调高，至少我们出去时能免受骤然的冲击——”
+「迪斯比这间舱室还热。」他换了个话题。「把舱内温度调高，至少我们出去时能免受骤然的冲击——」
 
 ===Original===
 “I know the theory—but it doesn’t stop me from sweating,” she said curtly.
@@ -58,11 +58,11 @@ Dropping into the darkness was safe enough. It was done on instruments, and the 
 “No, thank you. I’m afraid it would dissolve the last shreds of tissue and my kidneys would float completely away. On Earth we never—”
 
 ===Chinese===
-“道理我懂——可它挡不住我出汗。”她没好气地说。
+「道理我懂——可它挡不住我出汗。」她没好气地说。
 
-“你能做的事里，最好的就是出汗。”伊杰尔说。他穿着短裤，活像一只油光锃亮的系留气球。灌完一瓶啤酒，他又从冷冻箱里拿了一瓶。“来瓶啤酒。”
+「你能做的事里，最好的就是出汗。」伊杰尔说。他穿着短裤，活像一只油光锃亮的系留气球。灌完一瓶啤酒，他又从冷冻箱里拿了一瓶。「来瓶啤酒。」
 
-“不，谢谢。我只怕它会把我最后几丝组织也溶掉，我的肾会整个漂走。在地球上我们从——”
+「不，谢谢。我只怕它会把我最后几丝组织也溶掉，我的肾会整个漂走。在地球上我们从——」
 
 ===Original===
 “Get Professor Morees’ luggage for her,” Ihjel interrupted. “Vion’s coming, there’s his signal. I’m sending this ship up before any of the locals spot it.”
@@ -72,7 +72,7 @@ When he cracked the outer port the puff of air struck them like the exhaust from
 There was just enough starlight to see the sandy wastes around them, as wave-filled as a petrified sea. The dark shape of a sand car drew up over a dune and hummed to a stop. When the door opened Ihjel stepped towards it and everything happened at once.
 
 ===Chinese===
-“去把莫瑞斯（Morees）教授的行李拿给她。”伊杰尔打断道。“维昂来了，那是他的信号。趁本地人还没谁瞧见这艘船，我就先把它打发上天。”
+「去把莫瑞斯（Morees）教授的行李拿给她。」伊杰尔打断道。「维昂来了，那是他的信号。趁本地人还没谁瞧见这艘船，我就先把它打发上天。」
 
 他把外舱门开了一条缝，一股气流扑面而来，像熔炉排出的废热，干燥灼人，如同一条火舌。黑暗中，布里恩听见莉娅倒抽了一口气。她踉跄着走下舷梯，他扛着行囊与设备，顾着那份分量，缓缓跟在她身后。白日余温未退的沙子隔着靴子烫脚。伊杰尔走在最后，手里握着遥控装置。他们一让开，他便按动了装置，舷梯像一条巨舌缩了回去。舱门刚一摆拢关死，飞船便腾身而起，无声地朝它的轨道飘升上去，在群星映衬下缩成一团渐小的黑影。
 
@@ -134,17 +134,17 @@ He could think again, and he carefully kept his thoughts from the men he had kil
 There are some things that can’t sound gentle, no matter how gently they are said. This was one of them. “I’m sorry, Lea, but the ship is out of our reach right now. Ihjel was killed with an ion gun and it fused the control unit into a solid lump. We must take the car and get to the city. We’ll do it now. See if you can stand up—I’ll help you.”
 
 ===Chinese===
-“我的头——我把头撞伤了。”她晕晕乎乎地说。
+「我的头——我把头撞伤了。」她晕晕乎乎地说。
 
-“只是瘀伤。”他安慰她道。“喝几口水，很快就会好受些。躺好。眼下一切都过去了，你可以歇一歇。”
+「只是瘀伤。」他安慰她道。「喝几口水，很快就会好受些。躺好。眼下一切都过去了，你可以歇一歇。」
 
-“伊杰尔死了！”莉娅猛然记起，惊骇地说。“他们杀了他！到底出了什么事？”她绷紧身子想坐起来，他轻轻把她按了回去。
+「伊杰尔死了！」莉娅猛然记起，惊骇地说。「他们杀了他！到底出了什么事？」她绷紧身子想坐起来，他轻轻把她按了回去。
 
-“我会把一切都告诉你。只是先别急着起来。有人设了埋伏，他们杀了维昂和沙地车的司机，还有伊杰尔。动手的是三个人，如今也都死了。我看周围不会再有别人，可万一有，他们一过来我就能听见。我们等几分钟，等你感觉好些，就乘车离开这里。”
+「我会把一切都告诉你。只是先别急着起来。有人设了埋伏，他们杀了维昂和沙地车的司机，还有伊杰尔。动手的是三个人，如今也都死了。我看周围不会再有别人，可万一有，他们一过来我就能听见。我们等几分钟，等你感觉好些，就乘车离开这里。」
 
-“把飞船叫下来！”她的嗓音里有一丝歇斯底里的尖音。“我们不能独自留在这儿。我们不知道去哪儿、该做什么。伊杰尔一死，整件事全砸了。我们得离开。……”
+「把飞船叫下来！」她的嗓音里有一丝歇斯底里的尖音。「我们不能独自留在这儿。我们不知道去哪儿、该做什么。伊杰尔一死，整件事全砸了。我们得离开。……」
 
-有些话，无论说得多温和，听起来都不会温和。这就是其中之一。“对不起，莉娅，飞船现在我们够不着。伊杰尔是死于离子枪（ion gun），控制单元被熔成了一整块。我们必须乘车进城。现在就走。看看你能不能站起来——我扶你。”
+有些话，无论说得多温和，听起来都不会温和。这就是其中之一。「对不起，莉娅，飞船现在我们够不着。伊杰尔是死于离子枪（ion gun），控制单元被熔成了一整块。我们必须乘车进城。现在就走。看看你能不能站起来——我扶你。」
 
 ===Original===
 She rose, not saying anything, and as they walked towards the car a single, reddish moon cleared the hills behind them. In its light Brion saw a dark line bisecting the rear panel of the sand car. He stopped abruptly. “What’s the matter?” Lea asked.
@@ -152,7 +152,7 @@ She rose, not saying anything, and as they walked towards the car a single, redd
 The unlocked engine cover could have only one significance and he pushed it open, knowing in advance what he would see. The attackers had been very thorough and fast. In the short time available to them they had killed the driver and the car as well. Ruddy light shone on torn wires, ripped out connections. Repair would be impossible.
 
 ===Chinese===
-她站起身，一言不发。两人朝沙地车走去时，一轮泛红的孤月翻上了他们身后的山冈。月光下，布里恩看见一道黑线横贯沙地车的后厢板。他猛地停住。“怎么了？”莉娅问。
+她站起身，一言不发。两人朝沙地车走去时，一轮泛红的孤月翻上了他们身后的山冈。月光下，布里恩看见一道黑线横贯沙地车的后厢板。他猛地停住。「怎么了？」莉娅问。
 
 引擎盖没上锁，这只可能有一种含义。他推开了它，早已料到会看见什么。袭击者干得又彻底又利落。在他们手头那点短促的时间里，不但杀了司机，连车也一并杀了。红润的月光照在扯断的导线、拽脱的接头上。修复已无可能。
 
@@ -164,9 +164,9 @@ The unlocked engine cover could have only one significance and he pushed it open
 Brion didn’t try to reason with her or bother to explain. She had a concussion from the blow, that much was obvious. He had her sit and rest while he made what preparations he could for the long walk.
 
 ===Chinese===
-“我想我们只能步行了。”他对她说，竭力不让语气里带上阴郁。“此地离霍夫斯塔德（Hovedstad）城大约一百五十公里，我们非去那儿不可。我们应该能——”
+「我想我们只能步行了。」他对她说，竭力不让语气里带上阴郁。「此地离霍夫斯塔德（Hovedstad）城大约一百五十公里，我们非去那儿不可。我们应该能——」
 
-“我们会死的。我们哪儿也走不到。这整颗星球就是个死亡陷阱。我们回船上去！”她声音的边缘带着歇斯底里的尖利，还有一丝微妙的口齿含混。
+「我们会死的。我们哪儿也走不到。这整颗星球就是个死亡陷阱。我们回船上去！」她声音的边缘带着歇斯底里的尖利，还有一丝微妙的口齿含混。
 
 布里恩不试图跟她讲道理，也懒得解释。那一撞让她得了脑震荡，这再明显不过。他让她坐着休息，自己着手为长途步行做力所能及的准备。
 
@@ -182,4 +182,4 @@ Time was slipping away. He would have liked to bury Ihjel and the men from the c
 
 时间在溜走。他本想安葬伊杰尔和车上那几个人，可夜间的时辰太宝贵，浪费不得。他所能做的，至多是把三具尸体放进车里，好防迪斯的兽类糟蹋。他锁上车门，把钥匙朝着黑暗尽力扔了出去。莉娅已经滑入不安的睡眠，他小心翼翼地把她摇醒。
 
-“走吧。”布里恩说。“我们有点路要走。”
+「走吧。」布里恩说。「我们有点路要走。」

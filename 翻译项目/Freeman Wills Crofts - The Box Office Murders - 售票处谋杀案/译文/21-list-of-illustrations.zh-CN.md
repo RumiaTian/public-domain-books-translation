@@ -1,4 +1,4 @@
-## List of Illustrations / 插图清单
+## List of Illustrations / 插图说明
 
 ===Original===
 1. A schematic diagram showing a cross section of the petrol tank. The entire shape is square, but the actual tank is a trapezoid, leaving a small triangular space at the front, with a hinge on that side allowing access. Inside the triangular space is a large container, or pocket.

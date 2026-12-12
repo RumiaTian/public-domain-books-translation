@@ -12,7 +12,7 @@ She saw something bright and glittering in his hand and terror took possession o
 She felt a sudden pricking sensation in her arm and tried to pull it away, but her arm was held as by a vice.
 
 ===Chinese===
-一分钟后，他出现在尤妮斯·韦尔登的房间里。「我要你。」他说。他眼里有一种阴狠的神色，吓得姑娘不由自主地朝后缩，那股恐惧她怎么也压制不住。「亲爱的，」他带着他那种笑容说道，「你用不着害怕，你的朋友们正在破门进宅，不出半个钟头你就自由了。我打算对你做的事，是让你陷入这样一种状态：在我脱身离开这座房子之前，你没法作证告发我。不，我不是要杀你，」他几乎笑了出来，「如果你头脑不够清醒，想不明白我为什么要走这一步，那你就是个傻子——而你并不是傻子，尤妮丝。」
+一分钟后，他出现在尤妮斯·韦尔登的房间里。「我要你。」他说。他眼里有一种阴狠的神色，吓得姑娘不由自主地朝后缩，那股恐惧她怎么也压制不住。「亲爱的，」他带着他那种笑容说道，「你用不着害怕，你的朋友们正在破门进宅，不出半个钟头你就自由了。我打算对你做的事，是让你陷入这样一种状态：在我脱身离开这座房子之前，你没法作证告发我。不，我不是要杀你，」他几乎笑了出来，「如果你头脑不够清醒，想不明白我为什么要走这一步，那你就是个傻子——而你并不是傻子，尤妮斯。」
 
 她看见他手里有一样亮闪闪的东西，恐惧顿时攫住了她。
 
@@ -21,8 +21,6 @@ She felt a sudden pricking sensation in her arm and tried to pull it away, but h
 「你要是敢弄出一点声响，」他把脸直逼到她面前，「你这辈子到最后一天都会后悔。」
 
 她感到胳膊上猝然一刺，想把胳膊抽回来，可它像被老虎钳夹住了似的，动弹不得。
-
----
 
 ===Original===
 “There. It wasn’t very painful, was it?”
@@ -50,8 +48,6 @@ She was walking toward him, her hand on the little puncture the needle had made,
 
 「再过几分钟我们就动身。」迪格比说，特意在「我们」两个字上加重了语气。
 
----
-
 ===Original===
 But even this she did not resent. She had fallen into a curious placid condition of mind which was characterized by the difficulty, amounting to an impossibility, of remembering what happened the previous minute. All she could do was to sit down on the edge of a chair, nursing her arm. She knew it hurt her, and yet she was conscious of no hurt. It was a curious impersonal sensation she had. To her, Digby Groat had no significance. He was a somebody whom she neither liked nor disliked. It was all very strange and pleasant.
 
@@ -68,9 +64,7 @@ He led her to the basement and through a door which communicated with a garage. 
 
 他领她下到地下室，穿过一扇与车库相通的门。那不是他停放自己汽车的车库——迪格比为何把车停在离家那么远的地方，吉姆常常百思不得其解。眼前唯一的车是一辆带篷的厢式货车，就是寻常商人送货用的那种。
 
-「上车。」迪格比说。尤妮丝带着一丝古怪的微笑照办了。
-
----
+「上车。」迪格比说。尤妮斯带着一丝古怪的微笑照办了。
 
 ===Original===
 She was under the influence of that admixture of morphine and hyacin, which destroyed all memory and will.
@@ -90,8 +84,6 @@ There was not the slightest suspicion of hurry on his part. He descended from hi
 
 他身上没有半点匆忙的影子。他从驾驶座上下来，关上库门落了锁，点起一支烟斗，然后爬上车，让小货车朝贝斯沃特路（Bayswater Road）方向开去。
 
----
-
 ===Original===
 He stopped only at the petrol station to take aboard a fair supply of spirit, and then he went on, still at a leisurely pace, passing through the outlying suburbs, until he came to the long road leading from Staines to Ascot. Here he stopped and got down.
 
@@ -108,13 +100,11 @@ She screwed up her face a little at the pain and again fondled her arm.
 
 他从口袋里掏出那只扁扁的小盒子，给玻璃管重新灌好药液，然后掀开车后的帆布帘朝里看。
 
-尤妮丝坐在车厢里，背抵着车帮，脑袋瞌睡似的一点一点。她抬起头来，一脸茫然。
+尤妮斯坐在车厢里，背抵着车帮，脑袋瞌睡似的一点一点。她抬起头来，一脸茫然。
 
 「不会疼的。」迪格比说。针头又一次扎进她的胳膊，活塞一推到底。
 
 疼得她微微皱起脸，又抚摸起自己的胳膊来。
-
----
 
 ===Original===
 “That hurt,” she said simply.
@@ -142,8 +132,6 @@ Digby nodded in a friendly way to the policeman.
 
 「走吧。」巡佐说，懒得费事往这辆厢式货车里瞧上一眼——车身漆着一家体面的伦敦家具商行的名号。
 
----
-
 ===Original===
 Digby breathed quickly. He must not risk another encounter. There would be a second barrier at the cross roads, where he intended turning. He must go back to London, he thought, the police would not stop a London-bound car. He turned into a secondary road and reached the main Bath road passing another barrier, where, as he had expected, the police did not challenge him, though they were holding up a string of vehicles going in the other direction. There were half a dozen places to which he could take her, but the safest was a garage he had hired at the back of a block of buildings in Paddington. The garage had been useful to the Thirteen, but had not been utilized for the greater part of a year, though he had sent Jackson frequently to superintend the cleaning.
 
@@ -157,8 +145,6 @@ Digby had one fad and it had served him well before. It was to be invaluable now
 雨点开始落下来时，他到了伦敦西部。样样都对他有利。车库所在的那条马厩巷空无一人，等隔壁车库的人好奇得走出来看是谁时，他早已打开库门把车倒了进去。
 
 迪格比有个癖好，从前就屡屡派上用场，如今更是要派上大用场了。多年以前他就坚持：每一座房子、每一个房间，哪怕只是间储藏室，装的锁都必须能被他的万能钥匙打开。
-
----
 
 ===Original===
 He half led, half lifted the girl from the car, and she sighed wearily, for she was stiff and tired.
@@ -177,8 +163,6 @@ Though it had not been dusted for the best part of a month, the room overlooking
 那间俯临马厩巷的房间虽说大半个月没掸过灰尘，却收拾得整洁，家具也算舒适。他先拉下厚重的遮帘，才在这个房间里点上煤气灯，然后给她号了号脉，看了看她的眼睛。
 
 「我看，你这状态就行了。」他微笑着说。「你必须在这儿等我回来。我去弄点吃的。」
-
----
 
 ===Original===
 “Yes,” she answered.
@@ -202,8 +186,6 @@ He had brought in cold meat, a loaf of bread, butter and cheese. He supplemented
 
 他买来了冷肉、一条面包、黄油和奶酪，又给这顿盛宴添了两杯水，是从小洗涤间里接来的。
 
----
-
 ===Original===
 Suddenly she put down her knife and fork.
 
@@ -221,8 +203,6 @@ The back room was a bedroom. He watched her whilst she unfastened her shoes and 
 这下更好，迪格比想。她这下该睡了。
 
 里间是间卧室。他看着她解开鞋子、松开裙腰，然后躺下。她叹了口气，翻了个身，还没等他绕到床的另一头看清她的脸，就已经睡熟了。
-
----
 
 ===Original===
 Digby Groat smoked for a long time over his simple meal. The girl was wholly in his power, but she could wait. A much more vital matter absorbed his attention. He himself had reached the possibility which he had long foreseen and provided against. It was not a pleasant situation, he thought, and found relief for his mind by concentrating his thoughts upon the lovely ranch in Brazil, on which, with average luck, he would spend the remainder of his days.

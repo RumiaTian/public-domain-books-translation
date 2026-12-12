@@ -1,4 +1,4 @@
-## I Oliver Parmenter Jones / 一 奥利弗·帕门特·琼斯
+## I Oliver Parmenter Jones / 第一章 奥利弗·帕门特·琼斯
 
 ===Original===
 Everybody knows that the Mississippi River is just about the biggest river in the world, and we boys who live on the shore of it are mighty proud of it﻿—proud of the river and proud of living on the edge of it, where we can swim in it and look at it and fish in it and row boats on it. If we wanted to we could say to each other, “Come on! Let’s go down and swim awhile in the biggest river in the world, or, anyway, the almost biggest!”
@@ -304,7 +304,7 @@ Tad picked up his wrench and tapped on the side of the motorboat sort of careles
 “Well,” Tad said, winking at us, “I’ve not seen many rivers. I’ve seen the Cedar River and the Iowa River and the Rock River, and that is about all, but I’ll tell you one thing. I’ll tell you this: this middle part of the Mississippi is the greatest old river in the world. That lower Mississippi is too big, and that upper Mississippi is too little, but this middle Mississippi is just right. And it don’t make any difference what you think you know about other rivers, it don’t do you any good when you come to our old Mississippi. This is a real river. It’s different.”
 
 ===Chinese===
-“好吧，”塔德说着，朝我们眨了眨眼，“我没见过多少条河。我见过雪松河（Cedar River）、爱荷华河（Iowa River）和罗克河（Rock River），差不多就这些了，但我告诉你一件事。我告诉你这个：密西西比河这一段是世界上最了不起的老河。下游那段太大，上游那段太小，而中游这一段刚刚好。不管你自以为对别的河了解多少，到了我们密西西比河跟前，那都没用。这是一条真正的河。它与众不同。”
+“好吧，”塔德说着，朝我们眨了眨眼，“我没见过多少条河。我见过雪松河（Cedar River）、艾奥瓦河（Iowa River）和罗克河（Rock River），差不多就这些了，但我告诉你一件事。我告诉你这个：密西西比河这一段是世界上最了不起的老河。下游那段太大，上游那段太小，而中游这一段刚刚好。不管你自以为对别的河了解多少，到了我们密西西比河跟前，那都没用。这是一条真正的河。它与众不同。”
 
 ===Original===
 “So father said,” said Jibby Jones.
@@ -376,7 +376,7 @@ We could not believe we heard him correctly.
 “Your small suit!” I said. “You mean the big one you have been wearing. I should think you would call that your big suit and this one your small suit. That one is twice as big as this one.”
 
 ===Chinese===
-“你的小号！”我说。“你是说你一直穿的那身大的吧。我觉得你应该把那身叫大号，这身叫小号。那身比这身大两倍呢。”
+“你的小号！”我说。“你是说你一直穿的那身大的吧。我觉得你应该把那身叫大号，这身叫小号。那身是这身的两倍大呢。”
 
 ===Original===
 “No,” he said, “this is my big suit. I got this suit two years ago and we all call this my big suit because when I got it it was too big for me. And the other was a little small for me when I got it this spring; so it is my small suit.”

@@ -940,7 +940,8 @@ The Colonel, who was eyeing me sarcastically, had had his demitasse of café noi
 He took the largest he could find, and filled it, raised it with a bow, and drank it slowly. “Ah! ah! Bah! That is not it,” he exclaimed, with some disgust, filling it again. “You ought to have told *me* to order your Burgundy, and they would not have brought you that stuff.”
 
 ===Chinese===
-「这话什么意思，我自己也正在琢磨呢，」上校说，「而且我看我就要琢磨出来了。*我*这人，只要把线头的第一寸牢牢捏在大拇指和食指之间，那就没有追不下去的道理——一寸一寸、一点一点，顺着它东追西寻、上蹿下寻、兜兜转转，直到整条线索都缠上我的拇指，线尾连同它的秘密，牢牢捏在我的指头间。精明！狡猾赛过五只狐狸！警醒赛过一只黄鼠狼！*见鬼*！当年我若肯屈就那行当，当密探早发大财了。这儿酒好吗？」他朝我的酒瓶投来探询的一瞥。
+
+「这话什么意思，我自己也正在琢磨呢，」上校说，「而且我看我就要琢磨出来了。*我*这人，只要把线头的第一寸牢牢捏在大拇指和食指之间，那就没有追不下去的道理——一寸一寸、一点一点，顺着它东追西寻、上搜下寻、兜兜转转，直到整条线索都缠上我的拇指，线尾连同它的秘密，牢牢捏在我的指头间。精明！狡猾赛过五只狐狸！警醒赛过一只黄鼠狼！*见鬼*！当年我若肯屈就那行当，当密探早发大财了。这儿酒好吗？」他朝我的酒瓶投来探询的一瞥。
 
 「很好，」我说，「上校先生要尝一杯吗？」
 
@@ -1002,7 +1003,8 @@ As I walked slowly toward my inn, I met, in the shadow of a row of poplars, the 
 “Is he perfectly in his right mind?”
 
 ===Chinese===
-我朝自己的客栈慢慢走去，在一排杨树的阴影里，遇见了方才给我送勃艮第来的那个伙计。我心里正想着盖亚尔上校，便在那小火计走过时叫住了他。
+
+我朝自己的客栈慢慢走去，在一排杨树的阴影里，遇见了方才给我送勃艮第来的那个伙计。我心里正想着盖亚尔上校，便在那小伙计走过时叫住了他。
 
 「我记得你说过，盖亚尔上校有一回在美星旅馆住过一个星期。」
 
@@ -1086,6 +1088,7 @@ All this took place while the Count was commanding, entreating, cursing his serv
 I stood on the pavement, till it was quite lost to eye and ear in the distance.
 
 ===Chinese===
+
 我正想问她可有什么吩咐，容我为她效劳——我的手正搭在敞开的车窗下沿上。
 
 那位夫人的手怯生生、急切切地覆在我的手上。她的嘴唇几乎贴着我的面颊，匆匆地低语道：
@@ -1094,7 +1097,7 @@ I stood on the pavement, till it was quite lost to eye and ear in the distance.
 
 我把她的手握了片刻。她抽回手去，却颤抖着把她那朵玫瑰塞进我的掌心——方才那场惊心动魄的风波里，她一直把它捏在指间。
 
-这一切发生的时候，伯爵正忙着呵斥、哀求、咒骂他的仆人们，醉醺醺地——我的良心事后暗示说，亏得我巧妙安排——恰好在关键时刻不见踪影。仆人们这才带着惊慌的敏捷各就各位。跟车马夫的鞭子噼啪一响，马匹跌跌撞撞小跑起来，马车载着它珍贵的乘客，沿着月光下古雅的大街，向巴黎滚滚而去。
+这一切发生的时候，伯爵正忙着呵斥、哀求、咒骂他的仆人们——他们醉醺醺的，在关键时刻不见踪影，我的良心事后暗示说，这正是拜我的巧妙安排所赐。仆人们这才带着惊慌的敏捷各就各位。跟车马夫的鞭子噼啪一响，马匹跌跌撞撞小跑起来，马车载着它珍贵的乘客，沿着月光下古雅的大街，向巴黎滚滚而去。
 
 我站在人行道上，直到它在远处从眼里、从耳中完全消失。
 
@@ -1554,7 +1557,8 @@ Alas! he had not seen them since. He did not know where they were staying. They 
 “They are poor, I think you said?”
 
 ===Chinese===
-我又道了谢，答应从他的忠告里得益。可我心里满盛着美星旅馆那位美丽的夫人，总不能眼看着这次会面收场，而不想法子打听到她的一点消息。于是我便问起居·圣阿利尔伯爵和伯爵夫人来——我曾有幸把他们从客栈门厅一场极不体面的吵闹里解救出来。
+
+我又道了谢，答应从他的忠告里得益。可我心里满盛着美星旅馆那位美丽的夫人，总不能眼看着这次会面收场，而不想法子打听到她的一点消息。于是我便问起圣阿利尔伯爵和伯爵夫人来——我曾有幸把他们从客栈门厅一场极不体面的吵闹里解救出来。
 
 唉！他后来没有再见过他们。他不知道他们下落何处。他们在离巴黎只有几里格的地方有一座漂亮的古老宅邸；不过他想，他们多半会在城里至少再待几天，因为出门这么久，家里总得先作些准备，才好迎接他们回去。
 
@@ -1784,9 +1788,10 @@ This arrangement was very convenient so far as getting in again was concerned. B
 I had at this time remarkably long and clear sight, and if I had been impatient before, guess what my feelings were when I saw an open carriage pass along the narrow strip of roadway left open at the other side, a barouche in which I was certain I recognized the veiled Countess and her husband. This carriage had been brought to a walk by a cart which occupied the whole breadth of the narrow way, and was moving with the customary tardiness of such vehicles.
 
 ===Chinese===
+
 就再上车而言，这安排倒是方便之至。可是上了车，又怎么走得动呢？前头是马车，后头也是马车，外头还足足排着四行各式各样的马车。
 
-我那时候目力极佳，望得又远又清。先前我已经等得心焦，此刻又望见一辆敞篷马车沿着另一侧仅存的一条窄道驶来——那是一辆四轮马车（barouche），我认定车里坐的正是那位戴黑纱的伯爵夫人和她的丈夫——你可想而知我心里是什么滋味。那辆车被一辆大车逼得只能缓步而行，那大车占尽了窄道的全部宽度，正以这类车辆素来那副慢吞吞的劲儿挪动着。
+我那时候目力极佳，望得又远又清。先前我已经等得心焦，此刻又望见一辆敞篷车沿着另一侧仅存的一条窄道驶来——那是一辆四轮敞篷马车（barouche），我认定车里坐的正是那位戴黑纱的伯爵夫人和她的丈夫——你可想而知我心里是什么滋味。那辆车被一辆大车逼得只能缓步而行，那大车占尽了窄道的全部宽度，正以这类车辆素来那副慢吞吞的劲儿挪动着。
 
 ===Original===
 I should have done more wisely if I had jumped down on the *trottoir*, and run round the block of carriages in front of the barouche. But, unfortunately, I was more of a Murat than a Moltke, and preferred a direct charge upon my object to relying on *tactique*. I dashed across the back seat of a carriage which was next mine, I don’t know how; tumbled through a sort of gig, in which an old gentleman and a dog were dozing; stepped with an incoherent apology over the side of an open carriage, in which were four gentlemen engaged in a hot dispute; tripped at the far side in getting out, and fell flat across the backs of a pair of horses, who instantly began plunging and threw me head foremost in the dust.
@@ -2506,6 +2511,7 @@ Stronger and stronger! The answers seemed to me to indicate the minutest acquain
 I was speaking lower than before, and stood near the dark man with the beard, to prevent the necessity of his speaking in a loud key.
 
 ===Chinese===
+
 「我最渴望的是什么？」我问，几乎不知道自己在说什么。
 
 「乐园。」
@@ -2514,7 +2520,7 @@ I was speaking lower than before, and stood near the dark man with the beard, to
 
 「一重黑纱。」
 
-一浪高过一浪！这些回答在我看来表明，对我这桩小小罗曼司的每一个细节，他都了如指掌——连侯爵都对此一无所知！而我这个发问的人，假面斗篷裹得亲兄弟也认不出来！
+一浪高过一浪！这些回答在我看来表明，对我这桩小小罗曼史的每一个细节，他都了如指掌——连侯爵都对此一无所知！而我这个发问的人，假面斗篷裹得亲兄弟也认不出来！
 
 「你说过我爱着一个人。人家也爱不爱我？」我问。
 
@@ -2776,6 +2782,7 @@ I hesitated for a moment; but how could she possibly tell? The Countess would sc
 “Well, I do; on the honour of a gentleman.”
 
 ===Chinese===
+
 「你把我的用心说得不公道，」我抗议道。「我不能承认，我打算用你说的那种口吻同哪位女士说话。」
 
 「好吧，这一点我不坚持；只要我说出那位女士，你须答应承认我说对了。」
@@ -2784,7 +2791,7 @@ I hesitated for a moment; but how could she possibly tell? The Countess would sc
 
 「当然不必，没人强迫你；不过你答应了，我才会再同你说话。」
 
-我迟疑了片刻；可她怎么可能说得出呢？伯爵夫人决不至于把这桩小小的罗曼司讲给任何人；而这位拉瓦利埃装束的假面，也决计无从知道身旁这个戴假面的斗篷究竟是谁。
+我迟疑了片刻；可她怎么可能说得出呢？伯爵夫人决不至于把这桩小小的罗曼史讲给任何人；而这位拉瓦利埃装束的假面，也决计无从知道身旁这个戴假面的斗篷究竟是谁。
 
 「我依你，」我说，「我答应。」
 
@@ -2804,9 +2811,10 @@ I hesitated for a moment; but how could she possibly tell? The Countess would sc
 “I told you that I am the Countess’s friend, and being so I must know something of her character; also, there are confidences between us, and I may know more than you think, of those trifling services of which you suppose the recollection is so transitory.”
 
 ===Chinese===
+
 「那么这位女士，就是圣阿利尔伯爵夫人。」我惊得无以言表；我心里发慌；可我想起了自己的承诺，便说——
 
-「圣阿利尔伯爵夫人*确实*毫无疑问，正是我今晚盼着有人引见的那位女士；不过我也请小姐相信，我凭绅士的名誉担保，她对我竟怀着这样的盼头，连最细微的疑心也不曾有过；而且十之八九，她根本不记得世上还有我这样一个人。我曾有幸为她 和伯爵效过一点微劳，只怕太微不足道，配不上比一个钟头更长久的记挂。」
+「圣阿利尔伯爵夫人*确实*毫无疑问，正是我今晚盼着有人引见的那位女士；不过我也请小姐相信，我凭绅士的名誉担保，她对我竟怀着这样的盼头，连最细微的疑心也不曾有过；而且十之八九，她根本不记得世上还有我这样一个人。我曾有幸为她和伯爵效过一点微劳，只怕太微不足道，配不上比一个钟头更长久的记挂。」
 
 「世人不像你想的那样忘恩负义；即便真是，也总有几颗心替世人赎罪。圣阿利尔伯爵夫人，我敢担保，从不忘记人家的好。她的心事不肯全露出来；因为她不快活，也露不出来。」
 
@@ -2818,7 +2826,8 @@ I hesitated for a moment; but how could she possibly tell? The Countess would sc
 I was becoming more and more interested. I was as wicked as other young men, and the heinousness of such a pursuit was as nothing, now that self-love and all the passions that mingle in such a romance, were roused. The image of the beautiful Countess had now again quite superseded the pretty counterpart of La Vallière, who was before me. I would have given a great deal to hear, in solemn earnest, that she did remember the champion who, for her sake, had thrown himself before the sabre of an enraged dragoon, with only a cudgel in his hand, and conquered.
 
 ===Chinese===
-我的兴致越来越浓。我同别的年轻人一样坏；如今自尊心，连同搅在这种罗曼司里的一切情欲，都已被撩起，这桩追逐在天理上的罪过，便算不得什么了。美丽伯爵夫人的影像，这会儿又完全盖过了眼前这位俊俏的拉瓦利埃翻版。若能听见她郑重其事地亲口说，她当真记得那位骑士——为她只身挡在暴怒的龙骑兵马刀之前，手里只一根木棍，还得胜了——我情愿付出很大的代价。
+
+我的兴致越来越浓。我同别的年轻人一样坏；如今自尊心，连同搅在这种罗曼史里的一切情欲，都已被撩起，这桩追逐在天理上的罪过，便算不得什么了。美丽伯爵夫人的影像，这会儿又完全盖过了眼前这位俊俏的拉瓦利埃翻版。若能听见她郑重其事地亲口说，她当真记得那位骑士——为她只身挡在暴怒的龙骑兵马刀之前，手里只一根木棍，还得胜了——我情愿付出很大的代价。
 
 ===Original===
 “You say the Countess is unhappy,” said I. “What causes her unhappiness?”
@@ -2900,9 +2909,10 @@ I cannot describe the feeling with which I heard these words. I was astounded. D
 “Mademoiselle will forgive me. Remember how very precious is the hope of seeing, and speaking to the Countess. Is it wonderful, then, that I should falter in my belief? You have convinced me, however, and will forgive my hesitation.”
 
 ===Chinese===
+
 「小姐应当相信，我只要敢确信这般幸福与荣幸真是为我备下的，我的感激必与性命同长。可我怎敢相信，小姐这番话不是出于自己的热心与好意，而是确知圣阿利尔伯爵夫人肯赐下这般的荣幸呢？」
 
-「先生要么不信我真如我所显示的那样，与他共享着他本以为除伯爵夫人和他本人外再无人知的那个秘密；要么就是疑心我在狠心地作弄他。我确在她心里占着一份，这一点，我凭一声耳语道别中一切珍贵的东西起誓。凭这朵花的最后一位伴侣！」她一时用手指托住花束里一朵垂着头的白玫瑰蕾。「凭我的福星，也凭她的——或者，要不要叫它作我们的『美丽星』（belle étoile）？我说得够了么？」
+「先生要么不信我真如我所显示的那样，与他共享着他本以为除伯爵夫人和他本人外再无人知的那个秘密；要么就是疑心我在狠心地作弄他。我确在她心里占着一份，这一点，我凭一声耳语道别中一切珍贵的东西起誓。凭这朵花的最后一位伴侣！」她一时用手指托住花束里一朵垂着头的白玫瑰蕾。「凭我的福星，也凭她的——或者，要不要叫它作我们的『美星』（belle étoile）？我说得够了么？」
 
 「够了？」我重复道，「何止是够——千恩万谢。」
 
@@ -3048,9 +3058,10 @@ I assented.
 “This gentleman’s habits were not expensive in proportion to his means. He had suitable lodgings in Paris; and for a time, society, the theatres, and other reasonable amusements, engrossed him. He did not play. He was a middle-aged man, affecting youth, with the vanities which are usual in such persons; but, for the rest, he was a gentle and polite person, who disturbed nobody﻿—a person, you see, not likely to provoke an enmity.”
 
 ===Chinese===
+
 他捏了一撮鼻烟，目不转睛地看着我。
 
-「始终没有！我们把查明的一切都讲给您听。那位法国贵族，沙托·布拉塞马尔骑士（Chevalier Château Blassemare），与多数逃亡贵族不同，事情赶在了头里：大革命还没闹到叫人变卖家产近乎不可能的地步，他就卖掉了大部分产业，带着一大笔钱退了出来。他随身带回约五十万法郎，大部分投在法国公债里；更大的一笔留在奥地利的地产和证券上。您看得出，这位绅士是有钱人，没有任何传闻说他亏过钱，也没有说他手头短过。您明白？」
+「始终没有！我把查明的一切都讲给您听。那位法国贵族，沙托·布拉塞马尔骑士（Chevalier Château Blassemare），与多数逃亡贵族不同，事情赶在了头里：大革命还没闹到叫人变卖家产近乎不可能的地步，他就卖掉了大部分产业，带着一大笔钱退了出来。他随身带回约五十万法郎，大部分投在法国公债里；更大的一笔留在奥地利的地产和证券上。您看得出，这位绅士是有钱人，没有任何传闻说他亏过钱，也没有说他手头短过。您明白？」
 
 我点头称是。
 
@@ -3104,9 +3115,10 @@ The harlequin was soon gone, and he resumed.
 “The boy got cautiously by, on tiptoe, with his eyes all the time on the Count Château Blassemare, or the man he mistook for him; his dress was not what he usually wore, but the witness swore that he could not be mistaken as to his identity. He said his face looked grave and stern; but though he did not smile, it was the same face he knew so well. Nothing would make him swerve from that. If that were he, it was the last time he was seen. He has never been heard of since. Nothing could be heard of him in the neighbourhood of Rouen. There has been no evidence of his death; and there is no sign that he is living.”
 
 ===Chinese===
+
 丑角不一会儿就走开了，他又接着讲。
 
-「我说的这份证词，出自一个十二岁上下的男孩，他常给伯爵当信差，认得他的相貌认得极熟。他陈述说，同一夜十二点半前后——您要注意，那晚月色极亮——他母亲突然病了，打发他去请产婆（sage femme），产婆的住处离飞龙旅馆不过一箭之地。他动身的那所父亲的家，离那家客栈有一英里开外，要到那里，他必须绕着拉卡尔克城堡的园林走，从离目的地最远的一头绕过去。路上要经过圣奥班（St. Aubin）的老教堂墓地，墓地同大路只隔着一道很矮的栅栏和两三棵巨大的老树。男孩走近这座古墓园时心里有点发毛；明晃晃的月光下，他看见一个人，一眼就认出是伯爵——那一带的人给他起了个诨名，意思是『笑脸人』。这会儿他一脸愁相，坐在一方墓碑边上，碑上搁着一支手枪，他正往另一支里捣实火药。
+「我说的这份证词，出自一个十二岁上下的男孩，他常给伯爵当信差，认得他的相貌认得极熟。他陈述说，同一夜十二点半前后——您要注意，那晚月色极亮——他母亲突然病了，打发他去请产婆（sage femme），产婆的住处离飞龙旅馆不过一箭之地。他动身的那所父亲的家，离那家客栈有一英里开外，要到那里，他必须绕着拉卡尔克城堡的园林走，从离目的地最远的一头绕过去。路上要经过圣奥班老教堂墓地（churchyard of St. Aubin），墓地同大路只隔着一道很矮的栅栏和两三棵巨大的老树。男孩走近这座古墓园时心里有点发毛；明晃晃的月光下，他看见一个人，一眼就认出是伯爵——那一带的人给他起了个诨名，意思是『笑脸人』。这会儿他一脸愁相，坐在一方墓碑边上，碑上搁着一支手枪，他正往另一支里捣实火药。
 
 「男孩蹑手蹑脚、小心翼翼地走了过去，眼睛一直盯着沙托·布拉塞马尔伯爵——或者他误认成伯爵的那个人；那人穿的不是平日的衣裳，可证人一口咬定，人绝不会认错。他说那人的脸显得又沉又严厉；可虽然不笑，还是他熟悉至极的那张脸。任凭什么也不能叫他改口。如果那真是他，那就是人们最后一次见到他。此后再无音讯。鲁昂一带也打听过，杳无音信。没有他死亡的凭证；也没有他还活着的迹象。」
 
@@ -3474,9 +3486,10 @@ Paris had lost its charm for me. I hurried through the little business I had to 
 I was delayed some time by my stockbroker. I had a very large sum, as I told you, at my banker’s, uninvested. I cared very little for a few days’ interest﻿—very little for the entire sum, compared with the image that occupied my thoughts, and beckoned me with a white arm, through the dark, toward the spreading lime-trees and chestnuts of the Château de la Carque. But I had fixed this day to meet him, and was relieved when he told me that I had better let it lie in my banker’s hands for a few days longer, as the funds would certainly fall immediately. This accident, too, was not without its immediate bearing on my subsequent adventures.
 
 ===Chinese===
+
 一路上，伯爵仰在车厢里，黑绸围巾一直掩到鼻子，帽子遮着眼睛，缩在角落里打盹；我回来时，他还是这副模样。
 
-巴黎于我已失了魅力。我匆匆办完手头那几件小事，一心只盼回到飞龙旅馆那间安静的屋子，回到拉卡尔克城堡愁惨的树林，回到我那桩狂热而不光彩的罗曼司的对象近旁——那份近在咫尺的、骚动而令人战栗的魔力。
+巴黎于我已失了魅力。我匆匆办完手头那几件小事，一心只盼回到飞龙旅馆那间安静的屋子，回到拉卡尔克城堡愁惨的树林，回到我那桩狂热而不光彩的罗曼史的对象近旁——那份近在咫尺的、骚动而令人战栗的魔力。
 
 证券经纪人又耽搁了我一阵。如我告诉过你的，我在银行里存着一大笔款子，尚未投资。几天的利息，我全不放在心上——同占据我心头的那幅影像相比，整笔款子又算得了什么；那影像正伸出雪白的手臂，穿过黑暗，朝着拉卡尔克城堡舒展的菩提树和栗树向我招手。可我约的正是今天同他见面；他对我说，款项不妨再在银行里搁上几天，因为公债行情眼看要跌——这话叫我松了口气。这桩小小的意外，日后同我的奇遇也正有着直接的干系。
 
@@ -3710,11 +3723,12 @@ I advanced eagerly. It was the Countess. She did not speak, but gave me her hand
 At these words I became eloquent, as young madmen in my plight do. She silenced me, however, with the same melancholy firmness.
 
 ===Chinese===
+
 我此刻站在台阶上，观望着，聆听着。过了一两分钟，我听见踩断枯枝的脆响，循声望去，只见树影之间有个披着斗篷的身影正走近来。
 
 我急切地迎上前去。是伯爵夫人。她没有说话，只把手伸给我，我便领她到我们上次相见的所在。她以一种温柔却不容分说的坚定，按住了我热烈问候的冲动。她掀开兜帽，甩开一头秀发，用忧伤而灼灼的目光凝视着我，深深叹了口气。似乎有什么可怕的念头沉甸甸压在她心头。
 
-"理查德，我必须把话说透。我人生的危急关头到了。我确信你会护着我。我想你是怜惜我的；说不定，你甚至爱我。"
+「理查德，我必须把话说透。我人生的危急关头到了。我确信你会护着我。我想你是怜惜我的；说不定，你甚至爱我。」
 
 听了这话，我顿时变得雄辩滔滔，凡处在我这般境地的年轻疯子都是如此。然而她带着同样忧郁的坚定，止住了我的话头。
 
@@ -3724,9 +3738,10 @@ At these words I became eloquent, as young madmen in my plight do. She silenced 
 “It is magnificent!” I exclaimed, as a collar of diamonds twinkled and flashed in the moonlight, suspended from her pretty fingers. I thought, even at that tragic moment, that she prolonged the show, with a feminine delight in these brilliant toys.
 
 ===Chinese===
-"听着，亲爱的朋友，然后告诉我你能否帮我。我这是何等疯狂地信任着你；可我的心又告诉我，这信任是何等明智！像我这样跑到这里来见你——看来是何等的癫狂！你心里该把我看得多么不庄重！可等你知道了全部，你会公正地评判我的。没有你的帮助，我无法达成我的心愿。心愿达不成，我就只有一死。我被锁链拴在一个我所鄙夷的男人身上——一个我所憎恶的男人身上。我已决意出逃。我有珠宝，主要是钻石，有人肯出三万英镑你们英国的钱来买。凭我的婚约，它们是我的特有财产；我要随身带走。你无疑是鉴赏珠宝的行家。约定的钟点到来时我正在清点我的珠宝，便顺手带了这一件在手里，来给你看。瞧。"
 
-"真是华美夺目！"我叹道。一串钻石项圈从她纤美的指间垂下，在月光里闪烁生辉。即便在那样一个悲壮的时刻，我心里还想着：她把这场展示拉长了，对这些闪亮的玩物怀着一种属于女人的欢悦。
+「听着，亲爱的朋友，然后告诉我你能否帮我。我这是何等疯狂地信任着你；可我的心又告诉我，这信任是何等明智！像我这样跑到这里来见你——看来是何等的癫狂！你心里该把我看得多么不庄重！可等你知道了全部，你会公正地评判我的。没有你的帮助，我无法达成我的心愿。心愿达不成，我就只有一死。我被锁链拴在一个我所鄙夷的男人身上——一个我所憎恶的男人身上。我已决意出逃。我有珠宝，主要是钻石，有人肯出三万英镑你们英国的钱来买。凭我的婚约，它们是我的特有财产；我要随身带走。你无疑是鉴赏珠宝的行家。约定的钟点到来时我正在清点我的珠宝，便顺手带了这一件在手里，来给你看。瞧。」
+
+「真是华美夺目！」我叹道。一串钻石项圈从她纤美的指间垂下，在月光里闪烁生辉。即便在那样一个悲壮的时刻，我心里还想着：她把这场展示拉长了，对这些闪亮的玩物怀着一种属于女人的欢悦。
 
 ===Original===
 “Yes,” she said, “I shall part with them all. I will turn them into money, and break, forever, the unnatural and wicked bonds that tied me, in the name of a sacrament, to a tyrant. A man young, handsome, generous, brave as you, can hardly be rich. Richard, you say you love me; you shall share all this with me. We will fly together to Switzerland; we will evade pursuit; my powerful friends will intervene and arrange a separation; and I shall, at length, be happy and reward my hero.”
@@ -3738,11 +3753,12 @@ You may suppose the style, florid and vehement, in which I poured forth my grati
 I promised punctual obedience.
 
 ===Chinese===
-"是的，"她说，"我要同它们尽数作别。我要把它们变成钱，永远斩断那以圣事之名把我缚在暴君身上的悖逆而邪恶的枷锁。一个像你这样年轻、英俊、慷慨、勇敢的人，是很难有钱的。理查德，你说你爱我；你就同我分享这一切吧。我们一起逃往瑞士；我们会躲开追捕；我有权势的朋友们会出面斡旋，安排分居；我终于会得到幸福，并酬报我的英雄。"
+
+「是的，」她说，「我要同它们尽数作别。我要把它们变成钱，永远斩断那以圣事之名把我缚在暴君身上的悖逆而邪恶的枷锁。一个像你这样年轻、英俊、慷慨、勇敢的人，是很难有钱的。理查德，你说你爱我；你就同我分享这一切吧。我们一起逃往瑞士；我们会躲开追捕；我有权势的朋友们会出面斡旋，安排分居；我终于会得到幸福，并酬报我的英雄。」
 
 你可以想见我用怎样的辞藻——浓艳而激越——倾吐我的感激，起誓终身效忠，把自己全然交由她支配。
 
-"明晚，"她说，"我丈夫要送他表兄德·圣阿芒先生的遗体去拉雪兹神父公墓。他说灵车九点半从这里出发。九点整，你必须到这儿来，就站在我们现在站的地方。"
+「明晚，」她说，「我丈夫要送他表兄德·圣阿芒先生的遗体去拉雪兹神父公墓。他说灵车九点半从这里出发。九点整，你必须到这儿来，就站在我们现在站的地方。」
 
 我应承一定准时遵命。
 
@@ -3758,15 +3774,16 @@ Again I vowed myself her slave.
 “My only difficulty,” she said, “is how we shall quickly enough convert my diamonds into money; I dare not remove them while my husband is in the house.”
 
 ===Chinese===
-"我不在这儿见你；你看得见城堡那一角的塔楼窗里透着一点红光么？"
+
+「我不在这儿见你；你看得见城堡那一角的塔楼窗里透着一点红光么？」
 
 我表示看到了。
 
-"是我放在那儿的，好叫明晚灯亮起来的时候你认得它。那道玫瑰色的光一旦出现在那扇窗前，便是给你的信号：送葬的行列已离开城堡，你可以放心走近。那时你就到那扇窗下去；我会打开窗，放你进来。五分钟后，一辆四马旅行马车会在大门车廊里备好。我会把钻石交到你手上；我们一登上马车，便即刻启程逃亡。我们至少能抢先五个钟头；只要有魄力、有计谋、有手段，我什么都不怕。为了我，你愿意担起这一切吗？"
+「是我放在那儿的，好叫明晚灯亮起来的时候你认得它。那道玫瑰色的光一旦出现在那扇窗前，便是给你的信号：送葬的行列已离开城堡，你可以放心走近。那时你就到那扇窗下去；我会打开窗，放你进来。五分钟后，一辆四马旅行马车会在大门车廊里备好。我会把钻石交到你手上；我们一登上马车，便即刻启程逃亡。我们至少能抢先五个钟头；只要有魄力、有计谋、有手段，我什么都不怕。为了我，你愿意担起这一切吗？」
 
 我再度起誓，甘为她的奴仆。
 
-"我唯一的难处，"她说，"是如何把我的钻石足够快地换成钱；我丈夫在宅子里的时候，我不敢动它们。"
+「我唯一的难处，」她说，「是如何把我的钻石足够快地换成钱；我丈夫在宅子里的时候，我不敢动它们。」
 
 ===Original===
 Here was the opportunity I wished for. I now told her that I had in my banker’s hands no less a sum than thirty thousand pounds, with which, in the shape of gold and notes, I should come furnished, and thus the risk and loss of disposing of her diamonds in too much haste would be avoided.
@@ -3782,15 +3799,16 @@ Then came a very special instruction.
 It was a double key—a long, slender stem, with a key at each end—one about the size which opens an ordinary room door; the other, as small, almost, as the key of a dressing-case.
 
 ===Chinese===
+
 这正中我的下怀。我便告诉她，我存在银行家手里的款项足足有三万英镑之巨，届时我会带着金币和钞票前来，如此便可免掉她仓促变卖钻石的风险与折损。
 
-"天哪！"她叫出声来，带着几分失望。"那么说你是富有的了？我竟失去了让我慷慨的朋友更加幸福的那份快乐。也罢！事已如此，只好这样。那就让我们对共同的资财各出相等的一份吧。你带上你的钱，我带上我的珠宝。把自己的财物同你的合在一处，这本身于我也是一种幸福。"
+「天哪！」她叫出声来，带着几分失望。「那么说你是富有的了？我竟失去了让我慷慨的朋友更加幸福的那份快乐。也罢！事已如此，只好这样。那就让我们对共同的资财各出相等的一份吧。你带上你的钱，我带上我的珠宝。把自己的财物同你的合在一处，这本身于我也是一种幸福。」
 
 接着是一场罗曼蒂克的对话，通篇是诗与激情，我纵想复述也只是徒劳。
 
 然后是一项极为特别的叮嘱。
 
-"我此番还随身备了一把钥匙，它的用法我必须向你说明。"
+「我此番还随身备了一把钥匙，它的用法我必须向你说明。」
 
 那是一把双头钥匙——一根细长的杆，两头各有一个钥匙头——一头约莫是开普通房门用的那种大小；另一头几乎小得同梳妆匣的钥匙一样。
 
@@ -3802,9 +3820,10 @@ As she spoke the last word, she, on a sudden, grew deadly pale, and gasped, “G
 At the same moment she receded through the door in the marble screen, close to which she stood, and behind which was a small roofless chamber, as small as the shrine, the window of which was darkened by a clustering mass of ivy so dense that hardly a gleam of light came through the leaves.
 
 ===Chinese===
-"明晚你怎样小心都不为过。一次打搅就会要了我全部希望的命。我听说你住的是飞龙旅馆那间闹鬼的房间。那正是我最愿意你住的房间。我告诉你为什么——有个传闻，说有个人夜里把自己关在那房间里，天亮之前就不见了。实情呢，我相信，是他想躲开债主；而飞龙旅馆当时的店主是个无赖，帮他逃走了。我丈夫查究过这桩案子，查出了他是怎么逃走的。靠的就是这把钥匙。这里有一份备忘录和一张图，说明它们如何施用。是我从伯爵的写字柜里取来的。还有，如何去迷惑飞龙旅馆那班人，就又要留给你的机变了。务必先试一试钥匙，确认锁芯转动灵光。我会把珠宝备好。你呢，无论我们如何分摊，最好把你的钱带来，因为也许要过好几个月你才能重返巴黎，或者把我们的住处透露给任何人；还有我们的护照——这些统统由你去安排，用什么名字、去什么地方，全凭你做主。好了，亲爱的理查德"（她深情地把一条手臂倚上我的肩头，另一只手与我十指相扣，眼里含着难以言说的激情望着我），"我的性命就攥在你手里；我把一切都押在了你的忠诚上。"
 
-她最后一个字刚出口，突然间脸色煞白，倒抽一口气："天哪！谁在那儿？"
+「明晚你怎样小心都不为过。一次打搅就会要了我全部希望的命。我听说你住的是飞龙旅馆那间闹鬼的房间。那正是我最愿意你住的房间。我告诉你为什么——有个传闻，说有个人夜里把自己关在那房间里，天亮之前就不见了。实情呢，我相信，是他想躲开债主；而飞龙旅馆当时的店主是个无赖，帮他逃走了。我丈夫查究过这桩案子，查出了他是怎么逃走的。靠的就是这把钥匙。这里有一份备忘录和一张图，说明它们如何施用。是我从伯爵的写字柜里取来的。还有，如何去迷惑飞龙旅馆那班人，就又要留给你的机变了。务必先试一试钥匙，确认锁芯转动灵光。我会把珠宝备好。你呢，无论我们如何分摊，最好把你的钱带来，因为也许要过好几个月你才能重返巴黎，或者把我们的住处透露给任何人；还有我们的护照——这些统统由你去安排，用什么名字、去什么地方，全凭你做主。好了，亲爱的理查德」（她深情地把一条手臂倚上我的肩头，另一只手与我十指相扣，眼里含着难以言说的激情望着我），「我的性命就攥在你手里；我把一切都押在了你的忠诚上。」
+
+她最后一个字刚出口，突然间脸色煞白，倒抽一口气：「天哪！谁在那儿？」
 
 同一瞬间，她从大理石屏风上那道门里退了进去——她正站在门边，门后是一间没有屋顶的小室，同神龛一般狭小，窗子被一大丛密密匝匝的常春藤遮得严严实实，几乎透不进一丝光亮。
 
@@ -3822,17 +3841,18 @@ I stood, with my finger on the trigger, determined to shoot him dead if he shoul
 “The very thing. We shall see more next time. Forward, Monsieur; let us march.”
 
 ===Chinese===
+
 我站在她刚刚跨过的门槛上，朝她惊恐一瞥的方向望去。难怪她吓坏了。离我们极近，不出二十码远，盖亚尔上校正带着他的同伴快步走来，月光把他们照得清清楚楚。飞檐和一角墙的阴影正罩着我。他们对此毫无察觉；我却兀自等着他发出一声狂吼、纵身扑上来袭击我的那一刻。
 
 我向后退了一步，从口袋里拔出一支手枪，扳开了枪机。显然，他没有看见我。
 
 我手指扣着扳机站在那里，打定了主意：他若敢闯进伯爵夫人藏身的地方，就一枪毙了他。那无疑将是谋杀；可我心里对此没有半点疑问或不安。人一旦陷入隐秘而罪孽的勾当，离别的、更大的罪行，就比我们自己料想的近得多。
 
-"雕像在那儿，"上校用他那简短刺耳的嗓音说，"就是那个像。"
+「雕像在那儿，」上校用他那简短刺耳的嗓音说，「就是那个像。」
 
-"诗节里提到的那座？"他的同伴问。
+「诗节里提到的那座？」他的同伴问。
 
-"正是它。下回我们再看个仔细。开路，先生；走吧。"
+「正是它。下回我们再看个仔细。开路，先生；走吧。」
 
 ===Original===
 And, much to my relief, the gallant Colonel turned on his heel, and marched through the trees, with his back toward the château, striding over the grass, as I quickly saw, to the park wall, which they crossed not far from the gables of the Dragon Volant.
@@ -3884,15 +3904,16 @@ I thanked her, but she did not go. She stood with her candle in her tremulous fi
 “Excuse an old woman. Monsieur,” she said; “but what on earth can a young English *milord*, with all Paris at his feet, find to amuse him in the Dragon Volant?”
 
 ===Chinese===
+
 上校的踪影，看不见也听不见。我在大厅里打听。过去半个钟头没有一位绅士到店。我朝公共休息室里张望，里面空无一人。时钟敲了十二下，我听见仆人在闩大门。我取了蜡烛。这乡间客栈的灯火此刻都已熄尽，整座房子一副已安睡了多个时辰的模样。我登上宽阔的楼梯时，清冷的月光从楼梯口的窗子里流泻进来；我停了片刻，越过林木森森的庭园，望向那座塔楼耸立的城堡——在我眼里，它是那样牵动人心。不过我随即想到，窥探的眼睛也许会从这午夜的凝望里读出深意，说不定善妒的伯爵本人就会疑心：飞龙旅馆楼梯窗口这盏反常的灯光是个信号。
 
 打开房门时，我不由小小一怔：眼前是个极其老迈的妇人，脸长得我生平仅见；她头上戴着一种旧时所谓的高顶睡帽（high-cauld-cap），白色的帽边衬着她黄褐的皮肤，把她那张布满皱纹的脸衬得愈发丑陋。她耸起佝偻的肩，仰头直视着我的脸，一双眼睛黑亮得不自然。
 
-"我给先生点了一小炉柴火，夜里凉。"
+「我给先生点了一小炉柴火，夜里凉。」
 
 我道了谢，可她并不走。她站在那里，颤抖的手指间举着蜡烛。
 
-"恕老婆子多嘴，先生，"她说，"一位年轻的英国爵爷（milord），整个巴黎都任他玩，到底能在飞龙旅馆寻着什么乐子呢？"
+「恕老婆子多嘴，先生，」她说，「一位年轻的英国爵爷（milord），整个巴黎都任他玩，到底能在飞龙旅馆寻着什么乐子呢？」
 
 ===Original===
 Had I been at the age of fairy tales, and in daily intercourse with the delightful Countess d’Aulnois, I should have seen in this withered apparition, the genius loci, the malignant fairy, at the stamp of whose foot, the ill-fated tenants of this very room had, from time to time, vanished. I was past that, however; but the old woman’s dark eyes were fixed on mine, with a steady meaning that plainly told me that my secret was known. I was embarrassed and alarmed; I never thought of asking her what business that was of hers.
@@ -3910,19 +3931,20 @@ She lifted her disengaged hand, as she looked at me with intense horror in her e
 “I don’t care about you, Monsieur—I care about the honour of an ancient family, whom I served in their happier days, when to be noble, was to be honoured. But my words are thrown away, Monsieur; you are insolent. I will keep my secret, and you, yours; that is all. You will soon find it hard enough to divulge it.”
 
 ===Chinese===
+
 倘若我还处在听童话的年纪，又天天同那位可人的奥努瓦伯爵夫人（Countess d'Aulnois）打交道，我准会把这个干瘪的幽灵认作此地的守护精怪（genius loci）、那害人的妖婆——她脚跟一顿，这间屋子里命途多舛的房客便会时不时地凭空消失。不过我早过了那个年纪；可老妇人的黑眼睛直盯着我，那目光里坚定的意味分明告诉我：我的秘密已被识破。我又窘又慌；却压根儿没想到要质问她，这与她何干。
 
-"今晚在城堡园林里瞧见你的，就是这双老眼。"
+「今晚在城堡园林里瞧见你的，就是这双老眼。」
 
-"我！"我开口道，装出满副轻蔑的惊诧。
+「我！」我开口道，装出满副轻蔑的惊诧。
 
-"装模作样没有用，先生；我知道你为什么赖在这里；我劝你走。明天一早离开这屋子，永远别再来。"
+「装模作样没有用，先生；我知道你为什么赖在这里；我劝你走。明天一早离开这屋子，永远别再来。」
 
 她举起空着的那只手，眼里带着极度的惊怖望着我。
 
-"根本没有的事——我不明白你是什么意思，"我答道，"再说你何必操心我？"
+「根本没有的事——我不明白你是什么意思，」我答道，「再说你何必操心我？」
 
-"我不是操心你，先生——我操心的是一个古老家族的名誉。我在他们过好日子的时候伺候过他们，那时候，出身贵族还意味着受人敬重。可我的话是白说了，先生；你放肆。我守住我的秘密，你守好你的；就这么回事。用不了多久，你就会发现，想把它说出去都难了。"
+「我不是操心你，先生——我操心的是一个古老家族的名誉。我在他们过好日子的时候伺候过他们，那时候，出身贵族还意味着受人敬重。可我的话是白说了，先生；你放肆。我守住我的秘密，你守好你的；就这么回事。用不了多久，你就会发现，想把它说出去都难了。」
 
 ===Original===
 The old woman went slowly from the room and shut the door, before I had made up my mind to say anything. I was standing where she had left me, nearly five minutes later. The jealousy of Monsieur the Count, I assumed, appears to this old creature about the most terrible thing in creation. Whatever contempt I might entertain for the dangers which this old lady so darkly intimated, it was by no means pleasant, you may suppose, that a secret so dangerous should be so much as suspected by a stranger, and that stranger a partisan of the Count de St. Alyre.
@@ -3932,9 +3954,10 @@ Ought I not, at all risks, to apprize the Countess, who had trusted me so genero
 I had a thousand distracting questions before me. My progress seemed like a journey through the Spessart, where at every step some new goblin or monster starts from the ground or steps from behind a tree.
 
 ===Chinese===
+
 不等我拿定主意说什么，老妇人已缓缓走出房间，带上了门。将近五分钟后，我还站在她撂下我的地方。我暗自推断，伯爵先生的醋意，在这老东西眼里只怕是天地间顶顶可怕的事。不论我对这老妇人阴森森暗示的危险报以怎样的轻蔑，你可想而知：一个如此凶险的秘密，居然让一个外人起了疑，而且这外人还是圣阿利尔伯爵一边的人，这终究不是什么愉快的事。
 
-我难道不该不顾一切风险，告知伯爵夫人——她如此慷慨地信任我，或如她自己所说，如此疯狂地信任我——我们的秘密至少已被旁人怀疑？可试图传信，岂不是风险更大？这老虔婆说"我守住我的秘密，你守好你的"，究竟是什么意思？
+我难道不该不顾一切风险，告知伯爵夫人——她如此慷慨地信任我，或如她自己所说，如此疯狂地信任我——我们的秘密至少已被旁人怀疑？可试图传信，岂不是风险更大？这老虔婆说「我守住我的秘密，你守好你的」，究竟是什么意思？
 
 千百个乱人心神的问题摆在我面前。我的行程好比穿越施佩萨特森林（Spessart）——每走一步，就有新的妖精或怪物破土而出，或从树后闪身而出。
 
@@ -4022,11 +4045,12 @@ The innkeeper met me in the hall, to ask whether I should want a vehicle to Pari
 St. Clair took his leave, wishing me all happiness and no doubt promising himself some little amusement with my money. With my candle in my hand, I hastened upstairs. It wanted now but five minutes to the appointed time. I do not think there is anything of the coward in my nature; but I confess, as the crisis approached, I felt something of the suspense and awe of a soldier going into action. Would I have receded? Not for all this earth could offer.
 
 ===Chinese===
+
 回到房里，我唤来圣克莱尔。我对他说了与对店主所说几乎相同的一套话。我给了他五十英镑，吩咐他该花在自己身上的尽管花，并代付我到回来为止的房钱。然后我匆匆吃了顿简便的晚饭。我的目光不时落在壁炉架上那座神情肃穆的老钟上——在这桩伤天害理的冒险里，它是唯一与我共守约会的东西。天色也成全我的图谋，一片云海把万物都罩暗了。
 
 店主在大厅里迎住我，问我要不要雇车去巴黎？这个问题我早有准备，立刻答道：我打算步行到凡尔赛，在那里搭车。我唤来圣克莱尔。
 
-"去吧，"我说，"同你的朋友们喝瓶酒去。我要什么自会叫你；眼下，这是我房间的钥匙；我要写几封信，所以至少半个钟头之内，别让任何人来打搅我。半个钟头之后，你多半会发现我已经动身去凡尔赛了；你要是发现我不在房里，就这么认定好了；你把一切照管起来，把门锁上，明白吗？"
+「去吧，」我说，「同你的朋友们喝瓶酒去。我要什么自会叫你；眼下，这是我房间的钥匙；我要写几封信，所以至少半个钟头之内，别让任何人来打搅我。半个钟头之后，你多半会发现我已经动身去凡尔赛了；你要是发现我不在房里，就这么认定好了；你把一切照管起来，把门锁上，明白吗？」
 
 圣克莱尔告退了，祝愿我万事如意，无疑也盘算着拿我的钱给自己寻点小小的乐趣。我手执蜡烛，赶紧上楼。此刻离约定时间只差五分钟了。我不认为自己天性里有半点怯懦；但我承认，随着关键时刻临近，我尝到了几分士兵临阵时的紧张与肃然。我会退缩吗？把全世界能给的都给我，也不会。
 
@@ -4086,9 +4110,10 @@ A shadow from within fell upon the blind; it was drawn aside, and as I ascended 
 Never did she look so beautiful. My love rose to passionate enthusiasm. I only wished there were some real danger in the adventure worthy of such a creature. When the first tumultuous greeting was over, she made me sit beside her on a sofa. There we talked for a minute or two. She told me that the Count had gone, and was by that time more than a mile on his way, with the funeral, to Père la Chaise. Here were her diamonds. She exhibited, hastily, an open casket containing a profusion of the largest brilliants.
 
 ===Chinese===
+
 窗里的光清亮、柔和而稳定地燃着。石柱衬着它显出黑色的轮廓。我一面凝望信号，一面喃喃说着炽热的情话，把钱箱夹在腋下，大步流星地走向拉卡尔克城堡。没有一点灯火或人气的迹象，没有人声，没有脚步，没有犬吠，显示有被打搅之虞。一幅窗帘垂着；走近那扇高窗时，我发现有六级台阶直上窗前，一扇权当门用的大格子窗敞开着。
 
-里面的一道影子投在窗帘上；窗帘拉开了，我拾级而上时，一个温柔的声音喃喃道——"理查德，最亲爱的理查德，来呀，哦！来呀！我盼这一刻盼得多么苦啊？"
+里面的一道影子投在窗帘上；窗帘拉开了，我拾级而上时，一个温柔的声音喃喃道——「理查德，最亲爱的理查德，来呀，哦！来呀！我盼这一刻盼得多么苦啊？」
 
 她从没有像此刻这样美。我的爱意涨成炽烈的狂热。我只恨这场冒险里没有一个配得上这样一位尤物的真实危险。最初那阵激动的问候过后，她让我在她身边的沙发上坐下。我们在那里谈了一两分钟。她告诉我，伯爵已经动身，此刻已随着送葬的队伍，在去拉雪兹神父公墓的路上走出一英里开外了。她的钻石在这里。她匆匆展示了一只敞开的珠匣，里面满满盛着成堆最大颗的闪亮钻石。
 
@@ -4110,21 +4135,22 @@ Never did she look so beautiful. My love rose to passionate enthusiasm. I only w
 “Yes, certainly; I received it today,” I answered, perhaps showing a little surprise in my face, “I counted it, of course, on drawing it from my bankers.”
 
 ===Chinese===
-"这是什么？"她问。
 
-"一只箱子，装着三万英镑的钱，"我答道。
+「这是什么？」她问。
 
-"什么！这么多钱？"她叫道。
+「一只箱子，装着三万英镑的钱，」我答道。
 
-"一个苏也不少。"
+「什么！这么多钱？」她叫道。
 
-"有这些在这儿，带这么多来岂不是多余，"她说着，抚了抚她的钻石。"你若肯让我供养我们两个一阵子，哪怕是暂时的，那才是你的体贴呢。那会让我比现在还幸福。"
+「一个苏也不少。」
 
-"最亲爱的、慷慨的天使！"我的夸张台词便是如此。"你忘了，我们可能得长久地隐瞒行踪，也未必能与任何人安全地通信。"
+「有这些在这儿，带这么多来岂不是多余，」她说着，抚了抚她的钻石。「你若肯让我供养我们两个一阵子，哪怕是暂时的，那才是你的体贴呢。那会让我比现在还幸福。」
 
-"那么这大笔钱就在这里了——你确定吗；你点过数吗？"
+「最亲爱的、慷慨的天使！」我的夸张台词便是如此。「你忘了，我们可能得长久地隐瞒行踪，也未必能与任何人安全地通信。」
 
-"是的，当然；我今天才拿到手，"我答道，脸上也许露出一点诧异，"从银行家那里提出来的时候，我自然点过了。"
+「那么这大笔钱就在这里了——你确定吗；你点过数吗？」
+
+「是的，当然；我今天才拿到手，」我答道，脸上也许露出一点诧异，「从银行家那里提出来的时候，我自然点过了。」
 
 ===Original===
 “It makes me feel a little nervous, travelling with so much money; but these jewels make as great a danger; *that* can add but little to it. Place them side by side; you shall take off your great coat when we are ready to go, and with it manage to conceal these boxes. I should not like the drivers to suspect that we were conveying such a treasure. I must ask you now to close the curtains of that window, and bar the shutters.”
@@ -4144,19 +4170,20 @@ She opened the door and looked in.
 She left the room with a gesture of caution.
 
 ===Chinese===
-"带着这么多钱赶路，我心里有点发慌；可这些珠宝招来的风险也一样大；这点钱添上去也多不了几分。把它们并排放好；等我们动身时你把大衣脱下来，用它把这几只匣子掩起来。我可不愿叫车夫们疑心我们运着这样一笔财宝。现在我要请你放下那扇窗的窗帘，闩上百叶窗。"
+
+「带着这么多钱赶路，我心里有点发慌；可这些珠宝招来的风险也一样大；这点钱添上去也多不了几分。把它们并排放好；等我们动身时你把大衣脱下来，用它把这几只匣子掩起来。我可不愿叫车夫们疑心我们运着这样一笔财宝。现在我要请你放下那扇窗的窗帘，闩上百叶窗。」
 
 我刚做完这些，房门上便响起了叩门声。
 
-"我知道这是谁，"她悄声对我说。
+「我知道这是谁，」她悄声对我说。
 
 我看她并不惊慌。她轻步走到门边，跟着是一分钟的窃窃私语。
 
-"是我那可靠的贴身女仆，她同我们一起走。她说不到十分钟以后走不保险。她正往隔壁房间送咖啡来。"
+「是我那可靠的贴身女仆，她同我们一起走。她说不到十分钟以后走不保险。她正往隔壁房间送咖啡来。」
 
 她推开门往里看。
 
-"我得嘱咐她别带太多行李。她这人就是古怪！别跟来——站在原地——最好别让她瞧见你。"
+「我得嘱咐她别带太多行李。她这人就是古怪！别跟来——站在原地——最好别让她瞧见你。」
 
 她做了个示意小心的手势，离开了房间。
 
@@ -4210,13 +4237,14 @@ I answered promptly, “Yes,” and told her frankly what had happened.
 “Well, I did not like to make you more uneasy than necessary. Besides, it is disgusting and horrible. The body *is* there; but the Count had departed a quarter of an hour before I lighted the coloured lamp, and prepared to receive you. The body did not arrive till eight or ten minutes after he had set out. He was afraid lest the people at Père la Chaise should suppose that the funeral was postponed. He knew that the remains of poor Pierre would certainly reach this tonight although an unexpected delay has occurred; and there are reasons why he wishes the funeral completed before tomorrow. The hearse with the body must leave this in ten minutes. So soon as it is gone, we shall be free to set out upon our wild and happy journey. The horses are to the carriage in the porte-cochère. As for this *funeste* horror (she shuddered very prettily), let us think of it no more.”
 
 ===Chinese===
+
 这些念头刚起，便被德·圣阿利尔伯爵夫人的归来打断了。我一眼便看出，她从我脸上察觉了事情的一些痕迹，因为她朝那扇门仓促地瞥了一眼。
 
-"你看见什么了吗——什么让你不安的东西，亲爱的理查德？你出过这间屋子吗？"
+「你看见什么了吗——什么让你不安的东西，亲爱的理查德？你出过这间屋子吗？」
 
-我立刻答了声"是"，并把发生的事坦白告诉了她。
+我立刻答了声「是」，并把发生的事坦白告诉了她。
 
-"唉，我不想让你担不必要的更多心事。再说，这事又恶心又可怕。遗体确实在那里；可是在我点亮彩色灯、准备接你进来之前一刻钟，伯爵就已经动身走了。遗体是在他出发之后八九分钟才送到的。他怕拉雪兹神父公墓那边的人以为葬礼改期了。他知道可怜的皮埃尔的遗骸今晚必定会送到，尽管出了个意料之外的耽搁；而他自有缘故，希望葬礼赶在明天之前办完。载遗体的灵车十分钟后必须离开这里。它一走，我们就可以动身，踏上我们这场狂放而快乐的旅程了。马已经套上车，停在门廊车廊里了。至于这桩凶煞事（funeste）的恐怖"（她颤得煞是动人），"我们再别去想它了。"
+「唉，我不想让你担不必要的更多心事。再说，这事又恶心又可怕。遗体确实在那里；可是在我点亮彩色灯、准备接你进来之前一刻钟，伯爵就已经动身走了。遗体是在他出发之后八到十分钟才送到的。他怕拉雪兹神父公墓那边的人以为葬礼改期了。他知道可怜的皮埃尔的遗骸今晚必定会送到，尽管出了个意料之外的耽搁；而他自有缘故，希望葬礼赶在明天之前办完。载遗体的灵车十分钟后必须离开这里。它一走，我们就可以动身，踏上我们这场狂放而快乐的旅程了。马已经套上车，停在大门车廊里了。至于这桩凶煞事（funeste）的恐怖」（她颤得煞是动人），「我们再别去想它了。」
 
 ===Original===
 She bolted the door of communication, and when she turned, it was with such a pretty penitence in her face and attitude, that I was ready to throw myself at her feet.
@@ -4230,13 +4258,14 @@ At length, on a sudden, she raised her hand, as if to prevent my stirring, her e
 I accompanied her into the room from which her maid, as she told me, had spoken to her. Coffee and some old china cups, which appeared to me quite beautiful, stood on a silver tray; and some liqueur glasses, with a flask, which turned out to be noyau, on a salver beside it.
 
 ===Chinese===
+
 她闩上连通两屋的门，转过身来时，脸上和姿态里带着那样楚楚动人的悔意，我几乎要拜倒在她脚下。
 
-"这是最后一次，"她用甜甜的、忧伤的口吻小声恳求道，"我再也不同我勇敢英俊的理查德——我的英雄——耍半点欺瞒了？我能得到原谅吗？"
+「这是最后一次，」她用甜甜的、忧伤的口吻小声恳求道，「我再也不同我勇敢英俊的理查德——我的英雄——耍半点欺瞒了？我能得到原谅吗？」
 
 接着又是一幕激情奔涌的场面，恋人间的狂喜与剖白，只是都压在唇间喃喃低语，生怕隔墙有耳。
 
-终于，她蓦地举起手，像是要止住我的动作，眼睛紧盯着我，耳朵偏向停放着棺材的那间房的门，屏住呼吸保持着这个姿势，片刻不动。然后，她朝我微微颔首，踮着脚走到门边听了听，一只手向后伸着，仿佛警告我别上前；过了一小会儿，她仍踮着脚回来，对我悄声道："他们在抬棺材了——跟我来。"
+终于，她蓦地举起手，像是要止住我的动作，眼睛紧盯着我，耳朵偏向停放着棺材的那间房的门，屏住呼吸保持着这个姿势，片刻不动。然后，她朝我微微颔首，踮着脚走到门边听了听，一只手向后伸着，仿佛警告我别上前；过了一小会儿，她仍踮着脚回来，对我悄声道：「他们在抬棺材了——跟我来。」
 
 我随她走进那个房间——据她说，她的女仆方才就是在那儿同她说话的。一只银托盘上摆着咖啡和几只旧瓷杯，在我看来美极了；旁边另一只托盘上是几只利口酒杯和一只细颈瓶，后来知道盛的是努瓦约酒（noyau）。
 
@@ -4254,17 +4283,18 @@ My heroics were unconsciously, I daresay, founded upon my ideal of the French sc
 “There, you shall have another miniature glass—a fairy glass—of noyau,” she said, gaily. In this volatile creature, the funereal gloom of the moment before, and the suspense of an adventure on which all her future was staked, disappeared in a moment. She ran and returned with another tiny glass, which, with an eloquent or tender little speech, I placed to my lips and sipped.
 
 ===Chinese===
-"我来侍候你。这一回我做你的仆人；一切要依我的意思；我的心肝若不肯样样纵容我，我就不认为自己得到了原谅。"她斟了一杯咖啡，用左手递给我，右手臂柔情地搭上我的肩，手指插进我的鬈发间轻抚着，悄声说："把它喝了，我马上也喝一点。"
+
+「我来侍候你。这一回我做你的仆人；一切要依我的意思；我的心肝若不肯样样纵容我，我就不认为自己得到了原谅。」她斟了一杯咖啡，用左手递给我，右手臂柔情地搭上我的肩，手指插进我的鬈发间轻抚着，悄声说：「把它喝了，我马上也喝一点。」
 
 咖啡好极了；我喝完后，她又递来利口酒，我也喝了。
 
-"回隔壁房间去吧，最亲爱的，"她说，"这会儿那伙可怕的人必定已经走了，眼下我们在那边要比在这里安全。"
+「回隔壁房间去吧，最亲爱的，」她说，「这会儿那伙可怕的人必定已经走了，眼下我们在那边要比在这里安全。」
 
-"你来指点，我来服从；你只管命令我，不单是现在，而是永远，在一切事情上，我美丽的王后！"我喃喃道。
+「你来指点，我来服从；你只管命令我，不单是现在，而是永远，在一切事情上，我美丽的王后！」我喃喃道。
 
 我敢说，我的这套英雄腔，是无意间师法了我理想中法国式的谈情路数。即使现在，一想起自己对德·圣阿利尔伯爵夫人发过的那通浮夸言辞，我还臊得慌。
 
-"来，再给你一小杯——一小杯精灵杯里的努瓦约酒，"她欢快地说。在这个轻灵活泼的人身上，方才那阵丧仪的阴郁，和一场押上她全部前程的冒险的悬心，顷刻间都无影无踪了。她跑开去又端来一小杯，我伴着一句动听而温柔的小话，把它举到唇边啜了一口。
+「来，再给你一小杯——一小杯精灵杯里的努瓦约酒，」她欢快地说。在这个轻灵活泼的人身上，方才那阵丧仪的阴郁，和一场押上她全部前程的冒险的悬心，顷刻间都无影无踪了。她跑开去又端来一小杯，我伴着一句动听而温柔的小话，把它举到唇边啜了一口。
 
 ===Original===
 I kissed her hand, I kissed her lips, I gazed in her beautiful eyes, and kissed her again unresisting.
@@ -4284,17 +4314,18 @@ Great and loud was the lady’s agony. She seemed to have lost all sense of fear
 These ejaculations, after a minute or two, suddenly subsided. The lady was perfectly silent and cool. In a very businesslike way she took a candle and stood before me, pale indeed, very pale, but with an expression only of intense scrutiny with a dash of horror in it. She moved the candle before my eyes slowly, evidently watching the effect. She then set it down, and rang a hand-bell two or three times sharply. She placed the two cases (I mean hers containing the jewels) and my strong box, side by side on the table; and I saw her carefully lock the door that gave access to the room in which I had just now sipped my coffee.
 
 ===Chinese===
+
 我吻了她的手，吻了她的唇，凝望她美丽的眼睛，又一次吻了她，她顺从地任我亲吻。
 
-"你唤我理查德，那我该用什么名字称呼我美丽的女神呢？"我问。
+「你唤我理查德，那我该用什么名字称呼我美丽的女神呢？」我问。
 
-"你就唤我欧仁妮，这是我的名字。让我们完全以真心相待；当然，前提是你爱得同我一样彻底。"
+「你就唤我欧仁妮，这是我的名字。让我们完全以真心相待；当然，前提是你爱得同我一样彻底。」
 
-"欧仁妮！"我叫出声来，对着这个名字又生出一阵新的狂喜。
+「欧仁妮！」我叫出声来，对着这个名字又生出一阵新的狂喜。
 
 最后，我对她说，我多么迫不及待地想踏上我们的旅程；说话间，一种奇异的感觉突然攫住了我。它丝毫也不像晕眩。我找不到词句形容它，只觉得脑中猛地一阵拘紧；仿佛包裹着大脑的那层膜——如果真有这么一层膜——缩紧了，变得僵直。
 
-"亲爱的理查德！怎么了？"她叫道，眼里满是惊怖。"天哪！你病了吗？我求你坐下；坐在这把椅子上。"她几乎是强把我按进椅子里；我已无力作丝毫反抗。接着袭来的那些感觉，我认得太真切了。我仰靠在椅子里，这时已发不出一个音节，阖不上眼皮，转不动眼球，动不了一丝肌肉。几秒钟之间，我已滑入了那种状态——同我随德·哈蒙维尔侯爵夜车驶近巴黎时熬过那许多骇人时光的状态，一模一样。
+「亲爱的理查德！怎么了？」她叫道，眼里满是惊怖。「天哪！你病了吗？我求你坐下；坐在这把椅子上。」她几乎是强把我按进椅子里；我已无力作丝毫反抗。接着袭来的那些感觉，我认得太真切了。我仰靠在椅子里，这时已发不出一个音节，阖不上眼皮，转不动眼球，动不了一丝肌肉。几秒钟之间，我已滑入了那种状态——同我随德·哈蒙维尔侯爵夜车驶近巴黎时熬过那许多骇人时光的状态，一模一样。
 
 这位女士的悲恸激烈而喧腾。她似乎全然忘了恐惧。她喊着我的名字，摇我的肩，举起我的手臂又任它落下，一面用撕心裂肺的话句句恳求我，求我作出最微小的一丝生命迹象，并发誓若我理也不理，她就自寻短见。
 
@@ -4334,23 +4365,24 @@ The lady glanced to where, I recollected, the mantelpiece stood, and upon it a c
 He was gloating on me with an odious curiosity, smiling, as he groped backward with his thin brown fingers to find the lady’s hand; but she, not (I dare say) caring for his caresses, drew back a little.
 
 ===Chinese===
+
 她刚把那只沉重的箱子放下——搬上桌时她似乎相当吃力——我见到棺材的那间房的门就开了，一个凶险而意外的幽灵走了进来。
 
 来者是圣阿利尔伯爵——如我告诉过你的，相当一段时间以来，据他们向我通报，他都正在去拉雪兹神父公墓的路上。他在我面前站了片刻，门框和身后的一片黑暗把他框在其中，宛如一幅肖像。他瘦小寒碜的身形裹在一身重孝里。手里捏着一副黑手套，帽子上一圈黑纱。
 
 他不说话的时候，脸上露出激动不安的迹象；嘴巴一皱一皱地抽动。他看上去邪恶得要命，又吓得不轻。
 
-"怎么样，我亲爱的欧仁妮？怎么样，孩子——呃？一切进展得漂亮吧？"
+「怎么样，我亲爱的欧仁妮？怎么样，孩子——呃？一切进展得漂亮吧？」
 
-"是，"她用低沉、生硬的口吻答道，"可你和普拉纳尔不该让那扇门开着。"
+「是，」她用低沉、生硬的口吻答道，「可你和普拉纳尔不该让那扇门开着。」
 
-这话说得很严厉。"他进去了，爱往哪儿看就往哪儿看；万幸他没去掀棺材盖。"
+这话说得很严厉。「他进去了，爱往哪儿看就往哪儿看；万幸他没去掀棺材盖。」
 
-"那该普拉纳尔操心，"伯爵尖声说，"说真的（Ma foi）！我又不能分身处处都在！"他迈着碎步，急急地朝我这边走了六小步，把眼镜架到眼前。
+「那该普拉纳尔操心，」伯爵尖声说，「说真的（Ma foi）！我又不能分身处处都在！」他迈着碎步，急急地朝我这边走了六小步，把眼镜架到眼前。
 
-"贝克特先生，"他尖声喊了两三遍，"喂！你不认得我了吗？"
+「贝克特先生，」他尖声喊了两三遍，「喂！你不认得我了吗？」
 
-他凑近细看我的脸；举起我的手摇了摇，又叫了我几声，随后任它垂下，说道——"发作得漂亮极了，我俊俏的小宝贝（mignonne）。什么时候开始的？"
+他凑近细看我的脸；举起我的手摇了摇，又叫了我几声，随后任它垂下，说道——「发作得漂亮极了，我俊俏的小宝贝（mignonne）。什么时候开始的？」
 
 伯爵夫人走过来站在他身旁，直勾勾地看了我几秒钟。
 
@@ -4358,9 +4390,9 @@ He was gloating on me with an odious curiosity, smiling, as he groped backward w
 
 那位夫人朝壁炉架的方向瞥了一眼——我记得那上面有一座钟，它规律的滴答声我听得分明。
 
-"四分——五分——六分半钟，"她缓慢地说，语气冰冷生硬。
+「四分——五分——六分半钟，」她缓慢地说，语气冰冷生硬。
 
-"好极了！妙极了（Brava! Bravissima）！我美丽的王后！我的小维纳斯！我的圣女贞德！我的女英雄！我的巾帼完人！"
+「好极了！妙极了！（Brava! Bravissima!）我美丽的王后！我的小维纳斯！我的圣女贞德！我的女英雄！我的巾帼完人！」
 
 他带着一种可憎的好奇盯着我看，脸上带笑，一面用细瘦的黄手指向身后摸索，去找那位夫人的手；可她——多半（我敢说）不稀罕他的爱抚——微微退开了些。
 
@@ -4378,15 +4410,16 @@ He was standing before the Countess, shuffling his feet, with his hands extended
 In another instant the fingers of the old miscreant were in my pockets: he plucked out everything they contained, and some keys among the rest.
 
 ===Chinese===
-"来，亲爱的（ma chère），咱们来清点这些东西。是什么？皮夹？还是——还是——什么？"
 
-"是那个！"那位夫人说，一脸嫌恶地指向桌上皮套里装着的那只箱子。
+「来，亲爱的（ma chère），咱们来清点这些东西。是什么？皮夹？还是——还是——什么？」
 
-"哦！看看——数数——看看，"他说着，用颤抖的手指解皮带扣。"一定得数清——一定得弄明白。我有铅笔和记事本——可是——钥匙呢？瞧这该死的锁！我的——！怎么回事？钥匙在哪里？"
+「是那个！」那位夫人说，一脸嫌恶地指向桌上皮套里装着的那只箱子。
+
+「哦！看看——数数——看看，」他说着，用颤抖的手指解皮带扣。「一定得数清——一定得弄明白。我有铅笔和记事本——可是——钥匙呢？瞧这该死的锁！我的——！怎么回事？钥匙在哪里？」
 
 他站在伯爵夫人面前，两脚蹭来蹭去，双手前伸，指头全在哆嗦。
 
-"我没拿；我怎么拿？当然在他口袋里，"那位夫人说。
+「我没拿；我怎么拿？当然在他口袋里，」那位夫人说。
 
 转眼间，那老恶棍的手指就伸进了我的口袋：他把里面的东西统统掏了出来，其中就有几把钥匙。
 
@@ -4412,9 +4445,10 @@ The old man had, by this time, found the key. The leather case was open. The box
 He had replaced in the box every note and rouleau as he counted it, and now having ascertained the sum total, he locked it, replaced it, very methodically, in its cover, opened a buffet in the wainscoting, and, having placed the Countess’ jewel-case and my strong box in it, he locked it; and immediately on completing these arrangements he began to complain, with fresh acrimony and maledictions of Planard’s delay.
 
 ===Chinese===
-"一卷卷的拿破仑金币，每卷一百枚。一、二、三。好，快点。记下一千枚拿破仑。一、二；对，没错。再一千，记上！"就这样一卷接一卷，金币很快点完了。然后是钞票。
 
-"一万法郎。记下。又一万法郎：记了没有？再一万法郎：落笔了吗？小面额的钞票本来更好。该换小票的。这些大票麻烦死人。再把那扇门闩上；普拉纳尔要是知道数目，会蛮不讲理的。你怎么不叫他换成小票？罢了——接着来——没法子了——记——又一万法郎——再来——再来。"就这样下去，直到我的财宝当着我的面点清。这一切我看得清清楚楚，听得真真切切，心智清明得可怕。可在其他一切方面，我已经是个死人了。
+「一卷卷的拿破仑金币，每卷一百枚。一、二、三。好，快点。记下一千枚拿破仑。一、二；对，没错。再一千，记上！」就这样一卷接一卷，金币很快点完了。然后是钞票。
+
+「一万法郎。记下。又一万法郎：记了没有？再一万法郎：落笔了吗？小面额的钞票本来更好。该换小票的。这些大票麻烦死人。再把那扇门闩上；普拉纳尔要是知道数目，会蛮不讲理的。你怎么不叫他换成小票？罢了——接着来——没法子了——记——又一万法郎——再来——再来。」就这样下去，直到我的财宝当着我的面点清。这一切我看得清清楚楚，听得真真切切，心智清明得可怕。可在其他一切方面，我已经是个死人了。
 
 他点一张钞票、一卷金币，就往箱子里放回一张、一卷，待确知了总数，便锁上箱子，有条不紊地把它装回皮套，又打开护壁板里的一口柜子，把伯爵夫人的珠匣和我的钱箱放了进去，上了锁；这些安排刚一做完，他立刻又抱怨起来，语调愈发刻毒，咒骂普拉纳尔迟迟不来。
 
@@ -4432,13 +4466,14 @@ He and the lady again came and looked at me anxiously for awhile, in silence; an
 In this agony, to which I could not give the slightest expression, I saw the door of the room where the coffin had been, open slowly, and the Marquis d’Harmonville entered the room.
 
 ===Chinese===
+
 他拉开门闩，朝外面那间黑屋子望了望，听了听，又关上门，走了回来。老头儿正焦灼得如热锅上的蚂蚁。
 
-"我给普拉纳尔留了一万法郎，"伯爵说着，拍了拍马甲口袋。
+「我给普拉纳尔留了一万法郎，」伯爵说着，拍了拍马甲口袋。
 
-"那能满足他吗？"那位夫人问。
+「那能满足他吗？」那位夫人问。
 
-"嘿——该死的！"伯爵尖声叫道，"他还有没有良心！我会对他赌咒发誓，说这就是全部的一半。"
+「嘿——该死的！」伯爵尖声叫道，「他还有没有良心！我会对他赌咒发誓，说这就是全部的一半。」
 
 他和那位夫人又走过来，默默而焦虑地看了我一阵；然后老伯爵又开始咕哝起普拉纳尔来，把自己的怀表同那座钟对了对。那位夫人似乎不那么心急；她坐着，不再看我，而是望着房间的另一头，只把侧脸对着我——那张脸变得出奇，阴沉，像女巫一般。眼看那张卸下了假面具的倦怠面孔，我最后一线希望熄灭了。我确信他们打算在抢劫之后，再以凶杀来收场。他们为什么不立时结果了我？把这场能保他们自身平安的灾祸往后拖，又能有什么好处？我经受的那些难以言说的恐怖，连对我自己都无法充分回想。你只能把它想成一个真实的梦魇——我是说那样一种梦魇：其中的物件与危险都是真的，而肉身死亡的法咒，仿佛可以听凭主持你这场非人折磨的人随意延长。至于我何以落到这般境地，缘由何在，我已没有丝毫怀疑。
 
@@ -4468,23 +4503,24 @@ My friend d’Harmonville, Planard, whatever he was, came to me, pulling off his
 Her voice, low and hard, seemed to me to tremble a little. It takes a long course of guilt to subjugate nature completely, and prevent those exterior signs of agitation that outlive all good.
 
 ===Chinese===
+
 希望存在了一瞬——剧烈起伏的希望，近乎酷刑的希望；随后对话开始了，随之而来的是绝望的恐怖。
 
-"谢天谢地，普拉纳尔，你总算来了，"伯爵说着，双手抓住他的手臂紧紧挽住，把他拉向我这边。"瞧，看看他。到这一步为止，一切顺顺当当、顺顺当当、顺顺当当。要我给你举蜡烛吗？"
+「谢天谢地，普拉纳尔，你总算来了，」伯爵说着，双手抓住他的手臂紧紧挽住，把他拉向我这边。「瞧，看看他。到这一步为止，一切顺顺当当、顺顺当当、顺顺当当。要我给你举蜡烛吗？」
 
 我的朋友德·哈蒙维尔——或者说普拉纳尔，随他究竟是谁——朝我走来，一面脱下手套，塞进口袋。
 
-"蜡烛，往这边偏一点，"他说着，俯下身来，恳切地端详我的脸。他碰了碰我的额头，用手在上面抹了一下，然后盯着我的眼睛看了一阵。
+「蜡烛，往这边偏一点，」他说着，俯下身来，恳切地端详我的脸。他碰了碰我的额头，用手在上面抹了一下，然后盯着我的眼睛看了一阵。
 
-"怎么样，医生，你看如何？"伯爵悄声问。
+「怎么样，医生，你看如何？」伯爵悄声问。
 
-"你们给他用了多少？"侯爵说——就这样骤然缩成了一名医生。
+「你们给他用了多少？」侯爵说——就这样骤然缩成了一名医生。
 
-"七十滴，"那位夫人说。
+「七十滴，」那位夫人说。
 
-"掺在热咖啡里？"
+「掺在热咖啡里？」
 
-"是；六十滴在一杯热咖啡里，十滴在利口酒里。"
+「是；六十滴在一杯热咖啡里，十滴在利口酒里。」
 
 她那低沉生硬的声音，在我听来微微发颤。非得经过漫长的作恶生涯，才能彻底制服天性，压下那些在一切善念消亡之后仍不肯散去的激动表象。
 
@@ -4520,35 +4556,36 @@ Then turning from the sound, as I conjectured, he said:
 “It will last, then, probably for seven hours. He will recover then; the evaporation will be complete, and not one particle of the fluid will remain in the stomach.”
 
 ===Chinese===
+
 而那位医生摆弄我的那份冷静，就像摆弄一具即将放上解剖台示教的尸体。
 
 他又对着我的眼睛端详了一阵，捏起我的手腕，把手指搭上脉搏。
 
-"搏动止了，"他自言自语。
+「搏动止了，」他自言自语。
 
 接着他又把一样东西贴到我唇边——那一瞥之间，它像是片金箔——头偏得远远的，让自己的呼吸不至于影响它。
 
-"好，"他低低地自语。
+「好，」他低低地自语。
 
-然后他扯开我的衬衫前襟，放上听诊器，一处一处地挪，耳朵贴着听头听，像在听一个极遥远的声音，随后抬起头，同样轻声自语道："肺部的活动已全然止息，无从察觉了。"
+然后他扯开我的衬衫前襟，放上听诊器，一处一处地挪，耳朵贴着听头听，像在听一个极遥远的声音，随后抬起头，同样轻声自语道：「肺部的活动已全然止息，无从察觉了。」
 
 然后他不再听诊，转过身来，说道：
 
-"七十滴，除去十滴的耗损，应当能把他牢牢钉住六个半钟头——绰绰有余。我在马车里试的那一次只有三十滴，已显出他的脑子极其敏感。要知道，可不能把他弄死。你肯定没有超过七十滴？"
+「七十滴，除去十滴的耗损，应当能把他牢牢钉住六个半钟头——绰绰有余。我在马车里试的那一次只有三十滴，已显出他的脑子极其敏感。要知道，可不能把他弄死。你肯定没有超过七十滴？」
 
-"万分肯定，"那位夫人说。
+「万分肯定，」那位夫人说。
 
-"他若是死了，蒸发作用就会中止，胃里便会验出异物，有些还是毒性的，明白吗？你要是心里没底，最好用洗胃器。"
+「他若是死了，蒸发作用就会中止，胃里便会验出异物，有些还是毒性的，明白吗？你要是心里没底，最好用洗胃器。」
 
-"最亲爱的欧仁妮，坦白些，坦白些，千万坦白些，"伯爵催促道。
+「最亲爱的欧仁妮，坦白些，坦白些，千万坦白些，」伯爵催促道。
 
-"我不是没底，我是有底，"她答道。
+「我不是没底，我是有底，」她答道。
 
-"多久之前，确切说？我叮嘱过你看时间。"
+「多久之前，确切说？我叮嘱过你看时间。」
 
-"我看了；分针恰好在那儿，正对着那丘比特的脚尖底下。"
+「我看了；分针恰好在那儿，正对着那丘比特的脚尖底下。」
 
-"那么药力大概能撑七个钟头。到时候他会缓过来；药液将蒸发殆尽，胃里一星半点也不会残留。"
+「那么药力大概能撑七个钟头。到时候他会缓过来；药液将蒸发殆尽，胃里一星半点也不会残留。」
 
 ===Original===
 It was reassuring, at all events, to hear that there was no intention to murder me. No one who has not tried it knows the terror of the approach of death, when the mind is clear, the instincts of life unimpaired, and no excitement to disturb the appreciation of that entirely new horror.
@@ -4580,31 +4617,32 @@ The nature and purpose of this tenderness was very, very peculiar, and as yet I 
 The lady passed into the room, in which I had taken my cup of treacherous coffee, and I saw her no more.
 
 ===Chinese===
+
 无论如何，听说他们无意害我性命，总归让人宽心。除非亲身领受，谁也不知道死神步步逼近时的那种恐怖——那时头脑清明，生命的本能完好无损，又没有丝毫亢奋来搅乱你对这全然陌生的新恐怖的体察。
 
 这份体贴的性质与用意，非常、非常特别，而我当时对此没有半点疑心。
 
-"你们就要离开法国了吧，我想？"前侯爵说。
+「你们就要离开法国了吧，我想？」前侯爵说。
 
-"是，当然，明天就走，"伯爵答道。
+「是，当然，明天就走，」伯爵答道。
 
-"打算去哪里？"
+「打算去哪里？」
 
-"这个还没定下来，"他答得很快。
+「这个还没定下来，」他答得很快。
 
-"不肯告诉朋友，嗯？"
+「不肯告诉朋友，嗯？」
 
-"我自己还不知道呢，怎么告诉。这桩买卖结果没赚头。"
+「我自己还不知道呢，怎么告诉。这桩买卖结果没赚头。」
 
-"这个我们回头再算。"
+「这个我们回头再算。」
 
-"该让他躺下了吧，呃？"伯爵说，一根手指指了指我。
+「该让他躺下了吧，呃？」伯爵说，一根手指指了指我。
 
-"是，现在得抓紧办了。他的睡衣睡帽——你懂的——都在这儿吗？"
+「是，现在得抓紧办了。他的睡衣睡帽——你懂的——都在这儿吗？」
 
-"都备好了，"伯爵说。
+「都备好了，」伯爵说。
 
-"好了，夫人，"医生说着转向那位夫人，尽管事态紧急，仍向她鞠了一躬，"您该退下了。"
+「好了，夫人，」医生说着转向那位夫人，尽管事态紧急，仍向她鞠了一躬，「您该退下了。」
 
 那位夫人走进了我喝下那杯奸计咖啡的房间，从此我再没见过她。
 
@@ -4644,7 +4682,8 @@ In another moment I was placed, as he described, sustained in Planard’s arms, 
 The Count, who was very methodical, took my clothes, which had just been removed, folded them rapidly together and locked them up, as I afterwards heard, in one of the three presses which opened by doors in the panel.
 
 ===Chinese===
-"这几匹马看着不错，路上还可以换马，"普拉纳尔说，"赏车夫们一两枚拿破仑金币；我们必须在三个钟头一刻之内赶到。来吧；我把他抱直了，好把他的脚安放到该在的位置，你得把他的双脚并拢，把白衬衫好好拉下来盖住它们。"
+
+「这几匹马看着不错，路上还可以换马，」普拉纳尔说，「赏车夫们一两枚拿破仑金币；我们必须在三个钟头一刻之内赶到。来吧；我把他抱直了，好把他的脚安放到该在的位置，你得把他的双脚并拢，把白衬衫好好拉下来盖住它们。」
 
 转眼间，我便如他所说的那样，被普拉纳尔抱在臂弯里，立在棺材脚端，然后被缓缓向后放低，直到我全身平躺在里面。接着，这个被他唤作普拉纳尔的人，把我的双臂抻直放在身体两侧，细心理好我胸前的褶边和裹尸布的褶皱，随后站到棺材脚端，打量了一番，似乎颇为满意。
 
@@ -4680,9 +4719,10 @@ I must not try to recall what is indeed indescribable—the multiform horrors of
 The rest I must relate, not as it then reached my ears, which was too imperfectly and interruptedly to supply a connected narrative, but as it was afterwards told me by other people.
 
 ===Chinese===
-"殡葬的人在大厅里了，"伯爵说。
 
-"这事没弄好之前不能让他们进来，"普拉纳尔答道，"劳驾，你抬那头，我抬这头。"没容我猜想多久接下来是什么，只几秒钟，一样东西便滑了过来，在我脸上方几英寸处，把光完全遮死了，也闷住了声响，从此凡不是特别清晰的动静，都到不了我耳中；但那螺丝刀的转动声，还有螺丝一颗接一颗咬紧到位的嘎吱声，却听得清清楚楚。比起这些粗鄙的声音，雷霆之中宣判的死刑也不会更惊心动魄。
+「殡葬的人在大厅里了，」伯爵说。
+
+「这事没弄好之前不能让他们进来，」普拉纳尔答道，「劳驾，你抬那头，我抬这头。」没容我猜想多久接下来是什么，只几秒钟，一样东西便滑了过来，在我脸上方几英寸处，把光完全遮死了，也闷住了声响，从此凡不是特别清晰的动静，都到不了我耳中；但那螺丝刀的转动声，还有螺丝一颗接一颗咬紧到位的嘎吱声，却听得清清楚楚。比起这些粗鄙的声音，雷霆之中宣判的死刑也不会更惊心动魄。
 
 接下来的事，我不能按当时传到我耳中的样子来讲——那太破碎、太断续，串不成连贯的叙述——只能按旁人后来告诉我的样子讲。
 
@@ -4710,13 +4750,14 @@ Planard came first. He entered the room through the apartment in which the coffi
 “Monsieur Carmaignac, may I hope,” interposed Planard, “that you will permit the Count de St. Alyre to attend the funeral of his kinsman, who lies here, as you see—” (he pointed to the plate upon the coffin)—“and to convey whom to Père la Chaise, a hearse waits at this moment at the door.”
 
 ===Chinese===
-"伯爵先生，"他跨进门来，身后跟着六七个人，说道，"很抱歉，我不得不向您通报一桩极不合时宜的搅扰。这位是卡马尼亚克先生，警务部门的一位官员。他说，据密报，大批走私的英国货和其他货物散匿在本乡一带，其中一部分就藏在您府上。我冒昧地以我所知向他担保，这情报再虚假不过；还说您必定乐于随时把府上每一间房、每一格小间、每一口橱柜都敞开任他查验。"
 
-"那是自然，"伯爵叫道，嗓音硬气，脸色却白得很。"谢谢你，我的好朋友，替我抢先说了。只要他肯行好告诉我，他究竟来搜的是什么具体的走私货，我马上就把宅子和钥匙都交由他查个遍。"
+「伯爵先生，」他跨进门来，身后跟着六七个人，说道，「很抱歉，我不得不向您通报一桩极不合时宜的搅扰。这位是卡马尼亚克先生，警务部门的一位官员。他说，据密报，大批走私的英国货和其他货物散匿在本乡一带，其中一部分就藏在您府上。我冒昧地以我所知向他担保，这情报再虚假不过；还说您必定乐于随时把府上每一间房、每一格小间、每一口橱柜都敞开任他查验。」
 
-"圣阿利尔伯爵会原谅我的，"卡马尼亚克答道，语气有点干巴巴，"我的指令不许我透露这一层；至于我奉命作全面搜查这一点，这张搜查状足以让伯爵先生知悉了。"
+「那是自然，」伯爵叫道，嗓音硬气，脸色却白得很。「谢谢你，我的好朋友，替我抢先说了。只要他肯行好告诉我，他究竟来搜的是什么具体的走私货，我马上就把宅子和钥匙都交由他查个遍。」
 
-"卡马尼亚克先生，我可否指望，"普拉纳尔插话道，"您允许圣阿利尔伯爵送一送他亲人的葬礼——他就在这里躺着，如您所见——"（他指了指棺材上的铭牌）"——为送他去拉雪兹神父公墓，一辆灵车此刻正在门口候着。"
+「圣阿利尔伯爵会原谅我的，」卡马尼亚克答道，语气有点干巴巴，「我的指令不许我透露这一层；至于我奉命作全面搜查这一点，这张搜查状足以让伯爵先生知悉了。」
+
+「卡马尼亚克先生，我可否指望，」普拉纳尔插话道，「您允许圣阿利尔伯爵送一送他亲人的葬礼——他就在这里躺着，如您所见——」（他指了指棺材上的铭牌）「——为送他去拉雪兹神父公墓，一辆灵车此刻正在门口候着。」
 
 ===Original===
 “That, I regret to say, I cannot permit. My instructions are precise; but the delay, I trust, will be but trifling. Monsieur le Comte will not suppose for a moment that I suspect him; but we have a duty to perform, and I must act as if I did. When I am ordered to search, I search; things are sometimes hid in such *bizarre* places. I can’t say, for instance, what that coffin may contain.”
@@ -4738,23 +4779,24 @@ The Count stole a quick glance at Planard.
 “Of course—of course; instantly—perfectly. What! Pierre de St. Amand? Not know him at a glance? No, no, poor fellow, I know him too well for that.”
 
 ===Chinese===
-"那个嘛，很遗憾，我不能允许。我的指令一清二楚；不过耽搁，我相信只是片刻的事。伯爵先生千万不要以为我怀疑他；但我们有职责在身，我行事就只得装作怀疑。奉命搜查，我就搜查；东西有时藏在些古怪（bizarre）得出奇的地方。比如说，那口棺材里装着什么，我就说不好。"
 
-"我亲人的遗体，皮埃尔·德·圣阿芒先生，"伯爵居高临下地答道。
+「那个嘛，很遗憾，我不能允许。我的指令一清二楚；不过耽搁，我相信只是片刻的事。伯爵先生千万不要以为我怀疑他；但我们有职责在身，我行事就只得装作怀疑。奉命搜查，我就搜查；东西有时藏在些古怪（bizarre）得出奇的地方。比如说，那口棺材里装着什么，我就说不好。」
 
-"哦！那么您见过他了？"
+「我亲人的遗体，皮埃尔·德·圣阿芒先生，」伯爵居高临下地答道。
 
-"见过？常见，太常见了！"伯爵显然颇为动情。
+「哦！那么您见过他了？」
 
-"我是说遗体？"
+「见过？常见，太常见了！」伯爵显然颇为动情。
+
+「我是说遗体？」
 
 伯爵飞快地瞟了普拉纳尔一眼。
 
-"没——没有，先生——就是说，只见过一小会儿。"又飞快地瞟了普拉纳尔一眼。
+「没——没有，先生——就是说，只见过一小会儿。」又飞快地瞟了普拉纳尔一眼。
 
-"不过我想，要认出他来，这点时间总还是够的吧？"那位先生旁敲侧击道。
+「不过我想，要认出他来，这点时间总还是够的吧？」那位先生旁敲侧击道。
 
-"当然——当然；一眼便认得——认得真切。什么话！皮埃尔·德·圣阿芒？看了一眼还认不出？不，不，可怜的人，我同他太熟了，不会认不出。"
+「当然——当然；一眼便认得——认得真切。什么话！皮埃尔·德·圣阿芒？看了一眼还认不出？不，不，可怜的人，我同他太熟了，不会认不出。」
 
 ===Original===
 “The things I am in search of,” said Monsieur Carmaignac, “would fit in a narrow compass—servants are so ingenious sometimes. Let us raise the lid.”
@@ -4772,19 +4814,20 @@ The Count stole a quick glance at Planard.
 “Of course Monsieur le Comte believes all that; but he does not know so well as I the legerdemain in use among servants, who are accustomed to smuggling. Here, Philippe, you must take off the lid of that coffin.”
 
 ===Chinese===
-"我要找的东西，"卡马尼亚克先生说，"占地很小——仆人们有时手巧得很。咱们把棺盖掀开吧。"
 
-"恕难从命，先生，"伯爵斩钉截铁地说，抢步到棺材边上，伸出一条手臂横在棺上，"我不能容许那般羞辱——那般亵渎。"
+「我要找的东西，」卡马尼亚克先生说，「占地很小——仆人们有时手巧得很。咱们把棺盖掀开吧。」
 
-"不会有任何亵渎的，先生——不过是掀一掀盖子；您可以留在房里。倘若结果如我们所愿，您还能有幸再看一眼您亲爱的亲人——真正是最后一眼。"
+「恕难从命，先生，」伯爵斩钉截铁地说，抢步到棺材边上，伸出一条手臂横在棺上，「我不能容许那般羞辱——那般亵渎。」
 
-"可是，先生，我不能。"
+「不会有任何亵渎的，先生——不过是掀一掀盖子；您可以留在房里。倘若结果如我们所愿，您还能有幸再看一眼您亲爱的亲人——真正是最后一眼。」
 
-"可是，先生，我必须。"
+「可是，先生，我不能。」
 
-"再说，那家伙——螺丝刀——拧最后一颗螺丝的时候断掉了；我以我神圣的名誉担保，这棺材里除了遗体，什么也没有。"
+「可是，先生，我必须。」
 
-"伯爵先生自然信得过这一切；只是他不像我这样深知那些惯于走私的仆人们惯用的戏法。菲利普，来，你把那口棺材的盖子卸下来。"
+「再说，那家伙——螺丝刀——拧最后一颗螺丝的时候断掉了；我以我神圣的名誉担保，这棺材里除了遗体，什么也没有。」
+
+「伯爵先生自然信得过这一切；只是他不像我这样深知那些惯于走私的仆人们惯用的戏法。菲利普，来，你把那口棺材的盖子卸下来。」
 
 ===Original===
 The Count protested; but Philippe—a man with a bald head, and a smirched face, looking like a working blacksmith—placed on the floor a leather bag of tools, from which, having looked at the coffin, and picked with his nail at the screw-heads, he selected a turnscrew, and, with a few deft twirls at each of the screws, they stood up like little rows of mushrooms, and the lid was raised. I saw the light, of which I thought I had seen my last, once more; but the axis of vision remained fixed. As I was reduced to the cataleptic state in a position nearly perpendicular, I continued looking straight before me, and thus my gaze was now fixed upon the ceiling. I saw the face of Carmaignac leaning over me with a curious frown. It seemed to me that there was no recognition in his eyes. Oh, heaven! that I could have uttered were it but one cry! I saw the dark, mean mask of the little Count staring down at me from the other side; the face of the pseudo-marquis also peering at me, but not so full in the line of vision; there were other faces also.
@@ -4792,9 +4835,10 @@ The Count protested; but Philippe—a man with a bald head, and a smirched face,
 “I see, I see,” said Carmaignac, withdrawing. “Nothing of the kind there.”
 
 ===Chinese===
+
 伯爵还在抗议；可是菲利普——一个秃头、花脸、模样像个打铁匠的人——把一只皮革工具袋放在地上，看了看棺材，用指甲剔了剔螺头，从中挑出一把螺丝刀，对着每颗螺丝利落地拧了几转，螺丝便像一排排小蘑菇般立了起来，棺盖掀开了。我又见到了光——我原以为已与它永诀的光；可视线仍僵直不动。因为我陷入僵住状态时，身子近乎笔直，我便一直径直望着前方；于是一躺进棺材，目光便落在了天花板上。我看见卡马尼亚克的脸俯视着我，眉头好奇地皱着。我看他眼里似乎没有认出谁来。哦，上天！哪怕能喊出一声也好啊！我看见小个子伯爵那张阴沉猥琐的假面，从另一侧死死盯着我；那位假侯爵的脸也探过来端详我，只是不那么正对视线；此外还有别的面孔。
 
-"看见了，看见了，"卡马尼亚克一面退开一面说，"那里头没有这类东西。"
+「看见了，看见了，」卡马尼亚克一面退开一面说，「那里头没有这类东西。」
 
 ===Original===
 “You will be good enough to direct your man to readjust the lid of the coffin, and to fix the screws,” said the Count, taking courage; “and—and—really the funeral *must* proceed. It is not fair to the people who have but moderate fees for night-work, to keep them hour after hour beyond the time.”
@@ -4814,21 +4858,22 @@ He pointed direct at the press, in which the clothes had just been locked up.
 “If you have not got it about you, it is quite unnecessary. Philippe, try your skeleton-keys with that press. I want it opened. Whose clothes are these?” inquired Carmaignac when, the press having been opened, he took out the suit that had been placed there scarcely two minutes since.
 
 ===Chinese===
-"有劳您吩咐您的人，把棺盖重新盖好，把螺丝拧上，"伯爵壮起胆子说，"还有——还有——葬礼实在必须进行了。人家夜里当差挣的不过区区几文，把他们一个钟头一个钟头地拖过时辰，太不公平了。"
 
-"圣阿利尔伯爵，再过几分钟您就走。棺材的事，我马上吩咐。"
+「有劳您吩咐您的人，把棺盖重新盖好，把螺丝拧上，」伯爵壮起胆子说，「还有——还有——葬礼实在必须进行了。人家夜里当差挣的不过区区几文，把他们一个钟头一个钟头地拖过时辰，太不公平了。」
+
+「圣阿利尔伯爵，再过几分钟您就走。棺材的事，我马上吩咐。」
 
 伯爵朝门口望去，看见一名宪兵；房间里还有两三名同样庄重魁伟的宪兵。伯爵烦躁难安；这局面越来越叫人受不住了。
 
-"既然这位先生对我送亲人下葬诸多为难，那就请你，普拉纳尔，代我随灵车走一趟吧。"
+「既然这位先生对我送亲人下葬诸多为难，那就请你，普拉纳尔，代我随灵车走一趟吧。」
 
-"再过几分钟，"那个不可救药的卡马尼亚克答道，"我得先劳驾您交出开那口柜子的钥匙。"
+「再过几分钟，」那个不可救药的卡马尼亚克答道，「我得先劳驾您交出开那口柜子的钥匙。」
 
 他直指着那口柜子——我的衣裳刚被锁进去的那口。
 
-"我——我没有异议，"伯爵说，"当然没有；只是那些柜子多年没动用了。我吩咐人去找钥匙。"
+「我——我没有异议，」伯爵说，「当然没有；只是那些柜子多年没动用了。我吩咐人去找钥匙。」
 
-"您若没随身带着，那大可不必。菲利普，拿你的万能钥匙开那口柜子。我要它打开。这是谁的衣服？"柜门一开，卡马尼亚克取出那套放进去还不到两分钟的衣裳，问道。
+「您若没随身带着，那大可不必。菲利普，拿你的万能钥匙开那口柜子。我要它打开。这是谁的衣服？」柜门一开，卡马尼亚克取出那套放进去还不到两分钟的衣裳，问道。
 
 ===Original===
 “I can’t say,” answered the Count. “I know nothing of the contents of that press. A roguish servant, named Lablais, whom I dismissed about a year ago, had the key. I have not seen it open for ten years or more. The clothes are probably his.
@@ -4840,13 +4885,14 @@ He pointed direct at the press, in which the clothes had just been locked up.
 “It strikes me that he possibly stole these clothes,” continued Carmaignac, “from the man in the coffin, who, in that case, would be Monsieur Beckett, and not Monsieur de St. Amand. For, wonderful to relate, Monsieur, the watch is still going! That man in the coffin, I believe, is not dead, but simply drugged. And for having robbed and intended to murder him, I arrest you, Nicolas de la Marque, Count de St. Alyre.”
 
 ===Chinese===
-"我说不上，"伯爵答道，"那口柜子里有什么我一概不知。有个刁滑的仆人，名叫拉布莱，约一年前被我辞退了，钥匙在他手里。我有十年开外没见这柜子开过。这衣裳多半是他的。"
 
-"这儿有名片，瞧，还有一条做了记号的手帕——上面绣着'R. B.'。他准是偷自一个姓贝克特的人——R. 贝克特。名片上写着：'贝克特先生，伯克利广场'；乖乖！还有一块怀表和一串图章；其中一枚上就刻着'R. B.'的起首字母。那个仆人拉布莱，一定是个彻头彻尾的惯贼！"
+「我说不上，」伯爵答道，「那口柜子里有什么我一概不知。有个刁滑的仆人，名叫拉布莱，约一年前被我辞退了，钥匙在他手里。我有十年开外没见这柜子开过。这衣裳多半是他的。」
 
-"他正是；您说得对，先生。"
+「这儿有名片，瞧，还有一条做了记号的手帕——上面绣着『R. B.』。他准是偷自一个姓贝克特的人——R. 贝克特。名片上写着：『贝克特先生，伯克利广场』；乖乖！还有一块怀表和一串图章；其中一枚上就刻着『R. B.』的起首字母。那个仆人拉布莱，一定是个彻头彻尾的惯贼！」
 
-"依我看，这些衣裳，他多半是偷自棺材里的那位，"卡马尼亚克继续道，"果真如此，那人便是贝克特先生，而不是德·圣阿芒先生了。因为，说来奇怪，先生，这块表还在走呢！棺材里那个人，我相信并没有死，只是被下了药。而您，因抢劫了他并图谋害他性命，我逮捕您，尼古拉·德·拉马尔克，圣阿利尔伯爵。"
+「他正是；您说得对，先生。」
+
+「依我看，这些衣裳，他多半是偷自棺材里的那位，」卡马尼亚克继续道，「果真如此，那人便是贝克特先生，而不是德·圣阿芒先生了。因为，说来奇怪，先生，这块表还在走呢！棺材里那个人，我相信并没有死，只是被下了药。而您，因抢劫了他并图谋害他性命，我逮捕您，尼古拉·德·拉马尔克，圣阿利尔伯爵。」
 
 ===Original===
 In another moment the old villain was a prisoner. I heard his discordant voice break quaveringly into sudden vehemence and volubility; now croaking—now shrieking, as he oscillated between protests, threats, and impious appeals to the God who will “judge the secrets of men!” And thus lying and raving, he was removed from the room, and placed in the same coach with his beautiful and abandoned accomplice, already arrested; and, with two gendarmes sitting beside them, they were immediately driving at a rapid pace towards the Conciergerie.
@@ -4938,7 +4984,8 @@ I divided the remainder of the summer and autumn between Switzerland and Italy.
 As the well-worn phrase goes, I was a sadder if not a wiser man. A great deal of the horrible impression left upon my mind was due, of course, to the mere action of nerves and brain. But serious feelings of another and deeper kind remained. My after life was ultimately formed by the shock I had then received. Those impressions led me—but not till after many years—to happier though not less serious thoughts; and I have deep reason to be thankful to the all-merciful Ruler of events, for an early and terrible lesson in the ways of sin.
 
 ===Chinese===
-在我那难忘的夜车赴巴黎途中，在车厢里翻检我文件的，正是她——化装得妙极了。凡尔赛舞会上轿辇里那位解语的神巫，也是她扮的。就我受那场精心设计的迷局影响而言，其用意是重新点燃我的兴致——他们担心，我对那位美丽伯爵夫人的兴趣也许会冷却。这套把戏对其他预定的受害人也自有其算计和效用；不过那些人眼下不必多讲。引进一具真正的尸体——从一个给巴黎的解剖学家们供货的人那里弄来的——并无真正的风险，反倒加深了神秘，让那位先知在城里的闲谈中、在他接见过的那些傻子们的脑海里，一直活灵活现。
+
+在我那难忘的夜车赴巴黎途中，在车厢里翻检我文件的，正是她——化装得妙极了。凡尔赛舞会上轿辇旁那位解语的魔术师，也是她扮的。就我受那场精心设计的迷局影响而言，其用意是重新点燃我的兴致——他们担心，我对那位美丽伯爵夫人的兴趣也许会冷却。这套把戏对其他预定的受害人也自有其算计和效用；不过那些人眼下不必多讲。引进一具真正的尸体——从一个给巴黎的解剖学家们供货的人那里弄来的——并无真正的风险，反倒加深了神秘，让那位先知在城里的闲谈中、在他接见过的那些傻子们的脑海里，一直活灵活现。
 
 那年夏天剩下的时光和秋天，我一半在瑞士，一半在意大利度过。
 

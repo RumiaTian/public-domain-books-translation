@@ -190,11 +190,11 @@ Christine could only cling weeping to Dennis.
 当这最凶险的时刻终于熬过去后，丹尼斯站在身畔湖水冷浪拍打之中，头顶依旧火浪翻涌，竟放开洪亮清越的嗓音高唱起来：
 
 > “耶稣，我灵魂的爱主，
->
+
 > 求容我飞入你怀中，
->
+
 > 任惊涛在我身旁翻卷，
->
+
 > 任狂飙依旧正汹涌。”
 
 一个接一个的声音汇了进来，有的高亢浑厚，有的却微弱战栗——那是吓破了胆的可怜女人们，在绝境苦痛之中向那似乎唯一能施以援手的神明发出的凄切呼求。这般优美的词句，从未曾以如此死心塌地、动人心魄的虔信唱响过。那甜美柔婉的旋律压过了烈焰的咆哮与巨浪的轰鸣，在天地间久久回荡。
@@ -313,7 +313,7 @@ Dennis found the mother of the child and gave it to her; and then causing Christ
 
 “可您的力量只是凡人有限之力，而您口中的上帝却是无所不能的呀。”
 
-“正是如此，然而上帝的旨意与安排，便是不违逆我们的自由意志来拯救我们。祂按着自己的形象造了我们，赋予我们理性、良知，以及在善恶之间自行抉择的意志。自始至终，祂都在向人身上的这些崇高秉赋发出呼召。祂赐予我们一颗心，又借着向我们显明祂的慈爱来赢取这颗心。不仅如此，祂运行在世间的圣灵，更以千般真理形式不断劝勉感化，使我们甘心乐意成为祂真正的儿女。所以您看，上帝既不会像打捞浮木那样把我们一把抓起，也不会像历史上那些妄图凭武力征服世界的暴君一般，把不甘屈服的俘虏绑在战车轮后强行拖走。上帝所要凭藉征服世界的，乃是真理的大能，乃是爱的大能。”
+“正是如此，然而上帝的旨意与安排，便是不违逆我们的自由意志来拯救我们。祂按着自己的形象造了我们，赋予我们理性、良知，以及在善恶之间自行抉择的意志。自始至终，祂都在向人身上的这些崇高秉赋发出呼召。祂赐予我们一颗心，又借着向我们显明祂的慈爱来赢取这颗心。不仅如此，祂运行在世间的圣灵，更以千般真理形式不断劝勉感化，使我们甘心乐意成为祂真正的儿女。所以您看，上帝既不会像打捞浮木那样把我们一把抓起，也不会像历史上那些妄图凭武力征服世界的暴君一般，把不甘屈服的俘虏绑在战车轮后强行拖走。上帝所要凭借征服世界的，乃是真理的大能，乃是爱的大能。”
 
 ===Original===
 Christine was hanging with the most eager interest on his words. Suddenly his eyes, which had expressed such a kindly and almost tender interest in her, blazed with indignation, and he darted up the beach. Turning around she saw, at some little distance, a young woman most scantily clad, clinging desperately to a bundle which a large, coarse man was trying to wrench from her. The wretch, finding that he could not loosen her hold, struck her in the face with such force that she fell stunned upon the ground, and the bundle flew out of her hand. He eagerly snatched it up, believing it to contain jewelry. Before he could escape he was confronted by an unexpected enemy. But Dennis was in a passion, and withal weak and exhausted, while his adversary was cool, and an adept in the pugilistic art. The two men fought savagely, and Christine, forgetting herself in her instinctive desire to help Dennis, was rushing to his side, crying, “If there is a man here worthy of the name, let him strike for the right!” but before she and others could reach the combatants the thief had planted his fist on Dennis’s temple. Though the latter partially parried the blow, it fell with such force as to extend him senseless on the earth. The villain, with a shout of derision, snatched up the bundle and dashed off apparently toward the fire. There was but a feeble attempt made to follow him. Few understood the case, and indeed scenes of violence and terror had become so common that the majority had grown apathetic, save in respect to their personal well-being.

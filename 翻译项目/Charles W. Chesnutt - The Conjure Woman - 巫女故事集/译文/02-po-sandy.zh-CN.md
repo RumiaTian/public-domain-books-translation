@@ -78,7 +78,8 @@ One morning old Julius McAdoo, our colored coachman, harnessed the gray mare to 
 “‘I’m gittin’ monst’us ti’ed er dish yer gwine roun’ so much. Here I is lent ter Mars Jeems dis mont’, en I got ter do so-en-so; en ter Mars Archie de nex’ mont’, en I got ter do so-en-so; den I got ter go ter Miss Jinnie’s: en hit’s Sandy dis en Sandy dat, en Sandy yer en Sandy dere, tel it ’pears ter me I ain’ got no home, ner no marster, ner no mistiss, ner no nuffin. I can’t eben keep a wife: my yuther ole ’oman wuz sol’ away widout my gittin’ a chance fer ter tell her good-by; en now I got ter go off en leab you, Tenie, en I dunno whe’r I’m eber gwine ter see you ag’in er no. I wisht I wuz a tree, er a stump, er a rock, er sump’n w’at could stay on de plantation fer a w’ile.’
 
 ===Chinese===
-「『俺这么被支来支去，实在支得够了。这个月俺借在吉姆斯老爷（Mars Jeems）家，叫俺干这干那；下个月到阿奇老爷（Mars Archie）家，又叫俺干这干那；然后还得去金妮小姐（Miss Jinnie）家：成天桑迪长、桑迪短，桑迪在这儿、桑迪在那儿，闹得俺觉着自己没家、没主人、没主母，什么都没有。俺连个媳妇都留不住：先前那个老婆被人卖掉，俺连道声再会的工夫都没捞着；如今俺又要撇下你走了，蒂妮，这一去还不知能不能再见着你的面。俺巴不得自己是棵树、是个树墩、是块石头，随便什么能在这庄园上待一阵子的东西才好。』
+
+「『俺这么被支来支去，实在支得够了。这个月俺借在詹姆斯老爷（Mars Jeems）家，叫俺干这干那；下个月到阿奇老爷（Mars Archie）家，又叫俺干这干那；然后还得去金妮小姐（Miss Jinnie）家：成天桑迪长、桑迪短，桑迪在这儿、桑迪在那儿，闹得俺觉着自己没家、没主人、没主母，什么都没有。俺连个媳妇都留不住：先前那个老婆被人卖掉，俺连道声再会的工夫都没捞着；如今俺又要撇下你走了，蒂妮，这一去还不知能不能再见着你的面。俺巴不得自己是棵树、是个树墩、是块石头，随便什么能在这庄园上待一阵子的东西才好。』
 
 ===Original===
 “Atter Sandy got thoo talkin’, Tenie didn’ say naer word, but des sot dere by de fier, studyin’ en studyin’. Bimeby she up ’n’ says:—

@@ -12,7 +12,7 @@ The old basket-maker was the most unpopular man in Flat Creek district. He had t
 
 这位老编篮匠是弗拉特溪学区最不得人心的人。他有两大毛病。一是每隔三个月，总要到克利夫蒂去「放纵一回」。二是他讲真话讲得毫无顾忌。一个惯说直话的人，在弗拉特溪招人嫌的程度，不亚于在帝国、公社或共和国治下的法国，也几乎不亚于在美国任何文雅社区。住在玻璃房子里的人，最怕的就是扔石头的人。而老编篮匠无亲无故，正是个好替罪羊。把他赶走，皮特·琼斯既除掉了一个危险的邻居，又能把众人的注意从自己身上引开。编篮匠眼下的罪名是：他偏偏看见了太多不该看见的事。
 
-「哈特索克先生，」上了大路，巴德说，「你顶好径直回治安官家去。因为要是这道闪电再劈第二回，可就要劈到你跟前了。你可别让人瞧见跟俺们在一块儿。你是打哪边来的，肖基？」
+「哈茨克先生，」上了大路，巴德说，「你顶好径直回治安官家去。因为要是这道闪电再劈第二回，可就要劈到你跟前了。你可别让人瞧见跟俺们在一块儿。你是打哪边来的，肖基？」
 
 ===Original===
 “Why, I tried to come down the holler, but I met Jones right by the big road, and he sweared at me and said he’d kill me ef I didn’t go back and stay. And so I went back to the house and then slipped out through the graveyard. You see I was bound to come ef I got skinned. For Mr. Pearson’s, stuck to me and I mean to stick to him, you see.”
@@ -26,7 +26,7 @@ Bud led Shocky through the graveyard. But when they reached the forest path from
 
 巴德领着肖基穿过墓地。可走到从墓地伸出去的林间小径时，他寻思着，照他自己的说法，还是别过早「亮出底牌」为好。
 
-「听我说，肖基，」他说，「你先跑到前头去，告诉那老头儿，俺要他马上到岩中泉（Spring-in-rock）底下见俺。俺就跟在你后头不远。要是有人想欺负你，你就放开嗓子嚎一嗓子，俺立马就到。」
+「听我说，肖基，」他说，「你先跑到前头去，告诉那老头儿，俺要他马上到石中泉（Spring-in-rock）底下见俺。俺就跟在你后头不远。要是有人想欺负你，你就放开嗓子嚎一嗓子，俺立马就到。」
 
 ===Original===
 When Ralph left the schoolhouse he felt mean. There were Bud and Shocky gone on an errand of mercy, and he, the truant member of the Church of the Best Licks, was not with them. The more he thought of it the more he seemed to be a coward, and the more he despised himself; so, yielding as usual to the first brave impulse, he leaped nimbly over the fence and started briskly through the forest in a direction intersecting the path on which were Bud and Shocky. He came in sight just in time to see the first conflict of the Church in the Wilderness with her foes.
@@ -82,6 +82,6 @@ While Ralph examined Bud’s disabled left arm Pete picked himself up slowly, an
 Gideon did not feel any more honest pleasure in chastising the Midianites than did Bud in sending Pete Jones away purty consid’able shuck up like.
 
 ===Chinese===
-「不碍事；俺那一阵子，可是替*祂*出了俺最卖力气的劲儿，哈特索克先生。」拉尔夫想到这话，微微打了个寒噤；不过，既然把琼斯打倒本来就是应该的，巴德「甘心乐意，像是给主做的」去干，又何尝不可呢？
+「不碍事；俺那一阵子，可是替*祂*出了俺最卖力气的劲儿，哈茨克先生。」拉尔夫想到这话，微微打了个寒噤；不过，既然把琼斯打倒本来就是应该的，巴德「甘心乐意，像是给主做的」去干，又何尝不可呢？
 
 基甸惩治米甸人时感到的那种问心无愧的快意，比起巴德送走那个震得相当够呛的皮特·琼斯时感到的，也高不到哪里去。

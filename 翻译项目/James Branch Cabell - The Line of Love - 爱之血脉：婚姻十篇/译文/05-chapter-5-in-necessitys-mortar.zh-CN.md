@@ -11,12 +11,8 @@ Qui toi, François, crie et nomme meurtrière.”
 ===Chinese===
 1455年6月5日——1462年8月4日
 
-（古法语）
-“Fortune fuz par clercs jadis nominée,
-Qui toi, François, crie et nomme meurtrière.”
-（意译）
-「命运女神昔日曾被学子们如此命名；
-如今她向你，弗朗索瓦，高声呼号，指你是凶手。」
+「*Fortune fuz par clercs jadis nominée,*（古法语：命运女神昔日曾被学子们如此命名；）
+*Qui toi, François, crie et nomme meurtrière.*」（如今她向你，弗朗索瓦，高声呼号，指你是凶手。）
 
 ===Original===
 So it came about that Adelais went into France with the great-grandson of Tiburce d’Arnaye: and Fulke, they say, made her a very fair husband. But he had not, of course, much time for lovemaking.
@@ -40,7 +36,7 @@ Now you may learn how Noël d’Arnaye came to be immortalized by a legacy of tw
 
 ### I / I
 
-“Bon Bec de Paris” / 「巴黎巧嘴」
+#### “Bon Bec de Paris” / 「巴黎巧嘴」
 
 ===Original===
 There went about the Rue Saint Jacques a notable shaking of heads on the day that Catherine de Vaucelles was betrothed to François de Montcorbier.
@@ -64,7 +60,7 @@ This was on the day of the *Fête-Dieu*. It was on this day that Noël d’Arnay
 
 ### II / II
 
-“Deux estions, et n’avions qu’ung Cueur” / 「我们本是两个人，却只共一颗心」
+#### “Deux estions, et n’avions qu’ung Cueur” / 「我们本是两个人，却只共一颗心」
 
 ===Original===
 It verged upon nine in the evening—a late hour in those days—when François climbed the wall of Jehan de Vaucelles’ garden.
@@ -302,13 +298,13 @@ Fate grinned and went on with her weaving.
 
 ### III / III
 
-“Et Ysabeau, Qui Dit: Enné!” / 「还有伊莎博，她喊：哼！」
+#### “Et Ysabeau, Qui Dit: Enné!” / 「还有伊莎博，她喊：哼！」
 
 ===Original===
 Somewhat later François came down the deserted street, treading on air. It was a bland summer night, windless, moon-washed, odorous with garden-scents; the moon, nearing its full, was a silver egg set on end—(“Leda-hatched,” he termed it; “one may look for the advent of Queen Heleine ere dawn”); and the sky he likened to blue velvet studded with the gilt nailheads of a seraphic upholsterer. François was a poet, but a civic poet; then, as always, he pilfered his similes from shopwindows.
 
 ===Chinese===
-后来不多时，弗朗索瓦走下空无一人的长街，脚下像踩着云。这是一个温和的夏夜，无风，月光如洗，满溢着园圃的芬芳；月亮将近圆满，是一枚竖立着的银蛋——（「勒达（Leda）孵出来的，」他如此形容；「天亮之前，且等着海伦王后（Queen Heleine）光降吧」）；天空呢，他比作蓝丝绒，上头钉着某位天使级装潢匠的镀金圆钉。弗朗索瓦是个诗人，却是个市井诗人；那时一如往常，他的譬喻都是从铺面橱窗里顺手牵来的。
+后来不多时，弗朗索瓦走下空无一人的长街，脚下像踩着云。这是一个温和的夏夜，无风，月光如洗，满溢着园圃的芬芳；月亮将近圆满，是一枚竖立着的银蛋——（「勒达（Leda）孵出来的，」他如此形容；「天亮之前，且等着海莱娜王后（Queen Heleine）光降吧」）；天空呢，他比作蓝丝绒，上头钉着某位天使级装潢匠的镀金圆钉。弗朗索瓦是个诗人，却是个市井诗人；那时一如往常，他的譬喻都是从铺面橱窗里顺手牵来的。
 
 ===Original===
 But the heart of François was pure magnanimity, the heels of François were mercury, as he tripped past the church of Saint Benoit-le-Bétourné, stark snow and ink in the moonlight. Then with a jerk François paused.
@@ -426,7 +422,7 @@ Fate grinned and went on with her weaving.
 
 ### IV / IV
 
-“Necessité Faict Gens Mesprende” / 「困迫使人行差踏错」
+#### “Necessité Faict Gens Mesprende” / 「困迫使人行差踏错」
 
 ===Original===
 The Rue Saint Jacques had toothsome sauce for its breakfast. The quarter smacked stiff lips over the news, as it pictured François de Montcorbier dangling from Montfaucon. “Horrible!” said the Rue Saint Jacques, and drew a moral of suitably pious flavor.
@@ -474,7 +470,7 @@ The two young men were at Saint Pourçain-en-Bourbonnais, where René had kinsme
 ===Chinese===
 弗朗索瓦和勒内已经逃得无影无踪。「走了倒干净。」圣雅克街说。可蒙科尔比耶仍被传唤到夏特莱法院，为菲利普·塞尔莫瓦斯之死对簿公堂；因他缺席未到，随后被判驱逐出王国。
 
-两个年轻人躲在波旁奈的圣普尔桑（Saint Pourçain-en-Bourbonnais），勒内在那里有亲戚。弗朗索瓦化名德洛日（des Loges），在当地谋得一个教书先生的位子；可一听说塞尔莫瓦斯弥留之际为他洗清了全部分干系，弗朗索瓦便着手设法求得赦免。² 直到一月里，他才把赦免弄到手。
+两个年轻人躲在波旁奈的圣普尔桑（Saint Pourçain-en-Bourbonnais），勒内在那里有亲戚。弗朗索瓦化名德洛日（des Loges），在当地谋得一个教书先生的位子；可一听说塞尔莫瓦斯弥留之际为他洗清了全部干系，弗朗索瓦便着手设法求得赦免。 直到一月里，他才把赦免弄到手。
 
 ===Original===
 Meanwhile he had learned a deal of René’s way of living. “You are a thief,” François observed to Montigny the day the pardon came, “but you have played a kindly part by me. I think you are Dysmas, René, not Gestas. Heh, I throw no stones. You have stolen, but I have killed. Let us go to Paris, lad, and start afresh.”
@@ -498,7 +494,7 @@ Again Montigny grinned. “You think a great deal about blood nowadays,” he co
 
 ### V / V
 
-“Yeulx sans Pitié!” / 「无情的眼睛！」
+#### “Yeulx sans Pitié!” / 「无情的眼睛！」
 
 ===Original===
 There was a light crackling frost under foot the day that François came back to the Rue Saint Jacques. Upon this brisk, clear January day it was good to be home again, an excellent thing to be alive.
@@ -558,7 +554,7 @@ Yet he went to Jehan de Vaucelles’ home. “I will afford God one more chance 
 
 「滚！」神父怒喝；「滚，杀人犯！」
 
-弗朗索瓦的笑声，叫人不忍卒听。「我们活在怎样一个世道啊！」他嘻嘻笑道。「你把你的名字给了我，是我糟蹋了它？咦，神父大人，法利赛人大人，仔细着！Villon 在地道的法语里就是「流浪汉」（vagabond），给逐出家门的人做名字，再合适不过。上帝在上，我不久就要把这名字拖过法兰西的每一堆粪土。」
+弗朗索瓦的笑声，叫人不忍卒听。「我们活在怎样一个世道啊！」他嘻嘻笑道。「你把你的名字给了我，是我糟蹋了它？咦，神父大人，法利赛人大人，仔细着！*Villon* 在地道的法语里就是『流浪汉』（*vagabond*），给逐出家门的人做名字，再合适不过。上帝在上，我不久就要把这名字拖过法兰西的每一堆粪土。」
 
 可他还是去了让·德·沃塞勒家。「我且再给上帝一次机会，救一救我的灵魂。」弗朗索瓦说。
 
@@ -606,7 +602,7 @@ But the recruit raised a protesting hand. “No,” said he—“François Villo
 
 ### VI / VI
 
-“Volia l’Estat Divers d’entre Eulx” / 「这便是他们各自的下场」
+#### “Volia l’Estat Divers d’entre Eulx” / 「这便是他们各自的下场」
 
 ===Original===
 When the Dauphin came from Geneppe to be crowned King of France, there rode with him Noël d’Arnaye and Noël’s brother Raymond. And the longawaited news that Charles the Well-Served was at last servitor to Death, brought the exiled Louis posthaste to Paris, where the Rue Saint Jacques turned out full force to witness his triumphal entry. They expected, in those days, Saturnian doings of Louis XI, a recrudescence of the Golden Age; and when the new king began his reign by granting Noël a snug fief in Picardy, the Rue Saint Jacques applauded.

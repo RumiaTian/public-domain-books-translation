@@ -118,11 +118,12 @@ An olive-skinned woman in a transparent white uniform came into the reception ro
 “Doctor will see you now.”
 
 ===Chinese===
+
 “我——我真的非去不可吗？”
 
 “别犯傻了，玛丽。你跟我说了那些吓人的话，*当然*非去不可。”
 
-一个穿透明白色制服、橄榄色皮肤的女人走进接待室。
+一个身穿透明白色制服、橄榄色皮肤的女人走进接待室。
 
 “库伯勒。泽娜·库伯勒（Zena Cuberle）太太？”
 
@@ -140,6 +141,7 @@ A man who seemed in his middle twenties looked up from a desk. He smiled and ges
 “Doctor Hortel, I﻿—”
 
 ===Chinese===
+
 库伯勒太太牵起玛丽的手，两人跟着护士走下一条长廊。
 
 一个看上去二十五六岁的男人从写字台后抬起头来。他微微一笑，朝并排的两把椅子做了个手势。
@@ -147,8 +149,6 @@ A man who seemed in his middle twenties looked up from a desk. He smiled and ges
 “好——好。”
 
 “霍特尔医生（Dr. Hortel），我——”
-
----
 
 ===Original===
 The doctor snapped his fingers.
@@ -290,6 +290,7 @@ Mary nodded negatively.
 “See, doctor. What can it be?” Mrs. Cuberle rose and began to pace.
 
 ===Chinese===
+
 医生满腹狐疑地打量玛丽。
 
 “可这不可能！我从没听说过这种事。小姑娘，你是在开玩笑吧！”
@@ -297,8 +298,6 @@ Mary nodded negatively.
 玛丽摇了摇头。
 
 “您看，医生。这可到底是怎么回事？”库伯勒太太站起身，开始来回踱步。
-
----
 
 ===Original===
 The Doctor clucked his tongue and took from a small cupboard a black box covered with buttons and dials and wire.
@@ -340,6 +339,7 @@ Mary pushed her foot in a circle on the floor. When the doctor put his hands to 
 “I like it. It’s﻿—hard to explain, but it’s me and that’s what I like. Not the looks, maybe, but the *me*.”
 
 ===Chinese===
+
 又是测试。又是机器，又是阴性的结果。
 
 玛丽的脚在地板上画着圈。医生把双手搭上她的肩时，她愉快地抬起头来。
@@ -348,7 +348,7 @@ Mary pushed her foot in a circle on the floor. When the doctor put his hands to 
 
 “是的，先生。”
 
-“能问问为什么吗。”
+“能问问为什么吗？”
 
 “我喜欢它。这——很难解释，可它就是我，我就喜欢这一点。也许不是长相，而是这个*我*。”
 
@@ -482,13 +482,12 @@ The doctor turned and sat down in a large chair and folded his hands. Mary watch
 The man’s legs were being blown off again as they left the reception room.
 
 ===Chinese===
+
 医生转过身，在一张大椅子里坐下，交叠起双手。玛丽望着他，不明白这几句简单的话怎么就把一切改变了。而医生再没有从椅子里动过。
 
 “好吧！”库伯勒太太说着，快步走出了房间。
 
 她们离开接待室时，那个男人的双腿又一次被炸飞了。
-
----
 
 ===Original===
 Mary considered the reflection in the mirrored wall. She sat on the floor and looked at different angles of herself: profile, full-face, full length, naked, clothed. Then she took up the magazine and studied it. She sighed.
@@ -580,6 +579,7 @@ Mary stuck out her lower lip.
 “And that’s where you got this idiotic notion that you don’t want the Transformation, isn’t it? Of course it is. Well, we’ll see to that!”
 
 ===Chinese===
+
 玛丽噘起了下嘴唇。
 
 “一点儿意思都没有。全是讲大战啦、殖民啦。”
@@ -589,8 +589,6 @@ Mary stuck out her lower lip.
 “对。有意思。”
 
 “你就是从那儿得来这个蠢念头，说什么不要蜕变的，对不对？当然是了。好，这事我来解决！”
-
----
 
 ===Original===
 Mrs. Cuberle rose quickly and took the books from the corner and from the closet and filled her arms with them. She looked everywhere in the room and gathered the old rotten volumes.
@@ -684,9 +682,10 @@ Mrs. Cuberle put a satin handkerchief to her eyes and began to weep.
 A bulb flickered in the bathroom and Mrs. Cuberle walked uncertainly to the cabinet. She took out a little cardboard box.
 
 ===Chinese===
+
 “嗐，真是的，亲爱的。你*不是*长着眼睛吗。”
 
-“爸爸说，真正的美只是皮相。他说过好多这样的话，我读书的时候也有同感。我想我不过是长得不想跟别人一个模样，就这样。”不，不是这个。根本不是。
+“爸爸说，真正的美只是皮相。他说过好多这样的话，我读书的时候也有同感。我想我不过是不想长得跟别人一个模样，就这样。”不，不是这个。根本不是。
 
 “那个人对你的影响太深了。可你注意到没有，他自己倒做了*他*的蜕变！”
 
@@ -706,6 +705,7 @@ Mary nodded. That was another thing the books talked about, which the tapes did 
 “Yes, Mother.”
 
 ===Chinese===
+
 “该吃午饭了。”
 
 玛丽点点头。这是书里讲到、而录带里没有的另一件事。午饭在很久以前似乎是很特别的，至少是不一样的。书里讲到种种古怪的办法，把一堆东西放进嘴里，嚼这些东西。而且津津有味。古怪，却不知怎的美好。
@@ -713,8 +713,6 @@ Mary nodded. That was another thing the books talked about, which the tapes did 
 “你最好也准备准备上班去。”
 
 “是，妈妈。”
-
----
 
 ===Original===
 The office was quiet and without shadows. The walls gave off a steady luminescence, distributed the light evenly upon all the desks and tables. And it was neither hot nor cold.
@@ -730,7 +728,8 @@ Mary looked around.
 “Thank you, Mr. Willmes.”
 
 ===Chinese===
-办公室安静而无形影。墙面发出稳定的光，均匀地铺洒在所有的写字台和桌子上。屋里不冷也不热。
+
+办公室安静而没有阴影。墙面发出稳定的光，均匀地铺洒在所有的写字台和桌子上。屋里不冷也不热。
 
 玛丽紧握直尺，让笔沿着金属尺边毫不费力地滑下去。新画出的黑线细小而精确。她侧了侧头，把手边的说明与正在绘制的图纸核对。她注意到，那些美丽的人们比先前更偷偷摸摸地打量她，她一边画线一边琢磨这件事。
 
@@ -856,6 +855,7 @@ Mary walked back down the aisle, past the rows of desks. Past the men and women.
 She sat down again and took up her ruler and pen.
 
 ===Chinese===
+
 “不伤和气。”
 
 “那就这么定了。你的期限到三月。咱俩私下说说，我盼着到时候你能改了主意。”
@@ -863,8 +863,6 @@ She sat down again and took up her ruler and pen.
 玛丽顺着过道往回走，走过一排排的桌子。走过那些男人和女人。英俊的、模特般的男人和美丽的、完美的女人，完美，人人完美，人人一个模样。长得一模一样。
 
 她重新坐下，拿起直尺和笔。
-
----
 
 ===Original===
 Mary stepped into the elevator and descended several hundred feet. At the Second Level she pressed a button and the elevator stopped. The doors opened with another button and the doors to her Unit with still another.
@@ -958,6 +956,7 @@ She read until her eyes burned and her eyes burned until she could read no more.
 But the sleep was not peaceful.
 
 ===Chinese===
+
 玛丽任那页纸飘落到地上。她悄悄走向升降梯，把它定到第三层。升降梯一停，她哭着从里面跑出来，跑进自己的房间。
 
 她想着，记着，努力把一切理清、拼拢。爸爸说过，爷爷说过，书里也写着。是的，书里写着。
@@ -965,8 +964,6 @@ But the sleep was not peaceful.
 她一直读到双眼发烫，双眼烫得再也读不下去。然后，玛丽睡着了，轻轻的，不知不觉的，这是头一回。
 
 可这睡眠并不安宁。
-
----
 
 ===Original===
 “Ladies and gentlemen,” said the young-looking, well groomed man, “this problem does not resolve easily. Dr. Hortel here, testifies that Mary Cuberle is definitely not insane. Drs. Monagh, Prinn and Fedders all verify this judgment. Dr. Prinn asserts that the human organism is no longer so constructed as to create and sustain such an attitude through deliberate falsehood. Further, there is positively nothing in the structure of Mary Cuberle which might suggest difficulties in Transformation. There is evidence for all these statements. And yet we are faced with this refusal. What, may I ask, is to be done?”
@@ -1008,13 +1005,14 @@ The man in the high stool raised his hand. “None of that, now. We must conform
 The man shrugged his shoulders. “Very well, then. I have here a petition, signed by two thousand individuals and representing all the Stations of Earth. They have been made aware of all the facts and have submitted the petition voluntarily. It’s all so unusual and I’d hoped we wouldn’t have to﻿—but the petition urges drastic measures.”
 
 ===Chinese===
+
 美丽的人们望着玛丽，哄笑起来。有几个摇着头。
 
 那男人双手一摊。“小姑娘，你可知道自己惹出了多大的乱子？这些骚动，这些浪费的光阴？你完全明白自己干了什么吗？星际间的大事悬而未决，你却坐在那儿翻来覆去就一句话。你母亲的幸福对你难道毫无意义？”
 
 后排一个苗条柔韧的女人喊道：“我们要行动。*拿出*办法来！”
 
-高凳上的男人举起手。“别这样。我们必须依规矩来，哪怕这件事不同寻常。”他翻检桌上的一叠文件，俯身对一个金发壮汉耳语了几句，然后又转向玛丽。“孩子，最后一次。你改变主意吗？你接受蜕变吗？”
+高凳上的男人举起手。“别这样。我们必须照规矩来，哪怕这件事不同寻常。”他翻检桌上的一叠文件，俯身对一个金发壮汉耳语了几句，然后又转向玛丽。“孩子，最后一次。你改变主意吗？你接受蜕变吗？”
 
 “不。”
 
@@ -1082,11 +1080,12 @@ The mumbling began anew.
 And the voices cried “Yes” loudly until the man took up a pen and signed the papers on his desk.
 
 ===Chinese===
+
 “也许人家自己并不觉得自己丑呢。”
 
 窃窃私语重新响起。
 
-“那不是重点，”那人喊道。“你*必须*随大流！”
+“那不是重点，”那人喊道。“你*必须*顺从规矩！”
 
 众人的声音高喊着“对”，直到那人拿起笔，在桌上的文件上签了字。
 
@@ -1098,13 +1097,12 @@ Mrs. Cuberle patted Mary on the top of her head.
 “There, now!” she said, happily, “Everything will be all right now. You’ll see, Mary.”
 
 ===Chinese===
+
 欢呼，鼓掌，喊叫。
 
 库伯勒太太拍了拍玛丽的头顶。
 
 “这就对了！”她快活地说，“现在一切都会好起来的。你等着瞧，玛丽。”
-
----
 
 ===Original===
 The Transformation Parlor Covered the entire Level, sprawling with its departments. It was always filled and there was nothing to sign and no money to pay and people were always waiting in line.
@@ -1120,6 +1118,7 @@ Mary walked slowly, despite the prodding. In her eyes, in *her* eyes, was a moun
 The reason was becoming less vague; the fuzzed edges were falling away now. Through all the horrible months and all the horrible moments, the edges fell away. Now it was almost clear.
 
 ===Chinese===
+
 蜕变馆占据了整整一层，各部门铺展开去。这里总是人满为患，不用签字，不用付钱，人们永远排着队。
 
 可今天人们都退让开来。还有更多的人从门口向里张望，各个角落的录带机旁架着电视摄像机。馆里满满的，却不复往常的喧腾。
@@ -1130,7 +1129,7 @@ The reason was becoming less vague; the fuzzed edges were falling away now. Thro
 
 尽管有人催促，玛丽走得很慢。她的眼睛里，*她自己*的眼睛里，是愈积愈重的困惑；是茫茫无际的惊异。
 
-那个理由渐渐不那么模糊了；毛茸茸的边缘正在剥落。经过所有这些可怕的月份、所有可怕的时刻，边缘层层剥落。现在，它几乎清晰了。
+那个理由渐渐不那么模糊了；朦胧的边缘正在剥落。经过所有这些可怕的月份、所有可怕的时刻，边缘层层剥落。现在，它几乎清晰了。
 
 ===Original===
 She looked down at her own body, then at the walls which reflected it. Flesh of her flesh, bone of her bone, all hers, made by no one, built by herself or someone she did not know. Uneven kneecaps, making two grinning cherubs when they bent, and the old familiar rubbing together of fat inner thighs. Fat, unshapely, unsystematic Mary. But *Mary*.
@@ -1272,6 +1271,7 @@ The handsome man put his hands in his pockets.
 “I want me!” Mary cried. “Not that!” She pointed at the screen.
 
 ===Chinese===
+
 “都跟你说清楚了呀。”
 
 “不，不，是*我*，*我*怎么办！”
@@ -1279,8 +1279,6 @@ The handsome man put his hands in his pockets.
 “哦，你是说那些淘汰下来的东西。老规矩。具体我也不清楚。自有专人处理。”
 
 “我要我自己！”玛丽喊道。“不要那个！”她指着屏幕。
-
----
 
 ===Original===
 Her chair was wheeled into a semi-dark room. She was naked now, and the men lifted her to a table. The surface was like glass, black, filmed. A big machine hung above.
@@ -1294,9 +1292,10 @@ Mary began to cry above the hum of the mechanical things.
 The big machine hurtling downward.
 
 ===Chinese===
+
 她的椅子被推进一间半暗的房间。她此刻赤裸着，男人们把她抬上一张台子。台面如同黑色的玻璃，蒙着一层膜。一台大机器悬在上方。
 
-皮带。夹钳拉开、撑四肢。载着图像的屏幕推了进来。男人们和那女人，如今女人更多了。霍特尔医生坐在一角，翘着腿，摇着头。
+皮带。夹钳拉扯着、撑开四肢。载着图像的屏幕推了进来。男人们和那女人，如今女人更多了。霍特尔医生坐在一角，翘着腿，摇着头。
 
 玛丽在机械之物低沉的嗡嗡声中哭了起来。
 

@@ -253,13 +253,11 @@ Not even the fact that the elevator was not running could check his exhilarated 
 “Beamish!” he cried. “Hey, Beamish!”
 
 ===Chinese===
+
 有那么一阵子，双脚得到休息的狂喜占据了他的身心，把其余一切都排遣出去。接着，一个念头冒了上来——这念头若在今天早些时候驾到，本可替他省下一大笔气力。他猛然想起：那个遍寻不着的警察，他是在汉密尔顿·比米什的公寓里遇见的。顺着这条思路推到合乎逻辑的结论便是：普天之下，能告诉他那人下落的，唯有汉密尔顿·比米什一人。
 任何补药，无论多么风行、广告做得多么铺天盖地，都产生不了这般立竿见影的还魂之效。沃丁顿先生服此灵药之前与之后的判若两人，简直近乎魔法。前一瞬间，他还仰躺在长椅上，一副油尽灯枯的姿态，任哪个旁观者看了都会确信：对落到这般枯竭颓丧地步的人，唯一的办法就是通知市政当局，把他跟本地的其余垃圾一道扫走，送进垃圾焚化炉。可这会儿，他像甩斗篷似的甩掉了绝望，从椅子上一跃而起——那位旁观者还没来得及喊出一声“好家伙”，他已穿过整个广场，直奔谢里丹公寓而去了。
 连电梯停开也没能拦住他兴冲冲的脚步。他像只松鼠似的，一路蹿上楼梯，来到汉密尔顿·比米什的门前。
 “比米什！”他嚷道。“喂，比米什！”
-
-
----
 
 ===Original===
 Up on the roof, Officer Garroway started as a warhorse at the sound of the bugle. He knew that voice. And, if it should seem remarkable that he should have remembered it after so many days, having been in conversation with it but once, the explanation is that Mr. Waddington’s voice had certain tonal qualities that rendered it individual and distinctive. You might mistake it for a squeaking file, but you could not mistake it for the voice of anybody but Sigsbee H. Waddington.

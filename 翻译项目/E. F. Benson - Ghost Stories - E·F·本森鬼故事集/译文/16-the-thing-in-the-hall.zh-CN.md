@@ -330,7 +330,7 @@ Francis Assheton and Louis Fielder were up at Cambridge together, and there form
 “It was dawn, early and dusky when I got back to my house next door. Even as I went in something seemed to push by me, something soft and slimy. It could not be Louis’ imagination this time. Since then I have seen glimpses of it every evening. I am awakened at night by tappings, and in the shadows in the corner of my room there sits something more substantial than a shadow.”
 
 ===Chinese===
-我回到隔壁自家屋里时，天已破晓，是那种早而昏蒙的微光。就在我进门的当儿，似乎有什么东西从我身边挤了过去，又软又黏。这一回，总不可能是路易斯的想象了吧。从那以后，每天傍晚我都瞥见它的一斑半爪。夜里我常被一阵阵叩击声惊醒，而我屋里角落的阴影中，坐着一样比影子更具实感的东西。
+我回到隔壁自家屋里时，天已破晓，是那种早而昏蒙的微光。就在我进门的当儿，似乎有什么东西从我身边挤了过去，又软又黏。这一回，总不可能是路易斯的想象了吧。从那以后，每天傍晚我都瞥见它的一鳞半爪。夜里我常被一阵阵叩击声惊醒，而我屋里角落的阴影中，坐着一样比影子更具实感的东西。
 
 ===Original===
 Within an hour of my leaving Dr. Assheton, the quiet street was once more aroused by cries of terror and agony. He was already dead, and in no other manner than his friend, when they got into the house.

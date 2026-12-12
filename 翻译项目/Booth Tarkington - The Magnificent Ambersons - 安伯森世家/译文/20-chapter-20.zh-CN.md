@@ -152,13 +152,12 @@ But Fanny laughed good-naturedly, and was not offended. "It's more as if I expec
 And George indignantly supposed that she referred to the ordeal of Lucy's continued absence. During this period he successfully avoided contact with Lucy's father, though Eugene came frequently to the house, and spent several evenings with Isabel and Fanny; and sometimes persuaded them and the Major to go for an afternoon's motoring. He did not, however, come again to the Major's Sunday evening dinner, even when George Amberson returned. Sunday evening was the time, he explained, for going over the week's work with his factory managers.
 
 ===Chinese===
+
 “行，我不问了。可看老天爷份上，换个别人盯一阵子吧。拿女仆练练去！”
 
 “好啦，好啦，”范妮宽容地说，随后却存心叫自己的意思比哪一回都更加扑朔迷离：临走丢下最后一句时，她换上一副深深体恤的腔调——“难怪你这些天心神不宁，可怜的孩子！”
 
 乔治却满腔愤然，只当她说的是露西久出不归这场煎熬。这段日子，他成功地避开了跟露西父亲打照面，虽然尤金常来家里，跟伊莎贝尔和范妮一道度过了好几个晚上；有时还撺掇她们陪着少校，出去兜一下午汽车。不过，他再没来赴过少校星期天的晚宴，连乔治舅舅回来了也一样。星期天晚上，他解释说，是他跟厂里各位经理过一遍一星期工作的日子。
-
----
 
 ===Original===
 When Lucy came home the autumn was far enough advanced to smell of burning leaves, and for the annual editorials, in the papers, on the purple haze, the golden branches, the ruddy fruit, and the pleasure of long tramps in the brown forest. George had not heard of her arrival, and he met her, on the afternoon following that event, at the Sharons', where he had gone in the secret hope that he might hear something about her. Janie Sharon had just begun to tell him that she heard Lucy was expected home soon, after having "a perfectly gorgeous time"—information which George received with no responsive enthusiasm—when Lucy came demurely in, a proper little autumn figure in green and brown.

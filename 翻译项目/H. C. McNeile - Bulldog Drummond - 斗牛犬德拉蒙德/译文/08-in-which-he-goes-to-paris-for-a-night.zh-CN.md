@@ -88,7 +88,8 @@ The next moment the laugh froze on his lips. Standing by the skylight, with his 
 “Good morrow, Henry,” said Hugh quietly. “I wouldn’t fire if I were you. We are observed, as they say in melodrama. If you don’t believe me,” his voice grew a little tense, “just wait while I talk to Peterson, who is at present deep in converse with the village constable and several farm labourers.”
 
 ===Chinese===
-「早安，亨利，」休平静地说。「换了我，我可不开枪。咱们正被人瞧着呢，就像情节剧里常说的那样。你要不信，」他的声音微微发紧，「且等等，让我同彼得森讲句话——他这会儿正同村里的警员和几位庄稼汉谈得入巷。」
+
+「早安，亨利，」休平静地说。「换了我，我可不开枪。咱们正被人瞧着呢，就像情节剧里常说的那样。你要不信，」他的声音微微发紧，「且等等，让我同彼得森讲句话——他这会儿正同村里的警员和几位庄稼汉谈得入港。」
 
 ===Original===
 He saw doubt dawn in Lakington’s eyes, and instantly followed up his advantage.
@@ -546,7 +547,8 @@ Hugh examined the head on his glass with a professional eye before replying.
 “It sounds too easy,” remarked Hugh. “Have a look out of the window, Ted, and you’ll see a man frightfully busy doing nothing not far from the door. You will also see a racing-car just across the street. Put a wet compress on your head, and connect the two.”
 
 ===Chinese===
-「听着容易得太了，」休说。「往窗外瞧一眼，特德，你会看见一个人，在离门口不远的地方忙得不可开交——什么也没忙。你还会看见街对面正好停着一辆赛车。往头上敷块湿布，把这两件事联系联系。」
+
+「听着太容易了，」休说。「往窗外瞧一眼，特德，你会看见一个人，在离门口不远的地方忙得不可开交——什么也没忙。你还会看见街对面正好停着一辆赛车。往头上敷块湿布，把这两件事联系联系。」
 
 ===Original===
 A gloomy silence settled on the assembly, to be broken by Jerry Seymour suddenly waking up with a start.
@@ -654,7 +656,8 @@ He reached the door with a moment to spare, and Hugh came back laughing.
 “Which is where Ted comes in,” said Hugh affably. “Does not the *Stomachache* hold two?”
 
 ===Chinese===
-「这就轮到特德登场了，」休和颜悦色地说。*肚子疼号*不是能装两个吗？
+
+「这就轮到特德登场了，」休和颜悦色地说，「*肚子疼号*不是能装两个吗？」
 
 ===Original===
 “My dear man,” cried Jerningham, “I’m dining with a perfectly priceless she tonight!”

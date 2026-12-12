@@ -208,7 +208,7 @@ Then he stepped swiftly through the hall; a moment later they heard him throw up
 “Paulson is on duty,” said the investigator, returning. “He’ll be here in a jiffy.”
 
 ===Chinese===
-“这一拳真漂亮，彭，”他赞赏地说。“时机恰到好处，距离判断更是一流。”
+“这一拳真漂亮，佩恩，”他赞赏地说。“时机恰到好处，距离判断更是一流。”
 
 他把散落的文件塞进自己口袋，接着说：“看住他一会儿。”
 

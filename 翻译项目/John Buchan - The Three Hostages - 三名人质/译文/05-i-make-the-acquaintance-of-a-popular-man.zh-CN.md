@@ -45,7 +45,7 @@ Then he showed me specimens of their work. It was sheer unmitigated crime, a sor
 Their motive, as I have said, was gain but that was not the motive of the people they worked through. Their cleverness lay in the fact that they used the fanatics, the moral imbeciles as Macgillivray called them, whose key was a wild hatred of something or other, or a reasoned belief in anarchy. Behind the smug exploiters lay the whole dreary wastes of half-baked craziness. Macgillivray gave me examples of how they used these tools, the fellows who had no thought of profit, and were ready to sacrifice everything, including their lives, for a mad ideal. It was a masterpiece of cold-blooded, devilish ingenuity. Hideous, and yet comic too; for the spectacle of these feverish cranks toiling to create a new heaven and a new earth and thinking themselves the leaders of mankind, when they were dancing like puppets at the will of a few scoundrels engaged in the most ancient of pursuits, was an irony to make the gods laugh.
 
 ===Chinese===
-如我所说，他们的动机是逐利，但被他们借刀使的那些人却不是为这个。他们的高明之处在于，驱使的是狂热之徒——麦吉利夫雷管他们叫“道德白痴”——这些人身上有一把钥匙，或是狂乱的仇恨，或是经过一番推演的无政府主义信仰。在这些志得意满的剥削者背后，横亘着大片阴沉荒芜的夹生疯狂。麦吉利夫雷给我举了他们如何使用这些工具的例子：那些家伙全无利禄之心，甘愿为一个疯狂的理想牺牲一切，包括性命。这是冷血而恶魔般的天才手笔。可怖，却又可笑；因为这些发热的怪人辛辛苦苦要缔造新天新地，自命为人类的领袖，实际上却像木偶一样任几个歹徒牵线摆布，供其从事最古老的营生——这景象是一桩足以令诸神失笑的讽刺。
+如我所说，他们的动机是逐利，但被他们借刀使的那些人却不是为这个。他们的高明之处在于，驱使的是狂热之徒——麦吉利夫雷管他们叫“道德低能儿”——这些人身上有一把钥匙，或是狂乱的仇恨，或是经过一番推演的无政府主义信仰。在这些志得意满的剥削者背后，横亘着大片阴沉荒芜的夹生疯狂。麦吉利夫雷给我举了他们如何使用这些工具的例子：那些家伙全无利禄之心，甘愿为一个疯狂的理想牺牲一切，包括性命。这是冷血而恶魔般的天才手笔。可怖，却又可笑；因为这些发热的怪人辛辛苦苦要缔造新天新地，自命为人类的领袖，实际上却像木偶一样任几个歹徒牵线摆布，供其从事最古老的营生——这景象是一桩足以令诸神失笑的讽刺。
 
 ===Original===
 I asked who was their leader.
@@ -381,7 +381,7 @@ But later, in a corner of the upstairs smoking-room, Sandy was serious enough wh
 Then very lamely and shyly I began on the rhymes and Greenslade’s memory. That interested him acutely. “Just the sort of sensible-nonsensical notion you’d have, Dick. Go on. I’m thrilled.”
 
 ===Chinese===
-于是我又笨拙又腼腆地讲起那些童谣和格林斯莱德的记忆。这让他大感兴趣。“迪克，亏你想得出这种又在理又荒唐的念头。接着讲。我都听入迷了。”
+于是我又笨拙又腼腆地讲起那些押韵歪诗和格林斯莱德的记忆。这让他大感兴趣。“迪克，亏你想得出这种又在理又荒唐的念头。接着讲。我都听入迷了。”
 
 ===Original===
 But when I came to Medina he exclaimed sharply.

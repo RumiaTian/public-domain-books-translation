@@ -263,7 +263,7 @@ The other Bourbon caught the splendid strain,
 
 任何傲慢的特权皆非生而具有，
 
-既无神圣权利亦无契约（compact43）可造就君王；
+既无神圣权利亦无契约43可造就君王；
 
 主权权柄唯独居于人民之中，
 
@@ -469,7 +469,7 @@ Howe’s proud successor, Clinton, hosting there,
 
 米诺卡屈服，认领昔日的主人。
 
-然当可畏的埃利奥特（Elliott44）震颤地中海的波涛，
+然当可畏的埃利奥特44震颤地中海的波涛，
 
 他们徒劳涉险强攻卡尔佩岩礁。
 
@@ -481,7 +481,7 @@ Howe’s proud successor, Clinton, hosting there,
 
 挫败了荷兰、法国与西班牙的兵力。
 
-在古老印度斯但芬芳弥漫的天空下，
+在古老印度斯坦芬芳弥漫的天空下，
 
 他热烈的人群奋起投入激战；
 
@@ -883,7 +883,7 @@ Matrons in crowds, while tears bedew their charms,
 
 他们慌乱奔向各自知晓的战位，
 
-听声辩位将架设的火炮对准敌军，
+听声辨位将架设的火炮对准敌军，
 
 喷涌的火舌撕裂黑暗的长空，
 
@@ -2427,9 +2427,9 @@ And those Fayette’s unerring guidance claim.
 
 我们的轻装斥候，与法兰西掷弹兵；
 
-年轻的维奥梅尼尔引领前者奔赴声名，
+年轻的维奥梅尼尔引领后者奔赴声名，
 
-后者则接受拉法耶特精准无误的指引。
+前者则接受拉法耶特精准无误的指引。
 
 ===Original===
 
@@ -2583,7 +2583,7 @@ Where kings command or where their captains lead.
 
 藐视凶险饥荒，积聚起日益充盈的补给，
 
-将所容纳的大军藏入防空掩体之中。
+将所容纳的大军藏入防炮掩体之中。
 
 粗暴的强攻无法架梯登临如此之高，
 

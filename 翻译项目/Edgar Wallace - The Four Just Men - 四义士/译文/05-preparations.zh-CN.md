@@ -47,7 +47,7 @@ And five days before the second reading of the Aliens Extradition Act, the compa
 “Years ago, when I first came to London,” said Manfred, “I learned the easiest way to conceal one’s identity was to disguise oneself as a public company. There’s a wealth of respectability behind the word ‘limited,’ and the pomp and circumstance of a company directorship diverts suspicion, even as it attracts attention.”
 
 ===Chinese===
-《外侨引渡法案》二读前五天，这家公司已进驻新址，着手筹备开业。
+《外侨引渡（政治罪）法案》二读前五天，这家公司已进驻新址，着手筹备开业。
 
 「多年前我初到伦敦时，」曼弗雷德说，「就悟出遮掩身份最省事的法子，莫过于把自己扮成一家公众公司。『有限』二字背后有的是体面，公司董事的头衔与排场既能招人注目，也就引开了猜疑。」
 
@@ -427,7 +427,6 @@ Manfred closed the lid and replaced the box before he replied.
 
 「特里可知道，他自己就是第四义士？」他问；随即缓缓道——「我想他不知道——他不知道倒也好；一千英镑约合三万三千比塞塔，外带一纸特赦——还有赫雷斯的那姑娘。」他若有所思地补了一句。
 
----
 ===Original===
 A brilliant idea came to Smith, the reporter, and he carried it to the chief.
 

@@ -11,7 +11,7 @@ Sandy had heard of that magazine, but he had never seen a copy; so he went throu
 
 这份杂志桑迪听说过，可从来没见过一本，于是他把那一摞全翻了个遍，看那些知名黑人的照片，读全国各地黑人活动的消息，读南方种族压迫下的桩桩冤屈。每一期里，他还找得到几篇激动人心、文笔漂亮的社论，写黑人种族被压抑的渴望，写黑人灵魂深处藏着的美。写这些社论的，是一个名叫杜波依斯（Du Bois）的人。
 
-「威廉·爱德华·伯格哈特·杜波依斯博士（Dr. William Edward Burghardt Du Bois），」坦皮说，「他可是个伟人。」
+“威廉·爱德华·伯格哈特·杜波依斯博士（Dr. William Edward Burghardt Du Bois），”坦皮说，“他可是个伟人。”
 
 ===Original===
 “Great like Booker T. Washington?” asked Sandy.
@@ -20,11 +20,11 @@ Sandy had heard of that magazine, but he had never seen a copy; so he went throu
 
 “Well, Aunt Hager said﻿—” then Sandy stopped. His grandmother had thought that Booker T. was the greatest of men, but maybe she had been wrong. Anyway, this Du Bois could write! Gee, it made you burn all over to read what he said about a lynching. But Sandy did not mention Booker Washington again to Tempy, although, months later, at the library he read his book called *Up from Slavery*, and he was sure that Aunt Hager hadn’t been wrong. “I guess they are both great men,” he thought.
 ===Chinese===
-「跟布克·T·华盛顿一样伟大吗？」桑迪问。
+“跟布克·T·华盛顿一样伟大吗？”桑迪问。
 
-「教黑人当仆役，华盛顿干的就这点事儿！」坦皮嗤了一声，那口气酸得桑迪当下没了言语。「杜波依斯要的是咱们的权利。他要咱们做堂堂正正的男人和女人。他信奉社会平等。可华盛顿——哼！」华盛顿办过一所工业学校，光凭这一条，他在坦皮眼里就算毁了，因为有色的干活人手已经够多了。可杜波依斯是位哲学博士，还在欧洲留过学！……黑人要办的正是这个：学精明，念书，上欧洲去！「别跟我提华盛顿，」坦皮火气直冒。「要学就学杜波依斯，别学那种白人跟前的老黑。」
+“教黑人当仆役，华盛顿干的就这点事儿！”坦皮嗤了一声，那口气酸得桑迪当下没了言语。“杜波依斯要的是咱们的权利。他要咱们做堂堂正正的男人和女人。他信奉社会平等。可华盛顿——哼！”华盛顿办过一所工业学校，光凭这一条，他在坦皮眼里就算毁了，因为有色的干活人手已经够多了。可杜波依斯是位哲学博士，还在欧洲留过学！……黑人要办的正是这个：学精明，念书，上欧洲去！“别跟我提华盛顿，”坦皮火气直冒。“要学就学杜波依斯，别学那种白人跟前的老黑。”
 
-「可是，黑格外婆说过——」桑迪话到嘴边又咽了回去。外婆生前认为布克·T是天底下顶了不起的人物，可兴许她错了呢。再说了，这位杜波依斯文章写得真好！嚯，读他写私刑的那几句话，能叫你浑身上下烧起来。不过桑迪再没在坦皮跟前提起布克·华盛顿，虽然几个月之后，他在图书馆里读了华盛顿写的那本《超越奴役》（Up from Slavery），而且他确信外婆并没有错。「我琢磨，他们俩都是伟人。」他想。
+“可是，黑格外婆说过——”桑迪话到嘴边又咽了回去。外婆生前认为布克·T是天底下顶了不起的人物，可兴许她错了呢。再说了，这位杜波依斯文章写得真好！嚯，读他写私刑的那几句话，能叫你浑身上下烧起来。不过桑迪再没在坦皮跟前提起布克·华盛顿，虽然几个月之后，他在图书馆里读了华盛顿写的那本《超越奴役》（Up from Slavery），而且他确信外婆并没有错。“我琢磨，他们俩都是伟人。”他想。
 
 ===Original===
 Sandy’s range of reading increased, too, when his aunt found a job for him that winter in Mr. Prentiss’s gift-card and printing-shop, where he kept the place clean and acted as delivery boy. This shop kept a shelf of current novels and some volumes of the new poetry﻿—Sandburg, Lindsay, Masters﻿—which the Young Women’s Club of Stanton was then studying, to the shocked horror of the older white ladies of the town. Sandy knew of this because Mr. Prentiss’s daughter, a student at Goucher College, used to keep shop and she pointed out volumes for the boy to read and told him who their authors were and what the books meant. She said that none of the colored boys they had employed before had ever been interested in reading; so she often lent him, by way of encouragement, shopworn copies to be taken home at night and returned the next day. Thus Sandy spent much of his first year with Tempy deep in novels too mature for a fourteen-year-old boy. But Tempy was very proud of her studious young nephew. She began to decide that she had made no mistake in keeping him with her, and when he entered the high school, she bought him his first long-trouser suit as a spur towards further application.
@@ -50,11 +50,11 @@ From the first moment in school that he saw Pansetta, he knew that he liked her,
 ===Chinese===
 在学校里，桑迪打第一眼看见潘塞塔，就知道自己喜欢她。两人一起上的课，他堂堂都能坐在那儿瞅她几个钟头——因为她是个洋娃娃似的小姑娘，一双黑黑的大眼睛，皮肤细滑、棕里透粉，头顶上的头发打着卷儿。她寡居的母亲在高彻学院食堂掌厨；她还是个孤零零的小姑娘，因为潘塞塔没有兄弟姐妹。感恩节过后，桑迪开始每天陪她走一段路回家。他没法一路送到底，因为还得上普伦蒂斯先生的铺子里做工。圣诞节他给她买了一盒糖——还是邮寄给她的。到了复活节，她送了他一枚巧克力蛋。
 
-四月里的一个下午，巴斯特撞见桑迪站在中学门口等潘塞塔出来，便打趣道：「嗯哼！你如今交上姑娘了，是不是？」
+四月里的一个下午，巴斯特撞见桑迪站在中学门口等潘塞塔出来，便打趣道：“嗯哼！你如今交上姑娘了，是不是？”
 
-「去去去，一边儿去！」桑迪说。巴斯特提起姑娘来总免不了下道，桑迪就怕他又拿潘塞塔编排那些；不过今天这位朋友倒把话头岔开了。
+“去去去，一边儿去！”桑迪说。巴斯特提起姑娘来总免不了下道，桑迪就怕他又拿潘塞塔编排那些；不过今天这位朋友倒把话头岔开了。
 
-「哎，今晚到台球厅来吧，我教你打台球。」
+“哎，今晚到台球厅来吧，我教你打台球。”
 
 ===Original===
 “Don’t think I’d better, Bus. Aunt Tempy might get sore,” Sandy replied, shaking his head. “Besides, I have to study.”
@@ -69,17 +69,17 @@ Sandy thought for a moment.
 
 “Little apron-string boy!” teased Buster.
 ===Chinese===
-「我看还是别去的好，巴斯特。坦皮大姨要恼的，」桑迪摇着头答道。「再说，我还得念书呢。」
+“我看还是别去的好，巴斯特。坦皮大姨要恼的，”桑迪摇着头答道。“再说，我还得念书呢。”
 
-「你是想把自个儿读死咋的？」巴斯特气冲冲地质问。「伙计，人总得出来玩玩啊！就跟她说是去看电影，咱俩转头下卡奇那儿去。」
+“你是想把自个儿读死咋的？”巴斯特气冲冲地质问。“伙计，人总得出来玩玩啊！就跟她说是去看电影，咱俩转头下卡奇那儿去。”
 
 桑迪寻思了一会儿。
 
-「晚上男孩子们可都上那儿去。」
+“晚上男孩子们可都上那儿去。”
 
-「那……兴许去。」
+“那……兴许去。”
 
-「围裙带小乖娃！」巴斯特取笑他。
+“围裙带小乖娃！”巴斯特取笑他。
 
 ===Original===
 “If I hit you a couple of times, you’ll find out I’m not!” Sandy doubled up his fists in pretended anger. “I’ll black your blues eyes for you!”
@@ -88,8 +88,8 @@ Sandy thought for a moment.
 
 And that evening Sandy didn’t finish reading, as he had planned, *Moby Dick*, which Mr. Prentiss’s daughter had lent him. Instead he practised handling a cue-stick under the tutelage of Buster.
 ===Chinese===
-「要是给你两下，你就知道我是不是了！」桑迪装出动了气的样子，攥起双拳。「看我不把你那双蓝眼睛打出乌青来！」
+“要是给你两下，你就知道我是不是了！”桑迪装出动了气的样子，攥起双拳。“看我不把你那双蓝眼睛打出乌青来！”
 
-「呀——啊啊！」他的朋友顺着大街边跑边喊。「今晚卡奇那儿见——围裙带小乖娃！」
+“呀——啊啊！”他的朋友顺着大街边跑边喊。“今晚卡奇那儿见——围裙带小乖娃！”
 
 那天晚上，桑迪没能照原定的计划读完普伦蒂斯先生的女儿借给他的那本《白鲸》（Moby Dick）——他是在巴斯特的调教之下，练起球杆来了。

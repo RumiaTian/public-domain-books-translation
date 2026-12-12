@@ -7,10 +7,11 @@ He began by trying to marshal the facts he had already learned. In the first pla
 Next, it seemed likely that the syndicate consisted of at least six persons; Captain Beamish (probably from his personality the leader), Bulla, Coburn, Henri, and the two men to whom reference had been made, Archer, who had suggested forming the depot at Swansea, and Morton, who had been asked to make inquiries as to himself and Merriman. Madeleine Coburn’s name had also been mentioned, and Hilliard wondered whether she could be a member. Like his companion he could not believe that she would be willingly involved, but on the other hand Coburn had stated that she had reported her suspicion that Merriman had noticed the changed number plate. Hilliard could come to no conclusion about her, but it remained clear that there were certainly four members, and probably six or more.
 
 ===Chinese===
-希利亚德（Hilliard）仍然尽量不弄出声响，下到舱里睡下。梅里曼（Merriman）已经睡着，同伴这番悄无声息的举动并没有惊醒他。
+
+希利亚德仍然尽量不弄出声响，下到舱里睡下。梅里曼已经睡着，同伴这番悄无声息的举动并没有惊醒他。
 可希利亚德毫无睡意。他刚经历的那场冒险，还有他作出的发现，让他心潮难平。于是他索性打消睡觉的念头，转而专心思考起眼下的处境来。
 他先试着把已经掌握的事实归拢起来。头一条，也是最要紧的一条：他的怀疑确有根据——这个辛迪加确实在做着某种隐秘而蹊跷的营生。如此说来，他此前的一切作为不仅无可指摘，而且显然也不能就此撒手。要么继续调查下去，要么就把偷听来的内容报告上级。
-其次，这个辛迪加看来至少由六个人组成：比米什船长（Captain Beamish，论气派多半是头目）、布拉（Bulla）、科伯恩（Coburn）、亨利（Henri），另外还有被提到的那两个人——提议在斯旺西（Swansea）设立货栈的阿彻（Archer），以及受托打听他和梅里曼底细的莫顿（Morton）。玛德琳·科伯恩（Madeleine Coburn）的名字也被提到了，希利亚德拿不准她是不是其中一员。和同伴一样，他不相信她会心甘情愿地卷进去；可另一方面，科伯恩分明说过，正是她报告了自己的疑心，说梅里曼注意到了被换过的车牌。关于她，希利亚德得不出结论，但有一点依然清楚：成员肯定有四个，多半是六个，或者更多。
+其次，这个辛迪加看来至少由六个人组成：比米什船长（论气派多半是头目）、布拉、科伯恩、亨利，另外还有被提到的那两个人——提议在斯旺西设立货栈的阿彻，以及受托打听他和梅里曼底细的莫顿。玛德琳·科伯恩的名字也被提到了，希利亚德拿不准她是不是其中一员。和同伴一样，他不相信她会心甘情愿地卷进去；可另一方面，科伯恩分明说过，正是她报告了自己的疑心，说梅里曼注意到了被换过的车牌。关于她，希利亚德得不出结论，但有一点依然清楚：成员肯定有四个，多半是六个，或者更多。
 
 ===Original===
 But if so, it followed that the operations must be on a fairly large scale. Educated men did not take up a risky and presumably illegal enterprise unless the prize was worth having. It was unlikely that £1,000 a year would compensate any one of them for the risk. But that would mean a profit of from £4,000 to £6,000 a year. Hilliard realised that he was here on shaky ground, though the balance of probability was in his favor.
@@ -31,9 +32,10 @@ The third point he had thought of before. If brandy were to be smuggled, no bett
 The converse argument was equally inconclusive. What hypothesis other than that of brandy smuggling could meet the facts? Hilliard could not think of any, but he recognised that his failure did not prove that none existed.
 
 ===Chinese===
+
 可还有哪家公司比一个国家更大？又有什么比政府更容易受骗？而骗政府，还有比走私更省事的法子吗？希利亚德明白这仍旧只是推论，但这一层分量终究是有的。
 第二条考虑同样作数不了。就他迄今所知，卷入其中的那些人，无一不是干运输这一行的。那门表面上的买卖——掩护此事的幌子——也是运输业。倘若真在走私白兰地，恰恰就得布置下这样一套门面。事实上，要找出比坑木生意更合适的幌子，倒也难了。
-第三点他先前已经想过。若要走私白兰地，再没有比波尔多（Bordeaux）周边这一带更理想的地点了。白兰地是本地的特产大宗，要在这儿弄到货，说不定比任何别的地方都容易。
+第三点他先前已经想过。若要走私白兰地，再没有比波尔多周边这一带更理想的地点了。白兰地是本地的特产大宗，要在这儿弄到货，说不定比任何别的地方都容易。
 反面的论证同样作数不了。除了白兰地走私，还有什么假设能对上这些事实？希利亚德想不出，可他也明白，自己想不出，并不能证明这样的假设就不存在。
 
 ===Original===
@@ -43,10 +45,11 @@ As he pondered over the problem of how this was to be done he became more and mo
 He had suspected before that the Coburns’ hospitality was due to something other than friendliness, and now he was sure of it. No longer had he any doubt that the object was to get him out of the way, to create that very obstacle to investigation which it had created. And here again Miss Coburn had undoubtedly lent herself to the plot.
 
 ===Chinese===
+
 但另一方面，尽管有这许多考虑，他不得不承认：自己没有见过丝毫支持这个理论的迹象，也没有听到过哪句话是非得用这个理论才解释得通的。
 不过，无论他们的目标是什么，他确信辛迪加的成员都是些亡命之徒。他们显然陷得太深，为保住秘密，再犯新罪也不会迟疑。他若想把调查继续下去，就得做到不引起他们的疑心。
-怎样才能做到这一点？他越琢磨，越感到此事棘手。这样的调查，对训练有素的侦探来说尚且不易，对他这样半路出家的外行而言，几乎是全无可能。尤其掣肘的是，他和梅里曼眼下同科伯恩一家过从甚密。比方说，就在当天上午，人家已经安排好一次去波尔多附近古堡的游览。他怎能推辞不去？可若去了，又怎能盯住*吉伦丁号*（Girondin）装货？
-他先前就疑心，科伯恩一家的殷勤款待另有缘故，并非出于友好；如今他确信无疑了。人家的用意就是把他支开，制造出如今果然横在调查路上的那道障碍——这一点他再无怀疑。而这一手，科伯恩小姐（Miss Coburn）无疑也是出了力的。
+怎样才能做到这一点？他越琢磨，越感到此事棘手。这样的调查，对训练有素的侦探来说尚且不易，对他这样半路出家的外行而言，几乎是全无可能。尤其掣肘的是，他和梅里曼眼下同科伯恩一家过从甚密。比方说，就在当天上午，人家已经安排好一次去波尔多附近古堡的游览。他怎能推辞不去？可若去了，又怎能盯住*吉伦丁号*装货？
+他先前就疑心，科伯恩一家的殷勤款待另有缘故，并非出于友好；如今他确信无疑了。人家的用意就是把他支开，制造出如今果然横在调查路上的那道障碍——这一点他再无怀疑。而这一手，科伯恩小姐无疑也是出了力的。
 
 ===Original===
 He was not long in coming to the conclusion that the sooner he and Merriman took leave of the Coburns the better. Besides this question of handicap, he was afraid with so astute a man as Coburn he would sooner or later give himself away.
@@ -67,10 +70,11 @@ Hilliard assented carelessly, remarked that if they started the following mornin
 The *Girondin* was loading props as they set out in the Ford car, and the work was still in progress on their return in the late afternoon. Mr. Coburn had excused himself from joining the party on the ground of business, but Captain Beamish had taken his place, and had proved himself a surprisingly entertaining companion. At the old château they had a pleasant alfresco lunch, after which Captain Beamish took a number of photographs of the party with his pocket Kodak.
 
 ===Chinese===
+
 “我也一直在想，咱们是该走了。”他宣布道，这话说得并不合语法。“老是这样受人款待，自己却无以为报，这可说不过去。”
-希利亚德随口应着，顺带说了一句：若是明早动身，下个星期五之前就能赶到里维埃拉（Riviera），说完便撂开了手。直到两人走到科伯恩家门口，他才突然问：“对了，明天走的事，是你对他们说，还是我来说？”
+希利亚德随口应着，顺带说了一句：若是明早动身，下个星期五之前就能赶到里维埃拉，说完便撂开了手。直到两人走到科伯恩家门口，他才突然问：“对了，明天走的事，是你对他们说，还是我来说？”
 “我来说。”梅里曼道。这话正让他松了口气。
-他们乘福特（Ford）车出发时，*吉伦丁号*正在装坑木；到傍晚迟归时，活儿仍在进行。科伯恩先生（Mr. Coburn）借口有事，没有随行，比米什船长顶了缺，而且出人意料地是个有趣的游伴。在那座古堡里，众人吃了顿愉快的露天午餐；饭后，比米什船长还用袖珍柯达（Kodak）给一行人拍了好些合影。
+他们乘福特车出发时，*吉伦丁号*正在装坑木；到傍晚迟归时，活儿仍在进行。科伯恩先生借口有事，没有随行，比米什船长顶了缺，而且出人意料地是个有趣的游伴。在那座古堡里，众人吃了顿愉快的露天午餐；饭后，比米什船长还用袖珍柯达（Kodak）给一行人拍了好些合影。
 
 ===Original===
 Merriman’s announcement of his and Hilliard’s impending departure had been met with a chorus of regrets, but though these sounded hearty enough, Hilliard noticed that no definite invitation to stay longer was given.
@@ -226,9 +230,10 @@ Merriman agreed, and they continued discussing the matter in detail, at last dec
 About two that afternoon they swung round the Pointe de Grave into the estuary of the Gironde. The tide, which was then flowing, turned when they were some two-thirds of the way up, and it was well on to seven o’clock when they made fast to the same decaying wharf from which they had set out. Hilliard saw the owner, and arranged with him to let the launch lie at one of his moorings until she should be required. Then the friends went up town, got some dinner, wrote their letters, and took the night train for Paris. Next evening they were in London.
 
 ===Chinese===
+
 “这一层我也想到了，你说的每个字我都同意。”希利亚德热切地答道，“可问题在于，咱们自己也被当成了嫌疑对象。我相信，咱们一离开这地方就会有人盯着；而且我敢说，咱们想打听到任何东西，唯一的指望就是让他们相信咱们的诚意（bona fides）。”
 梅里曼同意了。两人又把这件事细细商量下去，最后决定采纳希利亚德的建议，从这桩神秘买卖的英国一端下手。
-下午两点来钟，他们绕过格拉夫角（Pointe de Grave），转进吉伦特河口（Gironde）。其时正在涨潮；行到约莫三分之二的路程，潮头转了向；等他们把船系上当初出发的那座破败码头，已将近七点。希利亚德寻着码头主人，同他说定，让小艇泊在他的一处系泊桩上，几时要几时来取。随后两位朋友进城吃了饭，写好信，搭上开往巴黎的夜车。第二天晚上，他们已在伦敦了。
+下午两点来钟，他们绕过格拉夫角，转进吉伦特河口。其时正在涨潮；行到约莫三分之二的路程，潮头转了向；等他们把船系上当初出发的那座破败码头，已将近七点。希利亚德寻着码头主人，同他说定，让小艇泊在他的一处系泊桩上，几时要几时来取。随后两位朋友进城吃了饭，写好信，搭上开往巴黎的夜车。第二天晚上，他们已在伦敦了。
 
 ===Original===
 “I say,” Hilliard remarked when later on that same evening they sat in his rooms discussing their plans, “I believe we can find out about the *Girondin* now. My neighbour on the next landing above is a shipping man. He might have a copy of *Lloyd’s Register*. I shall go and ask him.”
@@ -298,7 +303,7 @@ This program they would have carried out, but for an unforeseen event. While Hil
 They left King’s Cross by the 5:40 p.m. train, reaching their destination a little before eleven. There they took rooms at the George, a quiet hotel in Baker Street, close to the Paragon Station.
 
 ===Chinese===
-他们又商量了一个钟头，总算定下一套方案。第二天上午，希利亚德去自己的事务所见上司，请求延长假期，随后在所里盘桓，尽可能多找几位同事说话，告诉他们：自己曾被召回，如今又用不着了。他的上司不好接近，希利亚德确信这话不会传到上司耳朵里。傍晚，两人便动身去赫尔。
-这套方案本来是能照办的，不料横生一桩意外。希利亚德去事务所那天，梅里曼也趁机到自己的一行去看看，在那里得知：他的合伙人爱德华兹（Edwards）前一天早晨病倒了。看情形并没有什么大碍，爱德华兹指望三四天后就回来上班；可在他回来之前，梅里曼不能不到所里坐镇，他只得打电话把消息告诉希利亚德，心里老大不愿意。不过两人的假期一天也没泡汤。希利亚德碰上一桩意外的好运，正好把这段时间用来上班，把余下的假期推到梅里曼得空的时候再休。就这样，直到比原定晚了六天，两位朋友才打点行装，动身去赫尔。
-他们从国王十字车站（King's Cross）搭下午 5:40 的火车出发，快到十一点时抵达目的地。他们在乔治旅馆（the George）开了房间——那是贝克街（Baker Street）上一家清静的旅馆，紧挨着帕拉贡车站（Paragon Station）。
 
+他们又商量了一个钟头，总算定下一套方案。第二天上午，希利亚德去自己的事务所见上司，请求延长假期，随后在所里盘桓，尽可能多找几位同事说话，告诉他们：自己曾被召回，如今又用不着了。他的上司不好接近，希利亚德确信这话不会传到上司耳朵里。傍晚，两人便动身去赫尔。
+这套方案本来是能照办的，不料横生一桩意外。希利亚德去事务所那天，梅里曼也趁机到自己的商行去看看，在那里得知：他的合伙人爱德华兹（Edwards）前一天早晨病倒了。看情形并没有什么大碍，爱德华兹指望三四天后就回来上班；可在他回来之前，梅里曼不能不到所里坐镇，他只得打电话把消息告诉希利亚德，心里老大不愿意。不过两人的假期一天也没泡汤。希利亚德碰上一桩意外的好运，正好把这段时间用来上班，把余下的假期推到梅里曼得空的时候再休。就这样，直到比原定晚了六天，两位朋友才打点行装，动身去赫尔。
+他们从国王十字车站（King's Cross）搭下午 5:40 的火车出发，快到十一点时抵达目的地。他们在乔治旅馆（the George）开了房间——那是贝克街（Baker Street）上一家清静的旅馆，紧挨着帕拉贡车站（Paragon Station）。

@@ -334,6 +334,7 @@ He had reached the lawn, when, as he stopped to light a cigarette to assist thou
 Hamilton Beamish stopped, looked and listened. A girl had emerged from a clump of rhododendrons, and was stealing softly round the lawn towards the dining-room window.
 
 ===Chinese===
+
 “那样也好。不过我仍旧觉得，只要能找到那位姑娘，我的方案才是理想方案。可惜你还没有一段见不得人的过去。”
 
 “我那段见不得人的过去，”乔治辛酸地说，“还全在我前头呢。”
@@ -344,7 +345,6 @@ Hamilton Beamish stopped, looked and listened. A girl had emerged from a clump o
 
 汉密尔顿·比米什止步、张望、侧耳倾听。一个姑娘已经从一丛杜鹃花后头钻了出来，正蹑手蹑脚绕过草坪，朝餐厅的窗户潜行过去。
 
----
 ===Original===
 Girlhood is the season of dreams. To Fanny Welch, musing over the position of affairs after Sigsbee H. Waddington had given her her final instructions, there had come a quaint, fantastic thought, creeping into her mind like a bee into a flower﻿—the thought that if she got to the house an hour earlier than the time he had mentioned, it might be possible for her to steal the necklace and keep it for herself.
 
@@ -507,13 +507,14 @@ Hamilton Beamish was regarding her keenly. That busy brain was never still, and 
 “I will put it more plainly. In a short while this girl will arrive, probably in company with my friend, who has gone to meet her at the station. You will be waiting outside here. At an appropriate moment you will rush into the room, hold out your arms to my friend and cry ‘George! George! Why did you desert me? You don’t belong to that girl there. You belong to me﻿—the woman you have wronged!’ ”
 
 ===Chinese===
+
 “那么，我能帮上什么忙呢？”
 
 “很简单。我只要你花上五分钟，扮演一下我朋友抛弃掉的那位受害人。”
 
 “我没听明白。”
 
-“我说得更明白些。再过片刻这位姑娘就要到了，多半由我那位朋友陪着——他去年站接她去了。你就在外头候着。到时候你冲进屋来，朝我朋友伸出双臂，喊道：‘乔治！乔治！你为什么抛弃我？你不属于那边那个姑娘。你属于我——属于你糟蹋过的女人！’”
+“我说得更明白些。再过片刻这位姑娘就要到了，多半由我那位朋友陪着——他去车站接她去了。你就在外头候着。到时候你冲进屋来，朝我朋友伸出双臂，喊道：‘乔治！乔治！你为什么抛弃我？你不属于那边那个姑娘。你属于我——属于你糟蹋过的女人！’”
 
 ===Original===
 “Not on your life!”

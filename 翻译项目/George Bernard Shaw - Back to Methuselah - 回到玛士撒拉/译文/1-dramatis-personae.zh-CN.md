@@ -113,9 +113,9 @@ Several Youths and Maidens
 
 弗兰克林·巴纳巴斯（Franklyn Barnabas）
 
-威廉·“比尔”·哈斯拉姆（William “Bill” Haslam）
+威廉·「比尔」·哈斯拉姆（William “Bill” Haslam）
 
-辛西娅·“机灵”·巴纳巴斯（Cynthia “Savvy” Barnabas）
+辛西娅·「萨薇」·巴纳巴斯（Cynthia “Savvy” Barnabas）
 
 乔伊斯·伯奇（Joyce Burge）
 
@@ -155,17 +155,17 @@ Several Youths and Maidens
 
 安布罗斯（Ambrose），英国首相
 
-第五部：思想所能及的远方
+第五部：思之所极
 
 斯特雷丰（Strephon）
 
-一位古人（男）
+一位长者（男）
 
 克洛厄（Chloe）
 
 阿西斯（Acis）
 
-一位古人（女）
+一位长者（女）
 
 阿玛丽莉斯（Amaryllis）
 
@@ -177,9 +177,9 @@ Several Youths and Maidens
 
 皮格马利翁（Pygmalion）
 
-奥兹曼迪亚斯（Ozymandias），一具男性自动人
+奥兹曼迪亚斯（Ozymandias），一具男性自动机
 
-克娄巴特拉（Cleopatra），一具女性自动人
+克娄巴特拉（Cleopatra），一具女性自动机
 
 亚当
 

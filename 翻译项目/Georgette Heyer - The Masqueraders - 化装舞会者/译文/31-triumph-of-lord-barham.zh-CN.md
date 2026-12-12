@@ -10,7 +10,8 @@ Sir Anthony Fanshawe heard of it down at Dartrey, and took the trouble to write 
 Molyneux chuckled over this, and told Mr. Troubridge that Beatrice Enderby was once more trying to foist an eligible bride on to poor Tony.
 
 ===Chinese===
-关于巴勒姆勋爵（Lord Barham）即将在格罗夫纳广场（Grosvenor Square）举行的那场会面的结果，种种揣度一时都悬了起来。梅里奥特兄妹的离奇出逃，成了上流社交界一切谈资的话题。这是一桩足足轰动了一星期的新鲜事，而社交界一想到自己竟曾张开双臂款待过这一对，个个懊恼不迭。众人觉得洛斯托夫特夫人（Lady Lowestoft）难辞其咎，听过夫人哀叹的人里，颇有几位心头升起一股优越感。他们舒舒服服地笃信，自己断不会蠢到邀请这样一对萍水相逢的男女上门做客。有一两个人模模糊糊记得，曾听夫人说过她同梅里奥特家的父亲相熟，可这话一提，夫人简直气愤不过。*Voyons*，她连老梅里奥特先生的面都不曾见过，怎么可能说过这种话？她被人蒙骗得苦了；她对这对男女何等仁至义尽，谁也想象不到；她对奸诈勾当毫无察觉。听说梅里奥特先生因格雷戈里·马卡姆（Gregory Markham）那条人命官司被官府拿问，她又是震惊，又是骇异，几乎说不出话来。紧接着第二天早晨，又发现凯特（Kate）不翼而飞，自家马厩里还少了一匹马——哦，她整个人都垮了。这场变故可怕极了——她相信自己永远缓不过来了。
+
+关于巴勒姆勋爵（Lord Barham）即将在格罗夫纳广场（Grosvenor Square）举行的那场会面的结果，种种揣度一时都悬了起来。梅里奥特兄妹的离奇出逃，成了上流社交界一切谈资的话题。这是一桩足足轰动了一星期的新鲜事，而社交界一想到自己竟曾张开双臂款待过这一对，个个懊恼不迭。众人觉得洛斯托夫特夫人（Lady Lowestoft）难辞其咎，听过夫人哀叹的人里，颇有几位心头升起一股优越感。他们舒舒服服地笃信，自己断不会蠢到邀请这样一对萍水相逢的男女上门做客。有一两个人模模糊糊记得，曾听夫人说过她同梅里奥特家的父亲相熟，可这话一提，夫人简直气愤不过。*Voyons*（得了吧），她连老梅里奥特先生的面都不曾见过，怎么可能说过这种话？她被人蒙骗得苦了；她对这对男女何等仁至义尽，谁也想象不到；她对奸诈勾当毫无察觉。听说梅里奥特先生因格雷戈里·马卡姆（Gregory Markham）那条人命官司被官府拿问，她又是震惊，又是骇异，几乎说不出话来。紧接着第二天早晨，又发现凯特（Kate）不翼而飞，自家马厩里还少了一匹马——哦，她整个人都垮了。这场变故可怕极了——她相信自己永远缓不过来了。
 
 看来的确像缓不过来了。社交界听她翻来覆去念叨这件事，都听腻了，因为她嘴里再装不下别的题目。再说，梅里奥特兄妹到底去了哪里？把彼得（Peter）从马车上劫走的又是些什么人？其中一个分明是那个仆人约翰（John），可另一个是谁？那两个倒霉的押送看守赌咒发誓，说那人块头大得像巨人，只是没谁把这话太当回事。这等夸张，原在人人的意料之中。
 
@@ -70,13 +71,14 @@ Young Mr. Clapperly, a man of some forty years, begged Mr. Rensley to moderate
 Shortly after this the couple arrived, and were ushered into the big library.
 
 ===Chinese===
+
 伦斯利先生压着嗓子嘀咕了句什么，听得克拉珀利先生直皱眉。「叫他来做什么？」他没好气地问。
 
-「是那位主张人的意思，先生。还有斯坦斯夫人——我相信她是伯顿的妹妹。」
+「是那位主张人的意思，先生。还有斯坦斯夫人——我相信她是伯顿的姐姐。」
 
 「那女人我一无所知。」伦斯利答道。「莫不是那冒牌货塞了钱，买他们来认他？」
 
-小克拉珀利先生——一位四十来岁的绅士——请伦斯利先生措辞收敛些。布伦特先生向伦斯利担保，勋爵大人抵达以来，从未同伯顿或他妹妹打过照面：这兄妹俩眼下的茫然，同他伦斯利自己一模一样。
+小克拉珀利先生——一位四十来岁的绅士——请伦斯利先生措辞收敛些。布伦特先生向伦斯利担保，勋爵大人抵达以来，从未同伯顿或他姐姐打过照面：这姐弟俩眼下的茫然，同他伦斯利自己一模一样。
 
 不多时，这一对儿到了，被引进那间大书房。
 
@@ -92,7 +94,8 @@ My lord swept a magnificent leg to the assembled company. “I am late!” he ex
 “No, sir, no, almost to the minute,” Mr. Brent told him.
 
 ===Chinese===
-伯顿是个敦实的中年汉子，沙色头发，蓝眼睛；他妹妹年纪略长些，是位看着本分体面的妇人，朝伦斯利怯生生地屈膝一福，又朝律师们行了一福。有人在她桌边摆了把椅子，她只坐了椅子最边上一沿，哥哥坐在她旁边。
+
+伯顿是个敦实的中年汉子，沙色头发，蓝眼睛；他姐姐年纪略长些，是位看着本分体面的妇人，朝伦斯利怯生生地屈膝一福，又朝律师们行了一福。有人在她桌边摆了把椅子，她只坐了椅子最边上一沿，弟弟坐在她旁边。
 
 「三点钟。」小克拉珀利先生掏出一只大怀表看了看。「我没记错的话，咱们约的是三点，先生？」
 
@@ -114,6 +117,7 @@ There was an uncomfortable air of strain in the room; my lord was too much maste
 Mr. Fontenoy preserved his prim severity; my Lord Clevedale lounged beside the old gentleman, and was frankly agog with curiosity. Burton and his sister sat together on one side of the table, and appeared to be rather bewildered.
 
 ===Chinese===
+
 伦斯利先生正厌恶地打量着勋爵大人的同伴。勋爵大人当即冲他发了话。「您对我的朋友们怒目而视呢，堂亲。可您得记得，这场会面，我有权爱带谁来便带谁来。」他转向克拉珀利先生。「我说的可对？」
 
 「哦，完全没错，先生！这没有任何可反对的。诸位先生，请入座吧？」
@@ -122,7 +126,7 @@ Mr. Fontenoy preserved his prim severity; my Lord Clevedale lounged beside the 
 
 屋里弥漫着一种叫人不自在的紧绷气氛；勋爵大人把局面拿捏得太死了。伦斯利坐在克拉珀利先生右手边，只管冲着桌子瞪眼。克拉珀利先生求过他，一切交给几位办案的律师料理，他也应承了缄口不言。他不朝勋爵大人看；那张笑吟吟的脸只要入眼，便足以把他激怒到发狂的地步。
 
-丰特努瓦先生端着他那副拘谨的严正；克利夫代尔勋爵懒洋洋地靠在老先生身旁，那满脸按捺不住的好奇，坦率得毫不掩饰。伯顿兄妹一同坐在桌子一侧，瞧着颇为茫然。
+丰特努瓦先生端着他那副拘谨的严正；克利夫代尔勋爵懒洋洋地靠在老先生身旁，那满脸按捺不住的好奇，坦率得毫不掩饰。伯顿姐弟一同坐在桌子一侧，瞧着颇为茫然。
 
 ===Original===
 Mr. Brent signed to his clerk, who brought forward a leather case. Mr. Brent opened this, and produced a slip of paper. It seemed to have been cut from a letter, for it was closely written over. “Perhaps, sir, you would be good enough to tell us if you recognize this writing,” he said courteously, and gave the slip to the clerk, who carried it to my lord.

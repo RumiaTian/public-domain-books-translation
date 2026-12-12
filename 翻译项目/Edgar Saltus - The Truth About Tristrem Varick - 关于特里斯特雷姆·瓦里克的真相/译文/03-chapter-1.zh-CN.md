@@ -33,9 +33,9 @@ Boys are generous in their enthusiasms; they like bravery, they are not deaf to 
 
 Between the two lads, and despite the dissimilarity of their natures, or perhaps precisely on that account, there sprang up a warm friendship which propinquity cemented, for chance or the master had given them a room in common. At first, Tristrem fairly blinked at Weldon’s precocity, and Weldon, who was accustomed to be admired, took to Tristrem not unkindly on that account. But after a time Tristrem ceased to blink and began to lecture, not priggishly at all, but in a persuasive manner that was hard to resist. For Weldon was prone to get into difficulties, and equally prone to make the difficulties worse than they need have been. When cross-questioned he would decline to answer; it was a trick he had. Now Tristrem never got into difficulties, except with Latin prosody or a Greek root, and he was frank to a fault.
 ===Chinese===
-他的中学生涯是在康科德（Concord）度过的。初来乍到时，他活脱脱像个漂亮的姑娘，举止那样温文，天性又被人发现那样灵敏易感，于是他的教名立刻被缩短成了特里茜（Trissy）。可等到他升入四年级，这名字又给拉长回了原本的模样。这一变化是众议演化的结果。一天，恰与他一起闲荡的几个伙伴仓皇躲到栅栏后面，他却拦住了一匹脱缰的马，死死抓住缰绳，尽管最早那一下就把胳膊拽得脱了臼。又有一回，一个同学受了——看去分明是冤枉的——某种可怕的责罚，或许是抄五百行书，或是别的同样可怕的东西，特里斯特雷姆径直去找那位老师理论，说得那样在理，责罚竟得豁免。还有一次，一位助教问，法语里怎么没有字母 W，特里斯特雷姆答道：“因为滑铁卢（Waterloo）。”
+他的中学生涯是在康科德（Concord）度过的。初来乍到时，他活脱脱像个漂亮的姑娘，举止那样温文，天性又被人发现那样灵敏易感，于是他的教名立刻被缩短成了特里茜（Trissy）。可等到他升入四年级，这名字又给拉长回了原本的模样。这一变化是众议演化的结果。一天，恰与他一起闲荡的几个伙伴仓皇躲到栅栏后面，他却拦住了一匹脱缰的马，死死抓住缰绳，尽管最早那一下就把胳膊拽得脱了臼。又有一回，一个同学受了——看去分明是冤枉的——某种可怕的责罚，或许是抄五百行书，或是别的同样可怕的东西，特里斯特雷姆径直去找那位老师理论，说得那样在理，责罚竟得豁免。还有一次，一位助教问，法语里怎么没有字母 W，特里斯特雷姆答道：「因为滑铁卢（Waterloo）。」
 
-少年人的热情是慷慨的；他们喜欢勇敢，也不聋于机智，但比起一切别的品质来，他们最敬佩的或许还是公正。而特里斯特雷姆仿佛通体散发着公正。据说人人都有一种专擅的本领，或善或恶；而赋予特里斯特雷姆·瓦里克的那件本领，便是善于赏识。他天生是个仲裁人。起了争执，同学们自然而然求到他跟前，对他的裁断照单全收，毫无二话。等他升到高年级部（Upper School）所居的高处，圣保罗中学（St. Paul’s）里再没有哪个男孩比他更得人缘了。那时，他所在的那个班级——附带说一句，他在班上名次相当靠后——新添了一名插班生，一个顽劣早熟的男孩，已被别处两所学校开除过，据传他若再遭开除，日子就不好过了。他名叫罗亚尔·韦尔登（Royal Weldon）；在他的怀表上，在他小指戴的图章戒指上，他炫示着一幅繁复的纹章，纹章下方的铭词是 *Well done, Weldon*（干得漂亮，韦尔登）——据传这几个词是一位英王在战场上吼出来的，一边吼，一边册封了那位最早见诸史册的韦尔登。
+少年人的热情是慷慨的；他们喜欢勇敢，也不聋于机智，但比起一切别的品质来，他们最敬佩的或许还是公正。而特里斯特雷姆仿佛通体散发着公正。据说人人都有一种专擅的本领，或善或恶；而赋予特里斯特雷姆·瓦里克的那件本领，便是善于赏识。他天生是个仲裁人。起了争执，同学们自然而然求到他跟前，对他的裁断照单全收，毫无二话。等他升到高年级部（Upper School）所居的高处，圣保罗中学（St. Paul』s）里再没有哪个男孩比他更得人缘了。那时，他所在的那个班级——附带说一句，他在班上名次相当靠后——新添了一名插班生，一个顽劣早熟的男孩，已被别处两所学校开除过，据传他若再遭开除，日子就不好过了。他名叫罗亚尔·韦尔登（Royal Weldon）；在他的怀表上，在他小指戴的图章戒指上，他炫示着一幅繁复的纹章，纹章下方的铭词是 *Well done, Weldon*（干得漂亮，韦尔登）——据传这几个词是一位英王在战场上吼出来的，一边吼，一边册封了那位最早见诸史册的韦尔登。
 
 两个少年之间，尽管天性迥异——或者恰恰因为这个缘故——生出了热络的友情，而同室而居又把这友情焊牢：机缘也好，老师也好，反正给了他们一间合住的屋子。起初，特里斯特雷姆面对韦尔登的老成早慧简直只有眨眼的份儿，而惯于受人钦佩的韦尔登，也因此待特里斯特雷姆颇不恶。可过了一阵，特里斯特雷姆不再眨眼，开始规劝起来，毫无一丝道学气，用的是一种叫人难以抗拒的恳切口吻。因为韦尔登动辄惹麻烦，而且同样动辄把麻烦弄得比原本必要的更糟。受到盘问时，他便拒绝回答；那是他的一手绝活。特里斯特雷姆呢，除了拉丁诗律或希腊词根，从不惹什么麻烦，而且坦白得过了头。
 
@@ -46,11 +46,11 @@ Tristrem looked up from his task, and as he looked he heard the step of a tutor 
 
 When Tristrem stood up again, Weldon was sobered and very pale. “Tristrem﻿—” he began, but Tristrem interrupted him. “There, don’t say anything, and don’t do it again. Tomorrow you had better talk it over with the doctor.”
 ===Chinese===
-事情凑巧，有一天校长把特里斯特雷姆召了去。“亲爱的，”他说，“罗亚尔近来行事不太像样，是不是？”对此特里斯特雷姆没有作声。“他是个没娘的孩子，”校长接着说，“一个可怜的没娘的孩子。特里斯特雷姆，我愿你用自己的影响去劝劝他。除非他学好，否则我看得见的路只有一条——”特里斯特雷姆自己也是个没娘的孩子，但他勇敢地答道，愿意尽力而为。当天晚上，他正与那位奥古斯都时代的闷嘴葫芦——人称曼图亚诗人（the Bard of Mantua）的那位，想必是因为他生在一个叫安第斯（Andes）的村子——的陈词滥调缠斗，韦尔登进来了，带着一身烟酒气。他显然进过一趟城。
+事情凑巧，有一天校长把特里斯特雷姆召了去。「亲爱的，」他说，「罗亚尔近来行事不太像样，是不是？」对此特里斯特雷姆没有作声。「他是个没娘的孩子，」校长接着说，「一个可怜的没娘的孩子。特里斯特雷姆，我愿你用自己的影响去劝劝他。除非他学好，否则我看得见的路只有一条——」特里斯特雷姆自己也是个没娘的孩子，但他勇敢地答道，愿意尽力而为。当天晚上，他正与那位奥古斯都时代的闷嘴葫芦——人称曼图亚诗人（the Bard of Mantua）的那位，想必是因为他生在一个叫安第斯（Andes）的村子——的陈词滥调缠斗，韦尔登进来了，带着一身烟酒气。他显然进过一趟城。
 
 特里斯特雷姆从功课上抬起头来，一抬眼便听见走廊里助教的脚步声。他知道，倘若助教同韦尔登搭上话，明天韦尔登就得离校。转瞬之间，他已把韦尔登按坐在摊开的词典前面，又一转眼，他自己已跪在自己的床边。他头才刚一低下，门上便响起一记叩击，助教走了进来，看见跪着的人影，低声致歉，退了出去。
 
-待特里斯特雷姆重新站起来，韦尔登已经醒了酒，脸色惨白。“特里斯特雷姆——”他开口道，特里斯特雷姆却打断了他。“好了，什么都别说，也别再来一回。明天你最好去同博士谈一谈。”
+待特里斯特雷姆重新站起来，韦尔登已经醒了酒，脸色惨白。「特里斯特雷姆——」他开口道，特里斯特雷姆却打断了他。「好了，什么都别说，也别再来一回。明天你最好去同博士谈一谈。」
 
 ===Original===
 Weldon declined to talk it over with anyone, but after that he behaved himself with something approaching propriety. Two years later, in company with his friend, he entered Harvard, from which institution he was subsequently dropped.

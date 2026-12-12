@@ -64,11 +64,12 @@ A few people, who always foresaw everything, claimed that they were not surprise
 The prophetess proved to be mistaken in a single detail merely: except for that, her foresight was accurate. The wedding was of Ambersonian magnificence, even to the floating oysters; and the Major's colossal present was a set of architect's designs for a house almost as elaborate and impressive as the Mansion, the house to be built in Amberson Addition by the Major. The orchestra was certainly not that local one which had suffered the loss of a bass viol; the musicians came, according to the prophecy and next morning's paper, from afar; and at midnight the bride was still being toasted in champagne, though she had departed upon her wedding journey at ten. Four days later the pair had returned to town, which promptness seemed fairly to demonstrate that Wilbur had indeed taken Isabel upon the carefulest little trip he could manage. According to every report, she was from the start "a good wife to him," but here in a final detail the prophecy proved inaccurate. Wilbur and Isabel did not have children; they had only one.
 
 ===Chinese===
+
 “福斯特太太，您‘那’个结论究竟是怎么推出来的？”
 
 “她总不见得爱威尔伯，对吧？”福斯特太太逼问了一句。没有人应战。“那就得了：她那份心，往后全会倾到儿女身上，她非把他们惯坏了不可！”
 
-这位女先知的预言，只在一个细节上走了空；除此之外，料事如神。婚礼极尽安伯森家的奢华，连浮着的生蚝都应了验；少校的天大厚礼，是一套建筑师绘制的宅邸图纸——那房子几乎同安伯森大宅一样精致气派，将由少校造在安伯森新城区（Amberson Addition）里。乐队当然不是本地那支折了低音提琴的班子；正如预言和第二天早晨的报纸所说，乐师们远道而来；到了半夜，新娘还在领受香槟祝酒，尽管她十点钟就已经动身，踏上了新婚的旅途。四天之后，小两口便回了城——这份利落似乎足以证明，威尔伯果真带着伊莎贝尔，度了一个他安排得出来的最最当心的小蜜月。人人都说她从一开始就是“他的贤妻”；只是在最后这个细节上，预言失了准头：威尔伯和伊莎贝尔不是儿女成群——他们只有一个。
+这位女先知的预言，只在一个细节上走了空；除此之外，料事如神。婚礼极尽安伯森家的奢华，连浮着的生蚝都应了验；少校的天大厚礼，是一套建筑师绘制的宅邸图纸——那房子几乎同安伯森公馆一样精致气派，将由少校造在安伯森新城区（Amberson Addition）里。乐队当然不是本地那支折了低音提琴的班子；正如预言和第二天早晨的报纸所说，乐师们远道而来；到了半夜，新娘还在领受香槟祝酒，尽管她十点钟就已经动身，踏上了新婚的旅途。四天之后，小两口便回了城——这份利落似乎足以证明，威尔伯果真带着伊莎贝尔，度了一个他安排得出来的最最当心的小蜜月。人人都说她从一开始就是“他的贤妻”；只是在最后这个细节上，预言失了准头：威尔伯和伊莎贝尔不是儿女成群——他们只有一个。
 
 ===Original===
 "Only one," Mrs. Henry Franklin Foster admitted. "But I'd like to know if he isn't spoiled enough for a whole carload!"
@@ -132,6 +133,7 @@ But these were luckless challenges, for Georgie immediately vaulted the fence—
 "Shut up about my mother bein' ashamed of herself!"
 
 ===Chinese===
+
 “呸！有本事你走到半道上。有本事你——”
 
 可这些叫阵偏偏不吉利：小乔治立刻翻过了栅栏——四分钟后，马洛奇·史密斯太太听见院子里怪声连天，从窗口一张望，随即尖叫一声，直奔牧师的书房而去。马洛奇·史密斯先生——蓄着一脸凛然络腮胡的卫理公会牧师——来到前院，只见他前来做客的小外甥，正被米纳弗少爷紧锣密鼓地“操办”着，要在一场大屠杀的活报剧里出演要角。史密斯先生费了好大的气力，才总算给外甥争出一个逃进屋去的机会，因为小乔治出手又狠又快，而且在这样的事情上格外来劲；牧师经过一场狼狈不堪的扭打，总算把两个孩子拉开了，随即把他摇撼了几下。
@@ -140,7 +142,7 @@ But these were luckless challenges, for Georgie immediately vaulted the fence—
 
 “我当然知道！”史密斯先生动了怒，回敬道。“我知道你是谁；你是叫你母亲丢脸的东西！你母亲容你这样，她自己就该害臊——”
 
-“不许再说害臊不害臊我妈的事！”
+“不许再说我妈该不该害臊的事！”
 
 ===Original===
 Mr. Smith, exasperated, was unable to close the dialogue with dignity. "She ought to be ashamed," he repeated. "A woman that lets a bad boy like you—"

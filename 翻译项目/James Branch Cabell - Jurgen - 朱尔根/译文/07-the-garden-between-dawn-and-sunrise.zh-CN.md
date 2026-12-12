@@ -1,4 +1,4 @@
-## III The Garden Between Dawn and Sunrise / 第三章 破晓与拂晓之间的园圃
+## III The Garden Between Dawn and Sunrise / 第三章 黎明与日出之间的园圃
 ===Original===
 
 Thus it was that Jurgen and the Centaur came to the garden between dawn and sunrise, entering this place in a fashion which it is not convenient to record. But as they passed over the bridge three fled before them, screaming. And when the life had been trampled out of the small furry bodies which these three had misused, there was none to oppose the Centaur’s entry into the garden between dawn and sunrise.
@@ -16,8 +16,8 @@ For now had come toward them, walking together in the dawn, a handsome boy and g
 
 ===Chinese===
 
-就这样，朱尔根同半人马（Centaur）来到了破晓与拂晓之间的园圃，他们踏入此间的方式，在此不便秉笔直书。然而当他们跨过木桥之际，有三个身影尖叫着从他们眼前仓皇奔逃。当那三个身影所肆意糟践的毛茸茸的小小躯壳被践踏得生机断绝之后，便再无任何人阻挡半人马步入这片破晓与拂晓之间的园圃了。
-这是一座奇妙绝伦的园圃：然而园中万物却并无半点光怪陆离。相反，在朱尔根眼中，周遭的一切皆熟悉得令人心碎，亲切备至。皆因他来到了一片宽阔的草坪前，草坪向北倾斜，蜿蜒伸向一条记忆犹新的潺潺溪流：数不尽的枫树与刺槐错落散布各处，正被一阵犹豫不决的西风懒洋洋地拨弄抚弄，教树冠枝叶宛如漫天碧绿的浪花般在四下里翻涌起伏；然而深秋已然临近，刺槐正簌簌飘落下一场宛如洒向达那厄（Danaë）的金雨般细小浑圆的黄叶。园圃四周环绕着一圈难以忘怀的青蓝色群山。此地笼罩在一片澄澈空明的薄暮微光之中，既无旭日亦无星辰辉映，那展露园圃真容的弥散微光里寻不见半分阴影，而这片园圃，除了在破晓与拂晓之间那稍纵即逝的间隙之外，凡间男子绝无一人能得见其真容。
+就这样，朱尔根同半人马（Centaur）来到了黎明与日出之间的园圃，他们踏入此间的方式，在此不便秉笔直书。然而当他们跨过木桥之际，有三个身影尖叫着从他们眼前仓皇奔逃。当那三个身影所肆意糟践的毛茸茸的小小躯壳被践踏得生机断绝之后，便再无任何人阻挡半人马步入这片黎明与日出之间的园圃了。
+这是一座奇妙绝伦的园圃：然而园中万物却并无半点光怪陆离。相反，在朱尔根眼中，周遭的一切皆熟悉得令人心碎，亲切备至。皆因他来到了一片宽阔的草坪前，草坪向北倾斜，蜿蜒伸向一条记忆犹新的潺潺溪流：数不尽的枫树与刺槐错落散布各处，正被一阵犹豫不决的西风懒洋洋地拨弄抚弄，教树冠枝叶宛如漫天碧绿的浪花般在四下里翻涌起伏；然而深秋已然临近，刺槐正簌簌飘落下一场宛如洒向达那厄（Danaë）的金雨般细小浑圆的黄叶。园圃四周环绕着一圈难以忘怀的青蓝色群山。此地笼罩在一片澄澈空明的薄暮微光之中，既无旭日亦无星辰辉映，那展露园圃真容的弥散微光里寻不见半分阴影，而这片园圃，除了在黎明与日出之间那稍纵即逝的间隙之外，凡间男子绝无一人能得见其真容。
 “哎呀，这分明是斯托里森德（Storisende）埃梅里克伯爵（Count Emmerick）的花园嘛，”朱尔根说道，“当年我少不更事时，曾在此地度过不知凡几的锦绣时光。”
 “我敢打赌，”涅索斯（Nessus）说道，“当年你在这座花园里漫步，绝非孑然一身。”
 “嗯，确实不是；那时有个姑娘相伴。”

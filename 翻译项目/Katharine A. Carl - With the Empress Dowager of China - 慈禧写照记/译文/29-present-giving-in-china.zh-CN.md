@@ -1,4 +1,4 @@
-## XXVII Present-Giving in China / 二十七 中国的馈赠之风
+## XXVII Present-Giving in China / 第二十七章 中国的馈赠之风
 
 ===Original===
 Present-giving is really carried to great excess all over China, and whatever obtains in China obtains at the Palace. The Palace is spoken of in Peking as the “Inside,” that is, the heart of the Empire. From this “Inside,” customs and habits flow and pulse over the rest of China, as the blood does from the heart, by a thousand arteries reaching to the very confines of the Empire, and it also receives the impress of what passes on outside among the people. Whether it be, in the instance of present-giving, that the custom has grown from the “Inside” to the “Outside” or vice versa, I know not, but it is universal in China. However, it probably reaches its greatest excess in the Palace.

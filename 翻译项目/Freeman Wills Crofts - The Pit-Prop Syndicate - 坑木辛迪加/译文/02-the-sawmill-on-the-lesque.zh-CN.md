@@ -20,10 +20,11 @@ The vehicle in itself was in no way remarkable. It was a motor lorry of about fi
 “Ex-officer,” thought Merriman as his gaze passed on to the lorry behind. It was painted a dirty green, and was empty except for a single heavy casting, evidently part of some large and massive machine. On the side of the deck was a brass plate bearing the words in English “The Landes Pit-Prop Syndicate, No. 4.” Merriman was somewhat surprised to see a nameplate in his own language in so unexpected a quarter, but the matter really did not interest him and he soon dismissed it from his mind.
 
 ===Chinese===
+
 他是个相貌讨人喜欢的男人，二十八岁上下，脸剃得干干净净，灰色的眼睛目光坦诚，深色的头发微微打卷，下巴方方正正、线条利落。此番是为生意来到法国。他是伦敦格雷斯丘奇街（Gracechurch Street）爱德华兹—梅里曼酒商行（Edwards & Merriman, Wine Merchants）里资历较浅的合伙人，每年都要到与本行有往来的各家出口商那儿巡访一圈。他已从塞特（Cette）一路跑遍法国南部到了波城，如今正要从波尔多再度东返，前往阿维尼翁（Avignon）附近，这一程走完，他的巡回便告圆满。对他来说，业务的这一部分是桩乐事，一年一度的旅行，他享受得几乎跟度假一般。
 他先前听见的那辆车此刻已经临近，他漫不经心地转过身，看它驶过。他那时并不知道，这个近乎无意识的举动将改变他的一生，而且不止他的一生，还有他当时尚不知道其存在的另外一些人的命运；它将带来悲伤，也带来幸福，带来犯罪，也带来法律的伸张，带来……总而言之一句话，更要紧的是：倘若他当时没有回头，这个故事根本就不会问世。
 这辆车本身毫无出奇之处，是一辆载重约五吨的卡车，笨重的家伙，走得慢吞吞的。梅里曼的注意力起初集中在司机身上。那是个三十岁上下的男人，相貌英俊，五官清瘦端正，生着鹰钩鼻，深色的眼睛透着精明。他虽然穿一身粗糙的工装，可那副仪表、那副姿态里，总有点什么东西，让人觉得他的身份地位要高出这份营生许多。
-“退役军官。”梅里曼心里想着，目光转到后面的车厢上。车身漆成脏兮兮的绿色，车厢空空的，只载着一件沉重的铸件，显然是某台大型机器的部件。车厢侧板上有块黄铜铭牌，用英文写着“The Landes Pit-Prop Syndicate, No. 4”（朗德坑木辛迪加，第 4 号）。在这么个意想不到的地方见到自己母语的铭牌，梅里曼略觉意外，但此事实在引不起他的兴趣，很快便抛在了脑后。
+“退役军官。”梅里曼心里想着，目光转到后面的车厢上。车身漆成脏兮兮的绿色，车厢空空的，只载着一件沉重的铸件，显然是某台大型机器的部件。车厢侧板上有块黄铜铭牌，用英文写着“朗德坑木辛迪加，第 4 号”（The Landes Pit-Prop Syndicate, No. 4）。在这么个意想不到的地方见到自己母语的铭牌，梅里曼略觉意外，但此事实在引不起他的兴趣，很快便抛在了脑后。
 
 ===Original===
 The machine chuffed ponderously past, and Merriman, by now rested, turned to restart his bicycle. But his troubles for the day were not over. On the ground below his tank was a stain, and even as he looked, a drop fell from the carburetor feed pipe, followed by a second and a third.
@@ -107,11 +108,12 @@ Across the clearing, forming its other boundary and the straight side of the D, 
 “Yes. We cut pit-props for the English coal mines. Those are they you see stacked up. As soon as they are drier they will be shipped across. My father joined with some others in putting up the capital, and﻿—voila!” She indicated the clearing and its contents with a comprehensive sweep of her hand.
 
 ===Chinese===
+
 梅里曼不愿显得好打听，得体地应了一声，便把话头转到乡野上，讲起他这一天的骑行。姑娘听得入神，他这才恍然明白：她太寂寞了，能有个人说说话就喜出望外。她确实像是个招人喜爱的姑娘，单纯、自然、友善，而且显然是位淑女。
 不过两人的路很快就走到了头。离树林约四分之一英里，窄道豁然进入一片 D 字形的大空地。这地方显然开辟不久，因为满地密布的树桩，许多桩头的断面还白着。空地靠林子的半圈边上横七竖八地躺着砍倒的树，有的还枝叶完好，有的已被削得只剩又长又直的光杆。两小队工人正在干活，一队伐木，一队打枝。
 空地另一头横着一条河，构成 D 字的直边，从流向看，正是梅里曼方才从公路桥上俯望的那条。河到这里宽了些，好一片开阔的水面，只是受两岸树影的遮蔽，颜色依旧黑黢黢的，引不起人好感。河岸上，正对着这片半圆形空地的中心，有一座建筑，显然便是锯木厂。厂子不大，只有一座狭长的白铁皮棚屋，与河道平行。棚屋前是个小码头，屋后则是一垛垛截成短段的树干，堆放得像是要晾干风置的样子。几条德科维尔（Decauville）轻便铁轨从棚屋四散辐射出去，工人们正用小车把木料运进棚屋。厂里传出圆锯又硬又刺耳的尖啸。
 “锯木厂！”梅里曼多此一举地喊了一声。
-“是啊。我们为英国的煤矿锯坑木，您看见堆着的那些就是。等再干些日子，就装船运过海去。我父亲同几个人合伙出了本钱，于是——瞧(voila)！”她把手一挥，把整片空地和空地上的东西统统揽了进去。
+“是啊。我们为英国的煤矿锯坑木，您看见堆着的那些就是。等再干些日子，就装船运过海去。我父亲同几个人合伙出了本钱，于是——瞧（voilà）！”她把手一挥，把整片空地和空地上的东西统统揽了进去。
 
 ===Original===
 “By Jove! A jolly fine notion, too, I should say. You have everything handy﻿—trees handy, river handy﻿—I suppose from the look of that wharf that seagoing ships can come up?”
@@ -122,10 +124,11 @@ The girl nodded.
 “It’s not palatial, but it’s really wonderfully comfortable,” she explained, “and oh, the fires! I’ve never seen such glorious wood fires as we have. Cuttings, you know. We have more blocks than we know what to do with.”
 
 ===Chinese===
+
 “好家伙！依我看，这主意也妙极了。要什么有什么——树是现成的，河也是现成的——照那码头的样子看，海船能开上来吧？”
 “只能来吃水浅的。不过我们有自己专门建造的机动船，常年跑着，一个来回大约十天。”
 “好家伙！”梅里曼又说了一遍，“真棒！那是你们住的地方吗？”
-他指的是空地边缘一座小丘上的房子，在锯木厂那一头、下游的一侧。那是一座白铁皮房子，粗糙，倒也不显得难受住，只有一层，门前带个游廊。砖砌的烟囱里，一缕细细的青烟懒洋洋地盘旋而上，飘进凝滞的空气里。
+他指的是空地边缘一座小丘上的房子，在锯木厂那一头、下游的一侧。那是一座白铁皮房子，虽然粗陋，看上去倒也舒坦，只有一层，门前带个游廊。砖砌的烟囱里，一缕细细的青烟懒洋洋地盘旋而上，飘进凝滞的空气里。
 姑娘点点头。
 “算不上宫殿，住起来却实在舒服得出奇，”她解释道，“还有啊，那炉火！我从没见过我们家那样旺美的柴火。都是些锯下来的边角料，您知道。木块多得我们都不知道怎么打发才好。”
 
@@ -137,8 +140,9 @@ But as he looked he noticed a detail which settled the matter. The casting was s
 Involuntarily he stopped and stood staring at the number plate, wondering if his recollection of that seen at the bridge could be at fault. He thought not. In fact, he was certain. He recalled the shape of the 4, which had an unusually small hollow in the middle. There was no shadow of doubt of this either. He remained motionless for a few seconds, puzzling over the problem, and was just about to remark on it when the girl broke in hurriedly.
 
 ===Chinese===
+
 “这我想象得出。真希望伦敦也有这份福气。”
-两人不紧不慢地穿过空地，朝锯木厂走去。棚屋背面有一排门，其中一扇门前，车头对着门洞，停着那辆卡车。引擎还转着，司机却不见了，显然是进了屋。两人走近时，梅里曼的目光又一次漫不经意地掠过那辆车。随即他隐隐吃了一惊，就像碰到什么意外而无足轻重的小事时那样。他原以为，停在厂门口的这辆，就是桥上从他身边驶过、又被他追下小路的那辆卡车，可现在他看出来了，不是。他虽是随随便便一瞥，却明明白白记得原先那辆是 4 号；眼前这辆挂着一块一模一样的铭牌，上面写的却是“The Landes Pit-Prop Syndicate, No. 3”（朗德坑木辛迪加，第 3 号）。
+两人不紧不慢地穿过空地，朝锯木厂走去。棚屋背面有一排门，其中一扇门前，车头对着门洞，停着那辆卡车。引擎还转着，司机却不见了，显然是进了屋。两人走近时，梅里曼的目光又一次漫不经意地掠过那辆车。随即他隐隐吃了一惊，就像碰到什么意外而无足轻重的小事时那样。他原以为，停在厂门口的这辆，就是桥上从他身边驶过、又被他追下小路的那辆卡车，可现在他看出来了，不是。他虽是随随便便一瞥，却明明白白记得原先那辆是 4 号；眼前这辆挂着一块一模一样的铭牌，上面写的却是“朗德坑木辛迪加，第 3 号”（The Landes Pit-Prop Syndicate, No. 3）。
 这事本无关紧要，梅里曼却有点儿纳闷，便凑近细看那辆车。这一看，他的诧异有增无减，那点微末的好奇变成了满腹疑云。卡车还是同一辆。至少，车顶上那件铸件还在，跟他先前见到的一模一样。两辆相似的卡车，载着两件一模一样的铸件，用同样的方式摆放，又赶在同一天、同一个地方——这简直不可思议。然而，说不定也真有其事。
 可他再一看，注意到一个细节，事情顿时有了定论。铸件用几根粗陋的短木抵着固定，其中一根裂了口，一片形状古怪的木刺半截插进了螺栓孔里。他这才回想起来——这事早从他记忆里溜走了——卡车在桥上从他身边经过时，他就注意到那片模样怪异的木刺。由此可见，这毫无疑问、千真万确是同一辆车。
 他不由自主地站住，盯着那块号码牌出神，怀疑自己会不会记错了桥上看见的那块。他想不会。实际上，他确信无疑。他还记得那个 4 字的模样，中间的空当小得出奇。这一点也同样毋庸置疑。他一动不动地站了几秒钟，苦苦琢磨这道难题，正待开口提起，姑娘却急忙抢了话头。
@@ -179,10 +183,11 @@ The newcomer honored Merriman with a rapid though searching and suspicious glanc
 “Henri, here, will send a man with a two-liter can to where you have left your machine,” he said, then continued with a suave smile:
 
 ===Chinese===
+
 “说得对，亲爱的。”他转向梅里曼，改用法语：“很乐意给您供油，先生。您要多少？”
 “太感谢了，先生，”梅里曼用英语答道，“我是英国人。您真是太好了，给您添这么多麻烦，实在过意不去。一升油就够我撑到波尔多了，要不稍微多给一点儿，以防万一。”
 “我给您两升。一点儿也不麻烦。”他转过身，用法语急促地对司机说了几句。
-“*Oui, monsieur*（是，先生。）”那人应道，随即走到上司跟前，低声说了句什么。后者微微一怔，一时间面露忧色，但立刻回过神来，朝梅里曼走近。
+“是，先生（*Oui, monsieur*），”那人应道，随即走到上司跟前，低声说了句什么。后者微微一怔，一时间面露忧色，但立刻回过神来，朝梅里曼走近。
 “这位亨利（Henri）会派个人拎着两升装的油罐，送到您留车的地方去。”他说，随即又带着一副圆滑的笑容接着道：
 
 ===Original===
@@ -209,9 +214,10 @@ Merriman shook his head.
 He shook hands, declined Merriman’s request to be allowed to pay for the petrol and, cutting short the other’s thanks with a wave of his arm, turned back to the shed.
 
 ===Chinese===
+
 “看见了，科——”梅里曼顿了一顿，望了望那位姑娘，“——科伯恩小姐已经把你们干的这桩事讲给我听了。依我看，这主意妙极了。”
 “是啊，我看这桩买卖会相当赚钱。您不打算久留吧？”
-“在波尔多待两天，先生，然后就动身东去阿维尼翁（Avignon）。”
+“在波尔多待两天，先生，然后就动身东去阿维尼翁。”
 “说真的，我倒有点儿羡慕您。成天守着这些树干和锯子的噪音，人是会腻的。啊，您的汽油来了。”一名工人提着一只红色的壳牌（Shell）油罐走了过来。“那么，梅里曼先生，祝您旅途愉快。恕我不再远送，我手头真还有一摊子事呢。”他微笑着转向女儿。“玛德琳（Madeleine），你送梅里曼先生到大路上，好不好？”
 他握了握手，谢绝了梅里曼要付汽油钱的请求，又一抬手截住对方的道谢，转身回棚屋去了。
 

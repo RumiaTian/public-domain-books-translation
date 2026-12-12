@@ -1581,7 +1581,7 @@ Send their full tributes to the monarch stream;
 
 狂暴的蒂格雷河冲决一重又一重土岗，
 
-蜿蜒的帕斯塔萨弯道环抱整个国度，
+蜿蜒的伊萨河弯道环抱整个国度，
 
 浩瀚奥里诺科河，被召唤着前来
 

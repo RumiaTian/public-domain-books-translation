@@ -210,11 +210,12 @@ In due time we crossed the Channel with William the Conqueror and learned how he
 But it was when he turned to the United States that Professor Morse became most impressive. He placed particular emphasis on the era when our institutions had their beginning. Washington was treated with the greatest reverence, and a high estimate was placed on the statesmanlike qualities and financial capacity of Hamilton, but Jefferson was not neglected. In spite of his many vagaries it was shown that in saving the nation from the danger of falling under the domination of an oligarchy, and in establishing a firm rule of the people which was forever to remain, he vindicated the soundness of our political institutions. The whole course was a thesis on good citizenship and good government. Those who took it came to a clearer comprehension not only of their rights and liberties but of their duties and responsibilities.
 
 ===Chinese===
+
 在阿默斯特的头两年，我读书很勤，成绩却只是平平，全靠父亲劝勉才得继续。到了三年级，我的能力开始增长，功课开始起色，学业也愈发有趣了。我发觉安森·D·莫尔斯教授（Professor Anson D. Morse）的历史课引人入胜。他讲中世纪与近代欧洲，讲得令人振奋，一心要给学生的不止往昔人事的事实，还有它们的意义。他于历史的政治一面功力极深，从查理曼到拿破仑，一个个大人物带到我们面前，眉目分明；又指给我们看大格里高利和英诺森三世的影响。阿贝拉尔与伊拉斯谟的著作论到了，路德与加尔文的重要时代也探了个透彻。
 
 到了时候，我们随征服者威廉渡过海峡，看他如何降伏并整合英格兰王国。议会同王权长期抗争、终获独立地位的意义，向我们阐明；法律之下自由制度如何缓慢生长、终至确立，也向我们细细讲解。我们看着不列颠帝国崛起，直到称霸海上。历代政治家的才略，爱国领袖的坚毅品性——安塞姆与西蒙·德·孟福尔，克伦威尔与清教徒，那些敢于抗衡君主暴政的人——学术的长进，商业的发展，司法的施行——凡此种种乃至更多，都摆在我们眼前供我们思索。通解欧洲历史所必需的一切，我们都学到了。
 
-但莫尔斯教授讲到合众国时，才最见精采。他特别着重我们各项制度发轫的那个时代。华盛顿受着最大的敬意；汉密尔顿的政治家才具与理财本领被推许甚高；杰斐逊也没有被冷落。尽管杰斐逊多有乖异之处，课堂上却表明：正是他使国家免于落入寡头统治的掌握，建立了永固不移的人民之治，从而证明了我们政治制度的健全。整门课程，便是一篇论好公民与好政府的论文。修习这门课的人，对自己的权利与自由有了更清楚的认识，对自己的义务与责任亦然。
+但莫尔斯教授讲到合众国时，才最见精彩。他特别着重我们各项制度发轫的那个时代。华盛顿受着最大的敬意；汉密尔顿的政治家才具与理财本领被推许甚高；杰斐逊也没有被冷落。尽管杰斐逊多有乖异之处，课堂上却表明：正是他使国家免于落入寡头统治的掌握，建立了永固不移的人民之治，从而证明了我们政治制度的健全。整门课程，便是一篇论好公民与好政府的论文。修习这门课的人，对自己的权利与自由有了更清楚的认识，对自己的义务与责任亦然。
 
 ===Original===
 The department of public speaking was under Professor Henry A. Frink. He had a strong hold on his students. His work went along with the other work, practically through the four years, beginning with composition and recitation and passing to the preparation and delivery of orations and participation in public debates. The allied subject of rhetoric I took under Professor John F. Genung, a scholarly man who was held in high respect. The courses in biology, chemistry, economics and geology I was not able to pursue, though they all interested me and were taught by excellent men.
@@ -272,15 +273,16 @@ In him was no pride of opinion, no atom of selfishness. He was a follower of the
 To many my report of his course will seem incomplete and crude. I am not writing a treatise but trying to tell what I secured from his teaching, and relating what has seemed important in it to me, from the memory I have retained of it, since I began it thirty-five years ago. He expected it to be supplemented. He was fond of referring to it as a mansion not made with hands, incomplete, but sufficient for our spiritual habitation. What he revealed to us of the nature of God and man will stand. Against it “the gates of hell shall not prevail.”
 
 ===Chinese===
+
 在伦理上，他教我们：正义自有标准；强权不构成公理；目的不能为手段正名；权宜作为行事原则，必归失败。完善人与人关系的唯一希望，在于恪守服务的法则——在这法则下，人挂念自己该给出的，甚于自己该得到的。当然，人们的勤劳理当有报。凭力气挣来的，无论多少，都归他们所有。但财产的持有，也带着义务：要把它用于更广大的服务。一个人不承认真理、不服从法律、不效忠国家，便是与自己天性交战，便是自戕。所以“罪的工价乃是死”。我们除非理性地活着，便要灭亡——身体上、心智上、灵性上，一齐灭亡。
 
-工作的必要与尊严，被反复致意。天赋才能授予我们，为的是叫我们服务自己、服务同胞。工作，是为着特定目标的明智行动的表现。使人堕落的不是勤劳，而是怠惰。各样的工作，自最早贱的贱役至最尊荣的高位，同样光荣。施加于人类最早的谕命之一，便是“治理这地”。那意味着工作。
+工作的必要与尊严，被反复致意。天赋才能授予我们，为的是叫我们服务自己、服务同胞。工作，是为着特定目标的明智行动的表现。使人堕落的不是勤劳，而是怠惰。各样的工作，自最卑贱的劳役至最尊荣的高位，同样光荣。施加于人类最早的谕命之一，便是“治理这地”。那意味着工作。
 
 他虽与当时流行的某些宗教学说不相合，却给了他的学生最坚实的宗教信念的根基。他不设奥秘，不立教条，从不要求我们凭信仰接受某个理论，而是用事实与逻辑支撑每一个立场。他信圣经，常引它来阐明己说。他解除了宗教与科学之间的一切冲突，指明两者共同立足的基础，便是我们认识真理的能力。
 
 加曼得了一种力量，能把他的学生带上精神生活的高山，让他们单独与神同在。
 
-他身上没有意见的骄矜，没有一毫自私。他是真理的追随者，十字架的门徒，担待了我们众人的软弱。在四年级最后一学期修完他课程的人，在毕业典礼上迎来的才是真正的开端——从此他们要在人生的实际事务中，开始服务同胞的努力。当然，要我们立刻全盘接受他教诲的结果、全然照着去生活，是不可能的。我想他也不曾指望。他不断提醒我们：心灵固然愿意，肉体却是**强壮**的；但只要我们恒久思念这些事，便将荣上加荣，借着日增的智力与德力，变化而成。他说对了。
+他身上没有意见的骄矜，没有一毫自私。他是真理的追随者，十字架的门徒，担待了我们众人的软弱。在四年级最后一学期修完他课程的人，在毕业典礼上迎来的才是真正的开端——从此他们要在人生的实际事务中，开始服务同胞的努力。当然，要我们立刻全盘接受他教诲的结果、全然照着去生活，是不可能的。我想他也不曾指望。他不断提醒我们：心灵固然愿意，肉体却是“强壮”的；但只要我们恒久思念这些事，便将荣上加荣，借着日增的智力与德力，变化而成。他说对了。
 
 在许多人看来，我对他这门课的记述未免残缺而粗陋。我不是在写论文，只是想说出我从他的教导中得到了什么，凭着三十五年前开始修习以来存留的记忆，讲述其中于我看来的要义。他本就指望后人补足。他爱把它比作一座非人手所造的房屋——未完工，却足以安顿我们的灵性。他所启示我们的神与人的本性，必站立得住。任凭“阴间的权柄，不能胜过它”。
 
@@ -334,11 +336,12 @@ I do not feel that anyone ever really masters the law, but it is not difficult t
 All my waking hours were so fully employed that I found little time for play. My college was but eight miles distant, yet I did not have any desire to go back to the intercollegiate games, though I was accustomed to attend the alumni dinner at commencement. There was a canoe club which I joined, on the Connecticut, about a mile over the meadow from the town where I often went on Sunday afternoons. I was full of the joy of doing something in the world. Another reason why I discarded all outside enterprises and kept strictly to my work and my books was because I was keeping my monthly expenditures within thirty dollars which was furnished me by my father. He would gladly have provided me more had I needed it, but I thought that was enough and was determined to live within it, which I did. Not much was left for any unnecessary pleasantries of life.
 
 ===Chinese===
+
 所里的藏书，不久便显得过于浩繁，不合我用，我便买了一批学生用的教科书和判例集，都是备考律师资格的主科所需。有了它们，我得以更快地熟悉主要的法律原则，因为寻常为律师书斋备的论著，动辄网罗一切权威判例，无关宏旨的细目太多，而我要的是法律的大纲大本。不多时，合同、侵权、证据和不动产，我都能应付了，马萨诸塞的诉讼程式也略知一二，制定法的实务一面，也有相当的面熟。
 
 我不觉得有谁曾真正精通法律；但精通法律的门径并不难——给定一组事实，便知道如何调集几乎一切适用的判例。依我看，律师办错了案子的事实，与办错了案子的法律，次数大约不相上下。
 
-醒着的时辰排得满满的，寻不出多少玩耍的工夫。母校不过八英里远，我却无意回去看校际比赛，虽然毕业典礼日的校友聚餐，我照例是要到的。康涅狄格河上有一个独木舟俱乐部，我加入了；从镇上越过草场约一英里便是，星期日下午我常去。我心里满是投身世事、做点事情的欢喜。我把一切旁骛都撇开，守定工作和书本，还有一个缘故：我给自己限定了每月三十元的用度——钱是父亲供给的。若我真需要，他多给些也是乐意的，但我觉得尽够了，打定主意不越这条线，也果真没有越。人生不必要的赏心乐事，便所剩无几了。
+醒着的时辰排得满满的，寻不出多少玩耍的工夫。母校不过八英里远，我却无意回去看校际比赛，虽然毕业典礼日的校友聚餐，我照例是要到的。康涅狄格河上有一个独木舟俱乐部，我加入了；从镇上越过草场约一英里便是，星期日下午我常去。我心里满是投身世事、做点事情的欢喜。我把一切旁骛都撇开，守定工作和书本，还有一个缘故：我给自己限定了每月三十美元的用度——钱是父亲供给的。若我真需要，他多给些也是乐意的，但我觉得尽够了，打定主意不越这条线，也果真没有越。人生不必要的赏心乐事，便所剩无几了。
 
 ===Original===
 Soon after I entered the office Mr. Hammond was elected District Attorney and Mr. Field became Mayor of the city, so that I saw something of the working of the city government and the administration of the criminal law.

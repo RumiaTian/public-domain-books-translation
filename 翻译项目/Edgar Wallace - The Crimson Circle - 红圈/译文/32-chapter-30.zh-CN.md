@@ -178,8 +178,6 @@ Inspector Parr hung up the receiver deliberately.
 
 “哼，他到底知道些什么？”他自言自语道。他讲这话的当口，德里克·耶尔那双锐利的眼睛始终没有离开探长的脸，此刻倏地闪过一道异样的光。
 
----
-
 ===Original===
 Thalia Drummond had finished her simple dinner and was engaged in the domestic task of darning a stocking. Her undomestic task, which was of greater urgency, was to prevent herself thinking of Jack Beardmore. There were times when the thought of him was an acute agony, and since such moments of quietness and solitude as these were favourable for such meditation, she had just put down her work and turned to something new for distraction, when the door bell rang.
 

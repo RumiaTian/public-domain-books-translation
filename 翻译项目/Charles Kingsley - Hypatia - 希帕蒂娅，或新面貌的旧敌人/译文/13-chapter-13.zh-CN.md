@@ -6,7 +6,8 @@
 "Here am I, at last!" said Raphael Aben-Ezra to himself. "Fairly and safely landed at the very bottom of the bottomless; disporting myself on the firm floor of the primeval nothing, and finding my new element, like boys when they begin to swim, not so impracticable after all. No man, angel, or demon, can this day cast it in my teeth that I am weak enough to believe or disbelieve any phenomenon or theory in or concerning heaven or earth; or even that any such heaven, earth, phenomena, or theories exist—or otherwise.… I trust that is a sufficiently exhaustive statement of my opinions?… I am certainly not dogmatic enough to deny—or to assert either—that there are sensations… far too numerous for comfort… but as for proceeding any further, by induction, deduction, analysis, or synthesis, I utterly decline the office of Arachne, and will spin no more cobwebs out of my own inside—if I have any. Sensations? What are they, but parts of oneself—if one has a self! What put this child's fancy into one's head, that there is anything outside of one which produces them? You have exactly similar feelings in your dreams, and you know that there is no reality corresponding to them—No, you don't! How dare you be dogmatic enough to affirm that? Why should not your dreams be as real as your waking thoughts? Why should not your dreams be the reality, and your waking thoughts the dream? What matter which?"
 
 ===Chinese===
-「我总算到了这里！」拉斐尔·阿本-以斯拉（Raphael Aben-Ezra）自言自语道。「稳稳当当、平平安安地降落到了无底深渊的最底处；在太初虚无那坚实的地板上嬉戏自如，发觉这新天地——就像孩子们刚学游泳时一样——到底也并非那样难以驾驭。今日无论何人——人也好，天使也好，魔鬼也好——都不能指责我软弱到竟然相信或是不信天上地下任何现象或理论；甚至不能指责我断言这类天地、现象、理论的存在——或是不存在。……我想，这总算是一份相当穷尽的我之意见书了吧？……我当然不至于武断到去否认——也不至于去断言——确有种种感觉存在……多得令人不安……可要再往前推进一步，无论归纳、演绎、分析还是综合，我一概谢绝阿拉克涅（Arachne）那份差事，绝不再从自己肚子里——如果我真有肚子的话——吐丝结什么蛛网。感觉？它们算什么，不过是自己的一部分——如果真有一个自己的话！是谁把这种孩子气的念头塞进人脑子里，以为身外还有什么东西产生了它们？你在梦中所感受的与这毫无二致，而你却知道并无与之相应的实在——不，你并不知道！你怎么敢如此武断地断言？凭什么你的梦就不该和你的醒思一样真实？凭什么你的梦就不该是实在，而你的醒思反倒是梦？是梦是醒，又有什么要紧？」
+
+「我总算到了这里！」拉斐尔·阿本-以斯拉（Raphael Aben-Ezra）自言自语道。「稳稳当当、平平安安地降落到了无底深渊的最底处；在太初虚无那坚实的地板上嬉戏自如，发觉这新天地——就像孩子们刚学游泳时一样——到底也并非那样难以驾驭。今日无论何人——人也好，天使也好，魔鬼也好——都不能指责我软弱到竟然相信或是不信天上地下任何现象或理论；甚至不能指责我断言这类天地、现象、理论的存在——或是不存在。……我想，这总算是一份相当穷尽的我之意见书了吧？……我当然不至于武断到去否认——也不至于去断言——确有种种感觉存在……多得令人不安……可要再往前推进一步，无论归纳、演绎、分析还是综合，我一概谢绝阿剌克涅（Arachne）那份差事，绝不再从自己肚子里——如果我真有肚子的话——吐丝结什么蛛网。感觉？它们算什么，不过是自己的一部分——如果真有一个自己的话！是谁把这种孩子气的念头塞进人脑子里，以为身外还有什么东西产生了它们？你在梦中所感受的与这毫无二致，而你却知道并无与之相应的实在——不，你并不知道！你怎么敢如此武断地断言？凭什么你的梦就不该和你的醒思一样真实？凭什么你的梦就不该是实在，而你的醒思反倒是梦？是梦是醒，又有什么要紧？」
 
 ===Original===
 "What matter indeed? Here have I been staring for years—unless that, too, is a dream, which it very probably is—at every mountebank 'ism' which ever tumbled and capered on the philosophic tightrope; and they are every one of them dead dolls, wooden, worked with wires, which are *petitiones principii*.… Each philosopher begs the question in hand, and then marches forward, as brave as a triumph, and prides himself—on proving it all afterwards. No wonder that his theory fits the universe, when he has first clipped the universe to fit his theory. Have I not tried my hand at many a one—starting, too, no one can deny, with the very minimum of clipping,… for I suppose one cannot begin lower than at simple 'I am I'… unless—which is equally demonstrable—at 'I am not I.' I recollect—or dream—that I offered that sweet dream, Hypatia, to deduce all things in heaven and earth, from the Astronomics of Hipparchus to the number of plumes in an archangel's wing, from that one simple proposition, if she would but write me out a demonstration of it first, as some sort of *ποῦ στῶ* for the apex of my inverted pyramid. But she disdained.… People are apt to disdain what they know they cannot do.… 'It was an axiom,' it was, 'like one and one making two.'… How cross the sweet dream was, at my telling her that I did not consider that any axiom either, and that one thing and one thing seeming to us to be two things, was no more proof that they really were two, and not three hundred and sixty-five, than a man seeming to be an honest man, proved him not to be a rogue; and at my asking her, moreover, when she appealed to universal experience, how she proved that the combined folly of all fools resulted in wisdom!"
@@ -49,9 +50,8 @@ As he spoke, a column of troops came marching across the field, straight towards
 
 
 ===Chinese===
-「话虽如此，我并不打算否认它。……我不是武断的人。那些幻影分明是直奔我这塔楼来的！罢了，碰碰运气，逃走也许稳当些。至于丧失感觉，」他一面说，一面站起身来，往褡裢里塞了几块发霉的面包皮，「那和别的事一样，是无法证明的。为什么——若此时此地，我还有几分借口可以自命为一处一物，我已为我种种感觉的繁多而发狂；那么待我被吃掉、化为尘土、在许多地方无可争辩地成为许多东西时，又将如何？……种种感觉岂不要按——不堪设想！我恨不得咒骂一声，只要我有什么可以指以为誓！被转变成四十只不同的肮脏食腐乌鸦的感觉中枢，外加两三只狐狸、一只大黑甲虫的！我要逃了，就像别人那样逃……假如真有别人的话。来吧，布朗（Bran）！」
 
----
+「话虽如此，我并不打算否认它。……我不是武断的人。那些幻影分明是直奔我这塔楼来的！罢了，碰碰运气，逃走也许稳当些。至于丧失感觉，」他一面说，一面站起身来，往褡裢里塞了几块发霉的面包皮，「那和别的事一样，是无法证明的。为什么——若此时此地，我还有几分借口可以自命为一处一物，我已为我种种感觉的繁多而发狂；那么待我被吃掉、化为尘土、在许多地方无可争辩地成为许多东西时，又将如何？……种种感觉岂不要按——不堪设想！我恨不得咒骂一声，只要我有什么可以指以为誓！被转变成四十只不同的肮脏食腐乌鸦的感觉中枢，外加两三只狐狸、一只大黑甲虫的！我要逃了，就像别人那样逃……假如真有别人的话。来吧，布朗（Bran）！」
 
 ===Original===
 
@@ -263,11 +263,10 @@ Raphael rose with a shrug, and joined in the work.
 
 
 ===Chinese===
+
 布朗坐下，也看着。那可怜姑娘娇嫩的手被石头磨出血来；她金色的长发披散下来遮住眼睛，缠在她焦躁的指间；可她仍旧发疯似的刨着。布朗似乎忽然明白了这是怎么回事，冲上去帮忙，也使出全力刨了起来。
 
 拉斐尔耸耸肩站起身，加入了这工作。
-
----
 
 ===Original===
 
@@ -403,6 +402,7 @@ He caught the mule, lifted the wounded man into the saddle, and the cavalcade se
 "If we arrive there before sundown, we are saved," said he.
 
 ===Chinese===
+
 「上帝鉴察——断断不是！我岂不也是赫拉克利安（Heraclian）军中之人？」
 
 「不错；这位姑娘方才为你急成了那般大傻瓜，竟连这条狗都受了她的传染。」
@@ -413,7 +413,7 @@ He caught the mule, lifted the wounded man into the saddle, and the cavalcade se
 
 「我来抱它们，」姑娘说；布朗瞧着这交接，面带几分犹疑，随后似乎打定了主意，一切都妥当，便心满意足地把头伸到姑娘手底下。
 
-「咦？你信得过她，布朗？」拉斐尔低声道。「你若也要我同样地单纯，我可真得从你的指教里解放出来了。且住！那边 wandering 有一头没人骑的骡子；不妨也征用它入役。」
+「咦？你信得过她，布朗？」拉斐尔低声道。「你若也要我同样地单纯，我可真得从你的指教里解放出来了。且住！那边有一头没人骑的骡子在游荡；不妨也征用它入役。」
 
 他捉住那骡子，把伤者扶上鞍，一行人便出发了；他们离开大路，拐进一条小径——那军官似乎对这一带烂熟于胸，保证这条路能经由一条僻径把他们带到奥斯提亚。
 
@@ -587,6 +587,7 @@ The officer looked down on with a stately, loving sorrow. Raphael caught his eye
 But, for some reason or other, Raphael sneered no more for a full half-hour.
 
 ===Chinese===
+
 「哼！那位大辩证家若是把他那套说服的本事用在赫拉克利安本人身上，于天下苍生或更为有益。」
 
 「他这样做了，却徒然。」
@@ -599,7 +600,7 @@ But, for some reason or other, Raphael sneered no more for a full half-hour.
 
 「那我替你的眼力惋惜，先生，」那总督严厉地说，「若你所见的那副堂皇气派仅止于此。」
 
-「我亲爱的先生，我并不怀疑他的卓绝——乃至他的灵感。他当年选准了最恰当的时机，给他那位老袍泽斯提里科（Stilicho）一刀，何其精当！不过，说实在话，咱们两个历世之人，到此总该如何道：人各有其价。」
+「我亲爱的先生，我并不怀疑他的卓绝——乃至他的灵感。他当年选准了最恰当的时机，给他那位老袍泽斯提里科（Stilicho）一刀，何其精当！不过，说实在话，咱们两个历世之人，到此总该知道：人各有其价。」
 
 「哦，嘘！嘘！」姑娘低声道，「你猜不到你叫他多难受。他是崇拜伯爵的。带他到这里来的，并非他所假装的野心，而只是对伯爵的忠诚——他是违心而来的。」
 

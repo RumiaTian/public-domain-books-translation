@@ -6,7 +6,8 @@ It had taken George some considerable time to establish connection with the Wadd
 A yeasty feeling of pleasure and goodwill towards his species filled him as he hung up the receiver. If Molly had started back to New York, he might expect to see her at any moment now. His heart swelled: and the fact that he was in the unfortunate position of being a fugitive from justice and the additional fact that the bloodhound of the Law most interested in his movements was probably somewhere very close at hand entirely escaped him. Abandoning the caution which should have been the first thought of one situated as he was, he burst into jovial song.
 
 ===Chinese===
-乔治费了好大的工夫，才同亨普斯特德的沃丁顿家宅接通了电话；可是等到接通，却只落得被告知：莫莉似乎不在宅子里。
+
+乔治费了好大的工夫，才同亨普斯特德的沃丁顿家宅接通了电话；可是等到接通，却只落得被告知：莫莉似乎不在宅子里。一个瑞典口音告诉他，她开着她的双座小汽车回来过，但在屋里待了一小会儿又开走了。
 “好极了！”乔治说。这时，他的报告人眼看又要退回她的母语去了。
 挂上听筒，一股发酵般翻腾的喜悦，外加一股善待世人的温情，充满了他全身。既然莫莉已经动身回纽约，他眼下随时都可能见到她。他的心胸为之鼓胀；至于自己正不幸沦为一名在逃之犯，以及那条对他的行踪最感兴趣的法律猎犬多半就在咫尺之间，这两桩事实，他全然忘在了脑后。处在他的境地，谨慎本该是头一件要紧事，他却把它抛到了九霄云外，纵声欢唱起来。
 
@@ -505,12 +506,11 @@ Mrs. Waddington’s eyes glistened. She put her arm through his.
 “George,” she said, “I have misjudged you. I could wish Molly no better husband.”
 
 ===Chinese===
+
 “讲给我听听。”
 “是这样，他要逮捕我，我就拿桌布罩住他的脑袋，然后结结实实喂了他两三记拳头，叫他撒了手。”
 沃丁顿夫人两眼放光。她挽住了他的胳膊。
 “乔治，”她说，“是我错看了你。莫莉能嫁的丈夫，再没有比你更好的了。”
-
----
 
 ===Original===
 Hamilton Beamish stood in the moonlight, swinging his dumbbells. Having done this for awhile, he embarked on a few simple setting-up exercises. He stood with his feet some six inches apart, his toes turned slightly out: then, placing his hands on his hips, thumbs back, bent slightly forward from the shoulders﻿—not from the hips. He retracted the lower abdomen, and, holding it retracted, leaned well over to the left side, contracting the muscles of the left side forcibly. He kept his legs straight all the time, his knees stiff. He reversed to right side, and repeated twenty times﻿—ten right, ten left. This exercise was done slowly and steadily, without jerking.

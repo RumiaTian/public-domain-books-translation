@@ -35,6 +35,7 @@
 
 ===Chinese===
 “这话听着简直不可能，”玛丽亚喃喃道。
+
 ===Original===
 “Oh, I know it does, but it is true all the same; and to make my story plain I shall have to go back nearly eighteen years. The events which led to my making Louis Delahay’s acquaintance took place near Florence at the time I mentioned.”
 
@@ -70,6 +71,7 @@
 
 ===Chinese===
 “在我听来却不然，”德拉海夫人凄然说。“对一个经历过我所经历的种种的女人来说，再没有什么事情称得上难以置信了。不过你接着讲吧。你把首饰托付给一个素不相识、连面孔都没见过的人，然后又回家去了。”
+
 ===Original===
 “Indeed, I did. And we should never have known one another even if we had met. I went back to the villa, and afterwards we returned to our estate. But it was not for long. A month or two later my husband was found dead in bed, and it was proved beyond question that he had been poisoned. Then began a time for me﻿—a time of terror and anxiety so great that I sometimes marvelled that I retained my reason. For four years the torture lasted, and then, at length, I was free. I was in so strange and morbid a condition that the sight of a human face was hateful to me. I wanted to go off and live on some distant island until I recovered my nerve and strength again. I succeeded at length in finding the place I needed, and for twelve or thirteen years I led a life of absolute seclusion in a little cottage high up the Italian Alps. I had taken a certain amount of money with me, but I woke up to the fact one day that my means were exhausted. You must know that I fled straight away, as soon as the last trial was finished, and that all those years I never saw a single face that was familiar to me. But by the end of that period I was quite myself again. I felt a strange longing to go into the world and see what life was like once more. Besides, there was my child to consider.”
 

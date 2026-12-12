@@ -8,11 +8,12 @@ Peregrine was in a dark chamber, next to the showroom in which he was wont to re
 At length sounded the little silver bell﻿—the chamber door was flung open, and in rushed Peregrine, amidst a whole fireflood of variegated Christmas lights. Quite petrified, he remained standing at the table, on which the finest gifts were arranged in the most handsome order, and only a loud “oh!” forced itself from his breast. Never before had the Christmas tree borne such splendid fruits, for every sweetmeat that can be named, and amongst them many a golden nut, many a golden apple from the garden of the Hesperides hung upon the boughs, which bent beneath their burden. The provision of choicest playthings, fine leaden soldiers, hunting trains of the same, picture books, etc. is not to be told. But as yet he did not venture to touch any part of the wealth presented to him; he could only occupy himself in mastering his wonder, and comprehending the idea of his good fortune in all this being really his.
 
 ===Chinese===
+
 从前——可是如今还有哪位作家敢这样开头讲故事呢？老掉牙啦！乏味透顶啦！文雅的——或者不如说全不文雅的——读者们就是这样嚷嚷的：遵照古罗马老诗人的明智教诲，他们巴不得一开卷就被径直抛进*故事的中段*（*in medias res*，直入主题）。于是他觉得，仿佛有位刚进门的长舌客人正在舒展开身子、清着嗓子，预备开始一篇没完没了的宏论，便气冲冲地合上了这本方才翻开的书。《跳蚤大师》（*Master Flea*）这篇奇妙故事的编者本人倒认为，这个开头是个非常好的开头，甚至不妨说是一切史传最好不过的开头，正因如此，当今最了不起的故事讲述者们——也就是保姆们、老太太们之流——历来都用它。不过，既然每个作者写书首先都是为了让人读，他——也就是说，上述那位编者——无论如何也不肯剥夺好心的读者真正做他读者的乐趣。因此他索性不再多绕弯子，立刻告诉读者：本书所要讲的种种奇遇的主人公佩雷格林·蒂斯（Peregrine Tyss），还从来不曾在任何一个圣诞夜，像他的奇遇的叙述由此开始的那一夜那样，感到自己的心因忐忑而欢欣的期待跳得这样厉害。
 
 佩雷格林待在一间黑屋子里，紧挨着那间他惯于领取圣诞礼物的陈设室。他在里面蹑手蹑脚地走来走去，把耳朵贴在门上听了一会儿，然后悄悄在角落里坐下，闭上眼睛，深深吸着从那圣殿里源源涌出的杏仁糖膏和姜饼的神秘香气。而当他突然睁开眼，被从门缝里漏进来、在墙上四处跳动的一道道亮光晃得眼花缭乱时，一阵甜美而神秘的战栗又会穿透他的全身。
 
-小银铃终于响了——房门豁然推开，佩雷格林迎着一整片五彩圣诞烛光汇成的火海冲了进去。他呆若木鸡地站在桌前，桌上最精美的礼物摆得整整齐齐、堂堂皇皇，只有一声响亮的"哦！"从他胸中迸了出来。圣诞树从来不曾结过这么辉煌的果实：凡叫得出名字的糖果蜜饯应有尽有，其中还有许多金色的坚果、许多赫斯珀里得斯（the Hesperides）圣园的金苹果，沉甸甸地挂满枝头，压得树枝都弯了下来。至于那些精选的玩具——精致的铅兵、同是铅铸的狩猎队伍、图画书等等——就更数不胜数了。可是他还不敢碰一碰眼前这份财富，只能先忙着按捺自己的惊异，好把这一切当真全归自己所有的鸿运，在心里理出个头绪来。
+小银铃终于响了——房门豁然推开，佩雷格林迎着一整片五彩圣诞烛光汇成的火海冲了进去。他呆若木鸡地站在桌前，桌上最精美的礼物摆得整整齐齐、堂堂皇皇，只有一声响亮的“哦！”从他胸中迸了出来。圣诞树从来不曾结过这么辉煌的果实：凡叫得出名字的糖果蜜饯应有尽有，其中还有许多金色的坚果、许多赫斯珀里得斯（the Hesperides）圣园的金苹果，沉甸甸地挂满枝头，压得树枝都弯了下来。至于那些精选的玩具——精致的铅兵、同是铅铸的狩猎队伍、图画书等等——就更数不胜数了。可是他还不敢碰一碰眼前这份财富，只能先忙着按捺自己的惊异，好把这一切当真全归自己所有的鸿运，在心里理出个头绪来。
 
 ===Original===
 “O my dear parents! O my good Alina!” so he exclaimed, with feelings of the highest transport.
@@ -24,11 +25,12 @@ At length sounded the little silver bell﻿—the chamber door was flung open, a
 This somewhat violent riding, which had caused an outrageous noise in the room, and indeed through the whole house, was now over, and Peregrine seated himself at the table, that he might quietly take a nearer view of the other splendid presents. With great delight he devoured some of the marzipan, while he set in motion the limbs of the different puppets, peeped into the various picture books, mustered his army, which he with reason deemed invincible, since not a single soldier had a stomach in his body, and at last proceeded to the business of the chase. To his great vexation, he discovered that there was only a hare and fox hunt, and that the stag and wild boar chase were altogether wanting. These, too, ought to have been there, as none better knew than Peregrine, he himself having purchased the whole with unspeakable care and trouble.
 
 ===Chinese===
-"哦，我亲爱的父母！哦，我的好阿莉娜（Alina）！"他心花怒放到了极点，这样欢呼道。
 
-"怎么样，我的小佩雷格林？"阿莉娜答道，"我办得好吗？你是真心打心眼儿里高兴吗，我的孩子？不走近来瞧瞧这些漂亮玩意儿吗？不想试试新的摇木马和那只漂亮的狐狸吗？"
+“哦，我亲爱的父母！哦，我的好阿莉娜（Alina）！”他心花怒放到了极点，这样欢呼道。
 
-"好一匹骏马，"佩雷格林噙着欢喜的泪花，端详着那匹套了辔头的摇木马说，"好一头纯种阿拉伯名驹！"说着他立刻跨上他那匹骄傲的骏马。尽管佩雷格林平素想必是位出色的骑手，这一回却准是出了什么岔子，因为狂性大发的庞提菲尔（Pontifer）——那马就叫这个名字——猛地人立起来，把他掀了下来，摔得他两条腿可怜巴巴地直蹬。不过，还没等吓得半死的阿莉娜赶过来救他，他已经重新爬起，一把抓住了马笼头；那马向后连踢，还想夺路而逃。他再度翻身上马，凭着力气和技巧使出全套马术，终于叫这匹烈马服了道理：它哆哆嗦嗦、喘着粗气，认佩雷格林做了自己的主人。等他下了马，阿莉娜便把这匹被降服的马牵进了它的马厩。
+“怎么样，我的小佩雷格林？”阿莉娜答道，“我办得好吗？你是真心打心眼儿里高兴吗，我的孩子？不走近来瞧瞧这些漂亮玩意儿吗？不想试试新的摇木马和那只漂亮的狐狸吗？”
+
+“好一匹骏马，”佩雷格林噙着欢喜的泪花，端详着那匹套了辔头的摇木马说，“好一头纯种阿拉伯名驹！”说着他立刻跨上他那匹骄傲的骏马。尽管佩雷格林平素想必是位出色的骑手，这一回却准是出了什么岔子，因为狂性大发的庞提菲尔（Pontifer）——那马就叫这个名字——猛地人立起来，把他掀了下来，摔得他两条腿可怜巴巴地直蹬。不过，还没等吓得半死的阿莉娜赶过来救他，他已经重新爬起，一把抓住了马笼头；那马向后连踢，还想夺路而逃。他再度翻身上马，凭着力气和技巧使出全套马术，终于叫这匹烈马服了道理：它哆哆嗦嗦、喘着粗气，认佩雷格林做了自己的主人。等他下了马，阿莉娜便把这匹被降服的马牵进了它的马厩。
 
 这场颇为狂暴的骑术表演，闹出的动静震得满屋子、乃至整栋房子鸡犬不宁，如今总算收了场。佩雷格林在桌边坐下，好安安静静地细看其余的精美礼物。他一面津津有味地大嚼杏仁糖膏，一面摆弄各个木偶的胳膊腿，翻看一本本图画书，检阅他的大军——他满有理由认为这支军队所向无敌，因为队伍里没有一个兵肚子里长着肚子——最后才着手操办狩猎的事。让他大为恼火的是，他发现这里只有猎兔和猎狐的行头，猎鹿和猎野猪的队伍压根儿不见踪影。而这些本该是齐全的——这一点谁也不如佩雷格林清楚，因为这一整套都是他本人费了说不出的心血和周折亲自置办的。
 
@@ -40,11 +42,12 @@ Much mistaken would he be who should imagine that Peregrine Tyss was a child, to
 Mr. Peregrine Tyss had got to his six-and-thirtieth year, and herein had passed almost the best of life. Six years before, he was said to be a handsome man; now he was with reason called a man of gentlemanly appearance, but at all times﻿—then, as well as now﻿—it was the cry of all, that he lived too much to himself, that he did not know life, and was manifestly suffering under a diseased melancholy. Fathers, whose daughters were just marriageable, thought that to get rid of this melancholy, the good Tyss could do nothing better than marry; he had a free choice, and had little reason to fear a negative. The opinion of the fathers was at least correct in regard to the latter point, insomuch as Mr. Tyss, besides being, as before said, a man of gentlemanly appearance, possessed a considerable property, left to him by his father, Mr. Balthasar Tyss, a very respectable merchant. Maidens who have got beyond the heyday of love﻿—that is, who are at least three or four-and-twenty years old﻿—when such highly gifted men put the innocent question of “Will you bless me with your hand, dearest?” seldom do otherwise than answer, with blushing cheeks and downcast eyes, “Speak to my parents, sir; I shall obey them﻿—I have no will,” while the parents fold their hands and say, “If it is the will of Heaven, we have nothing against it, son.”
 
 ===Chinese===
+
 且慢！作者若是只管这样信口讲下去，全然不想一想：这些圣诞夜的安排究竟是什么意思，他本人心里固然有数，好心的读者却蒙在鼓里，而读者是巴不得把不明白的地方弄清楚的——那么人家就难免要闹出种种尴尬的误会；所以，事先给好心的读者提个醒，看来是大有必要的。
 
 谁要是以为佩雷格林·蒂斯是个孩子，以为有哪位慈爱的母亲、或者别的哪位深情款款、名字起得挺罗曼蒂克唤作阿莉娜的女子，一直在给他送圣诞礼物——那可就大错特错了！
 
-佩雷格林·蒂斯先生已经到了三十六岁上，一生中最好的年华差不多都交代在这里头了。据说六年之前，他还是个俊俏的男人；如今则有充分的理由被称作一位仪表堂堂的绅士，可是无论当年还是如今，众口一词的都是：他活得太封闭，不懂生活，分明害着一种病态的忧郁症。家里有女儿正当年可嫁的父亲们认为，要治好这忧郁症，好心的蒂斯再没有比娶上一房更好的法子了；他尽可以随意挑拣，几乎不必担心吃到闭门羹。至少在后一点上，父亲们的看法是不错的，因为蒂斯先生除了上文所说仪表堂堂之外，还坐拥一笔可观的财产，是父亲巴尔塔萨·蒂斯先生（Mr. Balthasar Tyss）——一位极受敬重的商人——留给他的。早已过了怀春盛年的姑娘们——也就是说，至少已经二十四五岁的姑娘们——遇到这种天赋卓绝的男子天真地发问"最亲爱的，你肯把手伸给我、赐我幸福吗？"的时候，多半只会红着脸、垂着眼答道："请去跟我父母说吧，先生；我听他们的——我自己做不了主。"而父母们则双手一合："若是天意如此，我们并无异议，孩子。"
+佩雷格林·蒂斯先生已经到了三十六岁上，一生中最好的年华差不多都交代在这里头了。据说六年之前，他还是个俊俏的男人；如今则有充分的理由被称作一位仪表堂堂的绅士，可是无论当年还是如今，众口一词的都是：他活得太封闭，不懂生活，分明害着一种病态的忧郁症。家里有女儿正当年可嫁的父亲们认为，要治好这忧郁症，好心的蒂斯再没有比娶上一房更好的法子了；他尽可以随意挑拣，几乎不必担心吃到闭门羹。至少在后一点上，父亲们的看法是不错的，因为蒂斯先生除了上文所说仪表堂堂之外，还坐拥一笔可观的财产，是父亲巴尔塔萨·蒂斯先生（Mr. Balthasar Tyss）——一位极受敬重的商人——留给他的。早已过了怀春盛年的姑娘们——也就是说，至少已经二十四五岁的姑娘们——遇到这种天赋卓绝的男子天真地发问“最亲爱的，你肯把手伸给我、赐我幸福吗？”的时候，多半只会红着脸、垂着眼答道：“请去跟我父母说吧，先生；我听他们的——我自己做不了主。”而父母们则双手一合：“若是天意如此，我们并无异议，孩子。”
 
 ===Original===
 But Mr. Peregrine Tyss seemed inclined to nothing less than marriage, for besides that he was in general averse to society, he showed more particularly a strange idiosyncrasy towards the female race. The mere proximity of any woman would bring the perspiration on his forehead, and if actually accosted by a tolerably handsome girl, he would fall into an agony that fettered his tongue, and caused a cramp-like trembling through all his limbs. Hence, perhaps, it was that his old servant was so ugly, that, in the neighbourhood where Mr. Peregrine Tyss lived, she passed for a wonder in natural history. The black, rugged, half-grey hair accorded well with the red bleary eyes, and just as well agreed the thick copper nose with the pale blue lips, in forming the image of an aspirant to the Blocksberg;1 so that two centuries earlier, she would hardly have escaped the stake, instead of being, as now, esteemed by Mr. Peregrine, and others too, for a good sort of person. This, in fact, she was, and might therefore well be forgiven, if she comforted her body with many a little dram in the course of the day, or, perhaps, too often took out from her stomacher a huge black japanned snuffbox, and fed her respectable nose very richly with pure Oppenbacher. The kind reader has already observed that this remarkable person is the very same Alina who managed the business of the Christmas boxes. Heaven knows how she came by the celebrated name of the Queen of Golconda!
@@ -54,9 +57,10 @@ But if the fathers desired that the rich agreeable Mr. Peregrine should lay asi
 It has been already said that his father was a rich and respectable merchant; when to this is added that he owned a handsome house in the Horse Market, and that in this house, in the very same chamber where the little Peregrine had always received his Christmas boxes, the grownup Peregrine was now receiving them, there is no room to doubt that the place of the strange adventures to be narrated in this history is the celebrated city of Frankfurt am Main. Of his parents little more is to be told than that they were quiet honest folks, of whom no one could speak anything but good. The unbounded esteem which Mr. Tyss enjoyed upon ’Change he owed to two circumstances: he always speculated well and safely, gaining one sum after the other, while at the same time he never presumed, but remained modest as before, and made no boast of his wealth, which he showed merely by his haggling about nothing, and being indulgence itself towards insolvent debtors who had fallen into misfortune, even though it were deservedly.
 
 ===Chinese===
-可是佩雷格林·蒂斯先生分明最不想的就是结婚，因为除了素来厌恶交际之外，他对女性一族还格外表现出一种古怪的僻性。只要有哪个女人靠近他，他额头上就会沁出汗来；倘若当真被一个颇有几分姿色的姑娘搭了话，他就会陷入一种苦楚：舌头打了结，四肢抽筋似地发抖。也许正因如此，他的老女仆才会丑成那样——在佩雷格林·蒂斯先生居住的这一带，她简直被看作博物学上的一大奇观。那乌黑粗硬、半已花白的头发，配上一双红红的烂糊眼，正相得益彰；那只厚墩墩的紫铜色鼻子，配上一副青白的嘴唇，也同样般配——凑成了一副汲汲于奔赴布罗肯山;1的候补女巫的画像，以至于若是早生两个世纪，她准难逃火刑柱，哪还能像如今这样，被佩雷格林先生——还有旁人——视为一个好人。她确实是个好人，因此，她若是在白天里一口口小酒暖暖身子，或者也许过于频繁地从胸衣里掏出一只巨大的黑漆鼻烟盒，用纯正的奥彭巴赫（Oppenbacher）把她那只可敬的鼻子喂得饱饱的，也就尽可以原谅了。好心的读者想必已经看出，这位奇人正是操办圣诞礼物事务的阿莉娜本人。天知道她是怎样挣来"戈尔康达女王（Queen of Golconda）"这响亮名号的！
 
-可是，如果说做父亲的盼着富有而讨人喜欢的佩雷格林先生抛开对女人的恐惧、痛痛快快地结婚，那么老光棍们则相反，说他独身到底做得极对，因为他那副心性跟婚姻压根儿不般配。不幸的是，一说到"心性"二字，不少人便做出一副高深莫测的脸色，若追根究底地一问，他们就会说得相当明白：佩雷格林·蒂斯先生脑子里时不时有点裂缝。传播这个说法的众多人等，多半属于那种坚定信奉以下道理的人：人生这条大路必须循着理性与审慎行走，而鼻子就是最好的向导；他们宁可给自己戴上眼罩，也不肯被路旁任何一丛香草、一片花繁的草甸引得偏离正道。不过话说回来，佩雷格林身上确实有许多让人捉摸不透的地方，这倒也是实情。
+可是佩雷格林·蒂斯先生分明最不想的就是结婚，因为除了素来厌恶交际之外，他对女性一族还格外表现出一种古怪的僻性。只要有哪个女人靠近他，他额头上就会沁出汗来；倘若当真被一个颇有几分姿色的姑娘搭了话，他就会陷入一种苦楚：舌头打了结，四肢抽筋似地发抖。也许正因如此，他的老女仆才会丑成那样——在佩雷格林·蒂斯先生居住的这一带，她简直被看作博物学上的一大奇观。那乌黑粗硬、半已花白的头发，配上一双红红的烂糊眼，正相得益彰；那只厚墩墩的紫铜色鼻子，配上一副青白的嘴唇，也同样般配——凑成了一副汲汲于奔赴布罗肯山¹的候补女巫的画像，以至于若是早生两个世纪，她准难逃火刑柱，哪还能像如今这样，被佩雷格林先生——还有旁人——视为一个好人。她确实是个好人，因此，她若是在白天里一口口小酒暖暖身子，或者也许过于频繁地从胸衣里掏出一只巨大的黑漆鼻烟盒，用纯正的奥彭巴赫（Oppenbacher）把她那只可敬的鼻子喂得饱饱的，也就尽可以原谅了。好心的读者想必已经看出，这位奇人正是操办圣诞礼物事务的阿莉娜本人。天知道她是怎样挣来“戈尔康达女王（Queen of Golconda）”这响亮名号的！
+
+可是，如果说做父亲的盼着富有而讨人喜欢的佩雷格林先生抛开对女人的恐惧、痛痛快快地结婚，那么老光棍们则相反，说他独身到底做得极对，因为他那副心性跟婚姻压根儿不般配。不幸的是，一说到“心性”二字，不少人便做出一副高深莫测的脸色，若追根究底地一问，他们就会说得相当明白：佩雷格林·蒂斯先生脑子里时不时有点裂缝。传播这个说法的众多人等，多半属于那种坚定信奉以下道理的人：人生这条大路必须循着理性与审慎行走，而鼻子就是最好的向导；他们宁可给自己戴上眼罩，也不肯被路旁任何一丛香草、一片花繁的草甸引得偏离正道。不过话说回来，佩雷格林身上确实有许多让人捉摸不透的地方，这倒也是实情。
 
 已经说过，他父亲是一位富有而受人敬重的商人；再补上一句——他在马市（the Horse Market）拥有一栋漂亮的宅子，而小佩雷格林从前领取圣诞礼物的那间屋子，如今长大成人的佩雷格林又在那里领取圣诞礼物——那就无可怀疑：本书要讲的这些奇遇的发生地，正是那座名城美因河畔法兰克福（Frankfurt am Main）。关于他的父母，除了说他俩是安分守己的老实人、人人提起只有称赞之外，也没有多少可说的了。蒂斯先生在交易所里享有的无限敬重，得归功于两件事：一是他投机总是又稳又好，一注接一注地赢；二是他从不自高自大，依旧谦逊如故，不以财富自夸——他的阔气只体现在从不斤斤计较上，还有对那些陷入困境的破产欠债人宽容到了极点，哪怕那困境是他们咎由自取。
 
@@ -70,13 +74,14 @@ At last an old gossip hit upon the lucky thought of bringing Peregrine a very mo
 “He is too wise,” said the godmother; “you’ll not keep him. Only look at his eyes; he already thinks more than he ought to do.”
 
 ===Chinese===
+
 蒂斯先生的婚姻久久没有结果，直到将近二十年头上，蒂斯太太才给丈夫添了一个健壮漂亮的小男孩，正是我们这位佩雷格林·蒂斯少爷本人。两位老人那份无边的欢喜自可想见，法兰克福人至今还在谈论老蒂斯办的那场风光的洗礼宴，席上斟出的最上等的莱茵白酒（hock），殷勤得仿佛在办加冕庆典。不过给蒂斯先生身后名声更添光彩的是：他在这场洗礼宴上请了几位与他交恶、屡屡坑害过他的人，而且不但请了他们，还请了另一些他自问亏待过的人，于是这场宴席真正成了一场和平修好的宴会。
 
 唉！这位好人万没想到，这个让他喜出望外的孩子，不久便成了伤心的根由。小佩雷格林一开头就显出一副古怪的性子。他没日没夜连哭了几个星期，又查不出身上有什么毛病，随后忽然一下子安静下来，仿佛麻木成了一动不动、没有知觉的一团：他好像连最微小的印象都感受不到了。那副小眉头像是从没有生命的木偶脸上搬来的，哭也皱不起来，笑也皱不起来。做母亲的坚称，这是她这一头见了老账房落下的胎记——那人二十年如一日坐在账房的大现金账簿前，脸上同样一副没有生气的模样——于是她为这个小小的自动人偶流下了辛酸的眼泪。
 
 后来，一个爱饶舌的老太婆灵机一动，想起给佩雷格林带来一件花花绿绿、其实丑得可以的丑角木偶（harlequin）。孩子的眼睛顿时异样地亮了起来，嘴角绽出一个浅浅的笑，他伸手去抓那木偶，一递到他手里，他就把它紧紧搂在了怀里。接着他又用那样慧黠、那样会说话的眼睛凝视着这小人偶，仿佛理性和感情在他心里突然苏醒了过来，而且比同龄孩子通常的劲头还要旺盛得多。
 
-"这孩子太聪明了，"教母说，"你留不住他的。瞧瞧他这双眼睛；他想的已经超出他该想的了。"
+“这孩子太聪明了，”教母说，“你留不住他的。瞧瞧他这双眼睛；他想的已经超出他该想的了。”
 
 ===Original===
 This declaration greatly comforted the old merchant, who had in some measure reconciled himself to the idea of having begot an idiot, after so many years of fruitless expectation. Soon, however, he fell into a fresh trouble, and this was that the time had long since gone by in which children usually begin to speak, and yet Peregrine had not uttered a syllable. The boy would have been thought dumb, but that he often gazed on the person who spoke to him with such attention﻿—nay, even showed such sympathy by sad as well as by joyful looks that there could be no doubt not only of his hearing but of his understanding everything.
@@ -100,11 +105,12 @@ By the advice of tried friends, Tyss sent his son to the university of Jena, but
 Peregrine arrived at Hamburg, where he gave into the hands of his father’s friend not only his letter of recommendation, but all the papers too that related to his commissions, and immediately disappeared, no one knew whither. Hereupon the friend wrote to Mr. Tyss:
 
 ===Chinese===
-老蒂斯先生一向把下面这件事看作凶兆：佩雷格林小小年纪，竟宁可要筹码也不要杜卡特（ducats）金币，继而又对钱袋、总账簿和流水账显露出斩钉截铁的憎恶。而最古怪的是，他只要听见"汇票"这个词，牙根就发酸，他还向大家担保，一听见这个词，他就觉得仿佛有人拿小刀尖在玻璃板上上下下地刮。蒂斯先生因此不能不承认，他这个儿子当商人算是废了；他虽然巴不得儿子继承自己的衣钵，倒也痛痛快快地死了这条心，只指望佩雷格林会去从事一门确定的行当。他有一条格言：最有钱的人也该有份营生，从而在生活里有个安稳的位置。无所事事的人在他眼里简直是可憎之物，而他儿子偏偏一门心思全扑在这*无所事事*上，连同他按自己的路子东拾西掇来的、乱糟糟搅作一团堆在脑子里的那点学问。这如今成了蒂斯先生最大、最火烧眉毛的心事。佩雷格林对现实世界不闻不问；老头子偏偏只活在现实世界里——有这层抵牾，佩雷格林年纪越长，父子间的龃龉势必越深，害得做母亲的伤了不少心。她打心眼里容许佩雷格林——他可是再好不过的儿子——过这种全凭做梦和幻想的日子，虽然这种日子她实在也看不懂；她更想不通，丈夫何苦非要强压着儿子去干一门确定的行当。
 
-听了几位信得过的老友的劝，蒂斯把儿子送进了耶拿大学（Jena）。可是三年之后他回来了，老头子又气又恼地嚷道："我早不就说么？走的时候是做梦的汉斯，回来的还是做梦的汉斯。"这话倒也一点不差，因为这位大学生骨子里毫无改变。尽管如此，他仍未放弃把不成器的佩雷格林规劝回正道的全部希望，心想只要硬把他按进某份营生里，说不定到头来他会回心转意，甚至从中尝到乐趣。抱着这个主意，他派儿子去了汉堡（Hamburg），交托他的几桩事务都无须什么特别的生意经，此外还把他托付给当地一位朋友，那朋友理当在一切事情上忠心扶助他。
+老蒂斯先生一向把下面这件事看作凶兆：佩雷格林小小年纪，竟宁可要筹码也不要杜卡特（ducats）金币，继而又对钱袋、总账簿和流水账显露出斩钉截铁的憎恶。而最古怪的是，他只要听见“汇票”这个词，牙根就发酸，他还向大家担保，一听见这个词，他就觉得仿佛有人拿小刀尖在玻璃板上上下下地刮。蒂斯先生因此不能不承认，他这个儿子当商人算是废了；他虽然巴不得儿子继承自己的衣钵，倒也痛痛快快地死了这条心，只指望佩雷格林会去从事一门确定的行当。他有一条格言：最有钱的人也该有份营生，从而在生活里有个安稳的位置。无所事事的人在他眼里简直是可憎之物，而他儿子偏偏一门心思全扑在这*无所事事*上，连同他按自己的路子东拾西掇来的、乱糟糟搅作一团堆在脑子里的那点学问。这如今成了蒂斯先生最大、最火烧眉毛的心事。佩雷格林对现实世界不闻不问；老头子偏偏只活在现实世界里——有这层抵牾，佩雷格林年纪越长，父子间的龃龉势必越深，害得做母亲的伤了不少心。她打心眼里容许佩雷格林——他可是再好不过的儿子——过这种全凭做梦和幻想的日子，虽然这种日子她实在也看不懂；她更想不通，丈夫何苦非要强压着儿子去干一门确定的行当。
 
-佩雷格林到了汉堡，把他父亲的推荐信连同与所办事务相关的一切文书，统统交到那位朋友手里，随后便立刻无影无踪，谁也不知去了哪里。
+听了几位信得过的老友的劝，蒂斯把儿子送进了耶拿大学（Jena）。可是三年之后他回来了，老头子又气又恼地嚷道：“我早不就说么？走的时候是做梦的汉斯，回来的还是做梦的汉斯。”这话倒也一点不差，因为这位大学生骨子里毫无改变。尽管如此，他仍未放弃把不成器的佩雷格林规劝回正道的全部希望，心想只要硬把他按进某份营生里，说不定到头来他会回心转意，甚至从中尝到乐趣。抱着这个主意，他派儿子去了汉堡（Hamburg），交托他的几桩事务都无须什么特别的生意经，此外还把他托付给当地一位朋友，那朋友理当在一切事情上忠心扶助他。
+
+佩雷格林到了汉堡，把他父亲的推荐信连同与所办事务相关的一切文书，统统交到那位朋友手里，随后便立刻无影无踪，谁也不知去了哪里。于是那位朋友写信给蒂斯先生：
 
 ===Original===
 > “I have punctually received your honoured letter of the —﻿—﻿— by the hands of your son. The same, however, has not shown himself since, but set off from Hamburg immediately, without leaving any commission. In peppers we are doing little; cotton goes off heavily; in coffee, the middle sort only is inquired after, but on the other hand molasses maintain their price pleasantly, and in indigo there is not much fluctuation. I have the honour,” etc.
@@ -114,11 +120,12 @@ This letter would have plunged Mr. Tyss and his spouse into no little alarm, if
 “It is well,” said the old man, “that the youngster should look about him in the world; he may get shaken out of his daydreams.” And when Peregrine’s mother expressed an anxiety lest he should want money for his long journey, and that, therefore, his carelessness was much to be blamed in not having written to tell them where he was going, the old gentleman replied laughing, “If the lad be in want of money, he will the sooner get acquainted with the real world, and if he have not said which way he is going, still he knows where his letters will find us.”
 
 ===Chinese===
-> "谨于—﻿—﻿—日如数拜收尊函，此函系由令郎亲手转交。惟令郎自此即未再露面，当即径自离开汉堡，未曾留下任何嘱托。胡椒生意寥寥；棉花脱手迟滞；咖啡唯中等货有人问津；倒是糖蜜价格坚挺，甚为可喜；靛蓝则无甚起落。谨此奉复，"云云。
+
+> “谨于—﻿—﻿—日如数拜收尊函，此函系由令郎亲手转交。惟令郎自此即未再露面，当即径自离开汉堡，未曾留下任何嘱托。胡椒生意寥寥；棉花脱手迟滞；咖啡唯中等货有人问津；倒是糖蜜价格坚挺，甚为可喜；靛蓝则无甚起落。谨此奉复，”云云。
 
 这封信本会把蒂斯先生夫妇吓得不轻，幸而同一班邮差又送来了这位失踪儿子的一封信。信里他用最忧伤的词句为自己开脱，说父亲的嘱托他实在无法照办，又说自己身不由己地被异国他乡吸引了过去，希望一年之后能带着更幸福、更开朗的心境回到家里。
 
-"也好，"老头子说，"让这小子去世上见见世面；说不定能把他的白日梦颠散了。"佩雷格林的母亲则忧心忡忡，怕他长途旅行缺了盘缠，因此埋怨儿子太不当心，连封信也不写，说一声他要去哪儿。老绅士笑着答道："这小子要是缺了钱，反倒能更快认识真实的世界；他就是没说他往哪边走，他也知道他的信上哪儿能找着我们。"
+“也好，”老头子说，“让这小子去世上见见世面；说不定能把他的白日梦颠散了。”佩雷格林的母亲则忧心忡忡，怕他长途旅行缺了盘缠，因此埋怨儿子太不当心，连封信也不写，说一声他要去哪儿。老绅士笑着答道：“这小子要是缺了钱，反倒能更快认识真实的世界；他就是没说他往哪边走，他也知道他的信上哪儿能找着我们。”
 
 ===Original===
 It has always remained unknown which way his journey really was directed: some maintain that he had been to the distant Indies; others declare that he had only fancied it. This much, however, is certain: he must have travelled a great way, for it was not in a year’s time, as he had promised his parents, but after the lapse of full three years, that Peregrine returned to Frankfurt on foot, and in a tolerably poor condition.
@@ -130,9 +137,10 @@ Enough﻿—Peregrine learned that, during his absence, both parents had died, o
 Peregrine continued to stand before his neighbour without the power of utterance. For the first time the pain of life crossed his heart, and he saw in ruins the beautiful bright world wherein, till now, he had dwelt with so much delight. The neighbour soon perceived that he was utterly incapable of setting about the least thing that the occasion called for; he therefore took him to his own house, and himself arranged everything with all possible expedition, so that on the very same evening, Peregrine found himself in his paternal mansion.
 
 ===Chinese===
+
 他这趟旅行究竟是往哪个方向去的，始终没人知道：有人说他去了遥远的印度群岛，也有人一口咬定那不过是他自己的臆想。不过有一点是确凿的：他一定走了很远的路，因为他并没有像对父母许诺的那样一年之后归来，而是足足过了三年，才徒步回到法兰克福，模样相当狼狈。
 
-他发现父亲的宅子紧紧闭着，任他怎么按铃怎么敲门，里面也无人应动。后来过来一位交易所里的老街坊，他马上凑上去打听，蒂斯先生可是出门到外国去了？一听这话，那街坊吓得倒退一步，叫了起来："佩雷格林·蒂斯先生！是您？您到底回来了？您还不知道吗？"
+他发现父亲的宅子紧紧闭着，任他怎么按铃怎么敲门，里面也无人应动。后来过来一位交易所里的老街坊，他马上凑上去打听，蒂斯先生可是出门到外国去了？一听这话，那街坊吓得倒退一步，叫了起来：“佩雷格林·蒂斯先生！是您？您到底回来了？您还不知道吗？”
 
 不必细说——佩雷格林得知，在他离家的日子里，双亲已相继去世；官府接管了遗产，并公开传唤这位下落全然不明的儿子回法兰克福来承领父亲的财产。
 
@@ -146,9 +154,10 @@ Peregrine looked up and saw close before him the old woman whom his father had t
 From this moment Peregrine adopted the strange life which was mentioned at the very beginning of our story. Retired from all society, he lived with his aged attendant in the large roomy house in the deepest solitude: subsequently he let out a couple of rooms to an old man, who had been his father’s friend, and seemed as misanthropical as himself﻿—reason enough why the two should agree remarkably well, for they never saw each other.
 
 ===Chinese===
-他精疲力竭，被一种从未体味过的凄惶压得抬不起头，一屁股陷进父亲那把还照老样子摆在原处的大扶手椅里。这时一个声音说道："您回来了就好，亲爱的佩雷格林先生；唉，您要是早些回来就好了！"
 
-佩雷格林抬起头，看见眼前站着一个老妇人——他父亲当年之所以收留她，主要是因为她丑得实在找不到别的人家：她做过佩雷格林幼年的奶妈，从那以后就没离开过这栋房子。他盯着这女人看了半天，最后带着一丝古怪的微笑开口道："是你吗，阿莉娜？老人家们都还健在，是不是？"说着他站起身，一间屋一间屋地走过去，端详着每一把椅子、每一张桌子、每一幅画，然后平静地补上一句："是的，一切都还是我走时的样子，也就要这样原样保持下去。"
+他精疲力竭，被一种从未体味过的凄惶压得抬不起头，一屁股陷进父亲那把还照老样子摆在原处的大扶手椅里。这时一个声音说道：“您回来了就好，亲爱的佩雷格林先生；唉，您要是早些回来就好了！”
+
+佩雷格林抬起头，看见眼前站着一个老妇人——他父亲当年之所以收留她，主要是因为她丑得实在找不到别的人家：她做过佩雷格林幼年的奶妈，从那以后就没离开过这栋房子。他盯着这女人看了半天，最后带着一丝古怪的微笑开口道：“是你吗，阿莉娜？老人家们都还健在，是不是？”说着他站起身，一间屋一间屋地走过去，端详着每一把椅子、每一张桌子、每一幅画，然后平静地补上一句：“是的，一切都还是我走时的样子，也就要这样原样保持下去。”
 
 从这一刻起，佩雷格林便过上了我们故事一开头提到的那种古怪生活。他谢绝一切交往，同他那年迈的老仆一起，在这栋宽大的宅子里过着最深居简出的日子；后来他把几个房间租给了一位老人——那人是他父亲的朋友，看样子跟他一样厌恶人类——两人之所以能处得极好，理由也够充分了：他们彼此从不照面。
 
@@ -176,11 +185,12 @@ Alina, on being questioned, assured him that she had found the box among the pla
 Alina accordingly brought a large white basket, in which, with much care, he packed up the playthings, the sweetmeats, and the tapers, took the basket under his arm, the great Christmas tree on his shoulder, and set out on his way.
 
 ===Chinese===
-"真叫人气恼，"佩雷格林玩了一会儿之后说道，"猎鹿和猎野猪的行头偏偏缺了，真叫人气恼。它们能上哪儿去了呢？啊，瞧那儿！"这当口他发现还有一只小盒子没有打开，赶紧一把抓过来，指望找回那件丢失的宝贝。可是打开一看，里面竟是空的，他猛地朝后一缩，仿佛突然被什么吓着了似的。"怪哉！"他喃喃自语，"怪哉！这盒子是怎么回事？好像有什么可怕的东西朝我扑了出来，而我的眼睛太钝，没能抓住它。"
+
+“真叫人气恼，”佩雷格林玩了一会儿之后说道，“猎鹿和猎野猪的行头偏偏缺了，真叫人气恼。它们能上哪儿去了呢？啊，瞧那儿！”这当口他发现还有一只小盒子没有打开，赶紧一把抓过来，指望找回那件丢失的宝贝。可是打开一看，里面竟是空的，他猛地朝后一缩，仿佛突然被什么吓着了似的。“怪哉！”他喃喃自语，“怪哉！这盒子是怎么回事？好像有什么可怕的东西朝我扑了出来，而我的眼睛太钝，没能抓住它。”
 
 阿莉娜被问起时一口担保：这盒子是她在玩具堆里发现的，她使尽了浑身解数也没能打开；因此她想，里面必定装着什么特别的东西，盒盖也只有她主人那双老练的手才打得开。
 
-"怪哉！"佩雷格林又说了一遍，"太怪了！我原本最中意的偏是这支狩猎队伍；但愿这不是什么凶兆！不过，谁会在圣诞夜还去琢磨这些毫无来由的胡思乱想呢？阿莉娜，把篮子给我拿来。"
+“怪哉！”佩雷格林又说了一遍，“太怪了！我原本最中意的偏是这支狩猎队伍；但愿这不是什么凶兆！不过，谁会在圣诞夜还去琢磨这些毫无来由的胡思乱想呢？阿莉娜，把篮子给我拿来。”
 
 阿莉娜于是拿来一只白色大篮子。他把玩具、糖果和蜡烛仔仔细细装进去，胳臂底下夹起篮子，肩上扛起那棵圣诞树，便上了路。
 
@@ -194,13 +204,14 @@ The bookbinder opened the door in alarm, and it was not till after some consider
 “Worshipful Mr. Tyss!” he exclaimed, full of wonder. “How in the name of Heaven do I come to such an honour on Christmas Eve?”
 
 ===Chinese===
+
 蒂斯先生有一个善良而可敬的习惯：每逢圣诞，总挑一户他知道有孩子的穷苦人家，把整整一大宗置办好的圣诞礼物原封不动地送上门去，给他们一个惊喜，自己也就在几个小时里梦回少年时代的好时光。随后，等孩子们欢到兴头上，他便悄悄溜走，在街上游荡大半夜；郁结在胸中的种种深挚的情绪弄得他自己也不知道如何是好，只觉得自己的宅子像一座墓窖，他同他所有的乐趣一起葬在了里面。这一回，他的圣诞礼物是送给一个穷装订匠的三个孩子的。那装订匠名叫莱默希特（Lemmerhirt），手艺精熟，为人勤谨，替他做了很久的活，三个孩子他也都熟识。
 
-装订匠莱默希特色住在卡尔贝歇街（Kalbecher Street）一栋窄房子的顶层。冬天的风暴呼啸肆虐，雨雪交相倾泻，不难想见，佩雷格林这一趟走得何等艰难。窗口透下来两支可怜的烛光；他费了好大的劲爬上陡峭的楼梯，敲敲门，喊道："开门！开门！圣诞节给所有的好孩子送礼物来啦！"
+装订匠莱默希特住在卡尔贝歇街（Kalbecher Street）一栋窄房子的顶层。冬天的风暴呼啸肆虐，雨雪交相倾泻，不难想见，佩雷格林这一趟走得何等艰难。窗口透下来两支可怜的烛光；他费了好大的劲爬上陡峭的楼梯，敲敲门，喊道：“开门！开门！圣诞节给所有的好孩子送礼物来啦！”
 
 装订匠惊慌地开了门，端详了好一会儿，才认出浑身覆满积雪的佩雷格林。
 
-"尊贵的蒂斯先生！"他满心惊奇地叫道，"我这是哪辈子修来的福分，圣诞夜竟蒙您这般光临？"
+“尊贵的蒂斯先生！”他满心惊奇地叫道，“我这是哪辈子修来的福分，圣诞夜竟蒙您这般光临？”
 
 ===Original===
 Worshipful Mr. Tyss, however, would not let him finish, but calling out, “Children! Children! Alert! Christmas sends his presents!” he took possession of the flap-table in the middle of the room, and immediately began to pull out his presents from the basket. (The great Christmas tree, indeed, which was dripping wet, he had been forced to leave outside the door.) Still the bookbinder could not comprehend what it all meant. The wife, however, knew better, for she smiled at Peregrine, with silent tears, while the children stood at a distance, devouring with their eyes each gift as it came out of the cover, and often unable to refrain from a loud cry of joy and wonder. At last he had dexterously divided, and ordered the presents according to each child’s age, lighted all the tapers, and cried, “Come, come, children! this is what Christmas sends you.” They, who could yet hardly believe that all belonged to them, now shouted aloud, and leaped, and rejoiced, while their parents prepared to thank their benefactor. But it was precisely this thanksgiving that Peregrine always sought to avoid, and he therefore wished, as usual, to take himself off quietly. With this view he had got to the door, when it suddenly opened, and in the bright shine of the Christmas lights stood before him a young female, splendidly attired.
@@ -210,7 +221,8 @@ It seldom turns out well, when an author undertakes to describe narrowly to the 
 She was small, and, indeed, somewhat too small, but, at the same time, neatly and elegantly proportioned. Her forehead, in other respects handsomely formed and full of expression, acquired something strange and singular from the unusual size of the eyeballs, and from the dark pencilly brows being higher placed than ordinary. The little thing was dressed, or rather decorated, as if she had just come from a ball. A splendid diadem glittered amongst her raven locks, rich point lace only half veiled her bosom, a black- and yellow-striped dress of heavy silk sat close upon her slender body, and fell down in folds just so low as to let the neatest little feet be seen, in white shoes, while the sleeves were just long enough, and the gloves just short enough, to show the fairest part of a dazzling arm. A rich necklace, and brilliant earrings, completed her attire.
 
 ===Chinese===
-可是尊贵的蒂斯先生不让他把话说完，只听他喊道："孩子们！孩子们！快来！圣诞节送礼物来啦！"说着便占住了屋子当中那张翻板桌，立刻动手从篮子里往外掏礼物。（那棵湿淋淋的大圣诞树，他只好留在了门外。）装订匠还是闹不清这一切是什么意思。他的妻子却心里有数，含着无声的泪朝佩雷格林微笑；孩子们远远站着，每一件礼物从包装里出来，他们的眼睛都把它吞了下去，好几次忍不住发出又惊又喜的欢呼。最后，他手脚麻利地把礼物按每个孩子的年纪分好、排好，点起所有的蜡烛，喊道："来吧，来吧，孩子们！这些都是圣诞节送给你们的。"孩子们还几乎不敢相信这一切全归他们所有呢，这下齐声欢呼，蹦蹦跳跳，喜不自胜，做父母的则准备向恩人道谢。可是恰恰是这个谢恩的环节，佩雷格林总要躲开，于是他照例想悄悄溜走。他刚挪到门边，门忽然开了，圣诞烛光的璀璨辉映里，一位衣饰华贵的年轻女子站在他面前。
+
+可是尊贵的蒂斯先生不让他把话说完，只听他喊道：“孩子们！孩子们！快来！圣诞节送礼物来啦！”说着便占住了屋子当中那张翻板桌，立刻动手从篮子里往外掏礼物。（那棵湿淋淋的大圣诞树，他只好留在了门外。）装订匠还是闹不清这一切是什么意思。他的妻子却心里有数，含着无声的泪朝佩雷格林微笑；孩子们远远站着，每一件礼物从包装里出来，他们的眼睛都把它吞了下去，好几次忍不住发出又惊又喜的欢呼。最后，他手脚麻利地把礼物按每个孩子的年纪分好、排好，点起所有的蜡烛，喊道：“来吧，来吧，孩子们！这些都是圣诞节送给你们的。”孩子们还几乎不敢相信这一切全归他们所有呢，这下齐声欢呼，蹦蹦跳跳，喜不自胜，做父母的则准备向恩人道谢。可是恰恰是这个谢恩的环节，佩雷格林总要躲开，于是他照例想悄悄溜走。他刚挪到门边，门忽然开了，圣诞烛光的璀璨辉映里，一位衣饰华贵的年轻女子站在他面前。
 
 作者若向读者细细描摹他笔下这个那个美人的模样——身段、个子、仪态、头发、眼睛的颜色——十有八九费力不讨好；不如撇开这些细节，把整个人一口气端出来。在这里，本来只消说一句：迎面撞上受惊的佩雷格林的那位女士，生得格外的美丽优雅，也就尽够了；无奈偏偏非谈一谈这个小人儿身上的某些古怪之处不可。
 
@@ -226,11 +238,12 @@ Upon this the stranger came fairly into the room, and the frightened Peregrine w
 From a little basket which hung upon her arm, and which had not been remarked till now, she took out all sorts of playthings, arranged them on the table with graceful bustle, brought forward the children, pointed out to each the present intended for him, and sported so prettily withal, that nothing could be more delightful. The bookbinder thought he was in a dream, but the wife laughed roguishly, fancying that there must be some particular acquaintance between Peregrine and the stranger.
 
 ===Chinese===
-不消说，装订匠跟佩雷格林一样惊讶，孩子们也撇下了玩具，张着嘴直勾勾地盯着这位不速之客。不过，女人素来对任何反常之事最不惊讶、最快定神，所以这一回也是装订匠的妻子第一个找回说话的本事，问道："夫人有什么要小的效劳的地方吗？"
 
-听了这话，那陌生女子便大大方方走进屋来。受惊的佩雷格林本想趁这个机会赶紧脱身，她却一把攥住他双手，用细小温柔、带着点咬舌的嗓音急急说道："这么说，命运终究是眷顾我的！我到底找到你了！哦，佩雷格林，我亲爱的佩雷格林，多叫人欢喜的重逢啊！"说着她抬起右手，一直举到佩雷格林唇边，逼得他只好吻了它，吻的时候，冷汗珠子在他的额头上直冒。这会儿她倒是松开了他的手，他本来满可以逃了，可他觉得自己中了定身法，一步也挪不动，就像被响尾蛇的眼睛慑住的可怜小动物。
+不消说，装订匠跟佩雷格林一样惊讶，孩子们也撇下了玩具，张着嘴直勾勾地盯着这位不速之客。不过，女人素来对任何反常之事最不惊讶、最快定神，所以这一回也是装订匠的妻子第一个找回说话的本事，问道：“夫人有什么要小的效劳的地方吗？”
 
-"允许我吧，"她说，"亲爱的佩雷格林，允许我也来分享这场你为孩子们如此高贵、如此真心行善地备下的动人欢宴。也请允许我，为它添上一份心意！"
+听了这话，那陌生女子便大大方方走进屋来。受惊的佩雷格林本想趁这个机会赶紧脱身，她却一把攥住他双手，用细小温柔、带着点咬舌的嗓音急急说道：“这么说，命运终究是眷顾我的！我到底找到你了！哦，佩雷格林，我亲爱的佩雷格林，多叫人欢喜的重逢啊！”说着她抬起右手，一直举到佩雷格林唇边，逼得他只好吻了它，吻的时候，冷汗珠子在他的额头上直冒。这会儿她倒是松开了他的手，他本来满可以逃了，可他觉得自己中了定身法，一步也挪不动，就像被响尾蛇的眼睛慑住的可怜小动物。
+
+“允许我吧，”她说，“亲爱的佩雷格林，允许我也来分享这场你为孩子们如此高贵、如此真心行善地备下的动人欢宴。也请允许我，为它添上一份心意！”
 
 她从挎在臂弯里的一只小篮子——直到此刻才有人留意到它——取出五花八门的玩具，风姿绰约地张罗着摆上桌，再把孩子们领上前，把给他们各自备下的礼物一一指给他们看，那副娇憨活泼的情态，再没有比这更惹人怜爱的了。装订匠只当自己在做梦，他妻子却促狭地笑着，认定佩雷格林同这位陌生女子之间必有一段特别的交情。
 
@@ -244,11 +257,12 @@ While now the parents were wondering, and the children were rejoicing, the lady 
 With this she took out a little wooden box from her basket, and gave it into the hands of Peregrine. In it was the hunting set that he had missed on the Christmas-Eve table. It would be hard to describe the strange feelings which were now thronging and jostling in his bosom.
 
 ===Chinese===
-父母惊奇、孩子欢腾之际，那女士在一张旧而单薄的沙发上落了座，又把佩雷格林先生拽到身边坐下——他呢，其实已经闹不清自己究竟还是不是佩雷格林先生了。接着她凑到他耳边，柔声昵语："我亲爱的、亲爱的佩雷格林，在你身边，我觉得多么幸福、多么欢喜啊！"
 
-"可是，女士，"佩雷格林结结巴巴地说，"尊贵的女士——"说时迟那时快，天知道是怎么一回事，那陌生女子的嘴唇竟贴得离他的那么近，他还没来得及想是不是要吻它们，就已经真的吻过了。经此一吻，他连一句话也说不出来了，这是不难想见的。
+父母惊奇、孩子欢腾之际，那女士在一张旧而单薄的沙发上落了座，又把佩雷格林先生拽到身边坐下——他呢，其实已经闹不清自己究竟还是不是佩雷格林先生了。接着她凑到他耳边，柔声昵语：“我亲爱的、亲爱的佩雷格林，在你身边，我觉得多么幸福、多么欢喜啊！”
 
-"我甜蜜的朋友，"那女士继续说，一面朝佩雷格林偎得那么紧，几乎坐到了他的膝上，"我甜蜜的朋友，我知道是什么让你烦恼；我知道今晚是什么伤了你这颗单纯的心。可是，宽心吧。你丢失的那样东西，你原以为再也找不回来的那样东西——瞧，我给你带来了。"
+“可是，女士，”佩雷格林结结巴巴地说，“尊贵的女士——”说时迟那时快，天知道是怎么一回事，那陌生女子的嘴唇竟贴得离他的那么近，他还没来得及想是不是要吻它们，就已经真的吻过了。经此一吻，他连一句话也说不出来了，这是不难想见的。
+
+“我甜蜜的朋友，”那女士继续说，一面朝佩雷格林偎得那么紧，几乎坐到了他的膝上，“我甜蜜的朋友，我知道是什么让你烦恼；我知道今晚是什么伤了你这颗单纯的心。可是，宽心吧。你丢失的那样东西，你原以为再也找不回来的那样东西——瞧，我给你带来了。”
 
 说着，她从篮子里取出一只小木盒，放到佩雷格林手里。盒子里正是他在圣诞夜的桌上遍寻不着的那套狩猎行头。此刻在他胸中蜂拥推挤的种种奇异感受，真是难以描摹。
 
@@ -262,13 +276,14 @@ Mr. Tyss came somewhat to himself, so that he was able to say, with great plain
 “Cunning man,” said the stranger, gently tapping his cheeks, “to pretend as if you did not know your faithful Alina! But it is time that we should leave the good folks here to their own pleasures. Accompany me, Mr. Tyss.”
 
 ===Chinese===
+
 这位陌生女子整个人的做派，纵有千般妩媚、万般可爱，却终究透着一股超自然的气息，即使没有佩雷格林那种对女人的恐惧的人，也会感到一股寒颤顺着每条血管流过。因此，当可怜的佩雷格林——他本已惊惶够呛——发现这位女士把他深居简出中所干的一切都打听得一清二楚时，深深的恐怖顿时攫住了他。然而，每当他抬起头，迎上那双丝绒般的睫毛下闪动生辉的明澈黑眼睛的目光——每当他感到这可爱人儿甜香的鼻息、她肢体上电流般的暖意——他纵然恐惧，心中却又醒来一种难以言传的渴慕的哀愁，一种他从来不曾体味过的东西。有生以来第一次，他的整个生活方式、他摆弄圣诞礼物的那套玩意儿，在他自己眼里显得荒唐而孩子气了，他为此感到羞愧，因为这一切竟让这位陌生女子知道了。可是转念一想，她的礼物又仿佛是一个活的凭证，证明她懂得他，像世上任何人都从不曾懂得他那样；而她用这种方式来讨他欢心，正是出于最细腻体贴的心思。他打定主意，要把这件亲爱的礼物永远珍藏，绝不让它离开自己的手；他被一种彻底压倒了他的感情裹挟着，猛地把那小匣子紧紧按在了胸口。
 
-"太好了！"少女喃喃道，"我的礼物讨你喜欢了！哦，我最亲爱的佩雷格林，这么说，我的梦、我的预感，都没有骗我！"
+“太好了！”少女喃喃道，“我的礼物讨你喜欢了！哦，我最亲爱的佩雷格林，这么说，我的梦、我的预感，都没有骗我！”
 
-蒂斯先生这才稍稍回过神来，总算能清清楚楚、明明白白地说出一句："可是，万分尊敬的女士，哪怕让我知道我这是在荣幸地同世上哪一位说话——"
+蒂斯先生这才稍稍回过神来，总算能清清楚楚、明明白白地说出一句：“可是，万分尊敬的女士，哪怕让我知道我这是在荣幸地同世上哪一位说话——”
 
-"狡猾的人，"陌生女子说着，轻轻拍了拍他的脸颊，"装得好像不认识你忠心的阿莉娜似的！不过，我们该把这好一家人留给他们自己的乐子了。陪我走吧，蒂斯先生。"
+“狡猾的人，”陌生女子说着，轻轻拍了拍他的脸颊，“装得好像不认识你忠心的阿莉娜似的！不过，我们该把这好一家人留给他们自己的乐子了。陪我走吧，蒂斯先生。”
 
 ===Original===
 On hearing the name Alina, Peregrine naturally reverted to his old attendant, and he felt exactly as if a windmill were going round in his head.
@@ -280,11 +295,12 @@ It is easy to imagine the feelings of Peregrine at all this, on whose arm she le
 Mr. Tyss did not suspect that all which had yet happened was only the prologue to a most wonderful adventure, and had therefore, without knowing it, done exceedingly well in praying to Heaven for the preservation of his senses.
 
 ===Chinese===
-一听见"阿莉娜"这名字，佩雷格林自然而然想到了他的老女仆，只觉得脑袋里简直像有架风车在呼呼打转。
 
-这位奇怪的阿莉娜随即向这一家人告辞，情意殷殷，仪态万方；装订匠又惊又敬，嘴里只含混不清地咕哝了几句什么。孩子们却做出跟她素来相熟的样子，做妻子的说："像您这样好心又体面的先生，蒂斯先生，理应有这样一位又好心又体面的新娘子，连这个时辰还在帮着您行善积德。我打心底里恭贺您。"这位奇怪的女士激动地谢过她，一口许诺她的婚礼之日也要成为这家人的节日，随后执意不许任何人相送，自己从圣诞桌上取了一支蜡烛，照着走下楼梯去。
+一听见“阿莉娜”这名字，佩雷格林自然而然想到了他的老女仆，只觉得脑袋里简直像有架风车在呼呼打转。
 
-佩雷格林挽着她走，一路上心里是什么滋味，不难想见。"陪我走吧，蒂斯先生"——这就是说——他暗自琢磨——走下楼梯，来到停在门口的马车跟前，那里有仆人，说不定还有整整一套仆从侍立伺候，因为归根到底，这准是哪位疯了头的公主，她——上天啊，快快把我从这场离奇的酷刑里解救出去，保住我这几分尚存的神智吧！
+这位奇怪的阿莉娜随即向这一家人告辞，情意殷殷，仪态万方；装订匠又惊又敬，嘴里只含混不清地咕哝了几句什么。孩子们却做出跟她素来相熟的样子，做妻子的说：“像您这样好心又体面的先生，蒂斯先生，理应有这样一位又好心又体面的新娘子，连这个时辰还在帮着您行善积德。我打心底里恭贺您。”这位奇怪的女士激动地谢过她，一口许诺她的婚礼之日也要成为这家人的节日，随后执意不许任何人相送，自己从圣诞桌上取了一支蜡烛，照着走下楼梯去。
+
+佩雷格林挽着她走，一路上心里是什么滋味，不难想见。“陪我走吧，蒂斯先生”——这就是说——他暗自琢磨——走下楼梯，来到停在门口的马车跟前，那里有仆人，说不定还有整整一套仆从侍立伺候，因为归根到底，这准是哪位疯了头的公主，她——上天啊，快快把我从这场离奇的酷刑里解救出去，保住我这几分尚存的神智吧！
 
 蒂斯先生万没想到，方才发生的一切，不过是一桩最奇妙的奇遇的序曲；因此他祈求上天保住他的神智，实在是无意之中做了一件大好事。
 
@@ -296,9 +312,10 @@ No sooner had the couple reached the bottom of the stairs, than the door was ope
 Peregrine resolutely avoided all reflection on the impossibility of the stranger going a few steps only, tricked out as she was, and in white silk shoes, without spoiling her whole dress in the storm, instead of being, as now, in a state that showed not the slightest trace of discomposure. He reconciled himself to the idea of accompanying her still farther, and was only glad that the weather was changed. The storm, indeed, had past, not a cloud was in the heaven, the full moon shone down pleasantly, and only the keen air made the midnight to be felt.
 
 ===Chinese===
-两人刚下到楼梯脚下，大门便被一双看不见的手打开，等他们出去，又照样关上了。佩雷格林却没有留心这个，他惊讶的是，门前非但不见半点马车的影子，也不见任何候着的仆人。"看在上天的份上，"他叫道，"您的马车在哪儿呢，女士？"
 
-"马车！"陌生女子答道，"马车！什么马车？亲爱的佩雷格林，你难道以为，我那寻见你的急切、那焦灼，还容得我安安稳稳地坐车来吗？不；是希望和渴望推着我奔走，我在风暴里跑啊跑，直到找见你。感谢上天，我总算如愿了！现在，领我回家去吧；我的家离这儿不远。"
+两人刚下到楼梯脚下，大门便被一双看不见的手打开，等他们出去，又照样关上了。佩雷格林却没有留心这个，他惊讶的是，门前非但不见半点马车的影子，也不见任何候着的仆人。“看在上天的份上，”他叫道，“您的马车在哪儿呢，女士？”
+
+“马车！”陌生女子答道，“马车！什么马车？亲爱的佩雷格林，你难道以为，我那寻见你的急切、那焦灼，还容得我安安稳稳地坐车来吗？不；是希望和渴望推着我奔走，我在风暴里跑啊跑，直到找见你。感谢上天，我总算如愿了！现在，领我回家去吧；我的家离这儿不远。”
 
 这位陌生女子这身盛装打扮，脚上又是白绸鞋，要说她在风暴里走了哪怕几步路而没把整身衣裙糟蹋掉，如今却又浑身上下不见一丝狼狈——这里面的不通情理，佩雷格林打定主意一概不去想它。他认定了自己索性再送她一程，何况天气又转好了，这倒叫人高兴。风暴果然已经过去，天上没有一丝云，满月清辉宜人地洒下来，只有凛冽的空气提醒人此刻已是午夜。
 
@@ -310,11 +327,12 @@ And she was about to drop, half senseless, as she cried out with a faint voice, 
 Without more ado, Peregrine took up the light little creature in his arms like a child, and wrapt her in his cloak. But he had not gone far with his burden, before the wild intoxication of desire took more and more possession of him, and, as he hurried halfway through the streets, he covered the neck and bosom of the lovely creature, who had nestled closely to him with burning kisses. At last he felt as if waking with a sudden jerk out of a dream: he found himself at a house door, and, looking up, recognised his own house, in the Horse Market, when, for the first time, it occurred to him that he had not asked the maiden where she lived. He collected himself therefore with effort, and said, “Lady﻿—sweet, angelic creature, where is your abode?”
 
 ===Chinese===
-才走了没几步，少女便低低呻吟起来，很快放声悲叹，说她快要冻僵了。佩雷格林血气正旺，浑身发热，先前竟没觉出天气的厉害，也从没想起她穿得这样单薄，连一方披肩、一条胸领都没有；此刻他猛然醒悟自己的疏忽，忙要把披风给她裹上。她却不要，哀哀地喊道："不，亲爱的佩雷格林，那对我没有用：我的脚！啊，我的脚！这钻心的痛楚要把我痛死了。"
 
-她眼看就要半昏迷地瘫倒下去，声音微弱地喊道："抱我，抱我走吧，我甜蜜的朋友！"
+才走了没几步，少女便低低呻吟起来，很快放声悲叹，说她快要冻僵了。佩雷格林血气正旺，浑身发热，先前竟没觉出天气的厉害，也从没想起她穿得这样单薄，连一方披肩、一条胸领都没有；此刻他猛然醒悟自己的疏忽，忙要把披风给她裹上。她却不要，哀哀地喊道：“不，亲爱的佩雷格林，那对我没有用：我的脚！啊，我的脚！这钻心的痛楚要把我痛死了。”
 
-佩雷格林不再犹豫，像抱孩子似的把这个轻飘飘的小人儿抱进怀里，用披风把她一裹。可是抱着这份香负荷没走多远，狂野迷醉的欲望便越来越攫住了他；半道上他匆匆穿过街巷，把滚烫的吻一个个印在那紧偎着他的可爱人儿的脖颈和胸脯上。最后，他仿佛被人猛地一拽从梦里醒来：他发觉自己站在一户人家门前，抬头一看，认出竟是马市里自己的家——直到这时他才头一回想起，他还没有问过这少女住在哪里。他费力地定住神，说道："女士——甜蜜的、天使般的人儿，您住在哪儿？"
+她眼看就要半昏迷地瘫倒下去，声音微弱地喊道：“抱我，抱我走吧，我甜蜜的朋友！”
+
+佩雷格林不再犹豫，像抱孩子似的把这个轻飘飘的小人儿抱进怀里，用披风把她一裹。可是抱着这份香负荷没走多远，狂野迷醉的欲望便越来越攫住了他；半道上他匆匆穿过街巷，把滚烫的吻一个个印在那紧偎着他的可爱人儿的脖颈和胸脯上。最后，他仿佛被人猛地一拽从梦里醒来：他发觉自己站在一户人家门前，抬头一看，认出竟是马市里自己的家——直到这时他才头一回想起，他还没有问过这少女住在哪里。他费力地定住神，说道：“女士——甜蜜的、天使般的人儿，您住在哪儿？”
 
 ===Original===
 “Here, my dear Peregrine,” she replied, lifting up her head, “here, in this house: I am your Alina; I live with you. But get the door open quickly.”
@@ -326,13 +344,14 @@ Without more ado, Peregrine took up the light little creature in his arms like a
 She sank down in a swoon; Peregrine was seized with despair, and exclaiming wildly, “Let it be as it will; I cannot do otherwise,” he lifted up the lifeless little thing, took her in his arms, and rang violently at the bell. No sooner was the door opened than he rushed by the servant, and instead of waiting, according to his usual custom, till he got to the top of the stairs, and then tapping gently, he shouted out, “Alina! Alina! light!” and, indeed, so loudly, that the whole floor reechoed it.
 
 ===Chinese===
-"就在这儿，亲爱的佩雷格林，"她抬起头答道，"就在这儿，在这栋房子里：我就是你的阿莉娜；我跟你住在一起。快去把门打开吧。"
 
-"不——绝不！"佩雷格林惊恐万状地喊道，任她瘫软了下去。
+“就在这儿，亲爱的佩雷格林，”她抬起头答道，“就在这儿，在这栋房子里：我就是你的阿莉娜；我跟你住在一起。快去把门打开吧。”
 
-"怎么！"陌生女子喊道，"怎么！佩雷格林，你要拒绝我吗？你明明知道我可怕的命运——明明知道我这个苦命的人无家可归，你要是不肯像往常那样收留我，我就只有在这里凄凄惨惨地死去！莫非你巴望我死？那就随你的便！只求你把我抱到喷泉那儿去，免得我的尸首让人发现在你家门前。哈！那些石雕的海豚，说不定还比你有几分怜悯心呢。我真苦啊！我真苦啊！这彻骨的寒！"
+“不——绝不！”佩雷格林惊恐万状地喊道，任她瘫软了下去。
 
-她晕了过去；佩雷格林绝望已极，狂乱地喊道："管它怎么样呢；我没有别的办法！"便抱起这失去知觉的小人儿，搂在怀中，拼命地按门铃。门一开，他便从仆人身边直冲进去，一反平日走到楼梯顶上才轻轻叩门的老习惯，扯开嗓子喊："阿莉娜！阿莉娜！拿灯来！"嗓门大得整层楼都嗡嗡回响。
+“怎么！”陌生女子喊道，“怎么！佩雷格林，你要拒绝我吗？你明明知道我可怕的命运——明明知道我这个苦命的人无家可归，你要是不肯像往常那样收留我，我就只有在这里凄凄惨惨地死去！莫非你巴望我死？那就随你的便！只求你把我抱到喷泉那儿去，免得我的尸首让人发现在你家门前。哈！那些石雕的海豚，说不定还比你有几分怜悯心呢。我真苦啊！我真苦啊！这彻骨的寒！”
+
+她晕了过去；佩雷格林绝望已极，狂乱地喊道：“管它怎么样呢；我没有别的办法！”便抱起这失去知觉的小人儿，搂在怀中，拼命地按门铃。门一开，他便从仆人身边直冲进去，一反平日走到楼梯顶上才轻轻叩门的老习惯，扯开嗓子喊：“阿莉娜！阿莉娜！拿灯来！”嗓门大得整层楼都嗡嗡回响。
 
 ===Original===
 “How! What! What’s this? What does this mean?” exclaimed the old woman, opening her eyes widely as Peregrine unfolded the maiden from his cloak, and laid her with great care upon the sofa.
@@ -348,17 +367,18 @@ At this, the old woman’s eyes glared like a cat’s, and her nose was lit up w
 With this she left the room, and banged the door after her with a violence that made all clatter again. Peregrine wrung his hands in despair. No sign of life showed itself in the stranger, but at the moment when in his dreadful distress he had found a bottle of cologne-water, and was about to rub her temples with it, she jumped up from the sofa quite fresh and sound, exclaiming, “At last we are alone! At last I may explain why I followed you to the bookbinder’s, why I could not leave you tonight! Peregrine! give up to me the prisoner whom you have confined in this room. I know that you are not at all bound to do so; I know that it only depends upon your goodness. But I know, too, your kind affectionate heart; therefore, my good, dear Peregrine, give him up﻿—give up the prisoner!”
 
 ===Chinese===
-"怎么！什么！这是怎么回事？这是什么意思？"佩雷格林把少女从披风里解出来，小心翼翼地把她放到沙发上，老妇人见了，眼睛瞪得滚圆，直嚷嚷。
 
-"快，阿莉娜，快！壁炉里生火！嗅盐！潘趣酒！快在这儿铺床！"
+“怎么！什么！这是怎么回事？这是什么意思？”佩雷格林把少女从披风里解出来，小心翼翼地把她放到沙发上，老妇人见了，眼睛瞪得滚圆，直嚷嚷。
 
-阿莉娜却在原地一动不动，只管死盯着那陌生女子，嘴里还是那句："怎么！什么！这是怎么回事？这是什么意思？"
+“快，阿莉娜，快！壁炉里生火！嗅盐！潘趣酒！快在这儿铺床！”
 
-于是佩雷格林讲起来：他在装订匠家遇到一位伯爵夫人，兴许是位公主，昏倒在了街上，他只好把她抱了回来。见阿莉娜仍旧一动不动，他跺着脚喊道："我告诉你，看在魔鬼的份上，生火！上茶！拿嗅盐来！"
+阿莉娜却在原地一动不动，只管死盯着那陌生女子，嘴里还是那句：“怎么！什么！这是怎么回事？这是什么意思？”
 
-听了这话，老妇人的眼睛像猫一样放出光来，她的鼻子上也腾起更亮的磷光。她掏出那只巨大的黑鼻烟盒，啪的一声弹开，声音震得满屋响，狠狠撮了一大撮鼻烟。然后她两手往腰间一叉，讥诮地说："哦，是啊，当然喽，一位伯爵夫人！一位公主！在穷书商家里找得着、会在街上晕倒的伯爵夫人公主！嚯！嚯！这种浑身珠光宝气的太太，夜里是从哪儿接来的，我可清楚得很。好一出把戏！好体面的行径！把个轻浮女子领进正经人家，还嫌罪孽不满杯，圣诞夜竟又把魔鬼请了出来！还要拖上我这把老骨头当帮凶！不行，蒂斯先生——你认错人了；我不是那种人：明天我就辞了你的差事。"
+于是佩雷格林讲起来：他在装订匠家遇到一位伯爵夫人，兴许是位公主，昏倒在了街上，他只好把她抱了回来。见阿莉娜仍旧一动不动，他跺着脚喊道：“我告诉你，看在魔鬼的份上，生火！上茶！拿嗅盐来！”
 
-说完她就出了屋子，随手把门砰地一摔，摔得满屋的物件叮当乱响。佩雷格林绝望地绞着双手。陌生女子身上不见半点活气；可就在他惶急无措、找出一瓶古龙水正要给她擦太阳穴的当口，她忽地从沙发上蹦了起来，精神抖擞、安然无恙，喊道："我们总算单独在一起了！我总算可以说明，我为什么跟着你到装订匠家去，为什么今晚离不开你！佩雷格林！把你关在这间屋子里的那个俘虏交给我吧。我知道你完全有理由不肯；我知道这全看你的好心。可我也知道你这颗仁慈多情的心；所以，我的好佩雷格林、亲爱的佩雷格林，把他交出来吧——把那俘虏交出来吧！"
+听了这话，老妇人的眼睛像猫一样放出光来，她的鼻子上也腾起更亮的磷光。她掏出那只巨大的黑鼻烟盒，啪的一声弹开，声音震得满屋响，狠狠撮了一大撮鼻烟。然后她两手往腰间一叉，讥诮地说：“哦，是啊，当然喽，一位伯爵夫人！一位公主！在穷书商家里找得着、会在街上晕倒的伯爵夫人公主！嚯！嚯！这种浑身珠光宝气的太太，夜里是从哪儿接来的，我可清楚得很。好一出把戏！好体面的行径！把个轻浮女子领进正经人家，还嫌罪孽不满杯，圣诞夜竟又把魔鬼请了出来！还要拖上我这把老骨头当帮凶！不行，蒂斯先生——你认错人了；我不是那种人：明天我就辞了你的差事。”
+
+说完她就出了屋子，随手把门砰地一摔，摔得满屋的物件叮当乱响。佩雷格林绝望地绞着双手。陌生女子身上不见半点活气；可就在他惶急无措、找出一瓶古龙水正要给她擦太阳穴的当口，她忽地从沙发上蹦了起来，精神抖擞、安然无恙，喊道：“我们总算单独在一起了！我总算可以说明，我为什么跟着你到装订匠家去，为什么今晚离不开你！佩雷格林！把你关在这间屋子里的那个俘虏交给我吧。我知道你完全有理由不肯；我知道这全看你的好心。可我也知道你这颗仁慈多情的心；所以，我的好佩雷格林、亲爱的佩雷格林，把他交出来吧——把那俘虏交出来吧！”
 
 ===Original===
 “What prisoner?” asked Peregrine, in the greatest surprise. “Who do you suppose is a prisoner with me?”
@@ -370,13 +390,14 @@ With this she left the room, and banged the door after her with a violence that 
 “How!” replied the maiden, “I do not understand you; would you deny that he is in your custody? Was I not present when you bought the hunting-set?”
 
 ===Chinese===
-"什么俘虏？"佩雷格林万分诧异地问，"你以为我这儿关着谁呢？"
 
-"是啊，"陌生女子接着说，一把抓住佩雷格林的手，温柔地把它按在自己胸口，"是啊，我承认，只有一颗高贵的灵魂，才舍得放弃侥幸交到他手里的种种好处；也的确，只要你不交出那俘虏，有许多你本可轻易到手的东西，你都得放弃。可是你想一想：阿莉娜的命运、她的性命，全系在能不能得到这个俘虏上，想想——"
+“什么俘虏？”佩雷格林万分诧异地问，“你以为我这儿关着谁呢？”
 
-"天使般的人儿！"佩雷格林打断了她，"你要是不愿让我把这一切当成一场发疯的梦，或者当场自己发起疯来，就马上告诉我，你说的是谁——这个俘虏是谁？"
+“是啊，”陌生女子接着说，一把抓住佩雷格林的手，温柔地把它按在自己胸口，“是啊，我承认，只有一颗高贵的灵魂，才舍得放弃侥幸交到他手里的种种好处；也的确，只要你不交出那俘虏，有许多你本可轻易到手的东西，你都得放弃。可是你想一想：阿莉娜的命运、她的性命，全系在能不能得到这个俘虏上，想想——”
 
-"怎么！"少女答道，"我不明白你的意思；你想否认他扣在你手里吗？你买那套狩猎行头的时候，我不就在场吗？"
+“天使般的人儿！”佩雷格林打断了她，“你要是不愿让我把这一切当成一场发疯的梦，或者当场自己发起疯来，就马上告诉我，你说的是谁——这个俘虏是谁？”
+
+“怎么！”少女答道，“我不明白你的意思；你想否认他扣在你手里吗？你买那套狩猎行头的时候，我不就在场吗？”
 
 ===Original===
 “Who,” cried Peregrine, quite beside himself, “who is this **he**? For the first time in my life I see *you*, lady, and who are **you**? who is this **he**?”
@@ -388,11 +409,12 @@ On a sudden the maiden started up. She seemed much larger than before; her eyes 
 And with this she rushed out of the room. Peregrine heard her clattering down the stairs, while her lamentations filled the whole house, till at last a door below was flung to with violence.
 
 ===Chinese===
-"谁，"佩雷格林简直忘乎所以地喊道，"这个**他**是谁？我这辈子头一回见到*你*，女士——**你**又是谁？这个**他**到底是谁？"
 
-陌生女子悲痛欲绝，扑倒在佩雷格林脚下，泪水从她眼睛里成串成串地涌下来："发发善心，行行好吧——把他还给我！"她的呼喊同时与佩雷格林的呼喊搅作一团："我要失去理智了！我要疯了！我要发狂了！"
+“谁，”佩雷格林简直忘乎所以地喊道，“这个**他**是谁？我这辈子头一回见到*你*，女士——**你**又是谁？这个**他**到底是谁？”
 
-冷不防少女一跃而起。她仿佛比先前高大了许多；眼里喷着火，嘴唇发着抖，她怒气冲冲地挥舞着手势，喊道："哈，野蛮人！你胸口根本不长人心！你毫不留情！你要我死，要我毁灭！你不肯交出他！不——绝不，绝不！我真命苦啊！完了！完了！"
+陌生女子悲痛欲绝，扑倒在佩雷格林脚下，泪水从她眼睛里成串成串地涌下来：“发发善心，行行好吧——把他还给我！”她的呼喊同时与佩雷格林的呼喊搅作一团：“我要失去理智了！我要疯了！我要发狂了！”
+
+冷不防少女一跃而起。她仿佛比先前高大了许多；眼里喷着火，嘴唇发着抖，她怒气冲冲地挥舞着手势，喊道：“哈，野蛮人！你胸口根本不长人心！你毫不留情！你要我死，要我毁灭！你不肯交出他！不——绝不，绝不！我真命苦啊！完了！完了！”
 
 说罢她便冲出了屋子。佩雷格林听见她蹬蹬蹬跑下楼梯，一路的悲号灌满了整栋房子，直到楼下哪扇门砰的一声被狠狠摔上。
 
@@ -408,7 +430,8 @@ But it was not till you overlooked the table with a good magnifying glass that t
 The flea-tamer had abundance of visitors. Throughout the whole day the hall was never free from the curious, who were not deterred by the high price of admission. In the evening, too, the company was numerous, nay, almost more numerous, as then even those people, who cared little about such trickeries, came to admire a work which gave the flea-tamer quite another character, and acquired for him the real esteem of the philosopher. This work was a night-microscope, that, as the sun-microscope by day, like a magic lantern, flung the object, brightly lit up, upon a white ground, with a sharpness and distinctness which left nothing more to be wished. Moreover, the flea-tamer carried on a traffic with the finest microscopes that could be, and which were readily bought at a great price.
 
 ===Chinese===
-这时节，法兰克福有一个人，操着天下最古怪的一门营生。人们管他叫驯蚤人（the flea-tamer），因为他——自然是费了不少心血和气力——居然把这些小生灵调教了出来，教会了它们玩各式各样精巧的把戏。你会满怀惊异地看到，一小队跳蚤立在一块磨得光亮的大理石板上，拖着小小的炮、弹药车和辎重车；另一些则臂挎步枪、背负弹药盒、腰间佩着马刀，在旁边蹦蹦跳跳地行军。随着艺人一声口令，它们表演出最艰深的队形变换，个个看上去比真正的士兵还生气勃勃、还欢天喜地；行军无非是最干净利落的蹦跳腾跃，左右转面则是最优雅的皮鲁埃特旋转。全军上下镇定自若得令人叹奇，那位将军俨然同时又是位令人击节的芭蕾舞大师。可更漂亮、更奇妙的还要数那些小金马车，由四匹、六匹或八匹跳蚤拉着。车夫和仆役是最小一号、几乎看不见的小金蝇，车里坐着的那一位就更分辨不清了。人们不由得想起麦布女王（Queen Mab）的车驾——莎士比亚笔下的茂丘西奥把它描写得那样精妙，以致一眼便看得出，她准是常打他本人的鼻子上驶来驶去。
+
+这时节，法兰克福有一个人，操着天下最古怪的一门营生。人们管他叫驯蚤人（the flea-tamer），因为他——自然是费了不少心血和气力——居然把这些小生灵调教了出来，教会了它们玩各式各样精巧的把戏。你会满怀惊异地看到，一小队跳蚤立在一块磨得光亮的大理石板上，拖着小小的炮、弹药车和辎重车；另一些则臂挎步枪、背负弹药盒、腰间佩着马刀，在旁边蹦蹦跳跳地行军。随着艺人一声口令，它们表演出最艰深的队形变换，个个看上去比真正的士兵还生气勃勃、还欢天喜地；行军无非是最干净利落的交叉跳（entrechat）与跃步，左右转面则是最优雅的单足旋转（pirouette）。全军上下镇定自若得令人叹奇，那位将军俨然同时又是位令人击节的芭蕾舞大师。可更漂亮、更奇妙的还要数那些小金马车，由四匹、六匹或八匹跳蚤拉着。车夫和仆役是最小一号、几乎看不见的小金蝇，车里坐着的那一位就更分辨不清了。人们不由得想起麦布女王（Queen Mab）的车驾——莎士比亚笔下的茂丘西奥把它描写得那样精妙，以致一眼便看得出，她准是常打他本人的鼻子上驶来驶去。
 
 但要等你拿一具上好的放大镜俯瞰全桌，驯蚤人的技艺才显出它的全部规模：直到那时，才现出器物的华美典雅、兵刃做工的精细、军服的闪光齐整，凡此种种都激起最深切的赞叹。那些小小的配件，比如马刺和纽扣，驯蚤人竟做得那样齐整匀称，用的是什么样的家什，简直叫人无法想象；相形之下，那桩原本会被当作裁缝行里绝活的事——给跳蚤套上一条裤子——倒显得是桩轻巧活计了；不过说真的，这件事里最难的，恐怕还得数量尺寸那一道。
 
@@ -460,13 +483,14 @@ Upon Pepusch’s quietly asking what had happened, the flea-tamer turned himself
 “Have I not,” said Pepusch, “have I not long ago warned you not to place your reliance upon tricks which you cannot execute without the possession of the **master**? and on how ticklish a point rests that possession, notwithstanding all your care, you have just now experienced.”
 
 ===Chinese===
+
 “我不知道，”驯蚤人开口了，悲苦不堪，全然被压垮了，“不知道是什么恶灵迷了我的眼，叫我竟没有察觉大军的逃散，直到众人已经围到桌前、就要开演。你可以想见，佩普施，那些看客发觉自己受了骗，先是嘀咕，随后就怒火直冒。他们骂我最卑劣的欺骗，火气越蹿越高，再也不肯听任何辩解，眼看就要亲自动手出气了。我有什么更好的办法躲过一顿饱打？只好立刻开动那台大显微镜，把众人裹进一团虫子的云雾里——他们见了这东西害怕，原是他们的天性。”
 
 “可是，”佩普施说，“你倒告诉我，你这支训练有素、对你忠心耿耿的队伍，怎么竟能一下子走得精光，你却没能当下察觉？”
 
 “哦！”驯蚤人喊道，“哦，佩普施！**他**弃我而去了！只有靠**他**我才成其为大师——我的全部失明、我的全部苦难，全是**他**的背信造成的！”
 
-“我不是早就警告过你吗，”佩普施说，“我不是早就警告过你，不要把靠山押在那些不占有那位**大师**就玩不转的把戏上？而这份占有，任凭你千小心万小心，又坐落在多么发发可危的一点上——这一点你方才亲身领教过了。”
+“我不是早就警告过你吗，”佩普施说，“我不是早就警告过你，不要把靠山押在那些不占有那位**大师**就玩不转的把戏上？而这份占有，任凭你千小心万小心，又坐落在多么岌岌可危的一点上——这一点你方才亲身领教过了。”
 
 ===Original===
 Pepusch further gave the flea-tamer to understand, that he could not at all comprehend how his being forced to give up these tricks could so much disturb his life, as the invention of the microscope, and his general dexterity in the preparation of microscopic glasses, had long ago established him. But the flea-tamer, on the other hand, maintained that very different things lay hid in these subtleties, and that he could not give them up without giving up his whole existence. Pepusch interrupted him by asking, “Where is Dörtje Elverdink?”
@@ -528,7 +552,8 @@ The flea-tamer arranged his wig on his bald head with his left hand, while with 
 “Stop!” interrupted George Pepusch, with a smile that was something satanic, “Stop! one confidence is worth another, and, therefore, I, on my side, will confide to you that I knew all that you have been telling me much earlier and much better than you did. I cannot laugh enough at your bigotry and your foolish pretensions. Know﻿—what you might have known long ago if your knowledge had not been confined to glass-grinding﻿—that I myself am the thistle, Zeherit, who stood where the princess had laid her head, and of whom you have thought fit to be silent through your whole history.”
 
 ===Chinese===
-“且慢！”乔治·佩普施打断了他，笑容里带着几分撒旦气，“且慢！你交了一次底，也值得我交一次；所以在我这方面，我要悄悄告诉你：你方才对我讲的这一切，我知道得比你早得多，也清楚得多。你的那股执迷、你那套愚蠢的僭越，真叫人笑个没够。你可要知道——倘若你的见识不曾囿于磨镜片一行，这一点你早就该知道了——我自己就是那株蓟草精泽赫里特（the thistle, Zeherit），当初公主枕首的地方站着的正是我；而你讲这整段历史，偏偏自作主张把他瞒了个干净。
+
+“且慢！”乔治·佩普施打断了他，笑容里带着几分撒旦气，“且慢！你交了一次底，也值得我交一次；所以在我这方面，我要悄悄告诉你：你方才对我讲的这一切，我知道得比你早得多，也清楚得多。你的那股执迷、你那套愚蠢的僭越，真叫人笑个没够。你可要知道——倘若你的见识不曾囿于磨镜片一行，这一点你早就该知道了——我自己就是那株蓟草精泽赫里特（the thistle, Zeherit），当初公主枕首的地方站着的正是我；而你讲这整段历史，偏偏自作主张把他瞒了个干净。”
 
 ===Original===
 “Pepusch!” cried the flea-tamer, “are you in your senses? The thistle, Zeherit, blooms in the distant Indies, in the beautiful valley, closed in by lofty rocks, where at times the wisest magi of the earth are wont to assemble: Lindhorst, the keeper of the records, can best inform you about it. And you, whom I have seen running about half starved with study and hunger, you pretend to be the thistle, Zeherit?”
@@ -536,9 +561,10 @@ The flea-tamer arranged his wig on his bald head with his left hand, while with 
 “What a wise man you are, Leeuwenhoek!” said Pepusch, laughing: “Well, think of my person what you will, but do not be absurd enough to deny that, in the moment of the thistle Zeherit’s feeling the sweet breath of Gamaheh, he bloomed in glowing love and passion, and that, when he touched the temples of the sleeping princess, she too dreamt sweetly of love. Too late the Thistle perceived the Leech-Prince, whom he else had killed with his thorns in a moment, but yet, with the help of the root, Mandragora, he would have succeeded in recalling the princess to life, if the stupid genius, Thetel, had not interfered with his awkward remedies. It is true that in his passion the genius put his hand into the saltbox, which he is used to carry at his girdle when he travels, like Pantagruel, and flung a good handful at the Leech-Prince. But it is quite false that he killed him in so doing. All the salt fell into the marsh; not a single grain hit the prince, whom the thistle, Zeherit, slew with his thorns, and having thus avenged the murder of Gamaheh, devoted himself to death. It is the genius only﻿—who interfered in matters not concerning him﻿—that is the cause of the princess lying so long in the sleep of flowers; the Thistle awoke much earlier, for the death of both was but the same sleep, from which they revived, although in other forms. You will have completed the measure of your gross blunders, if you suppose that the Princess Gamaheh was formed exactly as Dörtje Elverdink now is, and that it is you who restored her to life. It happened to you, my good Leeuwenhoek, as it did to the awkward servant in the remarkable story of the Three Pomegranates; he freed two maidens from the fruit, without having first assured himself of the means of keeping them in life, and in consequence saw them perish miserably before his eyes. Not you, but *he*, who has escaped from you, whose loss you so deeply feel and lament; he it was who completed the work, which you began so awkwardly.”
 
 ===Chinese===
+
 “佩普施！”驯蚤人喊道，“你脑子还清楚吗？蓟草精泽赫里特开花在遥远的东印度，在那座高崖环抱的美丽山谷里，世上最有智慧的术士们时不常在那里聚齐——这一点，档案保管人林德霍斯特（Lindhorst）最能讲给你听。而你——我是亲眼见过的，你抱着学问、饿着肚子，半死不活地满处跑——竟敢自称是蓟草精泽赫里特？”
 
-“你可真是个明白人，列文虎克！”佩普施笑道，“好吧，随你怎样看我这个人，可你千万别荒唐到连这个也想否认：蓟草精泽赫里特感受到加玛赫甜美气息的那一瞬，他曾在炽烈的爱与情热里开花；他触到沉睡公主的鬓角时，她也在梦里做了爱情的甜梦。蓟草发现水蛭王子，已经太迟了——不然他一眨眼就能用刺把他扎死；可若不是那个蠢精灵忒特尔拿他那笨手笨脚的方子横加阻挠，他本可以靠着曼德拉草根，把公主重新唤回生命。不错，精灵盛怒之下确实把手伸进了盐盒——他出门旅行时，照例像潘塔格吕埃（Pantagruel）一样把盐盒系在腰带上——抓起好好一把朝水蛭王子扔去。可说他这样就结果了王子，纯属捏造。盐统统落进了沼泽，一粒也没有沾着王子；王子是蓟草精泽赫里特用刺杀死的。他报了加玛赫被杀之仇，随后便甘愿就死。公主之所以在花眠中沉睡那么久，全怪那个精灵——偏偏是他，插手了一件与他毫不相干的事；蓟草精倒是早就醒了，因为他们两个的死不过是同一场睡眠，从这场睡眠里他们各自还了魂，只是换了别的形骸。你若以为加玛赫公主生得就跟如今的多尔特耶·埃尔弗丁克一模一样，以为让她还阳的是你，那你这一错，可就把粗疏的大错错到家了。我好心的列文虎克，你的遭遇，同《三颗石榴》（the Three Pomegranates）那个奇特故事里笨手笨脚的仆人一模一样：他把两位少女从果子里放了出来，却没有先弄清楚靠什么让她们活下去，结果眼睁睁看着她们惨死在自己面前。完成这件工程的不是你，而是*他*——那个从你身边逃走、你正为他的失去痛心哀叹的人；你笨手笨脚起了个头，是他替你做完了。
+“你可真是个明白人，列文虎克！”佩普施笑道，“好吧，随你怎样看我这个人，可你千万别荒唐到连这个也想否认：蓟草精泽赫里特感受到加玛赫甜美气息的那一瞬，他曾在炽烈的爱与情热里开花；他触到沉睡公主的鬓角时，她也在梦里做了爱情的甜梦。蓟草发现水蛭王子，已经太迟了——不然他一眨眼就能用刺把他扎死；可若不是那个蠢精灵忒特尔拿他那笨手笨脚的方子横加阻挠，他本可以靠着曼德拉草根，把公主重新唤回生命。不错，精灵盛怒之下确实把手伸进了盐盒——他出门旅行时，照例像潘塔格吕埃（Pantagruel）一样把盐盒系在腰带上——抓起好好一把朝水蛭王子扔去。可说他这样就结果了王子，纯属捏造。盐统统落进了沼泽，一粒也没有沾着王子；王子是蓟草精泽赫里特用刺刺死的。他报了加玛赫被杀之仇，随后便甘愿就死。公主之所以在花眠中沉睡那么久，全怪那个精灵——偏偏是他，插手了一件与他毫不相干的事；蓟草精倒是早就醒了，因为他们两个的死不过是同一场睡眠，从这场睡眠里他们各自还了魂，只是换了别的形骸。你若以为加玛赫公主生得就跟如今的多尔特耶·埃尔弗丁克一模一样，以为让她还阳的是你，那你这一错，可就把粗疏的大错错到家了。我好心的列文虎克，你的遭遇，同《三颗石榴》（the Three Pomegranates）那个奇特故事里笨手笨脚的仆人一模一样：他把两位少女从果子里放了出来，却没有先弄清楚靠什么让她们活下去，结果眼睁睁看着她们惨死在自己面前。完成这件工程的不是你，而是*他*——那个从你身边逃走、你正为他的失去痛心哀叹的人；你笨手笨脚起了个头，是他替你做完了。”
 
 ===Original===
 “Ha!” cried the flea-tamer, quite beside himself, “Ha! ’twas so I suspected! But you, Pepusch, you, to whom I have shown so much kindness, you are my worst enemy: I see it well now. Instead of advising me, instead of assisting me in my misfortunes, you amuse me with all manner of nonsensical stories.”
@@ -656,9 +682,10 @@ He who has experienced such things in one evening as Mr. Peregrine Tyss, and wh
 Though it was not requisite to give a minute description of the fair Alina, Dörtje Elverdink, or Princess Gamaheh﻿—for the reader has long ago known that these were one and the same person apparently split into three﻿—it is, on the contrary, quite requisite to narrowly portray the little monster that sat upon the counterpane, and caused so much terror to Mr. Peregrine Tyss.
 
 ===Chinese===
+
 谁要是在一个晚上像佩雷格林·蒂斯（Peregrine Tyss）先生那样经历了这许多事情、落进这般心绪之中，就不可能睡得安稳。他在床上翻来覆去，焦躁不宁；待到坠入那种往往先于沉睡而来的迷离恍惚之境，他又把那小小的人儿搂在怀里，唇上觉出温热灼烫的亲吻。他惊跳起来，哪怕醒着，也恍恍惚惚听见阿莉娜（Alina）那甜美的嗓音。他炽烈地盼着她不曾逃走，转而又害怕她当真回来，把他诱进一张他再也挣脱不得的罗网。这彼此交战的感情绷紧了他的胸膛，同时又让胸中盛满一种他从未尝过的、甜蜜的痛楚。
 
-"别睡，佩雷格林；别睡，慷慨的人：我必须立刻同你说话。"这声音就在佩雷格林耳边细声念叨，还一个劲儿念着"别睡，别睡"，直到他终于睁开眼睛——他方才闭眼，原是为了把阿莉娜看得更真切些。借着灯光，他看见一个小小的怪物端坐在白色床罩上，身长还不足一拃（张开手掌，拇指到小指的距离）。起初他吓了一跳，下一刻却大胆地伸手去抓，想弄清自己究竟是不是被幻象骗了；可那小怪物早已消失得无影无踪，半点痕迹也不曾留下。
+“别睡，佩雷格林；别睡，慷慨的人：我必须立刻同你说话。”这声音就在佩雷格林耳边细声念叨，还一个劲儿念着“别睡，别睡”，直到他终于睁开眼睛——他方才闭眼，原是为了把阿莉娜看得更真切些。借着灯光，他看见一个小小的怪物端坐在白色床罩上，身长还不足一拃（张开手掌，拇指到小指的距离）。起初他吓了一跳，下一刻却大胆地伸手去抓，想弄清自己究竟是不是被幻象骗了；可那小怪物早已消失得无影无踪，半点痕迹也不曾留下。
 
 美丽的阿莉娜、多尔特耶·埃尔弗丁克（Dörtje Elverdink）或者加玛赫公主（Princess Gamaheh）究竟是什么模样，本不必再细细描摹——因为读者早就知道，这三位分明是同一个人，只是化作了三身；反过来，那个端坐床罩之上、把佩雷格林·蒂斯先生吓得魂不附体的小怪物，倒是很有必要细细刻画一番的。
 
@@ -676,7 +703,8 @@ The little monster having so completely vanished upon Peregrine’s attempt to s
 “Good heavens! Mr. Peregine Tyss! have I really been mistaken in you? Yesterday you acted so nobly towards me, and now that I want to show my gratitude, you grasp at me with a murderous hand! But perhaps my form displeased you, and I did wrong in showing myself to you microscopically, that you might be sure to see me, which, as you may well suppose, is no such easy matter; in fact, I am still sitting upon your white counterpane, and yet you cannot perceive me. Don’t take it amiss, Peregrine, but, in truth, your optical nerves are a little too gross for my thin form. Only promise me, however, that I shall be safe with you, and that you will not make any hostile attempts upon me, and I will come close to you and tell you many things, which it would be as well that you knew now.”
 
 ===Chinese===
-"天哪！佩雷格林·蒂斯先生！我当真看错你了不成？昨天你待我那般高义，如今我正想表示感激，你却伸出凶残的手来抓我！不过，也许是我不讨人喜欢的模样冒犯了你，我不该以显微之身向你显形——为的是保你一眼便能看到我，这件事你尽可以想见，绝非易事；事实上，我此刻仍旧坐在你的白床罩上，你却看不见我。别见怪，佩雷格林，说实在的，你的视觉神经对我这纤细的身形而言，实在粗钝了些。只消你答应我，我在你这里万无一失，你不会再对我下任何敌手的狠招，我就挨到你跟前，告诉你许多事情——这些事，你眼下知道了才好。"
+
+“天哪！佩雷格林·蒂斯先生！我当真看错你了不成？昨天你待我那般高义，如今我正想表示感激，你却伸出凶残的手来抓我！不过，也许是我不讨人喜欢的模样冒犯了你，我不该以显微之身向你显形——为的是保你一眼便能看到我，这件事你尽可以想见，绝非易事；事实上，我此刻仍旧坐在你的白床罩上，你却看不见我。别见怪，佩雷格林，说实在的，你的视觉神经对我这纤细的身形而言，实在粗钝了些。只消你答应我，我在你这里万无一失，你不会再对我下任何敌手的狠招，我就挨到你跟前，告诉你许多事情——这些事，你眼下知道了才好。”
 
 ===Original===
 “In the first place,” replied Mr. Tyss to the voice, “tell me, my good unknown friend, who you are; the rest will easily follow of itself. In the meantime I can assure you beforehand, that anything hostile is not at all in my disposition, and that I will continue to act nobly towards you, though at present I cannot comprehend in what way I have evinced my nobleness. Keep, however, your incognito, for your appearance is not the most agreeable.”
@@ -684,9 +712,10 @@ The little monster having so completely vanished upon Peregrine’s attempt to s
 The voice, after a little hemming and coughing, continued, “You are, I repeat it with pleasure, a noble man, Mr. Peregrine, but not particularly deep in science, and above all, a little inexperienced, or you would have recognised me at the first glance. I might boast a little and say that I am one of the mightiest of kings, and rule over many, many millions, but from a natural modesty, and because, after all, the expression ‘king’ is not exactly correct, I will pass it over. Amongst the people, at whose head I have the honour to be, a republican constitution prevails. A senate, which at most can consist of forty-five thousand, nine hundred and ninety-nine members, for the greater facility of voting, holds the place of regent, and he who presides over this senate has the name of master, because, in all the affairs of life, he must really be a master. Without farther circumlocution, I will now confess to you that I, who now speak to you without your seeing me, am none other than this Master Flea. That you know my people I do not make the least doubt, for most assuredly, worthy sir, you have already nourished many of them with your own blood. Hence you must needs be aware that they are animated by an untameable love of freedom, and indeed are a set of springalds, who are inclined to keep off anything like solidity of form by a continual leaping and skipping. You will easily perceive what talents must be requisite to govern such a people, and will therefore feel for me a becoming respect. Assure me of that, Mr. Peregrine, before I proceed any farther.”
 
 ===Chinese===
-"首先，"蒂斯先生对着那声音答道，"告诉我，好心的无名朋友，你究竟是谁；其余的，自然迎刃而解。这会儿我不妨先向你担保：敌意之类，全然不合我的天性；我也愿意继续以高义待你，尽管眼下我还想不明白，我这份高义究竟从何谈起。不过，你还是保持你的匿名吧，因为你的尊容实在说不上讨人喜欢。"
 
-那声音轻轻清了清嗓子、咳了两声，继续说道："我很乐意再说一遍，佩雷格林先生，你是个高尚的人，只是学问不怎么深，尤其是见识还欠些火候，不然你一眼就该认出我来了。我本可以稍稍自夸一番，说自己是最威严的君王之一，统治着千千万万的子民；但出于天生的谦逊，也因为「王」这个字眼终究算不得确切，我还是略过不提吧。在我有幸统领的这个民族里，奉行的是共和政体。一个元老院——为了表决便利，至多可由四万五千九百九十九名元老组成——代行摄政之职；主持这个元老院的人，名号唤作「大师」，因为在人生的一切事务上，他都必须真正称得上一位大师。不必再绕弯子了，我这就向你招认：这个此刻对你说话、你却看不见的，不是别人，正是跳蚤大师（Master Flea）本人。你认得我的子民，这一点我毫不怀疑，因为可以断言，可敬的先生，你早已用自己的血养肥过他们当中的许多个。由此你也必定知道，我的子民心怀一种驯服不了的自由之爱，实在是一帮轻狂跳脱的野小子，一心想靠没完没了的蹦蹦跳跳，把一切沉稳厚重之类的品性统统拒之门外。你很容易想见，要治理这样一个民族需要何等的才干；因此，你对我自会生出几分应有的敬意。先把这一点向我担保了，佩雷格林先生，我才好继续往下讲。"
+“首先，”蒂斯先生对着那声音答道，“告诉我，好心的无名朋友，你究竟是谁；其余的，自然迎刃而解。这会儿我不妨先向你担保：敌意之类，全然不合我的天性；我也愿意继续以高义待你，尽管眼下我还想不明白，我这份高义究竟从何谈起。不过，你还是保持你的匿名吧，因为你的尊容实在说不上讨人喜欢。”
+
+那声音轻轻清了清嗓子、咳了两声，继续说道：“我很乐意再说一遍，佩雷格林先生，你是个高尚的人，只是学问不怎么深，尤其是见识还欠些火候，不然你一眼就该认出我来了。我本可以稍稍自夸一番，说自己是最威严的君王之一，统治着千千万万的子民；但出于天生的谦逊，也因为‘王’这个字眼终究算不得确切，我还是略过不提吧。在我有幸统领的这个民族里，奉行的是共和政体。一个元老院——为了表决便利，至多可由四万五千九百九十九名元老组成——代行摄政之职；主持这个元老院的人，名号唤作‘大师’，因为在人生的一切事务上，他都必须真正称得上一位大师。不必再绕弯子了，我这就向你招认：这个此刻对你说话、你却看不见的，不是别人，正是跳蚤大师（Master Flea）本人。你认得我的子民，这一点我毫不怀疑，因为可以断言，可敬的先生，你早已用自己的血养肥过他们当中的许多个。由此你也必定知道，我的子民心怀一种驯服不了的自由之爱，实在是一帮轻狂跳脱的野小子，一心想靠没完没了的蹦蹦跳跳，把一切沉稳厚重之类的品性统统拒之门外。你很容易想见，要治理这样一个民族需要何等的才干；因此，你对我自会生出几分应有的敬意。先把这一点向我担保了，佩雷格林先生，我才好继续往下讲。”
 
 ===Original===
 For some moments it seemed to Mr. Tyss as if a great mill wheel were turning round in his head, but he soon became more composed, and began to think that the appearance of the strange lady at the bookbinder’s was just as wonderful as the present one, which was perhaps, after all, nothing more than a natural continuation of the singular history in which he had become involved. He therefore declared to Master Flea that he respected him prodigiously for his uncommon talents, and was the more anxious to know him better, as his voice sounded very sweetly, and there was a certain delicacy in his speech which betrayed a delicate form of body, whereat Master Flea continued:
@@ -697,12 +726,16 @@ For some moments it seemed to Mr. Tyss as if a great mill wheel were turning ro
 “I thank you much, my best Mr. Tyss, for your favourable opinion, and hope soon to convince you that you are not mistaken in me. In the meantime, that you may learn what service you have rendered me, it is requisite that I should impart to you my whole history. Know then that my father was the renowned﻿ ﻿… (Yet stay; it just occurs to me that the beautiful gift of patience has become remarkably rare of late amongst readers and auditors, and that copious memoirs, once so much admired, are now detestable: I will therefore touch lightly and episodically that part only which is more immediately connected with my abode with you.)﻿ ﻿… In knowing that I am really Master Flea, you must know me for a man of the most extensive learning, of the most profound experience in all branches of knowledge. But hold! You cannot measure the degree of my information by your scale, since you are ignorant of the wonderful world in which I and my people live. How would you feel astonished if your mind could be opened to that world! It would seem to you a realm of the strangest and most incomprehensible wonders, and hence you must not feel surprised, if all which originates from that world should seem to you like a confused fairy tale, invented by an idle brain. Do not, therefore, allow yourself to be confounded, but trust my words. See: in many things my people are far superior to you men, for example: in all that regards the penetrating into the mysteries of nature, in strength, dexterity﻿—spiritual and corporeal dexterity. But we, too, have our passions, and with us, as with you, these are often the sources of great disquietudes, sometimes even of total destruction. Loved, nay adored, as I was, by my people, my mastery might have placed me upon the pinnacle of happiness, had I not been blinded by an unfortunate passion for a person who completely governed me, though she never could be my wife. But our race is in general reproached with a passion for the fair sex, that oversteps the bounds of decorum. Supposing however this reproach to be true, yet on the other hand, everyone knows. But hold: without more circumlocution, I saw the daughter of King Sekakis, the beautiful Gamaheh, and on the instant became so desperately enamoured of her, that I forgot my people﻿—myself﻿—and lived only in the delight of skipping about the fairest neck, the fairest bosom, and tickling the beauty with kisses. She often caught at me with her rosy fingers, without ever being able to seize me, and this I took for the toying of affection. But how silly is anyone in love, even when that one is Master Flea. Suffice it to say, that the odious Leech-Prince fell upon the poor Gamaheh, whom he kissed to death, but still I should have succeeded in saving my beloved, if a silly boaster and an awkward idiot had not interfered without being asked, and spoilt all. The boaster was the Thistle, Zeherit, and the idiot was the Genius, Thetel. When, however, the Genius rose in the air with the sleeping princess, I clung fast to the lace about her bosom, and thus was Gamaheh’s faithful fellow-traveller, without being perceived by him. It happened that we flew over two magi, who were observing the stars from a lofty tower. One of them directed his glass so sharply at me, that I was almost blinded by the shine of the magic instrument. A violent giddiness seized me; in vain I sought to hold fast. I tumbled down helplessly from the monstrous height, fell plump upon the nose of one of the magi, and only my lightness, my extraordinary activity, could have saved me.
 
 ===Chinese===
-"多谢你了，我最亲爱的蒂斯先生，多谢你的错爱，我希望很快便能使你确信：你没有看错我。眼下，要让你明白你帮了我多大的忙，我就得把我的全部经历讲给你听。那么请听：我的父亲是大名鼎鼎的……（且住！我忽然想起，近来读者和听众们那份可贵的耐性禀赋已稀罕得很，而从前备受推崇的皇皇长篇回忆录，如今也教人齿冷：因此，凡与我在你处安身的关系不甚密切的部分，我只浮光掠影、权作插曲地一提。）……你既然知道了我是货真价实的跳蚤大师，就必得把我当作一个学识最为渊博、于一切门类学问皆有最为深刻体验的人。可是且慢！你无法拿你那把尺子来度量我学识的深浅，因为你根本不知道我和我的子民所生活的那个奇妙世界。倘若你的心智能向那个世界敞开，你该会惊成什么样啊！在你眼里，那将是一片最离奇、最不可理解的奇境；因此，凡自那个世界流传出来的东西，在你听来都像某个游手好闲的脑袋胡编出来的、颠三倒四的童话，你也就大可不必诧异了。所以，别让自己犯迷糊，只管相信我的话。你瞧：在许多方面，我的子民远胜你们人类，比如：凡是涉及洞穿自然奥秘之处，还有气力，还有灵巧——心灵的与身体的灵巧。但是我们也有我们的七情六欲，而且在我们中间，正如在你们中间一样，这些情欲常常是巨大不安的根源，有时甚至是彻底毁灭的根源。我的子民爱戴我，不，是崇拜我；若不是被一场不幸的情欲迷住了心窍——迷上一个完完全全支配了我、却永远做不成我妻子的人——凭我的大师之位，我本可以稳稳登上幸福的绝顶。我们的种族，总的说来，一向担着贪恋女色、逾越体面的名声。不过就算这指摘不假，可从另一面说，谁都知道……且住：不必再绕弯子了——我见到了塞卡基斯王（King Sekakis）的女儿、美丽的加玛赫，顷刻之间便狂热地恋上了她，恋得忘掉了我的子民——忘掉了我自己——光顾着在那最美的颈项上、最美的胸脯上蹦来跳去，用亲吻把美人儿逗得痒痒的，独自活在快活里。她常常伸出玫瑰色的手指来捉我，却从来不曾捉住过，而我竟把这当成了爱侣间的嬉闹。可是恋爱中的人有多蠢啊，哪怕这人是跳蚤大师。长话短说：那可憎的水蛭王子（the Leech-Prince）扑向了可怜的加玛赫，要把她亲吻至死；倘若没有一个蠢透的牛皮大王和一个笨手笨脚的蠢货没人相请便横插一手、搅坏了一切，我本来还是能救下我爱人的。那牛皮大王是蓟草精泽赫里特（the Thistle Zeherit），那蠢货是精灵忒特尔（the Genius Thetel）。然而，当那精灵带着昏睡的公主腾空而起时，我死死攀住她胸前的花边，就这样成了加玛赫忠实的同行旅伴，他丝毫没有察觉。恰巧我们飞过两位术士的上空，他们正在一座高塔上观星。其中一位把镜筒直直地对准了我，那法器的光亮险些把我晃瞎。一阵剧烈的眩晕向我袭来；我拼命想抓牢，却是徒劳。我从那骇人的高处无助地栽落下去，扑通一声，正正跌在其中一位术士的鼻子上，全亏我身子轻、身手又超凡地矫捷，才捡回了性命。"
+
+“多谢你了，我最亲爱的蒂斯先生，多谢你的错爱，我希望很快便能使你确信：你没有看错我。眼下，要让你明白你帮了我多大的忙，我就得把我的全部经历讲给你听。那么请听：我的父亲是大名鼎鼎的……（且住！我忽然想起，近来读者和听众们那份可贵的耐性禀赋已稀罕得很，而从前备受推崇的皇皇长篇回忆录，如今也教人齿冷：因此，凡与我在你处安身的关系不甚密切的部分，我只浮光掠影、权作插曲地一提。）……你既然知道了我是货真价实的跳蚤大师，就必得把我当作一个学识最为渊博、于一切门类学问皆有最为深刻体验的人。可是且慢！你无法拿你那把尺子来度量我学识的深浅，因为你根本不知道我和我的子民所生活的那个奇妙世界。倘若你的心智能向那个世界敞开，你该会惊成什么样啊！在你眼里，那将是一片最离奇、最不可理解的奇境；因此，凡自那个世界流传出来的东西，在你听来都像某个游手好闲的脑袋胡编出来的、颠三倒四的童话，你也就大可不必诧异了。所以，别让自己犯迷糊，只管相信我的话。你瞧：在许多方面，我的子民远胜你们人类，比如：凡是涉及洞穿自然奥秘之处，还有气力，还有灵巧——心灵的与身体的灵巧。但是我们也有我们的七情六欲，而且在我们中间，正如在你们中间一样，这些情欲常常是巨大不安的根源，有时甚至是彻底毁灭的根源。我的子民爱戴我，不，是崇拜我；若不是被一场不幸的情欲迷住了心窍——迷上一个完完全全支配了我、却永远做不成我妻子的人——凭我的大师之位，我本可以稳稳登上幸福的绝顶。我们的种族，总的说来，一向担着贪恋女色、逾越体面的名声。不过就算这指摘不假，可从另一面说，谁都知道……且住：不必再绕弯子了——我见到了塞卡基斯王（King Sekakis）的女儿、美丽的加玛赫，顷刻之间便狂热地恋上了她，恋得忘掉了我的子民——忘掉了我自己——光顾着在那最美的颈项上、最美的胸脯上蹦来跳去，用亲吻把美人儿逗得痒痒的，独自活在快活里。她常常伸出玫瑰色的手指来捉我，却从来不曾捉住过，而我竟把这当成了爱侣间的嬉闹。可是恋爱中的人有多蠢啊，哪怕这人是跳蚤大师。长话短说：那可憎的水蛭王子（the Leech-Prince）扑向了可怜的加玛赫，要把她亲吻至死；倘若没有一个蠢透的牛皮大王和一个笨手笨脚的蠢货没人相请便横插一手、搅坏了一切，我本来还是能救下我爱人的。那牛皮大王是蓟草精泽赫里特（the Thistle Zeherit），那蠢货是精灵忒特尔（the Genius Thetel）。然而，当那精灵带着昏睡的公主腾空而起时，我死死攀住她胸前的花边，就这样成了加玛赫忠实的同行旅伴，他丝毫没有察觉。恰巧我们飞过两位术士的上空，他们正在一座高塔上观星。其中一位把镜筒直直地对准了我，那法器的光亮险些把我晃瞎。一阵剧烈的眩晕向我袭来；我拼命想抓牢，却是徒劳。我从那骇人的高处无助地栽落下去，扑通一声，正正跌在其中一位术士的鼻子上，全亏我身子轻、身手又超凡地矫捷，才捡回了性命。”
+
 ===Original===
 “I was still too much stunned to skip off his nose and place myself in perfect safety, when the treacherous Leeuwenhoek﻿—he was the magician﻿—caught me dexterously with his fingers, and placed me in his microscope. Notwithstanding it was night, and he was obliged to use a lamp, he was by far too practiced an observer, and too great an adept, not immediately to recognise in me the Master Flea. Delighted that a lucky chance had delivered into his hands such an important prisoner, and resolved to draw every possible advantage from it, he flung poor me into chains, and thus began a painful imprisonment, from which I was yesterday freed by you. The possession of me gave the abominable Leeuwenhoek full power over my vassals, whom he soon collected in swarms about him, and with barbarian cruelty introduced amongst us that which is called education, and which soon robbed us of all freedom, of all enjoyment of life. In regard to scholastic studies, and the arts and sciences in general, Leeuwenhoek soon discovered, to his surprise and vexation, that we knew more than himself; the higher cultivation which he forced upon us consisted chiefly in this: that we were to be something, or at least represent something. But it was precisely this being something, this representing something, that brought with it a multitude of wants which we had never known before, and which were now to be satisfied with the sweat of our brow. The barbarous Leeuwenhoek converted us into statesmen, soldiers, professors, and I know not what besides. All were obliged to wear the dress of their respective ranks, and thus arose amongst us tailors, shoemakers, hairdressers, blacksmiths, cutlers, and a multitude of other trades, only to satisfy an useless and destructive luxury. The worst of it was that Leeuwenhoek had nothing else in view than his own advantage in showing us cultivated people to men, and receiving money for it. Moreover our cultivation was set down entirely to his account, and he got the praise which belonged to us alone. Leeuwenhoek well knew that in losing me he would also lose the dominion over my people; the more closely therefore he drew the spell which bound me to him, and so much the harder was my imprisonment. I thought with ardent desire on the beautiful Gamaheh, and pondered on the means of getting tidings of her fate, but what the acutest reason could not effect, the chance of the moment itself brought about. The friend and associate of my magician, the old Swammerdam, had found the princess in the petal of a tulip, and this discovery he imparted to his friend. By means which, my good Peregrine, I forbear detailing to you, as you do not understand much about these matters, he succeeded in restoring Gamaheh to her natural shape, and bringing her back to life. In the end, however, these very wise persons proved as awkward idiots as the Genius, Thetel, and the Thistle, Zeherit. In their eagerness they had forgotten the most material point, and thus it happened that in the very same moment the princess awoke to life, she was sinking back again into death. I alone knew the cause; love to the fair one, which now flamed in my breast stronger than ever, gave me a giant’s strength: I burst my chains, sprang with one mighty bound upon her shoulder﻿—a single bite sufficed to set the freezing blood in motion: she lived. But I must tell you, Mr. Peregrine Tyss, that this bite must be repeated if the princess is to continue blooming in youth and beauty; otherwise she will dwindle away in a few months to a shrivelled little old woman. On this account, as you must see, I am quite indispensable to her, and it is only by the fear of losing me, that I can account for the black ingratitude with which she repaid my love. Without more ado she delivered me up to my tormentor, who flung me into heavier chains than ever, but to his own destruction. In spite of all the vigilance of Leeuwenhoek and Gamaheh, I at last succeeded, in an unguarded hour, in escaping from my prison. Although the heavy boots, which I had no time to pull off, hindered me considerably in my flight, yet I got safely to the shop of the toyman, of whom you bought your ware; but it was not long before, to my infinite terror, Gamaheh entered the shop. I held myself lost; you alone could save me. I gently whispered to you my distress, and you were good enough to open a little box for me, into which I quickly sprang, and in which you as quickly carried me off with you. Gamaheh sought in vain for me, and it was not till much later that she learned how and whither I had fled.
 
 ===Chinese===
-"我还晕头转向，来不及从他鼻子上蹦开、躲进稳妥的地方去，那奸诈的列文虎克（Leeuwenhoek）——他正是那术士——已手疾眼快地用手指将我拿住，放进了他的显微镜。虽是夜里，不得不点灯，他到底是太老练的观察家、太高明的行家，一眼便认出我是跳蚤大师。天赐良机，把这样一个要犯送进他手里，他喜出望外，打定主意要从中榨取一切可能的好处，便把我这可怜虫扔进锁链，于是一段痛楚的囚禁开始了——直到昨天，方由你解救出来。占有了我，可恶的列文虎克便攥住了辖制我全部臣民的权柄；他很快把他们一群群收拢到身边，又以蛮族的残忍，在我们中间推行起那唤作教化的东西，而这教化不久便夺走了我们全部的自由、全部的生活乐趣。至于学业功课和一般的文艺科学，列文虎克很快又惊又恼地发现，我们懂得竟比他还多；于是他强加给我们的高等教化，主要内容便只剩下一条：我们都得成为个人物，至少也得装成个人物。可恰恰是这个成为人物、装成人物，带来了我们从前闻所未闻的一大堆需求，如今都得我们额上冒汗去挣。那野蛮的列文虎克把我们改造成政治家、军人、教授，还有天知道些什么。人人都得穿与各自身份相称的衣裳，于是我们中间冒出了裁缝、鞋匠、理发匠、铁匠、刀具匠，以及许许多多别的行当，全只为供养一种毫无用处、败家亡身的奢华。最糟的是，列文虎克把受过教化的我们陈列给人类看、从中收钱，除此之外他别无所图。再说，我们修来的教化全记在了他一人的账上，本该归于我们独有的赞誉也全让他捞了去。列文虎克深知，一旦失掉我，他对我子民的统治也会随之失掉；于是他把缚我于他身边的那道符咒收得一天紧似一天，我的囚禁也就愈发难熬。我怀着炽热的思念想着美丽的加玛赫，苦苦琢磨打听她下落的门路；可是最锐利的理智办不成的事，当日的机缘自己办成了。我那位术士的老友兼同行、老斯瓦默丹（Swammerdam）在一瓣郁金香里找到了公主，并把这个发现告诉了他的朋友。凭着某些手段——好心的佩雷格林，恕我不向你细说，因为这些事你懂得不多——他成功地把加玛赫恢复了原形，让她起死回生。然而到头来，这两位绝顶聪明的人物竟也证明自己同精灵忒特尔和蓟草精泽赫里特一样，是笨手笨脚的蠢货。他们急切之间忘掉了最要紧的一点，于是事情竟成了这样：公主在同一瞬间苏醒过来，又沉回落死亡。唯有我知道症结所在；对美人的爱此刻在我胸中烧得比以往任何时候都旺，给了我巨人般的膂力：我挣断锁链，奋力一跃，跳上她的肩头——只消一口，便让冻僵的血液重新流转起来：她活了。可是我必须告诉你，佩雷格林·蒂斯先生，公主要想青春常驻、容颜不老，这一口便必得反复施为；否则不出几个月，她便会干缩成一个小小的皱皮老妪。因此你也看得出来，我对她是万万缺不得的；而她竟拿漆黑的忘恩负义来报答我的爱，我也只能拿生怕失掉我来解释。她不由分说，把我交到那折磨我的人手里；他把我在比先前更沉重的镣铐里锁得更紧——这却正给他自己掘下了坟墓。尽管列文虎克和加玛赫百般提防，我终究瞅准一个疏于看守的时辰，逃出了牢笼。那双沉重的靴子——我来不及脱掉——大大拖累了我奔逃的脚步，可我还是平安赶到了那家玩具铺，就是你买玩具的那一家；然而没过多久，加玛赫竟也进了铺子，吓得我魂飞天外。我自料必死无疑；能救我的只有你。我悄悄向你耳语我的危难，你也真好心，替我打开一只小盒子，我一跃而入，你也随即把我连盒子一并带走了。加玛赫寻我不着，直到很久以后，才知道我是怎样逃走、又逃到了哪里。"
+
+“我还晕头转向，来不及从他鼻子上蹦开、躲进稳妥的地方去，那奸诈的列文虎克（Leeuwenhoek）——他正是那术士——已手疾眼快地用手指将我拿住，放进了他的显微镜。虽是夜里，不得不点灯，他到底是太老练的观察家、太高明的行家，一眼便认出我是跳蚤大师。天赐良机，把这样一个要犯送进他手里，他喜出望外，打定主意要从中榨取一切可能的好处，便把我这可怜虫扔进锁链，于是一段痛楚的囚禁开始了——直到昨天，方由你解救出来。占有了我，可恶的列文虎克便攥住了辖制我全部臣民的权柄；他很快把他们一群群收拢到身边，又以蛮族的残忍，在我们中间推行起那唤作教化的东西，而这教化不久便夺走了我们全部的自由、全部的生活乐趣。至于学业功课和一般的文艺科学，列文虎克很快又惊又恼地发现，我们懂得竟比他还多；于是他强加给我们的高等教化，主要内容便只剩下一条：我们都得成为个人物，至少也得装成个人物。可恰恰是这个成为人物、装成人物，带来了我们从前闻所未闻的一大堆需求，如今都得我们额上冒汗去挣。那野蛮的列文虎克把我们改造成政治家、军人、教授，还有天知道些什么。人人都得穿与各自身份相称的衣裳，于是我们中间冒出了裁缝、鞋匠、理发匠、铁匠、刀具匠，以及许许多多别的行当，全只为供养一种毫无用处、败家亡身的奢华。最糟的是，列文虎克把受过教化的我们陈列给人类看、从中收钱，除此之外他别无所图。再说，我们修来的教化全记在了他一人的账上，本该归于我们独有的赞誉也全让他捞了去。列文虎克深知，一旦失掉我，他对我子民的统治也会随之失掉；于是他把缚我于他身边的那道符咒收得一天紧似一天，我的囚禁也就愈发难熬。我怀着炽热的思念想着美丽的加玛赫，苦苦琢磨打听她下落的门路；可是最锐利的理智办不成的事，当日的机缘自己办成了。我那位术士的老友兼同行、老斯瓦默丹（Swammerdam）在一瓣郁金香里找到了公主，并把这个发现告诉了他的朋友。凭着某些手段——好心的佩雷格林，恕我不向你细说，因为这些事你懂得不多——他成功地把加玛赫恢复了原形，让她起死回生。然而到头来，这两位绝顶聪明的人物竟也证明自己同精灵忒特尔和蓟草精泽赫里特一样，是笨手笨脚的蠢货。他们急切之间忘掉了最要紧的一点，于是事情竟成了这样：公主在同一瞬间苏醒过来，又沉回死亡。唯有我知道症结所在；对美人的爱此刻在我胸中烧得比以往任何时候都旺，给了我巨人般的膂力：我挣断锁链，奋力一跃，跳上她的肩头——只消一口，便让冻僵的血液重新流转起来：她活了。可是我必须告诉你，佩雷格林·蒂斯先生，公主要想青春常驻、容颜不老，这一口便必得反复施为；否则不出几个月，她便会干缩成一个小小的皱皮老妪。因此你也看得出来，我对她是万万缺不得的；而她竟拿漆黑的忘恩负义来报答我的爱，我也只能拿生怕失掉我来解释。她不由分说，把我交到那折磨我的人手里；他把我在比先前更沉重的镣铐里锁得更紧——这却正给他自己掘下了坟墓。尽管列文虎克和加玛赫百般提防，我终究瞅准一个疏于看守的时辰，逃出了牢笼。那双沉重的靴子——我来不及脱掉——大大拖累了我奔逃的脚步，可我还是平安赶到了那家玩具铺，就是你买玩具的那一家；然而没过多久，加玛赫竟也进了铺子，吓得我魂飞天外。我自料必死无疑；能救我的只有你。我悄悄向你耳语我的危难，你也真好心，替我打开一只小盒子，我一跃而入，你也随即把我连盒子一并带走了。加玛赫寻我不着，直到很久以后，才知道我是怎样逃走、又逃到了哪里。”
+
 ===Original===
 “As soon as I was free, Leeuwenhoek lost all power over my people, who immediately slipped away, and in mockery left the tyrant peppercorns, fruit-stones, and suchlike, in their clothes. Again then my hearty thanks, kind, noble Mr. Peregrine, for the great benefit you have done me, and which I know as well as anyone how to estimate. Permit me, as a free man, to remain a little time with you; I can be useful to you in many important affairs of your life beyond what you may expect. To be sure there might be danger if you should become enamoured of the fair one﻿—”
 
@@ -711,11 +744,12 @@ For some moments it seemed to Mr. Tyss as if a great mill wheel were turning ro
 “Even so,” continued Master Flea, “Think of my terror, of my anxiety, when you entered yesterday with the princess in your arms, glowing with passion, and she employing every seductive art﻿—as she well knows how﻿—to persuade you to surrender me. Ah, then I perceived your nobleness in its full extent, when you remained immoveable, dexterously feigning as if you knew nothing of my being with you, as if you did not even understand what the princess wanted.”
 
 ===Chinese===
-"我一脱身，列文虎克对我子民的权柄便登时烟消云散；他们当即四散溜走，只在衣服里给那暴君留下些胡椒粒、果核之类，聊作嘲弄。那么，仁厚高义的佩雷格林先生，请再受我衷心一谢：你帮了我这样的大忙，这份恩情的分量，我同任何人一样掂量得出。请容许我以自由之身，在你这里盘桓些时日；在你一生许多要紧的事体上，我能出乎你意料地帮上大忙。不过，倘若你恋上了那位美人，那倒当真可能有危险——"
 
-"你说什么？"佩雷格林打断了他，"你说什么，大师？我——我恋上了！"
+“我一脱身，列文虎克对我子民的权柄便登时烟消云散；他们当即四散溜走，只在衣服里给那暴君留下些胡椒粒、果核之类，聊作嘲弄。那么，仁厚高义的佩雷格林先生，请再受我衷心一谢：你帮了我这样的大忙，这份恩情的分量，我同任何人一样掂量得出。请容许我以自由之身，在你这里盘桓些时日；在你一生许多要紧的事体上，我能出乎你意料地帮上大忙。不过，倘若你恋上了那位美人，那倒当真可能有危险——”
 
-"正是如此。"跳蚤大师接着说，"想想我昨天的惊骇与焦灼吧：你抱着公主走进来，欲火中烧；她呢，正使出浑身解数的媚术——这一套她最是拿手——劝你把我交出去。啊，正是在那一刻，我把你的高义看了个通透：你岿然不动，机敏地装作全然不知我就在你身边，甚至装作压根听不懂公主要的是什么。"
+“你说什么？”佩雷格林打断了他，“你说什么，大师？我——我恋上了！”
+
+“正是如此。”跳蚤大师接着说，“想想我昨天的惊骇与焦灼吧：你抱着公主走进来，欲火中烧；她呢，正使出浑身解数的媚术——这一套她最是拿手——劝你把我交出去。啊，正是在那一刻，我把你的高义看了个通透：你岿然不动，机敏地装作全然不知我就在你身边，甚至装作压根听不懂公主要的是什么。”
 
 ===Original===
 “And that was precisely the truth of the matter,” said Peregrine, interrupting Master Flea anew. “You are attributing things as a merit to me, of which I had not the slightest suspicion. In the shop where I bought the toys, I neither saw you nor the fair damsel, who sought me at the bookbinder’s, and whom you are strangely pleased to call the Princess Gamaheh. It was quite unknown to me, that amongst the boxes, where I expected to find leaden soldiers, there was an empty one in which you were lurking, and how could I possibly guess that you were the prisoner whom the pretty child was requiring with such impetuosity? Don’t be whimsical, Master Flea, and dream of things, of which I had not the slightest conception.”
@@ -725,11 +759,12 @@ For some moments it seemed to Mr. Tyss as if a great mill wheel were turning ro
 “Do not talk so!” exclaimed Peregrine. “Do not call by the name of love a foolish momentary ebullition, which is already past.”
 
 ===Chinese===
-"可那恰恰是实情啊。"佩雷格林再次打断了跳蚤大师。"你把这些算作我的功德，我却连一点影子都不曾察觉。在我买玩具的那家铺子里，我既没看见你，也没看见那位到装订匠铺子里寻过我的美丽少女——你却古里古怪地偏要称她加玛赫公主。我全然不知，在那些我指望找到铅制小兵的盒子中间，竟有一只空盒里潜伏着你；我又怎么可能猜到，你就是那漂亮孩子气势汹汹索要的囚徒呢？别异想天开了，跳蚤大师，别去梦见那些我连丝毫概念都没有的事情。"
 
-"啊，"跳蚤大师答道，"仁厚的佩雷格林先生，你想机灵地躲开我的道谢，这倒给了我莫大的安慰，进一步活生生地证明了你心地的高贵。听着，慷慨的人：只要你肯庇护我，列文虎克和加玛赫想夺回我的一切努力，都是徒劳。要把我交到折磨我的人手里，必须出于你的自愿；其余的法子一概无用——佩雷格林·蒂斯先生，你恋爱了！"
+“可那恰恰是实情啊。”佩雷格林再次打断了跳蚤大师。“你把这些算作我的功德，我却连一点影子都不曾察觉。在我买玩具的那家铺子里，我既没看见你，也没看见那位到装订匠铺子里寻过我的美丽少女——你却古里古怪地偏要称她加玛赫公主。我全然不知，在那些我指望找到铅制小兵的盒子中间，竟有一只空盒里潜伏着你；我又怎么可能猜到，你就是那漂亮孩子气势汹汹索要的囚徒呢？别异想天开了，跳蚤大师，别去梦见那些我连丝毫概念都没有的事情。”
 
-"别这么说！"佩雷格林喊道。"别把一阵愚蠢的、转瞬即逝的心头沸热，唤作爱情。"
+“啊，”跳蚤大师答道，“仁厚的佩雷格林先生，你想机灵地躲开我的道谢，这倒给了我莫大的安慰，进一步活生生地证明了你心地的高贵。听着，慷慨的人：只要你肯庇护我，列文虎克和加玛赫想夺回我的一切努力，都是徒劳。要把我交到折磨我的人手里，必须出于你的自愿；其余的法子一概无用——佩雷格林·蒂斯先生，你恋爱了！”
+
+“别这么说！”佩雷格林喊道。“别把一阵愚蠢的、转瞬即逝的心头沸热，唤作爱情。”
 
 ===Original===
 Peregrine felt the colour rushing up into his cheeks and forehead, and giving him the lie. He crept under the bedclothes. Master Flea continued:
@@ -739,11 +774,12 @@ Peregrine felt the colour rushing up into his cheeks and forehead, and giving hi
 “Master,” replied Peregrine, drawing the bedclothes away from his face, “Dear Master, you are right: nothing is more dangerous than the temptations of women. They are all false, all malicious; they play with us as cats with mice, and for our tenderest exertions we reap nothing but contempt and mockery. Hence it is that formerly a cold deathlike perspiration used to stand upon my brow as soon as any woman-creature approached me, and I myself believe that there must be something peculiar about the fair Alina, or Princess Gamaheh, as you will have it, although, with my plain human reason, I do not comprehend all that you are saying, but rather feel as if I were in some wild dream, or reading *The Thousand and One Nights*. Be all this, however, as it may, you have put yourself under my protection, dear Master, and nothing shall persuade me to deliver you up to your enemies; as to the seductive maiden, I will not see her again. This I promise solemnly, and would give my hand upon it, had you one to receive it and return the honourable pledge.”
 
 ===Chinese===
+
 佩雷格林觉得血直往两颊和额头上涌，一齐涌出来拆穿他的谎话。他缩进了被窝。跳蚤大师继续说道：
 
-"你抵受不住公主那惊人的魅力，这不足为怪，何况她还使出了许多凶险的手段来蛊惑你。而且，这场风暴还没有过去。那存心不良的小东西还会使出一个个圈套，把你缠进她的情网；说实话，这种本事天下的女人个个都有，倒不一定非得是位加玛赫公主。她会设法把你完完全全攥进手心，让你只为她、只为她的心愿而活；到那时——我可就惨了！问题终归要落到这一点上：你的高义够不够坚强，能不能降服你的情欲？还是你宁愿屈从加玛赫的心愿，从而不仅把你小小的被保护人、还把整个被你从悲惨奴役中解救出来的民族，重新推回苦海？又或者，你会抵住那奸诈尤物的诱惑，从而坐实我和我臣民的幸福？哦，但愿你答应我走最后这条路！但愿你「能」！"
+“你抵受不住公主那惊人的魅力，这不足为怪，何况她还使出了许多凶险的手段来蛊惑你。而且，这场风暴还没有过去。那存心不良的小东西还会使出一个个圈套，把你缠进她的情网；说实话，这种本事天下的女人个个都有，倒不一定非得是位加玛赫公主。她会设法把你完完全全攥进手心，让你只为她、只为她的心愿而活；到那时——我可就惨了！问题终归要落到这一点上：你的高义够不够坚强，能不能降服你的情欲？还是你宁愿屈从加玛赫的心愿，从而不仅把你小小的被保护人、还把整个被你从悲惨奴役中解救出来的民族，重新推回苦海？又或者，你会抵住那奸诈尤物的诱惑，从而坐实我和我臣民的幸福？哦，但愿你答应我走最后这条路！但愿你*能*！”
 
-"大师，"佩雷格林答道，一面把被窝从脸上拉开，"亲爱的大师，你说得对：再没有比女人的诱惑更危险的了。她们个个虚假，个个歹毒；她们耍弄我们，就像猫耍弄老鼠；我们掏出最柔软的殷勤，换来的却只有轻蔑和讥笑。正因为如此，从前但凡有女性生灵走近我身边，我额头上便要沁出一层死一般冰冷的汗水。我自己也相信，美丽的阿莉娜——或者照你的说法，加玛赫公主——身上必定有些特殊的来历；尽管凭我这点平平常常的人类理智，你说的这些我领会不了，倒只觉得自己像在一场狂乱的梦里，或者正在读《一千零一夜》。不过，任凭这一切如何，亲爱的大师，你既已置身于我的保护之下，那么无论什么都休想劝我把你交到你的仇敌手里；至于那迷人的少女，我不会再见她了。这一点我郑重许诺，还要同你击掌为凭——只可惜你没有手来接受它，再把这个信物郑重还我。"
+“大师，”佩雷格林答道，一面把被窝从脸上拉开，“亲爱的大师，你说得对：再没有比女人的诱惑更危险的了。她们个个虚假，个个歹毒；她们耍弄我们，就像猫耍弄老鼠；我们掏出最柔软的殷勤，换来的却只有轻蔑和讥笑。正因为如此，从前但凡有女性生灵走近我身边，我额头上便要沁出一层死一般冰冷的汗水。我自己也相信，美丽的阿莉娜——或者照你的说法，加玛赫公主——身上必定有些特殊的来历；尽管凭我这点平平常常的人类理智，你说的这些我领会不了，倒只觉得自己像在一场狂乱的梦里，或者正在读《一千零一夜》。不过，任凭这一切如何，亲爱的大师，你既已置身于我的保护之下，那么无论什么都休想劝我把你交到你的仇敌手里；至于那迷人的少女，我不会再见她了。这一点我郑重许诺，还要同你击掌为凭——只可惜你没有手来接受它，再把这个信物郑重还我。”
 
 ===Original===
 With this Peregrine stretched out his arm far upon the bedclothes.
@@ -755,20 +791,23 @@ At the same moment Peregrine felt in the thumb of his right hand a bite, which s
 “You bite like a little devil!” cried Peregrine.
 
 ===Chinese===
+
 说着，佩雷格林把胳膊远远地伸到了床罩上。
 
-"好哇！"那看不见的小家伙喊道，"这下我全然宽心、全然踏实了。既然我没有手可以伸给你，那就至少容我在你的右手拇指上刺一下，一来表明我心满意足，二来把我们的友谊之盟封得更牢靠些。"
+“好哇！”那看不见的小家伙喊道，“这下我全然宽心、全然踏实了。既然我没有手可以伸给你，那就至少容我在你的右手拇指上刺一下，一来表明我心满意足，二来把我们的友谊之盟封得更牢靠些。”
 
 就在同一瞬间，佩雷格林感到右手拇指上被叮了一口，痛得那么分明，足见这一口只可能出自天下跳蚤的头一位大师。
 
-"你咬起人来活像个小魔鬼！"佩雷格林叫道。
+“你咬起人来活像个小魔鬼！”佩雷格林叫道。
+
 ===Original===
 “Take it,” replied Master Flea, “as a lively token of my honourable intentions. But it is fit that I should offer to you, as a pledge of my gratitude, a gift which belongs to the most extraordinary productions of art. It is nothing else than a microscope, made by a very dexterous optician of my people, while he was in Leeuwenhoek’s service. The instrument will appear somewhat small to you, for, in reality, it is about a hundred and twenty times smaller than a grain of sand, but its use will not allow of any peculiar greatness. It is this: I place the glass in the pupil of your left eye, and this eye immediately becomes microscopic. As I wish to surprise you with the effect of it, I will say no more about it for the present, and will only entreat that I may be permitted to perform the microscopic operation whenever I see that it will do you any important service. And now sleep well, Mr. Peregrine; you have need of rest.”
 
 Peregrine, in reality, fell asleep, and did not awake till full morning, when he heard the well-known scratching of old Alina’s broom; she was sweeping out the next room. A little child, who was conscious of some mischief, could not tremble more at his mother’s rod than Mr. Peregrine trembled in the fear of the old woman’s reproaches. At length she came in with the coffee. Peregrine glanced at her through the bed-curtains, which he had drawn close, and was not a little surprised at the clear sunshine which overspread the old woman’s face.
 
 ===Chinese===
-"就把这一口，"跳蚤大师答道，"当作我光明磊落的心意所留的鲜活印记吧。不过，作为感激的信物，我也理当送你一件礼物，它属于艺术制品中最不寻常的杰作之列。它不是别的，正是一架显微镜，出自我们民族一位极其灵巧的光学艺匠之手，那时他还在列文虎克手下当差。这件器物在你眼里会显得小了些，因为实际上，它比一粒沙子还要小上约莫一百二十倍；可论用处，它却丝毫不因个头小而折损。用法是这样：我把镜片嵌进你左眼的瞳孔，这只眼睛便立时化作显微镜眼。效果如何，我想给你一个惊喜，眼下就不多说了；只恳求你允许我每逢看出它能于你有重要用处的时候，便施行这番显微手术。好了，安睡吧，佩雷格林先生；你需要休息。"
+
+“就把这一口，”跳蚤大师答道，“当作我光明磊落的心意所留的鲜活印记吧。不过，作为感激的信物，我也理当送你一件礼物，它属于艺术制品中最不寻常的杰作之列。它不是别的，正是一架显微镜，出自我们民族一位极其灵巧的光学艺匠之手，那时他还在列文虎克手下当差。这件器物在你眼里会显得小了些，因为实际上，它比一粒沙子还要小上约莫一百二十倍；可论用处，它却丝毫不因个头小而折损。用法是这样：我把镜片嵌进你左眼的瞳孔，这只眼睛便立时化作显微镜眼。效果如何，我想给你一个惊喜，眼下就不多说了；只恳求你允许我每逢看出它能于你有重要用处的时候，便施行这番显微手术。好了，安睡吧，佩雷格林先生；你需要休息。”
 
 佩雷格林果真睡着了，一觉睡到大天亮才醒，醒来时听见老阿莉娜那把扫帚熟悉的沙沙声：她正在打扫隔壁的房间。一个自知闯了祸的小孩挨在母亲笞条跟前时的哆嗦，也不过如此——佩雷格林先生一想到老太太的数落，就是这么发抖的。她终于端着咖啡进来了。佩雷格林从拉得严严实实的床帐缝里瞟了她一眼，见老太太脸上竟布满一片晴朗的阳光，不由得相当惊讶。
 
@@ -782,13 +821,14 @@ But when he did really rise, it seemed to him as if the sweet breath of the crea
 While he was in vain endeavouring to drink his coffee and eat his toast﻿—every morsel of which was bitter in his mouth﻿—Alina entered, and busied herself about this and that, murmuring all the time to herself, “Strange! incredible! What things one sees! Who would have thought it?”
 
 ===Chinese===
-"您还睡着吗，亲爱的蒂斯先生？"她用她那嗓音所能发出的最温柔的调子问道。佩雷格林壮起胆子，也照样轻声答道：
 
-"没睡，亲爱的阿莉娜。把早点放在桌上吧；我这就起来。"
+“您还睡着吗，亲爱的蒂斯先生？”她用她那嗓音所能发出的最温柔的调子问道。佩雷格林壮起胆子，也照样轻声答道：
+
+“没睡，亲爱的阿莉娜。把早点放在桌上吧；我这就起来。”
 
 可等他真的起身，他又恍然觉得，那个曾在他怀里偎过的小人儿，那甜蜜的气息仿佛还在房间里荡漾；他心里又是异样，又是惶惶不安。他情愿舍出整个世界，只求知道他那段痴情的谜落了个什么下场；因为那位美人儿，正同这谜一样：出现了，又消散了。
 
-他徒然地想喝咖啡、吃吐司——每一口到了嘴里都是苦的——这时阿莉娜走进来，东摸摸西弄弄地忙活，嘴里一直喃喃自语："怪事！难以置信！这种事情也叫人见着了！谁想得到呢？"
+他徒然地想喝咖啡、吃吐司——每一口到了嘴里都是苦的——这时阿莉娜走进来，东摸摸西弄弄地忙活，嘴里一直喃喃自语：“怪事！难以置信！这种事情也叫人见着了！谁想得到呢？”
 
 ===Original===
 Peregrine, whose heart beat so strongly that he could bear it no longer, asked, “What is so strange, dear Alina?”
@@ -800,11 +840,12 @@ Peregrine, whose heart beat so strongly that he could bear it no longer, asked, 
 Peregrine stared at the copper face of the old woman, and all his fears were lost in the disgust which filled him on the sudden. He asked in a tolerably harsh tone:
 
 ===Chinese===
-佩雷格林的心跳得这么急，再也按捺不住，问道："什么事这么怪，亲爱的阿莉娜？"
 
-"各式各样的事！各式各样的事！"老太太狡黠地笑着回答，手上收拾房间的活计并不停歇。佩雷格林的胸膛快要撑破了，不由自主地、用一种萎顿哀痛的声调喊出声来："唉！阿莉娜！"
+佩雷格林的心跳得这么急，再也按捺不住，问道：“什么事这么怪，亲爱的阿莉娜？”
 
-"哎，蒂斯先生，我在这儿呢；您有什么吩咐？"阿莉娜答道，在佩雷格林面前挺身站定，一副恭候差遣的模样。
+“各式各样的事！各式各样的事！”老太太狡黠地笑着回答，手上收拾房间的活计并不停歇。佩雷格林的胸膛快要撑破了，不由自主地、用一种萎顿哀痛的声调喊出声来：“唉！阿莉娜！”
+
+“哎，蒂斯先生，我在这儿呢；您有什么吩咐？”阿莉娜答道，在佩雷格林面前挺身站定，一副恭候差遣的模样。
 
 佩雷格林盯着老太太那张黄铜色的脸，满心的惶恐霎时间全被陡然涌起的厌恶吞没了。他用相当生硬的口气问：
 
@@ -816,20 +857,23 @@ Peregrine stared at the copper face of the old woman, and all his fears were los
 Peregrine started up in joyful alarm, and she now proceeded to tell him how, when the lady was leaping down the stairs in a way that almost stunned her, Mr. Swammer stood below, at the door of his room, with an immense branch-candlestick in his hand. The old gentleman, with a profusion of bows, contrary to his usual custom, invited the lady into his apartment, and she slipped in without any hesitation, and her host locked and bolted the door.
 
 ===Chinese===
-"昨天晚上来的那位陌生小姐后来怎么样了？你给她开的门吗？照我的吩咐，替她雇马车了吗？把她送回家了吗？"
 
-"开门！"老太太咧开嘴，做出一个难看的鬼脸——她原是想来个狡黠的微笑。"雇马车！送回家！这些都用不着：那位美丽的小姐就在这栋房子里，眼下还不打算离开呢。"
+“昨天晚上来的那位陌生小姐后来怎么样了？你给她开的门吗？照我的吩咐，替她雇马车了吗？把她送回家了吗？”
+
+“开门！”老太太咧开嘴，做出一个难看的鬼脸——她原是想来个狡黠的微笑。“雇马车！送回家！这些都用不着：那位美丽的小姐就在这栋房子里，眼下还不打算离开呢。”
 
 佩雷格林又惊又喜，霍地跳起身来；老太太这才接着告诉他：那位小姐下楼梯时几乎是三级并作一级飞奔而下，险些把她吓晕过去，而斯瓦默先生（Mr. Swammer）当时正站在楼下自己房门口，手里擎着一座巨大的多枝烛台。老先生一反平日的习惯，连连躬身行礼，把小姐让进了自己的寓所；她毫不迟疑地溜了进去，主人随即锁上房门，并且上了闩。
+
 ===Original===
 The conduct of the misanthropic Swammer was too strange for Alina not to listen at the door, and peep a little through the keyhole. She then saw him standing in the middle of the room, and talking so wisely and pathetically to the lady, that she herself had wept, though she had not understood a single word, he having spoken in a foreign language. She could not think otherwise than that the old gentleman had laboured to bring her back to the paths of virtue, for his vehemence had gradually increased, till the damsel at last sank upon her knees and kissed his hand with great humility: she had even wept a little. Upon this he lifted her up very kindly, kissed her forehead﻿—in doing which he was forced to stoop terribly﻿—and then led her to an armchair. He next busied himself in making a fire, brought some spices, and, as far as she could perceive, began to mull some wine. Unluckily the old woman had just then taken snuff, and sneezed aloud, upon which Swammer, stretching out his arm to the door, exclaimed with a terrible voice, that went through the marrow of her bones, “Away with thee, listening Satan!” She knew not how she had got off and into her bed, but in the morning, upon opening her eyes, she fancied she saw a spectre, for before her stood Mr. Swammer in a handsome sable-fur, with gold buckles, his hat on his head, his stick in his hand.
 
 “My good Mistress Alina,” he said, “I must go out on important business, and perhaps may not return for many hours. Take care, therefore, that there is no noise on my floor, and that no one ventures to enter my room. A lady of rank, and﻿—I may tell you﻿—a very handsome princess, has taken refuge with me. Long ago, at the court of her father, I was her governor; therefore she has confidence in me, and I must and will protect her against all evil machinations. I tell you this, Mistress Alina, that you may show the lady the respect which belongs to her rank. With Mr. Tyss’s permission she will be waited on by you, for which attendance you will be royally rewarded, provided you are silent, and do not betray the princess’ abode to anyone.” So saying, Mr. Swammer had immediately gone off.
 
 ===Chinese===
-厌世的斯瓦默竟有这般举动，实在太过反常，阿莉娜忍不住贴着房门偷听，还凑在锁孔上窥了几眼。她看见他站在房间正中央，正对小姐说着话，说得那样恳切、那样沉痛，连她自己都落了泪——尽管他讲的是外国话，她一个字也没听懂。她左思右想，只能认定老先生是在苦苦劝那位小姐重归美德之路，因为他的言辞越来越激昂，到后来小姐终于双膝跪倒，无比谦卑地吻了他的手：她甚至还落了几滴眼泪。于是他非常和蔼地把她扶起来，吻了吻她的额头——为此他不得不把腰弯得够呛——然后把她搀到一把扶手椅上。接着他张罗着生火，取来几味香料，就她所能辨出的，开始煨一壶香料酒。不巧老太太那时刚撮了一撮鼻烟，大声打了个喷嚏；斯瓦默立即把手臂直指房门，用一个直透她骨髓的可怕嗓音喝道："滚开，偷听的撒旦！"她自己也不知道是怎么逃回床上去的；到了早晨睁开眼睛，她还只道是见了鬼：斯瓦默先生就站在她面前，穿着镶金扣的漂亮貂皮大衣，头上戴着帽子，手里拄着手杖。
 
-"好心的阿莉娜太太，"他说，"我要出去办一件要紧的事，兴许许多个钟头回不来。因此，留神别让我这层楼上有半点喧哗，也别让任何人斗胆踏进我的房间。一位有身份的小姐——不妨告诉你——一位非常美丽的公主，到我这里避难来了。从前，在她父王的宫廷里，我是她的太傅；所以她信得过我，而我也必须、并且一定要保护她，使她免遭一切奸计的毒手。我把这些告诉你，阿莉娜太太，是要你拿出合乎她身份的敬重来对待这位小姐。经蒂斯先生允许，将由你来伺候她；只要你能守口如瓶，不向任何人泄露公主的落脚处，这份差事你自会得到王家的重赏。"说完这话，斯瓦默先生便立刻走了。
+厌世的斯瓦默竟有这般举动，实在太过反常，阿莉娜忍不住贴着房门偷听，还凑在锁孔上窥了几眼。她看见他站在房间正中央，正对小姐说着话，说得那样恳切、那样沉痛，连她自己都落了泪——尽管他讲的是外国话，她一个字也没听懂。她左思右想，只能认定老先生是在苦苦劝那位小姐重归美德之路，因为他的言辞越来越激昂，到后来小姐终于双膝跪倒，无比谦卑地吻了他的手：她甚至还落了几滴眼泪。于是他非常和蔼地把她扶起来，吻了吻她的额头——为此他不得不把腰弯得够呛——然后把她搀到一把扶手椅上。接着他张罗着生火，取来几味香料，就她所能辨出的，开始煨一壶香料酒。不巧老太太那时刚撮了一撮鼻烟，大声打了个喷嚏；斯瓦默立即把手臂直指房门，用一个直透她骨髓的可怕嗓音喝道：“滚开，偷听的撒旦！”她自己也不知道是怎么逃回床上去的；到了早晨睁开眼睛，她还只道是见了鬼：斯瓦默先生就站在她面前，穿着镶金扣的漂亮貂皮大衣，头上戴着帽子，手里拄着手杖。
+
+“好心的阿莉娜太太，”他说，“我要出去办一件要紧的事，兴许许多个钟头回不来。因此，留神别让我这层楼上有半点喧哗，也别让任何人斗胆踏进我的房间。一位有身份的小姐——不妨告诉你——一位非常美丽的公主，到我这里避难来了。从前，在她父王的宫廷里，我是她的太傅；所以她信得过我，而我也必须、并且一定要保护她，使她免遭一切奸计的毒手。我把这些告诉你，阿莉娜太太，是要你拿出合乎她身份的敬重来对待这位小姐。经蒂斯先生允许，将由你来伺候她；只要你能守口如瓶，不向任何人泄露公主的落脚处，这份差事你自会得到王家的重赏。”说完这话，斯瓦默先生便立刻走了。
 
 ===Original===
 Peregrine now asked the old woman, if it did not seem strange that the lady, whom he could swear he met at the bookbinder’s, should be a princess, seeking refuge with old Swammer? But she protested that she believed his words rather than her own eyes, and was therefore of opinion that all which had happened at the bookbinder’s or in the chamber was either a magical illusion, or that the terror and anxiety of the flight had led the princess into so strange an adventure. For the rest, she would soon learn all from the lady herself.
@@ -839,11 +883,12 @@ Peregrine now asked the old woman, if it did not seem strange that the lady, who
 “Ah,” replied the old woman simpering, “that is all over. One need only look at the dear creature to be convinced she is a princess, and as beautiful withal as ever was a princess. When Swammer had gone, I could not help looking to see what she was about, and peeping a little through the keyhole. There she lay stretched out upon the sofa, her angel head leaning upon her hand, so that the raven locks poured through the little white fingers, a beautiful sight! Her dress was of silver tissue, through which the bosom and the arms were visible, and on her feet she had golden slippers. One had fallen off, and showed that she wore no stockings, so that the naked foot peeped forth from under the garments. But, my good Mr. Tyss, she is no doubt still lying on the sofa, and if you will take the trouble of peeping through the keyhole﻿—”
 
 ===Chinese===
+
 佩雷格林于是问老太太：那位小姐——他敢起誓，分明是他在装订匠铺子里遇见的——竟会是一位公主，来投奔老斯瓦默避难，这难道不奇怪吗？可她一口咬定，她宁肯相信他的话，也不信自己的眼睛；所以依她看，无论是发生在装订匠铺子里的事，还是发生在他房间里的事，若不是魔法的幻象，便是公主在亡命奔逃的惊惶仓皇之中，才闯进了这么一桩奇怪的奇遇。至于其余种种，她很快就能从小姐本人那里打听个明白。
 
-"可是，"佩雷格林反驳道——其实不过是为了把关于那位小姐的话头再续下去——"可是，你昨天对她抱的那些疑心、那些坏看法，都上哪儿去了？"
+“可是，”佩雷格林反驳道——其实不过是为了把关于那位小姐的话头再续下去——“可是，你昨天对她抱的那些疑心、那些坏看法，都上哪儿去了？”
 
-"嗐，"老太太抿着嘴假笑，"全都过去了。只要朝那可爱的人儿望上一眼，就准能认定她是位公主，而且美得呀，就跟公主历来该有的那么美。斯瓦默一走，我就忍不住要去看看她在做什么，便又凑着锁孔窥了窥。她直挺挺地躺在长沙发上，天使般的头颅枕着手，乌黑的鬈发从她小小的白指间披泻而下——多好看的一幅画呀！她穿着银纱的衣裙，薄纱底下胸脯和手臂隐约可见，脚上是一双金色的拖鞋。有一只掉了下来，露出她没有穿袜子，一只赤裸的脚从衣裳底下探出头来。可是，我的好蒂斯先生，这会儿她八成还躺在那张沙发上呢；您要是不嫌麻烦，就凑到锁孔上瞧一眼——"
+“嗐，”老太太抿着嘴假笑，“全都过去了。只要朝那可爱的人儿望上一眼，就准能认定她是位公主，而且美得呀，就跟公主历来该有的那么美。斯瓦默一走，我就忍不住要去看看她在做什么，便又凑着锁孔窥了窥。她直挺挺地躺在长沙发上，天使般的头颅枕着手，乌黑的鬈发从她小小的白指间披泻而下——多好看的一幅画呀！她穿着银纱的衣裙，薄纱底下胸脯和手臂隐约可见，脚上是一双金色的拖鞋。有一只掉了下来，露出她没有穿袜子，一只赤裸的脚从衣裳底下探出头来。可是，我的好蒂斯先生，这会儿她八成还躺在那张沙发上呢；您要是不嫌麻烦，就凑到锁孔上瞧一眼——”
 
 ===Original===
 “What do you say?” interrupted Peregrine with vehemence, “What do you say? Shall I expose myself to her seductive sight, which might urge me into all manner of follies?”
@@ -855,13 +900,14 @@ The old woman laughed mysteriously, and after a few minutes’ silence said, “
 And with this the old woman began again describing how beautiful the lady looked. It may be easily supposed that Peregrine felt overwhelmed. At last he broke out with, “Silence, I pray you, of such things. The lady in love with me! How silly! how absurd!”
 
 ===Chinese===
-"你说什么？"佩雷格林激烈地打断她，"你说什么？要我自己送到她那勾魂夺魄的眼前去，让她把我推进种种的荒唐事里去吗？"
 
-"拿出勇气来，佩雷格林！抵制住这诱惑！"他身旁一个细声细气的声音念叨着，他立刻听出那是跳蚤大师的嗓音。
+“你说什么？”佩雷格林激烈地打断她，“你说什么？要我自己送到她那勾魂夺魄的眼前去，让她把我推进种种的荒唐事里去吗？”
 
-老太太神秘兮兮地笑了；沉默了几分钟之后，她说："我把整件事的底细给您说一说吧，照我看就是这么回事。那位陌生小姐是不是公主且不管她，有一点是肯定的：她出身高贵，又有钱财；斯瓦默先生热火朝天地揽下了她的事，同她也必定早就相识。再说，她为什么要追着您跑呢，亲爱的蒂斯先生？我说呀，因为她发了疯似的恋着您；爱情叫人眼瞎心疯，连公主也能被引进最离奇、最没脑筋的荒唐事里去。从前有个吉卜赛女人给您已故的母亲算过命，说您有一天会在最料想不到的时候，从一门亲事里得到幸福。如今这话要应验了。"
+“拿出勇气来，佩雷格林！抵制住这诱惑！”他身旁一个细声细气的声音念叨着，他立刻听出那是跳蚤大师的嗓音。
 
-说完，老太太又絮絮叨叨地夸起那位小姐的模样何等标致。不难想见，佩雷格林只觉得脑子里嗡的一声。最后他终于发作了："求求你，别说这些了。那位小姐恋着我！多蠢！多荒唐！"
+老太太神秘兮兮地笑了；沉默了几分钟之后，她说：“我把整件事的底细给您说一说吧，照我看就是这么回事。那位陌生小姐是不是公主且不管她，有一点是肯定的：她出身高贵，又有钱财；斯瓦默先生热火朝天地揽下了她的事，同她也必定早就相识。再说，她为什么要追着您跑呢，亲爱的蒂斯先生？我说呀，因为她发了疯似的恋着您；爱情叫人眼瞎心疯，连公主也能被引进最离奇、最没脑筋的荒唐事里去。从前有个吉卜赛女人给您已故的母亲算过命，说您有一天会在最料想不到的时候，从一门亲事里得到幸福。如今这话要应验了。”
+
+说完，老太太又絮絮叨叨地夸起那位小姐的模样何等标致。不难想见，佩雷格林只觉得脑子里嗡的一声。最后他终于发作了：“求求你，别说这些了。那位小姐恋着我！多蠢！多荒唐！”
 
 ===Original===
 “Umph!” said the old woman. “If that were not the case she would not have sighed so piteously, she would not have exclaimed so lamentably, ‘no, my dear Peregrine, my sweet friend, you will not, you cannot be cruel to me. I shall see you again, and enjoy all the happiness of heaven.’ And our old Mr. Swammer! she has quite changed him. Did I ever use to get anything of him but a paltry sixpence for a Christmas box? And now he gave me this morning a crown, with such a kind look﻿—no common thing with him﻿—as a douceur beforehand for my services to the lady. There’s something in it all. I’ll lay you anything that in the end Mr. Swammer is her ambassador to you.”
@@ -869,9 +915,11 @@ And with this the old woman began again describing how beautiful the lady looked
 And again the old woman began to speak of the grace and loveliness of the lady with an animation that sounded strange enough in the mouth of a withered creature like herself, till Peregrine jumped up all fire and fury, and cried out like a madman, “Be it as it will﻿—down, down to the keyhole!” In vain he was warned by Master Flea, who sat in the neckcloth of the enamoured Peregrine, and had hid himself in a fold. Peregrine did not hear his voice, and Master Flea learned what he ought to have known long before: namely, that something may be done with the most obstinate man, but not with a lover.
 
 ===Chinese===
-"哼！"老太太说，"要不是这样，她才不会叹得那么可怜，也不会哭得那么凄惨：'不，我亲爱的佩雷格林，我甜蜜的朋友，你不会、你也不能对我这么狠心。我还要见到你的，还要享尽天堂的一切幸福。'再说说我们的老斯瓦默先生！她可把他整个儿变了个样。往年到了圣诞，他给我的赏钱几时出过一枚寒碜的六便士？可今天早晨，他竟给了我一枚克朗（值五先令），还带着那么和善的眼色——在他可绝非寻常事——说是预先酬谢我伺候小姐的辛劳。这里头一定有名堂。我敢同您打任何赌：到头来，斯瓦默先生准是她在您跟前的全权大使。"
 
-老太太又兴致勃勃地说起那位小姐的仪态风姿来；那股活跃劲儿，出自她这样一具干瘪的躯壳，听着实在够古怪的。佩雷格林终于按捺不住，满腔怒火地跳起来，疯子一般喊道："随它去吧——下楼，下楼看锁孔去！"跳蚤大师坐在热恋中的佩雷格林的领结里，把身子藏进一道褶缝，百般警告，全是徒劳。佩雷格林没有听见他的声音；跳蚤大师这才悟出一个他早该知道的道理：天底下最倔的汉子也总有法子可想，唯独对恋爱中的人没有办法。
+“哼！”老太太说，“要不是这样，她才不会叹得那么可怜，也不会哭得那么凄惨：‘不，我亲爱的佩雷格林，我甜蜜的朋友，你不会、你也不能对我这么狠心。我还要见到你的，还要享尽天堂的一切幸福。’再说说我们的老斯瓦默先生！她可把他整个儿变了个样。往年到了圣诞，他给我的赏钱几时出过一枚寒碜的六便士？可今天早晨，他竟给了我一枚克朗（值五先令），还带着那么和善的眼色——在他可绝非寻常事——说是预先酬谢我伺候小姐的辛劳。这里头一定有名堂。我敢同您打任何赌：到头来，斯瓦默先生准是她在您跟前的全权大使。”
+
+老太太又兴致勃勃地说起那位小姐的仪态风姿来；那股活跃劲儿，出自她这样一具干瘪的躯壳，听着实在够古怪的。佩雷格林终于按捺不住，满腔怒火地跳起来，疯子一般喊道：“随它去吧——下楼，下楼看锁孔去！”跳蚤大师坐在热恋中的佩雷格林的领结里，把身子藏进一道褶缝，百般警告，全是徒劳。佩雷格林没有听见他的声音；跳蚤大师这才悟出一个他早该知道的道理：天底下最倔的汉子也总有法子可想，唯独对恋爱中的人没有办法。
+
 ===Original===
 The lady did, indeed, lie on the sofa, just as the old woman had described, and Peregrine found that no mortal language was adequate to the expression of the heavenly charms which overspread the lovely figure. Her dress, of real silver tissue, with strange embroidery, was quite fantastic, and might do very well for the negligee of the princess Gamaheh, which she had perhaps worn in Famagusta, at the very moment of her being kissed to death by the malicious Leech-Prince. At all events it was so beautiful, and so exceedingly strange, that the idea of it could never have come from the head of the most genial theatrical tailor, nor have been conceived by the sublimest milliner.
 
@@ -880,9 +928,10 @@ The lady did, indeed, lie on the sofa, just as the old woman had described, and 
 The friendly reader knows already how it was with the fascinations, the celestial beauty, of the little Dörtje Elverdink. The editor, however, may safely declare, that, after he too had peeped through the keyhole, and seen the fair one in her fantastic dress of tissue, he can say nothing more than that Dörtje Elverdink was a very pretty little puppet. But as no young man can possibly be in love for the first time with any but an angel, without her equal on earth, it may be allowed also to Mr. Peregrine Tyss to look upon Dörtje Elverdink as something celestial.
 
 ===Chinese===
+
 那位小姐果然躺在长沙发上，正如老太太所描摹的那样；佩雷格林觉得，凡间的语言已不足以描画笼罩着那可爱身影的天界风姿。她那身真正的银纱衣裙，缀着奇异的绣纹，奇诡到了极点，拿去做加玛赫公主的家居便装再合适不过——说不定她正是穿着它，在法马古斯塔（Famagusta）被那歹毒的水蛭王子亲吻至将死的那一刻。无论如何，这衣裙美得出奇，也古怪得出奇，再有灵气的戏装裁缝也想不出这样的点子，最高妙的女帽时装师也构思不出这样的花样。
 
-"是的，是她！是加玛赫公主！"佩雷格林喃喃低语，又是焦灼又是欢喜，浑身发颤。可当那美人儿叹息着唤出"佩雷格林！我的佩雷格林！"时，情欲的疯狂整个攫住了他；若不是一股无名的心悸夺走了他全部的自持，他早已撞开房门，扑倒在天使脚边了。
+“是的，是她！是加玛赫公主！”佩雷格林喃喃低语，又是焦灼又是欢喜，浑身发颤。可当那美人儿叹息着唤出“佩雷格林！我的佩雷格林！”时，情欲的疯狂整个攫住了他；若不是一股无名的心悸夺走了他全部的自持，他早已撞开房门，扑倒在天使脚边了。
 
 小小的多尔特耶·埃尔弗丁克有着怎样的媚态、怎样的天仙之姿，好心的读者早已了然。不过，编者尽可以稳稳当当地宣称：他自己也凑到锁孔上窥看过那位身着奇幻纱裙的美人，而这之后他所能说的，无非是——多尔特耶·埃尔弗丁克是一个非常漂亮的小玩偶。然而，年轻人头一回恋爱，所爱的对象必得是位天使、是人间无双的绝色，方才合乎规矩；那么，也应当容许佩雷格林·蒂斯先生把多尔特耶·埃尔弗丁克看作一位天上的仙子。
 
@@ -892,9 +941,10 @@ The friendly reader knows already how it was with the fascinations, the celestia
 He would most likely have been still fixed at the door, had it not been for a loud ringing, and Alina’s crying out that Swammer had returned. Upon this he hurried up the stairs into his chamber, where he gave himself up to his love thoughts, but with these thoughts returned the doubts which had been raised in his breast by the admonitions of Master Flea. There was, indeed, a flea in his ear, and he fell into all manner of disquieting meditations. He thought to himself, “Must I not believe that this lovely creature is the Princess Gamaheh, the daughter of a mighty king? But if this be the case, it is folly, madness, to aspire to the possession of so exalted a personage. Then too she has begged the surrender of a prisoner, on whom her life depends, and as this exactly agrees with what Master Flea has said, I can hardly doubt that all which I would interpret into affection for me is only a mean to subject me to her will. And yet to leave her! to lose her! That is hell! That is death!”
 
 ===Chinese===
-"清醒些吧，我亲爱的蒂斯先生；想想你的诺言。你说过，再也不要见那迷人的加玛赫了。这会儿，我本可以把显微镜片嵌进你的眼睛；可即便没有这份助力，你也必定看得出来：那存心不良的家伙早就盯上你了，她做的这一套全是做戏，为的是勾引你。相信我，我是一番好意。"跳蚤大师在他衣领的褶缝里这样悄声劝诫；然而，任凭佩雷格林先生胸中升起怎样的疑云，他也没法把自己从那小人儿勾魂的景象上拽开；她深谙如何利用人家以为她独自一人的错觉，把身子摆出种种旖旎慵懒的姿态，弄得可怜的佩雷格林神魂颠倒，忘乎所以。
 
-倘若不是一阵响亮的门铃声，加上阿莉娜高喊斯瓦默回来了，他多半到这会儿还钉在那扇门前呢。他这才匆匆奔上楼，回到自己房里，一头栽进爱情的冥想；可随着这些念头一同回来的，还有跳蚤大师的告诫在他胸中搅起的疑团。他耳朵里当真落进了一只跳蚤，于是坠入种种忐忑难安的沉思。他心里想道："我能不相信这可爱的人儿就是加玛赫公主、一位威严君王的女儿吗？可若当真如此，妄图占有这样一位尊贵的人物，便是愚妄，便是疯狂。况且，她恳求我交出一个囚徒，她的性命就系在那囚徒身上；而这恰恰同跳蚤大师所说的一字不差，我几乎不能怀疑：凡是被我解作她对我有情的地方，都不过是笼络我、教我听她摆布的手段。然而，要离开她！要失去她！那是地狱！那是死亡！"
+“清醒些吧，我亲爱的蒂斯先生；想想你的诺言。你说过，再也不要见那迷人的加玛赫了。这会儿，我本可以把显微镜片嵌进你的眼睛；可即便没有这份助力，你也必定看得出来：那存心不良的家伙早就盯上你了，她做的这一套全是做戏，为的是勾引你。相信我，我是一番好意。”跳蚤大师在他衣领的褶缝里这样悄声劝诫；然而，任凭佩雷格林先生胸中升起怎样的疑云，他也没法把自己从那小人儿勾魂的景象上拽开；她深谙如何利用人家以为她独自一人的错觉，把身子摆出种种旖旎慵懒的姿态，弄得可怜的佩雷格林神魂颠倒，忘乎所以。
+
+倘若不是一阵响亮的门铃声，加上阿莉娜高喊斯瓦默回来了，他多半到这会儿还钉在那扇门前呢。他这才匆匆奔上楼，回到自己房里，一头栽进爱情的冥想；可随着这些念头一同回来的，还有跳蚤大师的告诫在他胸中搅起的疑团。他耳朵里当真落进了一只跳蚤，于是坠入种种忐忑难安的沉思。他心里想道：“我能不相信这可爱的人儿就是加玛赫公主、一位威严君王的女儿吗？可若当真如此，妄图占有这样一位尊贵的人物，便是愚妄，便是疯狂。况且，她恳求我交出一个囚徒，她的性命就系在那囚徒身上；而这恰恰同跳蚤大师所说的一字不差，我几乎不能怀疑：凡是被我解作她对我有情的地方，都不过是笼络我、教我听她摆布的手段。然而，要离开她！要失去她！那是地狱！那是死亡！”
 
 ===Original===
 In these painful meditations he was disturbed by a modest knocking at his door, and the person who entered was none other than his lodger. The ancient Mr. Swammer, at other times a shrivelled, misanthropic, grumbling man, seemed suddenly to have become twenty years younger. His forehead was smooth, his eye animated, his mouth friendly: instead of the odious black periwig he wore his natural silver hair, and in the place of the dark-gray upper coat, he had on a sable, such as Aline had before described him. With a cheerful and even friendly mien, by no means usual with him, he came up to Peregrine, protesting that he did not wish to disturb his dear host in any occupation, but his duty as a lodger required that he should the first thing in the morning inform his landlord he had been under the necessity of giving refuge to a helpless damsel, who sought to escape from the tyranny of a cruel uncle, and would therefore pass some time in the house. For this he needed the permission of his kind host, which he now requested.
@@ -914,11 +964,12 @@ Involuntarily Peregrine inquired who the lady was, without reflecting that this 
 “That our Leeuwenhoek,” replied Swammer, smiling, “is a descendant of that celebrated man, I cannot exactly say, seeing that he is the celebrated man himself, and it is a mere fable that he was buried about two hundred years ago at Delft. Believe it, my dear Mr. Tyss, or else you might doubt that I am the renowned Swammerdam, although, for the sake of shortness and that I may not have to answer the questions of every curious blockhead, I call myself Swammer. Everyone maintains that I died in the year 1680, but you see, Mr. Tyss, that I stand before you alive and hearty, and that *I* am really *I*, I can prove even to the dullest, from my *Biblia Naturae*. You believe me, my worthy Mr. Tyss?”
 
 ===Chinese===
-"房东理应知道、也合该知道，自家宅子里住的是什么人。"斯瓦默答道，"那么请听着，我尊敬的蒂斯先生：投奔我而来的那位少女，不是别人，正是美丽的荷兰姑娘多尔特耶·埃尔弗丁克，大名鼎鼎的列文虎克的侄女——就是在此地操办神奇的显微镜展演的那位列文虎克，这您是知道的。列文虎克从前是我的朋友，但我必须承认，他是个狠心的人，狠心地作践我的教女。昨天出了一场凶险的事端，逼得少女亡命出逃；她到我这里来寻求救助和庇护，看来是再自然不过的了。"
 
-"多尔特耶·埃尔弗丁克！"佩雷格林半梦半醒地说，"列文虎克！莫不是博物学家安东尼·范·列文虎克（Antonie van Leeuwenhoek）的后人，就是造出那些有名显微镜的那一位。"
+“房东理应知道、也合该知道，自家宅子里住的是什么人。”斯瓦默答道，“那么请听着，我尊敬的蒂斯先生：投奔我而来的那位少女，不是别人，正是美丽的荷兰姑娘多尔特耶·埃尔弗丁克，大名鼎鼎的列文虎克的侄女——就是在此地操办神奇的显微镜展演的那位列文虎克，这您是知道的。列文虎克从前是我的朋友，但我必须承认，他是个狠心的人，狠心地作践我的教女。昨天出了一场凶险的事端，逼得少女亡命出逃；她到我这里来寻求救助和庇护，看来是再自然不过的了。”
 
-"要说我们的这位列文虎克，"斯瓦默微笑着答道，"是那位名人的后人，这我可说不好；须知他本人就是那位名人，至于说什么约莫两百年前他已葬在代尔夫特（Delft），纯属无稽之谈。信了吧，亲爱的蒂斯先生；不然，您怕是连我就是那位大名鼎鼎的斯瓦默丹也要起疑了——尽管为了图个简便，也省得一一应付每个好奇蠢货的盘问，我才自称斯瓦默。人人都一口咬定，我死于1680年；可您瞧，蒂斯先生，我活生生、硬朗朗地站在您面前；至于「我」实实在在就是「我」本人，哪怕最迟钝的人，我也能凭我的《自然圣经》（*Biblia Naturae*）向他证明。您信了么，我可敬的蒂斯先生？"
+“多尔特耶·埃尔弗丁克！”佩雷格林半梦半醒地说，“列文虎克！莫不是博物学家安东尼·范·列文虎克（Antonie van Leeuwenhoek）的后人，就是造出那些有名显微镜的那一位。”
+
+“要说我们的这位列文虎克，”斯瓦默微笑着答道，“是那位名人的后人，这我可说不好；须知他本人就是那位名人，至于说什么约莫两百年前他已葬在代尔夫特（Delft），纯属无稽之谈。信了吧，亲爱的蒂斯先生；不然，您怕是连我就是那位大名鼎鼎的斯瓦默丹也要起疑了——尽管为了图个简便，也省得一一应付每个好奇蠢货的盘问，我才自称斯瓦默。人人都一口咬定，我死于1680年；可您瞧，蒂斯先生，我活生生、硬朗朗地站在您面前；至于*我*实实在在就是*我*本人，哪怕最迟钝的人，我也能凭我的《自然圣经》（*Biblia Naturae*）向他证明。您信了么，我可敬的蒂斯先生？”
 
 ===Original===
 “Since a short time﻿—” said Mr. Tyss, in a tone that showed his mental perplexity, “Since a short time I have experienced so many wonders, that I should be in perpetual doubt, if the whole had not been a manifest subject of the senses. But now I believe everything, however wild and fantastic. It may be that you are the dead Jan Swammerdam, and, therefore, as a dead-alive, know more than other common men, but as to the flight of Dörtje Elverdink, or the Princess Gamaheh, or however else the lady may be called, you are in a monstrous error. Hear how the matter really happened.”
@@ -926,15 +977,17 @@ Involuntarily Peregrine inquired who the lady was, without reflecting that this 
 Peregrine now related quite calmly the adventure he had with the lady, her entrance into Lemmerhirt’s room, up to her reception with Mr. Swammer, who, when he had done replied, “It seems to me, as if all that you have been pleased to relate were nothing more than a singular, yet very pleasant, dream. I will, however, let that be, and request your friendship, which perhaps I may have much need of. Forget my morose conduct, and let us be more intimate. Your father was a shrewd man and my good friend, but in regard to science, depth of understanding, mature judgment, and practiced insight into life, the son goes before the father. You know not how much I esteem you, my worthy Mr. Tyss.”
 
 ===Chinese===
-"近来——"蒂斯先生说，语调透着心下的惶惑，"近来我经历的怪事这么多，倘若这一切不是明明白白摆在感官面前的事，我真要疑心到永远了。可如今，再狂再幻的事我都信了。您也许真是那位死了的扬·斯瓦默丹（Jan Swammerdam），所以作为一个死而复生的人，比寻常世人多知道些事情；可是说到多尔特耶·埃尔弗丁克，或者加玛赫公主，或者随那位小姐还有什么别的名号，您可是大错特错了。且听事情的真相究竟如何。"
 
-佩雷格林于是十分平静地讲起了他同那位小姐的奇遇：她如何闯进莱默希特（Lemmerhirt）的房间，一直讲到斯瓦默先生如何收留了她。他讲完，斯瓦默答道："在我看来，您乐于讲述的这一切，无非是一场离奇然而十分甜美的梦罢了。不过，这事姑且放下；我请求您的友谊——往后我兴许大大用得着它。忘了我从前那副乖戾的做派，让我们彼此亲近些吧。令尊是位精明人，也是我的好友；可要论学问、论理解的深度、论成熟的判断、论对世事人情的练达洞明，儿子已在父亲之上。您不知道我是何等敬重您，我可敬的蒂斯先生。"
+“近来——”蒂斯先生说，语调透着心下的惶惑，“近来我经历的怪事这么多，倘若这一切不是明明白白摆在感官面前的事，我真要疑心到永远了。可如今，再狂再幻的事我都信了。您也许真是那位死了的扬·斯瓦默丹（Jan Swammerdam），所以作为一个死而复生的人，比寻常世人多知道些事情；可是说到多尔特耶·埃尔弗丁克，或者加玛赫公主，或者随那位小姐还有什么别的名号，您可是大错特错了。且听事情的真相究竟如何。”
+
+佩雷格林于是十分平静地讲起了他同那位小姐的奇遇：她如何闯进莱默希特（Lemmerhirt）的房间，一直讲到斯瓦默先生如何收留了她。他讲完，斯瓦默答道：“在我看来，您乐于讲述的这一切，无非是一场离奇然而十分甜美的梦罢了。不过，这事姑且放下；我请求您的友谊——往后我兴许大大用得着它。忘了我从前那副乖戾的做派，让我们彼此亲近些吧。令尊是位精明人，也是我的好友；可要论学问、论理解的深度、论成熟的判断、论对世事人情的练达洞明，儿子已在父亲之上。您不知道我是何等敬重您，我可敬的蒂斯先生。”
 
 ===Original===
 “Now is the time!” whispered Master Flea, and in the same moment Peregrine felt a slight passing pain in the pupil of his left eye. He knew that Master Flea had placed the microscopic glass in his eye, but he had not before had the slightest idea of its effects. Behind the tunicle of Swammer’s eyes he perceived strange nerves and branches, the perplexed course of which he traced deep into the forehead, and could perceive that they were Swammer’s thoughts. They ran much in this way: “I did not expect to get off so easily here, without being better questioned. If papa was an ignoramus, of whom I never thought anything, the son is still worse, with a greater infusion of childishness. With the simplicity of an idiot, he tells me the whole adventure with the Princess, not seeing that she must have already told me all, as my behaviour to her of necessity presupposes an earlier intimacy. But there is no help for it; I must speak him fair, because I want his help. He is simple enough to believe all I say, and, in his stupid good nature, to make many a sacrifice to my interest, for which he will reap no other thanks than that, when all is over, and Gamaheh mine again, I shall laugh soundly at him behind his back.”
 
 ===Chinese===
-"正是时候！"跳蚤大师悄声道。同一瞬间，佩雷格林感到左眼瞳孔里掠过一阵轻微的、转瞬即逝的痛楚。他知道，跳蚤大师已把显微镜片嵌进了他的眼睛；可这镜片有何等神效，他先前连最微小的一点概念都没有。透过斯瓦默眼睛的那层薄膜，他看见一些奇异的神经和分支，乱纷纷地蜿蜒伸展；他一路追踪，直追进额头深处，认出那正是斯瓦默的念头。那些念头大致是这样运行的："没想到在这里竟这么容易就搪塞过去了，连句像样的盘问都没有。要说老子是个不学无术的蠢材——我从来不曾把他放在眼里——那儿子更是等而下之，孩子气还更重几分。他竟以白痴般的坦白，把同公主的整桩奇遇原原本本讲给我听，却看不出她必定早已把一切告诉了我，因为我对她的态度，势必要以一段早年的交情为前提。可是没法子，我得拿好话哄住他，因为我要用他。他蠢得足以相信我说的一切，又蠢得心地良善，肯为我的利益作出种种牺牲；他为此得到的报答，无非是等到一切收场、加玛赫重归我手之后，我在他背后痛痛快快地嘲笑他一场。"
+
+“正是时候！”跳蚤大师悄声道。同一瞬间，佩雷格林感到左眼瞳孔里掠过一阵轻微的、转瞬即逝的痛楚。他知道，跳蚤大师已把显微镜片嵌进了他的眼睛；可这镜片有何等神效，他先前连最微小的一点概念都没有。透过斯瓦默眼睛的那层薄膜，他看见一些奇异的神经和分支，乱纷纷地蜿蜒伸展；他一路追踪，直追进额头深处，认出那正是斯瓦默的念头。那些念头大致是这样运行的：“没想到在这里竟这么容易就搪塞过去了，连句像样的盘问都没有。要说老子是个不学无术的蠢材——我从来不曾把他放在眼里——那儿子更是等而下之，孩子气还更重几分。他竟以白痴般的坦白，把同公主的整桩奇遇原原本本讲给我听，却看不出她必定早已把一切告诉了我，因为我对她的态度，势必要以一段早年的交情为前提。可是没法子，我得拿好话哄住他，因为我要用他。他蠢得足以相信我说的一切，又蠢得心地良善，肯为我的利益作出种种牺牲；他为此得到的报答，无非是等到一切收场、加玛赫重归我手之后，我在他背后痛痛快快地嘲笑他一场。”
 
 ===Original===
 “It seemed to me﻿—” said Swammer, coming close to Peregrine. “It seemed to me, my dear Mr. Tyss, as if a flea were on your collar.”
@@ -944,9 +997,10 @@ The thoughts ran thus: “The deuce! that was, indeed, Master Flea! It would be 
 Peregrine stepped nimbly back, protesting that he had no dislike to fleas.
 
 ===Chinese===
-"我方才觉得——"斯瓦默说，一面凑近佩雷格林，"我方才觉得，亲爱的蒂斯先生，您的领子上仿佛有一只跳蚤。"
 
-他的念头是这样转的："见鬼！那当真是跳蚤大师！倘若到头来加玛赫说的不错，这桩买卖可就邪门了。"
+“我方才觉得——”斯瓦默说，一面凑近佩雷格林，“我方才觉得，亲爱的蒂斯先生，您的领子上仿佛有一只跳蚤。”
+
+他的念头是这样转的：“见鬼！那当真是跳蚤大师！倘若到头来加玛赫说的不错，这桩买卖可就邪门了。”
 
 佩雷格林敏捷地退后一步，连声声明自己对跳蚤并无恶感。
 
@@ -958,11 +1012,12 @@ The thoughts ran thus: “I wish the blackwinged devil had you, idiot!”
 Master Flea took the microscopic glass out of the eye of the astonished Peregrine, and then said, “You have now, my dear sir, experienced the wonderful effects of the glass, which has not its equal in the world, and must perceive what a superiority it gives you over men, by laying open before your eyes their inmost thoughts. But, if you were to use it constantly, the perpetual knowledge of their real sentiments would overwhelm you, for the bitter vexation which you have just now experienced would be too often repeated. I will always be with you when you leave your house, sitting either in your collar, or in some convenient place, and if you wish to learn the thoughts of him who is conversing with you, you have only to snap your fingers, and the glass will be in your eye immediately.”
 
 ===Chinese===
-"那么，"斯瓦默深深一躬，答道，"那么，眼下我就恭而敬之地告退了，亲爱的蒂斯先生。"
 
-他的念头是这样转的："但愿那黑翅膀的魔鬼把你抓了去，白痴！"
+“那么，”斯瓦默深深一躬，答道，“那么，眼下我就恭而敬之地告退了，亲爱的蒂斯先生。”
 
-跳蚤大师把显微镜片从惊愕不已的佩雷格林眼中取出，然后说道："亲爱的先生，你如今已领教这镜片的神效了，它是举世无双的；你也必定感觉得到，它把人们心底最隐秘的念头摊开在你眼前，给了你何等超越凡人的优势。可你若时时刻刻使用它，对世人真实心意的无休无止的了解，会把你压垮，因为你方才尝到的那份苦涩的懊恼，将会一而再、再而三地重来。往后你出门在外，我总陪伴着你，或者坐在你的衣领里，或者待在哪个方便的地方；你若想得知正与你交谈之人的心思，只消打个响指，镜片立时便到你眼中。"
+他的念头是这样转的：“但愿那黑翅膀的魔鬼把你抓了去，白痴！”
+
+跳蚤大师把显微镜片从惊愕不已的佩雷格林眼中取出，然后说道：“亲爱的先生，你如今已领教这镜片的神效了，它是举世无双的；你也必定感觉得到，它把人们心底最隐秘的念头摊开在你眼前，给了你何等超越凡人的优势。可你若时时刻刻使用它，对世人真实心意的无休无止的了解，会把你压垮，因为你方才尝到的那份苦涩的懊恼，将会一而再、再而三地重来。往后你出门在外，我总陪伴着你，或者坐在你的衣领里，或者待在哪个方便的地方；你若想得知正与你交谈之人的心思，只消打个响指，镜片立时便到你眼中。”
 
 ===Original===
 Peregrine, seeing the manifest advantages of such a gift, was about to pour out the warmest thanks, when two deputies from the council entered, and announced to him that he was accused of a deep offence, the consequence of which must be preliminary imprisonment and the seizure of his papers.
@@ -987,11 +1042,12 @@ Here then sat Mr. George Pepusch in a very neat room, meditating on whom he cou
 
 “Why,” replied Peregrine, “I should be an excellent bail, being myself under arrest!”
 ===Chinese===
+
 更夫误把乔治·佩普施先生当作小偷抓了起来，这层误会不久便澄清了。然而他的护照又被查出几处不合规矩的地方，为这个缘故，官府要他寻一位定居法兰克福的公民出面作保；在保人到位之前，他只得安分地待在眼下的牢房里。
 
-乔治·佩普施先生就这样坐在一间十分整洁的房间里，盘算着在法兰克福还能找谁替自己作保。他离开得太久，唯恐从前相熟的人早把他忘了个干净；至于外地的荐书，他更是一封也没有。他正满怀愁绪地朝窗外张望，高声咒骂自己的命运，忽听得身旁一扇窗子打了开来，一个声音喊道："怎么！我没有看错吧？是你吗，乔治？"佩普施认出这位正是他当年侨居马德拉斯（Madras）时过从最密的朋友，不由得惊讶万分。"见鬼！"他叫道，"我竟会这样健忘、这样彻底地糊涂！我明知你早已安然靠岸，在汉堡又听说了你那套过日子的种种奇闻，到了此地，竟从没想到登门拜望你。不过，谁让我脑袋里装着像我这样的奇事呢——也罢，幸亏机缘把你送到我跟前来！你瞧，我被扣押在这里，可你马上就能放我出去：只消担保我确是多年前你认识的那个乔治·佩普施，不是小偷，也不是强盗。"
+乔治·佩普施先生就这样坐在一间十分整洁的房间里，盘算着在法兰克福还能找谁替自己作保。他离开得太久，唯恐从前相熟的人早把他忘了个干净；至于外地的荐书，他更是一封也没有。他正满怀愁绪地朝窗外张望，高声咒骂自己的命运，忽听得身旁一扇窗子打了开来，一个声音喊道：“怎么！我没有看错吧？是你吗，乔治？”佩普施认出这位正是他当年侨居马德拉斯（Madras）时过从最密的朋友，不由得惊讶万分。“见鬼！”他叫道，“我竟会这样健忘、这样彻底地糊涂！我明知你早已安然靠岸，在汉堡又听说了你那套过日子的种种奇闻，到了此地，竟从没想到登门拜望你。不过，谁让我脑袋里装着像我这样的奇事呢——也罢，幸亏机缘把你送到我跟前来！你瞧，我被扣押在这里，可你马上就能放我出去：只消担保我确是多年前你认识的那个乔治·佩普施，不是小偷，也不是强盗。”
 
-"哦，"佩雷格林答道，"我自己也是个在押的人，岂不正是位顶好的保人！"
+“哦，”佩雷格林答道，“我自己也是个在押的人，岂不正是位顶好的保人！”
 
 ===Original===
 He now related at large to his friend, how since his return to Frankfurt he had found himself deprived of both his parents, and had from that time led, amidst all the bustle of a city, a lonely joyless life, devoted to the memory of other days. To this George replied morosely, “Oh yes, I have heard of it, I have heard of the fools’ tricks you play, that you may waste life in a childish dream. You would be a hero of innocence, of childishness, and for this despise the just claims which society has upon you. You give imaginary family feasts, and bestow upon the poor the costly viands, the dear wines, which you have before served up to the dead. You give yourself Christmas boxes, and act as if you were a child, and then present to poor children these gifts, which are of the sort usually wasted in rich houses upon spoiled young ones. But you do not reflect that you are doing a scurvy benefit to the poor in tickling their gums with delicacies, that they may doubly feel their wretchedness, when afterwards they are compelled, by pressing hunger, to eat the vile bits that would be rejected by many a petted lapdog. Ha! how this alms-giving disgusts me, when I think that what you thus waste in a day would be sufficient to support them for months in a moderate manner. Then too you overload them with glittering gewgaws, when a common toy, presented by their fathers or mothers, gives them infinitely more pleasure. They eat themselves sick with your infernal marzipan, and with the knowledge of your splendid gifts, which in the end must be denied to them, you sow in their young minds the seeds of discontent and uneasiness. You are rich, full of youth, and yet withdraw yourself from all society, and thus frustrate the approaches of well-meaning minds. I will believe that the death of your parents may have shaken you, but if everyone who has suffered a real loss were to creep into his shell, by heavens! the whole world would be like a house of mourning, and I would not live in it. But, my friend! do you know that you are under the influence of the most determined egotism that ever lurked beneath a silly misanthropy? Go, go, Peregrine, I can no longer esteem you, no longer be your friend, if you do not change this way of life, and give up your abominable system of housekeeping.”
@@ -1000,11 +1056,12 @@ Peregrine snapped his fingers, and Master Flea instantly placed the microscopic 
 
 In these thoughts Peregrine saw that he had found his old friend unaltered, and, after Master Flea had taken the microscopic glass out of his eye, he said, “George, I will not contend with you as to what you say of my mode of life, for I know you mean it well with me, but I must tell you that it gives me real delight when I can make a day of festival to the poor, although in this I do not think of myself a detestable egotism, of which at least I feel unconscious. They are the flowers in my life, which else seems to me like a wild melancholy field of thistles.”
 ===Chinese===
-他于是向朋友原原本本讲起来：自从回到法兰克福，他如何发觉自己双亲俱已亡故，从那时起，他如何在一片城市的喧嚣里过着孤独而无欢的日子，一心沉缅于追怀往昔。对此乔治悻悻答道："哦，是了，这些我都听说了，听说了你为把性命虚掷在孩子气的梦里而耍的那些傻瓜把戏。你想当一个天真无邪的英雄、一个孩子气的豪杰，为此竟蔑视社会对你提出的正当权益。你摆设想象中的家宴，又把先前供奉死者的珍馐美酒转手施舍给穷人。你给自己送圣诞礼物，装作自己还是个孩子，再把这类礼物送给穷孩子——而这路东西，本是阔人家随手糟蹋在娇宠的小祖宗身上的。可你不想想：你拿美味去搔穷人的牙床，行的是何等刻薄的善举；待到日后逼人的饥饿迫使他们去吃连许多娇宠的哈巴狗都不屑一顾的秽物碎屑时，他们便要加倍咂摸出自己的苦命来。哈！一想到你这样一天里挥霍掉的物件，本足教他们几个月里将就度日，这种施舍真叫我作呕。你还拿亮闪闪的廉价玩物往他们身上堆，殊不知一件寻常玩具，只要是父亲母亲给的，给他们的乐趣要多出百倍不止。他们吃你那害人的杏仁糖膏吃出病来；而他们既见识了你那些辉煌的礼物——到头来终究无福消受——你便在他们的幼小心灵里播下了不平与不安的种子。你有钱，又正当青春年少，却断绝一切交往，把好心人亲近你的一切门路都堵死了。我愿意相信，你父母的死或许震动过你；可要是每个遭了真丧痛的人都缩进自己的壳里去，天哪！整个世界就要变成一座举丧的宅子，我可是不情愿住在里头的。再说，我的朋友！你可知道，你正被一桩世上最顽固的利己主义支配着——它就藏在一副愚蠢的厌世相底下？去吧，去吧，佩雷格林，你要是不改掉这种活法、丢开你那套可憎的持家之道，我就再不能敬重你，再不能做你的朋友了。"
 
-佩雷格林弹了个响指，跳蚤大师当即把显微镜片嵌进他的眼睛。怒气冲冲的佩普施心里转的是这样的念头："这样一位宅心仁厚、明白事理的人，竟陷进这些危险的妄想里去——到头来它们会把他彻底摧垮，夺走他最好的才力——岂不可惜？不过显而易见，他那天生细腻、又素来偏向忧郁的心灵，承受不住双亲之死给他的打击，便到一种近乎疯狂的生活方式里去讨安慰了。我若不救他，他就毁了。我越是敬重他，越要狠狠地攻讦他，把他的荒唐涂抹得越浓。"
+他于是向朋友原原本本讲起来：自从回到法兰克福，他如何发觉自己双亲俱已亡故，从那时起，他如何在一片城市的喧嚣里过着孤独而无欢的日子，一心沉湎于追怀往昔。对此乔治悻悻答道：“哦，是了，这些我都听说了，听说了你为把性命虚掷在孩子气的梦里而耍的那些傻瓜把戏。你想当一个天真无邪的英雄、一个孩子气的豪杰，为此竟蔑视社会对你提出的正当权益。你摆设想象中的家宴，又把先前供奉死者的珍馐美酒转手施舍给穷人。你给自己送圣诞礼物，装作自己还是个孩子，再把这类礼物送给穷孩子——而这路东西，本是阔人家随手糟蹋在娇宠的小祖宗身上的。可你不想想：你拿美味去搔穷人的牙床，行的是何等刻薄的善举；待到日后逼人的饥饿迫使他们去吃连许多娇宠的哈巴狗都不屑一顾的秽物碎屑时，他们便要加倍咂摸出自己的苦命来。哈！一想到你这样一天里挥霍掉的物件，本足教他们几个月里将就度日，这种施舍真叫我作呕。你还拿亮闪闪的廉价玩物往他们身上堆，殊不知一件寻常玩具，只要是父亲母亲给的，给他们的乐趣要多出百倍不止。他们吃你那害人的杏仁糖膏吃出病来；而他们既见识了你那些辉煌的礼物——到头来终究无福消受——你便在他们的幼小心灵里播下了不平与不安的种子。你有钱，又正当青春年少，却断绝一切交往，把好心人亲近你的一切门路都堵死了。我愿意相信，你父母的死或许震动过你；可要是每个遭了真丧痛的人都缩进自己的壳里去，天哪！整个世界就要变成一座举丧的宅子，我可是不情愿住在里头的。再说，我的朋友！你可知道，你正被一桩世上最顽固的利己主义支配着——它就藏在一副愚蠢的厌世相底下？去吧，去吧，佩雷格林，你要是不改掉这种活法、丢开你那套可憎的持家之道，我就再不能敬重你，再不能做你的朋友了。”
 
-从这些念头里，佩雷格林看出他的老朋友丝毫未改。等跳蚤大师把显微镜片从他眼中取出，他便说道："乔治，你对我这套活法的这番指摘，我不打算同你争，因为我知道你是好意。但我必须告诉你：每当我能给穷人办出一个节日来，我总感到真心的快乐；在这上头我可看不出什么可憎的利己主义——至少我自己全无觉察。这些节日是我生命中的花朵；少了它们，我的生命在我看来就只是一片荒凉忧郁的蓟草之野。"
+佩雷格林弹了个响指，跳蚤大师当即把显微镜片嵌进他的眼睛。怒气冲冲的佩普施心里转的是这样的念头：“这样一位宅心仁厚、明白事理的人，竟陷进这些危险的妄想里去——到头来它们会把他彻底摧垮，夺走他最好的才力——岂不可惜？不过显而易见，他那天生细腻、又素来偏向忧郁的心灵，承受不住双亲之死给他的打击，便到一种近乎疯狂的生活方式里去讨安慰了。我若不救他，他就毁了。我越是敬重他，越要狠狠地攻讦他，把他的荒唐涂抹得越浓。”
+
+从这些念头里，佩雷格林看出他的老朋友丝毫未改。等跳蚤大师把显微镜片从他眼中取出，他便说道：“乔治，你对我这套活法的这番指摘，我不打算同你争，因为我知道你是好意。但我必须告诉你：每当我能给穷人办出一个节日来，我总感到真心的快乐；在这上头我可看不出什么可憎的利己主义——至少我自己全无觉察。这些节日是我生命中的花朵；少了它们，我的生命在我看来就只是一片荒凉忧郁的蓟草之野。”
 
 ===Original===
 “What do you say of thistles?” interrupted George Pepusch hastily, “Why do you despise thistles, and place them in opposition to flowers? Are you so little versed in natural history as not to know that the most wonderful blossom in the world is that of the thistle, I mean the *Cactus grandiflorus*. And again, is not the thistle, Zeherit, the most beautiful Cactus under the sun? Peregrine, I have so long kept it from you, or rather was forced to keep it from you, because I myself had not the full conviction of it, but now learn, that I myself am the thistle, Zeherit, and will never give up my claims to the hand of the daughter of the worthy king, Sekakis, the heavenly Princess Gamaheh. I had found her, but in the same moment the diabolical watchmen seized me, and dragged me to prison.”
@@ -1017,15 +1074,16 @@ Peregrine did not hesitate to tell his friend, as he had before told Mr. Swamme
 
 George’s eyes burnt, he bit his lips, struck his forehead, and, when Peregrine had ended, cried out like a maniac, “The false one! the traitress!” Greedy, in the self-pangs of despairing love, to drain the last drop from the poison cup, which Peregrine had unconsciously proffered him, he made him repeat every little trait of Dörtje’s behaviour, interrupting him with murmurs of, “In the arms! On the breast! Glowing kisses!” Then again he started away from the window, and ran about the room with the gestures of a madman. In vain Peregrine cried out to him to hear the rest, exclaiming that he had much that was consolatory to say﻿—Pepusch did not the more leave off his raving.
 ===Chinese===
-"你说什么蓟草？"乔治·佩普施急忙打断他，"你凭什么看轻蓟草，把它摆到花朵的对立面去？难道你的博物学竟这样浅陋，不知道天下最奇妙的花开在蓟草身上——我说的是*Cactus grandiflorus*（大花仙人掌）？再说，蓟草泽赫里特，难道不正是普天之下最美的仙人掌？佩雷格林，这件事我瞒了你这么久——或者不如说，是不得不瞒你，因为连我自己也未曾全然确信；可现在你听着：我自己就是那株蓟草泽赫里特，而且我绝不放弃我对贤王塞卡基斯之女、天仙般的加玛赫公主的求婚权利。我已经找到她了，可就在同一瞬间，那帮魔鬼似的更夫抓住我，把我拖进了监狱。"
 
-"怎么！"佩雷格林喊道，惊得半僵在那里，"连你也卷进了这桩天下最离奇的公案？"
+“你说什么蓟草？”乔治·佩普施急忙打断他，“你凭什么看轻蓟草，把它摆到花朵的对立面去？难道你的博物学竟这样浅陋，不知道天下最奇妙的花开在蓟草身上——我说的是*Cactus grandiflorus*（大花仙人掌）？再说，蓟草精泽赫里特，难道不正是普天之下最美的仙人掌？佩雷格林，这件事我瞒了你这么久——或者不如说，是不得不瞒你，因为连我自己也未曾全然确信；可现在你听着：我自己就是那株蓟草精泽赫里特，而且我绝不放弃我对贤王塞卡基斯之女、天仙般的加玛赫公主的求婚权利。我已经找到她了，可就在同一瞬间，那帮魔鬼似的更夫抓住我，把我拖进了监狱。”
 
-"什么公案？"佩普施问。
+“怎么！”佩雷格林喊道，惊得半僵在那里，“连你也卷进了这桩天下最离奇的公案？”
+
+“什么公案？”佩普施问。
 
 佩雷格林不再迟疑，像先前对斯瓦默先生讲过的那样，把装订匠家里的种种遭遇、随后他自己家中的种种，一古脑儿全告诉了朋友。他连跳蚤大师的现身也不隐瞒，只是——这个不难想见——把那枚显微镜片在自己手里的秘密，独自藏在心里。
 
-乔治双眼冒火，咬着嘴唇，捶着脑门；等佩雷格林讲完，他疯子似的喊道："这虚伪的人！这背信的女子！"绝望的爱情自啮其心，他贪渴地要饮尽佩雷格林无意间递到他手中的那杯毒酒的最后一滴，便逼着佩雷格林把多尔特耶的一举一动、一颦一笑统统重述一遍，还时不时咕哝着打断他："搂在怀里！偎在胸口！滚烫的亲吻！"随后他又猛地离开窗口，比画着疯人的种种手势，绕着屋子团团乱转。佩雷格林喊他听自己讲完余下的事，说自己还有许多宽慰他的话要说——全是白费，佩普施反而愈发狂态大作。
+乔治双眼冒火，咬着嘴唇，捶着脑门；等佩雷格林讲完，他疯子似的喊道：“这虚伪的人！这背信的女子！”绝望的爱情自啮其心，他贪渴地要饮尽佩雷格林无意间递到他手中的那杯毒酒的最后一滴，便逼着佩雷格林把多尔特耶的一举一动、一颦一笑统统重述一遍，还时不时咕哝着打断他：“搂在怀里！偎在胸口！滚烫的亲吻！”随后他又猛地离开窗口，比画着疯人的种种手势，绕着屋子团团乱转。佩雷格林喊他听自己讲完余下的事，说自己还有许多宽慰他的话要说——全是白费，佩普施反而愈发狂态大作。
 
 ===Original===
 The door was opened, and an officer of the council announced to Peregrine that no sufficient cause had been found for his longer imprisonment, and he might return home.
@@ -1038,15 +1096,17 @@ Master Flea exhausted himself in very philosophic and instructive reflections, w
 
 Peregrine felt that both George Pepusch and Master Flea meant him well, and he resolved to follow their wise advice. But when he heard the sweet voice of his beautiful beloved, he could not think how it was possible for him to leave the house, which had become a paradise to him.
 ===Chinese===
+
 牢门开了，市政会的一名官员向佩雷格林宣布：没有发现足以再羁押他的理由，他可以回家了。
 
 佩雷格林把重获的自由用在了头一件事上：自任乔治·佩普施的保人，具结作证：此人确系乔治·佩普施，当年与他同在马德拉斯亲密相处，据他所知，家道殷实，品行端方。
 
 跳蚤大师发表了一大篇极富哲理、极有教益的宏论，归结起来无非是：蓟草精泽赫里特尽管外表粗粝，心地却很善良，人也通情达理，只是气性略嫌专横；平心而论，他对佩雷格林先生那套活法的指摘是全然不错的，只是措辞或许稍稍严苛了些。他——也就是跳蚤大师——也当真要奉劝佩雷格林先生，从今往后到世上去走动走动。
 
-"相信我，"他说，"走出你这离群索居的日子，会给你带来许多好处。你再不必担心显得羞怯慌乱了，因为那枚神秘的镜片嵌在你眼里，世人的心思尽由你俯察，你便绝无可能失了分寸。哪怕站在最尊贵的人物面前，你也可以站得多么坚定、多么从容——他们的内里灵魂，全都摊开在你眼前。所以，放胆到世上去走动吧；你的血液会流转得更轻快，一切忧郁的枯想都会止息，而顶要紧的是，五光十色的念头和思想会在你脑子里生发出来；美人加玛赫的影子会褪去它的光焰，你不久也就能更好地对我践约了。"
+“相信我，”他说，“走出你这离群索居的日子，会给你带来许多好处。你再不必担心显得羞怯慌乱了，因为那枚神秘的镜片嵌在你眼里，世人的心思尽由你俯察，你便绝无可能失了分寸。哪怕站在最尊贵的人物面前，你也可以站得多么坚定、多么从容——他们的内里灵魂，全都摊开在你眼前。所以，放胆到世上去走动吧；你的血液会流转得更轻快，一切忧郁的枯想都会止息，而顶要紧的是，五光十色的念头和思想会在你脑子里生发出来；美人加玛赫的影子会褪去它的光焰，你不久也就能更好地对我践约了。”
 
 佩雷格林觉得，乔治·佩普施和跳蚤大师都是一番好意，便打定主意听从他们明智的忠告。可是一听到他美丽恋人的甜美嗓音，他又实在想不出，自己怎么可能离得开这栋房子——它于他早已成了一座乐园。
+
 ===Original===
 At length he brought himself to visit a public promenade. Master Flea had fixed the glass in his eye, and taken up a place in his collar, where he gently rocked himself to and fro at his ease.
 
@@ -1060,17 +1120,18 @@ Two well-dressed girls now crossed him. They were sisters, distantly related to 
 
 A physician, in passing, perceived Peregrine, stopped his carriage, and called out, “Good morning, my dear sir: you look uncommonly well; heaven keep you so! But, if anything should happen, think of me, the old friend of your late father: such sound constitutions as yours I can soon set to rights. Adieu.” The thoughts ran thus: “I believe the fellow is constantly well out of pure avarice, but he looks tolerably pale now, and seems at last to have something the matter with him. Well; only let him once come under my hands, and he shall not soon get up from his bed again; he shall undergo a sound penance for his obstinate health.”
 ===Chinese===
+
 他终于鼓起劲来，去逛了一处公共游憩场。跳蚤大师把镜片嵌进他的眼睛，自己则在衣领上占了一个位置，舒舒服服地随着脚步轻轻摇来晃去。
 
-"我总算又有幸见到我的好朋友蒂斯先生啦？您可真是难得露面啊，亲爱的先生，我们大家可都盼着您呢。咱们上一家咖啡馆，同干一杯酒吧。见到您，我真是打心眼儿里高兴。"
+“我总算又有幸见到我的好朋友蒂斯先生啦？您可真是难得露面啊，亲爱的先生，我们大家可都盼着您呢。咱们上一家咖啡馆，同干一杯酒吧。见到您，我真是打心眼儿里高兴。”
 
-这样同他寒暄的是个年轻人，统共同他见过不过两三面。那人心里转的念头是："这厌世的蠢货又露面了？可我还得奉承他，好过些日子向他借钱。他总不至于鬼迷了心窍，当真接受我的邀约吧；我口袋里连半个便士也没有，也没有哪家酒馆主人再肯赊我的账了。"
+这样同他寒暄的是个年轻人，统共同他见过不过两三面。那人心里转的念头是：“这厌世的蠢货又露面了？可我还得奉承他，好过些日子向他借钱。他总不至于鬼迷了心窍，当真接受我的邀约吧；我口袋里连半个便士也没有，也没有哪家酒馆主人再肯赊我的账了。”
 
 这时，两位衣饰入时的姑娘同他打了个照面。她们是姊妹俩，同他沾着点远亲。
 
-"哎，表哥！"其中一个笑着喊道，"可算见着您了？把自己关得那么严实，叫人怎么也捞不着您一面，这可不应该。您不知道妈妈多疼您，因为您是这么个明白事理的人。答应我快来吧。喏，吻一下我的手。"她心里转的念头是："咦！这是怎么了？咱们这位表哥是中了什么邪？我本想逗他脸红结巴的——从前他见了哪个姑娘不是扭头就跑？如今却站在那儿，这样古怪地打量我，吻起我的手来竟没有半分羞怯。莫非他爱上我了？那可妙了！妈妈说他有点傻，可那有什么要紧？我要定他了：一个男人，只要像我表哥这样有钱，呆头呆脑的才是顶好的呢。"那位姊妹只是垂着眼帘、红着脸庞，细声细气说了一句："亲爱的表哥，早日到我们家来呀。"她心里转的念头是："咱们这位表哥生得真俊，我不明白妈妈为什么叫他傻子，还容不得他。他要是上我们家来，准会爱上我，因为我是全法兰克福最漂亮的姑娘。我要定他了，因为我想要个有钱的男人，好教我白天睡到十二点，披的披肩也比姐姐的更贵。"
+“哎，表哥！”其中一个笑着喊道，“可算见着您了？把自己关得那么严实，叫人怎么也捞不着您一面，这可不应该。您不知道妈妈多疼您，因为您是这么个明白事理的人。答应我快来吧。喏，吻一下我的手。”她心里转的念头是：“咦！这是怎么了？咱们这位表哥是中了什么邪？我本想逗他脸红结巴的——从前他见了哪个姑娘不是扭头就跑？如今却站在那儿，这样古怪地打量我，吻起我的手来竟没有半分羞怯。莫非他爱上我了？那可妙了！妈妈说他有点傻，可那有什么要紧？我要定他了：一个男人，只要像我表哥这样有钱，呆头呆脑的才是顶好的呢。”那位姊妹只是垂着眼帘、红着脸庞，细声细气说了一句：“亲爱的表哥，早日到我们家来呀。”她心里转的念头是：“咱们这位表哥生得真俊，我不明白妈妈为什么叫他傻子，还容不得他。他要是上我们家来，准会爱上我，因为我是全法兰克福最漂亮的姑娘。我要定他了，因为我想要个有钱的男人，好教我白天睡到十二点，披的披肩也比姐姐的更贵。”
 
-一位医生乘车路过，认出了佩雷格林，忙叫停车，喊道："早安，亲爱的先生：您气色好得很哪；上天保佑您长此康健！不过万一有个头疼痛热，可要想着我——我是您先父的老朋友。像您这样结实的底子，我很快就能调治妥帖。再会。"他心里转的念头是："我看这家伙长年不生病，纯粹是出于吝啬；不过他眼下脸色相当苍白，似乎终于要有什么毛病上身了。好；只消他一旦落到我手里，就休想痛痛快快再爬下床来；他那顽固的健康，得好好受一场补赎。"
+一位医生乘车路过，认出了佩雷格林，忙叫停车，喊道：“早安，亲爱的先生：您气色好得很哪；上天保佑您长此康健！不过万一有个头疼痛热，可要想着我——我是您先父的老朋友。像您这样结实的底子，我很快就能调治妥帖。再会。”他心里转的念头是：“我看这家伙长年不生病，纯粹是出于吝啬；不过他眼下脸色相当苍白，似乎终于要有什么毛病上身了。好；只消他一旦落到我手里，就休想痛痛快快再爬下床来；他那顽固的健康，得好好受一场补赎。”
 
 ===Original===
 Immediately after this, an old merchant cried out to him, “My best greetings to you, worthy Mr. Tyss; see how I am forced to run and bustle, and plague myself with business. You have done wisely in withdrawing from it, though with your quick-sightedness you could not fail of doubling your father’s fortune.” The thoughts were thus: “If the fool would only meddle with business, he would speculate away his whole fortune in a short time, and that would be a real delight. His old papa, whose joy was in ruining other people that wished to help themselves by a little bankruptcy, would turn himself about in his grave.”
@@ -1083,15 +1144,16 @@ On returning to his house he was surprised by a strange spectacle. A man stood i
 
 “Oh!” exclaimed the stranger, closing his glass, and hastily putting it into his pocket, “Oh! the landlord. Your pardon, my dear sir, that I am operating here without your permission; I did indeed pay you a visit to request it, but Alina told me you had gone out, and the business here would admit of no delay.”
 ===Chinese===
-紧接着，一位老商人朝他嚷道："向您致以最诚挚的问候，可敬的蒂斯先生；瞧瞧我，不得不东奔西走、操劳不歇，让生意折磨得苦不堪言。您抽身出来，实在明智——虽说以您的眼力，本不难把令尊的家产翻上一番。"他心里的念头是这样："这傻瓜但凡肯沾一沾生意，不出多久准会把全部家当投机个精光，那才真叫人心大快呢。他的老太爷——此人平生一乐，就是坑垮那些想借小小一纸破产自救的人——在坟里也要辗转反侧了。"
+
+紧接着，一位老商人朝他嚷道：“向您致以最诚挚的问候，可敬的蒂斯先生；瞧瞧我，不得不东奔西走、操劳不歇，让生意折磨得苦不堪言。您抽身出来，实在明智——虽说以您的眼力，本不难把令尊的家产翻上一番。”他心里的念头是这样：“这傻瓜但凡肯沾一沾生意，不出多久准会把全部家当投机个精光，那才真叫人心大快呢。他的老太爷——此人平生一乐，就是坑垮那些想借小小一纸破产自救的人——在坟里也要辗转反侧了。”
 
 言辞与心思之间这等辛辣的对照，佩雷格林随后还领教了许多。他应答时，一向是照人家的真意、而不是照人家的口头来对付；他既把人们心底的盘算看得通透，那些人反倒自己纳起闷来，摸不准该把他看成什么人。末了他觉得倦了，弹了个响指，镜片当即从他左眼的瞳孔里隐去了。
 
 回到家中，一幅奇景叫他吃了一惊。一个男子站在过道正中，正透过一具形状古怪的镜片，死死盯住斯瓦默先生的房门。那门上映着太阳一般明亮的圆圈，闪着彩虹七色流转游移，末了汇作一点火尖，仿佛要把木头穿透。随着这番光景，屋里传出深深的叹息，间或被痛苦的喊叫截断——听那声音，正是从那个房间里出来的。佩雷格林毛骨悚然，恍惚间竟听出那是加玛赫的声音。
 
-"你想干什么？你在这里搞什么名堂？"他冲那人喝道。那人当真像是在行使妖术——彩虹的圆圈一刻快似一刻、一刻亮似一刻，中心那火尖扎得一刻深似一刻，屋里的喊声也一声惨似一声。
+“你想干什么？你在这里搞什么名堂？”他冲那人喝道。那人当真像是在行使妖术——彩虹的圆圈一刻快似一刻、一刻亮似一刻，中心那火尖扎得一刻深似一刻，屋里的喊声也一声惨似一声。
 
-"哦！"那陌生人叫了一声，合拢他的镜片，慌忙塞进衣袋，"哦！是房东先生。亲爱的先生，恕我不曾求得您的准许，就在此地施起术来；我确实登门求过准许，可阿莉娜告诉我您出去了，而这边的公务又刻不容缓。"
+“哦！”那陌生人叫了一声，合拢他的镜片，慌忙塞进衣袋，“哦！是房东先生。亲爱的先生，恕我不曾求得您的准许，就在此地施起术来；我确实登门求过准许，可阿莉娜告诉我您出去了，而这边的公务又刻不容缓。”
 
 ===Original===
 “What business?” said Peregrine, pretty harshly; “what business is it that will admit of no delay?”
@@ -1104,13 +1166,14 @@ On returning to his house he was surprised by a strange spectacle. A man stood i
 
 Here Master Flea, who had planted himself in a secure place, could not refrain from bursting out into a fine mocking laugh.
 ===Chinese===
-"什么公务？"佩雷格林厉声问道，"什么公务竟刻不容缓？"
 
-"您竟不知道么，"陌生人狞笑着答道，"您竟不知道，我那个没头脑的侄女多尔特耶·埃尔弗丁克逃走了？您被当作拐带她的嫌疑抓了起来——虽然冤枉得很——日后倘若用得着，我自会满心乐意出具证明，担保您完全清白。那薄情的多尔特耶投奔的不是您，而是斯瓦默丹——他从前是我的朋友，如今是我的仇敌。她就在那个房间里——这我知道——而且独自一人，因为斯瓦默丹出去了。我进不去，门上了闩加了杠，而我这个人又太温和，不屑动武；我便只好冒昧用我的光学镜片给她一点小小的折磨，好教她明白：任凭她做她那凭空捏造的公主梦，我终究是她的主子、她的老爷。"
+“什么公务？”佩雷格林厉声问道，“什么公务竟刻不容缓？”
 
-"你就是魔鬼！"佩雷格林怒不可遏地喝道，"你就是魔鬼！可你决不是美人加玛赫的主子和老爷。滚出我的房子！你的鬼把戏爱到哪儿使唤就去使唤，只是在这儿，我敢向你担保，它们休想得逞。"
+“您竟不知道么，”陌生人狞笑着答道，“您竟不知道，我那个没头脑的侄女多尔特耶·埃尔弗丁克逃走了？您被当作拐带她的嫌疑抓了起来——虽然冤枉得很——日后倘若用得着，我自会满心乐意出具证明，担保您完全清白。那薄情的多尔特耶投奔的不是您，而是斯瓦默丹——他从前是我的朋友，如今是我的仇敌。她就在那个房间里——这我知道——而且独自一人，因为斯瓦默丹出去了。我进不去，门上了闩加了杠，而我这个人又太温和，不屑动武；我便只好冒昧用我的光学镜片给她一点小小的折磨，好教她明白：任凭她做她那凭空捏造的公主梦，我终究是她的主子、她的老爷。”
 
-"您可别动这么大的肝火，"列文虎克答道，"别动这么大的肝火，亲爱的蒂斯先生；我是个清白无辜的人，心里存的只有善意。坐在那边屋里的，是个小怪物，一条小巴西利斯克（basilisk），不过化作了一位可爱女子的模样。若是嫌同我这微末之人住在一处委屈了她，她尽可以逃走；可这背信的女子不该把我最珍贵的宝贝、我灵魂的至交抢了去——离了他，我便一无是处。她不该带着跳蚤大师私奔。您不会明白我这话的意思，可敬的先生，不过——"
+“你就是魔鬼！”佩雷格林怒不可遏地喝道，“你就是魔鬼！可你决不是美人加玛赫的主子和老爷。滚出我的房子！你的鬼把戏爱到哪儿使唤就去使唤，只是在这儿，我敢向你担保，它们休想得逞。”
+
+“您可别动这么大的肝火，”列文虎克答道，“别动这么大的肝火，亲爱的蒂斯先生；我是个清白无辜的人，心里存的只有善意。坐在那边屋里的，是个小怪物，一条小巴西利斯克（basilisk），不过化作了一位可爱女子的模样。若是嫌同我这微末之人住在一处委屈了她，她尽可以逃走；可这背信的女子不该把我最珍贵的宝贝、我灵魂的至交抢了去——离了他，我便一无是处。她不该带着跳蚤大师私奔。您不会明白我这话的意思，可敬的先生，不过——”
 
 这时，早已在一处稳妥地方站定的跳蚤大师，忍不住爆发出一阵漂亮的讥笑。
 
@@ -1125,13 +1188,14 @@ Leeuwenhoek had quickly a similar instrument in his hand, drew it out as the oth
 
 Each now put his glass to his eye, and fell furiously upon the other with sharp, murderous glances, now lengthening and now shortening his weapon by drawing the tubes in and out. There were feints, parries, thrusts, in short, all the tricks of the fencing-school, and with every moment they seemed to grow more angry. Whenever one was hit he cried out aloud, sprang into the air, cut the most wonderful capers, made the most beautiful entrechats, and turned pirouettes, as well as the best *pas seul* dancer on the Parisian stage, till his adversary fixed him fast with the shortened telescope. When the other was hit he did precisely the same, and in this way they went on interchangeably with the most violent springs, the maddest gestures, and the most furious cries. The perspiration dropped from their brows, the bloodred eyes seemed starting from their heads, and as there appeared no other cause for their St. Vitus’ dance than their looking at each other through their glasses, they might have been taken for maniacs, just escaped from the madhouse. For the rest, it was a very pretty sight.
 ===Chinese===
-"哈！"列文虎克喊了起来，猛地吃了一惊，"哈！那是什么？莫非可能？就在这儿，就在这个地点？容我看看，亲爱的先生——"
+
+“哈！”列文虎克喊了起来，猛地吃了一惊，“哈！那是什么？莫非可能？就在这儿，就在这个地点？容我看看，亲爱的先生——”
 
 话音未落，列文虎克便探出手来，一把抓向佩雷格林的衣领；佩雷格林灵巧地避开了他的手，反用一条有力的臂膀将他擒住，径直往门口拖去，要不容分说把他扔出门去。可他们刚到门口，门却从外面开了，乔治·佩普施冲了进来，身后跟着斯瓦默丹。
 
-列文虎克一望见仇人斯瓦默丹，便拼尽最后的力气从佩雷格林手中挣脱出来，背抵着那间幽禁着美人的神秘房间的房门站定。斯瓦默丹见了，从口袋里取出一具小小的望远镜，一节节拉到全长，扑向他的对手，口中喝道："拔家伙吧，恶棍，你要是还有胆量的话！"
+列文虎克一望见仇人斯瓦默丹，便拼尽最后的力气从佩雷格林手中挣脱出来，背抵着那间幽禁着美人的神秘房间的房门站定。斯瓦默丹见了，从口袋里取出一具小小的望远镜，一节节拉到全长，扑向他的对手，口中喝道：“拔家伙吧，恶棍，你要是还有胆量的话！”
 
-列文虎克手里转眼也多了一具同样的兵器，学着对方的样子把它拉直了，喊道："来吧；我准备好了，你马上就会尝到我的手段。"
+列文虎克手里转眼也多了一具同样的兵器，学着对方的样子把它拉直了，喊道：“来吧；我准备好了，你马上就会尝到我的手段。”
 
 两人各自把镜片贴上眼睛，带着凶狠杀气的目光狂暴地扑向对方，又把镜筒一抽一插，将手中的兵器时长时短地耍弄。虚晃、格挡、直刺——总之，击剑学堂里的全套招数悉数登场，而且他们的怒气仿佛一刻盛似一刻。谁只要挨了一下，便放声大叫，腾空跳起，做出种种最奇妙的滑稽腾跃：交叉跳（entrechat）跳得美极了，单足旋转（pirouette）转个不停，赛得过巴黎舞台上最出色的*pas seul*（独舞）名家——直到对手用缩短的望远镜将他牢牢钉住。另一个挨了打，也如法炮制；就这样你来我往，蹦得一次比一次凶，手势一次比一次疯，喊声一次比一次厉。汗珠从他们额头上滚落，血红的眼珠仿佛要从脑壳里迸出来；这场圣维特斯舞蹈病（St. Vitus' dance）一般的发作，除了隔镜互望之外看不出别的缘由，真要被人当成刚从疯人院里逃出来的疯子了。撇开这些不说，这场面倒真好看得很。
 
@@ -1142,11 +1206,12 @@ Both Leeuwenhoek and Swammerdam were seriously wounded, for both hopped and danc
 
 Mr. Tyss took it grievously to heart that the fair one had fled from his house, and wished the abominable Leeuwenhoek at the devil, when the voice of Alina was heard upon the stairs. She was laughing aloud, and muttered between, “What strange things one does see! Wonderful! incredible!”
 ===Chinese===
-斯瓦默丹终于把列文虎克从门前那个岗位上赶开了——那岗位他凭着一股顽固的骁勇死守不放——战火就这样烧到了场地的远端。乔治·佩普施瞅准时机，扑向那扇无人把守、既未上闩也未加杠的门，侧身溜进了房间；可转瞬之间他又冲了出来，喊道："她跑了！跑了！"随即闪电一般奔出了宅子。
+
+斯瓦默丹终于把列文虎克从门前那个岗位上赶开了——那岗位他凭着一股顽固的骁勇死守不放——战火就这样烧到了场地的远端。乔治·佩普施瞅准时机，扑向那扇无人把守、既未上闩也未加杠的门，侧身溜进了房间；可转瞬之间他又冲了出来，喊道：“她跑了！跑了！”随即闪电一般奔出了宅子。
 
 列文虎克和斯瓦默丹两个都身负重伤，因为两人全都疯疯癫癫地又蹦又跳，一面还嗥叫哭喊，配出的那套音乐，活像地狱里沉沦亡魂的哀嚎。佩雷格林不知该怎样才能把两人拆开，好结束这场既骇人又可笑的争斗。末了，两位斗士发觉房门四敞大开，霎时忘了决斗、忘了疼痛，把那两件凶器往口袋里一塞，一齐冲进了房间。
 
-美人竟从自己家里逃走了，蒂斯先生为此痛心疾首，正把那可憎的列文虎克咒到魔鬼那儿去，楼梯上忽然传来了阿莉娜的声音。她正放声大笑，笑里还夹着喃喃自语："这世上的怪事可真见得着！稀奇！简直叫人不敢信！"
+美人竟从自己家里逃走了，蒂斯先生为此痛心疾首，正把那可憎的列文虎克咒到魔鬼那儿去，楼梯上忽然传来了阿莉娜的声音。她正放声大笑，笑里还夹着喃喃自语：“这世上的怪事可真见得着！稀奇！简直叫人不敢信！”
 
 ===Original===
 “What?” cried Peregrine dejectedly, “what wonder has happened now?”
@@ -1157,13 +1222,14 @@ And she opened the room-door with a cunning titter. On entering, O wonder! O joy
 
 “At length I see you again!” lisped the little one, and contrived to nestle up so closely to Peregrine, that he could not help embracing her most tenderly in spite of all his good resolutions. His senses seemed ecstacied by love and joy.
 ===Chinese===
-"什么？"佩雷格林垂头丧气地问，"这会儿又出了什么稀奇事？"
 
-"哎呀，我亲爱的蒂斯先生！"老太太喊道，"这就快上楼，到您自己房间里去！"
+“什么？”佩雷格林垂头丧气地问，“这会儿又出了什么稀奇事？”
+
+“哎呀，我亲爱的蒂斯先生！”老太太喊道，“这就快上楼，到您自己房间里去！”
 
 说着她打开房门，狡黠地嗤嗤一笑。一进门——啊，奇迹！啊，欢喜！小小的多尔特耶·埃尔弗丁克迈着碎步迎上来，穿着她先前在斯瓦默先生家那身银纱衣裙。
 
-"我可算又见着你了！"小人儿咬着细音说，一面千方百计往佩雷格林身上偎，偎得那样紧，害得他纵有一万个贤明的决心，也忍不住把她至温柔地搂进了怀里。他的官能仿佛被爱与欢喜灌醉了。
+“我可算又见着你了！”小人儿咬着细音说，一面千方百计往佩雷格林身上偎，偎得那样紧，害得他纵有一万个贤明的决心，也忍不住把她至温柔地搂进了怀里。他的官能仿佛被爱与欢喜灌醉了。
 
 ===Original===
 It has often happened to a man that in the height of his transports he has hit his nose somewhat roughly, and, being suddenly awakened out of his heaven by the earthly pain, has tumbled down again into the vulgar world. Just so it chanced with our Mr. Tyss. In stooping down to kiss Dörtje’s sweet mouth, he gave his nose, of goodly dimensions, a hard blow against the diadem of shining brilliants, which the little one wore in her raven locks. The pain of the blow upon the sharp points of the stone brought him sufficiently to himself to perceive the diadem. The diadem reminded him of the Princess Gamaheh, and with this recollection recurred all that Master Flea had told him of the little siren. He bethought himself that a Princess, the daughter of a mighty king, could not possibly care about his love, and therefore all her pretended affection must be a mere trick, by which the dissembler hoped to regain possession of Master Flea. With this consideration a cold ice stream seemed to rush through his veins, which, if it did not quite extinguish, at least damped, the love flames.
@@ -1172,11 +1238,12 @@ Peregrine gently freed himself from the arms of the little one, who had lovingly
 
 “What are you saying, my fair friend?” interrupted Dörtje Elverdink; “I the daughter of a mighty king? I a princess? I am your Alina, who will love you to distraction, if you﻿—but how is this? Alina, the queen of Golconda? she is already with you; I have spoken with her﻿—a good kind woman, but she has grown old, and is no longer so handsome as in the time of her marriage with the French general. Woe is me! I am not the right one; I never ruled in Golconda. Woe is me!”
 ===Chinese===
+
 一个男人在情致最酣的当口，鼻子猛地撞上什么东西，也是常有的事：天上的极乐被这一下尘世的疼痛惊破，他便重新跌回到俗世里来。我们这位蒂斯先生赶上的正是这样一桩事。他俯身去吻多尔特耶甜蜜的嘴唇，却教他那只规模可观的鼻子，结结实实撞在小人儿乌黑鬈发间那顶璀璨的钻石宝冠上。宝石的尖端把这一撞的痛楚直送进他的知觉，把他撞得清醒过来，认出了那顶宝冠。宝冠教他想起加玛赫公主；这一想，跳蚤大师对这小塞壬（siren）讲过的种种，便一齐涌回心头。他转念想到：一位公主、一位威势赫赫的君王之女，断断看不上他的爱情；可见她佯装出来的种种柔情，无非是一条诡计，那弄虚作假的人指望借它把跳蚤大师重新弄回手中。想到这里，一股冰冷的急流仿佛冲过他的血管；爱情的火焰纵然不曾被它整个浇熄，至少也被它捂得半暗了。
 
-佩雷格林轻轻从深情搂着他的小人儿臂弯里脱出身来，垂着眼睛说："哦，上天！您是威势赫赫的塞卡基斯王的女儿，美丽的加玛赫。公主，恕罪——是一种我克制不住的感情，把我卷进了痴愚，卷进了疯狂。可是您自己，女士——"
+佩雷格林轻轻从深情搂着他的小人儿臂弯里脱出身来，垂着眼睛说：“哦，上天！您是威势赫赫的塞卡基斯王的女儿，美丽的加玛赫。公主，恕罪——是一种我克制不住的感情，把我卷进了痴愚，卷进了疯狂。可是您自己，女士——”
 
-"您在说什么呀，我亲爱的朋友？"多尔特耶·埃尔弗丁克打断了他，"我，一位大王的女儿？我，一位公主？我是您的阿莉娜呀，只要您——可这是怎么回事？阿莉娜，戈尔康达女王？她已经在您这儿了；我还同她说过话呢——一位善良和气的女人，只是上了年纪，不比她嫁那位法国将军的时候标致了。我真苦啊！我不是那一个；我从来没在戈尔康达做过女王。我真苦啊！"
+“您在说什么呀，我亲爱的朋友？”多尔特耶·埃尔弗丁克打断了他，“我，一位大王的女儿？我，一位公主？我是您的阿莉娜呀，只要您——可这是怎么回事？阿莉娜，戈尔康达女王？她已经在您这儿了；我还同她说过话呢——一位善良和气的女人，只是上了年纪，不比她嫁给那位法国将军的时候标致了。我真苦啊！我不是那一个；我从来没在戈尔康达做过女王。我真苦啊！”
 
 ===Original===
 The little one had closed her eyes, and began to totter. Peregrine conveyed her to a sofa.
@@ -1185,9 +1252,10 @@ The little one had closed her eyes, and began to totter. Peregrine conveyed her 
 
 She was silent, and seemed to be falling into a perfect slumber. Peregrine undertook the perilous enterprise of placing her in a more convenient position, but, as he gently embraced her, a concealed pin prickled him sharply in the finger. According to his custom he snapt his fingers, and Master Flea, taking it for the concerted signal, immediately placed the microscopic glass in his eye.
 ===Chinese===
+
 小人儿闭上了眼睛，身子开始摇晃。佩雷格林把她搀到一张沙发上。
 
-"加玛赫！"她梦游似的接着往下说，"加玛赫，你说？加玛赫，塞卡基斯王的女儿？是的，我想起来了，在法马古斯塔！我那时确实是一株美丽的郁金香——可是不，就连那时，我胸中也已怀着渴望与爱了。嘘，嘘，说到那一点……"
+“加玛赫！”她梦游似的接着往下说，“加玛赫，你说？加玛赫，塞卡基斯王的女儿？是的，我想起来了，在法马古斯塔！我那时确实是一株美丽的郁金香——可是不，就连那时，我胸中也已怀着渴望与爱了。嘘，嘘，说到那一点……”
 
 她不作声了，仿佛渐渐沉入酣睡。佩雷格林着手进行那桩冒险的事业，想把她安置得舒坦些；可他轻轻搂住她的时候，一根暗藏的别针狠狠扎了他指头一下。他照着习惯弹了个响指，跳蚤大师只当这是约定的暗号，当即把显微镜片嵌进了他的眼睛。
 
@@ -1198,11 +1266,12 @@ Now, as usual, Peregrine saw behind the tunicle of the eyes the strange interwea
 
 As the lady had many names, it must have been difficult, one would have thought, for Peregrine to hit upon the right, but, without the least reflection, he exclaimed, “Dörtje Elverdink! dear, charming girl; was it no deceit? Is it possible that you can love me?”
 ===Chinese===
+
 和先前一样，佩雷格林隔着眼睛的薄膜，看见神经与血管奇异地交织着，深深探入脑中。可这一回，其中还缠绕着一些明亮的银线，比最细的蛛丝还要细上百倍；偏偏就是这些银线叫他迷惑，因为它们仿佛无穷无尽，分出的枝杈连显微的眼睛也分辨不清——它们或许是更高一层的思想，其余那些不过是较易领会的种类罢了。接着他又看见一些花朵，奇异地混杂交融，化作人形；又看见人重新消融进泥土，再以石头和金属的形态探头露面。在这些东西中间，各样走兽游走不停，经历着数不清的形变，说着奇怪的语言。没有一幅景象与另一幅相应相合；满空回荡的哀惋悲声里，也有一种与这些景象相应的失调之音。然而恰恰是这失调之音，把那深沉的根本和声衬托得愈发崇高——和声凯旋一般迸发出来，把一切仿佛势不两立的东西都统一了起来。
 
-"别绞这份脑汁了，"跳蚤大师悄声说，"别绞这份脑汁了，我好心的佩雷格林；你看见的这些，是一场梦的影像。就算它们背后还藏着别的什么，眼下也不是深究的时候。你只消喊出这小骗子真正的名字，然后随你怎么盘问都行。"
+“别绞这份脑汁了，”跳蚤大师悄声说，“别绞这份脑汁了，我好心的佩雷格林；你看见的这些，是一场梦的影像。就算它们背后还藏着别的什么，眼下也不是深究的时候。你只消喊出这小骗子真正的名字，然后随你怎么盘问都行。”
 
-这位女士名号众多，照理说，佩雷格林要一语中的，怕是颇有难度；可他不假半分思索，脱口喊道："多尔特耶·埃尔弗丁克！亲爱的、迷人的姑娘；这一切都不是骗局吧？你当真爱得上我么？"
+这位女士名号众多，照理说，佩雷格林要一语中的，怕是颇有难度；可他不假半分思索，脱口喊道：“多尔特耶·埃尔弗丁克！亲爱的、迷人的姑娘；这一切都不是骗局吧？你当真爱得上我么？”
 
 ===Original===
 Immediately the little one awoke from her dreamy state, opened her eye, and said with burning glance, “What a doubt, my Peregrine! Could a maiden do as I have done, unless her breast were filled with the most glowing passion? Peregrine, I love you more than anyone, and, if you will be mine, I am yours with my whole soul, and remain with you because I cannot leave you, and not merely to escape from the tyranny of my uncle.”
@@ -1211,9 +1280,10 @@ The silver threads had disappeared, and the thoughts, properly arranged, ran thu
 
 It may be easily supposed what effect these thoughts produced in Peregrine’s breast. He fell on his knees before the fair one, covered her hand with a thousand burning kisses, called her his joy, his heaven, his whole happiness.
 ===Chinese===
-小人儿当即从迷梦中醒来，睁开眼睛，目光灼灼地说："这是哪门子的疑心，我的佩雷格林！一个姑娘家，若不是胸中燃着最炽烈的情火，能做出我做的这一切么？佩雷格林，我爱你胜过世上一切人；你若肯属于我，我便是你的，连同我整个的灵魂；我留在你身边，是因为我离不开你，并不只是为了逃脱我叔父的暴虐。"
 
-银线消失了，心思排布得井然有序，是这样转的："这是怎么回事？起初我对他佯装痴情，只为把跳蚤大师夺回来——还给我，也给列文虎克；如今我竟真的喜欢上他了。我把自己织的罗网套上了自己。跳蚤大师，我不再想他了；我愿意属于眼前这个人——在我看来，他比我见过的任何男人都可亲可爱。"
+小人儿当即从迷梦中醒来，睁开眼睛，目光灼灼地说：“这是哪门子的疑心，我的佩雷格林！一个姑娘家，若不是胸中燃着最炽烈的情火，能做出我做的这一切么？佩雷格林，我爱你胜过世上一切人；你若肯属于我，我便是你的，连同我整个的灵魂；我留在你身边，是因为我离不开你，并不只是为了逃脱我叔父的暴虐。”
+
+银线消失了，心思排布得井然有序，是这样转的：“这是怎么回事？起初我对他佯装痴情，只为把跳蚤大师夺回来——还给我，也给列文虎克；如今我竟真的喜欢上他了。我把自己织的罗网套上了自己。跳蚤大师，我不再想他了；我愿意属于眼前这个人——在我看来，他比我见过的任何男人都可亲可爱。”
 
 这些念头在佩雷格林胸中激起怎样的波澜，是不难想见的。他跪倒在美人面前，千百个滚烫的吻落满她的手，唤她作他的欢喜、他的天堂、他全部的幸福。
 
@@ -1226,13 +1296,14 @@ It may be easily supposed what effect these thoughts produced in Peregrine’s b
 
 “Hear then,” replied Gamaheh, after having returned with equal fire the glowing kisses, which Peregrine imprinted on her lips, “Hear then: I know how the﻿—”
 ===Chinese===
-"那么！"少女咬着细音说，轻轻把他拉到自己身旁，"那么，我的爱人，你总不至于回绝我一个请求吧——你的心上人的安宁，不，连她的性命，可全悬在这个请求能不能如愿上呢。"
 
-"说吧，"佩雷格林答道，温柔地搂着她，"说吧，要什么都行，我的命根儿——随你要什么。你最轻微的一句心愿，就是给我的圣旨。世上再没有什么东西贵重到我不肯欢欢喜喜献给你、献给你的爱情的。"
+“那么！”少女咬着细音说，轻轻把他拉到自己身旁，“那么，我的爱人，你总不至于回绝我一个请求吧——你的心上人的安宁，不，连她的性命，可全悬在这个请求能不能如愿上呢。”
 
-"我真苦啊！"跳蚤大师咬着细音叹道，"谁能想得到，这小叛徒居然得胜了？我完啦！"
+“说吧，”佩雷格林答道，温柔地搂着她，“说吧，要什么都行，我的命根儿——随你要什么。你最轻微的一句心愿，就是给我的圣旨。世上再没有什么东西贵重到我不肯欢欢喜喜献给你、献给你的爱情的。”
 
-"那就听着，"加玛赫答道——她已用同样炽烈的火，回报了佩雷格林印上她双唇的滚烫亲吻——"那就听着：我知道那——"
+“我真苦啊！”跳蚤大师咬着细音叹道，“谁能想得到，这小叛徒居然得胜了？我完啦！”
+
+“那就听着，”加玛赫答道——她已用同样炽烈的火，回报了佩雷格林印上她双唇的滚烫亲吻——“那就听着：我知道那——”
 
 ===Original===
 The door burst open, and in rushed George Pepusch.
@@ -1243,9 +1314,10 @@ The Thistle, Zeherit, flew to the princess, took her in his arms, and ran off wi
 
 For this time Master Flea was saved.
 ===Chinese===
+
 房门砰地大开，乔治·佩普施冲了进来。
 
-"泽赫里特！"小人儿绝望地喊了一声，直挺挺晕倒在沙发上，人事不省。
+“泽赫里特！”小人儿绝望地喊了一声，直挺挺晕倒在沙发上，人事不省。
 
 蓟草精泽赫里特扑向公主，把她抱进怀里，闪电一般飞奔而去。
 
@@ -1381,9 +1453,10 @@ It is an established custom, that when the hero of a tale is under any violent a
 “Have I come too near the flywheel, that dark unknown powers are driving, and has it caught me in its whirlings? Would not one believe, that the reason must be lost with such things, when they cross the path of life? And yet I find myself quite well, withal: nay, it no longer seems strange to me that a Flea King should have sought my protection, and in requital have entrusted me with a mystery that opens to me the secrets of thought, and thus sets me above the deceptions of life. But whither will or can all this lead? How, if under this singular mask of a flea, an evil demon lurked, who sought to lure me into destruction, who aimed to rob me of all the happiness that might bloom to me in the possession of Dörtje?﻿ ﻿… Were it not better to get rid at once of the little monster?”
 
 ===Chinese===
-自古便有一条规矩：凡小说里的主人公心头掀起狂澜，必得奔进一座森林，至少也要奔进一片僻静的树林；这规矩是好的，因为人生里本就盛行此道。所以蒂斯先生也只能如此：从家里一口气跑个不停，把城市甩在身后，直跑到一处幽远的树林里。况且，在一段浪漫史里，树林断不可没有飒飒的叶、叹息的风、淙淙的溪，如此等等——因此不妨认定，佩雷格林在他的避难所里，把这些一样不缺地全找到了。一方长满青苔的石头，下半截浸在一道明亮的溪水里，佩雷格林在上头坐定，横下心来，要把他的奇遇细想一遍，倘若做得到，还要寻出那条阿里阿德涅（Ariadne）的引线，好走出这座神秘的迷宫。叶声按着均匀的间歇一浪一浪归来，溪水单调地絮语，远处磨坊的轮子啪嗒、啪嗒响个不停——这些很快就铺成一层底子，把思想纳入节拍，使它们不再乱糟糟地拥作一团、既无拍子也无韵律，而成了一支听得明白的曲子。就这样，在这处惬意的所在坐了一阵之后，他终于能够平心静气地思索了。
 
-“说实在的，”他自忖道，“再狂放的传奇作家，也编不出比我这几天亲身经见的更荒唐的事体。美人，爱情本身，登门造访了那个孤僻的厌女者；一个眼神、一句话，便足以在他胸中煽起那他从前不曾识得、便已畏惧的火焰。可是那时辰、那地方、那位奇怪的海妖整个的现身，又如此神秘，透着魔法使然的底子。再者，没过多久，一只为人不齿的小虫子又显露出了学问、见识——不，甚至还有一种超自然的力量。这造物谈起那些在寻常头脑听来全然不可解的事情，那口气竟仿佛这一切不过是寻常生活里熟稔的今朝与昨夕，是重演了第一千遍的老戏。”
+自古便有一条规矩：凡小说里的主人公心头掀起狂澜，必得奔进一座森林，至少也要奔进一片僻静的树林；这规矩是好的，因为人生里本就盛行此道。所以蒂斯先生也只能如此：从家里一口气跑个不停，把城市甩在身后，直跑到一处幽远的树林里。况且，在一段浪漫史里，树林断不可没有飒飒的叶、叹息的风、淙淙的溪，如此等等——因此不妨认定，佩雷格林在他的避难所里，把这些一样不缺地全找到了。一方长满青苔的石头，下半截浸在一道明亮的溪水里，佩雷格林在上头坐定，横下心来，要把他的奇遇细想一遍，倘若做得到，还要寻出那条阿里阿德涅的引线（Ariadne clue），好走出这座神秘的迷宫。叶声按着均匀的间歇一浪一浪归来，溪水单调地絮语，远处磨坊的轮子啪嗒、啪嗒响个不停——这些很快就铺成一层底子，把思想纳入节拍，使它们不再乱糟糟地拥作一团、既无拍子也无韵律，而成了一支听得明白的曲子。就这样，在这处惬意的所在坐了一阵之后，他终于能够平心静气地思索了。
+
+“说实在的，”他自忖道，“再狂放的传奇作家，也编不出比我这几天亲身经见的更荒唐的事体。美人，爱情本身，登门造访了那个孤僻的厌女者；一个眼神、一句话，便足以在他胸中煽起那他从前不曾识得、便已畏惧的火焰。可是那时辰、那地方、那位奇怪的塞壬整个的现身，又如此神秘，透着魔法使然的底子。再者，没过多久，一只为人不齿的小虫子又显露出了学问、见识——不，甚至还有一种超自然的力量。这造物谈起那些在寻常头脑听来全然不可解的事情，那口气竟仿佛这一切不过是寻常生活里熟稔的今朝与昨夕，是重演了第一千遍的老戏。”
 
 “我是不是凑得太近，撞上了那具由幽暗的无名力量驱转的飞轮，叫它把我卷进了旋涡里？这样的事情横穿人生的来路，谁不会说，理智非丢失不可？可我却自觉安然无恙：不，一位跳蚤国王曾寻求我的庇护、并以一桩奥妙相托作报——那奥妙替我打开思想的秘密，从而把我高高举起，超脱了人生的种种欺瞒——这在我眼里竟已不再显得奇怪。可这一切将要、又能把我引向何处？倘若这张跳蚤的奇异面具底下潜伏着一个恶灵，一心诱我走向毁灭，一心要夺走我据有多尔特耶时可能向我绽放的全部幸福，那又当如何？……与其如此，何不趁早摆脱掉这个小怪物？”
 
@@ -1556,9 +1629,10 @@ The flying gentleman seemed to take it somewhat ill that the host should suppose
 
 The host on his part opined, that all this did not justify any fisticuffs; to which the amateur replied that mine host did not know the malicious fellow, or he would willingly allow his back to be drubbed black and blue. He had formerly been a French customhouse officer, and now gained a livelihood by bloodletting, cupping, and shaving, and was called Monsieur Leech, a nuisance to everybody, by his awkwardness, stupidity, and gluttony. It was not enough that the scoundrel, wherever he met him, whisked away the wine from his very lips, as he had done just now, but he was plotting to carry off his bride, whom he intended to carry home from Frankfurt.
 ===Chinese===
+
 店主终于沉不住气了：那古怪的客人只顾一会儿变大一会儿变小，全不把他放在眼里；他便把客人点的那瓶勃艮第酒（Burgundy）径直送到他鼻子跟前。那陌生人立刻一把抓牢，不到喝干最后一滴决不撒手；随后他像晕过去似的瘫进一把扶手椅，几乎动弹不得。
 
-客人们惊讶地看着他越喝越胀，这会儿已经显得又粗又肥、没了形状。另一位的那套飞功似乎也歇了场；他正气喘吁吁、上气不接下气地正要坐下，一眼瞥见对手半死不活地瘫在那里，便冷不防朝他扑去，抡起拳头结结实实地一顿好揍。店主慌忙把他拖开，声言他若再不安分，就把他撵出店门。他们两位若要耍把戏，悉听尊便，只是不许像流氓恶棍似的又吵又打。
+客人们惊讶地看着他越喝越胀，这会儿已经显得又粗又肥、没了形状。另一位的那套飞功似乎也歇了场；他气喘吁吁、上气不接下气地正要坐下，一眼瞥见对手半死不活地瘫在那里，便冷不防朝他扑去，抡起拳头结结实实地一顿好揍。店主慌忙把他拖开，声言他若再不安分，就把他撵出店门。他们两位若要耍把戏，悉听尊便，只是不许像流氓恶棍似的又吵又打。
 
 那位会飞的先生见店主把自己认作把戏匠，心里似乎颇为不快。他申明，自己绝非什么走江湖耍戏法的流浪汉；他从前在某位著名国王驾前当过芭蕾舞大师，如今不过私下里以业余身份操练操练，人称——这也合着他职分的要求——勒热尼（Legénie）。方才他出于正当的义愤，痛恨那边那个可憎的家伙，蹦得略高了些、有失体统，那是他自己的事，与旁人无干。
 
@@ -2003,13 +2077,14 @@ Peregrine heard only the sweet voice of Rose, without understanding the words to
 “Oh, Pepusch!” said Peregrine to himself, “no pure beam of love penetrates thy distempered mind.” In this Peregrine again meant something more than toys and sugarplums.
 
 ===Chinese===
+
 佩雷格林心里翻江倒海，一句“哦，公主！”不知怎么就脱口而出。姑娘惊惶地望着他，他却用最温柔、最忧郁的声调喊出一句：“我最亲爱的小姐！”罗泽红了脸，带着少女的羞怯说：“我父母叫我罗泽；求您也这样叫我吧，亲爱的蒂斯先生，因为我也是承您厚爱的孩子里的一个，我们全家都这样敬重您。”
 
 “罗泽！”佩雷格林心荡神驰地喊出声来。他恨不得一头拜倒在她脚下，好不容易才克制住了自己。
 
 罗泽接着讲述起来——手上还安安静静地做着活计——战乱怎样把她父母拖入了困顿，从那时起她又怎样住在邻村一位姨妈家里，直到几个星期前老太太去世，她才回了家。
 
-佩雷格林只听得见罗泽甜甜的嗓音，话本身倒没有听真切；直到莱默希特走进屋来、热诚地欢迎他，他才完全确信自己是醒着的。不久，主妇也带着孩子们进来了。人的心思和情感原本就交糅得古怪：这会儿佩雷格林纵然欢喜到了云端，却猛然想起，闷闷不乐的佩普施当初怎样指责过他送给自己一家的礼物。他特别欣慰地发现，孩子们没有一个因为他的礼物吃出病来；他们指着一只玻璃柜——玩具们正在里面闪闪发亮——脸上那份骄傲表明，他们把这些礼物当作了稀世的奇珍，当作兴许再不会重现的东西。蓟草精那天心情坏，实在是错怪了。
+佩雷格林只听得见罗泽甜甜的嗓音，话本身倒没有听真切；直到莱默希特走进屋来、热诚地欢迎他，他才完全确信自己是醒着的。不久，主妇也带着孩子们进来了。人的心思和情感原本就交糅得古怪：这会儿佩雷格林纵然欢喜到了云端，却猛然想起，闷闷不乐的佩普施当初怎样指责过他送给这一家的礼物。他特别欣慰地发现，孩子们没有一个因为他的礼物吃出病来；他们指着一只玻璃柜——玩具们正在里面闪闪发亮——脸上那份骄傲表明，他们把这些礼物当作了稀世的奇珍，当作兴许再不会重现的东西。蓟草精那天心情坏，实在是错怪了。
 
 “哦，佩普施！”佩雷格林自语道，“你那片病态的心境里，透不进一缕纯净的爱之光。”佩雷格林这话里指的，又不止是玩具和糖果了。
 
@@ -2111,11 +2186,12 @@ He caught up the little box, which held the magic glass, and was on the point of
 “Hold!” he cried; “hold, most respected friend; do not commit an absurdity. You would sooner annihilate a sun-moat than fling this little indestructible glass but a foot from you, while I am near. For the rest, though you were not aware of it, I was sitting, as usual, in the folds of your neckcloth, when you were at the honest bookbinder’s, and therefore heard and saw all that passed. Just so I have been a party to your present edifying soliloquy, and have learned several things from it. In the first place, you have shown the purity of your mind in all its glory, whence I infer that the decisive moment is fast approaching. Then too I have found that in regard to the microscopic glass, I was in a great error. Believe me, my honoured friend, although I have not the pleasure to be a man, as you are, but only a flea﻿—no simple one, indeed, but a graduate﻿—still I thoroughly understand human beings, amongst whom I so constantly live. Most frequently their actions appear to me very ridiculous, and even childish. Do not take it ill, my friend; I speak it only as Master Flea. You are right. It would be a bad thing, and could not possibly lead to any good, if a man were able to spy thus, without ceremony, into the brains of his neighbours; still to the careless, lively flea this quality of the microscopic glass is not in the least dangerous.
 
 ===Chinese===
+
 “怎么！”佩雷格林自语道，“一个人，竟去读自己弟兄们藏得最深的念头！这件凶多吉少的礼物，难道不会把流浪的犹太人（the Wandering Jew）那可怕的命运带给他吗？那人穿过人生最五光十色的人丛，如同穿过一片荒漠，没有欢乐，没有希望，没有痛苦，只有迟钝的冷漠——那冷漠，正是绝望的*caput mortuum*（死灰）。一次次重新信赖，又一次次被坑得最苦，其结局又怎能不是猜忌、仇恨、妒火、报复心在灵魂里牢牢筑巢，把人性中那点在仁慈与温和的信任里显形的根苗，毁得寸草不留？不，你那张友善的脸、你那套圆滑的话，骗不了我——你，你在心底最深处，也许正藏着一份我全不该受的恨：我仍要把你当朋友，我仍要尽力善待你，我仍要向你敞开我的灵魂，因为这使我快意；哪怕你果然骗了我，那一刻的苦涩，同逝梦的欢愉相比又算得了什么。就连那些真心待你好的真朋友——人心又是多么善变！一场不巧的境遇凑合，一阵由无常机缘生出的不合脾性，难道不会在最亲爱的朋友胸中酿出片刻的仇恨？那枚倒霉的镜片照出念头，猜忌立刻占了心头，我便在无端的怒火里把真朋友一把推开；这毒便这样越蚀越深，一路啃进生命的根，直到我跟一切都闹翻，连跟我自己也闹翻。不；要想同那位能看透人心的永恒之力平起平坐，那是彻头彻尾的渎神——他看得透人心，正因为他是人心的主宰。滚开，滚开，这倒霉的礼物！”
 
 他抓起那只装着魔镜的小盒子，正要使尽全身力气把它往地上摔去，跳蚤大师忽然立在了他的床罩上：他以显微的形体现身，一身闪闪发亮的鳞甲胸铠，一双擦得锃亮的金色长靴，瞧上去英武俊美极了。
 
-“住手！”他喊道，“住手，万分尊敬的朋友；别干荒唐事。只要我在近旁，您要摔的若是这枚小小的、坚不可摧的镜片，那还不如先毁掉一粒映日的浮尘来得容易。此外——虽然您没有觉察——您在忠厚的装订匠家的时候，我照例坐在您领结的褶子里，那里的所见所闻，我一概听了满耳、看了满眼。方才您这篇益人心性的独白，我也同样躬逢其盛，还从中学到了好几样东西。第一，您把您心灵的纯净焕然全然显了出来，由此我断定，那决定性的时刻已迫在眉睫。其次，我还发觉，在显微镜片这件事上，我原本大错特错。请相信我，尊敬的朋友：我虽无幸像您一样生而为人，只是一只跳蚤——诚然不是寻常的跳蚤，而是一位有学位的——可我常年生活在人类中间，对人是透彻了解的。他们的行止，在我眼里大多显得十分可笑，甚至孩子气。别见怪，我的朋友；这话我是以跳蚤大师的身份说的。您说得对：一个人倘若能这样毫不客气地窥探邻人的脑子，那准是件坏事，绝无半点好结果；可是对一只无忧无虑、活泼快活的跳蚤来说，显微镜片的这一特性，却丝毫也不危险。
+“住手！”他喊道，“住手，万分尊敬的朋友；别干荒唐事。只要我在近旁，您要摔的若是这枚小小的、坚不可摧的镜片，那还不如先毁掉一粒映日的浮尘来得容易。此外——虽然您没有觉察——您在忠厚的装订匠家的时候，我照例坐在您领结的褶子里，那里的所见所闻，我一概听了满耳、看了满眼。方才您这篇益人心性的独白，我也同样躬逢其盛，还从中学到了好几样东西。第一，您把您心灵的纯净焕然显露无遗，由此我断定，那决定性的时刻已迫在眉睫。其次，我还发觉，在显微镜片这件事上，我原本大错特错。请相信我，尊敬的朋友：我虽无幸像您一样生而为人，只是一只跳蚤——诚然不是寻常的跳蚤，而是一位有学位的——可我常年生活在人类中间，对人是透彻了解的。他们的行止，在我眼里大多显得十分可笑，甚至孩子气。别见怪，我的朋友；这话我是以跳蚤大师的身份说的。您说得对：一个人倘若能这样毫不客气地窥探邻人的脑子，那准是件坏事，绝无半点好结果；可是对一只无忧无虑、活泼快活的跳蚤来说，显微镜片的这一特性，却丝毫也不危险。
 
 ===Original===
 “Most honoured friend, and as fortune soon will have it, most happy friend﻿—you know that my people are of a reckless, merry disposition, and one might say that they consisted of mere youthful springalds. With this I can, for my part, boast of a peculiar sort of wisdom, which in general is wanting to you children of men﻿—that is, I never do anything out of season. To bite is the principal business of my life, but I always bite in the right time and right place; lay that to your heart, my worthy friend.
@@ -2163,11 +2239,12 @@ At length these words were pronounced by a solemn, hollow voice, that sounded cl
 “*The wonder is fulfilled, the moment is come.*”
 
 ===Chinese===
+
 “还有你们，解剖自然的狂徒们，这个不幸的人儿，竟落到了你们手里——你们竟在郁金香的花瓣里发现她！你们竟拿种种可憎的实验折磨她，凭着孩子气的狂妄，以为靠你们那点可怜的伎俩，就能促成唯有那沉睡的护符之力才能实现的事情。
 
-“还有你，跳蚤大师，就连你，也未曾蒙恩参透这重玄机，因为你清明的目光，当时还没有穿透地腹、望见那枚冻僵的红宝石（carbuncle）的道行。
+“还有你，跳蚤大师，就连你，也未曾蒙恩参透这重玄机，因为你清明的目光，当时还没有穿透地腹、望见那枚冻僵的贵榴石的道行。
 
-“如今，星辰以奇诡的运行彼此交错，可怖的星象，在人类短视的眼光里造出了种种奇妙而不可测的东西。然而仍旧没有一场星辰的交战能唤醒那枚红宝石，因为能够孕育它的那个人心，尚未降生——可是到末了——
+“如今，星辰以奇诡的运行彼此交错，可怖的星象，在人类短视的眼光里造出了种种奇妙而不可测的东西。然而仍旧没有一场星辰的交战能唤醒那枚贵榴石，因为能够孕育它的那个人心，尚未降生——可是到末了——
 
 “*奇事已成，时刻已至。*”
 
@@ -2181,13 +2258,14 @@ Peregrine now found himself on a splendid throne in the rich garments of an Indi
 Peregrine recognized himself; he felt that the carbuncle, rekindled into life, was glowing in his own breast.
 
 ===Chinese===
+
 一道亮闪闪的光在佩雷格林身边摇曳；他从迷乱中醒来——大为惊异——看见跳蚤大师正以显微之躯、却披着一袭华美的衣裳，两只前爪擎着一支熊熊的火把，在房间里上蹿下跳地忙着，嘴里啭出想象得出的最清越的调子。
 
 佩雷格林挣扎着要从睡眠里醒透，忽然间，千万道火光在房间里颤动，不消片刻，整个房间仿佛被一只单独的、炽燃的火球填满了。随后，一阵温煦芬芳的微风拂过那片野焰；野焰很快便熄成了一片最柔和的月光。
 
 佩雷格林发觉自己已端坐在一座华美的宝座上，一身印度君王的锦袍，头上戴着璀璨的宝冠，手里握着象征的莲花权作王笏。宝座矗立在一座大厅中央，大厅大得望不到边际；那一千根柱子，是根根直指苍穹的修长雪松。柱子之间，玫瑰和百般芬芳的花木从深色的叶丛里昂起头来，仿佛渴慕着那从雪松交缠的枝柯间闪现的纯净湛蓝——那湛蓝正以爱恋的目光俯瞰着它们。
 
-佩雷格林认出了自己；他感到，那枚重燃起生命的红宝石，正在他自己胸中灼灼放光。
+佩雷格林认出了自己；他感到，那枚重燃起生命的贵榴石，正在他自己胸中灼灼放光。
 
 ===Original===
 In the farthest background the Genius, Thetel, was labouring to rise into the air, but never was able to reach half the height of the cedars, and fell back again to earth. Here the odious Leech-Prince was crawling with abominable contortions, now blowing himself out, and then again extending himself, and groaning out, all the time, “Gamaheh! Still mine!”
@@ -2199,13 +2277,14 @@ Close upon the steps of the throne Dörtje Elverdink and George Pepusch seemed n
 Peregrine﻿—or, as we may now call him, King Sekakis﻿—flung back the regal mantle that covered his breast, and from within, the carbuncle shot forth dazzling beams, like Heaven’s fire, through the immense hall.
 
 ===Chinese===
+
 在最深远的殿堂尽头，精灵忒特尔正费力地往空中飞升，却怎么也够不到雪松的一半高，一次又一次跌回地上。这边，可憎的水蛭王子正以丑恶的扭曲之态爬行着，一会儿把自己鼓胀起来，一会儿又把自己抻长，嘴里一直呻吟着：“加玛赫！还是我的！”
 
 大厅正中，列文虎克和斯瓦默丹各自坐在一台巨型的显微镜上，做着顶凄苦的鬼脸，互相埋怨地喊道：“你瞧见了吧！这就是天宫图里那个点，那个你参不透含义的点。护符永远地失掉啦！”
 
 紧挨着宝座的台阶，多尔特耶·埃尔弗丁克和乔治·佩普施与其说睡着，不如说正陷在一场深深的昏迷里。
 
-佩雷格林——或者说，如今我们不妨称他塞卡基斯王——把遮住胸口的王袍猛地敞开，红宝石从里面迸射出耀眼的光芒，如天火一般，贯穿了整座浩大的厅堂。
+佩雷格林——或者说，如今我们不妨称他塞卡基斯王——把遮住胸口的王袍猛地敞开，贵榴石从里面迸射出耀眼的光芒，如天火一般，贯穿了整座浩大的厅堂。
 
 ===Original===
 The Genius Thetel again tried to rise, but he fell away with a hollow groan into innumerable colourless flocks, which, driven by the wind, were lost in the bushes.
@@ -2217,11 +2296,12 @@ But Dörtje Elverdink and George Pepusch﻿—or, as we should now call them, Pr
 Peregrine addressed them all with solemnity:
 
 ===Chinese===
+
 精灵忒特尔又一次试图飞升，却随着一声空洞的呻吟，散作无数灰白无色的絮团，被风一卷，没入了灌木丛中。
 
 水蛭王子发出最凄厉的惨叫，蜷缩起来，没入了地中；这时听得大地一声怒吼，仿佛她是不情愿地把那个可憎的逃亡者收进自己怀抱似的。列文虎克和斯瓦默丹则从显微镜上瘫陷进自己身子里；从两人的唉声叹气听得出来，他们正受着一场重罚。
 
-而多尔特耶·埃尔弗丁克和乔治·佩普施——或者说，如今我们该称他们为加玛赫公主和蓟草精泽赫里特——已从昏迷中醒来，跪在了王的面前。他们双眼低垂，仿佛受不住红宝石灼灼的光华。
+而多尔特耶·埃尔弗丁克和乔治·佩普施——或者说，如今我们该称他们为加玛赫公主和蓟草精泽赫里特——已从昏迷中醒来，跪在了王的面前。他们双眼低垂，仿佛受不住贵榴石灼灼的光华。
 
 佩雷格林向他们众人庄严地开口：
 
@@ -2235,13 +2315,14 @@ Peregrine addressed them all with solemnity:
 “Fools! For you the beams of the carbuncle no longer have hope or consolation.”
 
 ===Chinese===
+
 “你，本该以精灵忒特尔的身份去骗人；邪恶的魔鬼拿黏土和羽毛把你捏合而成，所以爱的光辉一照，便把你这空洞的幻影灭了，把你打回了你本来的虚无。
 
-“还有你，嗜血的夜的怪物，你被迫逃离红宝石之火，躲进了大地的怀抱。
+“还有你，嗜血的夜的怪物，你被迫逃离贵榴石之火，躲进了大地的怀抱。
 
 “至于你们，两个可怜的受骗者——不幸的斯瓦默丹，悲惨的列文虎克——你们的一生，是一场无休无止的谬误。你们想究诘自然，却不曾疑到她内在生命的真义。你们狂妄到想钻进她的工场、窥看她的秘密劳作，自以为可以不受惩罚地探看那深处的可畏玄机——那深处，本非人眼所能测。你们的心始终又冷又硬；真正的爱从来没有暖过你们的胸膛。你们自以为怀着虔敬的赞叹在读自然的神圣奇迹，可是你们偏要穷究那些奇迹的构造，一直究到它们最内的核心，这份虔敬之情便被你们亲手毁掉了；你们苦苦追求的那点知识，不过是一个幻影，它骗了你们，就像骗那些刨根问底、多管闲事的孩子一样。
 
-“蠢材们！红宝石的光芒，于你们再没有希望，再没有安慰。”
+“蠢材们！贵榴石的光芒，于你们再没有希望，再没有安慰。”
 
 ===Original===
 “Ha! ha! There is hope, there is consolation; the old one betakes herself to the old ones; there’s love! there’s truth! there’s tenderness! And the old one is now really a queen, and takes her little Swammerdam and her little Leeuwenhoek into her kingdom, and there they are princes, and wind gold thread and silver thread, and do many other useful things.”
@@ -2253,13 +2334,14 @@ During this the Princess Gamaheh and the Thistle, Zeherit, were still kneeling o
 “Yes, beloved pair, the error is past, which disturbed your lives. Come, dear ones, to my breast. The beam of the carbuncle will penetrate your hearts, and you will enjoy the blessedness of Heaven.”
 
 ===Chinese===
+
 “哈！哈！有希望，有安慰；老太婆这就照看老小孩儿们去啦；有爱！有真心！有温柔！老太婆如今当真做了女王，领着她的小斯瓦默丹和她的小列文虎克进了她的王国；在那儿他们是王子，缠金线，绕银线，还做许多别的有用的事。”
 
 说话的正是老阿莉娜，她忽然立在了两位显微镜学家中间，一身奇装，同歌剧中戈尔康达女王的行头几乎一模一样。这时列文虎克和斯瓦默丹已经缩得只有一拃来高；戈尔康达女王把她的一对小木偶安放进两只象牙摇篮，一边摇着哄着，一边给他们唱起来——摇篮曲，摇篮曲，我的宝宝，等等。
 
 这当口，加玛赫公主和蓟草精泽赫里特仍跪在宝座的台阶上。佩雷格林说道：
 
-“是啊，亲爱的一对，搅扰了你们生命的谬误过去了。到我这儿来吧，亲爱的，到我这胸前来。红宝石的光会穿透你们的心，你们将享有天国的至福。”
+“是啊，亲爱的一对，搅扰了你们生命的谬误过去了。到我这儿来吧，亲爱的，到我这胸前来。贵榴石的光会穿透你们的心，你们将享有天国的至福。”
 
 ===Original===
 With a cry of joy and hope, the lovers started up, and Peregrine pressed them strongly to his glowing heart. When he released them, they fell, transported, into each others arms; the corpse-like paleness had vanished from their brows, and the freshness of youth bloomed on their cheeks and sparkled in their eyes.
@@ -2321,11 +2403,12 @@ Rose too seemed to have a foreboding of the wonder; she bent over the poor peris
 “You are quite right,” said Master Flea, who suddenly appeared in his microscopic form on the top of the thistle, “You are quite right, my dear Mr. Peregrine. It is all as you have said, and I have lost my beloved forever.”
 
 ===Chinese===
-正疑惑间，园丁跑来嚷道：他实在不知道该怎么想才好，花园里出了桩怪事。整整一夜，他梦里全是盛放的*Cactus grandiflorus*，直到此刻才明白缘故。他们只管去看看好了！
+
+正疑惑间，园丁跑来嚷道：“他实在不知道该怎么想才好，花园里出了桩怪事。整整一夜，他梦里全是盛放的*Cactus grandiflorus*，直到此刻才明白缘故。他们只管去看看好了！”
 
 佩雷格林和罗泽走进花园。在一圃花丛中央，一株高高的蓟草拔地而起，凋萎的花朵在晨光下低垂着头；一株斑斓的郁金香缠绕在它身上，也已然遭受了一场草木之死。
 
-“哦，我的预感！”佩雷格林喊道，声音因悲伤而颤抖，“哦，我的预感！它没有骗我。红宝石的光芒把我点燃到至高的生命，却把死亡给了你，你这甜蜜的一对，被敌对之力那古怪的不谐和音联结在一起的一对。谜底揭开了：欲望得偿的至高一刻，也正是你们死亡的一刻。”
+“哦，我的预感！”佩雷格林喊道，声音因悲伤而颤抖，“哦，我的预感！它没有骗我。贵榴石的光芒把我点燃到至高的生命，却把死亡给了你，你这甜蜜的一对，被敌对之力那古怪的不谐和音联结在一起的一对。谜底揭开了：欲望得偿的至高一刻，也正是你们死亡的一刻。”
 
 罗泽似乎也对这桩奇事有了预感；她俯身对着那株可怜的、枯萎了的郁金香，洒下一长串泪水。
 

@@ -167,10 +167,10 @@ Seating himself at the table, Hugh spread out the letter, and read it:—
 ===Chinese===
 
 > 「亲爱的戈登，
-> 」上一批阉羊虽然卖到了最高价，但每只只卖了10/-。我认为你更有眼光的做法是把这些羊留一阵子。别听萨顿（Satton）的建议。他通常都是错的，而且在他最自信的时候错得最离谱。
+> 「上一批阉羊虽然卖到了最高价，但每只只卖了10/-。我认为你更有眼光的做法是把这些羊留一阵子。别听萨顿（Satton）的建议。他通常都是错的，而且在他最自信的时候错得最离谱。
 > 「我女儿已经从英格兰到了，马上就要来牧场（station）。我已就此事写信给你母亲。我女儿将全权代表我，所以我希望她能学一点牧场的知识。下周三派车到火车站去接她。
-> 」你忠实的，
-> 「W. G. 格兰特」
+> 「你忠实的，
+> 「W. G. 格兰特。」
 
 ===Original===
 “Wednesday next!” said Hugh, “that letter is three days delayed. Patsy couldn’t cross the river. She’ll be there before we can possibly get down. If no one meets her I wonder if she’ll have pluck enough to get into the coach and come on to Donohoe’s.”
@@ -279,12 +279,12 @@ After Hugh had gone, the old lady sat back in her armchair and read over again h
 ===Chinese===
 
 > 「亲爱的戈登太太：
-> 」我写信给你，是要说一件极要紧的事。塞尔温上校（Colonel Selwyn）去世了，我女儿从英国来了。除了你，我不知道还能托付谁照顾她。我现在上了年纪，老习惯改不了了，这姑娘真是我活下去的全部指望。回想我的一生，我看到自己在哪里犯了傻；或许跟在我身后的那些好运，与其说是命中注定，不如说是运气使然。你丈夫比我精明，可他遭了难，不过我得说我一直警告他别去那个西部的地方。
+> 「我写信给你，是要说一件极要紧的事。塞尔温上校（Colonel Selwyn）去世了，我女儿从英国来了。除了你，我不知道还能托付谁照顾她。我现在上了年纪，老习惯改不了了，这姑娘真是我活下去的全部指望。回想我的一生，我看到自己在哪里犯了傻；或许跟在我身后的那些好运，与其说是命中注定，不如说是运气使然。你丈夫比我精明，可他遭了难，不过我得说我一直警告他别去那个西部的地方。
 > 「你还记得当年我们有两座小宅子的时候吗？我周六从外围牧场骑马过来，和你、安德鲁（Andrew）一起过周日，谈论我们要发的大财？如果那时候遇到你这样的女人，我也许能成为一个更好的人。可事实上，我把自己搞成了一个傻瓜。但那些都已是追悔莫及的往事了。
-> 」现在说说我的女儿。如果你愿意收留她，把她教成像你一样好的女人，或者尽可能接近你，你将赢得我永恒的感激。至于钱的事，我死后她自然会拥有一大笔钱，所以她现在开始学习如何使用它也不为早；因此，我已经给了她全权，可以支取所需的一切费用。我还要告诉你，我打算留给你的儿子们足够的钱，让他们立足社会，他们将有一流的机会出人头地。我正派查理去西部，接管一片地——那些蠢货萨顿公司（Sutton and Co.）劝我预付了钱款，可那个人付不起利息。他要离开一段时间。
+> 「现在说说我的女儿。如果你愿意收留她，把她教成像你一样好的女人，或者尽可能接近你，你将赢得我永恒的感激。至于钱的事，我死后她自然会拥有一大笔钱，所以她现在开始学习如何使用它也不为早；因此，我已经给了她全权，可以支取所需的一切费用。我还要告诉你，我打算留给你的儿子们足够的钱，让他们立足社会，他们将有一流的机会出人头地。我正派查理去西部，接管一片地——那些蠢货萨顿公司（Sutton and Co.）劝我预付了钱款，可那个人付不起利息。他要离开一段时间。
 > 「与此同时，亲爱的戈登太太，看在旧日情分上，对这姑娘尽你所能吧。我想她是在英国式教育下长大的。我没法让她跟我说多少话，这恐怕是我自己的错。等她在你那儿住一阵子，我会到牧场来住一段时间。
-> 」你非常忠实的，
-> 「W. G. 格兰特」
+> 「你非常忠实的，
+> 「W. G. 格兰特。」
 
 ===Original===
 Reading this letter called back the whole panorama of the past—the old days when she and her husband were struggling in the rough, hard, pioneering life, and the blacks were thick round the station; the birth of her children, and the ups and downs of her husband’s fortunes; then the burial of her husband out on the sandhills, and her flight to this haven of rest at Kuryong. Though she had lost interest in things for herself, she felt keenly for her children, and was sick at heart when she thought what this girl, who was to wield such power over them, might turn out to be. But she hoped that Grant’s daughter, whatever else she might be, would at any rate be a genuine, straightforward girl; and filled with this hope, she sat down to answer him:
@@ -300,5 +300,5 @@ Reading this letter called back the whole panorama of the past—the old days wh
 ===Chinese===
 
 > 「亲爱的格兰特先生，」她写道，「来信收到。休已经去接你女儿了，但邮件因河水上涨而延误，他可能赶不到火车站那么早。我会尽我所能照顾她，也谢谢你答应为我的儿子们做的事。她一到我就通知你。我希望你能来牧场住一阵子。对你来说这比待在俱乐部里、没有一个朋友关心你要好得多。如果你什么时候想来住一段时间，希望你立刻告诉我。谨致谢意和良好祝愿。
-> 」你忠实的，
-> 「安妮特·戈登（Annette Gordon）」
+> 「你忠实的，
+> 「安妮特·戈登（Annette Gordon）。」

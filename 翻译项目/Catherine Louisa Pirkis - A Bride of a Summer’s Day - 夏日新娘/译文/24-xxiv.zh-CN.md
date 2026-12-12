@@ -292,9 +292,7 @@ And before Ida had time to recover from her surprise, Juliet had disappeared, an
 
 艾达还没从惊愕中回过神来，朱莉叶已经不见了；克莱夫俯身立在门边，低头望着她的眼睛，说：
 
-「我是最后一次来问我的命运的。你能不能给我五分钟——就五分钟——我别无所求。」
-
----
+「我是最后一次来问我的命运的。你能不能给我五分钟——就五分钟——我别无所求？」
 
 ===Original===
 “Lovers’ hours are long, though seeming short.” Lady Culvers, with a start, awakened from her after-dinner nap, and looked up at the clock on a corner bracket. Its hands pointed to half-past two! That could not possibly be the hour. She rubbed her eyes, doubting their evidence.

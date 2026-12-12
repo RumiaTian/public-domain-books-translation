@@ -7,7 +7,8 @@ Hearing that a Methodist conference was to convene in that State, and being acqu
 
 From her brother she had heard nothing since her father’s death. On his way to the conference, the bishop had an engagement to dedicate a church, near the city of C﻿—﻿—, in North Carolina. Iola was quite willing to stop there a few days, hoping to hear something of Robert Johnson’s mother. Soon after she had seated herself in the cars she was approached by a gentleman, who reached out his hand to her, and greeted her with great cordiality. Iola looked up, and recognized him immediately as one of her last patients at the hospital. It was none other than Robert Johnson.
 ===Chinese===
-把奴隶制扯断的骨肉纽带重新接续起来，把四散飘零的家人残枝聚拢到一处，成了罗伯特热切的人生志向。伊奥拉满心期盼罗伯特就是自己母亲的弟弟；得知在“她”自己的寻访路上并非孤身一人，她很是欢喜。她已向四面八方发出了寻访的信函，从收到的几封回信里，她渐渐生出一丝指望：母亲或许就活在佐治亚的某个地方。
+
+把奴隶制扯断的骨肉纽带重新接续起来，把四散飘零的家人残枝聚拢到一处，成了罗伯特热切的人生志向。伊奥拉满心期盼罗伯特就是自己母亲的哥哥；得知在“她”自己的寻访路上并非孤身一人，她很是欢喜。她已向四面八方发出了寻访的信函，从收到的几封回信里，她渐渐生出一丝指望：母亲或许就活在佐治亚的某个地方。
 
 她听说卫理公会年会要在那个州召开，又与那个教区的主教相熟，便安排好随他同行。她盼望能借那些从全州各地聚来的牧师之口，打听到母亲的一点音讯。
 
@@ -24,15 +25,17 @@ From her brother she had heard nothing since her father’s death. On his way to
 
 “To stop for awhile in C﻿—﻿—,” said Robert, “and gather all the information possible from those who sold and bought my mother. I intend to leave no stone unturned in searching for her.”
 ===Chinese===
+
 “遇见您真是太好了，”他说。“我正要上 C—— 城去寻我的母亲。我想去见一见最后卖掉她的那个人，要是可能的话，再打听出她被带走的去向。”
 
-“而我，”伊奥拉说，“寻找的却是‘我’的母亲。我深信，等我们找到了各自寻找的人，就会发觉彼此原是至亲。妈妈在我们离散之前说过，她的弟弟额角上有一块红记。我若能亲眼见到那块红记，便可以确信，我的母亲就是您的姐姐。”
+“而我，”伊奥拉说，“寻找的却是‘我’的母亲。我深信，等我们找到了各自寻找的人，就会发觉彼此原是至亲。妈妈在我们离散之前说过，她的哥哥额角上有一块红记。我若能亲眼见到那块红记，便可以确信，我的母亲就是您的妹妹。”
 
 “那么，”罗伯特说，“我就能给您这份确据。”他笑吟吟地掀起额角上的头发——那儿有一大块红记。
 
 “这下我确信了！”伊奥拉喊道，一双满含希望与自信的眼睛定定地望着罗伯特。“啊，我真高兴，可以毫不迟疑地请您与我携手，一同继续寻访。您打算怎么做？”
 
 “先在 C—— 城盘桓一阵，”罗伯特说，“从买卖过我母亲的那些人嘴里，把能问到的消息统统搜集起来。寻她的事，我打算千方百计，不把她寻到决不罢休。”
+
 ===Original===
 “Oh, I *do* hope that you will succeed. I expect to stop over there a few days, and I shall be so glad if, before I leave, I hear your search has been crowned with success, or, a least, that you have been put on the right track. Although I was born and raised in the midst of slavery, I had not the least idea of its barbarous selfishness till I was forced to pass through it. But we lived so much alone I had no opportunity to study it, except on our own plantation. My father and mother were very kind to their slaves. But it was slavery, all the same, and I hate it, root and branch.”
 
@@ -42,13 +45,14 @@ Just then the conductor called out the station.
 
 “I don’t know,” replied Iola. “I expect that friends will be here to meet us. Bishop B﻿—﻿—, permit me to introduce you to Mr. Robert Johnson, whom I have every reason to believe is my mother’s brother. Like myself, he is engaged in hunting up his lost relatives.”
 ===Chinese===
+
 “啊，我真心盼望您马到成功。我打算在那儿停留几天，要是在我动身之前，能听到您的寻访大功告成，或者至少已经寻对了路子，那我就太高兴了。我虽是生在奴隶制之中、长在奴隶制之中，可直到被迫亲身经历它之前，我对它那种野蛮的自私毫无概念。只是我们家的日子过得太孤单了，除了自家的种植园，我没有机会见识它的别的面目。我的父母待他们的奴隶都很仁厚。可那终究还是奴隶制，我对它连根带枝地恨透了。”
 
 正在这时，列车员报出了站名。
 
 “我们到站了，”罗伯特说。“我要去看看约翰逊太太，再寻访几位旧日的相识。您在哪儿落脚？”
 
-“我还不知道，”伊奥拉答道。“我想会有朋友来接我们。B—— 主教，请允许我向您介绍罗伯特·约翰逊先生——我有充分的理由相信，他就是我母亲的弟弟。他和我一样，也在寻访自己失散的亲人。”
+“我还不知道，”伊奥拉答道。“我想会有朋友来接我们。B—— 主教，请允许我向您介绍罗伯特·约翰逊先生——我有充分的理由相信，他就是我母亲的哥哥。他和我一样，也在寻访自己失散的亲人。”
 
 ===Original===
 “And I,” said Robert, “am very much pleased to know that we are not without favorable clues.”
@@ -82,15 +86,17 @@ Quickly he trod the old familiar streets which led to his former home. He found 
 
 “I hope that you may find them.”
 ===Chinese===
-“唉，罗比，”她说，“我从前还以为，你准是最后一个才会离开我的人呢。你知道，我从没亏待过你，你要什么，我就给什么。人家都说我把你惯坏了。我还当你的日子有多长，你就多快活。每回听说别人家的仆人跑了，我总对自己说：‘我的博比信得过；他会陪着我到最后一刻。’可那一回，我是自欺欺人了。北佬的兵刚一露面，你一声不吭就撇下我走了。那天早晨我下厨房问琳达：‘罗伯特呢？他怎么还不摆桌子？’她说，‘打头天晚上起就没见着你’。我想你兴许是病了，就去瞧，可你不在房里。起初我简直不能相信你走了。我待你不是一向很好吗？”
+
+“唉，罗比，”她说，“我从前还以为，你准是最后一个才会离开我的人呢。你知道，我从没亏待过你，你要什么，我就给什么。人家都说我把你惯坏了。我还当你的日子有多长，你就多快活。每回听说别人家的仆人跑了，我总对自己说：‘我的鲍勃信得过；他会陪着我到最后一刻。’可那一回，我是自欺欺人了。北佬的兵刚一露面，你一声不吭就撇下我走了。那天早晨我下厨房问琳达：‘罗伯特呢？他怎么还不摆桌子？’她说，‘打头天晚上起就没见着你’。我想你兴许是病了，就去瞧，可你不在房里。起初我简直不能相信你走了。我待你不是一向很好吗？”
 
 “唉，南希小姐，”罗伯特答道；“您是好，可自由更好。”
 
 “是啊，”她若有所思地说，“换了是我，怕也会这么办。不过罗比，起初那阵子我心里实在不好受。好在没多久我就明白，左邻右舍谁家不曾经历这一遭呢。可如今都过去了。过去的事，就让它过去吧。你现在做什么营生？住在哪儿？”
 
-“我住在 P—— 城，在那儿开了一家五金行。只是眼下，我正在寻访我的母亲和姐姐。”
+“我住在 P—— 城，在那儿开了一家五金行。只是眼下，我正在寻访我的母亲和妹妹。”
 
 “盼你能找到他们。”
+
 ===Original===
 “How long,” asked Robert, “do you think it has been since they left here?”
 
@@ -132,7 +138,8 @@ On the porch sat an elderly woman, darning stockings, the very embodiment of con
 
 “I don’t know. I specs its some big city, somewhar. But yer looks jis’ splendid. Yer looks good ’nuff ter kiss.”
 ===Chinese===
-门廊上坐着一位上了年纪的妇人，正在织补长袜，活脱脱是知足与和气的化身。罗伯特探询地望着她。她一见他，几乎立刻叫了起来：“俺敢拿命赌，那是罗伯特！你瞧，宝贝，你打哪儿来的呀？要说那不是南希小姐家的鲍勃，俺就把脑袋砍下来给你当砧板！你不就是俺们的博比吗？保准没错。”
+
+门廊上坐着一位上了年纪的妇人，正在织补长袜，活脱脱是知足与和气的化身。罗伯特探询地望着她。她一见他，几乎立刻叫了起来：“俺敢拿命赌，那是罗伯特！你瞧，宝贝，你打哪儿来的呀？要说那不是南希小姐家的鲍勃，俺就把脑袋砍下来给你当砧板！你不就是俺们的鲍勃吗？保准没错。”
 
 “当然是我，”罗伯特应道。“不是我又能是谁。您是怎么认出我来的？”
 
@@ -141,6 +148,7 @@ On the porch sat an elderly woman, darning stockings, the very embodiment of con
 “在欧洲？琳达大婶，那是什么地方？”
 
 “俺不晓得。俺琢磨着，那是个顶大的城，在哪块儿就不知道了。可你瞧着真体面。瞧着就叫人想亲一口。”
+
 ===Original===
 “Oh, Aunt Linda, don’t say that. You make me blush.”
 
@@ -224,9 +232,10 @@ On the porch sat an elderly woman, darning stockings, the very embodiment of con
 
 “I met her first,” said Robert, “at the hospital here, when our poor Tom was dying; and when I was wounded at Five Forks she attended me in the field hospital there. She was just as good as gold.”
 ===Chinese===
+
 “唉，俺想叫你见见俺们老头子，聊聊老年间的事。你就不能上俺家来住？还是嫌俺这房子不够气派？”
 
-“好的，谢谢您；只是城里有一位年轻小姐，我想是我的外甥女——我姐姐的女儿——我想尽量陪着她。”
+“好的，谢谢您；只是城里有一位年轻小姐，我想是我的外甥女——我妹妹的女儿——我想尽量陪着她。”
 
 “你的外甥女！你打哪儿冒出个外甥女来？”
 
@@ -243,11 +252,13 @@ On the porch sat an elderly woman, darning stockings, the very embodiment of con
 
 “Well, I’se got lots an’ gobs ter tell yer. I’se kep’ track ob dem all. Aunt Katie died an’ went ter hebben in a blaze ob glory. Uncle Dan’el stayed on de place till Marse Robert com’d back. When de war war ober he war smashed all ter pieces. I did pity him from de bottom ob my heart. When he went ter de war he looked so brave an’ han’some; an’ wen he com’d back he looked orful. ’Fore he went he gib Uncle Dan’el a bag full ob money ter take kere ob. ’An wen he com’d back Uncle Dan’el gibed him ebery cent ob it. It warn’t ebery white pusson he could hab trusted wid it. ’Cause yer know, Bobby, money’s a mighty temptin’ thing. Dey tells me dat Marster Robert los’ a heap ob property by de war; but Marse Robert war always mighty good ter Uncle Dan’el and Aunt Katie. He war wid her wen she war dyin’ an’ she got holt his han’ an’ made him promise dat he would meet her in glory. I neber seed anybody so happy in my life. She singed an’ prayed ter de last. I tell you dis ole time religion is good ’nuff fer me. Mr. Robert didn’t stay yere long arter her, but I beliebs he went all right. But ’fore he went he looked out fer Uncle Dan’el. Did you see dat nice little cabin down dere wid de green shutters an’ nice little garden in front? Well, ’fore Marse Robert died he gib Uncle Dan’el dat place, an’ Miss Mary and de chillen looks arter him yet; an’ he libs jis’ as snug as a bug in a rug. I’se gwine ter axe him ter take supper wid you. He’ll be powerful glad ter see you.”
 ===Chinese===
+
 “嗬，可不是嘛！只要那孩子不嫌俺们寒碜，你就带她来见见俺。俺家是穷，可俺们干净，俺也没忘了怎么整治出一桌好饭来。俺还想痛痛快快聊聊俺们那些一块儿当差的老伙计呢。”
 
 “是啊，我也想，”罗伯特说，“听听丹尼尔大叔、金妮，还有本·滕纳尔大叔（Uncle Ben Tunnel）的近况。”
 
-“唉，俺有一大筐话要跟你讲。他们的事儿，俺个个都记着呢。凯蒂大婶（Aunt Katie）死了，裹着一团荣耀的光焰升了天。丹尼尔大叔在庄园上一直守到罗伯特少爷回来。仗打完他回来的时候，整个人都垮了。俺打心眼里可怜他。他出征的时候多威武、多体面；回来的时候那模样，惨得没法瞧。走之前，他交给丹尼尔大叔一袋子钱，托他保管。等他回来，丹尼尔大叔一个子儿不少地都还给了他。这钱可不是随便哪个白人都信得过的。你知道的，博比，钱这东西，顶能撩动人的心。听人说，罗伯特少爷打这场仗里折了好些家产；可罗伯特少爷待丹尼尔大叔和凯蒂大婶一向好得很。她咽气的时候他守在跟前，她攥住他的手，要他应许日后在荣耀里与她相见。俺这辈子再没见过那么喜乐的人。她唱着、祷告着，直到最后一口气。俺跟你说，这种老派的信仰，对俺就尽够好了。罗伯特先生在她之后没在这儿待多久，可俺信他走得不差。临走之前，他把丹尼尔大叔安顿好了。你瞧见下边那座绿百叶窗、门前带个小花园的漂亮小木屋没有？喏，罗伯特少爷临死之前，把那地方给了丹尼尔大叔，如今玛丽小姐和孩子们还照看着他呢；他过得呀，就像钻在绒毯里的小虫子一样舒坦。俺打算去请他来陪你吃晚饭。他见了你，保管乐坏了。”
+“唉，俺有一大筐话要跟你讲。他们的事儿，俺个个都记着呢。凯蒂大婶（Aunt Katie）死了，裹着一团荣耀的光焰升了天。丹尼尔大叔在庄园上一直守到罗伯特少爷回来。仗打完他回来的时候，整个人都垮了。俺打心眼里可怜他。他出征的时候多威武、多体面；回来的时候那模样，惨得没法瞧。走之前，他交给丹尼尔大叔一袋子钱，托他保管。等他回来，丹尼尔大叔一个子儿不少地都还给了他。这钱可不是随便哪个白人都信得过的。你知道的，鲍勃，钱这东西，顶能撩动人的心。听人说，罗伯特少爷打这场仗里折了好些家产；可罗伯特少爷待丹尼尔大叔和凯蒂大婶一向好得很。她咽气的时候他守在跟前，她攥住他的手，要他应许日后在荣耀里与她相见。俺这辈子再没见过那么喜乐的人。她唱着、祷告着，直到最后一口气。俺跟你说，这种老派的信仰，对俺就尽够好了。罗伯特先生在她之后没在这儿待多久，可俺信他走得不差。临走之前，他把丹尼尔大叔安顿好了。你瞧见下边那座绿百叶窗、门前带个小花园的漂亮小木屋没有？喏，罗伯特少爷临死之前，把那地方给了丹尼尔大叔，如今玛丽小姐和孩子们还照看着他呢；他过得呀，就像钻在绒毯里的小虫子一样舒坦。俺打算去请他来陪你吃晚饭。他见了你，保管乐坏了。”
+
 ===Original===
 “Do you ever go to see old Miss?” asked Robert.
 
@@ -255,16 +266,19 @@ On the porch sat an elderly woman, darning stockings, the very embodiment of con
 
 “That’s so,” assented Robert.
 ===Chinese===
+
 “您还常去看老女主人吗？”罗伯特问。
 
-“哦，去；俺隔三差五就去一趟。可她是彻底败落啦。老约翰逊把自个儿给灌死了。俺活了这辈子，就没见过比他更能灌的酒缸。嗐，那个人哪，凡是手能够得着的东西，他都喝了个精光。有时候他还挨家挨户，想跟穷苦的有色人借钱呢。那可怜虫那样糟践自个儿，真是惨呐。可全是酒闹的。俺告诉你，博比，酒这东西一旦骑到你头上，可了不得。你顶好离它远远的。”
+“哦，去；俺隔三差五就去一趟。可她是彻底败落啦。老约翰逊把自个儿给灌死了。俺活了这辈子，就没见过比他更能灌的酒缸。嗐，那个人哪，凡是手能够得着的东西，他都喝了个精光。有时候他还挨家挨户，想跟穷苦的有色人借钱呢。那可怜虫那样糟践自个儿，真是惨呐。可全是酒闹的。俺告诉你，鲍勃，酒这东西一旦骑到你头上，可了不得。你顶好离它远远的。”
 
 “说的是，”罗伯特附和道。
 
 ===Original===
 “I know’d Miss Nancy’s fadder and mudder. Dey war mighty rich. Some ob de real big bugs. Marse Jim used to know dem, an’ come ober ter de plantation, an’ eat an’ drink wen he got ready, an’ stay as long as he choose. Ole Cousins used to have wine at dere table ebery day, an’ Marse Jim war mighty fon’ ob dat wine, an’ sometimes he would drink till he got quite boozy. Ole Cousins liked him bery well, till he foun’ out he wanted his darter, an’ den he didn’t want him fer rags nor patches. But Miss Nancy war mighty headstrong, an’ allers liked to hab her own way; an’ dis time she got it. But didn’t she step her foot inter it? Ole Johnson war mighty han’some, but when dat war said all war said. She run’d off an’ got married, but wen she got down she war too spunkey to axe her pa for anything. Wen you war wid her, yer know she only took big bugs. But wen de war com’d ’roun’ it tore her all ter pieces, an’ now she’s as pore as Job’s turkey. I feel’s right sorry fer her. Well, Robby, things is turned ’roun’ mighty quare. Ole Mistus war up den, an’ I war down; now, she’s down, an’ I’se up. But I pities her, ’cause she warn’t so bad arter all. De wuss thing she eber did war ta sell your mudder, an’ she wouldn’t hab done dat but she snatched de whip out ob her han’ an gib her a lickin’. Now I belieb in my heart she war ’fraid ob your mudder arter dat. But we women had ter keep ’em from whippin’ us, er dey’d all de time been libin’ on our bones. She had no man ter whip us ’cept dat ole drunken husband ob hern, an’ he war allers too drunk ter whip hisself. He jis’ wandered off, an’ I reckon he died in somebody’s pore-house. He warn’t no ’count nohow you fix it. Weneber I goes to town I carries her some garden sass, er a little milk an’ butter. An’ she’s mighty glad ter git it. I ain’t got nothin’ agin her. She neber struck me a lick in her life, an’ I belieb in praising de bridge dat carries me ober. Dem Yankees set me free, an’ I thinks a powerful heap ob dem. But it does rile me ter see dese mean white men comin’ down yere an’ settin’ up dere grog-shops, tryin’ to fedder dere nests sellin’ licker to pore culled people. Deys de bery kine ob men dat used ter keep dorgs to ketch de runaways. I’d be chokin’ fer a drink ’fore I’d eber spen’ a cent wid dem, a spreadin’ dere traps to git de black folks’ money. You jis’ go down town ’fore sun up to-morrer mornin’ an’ you see ef dey don’t hab dem bars open to sell dere drams to dem hard workin’ culled people ’fore dey goes ter work. I thinks some niggers is mighty big fools.”
 ===Chinese===
-“俺认得南希小姐的爹娘。他们阔得很，都是有头有脸的大人物。吉姆少爷从前跟他们相熟，常到种植园来，想什么时候吃就什么时候吃，想什么时候喝就什么时候喝，爱待多久待多久。老卡辛斯（Cousins）家天天饭桌上摆着葡萄酒，吉姆少爷顶贪那口酒，有时候喝得醉醺醺的。老卡辛斯起先挺喜欢他，等发觉他打自家女儿的主意，就连块破布烂片也不肯给他了。可南希小姐犟得很，从来都要由着自个儿的性子；这一回她还真由成了。可她这不是一脚踩进泥坑里去了吗？老约翰逊当年俊是俊，可除了俊也就说不出别的了。她私奔着嫁了，可等日子落下来，她又死要面子，不肯朝她爹开口要一个钱。想当年你在她手下的时候，你知道的，她只跟有头有脸的大人物往来。可战争一转到这儿，就把她整个儿扯碎了，如今她穷得活像约伯家那只火鸡。俺心里着实替她难过。唉，罗比，世道真是怪得很。从前老女主人在上头，俺在底下；如今她下来了，俺上去了。可俺还是可怜她，她到底不算坏。她这辈子干的最坏的一件事，就是把你的妈妈卖了；要不是你的妈妈从她手里夺过鞭子、反倒抽了她一顿，她也不至于那么干。俺打心眼里相信，打那以后她就怕你的妈妈了。可俺们女人家总得不叫他们鞭打，不然他们就成天骑在俺们骨头上过活了。她家里没有一个男人可以替她鞭打俺们，除了她那个喝醉酒的老丈夫，可他又成天醉得连自个儿都抽不动。他就是那么游荡出去的，俺琢磨他死在哪家的济贫院里了。横竖他就是个不中用的货。俺每回进城，总给她捎点儿自家园子的菜蔬，要么一点儿牛奶黄油。她得了这些东西，高兴得很。俺跟她没仇没怨。她这辈子没抽过俺一鞭子，俺信“驮俺过河的桥，俺就得夸它”这个理儿。是北佬们给了俺自由，俺心里顶顶感念他们。可一瞧见这些下作的白人男人跑到俺们这地方来，开起一个个烧酒店，卖烈酒给穷苦的有色人、往自个儿窝里搂羽毛，俺这气就不打一处来。他们就是从前养狗抓逃奴的那号人。俺宁可渴得嗓子冒烟，也绝不掏一个子儿给他们，去上他们那些圈套的当，叫他们把黑人的钱捞走。你明儿天亮前下城里去瞧瞧，看他们是不是不等卖力气的有色人上工，就先把柜台支起来、一杯杯烧酒卖给他们。俺看有些黑鬼就是天大的傻瓜。”
+
+“俺认得南希小姐的爹娘。他们阔得很，都是有头有脸的大人物。吉姆少爷从前跟他们相熟，常到种植园来，想什么时候吃就什么时候吃，想什么时候喝就什么时候喝，爱待多久待多久。老卡辛斯（Cousins）家天天饭桌上摆着葡萄酒，吉姆少爷顶贪那口酒，有时候喝得醉醺醺的。老卡辛斯起先挺喜欢他，等发觉他打自家女儿的主意，就连块破布烂片也不肯给他了。可南希小姐犟得很，从来都要由着自个儿的性子；这一回她还真由成了。可她这不是一脚踩进泥坑里去了吗？老约翰逊当年俊是俊，可除了俊也就说不出别的了。她私奔着嫁了，可等日子落下来，她又死要面子，不肯朝她爹开口要一个钱。想当年你在她手下的时候，你知道的，她只跟有头有脸的大人物往来。可战争一转到这儿，就把她整个儿扯碎了，如今她穷得活像约伯家那只火鸡。俺心里着实替她难过。唉，罗比，世道真是怪得很。从前老女主人在上头，俺在底下；如今她下来了，俺上去了。可俺还是可怜她，她到底不算坏。她这辈子干的最坏的一件事，就是把你的妈妈卖了；要不是你的妈妈从她手里夺过鞭子、反倒抽了她一顿，她也不至于那么干。俺打心眼里相信，打那以后她就怕你的妈妈了。可俺们女人家总得不叫他们鞭打，不然他们就成天骑在俺们骨头上过活了。她家里没有一个男人可以替她鞭打俺们，除了她那个喝醉酒的老丈夫，可他又成天醉得连自个儿都抽不动。他就是那么游荡出去的，俺琢磨他死在哪家的济贫院里了。横竖他就是个不中用的货。俺每回进城，总给她捎点儿自家园子的菜蔬，要么一点儿牛奶黄油。她得了这些东西，高兴得很。俺跟她没仇没怨。她这辈子没抽过俺一鞭子，俺信‘驮俺过河的桥，俺就得夸它’这个理儿。是北佬们给了俺自由，俺心里顶顶感念他们。可一瞧见这些下作的白人男人跑到俺们这地方来，开起一个个烧酒店，卖烈酒给穷苦的有色人、往自个儿窝里搂羽毛，俺这气就不打一处来。他们就是从前养狗抓逃奴的那号人。俺宁可渴得嗓子冒烟，也绝不掏一个子儿给他们，去上他们那些圈套的当，叫他们把黑人的钱捞走。你明儿天亮前下城里去瞧瞧，看他们是不是不等卖力气的有色人上工，就先把柜台支起来、一杯杯烧酒卖给他们。俺看有些黑鬼就是天大的傻瓜。”
+
 ===Original===
 “Oh, Aunt Linda, don’t run down your race. Leave that for the white people.”
 
@@ -289,11 +303,13 @@ On the porch sat an elderly woman, darning stockings, the very embodiment of con
 
 “Don’t your preachers do that?” asked Robert.
 ===Chinese===
+
 “我们的人说这背后有猫腻，”罗伯特说，“我只盼他们能看清摆在眼前的猫腻——那猫腻可不止是白糟蹋钱，还叫他们自己和一家老小，穷得没有必要地穷，无知得没有必要地无知。”
 
-“唉，博比，俺琢磨，要不是那害人的酒，俺们没准真能撑起一个民族来。罗比，俺索性告诉你俺盼什么吧：俺盼有个精明强干的活人上俺们这地方来，给这些人把事理讲讲明白。俺说的不是政客，是一个能教这些人怎么拉扯儿女的人——教俺们的闺女守住清白，教俺们的儿子别往酒馆里、赌窟里钻。”
+“唉，鲍勃，俺琢磨，要不是那害人的酒，俺们没准真能撑起一个民族来。罗比，俺索性告诉你俺盼什么吧：俺盼有个精明强干的活人上俺们这地方来，给这些人把事理讲讲明白。俺说的不是政客，是一个能教这些人怎么拉扯儿女的人——教俺们的闺女守住清白，教俺们的儿子别往酒馆里、赌窟里钻。”
 
 “你们的传道人不做这些吗？”罗伯特问。
+
 ===Original===
 “Well, some ob dem does, an’ some ob dem doesn’t. An’ wen dey preaches, I want dem to practice wat dey preach. Some ob dem says dey’s called, but I jis’ thinks laziness called some ob dem. An’ I thinks since freedom come deres some mighty pore sticks set up for preachers. Now dere’s John Anderson, Tom’s brudder; you ’member Tom.”
 
@@ -359,6 +375,7 @@ There was a faint quiver of indignation in Aunt Linda’s voice, as she replied:
 
 “Oh, chile, yer mus’ be shore ’bout dat. I don’t want yer to ride hope’s hoss down to torment. Now be shore an’ come to-morrer an’ bring dat young lady, an’ take supper wid me. I’se all on nettles to see dat chile.”
 ===Chinese===
+
 “你不想要你的自由吗？俺可想牢牢踩住俺这双自由的脚哩。哈利路亚！不过罗比，那个大会你死活也得去。”
 
 “我怎么去呢？”罗伯特问。
@@ -367,4 +384,4 @@ There was a faint quiver of indignation in Aunt Linda’s voice, as she replied:
 
 “啊，但愿没有，”罗伯特答道。
 
-“哦，孩子，这件事你可千万要拿得稳。俺可不想叫你骑着“指望”这匹马，一路骑到地狱里去。明儿千万来，把那位年轻小姐带来，在俺家吃晚饭。俺这心里跟坐在针毡上似的，就等着见那孩子。”
+“哦，孩子，这件事你可千万要拿得稳。俺可不想叫你骑着‘指望’这匹马，一路骑到地狱里去。明儿千万来，把那位年轻小姐带来，在俺家吃晚饭。俺这心里跟坐在针毡上似的，就等着见那孩子。”

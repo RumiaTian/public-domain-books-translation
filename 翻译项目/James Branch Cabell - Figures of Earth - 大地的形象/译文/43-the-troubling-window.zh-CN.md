@@ -152,7 +152,8 @@ But tonight Dame Niafer was fretted, because the pastrycook was young Ruric’s 
 Then she told him all about her second waiting-woman, while Manuel said, “Yes,” and “I never heard the like,” and “You were perfectly right, my dear,” and so on, and all the while appeared to be thinking about something else in the back of his mind.
 
 ===Chinese===
-「说来容易——这可正是男人才说得出的话。哎呀，曼努埃尔，你总该如何道，这么一来，掌肉的厨子，还有管家，也都要跟着多讨，那就没完没了啦。」
+
+「说来容易——这可正是男人才说得出的话。哎呀，曼努埃尔，你总该知道，这么一来，掌肉的厨子，还有管家，也都要跟着多讨，那就没完没了啦。」
 
 「可是，亲爱的，那小子满口疯癫的渎神之言，还抡着一把大号角柄刀要割我的喉咙呢。」
 

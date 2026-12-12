@@ -18,8 +18,6 @@ As nearly as I can recollect then, his statement was as follows:
 
 那么，就我所能记起的，他的陈述如下：
 
----
-
 ===Original===
 After the fatal battle of the Boyne, I came up in disguise to Dublin, as did many in a like situation, regarding the capital as furnishing at once a good central position of observation, and as secure a lurking-place as I cared to find.
 
@@ -36,7 +34,7 @@ Some said that the king still lay in Ireland; others, that he had crossed over t
 
 我不肯让自己相信，我那位王上所图的大业，竟已到了它实际那般山穷水尽的地步；我蛰居寓所不出——那不过是奥登拱门（Audoen's Arch）近旁一条小巷里、一幢又小又暗的屋子的阁楼——整日整夜地盘算着如何举事：如何唤起乡野、如何把溃军散落的残部重新收拢。这些计划，您得承认，对像我这种大白天都不敢轻易露面的穷光蛋而言，确是壮阔得可以了。
 
-不过我想，我倒不必太为自身安危担忧；城中人心思动，皆系于国事，又沉溺于私下的纵情作乐——彼时那种荒淫放浪，在我我国还从未有过；盖因皇帝从帝国四面八方、乃至荷兰大部，把所有最放荡、最亡命的冒险之徒，凡是肯拿性命做赌注的，都搜罗到了一处。于是，那些想找地方躲一躲的人，其行藏来历反倒少有人细细查究。
+不过我想，我倒不必太为自身安危担忧；城中人心思动，皆系于国事，又沉溺于私下的纵情作乐——彼时那种荒淫放浪，在我国还从未有过；盖因从帝国四面八方、乃至荷兰大部，将所有最放荡、最亡命、肯拿性命做赌注的冒险之徒，都搜罗到了一处。于是，那些想找地方躲一躲的人，其行藏来历反倒少有人细细查究。
 
 詹姆斯王及其党羽的动向，我时常有所耳闻，却从无一桩确凿。
 
@@ -104,7 +102,7 @@ I looked then steadily at the fellow, and, in a voice of much confidence, I said
 
 我遂定睛盯住那汉子，以极从容的声气说道：
 
-"我既非天主教徒，也非保王党，更不姓菲茨杰拉德——倒许是位比许多嗓门喊得更响的人更地道的清教徒（Protestant）呢。"
+"我既非天主教徒，也非保王党，更不姓菲茨杰拉德——倒许是位比许多嗓门喊得更响的人更地道的新教徒（Protestant）呢。"
 
 "那你就喝这老实人的祝酒，"他说，"愿教皇永堕地狱，愿东躲西藏的吉米（Jimmy）和他那帮临阵脱逃的狐群狗党永遭倾覆。"
 
@@ -294,7 +292,7 @@ At this door my conductor stopped, and tapping gently at it, it was opened by a 
 He spoke with my guide, and to my no small satisfaction, in French, which convinced me that he was one of the soldiers whom Louis had sent to support our king, and who were said to have arrived in Limerick, though, as I observed above, not with truth.
 
 ===Chinese===
-我转身面向那两个钳住我的汉子，用他们自家的语言，逐一问他们"为何扣住我？"又补一句，"我不过是个穷货郎，你们也看见了。我既无线、也无值钱之物，值得你们为着那些来害我。你们若想要，我这货包、连同里头一应物事，尽可拿去——只是莫伤我。"
+我转身面向那两个钳住我的汉子，用他们自家的语言，逐一问他们"为何扣住我？"又补一句，"我不过是个穷货郎，你们也看见了。我既无钱、也无值钱之物，值得你们为着那些来害我。你们若想要，我这货包、连同里头一应物事，尽可拿去——只是莫伤我。"
 
 这些话，他们全无应答，只凶神恶煞地叫我闭嘴。
 
@@ -656,7 +654,7 @@ I cannot say how long I continued in a state of torpor; but at length, having sl
 
 "护住文书！"上尉大喝；几乎就在这一瞬，一记卡宾枪枪托砸下，我便直挺挺、人事不省地栽倒在地板上。
 
-我说不清自己在这种麻木状态里熬了多久；终于，我缓缓苏醒过来，发觉自己被牢牢地铸住双手，躺在一间小屋的地板上；那屋的一面墙上有一道狭狭的射箭孔，傍晚的日光正从孔里照进来。我又冷又湿，浑身浸在血里——血从我头上的伤口大量淌出。我强一使劲，甩脱尚笼罩着我的、令人作呕的昏沉，浑身虚软、头晕目眩，忍着痛、咬着牙，勉力站了起来。
+我说不清自己在这种麻木状态里熬了多久；终于，我缓缓苏醒过来，发觉自己被牢牢地铐住双手，躺在一间小屋的地板上；那屋的一面墙上有一道狭狭的射箭孔，傍晚的日光正从孔里照进来。我又冷又湿，浑身浸在血里——血从我头上的伤口大量淌出。我强一使劲，甩脱尚笼罩着我的、令人作呕的昏沉，浑身虚软、头晕目眩，忍着痛、咬着牙，勉力站了起来。
 
 ===Original===
 The chamber, or rather cell, in which I stood was about eight feet square, and of a height very disproportioned to its other dimensions; its altitude from the floor to the ceiling being not less than twelve or fourteen feet. A narrow slit placed high in the wall admitted a scanty light, but sufficient to assure me that my prison contained nothing to render the sojourn of its tenant a whit less comfortless than my worst enemy could have wished.
@@ -776,7 +774,7 @@ I could not see how this announcement affected the person to whom it was address
 
 "侄儿，侄儿，"奥利弗上尉道，"你误解了那命令的要旨。命我等以公道宽厚之礼安抚乡民，却不许奸细叛贼逍遥法外。这一封包颇有几分要紧，虽则其内有些去处，我也看不大明白。这送件人乔装潜行到此，这副乔装、连同他现身此间的种种光景，已足以坐实他奸细之名。"
 
-此处一停；过了几分钟，那年长的——不，那年少的军官说道：
+此处一停；过了几分钟，那年少的军官说道：
 
 "奸细二字，未免太重，伯父；然而也有可能——不，多半如此——这可怜虫不过是想把所托之物安然送到地头罢了。啐！您把他吊起来、在桥和磨坊坝之间浸上十来分钟，也就罚得够了。"
 
@@ -784,7 +782,7 @@ I could not see how this announcement affected the person to whom it was address
 
 我看不见这番话对那位受语之人有何影响——他背对着我；然而我轻易便揣度出，我那一线可怜的指望也已落空，因为随之而来的是长久的沉默。终于，奥利弗上尉又开了口：
 
-"这恶棍，我了如指掌。我知他无恶不作；可是，他妈的，他最后一张牌已打出，这局棋完啦。今夜月亮升起之前，他休想看见。"
+"这恶棍，我了如指掌。我知他无恶不作；可是，他妈的，他最后一张牌已打出，这局棋完啦。今夜的月亮升起，他休想看见。"
 
 ===Original===
 There was here another pause.
@@ -1122,7 +1120,7 @@ Away we went, with our pursuers close behind; one mile was passed, another nearl
 
 然而从来没有比此刻更用得上马刺的了：不多时，一队马蹄全速奔过桥面的嗒嗒声，便穿过夜的寂静，又急又清地传了过来。
 
-我们一路飞驰，追赶者紧咬不放；一里过去了，又一里也快走完。这时月亮露出云来；我在鞍上一回头，望向来路。
+我们一路飞驰，追赶者紧咬不放；一英里过去了，又一英里也快走完。这时月亮露出云来；我在鞍上一回头，望向来路。
 
 ===Original===
 One trooper had headed the rest, and was within a hundred yards of us.
@@ -1162,6 +1160,6 @@ Years after this adventure, I met in France a young officer, who I found had ser
 
 他那双脚还未落地，我那同伴便用从枪套里抽出来的一柄手枪，将他一枪送了命；随即灵巧地跃过路边一道沟，不多时便消失在那覆盖该处的、纵横的沟渠与荆棘丛里。
 
-我又走过一里，便欣喜地察觉追赶已告放弃；又过了一个钟头，我越过了托蒙德桥（Thomond Bridge），那一夜便在利默里克的要塞里安睡——文书既已送到，其结果，是威廉正送往围城军中的那一支庞大炮队，被尽数摧毁。
+我又奔出一英里，便欣喜地察觉追赶已告放弃；又过了一个钟头，我越过了托蒙德桥（Thomond Bridge），那一夜便在利默里克的要塞里安睡——文书既已送到，其结果，是威廉正送往围城军中的那一支庞大炮队，被尽数摧毁。
 
 此番奇遇之后数年，我在法国遇见一位年轻军官，得知他曾在奥利弗上尉的团里服役；他为我解了一桩我从前始终不解之事——那位救我性命者的动机。说来奇怪：那人竟是奥利弗的乳兄弟，他却这般将奥利弗送上死路——乃是为一桩一个人所能加诸另一个人的、最惨毒的冤仇报仇！

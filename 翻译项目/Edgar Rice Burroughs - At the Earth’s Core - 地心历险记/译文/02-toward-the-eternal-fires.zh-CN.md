@@ -61,7 +61,7 @@ But to my astonishment I discovered that with death staring him in the face Abne
 ===Chinese===
 但令我吃惊的是，我发现死神瞪眼当前，阿布纳·佩里竟换了一个人。从他唇边滔滔涌出的——不是祷告——而是一股清亮纯正、毫不含糊的咒骂，矛头全指着那件安安静静、顽固不化的机件。
 「佩里，」我责备道，「依我看，像你这样自命虔诚的人，与其在暴死的关头咒骂，还不如多多祷告才是。」
-「死！」他叫道，「吓着你的原来是死？比起世界必将蒙受的损失，这算得了什么。嗐，戴维，就在这具铁圆筒里，我们证明了科学几乎不曾梦见的种种可能。我们驾驭了一条新原理，用它赋予一块钢铁以万人的力量。两条命呜呼尚属小事，真正是世界性的灾难是：我的种种发现——并且已在这件东西的成功建造中证实了的——将随之葬身地腹，而它此刻正载着我们，离永世不灭的地心之火越来越近。」
+「死！」他叫道，「吓着你的原来是死？比起世界必将蒙受的损失，这算得了什么。嗐，戴维，就在这具铁圆筒里，我们证明了科学几乎不曾梦见的种种可能。我们驾驭了一条新原理，用它赋予一块钢铁以万人的力量。两条命呜呼尚属小事，真正的世界性灾难是：我的种种发现——并且已在这件东西的成功建造中证实了的——将随之葬身地腹，而它此刻正载着我们，离永世不灭的地心之火越来越近。」
 
 ===Original===
 I am frank to admit that for myself I was much more concerned with our own immediate future than with any problematic loss which the world might be about to suffer. The world was at least ignorant of its bereavement, while to me it was a real and terrible actuality.
@@ -185,6 +185,6 @@ For an hour I battled against the cruelly enveloping death that surrounded me up
 With my last flickering ray of consciousness I turned mechanically toward the distance meter. It stood at exactly five hundred miles from the earth’s surface﻿—and then of a sudden the huge thing that bore us came to a stop. The rattle of hurtling rock through the hollow jacket ceased. The wild racing of the giant drill betokened that it was running loose in *air*﻿—and then another truth flashed upon me. The point of the prospector was *above* us. Slowly it dawned on me that since passing through the ice strata it had been above. We had turned in the ice and sped upward toward the earth’s crust. Thank God! We were safe!
 I put my nose to the intake pipe through which samples were to have been taken during the passage of the prospector through the earth, and my fondest hopes were realized﻿—a flood of fresh air was pouring into the iron cabin. The reaction left me in a state of collapse, and I lost consciousness.
 ===Chinese===
-整整一个钟头，我同四面八方裹挟而来的死亡搏斗。起初我发现爬到头顶的机架高处，能多吸到些造命的气息，靠它们又撑了一阵。佩里倒下之后大约又过了一个钟头，我才终于明白：这场众寡悬殊、对抗必然的搏斗，我再也打下去了。
+整整一个钟头，我同四面八方裹挟而来的死亡搏斗。起初我发现爬到头顶的机架高处，能多吸到些造命的气息，靠它们又撑了一阵。佩里倒下之后大约又过了一个钟头，我才终于明白：这场众寡悬殊、对抗必然的搏斗，我再也打不下去了。
 我凭着最后一星摇曳的知觉，机械地转向距离表。指针恰好停在离地面五百英里处——猛然间，载着我们的这个庞然大物停住了。石块穿击空壳的哗啦声止息了。巨钻空转的狂响表明它正在*空气*中空转——随即又一个真相闪进我脑海：探勘器的钻头在我们*上方*。我慢慢明白过来：穿过冰层之后，它就一直在上方了。我们在冰里翻了个身，一路朝地壳向上飞驰。感谢上帝！我们得救了！
 我把鼻子凑到进气口——探勘器穿地途中本该从那里采集样品——我最热切的盼望实现了：一股新鲜空气正涌进铁舱。这松懈令我虚脱，我便失去了知觉。

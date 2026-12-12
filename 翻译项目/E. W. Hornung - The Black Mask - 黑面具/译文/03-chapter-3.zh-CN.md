@@ -196,11 +196,12 @@ And he fetched a sigh that took away his words; then his jaws snapped together, 
 “Bunny, he was a miserable little undersized wretch﻿—ill-favored﻿—servile﻿—surly﻿—and second only to his master in bestial cunning and hypocrisy. His face was enough for me; that was what I read in it, and I don’t often make mistakes. He was Corbucci’s own confidential body-servant, and that alone was enough to damn him in decent eyes: always came out first on the Saturday with the *spese*, to have all ready for his master and current mistress, and stayed behind on the Monday to clear and lock up. Stefano! That worm! I could well understand *his* threatening a woman with a knife; what beat me was how any woman could ever have listened to him; above all, that Faustina should be the one! It passed my comprehension. But I questioned her as gently as I could; and her explanation was largely the threadbare one you would expect. Her parents were so poor. They were so many in family. Some of them begged﻿—would I promise never to tell? Then some of them stole﻿—sometimes﻿—and all knew the pains of actual want. She looked after the cows, but there were only two of them, and brought the milk to the vineyard and elsewhere; but that was not employment for more than one; and there were countless sisters waiting to take her place. Then he was so rich, Stefano.
 
 ===Chinese===
+
 “有好一阵子，她以一种堂皇的倔强拒绝告诉我；可我同她一样铁了心；于是末了她提出了条件。我不许去为了捅他一刀蹲大狱——他不配——我也当真答应了不从背后捅他。福斯蒂娜似乎大为满意，只是对我的态度有点儿纳闷，因为她自家生就那民族对白刃的宽容；下一刻，她便叫我屏住了呼吸。‘是斯特凡诺（Stefano），’她悄声道，垂下了头。”
 
 “她也理当垂头，可怜的人！天底下芸芸众生，偏偏是斯特凡诺——给她配的！”
 
-“邦尼，他是个可怜兮兮的矮个子货色——面目猥琐——奴颜婢膝——阴郁乖戾——而在禽兽般的狡诈与虚伪上，仅次于他的主人。他那副嘴脸于我就足够了；我在那上面读出的便是这些，而我很少看走眼。他是科尔布奇贴身的亲随，光这一条，在正经人眼里便够定他的罪：每逢星期六总是先带着spese（采买钱）赶过来，替主人和现任情妇打点一切，星期一又殿后收拾上锁。斯特凡诺！那条虫豸！他拿刀子吓唬女人，我完全能够理解；让我想不通的是，女人怎么会肯听他半句；尤其想不到，福斯蒂娜竟是那一个！这超出了我的理解力。可我尽量温言软语地追问；她的解释，大体不出你料得到的那套旧话。她爹娘穷极了。家中人口又多。有几个讨饭——我能担保永不外传吗？又有几个偷东西——偶尔为之——全家都尝过真正匮乏的痛楚。她放牛，可牛只两头，她把牛奶送到葡萄园和别处；可这活计养不起两个人；何况还有数不清的姐妹等着顶她的缺。再说他是那么有钱，斯特凡诺。”
+“邦尼，他是个可怜兮兮的矮个子货色——面目猥琐——奴颜婢膝——阴郁乖戾——而在禽兽般的狡诈与虚伪上，仅次于他的主人。他那副嘴脸于我就足够了；我在那上面读出的便是这些，而我很少看走眼。他是科尔布奇贴身的亲随，光这一条，在正经人眼里便够定他的罪：每逢星期六总是先带着采买钱（spese）赶过来，替主人和现任情妇打点一切，星期一又殿后收拾上锁。斯特凡诺！那条虫豸！他拿刀子吓唬女人，我完全能够理解；让我想不通的是，女人怎么会肯听他半句；尤其想不到，福斯蒂娜竟是那一个！这超出了我的理解力。可我尽量温言软语地追问；她的解释，大体不出你料得到的那套旧话。她爹娘穷极了。家中人口又多。有几个讨饭——我能担保永不外传吗？又有几个偷东西——偶尔为之——全家都尝过真正匮乏的痛楚。她放牛，可牛只两头，她把牛奶送到葡萄园和别处；可这活计养不起两个人；何况还有数不清的姐妹等着顶她的缺。再说他是那么有钱，斯特凡诺。”
 
 ===Original===
 “ ‘Rich!’ I echoed. ‘Stefano?’
@@ -294,9 +295,10 @@ And he fetched a sigh that took away his words; then his jaws snapped together, 
 “But the Saturday brought word that the Count was not coming this week, being in Rome on business, and unable to return in time; so for a whole Sunday we were promised peace; and made bold plans accordingly. There was no further merit in hushing this thing up. ‘Let him who wins her take and keep Faustine.’ Yes, but let him win her openly, or lose her and be damned to him! So on the Sunday I was going to have it out with her people﻿—with the Count and Stefano as soon as they showed their noses. I had no inducement, remember, ever to return to surreptitious life within a cab-fare of Wormwood Scrubbs. Faustina and the Bay of Naples were quite good enough for me. And the prehistoric man in me rather exulted in the idea of fighting for my desire.
 
 ===Chinese===
+
 “呃，到了下一个星期六，我已绷紧了弦专候祸事，还要告诉你我干了些什么。我破了戒，趁科尔布奇人在那不勒斯，拿出看家的本事光顾了他的别墅。倒不是说我费了什么气力；而是我出来的时候，任谁也看不出有人进去过。而且我什么都没偷，你记着，只是从伯爵书桌的抽屉里‘借’了一支左轮手枪，外加一两件不碍事的小配件；因为到这时，我对这班该死的那不勒斯人的斤两已摸得烂熟。玩刀子他们灵光得很，可你把火器的正脸朝他们一亮，他们便兔子似的直窜最近的窟窿。但那支左轮不是给我自己用的。是给福斯蒂娜的，我在下头海边的洞窟里教她怎么使，拿插在岩石上的蜡烛当靶子。洞里的枪声骇人得很，可上头高处一点儿也听不见——这事我们一上手便彼此验证妥当，双方都满意。于是福斯蒂娜如今有了自卫的军火；她的性子我也摸得够透，毫不怀疑事到临头她会放得响亮。说白了，凭我们两个之力，我们的朋友斯特凡诺那个周末多半要过得热辣辣的。”
 
-“可星期六传来话说，伯爵这一周不来了，他在罗马办事，赶不回来；于是整整一个星期天，我们得了太平的许诺；便顺水推舟定下大胆的计划。这件事再遮遮掩掩，也没什么可夸奖的了。‘赢了她的人，娶她守着她。’是，可要赢就得光明正大地赢，否则便输掉，让他见鬼去！所以星期天我打算同她家里人把话说清——伯爵和斯特凡诺一露头就说清。我没有任何动机——记住——再回到那隐秘营生里去，住到离沃姆伍德·斯克拉布斯（Wormwood Scrubbs）监狱只消一趟马车钱的地方。福斯蒂娜和那不勒斯湾于我尽够了。我体内那个原始人，一想到要为自己的所欲而战，简直得意扬扬。”
+“可星期六传来话说，伯爵这一周不来了，他在罗马办事，赶不回来；于是整整一个星期天，我们得了太平的许诺；便顺水推舟定下大胆的计划。这件事再遮遮掩掩，也没什么可夸奖的了。‘赢了她的人，娶她守着浮士婷。’是，可要赢就得光明正大地赢，否则便输掉，让他见鬼去！所以星期天我打算同她家里人把话说清——伯爵和斯特凡诺一露头就说清。我没有任何动机——记住——再回到那隐秘营生里去，住到离沃姆伍德·斯克拉布斯（Wormwood Scrubbs）监狱只消一趟马车钱的地方。福斯蒂娜和那不勒斯湾于我尽够了。我体内那个原始人，一想到要为自己的所欲而战，简直得意扬扬。”
 
 ===Original===
 “On the Saturday, however, we were able to meet for the last time as heretofore﻿—just once more in secret﻿—down there in the cave﻿—as soon as might be after dark. Neither of us minded if we were kept for hours; each knew in the end that the other would come; and there was a charm of its own even in waiting with such knowledge. But that night I did lose patience: not in the cave, but up above, where first on one pretext and then on another the *direttore* kept me going until I smelt a rat. He was not given to exacting overtime, this *direttore*, whose only fault was his servile subjection to our common boss. It seemed pretty obvious, therefore, that he was acting upon some secret instructions from Corbucci himself, and, the moment I suspected this, I asked him to his face if it was not the case. And it was; he admitted it with many shrugs, being a conveniently weak person, whom one felt almost ashamed of bullying as the occasion demanded.
@@ -304,7 +306,8 @@ And he fetched a sigh that took away his words; then his jaws snapped together, 
 “The fact was, however, that the Count had sent for him on finding he had to go to Rome, and had said he was very sorry to go just then, as among other things he intended to speak to me about Faustina. Stefano had told him all about his row with her, and moreover that it was on my account, which Faustina had never told me, though I had guessed as much for myself. Well, the Count was going to take his jackal’s part for all he was worth, which was just exactly what I had expected him to do. He intended going for me on his return, but meanwhile I was not to make hay in his absence, and so this tool of a *direttore* had orders to keep me at it night and day. I undertook not to give the poor beast away, but at the same time told him I had not the faintest intention of doing another stroke of work that night.
 
 ===Chinese===
-“不过星期六那天，我们还能照旧见最后一面——只此最后一面，偷偷地——在下头那洞窟里——天一擦黑就去。被耽搁几个钟头，谁也不在乎；彼此都知道对方终归会来；就连揣着这份笃定干等，也自有一种妙趣。可那晚我到底失了耐心：不是在洞里，而是在上头，那位direttore（总管）先借这个由头、再借那个由头把我支使得团团转，直到我嗅出耗子味。这位direttore本不是个克扣加班的，他唯一的毛病，是奴颜婢膝地受着我们共同老板的辖制。是以事情相当明显，他奉的是科尔布奇本人的什么密令；我一起疑，当面便问他是不是这么回事。正是如此；他耸了半天肩膀认了——他是个恰好合用的软骨头，情势所需、不得不欺负他的时候，人几乎要为此臊得慌。”
+
+“不过星期六那天，我们还能照旧见最后一面——只此最后一面，偷偷地——在下头那洞窟里——天一擦黑就去。被耽搁几个钟头，谁也不在乎；彼此都知道对方终归会来；就连揣着这份笃定干等，也自有一种妙趣。可那晚我到底失了耐心：不是在洞里，而是在上头，那位总管（direttore）先借这个由头、再借那个由头把我支使得团团转，直到我嗅出耗子味。这位总管本不是个克扣加班的，他唯一的毛病，是奴颜婢膝地受着我们共同老板的辖制。是以事情相当明显，他奉的是科尔布奇本人的什么密令；我一起疑，当面便问他是不是这么回事。正是如此；他耸了半天肩膀认了——他是个恰好合用的软骨头，情势所需、不得不欺负他的时候，人几乎要为此臊得慌。”
 
 “其实呢，伯爵发觉自己非去罗马不可，便把总管唤了去，说偏偏这时节动身很抱歉，因为诸多事里，他还打算同我谈谈福斯蒂娜。斯特凡诺已把同她吵翻的事一五一十告诉了他，而且还说是为了我——这一层福斯蒂娜从未对我讲过，尽管我自己也猜了个八九不离十。于是伯爵打算全力偏袒他的豺狼，而这恰恰正中我的预料。他打算回来后再来收拾我，但在此期间不许我趁他不在翻天晒草，于是总管这件工具便领了令，日夜摁着我干活。我答应不把这可怜虫供出去，但同时也告诉他，当天夜里再要我动一根指头干活，我是连半点意思也没有的。”
 
@@ -362,11 +365,12 @@ And he fetched a sigh that took away his words; then his jaws snapped together, 
 “ ‘Ah, but you must not be too ’ard on ’im,’ remonstrated the Count. ‘You have stole his girl, he speak with me about it, and I wish to speak with you. It is very audashuss, Arturo, very audashuss! Perhaps you are even going to meet her now, eh?’ ”
 
 ===Chinese===
+
 绝对的黑暗里，他那奸猾的嗓音透出反常的奸猾；可哪怕隔着这层穿不透的帷幕，我也听得出那是装的。我攥住了扶手。它在我手里剧烈地抖；他在他站的地方也攥着它。这一阵阵强压下去的战栗——不如说，这样被我察觉的战栗——给我心头凭空一凛，正赶上我才开始壮胆的当口。
 
 “‘这是斯特凡诺的运气。’我说，面沉如死。”
 
-“‘啊，可你不能对他太狠哪，’伯爵劝道。‘你偷了他的姑娘，他跟我讲了这事，我要同你讲一讲。这可是非常audashuss，阿图罗，非常audashuss（大胆）！兴许你这会儿正是去会她的，嗯？’”
+“‘啊，可你不能对他太狠哪，’伯爵劝道。‘你偷了他的姑娘，他跟我讲了这事，我要同你讲一讲。这可是非常大胆（audashuss），阿图罗，非常大胆（audashuss）！兴许你这会儿正是去会她的，嗯？’”
 
 ===Original===
 I told him straight that I was.
@@ -482,7 +486,8 @@ Raffles was round in a flash, his face white-hot, his eyes dancing death.
 “And did you finish him?”
 
 ===Chinese===
-“可这些你又是怎么知道的？”我问拉夫尔斯，因为他的故事讲到后来已支离破碎，而可怜的福斯蒂娜的惨死，于我并不是一个了结。”
+
+“可这些你又是怎么知道的？”我问拉夫尔斯，因为他的故事讲到后来已支离破碎，而可怜的福斯蒂娜的惨死，于我并不是一个了结。
 
 “哦，”他说，“我是拿他自己的左轮抵着他，从科尔布奇嘴里问来的。他正在窗口守着，背光站在那儿，竖直了耳朵也听不出名堂、更看不见什么，我本可以从从容容赏他一枪。他问是不是斯特凡诺，我低声答了声‘Si, signore’（是，老爷）；又问阿图罗了结了没有，我把同样的答复又原样放了一枪。他还不知道谁了结了谁，就先把我放了进去。”
 

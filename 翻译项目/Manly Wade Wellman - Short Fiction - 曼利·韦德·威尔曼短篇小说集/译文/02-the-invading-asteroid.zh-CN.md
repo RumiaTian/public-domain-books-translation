@@ -46,8 +46,6 @@ Into the stratosphere, with the speed steadily and carefully increasing, the shi
 
 “喏，就在那儿——地球种种祸患的老巢，”他说。
 
----
-
 ===Original===
 “What’s that lump traveling along between us and Mars?” was Bull Mike’s question.
 
@@ -133,8 +131,6 @@ Neil was at the television. Suddenly he started violently and gestured to his co
 “那才不是陆军的船！”宿祢一见图像便断言，“瞧它船壳的线条，看它侧面那徽记——*那是一艘带武装的火星侦察船！*”
 
 “你说得对，”尼尔道，“它差不多已经压到咱们头顶上了。快溜吧。”
-
----
 
 ===Original===
 Sukune jumped to the control board and began to strike a combination of keys. As quickly as possible he turned the nose of their ship back toward Earth. A glance through a port showed the Martian already within sight of the naked eye.

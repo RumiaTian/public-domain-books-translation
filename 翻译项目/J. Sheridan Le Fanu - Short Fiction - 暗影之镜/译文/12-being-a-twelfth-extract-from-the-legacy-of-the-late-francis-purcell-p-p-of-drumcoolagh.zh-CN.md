@@ -16,7 +16,7 @@ As I gazed on this scene, whose richness was deepened by the melancholy glow of 
 
 我凝望着眼前这幅景象——落日那一抹苍凉的余晖，将它的丰饶衬得愈发深沉——泪水不觉涌上了眼眶，我喃喃自语道：
 
-“唉，我的祖国！你拥有的是一种何等令人哀伤的美。你披着可爱与欢笑的衣裳，心口却怀着致命的腐朽：忧愁、罪恶与羞辱，早已搅和成你那杯苦酒。异族的统治者揉躏了你，嘲弄了你，将你一切的美好都化作苦涩。你的羞辱与罪恶，不过是你的苦难所结出的冷峻之果，而你的苦难，乃是自外族之手倾泻到你身上的。唉，我那伤痕累累的祖国！披着这一袭最令人心生怜惜的微笑，带着这一身最难以言喻的凄艳之美，你这痛彻肺腑的、你这爱之欲狂的所在！我的祖国，你可有复活重生的一日么？”
+“唉，我的祖国！你拥有的是一种何等令人哀伤的美。你披着可爱与欢笑的衣裳，心口却怀着致命的腐朽：忧愁、罪恶与羞辱，早已搅和成你那杯苦酒。异族的统治者蹂躏了你，嘲弄了你，将你一切的美好都化作苦涩。你的羞辱与罪恶，不过是你的苦难所结出的冷峻之果，而你的苦难，乃是自外族之手倾泻到你身上的。唉，我那伤痕累累的祖国！披着这一袭最令人心生怜惜的微笑，带着这一身最难以言喻的凄艳之美，你这痛彻肺腑的、你这爱之欲狂的所在！我的祖国，你可有复活重生的一日么？”
 
 ===Original===
 I know not how long I might have continued to rhapsodize in this strain, had not my wandering thoughts been suddenly recalled to my own immediate neighbourhood by the monotonous clatter of a horse’s hoofs upon the road, evidently moving, at that peculiar pace which is neither a walk nor a trot, and yet partakes of both, so much in vogue among the southern farmers.
@@ -36,7 +36,7 @@ After two or three short stories, in which the scandalous and the supernatural w
 ===Chinese===
 我不知道自己满可以照这副腔调一路感慨下去多久，要不是马蹄在道上发出那单调的嘚嘚声，把我这四处游移的思绪猛然唤回了眼前——那蹄声分明是以一种古怪的步子行进：既非慢走，亦非快跑，却二者兼而有之，这等步法在南方的农户中间极为风行。
 
-转眼间，追上来的人已与我并辔，他勒住坐骑放缓为慢步，极恭敬地向我见礼。这位骑客是个身形瘦削利落的小伙子，一副被日头晒得黝黑的面孔透着和气，一双精明灵动的黑眼睛，满头密密卷曲的黑发，头上扣着一顶草皮色的旧软帽（caubeen），帽子的 packthread 布带里插着一管短烟斗，那烟斗看去分明已用了不少年月。
+转眼间，追上来的人已与我并辔，他勒住坐骑放缓为慢步，极恭敬地向我见礼。这位骑客是个身形瘦削利落的小伙子，一副被日头晒得黝黑的面孔透着和气，一双精明灵动的黑眼睛，满头密密卷曲的黑发，头上扣着一顶草皮色的旧软帽（caubeen），帽子的麻绳帽带里插着一管短烟斗，那烟斗看去分明已用了不少年月。
 
 我这同伴是各种乡野掌故的行家，不多时便寻了话头，有意让我瞧出他这一点。
 
@@ -88,7 +88,7 @@ It did not require much entreaty to induce my communicative friend to relate the
 
 “可十全十美的幸福终究不能长久，邻人们渐渐起了疑心，疑心这只老鹅的品性和来历，有人说是魔鬼，更多的人说，是仙灵（fairy）。
 
-“嗯，旁人议论的种种，特伦斯多少也听进了一些，您可想而知，他心里头总不太自在，一天比一天别扭，直到他下定决心，打发人去请加里奥恩（Garryowen）那位治仙灵的郎中杰尔·加文（Jer Garvan）来——要说这一行当，他可真是一把好手，再凶的鬼怪也不敢对他哼一声，跟见了神父一般。况且，他与老特伦斯·穆尼——就是这位的父亲——交情深厚得很。
+“嗯，旁人议论的种种，特伦斯多少也听进了一些，您可想而知，他心里头总不太自在，一天比一天别扭，直到他下定决心，打发人去请加里奥文（Garryowen）那位治仙灵的郎中杰尔·加文（Jer Garvan）来——要说这一行当，他可真是一把好手，再凶的鬼怪也不敢对他哼一声，跟见了神父一般。况且，他与老特伦斯·穆尼——就是这位的父亲——交情深厚得很。
 
 “于是二话不说便派人去请，果不其然，那人手脚利落得很，当天傍晚便跟着去请他的那个小子一道回来了，一到，吃了晚饭，闲话说过一阵，自然便着手查看那只老鹅。
 
@@ -172,7 +172,7 @@ Well, as soon as the bird was gone, says Jer Garvan says he:
 
 “‘你这话在理，’特伦斯说，‘可你到底是怎么知道我父亲的灵魂，’他说，‘在这老公鹅里头的？’他说。
 
-“‘我要告诉了你，’杰尔说，‘你也听不明白，’他说，‘少了书本学问，再加一门通灵术（gasthronomy），’他说；‘所以别再问我，’他说，‘我也不会拿谎话搪塞你。但这一点你只管信我，’他说，‘里头那个，就是你父亲，’他说；‘要是我不能叫他在明天早上开口说话，’他说，‘你尽可以叫我一声傻瓜，’他说。
+“‘我要告诉了你，’杰尔说，‘你也听不明白，’他说，‘少了书本学问，再加一门占星术（gasthronomy），’他说；‘所以别再问我，’他说，‘我也不会拿谎话搪塞你。但这一点你只管信我，’他说，‘里头那个，就是你父亲，’他说；‘要是我不能叫他在明天早上开口说话，’他说，‘你尽可以叫我一声傻瓜，’他说。
 
 “‘别说了，’特伦斯说，‘事情就这么定了，’他说；‘哎哟！老天爷呀，这岂不是一桩怪事，’他说，‘一个体面的、受人敬重的汉子，’他说，‘竟化作一只老公鹅的模样，’他说，‘在这乡间四处溜达；’他说；‘哦，要命，要命！我以前可没少拔他的毛，’他说，‘老天爷保佑，我说不定还吃过他呢，’他说；说着，他便出了一身冷汗——恕我冒昧——光是想一想这事，已几乎要昏过去了。
 
@@ -192,7 +192,7 @@ Well, as soon as the bird was gone, says Jer Garvan says he:
 “But he wint out the wrong door, bein’ a thrifle hearty in himself, an’ not rightly knowin’ whether he was standin’ on his head or his heels, or both iv them at the same time, an’ in place iv gettin’ into bed, where did he thrun himself but into the poulthry hamper, that the boys had settled out ready for the gandher in the mornin’. An’ sure enough he sunk down soft an’ complate through the hay to the bottom; an’ wid the turnin’ and roulin’ about in the night, the divil a bit iv him but was covered up as shnug as a lumper in a pittaty furrow before mornin’.
 
 ===Chinese===
-“嗯，这么一说，那只老公鹅便又被放进屋里，众人都开始谈论明早要把它送到蒂珀雷里去烤了卖，仿佛这是一桩铁板钉钉、不容置疑的事。可那只老鹅理也不理，全当他们是在谈论总督大人；特伦斯便吩咐那几个小子把装家禽的柳条筐（kish）备好，‘用干草把它铺得又软又舒坦，’他说，‘因为这只可怜的老鹅这最后一趟出门了，’他说。
+“嗯，这么一说，那只老公鹅便又被放进屋里，众人都开始谈论明早要把它送到蒂珀雷里去烤了卖，仿佛这是一桩铁板钉钉、不容置疑的事。可那只老鹅理也不理，全当他们是在谈论总督大人；特伦斯便吩咐那几个小子把装家禽的柳条筐（kish）备好，‘用干草把它铺得又软又舒坦，’他说，‘因为这是这只可怜的老鹅最后一趟出门了，’他说。
 
 “嗯，夜深了，想到将要发生的事，特伦斯心里头越来越愁闷，越来越丧气。等老婆和孩子们都睡实了，他便拿出上好的私酿酒（poteen），自己和杰尔·加文对坐喝了起来；老天作证，特伦斯越是不安，便喝得越多，他和杰尔·加文两个人竟喝光了一夸脱。不过那并非帝国标准量（imparial），可惜呀可惜，因为这种度量是近些年才发明出来的；可如今一品脱的杯子能不能装下两夸脱，也已无足轻重，反正自从马修神父（Father Mathew）——愿神父大人蒙主护佑——开始给人发戒酒誓约以来，节制之福正使爱尔兰渐渐堕落。
 
@@ -312,7 +312,7 @@ An’ wid that, he biginned kickin’ and flingin’ inside in the hamper, and d
 
 “神父大人便骑马下到近旁的河岸上，放开嗓门，气势十足地念了起来。
 
-“他念了约莫五分钟，柳条筐的底子忽然一下子脱了，特伦斯便掉了下去，扑通一声跌进水里，那只老公鹅正好压在他身上。两个一道沉到了水底，那溅起的水声，半里路外都听得见。
+“他念了约莫五分钟，柳条筐的底子忽然一下子脱了，特伦斯便掉了下去，扑通一声跌进水里，那只老公鹅正好压在他身上。两个一道沉到了水底，那溅起的水声，半英里外都听得见。
 
 “还没等他们浮上来的工夫，神父大人受那一惊，猛地往马肚子上踢了一马刺，还没回过神来，就连人带马，一道栽到了他们头顶上，沉到了水底。
 

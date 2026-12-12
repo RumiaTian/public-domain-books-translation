@@ -4,4 +4,4 @@
 1. Splits: detectives. ↩︎
 
 ===Chinese===
-1. 分卷：侦探类。 ↩︎
+1. 密探（splits）：侦探（俚语）。 ↩︎

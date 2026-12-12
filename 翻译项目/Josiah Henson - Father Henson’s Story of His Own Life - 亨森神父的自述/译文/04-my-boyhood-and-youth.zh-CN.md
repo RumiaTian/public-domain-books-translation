@@ -20,7 +20,7 @@ I have no desire to represent the life of slavery as an experience of nothing bu
 ===Chinese===
 我们住的是圆木小屋，睡的是光地。木地板是不曾见识的奢侈。一间屋子里，像牲口一样挤着十个八个人，男女老幼都有。一切体面和廉耻的观念，自然无从谈起。没有床架，也没有任何家具。我们的床是一堆堆稻草和破布，扔在屋角，用木板围一围；一条毯子是唯一的铺盖。不过我们最爱的睡法是睡在一块木板上，头枕一件旧外套，脚朝着将熄的火烤着。风在呼啸，雨雪从缝隙里灌进来，潮湿的地气浸得地上泥泞得像猪圈。我们的屋子便是这样。夜里我们被圈在这些悲惨的窝棚里，白天在这里喂食；孩子们在这里出生，病人在这里——无人照管。
 尽管有这样一套管束，我还是长成了一个壮健旺盛的小伙子。十五岁上，无论干活还是玩耍，能同我较量的没有几人。我欢蹦乱跳像头小鹿，浑身是使不完的精气神。我跑得比谁都快，摔跤比谁都行，跳得比谁都高；晚上在我们自己或邻居家的厨房里跳一场即兴舞，我的两只脚快得简直看不见。这一切使主人和我的奴隶伙伴们都把我看作一个聪明绝顶的家伙，预言我长大后必成大器。我的虚荣心大为膨胀，也完全赞同他们的看法。尤利乌斯·凯撒觊觎谋划那顶皇冠，也未必比我觊觎锄地、割谷、剥壳、跳舞以及样样都压倒对手的心思更热切；而且据我所知，他得意的快乐还不及我的一半。我们那位小小的暴君夸我一句，够我神气一个月。
-我无意把奴隶的生活说成只有苦难、别无其他。感谢上帝，青春那欢快的丰盈，无论被环境怎样围困，总有时会一跃而过这一切。我们是个天性快活的种族。最严厉、最贪婪的主人，也吓不走、打不掉我们的乐趣；当然，老赖利也从没能打掉我的。在那些日子里，我有过许多快活时光；就算住在奥凯芬诺基沼泽（Okafenoke swamp），整日与麂子和响尾蛇为伴，我也会照样快活。奴隶制竭力使我痛苦；我并不觉得欠它什么情；但天性，或者说那主宰青春与欢乐的蒙福的上帝，比奴隶制更强大。同泥泞的小屋、冻伤的脚、烈日下的苦役、咒骂和鞭打一起涌来的记忆，还有别的：快活的圣诞节，在老主子门前跳舞讨头一口蛋奶酒，节庆日额外的肉食，半夜溜进苹果园，烤拾来的鸡，还有躲懒逃工的高明把戏。那位使小狗撒欢、小猫嬉戏、鸟儿歌唱、鱼儿跳跃的上帝，也在我心里造出过许多轻松愉快的时辰。的确，圣诞节——那时主人会松一松脸——的欢乐与自由，随后照例要来一番凶险的反攻倒算，他赶我们、骂我们比平时更凶；但欢乐与自由终归是铁打的事实；我们享受过了，他也无可奈何。
+我无意把奴隶的生活说成只有苦难、别无其他。感谢上帝，青春那欢快的丰盈，无论被环境怎样围困，总有时会一跃而过这一切。我们是个天性快活的种族。最严厉、最贪婪的主人，也吓不走、打不掉我们的乐趣；当然，老赖利也从没能打掉我的。在那些日子里，我有过许多快活时光；就算住在奥凯芬诺基沼泽（Okafenoke swamp），整日与水蝮蛇和响尾蛇为伴，我也会照样快活。奴隶制竭力使我痛苦；我并不觉得欠它什么情；但天性，或者说那主宰青春与欢乐的蒙福的上帝，比奴隶制更强大。同泥泞的小屋、冻伤的脚、烈日下的苦役、咒骂和鞭打一起涌来的记忆，还有别的：快活的圣诞节，在老老爷门前跳舞讨头一口蛋奶酒，节庆日额外的肉食，半夜溜进苹果园，烤拾来的鸡，还有躲懒逃工的高明把戏。那位使小狗撒欢、小猫嬉戏、鸟儿歌唱、鱼儿跳跃的上帝，也在我心里造出过许多轻松愉快的时辰。的确，圣诞节——那时主人会松一松脸——的欢乐与自由，随后照例要来一番凶险的反攻倒算，他赶我们、骂我们比平时更凶；但欢乐与自由终归是铁打的事实；我们享受过了，他也无可奈何。
 
 ===Original===
 Besides these pleasant memories I have others of a deeper and richer kind. I early learned to employ my spirit of adventure for the benefit of my fellow-sufferers. The condition of the male slave is bad enough; but that of the female, compelled to perform unfit labor, sick, suffering, and bearing the peculiar burdens of her own sex unpitied and unaided, as well as the toils which belong to the other, is one that must arouse the spirit of sympathy in every heart not dead to all feeling. The miseries which I saw many of the women suffer often oppressed me with a load of sorrow. No *white* knight, rescuing white fair ones from cruel oppression, ever felt the throbbing of a chivalrous heart more intensely than I, a *black* knight, did, in running down a chicken in an out-of-the way place to hide till dark, and then carry to some poor overworked black fair one, to whom it was at once food, luxury, and medicine. No Scotch borderer, levying black mail or sweeping off a drove of cattle, ever felt more assured of the justice of his act than I of mine, in driving a mile or two into the woods a pig or a sheep, and slaughtering it for the good of those whom Riley was starving. I felt good, moral, heroic. The beautiful combination of a high time and a benevolent act﻿—the harmonious interplay of nature and grace﻿—was absolutely entrancing. I felt then the excellency of a sentiment I have since found expressed in a hymn:
@@ -32,8 +32,8 @@ Was this wrong? I can only say in reply, that, at this distance of time, my cons
 
 ===Chinese===
 除了这些愉快的记忆，我还有更深沉、更丰厚的一种。我很早就学会把我那股冒险劲头用在受苦同伴的身上。男奴隶的境遇已经够苦；女奴隶呢——被迫干不适合的活，病着、苦着，独自承受她性别的特别重负，无人怜、无人助，还要加上男人们的劳苦——这境遇必能在任何一颗心尚未全死的人心里唤起同情。我眼见许多妇人受的苦，常常压得我心头沉重。任何*白*骑士从残暴的压迫中搭救白人美人，其侠义之心的跳动，从未比我这个*黑*骑士更激烈——我追一只鸡到偏僻地方藏到天黑，再送给哪个被役使过度的可怜黑美人，那鸡于她既是饭食，又是珍馐，还是药。任何苏格兰边境人在勒索保护金或赶走一群牛时对自己行为正义性的笃信，从未胜过我——我把一口猪或一只羊赶出一两英里赶进树林，宰了给赖利正在饿着的那些人充饥。我觉得自己善良、有德、英雄。痛快时光与慈善行为的美妙结合——天性与恩典的和谐互动——实在令人心醉。那时我便体会到一个道理的妙处，后来我见它写在一首圣诗里：
-「宗教从来不是要设计，
-来减少我们的欢乐。」
+「宗教设立之本意，
+决非减损我们之欢欣。」
 这难道错了吗？我只能这样回答：事到如今，隔了这么远，我的良心并不为此责备我。那时我把它算在我最好的行为之中。那是我受的训练：学着享受行善之乐，学着体察同情之心的神性，学着对残忍与压迫之义愤的正直。就在那时那地，我的灵魂意识到了它上天的来处。这也正是我的境遇和地位所能容得下的全部骑士精神。我爱这情操置身于城堡、比武和殷勤献媚的华丽环境中的样子；但它既逢别的时代，我也爱它换上家常的装束：桑博（Sambo）作游侠，黛娜（Dinah）作受辱的佳人，老赖利作狰狞的暴君。
 
 ===Original===

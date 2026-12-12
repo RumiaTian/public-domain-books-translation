@@ -88,7 +88,7 @@ He had been plain Arthur Lomer when he was rescued from a London gutter and a ca
 ===Chinese===
 亚特以家乡为荣，怀着那种把“自家人”连缺点也涂得金光闪闪的豪兴，连加拿大皇家警察他都夸上了——这支部队平日里、在本地氛围中，本是他最最深恶痛绝的。
 
-亚特的“营生”——再难听的词他从来不用——以多伦多为根据地，那地方挨着布法罗和美国边界，有种种便利。他有一回在加拿大本土“营生”，可他那阵子的路子是抢劫——难免动手伤人的那种——于是站到了加拿大治安法官面前，而加拿大治安法官的权力大得吓人。亚特被判了五年，更可怕的还判了二十五鞭，用一种带九条皮梢的鞭子，条条都咬肉。从此他戒了暴力，专心经营他的剧团——亚特·洛默的剧团，从大西洋到太平洋，无人不知。
+亚特的“营生”——再难听的词他从来不用——以多伦多为根据地，那地方挨着布法罗和美国边界，有种种便利。他有一回在加拿大本土“营生”，可他那阵子的路子是抢劫——难免动手伤人的那种——于是站到了加拿大治安官面前，而加拿大治安官的权力大得吓人。亚特被判了五年，更可怕的还判了二十五鞭，用一种带九条皮梢的鞭子，条条都咬肉。从此他戒了暴力，专心经营他的剧团——亚特·洛默的剧团，从大西洋到太平洋，无人不知。
 
 想当年，他被从伦敦的阴沟和犯罪生涯里打捞出来、送去加拿大时，还只是个平平无奇的阿瑟·洛默（Arthur Lomer）——慈善当局以为加拿大正缺少年犯。凭着一身狡黠、出色的舞台调度和赚轻松钱的天赋，他给自己挣下了岛上的一栋平房、丘奇街的一套公寓、一辆六缸汽车，还有一口新英格兰口音——这口音到哪儿都蒙得过去，除了新英格兰。
 
@@ -534,7 +534,7 @@ Atmosphere has an insensible appeal to most people, and Bertie found himself imp
 ===Chinese===
 氛围对大多数人有一种潜移默化的魔力，伯蒂发觉自己既折服于此处的舒适，也惊异于这份意外周到的侍应：一位利落漂亮的女侍，一位稳重的中年管家，还有一位神情严肃、穿跟班号衣的年轻人——他进餐厅前脱掉了湿雨衣，还把靴子擦干了。
 
-“不，宅子不是我的：是我来英国时常住、常住必租的那一座，”洛默先生说。他从不撒小而无谓的谎，因为小而无谓的谎最容易穿帮。“管家詹金斯是我带来的人，贴身男仆也是；其余的人是随宅子一起雇的。”
+“不，宅子不是我的：是我来英国时总租的那一座，”洛默先生说。他从不撒小而无谓的谎，因为小而无谓的谎最容易穿帮。“管家詹金斯是我带来的人，贴身男仆也是；其余的人是随宅子一起雇的。”
 
 ===Original===
 After tea he showed Bertie up to his bedroom, and, opening a drawer of his bureau, took out a small steel box, fastened with two locks. These he unfastened and lifted out a shallow metal tray covered with a layer of cotton-wool.
@@ -922,7 +922,7 @@ There was a murmur of approval from the troupe.
 “The aeroplane’s gone back, I suppose?”
 
 ===Chinese===
-“得手！他好对付得很。”对方不屑地说，“好了，姑娘小伙们，撤，快撤！这小子写给银行经理的信在我手里，让经理……”他看了一眼信，引了一句……“‘请将所附支票兑成现款，交吾友亚瑟·洛默先生。’”
+“得手！他好对付得很。”对方不屑地说，“好了，姑娘小伙们，撤，快撤！这小子写给银行经理的信在我手里，让经理……”他看了一眼信，引了一句……“‘请将所附支票兑成现款，交吾友阿瑟·洛默先生。’”
 
 剧团里响起一片低低的赞许。
 
@@ -941,8 +941,6 @@ The man in the leather coat nodded.
 “回去了，”他说，“我只租了一个下午。”
 
 “好，你也回去吧。雷、阿尔，你们去巴黎，从勒阿弗尔上 C.P. 的船。斯利基，你把那部胡子刮了，从利物浦光明正大地走。保罗琳和阿姬去热那亚。下个月十四号，莱奥尼那儿碰头，货大家分！”
-
----
 
 ===Original===
 Two days later Mr. Art Lomer walked into the noble offices of the Northern Commercial Bank and sought an interview with the manager. That gentleman read the letter, examined the cheque and touched a bell.
@@ -995,8 +993,6 @@ Art hesitated no longer. He dashed past, thrusting the detective aside, and flew
 “这么快！”里德喃喃道，“而一个小时前，警察才把他从你郊外的地窖里抬出来！现代交通何其神妙！这一分钟还在马洛，下一分钟就到了巴黎，再下一分钟，咱们不妨说，就到了莫斯科。”
 
 亚特再不迟疑。他猛冲过去，一把搡开侦探，直扑大门。他气得那么厉害，以至等着他的那两个人费了天大的劲才给他手腕铐上手铐。
-
----
 
 ===Original===
 “Yes, sir,” said Mr. Reeder to his chief, “Art always travels with his troupe. The invisibility of the troupe was to me a matter for grave suspicion, and of course I’ve had the house under observation ever since Mr. Staffen disappeared. It is not my business, of course,” he said apologetically, “and really I should not have interfered. Only, as I have often explained to you, the curious workings of my mind—”

@@ -230,7 +230,7 @@ Her heart stopped. She must be out of condition. She could not stand very well, 
 
 她的心停跳了。她准是体力不济。她几乎站不住，可又没有可以倚靠的东西。她已经——她并不知道已经——读了那些打出来的字：
 
-> 「兹悉：蒂金斯夫人现将巴斯的巴克（Barker of Bath，著名家具行）所制那件模型橱柜转让他人，她相信阁下声言对该橱柜拥有权利。……」
+> 「蒂金斯夫人现留下巴斯的巴克（Barker of Bath，著名家具行）所制那件模型橱柜，她相信阁下声称对该橱柜拥有权利。……」
 
 ===Original===
 
@@ -344,7 +344,8 @@ Valentine said:
 「哦，妈妈，别哭！」……「哦妈妈，我不能……」……「哦，我会回来……妈妈，只要你吩咐，我就回到你身边。」每说一句，她的身子就像被一个浪头打晃一下。她原以为这种事只有舞台上才有。她的眼睛对她说：
 
 > ……「敬启者：
-> 「我们的当事人，克利夫兰郡格罗比的克里斯托弗·蒂金斯夫人……」
+> 我们的当事人，克利夫兰郡格罗比的克里斯托弗·蒂金斯夫人……」
+
 ===Original===
 
 They said:
@@ -359,7 +360,7 @@ They said:
 
 它们说：
 
-> 「自……后方营地发生之事……
+> 「自……后方营地发生之事……」
 
 它们说：
 
@@ -521,7 +522,6 @@ She went to the other end of the room and stood watching him.
 
 她走到房间另一头，站着望他。
 
----
 ===Original===
 
 He heard the telephone from its black depths say:
@@ -666,7 +666,6 @@ She said:
 
 「不等他们再敲，我反正也要下去。」
 
----
 ===Original===
 
 She heard him say as she left the room—she could not help waiting for the end of the sentence: she *must* gather all that she could as to that agonising interview between her mother and her lover. Equally, she must go or she would go mad. It was no good saying that her head was screwed on straight. It wasn’t. It was as if it contained two balls of string with two ends. On the one her mother pulled, on the other, he.… She heard him say:
@@ -832,7 +831,7 @@ He said, like a badger snapping:
 
 她听着。她竖起全部注意力听着。她想要能够……她不知道自己想要能够做什么！那男人说：
 
-「少将爱德华·坎皮恩勋爵，V.C.，K.C.M.G.，哒嘀哒哒，等等等等。太狡猾。该——的狡猾得过了头。把蒂金斯也送上前线，好叫他送命。也把我送上。我们三个坐一节棚车上去师部——蒂金斯、他老婆的情人，还有我。蒂金斯那该——的孬种，居然忏悔起来。像个讨厌的修士。告诉他：人死的时候——*in articulo mortis*（拉丁文：临终之际），反正你们听不懂这是什么意思！——你的官能全都麻木了，既不觉得痛，也不觉得怕。他说，死亡不过是一剂麻药。那条发着抖、呜呜咽咽的小狗，全喝了进去。……我这会儿还看得见他们。在一节棚车里。在一段路堑里。」
+「少将爱德华·坎皮恩勋爵，V.C.，K.C.M.G.，哒嘀哒哒，等等等等。太狡猾。该——的狡猾得过了头。把蒂金斯也送上前线，好叫他送命。也把我送上。我们三个坐一节棚车上去师部——蒂金斯、他老婆的情人，还有我。蒂金斯给那该——的孬种听了忏悔。像个讨厌的修士。告诉他：人死的时候——*in articulo mortis*（拉丁文：临终之际），反正你们听不懂这是什么意思！——你的官能全都麻木了，既不觉得痛，也不觉得怕。他说，死亡不过是一剂麻药。那条发着抖、呜呜咽咽的小狗，全喝了进去。……我这会儿还看得见他们。在一节棚车里。在一段路堑里。」
 
 她说：
 

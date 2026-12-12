@@ -502,13 +502,14 @@ Miss Wanostrocht, who had been taking her thin, black cloth coat from its peg be
 
 “You must remember,” she began, “that I am a schoolmistress.” She pressed, with a gesture she constantly had, the noticeably golden plait of her dun-coloured hair with the palm of her thin left hand. None of the gentlewomen of that school had had quite enough to eat—for years now. “It’s,” she continued, “an instinct to accept any means of knowledge. I like you so much, Valentine—if in private you’ll let me call you that. And it seemed to me that if you were in…”
 ===Chinese===
+
 十分钟后，她正斩钉截铁——却并无火气——向万诺斯特拉奇小姐提出那个问题：
 
 「你听好，校长，那女人都对你说什么了。我不喜欢她；我不赞成她，我也没真听她讲。可我想听听！」
 
 万诺斯特拉奇小姐本已从自己那间小静室上了亮漆的脂松木门背后的挂钩上，取下她那件薄薄的黑呢外套，闻言脸一红，又把外套挂了回去，从门边转过身来。她站在那儿，瘦削，微微僵直，微微泛红，形容黯淡，又有几分像被逼到了墙角。
 
-「你得记住，」她开口道，「我是个女教师。」她用她惯常的一个动作，以枯瘦左手的掌心按了按灰褐色发辫里惹眼的一绺金发。这所学校里的大家闺秀们，没有谁真正吃得饱——如今已有些年头了。「这，」她接着说，「是一种来者不拒的求知本能。我很喜欢你，瓦伦丁——私底下请容我这样叫你。而且我总觉得，如果你正处于……
+「你得记住，」她开口道，「我是个女教师。」她用她惯常的一个动作，以枯瘦左手的掌心按了按灰褐色发辫里惹眼的一绺金发。这所学校里的大家闺秀们，没有谁真正吃得饱——如今已有些年头了。「这，」她接着说，「是一种来者不拒的求知本能。我很喜欢你，瓦伦丁——私底下请容我这样叫你。而且我总觉得，如果你正处于……」
 
 ===Original===
 “In what?” Valentine asked, “Danger?… Trouble?”
@@ -517,13 +518,12 @@ Miss Wanostrocht, who had been taking her thin, black cloth coat from its peg be
 
 “Ah,” Valentine heard herself exclaim. “He has reappeared, has he? I gathered as much.” She was glad to be able to keep herself under control to that extent.
 ===Chinese===
+
 「处于什么之中？」瓦伦丁问，「危险？……麻烦？」
 
 「你要知道，」万诺斯特拉奇小姐答道，「那位……人士急不可待地要向我通报有关你本人的种种情况，一如她要向你通报——那才是她打电话找你的表面理由——关于一位……另一位人士的消息。你曾与那位人士有过……关系。而他如今重新出现了。」
 
 「啊，」瓦伦丁听见自己脱口惊呼，「他重新出现了，是吗？我猜到个大概了。」她庆幸自己至少还能克制到这个地步。
-
----
 
 ===Original===
 Perhaps she did not have to trouble. She could not say that she felt changed from what she had been—just before ten minutes ago, by the reappearance of a man she hoped she had put out of her mind. A man who had “insulted” her. In one way or the other he had insulted her!
@@ -567,6 +567,7 @@ She had been about to say: “Oh, *Hell*!” but the sudden recollection that th
 
 “It’s a shame to call him the Bear!” Nevertheless he was—the man who was said to have “reappeared”—with his problems and all, something devouring.… Overwhelming, with rolling grey shoulders that with their intolerable problems pushed you and your own problems out of the road.…
 ===Chinese===
+
 船嘛，从查令十字开往瓦隆布罗萨（Vallambrosa）的班次，不出两星期准会复航。人——那些搬运夫——也会获释回来。带着母亲、母亲的秘书和弟弟——带着你的整个世界和它的全部行李——没有成群的搬运夫，你休想舒舒服服地旅行。……还谈什么黄油配给！比起没有搬运夫的日子，那算得了什么？
 
 一旦开了头，她的脑子就自顾自唱了下去——那支一八五〇年代、要不七〇年代调子的英国尚武反俄老爱国歌，她的一个小小朋友新近把它从故纸堆里刨了出来——以证明他的同胞们历史上何等凶悍：
@@ -585,8 +586,6 @@ She had been about to say: “Oh, *Hell*!” but the sudden recollection that th
 
 「管他叫熊，未免太不应该！」话虽如此，他毕竟是——据说已经「重新出现」的那个男人——带着他那些难题和全部行当，是某种吞噬人的东西。……势不可挡，滚动着灰色的肩膀，用那些叫人吃不消的难题，把你和你自己的难题统统挤出大路。……
 
----
-
 ===Original===
 She had been thinking all that whilst still in the School Hall, before she had gone to see the Head: immediately after Edith Ethel, Lady Macmaster had uttered the *intolerable* sentence.
 
@@ -596,13 +595,14 @@ She formulated for herself summarily the first item of a period of nasty worries
 
 She wondered how long it had been since the egregious Edith Ethel had made that assertion… with, naturally, every appearance of indignation for the sake of the man’s Wife with whom, equally naturally, Edith Ethel had “sided.” (Now she was trying to “bring you together again.”… The Wife, presumably, did not go to Edith Ethel’s tea-parties often enough, or was too brilliantly conspicuous when there. Probably the latter!)… How many years ago? Two? Not so much! Eighteen months, then? Surely more!… surely, surely more!… When you thought of Time in those days your mind wavered impotently like eyes tired by reading too small print.… He went out surely in the autumn of… No, it had been the first time he went that he went in the autumn. It was her brother’s friend, Ted, that went in ’16. Or the other… Malachi. So many goings out and returnings: and goings out and perhaps not returning. Or only in bits: the nose gone… or both eyes. Or—or, Hell! oh, Hell! and she clenched her fists, her nails into her palms—no mind!
 ===Chinese===
+
 这些她全是在学校礼堂里想的，就在去见校长之前：伊迪丝·埃塞尔——麦克马斯特夫人——刚说完那句*无法容忍*的话之后。
 
 她在那儿接着想了很久。……整整十分钟！
 
-她给自己提纲挈领地列出了那段自诩几乎忘却的恼人岁月的头一条。多年前，伊迪丝·埃塞尔曾平白无故地指控她，说她跟那个男人生过一个孩子。可她简直不把他当作一个男人来想。她把他想成一团魁伟、灰色、书生气的质块，如今大概正在林肯律师学院（Lincoln’s Inn）一幢空宅关着的百叶窗后面发怔——显然已经疯疯癫癫，因为他连搬运夫都认不出了。……千真万确，我向你保证！她从没进过那房子，可她能想象出他的样子：百叶窗缝里漏进道道光亮，他在门口回头望你，灰扑扑的，熊气十足。……随时准备把你裹进叫人窒息的种种麻烦！
+她给自己提纲挈领地列出了那段自诩几乎忘却的恼人岁月的头一条。多年前，伊迪丝·埃塞尔曾平白无故地指控她，说她跟那个男人生过一个孩子。可她简直不把他当作一个男人来想。她把他想成一团魁伟、灰色、书生气的质块，如今大概正在林肯律师学院（Lincoln’s Inn）一幢空宅关着的百叶窗后面发怔——显然已经疯疯癫癫，因为他连门房都认不出了。……千真万确，我向你保证！她从没进过那房子，可她能想象出他的样子：百叶窗缝里漏进道道光亮，他在门口回头望你，灰扑扑的，熊气十足。……随时准备把你裹进叫人窒息的种种麻烦！
 
-她不知道那位「声名卓著」的伊迪丝·埃塞尔说那话是多久以前的事了……当时自然满副义愤填膺的做派，为了那男人的太太——伊迪丝·埃塞尔自然也「站」在太太那一边。（如今她却试图让你们『重归于好』。……想来是那位太太不常光顾伊迪丝·埃塞尔的茶会，要不然就是在场时太光彩夺目。多半是后者！）……多少年前？两年？没那么多！十八个月，那么？肯定不止！……肯定、肯定不止！……那些日子，你一想起点时光，脑子就疲软无力地摇晃，像读惯了过细的印刷字、累坏了的眼睛。……他准是哪个秋天开拔的……不对，是头一回出去时才赶在秋天。她弟弟的朋友泰德，是 16 年去的。要不，是另一个……马拉基。那么多回的开拔与归来：还有开拔了也许不归的。或者只回来一部分：鼻子没了……或者两只眼睛。或者——或者，见鬼！哦，见鬼！她攥紧拳头，指甲掐进掌心——别想了！
+她不知道那位「声名卓著」的伊迪丝·埃塞尔说那话是多久以前的事了……当时自然满副义愤填膺的做派，为了那男人的太太——伊迪丝·埃塞尔自然也「站」在太太那一边。（如今她却试图让你们『重归于好』。……想来是那位太太不常光顾伊迪丝·埃塞尔的茶会，要不然就是在场时太光彩夺目。多半是后者！）……多少年前？两年？没那么多！十八个月，那么？肯定不止！……肯定、肯定不止！……那些日子，你一想起点时光，脑子就疲软无力地摇晃，像读惯了过细的印刷字、累坏了的眼睛。……他准是哪个秋天开拔的……不对，是头一回出去时才赶在秋天。她弟弟的朋友泰德，是 16 年去的。要不，是另一个……马拉基。那么多回的开拔与归来：还有开拔了也许不归的。或者只回来一部分：鼻子没了……或者两只眼睛。或者——或者，见鬼！哦，见鬼！她攥紧拳头，指甲掐进掌心——神志全没了！
 
 ===Original===
 You’d think it must be that from what Edith Ethel had said. He hadn’t recognised the porter: he was reported to have no furniture. Then… She remembered.…
@@ -613,13 +613,14 @@ The minute Edith Ethel had finished saying the words:
 
 “The sum would be absolutely *crushing*.…” Valentine had realised that she had been talking about a debt owed by her miserable husband to the one human being she, Valentine, could not bear to think about. It had naturally at the same moment flashed upon her that Edith Ethel had been giving her his news: He was in new troubles: broken down, broken up, broke to the wide.… Anything in the world but broken in.… But broken… And alone.… And calling for her!
 ===Chinese===
-听伊迪丝·埃塞尔的话头，你会以为必是这么回事。他认不出搬运夫：据报道他没了家具。那么……她记起来了。……
+
+听伊迪丝·埃塞尔的话头，你会以为必是这么回事。他认不出门房：据报道他没了家具。那么……她记起来了。……
 
 那时她——见万诺斯特拉奇小姐之前十分钟；被从电话机嘴里吹出来之后十秒——正坐在一条上过清漆的脂松木长凳上，黑铁的凳腿箍靠着一面墙壁，那墙照非国教礼拜堂的俭朴风，刷了鱼雷灰的水粉涂料；而方才那一切，她是在十秒之内想完的。……可当时的情形*确实*就是如此！
 
 伊迪丝·埃塞尔话音一落，说的是：
 
-「这笔钱，绝对会是*压垮人*的。……”瓦伦丁登时明白了：她说的是她那可怜的丈夫欠下的债，债主偏偏是她瓦伦丁最不忍心想起的那一个人。同一瞬间她自然也闪过一个念头：伊迪丝·埃塞尔一直在给她通报他的消息：他陷进了新的麻烦：垮了，散了，荡然破产。……什么都可能，唯独不是「破」进来。……可是破了……而且孤身一人。……而且在呼唤她！
+「这笔钱，绝对会是*压垮人*的。……」瓦伦丁登时明白了：她说的是她那可怜的丈夫欠下的债，债主偏偏是她瓦伦丁最不忍心想起的那一个人。同一瞬间她自然也闪过一个念头：伊迪丝·埃塞尔一直在给她通报他的消息：他陷进了新的麻烦：垮了，散了，荡然破产。……什么都可能，唯独不会被驯服。……可是破了……而且孤身一人。……而且在呼唤她！
 
 ===Original===
 She could not afford—she could not bear!—to recall even his name or to so much as bring up before her mind, into which, nevertheless, they were continually forcing themselves, his grey-blond face, his clumsy, square, reliable feet; his humpish bulk; his calculatedly wooden expression; his perfectly overwhelming, but authentic omniscience.… His masculinity. His… his Frightfulness!
@@ -664,13 +665,14 @@ But perhaps you were not always with yourself spiritually; you went on explainin
 
 Well, for two years.… Oh, *call* it two years, for goodness’ sake, and get it over!… she must have been in… well, call *that* a “state of suspended animation” and get that over too! A sort of what they called inhibition. She had been inhibiting—*pro*hibiting—herself from thinking about herself. Well, hadn’t she been right? What had a b——y Pro-German to think about in an embattled, engrossed, clamouring nation: especially when she had not much liked her brother-Pro’s! A solitary state, only to be dissolved by… maroons! In suspension!
 ===Chinese===
+
 好大一摊子事。……对不起，她是说相当地、相当地多！……竟在十秒之内想完！到这会儿，多半已是十一秒。后来她才明白，所谓思考就是这么回事。当两条粗大而无动于衷的胳膊把你从电话机旁抱开，安放到一条铁箍长凳上，靠着那种大公立（女子）学校引以为乐的鱼雷灰水粉涂料石膏墙特有的冷冰冰……在那十分钟里，你发现自己想明白的，比两年还多。要不，也没有那么久远。
 
 这也许不足为怪。打个比方，倘若你两年没想过可水洗的涂料，然后一口气想了它十分钟，那十分钟里你就能想出好大一堆关于它的东西。多半把能想的都想尽了。当然啦，可水洗的涂料不比穷人——总与你同在。至少在那些回廊里它总在，只是不在精神层面。反过来说，你倒是*永远*与你同在！
 
 可你未必总在精神上与自己同在；你不歇气地讲解着该怎样呼吸，却不去想你这正过着的日子如何影响着你的……什么？不朽的灵魂？气场？人格？……反正是个什么！
 
-唉，两年来。……哦，看在老天的份上，就*叫它*两年，快些了结吧！……她一定是处于……唉，就把*那个*也叫作「假死状态」，也快些了结了吧！一种他们所谓的抑制。她一直在自行抑止——*禁*止——自己想到自己。哼，她难道不对吗？一个该——死的亲德分子，在一个同仇敌忾、倾国投入、喧嚣鼎沸的国度里，还有什么可想的：何况她对自己那帮亲德弟弟之流，本也没多少好感！一种离群索居的状态，只能靠……信号爆竹（maroons）！来解除。悬置着！
+唉，两年来。……哦，看在老天的份上，就*叫它*两年，快些了结吧！……她一定是处于……唉，就把*那个*也叫作「假死状态」，也快些了结了吧！一种他们所谓的抑制。她一直在自行抑止——*禁*止——自己想到自己。哼，她难道不对吗？一个该——死的亲德分子，在一个同仇敌忾、倾国投入、喧嚣鼎沸的国度里，还有什么可想的：何况她对同为亲德分子的那帮人，本也没多少好感！一种离群索居的状态，只能靠……信号爆竹（maroons）！来解除。悬置着！
 
 ===Original===
 But… Be conscientious with yourself, my good girl! *When that telephone blew you out of its mouth you knew really that for two years you had been avoiding wondering whether you had not been insulted!* Avoiding wondering that. And nothing else! No other qualified thing!
@@ -811,6 +813,7 @@ That magic night. It was just before dawn, the mists nearly up to their necks as
 
  Tristibus et.…”
 ===Chinese===
+
 唉，他没干！……可她呢？
 
 那个神奇的夜晚。正是黎明之前，雾几乎漫到他们的脖颈，一路随车涌动；天泛出一种薄暮似的苍白。还有一颗巨大的星！她只记得那一颗巨大的星，虽然按史实讲，当时还有一轮破破烂烂的月亮。可那颗星是*她*的好小子——她的命运之车就拴在它上面。……而他们当时正你一句我一句地引诗——不如说是抢着引，她记得：
@@ -818,7 +821,7 @@ That magic night. It was just before dawn, the mists nearly up to their necks as
 > 「Flebis et arsuro me, Delia, lecto
  
 
- Tristibus et.…”——德尔娅啊，你将在我这行将焚化的眠床边，含悲而……
+ Tristibus et.…」——德利娅啊，你将在我这行将焚化的眠床边，含悲而……
 
 ===Original===
 She exclaimed suddenly:
@@ -1084,6 +1087,7 @@ Scurrying along the corridors she said to herself:
 “Heaven help me, does it make *me* look more attractive?”
 
 ===Chinese===
+
 「他出征之前，把他的小狗留给我替他照看，」女孩说。「这也太不像话了！」
 
 瓦伦丁直起身子，说：
@@ -1095,8 +1099,6 @@ Scurrying along the corridors she said to herself:
 她一路小跑着穿过走廊，心里自问：
 
 「老天爷帮帮忙，这一招能让*我*显得更好看吗？」
-
----
 
 ===Original===
 She caught the Head, as she had anticipated, just on the point of going to her home in Fulham, an unattractive suburb but near a bishop’s palace nevertheless. It seemed somehow appropriate. The lady was episcopally-minded but experienced in the vicissitudes of suburban children: very astonishing some of them unless you took them very much in the lump.
@@ -1198,7 +1200,8 @@ It was queer, Valentine thought: This woman had known all about her—at any rat
 “It was the last thing you would think of him as doing,” the Head answered with a pale gleam of youth. “He was such a thorough man of the world. So awake!”
 
 ===Chinese===
-「我们从前常听说，」万诺斯特拉奇小姐说，「他如何从你们兄妹俩出生那天起，就跟你们说拉丁文。……他从前被目为怪人，可他是多么*正确*啊！……霍尔小姐（Miss Hall）说，你是她连想象都不曾想象过的最了不起的拉丁文大家。」
+
+「我们从前常听说，」万诺斯特拉奇小姐说，「他如何从你们姐弟俩出生那天起，就跟你们说拉丁文。……他从前被目为怪人，可他是多么*正确*啊！……霍尔小姐（Miss Hall）说，你是她连想象都不曾想象过的最了不起的拉丁文大家。」
 
 「这不是真的，」瓦伦丁说，「我没法用拉丁文*思考*。做不到这一点，就算不上真正的拉丁文大家。他当然是做得到的。」
 
@@ -1216,7 +1219,8 @@ And immediately Valentine conjured up the little, adoring female clique of Miss 
 “You don’t read my mother’s novels, I suppose.… It was she who did all my father’s writing for him. He couldn’t write, he was too impatient!”
 
 ===Chinese===
-「我哥哥和我准是古怪的一路人，」瓦伦丁说。「有这样一个父亲……当然，还有母亲！」
+
+「我弟弟和我准是古怪的一路人，」瓦伦丁说。「有这样一个父亲……当然，还有母亲！」
 
 万诺斯特拉奇小姐说：
 
@@ -1336,6 +1340,7 @@ Valentine exclaimed:
 “It appears,” Miss Wanostrocht said, “to be rather a mess.” She added: “That appears to be the only expression to use.”
 
 ===Chinese===
+
 叫她难以置信的是，单凭想象那人的妻子离开了他这么一件事，竟会让她这样滔滔不绝地发起议论来——活脱脱像她父亲滔滔不绝地发表他某一套别出心裁的理论！……她也的确有过一两回真的想到：要把肉体和精神的双重生活一并经营下去，不可能不担些风险。过去四年军事上的体能发展，确确实实造成了对身体价值的一种夸大。她明白，在那所学堂里，过去四年间，她一直被视为医生和神父二职的补充——倘若不是替代的话。……可是由此便演化出一套完整理论，说佩蒂古尔的谎话是大脑充氧过度的产物，这就走得太远了。……
 
 话虽如此，她终究是被剥夺了参加举国欢庆的资格；十有八九是伊迪丝·埃塞尔在万诺斯特拉奇小姐面前编派了她的丑闻。她有权借一番夸张的慷慨陈词，把这口气出出来！
@@ -1347,8 +1352,6 @@ Valentine exclaimed:
 「哦，他。……那太可怕了！」
 
 「看来，」万诺斯特拉奇小姐说，「事情相当糟糕。」她补了一句：「看来，这是唯一可用的措辞。」
-
----
 
 ===Original===
 For Valentine, that piece of news threw a blinding light upon herself. She was overwhelmingly appalled because that woman was in a nursing home. Because in that case it would not be sporting to go and see the husband!
@@ -1482,9 +1485,10 @@ Miss Wanostrocht appeared to have been brought to a complete stop: she leaned fo
 She had to have a moment to herself to digest what had the air of being new evidence of the baseness of Edith Ethel; she felt herself to be infuriated in regions of her own being that she hardly knew. That seemed to her to be a littleness in herself. She had not thought that she had been as little as that. It ought not to matter what people said of you. She was perfectly accustomed to think of Edith Ethel as telling whole crowds of people very bad things about her, Valentine Wannop. But there was about this a recklessness that was hardly believable. To tell an unknown person, encountered by chance on the telephone, derogatory facts about a third party who might be expected to come to the telephone herself in a minute or two—and, not only that—who must in all probability hear what had been said very soon after, from the first listener.… That was surely a recklessness of evil-speaking that almost outpassed sanity.… Or else it betrayed a contempt for her, Valentine Wannop, and what she could do in the way of reprisals that was extremely hard to bear!
 
 ===Chinese===
+
 万诺斯特拉奇小姐像是被彻底堵住了：她在椅子上俯身向前，嘴巴微微张着。瓦伦丁心里说了声「谢天谢地！」
 
-她需要独自缓上一刻，好消化这桩看上去是伊迪丝·埃塞尔卑劣行径的新证据的事；她觉得自己心头有几分连她自己都几乎不识得的角落正在冒火。这在她看来，是自己身上的一种小气。她不曾想到自己竟小气到这个地步。人家说你什么，本不该放在心上。她早已惯于把伊迪丝·埃塞尔想象成在成群成群的人们面前，讲她瓦伦丁·万诺普的坏话。可这件事里有一种几乎令人难以置信的鲁莽轻率。对一个在电话里偶然碰上的陌生人，讲述一个第三者的种种丑事——而这第三本人说不定一两分钟后就会自己来接电话——还不止如此——她还十有八九很快就会从第一个听者嘴里听到这些话。……这造起谣来可真是鲁莽得几乎越出了神志的边界。……再不然，这就暴露出一种对她瓦伦丁·万诺普的轻蔑——轻蔑她在报复手段上能有什么作为——这实在叫人难以忍受！
+她需要独自缓上一刻，好消化这桩看上去是伊迪丝·埃塞尔卑劣行径的新证据的事；她觉得自己心头有几分连她自己都几乎不识得的角落正在冒火。这在她看来，是自己身上的一种小气。她不曾想到自己竟小气到这个地步。人家说你什么，本不该放在心上。她早已惯于把伊迪丝·埃塞尔想象成在成群成群的人们面前，讲她瓦伦丁·万诺普的坏话。可这件事里有一种几乎令人难以置信的鲁莽轻率。对一个在电话里偶然碰上的陌生人，讲述一个第三者的种种丑事——而这第三者本人说不定一两分钟后就会自己来接电话——还不止如此——她还十有八九很快就会从第一个听者嘴里听到这些话。……这造起谣来可真是鲁莽得几乎越出了神志的边界。……再不然，这就暴露出一种对她瓦伦丁·万诺普的轻蔑——轻蔑她在报复手段上能有什么作为——这实在叫人难以忍受！
 
 ===Original===
 She said suddenly to Miss Wanostrocht:
@@ -1498,15 +1502,16 @@ Miss Wanostrocht said with a certain coldness:
 “I’m speaking at present.… I’m allowing myself the liberty—as a much older woman—in the capacity of a friend of your father. I have been, in short, trying to recall to you all that you owe to yourself as being an example of his training!”
 
 ===Chinese===
+
 她突然对万诺斯特拉奇小姐说：
 
-「我说！您这是拿我当我父亲朋友的女儿说话呢，还是拿我当校长手下的体育教员说话？」
+「我说！您这是以家父朋友的身份同他女儿说话呢，还是以校长的身份同体育教员说话？」
 
 这位女士微红的脸上又泛起了一层血色。方才瓦伦丁让自己的嗓音跟她的嗓音齐鸣了那么久，她确实被惹恼了；因为虽说瓦伦丁对校长的好恶几乎一无所知，她却见过一两次：她在一句字斟句酌的句子中间被打断时，露出显著的不悦。
 
 万诺斯特拉奇小姐带着几分冷淡说：
 
-「此刻我是在说话。……我是在容许自己冒昧——以一个年长许多的女性的身份——以令尊故友的身份。简而言之，我一直想要提醒你的，是：身为他那套教育的一个典范，你对自己负有多少亏欠！」
+「此刻我是在说话。……我是在容许自己冒昧——以一个年长许多的女性的身份——以令尊故友的身份。简而言之，我一直想要提醒你的，是：身为他那套教育的一个典范，你对自己负有多重的本分！」
 
 ===Original===
 Involuntarily Valentine’s lips formed themselves for a low whistle of incredulity. She said to herself:
@@ -1864,11 +1869,12 @@ The Sergeant said to the rejoined Lance-Corporal whose box now hung correctly on
 Wen they Mills bombs come ’e was to send ’is Man into Hay Cumpny dugout fer a fatigue to bring ’em along ’ere, but Hay Cumpny could keep is little lot fer ’isself.
 
 ===Chinese===
+
 军士对重新归队的下士说——那人的小箱子此刻端端正正挂在他泥糊糊的胸口：
 
-「这回你该等在 **H** 哨上！」他们要沿堑壕走过去，在另一条壕汇进来的地方等着——半截埋在土里的波纹铁皮上，有个拿白灰刷的大大的 A。「一个大大的 **H** 跟个牛蹄印子，你总还认得出吧，下士？」他耐心十足。
+「这回你该等在 **A** 哨上！」他们要沿堑壕走过去，在另一条壕汇进来的地方等着——半截埋在土里的波纹铁皮上，有个拿白灰刷的大大的 A。「一个大大的 **A** 跟个牛蹄印子，你总还认得出吧，下士？」他耐心十足。
 
-等那些米尔斯手榴弹（Mills bombs）到了，他就把他那个兵派进 **H** 连掩蔽部支个公差，把手榴弹搬到这儿来；不过 H 连自己那点儿货，尽可以他们自己留着。
+等那些米尔斯手榴弹（Mills bombs）到了，他就把他那个兵派进 **A** 连掩蔽部支个公差，把手榴弹搬到这儿来；不过 A 连自己那点儿货，尽可以他们自己留着。
 
 ===Original===
 An if they Mills Bombs did’n’ come the Corporal’d better manufacture them on ’is own. An not make no mistakes!
@@ -2278,6 +2284,7 @@ Aranjuez, taking his place beside the trench-face, said:
 It looked like that. For almost immediately all the guns had fallen silent except for one or two that bumped and grumped.… It had all been just for fun, then!
 
 ===Chinese===
+
 蒂金斯对担架兵们说：
 
 「先抬德国佬。他还活着。我们的人死了。」他死得相当彻底。蒂金斯俯身看那德国佬的时候留意过，他其实已经没有一颗你所谓的脑袋了，虽说原处还剩点什么。那是什么干的？
@@ -2287,8 +2294,6 @@ It looked like that. For almost immediately all the guns had fallen silent excep
 「您可真够沉得住气的，长官。真沉得住气。我从没见谁拔刀拔得那么慢！」他们眼睁睁看那德国佬跳了一段肚皮舞（*danse du ventre*）！那可怜虫从头到尾被好几杆步枪和小伙子的左轮指着。要不是怕打着蒂金斯，他们八成还会多赏他几枪。有五六个德国佬在各处跳进了这段堑壕。疯得跟三月的野兔似的！……那家伙两眼都被打穿了，这一事实似乎让小阿兰胡埃斯充满了异样的恐怖。他说，一想到自己会瞎，他就会发疯，因为巴约勒的茶馆里有个姑娘，要是他、阿兰胡埃斯的脸蛋毁了，一个叫斯波福思的威尔特郡团的家伙就会把她抢走。他一想到这个就当真呜咽起来，随后又通报消息：这一场据认为是虚惊——他是说，一场佯攻，为了把兵力从真正动手的别处引开。那么，别处八成正闹着挺像样的地狱。
 
 看样子正是如此。因为几乎是立刻，所有的炮都哑了，只剩下一两门还在咕咚咕咚发着牢骚。……这么说，这一切只是为了逗乐子！
-
----
 
 ===Original===
 Well, they were damn near Bailleul now. They would be driven past it in a day or two. On the way to the Channel. Aranjuez would have to hurry to see his girl. The little devil! He had overdrawn his confounded little account over his girl, and Tietjens had had to guarantee his overdraft—which he could not afford to do. Now the little wretch would probably overdraw still more—and Tietjens would have to guarantee still more of an overdraft.
@@ -2316,7 +2321,8 @@ A voice, just under his camp-bed, said:
 It hadn’t been as considerable of a shock as you might have thought to a man just dozing off. Not really as bad as the falling dream: but quite as awakening.… His mind had resumed that sentence.
 
 ===Chinese===
-那一小股灰白色的物件，摸到壕跟前的不过十来个——这个蒂金斯知道，因为，手里端着一把戏剧情节十足的左轮枪，还带着一帮其实更该去抬走那个倒霉德国佬的家伙——那德国佬因此多等了半个钟头才有人照管——那帮家伙扛着米尔斯手榴弹，像扛着梨子的人，他领着头，左轮枪在前，绕过五六个转折部闪转腾挪，毒气余味还浓得很，呛得他肺里难受……像个玩「我发现你啦！」的孩子。就是这么回事。……结果只撞见好几堆汤姆米大兵，围着些倒霉的物件站着，那些物件不是吓得发抖、湿透了雨水和汗，就是为刚才那趟漂亮小跑直喘。……
+
+那一小股灰白色的物件，摸到壕跟前的不过十来个——这个蒂金斯知道，因为，手里端着一把戏剧情节十足的左轮枪，还带着一帮其实更该去抬走那个倒霉德国佬的家伙——那德国佬因此多等了半个钟头才有人照管——那帮家伙扛着米尔斯手榴弹，像扛着梨子的人，他领着头，左轮枪在前，绕过五六个转折部闪转腾挪，毒气余味还浓得很，呛得他肺里难受……像个玩「我发现你啦！」的孩子。就是这么回事。……结果只撞见好几堆汤米大兵，围着些倒霉的物件站着，那些物件不是吓得发抖、湿透了雨水和汗，就是为刚才那趟漂亮小跑直喘。……
 
 于是，这一小股为逗乐子牺牲掉的灰白物件，本意是……本意是最——最——那么……
 
@@ -2484,6 +2490,7 @@ The Sergeant said:
 It was almost a disappointment: in an hour or so, without bombs, they might all have been done with. As quiet as the seventeenth century: in heaven.… The beastly bombs would have to explode before that, now! They might, in consequence, survive.… Then what was he, Tietjens, going to do! Take orders! It was thinkable.…
 
 ===Chinese===
+
 他说：
 
 「那些该死的米尔斯手榴弹到底来不来？」
@@ -2492,7 +2499,7 @@ It was almost a disappointment: in an hour or so, without bombs, they might all 
 
 「十分钟里头就到，长官。**阿连（A 连）**刚打来电话，说这就在送来的道儿上了。」
 
-这几乎叫人失望：再过一个来钟头，倘若没有手榴弹，他们兴许就统统了结了。像十七世纪一样安静：在天国里。……可如今，那些畜生手榴弹非得在那之前炸响不可了！这么着，他们兴许还能活下来。……那么他蒂金斯到时候可怎么办！听人号令！这倒不是不能想。……
+这几乎叫人失望：再过一个来钟头，倘若没有手榴弹，他们兴许就统统了结了。像十七世纪一样安静：在天国里。……可如今，那些畜生手榴弹非得在那之前炸响不可了！这么着，他们兴许还能活下来。……那么他蒂金斯到时候可怎么办！受圣职当牧师！这倒不是不能想。……
 
 ===Original===
 He said:
@@ -2656,12 +2663,13 @@ The men wavered like the edge of a field of tall grass with the wind running alo
  W’ere’s me swegger-kine, you fellers!’”
 
 ===Chinese===
+
 「听见长官说的没。……咱们叫他膈应了，咱们！……这不，带着咱家妞儿上园子里遛弯儿来着，俺们。……」话虽如此，他们还是斜着眼往上瞟彼此的钢盔檐，说：「往前推它一丁点儿，奥勒斯。……你把你的马缰绳勒紧点儿，厄布！」他们嘻嘻哈哈地懊恼着，一派满不在乎的粗话：他们刚捞着三十六个钟头的假。一个家伙哼出声来，比哼哼响一些：
 
 > 「『俺顺着布洛涅林子遛达呀
  
 
- 一副独立不羁的派头…… …
+ 一副独立不羁的派头……
  
 
  俺那耍派头的手杖棍儿哪儿去啦，伙计们！』」
@@ -2940,7 +2948,8 @@ Mckechnie said:
 “That’s the damnable thing! Terence is ratty with him. He won’t take a pill!”
 
 ===Chinese===
-奇怪的是，这种境遇总能把男人身上蛰伏的女人气逼出来。那个德国傻教授的理论是什么来着……公式？「M 加 Wx 等于 Man」？……唉，若不是上帝早已发明了女人，男人到头来也只好自己动手发明。在这种地方。人就多愁善感起来。他，蒂金斯，正在多愁善感起来。他说：
+
+奇怪的是，这种境遇总能把男人身上蛰伏的女人气逼出来。那个德国傻教授的理论是什么来着……公式？「My 加 Wx 等于 Man」？……唉，若不是上帝早已发明了女人，男人到头来也只好自己动手发明。在这种地方。人就多愁善感起来。他，蒂金斯，正在多愁善感起来。他说：
 
 「特伦斯今儿早上怎么说他的？」
 
@@ -3086,11 +3095,12 @@ The fact that the battalion was remarkably ably commanded and unusually well-dis
 It had been, as Tietjens felt all over his body, nearly more than flesh and blood could stand. Do what the C.O. had been able to do to husband his men, and, do what discipline could do to aid in the process, the battalion was reduced to not more than a third of what would have been a reasonable strength for the position it had had to occupy—and to abandon. And it was small comfort to the men that the Wiltshires on their right and the Cheshires on their left were in far worse case. So the aspect of the Old Man as a b——y h‑ll of a pusher became foremost in their considerations.
 
 ===Chinese===
+
 于是，那个令他本人感到特别不适的因素，这时登场了。
 
 这个营指挥得出奇之好、纪律出奇之严，旅里也好师里也好，自然都没漏掉这一层。何况这个旅也恰好出类拔萃。于是——这类事甚至在阵地战最终瓦解前的混乱岁月里也确实会发生——这个旅被挑去据守预计敌军各师进攻将最凶的地段，这个营又被挑去据守那段最凶地段里最凶的几个点。指挥官高效率孵出的鸡崽儿，回窝栖息来了。
 
-那情形，正如蒂金斯浑身上下感到的，几乎超过了血肉之躯所能承受。指挥官想尽办法爱惜兵力，纪律想尽办法从旁帮衬，这个营还是被消耗到不足三分之一——若论它不得不据守、复不得不放弃的那处阵地，三分之一本已算是合理的兵力。而右翼的威尔特郡团、左翼的柴郡团处境远更糟糕，这对士兵们没多少安慰可言。于是在他们的盘算里，老头子那个「该——见——的拼命往上顶」的形象占了首位。
+那情形，正如蒂金斯浑身上下感到的，几乎超过了血肉之躯所能承受。指挥官想尽办法爱惜兵力，纪律想尽办法从旁帮衬，这个营还是被消耗到不足据守——复又不得不放弃——那处阵地所需合理兵力的三分之一。而右翼的威尔特郡团、左翼的柴郡团处境远更糟糕，这对士兵们没多少安慰可言。于是在他们的盘算里，老头子那个「该——见——的拼命往上顶」的形象占了首位。
 
 ===Original===
 To a sensitive officer—and all good officers in this respect are sensitive—the psychology of the men makes itself felt in innumerable ways. He can afford to be blind to the feelings of his officers, for officers have to stand so much at the hands of their seniors before the rules of the service give them a chance to retaliate, that it takes a really bad Colonel to put his own mess in a bad way. As officer you *have* to jump to your C.O.’s orders, to applaud his sentiments, to smile at his lighter witticisms and to guffaw at those that are more gross. That is the Service. With the Other Ranks it is different. A discreet warrant-officer will discreetly applaud his officer’s eccentricities and good humours, as will a Sergeant desirous of promotion; but the rank and file are under no such compulsion. As long as a man comes to attention when spoken to that is all that can be expected of him. He is under no obligation to understand his officer’s witticisms so he can still less be expected to laugh at or to repeat them with gusto. He need not even come very smartly to attention.…
@@ -3334,9 +3344,10 @@ An immense sense of those grimy, shuffling, grouching, dirty-nosed pantomime-sup
 “Captain Mckechnie, you can fall out. And you will return to duty. Your own duty. In proper headdress.”
 
 ===Chinese===
+
 可是话得说回来：这个营是整个战局的要害穴。旅、师、集团军、英国远征军、协约国联军，各自的薄弱环节都牵在这儿。……要是德国佬从这儿捅穿过去。……*Fuit Ilium et magna gloria*……（伊利昂城连同它的赫赫荣光俱逝……）实在谈不上什么荣光！
 
-他必须为这个营尽心竭力。那个可怜的、该——的营。也为那些可怜的、该——的打诨插科的丑角们——前几天他还答应过，圣诞节给他们弄德鲁里巷剧院的票。……那些可怜的家伙却说，他们更爱去肖尔迪奇帝国剧院，要么就是老巴勒姆剧院。……这正是英格兰的典型做派。德鲁里巷是这一个族类的经典正宗（*locus classicus*），可这些拉格泰姆的……英雄们——就叫他们英雄吧！——偏偏爱肖尔迪奇和巴勒姆！
+他必须为这个营尽心竭力。那个可怜的、该——的营。也为那些可怜的、该——的打诨插科的丑角们——前几天他还答应过，圣诞节给他们弄德鲁里巷剧院的票。……那些可怜的家伙却说，他们更爱去肖尔迪奇帝国剧院，要么就是老巴拉姆剧院。……这正是英格兰的典型做派。德鲁里巷是这一个族类的经典正宗（*locus classicus*），可这些拉格泰姆的……英雄们——就叫他们英雄吧！——偏偏爱肖尔迪奇和巴拉姆！
 
 对那些满身油污、拖着脚步、嘟嘟囔囔、鼻头脏兮兮的哑剧群众演员，一股巨大的悲悯涌上他心头，还有一股强烈的愿望，想给他们一点好运，于是他说：
 
@@ -3414,9 +3425,10 @@ That was Mckechnie all over. He never brought his mad fits to a crisis. That mad
 Tiring people! Without manners!… They would presumably run the world now. It would be a tiresome world.
 
 ===Chinese===
+
 他对麦克凯克尼说：
 
-「有个叫贝默——我是说格里菲斯的家伙，09号格里菲斯，听说师部滑稽剧团正要找他。等他吃完早饭，我就把他给你派过去。他的短号吹得一流。」
+「有个叫贝默——我是说格里菲斯的家伙，09 号格里菲斯，听说师部滑稽剧团正要找他。等他吃完早饭，我就把他给你派过去。他的短号吹得一流。」
 
 麦克凯克尼说：
 
@@ -3458,13 +3470,14 @@ Or perhaps it had! There was certainly the sonnet. Tietjens had written it in tw
 But things had got in the way. A fellow called 09 Evans had got himself killed over their feet. In the hut. Then they had been busy: with the Draft!
 
 ===Chinese===
+
 信封里装的其实是一首十四行诗。是蒂金斯为了散心，按麦克凯克尼口授的韵脚写成的……在紧张时刻为散心而写。……
 
 他们一同熬过好几个紧张时刻。按说这该在他们之间结下一条纽带。并没有。……想想吧，跟一个高地—牛津—东区佬结什么纽带！
 
 要么就是结下了！那首十四行诗总归是在的。蒂金斯记得，他用了两分半钟写成，为的是把妻子的念头从脑子里赶出去——她那时正闹得他不得安生。……两分半钟忘掉西尔维娅！一桩幸事！……可麦克凯克尼偏把它当成一纸战书。对他拉丁文造诣的战书。他当场就揽下活计，要在两分钟内把那首十四行诗翻成拉丁文六音步。要么四分钟。……
 
-可事情总来插杠子。一个叫09号埃文斯的家伙在他们脚边送了命。就在营房小屋里。跟着他们就忙起来了：接收补充兵！
+可事情总来插杠子。一个叫 09 号埃文斯的家伙在他们脚边送了命。就在营房小屋里。跟着他们就忙起来了：接收补充兵！
 
 ===Original===
 Apparently Mckechnie had sealed up that sonnet in an envelope. In *that* envelope. Then and there. Apparently Mckechnie had been inspired with a blind, Celtic, snorting rage to prove that he was better as a Latinist than Tietjens as a sonnetteer. Apparently he was still so inspired. He was mad to engage in competition with Tietjens.
@@ -3578,9 +3591,10 @@ In the next sector, in front of the Headquarters’ dugout sacking they found on
 Mckechnie plunged at once into the story of the sonnet. The Lance-Corporal had, of course, a large number of papers for Tietjens to sign. An untidy, buff and white sheaf, so Mckechnie had time to talk. He wished to establish himself as on a level with the temporary C.O. At least intellectually.
 
 ===Chinese===
+
 这意味着，战争的结束已经在望。
 
-在隔壁防区，营部掩蔽部钉着麻袋帘子的入口外，他们只找到阿兰胡埃斯中尉和文书室的达克特下士。两个都是好孩子；那下士生着一双很长很好看的腿。他走路脚步抬得利落，可一本正经说话的时候，总拿这只鞋去蹭那只脚踝。不知道是谁家的私生子。
+在隔壁防区，营部掩蔽部钉着麻袋帘子的入口外，他们只找到阿兰胡埃斯少尉和文书室的达克特下士。两个都是好孩子；那下士生着一双很长很好看的腿。他走路脚步抬得利落，可一本正经说话的时候，总拿这只鞋去蹭那只脚踝。不知道是谁家的私生子。
 
 麦克凯克尼立刻一头扎进那首十四行诗的掌故里。下士当然抱来一大摞要蒂金斯签署的文件。一沓黄白相间、乱七八糟的纸，麦克凯克尼于是有了说话的工夫。他想把自己摆到跟这位临时指挥官平起平坐的位置上。至少在智力上。
 
@@ -3612,11 +3626,12 @@ These particular two papers ought not to have been brought to Tietjens. He held 
 This was what His Majesty’s Expeditionary Force had come to. You had four of its warriors, four minutes before the zero of a complete advance of the whole German line, all interested in sonnets.… Drake and his game of bowls—in fact repeated itself!… Differently, of course! But times change.
 
 ===Chinese===
+
 二把手是团队消费合作社（Regimental Institute）名义上的管理者：他是社长，照理会照管弟兄们的台球桌、历书、十五子棋盘、足球靴。……可指挥官宁愿把这几本账攥在自己手里。蒂金斯把这看作一种轻慢。也许并不是！
 
 他脑子里飞快地闪过一个念头：指挥官没准儿手头拮据——虽说这实在不干他的事。……近卫骑兵部对一个叫 64 号史密斯的列兵入伍前的事务，表现出急切的兴趣。他们火气冲天地第三次索要此人的宗教信仰、先前住址和真名实姓的详情。……这无疑是反谍部门在忙活。……可白厅更火气冲天地关心着一桩质询的答复：1915 年 1 月某训练营团级基金的收支处分。……都过去这么久了！上帝的磨盘磨得慢啊。……那件质询还附着旅长一张私人便条，说他看在老天的份上，恳请指挥官答复这些质询，否则只好开庭调查。
 
-偏偏是这两份文件，本不该送到蒂金斯跟前。他把它们夹在左手拇指和食指之间，把那份关于 64 号史密斯·S. 的质询——看着相当紧急——夹在食指和中指之间，就这样递给了达克特下士。那个清清爽爽的金发好孩子，此刻正用知己的低声，跟阿兰胡埃斯中尉谈论彼特拉克体和莎士比亚体十四行诗的异同。……
+偏偏是这两份文件，本不该送到蒂金斯跟前。他把它们夹在左手拇指和食指之间，把那份关于 64 号史密斯·S. 的质询——看着相当紧急——夹在食指和中指之间，就这样递给了达克特下士。那个清清爽爽的金发好孩子，此刻正用知己的低声，跟阿兰胡埃斯少尉谈论彼特拉克体和莎士比亚体十四行诗的异同。……
 
 陛下之远征军就落到这步田地。德军全线总攻的零时之前四分钟，你有它麾下四名战士，个个埋头于十四行诗。……德雷克和他那局木球戏——居然当真又重演了！……当然，重演得不一样！时代到底变了。
 
@@ -3792,7 +3807,8 @@ Tietjens said:
 They were at the highest point of the trenches that ran along a hillside. So they were exposed. The wind had undoubtedly freshened, coming down the hill. In front and behind, along the trench, they could see views. Land, some green, greyish trees.
 
 ===Chinese===
-「我要是替他们挡下一发，长官，请您告诉南希·特鲁伊特，说我……」
+
+「我要是挨了一下，长官，请您告诉南希·特鲁伊特，说我……」
 
 蒂金斯说：
 
@@ -4046,13 +4062,14 @@ The man replied with an agreeable, cultured throaty intonation:
 “And what,” Tietjens asked, “was your agreeable name?… I’m obliged to ask you that question. I don’t want to insult you.”
 
 ===Chinese===
+
 「我问你，你战前干的到底是哪门子行当？」
 
 那人回话，嗓音圆润带痰，一副有教养的腔调：
 
 「我是个新闻记者，长官。社会主义报纸。极左！」
 
-「那么，」蒂金斯问，「你那位讨人喜欢的名字是？……这个问题我不得不问。我不想侮辱你。」
+「那么，」蒂金斯问，「你那讨人喜欢的名字是？……这个问题我不得不问。我不想侮辱你。」
 
 ===Original===
 In the old regular army it was an insult to ask a private if he was not going under his real name. Most men enlisted under false names.
@@ -4354,7 +4371,8 @@ He looked at Tietjens with infuriated eyes.
 “Look here. You’re an educated man, aren’t you? The sort of man that could write a book. You write a book about that. You write to the papers about it. You’d be more use to the Army doing that than being here. I daresay you’re a good enough officer. Old Campion is too keen a commander to stick a rotten officer into this job, godson or no godson.… Besides, I don’t believe the whole story about you. If a General wanted to give a soft godson’s job to a fellow, it would be a soft job and a fat one. He wouldn’t send him here. So take the battalion with my blessing. You won’t worry over it more than I have: the poor bloody Glamorgan’s.”
 
 ===Chinese===
-「你听着！」他说，「你是个受过教育的人……这场战争最坏的是什么？最*坏*的是什么？你说给我听！」他的胸膛开始起伏。「就是他们不放过我们。从来不！一个都不放过！他们要是放过我们，我们还能打仗。可从来没有。……谁都不放过！还不光是营里那些该死的文书，虽说我搞不来文书。从来搞不来，往后也搞不来。……是家里的人。自己家里人。老天爷在上，你总以为一个可怜虫蹲在战壕里的时候，他们总该放过他吧。……见鬼：我住院的时候还收到过律师的信，谈家里的纠纷。你想想！……想想看！我不是说商家催账那种信。是自家人。我甚至连麦克凯克尼那样的浑老婆都没有——虽说人家说你倒有一个。我老婆有点儿挥霍，孩子们开销大。这已经够烦的了。……可我父亲十八个月前死了。他和我叔合伙。开营造行。他们想把他名下的生意份额从遗产里抠掉，让我老母亲一个子儿不剩。我弟弟妹妹又把遗产官司拖进大法官法院（Chancery），为的是追回我父亲贴补我老婆孩子的那一点点。我驻印度的时候，我老婆孩子住在我父亲家。……如今我在这边。……我的律师说，他们能从我那份里抠：扣他们娘儿几个的赡养费。他管这叫「赠与失效原则」（doctrine of ademption）……失效……原则……我当军士那会儿日子倒好过些，」他阴郁地补了一句，「可军士们也没人放过。总归有小娘们儿追着他们。再不然就是老婆跟比利时人好上了，还有人为这个写信来告状。D连的卡茨中士每礼拜收到一封匿名信，说的都是他老婆。你让他怎么尽职责！可他照尽。我呢，到今天为止也一样。……”他带着重新涌起的火气补充道：
+
+「你听着！」他说，「你是个受过教育的人……这场战争最坏的是什么？最*坏*的是什么？你说给我听！」他的胸膛开始起伏。「就是他们不放过我们。从来不！一个都不放过！他们要是放过我们，我们还能打仗。可从来没有。……谁都不放过！还不光是营里那些该死的文书，虽说我搞不来文书。从来搞不来，往后也搞不来。……是家里的人。自己家里人。老天爷在上，你总以为一个可怜虫蹲在战壕里的时候，他们总该放过他吧。……见鬼：我住院的时候还收到过律师的信，谈家里的纠纷。你想想！……想想看！我不是说商家催账那种信。是自家人。我甚至连麦克凯克尼那样的浑老婆都没有——虽说人家说你倒有一个。我老婆有点儿挥霍，孩子们开销大。这已经够烦的了。……可我父亲十八个月前死了。他和我叔合伙。开营造行。他们想把他名下的生意份额从遗产里抠掉，让我老母亲一个子儿不剩。我弟弟妹妹又把遗产官司拖进大法官法院（Chancery），为的是追回我父亲贴补我老婆孩子的那一点点。我驻印度的时候，我老婆孩子住在我父亲家。……如今我在这边。……我的律师说，他们能从我那份里抠：扣他们娘儿几个的赡养费。他管这叫『赠与失效原则』（doctrine of ademption）……失效……原则……我当军士那会儿日子倒好过些，」他阴郁地补了一句，「可军士们也没人放过。总归有小娘们儿追着他们。再不然就是老婆跟比利时人好上了，还有人为这个写信来告状。D连的卡茨中士每礼拜收到一封匿名信，说的都是他老婆。你让他怎么尽职责！可他照尽。我呢，到今天为止也一样。……」他带着重新涌起的火气补充道：
 
 「你听着。你是个受过教育的人，不是吗？是能写书的那路人。你就写一本书，写这个。你给报纸写信去说这个。你干这个比蹲在这儿对军队更有用。我估摸你这军官当得还算够格。老坎皮恩眼力太毒，绝不会把一个烂军官塞进这个位子，教子也罢、不是教子也罢。……再说，你的那些传闻我一个字也不信。一个将军要是想给哪个家伙安个照顾教子的闲差，那差事得又轻闲又肥。他不会把人派到这儿来。所以，带上我的祝福把这个营收下吧。你为它操的心不会比我多：这个可怜的、该死的格拉摩根郡团。」
 
@@ -4362,7 +4380,8 @@ He looked at Tietjens with infuriated eyes.
 So he had his battalion! He drew an immense breath. The bumps began to come back along the line. He figured those shells as being like sparrow-hawks beating along a hedge. They were probably pretty accurate. The Germans were pretty accurate. The trenches were probably being knocked about a good deal, the pretty, pinkish gravel falling about in heaps as it would lie in a park, ready to be spread on paths. He remembered how he had been up on the Montagne Noire, still, thank God, behind where they were now. Why did he thank God? Did he really care where the Army was. Probably! But enough to say “thank God” about? Probably too.… But as long as they kept on at the job did anything matter? Anything else? It was keeping on that mattered. From the Montagne Noir he had seen our shells bursting on a thinnish line in the distance, in shining weather. Each shell existing in a white puff, beautifully. Forward and backward along the line.… Under Messines village. He had felt exhilaration to think that our gunners were making such good practice. Now some Hun on a hill was feeling exhilaration over puffs of smoke in our line!… But he, Tietjens was… Damn it, he was going to make two hundred and fifty quid towards living with Valentine Wannop—when you really *could* stand up on a hill… anywhere!
 
 ===Chinese===
-这么说他有营了！他深深吸了一大口气。闷响开始重新沿着防线滚来。他把那些炮弹想象成贴着树篱掠行的雀鹰。它们多半打得相当准。德国人打得相当准。战壕多半正被砸得够呛，那漂亮的淡红色砾石成堆成堆地坍落，就像码在公园里等着铺上小径的模样。他记起自己曾登上蒙塔涅努瓦山（Montagne Noire，法语「黑山」）——谢天谢地，那地方还在他们如今防线的后面。他为什么谢天谢地？他真在乎大军在哪儿吗？多半在乎！可在乎到要说「谢天谢地」的地步吗？多半也。……可只要他们还在把差事撑下去，别的还重要吗？还有什么别的事？要紧的就是撑下去。从蒙塔涅努瓦山上，他望见过我们的炮弹在远处一条细细的战线上炸开，那天日光耀眼。每一发都在一蓬白烟里存在，漂漂亮亮。沿战线往前、又往后。……就在梅西讷（Messines）村底下。他当时心里一阵振奋，想到我们的炮手打得这么准。此刻某个山头上的德国佬正为我方战线上的一蓬蓬烟振奋呢！……而他，蒂金斯，他……见鬼，他要掏出二百五十镑来，贴补同瓦伦丁·万诺普过日子的开销——等到人真*能*在一座山岗上站起来的时候……随便哪儿都行！
+
+这么说他有营了！他深深吸了一大口气。闷响开始重新沿着防线滚来。他把那些炮弹想象成贴着树篱掠行的雀鹰。它们多半打得相当准。德国人打得相当准。战壕多半正被砸得够呛，那漂亮的淡红色砾石成堆成堆地坍落，就像码在公园里等着铺上小径的模样。他记起自己曾登上蒙塔涅努瓦山（Montagne Noire，法语「黑山」）——谢天谢地，那地方还在他们如今防线的后面。他为什么谢天谢地？他真在乎大军在哪儿吗？多半在乎！可在乎到要说「谢天谢地」的地步吗？多半也。……可只要他们还在把差事撑下去，别的还重要吗？还有什么别的事？要紧的就是撑下去。从蒙塔涅努瓦山上，他望见过我们的炮弹在远处一条细细的战线上炸开，那天日光耀眼。每一发都在一蓬白烟里存在，漂漂亮亮。沿战线往前、又往后。……就在梅西讷（Messines）村底下。他当时心里一阵振奋，想到我们的炮手打得这么准。此刻某个山头上的德国佬正为我方战线上的一蓬蓬烟振奋呢！……而他，蒂金斯，他……见鬼，他要挣下二百五十镑，拿来贴补同瓦伦丁·万诺普过日子的开销——等到人真*能*在一座山岗上站起来的时候……随便哪儿都行！
 
 ===Original===
 The Adjutant, Notting, looked in and said:
@@ -4530,9 +4549,10 @@ The other cried out:
 “I’ve got cancer. A big swelling under the armpit.” He passed his hand over his bare flesh through the opening of his shirt, the long arm disappearing to the elbow. “Good God… I suppose when I said my pals had gone back on me you thought I’d asked them for help and been refused. I haven’t.… They’re all killed. That’s the worst way you can go back on a pal, isn’t it? Don’t you understand men’s language?”
 
 ===Chinese===
+
 蒂金斯分辩道：
 
-「我不清楚那些章程。你方才说你清楚……」
+「我不清楚那些章程。你方才说你得了……」
 
 对面那位喊道：
 
@@ -4636,6 +4656,7 @@ A problem worried him. He did not like putting it since it might seem to questio
 He had hit on the Colonel’s heel of Achilles.
 
 ===Chinese===
+
 他是铁了心要走一趟战壕。他必须……那句话怎么说来着……「寻一处可与上苍独对的地方」。他也仍抱着那个信条：必须让弟兄们看看他那条面粉口袋似的身躯，一路梦游般踱过去；可神情是留神的。
 
 有个难题困扰着他。他不愿意提，因为提了似乎就是在质疑上校的军事才干。他把话裹了一层说：上校对于同左右翼友邻单位保持联络，可有什么特别的高见？还有传令递信方面。
@@ -4643,8 +4664,6 @@ He had hit on the Colonel’s heel of Achilles.
 ……那是蒂金斯的一桩痴念。他若能做主，会叫全营日夜操练通讯联络。他始终没能发现这个营里采取过任何这类预防措施。左右两翼的营里也没有。……
 
 他正好撞在了上校的阿喀琉斯之踵上。
-
----
 
 ===Original===
 In the open it became evident: more and more and more and always more evident! The news that General Campion was taking over that command had changed Tietjens’ whole view of the world.
@@ -4746,11 +4765,12 @@ It occurred to him now that, very likely, the urgent announcements from Staff of
 On the other hand, the whole thing might be a plant of the Huns. The paper—the movement order—might have been meant to reach our Army Headquarters. On the face of it, important movement orders do not lie about in Company offices. Not usually. The Huns might be trying to call our attention to this part of the line whilst their real attack might be coming somewhere else. That again was unlikely because that particular part of the line was so weak owing to poor General Puffles’ unpopularity with the great ones at home that the Huns would be mad if they attacked anywhere else. And the French were hurrying up straight to that spot in terrific force. He might then be a hero!… But he didn’t look like a hero!
 
 ===Chinese===
+
 这桩事留给蒂金斯的，是那家伙被问到打算怎么处置偷来的连队公款时所用的那句话。他要去托特纳姆宫路开一家小糖果铺。他从前，不消说，是个跑堂的：在老康普顿街。蒂金斯迷迷糊糊地想，此人往后会有什么下场。他们对逃兵是怎么处置的？也许拘押起来：也许叫他们在战俘营里当军士。他是回不去德国了。……留给他的就是这些——还有他在那一幕里感到的恐惧与憎恶：仿佛那件事使他自己也堕落了似的。他把这事从心里撂开了。
 
 他现在想到，参谋部各方面那些紧急通报，很可能正是那页纸招出来的！那页令人作呕的家伙想要抢走的纸。他记得，自己当时觉得那么恶心，以至懒得叫人给那家伙上镣铐。……这就引出一串问题：一个人会一面开小差、一面拒绝背叛自己的祖国吗？咳，也可能。人的性格里的矛盾没有个完。看看指挥官：干练的军官和昏聩的蠢驴合于一身：连军务上也如此！
 
-反过来，整桩事也可能是德国佬设的局。那页纸——那道调动命令——也许本来就是打算送到我方集团军司令部去的。明摆着，要紧的调动命令不会乱丢在连部办公室里。通常不会。德国佬或许想把我们注意力引到这段防线上，而真正的进攻落在别处。可这又不象，因为恰是那段防线最薄弱——都怪可怜的帕夫尔斯将军在国内大人物那儿不吃香——德国佬要是改打别处才是疯了。何况法军正以雷霆之势直扑那一点。那么，他倒可能是位英雄！……可他那长相不像英雄！
+反过来，整桩事也可能是德国佬设的局。那页纸——那道调动命令——也许本来就是打算送到我方集团军司令部去的。明摆着，要紧的调动命令不会乱丢在连部办公室里。通常不会。德国佬或许想把我们注意力引到这段防线上，而真正的进攻落在别处。可这又不像，因为恰是那段防线最薄弱——都怪可怜的帕夫尔斯将军在国内大人物那儿不吃香——德国佬要是改打别处才是疯了。何况法军正以雷霆之势直扑那一点。那么，他倒可能是位英雄！……可他那长相不像英雄！
 
 ===Original===
 This sort of complication was wearisome nowadays, though once it would have delighted him to dwell on it and work it out with nice figures and calculations of stresses. Now his only emotion about the matter was that, thank God, it was none of his job. The Huns didn’t appear to be coming.
@@ -4970,7 +4990,8 @@ Now: what the Hell was he? A sort of Hamlet of the Trenches? No, by God he was n
 He ought to write her a letter. What in the world would she think of this gentleman who had once made improper proposals to her; balked; said “So long!” or perhaps not even “So long!” And then walked off. With never a letter! Not even a picture postcard! For two years! A sort of a Hamlet all right! Or a swine!
 
 ===Chinese===
-万恶的德国佬！他们横在他和瓦伦丁·万诺普之间。他们若是肯回家，他就可以整个下午整个下午地坐着跟她谈话。年轻女子就是干这个用的。你诱拐一个年轻女子，为的是能把和她的谈话谈完。不跟她同居，你就谈不完。不同居就办不到；可诱拐只是副产品。要害在于：不这样你们就没法谈话。街头拐角谈不成；博物馆里谈不成；连客厅里也谈不成。她来了兴致你没兴致——那种促膝的密谈，意味着两颗灵魂最后的交融。你们得一起等——等一个星期，等一年，等一辈子，等那场最后的密谈终于实现……并且谈尽。所以说。……
+
+万恶的德国佬！他们横在他和瓦伦丁·万诺普之间。他们若是肯回家，他就可以整个下午整个下午地坐着跟她谈话。年轻女子就是干这个用的。你诱拐一个年轻女子，为的是能把和她的谈话谈完。不跟她同居，你就谈不完。不诱拐她，你就没法跟她同居；可诱拐只是副产品。要害在于：不这样你们就没法谈话。街头拐角谈不成；博物馆里谈不成；连客厅里也谈不成。她来了兴致你没兴致——那种促膝的密谈，意味着两颗灵魂最后的交融。你们得一起等——等一个星期，等一年，等一辈子，等那场最后的密谈终于实现……并且谈尽。所以说。……
 
 这实际上就是爱。他为此愕然。这个词在他的词汇表里是如此生僻。……爱，野心，发财的欲望。这些事物他从来不晓得存在——不晓得能在自己心里存在。他一直是次子，游手好闲，睥睨一切，干练，闲看人生，但死神若如此安排，随时准备接任家族之长的位置。他一直是某种终身制的二把手。
 
@@ -5118,7 +5139,8 @@ The actual report of the gun or guns—they fired every three minutes, so that m
 Reprehensible!… He snorted! If you don’t obey the rules of your club you get hoofed out, and that’s that! If you retire from the post of Second-in-Command of Groby, you don’t have to… oh, attend battalion parades! He had refused to take any money from Brother Mark on the ground of a fantastic quarrel. But he had not any quarrel with Brother Mark. The sardonic pair of them were just matching obstinacies. On the other hand you had to set to the tenantry an example of chastity, sobriety, probity, or you could not take their beastly money. You provided them with the best Canadian seed corn; with agricultural experiments suited to their soils; you sat on the head of your agent; you kept their buildings in repair; you apprenticed their sons; you looked after their daughters when they got into trouble and after their bastards, your own or another man’s. But you must reside on the estate. *You must reside on the estate.* The money that comes out of those poor devil’s pockets must go back into the land so that the estate and all on it, down to the licensed beggars, may grow richer and richer and richer. So he had invented his fantastic quarrel with Brother Mark: because he was going to take Valentine to live with him. You could not have a Valentine Wannop having with you in a Groby the infinite and necessary communings. You could have a painted doxy from the servants’ hall, quarrelling with the other maids, who would want her job, and scandalising the parsons for miles round. In their sardonic way the tenants appreciated that: it was in the tradition and all over the Riding they did it themselves. But not a lady: the daughter of your father’s best friend! They wanted Quality women to *be* Quality and they themselves would go to ruin, spend their dung-and-seed-money on whores and wreck the fortunes of the Estate, sooner than that you should indulge in infinite conversations.… So he hadn’t taken a penny of their money from his brother, and he wouldn’t take a penny when he in turn became Groby. Fortunately, there was the heir.… Otherwise he could not have gone with that girl!
 
 ===Chinese===
-要不得！……他嗤了一声！不守俱乐部的规矩，就得被轰出去，就这么回事！你既然辞了格罗比二把手的职，就不必……哦，就不必参加营级阅兵了！他曾以一场异想天开的争吵为名，拒绝从马克兄弟手里拿一分钱。可他和马克兄弟并无争吵。他们那对冷嘲客不过是卯上了犟劲。另一方面，你得给佃户们做出贞洁、清醒、正直的榜样，否则你拿他们那点讨厌钱拿得不安生。你要给他们提供最好的加拿大种玉米；提供合他们土质的农业试验；你要坐镇在你地产代理人的头上；你要让他们的房舍修葺不辍；你要把他们的儿子送去学徒；他们的女儿出了事你要照应，他们的私生子——你自己的或别人种的——你也要照应。但你必须住在庄园里。*你必须住在庄园里。*从那些可怜虫口袋里掏出来的钱，必须回到土地里去，好让庄园和庄园上的一切，直到那些领了执照的叫花子，都变得越来越富、越来越富、越来越富。于是他发明了与马克兄弟的那场异想天开的争吵：因为他要带瓦伦丁去同居。在格罗比，你可没法同一个瓦伦丁·万诺普进行那无穷而必需的心灵交通。你可以从下房里弄来个涂脂抹粉的浪蹄子，跟想抢她差事的女仆们吵翻天，把方圆几英里的牧师们都吓坏。佃户们以他们冷嘲的方式欣赏这个：这是老传统，整个北赖丁的庄主们自己都这么干。可不能是一位淑女：你父亲至交的女儿！他们要上等女人*就得上等女人*，宁可自己败家，把买粪肥种子的钱扔进窑子，把家业搅得倾家荡产，也不能容你沉溺于无穷无尽的谈话。……所以他没从兄弟手里拿他们一分钱，等他日后轮上格罗比，也一分不拿。所幸还有继承人。……不然他可没法跟那姑娘走！
+
+要不得！……他嗤了一声！不守俱乐部的规矩，就得被轰出去，就这么回事！你既然辞了格罗比二把手的职，就不必……哦，就不必参加营级阅兵了！他曾以一场异想天开的争吵为名，拒绝从马克兄弟手里拿一分钱。可他和马克兄弟并无争吵。他们那对冷嘲客不过是卯上了犟劲。另一方面，你得给佃户们做出贞洁、清醒、正直的榜样，否则你拿他们那点讨厌钱拿得不安生。你要给他们提供最好的加拿大麦种；提供合他们土质的农业试验；你要坐镇在你地产代理人的头上；你要让他们的房舍修葺不辍；你要把他们的儿子送去学徒；他们的女儿出了事你要照应，他们的私生子——你自己的或别人种的——你也要照应。但你必须住在庄园里。*你必须住在庄园里。*从那些可怜虫口袋里掏出来的钱，必须回到土地里去，好让庄园和庄园上的一切，直到那些领了执照的叫花子，都变得越来越富、越来越富、越来越富。于是他发明了与马克兄弟的那场异想天开的争吵：因为他要带瓦伦丁去同居。在格罗比，你可没法同一个瓦伦丁·万诺普进行那无穷而必需的心灵交通。你可以从下房里弄来个涂脂抹粉的浪蹄子，跟想抢她差事的女仆们吵翻天，把方圆几英里的牧师们都吓坏。佃户们以他们冷嘲的方式欣赏这个：这是老传统，整个北赖丁的庄主们自己都这么干。可不能是一位淑女：你父亲至交的女儿！他们要上等女人*就得是上等女人*，宁可自己败家，把买粪肥种子的钱扔进窑子，把家业搅得倾家荡产，也不能容你沉溺于无穷无尽的谈话。……所以他没从兄弟手里拿他们一分钱，等他日后轮上格罗比，也一分不拿。所幸还有继承人。……不然他可没法跟那姑娘走！
 
 ===Original===
 Two pangs went through him. His son had never written to him: the girl might have married a War Office clerk! On the rebound! That was what it would be: a civilian War Office clerk would be the most exact contrast to himself!… But the son’s letters would have been stopped by the mother. That was what they did to people who were where *he* was. As the C.O. had said! And Valentine Wannop, who had listened to his conversation, would never want to mingle intimately in another’s! Their communion was immutable and not to be shaken!
@@ -5234,7 +5256,8 @@ He knelt and felt along the boy’s back. His spine might have been damaged. The
 He could not stop there.
 
 ===Chinese===
-他的手在泥浆之下，连同前臂。他的双手顺着油布往下摸，摸进油布底下。是*滑腻*的泥，不是油！他往外推。小伙子的手和胳膊露出来了。事情会好办些了。他的脸此刻凑得极近，可小伙子说什么根本听不见。也许他已经昏了过去。蒂金斯说：「感谢上帝，给了我这一身蛮力！」这是他平生头一回不得不感谢自己气力过人。他把小伙子的双臂搭上自己的肩，好让那双手在他脖后扣拢。那双手黏糊糊的，很不舒服。他气短了。他往后拽。小伙子上来了一点。他肯定正在晕过去。他一点也帮不上忙。泥浆污秽不堪。这是对一个文明的控诉：他蒂金斯空有这一身蛮力，从前竟然一次也不曾需要用过。他看着像一堆粗粉麻袋；可好歹，他能把一副纸牌撕成两半。要是他的肺不……就好了
+
+他的手在泥浆之下，连同前臂。他的双手顺着油布往下摸，摸进油布底下。是*滑腻*的泥，不是油！他往外推。小伙子的手和胳膊露出来了。事情会好办些了。他的脸此刻凑得极近，可小伙子说什么根本听不见。也许他已经昏了过去。蒂金斯说：「感谢上帝，给了我这一身蛮力！」这是他平生头一回不得不感谢自己气力过人。他把小伙子的双臂搭上自己的肩，好让那双手在他脖后扣拢。那双手黏糊糊的，很不舒服。他气短了。他往后拽。小伙子上来了一点。他肯定正在晕过去。他一点也帮不上忙。泥浆污秽不堪。这是对一个文明的控诉：他蒂金斯空有这一身蛮力，从前竟然一次也不曾需要用过。他看着像一堆粗粉麻袋；可好歹，他能把一副纸牌撕成两半。要是他的肺不……就好了。
 
 科克肖特——那个汤米——和下士到了他身旁。咧着嘴笑。扛着那两把本不该立在胸墙上的铁锹。他恼火透了。他打手势本想指明，要他们挖出来的是达克特下士。现在多半已不是达克特下士了。这会儿多半已是「那东西」了。尸体！他说不定终究还是折了一个人！
 
@@ -5466,13 +5489,14 @@ It would be better, if he were going to base his appeal on the grounds of person
 “Of course he will lose his eye. In fact it… it is not practically there. But he’ll get through.”
 
 ===Chinese===
+
 诺丁那双圆眼睛里含着一丝痛苦。他说：
 「他们说您中了一下的时候，长官，我以为我要疯了。公务我们*实在*忙不过来！」
 
 蒂金斯正在琢磨，给旅部的信该在老家伙接任前写还是接任后写。诺丁正说：
 「军医说阿兰胡埃斯能挺过来，没事。」
 
-这样更好——倘若他打算把申诉立在个人偏见的理由上的话。
+这样更好——倘若他打算把申诉立在个人偏见的理由上的话。诺丁正说：
 
 「当然，他会失去那只眼睛。其实它……它实际上已经不在了。可他会挺过来的。」
 
@@ -5710,7 +5734,7 @@ Her heart stopped. She must be out of condition. She could not stand very well, 
 
 她的心停跳了。她准是体力不济。她几乎站不住，可又没有可以倚靠的东西。她已经——她并不知道已经——读了那些打出来的字：
 
-> 「兹悉：蒂金斯夫人现将巴斯的巴克（Barker of Bath，著名家具行）所制那件模型橱柜转让他人，她相信阁下声言对该橱柜拥有权利。……」
+> 「蒂金斯夫人现留下巴斯的巴克（Barker of Bath，著名家具行）所制那件模型橱柜，她相信阁下声称对该橱柜拥有权利。……」
 
 ===Original===
 
@@ -5824,7 +5848,8 @@ Valentine said:
 「哦，妈妈，别哭！」……「哦妈妈，我不能……」……「哦，我会回来……妈妈，只要你吩咐，我就回到你身边。」每说一句，她的身子就像被一个浪头打晃一下。她原以为这种事只有舞台上才有。她的眼睛对她说：
 
 > ……「敬启者：
-> 「我们的当事人，克利夫兰郡格罗比的克里斯托弗·蒂金斯夫人……」
+> 我们的当事人，克利夫兰郡格罗比的克里斯托弗·蒂金斯夫人……」
+
 ===Original===
 
 They said:
@@ -5839,7 +5864,7 @@ They said:
 
 它们说：
 
-> 「自……后方营地发生之事……
+> 「自……后方营地发生之事……」
 
 它们说：
 
@@ -6001,7 +6026,6 @@ She went to the other end of the room and stood watching him.
 
 她走到房间另一头，站着望他。
 
----
 ===Original===
 
 He heard the telephone from its black depths say:
@@ -6146,7 +6170,6 @@ She said:
 
 「不等他们再敲，我反正也要下去。」
 
----
 ===Original===
 
 She heard him say as she left the room—she could not help waiting for the end of the sentence: she *must* gather all that she could as to that agonising interview between her mother and her lover. Equally, she must go or she would go mad. It was no good saying that her head was screwed on straight. It wasn’t. It was as if it contained two balls of string with two ends. On the one her mother pulled, on the other, he.… She heard him say:
@@ -6312,7 +6335,7 @@ He said, like a badger snapping:
 
 她听着。她竖起全部注意力听着。她想要能够……她不知道自己想要能够做什么！那男人说：
 
-「少将爱德华·坎皮恩勋爵，V.C.，K.C.M.G.，哒嘀哒哒，等等等等。太狡猾。该——的狡猾得过了头。把蒂金斯也送上前线，好叫他送命。也把我送上。我们三个坐一节棚车上去师部——蒂金斯、他老婆的情人，还有我。蒂金斯那该——的孬种，居然忏悔起来。像个讨厌的修士。告诉他：人死的时候——*in articulo mortis*（拉丁文：临终之际），反正你们听不懂这是什么意思！——你的官能全都麻木了，既不觉得痛，也不觉得怕。他说，死亡不过是一剂麻药。那条发着抖、呜呜咽咽的小狗，全喝了进去。……我这会儿还看得见他们。在一节棚车里。在一段路堑里。」
+「少将爱德华·坎皮恩勋爵，V.C.，K.C.M.G.，哒嘀哒哒，等等等等。太狡猾。该——的狡猾得过了头。把蒂金斯也送上前线，好叫他送命。也把我送上。我们三个坐一节棚车上去师部——蒂金斯、他老婆的情人，还有我。蒂金斯给那该——的孬种听了忏悔。像个讨厌的修士。告诉他：人死的时候——*in articulo mortis*（拉丁文：临终之际），反正你们听不懂这是什么意思！——你的官能全都麻木了，既不觉得痛，也不觉得怕。他说，死亡不过是一剂麻药。那条发着抖、呜呜咽咽的小狗，全喝了进去。……我这会儿还看得见他们。在一节棚车里。在一段路堑里。」
 
 她说：
 
@@ -6563,6 +6586,7 @@ A great many voices came from below stairs. He could not leave Valentine to batt
 “Yes, do. I’m very tired.”
 
 ===Chinese===
+
 皇家统计部会把他调走的。所有政府各部——人员自然全是没上过阵的——都巴不得把打过仗的人调给随便哪个别的老衙门。
 
 楼下传来好多人声。他不能丢下瓦伦丁独自去对付一大群嗓门。他说：
@@ -6570,8 +6594,6 @@ A great many voices came from below stairs. He could not leave Valentine to batt
 「我得走了！」万诺普太太的声音答道：
 
 「去吧。我很累了。」
-
----
 
 ===Original===
 He came mooning slowly down the stairs. He smiled. He exclaimed:
@@ -6619,11 +6641,12 @@ He said:
 “Who have you got in the dining-room? It used to be the dining-room!”
 
 ===Chinese===
+
 她知道他想要说：「我把你拥在怀中。我的唇贴着你的额头。你的乳正被我的胸膛硌得生疼！」
 
 他说：
 
-「餐厅里那几位是谁？那儿从前是餐厅！」
+「餐厅里是谁？那儿从前是餐厅！」
 
 ===Original===
 Dreadful fear went through her. She said:
@@ -6667,13 +6690,12 @@ Mckechnie took her hand:
 “You’ll have to have a shave before you come out with us!” Tietjens said.
 
 ===Chinese===
+
 麦克凯克尼握住她的手：
 
 「你要真是这么了不得的拉丁文大家，那可太不公平了……」他嘟囔着。
 
 「跟我们一起出门之前，你得先刮个脸！」蒂金斯说。
-
----
 
 ===Original===
 They three went up the stairs together, but they two were alone. They were going on their honeymoon journey.… The bride’s going away!… She ought not to think such things. It was perhaps blasphemy. You go away in a neatly shining coupé with cockaded footmen!
@@ -6797,9 +6819,10 @@ He said:
 “Hullo, Aranjuez! Better?”
 
 ===Chinese===
+
 她感到……左边空落落的，像缺了什么。果然，蒂金斯不在了。他带麦克凯克尼刮脸去了。戴单片眼镜那位挑剔地环顾这间喊声震天的屋子。他盯住她，朝她直压过来。他叉开两腿，居高临下站在她面前。他说：
 
-「喂！谁想得到会在这儿见着*你*？普林塞普家见过你。德国佬的朋友的朋友，是不是？」
+「喂！谁想得到会在这儿见着*你*？普林塞普家见过你。德国佬的好朋友，是不是？」
 
 他说：
 
@@ -6827,11 +6850,12 @@ He said:
 “Know Groby?” He squinted through his glasses round the room. “Looks like a mess this… Only needs the *Vie Parisienne* and the *Pink Un*.… Suppose he has moved his stuff to Groby. He’ll be going to live at Groby, now. The war’s over!”
 
 ===Chinese===
+
 「他们说你在替蒂金斯当家待客！谁想得到？你一个亲德派，他却是个铁杆托利。格罗比庄主等等一应俱全，嗯哼？」
 
 他说：
 
-「知道格罗比吗？」他眯着眼从镜片后扫视这间屋子。「这地方像遭了洗劫……只差一份《巴黎生活》（Vie Parisienne）和一份《粉红报》（the Pink Un）了……估摸着他把家什都搬去格罗比了。这下他要住回格罗比去喽。仗打完了嘛！」
+「知道格罗比吗？」他眯着眼从镜片后扫视这间屋子。「这地方活像个军官食堂……只差一份《巴黎生活》（Vie Parisienne）和一份《粉红报》（the Pink Un）了……估摸着他把家什都搬去格罗比了。这下他要住回格罗比去喽。仗打完了嘛！」
 
 ===Original===
 He said:
@@ -6887,11 +6911,12 @@ They were going round them: yelling in unison:
  That’s the word that’s the word; Over here.…”
 
 ===Chinese===
-> 「在这儿！嘭嘭！在这儿！嘭嘭！」
+
+> 「在这儿！嘭嘭！在这儿！嘭嘭！
  
 
 
- 就是这个词儿这个词儿；在这儿打……
+ 就是这个词儿这个词儿；在这儿打……」
 
 ===Original===
 At least they weren’t over there! They were prancing. The whole world round them was yelling and prancing round. They were the centre of unending roaring circles. The man with the eyeglass had stuck a half-crown in his other eye. He was well-meaning. A brother. She had a brother with the V.C. All in the family.
@@ -6907,6 +6932,7 @@ On an elephant. A dear, meal-sack elephant. She was setting out on.…
 **Paris**, 21st, July 1926
 
 ===Chinese===
+
 至少他们不用到「那边」去了！他们在欢腾地蹦跳。他们四周，整个世界嚎叫着、欢腾着团团打转。他们是那永不停歇的咆哮圈层的圆心。戴单片眼镜那位往另一只眼窝里扣了半克朗硬币。他是一片好意。一位老大哥。她有位得过 V.C. 的老大哥。全在一家人的份上。
 
 蒂金斯从腰部伸出两手。不可思议。他的右手在她背后，左手握在她的右手里。她害怕。她惊异。你几时见过！他在缓缓摇曳。大象！他们在跳舞！阿兰胡埃斯吊在高个子女人身上，像个孩子扒着电线杆。那位扬言捞着一小团绒毛的军官……嗐，还真捞着了！他跑出去把它领了进来。它戴一双白棉手套、一顶碎花帽。它说：「哎哟！行啦！」……有个家伙生了一副顶美的嗓子。他领唱：比留声机还强。还强……
@@ -6915,6 +6941,6 @@ On an elephant. A dear, meal-sack elephant. She was setting out on.…
 
 骑在大象上。一头可爱的、面粉口袋似的大象。她正要出发去……
 
-**土伦（Toulon）**，9th January, 1926
+**土伦（Toulon）**，1926 年 1 月 9 日
 
-**巴黎（Paris）**，21st, July 1926
+**巴黎（Paris）**，1926 年 7 月 21 日

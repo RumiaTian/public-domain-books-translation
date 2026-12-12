@@ -44,8 +44,6 @@ Inspector Parr, however, did not come, nor did she see Jack Beardmore. She did n
 
 然而帕尔探长始终没有露面，杰克·比德莫尔她也无缘见到。她不愿对杰克多费心思。他可不是个叫人愉快的话题。
 
----
-
 ===Original===
 In moments of perturbation John Brabazon, the austere and stately president of Seller’s Bank, had a characteristic little trick. His white hands would stray to the hair, curly and thick at the back of his head. One curl he would twist about his forefinger for a moment, and then he would slowly bring the tips of his fingers across his bald dome until they rested on his forehead. In such moments, with his head bowed and his fingers resting on his brow, he had the appearance of being engaged in prayer.
 

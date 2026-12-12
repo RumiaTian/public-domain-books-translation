@@ -1,4 +1,4 @@
-### V
+### V / 第五章
 
 ===Original===
 The King sat on the raised throne of his council chamber. All the Lords of his Council were there and all in black. There was Norfolk with his yellow face who feigned to laugh and scoff, now that he had proved himself no lover of the Queen’s. There was Gardiner of Winchester, sitting forward with his cruel and eager eyes upon the table. Next him was the Lord Mayor, Michael Dormer, and the Lord Chancellor. And so round the horseshoe table against the wall sat all the other lords and commissioners that had been appointed to make inquiry. Sir Anthony Browne was there, and Wriothesley with his great beard, and the Duke of Suffolk with his hanging jaw. A silence had fallen upon them all, and the witnesses were all done with.
@@ -58,13 +58,14 @@ No man then had a word to say. Norfolk had no word either.
 
 “If you will have me confess to heresy, I will confess to heresy; if to treason, to treason. If you will have me confess to adultery, God help me and all of you, I will confess to adultery and all such sins.”
 ===Chinese===
+
 国王霍然站起，抬手直指，下巴张开着。凯瑟琳·霍华德正沿着大厅的地面走来。她双手交叠在身前；面容僵凝而平静；不左顾，不右盼，只望着国王的脸。她在日光的边缘止步，于是便立在那里——高远的穹顶远远悬在她头顶上方，她成了大厅青灰色的、石头般的幽暗里一道黑色的身影。众勋贵纷纷摘下软帽，唯独诺福克声言，他决不肯在一个淫妇面前露顶。
 
 王后望着亨利的脸，用冰冷彻骨的声调说道——
 
 「我要您叫停对证人的酷刑逼讯。我要招供。」
 
-那一刻没有一个开口。诺福克也无话可说。
+那一刻没有一个人开口。诺福克也无话可说。
 
 「您若要我招认异端，我便招认异端；若要我招认叛逆，便招叛逆。您若要我招认奸情——天主救助我、也救助你们众人——我便招认奸情，连同诸般这样的罪孽。」
 
@@ -312,9 +313,10 @@ Katharine Howard was executed on Tower Hill, the 13th of February, in the 33rd y
 
 MDXLI﻿–﻿II
 ===Chinese===
+
 「是，痛处正在这里！」她说。「您细想罢。十之八九，您是不会信的，因为您知道我的为人。可我已在您的枢密院前招认了此事。那么，它或许便是真的。因为我总还盼望，总有几分实情，即便在枢密院里，也会浮出头来。」
 
-门扉近处尽是暗影，她无声无息地消融在暗影里。门的铰链吱呀一响；门外来她的卫队长戟顿在台阶石面上的声响。那声响在窗间梁托上矗立的老骑士与列王石像之间低回，又在穹顶那些看不见的雕镂之间低语。随后，它便消逝了。
+门扉近处尽是暗影，她无声无息地消融在暗影里。门的铰链吱呀一响；门外传来她的卫队长戟顿在台阶石面上的声响。那声响在窗间梁托上矗立的老骑士与列王石像之间低回，又在穹顶那些看不见的雕镂之间低语。随后，它便消逝了。
 
 国王一声不作。蓦地，他把帽子掼掷在石地上。
 

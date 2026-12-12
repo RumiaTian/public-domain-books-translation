@@ -16,7 +16,8 @@ The superdreadnought *Chicago*, as she approached the imaginary but nevertheless
 Practically dazed by the shock of their first experience with telepathy, not one of the *Chicago*’s crew perceived anything unusual in the phraseology of that utterly precise, diamond-clear thought. Samms and Kinnison, however, precisionists themselves, did. But, warned although they were and keyed up although they were to detect any sign of hypnotism or of mental suggestion, neither of them had the faintest suspicion, then or ever, that Virgil Samms did not as a matter of fact leave the *Chicago* at all.
 
 ===Chinese===
-初次体验心灵感应，震撼得几乎发懵，*「芝加哥」号*的官兵竟无一人察觉，那段无比精确、金刚石般澄澈的思维在措辞上有何异样。然而萨姆斯与金尼森——两位本就是一丝不苟的精确主义者——察觉到了。可是，尽管他们早有戒备，尽管他们绷紧了每一根神经提防催眠或精神暗示的任何迹象，两人却连最微弱的一丝怀疑也不曾有过——当时不曾，日后也从不曾——怀疑维吉尔·萨姆斯实际上根本没有离开过*「芝加哥」号。
+
+初次体验心灵感应，震撼得几乎发懵，*「芝加哥」号*的官兵竟无一人察觉，那段无比精确、金刚石般澄澈的思维在措辞上有何异样。然而萨姆斯与金尼森——两位本就是一丝不苟的精确主义者——察觉到了。可是，尽管他们早有戒备，尽管他们绷紧了每一根神经提防催眠或精神暗示的任何迹象，两人却连最微弱的一丝怀疑也不曾有过——当时不曾，日后也从不曾——怀疑维吉尔·萨姆斯实际上根本没有离开过*「芝加哥」号*。
 
 ===Original===
 Samms *knew* that he boarded a lifeboat and drove it toward the shimmering haze beyond which Arisia was. Commissioner Kinnison *knew*, as surely as did every other man aboard, that Samms did those things, because he and the other officers and most of the crew watched Samms do them. They watched the lifeboat dwindle in size with distance; watched it disappear within the peculiarly iridescent veil of force which their most penetrant ultra-beam spy-rays could not pierce.

@@ -4,7 +4,7 @@
 Mr. Marl Goes Out
 
 ===Chinese===
-马尔先生一去不返
+马尔先生外出
 
 ===Original===
 “So you’ve come, eh?” said Mr. Marl, rising to greet the girl. “My word, but you look smart! And you look lovely, my dear, too!”
@@ -22,7 +22,7 @@ He fumbled in the tail-pocket of his dress coat, produced a large gold case and 
 
 他双手握住她的两只手，领她走进那间金白两色的小客厅。
 
-“可爱！”他几乎压着嗓子又赞叹了一遍，“不瞒你说，带你上丽思卡尔顿大饭店（Ritz-Carlton），我心里还真有点发怵呢。你不介意我说话直吧？——来支烟？”
+“可爱！”他几乎压着嗓子又赞叹了一遍，“不瞒你说，带你上丽思卡尔顿大饭店，我心里还真有点发怵呢。你不介意我说话直吧？——来支烟？”
 
 他在燕尾服后摆的口袋里摸索了一阵，掏出一只大金烟盒，打开来。
 
@@ -81,8 +81,6 @@ He was a blonde, red-faced man with suspiciously brown hair, suspiciously even t
 “我可以用我的车送你回家。”他说。
 
 “我有自己的车，多谢。”姑娘说。马尔先生的眼睛睁圆了。起初他还沉稳地笑，笑着笑着便成了一阵哮喘似的发作，末了喘着气道：“嗬，你这个小妖精！”
-
----
 
 ===Original===
 The evening was an interesting one for Thalia, more interesting by reason of the fact that she caught a glimpse of Mr. “Flush” Barnet in the hall of the hotel as she passed through.
@@ -213,8 +211,6 @@ Slowly she nodded.
 她缓缓地点了点头。
 
 “是米尔斯手榴弹。”她轻声说，随即出了门，手里仍攥着那致命的蛋形物上的握杆。他跟到门边，在她身后砰地摔上门，然后颤颤巍巍地上了楼，进了自己的卧室。
-
----
 
 ===Original===
 “Flush” Barnet, standing in the shadow of a clothespress, heard the click of locks and the snap of a bolt as Mr. Marl entered his room.

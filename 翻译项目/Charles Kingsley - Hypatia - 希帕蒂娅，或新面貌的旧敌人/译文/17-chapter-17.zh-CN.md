@@ -6,7 +6,8 @@
 The last blue headland of Sardinia was fading fast on the northwest horizon, and a steady breeze bore before it innumerable ships, the wrecks of Heraclian’s armament, plunging and tossing impatiently in their desperate homeward race toward the coast of Africa. Far and wide, under a sky of cloudless blue, the white sails glittered on the glittering sea, as gaily now, above their loads of shame and disappointment, terror and pain, as when, but one short month before, they bore with them only wild hopes and gallant daring. Who can calculate the sum of misery in that hapless flight?﻿… And yet it was but one, and that one of the least known and most trivial, of the tragedies of that age of woe; one petty death-spasm among the unnumbered throes which were shaking to dissolution the Babylon of the West. Her time had come. Even as Saint John beheld her in his vision, by agony after agony, she was rotting to her well-earned doom. Tyrannising it luxuriously over all nations, she had sat upon the mystic beast﻿—building her power on the brute animal appetites of her dupes and slaves: but she had duped herself even more than them. She was finding out by bitter lessons that it was “to the beast,” and not to her, that her vassal kings of the earth had been giving their power and strength; and the ferocity and lust which she had pampered so cunningly in them, had become her curse and her destruction.﻿… Drunk with the blood of the saints; blinded by her own conceit and jealousy to the fact that she had been crushing and extirpating out of her empire for centuries past all which was noble, purifying, regenerative, divine, she sat impotent and doting, the prey of every fresh adventurer, the slave of her own slaves.﻿… “And the kings of the earth, who had sinned with her, hated the harlot, and made her desolate and naked, and devoured her flesh, and burned her with fire. For God had put into their hearts to fulfil His will, and to agree, and to give their kingdom to the beast, until the words of God should be fulfilled.﻿…” Everywhere sensuality, division, hatred, treachery, cruelty, uncertainty, terror; the vials of God’s wrath poured out. “Where was to be the end of it all?” asked every man of his neighbour, generation after generation; and received for answer only, “It is better to die than to live.”
 
 ===Chinese===
-撒丁岛（Sardinia）最后一抹青蓝的海岬正在西北天际飞快地淡去，一阵稳定的信风驱赶着面前无数的船只——那是赫拉克利安（Heraclian）舰队的残骸——向着非洲海岸，绝望地争先恐后、劈波斩浪地夺路归乡。万里海面之上，碧空如洗，白帆在粼粼的海上闪着光，此刻仍是那样轻快——纵然船舱里装满了羞耻与失意、恐惧与痛苦——正如短短一个月之前，它们所载的还不过是狂放的希望与豪勇的胆气。谁能算得出那不幸的奔逃中积聚了多少苦难呢？……然而那不过是那个多灾多难的时代里、一出最鲜为人知、最微不足道的悲剧而已；不过是那无数将西方的巴比伦（Babylon）撼向崩解的阵痛中，一次小小的临终痉挛罢了。她的时辰到了。正如圣约翰（St. John）在异象中所见的那样，她正一苦再苦地、腐烂到她那罪有应得的下场。她曾穷奢极欲地辖制万国，曾骑在那头奥秘的兽之上——把自己的权势建立在她那些受骗者和奴隶的兽性嗜欲之上：可她骗自己，比骗他们骗得更厉害。她正从惨痛的教训中逐渐明白：世上那些藩王所献出的大能与 strength，原是献给「那兽」的，而不是献给她的；她那般精明地纵养在他们身上的凶残与淫欲，如今已成了她的咒诅与毁灭。……她喝醉了圣徒的血；被自己的自负与嫉妒蒙蔽了双眼，看不见几个世纪以来她一直在把自己帝国里一切崇高、洁净、重生、属神之物碾杀殆尽；她瘫坐如痴，成了每一个新冒出来的冒险家口中之食，成了自己奴隶的奴隶。……「地上的君王，向来与她一同犯罪，如今却恨那淫妇，使她冷落赤身，又要吃她的肉，用火将她烧尽。因为神把祂的旨意放在他们心里，叫他们同心合意，把自己的国归给那兽，直到神的话都应验了。」……到处是淫欲、分裂、仇恨、背叛、残忍、动荡、恐怖；神愤怒的七碗倾泻而下。「这一切何时才是个头呢？」一代又一代，人人都这样问邻人；所得的回答不过是：「活着不如死了。」
+
+撒丁岛（Sardinia）最后一抹青蓝的海岬正在西北天际飞快地淡去，一阵稳定的信风驱赶着面前无数的船只——那是赫拉克利安（Heraclian）舰队的残骸——向着非洲海岸，绝望地争先恐后、劈波斩浪地夺路归乡。万里海面之上，碧空如洗，白帆在粼粼的海上闪着光，此刻仍是那样轻快——纵然船舱里装满了羞耻与失意、恐惧与痛苦——正如短短一个月之前，它们所载的还不过是狂放的希望与豪勇的胆气。谁能算得出那不幸的奔逃中积聚了多少苦难呢？……然而那不过是那个多灾多难的时代里、一出最鲜为人知、最微不足道的悲剧而已；不过是那无数将西方的巴比伦（Babylon）撼向崩解的阵痛中，一次小小的临终痉挛罢了。她的时辰到了。正如圣约翰（St. John）在异象中所见的那样，她正一苦再苦地、腐烂到她那罪有应得的下场。她曾穷奢极欲地辖制万国，曾骑在那头奥秘的兽之上——把自己的权势建立在她那些受骗者和奴隶的兽性嗜欲之上：可她骗自己，比骗他们骗得更厉害。她正从惨痛的教训中逐渐明白：世上那些藩王所献出的大能与力量，原是献给「那兽」的，而不是献给她的；她那般精明地纵养在他们身上的凶残与淫欲，如今已成了她的咒诅与毁灭。……她喝醉了圣徒的血；被自己的自负与嫉妒蒙蔽了双眼，看不见几个世纪以来她一直在把自己帝国里一切崇高、洁净、重生、属神之物碾杀殆尽；她瘫坐如痴，成了每一个新冒出来的冒险家口中之食，成了自己奴隶的奴隶。……「地上的君王，向来与她一同犯罪，如今却恨那淫妇，使她冷落赤身，又要吃她的肉，用火将她烧尽。因为神把祂的旨意放在他们心里，叫他们同心合意，把自己的国归给那兽，直到神的话都应验了。」……到处是淫欲、分裂、仇恨、背叛、残忍、动荡、恐怖；神愤怒的七碗倾泻而下。「这一切何时才是个头呢？」一代又一代，人人都这样问邻人；所得的回答不过是：「活着不如死了。」
 
 ===Original===
 And yet in one ship out of that sad fleet, there was peace; peace amid shame and terror; amid the groans of the wounded, and the sighs of the starving; amid all but blank despair. The great triremes and quinqueremes rushed onward past the lagging transports, careless, in the mad race for safety, that they were leaving the greater number of their comrades defenceless in the rear of the flight; but from one little fishing-craft alone no base entreaties, no bitter execrations greeted the passing flash and roll of their mighty oars. One after another, day by day, they came rushing up out of the northern offing, each like a huge hundred-footed dragon, panting and quivering, as if with terror, at every loud pulse of its oars, hurling the wild water right and left with the mighty share of its beak, while from the bows some gorgon or chimaera, elephant or boar, stared out with brazen eyes toward the coast of Africa, as if it, too, like the human beings which it carried, was dead to every care but that of dastard flight. Past they rushed, one after another; and off the poop some shouting voice chilled all hearts for a moment, with the fearful news that the Emperor’s Neapolitan fleet was in full chase.﻿… And the soldiers on board that little vessel looked silently and steadfastly into the silent steadfast face of the old Prefect, and Victoria saw him shudder, and turn his eyes away﻿—and stood up among the rough fighting men, like a goddess, and cried aloud that “the Lord would protect His own”; and they believed her, and were still; till many days and many ships were passed, and the little fishing-craft, outstripped even by the transports and merchantmen, as it strained and crawled along before its single square-sail, was left alone upon the sea.
@@ -50,6 +51,7 @@ A hand was laid on his shoulder, and a voice asked, “And what may this so hope
 “Honestly﻿—if you will neither betray me to your son and daughter, nor consider me as having in anywise committed myself﻿—it was Paul of Tarsus’s notion of the history and destinies of our stiff-necked nation. See what your daughter has persuaded me into reading!” And he held up a manuscript of the Epistle to the Hebrews.
 
 ===Chinese===
+
 一只手搭在他肩上，一个声音问道：「这一番如此令人鼓舞的看法，究竟是什么？」
 
 「啊！亲爱的将军！」拉斐尔抬起头来说，「今早我手头的菜单可怜得很，没多少东西可供我施展厨艺。若不是昨夜那条鲨鱼那么幸运地被骗了过来，我便只好去炖我那位胖十户长朋友的大皮靴了。」
@@ -60,7 +62,7 @@ A hand was laid on his shoulder, and a voice asked, “And what may this so hope
 
 「先告诉我，我方才听见你自言自语，说什么颇有盼望的看法，究竟讲的是什么？」
 
-「老实说吧——只要你不去向你那儿子女儿告发我，也不算我在任何意义上许下了什么承诺——那不过是保罗（Paul of Tarsus）对我们这硬着颈项之民族的历史与前途的看法。你瞧，这都是你那女儿劝我读的！」说着，他举起一卷《希伯来书》（Epistle to the Hebrews）的手稿。
+「老实说吧——只要你不去向你那儿子女儿告发我，也不算我在任何意义上许下了什么承诺——那不过是大数的保罗（Paul of Tarsus）对我们这硬着颈项之民族的历史与前途的看法。你瞧，这都是你那女儿劝我读的！」说着，他举起一卷《希伯来书》（Epistle to the Hebrews）的手稿。
 
 ===Original===
 “It is execrable Greek. But it is sound philosophy, I cannot deny. He knows Plato better than all the ladies and gentlemen in Alexandria put together, if my opinion on the point be worth having.”
@@ -212,11 +214,12 @@ Victoria sighed. “I will not believe you. Why always pretend to be worse than 
 Victoria sighed again, and retired into the tent to nurse the sick.
 
 ===Chinese===
+
 「最可敬的先生，」拉斐尔说，「叙内西乌斯和彭塔波利斯那班地主——多亏那些摩尔人（Moors）所赐，他们如今连自己的性命都几乎算不得自己的了——眼下一定会十分乐意地供养他们、给他们发饷的；何况凡是手里有兵器的好汉，他们都肯收留。至于我的朋友维克托里乌斯，在这里，我毫不怀疑，去打一场野战、剿一剿那些打劫的黑摩尔人，定会令他十分过瘾。」
 
 老人默默一躬身。这一仗赢了。
 
-那年轻的护民官，一直以最焦灼的心情注视着父亲的脸色，一见这手势便心领神会，急忙奔到前头去向众兵丁宣布改变计划。众人闻言齐声欢呼；不到五分钟，帆已转过来，舵已扳过去，船乘着一阵稳定的西北风，向 Sicily（西西里）的西端驶去。
+那年轻的护民官，一直以最焦灼的心情注视着父亲的脸色，一见这手势便心领神会，急忙奔到前头去向众兵丁宣布改变计划。众人闻言齐声欢呼；不到五分钟，帆已转过来，舵已扳过去，船乘着一阵稳定的西北风，向西西里（Sicily）的西端驶去。
 
 「啊！」维多利亚欣喜地叫道，「这下你能见到奥古斯丁了！你可得答应我去和他谈谈！」
 
@@ -282,7 +285,8 @@ And while the Prefect stood petrified with astonishment, he retired to the furth
 And mixing with the soldiers, he exchanged no word with the Prefect and his children, till they reached the port of Berenice; and then putting the necklace into Victoria’s hands, vanished among the crowds upon the quay, no one knew whither.
 
 ===Chinese===
-「我最亲爱的先生，」犹太人平静地答道，「也让我同样求你饶恕吧；请相信我，看在我们往日愉快的交往份上，我关于那笔抵押的承诺，是不会忘的。……可是——我们就在此分别了。跟你说实话吧，半个时辰之前，我已可怖地接近于——不多不少——正要变成一个基督徒了。我竟真的骗了自己，胡思乱想起来：以为那加利利人（Galileans）的神，说不定到头来正是我们希伯来（Hebrew）列祖之神——亚当（Adam）和夏娃（Eve）之神、亚伯拉罕（Abraham）和大卫（David）之神，也是其余那些信「儿女与腹中的果子，都是耶和华所赐的产业与恩赐」之人的神；而且保罗竟是对的——当真是对的——他那个教会是我们古老民族政体之发展与成全的理论。……我得谢谢你，揭开了我的眼目，让我看清这一桩错误——其实只要我那会儿不是一时糊涂，每一个修士与修女仅凭他们存在的这一事实，便足以反驳此说了——而把初萌的信心，留给一位不以见其受造之物自相践踏其本然律法为乐的神。再会！」
+
+「我最亲爱的先生，」犹太人平静地答道，「也让我同样求你饶恕吧；请相信我，看在我们往日愉快的交往份上，我关于那笔抵押的承诺，是不会忘的。……可是——我们就在此分别了。跟你说实话吧，半个时辰之前，我已可怖地接近于——不多不少——正要变成一个基督徒了。我竟真的骗了自己，胡思乱想起来：以为那加利利人（Galileans）的神，说不定到头来正是我们希伯来（Hebrew）列祖之神——亚当（Adam）和夏娃（Eve）之神、亚伯拉罕（Abraham）和大卫（David）之神，也是其余那些信『儿女与腹中的果子，都是耶和华所赐的产业与恩赐』之人的神；而且保罗竟是对的——当真是对的——他那个教会是我们古老民族政体之发展与成全的理论。……我得谢谢你，揭开了我的眼目，让我看清这一桩错误——其实只要我那会儿不是一时糊涂，每一个修士与修女仅凭他们存在的这一事实，便足以反驳此说了——而把初萌的信心，留给一位不以见其受造之物自相践踏其本然律法为乐的神。再会！」
 
 总督愕然怔立之际，他已退到甲板的另一头，独自嘟哝着——
 

@@ -282,7 +282,8 @@ Reggie nodded. "Do you know, Bell, I don't ever remember your being wrong, when 
 Superintendent Bell smiled slowly. "We do have to be so careful, sir. Would you believe it, I don't so much as know who did the open-air work in the Coal Ramp. There was half a dozen firms in the boom, quite respectable firms. But who had the tip first, and who was doing the big business, I know no more than the babe in arms."
 
 ===Chinese===
-雷吉点点头。「知道吗，贝尔，只要你亮出过看法，我还真不记得你错回。对了，你的看法是什么？」
+
+雷吉点点头。「知道吗，贝尔，只要你亮出过看法，我还真不记得你错过。对了，你的看法是什么？」
 
 贝尔警司慢悠悠地笑了。「我们办事不得不十二分小心，先生。您信不信，煤炭骗局里那些抛头露面的活儿是谁干的，我竟然一无所知。卷进这轮投机的商号有六家，都是相当体面的商号。可谁先拿到了内线消息，谁在做大买卖，我知道得不比怀里的娃娃多。」
 
@@ -1250,11 +1251,12 @@ Bell looked at him and shrugged.
 "There could be," said Reggie gravely, and led the way.
 
 ===Chinese===
+
 雷吉在梳妆台前。「抱歉，抱歉。」他回头说着，抽屉开了又关。随后他手里拿着个东西转过身来。「我这枪法不算太赖吧，贝尔。这儿有一顶假发。尸体秃得异乎寻常。隐身人兰德一头厚厚的棕发。这儿是一顶漂亮的棕色假发。」
 
 「上面没有血！」贝尔喊道。
 
-「没有。我猜这是兰德先生的备用货。他送命那天戴的这顶，如今模样可就好看了。」
+「没有。我猜这是兰德先生的备用货。他送命那天戴的那顶，如今模样可就不好看了。」
 
 「这下差不多定案了。」贝尔缓缓地说。
 
@@ -1776,17 +1778,18 @@ Reggie dropped his hand on the table. "Not a guess," he said. "How can a man gue
 Same like you, Lomas."
 
 ===Chinese===
+
 雷吉把手往桌上一放。「猜不出。」他说，「人怎么猜？我们连他们知道多少、一个知不知道另一个知道什么，都摸不清。我倒能替桑福德设想设想——有什么用？
 
-「我梦如此。可我算什么？
+『我梦如此。可我算什么？
 
 　　不过暗夜里啼哭的婴孩，
 
 　　啼哭着乞求光明的婴孩，
 
-　　除了哭喊，别无语言。」
+　　除了哭喊，别无语言。』
 
-跟你一个样，洛马斯。
+跟你一个样，洛马斯。」
 
 ===Original===
 "I notice you are not so much the moral sage this morning," Lomas said sourly.
@@ -1878,9 +1881,10 @@ A detective came out on the steps to meet them, and watched reverently Bell and 
 "Keeping Mr. Sandford under observation, sir, according to instructions. Beg your pardon, sir. I've heard his story, and I quite agree it all happened like that. But you haven't heard mine."
 
 ===Chinese===
+
 一名侦探走下台阶迎他们，毕恭毕敬地看着贝尔和洛马斯互相搀扶下车。雷吉跑到他跟前。「你是哪一位？」
 
-「您说什么，先生？哦，我是霍尔。我盯的是金博尔先生。盯桑福德先生的是帕克。」他转向洛马斯。「早上好，先生。我打过电话找您，可他们说你已经在下来了。」
+「您说什么，先生？哦，我是霍尔。我盯的是金博尔先生。盯桑福德先生的是帕克。」他转向洛马斯。「早上好，先生。我打过电话找您，可他们说您已经在路上了。」
 
 「哦，你也打过电话？」
 
@@ -1950,7 +1954,8 @@ They found Sandford sitting in an easy-chair in the dead man's library. He was r
 "Good afternoon. It is not necessary to apologize," said Sandford, completely himself. "I realize that the police must require my account of the affair. Yesterday afternoon Mr. Kimball rang me up at my rooms. I did not learn from where he was speaking. He said that my affair—that was his phrase—my affair had taken a new turn, and he wished me to come and see him here this morning. He named the train by which I was to travel. I thought it strange that he should bring me into the country, but I had no valid ground of objection. Accordingly I came this morning. I thought it strange that he sent no conveyance to meet me. I started to walk to the house. In the lane he met me walking. He talked of indifferent things in a rather broken manner, I thought, but that was common with him, and yet I was surprised he did not come to the point. He was, however, quite friendly until we reached the bridge over the lake. Then without any warning or reason he turned upon me and was violently abusive. His language was vulgar and even filthy. He attempted to strike me, and I defended myself. I was, in fact, a good deal alarmed, for he was, as you know, much bigger and heavier than I, and he was in a frenzy of rage. To my surprise, I may say my relief, I was able to resist him. I pushed him off—really, you know, it seemed quite easy—and the handrail behind him gave way and he fell into the water. As he fell he called out, 'You scoundrel, you have murdered me!' I can only suppose he was not responsible for his actions."
 
 ===Chinese===
-「下午好。道歉并无必要。」桑福德说，神色泰然自若，「我明白，警方必然要听取我对此事的陈述。昨天下午，金博尔先生打电话到我的寓所。我无从得知他从何处打来。他说，我的那桩事——这是他的原话——我的那桩事有了新的变化，他要我今早来此见他。他指定了我该乘的班次。他把约到乡下，我觉得蹊跷，但我没有站得住脚的反对理由。于是今天早上我来了。他没有派车接站，我也觉得蹊跷。我便步行往宅子去。他在小路上迎面走来。他谈了些无关痛痒的事，谈得颇为零碎，我当时觉得，但这在他本是常事，然而迟迟不入正题，我仍然诧异。不过，直到我们走上湖上那座桥，他都相当友善。随后，没有任何预兆、任何缘由，他猛地对我发作，破口大骂，暴烈无比。他的言语粗鄙，甚至下流。他试图动手打我，我便自卫。说实话，我相当惊慌，因为如二位所知，他比我高大沉重得多，而且正处于狂怒之中。令我意外——也可以说令我宽慰——的是，我竟顶得住他。我把他推开——真的，你们知道，似乎毫不费力——他身后的栏杆断了，他便落进了水里。坠落时他喊了一声：『你这恶棍，你谋杀了我！』我只能推测，他当时对自己的行为已不能负责。」
+
+「下午好。道歉并无必要。」桑福德说，神色泰然自若，「我明白，警方必然要听取我对此事的陈述。昨天下午，金博尔先生打电话到我的寓所。我无从得知他从何处打来。他说，我的那桩事——这是他的原话——我的那桩事有了新的变化，他要我今早来此见他。他指定了我该乘的班次。他把我约到乡下，我觉得蹊跷，但我没有站得住脚的反对理由。于是今天早上我来了。他没有派车接站，我也觉得蹊跷。我便步行往宅子去。他在小路上迎面走来。他谈了些无关痛痒的事，谈得颇为零碎，我当时觉得，但这在他本是常事，然而迟迟不入正题，我仍然诧异。不过，直到我们走上湖上那座桥，他都相当友善。随后，没有任何预兆、任何缘由，他猛地对我发作，破口大骂，暴烈无比。他的言语粗鄙，甚至下流。他试图动手打我，我便自卫。说实话，我相当惊慌，因为如二位所知，他比我高大沉重得多，而且正处于狂怒之中。令我意外——也可以说令我宽慰——的是，我竟顶得住他。我把他推开——真的，你们知道，似乎毫不费力——他身后的栏杆断了，他便落进了水里。坠落时他喊了一声：『你这恶棍，你谋杀了我！』我只能推测，他当时对自己的行为已不能负责。」
 
 ===Original===
 "Much obliged," said Lomas. "I'm afraid you've had a distressing time."
@@ -2110,9 +2115,10 @@ So naturally when Lomas came his first question was what may Nematoda be.
 "Never mind," Reggie sighed. "It's a painful subject. A disgusting subject. Same like what we make our living by. They are among the criminals of animal life. Real bad eggs. A sad world, Lomas, old thing. Let's forget all about crime."
 
 ===Chinese===
+
 于是洛马斯一到，头一个问题自然便是：线虫纲究竟是什么。
 
-「不提也罢。」雷吉叹道，「这是个痛苦的话题。个恶心的话题。跟咱们安身立命的那一行一个样。它们属于动物界的罪犯。真正的坏蛋。悲惨的世界，洛马斯老伙计。咱们把犯罪忘个干净吧。」
+「不提也罢。」雷吉叹道，「这是个痛苦的话题。一个恶心的话题。跟咱们安身立命的那一行一个样。它们属于动物界的罪犯。真正的坏蛋。悲惨的世界，洛马斯老伙计。咱们把犯罪忘个干净吧。」
 
 ===Original===
 They did. For an hour and a half. At the end of which Lomas said dreamily, "You're a remarkable fellow, Fortune. I don't know how you can retain any brain. You do yourself so well. Yes, most seductive habit of life. I meant to say something when I came. What was it? I believe you have talked of everything else in creation. Ah, yes, did you ever hear of the Kimball case? Well, I think we have combed it all out."
@@ -2204,9 +2210,10 @@ Reggie, there is no doubt, stared at her for a moment and a half. "Miss—Jane�
 "If seeing were knowing, I should know Miss Joan Amber very well. It's delightful to be able to thank her for the real Rosalind—all the Rosalind there is."
 
 ===Chinese===
-她如约而来。雷吉发现自己面前站着一位高大的年轻女子。造化造她的时候心情必定极好，又以可钦佩的技艺给自己的作品作了装点。她的体格是恢宏一路的，可她有一双快活的眼睛，衣裳不仅迷人，还透着一种精于此道的雅致。
 
-雷吉盯着她看了一分半钟，这是确定无疑的。「简——布朗——小姐。」他缓缓地说。
+她如约而来。雷吉发现自己面前站着一位高大的年轻女子。造化造她的时候心情必定极好，她本人又以可钦佩的技艺替造化的作品作了装点。她的体格是恢宏一路的，可她有一双快活的眼睛，衣裳不仅迷人，还透着一种精于此道的雅致。
+
+雷吉盯着她看了好一阵子，这是确定无疑的。「简——布朗——小姐。」他缓缓地说。
 
 「我没把我的教父教母们带来，福琼先生。」她微笑道，「可我真是简·布朗。我一直觉得自己配不上这个名字。我看，您认出我了。」
 
@@ -2268,6 +2275,7 @@ Her golden eyes sent a glance at Reggie. "Mature!" she said. "I suppose you are 
 "Your father understood men. Miss Amber."
 
 ===Chinese===
+
 「自私的常见形态。进而演成执狂。不止是男人才有，知道吗。有些做母亲的也这样。」
 
 「是啊，我知道。可最糟的还是男人和他们老婆。」
@@ -2280,7 +2288,7 @@ Her golden eyes sent a glance at Reggie. "Mature!" she said. "I suppose you are 
 
 「您说什么？」
 
-「令尊深谙人心。安伯小姐。」
+「令尊深谙人心，安伯小姐。」
 
 ===Original===
 "Indeed he does. Of course Horace Kimball did the absurd thing, said she mustn't marry, abused Sandford, and so on, and of course that made her marry. Unfortunately—this really seems to be the only thing against her—unfortunately she was married in a sly, secret sort of way. She didn't tell her brother she'd made up her mind, or when the marriage was to be or anything. She simply slunk out of his house and left him to find out. I suppose he had terrified her, poor thing, or his bullying made her sullen," said Miss Amber. "It was rather feeble of her. Only one hates to blame her. Her brother was furious. My father says that he never saw such a strange case of a man holding down a passionate rage. He thought at one time that Horace Kimball would have gone mad. The thing seemed like an obsession. Doesn't it seem paltry? A man wild with temper because he was jealous of his sister marrying!"

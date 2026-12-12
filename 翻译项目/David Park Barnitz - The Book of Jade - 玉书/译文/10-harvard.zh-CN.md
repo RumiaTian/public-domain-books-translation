@@ -18,6 +18,7 @@ They are not beautiful; no Greek they know;
  Far off from Ispahân where roses blow.
 
 ===Chinese===
+
 疲惫的缪斯，把凋谢的玫瑰戴上你的额头，
 
  用你裸露的手臂环抱竖琴，唱吧：
@@ -30,7 +31,7 @@ They are not beautiful; no Greek they know;
 
  他们四处走动，喧哗骚嚷；
 
- 我透过慵懒的、如「sâd」字形般低垂的眼睫凝望，
+ 我透过慵懒的、如“sâd”字形般低垂的眼睫凝望，
 
  远离那玫瑰盛放的伊斯法罕（Ispahân）。
 

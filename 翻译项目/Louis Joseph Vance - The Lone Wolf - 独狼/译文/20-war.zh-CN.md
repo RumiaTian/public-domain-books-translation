@@ -13,7 +13,7 @@ Was it possible he had changed so absolutely in the course of that short-lived s
 无可置疑，敲诈这门营生本就够卑鄙；独狼身为窃贼世界里最高种姓的撬保险柜宗师，尽可以名正言顺地拿轻蔑和不齿，打发维特海默这等下三滥的殷勤。可待那英国人终于把话挑明时，他领会其来意的心境却全然不是那么回事：给他态度着色的不是冷静的倨傲，而是起初一腔滚烫的义愤，到末了一阵丧心病狂的暴怒。……
 他把自己也想糊涂了。方才那阵激情，十足是一桩心理上的自相抵牾，拿道理断然调停不下。
 他困惑地回忆起来：到了后来，那英国人的脸如何在自己眼前晕成一团雾霭；自己怀着怎样近乎憎恨的嫌恶，盯着那张脸上凝固的、虚伪的假笑；怎样满心厌恶地忍受维特海默那一口亲热得发腻的腔调；有几回简直想扑上去扼住那人的咽喉，把他那副厚颜无耻摇个不省人事，权当酬谢：这般情绪，更配一个清白端方、洁身自好的君子——当他遭到卑劣恶棍的恶语相戏之时；也是兰亚德昔日梦想成为的那种人，理当生出的情绪。
-可如今，他既已辞谢那桩痴心妄想的抱负、背弃了昔日的一切誓愿，那么合乎他今日身份的做派，本该是冲着维特海默的脸哈哈一笑，趁比这更糟的事还没落到他头上，先打发他滚去见鬼。然而非但如此，他反倒勃然大怒。此刻他伏在方向盘上闷想，心里明白：倘使旧景重演一遍，他的做派仍会一模一样。
+可如今，他既已辞谢那桩痴心妄想的抱负、背弃了昔日的一切誓愿，那么合乎他今日身份的做派，本该是冲着维特海默的脸哈哈一笑，趁比这更糟的事还没落到他头上，先打发他滚去见鬼。然而非但没有如此，他反倒勃然大怒。此刻他伏在方向盘上闷想，心里明白：倘使旧景重演一遍，他的做派仍会一模一样。
 难道说，就在那阵为期短促、幡然向善的痉挛里，他竟脱胎换骨到了这般田地？
 
 ===Original===
@@ -105,7 +105,7 @@ If there were police about, Lanyard saw nothing of them: not that he would have 
 ===Chinese===
 可这充其量不过是个渺茫的指望，他自己有数。况且，岔子落到他头上的概率，同落到德·莫尔比昂头上的一样现成：但教哪条轮胎不争气地爆了，或教什么交通障碍耽搁上两秒钟，那么除非天降奇迹，再没谁能救他。……
 当他从安坦大道一拐，转入香榭丽舍圆形广场（Rond Point des Champs Élysées）时，追车的鼻子已一寸一寸蹭上他的右翼，把他向东脱身、奔大林荫大道、奔这座不夜城夜生活中心的一切念想，堵了个水泄不通。他别无选择，只好向西而遁。
-他绕着那六岔圆场兜出一道弧线，分毫先机也不折损，随即扳正车身，*ventre-à-terre*（贴地疾驰），沿大道直取星形广场，在那股从容些的车流里疯了似的穿出穿进——而那辆旅行轿车的引擎，始终心满意足地低哼在他肘边。
+他绕着那六岔圆场兜出一道弧线，分毫先机也不折损，随即扳正车身，贴地疾驰（*ventre-à-terre*），沿大道直取星形广场，在那股从容些的车流里疯了似的穿出穿进——而那辆旅行轿车的引擎，始终心满意足地低哼在他肘边。
 那一带若有警察，兰亚德是半个也没瞧见：这倒不是说，换了什么事儿他都会异想天开地停车、甚至减速——除非撞上的是一座纹丝不动的障碍物。……
 
 ===Original===
@@ -142,7 +142,7 @@ And as he slipped into the park like a hunted shadow, he fancied that he heard a
 In that dead hour the drives of the Bois were almost deserted. Between the porte and the first carrefour he passed only one motorcar, a limousine whose driver shouted something inarticulate as Lanyard hummed past. The freedom from traffic dangers was a relief: but the pursuit was creeping up, inch by inch, as he swung down the roadway along the eastern border of the lake; and still he had found no opening, had recognized no invitation in the lay of the land to attempt his one plan; as matters stood, the Apaches would be upon him before he could jump from his seat.
 
 ===Chinese===
-将近多芬门，他望见两名 sergent de ville（巡警）站在路心，没命地挥舞手臂。他毫不容情地朝他们直冲过去——不是他们的命，便是他的命——两人堪堪跳开，才算捡回性命。
+将近多芬门，他望见两名巡警（*sergent de ville*）站在路心，没命地挥舞手臂。他毫不容情地朝他们直冲过去——不是他们的命，便是他的命——两人堪堪跳开，才算捡回性命。
 当他像一道遭猎的影子溜进园林时，恍惚听得背后一声枪响——是阿帕奇们冲他放的，还是警察为壮义愤之色而鸣的，他说不上来。不过他已觉谢天谢地：幸而他开的是一辆带厢的出租车，不是敞篷的旅行车——若没有车身替他挡着，他毫不怀疑，一颗子弹早就寻着他了。
 在那万籁俱寂的时辰，林苑里的几条车道几乎空无一人。从城门到头一个十字路口，他只交会过一辆汽车——一辆豪华轿车，兰亚德嗡地掠过时，那司机冲他嚷了句什么，字句含混。没了车马之险，倒是一桩宽慰：可追兵正一寸一寸地贴上来，这时他正循着湖东岸的行车路驶下坡去；而他至今不曾觅得空隙，不曾在这片地势里认出半点足以诱他一试那唯一良策的破绽；照眼前的局面，不等他跳离座位，阿帕奇们便会扑到他身上。
 

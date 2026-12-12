@@ -70,9 +70,8 @@ The following are extracts from some of the clauses of the agreement which was e
 “None of these rules apply to the paid hands on the vessel.”
 
 ===Chinese===
-「以上各款，一概不适用于船上的受雇水手。」
 
----
+「以上各款，一概不适用于船上的受雇水手。」
 
 ===Original===
 The paid hands received good wages and were entitled to no share of the treasure, though they, of course, knew well that, should our search prove successful and their conduct have been satisfactory, they would receive a substantial present.
@@ -150,7 +149,8 @@ I should not have alluded to our squabbles in this book had not the men who caus
 Only one other of my companions aft voluntarily left me, a very good fellow, who had undertaken a job the nature of which he had not fully realised; for the sea, at any rate as viewed from a yacht, had such terrors for him, and his health suffered to such an extent, that, under our doctor’s advice, he left us at St. Vincent. I believe that a good deal of his nervousness was due to the insinuations of the first mate’s evil tongue.
 
 ===Chinese===
-船尾伙伴当中，自愿离开我的只有再一位——一个很好的人，只是应承这份差事时，还没把它的底细掂量明白：大海——至少是乘游艇看出去的大海——令他惊惧到那步田地，他的健康又损耗到那步田地，只得听我们医生的劝，在圣维森特（St. Vincent）同我们分了手。我相信，他的惶惶不安，多半是大副那条毒舌搬弄是非搬出来的。
+
+船尾伙伴当中，自愿离开我的只有再一位——一个很好的人，只是应承这份差事时，还没把它的底细掂量明白：大海——至少是乘游艇看出去的大海——令他惊惧到那步田地，他的健康又损耗到那步田地，只得听我们医生的劝，在圣文森特（St. Vincent）同我们分了手。我相信，他的惶惶不安，多半是大副那条毒舌搬弄是非搬出来的。
 
 ===Original===
 Having rid ourselves of these two people at Bahia, everything went on much better, all work was done more promptly and smoothly, the old friction disappeared, a cloud seemed to have been lifted from the vessel, cheerfulness prevailed, and when we sailed to Trinidad and the real business and difficulties commenced all was got through in a most satisfactory fashion.

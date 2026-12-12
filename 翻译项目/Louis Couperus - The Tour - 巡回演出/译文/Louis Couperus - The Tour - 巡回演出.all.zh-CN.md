@@ -358,7 +358,7 @@ The quay, between the obelisks, was alive with a maddening concourse of people: 
 
 特拉叙卢斯用手指沿港指去：长长一排恺撒庙（Caesareum）的宫殿，人畜杂沓、百业繁忙的巨大船坞与工场，一直指到赫普塔斯塔迪翁（Heptastadium）——那条伸出去把城市与法罗斯岛连成一体的长堤步道，灯塔便由岛得名。长堤一侧，大理石栏杆与大门上装点着船首饰与雕像，是欧诺斯图斯（Eunostus）港与基博托斯（Cibotus）的海军船坞。
 
-四面水上舟船拥挤熙攘：双列桨船、三列桨船，战船与商船；桅杆密密矗立，像一片杨树林，船帆灼灼生辉，像群鸟彼此映衬的彩翼；四列桨船一滑进来，立刻被一大群小艇团团围住，艇上满是商贩，满是叫喊的阿拉伯人和努比亚人。「阿佛洛狄忒」号收桨停船；引水员登船；随后她又在小艇的重围与商贩的叫喊中滑行前进，以天鹅般的优雅转过身来，停靠在大码头边她被等候的地方——为她留出的泊位。
+四面水上舟船拥挤熙攘：双列桨船、三列桨船，战船与商船；桅杆密密矗立，像一片杨树林，船帆灼灼生辉，像群鸟彼此映衬的彩翼；四列桨船一滑进来，立刻被一大群小艇团团围住，艇上满是商贩，满是叫喊的阿拉伯人和努比亚人。“阿佛洛狄忒”号收桨停船；引水员登船；随后她又在小艇的重围与商贩的叫喊中滑行前进，以天鹅般的优雅转过身来，停靠在大码头边她被等候的地方——为她留出的泊位。
 
 方尖碑之间的码头上，人头攒动，热闹得叫人发昏：水手与商人，卖水果、卖水、卖菜的小贩，喋喋不休的女人，尖声喊叫的孩子，埃塞俄比亚乞丐，希腊学生，萨拉皮斯与伊西斯的祭司，罗马士兵；人人指着大船，人潮齐齐涌来，瞪圆了眼、张大了嘴，赞叹地打量她。因为，虽说天天有船只进亚历山大里亚大港，这样气派的四列桨船光临码头却非日日都有；这条美丽的船激起了众人的好奇。
 
@@ -694,7 +694,7 @@ Only Caleb remained indifferent, with his mincing gait and an incredulous little
 ===Chinese===
 “这些便是伟大的亚历山大的圣骸，”负责的祭司说。“史书教导我们：托勒密，拉古斯之子，从佩尔狄卡斯（Perdiccas）手里夺走了这位英雄与征服者的遗体；佩尔狄卡斯正把遗体从巴比伦运回马其顿，途经埃及，指望征服我们这个神圣的国度。托勒密进军迎击；佩尔狄卡斯刚踏上埃及的土地，就在一座已被托勒密军团围住的岛上死于自己部下之手。与佩尔狄卡斯同行的还有王室：亚历山大怀着遗腹子的寡妇罗克珊娜（Roxana）和她的年幼孩子们。他们获准登船回马其顿，而亚历山大大帝的遗体被运到亚历山大里亚，以帝王之礼安葬在一具巨大的黄金石棺里。那具石棺后来被托勒密·帕里萨克图斯（Ptolemy Parisactus）盗走——他是个觊觎埃及王位的人，从叙利亚领着大军入侵埃及。但亚历山大的遗体从他手中被夺回，安放进这具水晶棺。它就在这里。”
 
-卢基乌斯和同伴们凝望着，被眼前的景象深深震动：这具近三百年高龄的遗体，涂过香膏，缠着绷带，双脚套在金丝鞘里，绿宝石的眼睛惊讶地瞪视着。难道伟大的亚历山大剩下的就只是这只蛹了吗？阿蒙的神谕不是宣布过，他是阿蒙-拉（Ammon-Râ）之子，而阿蒙-拉乃太阳神之子吗？
+卢基乌斯和同伴们凝望着，被眼前的景象深深震动：这具近三百年高龄的遗体，涂过香膏，缠着绷带，双脚套在金丝鞘里，绿宝石的眼睛惊讶地瞪视着。难道伟大的亚历山大剩下的就只是这只蛹了吗？阿蒙的神谕不是宣布过，他是阿蒙-拉（Ammon-Râ）之子、太阳神之子吗？
 
 只有卡莱布无动于衷，迈着他的碎步，对亚历山大遗体的真伪露出一声将信将疑的轻笑——他已经领过太多“王公贵人”来看过它了，包括波斯的卡尔杜西和美索不达米亚的巴阿巴布。
 
@@ -740,7 +740,7 @@ Lucius was pale. And he said to Thrasyllus and Uncle Catullus:
 
 卢基乌斯脸色发白。他对特拉叙卢斯和卡图卢斯叔父说：
 
-“死！……死！……她也许死了。……也许淹死在海里了……我们永远寻不回她那美妙的身子，没法给她涂香防腐了。……” 
+“死！……死！……她也许死了。……也许淹死在海里了……我们永远寻不回她那美妙的身子，没法给她涂香防腐了。……”
 
 “反正她是失踪了，亲爱的侄儿，”卡图卢斯叔父竭力安慰他说。“咱们别再想她了。凭众神起誓，想法子忘掉她吧：她脚踝粗、脚又大。……卢基乌斯，你总算讲点道理吧！在这趟有趣的游览里好好享受享受。我们过了个早晨，比在罗马哪天都有意思。我们见识了一套理想的清道办法，听了哲学与宗教的真理，还看了亚历山大的木乃伊！我领受的新印象实在太多了。我的脑子像吸饱了的海绵：今天上午再也装不下了。脑子这样饱，倒叫我觉得肚子空了，就像您的慷慨忘了给您老叔父的口袋垫上点什么的时候，我的口袋一样空空如也。亲爱的卢基乌斯，出门在外，凡事得省着点……省着自己的力气。我向咱们这位不知疲倦的向导提议：回家去，瞧瞧咱们不在的时候，咱们那位可靠的厨子还记不记得——虽说人生是一场梦，可连死人都得吃饭，活人就更不用说了。死人靠油、蜜和果子供养：我倒好奇，咱们的厨子今天怀着怎样的虔敬心思，给活人备下了什么。”
 
@@ -870,7 +870,7 @@ So Thrasyllus sat under his palm-tree at a table strewn with unrolled papyri; mo
 ===Chinese===
 是的，埃拉托色尼是最可敬的向导。他八十二岁那年双目失明，便绝食自尽。特拉叙卢斯尊他为科学的殉道者。但教师也参看阿尔特米多鲁斯（Artemidorus）和希普西克拉特斯（Hypsicrates）的著述，因为他想把自己将要游历的这个国家摸个透彻——那个有着古老历史与巨大艺术的神秘国度；同时他也不轻视同时代人斯特拉波那些相当时新的著述：一位同时代人讲述他亲身游历过全境的国度，也许最要紧，因为实用，也因为那些新印象的鲜活。
 
-特拉叙卢斯就这样坐在他的棕榈树下，桌摊着展开的纸草卷；更多的卷轴立在手边的书箱里；他的手指顺着朱砂描出的尼罗河抚过去。柱廊里的卢基乌斯微笑着，嘉许地望着。这时行商们在卡莱布引领下穿过园林来了。他们是印度人、萨巴人、阿拉伯人、腓尼基人；他们的奴隶扛着沉重的货物包，负荷在韧性的扁担上，压弯了肩。商人们在那位富裕的罗马人面前深深打躬，一躬到地，亲吻他的脚踏过的尘土，个个急着想把自己异域的货品以高出寻常的利润卖给这样一位显赫的旅人。腓尼基人让奴隶铺开大马士革织锦，卢基乌斯却轻蔑地扫了一眼，腓尼基人立刻卷起他们次等的织锦。可接着他们展示出尼尼微和推罗的刺绣；卢基乌斯微微变了脸色，因为他想起了伊利娅。那些刺绣色彩艳丽，纹样奇巧。
+特拉叙卢斯就这样坐在他的棕榈树下，桌上摊着展开的纸草卷；更多的卷轴立在手边的书箱里；他的手指顺着朱砂描出的尼罗河抚过去。柱廊里的卢基乌斯微笑着，嘉许地望着。这时行商们在卡莱布引领下穿过园林来了。他们是印度人、萨巴人、阿拉伯人、腓尼基人；他们的奴隶扛着沉重的货物包，负荷在韧性的扁担上，压弯了肩。商人们在那位富裕的罗马人面前深深打躬，一躬到地，亲吻他的脚踏过的尘土，个个急着想把自己异域的货品以高出寻常的利润卖给这样一位显赫的旅人。腓尼基人让奴隶铺开大马士革织锦，卢基乌斯却轻蔑地扫了一眼，腓尼基人立刻卷起他们次等的织锦。可接着他们展示出尼尼微和推罗的刺绣；卢基乌斯微微变了脸色，因为他想起了伊利娅。那些刺绣色彩艳丽，纹样奇巧。
 
 “去把卡图卢斯叔父叫来，”他对塔拉尔说；小家伙正蹲在他身边，像一只忠心的小猴子。
 
@@ -968,7 +968,7 @@ Lucius shook his head:
 
 “我要去女巫那儿，”他说。
 
-“老爷是病了，”卡莱布说。老爷害的是渴念，是无谓的憔悴。亚历山大里亚的美人能治好老爷的病。她们就常治好*我*，老爷，在我害渴念、犯憔悴的时候。
+“老爷是病了，”卡莱布说。“老爷害的是渴念，是无谓的憔悴。亚历山大里亚的美人能治好老爷的病。她们就常治好*我*，老爷，在我害渴念、犯憔悴的时候。”
 
 “渴念、憔悴，为了什么，卡莱布？”
 
@@ -988,7 +988,7 @@ The trotting bearers had left the aristocratic quarters. They were now hurrying 
 
 四名轿夫继续小跑。这时他们正跑过那座古老的萨拉皮斯神庙——萨拉皮雍：它带着层层台地，晦暗灰暗地卧在卫城下面；另有许多神祠，同样晦暗、灰暗而神秘，带着方尖碑的尖顶，环卫着这座大庙。
 
-“这些神祠都荒了，老爷，”卡莱布说，“再也等不来信众了。连萨拉皮雍都荒了……萨拉皮斯的信众都去了卡诺珀斯的神庙。自打尼科波利斯设立了五年一届的赛会，如今的亚历山大里亚人就把这整片圣区看得平平。凡想敬奉萨拉皮斯的，都赶尼科波利斯和卡诺珀斯去。咱们也去那儿，老爷，让您高高地、在神庙的屋顶上做意味深长的梦。……瞧，老爷，到了，拉科提斯。……” 
+“这些神祠都荒了，老爷，”卡莱布说，“再也等不来信众了。连萨拉皮雍都荒了……萨拉皮斯的信众都去了卡诺珀斯的神庙。自打尼科波利斯设立了五年一届的赛会，如今的亚历山大里亚人就把这整片圣区看得平平。凡想敬奉萨拉皮斯的，都赶尼科波利斯和卡诺珀斯去。咱们也去那儿，老爷，让您高高地、在神庙的屋顶上做意味深长的梦。……瞧，老爷，到了，拉科提斯。……”
 
 小跑的轿夫们已经离开富贵街区，这时正奔进一条更窄、更暗的街。
 
@@ -1074,7 +1074,7 @@ They entered a very narrow little chamber. A woman came from behind a curtain. S
 
 “她是谁？”卢基乌斯问。
 
-“就是让撒母耳（Samuel）显形在扫罗（Saul）面前的那个女巫。……” 
+“就是让撒母耳（Samuel）显形在扫罗（Saul）面前的那个女巫。……”
 
 “我从没听说过他们，”卢基乌斯说。
 
@@ -1166,7 +1166,7 @@ The sibyl now pressed the sandal to her forehead and her other hand lay on Luciu
 
 女巫这时把凉鞋贴上额头，另一只手搭在卢基乌斯头上：
 
-“我看见她了，”女巫说。“她躺在一条船上，昏晕着。……海在发怒。……这会儿，满脸胡子的粗鲁男人正匆匆把她带走。……” 
+“我看见她了，”女巫说。“她躺在一条船上，昏晕着。……海在发怒。……这会儿，满脸胡子的粗鲁男人正匆匆把她带走。……”
 
 “她是被劫走的！”卢基乌斯喊道。“被海盗？”
 
@@ -1186,7 +1186,7 @@ Lucius looked down in despair upon the swooning sibyl.
 
 美丽的希腊姑娘现身出来说：
 
-“谢金是半个托勒密（ptolemy），要金的。……” 
+“谢金是半个托勒密（ptolemy），要金的。……”
 
 卡莱布付了钱。
 
@@ -1294,7 +1294,7 @@ And then he could restrain himself no longer, comical, respectful little monkey 
 
 “那你到底为什么哭呢，塔拉尔，为什么伤心？”
 
-“我哭，老爷，”塔拉尔开口道，“是因为。……” 
+“我哭，老爷，”塔拉尔开口道，“是因为。……”
 
 于是他再也忍不住了——他就是那只滑稽而恭顺的小猴子——放声抽噎起来。
 
@@ -1318,7 +1318,7 @@ And he took the little slave by the hand and led him to his room.
 
 “你哭什么，孩子？”
 
-“因为蛇不肯再跳舞了！”塔拉尔绝望地抽噎着。“因为一条死了，另一条跑了，它从自己的皮里爬出来，把皮留下了！因为不管我多费劲地在笛子上吹那支魔曲——在后园里吹，为了不出声、不打扰您——蛇就是*不肯*再跳舞了……不像商人吹的时候那样！还因为现在……一条蛇死了，老爷，另一条从自己的皮里爬走了！” 
+“因为蛇不肯再跳舞了！”塔拉尔绝望地抽噎着。“因为一条死了，另一条跑了，它从自己的皮里爬出来，把皮留下了！因为不管我多费劲地在笛子上吹那支魔曲——在后园里吹，为了不出声、不打扰您——蛇就是*不肯*再跳舞了……不像商人吹的时候那样！还因为现在……一条蛇死了，老爷，另一条从自己的皮里爬走了！”
 
 塔拉尔伤心透顶，放声抽噎，把蛇和乌木匣拿给主人看；匣子上搭着一张蜕下的蛇皮，皮头上还粘着一块方玻璃。
 
@@ -1700,11 +1700,11 @@ The stewards distributed money among the beggars. Lucius had gone on board. The 
 ===Chinese===
 稠密的人群围拢过来，贪婪地观看。一乘罗马式的肩舆过来了，四四方方的形制一望即知；又是一乘，主人在男女奴隶的搀扶下下了轿。随行的是一位年老肥胖的亲戚，还有一位神情庄重的导师。
 
-「他去做梦了！他去做梦了！」百姓们喊道。「看哪，他蒙着做梦的面纱！他简直就像萨拉皮斯（Serapis）本人！」
+“他去做梦了！他去做梦了！”百姓们喊道。“看哪，他蒙着做梦的面纱！他简直就像萨拉皮斯（Serapis）本人！”
 
 乞丐们围住了这些游客：
 
-「神圣的老爷，尊贵的王子！俄西里斯（Osiris）之子荷鲁斯（Horus）的化身！愿萨拉皮斯赐您好梦！愿萨拉皮斯降福于您！愿他把噩梦紧锁在幽冥地府，远离您身旁！」
+“神圣的老爷，尊贵的王子！俄西里斯（Osiris）之子荷鲁斯（Horus）的化身！愿萨拉皮斯赐您好梦！愿萨拉皮斯降福于您！愿他把噩梦紧锁在幽冥地府，远离您身旁！”
 
 管家们向乞丐们散发钱币。卢基乌斯（Lucius）已经上了船。他行走时，女奴们在他脚前撒下鲜花。
 
@@ -1750,13 +1750,13 @@ Beyond stretched the sea, wide and blue. Only a narrow strip of land separated i
 “I was reading,” Thrasyllus explained, “that at the same place where that temple now stands there once stood the city of Thonis, named after the king who hospitably entreated Menelaus and Helen. Homer mentions it and speaks of the secret herbs and precious balsams which Helen received from Queen Polydamna, Thonis’ spouse.”
 
 ===Chinese===
-「卢基乌斯，」特拉叙卢斯（Thrasyllus）说。他出神地坐在年轻罗马人的脚边，而后者坐在高起的宝座上，像祭司一样凝望着前方，满心渴望着今夜之梦。「卢基乌斯，卡图卢斯（Catullus）大人，看哪！我们已经过了尼科波利斯，它的圆剧场和竞技场都过去了；那边是塔波西里斯（Taposiris）和泽菲里乌姆角（Cape Zephyrium）；在高岗上，我看得见阿尔西诺伊·阿佛洛狄忒（Aphrodite Arsinoe）神庙。」
+“卢基乌斯，”特拉叙卢斯（Thrasyllus）说。他出神地坐在年轻罗马人的脚边，而后者坐在高起的宝座上，像祭司一样凝望着前方，满心渴望着今夜之梦。“卢基乌斯，卡图卢斯（Catullus）大人，看哪！我们已经过了尼科波利斯，它的圆剧场和竞技场都过去了；那边是塔波西里斯（Taposiris）和泽菲里乌姆角（Cape Zephyrium）；在高岗上，我看得见阿尔西诺伊·阿佛洛狄忒（Aphrodite Arsinoe）神庙。”
 
-「我看见了。」卢基乌斯说着，把目光转向那座神庙。神庙燃着一线线火光，像奥林波斯（Olympus）山上的一座宫殿，耸出水面。
+“我看见了。”卢基乌斯说着，把目光转向那座神庙。神庙燃着一线线火光，像奥林波斯（Olympus）山上的一座宫殿，耸出水面。
 
-「我也看见了。」卡图卢斯叔父（Uncle Catullus）应声道，他坐在卢基乌斯身旁。
+“我也看见了。”卡图卢斯叔父（Uncle Catullus）应声道，他坐在卢基乌斯身旁。
 
-「我读到过，」特拉叙卢斯解释道，「在那座神庙如今矗立的地方，从前有座托尼斯（Thonis）城，城名得自那位殷勤款待过墨涅拉俄斯（Menelaus）与海伦（Helen）的国王。荷马（Homer）提到过它，还讲到海伦从托尼斯的王后波吕丹娜（Polydamna）那里得到的秘药香草与珍贵的香膏。」
+“我读到过，”特拉叙卢斯解释道，“在那座神庙如今矗立的地方，从前有座托尼斯（Thonis）城，城名得自那位殷勤款待过墨涅拉俄斯（Menelaus）与海伦（Helen）的国王。荷马（Homer）提到过它，还讲到海伦从托尼斯的王后波吕丹娜（Polydamna）那里得到的秘药香草与珍贵的香膏。”
 
 ===Original===
 “You know everything, Thrasyllus,” said Uncle Catullus, warmly, “and it is a joy to travel with you.”
@@ -1774,19 +1774,19 @@ Thrasyllus went to Cora and communicated the master’s order. Forthwith a group
 > Hark to thy slave!”
 
 ===Chinese===
-「你真是无所不知啊，特拉叙卢斯，」卡图卢斯叔父热切地说，「与你同行实在是件乐事。」
+“你真是无所不知啊，特拉叙卢斯，”卡图卢斯叔父热切地说，“与你同行实在是件乐事。”
 
-「吩咐那个科斯（Cos）岛来的女奴，等我们摇过女神的神庙时，唱《阿佛洛狄忒赞歌》（Hymn to Aphrodite）。」卢基乌斯说。
+“吩咐那个科斯（Cos）岛来的女奴，等我们摇过女神的神庙时，唱《阿佛洛狄忒赞歌》（Hymn to Aphrodite）。”卢基乌斯说。
 
 特拉叙卢斯走到科拉（Cora）面前，传达了主人的吩咐。随即一队歌者与舞女站起身来。科拉亲手拨响了铮铮的琴弦。她唱道：
 
-> 「厄洛斯（Eros）之母，垂听你的女奴！
-> 「泡沫之女，伟大的爱之女神，
+> “厄洛斯（Eros）之母，垂听你的女奴！
+> “泡沫之女，伟大的爱之女神，
 > 阿佛洛狄忒，请自高天俯望！
 > 你，使诸神为爱欲而癫狂；
 > 你，以烈火盈满世人之心，
 > 唯独我渴念的主君之心未得盈满，
-> 垂听你的女奴！」
+> 垂听你的女奴！”
 
 ===Original===
 She stood as one inspired while she sang, with her fingers on the chords, facing the temple. Around her the girls danced to the song. The movements of their lithe bodies, light as the ripple of a silken scarf in the breeze, met and dissolved in picture after picture with each word of the song. The singer’s voice swelled crystal-clear. From the bank of the canal, from the open houses, on the temple-steps the people listened to her song. In the tall reeds lay smaller boats, wherein a man and woman embraced in love. Their hands thrust aside the yielding stems; and their smiles glanced at Cora.
@@ -1805,12 +1805,12 @@ the other singers now sang after her.
 Cora heard him. She blushed crimson between the great rose-coloured flowers at her temples. But she behaved as though she had heard nothing. And she sat down quietly among her companions, at the foot of the silver statue of Aphrodite.
 
 ===Chinese===
-> 「唯独我渴念的主君之心未得盈满，
-> 垂听你的女奴！」
+> “唯独我渴念的主君之心未得盈满，
+> 垂听你的女奴！”
 
 其他歌者这时跟着她唱了起来。
 
-「她唱得很好。」卢基乌斯说。
+“她唱得很好。”卢基乌斯说。
 
 科拉听见了。她两鬓大朵的玫瑰色花朵之间，泛起了绯红。但她装作什么也没听见，安安静静地坐回同伴中间，坐在阿佛洛狄忒银像的脚下。
 
@@ -1852,7 +1852,7 @@ The temple itself produced a sense of infinity. An immense forecourt, or pronaos
 
 卢基乌斯的行列随众人一同行进。他庄重地走着，卡图卢斯叔父在旁；特拉叙卢斯跟着；男女奴隶们跟着。他前面走着他的乐师、歌者与舞者。在那反复吟唱的萨拉皮斯颂歌中，科拉的嗓音只是略高出些许。
 
-神庙本身给人一种无穷无尽之感。巨大的前庭，即前殿（pronaos），带着它的柱列高耸而上，一片塔门的森林，冠以殿顶，绘满象形文字。前殿再往里便是圣所，至圣之所——一片不可度量的空阔，没有神像，没有祭坛，没有任何东西。然而一种神秘的圣洁仿佛降临于此，因为它的高度，因为它那慑人的、巨大的尺度。「两翼」，即侧墙（pteres），雕着象征性的浮雕，漆成金色、青色与绯红，以斜线在神秘的透视中彼此逼近，那里一团香雾如火燎般缭绕不散。在这后面，至圣之所渐渐隐没，那是神、萨拉皮斯的居所；神像无形可见。一大群侍祭——扎科里（zacori）与尼奥科里（neocori）——在逐级升起的阶梯上执事，在拉拢的风信子色帘幕前礼拜。
+神庙本身给人一种无穷无尽之感。巨大的前庭，即前殿（pronaos），带着它的柱列高耸而上，一片塔门的森林，冠以殿顶，绘满象形文字。前殿再往里便是圣所，至圣之所——一片不可度量的空阔，没有神像，没有祭坛，没有任何东西。然而一种神秘的圣洁仿佛降临于此，因为它的高度，因为它那慑人的、巨大的尺度。“两翼”，即侧墙（pteres），雕着象征性的浮雕，漆成金色、青色与绯红，以斜线在神秘的透视中彼此逼近，那里一团香雾如火燎般缭绕不散。在这后面，至圣之所渐渐隐没，那是神、萨拉皮斯的居所；神像无形可见。一大群侍祭——扎科里（zacori）与尼奥科里（neocori）——在逐级升起的阶梯上执事，在拉拢的风信子色帘幕前礼拜。
 
 ===Original===
 The processions divided themselves along the wings, the sidewalls, as directed by the temple-keepers’ wands. It was as though a broad stream were dividing into two rivers. At the end of the wings, behind the holy of holies, flights of stairs widened in the open night, leading to terraces, the one ever higher than the other, so that they could not be overlooked. The golden gong-strokes solemnly rolled and thundered, echoing heavily and loudly.
@@ -1958,7 +1958,7 @@ Lucius had risen, in the midst of all his followers. He stood stiff, motionless,
 
 卢基乌斯已经起身，站在随从们中间。他僵直地、一动不动地立着，罩在金网里，像一位出神入定的神。
 
-「卢基乌斯，」特拉叙卢斯问道，「我亲爱的孩子、我的主人，告诉我：你做梦了吗？」
+“卢基乌斯，”特拉叙卢斯问道，“我亲爱的孩子、我的主人，告诉我：你做梦了吗？”
 
 ===Original===
 “Yes,” replied Lucius, in a trance.
@@ -1970,13 +1970,13 @@ Caleb had approached:
 “My gracious lord,” said Caleb, “your Sabaean amulets have no doubt inspired you with a favourable dream. You must have your dream expounded. But not by the hierogrammats.﻿ ﻿… Look, the dreamers are crowding in front of them. There is no reaching them. You must have your dream expounded by a most holy prophet, by Amphris, the centenarian.﻿ ﻿… Come with me, let me lead you to him.﻿ ﻿…” He took Lucius by the hand. “It costs half a talent, no less,” said Caleb. “Thirty minae, my lord. But then Amphris will expound your dreams for you, Amphris, the holy Amphris. The hierogrammats charge ten or twenty drachmae. But they can never tell it as the holy Amphris, the prophet does. This is where he sits enthroned, my lord.”
 
 ===Chinese===
-「做了。」卢基乌斯答道，恍恍惚惚。
+“做了。”卢基乌斯答道，恍恍惚惚。
 
-「我也做了，」卡图卢斯叔父说。「是个噩梦，*最*不痛快！我晚饭吃得太饱，胃里撑得慌。这会儿又被冰凉的露水冻得直哆嗦。埃及*最*有意思，可埃及非把我这条老命送掉不可！」
+“我也做了，”卡图卢斯叔父说。“是个噩梦，*最*不痛快！我晚饭吃得太饱，胃里撑得慌。这会儿又被冰凉的露水冻得直哆嗦。埃及*最*有意思，可埃及非把我这条老命送掉不可！”
 
 卡莱布走上前来：
 
-「仁慈的主人，」卡莱布说，「您的萨巴人（Sabaean）护符想必已启发您做了个吉梦。您得请人解析这个梦。但不能找圣书祭司。……瞧，做梦的人把他们都围满了，挤不过去。您得请最圣洁的先知来解析，请那位百岁人瑞安弗里斯（Amphris）。……跟我来，我领您去见他。……」他拉住卢基乌斯的手。「要花半个塔兰同（talent），少一分都不行，」卡莱布说。「三十弥那（mina），大人。不过那样，安弗里斯就会亲自为您解梦了——安弗里斯，圣洁的安弗里斯。圣书祭司们只收十个二十个德拉克马（drachma）。可他们绝讲不出圣洁的先知安弗里斯那样的道理。他端坐宝座的地方就是这儿，大人。」
+“仁慈的主人，”卡莱布说，“您的萨巴人（Sabaean）护符想必已启发您做了个吉梦。您得请人解析这个梦。但不能找圣书祭司。……瞧，做梦的人把他们都围满了，挤不过去。您得请最圣洁的先知来解析，请那位百岁人瑞安弗里斯（Amphris）。……跟我来，我领您去见他。……”他拉住卢基乌斯的手。“要花半个塔兰同（talent），少一分都不行，”卡莱布说。“三十弥那（mina），大人。不过那样，安弗里斯就会亲自为您解梦了——安弗里斯，圣洁的安弗里斯。圣书祭司们只收十个二十个德拉克马（drachma）。可他们绝讲不出圣洁的先知安弗里斯那样的道理。他端坐宝座的地方就是这儿，大人。”
 
 ===Original===
 They were standing in front of a small pyramid, on one of the upper terraces. Two sphinxes beside the narrow door lay like mysterious stone sentinels. Temple-keepers guarded the gate.
@@ -1990,11 +1990,11 @@ They were standing in front of a small pyramid, on one of the upper terraces. Tw
 ===Chinese===
 他们站在一座小金字塔前，在上层的一处平台上。窄门两旁卧着两尊斯芬克斯，像神秘的石头卫兵。神庙执事守着大门。
 
-「至圣的安弗里斯？」卡莱布问。
+“至圣的安弗里斯？”卡莱布问。
 
-「四十弥那。」一位祭司说。
+“四十弥那。”一位祭司说。
 
-「怎么不干脆要一个塔兰同？」卡莱布咕哝道。
+“怎么不干脆要一个塔兰同？”卡莱布咕哝道。
 
 ===Original===
 “Forty minae,” repeated the priest.
@@ -2006,11 +2006,11 @@ Caleb took the gold coins from the long purse at his girdle and slipped them int
 Lucius entered. Seated on a throne was an old man who looked like a god of age and wisdom. Lucius himself was as beautiful as a young god. A strange light, as of soft moons, shone from blue globes. Lucius bowed to the ground, fell upon his knees and kissed the floor. He remained in this position.
 
 ===Chinese===
-「四十弥那。」祭司重复道。
+“四十弥那。”祭司重复道。
 
 卡莱布从腰间的长钱袋里取出金币，塞进祭司手里：
 
-「请进，大人。」祭司指着敞开的门说道。
+“请进，大人。”祭司指着敞开的门说道。
 
 卢基乌斯走了进去。宝座上坐着一位老人，形貌宛如高龄与智慧之神。卢基乌斯自己则俊美如一位年轻的神。一团奇异的光，如柔和的月光，从几颗蓝色的球体里照出。卢基乌斯拜倒在地，双膝跪下，亲吻了地面。他保持着这个姿势。
 
@@ -2028,17 +2028,17 @@ The prophet had laid his long, thin, transparent hand on the dreamer’s head:
 “But who did not love you,” he said, gently and quietly.
 
 ===Chinese===
-「萨拉皮斯从你身上经过了吗，我的孩子？」
+“萨拉皮斯从你身上经过了吗，我的孩子？”
 
-「是的，圣洁的父。」
+“是的，圣洁的父。”
 
-「他在梦里让你看见了什么？」
+“他在梦里让你看见了什么？”
 
-「我爱着的那位女人。……
+“我爱着的那位女人。……”
 
 先知把他那瘦长透明的手放在做梦者的头上：
 
-「可她并不爱你。」他轻柔而平静地说。
+“可她并不爱你。”他轻柔而平静地说。
 
 ===Original===
 “How do you know, holy father?﻿ ﻿… I saw the pirates who kidnapped her.﻿ ﻿…”
@@ -2054,17 +2054,17 @@ The prophet had laid his long, thin, transparent hand on the dreamer’s head:
 “What did Serapis make you see in the dream?”
 
 ===Chinese===
-「您怎么知道，圣洁的父？……我看见了绑架她的海盗。……
+“您怎么知道，圣洁的父？……我看见了绑架她的海盗。……”
 
-「可她并不是被他们绑架的。……
+“可她并不是被他们绑架的。……”
 
-「您怎么知道，圣洁的父？」
+“您怎么知道，圣洁的父？”
 
-「她也并不是被他们卖为奴隶的。」
+“她也并不是被他们卖为奴隶的。”
 
-「那她在哪儿，哦，父啊？」
+“那她在哪儿，哦，父啊？”
 
-「萨拉皮斯在梦里让你看见了什么？」
+“萨拉皮斯在梦里让你看见了什么？”
 
 ===Original===
 Lucius sobbed:
@@ -2082,15 +2082,15 @@ Lucius sobbed:
 ===Chinese===
 卢基乌斯呜咽道：
 
-「我不知道，父啊。……我看见了她，还有……那些绑架她的人。」
+“我不知道，父啊。……我看见了她，还有……那些绑架她的人。”
 
-「他们有多少人？」
+“他们有多少人？”
 
-「很多。」
+“很多。”
 
-「有老有少？」
+“有老有少？”
 
-「不，他们彼此相像，像兄弟，像一模一样的双影。」
+“不，他们彼此相像，像兄弟，像一模一样的双影。”
 
 ===Original===
 “Because they were not many.”
@@ -2106,17 +2106,17 @@ Lucius sobbed:
 “Not more?”
 
 ===Chinese===
-「因为他们并非很多人。」
+“因为他们并非很多人。”
 
-「不是很多人？」
+“不是很多人？”
 
-「不是。」
+“不是。”
 
-「他们有几个人，父啊？」
+“他们有几个人，父啊？”
 
-「他们只有……*一个*。」
+“他们只有……*一个*。”
 
-「没有更多了？」
+“没有更多了？”
 
 ===Original===
 “They were *one*,” repeated the prophet. “My son, your soul is sick. It is sick with sorrow and love. Love is strong, but wisdom is stronger. Gather wisdom, my son. My child, I can see into your soul. I see it lying tortured and trembling.”
@@ -2130,15 +2130,15 @@ Lucius sobbed:
 “I am wisdom, child, and you are young. Serve wisdom, but honour love.”
 
 ===Chinese===
-「他们只有*一个*。」先知重复道。「我的孩子，你的灵魂病了。它因悲伤与爱而病。爱是强大的，但智慧更强大。积聚智慧吧，我的孩子。孩子，我能看进你的灵魂。我看见它躺在那里，受着折磨，瑟瑟发抖。」
+“他们只有*一个*。”先知重复道。“我的孩子，你的灵魂病了。它因悲伤与爱而病。爱是强大的，但智慧更强大。积聚智慧吧，我的孩子。孩子，我能看进你的灵魂。我看见它躺在那里，受着折磨，瑟瑟发抖。”
 
-「找不到她，就没有安慰！」
+“找不到她，就没有安慰！”
 
-「有安慰的。伊西斯（Isis）寻访俄西里斯，寻回了他身体的全部碎块，只除了使她受孕的那一块。可她最终仍然找到了安慰。」
+“有安慰的。伊西斯（Isis）寻访俄西里斯，寻回了他身体的全部碎块，只除了使她受孕的那一块。可她最终仍然找到了安慰。”
 
-「给我安慰吧，圣洁的父。」
+“给我安慰吧，圣洁的父。”
 
-「我是智慧，孩子，而你还年轻。侍奉智慧，但要敬重爱。」
+“我是智慧，孩子，而你还年轻。侍奉智慧，但要敬重爱。”
 
 ===Original===
 “Father, why did the pirates resemble one another?”
@@ -2154,17 +2154,17 @@ Lucius sobbed:
 “My son, even my wisdom does not tell me that whereof you have not dreamed. You dreamed of many pirates, who resembled one another like doubles. There was one pirate, my child.”
 
 ===Chinese===
-「父啊，为什么那些海盗彼此相像？」
+“父啊，为什么那些海盗彼此相像？”
 
-「因为他们本是一个人。」
+“因为他们本是一个人。”
 
-「一个海盗？」
+“一个海盗？”
 
-「一个海盗。」
+“一个海盗。”
 
-「伊利娅（Ilia）在哪儿，父啊？」
+“伊利娅（Ilia）在哪儿，父啊？”
 
-「我的孩子，就连我的智慧，也无法告诉我你梦中未见的事。你梦见了许多海盗，他们像双影一般彼此相像。其实只有一个海盗，我的孩子。」
+“我的孩子，就连我的智慧，也无法告诉我你梦中未见的事。你梦见了许多海盗，他们像双影一般彼此相像。其实只有一个海盗，我的孩子。”
 
 ===Original===
 “Who was he?”
@@ -2176,13 +2176,13 @@ Lucius sobbed:
 “Then go in peace. And let love and wisdom comfort you.”
 
 ===Chinese===
-「他是谁？」
+“他是谁？”
 
-「萨拉皮斯可曾把他的形象召到你面前？」
+“萨拉皮斯可曾把他的形象召到你面前？”
 
-「我现在看不见了。」
+“我现在看不见了。”
 
-「那就平心而去吧。让爱与智慧来安慰你。」
+“那就平心而去吧。让爱与智慧来安慰你。”
 
 ===Original===
 Lucius went. On the threshold of the pyramid he met an hetaira. She glittered like an idol in her ceremonial garb, sewn with jewels, and looked at him with painted eyes.
@@ -2196,9 +2196,9 @@ And he clenched his fists, impotently.﻿ ﻿…
 ===Chinese===
 卢基乌斯走了出去。在金字塔门口，他遇见一位名妓。她穿着缀满珠宝的礼服，像神像一样闪闪发光，用画过的眼睛望着他。
 
-「那是塔米里斯（Tamyris），大人。」卡莱布说。「她要去求问安弗里斯。她付了一个塔兰同呢！安弗里斯给您解梦了吗？守门的也很有智慧，他替我解了梦！只收五个德拉克马。」
+“那是塔米里斯（Tamyris），大人。”卡莱布说。“她要去求问安弗里斯。她付了一个塔兰同呢！安弗里斯给您解梦了吗？守门的也很有智慧，他替我解了梦！只收五个德拉克马。”
 
-「一个海盗！一个海盗！」卢基乌斯喃喃道。
+“一个海盗！一个海盗！”卢基乌斯喃喃道。
 
 他攥紧双拳，却无能为力。……
 
@@ -2222,7 +2222,7 @@ Behind, in the east, the dawn paled in one long, rosy line, above the sea﻿ ﻿
 
 这里流淌着蜂蜜酒、泛泡的金色啤酒、浓烈的马雷奥蒂斯酒，还有纳帕塔（Napata）令人迷醉的甜酒。这里，挥着莲茎招呼客人的裸女们扭动起舞。
 
-「回去！」卢基乌斯喊道。「回亚历山大里亚去！」
+“回去！”卢基乌斯喊道。“回亚历山大里亚去！”
 
 游船在任何行乐之所、任何酒馆都不停泊。主人把头裹在金色的做梦面纱里，呜咽着。没有音乐。只有桨手们哀婉的歌声从下面传来。
 
@@ -2262,11 +2262,12 @@ In the porch of the slaves’ quarters sat Cora. As she was forbidden to sing or
 Caleb squatted beside Cora. Like her he sat with his arms around his knees and he smiled with his flashing eyes and teeth and said:
 
 ===Chinese===
+
 旅人们待在屋里不出门。卡诺珀斯那场梦之夜后，卢基乌斯带着一阵无能为力的狂怒回了家，绝望地把自己锁在房间里，什么人也不肯见。
 
 卡图卢斯叔父沉溺于长长的午睡；特拉叙卢斯钻研书籍、地图和地球仪。
 
-科拉坐在奴隶住处的门廊里。她被禁止唱歌弹琴，便抱着膝盖蜷坐着，哀愁地望着雨水。主人的病恹把忧郁传给了全家上下。
+科拉坐在奴隶住处的门廊里。她被禁止唱歌弹琴，便抱着膝盖蜷坐着，哀愁地望着雨水。主人的病痛把忧郁传给了全家上下。
 
 卡莱布蹲在科拉身旁。他像她一样抱着膝盖坐着，闪亮的眼睛和牙齿含着笑，说道：
 
@@ -2282,13 +2283,14 @@ Cora did not move; she merely answered, very gently:
 Cora did not answer; the rain poured down in an endless grey sheet; and in the palm-garden, under an umbrella, Master Ghizla drilled his dripping slaves.
 
 ===Chinese===
-「科拉，我非常爱你。」
+
+“科拉，我非常爱你。”
 
 科拉一动不动，只是轻声答道：
 
-「我不是自由身；我属于主人。」
+“我不是自由身；我属于主人。”
 
-「我想把你买下来，科拉；那样你就是自由的了。」
+“我想把你买下来，科拉；那样你就是自由的了。”
 
 科拉没有回答；雨无尽地倾泻着灰白的一片；棕榈园里，吉兹拉老板撑着伞，正在操练淋得湿透的奴隶们。
 
@@ -2298,15 +2300,17 @@ Cora did not answer; the rain poured down in an endless grey sheet; and in the p
 “I am listening, Caleb.”
 
 ===Chinese===
-「你会自由的，」卡莱布重复道。「你不会做我的奴隶，而是做我的妻子。我有钱：我们有钱，吉兹拉和我。我们生意做得很红火。我们的客栈是亚历山大里亚最好的。我们赚大钱，因为王公贵胄都落脚在我们店里。科拉，你将做客栈的老板娘。你会有男女奴隶。你主人要多少，我就付多少；从他的账上扣好了。生意归生意嘛，你知道的。不过必要时，我也可以付现钱。到那时，科拉，等我们发了大财……我们就回萨巴（Saba）去，回我的故乡。那是世界上最甜美、最美丽的国家……住起来真是，你知道的。可是在那儿没生意可做。在那儿你得先有钱；有钱就美了。等我们富了，我们就回去。科拉，要不要我给你讲讲萨巴，讲讲我的国家——哪怕就当是，科拉，逗你散散心，眼下下着雨，你又不许唱歌？」
 
-「我听着呢，卡莱布。」
+“你会自由的，”卡莱布重复道。“你不会做我的奴隶，而是做我的妻子。我有钱：我们有钱，吉兹拉和我。我们生意做得很红火。我们的客栈是亚历山大里亚最好的。我们赚大钱，因为王公贵胄都落脚在我们店里。科拉，你将做客栈的老板娘。你会有男女奴隶。你主人要多少，我就付多少；从他的账上扣好了。生意归生意嘛，你知道的。不过必要时，我也可以付现钱。到那时，科拉，等我们发了大财……我们就回萨巴（Saba）去，回我的故乡。那是世界上最甜美、最美丽的国家……住起来真是，你知道的。可是在那儿没生意可做。在那儿你得先有钱；有钱就美了。等我们富了，我们就回去。科拉，要不要我给你讲讲萨巴，讲讲我的国家——哪怕就当是，科拉，逗你散散心，眼下下着雨，你又不许唱歌？”
+
+“我听着呢，卡莱布。”
 
 ===Original===
 “Saba, dear Cora, is the mightiest kingdom of Arabia; Saba is Arabia Felix, Cora. Saba is the sweet land where the balsam-trees grow and the precious spices are gathered: myrrh and frankincense and cinnamon. All the herbs and flowers, Cora, are scented in Saba; there is no herb and no flower that is not scented. Under the sky, which is transparent as empty blue space, the clouds of perfume waft up and rise to the feet of the gods, who always glance down smilingly upon my country, upon my happy country. The palm-tree is scented there and the calamus-reed is scented there; the scented papyrus blossoms there. Nowhere are the flowers so big and of so many kinds, or the trees so densely-leaved or so green. Nowhere are the nights so mild and the days so blissful. The nights are for feasting and the days for resting. We climb up long ladders into the tall trees and sleep in leafy nests, like birds. Mariaba is my town, the golden capital of my sweet land. Have you ever seen a fairy-city in your dreams, Cora? That is Mariaba. There are temples of chrysolite with domes of blue crystal, which imitate the firmament. The streets are strewn with golden sand. Mariaba is situated on a hill, like the palace of a god. The king, Cora, is a descendant of Balkis, our great queen, who brought Solomon the treasures of Ophir; the king lives at Mariaba in a palace walled with gold. The walls of his apartments are like blue mirrors and he treads on carpets that are woven of flowers and hourly renewed. He does not eat, but lives on perfumes. He is sacred, but he may not leave his palace; for an oracle has commanded his people to stone him the moment that he comes out. Everything in his palace and in the town is luxury and delight. There is no commerce, there is no business. The Sabaeans surrender the trade in the precious products of their country to the men of Syria and Mesopotamia. They themselves, Cora, are rich and as gods.﻿ ﻿… When we are rich and you are my wife﻿ ﻿… we shall be as gods in Mariaba and you shall see the king, behind a transparent hanging of gold glass, while he feeds on those perfumes. We shall live in a house of alabaster, which is transparent, but only to those inside. We shall have a barge of blue leather with red-silk tassels and little golden, tinkling bells.﻿ ﻿… When the evening wind is fresh, we shall warm our hands at glowing cinnamon. I shall anoint your body with fluid larimnum, which is the most costly of aromatics and is not exported, not even to Caesar. We shall have no plate except of gold and an ivory couch inlaid with jasper, or perhaps with sard. And you will go about on an elephant with silvered hoofs, many gold bands round his trunk and, at night, two little lanterns on his tusks, Cora. And we shall be happier than you can imagine or than I can tell.”3
 
 ===Chinese===
-「萨巴，亲爱的科拉，是阿拉伯最强大的王国；萨巴就是幸福阿拉伯（Arabia Felix），科拉。萨巴是那片甜美的土地，香脂树在那里生长，珍贵的香料在那里采撷：没药、乳香和肉桂。所有的香草与花朵，科拉，在萨巴都带着芬芳；没有一株草、一朵花是不香的。在明澈如湛蓝虚空的天空下，香气的云霭升腾而起，直上诸神的脚边；诸神总是含笑俯瞰我的国家，俯瞰我这幸福的国家。那里的棕榈树是香的，菖蒲苇是香的，芬芳的纸莎草在那里开花。没有哪里的花朵有这样大、这样多，没有哪里的树木有这样浓密苍翠。没有哪里的夜这样温良，没有哪里的昼这样安乐。夜里宴饮，白日安歇。我们攀着长长的梯子爬上高树，睡在枝叶编成的巢里，像鸟儿一样。马里亚巴（Mariaba）是我的城，是我那甜美国土的金色都城。你在梦里见过仙人的城吗，科拉？那就是马里亚巴。那里有橄榄石筑的神庙，覆着蓝水晶的穹顶，仿造天穹。街道上铺撒着金沙。马里亚巴坐落在一座山丘上，像神的一座宫殿。国王，科拉，是巴尔基斯（Balkis）的后裔——我们伟大的王后，她曾把俄斐（Ophir）的财宝献给所罗门（Solomon）；国王住在马里亚巴一座金墙环围的宫殿里。他居所的墙壁如蓝色的镜子，他脚踩的花毯用鲜花织成，每个钟头都换新。他不进饮食，以香气为生。他是神圣的，但不得离开宫殿；因为有神谕命令他的子民，他一露面就用石头砸他。他宫里和城里的一切都是奢华与享乐。没有交易，没有买卖。萨巴人把本国珍货的贸易都让给叙利亚和美索不达米亚人去做。他们自己，科拉，富得如神一般。……等我们富了，你做了我的妻子……我们在马里亚巴就会像神一样，你还能见到国王，隔着金玻璃的透明垂帘，看他以香气为食。我们将住在一座雪花石膏的房子里，房子是透明的，但只对屋里的人透明。我们将有一艘蓝皮游船，挂着红丝缨和叮当作响的小金铃。……晚风清凉的时候，我们就着烧红的肉桂暖手。我要用流动的拉里姆努姆香膏（larimnum）涂抹你的身体——那是最贵重的香料，从不出口，连恺撒（Caesar）那里也不出口。我们将只用金制的餐具，睡一张镶碧玉、也许还镶红玉髓的象牙卧榻。你将骑一头蹄子镀银的大象出行，象鼻上缠着许多道金箍，夜里，两根象牙上各挂一盏小灯，科拉。我们将幸福得超出你的想象，也超出我嘴上说的。」3
+
+“萨巴，亲爱的科拉，是阿拉伯最强大的王国；萨巴就是幸福阿拉伯（Arabia Felix），科拉。萨巴是那片甜美的土地，香脂树在那里生长，珍贵的香料在那里采撷：没药、乳香和肉桂。所有的香草与花朵，科拉，在萨巴都带着芬芳；没有一株草、一朵花是不香的。在明澈如湛蓝虚空的天空下，香气的云霭升腾而起，直上诸神的脚边；诸神总是含笑俯瞰我的国家，俯瞰我这幸福的国家。那里的棕榈树是香的，菖蒲苇是香的，芬芳的纸莎草在那里开花。没有哪里的花朵有这样大、这样多，没有哪里的树木有这样浓密苍翠。没有哪里的夜这样温良，没有哪里的昼这样安乐。夜里宴饮，白日安歇。我们攀着长长的梯子爬上高树，睡在枝叶编成的巢里，像鸟儿一样。马里亚巴（Mariaba）是我的城，是我那甜美国土的金色都城。你在梦里见过仙人的城吗，科拉？那就是马里亚巴。那里有橄榄石筑的神庙，覆着蓝水晶的穹顶，仿造天穹。街道上铺撒着金沙。马里亚巴坐落在一座山丘上，像神的一座宫殿。国王，科拉，是巴尔基斯（Balkis）的后裔——我们伟大的王后，她曾把俄斐（Ophir）的财宝献给所罗门（Solomon）；国王住在马里亚巴一座金墙环围的宫殿里。他居所的墙壁如蓝色的镜子，他脚踩的花毯用鲜花织成，每个钟头都换新。他不进饮食，以香气为生。他是神圣的，但不得离开宫殿；因为有神谕命令他的子民，他一露面就用石头砸他。他宫里和城里的一切都是奢华与享乐。没有交易，没有买卖。萨巴人把本国珍货的贸易都让给叙利亚和美索不达米亚人去做。他们自己，科拉，富得如神一般。……等我们富了，你做了我的妻子……我们在马里亚巴就会像神一样，你还能见到国王，隔着金玻璃的透明垂帘，看他以香气为食。我们将住在一座雪花石膏的房子里，房子是透明的，但只对屋里的人透明。我们将有一艘蓝皮游船，挂着红丝缨和叮当作响的小金铃。……晚风清凉的时候，我们就着烧红的肉桂暖手。我要用流动的拉里姆努姆香膏（larimnum）涂抹你的身体——那是最贵重的香料，从不出口，连恺撒（Caesar）那里也不出口。我们将只用金制的餐具，睡一张镶碧玉、也许还镶红玉髓的象牙卧榻。你将骑一头蹄子镀银的大象出行，象鼻上缠着许多道金箍，夜里，两根象牙上各挂一盏小灯，科拉。我们将幸福得超出你的想象，也超出我嘴上说的。”3
 
 ===Original===
 “What you are describing, Caleb, is indeed like fairyland. But I have heard say that, because of all that fragrance in their country, the Sabaeans one and all suffer from headache.”
@@ -2320,15 +2324,16 @@ Cora did not answer; the rain poured down in an endless grey sheet; and in the p
 “Yes. I fear the Sabaean amulets. It is perhaps because of one of them that the master dreamed the bad dream which has made him ill and sad.”
 
 ===Chinese===
-「你说的这些，卡莱布，真像仙境。可我听人说，正因为那满国的香气，萨巴人个个都害头痛病。」
 
-「我们头痛的时候，科拉，就烧沥青和山羊胡子的毛。治头痛没有比这更灵的药了。再不然，我们就戴上神圣的护符。戴一个吧，科拉：戴上这枚护符，我一直戴着的。」
+“你说的这些，卡莱布，真像仙境。可我听人说，正因为那满国的香气，萨巴人个个都害头痛病。”
 
-「不，卡莱布。」
+“我们头痛的时候，科拉，就烧沥青和山羊胡子的毛。治头痛没有比这更灵的药了。再不然，我们就戴上神圣的护符。戴一个吧，科拉：戴上这枚护符，我一直戴着的。”
 
-「你是怕我对你施巫术？」
+“不，卡莱布。”
 
-「是的。我怕萨巴护符。主人做的那场害他病恹恹、愁惨惨的噩梦，说不定就是因为其中一枚。」
+“你是怕我对你施巫术？”
+
+“是的。我怕萨巴护符。主人做的那场害他病恹恹、愁惨惨的噩梦，说不定就是因为其中一枚。”
 
 ===Original===
 “Cora, I love you so much.﻿ ﻿… Will you permit me to buy you from your master?”
@@ -2342,15 +2347,16 @@ Cora hesitated. Then she said:
 “Whom I love, Caleb﻿ ﻿… but as the flower loves the sun, as the moth loves the star﻿ ﻿… from afar and from the depths﻿ ﻿… without hope.”
 
 ===Chinese===
-「科拉，我这么爱你。……你肯不肯让我把你从你主人手里买下来？」
 
-「你若买下我，哦，卡莱布，我会做个忠实的奴隶，为你唱歌弹琴。可我不会幸福的，哪怕做你的妻子、得了自由……因为我离主人就那么远了。……」
+“科拉，我这么爱你。……你肯不肯让我把你从你主人手里买下来？”
 
-「你爱着的主人。」
+“你若买下我，哦，卡莱布，我会做个忠实的奴隶，为你唱歌弹琴。可我不会幸福的，哪怕做你的妻子、得了自由……因为我离主人就那么远了。……”
+
+“你爱着的主人。”
 
 科拉迟疑了一下。然后她说：
 
-「我爱的主人，卡莱布……可是像花爱太阳，像飞蛾爱星星……隔着遥远，隔着深渊……没有指望。」
+“我爱的主人，卡莱布……可是像花爱太阳，像飞蛾爱星星……隔着遥远，隔着深渊……没有指望。”
 
 ===Original===
 The rain poured down in an endless grey sheet. In the garden, Master Ghizla was swearing at the slaves and wading, with tucked-up tunic and lean, hairy legs, through the puddles.
@@ -2362,11 +2368,12 @@ Caleb rose. He said nothing and went away, his head sunk in melancholy. Then he 
 Cora only smiled and said nothing.
 
 ===Chinese===
+
 雨无尽地倾泻着灰白的一片。园子里，吉兹拉老板正呵斥着奴隶，掖起长衣，露着瘦削多毛的腿，蹚过一个又一个水洼。
 
 卡莱布站起身。他一言不发地走开了，头颓然低着，满怀忧郁。随后他又回来，接着说：
 
-「你会跟我一起去打猎，科拉，你坐在我的前面，骑一匹萨巴骏马，它快得像风；我们会用网捉小狮子，拿棕榈酒驯服它们，它们会像大猫一样跟着你到处走。」
+“你会跟我一起去打猎，科拉，你坐在我的前面，骑一匹萨巴骏马，它快得像风；我们会用网捉小狮子，拿棕榈酒驯服它们，它们会像大猫一样跟着你到处走。”
 
 科拉只是笑，什么也没说。
 
@@ -2378,11 +2385,12 @@ Cora only smiled and said nothing.
 “There was a king’s daughter in our country, Cora. She was dazzlingly beautiful and was the wife of fifteen brothers, who were princes. All the fifteen of them glowed with love for her. When one of the brothers wished to tarry in her chamber, he set his stick outside the door, as a sign. Then the others passed their way.﻿ ﻿… When she wearied of their eagerness to love her, she devised a stratagem. She had sticks made for her, like the brothers’. When one of the princes left her, she placed one of these sticks outside her door. In this way she enjoyed peace.﻿ ﻿… But one day all the brothers happened to be in the square of the town at the same time. One of them went to visit her﻿ ﻿… and found outside the door the stick of a brother﻿ ﻿… whom he had just left in the town-square! Then he thought that his wife, the wife of the fifteen brothers, was unfaithful to them﻿ ﻿… with a sixteenth, a stranger. And he sought his father and told him of his suspicions. But it appeared that the wife was innocent. And not only the father but the fifteen brothers and their spouse laughed at the stratagem and were happy.﻿ ﻿… But you, Cora, would never need to put a stick like mine outside your door. For I have only one brother, Ghizla, and he would not dare to touch so much as the hem of your garment.”
 
 ===Chinese===
-「我*知道*，科拉，你为什么不肯做我的妻子。*不是*因为你爱你的主人。因为，就算你的主人爱你，你也还是个奴隶。*我的*妻子将是自由的女人，在我家里像王后一样当家。你不肯做我的妻子，是因为你也许知道萨巴的法律：已婚女子同时是她丈夫所有兄弟的妻子。可是吉兹拉，亲爱的科拉，连你的衣角都不敢碰一下。」
 
-「我不知道这条法律。」科拉说。
+“我*知道*，科拉，你为什么不肯做我的妻子。*不是*因为你爱你的主人。因为，就算你的主人爱你，你也还是个奴隶。*我的*妻子将是自由的女人，在我家里像王后一样当家。你不肯做我的妻子，是因为你也许知道萨巴的法律：已婚女子同时是她丈夫所有兄弟的妻子。可是吉兹拉，亲爱的科拉，连你的衣角都不敢碰一下。”
 
-「我们国内从前有位公主，科拉。她美得耀眼，是十五个兄弟的妻子，那十五位都是王子。十五个人全为她燃着爱火。哪个兄弟想在她的房里留宿，就把自己的手杖立在门外作记号，别的兄弟便走开。……等她倦于他们争先恐后的求爱，便想出一条妙计。她叫人给自己做了些手杖，跟兄弟们的一样。哪位王子离开她，她就在门外放上一根。这样她就得了安宁。……可有一天，十五个兄弟碰巧同时都在城里的广场上。其中一个去看她……却在门外发现一根兄弟的手杖……而那位兄弟，他刚刚才在广场上同他分手！于是他想，他的妻子，这十五兄弟的妻子，对他们不忠……有了第十六个，一个外人。他去找父亲，说了自己的疑心。结果查明妻子是清白的。不止父亲，连十五个兄弟和他们的妻子都笑了那妙计，皆大欢喜。……可是你，科拉，永远不必在我门外立我这样的手杖。因为我只有一个兄弟，吉兹拉，他连你的衣角都不敢碰一下呢。」
+“我不知道这条法律。”科拉说。
+
+“我们国内从前有位公主，科拉。她美得耀眼，是十五个兄弟的妻子，那十五位都是王子。十五个人全为她燃着爱火。哪个兄弟想在她的房里留宿，就把自己的手杖立在门外作记号，别的兄弟便走开。……等她倦于他们争先恐后的求爱，便想出一条妙计。她叫人给自己做了些手杖，跟兄弟们的一样。哪位王子离开她，她就在门外放上一根。这样她就得了安宁。……可有一天，十五个兄弟碰巧同时都在城里的广场上。其中一个去看她……却在门外发现一根兄弟的手杖……而那位兄弟，他刚刚才在广场上同他分手！于是他想，他的妻子，这十五兄弟的妻子，对他们不忠……有了第十六个，一个外人。他去找父亲，说了自己的疑心。结果查明妻子是清白的。不止父亲，连十五个兄弟和他们的妻子都笑了那妙计，皆大欢喜。……可是你，科拉，永远不必在我门外立我这样的手杖。因为我只有一个兄弟，吉兹拉，他连你的衣角都不敢碰一下呢。”
 
 ===Original===
 Cora laughed and Caleb laughed and his eyes and teeth flashed and glittered.
@@ -2394,11 +2402,12 @@ Cora laughed and Caleb laughed and his eyes and teeth flashed and glittered.
 And, while Cora was still laughing incredulously, Caleb girdled his tunic high and waded barefoot through the puddles of the palm-garden, looking round and laughing as he went. For Ghizla had called to him to see the canals which the slaves were digging to carry off the rainwater to the cisterns.
 
 ===Chinese===
+
 科拉笑了，卡莱布也笑了，眼睛和牙齿闪闪发亮。
 
-「那样的话，我就考虑考虑，卡莱布！」科拉笑着。「那样的话，我就考虑考虑！」
+“那样的话，我就考虑考虑，卡莱布！”科拉笑着。“那样的话，我就考虑考虑！”
 
-「好好考虑吧，科拉，」卡莱布笑着说。「你若愿意，我就把你从你主人手里买下来。我们还会有一条雪松造的游船，帆像鸟翼一样，这样我们既能在海上航行，也能高高飞上云端。那么，有些夜晚我们还能去月亮上做客，那里的人个个透明，像影子。……这不是童话，科拉；真是这样的。我们的海上、我们的天上，*就是有*那种魔船。……考虑考虑吧，科拉！好好考虑考虑！」
+“好好考虑吧，科拉，”卡莱布笑着说。“你若愿意，我就把你从你主人手里买下来。我们还会有一条雪松造的游船，帆像鸟翼一样，这样我们既能在海上航行，也能高高飞上云端。那么，有些夜晚我们还能去月亮上做客，那里的人个个透明，像影子。……这不是童话，科拉；真是这样的。我们的海上、我们的天上，*就是有*那种魔船。……考虑考虑吧，科拉！好好考虑考虑！”
 
 科拉还在将信将疑地笑着，卡莱布已经高高掖起长衣，赤脚蹚过棕榈园的一个个水洼，一边走一边回头笑着。原来是吉兹拉喊他去看奴隶们挖的水渠，好把雨水引进蓄水池。
 
@@ -2418,17 +2427,18 @@ Caleb recognized her, but he answered with an air of innocence and asked:
 “Who, gracious lady?”
 
 ===Chinese===
+
 这时，利比亚（Libyan）抬夫们抬着一乘肩舆进了园子。
 
 肩舆围着蓝布帘，遮得严严实实，挡雨。
 
 一个蒙着面纱的女人从帘缝里张望，向卡莱布招手：
 
-「他在家吗？」她问。
+“他在家吗？”她问。
 
 卡莱布认出了她，却装出一副无辜的神情答道，并问：
 
-「谁，仁慈的夫人？」
+“谁，仁慈的夫人？”
 
 ===Original===
 “He,” repeated the woman. “The young Roman, Publius Lucius Sabinus.”
@@ -2444,15 +2454,16 @@ And she alighted on the stone steps of the portico. She was closely wrapped in h
 The woman produced a second piece of gold. It disappeared in Caleb’s girdle as though by witchcraft.
 
 ===Chinese===
-「他，」女人重复道。「那位年轻的罗马人，普布利乌斯·卢基乌斯·萨比努斯（Publius Lucius Sabinus）。」
 
-「他在家，仁慈的夫人，」卡莱布说。「可他身子不适。他谁也不见。」
+“他，”女人重复道。“那位年轻的罗马人，普布利乌斯·卢基乌斯·萨比努斯（Publius Lucius Sabinus）。”
 
-「他既然在家，我就要见他。」女人说。
+“他在家，仁慈的夫人，”卡莱布说。“可他身子不适。他谁也不见。”
+
+“他既然在家，我就要见他。”女人说。
 
 她在门廊的石阶上下了轿。她裹得严严实实，可卡莱布已经认出了她。她递给卡莱布一枚金币，卡莱布没有推辞——生意归生意嘛，一枚投资得当的斯塔特（stater），能让他离魂牵梦萦的故乡又近一点。
 
-「我不知道能不能放您进去。」卡莱布迟疑着说。
+“我不知道能不能放您进去。”卡莱布迟疑着说。
 
 女人又掏出第二枚金币。它像被巫术摄走一般，消失在卡莱布的腰袋里。
 
@@ -2470,17 +2481,18 @@ The veiled woman went up to Tarrar, squatting on a mat outside a door:
 “Wake him.”
 
 ===Chinese===
-「他住在哪儿？」她问。
 
-「当然是王公楼，」卡莱布骄傲地说。「他的小黑奴就蹲在那儿呢。」
+“他住在哪儿？”她问。
+
+“当然是王公楼，”卡莱布骄傲地说。“他的小黑奴就蹲在那儿呢。”
 
 蒙纱的女人走到塔拉尔（Tarrar）跟前，他正蹲在一扇门外的席子上：
 
-「我要见他，」女人说。「我有话要对他说。带我去见他。」
+“我要见他，”女人说。“我有话要对他说。带我去见他。”
 
-「主人睡着了。」塔拉尔说。
+“主人睡着了。”塔拉尔说。
 
-「叫醒他。」
+“叫醒他。”
 
 ===Original===
 “The master is sick,” said Tarrar.
@@ -2496,17 +2508,18 @@ The veiled woman went up to Tarrar, squatting on a mat outside a door:
 “You’re a little monkey,” said the woman.
 
 ===Chinese===
-「主人病着呢。」塔拉尔说。
 
-「告诉他我能治好他的病。」
+“主人病着呢。”塔拉尔说。
 
-「我不敢，」塔拉尔说。「他会生气的。那就违了他的命令了。他惯了要我们事事听他的。」
+“告诉他我能治好他的病。”
 
-「通报我来了。」
+“我不敢，”塔拉尔说。“他会生气的。那就违了他的命令了。他惯了要我们事事听他的。”
 
-「不。」塔拉尔说。
+“通报我来了。”
 
-「你这只小猴子。」女人说。
+“不。”塔拉尔说。
+
+“你这只小猴子。”女人说。
 
 ===Original===
 And she opened the door and lifted a curtain.
@@ -2520,13 +2533,14 @@ Tarrar and Caleb, dismayed, tried to stop her:
 But Caleb, with his finger to his mouth, told him to be silent﻿ ﻿… and listened at the door.
 
 ===Chinese===
+
 说着她推开门，掀起一道帘子。
 
 塔拉尔和卡莱布惊慌失措，想拦住她：
 
-「她进去了！」卡莱布说。
+“她进去了！”卡莱布说。
 
-「主人会打我的！」塔拉尔哆嗦着说。「那个不要脸的丫头！」
+“主人会打我的！”塔拉尔哆嗦着说。“那个不要脸的丫头！”
 
 可卡莱布把手指竖在唇边，叫他别作声……自己贴着门听了进去。
 
@@ -2538,11 +2552,12 @@ The veiled woman stood in Lucius’ room. Lucius lay on a couch in mournful medi
 “That’s not true,” said Lucius.
 
 ===Chinese===
+
 蒙纱的女人站在卢基乌斯的房里。卢基乌斯躺在卧榻上，郁郁地出着神。他惊讶地睁大了眼睛。
 
-「我是塔米里斯，」女人说。「卢基乌斯，我是塔米里斯。我以美貌闻名；我曾纯然出于任性，让国王们在我马雷奥蒂斯湖畔别墅的门槛上久等。有一次，本都（Pontus）国王在外面等着，我却亲吻一个黑人奴隶；等我的黑人情人把我搂在怀里，我把国王叫了进来……然后给他指门，把他赶走了。」
+“我是塔米里斯，”女人说。“卢基乌斯，我是塔米里斯。我以美貌闻名；我曾纯然出于任性，让国王们在我马雷奥蒂斯湖畔别墅的门槛上久等。有一次，本都（Pontus）国王在外面等着，我却亲吻一个黑人奴隶；等我的黑人情人把我搂在怀里，我把国王叫了进来……然后给他指门，把他赶走了。”
 
-「这不是真的。」卢基乌斯说。
+“这不是真的。”卢基乌斯说。
 
 ===Original===
 Tamyris opened her veils and laughed:
@@ -2556,15 +2571,16 @@ Tamyris opened her veils and laughed:
 “Go away,” said Lucius.
 
 ===Chinese===
+
 塔米里斯敞开面纱，笑了：
 
-「不，这不是真的，」她说。「可*真的*是这个：自从那天在安弗里斯的金字塔门口见到你——俊美如神——我就为你燃着爱火。卢基乌斯，我想做你的奴隶。我想侍奉你、爱你。我会治好你，逗你笑。我会让你忘掉全部的忧伤。卢基乌斯，我从六岁起就侍奉神圣的女神阿佛洛狄忒。她借着神谕和梦，把她的秘术、她至高欢愉的秘密传授给我——那秘密连她自己也是直到爱上阿多尼斯（Adonis）才知晓的。卢基乌斯，你若肯爱我，我就做你的奴隶，把阿多尼斯的秘密透露给你。」
+“不，这不是真的，”她说。“可*真的*是这个：自从那天在安弗里斯的金字塔门口见到你——俊美如神——我就为你燃着爱火。卢基乌斯，我想做你的奴隶。我想侍奉你、爱你。我会治好你，逗你笑。我会让你忘掉全部的忧伤。卢基乌斯，我从六岁起就侍奉神圣的女神阿佛洛狄忒。她借着神谕和梦，把她的秘术、她至高欢愉的秘密传授给我——那秘密连她自己也是直到爱上阿多尼斯（Adonis）才知晓的。卢基乌斯，你若肯爱我，我就做你的奴隶，把阿多尼斯的秘密透露给你。”
 
-「走开。」卢基乌斯说。
+“走开。”卢基乌斯说。
 
-「卢基乌斯，」塔米里斯说，「我从不曾求过一个男人爱我。可自从望进你眼睛忧伤的深处，我的白昼便如枯萎的花园，我的黑夜如烧焦的沙地。我受着煎熬，我病了。我喉咙里这里，有一股永不止息的渴，喝了雪镇的饮品、吃了罗盘草（silphium）浸渍的果子也不解。瞧，我的手抖着，像在发烧。瞧，卢基乌斯，我的手抖成什么样。它们想爱抚你，爱抚你的肢体，还有。……」
+“卢基乌斯，”塔米里斯说，“我从不曾求过一个男人爱我。可自从望进你眼睛忧伤的深处，我的白昼便如枯萎的花园，我的黑夜如烧焦的沙地。我受着煎熬，我病了。我喉咙里这里，有一股永不止息的渴，喝了雪镇的饮品、吃了罗盘草（silphium）浸渍的果子也不解。瞧，我的手抖着，像在发烧。瞧，卢基乌斯，我的手抖成什么样。它们想爱抚你，爱抚你的肢体，还有。……”
 
-「走开。」卢基乌斯说。
+“走开。”卢基乌斯说。
 
 ===Original===
 “Lucius, I long to be your slave. I, Tamyris, the famous hetaira, who possess treasures, as you do, and the largest beryl discovered in Ethiopia, I long to be your slave and I long to shake your pillows high and soft and to lave your feet in nard and to dry them with my kisses, kiss after kiss until they are dry.”
@@ -2576,13 +2592,14 @@ Lucius struck a hard blow on the gong. Caleb and Tarrar appeared.
 “I am going,” said Tamyris. “But, when I am dead, O Lucius, burnt out with love, I shall haunt you and my ghost will twine around you, without your being able to prevent it, and I shall suck your soul from your lips﻿ ﻿… until I have you inside me﻿ ﻿… inside me.”
 
 ===Chinese===
-「卢基乌斯，我渴望做你的奴隶。我，塔米里斯，著名的名妓，拥有和你一样的珍宝，还有埃塞俄比亚（Ethiopia）发现的最大一颗绿柱石；我渴望做你的奴隶，渴望把你的枕头拍得又高又软，用甘松香汤（nard）洗你的脚，再用我的亲吻把它们吻干，一个吻接一个吻，直到吻干为止。」
+
+“卢基乌斯，我渴望做你的奴隶。我，塔米里斯，著名的名妓，拥有和你一样的珍宝，还有埃塞俄比亚（Ethiopia）发现的最大一颗绿柱石；我渴望做你的奴隶，渴望把你的枕头拍得又高又软，用甘松香汤（nard）洗你的脚，再用我的亲吻把它们吻干，一个吻接一个吻，直到吻干为止。”
 
 卢基乌斯重重敲了一记锣。卡莱布和塔拉尔出现了。
 
-「叫卫兵来，」卢基乌斯命令道。「她要是不走，就把这女人拖出去。」
+“叫卫兵来，”卢基乌斯命令道。“她要是不走，就把这女人拖出去。”
 
-「我这就走，」塔米里斯说。「可是，等我死了，哦卢基乌斯，被爱火烧尽之后，我会来纠缠你，我的魂魄会缠绕着你，你拦也拦不住，我要从你的唇上吸走你的灵魂……直到把你吸进我的身体里……我的身体里。」
+“我这就走，”塔米里斯说。“可是，等我死了，哦卢基乌斯，被爱火烧尽之后，我会来纠缠你，我的魂魄会缠绕着你，你拦也拦不住，我要从你的唇上吸走你的灵魂……直到把你吸进我的身体里……我的身体里。”
 
 ===Original===
 “Gracious lady,” said Caleb, obsequiously, “the rain has ceased and your litter waits.”
@@ -2594,13 +2611,14 @@ Lucius struck a hard blow on the gong. Caleb and Tarrar appeared.
 “I am going,” said Tamyris. “But, at a moment when you are not thinking of it, I shall bewitch you. Then you, without knowing it, will drink a philtre which I have prepared for you; and you will come to me and I shall embrace you. And in my embrace *you shall know what otherwise would have always remained a secret to you*. I am going.”
 
 ===Chinese===
-「仁慈的夫人，」卡莱布殷勤地说，「雨已经停了，您的肩舆在等着呢。」
 
-「我这就走，」塔米里斯说。「努米底亚（Numidia）王子在等我。他带着二十头会游泳的大象，渡过大海、径直蹚过湖面，来爱我。今晚我要办一场狂欢会，专为给他取乐。卢基乌斯，你今夜要是来找我，咱们就把努米底亚王子捆起来，挠他的脚心，挠到他笑死为止。你来不来？」
+“仁慈的夫人，”卡莱布殷勤地说，“雨已经停了，您的肩舆在等着呢。”
 
-「你撒谎，」卢基乌斯说。「没有什么王子来看你，也没有什么会游泳的大象。你让我厌烦。走开，不然我叫人用长鞭把你从我面前抽出去。」
+“我这就走，”塔米里斯说。“努米底亚（Numidia）王子在等我。他带着二十头会游泳的大象，渡过大海、径直蹚过湖面，来爱我。今晚我要办一场狂欢会，专为给他取乐。卢基乌斯，你今夜要是来找我，咱们就把努米底亚王子捆起来，挠他的脚心，挠到他笑死为止。你来不来？”
 
-「我这就走，」塔米里斯说。「可会在你想不到的时候，我对你施巫。到那时，你会不知不觉喝下我为你备好的春药；你会来找我，我会拥抱你。在我的怀抱里，*你将知晓那原本会对你永远保密的东西*。我走了。」
+“你撒谎，”卢基乌斯说。“没有什么王子来看你，也没有什么会游泳的大象。你让我厌烦。走开，不然我叫人用长鞭把你从我面前抽出去。”
+
+“我这就走，”塔米里斯说。“可会在你想不到的时候，我对你施巫。到那时，你会不知不觉喝下我为你备好的春药；你会来找我，我会拥抱你。在我的怀抱里，*你将知晓那原本会对你永远保密的东西*。我走了。”
 
 ===Original===
 ---
@@ -2626,11 +2644,12 @@ But he returned, the next morning, disillusionized and disappointed.
 “My poor, sick boy,” said the tutor, “no one knows and no one will ever know. She has disappeared. If she has not been kidnapped by pirates, she is drowned. Did you not visit the slave-markets in Rome on purpose to find her? Have you not done the same thing here, in Alexandria? She is not to be found. Forget her, my son. Try to get better. If no other woman can cure you, let some other power than love cure you. Amphris mentioned wisdom. There is wisdom. Seek it here, in the land of wisdom. This city, my son, is a sinful city, though it is fair to look upon. This city is as Tamyris herself: it is a wanton among cities. There is no more wisdom in this city, notwithstanding the Museum, notwithstanding the Serapeum, notwithstanding the dreams of Canopus, which die away in orgies. In this city I have met none save merchants, usurers and venal women. This magnificent city is a venal city. Even the philosophers here are avaricious and venal. Even the prophets demand a talent for their divinations. The power of money holds sway here and no longer wisdom. Let us go farther. There is wisdom left in Egypt. And in the wisdom which we shall find you will be cured. Listen, my son: there is the sacred word of the Kabbala, which Moses himself received from the godhead on Mount Sinai. That word has never been graven on tables of stone, but Moses whispered it to his sons and those sons to theirs. It is the key to happiness. He who utters it has the power to avoid suffering and to know all that can be known on earth. I have sought for it, in the Museum, in the Serapeum, here and at Canopus. While you lay sorrowing on your couch, my son, I have held converse with priests and with philosophers, with prophets. I am persuaded that I shall not find the word in Alexandria.”
 
 ===Chinese===
-「我的孩子，」老特拉叙卢斯坐在他的卧榻旁说，「你打算永远抱着你的病与渴望不放吗？它像一条蛇，连骨带肉地吞噬着你。拉科提斯（Rhacotis）的女巫不过是猜中了你自己心里想的事。圣洁的安弗里斯至多解释出：梦中许多彼此相像的人，只意味着一个。此后，还能让你的轻信再想象些什么，让一个狡黠的名妓在她的怀抱里让你猜出些什么？那一个人的名字？那海盗的名字？他藏匿伊利娅的地方？……一个海盗？……谁能把她劫走呢？」
 
-「我不知道。」卢基乌斯疲惫地说。
+“我的孩子，”老特拉叙卢斯坐在他的卧榻旁说，“你打算永远抱着你的病与渴望不放吗？它像一条蛇，连骨带肉地吞噬着你。拉科提斯（Rhacotis）的女巫不过是猜中了你自己心里想的事。圣洁的安弗里斯至多解释出：梦中许多彼此相像的人，只意味着一个。此后，还能让你的轻信再想象些什么，让一个狡黠的名妓在她的怀抱里让你猜出些什么？那一个人的名字？那海盗的名字？他藏匿伊利娅的地方？……一个海盗？……谁能把她劫走呢？”
 
-「我可怜的、病着的孩子，」导师说，「没有人知道，也永远不会有人知道。她失踪了。她若不是被海盗劫走，就是溺死了。你不是特意寻遍了罗马的奴隶市场去找她吗？在这里，在亚历山大里亚，你不是又做了同样的事吗？找不到的。忘了她吧，我的孩子。想法子好起来吧。若没有别的女人能治好你，那就让爱之外的别的力量来治你。安弗里斯提到过智慧。智慧是有的。到智慧之邦来寻它吧。这座城，我的孩子，是一座罪孽之城，尽管它外表美丽。这座城就像塔米里斯本人：它是众城中的一个荡妇。这座城里再没有智慧，尽管有博学园，尽管有萨拉皮雍（Serapeum），尽管有卡诺珀斯的那些梦——而梦都在狂欢里消散。在这座城里，我遇见的无非商人、放贷者和拜金的女人。这座浮华的城是一座拜金的城。连这里的哲学家都又贪又俗。连先知卜一卦都索要一个塔兰同。金钱的权势在此称雄，智慧已不再。我们往远处去吧。埃及还有智慧留存。在我们将寻得的智慧里，你会痊愈的。听着，我的孩子：有卡巴拉（Kabbala）的神圣之言，是摩西（Moses）本人在西奈山（Mount Sinai）上从神那里领受的。那言辞从未刻上石版，摩西只把它悄悄传给儿子们，儿子们又传给他们的儿子。它是幸福的钥匙。诵出它的人便有能力避开苦难，知晓世上可知的一切。我寻找过它，在博学园，在萨拉皮雍，在这里，在卡诺珀斯。当你卧在榻上哀伤的时候，我的孩子，我曾与祭司和哲学家们、与先知们交谈。我确信，在亚历山大里亚我找不到那言辞。」
+“我不知道。”卢基乌斯疲惫地说。
+
+“我可怜的、病着的孩子，”导师说，“没有人知道，也永远不会有人知道。她失踪了。她若不是被海盗劫走，就是溺死了。你不是特意寻遍了罗马的奴隶市场去找她吗？在这里，在亚历山大里亚，你不是又做了同样的事吗？找不到的。忘了她吧，我的孩子。想法子好起来吧。若没有别的女人能治好你，那就让爱之外的别的力量来治你。安弗里斯提到过智慧。智慧是有的。到智慧之邦来寻它吧。这座城，我的孩子，是一座罪孽之城，尽管它外表美丽。这座城就像塔米里斯本人：它是众城中的一个荡妇。这座城里再没有智慧，尽管有博学园，尽管有萨拉皮雍（Serapeum），尽管有卡诺珀斯的那些梦——而梦都在狂欢里消散。在这座城里，我遇见的无非商人、放贷者和拜金的女人。这座浮华的城是一座拜金的城。连这里的哲学家都又贪又俗。连先知卜一卦都索要一个塔兰同。金钱的权势在此称雄，智慧已不再。我们往远处去吧。埃及还有智慧留存。在我们将寻得的智慧里，你会痊愈的。听着，我的孩子：有卡巴拉（Kabbala）的神圣之言，是摩西（Moses）本人在西奈山（Mount Sinai）上从神那里领受的。那言辞从未刻上石版，摩西只把它悄悄传给儿子们，儿子们又传给他们的儿子。它是幸福的钥匙。诵出它的人便有能力避开苦难，知晓世上可知的一切。我寻找过它，在博学园，在萨拉皮雍，在这里，在卡诺珀斯。当你卧在榻上哀伤的时候，我的孩子，我曾与祭司和哲学家们、与先知们交谈。我确信，在亚历山大里亚我找不到那言辞。”
 
 ===Original===
 “But where will you find it, Thrasyllus?”
@@ -2642,19 +2661,21 @@ The tutor stared before him:
 Lucius approved and the departure was decided. Thereupon Master Ghizla and Caleb had a long talk on “business,” after which Caleb asked for an interview with Lucius, which was granted and at which Uncle Catullus and Thrasyllus were present.
 
 ===Chinese===
-「那您到哪里去找呢，特拉叙卢斯？」
+
+“那您到哪里去找呢，特拉叙卢斯？”
 
 导师凝望着前方：
 
-「也许在更远处，」他说。「也许在孟斐斯（Memphis）。我们到孟斐斯去吧。若在孟斐斯找不到那言辞，我就再往远处找。我们溯尼罗河而上，去底比斯（Thebes），去埃塞俄比亚。我们到塞索斯特里斯（Sesostris）石柱去吧。有什么在告诉我，我们会找到它……而你会痊愈的，我的孩子。走吧。」
+“也许在更远处，”他说。“也许在孟斐斯（Memphis）。我们到孟斐斯去吧。若在孟斐斯找不到那言辞，我就再往远处找。我们溯尼罗河而上，去底比斯（Thebes），去埃塞俄比亚。我们到塞索斯特里斯（Sesostris）石柱去吧。有什么在告诉我，我们会找到它……而你会痊愈的，我的孩子。走吧。”
 
-卢基乌斯同意了，启程之事就这么定了。于是吉兹拉老板和卡莱布就「生意」长谈了一番；随后卡莱布求见卢基乌斯，蒙了准许，卡图卢斯叔父和特拉叙卢斯也在座。
+卢基乌斯同意了，启程之事就这么定了。于是吉兹拉老板和卡莱布就“生意”长谈了一番；随后卡莱布求见卢基乌斯，蒙了准许，卡图卢斯叔父和特拉叙卢斯也在座。
 
 ===Original===
 “Noble lords,” Caleb began, “I should like to speak to you in your own interest. The question, noble lords, is this: I understand from the most learned Master Thrasyllus that there is a plan on foot to leave Alexandria and to travel over Memphis to Ethiopia, as far as the pillars of Sesostris. That will certainly be a fine journey; and all great lords take that road. But permit me, your servant, to give you a piece of advice, in your own interest, noble lords, in your own interest. My advice is this: hire from me and my brother Ghizla a comfortable and spacious Nile barge, a thalamegus, not only to ascend the Nile in, but also to live in, so far as possible, because﻿—spoken without slander, noble lords, spoken without slander!﻿—the diversoria which you will find at Hermopolis, at Leontopolis, ay, even at Memphis and Thebes are﻿ ﻿… *bad*, are all *bad*, not to be compared with our far-famed Hermes House, O my honoured benefactors! No, they are unclean hovels, standing on the edges of marshes, without any modern conveniences; and, though you have your own cook, you would not even find any unpolluted wells there, not to speak of wine, and would never have a good meal again, O my Lord Catullus! Therefore, O my patrons, hire our Nile thalamegus, in which you can live with a small following, with a few slaves; leave the other slaves here, with the greater part of your splendid equipment; and allow me﻿—if you have been satisfied, O my Lord Lucius, with my conduct at Alexandria and Canopus﻿—to be your guide, at the head of your own escort, and to remove all difficulties from your path. I know the whole of Egypt! I have already conducted numbers of noble lords, ay, to the sources of the Nile, to those most mysterious sources! We will take tents with us and hire camels, when necessary, but take my advice﻿ ﻿… and never alight at any other Egyptian diversoria, except our Hermes House, for they are all *bad, bad, bad*﻿ ﻿… indescribably bad, O my noble lords!”
 
 ===Chinese===
-「诸位大人，」卡莱布开口道，「我想为诸位的利益进一言。事情是这样的，诸位大人：我从最博学的特拉叙卢斯大师那里得知，诸位有意离开亚历山大里亚，取道孟斐斯前往埃塞俄比亚，远至塞索斯特里斯石柱。那必定是一次壮游；凡是贵人大人都走那条路。但请容许我——您的仆人——给诸位提个忠告，为诸位自己的利益着想，诸位大人，为您自己的利益。我的忠告是：向我和我兄弟吉兹拉租一条舒适宽敞的尼罗游船，一条泰拉美戈斯，不光用来溯尼罗河而上，还尽量住在船上，因为——这话不带诽谤，诸位大人，不带诽谤！——赫尔摩波利斯（Hermopolis）、莱昂托波利斯（Leontopolis），乃至孟斐斯和底比斯的那些客栈，都……*糟*，全都*糟*，没法跟我们远近闻名的赫尔墨斯之家（Hermes House）相比，哦我尊敬的恩主们！不，那是些不干净的窝棚，搭在沼泽边上，毫无时新的便利；就算自带厨子，诸位在那里连一口没被污染的井都找不着，更别提酒了，从此再也吃不上一顿好饭，哦我的卡图卢斯大人！所以，哦我的主顾们，租下我们的尼罗泰拉美戈斯吧，诸位可以带着少量随从、几个奴隶住在船上；其余的奴隶留在此地，连同诸位大部头的华美行装；再请容许我——哦我的卢基乌斯大人，若您对我在亚历山大里亚和卡诺珀斯的当差还算满意——做诸位的向导，统领诸位自己的护卫，为诸位扫清路上的一切阻碍。整个埃及我都熟！我已经引导过许多位贵人大人，是啊，直到尼罗河的源头，那些最神秘的源头！我们会带上帐篷，必要时雇骆驼，但请听我的忠告……千万别在任何别的埃及客栈落脚，除了我们赫尔墨斯之家，因为它们全都*糟、糟、糟*……糟得难以言表，哦我尊贵的大人们！」
+
+“诸位大人，”卡莱布开口道，“我想为诸位的利益进一言。事情是这样的，诸位大人：我从最博学的特拉叙卢斯大师那里得知，诸位有意离开亚历山大里亚，取道孟斐斯前往埃塞俄比亚，远至塞索斯特里斯石柱。那必定是一次壮游；凡是贵人大人都走那条路。但请容许我——您的仆人——给诸位提个忠告，为诸位自己的利益着想，诸位大人，为您自己的利益。我的忠告是：向我和我兄弟吉兹拉租一条舒适宽敞的尼罗游船，一条泰拉美戈斯，不光用来溯尼罗河而上，还尽量住在船上，因为——这话不带诽谤，诸位大人，不带诽谤！——赫尔摩波利斯（Hermopolis）、莱昂托波利斯（Leontopolis），乃至孟斐斯和底比斯的那些客栈，都……*糟*，全都*糟*，没法跟我们远近闻名的赫尔墨斯之家（Hermes House）相比，哦我尊敬的恩主们！不，那是些不干净的窝棚，搭在沼泽边上，毫无时新的便利；就算自带厨子，诸位在那里连一口没被污染的井都找不着，更别提酒了，从此再也吃不上一顿好饭，哦我的卡图卢斯大人！所以，哦我的主顾们，租下我们的尼罗泰拉美戈斯吧，诸位可以带着少量随从、几个奴隶住在船上；其余的奴隶留在此地，连同诸位大部头的华美行装；再请容许我——哦我的卢基乌斯大人，若您对我在亚历山大里亚和卡诺珀斯的当差还算满意——做诸位的向导，统领诸位自己的护卫，为诸位扫清路上的一切阻碍。整个埃及我都熟！我已经引导过许多位贵人大人，是啊，直到尼罗河的源头，那些最神秘的源头！我们会带上帐篷，必要时雇骆驼，但请听我的忠告……千万别在任何别的埃及客栈落脚，除了我们赫尔墨斯之家，因为它们全都*糟、糟、糟*……糟得难以言表，哦我尊贵的大人们！”
 
 ===Original===
 “Caleb,” said Lucius, “I was just about to propose to you what you are proposing to me, that you should be our guide to the pillars of Sesostris and hire me a barge to sail up the Nile.”
@@ -2666,13 +2687,14 @@ Lucius approved and the departure was decided. Thereupon Master Ghizla and Caleb
 “And on the way, my lord? Before we reach Ethiopia? And above all let me also explain that the Ethiopian liqueurs﻿ ﻿… must first descend the Nile, to acquire the perfume and the rich flavour which they do *not* possess in Ethiopia itself.”
 
 ===Chinese===
-「卡莱布，」卢基乌斯说，「我正要向你提你向我提的事：请你做我们去塞索斯特里斯石柱的向导，替我雇一条溯尼罗河而上的游船。」
 
-「哦，大人们！」卡莱布喊道，喜出望外，分明如释重负。「我太高兴了！这下我确信诸位一路会舒舒服服、快快活活，而您，哦我的卡图卢斯大人，会吃得同在这里一样好……何况我们不会忘了把我们自己的酒搬上船：紫红的马雷奥蒂斯酒，稠得像墨汁，还有黄玉色的纳帕塔甜酒。」
+“卡莱布，”卢基乌斯说，“我正要向你提你向我提的事：请你做我们去塞索斯特里斯石柱的向导，替我雇一条溯尼罗河而上的游船。”
 
-「可后面那种当真必要吗，卡莱布？」卡图卢斯叔父促狭地问。「别忘了，我们是去埃塞俄比亚呀！」
+“哦，大人们！”卡莱布喊道，喜出望外，分明如释重负。“我太高兴了！这下我确信诸位一路会舒舒服服、快快活活，而您，哦我的卡图卢斯大人，会吃得同在这里一样好……何况我们不会忘了把我们自己的酒搬上船：紫红的马雷奥蒂斯酒，稠得像墨汁，还有黄玉色的纳帕塔甜酒。”
 
-「那路上呢，大人？还没到埃塞俄比亚的路上呢？况且容我说明：埃塞俄比亚的甜酒……必得先顺尼罗河而下走一遭，才得着那香气和醇味——在埃塞俄比亚本地，它们可*没有*这等味道。」
+“可后面那种当真必要吗，卡莱布？”卡图卢斯叔父促狭地问。“别忘了，我们是去埃塞俄比亚呀！”
+
+“那路上呢，大人？还没到埃塞俄比亚的路上呢？况且容我说明：埃塞俄比亚的甜酒……必得先顺尼罗河而下走一遭，才得着那香气和醇味——在埃塞俄比亚本地，它们可*没有*这等味道。”
 
 ===Original===
 “If only they don’t lose that perfume, Caleb, when they ascend the Nile again!” said Uncle Catullus, jestingly.
@@ -2686,13 +2708,14 @@ Lucius approved and the departure was decided. Thereupon Master Ghizla and Caleb
 And he retired with salaam upon salaam.
 
 ===Chinese===
-「但愿它们再溯尼罗河而上时别把那香气丢了就好，卡莱布！」卡图卢斯叔父打趣道。
 
-「这个*我*会留神的，大人，」卡莱布说——他把卡图卢斯叔父看得透亮，正如卡图卢斯叔父把他看得透亮。「*我*会留神的。您只管交给*我*。」
+“但愿它们再溯尼罗河而上时别把那香气丢了就好，卡莱布！”卡图卢斯叔父打趣道。
 
-「一切都交给你了，卡莱布。明天就把船备好。」卢基乌斯说。
+“这个*我*会留神的，大人，”卡莱布说——他把卡图卢斯叔父看得透亮，正如卡图卢斯叔父把他看得透亮。“*我*会留神的。您只管交给*我*。”
 
-「那么第二天我们就溯尼罗河而上了，大人。」卡莱布说，欢天喜地。
+“一切都交给你了，卡莱布。明天就把船备好。”卢基乌斯说。
+
+“那么第二天我们就溯尼罗河而上了，大人。”卡莱布说，欢天喜地。
 
 他行了一礼又一礼，退了下去。
 
@@ -2708,15 +2731,16 @@ And Master Ghizla, in the palm-garden, pretending to be busy with the little can
 “They’re hiring the thalamegus﻿ ﻿… they’re alighting at no other diversorium﻿ ﻿… they’re sleeping in *our* tents, they’ll travel with *our* camels and.﻿ ﻿…”
 
 ===Chinese===
+
 棕榈园里，吉兹拉老板假装忙着照看小水渠，其实一心急着想打听卡莱布进言的结果，悄声问：
 
-「喂！……兄弟！……」
+“喂！……兄弟！……”
 
-「嗯？」
+“嗯？”
 
-「怎么样，卡莱布，怎么样？」吉兹拉追问，急得脸色微微发白。
+“怎么样，卡莱布，怎么样？”吉兹拉追问，急得脸色微微发白。
 
-「他们租泰拉美戈斯了……他们不进别家客栈……他们睡*我们的*帐篷，他们用*我们的*骆驼，还有……」
+“他们租泰拉美戈斯了……他们不进别家客栈……他们睡*我们的*帐篷，他们用*我们的*骆驼，还有……”
 
 ===Original===
 “Well, Caleb, and what else?” asked Ghizla, rubbing his hands.
@@ -2732,15 +2756,16 @@ And Master Ghizla, in the palm-garden, pretending to be busy with the little can
 There came a sudden shower, as though poured from an urn in the sky by an invisible water-god; and the two brothers, with their garments girdled up, rushed bare-legged through the puddles of their palm-garden to their wine-cellars, which lay warm as stone cupolas in the sun, or else were kept cool with double walls filled with snow.
 
 ===Chinese===
-「还有呢，卡莱布，还有什么？」吉兹拉搓着手问。
 
-「他们喝*我们的*酒……一路喝到纳帕塔！」
+“还有呢，卡莱布，还有什么？”吉兹拉搓着手问。
 
-「到了那边，*你*再假装新进一批甜酒？」
+“他们喝*我们的*酒……一路喝到纳帕塔！”
 
-「这个你交给我，吉兹拉兄弟，你只管交给我！」
+“到了那边，*你*再假装新进一批甜酒？”
 
-「愿诸神赐福于你，卡莱布兄弟；愿托特（Thoth）、赫尔墨斯（Hermes）和萨拉皮斯赐福于你！快，去酒窖里瞧瞧咱们的存货够不够！」
+“这个你交给我，吉兹拉兄弟，你只管交给我！”
+
+“愿诸神赐福于你，卡莱布兄弟；愿托特（Thoth）、赫尔墨斯（Hermes）和萨拉皮斯赐福于你！快，去酒窖里瞧瞧咱们的存货够不够！”
 
 忽然来了一阵骤雨，像一位看不见的水神从天上的瓮中倾下；兄弟俩掖起衣袍，赤着腿蹚过棕榈园的一个个水洼，奔向他们的酒窖——那些酒窖在日头下暖如石砌的穹顶，另一些则夹墙填雪，保着阴凉。
 
@@ -2772,15 +2797,16 @@ She turned, with a start, and was silent. The barge that afternoon had left Nauc
 “The temple of Isis-Neith.”
 
 ===Chinese===
+
 一座村庄的轮廓映入眼帘。村落连着村落，中间点缀着神祠与宅邸。忽然，在更上游的地方，在光华的海、光的海里，巨大的针从地面高高拔起，线条颤动，隐没进光的深处。
 
 特拉叙卢斯站在船头的科拉身旁，抬手一指：
 
-「塞易斯（Sais）的方尖碑。」
+“塞易斯（Sais）的方尖碑。”
 
 她一惊，转过身去，沉默了。那天下午，游船离开诺克拉提斯（Naucratis），沿着纵横交织塞易斯诺姆（Saitic nome）的运河行来。此刻他们正接近都城塞易斯——整个下埃及的都城。他们已经望见阿努比斯大道。忽然，在一处河湾，在开着穗花、向游船俯身的高高的芦苇之间，特拉叙卢斯抬手一指：
 
-「伊西斯-奈斯神庙。」
+“伊西斯-奈斯神庙。”
 
 ===Original===
 There were sphinxes: they seemed to lift their basalt heads in prayer to the moon and the sky. Lamps and lights twinkled like stars. The thalamegus hove to; orders rang out; the sailors moored the vessel.
@@ -2790,9 +2816,10 @@ There were sphinxes: they seemed to lift their basalt heads in prayer to the moo
 They were all arrayed in long, white-linen robes. Cora also was similarly clad, in a long, white, close fitting linen robe. She wore a wreath of wheatears and lotus-flowers at her temples. For it was the Night of the Glowing Lights, the Feast of the Burning Lamps.
 
 ===Chinese===
+
 那里立着斯芬克斯：它们仿佛举起玄武岩的头，向月亮和天空祈祷。灯火如星辰闪烁。泰拉美戈斯停了船；号令声响起；水手们把船系缆泊好。
 
-「伊西斯-奈斯神庙。」特拉叙卢斯对走近来的卢基乌斯重复道；同来的还有卡图卢斯和卡莱布。
+“伊西斯-奈斯神庙。”特拉叙卢斯对走近来的卢基乌斯重复道；同来的还有卡图卢斯和卡莱布。
 
 众人都穿着白色的亚麻长袍。科拉也穿着同样的衣服：一件白色紧身的长亚麻袍。她鬓间戴着麦穗与莲花编的花环。因为这是光辉之夜，燃灯节（Feast of the Burning Lamps）。
 
@@ -2804,11 +2831,12 @@ They were all arrayed in long, white-linen robes. Cora also was similarly clad, 
 “I don’t think that I shall go on shore,” said Uncle Catullus. “The Night of the Glowing Lights and the Feast of the Burning Lamps leave me cold. It is colourless and cheerless; it will be a spectral orgy. I am too old and fat, Lucius, for spectral orgies. Go on shore alone and amuse yourself as you may.”
 
 ===Chinese===
-「内穆-法（Nemu-Pha）在神庙里等我，」特拉叙卢斯说。「我写信给他，他答应接见我。他是伊西斯的祭司长；今夜他接见前来求问的人。我原想，卢基乌斯，独自去。内穆-法是埃及最圣洁的先知之一。他的一句话，也许能让我猜出许多。可你若陪我去，你病中的头脑里哪怕只有一个念头，也会扯断或许会在祭司长的精神与我的精神之间织起的那根神秘之线。让我一个人去吧。我一心所系的只有你的幸福……尽管对幸福该是什么样子，我们意见并不一致。」
 
-「去吧，特拉叙卢斯。」卢基乌斯说。
+“内穆-法（Nemu-Pha）在神庙里等我，”特拉叙卢斯说。“我写信给他，他答应接见我。他是伊西斯的祭司长；今夜他接见前来求问的人。我原想，卢基乌斯，独自去。内穆-法是埃及最圣洁的先知之一。他的一句话，也许能让我猜出许多。可你若陪我去，你病中的头脑里哪怕只有一个念头，也会扯断或许会在祭司长的精神与我的精神之间织起的那根神秘之线。让我一个人去吧。我一心所系的只有你的幸福……尽管对幸福该是什么样子，我们意见并不一致。”
 
-「我看我就不上岸了，」卡图卢斯叔父说。「什么光辉之夜、燃灯节，引不起我的兴致。素淡没味，阴气森森；那将是一场鬼影般的狂欢。我太老太胖了，卢基乌斯，经不起鬼影般的狂欢。你自己上岸去，怎么开心怎么玩吧。」
+“去吧，特拉叙卢斯。”卢基乌斯说。
+
+“我看我就不上岸了，”卡图卢斯叔父说。“什么光辉之夜、燃灯节，引不起我的兴致。素淡没味，阴气森森；那将是一场鬼影般的狂欢。我太老太胖了，卢基乌斯，经不起鬼影般的狂欢。你自己上岸去，怎么开心怎么玩吧。”
 
 ===Original===
 Lucius assembled his slaves, male and female. They were all in long, white robes, the women wreathed with ears of wheat and lotus-flowers.
@@ -2820,9 +2848,10 @@ Rufus handed each a small sum of money. The slaves bowed low and disappeared, be
 Only a guard of sailors kept watch on the barge. Uncle Catullus retired to his cabin. Tarrar also did not wish to go on shore and remained to sleep at his master’s threshold. The Feast of Isis made many shudder who were not accustomed from their youth to its shivery mysticism.
 
 ===Chinese===
+
 卢基乌斯把男女奴隶们召集起来。他们都穿着白色长袍，女奴们戴着麦穗与莲花的花环。
 
-「你们今夜全都是自由之身，」卢基乌斯说。「你们有一夜的自由。日出之前，你们属于自己。各走各的路，愿意做什么就做什么。」
+“你们今夜全都是自由之身，”卢基乌斯说。“你们有一夜的自由。日出之前，你们属于自己。各走各的路，愿意做什么就做什么。”
 
 鲁弗斯发给每人一小笔钱。奴隶们深深鞠躬，随即消失在棕榈树间，朝月光下灯火闪烁的城去了。
 
@@ -2842,17 +2871,18 @@ Thrasyllus had gone. Lucius also went on shore. He saw Cora hesitating under the
 “You can do what you please, go to the temple and see the veiled Isis﻿ ﻿… and enjoy yourself as and with whom you choose.”
 
 ===Chinese===
+
 特拉叙卢斯走了。卢基乌斯也上了岸。他看见科拉在棕榈树下犹豫，别的女奴早已欢欢喜喜享受她们的自由之夜去了：
 
-「你怎么不和同伴们一起去，科拉？」卢基乌斯问。
+“你怎么不和同伴们一起去，科拉？”卢基乌斯问。
 
-「大人，」科拉答道，「若您容许，我宁愿留在这里。」
+“大人，”科拉答道，“若您容许，我宁愿留在这里。”
 
-「你今夜是自由的。」
+“你今夜是自由的。”
 
-「我要自由做什么呢，大人？」
+“我要自由做什么呢，大人？”
 
-「你愿意做什么就做什么，去神庙看看蒙着面纱的伊西斯……跟你自己挑中的人，怎么开心怎么来。」
+“你愿意做什么就做什么，去神庙看看蒙着面纱的伊西斯……跟你自己挑中的人，怎么开心怎么来。”
 
 ===Original===
 She cast down her eyes and blushed.
@@ -2866,15 +2896,16 @@ She folded her hands as though in prayer:
 “Do as you please,” said Lucius.
 
 ===Chinese===
+
 她垂下眼睛，红了脸。
 
-「今夜是普天同庆的节日，」卢基乌斯接着说，「男女奴隶一律有份。」
+“今夜是普天同庆的节日，”卢基乌斯接着说，“男女奴隶一律有份。”
 
 她双手合拢，像在祈祷：
 
-「大人，」她恳求道，「容我留在这里吧，就在船近旁。我怕自由，也怕大城市。」
+“大人，”她恳求道，“容我留在这里吧，就在船近旁。我怕自由，也怕大城市。”
 
-「随你的便吧。」卢基乌斯说。
+“随你的便吧。”卢基乌斯说。
 
 ===Original===
 He went on alone. Loneliness sent a shiver through him because of this strange night which was like day. A white melancholy emanated from his soul. He felt aimless. He would have preferred to accompany Thrasyllus. He would not have minded going to bed. He had almost invited Cora to accompany him to Sais, but did not think it suited to his dignity.
@@ -2902,13 +2933,14 @@ Three hierodules laughed to Lucius. They danced round him. He did not wish to se
 They walked in front of him and beside him. They wore white, close-fitting robes, with lotus-flowers and ears of wheat in their hair. They were gentle and civil and obliging and young, like three young children.
 
 ===Chinese===
+
 三个神妓向卢基乌斯笑。她们绕着他舞。他不愿显得失礼；何况他也实在孤单。他便也回以笑，疲惫而和善。
 
-「我们陪你好吗？」一个神妓问。
+“我们陪你好吗？”一个神妓问。
 
-「随你们，」卢基乌斯说。「你们去神庙吗？」
+“随你们，”卢基乌斯说。“你们去神庙吗？”
 
-「你愿意的话。」
+“你愿意的话。”
 
 她们走在他前面和身旁。她们穿着白色紧身袍，发间簪着莲花与麦穗。她们温柔、斯文、殷勤而年轻，像三个小孩子。
 
@@ -2958,15 +2990,16 @@ He laughed softly at their polite manners, like those of young and well-brought-
 “I am unwell, I am very unwell,” he said. “I think I will go home alone.”
 
 ===Chinese===
+
 卢基乌斯由三位女子引着，在无数祭坛中的一座前献了祭。祭司诵念神圣的言辞，卢基乌斯行了奠酒，付了金币。
 
 他觉得绝望地不快活。
 
-「先生，」其中一个女子问，「您要我们三个都陪您到神庙的房里去吗？还是要我们中的两个走开？」
+“先生，”其中一个女子问，“您要我们三个都陪您到神庙的房里去吗？还是要我们中的两个走开？”
 
 她们那份教养良好的小孩子似的礼貌，逗得他轻轻一笑。他投去忧郁的一瞥：
 
-「我不舒服，我很不舒服，」他说。「我想我还是独自回去。」
+“我不舒服，我很不舒服，”他说。“我想我还是独自回去。”
 
 ===Original===
 “Your eyes are full of pain, sir,” said one of the hierodules.
@@ -2980,15 +3013,16 @@ Lucius shook his head.
 “Then let us lead you home,” said the third.
 
 ===Chinese===
-「您的眼睛里满是痛苦，先生。」一个神妓说。
+
+“您的眼睛里满是痛苦，先生。”一个神妓说。
 
 另一个说：
 
-「我们不能安慰您、治好您吗？」
+“我们不能安慰您、治好您吗？”
 
 卢基乌斯摇了摇头。
 
-「那让我们送您回家吧。」第三个说。
+“那让我们送您回家吧。”第三个说。
 
 ===Original===
 They left the temple.
@@ -3002,15 +3036,16 @@ They walked beside him, like shades. When they reached the barge, Lucius said:
 “May holy Isis cure you, sir!” said the hierodules.
 
 ===Chinese===
+
 他们离开了神庙。
 
-「我住在河上，」卢基乌斯说。「我乘泰拉美戈斯来的。」
+“我住在河上，”卢基乌斯说。“我乘泰拉美戈斯来的。”
 
 她们走在他身旁，像三道影子。到了船边，卢基乌斯说：
 
-「我到家了。让我谢谢你们，付你们酬劳。愿神圣的伊西斯保佑你们！」
+“我到家了。让我谢谢你们，付你们酬劳。愿神圣的伊西斯保佑你们！”
 
-「愿神圣的伊西斯治好您，先生！」神妓们说。
+“愿神圣的伊西斯治好您，先生！”神妓们说。
 
 ===Original===
 He gave them a gold coin apiece. They disappeared in the night, like shades. But under the palm-trees was another shade. It was Cora.
@@ -3022,13 +3057,14 @@ He gave them a gold coin apiece. They disappeared in the night, like shades. But
 “No, I should not be able to sleep,” replied Lucius. “This night is strange and unreal. I will lie here under the trees.”
 
 ===Chinese===
+
 他给了她们每人一枚金币。她们消失在夜色里，像影子。可棕榈树下还有一道影子。那是科拉。
 
-「我不舒服，」卢基乌斯说。「我回来了。」
+“我不舒服，”卢基乌斯说。“我回来了。”
 
-「您想上床歇息吗，大人？」科拉问。
+“您想上床歇息吗，大人？”科拉问。
 
-「不，我睡不着，」卢基乌斯答道。「这夜太奇异、太不真实了。我就躺在这树下。」
+“不，我睡不着，”卢基乌斯答道。“这夜太奇异、太不真实了。我就躺在这树下。”
 
 ===Original===
 “I will leave you, my lord.”
@@ -3042,13 +3078,14 @@ He gave them a gold coin apiece. They disappeared in the night, like shades. But
 She disappeared into the barge and returned with the pillow and cloak. She covered him up and pushed the pillow under his head.
 
 ===Chinese===
-「那我就退下了，大人。」
 
-「不，留下，」他说。「我病着，我觉得孤单。留下吧。」
+“那我就退下了，大人。”
 
-「容我去给您取一件斗篷和一个枕头，大人。」
+“不，留下，”他说。“我病着，我觉得孤单。留下吧。”
 
-「谢谢你。」
+“容我去给您取一件斗篷和一个枕头，大人。”
+
+“谢谢你。”
 
 她走进船舱，抱着枕头和斗篷回来。她给他盖好，把枕头垫在他头下。
 
@@ -3062,13 +3099,14 @@ She disappeared into the barge and returned with the pillow and cloak. She cover
 “Yes, my lord,” said Cora.
 
 ===Chinese===
-「这夜真奇异，」他重复道，「不真实。像白色的白昼。露水都没有落。我就在这儿等特拉叙卢斯回来。你也留下吧。我觉得病弱，孤单。」
 
-「我能做什么呢，大人？我不许唱歌：今夜只许叉铃作响。」
+“这夜真奇异，”他重复道，“不真实。像白色的白昼。露水都没有落。我就在这儿等特拉叙卢斯回来。你也留下吧。我觉得病弱，孤单。”
 
-「给我跳舞吧；在月光里舞动。没有伴奏你也能跳吗？」
+“我能做什么呢，大人？我不许唱歌：今夜只许叉铃作响。”
 
-「能，大人。」科拉说。
+“给我跳舞吧；在月光里舞动。没有伴奏你也能跳吗？”
+
+“能，大人。”科拉说。
 
 ===Original===
 He lay under the palms. Cora danced in the open moonlight, near the tall river-reeds. She twisted and turned like a white water-nymph that had risen from the stream. She stood still, in attitudes of rapture. She adored Isis, her hands uplifted to the moon. She was very lithe and slender, very white, with white flowers and ears of wheat around her temples.
@@ -3092,11 +3130,12 @@ The old tutor looked gloomy. And he said:
 “The wise ages have been drowned in the night of time. Egypt is Egypt no longer. Sais is Sais no longer. If wisdom still tarries here and is still to be found, I shall find it not by the sea, not in the Delta. This is the granary and the emporium of the world﻿ ﻿… but nothing more. Great Isis hides behind her veil the worthlessness and venality of her priests, whose last remaining pride is to sell in great secrecy the word, ‘Be a god unto yourself.’﻿ ﻿… That word does not satisfy me. But there is Memphis, there is Thebes. I still have hope, Cora﻿ ﻿… that I shall find the divine word which will cure him.”
 
 ===Chinese===
-「大人睡着了。」科拉说。接着她问：「告诉我，特拉叙卢斯：内穆-法说了什么？」
+
+“大人睡着了。”科拉说。接着她问：“告诉我，特拉叙卢斯：内穆-法说了什么？”
 
 老导师神色阴郁。他说：
 
-「智慧的诸时代，早已溺毙在时间之夜。埃及已不复为埃及。塞易斯已不复为塞易斯。智慧若还滞留于此、还能寻到，我也不会在海边寻到，不会在三角洲。这里是世界的粮仓与商埠……仅此而已。伟大的伊西斯用面纱遮着她祭司们的卑劣与贪贿，他们剩下的最后一点骄傲，就是极秘密地出卖那句言辞：『做自己的神。』……那句言辞不能让我满足。还有孟斐斯，还有底比斯。我还有希望，科拉……希望我能找到治好他的神圣之言。」
+“智慧的诸时代，早已溺毙在时间之夜。埃及已不复为埃及。塞易斯已不复为塞易斯。智慧若还滞留于此、还能寻到，我也不会在海边寻到，不会在三角洲。这里是世界的粮仓与商埠……仅此而已。伟大的伊西斯用面纱遮着她祭司们的卑劣与贪贿，他们剩下的最后一点骄傲，就是极秘密地出卖那句言辞：‘做自己的神。’……那句言辞不能让我满足。还有孟斐斯，还有底比斯。我还有希望，科拉……希望我能找到治好他的神圣之言。”
 
 ===Original===
 The old man stepped on board the barge. The night waned; yonder, in Sais, the twinkling of the Burning Lamps died away.
@@ -3156,15 +3195,16 @@ Lucius smiled:
 “It was one pirate, Thrasyllus,” said Lucius. “All the oracles now never speak except of one pirate. And it is for me﻿ ﻿… as though I saw him before me! The dog!”
 
 ===Chinese===
-「内穆-法告诉我，」特拉叙卢斯说，「柏拉图（Plato）和毕达哥拉斯（Pythagoras）当年都在伊西斯神庙的台阶上熬了一年又一年，才被认为有资格领受赫尔墨斯智慧的一个字眼。唉，我从未幻想内穆-法会向我开启赫尔墨斯智慧。但我确实指望，或许能学到单独一个字眼，让我接着冥想自己的思路，就能解开你幸福的秘密，卢基乌斯。可内穆-法没有对我说出那个字眼。然而，我的孩子，为了进他的圣所，我还付了高价。浪费了你的钱，我很抱歉。」
+
+“内穆-法告诉我，”特拉叙卢斯说，“柏拉图（Plato）和毕达哥拉斯（Pythagoras）当年都在伊西斯神庙的台阶上熬了一年又一年，才被认为有资格领受赫尔墨斯智慧的一个字眼。唉，我从未幻想内穆-法会向我开启赫尔墨斯智慧。但我确实指望，或许能学到单独一个字眼，让我接着冥想自己的思路，就能解开你幸福的秘密，卢基乌斯。可内穆-法没有对我说出那个字眼。然而，我的孩子，为了进他的圣所，我还付了高价。浪费了你的钱，我很抱歉。”
 
 卢基乌斯微微一笑：
 
-「不过，特拉叙卢斯，神谕虽然从不让求问的人全然满足，说出的东西却离奇而撼人。要我向你坦白一件事吗？我确实希望有朝一日知道是谁夺走了我的伊利娅。等我知道了，我非把他拷打得死去活来一千次，绝不罢休。」
+“不过，特拉叙卢斯，神谕虽然从不让求问的人全然满足，说出的东西却离奇而撼人。要我向你坦白一件事吗？我确实希望有朝一日知道是谁夺走了我的伊利娅。等我知道了，我非把他拷打得死去活来一千次，绝不罢休。”
 
-「是那些海盗，卢基乌斯，」特拉叙卢斯闪烁其词，「除非伊利娅是溺死了。」
+“是那些海盗，卢基乌斯，”特拉叙卢斯闪烁其词，“除非伊利娅是溺死了。”
 
-「是一个海盗，特拉叙卢斯，」卢基乌斯说。「如今所有的神谕，说的无一不是单独一个海盗。而且对我来说……就像他就立在我眼前！那条狗！」
+“是一个海盗，特拉叙卢斯，”卢基乌斯说。“如今所有的神谕，说的无一不是单独一个海盗。而且对我来说……就像他就立在我眼前！那条狗！”
 
 ===Original===
 The barge was gliding past Latopolis, on the right; on the left, standing farther back from the river, Heliopolis showed faintly. They were nearing Babylon, but the travellers were to go through to Memphis.
@@ -3176,13 +3216,14 @@ Lucius turned, with real interest. There on the horizon, like an enormous, mysti
 “The Pyramids!” echoed Lucius, as though overcome by a mystic impression.
 
 ===Chinese===
+
 游船正掠过右岸的拉托波利斯（Latopolis）；左边，离河更远处，赫利奥波利斯（Heliopolis）隐约显现。他们快到巴比伦要塞了，但旅人们要径直前往孟斐斯。
 
-「看哪！」特拉叙卢斯狂喜地跳起来。「金字塔！」
+“看哪！”特拉叙卢斯狂喜地跳起来。“金字塔！”
 
 卢基乌斯带着真切的关注转过身去。地平线上，金字塔的三角——孟斐斯的报信者——映着粉红的晨空升起，像一幅巨大而神秘的几何图形。它们像诸神从大地画向天穹的永恒线条。
 
-「金字塔！」卢基乌斯应声道，仿佛被一种神秘的印象慑住了。
+“金字塔！”卢基乌斯应声道，仿佛被一种神秘的印象慑住了。
 
 ===Original===
 On the other side, Heliopolis was now more clearly outlined, standing high on a hill, with the temple of the bull Mnevis. Babylon, a suburb of Memphis, swarmed on the riverbank and, with the battlements of its forts; was visible through a sycamore avenue. And suddenly, after a grove of palms, Memphis loomed into view.
@@ -3196,13 +3237,14 @@ And Uncle Catullus, appearing from his cabin, pointed and repeated:
 The old Egyptian capital lay Cyclopean, like some extinct monster, with heavy lines of squat, bleaching sanctuaries and, on the river, a portico of giant pylons. Behind these age-old, massive buildings the Pyramids showed spectrally.
 
 ===Chinese===
+
 另一侧，赫利奥波利斯的轮廓此刻更清晰了，高踞山丘，带着公牛姆奈维斯（Mnevis）的神庙。孟斐斯的近郊巴比伦在河岸上熙熙攘攘，透过西克莫无花果的林荫道，望得见它堡垒的雉堞。忽然，掠过一片棕榈树林，孟斐斯赫然映入眼帘。
 
-「孟斐斯！」特拉叙卢斯喊道。
+“孟斐斯！”特拉叙卢斯喊道。
 
 卡图卢斯叔父从舱房里出来，指着一迭声道：
 
-「孟斐斯！」
+“孟斐斯！”
 
 古老的埃及都城匍匐着，巨石垒垒，像一头绝种的巨兽，一行行低伏、泛白的圣所沉重排列；河岸边立着巨塔门构成的柱廊。在这些亘古沉重的建筑后面，金字塔显出鬼影般的轮廓。
 
@@ -3216,9 +3258,10 @@ The barge hove to and was moored. Caleb proposed that they should go on shore.
 Here, even on the quays, the riotous bustle of agriculture and commerce had ceased to reign. Under the palms there was not the metropolitan press and throng of Alexandria, the world’s marketplace and emporium. Only a few fruit-sellers squatted beside their wares and uttered their cries, now that they saw strangers, offering sliced melons and coconut milk. Here and there an Egyptian cowered, dreaming, with long, split eyes. The quays were old, grey, wide and deserted. Even the foreigners’ barge roused but little curiosity. A few children at play assembled when the two litters were carried on shore.
 
 ===Chinese===
+
 特拉叙卢斯把长长的水晶望远镜指向地平线：
 
-「*那儿！*」他说，打了个寒战。「埃及最神圣的遗迹！伟大的斯芬克斯，巨大的奈斯，永远沉默的智慧！在第二座金字塔旁边：那巨兽般一动不动、隐隐耸现的身影！」
+“*那儿！*”他说，打了个寒战。“埃及最神圣的遗迹！伟大的斯芬克斯，巨大的奈斯，永远沉默的智慧！在第二座金字塔旁边：那巨兽般一动不动、隐隐耸现的身影！”
 
 游船停稳，系了缆。卡莱布提议大家上岸。
 
@@ -3230,7 +3273,8 @@ Caleb found it difficult to hire two camels, for himself and Thrasyllus, but he 
 The city was gloomy, huge and empty, but Lucius, ever sensitive to impressions, underwent the enchantment of that past. For Memphis was the eternal past. The town had once numbered six hundred thousand inhabitants. It now haply numbered a few thousands; the rare figures in the wide streets were dwarfed and lost. Sometimes a woman’s face peeped out from the half-opened, vermilion shutters of some great grey, dilapidated house.
 
 ===Chinese===
-卡莱布好不容易才为自己和特拉叙卢斯雇到两峰骆驼，但终究雇到了。队伍出发了；卡莱布的武装护卫——这里需要护卫，因为沙漠里有盗匪——环卫着肩舆。外乡人沿着码头、在棕榈树下朝城里行去。卡莱布骑马在前引路，因为他认得这座城和路。
+
+卡莱布好不容易才为自己和特拉叙卢斯雇到两峰骆驼，但终究雇到了。队伍出发了；卡莱布的武装护卫——这里需要护卫，因为沙漠里有盗匪——环卫着肩舆。外乡人沿着码头、在棕榈树下朝城里行去。卡莱布骑驼在前引路，因为他认得这座城和路。
 
 这座城阴郁、巨大而空落，可素来对印象敏感的卢基乌斯，仍被那往昔的魔力攫住了。因为孟斐斯就是永恒的往昔。这座城从前有过六十万居民。如今大约只剩几千人；宽阔街道上稀疏的人影显得渺小而零落。偶尔有一张女人的脸，从某座灰色大宅半开的朱红窗板后探出来。
 
@@ -3242,11 +3286,12 @@ Caleb rode ahead, by the sphinxes in the avenue. They stood in rows, the wise li
 Suddenly Lucius shuddered with the mystic awe of what has been. And his own life and grief seemed small to him.
 
 ===Chinese===
+
 诸神啊，何等的规模！何等的线条，何等空旷的广场，何等齐天的塔门行列！那边的萨拉皮雍，在一条六百尊斯芬克斯大道的无尽尽头——六列，每列百尊，永远沉默的智慧化身，狮身人面、身为奈斯之智慧的母狮！何等巨大的雕像，整块巨石凿成，高耸入天，头戴普申特（pschent）双王冠！而四处是死一般的寂静，利比亚抬夫脚下扬起亘古的尘土，一团又一团，飞上半空！
 
-卡莱布骑马在前，沿着大道旁的斯芬克斯。它们成列而立，睿智的母狮，凝固的女人面容，秘密的永恒守望者。有些已经陷进沙土，连同伸展的前爪一起没去。另一些向一侧倾侧，被几个世纪的重压压弯。法老们曾在这里列圣驾巡行！摩西曾在这里行走，三重伟大的赫尔墨斯（Hermes Trismegistus）也是；解梦人约瑟（Joseph）曾在这里徜徉；最后，冈比西斯（Cambyses）曾带着他的波斯部落，渎神地驰骋过这里！这就是孟斐斯，三倍神圣的孟斐斯，许多个世纪前遭亵渎，如今死了，正陷进吞食一切的沙漠之沙，那沙从西边、从那边逼近！这座城将被黄沙吞没！那往昔将沉回大地的怀抱！
+卡莱布骑驼在前，沿着大道旁的斯芬克斯。它们成列而立，睿智的母狮，凝固的女人面容，秘密的永恒守望者。有些已经陷进沙土，连同伸展的前爪一起没去。另一些向一侧倾侧，被几个世纪的重压压弯。法老们曾在这里列圣驾巡行！摩西曾在这里行走，三重伟大的赫尔墨斯（Hermes Trismegistus）也是；解梦人约瑟（Joseph）曾在这里徜徉；最后，冈比西斯（Cambyses）曾带着他的波斯部落，渎神地驰骋过这里！这就是孟斐斯，三倍神圣的孟斐斯，许多个世纪前遭亵渎，如今死了，正陷进吞食一切的沙漠之沙，那沙从西边、从那边逼近！这座城将被黄沙吞没！那往昔将沉回大地的怀抱！
 
-忽然，卢基乌斯为那「曾经存在」的神秘敬畏而战栗。他自己的生命与悲伤，在他看来都渺小了。
+忽然，卢基乌斯为那“曾经存在”的神秘敬畏而战栗。他自己的生命与悲伤，在他看来都渺小了。
 
 ===Original===
 They approached the sanctuary. It rose as a huge shadow. And from every door swarmed serving-priests of Serapis, minor priests and doorkeepers﻿ ﻿… because they saw the strangers. They ranged themselves in front of the entrance and stood waiting.
@@ -3266,21 +3311,22 @@ And others again, oracularly:
 “From the eyes of Jupiter Ammon, who wished to reign alone.”
 
 ===Chinese===
+
 他们走近圣所。它像一片巨大的阴影耸起。每道门里都涌出萨拉皮斯的执事祭司、低级祭司和守门人……因为他们望见了外乡人。他们在入口前列队站定，候着。
 
 卡莱布说：
 
-「这几位是尊贵的拉丁大人，神圣的恺撒·提比略（Tiberius）——愿他的圣名受福——的表亲。他们想瞻仰神牛。……」
+“这几位是尊贵的拉丁大人，神圣的恺撒·提比略（Tiberius）——愿他的圣名受福——的表亲。他们想瞻仰神牛。……”
 
-「阿皮斯（Apis）……」最年长的祭司说。
+“阿皮斯（Apis）……”最年长的祭司说。
 
-「就是俄西里斯，以神牛的圣形显现……」别的祭司补充道。
+“就是俄西里斯，以神牛的圣形显现……”别的祭司补充道。
 
 另一些则神谕般地说：
 
-「当年他与众神化作兽形避祸时，是他拉着犁，耕过神圣埃及的田地。……」
+“当年他与众神化作兽形避祸时，是他拉着犁，耕过神圣埃及的田地。……”
 
-「他出自朱庇特·阿蒙（Jupiter Ammon）的眼目——出自那位要独自为王的神。」
+“为了躲避那位要独自为王的朱庇特·阿蒙（Jupiter Ammon）的耳目。”
 
 ===Original===
 “The same,” said Caleb, flinging himself from his camel.
@@ -3292,13 +3338,14 @@ A young priest who spoke a little Latin was allotted to the travellers and took 
 “It is a pity,” he said, smiling cheerfully, “that Serapis did not bring you to Memphis a month earlier. For then, my noble lord, you would have beheld the death of Apis and his return to life.”
 
 ===Chinese===
-「正是。」卡莱布说着，翻身下了骆驼。
+
+“正是。”卡莱布说着，翻身下了骆驼。
 
 祭司们排成仪仗的行列，旅人们下了轿，特拉叙卢斯也从骆驼上滑下来。祭司们唱起《阿皮斯颂歌》，这是他们每逢来客时的惯例。因为在孟斐斯这座巨大而死寂的城里——居民寥寥数千，湮没在古老而神秘的埃及那古老而神秘的都城的空旷里——阿皮斯的崇奉之所以延续，实在只因一切旅人都要来瞻仰神牛。旅人们付给祭司的香资，是他们祭司团的主要进项。神庙正在倾颓；巨大的塔门仿佛摇摇欲坠，庞大的大梁前倾；巨像被雨水打得斑驳、侵蚀得残缺，仿佛岁月亲手将它们毁伤；斯芬克斯陷进沙里。但阿皮斯神牛的崇奉仍延续着，为了外乡人，也为了他们的香资。
 
 一位会说几句拉丁语的年轻祭司被派来照应旅人，恭恭敬敬地站到卢基乌斯身旁：
 
-「真遗憾，」他快活地笑着说，「萨拉皮斯没有早一个月把您带到孟斐斯。那样的话，尊贵的大人，您就能亲眼见到阿皮斯的死与他的重生了。」
+“真遗憾，”他快活地笑着说，“萨拉皮斯没有早一个月把您带到孟斐斯。那样的话，尊贵的大人，您就能亲眼见到阿皮斯的死与他的重生了。”
 
 ===Original===
 “What is this, then?” asked Lucius.
@@ -3308,11 +3355,12 @@ A young priest who spoke a little Latin was allotted to the travellers and took 
 “And where was Apis found?” asked Lucius.
 
 ===Chinese===
-「那这是什么？」卢基乌斯问。
 
-「神在神牛里的化身，历时四分之一个世纪，」年轻和善、满面笑容的祭司解释道。「在牛身上化生二十五年之后，神便离牛而去，牛就被注定要死。祭司们庄严地把它溺入尼罗河，为它的圣体涂香防腐，以特别的仪式为它举哀下葬。多么可惜，大人，您来迟了！葬仪之后，人们便寻找新的小阿皮斯，遍寻整个神圣的埃及。通常立刻就能找到，因为神会立刻化生进一头新生的小牛；倘若神迟迟不化生，那灾祸就大了，全国将陷于哀恸，灾难预示着大瘟疫的降临。但萨拉皮斯·俄西里斯爱他的埃及，很少延误新的化身。这一次，阿皮斯的葬仪一完，我们当即就能庆祝他的福临。」
+“那这是什么？”卢基乌斯问。
 
-「那阿皮斯是在哪里找到的？」卢基乌斯问。
+“神在神牛里的化身，历时四分之一个世纪，”年轻和善、满面笑容的祭司解释道。“在牛身上化生二十五年之后，神便离牛而去，牛就被注定要死。祭司们庄严地把它溺入尼罗河，为它的圣体涂香防腐，以特别的仪式为它举哀下葬。多么可惜，大人，您来迟了！葬仪之后，人们便寻找新的小阿皮斯，遍寻整个神圣的埃及。通常立刻就能找到，因为神会立刻化生进一头新生的小牛；倘若神迟迟不化生，那灾祸就大了，全国将陷于哀恸，灾难预示着大瘟疫的降临。但萨拉皮斯·俄西里斯爱他的埃及，很少延误新的化身。这一次，阿皮斯的葬仪一完，我们当即就能庆祝他的福临。”
+
+“那阿皮斯是在哪里找到的？”卢基乌斯问。
 
 ===Original===
 “On the farm belonging to my father, who is a landowner,” replied the pleasant young priest, smiling mischievously. “I am a landowner’s son; and, when Apis was born in our stables, my father dedicated me to Osiris, that I might take care of the god. I came here with him; I have been here hardly a month; I came with him.”
@@ -3324,13 +3372,14 @@ The singing priests drew themselves up before a secos, a square plot of grass su
 “My lords,” said the pleasant-looking priest, “this is the secos of the mother of Apis and we are going to show her to you.”
 
 ===Chinese===
-「在我父亲的农庄上，他是个庄园主。」和善的年轻祭司答道，调皮地笑着。「我是庄园主的儿子；阿皮斯在我们家牛棚里降生时，我父亲把我奉献给俄西里斯，好让我照料这位神。我随他一起来的；来了还不到一个月；我随他一起来的。」
+
+“在我父亲的农庄上，他是个庄园主。”和善的年轻祭司答道，调皮地笑着。“我是庄园主的儿子；阿皮斯在我们家牛棚里降生时，我父亲把我奉献给俄西里斯，好让我照料这位神。我随他一起来的；来了还不到一个月；我随他一起来的。”
 
 他笑着，欢快、年轻而幸福；他新鲜年轻的面颊还带着阳光晒出的古铜色，胳膊和手像年轻庄稼汉和牧人的一样结实。
 
 唱着颂歌的祭司们在一座内苑前站定——那是一方围着柱廊的草地。
 
-「大人们，」和善的祭司说，「这是阿皮斯母亲的内苑，我们这就带诸位去见她。」
+“大人们，”和善的祭司说，“这是阿皮斯母亲的内苑，我们这就带诸位去见她。”
 
 ===Original===
 “So she also comes from your father’s farm?” asked Uncle Catullus.
@@ -3344,11 +3393,12 @@ The young priest opened the gate of the secos. At the far end was the sacred sta
 And, when he reappeared, he was leading, merely by pressing his hand against her snow-white flank, a handsome, sleek cow.
 
 ===Chinese===
-「这么说，她也出自令尊的农庄？」卡图卢斯叔父问。
 
-「千真万确，大人。」祭司答道，狡黠地。
+“这么说，她也出自令尊的农庄？”卡图卢斯叔父问。
 
-「这个么，自然不在话下。」卡图卢斯叔父评论道。
+“千真万确，大人。”祭司答道，狡黠地。
+
+“这个么，自然不在话下。”卡图卢斯叔父评论道。
 
 年轻祭司推开内苑的门。苑尽头是神圣的牛厩，像神庙宽阔的内堂。祭司的身影消失在阴影里。
 
@@ -3364,11 +3414,12 @@ The pleasant-looking priest led her to the strangers and was glad and happy beca
 The strangers smiled and agreed that she was very handsome; and the priest, with respectful familiarity, stroked her snow-white flank and pointed out that she had one black foot. Then he kissed her, fondly and reverently, on her moist muzzle and led her back, with the pressure of his hand, to the temple that was her stall. She went, solemnly, as though aware of her high, sacred dignity, which existed only because of the strangers and their fee.
 
 ===Chinese===
+
 他把她牵到外乡人跟前。她容光焕发，被照料得周到，喂养得肥壮。她有一双蓝金色的温驯眼睛，美丽、大而柔软，带着女性的神情，是赫拉（Hera）本人的眼睛。她的角贴着金箔，蹄子涂成了红色。
 
 和善的祭司把她牵给外乡人看，因为阿皮斯的母亲这样俊美而满心欢喜：
 
-「她俊不俊？」他骄傲地问。
+“她俊不俊？”他骄傲地问。
 
 外乡人微笑着，都承认她非常俊美；祭司带着恭敬的亲昵，抚着她雪白的胁腹，指给大家看她有一只黑蹄。然后他亲了亲她湿润的鼻嘴，又爱又敬，用手掌贴着她，把她牵回那做她牛厩的殿堂。她庄严地走去，仿佛自知她那崇高神圣的尊严——那尊严，只因外乡人和他们的香资而存在。
 
@@ -3382,13 +3433,14 @@ But the priest was not only roguish, but very crafty and polite; and the transac
 “And may we now see Apis himself?”
 
 ===Chinese===
+
 祭司仍笑着走回来；其他祭司唱起他们的颂歌。
 
 从祭司那和气的做派里，卢基乌斯似乎觉察到该付钱了。他向卡莱布招手；卡莱布与祭司之间便展开了一场笑眯眯、鬼精精的谈判。因为卡莱布替卢基乌斯支付的香资，总要设法比他记在那卷长长的纸草账单上的数目稍微克扣一点；而且他一般总能得手。
 
 可这祭司不仅鬼精，还十分精明客气；这笔交易在神秘而打趣的耳语中进行了很久……直到卢基乌斯不耐烦地说——却仍带着笑：
 
-「现在可以让我们看看阿皮斯本尊了吗？」
+“现在可以让我们看看阿皮斯本尊了吗？”
 
 ===Original===
 So Caleb paid, grudgingly. But the priest remained pleasant and the other priests sang while conducting the strangers to Apis’ own secos.
@@ -3410,9 +3462,10 @@ But, if his mother was stately and aware of her dignity, Apis himself carried hi
 “Isn’t he beautiful and playful? Isn’t he most delightful, our Apis?”
 
 ===Chinese===
+
 不过，母亲端庄而知自尊，阿皮斯本尊却以他火热少年的莽撞背负着自己的神性。他跑过草坪，为逃出牛厩而欢天喜地；和善的祭司笑着追他。可他抓不住那金项圈；小个子祭司气喘吁吁，骄傲地说：
 
-「他漂亮不漂亮？淘气不淘气？我们的阿皮斯，多惹人爱呀？」
+“他漂亮不漂亮？淘气不淘气？我们的阿皮斯，多惹人爱呀？”
 
 ===Original===
 He was beautiful and playful and most delightful, the visitors granted. He was a splendid bull-calf. His coat gleamed black as jet; and he was painted in accordance with the sacred prescript without which there is no incarnation: a white moon, like a snowy little crown, shone like a sickle between his gilded horns; and two other little white crowns adorned him on either side above the forelegs. His eyes blazed as might carbuncles with a light kindled behind them; and he stared from under his curly forehead with an almost human glance. His neck already fell into powerful, heavy folds; his chest was broad; and he lashed his tail like a whip. His hoofs were vermilion. And he trotted round his grass-plot and pushed out the sods with his horns and scratched with his red hoofs. The pleasant-looking priest now went up to him, laughing, and took him, respectfully and yet firmly, by the gold collar and talked to him and laughed; and Apis shook himself; and the priest laughed; and now all the priests began to laugh and the strangers laughed and Caleb roared and Uncle Catullus held his sides. Even Lucius had to laugh and Thrasyllus too; they all laughed at Apis, because he was such a delightful, pretty, playful bull-calf, just like a merry boy, with his human eyes which looked at you naughtily and watchfully and archly﻿ ﻿… until all of a sudden he tore himself loose from his little priest and ran, ran like a whirlwind, till the clods of earth flew all around.
@@ -3426,7 +3479,8 @@ He was beautiful and playful and most delightful, the visitors granted. He was a
 Then the pleasant-looking little priest went up to Caleb, who was still laughing aloud because Apis was such a very delightful little bull. And there was a long and protracted discussion, mysterious, jocular and yet weighty. For Caleb was taken aback; but then the little priest knew what it cost to make Apis trot about so prettily for such very distinguished strangers.
 
 ===Chinese===
-「他*真*是又漂亮又淘气！」小个子祭司说，欢喜得像个男孩；他刚把小牛重新关进圣所，喘着气跑回来。「不过他野，他野得很：平常，我们只隔着内苑的窗子让人看他；可要是来了这样尊贵的外乡人要看他，我们偶尔也放他出来遛一遛。是啊，那他就可以出来遛遛，难得一回！……他自己也觉得顶好玩呢，当着外乡人的面，时不时出来遛一遛。」
+
+“他*真*是又漂亮又淘气！”小个子祭司说，欢喜得像个男孩；他刚把小牛重新关进圣所，喘着气跑回来。“不过他野，他野得很：平常，我们只隔着内苑的窗子让人看他；可要是来了这样尊贵的外乡人要看他，我们偶尔也放他出来遛一遛。是啊，那他就可以出来遛遛，难得一回！……他自己也觉得顶好玩呢，当着外乡人的面，时不时出来遛一遛。”
 
 随后，和善的小个子祭司走向卡莱布——他还为阿皮斯这头如此可爱的小牛放声笑着呢。于是一场旷日持久的谈判开始了，神秘、打趣而又郑重。卡莱布被吓了一跳；可小个子祭司心里有数：要让阿皮斯为这样尊贵的外乡人这样漂亮地撒欢，得值多少钱。
 
@@ -3454,11 +3508,12 @@ The farmer and his wife, glad at the visit that brought them in money, spread aw
 “We don’t altogether know,” replied Thrasyllus. “Some of the pyramids were sepulchres of kings and sacred animals. Those are the pyramids of Cheops, or Khufu, of Chephren and of Mencheres; and we shall see the kings’ chambers inside them. They were built twenty, perhaps thirty centuries ago. Herodotus says that the pyramid of Cheops, which is the biggest, took thirty years to build with a hundred thousand slaves, who were changed every three months. The name is derived from πῦρ fire, because, like a flame, the pyramid ends in a point. Many were used as storehouses in the long years of famine; others were dykes against the sands of the desert, which blew towards Memphis and threatened to bury the city, in a succession of ages. Many pyramids have already been swallowed up in the sands.”
 
 ===Chinese===
-「底座是方的，」特拉叙卢斯说，「顶也是方的，只是看上去像尖的。」
 
-「在我看来，它们像是宏大之物的奇异而神秘的化身，」卢基乌斯说。「它们到底是什么？」
+“底座是方的，”特拉叙卢斯说，“顶也是方的，只是看上去像尖的。”
 
-「我们不很清楚，」特拉叙卢斯答道。「有些金字塔是国王和神圣动物的陵墓。那边是基奥普斯（Cheops）——或称胡夫（Khufu）——齐夫伦（Chephren）和门凯雷斯（Mencheres）的金字塔；我们会看到里面的国王墓室。它们建于二十个、也许三十个世纪之前。希罗多德（Herodotus）说，最大的基奥普斯金字塔动用了十万个奴隶、耗时三十年建成，奴隶每三个月换一批。金字塔之名源于 πῦρ（火），因为金字塔像火焰一样，收于一点。许多金字塔在漫长的饥年用作粮仓；另一些则充当阻挡沙漠之沙的堤堰——那些沙一代又一代地吹向孟斐斯，威胁着要把城埋掉。许多金字塔已经被黄沙吞没了。」
+“在我看来，它们像是宏大之物的奇异而神秘的化身，”卢基乌斯说。“它们到底是什么？”
+
+“我们不很清楚，”特拉叙卢斯答道。“有些金字塔是国王和神圣动物的陵墓。那边是基奥普斯（Cheops）——或称胡夫（Khufu）——齐夫伦（Chephren）和门凯雷斯（Mencheres）的金字塔；我们会看到里面的国王墓室。它们建于二十个、也许三十个世纪之前。希罗多德（Herodotus）说，最大的基奥普斯金字塔动用了十万个奴隶、耗时三十年建成，奴隶每三个月换一批。金字塔之名源于 πῦρ（火），因为金字塔像火焰一样，收于一点。许多金字塔在漫长的饥年用作粮仓；另一些则充当阻挡沙漠之沙的堤堰——那些沙一代又一代地吹向孟斐斯，威胁着要把城埋掉。许多金字塔已经被黄沙吞没了。”
 
 ===Original===
 “What are those ruined palaces over there?” asked Lucius, pointing to crumbled rows of pylons and pillars, surmounted by cracked architraves, impressive ruins which stood on a hill at the outskirts of the town and seemed to be tumbling into the Nile.
@@ -3468,9 +3523,10 @@ The farmer and his wife, glad at the visit that brought them in money, spread aw
 And Thrasyllus, glad to see that Lucius’ attention was attracted, handed him the scrolls. Lucius began reading:
 
 ===Chinese===
-「那边那些倾颓的宫殿是什么？」卢基乌斯指着成行坍塌的塔门和石柱问道，柱顶架着迸裂的大梁，那片慑人的废墟立在城郊的山丘上，仿佛正要倾倒进尼罗河。
 
-「法老们的旧宫殿，」特拉叙卢斯说。「共有十座。犹太解梦人约瑟曾在其中一位治下做过权倾一时的总督；摩西——他结识过三重伟大的赫尔墨斯，从他那里学得隐秘的智慧、一切可知的智慧——还是婴孩时，被一位法老的女儿救起，他姐姐把他放进纸莎草编的篮子，弃在公主惯常沐浴的地方；她是阿蒙诺菲斯三世（Amenophis III）的女儿——那法老亲眼见他的百姓被十场瘟疫击打，那是犹太人的神雅赫维（Jahve）降在全埃及的，因为法老不肯放他们出境。这位法老溺死在红海，正是塞索斯特里斯的父亲。……凡是比较有趣的事，我都写在这些纸卷上了。」
+“那边那些倾颓的宫殿是什么？”卢基乌斯指着成行坍塌的塔门和石柱问道，柱顶架着迸裂的大梁，那片慑人的废墟立在城郊的山丘上，仿佛正要倾倒进尼罗河。
+
+“法老们的旧宫殿，”特拉叙卢斯说。“共有十座。犹太解梦人约瑟曾在其中一位治下做过权倾一时的总督；摩西——他结识过三重伟大的赫尔墨斯，从他那里学得隐秘的智慧、一切可知的智慧——还是婴孩时，被一位法老的女儿救起，他姐姐把他放进纸莎草编的篮子，弃在公主惯常沐浴的地方；她是阿蒙诺菲斯三世（Amenophis III）的女儿——那法老亲眼见他的百姓被十场瘟疫击打，那是犹太人的神雅赫维（Jahve）降在全埃及的，因为法老不肯放他们出境。这位法老溺死在红海，正是塞索斯特里斯的父亲。……凡是比较有趣的事，我都写在这些纸卷上了。”
 
 特拉叙卢斯见卢基乌斯被引动了兴味，很是欢喜，把纸卷递给他。卢基乌斯读了起来：
 
@@ -3482,9 +3538,10 @@ And Thrasyllus, glad to see that Lucius’ attention was attracted, handed him t
 Lucius made no further reply, absorbed in what he was reading about Joseph and Moses, about Jahve and Pharaoh Amenophis, who was the father of Sesostris.﻿ ﻿…
 
 ===Chinese===
-「这些全都发生在这里！」他说，又惊又迷。「这全是……往昔！亘古的往昔，它逝去了，被黄沙吞没了……在几千年前！……当我们望向往昔，我们多么渺小……当我们凝视那些世纪，那些把自己埋得这样深的世纪！」
 
-「我的孩子，」老导师说，「你的心灵又能领受这些印象了，我是多么感激。因为往昔之美是对未来的慰藉；病着的灵魂在那美里得着医治，当它明白自己的悲伤不过是流沙蔽物的沙漠中的一粒沙。」
+“这些全都发生在这里！”他说，又惊又迷。“这全是……往昔！亘古的往昔，它逝去了，被黄沙吞没了……在几千年前！……当我们望向往昔，我们多么渺小……当我们凝视那些世纪，那些把自己埋得这样深的世纪！”
+
+“我的孩子，”老导师说，“你的心灵又能领受这些印象了，我是多么感激。因为往昔之美是对未来的慰藉；病着的灵魂在那美里得着医治，当它明白自己的悲伤不过是流沙蔽物的沙漠中的一粒沙。”
 
 卢基乌斯没有再回答，全神读着约瑟与摩西、雅赫维与塞索斯特里斯之父法老阿蒙诺菲斯的故事。……
 
@@ -3516,15 +3573,16 @@ Thrasyllus smiled; and Caleb, glad at being allowed to speak, continued:
 “That black stone comes from Southern Ethiopia and is heavier than any other stone and incredibly hard! That is why the pyramid cost so much. But then it was erected by all the lovers of Queen Cleopatra; and it is she who is buried there!”
 
 ===Chinese===
-「大人，那边两座最大的金字塔，名列世界七大奇迹！它们高齐一斯塔迪亚；边长与高度相等。那是法老们的两座陵墓；而山坡更高处那座小些的，您瞧，通体用黑石砌成，是所有金字塔里耗资最巨的。」
+
+“大人，那边两座最大的金字塔，名列世界七大奇迹！它们高齐一斯塔迪亚；边长与高度相等。那是法老们的两座陵墓；而山坡更高处那座小些的，您瞧，通体用黑石砌成，是所有金字塔里耗资最巨的。”
 
 他骑着受惊的骆驼绕众人小跑，喊道：
 
-「特拉叙卢斯大师学问再大，也不会否认！」
+“特拉叙卢斯大师学问再大，也不会否认！”
 
 特拉叙卢斯微微一笑；卡莱布得了说话的许可，喜滋滋地接着说：
 
-「那黑石产自埃塞俄比亚南部，比任何石头都重，硬得难以置信！所以那金字塔才那么费钱。再说，它是由克娄巴特拉（Cleopatra）女王的所有情人合力建起来的；葬在那里的正是她！」
+“那黑石产自埃塞俄比亚南部，比任何石头都重，硬得难以置信！所以那金字塔才那么费钱。再说，它是由克娄巴特拉（Cleopatra）女王的所有情人合力建起来的；葬在那里的正是她！”
 
 ===Original===
 “Caleb,” cried Master Thrasyllus, “what you have been telling about the black stone I accept; but Cleopatra, who died in Alexandria, was not buried at Memphis.”
@@ -3536,11 +3594,12 @@ Thrasyllus smiled; and Caleb, glad at being allowed to speak, continued:
 The cavalcade had drawn near; the camels, in obedience to the drivers’ orders, knelt down; the travellers slipped to the ground. And Caleb at once came to meet them, smiling, at the head of six priest-custodians, whose business it was to keep up the interior of the pyramids and show the shrines to foreigners.
 
 ===Chinese===
-「卡莱布，」特拉叙卢斯大师喊道，「你讲的黑石我认账；可克娄巴特拉死在亚历山大里亚，并没有葬在孟斐斯。」
 
-「克娄巴特拉，克娄巴特拉！」卡莱布执拗地嚷；可他随即催着晕头转向的骆驼飞奔而去，他要去通报金字塔的祭司看守：贵人大人们来了。
+“卡莱布，”特拉叙卢斯大师喊道，“你讲的黑石我认账；可克娄巴特拉死在亚历山大里亚，并没有葬在孟斐斯。”
 
-「卡莱布说错了，」特拉叙卢斯说；三峰骆驼在魁伟的利比亚人和喧嚷的阿拉伯人中间从容行进，卡莱布却在沙地上狂态百出地飞驰。「那边那座黑金字塔实在不是克娄巴特拉的墓。史家们提到过多里卡（Doricha），一位名妓，著名女诗人萨福（Sappho）提过她，说她是她兄弟卡拉克索斯（Charaxus）的情妇——那兄弟在莱斯博斯（Lésbos）做酒商，常年来往诺克拉提斯。这座耗资巨大的黑陵，据说便是多里卡的情人们献给早逝的她的。……
+“克娄巴特拉，克娄巴特拉！”卡莱布执拗地嚷；可他随即催着晕头转向的骆驼飞奔而去，他要去通报金字塔的祭司看守：贵人大人们来了。
+
+“卡莱布说错了，”特拉叙卢斯说；三峰骆驼在魁伟的利比亚人和喧嚷的阿拉伯人中间从容行进，卡莱布却在沙地上狂态百出地飞驰。“那边那座黑金字塔实在不是克娄巴特拉的墓。史家们提到过多里卡（Doricha），一位名妓，著名女诗人萨福（Sappho）提过她，说她是她兄弟卡拉克索斯（Charaxus）的情妇——那兄弟在莱斯博斯（Lésbos）做酒商，常年来往诺克拉提斯。这座耗资巨大的黑陵，据说便是多里卡的情人们献给早逝的她的。……”
 
 一行人走近了；骆驼听驼夫的号令跪下；旅人们溜下驼背。卡莱布立刻带着六名祭司看守含笑迎上来——这些人的职事，是维护金字塔内部、领外邦人参观圣祠。
 
@@ -3550,9 +3609,10 @@ The cavalcade had drawn near; the camels, in obedience to the drivers’ orders,
 “Not a week passes in this present month,” said the old priest, “but foreigners come to admire the sacred pyramids. You are Latins, but we receive visits also from Greek lords and Persians and Indians. When the Nile has subsided to its lowest gauge, however, when the autumnal winds blow and the sandstorms begin, then no more foreigners come. For then death and destruction blow out of the desert, as the hurricanes of fate which one day will cover Memphis with a sandy shroud. See these few sphinxes, whose heads alone still project above these downs. Once they numbered hundreds; and an avenue stretched between their silence to the Pyramids. But the desert swallowed them up, the hurricanes spread them with dust, the sandy shroud covered up the wisdom of Neith. One day the shroud will cover up all Egypt and veil all her wisdom. What was known will be known no longer. That will be the punishment of the gods, inflicted upon unworthy man, who will be plunged into a night of ignorance and the bestiality of primitive desire. The centuries will turn about!”
 
 ===Chinese===
-「来这儿的外邦人多吗？」卡图卢斯叔父问最年长的祭司。
 
-「眼下这个月，没有哪个星期不有外邦人来瞻仰神圣的金字塔，」老祭司说。「你们是拉丁人，可我们也接待希腊大人、波斯人和印度人。不过，等尼罗河落到最低水位，秋风刮起、沙暴开始，就再没有外邦人来了。因为那时死亡与毁灭会从沙漠里刮出来，像命运的风暴，终有一天要用沙的裹尸布把孟斐斯罩住。瞧这几尊斯芬克斯，只剩头还探在这些沙冈上面。从前它们数以百计；一条大道在它们的静默之间直通金字塔。可沙漠把它们吞了，风暴给它们披了尘沙，沙的裹尸布盖住了奈斯的智慧。终有一天，这裹尸布会罩住整个埃及，遮蔽她全部的智慧。曾经被知道的，将不再被知道。那将是诸神的惩罚，降在不配的人类身上，他们将被掷进无知的黑夜和原始欲望的兽性里。世纪将倒转！」
+“来这儿的外邦人多吗？”卡图卢斯叔父问最年长的祭司。
+
+“眼下这个月，没有哪个星期不有外邦人来瞻仰神圣的金字塔，”老祭司说。“你们是拉丁人，可我们也接待希腊大人、波斯人和印度人。不过，等尼罗河落到最低水位，秋风刮起、沙暴开始，就再没有外邦人来了。因为那时死亡与毁灭会从沙漠里刮出来，像命运的风暴，终有一天要用沙的裹尸布把孟斐斯罩住。瞧这几尊斯芬克斯，只剩头还探在这些沙冈上面。从前它们数以百计；一条大道在它们的静默之间直通金字塔。可沙漠把它们吞了，风暴给它们披了尘沙，沙的裹尸布盖住了奈斯的智慧。终有一天，这裹尸布会罩住整个埃及，遮蔽她全部的智慧。曾经被知道的，将不再被知道。那将是诸神的惩罚，降在不配的人类身上，他们将被掷进无知的黑夜和原始欲望的兽性里。世纪将倒转！”
 
 ===Original===
 The priests in attendance, with a simple pressure of the hand, had caused a heavy monolithic door to turn on its hinges in the largest of the pyramids. They lighted torches and went through the syrinx, a winding tunnel painted with gigantic figures of gods and with hieroglyphics. It was strange, but there was a humming and murmur of voices, though the pyramid was uninhabited. It was as though a swarm of ghosts were whirling around like a gale of wind. The impression was given immediately; and, when the travellers exchanged glances, they saw in one another’s eyes that they were all four thinking the same thing; and Caleb muttered saving incantations and repeatedly kissed his amulets.
@@ -3574,13 +3634,14 @@ The priests led the way, while the flames of the torches blew and blew in the my
 “Alas, alas, we no longer possess it!” echoed the priests, mechanically, indifferently, while they led the way back through the tunnel; and their words blew away in the strange, mysterious draught, because of the invisible ghosts that hovered.
 
 ===Chinese===
-「这是基奥普斯的国王墓室，」老祭司说。「从前里面放着一具青色花岗岩的石棺，殓着伟大的基奥普斯王——或称胡夫——涂香防腐的遗体；四围是他兄弟们的石棺。他用赋税和苦役耗尽了子民，只为给自己建起这座陵寝。他如今何在？他防腐的遗体何在？他那青色的石棺何在？他的兄弟齐夫伦（Chefren）和沙夫拉（Schafra）的石棺又何在？它们在哪？在哪？它们散了、没了，如一粒粒沙——那些骄傲君主的木乃伊，敷着香蜡、裹紧窄窄的尸布；它们的石棺也散了、没了；终有一天，这些金字塔自己也终将散了、没了，被吞进大地的怀抱！一切消散，万事皆虚：哦奈斯，唯独你的智慧，是人所需的！」
 
-「哦奈斯，唯独你的智慧，是人所需的！」祭司们应声道。
+“这是基奥普斯的国王墓室，”老祭司说。“从前里面放着一具青色花岗岩的石棺，殓着伟大的基奥普斯王——或称胡夫——涂香防腐的遗体；四围是他兄弟们的石棺。他用赋税和苦役耗尽了子民，只为给自己建起这座陵寝。他如今何在？他防腐的遗体何在？他那青色的石棺何在？他的兄弟齐夫伦（Chefren）和沙夫拉（Schafra）的石棺又何在？它们在哪？在哪？它们散了、没了，如一粒粒沙——那些骄傲君主的木乃伊，敷着香蜡、裹紧窄窄的尸布；它们的石棺也散了、没了；终有一天，这些金字塔自己也终将散了、没了，被吞进大地的怀抱！一切消散，万事皆虚：哦奈斯，唯独你的智慧，是人所需的！”
 
-「而我们已不再拥有它！」
+“哦奈斯，唯独你的智慧，是人所需的！”祭司们应声道。
 
-「呜呼，呜呼，我们已不再拥有它！」祭司们应声道，机械而淡漠，一边领路往回穿行隧道；他们的话语在那奇异神秘的气流里被吹散了，因为有看不见的鬼魂在盘旋。
+“而我们已不再拥有它！”
+
+“呜呼，呜呼，我们已不再拥有它！”祭司们应声道，机械而淡漠，一边领路往回穿行隧道；他们的话语在那奇异神秘的气流里被吹散了，因为有看不见的鬼魂在盘旋。
 
 ===Original===
 But, when they were outside, the priests kept their torches alight; and they led the travellers to the small, black pyramid. They pushed open the stone door; and the old priest went in first. There was a long tunnel, followed by a room with smooth, black, polished walls, in which the torches and the shadows of the travellers and priests themselves were reflected curiously.
@@ -3594,15 +3655,16 @@ But the old priest shook his head gently and, in a low and fond voice, said:
 “The pyramid of Rhodopis. She lived at Naucratis and was incomparably beautiful and chaste. One day, when she was bathing, an eagle flew through the open ceiling of the bathroom and plucked from her maid’s hands the sandal which she was just about to lace on her mistress’ foot.”
 
 ===Chinese===
+
 可到了外面，祭司们的火把仍点着；他们领旅人走向那座小小的黑金字塔。他们推开石门；老祭司先进去。先是一条长隧道，接着是一间四壁乌黑光滑的殿室，火把和旅人与祭司们自己的影子，奇异地映在壁上。
 
-「克娄巴特拉的金字塔。」卡莱布悄悄对特拉叙卢斯说。
+“克娄巴特拉的金字塔。”卡莱布悄悄对特拉叙卢斯说。
 
-「多里卡的金字塔。」特拉叙卢斯含笑纠正他。
+“多里卡的金字塔。”特拉叙卢斯含笑纠正他。
 
 可老祭司轻轻摇头，用低柔的声音说：
 
-「是罗多庇斯（Rhodopis）的金字塔。她住在诺克拉提斯，美得无与伦比，而且贞洁。一天，她正在沐浴，一只鹰穿过浴室敞开的天顶飞进来，从侍女手中叼走了那只她正要给女主人系上脚的凉鞋。」
+“是罗多庇斯（Rhodopis）的金字塔。她住在诺克拉提斯，美得无与伦比，而且贞洁。一天，她正在沐浴，一只鹰穿过浴室敞开的天顶飞进来，从侍女手中叼走了那只她正要给女主人系上脚的凉鞋。”
 
 ===Original===
 Lucius suddenly turned very pale. But the priest continued:
@@ -3616,15 +3678,16 @@ And the priests, with their torches, lighted in the middle of the jet-black room
 “But still it is very pretty, my lord,” whispered Caleb, with a smile.
 
 ===Chinese===
+
 卢基乌斯的脸色霎时惨白。可祭司继续说：
 
-「鹰飞到孟斐斯，国王正在王宫一座庭院里听政断案；那只鹰在国王上方飞过，丢下凉鞋，凉鞋正落进国王衣袍的褶里。国王大为惊异；他端详那只凉鞋，小得像孩子的，却分明是女人的鞋。他命仆从们搜遍全埃及，找出穿得上这么小的鞋的女人。仆从们于是在诺克拉提斯找到了罗多庇斯，把她带到国王面前，国王娶了她；数月幸福之后她死了，悲恸欲绝的国王为她建了这座黑金字塔……那是所有金字塔里最昂贵的一座。……罗多庇斯敷香的木乃伊不见了；她的石棺不见了。可那只国王永远供奉的凉鞋，奇迹般地保存了下来。请看。」
+“鹰飞到孟斐斯，国王正在王宫一座庭院里听政断案；那只鹰在国王上方飞过，丢下凉鞋，凉鞋正落进国王衣袍的褶里。国王大为惊异；他端详那只凉鞋，小得像孩子的，却分明是女人的鞋。他命仆从们搜遍全埃及，找出穿得上这么小的鞋的女人。仆从们于是在诺克拉提斯找到了罗多庇斯，把她带到国王面前，国王娶了她；数月幸福之后她死了，悲恸欲绝的国王为她建了这座黑金字塔……那是所有金字塔里最昂贵的一座。……罗多庇斯敷香的木乃伊不见了；她的石棺不见了。可那只国王永远供奉的凉鞋，奇迹般地保存了下来。请看。”
 
 祭司们举着火把，照亮殿室正中一座水晶神龛，立在黑斑岩的桌上。水晶龛里躺着一只小小的凉鞋，像孩子的，却又分明是女人的，红色小皮凉鞋，缀着金饰，卷草纹样闪着难以置信的鲜亮。
 
-「专给游人看的凉鞋。」卡图卢斯叔父带着怀疑的笑嘟哝道。「回头咱们又要为它掏钱了，卡莱布，跟看小阿皮斯一个样。」
+“专给游人看的凉鞋。”卡图卢斯叔父带着怀疑的笑嘟哝道。“回头咱们又要为它掏钱了，卡莱布，跟看小阿皮斯一个样。”
 
-「可它真漂亮，大人。」卡莱布含笑悄声道。
+“可它真漂亮，大人。”卡莱布含笑悄声道。
 
 ===Original===
 But Lucius was trembling in every limb. And he said to Thrasyllus:
@@ -3636,13 +3699,14 @@ The request of so distinguished a noble could not be gainsaid. The others withdr
 “Wise priest and holy father, you possess wisdom, you assuredly still know the past. I have confidence in you: you shall tell me where the girl Ilia is, whom I have lost; you shall tell me who stole her from me. See, this sandal is the only trace that she left behind her. Tell me the past and I will reward you richly.”
 
 ===Chinese===
+
 可卢基乌斯四肢都在发抖。他对特拉叙卢斯说：
 
-「这是个预兆。我从没听过这个传说。这只凉鞋，在这座龛里！……我要单独同祭司待一会儿！」
+“这是个预兆。我从没听过这个传说。这只凉鞋，在这座龛里！……我要单独同祭司待一会儿！”
 
 这样显赫的贵人的请求无法回绝。众人把两支火把插上壁座后便退了出去。卢基乌斯独自与老祭司留在罗多庇斯凉鞋的神龛旁。于是他从怀里取出伊利娅的小凉鞋，说：
 
-「智慧的祭司，圣洁的父，您拥有智慧，您一定还知晓过去。我信得过您：请您告诉我，我失去的姑娘伊利娅在哪里；请您告诉我，是谁把她从我身边偷走的。瞧，这只凉鞋是她留下的唯一痕迹。告诉我过去，我会重重酬谢您。」
+“智慧的祭司，圣洁的父，您拥有智慧，您一定还知晓过去。我信得过您：请您告诉我，我失去的姑娘伊利娅在哪里；请您告诉我，是谁把她从我身边偷走的。瞧，这只凉鞋是她留下的唯一痕迹。告诉我过去，我会重重酬谢您。”
 
 ===Original===
 The priest took the sandal and pressed it to his head, while his other hand trembled above the crystal shrine:
@@ -3658,17 +3722,18 @@ The priest took the sandal and pressed it to his head, while his other hand trem
 “No, with her kidnapper.”
 
 ===Chinese===
+
 祭司接过凉鞋，按在头上，另一只手在水晶龛上方颤抖：
 
-「愿罗多庇斯的灵启明我，」老祭司说。「我看见伊利娅了。……」
+“愿罗多庇斯的灵启明我，”老祭司说。“我看见伊利娅了。……”
 
-「死了？」
+“死了？”
 
-「不，活着。」
+“不，活着。”
 
-「独自一人？」
+“独自一人？”
 
-「不，同绑架她的人在一起。」
+“不，同绑架她的人在一起。”
 
 ===Original===
 “Do you see her kidnapper?”
@@ -3684,17 +3749,18 @@ Lucius stretched out his hand to the priest, above the sandal:
 “Describe him to me!” he repeated.
 
 ===Chinese===
-「您看得见绑架她的人？」
 
-「看得见。」
+“您看得见绑架她的人？”
 
-「把他描绘给我听！」
+“看得见。”
 
-「把你的手给我，这儿，放在罗多庇斯的凉鞋上方。」
+“把他描绘给我听！”
+
+“把你的手给我，这儿，放在罗多庇斯的凉鞋上方。”
 
 卢基乌斯朝祭司伸出手，悬在凉鞋上方：
 
-「把他描绘给我听！」他重复道。
+“把他描绘给我听！”他重复道。
 
 ===Original===
 And in his tortured mind he saw before him the image of one of his own sailors, of whom he had been thinking lately, who at that time used to prowl about the villa at Baiae: a Cypriote whom he had once caught talking to Ilia in the oleanders; she had never been able to explain what he was doing.
@@ -3704,11 +3770,12 @@ There was a pause. The priest’s lean hand trembled violently in Lucius’ firm
 “I see him, plainly, plainly! Rhodopis’ spirit is enlightening me! I see the kidnapper! I see Ilia’s kidnapper!”
 
 ===Chinese===
+
 在他备受煎熬的心里，眼前浮现出他一名水手的身影——近来他一直想着此人——那时此人常在巴伊亚（Baiae）的别墅周围转悠：一个塞浦路斯人，他曾在夹竹桃丛里撞见此人与伊利娅说话；她始终没能解释那人在做什么。
 
 一阵沉默。祭司瘦削的手在卢基乌斯坚实的握持里剧烈发抖。终于，祭司闭着眼说道，另一只手仍把伊利娅的凉鞋按在额上：
 
-「我看见他了，清清楚楚，清清楚楚！罗多庇斯的灵在启明我！我看见那绑架者了！我看见伊利娅的绑架者了！」
+“我看见他了，清清楚楚，清清楚楚！罗多庇斯的灵在启明我！我看见那绑架者了！我看见伊利娅的绑架者了！”
 
 ===Original===
 “Is he tall?”
@@ -3720,13 +3787,14 @@ There was a pause. The priest’s lean hand trembled violently in Lucius’ firm
 “He has broad shoulders﻿ ﻿… and a coarse face; he is of a coarse beauty which women sometimes like, which unworthy women prefer to noble beauty, because they prefer rude passion to love.﻿ ﻿… Rhodopis’ chaste spirit is over me! I see the kidnapper.”
 
 ===Chinese===
-「他高吗？」
 
-「他高。」
+“他高吗？”
 
-「壮吗？」
+“他高。”
 
-「他肩膀宽……脸粗犷；他有种粗野的俊，女人有时喜欢这种俊，不配的女人宁要它不要高贵的俊美，因为她们宁要粗暴的情欲不要爱。……罗多庇斯贞洁的灵覆在我身上！我看见那绑架者了。」
+“壮吗？”
+
+“他肩膀宽……脸粗犷；他有种粗野的俊，女人有时喜欢这种俊，不配的女人宁要它不要高贵的俊美，因为她们宁要粗暴的情欲不要爱。……罗多庇斯贞洁的灵覆在我身上！我看见那绑架者了。”
 
 ===Original===
 “How is he clad? As a slave?”
@@ -3742,17 +3810,18 @@ There was a pause. The priest’s lean hand trembled violently in Lucius’ firm
 “Yes.”
 
 ===Chinese===
-「他穿着什么？像奴隶？」
 
-「不像。」
+“他穿着什么？像奴隶？”
 
-「像被释奴？」
+“不像。”
 
-「不像。」
+“像被释奴？”
 
-「像自由民？」
+“不像。”
 
-「像。」
+“像自由民？”
+
+“像。”
 
 ===Original===
 “As a patrician? A knight?”
@@ -3768,17 +3837,18 @@ There was a pause. The priest’s lean hand trembled violently in Lucius’ firm
 “No. Yes, he is clad as a sailor, I think, my lord. But I no longer see him,” said the priest, opening his eyes. “And I shall never be able to tell you anything more.”
 
 ===Chinese===
-「像贵族？像骑士？」
 
-「不像。」
+“像贵族？像骑士？”
 
-「像士兵？」
+“不像。”
 
-「不像。」
+“像士兵？”
 
-「像水手？」
+“不像。”
 
-「不像。像，我想他是穿得像个水手，大人。可我再也看不见他了。」祭司说着睁开眼睛。「而且我永远无法再告诉你什么了。」
+“像水手？”
+
+“不像。像，我想他是穿得像个水手，大人。可我再也看不见他了。”祭司说着睁开眼睛。“而且我永远无法再告诉你什么了。”
 
 ===Original===
 He gave Lucius back the sandal. The other priests returned, took up the torches. Quivering with suppressed rage, Lucius walked out of the black pyramid. Uncle Catullus was already sitting on his camel.
@@ -3806,9 +3876,10 @@ Lucius nodded his approval. And in the falling night he sat erect on the saddle-
 Had he guessed the truth? Had his groping brain at last divined the truth? Or had the priests and the oracles and Amphris and the sibyl indeed revealed the truth to him? He decided that they must have done so. His soul was inclined to accept the supernatural. And he knew, he *knew*, thanks to the wise knowledge of the priests and the oracles.
 
 ===Chinese===
+
 短暂的暮色已沉成沙漠上的紫色；夜沿着天穹滑来；星辰开始眨眼。卡莱布察觉卢基乌斯每经一次新的占卜便激动一分，认为新的印象于他就是最好的药。同卡图卢斯叔父和特拉叙卢斯略作商议后，他说：
 
-「尊贵的大人，趁夜还没完全落定，我想带您去看伟大的奈斯……一来为那座石像本身，二来为那位犹太先知——一个隐士，就住在近旁的洞里。」
+“尊贵的大人，趁夜还没完全落定，我想带您去看伟大的奈斯……一来为那座石像本身，二来为那位犹太先知——一个隐士，就住在近旁的洞里。”
 
 卢基乌斯点头应允。夜色四合里，他挺直地坐在驼鞍上，仰头望向星辰。是他猜着了真相？还是真相在他心里渐渐自行显明？抑或真是那女先知、安弗里斯、神谕和他求问过的众祭司，给他指点了通往真相的路？他不知道；他的记忆太多太乱，在那寻索求解的头脑里全搅成了一团。……可那人确实就是那个塞浦路斯人，那个水手，卡鲁斯（Carus）……就在伊利娅失踪前不久，他从四列桨船（quadrireme）的水手名册上自行消失了……而他曾在夹竹桃丛里撞见此人与伊利娅在一起！那件事她始终解释不清！卡鲁斯！一个水手！不是奴隶，不错，可也不过是他最卑微的仆役之一！一个塞浦路斯水手，竟夺走了他家中王后一般的女人——他把她装扮得像女神，用一切珍宝把她堆罩起来！而她必定是自愿被劫走的——不可能不是这样——带着她自己的同意，她自己的、鬼迷心窍的同意。
 
@@ -3824,9 +3895,10 @@ Lucius lowered his eyes. And suddenly he gave a start. The Sphinx loomed before 
 It had been shaped by Nature herself out of an immense monolith. Human hands had only reshapen it more plainly for human eyes﻿ ﻿… into the Sphinx. It was not the veiled Isis of Sais; it was the unveiled, silent knowledge, which had known everything from the beginning of time. It raised its head towards the stars﻿ ﻿… as he had done. It was resting: its lioness-body rested and sank into the sand; its forepaws projected like walls. Its superhuman breasts seemed to heave in the night. Its fixed eyes stared upwards and its granite veil stood out upon its lioness-body. It was awesomely beautiful in the starry night.
 
 ===Chinese===
+
 这么说，她竟舍得离开他，离开*他*，为了他雇来的一个水手！他仰起头望向星辰。双唇紧咬，眉头深锁。但他决意，他的唇永不对任何人吐露神谕向他揭示的秘密真相，连特拉叙卢斯也不告诉。他要沉默，让骄傲压住悲伤。
 
-「看，大人。」卡莱布说；卢基乌斯仍直望前方，望向上方的星辰。
+“看，大人。”卡莱布说；卢基乌斯仍直望前方，望向上方的星辰。
 
 卢基乌斯垂下眼来。忽然他一惊。斯芬克斯在夜里赫然耸现在他面前。在浩瀚的星夜里，四围的沙闪亮如银色的海，巨大的奈斯赫然耸现，那全知的智慧。它比他见过的任何斯芬克斯都更巨大。
 
@@ -3844,15 +3916,16 @@ The Jewish hermit came up to them in the fallen night. He was of giant stature a
 “I am Tsafnath-Paeneach, ‘he who reveals mysteries!’ I am of the tribe of Joseph himself, who took to wife Asenath the daughter of Potipherah priest of On! In me was the wisdom of Joseph, who interpreted dreams, and the wisdom of the priests of On! But all wisdom is dead in me, Jahve be praised, since I beheld *Him*!”
 
 ===Chinese===
+
 旅人们下了驼。卡莱布已从那洞里请来犹太隐士——他就住在斯芬克斯对面。
 
-「我看他是疯了，」卡莱布怯怯地说，被卢基乌斯的眉头吓了一跳。「不过疯了也不要紧。他是犹太隐士；凡是尊贵的外邦人，比如大人您，都听他讲……因为他说的事情稀奇。」
+“我看他是疯了，”卡莱布怯怯地说，被卢基乌斯的眉头吓了一跳。“不过疯了也不要紧。他是犹太隐士；凡是尊贵的外邦人，比如大人您，都听他讲……因为他说的事情稀奇。”
 
-「他也是！」卢基乌斯咕哝道。
+“他也是！”卢基乌斯咕哝道。
 
 犹太隐士在落定的夜色里向他们走来。他身量如巨人，老得难以置信；胡须一波一波直垂到腰。灰袍在沙上拖曳。他放声喊道：
 
-「我是撒发那忒-巴内亚（Tsafnath-Paeneach），『揭示奥秘的人』！我出于约瑟本支，约瑟娶了安城（On）祭司波提非拉（Potipherah）的女儿亚西纳（Asenath）为妻！在我里面，曾有解梦人约瑟的智慧，也有安城众祭司的智慧！但自从我亲眼得见*他*，我里面一切的智慧都死了，雅赫维当受赞美！」
+“我是撒发那忒-巴内亚（Tsafnath-Paeneach），‘揭示奥秘的人’！我出于约瑟本支，约瑟娶了安城（On）祭司波提非拉（Potipherah）的女儿亚西纳（Asenath）为妻！在我里面，曾有解梦人约瑟的智慧，也有安城众祭司的智慧！但自从我亲眼得见*他*，我里面一切的智慧都死了，雅赫维当受赞美！”
 
 ===Original===
 “Whom?” asked Lucius, dismayed by the prophet’s booming voice.
@@ -3860,9 +3933,10 @@ The Jewish hermit came up to them in the fallen night. He was of giant stature a
 “It was a night of twinkling stars!” cried the prophet. “It was thirty years ago! I lived in my cave, as I do now! And I knew everything and I looked Neith in the face and in the eyes.﻿ ﻿… Along the road, yonder, through the sands﻿ ﻿… they came! They came, they came, they drew near.﻿ ﻿… On an ass that stumbled with fatigue sat a woman. A greybeard, staff in hand, led the stumbling beast. Then I saw that the woman held, pressed to her breast, in the folds of her mantle, a Child! And the woman was like Heva and like Isis; and the Child was like Habel and like Horus. When they came before the mighty Neith, the ass could stumble no farther through the sands of the desert. And the woman alighted and smiled upon the Child through her tears. But the greybeard led the woman to the mighty Neith and helped her to climb into its deep granite lap. There the woman rested against Neith’s bosom and the Child rested against the woman’s bosom. And then﻿ ﻿… then I saw, I, Tsafnath-Paeneach, I who reveal mysteries, that the Child that was like Habel and Horus was radiant in the night, in the folds of the woman’s mantle! The Child was radiant; a wreath of rays, a halo of light shone about the Child! The mother slept, the radiant Child slept, the greybeard slept﻿ ﻿… and the mighty Neith watched over their sleep in the starry night! Then, O Jahve, I knew that I had beheld Thy Son; and this happiness was my last wisdom. Since then I know nothing more, O Jahve, be praised! Since then I have discovered no mysteries! Since then the knowledge of Joseph has died away within me and that of the priests of On! For I have seen Jahve’s Son, there, there, in the lap of Neith﻿ ﻿… and since then I have seen nothing but that vision! And I shall die with the vision of the radiant Child before my eyes!”
 
 ===Chinese===
-「见谁？」卢基乌斯问，被先知洪钟般的声音震住。
 
-「那是一个星光闪烁的夜！」先知喊道。「那是三十年前！我住在我的洞里，就像如今一样！我无所不知，我直面奈斯的容貌和眼睛。……沿那条路，那边，穿过沙漠……他们来了！他们来了，来了，走近了。……一头疲惫得直打趔趄的驴上，坐着一个女人。一位白须老者，手拄着杖，牵着那踉跄的牲口。于是我看见，那女人把一个婴孩搂在怀里，掩在斗篷的褶里！那女人像夏娃（Heva），又像伊西斯；那婴孩像亚伯（Habel），又像荷鲁斯。他们来到伟大的奈斯面前时，驴再也无力在沙漠的沙里趔趄前行了。女人下了驴，含泪对着婴孩微笑。白须老者把女人领到伟大的奈斯跟前，扶她攀进那深深的花岗岩怀抱。女人偎着奈斯的胸膛安歇，婴孩偎着女人的胸膛。于是……于是我看见了，我，撒发那忒-巴内亚，我这揭示奥秘的人，看见那像亚伯又像荷鲁斯的婴孩，在夜色里，在女人斗篷的褶间，放着光！那婴孩放着光；一圈光环，一团光轮，罩着那婴孩发亮！母亲睡了，放光的婴孩睡了，白须老者睡了……而伟大的奈斯在星夜里守护着他们的睡眠！那时，哦雅赫维，我知道我亲眼见了你的儿子；这幸福便是我最后的智慧。从那以后我再无所知，哦雅赫维，当受赞美！从那以后我再没发现过什么奥秘！从那以后，约瑟的知识在我里面死了，安城祭司们的知识也死了！因为我看见了雅赫维的儿子，就在那儿，就在奈斯的怀抱里……从那以后，我眼中便只剩那异象！我将带着那放光婴孩的异象瞑目而死！」
+“见谁？”卢基乌斯问，被先知洪钟般的声音震住。
+
+“那是一个星光闪烁的夜！”先知喊道。“那是三十年前！我住在我的洞里，就像如今一样！我无所不知，我直面奈斯的容貌和眼睛。……沿那条路，那边，穿过沙漠……他们来了！他们来了，来了，走近了。……一头疲惫得直打趔趄的驴上，坐着一个女人。一位白须老者，手拄着杖，牵着那踉跄的牲口。于是我看见，那女人把一个婴孩搂在怀里，掩在斗篷的褶里！那女人像夏娃（Heva），又像伊西斯；那婴孩像亚伯（Habel），又像荷鲁斯。他们来到伟大的奈斯面前时，驴再也无力在沙漠的沙里趔趄前行了。女人下了驴，含泪对着婴孩微笑。白须老者把女人领到伟大的奈斯跟前，扶她攀进那深深的花岗岩怀抱。女人偎着奈斯的胸膛安歇，婴孩偎着女人的胸膛。于是……于是我看见了，我，撒发那忒-巴内亚，我这揭示奥秘的人，看见那像亚伯又像荷鲁斯的婴孩，在夜色里，在女人斗篷的褶间，放着光！那婴孩放着光；一圈光环，一团光轮，罩着那婴孩发亮！母亲睡了，放光的婴孩睡了，白须老者睡了……而伟大的奈斯在星夜里守护着他们的睡眠！那时，哦雅赫维，我知道我亲眼见了你的儿子；这幸福便是我最后的智慧。从那以后我再无所知，哦雅赫维，当受赞美！从那以后我再没发现过什么奥秘！从那以后，约瑟的知识在我里面死了，安城祭司们的知识也死了！因为我看见了雅赫维的儿子，就在那儿，就在奈斯的怀抱里……从那以后，我眼中便只剩那异象！我将带着那放光婴孩的异象瞑目而死！”
 
 ===Original===
 The prophet’s loud, booming voice had risen to a cry of joy; and Caleb repeated to Lucius, in a whisper:
@@ -3876,15 +3950,16 @@ But Thrasyllus, on the other side, whispered:
 “Which new God?” asked Lucius.
 
 ===Chinese===
+
 先知洪亮的声音已高扬成一声欢呼；卡莱布悄悄对卢基乌斯重复道：
 
-「您瞧，大人，他疯了。」
+“您瞧，大人，他疯了。”
 
 可在另一边，特拉叙卢斯悄声道：
 
-「他没有疯，卢基乌斯。……他是先见。……他看见过了。……他也许看见了那位新神——众女先知都在说着的那位。……」
+“他没有疯，卢基乌斯。……他是先见。……他看见过了。……他也许看见了那位新神——众女先知都在说着的那位。……”
 
-「哪位新神？」卢基乌斯问。
+“哪位新神？”卢基乌斯问。
 
 ===Original===
 “I don’t know His name,” said Thrasyllus.
@@ -3896,11 +3971,12 @@ But Uncle Catullus spoke:
 And Uncle Catullus called his guards and drivers and bade them make his camel kneel down for him.
 
 ===Chinese===
-「我不知道他的名字。」特拉叙卢斯说。
+
+“我不知道他的名字。”特拉叙卢斯说。
 
 卡图卢斯叔父开口了：
 
-「我亲爱的侄儿，这个巨人怪物，在这黑地里、在沙漠上、在这尊骇人石像跟前，把我吓坏了。埃及给我的印象太多了。我觉得自己像一块吸饱了水的海绵，印象把我泡透了。埃及会断送我这把老骨头，卢基乌斯，你瞧着吧，一定会的！眼下呢，我提议上我的骆驼。」
+“我亲爱的侄儿，这个巨人怪物，在这黑地里、在沙漠上、在这尊骇人石像跟前，把我吓坏了。埃及给我的印象太多了。我觉得自己像一块吸饱了水的海绵，印象把我泡透了。埃及会断送我这把老骨头，卢基乌斯，你瞧着吧，一定会的！眼下呢，我提议上我的骆驼。”
 
 于是卡图卢斯叔父唤来护卫和驼夫，叫他们让骆驼为他跪下。
 
@@ -3916,15 +3992,16 @@ But Lucius went to the prophet and drew him aside:
 “I no longer see either the past or the future,” said the seer. “I see nothing but the present. And the present for me is nothing but﻿ ﻿… the radiant Child yonder!”
 
 ===Chinese===
+
 卢基乌斯却走到先知跟前，把他拉到一旁：
 
-「你知道过去吗？」他急切地问。
+“你知道过去吗？”他急切地问。
 
-「过去？」犹太先见应声道，语声游移；他的眼睛仿佛盲了一般。
+“过去？”犹太先见应声道，语声游移；他的眼睛仿佛盲了一般。
 
-「你看得见吗？能不能告诉我，我心想发生过的那件事……是不是确凿无疑是真的？」
+“你看得见吗？能不能告诉我，我心想发生过的那件事……是不是确凿无疑是真的？”
 
-「我看不见过去，也看不见未来了，」先见说。「我只看得见现在。而对我来说，现在无非是……那边那个放光的婴孩！」
+“我看不见过去，也看不见未来了，”先见说。“我只看得见现在。而对我来说，现在无非是……那边那个放光的婴孩！”
 
 ===Original===
 “Who is He?” asked Lucius.
@@ -3938,15 +4015,16 @@ Thrasyllus approached:
 “Let Caleb give the prophet a gold piece,” said Lucius.
 
 ===Chinese===
-「他是谁？」卢基乌斯问。
 
-「我不知道，除非他就是雅赫维的儿子！」先见喊道。「他像亚伯，他像荷鲁斯。可我不知道，除非他就是雅赫维的儿子！」
+“他是谁？”卢基乌斯问。
+
+“我不知道，除非他就是雅赫维的儿子！”先见喊道。“他像亚伯，他像荷鲁斯。可我不知道，除非他就是雅赫维的儿子！”
 
 特拉叙卢斯走近前来：
 
-「卢基乌斯，」他说，「我们走吧。夜深了，护卫们警告过我们，当心野兽和盗匪。」
+“卢基乌斯，”他说，“我们走吧。夜深了，护卫们警告过我们，当心野兽和盗匪。”
 
-「让卡莱布给先知一枚金币。」卢基乌斯说。
+“让卡莱布给先知一枚金币。”卢基乌斯说。
 
 ===Original===
 Caleb produced a stater; but the prophet’s laugh of thunder sent him staggering back:
@@ -3960,11 +4038,12 @@ And, terrified, Caleb slipped back the stater﻿—but into another purse, in wh
 In the light of the stars that twinkled over the sea of sand the travellers rode back to Memphis.
 
 ===Chinese===
+
 卡莱布掏出一枚斯塔特金币；可先知那雷鸣般的笑声吓得他踉跄后退：
 
-「金子！」先知喊道，笑声如雷。「死金子要来何用！我见过活的金子；我见过那婴孩，放光的金子，像太阳本身，亮得像燃烧的荆棘！死金子要来何用！」
+“金子！”先知喊道，笑声如雷。“死金子要来何用！我见过活的金子；我见过那婴孩，放光的金子，像太阳本身，亮得像燃烧的荆棘！死金子要来何用！”
 
-「他疯了！他疯了！」卡莱布喊道。「他连金子都不要！」
+“他疯了！他疯了！”卡莱布喊道。“他连金子都不要！”
 
 卡莱布吓得把斯塔特塞了回去——却塞进了另一只钱袋，他攒私房钱的那只——飞奔向他的骆驼，那骆驼已在沙里跪好了。
 
@@ -4296,19 +4375,18 @@ When Lucius looked up, he was alone with the old high-priest:
 And he bowed his head towards the priest’s open palms.
 
 ===Chinese===
+
 那位住在奈斯（Neith）洞窟里的犹太先知，或许已经见到了新的神、雅赫维（Jahve）之子，一连许多时日头戴光冠。而在这里，在他倾颓圣所的宏阔之中，卢基乌斯目睹的是一位被遗忘之神的黯淡——然而许多世纪以前，马其顿的亚历山大曾穿越旋风与沙暴来寻他。
 
 卢基乌斯抬起头来时，身边只剩老祭司一人：
 
-“神父，”他跪着说，“我想知道真理。我想知道，我相信是真理的东西——那一个又一个神谕启示给我的东西——在朱庇特·阿蒙-拉看来，是否真是真理。”
+“圣父，”他跪着说，“我想知道真理。我想知道，我相信是真理的东西——那一个又一个神谕启示给我的东西——在朱庇特·阿蒙-拉看来，是否真是真理。”
 
 “我的孩子，”祭司说，“真理要经过沉思，经过观想与虔诚的祈祷，经过昼夜与神明相通，才会显现。我愿做你的中介。只要你心怀诚信，你便会知道你想知道的一切。”
 
-“神父，”卢基乌斯说，“我这颗满载忧患、痛苦与疑惑的头颅，就交付在你神圣的手中了。”
+“圣父，”卢基乌斯说，“我这颗满载忧患、痛苦与疑惑的头颅，就交付在你神圣的手中了。”
 
 于是他向祭司摊开的双手俯下了头。
-
----
 
 ===Original===
 He remained five days and nights together with the priest. In the temple, the golden shadows of the day changed into the blue shadows of the night and the glittering of the sun into the flickering of the lamps. There was prayer and fasting and the touch of soul to soul.
@@ -4438,9 +4516,10 @@ The old man started. And he whispered:
 “That Carus stole Ilia from me.”
 
 ===Chinese===
+
 卢基乌斯温文地微笑：
 
-“那个词，”他说，“幸福的秘密……特拉叙卢斯，幸福难道不是头脑的一种幻觉？幸福难道不在于虔诚地把自己交付给命运，而那个秘密的词，不正是那句傲然的『做自己的神』吗？”
+“那个词，”他说，“幸福的秘密……特拉叙卢斯，幸福难道不是头脑的一种幻觉？幸福难道不在于虔诚地把自己交付给命运，而那个秘密的词，不正是那句傲然的‘做自己的神’吗？”
 
 老人一震。他低声道：
 
@@ -4468,11 +4547,12 @@ The old man started violently:
 “They are no longer in me. I no longer have any grief, no longer any sorrow. I am a god unto myself.”
 
 ===Chinese===
+
 老人猛地一震：
 
 “你知道了？”他失声道，“你知道了？是*谁*告诉你的？是*谁*泄露了这秘密？”
 
-“是我自己灵魂里的那个声音，是神谕使它对我开口。是我自己翻来覆去的思绪，是神谕引导了它们。从拉科提斯的女巫赫罗菲拉（Herophila）——她不过是猜中了我自己的心思——直到阿蒙-拉那位待我如父亲的老大祭司……他对我说出了那个词：『做自己的神！』”
+“是我自己灵魂里的那个声音，是神谕使它对我开口。是我自己翻来覆去的思绪，是神谕引导了它们。从拉科提斯的女巫赫罗菲拉（Herophila）——她不过是猜中了我自己的心思——直到阿蒙-拉那位待我如父亲的老大祭司……他对我说出了那个词：‘做自己的神！’”
 
 “就像内穆-法（Nemu-Pha）当年在塞易斯对我说的那样。我为它付了黄金。”
 
@@ -4510,7 +4590,8 @@ In the night there sounded the high, rising tones of a harp, followed by Cora’
 After the abundant dews of the night came the delight of the cool-warm summer day. The clustering trees now pressed their way forward more richly and luxuriously along the banks of the Nile. Here, on the Libyan side, lay the town of Acanthus, with its temple of Osiris in a spreading wood of Theban acanthus-trees, of which the natives tap the fragrant gums. Next, on the Arabian bank, came Aphroditopolis, the second town of the name, with the temple of the White Cow; and then the travellers reached the Heracleotic nome, a big island in the Nile, from which a canal cuts through the Arsinoic nome, the most fertile in the whole country. Here and here alone the olive-tree flourished in dense, silvery woods; but here also there twisted and twined, in close festoons, the vine-branches, on which the grapes were beginning to swell; here the fruit-trees bent under their heavy load and the orchards stretched; here the sickles of the husbandmen waved through the abundant ears of corn. Here the fat soil yielded wealth and prosperity; here the innumerable sheep spread in a wave of wool over the hills, like a shadowy white sea. Here, between margins of sands, Lake Moeris stretched exquisite and crystal blue to the horizon, as it were a freshwater inland sea. In earlier ages, the ocean must have extended to those margins and stolen the whole northern land of Lower Egypt, that gift of the Nile, as Herodotus had called it long ago. Here the double lotus-flowers were trained to blossom in the waters; and here the sacred scarabs were bred and worshipped upon the white flowers.
 
 ===Chinese===
-夜里落过丰沛的露水，随之而来的是凉爽与温暖交织的夏日白昼的愉悦。沿尼罗河两岸，成簇的树木如今愈发丰茂繁密地探出身来。这一边，在利比亚一侧，坐落着阿坎图斯城（Acanthus），城里有一座俄西里斯神庙，藏身于一片底比斯莨苕树的广阔树林中，土人从那些树上割取芬芳的树胶。接着，在阿拉伯一侧的河岸，是阿佛洛狄忒城（Aphroditopolis）——同名的第二座——有白母牛神庙；随后旅行者们抵达赫拉克勒奥提斯诺姆（nome，古埃及的州），尼罗河中的一座大岛，一条运河由此切开阿尔西诺伊诺姆——全国最肥沃的地方。唯有在这里，橄榄树成林成片地繁茂，闪着银光；也唯有在这里，藤蔓的枝条紧密地盘绕垂缀，葡萄正在膨胀；这里果树被沉甸甸的果实压弯了腰，果园绵延伸展；这里农夫的镰刀在丰硕的麦穗间挥动。这里膏腴的土地出产富足与兴旺；这里数不清的绵羊如一波羊毛漫过丘陵，像一片朦胧的白海。这里，在沙岸之间，莫伊利斯湖（Lake Moeris）晶莹湛蓝，一直铺展到天边，宛如一片淡水的内海。在更古老的年代，大洋必定曾延伸到那些沙岸，吞没整个下埃及的北疆——那件尼罗河的赠礼，很久以前希罗多德便这样称呼它。这里，双色的莲花被驯养得在水中绽放；这里，圣甲虫被饲养供奉在白色的花朵上。
+
+夜里落过丰沛的露水，随之而来的是凉爽与温暖交织的夏日白昼的愉悦。沿尼罗河两岸，成簇的树木如今愈发丰茂繁密地探出身来。这一边，在利比亚一侧，坐落着阿坎图斯城（Acanthus），城里有一座俄西里斯神庙，藏身于一片底比斯莨苕树的广阔树林中，土人从那些树上割取芬芳的树胶。接着，在阿拉伯一侧的河岸，是阿佛洛狄忒城（Aphroditopolis）——同名的第二座——有白母牛神庙；随后旅行者们抵达赫拉克勒奥提斯诺姆（nome，古埃及的州），尼罗河中的一座大岛，一条运河由此切开阿尔西诺伊诺姆——全国最肥沃的地方。唯有在这里，橄榄树成林成片地繁茂，闪着银光；也唯有在这里，藤蔓的枝条紧密地盘绕垂缀，葡萄正在膨胀；这里果树被沉甸甸的果实压弯了腰，果园绵延伸展；这里农夫的镰刀在丰硕的麦穗间挥动。这里膏腴的土地出产富足与兴旺；这里数不清的绵羊如一波羊毛漫过丘陵，像一片朦胧的白海。这里，在沙岸之间，莫伊利斯湖（Lake Moeris）晶莹湛蓝，一直铺展到天边，宛如一片淡水的内海。在更古老的年代，大洋必定曾延伸到那些沙岸，吞没整个下埃及的北疆——那件尼罗河的赠礼，很久以前希罗多德便这样称呼它。这里，重瓣莲花被驯养得在水中绽放；这里，圣甲虫被饲养供奉在白色的花朵上。
 
 ===Original===
 Lucius would wander alone of a morning, strolling along the banks of the lake. It was so strangely calm here and so divinely beautiful; and a heaven-sent consolation filled the air. These were the regions blest by the gods; and it pleased Lucius to linger here. The thalamegus lay moored under acanthus-trees; the flowering reeds shot up to a man’s height around her. And every afternoon, at sunset, Lucius, sometimes accompanied by Thrasyllus, sometimes alone, walked to the labyrinth.
@@ -4628,7 +4709,8 @@ The travellers stood in silence before the statue in the moonlight; and even Unc
 And, motionless and now silent, the blind colossus stared towards the sun, which was rising out of a sea of rosy beams and gold-dust cloud.
 
 ===Chinese===
-这里也立着一座整石雕成的门农巨像。接着，相连的是凿在岩壁里的四十座王陵。在这座连一具木乃伊也不剩的泰坦废墟前，旅行者们在月夜里看见两尊并坐的巨像，它们本身也是整块巨石雕成的；但其中一尊躯干已经折断——被什么力量折断的呢？——倒在高草丛中；另一尊仍旧朝着东方凝望，作祭司式的端坐之姿，长长的手安放在膝上，普申特双冠（pschent）戴在阔大、出神的头颅上，那双巨大、凝望而无视的眼睛，珐琅和宝石的瞳仁早已失去。
+
+这里也立着一座整石筑成的门农神庙。接着，相连的是凿在岩壁里的四十座王陵。在这座连一具木乃伊也不剩的泰坦废墟前，旅行者们在月夜里看见两尊并坐的巨像，它们本身也是整块巨石雕成的；但其中一尊躯干已经折断——被什么力量折断的呢？——倒在高草丛中；另一尊仍旧朝着东方凝望，作祭司式的端坐之姿，长长的手安放在膝上，普申特双冠（pschent）戴在阔大、出神的头颅上，那双巨大、凝望而无视的眼睛，珐琅和宝石的瞳仁早已失去。
 
 旅行者们默默立在月光下的神像前；连卡图卢斯叔父也忍住没有说笑。这个地方的氛围由闪烁的神性织成。月亮正在残缺，朝霞正染成玫瑰红。仿佛用人的嗓音，神像里发出一个孤音。那音符清朗地响起，近乎哀婉；它展开成一个男子高亢嗓音的洪响，涨成一种骇人地近乎人性的、几乎神性的东西，随即戛然而止，断得干脆。在不定的天光里，他们全都听见了：卢基乌斯、特拉叙卢斯、卡图卢斯、卡莱布、科拉，还有随行的所有男女奴隶。卡莱布脸色煞白，一遍又一遍把嘴唇贴在他的护符上。
 
@@ -4708,9 +4790,10 @@ From Syene to Philae the journey was done in carts. There was an end to any luxu
 “Herodotus tells us,” said Thrasyllus, “that the mysterious sources of the Nile ought to be here, near Syene and Elephantina, and that the canal which leads to them is an abyss and a bottomless sea! But Herodotus often tells us fairytales! For observe, the abyss, the bottomless sea, is covered all over with islands; and they are inhabited; and the sources of the Nile are certainly not here!”
 
 ===Chinese===
+
 在叙埃涅，旅行者们见到了最后的罗马士兵：埃及边陲的这一处，常年驻扎着三个步兵队。厄勒凡廷（Elephantina）有那小瀑布，在河中央，越过岩石的台阶跌落；台阶的水面平滑，水先是急速前射，接着轰鸣着、哗啦着，越过一道石垒，一头扎进深处。旅行者们看见船夫们从菲莱驾着轻舟溯流而上，然后连人带船，随着湍急喧腾的水流射过台阶，跃过石壁，欢叫着一滑而下，坠入瀑布的深处；这运动看上去那样安全，于是先是卡莱布，接着卢基乌斯，最后连科拉也捆进一艘小划子里冲了激流，跃过石壁，滑下了瀑布。
 
-从叙埃涅到菲莱，路要坐车走。奢华的享受就此到头；道路在一片平坦的旷野里绵延数百斯塔迪亚，路边立着一块块奇形怪状的巨岩，像希腊城里一尊尊赫尔墨斯神像。它们浑圆如柱，像打磨过的黑石头，三块相叠，从大到小。旅行者们被摆渡到岛上，乘的是板条和柳条扎的筏子，湖水漫过他们的脚背。
+从叙埃涅到菲莱，路要坐车走。奢华的享受就此到头；道路在一片平坦的旷野里绵延数百斯塔迪亚，路边立着一块块奇形怪状的巨岩，像希腊城里一尊尊赫尔墨斯神像。它们浑圆如柱，像打磨过的黑石头，三块相叠，从大到小。旅行者们被摆渡到岛上，乘的是板条和柳条扎的筏子，河水漫过他们的脚背。
 
 “希罗多德告诉我们，”特拉叙卢斯说，“尼罗河神秘的源头应该就在这里，在叙埃涅和厄勒凡廷附近，通往源头的那条水道是一道深渊、一片无底的海！可希罗多德常常给我们讲童话！你看，那深渊、那无底的海，满布着岛屿；岛上有人居住；尼罗河的源头肯定不在这里！”
 
@@ -5026,7 +5109,8 @@ But what was the anxiety that covered the faces of all on board, who were now pr
 And he led his uncle into the diversorium; and his uncle was now weeping; and his slaves unpinned his travelling-veil for him and relieved him of his travelling-cloak; and Vettius and Rufus also looked so strange and so gloomy and solemn; and it was as though the air were filled with dread.
 
 ===Chinese===
-可船上众人脸上笼罩的焦虑是怎么回事？他们此刻正准备踏过跳板走上码头。卡图卢斯叔父为什么高举双手、连连摇头，旅行面纱把他围裹得那样滑稽？维提乌斯和鲁弗斯在指手划脚地说些什么？他们为什么都板着那样尴尬的脸上了岸？
+
+可船上众人脸上笼罩的焦虑是怎么回事？他们此刻正准备踏过跳板走上码头。卡图卢斯叔父为什么高举双手、连连摇头，旅行面纱把他围裹得那样滑稽？维提乌斯和鲁弗斯在指手画脚地说些什么？他们为什么都板着那样尴尬的脸上了岸？
 
 “哎呀，卢基乌斯，”卡图卢斯叔父拥抱着他说，“你气色好极了，我亲爱的伙计，好极了，晒得黑红黑红的，活像个宁录（Nimrod）；你的手臂摸着结实，你眼睛发亮，嘴角含着快活的笑，和我们离开巴伊亚时那副模样判若两人。……啊，我亲爱的、亲爱的卢基乌斯！命运女神是瞎子，天道是谜语，我们这些可怜的凡人是残酷诸神的玩物；我们在欢天喜地之中，永远不知道头顶上悬着什么……尤其是在旅途上，亲爱的孩子：我亲爱的孩子，*尤其*是在旅途上！”
 
@@ -5328,6 +5412,7 @@ Uncle Catullus remained on board of her. He did not wish to be a burden on his p
 “Dear Cora, just as you were going to call me uncle, we part and perhaps forever. Ah, Egypt is the death of me! Egypt will irrevocably be the death of me! For I can never go back to Rome, poor old exile that I am, because Tiberius﻿—may he die a thousand deaths!﻿—would rob me of my few pence even as he has robbed Lucius of his treasures.﻿ ﻿…”
 
 ===Chinese===
+
 卢基乌斯回答，倘若那客舱合妻子和父亲用，他和小奴隶就在半甲板或货舱里凑合；他招手让家人上船，付了船钱。
 
 因为卡莱布已按四列桨船的身价预支给他一笔可观的钱，充作旅途的眼前之需；卡莱布自己也带着一大队随从，动身回他亲爱的萨巴去了——一来他要在幸福阿拉伯的享乐里忘掉他的相思病，二来要赶紧动手，在都城马里亚巴（Mariaba）把卢基乌斯的许多奴隶、珠宝、饰物和家具先卖掉一批，因为这事办得越快越稳妥。至于那艘大船本身，出手就够难的了。
@@ -5335,8 +5420,6 @@ Uncle Catullus remained on board of her. He did not wish to be a burden on his p
 卡图卢斯叔父留在船上。他不愿拖累他可怜的侄儿卢基乌斯；他早有打算，卢基乌斯指缝间偶然漏下的一枚又一枚金币，替他攒下了一小笔本钱；等船卖掉之后，他就搭船去亚历山大里亚，在那座烹调第一的城市里，在赫尔墨斯之家的一间小套间里安度晚年。于是他含泪辞别了卢基乌斯、特拉叙卢斯和科拉，对她说道：
 
 “亲爱的科拉，你刚要叫我叔父，我们却要分别了，兴许是永别。啊，埃及要了我的命！埃及铁定要我的命！因为我这个可怜的老流亡者，是永远回不了罗马了；提比略——叫他死上一千回吧！——抢走了卢基乌斯的珍宝，连我这几个铜板也要抢的。……”
-
----
 
 ===Original===
 The merchant trireme glided away over a smooth sea; and the travellers on the deck waved farewell to Uncle Catullus, who stood on the prow and waved back. It was a leave-taking for good. And the master asked, inquisitively:
@@ -5376,9 +5459,10 @@ Caleb of Mariaba (Saba), joint proprietor of the Great Diversorium, the Hermes H
 My ever noble Lord, greeting!
 
 ===Chinese===
-马里亚巴（萨巴）的卡莱布，亚历山大里亚卡诺皮斯门（Canopian Gate）附近大客栈「赫尔墨斯之家」的合伙人，致科斯的雕塑匠、永远尊贵的普布利乌斯·卢基乌斯·萨比努斯老爷。
 
-「书于亚历山大里亚，仁慈的提比略·奥古斯都陛下圣明御宇第九年，帕科提月（Pacothi）十四日第二个时辰。
+马里亚巴（萨巴）的卡莱布，亚历山大里亚卡诺皮斯门（Canopian Gate）附近大客栈“赫尔墨斯之家”的合伙人，致科斯的雕塑匠、永远尊贵的普布利乌斯·卢基乌斯·萨比努斯老爷。
+
+“书于亚历山大里亚，仁慈的提比略·奥古斯都陛下圣明御宇第九年，帕科提月（Pacothi）十四日第二个时辰。
 
 永远尊贵的老爷，敬颂台安！
 
@@ -5388,9 +5472,10 @@ My ever noble Lord, greeting!
 “Whereas I, Caleb of Mariaba, acting and appearing on my own behalf, as actual owner of the noble quadrireme *Aphrodite*, have been able to sell this magnificent pleasure-ship to the noble Lord Baabab, a Persian satrap, residing at Susa;
 
 ===Chinese===
-「马里亚巴的卡莱布幸甚，谨借本函——托付予亚历山大里亚人亚历山德罗斯（Alexandros），商用三列桨船「贝雷尼基」号（Berenice）的船长——奉告老爷：我侥幸撞了大运，已将那艘珍贵的四列桨船、老爷旧日的产业——游乐船「阿佛洛狄忒」号（Aphrodite）——成功脱手；该船系在迪雷角、塞索斯特里斯石柱旁，当着见证人（自由民）的面转到我名下，6……今在阿尔西诺伊售出——在过尼科运河之前（过运河恐怕会招致法律上的异议），售价（依小人——您最恭顺卑微的仆人、朋友、向导与围猎伙伴——就各方面情形之见）极为有利，扣除我的佣金及各项花销之后，为 900,000（即九十万）塞斯特斯（sesterce），按罗马币值计；计开：尊贵的四列桨游船「阿佛洛狄忒」号连同三百名桨手（奴隶）；计开：一切必要而最完备的船具；计开：贵重的家具、地毯、银器和艺术珍藏——这些若能分开出售，本可卖得大钱，而不致有被以仁慈的提比略·奥古斯都陛下名义查抄之虞；但在前述情形下分开出售，势必滋生无数弊端；
 
-「而小人，马里亚巴的卡莱布，以尊贵四列桨游船「阿佛洛狄忒」号实际主人之身份，以本人名义行事出面，已将这艘壮丽的游乐船售与尊贵的巴阿巴布老爷——一位驻节苏萨（Susa）的波斯总督；
+“马里亚巴的卡莱布幸甚，谨借本函——托付予亚历山大里亚人亚历山德罗斯（Alexandros），商用三列桨船‘贝雷尼基’号（Berenice）的船长——奉告老爷：我侥幸撞了大运，已将那艘珍贵的四列桨船、老爷旧日的产业——游乐船‘阿佛洛狄忒’号（Aphrodite）——成功脱手；该船系在迪雷角、塞索斯特里斯石柱旁，当着见证人（自由民）的面转到我名下，6……今在阿尔西诺伊售出——在过尼科运河之前（过运河恐怕会招致法律上的异议），售价（依小人——您最恭顺卑微的仆人、朋友、向导与围猎伙伴——就各方面情形之见）极为有利，扣除我的佣金及各项花销之后，为 900,000（即九十万）塞斯特斯（sesterce），按罗马币值计；计开：尊贵的四列桨游船‘阿佛洛狄忒’号连同三百名桨手（奴隶）；计开：一切必要而最完备的船具；计开：贵重的家具、地毯、银器和艺术珍藏——这些若能分开出售，本可卖得大钱，而不致有被以仁慈的提比略·奥古斯都陛下名义查抄之虞；但在前述情形下分开出售，势必滋生无数弊端；
+
+“而小人，马里亚巴的卡莱布，以尊贵四列桨游船‘阿佛洛狄忒’号实际主人之身份，以本人名义行事出面，已将这艘壮丽的游乐船售与尊贵的巴阿巴布老爷——一位驻节苏萨（Susa）的波斯总督；
 
 ===Original===
 “Wishing, my noble Lord Lucius, companion of the chase and friend, to act to your ever noble advantage, I propose, in order to reduce to a minimum all risks of shipwreck and piracy and other fatal accidents (such as a jealous fate keeps ever hanging over the heads of us poor mortals), to remit to you at frequent intervals, by the intermediary of a master of merchant-vessels, one trusted by all and personally known to myself and sailing to and fro between Alexandria and the Archipelago, a small sum in gold coin or bar, with account and settlement, so that you, my noble lord, may at the earliest moment possess your whole capital in your own hands.
@@ -5398,9 +5483,10 @@ My ever noble Lord, greeting!
 “And I also send you, in memory of your most beautiful ship, a few pieces of furniture and valuables (withheld and smuggled away), including two bronze bedsteads, a citron-wood table, a Babylonian carpet, some Ethiopian ostrich-feather coverings, the silver statue of Aphrodite, patroness of your ship, and a few minor trifles of taste and convenience.
 
 ===Chinese===
-「区区愿为永远尊贵的卢基乌斯老爷、围猎的伙伴与朋友，谋永远的尊贵利益；为将沉船、海盗及其他致命横祸（妒忌的命运始终悬在我们可怜凡人头顶的那些祸事）的风险减至最小，我提议经由一位商船船长——众望所孚、与我素识、常年在亚历山大里亚与群岛海（Archipelago）之间往来——不时向您汇寄小额的金币或金条，随附账目与结单，以便老爷您尽早将全部本钱握在自己手中。
 
-「为纪念您那艘最美的船，我另奉上几件家具与珍物（私自留下、偷运出来的），计有：青铜床两张、香橼木桌一张、巴比伦地毯一条、埃塞俄比亚鸵毛被数床、贵船守护神阿佛洛狄忒的银像一尊，另有若干雅致实用的小玩意儿。
+“区区愿为永远尊贵的卢基乌斯老爷、围猎的伙伴与朋友，谋永远的尊贵利益；为将沉船、海盗及其他致命横祸（妒忌的命运始终悬在我们可怜凡人头顶的那些祸事）的风险减至最小，我提议经由一位商船船长——众望所孚、与我素识、常年在亚历山大里亚与群岛海（Archipelago）之间往来——不时向您汇寄小额的金币或金条，随附账目与结单，以便老爷您尽早将全部本钱握在自己手中。
+
+“为纪念您那艘最美的船，我另奉上几件家具与珍物（私自留下、偷运出来的），计有：青铜床两张、香橼木桌一张、巴比伦地毯一条、埃塞俄比亚鸵毛被数床、贵船守护神阿佛洛狄忒的银像一尊，另有若干雅致实用的小玩意儿。
 
 ===Original===
 “I take advantage of the opportunity, my noble lord, dear friend and stout companion of the chase, to tell you that at Mariaba, during a temporary stay in my beloved country, Sabaea, I bought myself a most beautiful slave, a Greek like Cora and excelling in many gifts, which slave, in order to bind her with greater certainty to my affection, I set free at Mariaba, leaving her, however, as my wife in my house in that city, where I hope one day, after achieving my fortune, to enjoy a life of bliss, fearing lest my brother Ghizla might allow his rights on her to prevail (according to the manners of our country) and hoping to visit her each time that my conduct of noble lords shall bring me to the pillars of Sesostris, from which my beloved country is easily reached.
@@ -5410,17 +5496,19 @@ My ever noble Lord, greeting!
 “Your ever most obedient, humble servant and guide and friend and companion of the chase, 
 
 ===Chinese===
-「趁此机会，我尊贵的老爷、亲爱的朋友与围猎的可靠伙伴，不妨奉告：在马里亚巴——在我亲爱的祖国萨巴小住期间——我为自己买下了一名极美的女奴，一个像科拉一样的希腊女子，多才多艺；为使她更牢地系于我的情爱，我已在马里巴给她自由，但仍留她作我妻室，住在我在那座城里的宅中；我指望有朝一日发了财，在那里享尽幸福；只怕我的兄弟吉兹拉会依我们国俗，主张他对她的权利；并指望每次率领贵主们到塞索斯特里斯石柱时——从那里去我亲爱的祖国甚是便易——都能去探望她。
 
-「祝愿我尊贵的老爷、朋友兼围猎伙伴：愿诸神降福于您的宅邸、您的新事业和您的家人、您的妻子和您的仆人们——贤明的特拉叙卢斯与忠实的塔拉尔——并愿您时来运转、否极泰来；小人谨以极度的谦卑与友谊，一手抚胸、一手抚唇，向老爷深深一躬。
+“趁此机会，我尊贵的老爷、亲爱的朋友与围猎的可靠伙伴，不妨奉告：在马里亚巴——在我亲爱的祖国萨巴小住期间——我为自己买下了一名极美的女奴，一个像科拉一样的希腊女子，多才多艺；为使她更牢地系于我的情爱，我已在马里亚巴给她自由，但仍留她作我妻室，住在我在那座城里的宅中；我指望有朝一日发了财，在那里享尽幸福；只怕我的兄弟吉兹拉会依我们国俗，主张他对她的权利；并指望每次率领贵主们到塞索斯特里斯石柱时——从那里去我亲爱的祖国甚是便易——都能去探望她。
 
-「您永远最恭顺、最卑微的仆人、向导、朋友兼围猎伙伴，
+“祝愿我尊贵的老爷、朋友兼围猎伙伴：愿诸神降福于您的宅邸、您的新事业和您的家人、您的妻子和您的仆人们——贤明的特拉叙卢斯与忠实的塔拉尔——并愿您时来运转、否极泰来；小人谨以极度的谦卑与友谊，一手抚胸、一手抚唇，向老爷深深一躬。
+
+“您永远最恭顺、最卑微的仆人、向导、朋友兼围猎伙伴，
 
 ===Original===
  “**Caleb of Mariaba (Saba)**, joint proprietor of the Great Diversorium, the Hermes House, at Alexandria, near the Canopian Gate.”
 
 ===Chinese===
-「**马里亚巴（萨巴）的卡莱布**，亚历山大里亚卡诺皮斯门附近大客栈「赫尔墨斯之家」的合伙人。」
+
+“**马里亚巴（萨巴）的卡莱布**，亚历山大里亚卡诺皮斯门附近大客栈‘赫尔墨斯之家’的合伙人。”
 
 ## Endnotes / 译注
 

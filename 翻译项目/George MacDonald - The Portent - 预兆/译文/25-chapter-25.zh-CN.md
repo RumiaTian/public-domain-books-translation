@@ -38,9 +38,10 @@ She ceased singing. Still she did not enter. I went into the closet, and found t
 She had a book in her hand. I hailed this as another sign that her waking and sleeping thoughts bordered on each other; for she must have taken the book during her somnambulic condition. I did as she desired. She seemed to know nothing till I told her. But the moment I told her anything, she knew it perfectly. Before she left me that night she was reading tolerably, with many pauses of laughter that she should ever have forgotten how. The moment she shared the light of my mind, all was plain; where that had not shone, all was dark. The fact was, she was living still in the shadow of that shock which her nervous constitution had received from our discovery and my ejection.
 
 ===Chinese===
+
 她止了歌声。却仍没有进来。我走进那间小室，发现那扇门是闩着的。我把它打开后，她便像往常一样走了进来；待她清醒过来，气色似乎比先前更好了。
 
-"邓肯，"她说，"我不知道是怎么回事，可我想我必定是把从前所学的一切都忘光了。我觉得好像真是这样。我想我连字都不会认了。你愿意教我认字吗？"
+“邓肯，”她说，“我不知道是怎么回事，可我想我必定是把从前所学的一切都忘光了。我觉得好像真是这样。我想我连字都不会认了。你愿意教我认字吗？”
 
 她手里拿着一本书。我把这看作又一个征兆，表明她清醒与睡梦中的思绪已彼此接壤；因为这书必是她在梦游的状态下拿起的。我依她所求，教起她来。在我告诉她之前，她似乎什么都不知道；可我一经告诉她，她便立刻了然于心。那天夜里她离开我之前，已经读得相当不错了，其间屡屡停下来发笑，笑自己竟会把读书这事给忘了。一旦她分享到我心智的光芒，一切便豁然开朗；那光芒未曾照耀之处，尽是黑暗。究其实，她仍活在一场震荡的阴影之下——那次我们的事被人发现、我又被逐出，重重地冲击了她那敏感的神经。
 
@@ -66,25 +67,26 @@ She looked vexed, but tried to smile.
 "Then don't talk nonsense," she rejoined coaxingly, "about my being frightened to see you."
 
 ===Chinese===
+
 她临走时，我说：
 
-"明天日落时，你会到那间闹鬼的屋子里去吗，爱丽丝？"
+“明天日落时，你会到那间幽灵之室去吗，爱丽丝？”
 
-"我当然会去，"她答道。
+“我当然会去，”她答道。
 
-"那你在那里就能见到我了，"我接着说——"前提是，你觉得不会被别人撞见。"
+“那你在那里就能见到我了，”我接着说——“前提是，你觉得不会被别人撞见。”
 
-"一点儿也不必担心，"她答道。"没有人会跟我到那儿去；连布莱克斯利太太都不会，那好人儿！他们都还像往常一样害怕呢。"
+“一点儿也不必担心，”她答道。“没有人会跟我到那儿去；连布莱克斯利太太都不会，那好人儿！他们都还像往常一样害怕呢。”
 
-"那你见到我在那里，不会害怕吧？"
+“那你见到我在那里，不会害怕吧？”
 
-"害怕？不会。怎么？噢！你也觉得我古怪，是不是？"
+“害怕？不会。怎么？噢！你也觉得我古怪，是不是？”
 
 她面露愠色，却还是勉强笑了笑。
 
-"我？我敢把性命托付给你，"我说。"不过这算不得什么——我敢把灵魂也托付给你，不管那意味着什么，爱丽丝。"
+“我？我敢把性命托付给你，”我说。“不过这算不得什么——我敢把灵魂也托付给你，不管那意味着什么，爱丽丝。”
 
-"那就别说傻话了，"她柔声哄道，"说什么我见到你会害怕。"
+“那就别说傻话了，”她柔声哄道，“说什么我见到你会害怕。”
 
 ===Original===
 When she had gone, I followed into the old hall, taking my sack with me; for, after having found the door in the closet bolted, I was determined not to spend one night more in my old quarters, and never to allow Lady Alice to go there again, if I could prevent her. And I had good hopes that, if we met in the day, the same consequences would follow as had followed long ago—namely, that she would sleep at night.
@@ -102,9 +104,10 @@ Next morning, having breakfasted from the contents of my bag, I proceeded to mak
 But I found it very difficult to wait for the evening. By the windows of one of the rooms looking westward, I sat watching the down-going of the sun. When he set, my moon would rise. As he touched the horizon, I went the old, well-known way to the haunted chamber. What a night had passed for me since I left Alice in that charmed room! I had a vague feeling, however, notwithstanding the misfortune that had befallen us there, that the old phantoms that haunted it were friendly to Alice and me. But I waited her arrival in fear. Would she come? Would she be as in the night? Or should I find her but half awake to life, and perhaps asleep to me?
 
 ===Chinese===
+
 次日清晨，我从袋中所带的干粮用了早饭，便着手把这处宅子的方位走向等等摸得一清二楚。到傍晚之前，我已把这一切都摸透了。
 
-可我觉得这傍晚简直难等极了。我坐在一间朝西的屋子窗前，望着太阳一点点西沉。待它落下，我的月亮便会升起。当太阳触到地平线的那一刻，我便沿着那条熟悉的旧路，朝那间闹鬼的屋子走去。自从我在那间如有魔力般的屋子里与爱丽丝分别以来，于我已度过了怎样漫长的一夜啊！然而我有一种隐隐的感觉：尽管我们曾在那里遭遇不幸，那屋中所盘踞的旧日幽灵，对爱丽丝和我却是怀着善意的。但我仍心怀恐惧地等候她的到来。她会来吗？她会和夜里一样吗？还是我会见着她只是半醒着面对人生，而对我却仿佛沉睡？
+可我觉得这傍晚简直难等极了。我坐在一间朝西的屋子窗前，望着太阳一点点西沉。待它落下，我的月亮便会升起。当太阳触到地平线的那一刻，我便沿着那条熟悉的旧路，朝那间幽灵之室走去。自从我在那间如有魔力般的屋子里与爱丽丝分别以来，于我已度过了怎样漫长的一夜啊！然而我有一种隐隐的感觉：尽管我们曾在那里遭遇不幸，那屋中所盘踞的旧日幽灵，对爱丽丝和我却是怀着善意的。但我仍心怀恐惧地等候她的到来。她会来吗？她会和夜里一样吗？还是我会见着她只是半醒着面对人生，而对我却仿佛沉睡？
 
 ===Original===
 One moment longer, and a light hand was laid on the door. It opened gently, and Alice, entering, flitted across the room straight to my arms. How beautiful she was! her old-fashioned dress bringing her into harmony with the room and its old consecrated twilight! For this room looked eastward, and there was only twilight here. She brought me some water, at my request; and then we read, and laughed over our reading. Every moment she not only knew something fresh, but knew that she had known it before. The dust of the years had to be swept away; but it was only dust, and flew at a breath. The light soon failed us in that dusky chamber; and we sat and whispered, till only when we kissed could we see each other's eyes. At length Lady Alice said:
@@ -120,11 +123,12 @@ One moment longer, and a light hand was laid on the door. It opened gently, and 
 "Very well, I will."
 
 ===Chinese===
-"他们在找我了；我最好走吧。夜里我还要来吗？"
 
-"不必，"我答道。"睡吧，别再走动了。"
+“他们在找我了；我最好走吧。夜里我还要来吗？”
 
-"好的，我会的。"
+“不必，”我答道。“睡吧，别再走动了。”
+
+“好的，我会的。”
 
 ===Original===
 She went, and I returned to my den. There I lay and thought. Had she ever been insane at all? I doubted it. A kind of mental sleep or stupor had come upon her—nothing more. True it might be allied to madness; but is there a strong emotion that man or woman experiences that is not *allied* to madness? Still her mind was not clear enough to reflect the past. But if she never recalled that entirely, not the less were her love and tenderness—all womanliness—entire in her.

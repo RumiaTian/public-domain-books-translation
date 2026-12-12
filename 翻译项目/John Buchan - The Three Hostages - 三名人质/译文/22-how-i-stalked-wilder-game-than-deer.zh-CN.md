@@ -36,7 +36,7 @@ It was easier said than done, for there were the hinds to be circumvented, so we
 We had to make a cautious descent of the hillside in case of deer lying in pockets, for the place was seamed with gullies. Before we were halfway down I got my telescope on one of the lots, and picked out a big stag with a poor head, which clearly wanted shooting. Angus agreed, and we started down a sheltering ravine to get to the burnside. The sight of a quarry made me forget everything else, and for the next hour and a half I hadn’t a thought in the world except how to get within range of that beast. One stalk is very much like another, and I am not going to describe this. The only trouble came from a small stag in our rear, which had come over Clonlet and got the scent of our track on the hill-face. This unsettled him and he went off at a great pace towards the top of the burn. I thought at first that the brute would go up Bheinn Fhada and carry off our lot with him, but he came to a halt, changed his mind, and made for the Haripol march and the col.
 
 ===Chinese===
-我们只得小心翼翼地下山坡，提防有鹿卧在洼地里，因为这地方沟壑纵横。还没下到半坡，我的望远镜就锁定其中一群，挑出一头大公鹿，角相甚劣，明摆着该打。安格斯同意，我们便顺着一条有遮蔽的沟壑往溪边下去。一见了猎物，我便把其余一切忘了个干净，此后一个半钟头里，满脑子只剩一件事：怎样进入那畜生的射程。一次潜猎同另一次大同小异，我不打算细讲。唯一的麻烦来自我们背后的一只小公鹿——它翻过克朗利特，在山坡上嗅到了我们留下的踪迹。这一惊，它便撒开腿朝溪头飞奔而去。我起初还怕这畜生会蹿同比恩法达，把我们要的那群也一并卷走，谁知它跑到半路收住脚，改了主意，直奔哈里波尔的地界和山坳去了。
+我们只得小心翼翼地下山坡，提防有鹿卧在洼地里，因为这地方沟壑纵横。还没下到半坡，我的望远镜就锁定其中一群，挑出一头大公鹿，角相甚劣，明摆着该打。安格斯同意，我们便顺着一条有遮蔽的沟壑往溪边下去。一见了猎物，我便把其余一切忘了个干净，此后一个半钟头里，满脑子只剩一件事：怎样进入那畜生的射程。一次潜猎同另一次大同小异，我不打算细讲。唯一的麻烦来自我们背后的一只小公鹿——它翻过克朗利特，在山坡上嗅到了我们留下的踪迹。这一惊，它便撒开腿朝溪头飞奔而去。我起初还怕这畜生会蹿上比恩法达，把我们要的那群也一并卷走，谁知它跑到半路收住脚，改了主意，直奔哈里波尔的地界和山坳去了。
 
 ===Original===
 After that it was plain sailing. We crawled up the right of the Alt-na-Sidhe, which was first-class cover, and then turned up a tributary gully which came down from Bheinn Fhada. Indeed the whole business was too simple to be of much interest to anyone, except the man with the rifle. When I judged I was about the latitude of my stag, I crept out of the burn and reached a hillock from which I had a good view of him. The head, as I suspected, was poor﻿—only nine points, though the horns were of the rough, thick, old Highland type, but the body was heavy, and he was clearly a back-going beast. After a wait of some twenty minutes he got up and gave me a chance at about two hundred yards, and I dropped him dead with a shot in the neck, which was the only part of him clear.
@@ -242,7 +242,7 @@ With my face in a clump of louse-wort I raked the place with my glass; and to my
 But as I lay there I thought of another plan. Medina, I was pretty certain, would try the corrie first, and would not see the deer till he was well inside it, for they were on a kind of platform which hid them from below. Opposite me across the narrow corrie rose the great black wall of the Pinnacle Ridge, with the wind blowing from me towards it. I remembered a trick which Angus had taught me﻿—how a stalker might have his wind carried against the face of an opposite mountain and then, so to speak, reflected from it and brought back to his own side, so that deer below him would get it and move away from it up *towards him*. If I let my scent be carried to the Pinnacle Ridge and diverted back, it would move the deer on the platform up the corrie towards me. It would be a faint wind, so they would move slowly away from it﻿—no doubt towards a gap under the tower of Sgurr Dearg which led to the little corrie at the head of the Red Burn. We never stalked that corrie, because it was impossible to get a stag out of it without cutting him up, so the place was a kind of sanctuary to which disturbed deer would naturally resort.
 
 ===Chinese===
-可我伏在那里，又想出了另一个主意。我十拿九稳，梅迪纳会先试圈谷，而且不走到谷里相当深的地方发现不了那些鹿，因为鹿站在一种平台上，下方望不见它们。隔着窄窄的圈谷，我对面矗着尖塔岭巨大的黑墙，风正从我这边向它吹。我想起安格斯教过我的一手——潜猎者的气味如何被风送上对面山壁，再好比说从那里折返回他自己这一侧，使得他下方的鹿嗅着气味，便躲开气味*朝他*往上方移动。若我把我的气味送上尖塔岭再折回来，就会把平台上的鹿顺着圈谷朝我这边赶。那将是淡淡的一缕风，所以它们会慢慢地躲——多半是躲向斯古尔迪尔格岩塔下方的一个缺口，那缺口通向红溪源头的小圈谷。那个圈谷我们从不进去潜猎，因为不把公鹿肢解开就根本拖不出来，于是那地方成了一种圣所，受了惊扰的鹿天然要往那里去。
+可我伏在那里，又想出了另一个主意。我十拿九稳，梅迪纳会先试圈谷，而且不走到谷里相当深的地方发现不了那些鹿，因为鹿站在一种平台上，下方望不见它们。隔着窄窄的圈谷，我对面矗着尖塔岭巨大的黑墙，风正从我这边向它吹。我想起安格斯教过我的一手——潜猎者的气味如何被风送上对面山壁，再好比说从那里折返回他自己这一侧，使得他下方的鹿嗅着气味，便躲开气味*朝他*往上方移动。若我把我的气味送上尖塔岭再折回来，就会把平台上的鹿顺着圈谷朝我这边赶。那将是淡淡的一缕风，所以它们会慢慢地躲——多半是躲向斯古尔迪尔格岩塔下方的一个缺口，那缺口通向红溪源头的小圈谷。那个圈谷我们从不进去潜猎，因为不把公鹿肢解开就根本拖不出来，于是那地方成了一种避难所，受了惊扰的鹿天然要往那里去。
 
 ===Original===
 I stood on the skyline, being confident that Medina could not yet be within sight, and let the wind, which was now stronger and nearly due north, ruffle my hair. I did this for about five minutes, and then lay down to watch the result, with my glass on the deer. Presently I saw them become restless, first the hinds and then the small stags lifting their heads and looking towards the Pinnacle Ridge. Soon a little fellow trotted a few yards uphill; then a couple of hinds moved after him; and then by a sudden and simultaneous impulse the whole party began to drift up the corrie. It was a quiet steady advance; they were not scared, only a little doubtful. I saw with satisfaction that their objective seemed to be the gap which led over to the Red Burn.
@@ -570,7 +570,7 @@ The rope was grating on the sharp brink beyond the chimney and might at any mome
 I slipped the belay from the gendarme, and hideously difficult it was. Then I moved farther down to a little platform nearer the chimney. This gave me about six extra yards.
 
 ===Chinese===
-我把保护点从岩塔上卸下来——那活计难得要命。随后我挪到更低处、离烟囱道更近的一个小平台上。这多给了我校六码的绳。
+我把保护点从岩塔上卸下来——那活计难得要命。随后我挪到更低处、离烟囱道更近的一个小平台上。这多给了我约六码的绳。
 
 ===Original===
 “Now,” I cried, when I had let him slip down, “a little to your left. Do you feel the ledge?”
@@ -601,8 +601,6 @@ I still believe that I could have saved him if I had had the use of both my hand
 
 ===Chinese===
 我至今相信，倘若我两只手都使得上，我本可以救他，因为我能引着绳子躲开那道致命的刀刃棱。我知道无望了，可我还是把每一分气力、每一分意志都压进去，想连人带绳把他悠进烟囱道。他一点忙也帮不上——因为我想，我也盼——他已失去了知觉。下一瞬，绳股断了，我仰面跌回，耳中留着一片我求上帝今生今世别再听见的声响——一具躯体从岩到岩闷闷弹落的声响，随后是长长一阵轻软的碎石滚动，像一场雪滑。
-
----
 
 ===Original===
 I managed to crawl the few yards to the anchorage of the gendarme before my senses departed. There in the morning Mary and Angus found me.

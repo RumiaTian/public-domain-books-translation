@@ -8,7 +8,8 @@ The omnibus rolled on. It passed through Piccadilly, full of opulent-looking peo
 Claire hated West Kensington. She hated it with the bitter hate of one who had read society novels, and yearned for Grosvenor Square and butlers and a general atmosphere of soft cushions and pink-shaded lights and maids to do one’s hair. She hated the cheap furniture of the little parlor, the penetrating contralto of the cook singing hymns in the kitchen, and the ubiquitousness of her small brother, who seemed sometimes to her excited imagination to pervade the flat like a species of poison gas. He was only ten, and small for his age, yet he appeared to have the power of being in two rooms at the same time while making a nerve-racking noise in another. After ten years of little Percy’s acquaintance, the only thing which Claire found herself able to detect as a positive merit in him was the fact that he was not twins.
 
 ===Chinese===
-六月的一个晴天，一辆西行的公共汽车上，克莱尔·芬威克（Claire Fenwick）坐着暗暗生气。她气坏了。她不过问了达利什勋爵（Lord Dawlish）一个问题，他凭什么鼻孔朝天，哼出一句“Noblesse oblige”（Noblesse oblige），倒好像她撺掇他去犯什么罪似的？惹火她的正是他说话那股居高临下的做派，仿佛他是哪路高出一等的人物，受着一套她这种人无权领教的章程管束。如今这年头，她出的主意人人都照办，摆出一副惊骇的面孔、念叨一句“Noblesse oblige？”又顶什么用？
+
+六月的一个晴天，一辆西行的公共汽车上，克莱尔·芬威克（Claire Fenwick）坐着暗暗生气。她气坏了。她不过问了达利什勋爵（Lord Dawlish）一个问题，他凭什么鼻孔朝天，哼出一句“Noblesse oblige”，倒好像她撺掇他去犯什么罪似的？惹火她的正是他说话那股居高临下的做派，仿佛他是哪路高出一等的人物，受着一套她这种人无权领教的章程管束。如今这年头，她出的主意人人都照办，摆出一副惊骇的面孔、念叨一句“Noblesse oblige？”又顶什么用？
 
 公共汽车辘辘前行，穿过皮卡迪利（Piccadilly），车上尽是雇得起出租车、置得起私家车的富贵模样的人物。到斯隆街（Sloane Street）街口，它停了老大一会儿，够克莱尔把那一带望不到头的称心宅邸尽收眼底——里头连一套五个房间的公寓都没有。随后车子拐上去往肯辛顿花园（Kensington Gardens）的方向，车轮每转一圈，便离文明更远一分，离伦敦的哈莱姆（Harlem）更近一寸——那是一片片化外的黑暗之域，体体面面的穷人在那里一层压一层地叠居着。
 
@@ -76,13 +77,14 @@ A sigh greeted this remark. This did not mean that it had hurt or displeased Mrs
 “I’m going to hurry,” said Claire, clenching her fists as two simultaneous bursts of song, in different keys and varying tempos, proceeded from the dining room and kitchen. A girl has to be in a sunnier mood than she was to bear up without wincing under the infliction of a duet consisting of “Rock of Ages” and “Waiting for the Robert E. Lee.” Assuredly Claire proposed to hurry. She meant to get her packing done in record time and escape from this place. She went into her bedroom and began to throw things untidily into her trunk. She had put the letter in her pocket against a more favorable time for perusal. A glance had told her that it was from her friend Polly, Countess of Wetherby, that Polly Davis of whom she had spoken to Lord Dawlish. Polly Davis, now married for better or for worse to that curious invertebrate person, Algie Wetherby, was the only real friend Claire had made on the stage. A sort of shivering gentility had kept her aloof from the rest of her fellow workers, but it took more than a shivering gentility to stave off Polly. Besides, Polly was an American, and even when the American girl is vulgar she is so with a difference. Polly had never jarred upon Claire. She was a friendly, kindly, goodhearted creature, with the face and figure of a Greek goddess and the mental outlook of Broadway and Forty-second Street, who had taken a violent fancy to Claire which no haughtiness could have chilled.
 
 ===Chinese===
+
 “你赶哪一班火车？”
 
 “三点一刻那班。”
 
 “那你得赶紧了。”
 
-“我自然会赶紧。”克莱尔说，拳头攥得紧紧的——此刻餐室和厨房正同时爆发出歌声，调门各异，节拍两样。一个姑娘得有比她此刻晴朗得多心绪，才扛得住《万古磐石》（Rock of Ages）与《等待罗伯特·李号》（Waiting for the Robert E. Lee）联袂逼来的二重奏而不皱一皱眉。克莱尔确乎打算抓紧。她要以破纪录的速度收拾停当，逃出这地方。她走进卧室，动手把衣物乱七八糟地往衣箱里扔。那封信她已揣进衣袋，留待更相宜的时候细读。方才一瞥她就认出，信是好友韦瑟比伯爵夫人波莉（Polly, Countess of Wetherby）写来的——正是她对达利什勋爵讲起的那个波莉·戴维斯（Polly Davis）。波莉·戴维斯，如今不论祸福已嫁给了阿尔吉·韦瑟比（Algie Wetherby）那个古怪的软体动物似的人物，是克莱尔在戏行里结下的唯一的真朋友。某种瑟瑟发抖的体面架子原使她同其余同行疏远相隔；可要挡开波莉，光凭这点架子万万不够。何况波莉是美国人，美国姑娘即便俗气，也俗得别具一格。波莉从不叫克莱尔觉得刺耳。她为人友善、厚道、心肠热，有着希腊女神的脸蛋和身段，头脑里装的却是百老汇（Broadway）和四十二街（Forty-second Street）那一套；她一眼看中了克莱尔，任你怎样倨傲也凉不了这份热乎劲儿。
+“我自然会赶紧。”克莱尔说，拳头攥得紧紧的——此刻餐室和厨房正同时爆发出歌声，调门各异，节拍两样。一个姑娘得有比她此刻晴朗得多的心绪，才扛得住《万古磐石》（Rock of Ages）与《等待罗伯特·李号》（Waiting for the Robert E. Lee）联袂逼来的二重奏而不皱一皱眉。克莱尔确乎打算抓紧。她要以破纪录的速度收拾停当，逃出这地方。她走进卧室，动手把衣物乱七八糟地往衣箱里扔。那封信她已揣进衣袋，留待更相宜的时候细读。方才一瞥她就认出，信是好友韦瑟比伯爵夫人波莉（Polly, Countess of Wetherby）写来的——正是她对达利什勋爵讲起的那个波莉·戴维斯（Polly Davis）。波莉·戴维斯，如今不论祸福已嫁给了阿尔吉·韦瑟比（Algie Wetherby）那个古怪的软体动物似的人物，是克莱尔在戏行里结下的唯一的真朋友。某种瑟瑟发抖的体面架子原使她同其余同行疏远相隔；可要挡开波莉，光凭这点架子万万不够。何况波莉是美国人，美国姑娘即便俗气，也俗得别具一格。波莉从不叫克莱尔觉得刺耳。她为人友善、厚道、心肠热，有着希腊女神的脸蛋和身段，头脑里装的却是百老汇（Broadway）和四十二街（Forty-second Street）那一套；她一眼看中了克莱尔，任你怎样倨傲也凉不了这份热乎劲儿。
 
 ===Original===
 Claire had passed through the various stages of intimacy with her, until on the occasion of Polly’s marriage she had acted as her bridesmaid.

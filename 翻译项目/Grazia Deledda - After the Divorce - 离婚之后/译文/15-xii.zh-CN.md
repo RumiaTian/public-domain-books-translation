@@ -58,7 +58,8 @@ A tall, fresh-complexioned youth, with black hair and an aquiline nose, turned a
 Giacobbe worked his way towards the front of the church, pushing in and out among the men, who turned to look at him as he pressed against them. Suddenly a silence fell on the crowd. The men all drew back against the walls, and the women sat down on the floor. In the centre of the church, where a stream of sunshine fell, was a sort of wooden bedstead, painted blue, and watched over by four little pink-cheeked cherubs, whose green, outstretched wings gave them the appearance of four emerald butterflies. On the bed, reposing with closed eyes upon brocade cushions, was a tiny Madonna. She was dressed entirely in white, with rings, necklaces, and earrings of gold﻿—it was the Assumption. The dark, shrewd face of the little priest now appeared above the edge of the pulpit. Giacobbe regarded him fixedly for a moment, and then turned his right ear towards him so as to hear better.
 
 ===Chinese===
-贾科贝在男人们中间挤来挤去，朝教堂前头挪动，人们被他蹭着，都回过头来看他。忽然，人群安静下来。男人们纷纷退到墙边，女人们在地上坐了下来。教堂正中一束阳光斜落的地方，安放着一具蓝色的木床架，由四个红脸颊的小天使守着，他们张开绿色的翅膀，看去像四只翡翠蝴蝶。床上，一尊小小的圣母阖着眼，安卧在锦缎的靠垫上。她通身穿着白衣，戴着金戒指、金项链和金耳坠——这是圣母升天像。
+
+贾科贝在男人们中间挤来挤去，朝教堂前头挪动，人们被他蹭着，都回过头来看他。忽然，人群安静下来。男人们纷纷退到墙边，女人们在地上坐了下来。教堂正中一束阳光斜落的地方，安放着一具蓝色的木床架，由四个红脸颊的小天使守着，他们张开绿色的翅膀，看去像四只翡翠蝴蝶。床上，一尊小小的圣母阖着眼，安卧在锦缎的靠垫上。她通身穿着白衣，戴着金戒指、金项链和金耳坠——这是圣母升天像。小神父那张黝黑精明的脸这时出现在讲道坛边缘之上。贾科贝定睛看了他片刻，随后把右耳转向他，好听得更清楚。
 
 ===Original===
 “People of Orlei, brothers, sisters﻿—” said the priest in a clear, childish treble﻿—“asked to preach you a little sermon on this solemn day﻿—” Giacobbe liked the opening, but finding that he could hear very well without paying strict attention, he turned and began to observe the people, talking all the while to himself, though without losing any of the discourse.
@@ -76,13 +77,15 @@ Giacobbe worked his way towards the front of the church, pushing in and out amon
 “Eh, eh! my sister will die without heirs﻿—God bless her!﻿—there she is, looking like a pink, shiny, little wax doll. Who would ever suppose that she is older than I? She wants me to get a wife. Well, I am perfectly willing, but whom shall I get? I am not so easy to please, and then I’m afraid﻿—I’m afraid﻿—I’m afraid. With this new law﻿—the devil roast all the lawyers﻿—who in the world is one ever to trust? There’s that precious young master of mine; there he is at this very minute, with the stamp of mortal sin on him. What is he doing here? Why don’t they horsewhip him? Why don’t they drive him out like a dog? And his old bird-of-prey mother too? The old jade, there she is! Why don’t they drive both of them out?”
 
 ===Chinese===
-“嗳，嗳！我妹妹到死也不会有后人了——上帝保佑她！——她就在那儿，看上去像一尊粉红发亮的小蜡娃娃。谁想得到她比我还年长呢？她要我娶个媳妇。好啊，我十二分愿意，可娶谁呢？我不是那么容易打发的人，再说我也怕——我怕——我怕。有了这新法律——让魔鬼烤了所有的律师——这世上还能信得过谁？瞧我那位宝贝小东家；这会儿他就在那儿，身上打着死罪的烙印。他上这儿来干什么？为什么不用马鞭抽他？为什么不把他像狗一样撵出去？还有他那猛禽老娘呢？那匹老驽马，她也在这儿！为什么不把娘儿俩一块儿撵出去？”
+
+“嗳，嗳！我姐姐到死也不会有后人了——上帝保佑她！——她就在那儿，看上去像一尊粉红发亮的小蜡娃娃。谁想得到她比我还年长呢？她要我娶个媳妇。好啊，我十二分愿意，可娶谁呢？我不是那么容易打发的人，再说我也怕——我怕——我怕。有了这新法律——让魔鬼烤了所有的律师——这世上还能信得过谁？瞧我那位宝贝小东家；这会儿他就在那儿，身上打着死罪的烙印。他上这儿来干什么？为什么不用马鞭抽他？为什么不把他像狗一样撵出去？还有他那猛禽老娘呢？那匹老驽马，她也在这儿！为什么不把娘儿俩一块儿撵出去？”
 
 ===Original===
 “Ah,” he thought presently, “that is true, though; if they turned everyone out who did wrong, the church would soon be empty. But those two people, I hate them; I’d like to flog them till the blood came. I’m not bad, though; didn’t I stay up at the folds only today, working to repair the damage made by yesterday’s storm? Then, when I came down, there was Giovanna getting dinner all by herself. She was dirty, and ill, and unhappy. No holiday for her! The mother and son go off together, and she, the maid-servant, stays at home and does the work. Well, it serves her right﻿—a bad woman! And yet, I do feel sorry for her sometimes. There, God help me, I do feel sorry for her. When I said something ugly to her just now, she never answered a word. After all, when you come to think of it, she’s the mistress, and I’m the servant. But is it my fault if I can’t help pitching into you sometimes, little spring bird? I can’t bear the sight of you, and all the same I’m sorry for you, and that’s the way it is. Now, we must listen to what the priest has to tell us. He’s just like a sparrow; that’s it, a sparrow singing in its nest.”
 
 ===Chinese===
-“啊，”过了一会儿他又想，“不过这话也在理；要是把做错了事的人统统撵出去，教堂一会儿就空了。可这两个人，我恨他们；我真想把他们抽打到见血。不过我也不坏；就在今天，我不是还在羊栏上头守着，收拾昨天那场风雨闯下的祸吗？后来我下山，乔凡娜正独自一个人做午饭。她又脏又病，又一脸愁苦。她连个节也过不上！娘儿俩一道出门，她呢，一个使唤丫头，留在家里干活。哼，她活该——一个坏女人！可是，我有时候也真觉得她可怜。真的，上帝作证，我确实觉得她可怜。方才我说了句难听的话，她一句也没回。说到底，细想起来，她是主母，我是仆人。可我有时候忍不住要刺你两句，小春鸟，这能怪我吗？我一见你就来气，可我又可怜你，事情就是这样。好了，咱们得听听神父要讲什么了。他活像一只麻雀；对了，一只在窝里唱歌的麻雀。”
+
+“啊，”过了一会儿他又想，“不过这话也在理；要是把做错了事的人统统撵出去，教堂一会儿就空了。可这两个人，我恨他们；我真想把他们抽打到见血。不过我也不坏；就在今天，我不是还在羊圈上头守着，收拾昨天那场风雨闯下的祸吗？后来我下山，乔凡娜正独自一个人做午饭。她又脏又病，又一脸愁苦。她连个节也过不上！娘儿俩一道出门，她呢，一个使唤丫头，留在家里干活。哼，她活该——一个坏女人！可是，我有时候也真觉得她可怜。真的，上帝作证，我确实觉得她可怜。方才我说了句难听的话，她一句也没回。说到底，细想起来，她是主母，我是仆人。可我有时候忍不住要刺你两句，小春鸟，这能怪我吗？我一见你就来气，可我又可怜你，事情就是这样。好了，咱们得听听神父要讲什么了。他活像一只麻雀；对了，一只在窝里唱歌的麻雀。”
 
 ===Original===
 “Brothers, sisters, beloved﻿—” cried the little preacher in the soft Loguedorese dialect, which sounds almost like Spanish, and waving his small white hands in the air﻿—“the faith of Our Lady is the most ideal, the most sublime of all faiths. She, the gentle woman, daughter, wife, and Mother of Our Lord, mounted to heaven all radiant and fragrant as a chaplet of roses, and took her seat in glory amongst the angels and seraphim﻿—”
@@ -166,7 +169,8 @@ It was past midday as the two men set off for Aunt Anna-Rosa’s house. The sun,
 The entire village wore an unaccustomed air of gaiety, and yet this very festal look, the wide-open doors, the wreaths of smoke, the children, so ill at ease at their holiday attire, the sound of the mouth-organ, the bare, unshaded houses exposed to the full glare of the noontide sun﻿—all combined to produce an effect of profound melancholy. Giacobbe led the way to his sister’s house, and they all three dined together. The little woman, herself widowed and childless, adored her brother, and still referred to him as “my little brother.” But then she loved all her kind, without distinction, and her eyes, slightly crossed, of no colour in particular, and as pure and liquid as two tiny lakes illuminated by the moon, were as innocent as the eyes of a nursing child. She knew that evil existed, but was frightened merely at the thought of men committing sin. One of the great sorrows of her life had been Giovanna’s divorce and re-marriage﻿—her own foster-child, as it were! And to think that she had actually lent them the money for the wedding outfit﻿—!
 
 ===Chinese===
-整个村子显出一副不常有的欢快气象；然而正是这副节日的模样——敞开的大门、一圈圈炊烟、穿着节日衣裳浑身不自在的孩子、口琴声、赤裸裸毫无遮拦、任凭正午的烈日直晒的房屋——合在一起，反倒生出一种深深的哀愁。贾科贝在前头带路，到了他妹妹家；三个人一起吃了午饭。这位瘦小的妇人守寡无子，把哥哥疼得什么似的，至今还一口一个“我的小弟弟”。不过她本来就一视同仁地爱着所有人；她那双微微有些斗鸡、说不上什么颜色、纯净清亮得像两片月光照着的小湖的眼睛，天真得像吃奶婴儿的眼睛。她知道世上有罪恶，可光是想到人会犯罪，她就吓得慌。她此生的大伤心事之一，便是乔凡娜的离婚和再嫁——那几乎就是她自己奶大的孩子啊！再想想，那身嫁妆的钱，竟还是她亲手借给她们的——！
+
+整个村子显出一副不常有的欢快气象；然而正是这副节日的模样——敞开的大门、一圈圈炊烟、穿着节日衣裳浑身不自在的孩子、口琴声、赤裸裸毫无遮拦、任凭正午的烈日直晒的房屋——合在一起，反倒生出一种深深的哀愁。贾科贝在前头带路，到了他姐姐家；三个人一起吃了午饭。这位瘦小的妇人守寡无子，把弟弟疼得什么似的，至今还一口一个“我的小弟弟”。不过她本来就一视同仁地爱着所有人；她那双微微有些斗鸡、说不上什么颜色、纯净清亮得像两片月光照着的小湖的眼睛，天真得像吃奶婴儿的眼睛。她知道世上有罪恶，可光是想到人会犯罪，她就吓得慌。她此生的大伤心事之一，便是乔凡娜的离婚和再嫁——那几乎就是她自己奶大的孩子啊！再想想，那身嫁妆的钱，竟还是她亲手借给她们的——！
 
 ===Original===
 Giacobbe dearly loved to tease her.
@@ -196,7 +200,8 @@ Giacobbe dearly loved to tease her.
 “So you don’t care about marrying?” cried Giacobbe, holding a piece of roast meat in both hands, and tearing it apart with teeth that were still sound and strong. “Well, you are a dirty beast. Do you know, sister, he has lovers, all the same.”
 
 ===Chinese===
-“这么说，你是不想娶了？”贾科贝嚷道，双手抓着一块烤肉，用一口还很结实的好牙撕扯开来。“好啊，你这家脏畜生。你知道吗，妹妹，他照样有好些相好呢。”
+
+“这么说，你是不想娶了？”贾科贝嚷道，双手抓着一块烤肉，用一口还很结实的好牙撕扯开来。“好啊，你这头脏畜生。你知道吗，姐姐，他照样有好些相好呢。”
 
 ===Original===
 “I don’t believe that.”
@@ -214,7 +219,8 @@ Giacobbe dearly loved to tease her.
 The others laughed like two children at this humourous allusion to Isidoro’s leeches. Giacobbe began to cut his meat with a sharp knife, holding it between his teeth and left hand, and muttering that it was as tough as the devil’s ear, while his sister and the guest, having once begun, were ready to laugh at everything. Giacobbe’s mood, however, suddenly changed, and for some reason which he himself was at a loss to explain, his good spirits of a few hours before deserted him.
 
 ===Chinese===
-另外两人像两个孩子似的笑了，笑这句拿伊西多罗的蚂蟥打趣的俏皮话。贾科贝开始用快刀切肉，肉用牙齿和左手按住，一面咕哝说这肉硬得赛过魔鬼的耳朵；他妹妹和客人一旦开了头，便什么都觉得可笑了。可是贾科贝的心绪突然变了，出于一种他自己也说不清的缘由，几个小时前那股高兴劲儿离他而去了。
+
+另外两人像两个孩子似的笑了，笑这句拿伊西多罗的蚂蟥打趣的俏皮话。贾科贝开始用快刀切肉，肉用牙齿和左手按住，一面咕哝说这肉硬得赛过魔鬼的耳朵；他姐姐和客人一旦开了头，便什么都觉得可笑了。可是贾科贝的心绪突然变了，出于一种他自己也说不清的缘由，几个小时前那股高兴劲儿离他而去了。
 
 ===Original===
 “When we have finished, I’ll take you to see my ‘palace,’ ” he said. “It will be done in a few days now, and if I wanted to I could rent it right away, but I don’t want to; I intend to live in it myself.”
@@ -292,7 +298,8 @@ Giacobbe made a quick movement as though to throw himself upon him.
 Giacobbe drank off a couple of glasses of wine, and then laughed in rather a forced way, looking sideways at his sister and the fisherman. “See here,” he said suddenly; “why don’t you two get married? Isidoro Pane, my sister is rich, and you see how fresh she is, just like the hip of a wild rose. You’d think she had found some magic herb and made an ointment to preserve her skin.”
 
 ===Chinese===
-贾科贝一口气灌下两杯酒，随即有些勉强地笑起来，斜眼看着他妹妹和渔人。“我说，”他突然开口，“你们俩干吗不成亲？伊西多罗·帕内，我妹妹有钱，你瞧她多水灵，就像野蔷薇的果子。你会以为她寻着了什么仙草，熬了膏子保住了这张皮呢。”
+
+贾科贝一口气灌下两杯酒，随即有些勉强地笑起来，斜眼看着他姐姐和渔人。“我说，”他突然开口，“你们俩干吗不成亲？伊西多罗·帕内，我姐姐有钱，你瞧她多水灵，就像野蔷薇的果子。你会以为她寻着了什么仙草，熬了膏子保住了这张皮呢。”
 
 ===Original===
 “God bless you! How queer you are sometimes!” exclaimed the little woman.
@@ -304,7 +311,8 @@ Giacobbe drank off a couple of glasses of wine, and then laughed in rather a for
 “Yes; you two had better marry; I wish it. My sister is rich; all my property will go to her, because I am going to die first. Somehow, I don’t quite know why, but I feel as though I were going to die soon; I feel as though I were going to be killed﻿—”
 
 ===Chinese===
-“是啊；你们俩最好成了亲；我巴不得呢。我妹妹有钱；我全部的家当将来都归她，因为我会先死。不知怎么的，我也说不上为什么，我总觉得自己快死了；我总觉得自己会被人杀死——”
+
+“是啊；你们俩最好成了亲；我巴不得呢。我姐姐有钱；我全部的家当将来都归她，因为我会先死。不知怎么的，我也说不上为什么，我总觉得自己快死了；我总觉得自己会被人杀死——”
 
 ===Original===
 “Oh, nonsense! If it happens today, it will come from drinking too much.”
@@ -316,7 +324,8 @@ Giacobbe drank off a couple of glasses of wine, and then laughed in rather a for
 “Dear little brother, what on earth are you talking about? In the name of the wretched souls in purgatory, don’t say such things,” said his sister, greatly distressed.
 
 ===Chinese===
-“亲爱的小弟弟，你到底在说什么呀？看在炼狱里受苦的灵魂的份上，别说这种话。”他妹妹说，心里难过极了。
+
+“亲爱的小弟弟，你到底在说什么呀？看在炼狱里受苦的灵魂的份上，别说这种话。”他姐姐说，心里难过极了。
 
 ===Original===
 “You have no enemies,” said Isidoro. “And besides, only those perish by the sword who have used the sword.”
@@ -352,7 +361,8 @@ Its two stories﻿—the ground-floor and one above it﻿—were divided into fo
 “You had better marry my sister,” he said presently. “This house will be hers some day.”
 
 ===Chinese===
-“你最好还是娶我妹妹。”过了一会儿他说，“这房子早晚是她的。”
+
+“你最好还是娶我姐姐。”过了一会儿他说，“这房子早晚是她的。”
 
 ===Original===
 “You are making fun of me,” replied the other. “Because I am poor, you think you can laugh at me as much as you like.”
@@ -370,7 +380,8 @@ The wooden floors filled the simple soul with awe, and he hardly dared to walk o
 The two men paused for a moment at an open window, whose stone sill, baked by the sun, felt hot to the touch. The house stood high, and below them, in black shadow, lay the village, looking like a heap of charcoal beneath the green veil of trees. All about stretched the yellow plain, and, beyond, the great violet-grey sphinxes reared themselves against a cloudless sky. The bell of the little church, clamouring insistently, broke in on the noontide heat and stillness, and the sound was like metal striking against stone, as though far off, in the rocky heart of those huge sphinxes, a drowsy giant were wielding his pick. “Why don’t you want to marry my sister?” said Giacobbe again. “This house will belong to her, and this will be her bedroom; here at this very window you could smoke your pipe﻿—”
 
 ===Chinese===
-两人在一扇敞开的窗前站了一会儿；窗子的石台被太阳烤得摸上去发烫。房子地势高，脚下村子卧在黑黑的荫影里，像罩在绿纱般的树影下的一堆木炭。四周铺展着黄色的平原，再远处，紫灰色的斯芬克斯群峰高高耸起，衬着一碧无云的天空。小教堂的钟执拗地喧响着，搅破了正午的暑热与寂静；那声音像金属敲在石头上，仿佛在远处、在那些巨峰岩石的心脏里，一个瞌睡的巨人正抡着他的镐头。“你干吗不肯娶我妹妹？”贾科贝又说，“这房子将来归她，这间就是她的卧房；就在这扇窗前，你可以抽你的烟斗——”
+
+两人在一扇敞开的窗前站了一会儿；窗子的石台被太阳烤得摸上去发烫。房子地势高，脚下村子卧在黑黑的荫影里，像罩在绿纱般的树影下的一堆木炭。四周铺展着黄色的平原，再远处，紫灰色的斯芬克斯群峰高高耸起，衬着一碧无云的天空。小教堂的钟执拗地喧响着，搅破了正午的暑热与寂静；那声音像金属敲在石头上，仿佛在远处、在那些巨峰岩石的心脏里，一个瞌睡的巨人正抡着他的镐头。“你干吗不肯娶我姐姐？”贾科贝又说，“这房子将来归她，这间就是她的卧房；就在这扇窗前，你可以抽你的烟斗——”
 
 ===Original===
 “I never smoke; do let me be,” said the fisherman impatiently. The other’s talk began to annoy him.
@@ -604,7 +615,8 @@ Brontu opened his mouth and his lips moved, but no sounds came forth, and his an
 “Shut up; hold your tongue!” said Aunt Martina. “And the sheepfolds left all this time to take care of themselves! That’s the way you attend to your master’s business! You’re all alike, accursed thieves!”
 
 ===Chinese===
-“住口；给我闭嘴！”马丁娜婶婶说，“羊栏撂了这么半天，任它们自己照看自己！你给你东家当差就是这么当的！你们全是一路货，遭天杀的贼！”
+
+“住口；给我闭嘴！”马丁娜婶婶说，“羊圈撂了这么半天，任它们自己照看自己！你给你东家当差就是这么当的！你们全是一路货，遭天杀的贼！”
 
 ===Original===
 Giacobbe sprang forward, erect and livid; and Giovanna, fearing that he was really going to strike the old woman, stepped quickly between them. He turned, however, without saying a word, and sat down, but with so lowering an expression that Giovanna remained near her mother-in-law in an attitude of protection.
@@ -718,7 +730,8 @@ Giovanna grew livid. “What!” she hissed. “Am I treated any better than a s
 Giacobbe’s squint-eyes sparkled at this, but Giovanna, rising to her feet, proceeded to pour out all the concentrated bitterness of the past months. Addressing her husband and mother-in-law, she called them slave-drivers and tyrants; threatened to go away, to kill herself; cursed the hour she had entered that house, and, in the transport of her rage, even revealed the debt to Giacobbe’s sister.
 
 ===Chinese===
-听了这话，贾科贝的斜眼亮了起来；乔凡娜却站起身，把这几个月郁积的苦水一股脑儿倒了出来。她冲着丈夫和婆婆，骂他们是奴隶监工和暴君；扬言要走，要去死；咒骂自己踏进这家门的那个时辰；在狂怒的顶点，甚至连欠贾科贝妹妹的那笔钱也抖搂了出来。
+
+听了这话，贾科贝的斜眼亮了起来；乔凡娜却站起身，把这几个月郁积的苦水一股脑儿倒了出来。她冲着丈夫和婆婆，骂他们是奴隶监工和暴君；扬言要走，要去死；咒骂自己踏进这家门的那个时辰；在狂怒的顶点，甚至连欠贾科贝姐姐的那笔钱也抖搂了出来。
 
 ===Original===
 At this, the herdsman fell to laughing softly to himself, murmuring words of half-mocking reproach addressed to Aunt Anna-Rosa. On a sudden, however, his face grew black; the sombre figure of Aunt Bachissia appeared in the doorway; she had heard her daughter’s angry voice resounding through the stillness of the evening, and had come at once.

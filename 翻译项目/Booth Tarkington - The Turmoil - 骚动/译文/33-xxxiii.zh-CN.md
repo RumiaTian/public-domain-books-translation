@@ -22,11 +22,12 @@ Mary tried to get through; it was impossible. Other policemen came to help the f
 “What *is* the matter, lady?”
 
 ===Chinese===
+
 她望着他们。到了街心，比布斯不得不抢到父亲前头去，两个人便分开了。可就在第二条铁轨的那一边，一辆卡车肆无忌惮地疾驶而过，惊着了一伙正在过街的乡下女人；她们恰好在比布斯跟前，猛地朝后挤到他身上。为了从她们当中脱身，他退后一步，恰恰退到一辆正在开动的电车前面——这种地方顶容不得心不在焉，可比布斯的心思还沉在他方才同父亲说的那些话里。尖叫和喊声炸成一片；比布斯朝错的方向望去——跟着，玛丽就看见谢里丹那魁伟的身躯直直地扑到电车前头去。他全然不顾自己的性命，像橄榄球员拨开对手那样朝比布斯撞了过去；在玛丽看来，他们两个是一齐倒下去的。可她能望见的也只有这些——汽车、卡车、货车合拢来，把中间的一切都遮断了。她看得出电车猛地刹住了，又看见一名警察从霎时聚拢来的人堆里挤开一条路；车马全都停摆了，人们从汽车里站起身，或是爬上车轮毂和轮胎，生怕错过一点看的机会，不管那东西有多么可怕。
 
 玛丽想挤过去；挤不过去。别的警察赶来帮头一个的忙，一两分钟之后，车马又开动了。人群服帖下来，四散而去——地上没有躺着人影，也没有救护车开来。可有那么一个警察，让一只戴着手套的手缠住不放、苦苦哀告，脱不开身。
 
-“太太，到底*是*出了什么事？”
+“小姐，到底*是*出了什么事？”
 
 ===Original===
 “Where are they?” Mary cried.
@@ -38,13 +39,14 @@ Mary tried to get through; it was impossible. Other policemen came to help the f
 “Was that who the other one was? I seen him knock him﻿—oh, he’s not bad off, I guess, lady. The ole man got him out of the way all right. The fender shoved the ole man around some, but I reckon he only got shook up. They both went on in the Sheridan Building without any help. Excuse me, lady.”
 
 ===Chinese===
+
 “他们在哪儿？”玛丽嚷道。
 
 “谁？谢里丹老爷子？我看*他*伤不着哪儿！”
 
 “他的*儿子*——”
 
-“哦，另一个原来是他儿子？我瞅见他把他撞开的——哦，我看他没什么大碍，太太。老爷子把他拨拉到一边，稳稳当当。挡板把老爷子蹭得打了个转儿，不过我看也就是震懵了一阵。他们爷儿俩没人搀扶，自己进了谢里丹大厦。失陪了，太太。”
+“哦，另一个原来是他儿子？我瞅见他把他撞开的——哦，我看他没什么大碍，小姐。老爷子把他拨拉到一边，稳稳当当。挡板把老爷子蹭得打了个转儿，不过我看也就是震懵了一阵。他们爷儿俩没人搀扶，自己进了谢里丹大厦。失陪了，小姐。”
 
 ===Original===
 Sheridan and Bibbs, in fact, were at that moment in the elevator, ascending. “Whisk-broom up in the office,” Sheridan was saying. “You got to look out on those corners nowadays, I tell you. I don’t know I got any call to blow, though﻿—because I tried to cross after you did. That’s how I happened to run into you. Well, you want to remember to look out after this. We were talkin’ about Murtrie’s askin’ sixty-eight thousand flat for that ninety-nine-year lease. It’s his lookout if he’d rather take it that way, and I don’t know but﻿—”
@@ -104,13 +106,12 @@ Then the voice came to him again, but there was a strain in it as of some high m
 Looking once more from the window, Bibbs sculptured for himself﻿—in the vague contortions of the smoke and fog above the roofs﻿—a gigantic figure with feet pedestaled upon the great buildings and shoulders disappearing in the clouds, a colossus of steel and wholly blackened with soot. But Bibbs carried his fancy further﻿—for there was still a little poet lingering in the back of his head﻿—and he thought that up over the clouds, unseen from below, the giant labored with his hands in the clean sunshine; and Bibbs had a glimpse of what he made there﻿—perhaps for a fellowship of the children of the children that were children now﻿—a noble and joyous city, unbelievably white﻿—
 
 ===Chinese===
+
 他想，谢里丹真是庞大之神的大祭司，一点不假。可是那个老而又老的念头又来了——“为了什么？”——这一回，比布斯瞥见了一线遥远而微弱的光。他看出，谢里丹一辈子挣扎、征服，往后还得一辈子挣扎，而且必然照样征服，因为他只是附在一股浩大的冲动上，那股冲动并不是他自己的。谢里丹盲目地侍奉——可那股冲动盲目吗？比布斯问自己：说到底，赶得太急的，莫不是他自己？窑总得先烧，然后才谈得上给瓶上釉；雅典卫城（Acropolis）也不是一天就戴上大理石冠冕的。
 
 接着那声音又来到他这里，可这一回，声音里有一缕调子，仿佛至高的乐音正挣扎着要从骚动中诞生。“我是丑的，”那声音好像对他说，“可永远别忘记：我*是*一位神！”那声音越来越洪亮，越来越庄严。“至高的本该服事人；可只要你们崇拜我是为着我本身的缘故，我就不服事你们。是人把我弄丑的，拿他们对我的崇拜。倘若人肯让我服事他，我就美了！”
 
 比布斯再一次从窗口望出去，在屋顶上方烟雾与雾瘴的模糊翻卷之中，给自己雕出一个巨人的形象：双足立座在大楼之上，双肩隐没进云里，一座钢铁的巨像，通身让煤灰熏得乌黑。可比布斯把他的想象又向前推了一程——因为他脑壳后头还逗留着一个小小的诗人——他想，在云的上头，从底下望不见的地方，那巨人正把双手在洁净的阳光里操劳；比布斯瞥见了他在那里造的东西——也许是造给一个共同体的，那共同体由如今还是孩子的人日后所生的孩子们结成——一座高贵而欢悦的城，白得叫人不敢相信——
-
----
 
 ===Original===
 It was the telephone that called him from his vision. It rang fiercely.

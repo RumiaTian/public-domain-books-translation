@@ -8,8 +8,6 @@
 > 「现在」是扛得动的担子。压弯脊背的，是加上去的过去之错与未来之惧的分量。
 > 我必须学会关上通往明天的前门、通往昨天的后门，安顿在此时此地。
 
----
-
 ===Original===
 Nobody laughed at Erich’s screwball sarcasms and still I thought, “Yes, perish his hysterical little gray head, but he’s half right—Lili’s got the big thing now and she wants to serve it up to the rest of us on a platter, only love doesn’t cook and cut that way.”
 
@@ -33,8 +31,6 @@ She paused. “Surely you understand what I mean? Sidney and Beauregard and Dr. 
 「当魔鬼的可怕之处，在于全部时间都任你游荡，」莉莉面带微笑地说。「你永远关不上通往昨天的后门、通往明天的前门，痛痛快快活在当下。可如今这已经替我们办妥了：门关死了，我们再不必翻过去和未来的旧账。蜘蛛和蛇方永远找不到我们，因为谁听说过一处彻底失踪的场所还能获救？而知情人士告诉我，对外面的人来说，内闭就是终结。所以我们既躲开了蜘蛛和蛇方，也再不必当奴隶或当敌人，我们还有一处场所来过我们的新生活——这场所，从一开始就是为我们备下的。」
 
 她顿了顿。「你们一定明白我的意思吧？是悉尼、博雷加德和佩什科夫大夫（Dr. Pyeshkov）讲给我听的。场所是一座收支平衡的水族箱，跟宇宙一模一样。谁也说不清它已在大时光里使用了多少纪元，没运进一星半点新物质——只有奢侈品和人——也没倾出一星半点废料。谁也说不清它还能再供养生命多少纪元。我从未听说哪台副维持器磨损过。我们拥有任何人敢于指望的全部未来、全部安稳。我们有一处场所，可以同住。」
-
----
 
 ===Original===
 You know, she was dead right and I realized that all the time I’d had the conviction in the back of my mind that we were going to suffocate or something if we didn’t get a Door open pretty quick. I should have known differently, if anybody should, because I’d once been in the Place without a Door for as long as a hundred sleeps during a foxhole stretch of the Change War and we’d had to start cycling our food and it had been okay.
@@ -80,8 +76,6 @@ She looked swiftly at Bruce and then at Sid and she quoted, “ ‘Come, my frie
 
 她飞快地看了看布鲁斯，又看了看西德，引诵道：「『来吧，朋友们，去寻一个更新的世界，为时未晚。』」（译注：丁尼生《尤利西斯》。）
 
----
-
 ===Original===
 I squeezed Sid’s hand and I started to say something to him, but he didn’t know I was there; he was listening to Lili quote Tennyson with his eyes entranced and his mouth open, as if he were imagining new things to put into it—oh, Siddy!
 
@@ -118,8 +112,6 @@ I was jealous of her for a second, but it was a double miracle for her, consider
 
 我嫉妒了她一秒钟，可考虑到她的年纪，这是双重奇迹，我嫉妒不起来。而且说老实话，我也有点心慌。即便跟戴夫在一起的时候，生孩子这档子事也让我犯过嘀咕。
 
----
-
 ===Original===
 Yet I stood up with Siddy—I couldn’t stop myself and I guess he couldn’t either—and hand in hand we walked to the control divan. Beau and Sevensee were there and Bruce, of course, and then, so help me, those Soldiers to the death, Kaby and Mark, started over from the bar and I couldn’t see anything in their eyes about the greater glory of Crete and Rome, but something, I think, about each other, and after a moment Illy slowly detached himself from the piano and followed, lightly trailing his tentacles on the floor.
 
@@ -141,8 +133,6 @@ We were all crowded around the control divan like a football team huddling. The 
 我们全围拢在控制躺椅边，活像一支橄榄球队围圈喊话。咱们是「和平打包队」，这名称自己跳进我脑子。七观当后卫或中锋，伊尔利打左边锋——好一个接球手！号码也吉利。埃里希独自留在吧台，可现在连他——「哦不，不会吧，」我心想——连他也朝我们走来。随即我看见，他的脸抽动得空前难看。他在半路停下，勉强挤出一个笑，那也是空前难看的一个。「这就是我的小指挥官，」我心想，「毫无团队精神。」
 
 「这么说，如今莉莉和布鲁斯——对，还有*Grossmutterchen*（老外婆）莫德——有他们的小窝了，」他说，他那嗓门再使一点劲就能劈成尖叫。「可我们其余的算什么——专往人家窝里下蛋的牛鹂？」
-
----
 
 ===Original===
 He crooked his neck and flapped his hands and croaked, “Cuc-koo! Cuc-koo!” And I said to myself, “I often thought you were crazy, boy, but now I know.”
@@ -184,8 +174,6 @@ That did it.
 
 这一下成了。
 
----
-
 ===Original===
 It didn’t come soon enough or, I think, in the right spirit to please me, but I will say it for Bruce that he didn’t muck it up by tipping or softening his punch. He took one step forward and his shoulders spun and his fist connected sweet and clean.
 
@@ -224,8 +212,8 @@ Erich’s chest was heaving, but his voice was cool and collected as he said, �
 
 那玩意儿不碎，想必是压垮埃里希的最后一根稻草。我发誓，我看得见红色顺着他的眼睛朝脑子涌上去。他一转身冲进库房区，朝那口青铜炸弹箱跑去，只差几步。
 
-在我这里，一切都变成了慢镜头，尽管我自己一动没动。几乎每个月人都追着埃里希冲了出去。布鲁斯却没有，西迪冲了一步也折了回来，伊尔利蹲身欲跃，而就在七观毛茸茸的小腿和博那两条绞动的白裤之间，我看见那圈显微镜下的骷髅，看着埃里希的指头按卡比给的顺序按下去：一、三、五、六、二、四、七。我得以整整祷告了七次，求他按错一个。
+在我这里，一切都变成了慢镜头，尽管我自己一动没动。几乎每个男人都追着埃里希冲了出去。布鲁斯却没有，西迪冲了一步也折了回来，伊尔利蹲身欲跃，而就在七观毛茸茸的小腿和博那两条绞动的白裤之间，我看见那圈显微镜下的骷髅，看着埃里希的指头按卡比给的顺序按下去：一、三、五、六、二、四、七。我得以整整祷告了七次，求他按错一个。
 
 他直起身。伊尔利像一只巨大的银蜘蛛落在箱边，触手在箱顶上徒劳地抽打。其余的人惊惶地涌到近前，刹住。
 
-埃里希胸口起伏着，嗓音却冷静自持：「福斯特小姐，你方才提到我们有未来。现在你可以把它说得更具体了。除非我们回到宇宙扔掉这口箱子，或者找到一名蜘蛛方原子技师，或者没法接通总部请教如何拆掉这颗炸弹，否则我们的未来，长度不多不少，三十分钟。」
+埃里希胸口起伏着，嗓音却冷静自持：「福斯特小姐，你方才提到我们有未来。现在你可以把它说得更具体了。除非我们回到宇宙扔掉这口箱子，或者找到一名蜘蛛方原子技师，或者设法接通总部请教如何拆掉这颗炸弹，否则我们的未来，长度不多不少，三十分钟。」

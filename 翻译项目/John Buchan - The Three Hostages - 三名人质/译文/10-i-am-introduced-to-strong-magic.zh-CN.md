@@ -52,7 +52,7 @@ Then I went on to see Macgillivray, with whom I had made an appointment by telep
 “Because the gang are planning themselves to liquidate by midsummer, and, if you don’t hurry, you may draw the net tight and find nothing in it.”
 
 ===Chinese===
-“因为这伙人自己正盘算着在仲夏前收摊了结，你要是不抓紧，等把网拉紧，兴许会发现里面空空如也。”
+“因为这伙人自己正盘算着在仲夏前进行大清算，你要是不抓紧，等把网拉紧，兴许会发现里面空空如也。”
 
 ===Original===
 “Now how on earth did you find that out?” he asked, and his usually impassive face was vivid with excitement.

@@ -15,9 +15,6 @@ He tore himself away from the inn, knowing that it was foolishness to have come.
 克里斯托弗信步踱进咖啡室。当年他就在这里见过那个一路钉他们梢的密探。他微微含笑，想起自己那时怎样的激动，而爵爷又何等的平静。爵爷正靠在椅中打盹，怎么也不肯让人唤醒。
 
 他恋恋不舍地离开了客栈，心里明白此行原属痴愚。把鹿特丹抛在身后时，他倒觉出一阵轻松。
-
----
-
 ===Original===
 
 The Hague seemed yet more packed with memories. The Poisson d’Or had changed no more than the inn at Rotterdam. Christopher looked up at the window, almost expecting to see Roxhythe standing there with the inevitable Milward at his elbow.
@@ -33,9 +30,6 @@ Roderick had grown kinder, and less harsh. He made no reference to Roxhythe. He 
 他费了好大一番气力才转过身去。记忆里的海牙，向来是一座欢快宜人的城。此刻却显得幽暗凄清，成了个幽灵出没之地。
 
 罗德里克待弟弟比从前厚道了些，也不那么苛刻了。他绝口不提罗克斯海斯。重逢克里斯托弗，他是真心欢喜，要把他引见给亲王，克里斯托弗却辞谢了。豪斯登堡宫（Huis ten Bosch）他日后自会去，眼下他只想清静。
-
----
-
 ===Original===
 
 He bought a horse shortly after his arrival and one day rode out to Scheveningen. The peaceful fishing-village took his fancy. Nearly every day he rode there, sometimes talking to the fishermen, mostly sitting by the sea alone, undisturbed by any uncouth sound, watching the silver-backed gulls swirling and diving against the intense blue sky.
@@ -51,9 +45,6 @@ Bit by bit he began to take an interest in what went on around him. He watched t
 他心头的创痛慢慢地钝了，早已不似先前那般尖锐。坐在岸边，听鸥鸟的啼叫，听海浪在沙滩上无休无止的碎响，过去一年间的种种，仿佛都淡成了一场旧忆。它已不再是那种无休无止的剧痛；痛还在那里；依然是深重的哀伤，只是磨得温软了些，不再须臾不离。
 
 他渐渐对周遭的动静有了兴致。他看渔夫们收拢渔获，对网底里翻腾蹦跶的滑溜溜、亮闪闪的鱼看得出神。有一回他还随船出海，帮着渔夫们下力气。他渐渐强健起来，添了生气，褪了病态。
-
----
-
 ===Original===
 
 Roderick seldom accompanied him to Scheveningen. Christopher did not wish it. His brother’s presence disturbed him, disturbed the great peace of the village. He would spend all the day there, rejoicing in the vast loneliness, feeling the rough spray on his face, and the wind blowing strongly about him. At sundown he would ride back to the Hague, tired and hungry. Sometimes he dined with Roderick, sometimes by himself.
@@ -69,9 +60,6 @@ Roderick realized that Christopher had aged more in one year than in all the oth
 过了一些时候，他去斯赫弗宁恩的次数少了。与人为伴的愿望重新活了过来。罗德里克看在眼里，把他引见给海恩弗利特先生和亲王座下的其他几位人物。另一些朋友是克里斯托弗自己结交的，都是荷兰人。其中有个扬·范登博斯（Jan Van den Busch），带他去看了些乡野风光。克里斯托弗游了赖斯韦克（Rijswijk）和洛斯代嫩（Loosduinen）。这叫他尝到了游历的趣味，便出门小游，往北边去了一程。等他回来，罗德里克惊异地发觉他变了。眼睛亮了些，举止爽利了些，心绪也轻快了些。他的笑依旧不及当年自然，微笑也不似从前那般欢悦，可来得勤了，也不再那样勉强。
 
 罗德里克意识到，克里斯托弗一年之间老成的程度，胜过此前生平所有的年月。少年人的幻梦他没有，少年人的血性他也没有。他沉静了，精明了。他识得人心，也识得世故。罗德里克意识到，论某种深浅，克里斯托弗比他还老成。
-
----
-
 ===Original===
 
 Once again he broached the question of an introduction to the Prince. This time Christopher consented.
@@ -87,9 +75,6 @@ So one day the brothers rode out of the Hague through the wood that led to the H
 于是有一天，兄弟二人骑马出海牙，穿过那片通往豪斯登堡宫的树林。克里斯托弗一路大半沉默着，到了宫中花园，却称赏起来。
 
 “殿下听说你喜欢他的花，必定高兴，”罗德里克说，“这些花是他极得意的东西。”
-
----
-
 ===Original===
 
 “What does the Princess here?” asked Christopher suddenly. “I had not thought that the solitude was congenial to her.”
@@ -109,9 +94,6 @@ Roderick spoke stiffly.
 “可怜的玛丽小姐！她从前是那样快活的一位王妃！白厅的日子她过得多有滋味。”
 
 罗德里克话说得生硬。
-
----
-
 ===Original===
 
 “There is no need to pity her. She is the Prince his wife.”
@@ -131,9 +113,6 @@ The Prince was not in the house. One of the lackeys had seen him walking in the 
 “王妃殿下总该够幸福的了，”他兄长答道，“她变了。”
 
 亲王不在府里。有个仆役说，不久前还见他在园中散步。弟兄俩寻了半晌，才在一片露台上寻见他，正惬意地晒着太阳。
-
----
-
 ===Original===
 
 Roderick swept him a low bow.
@@ -149,9 +128,6 @@ William turned. Christopher thought he had never met such a piercing scrutiny. T
 “殿下，我把舍弟带来了。可容我引见？”这一刻于他实在扬眉吐气。克里斯托弗终究被领到了这位他素来佯作鄙夷的亲王面前。他终于可以向克里斯托弗表明，自家主人是何等了得的人物。
 
 威廉转过身来。克里斯托弗觉得，自己从未领教过这样锐利的审视。随即亲王微微一笑，站起身。
-
----
-
 ===Original===
 
 “I have long desired to make your acquaintance, Mr. Dart. Rodrigue has often spoken to me of you.” He extended his hand.
@@ -167,9 +143,6 @@ Christopher went on one knee to kiss it.
 克里斯托弗单膝跪下，吻了吻那只手。
 
 “殿下太客气了，”他说。
-
----
-
 ===Original===
 
 “Christopher greatly admires the gardens, Sir,” said Roderick.
@@ -189,9 +162,6 @@ William looked pleased.
 “美极了！”克里斯托弗热诚地说，“我是真心赞叹，殿下。”
 
 “我疼爱这些花，”亲王答道，“离了我的花，我可活不成。”他朝一畦郁金香挥了挥手。“那些便是我的花。”
-
----
-
 ===Original===
 
 Christopher smiled.
@@ -207,9 +177,6 @@ Christopher smiled.
 “连我们英格兰人都知道您的花中至爱是哪一样，殿下！”
 
 “哦？它们是我的至爱，因为它们是荷兰的一部分。这样的花，你们英格兰种不出来。”
-
----
-
 ===Original===
 
 “No,” said Christopher. “But we have our roses.”
@@ -225,9 +192,6 @@ So the Prince of Orange showed Mr. Dart the west side of his gardens.
 “不错，你们有你们的玫瑰。罗德里格，一定得领他看看西边！”
 
 于是奥兰治亲王领着达特先生，把花园的西边看了一遍。
-
----
-
 ===Original===
 
 The visit to the Huis ten Bosch was the first of many. Christopher made more friends in the Prince’s household, and the Princess desired his acquaintance.
@@ -243,9 +207,6 @@ Mary was anxious to hear all the London news. More than once Christopher saw her
 被人引见时，他几乎认不出眼前这位衣着素净、神色安静的妇人便是玛丽小姐。他记忆里的玛丽，眼波流转，笑意顽皮。如今那双眼睛沉静了，近乎忧伤；那笑容端凝持重。他觉得她似乎并不快活，后来又发觉，亲王夫妇之间存着一段冰冷的距离。
 
 玛丽急切地想听伦敦的种种新闻。不止一回，克里斯托弗看见她眼里蓄满了泪，却始终没有涌出来。他能讲的并不多，她却点滴都领情。她问起这个那个人，把那些名字久久含在口边，像含着一段甜美的旧忆。克里斯托弗打心底里怜惜她。
-
----
-
 ===Original===
 
 Desire for work was growing apace. The indolent life he was leading had become irksome. Christopher realized that he must find some occupation.
@@ -260,10 +221,7 @@ Roderick was surprised that his brother did not fall at the Prince’s feet, wor
 
 威廉见得越多，他越深信自己找到了一个诚实的人、一个爱国者。他眼看执政娴熟地斡旋诸事，敬服与日俱增。
 
-叫他吃惊的是，弟弟竟没有拜倒在亲王脚下顶礼膜拜。更叫他吃惊的是，克里斯托弗竟毫无进亲王府中当差的意思。他不明白，克里斯托弗全部的爱，依然系在罗克斯海斯身上。
-
----
-
+叫罗德里克吃惊的是，弟弟竟没有拜倒在亲王脚下顶礼膜拜。更叫他吃惊的是，克里斯托弗竟毫无进亲王府中当差的意思。他不明白，克里斯托弗全部的爱，依然系在罗克斯海斯身上。
 ===Original===
 
 “You do not desire to be near the Prince his person?”
@@ -279,9 +237,6 @@ Roderick was surprised that his brother did not fall at the Prince’s feet, wor
 “我宁愿去投他的军队，”克里斯托弗答。
 
 “投军！你不如进他的内府。”
-
----
-
 ===Original===
 
 “I do not wish to serve any man﻿—personally.”
@@ -301,9 +256,6 @@ Roderick stared.
 “谁也不侍奉。”
 
 罗德里克瞪直了眼。
-
----
-
 ===Original===
 
 “You are no soldier, Chris!”
@@ -319,9 +271,6 @@ Roderick stared.
 “我可以学。”
 
 “依我说，你还不如把心思转到政治上去。”
-
----
-
 ===Original===
 
 “Never! I want not to hear the word again!”
@@ -337,9 +286,6 @@ Roderick stared.
 “可这就荒唐了！你见沙夫茨伯里行止可疑，总不能由此便认定——”
 
 “政治二字我不要听。政治便是阴谋诡计、暗地里的勾当；便是行贿使诈。我决计不沾。”
-
----
-
 ===Original===
 
 Roderick shook his head in amazement. But he broached the subject to his master.
@@ -359,9 +305,6 @@ William sat at his desk, chin in hand. He regarded Christopher thoughtfully for 
 威廉坐在书案前，一手托着下巴。他凝神端详了克里斯托弗半晌。
 
 “罗德里格向我谈起过你，达特先生。你愿在我的旗下效力？”他说的是荷兰语。
-
----
-
 ===Original===
 
 “If your Highness permits, I ask nothing better.”
@@ -377,9 +320,6 @@ Christopher saw the hazel eyes twinkle suddenly.
 克里斯托弗看见那双榛色的眼睛倏地一亮。
 
 “可若是我赏你一个贴身的差事，你会推掉？”
-
----
-
 ===Original===
 
 There was something disconcerting about the Prince. Christopher stammered a little.
@@ -399,9 +339,6 @@ There was something disconcerting about the Prince. Christopher stammered a litt
 “坐下，”威廉说，“为什么希望我不开这个口？”
 
 “殿下，我不想贴身侍奉任何人。我要以军人的身份效力。”
-
----
-
 ===Original===
 
 William smiled.
@@ -421,9 +358,6 @@ William smiled.
 “殿下，或许正是如此。我不想效忠——一个人。”
 
 “你是怕我把你的信赖辜负了？”
-
----
-
 ===Original===
 
 The swiftness of the attack got behind Christopher’s guard.
@@ -443,9 +377,6 @@ The swiftness of the attack got behind Christopher’s guard.
 “我看你明白。我可是那种辜负信赖的人？”
 
 “不是，殿下。您为何这样问？”
-
----
-
 ===Original===
 
 “Because I will not be served by any man who does not place in me his whole confidence.”
@@ -465,9 +396,6 @@ Christopher hesitated.
 “至少我相信您是诚实的，殿下，”他终于说。
 
 “可你不肯接受贴身的差事。”
-
----
-
 ===Original===
 
 Christopher grew hot under the steady scrutiny.
@@ -483,9 +411,6 @@ Christopher grew hot under the steady scrutiny.
 “不肯，殿下。”
 
 “为什么不肯？”
-
----
-
 ===Original===
 
 For a moment Christopher did not answer.
@@ -501,9 +426,6 @@ For a moment Christopher did not answer.
 “殿下，您既然非知道不可，我便直说：——九年来，我侍奉的是罗克斯海斯爵爷。他占有我全部的爱、全部的赤诚。换一个人，我无法这样侍奉。我试过，失败了。两回都失败了。”
 
 “达特先生，你说罗克斯泰占着你的爱与赤诚。那么你还拿什么给我？”
-
----
-
 ===Original===
 
 “Faithful service, Sir, and loyalty.”
@@ -519,9 +441,6 @@ Christopher straightened.
 “是这样！”威廉的手指在一张羊皮纸上轻轻叩着。脸色沉了下来。“咱们就打开天窗说亮话吧，达特先生。米洛·罗克斯泰的为人行止，我略知一二。教我怎么知道，你没有浸透了他的德行——或者说，他的无德？”
 
 克里斯托弗把腰板挺直了。
-
----
-
 ===Original===
 
 “Highness, may we leave Roxhythe out of the discussion? I trust my morals are above reproach.”
@@ -537,9 +456,6 @@ Christopher straightened.
 “我也愿意相信，达特先生。可 77 年，你在这上头原惹过疑心。”
 
 “请殿下明示。”
-
----
-
 ===Original===
 
 “It is necessary? In ’77 you bore letters to Cherrywood; letters that we believe to have been addressed to the French King from King Charles. You will admit that gives food for thought, Mr. Dart.”
@@ -555,9 +471,6 @@ Christopher met his eyes bravely.
 克里斯托弗坦然迎住他的目光。
 
 “我向殿下担保：即便实情如此，我接信的时候也毫不知情。我只当那是给蒙茅斯公爵大人的寻常公文。”
-
----
-
 ===Original===
 
 “So your brother assures me. He tells me you were tricked. It is because you fear that I might trick you that you will not enter my﻿—personal﻿—service?”
@@ -573,9 +486,6 @@ Christopher met his eyes bravely.
 “不——不是的，殿下。我想不是。是因为我无法全心全意地侍奉您。近来我确实变得多疑了，可我相信，殿下我是信得过的。”
 
 “多谢。这就是你唯一的缘由？”
-
----
-
 ===Original===
 
 Again Christopher hesitated.
@@ -591,9 +501,6 @@ William coughed a little.
 “不，殿下，还有一个。您再诚实，阴谋总是免不了的。阴谋的事，我一概不想知道。我要——站到政治这一切内情的外头去。我要——忘掉一切。”
 
 威廉轻轻咳了两声。
-
----
-
 ===Original===
 
 “Then I think you would be better advised to seek employment with someone who lives not a public life.”
@@ -609,9 +516,6 @@ William coughed a little.
 “这个我想过了，殿下，可我提不起兴致。”
 
 “说实在的，达特先生，你自己也不知道要什么。”
-
----
-
 ===Original===
 
 “Indeed, Sir, I do! I want to fight France﻿—our common enemy.”
@@ -631,9 +535,6 @@ Christopher looked at him strangely.
 克里斯托弗怪异地望着他。
 
 “这样的和局，殿下不会永远安于的。”
-
----
-
 ===Original===
 
 William’s brows rose perceptibly.
@@ -649,9 +550,6 @@ William’s brows rose perceptibly.
 “哦！这么说，你要去投军——然后等着？闷差事啊，达特先生。”
 
 “军人的职分，我正待从头学起呢，殿下。”
-
----
-
 ===Original===
 
 The Prince tapped the parchment again.
@@ -667,9 +565,6 @@ He took up a quill. For some moments he wrote swiftly. Then he dusted the parchm
 “好吧。……或许我能给你安插个差事。再看吧。”
 
 他提起一支鹅毛笔，唰唰写了一阵。随后撒上细砂吸干墨迹，把羊皮纸折起。
-
----
-
 ===Original===
 
 “You are quite sure that you wish to serve the Orange? Remember that you are an Englishman; remember that once you have entered the army you cannot leave it at will.”
@@ -689,9 +584,6 @@ William bowed.
 威廉欠了欠身。
 
 “我喜欢直话直说，先生。那么换过来，我也相信你是诚实的。我从前疑心过，可一听说你离开了罗克斯泰爵爷，我便断定自己看错了。”
-
----
-
 ===Original===
 
 “Thank you, Sir. I may enter your service?”
@@ -711,9 +603,6 @@ Christopher went down on one knee.
 “你把这个送到宾廷克那里去。罗德里格会给你引路。委任状由宾廷克发给你，往后就得看你自己争气了。”
 
 克里斯托弗单膝跪下。
-
----
-
 ===Original===
 
 “I will serve Your Highness faithfully,” he said. “I have to thank you for your kindness.”
@@ -729,9 +618,6 @@ William held out his hand.
 威廉伸出手来。
 
 “那就很好，”他说。
-
----
-
 ===Original===
 
 Christopher went quietly out of the room. Roderick was awaiting him, all eagerness.
@@ -751,9 +637,6 @@ Roderick was disappointed.
 “我去宾廷克将军麾下。”
 
 罗德里克好生失望。
-
----
-
 ===Original===
 
 “I had thought﻿—that when you had spoken with His Highness﻿—you would have desired to be always at his side.”
@@ -773,9 +656,6 @@ Christopher smiled faintly.
 “我不是二十一岁了，迪克。幻梦的年纪过去了。”
 
 “你就没有半点热忱了么？”
-
----
-
 ===Original===
 
 Christopher sighed.
@@ -795,9 +675,6 @@ Christopher sighed.
 “我懂不了你，克里斯。我还当亲王会赢得你的赤诚呢。”
 
 “你还没明白过来，迪克，我的赤诚在别处。”
-
----
-
 ===Original===
 
 “Still?” Roderick was incredulous.
@@ -817,9 +694,6 @@ Christopher sighed.
 “可经过这一切之后！他那样待你——”
 
 “你若以为什么伤害都能扼死我对罗克斯海斯的爱，那你就是不懂得爱。”
-
----
-
 ===Original===
 
 “You are infatuated! Pray heaven it will pass!”
@@ -835,9 +709,6 @@ Christopher sighed.
 “为了我心神安宁，我也巴望它过去。今晚同我一起用饭？明天一早我就离开海牙。”
 
 “这么快？好，我陪你用饭。只是你要是能进王府就好了。这些年过去，我原想把你留在身边的。”
-
----
-
 ===Original===
 
 Christopher spoke rather cynically.
@@ -857,9 +728,6 @@ Christopher spoke rather cynically.
 “真是的，克里斯托弗！”罗德里克险些恼了。随即又笑了。“或许你说得对。可我会想你的。”
 
 “会过去的，”克里斯托弗轻描淡写地说。
-
----
-
 ===Original===
 
 Roderick went back to his master.
@@ -879,9 +747,6 @@ Roderick went back to his master.
 “见了，殿下。他的心思我弄不懂。”
 
 “哦？”
-
----
-
 ===Original===
 
 “He is so cold! so unlike his old self.”

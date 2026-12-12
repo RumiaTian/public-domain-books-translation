@@ -77,7 +77,7 @@ He went out of the cottage to his duty in a complacent frame of mind, which was 
 
 她丈夫点了点头。
 
-“那上头正闹着事儿呢。”他说。“根据我得到的某项情报，小梅里尔先生同老头子大吵了一场，刑事部的人还为这个下来过。还有，”他说，“我能说出个一二。我见过那小子瞅老头子的眼神——恨不得杀了他才好。你不信，是不是？可我知道，而且也就是不久前的事。小梅里尔下这儿来当秘书那阵子，老头子动不动就训他；我上门送那张亮着灯的传票时，他当着我的面，话里话外把那小子叫成傻瓜。早晚有你们听的新闻。”
+“那上头正闹着事儿呢。”他说。“根据我得到的某项情报，小梅里尔先生同老头子大吵了一场，刑事调查部的人还为这个下来过。还有，”他说，“我能说出个一二。我见过那小子瞅老头子的眼神——恨不得杀了他才好。你不信，是不是？可我知道，而且也就是不久前的事。小梅里尔下这儿来当秘书那阵子，老头子动不动就训他；我上门送那张亮着灯的传票时，他当着我的面，话里话外把那小子叫成傻瓜。早晚有你们听的新闻。”
 
 威斯曼巡警是位出色的预言家——尽管他的预言云山雾罩。
 
@@ -228,7 +228,7 @@ At seven o’clock the driver of the car paid his bill, his big motor goggles st
 
 铃响过之后，侍者进屋，发现房间已经空了。但从隔壁屋里传来吩咐：第二天早晨七点把早饭备好。
 
-七点整，司机付清账目，脸上依旧架着那副大号风镜，又赏了车库管事一笔可观的小费，把车驶出了院子。他先向右拐，看样子要走伦敦大道；但后来查明，那天再晚些时候，有人在往帕多克伍德去的路上看见这辆车，再后来又在汤布里奇看见它。司机在离城半英里的一家小茶室前停了车，要了三明治和茶；东西给端了来，他就在车里吃的用的。
+七点整，司机付清账目，脸上依旧架着那副大号风镜，又赏了车库管事一笔可观的小费，把车驶出了院子。他先向右拐，看样子要走伦敦大道；但后来查明，那天再晚些时候，有人在往帕多克伍德去的路上看见这辆车，再后来又在汤布里奇看见它。司机在离城半英里的一家小茶室前停了车，要了三明治和茶；东西给端了来，他就在车里吃了喝了。
 
 ===Original===
 Late in the afternoon the car was seen at Uckfield, and the theory generally held was that the driver was killing time. At the wayside cottage at which he stopped for tea﻿—it was one of those little places that invite cyclists by an ill-printed board to tarry a while and refresh themselves﻿—he had some conversation with the tenant of the cottage, a widow. She seems to have been the usual loquacious, friendly soul who tells one without reserve her business, her troubles, and a fair sprinkling of the news of the day in the shortest possible time.
@@ -317,7 +317,7 @@ Only for a moment did P.C. Wiseman hesitate. He jumped the low wall, pushed thro
 
 John Minute lay on the floor on his back, and it did not need a doctor to tell that he was dead. By his side, and almost within reach of his hand, was a revolver of a very heavy army pattern. Mechanically the constable picked up the revolver and turned his stern face to the other occupant of the room.
 ===Chinese===
-这件小事必须特别着重指出：它同后来的种种，关系重大。他叫了一辆出租汽车，坐到威尔德庄园，半路上就把司机打发了。据司机作证，也据被汽车越过的那位威斯曼巡警作证，他到达威尔德庄园，约在九点四十分。
+这件小事必须特别着重指出：它同后来的种种，关系重大。他叫了一辆出租汽车，坐到威尔德庄园，在路边就把司机打发了。据司机作证，也据被汽车越过的那位威斯曼巡警作证，他到达威尔德庄园，约在九点四十分。
 
 此时此刻，约翰·米尼特先生独自一人。他那多疑的天性，不容许仆人们在他同侄子会谈的当口待在宅子里。他把仆人一律看成奸细和偷听坯子——他这种不厚道的看法，倒也未必全无来由。
 

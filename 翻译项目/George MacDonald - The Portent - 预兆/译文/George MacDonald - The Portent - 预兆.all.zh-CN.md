@@ -20,25 +20,28 @@ I had a certain peculiarity of constitution, which I have some reason to believe
 
 我的体质有一种特殊的禀性，我有几分理由相信它是得自遗传。它似乎植根于一种异乎寻常的听觉之敏锐，这种敏锐常常把周围人听不见的声响传到我耳中。这一点，我有过许多机会加以验证。然而，它也同样带给我一些我永远无法追本溯源的声响；它们或许产生于某种自然的作用，只是我缺少足够的毅力或心智的敏锐去发现罢了。由此——又或许，是由某种与此相关、却更为深远的原因——生出了一种与听觉相系的恐惧，其同类我还从未听人说过有第二例。尽管我满脑子都是高地（Highland）育儿室里那些狂野、有时可怖的传说，恐惧却从不曾从眼睛进入我的心；即便当我反复咀嚼那些恐怖故事，构想出一些新的、更加骇人的恐怖化身时，我也绝不会为任何能想象到的景象而战栗，不会担心幻想竟化作现实，那无骨鬼（the Boneless）高大摇曳的身形会从荆豆丛或接骨木篱后悄然滑出。独自躺在床上时，我常常醒着不睡，朝房间里四下张望，把我记忆与相识范围内所有亡故之人的身影，一一安置在房中各处。这些构想出的身影，在我的想象中鲜活如真。我把他们想成面色惨白，凹陷的眼眶四周晕着一圈青黑，靠着一种在他们体内幽幽闪烁的光而清晰可辨；那不是生命之光，而是一种苍白的、泛着微绿的磷光，由里面那正在朽烂的大脑所生出。他们的衣裳洁白、曳地，却已破损污浊，仿佛是因为他们屡屡想从那埋入土中的棺木里爬起，又屡屡徒劳。然而，我非但不被这些想象吓倒，反而乐在其中；在漫长的冬夜，当我恰好手边没有任何一本能让我足够入迷的书时，我甚至会满心盼望那个时辰的到来——那时我只要仰面笔直地躺好，仿佛我的床便是我的棺木，就能从地下唤起所有逝者，看看他们的境况，是的，看看他们朝着形体最终的消解已走到了哪一步——然而这整个过程里，我都把手指死死塞紧双耳，生怕哪怕最微弱的一丝声响，会侵入我灵魂那座寂静的城堡。倘若我一不留神松开了一根手指，那一瞬间我所尝到的恐惧之苦，简直无法形容。我只能把它比作整整一座墓园的鬼魅，一齐朝我的脑中涌来。处在这样的心境、这样的时刻，单单是“有可能听见一声响”这件事本身，便几乎足以让我瘫软。就这样，即便在大白天、在空旷的山坡上，我也能靠想象出一些辨不清的声响把自己吓住；而我的想象力，在编造这类声响时，既新奇独创，又源源不绝。但我的心智太过活跃，不常受这等情绪左右。说实在的，倘若这种心境不止偶一为之地出现，生活几乎就难以忍受了。随着年岁渐长，我几乎已把它们彻底摆脱。然而，有时一种可怕的忧惧仍会攫住我——也许，那显露在第二视觉（second sight）这一天赋中的预知之力（据我老保姆所言，这天赋曾属于我的好几位先祖），到了我身上只是改换了品类，却未失其本性，将栖居之所从视觉迁到了听觉，由此才生出它的敏锐，以及我的恐惧与痛苦。
 
-## II. The Second Hearing / 二 · 第二次听闻
+## II. The Second Hearing / II. 第二次听闻
 
 ===Original===
 One summer evening, I had lingered longer than usual in my rocky retreat: I had lain half dreaming in the mouth of my cave, till the shadows of evening had fallen, and the gloaming had deepened halfway towards the night. But the night had no more terrors for me than the day. Indeed, in such regions there is a solitariness for which there seems a peculiar sense, and upon which the shadows of night sink with a strange relief, hiding from the eye the wide space which yet they throw more open to the imagination. When I lifted my head, only a star here and there caught my eye; but, looking intently into the depths of blue-grey, I saw that they were crowded with twinkles. The mountain rose before me, a huge mass of gloom; but its several peaks stood out against the sky with a clear, pure, sharp outline, and looked nearer to me than the bulk from which they rose heavenwards. One star trembled and throbbed upon the very tip of the loftiest, the central peak, which seemed the spire of a mighty temple where the light was worshipped—crowned, therefore, in the darkness, with the emblem of the day. I was lying, as I have said, with this fancy still in my thought, when suddenly I heard, clear, though faint and far away, the sound as of the iron-shod hoofs of a horse, in furious gallop along an uneven rocky surface. It was more like a distant echo than an original sound. It seemed to come from the face of the mountain, where no horse, I knew, could go at that speed, even if its rider courted certain destruction. There was a peculiarity, too, in the sound—a certain tinkle, or clank, which I fancied myself able, by auricular analysis, to distinguish from the body of the sound. Supposing the sound to be caused by the feet of a horse, the peculiarity was just such as would result from one of the shoes being loose. A terror—strange even to my experience—seized me, and I hastened home. The sounds gradually died away as I descended the hill. Could they have been an echo from some precipice of the mountain? I knew of no road lying so that, if a horse were galloping upon it, the sounds would be reflected from the mountain to me.
 
 ===Chinese===
-某个夏日傍晚，我在那片岩石避居处流连得比往常更久：我半卧在洞穴口做着白日梦，直到夜幕的阴影四合，薄暮（gloaming）向黑夜又深了一层。然而黑夜于我，并不比白昼更多几分可怖。说实在的，在这样的地方，有一种别具意味的孤寂，夜色沉沉地落在其上，竟生出一种奇异的抚慰——它遮住了眼中那片辽阔空旷，却又把它更敞开地抛给了想象。我抬起头时，只有稀疏几颗星映入眼帘；可当我凝神望进那蓝灰色的深处，才发觉那里早已簇满了闪烁的微光。那座山在我面前拔起，一团巨大的幽暗；但它的几座峰峦却以清晰、纯净、锐利的轮廓在天幕上凸显出来，显得比那浑然托举它们升向天际的庞大山体离我更近。最高、亦即居中的那座主峰之巅，颤动着、搏动着一颗星，那峰仿佛是一座崇奉光明的雄伟神庙的尖顶——于是在黑暗之中，它被加冕上了白昼的象征。如我所说，我正这样躺着，脑中还萦绕着这番遐想，忽听得一个声音，清晰，却又微弱而遥远，像是一匹钉了铁掌的马蹄，在崎岖不平的岩面上疯狂疾驰。那声音与其说是原声，不如说是远处的回响。它似乎从山壁那一面传来；而我深知，那山壁之上绝无马匹能以那种速度奔行，纵使骑手自取粉身碎骨也不能。那声音里还有一处异样——一种叮当、或铿锵的脆响，我自忖凭「听觉分析」便能把它从整体声响中辨析出来。倘若这声音确为一匹马的蹄足所致，那么这一异样，正与其中一只马蹄铁松脱所引起的效果相同。一阵恐惧——即便以我的阅历也觉陌生——攫住了我，我赶忙回家。下山途中，那声音渐渐消散。莫非是山中某处悬崖的回声？我想不出有哪条路的位置，能让一匹马在其上疾驰时，蹄声由山壁反射到我这里。
+
+某个夏日傍晚，我在那片岩石避居处流连得比往常更久：我半卧在洞穴口做着白日梦，直到夜幕的阴影四合，薄暮（gloaming）向黑夜又深了一层。然而黑夜于我，并不比白昼更多几分可怖。说实在的，在这样的地方，有一种别具意味的孤寂，夜色沉沉地落在其上，竟生出一种奇异的抚慰——它遮住了眼中那片辽阔空旷，却又把它更敞开地抛给了想象。我抬起头时，只有稀疏几颗星映入眼帘；可当我凝神望进那蓝灰色的深处，才发觉那里早已簇满了闪烁的微光。那座山在我面前拔起，一团巨大的幽暗；但它的几座峰峦却以清晰、纯净、锐利的轮廓在天幕上凸显出来，显得比那浑然托举它们升向天际的庞大山体离我更近。最高、亦即居中的那座主峰之巅，颤动着、搏动着一颗星，那峰仿佛是一座崇奉光明的雄伟神庙的尖顶——于是在黑暗之中，它被加冕上了白昼的象征。如我所说，我正这样躺着，脑中还萦绕着这番遐想，忽听得一个声音，清晰，却又微弱而遥远，像是一匹钉了铁掌的马蹄，在崎岖不平的岩面上疯狂疾驰。那声音与其说是原声，不如说是远处的回响。它似乎从山壁那一面传来；而我深知，那山壁之上绝无马匹能以那种速度奔行，纵使骑手自取粉身碎骨也不能。那声音里还有一处异样——一种叮当、或铿锵的脆响，我自忖凭“听觉分析”便能把它从整体声响中辨析出来。倘若这声音确为一匹马的蹄足所致，那么这一异样，正与其中一只马蹄铁松脱所引起的效果相同。一阵恐惧——即便以我的阅历也觉陌生——攫住了我，我赶忙回家。下山途中，那声音渐渐消散。莫非是山中某处悬崖的回声？我想不出有哪条路的位置，能让一匹马在其上疾驰时，蹄声由山壁反射到我这里。
 
 ===Original===
 The next day, in one of my rambles, I found myself near the cottage of my old foster-mother, who was distantly related to us, and was a trusted servant in the family at the time I was born. On the death of my mother, which took place almost immediately after my birth, she had taken the entire charge of me, and had brought me up, though with difficulty; for she used to tell me, I should never be either *folk* or *fairy*. For some years she had lived alone in a cottage, at the bottom of a deep green circular hollow, upon which, in walking over a healthy tableland, one came with a sudden surprise. I was her frequent visitor. She was a tall, thin, aged woman, with eager eyes, and well-defined clear-cut features. Her voice was harsh, but with an undertone of great tenderness. She was scrupulously careful in her attire, which was rather above her station. Altogether, she had much the bearing of a gentlewoman. Her devotion to me was quite motherly. Never having had any family of her own, although she had been the wife of one of my father’s shepherds, she expended the whole maternity of her nature upon me. She was always my first resource in any perplexity, for I was sure of all the help she could give me. And as she had much influence with my father, who was rather severe in his notions, I had had occasion to beg her interference. No necessity of this sort, however, had led to my visit on the present occasion.
 
 ===Chinese===
-次日，我在一次闲游中，不知不觉走到了老乳母的小屋附近。她与我们家沾着一点远亲，我出生那年，她是家中颇受信赖的仆人。我母亲在生下我之后几乎随即辞世，她便将我全权接手抚养，虽则颇费周章；因为她常对我说，我这辈子怕是既成不了「凡人」，也成不了「仙灵」。数年来她独自住在一座小屋里，那屋坐落在一处幽深翠绿的圆形凹地之底，人若走过一片长满石楠的高原台地，会蓦然撞见它。我是她那里的常客。她是个瘦高年迈的妇人，眼神热切，五官清晰分明、轮廓硬朗。她嗓音沙哑，底里却透着极大的温柔。她对衣着一丝不苟，穿戴得比她的身份还略胜一筹。总而言之，她颇有些良家妇人的气度。她待我的情分，完全是慈母一般的。她自己膝下无儿无女——尽管她曾是我父亲一个牧羊人的妻子——便把天性中全部的母性都倾注在我身上。每逢我为难困顿，她总是我头一个想到的依靠，因为我笃定她会把能给的助力都给我。又因她在父亲面前颇有分量，而父亲治家的理念颇为严厉，我有时便得求她出面斡旋。不过，今日我登门，倒并非为此类缘故。
+
+次日，我在一次闲游中，不知不觉走到了老乳母的小屋附近。她与我们家沾着一点远亲，我出生那年，她是家中颇受信赖的仆人。我母亲在生下我之后几乎随即辞世，她便将我全权接手抚养，虽则颇费周章；因为她常对我说，我这辈子怕是既成不了“凡人”，也成不了“仙灵”。数年来她独自住在一座小屋里，那屋坐落在一处幽深翠绿的圆形凹地之底，人若走过一片长满石楠的高原台地，会蓦然撞见它。我是她那里的常客。她是个瘦高年迈的妇人，眼神热切，五官清晰分明、轮廓硬朗。她嗓音沙哑，底里却透着极大的温柔。她对衣着一丝不苟，穿戴得比她的身份还略胜一筹。总而言之，她颇有些良家妇人的气度。她待我的情分，完全是慈母一般的。她自己膝下无儿无女——尽管她曾是我父亲一个牧羊人的妻子——便把天性中全部的母性都倾注在我身上。每逢我为难困顿，她总是我头一个想到的依靠，因为我笃定她会把能给的助力都给我。又因她在父亲面前颇有分量，而父亲治家的理念颇为严厉，我有时便得求她出面斡旋。不过，今日我登门，倒并非为此类缘故。
 
 ===Original===
 I ran down the side of the basin, and entered the little cottage. Nurse was seated on a chair by the wall, with her usual knitting, a stocking, in one hand; but her hands were motionless, and her eyes wide open and fixed. I knew that the neighbours stood rather in awe of her, on the ground that she had the second sight; but, although she often told us frightful enough stories, she had never alluded to such a gift as being in her possession. Now I concluded at once that she was *seeing*. I was confirmed in this conclusion when, seeming to come to herself suddenly, she covered her head with her plaid, and sobbed audibly, in spite of her efforts to command herself. But I did not dare to ask her any questions, nor did she attempt any excuse for her behaviour. After a few moments, she unveiled herself, rose, and welcomed me with her usual kindness; then got me some refreshment, and began to question me about matters at home. After a pause, she said suddenly: “When are you going to get your commission, Duncan, do you know?” I replied that I had heard nothing of it; that I did not think my father had influence or money enough to procure me one, and that I feared I should have no such good chance of distinguishing myself. She did not answer, but nodded her head three times, slowly and with compressed lips—apparently as much as to say, “I know better.”
 
 ===Chinese===
-我顺着凹地一侧奔下，走进那座小屋。保姆靠墙坐在椅上，一手照例拿着她正织的活计——一只袜子；可她的双手一动不动，双眼圆睁、定定地凝着。我知道邻居们对她颇有几分敬畏，缘由是她有「第二视觉」（the second sight）；然而，尽管她常给我们讲些够骇人的故事，她却从未暗示过自己拥有这般天赋。此刻我立刻断定，她正在「视」（seeing）。她像是猛地回过神来，用方格围巾蒙住了头，尽管竭力自制，仍发出了听得见的啜泣——这一幕证实了我的判断。但我不敢问她半句，她也不曾为自己的失态作任何辩解。过了片刻，她揭开头巾，站起身，照旧亲切地迎我；随后给我张罗了些点心，问起家里的种种。停了一阵，她忽然开口：「邓肯，你那委任状几时能下来，你可知道？」我答说毫无消息；又说我想父亲没有那么大的门路、也没有那么多钱为我谋得一职，只怕我不会有那样建功扬名的好机会。她没有作答，只是慢慢点了三次头，双唇紧抿——那神情分明是在说：「我心里有数。」
+
+我顺着凹地一侧奔下，走进那座小屋。保姆靠墙坐在椅上，一手照例拿着她正织的活计——一只袜子；可她的双手一动不动，双眼圆睁、定定地凝着。我知道邻居们对她颇有几分敬畏，缘由是她有“第二视觉”（the second sight）；然而，尽管她常给我们讲些够骇人的故事，她却从未暗示过自己拥有这般天赋。此刻我立刻断定，她正在“视”（seeing）。她像是猛地回过神来，用方格围巾蒙住了头，尽管竭力自制，仍发出了听得见的啜泣——这一幕证实了我的判断。但我不敢问她半句，她也不曾为自己的失态作任何辩解。过了片刻，她揭开头巾，站起身，照旧亲切地迎我；随后给我张罗了些点心，问起家里的种种。停了一阵，她忽然开口：“邓肯，你那委任状几时能下来，你可知道？”我答说毫无消息；又说我想父亲没有那么大的门路、也没有那么多钱为我谋得一职，只怕我不会有那样建功扬名的好机会。她没有作答，只是慢慢点了三次头，双唇紧抿——那神情分明是在说：“我心里有数。”
 
 ===Original===
 Just as I was leaving her, it occurred to me to mention that I had heard an odd sound the night before. She turned towards me, and looked at me fixedly. “What was it like, Duncan, my dear?”
@@ -48,17 +51,19 @@ Just as I was leaving her, it occurred to me to mention that I had heard an odd 
 “Duncan, Duncan, my darling!” she said, in a low, trembling voice, but with passionate earnestness, “you did not hear it? Tell me that you did not hear it! You only want to frighten poor old nurse: someone has been telling you the story!”
 
 ===Chinese===
-就在我向她告辞之际，我忽然想起该提一句：昨夜我听见了一个古怪的声响。她转过身来，定定地看着我。「那是什么样的声响，邓肯，我的好孩子？」
 
-「像一匹马蹄铁松脱着还在疾驰。」我答道。
+就在我向她告辞之际，我忽然想起该提一句：昨夜我听见了一个古怪的声响。她转过身来，定定地看着我。“那是什么样的声响，邓肯，我的好孩子？”
 
-「邓肯，邓肯，我的心肝！」她说，声音低而发颤，却带着热烈的恳切，「你没有真的听见吧？告诉我你没听见！你不过是想吓唬可怜的老保姆罢了：一定是有人把那桩事讲给你听了！」
+“像一匹马蹄铁松脱着还在疾驰。”我答道。
+
+“邓肯，邓肯，我的心肝！”她说，声音低而发颤，却带着热烈的恳切，“你没有真的听见吧？告诉我你没听见！你不过是想吓唬可怜的老保姆罢了：一定是有人把那桩事讲给你听了！”
 
 ===Original===
 It was my turn to be frightened now; for the matter became at once associated with my fears as to the possible nature of my auricular peculiarities. I assured her that nothing was farther from my intention than to frighten her; that, on the contrary, she had rather alarmed me; and I begged her to explain. But she sat down white and trembling, and did not speak. Presently, however, she rose again, and saying, “I have known it happen sometimes without anything very bad following,” began to put away the basin and plate I had been using, as if she would compel herself to be calm before me. I renewed my entreaties for an explanation, but without avail. She begged me to be content for a few days, as she was quite unable to tell the story at present. She promised, however, of her own accord, that before I left home she would tell me all she knew.
 
 ===Chinese===
-这回轮到我害怕了；因为这事立刻与我那「听觉特异」可能本质如何的种种忧虑勾连了起来。我向她保证，我绝无半点要吓她的意思；恰恰相反，倒是她把我吓着了；我求她说个明白。可她脸色发白、浑身发抖地坐下，一言不发。不过片刻之后，她又站起身来，一边说着「据我所知，这事儿有时发生了，倒也不见得就跟着什么大祸」，一边动手收拾我用过的盆碟，仿佛要强自在我面前镇定下来。我再三央求她给个解释，却无济于事。她求我暂且按捺几天，说她此刻实在讲不了这桩故事。不过她主动应承：在我离家之前，她定会把所知的一切都告诉我。
+
+这回轮到我害怕了；因为这事立刻与我那“听觉特异”可能本质如何的种种忧虑勾连了起来。我向她保证，我绝无半点要吓她的意思；恰恰相反，倒是她把我吓着了；我求她说个明白。可她脸色发白、浑身发抖地坐下，一言不发。不过片刻之后，她又站起身来，一边说着“据我所知，这事儿有时发生了，倒也不见得就跟着什么大祸”，一边动手收拾我用过的盆碟，仿佛要强自在我面前镇定下来。我再三央求她给个解释，却无济于事。她求我暂且按捺几天，说她此刻实在讲不了这桩故事。不过她主动应承：在我离家之前，她定会把所知的一切都告诉我。
 
 ===Original===
 The next day a letter arrived announcing the death of a distant relation, through whose influence my father had had a lingering hope of obtaining an appointment for me. There was nothing left but to look out for a situation as tutor.
@@ -72,7 +77,8 @@ The next day a letter arrived announcing the death of a distant relation, throug
 I was now almost nineteen. I had completed the usual curriculum of study at one of the Scotch universities; and, possessed of a fair knowledge of mathematics and physics, and what I considered rather more than a good foundation for classical and metaphysical acquirement, I resolved to apply for the first suitable situation that offered. But I was spared the trouble. A certain Lord Hilton, an English nobleman, residing in one of the midland counties, having heard that one of my father’s sons was desirous of such a situation, wrote to him, offering me the post of tutor to his two boys, of the ages of ten and twelve. He had been partly educated at a Scotch university; and this, it may be, had prejudiced him in favour of a Scotch tutor; while an ancient alliance of the families by marriage was supposed by my nurse to be the reason of his offering me the situation. Of this connection, however, my father said nothing to me, and it went for nothing in my anticipations. I was to receive a hundred pounds a year, and to hold in the family the position of a gentleman, which might mean anything or nothing, according to the disposition of the heads of the family. Preparations for my departure were immediately commenced. I set out one evening for the cottage of my old nurse, to bid her goodbye for many months, probably years. I was to leave the next day for Edinburgh, on my way to London, whence I had to repair by coach to my new abode—almost to me like the land beyond the grave, so little did I know about it, and so wide was the separation between it and my home. The evening was sultry when I began my walk, and before I arrived at its end, the clouds rising from all quarters of the horizon, and especially gathering around the peaks of the mountain, betokened the near approach of a thunderstorm. This was a great delight to me. Gladly would I take leave of my home with the memory of a last night of tumultuous magnificence; followed, probably, by a day of weeping rain, well suited to the mood of my own heart in bidding farewell to the best of parents and the dearest of homes. Besides, in common with most Scotchmen who are young and hardy enough to be unable to realise the existence of coughs and rheumatic fevers, it was a positive pleasure to me to be out in rain, hail, or snow.
 
 ===Chinese===
-此时我年将十九。我已在苏格兰一所大学修毕了寻常的课程；凭着尚算扎实的数学与物理学识，又自忖于古典之学与思辨之学，已打下胜过"良好基础"的根基，便决意去谋头一个合宜的差事。然而这番周折，竟有人替我省了。有一位希尔顿勋爵（Lord Hilton），英格兰人，贵族，居于中部诸郡（the midland counties），听闻我父亲有个儿子正想寻这样一份差事，便写信给他，许我去做他家两个男孩——一个十岁、一个十二岁——的家庭教师。他自己在苏格兰的大学里读过一阵书，说不定正因如此，才偏向于要一位苏格兰籍的先生；而我的老保姆则以为，他之所以把这份差事给我，乃因两家之间有一桩由婚姻结成的远年旧谊。关于这层瓜葛，父亲对我只字未提，我在憧憬前程时也全不曾把它放在心上。我每年将得一百镑薪俸，并在那人家中居于"绅士"之位——这话或意味着什么都有，或意味着什么都没有，全看这家主事人的脾性。动身的诸般准备即刻着手做起。一日傍晚，我动身往老保姆的小屋去，为的是与她作别——这一别恐要历经数月，甚或数年。次日我便要启程赴爱丁堡（Edinburgh），取道伦敦（London），再从那里乘驿车赶往新的居所——那地方在我心中，几乎如同坟茔彼岸之地，我于它几乎一无所知，它与我的家之间又隔着迢迢天涯。我起程时傍晚闷热，未至终点，四面八方已升起云来，在那座山的群峰之上聚得尤紧，分明预示着雷暴将至。这于我却是一桩大大的快事。我乐于带着这样一个夜晚的记忆告别故园——一夜狂乱壮丽的喧嚣——其后多半还会继之以一个雨泪滂沱的白昼，正合我这颗心向最好的双亲、最可爱的家园道别时的心境。况且，凡年轻壮健、根本体认不到咳嗽与风湿热为何物的苏格兰人，多以为冒雨、冲雹、踏雪而行乃是确确实实的乐事，我亦与众人无异。
+
+此时我年将十九。我已在苏格兰一所大学修毕了寻常的课程；凭着尚算扎实的数学与物理学识，又自忖于古典之学与思辨之学，已打下胜过“良好基础”的根基，便决意去谋头一个合宜的差事。然而这番周折，竟有人替我省了。有一位希尔顿勋爵（Lord Hilton），英格兰人，贵族，居于中部诸郡（the midland counties），听闻我父亲有个儿子正想寻这样一份差事，便写信给他，许我去做他家两个男孩——一个十岁、一个十二岁——的家庭教师。他自己在苏格兰的大学里读过一阵书，说不定正因如此，才偏向于要一位苏格兰籍的先生；而我的老保姆则以为，他之所以把这份差事给我，乃因两家之间有一桩由婚姻结成的远年旧谊。关于这层瓜葛，父亲对我只字未提，我在憧憬前程时也全不曾把它放在心上。我每年将得一百镑薪俸，并在那人家中居于“绅士”之位——这话或意味着什么都有，或意味着什么都没有，全看这家主事人的脾性。动身的诸般准备即刻着手做起。一日傍晚，我动身往老保姆的小屋去，为的是与她作别——这一别恐要历经数月，甚或数年。次日我便要启程赴爱丁堡（Edinburgh），取道伦敦（London），再从那里乘驿车赶往新的居所——那地方在我心中，几乎如同坟茔彼岸之地，我于它几乎一无所知，它与我的家之间又隔着迢迢天涯。我起程时傍晚闷热，未至终点，四面八方已升起云来，在那座山的群峰之上聚得尤紧，分明预示着雷暴将至。这于我却是一桩大大的快事。我乐于带着这样一个夜晚的记忆告别故园——一夜狂乱壮丽的喧嚣——其后多半还会继之以一个雨泪滂沱的白昼，正合我这颗心向最好的双亲、最可爱的家园道别时的心境。况且，凡年轻壮健、根本体认不到咳嗽与风湿热为何物的苏格兰人，多以为冒雨、冲雹、踏雪而行乃是确确实实的乐事，我亦与众人无异。
 
 ===Original===
 “I am come to bid you goodbye, Margaret; and to hear the story which you promised to tell me before I left home: I go tomorrow.”
@@ -80,9 +86,10 @@ I was now almost nineteen. I had completed the usual curriculum of study at one 
 “Do you go so soon, my darling? Well, it will be an awful night to tell it in; but, as I promised, I suppose I must.”
 
 ===Chinese===
-"我是来与你告别的，玛格丽特（Margaret）；也是来听你答应过临行前要讲给我听的那个故事——我明日就走。"
 
-"你这么快就要走吗，我的心肝？也罢，挑这么个可怖的夜晚来讲它，可既然我应承过你，想来是非讲不可了。"
+“我是来与你告别的，玛格丽特（Margaret）；也是来听你答应过临行前要讲给我听的那个故事——我明日就走。”
+
+“你这么快就要走吗，我的心肝？也罢，挑这么个可怖的夜晚来讲它，可既然我应承过你，想来是非讲不可了。”
 
 ===Original===
 At the moment, two or three great drops of rain, the first of the storm, fell down the wide chimney, exploding in the clear turf-fire.
@@ -90,9 +97,10 @@ At the moment, two or three great drops of rain, the first of the storm, fell do
 “Yes, indeed you must,” I replied.
 
 ===Chinese===
+
 正说着，两三滴大雨点——这场暴风雨的头一阵——落进宽宽的烟囱里，噼啪炸开在那明亮的草皮火上。
 
-"是呀，你确实得讲。"我答道。
+“是呀，你确实得讲。”我答道。
 
 ===Original===
 After a short pause, she commenced. Of course she spoke in Gaelic; and I translate from my recollection of the Gaelic; but rather from the impression left upon my mind, than from any recollection of the words. She drew her chair near the fire, which we had reason to fear would soon be put out by the falling rain, and began.
@@ -104,19 +112,22 @@ After a short pause, she commenced. Of course she spoke in Gaelic; and I transla
 “How old the story is, I do not know. It has come down through many generations. My grandmother told it to me as I tell it to you; and her mother and my mother sat beside, never interrupting, but nodding their heads at every turn. Almost it ought to begin like the fairy tales, ‘Once upon a time,’—it took place so long ago; but it is too dreadful and too true to tell like a fairy tale.—There were two brothers, sons of the chief of our clan, but as different in appearance and disposition as two men could be. The elder was fair-haired and strong, much given to hunting and fishing; fighting too, upon occasion, I dare say, when they made a foray upon the Saxon, to get back a mouthful of their own. But he was gentleness itself to everyone about him, and the very soul of honour in all his doings. The younger was very dark in complexion, and tall and slender compared to his brother. He was very fond of book-learning, which, they say, was an uncommon taste in those times. He did not care for any sports or bodily exercises but one; and that, too, was unusual in these parts. It was horsemanship. He was a fierce rider, and as much at home in the saddle as in his study-chair. You may think that, so long ago, there was not much fit room for riding hereabouts; but, fit or not fit, he rode. From his reading and riding, the neighbours looked doubtfully upon him, and whispered about the black art. He usually bestrode a great powerful black horse, without a white hair on him; and people said it was either the devil himself, or a demon-horse from the devil’s own stud. What favoured this notion was, that, in or out of the stable, the brute would let no other than his master go near him. Indeed, no one would venture, after he had killed two men, and grievously maimed a third, tearing him with his teeth and hoofs like a wild beast. But to his master he was obedient as a hound, and would even tremble in his presence sometimes.
 
 ===Chinese===
-"这故事有多古老，我也不晓得。它历经许多代人流传下来。我祖母怎样讲给我听，我便怎样讲给你听；她的母亲和我的母亲坐在一旁，从不插嘴，只在每一个转折处连连点头。它几乎该像童话那样起头——'从前'——因为那是太久太久以前的事了；可它又太可怖、太真实，不能当童话来讲。——从前有兄弟二人，是我们氏族首领的儿子，可二人的相貌与性情，竟有如天壤之别。兄长金发，体魄雄健，酷嗜狩猎与垂钓；遇着出征，我想也必不甘后人——那时候他们常去劫掠撒克逊人（the Saxon），好夺回一口本该属于自己的东西。然而他对身边众人，却又温存体贴至极，所行所为，无不以荣誉为立身之本。弟弟肤色黧黑，较之乃兄，身量高而单薄。他极好读书，据说在那个年代，这是少见的癖好。种种游猎武戏他一概不喜，唯独钟情一样；而那一样，在这些地方也是稀罕的——便是马术。他是个暴烈的骑手，在马鞍之上，犹如在书斋的座椅上一般安适。你或以为，在那么久远的年月，这附近并无多少宜于驰骋的去处；可是宜与不宜，他只管骑。因了他的好读书与好驰马，邻里看他都满腹狐疑，私底下嘀咕着什么邪术黑巫。他胯下常是一匹高大神骏的黑马，通体不见一根杂毛；人们便说，那要么就是魔鬼本尊，要么就是魔鬼自家马厩里牵出来的一匹妖马。助长这种说法的是：无论是在厩中还是在厩外，那畜生除了主人，谁也不肯挨近。说实话，在它踢死两人、又将第三人撕得血肉模糊——用牙用蹄如野兽一般——之后，再没人敢上前了。可它在主人面前，却驯顺得像条猎犬，有时甚至在他跟前瑟瑟发抖。
+
+“这故事有多古老，我也不晓得。它历经许多代人流传下来。我祖母怎样讲给我听，我便怎样讲给你听；她的母亲和我的母亲坐在一旁，从不插嘴，只在每一个转折处连连点头。它几乎该像童话那样起头——‘从前’——因为那是太久太久以前的事了；可它又太可怖、太真实，不能当童话来讲。——从前有兄弟二人，是我们氏族首领的儿子，可二人的相貌与性情，竟有如天壤之别。兄长金发，体魄雄健，酷嗜狩猎与垂钓；遇着出征，我想也必不甘后人——那时候他们常去劫掠撒克逊人（the Saxon），好夺回一口本该属于自己的东西。然而他对身边众人，却又温存体贴至极，所行所为，无不以荣誉为立身之本。弟弟肤色黧黑，较之乃兄，身量高而单薄。他极好读书，据说在那个年代，这是少见的癖好。种种游猎武戏他一概不喜，唯独钟情一样；而那一样，在这些地方也是稀罕的——便是马术。他是个暴烈的骑手，在马鞍之上，犹如在书斋的座椅上一般安适。你或以为，在那么久远的年月，这附近并无多少宜于驰骋的去处；可是宜与不宜，他只管骑。因了他的好读书与好驰马，邻里看他都满腹狐疑，私底下嘀咕着什么邪术黑巫。他胯下常是一匹高大神骏的黑马，通体不见一根杂毛；人们便说，那要么就是魔鬼本尊，要么就是魔鬼自家马厩里牵出来的一匹妖马。助长这种说法的是：无论是在厩中还是在厩外，那畜生除了主人，谁也不肯挨近。说实话，在它踢死两人、又将第三人撕得血肉模糊——用牙用蹄如野兽一般——之后，再没人敢上前了。可它在主人面前，却驯顺得像条猎犬，有时甚至在他跟前瑟瑟发抖。
 
 ===Original===
 “The youth’s temper corresponded to his habits. He was both gloomy and passionate. Prone to anger, he had never been known to forgive. Debarred from anything on which he had set his heart, he would have gone mad with longing if he had not gone mad with rage. His soul was like the night around us now, dark, and sultry, and silent, but lighted up by the red levin of wrath and torn by the bellowings of thunder-passion. He must have his will: hell might have his soul. Imagine, then, the rage and malice in his heart, when he suddenly became aware that an orphan girl, distantly related to them, who had lived with them for nearly two years, and whom he had loved for almost all that period, was loved by his elder brother, and loved him in return. He flung his right hand above his head, swore a terrible oath that if he might not, his brother should not, rushed out of the house, and galloped off among the hills.
 
 ===Chinese===
-"这少年的性情，正与他的习性相副。他阴郁而又暴戾。动辄发怒，从无宽恕之名。凡是他心头所系之物，若被横加阻断，他若不因渴慕而狂，便要因暴怒而疯。他的灵魂就像此刻围裹着我们的夜——幽暗、闷热、死寂——却被怒火的红电照得通明，被雷鸣般的激情撕扯得支离破碎。他非达目的不可：哪怕将灵魂交予地狱。那么，你且想象他心头是何等的狂怒与怨毒——当他骤然发觉，一个与他们沾着一点远亲的孤女，在他们家中住了将近两年，而他也爱了她几乎整整两年，竟被他的兄长所爱，并且也爱他的兄长。他把右手往头顶一挥，发下一个可怖的毒誓：既然他得不到，他的兄弟也休想得到；随即冲出屋外，纵马驰入了群山之间。
+
+“这少年的性情，正与他的习性相副。他阴郁而又暴戾。动辄发怒，从无宽恕之名。凡是他心头所系之物，若被横加阻断，他若不因渴慕而狂，便要因暴怒而疯。他的灵魂就像此刻围裹着我们的夜——幽暗、闷热、死寂——却被怒火的红电照得通明，被雷鸣般的激情撕扯得支离破碎。他非达目的不可：哪怕将灵魂交予地狱。那么，你且想象他心头是何等的狂怒与怨毒——当他骤然发觉，一个与他们沾着一点远亲的孤女，在他们家中住了将近两年，而他也爱了她几乎整整两年，竟被他的兄长所爱，并且也爱他的兄长。他把右手往头顶一挥，发下一个可怖的毒誓：既然他得不到，他的兄弟也休想得到；随即冲出屋外，纵马驰入了群山之间。
 
 ===Original===
 “The orphan was a beautiful girl, tall, pale, and slender, with plentiful dark hair, which, when released from the snood, rippled down below her knees. Her appearance formed a strong contrast with that of her favoured lover, while there was some resemblance between her and the younger brother. This fact seemed, to his fierce selfishness, ground for a prior claim.
 
 ===Chinese===
-"那孤女生得极美，身量修长，肤色苍白，体态轻盈，一头浓密的黑发，一旦从发带中解放出来，便如波涛般垂至膝下。她的容止与她那位蒙她青睐的情人恰成强烈对照，而与那弟弟之间，倒有几分相似。这一层，在他那暴烈的私心看来，便是他先着人、先有主张的凭据。
+
+“那孤女生得极美，身量修长，肤色苍白，体态轻盈，一头浓密的黑发，一旦从发带中解放出来，便如波涛般垂至膝下。她的容止与她那位蒙她青睐的情人恰成强烈对照，而与那弟弟之间，倒有几分相似。这一层，在他那暴烈的私心看来，便是他先着人、先有主张的凭据。
 
 ===Original===
 “It may appear strange that a man like him should not have had instant recourse to his superior and hidden knowledge, by means of which he might have got rid of his rival with far more of certainty and less of risk; but I presume that, for the moment, his passion overwhelmed his consciousness of skill. Yet I do not suppose that he foresaw the mode in which his hatred was about to operate. At the moment when he learned their mutual attachment, probably through a domestic, the lady was on her way to meet her lover as he returned from the day’s sport. The appointed place was on the edge of a deep, rocky ravine, down in whose dark bosom brawled and foamed a little mountain torrent. You know the place, Duncan, my dear, I dare say.”
@@ -124,7 +135,8 @@ After a short pause, she commenced. Of course she spoke in Gaelic; and I transla
 (Here she gave me a minute description of the spot, with directions how to find it.)
 
 ===Chinese===
-"像他这等人，竟没有立刻诉诸自己所通晓的那隐秘高超之学——借那手段，他本可更有把握、更少凶险地除去情敌——这听来或许奇怪；但我料想，那一刻他的激情盖过了他对自家伎俩的自觉。可我也并不以为，他当时便已预见到他的仇恨将以何种方式发作。在他得知二人两情相悦的那一刻——多半是从一个仆人口中得知的——那女子正动身去迎她打了一日野味归来的情人。二人相约之地，在一道幽深多石的岩壑边上，壑底幽暗的怀抱中，一条山涧奔腾着、翻起白沫。那地方，邓肯，我的心肝，我想你是晓得的。"
+
+“像他这等人，竟没有立刻诉诸自己所通晓的那隐秘高超之学——借那手段，他本可更有把握、更少凶险地除去情敌——这听来或许奇怪；但我料想，那一刻他的激情盖过了他对自家伎俩的自觉。可我也并不以为，他当时便已预见到他的仇恨将以何种方式发作。在他得知二人两情相悦的那一刻——多半是从一个仆人口中得知的——那女子正动身去迎她打了一日野味归来的情人。二人相约之地，在一道幽深多石的岩壑边上，壑底幽暗的怀抱中，一条山涧奔腾着、翻起白沫。那地方，邓肯，我的心肝，我想你是晓得的。”
 
 （此处她把这地点细细向我描绘了一番，又教我如何才能寻到它。）
 
@@ -132,13 +144,15 @@ After a short pause, she commenced. Of course she spoke in Gaelic; and I transla
 “Whether anyone saw what I am about to relate, or whether it was put together afterwards, I cannot tell. The story is like an old tree—so old that it has lost the marks of its growth. But this is how my grandmother told it to me.—An evil chance led him in the right direction. The lovers, startled by the sound of the approaching horse, parted in opposite directions along a narrow mountain-path on the edge of the ravine. Into this path he struck at a point near where the lovers had met, but to opposite sides of which they had now receded; so that he was between them on the path. Turning his horse up the course of the stream, he soon came in sight of his brother on the ledge before him. With a suppressed scream of rage, he rode headlong at him, and ere he had time to make the least defence, hurled him over the precipice. The helplessness of the strong man was uttered in one single despairing cry as he shot into the abyss. Then all was still. The sound of his fall could not reach the edge of the gulf. Divining in a moment that the lady, whose name was Elsie, must have fled in the opposite direction, he reined his steed on his haunches. He could touch the precipice with his bridle-hand half outstretched; his sword-hand half outstretched would have dropped a stone to the bottom of the ravine. There was no room to wheel. One desperate practicability alone remained. Turning his horse’s head towards the edge, he compelled him, by means of the powerful bit, to rear till he stood almost erect; and so, his body swaying over the gulf, with quivering and straining muscles, to turn on his hind-legs. Having completed the half-circle, he let him drop, and urged him furiously in the opposite direction. It must have been by the devil’s own care that he was able to continue his gallop along that ledge of rock.
 
 ===Chinese===
-"我说下来这些，究竟有没有人亲眼瞧见，还是事后才被人拼凑出来的，我无从晓得。这故事就像一棵老树——老得连生长的痕迹都已磨灭。可我祖母便是这样讲给我听的。——一股邪缘引他走了正路。那对情人被渐近的马蹄声惊动，便沿着崖边一条狭窄的山径，各向相反的方向避去。他恰在二人相会之处附近扑上这条小径，而此时他们已退向径的两端；于是他便居于二人之间。他策马溯流而上，不多时便望见兄长在前方的岩架上。他压低一声狂怒的尖叫，纵马直冲过去，趁兄长来不及作丝毫抵挡，便把他掀下了悬崖。那壮士的无力回天，尽凝作一声绝望的呼号，随他一同坠入深渊。而后万籁俱寂。他坠落的声响，连崖边都到不了。他霎时便料定，那名叫埃尔西（Elsie）的女子，必已朝相反方向逃去，便猛地勒马，叫它坐回后蹄上。他勒缰的那只手微微伸出，几乎可触到悬崖；持剑的那只手若也微微一伸，便能将一块石头直落到壑底。根本没有回旋的余地。唯有一桩拼死可行之计尚存。他把马头朝向崖边，借着那副厉害的马衔铁逼它人立而起，几乎直立；而后，马身悬在深渊之上，筋肉颤栗绷紧，就凭两条后腿转了半个圈。半圈既成，他放它落下，发疯般地朝相反方向催它疾驰。他能沿着那道岩架继续飞奔，必是得了魔鬼亲自照看。
+
+“我说下来这些，究竟有没有人亲眼瞧见，还是事后才被人拼凑出来的，我无从晓得。这故事就像一棵老树——老得连生长的痕迹都已磨灭。可我祖母便是这样讲给我听的。——一股邪缘引他走了正路。那对情人被渐近的马蹄声惊动，便沿着崖边一条狭窄的山径，各向相反的方向避去。他恰在二人相会之处附近扑上这条小径，而此时他们已退向径的两端；于是他便居于二人之间。他策马溯流而上，不多时便望见兄长在前方的岩架上。他压低一声狂怒的尖叫，纵马直冲过去，趁兄长来不及作丝毫抵挡，便把他掀下了悬崖。那壮士的无力回天，尽凝作一声绝望的呼号，随他一同坠入深渊。而后万籁俱寂。他坠落的声响，连崖边都到不了。他霎时便料定，那名叫埃尔西（Elsie）的女子，必已朝相反方向逃去，便猛地勒马，叫它坐回后蹄上。他勒缰的那只手微微伸出，几乎可触到悬崖；持剑的那只手若也微微一伸，便能将一块石头直落到壑底。根本没有回旋的余地。唯有一桩拼死可行之计尚存。他把马头朝向崖边，借着那副厉害的马衔铁逼它人立而起，几乎直立；而后，马身悬在深渊之上，筋肉颤栗绷紧，就凭两条后腿转了半个圈。半圈既成，他放它落下，发疯般地朝相反方向催它疾驰。他能沿着那道岩架继续飞奔，必是得了魔鬼亲自照看。
 
 ===Original===
 “He soon caught sight of the maiden. She was leaning, half fainting, against the precipice. She had heard her lover’s last cry, and although it had conveyed no suggestion of his voice to her ear, she trembled from head to foot, and her limbs would bear her no farther. He checked his speed, rode gently up to her, lifted her unresisting, laid her across the shoulders of his horse, and, riding carefully till he reached a more open path, dashed again wildly along the mountainside. The lady’s long hair was shaken loose, and dropped trailing on the ground. The horse trampled upon it, and stumbled, half dragging her from the saddlebow. He caught her, lifted her up, and looked at her face. She was dead. I suppose he went mad. He laid her again across the saddle before him, and rode on, reckless whither. Horse, and man, and maiden were found the next day, lying at the foot of a cliff, dashed to pieces. It was observed that a hind-shoe of the horse was loose and broken. Whether this had been the cause of his fall, could not be told; but ever when he races, as race he will, till the day of doom, along that mountainside, his gallop is mingled with the clank of the loose and broken shoe. For, like the sin, the punishment is awful: he shall carry about for ages the phantom-body of the girl, knowing that her soul is away, sitting with the soul of his brother, down in the deep ravine, or scaling with him the topmost crags of the towering mountain-peaks. There are some who, from time to time, see the doomed man careering along the face of the mountain, with the lady hanging across the steed; and they say it always betokens a storm, such as this which is now raving around us.”
 
 ===Chinese===
-"他很快便望见了那少女。她正半晕半醒地倚在悬崖上。她听见了情人最后那一声呼号，虽说那声音传到她耳中时已不似他的嗓音，她却从头到脚直打哆嗦，两条腿再也挪不动一步。他收住速度，缓缓策马近前，将她毫不挣扎地抱起，横搁在马的肩隆上，小心翼翼地骑行着，直到寻见一条较宽敞的路，便又疯狂地顺着山坡疾驰而去。那女子长长的头发散落下来，拖曳在地。马蹄踏住了那头发，一个趔趄，险些把她从鞍弓上扯下来。他一把接住她，将她托起，端详她的脸。她已经死了。我料他是发了疯。他又把她横搁在身前的鞍上，继续策马前行，全不顾奔向何方。第二天，人、马与少女俱被发现，横在一处崖脚之下，摔得粉身碎骨。有人留意到，马的一只后蹄铁已经松脱碎裂。这是否便是它坠马的根由，无从得知；可每逢他奔驰——而他必将奔驰，直到末日审判那日——顺着那道山坡，他的疾驰里总夹杂着那松脱碎裂的马蹄铁叮当作响之声。因为，与那罪愆一般无二，这刑罚亦是可怖：他要在悠悠百代里驮着那女子的幻身游荡，明知她的灵魂早已不在——而是与他的兄长同坐那深壑之底，又或与他一同攀上那摩天危峰的最险峻处。不时有人瞧见那受永罚之人策马掠过山面，那女子横悬于马背之上；人们说，这总预示着一场风暴——就像此刻在我们四周咆哮的这一场。"
+
+“他很快便望见了那少女。她正半晕半醒地倚在悬崖上。她听见了情人最后那一声呼号，虽说那声音传到她耳中时已不似他的嗓音，她却从头到脚直打哆嗦，两条腿再也挪不动一步。他收住速度，缓缓策马近前，将她毫不挣扎地抱起，横搁在马的肩隆上，小心翼翼地骑行着，直到寻见一条较宽敞的路，便又疯狂地顺着山坡疾驰而去。那女子长长的头发散落下来，拖曳在地。马蹄踏住了那头发，一个趔趄，险些把她从鞍弓上扯下来。他一把接住她，将她托起，端详她的脸。她已经死了。我料他是发了疯。他又把她横搁在身前的鞍上，继续策马前行，全不顾奔向何方。第二天，人、马与少女俱被发现，横在一处崖脚之下，摔得粉身碎骨。有人留意到，马的一只后蹄铁已经松脱碎裂。这是否便是它坠马的根由，无从得知；可每逢他奔驰——而他必将奔驰，直到末日审判那日——顺着那道山坡，他的疾驰里总夹杂着那松脱碎裂的马蹄铁叮当作响之声。因为，与那罪愆一般无二，这刑罚亦是可怖：他要在悠悠百代里驮着那女子的幻身游荡，明知她的灵魂早已不在——而是与他的兄长同坐那深壑之底，又或与他一同攀上那摩天危峰的最险峻处。不时有人瞧见那受永罚之人策马掠过山面，那女子横悬于马背之上；人们说，这总预示着一场风暴——就像此刻在我们四周咆哮的这一场。”
 
 ===Original===
 I had not noticed till now, so absorbed had I been in her tale, that the storm had risen to a very ecstasy of fury.
@@ -150,7 +164,8 @@ I had not noticed till now, so absorbed had I been in her tale, that the storm h
 “They say, likewise, that the lady’s hair is still growing; for, every time they see her, it is longer than before; and that now such is its length and the headlong speed of the horse, that it floats and streams out behind, like one of those curved clouds, like a comet’s tail, far up in the sky; only the cloud is white, and the hair dark as night. And they say it will go on growing till the Last Day, when the horse will falter and her hair will gather in; and the horse will fall, and the hair will twist, and twine, and wreathe itself like a mist of threads about him, and blind him to everything but her. Then the body will rise up within it, face to face with him, animated by a fiend, who, twining her arms around him, will drag him down to the bottomless pit.”
 
 ===Chinese===
-"人们还说，那女子的头发至今仍在生长；因为每回他们瞧见她，那头发总比上回更长；又说如今那头发已长得——加上马那不顾一切的狂奔——竟飘飘荡荡曳在身后，宛如天际高处那些弯弯的云，宛如彗星的尾巴；只不过那云是白的，而那头发黑如暗夜。他们还说，那头发要一直长下去，直长到最后审判之日；那时马将踉跄失蹄，她的发也将收拢而来；马将倒下，那发将缠绕、纠结，如一缕游丝般的雾，将他层层裹住，叫他眼前除她之外什么都看不见。于是那幻身便要在发中直立起来，与他面面相对，为一个恶魔所凭附；那恶魔伸出双臂缠住他，要把他拖入无底深渊。"
+
+“人们还说，那女子的头发至今仍在生长；因为每回他们瞧见她，那头发总比上回更长；又说如今那头发已长得——加上马那不顾一切的狂奔——竟飘飘荡荡曳在身后，宛如天际高处那些弯弯的云，宛如彗星的尾巴；只不过那云是白的，而那头发黑如暗夜。他们还说，那头发要一直长下去，直长到最后审判之日；那时马将踉跄失蹄，她的发也将收拢而来；马将倒下，那发将缠绕、纠结，如一缕游丝般的雾，将他层层裹住，叫他眼前除她之外什么都看不见。于是那幻身便要在发中直立起来，与他面面相对，为一个恶魔所凭附；那恶魔伸出双臂缠住他，要把他拖入无底深渊。”
 
 ===Original===
 I may mention something which now occurred, and which had a strange effect on my old nurse. It illustrates the assertion that we see around us only what is within us: marvellous things enough will show themselves to the marvellous mood.—During a short lull in the storm, just as she had finished her story, we heard the sound of iron-shod hoofs approaching the cottage. There was no bridle-way into the glen. A knock came to the door, and, on opening it, we saw an old man seated on a horse, with a long slenderly-filled sack lying across the saddle before him. He said he had lost the path in the storm, and, seeing the light, had scrambled down to inquire his way. I perceived at once, from the scared and mysterious look of the old woman’s eyes, that she was persuaded that this appearance had more than a little to do with the awful rider, the terrific storm, and myself who had heard the sound of the phantom-hoofs. As he ascended the hill, she looked after him, with wide and pale but unshrinking eyes; then turning in, shut and locked the door behind her, as by a natural instinct. After two or three of her significant nods, accompanied by the compression of her lips, she said:—
@@ -162,7 +177,8 @@ I may mention something which now occurred, and which had a strange effect on my
 “He need not think to take me in, wizard as he is, with his disguises. I can see him through them all. Duncan, my dear, when you suspect anything, do not be too incredulous. This human demon is of course a wizard still, and knows how to make himself, as well as anything he touches, take a quite different appearance from the real one; only every appearance must bear some resemblance, however distant, to the natural form. That man you saw at the door was the phantom of which I have been telling you. What he is after now, of course, I cannot tell; but you must keep a bold heart, and a firm and wary foot, as you go home tonight.”
 
 ===Chinese===
-"他休想骗得过我——任他是个巫师，任他怎样乔装改扮。他那些障眼法，我件件都看得穿。邓肯，我的心肝，往后你心里犯疑的时候，可别太过不信邪。这人为魔，如今自然仍是个巫师，深谙怎样叫自己——又叫他所沾的一切——显出一副与真形全然两样的模样；只是无论哪副模样，总得与那本来的真形有几分相似，哪怕隔得极远。方才你在门口瞧见的那人，便是我适才对你讲的那幽灵。他如今图的是什么，我自然说不上来；可你今夜回家，务须把心放得胆大，把脚步放得又稳又警觉。"
+
+“他休想骗得过我——任他是个巫师，任他怎样乔装改扮。他那些障眼法，我件件都看得穿。邓肯，我的心肝，往后你心里犯疑的时候，可别太过不信邪。这人为魔，如今自然仍是个巫师，深谙怎样叫自己——又叫他所沾的一切——显出一副与真形全然两样的模样；只是无论哪副模样，总得与那本来的真形有几分相似，哪怕隔得极远。方才你在门口瞧见的那人，便是我适才对你讲的那幽灵。他如今图的是什么，我自然说不上来；可你今夜回家，务须把心放得胆大，把脚步放得又稳又警觉。”
 
 ===Original===
 I showed some surprise, I do not doubt; and, perhaps, some fear as well; but I only said, “How do you know him, Margaret?”
@@ -170,9 +186,10 @@ I showed some surprise, I do not doubt; and, perhaps, some fear as well; but I o
 “I can hardly tell you,” she replied; “but I do know him. I think he hates me. Often, of a wild night, when there is moonlight enough by fits, I see him tearing around this little valley, just on the top edge—all round; the lady’s hair and the horses mane and tail driving far behind, and mingling, vaporous, with the stormy clouds. About he goes, in wild careering gallop; now lost as the moon goes in, then visible far round when she looks out again—an airy, pale-grey spectre, which few eyes but mine could see; for, as far as I am aware, no one of the family but myself has ever possessed the double gift of seeing and hearing both. In this case I hear no sound, except now and then a clank from the broken shoe. But I did not mean to tell you that I had ever seen him. I am not a bit afraid of him. He cannot do more than he may. His power is limited; else ill enough would he work, the miscreant.”
 
 ===Chinese===
-我不怀疑，自己面上露出了几分惊讶；或许也带着几分惧意；但我只说了一句："你是怎么认得他的，玛格丽特？"
 
-"我几乎说不上来，"她答道，"可我确是认得他。我想他是恨我的。常常在风狂之夜，月光一阵阵时明时灭，我便瞧见他在这一带小山谷的顶沿——沿着边缘——团团飞驰；那女子的长发与马的鬃尾远远地曳在身后，飘飘茫茫，与那翻涌的阴云混作一处。他一圈一圈地跑，狂奔乱驰；月一入云，他便隐去，待月再探出头来，他远远地又在那一头现了身——一具空灵的、淡灰色的鬼影，除了我这双眼，少有人能看见；因为据我所知，这一族里，除了我之外，再无旁人兼有这视与听两般并赋的异禀。在这种情形下，我听不见什么声响，只偶尔听得那碎裂的蹄铁叮当一下。可我方才本不打算告诉你，我曾见过他。我一点也不怕他。他所能做的，超不过他所能够。他的力量是有限的；否则那恶徒不知要造出多少孽来。"
+我不怀疑，自己面上露出了几分惊讶；或许也带着几分惧意；但我只说了一句：“你是怎么认得他的，玛格丽特？”
+
+“我几乎说不上来，”她答道，“可我确是认得他。我想他是恨我的。常常在风狂之夜，月光一阵阵时明时灭，我便瞧见他在这一带小山谷的顶沿——沿着边缘——团团飞驰；那女子的长发与马的鬃尾远远地曳在身后，飘飘茫茫，与那翻涌的阴云混作一处。他一圈一圈地跑，狂奔乱驰；月一入云，他便隐去，待月再探出头来，他远远地又在那一头现了身——一具空灵的、淡灰色的鬼影，除了我这双眼，少有人能看见；因为据我所知，这一族里，除了我之外，再无旁人兼有这视与听两般并赋的异禀。在这种情形下，我听不见什么声响，只偶尔听得那碎裂的蹄铁叮当一下。可我方才本不打算告诉你，我曾见过他。我一点也不怕他。他所能做的，超不过他所能够。他的力量是有限的；否则那恶徒不知要造出多少孽来。”
 
 ===Original===
 “But,” said I, “what has all this, terrible as it is, to do with the fright you took at my telling you that I had heard the sound of the broken shoe? Surely you are not afraid of only a storm?”
@@ -180,9 +197,10 @@ I showed some surprise, I do not doubt; and, perhaps, some fear as well; but I o
 “No, my boy; I fear no storm. But the fact is, that that sound is seldom heard, and never, as far as I know, by any of the blood of that wicked man, without betokening some ill to one of the family, and most probably to the one who hears it—but I am not quite sure about that. Only some evil it does portend, although a long time may elapse before it shows itself; and I have a hope it may mean someone else than you.”
 
 ===Chinese===
-"可是，"我说，"这些事纵然可怖，究竟同你那回受的惊有什么相干？——我告诉你我听见了那碎裂马蹄铁的声响，你便大惊失色。你总不会是单单怕一场风暴吧？"
 
-"不，我的孩子；我不怕什么风暴。可实情是：那声响少有响起之时，而据我所知，凡是那恶人之血脉里的人听见了它，从无一次不是为这一族中的某个人——且最可能就是听见它的那个人——预示着某种祸事；不过这一层我也拿不太准。只是它必有所预示，总归是某种祸事，纵然那祸事要过很久才显露出来；而我心里还存着一个指望，但愿它指的不是你。"
+“可是，”我说，“这些事纵然可怖，究竟同你那回受的惊有什么相干？——我告诉你我听见了那碎裂马蹄铁的声响，你便大惊失色。你总不会是单单怕一场风暴吧？”
+
+“不，我的孩子；我不怕什么风暴。可实情是：那声响少有响起之时，而据我所知，凡是那恶人之血脉里的人听见了它，从无一次不是为这一族中的某个人——且最可能就是听见它的那个人——预示着某种祸事；不过这一层我也拿不太准。只是它必有所预示，总归是某种祸事，纵然那祸事要过很久才显露出来；而我心里还存着一个指望，但愿它指的不是你。”
 
 ===Original===
 “Do not wish that,” I replied. “I know no one better able to bear it than I am; and I hope, whatever it may be, that I only shall have to meet it. It must surely be something serious to be so foretold—it can hardly be connected with my disappointment in being compelled to be a pedagogue instead of a soldier.”
@@ -190,9 +208,10 @@ I showed some surprise, I do not doubt; and, perhaps, some fear as well; but I o
 “Do not trouble yourself about that, Duncan,” replied she. “A soldier you must be. The same day you told me of the clank of the broken horseshoe, I saw you return wounded from battle, and fall fainting from your horse in the street of a great city—only fainting, thank God. But I have particular reasons for being uneasy at your hearing that boding sound. Can you tell me the day and hour of your birth?”
 
 ===Chinese===
-"别那样想，"我答道，"我认得的人里，再没有谁比我更配当此任了；我只盼，无论那是什么，都由我一个人来承当便好。既能如此被预先告知，那必是桩要紧的事——总不至于同我那一桩失意有关吧：我竟被迫去做个教书匠，而不能从军。"
 
-"这个你不必挂心，邓肯，"她答道，"你必是要做军人的。你把那碎裂马蹄铁的叮当声告诉我的同一天，我便瞧见你带着伤从战场上归来，在一条大街上从马上晕落下来——只是晕厥罢了，感谢上帝。可你听见这凶兆之声，我之所以格外不安，自有特别的缘故。你能告诉我，你是何年何月何日何时生的吗？"
+“别那样想，”我答道，“我认得的人里，再没有谁比我更配当此任了；我只盼，无论那是什么，都由我一个人来承当便好。既能如此被预先告知，那必是桩要紧的事——总不至于同我那一桩失意有关吧：我竟被迫去做个教书匠，而不能从军。”
+
+“这个你不必挂心，邓肯，”她答道，“你必是要做军人的。你把那碎裂马蹄铁的叮当声告诉我的同一天，我便瞧见你带着伤从战场上归来，在一条大街上从马上晕落下来——只是晕厥罢了，感谢上帝。可你听见这凶兆之声，我之所以格外不安，自有特别的缘故。你能告诉我，你是何年何月何日何时生的吗？”
 
 ===Original===
 “No,” I replied. “It seems very odd when I think of it, but I really do not know even the day.”
@@ -202,29 +221,33 @@ I showed some surprise, I do not doubt; and, perhaps, some fear as well; but I o
 “How does that happen, nurse?”
 
 ===Chinese===
-"不能，"我答道，"想起来也真怪，可我竟连日子都不晓得。"
 
-"旁人也不晓得；这就更奇了。"她答道。
+“不能，”我答道，“想起来也真怪，可我竟连日子都不晓得。”
 
-"这是怎么说，保姆？"
+“旁人也不晓得；这就更奇了。”她答道。
+
+“这是怎么说，保姆？”
 
 ===Original===
 “We were in terrible anxiety about your mother at the time. So ill was she, after you were just born, in a strange, unaccountable way, that you lay almost neglected for more than an hour. In the very act of giving birth to you, she seemed to the rest around her to be out of her mind, so wildly did she talk; but I knew better. I knew that she was fighting some evil power; and what power it was, I knew full well; for twice, during her pains, I heard the click of the horseshoe. But no one could help her. After her delivery, she lay as if in a trance, neither dead, nor at rest, but as if frozen to ice, and conscious of it all the while. Once more I heard the terrible sound of iron; and, at the moment, your mother started from her trance, screaming, ‘My child! my child!’ We suddenly became aware that no one had attended to the child, and rushed to the place where he lay wrapped in a blanket. Uncovering him, we found him black in the face, and spotted with dark spots upon the throat. I thought he was dead; but, with great and almost hopeless pains, we succeeded in making him breathe, and he gradually recovered. But his mother continued dreadfully exhausted. It seemed as if she had spent her life for her child’s defence and birth. That was you, Duncan, my dear.
 
 ===Chinese===
-"那时候，为你母亲我们正焦急得要命。你刚刚落生，她便病得古怪、来得蹊跷，没法说得清，于是你竟几乎被撇在一旁无人照看，足有一个多钟头。正当她生你之际，在旁人看来，她简直像失了心智，嘴里说的胡话癫狂得很；可我心里明白。我晓得她正在与某种邪力相搏；那是什么力量，我了然于心——因为在她的阵痛之中，我两回听见了那马蹄铁的咔嗒声。可谁也帮不了她。分娩之后，她躺在那里，如同入了定，既非已死，也并未安息，倒像被冻成了冰，且事事心里清楚。我又一回听见了那铁器的可怖声响；就在那一刻，你母亲从那入定之中惊起，尖叫着：'我的孩子！我的孩子！'我们这才猛然发觉，竟没人照看过这孩子，便一齐冲到他躺着、裹在一条毯子里的地方。揭开毯子一看，他满脸青紫，喉间点点黑斑。我以为他已经死了；可费尽九牛二虎之力，几乎不抱希望，我们总算叫他有了呼吸，他便渐渐缓了过来。但他母亲却仍然虚弱不堪。看那光景，仿佛她为了护住孩子、为了生下孩子，已把自己的性命一股脑儿用尽了。那便是你啊，邓肯，我的心肝。
+
+“那时候，为你母亲我们正焦急得要命。你刚刚落生，她便病得古怪、来得蹊跷，没法说得清，于是你竟几乎被撇在一旁无人照看，足有一个多钟头。正当她生你之际，在旁人看来，她简直像失了心智，嘴里说的胡话癫狂得很；可我心里明白。我晓得她正在与某种邪力相搏；那是什么力量，我了然于心——因为在她的阵痛之中，我两回听见了那马蹄铁的咔嗒声。可谁也帮不了她。分娩之后，她躺在那里，如同入了定，既非已死，也并未安息，倒像被冻成了冰，且事事心里清楚。我又一回听见了那铁器的可怖声响；就在那一刻，你母亲从那入定之中惊起，尖叫着：‘我的孩子！我的孩子！’我们这才猛然发觉，竟没人照看过这孩子，便一齐冲到他躺着、裹在一条毯子里的地方。揭开毯子一看，他满脸青紫，喉间点点黑斑。我以为他已经死了；可费尽九牛二虎之力，几乎不抱希望，我们总算叫他有了呼吸，他便渐渐缓了过来。但他母亲却仍然虚弱不堪。看那光景，仿佛她为了护住孩子、为了生下孩子，已把自己的性命一股脑儿用尽了。那便是你啊，邓肯，我的心肝。
 
 ===Original===
 “I was in constant attendance upon her. About a week after your birth, as near as I can guess, just in the gloaming, I heard yet again the awful clank—only once. Nothing followed till about midnight. Your mother slept, and you lay asleep beside her. I sat by the bedside. A horror fell upon me suddenly, though I neither saw nor heard anything. Your mother started from her sleep with a cry, which sounded as if it came from far away, out of a dream, and did not belong to this world. My blood curdled with fear. She sat up in bed, with wide staring eyes and half-open rigid lips, and, feeble as she was, thrust her arms straight out before her with great force, her hands open and lifted up, with the palms outwards. The whole action was of one violently repelling another. She began to talk wildly as she had done before you were born, but, though I seemed to hear and understand it all at the time, I could not recall a word of it afterwards. It was as if I had listened to it when half asleep. I attempted to soothe her, putting my arms round her, but she seemed quite unconscious of my presence, and my arms seemed powerless upon the fixed muscles of hers. Not that I tried to constrain her, for I knew that a battle was going on of some kind or other, and my interference might do awful mischief. I only tried to comfort and encourage her. All the time, I was in a state of indescribable cold and suffering, whether more bodily or mental I could not tell. But at length I heard yet again the clank of the shoe A sudden peace seemed to fall upon my mind—or was it a warm, odorous wind that filled the room? Your mother dropped her arms, and turned feebly towards her baby. She saw that he slept a blessed sleep. She smiled like a glorified spirit, and fell back exhausted on the pillow. I went to the other side of the room to get a cordial. When I returned to the bedside, I saw at once that she was dead. Her face smiled still, with an expression of the uttermost bliss.”
 
 ===Chinese===
-"我时刻守在她身边。约莫在你出生一周之后——我能记起的大概就是这个时辰——恰在暮色四合之时，我又听见了那可怖的叮当声——只响了一下。其后直到半夜，并无别的事。你母亲睡着了，你也在她身旁睡着。我坐在床边。一种恐惧忽然攫住了我，虽说我既没看见什么，也没听见什么。你母亲从睡中惊起，发出一声叫喊，那声音仿佛来自极远的地方，来自一场梦乡，不属于这个世界。我吓得血都凝住了。她在床上坐起来，双目圆睁、呆呆瞪视，双唇半开、僵直，明明虚弱至极，却以极大的力气把两臂笔直地伸到身前，双手张开、高举，掌心朝外。这整个动作，分明是一个人在拼命推开另一个。她又像你出生前那样说起胡话来，可尽管当时我似乎句句听得分明、字字了然，事后却一个字也记不起来。那情形，就仿佛我是在半睡半醒之间听见的。我试着去安抚她，伸出双臂去搂她，可她似乎全然不觉我在跟前，我的双臂落在她那僵直的筋肉上，也仿佛全无气力。我倒也并非想强行约束她，因为我晓得正有一场相搏在进行，不知是何种类，我贸然插手，怕要闯下大祸。我只是想给她一点安慰与鼓励。自始至终，我都处在一种难以言传的寒冷与苦楚之中，究竟是身受多些还是心受多些，我也说不上来。但终于，我又一次听见了那马蹄铁的叮当声。我的心里忽然落下一片安宁——抑或，是一股暖洋洋、带着香气的风盈满了屋子？你母亲垂下双臂，有气无力地转向她的婴孩。她看见他正睡着一觉安稳的酣睡。她笑了起来，如同一个得了荣耀的灵，随即力竭地倒回枕上。我走到屋子另一头去取一剂提神的药酒。等我回到床边，一眼便看出，她已经死了。她的脸上仍挂着笑，一副至福无极的神情。"
+
+“我时刻守在她身边。约莫在你出生一周之后——我能记起的大概就是这个时辰——恰在暮色四合之时，我又听见了那可怖的叮当声——只响了一下。其后直到半夜，并无别的事。你母亲睡着了，你也在她身旁睡着。我坐在床边。一种恐惧忽然攫住了我，虽说我既没看见什么，也没听见什么。你母亲从睡中惊起，发出一声叫喊，那声音仿佛来自极远的地方，来自一场梦乡，不属于这个世界。我吓得血都凝住了。她在床上坐起来，双目圆睁、呆呆瞪视，双唇半开、僵直，明明虚弱至极，却以极大的力气把两臂笔直地伸到身前，双手张开、高举，掌心朝外。这整个动作，分明是一个人在拼命推开另一个。她又像你出生前那样说起胡话来，可尽管当时我似乎句句听得分明、字字了然，事后却一个字也记不起来。那情形，就仿佛我是在半睡半醒之间听见的。我试着去安抚她，伸出双臂去搂她，可她似乎全然不觉我在跟前，我的双臂落在她那僵直的筋肉上，也仿佛全无气力。我倒也并非想强行约束她，因为我晓得正有一场相搏在进行，不知是何种类，我贸然插手，怕要闯下大祸。我只是想给她一点安慰与鼓励。自始至终，我都处在一种难以言传的寒冷与苦楚之中，究竟是身受多些还是心受多些，我也说不上来。但终于，我又一次听见了那马蹄铁的叮当声。我的心里忽然落下一片安宁——抑或，是一股暖洋洋、带着香气的风盈满了屋子？你母亲垂下双臂，有气无力地转向她的婴孩。她看见他正睡着一觉安稳的酣睡。她笑了起来，如同一个得了荣耀的灵，随即力竭地倒回枕上。我走到屋子另一头去取一剂提神的药酒。等我回到床边，一眼便看出，她已经死了。她的脸上仍挂着笑，一副至福无极的神情。”
 
 ===Original===
 Nurse ceased, trembling as overcome by the recollection; and I was too much moved and awed to speak. At length, resuming the conversation, she said: “You see it is no wonder, Duncan, my dear, if, after all this, I should find, when I wanted to fix the date of your birth, that I could not determine the day or the hour when it took place. All was confusion in my poor brain. But it was strange that no one else could, any more than I. One thing only I can tell you about it. As I carried you across the room to lay you down, for I assisted at your birth, I happened to look up to the window. Then I saw what I did not forget, although I did not think of it again till many days after—a bright star was shining on the very tip of the thin crescent moon.”
 
 ===Chinese===
-老保姆住了口，浑身颤抖，仿佛被那回忆压倒了；而我亦感动、敬畏得太深，说不出话来。良久，她才重又开口，接着方才的话头说道："邓肯，我的心肝，你瞧，经历了这一切之后，到我想确定你出生的日子、却连它落在哪一日、哪一时也定不下来，这又何足为奇呢。我那可怜的脑子里，一团乱麻。可怪的是，旁人竟也同我一样，谁也定不准。只有一桩事，我可以告诉你。我那时正抱着你穿过屋子，要把你放下——你出生时便是我接的生——我无意间抬头朝窗子一望。于是我看见了那样东西，至今不曾忘怀，虽说事后许多天里我并未再想起它——一轮细细的弯月，那尖尖的月角上，正亮着一颗星。"
+
+老保姆住了口，浑身颤抖，仿佛被那回忆压倒了；而我亦感动、敬畏得太深，说不出话来。良久，她才重又开口，接着方才的话头说道：“邓肯，我的心肝，你瞧，经历了这一切之后，到我想确定你出生的日子、却连它落在哪一日、哪一时也定不下来，这又何足为奇呢。我那可怜的脑子里，一团乱麻。可怪的是，旁人竟也同我一样，谁也定不准。只有一桩事，我可以告诉你。我那时正抱着你穿过屋子，要把你放下——你出生时便是我接的生——我无意间抬头朝窗子一望。于是我看见了那样东西，至今不曾忘怀，虽说事后许多天里我并未再想起它——一轮细细的弯月，那尖尖的月角上，正亮着一颗星。”
 
 ===Original===
 “Oh, then,” said I, “it is possible to determine the day and the very hour when my birth took place.”
@@ -234,11 +257,12 @@ Nurse ceased, trembling as overcome by the recollection; and I was too much move
 “That I will.”
 
 ===Chinese===
-"啊，那么，"我说，"我这出生的日子和时辰，倒是可以推算得出来了。"
 
-"你瞧读书的妙处吧！"她答道，"你算了出来，可要告诉我一声，我的心肝，好让我也记着。"
+“啊，那么，”我说，“我这出生的日子和时辰，倒是可以推算得出来了。”
 
-"我一定。"
+“你瞧读书的妙处吧！”她答道，“你算了出来，可要告诉我一声，我的心肝，好让我也记着。”
+
+“我一定。”
 
 ===Original===
 A silence of some moments followed. Margaret resumed:—
@@ -246,9 +270,10 @@ A silence of some moments followed. Margaret resumed:—
 “I am afraid you will laugh at my foolish fancies, Duncan; but in thinking over all these things, as you may suppose I often do, lying awake in my lonely bed, the notion sometimes comes to me: What if my Duncan be the youth whom his wicked brother hurled into the ravine, come again in a new body, to live out his life on the earth, cut short by his brother’s hatred? If so, his persecution of you, and of your mother for your sake, is easy to understand. And if so, you will never be able to rest till you find your fere, wherever she may have been born on the face of the earth. For born she must be, long ere now, for you to find. I misdoubt me much, however, if you will find her without great conflict and suffering between, for the Powers of Darkness will be against you; though I have good hope that you will overcome at last. You must forgive the fancies of a foolish old woman, my dear.”
 
 ===Chinese===
+
 沉默了片刻。玛格丽特又开口道：
 
-"我怕你要笑我这老太婆的痴心妄想呢，邓肯；可把这些事翻来覆去地想——你也料得到，我独个儿醒躺在冷清清的床上时，常这样想——有时便浮起这样一个念头：万一我的邓肯，就是当年被他那恶毒的兄弟掷下深壑的那个少年，转世投胎，换了一副新肉身，来到这世上，要把被兄弟的仇恨生生截断的那一辈子活完呢？若当真如此，他这样苦苦缠着你，又为了你的缘故缠着你的母亲，便不难明白了。若当真如此，那么，除非你寻见你的命定伴侣（fere）——无论她生在天下哪个角落——你便永世不得安生。因为她必是早已降生在世，好等你去寻的。只是我满心忧虑，怕你寻她之前，少不得要历一场大冲突、大苦楚，因为黑暗的权势必与你为敌；不过我亦存着好的盼头，信你终能克胜。你得宽恕一个糊涂老太婆的这些痴念，我的心肝。"
+“我怕你要笑我这老太婆的痴心妄想呢，邓肯；可把这些事翻来覆去地想——你也料得到，我独个儿醒躺在冷清清的床上时，常这样想——有时便浮起这样一个念头：万一我的邓肯，就是当年被他那恶毒的兄弟掷下深壑的那个少年，转世投胎，换了一副新肉身，来到这世上，要把被兄弟的仇恨生生截断的那一辈子活完呢？若当真如此，他这样苦苦缠着你，又为了你的缘故缠着你的母亲，便不难明白了。若当真如此，那么，除非你寻见你的命定伴侣（fere）——无论她生在天下哪个角落——你便永世不得安生。因为她必是早已降生在世，好等你去寻的。只是我满心忧虑，怕你寻她之前，少不得要历一场大冲突、大苦楚，因为黑暗的权势必与你为敌；不过我亦存着好的盼头，信你终能克胜。你得宽恕一个糊涂老太婆的这些痴念，我的心肝。”
 
 ===Original===
 I will not try to describe the strange feelings, almost sensations, that arose in me while listening to these extraordinary utterances, lest it should be supposed I was ready to believe all that Margaret narrated or concluded. I could not help doubting her sanity; but no more could I help feeling very peculiarly moved by her narrative.
@@ -270,7 +295,8 @@ I went out into the midst of the storm, into the alternating throbs of blackness
 Absorbed in the story I had heard, I took my way, as I thought, homewards. The whole country was well known to me. I should have said, before that night, that I could have gone home blindfold. Whether the lightning bewildered me and made me take a false turn, I cannot tell; for the hardest thing to understand, in intellectual as well as moral mistakes, is—how we came to go wrong. But after wandering for some time, plunged in meditation, and with no warning whatever of the presence of inimical powers, a brilliant lightning-flash showed me that at least I was not near home. The light was prolonged for a second or two by a slight electric pulsation; and by that I distinguished a wide space of blackness on the ground in front of me. Once more wrapped in the folds of a thick darkness, I dared not move. Suddenly it occurred to me what the blackness was, and whither I had wandered. It was a huge quarry, of great depth, long disused, and half filled with water. I knew the place perfectly. A few more steps would have carried me over the brink. I stood still, waiting for the next flash, that I might be quite sure of the way I was about to take before I ventured to move. While I stood, I fancied I heard a single hollow plunge in the black water far below. When the lightning came, I turned, and took my path in another direction.
 
 ===Chinese===
-我一面沉浸在那刚刚听来的故事里，一面自以为正踏向归途。这一带乡野我再熟不过。若是换在那一夜之前，我本会说，便是蒙着眼我也走得回家。究竟是不是那闪电叫我花了眼、转错了弯，我说不上来；因为无论智识上的还是德行上的过错，最难明白的，便是——我们究竟怎样走错了那一步。可我冥想着胡乱走了一阵，全没有半点预兆示警说有敌对的力量在近旁，忽然一道耀眼的电光使我看见：我至少并不在家附近。那电光被一阵微弱的电流搏动延续了一两秒；借着这点光，我辨出前方地面上有一大片黑黝黝的空处。重又被浓稠的黑暗裹住，我动也不敢动。我忽然想起那片黑是什么，又想起自己走到了何处。那是一座极大的采石场，深得很，久已废弃，半积着水。这地方我再熟不过。再多走几步，我便要越过它的边沿了。我站定不动，等着下一道电光，好把将要迈出的路看个十分分明，再敢挪步。正站着，我恍惚听见下方远远的黑水之中，孤零零地"扑通"一响。等电光亮起，我便转过身，朝另一个方向寻路而去。
+
+我一面沉浸在那刚刚听来的故事里，一面自以为正踏向归途。这一带乡野我再熟不过。若是换在那一夜之前，我本会说，便是蒙着眼我也走得回家。究竟是不是那闪电叫我花了眼、转错了弯，我说不上来；因为无论智识上的还是德行上的过错，最难明白的，便是——我们究竟怎样走错了那一步。可我冥想着胡乱走了一阵，全没有半点预兆示警说有敌对的力量在近旁，忽然一道耀眼的电光使我看见：我至少并不在家附近。那电光被一阵微弱的电流搏动延续了一两秒；借着这点光，我辨出前方地面上有一大片黑黝黝的空处。重又被浓稠的黑暗裹住，我动也不敢动。我忽然想起那片黑是什么，又想起自己走到了何处。那是一座极大的采石场，深得很，久已废弃，半积着水。这地方我再熟不过。再多走几步，我便要越过它的边沿了。我站定不动，等着下一道电光，好把将要迈出的路看个十分分明，再敢挪步。正站着，我恍惚听见下方远远的黑水之中，孤零零地“扑通”一响。等电光亮起，我便转过身，朝另一个方向寻路而去。
 
 ===Original===
 After walking for some time across the heath, I fell. The fall became a roll, and down a steep declivity I went, over and over, arriving at the bottom uninjured.
@@ -278,9 +304,10 @@ After walking for some time across the heath, I fell. The fall became a roll, an
 Another flash soon showed me where I was—in the hollow valley, within a couple of hundred yards from nurse’s cottage. I made my way towards it. There was no light in it, except the feeblest glow from the embers of her peat fire. “She is in bed,” I said to myself, “and I will not disturb her.” Yet something drew me towards the little window. I looked in. At first I could see nothing. At length, as I kept gazing, I saw something, indistinct in the darkness, like an outstretched human form.
 
 ===Chinese===
+
 在荒原上走了一阵，我跌了一跤。这一跌化作一个翻滚，我便顺着一段陡坡骨碌碌地滚了下去，到了坡底，竟毫发无伤。
 
-很快又一道电光使我看见自己身在何处——在这凹下去的山谷里，离保姆的小屋不出两百码。我朝它走去。屋里没有一点灯火，只有泥炭火的余烬透出最微弱的一丝红光。"她已经睡了，"我自语道，"我不去搅扰她。"然而有一样东西把我引向那扇小窗。我朝里张望。起初我什么也看不见。终于，在我凝望不止之间，我看见了一样东西，在黑暗里影影绰绰，像一具摊开了的人形。
+很快又一道电光使我看见自己身在何处——在这凹下去的山谷里，离保姆的小屋不出两百码。我朝它走去。屋里没有一点灯火，只有泥炭火的余烬透出最微弱的一丝红光。“她已经睡了，”我自语道，“我不去搅扰她。”然而有一样东西把我引向那扇小窗。我朝里张望。起初我什么也看不见。终于，在我凝望不止之间，我看见了一样东西，在黑暗里影影绰绰，像一具摊开了的人形。
 
 ===Original===
 By this time the storm had lulled. The moon had been up for some time, but had been quite concealed by tempestuous clouds. Now, however, these had begun to break up; and, while I stood looking into the cottage, they scattered away from the face of the moon, and a faint vapoury gleam of her light, entering the cottage through a window opposite that at which I stood, fell directly on the face of my old nurse, as she lay on her back, outstretched upon chairs, pale as death, and with her eyes closed. The light fell nowhere but on her face. A stranger to her habits would have thought she was dead; but she had so much of the appearance she had had on a former occasion, that I concluded at once she was in one of her trances. But having often heard that persons in such a condition ought not to be disturbed, and feeling quite sure she knew best how to manage herself, I turned, though reluctantly, and left the lone cottage behind me in the night, with the deathlike woman lying motionless in the midst of it.
@@ -302,13 +329,15 @@ My sleep was tormented with awful dreams; yet, strange to say, I awoke in the mo
 What a wonderful thing waking is! The time of the ghostly moonshine passes by, and the great positive sunlight comes. A man who dreams, and knows that he is dreaming, thinks he knows what waking is; but knows it so little, that he mistakes, one after another, many a vague and dim change in his dream for an awaking. When the true waking comes at last, he is filled and overflowed with the power of its reality. So, likewise, one who, in the darkness, lies waiting for the light about to be struck, and trying to conceive, with all the force of his imagination, what the light will be like, is yet, when the reality flames up before him, seized as by a new and unexpected thing, different from and beyond all his imagining. He feels as if the darkness were cast to an infinite distance behind him. So shall it be with us when we wake from this dream of life into the truer life beyond, and find all our present notions of being, thrown back as into a dim, vapoury region of dreamland, where yet we thought we knew, and whence we looked forward into the present. This must be what Novalis means when he says: “Our life is not a dream; but it may become a dream, and perhaps ought to become one.”
 
 ===Chinese===
-醒来，这是何等奇妙的一件事！那鬼魅般的月光时分过去了，那确凿宏大的日光来临了。一个做梦的人，倘若知道自己在做梦，便自以为懂得何谓醒来；可他其实懂得极少，竟把梦里那一个个模糊朦胧的变迁，一个接一个地错当成觉醒。待真正的醒来终于降临，他便被那现实的力量所充满、所漫溢。同样，一个人在黑暗里躺着，等候那即将被点亮的光，竭尽想象之力去揣想那光将是什么模样——可当那真实的光焰在他面前腾起，他仍被攫住，仿佛被一件崭新而意外的事物所攫住，与他的一切揣想都不同、都更远。他只觉得，仿佛那黑暗被抛到了身后无穷无尽的地方。及至我们从这个名为人生的梦里醒来，进入彼岸那更为真实的人生，发觉我们此刻所有关于"存在"的种种念头，都像被抛回了一片朦胧、如雾的梦土——而在那片梦土上，我们当初还自以为知晓，还从那里朝现在的光景翘首盼望——情形也必如此。这想必便是诺瓦利斯（Novalis）那句话的意思："我们的生活不是一场梦；但它可能成为一场梦，或许也本该成为一场梦。"
+
+醒来，这是何等奇妙的一件事！那鬼魅般的月光时分过去了，那确凿宏大的日光来临了。一个做梦的人，倘若知道自己在做梦，便自以为懂得何谓醒来；可他其实懂得极少，竟把梦里那一个个模糊朦胧的变迁，一个接一个地错当成觉醒。待真正的醒来终于降临，他便被那现实的力量所充满、所漫溢。同样，一个人在黑暗里躺着，等候那即将被点亮的光，竭尽想象之力去揣想那光将是什么模样——可当那真实的光焰在他面前腾起，他仍被攫住，仿佛被一件崭新而意外的事物所攫住，与他的一切揣想都不同、都更远。他只觉得，仿佛那黑暗被抛到了身后无穷无尽的地方。及至我们从这个名为人生的梦里醒来，进入彼岸那更为真实的人生，发觉我们此刻所有关于“存在”的种种念头，都像被抛回了一片朦胧、如雾的梦土——而在那片梦土上，我们当初还自以为知晓，还从那里朝现在的光景翘首盼望——情形也必如此。这想必便是诺瓦利斯（Novalis）那句话的意思：“我们的生活不是一场梦；但它可能成为一场梦，或许也本该成为一场梦。”
 
 ===Original===
 And so I looked back upon the strange history of my past; sometimes asking myself—“Can it be that all this realty happened to the same *me*, who am now thinking about it in doubt and wonder?”
 
 ===Chinese===
-我便这样回望我往昔那段离奇的历程；有时不免自问——"这一切真真切切的往事，难道当真都发生在同一个'我'身上吗？——就是此刻正满心疑讶地思量着它们的这个'我'？"
+
+我便这样回望我往昔那段离奇的历程；有时不免自问——“这一切真真切切的往事，难道当真都发生在同一个‘我’身上吗？——就是此刻正满心疑讶地思量着它们的这个‘我’？”
 
 ## IV. Hilton Hall / IV. 希尔顿庄园
 
@@ -328,7 +357,8 @@ A grasp of the hand was all the goodbye I could make; and I was soon rattling aw
 I reached London in safety, and slept at the house of an old friend of my father, who treated me with great kindness, and seemed altogether to take a liking to me. Before I left he held out a hope of being able, some day or other, to procure for me what I so much desired﻿—a commission in the army.
 
 ===Chinese===
-紧握了一握，这便是我所能道出的全部道别；不多时我便哐啥上路，去赶那班驶往爱丁堡与伦敦的驿车。我坐在车顶，不多久便沉入一阵遐想，忽被一阵铁器的叮当声所惊起。莫非我那对头正隐着身形，与驿车并辔而行？莫非那是那不祥马蹄铁的叮当声？但我很快便弄清了那声响的来历，不禁自笑这般疑神疑鬼。因为我留意到，每逢车行经过路旁的树木，那声响便复响一回；原来那不过是松垂的链条与马具上的钢铁件，在树间所激起的一种独特的回声。这与路旁房屋抛回的回声截然不同。未等这一日过完，我已对它再熟不过。
+
+紧握了一握，这便是我所能道出的全部道别；不多时我便哐当上路，去赶那班驶往爱丁堡与伦敦的驿车。我坐在车顶，不多久便沉入一阵遐想，忽被一阵铁器的叮当声所惊起。莫非我那对头正隐着身形，与驿车并辔而行？莫非那是那不祥马蹄铁的叮当声？但我很快便弄清了那声响的来历，不禁自笑这般疑神疑鬼。因为我留意到，每逢车行经过路旁的树木，那声响便复响一回；原来那不过是松垂的链条与马具上的钢铁件，在树间所激起的一种独特的回声。这与路旁房屋抛回的回声截然不同。未等这一日过完，我已对它再熟不过。
 
 我平安抵达伦敦，在父亲一位老友的宅中歇宿。这位老友待我极为厚道，且似乎整体上对我颇生好感。临行之前，他给我留下了一线指望：说不定哪一天，他能为我谋得我那样渴盼的东西——军中的一纸委任状。
 
@@ -362,7 +392,8 @@ Left alone, I proceeded to make a more critical survey of my room. Its look of a
 When the bell rang for dinner, I managed to find my way to the drawing-room, where were assembled Lady Hilton, her only daughter, a girl of about thirteen, and the two boys, my pupils. Lady Hilton would have been pleasant, could she have been as natural as she wished to appear. She received me with some degree of kindness; but the half-cordiality of her manner towards me was evidently founded on the impassableness of the gulf between us. I knew at once that we should never be friends; that she would never come down from the lofty tableland upon which she walked; and that if, after being years in the house, I should happen to be dying, she would send the housekeeper to me. All right, no doubt; I only say that it was so. She introduced to me my pupils; fine, open-eyed, manly English boys, with something a little overbearing in their manner, which speedily disappeared in relation to me. Lord Hilton was not at home. Lady Hilton led the way to the dining-room; the elder boy gave his arm to his sister, and I was about to follow with the younger, when from one of the deep bay windows glided out, still in white, the same figure which had passed me upon the lawn. I started, and drew back. With a slight bow, she preceded me, and followed the others down the great staircase. Seated at table, I had leisure to make my observations upon them all; but most of my glances found their way to the lady who, twice that day, had affected me like an apparition. What is time, but the airy ocean in which ghosts come and go!
 
 ===Chinese===
-晚饭铃响时，我好不容易摸到了客厅，那里已经聚着希尔顿夫人（Lady Hilton）、她唯一的女儿——一个约莫十三岁的姑娘——还有那两个男孩，也就是我的学生。希尔顿夫人本可以是个令人愉快的人，只要她能像她所希望展现的那般自然。她带着几分和气接待了我；但她对我那种半热不冷的态度，分明是建立在我们之间那道不可逾越的鸿沟之上。我当即就明白：我们永远成不了朋友；她绝不会从她所行走的那片高高在上的台地上走下来；即便我在这宅子里住了许多年，有一日濒临死亡，她也只会把女管家打发到我床前。这自然无可厚非；我只不过如实说罢了。她把我的学生引见给我：那是两个清秀、眼神明亮、颇有男子气的英格兰男孩，举止间带着些许盛气凌人，不过在我面前这股气焰很快便消退了。希尔顿勋爵（Lord Hilton）不在家。希尔顿夫人领头往餐厅走去；大一点的男孩把胳膊伸给他的妹妹，我正要带着小的那个跟上去，这时，从一扇深深的凸窗里飘出一个身影——仍是一身白衣——正是白天在草坪上从我身旁经过的那个人。我一惊，不由得退后一步。她微微颔首，走在我前面，跟着其余的人下了那道大楼梯。入席之后，我有闲暇细细打量他们每一个人；但我的目光，大半都不由自主地落到了那位小姐身上——那一天里，她已两度像幽灵一般撼动了我。时间究竟是什么，不正是鬼魅们来来去去的那片空灵的海洋吗！
+
+晚饭铃响时，我好不容易摸到了客厅，那里已经聚着希尔顿夫人（Lady Hilton）、她唯一的女儿——一个约莫十三岁的姑娘——还有那两个男孩，也就是我的学生。希尔顿夫人本可以是个令人愉快的人，只要她能像她所希望展现的那般自然。她带着几分和气接待了我；但她对我那种半热不冷的态度，分明是建立在我们之间那道不可逾越的鸿沟之上。我当即就明白：我们永远成不了朋友；她绝不会从她所行走的那片高高在上的台地上走下来；即便我在这宅子里住了许多年，有一日濒临死亡，她也只会把女管家打发到我床前。这自然无可厚非；我只不过如实说罢了。她把我的学生引见给我：那是两个清秀、眼神明亮、颇有男子气的英格兰男孩，举止间带着些许盛气凌人，不过在我面前这股气焰很快便消退了。希尔顿勋爵（Lord Hilton）不在家。希尔顿夫人领头往餐厅走去；大一点的男孩把胳膊伸给他的姐姐，我正要带着小的那个跟上去，这时，从一扇深深的凸窗里飘出一个身影——仍是一身白衣——正是白天在草坪上从我身旁经过的那个人。我一惊，不由得退后一步。她微微颔首，走在我前面，跟着其余的人下了那道大楼梯。入席之后，我有闲暇细细打量他们每一个人；但我的目光，大半都不由自主地落到了那位小姐身上——那一天里，她已两度像幽灵一般撼动了我。时间究竟是什么，不正是鬼魅们来来去去的那片空灵的海洋吗！
 
 ===Original===
 She was about twenty years of age; rather above the middle height, and rather slight in form; her complexion white rather than pale, her face being only less white than the deep marbly whiteness of her arms. Her eyes were large, and full of liquid night﻿—a night throbbing with the light of invisible stars. Her hair seemed raven-black, and in quantity profuse. The expression of her face, however, generally partook more of vagueness than any other characteristic. Lady Hilton called her Lady Alice; and she never addressed Lady Hilton but in the same ceremonious style.
@@ -450,7 +481,8 @@ One day, a week after his arrival, Lord Hilton gave a dinner-party to some of hi
 Nor did I get any further with Lady Hilton. Her manner and smile remained precisely the same as on our first interview. She did not even show any interest in the fact that her daughter, Lady Lucy, had joined her brothers in the schoolroom. I had an uncomfortable feeling that the latter was like her mother, and was not to be trusted. Self-love is the foulest of all foul feeders, and will defile that it may devour. But I must not anticipate.
 
 ===Chinese===
-在希尔顿夫人（Lady Hilton）那里，我也同样没能再进半步。她的做派与笑容，与我们初次见面时分毫不差。她甚至对她女儿露西小姐（Lady Lucy）已经来到课室、和她两个哥哥一同上课这件事，也全无半分兴致。我心里隐隐有一种不安的感觉——这孩子怕是像她母亲，不可信赖。自爱之心，是世间一切贪婪啖食的污秽之物中最为不堪的一种；它为着吞噬，不惜将所要吞噬的一切先行玷污。但我且不可在此预先说破。
+
+在希尔顿夫人（Lady Hilton）那里，我也同样没能再进半步。她的做派与笑容，与我们初次见面时分毫不差。她甚至对她女儿露西小姐（Lady Lucy）已经来到课室、和她的两个弟弟一同上课这件事，也全无半分兴致。我心里隐隐有一种不安的感觉——这孩子怕是像她母亲，不可信赖。自爱之心，是世间一切贪婪啖食的污秽之物中最为不堪的一种；它为着吞噬，不惜将所要吞噬的一切先行玷污。但我且不可在此预先说破。
 
 ===Original===
 The neglected library was open to me at all hours; and in it I often took refuge from the dreariness of unsympathetic society. I was never admitted within the magic circle of the family interests and enjoyments. If there was such a circle, Lady Alice and I certainly stood outside of it; but whether even then it had any real inside to it, I doubted much. Nevertheless, as I have said, our common exclusion had not the effect of bringing us together as sharers of the same misfortune. In the library I found companions more to my need. But, even there, they were not easy to find; for the books were in great confusion. I could discover no catalogue, nor could I hear of the existence of such a useless luxury. One morning at breakfast, therefore, I asked Lord Hilton if I might arrange and catalogue the books during my leisure hours. He replied:—
@@ -458,21 +490,24 @@ The neglected library was open to me at all hours; and in it I often took refuge
 "Do anything you like with them, Mr. Campbell, except destroy them."
 
 ===Chinese===
-那间久无人问津的图书室，无论何时都向我敞着门；我常常躲进里面，以避开那些与我格格不入的交际所带来的沉闷。我从未被接纳进这个家庭种种兴致与乐趣所结成的那道"魔圈"之中。倘若当真有这么一个圈子，那么爱丽丝小姐和我无疑是站在圈外的；可它那时究竟是否真有什么"圈内"可言，我却颇感怀疑。然而，正如我方才所言，我们同被排斥在外这一境遇，却并未使我们这两个同病相怜者走到一起。倒是在图书室里，我寻到了更合我需要的同伴。只是，即便在那里，这样的同伴也不易寻得；因为那些书籍乱作一团，毫无章法。我既找不到任何书目，也打听不出此地竟还存有这样一种可有可无的奢侈品。因此，一天早晨用早餐时，我便问希尔顿勋爵，可否容我在闲暇时分将这些书整理一番，编成一份目录。他答道：——
 
-"坎贝尔先生，随你怎么处置它们都成，只是别毁了它们。"
+那间久无人问津的图书室，无论何时都向我敞着门；我常常躲进里面，以避开那些与我格格不入的交际所带来的沉闷。我从未被接纳进这个家庭种种兴致与乐趣所结成的那道“魔圈”之中。倘若当真有这么一个圈子，那么爱丽丝小姐和我无疑是站在圈外的；可它那时究竟是否真有什么“圈内”可言，我却颇感怀疑。然而，正如我方才所言，我们同被排斥在外这一境遇，却并未使我们这两个同病相怜者走到一起。倒是在图书室里，我寻到了更合我需要的同伴。只是，即便在那里，这样的同伴也不易寻得；因为那些书籍乱作一团，毫无章法。我既找不到任何书目，也打听不出此地竟还存有这样一种可有可无的奢侈品。因此，一天早晨用早餐时，我便问希尔顿勋爵，可否容我在闲暇时分将这些书整理一番，编成一份目录。他答道：——
+
+“坎贝尔先生，随你怎么处置它们都成，只是别毁了它们。”
 
 ===Original===
 Now I was in my element. I never had been by any means a bookworm; but the very outside of a book had a charm to me. It was a kind of sacrament—an outward and visible sign of an inward and spiritual grace; as, indeed, what on God's earth is not? So I set to work amongst the books, and soon became familiar with many titles at least, which had been perfectly unknown to me before. I found a perfect set of our poets—perfect according to the notion of the editor and the issue of the publisher, although it omitted both Chaucer and George Herbert. I began to nibble at that portion of the collection which belonged to the sixteenth century; but with little success. I found nothing, to my idea, but love poems without any love in them, and so I soon became weary. But I found in the library what I liked far better—many romances of a very marvellous sort, and plentiful interruption they gave to the formation of the catalogue. I likewise came upon a whole nest of the German classics which seemed to have kept their places undisturbed, in virtue of their unintelligibility. There must have been some well-read scholar in the family, and that not long before, to judge by the near approach of the line of this literature; happening to be a tolerable reader of German, I found in these volumes a mine of wealth inexhaustible. I learned from Mrs. Wilson that this scholar was a younger brother of Lord Hilton, who had died about twenty years before. He had led a retired, rather lonely life, was of a melancholy and brooding disposition, and was reported to have had an unfortunate love-story. This was one of many histories which she gave me. For the library being dusty as a catacomb, the private room of Old Time himself, I had often to betake myself to her for assistance. The good lady had far more regard than the owners of it for the library, and was delighted with the pains I was taking to rearrange and clean it. She would allow no one to help me but herself; and to many a long-winded story, most of which I forgot as soon as I heard them, did I listen, or seem to listen, while she dusted the shelves and I the books.
 
 ===Chinese===
-这一来，我可真是如鱼得水。我向来算不得什么书蠹；可单单是一本书的外表，对我便有一股难以言说的魅力。它好比一种圣礼——是一种内在而属灵之恩典的外在而可见的标记；说到底，在这上帝的大地上，又有哪一样事物不是如此呢？于是我埋首于这些书堆之中干了起来，没多久便至少与许多此前全然不知的书名混了个脸熟。我寻见一整套我国诗人的作品集——在编者的观念里、在出版商所出而言算是"齐全"的一套，尽管它把乔叟（Chaucer）和乔治·赫伯特（George Herbert）都遗漏在外。我开始浅尝藏书中属于十六世纪的那一部分；却收效甚微。依我看，我找到的全是些毫无爱情的情诗，于是不久便厌倦了。不过我在图书室里寻到了远更合我心意的东西——许多极其离奇玄幻的传奇故事；它们使目录的编纂频频中断。我还撞见整整一窝德国古典名著，这些书似乎是凭着自己的晦涩难懂，才得以安然待在原处、无人搅扰。这一家必定曾出过一位饱学之士，而且年代并不久远——单看这一脉文学藏书所及年代之近，便可推断出来；我碰巧德文也还读得过去，于是在这些卷帙之中发现了一座取之不竭的宝藏。我从威尔逊太太（Mrs. Wilson）口中得知，这位饱学之士是希尔顿勋爵的一位胞弟，约莫二十年前便已去世。他生前过着深居简出、颇为孤寂的日子，性情忧郁、好沉思冥想，据说曾有过一段不幸的恋情。这是她讲给我听的众多陈年往事中的一桩。原来这间图书室里灰尘密布，如地下墓穴一般，简直可说是"旧日时光"老人自己的私室，我不得不时常去请她帮忙搭把手。这位好太太对这间图书室的爱惜之心，远胜过它的几位主人；见我肯费这番心力去重新整理、清扫它，她欢喜得很。她不许旁人插手帮我，非得自己来不可；于是，她拂拭书架、我拂拭书册的时候，我便听着——或者装作听着——她那许多絮絮叨叨的陈年旧事，那些故事我大多是听过便忘。
+
+这一来，我可真是如鱼得水。我向来算不得什么书蠹；可单单是一本书的外表，对我便有一股难以言说的魅力。它好比一种圣礼——是一种内在而属灵之恩典的外在而可见的标记；说到底，在这上帝的大地上，又有哪一样事物不是如此呢？于是我埋首于这些书堆之中干了起来，没多久便至少与许多此前全然不知的书名混了个脸熟。我寻见一整套我国诗人的作品集——在编者的观念里、在出版商所出而言算是“齐全”的一套，尽管它把乔叟（Chaucer）和乔治·赫伯特（George Herbert）都遗漏在外。我开始浅尝藏书中属于十六世纪的那一部分；却收效甚微。依我看，我找到的全是些毫无爱情的情诗，于是不久便厌倦了。不过我在图书室里寻到了远更合我心意的东西——许多极其离奇玄幻的传奇故事；它们使目录的编纂频频中断。我还撞见整整一窝德国古典名著，这些书似乎是凭着自己的晦涩难懂，才得以安然待在原处、无人搅扰。这一家必定曾出过一位饱学之士，而且年代并不久远——单看这一脉文学藏书所及年代之近，便可推断出来；我碰巧德文也还读得过去，于是在这些卷帙之中发现了一座取之不竭的宝藏。我从威尔逊太太（Mrs. Wilson）口中得知，这位饱学之士是希尔顿勋爵的一位胞弟，约莫二十年前便已去世。他生前过着深居简出、颇为孤寂的日子，性情忧郁、好沉思冥想，据说曾有过一段不幸的恋情。这是她讲给我听的众多陈年往事中的一桩。原来这间图书室里灰尘密布，如地下墓穴一般，简直可说是“旧日时光”老人自己的私室，我不得不时常去请她帮忙搭把手。这位好太太对这间图书室的爱惜之心，远胜过它的几位主人；见我肯费这番心力去重新整理、清扫它，她欢喜得很。她不许旁人插手帮我，非得自己来不可；于是，她拂拭书架、我拂拭书册的时候，我便听着——或者装作听着——她那许多絮絮叨叨的陈年旧事，那些故事我大多是听过便忘。
 
 ===Original===
 One day I had sent a servant to ask Mrs. Wilson to come to me. I had taken down all the books from a hitherto undisturbed corner, and had seated myself on a heap of them, no doubt a very impersonation of the genius of the place; for while I waited for the housekeeper, I was consuming a morsel of an ancient metrical romance. After waiting for some time, I glanced towards the door, for I had begun to get impatient for the entrance of my helper. To my surprise, there stood Lady Alice, her eyes fixed upon me with an expression I could not comprehend. Her face instantly altered to its usual look of indifference, dashed with the least possible degree of scorn, as she turned and walked slowly away. I rose involuntarily. An old cavalry sword, which I had just taken down from the wall, and had placed leaning against the books from which I now rose, fell with a clash to the floor. I started; for it was a sound that always startled me; and stooping I lifted the weapon. But what was my surprise when I raised my head, to see once more the face of Lady Alice staring in at the door! yet not the same face, for it had changed in the moment that had passed. It was pale with fear—not fright; and her great black eyes were staring beyond me as if she saw something through the wall of the room. Once more her face altered to the former scornful indifference, and she vanished. Keen of hearing as I was, I had never yet heard the footstep of Lady Alice.
 
 ===Chinese===
-有一天，我差了个仆人去请威尔逊太太到我这里来。我已将一个向来无人翻动过的角落里的书全都搬了下来，自己则在一摞书上坐定——那模样，想必十足便是这方所在"地灵"的化身；因为正当我等候这位女管家时，我正啃着一小段古老的韵文传奇。等候了一阵之后，我朝门口瞥了一眼，因为我已开始等不及我的帮手进来了。令我惊讶的是，站在那里的竟是爱丽丝小姐，她的目光定定地凝在我身上，那神情我无从领会。她的面容随即又变回了惯常那副冷漠——其中只掺着若有若无的一丝轻蔑——随即转过身，缓缓走开了。我不由自主地站起身来。一柄旧骑兵刀，方才我刚从墙上取下，倚靠在我此刻起身离开的那堆书上，此刻当啷一声掉落在地。我猛地一惊——这样的声响向来会吓我一跳；我弯下腰，拾起那柄刀。可令我更为惊讶的是，当我抬起头来，竟又看见爱丽丝小姐的脸正从门口向里凝视！然而那已不是同一张脸了，在方才那片刻之间，它已变了模样。那是一张因恐惧而惨白的脸——不是惊吓，而是恐惧；她那双乌黑的大眼睛直勾勾地望过我身后，仿佛透过这房间的墙壁看见了什么。她的面容再度变回先前那副轻蔑的冷漠，随即便消失了。尽管我听觉敏锐，却至今未曾听见过爱丽丝小姐的脚步声。
+
+有一天，我差了个仆人去请威尔逊太太到我这里来。我已将一个向来无人翻动过的角落里的书全都搬了下来，自己则在一摞书上坐定——那模样，想必十足便是这方所在“地灵”的化身；因为正当我等候这位女管家时，我正啃着一小段古老的韵文传奇。等候了一阵之后，我朝门口瞥了一眼，因为我已开始等不及我的帮手进来了。令我惊讶的是，站在那里的竟是爱丽丝小姐，她的目光定定地凝在我身上，那神情我无从领会。她的面容随即又变回了惯常那副冷漠——其中只掺着若有若无的一丝轻蔑——随即转过身，缓缓走开了。我不由自主地站起身来。一柄旧骑兵刀，方才我刚从墙上取下，倚靠在我此刻起身离开的那堆书上，此刻当啷一声掉落在地。我猛地一惊——这样的声响向来会吓我一跳；我弯下腰，拾起那柄刀。可令我更为惊讶的是，当我抬起头来，竟又看见爱丽丝小姐的脸正从门口向里凝视！然而那已不是同一张脸了，在方才那片刻之间，它已变了模样。那是一张因恐惧而惨白的脸——不是惊吓，而是恐惧；她那双乌黑的大眼睛直勾勾地望过我身后，仿佛透过这房间的墙壁看见了什么。她的面容再度变回先前那副轻蔑的冷漠，随即便消失了。尽管我听觉敏锐，却至今未曾听见过爱丽丝小姐的脚步声。
 
 ## VIII. The Somnambulist / VIII. 梦游者
 
@@ -544,27 +579,28 @@ She burst into tears, and fell back on the couch, with her face turned away. The
 And again she fell a-weeping.
 
 ===Chinese===
-"我是怎么到这儿来的？"
 
-"是我把你抱来的。"
+“我是怎么到这儿来的？”
 
-"请问，你是在哪儿找到我的？"
+“是我把你抱来的。”
+
+“请问，你是在哪儿找到我的？”
 
 她嘴角的轻蔑，比平日浓了十倍。
 
-"在老宅子里，一条很长的回廊中。"
+“在老宅子里，一条很长的回廊中。”
 
-"你有什么权利到那种地方去？"
+“你有什么权利到那种地方去？”
 
-"我听见一声惊呼，忍不住便去了。"
+“我听见一声惊呼，忍不住便去了。”
 
-"这不可能。——我明白了。准是有什么下作之人告诉了你，你便埋伏下来守着我。"
+“这不可能。——我明白了。准是有什么下作之人告诉了你，你便埋伏下来守着我。”
 
-"我没有，爱丽丝小姐。"
+“我没有，爱丽丝小姐。”
 
 她泪如泉涌，重新跌回卧榻上，把脸扭向一边。继而怒意又起，她哽咽着继续说道：——
 
-"你为什么不把我摔倒的地方就那么丢下？你对我的伤害已经够多了，何苦又把我弄到这里来。"
+“你为什么不把我摔倒的地方就那么丢下？你对我的伤害已经够多了，何苦又把我弄到这里来。”
 
 说着，她又嘤嘤啜泣起来。
 
@@ -586,21 +622,22 @@ Again she half raised herself, and again her eyes flashed.
 “A secret with *you*, sir!”
 
 ===Chinese===
+
 这时我才找回了自己的声音。
 
-"爱丽丝小姐，"我说，"我怎么能任你躺在月光之下？不等太阳升起，那可怕的月光或许便会扭曲你这美丽的容颜。"
+“爱丽丝小姐，”我说，“我怎么能任你躺在月光之下？不等太阳升起，那可怕的月光或许便会扭曲你这美丽的容颜。”
 
-"住口，先生。我的脸与你有什么相干？"
+“住口，先生。我的脸与你有什么相干？”
 
-"还有那风，爱丽丝小姐，正从回廊的窗间灌进来，凛冽冰冷，一如那月光。我怎么能丢下你？"
+“还有那风，爱丽丝小姐，正从回廊的窗间灌进来，凛冽冰冷，一如那月光。我怎么能丢下你？”
 
-"你本可以呼人相帮。"
+“你本可以呼人相帮。”
 
-"爱丽丝小姐，请宽恕我——我本以为，比起被那些闻声便会围拢过来的仆佣们撞见，您会更情愿责令一位因意外而窥见您隐秘的君子为您守口如瓶；我若作此想是想错了，还请见谅。"
+“爱丽丝小姐，请宽恕我——我本以为，比起被那些闻声便会围拢过来的仆佣们撞见，您会更情愿责令一位因意外而窥见您隐秘的君子为您守口如瓶；我若作此想是想错了，还请见谅。”
 
 她又半撑起身子，眼中再度闪出光来。
 
-"和你之间能有什么秘密，先生！"
+“和你之间能有什么秘密，先生！”
 
 ===Original===
 “But, besides, Lady Alice,” I cried, springing to my feet, in distress at her hardness, “I heard the horse with the clanking shoe, and, in terror, I caught you up, and fled with you, almost before I knew what I did. And I hear it now﻿—I hear it now!” I cried, as once more the ominous sound rang through my brain.
@@ -616,17 +653,18 @@ She stood listening with distended eyes, as if *they* were the gates by which su
 “Did you hear it?” she said. “No one ever heard it before but me. I must forgive you﻿—you could not help it. I will trust you, too. Take me to my room.”
 
 ===Chinese===
-"况且，爱丽丝小姐，"我高声道，因她的冷酷而痛心，霍然站起身来，"我听见了那匹挂着叮当作响的马蹄铁（the clanking shoe）的马，惊惧之下，我一把将您抱起，带着您夺路而逃，几乎还没弄明白自己在做什么。而且我现在还能听见——我现在就能听见！"我喊道，那不祥的声响再度在我脑中回荡起来。
+
+“况且，爱丽丝小姐，”我高声道，因她的冷酷而痛心，霍然站起身来，“我听见了那匹挂着叮当作响的马蹄铁（the clanking shoe）的马，惊惧之下，我一把将您抱起，带着您夺路而逃，几乎还没弄明白自己在做什么。而且我现在还能听见——我现在就能听见！”我喊道，那不祥的声响再度在我脑中回荡起来。
 
 她脸上的怒红褪了下去，那苍白色因惊惶而变得近乎可怖。
 
-"你听见了？"她说着，掀开身上的盖物，从卧榻上站起身来。"我并没有听见。"
+“你听见了？”她说着，掀开身上的盖物，从卧榻上站起身来。“我并没有听见。”
 
 她站在那里，睁大双眼凝神倾听，仿佛那双眼睛正是这类声响涌入的门户。
 
-"我听不见它。"停了片刻，她又说道，"此刻它一定是走了。"说罢她转向我，把一只手搭在我臂上，注视着我。她那头黑发散乱纠结，从白色的衣裙上披拂而下，直垂到膝。她的脸色比先前更苍白；双目睁得那样大，大到我能看见那深色大虹膜四周的眼白。
+“我听不见它。”停了片刻，她又说道，“此刻它一定是走了。”说罢她转向我，把一只手搭在我臂上，注视着我。她那头黑发散乱纠结，从白色的衣裙上披拂而下，直垂到膝。她的脸色比先前更苍白；双目睁得那样大，大到我能看见那深色大虹膜四周的眼白。
 
-"你当真听见了？"她说，"从前除我之外，从没有人听见过它。我必须原谅你——你也无可奈何。我也愿意信任你。带我去我的房间吧。"
+“你当真听见了？”她说，“从前除我之外，从没有人听见过它。我必须原谅你——你也无可奈何。我也愿意信任你。带我去我的房间吧。”
 
 ===Original===
 Without a word of reply, I wrapped my plaid about her. Then bethinking me of my chamber-candle, I lighted it, and opening the two doors, led her out of the room.
@@ -642,17 +680,18 @@ Without a word of reply, I wrapped my plaid about her. Then bethinking me of my 
 “Are we near her room? I should know my way from there. I fear it would not surprise any of the household to see me. They would say﻿—‘It is only Lady Alice.’ Yet I cannot tell you how I shrink from being seen. No﻿—I will try the way you brought me﻿—if you do not mind going back with me.”
 
 ===Chinese===
+
 我没有答话，只把我的格子呢披肩（plaid）裹在她身上。继而想起我寝室用的那支烛台，便把它点着，推开那两道门，引她走出了房间。
 
-"这是怎么回事？"她问，"你为什么带我走这条路？我不认得这地方。"
+“这是怎么回事？”她问，“你为什么带我走这条路？我不认得这地方。”
 
-"我带您进来时走的就是这条路，爱丽丝小姐，"我答道，"除了它，我不知道还有别的路通到我发现您的那处所在。而且我也只能把您领到那儿为止——连那么远都勉强，因为今夜——或者说今晨，管它是哪一样——我是头一回去，一路摸黑才摸到的。"
+“我带您进来时走的就是这条路，爱丽丝小姐，”我答道，“除了它，我不知道还有别的路通到我发现您的那处所在。而且我也只能把您领到那儿为止——连那么远都勉强，因为今夜——或者说今晨，管它是哪一样——我是头一回去，一路摸黑才摸到的。”
 
-"此刻过了午夜，可还没到早晨，"她答道，"这个我总能分辨。不过，从你这房里出去，总该还有另一条路吧？"
+“此刻过了午夜，可还没到早晨，”她答道，“这个我总能分辨。不过，从你这房里出去，总该还有另一条路吧？”
 
-"有的，自然；可那样我们就得从女管家的门前经过——她总是睡得迟。"
+“有的，自然；可那样我们就得从女管家的门前经过——她总是睡得迟。”
 
-"我们离她的房间近吗？从那儿起我便认得路了。我想，家里的人纵然瞧见我，怕也不会大惊小怪。他们只会说——'不过是爱丽丝小姐罢了。'可我有多怕被人撞见，实在没法跟你说清。不——我走你带我来时走的那条路试试——如果你不介意陪我折回去一趟的话。"
+“我们离她的房间近吗？从那儿起我便认得路了。我想，家里的人纵然瞧见我，怕也不会大惊小怪。他们只会说——‘不过是爱丽丝小姐罢了。’可我有多怕被人撞见，实在没法跟你说清。不——我走你带我来时走的那条路试试——如果你不介意陪我折回去一趟的话。”
 
 ===Original===
 This conversation passed in low tone and hurried words. It was scarcely over before we found ourselves at the foot of the staircase. Lady Alice shivered, and drew the plaid close round her.
@@ -664,11 +703,12 @@ We ascended, and soon found the corridor; but when we got through it, she was ra
 I caught a darkling glimpse of a large room, apparently quite furnished; but how, except from the general feeling of antiquity and mustiness, I could not tell. Little did I think then what memories﻿—old, now, like the ghosts that with them haunt the place﻿—would ere long find their being and take their abode in that ancient room, to forsake it never more. In strange, half-waking moods, I seem to see the ghosts and the memories flitting together through the spectral moonlight, and weaving mystic dances in and out of the storied windows and the tapestried walls.
 
 ===Chinese===
+
 这番话是在压低的嗓音和急促的字句间进行的。话音未落，我们已到了楼梯脚下。爱丽丝小姐打了个寒颤，把那格子呢披肩紧紧裹在身上。
 
 我们拾级而上，很快便找到了那条回廊；可一旦穿过它，她却有些迷糊了。终于，在探头看过好几间房间——间间空寂无人，只余下几件零落的旧式家具——之后，她走进其中一间，从我手里接过烛台，高高举过头顶，惊呼道：——
 
-"啊，对了！我总算没走错。这就是那间闹鬼的房间。这会儿我可认得路了。"
+“啊，对了！我总算没走错。这就是那间幽灵之室。这会儿我可认得路了。”
 
 我借着昏暗的烛影瞥见一间大屋，陈设似乎颇为齐备；但究竟如何齐备，除了从那一股笼统的古旧与霉腐气息里去揣度，我也说不上来。那时我万没想到，有多少记忆——到如今，已和那些与之一道出没此间的鬼魂同样古老——不久竟会在这间古屋里寻得自身的形神，从此栖居其中，永不弃它而去。在种种恍惚半醒的心境里，我仿佛看见那些鬼魂与那些记忆一同在那鬼魅般的月光中穿梭翩跹，在满绘传说的窗间、在挂满绣帷的壁前来来回回，织就一支支神秘的舞蹈。
 
@@ -678,9 +718,10 @@ At the door of this room she said, “I must leave you here. I will put down the
 I assured her that at present I felt strong enough to meet all the ghosts in or out of Hades. Turning, she smiled a sad, sweet smile, then went on a few paces, and disappeared. The light, however, remained; and I found the candle, with my plaid, deposited at the foot of a short flight of steps, at right angles to the passage she left me in. I made my way back to my room, threw myself on the couch on which she had so lately lain, and neither went to bed nor slept that night. Before the morning, I had fully entered that phase of individual development commonly called “love,” of which the real nature is as great a mystery to me now, as it was at any period previous to its evolution in myself.
 
 ===Chinese===
-在这间房的门口，她说："我得在这儿和你分手了。我把灯再往前放一段，你随后可以来取。我多谢你了。把你一个人丢在离闹鬼的房间这么近的地方，你不怕吧？"
 
-我向她保证，此刻我自觉气力充沛，足以对付冥府（Hades）内外的一切鬼魂。她转过身，露出一个哀伤而柔美的微笑，又往前走了几步，便消失了踪影。然而那烛光还在；我寻见那支烛台连同我的格子呢披肩，被搁在一段短短的阶梯脚下，那段阶梯与她留我立足的那条过廊恰成直角。我摸回自己的房间，一头扑倒在她方才躺过的那张卧榻上，这一夜既没有上床安歇，也不曾合眼入睡。天亮之前，我已彻底陷入了那一阶段——那种通常被世人称作"恋爱"的个体心性发展阶段；至于它真正的本性，时至今日于我仍是一个大大的谜，一如在它尚未于我自身萌发之前的任何时日。
+在这间房的门口，她说：“我得在这儿和你分手了。我把灯再往前放一段，你随后可以来取。我多谢你了。把你一个人丢在离幽灵之室这么近的地方，你不怕吧？”
+
+我向她保证，此刻我自觉气力充沛，足以对付冥府（Hades）内外的一切鬼魂。她转过身，露出一个哀伤而柔美的微笑，又往前走了几步，便消失了踪影。然而那烛光还在；我寻见那支烛台连同我的格子呢披肩，被搁在一段短短的阶梯脚下，那段阶梯与她留我立足的那条过廊恰成直角。我摸回自己的房间，一头扑倒在她方才躺过的那张卧榻上，这一夜既没有上床安歇，也不曾合眼入睡。天亮之前，我已彻底陷入了那一阶段——那种通常被世人称作“恋爱”的个体心性发展阶段；至于它真正的本性，时至今日于我仍是一个大大的谜，一如在它尚未于我自身萌发之前的任何时日。
 
 ## X. Love and Power / X. 爱与力量
 
@@ -690,7 +731,8 @@ When the morning came, I began to doubt whether my wakefulness had not been part
 At breakfast there was no Lady Alice—nor at dinner. I grew uneasy, but what could I do? I soon learned that she was ill; and a weary fortnight passed before I saw her again. Mrs. Wilson told me that she had caught cold, and was confined to her room. So I was ill at ease, not from love alone, but from anxiety as well. Every night I crept up through the deserted house to the stair where she had vanished, and there sat in the darkness or groped and peered about for some sign. But I saw no light even, and did not know where her room was. It might be far beyond this extremity of my knowledge; for I discovered no indication of the proximity of the inhabited portion of the house. Mrs. Wilson said there was nothing serious the matter; but this did not satisfy me, for I imagined something mysterious in the way in which she spoke.
 
 ===Chinese===
-清晨到来时，我开始怀疑，我那彻夜未眠究竟是不是梦境的一部分，而我自以为经历的一切奇遇，是否全不过是一场梦。房间里没有留下任何女子来过的痕迹。——又怎么会有呢？——可是当我掀开盖在身上的那条格子呢毯（plaid），我的手却被一根极细的丝线缠住了；那丝线细到天光未亮之前我根本看不见它。我把它在手指上一圈又一圈地缠绕起来，便再也不怀疑了。
+
+清晨到来时，我开始怀疑，我那彻夜未眠究竟是不是梦境的一部分，而我自以为经历的一切奇遇，是否全不过是一场梦。房间里没有留下任何女子来过的痕迹。——又怎么会有呢？——可是当我掀开盖在身上的那条格子呢披肩，我的手却被一根极细的丝线缠住了；那丝线细到天光未亮之前我根本看不见它。我把它在手指上一圈又一圈地缠绕起来，便再也不怀疑了。
 
 早餐时不见爱丽丝小姐（Lady Alice）——晚餐时也不见。我渐渐不安起来，可我又能怎样呢？不久我便听说她病了；整整难熬的两个星期过去，我才重又见到她。威尔逊太太（Mrs. Wilson）告诉我，她着了凉，卧病房中不能出来。于是我心神不宁，不仅是因为爱情，更因为忧虑。每天夜里，我都穿过那座空寂无人的宅子，悄悄爬上她消失的那段楼梯，在黑暗中坐着，或是摸索着四下窥视，想寻出一点踪迹。可是我连一星灯光也看不见，更不知她的房间在哪里。那房间也许远在我所知的这一头之外；因为我察觉不到丝毫迹象，表明宅中有人居住的那一部分就在近旁。威尔逊太太说她没有什么大碍；但这并不能令我安心，因为我觉得她说话的语气里有某种神秘。
 
@@ -988,7 +1030,8 @@ She came no more to the library.
 Day followed day, the one the child of the other. Alice's old paleness and unearthly look began to reappear; and, strange to tell, my midnight temptation revived. After a time she ceased to dine with us again, and for days I never saw her. It was the old story of suffering with me, only more intense than before. The day was dreary, and the night stormy. "Call her," said my heart; but my conscience resisted.
 
 ===Chinese===
-日子一天接一天地过去，每一日都是前一日的子嗣。爱丽丝小姐（Lady Alice）昔日那种苍白的、不似尘世的神情，又开始重新浮现；说来也怪，我那午夜的诱惑随之死灰复燃。过了不久，她又不再下来与我们同席进餐，一连数日我都没能见她一面。于我，这又是那反复上演的苦楚旧戏，只不过比从前更为酷烈。白昼沉闷乏味，夜晚风涛翻涌。"去唤她来吧，"我的心说；可我的良心却在抗拒。
+
+日子一天接一天地过去，每一日都是前一日的子嗣。爱丽丝小姐（Lady Alice）昔日那种苍白的、不似尘世的神情，又开始重新浮现；说来也怪，我那午夜的诱惑随之死灰复燃。过了不久，她又不再下来与我们同席进餐，一连数日我都没能见她一面。于我，这又是那反复上演的苦楚旧戏，只不过比从前更为酷烈。白昼沉闷乏味，夜晚风涛翻涌。“去唤她来吧，”我的心说；可我的良心却在抗拒。
 
 ===Original===
 I was lying on the floor of my room one midnight, with my face to the ground, when suddenly I heard a low, sweet, strange voice singing somewhere. The moment I became aware that I heard it I felt as if I had been listening to it unconsciously for some minutes past. I lay still, either charmed to stillness, or fearful of breaking the spell. As I lay, I was lapt in the folds of a waking dream.
@@ -1018,6 +1061,7 @@ Was standing mournin' at my door,
 But nane wad let her in."
 
 ===Chinese===
+
 一天午夜，我正躺在我房间的地板上，面朝着地面，忽然听见不知何处传来一阵低低的、甜美的、奇异的歌唱声。一旦我意识到自己听见了它，便觉得自己仿佛在无意识中已经聆听了好几分钟。我一动不动地躺着，不知是被那声音魅惑得不能动弹，还是生怕惊破了那道法咒。我就这样躺着，裹在一场清醒之梦的层层褶皱里。
 
 我梦见自己躺在海滨一座城堡的床上；风从海上吹来，带着一阵阵阴森凄寒的低啸（eerie soughs），海浪以威吓的声调拍击着海滩，涌上来时嘟囔着种种诅咒，退下去时——一路嘶嘶汩汩，穿过那卵石壁垒上无数狭窄的隙缝——又低语着残酷的凶兆；我知道，有一位白衣少女正立在寒风之中，在那愤怒的海边歌唱。我对自己的梦怀着一种如梦似幻的笃信；然而我被那音乐的魔力所压倒，依旧躺着聆听。在我的意志的驱使之下，我的听觉愈发敏锐、愈发强劲。终于，我能辨清那歌词了。那支民歌是《洛克罗扬的安妮》（Annie of Lochroyan）；唱它的，正是爱丽丝小姐。我所听见的歌词是这样的：——
@@ -1030,25 +1074,26 @@ But nane wad let her in."
 她久久伫立情郎的门前，
 久久叩打着那道门栓；
 终于他那薄情的母亲起身，
-问："是谁想要进此门槛？"
+问：“是谁想要进此门槛？”
 
 ---
 
 情郎格雷戈里（Love Gregory）从睡梦中惊醒，
 对他母亲开口说道：
-"今夜我做了一个梦，母亲，
+“今夜我做了一个梦，母亲，
 那梦叫我心中好不伤悼。
 
-"我梦见那洛克罗扬的安妮，
+“我梦见那洛克罗扬的安妮，
 是她全族亲眷中的娇花，
 正哀哀地伫立在我门前，
-却无人肯将她迎纳。"
+却无人肯将她迎纳。”
 
 ===Original===
 I sprang to my feet, and opened the hidden door. There she stood, white, asleep, with closed eyes, singing like a bird, only with a heartful of sad meaning in every tone. I stepped aside, without speaking, and she passed me into the room. I closed the door, and followed her. She lay already upon the couch, still and restful—already covered with my plaid. I sat down beside her, waiting; and gazed upon her in wonderment. That she was possessed of very superior intellectual powers, whatever might be the cause of their having lain dormant so long, I had already fully convinced myself; but I was not prepared to find art as well as intellect. I had already heard her sing the little song of two verses, which she had learned from her nurse. But here was a song, of her own making as to the music, so true and so potent, that, before I knew anything of the words, it had surrounded me with a dream of the place in which the scene of the ballad was laid. It did not then occur to me that, perhaps, our idiosyncrasies were such as not to require even the music of the ballad for the production of rapport between our minds, the brain of the one generating in the brain of the other the vision present to itself.
 
 ===Chinese===
-我一跃而起，推开了那道暗门。她就站在那里，一身素白，沉沉睡着，双目紧闭，像一只鸟儿似的唱着，只是每一个音里都含着满怀的哀愁意味。我一声不响地退到一旁，她便从我身边经过，走进了房间。我关上门，跟在她身后。她已经在那张躺椅上躺下了，安安静静，恬然自适——身上已经盖着我的那条格子毛毯（plaid）。我在她身旁坐下，等着，满心惊奇地凝视着她。她天赋极高、心智非凡——不论这天赋何以沉寂了如此之久——这一点我早已确信不疑；但我却没有料到，除了心智之外，她竟还有这般才情。我已经听她唱过那首两节的小歌，那是她跟乳母学来的。可眼前这首歌，曲调乃是她自己所谱，如此真切、如此有力，以至于在我还一个字都不懂之前，它便已将我围进一场关于那支民歌故事发生之地的梦境。那时我并未想到：也许，你我二人的禀性本就如此——甚至无需借那民歌的曲调，便能在你我两心之间生出默契，一方的脑中，直接在另一方的脑中唤起它当下所见的幻象。
+
+我一跃而起，推开了那道暗门。她就站在那里，一身素白，沉沉睡着，双目紧闭，像一只鸟儿似的唱着，只是每一个音里都含着满怀的哀愁意味。我一声不响地退到一旁，她便从我身边经过，走进了房间。我关上门，跟在她身后。她已经在那张躺椅上躺下了，安安静静，恬然自适——身上已经盖着我的那条格子呢披肩。我在她身旁坐下，等着，满心惊奇地凝视着她。她天赋极高、心智非凡——不论这天赋何以沉寂了如此之久——这一点我早已确信不疑；但我却没有料到，除了心智之外，她竟还有这般才情。我已经听她唱过那首两节的小歌，那是她跟乳母学来的。可眼前这首歌，曲调乃是她自己所谱，如此真切、如此有力，以至于在我还一个字都不懂之前，它便已将我围进一场关于那支民歌故事发生之地的梦境。那时我并未想到：也许，你我二人的禀性本就如此——甚至无需借那民歌的曲调，便能在你我两心之间生出默契，一方的脑中，直接在另一方的脑中唤起它当下所见的幻象。
 
 ===Original===
 I sat and thought:—Some obstruction in the gateways, outward, prevented her, in her waking hours, from uttering herself at all. This obstruction, damming back upon their sources the out-goings of life, threw her into this abnormal sleep. In it the impulse to utterance, still unsatisfied, so wrought within her unable, yet compliant form, that she could not rest, but rose and walked. And now, a fresh surge from the sea of her unknown being, unrepressed by the *hitherto* of the objects of sense, had burst the gates and bars, swept the obstructions from its channel, and poured from her in melodious song.
@@ -1060,7 +1105,8 @@ I sat and thought:—Some obstruction in the gateways, outward, prevented her, i
 The first green lobes, at least, of these thoughts, appeared above the soil of my mind, while I sat and gazed on the sleeping girl. And now I had once more the delight of watching a spirit-dawn, a soul-rise, in that lovely form. The light flushing of its pallid sky was, as before, the first sign. I dreaded the flash of lovely flame, and the outburst of regnant anger, ere I should have time to say that I was not to blame. But when, at length, the full dawn, the slow sunrise came, it was with all the gentleness of a cloudy summer morn. Never did a more celestial rosy red hang about the skirts of the level sun, than deepened and glowed upon her face, when, opening her eyes, she saw me beside her. She covered her face with her hands; and instead of the words of indignant reproach which I dreaded to hear, she murmured behind the snowy screen: "I am glad you have broken your promise."
 
 ===Chinese===
-至少，这些念头的最初几瓣新芽，已经从我心田的泥土里冒出了头来——那是我坐着凝望这沉睡少女之时。而此刻，我又得以欢悦地观赏一回，在这可爱的身姿里，一场心灵之黎明、一次灵魂之升腾。它那苍白天际上一抹淡淡的红晕，一如既往，是最初的征兆。我生怕还来不及分辩自己并无过错，那道可爱火焰的闪光、那场盛怒的爆发便已抢先袭来。然而，当最终的黎明、那迟迟的日出终于到来，却带着阴云夏日清晨那般的全部温婉。当那平展的红日周围挂着一重如此天国般的玫瑰色，也从未有哪一回比此刻更深沉、更灼热地在她脸上升腾燃烧——那一刻她睁开双眼，看见我就在她身旁。她用双手掩住了脸；而我所害怕听见的那些愤慨的责难之词并未出现，她只在那雪白的屏障之后低声道："我很高兴你违背了诺言。"
+
+至少，这些念头的最初几瓣新芽，已经从我心田的泥土里冒出了头来——那是我坐着凝望这沉睡少女之时。而此刻，我又得以欢悦地观赏一回，在这可爱的身姿里，一场心灵之黎明、一次灵魂之升腾。它那苍白天际上一抹淡淡的红晕，一如既往，是最初的征兆。我生怕还来不及分辩自己并无过错，那道可爱火焰的闪光、那场盛怒的爆发便已抢先袭来。然而，当最终的黎明、那迟迟的日出终于到来，却带着阴云夏日清晨那般的全部温婉。当那平展的红日周围挂着一重如此天国般的玫瑰色，也从未有哪一回比此刻更深沉、更灼热地在她脸上升腾燃烧——那一刻她睁开双眼，看见我就在她身旁。她用双手掩住了脸；而我所害怕听见的那些愤慨的责难之词并未出现，她只在那雪白的屏障之后低声道：“我很高兴你违背了诺言。”
 
 ===Original===
 My heart gave a bound and was still. I grew faint with delight. "No," I said; "I have not broken my promise, Lady Alice; I have struggled nearly to madness to keep it—and I have kept it."
@@ -1068,9 +1114,10 @@ My heart gave a bound and was still. I grew faint with delight. "No," I said; "I
 "I have come then of myself. Worse and worse! But it is their fault."
 
 ===Chinese===
-我的心猛地一跳，随即静了下来。我欢喜得几乎要晕去。"不，"我说，"我并没有违背诺言，爱丽丝小姐；为了守住它，我几乎挣扎到了发疯的地步——而我守住了。"
 
-"那么是我自己走来的。越发糟了！可那是这双脚的错。"
+我的心猛地一跳，随即静了下来。我欢喜得几乎要晕去。“不，”我说，“我并没有违背诺言，爱丽丝小姐；为了守住它，我几乎挣扎到了发疯的地步——而我守住了。”
+
+“那么是我自己走来的。越发糟了！可那是他们的错。”
 
 ===Original===
 Tears now found their way through the repressing fingers. I could not endure to see her weep. I knelt beside her, and, while she still covered her face with her hands, I said—I do not know what I said. They were wild, and, doubtless, foolish words in themselves, but they must have been wise and true in their meaning. When I ceased, I knew that I had ceased only by the great silence around me. I was still looking at her hands. Slowly she withdrew them. It was as when the sun breaks forth on a cloudy day. The winter was over and gone; the time of the singing of birds had come. She smiled on me through her tears, and heart met heart in the light of that smile.
@@ -1086,9 +1133,10 @@ She rose to go at once, and I begged for no delay. I only stood with clasped han
 Before I could reply, I was alone; and I felt that I must not follow her.
 
 ===Chinese===
-她立刻起身要走，我也恳求她不必多留。我只是合着双手站在那里，凝望着她。她在门口转过身，说道：
 
-"想必我还会再来的；我怕我自己也由不得；只是你切记别把我唤醒。"
+她立刻起身要走，我也没有挽留。我只是合着双手站在那里，凝望着她。她在门口转过身，说道：
+
+“想必我还会再来的；我怕我自己也由不得；只是你切记别把我唤醒。”
 
 我还来不及答话，她便已不在，只剩我独自一人；而我心里明白，我绝不能跟上去。
 
@@ -1202,9 +1250,10 @@ It may well be said that to follow such a doubt was to inquire too curiously; bu
 My saving angel glided blind into my room, lay down upon her bier, and awaited the resurrection. I sat and awaited mine, panting to untwine from my heart the cold death-worm that twisted around it, yet picturing to myself the glow of love on the averted face of the beautiful spirit—averted from me, and bending on a radiant companion all the light withdrawn from the lovely form beside me. That light began to return. “She is coming, she is coming,” I said within me. “Back from its glowing south travels the sun of my spring, the glory of my summer.” Floating slowly up from the infinite depths of her being, came the conscious woman; up—up from the realms of stillness lying deeper than the plummet of self-knowledge can sound; up from the formless, up into the known, up into the material, up to the windows that look forth on the embodied mysteries around. Her eyelids rose. One look of love all but slew my fear. When I told her my grief, she answered with a smile of pity, yet half of disdain at the thought.
 
 ===Chinese===
+
 人尽可以说，去追随这样一个疑念，未免打探得太过好奇了；然而这念头一旦萌生、滋长、降生，我又怎能将这头妖兽斩杀，从它那可憎的纠缠中脱身？它难道不有可能是真的吗？——可即便她，又怎能助我？她对这事一无所知啊。她怎能替那未知之事作保？月亮那张沉静的脸，于我们永远是同一副模样；可它那隐没的另一半，永远朝着在我们看来不过是一片盲目无底的幽暗——然而那幽暗之中，也自有其光、自有其生——这沉静的月面，又能向我们透露些什么消息呢？我所能盼望的，不过是见她一面，向她倾诉，至少从她的微笑中寻得几分宽慰。
 
-我的救赎天使，目无所视地悄然滑入我的房间，在她的灵床上躺下，静候复活。我坐着，等候我自己的复活，喘息着想从心头解开那缠绕其上的冰冷的死亡之虫，却又在脑海中描摹那美丽之灵转过脸庞时其上爱的光辉——她把脸从我这边转开，将自身旁这可爱形躯上抽走的所有光华，都倾注在一个光辉灿烂的同伴身上。那光开始回归。"她来了，她来了，"我在心里说。"我春日的太阳、我夏日的荣光，正从它那光辉灿烂的南方向此归返。"那有知觉的女子，从她存在的无穷深处缓缓浮升而来；浮升——从那比自我认知之测锤所能探及的更深的寂静之域，浮升上来；从无形之中浮升，升入已知，升入有形之质，升到那扇朝向四下里具身诸般奥秘的窗前。她的眼皮抬起。那一眼爱意，几乎将我的恐惧尽数击灭。当我把我的苦楚告诉她时，她以一抹怜悯的微笑作答，那笑意之中却还半带着对这念头的轻蔑。
+我的救赎天使，目无所视地悄然滑入我的房间，在她的灵床上躺下，静候复活。我坐着，等候我自己的复活，喘息着想从心头解开那缠绕其上的冰冷的死亡之虫，却又在脑海中描摹那美丽之灵转过脸庞时其上爱的光辉——她把脸从我这边转开，将自身旁这可爱形躯上抽走的所有光华，都倾注在一个光辉灿烂的同伴身上。那光开始回归。“她来了，她来了，”我在心里说。“我春日的太阳、我夏日的荣光，正从它那光辉灿烂的南方向此归返。”那有知觉的女子，从她存在的无穷深处缓缓浮升而来；浮升——从那比自我认知之测锤所能探及的更深的寂静之域，浮升上来；从无形之中浮升，升入已知，升入有形之质，升到那扇朝向四下里具身诸般奥秘的窗前。她的眼皮抬起。那一眼爱意，几乎将我的恐惧尽数击灭。当我把我的苦楚告诉她时，她以一抹怜悯的微笑作答，那笑意之中却还半带着对这念头的轻蔑。
 
 ===Original===
 “If ever I find it so, I will kill myself there, that I may go to my Hades with you. But if I am dreaming of another, how is it that I always rise in my vision and come to you? You will go crazy if you fancy such foolish things,” she added, with a smile of reproof.
@@ -1212,7 +1261,8 @@ My saving angel glided blind into my room, lay down upon her bier, and awaited t
 The spectral thought vanished, and I was free.
 
 ===Chinese===
-"倘若我当真发觉那是如此，我便在那里寻了自尽，好与你同赴我的冥府（Hades）。可我若是在梦见另一个人，怎会每次都在我的异象中起身，来到你身边？你要是再胡想这些蠢事，可是要发疯的，"她补了一句，含着责备的笑意。
+
+“倘若我当真发觉那是如此，我便在那里寻了自尽，好与你同赴我的冥府（Hades）。可我若是在梦见另一个人，怎会每次都在我的异象中起身，来到你身边？你要是再胡想这些蠢事，可是要发疯的，”她补了一句，含着责备的笑意。
 
 那鬼魅般的念头消散了，我重获自由。
 
@@ -1222,7 +1272,8 @@ The spectral thought vanished, and I was free.
 It was indeed long before she came to my room again.
 
 ===Chinese===
-"要不要我告诉你，"她重又开口，双手掩面，"自你踏进这宅子的头一天起，我为何待你那般倨傲？那是因为——在你尚未进门之前，我在草坪上与你擦身而过时，便觉出一种古怪的、说不清道不明的吸引，朝你而去；这感觉一直不曾断绝，尽管我既说不清它的来由，又不肯向它低头。我为此着实恼恨。可你瞧，到底无济于事——我到底还是来了。当初我头一回发觉自己竟在你房中时，之所以那般凶，缘由也正为此。"
+
+“要不要我告诉你，”她重又开口，双手掩面，“自你踏进这宅子的头一天起，我为何待你那般倨傲？那是因为——在你尚未进门之前，我在草坪上与你擦身而过时，便觉出一种古怪的、说不清道不明的吸引，朝你而去；这感觉一直不曾断绝，尽管我既说不清它的来由，又不肯向它低头。我为此着实恼恨。可你瞧，到底无济于事——我到底还是来了。当初我头一回发觉自己竟在你房中时，之所以那般凶，缘由也正为此。”
 
 的确，过了许久，她才再度来到我的房间。
 
@@ -1396,7 +1447,8 @@ I opened a book, and showed her a paper inside it, with some verses written on i
 “I found it as you see it, in that book. It belonged to Lord Hilton’s brother. The verses are a translation of part of the poem beside which they lie—one by Von Salis, who died shortly before that date at the bottom. I will read them to you, and then show you something else that is strange about them. The poem is called ‘Psyche’s Sorrow.’ Psyche means the soul, Alice.”
 
 ===Chinese===
-“我找到它时，它就是你眼下看到的这副模样，夹在那本书里。那本书原是希尔顿勋爵的兄弟的。这几行诗，是翻译了与它并排的那首诗的一部分——那首诗出自冯·萨利斯（Von Salis）的手笔，他就在底下那个日期之前不久辞世。我读给你听，然后再让你瞧瞧它还有一处古怪的地方。那首诗题为《心灵之恸》（‘Psyche’s Sorrow’）。‘Psyche’（普赛克）就是灵魂的意思，爱丽丝。”
+
+“我找到它时，它就是你眼下看到的这副模样，夹在那本书里。那本书原是希尔顿勋爵的兄弟的。这几行诗，是翻译了与它并排的那首诗的一部分——那首诗出自冯·萨利斯（Von Salis）的手笔，他就在底下那个日期之前不久辞世。我读给你听，然后再让你瞧瞧它还有一处古怪的地方。那首诗题为《心灵之恸》（Psyche’s Sorrow）。普赛克（Psyche）就是灵魂的意思，爱丽丝。”
 
 ===Original===
 “Psyche’s sighing all her prison darkens;
@@ -1594,7 +1646,8 @@ For years and years I know not whether she was alive or dead. I sought her far a
 Once I visited Hilton Hall. I found it all but deserted. I learned that Mrs. Wilson was dead, and that there were only two or three servants in the place. I managed to get into the house unseen, and made my way to the haunted chamber. My feelings were not so keen as I had anticipated, for they had been dulled by long suffering. But again I saw the moon shine through those windows of stained glass. Again her beams were crowded with ghosts. She was not amongst them. “My lost love!” I cried; and then, rebuking myself, “No; she is not lost. They say that Time and Space exist not, save in our thoughts. If so, then that which has been, is, and the Past can never cease. She is mine, and I shall find her—what matters it where, or when, or how? Till then, my soul is but a moonlighted chamber of ghosts; and I sit within, the dreariest of them all. When she enters, it will be a home of love. And I wait—I wait.”
 
 ===Chinese===
-有一次，我重返了希尔顿庄园。我发觉它几乎已遭废弃。我得知威尔逊太太（Mrs. Wilson）已经去世，整座宅子里只剩下两三个仆人。我设法潜入屋中而不为人所见，一路走到了那间闹鬼的屋子。我的心境并不如我预想的那般锥心彻骨，因为漫长的苦难早已将它磨钝了。但我又看见了月光透过那些彩绘玻璃窗洒进来。我又看见她的清辉里挤满了鬼影。她不在其中。“我失去的爱人啊！”我喊道；随即又责备自己，“不；她并未失去。人们说，时间与空间本不存在，只除却在我们的念头里。若当真如此，那么凡是曾经存在过的，便是存在着的，往昔永远不会消逝。她是我的，我终会找到她——在何处、在何时、以何种方式，又有什么要紧？在那之前，我的灵魂不过是一间月华照彻的鬼影之屋；而我坐在其中，是所有鬼影里最凄凉的一个。等她走进来，这里就会变成一座爱之家。我等待着——我等待着。”
+
+有一次，我重返了希尔顿庄园。我发觉它几乎已遭废弃。我得知威尔逊太太（Mrs. Wilson）已经去世，整座宅子里只剩下两三个仆人。我设法潜入屋中而不为人所见，一路走到了那间幽灵之室。我的心境并不如我预想的那般锥心彻骨，因为漫长的苦难早已将它磨钝了。但我又看见了月光透过那些彩绘玻璃窗洒进来。我又看见她的清辉里挤满了鬼影。她不在其中。“我失去的爱人啊！”我喊道；随即又责备自己，“不；她并未失去。人们说，时间与空间本不存在，只除却在我们的念头里。若当真如此，那么凡是曾经存在过的，便是存在着的，往昔永远不会消逝。她是我的，我终会找到她——在何处、在何时、以何种方式，又有什么要紧？在那之前，我的灵魂不过是一间月华照彻的鬼影之屋；而我坐在其中，是所有鬼影里最凄凉的一个。等她走进来，这里就会变成一座爱之家。我等待着——我等待着。”
 
 ===Original===
 I sat and brooded over the Past, till I fell asleep in the phantom-peopled night. And all the night long they were about me—the men and women of the long past. And I was one of them. I wandered in my dreams over the whole house, habited in a long old-fashioned gown, searching for one who was Alice, and yet would be someone else. From room to room I wandered till weary, and could not find her. At last, I gave up the search, and, retreating to the library, shut myself in. There, taking down from the shelf the volume of Von Salis, I tried hard to go on with the translation of “Psyche’s Sorrow,” from the point where the student had left it, thinking it, all the time, my own unfinished work.
@@ -1602,9 +1655,10 @@ I sat and brooded over the Past, till I fell asleep in the phantom-peopled night
 When I woke in the morning, the chamber of ghosts, in which I had fallen asleep, had vanished. The sun shone in through the windows of the library; and on its dusty table lay Von Salis, open at “Psyche’s Trauer.” The sheet of paper with the translation on it, was not there. I hastened to leave the house, and effected my escape before the servants were astir.
 
 ===Chinese===
+
 我坐着，在往事中冥想，直到在那群鬼攒动的夜里沉沉睡去。整整一夜，他们都在我四周——那些久远岁月里的男男女女。而我自己，也是他们中的一个。我在梦里游荡遍了整座宅子，身上穿着一件旧式的长袍，寻访一个既是爱丽丝、又像是另一个什么人的身影。我从这个房间游荡到那个房间，直到筋疲力尽，却始终寻她不着。终于，我放弃了搜寻，退回藏书室，把自己关在里面。在那儿，我从架上取下那本冯·萨利斯的诗集，竭力想从那位学生当年停笔之处，接着把《心灵之恸》的译文续完，并且自始至终，都把它当作我自己未竟的功课。
 
-及至清晨我醒来，我入睡时那间鬼影攒动的屋子，已然消失了。阳光透过藏书室的窗户照了进来；在那落满灰尘的桌上，摊着冯·萨利斯那本诗集，正翻在《心灵之恸》（“Psyche’s Trauer”）那一页。而那张写着译文的纸，却不在那里了。我赶忙离开宅子，在仆人们起身之前，便已安然脱身。
+及至清晨我醒来，我入睡时那间幽灵之室，已然消失了。阳光透过藏书室的窗户照了进来；在那落满灰尘的桌上，摊着冯·萨利斯那本诗集，正翻在《心灵之恸》（“Psyche’s Trauer”）那一页。而那张写着译文的纸，却不在那里了。我赶忙离开宅子，在仆人们起身之前，便已安然脱身。
 
 ===Original===
 Sometimes I condensed my whole being into a single intensity of will—that she should come to me; and sustained it, until I fainted with the effort. She did not come. I desisted altogether at last, for I bethought me that, whether dead or alive, it must cause her torture not to be able to obey it.
@@ -1652,17 +1706,18 @@ I listened with breathless attention.
 “Thank Heaven!” I exclaimed, starting up, “She lives still.”
 
 ===Chinese===
-「坎贝尔，要是我向你招认，你这场病给我添了多少麻烦，你准会笑我；那麻烦之多，着实足以推翻我对自家诊断本领曾有过的任何自诩。」
 
-「说下去吧，」我答道，「我保证不笑。」
+“坎贝尔，要是我向你招认，你这场病给我添了多少麻烦，你准会笑我；那麻烦之多，着实足以推翻我对自家诊断本领曾有过的任何自诩。”
 
-他哪里晓得，我离笑出来该有多远。「你这场病里，」他接着说，「那些特征性病征（pathognomonic）——请恕我用了句医学行话——时不时地会被全然无关的症状闯进来打断。」
+“说下去吧，”我答道，“我保证不笑。”
+
+他哪里晓得，我离笑出来该有多远。“你这场病里，”他接着说，“那些特征性病征（pathognomonic）——请恕我用了句医学行话——时不时地会被全然无关的症状闯进来打断。”
 
 我屏息凝神地听着。
 
-「真的，有好几回，我在你的病况前反复思量，直到精疲力竭，便在你的床畔半睡半醒地打了盹，猛然醒转时，心里怀着一种最古怪不过的念头：我守着的，竟是一个女人的病床。」
+“真的，有好几回，我在你的病况前反复思量，直到精疲力竭，便在你的床畔半睡半醒地打了盹，猛然醒转时，心里怀着一种最古怪不过的念头：我守着的，竟是一个女人的病床。”
 
-「谢天谢地！」我失声呼道，霍地坐起，「她竟还活着。」
+“谢天谢地！”我失声呼道，霍地坐起，“她竟还活着。”
 
 ===Original===
 I need not describe the doctor’s look of amazement, almost consternation; for he thought a fresh access of fever was upon me, and I had already begun to rave. For his reassurance, however, I promised to account fully for my apparently senseless excitement; and that evening I commenced the narrative which forms the preceeding part of this story. Long before I reached its close, my exultation had vanished, and, as I wrote it for him, it ended with the expressed conviction that she must be dead. Ere long, however, the hope once more revived. While, however, the narrative was in progress, I gave him a summary, which amounted to this:—
@@ -1684,9 +1739,10 @@ One day, the first on which I ventured to walk into the fields alone, I was deli
 As soon as my friend would permit me, I set out for Scotland.
 
 ===Chinese===
+
 随着元气渐复，我的希望与渴念一同滋长。然而，尽管我爱爱丽丝小姐（Lady Alice），甚至比我们交往的最后那段日子爱得更为完满，一种沉静的隐忍已悄然降临，使我再不必借激烈的行为来纾解、以求继续过一种神志清明的日子。恍若那凝聚如一轮的爱，已化作和煦的暖意，漫流贯穿于生命的整个球体之中，将新的生机注入我体内许多长久以来寸叶不生的根须。多年来，唯有战场这片土地，曾开出过欢乐之花；如今，大自然重新为我活了过来。
 
-有一天——我头一回壮着胆子独自走到田野里——漫山遍野从草丛里探出头来的雏菊，叫我满心欢喜：那是大地方才察觉自己原是盲目，初次试着睁开眼，去看看她身周与头顶的事物。大病初愈，万事万物都奇妙如许。那是一场万物的复活。可不知怎的，我对那些雏菊并不满意。它们在我眼中，似乎不如我幼时所见的那般可爱。我心下自忖：「这便是随生命一道聚拢的阴翳，是激情与苦痛蒙在心智之眼上的那层朦胧。」就在那一刻，我的目光落在一朵孤零零的、红尖的雏菊上。我的那套道理随之消散，连同我的感伤一道，被那孤独的美人红红的尖端所斩杀。这正是我幼时所爱的那种雏菊；随着看见它，整整一片那样的雏菊一齐涌回我脑海：那是我父亲的一块田，在密密匝匝的一片里，你简直找不出一朵白的来。父亲已谢世；那些田地已易手他人；然而那红尖的雏菊（gowans）或许还在。我必须去看看。无论如何，俯瞰着那块田的那座荒丘必仍在那里，它本身断不会有了什么改变。它会带着与昔日一般无二的熟悉神情迎受我，依旧面朝着那座大山——正是从那大山的山坡上，我头一回听见那叮当作响的马蹄铁（clanking horseshoe）的声响，无论人们作何解释来交代它，它都确凿无疑地与我的悲与喜有过可怖的牵连。那幽灵般的骑手可还出没于彼处？又或者，纵然他在，我可还会再听见那预示祸事将至的声响？不管怎样，我都不怕他。任何对一个幽灵劫掠者的惧怕，都不能叫我打消重访故地的念头；若有一丝一毫得胜而归的可能，我倒巴不得与这等角色狭路相逢一场。
+有一天——我头一回壮着胆子独自走到田野里——漫山遍野从草丛里探出头来的雏菊，叫我满心欢喜：那是大地方才察觉自己原是盲目，初次试着睁开眼，去看看她身周与头顶的事物。大病初愈，万事万物都奇妙如许。那是一场万物的复活。可不知怎的，我对那些雏菊并不满意。它们在我眼中，似乎不如我幼时所见的那般可爱。我心下自忖：“这便是随生命一道聚拢的阴翳，是激情与苦痛蒙在心智之眼上的那层朦胧。”就在那一刻，我的目光落在一朵孤零零的、红尖的雏菊上。我的那套道理随之消散，连同我的感伤一道，被那孤独的美人红红的尖端所斩杀。这正是我幼时所爱的那种雏菊；随着看见它，整整一片那样的雏菊一齐涌回我脑海：那是我父亲的一块田，在密密匝匝的一片里，你简直找不出一朵白的来。父亲已谢世；那些田地已易手他人；然而那红尖的雏菊（gowans）或许还在。我必须去看看。无论如何，俯瞰着那块田的那座荒丘必仍在那里，它本身断不会有了什么改变。它会带着与昔日一般无二的熟悉神情迎受我，依旧面朝着那座大山——正是从那大山的山坡上，我头一回听见那叮当作响的马蹄铁（clanking horseshoe）的声响，无论人们作何解释来交代它，它都确凿无疑地与我的悲与喜有过可怖的牵连。那幽灵般的骑手可还出没于彼处？又或者，纵然他在，我可还会再听见那预示祸事将至的声响？不管怎样，我都不怕他。任何对一个幽灵劫掠者的惧怕，都不能叫我打消重访故地的念头；若有一丝一毫得胜而归的可能，我倒巴不得与这等角色狭路相逢一场。
 
 朋友一准许，我便动身前往苏格兰。
 
@@ -1718,19 +1774,20 @@ This was spoken in Gaelic, of course. I turned and looked at her with more obser
 “Only one to me, your honour; and that’s yourself. But you will not remember me?”
 
 ===Chinese===
-「这位绅士可不是撒克逊人，」她说，「你们说的每一个字他都听得懂。」
+
+“这位绅士可不是撒克逊人，”她说，“你们说的每一个字他都听得懂。”
 
 这番话自然是用盖尔语（Gaelic）说的。我转过身，更加留心地打量起她来。她朝我行了一个屈膝礼，用同一种语言说道：
 
-「老爷您，我这么琢磨着，该是坎贝尔家的人吧。」
+“老爷您，我这么琢磨着，该是坎贝尔家的人吧。”
 
-「我正是坎贝尔家的人，」我答道，便等着她说下去。
+“我正是坎贝尔家的人，”我答道，便等着她说下去。
 
-「老爷您的教名，该不会是邓肯吧，先生？」
+“老爷您的教名，该不会是邓肯吧，先生？”
 
-「正是邓肯，」我答道，「不过世上叫邓肯·坎贝尔的多得很。」
+“正是邓肯，”我答道，“不过世上叫邓肯·坎贝尔的多得很。”
 
-「于我却只有一位，老爷；那便是您本人。可您怕是不记得我了吧？」
+“于我却只有一位，老爷；那便是您本人。可您怕是不记得我了吧？”
 
 ===Original===
 I did not remember her. Before long, however, urged by her anxiety to associate her Present with my Past, she enabled me to recall in her timeworn features those of a servant in my father’s house when I was a child.
@@ -1746,17 +1803,18 @@ I did not remember her. Before long, however, urged by her anxiety to associate 
 “Dear old Margaret! Is she alive?”
 
 ===Chinese===
+
 我的确不记得她了。然而不多时，在她那急于将自己的如今与我的往昔勾连起来的热切催促之下，我终于从她那被岁月磨蚀的面容里，唤回了一个我幼年时父亲家中女仆的影子。
 
-「可你怎么会认得我呢？」我说。
+“可你怎么会认得我呢？”我说。
 
-「自打离开您父亲家以后，我也常能见着您哪，先生。可说实话，只怕是这一辈子里，我每天听的、比什么都多的，就是关于您的事儿。」
+“自打离开您父亲家以后，我也常能见着您哪，先生。可说实话，只怕是这一辈子里，我每天听的、比什么都多的，就是关于您的事儿。”
 
-「我不大懂你的意思。」
+“我不大懂你的意思。”
 
-「我是说，从老玛格丽特那里听来的。」
+“我是说，从老玛格丽特那里听来的。”
 
-「亲爱的老玛格丽特！她还健在？」
+“亲爱的老玛格丽特！她还健在？”
 
 ===Original===
 “Alive and hearty, though quite bedridden. Why, sir, she must be within near sight of a hundred.”
@@ -1772,17 +1830,18 @@ I did not remember her. Before long, however, urged by her anxiety to associate 
 “Of course I will. Tell her so when you go home.”
 
 ===Chinese===
-「健在着哪，精神也足，只是已全然卧床不起了。嗳呀，先生，她离一百岁怕是近在眼前了。」
 
-「她住在哪儿？」
+“健在着哪，精神也足，只是已全然卧床不起了。嗳呀，先生，她离一百岁怕是近在眼前了。”
 
-「还住在那座老石屋里哪，先生。怎么劝都不肯挪窝。新来的领主（laird）要把她赶出去；可玛格丽特嘟囔了几句什么，竟把他吓得脸白得跟他的衬衫一个样，打那以后，他就再没敢跨过她那道门槛了。」
+“她住在哪儿？”
 
-「可你又是怎么能常常见到她的呢？」
+“还住在那座老石屋里哪，先生。怎么劝都不肯挪窝。新来的领主（laird）要把她赶出去；可玛格丽特嘟囔了几句什么，竟把他吓得脸白得跟他的衬衫一个样，打那以后，他就再没敢跨过她那道门槛了。”
 
-「我就没离开过她身边，先生。她自己照料不了自己啦，可怜的老太太。她待我就跟亲娘一样。愿上帝保佑她！可老爷您会来看看她吧？」
+“可你又是怎么能常常见到她的呢？”
 
-「我自然要去。你回家时就这么对她说。」
+“我就没离开过她身边，先生。她自己照料不了自己啦，可怜的老太太。她待我就跟亲娘一样。愿上帝保佑她！可老爷您会来看看她吧？”
+
+“我自然要去。你回家时就这么对她说。”
 
 ===Original===
 “Will you honour me by sleeping at my house, sir?” said the old man to whom she had been talking. “My farm is just over the brow of the hill, you know.”
@@ -1798,17 +1857,18 @@ I had by this time recognised him, and I accepted his offer at once.
 “Then I shall be with you in the evening, for I have nothing to keep me here.”
 
 ===Chinese===
-「先生肯赏光到舍下歇宿一夜么？」方才与她说话的那个老人开口道，「我的农庄就在这山脊那一边，您是晓得的。」
+
+“先生肯赏光到舍下歇宿一夜么？”方才与她说话的那个老人开口道，“我的农庄就在这山脊那一边，您是晓得的。”
 
 这时我也已认出他来，便当即应下了他的邀请。
 
-「先生，我们什么时候可以恭候您光临呢？」他问。
+“先生，我们什么时候可以恭候您光临呢？”他问。
 
-「你什么时候到家？」我反问道。
+“你什么时候到家？”我反问道。
 
-「今天下午，先生。我的事已经办完了。」
+“今天下午，先生。我的事已经办完了。”
 
-「那我傍晚便到府上叨扰，因为我没有什么事要在此处逗留。」
+“那我傍晚便到府上叨扰，因为我没有什么事要在此处逗留。”
 
 ===Original===
 “Will you take a seat in my gig?”
@@ -1820,11 +1880,12 @@ I had by this time recognised him, and I accepted his offer at once.
 We parted for the meantime. I rambled about the neighbourhood till it was time for an early dinner.
 
 ===Chinese===
-「先生坐我的轻便马车去可好？」
 
-「不了，多谢。我自己骑了马来。我想，你那儿也能一并容得下它吧？」
+“先生坐我的轻便马车去可好？”
 
-「乐意之至，先生。」
+“不了，多谢。我自己骑了马来。我想，你那儿也能一并容得下它吧？”
+
+“乐意之至，先生。”
 
 我们就此暂且作别。我在邻近一带四处闲逛，直逛到该用一顿略早的正餐的时辰。
 
@@ -1836,9 +1897,10 @@ The fog cleared off; and, as the hills began to throw long, lazy shadows, their 
 I lingered on the way. All the old places demanded my notice. They seemed to say, "Here we are—waiting for you." Many a tuft of harebells drew me towards the roadside, to look at them and their children, the blue butterflies, hovering over them; and I stopped to gaze at many a wild rosebush, with a sunset of its own roses. The sun had set to me, before I had completed half the distance. But there was a long twilight, and I knew the road well.
 
 ===Chinese===
+
 雾散了；当群山开始投下长长的、慵懒的影子——那是它们隔着宽阔山谷所能给出的唯一拥抱——我便跨上马，启程赶那几英里的路，去往我那位老相识的住处。
 
-我一路流连。所有旧时熟稔的所在，都似在唤我驻足。它们仿佛在说：「我们在这儿——正等着你呢。」一簇簇风铃草把我引到路旁，去看它们，看它们的孩儿——那在花上翩翩盘旋的蓝蝴蝶；我又屡屡驻足，凝望一丛丛野蔷薇，每一丛都仿佛自有一抹由它满树蔷薇映成的夕照。我还没走完一半路程，太阳在我这儿便已落了山。好在暮色尚长，而这条路我又熟稔于心。
+我一路流连。所有旧时熟稔的所在，都似在唤我驻足。它们仿佛在说：“我们在这儿——正等着你呢。”一簇簇风铃草把我引到路旁，去看它们，看它们的孩儿——那在花上翩翩盘旋的蓝蝴蝶；我又屡屡驻足，凝望一丛丛野蔷薇，每一丛都仿佛自有一抹由它满树蔷薇映成的夕照。我还没走完一半路程，太阳在我这儿便已落了山。好在暮色尚长，而这条路我又熟稔于心。
 
 ===Original===
 My horse was an excellent walker, and I let him walk on, with the reins on his neck; while I, lost in a dream of the past, was singing a song of my own making, with which I often comforted my longing by giving it voice.
@@ -1918,13 +1980,14 @@ Then looking at me anxiously, she said,
 “You’re not much the worse for last night, my bairn. But woe’s me! His grand horse, that carried him so, that I blessed the beast in my prayers!”
 
 ===Chinese===
+
 将近上午时分，玛格丽特的小屋映入我的眼帘。它依旧是从前的模样，一座灰色的石砌小屋，卧在山间盆地的凹处。我攀下那片柔软青翠的山坡，不多时便站到了小屋的门内。玛格丽特的伴妇迎上来招呼我，引我走到老保姆躺卧的床前。她的双眸尚未被岁月蒙上翳障，自从那个难忘之夜与她分别以来，她的容颜几乎没有什么改变。她一见我，便迸出一阵痛切的哀号，仿佛一位母亲看见自己孩子残损的气力、毁损的容颜时所发出的那种悲恸。
 
-"我的孩儿做了什么孽——竟要整夜受那空中诸般势力与地上恶人的作弄戏耍？可属于我的邓肯的那一天终会到来的，那将是个何等美好的日子！"
+“我的孩儿做了什么孽——竟要整夜受那空中诸般势力与地上恶人的作弄戏耍？可属于我的邓肯的那一天终会到来的，那将是个何等美好的日子！”
 
 随后她忧心地望着我，说道：
 
-"昨夜倒没把你折损多少，我的孩儿。可苦啊！他那匹骏马，那样驮着他，我在祷告里还曾为那畜生祈福呢！"
+“昨夜倒没把你折损多少，我的孩儿。可苦啊！他那匹骏马，那样驮着他，我在祷告里还曾为那畜生祈福呢！”
 
 ===Original===
 I knew that no one could have yet brought her the news of my accident.
@@ -1936,13 +1999,14 @@ I knew that no one could have yet brought her the news of my accident.
 I stooped to kiss her. She laid the one hand that had still the power of motion upon my head, and dividing the hair, which had begun to be mixed with grey, said: “Eh! The bonny grey hairs! My Duncan’s a man in spite of them!”
 
 ===Chinese===
+
 我知道，还没有人能把我遇险的消息带给她。
 
-"这么说，您看见我摔下来了，保姆？"我说。
+“这么说，您看见我摔下来了，保姆？”我说。
 
-"我确是看见了，"她答道。"我看见你的次数，比你以为的多得多。可曾有一段时间，我几乎完全看不见你，我以为你已经死了，我的邓肯。"
+“我确是看见了，”她答道。“我看见你的次数，比你以为的多得多。可曾有一段时间，我几乎完全看不见你，我以为你已经死了，我的邓肯。”
 
-我俯身去吻她。她把那只尚能活动的手放在我头上，拨开已开始夹杂银丝的头发，说道："哎！好一头漂亮的白发！我的邓肯到底是个男子汉了！"
+我俯身去吻她。她把那只尚能活动的手放在我头上，拨开已开始夹杂银丝的头发，说道：“哎！好一头漂亮的白发！我的邓肯到底是个男子汉了！”
 
 ===Original===
 She searched until she found the scar of the sabre-cut.
@@ -1954,13 +2018,14 @@ She searched until she found the scar of the sabre-cut.
 “Little do folks know,” she answered, “who think I’m lying here like a live corpse in its coffin, what liberty my soul—and that’s just me—enjoys. Little do they know what I see and hear. And there’s no witchcraft or evildoing in it, my boy; but just what the Almighty made me. Janet, here, declares she heard the cry that I made, when this same cut, that’s no so well healed yet, broke out in your bonny head. I saw no sword, only the bursting of the blood from the wound. But sit down, my bairn, and have something to eat after your walk. We’ll have time enough for speech.”
 
 ===Chinese===
+
 她摸索着，直到找见了那道刀伤（sabre-cut）的疤痕。
 
-"果然就在我料想的地方！"她说。"那是个可怕的日子；对我来说比你更难熬啊，邓肯。"
+“果然就在我料想的地方！”她说。“那是个可怕的日子；对我来说比你更难熬啊，邓肯。”
 
-"您当时竟能看见！"我失声叫道。
+“您当时竟能看见！”我失声叫道。
 
-"那些以为我躺在这里、活像棺材里一具活尸的人，哪里晓得我的灵魂——那才是真正的我——享有着何等的自由，"她答道。"他们哪里晓得我看见什么、听见什么。这可不是什么巫术邪术，我的孩子；这不过是全能者造我时给我的本性。这儿的珍妮特说，当初这处至今还没大好的伤口在你那漂亮脑袋上裂开时，她听见了我的喊叫。我没有看见刀剑，只看见血从伤口里迸出来。可你先坐下吧，孩儿，走了这一路，吃点东西。咱们说话的日子还长着呢。"
+“那些以为我躺在这里、活像棺材里一具活尸的人，哪里晓得我的灵魂——那才是真正的我——享有着何等的自由，”她答道。“他们哪里晓得我看见什么、听见什么。这可不是什么巫术邪术，我的孩子；这不过是全能者造我时给我的本性。这儿的珍妮特说，当初这处至今还没大好的伤口在你那漂亮脑袋上裂开时，她听见了我的喊叫。我没有看见刀剑，只看见血从伤口里迸出来。可你先坐下吧，孩儿，走了这一路，吃点东西。咱们说话的日子还长着呢。”
 
 ===Original===
 Janet had laid out the table with fare of the old homely sort, and I was a boy once more as I ate the well-known food. Every now and then I glanced towards the old face. Soon I saw that she was asleep. From her lips broke murmured sounds, so partially connected that I found it impossible to remember them; but the impression they left on my mind was something like this,
@@ -1970,9 +2035,10 @@ Janet had laid out the table with fare of the old homely sort, and I was a boy o
 For an hour I sat beside her. It was evidently a sweet, natural sleep, the most wonderful sleep of all, mingled with many a broken dream-rainbow. I rose at last, and, telling Janet that I would return in the evening, went back to my quarters; for my absence from the midday meal would have been a disappointment to the household.
 
 ===Chinese===
+
 珍妮特在桌上摆好了那种旧日家常的饭菜，我吃着这些熟悉的吃食，仿佛又回到了少年。我不时望一眼那张苍老的面容。不久便见她睡着了。从她唇间溢出喃喃的低语，断断续续，我根本记不住；但它们在我心头留下的印象，大约是这样的——
 
-"过了水面。是的；那是一片汹涌的海——碧绿夹着雪白。可要过到水面那一边。无路之处自有路。山上的草又长又清凉。从来没有马到过那里。它们只要在那片草上一睡，再没有什么祸患能加害它们了。过了水面。上山去。"接着她喃喃念起《诗篇》的句子："那住在至高者隐密处的……"
+“过了水面。是的；那是一片汹涌的海——碧绿夹着雪白。可要过到水面那一边。无路之处自有路。山上的草又长又清凉。从来没有马到过那里。它们只要在那片草上一睡，再没有什么祸患能加害它们了。过了水面。上山去。”接着她喃喃念起《诗篇》的句子：“那住在至高者隐密处的……”
 
 我在她身旁坐了一个钟头。那显然是一场甘美而自然的睡眠——最奇妙的一种睡眠，其间交织着一道又一道破碎的梦之虹。我终于起身，告诉珍妮特我傍晚再来，便回到了住处；因为若不在主人家用午饭，会令那一家人失望的。
 
@@ -1988,15 +2054,16 @@ When I returned to the cottage, I found Margaret only just awaked, and greatly r
 “Tire me, my child!” she said, with sudden energy. “Did I not carry you in my bosom, till I loved you more than the darling I had lost? Do I not think about you and your fortunes, till, sitting there, you are no nearer to me than when a thousand miles away? You do not know my love to you, Duncan. I have lived upon it when, I daresay, you did not care whether I was alive or dead. But that was all one to my love. When you leave me now, I shall not care much. My thoughts will only return to their old ways. I think the sight of the eyes is sometimes an intrusion between the heart and its love.”
 
 ===Chinese===
+
 待我回到小屋，发现玛格丽特刚刚醒转，精神大为恢复。我在暮色中坐到她身旁，于是有了下面这番对话：
 
-"您说过，保姆，前些时候您一度看不见我。那段日子里，您对我的情形一无所知吗？"
+“您说过，保姆，前些时候您一度看不见我。那段日子里，您对我的情形一无所知吗？”
 
-"我只当那是你病了的意思，亲爱的。你离开我们之后不久，头一回出现这种情形；可我那时并不觉得你是在生病。"
+“我只当那是你病了的意思，亲爱的。你离开我们之后不久，头一回出现这种情形；可我那时并不觉得你是在生病。”
 
-"我想把我全部的遭遇讲给您听，亲爱的玛格丽特，"我说，忽然生出一线指望，想从这位如此贴近那不可见之境、常常飞越阴阳交界的人那里得到援手。"可您会不会太累？"
+“我想把我全部的遭遇讲给您听，亲爱的玛格丽特，”我说，忽然生出一线指望，想从这位如此贴近那不可见之境、常常飞越阴阳交界的人那里得到援手。“可您会不会太累？”
 
-"累着我，我的孩子！"她说，忽然来了精神。"难道我没有把你揣在心窝里，直到爱你胜过我所失去的那个心肝宝贝？难道我没有日日惦念着你和你的遭际，以至于你此刻坐在那里，与我相隔并不比千里之外更近？你不晓得我待你的这份情，邓肯。我靠着它活到现在，而我敢说，那段日子里你并不在乎我是死是活。可那于我的爱毫无妨碍。这会儿你走了，我也不会太在意。我的心念不过是回到从前的老路上去罢了。我倒觉得，眼睛之所见，有时反而是横在心与其所爱之间的一重阻碍。"
+“累着我，我的孩子！”她说，忽然来了精神。“难道我没有把你揣在心窝里，直到爱你胜过我所失去的那个心肝宝贝？难道我没有日日惦念着你和你的遭际，以至于你此刻坐在那里，与我相隔并不比千里之外更近？你不晓得我待你的这份情，邓肯。我靠着它活到现在，而我敢说，那段日子里你并不在乎我是死是活。可那于我的爱毫无妨碍。这会儿你走了，我也不会太在意。我的心念不过是回到从前的老路上去罢了。我倒觉得，眼睛之所见，有时反而是横在心与其所爱之间的一重阻碍。”
 
 ===Original===
 Here was philosophy, or something better, from the lips of an old Highland seeress! For me, I felt it so true, that the joy of hearing her say so turned, by a sudden metamorphosis, into freak. I pretended to rise, and said:
@@ -2012,17 +2079,18 @@ She put out her one hand, with a smile that revealed her enjoyment of the poor h
 “Do you need to tell me that?” she rejoined, smiling. “I am not so old as to be stupid yet. But I want to hear your story. I am hungering to hear it.”
 
 ===Chinese===
+
 这便是一位高地老女先知口中说出的哲理——或者比哲理更深的东西！于我而言，我感到这话如此真切，以至于听她这么说的那份喜悦，竟陡然一转，化作了一阵促狭。我装作要起身的样子，说道：
 
-"那我最好还是走吧，保姆。再见了。"
+“那我最好还是走吧，保姆。再见了。”
 
 她伸出那只手，嘴角露出一丝笑意——那笑意显出她其实很受用这蹩脚的玩笑——一面紧紧攥住我，说道：
 
-"不，不，我的邓肯。有时，稀少的一点点，比丰足的好东西更叫我们珍重。等我再也看不见你的时候，有的是工夫去想你呢，我的孩子。"话未说完，她的那番哲理已化作了泪水，盈满她那一双蓝眼睛。
+“不，不，我的邓肯。有时，稀少的一点点，比丰足的好东西更叫我们珍重。等我再也看不见你的时候，有的是工夫去想你呢，我的孩子。”话未说完，她的那番哲理已化作了泪水，盈满她那一双蓝眼睛。
 
-"我只是说着玩的，"我说。
+“我只是说着玩的，”我说。
 
-"这还用你告诉我？"她含笑应道。"我还没有老到糊涂的地步呢。可我要听你的故事。我正饥渴地盼着听呢。"
+“这还用你告诉我？”她含笑应道。“我还没有老到糊涂的地步呢。可我要听你的故事。我正饥渴地盼着听呢。”
 
 ===Original===
 “But,” I whispered, “I cannot speak about it before anyone else.”
@@ -2038,15 +2106,16 @@ She put out her one hand, with a smile that revealed her enjoyment of the poor h
 The twilight grew deeper; the glow of the peat-fire became redder; the old woman lay still as death. And I told all the story of Lady Alice. My voice sounded to myself as I spoke, not like my own, but like its echo from the vault of some listening cave, or like the voices one hears beside as sleep is slowly creeping over the sense. Margaret did not once interrupt me. When I had finished she remained still silent, and I began to fear I had talked her asleep.
 
 ===Chinese===
-"可是，"我压低声音说，"这事我不能当着旁人的面讲。"
 
-"我去叫珍妮特出去。珍妮特，我要跟坎贝尔先生单独说说话。"
+“可是，”我压低声音说，“这事我不能当着旁人的面讲。”
 
-"好的，玛格丽特，"珍妮特答着，退了出去。
+“我去叫珍妮特出去。珍妮特，我要跟坎贝尔先生单独说说话。”
 
-"她不会偷听吧？"我问。
+“好的，玛格丽特，”珍妮特答着，退了出去。
 
-"她不敢的，"玛格丽特含笑答道，"她对我的能耐可怕得厉害呢。"
+“她不会偷听吧？”我问。
+
+“她不敢的，”玛格丽特含笑答道，“她对我的能耐可怕得厉害呢。”
 
 暮色愈深；泥炭炉火的红光愈显炽烈；老人纹丝不动地躺着，如死一般安静。于是我把爱丽丝小姐的全部始末原原本本地讲了出来。说话时，我自己的声音听在耳中，不像是我本人在说，倒像是从某个侧耳倾听的洞穴穹顶下传来的回声，又像是睡意缓缓漫上知觉时、人在枕边听见的那种声音。玛格丽特一次也没有打断我。我说完了，她仍默然无语，我开始担心是不是说得让她睡着了。
 
@@ -2064,15 +2133,16 @@ Janet lighted a little lamp, and the tea was soon set out, with “flour-scons�
 Janet obeyed without a word of reply, and we were left once more alone, lighted only by the dull glow of the fire.
 
 ===Chinese===
-"您能帮帮我吗？"我说。
 
-"我想我能，"她答道。"你叫一下珍妮特好吗？"我把她叫了来。
+“您能帮帮我吗？”我说。
 
-"给我沏杯茶吧，珍妮特。你陪我喝杯茶吗，邓肯？"
+“我想我能，”她答道。“你叫一下珍妮特好吗？”我把她叫了来。
+
+“给我沏杯茶吧，珍妮特。你陪我喝杯茶吗，邓肯？”
 
 珍妮特点起一盏小灯，茶点不多时便摆了上来，还有面粉司康饼和黄油。可玛格丽特什么也没吃；她只是喝茶，用那只颤抖的手端起杯子。等残席撤去，她说道——
 
-"好了，珍妮特，你可以出去了；在坎贝尔先生叫你之前，无论如何不要进这间屋子。把灯也带走。"
+“好了，珍妮特，你可以出去了；在坎贝尔先生叫你之前，无论如何不要进这间屋子。把灯也带走。”
 
 珍妮特一言不发地照办了，屋里又只剩下我们两个，只靠着炉火那幽暗的红光照亮。
 
@@ -2090,17 +2160,18 @@ I kissed her.
 “There now!” she said, “I am ready. Goodbye. Whatever happens, do not speak to me; and let no one come near me but yourself. It will be wearisome for you, but it is for your sake, my Duncan. And don’t let the fire out. Don’t leave me.”
 
 ===Chinese===
+
 窗外夜色阴沉浓暗，让我想起当年她给我讲两兄弟故事的那个夜晚。可这一回，没有风暴惊扰夜的寂静。珍妮特一走，玛格丽特便说道——
 
-"你把我头底下的枕头拿走好吗，邓肯，好孩子？"
+“你把我头底下的枕头拿走好吗，邓肯，好孩子？”
 
 我照做了，她便几乎平躺着。她用那只尚有知觉的手托起那条不能动弹的手臂，把它牵到被外，横放在胸前。然后又把另一条手臂搭在上面，仰起脸望着我，说道——
 
-"吻吻我，我的孩儿；为了你，我要去做的事，需要气力。"
+“吻吻我，我的孩儿；为了你，我要去做的事，需要气力。”
 
 我吻了她。
 
-"好啦！"她说，"我准备好了。再见了。无论发生什么，都不要跟我说话；除了你自己，不要让任何人靠近我。这对你来说会很熬人，可这是为了你啊，我的邓肯。还有，别让炉火灭了。别离开我。"
+“好啦！”她说，“我准备好了。再见了。无论发生什么，都不要跟我说话；除了你自己，不要让任何人靠近我。这对你来说会很熬人，可这是为了你啊，我的邓肯。还有，别让炉火灭了。别离开我。”
 
 ===Original===
 I assured her I would attend to all she said. She closed her eyes, and lay still. I went to the fire, and sat down in a high-backed armchair, to wait the event.—There was plenty of fuel in the corner. I made up the fire, and then, leaning back, with my eyes fixed on it, let my thoughts roam at will. Where was my old nurse now? What was she seeing or encountering? Would she meet our adversary? Would she be strong enough to foil him? Was she dead for the time, although some bond rendered her return from the regions of the dead inevitable?—But she might never come back, and then I should have no tidings of the kind which I knew she had gone to see, and which I longed to hear!
@@ -2110,9 +2181,10 @@ I sat thus for a long time. I had again replenished the fire—that is all I kno
 What I next relate, I relate only as what seemed to happen. I do not altogether trust myself in the matter, and think I was subjected to a delusion of some sort or other. My feelings of horror grew as I looked through or rather at the window, till, notwithstanding all my resolution and the continued assurance that nothing could make me turn my back on the cause of the terror, I was yet so far *possessed* by a feeling I could neither account for nor control, that I felt my hair rise upon my head, as if instinct with individual fear of its own—the only instance of the sort in my experience.—In such a condition, the sensuous nerves are so easily operated upon, either from within or from without, that all certainty ceases.
 
 ===Chinese===
+
 我向她保证，她说的每一句我都会照办。她合上双眼，静静躺着。我走到炉火旁，在一把高背扶手椅上坐下，静候事态的发展。——墙角有的是柴火。我把炉火添旺，然后向后一靠，目光凝定在火上，任思绪自由地游荡。我的老保姆此刻在哪里？她正在看见什么、遭遇什么？她会遇见我们的那个对头吗？她有没有足够的力量挫败他？她是不是暂时死去了，尽管有某种羁绊注定她终将从亡者之域折返？——可她也许再也不回来了，那我就永远无从得知她此去正是要探看、而我又那样渴望知晓的消息了！
 
-我就这样坐了很久。我又添了一回火——这是我对那段时光流逝的全部记忆——忽然间，一种生理上的厌恶与恐惧攫住了我，我在椅子上猛地坐直，浑身上下每一根肌纤维都在抗拒某种——我该称之为"临在"的东西？——它就在近旁。但我真正的自我击退了那侵入的寒意，鼓起了勇气，以应对可能到来的任何较量。如同麦克白那样，我不过是栖息在一具战栗的躯壳里；战栗的并不是*我*。我不知何时已将目光从炉火上移开，定定地望向那扇约莫两尺见方的小窗——黑夜正从那里朝里张望。我何以如此、何时如此，自己全然不知。
+我就这样坐了很久。我又添了一回火——这是我对那段时光流逝的全部记忆——忽然间，一种生理上的厌恶与恐惧攫住了我，我在椅子上猛地坐直，浑身上下每一根肌纤维都在抗拒某种——我该称之为“临在”的东西？——它就在近旁。但我真正的自我击退了那侵入的寒意，鼓起了勇气，以应对可能到来的任何较量。如同麦克白那样，我不过是栖息在一具战栗的躯壳里；战栗的并不是*我*。我不知何时已将目光从炉火上移开，定定地望向那扇约莫两尺见方的小窗——黑夜正从那里朝里张望。我何以如此、何时如此，自己全然不知。
 
 接下来我要讲述的，我只当作似乎是如此发生的事来记述。在这件事上我并不能完全信赖自己，我认为自己受了某种或此或彼的幻觉所左右。当我透过窗户、或者说凝视着窗户时，那种悚怖之感愈演愈烈，直到——尽管我下了万般决心，尽管我不断笃信无论什么都不能叫我背过身去逃避这恐惧的根源——我仍被一种既无从解释、又无法克制的情绪深深地*攫住*，以至于感到头发在头顶上根根竖起，仿佛它们自身便怀着一份独立的惊恐——这在我的经历中是绝无仅有的一回。——在这种状态之下，感官神经无论受内里还是外在的作用都太容易被牵动，以至于一切确信都归于消散。
 
@@ -2142,17 +2214,18 @@ After she had drunk the tea, she looked at me, and said,
 She closed her eyes once more. I waited till I saw her fast in an altogether different sleep from the former, if sleep that could in any sense be called.
 
 ===Chinese===
+
 玛格丽特纹丝不动地躺着，如同死去。但因我早已在我的爱丽丝小姐身上见惯了类似的情形，我自以为看出了生机复苏的迹象，便退回到座位上。我并没有看错；因为又过了几分钟，她喃喃地唤出了我的名字。我赶紧走到她身旁。
 
-"叫珍妮特来，"她说。
+“叫珍妮特来，”她说。
 
 我推开门叫她。她片刻便到了，神色又是惊惶又是宽慰。
 
-"给我弄点茶来，"玛格丽特又说了一遍。
+“给我弄点茶来，”玛格丽特又说了一遍。
 
 喝过茶之后，她望着我，说道，
 
-"现在回去吧，邓肯，中午前后再来。记着上床睡一觉。"
+“现在回去吧，邓肯，中午前后再来。记着上床睡一觉。”
 
 她再次合上双眼。我直等到看见她沉入一场与先前截然不同的酣睡——如果那也算是睡眠的话。
 
@@ -2166,9 +2239,10 @@ But he could not be so glad as I was. When I had taken sufficient pains to let h
 But the phenomena of the night, and the share my old horse might have borne in them, were not the subjects, as may well be supposed, that occupied my mind most, on my walk to the farm. Was it possible that Margaret might have found out something about *her*? That was the one question.
 
 ===Chinese===
+
 一路走着，我回首夜里那番异象，只当作是心智忙于自我暗示时极易陷入的种种幻觉之一。夜间之所以特别容易滋生此类，恰恰是因为它隔绝了外在的万物。一个人一生中所经历的奇事愈多，便愈应当多一分怀疑，因为他愈加容易受到蒙蔽。在种种启示之中出差错最多的，莫过于真正的先见之人。当我午夜坐在那位百岁老人身旁——她为了替我探明那件我最该知晓的事，甘愿暂时死去——而那个在她看来关系着我全部命途、且正是她在这间小屋里亲口讲给我听的古老传说，竟然借我亢奋的头脑与守望的双目幻化出可见的形相，这又有什么可奇怪的呢？
 
-还有一件事要讲，它更能佐证我对这件事的看法。我往回走的路上，离开小屋还没走几百码，忽然撞见了我那匹老马忠贞（Constancy）。它正一瘸一拐地东走西逛，从石楠和越橘丛的根缝间挑着最嫩的草吃。冷不丁见我走近，它猛地一惊，旋即发出一声欢腾的嘶鸣。
+还有一件事要讲，它更能佐证我对这件事的看法。我往回走的路上，离开小屋还没走几百码，忽然撞见了我那匹老忠驹。它正一瘸一拐地东走西逛，从石楠和越橘丛的根缝间挑着最嫩的草吃。冷不丁见我走近，它猛地一惊，旋即发出一声欢腾的嘶鸣。
 
 可它再怎么欢喜，也比不上我。等我费了一番工夫让它明白了这个事实，便继续赶路，它像条狗似的跟着我，脑袋贴在我的脚后跟旁；但它跛得厉害，我便转身查看；发现它跛脚的一个缘由，是那只松脱的马蹄铁——后蹄上的一只——在蹄尖处断裂了；其中一半只连着蹄尖，整个翻了过来直直地戳向外侧，它每动一步便磕在前蹄上。我三下两下把它弄好，它走起来便顺当多了。
 
@@ -2184,13 +2258,14 @@ Margaret was sitting up in bed, waiting for me. She looked weary, but cheerful; 
 “Duncan, my boy, I fear I can give you but little help; but I will tell you all I know. If I were to try to put into words the things I had to encounter before I could come near her, you would not understand what I meant. Nor do I understand the things myself. They seem quite plain to me at the time, but very cloudy when I come back. But I did succeed in getting one glimpse of her. She was fast asleep. She seemed to have suffered much, for her face was very thin, and as patient as it was pale.”
 
 ===Chinese===
-解除了女房东的忧虑，又用过他们那顿高地早餐——这仪式少不了一杯泥煤味的威士忌才算圆满——我便信步走向山上那处我从前流连的旧地。从那里可以俯瞰我旧日的家，它依然是从前的模样，只是曾经让那地方成为我家的那些人影，再没有半个在它四周走动。我没有再走近。我对那里是"家"的感觉，恰如人对棺中那副形骸是"逝者"的感觉一样，已荡然无存。我在乱石间那间旧日的石室书房中坐下，心想：只要我能找到爱丽丝小姐，她便是我的家——过去的家，也是未来的家；——因为在她的心智里，我那通灵的言语将唤回逝者，我们将一同去爱他们。
+
+解除了女房东的忧虑，又用过他们那顿高地早餐——这仪式少不了一杯泥煤味的威士忌才算圆满——我便信步走向山上那处我从前流连的旧地。从那里可以俯瞰我旧日的家，它依然是从前的模样，只是曾经让那地方成为我家的那些人影，再没有半个在它四周走动。我没有再走近。我对那里是“家”的感觉，恰如人对棺中那副形骸是“逝者”的感觉一样，已荡然无存。我在乱石间那间旧日的石室书房中坐下，心想：只要我能找到爱丽丝小姐，她便是我的家——过去的家，也是未来的家；——因为在她的心智里，我那通灵的言语将唤回逝者，我们将一同去爱他们。
 
 将近正午，我又来到了小屋。
 
 玛格丽特在床上撑坐起来等着我。她面有倦色，神情却愉悦；一顶洁白的睡帽给她添了几分*待客*时的郑重。珍妮特立刻退了出去，玛格丽特示意我坐到她身旁的椅子上。我坐下。她握住我的手，说道，
 
-"邓肯，我的孩子，我怕是帮不了你多少忙；可我会把我知道的全告诉你。要是我想用言语去描述那些我为了接近她而不得不经历的遭遇，你也听不懂我说的是什么。连我自己也不明白那些事。当时在我眼里清清楚楚，可一回来便如坠云雾。但我确实成功瞥见了她一眼。她正熟睡着。她似乎吃了不少苦，因为她的脸很消瘦，而又和她的苍白一样满是忍耐。"
+“邓肯，我的孩子，我怕是帮不了你多少忙；可我会把我知道的全告诉你。要是我想用言语去描述那些我为了接近她而不得不经历的遭遇，你也听不懂我说的是什么。连我自己也不明白那些事。当时在我眼里清清楚楚，可一回来便如坠云雾。但我确实成功瞥见了她一眼。她正熟睡着。她似乎吃了不少苦，因为她的脸很消瘦，而又和她的苍白一样满是忍耐。”
 
 ===Original===
 “But where was she?”
@@ -2202,13 +2277,14 @@ She then gave me a rather minute description of the chamber in which the lady wa
 “Tell me, Margaret,” I said, almost panting for utterance, “was there a mirror over the fireplace, with a broad gilt frame, carved into huge representations of crabs and lobsters, and all crawling sea-creatures with shells on them—very ugly, and very strange?”
 
 ===Chinese===
-"可她在哪里？"
 
-"这个我只能留给你从我的描述里去推断了，你要是能推断出来的话。可是，唉！我所能看见的，只是紧贴着那些人四周的地方。至于他们在何处，或者我走了多远才到达那里，我说不上来。"
+“可她在哪里？”
+
+“这个我只能留给你从我的描述里去推断了，你要是能推断出来的话。可是，唉！我所能看见的，只是紧贴着那些人四周的地方。至于他们在何处，或者我走了多远才到达那里，我说不上来。”
 
 随后她相当细致地向我描述了那位小姐所卧之处的房间。尽管其中大多数细节我并不熟悉，一个念头——或者至少是一线希望——却渐渐在我心中明晰起来：我认得那间房。有一两回，趁我知道爱丽丝小姐不在的时候，我曾偷偷窥望过她闺房那片圣地；而玛格丽特描述中的几处细节，光是暗示她此刻也许正在希尔顿庄园（Hilton Hall），便已叫我的心颤栗不已。
 
-"告诉我，玛格丽特，"我说，激动得几乎喘不过气来，"壁炉上方是不是有一面镜子，镜框又宽又是镀金的，上面雕满了巨大的螃蟹和龙虾，还有各种各样带壳的爬行海族——非常丑陋，也非常古怪？"
+“告诉我，玛格丽特，”我说，激动得几乎喘不过气来，“壁炉上方是不是有一面镜子，镜框又宽又是镀金的，上面雕满了巨大的螃蟹和龙虾，还有各种各样带壳的爬行海族——非常丑陋，也非常古怪？”
 
 ===Original===
 She would have interrupted me before, but I would not be stopped.
@@ -2220,13 +2296,14 @@ She would have interrupted me before, but I would not be stopped.
 “But,” she continued, “I have a vague recollection of seeing some broad, big, gilded thing with figures on it. It might be something else, though, altogether.”
 
 ===Chinese===
+
 她先前几次想打断我，可我不容她插话。
 
-"我必须告诉你，亲爱的邓肯，"她答道，"在这种种出神之中——或随你怎么叫它——我从来没有看见过镜子。以前我就觉得奇怪，在那种时候镜子对我来说竟是一片绝对的空白——我看不见任何能叫得出名字的东西。它在我眼中甚至不像是一处空缺。镜子必定与我当时所处的状态毫无瓜葛，因为我对它有一种说不出的排斥；说真的，去照那东西倒是件颇可怕的事，因为我在里面当然看不见自己的倒影。"
+“我必须告诉你，亲爱的邓肯，”她答道，“在这种种出神之中——或随你怎么叫它——我从来没有看见过镜子。以前我就觉得奇怪，在那种时候镜子对我来说竟是一片绝对的空白——我看不见任何能叫得出名字的东西。它在我眼中甚至不像是一处空缺。镜子必定与我当时所处的状态毫无瓜葛，因为我对它有一种说不出的排斥；说真的，去照那东西倒是件颇可怕的事，因为我在里面当然看不见自己的倒影。”
 
 （这里我再次恳请读者留意：玛格丽特说的是盖尔语（Gaelic），而我译成寻常英语的文字，完全不能传达她思索时所特有的那种极其质朴的形式，一如那承载思索的语言本身之质朴。）
 
-"不过，"她接着说，"我依稀记得看见了什么又宽又大、镀金的、上面有图形的东西。可那也许完全是另一码事。"
+“不过，”她接着说，“我依稀记得看见了什么又宽又大、镀金的、上面有图形的东西。可那也许完全是另一码事。”
 
 ===Original===
 “I will go in hope,” I answered, rising at once.
@@ -2246,21 +2323,22 @@ She would have interrupted me before, but I would not be stopped.
 “Thank you,” she answered. “I will not keep you longer now. But if I send Janet to you, come at once. And, Duncan, wear this for my sake.”
 
 ===Chinese===
-"我怀着希望去了，"我答着，霍然起身。
 
-"这就走了吗，邓肯？"
+“我怀着希望去了，”我答着，霍然起身。
 
-"我还有什么理由再留下呢？"
+“这就走了吗，邓肯？”
 
-"再留一晚吧。"
+“我还有什么理由再留下呢？”
 
-"有什么用呢？我不能。"
+“再留一晚吧。”
 
-"看在我的分上，邓肯！"
+“有什么用呢？我不能。”
 
-"好，亲爱的玛格丽特；看在您的分上。好的，我留下。"
+“看在我的分上，邓肯！”
 
-"谢谢你，"她答道。"这会儿不再留你了。可要是我派珍妮特来找你，你立刻就来。还有，邓肯，看在我的分上，把这个戴上。"
+“好，亲爱的玛格丽特；看在您的分上。好的，我留下。”
+
+“谢谢你，”她答道。“这会儿不再留你了。可要是我派珍妮特来找你，你立刻就来。还有，邓肯，看在我的分上，把这个戴上。”
 
 ===Original===
 She put into my hand an ancient gold cross, much worn. To my amazement I recognised the counterpart of one Lady Alice had always worn. I pressed it to my heart.
@@ -2272,11 +2350,12 @@ She put into my hand an ancient gold cross, much worn. To my amazement I recogni
 I passed the afternoon in attempting to form some plan of action at Hilton Hall, whither I intended to proceed as soon as Margaret set me at liberty. That liberty came sooner than I expected; and yet I did not go at once. Janet came for me towards sundown. I thought she looked troubled. I rose at once and followed her, but asked no questions. As I entered the cottage, the sun was casting the shadow of the edge of the hollow in which the cottage stood just at my feet; that is, the sun was more than half set to one who stood at the cottage door. I entered.
 
 ===Chinese===
+
 她把一枚古旧的黄金十字架放到我手里，已被岁月磨得斑驳。令我惊奇的是，我认出它与爱丽丝小姐一直佩戴的那枚一模一样。我把它贴在心口。
 
-"我是天主教徒；你是新教徒，邓肯；可不要紧：这记号对我们俩是一样。你别把它丢了。它在我们家已经传了许多许多年。"
+“我是天主教徒；你是新教徒，邓肯；可不要紧：这记号对我们俩是一样。你别把它丢了。它在我们家已经传了许多许多年。”
 
-"只要我活着就不会，"我答道，便走了出去，怀着几乎狂乱的希望，走进了凛冽的山间空气里。那空气拂在我身上，何其醉人！
+“只要我活着就不会，”我答道，便走了出去，怀着几乎狂乱的希望，走进了凛冽的山间空气里。那空气拂在我身上，何其醉人！
 
 整个下午我都在盘算到了希尔顿庄园该如何行事，只等玛格丽特一放行我便即刻启程。那放行来得比我所料的更早；可我并没有马上动身。将近日落时分，珍妮特来找我。我看她神色不安。我立刻起身随她走去，却没有问任何话。我走进小屋时，太阳正把小屋所在那片凹地边缘的影子投在我脚边；也就是说，若有人站在小屋门口，太阳已沉下了大半。我走了进去。
 
@@ -2290,13 +2369,14 @@ I hastened the funeral a little, that I might follow my quest. I had her grave d
 When I had seen the last sod placed on her grave, I turned and went, with a desolate but hopeful heart. I had a kind of feeling that her death had sealed the truth of her last vision. I mounted old Constancy at the churchyard gate, and set out for Hilton Hall.
 
 ===Chinese===
+
 玛格丽特倚着枕头坐着。我看出她身上已起了某种变化。她向我伸出手来。我握住了。她微微一笑，合上双眼，随着那太阳一同沉下了夜之山坡。然而沉下夜之山坡，在另一片国土便是升上晨之山坡；毫无疑问，玛格丽特很快就发觉，那边比这边更是她的家。
 
 我坐着，握着那只已然冰冷的手，仿佛其中尚存某种与逝者相通的联结。也许，这位生前比旁人看得更多的人，死后也能看见我正用温暖的掌心握着她冰冷的手。我难道没有充足的理由去爱她吗？为了替我寻找我那失落的爱丽丝小姐，她已耗尽了生命中最后一点残余。她究竟有没有成功，我尚待查明。也许她现在已经知道了。
 
 我略略加快了葬礼的进程，好去继续我的寻访。我把她的坟茔安置在她的族人与我的族人之间；因为他们本就比邻而眠。方圆二十英里的乡邻全都来为玛格丽特送葬。她的为人和声望便是如此——人们对她超自然之能的信仰，只不过愈发加深了对她那可敬之德的景仰。
 
-待我亲眼看着最后一抔泥土盖上了她的坟头，我转身离去，怀着一颗凄凉却又满怀希望的心。我隐隐有一种感觉：她的死，已为她最后那番异象的真实性盖上了印信。我在墓园门口跨上老马忠贞，动身前往希尔顿庄园。
+待我亲眼看着最后一抔泥土盖上了她的坟头，我转身离去，怀着一颗凄凉却又满怀希望的心。我隐隐有一种感觉：她的死，已为她最后那番异象的真实性盖上了印信。我在墓园门口跨上老忠驹，动身前往希尔顿庄园。
 
 ## XXI. Hilton / XXI. 希尔顿
 
@@ -2392,13 +2472,14 @@ I went in, and, with my condition for an excuse, ordered something hot by the ki
 "Al‑to‑gether; but that quiet *and* gentle, you would think she was an angel instead of a mad woman. But not a notion has she in *her* head, no more than the babe unborn."
 
 ===Chinese===
+
 “你可见过她么？”旁边坐着的一个插嘴问。
 
 “有时见。”
 
 “她当真疯了么？”
 
-“彻—底疯了；可她又是那般安静*又*温柔，你会当地是一位天使，而不是个疯女人。只是*她*脑子里再没有半点念头，和那未出世的婴孩没什么两样。”
+“彻—底疯了；可她又是那般安静*又*温柔，你会当她是一位天使，而不是个疯女人。只是*她*脑子里再没有半点念头，和那未出世的婴孩没什么两样。”
 
 ===Original===
 It was a dreadful shock to me. Was this to be the end of all? Were it not better she had died? For me, life was worthless now. And there were no wars, with the chance of losing it honestly.
@@ -2644,7 +2725,8 @@ Once more I was left alone in that room of dark oak, looking out on the little i
 After I had floated, as it were, upon the waves of memory for some time, I suddenly glanced behind me and around the room, and a new and strange experience dawned upon me. Time became to my consciousness what some metaphysicians say it is in itself﻿—only a *form* of human thought. For the Past had returned and had become the Present. I could not be sure that the Past had passed, that I had not been dreaming through the whole series of years and adventures, upon which I was able to look back. For here was the room, all as before; and here was I, the same man, with the same love glowing in my heart. I went on thinking. The storm went on howling. The logs went on cheerily burning. I rose and walked about the room, looking at everything as I had looked at it on the night of my first arrival. I said to myself, “How strange that I should feel as if all this had happened to me before!” And then I said, “Perhaps it *has* happened to me before.” Again I said, “And when it did happen before, I felt as if it had happened before that; and perhaps it has been happening to me at intervals for ages.” I opened the door of the closet, and looked at the door behind it, which led into the hall of the old house. It was bolted. But the bolt slipped back at my touch; twelve years were nothing in the history of its rust; or was it only yesterday I had forced the iron free from the adhesion of the rust-welded surfaces? I stood for a moment hesitating whether to open the door, and have one peep into the wide hall, full of intent echoes, listening breathless for one air of sound, that they might catch it up jubilant and dash it into the ears of﻿—Silence﻿—their ancient enemy﻿—their Death. But I drew back, leaving the door unopened; and, sitting down again by my fire, sank into a kind of unconscious weariness. Perhaps I slept﻿—I do not know; but as I became once more aware of myself, I awoke, as it were, in the midst of an old long-buried night. I was sitting in my own room, waiting for Lady Alice. And, as I sat waiting, and wishing she would come, by slow degrees my wishes intensified themselves, till I found myself, with all my gathered might, willing that she should come. The minutes passed, but the will remained.
 
 ===Chinese===
-恍若在记忆的波涛上漂浮了片刻之后，我忽然回头瞥了一眼身后，又环顾了一下整个房间，一种崭新而奇异的体验便在我心头浮现。时间，在我的意识之中，竟成了某些形而上学者所说的那种东西——不过是人类思维的一种*形式*。因为往昔已经归来，已经化作了此刻。我无法确信往昔当真已经逝去，无法确信我所能回望的那整整一连串岁月与遭际，其实都不过是我一直在做着的一场大梦。因为这里就是那间房，一切如旧；这里就是我，还是同一个人，胸中燃着同一份爱。我继续想下去。风暴继续呼啸。木柴继续欢快地燃烧。我站起身，在房里踱步，看每一件物事，一如我初到那个夜晚看它们的样子。我对自己说："真奇怪，我竟觉得这一切从前都曾发生在我身上！"接着我又说："也许它*当真*曾发生在我身上。"我又说："而当它上一次发生时，我也觉得它在那之前就已发生过；也许它一直隔一阵便在我身上重演一次，已历经无数个世代了。"我打开衣橱的门，看了看它后面那扇通往旧宅大厅的门。门是闩着的。但闩子在我指触之下便滑了回去；在其锈蚀的历史中，十二年算不了什么；又或者，我硬把那块铁从锈蚀焊合的表面上掰开，不过是昨天的事？我站了片刻，犹豫着要不要打开那扇门，朝那宽敞的大厅里窥上一眼——那大厅里满是屏息凝神的回声，正等候倾听着一缕声息，好欢跃地将它接住，掷进寂静的耳中——那它们古老的仇敌——它们的死亡。但我退了回来，让那扇门依旧关着；重新在炉边坐下，沉入了一种近乎无意识的倦乏之中。也许我睡着了——我不知道；但当我再一次察觉到自我时，我仿佛在一个久已埋没的旧夜里醒了过来。我正坐在我自己的房中，等候着爱丽丝小姐。而当我坐着等候，盼着她能来时，我的期盼一点一点地强烈起来，直到我发觉自己正倾聚全身之力，一心一意地愿着她前来。分分秒秒过去，那意愿却始终不散。
+
+恍若在记忆的波涛上漂浮了片刻之后，我忽然回头瞥了一眼身后，又环顾了一下整个房间，一种崭新而奇异的体验便在我心头浮现。时间，在我的意识之中，竟成了某些形而上学者所说的那种东西——不过是人类思维的一种*形式*。因为往昔已经归来，已经化作了此刻。我无法确信往昔当真已经逝去，无法确信我所能回望的那整整一连串岁月与遭际，其实都不过是我一直在做着的一场大梦。因为这里就是那间房，一切如旧；这里就是我，还是同一个人，胸中燃着同一份爱。我继续想下去。风暴继续呼啸。木柴继续欢快地燃烧。我站起身，在房里踱步，看每一件物事，一如我初到那个夜晚看它们的样子。我对自己说：“真奇怪，我竟觉得这一切从前都曾发生在我身上！”接着我又说：“也许它*当真*曾发生在我身上。”我又说：“而当它上一次发生时，我也觉得它在那之前就已发生过；也许它一直隔一阵便在我身上重演一次，已历经无数个世代了。”我打开衣橱的门，看了看它后面那扇通往旧宅大厅的门。门是闩着的。但闩子在我指触之下便滑了回去；在其锈蚀的历史中，十二年算不了什么；又或者，我硬把那块铁从锈蚀焊合的表面上掰开，不过是昨天的事？我站了片刻，犹豫着要不要打开那扇门，朝那宽敞的大厅里窥上一眼——那大厅里满是屏息凝神的回声，正等候倾听着一缕声息，好欢跃地将它接住，掷进寂静的耳中——那它们古老的仇敌——它们的死亡。但我退了回来，让那扇门依旧关着；重新在炉边坐下，沉入了一种近乎无意识的倦乏之中。也许我睡着了——我不知道；但当我再一次察觉到自我时，我仿佛在一个久已埋没的旧夜里醒了过来。我正坐在我自己的房中，等候着爱丽丝小姐。而当我坐着等候，盼着她能来时，我的期盼一点一点地强烈起来，直到我发觉自己正倾聚全身之力，一心一意地愿着她前来。分分秒秒过去，那意愿却始终不散。
 
 ===Original===
 How shall I tell what followed? The door of the closet opened﻿—slowly, gently﻿—and in walked Lady Alice, pale as death, her eyes closed, her whole person asleep. With a gliding motion as in a dream, where the volition that produces motion is unfelt, she seemed to me to dream herself across the floor to my couch, on which she laid herself down as gracefully, as simply, as in the old beautiful time. Her appearance did not startle me, for my whole condition was in harmony with the phenomenon. I rose noiselessly, covered her lightly from head to foot, and sat down, as of old to watch. How beautiful she was! I thought she had grown taller; but, perhaps, it was only that she had gained in form without losing anything in grace. Her face was, as it had always been, colourless; but neither it nor her figure showed any signs of suffering. The holy sleep had fed her physical as well as shielded her mental nature. But what would the waking be? Not all the power of the revived past could shut out the anticipation of the dreadful difference to be disclosed, the moment she should open those sleeping eyes. To what a frightfully farther distance was that soul now removed, whose return I had been wont to watch, as from the depths of the unknown world! That was strange; this was terrible. Instead of the dawn of rosy intelligence I had now to look for the fading of the loveliness as she woke, till her face withered into the bewildered and indigent expression of the insane.
@@ -2660,11 +2742,12 @@ She was waking. My love with the unknown face was at hand. The reviving flush ca
 I could not speak. I could only submit to her embrace, and hold myself with all my might, lest I should burst into helpless weeping. But a sob or two broke their prison, and she felt the emotion she had not seen. Relaxing her hold, she pushed me gently from her, and looked at me with concern that grew as she looked.
 
 ===Chinese===
+
 她在醒来。我那长着陌生面孔的爱人，近在咫尺。复苏的红晕浮起、漫开、加深。她睁开了眼睛。赞美上帝！那双眼比从前更美了。而绽开在她脸上的微笑，正是灵魂的阳光。
 
-"你看，我又来了！"她轻柔地说着，把那双美丽的胳膊朝我伸来。
+“你看，我又来了！”她轻柔地说着，把那双美丽的胳膊朝我伸来。
 
-我说不出话来。我只能任她拥抱我，拼尽全力地强忍着自己，生怕会迸发出无助的痛哭。但有一两声啜泣冲破了牢笼，她便察觉到了那未曾看见的激动。
+我说不出话来。我只能任她拥抱我，拼尽全力地强忍着自己，生怕会迸发出无助的痛哭。但有一两声啜泣冲破了牢笼，她便察觉到了那未曾看见的激动。她松开环抱，轻轻将我推开些许，望着我，目光中的关切越看越深。
 
 ===Original===
 “You are dreadfully changed, my Duncan! What is the matter? Has Lord Hilton been rude to you? You look so much older, somehow. What can it be?”
@@ -2674,11 +2757,12 @@ I understood at once how it was. The whole of those dreary twelve years was gone
 “I will tell you all another time. I don’t want to waste the moments with you, my Alice, in speaking about it. Lord Hilton *has* behaved very badly to me; but never mind.”
 
 ===Chinese===
-"你变得厉害极了，我的邓肯！怎么了？希尔顿勋爵对你无礼了吗？不知怎的，你看上去老了许多。究竟是怎么回事？"
+
+“你变得厉害极了，我的邓肯！怎么了？希尔顿勋爵对你无礼了吗？不知怎的，你看上去老了许多。究竟是怎么回事？”
 
 我立刻明白了是怎么回事。那沉闷的整整十二年全都不在了。她的意识之线被剪断，那些岁月脱落出去，两端又重新接合。她以为这不过是她从前来看我的旧事一桩，一如现在这般，她又在梦游中走来。我答道，
 
-"我改日再统统告诉你。我不愿把和你在一起的这点光阴，我的爱丽丝，浪费在这件事上。希尔顿勋爵*确实*待我很不好；不过别放在心上。"
+“我改日再统统告诉你。我不愿把和你在一起的这点光阴，我的爱丽丝，浪费在这件事上。希尔顿勋爵*确实*待我很不好；不过别放在心上。”
 
 ===Original===
 She half rose in anger; and her eyes looked insane for the first time.
@@ -2688,11 +2772,12 @@ She half rose in anger; and her eyes looked insane for the first time.
 “But it will all come right, Alice,” I went on in terror lest I should disturb her present conception of her circumstances. I felt as if the very face I wore, with the changes of those twelve forgotten years, which had passed over her like the breath of a spring wind, were a mask of which I had to be ashamed before her. Her consciousness was my involuntary standard of fact. Hope of my life as she was, there was thus mingled with my delight in her presence a restless fear that made me wish fervently that she would go. I wanted time to quiet my thoughts and resolve how I should behave to her.
 
 ===Chinese===
+
 她愤怒地半撑起身；她的眼神头一回显得癫狂。
 
-"他怎敢如此？"她说，随即又为自己那无能为力叹了口气，按下了心头火。
+“他怎敢如此？”她说，随即又为自己那无能为力叹了口气，按下了心头火。
 
-"可一切都会好起来的，爱丽丝，"我满心恐惧地接着说，唯恐会扰乱她此刻对自身处境的认知。我觉得我这张脸——带着那被遗忘的十二年所留下的改变，而那十二年从她身上掠过，只如一阵春风的气息——仿佛是一副面具，在她面前我不得不为之羞愧。她的意识，竟成了我身不由己的事实标准。她虽是我一生的希望，可我与她同在的喜悦之中，便这样掺入了一种挥之不去的恐惧，使我只盼她快快离去。我需要时间来平复心绪，拿定主意该怎样待她。
+“可一切都会好起来的，爱丽丝，”我满心恐惧地接着说，唯恐会扰乱她此刻对自身处境的认知。我觉得我这张脸——带着那被遗忘的十二年所留下的改变，而那十二年从她身上掠过，只如一阵春风的气息——仿佛是一副面具，在她面前我不得不为之羞愧。她的意识，竟成了我身不由己的事实标准。她虽是我一生的希望，可我与她同在的喜悦之中，便这样掺入了一种挥之不去的恐惧，使我只盼她快快离去。我需要时间来平复心绪，拿定主意该怎样待她。
 
 ===Original===
 “Alice,” I said, “it is nearly morning. You were late tonight. Don’t you think you had better go﻿—for fear, you know?”
@@ -2702,9 +2787,10 @@ She half rose in anger; and her eyes looked insane for the first time.
 She rose.
 
 ===Chinese===
-"爱丽丝，"我说，"天快亮了。你今夜来得迟了。你不觉得你最好走了吗——免得，你知道的，出什么差池？"
 
-"啊！"她带着一丝微笑说，那微笑里毫无疑虑与惧色，"你已经厌烦我了！不过我马上就走，好去梦里见你。"
+“爱丽丝，”我说，“天快亮了。你今夜来得迟了。你不觉得你最好走了吗——免得，你知道的，出什么差池？”
+
+“啊！”她带着一丝微笑说，那微笑里分明带着惧意，“你已经厌烦我了！不过我马上就走，好去梦里见你。”
 
 她站起身来。
 
@@ -2716,11 +2802,12 @@ Much to my relief, she answered,
 “No, no; please not. I can go alone as usual. When a ghost meets me, I just walk through him, and then he’s nowhere; and I laugh.”
 
 ===Chinese===
-"去吧，我的心肝，"我说；"记着要好好睡一觉。要我陪你回去吗？"
+
+“去吧，我的心肝，”我说；“记着要好好睡一觉。要我陪你回去吗？”
 
 令我大为宽慰的是，她答道，
 
-"不，不；请你别来。我能像往常一样自己走。要是遇上了鬼，我只管从他身上穿过去，然后他就无处可寻了；我就笑。"
+“不，不；请你别来。我能像往常一样自己走。要是遇上了鬼，我只管从他身上穿过去，然后他就无处可寻了；我就笑。”
 
 ===Original===
 One kiss, one backward lingering look, and the door closed behind her. I heard the echo of the great hall. I was alone. But what a loneliness﻿—a loneliness crowded with presence! I paced up and down the room, threw myself on the couch she had left, started up, and paced again. It was long before I could think. But the conviction grew upon me that she would be mine yet. Mine yet? Mine she *was*, beyond all the power of madness or demons; and mine I trusted she would be beyond the dispute of the world. About me, at least, she was not insane. But what should I do? The only chance of her recovery lay in seeing me still; but I could resolve on nothing till I knew whether Mrs. Blakesley had discovered her absence from her room; because, if I drew her, and she were watched and prevented from coming, it would kill her, or worse. I must take tomorrow to think.
@@ -2728,9 +2815,10 @@ One kiss, one backward lingering look, and the door closed behind her. I heard t
 Yet at the moment, by a sudden impulse, I opened the window gently, stepped into the little grassy court, where the last of the storm was still moaning, and withdrew the bolts of a door which led into an alley of trees running along one side of the kitchen-garden. I felt like a housebreaker; but I said, “It is *her* right.” I pushed the bolts forward again, so as just to touch the sockets and look as if they went in, and then retreated into my own room, where I paced about till the household was astir.
 
 ===Chinese===
+
 一个吻，一道恋恋不舍的回眸，门便在她身后合上了。我听见大厅的回声。我又独自一人了。可这是怎样的一种孤独——一种挤满了存在的孤独！我在房里来回踱步，扑倒在她离开的那张榻上，又猛地跳起，再踱步。过了许久我才能思索。但她终将属于我的信念，却在我心头愈发坚定。终将属于我？她*本就*属于我——任癫狂与恶鬼使尽浑身解数也夺不走；而我也信赖，她终将属于我——任世人怎样争议也无从夺走。至少在我身边，她并不癫狂。可我该怎么办才好？她痊愈的唯一希望，在于仍能见到我；但在弄清布莱克斯利太太是否已发觉她不在自己房中之前，我什么也定不下来；因为倘若我招她前来，她却受人监视、被拦住来不了，那会要了她的命，或更糟。我必须留待明天再想。
 
-然而就在那一刻，凭着一阵突来的冲动，我轻轻推开窗户，走进那个青草萋萋的小庭院——风暴的尾声仍在其间呜咽——然后抽开了一扇门的闩子，那扇门通向一条沿菜园一侧延伸的林荫小径。我觉得自己像个夜入民宅的窃贼；但我说："这是*她*应得的权利。"我又把闩子推上前去，让它刚好碰着插口，看起来仿佛已经插好，然后退回自己的房间，在里面来回踱步，直到全宅上下开始起身走动。
+然而就在那一刻，凭着一阵突来的冲动，我轻轻推开窗户，走进那个青草萋萋的小庭院——风暴的尾声仍在其间呜咽——然后抽开了一扇门的闩子，那扇门通向一条沿菜园一侧延伸的林荫小径。我觉得自己像个夜入民宅的窃贼；但我说：“这是*她*应得的权利。”我又把闩子推上前去，让它刚好碰着插口，看起来仿佛已经插好，然后退回自己的房间，在里面来回踱步，直到全宅上下开始起身走动。
 
 ## XXIV. Prison-Breaking / XXIV. 破牢
 
@@ -2766,11 +2854,12 @@ And she came. I rose. She laid herself down. I pulled off my coat—it was all I
 “Ah! that must be what makes the day so strange to me too.”
 
 ===Chinese===
+
 “邓肯，你这儿怎么没生火呢？我得吩咐下人去管管这事。准是老叮当蹄（old Clankshoe）耍的什么花招。”
 
 “亲爱的爱丽丝，千万别向任何人提起我一个字。我跟希尔顿勋爵闹翻了。他把我辞退了，我本不该再在这宅子里逗留。”
 
-“噢！”她应道，带着一种仿佛在费力回忆的迟疑。“那一定就是你如今再也不到那间闹鬼的房间里来的缘故了。每天太阳一落山，我就到那里去。”
+“噢！”她应道，带着一种仿佛在费力回忆的迟疑。“那一定就是你如今再也不到那间幽灵之室来的缘故了。每天太阳一落山，我就到那里去。”
 
 “是的，正是为此，爱丽丝。”
 
@@ -2930,9 +3019,10 @@ She ceased singing. Still she did not enter. I went into the closet, and found t
 She had a book in her hand. I hailed this as another sign that her waking and sleeping thoughts bordered on each other; for she must have taken the book during her somnambulic condition. I did as she desired. She seemed to know nothing till I told her. But the moment I told her anything, she knew it perfectly. Before she left me that night she was reading tolerably, with many pauses of laughter that she should ever have forgotten how. The moment she shared the light of my mind, all was plain; where that had not shone, all was dark. The fact was, she was living still in the shadow of that shock which her nervous constitution had received from our discovery and my ejection.
 
 ===Chinese===
+
 她止了歌声。却仍没有进来。我走进那间小室，发现那扇门是闩着的。我把它打开后，她便像往常一样走了进来；待她清醒过来，气色似乎比先前更好了。
 
-"邓肯，"她说，"我不知道是怎么回事，可我想我必定是把从前所学的一切都忘光了。我觉得好像真是这样。我想我连字都不会认了。你愿意教我认字吗？"
+“邓肯，”她说，“我不知道是怎么回事，可我想我必定是把从前所学的一切都忘光了。我觉得好像真是这样。我想我连字都不会认了。你愿意教我认字吗？”
 
 她手里拿着一本书。我把这看作又一个征兆，表明她清醒与睡梦中的思绪已彼此接壤；因为这书必是她在梦游的状态下拿起的。我依她所求，教起她来。在我告诉她之前，她似乎什么都不知道；可我一经告诉她，她便立刻了然于心。那天夜里她离开我之前，已经读得相当不错了，其间屡屡停下来发笑，笑自己竟会把读书这事给忘了。一旦她分享到我心智的光芒，一切便豁然开朗；那光芒未曾照耀之处，尽是黑暗。究其实，她仍活在一场震荡的阴影之下——那次我们的事被人发现、我又被逐出，重重地冲击了她那敏感的神经。
 
@@ -2958,25 +3048,26 @@ She looked vexed, but tried to smile.
 "Then don't talk nonsense," she rejoined coaxingly, "about my being frightened to see you."
 
 ===Chinese===
+
 她临走时，我说：
 
-"明天日落时，你会到那间闹鬼的屋子里去吗，爱丽丝？"
+“明天日落时，你会到那间幽灵之室去吗，爱丽丝？”
 
-"我当然会去，"她答道。
+“我当然会去，”她答道。
 
-"那你在那里就能见到我了，"我接着说——"前提是，你觉得不会被别人撞见。"
+“那你在那里就能见到我了，”我接着说——“前提是，你觉得不会被别人撞见。”
 
-"一点儿也不必担心，"她答道。"没有人会跟我到那儿去；连布莱克斯利太太都不会，那好人儿！他们都还像往常一样害怕呢。"
+“一点儿也不必担心，”她答道。“没有人会跟我到那儿去；连布莱克斯利太太都不会，那好人儿！他们都还像往常一样害怕呢。”
 
-"那你见到我在那里，不会害怕吧？"
+“那你见到我在那里，不会害怕吧？”
 
-"害怕？不会。怎么？噢！你也觉得我古怪，是不是？"
+“害怕？不会。怎么？噢！你也觉得我古怪，是不是？”
 
 她面露愠色，却还是勉强笑了笑。
 
-"我？我敢把性命托付给你，"我说。"不过这算不得什么——我敢把灵魂也托付给你，不管那意味着什么，爱丽丝。"
+“我？我敢把性命托付给你，”我说。“不过这算不得什么——我敢把灵魂也托付给你，不管那意味着什么，爱丽丝。”
 
-"那就别说傻话了，"她柔声哄道，"说什么我见到你会害怕。"
+“那就别说傻话了，”她柔声哄道，“说什么我见到你会害怕。”
 
 ===Original===
 When she had gone, I followed into the old hall, taking my sack with me; for, after having found the door in the closet bolted, I was determined not to spend one night more in my old quarters, and never to allow Lady Alice to go there again, if I could prevent her. And I had good hopes that, if we met in the day, the same consequences would follow as had followed long ago—namely, that she would sleep at night.
@@ -2994,9 +3085,10 @@ Next morning, having breakfasted from the contents of my bag, I proceeded to mak
 But I found it very difficult to wait for the evening. By the windows of one of the rooms looking westward, I sat watching the down-going of the sun. When he set, my moon would rise. As he touched the horizon, I went the old, well-known way to the haunted chamber. What a night had passed for me since I left Alice in that charmed room! I had a vague feeling, however, notwithstanding the misfortune that had befallen us there, that the old phantoms that haunted it were friendly to Alice and me. But I waited her arrival in fear. Would she come? Would she be as in the night? Or should I find her but half awake to life, and perhaps asleep to me?
 
 ===Chinese===
+
 次日清晨，我从袋中所带的干粮用了早饭，便着手把这处宅子的方位走向等等摸得一清二楚。到傍晚之前，我已把这一切都摸透了。
 
-可我觉得这傍晚简直难等极了。我坐在一间朝西的屋子窗前，望着太阳一点点西沉。待它落下，我的月亮便会升起。当太阳触到地平线的那一刻，我便沿着那条熟悉的旧路，朝那间闹鬼的屋子走去。自从我在那间如有魔力般的屋子里与爱丽丝分别以来，于我已度过了怎样漫长的一夜啊！然而我有一种隐隐的感觉：尽管我们曾在那里遭遇不幸，那屋中所盘踞的旧日幽灵，对爱丽丝和我却是怀着善意的。但我仍心怀恐惧地等候她的到来。她会来吗？她会和夜里一样吗？还是我会见着她只是半醒着面对人生，而对我却仿佛沉睡？
+可我觉得这傍晚简直难等极了。我坐在一间朝西的屋子窗前，望着太阳一点点西沉。待它落下，我的月亮便会升起。当太阳触到地平线的那一刻，我便沿着那条熟悉的旧路，朝那间幽灵之室走去。自从我在那间如有魔力般的屋子里与爱丽丝分别以来，于我已度过了怎样漫长的一夜啊！然而我有一种隐隐的感觉：尽管我们曾在那里遭遇不幸，那屋中所盘踞的旧日幽灵，对爱丽丝和我却是怀着善意的。但我仍心怀恐惧地等候她的到来。她会来吗？她会和夜里一样吗？还是我会见着她只是半醒着面对人生，而对我却仿佛沉睡？
 
 ===Original===
 One moment longer, and a light hand was laid on the door. It opened gently, and Alice, entering, flitted across the room straight to my arms. How beautiful she was! her old-fashioned dress bringing her into harmony with the room and its old consecrated twilight! For this room looked eastward, and there was only twilight here. She brought me some water, at my request; and then we read, and laughed over our reading. Every moment she not only knew something fresh, but knew that she had known it before. The dust of the years had to be swept away; but it was only dust, and flew at a breath. The light soon failed us in that dusky chamber; and we sat and whispered, till only when we kissed could we see each other's eyes. At length Lady Alice said:
@@ -3012,11 +3104,12 @@ One moment longer, and a light hand was laid on the door. It opened gently, and 
 "Very well, I will."
 
 ===Chinese===
-"他们在找我了；我最好走吧。夜里我还要来吗？"
 
-"不必，"我答道。"睡吧，别再走动了。"
+“他们在找我了；我最好走吧。夜里我还要来吗？”
 
-"好的，我会的。"
+“不必，”我答道。“睡吧，别再走动了。”
+
+“好的，我会的。”
 
 ===Original===
 She went, and I returned to my den. There I lay and thought. Had she ever been insane at all? I doubted it. A kind of mental sleep or stupor had come upon her—nothing more. True it might be allied to madness; but is there a strong emotion that man or woman experiences that is not *allied* to madness? Still her mind was not clear enough to reflect the past. But if she never recalled that entirely, not the less were her love and tenderness—all womanliness—entire in her.
@@ -3046,7 +3139,8 @@ It was time, however, to lay some plan, and make some preparations, for our depa
 “And for Heaven’s sake, Wood,” I concluded, “look to his shoes.”
 
 ===Chinese===
-然而，是时候为我们的出走定出些计划、做些准备了。头一件要安排妥当的，是从宅子里寻一个便利的出口。我四处搜寻，却再找不到比我当初进来那条路更合适的。一天傍晚，爱丽丝小姐刚一退下歇息，我便离开宅子，把我的处境告知了伍德，他全心全意地附和了我的谋划。最为幸运的是，任凭所谓的疯病缠身，爱丽丝小姐始终留存并珍守着一种感觉：那枚钻石戒指和那一小笔先前为我们的出逃而备下的钱款，是某种不可亵渎的神圣之物；她把它们小心地藏着，藏在一伸手就能摸到的地方。我已把那枚戒指寄给伦敦的一位朋友托他代售；所得之款比我所预料的还多。我又托伍德到郡城去替我买一辆轻便双轮马车；这一趟他也极走运。我那亲爱的老伙伴忠贞（Constancy），有一桩在战马里颇为罕见的本事——套上挽具走得极其出色；我从一开始就叮嘱伍德，务必把它调养到最佳的膘情。当下我定好一个钟点，让伍德届时在环绕园林的一条大路边某个地点候着——那处木板栅栏上有一扇摇摇欲坠的小门——赶着那辆双轮轻马车，带着忠贞，并为爱丽丝备下充足的御寒衣物。
+
+然而，是时候为我们的出走定出些计划、做些准备了。头一件要安排妥当的，是从宅子里寻一个便利的出口。我四处搜寻，却再找不到比我当初进来那条路更合适的。一天傍晚，爱丽丝小姐刚一退下歇息，我便离开宅子，把我的处境告知了伍德，他全心全意地附和了我的谋划。最为幸运的是，任凭所谓的疯病缠身，爱丽丝小姐始终留存并珍守着一种感觉：那枚钻石戒指和那一小笔先前为我们的出逃而备下的钱款，是某种不可亵渎的神圣之物；她把它们小心地藏着，藏在一伸手就能摸到的地方。我已把那枚戒指寄给伦敦的一位朋友托他代售；所得之款比我所预料的还多。我又托伍德到郡城去替我买一辆轻便双轮马车；这一趟他也极走运。我那亲爱的老忠驹，有一桩在战马里颇为罕见的本事——套上挽具走得极其出色；我从一开始就叮嘱伍德，务必把它调养到最佳的膘情。当下我定好一个钟点，让伍德届时在环绕园林的一条大路边某个地点候着——那处木板栅栏上有一扇摇摇欲坠的小门——赶着那辆双轮轻马车，套着忠驹，并为爱丽丝备下充足的御寒衣物。
 
 “还有，看在老天的分上，伍德，”我最后叮嘱道，“留神它的蹄铁。”
 
@@ -3092,9 +3186,10 @@ I had not seen Mrs. Blakesley since she had told me that the young earl and coun
 There was a great bustle in the house all day. Of course I felt uneasy, for if anything should interfere with our flight, the presence of so many would increase whatever difficulty might occur. I was also uneasy about the treatment my Alice might receive from the newcomers. Indeed, it might be put out of her power to meet me at all. It had been arranged between us that she should not come to the haunted chamber at the usual hour, but towards midnight.
 
 ===Chinese===
+
 自从布莱克斯利太太告诉我那位年轻的伯爵和伯爵夫人约莫一月之后便要到来那天起，我就再没见过她；否则我本可得知一桩对我而言至关紧要的事实——他们的行期已提前了八到十天。就在我们约定出走的那个清晨，我正从一扇窗户积灰上被我捅出的一个小圆孔里朝院中张望——我已察觉府中上下有异乎寻常的忙碌迹象——这时一辆马车驶到门前，后头又跟着两辆，希尔顿勋爵和希尔顿夫人下了车进了门，随行约有八到十人之众。
 
-整整一天，宅子里一片忙乱。我心里自然不安，因为倘若有什么碍了我们的出逃，这许多人手在场，只会把任何可能冒出来的难处放大。我也为我那爱丽丝在新来这些人手下会受怎样的对待而忧心。说实在的，他们说不定会让她根本无法前来见我。我们俩事先已商定：她不照往常的时辰到那间闹鬼的房间来，而是挨近午夜时分再来。
+整整一天，宅子里一片忙乱。我心里自然不安，因为倘若有什么碍了我们的出逃，这许多人手在场，只会把任何可能冒出来的难处放大。我也为我那爱丽丝在新来这些人手下会受怎样的对待而忧心。说实在的，他们说不定会让她根本无法前来见我。我们俩事先已商定：她不照往常的时辰到那间幽灵之室来，而是挨近午夜时分再来。
 
 ===Original===
 I was there waiting for her. The hour arrived; the house seemed quiet; but she did not come. I began to grow very uneasy. I waited half an hour more, and then, unable to endure it longer, crept to her door. I tried to open it, but found it fast. At the same moment I heard a light sob inside. I put my lips to the keyhole, and called “Alice.” She answered in a moment:—
@@ -3110,7 +3205,8 @@ I was there waiting for her. The hour arrived; the house seemed quiet; but she d
 The key was gone. There was no time to be lost. Who could tell what they might do tomorrow, if already they were taking precautions against her madness? I would try the key of a neighbouring door, and if that would not fit, I would burst the door open, and take the chance. As it was, the key fitted the lock, and the door opened. We locked it again on the outside, restored the key, and in another moment were in the haunted chamber. Alice was dressed, ready for flight. To me, it was very pathetic to see her in the shapes of years gone by. She looked faded and ancient, notwithstanding that this was the dress in which I had seen her so often of old. Her stream had been standing still, while mine had flowed on. She was a portrait of my own young Alice, a picture of her own former self.
 
 ===Chinese===
-钥匙不见了。一刻也耽搁不得。既然他们已经在提防她的疯病，谁知道明天还会对她做出什么来？我打算试一试隔壁那扇门的钥匙，若是不合，我就把门撞开，听天由命。结果那把钥匙恰好对得上锁眼，门开了。我们重新从外头把门锁好，将钥匙放回原处，转眼间便已置身于那间闹鬼的房间。爱丽丝已换好衣裳，整装待发。在我眼中，看见她穿着多年以前那身打扮，实在叫人心酸。她显得憔悴而苍老，尽管这正是我往昔曾无数次见她穿过的那身衣裳。她那道溪流已凝滞不前，而我这一道却已奔流向前。她是我那年轻爱丽丝的一幅画像，是她自己旧时模样的一帧写照。
+
+钥匙不见了。一刻也耽搁不得。既然他们已经在提防她的疯病，谁知道明天还会对她做出什么来？我打算试一试隔壁那扇门的钥匙，若是不合，我就把门撞开，听天由命。结果那把钥匙恰好对得上锁眼，门开了。我们重新从外头把门锁好，将钥匙放回原处，转眼间便已置身于那间幽灵之室。爱丽丝已换好衣裳，整装待发。在我眼中，看见她穿着多年以前那身打扮，实在叫人心酸。她显得憔悴而苍老，尽管这正是我往昔曾无数次见她穿过的那身衣裳。她那道溪流已凝滞不前，而我这一道却已奔流向前。她是我那年轻爱丽丝的一幅画像，是她自己旧时模样的一帧写照。
 
 ===Original===
 One or two lights glancing about below detained us for a little while. We were standing near the window, feeling now very anxious to be clear of the house; Alice was holding me and leaning on me with the essence of trust; when, all at once, she dropped my arm, covered her face with her hands, and called out: “The horse with the clanking shoe!” At the same moment, the heavy door which communicated with this part of the house flew open with a crash, and footsteps came hurrying along the passage. A light gleamed into the room, and by it I saw that Lady Alice, who was standing close to me still, was gazing, with flashing eyes, at the door. She whispered hurriedly:
@@ -3126,7 +3222,8 @@ One or two lights glancing about below detained us for a little while. We were s
 As she spoke, I saw something glitter in her hand. She had caught up an old Malay creese that lay in a corner, and was now making for the door, at which half a dozen domestics were by this time gathered. They, too, saw the glitter, and made way. I followed close, ready to fell the first who offered to lay hands on her. But she walked through them unmenaced, and, once clear, sped like a bird into the recesses of the old house. One fellow started to follow. I tripped him up. I was collared by another. The same instant he lay by his companion, and I followed Alice. She knew the route well enough, and I overtook her in the great hall. We heard pursuing feet rattling down the echoing stair. To enter my room and bolt the door behind us was a moment’s work; and a few moments more took us into the alley of the kitchen-garden. With speedy, noiseless steps, we made our way to the park, and across it to the door in the fence, where Wood was waiting for us, old Constancy pawing the ground with impatience for a good run.
 
 ===Chinese===
-她说话间，我看见她手里有什么东西一闪。她抄起了角落里一把旧的马来短剑（Malay creese），此刻正朝门口走去，那门前这时已聚了六七个仆人。他们也看见了那一道寒光，纷纷让出路来。我紧跟其后，谁敢上手拿她，我便立时把谁放倒。可她从他们中间穿行而过，无人敢拦，一脱出身来，便像一只鸟儿似的飞入了这座老宅的深处。有个家伙拔腿要追。我一个绊子把他撂倒。另一个揪住了我的衣领。同一瞬间他也躺到了同伴身旁，而我继续追赶爱丽丝。她对路径熟得很，我在大厅里便追上了她。我们听见追赶的脚步声在回声隆隆的楼梯上咚咚而下。闪进我的房间、把门闩死，不过是眨眼的工夫；再过片刻，我们便已置身于菜园的夹道之中。我们迈着疾速而无声的步子，奔到园林，横穿而过，来到栅栏的那扇门前——伍德正等在那里，老忠贞已等不及要痛痛快快跑上一程，正用蹄子焦躁地刨着地。
+
+她说话间，我看见她手里有什么东西一闪。她抄起了角落里一把旧的马来短剑（Malay creese），此刻正朝门口走去，那门前这时已聚了六七个仆人。他们也看见了那一道寒光，纷纷让出路来。我紧跟其后，谁敢上手拿她，我便立时把谁放倒。可她从他们中间穿行而过，无人敢拦，一脱出身来，便像一只鸟儿似的飞入了这座老宅的深处。有个家伙拔腿要追。我一个绊子把他撂倒。另一个揪住了我的衣领。同一瞬间他也躺到了同伴身旁，而我继续追赶爱丽丝。她对路径熟得很，我在大厅里便追上了她。我们听见追赶的脚步声在回声隆隆的楼梯上咚咚而下。闪进我的房间、把门闩死，不过是眨眼的工夫；再过片刻，我们便已置身于菜园的夹道之中。我们迈着疾速而无声的步子，奔到园林，横穿而过，来到栅栏的那扇门前——伍德正等在那里，老忠驹已等不及要痛痛快快跑上一程，正用蹄子焦躁地刨着地。
 
 ===Original===
 He had had enough of it before twelve hours were over.
@@ -3134,9 +3231,10 @@ He had had enough of it before twelve hours were over.
 Was I not well recompensed for my long years of despair? The cold stars were sparkling overhead; a wind blew keen against us—the wind of our own flight; Constancy stepped out with a will; and I urged him on, for he bore my beloved and me into the future life. Close beside me she sat, wrapped warm from the cold, rejoicing in her deliverance, and now and then looking up with tear-bright eyes into my face. Once and again I felt her sob, but I knew it was a sob of joy, and not of grief. The spell was broken at last, and she was mine. I felt that not all the spectres of the universe could tear her from me, though now and then a slight shudder would creep through me, when the clank of Constancy’s bit would echo sharply back from the trees we swept past.
 
 ===Chinese===
+
 不出十二个钟头，它可就跑了个够。
 
-我那漫长的绝望岁月，岂不是得到了完满的酬报？清冷的星辰在头顶闪烁；一阵寒风迎面劲吹——那是我们自身逃亡所招来的风；忠贞奋蹄而行，意气风发；我催它再快些，因它载着我和我的心爱之人，正驶入未来的岁月。她就坐在我身侧，裹得暖暖的抵御寒冷，为自己的获救而满心欢喜，不时抬眼，用那泪光莹莹的眼睛望向我的脸。我一次又一次感到她在哽咽，可我知道那是喜极而泣，不是悲伤。那道咒语终于解开了，她是我的了。我感到纵是天地间所有的鬼魅加在一起，也休想再把她从我身边夺走——尽管每当我掠过一排排树木、忠贞嚼子的叮当声从树间清脆地回响过来时，仍会有一阵轻轻的战栗，沿着我的脊背悄然爬过。
+我那漫长的绝望岁月，岂不是得到了完满的酬报？清冷的星辰在头顶闪烁；一阵寒风迎面劲吹——那是我们自身逃亡所招来的风；忠驹奋蹄而行，意气风发；我催它再快些，因它载着我和我的心爱之人，正驶入未来的岁月。她就坐在我身侧，裹得暖暖的抵御寒冷，为自己的获救而满心欢喜，不时抬眼，用那泪光莹莹的眼睛望向我的脸。我一次又一次感到她在哽咽，可我知道那是喜极而泣，不是悲伤。那道咒语终于解开了，她是我的了。我感到纵是天地间所有的鬼魅加在一起，也休想再把她从我身边夺走——尽管每当我掠过一排排树木、忠驹嚼子的叮当声从树间清脆地回响过来时，仍会有一阵轻轻的战栗，沿着我的脊背悄然爬过。
 
 ===Original===
 We rested no more than was absolutely necessary; and in as short a space as ever horse could perform the journey, we reached the Scotch border, and before many more hours had gone over us, Alice was my wife.
@@ -3150,7 +3248,8 @@ We rested no more than was absolutely necessary; and in as short a space as ever
 Honest Wood joined us in the course of a week or two, and has continued in my service ever since. Nor was it long before Mrs. Blakesley was likewise added to our household, for she had been instantly dismissed from the countess’s service on the charge of complicity in Lady Alice’s abduction.
 
 ===Chinese===
-伍德在一两周之内便来与我们会合，自此一直在我门下效力。没过多久，布莱克斯利太太也加入了我们一家——她被指控同谋劫走爱丽丝小姐，当即遭伯爵夫人辞退。
+
+忠仆伍德在一两周之内便来与我们会合，自此一直在我门下效力。没过多久，布莱克斯利太太也加入了我们一家——她被指控同谋劫走爱丽丝小姐，当即遭伯爵夫人辞退。
 
 ===Original===
 We lived for some months in a cottage on a hillside, overlooking one of the loveliest of the Scotch lakes. Here I was once more tutor to my Alice. And a quick scholar she was, as ever. Nor, I trust, was I slow in my part. Her character became yet clearer to me, every day. I understood her better and better.

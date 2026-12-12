@@ -130,7 +130,7 @@ Here, at all events, is the text of it:
 ===Original===
 > He said no more, and I durst not question him, nor did I ever succeed at any later date in drawing him back to the subject. I have a strong recollection of the discomfort of that occasion, for Johnson relapsed into glumness and presently we rose to leave. Mr. Wise, who loved talking and displayed his treasures with the zest of the owner of a raree-show, would have us visit, before going, a Roman altar which, he said, had lately been unearthed on his estate. Johnson viewed it peevishly, and pointed out certain letters in the inscription which seemed fresher than the rest. Mr. Wise confessed that he had himself re-cut these letters, in conformity, as he believed, with the purpose of the original. This threw Johnson into a transport of wrath. “Sir,” he said, “the man who would tamper with an ancient monument, with whatever intentions, is capable of defiling his father’s tomb.” There was no word uttered between us on the walk back to Oxford. Johnson strode at such a pace that I could scarcely keep abreast of him, and I would fain have done as he did on an earlier occasion, and cried *Sufflamina*.1
 ===Chinese===
-> 他再没有多说，我也不敢再问；此后无论到什么时候，我始终没能把他引回这个话题上。那天场合的窘迫，我至今记忆犹新：约翰逊重新堕入阴郁，不多时我们便起身告辞。怀斯先生素来健谈，又带着西洋景摊主夸耀珍品的那股兴头，临行前非要我们先去看一座罗马祭坛不可，说是不久前刚在他的庄园里出土。约翰逊没好气地端详了一阵，指出铭文里有几个字母比其余的显得新。怀斯先生承认，那几个字母是他亲手重新凿刻的，他自信正合原刻的本意。这话登时把约翰逊激得勃然大怒。「先生，」他说，「谁若肯窜改一座古代碑碣，不管存着什么心，谁就有本事去玷污自己父亲的坟墓。」回牛津的一路上，我们彼此没有交谈一句话。约翰逊迈开大步，我几乎跟不上他；我很不得照他早先那回的样子，喊出一声「拦住我」（Sufflamina）。1
+> 他再没有多说，我也不敢再问；此后无论到什么时候，我始终没能把他引回这个话题上。那天场合的窘迫，我至今记忆犹新：约翰逊重新堕入阴郁，不多时我们便起身告辞。怀斯先生素来健谈，又带着西洋景摊主夸耀珍品的那股兴头，临行前非要我们先去看一座罗马祭坛不可，说是不久前刚在他的庄园里出土。约翰逊没好气地端详了一阵，指出铭文里有几个字母比其余的显得新。怀斯先生承认，那几个字母是他亲手重新凿刻的，他自信正合原刻的本意。这话登时把约翰逊激得勃然大怒。「先生，」他说，「谁若肯窜改一座古代碑碣，不管存着什么心，谁就有本事去玷污自己父亲的坟墓。」回牛津的一路上，我们彼此没有交谈一句话。约翰逊迈开大步，我几乎跟不上他；我恨不得照他早先那回的样子，喊出一声「拦住我」（Sufflamina）。1
 
 ===Original===
 > The incident which I have recorded has always remained vivid in my memory, but I despaired of unravelling the puzzle, and believed that the clue was buried forever in the grave of the illustrious dead. But, by what I prefer to call Providence rather than Chance, certain papers have lately come into my possession, which enable me to clear up the mystery of that summer evening, to add a new chapter to the life of one of the greatest of mankind, and to portray my dear and revered friend in a part which cannot fail to heighten our conception of the sterling worth of his character.
@@ -169,7 +169,7 @@ The man turned his face, saw a figure which he recognised as a gentleman, and to
 “Let the lad go.”
 
 ===Chinese===
-那两人一心顾着自己的营生，没有看见他。一个是个横壮汉子，穿一瓶绿色外套、红背心、灯芯绒马裤，豁牙的嘴里连珠炮似的吐着咒骂。他爪下攥着的是个十三四岁的瘦削少年，黑黄瘦条的一副身架，身上只有一件衬衣和一条短皮裤。那人已把枪撂在地上，膝盖顶着孩子的后腰，狠命拧着他一条胳膊，疼得那受难的孩子像落在黄鼠狼爪下的兔子一般哀叫。这等残暴，顿时教旅人把谨慎忘了个干净。
+那两人一心顾着自己的营生，没有看见他。一个是个横壮汉子，穿一件墨绿色外套、红背心、灯芯绒马裤，豁牙的嘴里连珠炮似的吐着咒骂。他爪下攥着的是个十三四岁的瘦削少年，黑黄瘦条的一副身架，身上只有一件衬衣和一条短皮裤。那人已把枪撂在地上，膝盖顶着孩子的后腰，狠命拧着他一条胳膊，疼得那受难的孩子像落在黄鼠狼爪下的兔子一般哀叫。这等残暴，顿时教旅人把谨慎忘了个干净。
 
 「住手！」他喝道，抢前一步。
 
@@ -703,7 +703,7 @@ Alastair hoped that he had.
 “Then let us get the first plunge over. Suffer me to introduce you to the company.”
 
 ===Chinese===
-科恩伯里勋爵抢行几步，又折了回来。“是的，”他简单地说，“我奉到了知会。一个月前就恭候你了。可是先生，恕我直言，你到得真是个别扭透顶的时辰。这宅子里满是从伦敦来的辉格党客人。舍妹昆斯伯里公爵夫人在此，还有默里先生，国王陛下的副检察长。……也罢，兴许这满座宾客倒正好给你作幌子。晚膳之后，我给你那一小时的密谈。眼下你是麦克莱恩上尉——记得是在李氏团效力，在路易国王麾下——从巴黎来，替保罗·德·特雷穆耶先生办事，为的是他欲代布永公爵（Duc de Bouillon）购置我收藏中的几件珠宝珍玩。这出戏你演得下来么，先生？一个字也不许谈政治。你于治国之道素无兴致，虽则对本国旧王统怀着几分天生的情分，却已离乡流亡多年。清楚了么，先生？你可有一星半点的本事，装扮成一个鉴赏家？”
+科恩伯里勋爵抢行几步，又折了回来。“是的，”他简单地说，“我奉到了知会。一个月前就恭候你了。可是先生，恕我直言，你到得真是个别扭透顶的时辰。这宅子里满是从伦敦来的辉格党客人。家姐昆斯伯里公爵夫人在此，还有默里先生，国王陛下的副检察长。……也罢，兴许这满座宾客倒正好给你作幌子。晚膳之后，我给你那一小时的密谈。眼下你是麦克莱恩上尉——记得是在李氏团效力，在路易国王麾下——从巴黎来，替保罗·德·特雷穆耶先生办事，为的是他欲代布永公爵（Duc de Bouillon）购置我收藏中的几件珠宝珍玩。这出戏你演得下来么，先生？一个字也不许谈政治。你于治国之道素无兴致，虽则对本国旧王统怀着几分天生的情分，却已离乡流亡多年。清楚了么，先生？你可有一星半点的本事，装扮成一个鉴赏家？”
 
 阿拉斯泰尔但愿自己有。
 
@@ -785,7 +785,7 @@ Alastair looked round the flowery quincunx and the trim borders where a peacock 
 
 “我想我迟早要生腻的。还是给我一处海湾湖、一片石楠、一道白桦林间的溪流吧。”
 
-“正是，正是，人的心总拴在生身之地。我们苏格兰人就像尤利西斯，在费阿西亚终究不是真在家。”说到末一个词，他眉毛微微一挑，仿佛向对方示意：他知道对方的身份底细。“至于我自己，”他接着说，“我心里总惦着甜蜜的阿尔戈斯——在我，便是拉默缪尔山谷里那座不起眼的宅子格雷豪斯。我的营生驱着我在这英格兰上上下下地跑，可我告诉您，先生，把天下盖起的大宅都堆到我面前，我也不换我那阶梯山墙的老屋。我们做买卖的人，就有这么一股子拗脾气。”
+“正是，正是，人的心总拴在生身之地。我们苏格兰人就像尤利西斯，在法伊阿基亚终究不是真在家。”说到末一个词，他眉毛微微一挑，仿佛向对方示意：他知道对方的身份底细。“至于我自己，”他接着说，“我心里总惦着甜蜜的阿尔戈斯——在我，便是拉默缪尔山谷里那座不起眼的宅子格雷豪斯。我的营生驱着我在这英格兰上上下下地跑，可我告诉您，先生，把天下盖起的大宅都堆到我面前，我也不换我那阶梯山墙的老屋。我们做买卖的人，就有这么一股子拗脾气。”
 ===Original===
 “You travel much?”
 
@@ -812,13 +812,13 @@ Alastair shook his head. “I landed from France only three weeks back, and know
 “We must creep before we can fly, my lord, in the most honest cause. But our wings are fledging well.”
 
 ===Chinese===
-“这位基德先生是什么人？”他低声问。“他提起费阿西亚，倒像识得我的身份。”
+“这位基德先生是什么人？”他低声问。“他提起法伊阿基亚，倒像识得我的身份。”
 
-科恩伯里勋爵面有忧色。“他是我内兄昆斯伯里公爵的代理人。可他也是你们一边的人。你总该听说过他。他就是‘墨涅拉俄斯’。”
+科恩伯里勋爵面有忧色。“他是我姐夫昆斯伯里公爵的代理人。可他也是你们一边的人。你总该听说过他。他就是‘墨涅拉俄斯’。”
 
 阿拉斯泰尔摇头。“我三星期前才从法国登陆，于默里大臣的计划所知甚少。”
 
-“往后你自会常听到他。他眼下正在去巴德明顿的路上，据说博福特公爵（Duke of Beaufort）对他言听计从。他与我家内兄这层关系，正是一面好盾牌。老天！这等穿针引线、深夜密议的勾当，我打心眼里厌恶！”他望着同伴，一脸古怪的为难，惹得阿拉斯泰尔忍俊不禁。
+“往后你自会常听到他。他眼下正在去巴德明顿的路上，据说博福特公爵（Duke of Beaufort）对他言听计从。他与我家姐夫这层关系，正是一面好盾牌。老天！这等穿针引线、深夜密议的勾当，我打心眼里厌恶！”他望着同伴，一脸古怪的为难，惹得阿拉斯泰尔忍俊不禁。
 
 “大人，哪怕是最光明正大的事业，也得先学爬再学飞。好在我们的翅膀正日渐丰满。”
 ===Original===
@@ -944,7 +944,7 @@ Alastair, deeply perplexed, made no answer. He could not lie to this woman, nor 
 
 阿拉斯泰尔大感踌躇，无言以对。他不能对这妇人撒谎，却也万不能拿昆斯伯里公爵夫人当心腹。
 
-“若是我叫您为难了，请想罪，”她接着说。“我并不求答复。您的秘密交给我自然稳妥，可您若真说了，我反倒要掩耳不听。政治，我一无所好，也一无所知。我以姐妹的身份进言，对他的爱使我不能缄默。我告诉您：他是为园囿而生的人，不是为荒野而生的人。您肯把我的话放在心上掂一掂么？”
+“若是我叫您为难了，请恕罪，”她接着说。“我并不求答复。您的秘密交给我自然稳妥，可您若真说了，我反倒要掩耳不听。政治，我一无所好，也一无所知。我以姐妹的身份进言，对他的爱使我不能缄默。我告诉您：他是为园囿而生的人，不是为荒野而生的人。您肯把我的话放在心上掂一掂么？”
 ===Original===
 “I will weigh them most scrupulously. Lord Cornbury is blessed in his sister.”
 
@@ -1124,7 +1124,7 @@ Lord Cornbury rose and stood with his back to the fire.
 
 科恩伯里勋爵起身，背炉而立。
 
-“你们还处在武力阶段，首要之务是战场上的胜利。王子殿下要我做什么呢？我不是军人，召集一打马夫林务也办不到。我又不住在温爵士的郡里，吹一声号角便能召来百十个亡命徒。我们牛津郡人，是安分的百姓。”
+“你们还处在武力阶段，首要之务是战场上的胜利。王子殿下要我做什么呢？我不是军人，召集一打马夫林务也办不到。我又不住在沃特金爵士的郡里，吹一声号角便能召来百十个亡命徒。我们牛津郡人，是安分的百姓。”
 
 ===Original===
 “He wants you in his Council. I am no lover of the Irish, and there is sore need of statesmanship among us.”
@@ -1507,7 +1507,7 @@ Lord Cornbury’s eyes were troubled and his hands fidgeted with a dish of filbe
 
 这请求的天真，使满座一时无言。随后阿拉斯泰尔不由自主地笑出声来。这位纠缠不清的教书先生，竟与他负有同一使命——而那使命，一个钟头之前刚被断然回绝。逼这宅子的主人行动起来，是两人共同的目的；可是，王子殿下的召唤都催不动的人，还指望他会应一场追捕青涩恋人的邀约么？然而他敬重此人的热忱——虽说凭那副尊容，他本已把他归作粗汉兼怪物；待到一张失魂落魄的脸转向他，庄严而含着责备，像一条受迫害的狗，他便懊悔自己方才那一笑了。
 
-科恩伯里的眼睛乱了，两只手只顾摆弄一碟榛子。
+科恩伯里的眼睛乱了，两只手只顾摆弄一碟榛子。他似乎在对这荒唐请求的恼怒与天生的和善之间摇摆不定。
 
 “你是个忠心耿耿的朋友，只是急切得叫人受不住，先生。对了，我还不曾请教尊姓大名。”
 
@@ -1760,7 +1760,7 @@ The Spaniard nodded. “And your course, Sir Sandy, must be through West England
 ===Chinese===
 阿拉斯泰尔眉头紧锁，怒气郁结，在地板上来回踱步。
 
-「这些蠢货把事情整个想反了。英格兰不会为了一场还没打的仗起事，只有打赢了一仗，她才会起来。韦德屯兵纽卡斯尔，本是天赐良机——我们却错过了。瞎了眼！瞎了眼！你说得对，我的朋友。我必须分秒不失地赶北上，去我王子的身边。他手下没有一个受过操练的军人，除了乔治勋爵（Lord George），而他在王家团里也只当过短短一年的娃娃兵。……你是说，他取道沙普？」
+「这些蠢货把事情整个想反了。英格兰不会为了一场还没打的仗起事，只有打赢了一仗，她才会起来。韦德屯兵纽卡斯尔，本是天赐良机——我们却错过了。瞎了眼！瞎了眼！你说得对，我的朋友。我必须分秒不失地北上，赶去我王子的身边。他手下没有一个受过操练的军人，除了乔治勋爵（Lord George），而他在王家团里也只当过短短一年的娃娃兵。……你是说，他取道沙普？」
 
 西班牙人点头。「而你的路线，桑迪爵士，必须穿过英格兰西部。直奔普雷斯顿（Preston），苏格兰人进军，哪一回也绕不开那里。惠特彻奇（Whitchurch）——塔波利（Tarporley）——沃灵顿（Warrington），这是你的三站。来，我给你画个路数。」
 
@@ -2299,7 +2299,7 @@ He woke to find an unpleasant warmth below his nose and to hear a cackle as of a
 The shock thoroughly awakened him. As he sprang to his feet he saw a knot of flushed giggling faces. One of the group had been holding a red-hot poker to his face, while another had drawn away the chair from beneath him.
 
 ===Chinese===
-「那儿炉火旺，眼下作伴的不过五六个客人。老爷先去暖暖身，等您脚还暖过来，晚饭就得齐了。一盘雏鸡烩蛋、羊排、一只上等火腿、一块好牛肉，还有顶好的双重格洛斯特（double Gloucester）干酪。您说这成不成？喝的呢，来一碗老板娘的加香十月酿，再配一瓶陈年波特酒佐干酪。」
+「那儿炉火旺，眼下作伴的不过五六个客人。老爷先去暖暖身，等您脚还没暖过来，晚饭就齐了。一盘雏鸡烩蛋、羊排、一只上等火腿、一块好牛肉，还有顶好的双重格洛斯特（double Gloucester）干酪。您说这成不成？喝的呢，来一碗老板娘的加香十月酿，再配一瓶陈年波特酒佐干酪。」
 
 阿拉斯泰尔饿得可以，照单全收；又乏又冷，正巴不得有一炉熊熊的厨房旺火。这间阔大幽暗的屋子里，椽子上挂满火腿，墙上的铜暖床盘熠熠生光，眼下只有寥寥几个酒客，因为外头的热闹还正浓着。店主言而有信，不到半个钟头，旅人已在那张厚重的长案前坐下来，用一顿丰盛至极的晚餐。老板娘的加香十月酿清醇而后劲绵长；随后的波特酒——店主自家也蹭了两杯——更是慷慨的陈年佳酿。年轻人末了把椅子从桌边拖到炉边，向火光伸直了两腿，肚里充实，浑身舒坦，心里安恬，只是有点迷糊。……不多时，柴火上跳跃的火苗幻出种种奇形；角落里人语的嗡嗡变成拍岸的浪涛：他看见沙滩上的一堆篝火，火后是黑黢黢的群山，还听见族人们柔软的盖尔语。……他的头垂到胸前，沉沉睡熟了。
 
@@ -2363,7 +2363,7 @@ But it was not told, for the leader of the hobbledehoys, the fellow with the mas
 “Gentlefolk all, there are vipers among us tonight. This man who calls himself a duke’s agent, and the hedge schoolmaster at his elbow. They are naught but lousy Jacobites and ’tis our business as good Englishmen to strip and search them.”
 
 ===Chinese===
-他把肘边那位高人忘在了脑后。猛一回头，正撞上查斯特科特（Chastlecote）那位家庭教师的古怪身影——他正在大桌旁吃完一顿面包就奶酪的简朴晚饭。此人的衣衫比先前更加寒酸，面容身形却比在科恩伯里那时健旺了。他脸颊上添了一层风吹日晒的薄色，脖颈不那么松垂了，身架子也端方了许多。阿拉斯泰尔一转身，他也跟着旋过身来，左手在膝盖上敲着一串急促的点子。他一眼睛都是按捺不住的心腹话。
+他把肘边那位高人忘在了脑后。猛一回头，正撞上查斯特科特（Chastlecote）那位家庭教师的古怪身影——他正在大桌旁吃完一顿面包就奶酪的简朴晚饭。此人的衣衫比先前更加寒酸，面容身形却比在科恩伯里那时健旺了。他脸颊上添了一层风吹日晒的薄色，脖颈不那么松垂了，身架子也端方了许多。阿拉斯泰尔一转身，他也跟着旋过身来，左手在膝盖上敲着一串急促的点子。他一双眼睛都是按捺不住的心腹话。
 
 「我们又见面了，」他悄声道。「自分别那天起，我就预感到必有此遇。我有许多话，只说与您一人听。」
 
@@ -2536,7 +2536,7 @@ The mention of himself by name showed Alastair that this was no affair of villag
 
 ===Chinese===
 
-他心中一领悟此事的要义，一股热流便悄悄爬上面颊，心跳也快了起来。这是消息，天大的消息。西部正在起事，全然不顾英军先前一场小胜，只候王子殿下驾临某个便利的会合之地。这些名单上合计有一万人马、五十万钱财，而这还不是全部。博福特尚未计入，牛津郡与格洛斯特郡（Gloucestershire）尚未计入，威尔士西南部也尚未计入。年轻人的双眼燃烧起来，继而微微湿润了。他看见了王子殿下的凯旋，看见了自己的梦想成真，因为这场战争将不再是外族的入侵，而是英格兰人自己的起义。他记起仲冬的话：「欲操胜券，唯有将老英格兰招募入伍。」如今看来，这事竟已做成了。……他此刻才明白，基德为何必须滞留南方。他是一条至关重要情报的导管，这情报必须以最快的手段送到王子殿下手中，因为殿下的全部方略皆系于此。这批文书将由他亲自携带，其余的，基德自有他的安排。此时此刻，兰开夏想必已经举事，柴郡（Cheshire）也在蠢动。……
+他心中一领悟此事的要义，一股热流便悄悄爬上面颊，心跳也快了起来。这是消息，天大的消息。西部正在起事，全然不计较是否先在英格兰打赢一仗，只候王子殿下驾临某个便利的会合之地。这些名单上合计有一万人马、五十万钱财，而这还不是全部。博福特尚未计入，牛津郡与格洛斯特郡（Gloucestershire）尚未计入，威尔士西南部也尚未计入。年轻人的双眼燃烧起来，继而微微湿润了。他看见了王子殿下的凯旋，看见了自己的梦想成真，因为这场战争将不再是外族的入侵，而是英格兰人自己的起义。他记起仲冬的话：「欲操胜券，唯有将老英格兰招募入伍。」如今看来，这事竟已做成了。……他此刻才明白，基德为何必须滞留南方。他是一条至关重要情报的导管，这情报必须以最快的手段送到王子殿下手中，因为殿下的全部方略皆系于此。这批文书将由他亲自携带，其余的，基德自有他的安排。此时此刻，兰开夏想必已经举事，柴郡（Cheshire）也在蠢动。……
 
 厨房的门砰然洞开，其势凶猛，把还守在桌边的三个酒客都惊跳起来。门洞里一盏马灯摇曳，灯前一个穿粗呢的敦实汉子一顿一顿地踏进屋来。他一手执着警吏的官杖，一手拿着一纸公文。身后跟进一群人，里头认得出晚间扮戏的戏子，尤其是那一位——他头上缠的绷带，便是塞缪尔·约翰逊先生拳头力道的活证。
 
@@ -2620,7 +2620,7 @@ The mummer with the broken head, who had become mysteriously one of the party, a
 
 ===Chinese===
 
-那审理室原来是间素净的空屋，满屋子苹果的气味，一端有座高台，地上排着若干木条长凳，齐整得像羊市上的围栏。台上一把蒙西班牙皮的大号气派扶手椅，椅前一张小几。管家从一台侧门进来，往几上放了一本皮面册子，往椅上放了一只红丝绒靠垫。
+那审理室原来是间素净的空屋，满屋子苹果的气味，一端有座高台，地上排着若干木条长凳，齐整得像羊市上的围栏。台上一把蒙西班牙皮的大号气派扶手椅，椅前一张小几。管家从通向高台的一扇门进来，往几上放了一本皮面册子，往椅上放了一只红丝绒靠垫。
 
 “文书下场，牧师上场。”约翰逊说。
 
@@ -2950,7 +2950,7 @@ It was now almost broad day, about eight in the morning, and Alastair reckoned t
 The gypsy seemed to be at fault. He stopped and considered for a matter of five minutes with his ear cocked. Then he plunged into a copse and emerged in a rushy bottom between high woods. Here the sound of the horn was heard again, apparently from the slopes at the end of the bottom.
 
 ===Chinese===
-「幸会啊，我亲爱的好先生。不过昨天您我的差使可不同，那时节我的职责逼着我走的，是滚烫灰烬上的路。小人凭着一副穷人的本分行事，您可别见怪，好心的先生？」
+「幸会啊，我亲爱的好先生。不过昨天您我的差使可不同，那时节我的职责逼着我使出泼滚烫炭灰的法子。小人凭着一副穷人的本分行事，您可别见怪，好心的先生？」
 
 「不见怪。」阿拉斯泰尔说。他这才明白那吉普赛人昨天何以混在新兵中间。原来他受着雅各布党的雇金，专事搅散奥格尔索普征募的兵员，借以削弱韦德的麾下。尽管如此，他仍旧不喜欢这个人——那软绵绵带着讥诮的嗓音，还有那双他从昨天起就记得的、溜转不定的眼睛。
 
@@ -3582,9 +3582,9 @@ He picked up the violin which had been lying on the table behind him, and drew f
 
 算作回答，仲冬走到窗前，一把推开窗子。“我的提琴，除非四面有自由的空气，否则开不得口，”他说。“荒原上若有哪个喝醉的乡人听见，会当是小精灵出来了。”
 
-他拿起一直搁在身后桌上的提琴，先拉出一段迟缓、断续的乐音，不久便化成一支有节律的曲调。起初它像风里细弦的铮鸣，又混着隔着满谷树梢传来的管风琴的回声。它温驯而家常，其中却又带着一种孩子气的飘忽。随后它野了起来，管风琴的音仍在，却成了一架从不在教堂墙内发声的管风琴。曲子踏着稳健的节拍行进，那是春日万物生长的节拍、四时更迭的节拍；可底下始终奔涌着一股跳跃的酒神狂热的潜流，一场场在空旷之地的漫长野舞。提琴在一个柔和的音符上停住，琴手低声唱了起来，那声音低得词与调只是刚刚浮出寂静的水面。“黛安娜和她心爱的队伍，”他唱道。
+他拿起一直搁在身后桌上的提琴，先拉出一段迟缓、断续的乐音，不久便化成一支有节律的曲调。起初它像风里细弦的铮鸣，又混着隔着满谷树梢传来的管风琴的回声。它温驯而家常，其中却又带着一种孩子气的飘忽。随后它野了起来，管风琴的音仍在，却成了一架从不在教堂墙内发声的管风琴。曲子踏着稳健的节拍行进，那是春日万物生长的节拍、四时更迭的节拍；可底下始终奔涌着一股跳跃的酒神狂热的潜流，一场场在空旷之地的漫长野舞。提琴在一个柔和的音符上停住，琴手低声唱了起来，那声音低得词与调只是刚刚浮出寂静的水面。“狄安娜和她心爱的队伍，”他唱道。
 
-> “黛安娜和她心爱的族人
+> “狄安娜和她心爱的族人
  
 
  会把你的十指捻得纤纤，
@@ -3693,7 +3693,7 @@ A highway cut the forest, and the two behind a bush of box watched a company of 
 
 他听见那汉子低声对仲冬说话。“金斯顿公爵家的马儿，”他听见这么一句，一只手朝北面猛地一扬。
 
-午后，路途横穿更为开阔的乡野。这片地方仲冬熟悉得如同自己的掌纹，他认准一道山梁或一株树顶作目标，却从不曾被溪流、栅栏或人家拦住。空气愈见凛冽，云在东方成堆积聚，高树的梢头有风呜咽。仿佛在宫廷与城市间久客之后，阿拉斯泰尔被送回了他少年那个洁净的世界。他留意到丘鹬在蕨丛与秃枝间翻飞，绿头鸭从水泽悄然飞往茬地。一列南去的大雁排成楔形，引得他仰起脸，不多时他又听见一声野唳，看见极高的天上一行天鹅。
+午后，路途横穿更为开阔的乡野。这片地方仲冬熟悉得如同自己的掌纹，他认准一道山梁或一株树顶作目标，却从不曾被溪流、栅栏或人家拦住。空气愈见凛冽，云在东方成堆积聚，高树的梢头有风呜咽。仿佛在宫廷与城市间久客之后，阿拉斯泰尔被送回了他少年那个洁净的世界。他留意到丘鹬在蕨丛与秃枝间翻飞，绿头鸭从水泽悄然飞往茬地。一列南去的大雁排成楔形，引得他仰起脸，不多时他又听见一声野唳，看见极高的天上一行天鹅。他的体力依然充沛，却不再为此沾沾自喜，而是愿意静心观察与沉思。
 
 一条大路切开森林，两人躲在一丛黄杨后面，看一队骑手叮叮当当地顺路而下。都是些乡野汉子，大半骑术蹩脚，胯下什么牲口都有；队首是个齐整些的青年，鞍上挂着崭新的枪套，套里露出古旧手枪的枪柄。
 
@@ -3862,7 +3862,7 @@ He rang the bell violently and, when the landlord was fetched, entered upon a le
 
 「那就白兰地吧。」
 
-「不，先生，」他肃然道。「白兰地之于非英雄之辈——我自认便是此辈——太快也太必然地生出醉意。醉态我是不爱的，因为我是惯于自省的人，我醉时心里明白，而那份明白是痛苦的。旁人醉了还是醒着，自己并不知道。我认得一个人，一位非常可敬的书商，他醉得那样恒常而均匀，连至交也看不出他何时光醒些、何时更醉些。再者，我们亲爱的小姐说不定要召我们去打几局牌，或是同她用茶。」
+「不，先生，」他肃然道。「白兰地之于非英雄之辈——我自认便是此辈——太快也太必然地生出醉意。醉态我是不爱的，因为我是惯于自省的人，我醉时心里明白，而那份明白是痛苦的。旁人醉了还是醒着，自己并不知道。我认得一个人，一位非常可敬的书商，他醉得那样恒常而均匀，连至交也看不出他何时清醒些、何时更醉些。再者，我们亲爱的小姐说不定要召我们去打几局牌，或是同她用茶。」
 
 ===Original===
 Eventually he ordered a bottle of port, one of old madeira and one of brown sherry, that he might try all three before deciding by which he should abide. Presently Edom was summoned, and on his heels came dinner. It proved to be an excellent meal to which Mr. Johnson applied himself with a serious resolution. There was thick hare soup, with all the woods and pastures in its fragrance, and a big dressed pike, caught that morning in the inn stew-pond. This the two Scots did not touch, but Mr. Johnson ate of it largely, using his fingers, because, as he said, he was shortsighted and afraid of bones. Then came roast hill mutton, which he highly commended. “Yesterday,” he declared, “we also dined upon mutton﻿—mutton ill-fed, ill-killed, ill-kept and ill-dressed. This is as nutty as venison.” But he reserved his highest commendations for a veal pie, made with plums, which he averred was his favourite delicacy. With the cheese and wheaten cakes which followed he sampled the three bottles and decided for the port. Alastair and Edom were by comparison spare eaters, and had watched with admiration the gallant trencher-work of their companion. For liquor they drank a light rum punch of Alastair’s compounding, while Mr. Johnson consumed, in addition to divers glasses of sherry and Madeira, two bottles of rich dark port, dropping a lump of sugar into each glass and stirring it with the butt of a fork.
@@ -4136,8 +4136,6 @@ It seemed that he had touched her. Her eyes were misty and with a child’s gest
 
 ===Chinese===
 「阿门，我亲爱的夫人。」约翰逊说。阿拉斯泰尔则凭一阵突来的冲动，捉起她的手，送到唇边。
-
----
 ===Original===
 The next morning dawned as silent as midnight. The wind had died, the snowfall had ceased, and the world lay choked, six-foot drifts in the road, twenty foot in the dells, and, with it all, patches of hilltop as bare as a man’s hand. The shepherds were out with the first light digging sheep from the wreaths, and the cows after milking never left the byres. No traveller appeared on the road, for a coach was a manifest impossibility, and a horse little better. Alastair and Johnson breakfasted at leisure, and presently the elder of the Weston servants brought word of the condition of the highway. This was borne by Mrs. Peckover to her mistress, who summoned Mr. Johnson to her to discuss the situation. The landlord was unhopeful. Unless he could put six horses to it the coach would not get to Brightwell, though a squad of men went ahead to clear the drifts. The extra four horses he could not provide since his wagons were all at Marlock and the two riding horses were useless for coach work. The best plan would be to send to Brightwell for the requisite horses, and this should be done later in the day, if no further snow fell. The lady pouted, but settled herself comfortably at cartes with her maid.
 
@@ -4179,7 +4177,7 @@ She was tall as a grenadier and beaked like a falcon, and to defend her against 
 
 他把狗赶开，心里倒有几分感激它们这番热闹的凶恶；这时出现了一个老人，一身黑衣，像是个管家。他生着一张瘦削乖戾的脸，眼睛斜视得厉害，教人猜不出他目光落向何方。他一言不发地收下信，消失了。过了好长一段工夫他才回来，引阿拉斯泰尔穿过迷宫般的走廊，直到一座高大的旧式镶板厅堂——菱格纹章窗透不进光亮，一小堆湿柴几乎烘不出暖气。他在那里第二次被单独留下，得空打量那巨大而积尘的拱顶，以及墙上黑得像沼泽橡木的鹿角与兽角。然后，蓦地，一个女人立在他面前。
 
-她高得像名掷弹兵，生着鹰隼似的钩喙；为抵御清晨的寒冷，她穿一件貌似军装的外衣，裹一顶头巾式帽。
+她高得像名掷弹兵，生着鹰隼似的钩喙；为抵御清晨的寒冷，她穿一件貌似军装的外衣，裹一顶头巾式帽。她的嗓音出奇地低沉而洪亮。
 
 「你是睡鹿客栈来的信差？诺里斯夫人被风雪困在那儿了——因为这场雪——要借马匹？那条路你自己走过。六匹马能把马车拉过来么？」
 
@@ -4256,7 +4254,7 @@ He got rid of his soaked clothes and assumed his old habit﻿—chocolate coat a
 ===Chinese===
 「他在哪儿用饭？」阿拉斯泰尔问。
 
-「在棕室（the Brown Room），就是内人先前住的那一间。」
+「在棕室（the Brown Room），就是夫人先前住的那一间。」
 
 「他到的时候，劳驾替我捎句话。就说：一周之前有幸为他效过一回劳的人正在店中，若蒙他示下时辰，此人必当亲来拜候，引为荣宠。话说明白了么？这就给我打些热水来，我须得梳洗。」
 
@@ -4460,7 +4458,7 @@ Sir John Norreys was the man’s tool, and the news from the West passed through
 
 ===Chinese===
 
-早在回到自己的阁楼之前，阿拉斯泰尔心头的悸沉便已消失，代之而起的是一股怒火的燥热。他点起一支蜡烛——黑暗叫他烦躁——坐在床沿，一张脸红得像被人掴打过似的。他觉出太阳穴突突直跳，喉咙后头一阵火辣辣的干渴。此刻，大业凶险的种种思虑，尽数被对一个好贼的天然怒火吞没了。
+早在回到自己的阁楼之前，阿拉斯泰尔心头的悸沉便已消失，代之而起的是一股怒火的燥热。他点起一支蜡烛——黑暗叫他烦躁——坐在床沿，一张脸红得像被人掴打过似的。他觉出太阳穴突突直跳，喉咙后头一阵火辣辣的干渴。此刻，大业凶险的种种思虑，尽数被对一个奸贼的天然怒火吞没了。
 
 他真是个瞎了眼的傻瓜！这趟狼狈不堪的奥德赛（Odyssey），如今每一步都清清楚楚、苦涩刺目。在科恩伯里时，基德便已在勋爵心里播下了稗子——却不是同基蒂公爵夫人合谋，这一点他敢断言——他不信那位鲜活爽利的夫人，纵然是个辉格党，肯与他那桩奸恶的营生为伍。从路旁客栈的初遇起，这人便一路盯着他；说不定那场相遇，本就是事先安排好的。弗兰伯里的那一出，西克尼斯乡绅审理室里指认他的扮戏戏子，那纸消息灵通的拘票，吉普赛本和他的背叛——桩桩件件，都是拉默缪尔那个狡黠领主的手笔。奥格尔索普将军要用他的效力，却不容他领功受赏；可还有些人没这般讲究，而无论如何，这效力对王子殿下的大业都是死路一条。……又一份格罗夫纳式的家业，眼看就要攒成了！不，上帝在上，只要阿拉斯泰尔·麦克莱恩还有六个月好活，这事就成不了！
 
@@ -4847,7 +4845,7 @@ The young man’s brain had been slow to grasp the fate prepared for him, but th
 ===Chinese===
 「那是普天之下最深的落水洞，」他说，「约翰就像一条鳞甲森然的巨蟒，盘踞在洞底。进去的东西没有出来的——顶多顺着埃尔丁吉尔（Eldingill）漂出去几缕布条、几粒纽扣，还得是许久之后。您的床铺给您备好了，爷，替您掖被窝是本的本分。哦，本是个好心肠的妈妈。」
 
-年轻人的脑子迟迟才领悟为他备下的命运，可伴着末几句话的那种癫狂睨视，把那命运照得丑恶分明，同时也射进一线最微弱的希望。这人分明是个疯子——是疯子，便无从测算。
+年轻人的脑子迟迟才领悟为他备下的命运，可伴着末几句话的那种癫狂睨视，把那命运照得丑恶分明，同时也射进一线最微弱的希望。这人分明是个疯子——是疯子，便无从测算。阿拉斯泰尔强自定下心神，稳住了嗓音。
 
 「晚饭怎么说？」他问。「在好客的人家，晚饭总在就寝之前。」
 
@@ -5414,8 +5412,6 @@ She nodded. “I will come masked,” said she, “and I do swear that I will no
 「夫人倒忘了，自己原是辉格党，」阿拉斯泰尔笑道。
 
 「我什么都忘了，只记得自己约下了一个快活的夜晚，」她嚷道。
-
----
 ===Original===
 When Alastair returned to his attic he found the Spainneach.
 
@@ -5428,7 +5424,7 @@ When Alastair returned to his attic he found the Spainneach.
 ===Chinese===
 阿拉斯泰尔回到阁楼，见西班牙人已在屋里。
 
-「您那位基德快进港了，」他说。「我得了信儿，他在布莱克利（Blakeley）过的夜，一早又在小莱宁（Little Laning）用了饭。不出两个钟头，他就到布莱特韦尔了。」
+「您那位基德快进港了，」他说。「我得了信儿，他在布莱克利（Blakeley）过的夜，早早又在小莱宁（Little Laning）用了正餐。不出两个钟头，他就到布莱特韦尔了。」
 
 「篦鹭会呢？」
 
@@ -5638,7 +5634,7 @@ The man, stepping lightly, led the way up a broad shallow staircase, to a room o
 
 “基德先生正在房里，一面洗去旅途的尘污，一面快活地哼着小曲。我信不过这里的仆人，桑迪爵士，已把他们换成我们自己的人。您要问那些仆人哪儿去了？关在各处角落里，吓得服服帖帖。我还发现了基德先生的旅行袋，看管它的人可有些古怪。请随我来看。”
 
-那人脚步轻悄地在前面引路，登上一道宽而坡缓的楼梯，来到一个房间门口，无声无息地推开了门。楼下那殷勤的暖意并未渗入这间冷屋，屋里的空气如坟墓一般。桌上一只鞍囊，里面的文书倾撒在外，两张灰扑扑的老妇人正俯在其上——正是阿拉斯泰尔前番来时见过的那两个。她们抚弄着那些文书，像守财奴摩挲钞票；一个精瘦，长着鹰钩鼻，另一个虚胖得发肿。
+那人脚步轻悄地在前面引路，登上一道宽而坡缓的楼梯，来到一个房间门口，无声无息地推开了门。楼下那殷勤的暖意并未渗入这间冷屋，屋里的空气如坟墓一般。桌上一只鞍囊，里面的文书倾撒在外，两个灰扑扑的老妇人正俯在其上——正是阿拉斯泰尔前番来时见过的那两个。她们抚弄着那些文书，像守财奴摩挲钞票；一个精瘦，长着鹰钩鼻，另一个虚胖得发肿。
 
 ===Original===
 
@@ -5846,7 +5842,7 @@ The servants had moved to the back of the room, and stood in the shadow like gua
 
 仆人们已退到屋子后部，立在暗影里，像一队肃立的卫兵。说来也怪，这地方竟俨然借来了一座公堂的形制——基德坐在长桌一端，卫兵立于身后，约翰逊先生像个治安官的书记官，摊手摊脚坐在夫人的椅子旁边。
 
-“夫人，此人名叫尼古拉斯·基德，”阿拉斯泰尔说，“默斯人格雷豪斯的领主，昆斯伯里公爵大人的首要代理人，同时又是一位鼎鼎大名的雅各布党、王子殿下枢密会议的一员。”
+“夫人，此人名叫尼古拉斯·基德，”阿拉斯泰尔说，“默斯地区格雷豪斯的领主，昆斯伯里公爵大人的首要代理人，同时又是一位鼎鼎大名的雅各布党、王子殿下枢密会议的一员。”
 
 ===Original===
 
@@ -6132,7 +6128,7 @@ Edom halted at the door. “I thank ye, sir, for your guidwill. But I was born a
 
 “我这就去把另一只行囊收拾好，老爷。”他用一个好仆人庄重的口吻对基德说，“您那匹马赶起长路来，气力不算顶好。不过我比您骑得轻，您就骑我这匹吧。”
 
-“你难道不打算继续伺候他了？”阿拉斯泰尔惊呼道，“听着，伙计，你救过我的命，你的前程交给我来照管。”
+“你该不会还打算继续伺候他吧？”阿拉斯泰尔惊呼道，“听着，伙计，你救过我的命，你的前程交给我来照管。”
 
 以东在门口站住。“多谢您的好意，先生。可我生在格雷豪斯，我父亲，还有我父亲的父亲，都是伺候这一家的。政治这点儿小事，还拆散不了一个基德和一个洛里，叫他们各奔东西。”
 
@@ -6532,8 +6528,6 @@ He hurried from the room without looking back. He had made a decision which he f
 ===Chinese===
 他匆匆走出房去，没有回头。他已做了一个决定；那决定在他觉来，恰似四面上涨的洪水中一块干地——因为他灵魂的每一隅，正涌集起一股股幽暗而深不可测的潮水。
 
----
-
 ===Original===
 As he mounted, the Spainneach spoke: “He has gone by Milford and the Ernshawbank. Likely he will sleep an hour or two at the Pegtop. You might find him there if you haste.”
 
@@ -6697,7 +6691,7 @@ He forced his mind to reconstruct the three occasions when she had faced him﻿�
 ===Chinese===
 他悚然一惊，认出这只匣子不是别的，正是约翰·诺里斯爵士。
 
-他可以把匣子砸碎，救出那颗心；可在这粉碎之中，那件珍宝又如何自处呢？她那双眼睛带着无限的委曲顺从，浮现在他眼前。约翰逊是对的吗？她当真属于那种女人——一生只付出一次，一旦付出便倾其所有、至死不渝？若果真如此，他此行便不是救苦，而是杀伐。他的剑斩不断青春与天真的锁链，只会刺穿它们的心。
+他可以把匣子砸碎，救出那颗心；可在这粉碎之中，那件珍宝又如何自处呢？她那双眼睛带着无限的倾心归顺，浮现在他眼前。约翰逊是对的吗？她当真属于那种女人——一生只付出一次，一旦付出便倾其所有、至死不渝？若果真如此，他此行便不是救苦，而是杀伐。他的剑斩不断青春与天真的锁链，只会刺穿它们的心。
 
 他强使自己的心思，一寸寸重造她与他相对的三次光景——不为赏心悦目，而是要安抚一重新生的忧惧。他看见她在弗兰伯里，一个为热忱与胆气所燃的姑娘，像孩童一样不分男女，却总在她那甜美的、跌跌撞撞的话语里，念着她亲爱的约翰爵士。他看见她在睡鹿客栈的棕室里，一位温存的追忆的缪斯，却对羞辱威严凛然——她那纤秀的风致也许易折，却决不肯弯。最后他看见她在布莱特韦尔的大床上支起身来，一条胳膊搂着基蒂公爵夫人的脖颈，另一条朝他伸来，带着那种属于女人的恳求——正是这恳求，把他从德比、从职责的道路上挽住了。
 
@@ -7360,7 +7354,7 @@ For a little the two left behind sat in silence. Then Johnson spoke:
 
 「我那位亲爱的小姐，此刻该已过了特伦特河。我料想，她坐在公爵夫人的马车里，路上的一切凶险都伤她不着。」说罢他拿起拨火棍，拨了拨柴火。「清澈的眼睛，于人是一宗体面的财产，却无补于幸福。我祈求上帝，让我那心肝孩子的眼睛，直到漫长一生的尽头，都幸福地蒙着。」
 
-## XIX Ramoth-Gilead / 十九、基列的拉末（Ramoth-Gilead）
+## XIX Ramoth-Gilead / 十九、基列的拉末
 
 ===Original===
 
@@ -7444,7 +7438,7 @@ This time Alastair did not forbear to smile.
 
 ===Chinese===
 
-“路上同行，两个人总比一个人强，”他说，“何况两个都带了兵器。先生，我有一件关乎名誉的事要请教于你。我告诉过你，我出身清白，虽不算高贵，受的却是绅士的教育。我深信，若非一桩变故，任何绅士与我交锋、或与并肩拔剑，都无须有所踌躇。这桩变故是——我有理由相信，我有一位亲眷是受绞刑而死的，所犯何罪我却不知，因为那人从此杳无音讯，他的结局不过是市井闲谈的资料。然而我必须从最坏处着想。请告诉我，先生，依你之见，这层不幸的干连，是否就剥夺了我作为绅士佩剑的权利？”
+“路上同行，两个人总比一个人强，”他说，“何况两个都带了兵器。先生，我有一件关乎名誉的事要请教于你。我告诉过你，我出身清白，虽不算高贵，受的却是绅士的教育。我深信，若非一桩变故，任何绅士与我交锋、或与我并肩拔剑，都无须有所踌躇。这桩变故是——我有理由相信，我有一位亲眷是受绞刑而死的，所犯何罪我却不知，因为那人从此杳无音讯，他的结局不过是市井闲谈的资料。然而我必须从最坏处着想。请告诉我，先生，依你之见，这层不幸的干连，是否就剥夺了我作为绅士佩剑的权利？”
 
 这一回，阿拉斯泰尔忍不住笑了。
 
@@ -7464,7 +7458,7 @@ Johnson’s face was as serious as a judge’s, and his dull eyes had kindled wi
 
 约翰逊的脸肃穆得像一位法官，平日黯淡的眼睛里燃起一种近乎羞怯的热忱。年轻人只觉一股挚爱之潮为这个粗陋的十字军武士涌起，汹涌得他不得不强按自己的心意，来斟酌进言。
 
-“这万万使不得，我亲爱的先生，”他喊道，“我敬你，我爱你，可我不能容许一场无谓的牺牲。倘若英格兰为我们王子起兵，你的相助我们求之不得；可如今战事将在苏格兰，我告诉你，那希望之渺茫，好比一只红隼对一群渡鸦的战斗。我投身其中，因为那是我的本分与职守；我自幼习战，那是我的家族我的种族的公案。对你来说却全然不是这些。你到了那场异邦的争斗里，只是一个外人。……不，先生，你务必听我讲道理。你是个学者，你的前程要在另一个全然不同的世界里建立。天知道我何等欢迎你作伴，我敬重你的勇气，爱你这颗诚实的心，可我不能眼看你骑马奔向注定的毁灭。你的护送我欣然领受，但你须在基列的拉末（Ramoth-Gilead，《列王纪上》中的避难之城）之前止步。”
+“这万万使不得，我亲爱的先生，”他喊道，“我敬你，我爱你，可我不能容许一场无谓的牺牲。倘若英格兰为我们王子起兵，你的相助我们求之不得；可如今战事将在苏格兰，我告诉你，那希望之渺茫，好比一只红隼对一群渡鸦的战斗。我投身其中，因为那是我的本分与职守；我自幼习战，那是我的家族我的种族的公案。对你来说却全然不是这些。你到了那场异邦的争斗里，只是一个外人。……不，先生，你务必听我讲道理。你是个学者，你的前程要在另一个全然不同的世界里建立。天知道我何等欢迎你作伴，我敬重你的勇气，爱你这颗诚实的心，可我不能眼看你骑马奔向注定的毁灭。你的护送我欣然领受，但你须在基列的拉末之前止步。”
 
 ===Original===
 
@@ -7548,7 +7542,7 @@ Thereafter to both men the journey was a nightmare. In Manchester, where they sl
 
 可他神气里全无兴致。那一整天行在浅谷之间，他几乎不说话，还不时发出可怜的呻吟。天气是雾，是斜扑的雨，旅人眼中所见，差不多不出路上的泥潭和路旁沟墙湿漉漉发亮的石头。入夜他们已上到山里，洼地和沟墙背面积着雪，宿在一座铁匠铺的破窝棚里，睡的是蕨草铺的床。铁匠是个胡子一星期没刮、眼圈通红的家伙，说了些地方上的消息。据他所闻，苏格兰人前一夜已过麦克斯菲尔德，本地乡绅们出资备马组建的民团，一整天都在荒原上巡弋，搜捕那些不穿马裤的掉队散兵。他似乎并不疑心这两位郁郁寡欢的客人，他们自称有贸易上的急务，要赶去曼彻斯特。
 
-此后在两人眼里，这趟旅程成了一场噩梦。在曼彻斯特歇宿一夜，只见暴民焚着查理的画像，打着嗝儿高呼“乔治宽宏大量”——正是几个星期前还佩着白色饰结、举杯咒汉诺威遭天谴的那群暴民。他们看见几个从大军尾巴上揪下来的可怜高地人，落在城防队手里；集市棚子里一个卖艺的，把自己装扮成一条滑稽仿制的苏格兰短裙，对着尖叫的人群唱着下流小调。他们还听闻政府军已紧咬踪迹：韦德正从东面山道切入，坎伯兰从南面兼程赶来，布兰德团和科巴姆团已到城北，骑马的自耕农义勇队守着津渡桥梁，座座山头烽火齐燃，要唤起全境。
+此后在两人眼里，这趟旅程成了一场噩梦。在曼彻斯特歇宿一夜，只见暴民焚着查理的画像，打着嗝儿高呼“乔治宽宏大量”——正是几个星期前还佩着白色饰结、举杯咒汉诺威遭天谴的那群暴民。他们看见几个从大军尾巴上揪下来的可怜高地人，落在城防队手里；集市棚子里一个卖艺的，穿戴着一身滑稽仿制的苏格兰短裙行头，对着尖叫的人群唱着下流小调。他们还听闻政府军已紧咬踪迹：韦德正从东面山道切入，坎伯兰从南面兼程赶来，布兰德团和科巴姆团已到城北，骑马的自耕农义勇队守着津渡桥梁，座座山头烽火齐燃，要唤起全境。
 
 ===Original===
 
@@ -7701,13 +7695,11 @@ Johnson turned to Alastair and put a hand on his shoulder.
 
 “非也，先生，”约翰逊喊道，“你待我们以诚，我也须待你以诚。我的愿望正是去投王子殿下，在我朋友身旁作战。”
 
-奥格尔索普打量着这个古怪的人物，他那件褐色旧外衣的衣裾底下，露出半截剑鞘。“看来，”他说，“你已经奉行了圣书的训诫：‘没有刀的，要卖衣服买刀。’可是，先生，这使不得。我不想在必要之前拆散一对朋友，但你要向我立下假释，担保不踏入苏格兰，否则我便只好扣押你，解送曼彻斯特。”
+奥格尔索普打量着这个古怪的人物，他那件褐色旧外衣的衣裾底下，露出半截剑鞘。“看来，”他说，“你已经奉行了圣书的训诫：‘没有刀的，要卖衣服买刀。’可是，先生，这使不得。我不想在必要之前拆散一对朋友，但你要向我立下誓言，担保不踏入苏格兰，否则我便只好扣押你，解送曼彻斯特。”
 
 约翰逊转向阿拉斯泰尔，把一只手搭上他的肩头。
 
 “看来天意站在你那边，我的朋友，出手来拆散我们了。那是你的主张，从来不是我的。……那么，就这样吧。”他走到窗前，似乎正同他那条晦暗的领巾过不去。
-
----
 
 ===Original===
 
@@ -7791,7 +7783,7 @@ With the farewell on the Cumberland moor Alastair Maclean is lost to us in the m
 > “I have been at some pains to collect from my friends in Oxford news of my lady N﻿—﻿—. You will rejoice to hear that she does well. Her husband, who has now a better name in the shire, is an ensample of marital decorum and treats her kindly, and she has been lately blessed with a male child. That, I am confident, is the tidings which you desire to hear, for your affection for that lady has long been purged of any taint of selfishness, and you can rejoice in her welfare as in that of a sister. But I do not forget that you have buried your heart in that monument to domestic felicity. Our Master did not place us in this world to win even honest happiness, but to shape and purify our immortal souls, and sorrow must be the companion of the noblest endeavour. Like the shepherd in Virgil you grew at last acquainted with Love, and found him a native of the rocks.﻿ ﻿…”
 
 ===Chinese===
-> 「……托你的族人捎去那笔款项的下半数——上次会面时你借与我的那一笔；因为我想，你同如今流寓法国的许多贵同族人与同党一样，手头想必有些拮据。我敢向你担保，这笔款子我是还得起的：我已与书商们谈妥一桩有利可图的安排，出版一部英语辞典，且已预收了一笔可观的款项。……
+> 「……托你的族人捎去那笔款项的下半数——上次会面时你借与我的那一笔；因为我想，你同如今流寓法国的许多同族与同党一样，手头想必有些拮据。我敢向你担保，这笔款子我是还得起的：我已与书商们谈妥一桩有利可图的安排，出版一部英语辞典，且已预收了一笔可观的款项。……
 > 「亲爱的先生，我愿向你坦白：每每闲暇之时、清幽之地，我的记忆便重历我们那段短短的奥德赛之旅，恐惧、希望与舍弃的哀愁又再度使我动容。你说，从我这里你得到了几分哲学——你的厚意我欣然领受；而我必须回答：从你那里，我学得了安度此生的重大功课。你教会我，一个人尽可以快活，同时又最是坚毅；一个基督徒的坚忍，并不逊于古代的斯多噶哲人。我们共同阅历的种种，存留在我的心间，在我心冷时予它温暖，在晦暗的时节恢复我对同胞的信任。那结局，倘若还需要证明，正是人类愿望之虚妄的明证；然而悲哀并不意味着失败，我对它的记忆将永不消褪，直到死亡的时辰、审判的日子。……
 > 「我曾颇费周章，从牛津的友人处搜集 N——夫人的消息。你听了必定欢喜：她一切都好。她的丈夫如今在郡中名声较佳，堪称婚姻美德的典范，待她温存；她近来又喜获一子。我确信，这正是你渴望听到的音讯，因为你对那位夫人的深情久已涤净一切自私的痕迹，你能为她的安康欢喜，如同为一位姊妹一般。但我未曾忘记，你已把心埋进了那座家室幸福的纪念碑。我们的主安置我们于这个世上，原不是为了赢取哪怕无愧于心的幸福，而是为了砥砺、净化我们不朽的灵魂；悲哀，必是最高贵的奋斗的同伴。你终于像维吉尔笔下的牧人那样认识了爱神，发现他原是顽岩间土生之物。……”
 

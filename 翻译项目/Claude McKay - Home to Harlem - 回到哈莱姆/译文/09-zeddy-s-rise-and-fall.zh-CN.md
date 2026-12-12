@@ -13,6 +13,7 @@ Zeddy was scarce in Harlem. And Strawberry Lips was also scarce. It was fully a 
 
 “Well, what’s it done git you, then?”
 ===Chinese===
+
 泽迪在哈莱姆难得露面了。「草莓唇」（Strawberry Lips）也难得露面了。默特尔大道（Myrtle Avenue）那场杜松子酒宴过去足足一个礼拜，杰克才又见着泽迪。两人在「老杜克」酒馆门前的人行道上碰了头。
 
 「哎，我说，拿哈莱姆黑鬼们甜甜的名号起誓，兄弟，这些天你把自个儿藏哪儿去啦？」
@@ -21,9 +22,10 @@ Zeddy was scarce in Harlem. And Strawberry Lips was also scarce. It was fully a 
 
 「想？我可是结结实实想过，准是尼杰·格里德利（Nije Gridley）把你给收拾了。」
 
-「兄弟，你咋会这么想？只要我脑袋顶上还挂得住这弯黑月亮，尼杰·格里德利那家伙论切牌还是摸牌，都占不去泽迪·普拉默半点儿便宜。」
+「兄弟，你咋会这么想？只要老子这屁股还坐得住，尼杰·格里德利那家伙论动刀还是拔家伙，都占不去泽迪·普拉默半点儿便宜。」
 
 「那它到底把你咋着啦？」
+
 ===Original===
 “Myrtle Avenue.”
 
@@ -61,7 +63,8 @@ Zeddy was scarce in Harlem. And Strawberry Lips was also scarce. It was fully a 
 
 “It’s all right, believe me, boh,” he informed Jake. “Susy ain’t nothing to look at like you’ fair-brown queen, but she’s tur’bly sweet loving. You know when a ma-ma ain’t the goods in looks and figure, she’s got to make up foh it some. And that Susy does. And she treats me right. Gimme all I wants to drink and brings home the goodest poke chops and fried chicken foh me to put away under mah shirt… Youse got to come and feed with us all one o’ these heah evenings.”
 ===Chinese===
-「一点儿不错；那家伙如今是我的人儿啦。就在你把我撂在那儿的那个早晨——灌饱了杜松子的早晨——过后那个宿醉得妙不可言的下午，我把心里话跟她挑明了。打那以后我就一直待在那儿。」
+
+「一点儿不错；那家伙如今是我的人儿啦。就在你把我撂在那儿的那个早晨——灌饱了杜松子的早晨——过后那个宿醉得妙不可言的下午，我像快件托运一样把自己整个人都搬了过去。打那以后我就一直待在那儿。」
 
 「那好，兄弟，我得祝你走运喽，虽说你捂得这么严实。」
 
@@ -72,6 +75,7 @@ Zeddy was scarce in Harlem. And Strawberry Lips was also scarce. It was fully a 
 「可里头的甜货色少不了。」泽迪淫邪地一笑，舌头把肥厚的嘴唇舔了一圈。
 
 「错不了，信我，兄弟，」他对杰克说。「苏西是不像你那位标致的棕皮女王那么经看，可她那份甜情蜜意，实在得很。你知道，一个娘儿们模样身段要是不顶事，总得想法子找补些回来。苏西就找补上了。她待我又好。我想喝什么就给我什么，还买了顶好的猪排、炸鸡回家，让我往衬衫底下塞个饱……这几个晚上里，你一定得来跟我们搭伙吃一顿。」
+
 ===Original===
 It was a party of five when Jake went again to Myrtle Avenue for the magnificent free-love feast that Susy had prepared. It was Susy’s free Sunday. Miss Curdy and Strawberry Lips were also celebrating. Susy had concocted a pitcherful of knockout gin cocktails. And such food! Susy could cook. Perhaps it was her splendid style that made her sink all her wages in gin and sweetmen. For she belonged to the ancient aristocracy of black cooks, and knew that she was always sure of a good place, so long as the palates of rich Southerners retained their discriminating taste.
 
@@ -81,13 +85,15 @@ She may be fat and ugly as a turkey, thought Jake, but her eats am sure beautifu
 
 “Heah! Pass me you’ plate,” Susy gave Jake a leg. Zeddy held out his plate again and got a wing. Strawberry Lips received a bit of breast.…
 ===Chinese===
-杰克再去默特尔大道，来赴苏西备下的那桌盛大的自由恋爱筵席时，一共是五个人。那天正是苏西礼拜天歇工的日子。柯迪小姐（Miss Curdy）和草莓唇也来同庆。苏西调制了一大壶上头杜松子鸡尾酒。还有那吃食！苏西真会做菜。也许正因为她这一身好手艺，才让她把工钱统统沉进杜松子酒和小白脸里去。因为她出身黑人厨娘的古老贵族世家，心里有数：只要南方阔佬们那条刁钻的舌头还在挑剔一天，好差事就总有她的份。
+
+杰克再去默特尔大道，来赴苏西备下的那桌盛大的自由恋爱筵席时，一共是五个人。那天正是苏西礼拜天歇工的日子。柯迪小姐（Miss Curdy）和「草莓唇」也来同庆。苏西调制了一大壶上头杜松子鸡尾酒。还有那吃食！苏西真会做菜。也许正因为她这一身好手艺，才让她把工钱统统沉进杜松子酒和小白脸里去。因为她出身黑人厨娘的古老贵族世家，心里有数：只要南方阔佬们那条刁钻的舌头还在挑剔一天，好差事就总有她的份。
 
 奶油番茄汤。鸡杂烩。南方炸鸡。蜜汁红薯。炖玉米。冰柜里还候着朗姆酒味的什锦水果沙拉。……苏西那张亮闪闪的脸上滚着星星点点，看她对自己这门手艺得意成什么样。
 
 她兴许胖得丑得像只火鸡，杰克心想，可她这吃食是真真儿的漂亮。
 
-「喏！把你盘子递过来，」苏西给了杰克一只鸡腿。泽迪又把盘子递上去，得了一只翅膀。草莓唇分到一小块鸡脯。……
+「喏！把你盘子递过来，」苏西给了杰克一只鸡腿。泽迪又把盘子递上去，得了一只翅膀。「草莓唇」分到一小块鸡脯。……
+
 ===Original===
 “No more chicken for me, Susy,” Miss Curdy mumbled, “but I *will* have another helping of that there stewed corn. I don’t know what ingredients yo-all puts in it, but, Lawdy! I never tasted anything near so good.”
 
@@ -129,13 +135,15 @@ Susy stood broad and aggressive against the window overlooking Myrtle Avenue.
 
 “Ise got to go scares them up to bring them heah,” said Zeddy.
 ===Chinese===
+
 苏西宽宽地堵在那扇俯望默特尔大道的窗户跟前，气势汹汹。
 
 「哈莱姆没什么不好，」泽迪说。「我又不打算去夜场、地下酒吧里瞎晃。我就是跟杰克过去瞧瞧几个哥儿们。」
 
-「少拿哥儿们那套搪塞！」苏西嚷道。「为了我这几个男人，我跟娘们儿们撕破脸的架吵得够够的了。我可不许什么哈莱姆的哥儿们把我的男人从我身边勾走。哥儿们那一套，对那些不懂事的婆娘们来说，倒真是顶体面的借口。我总听东家跟太太说：『亲爱的，我出去一小会儿，跟哥儿几个聚聚。』——凡是他想偷一晚上的闲，都拿这话搪塞。宝贝儿，我又不是昨天才生的。你要真想跟哥儿们小来一局扑克，就把他们带到我这儿来。我一丁点儿意见都没有，上好的戈登干杜松子酒（Gordon Dry）管够，人人有份。」
+「少拿哥儿们那套搪塞！」苏西嚷道。「为了我这几个男人，我跟娘们儿们撕破脸的架吵得够够的了。我可不许什么哈莱姆的哥儿们把我的男人从我身边勾走。哥儿们那一套，对那些不懂事的婆娘们来说，倒真是顶体面的借口。我总听东家跟太太说：『亲爱的，我出去一小会儿，跟哥儿几个聚聚。』——凡是他想偷一晚上的闲，都拿这话搪塞。宝贝儿，我又不是昨天才生的。你要真想跟哥儿们小来一局扑克，就把他们带到我这儿来。我一丁点儿意见都没有，上好的戈登干金酒（Gordon Dry）管够，人人有份。」
 
 「那我总得先去把他们惊动起来，才能带到你这儿呀，」泽迪说。
+
 ===Original===
 “But not tonight or no night,” declared Susy. “You kain do that in the daytime, foh you ain’t got nothing to do.”
 
@@ -217,13 +225,15 @@ So, in a few pointed phrases, Susy let Zeddy understand precisely what she would
 
 The Saturday-night gin parties went on as usual. The brown and high-brown boys came and swilled. Miss Curdy was a constant visitor, frequently toting Strawberry Lips along. About her general way of handling things Susy brooked no criticism from Zeddy. She had bargained with him in the interest of necessity and of rivalry and she paid and paid fully, but grimly. She was proud to have a man to boss about in an intimate, casual way.
 ===Chinese===
+
 「嚯，大姐，你这话说得可够冲。咋不等瞧见了真凭实据，再开牙嚼舌头？」
 
 「我这是赶早把实底儿交给你，好叫我看不住你的时候，你自己看住自个儿。我管吃管住养个黑男人，可不是放他去给别的黑鬼娘们儿当爹地的。」
 
 就这么几句带尖儿带刺的话，苏西叫泽迪明明白白知道了她的章程。泽迪被供养得妥妥帖帖，俨然他那一类里的王子。吃食……和床笫，他都挑不出半个字。苏西母系家长派头十足，朝他眼波一转，或是含情，或是嗔怪，全看当下的情势。
 
-礼拜六晚上的杜松子酒会照旧开场。棕皮的、上等棕皮的哥儿们来了就海灌。柯迪小姐是雷打不动的常客，动不动还捎上草莓唇。苏西当家理信用的大章程，泽迪说半个不字也不行。出于不得已，也出于争风头的需要，她跟泽迪做过交易；她付账，付得分文不短，却付得铁面无情。身边有个男人，可以亲亲热热、随随便便地由她使唤，这是她的骄傲。
+礼拜六晚上的杜松子酒会照旧开场。棕皮的、上等棕皮的哥儿们来了就海灌。柯迪小姐是雷打不动的常客，动不动还捎上「草莓唇」。苏西当家理信用的大章程，泽迪说半个不字也不行。出于不得已，也出于争风头的需要，她跟泽迪做过交易；她付账，付得分文不短，却付得铁面无情。身边有个男人，可以亲亲热热、随随便便地由她使唤，这是她的骄傲。
+
 ===Original===
 “Git out another bottle of gin, Zeddy.…”
 
@@ -233,13 +243,15 @@ The Saturday-night gin parties went on as usual. The brown and high-brown boys c
 
 To have an aggressive type like Zeddy at her beck and call considerably increased Susy’s prestige and clucking pride. She noticed, with carefully-concealed delight, that the interest of the yellow gin-swillers was piqued. She became flirtatious and coy by turns. And she was rewarded by fresh attentions. Even Miss Curdy was now meeting with new adventures, and she was prompted to expatiate upon men and love to Susy.
 ===Chinese===
+
 「再开一瓶杜松子酒来，泽迪。……」
 
 「把那包苏打饼干也捎来。……」
 
-「把那张《撩心布鲁斯》（Tickling Blues）放上去，咱们个个都爱疯了的。」
+「把那张《撩人布鲁斯》（Tickling Blues）放上去，咱们个个都爱疯了的。」
 
 有泽迪这样一尊凶神招之即来、挥之即去，苏西的威望和她那老母鸡咯咯式的得意劲儿，见风就长。她留心到，那些黄皮灌酒客的兴趣被勾起来了，心里乐开了花，面上却藏得严严实实。她一会儿卖弄风情，一会儿又扭捏作态。果然换来了新的殷勤。连柯迪小姐如今也遇上了新的艳遇，于是来了兴致，跟苏西大谈男人和爱情。
+
 ===Original===
 “Men’s got a whole lot of women in their nature, I tell you. Just as women never really see a man until he’s looking good to another woman and the hussies want to steal him, it’s the same thing with men, mah dear. So soon as a woman is all sugar and candy for another man, you find a lot of them heartbreakers all trying to get next to her. Like a set of strutting game cocks all priming themselves to crow over a li’l piece o’ nothing.”
 
@@ -279,15 +291,17 @@ He had had to fight a fellow in Dixie Red’s poolroom, for calling him a “ski
 
 He was even teased by Billy Biasse or Billy, the Wolf, as he was nicknamed. Billy boasted frankly that he had no time for women. Black women, or the whole diversified world of the sex were all the same to him.
 ===Chinese===
+
 ---
 
 泽迪发觉，在哈莱姆他自己那个圈子里，他已成了半桩笑料。他过甜日子，人尽皆知。可弟兄们背地里说，他家娘子给他勒上一副狠嚼子骑着走。
 
 「他让人养着，错不了，」他们说，「养在『贪杯苏西』的裙子底下。」
 
-在「迪克西·雷德」（Dixie Red）弹子房，他跟一个家伙动过一回手，就因为那人管他叫「裙下汉」。
+在「迪克西·雷德」弹子房，他跟一个家伙动过一回手，就因为那人管他叫「裙下汉」。
 
 就连比利·比亚斯——人称「狼」比利（Billy the Wolf）——也拿他打趣。比利直言不讳地夸口：他没工夫搭理女人。黑人女人也罢，整个五花八门的粉黛世界也罢，在他眼里统统一个样。
+
 ===Original===
 “So Harlem, after the sun done set, has no fun at all foh you, eh, boh?” Billy asked Zeddy.
 
@@ -337,13 +351,15 @@ They caught the subway train for Harlem. Arrived there they gravitated to the Co
 
 Before Susy left Myrtle Avenue, Zeddy was already at the Congo with a sweet, timid, satin-faced brown just from down home, that he had found at Aunt Hattie’s and induced to go with him to the cabaret. Jake sat at Zeddy’s table. Zeddy was determined to go the limit of independence, to show the boys that he was a cocky sweetman and no skirt-man. Plenty of money. He was treating. He wore an elegant nigger-brown sports suit and patent-leather shoes with cream-light spats such as all the sweet swells love to strut in. If Zeddy had only been taller, trimmer, and well-arched he would have been one of Harlem’s dandiest sports.
 ===Chinese===
-一个礼拜六晚上，苏西的杜松子酒会办得冷清凄惨。除了柯迪小姐带着草莓唇，再没旁人来。（泽迪下午就动身去哈莱姆了。）她们自己给自己斟酒，打孔坎牌（coon-can）。快到半夜，柯迪小姐临走时随口说了一句：「这会儿去哈莱姆哪家夜场开开眼，我倒不嫌弃。」苏西立马逮住了这个主意。
+
+一个礼拜六晚上，苏西的杜松子酒会办得冷清凄惨。除了柯迪小姐带着「草莓唇」，再没旁人来。（泽迪下午就动身去哈莱姆了。）她们自己给自己斟酒，打孔坎牌（coon-can）。快到半夜，柯迪小姐临走时随口说了一句：「这会儿去哈莱姆哪家夜场开开眼，我倒不嫌弃。」苏西立马逮住了这个主意。
 
 「可不是。咱们去哈莱姆换换口味。」
 
 她们赶上开往哈莱姆的地铁。一到那儿，脚下不由自主就吸向了「刚果」。
 
 苏西还没离开默特尔大道，泽迪已经坐在「刚果」了，身边带着一个刚打老家来的甜妞儿——腼腆怕生，一张缎子面儿的棕皮脸——是他在哈蒂大婶的馆子里相中的，好说歹说才哄得她跟他一块儿来夜场。杰克坐在泽迪这一桌。泽迪打定主意，要把独立这面旗打到极限，好叫弟兄们瞧瞧：他是神气活现的小白脸，不是什么裙下汉。钱管够。他请客。他一身讲究的黑鬼棕运动装，漆皮鞋配奶油白的鞋罩，正是甜日子里的阔少们最爱穿着四处显摆的行头。可惜泽迪个子要是再高些、身板再利落些、脚背再漂亮些，他本可以挤进哈莱姆顶体面的花花公子之列。
+
 ===Original===
 His newfound brown had a glass of Virginia Dare before her; he was drinking gin. Jake, Scotch-and-soda; and Rose, who sat with them when she was not entertaining, had ordered White Rock. The night before, or rather the early morning after her job was done, she had gone on a champagne party and now she was sobering up.
 
@@ -351,11 +367,13 @@ Billy Biasse was there at a neighboring table with a longshoreman and a straw-co
 
 “Who’s the doll baby at the Wolf’s table?” Zeddy asked.
 ===Chinese===
+
 新相中的棕皮妞儿面前摆着一杯弗吉尼亚·戴尔（Virginia Dare）葡萄酒；他喝杜松子酒。杰克喝苏打兑威士忌；罗丝——不登台陪客的时候就坐他们这一桌——要了白岩（White Rock）汽水。头天夜里，说得确切些，是她活儿干完之后的那个凌晨，她跟人闹了一场香槟酒会，这会儿才慢慢醒过酒来。
 
-比利·比亚斯就在邻桌，带着一个码头装卸工，还有一个草黄脸皮的哥儿——活脱脱是「安布罗辛美人宫」（Ambrozine Palace of Beauty）的一幅扎眼活广告。那哥儿扑了上等棕色的粉，眉毛拉得长长的、描得黑黑的，嘴唇抹了哈莱姆顶时兴的暗红胭脂，精心拉直的头发在沃克夫人（Madame Walker）苦艾酒色的发膏底下服服帖帖、油光水滑——那膏子号称「献给摩登的有色淑女」。
+比利·比亚斯就在邻桌，带着一个码头装卸工，还有一个草黄脸皮的哥儿——活脱脱是「安布罗津美发宫」（Ambrozine Palace of Beauty）的一幅扎眼活广告。那哥儿扑了上等棕色的粉，眉毛拉得长长的、描得黑黑的，嘴唇抹了哈莱姆顶时兴的暗红胭脂，精心拉直的头发在沃克夫人（Madame Walker）苦艾酒色的发膏底下服服帖帖、油光水滑——那膏子号称「献给摩登的有色淑女」。
 
 「『狼』那一桌上那个小宝贝儿是谁？」泽迪问。
+
 ===Original===
 “Tha’s mah dancing pardner,” Rose answered.
 
@@ -457,13 +475,15 @@ From his place, giving a good view of the staircase, Zeddy saw two apparently fa
 
 “Great balls of fire! Here’s you doom, buddy,” said Jake.
 ===Chinese===
+
 罗丝小口啜着她的白岩汽水。她的舞伴在比利那桌，正拿吸管嘬他那杯冰薄荷甜酒。欢快兴奋的高浪头退下去了，客人们随意地喝着、闲磕牙，好像一分钟之前他们并没有在一个纯粹欢愉的天地里翱翔过似的。
 
 泽迪坐的位子正望得见楼梯。他瞧见两条显然眼熟的长腿，一荡一荡下了台阶。错不了，那双厚底大红靴子他认得。
 
-「那双脚瞅着活像草莓唇自个儿的，」他对杰克说。杰克一望，先看见草莓唇进了夜场，苏西跟在后头，法国高跟儿上稳稳地端着架子，柯迪小姐押后。苏西一身华贵：一件名贵的油亮乌黑大氅，跟她那肤色一个色。敞开来，露出一件樱桃红的罩衫、一条黄紫相间的格纹裙。她那头拉得笔直的头发上，神气地晃着一顶绿帽子，缀着红鸵鸟翎毛的花饰。
+「那双脚瞅着活像『草莓唇』自个儿的，」他对杰克说。杰克一望，先看见「草莓唇」进了夜场，苏西跟在后头，法国高跟儿上稳稳地端着架子，柯迪小姐押后。苏西一身华贵：一件名贵的油亮乌黑大氅，跟她那肤色一个色。敞开来，露出一件樱桃红的罩衫、一条黄紫相间的格纹裙。她那头拉得笔直的头发上，神气地晃着一顶绿帽子，缀着红鸵鸟翎毛的花饰。
 
 「老天爷放火球啦！你的大限到啦，兄弟，」杰克说。
+
 ===Original===
 “Doom, mah granny,” retorted Zeddy. “Ef that theah black ole cow come fooling near me tonight, I’ll show her who’s wearing the pants.”
 
@@ -495,15 +515,17 @@ Strawberry Lips waved at Zeddy and Jake, but they were deliberately keeping thei
 
 “To chin wif—”
 ===Chinese===
-「那是谁呀？」草莓唇问。
+
+「那是谁呀？」「草莓唇」问。
 
 「你没瞧见你那几位顶好的朋友在那头吗？」柯迪小姐抢白道。
 
-草莓唇朝泽迪和杰克招手，可他俩存心把眼睛躲着苏西那桌。他起身要走过去。
+「草莓唇」朝泽迪和杰克招手，可他俩存心把眼睛躲着苏西那桌。他起身要走过去。
 
 「上哪儿去？」柯迪小姐问。
 
 「去跟——唠几句——」
+
 ===Original===
 A yell startled the cabaret. A girl had slapped another’s face and replied to her victim’s cry of pain with, “If you no like it you can lump it!”
 
@@ -567,11 +589,13 @@ Susy had already reached the pavement with Miss Curdy and Strawberry Lips. Susy 
 
 “I never did have any time for Harlem,” said Miss Curdy. “When I was high up in society all respectable colored people lived in Washington. There was no Harlem full a niggers then. I declare—”
 ===Chinese===
-苏西已经同柯迪小姐和草莓唇到了人行道上。苏西喘着粗气。
+
+苏西已经同柯迪小姐和「草莓唇」到了人行道上。苏西喘着粗气。
 
 「咱们快离这下作的罪恶窝子远远的，」她说。「那丑八怪黑鬼就撂在那儿吧，反正他这人我再没半点用处了。」
 
 「我从来就没瞧上过哈莱姆，」柯迪小姐说。「想当年我在上流社会高处的时候，有头有脸的有色人全住在华盛顿。那时候还没有这么个塞满黑鬼的哈莱姆。我说呀——」
+
 ===Original===
 “I should think the nigger heaven of a theater downtown is better than anything in this heah Harlem,” said Susy. “When we feels like going out, it’s better we enjoy ourse’f in the li’l corner the white folks ’low us, and then shuffle along back home. It’s good and quiet ovah in Brooklyn.”
 
@@ -581,13 +605,15 @@ Susy had already reached the pavement with Miss Curdy and Strawberry Lips. Susy 
 
 “There ain’t no compahrison atall,” stoutly maintained Susy. “This here Harlem is a stinking sink of iniquity. Nigger hell! That’s what it is. Looka that theah ugly black nigger loving up a scrimpy brown gal right bef oh mah eyes. Jest daring me to turn raw and loose lak them monkey-chasing womens thisanight. But that I wouldn’t do. I ain’t a woman abandoned to sich publicity stunts. Not even though mah craw was full to bursting. Lemme see’m tonight.… Yessam, this heah Harlem is sure nigger hell. Take me way away from it.”
 ===Chinese===
+
 「要我说，市里戏园子的黑鬼天堂（顶层楼座），也比这哈莱姆里的什么玩意儿都强，」苏西说。「咱们想出门散心的时候，还是在白佬赏给咱们的小角落里乐和乐和，然后一步三摇地挪回窝去。布鲁克林那边儿，妥妥的清净。」
 
 「再说，咱们要的乐子，关起门来也尽够啦，」柯迪小姐说。
 
-「布鲁克林不比哈莱姆强，」草莓唇说，字字在舌尖上打着滚儿溜出来。「王子街（Prince Street）上，开枪的、动刀的一样少不了，还有——」
+「布鲁克林不比哈莱姆强，」「草莓唇」说，字字在舌尖上打着滚儿溜出来。「王子街（Prince Street）上，开枪的、动刀的一样少不了，还有——」
 
 「根本没法儿比，」苏西斩钉截铁地咬定。「这哈莱姆就是个臭烘烘的罪恶大泥坑。黑鬼地狱！就是这玩意儿。瞧瞧那边那个丑黑鬼，当着我的眼皮子，就跟一个干瘦的棕皮小妞亲热上了。存心激我，好叫我今晚也学那帮追猴子的娘们儿撒泼放野。可那种事我才不干。我可不是个能干出这种当众把戏的女人。哪怕我这口气把嗉子撑得炸开也不干。让我今晚就瞧着吧。……是啦，太太，这哈莱姆千真万确就是黑鬼地狱。带我离这儿，越远越好。」
+
 ===Original===
 ---
 
@@ -599,15 +625,17 @@ At the door of Susy’s apartment he was met by his suitcase. He recoiled as fro
 
 Susy had put all Zeddy’s belongings into the suitcase, keeping back what she had given him: two fancy-colored silk shirts, silk handkerchiefs, a mauve dressing-gown, and a box of silk socks.
 ===Chinese===
+
 ---
 
 泽迪终于跟他新相中的棕皮妞儿道了晚安，径直奔了一家通宵营业的小酒馆，买了半品脱威士忌。他把酒一口气灌下肚，把酒瓶在人行道上砸了个粉碎。提一提裤腰，勒紧皮带，吼了一声：「这下我可以对付苏西了。」
 
 他赶上去布鲁克林的地铁。那会儿只剩慢车在跑，足足花了一个半钟头他才到家。他跌跌撞撞走下默特尔大道，杜松子酒兑威士忌的那股猛劲儿，把他烧得正旺。
 
-苏西公寓的门口，迎着他的竟是他的手提箱。他像脸上挨了一拳似的往后一仰。酒立时就醒了。他瞥见箱把上拴着一张小白牌。就着昏昏的煤气灯光细看，上面是苏西的手笔：「Kip owt that meen you.」——「待在外头，说的就是你。」
+苏西公寓的门口，迎着他的竟是他的手提箱。他像脸上挨了一拳似的往后一仰。酒立时就醒了。他瞥见箱把上拴着一张小白牌。就着昏昏的煤气灯光细看，上面是苏西的手笔：「待在外头，说的就是你。」（原文拼作 Kip owt that meen you.）
 
 苏西把泽迪的全部家当都装进了箱子，单单扣下她送他的东西：两件花梢的绸衬衫，绸手帕，一件淡紫色晨衣，一盒丝袜。
+
 ===Original===
 “What he’s got on that black back of his’n he can have,” she had said while throwing the things in the bag.
 

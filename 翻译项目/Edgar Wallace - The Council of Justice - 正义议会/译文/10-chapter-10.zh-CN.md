@@ -326,6 +326,7 @@ He looked at it, nodded, and slipped it into his pocket.
 And the man Jessen, sometime headsman to the Supreme Council, and latterly public executioner of England, walked out, no man barring his exit.
 
 ===Chinese===
+
 他看了看，点点头，把它揣进口袋。
 
 「别了。」他说着转身走向敞开的大门。
@@ -333,8 +334,6 @@ And the man Jessen, sometime headsman to the Supreme Council, and latterly publi
 「看在上帝份上！」格拉茨女人颤声道，「平静地去吧，小神父。」
 
 于是杰森——这位昔日的最高议会刽子手、如今的英格兰公共行刑人——扬长而出，无人敢拦他的去路。
-
----
 
 ===Original===
 The power of the Red Hundred was broken. This much Falmouth knew. He kept an ever-vigilant band of men on duty at the great termini of London, and to these were attached the members of a dozen secret police forces of Europe. Day by day, there was the same report to make. Such and such a man, whose very presence in London had been unsuspected, had left via Harwich. So-and-so, surprisingly sprung from nowhere, had gone by the eleven o’clock train from Victoria; by the Hull and Stockholm route twenty had gone in one day, and there were others who made Liverpool, Glasgow, and Newcastle their port of embarkation.

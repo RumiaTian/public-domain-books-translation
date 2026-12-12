@@ -4,7 +4,8 @@
 Outside in the garden, under cover of the darkness, Ravenspur and his companion waited anxiously for a sign from Walter. The minutes crept slowly on. Still there was nothing to break the silence. A quarter of an hour passed, and at length Ravenspur began to feel decidedly anxious.
 
 ===Chinese===
-屋外园子里，借着夜色的掩护，拉文斯珀（Ravenspur）和同伴焦灼地等候着沃尔特（Walter）发出的信号。时间一分钟一分钟地缓缓爬过，四下依旧没有任何动静打破这片沉寂。一刻钟过去了，拉文斯珀终于开始觉得心里着实不安起来。
+
+屋外园子里，借着夜色的掩护，拉文斯珀和同伴焦灼地等候着沃尔特发出的信号。时间一分钟一分钟地缓缓爬过，四下依旧没有任何动静打破这片沉寂。一刻钟过去了，拉文斯珀终于开始觉得心里着实不安起来。
 
 ===Original===
 “I don’t like it,” he murmured; “I don’t like it a bit. We have an exceedingly cunning scoundrel to deal with, and a bloodthirsty one into the bargain. That man would not stick at anything. I can’t understand how it is that Walter doesn’t open the door.”
@@ -16,19 +17,22 @@ Outside in the garden, under cover of the darkness, Ravenspur and his companion 
 Venables made no reply. As a matter of fact, he was not a whit less anxious than Ravenspur. Still the minutes crept on, and still there was no sign from the interior of the house. Then at last came a faint, dull report, which might either have been the closing of a door, or the muffled echo of a pistol shot. Before Venables could reply he felt something damp and cold against his hand. His nerves were now at high tension. He jumped quickly back, and looked down. A great hound stood there waving his long tail from side to side and looking up into Ravenspur’s face as if not altogether sure as to his presence being welcome.
 
 ===Chinese===
-维纳布斯（Venables）没有作声。说实话，他的焦灼也不比拉文斯珀轻一分。时间依旧一分钟一分钟地爬过去，屋子里面依旧毫无动静。终于传来一声轻微而低沉的闷响——那也许是关门的声音，也许是手枪击发后被闷住的回声。维纳布斯还没来得及答话，便觉出有什么潮湿冰凉的东西碰上了自己的手。此刻他的神经已绷到了极点，猛地向后一跳，低头看去。一条巨大的猎犬立在那儿，长尾巴左右摇摆，仰头望着拉文斯珀的脸，仿佛拿不准自己在这里受不受欢迎。
+
+维纳布斯没有作声。说实话，他的焦灼也不比拉文斯珀轻一分。时间依旧一分钟一分钟地爬过去，屋子里面依旧毫无动静。终于传来一声轻微而低沉的闷响——那也许是关门的声音，也许是手枪击发后被闷住的回声。维纳布斯还没来得及答话，便觉出有什么潮湿冰凉的东西碰上了自己的手。此刻他的神经已绷到了极点，猛地向后一跳，低头看去。一条巨大的猎犬立在那儿，长尾巴左右摇摆，仰头望着拉文斯珀的脸，仿佛拿不准自己在这里受不受欢迎。
 
 ===Original===
 “Call him off,” Venables said excitedly. “The brute is dangerous. By Jove, what a fool I am! I thought at first that this was one of our friend Valdo’s bodyguard, but I see now that it is your dog, Lord Ravenspur. I suppose he has managed to get away again.”
 
 ===Chinese===
-“快把它叫开，”维纳布斯激动地说，“这畜生危险得很。天哪，我真是个傻瓜！我起初还以为这是咱们那位朋友瓦尔多（Valdo）的保镖之一呢，现在才看清，这是您的狗，拉文斯珀勋爵。我猜它准是又自己设法跑出来了。”
+
+“快把它叫开，”维纳布斯激动地说，“这畜生危险得很。天哪，我真是个傻瓜！我起初还以为这是咱们那位朋友瓦尔多的保镖之一呢，现在才看清，这是您的狗，拉文斯珀勋爵。我猜它准是又自己设法跑出来了。”
 
 ===Original===
 “Oh, it’s Bruno right enough,” Ravenspur said. “Probably Perks fastened him up insecurely. But he must not be allowed to roam about here. Do you happen to have a dog collar and chain in your pocket, Perks? If so, I’ll go and chain him up to one of those trees by the side of the lane.”
 
 ===Chinese===
-“哦，是布鲁诺（Bruno）没错，”拉文斯珀说，“多半是珀克斯（Perks）没把它拴牢。可决不能让它在这么个地方到处乱逛。你身上碰巧带着狗项圈和锁链吗，珀克斯？要是带着，我就去把它拴到小巷边上那几棵树的一棵上去。”
+
+“哦，是布鲁诺没错，”拉文斯珀说，“多半是珀克斯没把它拴牢。可决不能让它在这么个地方到处乱逛。你身上碰巧带着狗项圈和锁链吗，珀克斯？要是带着，我就去把它拴到小巷边上那几棵树的一棵上去。”
 
 ===Original===
 Perks grinned, and produced the necessary collar and lead. In the course of his business he rarely travelled without one of these, though he looked dubiously at the leather strap, and opined that is was not much good for so great a beast as Bruno.
@@ -58,7 +62,8 @@ The great beast trotted along, more or less dejectedly, by his master’s side, 
 “I don’t think so,” Venables interrupted. “After all, the man we are looking for is no fool, and he would most assuredly avoid violence if possible. My dear Lord Ravenspur, you surely did not expect to find Miss Rayne by simply opening the door and going through the house? For my part, I regard this business as only just beginning, and I shall be very much surprised if Miss Rayne is in the house at all. Besides, this man Valdo is certain to be prepared for emergencies of this kind. Suppose he found Walter, and asked him what he was doing there? Suppose he insisted upon showing him all over the house? We will assume that he has proved to Lance that Miss Rayne is not there. He would enjoy that immensely. It would give him far more pleasure than any personal violence. And besides, Walter is quite capable of taking care of himself. Really, we must risk it a little longer. Any undue haste now would ruin our plans.”
 
 ===Chinese===
-“我看不必，”维纳布斯插话道，“说到底，我们要找的这个人可不是傻瓜，只要办得到，他必定极力避免动武。亲爱的拉文斯珀勋爵，您总不至于指望，单是把门打开、把屋子走上一遍，就能找到雷恩小姐（Miss Rayne）吧？依我看，这桩事情才刚刚开了个头；要是雷恩小姐压根儿就不在这座房子里，我也丝毫不会惊讶。再说，瓦尔多这号人，对这类突发状况肯定早有防备。假使他撞见了沃尔特，问他在这里做什么，那会怎样？假使他执意领着沃尔特把整座房子看个遍呢？我们不妨假定，他已经向兰斯证明了雷恩小姐不在那里。那他可要乐坏了。这比任何动粗施暴都更让他快意。况且，沃尔特完全有本事照看好自己。说真的，我们还得再担一阵子风险。眼下若有半点操之过急，就会毁掉我们整个计划。”
+
+“我看不必，”维纳布斯插话道，“说到底，我们要找的这个人可不是傻瓜，只要办得到，他必定极力避免动武。亲爱的拉文斯珀勋爵，您总不至于指望，单是把门打开、把屋子走上一遍，就能找到雷恩小姐吧？依我看，这桩事情才刚刚开了个头；要是雷恩小姐压根儿就不在这座房子里，我也丝毫不会惊讶。再说，瓦尔多这号人，对这类突发状况肯定早有防备。假使他撞见了沃尔特，问他在这里做什么，那会怎样？假使他执意领着沃尔特把整座房子看个遍呢？我们不妨假定，他已经向兰斯证明了雷恩小姐不在那里。那他可要乐坏了。这比任何动粗施暴都更让他快意。况且，沃尔特完全有本事照看好自己。说真的，我们还得再担一阵子风险。眼下若有半点操之过急，就会毁掉我们整个计划。”
 
 ===Original===
 Sorely against his convictions Ravenspur allowed the point to pass. A quarter of an hour had elapsed now, and there was no sign of Walter. Ravenspur was about to speak again when suddenly from the lane came something in the way of a diversion. A man’s voice was raised in terror, a frightened scream for help rent the air. As the cry died away, a deep growl of the dog was heard. Without a moment’s hesitation Ravenspur rushed away down the garden and in the direction of the lane.
@@ -118,7 +123,8 @@ It turned out to be exactly as Lord Ravenspur had prophesied. When Perks came up
 “No; but I can tell you,” Venables put in. “This, Lord Ravenspur, is the man John Stevens who gave evidence at the inquest on Louis Delahay. He was the man who saw Mrs. Delahay with her husband in Fitzjohn Square that morning. He knows Valdo exceedingly well, and no doubt he is down here on the latter’s business. If you ask him, he will hardly venture to deny it.”
 
 ===Chinese===
-“这不必问他；我可以告诉您，”维纳布斯插话道，“拉文斯珀勋爵，这位就是约翰·史蒂文斯（John Stevens），在路易斯·德拉海（Louis Delahay）一案的验尸庭上作过证的人。那天早晨在菲茨约翰广场看见德拉海夫人（Mrs. Delahay）和她丈夫在一起的，正是他。他对瓦尔多熟得很，此刻到这儿来，八成是替后者办事。您要是问他，他多半不敢否认。”
+
+“这不必问他；我可以告诉您，”维纳布斯插话道，“拉文斯珀勋爵，这位就是约翰·史蒂文斯，在路易斯·德拉海一案的验尸庭上作过证的人。那天早晨在菲茨约翰广场看见德拉海夫人和她丈夫在一起的，正是他。他对瓦尔多熟得很，此刻到这儿来，八成是替后者办事。您要是问他，他多半不敢否认。”
 
 ===Original===
 “I don’t know what you are talking about,” Stevens stammered.

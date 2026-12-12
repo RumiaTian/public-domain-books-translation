@@ -190,9 +190,10 @@ Said Manuel, rapturously: “She is the finest and loveliest creature that I hav
 The beautiful girl was indignant, because she had recognized that, magician or no, there is small difference in husbands after the first month or two; and with Miramon tolerably well trained, she had no intention of changing him for another husband. Therefore Gisèle inquired, “And what about me?” in a tone that foreboded turmoil.
 
 ===Chinese===
+
 「说到这一点，我心里有几分疑影，」妮亚菲尔回答，「如今她就要开口了，我相信她会把这些疑影坐实的，因为吉赛尔夫人的心境可谈不上平静。」
 
-「我听说你被人降伏了，这算打的什么胡说，」那位高傲而容光焕发的夫人对米拉蒙·卢亚戈尔说。
+「我听说你被人降伏了，这算什么胡话，」那位高傲而容光焕发的夫人对米拉蒙·卢亚戈尔说。
 
 「唉，我的爱人，这千真万确。这位勇士不知以何等说不清道不明的法子，弄到了魔剑弗兰贝尔热这件兵器，而能降伏我的兵器唯此一件。于是我已向他屈服；我想，他就要把我的头从我的躯壳上斩下来了。」
 

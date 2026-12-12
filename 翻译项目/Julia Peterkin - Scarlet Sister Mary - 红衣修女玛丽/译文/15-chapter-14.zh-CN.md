@@ -152,8 +152,6 @@ She could feel the powerful muscles in his arms bulging as they both went gently
 
 「晚安，朱恩。」她也低声回答。
 
----
-
 ===Original===
 
 When Budda Ben was fixed for the night on his pallet of quilts, Mary went to bed, but she lay awake and sobbed softly so Budda could not hear her and the baby would not waken. Sleep did not come until long after the cock crowed for midnight, and it left with the first crowing for dawn.
@@ -193,8 +191,6 @@ When he had gone, Mary scoured the pots and pans, and straightened up the cabin,
 本大叔点上烟斗，一瘸一拐地去了，许下今晚吃过晚饭再来。
 
 他走后，玛丽把锅呀盘呀刷洗干净，把小屋收拾齐整，可隔不了一会儿就走到窗前，望着从船埠来的那条路——说不定朱利会回来呢。
-
----
 
 ===Original===
 
@@ -439,8 +435,6 @@ A draft from the door took the smoke from Budda’s pipe and swept it up the chi
 「那可不，只要你学得对，不毛毛躁躁胡抽一气。」本大叔由衷地应道。「来，我现在就给你把烟斗装上，教你怎么抽。」
 
 门口一股穿堂风把本大叔烟斗里的烟卷起来，扫上烟囱去了；他正往他母亲那杆烟斗里给玛丽装烟，把润润的压块烟丝一撮一撮按进小小的烟斗钵。他搁上一小粒炭火，把烟嘴衔进嘴里，抽到烟丝末子发红，喷出一口又浓又甜的烟。他解释说，大多数人把烟斗里的烟丝烧光，就管那叫抽烟。抽烟斗可不是小孩儿玩儿的。这里头有对的抽法，也有错的抽法。他的老祖父香槟老爹（Daddy Champagne），去世好多年了，就是他教会他抽烟的。从前的年轻人，肯听老人教的话。他听了，学会了抽烟。抽得太急或吸得太猛，会烧掉烟丝，享不到什么福。玛丽必须用匀净绵长的气来吸，再轻轻地把烟吐出来。就是这么个抽法。满满一斗好的压块烟丝，该顶得上大半个钟头。兴许还多。
-
----
 
 ===Original===
 

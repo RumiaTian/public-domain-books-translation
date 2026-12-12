@@ -176,6 +176,7 @@ I hesitated for a moment; but how could she possibly tell? The Countess would sc
 “Well, I do; on the honour of a gentleman.”
 
 ===Chinese===
+
 「你把我的用心说得不公道，」我抗议道。「我不能承认，我打算用你说的那种口吻同哪位女士说话。」
 
 「好吧，这一点我不坚持；只要我说出那位女士，你须答应承认我说对了。」
@@ -184,7 +185,7 @@ I hesitated for a moment; but how could she possibly tell? The Countess would sc
 
 「当然不必，没人强迫你；不过你答应了，我才会再同你说话。」
 
-我迟疑了片刻；可她怎么可能说得出呢？伯爵夫人决不至于把这桩小小的罗曼司讲给任何人；而这位拉瓦利埃装束的假面，也决计无从知道身旁这个戴假面的斗篷究竟是谁。
+我迟疑了片刻；可她怎么可能说得出呢？伯爵夫人决不至于把这桩小小的罗曼史讲给任何人；而这位拉瓦利埃装束的假面，也决计无从知道身旁这个戴假面的斗篷究竟是谁。
 
 「我依你，」我说，「我答应。」
 
@@ -204,9 +205,10 @@ I hesitated for a moment; but how could she possibly tell? The Countess would sc
 “I told you that I am the Countess’s friend, and being so I must know something of her character; also, there are confidences between us, and I may know more than you think, of those trifling services of which you suppose the recollection is so transitory.”
 
 ===Chinese===
+
 「那么这位女士，就是圣阿利尔伯爵夫人。」我惊得无以言表；我心里发慌；可我想起了自己的承诺，便说——
 
-「圣阿利尔伯爵夫人*确实*毫无疑问，正是我今晚盼着有人引见的那位女士；不过我也请小姐相信，我凭绅士的名誉担保，她对我竟怀着这样的盼头，连最细微的疑心也不曾有过；而且十之八九，她根本不记得世上还有我这样一个人。我曾有幸为她 和伯爵效过一点微劳，只怕太微不足道，配不上比一个钟头更长久的记挂。」
+「圣阿利尔伯爵夫人*确实*毫无疑问，正是我今晚盼着有人引见的那位女士；不过我也请小姐相信，我凭绅士的名誉担保，她对我竟怀着这样的盼头，连最细微的疑心也不曾有过；而且十之八九，她根本不记得世上还有我这样一个人。我曾有幸为她和伯爵效过一点微劳，只怕太微不足道，配不上比一个钟头更长久的记挂。」
 
 「世人不像你想的那样忘恩负义；即便真是，也总有几颗心替世人赎罪。圣阿利尔伯爵夫人，我敢担保，从不忘记人家的好。她的心事不肯全露出来；因为她不快活，也露不出来。」
 
@@ -218,7 +220,8 @@ I hesitated for a moment; but how could she possibly tell? The Countess would sc
 I was becoming more and more interested. I was as wicked as other young men, and the heinousness of such a pursuit was as nothing, now that self-love and all the passions that mingle in such a romance, were roused. The image of the beautiful Countess had now again quite superseded the pretty counterpart of La Vallière, who was before me. I would have given a great deal to hear, in solemn earnest, that she did remember the champion who, for her sake, had thrown himself before the sabre of an enraged dragoon, with only a cudgel in his hand, and conquered.
 
 ===Chinese===
-我的兴致越来越浓。我同别的年轻人一样坏；如今自尊心，连同搅在这种罗曼司里的一切情欲，都已被撩起，这桩追逐在天理上的罪过，便算不得什么了。美丽伯爵夫人的影像，这会儿又完全盖过了眼前这位俊俏的拉瓦利埃翻版。若能听见她郑重其事地亲口说，她当真记得那位骑士——为她只身挡在暴怒的龙骑兵马刀之前，手里只一根木棍，还得胜了——我情愿付出很大的代价。
+
+我的兴致越来越浓。我同别的年轻人一样坏；如今自尊心，连同搅在这种罗曼史里的一切情欲，都已被撩起，这桩追逐在天理上的罪过，便算不得什么了。美丽伯爵夫人的影像，这会儿又完全盖过了眼前这位俊俏的拉瓦利埃翻版。若能听见她郑重其事地亲口说，她当真记得那位骑士——为她只身挡在暴怒的龙骑兵马刀之前，手里只一根木棍，还得胜了——我情愿付出很大的代价。
 
 ===Original===
 “You say the Countess is unhappy,” said I. “What causes her unhappiness?”
@@ -300,9 +303,10 @@ I cannot describe the feeling with which I heard these words. I was astounded. D
 “Mademoiselle will forgive me. Remember how very precious is the hope of seeing, and speaking to the Countess. Is it wonderful, then, that I should falter in my belief? You have convinced me, however, and will forgive my hesitation.”
 
 ===Chinese===
+
 「小姐应当相信，我只要敢确信这般幸福与荣幸真是为我备下的，我的感激必与性命同长。可我怎敢相信，小姐这番话不是出于自己的热心与好意，而是确知圣阿利尔伯爵夫人肯赐下这般的荣幸呢？」
 
-「先生要么不信我真如我所显示的那样，与他共享着他本以为除伯爵夫人和他本人外再无人知的那个秘密；要么就是疑心我在狠心地作弄他。我确在她心里占着一份，这一点，我凭一声耳语道别中一切珍贵的东西起誓。凭这朵花的最后一位伴侣！」她一时用手指托住花束里一朵垂着头的白玫瑰蕾。「凭我的福星，也凭她的——或者，要不要叫它作我们的『美丽星』（belle étoile）？我说得够了么？」
+「先生要么不信我真如我所显示的那样，与他共享着他本以为除伯爵夫人和他本人外再无人知的那个秘密；要么就是疑心我在狠心地作弄他。我确在她心里占着一份，这一点，我凭一声耳语道别中一切珍贵的东西起誓。凭这朵花的最后一位伴侣！」她一时用手指托住花束里一朵垂着头的白玫瑰蕾。「凭我的福星，也凭她的——或者，要不要叫它作我们的『美星』（belle étoile）？我说得够了么？」
 
 「够了？」我重复道，「何止是够——千恩万谢。」
 

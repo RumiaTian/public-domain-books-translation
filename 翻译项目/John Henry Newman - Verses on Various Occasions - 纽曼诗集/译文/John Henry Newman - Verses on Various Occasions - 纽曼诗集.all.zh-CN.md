@@ -588,7 +588,7 @@ Of Zion:—in the Name of Christ, our Lord.
 去吧，以圣祖与先知之名；
 以宗徒与圣史之名，
 以殉道者与精修者之名；以
-圣隐修士与圣隐遁者之名；以
+圣修士与圣隐修者之名；以
 圣童贞女之名；并以天主众圣之名，
 无论男女，去吧！继续你的路程；
 愿你今日得居安宁之所，
@@ -1042,7 +1042,7 @@ Nay, scarcely yet have they begun to pray.
 奔向那公义而神圣的审判者：
 因为你几乎尚未彻底脱开肉身。
 把一瞬，按世人计时的方式，
-分成它的百万万万万分之一，
+分成它的百亿亿分之一，
 而你离开身体至今的间隔，
 比那还要短；司铎高呼
 「*Subvenite*（众圣者，请来相助）」，32 众人俯身祈祷；
@@ -1191,7 +1191,7 @@ And gather souls for hell. Hist to their cry.
 审判庭的近旁；那阴沉的嗥叫
 出自在那里聚集的群魔。
 那是中界的区域，古时撒殚
-曾在天主之子的众子中间出现，
+曾在天主的众子中间出现，
 把他的讥诮与嘲骂掷向圣约伯。
 如今他的军团也挤满前庭，
 饥饿而狂野，要认领他们的财物，
@@ -1279,8 +1279,7 @@ Under his feet.
 每个虔敬的骗子、
 每个卑躬的恶棍——
 正是他们舔着
-祂脚下
-的尘土。
+祂脚下的尘土。
 
 ===Original===
 **Angel**
@@ -1340,8 +1339,7 @@ And greed of blood.
 而独立不羁，
 意志自由，
 据我们听说，
-这样的人
-便不该妄想
+这样的人便不该妄想
 高人一等。
 圣徒是什么？
 不过是口气
@@ -1678,7 +1676,7 @@ Least and most childlike of the sons of God.
 ===Chinese===
 ……听那些声音！
 它们来自温柔的天使性神灵，
-天主之子中最微小、最孩子气的一群。
+天主众子中最微小、最赤子般的一群。
 
 ===Original===
 **First Choir of Angelicals**
@@ -2434,7 +2432,7 @@ I shall reclaim it for the courts of light.
 旋启时，奏出甜美的乐音。而你们，大能者，
 炼狱的众天使，请从我手中
 接过我照管的宝贵灵魂，直到那日——
-那时他脱免一切束缚与没收，
+那时他脱免一切束缚与罚责，
 我要将他领回，归入光明的宫阙。
 
 ===Original===
@@ -2581,7 +2579,7 @@ The Oratory. January, 1865.
 10. See endnote for “The Good Samaritan.” ↩︎
 
 ===Chinese===
-10. 参见《好撒玛黎雅人》（“The Good Samaritan”）一篇的尾注。 ↩︎
+10. 参见《好撒玛黎雅人》（The Good Samaritan）一篇的尾注。 ↩︎
 
 ===Original===
 11. Vide the *Oedipus Coloneus* of Sophocles. ↩︎
@@ -2605,7 +2603,7 @@ The Oratory. January, 1865.
 14. Vide the *Anglo-Norman History* of Sir Francis Palgrave (Vol. III p. 588), who did the author the honour of asking him for a translation of this hymn, as also of the “Christe Pastorum,” infra. ↩︎
 
 ===Chinese===
-14. 参见弗朗西斯·帕尔格雷夫爵士（Sir Francis Palgrave）的《盎格鲁-诺曼史》（*Anglo-Norman History*）（第三卷第 588 页）；承他抬爱，曾请作者移译这首圣歌，以及下文的《基督，众牧者》（“Christe Pastorum”）。 ↩︎
+14. 参见弗朗西斯·帕尔格雷夫爵士（Sir Francis Palgrave）的《盎格鲁-诺曼史》（*Anglo-Norman History*）（第三卷第 588 页）；承他抬爱，曾请作者移译这首圣歌，以及下文的《基督，众牧者》（*Christe Pastorum*）。 ↩︎
 
 ===Original===
 15. From the Parisian Breviary. ↩︎
@@ -2637,7 +2635,7 @@ The Oratory. January, 1865.
 18. Gerontius dreams that he is dying. He has not strength to pray. He hears the persons near his bed praying for him, in the language prescribed by the Church, “The Litany for the Dying.” The three opening invocations are in Greek, “*Kyrie Eleïson*” (“Lord, have mercy”), “*Christe Eleïson*” (“Christ, have mercy”), “*Kyrie Eleïson*” (“Lord, have mercy”). The next invocation in the Litany is “*Sancta Maria, Ora pro eo*,” which Cardinal Newman translates into English. With the exception of the first three and the last two invocations, the Litany is in Latin. The Litany is too long for the purpose of the poem, and the author has translated into English some of the invocations that would naturally strike the “fainting soul.” “Be merciful” (“*Propitius esto*”), the assistants continue, still using parts of the Litany as versified by Cardinal Newman. ↩︎
 
 ===Chinese===
-18. 日耳曼纽斯梦见自己正在死去。他没有力气祈祷。他听见守在床边的人按照教会规定的经文为他祈祷，即《临终连祷文》（“The Litany for the Dying”）。开头的三句呼求是希腊文：「*Kyrie Eleïson*」（「主啊，求祢垂怜」）、「*Christe Eleïson*」（「基督，求祢垂怜」）、「*Kyrie Eleïson*」（「主啊，求祢垂怜」）。连祷文中接下来的一句呼求是「*Sancta Maria, Ora pro eo*」（「圣玛利亚，请为他代祷」），纽曼枢机把它译成了英文。除头三句与末两句外，连祷文均用拉丁文。这篇连祷文用于本诗嫌长，作者便把其中几句自然会打动「昏厥灵魂」的呼求译成了英文。「求祢垂怜」（“*Propitius esto*”），侍立者们继续唱道，仍用纽曼枢机所改写的连祷文词句。 ↩︎
+18. 日耳曼纽斯梦见自己正在死去。他没有力气祈祷。他听见守在床边的人按照教会规定的经文为他祈祷，即《临终连祷文》（The Litany for the Dying）。开头的三句呼求是希腊文：「*Kyrie Eleïson*」（「主啊，求祢垂怜」）、「*Christe Eleïson*」（「基督，求祢垂怜」）、「*Kyrie Eleïson*」（「主啊，求祢垂怜」）。连祷文中接下来的一句呼求是「*Sancta Maria, Ora pro eo*」（「圣玛利亚，请为他代祷」），纽曼枢机把它译成了英文。除头三句与末两句外，连祷文均用拉丁文。这篇连祷文用于本诗嫌长，作者便把其中几句自然会打动「昏厥灵魂」的呼求译成了英文。「求祢垂怜」（*Propitius esto*），侍立者们继续唱道，仍用纽曼枢机所改写的连祷文词句。 ↩︎
 
 ===Original===
 19. The poet has retained the sound-form used in the Prayer-books, and he shows his musical taste by not changing it. ↩︎
@@ -2684,7 +2682,11 @@ The Oratory. January, 1865.
  ↩︎
 
 ===Chinese===
-22. 这是信、望、爱三德的出神狂喜。三端行为合为一体，迅疾而有力地表达出来。当他仍在肉身中叹息「我再也无力支撑；因为它又来侵袭，」时，忘我之境的精力与力量便衰竭了。请注意下述诗句的音乐效果：
+22. 这是信、望、爱三德的出神狂喜。三端行为合为一体，迅疾而有力地表达出来。当他仍在肉身中叹息时，忘我之境的精力与力量便衰竭了：
+
+ 「我再也无力支撑；因为它又来侵袭，」——
+
+ 请注意下述诗句的音乐效果：
 
  「而且，更加残忍的是，
  一种凶猛无休的惊惶开始充塞

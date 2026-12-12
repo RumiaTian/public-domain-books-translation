@@ -50,6 +50,7 @@ The Duchess welcomed him effusively, for already Philip was a *persona grata* in
 Until now, however, Philip had seen nothing of Cleone, but on all sides he had heard of her. She was, he learned, London’s newest beauty.
 
 ===Chinese===
+
 表亲果然有着落，是个胖乎乎的好脾气汉子，大号玛丽-纪尧姆（Marie-Guillaume），叫人听着就欢喜。弗朗索瓦得意洋洋地把他展览了一通，就此雇下。菲利普的责任到此为止。弗朗索瓦把持家政的缰绳一把揽过，一个礼拜后，众人已在柯曾街安顿停当。菲利普不过说了一句想周四迁入新居。周四他出门去了拉内拉夫；等回到半月街，行李已经搬走了。他向汤姆道了别，沿街走去，拐过街角，进了柯曾街。他的宅子崭新齐整得像枚新别针；行李已开箱归置；弗朗索瓦志得意满。他们简直像已经在宅子里住了几个月：没有忙乱，没有折腾，没有那种慢慢安家的拖沓。弗朗索瓦、雅克和玛丽-纪尧姆只用一个钟头就各就各位。菲利普感慨万端地对弗朗索瓦宣布：你真是个不可多得的宝贝。
 
 当晚他赴了昆斯伯里公爵夫人的一场舞会。就在那儿，他遇见了克莱奥妮——这是他回英国后的头一遭。
@@ -57,8 +58,6 @@ Until now, however, Philip had seen nothing of Cleone, but on all sides he had h
 公爵夫人热热闹闹地欢迎他，因为菲利普此时已是社交界的一位红人，女主人们争相延请。汤姆抓紧时机把他介绍进了时髦圈。女士们被他那身法国气派迷住了，肆无忌惮地朝他抛媚眼。男士们则发现他风雅归风雅，骨子里出奇地谦和本色，纷纷向他伸出手去。人们开始盼着他到场，他若缺席，众人便觉扫兴。
 
 不过直到此刻，菲利普还没见过克莱奥妮，只是四面八方都听人说起她。他得知，她是伦敦最新出炉的美人。
-
----
 
 ===Original===
 She was dancing when Philip saw her first, smiling up at her partner with blue eyes that seemed bluer than ever, and lips that lay in a happy curve. Her golden hair was unpowdered and piled in curls upon the top of her head. Philip thought she was more beautiful than ever.
@@ -436,6 +435,7 @@ Cleone forced a laugh.
 “If I suggest such a thing he accuses me of mocking him. Ah, there is Miss Florence who beckons me! Mademoiselle will excuse me?” He bowed with a great flourish. “I shall hope to be allowed to wait on madame, your aunt. James, do not forget! Tomorrow at 14 Curzon Street!” He swept round on his heel and went quickly to where Mistress Florence Farmer was seated. Cleone watched him kiss the lady’s plump hand, and saw the ogling glances that Florence sent him. Desperately she sought to swallow the lump in her throat. She started to flirt with the adoring James. Out of the corner of his eye Philip watched her.
 
 ===Chinese===
+
 “汉弗莱·格兰德科特爵士把宅子租给了我，租期一个月上下。我这一家子管保叫你开眼。当家做主的是我的贴身仆人，那位了不得的弗朗索瓦。”
 
 “法国仆人！”
@@ -448,19 +448,16 @@ Cleone forced a laugh.
 
 “我稍一提这话头，他就控诉我取笑他。啊，弗洛伦丝小姐在唤我！小姐失陪？”他大张旗鼓地一躬。“盼着能有幸登门拜望您姨妈夫人。詹姆斯，别忘了！明天，柯曾街 14 号！”他脚跟一旋，翩然转身，径直走向弗洛伦丝·法默小姐的座位。克莱奥妮眼看着他吻那位夫人丰满的手，看见弗洛伦丝朝他抛去的一串媚眼。她拼命想把喉头的哽咽咽下去，随即同痴心的詹姆斯调起情来。菲利普用眼角余光注视着她。
 
----
-
 ===Original===
 Scalding tears dropped on to Cleone’s pillow that night. Philip had returned, indifferent, *blasé*, even scornful! Philip who had once loved her so dearly, Philip who had once been so strong and masterful, was now a dainty, affected Court gallant. Why, why had she sent him away? And, oh, how dared he treat her with that mocking admiration? Suddenly Cleone sat up.
 
 “I hate him!” she told the bedpost. “I hate him, and hate him, and hate him.”
 
 ===Chinese===
+
 那天夜里，滚烫的泪珠一滴滴落在克莱奥妮的枕上。菲利普回来了，淡漠、腻烦，甚至带着讥诮！那个曾经那样深爱她的菲利普，那个曾经那样刚强果决的菲利普，如今成了一位精巧做作的宫廷情郎。为什么，为什么她要赶他走？哦，他又怎么敢拿那种嘲弄的倾慕来对待她？克莱奥妮猛地坐起身。
 
 “我恨他！”她冲床柱宣布。“我恨他，恨他，恨他。”
-
----
 
 ===Original===
 Philip was smiling when François disrobed him, a smile that held much of tenderness.
@@ -468,6 +465,7 @@ Philip was smiling when François disrobed him, a smile that held much of tender
 “*Cela marche*,” decided François. “I go to have a mistress.”
 
 ===Chinese===
+
 弗朗索瓦伺候菲利普更衣时，他一直笑着，笑意里藏着许多温柔。
 
-“有门儿了，”弗朗索瓦断定。“我也要去弄位情妇。”
+“有门儿了，”弗朗索瓦断定。“我快要有位女主人了。”

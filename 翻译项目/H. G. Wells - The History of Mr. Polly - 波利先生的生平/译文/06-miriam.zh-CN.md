@@ -200,7 +200,7 @@ He straightened himself up and then they all laughed.
 When tea was over he was left alone with Minnie for a few minutes, and an odd intimation of an incident occurred that left Mr. Polly rather scared and shaken. A silence fell between them﻿—an uneasy silence. He sat with his elbows on the table looking at her. All the way from Easewood to Stamton his erratic imagination had been running upon neat ways of proposing marriage. I don’t know why it should have done, but it had. It was a kind of secret exercise that had not had any definite aim at the time, but which now recurred to him with extraordinary force. He couldn’t think of anything in the world that wasn’t the gambit to a proposal. It was almost irresistibly fascinating to think how immensely a few words from him would excite and revolutionise Minnie. She was sitting at the table with a workbasket among the tea things, mending a glove in order to avoid her share of clearing away.
 
 ===Chinese===
-茶点用过，他被单独同米妮留在了一起，有那么几分钟；其间影影绰绰出了一桩小插曲的先兆，弄得波利先生又惊又怕。两人之间落下一阵沉默——一阵不自在的沉默。他支着双肘坐在桌边望着她。从伊斯伍德（Easewood）到斯坦姆顿（Stamton）的一路上，他那信马由缰的想象力一直在演练种种求婚的巧着。我不知道它为什么非这样不可，它偏偏就这样的。那原是一种当时并无明确目标的秘密操练，此刻却挟着非凡的力道卷土重来。这世上他已经想不出什么东西，不是通向求婚的开场白了。一想到只消他寥寥数语，便能把米丽亚姆——便能把米妮激动到何等地步、把她的天地翻转到何等地步，这念头几乎带着不可抗拒的魔力。她正坐在桌边，针线筐混在茶具中间补一只手套，为的是躲开她该摊的那份收拾活计。
+茶点用过，他被单独同米妮留在了一起，有那么几分钟；其间影影绰绰出了一桩小插曲的先兆，弄得波利先生又惊又怕。两人之间落下一阵沉默——一阵不自在的沉默。他支着双肘坐在桌边望着她。从伊斯伍德（Easewood）到斯坦姆顿（Stamton）的一路上，他那信马由缰的想象力一直在演练种种求婚的巧着。我不知道它为什么非这样不可，它偏偏就这样的。那原是一种当时并无明确目标的秘密操练，此刻却挟着非凡的力道卷土重来。这世上他已经想不出什么东西，不是通向求婚的开场白了。一想到只消他寥寥数语，便能把米妮激动到何等地步、把她的天地翻转到何等地步，这念头几乎带着不可抗拒的魔力。她正坐在桌边，针线筐混在茶具中间补一只手套，为的是躲开她该摊的那份收拾活计。
 
 ===Original===
 “I like cats,” said Minnie after a thoughtful pause. “I’m always saying to mother, ‘I wish we ’ad a cat.’ But we couldn’t *’ave* a cat ’ere﻿—not with no yard.”
@@ -392,7 +392,7 @@ They did as she suggested, and sat down in a corner where a triangular bed of st
 He put an arm over the back of the seat, and assumed a more comfortable attitude. He glanced at Miriam, who was sitting in a lax, thoughtful pose with her eyes on the flowers. She was wearing her old dress, she had not had time to change, and the blue tones of her old dress brought out a certain warmth in her skin, and her pose exaggerated whatever was feminine in her rather lean and insufficient body, and rounded her flat chest delusively. A little line of light lay along her profile. The afternoon was full of transfiguring sunshine, children were playing noisily in the adjacent sandpit, some Judas trees were brightly abloom in the villa gardens that bordered the Recreation Ground, and all the place was bright with touches of young summer colour. It all merged with the effect of Miriam in Mr. Polly’s mind.
 
 ===Chinese===
-「翠雀儿，还有飞燕草，」波利先生说。波特伯达克（Port Burdock）的园子里从前就有。
+「翠雀儿，还有飞燕草，」波利先生说。「波特伯达克（Port Burdock）的园子里从前就有。」
 
 「繁花似锦的一隅，」他赞许地补了一句。
 
@@ -624,11 +624,11 @@ he had come to regard as the fixed symbol of his affluence.
 ===Chinese===
 同样地，波利先生那份财源无算的快乐感，也被下面这行字迹当头抹掉了：
 
-> "298"
+> 「298」
 
 取代了那个
 
-> "350"
+> 「350」
 
 ——他早已把 350 当作自己富足的固定象征。
 
@@ -922,7 +922,7 @@ He became aware of Mr. Voules as a watchful, blue eye of intense forcefulness. 
 ===Chinese===
 一阵想象的顽念叫他忽然好奇：将来会在何处、何年，有一位红头发的美丽姑娘，款款走过某条辉煌的教堂侧廊。管它呢！他意识到了沃尔斯先生。
 
-他意识到沃尔斯先生，是意识到一只警觉的、蓝得势不可当的眼睛。那是一个已经掌控住了局面的人的眼睛。他是个矮胖的红脸汉子，裹在一件黑白格子的紧身燕尾服里，层层叠叠好几圈酥脆的小红下巴底下，打着个卖弄风情的蝴蝶结。他把新娘夹在腋下，一副无敌主盟者的气派，那条闲着的手臂挥着一项骑师式的灰色大礼帽。波利先生当场从那只眼睛里读懂了：他一心想跑的念头，沃尔斯先生全知道。它湛蓝的瞳孔里燃着训练有素的决心。它说：「我是来把这姑娘嫁出去的，嫁我就一定嫁到底。如今有我在场，事情就得顺顺当当。所以休再想了」——于是波利先生不想了。某一头「小—狗」的淡淡幽灵，原本盘踞在他意识门槛下面，此刻消散进了漆黑的不可能里。直到婚礼仪式大功告成的时刻到来之前，沃尔斯先生的眼睛毫不容情地盯住波利先生；一到时刻，他立即换岗下哨，往一方花纹繁富的大手帕里擤了鼻子，叹口气，环顾四周寻求沃尔斯太太的赞许与共鸣，还朝她精神抖擞地点头，像一位从来就把事事都预言成真的人。那一刻的波利先生，觉得自己像一只刚从提线上掉下来的提线木偶。可那解脱，还早着呢才等得到。
+他意识到沃尔斯先生，是意识到一只警觉的、蓝得势不可当的眼睛。那是一个已经掌控住了局面的人的眼睛。他是个矮胖的红脸汉子，裹在一件黑白格子的紧身燕尾服里，层层叠叠好几圈酥脆的小红下巴底下，打着个卖弄风情的蝴蝶结。他把新娘夹在腋下，一副无敌主盟者的气派，那条闲着的手臂挥着一顶骑师式的灰色大礼帽。波利先生当场从那只眼睛里读懂了：他一心想跑的念头，沃尔斯先生全知道。它湛蓝的瞳孔里燃着训练有素的决心。它说：「我是来把这姑娘嫁出去的，嫁我就一定嫁到底。如今有我在场，事情就得顺顺当当。所以休再想了」——于是波利先生不想了。某一头「小—狗」的淡淡幽灵，原本盘踞在他意识门槛下面，此刻消散进了漆黑的不可能里。直到婚礼仪式大功告成的时刻到来之前，沃尔斯先生的眼睛毫不容情地盯住波利先生；一到时刻，他立即换岗下哨，往一方花纹繁富的大手帕里擤了鼻子，叹口气，环顾四周寻求沃尔斯太太的赞许与共鸣，还朝她精神抖擞地点头，像一位从来就把事事都预言成真的人。那一刻的波利先生，觉得自己像一只刚从提线上掉下来的提线木偶。可那解脱，还早着呢才等得到。
 
 ===Original===
 He became aware of Miriam breathing close to him.
@@ -1012,7 +1012,7 @@ He was silenced by the clergyman’s rapid grip directing the exchange of hands.
 ===Chinese===
 随后牧师说：「谁…把…这女…人…嫁…给…这男…人？」
 
-「这个嘛，*我*正干着呢，」沃尔斯先生说，嗓音饱满得叫人一振，一面环顾教堂。「你们瞧，我玛莎·拉金斯是嫡亲表——」
+「这个嘛，*我*正干着呢，」沃尔斯先生说，嗓音饱满得叫人一振，一面环顾教堂。「你们瞧，我跟玛莎·拉金斯是嫡亲表——」
 
 牧师手疾眼快一把引导两只手交换，把他这话掐掉了。
 
@@ -1144,7 +1144,7 @@ Mrs. Larkins passed close to Uncle Pentstemon, sobbing too earnestly to be awar
 “I was *arst*,” said Uncle Pentstemon, and brooded for a moment.
 
 ===Chinese===
-拉金斯太太紧挨着彭斯特蒙舅舅走过，哭得太极投入，没觉出他在跟前。「多—好—好—好的闺女啊！」她抽噎着。
+拉金斯太太紧挨着彭斯特蒙舅舅走过，哭得极其投入，没觉出他在跟前。「多—好—好—好的闺女啊！」她抽噎着。
 
 「没想到*我*会来吧？」彭斯特蒙舅舅说，可她人已经扫了过去，忙着抒发感情，顾不上看见他。
 
@@ -1274,7 +1274,7 @@ Miriam took the hampers, and Mr. Polly under compulsion from Mr. Voules went i
 
 「嗳！那事儿待会儿*有*的是工夫，」他说，「趁老太太没来，先把这些篮子挪开。我这儿备了份冷餐，管叫她惊得坐直。我的天！」
 
-米丽亚姆接过提篮，波利先生则在沃尔斯先生的裹挟下进了那间小前厅。一份铺张的大馅饼和一只大火腿，给拉金斯太太那份朴素的备置添了彩；一批卖相精选的酒瓶，同她为增光席面而置办的那瓶雪利酒和那瓶波特酒肩挨肩挤在一处。它们同正中央那座冰镇结婚蛋糕搁在一起，确实更相得益彰。沃尔斯太太仍旧不动声色，站在窗边，以淡淡的首肯注视着这一切。
+米丽亚姆接过提篮，波利先生则在沃尔斯先生的裹挟下进了那间小前厅。一份铺张的大馅饼和一只大火腿，给拉金斯太太那份朴素的备置添了彩；一批卖相精选的酒瓶，同她为增光席面而置办的那瓶雪利酒和那瓶波特酒肩挨肩挤在一处。它们同正中央那座糖霜结婚蛋糕搁在一起，确实更相得益彰。沃尔斯太太仍旧不动声色，站在窗边，以淡淡的首肯注视着这一切。
 
 ===Original===
 “Makes it look a bit thicker, eh?” said Mr. Voules, and blew out both his cheeks and smacked his hands together violently several times. “Surprise the old girl no end.”
@@ -1400,7 +1400,7 @@ For a time conversation was fragmentary again. But presently Mr. Voules rose fr
 
 「祝他走运！」众人说；波利先生从沃尔斯太太身后站起身，在一片热烈里和蔼地鞠了一躬。
 
-「随他怎么说吧，」拉金斯太太说，「他*就是*有福气。那姑娘是宝贝里的宝贝，一直是宝贝，打她才三岁、试着照看自己亲妹妹、从楼梯顶上一路摔到底那会儿起——摔得连外人肉眼都瞧不出一丝伤——可从那以后就总是随叫随到、总是搭手帮忙，总是收拾拾掇个不停。是件宝贝，我非说不可，是件宝贝我就要说，一点没有多给她。……
+「随他怎么说吧，」拉金斯太太说，「他*就是*有福气。那姑娘是宝贝里的宝贝，一直是宝贝，打她才三岁、试着照看自己亲妹妹、从楼梯顶上一路摔到底那会儿起——摔得连外人肉眼都瞧不出一丝伤——可从那以后就总是随叫随到、总是搭手帮忙，总是收拾拾掇个不停。是件宝贝，我非说不可，是件宝贝我就要说，一点没有多给她。……」
 
 ===Original===
 She was silenced altogether by a rapping sound that would not be denied. Mr. Voules had been struck by a fresh idea and was standing up and hammering with the bottle again.

@@ -1,4 +1,4 @@
-## III A Change of Masters / 三 换主
+## III A Change of Masters / 换主
 
 ===Original===
 We must have traveled several miles through the dark and dismal wood when we came suddenly upon a dense village built high among the branches of the trees. As we approached it my escort broke into wild shouting which was immediately answered from within, and a moment later a swarm of creatures of the same strange race as those who had captured me poured out to meet us. Again I was the center of a wildly chattering horde. I was pulled this way and that. Pinched, pounded, and thumped until I was black and blue, yet I do not think that their treatment was dictated by either cruelty or malice﻿—I was a curiosity, a freak, a new plaything, and their childish minds required the added evidence of all their senses to back up the testimony of their eyes.
@@ -20,11 +20,11 @@ He had seen me fall before the *dyryth*, and then he had been seized by a number
 “With a tail, David,” remarked Perry, “you would make a very handsome ape.”
 “Maybe we can borrow a couple,” I rejoined. “They seem to be quite the thing this season. I wonder what the creatures intend doing with us, Perry. They don’t seem really savage. What do you suppose they can be? You were about to tell me where we are when that great hairy frigate bore down upon us﻿—have you really any idea at all?”
 ===Chinese===
-“佩里！”我喊道，“亲爱的老佩里！感谢上帝你平安无事。”
-“戴维！你居然逃出来了，这可能吗？”老人踉跄着朝我扑来，张开双臂抱住我。
+「佩里！」我喊道，「亲爱的老佩里！感谢上帝你平安无事。」
+「戴维！你居然逃出来了，这可能吗？」老人踉跄着朝我扑来，张开双臂抱住我。
 他眼看着我摔倒在*德里思*面前，随后便被一群猿猴般的生物抓住，从树顶上被扛到了他们的村里。捉他的那些家伙对他那身奇怪的衣着，同捉我的一样好奇，结果也一样。我们对望一眼，都忍不住笑了。
-“再有条尾巴，戴维，”佩里说，“你就是一只非常英俊的猿猴了。”
-“也许咱们能借两条来，”我回敬道，“这一季它们看起来相当流行呢。我在想，这些家伙打算拿我们怎么办，佩里。他们好像并不真凶。你猜他们能是什么？上次那艘毛茸茸的大战舰朝我们扑过来时，你正要告诉我咱们在哪儿——你到底有点眉目没有？”
+「再有条尾巴，戴维，」佩里说，「你就是一只非常英俊的猿猴了。」
+「也许咱们能借两条来，」我回敬道，「这一季它们看起来相当流行呢。我在想，这些家伙打算拿我们怎么办，佩里。他们好像并不真凶。你猜他们能是什么？上次那艘毛茸茸的大战舰朝我们扑过来时，你正要告诉我咱们在哪儿——你到底有点眉目没有？」
 
 ===Original===
 “Yes, David,” he replied, “I know precisely where we are. We have made a magnificent discovery, my boy! We have proved that the earth is hollow. We have passed entirely through its crust to the inner world.”
@@ -33,11 +33,11 @@ He had seen me fall before the *dyryth*, and then he had been seized by a number
 “But the sun, Perry!” I urged. “How in the world can the sun shine through five hundred miles of solid crust?”
 “It is not the sun of the outer world that we see here. It is another sun﻿—an entirely different sun﻿—that casts its eternal noonday effulgence upon the face of the inner world. Look at it now, David﻿—if you can see it from the doorway of this hut﻿—and you will see that it is still in the exact center of the heavens. We have been here for many hours﻿—yet it is still noon.
 ===Chinese===
-“有，戴维，”他答道，“我确切知道我们在哪儿。我们有了一项了不起的发现，孩子！我们证明了地球是空心的。我们已经完全穿透了它的外壳，到了内心世界。”
-“佩里，你疯了！”
-“一点也没疯，戴维。我们的钻探车载着我们，在外层世界之下的外壳里穿行了两百五十英里。到那一点，它到达了五百英里厚的外壳的引力中心。在那之前我们一直在下降——所谓方向，当然只是相对的说法。随后，就在我们的座椅旋转过来的那一刻——就是那一下，让你以为我们掉了头、正朝上飞驰——我们越过了引力中心，于是，尽管我们并没有改变前进的方向，实际上却在向上行进——朝着内心世界的表面。我们一路见到的这些奇异动植物，还不足以让你相信你已不在你出生的那个世界了吗？还有那地平线——倘若我们不是确确实实站在一只圆球的内表面上，它可能呈现出我们两个都注意到的那些奇特景象吗？”
-“可太阳呢，佩里！”我急道，“太阳到底怎么能穿透五百英里厚的实心外壳照进来？”
-“我们在这里看到的，不是外层世界的太阳。它是另一个太阳——一颗截然不同的太阳——把永恒的正午的光辉投在内心世界的表面。现在就看看它吧，戴维——要是你从这窝棚门口望得见——你会发现它仍稳稳悬在天空的正中央。我们已经来了好多个钟头——可现在依然是正午。”
+「有，戴维，」他答道，「我确切知道我们在哪儿。我们有了一项了不起的发现，孩子！我们证明了地球是空心的。我们已经完全穿透了它的外壳，到了地心世界。」
+「佩里，你疯了！」
+「一点也没疯，戴维。我们的探勘器载着我们，在外层世界之下的外壳里穿行了两百五十英里。到那一点，它到达了五百英里厚的外壳的引力中心。在那之前我们一直在下降——所谓方向，当然只是相对的说法。随后，就在我们的座椅旋转过来的那一刻——就是那一下，让你以为我们掉了头、正朝上飞驰——我们越过了引力中心，于是，尽管我们并没有改变前进的方向，实际上却在向上行进——朝着地心世界的表面。我们一路见到的这些奇异动植物，还不足以让你相信你已不在你出生的那个世界了吗？还有那地平线——倘若我们不是确确实实站在一只圆球的内表面上，它可能呈现出我们两个都注意到的那些奇特景象吗？」
+「可太阳呢，佩里！」我急道，「太阳到底怎么能穿透五百英里厚的实心外壳照进来？」
+「我们在这里看到的，不是外层世界的太阳。它是另一个太阳——一颗截然不同的太阳——把永恒的正午的光辉投在地心世界的表面。现在就看看它吧，戴维——要是你从这窝棚门口望得见——你会发现它仍稳稳悬在天空的正中央。我们已经来了好多个钟头——可现在依然是正午。」
 
 ===Original===
 “And withal it is very simple, David. The earth was once a nebulous mass. It cooled, and as it cooled it shrank. At length a thin crust of solid matter formed upon its outer surface﻿—a sort of shell; but within it was partially molten matter and highly expanded gases. As it continued to cool, what happened? Centrifugal force hurled the particles of the nebulous center toward the crust as rapidly as they approached a solid state. You have seen the same principle practically applied in the modern cream separator. Presently there was only a small super-heated core of gaseous matter remaining within a huge vacant interior left by the contraction of the cooling gases. The equal attraction of the solid crust from all directions maintained this luminous core in the exact center of the hollow globe. What remains of it is the sun you saw today﻿—a relatively tiny thing at the exact center of the earth. Equally to every part of this inner world it diffuses its perpetual noonday light and torrid heat.
@@ -46,10 +46,10 @@ He had seen me fall before the *dyryth*, and then he had been seized by a number
 “Who can tell?” he rejoined. “They may constitute the link between ape and man, all traces of which have been swallowed by the countless convulsions which have racked the outer crust, or they may be merely the result of evolution along slightly different lines﻿—either is quite possible.”
 Further speculation was interrupted by the appearance of several of our captors before the entrance of the hut. Two of them entered and dragged us forth. The perilous pathways and the surrounding trees were filled with the black ape-men, their females, and their young. There was not an ornament, a weapon, or a garment among the lot.
 ===Chinese===
-“而且道理极简单，戴维。地球当年是一团星云状的物质。它冷却，冷却时便收缩。终于，一层薄薄的固体物质外壳在它的外表面上形成了——像一只壳；壳内则是部分熔融的物质和高度膨胀的气体。它继续冷却下去，会发生什么？离心力把星云中心的粒子甩向外壳，其速度之快，不亚于它们逼近固态的速度。同样的原理，你在现代的奶油分离机里见到过实际应用。不久，内部只剩下一小团过热的气体核心，悬在冷却气体收缩后留下的巨大空腔之中。固体外壳从四面八方发出的相等的引力，把这团发光的核心固定在空心地球的正中心。它剩下的部分，就是你今天见到的太阳——一件相当小的东西，悬在地球的正中心。它把永恒的正午之光和酷热，均等地洒向内心世界的每一个角落。”
-“这个内心世界冷却到可以养育动物生命的程度，想必是在外壳上出现生命之后许久许久；可是同样的力量在这里起过作用，这一点从我们已见到的动植物造化的相似形态上看得出来。拿袭击我们的那头巨兽来说，毫无疑问，它是外壳后上新世时期大地懒（Megatherium）的翻版——大地懒的化石骨架曾在南美洲被发现。”
-“可这片林子里的这些怪模怪样的居民呢？”我追问道，“他们总不会在地球历史上有什么对应之物吧。”
-“谁说得准？”他答道，“他们可能正是猿与人之间的那一环，其全部痕迹都已被撼动外壳的无数次剧变吞没；也可能只是沿略不同的路线演化的结果——两种可能都不小。”
+「而且道理极简单，戴维。地球当年是一团星云状的物质。它冷却，冷却时便收缩。终于，一层薄薄的固体物质外壳在它的外表面上形成了——像一只壳；壳内则是部分熔融的物质和高度膨胀的气体。它继续冷却下去，会发生什么？离心力把星云中心的粒子甩向外壳，其速度之快，不亚于它们逼近固态的速度。同样的原理，你在现代的奶油分离机里见到过实际应用。不久，内部只剩下一小团过热的气体核心，悬在冷却气体收缩后留下的巨大空腔之中。固体外壳从四面八方发出的相等的引力，把这团发光的核心固定在空心地球的正中心。它剩下的部分，就是你今天见到的太阳——一件相当小的东西，悬在地球的正中心。它把永恒的正午之光和酷热，均等地洒向地心世界的每一个角落。」
+「这个地心世界冷却到可以养育动物生命的程度，想必是在外壳上出现生命之后许久许久；可是同样的力量在这里起过作用，这一点从我们已见到的动植物造化的相似形态上看得出来。拿袭击我们的那头巨兽来说，毫无疑问，它是外壳后上新世时期大地懒（Megatherium）的翻版——大地懒的化石骨架曾在南美洲被发现。」
+「可这片林子里的这些怪模怪样的居民呢？」我追问道，「他们总不会在地球历史上有什么对应之物吧。」
+「谁说得准？」他答道，「他们可能正是猿与人之间的那一环，其全部痕迹都已被撼动外壳的无数次剧变吞没；也可能只是沿略不同的路线演化的结果——两种可能都不小。」
 进一步的猜测被打断了——几个捕捉我们的人出现在窝棚门口。其中两个进来，把我们拖了出去。那些危险的通路和四周的树上，挤满了黑皮肤的猿人，还有他们的雌性和幼崽。这一大群里，没有一件饰物、一件武器、一片衣裳。
 
 ===Original===
@@ -59,11 +59,11 @@ We were not long in learning. As on the occasion of our trip to the village we w
 Twice my bearers missed their footing, and my heart ceased beating as we plunged toward instant death among the tangled deadwood beneath. But on both occasions those lithe, powerful tails reached out and found sustaining branches, nor did either of the creatures loosen their grasp upon me. In fact, it seemed that the incidents were of no greater moment to them than would be the stubbing of one’s toe at a street crossing in the outer world﻿—they but laughed uproariously and sped on with me.
 For some time they continued through the forest﻿—how long I could not guess for I was learning, what was later borne very forcefully to my mind, that time ceases to be a factor the moment means for measuring it cease to exist. Our watches were gone, and we were living beneath a stationary sun. Already I was puzzled to compute the period of time which had elapsed since we broke through the crust of the inner world. It might be hours, or it might be days﻿—who in the world could tell where it was always noon! By the sun, no time had elapsed﻿—but my judgment told me that we must have been several hours in this strange world.
 ===Chinese===
-“在造物的阶梯上相当低等。”佩里评论道。
-“可要收拾咱们，也绰绰有余了。”我答道，“你说他们打算拿我们怎么办？”
+「在造物的阶梯上相当低等。」佩里评论道。
+「可要收拾咱们，也绰绰有余了。」我答道，「你说他们打算拿我们怎么办？」
 我们没多久就知道了。同上次去村子时一样，我们被两个强壮的家伙一把抓起，从树顶上呼啸而去，我们周围和身后，一群油光乌黑、猿猴似的东西叽叽喳喳、哇啦哇啦、龇牙咧嘴地追赶着。
 搬运我的家伙有两次失了脚，我们朝下面缠结的枯木间直坠下去，眼看当场就要没命，我的心都停止了跳动。可那两次，都有一条条柔韧有力的尾巴伸出去，找到了可以攀住的树枝；两个家伙也谁都没有松开抓我的手。事实上，这些意外在他们看来，似乎不比在外层世界过马路时踢了一下脚趾更了不起——他们只是放声大笑，带着我继续飞奔。
-他们在森林里走了好一阵——走了多久我猜不出，因为我正在领会一件后来深深印进我脑子的事：计量时间的手段一消失，时间就不再是一个因素。我们的表都不见了，我们又生活在一轮不动的太阳底下。自从突破内心世界的外壳以来，究竟过了多久，我已经算不清了。也许是几个钟头，也许是好几天——在永远是正午的地方，天知道谁能说得清！按太阳算，半点时间也没过去——可我的判断告诉我，我们在这个奇怪的世界里想必已有好几个钟头了。
+他们在森林里走了好一阵——走了多久我猜不出，因为我正在领会一件后来深深印进我脑子的事：计量时间的手段一消失，时间就不再是一个因素。我们的表都不见了，我们又生活在一轮不动的太阳底下。自从突破地心世界的外壳以来，究竟过了多久，我已经算不清了。也许是几个钟头，也许是好几天——在永远是正午的地方，天知道谁能说得清！按太阳算，半点时间也没过去——可我的判断告诉我，我们在这个奇怪的世界里想必已有好几个钟头了。
 
 ===Original===
 Presently the forest terminated, and we came out upon a level plain. A short distance before us rose a few low, rocky hills. Toward these our captors urged us, and after a short time led us through a narrow pass into a tiny, circular valley. Here they got down to work, and we were soon convinced that if we were not to die to make a Roman holiday, we were to die for some other purpose. The attitude of our captors altered immediately as they entered the natural arena within the rocky hills. Their laughter ceased. Grim ferocity marked their bestial faces﻿—bared fangs menaced us.
@@ -96,6 +96,6 @@ Their only redeeming feature lay in the development of the head above and back o
 Their arms and necks were encircled by many ornaments of metal﻿—silver predominating﻿—and on their tunics were sewn the heads of tiny reptiles in odd and rather artistic designs. They talked among themselves as they marched along on either side of us, but in a language which I perceived differed from that employed by our fellow prisoners. When they addressed the latter they used what appeared to be a third language, and which I later learned is a mongrel tongue rather analogous to the Pidgin-English of the Chinese coolie.
 How far we marched I have no conception, nor has Perry. Both of us were asleep much of the time for hours before a halt was called﻿—then we dropped in our tracks. I say “for hours,” but how may one measure time where time does not exist! When our march commenced the sun stood at zenith. When we halted our shadows still pointed toward nadir. Whether an instant or an eternity of earthly time elapsed who may say. That march may have occupied nine years and eleven months of the ten years that I spent in the inner world, or it may have been accomplished in the fraction of a second﻿—I cannot tell. But this I do know that since you have told me that ten years have elapsed since I departed from this earth I have lost all respect for time﻿—I am commencing to doubt that such a thing exists other than in the weak, finite mind of man.
 ===Chinese===
-他们唯一可取之处在于耳朵上方和后部头颅的发育。在这一方面，他们同我们相比毫不逊色于人。他们穿一种齐膝的薄布束腰外衣，里面只围一条同样料子的遮羞布，脚上穿着用这内心世界某种巨兽的厚皮做的鞋。
+他们唯一可取之处在于耳朵上方和后部头颅的发育。在这一方面，他们同我们相比毫不逊色于人。他们穿一种齐膝的薄布束腰外衣，里面只围一条同样料子的遮羞布，脚上穿着用这地心世界某种巨兽的厚皮做的鞋。
 他们的手臂和脖子上套着许多金属饰物——以白银居多——束腰外衣上缝着小爬虫的头，拼出种种古怪而颇有艺术趣味的花样。他们行军时走在我们两侧，彼此交谈，用的语言我听得出同我们的难友所说的不同。他们同难友讲话时，用的似乎是第三种语言，我后来得知，那是一种混杂语，颇似中国苦力的洋泾浜英语。
-我们走了多远，我说不上，佩里也说不上。停下之前的好些钟头里，我们俩大半时间都是边走边睡——随后便一头栽倒在原地。我说“好些钟头”，可在一个不存在时间的地方，又怎能计量时间！行军开始时，太阳悬在天顶。我们停下时，我们的影子仍旧指向天底。究竟过去了一瞬还是一永恒，谁说得上呢。那次行军也许占去了我在内心世界那十年的九年零十一个月，也许只用了不到弹指一瞬——我说不清。可这一点我确知不疑：自从你告诉我，自我离开地球以来已过去十年，我就对时间失去了全部敬意——我开始怀疑，除了在人类软弱有限的心智里，这种东西是否真的存在。
+我们走了多远，我说不上，佩里也说不上。停下之前的好些钟头里，我们俩大半时间都是边走边睡——随后便一头栽倒在原地。我说「好些钟头」，可在一个不存在时间的地方，又怎能计量时间！行军开始时，太阳悬在天顶。我们停下时，我们的影子仍旧指向天底。究竟过去了一瞬还是一永恒，谁说得上呢。那次行军也许占去了我在地心世界那十年的九年零十一个月，也许只用了不到弹指一瞬——我说不清。可这一点我确知不疑：自从你告诉我，自我离开地球以来已过去十年，我就对时间失去了全部敬意——我开始怀疑，除了在人类软弱有限的心智里，这种东西是否真的存在。

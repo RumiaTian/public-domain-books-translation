@@ -6,7 +6,7 @@ Crash went the bells from All Saints tower; "One, two, three, four, five, six, s
 The crowd parted, the children scattered their flowers, and the bride passed out of the church leaning on the arm of her newly-made husband.
 
 ===Chinese===
-诸圣教堂钟楼的钟轰然炸响；老圣克莱门特教堂的钟应声叮当作响："一、二、三、四、五、六、七、八"；随后诸圣教堂又是一阵齐鸣。
+诸圣教堂钟楼的钟轰然炸响；老圣克莱门特教堂的钟应声叮当作响：「一、二、三、四、五、六、七、八」；随后诸圣教堂又是一阵齐鸣。
 
 人群分开来，孩子们撒出手中的花朵，新娘挽着新婚丈夫的手臂，走出了教堂。
 
@@ -32,7 +32,7 @@ Between the bride and bridegroom there was just that amount of likeness that mig
 And then they fell to discussing sundry scraps of gossip afloat in society respecting the bride and her family; how that since Lord Culvers's second marriage, his home had not been exactly a paradise to him, for Ida, in spite of her loveliness, had a temper and a will of her own, and had known how to stand up not only for her own rights, but also for those of her twin-sister, Juliet.
 
 ===Chinese===
-"门当户对的一桩婚事；她有钱，他将有爵位。"几位婚礼宾客一面在马车里坐定，一面如此说道。那些马车要把他们从教堂送到城外两英里的一座宅子——宅子是别人借给卡尔弗斯勋爵供此场合之用的。
+「门当户对的一桩婚事；她有钱，他将有爵位。」几位婚礼宾客一面在马车里坐定，一面如此说道。那些马车要把他们从教堂送到城外两英里的一座宅子——宅子是别人借给卡尔弗斯勋爵供此场合之用的。
 
 随后他们便谈论起上流社会中流传的关于新娘及其家人的种种闲言碎语；譬如说，自从卡尔弗斯勋爵续弦之后，那个家对他来说实在算不上乐园，因为艾达尽管美貌可爱，却自有脾气和主见，而且懂得如何不但维护自己的权利，也维护她孪生妹妹朱莉叶（Juliet）的权利。
 
@@ -42,7 +42,7 @@ And then they fell to discussing sundry scraps of gossip afloat in society respe
 And from that they drifted on to the discussion of other items in Lord Culvers's family life, his own placid, easygoing temper as compared with the restless, excitable temperament of his first wife—a temperament which there could not be a doubt she had bequeathed, together with her beauty, to her daughters.
 
 ===Chinese===
-"想想看，他那样身份的人，竟娶了自己女儿的家庭女教师兼陪护人。"一位上了年纪的守寡老夫人说道。换了是她，倒是一点也不介意亲自去做第二任卡尔弗斯夫人呢。
+「想想看，他那样身份的人，竟娶了自己女儿的家庭女教师兼陪护人。」一位上了年纪的守寡老夫人说道。换了是她，倒是一点也不介意亲自去做第二任卡尔弗斯夫人呢。
 
 由此他们又慢慢谈到卡尔弗斯勋爵家庭生活的其他种种：他本人脾性平和、随遇而安，相形之下，他的前妻却是个坐立不安、一触即跳的性子——毫无疑问，这性子连同她的美貌，一并传给了她的女儿们。
 
@@ -52,9 +52,9 @@ And from that they drifted on to the discussion of other items in Lord Culvers's
 "To think," chimed in another, "that Ida chose to be married at Hastings for the whole and sole reason that her mother lies buried in All Saints churchyard! If she had been my daughter I would not have given way to such a ridiculous whim. But there, everyone knows how completely Lord Culvers is ruled by his womenkind."
 
 ===Chinese===
-"她们若不是美人儿又是女继承人，"一人说，"谁也受不了她们那些古怪的念头和癖性。"
+「她们若不是美人儿又是女继承人，」一人说，「谁也受不了她们那些古怪的念头和癖性。」
 
-"想想看，"另一人附和道，"艾达偏要在黑斯廷斯（Hastings）完婚，唯一的原因竟是她母亲安葬在诸圣教堂的墓园里！她若是我女儿，我才不会由着这么个荒唐念头胡来。不过嘛，谁都知道卡尔弗斯勋爵家里的事，完全是他家女眷们说了算。"
+「想想看，」另一人附和道，「艾达偏要在黑斯廷斯（Hastings）完婚，唯一的原因竟是她母亲安葬在诸圣教堂的墓园里！她若是我女儿，我才不会由着这么个荒唐念头胡来。不过嘛，谁都知道卡尔弗斯勋爵家里的事，完全是他家女眷们说了算。」
 
 ===Original===
 Assuredly it seemed an odd fancy for a bride to choose the church for her wedding, for the reason that the funeral service had been read over her mother's coffin in the chancel of that church, some twenty years back.
@@ -76,9 +76,9 @@ But that was exactly what she did mean to do. She stooped—for he was a short m
 ===Chinese===
 令大家诧异的是，当她换好旅行装束下楼来时——一身素净的灰色衣裙，头戴帽子——手里仍捧着那束美丽的兰花和橙花花球。
 
-"你拿它怎么办呢，艾达？"一位女傧相迎上前来问道，"你总不至于真要把它带走吧？"
+「你拿它怎么办呢，艾达？」一位女傧相迎上前来问道，「你总不至于真要把它带走吧？」
 
-可她恰恰正是这个意思。她弯下身去——因为父亲个子矮——吻了吻他，然后相当拘谨地同继母握了握手，接着走到妹妹跟前，给了她长长的一吻。这一吻实实在在是一道诀别和一声"愿上天保佑你！"虽然两人谁也没有说一个字。
+可她恰恰正是这个意思。她弯下身去——因为父亲个子矮——吻了吻他，然后相当拘谨地同继母握了握手，接着走到妹妹跟前，给了她长长的一吻。这一吻实实在在是一道诀别和一声「愿上天保佑你！」虽然两人谁也没有说一个字。
 
 ===Original===
 It was at the door of the carriage that stood waiting to convey her and her husband to the railway station, en route for the Swiss lakes, that the destination of the bridal bouquet was to be revealed.
@@ -88,7 +88,7 @@ It was at the door of the carriage that stood waiting to convey her and her husb
 ===Chinese===
 马车正候在门口，要送她和丈夫去火车站，取道前往瑞士的湖区——就在这马车门前，新娘花束的去向揭晓了。
 
-"塞夫顿，"姑娘转身对丈夫说，语气里命令的成分多于请求，"你吩咐车夫先驶去诸圣教堂墓园好吗——我要把这些花放在我母亲的坟上。"
+「塞夫顿，」姑娘转身对丈夫说，语气里命令的成分多于请求，「你吩咐车夫先驶去诸圣教堂墓园好吗——我要把这些花放在我母亲的坟上。」
 
 ===Original===
 The guests assembled under the porch, with their rice and old satin shoes, exchanged glances. It was like the sound of a funeral-bell in the midst of a feast.
@@ -98,13 +98,13 @@ The guests assembled under the porch, with their rice and old satin shoes, excha
 ===Chinese===
 聚在门廊下的宾客们，手里拿着大米和旧缎鞋，面面相觑。这情形宛如盛宴之中响起了一声丧钟。
 
-"我亲爱的宝贝！"卡尔弗斯夫人大声嚷道，绸衣丝绒窸窣作响地抢上前来，"让别人替你去放就是了！"然而艾达不屑作答，车夫扬鞭催马，她便转向站在她肘边、正竭力望着心爱的姐姐直到最后一眼的朱莉叶，感叹道："唉，她这些古怪念头！究竟是从哪儿来的呢？"
+「我亲爱的宝贝！」卡尔弗斯夫人大声嚷道，绸衣丝绒窸窣作响地抢上前来，「让别人替你去放就是了！」然而艾达不屑作答，车夫扬鞭催马，她便转向站在她肘边、正竭力望着心爱的姐姐直到最后一眼的朱莉叶，感叹道：「唉，她这些古怪念头！究竟是从哪儿来的呢？」
 
 ===Original===
 "From my father, of course," answered Juliet, promptly; "his odd fancies are only too well known." And the tone in which she spoke the words gave as their undercurrent of meaning: "If it had not been for my father's odd fancies, you would be Miss Pigott at the present moment, our devoted and obedient chaperon, writing our letters for us, doing everything in fact that we didn't feel inclined to do, and showering gratitude upon us in return for our odds and ends of silks and laces."
 
 ===Chinese===
-"当然是从我父亲那儿来的，"朱莉叶立刻答道，"他的古怪念头可是无人不晓。"她说这话的语气里，底下潜着的意思是："若不是因为我父亲的古怪念头，你这会儿还是皮戈特小姐（Miss Pigott）呢，还是我们尽心尽力的听话陪护人，替我们写信，实际上替我们做一切我们自己懒得动手的事，为我们那些零碎的丝绸花边对我们千恩万谢。"
+「当然是从我父亲那儿来的，」朱莉叶立刻答道，「他的古怪念头可是无人不晓。」她说这话的语气里，底下潜着的意思是：「若不是因为我父亲的古怪念头，你这会儿还是皮戈特小姐（Miss Pigott）呢，还是我们尽心尽力的听话陪护人，替我们写信，实际上替我们做一切我们自己懒得动手的事，为我们那些零碎的丝绸花边对我们千恩万谢。」
 
 ===Original===
 These two sisters resembled each other in face and figure as only twin sisters could; Juliet, in fact, might have been called the replica of Ida, with license, however, given to the artist to repeat his original design with a lighter brush and in slightly brighter colour. And not alone in face and figure was their twinship proclaimed, in temperament and character the same striking resemblance was apparent. Each was bright, gay, imaginative, quick-tempered and quick-witted, and, as a rule, the wishes and opinions of one might have been taken without a question as the wishes and opinions of the other. What of seriousness, if any, might lie beneath their apparently reckless gaiety of mood and manner would have been a difficult question for even their most intimate friends to determine.
@@ -118,7 +118,7 @@ The cloud that had gathered on Juliet's face as she had kissed her farewell to h
 It was too tempting! Something she must do, someone she must stir into animation, or she would become drowsy and stupid, like the rest.
 
 ===Chinese===
-朱莉叶吻别姐姐时聚在脸上的阴云，随着载走姐姐的马车声消散了。她环顾四周的宾客。在她看来，他们个个多少显出倦怠或郁郁寡欢的神色。就连父亲那张安详的、带着慈祥微笑的脸，也分明罩着一层倦意——那神色像言语一样明白地说："老天爷，但愿这场吵闹折腾赶紧完了，我好悄悄溜到安乐椅上去抽支雪茄。"
+朱莉叶吻别姐姐时聚在脸上的阴云，随着载走姐姐的马车声消散了。她环顾四周的宾客。在她看来，他们个个多少显出倦怠或郁郁寡欢的神色。就连父亲那张安详的、带着慈祥微笑的脸，也分明罩着一层倦意——那神色像言语一样明白地说：「老天爷，但愿这场吵闹折腾赶紧完了，我好悄悄溜到安乐椅上去抽支雪茄。」
 
 这太诱人了！她非得做点什么，非得逗得谁活跃起来不可，不然她也要变得昏昏欲睡、呆头呆脑，跟其余人一样了。
 
@@ -132,7 +132,7 @@ So she crossed the room to her father's side, a vision of poetic loveliness in h
 "Father," she said, in the quiet, cooing voice she generally affected when one of her most tricksy moods was upon her, "about twenty names have just come into my head—of people who ought to have been asked today. And they all begin with an *N*! Is it possible that when Ida and I made out the list we turned over two leaves of the visiting-book together, and so went on from *M* to *O*? There'll be no end of botherations when we get back to town."
 
 ===Chinese===
-"父亲，"她说，用的是她最淘气的性子上来时惯常装出的那种轻柔咕哝的嗓音，"我刚想起来大约二十个名字——都是今天本该邀请的人。而且他们全都以 *N* 开头！会不会是艾达和我开列名单的时候，一齐翻过了名册的两页，从 *M* 直接跳到了 *O*？等我们回到城里，麻烦可没完没了。"
+「父亲，」她说，用的是她最淘气的性子上来时惯常装出的那种轻柔咕哝的嗓音，「我刚想起来大约二十个名字——都是今天本该邀请的人。而且他们全都以 *N* 开头！会不会是艾达和我开列名单的时候，一齐翻过了名册的两页，从 *M* 直接跳到了 *O*？等我们回到城里，麻烦可没完没了。」
 
 ===Original===
 Lord Culvers's benignant smile vanished. Nature had sent him into the world with a disposition as peaceful and placid as a still lake amid mountains, and Fate had linked his lot with temperaments as restless and turbulent as the ocean itself. Was life for him to be forever whirlpool and worry?
@@ -150,7 +150,7 @@ An exclamation of annoyance rose to his lips. A voice, however, over Juliet's sh
 The speaker was a man of about eight-and-twenty, a tall, well-built young fellow, with crisp, curly hair of a reddish-brown, and very prominent, very bright, brown eyes. His face was of the type one sees in classic pictures or Roman sculpture, and that one associates with the helmet, spear, and shield of Mars, or of Hector, or Achilles. And lo! he came of a race that had been moneygrubbers for generations—the Redways of London, Liverpool, and New York, world-renowned as merchant-princes, and of late years as financiers and bankers.
 
 ===Chinese===
-"朱莉叶，"那声音说，"到花园里来一会儿。我有话专门要跟你说。此前一直没找到机会。"
+「朱莉叶，」那声音说，「到花园里来一会儿。我有话专门要跟你说。此前一直没找到机会。」
 
 说话的是个二十八岁左右的男子，高大健壮的年轻人，一头红棕色的鬈发干爽浓密，一双十分突出、炯炯有神的棕色眼睛。他的脸是那种人们在古典绘画或罗马雕塑中见到的类型，令人联想到战神玛尔斯或赫克托耳、阿喀琉斯的头盔、长矛与盾牌。可是瞧！他竟出身于一代代刮地三尺攒钱的家族——伦敦、利物浦和纽约的雷德韦家族（the Redways），作为商业巨子享誉全球，近年来又以金融家和银行家的身份闻名。
 
@@ -176,7 +176,7 @@ The trees it owned to were ill-grown and but few in number, consequently, althou
 ===Chinese===
 宅子里长的树木发育不良，数量又少，因此，虽然六月的阳光已经开始西斜，毫无荫蔽的草坪和砾石小径作为散步去处并不诱人。
 
-"哎呀，我的皮肤！"朱莉叶嚷道，把那束茶玫瑰斜遮在脸上，领路穿过草坪，走向草坪尽头的一座小凉亭。
+「哎呀，我的皮肤！」朱莉叶嚷道，把那束茶玫瑰斜遮在脸上，领路穿过草坪，走向草坪尽头的一座小凉亭。
 
 ===Original===
 "Never mind about your complexion just for once," said the young man, almost irritably; "I want to know about this wedding. Last night, you know, I couldn't get you alone for five minutes. I was never more astounded in my life than when I had your letter, six weeks ago, just as I was starting for home. Why, when I left for the Cape, it was not even talked about. You knew next to nothing of this cousin of yours."
@@ -184,9 +184,9 @@ The trees it owned to were ill-grown and but few in number, consequently, althou
 "That was because he was always away with his regiment, you know. But we had always heard that he was charming, and delightful, and fascinating"—this with a mischievous side-glance at her companion—"and when father asked him to spend Christmas with us, at Dering, I jumped and clapped my hands, and ordered the loveliest tea-gowns and ball-dresses, and—"
 
 ===Chinese===
-"就这一次，别管你的皮肤了，"年轻人说道，几乎有些恼怒，"我想知道这门婚事的来龙去脉。你知道，昨天晚上我连五分钟都没能单独跟你待在一起。六个星期前接到你的信时，我这一辈子从没那么吃惊过——那会儿我正要动身回家。嗨，我动身去好望角的时候，这事连影儿都没有呢。你对你这位表哥几乎一无所知。"
+「就这一次，别管你的皮肤了，」年轻人说道，几乎有些恼怒，「我想知道这门婚事的来龙去脉。你知道，昨天晚上我连五分钟都没能单独跟你待在一起。六个星期前接到你的信时，我这一辈子从没那么吃惊过——那会儿我正要动身回家。嗨，我动身去好望角的时候，这事连影儿都没有呢。你对你这位表哥几乎一无所知。」
 
-"那是因为他总是跟着团队在外驻扎，你知道的。可我们一直听说他有魅力、讨人喜欢、迷人得很"——说着朝同伴淘气地瞟了一眼——"所以父亲请他到迪林跟我们一起过圣诞时，我又蹦又拍手，马上订做了最漂亮的茶会礼服和舞会裙子，还有——"
+「那是因为他总是跟着团队在外驻扎，你知道的。可我们一直听说他有魅力、讨人喜欢、迷人得很」——说着朝同伴淘气地瞟了一眼——「所以父亲请他到迪林跟我们一起过圣诞时，我又蹦又拍手，马上订做了最漂亮的茶会礼服和舞会裙子，还有——」
 
 ===Original===
 "Do be serious a moment, Juliet; I want information. Remember, I know next to nothing how the thing came about."
@@ -196,9 +196,9 @@ The trees it owned to were ill-grown and but few in number, consequently, althou
 Clive made a gesture of annoyance.
 
 ===Chinese===
-"严肃一点，就一会儿，朱莉叶；我要打听情况。记住，这事是怎么成的，我几乎一无所知。"
+「严肃一点，就一会儿，朱莉叶；我要打听情况。记住，这事是怎么成的，我几乎一无所知。」
 
-"哦，这个嘛，我想是按平常的路子成的吧。不用说他向她求婚，她答应了。总不会是她向他求的婚。"
+「哦，这个嘛，我想是按平常的路子成的吧。不用说他向她求婚，她答应了。总不会是她向他求的婚。」
 
 克莱夫做了个懊恼的手势。
 
@@ -210,11 +210,11 @@ Juliet arched her eyebrows at him.
 "Why, what is the matter with him?" she exclaimed. "Our first cousin, next heir to the title, handsome, good talker, plays tennis delightfully, sings divinely! Why, I nearly fell in love with him myself."
 
 ===Chinese===
-"想想看，艾达竟把自己糟蹋给这样一个男人！"他低声说道，语气压抑。
+「想想看，艾达竟把自己糟蹋给这样一个男人！」他低声说道，语气压抑。
 
 朱莉叶朝他扬起眉毛。
 
-"哟，他有什么不好？"她嚷道，"我们的嫡亲表哥，爵位的下一顺位继承人，人又英俊，会说话，网球打得棒极了，唱歌好听得像天使！说真的，我自己都差点爱上他呢。"
+「哟，他有什么不好？」她嚷道，「我们的嫡亲表哥，爵位的下一顺位继承人，人又英俊，会说话，网球打得棒极了，唱歌好听得像天使！说真的，我自己都差点爱上他呢。」
 
 ===Original===
 Here she threw another mischievous side-glance at her companion, a glance, however, which was lost on him. They were now seated side by side in the arbour, and Clive was leaning forward with his elbows on his knees, his hands half covering his face.
@@ -234,7 +234,7 @@ Presently, he had another question to ask. It was:
 ===Chinese===
 不一会儿，他又有问题要问了。那就是：
 
-"是什么事让艾达那么急匆匆地从佛罗伦萨（Florence）赶回家来的？你如果记得的话，我动身去好望角的时候，她刚心血来潮，认定自己非当画家不可，飞去了佛罗伦萨的美术馆学画。"
+「是什么事让艾达那么急匆匆地从佛罗伦萨（Florence）赶回家来的？你如果记得的话，我动身去好望角的时候，她刚心血来潮，认定自己非当画家不可，飞去了佛罗伦萨的美术馆学画。」
 
 ===Original===
 "There go the Bethunes," said Juliet, "in the brightest of grass-greens—to match the buttercup tint of their complexions, I suppose. And there go the Murrays, in bluish-green and yellow, like so many tomtits."
@@ -242,7 +242,7 @@ Presently, he had another question to ask. It was:
 From the arbour in which they were seated they could get a clear view of the drive, adown which the carriages of departing guests were now beginning to roll.
 
 ===Chinese===
-"贝休恩一家走了，"朱莉叶说，"穿着最鲜亮的草绿色——我猜是为了衬她们那毛茛花似的肤色。还有默里一家，穿的是蓝绿色配黄色，活像一群青山雀。"
+「贝休恩一家走了，」朱莉叶说，「穿着最鲜亮的草绿色——我猜是为了衬她们那毛茛花似的肤色。还有默里一家，穿的是蓝绿色配黄色，活像一群青山雀。」
 
 从他们坐的凉亭里，可以清楚望见宅前的车道，告辞宾客的马车正开始一辆辆驶下车道。
 
@@ -254,19 +254,19 @@ Again Clive made an impatient movement.
 ===Chinese===
 克莱夫又不耐烦地动了一下。
 
-"请你回答我的问题好不好，朱莉叶？"他说，语气里透着恼意。
+「请你回答我的问题好不好，朱莉叶？」他说，语气里透着恼意。
 
 ===Original===
 "Oh, what was it? There go the St. Johns, in salmon-pink, both of them, and they're fifty if they're a day! Oh, I beg your pardon. What brought Ida back from Florence, did you say? My letters, I suppose. I used to fill pages with rapturous accounts of Sefton and his many good qualities, and I dare say she thought she would like to come and see him for herself. Oh, then, too, I told her how disagreeable Peggy had been over one or two things, and I suppose she thought she had better come home and take her in hand for a while."
 
 ===Chinese===
-"哦，是什么来着？圣约翰夫妇走了，两人都一身鲑鱼粉红，年纪少说也有五十了！哦，对不起。你说什么把艾达从佛罗伦萨召回来的？我想是我的信吧。我从前一封封写满了对塞夫顿和他种种优点的热烈赞美，我猜她就想着要亲眼来看看他本人。哦，还有，我也告诉过她佩吉在一两件事上多么讨厌，我猜她就觉得最好回家来管她一阵子。"
+「哦，是什么来着？圣约翰夫妇走了，两人都一身鲑鱼粉红，年纪少说也有五十了！哦，对不起。你说什么把艾达从佛罗伦萨召回来的？我想是我的信吧。我从前一封封写满了对塞夫顿和他种种优点的热烈赞美，我猜她就想着要亲眼来看看他本人。哦，还有，我也告诉过她佩吉在一两件事上多么讨厌，我猜她就觉得最好回家来管她一阵子。」
 
 ===Original===
 "Peggy" was the nickname that the young ladies had bestowed upon Miss Pigott in the days of her chaperonage and general usefulness. They preferred to retain the name now that Miss Pigott had become Lady Culvers, and occasionally brought it out with admirable effect.
 
 ===Chinese===
-"佩吉"是姐妹俩在皮戈特小姐充当陪护人、里外一把抓的那些日子里给她起的绰号。如今皮戈特小姐已成了卡尔弗斯夫人，她们仍愿意沿用这个名字，时不时拿出来用上一用，效果妙不可言。
+「佩吉」是姐妹俩在皮戈特小姐充当陪护人、里外一把抓的那些日子里给她起的绰号。如今皮戈特小姐已成了卡尔弗斯夫人，她们仍愿意沿用这个名字，时不时拿出来用上一用，效果妙不可言。
 
 ===Original===
 "And I suppose," said Clive, slowly, "when she came back that man was staying down in Northamptonshire with you, she was caught by his surface attractions, and before anyone could say a word the thing was done. It's a marvel to me that your father did not put his veto on it at the outset."
@@ -274,9 +274,9 @@ Again Clive made an impatient movement.
 "Father!" exclaimed Juliet. "Why, he was delighted. He knows that Sefton must sooner or later come in for the title, and for Dering, too, and that he hasn't money enough to keep it up, and it seemed to him a splendid arrangement that Ida's money should be kept in the family. There go the Conroys! Oh, that girl has been lead-pencilling her dimple again, one can see it a mile off! Everyone's going, I think. I'd better go back to the house now. Peggy will be thinking too much of herself if I leave her to say the goodbyes entirely on her own account."
 
 ===Chinese===
-"而且我猜，"克莱夫慢慢地说，"她回来的时候，那人正住在北安普敦郡你们家里，她被他表面的魅力迷住了，还没等谁来得及说一句话，事情就成了。你父亲当初没有否决这门亲事，我觉得真是个奇迹。"
+「而且我猜，」克莱夫慢慢地说，「她回来的时候，那人正住在北安普敦郡你们家里，她被他表面的魅力迷住了，还没等谁来得及说一句话，事情就成了。你父亲当初没有否决这门亲事，我觉得真是个奇迹。」
 
-"父亲！"朱莉叶嚷道，"嗐，他高兴着呢。他知道塞夫顿迟早要继承爵位，还有迪林，也知道他自己没有足够的钱维持那份家业，所以在他看来，让艾达的钱留在家门里，是个再好不过的安排。康罗伊一家走了！哦，那姑娘又拿铅笔画酒窝了，一英里外都看得出来！我看人都走得差不多了。我最好现在回宅子里去。要是把送客的事全丢给佩吉一个人，她可要太把自己当回事了。"
+「父亲！」朱莉叶嚷道，「嗐，他高兴着呢。他知道塞夫顿迟早要继承爵位，还有迪林，也知道他自己没有足够的钱维持那份家业，所以在他看来，让艾达的钱留在家门里，是个再好不过的安排。康罗伊一家走了！哦，那姑娘又拿铅笔画酒窝了，一英里外都看得出来！我看人都走得差不多了。我最好现在回宅子里去。要是把送客的事全丢给佩吉一个人，她可要太把自己当回事了。」
 
 ===Original===
 They both rose. Juliet made one step forward, then paused.
@@ -286,7 +286,7 @@ They both rose. Juliet made one step forward, then paused.
 ===Chinese===
 两人都站起身。朱莉叶迈出一步，又停住了。
 
-"等一下，克莱夫，"她说，"你问了我没完没了的问题——哦，掰手指头都数不清——现在请你回答一个好不好？你为什么这么不喜欢塞夫顿？你是不是真的知道他有什么把柄？"
+「等一下，克莱夫，」她说，「你问了我没完没了的问题——哦，掰手指头都数不清——现在请你回答一个好不好？你为什么这么不喜欢塞夫顿？你是不是真的知道他有什么把柄？」
 
 ===Original===
 Clive flushed a deep red, and for a moment did not speak.
@@ -296,7 +296,7 @@ Clive flushed a deep red, and for a moment did not speak.
 ===Chinese===
 克莱夫涨红了脸，一时没有说话。
 
-"照你自己的说法，"姑娘接着说，"你只是在社交场合偶尔碰到过他。实在不可能有什么可以指责他的地方，要不然，你放心，我们那些好心的朋友们，变着法儿也准会在恭贺我们这门亲事的时候说出来的。"
+「照你自己的说法，」姑娘接着说，「你只是在社交场合偶尔碰到过他。实在不可能有什么可以指责他的地方，要不然，你放心，我们那些好心的朋友们，变着法儿也准会在恭贺我们这门亲事的时候说出来的。」
 
 ===Original===
 Clive drew a long breath.
@@ -306,7 +306,7 @@ Clive drew a long breath.
 ===Chinese===
 克莱夫长长吸了一口气。
 
-"不，"他缓缓说道，"我想确实没有什么能让我指责这个人的，尽管他当初为什么向近卫骑兵队递交退役申请，从来没人说清楚过。你父亲无疑知道他的债务。全世界都知道；不过债务虽糟，还不至于就此把一个人全盘否定。唯一的一点是——"
+「不，」他缓缓说道，「我想确实没有什么能让我指责这个人的，尽管他当初为什么向近卫骑兵队递交退役申请，从来没人说清楚过。你父亲无疑知道他的债务。全世界都知道；不过债务虽糟，还不至于就此把一个人全盘否定。唯一的一点是——」
 
 ===Original===
 He broke off abruptly, his face growing white and drawn as of a man in pain. But Juliet did not note his change of expression. Her eyes were fixed on a distant view of an elaborate arrangement of peach-coloured satin and velvet, out of which looked the round red face of Lady Culvers.
@@ -318,7 +318,7 @@ He broke off abruptly, his face growing white and drawn as of a man in pain. But
 "Oh, look at Peggy trying to do the dignified," cried the girl, laughingly. "Those are some of Ida's greatest friends, and my lady is bowing them out with stately dignity. I must go and detain them and gush over them for at least half an hour under her very eyelids!"
 
 ===Chinese===
-"哦，瞧佩吉在那儿端架子呢，"姑娘笑着嚷道，"那几位是艾达最要好的朋友，我们这位夫人正雍容庄重地躬身送客呢。我得过去缠住她们，就在她的眼皮子底下，对她们热情滔滔至少半个钟头！"
+「哦，瞧佩吉在那儿端架子呢，」姑娘笑着嚷道，「那几位是艾达最要好的朋友，我们这位夫人正雍容庄重地躬身送客呢。我得过去缠住她们，就在她的眼皮子底下，对她们热情滔滔至少半个钟头！」
 
 ===Original===
 Clive did not follow her across the lawn to the house, but went his way along a narrow path which led circuitously through the orchard to another entrance, thereby avoiding a series of friendly recognitions from the departing guests; recognitions for which he felt strangely disinclined that day.
@@ -332,7 +332,7 @@ He drew his hat lower over his eyes; his face still looked white and drawn.
 
 他把帽子往下拉了拉，遮住眼睛；他的脸色依旧发白、紧绷。
 
-"这世上走着的人，没有一个配得上她。"他一边走一边喃喃自语；而他的目光确实没有转向朱莉叶那边——她正穿着那身漂亮的白色衣裙，站在那里对几位客人"热情滔滔"，而那几位客人，卡尔弗斯夫人本是巴不得离得远远的。
+「这世上走着的人，没有一个配得上她。」他一边走一边喃喃自语；而他的目光确实没有转向朱莉叶那边——她正穿着那身漂亮的白色衣裙，站在那里对几位客人「热情滔滔」，而那几位客人，卡尔弗斯夫人本是巴不得离得远远的。
 
 ## II / II
 
@@ -354,7 +354,7 @@ But it was not a request to be met with a demur, so Captain Culvers drew back, a
 Although the street was in shadow, the churchyard, on higher ground, lay in sunlight still. Very peaceful and picturesque it looked in the silence and brightness of the summer afternoon, with its gravestones gleaming white from out the greenness of the hillside.
 
 ===Chinese===
-"让我独自去我母亲的坟前，塞夫顿；我特别希望这样。"她说；她的语气又一次显得命令多于恳求。
+「让我独自去我母亲的坟前，塞夫顿；我特别希望这样。」她说；她的语气又一次显得命令多于恳求。
 
 但这请求容不得半点异议，于是卡尔弗斯上尉退后一步，让她独自走了进去。
 
@@ -388,9 +388,9 @@ Half-past five struck.
 ===Chinese===
 五点一刻敲响了。
 
-"我看上尉快要不耐烦了。"约翰对马车驭座上的耶户说。他们看见卡尔弗斯上尉掏出怀表，对着教堂的钟校时间。
+「我看上尉快要不耐烦了。」约翰对马车驭座上的耶户说。他们看见卡尔弗斯上尉掏出怀表，对着教堂的钟校时间。
 
-"这墓园大得很；里面的坟多得吓人，兴许那位太太迷了路。"耶户答道，懒洋洋地甩着马鬃上的苍蝇。
+「这墓园大得很；里面的坟多得吓人，兴许那位太太迷了路。」耶户答道，懒洋洋地甩着马鬃上的苍蝇。
 
 五点半敲响了。
 
@@ -406,7 +406,7 @@ Jehu pulled up his horses with a jerk at the churchyard gate, saying that half a
 
 耶户猛地一拉缰绳，把马停在墓园门口，说半个小时足够那位太太迷了路再找回来，献完花再返回了。
 
-"他们要误火车了。"约翰咧着嘴悄声说。"那上尉接着就要丢别的东西了，我看——他的好脾气。"
+「他们要误火车了。」约翰咧着嘴悄声说。「那上尉接着就要丢别的东西了，我看——他的好脾气。」
 
 ===Original===
 Possibly Captain Culvers's fears had flown in the same direction, for, as he came sauntering up the street, he suddenly paused, pulled out his timetables, and began consulting them with something of a frown gathering on his brow.
@@ -434,7 +434,7 @@ Precisely at that moment Juliet, at the garden gates of Glynde Lodge, was saying
 ===Chinese===
 恰恰在同一时刻，朱莉叶正在格林德小筑的花园门口，笑着同几位闺中女友道别。她们告诉她，希望不久就能被请来当她的女傧相。
 
-"我倒不一定盼着呢。"她答道，"像这样的婚礼，人人做的都是世世代代人人做过的事，我可受不了。昨晚我还对艾达说，真奇怪她怎么忍得下来。不；等我结婚，我非得干出点轰动的事不可——穿修女袍子，或者骑马装，或者——"
+「我倒不一定盼着呢。」她答道，「像这样的婚礼，人人做的都是世世代代人人做过的事，我可受不了。昨晚我还对艾达说，真奇怪她怎么忍得下来。不；等我结婚，我非得干出点轰动的事不可——穿修女袍子，或者骑马装，或者——」
 
 ===Original===
 "Juliet!" exclaimed her friend, "if you're going to do that sort of thing, I shall make a point of getting up in church and forbidding your banns!"
@@ -444,11 +444,12 @@ Juliet clapped her hands.
 "The very thing! That would be heavenly!" she cried. "I only wish father would do it instead of you, and then there would be some fun in getting married. But there's no such luck in store for me. Father always approves our choice so exasperatingly, it takes all the delight out of getting engaged. I should adore, positively adore, Clive—not just like him, as I do now—if only everyone in the house would run him down, and tell me I'm throwing myself away on him!"
 
 ===Chinese===
-"朱莉叶！"她的朋友惊叫起来，"你要真打算干那种事，我就非得在教堂里站起来，阻止你们的婚事预告不可！"
+
+「朱莉叶！」她的朋友惊叫起来，「你要真打算干那种事，我就非得在教堂里站起来，阻止你们的婚事预告不可！」
 
 朱莉叶拍起手来。
 
-"要的就是这个！那才叫妙呢！"她嚷道，"我只巴望是你父亲而不是你来干这事，那样结婚才有点乐趣。可惜我没这份福气。父亲总是那么气人地赞成我们的选择，把订婚的兴头全给搅没了。要是全家都把克莱夫贬得一文不值，都说我把自己糟蹋给他了，我说不定会崇拜他——真心实意地崇拜他——而不只是像现在这样喜欢他！"
+「要的就是这个！那才叫妙呢！」她嚷道，「我只巴望是我父亲而不是你来干这事，那样结婚才有点乐趣。可惜我没这份福气。父亲总是那么气人地赞成我们的选择，把订婚的兴头全给搅没了。要是全家都把克莱夫贬得一文不值，都说我把自己糟蹋给他了，我说不定会崇拜他——真心实意地崇拜他——而不只是像现在这样喜欢他！」
 
 ===Original===
 And Clive was at her elbow, and distinctly heard her closing remarks—heard, but paid no heed to them—assuredly not the lover-like heed that might have been expected from a man just returned to his affianced bride after six months' absence at the Cape.
@@ -458,7 +459,7 @@ And Clive was at her elbow, and distinctly heard her closing remarks—heard, bu
 ===Chinese===
 而克莱夫就在她肘边，把她最后这番话听得清清楚楚——听见了，却没放在心上——当然不是人们意料中那种未婚夫式的在意，按说一个刚从好望角分离六个月回到未婚妻身边的人，是该有那份在意的。
 
-"朱莉叶，"女友们挥着手道别、驱车离去后，他说道，"给我讲讲你们的安排吧。你们在这儿待多久？记住，我什么都不知道。你的信总是那么短——"
+「朱莉叶，」女友们挥着手道别、驱车离去后，他说道，「给我讲讲你们的安排吧。你们在这儿待多久？记住，我什么都不知道。你的信总是那么短——」
 
 ===Original===
 "So short?" interrupted Juliet, making her eyes very round. "Why, I remember distinctly that the very last letter I sent you covered the whole of a sheet of notepaper!"
@@ -466,9 +467,9 @@ And Clive was at her elbow, and distinctly heard her closing remarks—heard, bu
 "Yes, and from its first to its last word was nothing but a description of a young lady's dress that had excited your wrath at a fancy-dress ball. You did not answer any one of the questions I asked you."
 
 ===Chinese===
-"那么短？"朱莉叶打断他，把眼睛瞪得溜圆。"嗐，我记得清清楚楚，我寄给你的最后一封信，写满了整整一张信纸呢！"
+「那么短？」朱莉叶打断他，把眼睛瞪得溜圆。「嗐，我记得清清楚楚，我寄给你的最后一封信，写满了整整一张信纸呢！」
 
-"是啊，可从头一个字到最后一个字，写的无非是一位年轻小姐的裙子——它在化装舞会上惹恼了你。我问你的问题，你一个也没答。"
+「是啊，可从头一个字到最后一个字，写的无非是一位年轻小姐的裙子——它在化装舞会上惹恼了你。我问你的问题，你一个也没答。」
 
 ===Original===
 "That was her fault for wearing such a dress. It was pink chiffon over—"
@@ -484,17 +485,17 @@ He gave a little forced laugh.
 "Well, you know, a sea voyage isn't always the most exhilarating thing in the world. One gets awfully bored sometimes, shut up from morning till night with the same set of people."
 
 ===Chinese===
-"那得怪她穿那样的裙子。那是粉色雪纺纱，里面——"
+「那得怪她穿那样的裙子。那是粉色雪纺纱，里面——」
 
-"饶了我吧，朱莉叶，这套我已经领教过一遍了！现在肯回答我的问题了吗？你们什么时候回城？"
+「饶了我吧，朱莉叶，这套我已经领教过一遍了！现在肯回答我的问题了吗？你们什么时候回城？」
 
 可朱莉叶非但不答，反而直直地盯着他的脸说：
 
-"你看起来又苍白又疲倦！你是怎么了？"
+「你看起来又苍白又疲倦！你是怎么了？」
 
 他勉强笑了一笑。
 
-"唉，你知道，坐海船并不总是天下最来劲的事。有时候闷得要命，从早到晚关在同一拨人堆里。"
+「唉，你知道，坐海船并不总是天下最来劲的事。有时候闷得要命，从早到晚关在同一拨人堆里。」
 
 ===Original===
 "I couldn't stand it for a week even. I should jump into the sea before I was out of sight of the land. Arthur Glynde has written some lovely verses about what he calls the 'changeful, restless ocean'; but—"
@@ -506,13 +507,13 @@ Clive interrupted her impatiently.
 "Oh, but I do mind very much what this special incipient young poet writes, because he brings his verses to me at least twice a week, and reads them aloud. Yet we are friends!"
 
 ===Chinese===
-"我连一个星期也受不了。还没等看不见陆地，我就该跳海了。亚瑟·格林德（Arthur Glynde）写过几行可爱的诗，写他所谓的'多变不宁的海洋'；可是——"
+「我连一个星期也受不了。还没等看不见陆地，我就该跳海了。亚瑟·格林德（Arthur Glynde）写过几行可爱的诗，写他所谓的『多变不宁的海洋』；可是——」
 
 克莱夫不耐烦地打断了她。
 
-"别管一个初出茅庐的小诗人写了什么，只告诉我，朱莉叶，我想知道的事。你们什么时候回城？"
+「别管一个初出茅庐的小诗人写了什么，只告诉我，朱莉叶，我想知道的事。你们什么时候回城？」
 
-"哦，偏偏这位初出茅庐的小诗人写了什么，我可非常在意，因为他一星期至少两次把诗送到我这里来，还大声朗诵。不过我们只是朋友！"
+「哦，偏偏这位初出茅庐的小诗人写了什么，我可非常在意，因为他一星期至少两次把诗送到我这里来，还大声朗诵。不过我们只是朋友！」
 
 ===Original===
 The last sentence was added in a seriocomic tone, with a marked emphasis on the conjunction.
@@ -526,13 +527,13 @@ Clive bit his lip.
 
 克莱夫咬了咬嘴唇。
 
-"再说一遍，朱莉叶，你到底——"
+「再说一遍，朱莉叶，你到底——」
 
 ===Original===
 "Oh, don't say it again," interrupted the girl. "Well, father and Peggy intend returning tomorrow in time for a luncheon somewhere or other. Some of the servants return tonight, because, of course, Mrs. Glynde's servants are here, and the house isn't large, and—oh, by the way, wasn't it kind of Mrs. Glynde to lend her house in this way for the wedding, and to leave her horses and carriages behind—oh!"—here she broke off abruptly, with a little start—"I have an idea, Clive. A lovely one!"
 
 ===Chinese===
-"哦，别再说一遍了。"姑娘打断他。"是这样，父亲和佩吉打算明天回去，赶着去赴什么地方的午宴。一部分仆人今晚就回去，因为格林德太太的仆人们都在这儿，宅子又不大，还有——哦，对了，格林德太太这样把宅子借出来办婚礼，还把马和马车都留下，真是太好心了——哦！"——说到这里她蓦地收住，小小的惊跳了一下——"我有个主意了，克莱夫。一个妙极了的主意！"
+「哦，别再说一遍了。」姑娘打断他。「是这样，父亲和佩吉打算明天回去，赶着去赴什么地方的午宴。一部分仆人今晚就回去，因为格林德太太的仆人们都在这儿，宅子又不大，还有——哦，对了，格林德太太这样把宅子借出来办婚礼，还把马和马车都留下，真是太好心了——哦！」——说到这里她蓦地收住，小小的惊跳了一下——「我有个主意了，克莱夫。一个妙极了的主意！」
 
 ===Original===
 "Let's have it. Something sensational of course?"
@@ -540,9 +541,9 @@ Clive bit his lip.
 "Of course, or how could it be lovely? It's just this. Father and Peggy have set their minds on a quiet early dinner tonight, and have made all their arrangements for returning tomorrow. Now, wouldn't it be delightful to swoop down on them and insist—yes, insist—on going back tonight? Oh, the battle-royal there would be between me and Peggy! And I should be sure to carry the day. They're both tired out limp as can be with the fuss of the wedding, and I feel as lively as a cricket and equal to anything."
 
 ===Chinese===
-"说来听听。当然又是耸人听闻的喽？"
+「说来听听。当然又是耸人听闻的喽？」
 
-"那当然，不然怎么能算妙？主意是这样的。父亲和佩吉一门心思今晚要清清净净早点吃晚饭，明天回去的事也都安排妥当了。现在，咱们突然杀回去，非要——对，非要——今晚就回城，岂不妙哉？哦，我和佩吉之间准有一场天翻地覆的大战！而我准能打赢。他们俩叫婚礼这一通折腾累得都瘫了，我却精神得像只蟋蟀，干什么都行。"
+「那当然，不然怎么能算妙？主意是这样的。父亲和佩吉一门心思今晚要清清净净早点吃晚饭，明天回去的事也都安排妥当了。现在，咱们突然杀回去，非要——对，非要——今晚就回城，岂不妙哉？哦，我和佩吉之间准有一场天翻地覆的大战！而我准能打赢。他们俩叫婚礼这一通折腾累得都瘫了，我却精神得像只蟋蟀，干什么都行。」
 
 ===Original===
 "I believe it! But if I were you I wouldn't go out of my way to have battles-royal with Lady Culvers. They'll come without any seeking, depend upon it. No, let your father have his dinner in peace tonight. There's ever so much I want to talk to you about—no end of adventures to tell you. Let us go for a stroll in the orchard—that is the orchard over there, isn't it?—and then we can talk without fear of interruption."
@@ -550,7 +551,7 @@ Clive bit his lip.
 But if he had no end of adventures to relate, assuredly she did not hear them that evening as they strolled in the golden haze of the slanting sunlight among the low-growing apple and pear-trees.
 
 ===Chinese===
-"这我信！不过我要是你，就不会特意去找卡尔弗斯夫人打这种天翻地覆的仗。放心，不打自会来。不，今晚就让你父亲安生吃顿晚饭吧。我有好多话要跟你说——有一大堆历险讲给你听。咱们到果园里去散散步吧——那边就是果园，是不是？——那样说话就不怕人打搅了。"
+「这我信！不过我要是你，就不会特意去找卡尔弗斯夫人打这种天翻地覆的仗。放心，不打自会来。不，今晚就让你父亲安生吃顿晚饭吧。我有好多话要跟你说——有一大堆历险讲给你听。咱们到果园里去散散步吧——那边就是果园，是不是？——那样说话就不怕人打搅了。」
 
 可他纵然真有一大堆历险可讲，那晚在低矮的苹果树和梨树间、在斜阳的金色雾霭里漫步时，她却断然没有听着。
 
@@ -560,7 +561,7 @@ But if he had no end of adventures to relate, assuredly she did not hear them th
 Her fears were needless. Compliments of the lover-like kind were evidently as far from his thoughts as adventures; for, from the time they swung back the orchard-gate till the clanging of the dressing-bell sent them back to the house, his talk was wholly and solely of one person, one thing—Ida, and her choice of a husband.
 
 ===Chinese===
-"这下我得提防甜言蜜语了。"两人并肩走在窄窄的小径上时，朱莉叶这样对自己说。
+「这下我得提防甜言蜜语了。」两人并肩走在窄窄的小径上时，朱莉叶这样对自己说。
 
 她的担心是多余的。未婚夫式的甜言蜜语显然同历险一样，离他的心思十万八千里；因为从推开果园门那一刻起，直到换装钟铛铛地催他们回宅子，他谈的完完全全只有一个人、一件事——艾达，以及她挑的丈夫。
 
@@ -572,7 +573,7 @@ In fact, his conversation was simply a continuation of the one begun in the arbo
 ===Chinese===
 实际上，他这段谈话不过是下午早些时候在凉亭里那场的延续。他的问题又多又琐碎，朱莉叶最后干脆把头一昂，下巴翘得老高，眯着眼睛打量他——每逢继母就某些任性姑娘认为不在父母管辖范围之内的事盘问她时，她惯常就是这么打量继母的。
 
-"说真的，克莱夫，"她终于开口道，"你要真这么牵肠挂肚艾达的幸福，就该想法子早到一两天，亲自盘问盘问她，塞夫顿人品如何，她对他的感情又如何。我只能再说一遍：在我看塞夫顿非常讨人喜欢，有这么位迷人的伴侣，我想艾达绝不会闷。我不懂你说的'一往情深'是什么意思。她夸起他来固然从不热烈。不过你也知道，艾达和我对待情爱之事都冷静得很。"
+「说真的，克莱夫，」她终于开口道，「你要真这么牵肠挂肚艾达的幸福，就该想法子早到一两天，亲自盘问盘问她，塞夫顿人品如何，她对他的感情又如何。我只能再说一遍：在我看塞夫顿非常讨人喜欢，有这么位迷人的伴侣，我想艾达绝不会闷。我不懂你说的『一往情深』是什么意思。她夸起他来固然从不热烈。不过你也知道，艾达和我对待情爱之事都冷静得很。」
 
 ===Original===
 While they had been talking, the sun had sunk behind a bank of apricot clouds, and the golden haze which had formed, so to speak, the atmosphere in which they had been walking, had changed in subtle mystic fashion to the silvery mist of twilight.
@@ -592,7 +593,7 @@ But when they rounded the corner of the house and came in sight of the front doo
 
 随着钟声，砾石车道上传来车轮碾过的吱吱声。
 
-"来客了！太好了！"朱莉叶嚷道。"父亲指望的清净晚饭，到底还是泡汤了。还有比这更凑巧的事吗？"
+「来客了！太好了！」朱莉叶嚷道。「父亲指望的清净晚饭，到底还是泡汤了。还有比这更凑巧的事吗？」
 
 可当他们绕过宅子的拐角、望见正门时，她的欢喜变成了惊愕——因为正从马车上下来的，不是什么碰巧上门的客人，而是清晨的那位新郎，卡尔弗斯上尉本人。
 
@@ -606,11 +607,11 @@ But when they rounded the corner of the house and came in sight of the front doo
 "Did not return, did you say?" exclaimed Juliet, with wide-open eyes, advancing slowly, step by step, towards her cousin.
 
 ===Chinese===
-"不可能！"卡尔弗斯勋爵嚷道，揉着额头，仿佛要把他的脑子唤醒，好接受它拒不接受的东西。
+「不可能！」卡尔弗斯勋爵嚷道，揉着额头，仿佛要把他的脑子唤醒，好接受它拒不接受的东西。
 
-"难以置信！"卡尔弗斯夫人应声道，双手一扬，站在屋子中央，摆出一副惊愕的姿势。
+「难以置信！」卡尔弗斯夫人应声道，双手一扬，站在屋子中央，摆出一副惊愕的姿势。
 
-"你是说，没有回来？"朱莉叶瞪大了眼睛，朝着她表哥一步一步慢慢走近。
+「你是说，没有回来？」朱莉叶瞪大了眼睛，朝着她表哥一步一步慢慢走近。
 
 ===Original===
 And then Captain Culvers had to tell his story all over again. It was to the effect that after waiting patiently for three-quarters of an hour for Ida's return from her mother's grave, he had grown slightly uneasy as to what might be detaining her, and had gone in search of her; but that, although he had found the bridal bouquet lying on the marble slab which marked the first Lady Culvers's resting-place, Ida was nowhere to be seen. There was not a soul in sight of whom he could make enquiries, so, after scouring every corner of the churchyard in vain, he had thought it best to return, to consult with her father and friends before he took farther steps in the matter.
@@ -624,7 +625,8 @@ Assuredly a strange story this! Captain Culvers told it with more of coherence t
 But for all his calmness, his face looked white and anxious, and it was difficult to believe that he was the man who had stood, only a few hours before, in that selfsame room, receiving with triumphant pride the congratulations of his friends.
 
 ===Chinese===
-这确是一个离奇的故事！卡尔弗斯上尉讲得条理之清晰，超出了人们对此情此景中一个男人的预期。不过卡尔弗斯上尉本就以临危不乱小有名声——换作多数别的男人，早就沉不住气了。约莫十年前，他父亲猝逝的消息送到他手上时，他正端枪瞄准一只鹧鸪，他先是稳稳当当初下了那只鸟，然后才转身向报信人询问详情。
+
+这确是一个离奇的故事！卡尔弗斯上尉讲得条理之清晰，超出了人们对此情此景中一个男人的预期。不过卡尔弗斯上尉本就以临危不乱小有名声——换作多数别的男人，早就沉不住气了。约莫十年前，他父亲猝逝的消息送到他手上时，他正端枪瞄准一只鹧鸪，他先是稳稳当当打下了那只鸟，然后才转身向报信人询问详情。
 
 可是尽管镇定，他的脸色看上去苍白而焦虑，很难相信他就是几个小时前站在同一间屋子里、带着得意的骄傲接受朋友们道贺的那个男人。
 
@@ -644,7 +646,7 @@ All this time he had been standing a little apart from the rest, with his back t
 
 这半天他一直站在稍离人群的地方，背光而立。这时他走上前来，说话急促而紧张，简直可以说慌乱。
 
-"她一定出了什么事。一刻也不能耽搁。天黑之前必须四下搜寻。卡尔弗斯勋爵，如果您允许，我立刻就去本地警察局。"
+「她一定出了什么事。一刻也不能耽搁。天黑之前必须四下搜寻。卡尔弗斯勋爵，如果您允许，我立刻就去本地警察局。」
 
 ===Original===
 Perhaps Captain Culvers thought that the expression "If you'll allow me," ought to have been addressed to him. The frown on his face deepened.
@@ -652,9 +654,9 @@ Perhaps Captain Culvers thought that the expression "If you'll allow me," ought 
 "If there is a hue and cry to be made, it will be my business," he said, curtly. "But it occurs to me that there may be another explanation to the affair. It is possible that Ida, with her love of fun and sensation, may be playing off some trick on me. Do you remember"—here he turned to Juliet—"what happened a month ago when you and she promised to meet me at the St. Maurs', to join a party to Henley, and you took it into your heads to make a fool of me, and instead spent the day attending a succession of services at Westminster Abbey?"
 
 ===Chinese===
-卡尔弗斯上尉多半觉得，"如果您允许"这句话本该是对他说的。他脸上的眉头锁得更深了。
+卡尔弗斯上尉多半觉得，「如果您允许」这句话本该是对他说的。他脸上的眉头锁得更深了。
 
-"要大张旗鼓地寻人，那是我的事。"他生硬地说。"不过我想到，这事或许另有解释。以艾达那爱热闹、好惊动的性子，说不定是在捉弄我。你还记得吗"——说到这里他转向朱莉叶——"一个月前，你们俩答应在圣莫尔家同我会合，一起去亨利，结果你们心血来潮要我好看，反倒跑到威斯敏斯特教堂，跟着做了一整天的礼拜？"
+「要大张旗鼓地寻人，那是我的事。」他生硬地说。「不过我想到，这事或许另有解释。以艾达那爱热闹、好惊动的性子，说不定是在捉弄我。你还记得吗」——说到这里他转向朱莉叶——「一个月前，你们俩答应在圣莫尔家同我会合，一起去亨利，结果你们心血来潮要我好看，反倒跑到威斯敏斯特教堂，跟着做了一整天的礼拜？」
 
 ===Original===
 Juliet's reply was prevented by the entrance of a servant, with a note which he presented to Lord Culvers—an odd little twist of paper with ragged edges, that appeared to have been torn out of a pocketbook.
@@ -672,11 +674,11 @@ There fell a moment of silence, and then Lord Culvers read aloud in a quaking vo
 
 卡尔弗斯勋爵拆信时手直发抖。
 
-"艾达的笔迹！"朱莉叶从父亲肩后望过去，叫出了声。
+「艾达的笔迹！」朱莉叶从父亲肩后望过去，叫出了声。
 
 片刻的静默之后，卡尔弗斯勋爵用发颤的声音念道：
 
-> "请勿为我担心。我在朋友们那里。我不日即写信来。——**艾达**。"
+> 「请勿为我担心。我在朋友们那里。我不日即写信来。——**艾达**。」
 
 ===Original===
 "Thank Heaven!" exclaimed a voice, so charged with deep feeling it was scarcely possible to recognise it as the voice of Clive Redway.
@@ -686,11 +688,11 @@ Captain Culvers started, and looked at him.
 Clive did not trouble to acknowledge the look. In hot haste he followed the servant out of the room, to enquire by whom the note had been brought, and getting the reply, "an Italian organ-boy," he had set off at once, as with seven-league boots, in pursuit of the messenger.
 
 ===Chinese===
-"谢天谢地！"一个声音喊了出来，那声音饱含深情，几乎叫人认不出是克莱夫·雷德韦的声音。
+「谢天谢地！」一个声音喊了出来，那声音饱含深情，几乎叫人认不出是克莱夫·雷德韦的声音。
 
 卡尔弗斯上尉一惊，朝他望去。
 
-克莱夫懒得理会这一眼。他急匆匆跟着仆人出了屋子，打听字条是什么人送来的；一听回答说"一个意大利摇琴的男孩"，他便立刻出发，仿佛脚上穿了七里格神靴一般，追赶那报信人去了。
+克莱夫懒得理会这一眼。他急匆匆跟着仆人出了屋子，打听字条是什么人送来的；一听回答说「一个意大利摇琴的男孩」，他便立刻出发，仿佛脚上穿了七里格神靴一般，追赶那报信人去了。
 
 ===Original===
 Captain Culvers turned sharply to Juliet.
@@ -708,15 +710,15 @@ Lady Culvers came forward, ostensibly in even greater agitation.
 ===Chinese===
 卡尔弗斯上尉猛地转向朱莉叶。
 
-"这事你知道些什么。"他说，他那一团和气的态度此刻荡然无存。
+「这事你知道些什么。」他说，他那一团和气的态度此刻荡然无存。
 
 卡尔弗斯勋爵激动地走上前来。
 
-"难道可能是你和艾达合谋策划了这桩蠢事？"他喊道。
+「难道可能是你和艾达合谋策划了这桩蠢事？」他喊道。
 
 卡尔弗斯夫人也走上前来，表面上比他还要激动。
 
-"这同过去两年里的事如出一辙。"她说，连平日甜腻的声调都忘了，"每逢哪一个脑子里钻进愚蠢念头，另一个不但不帮我劝她回心转意，反倒跟她结成同盟来对付我。"
+「这同过去两年里的事如出一辙。」她说，连平日甜腻的声调都忘了，「每逢哪一个脑子里钻进愚蠢念头，另一个不但不帮我劝她回心转意，反倒跟她结成同盟来对付我。」
 
 ===Original===
 "You! you! you!" exclaimed Juliet, turning her head from one to the other, and arching her brows at each in turn. "How can you imagine such nonsense! What fun should I get out of frightening you all into fits, with Ida not here to enjoy it with me?"
@@ -726,11 +728,11 @@ The argument on her lips seemed an unanswerable one.
 "No," said Captain Culvers, slowly, "I can't fancy you helping to organise such a piece of folly unless you expected something in the shape of fun by way of payment."
 
 ===Chinese===
-"你们！你们！你们！"朱莉叶嚷道，头从这个人转向那个人，朝每一个扬起眉毛，"你们怎么能想出这种荒唐话！艾达又不在跟前同我一起乐，把你们统统吓得半死，我图什么呀？"
+「你们！你们！你们！」朱莉叶嚷道，头从这个人转向那个人，朝每一个扬起眉毛，「你们怎么能想出这种荒唐话！艾达又不在跟前同我一起乐，把你们统统吓得半死，我图什么呀？」
 
 她嘴边这个理由，看来无可辩驳。
 
-"不，"卡尔弗斯上尉缓缓地说，"我不信你会帮忙张罗这么一件蠢事——除非你指望拿到点什么乐子作报酬。"
+「不，」卡尔弗斯上尉缓缓地说，「我不信你会帮忙张罗这么一件蠢事——除非你指望拿到点什么乐子作报酬。」
 
 ===Original===
 "With friends," said Lord Culvers, looking down on the scrap of paper which he still held in his hand; "who can those friends be, I wonder?"
@@ -744,11 +746,11 @@ Then, in succession they ran over the names of those on their visiting list whom
 But it was all the wildest conjecture, and no definite conclusion could be arrived at.
 
 ===Chinese===
-"在朋友们那里，"卡尔弗斯勋爵说着，低头看手中仍捏着的那片纸，"我真想知道，那些朋友能是谁呢？"
+「在朋友们那里，」卡尔弗斯勋爵说着，低头看手中仍捏着的那片纸，「我真想知道，那些朋友能是谁呢？」
 
-"唉，"卡尔弗斯夫人用柔和而忧伤的声音说，"这两个姑娘交的许多朋友，若是让我挑，我是不会挑的。"
+「唉，」卡尔弗斯夫人用柔和而忧伤的声音说，「这两个姑娘交的许多朋友，若是让我挑，我是不会挑的。」
 
-"这还用说。"朱莉叶立刻应道，话里带刺。
+「这还用说。」朱莉叶立刻应道，话里带刺。
 
 于是他们挨个儿数起来往名单上的名字，数那些看起来艾达有可能选作同伙的人。
 
@@ -762,11 +764,11 @@ His face was very white. He set his teeth over his last words.
 "That's right, Sefton, that's right," said Lord Culvers, eagerly, "there must be no hubbub, and a hundred thousand tongues set going over this affair. No, no, it mustn't get into the papers, and my little girl be made the talk of the town."
 
 ===Chinese===
-"行了，"卡尔弗斯上尉说，"我只能说，无论是谁安排或者默许了这桩荒唐事，都休想看到我为它大呼小叫。"
+「行了，」卡尔弗斯上尉说，「我只能说，无论是谁安排或者默许了这桩荒唐事，都休想看到我为它大呼小叫。」
 
 他的脸色惨白。说最后几个字时，他咬紧了牙关。
 
-"这就对了，塞夫顿，这就对了。"卡尔弗斯勋爵热切地说，"千万不能闹哄哄的，招得十万张嘴来嚼这件事的舌头。不，不，绝不能让它登上报纸，让我的小闺女变成满城的谈资。"
+「这就对了，塞夫顿，这就对了。」卡尔弗斯勋爵热切地说，「千万不能闹哄哄的，招得十万张嘴来嚼这件事的舌头。不，不，绝不能让它登上报纸，让我的小闺女变成满城的谈资。」
 
 ===Original===
 In a flash of fancy the unlucky father saw a long string of carriages outside his house in Belgrave Square, and heard an uninterrupted succession of knocks, rings, and enquiries for the missing bride.
@@ -784,15 +786,15 @@ Sefton's reply was one word.
 ===Chinese===
 在这倒运父亲的一闪念里，他看见贝尔格雷夫广场自家宅子外排起长长一溜马车，听见接连不断的敲门声、门铃声，和打听失踪新娘的询问声。
 
-"那就糟了！我们就只好全家逃到什么地方去了。"他接着说，像是在回答自己的心事。"这事闹得人心神不宁，非常不宁。我全然乱了方寸。我看不出我该怎么办。"随后他猛地转向塞夫顿。"告诉我，你打算怎么办？"他劲头十足地问。
+「那就糟了！我们就只好全家逃到什么地方去了。」他接着说，像是在回答自己的心事。「这事闹得人心神不宁，非常不宁。我全然乱了方寸。我看不出我该怎么办。」随后他猛地转向塞夫顿。「告诉我，你打算怎么办？」他劲头十足地问。
 
 塞夫顿的回答只有一个字。
 
-"不办。"
+「不办。」
 
-"不办？"
+「不办？」
 
-"不办。"
+「不办。」
 
 ===Original===
 Lord Culvers stared at him a moment, and then began slowly to walk up and down the room with his hands behind his back.
@@ -804,7 +806,7 @@ It had ever been the habit of his life thus to attempt a compromise between hims
 ===Chinese===
 卡尔弗斯勋爵盯着他看了一会儿，然后背着手，开始慢慢地在屋里踱来踱去。
 
-"说到底，这或许才是最明智的办法。"他在屋子一头说，"事情搁着不管，自然会好转。她在朋友们那里；她说她会写信。是啊，是啊，还是耐心点好，搁着让事情顺其自然。"他走到屋子另一头，收了尾。
+「说到底，这或许才是最明智的办法。」他在屋子一头说，「事情搁着不管，自然会好转。她在朋友们那里；她说她会写信。是啊，是啊，还是耐心点好，搁着让事情顺其自然。」他走到屋子另一头，收了尾。
 
 他一生惯于这样，在自己与人生的难题之间寻求妥协。
 
@@ -818,13 +820,13 @@ It had ever been the habit of his life thus to attempt a compromise between hims
 "Ah, yes, yes, and they both went off to town alone, one day, and arranged for a week's lessons in elocution and acting so that they might both go on the stage the week after!" said Lord Culvers, his memory, jogged by his wife, suddenly becoming lively.
 
 ===Chinese===
-"你连查一查她住在哪里的努力都不肯做？"朱莉叶问。
+「你连查一查她住在哪里的努力都不肯做？」朱莉叶问。
 
-"亲爱的，她说她在朋友们那里。她挑这么个时候出门，我当然不愿；可是——可是你不记得吗，她从前也干过类似的事——一声不响就跑去迪河畔的默里家住？"
+「亲爱的，她说她在朋友们那里。她挑这么个时候出门，我当然不愿；可是——可是你不记得吗，她从前也干过类似的事——一声不响就跑去迪河畔的默里家住？」
 
-"你不记得吗，亲爱的宝贝，她和朱莉叶有一回打好箱子，说要到村子里自己管家过日子，还打发园丁的儿子去替她们找小屋？"卡尔弗斯夫人又甜又哀地说。
+「你不记得吗，亲爱的宝贝，她和朱莉叶有一回打好箱子，说要到村子里自己管家过日子，还打发园丁的儿子去替她们找小屋？」卡尔弗斯夫人又甜又哀地说。
 
-"啊，对，对，还有一回她们俩哪天自己跑进城，订了一星期的朗诵和表演课，好第二个星期就登台演戏！"卡尔弗斯勋爵说，他这段记忆经妻子一提，顿时活跃起来。
+「啊，对，对，还有一回她们俩哪天自己跑进城，订了一星期的朗诵和表演课，好第二个星期就登台演戏！」卡尔弗斯勋爵说，他这段记忆经妻子一提，顿时活跃起来。
 
 ===Original===
 Captain Culvers cut the reminiscences short by a sudden question.
@@ -836,9 +838,9 @@ Captain Culvers cut the reminiscences short by a sudden question.
 ===Chinese===
 卡尔弗斯上尉一个突如其来的问题打断了这段怀旧。
 
-"艾达身上带了很多钱吗，你们知道吗？——她这股兴致能持续多久，多半就看这个了。"他直截了当地问。
+「艾达身上带了很多钱吗，你们知道吗？——她这股兴致能持续多久，多半就看这个了。」他直截了当地问。
 
-"昨晚我把她三个月的红利换成了钞票付给她，"卡尔弗斯勋爵答道，"还嘱咐她仔细收好。不过我敢说，她准是照姑娘们的做派把钞票往口袋里一塞，五分钟后就跟着手绢一起掏出去了。"
+「昨晚我把她三个月的红利换成了钞票付给她，」卡尔弗斯勋爵答道，「还嘱咐她仔细收好。不过我敢说，她准是照姑娘们的做派把钞票往口袋里一塞，五分钟后就跟着手绢一起掏出去了。」
 
 ===Original===
 "I beg your pardon," said Juliet, feeling herself called upon to take up the cudgels on Ida's behalf, "I saw her put the whole of the notes most carefully into a letter-case which I gave her last week, and then put that also most carefully—into her pocket when she changed her dress."
@@ -850,9 +852,9 @@ Juliet narrowed her eyes and looked at him. It seemed to her that the deserted b
 He certainly had a white, beaten, crestfallen look on his face; but otherwise he was clearheaded and prosaic to a degree.
 
 ===Chinese===
-"恕我插一句，"朱莉叶说，觉得自己该替艾达挺身而出了，"我亲眼看见她把全部钞票仔仔细细收进一个信夹——那是我上星期送她的——换衣服的时候，又把信夹仔仔细细地——收进了口袋。"
+「恕我插一句，」朱莉叶说，觉得自己该替艾达挺身而出了，「我亲眼看见她把全部钞票仔仔细细收进一个信夹——那是我上星期送她的——换衣服的时候，又把信夹仔仔细细地——收进了口袋。」
 
-"那就是说，"塞夫顿说，"只要艾达愿意，她这股兴致——随你们叫它什么——再撑上六个月也够了。"
+「那就是说，」塞夫顿说，「只要艾达愿意，她这股兴致——随你们叫它什么——再撑上六个月也够了。」
 
 朱莉叶眯起眼睛看他。在她看来，这位被抛下的新郎，实在没有表现出此情此景中新郎该有的那种时而狂怒、时而绝望的样子。
 
@@ -874,17 +876,17 @@ The scheme approved itself to the family party, who grew prosaic in the discussi
 And once more Juliet narrowed her eyes and looked at him.
 
 ===Chinese===
-"不，不，我的孩子，"卡尔弗斯勋爵插话道，"别把事情看得这么灰暗。她不会那样的。相信我的话，她明天就会写信，后天就回来了。是啊，她一定会的，错不了。"
+「不，不，我的孩子，」卡尔弗斯勋爵插话道，「别把事情看得这么灰暗。她不会那样的。相信我的话，她明天就会写信，后天就回来了。是啊，她一定会的，错不了。」
 
 他又开始慢慢地在屋里踱步，随后突然在塞夫顿面前停住。
 
-"我想到一个主意。"他说，那口吻几乎可以称作轻快了。"我敢肯定，你们每一位都会赞成。"接着他把主意用尽量少的话说了出来。
+「我想到一个主意。」他说，那口吻几乎可以称作轻快了。「我敢肯定，你们每一位都会赞成。」接着他把主意用尽量少的话说了出来。
 
-那就是塞夫顿立刻动身去"随便什么地方"——也就是说，找一个能让他安静住一阵、不引人注意的所在，好让"社交界"以为他和新娘正在蜜月旅行之中。一得到艾达的消息，卡尔弗斯勋爵就亲自去找她，立即坚持要她回到丈夫身边。
+那就是塞夫顿立刻动身去「随便什么地方」——也就是说，找一个能让他安静住一阵、不引人注意的所在，好让「社交界」以为他和新娘正在蜜月旅行之中。一得到艾达的消息，卡尔弗斯勋爵就亲自去找她，立即坚持要她回到丈夫身边。
 
 这个方案得到了全家上下的赞同，众人议论起细节来，语气都变得平淡务实了。
 
-"这个'随便什么地方'就是巴黎；躲在人堆里总比躲在荒野里容易。"塞夫顿爽快地说。
+「这个『随便什么地方』就是巴黎；躲在人堆里总比躲在荒野里容易。」塞夫顿爽快地说。
 
 朱莉叶又一次眯起眼睛看他。
 
@@ -904,7 +906,7 @@ Here Lady Culvers came to the rescue, and proved herself a mistress of the art o
 The story which Lady Culvers said she would herself put into circulation among the domestics was to the effect that Ida, overdone with the day's fatigues, had fainted on her mother's grave; had been thus found by the verger of the church, who had escorted her to his cottage at the back of the churchyard, there to rest and recover herself. There Captain Culvers had found her, and there he had left her while he had gone back at her request to tell her father that she did not feel equal to undertaking the proposed wedding tour, but instead would, after a day's rest in Hastings, go down to Devon on a visit to Captain Culvers's mother.
 
 ===Chinese===
-这时卡尔弗斯夫人出来解围，并且证明了自己圆熟编谎的本事，就连朱莉叶都为之吃惊——朱莉叶素来爱对闺中女友说，幸好使徒已不在人间行走，不然"佩吉"准会像撒非喇（圣经中因撒谎当场倒毙的人）一样被抬出去。
+这时卡尔弗斯夫人出来解围，并且证明了自己圆熟编谎的本事，就连朱莉叶都为之吃惊——朱莉叶素来爱对闺中女友说，幸好使徒已不在人间行走，不然「佩吉」准会像撒非喇（圣经中因撒谎当场倒毙的人）一样被抬出去。
 
 卡尔弗斯夫人说她要亲自在仆役间散布的说法是这样的：艾达被这一天的劳累折腾坏了，在她母亲坟前晕了过去；教堂的司事发现了她，把她搀到墓园后面自己的小屋里，让她在那儿歇息恢复。卡尔弗斯上尉是在那儿找到她的，又依她的请求把她留在那儿，自己回来告诉她的父亲：她自觉无力承担原定的蜜月之旅，打算在黑斯廷斯休息一天之后，改去德文郡拜访卡尔弗斯上尉的母亲。
 
@@ -918,9 +920,9 @@ Thither Ida's maid, who was at that moment waiting at Saint Leonard's railway-st
 ===Chinese===
 艾达的女仆此刻正在圣伦纳德火车站守着数不清的箱笼，要立刻被打发到那里去，并吩咐她在那儿待命，等候进一步的指示。
 
-"当然，"卡尔弗斯上尉说，"这种说法经不起推敲，宅子里也没有哪个仆人蠢到会信它。可我编不出更好的，也只好如此了。现在我摇铃叫人套车。"
+「当然，」卡尔弗斯上尉说，「这种说法经不起推敲，宅子里也没有哪个仆人蠢到会信它。可我编不出更好的，也只好如此了。现在我摇铃叫人套车。」
 
-"有一件事是肯定的，"卡尔弗斯夫人说，她编谎的本事还远没用完，"不等这故事传到城里，它自己就会长成完全另一副样子，到时候我们再看情形修正添改就是。不过依我看，它正配得上我们眼下这桩不体面的急难。"
+「有一件事是肯定的，」卡尔弗斯夫人说，她编谎的本事还远没用完，「不等这故事传到城里，它自己就会长成完全另一副样子，到时候我们再看情形修正添改就是。不过依我看，它正配得上我们眼下这桩不体面的急难。」
 
 ===Original===
 Captain Culvers had a word to say to Juliet as he bid her goodbye.
@@ -938,11 +940,11 @@ As Captain Culvers drove out through the lodge gates, Clive, weary-footed and di
 ===Chinese===
 道别的时候，卡尔弗斯上尉有一句话要对朱莉叶说。
 
-"听到你斩钉截铁地否认同艾达合谋干这桩蠢事，我真是大大松了口气。"他说，目光定定地看着她。
+「听到你斩钉截铁地否认同艾达合谋干这桩蠢事，我真是大大松了口气。」他说，目光定定地看着她。
 
 她也定定地回看他。
 
-"我没有作什么斩钉截铁的否认，随你怎么叫它。"她答道，"我还不屑做那种事。"
+「我没有作什么斩钉截铁的否认，随你怎么叫它。」她答道，「我还不屑做那种事。」
 
 两人正面相视了片刻；但谁也没有再说下去。
 
@@ -960,7 +962,7 @@ They were seated in a private room, opening off the offices of the firm in Lomba
 For Joshua Redway had a great reputation for shrewdness and clear-headedness not only within but beyond the limits of his home circle; and when Clive had asked Lord Culvers's permission to take his father into his confidence respecting Ida's strange disappearance, the permission was not only readily granted, but Lord Culvers had added that counsel from Mr. Redway at such a juncture would be most highly esteemed by him.
 
 ===Chinese===
-"这件事从头到尾是个谜，克莱夫。我觉得我们像是在拿一份不完整的事实陈述来推理。来，你还有什么要告诉我的没有？"
+「这件事从头到尾是个谜，克莱夫。我觉得我们像是在拿一份不完整的事实陈述来推理。来，你还有什么要告诉我的没有？」
 
 说话的是约书亚·雷德韦，说完便往椅背上一靠，眼睛定定地盯着儿子的脸，等克莱夫回答。
 
@@ -982,13 +984,13 @@ Clive answered his father's question with another.
 ===Chinese===
 婚礼过后已经三天了。失踪的姑娘没有一封信来，她的家人也没从任何渠道得到她的半点音讯。
 
-卡尔弗斯一家人回了城，重又过上按部就班的日子；或者，说"忙忙碌碌的日子"或许更贴切些，因为伦敦的社交旺季正热火朝天，而卡尔弗斯一家，照俗话说，正"深深卷在漩涡中心"。
+卡尔弗斯一家人回了城，重又过上按部就班的日子；或者，说「忙忙碌碌的日子」或许更贴切些，因为伦敦的社交旺季正热火朝天，而卡尔弗斯一家，照俗话说，正「深深卷在漩涡中心」。
 
 克莱夫用另一个问题回答了父亲的提问。
 
-"你不觉得卡尔弗斯一家人，上上下下，把这事看得太若无其事了吗？"他问。
+「你不觉得卡尔弗斯一家人，上上下下，把这事看得太若无其事了吗？」他问。
 
-"觉得。不过就卡尔弗斯勋爵而言，我并不意外。你还记得他贝尔格雷夫广场宅子后面那场火灾吗？"
+「觉得。不过就卡尔弗斯勋爵而言，我并不意外。你还记得他贝尔格雷夫广场宅子后面那场火灾吗？」
 
 ===Original===
 The incident alluded to had exhibited Lord Culvers in a most characteristic light. Two or three frightened servants had rushed into his room in the dead of night, exclaiming, "A fire, my lord, in the mews at the back of the house; pray get up." "A fire," Lord Culvers had repeated, calmly, without opening his eyes; "well, I dare say it will go out again," and he had turned over on his other side to finish his night's rest.
@@ -1002,13 +1004,13 @@ The incident alluded to had exhibited Lord Culvers in a most characteristic ligh
 The father for a moment looked keenly at his son.
 
 ===Chinese===
-被提起的这桩往事，把卡尔弗斯勋爵的性格照得纤毫毕现。两三个受惊的仆人半夜冲进他的房间，喊道："着火了，老爷，宅子后面的马厩巷着火了；求您快起来。""着火了，"卡尔弗斯勋爵眼睛都没睁，平静地重复了一遍，"嗐，我料想它自己会灭的。"说完便翻了个身，接着睡他没睡完的觉。
+被提起的这桩往事，把卡尔弗斯勋爵的性格照得纤毫毕现。两三个受惊的仆人半夜冲进他的房间，喊道：「着火了，老爷，宅子后面的马厩巷着火了；求您快起来。」「着火了，」卡尔弗斯勋爵眼睛都没睁，平静地重复了一遍，「嗐，我料想它自己会灭的。」说完便翻了个身，接着睡他没睡完的觉。
 
-"宅子里的印象似乎是，"克莱夫接着说，"朱莉叶知道的比她愿意说的多。"
+「宅子里的印象似乎是，」克莱夫接着说，「朱莉叶知道的比她愿意说的多。」
 
-"你没法子让她开口？"
+「你没法子让她开口？」
 
-"谈艾达不行；不过讲到艾达嫁的那个畜生，她能一口气讲上几个钟头。"
+「谈艾达不行；不过讲到艾达嫁的那个畜生，她能一口气讲上几个钟头。」
 
 做父亲的一时间锐利地打量着儿子。
 
@@ -1026,17 +1028,18 @@ Mr. Redway's eyes did not lift from his face.
 "Clive," he said, after waiting in vain for an answer, "you are only giving me a half confidence. Why did you not marry this girl yourself?"
 
 ===Chinese===
-"我且问问，"他顿了顿说，"你张罗这件事，总不会是出于对卡尔弗斯上尉的交情吧？"
 
-"老天爷，才不是呢！"克莱夫激动地喊道，"我平生跟那人说的话加起来不到半打。"
+「我且问问，」他顿了顿说，「你张罗这件事，总不会是出于对卡尔弗斯上尉的交情吧？」
 
-"那我想，是因为她是朱莉叶的妹妹，你才这样一头扎进这件事里，全心全意的？"
+「老天爷，才不是呢！」克莱夫激动地喊道，「我平生跟那人说的话加起来不到半打。」
+
+「那我想，是因为她是朱莉叶的姐姐，你才这样一头扎进这件事里，全心全意的？」
 
 克莱夫没有回答。他的脸涨得通红。嘴唇抿紧了。
 
 雷德韦先生的目光没有离开他的脸。
 
-"克莱夫，"他等了一会儿没等到答话，便说，"你只对我交了一半的底。你自己当初为什么不娶这位姑娘？"
+「克莱夫，」他等了一会儿没等到答话，便说，「你只对我交了一半的底。你自己当初为什么不娶这位姑娘？」
 
 ===Original===
 Then Clive's words came in a torrent.
@@ -1054,15 +1057,15 @@ He was a tall, handsome man, with a fine head, and eyes that pierced like an eag
 ===Chinese===
 于是克莱夫的话如决堤一般涌了出来。
 
-"因为，"他激愤地说，"她根本不跟我来往——把我当成一种污秽的东西，连看都不屑看一眼。我走进一间屋子，她就走出去；我加入一场她正在打的网球，她立刻撂下球拍；她甚至不肯跳一轮我要与她对面共舞、不得不碰到她手的舞。"
+「因为，」他激愤地说，「她根本不跟我来往——把我当成一种污秽的东西，连看都不屑看一眼。我走进一间屋子，她就走出去；我加入一场她正在打的网球，她立刻撂下球拍；她甚至不肯跳一轮我要与她对面共舞、不得不碰到她手的舞。」
 
 父亲脸上露出惊讶之色。
 
 他是个高大英俊的男人，头颅俊美，一双眼睛锐利如鹰。他把眉头压下去盖住那双眼睛，思忖了一会儿，给克莱夫时间冷静。
 
-"她一直那样对你吗？"过了一会儿他问。
+「她一直那样对你吗？」过了一会儿他问。
 
-"不，"克莱夫苦涩地说，"我最初在戈登家认识她的时候——我们两家都在那儿做客——她好像——好像挺喜欢我；至少我当时这么想。后来朱莉叶也到那儿去了，一切顿时好像都变了。"
+「不，」克莱夫苦涩地说，「我最初在戈登家认识她的时候——我们两家都在那儿做客——她好像——好像挺喜欢我；至少我当时这么想。后来朱莉叶也到那儿去了，一切顿时好像都变了。」
 
 ===Original===
 "Ah-h, Juliet. I suppose you quickly transferred your devotion from one sister to the other."
@@ -1072,11 +1075,12 @@ He was a tall, handsome man, with a fine head, and eyes that pierced like an eag
 "Ah-h, and then Ida rushes off to Florence to study art; you go to the Cape on a mission for me; Captain Culvers comes upon the scene and flirts with Juliet; home rushes Ida, and throws herself once more into the breach, marries her cousin; and Juliet is kept true to her absent lover. Then, having married a man for whom possibly she had neither liking nor esteem, she finds it impossible to carry her self-sacrifice farther, and so takes sudden flight. Clive, there is my solution to the whole mystery."
 
 ===Chinese===
-"啊——，朱莉叶。我猜你很快就把你那片痴心从一个妹妹转到另一个身上了。"
 
-"我自己都稀里糊涂，怎么就成了这样。"克莱夫苦楚地说，"朱莉叶那么和善、那么体贴，艾达却那么古怪、那么冷淡；偏偏她们的脸蛋和做派又那么相像！有时我同朱莉叶说话，恍惚间会把她当成艾达！等我明白自己陷得有多深，事情已经定了。"
+「啊——，朱莉叶。我猜你很快就把你那片痴心从一个姐妹转到另一个身上了。」
 
-"啊——，接下来，艾达赶去佛罗伦萨学艺术；你为我出差去好望角；卡尔弗斯上尉登场，同朱莉叶调情；艾达奔回家来，再一次挺身堵住缺口，嫁给了她表哥；朱莉叶呢，守着远行的未婚夫，不曾变心。再往后，她嫁了一个自己或许既不喜欢也不敬重的男人，却发现这番自我牺牲没法再牺牲下去，于是突然出走了。克莱夫，这便是我对整个谜团的解答。"
+「我自己都稀里糊涂，怎么就成了这样。」克莱夫苦楚地说，「朱莉叶那么和善、那么体贴，艾达却那么古怪、那么冷淡；偏偏她们的脸蛋和做派又那么相像！有时我同朱莉叶说话，恍惚间会把她当成艾达！等我明白自己陷得有多深，事情已经定了。」
+
+「啊——，接下来，艾达赶去佛罗伦萨学艺术；你为我出差去好望角；卡尔弗斯上尉登场，同朱莉叶调情；艾达奔回家来，再一次挺身堵住缺口，嫁给了她表哥；朱莉叶呢，守着远行的未婚夫，不曾变心。再往后，她嫁了一个自己或许既不喜欢也不敬重的男人，却发现这番自我牺牲没法再牺牲下去，于是突然出走了。克莱夫，这便是我对整个谜团的解答。」
 
 ===Original===
 And Clive, with eyes opened too late, had the conviction forced upon him that this solution was most probably the true one.
@@ -1096,9 +1100,9 @@ Clive groaned aloud.
 
 克莱夫出声地呻吟起来。
 
-"我多蠢——一个可悲的蠢货！"他攥紧手指扣进掌心，喊道，"我真想一枪崩了自己！"
+「我多蠢——一个可悲的蠢货！」他攥紧手指扣进掌心，喊道，「我真想一枪崩了自己！」
 
-"在情场这件事上，我承认它们对你没派上什么用场。"他父亲冷冷地说。
+「在情场这件事上，我承认它们对你没派上什么用场。」他父亲冷冷地说。
 
 ===Original===
 Then there fell a pause, during which the father's heart must have ached for the look of dumb, hopeless misery which settled on his son's face.
@@ -1112,7 +1116,7 @@ Mr. Redway did not heed the remark; absorbed in thought, he leaned his head upon
 ===Chinese===
 接着是一阵沉默，在那沉默里，做父亲的心必定为落在儿子脸上那副无言的、无望的愁苦而作痛。
 
-"只要能知道她平安无事，我就别无所求了。"克莱夫过了一会儿说，嗓音正配得上他的脸色。
+「只要能知道她平安无事，我就别无所求了。」克莱夫过了一会儿说，嗓音正配得上他的脸色。
 
 此刻，她的平安讯息确确实实就是他全部的渴望。若要他祈求她回来、回来栽进卡尔弗斯上尉的家里做妻子，他是开不了这个口的。
 
@@ -1128,13 +1132,13 @@ Mr. Redway did not heed the remark; absorbed in thought, he leaned his head upon
 "Absolutely. His one endeavour is to keep the matter quiet till Ida writes. I've begged him again and again to let me run over to Florence to question Madame Verdi—the lady with whom Ida stayed when there—as to whether she knows anything of Ida's movements. But no! he will not have the affair made public. He says Ida will be sure to write in a day or so."
 
 ===Chinese===
-"我这套说法唯一看得出的破绽，"他过了一会儿缓缓地说，"就是把谜团读得太简单了。现实生活里，谜团的解答照例几乎同谜团本身一样离奇。人的动机和情感那样复杂，待它们向我们摊开时，往往很难相信它们同行动之间当真是因果相连。而一旦牵涉到女人的动机和情感，整个事情就再复杂上一千倍。"
+「我这套说法唯一看得出的破绽，」他过了一会儿缓缓地说，「就是把谜团读得太简单了。现实生活里，谜团的解答照例几乎同谜团本身一样离奇。人的动机和情感那样复杂，待它们向我们摊开时，往往很难相信它们同行动之间当真是因果相连。而一旦牵涉到女人的动机和情感，整个事情就再复杂上一千倍。」
 
-"可再没有别的解答冒出来了；老天有眼，我倒巴望有！"克莱夫激动地说。
+「可再没有别的解答冒出来了；老天有眼，我倒巴望有！」克莱夫激动地说。
 
-"卡尔弗斯勋爵在这件事上似乎既无主张也无推想？"
+「卡尔弗斯勋爵在这件事上似乎既无主张也无推想？」
 
-"完全没有。他一心只求捂住这事，等艾达来信。我一再求他让我赶去佛罗伦萨，盘问维尔迪夫人（Madame Verdi）——艾达在那儿时借宿的那位女主人——看她是否知道艾达的动向。可是不成！他不肯把事情闹公开。他说艾达一两天内准会写信来。"
+「完全没有。他一心只求捂住这事，等艾达来信。我一再求他让我赶去佛罗伦萨，盘问维尔迪夫人（Madame Verdi）——艾达在那儿时借宿的那位女主人——看她是否知道艾达的动向。可是不成！他不肯把事情闹公开。他说艾达一两天内准会写信来。」
 
 ===Original===
 "Her promise to write may have been only a blind to keep them all quiet while she arranged her plans."
@@ -1150,17 +1154,17 @@ Mr. Redway did not heed the remark; absorbed in thought, he leaned his head upon
 "Tried to. But you might as well try to cross-question the wind or the waves as Juliet when she has a mind to be silent. With all her gaiety and capriciousness, she can keep a secret if she is so disposed. I know perfectly well if Ida had tied her down with any promises, there's no power on earth would make her break them. Those sisters are loyal to each other to an altogether remarkable degree."
 
 ===Chinese===
-"她那句要写信的许诺，也许只是个幌子，好让全家安安静静，她从容布置自己的计划。"
+「她那句要写信的许诺，也许只是个幌子，好让全家安安静静，她从容布置自己的计划。」
 
-"正是；这样我们却在丢失宝贵的时间。至于捂盖子，这事很快就要捂不住了。已经有人开始嚼舌根。就在今天早上，还有人问我，艾达同卡尔弗斯是不是在蜜月旅行中吵了架、艾达是不是回了娘家。我敢说是仆人们放出去了最野的说法。"
+「正是；这样我们却在丢失宝贵的时间。至于捂盖子，这事很快就要捂不住了。已经有人开始嚼舌根。就在今天早上，还有人问我，艾达同卡尔弗斯是不是在蜜月旅行中吵了架、艾达是不是回了娘家。我敢说是仆人们放出去了最野的说法。」
 
-"朱莉叶怎么推想？当然，倘若我的解谜是对的，就不可能相信朱莉叶比我们知道得多。"
+「朱莉叶怎么推想？当然，倘若我的解谜是对的，就不可能相信朱莉叶比我们知道得多。」
 
-"朱莉叶对我完全是个谜。看那样子，她同她父亲一样处之泰然。"
+「朱莉叶对我完全是个谜。看那样子，她同她父亲一样处之泰然。」
 
-"你是说，你亲自盘问过她？"
+「你是说，你亲自盘问过她？」
 
-"试过。可朱莉叶打定主意不开口时，你去盘问她，还不如去盘问风、盘问浪。别看她欢天喜地、没个定性，她要愿意，就能守住秘密。我心里一清二楚：只要艾达用任何誓约拴住了她，天底下就没有力量能让她违约。那对姐妹彼此忠心的程度，实在异乎寻常。"
+「试过。可朱莉叶打定主意不开口时，你去盘问她，还不如去盘问风、盘问浪。别看她欢天喜地、没个定性，她要愿意，就能守住秘密。我心里一清二楚：只要艾达用任何誓约拴住了她，天底下就没有力量能让她违约。那对姐妹彼此忠心的程度，实在异乎寻常。」
 
 ===Original===
 "Did you ask her, as I suggested, what jewellery her sister was wearing when she left home?"
@@ -1174,15 +1178,16 @@ Mr. Redway did not heed the remark; absorbed in thought, he leaned his head upon
 "And gives, also, her friends the means of tracing her. No woman could wear such a brooch as that without attracting attention, let alone attempt to raise money on it. Take my advice, Clive: get Lord Culvers's permission, and run out advertisements and handbills for that brooch without a moment's delay; of course offering a suitable reward for it. Where that brooch is, there is Ida. If we get news of the one we get news of the other."
 
 ===Chinese===
-"你照我提的法子问过她，她姐姐出门时戴了什么首饰吗？"
 
-"今天早上问了。艾达戴了哪几枚戒指，她全无把握；但她确切知道，艾达别着她母亲传下的那枚钻石鹰形胸针，因为艾达换旅行装时，她亲眼看见她在披肩底下用它别住裙子的腰带。"
+「你照我提的法子问过她，她姐姐出门时戴了什么首饰吗？」
 
-"啊——，这可是值得记下的一笔！"
+「今天早上问了。艾达戴了哪几枚戒指，她全无把握；但她确切知道，艾达别着她母亲传下的那枚钻石鹰形胸针，因为艾达换旅行装时，她亲眼看见她在披肩底下用它别住裙子的腰带。」
 
-"可不是嘛。"克莱夫阴郁地说，"那枚胸针上有五十多颗钻石。少说也值几千镑；艾达只要愿意，凭它可以游遍天下，让我们全体悬着心，悬到天知道多久。"
+「啊——，这可是值得记下的一笔！」
 
-"可它同时也给了她的亲友追踪她的凭据。那样的胸针，哪个女人戴上能不惹眼，就更别提拿它去典钱用了。听我的劝，克莱夫：征得卡尔弗斯勋爵的许可，一刻也不耽搁，登报、发传单找那枚胸针；当然，出一笔合适的赏格。胸针在哪儿，艾达就在哪儿。得到一枚的消息，就得到另一枚的消息。"
+「可不是嘛。」克莱夫阴郁地说，「那枚胸针上有五十多颗钻石。少说也值几千镑；艾达只要愿意，凭它可以游遍天下，让我们全体悬着心，悬到天知道多久。」
+
+「可它同时也给了她的亲友追踪她的凭据。那样的胸针，哪个女人戴上能不惹眼，就更别提拿它去典钱用了。听我的劝，克莱夫：征得卡尔弗斯勋爵的许可，一刻也不耽搁，登报、发传单找那枚胸针；当然，出一笔合适的赏格。胸针在哪儿，艾达就在哪儿。得到胸针的消息，也就得到了艾达的消息。」
 
 ## V / V
 
@@ -1197,10 +1202,11 @@ The Messrs. Hunt and Locke thus mentioned were not Lord Culvers's family lawyers
 Simultaneously with its publication in the London newspapers, the advertisement appeared in the principal Continental journals.
 
 ===Chinese===
+
 卡尔弗斯勋爵没有反对雷德韦先生的提议。姑娘们一年到头断断续续总要丢上不少首饰，为她们的一枚胸针多登一则广告少登一则广告，在她们的朋友中间大概惹不起多少注意。于是，在克莱夫同父亲商议的次日，下面这则广告出现在伦敦和外省的几家主要报纸上：
 
-> "凡提供线索寻回一枚女士首饰盒中遗失的钻石胸针者，酬谢五百英镑。该胸针为一只振翅之鹰的形状，鹰喙衔着一枝翡翠。双眼由两颗大红宝石构成。
-> "线索请提供予伦敦大法官巷亨特与洛克律师事务所。"
+> 「凡提供线索寻回一枚女士首饰盒中遗失的钻石胸针者，酬谢五百英镑。该胸针为一只振翅之鹰的形状，鹰喙衔着一枝祖母绿。双眼由两颗大红宝石构成。
+> 「线索请提供予伦敦大法官巷亨特与洛克律师事务所。」
 
 这里提到的亨特与洛克两位先生，并非卡尔弗斯勋爵的家庭律师，而是一家以擅长办理复杂刑案著称的律师事务所。
 
@@ -1235,14 +1241,14 @@ Eventually it ran thus:
 ===Chinese===
 他读着那则悬赏寻取艾达胸针的广告，脸上带着焦灼而惊惶的神色。
 
-"这帮蠢货！"他喃喃道，"是谁搞起这桩蠢事的？必须一刻也不耽搁，马上叫停。"他立刻走到写字台前；可在那里提笔要写的这封信，写写停停，煞费斟酌，才得完稿。
+「这帮蠢货！」他喃喃道，「是谁搞起这桩蠢事的？必须一刻也不耽搁，马上叫停。」他立刻走到写字台前；可在那里提笔要写的这封信，写写停停，煞费斟酌，才得完稿。
 
 信最终是这样写的：
 
-> "**亲爱的叔父**——我刚刚读到您悬赏寻找艾达胸针的广告。至少，从对胸针的描述判断，我认定是您登的；那枚胸针我认得，是艾达极爱佩戴的一枚。可否容我问一句：您敢肯定她同我离家时戴着它吗？我可是一无所见。"这一句下面划了线。"您可是根据朱莉叶提供的消息行事的？若是如此，可否请问她的话有没有得到艾达女仆的证实？倘若没有，那么恕我直言，我认为您是被人引上了歧路去瞎追。请您相信我的话，朱莉叶比我们任何人知道的都多"——这一句下面也划了线——"而且我相信，您若把注意力集中到她身上，寻到艾达的踪迹，准比悬赏找一枚胸针快得多——那枚胸针，说不定从头到尾就安然躺在哪位年轻小姐的首饰盒里。我恳请您立刻撤下广告，它唯一的结果，可能是引着我们绕好大一圈远路，最后把我们陷进泥潭。
-> "您亲爱的侄儿，
+> 「**亲爱的叔父**——我刚刚读到您悬赏寻找艾达胸针的广告。至少，从对胸针的描述判断，我认定是您登的；那枚胸针我认得，是艾达极爱佩戴的一枚。可否容我问一句：您敢肯定她同我离家时戴着它吗？我可是一无所见。」这一句下面划了线。「您可是根据朱莉叶提供的消息行事的？若是如此，可否请问她的话有没有得到艾达女仆的证实？倘若没有，那么恕我直言，我认为您是被人引上了歧路去瞎追。请您相信我的话，朱莉叶比我们任何人知道的都多」——这一句下面也划了线——「而且我相信，您若把注意力集中到她身上，寻到艾达的踪迹，准比悬赏找一枚胸针快得多——那枚胸针，说不定从头到尾就安然躺在哪位年轻小姐的首饰盒里。我恳请您立刻撤下广告，它唯一的结果，可能是引着我们绕好大一圈远路，最后把我们陷进泥潭。
+> 」您亲爱的侄儿，
 
-> "**塞夫顿·卡尔弗斯**。"
+> 「**塞夫顿·卡尔弗斯**。」
 
 ===Original===
 This letter, as ill-luck would have it, fell into Juliet's hands before it reached her father's. Recognising the handwriting, she at once ran with it to her father's study.
@@ -1258,13 +1264,13 @@ Juliet picked up the glasses, and perched them on her own little, straight nose.
 ===Chinese===
 这封信偏又倒了霉运，没到她父亲手上，先落进了朱莉叶手里。她认出了笔迹，立刻拿着它跑进父亲的书房。
 
-"塞夫顿来的，父亲；他说不定有话要告诉我们。"她一进门便嚷道。
+「塞夫顿来的，父亲；他说不定有话要告诉我们。」她一进门便嚷道。
 
-卡尔弗斯勋爵虽然一而再、再而三地向妻子和女儿打包票，说"事情"只要搁着不管，准会好转，其实他自己也远不敢确信这话应验，偶尔还要发一发那种性子平和的人在生活表面被搅破时难免的小脾气。
+卡尔弗斯勋爵虽然一而再、再而三地向妻子和女儿打包票，说「事情」只要搁着不管，准会好转，其实他自己也远不敢确信这话应验，偶尔还要发一发那种性子平和的人在生活表面被搅破时难免的小脾气。
 
-"塞夫顿来的——怎么不早拿给我？"他不耐烦地说。"我等邮差等了一早上——我的眼镜又哪儿去了？"
+「塞夫顿来的——怎么不早拿给我？」他不耐烦地说。「我等邮差等了一早上——我的眼镜又哪儿去了？」
 
-朱莉叶拾起眼镜，架在自己那小巧笔直的鼻子上。"喏，您别着急，我念给您听。"她一副屈尊迁就的口气。然后她从镜框上方，不带一点停顿和惊叹，把信从头到尾念了出来。
+朱莉叶拾起眼镜，架在自己那小巧笔直的鼻子上。「喏，您别着急，我念给您听。」她一副屈尊迁就的口气。然后她从镜框上方，不带一点停顿和惊叹，把信从头到尾念了出来。
 
 ===Original===
 Before Lord Culvers had time to pass comment upon it, she had torn it in two, and tossed it into the wastepaper basket.
@@ -1278,11 +1284,11 @@ Before Lord Culvers had time to pass comment upon it, she had torn it in two, an
 ===Chinese===
 还没等卡尔弗斯勋爵来得及发表评论，她已把信撕成两半，扔进了废纸篓。
 
-"这种信，只配待在这儿。"她摘下眼镜，目光灼灼地看着父亲，说道，"您当然连回都不会回它一封的，对吧，父亲？"她说得极慢，薄薄的嘴唇越抿越紧，头昂得老高。
+「这种信，只配待在这儿。」她摘下眼镜，目光灼灼地看着父亲，说道，「您当然连回都不会回它一封的，对吧，父亲？」她说得极慢，薄薄的嘴唇越抿越紧，头昂得老高。
 
-"呃，什么，亲爱的？"卡尔弗斯勋爵说着，在椅子里转过身来面对她。"他的话我还没咂摸透呢。我想把信再读一遍。"
+「呃，什么，亲爱的？」卡尔弗斯勋爵说着，在椅子里转过身来面对她。「他的话我还没咂摸透呢。我想把信再读一遍。」
 
-"我把他说的复述给您听好了。"朱莉叶说，还是先前那种慢而平静的声调，"他说您该去问一个女仆——一个女仆，您明白吗，要先让她证实我的话，您才肯信。他劝您派人来盯您的女儿——我猜，就是找人成天跟着她、偷看她的信——还要您信他的话——疑了我的话之后，再信他的话——说我知道的比我肯说的多！"
+「我把他说的复述给您听好了。」朱莉叶说，还是先前那种慢而平静的声调，「他说您该去问一个女仆——一个女仆，您明白吗，要先让她证实我的话，您才肯信。他劝您派人来盯您的女儿——我猜，就是找人成天跟着她、偷看她的信——还要您信他的话——疑了我的话之后，再信他的话——说我知道的比我肯说的多！」
 
 ===Original===
 "Eh, my dear, are you quite sure he meant it to be taken that way?" asked Lord Culvers.
@@ -1294,11 +1300,11 @@ He sighed wearily.
 But it was said a little dubiously.
 
 ===Chinese===
-"呃，亲爱的，你敢肯定他是那个意思吗？"卡尔弗斯勋爵问。
+「呃，亲爱的，你敢肯定他是那个意思吗？」卡尔弗斯勋爵问。
 
 他疲惫地叹了口气。
 
-"这真是桩伤心的事！为什么——为什么艾达不给我们来上一行字，了结我们的悬心呢？"他又住了口，随后直直地望着朱莉叶的脸，仿佛指望从那儿读出对自己那句话的印证来，接着说："不，不，亲爱的；我不信你有什么瞒着我——你不至于那么狠心、那么冷酷。"
+「这真是桩伤心的事！为什么——为什么艾达不给我们来上一行字，了结我们的悬心呢？」他又住了口，随后直直地望着朱莉叶的脸，仿佛指望从那儿读出对自己那句话的印证来，接着说：「不，不，亲爱的；我不信你有什么瞒着我——你不至于那么狠心、那么冷酷。」
 
 可这话说得有点犹疑。
 
@@ -1310,11 +1316,11 @@ But it was said a little dubiously.
 Juliet was the first to explain: "A letter has come from Sefton—there it is in fragments in the wastepaper basket—and I am accused by him of knowing more than I have told about Ida and her movements. It's true in one way, I do know more than I have told about Ida—and about Sefton also. I could, if I had chosen, have told you things that would have startled you."
 
 ===Chinese===
-"可以进来吗？"这时一个声音问道。接着不等回答，门开了，克莱夫·雷德韦走了进来，那副熟不拘礼的样子，是他同卡尔弗斯家的关系所许可的。
+「可以进来吗？」这时一个声音问道。接着不等回答，门开了，克莱夫·雷德韦走了进来，那副熟不拘礼的样子，是他同卡尔弗斯家的关系所许可的。
 
-"我又来求您准我去佛罗伦萨了。"他开了头，随即蓦地收住，目光从朱莉叶移到卡尔弗斯勋爵身上，又从卡尔弗斯勋爵移回朱莉叶身上——两张脸上都分明留着心事搅扰的痕迹。
+「我又来求您准我去佛罗伦萨了。」他开了头，随即蓦地收住，目光从朱莉叶移到卡尔弗斯勋爵身上，又从卡尔弗斯勋爵移回朱莉叶身上——两张脸上都分明留着心事搅扰的痕迹。
 
-朱莉叶先做了解释："塞夫顿来了一封信——就在废纸篓里，成碎片了——他指控我关于艾达和她的行踪，知道的比说的多。从某种意义上说倒也不假，我关于艾达——还有塞夫顿——知道的，确实比说出来的多。我要是愿意，本可以讲出些让你们大吃一惊的事来。"
+朱莉叶先做了解释：「塞夫顿来了一封信——就在废纸篓里，成碎片了——他指控我关于艾达和她的行踪，知道的比说的多。从某种意义上说倒也不假，我关于艾达——还有塞夫顿——知道的，确实比说出来的多。我要是愿意，本可以讲出些让你们大吃一惊的事来。」
 
 ===Original===
 "Eh, what?" cried Lord Culvers, looking scared.
@@ -1330,17 +1336,18 @@ Juliet was the first to explain: "A letter has come from Sefton—there it is in
 "Yes. Ida rolled the banknotes up into a ball, and they played tennis with it one afternoon. She won the game, and then tossed the ball over to him as she left the ground—I can see her now—just as you would toss a ball to a lapdog."
 
 ===Chinese===
-"呃，什么？"卡尔弗斯勋爵喊道，面有惧色。
 
-"我是认真的。我本可以告诉你们，他和艾达吵过几场天翻地覆的架。有一回艾达当面对他说，她恨他——至少他是这么跟我说的，还求我替他们从中讲和。我把事情抚平了，随后艾达为封住这番和解，替他还清了债——至少是他还她的那部分，全数还清了。"
+「呃，什么？」卡尔弗斯勋爵喊道，面有惧色。
 
-"替他还债！"卡尔弗斯勋爵应声道，脸上是一派茫然的惊愕。
+「我是认真的。我本可以告诉你们，他和艾达吵过几场天翻地覆的架。有一回艾达当面对他说，她恨他——至少他是这么跟我说的，还求我替他们从中讲和。我把事情抚平了，随后艾达为封住这番和解，替他还清了债——至少是他告诉她的那部分，全数还清了。」
 
-"是的。"朱莉叶接着说，"您记不记得，三个月前您付给艾达一大笔钱——红利还是什么来着——还劝她最好把账单收拢来付清？好啦，那些账单至今没付；那笔钱一个便士一个便士，全到了塞夫顿手里。"
+「替他还债！」卡尔弗斯勋爵应声道，脸上是一派茫然的惊愕。
 
-"可能有这种事？"
+「是的。」朱莉叶接着说，「您记不记得，三个月前您付给艾达一大笔钱——红利还是什么来着——还劝她最好把账单收拢来付清？好啦，那些账单至今没付；那笔钱一个便士一个便士，全到了塞夫顿手里。」
 
-"就有。艾达把钞票卷成一团，一天下午他们拿它打网球来着。她赢了那一局，离场时把那团球抛给了他——我现在还看得见她那样子——就像你把球抛给一只哈巴狗。"
+「可能有这种事？」
+
+「就有。艾达把钞票卷成一团，一天下午他们拿它打网球来着。她赢了那一局，离场时把那团球抛给了他——我现在还看得见她那样子——就像你把球抛给一只哈巴狗。」
 
 ===Original===
 All this time Clive had been standing a little apart, his face growing whiter and whiter, his brow knotting into an ugly frown. Now he advanced a step, and laid his hand on Juliet's arm.
@@ -1354,15 +1361,16 @@ Juliet felt herself now on the defensive all round. She held her head very high,
 "I wish to Heaven—" broke in Clive, hotly. Then he checked himself, biting his lip to keep back words that would have fallen with evil grace upon the ear of his betrothed.
 
 ===Chinese===
+
 这半天克莱夫一直站在稍远的地方，脸色越来越白，眉头拧成一个难看的疙瘩。这时他上前一步，把手搭在朱莉叶的臂上。
 
-"而你竟眼看你妹妹嫁给那样一个人——一句规劝的话都没有。"他低声说道，语气压抑。
+「而你竟眼看你姐姐嫁给那样一个人——一句规劝的话都没有。」他低声说道，语气压抑。
 
 朱莉叶觉得自己此刻四面受敌了。她把头昂得高高的，眼睛半闭，脸微微地——只是微微地——红了。
 
-"一句规劝的话都没有！"她重复道，"断断续续的，艾达和我为塞夫顿说过不知多少话，只是那些话算不算规劝，是另一回事。你要知道，我喜欢他——我敢说自己荒唐得很，可我确实喜欢他，还不止一次对艾达说：'可惜你我不能换个个儿，你嫁克莱夫，我嫁塞夫顿！'"这本是当作回击的一刺；可这一刺落点却不似她指望的那般。
+「一句规劝的话都没有！」她重复道，「断断续续的，艾达和我为塞夫顿说过不知多少话，只是那些话算不算规劝，是另一回事。你要知道，我喜欢他——我敢说自己荒唐得很，可我确实喜欢他，还不止一次对艾达说：『可惜你我不能换个个儿，你嫁克莱夫，我嫁塞夫顿！』」这本是当作回击的一刺；可这一刺落点却不似她指望的那般。
 
-"老天有眼，我真希望——"克莱夫激动地插进来。随即又刹住，咬住嘴唇，把那些话压了回去——那些话若是出口，落在他未婚妻耳朵里可就太难听了。
+「老天有眼，我真希望——」克莱夫激动地插进来。随即又刹住，咬住嘴唇，把那些话压了回去——那些话若是出口，落在他未婚妻耳朵里可就太难听了。
 
 ===Original===
 Lord Culvers rose excitedly from his chair.
@@ -1376,7 +1384,7 @@ It was that of the first Lady Culvers. One glance at it sufficiently answered th
 ===Chinese===
 卡尔弗斯勋爵激动地从椅子里站起身。
 
-"太过分了！太过分了！"他可怜巴巴地喊道，"为什么，为什么这些事偏偏现在才告诉我，叫我全然无力补救？仁慈的老天，我造了什么孽，要我的日子从头到尾一年到头填满这些乱子？"
+「太过分了！太过分了！」他可怜巴巴地喊道，「为什么，为什么这些事偏偏现在才告诉我，叫我全然无力补救？仁慈的老天，我造了什么孽，要我的日子从头到尾一年到头填满这些乱子？」
 
 他末了这句话，像是被磁石吸着似的，说完时眼睛仰望着悬在壁炉上方的一幅画像。
 
@@ -1404,9 +1412,9 @@ She only slightly curled her lip.
 ===Chinese===
 朱莉叶没有理会父亲的发作。她依旧站着，面对克莱夫，眯起眼睛，稳稳地打量他。
 
-"您对艾达和她的事这样关切，真是太高尚了。"她讥讽地说，"不过我倒觉得，跑一趟佛罗伦萨去盘问维尔迪夫人，纯属多此一举。您还不如干脆去巴黎，盯紧我表哥塞夫顿。"
+「您对艾达和她的事这样关切，真是太高尚了。」她讥讽地说，「不过我倒觉得，跑一趟佛罗伦萨去盘问维尔迪夫人，纯属多此一举。您还不如干脆去巴黎，盯紧我表哥塞夫顿。」
 
-"你为什么这么说？"克莱夫问，又生硬又逼人。
+「你为什么这么说？」克莱夫问，又生硬又逼人。
 
 她的话在他心里猛地敲出一个最叫人痛苦的音符。难道艾达的失踪，是她同塞夫顿事先合谋的结果，而塞夫顿从头到尾不过是演了一场被遗弃的新郎？朱莉叶可是知道什么情形，足以支撑这样的猜度？还是她不过是照她惯常的样子——信口说说？又或者，这个谜一样的姑娘，其实是想把嫌疑从自己身上引开，转到塞夫顿头上，好连本带利，讨还他在信里加给她的那番侮辱？
 
@@ -1418,7 +1426,7 @@ She only slightly curled her lip.
 
 她只是微微撇了撇嘴唇。
 
-"从我告诉过您的、艾达和塞夫顿彼此相处的情形，这事您自己能下判断。"她平静地答道。
+「从我告诉过您的、艾达和塞夫顿彼此相处的情形，这事您自己能下判断。」她平静地答道。
 
 ===Original===
 Lord Culvers laid his hand upon her shoulder.
@@ -1436,15 +1444,15 @@ Juliet kept her coolness still.
 ===Chinese===
 卡尔弗斯勋爵把手搭在她肩上。
 
-"朱莉叶，"他说，"你这些影影绰绰、遮遮掩掩的话，要把我逼疯了。"
+「朱莉叶，」他说，「你这些影影绰绰、遮遮掩掩的话，要把我逼疯了。」
 
 克莱夫的脾气彻底发作了。
 
-"这分明是你的义务。"他激动地说，"你必须痛痛快快说出来——把你所知道的、关于艾达可能意图的一切，大事小事，统统讲出来。"
+「这分明是你的义务。」他激动地说，「你必须痛痛快快说出来——把你所知道的、关于艾达可能意图的一切，大事小事，统统讲出来。」
 
 朱莉叶依旧冷静。
 
-"我若不知道她的意图，就没法照你说的那样痛痛快快说。"她答道，声调平得没有一丝起伏。"退一步说，就算我知道的比说出的多，只要艾达没有准我开口——你不行，我父亲也不行——不，就是几匹野马来拉，也别想从我嘴里拽出一个字！"
+「我若不知道她的意图，就没法照你说的那样痛痛快快说。」她答道，声调平得没有一丝起伏。「退一步说，就算我知道的比说出的多，只要艾达没有准我开口——你不行，我父亲也不行——不，就是几匹野马来拉，也别想从我嘴里拽出一个字！」
 
 ## VI / VI
 
@@ -1464,7 +1472,7 @@ Lord Culvers multiplied injunctions to the young man as to caution and secrecy.
 
 卡尔弗斯勋爵给年轻人下了一道又一道叮嘱，要他谨慎、保密。
 
-"你要记住，"他最后说，算是给他那成百上千条嘱咐做了个总结，"艾达随时可能来信。这星期不写，兴许下星期，或者下下星期。我不愿佛罗伦萨的舌头嚼起来，跟伦敦一样，都嚼我女儿的怪脾气，给她回丈夫身边去添堵。老天知道，忍受这些野念头已经够受的了，再搭上全世界说三道四，那还了得。"
+「你要记住，」他最后说，算是给他那成百上千条嘱咐做了个总结，「艾达随时可能来信。这星期不写，兴许下星期，或者下下星期。我不愿佛罗伦萨的舌头嚼起来，跟伦敦一样，都嚼我女儿的怪脾气，给她回丈夫身边去添堵。老天知道，忍受这些野念头已经够受的了，再搭上全世界说三道四，那还了得。」
 
 ===Original===
 His powers of endurance were, however, to be still farther taxed. Clive was no sooner out of sight, so to speak, than another "wild whim," as Lord Culvers phrased it, was started—this time by Juliet.
@@ -1480,15 +1488,15 @@ He was right. The "battle-royal" in this instance lasted about twenty minutes. L
 Assuredly the maid knew that well enough, as also did every member of Lord Culvers's household.
 
 ===Chinese===
-然而，他的忍耐力还要受到进一步的考验。可以说克莱夫前脚刚走得没了影，另一桩"野念头"——照卡尔弗斯勋爵的说法——就冒了头，这一回是朱莉叶兴起来的。
+然而，他的忍耐力还要受到进一步的考验。可以说克莱夫前脚刚走得没了影，另一桩「野念头」——照卡尔弗斯勋爵的说法——就冒了头，这一回是朱莉叶兴起来的。
 
 社交旺季正当盛时，她的名片架上塞满了约会请柬，古德伍德赛马会也还遥遥在前，这位年轻小姐忽然宣布：伦敦闷死人，简直待不下去了，她觉得把一切约会统统抛掉、立刻回迪林去，才叫快活似神仙。
 
-父亲和继母的惊呼迎接了她的宣言。前者立刻起身离屋，他知道妻子和朱莉叶之间一场"天翻地覆的大战"势必难免。
+父亲和继母的惊呼迎接了她的宣言。前者立刻起身离屋，他知道妻子和朱莉叶之间一场「天翻地覆的大战」势必难免。
 
-他没算错。这一回的"大战"持续了大约二十分钟。卡尔弗斯夫人退出战场时脸红到了耳根，激动得浑身发颤；而朱莉叶一如既往地从容冷静，上楼回房，摇铃唤来女仆，用平静的口吻细细吩咐起收拾行装、添置衣物的事——都是她出城前要备齐的"东西"。
+他没算错。这一回的「大战」持续了大约二十分钟。卡尔弗斯夫人退出战场时脸红到了耳根，激动得浑身发颤；而朱莉叶一如既往地从容冷静，上楼回房，摇铃唤来女仆，用平静的口吻细细吩咐起收拾行装、添置衣物的事——都是她出城前要备齐的「东西」。
 
-"我们一两天内动身，错不了。"她添了一句，"因为凡是我打定了主意的事，没有不成的。"
+「我们一两天内动身，错不了。」她添了一句，「因为凡是我打定了主意的事，没有不成的。」
 
 女仆对这一点当然再清楚不过，卡尔弗斯勋爵宅子里的每一个人也都清楚。
 
@@ -1506,7 +1514,7 @@ Perhaps, however, if in addition to his easy, placid temperament, he had been en
 It was true that Miss Pigott had remained longer than any other of the governesses who, in a quick succession, had tried and failed to "govern" the young ladies; but he did not set his mind to account for the circumstance, and so failed to discover that the secret of Miss Pigott's success with them lay in the fact that she never openly opposed any piece of folly they might plan, although privately, to their father, she might condemn it vigorously.
 
 ===Chinese===
-诚然，在走马灯似的接连到来、又接连败下阵来"管教"这两位小姐的家庭女教师当中，皮戈特小姐确实是待得最久的一个；可他从不肯费心想想这其中的缘故，于是也就始终没有发现：皮戈特小姐降服她们的秘诀，在于她从不公开反对她们筹划的任何一件蠢事，尽管私下里，她会向她们的父亲痛心疾首地数落一番。
+诚然，在走马灯似的接连到来、又接连败下阵来「管教」这两位小姐的家庭女教师当中，皮戈特小姐确实是待得最久的一个；可他从不肯费心想想这其中的缘故，于是也就始终没有发现：皮戈特小姐降服她们的秘诀，在于她从不公开反对她们筹划的任何一件蠢事，尽管私下里，她会向她们的父亲痛心疾首地数落一番。
 
 ===Original===
 Miss Pigott was a wise woman in her generation; she had come into Lord Culvers's house with the intention of remaining in it, and had steered her course accordingly. She had easily read the characters of her pupils, and had found out that, although they were quick-tempered and self-willed, they were goodhearted and generous; that, though they might nearly worry the life out of her one day with their vagaries, they would do their best to make atonement the next by loading her with presents and kindnesses—provided always they were allowed full license to carry out every whim that came into their heads. With this secret in her hands, she quickly saw her way to an easy life and a good income; and when, later on, by dint of soft words and a sympathetic manner, she succeeded in ingratiating herself into Lord Culvers's favour to the extent of becoming his confidante on all matters relating to his daughters, she saw her way to something else beside a good income—an assured position as Lord Culvers's wife.
@@ -1518,13 +1526,13 @@ Miss Pigott was a wise woman in her generation; she had come into Lord Culvers's
 In age she was about forty-five, in appearance she was short and stout, with a red face, and a quantity of white hair, which she piled on top of her head—à la Marie Antoinette—in order to increase her height. Ida and Juliet would as soon have thought of looking for their future stepmother in one of the maids of the household as in their useful "Peggy." So it came about that while they were alternately worrying and caressing her, and in all respects, as they imagined, turning her round their little fingers, she was stealing a march on them, and saying to herself: "By-and-by the tables shall be turned, and all debts be paid off with interest."
 
 ===Chinese===
-论年纪她四十五岁上下，论模样她身材矮胖，一张红脸，一头浓密的白发——她把白发高高堆在头顶上，照玛丽·安托瓦内特（Marie Antoinette）的式样，好添几分高度。要说在她们那位里外能干的"佩吉"身上找未来的继母，艾达和朱莉叶还不如到宅子的哪个女仆身上去找。于是便有了这样的局面：她们一会儿折磨她、一会儿又哄她，自以为样样都把她玩弄于股掌之间，她却在暗地里抢了她们一个先手，心里自语道："往后风水轮流转，新旧账连本带利一并清偿。"
+论年纪她四十五岁上下，论模样她身材矮胖，一张红脸，一头浓密的白发——她把白发高高堆在头顶上，照玛丽·安托瓦内特（Marie Antoinette）的式样，好添几分高度。要说在她们那位里外能干的「佩吉」身上找未来的继母，艾达和朱莉叶还不如到宅子的哪个女仆身上去找。于是便有了这样的局面：她们一会儿折磨她、一会儿又哄她，自以为样样都把她玩弄于股掌之间，她却在暗地里抢了她们一个先手，心里自语道：「往后风水轮流转，新旧账连本带利一并清偿。」
 
 ===Original===
 When, however, after a certain ceremony in a certain West End church, the tables were turned, and she began the attempt to pay off her debts, she found it was not quite so easy a task as she had anticipated. Ida and Juliet, individually, were a host in themselves; combined, they appeared to be invincible. They always seemed to be on the alert, and any attempt of hers to assert herself, or to stand on her dignity, was promptly nipped in the bud. They would allow her to spend an hour or so daily with the housekeeper, and to regulate generally the household routine, because that had been her province as Miss Pigott in the days of her general usefulness. When, however, it came to the issuing or accepting of invitations, the family exits from town or country houses, the annual visits to the moors, or to the sea, they simply ignored her, carried their wishes, or, rather, their commands, as of old to their father, bent him to their will as easily as one can bend a willow wand, and poor "Peggy," whether she liked it or not, was obliged to follow their lead.
 
 ===Chinese===
-然而，等西区某座教堂的一场仪式过后，风水果然转了，她着手清偿旧账时，才发现这差事远不如她预想的那么容易。艾达和朱莉叶单打独斗，各自都抵得上一支人马；合在一处，更是攻无不克。她们似乎永远警醒着，她想伸张一下自己、端一端身份的任何企图，都被及时掐死在萌芽里。她们容她每天同女管家待上个把钟头，管管宅子里的大体日常，因为那是她当年做皮戈特小姐、里外一把抓时的职分。可一旦牵涉发请柬、收请柬、举家出城或下乡、一年一度的荒原之行或海滨之行，她们干脆把她视若无物，照旧把她们的意愿——不如说她们的号令——端到父亲面前，把父亲捏得服服帖帖，就像折一根柳条那样容易；可怜的"佩吉"，不管情不情愿，只好跟着她们的指挥棒转。
+然而，等西区某座教堂的一场仪式过后，风水果然转了，她着手清偿旧账时，才发现这差事远不如她预想的那么容易。艾达和朱莉叶单打独斗，各自都抵得上一支人马；合在一处，更是攻无不克。她们似乎永远警醒着，她想伸张一下自己、端一端身份的任何企图，都被及时掐死在萌芽里。她们容她每天同女管家待上个把钟头，管管宅子里的大体日常，因为那是她当年做皮戈特小姐、里外一把抓时的职分。可一旦牵涉发请柬、收请柬、举家出城或下乡、一年一度的荒原之行或海滨之行，她们干脆把她视若无物，照旧把她们的意愿——不如说她们的号令——端到父亲面前，把父亲捏得服服帖帖，就像折一根柳条那样容易；可怜的「佩吉」，不管情不情愿，只好跟着她们的指挥棒转。
 
 ===Original===
 And they did it all so lightly and easily, without so much as a flushed face or a heightened voice. She, poor soul! with much travail of thought, and many a sleepless night, would concoct some elaborate plan for self-assertion, and the girls, with a little curl of their lips, a little arching of their brows, and some quick, bright speech, would bring it all to nought in a moment, and she would think herself fortunate if she were allowed to acknowledge her defeat, and withdraw from the scene without having been made to look foolish before a roomful of people.
@@ -1553,14 +1561,14 @@ Juliet held up her hand.
 "No," she said, languidly, "I can't realise a winter's sky on this sultry morning. Besides, Peggy and I have just had—well, a passage of arms, call it, and your second line too painfully recalls Peggy's face a moment ago."
 
 ===Chinese===
-> "哦，冬日天穹上狂野的西天霞光，
-> 我曾看你燃起，又看你熄灭消亡，"
+> 「哦，冬日天穹上狂野的西天霞光，
+> 我曾看你燃起，又看你熄灭消亡，」
 
 亚瑟·格林德诵读道，用的是诗人照例专为自家作品保留的那种慷慨激昂的腔调。
 
 朱莉叶举起一只手。
 
-"不，"她懒洋洋地说，"这么闷热的早晨，我想象不出冬日的天空。再说，佩吉和我刚刚交过——就算是一场交锋吧——你这第二行，太容易叫人想起佩吉方才那张脸了。"
+「不，」她懒洋洋地说，「这么闷热的早晨，我想象不出冬日的天空。再说，佩吉和我刚刚交过——就算是一场交锋吧——你这第二行，太容易叫人想起佩吉方才那张脸了。」
 
 ===Original===
 The two were seated in Lord Culvers's study, a quiet, cool room, at the back of the house, where they were not likely to be disturbed by untimely callers.
@@ -1574,11 +1582,11 @@ Lord Culvers had listened patiently for twenty minutes, then he had recollected 
 ===Chinese===
 两人坐在卡尔弗斯勋爵的书房里，那是宅子后部一间安静凉爽的屋子，不大会被不速之客搅扰。
 
-同这位年轻诗人的密谈，多少是硬落到朱莉叶头上的。他带着作者人皆有之的那种渴求听众的欲望，一天大清早夹着一卷手稿登门，出其不意地求卡尔弗斯勋爵允他诵读"一两节"——他急于听一位够格的批评家说说，这些诗配不配付印。
+同这位年轻诗人的密谈，多少是硬落到朱莉叶头上的。他带着作者人皆有之的那种渴求听众的欲望，一天大清早夹着一卷手稿登门，出其不意地求卡尔弗斯勋爵允他诵读「一两节」——他急于听一位够格的批评家说说，这些诗配不配付印。
 
 卡尔弗斯勋爵耐心听了二十分钟，然后想起自己有个约会。
 
-"失陪了，格林德，"他说，眼见那卷手稿还远没念完，"你要是不介意，我让朱莉叶来听剩下的部分。她做批评家比我强得多——她读布朗宁呢，你知道——她的意见才值钱。"
+「失陪了，格林德，」他说，眼见那卷手稿还远没念完，「你要是不介意，我让朱莉叶来听剩下的部分。她做批评家比我强得多——她读布朗宁呢，你知道——她的意见才值钱。」
 
 ===Original===
 Arthur Glynde did not demur to the change of audience, and from that day forward, whenever he made his appearance with a few quarto sheets under his arm, Lord Culvers invariably found that he had a pressing engagement, and resigned his easy-chair to Juliet.
@@ -1594,9 +1602,9 @@ He laid down his manuscript at Juliet's behest with a little sigh. He would so m
 
 尽管一身诗人习气，亚瑟·格林德凭他那快活和气的性子，还是处处讨人喜欢。论外表，他金发白肤，同健壮毫不沾边。皮肤白得像姑娘，长着一双诗人特有的大而恍惚、变幻不定的灰眼睛。说话的嗓音轻软、低沉、多情。
 
-他依朱莉叶的话放下手稿，轻轻叹了口气。在想象里，他宁可看一场冬日的落日"燃起又熄灭"，也不愿唤起俗气的"佩吉"的身影。
+他依朱莉叶的话放下手稿，轻轻叹了口气。在想象里，他宁可看一场冬日的落日「燃起又熄灭」，也不愿唤起俗气的「佩吉」的身影。
 
-"我想，你大获全胜了吧？"过了一会儿他问。
+「我想，你大获全胜了吧？」过了一会儿他问。
 
 ===Original===
 "That goes without saying," answered Juliet. "It was all about a letter of mine. Peggy has been at her old tricks of opening letters—by mistake, of course. 'The Hon. Juliet Culvers' on the back of an envelope could so easily be mistaken for 'Lady Culvers,' could it not?"
@@ -1606,11 +1614,11 @@ And then she went on to relate a little scene that, in one form or another, must
 "It's a mistake that has occurred before, Peggy, and that I beg will not happen again, or the consequences will be serious," Juliet had replied, in lofty, stately fashion.
 
 ===Chinese===
-"那还用说。"朱莉叶答道，"起因是我的一封信。佩吉又犯了拆信的老毛病——当然是'误拆'喽。信封背面写着'朱莉叶·卡尔弗斯小姐'，多么容易错看成'卡尔弗斯夫人'啊，是不是？"
+「那还用说。」朱莉叶答道，「起因是我的一封信。佩吉又犯了拆信的老毛病——当然是『误拆』喽。信封背面写着『朱莉叶·卡尔弗斯小姐』，多么容易错看成『卡尔弗斯夫人』啊，是不是？」
 
-接着她讲起一小幕情景——这类情景以这样或那样的面目，在卡尔弗斯家里想必天天上演。那天早晨她下楼晚了，刚在早餐桌边坐下，就看见卡尔弗斯夫人手里捏着一封信，笔迹出自她的一位闺友——正是继母巴不得断绝往来的那类"艾达最要好的朋友"之一。可不等朱莉叶开口索还自己的物件，卡尔弗斯夫人已伴着一句甜腻谦卑至极的道歉把信递了过来，说她错把这封信当成自己的了。
+接着她讲起一小幕情景——这类情景以这样或那样的面目，在卡尔弗斯家里想必天天上演。那天早晨她下楼晚了，刚在早餐桌边坐下，就看见卡尔弗斯夫人手里捏着一封信，笔迹出自她的一位闺友——正是继母巴不得断绝往来的那类「艾达最要好的朋友」之一。可不等朱莉叶开口索还自己的物件，卡尔弗斯夫人已伴着一句甜腻谦卑至极的道歉把信递了过来，说她错把这封信当成自己的了。
 
-"这种错处以前也犯过，佩吉，我求它别再发生，不然后果会很严重。"朱莉叶当时回答，一副居高临下、庄严肃穆的做派。
+「这种错处以前也犯过，佩吉，我求它别再发生，不然后果会很严重。」朱莉叶当时回答，一副居高临下、庄严肃穆的做派。
 
 ===Original===
 Upon this Lord Culvers very mildly had expressed a wish that Juliet would cease to address her stepmother by the obnoxious nickname.
@@ -1624,11 +1632,11 @@ A threat which the young lady had not hesitated to put into execution.
 ===Chinese===
 为此，卡尔弗斯勋爵十分委婉地表示，希望朱莉叶别再用那个可憎的绰号称呼继母。
 
-"她不喜欢吗？"朱莉叶当时说，眼睛半闭，打量着卡尔弗斯夫人，"那我就改口叫她玛格丽特，效果一样——正好提醒她想起另外一个名字。"
+「她不喜欢吗？」朱莉叶当时说，眼睛半闭，打量着卡尔弗斯夫人，「那我就改口叫她玛格丽特，效果一样——正好提醒她想起另外一个名字。」
 
 这句威胁，年轻小姐毫不犹豫地付诸实行了。
 
-"说到底，我觉得，"她讲完这段经过，接着对亚瑟·格林德说，"'猫咪'倒是个贴切得多的绰号——她浑身上下就是猫科的做派。你不知道'天鹅绒的爪子，藏起来的利爪'这句诗吗？哦，今天早晨真闷——请把那把扇子递给我。"
+「说到底，我觉得，」她讲完这段经过，接着对亚瑟·格林德说，「『猫咪』倒是个贴切得多的绰号——她浑身上下就是猫科的做派。你不知道『天鹅绒的爪子，藏起来的利爪』这句诗吗？哦，今天早晨真闷——请把那把扇子递给我。」
 
 ===Original===
 Arthur did not give her the fan; he preferred to retain it, and save her the trouble of using it.
@@ -1650,15 +1658,15 @@ Arthur's face changed, his arm fell to his side.
 
 他俯身向着那张宽敞舒适、她半躺其中的安乐椅，朱莉叶仰起脸朝他微笑。
 
-"谢谢你，这真叫人愉快。换了我请克莱夫递一把扇子，他递过来也就到此为止了。他绝想不到替我省去摇扇的辛劳。"
+「谢谢你，这真叫人愉快。换了我请克莱夫递一把扇子，他递过来也就到此为止了。他绝想不到替我省去摇扇的辛劳。」
 
 同一个肯拿十年寿命去换克莱夫位置的男人讲这种话，是踩在危险的边缘上。可危险的边缘，向来对朱莉叶有强大的吸引力。
 
 亚瑟的脸色变了，替她摇扇的手臂垂到了身侧。
 
-"那个男人的运气，好得过了他应得的份。"他低声说。
+「那个男人的运气，好得过了他应得的份。」他低声说。
 
-"我看他也不珍惜他的运气，有时候我想干脆把他的运气拿走。"她说着，雪白的眼睑低垂下来，长睫毛的影子落到脸颊上。
+「我看他也不珍惜他的运气，有时候我想干脆把他的运气拿走。」她说着，雪白的眼睑低垂下来，长睫毛的影子落到脸颊上。
 
 ===Original===
 "And bestow it upon another man!" cried Arthur. And then before she could realise what was coming, he was down on his knees beside her with a passionate declaration of love on his lips.
@@ -1670,11 +1678,11 @@ Possibly, however, if she had known what was coming, she would have made no effo
 Arthur rose from his knees ruefully. He folded his arms, and stood a little distance off looking down on her; his fair, boyish features telling only too plainly his tale of love and disappointment.
 
 ===Chinese===
-"然后赏给另一个男人！"亚瑟喊道。接着不等她明白过来，他已跪在她身旁，一腔炽烈的示爱涌到唇边。
+「然后赏给另一个男人！」亚瑟喊道。接着不等她明白过来，他已跪在她身旁，一腔炽烈的示爱涌到唇边。
 
 不过，她纵然预见到这一幕，多半也不会费神去阻止。她十分平静地承受了他的表白和绝望的恳求。
 
-"请从跪着的地方起来吧。"她说，"这话一出口我就后悔了。说到底，我还是喜欢同克莱夫订婚！"
+「请从跪着的地方起来吧。」她说，「这话一出口我就后悔了。说到底，我还是喜欢同克莱夫订婚！」
 
 亚瑟愁眉苦脸地从地上站起来。他抱着手臂，站在稍远的地方低头看她；那张白净的、孩子气的脸，把他爱与失意的故事讲得再明白不过。
 
@@ -1692,11 +1700,11 @@ In order the more effectually to prevent such a catastrophe, she left her chair,
 ===Chinese===
 朱莉叶又仰脸朝他一笑。
 
-"哦，别这么愁眉苦脸——凡事都有光明的一面。"她打气似的说。
+「哦，别这么愁眉苦脸——凡事都有光明的一面。」她打气似的说。
 
-"这事也有光明的一面！"他喊道。
+「这事也有光明的一面！」他喊道。
 
-"有啊。你不明白吗，正因为我同克莱夫订着婚，我才想嫁别人？可要是真同他解了约，多半我立刻又会重新爱上他。哦，别！求你——求你别再往地毯上跪了。"
+「有啊。你不明白吗，正因为我同克莱夫订着婚，我才想嫁别人？可要是真同他解了约，多半我立刻又会重新爱上他。哦，别！求你——求你别再往地毯上跪了。」
 
 为了更有效地杜绝这类灾祸，她离开椅子，走到窗前。窗外正对着一座种满蕨草和香花的小假山。她摘了一小枝天芥菜，拿在手里把玩。
 
@@ -1712,13 +1720,13 @@ Arthur abruptly turned his back on her, and, as if afraid to venture once more w
 He stooped to gather the loose sheets of manuscript which, in his ardour, he had let fall.
 
 ===Chinese===
-"你方才说的那些甜言蜜语，克莱夫连四分之一也没对我说过。"她轻柔地、若有所思地说。
+「你方才说的那些甜言蜜语，克莱夫连四分之一也没对我说过。」她轻柔地、若有所思地说。
 
 亚瑟猛地背过身去，像是害怕再次闯进她卖弄风情的射程，找到帽子便直奔房门。
 
-"天下没有一个男人受得了这个。"他几乎是恶狠狠地咕哝道。
+「天下没有一个男人受得了这个。」他几乎是恶狠狠地咕哝道。
 
-"你的《狂野的西天霞光》落在桌子底下了。"她说，人没有离开窗边。
+「你的《狂野的西天霞光》落在桌子底下了。」她说，人没有离开窗边。
 
 他弯腰去捡那几页散落的手稿——那是他方才情动之际失手掉落的。
 
@@ -1740,21 +1748,21 @@ Arthur reminded her of it.
 "Clive, do you mean? Oh, it's something I couldn't possibly ask him to do."
 
 ===Chinese===
-"亚瑟，"她用低柔劝诱的声调说，"你急着走吗？我正想求你替我做件事。"
+「亚瑟，」她用低柔劝诱的声调说，「你急着走吗？我正想求你替我做件事。」
 
 那几页散落的手稿重新掉回地上，一转眼他已回到她身边。
 
-"替你做事！"他喊道，"还有什么事我不肯做？你知道，随便哪个钟头、随便哪一天，我都肯为你豁出性命！"
+「替你做事！」他喊道，「还有什么事我不肯做？你知道，随便哪个钟头、随便哪一天，我都肯为你豁出性命！」
 
-"哦，远没有那么糟。"她笑着答道，"我要是有个兄弟，或者表兄弟，或者随便哪个可以求个人情的人，也就不来麻烦你了。"
+「哦，远没有那么糟。」她笑着答道，「我要是有个兄弟，或者表兄弟，或者随便哪个可以求个人情的人，也就不来麻烦你了。」
 
 她似乎全然忘了自己有个订了婚的未婚夫。
 
 亚瑟提醒了她。
 
-"你忘了，"他苦涩地说，"那个不珍惜自己好运气的男人，那个不会对你说甜言蜜语的男人。"
+「你忘了，」他苦涩地说，「那个不珍惜自己好运气的男人，那个不会对你说甜言蜜语的男人。」
 
-"你是说克莱夫？哦，这件事我可求不动他。"
+「你是说克莱夫？哦，这件事我可求不动他。」
 
 ===Original===
 Arthur's face flushed with a real happiness. For the moment he felt himself exalted on a pinnacle to which his rival had never attained.
@@ -1772,11 +1780,11 @@ The flush of happiness died out of his face. So then, after all, he only stood o
 
 然而只有一刻。朱莉叶深谙如何读出他眼中得意的光，并且立刻着手把它扑灭。
 
-"这样麻烦你，我本该道歉的。"她甜甜蜜蜜地说，"可是自从斯泰西——她给我做了好多年女仆，你知道——出嫁之后，就再没有一个人我可以开口求助了。"
+「这样麻烦你，我本该道歉的。」她甜甜蜜蜜地说，「可是自从斯泰西——她给我做了好多年女仆，你知道——出嫁之后，就再没有一个人我可以开口求助了。」
 
 幸福的光从他脸上褪尽了。原来，在他的女神心中，他到底只同女仆斯泰西站在同一个层级上。他朝她又迈近了一步。
 
-"朱莉叶，"他低声说，饱含痛楚，"你若不是这样精美、这样娇柔地可爱，我真狠得下心，要对你说些刻毒话了。"
+「朱莉叶，」他低声说，饱含痛楚，「你若不是这样精美、这样娇柔地可爱，我真狠得下心，要对你说些刻毒话了。」
 
 ===Original===
 He was right in his estimation of her beauty. She was lovely, with a grace that might well be called exquisite and dainty. To his fancy, as he stood there facing her, the exquisiteness and daintiness had never been more markedly apparent.
@@ -1786,7 +1794,7 @@ She was dressed in some light summer robe of the palest possible shade of mother
 She gave a little sigh.
 
 ===Chinese===
-他对她美貌的评判并没有错。她可爱动人，那一种风致，真当得起"精美娇柔"四个字。在他此刻面对她伫立的想象里，这份精美娇柔，从未显得这样触目。
+他对她美貌的评判并没有错。她可爱动人，那一种风致，真当得起「精美娇柔」四个字。在他此刻面对她伫立的想象里，这份精美娇柔，从未显得这样触目。
 
 她穿一身浅夏衣裙，颜色淡到近乎珍珠母的绿——正是这一抹淡色，把她肌肤的细润色泽、把她紧盘在小巧头颅上的暖棕色头发，衬托得格外鲜明。她所立的窗子上半截嵌着一幅彩绘玻璃的镶嵌，颤动的晨光把那斑驳的颜色，像一道变幻不定的彩虹，投在她轻盈的衣裙上、投在她脚边的地面上。
 
@@ -1806,17 +1814,17 @@ Juliet had to repeat her question before she could get it answered.
 "Refuse!" he exclaimed. "Refuse you anything! Talk of the sea refusing to follow the moon before you talk of my refusing request of yours."
 
 ===Chinese===
-"那么，我是不是该明白，你宁可不受理我的请求？"过了一会儿她说。
+「那么，我是不是该明白，你宁可不受理我的请求？」过了一会儿她说。
 
 他没有立刻作答。他还在饱看她的人，以唯有艺术家或诗人才有的方式，领略那线条与色彩的美的盛宴。
 
-"你的名字，本该叫做伊里斯（Iris，彩虹女神）才对。"他终于压低嗓子说，近乎肃穆。
+「你的名字，本该叫做伊里斯（Iris，彩虹女神）才对。」他终于压低嗓子说，近乎肃穆。
 
 紧接着他的缪斯醒了，在他耳畔唱起一曲献给诸神彩虹信使的奇妙颂歌——毫无疑问，假以时日，它自会凝成正正规规的抑扬格诗行。
 
 朱莉叶只得把问题又问了一遍，才讨到回答。
 
-"拒绝！"他喊道，"拒绝你的请求！要说拒绝，也得先说说大海拒绝追随月亮。"
+「拒绝！」他喊道，「拒绝你的请求！要说拒绝，也得先说说大海拒绝追随月亮。」
 
 ===Original===
 "Oh, but there's nothing half so complicated as tides and moons about what I want done," said the girl, with a light laugh. "I only want an advertisement inserted in all the English and Continental papers—all the papers, that is, that ladies and gentlemen would be likely to read."
@@ -1834,19 +1842,20 @@ The young man looked his astonishment. Then, recollecting the reputation which J
 "I'll try and be the steel and whalebone combined," he said, taking up his hat, as if ready to depart that very minute.
 
 ===Chinese===
-"哦，可我要办的事，远没有潮汐和月亮那么复杂。"姑娘轻笑一声说，"我只不过要在英国和欧洲大陆所有的报纸上登一则广告——也就是太太先生们会看的那些报纸。"
+
+「哦，可我要办的事，远没有潮汐和月亮那么复杂。」姑娘轻笑一声说，「我只不过要在英国和欧洲大陆所有的报纸上登一则广告——也就是太太先生们会看的那些报纸。」
 
 年轻人一脸惊讶。随即想起朱莉叶和艾达保管胸针手镯素来大意的外名，便问：
 
-"这回是翡翠还是钻石？"
+「这回是祖母绿还是钻石？」
 
-"都不是。"朱莉叶答道，"而且你一个字也不许问我。尤其是，绝不能让任何人知道——不，连你自己的母亲也不行——这则广告同你我有一丝一毫的干系。答应我。"
+「都不是。」朱莉叶答道，「而且你一个字也不许问我。尤其是，绝不能让任何人知道——不，连你自己的母亲也不行——这则广告同你我有一丝一毫的干系。答应我。」
 
-"我答应一千遍。你可以信赖我，就像信赖——"他顿了顿，随后拿出他所能射向他女神的最刻薄的一支箭，添道："信赖你的女仆斯泰西那样。"
+「我答应一千遍。你可以信赖我，就像信赖——」他顿了顿，随后拿出他所能射向他女神的最刻薄的一支箭，添道：「信赖你的女仆斯泰西那样。」
 
-"啊，你可不知道这话有多高的评价。"朱莉叶说，一点不窘，"斯泰西坚贞如钢，而且"——这一句是笑着添上的——"柔韧如鲸骨。"
+「啊，你可不知道这话有多高的评价。」朱莉叶说，一点不窘，「斯泰西坚贞如钢，而且」——这一句是笑着添上的——「柔韧如鲸骨。」
 
-"我就努力把钢铁和鲸骨合于一身吧。"他说着拿起帽子，仿佛这就准备动身。
+「我就努力把钢铁和鲸骨合于一身吧。」他说着拿起帽子，仿佛这就准备动身。
 
 ===Original===
 "Oh, please wait," she exclaimed; "there's no such hurry; I don't want it inserted today, or tomorrow, but on the very day we leave town. I suppose you know that we go to Dering at the beginning of next week?"
@@ -1858,13 +1867,13 @@ Into the dim distance at once vanished all the pleasant meetings with his divini
 "The beginning of next week!" was all that he could find to say, in a tone almost comic from its overweight of pathos.
 
 ===Chinese===
-"哦，请等一等。"她嚷道，"用不着这么急；我不要今天登，也不要明天登，要登在我们离城的当天。你们想必知道，我们下星期初就去迪林了吧？"
+「哦，请等一等。」她嚷道，「用不着这么急；我不要今天登，也不要明天登，要登在我们离城的当天。你们想必知道，我们下星期初就去迪林了吧？」
 
 同他的女神在舞会上、剧院里、晚宴和花园酒会上的那些愉快相会，顿时遁入苍茫的远方——他惯常说，那是他旅居旷野期间的日日吗哪。
 
-"是啊，是我磨着父亲点头的；我早知道只要坚持下去准能成。佩吉起初气坏了——我知道，因为她的做派甜得吓人、哄得吓人；可全不管用。我告诉父亲，自从艾达出嫁，什么都失了趣味，我馋乡下空气馋得慌，最后还说，我的箱子都收拾好了，他们若不跟我走，我就自己动身。这一下他们立刻让了步。我想他们是预见到，他们一走我就把府邸闹个底朝天，办起没有陪护人的网球会，诸如此类。"
+「是啊，是我磨着父亲点头的；我早知道只要坚持下去准能成。佩吉起初气坏了——我知道，因为她的做派甜得吓人、哄得吓人；可全不管用。我告诉父亲，自从艾达出嫁，什么都失了趣味，我馋乡下空气馋得慌，最后还说，我的箱子都收拾好了，他们若不跟我走，我就自己动身。这一下他们立刻让了步。我想他们是预见到，他们一走我就把府邸闹个底朝天，办起没有陪护人的网球会，诸如此类。」
 
-"下星期初！"他半天才挤出这一句，那腔调悲切过了头，简直近乎滑稽。
+「下星期初！」他半天才挤出这一句，那腔调悲切过了头，简直近乎滑稽。
 
 ===Original===
 "Yes. And the very day we leave town I want my advertisement to appear. Pray, pray don't forget! It is most important. Yes, I know I haven't told you yet what the advertisement is to be. I'll write it down, so that there'll be no mistake."
@@ -1876,13 +1885,13 @@ Those five words were:
 "Sub signo et sub rosa."
 
 ===Chinese===
-"是的。就在我们离城的当天，我要我的广告见报。千万，千万别忘了！这事关重大。是的，我知道我还没告诉你广告的内容。我写下来给你，免得出差错。"
+「是的。就在我们离城的当天，我要我的广告见报。千万，千万别忘了！这事关重大。是的，我知道我还没告诉你广告的内容。我写下来给你，免得出差错。」
 
 她走到父亲的写字台前，在一只信封背面写了仅仅五个词，递给了他。
 
 那五个词是：
 
-"Sub signo et sub rosa（凭此记号，且守秘密）。"
+「Sub signo et sub rosa（凭此记号，且守秘密）。」
 
 ## VIII / VIII
 
@@ -1894,7 +1903,7 @@ There could be no doubt about it, Lord Culvers was beginning to get seriously un
 Juliet also seemed to be losing a little of her brightness. During the last few days of their stay in town, she had taken interest in nothing save the preparations for their departure.
 
 ===Chinese===
-"下星期初"到来了，克莱夫已在从佛罗伦萨归来的路上，卡尔弗斯勋爵一家也舒舒服服在乡间宅邸安顿下来；可是它没有带来关于失踪新娘的半个字的音讯，也没有带来她本人的只言片语。
+「下星期初」到来了，克莱夫已在从佛罗伦萨归来的路上，卡尔弗斯勋爵一家也舒舒服服在乡间宅邸安顿下来；可是它没有带来关于失踪新娘的半个字的音讯，也没有带来她本人的只言片语。
 
 毫无疑问，卡尔弗斯勋爵开始当真心神不宁了；他那和颜悦色的风度仿佛正在离他而去；他渐渐变得沉默、恍惚；不时陷入深深的出神，又猛然惊醒，对碰巧同他说话的人，回上几句又短又冲的话。
 
@@ -1926,11 +1935,11 @@ It was beginning to dawn upon him that Clive was throwing, not too much energy, 
 ===Chinese===
 然而，信的简短也好，刻板也好，似乎都没让朱莉叶烦心。她立刻拿去给父亲，一字一句念给他听。信后还附有一则附言，克莱夫说他记着她某回的提议，打算回程在巴黎停留一下，并请她把他表哥卡尔弗斯上尉如今的地址寄到布里斯托尔旅馆给他。
 
-"他这回又着了什么魔？"卡尔弗斯勋爵烦躁地转向女儿说，"朱莉叶，相信我的话，那两个男人要是碰了头，准要出乱子。你究竟中了什么邪，出了这么个馊主意？"
+「他这回又着了什么魔？」卡尔弗斯勋爵烦躁地转向女儿说，「朱莉叶，相信我的话，那两个男人要是碰了头，准要出乱子。你究竟中了什么邪，出了这么个馊主意？」
 
 他开始渐渐明白过来：克莱夫为寻艾达使的力气，倒不是太多，而是路数不大对头。
 
-"亲爱的宝贝，这样的提议当真是你出的？"卡尔弗斯夫人从绣花架上抬起头来，朝丈夫瞥了一眼，那一眼说得再明白不过："唉，这些丫头，什么时候才能不把我们拖进浑水里去？"
+「亲爱的宝贝，这样的提议当真是你出的？」卡尔弗斯夫人从绣花架上抬起头来，朝丈夫瞥了一眼，那一眼说得再明白不过：「唉，这些丫头，什么时候才能不把我们拖进浑水里去？」
 
 ===Original===
 Juliet narrowed her eyes and looked at her. Then, with polite circumlocution, told her to mind her own business.
@@ -1946,11 +1955,11 @@ This was said by way of adding fuel to fire.
 ===Chinese===
 朱莉叶眯起眼睛看了看她。然后，客客气气地兜了个圈子，叫她少管闲事。
 
-"刺绣，佩吉，"她说，"需要全副的心思。不然的话，你就要把雏菊绣成蒲公英了。"
+「刺绣，佩吉，」她说，「需要全副的心思。不然的话，你就要把雏菊绣成蒲公英了。」
 
-说完，不等"佩吉"回过神来，也不等她父亲找出话来申斥她又用那个可憎的绰号，姑娘已从边桌上拿了帽子，穿过一扇敞开的落地长窗，晃到花园里去了。
+说完，不等「佩吉」回过神来，也不等她父亲找出话来申斥她又用那个可憎的绰号，姑娘已从边桌上拿了帽子，穿过一扇敞开的落地长窗，晃到花园里去了。
 
-"午饭前别等我回来。"她经过父亲身边时说，"我找古迪长谈去。"
+「午饭前别等我回来。」她经过父亲身边时说，「我找古迪长谈去。」
 
 这话等于火上浇油。
 
@@ -1960,7 +1969,7 @@ This was said by way of adding fuel to fire.
 She could never bring herself to forgive Lord Culvers for his second marriage; and when the new Lady Culvers wished to take the management of affairs entirely into her own hands, it became necessary to find a cottage for Goody, and to pension her off. Otherwise, the house would have been kept in an even worse state of ferment than it actually was, for the girls espoused Goody's cause heartily, and thoroughly enjoyed playing the champion to her at their stepmother's expense.
 
 ===Chinese===
-"古迪"（Goody，对老妇的昵称）——若叫她的本名，玛格丽特·皮尔逊（Margaret Pearson）——年轻时做过第一任卡尔弗斯夫人的乳母，随后又以同样的身份伺候了卡尔弗斯夫人的孪生女儿。她对女主人和女主人的孩子们的一片忠心，从没有边际。可以说，后两位压根就没长大走出过她的照料。她们从育儿室升进课堂，她照旧做她们的守护天使；哪个家庭女教师胆敢在"古迪"的权威面前伸张自己的权威，那可有她好受的。
+「古迪」（Goody，对老妇的昵称）——若叫她的本名，玛格丽特·皮尔逊（Margaret Pearson）——年轻时做过第一任卡尔弗斯夫人的乳母，随后又以同样的身份伺候了卡尔弗斯夫人的孪生女儿。她对女主人和女主人的孩子们的一片忠心，从没有边际。可以说，后两位压根就没长大走出过她的照料。她们从育儿室升进课堂，她照旧做她们的守护天使；哪个家庭女教师胆敢在「古迪」的权威面前伸张自己的权威，那可有她好受的。
 
 她始终不能原谅卡尔弗斯勋爵的续弦；等到新任卡尔弗斯夫人想把这个家的大小事务全数揽到自己手里，给古迪找一所小屋、让她领养老金退居，就成了势在必行的事。不这样办，这座宅子只怕要比实际的情形还要沸反盈天，因为姐妹俩一心向着古迪，还巴不得做她的护法，专拿继母当对手过瘾。
 
@@ -1972,11 +1981,12 @@ Juliet had a pleasant half-mile down shady lanes to go before she could reach he
 A quaint, pretty little cottage it was, with a great, glorious tea-rose smothering its porch, running riot up its redbrick front, and peeping, unrebuked, into every one of its diamond-paned windows. Surrounding the cottage was a garden planted thick with old-fashioned flowers, where sweet-peas and mignonette mixed their fragrance with that of cabbage-roses and carnations, and tall sunflowers stood like sentinels on either side of the rose-covered porch.
 
 ===Chinese===
-她们习惯把古迪的小屋称作"圣所"，称作她们"受难时的避难所"。这意味着，她们的小仗与大捷、她们的调情与情事，统统要报到古迪那里，而且笃信不疑：在那双眼睛里，她心爱的奶孩子是看不出一点过错和傻气的。
 
-那天早晨，朱莉叶要先走半英里荫凉的车道，才到得了她的"圣所"。
+她们习惯把古迪的小屋称作「圣所」，称作她们「受难时的避难所」。这意味着，她们的小仗与大捷、她们的调情与情事，统统要报到古迪那里，而且笃信不疑：在那双眼睛里，她心爱的奶孩子是看不出一点过错和傻气的。
 
-那是一坐精巧可爱的小屋，一株繁盛的茶玫瑰满满捂住了门廊，放肆地爬满红砖墙面，又肆无忌惮地探进每一扇菱形格窗里张望，无人呵斥。小屋四周是一座种满老式花卉的园子，香豌豆和木犀草的芬芳，同包心蔷薇与康乃馨的香气融在一处，高高的向日葵像卫兵一般，分立在爬满玫瑰的门廊两侧。
+那天早晨，朱莉叶要先走半英里荫凉的车道，才到得了她的「圣所」。
+
+那是一座精巧可爱的小屋，一株繁盛的茶玫瑰满满捂住了门廊，放肆地爬满红砖墙面，又肆无忌惮地探进每一扇菱形格窗里张望，无人呵斥。小屋四周是一座种满老式花卉的园子，香豌豆和木犀草的芬芳，同包心蔷薇与康乃馨的香气融在一处，高高的向日葵像卫兵一般，分立在爬满玫瑰的门廊两侧。
 
 ===Original===
 A great, sleepy, black cat aroused itself from a bed of purple thyme, and came down the path to meet the young lady as she swung back the garden gate. From out the open cottage door came a bright-faced little country lass—Goody's great-niece—dragging by one arm a much-battered wooden doll; and following her came Goody herself, tall, trim, and comely, in lilac cotton gown, and white cap and kerchief.
@@ -2000,13 +2010,13 @@ Juliet answered them everyone in her liveliest fashion, and with many a little p
 So the little one was sent into the garden, the cottage door was closely shut, and for nearly an hour Juliet held undisturbed conference with her humble friend.
 
 ===Chinese===
-"有说不完的话要告诉你呢，古迪。咱们进你的小客厅去吧；在外面说话太热了。"朱莉叶说着，挽住老人的手臂。"不，别问克莱夫了，他如今失宠了。"她在那间凉爽的小屋里坐下时说——屋里同外面的园子一样花香扑鼻。"他红火过一阵，如今太阳落山了。回头我再同你讲讲别人；眼下还不行。不，塞夫顿你也别问——他也失宠了。我从前倒是喜欢他；可我现在恨——对，恨他。今天我只讲艾达——从头到尾，只讲艾达一个人。"
+「有说不完的话要告诉你呢，古迪。咱们进你的小客厅去吧；在外面说话太热了。」朱莉叶说着，挽住老人的手臂。「不，别问克莱夫了，他如今失宠了。」她在那间凉爽的小屋里坐下时说——屋里同外面的园子一样花香扑鼻。「他红火过一阵，如今太阳落山了。回头我再同你讲讲别人；眼下还不行。不，塞夫顿你也别问——他也失宠了。我从前倒是喜欢他；可我现在恨——对，恨他。今天我只讲艾达——从头到尾，只讲艾达一个人。」
 
-这等于给了古迪特许，可以就她心尖上的那个话题——"亲爱的艾达小姐的婚礼"——爱问多少问多少。
+这等于给了古迪特许，可以就她心尖上的那个话题——「亲爱的艾达小姐的婚礼」——爱问多少问多少。
 
-朱莉叶兴致最足地一一作答，顺手还夹上许多拿"佩吉"、拿"佩吉"的某些朋友打趣的小幽默。随后她瞥了一眼在角落里抱着大木头娃娃玩的小姑娘。
+朱莉叶兴致最足地一一作答，顺手还夹上许多拿「佩吉」、拿「佩吉」的某些朋友打趣的小幽默。随后她瞥了一眼在角落里抱着大木头娃娃玩的小姑娘。
 
-"打发她出去，古迪，"她悄声说，"我现在有特别要紧的话跟你说。"
+「打发她出去，古迪，」她悄声说，「我现在有特别要紧的话跟你说。」
 
 于是小家伙被打发进园子，屋门紧紧关上，朱莉叶同她这位卑微的朋友关起门来密谈了将近一个钟头。
 
@@ -2022,15 +2032,16 @@ And as the child stood on tiptoes to peep at an Emperor butterfly which had sett
 But here Goody's voice interposed with, "Hush, my dearie, not so loud," and then Goody's hand showing amid the flowers on the sill closed the casement.
 
 ===Chinese===
+
 然而，透过敞开的窗户，她们的谈话时不时有零星几句飘到小姑娘耳朵里。
 
-"艾达和塞夫顿连夜大吵了一场。"有一次她听见朱莉叶这样说。
+「艾达和塞夫顿前一天晚上大吵了一场。」有一次她听见朱莉叶这样说。
 
 正当孩子踮起脚尖，去偷看一只落在高大向日葵金色圆盘上的皇帝蝶时，朱莉叶的话又飘到她耳边，带着几分轻蔑：
 
-"佩吉又使起偷看我信件的老把戏了，还有——"
+「佩吉又使起偷看我信件的老把戏了，还有——」
 
-可到这里古迪的声音插了进来："嘘，乖宝贝，小点声。"接着，一只从窗台花丛间伸出来的手——古迪的手——关上了窗。
+可到这里古迪的声音插了进来：「嘘，乖宝贝，小点声。」接着，一只从窗台花丛间伸出来的手——古迪的手——关上了窗。
 
 ## IX / 九
 
@@ -2654,9 +2665,10 @@ After she had despatched her telegram, she went wandering out into the garden, a
 At every turn of her footsteps a shadowy Ida seemed to meet and confront her. There, a cool patch of green in the afternoon sun, lay the tennis-court where she and Ida had had such glorious combats, and where, if she closed her eyes for a minute, she could see her in her white tennis-dress, tossing, in semi-contemptuous fashion, her ball of banknotes to the willing recipient. There, on the margin of the lake, which glistened like silver between the shifting boughs of the intervening trees, stood the drooping willow that had been their “wishing willow” from the days of short frocks and strapped shoes upwards. There, too, in an out-of-the-way corner of the garden, lay the little flowerbeds they had delighted to call their own in their days of mischief and mud-pies, and which the gardener had carefully “set to rights” every evening, and their tricksy fingers had as carefully “set to wrongs” the next morning. Why, the very birds as they piped and twittered in and out among the shrubberies seemed to sound Ida’s name in her ears as they recalled the long, happy, lazy mornings they two had spent under the shadow of the big flowering rhododendrons, embroidery in hand, listening to the sweet, wild notes.
 
 ===Chinese===
+
 电报发出后，她信步走进花园，又从花园走进外面的园地；心里只装得下一个念头，仅有的一个念头：「艾达，艾达，她在哪儿？」
 
-她每转一个脚步，一个朦朦胧胧的艾达仿佛都迎面而来。那边，午后阳光下的一泓清凉绿意，是网球场，她同艾达曾在那里有过多少酣畅的较量；她只要闭眼一分钟，就能看见艾达一身白色网球裙，把一卷钞票半带轻蔑地抛给那个乐于接住的赢家。那边，在湖畔——湖水在错落的树影间闪着银光——立着一株垂柳，从穿短裙系带鞋的年岁起，它就是她们俩的「许愿柳」。那边，还有花园一个僻静角落里的小小花圃，那是她们淘气捏泥饼的年月里最爱称作「自己的」地方；园丁每天傍晚仔细「整饬」一番，她们顽皮的手指第二天早晨又同样仔细地「整坏」一番。可不是么，连在灌木丛里穿进穿出啁啾鸣啭的鸟儿，听起来也像在她耳边唤着艾达的名字，叫人想起姐妹俩在大朵杜鹃花荫下消磨过的那些悠长、快乐、懒散的上午——手里做着绣活，听着那甜美野趣的鸟鸣。
+她每转一个脚步，一个朦朦胧胧的艾达仿佛都迎面而来。那边，午后阳光下的一泓清凉绿意，是网球场，她同艾达曾在那里有过多少酣畅的较量；她只要闭眼一分钟，就能看见艾达一身白色网球裙，把一团钞票半带轻蔑地抛给那个乐于收下的人。那边，在湖畔——湖水在错落的树影间闪着银光——立着一株垂柳，从穿短裙系带鞋的年岁起，它就是她们俩的「许愿柳」。那边，还有花园一个僻静角落里的小小花圃，那是她们淘气捏泥饼的年月里最爱称作「自己的」地方；园丁每天傍晚仔细「整饬」一番，她们顽皮的手指第二天早晨又同样仔细地「整坏」一番。可不是么，连在灌木丛里穿进穿出啁啾鸣啭的鸟儿，听起来也像在她耳边唤着艾达的名字，叫人想起姐妹俩在大朵杜鹃花荫下消磨过的那些悠长、快乐、懒散的上午——手里做着绣活，听着那甜美野趣的鸟鸣。
 
 ===Original===
 “Oh, it is too much, too much!” exclaimed the girl, covering her ears with her hands as if to shut out a chorus of voices that cried aloud to her. “All that is past and gone forever. Ida, Ida, where is she now!”
@@ -2702,7 +2714,7 @@ Clive did not need to wait for Juliet’s reply to his letter in order to obtain
 > “I confess that from the first my suspicions have pointed in this direction rather than towards Juliet, who I think has been somewhat unjustly suspected on the matter. If you remember, she hinted to you that it would be as well to keep an eye on Captain Culvers, who probably knew more than anyone imagined of her sister’s movements. His letter to Phillips, to my way of thinking, gives colour to the idea, and allows us to conjecture that, negotiations with his wife having come to nothing, he has tried to raise money on her property without her knowledge. If I were in Lord Culvers’s place I would let every other theory go and concentrate attention in this quarter. It would not in the least surprise me to learn that Ida, as well as her husband, is in Paris. My own belief is that she is safe and well wherever she may be, and is only deterred from communicating with her own people by the fear that they may compel her to make terms with her husband, and to live with him as his wife.”
 
 ===Chinese===
-> 「自从上礼拜同你道别以来，」雷德韦先生写道，「出了一桩怪事。一位律师——名叫菲利普斯（Phillips）——我与他偶然有了往来，闲谈之间，他跟我说起一封古怪的信，说是他收到的一家人家里写来的，他知道我和我儿子对那家人正关心着。」
+> 「自从上礼拜同你道别以来，」雷德韦先生写道，「出了一桩怪事。一位律师——名叫菲利普斯（Phillips）——我与他偶然有了往来，闲谈之间，他跟我说起一封古怪的信，说是他收到的一户人家写来的，他知道我和我儿子对那家人正关心着。」
 
 > 「这封信他后来拿给我看了，寄自巴黎韦尔维安街 15 号，署名塞夫顿·卡尔弗斯。写信人拐弯抹角地替一位朋友讨主意，说这位朋友想凭他妻子婚姻财产协议中的一条条款借几千英镑；那条款规定，倘若她死时没有子女，她名下超过十万英镑的全部家产——将复归他所有。卡尔弗斯上尉接着写道，两人没有孩子，也不可能有指望了，因为夫妻俩吵翻分居，如今他有一切理由认定，两人重归于好已无可能。」
 
@@ -3530,7 +3542,7 @@ Side by side with the gaudiness and untidiness, there lingered pathetic traces o
 A step on the outside landing made Clive turn his head towards the door, which he had left slightly ajar. Presently a man’s head, with a hat on, looked in, and as hurriedly withdrew. Clive had a good memory for faces, and, slight as was the glimpse he had of this one, it recalled that of one of the two men who had passed him on the previous day in the Rue Vervien, and whose remark respecting Captain Culvers he had overheard.
 
 ===Chinese===
-在这俗艳与凌乱之间，还萦回着那场断送可怜玛丽前程的惨事的惹人怜悯的痕迹。一件厚斗篷搭在椅背上，衬里已经烧掉，诉说着它替主人尽的最后一场效力。一双镶银的小拖鞋，烧得焦黑，丢在旁边地上。对面墙上挂着一幅玛丽·希拉的画像——一个笑容焕发、光彩照人的深色美女——俯视着这场她亲身出演的最后一幕悲剧的这些遗物；画像正下方的桌子上，孤烛的光照见一只粗金手镯上的钻石，手镯旁边躺着一把折断的扇子和一束枯萎的康乃馨。
+在这俗艳与凌乱之间，还萦回着那场断送可怜玛丽前程的惨事的惹人怜悯的痕迹。一件厚斗篷搭在椅背上，衬里已经烧掉，诉说着它替主人尽的最后一场效力。一双镶银的小舞鞋，烧得焦黑，丢在旁边地上。对面墙上挂着一幅玛丽·希拉的画像——一个笑容焕发、光彩照人的深色美女——俯视着这场她亲身出演的最后一幕悲剧的这些遗物；画像正下方的桌子上，孤烛的光照见一只粗金手镯上的钻石，手镯旁边躺着一把折断的扇子和一束枯萎的康乃馨。
 
 外面平台上响起脚步声，克莱夫回头朝门望——门还留着一条缝。随即一颗戴着帽子的男人的头探进来张了一眼，又同样慌忙地缩了回去。克莱夫记面孔的本事很好，这一眼虽轻，却让他认出：这正是昨天在韦尔维安街从他身边走过的那两个人中的一个——那人议论卡尔弗斯上尉的话，他正好听见。
 
@@ -3774,8 +3786,6 @@ So Marie Schira passed away with her story untold.
 ===Chinese===
 就这样，玛丽·希拉带着未及讲述的故事，与世长辞了。
 
----
-
 ===Original===
 The air struck chill to Clive as, weary and sad at heart, he made his way down the stairs and out into the silent streets in the grey of the early dawn.
 
@@ -3992,7 +4002,7 @@ He read it aloud to Lord Culvers from its first to its last word. It commenced w
 ===Chinese===
 那天英国邮班送到时，给克莱夫带来了那封朱莉叶耗费了许多时日写就的信。
 
-他从头到尾把它念给卡尔弗斯勋爵听。信以一段恳切的——几乎可以说是令人心碎的——请求开场，求克莱夫竭尽全力劝说卡尔弗斯勋爵借助警方之力，上天入地也要把她亲爱的妹妹找到。此刻，唯恐妹妹命运不测的恐怖解开了她的口，她把自己全部的猜测与忧虑和盘托出，接着又交代了她在这件事里已经扮演过的角色。
+他从头到尾把它念给卡尔弗斯勋爵听。信以一段恳切的——几乎可以说是令人心碎的——请求开场，求克莱夫竭尽全力劝说卡尔弗斯勋爵借助警方之力，上天入地也要把她亲爱的姐姐找到。此刻，唯恐姐姐命运不测的恐怖解开了她的口，她把自己全部的猜测与忧虑和盘托出，接着又交代了她在这件事里已经扮演过的角色。
 
 ===Original===
 > “My impression, at first,” she wrote, “was, that Ida and Sefton had had some desperate quarrel on their way to the churchyard, and that Ida had made the visit to mother’s grave an excuse for escaping from him. I fancied that she had gone to the house of some people whom she had met in Florence, and whose exact address I did not know. I thought that possibly she was corresponding—circuitously, not giving her address—with Sefton, trying to make him come to terms—that is to say, trying to make him consent to her living apart from him, provided she handed over to him a large portion of her fortune. I fancied she would not write to father, for fear he should interfere, and insist on her giving in; but I expected a line from her at any moment, telling me what part I was to take in the matter. When none came, I concluded that she was afraid to write for fear Peggy or father might get hold of her letter, and so trace her out. Then there occurred to me a safe way in which we might carry on our correspondence—a way, indeed, which we had planned together in the old days, when we found out how fond Peggy was of peeping into our letters. You know our dear old Goody lives in a cottage overgrown with a big yellow rose. She hates Peggy like poison, and would lay down her life for Ida and me. More than once we have had our letters addressed to us at the cottage under cover to Goody.
@@ -4005,7 +4015,7 @@ He read it aloud to Lord Culvers from its first to its last word. It commenced w
 
 ===Chinese===
 > 「我起初的猜想，」她写道，「是艾达和塞夫顿在去墓园的路上闹了一场不得了的争吵，艾达便借上母亲坟前之机脱身逃开。我猜想她投奔了在佛罗伦萨认识的某户人家，那家的确切地址我并不知道。我想，她或许在跟塞夫顿通信——绕着弯子，不留地址——设法逼他谈妥条件——也就是说，设法让他答应让她与他分居，条件是她把自己财产的一大部分转交给他。我料想她不会写信给父亲，怕他出面干涉，逼她让步；可我时时刻刻都在盼她的短笺，告诉我这件事我该怎么办。短笺迟迟不来，我便断定她是不敢写信，生怕佩吉或父亲截住信，顺藤摸瓜找到她。于是我想起了一个我们通信的安全法子——其实是我们从前一起筹划好的老法子，那时候我们发现了佩吉多么爱偷看我们的信。你知道，我们亲爱的古迪住在一座爬满大黄蔷薇的小屋里。她对佩吉恨之入骨，为了艾达和我，连性命都肯豁出去。我们不止一次把信寄到那座小屋，托古迪转交。
-> 「两年前艾达去比亚里茨的时候，我们约定了一个信号，好让她知道我们回到了迪林，她就可以把信写到古迪的小屋给我。那信号就是：凡我寄出的信、报纸封皮，或者随便什么我想寄的东西，一律用祖母的印章封缄。那枚印章我素来收在写字台里，随身携带。那是一枚紫水晶，刻着一朵玫瑰，四周环着一句铭文：『*Sub signo et sub rosa*』（凭此记号，且守秘密）。落到要用这种计策的地步实在可悲，可你是知道的，我们姐妹俩从来躲不开佩吉那双窥探的眼睛。我见过她把我的吸墨纸拿到镜子跟前，照着读出我写了什么、写给了谁。于是这时我想到：既然我没法给艾达寄一封用祖母印章封缄的信，那不如把印章的铭文登成广告，登在所有的报纸上，准能叫她看见，告诉她我们已回到迪林，告诉她可以照旧把任何想说的话写信托古迪转给我。这则广告是亚瑟·格林德应我的请求登的——你也许见过了——登在英国和欧陆所有的主要报纸上。然而直到如今，还没有一封信托古迪转到我手上。我滞留在此，只盼能等到一封，可希望正在一点一点地离我而去。如今我确信，我那套推断从头到尾全错了；至于艾达的下落，塞夫顿和我一样两眼一抹黑。我亲爱的妹妹如今究竟怎样了，我满心恐惧，满心焦虑。
+> 「两年前艾达去比亚里茨的时候，我们约定了一个信号，好让她知道我们回到了迪林，她就可以把信写到古迪的小屋给我。那信号就是：凡我寄出的信、报纸封皮，或者随便什么我想寄的东西，一律用祖母的印章封缄。那枚印章我素来收在写字台里，随身携带。那是一枚紫水晶，刻着一朵玫瑰，四周环着一句铭文：『*Sub signo et sub rosa*』（凭此记号，且守秘密）。落到要用这种计策的地步实在可悲，可你是知道的，我们姐妹俩从来躲不开佩吉那双窥探的眼睛。我见过她把我的吸墨纸拿到镜子跟前，照着读出我写了什么、写给了谁。于是这时我想到：既然我没法给艾达寄一封用祖母印章封缄的信，那不如把印章的铭文登成广告，登在所有的报纸上，准能叫她看见，告诉她我们已回到迪林，告诉她可以照旧把任何想说的话写信托古迪转给我。这则广告是亚瑟·格林德应我的请求登的——你也许见过了——登在英国和欧陆所有的主要报纸上。然而直到如今，还没有一封信托古迪转到我手上。我滞留在此，只盼能等到一封，可希望正在一点一点地离我而去。如今我确信，我那套推断从头到尾全错了；至于艾达的下落，塞夫顿和我一样两眼一抹黑。我亲爱的姐姐如今究竟怎样了，我满心恐惧，满心焦虑。
 > 「啊，克莱夫，亲爱的、亲爱的克莱夫，我求你，我恳求你，别再让我父亲把这件事压下去了！我恳求你，不给他片刻安生，直到他借助警方之力，想尽一切办法，了结这场可怕的悬心。
 > 「只要你肯为我做成这件事，我将对你感激不尽，永世不忘。但凡力所能及，无论什么我都愿意做，只求你幸福。我愿意——我还能说什么呢——即刻解除你我之间的婚约。我保证，无论如何、在任何情形之下都决不做你的妻子；我将永远是
 > 「你挚爱而感激不尽的朋友，
@@ -4588,7 +4598,7 @@ Once in London, with a thick veil, a long cloak, and—necessary item!—a full 
 
 就是在「海星圣母」教堂里，艾达从笔记本上撕下一页，匆匆给父亲写了那封短信，由皮波送去了格林德小筑。
 
-也是在那里，她们安排好了旅程的先后步骤。艾达将独自前往伦敦，从黑斯廷斯车站上车，而不是她女仆等候的圣伦纳德火车站。弗朗切斯卡说，一个来钟头后有一班游览列车发车，那种车开行时照例人潮拥挤、乱乱哄哄，一位衣著素净的小姐混在其中，未必惹人注目。
+也是在那里，她们安排好了旅程的先后步骤。艾达将独自前往伦敦，从黑斯廷斯车站上车，而不是她女仆等候的圣伦纳德火车站。弗朗切斯卡说，一个来钟头后有一班游览列车发车，那种车开行时照例人潮拥挤、乱乱哄哄，一位衣着素净的小姐混在其中，未必惹人注目。
 
 一到伦敦，有了厚面纱、长斗篷，还有——必不可少的物件！——一只充盈的钱袋，前往南意大利的旅途上，就不会有什么可虑的难处了。
 
@@ -4938,7 +4948,7 @@ The gentlemen were going to Alta Lauria to the Palazzo, not a doubt. Now had the
 Violante dead! Sefton’s face grew white. He rose a little unsteadily from the table and walked away to the window. The landlord seemed to feel that he had somehow conveyed unwelcome news, and, after asking Clive if he would like to see the guides so soon as they arrived, he discreetly left the room.
 
 ===Chinese===
-店主进来禀报，说已为他们请到了本地能拿得出的最好的两名向导——迪塔·卡佩利和安德烈亚·卡佩利。他已打发人把他们从睡梦中叫醒，太阳一露头他们就能上路。可是骡子！全村只有两匹绅士骑得的骡子，其中一匹昨天刚拐了腿，一个多礼拜都派不上用场。他只好派人四下里再找。两位先生可肯趁这工夫歇息等候？
+店主进来禀报，说已为他们请到了本地能拿得出的最好的两名向导——迪塔·卡佩利和安德烈亚·卡佩利。他已打发人把他们从睡梦中叫醒，太阳一露头他们就能上路。可是骡子！全村只有两匹绅士骑得的骡子，其中一匹昨天刚跛了腿，一个多礼拜都派不上用场。他只好派人四下里再找。两位先生可肯趁这工夫歇息等候？
 
 接着，为平息客人脸上那份愠怒的焦躁，小个子店主又絮絮说起几条闲话，心想兴许能讨两位的欢心。
 
@@ -5326,7 +5336,7 @@ Swift and sharp there came the answer he expected; the click of a rifle, the whi
 
 「喂，你们这些躲着的家伙！」他用意大利语高声喊道，声音洪亮，「我是军人，是英国人！想要我的命，就给我一枪！别提着你们那该死的屠刀朝我扑过来，好像我是一只羊！」
 
-他等到的回答来得又快又干脆：一声步枪的咔嗒，一颗子弹的呼啸，塞夫顿·卡尔弗斯倒下了，成一具死尸，就倒在克莱夫的脚边。
+他等到的回答来得又快又干脆：一声步枪的咔嗒，一颗子弹的呼啸，塞夫顿·卡尔弗斯倒下了，成了一具死尸，就倒在克莱夫的脚边。
 
 ## XXIV / 二十四
 
@@ -5622,9 +5632,7 @@ And before Ida had time to recover from her surprise, Juliet had disappeared, an
 
 艾达还没从惊愕中回过神来，朱莉叶已经不见了；克莱夫俯身立在门边，低头望着她的眼睛，说：
 
-「我是最后一次来问我的命运的。你能不能给我五分钟——就五分钟——我别无所求。」
-
----
+「我是最后一次来问我的命运的。你能不能给我五分钟——就五分钟——我别无所求？」
 
 ===Original===
 “Lovers’ hours are long, though seeming short.” Lady Culvers, with a start, awakened from her after-dinner nap, and looked up at the clock on a corner bracket. Its hands pointed to half-past two! That could not possibly be the hour. She rubbed her eyes, doubting their evidence.

@@ -56,9 +56,10 @@ It was the *Megaphone* that shone splendidly amidst its journalistic fellows, wi
 It was the *Megaphone* that fed the fires of public interest, and was mainly responsible for the huge crowds that gathered outside Greenwich Police Court, and overflowed in dense masses to the foot of Blackheath Hill, whilst Manfred underwent his preliminary inquiries.
 
 ===Chinese===
+
 没有忙乱，没有奔突；那情形活脱是现代战舰上「各就战斗岗位」号令响过之后的一幕。离发稿还有两个钟头，时间绰绰有余，用不着扬鞭催赶。
 
-随后，随着时钟的指针无情地向前赶，一辆接一辆出租车飞驰到报社大楼前，卸下一个机警的年轻人，个个简直是跳着进楼的。再后来，排字工紧张地守在莱诺铸排机的键盘前，查尔斯·加勒特也到了，捏着一截铅笔头和一令薄薄的稿纸，干得有声有色。
+随后，随着时钟的指针无情地向前赶，一辆接一辆出租车飞驰到报社大楼前，卸下一个个机警的年轻人，个个简直是跳着进楼的。再后来，排字工紧张地守在莱诺铸排机的键盘前，查尔斯·加勒特也到了，捏着一截铅笔头和一令薄薄的稿纸，干得有声有色。
 
 在同行当中大放异彩的，正是《扩音器报》——它的版面「喧闹扎眼，赛过赌注登记人马甲上的格子绸」，这话我引自《墨丘利报》新闻主编那句淬了毒的评语。
 
@@ -372,7 +373,8 @@ The warders in personal attendance on him were changed daily, he never had the s
 “So I might have,” said the thoughtful Manfred.
 
 ===Chinese===
-贴身看守他的狱卒每天一换，同一人从未看守过他两回——直到典狱长看出此法的破绽：它会让一个他仅仅面熟、操守未知的狱卒，与囚犯朝夕贴近。这重危险尤其来自新调来旺兹沃思充实力的那些警官；典狱长索性走向另一极端，选了两名在狱政上熬到白发、深可信任的人，充任常驻的看护。
+
+贴身看守他的狱卒每天一换，同一人从未看守过他两回——直到典狱长看出此法的破绽：它会让一个他仅仅面熟、操守未知的狱卒，与囚犯朝夕贴近。这重危险尤其来自新调来旺兹沃思充实警力的那些警官；典狱长索性走向另一极端，选了两名在狱政上熬到白发、深可信任的人，充任常驻的看护。
 
 「报纸您往后看不成啦。」一天早晨典狱长说。「上头来了命令——这一两天《扩音器报》的『私事栏』里有几条启事，看着形迹可疑。」
 
@@ -518,11 +520,12 @@ The governor seemed vexed.
 “When the newspapers start the ‘mad’ theory again,” said the exasperated prison official, “I shall feel most inclined to break the regulations and write a letter in support of the speculation.”
 
 ===Chinese===
+
 「我无辩可护，」曼弗雷德说，「所以也无辩可备。」
 
 典狱长似乎动了气。
 
-「性命对你还不够甜美——甜美得不值得你费把力气保住它吗？」他粗声粗气地问，「还是你打算束手就把他交出去？」
+「性命对你还不够甜美——甜美得不值得你费把力气保住它吗？」他粗声粗气地问，「还是你打算束手就把它交出去？」
 
 「我会脱身，」曼弗雷德又说了一遍；「我把不设法自救的道理翻来覆去讲给你听，你还没听腻吗？」
 
@@ -534,6 +537,7 @@ The governor seemed vexed.
 The next day the books arrived. The mysteries of the Ituri Forest remained mysteries, but *Three Months in Morocco* (big print, wide margins, 12s. 6d.) he read with avidity from cover to cover, notwithstanding the fact that the reviewers to a man condemned it as being the dullest book of the season. Which was an unkindly reflection upon the literary merits of its author, Leon Gonsalez, who had worked early and late to prepare the book for the press, writing far into the night, whilst Poiccart, sitting at the other side of the table, corrected the damp proofs as they came from the printer.
 
 ===Chinese===
+
 「写吧，」曼弗雷德欣然说，「再告诉他们，我手脚并用绕着囚室爬，见着探监的就咬人家的腿。」
 
-第二天，书送到了。《穿越伊图里森林》的种种谜团依旧成谜，可那本《摩洛哥三月记》（大号字，宽天头地脚，定价十二先令六便士）他却从头到尾读得津津有味——尽管书评家众口一词，都骂它是本季度最乏味的一本书。这对该书作者莱昂·冈萨雷斯的文学造诣实在是刻薄的贬损——为赶这本书付印，他起早贪黑，一直写到深夜；普瓦卡尔则坐在桌子另一头，把印刷厂送来的湿校样一份一份校对出来。
+第二天，书送到了。《穿越伊图里森林》的种种谜团依旧成谜，可那本《摩洛哥三月记》（大号字，宽天头地脚，定价十二先令六便士）他却从头到尾读得津津有味——尽管书评家众口一词，都骂它是本季度最乏味的一本书。这对该书作者莱昂·冈萨雷斯的文学造诣实在是刻薄的贬损——为赶这本书付印，他起早贪黑，一直写到深夜；普瓦卡则坐在桌子另一头，把印刷厂送来的湿校样一份一份校对出来。

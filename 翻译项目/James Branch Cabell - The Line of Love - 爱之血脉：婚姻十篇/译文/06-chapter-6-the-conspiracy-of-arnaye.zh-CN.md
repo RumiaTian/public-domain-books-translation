@@ -10,10 +10,7 @@ July 17, 1484
 ===Chinese===
 1484年7月17日
 
-（法语）
-“Et puis il se rencontre icy une avanture merveilleuse, c’est que le fils de Grand Turc ressemble à Cléonte, à peu de chose prés.”
-（意译）
-况且此处又恰巧遇上一桩奇妙的冒险：那土耳其大皇帝的公子，竟与克雷昂特生得相似，所差不过毫厘。
+「*Et puis il se rencontre icy une avanture merveilleuse, c’est que le fils de Grand Turc ressemble à Cléonte, à peu de chose prés.*」（法语：况且此处又恰巧遇上一桩奇妙的冒险：那土耳其大皇帝的公子，竟与克雷昂特生得相似，所差不过毫厘。）
 
 ===Original===
 Noël d’Arnaye and Catherine de Vaucelles were married in the September of 1462, and afterward withdrew to Noël’s fief in Picardy. There Noël built him a new Château d’Arnaye, and through the influence of Nicole Beaupertuys, the King’s mistress (who was rumored in court byways to have a tenderness for the handsome Noël), obtained large grants for its maintenance. Madame d’Arnaye, also, it is gratifying to record, appears to have lived in tolerable amity with Sieur Noël, and neither of them pried too closely into the other’s friendships.
@@ -35,7 +32,7 @@ But after the old King’s death came gusty times for Sieur Raymond. It is with 
 
 ### I / I
 
-Policy Tempered with Singing / 政略掺着歌声
+#### Policy Tempered with Singing / 政略掺着歌声
 
 ===Original===
 “And so,” said the Sieur d’Arnaye, as he laid down the letter, “we may look for the coming of Monsieur de Puysange tomorrow.”
@@ -195,8 +192,7 @@ So very lightly love runs into debt.”
 我名字的时候说——把我当作
 早已死在你往昔里的人——用一种
 半带玩笑的口吻，甜得像五月的
-朦胧预告，在画眉初啼时
-传进林间的风声——
+朦胧预告，在画眉初啼时传进林间的风声——
 『他从前爱过我。』随即你低吟起
 我那些半被遗忘的诗句，追悔那
 逝去的时光，当年我惯于
@@ -242,11 +238,11 @@ Sieur Raymond spread out his hands in a gesture of commiseration. “This is ver
 
 「嘘，」玛蒂埃特低语道。「他在追求我的侍女阿莉丝（Alys）。他常在窗下唱歌，我只当没瞧见。」
 
-雷蒙大人摊开双手，做了个悲天悯人的手势。「这事可真稀奇，」他说。「毫无疑问，楼下那位多情种子是出了什么不幸的差池。戈蒂亚尔队长（Captain Gotiard），」他扬声喊道，「请你去查明查明，是谁在花园里拿这些古怪的化名，唱给我们的好阿莉丝听？」
+雷蒙大人摊开双手，做了个悲天悯人的手势。「这事可真稀奇，」他说。「毫无疑问，楼下那位多情种子是出了什么不幸的差池。戈蒂亚尔队长（Captain Gotiard），」他扬声喊道，「请你去查明，是谁在花园里拿这些古怪的化名，唱给我们的好阿莉丝听？」
 
 ### II / II
 
-Age Glosses the Text of Youth / 老来为青春作注
+#### Age Glosses the Text of Youth / 老来为青春作注
 
 ===Original===
 Gotiard was not long in returning; he was followed by two men-at-arms, who held between them the discomfited minstrel. Envy alone could have described the lutanist as ill-favored; his close-fitting garb, wherein the brave reds of autumn were judiciously mingled, at once set off a well-knit form and enhanced the dark comeliness of features less French than Italian in cast. The young man now stood silent, his eyes mutely questioning the Sieur d’Arnaye.
@@ -368,7 +364,7 @@ Sieur Raymond concluded his inspection of the tapestry, and turned with a premon
 
 ### III / III
 
-Obdurate Love / 顽梗之爱
+#### Obdurate Love / 顽梗之爱
 
 ===Original===
 Matthiette sat brooding in her room, as the night wore on. She was pitifully frightened, numb. There was in the room, she dimly noted, a heavy silence that sobs had no power to shatter. Dimly, too, she seemed aware of a multitude of wide, incurious eyes which watched her from every corner, where panels snapped at times with sharp echoes. The night was well-nigh done when she arose.
@@ -474,7 +470,7 @@ Love, my lord?”
 
 ### IV / IV
 
-Raymond Psychopompos / 引魂者雷蒙
+#### Raymond Psychopompos / 引魂者雷蒙
 
 ===Original===
 Matthiette went to the hut’s door: her hands fell irresolutely upon the rough surface of it and lay still for a moment. Then with the noise of a hoarse groan the door swung inward, and the light guttered in a swirl of keen morning air, casting convulsive shadows upon her lifted countenance, and was extinguished. She held out her arms in a gesture that was half maternal. “Raoul!” she murmured.

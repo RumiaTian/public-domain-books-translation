@@ -10,6 +10,7 @@ When it was gone the old hickory stick was gone, too. He had declined to the las
 The new house was a white house, and it remained almost white; for the smoke reached it but thinly, and in northern Ornaby, where there were other large white houses among the groves Dan Oliphant had preserved, the people struggled successfully to keep the curse under. Shrubberies lived there, not suffocated; it was a place where faces stayed clean, children throve, and lilacs bloomed in transparent air.
 
 ===Chinese===
+
 战争叫国民大道的拆毁停了一停，可没有停多久。在大兵们还乡、国家得以重新迈开它的阔步之前，一丛丛墙厚屋阔的老宅子获准苟存；虽说这苟存是注定了的死期，那些体面老家伙的体面，也已开始显得有几分可笑了——它们满身涂抹着烟雾，被汽车栈库和展销楼、嘈杂的车库和修理铺，以及形形色色的店铺写字间团团围住——然而东一处西一处，依稀还见得出一条体面、宽绰、彬彬有礼的老街的影子——至少，还留下一点叫人想起它的东西：它曾是一座城的荣光。
 
 可是，等到战时“扩张”崩塌之后的大盛世来临，国家重拾撂下的营生，拿出狂暴而鲁莽的气力，重振压抑已久的营造，非但没有回到旧日的阔步，反而迈出一种前所未有的大步，比它从前的任何迈步都雄伟——这时候，老街才真正死绝了，连一丝暗示它当年为何物的痕迹都没有留下，更不必说讲述它高贵的故事了。“老山核桃”谢尔比（Old Hickory Shelby）的宅子是最后拆掉的；他那高高的正门石门脸，是一切遗物中的最后一个。宅子的其余部分已经夷平，连同天鹅喷泉、铸铁栅栏一道装上倾卸大车和收旧货行商的卡车运走了，那门道却获准留在原地，立在游廊的废墟之上；一连几个星期，它背衬落日矗立着，像罗马坎帕尼亚（Roman Campagna）旷野上的一截残迹。可是到头来，它也倒了，正像罗马的残迹终究要倒的那样。
@@ -17,8 +18,6 @@ The new house was a white house, and it remained almost white; for the smoke rea
 它一去，那根老山核桃木杖也随之而去了。他到死都不肯做女儿炉边的点缀；而她从来不知道，她丈夫之所以能做那座“新房子”的主人，全亏她父亲坚持要他担任董事的那家银行奉行“稳健方针”。“老山核桃”的心思是他自己的，正如他的做派是他自己的；他知道自己身上有什么，就守在自己心里——这一层，他曾有一两回干干地嘎了一声，告诉过女儿。
 
 那座新房子是座白房子，而且到今天几乎还是白的；因为烟雾到那儿已经稀薄，而在北奥纳比——丹·奥利芬特（Dan Oliphant）保留下来的树丛之间还立着别的一些大白房子——人们成功地抗争着，把那诅咒压在了底下。在那儿，灌木丛是活着的，没有被闷死；那是一处脸庞干净、孩子茁壮、丁香在清透的空气里开花的地方。
-
----
 
 ===Original===
 Martha drove downtown, late one afternoon of a cool day at the end of a green May, to bring her husband home from a directors’ meeting at the bank; for Harlan, in her interest, had inherited his father-in-law’s position; and, as they rolled homeward, checked now and then in the jam of traffic that filled the whole length of National Avenue, she spoke of the prevalence of “Sheridans,” those excellently serviceable cars.
@@ -32,13 +31,14 @@ They passed a gas-station, a flamboyantly painted bit of carnival, with an autom
 “Yes, some of it’s pretty ugly.”
 
 ===Chinese===
+
 绿意将尽的五月里一个清凉的日子，天色向晚，玛莎（Martha）驾车进城，去银行接丈夫听完董事会回家；为着她的缘故，哈兰（Harlan）承袭了他岳父在银行里的位置。两口子驶上归途，一路不时被车流堵住——那车流塞满了国民大道的全程——她谈起“谢里登”（Sheridan）牌汽车如何遍地都是：那种顶好用的车。
 
 “可不是嘛！”哈兰说。“那老滑头拿下‘奥纳比四型’之后，要办的无非是把旧离合器装回去，再换个名字。如今全国到处都是。丹要是活着，又撑得住的话，本来能发大财的。”
 
 “我想，那笔财到不了手，他不会太往心里去，”她说。“不过，要是他能知道如今有多少人坐着他造的车，就好了。这个他会乐意知道的。”
 
-他们驶过一座加油站——彩漆艳俗，像一小片露天游乐场——旁边一间汽车栈库和展销厅；再过去是一座公寓楼，围着一个污黑的院子而建，供它的一众邻里栖身。哈兰叹了口气。“真难想象，你我曾在这些东西丛里住过，是不是？”他说。
+他们驶过一座加油站——彩漆艳俗，像一小片露天游乐场——与之为邻的，是一间汽车栈库和展销厅，再过去是一座围着污黑院子而建的公寓楼。哈兰叹了口气。“真难想象，你我曾在这些东西丛里住过，是不是？”他说。
 
 “是啊，有些地方真够丑的。”
 

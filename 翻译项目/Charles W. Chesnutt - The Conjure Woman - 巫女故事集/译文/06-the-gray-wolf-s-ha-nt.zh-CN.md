@@ -70,7 +70,8 @@ The old man’s countenance assumed an expression of unwonted seriousness, and h
 “I dunno ’bout dat, suh. It mought cos’ mo’, en it mought cos’ less, ez fuh ez money is consarned. I ain’ denyin’ you could cl’ar up dat trac’ er lan’ fer a hund’ed er a couple er hund’ed dollahs—ef you wants ter cl’ar it up. But ef dat ’uz my trac’ er lan’, I wouldn’ ’sturb it, no, suh, I wouldn’; sho ’s you bawn, I wouldn’.”
 
 ===Chinese===
-「这个俺说不好，先生。单论钱，兴许要多，兴许要少。俺不否认，那块地您花上一百两百块美金，是清理得出来的——只要您当真想清理。可那块地要是俺的，俺说什么也不去动它；不动，先生，说什么也不；老天爷在上，决不。」
+
+「这个俺说不好，先生。单论钱，兴许要多，兴许要少。俺不否认，那块地您花上一百两百块钱，是清理得出来的——只要您当真想清理。可那块地要是俺的，俺说什么也不去动它；不动，先生，说什么也不；老天爷在上，决不。」
 
 ===Original===
 “But why not?” I asked.
@@ -152,7 +153,8 @@ It was not difficult to induce the old man to tell a story, if he were in a remi
 “It all happen’ dis erway. Dey wuz a cunjuh man w’at libbed ober t’ other side er de Lumbe’ton Road. He had be’n de only cunjuh doctor in de naberhood fer lo! dese many yeahs, ’tel ole Aun’ Peggy sot up in de bizness down by de Wim’l’ton Road. Dis cunjuh man had a son w’at libbed wid ’im, en it wuz dis yer son w’at got mix’ up wid Dan—en all ’bout a ’oman.
 
 ===Chinese===
-「事情就是这么起来的。伦伯顿大道那头，住着一个巫师（conjure man）。多年来，呶，好些个年头了，这一带的巫医一直是他独一份的营生；直到后来佩姬大娘（Aun' Peggy）在威尔明顿大道（Wim'l'ton Road）边上也支起了这门生意。这巫师有个儿子，跟他一块儿过活；偏偏就是这个儿子，跟丹缠到了一处——说到底，全是为着一个女人。」
+
+「事情就是这么起来的。伦伯顿大道那头，住着一个巫师（conjure man）。多年来，呶，好些个年头了，这一带的巫医一直是他独一份的营生；直到后来佩姬大娘（Aun' Peggy）在威明顿大道（Wim'l'ton Road）边上也支起了这门生意。这巫师有个儿子，跟他一块儿过活；偏偏就是这个儿子，跟丹缠到了一处——说到底，全是为着一个女人。」
 
 ===Original===
 “Dey wuz a gal on de plantation name’ Mahaly. She wuz a monst’us lackly gal—tall en soopl’, wid big eyes, en a small foot, en a lively tongue, en w’en Dan tuk ter gwine wid ’er eve’ybody ’lowed dey wuz well match’, en none er de yuther nigger men on de plantation das’ ter go nigh her, fer dey wuz all feared er Dan.
@@ -198,7 +200,8 @@ It was not difficult to induce the old man to tell a story, if he were in a remi
 “Now, Dan hadn’ meant ter kill dis nigger, en w’iles he knowed de man hadn’ got no mo’ d’n he desarved, Dan ’mence’ ter worry mo’ er less. Fer he knowed dis man’s daddy would wuk his roots en prob’ly fin’ out who had killt ’is son, en make all de trouble fer ’im he could. En Dan kep’ on studyin’ ’bout dis ’tel he got so he didn’ ha’dly das’ ter eat er drink fer fear dis cunjuh man had p’isen’ de vittles er de water. Fin’lly he ’lowed he’d go ter see Aun’ Peggy, de noo cunjuh ’oman w’at had moved down by de Wim’l’ton Road, en ax her fer ter do sump’n ter pertec’ ’im fum dis cunjuh man. So he tuk a peck er ’taters en went down ter her cabin one night.
 
 ===Chinese===
-「丹原本并没打算要这黑人的命；他也明白，这人挨的不过是自作自受。话虽如此，丹心里还是多多少少犯起了嘀咕。他知道这人的老子会使根茎的法术，十有八九能查出是谁打死了他儿子，然后能给他添多少堵就添多少堵。丹翻来覆去琢磨这件事，琢磨到后来，简直不敢吃、不敢喝，生怕那巫师在饭食里、水里下了毒。末了他打定主意，去见见佩姬大娘——就是搬到威尔明顿大道边上去的那个新来的巫女——求她想个法子，保他不受这巫师的暗算。于是一天夜里，他拎上一配克红薯，下到她的小屋去了。」
+
+「丹原本并没打算要这黑人的命；他也明白，这人挨的不过是自作自受。话虽如此，丹心里还是多多少少犯起了嘀咕。他知道这人的老子会使根茎的法术，十有八九能查出是谁打死了他儿子，然后能给他添多少堵就添多少堵。丹翻来覆去琢磨这件事，琢磨到后来，简直不敢吃、不敢喝，生怕那巫师在饭食里、水里下了毒。末了他打定主意，去见见佩姬大娘——就是搬到威明顿大道边上去的那个新来的巫女——求她想个法子，保他不受这巫师的暗算。于是一天夜里，他拎上一配克红薯，下到她的小屋去了。」
 
 ===Original===
 “Aun’ Peggy heared his tale, en den sez she:—
@@ -450,7 +453,8 @@ It was not difficult to induce the old man to tell a story, if he were in a remi
 “W’en po’ Dan sta’ted to’ds her, ez any man nach’ly would, it des made her holler wuss en wuss; fer she didn’ knowed dis yer wolf wuz her Dan. En Dan des had ter hide in de weeds, en grit his teef en hol’ hisse’f in, ’tel she passed out’n her mis’ry, callin’ fer Dan ter de las’, en wond’rin’ w’y he didn’ come en he’p her. En Dan ’lowed ter hisse’f he’d ruther ’a’ be’n killt a dozen times ’n ter ’a’ done w’at he had ter Mahaly.
 
 ===Chinese===
-「可怜的丹听见喊声，任谁都会奔过去的，他自然也朝她奔去；谁知这一来，倒叫她喊得一声惨过一声；因为她不知道，这头狼就是她的丹。丹只得缩回草丛，咬紧牙关，死死忍住，直到她咽了气、脱了这场苦；到末一口气，她还在喊丹，还纳闷他怎么不来救她。丹心里想：宁可叫人打死十回，也强似做出他方才对马哈利做出的事。」
+
+「可怜的丹听见喊声，任谁都会奔过去的，他自然也朝她奔去；谁知这一来，倒叫她喊得一声惨过一声；因为她不知道，这头狼就是她的丹。丹只得缩回草丛，咬紧牙关，死死忍住，直到她咽了气、脱了这场苦；到末一口气，她还在喊丹，还纳闷他怎么不来救她。丹心里想：宁可叫人打死十二回，也强似做出他方才对马哈利做出的事。」
 
 ===Original===
 “Dan wuz mighty nigh ’stracted, but w’en Mahaly wuz dead en he got his min’ straighten’ out a little, it didn’ take ’im mo’ d’n a minute er so fer ter see th’oo all de cunjuh man’s lies, en how de cunjuh man had fooled ’im en made ’im kill Mahaly, fer ter git eben wid ’im fer killin’ er his son. He kep’ gittin’ madder en madder, en Mahaly hadn’ much mo’ d’n drawed her’ las bref befo’ he sta’ted back ter de cunjuh man’s cabin ha’d ez he could run.
@@ -519,9 +523,8 @@ The air had darkened while the old man related this harrowing tale. The rising w
 “Dat’s des lack po’ ole Dan useter howl,” observed Julius, as he reached for his umbrella, “en w’at I be’n tellin’ you is de reason I doan lack ter see dat neck er woods cl’ared up. Co’se it b’longs ter you, en a man kin do ez he choose’ wid ’is own. But ef you gits rheumatiz er fever en agur, er ef you er snake-bit er p’isen’ wid some yarb er ’nuther, er ef a tree falls on you, er a ha’nt runs you en makes you git ’stracted in yo’ min’, lack some folks I knows w’at went foolin’ ’roun’ dat piece er lan’, you can’t say I neber wa’ned you, suh, en tol’ you w’at you mought look fer en be sho’ ter fin’.”
 
 ===Chinese===
-「可怜的老丹从前就是这么嚎的，」朱利叶斯说着，伸手去取他的伞，「俺方才讲给您二位听的，就是俺不愿意看着那片林子叫清理掉的缘故。那地自然是您的；自家的东西，愿意怎么处置就怎么处置。可往后您要是得了风湿、发了热、打起摆子，或是叫蛇咬了、叫什么草药毒着了，或是叫倒下来的树砸了，或是叫鬼魂撵得失了心神——就像俺认得的几个到那块地上乱闯的人那样——您可不能说，俺朱利叶斯打没提醒过您，先生，也没少告诉您：您会撞上什么，而且是保准撞上。」
 
----
+「可怜的老丹从前就是这么嚎的，」朱利叶斯说着，伸手去取他的伞，「俺方才讲给您二位听的，就是俺不愿意看着那片林子叫清理掉的缘故。那地自然是您的；自家的东西，愿意怎么处置就怎么处置。可往后您要是得了风湿、发了热、打起摆子，或是叫蛇咬了、叫什么草药毒着了，或是叫倒下来的树砸了，或是叫鬼魂撵得失了心神——就像俺认得的几个到那块地上乱闯的人那样——您可不能说，俺朱利叶斯从没提醒过您，先生，也没少告诉您：您会撞上什么，而且是保准撞上。」
 
 ===Original===
 When I cleared up the land in question, which was not until the following year, I recalled the story Julius had told us, and looked in vain for a sunken grave or perhaps a few weather-bleached bones of some denizen of the forest. I cannot say, of course, that someone had not been buried there; but if so, the hand of time had long since removed any evidence of the fact. If some lone wolf, the last of his pack, had once made his den there, his bones had long since crumbled into dust and gone to fertilize the rank vegetation that formed the undergrowth of this wild spot. I did find, however, a bee-tree in the woods, with an ample cavity in its trunk, and an opening through which convenient access could be had to the stores of honey within. I have reason to believe that ever since I had bought the place, and for many years before, Julius had been getting honey from this tree. The gray wolf’s haunt had doubtless proved useful in keeping off too inquisitive people, who might have interfered with his monopoly.

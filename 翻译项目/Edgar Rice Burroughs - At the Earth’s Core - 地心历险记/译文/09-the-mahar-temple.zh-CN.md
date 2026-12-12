@@ -1,4 +1,4 @@
-## VIII The Mahar Temple / 八 玛哈尔神庙
+## VIII The Mahar Temple / 玛哈尔神庙
 
 ===Original===
 The aborigine, apparently uninjured, climbed quickly into the skiff, and seizing the spear with me helped to hold off the infuriated creature. Blood from the wounded reptile was now crimsoning the waters about us and soon from the weakening struggles it became evident that I had inflicted a death wound upon it. Presently its efforts to reach us ceased entirely, and with a few convulsive movements it turned upon its back quite dead.
@@ -13,7 +13,7 @@ To my delight he understood and answered me in the same jargon.
 他心里想什么，我无从知晓；我心里只有一个念头：这家伙多久会重新动手。
 不多时他开口对我说话，可那语言我译解不出。我摇了摇头，表示听不懂他的话，同时用萨戈思人同玛哈尔人的人类奴隶交谈时用的那种混杂土语对他说话。
 令我高兴的是，他听懂了，并用同样的行话回答我。
-“你要我的矛做什么？”他问。
+「你要我的矛做什么？」他问。
 
 ===Original===
 “Only to keep you from running it through me,” I replied.
@@ -23,12 +23,12 @@ I too sat down, laying the spear between us, and tried to explain how I came to 
 So I gave it up and asked him about himself. He said he was a Mezop, and that his name was Ja.
 “Who are the Mezops?” I asked. “Where do they live?”
 ===Chinese===
-“不过是防着你拿它捅我一个对穿。”我答道。
-“我才不会那么干，”他说，“因为你方才救了我的命。”说着，他便松开手，在小艇底上蹲坐下来。
-“你是谁？”他接着问，“从哪个国家来？”
-我也坐了下来，把长矛放在两人中间，尽力解释我是怎样、又从何处来到佩卢西达尔的。可是，要他领会或相信我讲给他的这个离奇故事，恐怕就像要你们这些地表外壳上的人相信内心世界的存在一样，同样不可能。在他看来，自己脚下极深处居然还有另一个世界，住着同他一样的生灵，这念头实在荒唐；他越想越觉得好笑，索性放声大笑。但事情向来如此。凡是从未进入我们那实在少得可怜的世界经验范围之内的东西，便不可能存在——我们有限的心智，无法领会任何不能依照种种条件而存在的事物；而这些条件，只在我们这粒微尘之外才成立——这粒微尘在宇宙的巨砾之间迤逦而行，正是那滴被我们骄傲地称作“世界”的湿泥点。
+「不过是防着你拿它捅我一个对穿。」我答道。
+「我才不会那么干，」他说，「因为你方才救了我的命。」说着，他便松开手，在小艇底上蹲坐下来。
+「你是谁？」他接着问，「从哪个国家来？」
+我也坐了下来，把长矛放在两人中间，尽力解释我是怎样、又从何处来到佩卢西达尔的。可是，要他领会或相信我讲给他的这个离奇故事，恐怕就像要你们这些地表外壳上的人相信地心世界的存在一样，同样不可能。在他看来，自己脚下极深处居然还有另一个世界，住着同他一样的生灵，这念头实在荒唐；他越想越觉得好笑，索性放声大笑。但事情向来如此。凡是从未进入我们那实在少得可怜的世界经验范围之内的东西，便不可能存在——我们有限的心智，无法领会任何不能依照种种条件而存在的事物；而这些条件，只在我们这粒微尘之外才成立——这粒微尘在宇宙的巨砾之间迤逦而行，正是那滴被我们骄傲地称作「世界」的湿泥点。
 于是我只好作罢，转而问起他的来历。他说自己是梅佐普人（Mezop），名叫雅（Ja）。
-“梅佐普人是什么人？”我问，“他们住在哪儿？”
+「梅佐普人是什么人？」我问，「他们住在哪儿？」
 
 ===Original===
 He looked at me in surprise.
@@ -39,9 +39,9 @@ As Ja talked I had an excellent opportunity to inspect him more closely. He was 
 During our conversation Ja had taken the paddle and was propelling the skiff with vigorous strokes toward a large island that lay some half-mile from the mainland. The skill with which he handled his crude and awkward craft elicited my deepest admiration, since it had been so short a time before that I had made such pitiful work of it.
 ===Chinese===
 他诧异地望着我。
-“我倒真要相信你是从另一个世界来的了，”他说，“佩卢西达尔之内还有谁能无知到这般地步！梅佐普人住在四海的岛屿上。据我所闻，没有一个梅佐普人住在别处，也没有别的部族住在岛上；当然，在别的那遥远地方或许不同，我不知道。无论如何，在这片海和附近几片海里，岛上住的的确只有我族之人，这一点不假。
-“我们是打鱼的，不过同时也是了不起的猎人，常到大陆上去猎取野味——除了大岛，各处野味都稀少。我们还是武士，”他自豪地补充道，“连玛哈尔人的萨戈思人都怕我们。从前，佩卢西达尔还年轻时，萨戈思人惯于捉我们去做奴隶，就像他们对佩卢西达尔别的人类所做的那样——这是我们中间父子相传的说法；但我们打得太狠，杀了那么多萨戈思人，被掳去的同族又在他们自己的城里杀了许多玛哈尔人，于是他们终于明白，还是别惹我们为好。后来到了那样一个时期：玛哈尔人变得太懒，除了取乐，连自己的鱼都懒得捕了，于是便需要我们来供给他们的所需，两族之间就此立下休战之约。如今他们拿一些我们自己造不出的东西，换取我们捕到的鱼，梅佐普人和玛哈尔人便相安无事了。
-“那些大人物们甚至到我们的岛上来。正是在那里，远离他们自己萨戈思人窥探的眼睛，他们在借我们之力建起的神庙里奉行他们的宗教仪式。你若住在我们中间，必定会见识到他们敬拜的方式——那真是古怪至极，对被带来参与仪式的可怜奴隶们来说，更是苦不堪言。”
+「我倒真要相信你是从另一个世界来的了，」他说，「佩卢西达尔之内还有谁能无知到这般地步！梅佐普人住在四海的岛屿上。据我所闻，没有一个梅佐普人住在别处，也没有别的部族住在岛上；当然，在别的那遥远地方或许不同，我不知道。无论如何，在这片海和附近几片海里，岛上住的的确只有我族之人，这一点不假。
+「我们是打鱼的，不过同时也是了不起的猎人，常到大陆上去猎取野味——除了大岛，各处野味都稀少。我们还是武士，」他自豪地补充道，「连玛哈尔人的萨戈思人都怕我们。从前，佩卢西达尔还年轻时，萨戈思人惯于捉我们去做奴隶，就像他们对佩卢西达尔别的人类所做的那样——这是我们中间父子相传的说法；但我们打得太狠，杀了那么多萨戈思人，被掳去的同族又在他们自己的城里杀了许多玛哈尔人，于是他们终于明白，还是别惹我们为好。后来到了那样一个时期：玛哈尔人变得太懒，除了取乐，连自己的鱼都懒得捕了，于是便需要我们来供给他们的所需，两族之间就此立下休战之约。如今他们拿一些我们自己造不出的东西，换取我们捕到的鱼，梅佐普人和玛哈尔人便相安无事了。
+「那些大人物们甚至到我们的岛上来。正是在那里，远离他们自己萨戈思人窥探的眼睛，他们在借我们之力建起的神庙里奉行他们的宗教仪式。你若住在我们中间，必定会见识到他们敬拜的方式——那真是古怪至极，对被带来参与仪式的可怜奴隶们来说，更是苦不堪言。」
 雅说话时，我正好趁机把他细细打量一番。他是个大块头，依我看足有六英尺六七英寸高，体格健壮，肤色红铜，同我们的北美印第安人相去不远，相貌也同他们不无相似。他生着许多较开化部族里常见的鹰钩鼻、高耸的颧骨，头发和眼睛都是黑的，只是嘴和唇的轮廓长得更为端正。总而言之，雅是个仪表堂堂的俊美汉子；而且即便用我们不得不说那套糟糕的凑合语言，他讲起话来也颇为在行。
 我们交谈的当口，雅已拿过桨，一阵猛划，小艇朝一座离大陆约半英里的大岛驶去。他操纵那条粗陋笨拙小船的娴熟本领，赢得我最深的钦佩——要知道，就在不久之前，我还在把这条船划得惨不忍睹呢。
 
@@ -54,7 +54,7 @@ As the purpose of this remarkable avenue dawned upon me I could not but admire t
 To you of the outer earth it might seem a slow and tortuous method of traveling through the jungle, but were you of Pellucidar you would realize that time is no factor where time does not exist. So labyrinthine are the windings of these trails, so varied the connecting links and the distances which one must retrace one’s steps from the paths’ ends to find them that a Mezop often reaches man’s estate before he is familiar even with those which lead from his own city to the sea.
 ===Chinese===
 小艇触到那片漂亮平整的沙滩，雅纵身跃下，我也跟着跳下。我们俩合力把小艇拖进沙滩那头生长的灌木丛深处。
-“我们必须把船藏好，”雅解释道，“因为卢阿纳（Luana）的梅佐普人总在同我们打仗，让他们看见，船就得被偷走。”他朝海上更远处的一座岛点点头——那岛太远，看上去只是悬在天际的一抹模糊影子。佩卢西达尔的地面向上弯成弧形，不断在来自地表的眼睛前展现出种种不可能的景象。眼看陆地与海水在远处向上弯曲，直到仿佛竖立起来、融进遥远的天际；又感到大海与群山就悬在自己头顶正上方——这需要把感知与推理的能力整个颠倒过来，几乎要把人弄傻。
+「我们必须把船藏好，」雅解释道，「因为卢阿纳（Luana）的梅佐普人总在同我们打仗，让他们看见，船就得被偷走。」他朝海上更远处的一座岛点点头——那岛太远，看上去只是悬在天际的一抹模糊影子。佩卢西达尔的地面向上弯成弧形，不断在来自地表的眼睛前展现出种种不可能的景象。眼看陆地与海水在远处向上弯曲，直到仿佛竖立起来、融进遥远的天际；又感到大海与群山就悬在自己头顶正上方——这需要把感知与推理的能力整个颠倒过来，几乎要把人弄傻。
 藏好小艇，雅便一头扎进丛林，不多时踏上一条狭窄却轮廓分明的小径。它曲折蜿蜒，同一切原始民族的大路颇为相像；但这条梅佐普小径有个特点——我后来才发现，正是它把梅佐普人的小径同我在这地球内外见过的所有其他道路区别开来。
 这小径会一直延伸，清楚、明白、轮廓分明，却在盘结缠杂的密林深处陡然断掉；于是雅便循着原路倒退一小段，纵身跃上一棵树，从树里攀到另一边，落到一根倒木上，跳过一丛矮灌木，重新踏上另一条清晰的小径；他沿它往回走一小段，又蓦地掉头折返，直到一英里上下之后，这条新路也同前一段一样突然而神秘地到了尽头。随后他又会穿过某种不留行迹的介质，把小径中断的线头在那一边重新接上。
 待我领会了这条奇径的用途，便不由得不佩服梅佐普人古代先祖的天生狡黠——他想出了这个新奇的主意，甩开敌人、拖住或挫败他们，不让他们循路找到自己深藏地底的城池。
@@ -83,11 +83,11 @@ Here was a mighty temple of hewn rock built in the shape of a rough oval with ro
 “We are within the outer wall,” said Ja. “It is hollow. Follow me closely.”
 The red man groped ahead a few paces and then began to ascend a primitive ladder similar to that which leads from the ground to the upper stories of his house. We ascended for some forty feet when the interior of the space between the walls commenced to grow lighter and presently we came opposite an opening in the inner wall which gave us an unobstructed view of the entire interior of the temple.
 ===Chinese===
-我们吃了东西，歇息了一阵；我还睡了一觉，这让雅大为有趣——他似乎极少睡觉，或者根本从不睡。随后这红皮肤人提议我陪他到玛哈尔人的神庙去，庙就坐落在他村子不远的地方。“按理说我们不该去，”他说，“可那些大人物们听不见，只要我们藏得妥帖，他们就永远不必知道我们去过。就我而论，我恨他们，向来就恨；可岛上别的首领们认为，最好还是维持两族之间现有的和睦关系；不然的话，再没有比率领我的武士冲进那些丑类中间、把他们斩尽杀绝更合我心意的事了——要是没有他们，佩卢西达尔会是个更好的住处。”
+我们吃了东西，歇息了一阵；我还睡了一觉，这让雅大为有趣——他似乎极少睡觉，或者根本从不睡。随后这红皮肤人提议我陪他到玛哈尔人的神庙去，庙就坐落在他村子不远的地方。「按理说我们不该去，」他说，「可那些大人物们听不见，只要我们藏得妥帖，他们就永远不必知道我们去过。就我而论，我恨他们，向来就恨；可岛上别的首领们认为，最好还是维持两族之间现有的和睦关系；不然的话，再没有比率领我的武士冲进那些丑类中间、把他们斩尽杀绝更合我心意的事了——要是没有他们，佩卢西达尔会是个更好的住处。」
 我完全赞成雅的看法，只是要把佩卢西达尔的统治种族灭绝干净，看来是件难事。我们就这样边说边顺着曲折的小径向神庙走去，最终在一小片林间空地上望见了它；空地四周环着参天巨树，同地表石炭纪时代想必曾遍布各地的那些树木如出一辙。
 眼前是一座凿岩筑成的宏伟神庙，呈不甚规则的椭圆形，穹顶浑圆，顶上开着几个大口子。庙身四壁看不见一扇门窗，也用不着——只消留一个供奴隶进出的入口——因为照雅的解释，玛哈尔人飞来飞去参加他们的典礼，从屋顶上的洞口进出这座建筑。
-“不过，”雅又补充道，“基座附近还有一个入口，连玛哈尔人自己也一无所知。来。”他领我穿过空地，绕到庙的一端，来到一堆倚着墙脚的碎石前。他搬开两块大圆石，露出一个小口子，看样子直通庙内；可我跟着雅钻进去之后，却发现自己置身于一道狭窄至极、伸手不见五指的夹缝里。
-“我们这是在外墙里头，”雅说，“墙是空心的。紧跟住我。”
+「不过，」雅又补充道，「基座附近还有一个入口，连玛哈尔人自己也一无所知。来。」他领我穿过空地，绕到庙的一端，来到一堆倚着墙脚的碎石前。他搬开两块大圆石，露出一个小口子，看样子直通庙内；可我跟着雅钻进去之后，却发现自己置身于一道狭窄至极、伸手不见五指的夹缝里。
+「我们这是在外墙里头，」雅说，「墙是空心的。紧跟住我。」
 红皮肤人在前头摸索着走了几步，随即开始攀一道原始的梯子，同他家从地面通往楼上的梯子相仿。我们攀了约莫四十英尺，夹壁内的空间渐渐亮了起来，不多时我们便来到内墙一处开口的近旁，从那里可以把神庙内部一览无余。
 
 ===Original===
@@ -99,8 +99,8 @@ There were several Mahars first, and then at least twenty awe-inspiring pterodac
 Three times they wheeled about the interior of the oval chamber, to settle finally upon the damp, cold boulders that fringe the outer edge of the pool. In the center of one side the largest rock was reserved for the queen, and here she took her place surrounded by her terrible guard.
 ===Chinese===
 底层是一泓清澈的大水池，许多丑陋的玛哈尔人正在池中懒洋洋地上下游动。花岗岩堆成的人工小岛点缀着这片人工的海，其中几座岛上，我看见了同我一样的人类男女。
-“这些人在这里做什么？”我问。
-“等着吧，你自会看见，”雅答道，“女王驾临之后的仪式里，他们要充当重要的角色。你该庆幸，你没有同他们站在墙的同一边。”
+「这些人在这里做什么？」我问。
+「等着吧，你自会看见，」雅答道，「女王驾临之后的仪式里，他们要充当重要的角色。你该庆幸，你没有同他们站在墙的同一边。」
 他话音未落，我们便听见头顶上一阵响亮的振翅之声；片刻之后，一长列佩卢西达尔可怕的爬虫缓缓而威严地鼓动着翅膀，穿过屋顶正中的大洞口飞了进来，绕着神庙庄严地盘旋。
 打头是几名玛哈尔人，随后是至少二十只令人望而生畏的翼手龙——在佩卢西达尔，人们称它们为*提普达*（*thipdar*）。再后面是女王，两侧有别的*提普达*护卫，同她当初进入富特拉的圆形剧场时一样。
 他们在椭圆形殿堂内部转了三圈，最后纷纷落定在水池外缘环列的湿冷大圆石上。一侧正中那块最大的岩石留给女王，她便在那里就位，四周环着她那可怕的卫队。
@@ -115,7 +115,7 @@ The Mahar sank now till only the long upper bill and eyes were exposed above the
 ===Chinese===
 各自落定之后，满殿寂静了好几分钟，简直会让人以为他们在默祷。小小岛上的可怜奴隶们睁大眼睛，望着这些可怕的生物。男人们大多抱臂直立、庄重威严，静候自己的厄运；女人们和孩子则相互偎依，躲在他们身后。这些佩卢西达尔的穴居人是个相貌高贵的种族；倘若我们的祖先便是他们这副模样，那么随着世代的前行，地表的人类不是进步了，而是退化了。他们所缺的只是机会。而我们所有的，差不多也只剩机会而已。
 女王动了起来。她抬起丑陋的头颅，环顾四周；随后十分缓慢地爬到宝座边缘，无声无息地滑入水中。她在长长的水池里来回游动，到两端便折返，就像你们见过的被囚的海豹在小池子里转身那样，翻过脊背，潜入水下。
-她离小岛越来越近，最后在最最大的一座跟前停了下来——那岛正对着她的宝座。她从水中抬起狰狞的头，把那双又大又圆的眼睛盯住了奴隶们。这些人都养得膘肥体壮，因为他们是从一座遥远的玛哈尔城市运来的；在那座城里，人类成群地被豢养、配种、催肥，就像我们饲养催肥肉牛一样。
+她离小岛越来越近，最后在最大的一座跟前停了下来——那岛正对着她的宝座。她从水中抬起狰狞的头，把那双又大又圆的眼睛盯住了奴隶们。这些人都养得膘肥体壮，因为他们是从一座遥远的玛哈尔城市运来的；在那座城里，人类成群地被豢养、配种、催肥，就像我们饲养催肥肉牛一样。
 女王把目光钉在一位丰满的年轻姑娘身上。那猎物想转过身去，双手掩面，跪在一名妇人身后；可那爬虫的眼睛一眨不眨，直勾勾地盯个不停，盯得那样死，我几乎可以起誓：她的视线穿透了那妇人，又穿透姑娘的双臂，最后直抵她脑髓的正中央。
 爬虫的头颅开始缓缓地来回摇动，那双眼睛却始终钻向吓坏了的姑娘；接着，猎物有了回应。她睁大惊惶的双眼望向玛哈尔女王，缓缓站起身来，随即仿佛被某种看不见的力量拖拽着，如中了梦魇一般径直朝那爬虫走去，呆滞的目光锁在她捕捉者的眼睛上。她走到水边，一步也不曾停顿，径直踏进小岛旁的浅水。她继续朝那玛哈尔人走去，后者则缓缓后退，仿佛在引着猎物上前。水漫到姑娘的膝头，她仍在前进，被那只阴冷黏湿的眼睛锁住不放。水到了她的腰际，又到了她的腋下。岛上的同伴们惊恐地看着，无力挽回她的厄运——在那厄运里，他们看见了自己下场的前兆。
 这时玛哈尔人往下沉去，直到只有长长的上喙和眼睛还露在水面上；姑娘也已走到那令人作呕的喙尖离她的脸只有一二英寸的地方，她那盈满恐惧的眼睛牢牢钉住爬虫的眼睛。
@@ -144,11 +144,11 @@ There was no hypnotism here﻿—just the plain, brutal ferocity of the beast of
 “Why should they object to eating human flesh,” I asked, “if it is true that they look upon us as lower animals?”
 ===Chinese===
 最后，女王在水下待的时间比以往任何时候都长；待她浮上来时，孤身一人，睡意惺忪地朝自己的大圆石游去。她登上石头的那一刻，似乎便是其他玛哈尔人入池的信号；于是一场更大规模的表演开始了，重演着女王引她猎物经历过的那诡异的一幕。
-只有女人和孩子成了玛哈尔人的猎物——他们最弱小、最细嫩——等到他们噬食人肉的餍足之后——其中几个吞下了两三个奴隶——只剩二十个成年男人。我原以为这些人不知为何会被饶过，其实远非如此：最后一名玛哈尔人爬上自己的岩石时，女王的*提普达*们腾空而起，绕神庙盘旋一周，随即像蒸汽机一般嘶嘶啸叫着，朝剩下的奴隶们猛扑下去。
+只有女人和孩子成了玛哈尔人的猎物——他们最弱小、最细嫩——等到他们饱啖人肉餍足之后——其中几个吞下了两三个奴隶——只剩二十个成年男人。我原以为这些人不知为何会被饶过，其实远非如此：最后一名玛哈尔人爬上自己的岩石时，女王的*提普达*们腾空而起，绕神庙盘旋一周，随即像蒸汽机一般嘶嘶啸叫着，朝剩下的奴隶们猛扑下去。
 这里没有催眠术——只有食肉猛兽赤裸裸的凶残，撕、扯、吞咽着它的肉食；但即便如此，也比玛哈尔人那诡异的手法少些恐怖。等到*提普达*们把最后一批奴隶收拾干净，玛哈尔人已全都睡在各自的岩石上；片刻之后，巨大的翼手龙们飞回女王身旁的岗位，也自沉入了梦乡。
-“我还以为玛哈尔人即使睡觉，也极少极少呢。”我对雅说。
-“他们在这座神庙里干的事，有许多是在别处不干的，”他答道，“富特拉的玛哈尔人照理不吃人肉，可奴隶们成千上万地被运到这里，而你也几乎总能看到玛哈尔人守在一旁把他们吃掉。我猜想他们不带萨戈思人来，是因为他们羞于此道——据说这习气只在他们种族中最不开化的那些中间才有；可我敢拿我的独木舟对赌一支断桨：没有一个玛哈尔人不是一弄到人肉就要吃的。”
-“倘若他们果真把我们看作低等动物，”我问，“那他们又何必反感吃人肉呢？”
+「我还以为玛哈尔人即使睡觉，也极少极少呢。」我对雅说。
+「他们在这座神庙里干的事，有许多是在别处不干的，」他答道，「富特拉的玛哈尔人照理不吃人肉，可奴隶们成千上万地被运到这里，而你也几乎总能看到玛哈尔人守在一旁把他们吃掉。我猜想他们不带萨戈思人来，是因为他们羞于此道——据说这习气只在他们种族中最不开化的那些中间才有；可我敢拿我的独木舟对赌一支断桨：没有一个玛哈尔人不是一弄到人肉就要吃的。」
+「倘若他们果真把我们看作低等动物，」我问，「那他们又何必反感吃人肉呢？」
 
 ===Original===
 “It is not because they consider us their equals that they are supposed to look with abhorrence upon those who eat our flesh,” replied Ja; “it is merely that we are warm-blooded animals. They would not think of eating the meat of a *thag*, which we consider such a delicacy, any more than I would think of eating a snake. As a matter of fact it is difficult to explain just why this sentiment should exist among them.”
@@ -158,8 +158,8 @@ Fortunately the tank was deep at this point, and I suffered no injury from the f
 As long as I could I remained beneath the surface, swimming rapidly in the direction of the islands that I might prolong my life to the utmost. At last I was forced to rise for air, and as I cast a terrified glance in the direction of the Mahars and the thipdars I was almost stunned to see that not a single one remained upon the rocks where I had last seen them, nor as I searched the temple with my eyes could I discern any within it.
 For a moment I was puzzled to account for the thing, until I realized that the reptiles, being deaf, could not have been disturbed by the noise my body made when it hit the water, and that as there is no such thing as time within Pellucidar there was no telling how long I had been beneath the surface. It was a difficult thing to attempt to figure out by earthly standards﻿—this matter of elapsed time﻿—but when I set myself to it I began to realize that I might have been submerged a second or a month or not at all. You have no conception of the strange contradictions and impossibilities which arise when all methods of measuring time, as we know them upon earth, are nonexistent.
 ===Chinese===
-“他们照理对吃我们肉的同类深恶痛绝，倒并非因为他们把我们当作同侪，”雅答道，“只因我们是温血动物罢了。他们绝想不到去吃*塔格*（*thag*）的肉——那可是我们视作珍馐的东西——就像我绝想不到去吃蛇一样。说实在的，他们中间何以存在这种情感，实在难以解释清楚。”
-“不知他们可曾留下一个活口。”我说着，把身子探出石墙上的洞口，想把神庙看得更真切些。正下方，池水就贴着墙边荡漾——这一带的圆石有个缺口，神庙侧面另外几处也有这样的缺口。
+「他们照理对吃我们肉的同类深恶痛绝，倒并非因为他们把我们当作同侪，」雅答道，「只因我们是温血动物罢了。他们绝想不到去吃*塔格*（*thag*）的肉——那可是我们视作珍馐的东西——就像我绝想不到去吃蛇一样。说实在的，他们中间何以存在这种情感，实在难以解释清楚。」
+「不知他们可曾留下一个活口。」我说着，把身子探出石墙上的洞口，想把神庙看得更真切些。正下方，池水就贴着墙边荡漾——这一带的圆石有个缺口，神庙侧面另外几处也有这样的缺口。
 我的双手正撑在一小块花岗岩上，那是墙体的一部分；我全身的重量压上去，它便承受不住了。石头一滑，我猛地向前扑去。没有任何可以攀抓的东西，我头朝下栽进了下面的水里。
 所幸水池此处很深，我这一摔并未受伤；可当我向水面浮升时，心头已塞满处境的恐怖——一想到那些爬虫的眼睛一旦落到这个搅扰了它们睡眠的家伙身上，怎样的灭顶之灾便会在那一刻等着它。
 我尽量待在水面之下，朝小岛的方向疾游，好把性命多延片刻。终于，我不得不浮上来换气；当我朝玛哈尔人和提普达们的方向投去惊恐的一瞥时，我几乎惊呆了：在我上次看见它们的那片岩石上，竟一只也不剩；我用目光搜遍神庙，里面也寻不出任何一只。

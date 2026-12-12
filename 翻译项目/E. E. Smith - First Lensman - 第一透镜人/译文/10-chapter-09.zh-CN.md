@@ -256,9 +256,8 @@ Samms’ mind raced. From two entirely different angles of approach, Jill and he
 “I’ve got a dozen more things to check with you,” he went on, almost without a pause, “but since this leadership matter is the only one in which my experience would affect your judgment, I had better tell you about what happened today.﻿ ﻿…”
 
 ===Chinese===
-「我还有一打别的事要跟你核对，」他几乎未歇一口气地接着说，「不过既然这个首领问题，是唯一一桩我的亲身经历会影响你判断的事，我还是先把今天发生的事讲给你听吧。……」
 
----
+「我还有一打别的事要跟你核对，」他几乎未歇一口气地接着说，「不过既然这个首领问题，是唯一一桩我的亲身经历会影响你判断的事，我还是先把今天发生的事讲给你听吧。……」
 
 ===Original===
 Tuesday came, and hour fourteen hundred; and Samms strode into an office. There was a big, clean desk; a wiry, intense, gray-haired man.
@@ -546,7 +545,8 @@ Slower and slower he crept downward, his tension mounting infinitely faster than
 Nine hundred﻿ ﻿… nine hundred forty. The boat “hit the drink” with a crashing, splashing impact. Its pace was slow enough, however, and the liquid was deep enough, so that no damage was done. Samms applied a little driving power and swung his craft’s sharp nose into the line toward the sun. The little ship plowed slowly forward, as nearly just awash as Samms could keep her; grounded as gently as a river steamboat upon a mud-flat. The starkly incredible downpour slackened; the Lensman knew that the second critical moment was at hand.
 
 ===Chinese===
-九百……九百四。小艇「砸进酒里」，轰然巨响、飞溅如瀑。好在速度足够慢，液体也足够深，艇身毫发无伤。萨姆斯略施驱动力，把艇首的利刃转上朝向太阳的航线。小船缓缓犁行，艇身让萨姆斯把持得几乎恰好没入水面；像内河汽船搁上泥滩一般轻轻坐底。那赤裸裸难以置信的倾盆大雨渐趋收敛；透镜人知道，第二个生死关头到了。
+
+九百……九百四。小艇「一头扎进海里」，轰然巨响、飞溅如瀑。好在速度足够慢，液体也足够深，艇身毫发无伤。萨姆斯略施驱动力，把艇首的利刃转上朝向太阳的航线。小船缓缓犁行，艇身让萨姆斯把持得几乎恰好没入水面；像内河汽船搁上泥滩一般轻轻坐底。那赤裸裸难以置信的倾盆大雨渐趋收敛；透镜人知道，第二个生死关头到了。
 
 ===Original===
 “Strap down, men, until we see what this wind is going to do to us.”

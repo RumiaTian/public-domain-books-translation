@@ -89,9 +89,6 @@ Chapman had no objection. I accompanied him to his Bloomsbury lodgings, where he
 “你既这么想，我便信得过你会给我撑腰，”我说。“我要你头一件做的事，就是搬来我公寓住。天知道接下来还会出什么事，两个人总比一个人强。我跟你直说吧，我心里发虚，想有你在我身边。”
 
 查普曼没有异议。我陪他到布卢姆斯伯里（Bloomsbury）的寓所，看着他收拾了一只提包，便一同回到唐街（Down Street）的公寓。他那一副魁梧的身板和那张精明的脸，在我如今深陷其中的那片诡秘黑暗里，着实叫我心安。
-
----
-
 ===Original===
 Thus began my housekeeping with Chapman﻿—one of the queerest episodes in my life. He was the best fellow in the world, but I found that I had misjudged his character. To see him in the House, you would have thought him a piece of granite, with his Yorkshire bluntness and hard, downright, north-country sense. He had all that somewhere inside him, but he was also as romantic as a boy. The new situation delighted him. He was quite clear that it was another case of the strife between Capital and Labour﻿—Tommy and I standing for Labour, though he used to refer to Tommy in public as a “gilded popinjay,” and only a month before had described me in the House as a “viperous lackey of Capitalism.” It was the best kind of strife, in which you had not to meet your adversary with long-winded speeches but might any moment get a chance to pummel him with your fists.
 

@@ -33,13 +33,12 @@ There is nothing evil or degrading in believing oneself a teapot, but it argues 
 To Bailey, his strong-minded relative was a perpetual menace, a sort of perambulating yellow peril, and the fact that she often alluded to him as a worm consolidated his distaste for her.
 
 ===Chinese===
+
 不幸的是，崛起的一代除了棒球比分和星期天报纸上的美容小诀窍，似乎不打算细读任何东西，于是波特夫人的读者寥寥。事实上，正如她在难得的灰心时刻对自己说的那样，她唯一真正的门徒，是她的侄女露丝·班尼斯特（Ruth Bannister）——百万富翁约翰·班尼斯特（John Bannister）的女儿。她颇自豪地回想道，就在不久之前，她劝得露丝回绝了与巴兹尔·米尔班克（Basil Milbank）的婚事——这可不是小功一件：那是个仪表出众、各方面都堪称良配的年轻人。波特夫人对他仅有的不满是：他父亲到死都认定自己是一把茶壶。
 
 认定自己是一把茶壶，既不邪恶，也说不上堕落，只是多少证明思维过程不够精确；于是波特夫人对露丝使出浑身解数，教她回绝了巴兹尔。正是这一成功，头一回让她掂量出自己影响力之大。到如今，她已把露丝的前程看作一件她亲负其责的事——这一事实旁人个个看在眼里、恼在心头，尤其是露丝的哥哥贝利（Bailey）。他打量这位姑妈，那份又嫌恶又提防，活像一条野狗打量那个手里拎着铁皮罐、晃晃悠悠朝它踱来的男孩。
 
 在贝利眼里，这位个性强势的亲戚是一桩永久的威胁，一具行走着的黄祸；而她屡屡把他唤作一条虫子，更坐实了他对她的嫌恶。
-
----
 
 ===Original===
 Mrs. Porter released the clutch and set out on her drive. She rarely had a settled route for these outings of hers, preferring to zigzag about New York, livening up the great city at random. She always drove herself and, having, like a good suffragist, a contempt for male prohibitions, took an honest pleasure in exceeding a man-made speed limit.
@@ -413,13 +412,14 @@ A grateful smile irradiated George’s face.
 “This isn’t your lucky day, George,” said Kirk. “Well, I guess I’ll phone to the doctor.”
 
 ===Chinese===
+
 「这人看来是个十足的呆子，」波特夫人猛地转向柯克，「我问他体力衰颓可该归咎于啤酒，他却答非所问。」
 
 「我想他以为您是请他喝一杯呢，」柯克进言道，「其实，受了这么一吓，来点儿白兰地于他无害。」
 
 「万万不可。那是最糟不过的东西。」
 
-「你今天不走红，乔治，」柯克说，「好吧，我看我得给大夫挂个电话。」
+「你今天不走运，乔治，」柯克说，「好吧，我看我得给大夫挂个电话。」
 
 ===Original===
 “Quite unnecessary.”
@@ -805,6 +805,7 @@ The doctor looked from one to the other.
 “You bet it isn’t,” said Kirk. “Mrs. Porter just looked in for a family chat and a glimpse of my pictures. You’ll find George in bed, first floor on the left upstairs, and a very remarkable sight he is. He is wearing red hair with purple pyjamas. Why go abroad when you have not yet seen the wonders of your native land?”
 
 ===Chinese===
+
 「没有岔子，」波特夫人说。医生吃惊地霍然转身。画室里光线昏暗，他先前没有察觉她在场。「温菲尔德先生的仆人膝盖受了极轻微的伤。他实际上毫发无恙。我做过一次彻底的检查。」
 
 医生的目光在两人之间来回逡巡。
@@ -812,8 +813,6 @@ The doctor looked from one to the other.
 「这病人另有人接手了？」他问。
 
 「哪儿的话，」柯克说，「波特夫人只是顺路进来小叙、瞧瞧我的画。乔治在楼上左手第一间的床上躺着呢，那可是难得一见的奇观。他红头发配紫睡衣。连本国的奇观都还没看遍，何必出国去？」
-
----
 
 ===Original===
 That night Lora Delane Porter wrote in the diary which, with that magnificent freedom from human weakness that marked every aspect of her life, she kept all the year round instead of only during the first week in January.
@@ -1637,8 +1636,6 @@ Thus, in her decisive way, did Mrs. Porter spread light and sweetness with both
 
 波特夫人就这样，以她那干脆利落的方式，双手播撒光明与甜美：一面成就乔治肉体的得救，一面成全露丝与柯克的爱情——把他俩单独撂在一处，让他们在画室那罗曼蒂克的幽暗里加深彼此的相识。
 
----
-
 ===Original===
 
 Percy proceeded downtown, pondering. His first impulse, I regret to say, was to send Ruth’s father an anonymous letter. This plan he abandoned from motives of fear rather than of self-respect. Anonymous letters are too frequently traced to their writers, and the prospect of facing Kirk in such an event did not appeal to him.
@@ -1746,8 +1743,6 @@ Bailey did not reply. And to the feast of reason and flow of soul that went on a
 「珀西是个好样的小家伙，」她说，「这么说，他认识令妹。嘿，这可真好！」
 
 贝利没有答腔。那一桌余下的餐点里，桌上照常进行着「智慧的盛宴、心灵的流淌」，他却贡献寥寥，害得里斯小姐当晚同朋友聊起他来——说得不算不公道——先叫他「那根木头」，后来干脆叫他「一个死人」。
-
----
 
 ===Original===
 
@@ -2415,8 +2410,6 @@ Bailey stepped that way.
 
 贝利便往这边去了。
 
----
-
 ===Original===
 
 While Bailey was driving to the studio in his taxicab, Kirk, in boxing trunks and a sleeveless vest, was engaged on his daily sparring exercise with Steve Dingle.
@@ -3047,7 +3040,7 @@ Mrs. Porter sat down.
 
 ===Chinese===
 
-「他确实是份量减半的主儿，夫人。不过我说，他要是我侄子，那露丝小姐就是您侄女了。」
+「他确实是份量减半的主儿，夫人。不过我说，他要是您侄子，那露丝小姐就是您侄女了。」
 
 「完全正确。」
 
@@ -3713,7 +3706,7 @@ Quelled by her eye, Bailey removed himself. His father remained standing. Ruth, 
 
 「这跟这事有什么相干？」
 
-「关系大着呢。你没读过我的《*择偶原理*》？」
+「关系大着呢。你没读过我的《择偶原理》？」
 
 ===Original===
 
@@ -3873,8 +3866,6 @@ In a word, he was very young, very much in love, and for the first time in his l
 而他心里始终存着一份感激，感激她为他所做的一切。她舍弃了一切来分享他的生活。她曾把他放上天平，同财富、安逸、同她在世间大人物中间的位置一起称量，然后选中了他。有时，这念头使他充满一种忘乎所以的骄傲；有时，他又感到一种感恩的谦卑，恨不得拜倒在地，崇拜这位肯屈尊俯就他的女神。
 一句话：他非常年轻，非常在恋爱，而且生平头一回，全身血管里的每一滴血都在活着。
 
----
-
 ===Original===
 
 Hank returned to New York in due course. He came to the studio the same night, and he had not been there five minutes before a leaden weight descended on Kirk’s soul. It was as he had feared. Ruth did not like him.
@@ -3978,8 +3969,6 @@ Since then the picture had been laid aside, but Kirk’s desire to be up and at 
 他实际说的是：「好吧，亲爱的。我写信告诉她别来了。」
 他知道自己软弱得可憎，可他不在乎。他甚至在这投降里尝到了几分甜。块头大、筋节粗的男人，偏偏容易在女人面前犯这种软病。当年赫拉克勒斯（Hercules）替翁法勒（Omphale）纺线的时候，八成也挂着这么一副傻呵呵的笑脸。
 打那以后，那幅画就搁下了，可柯克要起身大干的念头却越闲越长。懒汉一旦当真打定主意朝一件活计扑上去，就像一条咬住骨头的狗。
-
----
 
 ===Original===
 
@@ -4151,8 +4140,6 @@ She pressed her head contentedly against his arm.
 「你真乖！我要当你有生以来最好的模特。我一根肌肉都不动，站到倒下为止。」
 「你可不许来这一套。你只要觉出一点点的累，就得立刻从那座模特宝座上下来。」
 
----
-
 ===Original===
 
 The picture which Kirk was painting was one of those pictures which thousands of young artists are working on unceasingly every day. Kirk’s ideas about it were in a delightfully vague state. He had a notion that it might turn out in the end as “Carmen.” On the other hand, if anything went wrong and he failed to insert a sufficient amount of wild devilry into it, he could always hedge by calling it *A Reverie* or *The Spanish Maiden*.
@@ -4235,8 +4222,6 @@ The doctor took him by the shoulders. He had to stretch to do it.
 医生抓住他的双肩。要够得着，他还得踮脚伸胳膊。
 「你走开，年轻人。」他说。「绕着街区遛一圈去。这场戏里没你的戏份。」
 
----
-
 ===Original===
 
 Kirk was waiting in the hall when he left a few minutes later.
@@ -4276,8 +4261,6 @@ Kirk looked at him in utter astonishment. His words seemed meaningless. And then
 柯克目瞪口呆地望着他。他的话似乎毫无意义。接着，突然间，他懂了，他的心仿佛停止了跳动。
 「你该不是说——」他声音发哑地说。
 「我就是说。」医生说。「再见，我的孩子。我得赶紧走了。你找我时，我正要动身去医院。」
-
----
 
 ===Original===
 
@@ -4556,7 +4539,6 @@ Kirk made another rush. This time Steve did not slip; he went to meet it, head d
 柯克猛冲上来。史蒂夫侧身闪过。柯克再度猛冲。史蒂夫的鼻子结结实实吃了一拳——这鼻子虽惯经此等招待，却从未真正培养出对它们的喜好——他开始感到，自己对本场交锋的那份超然态度略有折损。在此之前，他的立场纯粹是慈心医师安抚病人。而病人被安抚时缴械之快，使医师这个职位颇有沦为闲差之势；于是史蒂夫也像柯克方才那样，开始滑回拳手本色。
 正处在这种可以称之为过渡阶段的当口，一记始料未及的横拳把他相当凶猛地送上了墙；自那一刻起，天性大获全胜。他脸上现出一种奇特的、凝定的神色；额头上挤出了皱纹；下巴微微前凸。
 柯克又发起一次猛冲。这一回史蒂夫不再闪避；他低头迎了上去，双手翻飞。
----
 
 ===Original===
 
@@ -4728,9 +4710,9 @@ Perhaps the real mistake of the expedition was the nature of its baggage. Willia
 
 威廉·班尼斯特这时正到了这样一个年纪：开始会讲一点话、会走一点路，并对万事万物怀着浓厚的兴趣。他走路还带几分业余味道，他的言语若没有解码的钥匙也颇难听懂。但谁都无法否认：他的步态虽摇摇晃晃，却是如假包换的走路；他的言语虽为数有限，却是货真价实的言语——在法令条文的意义上。
 
-这次远征真正的失策，或许在于行装的性质。威廉·班尼斯特坚持要求获准随身带上他的独轮手推车、他的积木盒，还有他的心头至好——那只垂死猪：先把它吹胀，再任它瘪塌下去，发出一声悦耳的声响。这些行头在他父母看来未免过了头，可他毫不动摇；及至他摆出架势，表明哪怕搭上整个夏天也要在这条战线上周旋到底，他们便让步了。
+他对这次远征未提任何异议。听说要去探望外公，他照惯例短促地点了点头，说了声：「呱-哇」（Gwa-wah）。要论谈吐，对他最贴切的形容莫过于说他极力勉力为之。他极少为词儿犯难。遇上难处，他总要说点什么，决不躲进沉默里避难。那句言语若非立时可懂，过错全在听众没有更仔细地倾听。
 
-把威廉偷运进外祖父的宅子，史蒂夫毫无困难。这孩子在楼下的用人堆里极得人缘。他的铁杆盟友，是那位英国管家凯格斯。
+这次远征真正的失策，或许在于行装的性质。威廉·班尼斯特坚持要求获准随身带上他的独轮手推车、他的积木盒，还有他的心头至好——那只垂死猪：先把它吹胀，再任它瘪塌下去，发出一声悦耳的声响。这些行头在他父母看来未免过了头，可他毫不动摇；及至他摆出架势，表明哪怕搭上整个夏天也要在这条战线上周旋到底，他们便让步了。
 
 ===Original===
 
@@ -4744,14 +4726,13 @@ Today he greeted Steve with enthusiasm and suggested a cigar in the pantry befor
 
 ===Chinese===
 
+把威廉偷运进外祖父的宅子，史蒂夫毫无困难。这孩子在楼下的用人堆里极得人缘。他的铁杆盟友，是那位英国管家凯格斯。
+
 凯格斯是个矮胖、体面、内八字脚的老滑头，一下班便把管家这层皮一撂，露出几分吃喝玩乐的老做派。他是个多面手。每逢西部有大赛进行，他最爱到百老汇的各家旅馆里坐坐，盯着行情收报机，好确认自己用小费积攒下的那笔外财的一部分所押的拳手没有辜负自己的眼力——因为私底下的凯格斯，骨子里是个地道的老赌客。
 
 也正是这一点，使史蒂夫在他心里如此可亲。几年前，凯格斯押史蒂夫的注赢过相当可观的钱数，于是后者一向得到这样的体谅：只要不出楼下这片地界，第五大道这座宅门随时为他敞开。
 
 这一天，他热络地迎接史蒂夫，并提议趁后者着手办事之前，先到配膳室抽上一支雪茄。
-
-「他还没得空见您呢，丁格尔先生。他正在里头过目些文件——哎呀我的老天，这是哪位呀？」
-
 
 ===Original===
 
@@ -4769,6 +4750,8 @@ Steve nodded.
 
 ===Chinese===
 
+「他还没得空见您呢，丁格尔先生。他正在里头过目些文件——哎呀我的老天，这是哪位呀？」
+
 他瞧见了威廉·班尼斯特——小家伙已从史蒂夫手里挣脱，正被一帮女仆你一言我一语地宠着。
 
 「这小家伙。」史蒂夫三言两语地说。
@@ -4778,8 +4761,6 @@ Steve nodded.
 史蒂夫点了点头。
 
 「没错。他的外孙。」
-
-凯格斯的神色愈发郑重。
 
 ===Original===
 
@@ -4797,6 +4778,8 @@ Keggs’ solemnity increased.
 
 ===Chinese===
 
+凯格斯的神色愈发郑重。
+
 「您总不至于要带他上楼去吧？」
 
 「那是板上钉钉的事。我就是为这才带他来的。」
@@ -4806,8 +4789,6 @@ Keggs’ solemnity increased.
 「没法子。我领了指令。」
 
 「您向来有种，」凯格斯叹服地说。「您还没退出现役那阵子，我一眼就瞧得出。好吧，祝您走运，丁格尔先生。」
-
-史蒂夫抱起威廉·班尼斯特，抄齐独轮车、积木盒和垂死猪，向健身房进发。
 
 ===Original===
 
@@ -4823,6 +4804,8 @@ Steve was just saying to himself for the fiftieth time that he was a fool to hav
 
 ===Chinese===
 
+史蒂夫抱起威廉·班尼斯特，抄齐独轮车、积木盒和垂死猪，向健身房进发。
+
 这类预先编排好的场面，最糟的一点便是：它们从来不会照你心里预演的那样发生。史蒂夫原以为得在健身房里候上几分钟，随后门外脚步声起，老爷子应声而入。在史蒂夫看来，妙就妙在他自己将处于「被看见」的位置——这是舞台术语；进门与开腔的重担便全压在班尼斯特先生身上。而凡是有过尴尬会面经历的人都知道，这一来一去，差别可就大了。
 
 可是一分钟又一分钟过去，外祖父仍无踪影。他好不容易驱逐出去的紧张，又开始回到史蒂夫身上。这情形，活脱脱像站在拳台里干等，而对手赖在更衣室里磨磨蹭蹭，存心撩拨你的火气。
@@ -4830,8 +4813,6 @@ Steve was just saying to himself for the fiftieth time that he was a fool to hav
 他想打打吊球排遣排遣，结果一败涂地。皮球头一回砰地撞上木板，方才还在专心致志伺候垂死猪的威廉·班尼斯特便仰起头嚎啕大哭，怎么哄也不见好，直到史蒂夫掏出跳绳，在他面前跳将起来——那做派，颇有几分旧日在东方君主驾前献舞的舞者的意思。
 
 史蒂夫正第五十遍在心里念叨自己真是个傻瓜不该来，凯格斯到了，捎来消息说：班尼斯特先生今早事务太忙，不能照常锻炼，史蒂夫尽可自便离去。
-
-史蒂夫到底没走，这一点足为他人品作证。他巴不得就此撤退，因为老爷子是天下少数几个能令他生出近似恐惧之感的人物。可任务未成，他不能就这么乖乖回画室去。
 
 ===Original===
 
@@ -4849,6 +4830,8 @@ A few moments later Keggs returned with the news that Mr. Bannister would see D
 
 ===Chinese===
 
+史蒂夫到底没走，这一点足为他人品作证。他巴不得就此撤退，因为老爷子是天下少数几个能令他生出近似恐惧之感的人物。可任务未成，他不能就这么乖乖回画室去。
+
 「喂，去问问他，能不能见我一分钟。就说是要紧事。」
 
 凯格斯的目光落在威廉·班尼斯特身上，摇了摇头。
@@ -4858,8 +4841,6 @@ A few moments later Keggs returned with the news that Mr. Bannister would see D
 「天哪！你当我*想*去？我是非去不可。就这么回事。」
 
 片刻之后，凯格斯回来了，说班尼斯特先生愿在书房见丁格尔。
-
-「走吧，小家伙，」史蒂夫说。「把超载的行李递给我拿着，咱们这就动身。」
 
 ===Original===
 
@@ -4877,6 +4858,8 @@ He betrayed no surprise.
 
 ===Chinese===
 
+「走吧，小家伙，」史蒂夫说。「把超载的行李递给我拿着，咱们这就动身。」
+
 于是到头来，「被看见」的成了班尼斯特先生，而进场开腔的反倒是史蒂夫。正如史蒂夫事后向柯克指出的，这一来一去，差别可就大了。
 
 这番变故落在史蒂夫身上，效果是使他的做派几乎称得上手舞足蹈，仿佛他和班尼斯特先生是一场返乡同乐会的核心人物，或是久别重逢的两个老同学。紧张感——他难得受它光顾——一旦沾上，通常对他都有这般效用。
@@ -4886,8 +4869,6 @@ He betrayed no surprise.
 史蒂夫进门时，他抬起眼来。一道急速的目光扫过史蒂夫和威廉，立时猜中了后者的身份。自打听说外孙降生，他便料到会有这么一出。说实在的，这一趟迟迟不来，他反倒有些纳闷。
 
 他未露半分惊讶。
-
-「稍等，丁格尔。」他说罢，又转向秘书。一丝淡淡的冷笑在他脸上一掠而过。
 
 ===Original===
 
@@ -4905,6 +4886,8 @@ Steve was staggered.
 
 ===Chinese===
 
+「稍等，丁格尔。」他说罢，又转向秘书。一丝淡淡的冷笑在他脸上一掠而过。
+
 这一耽搁，把史蒂夫的窘态补了个十足。他把独轮车搁在地板上，把积木盒搁在独轮车上，把垂死猪搁在积木盒上——转眼便被威廉取下来吹胀了。
 
 「『关于贵方八日的来函——』」班尼斯特先生用他那冷而平直的嗓音说道。
@@ -4914,8 +4897,6 @@ Steve was staggered.
 「请你的儿子安静些，丁格尔。」他不动声色地说。
 
 史蒂夫懵住了。
-
-「我说，这可不是我儿子，老爷，」他随口开腔道。
 
 ===Original===
 
@@ -5044,8 +5025,6 @@ And Mr. Bannister resumed his writing, while Steve, gathering up the wheelbarro
 「还有一件事。务必别让丁格尔再进这座宅子。」
 
 班尼斯特先生于是重新伏案写字，而史蒂夫收拢起独轮车、积木盒和垂死猪，牵起威廉的手，撤退而去。
-
----
 
 ===Original===
 
@@ -5477,8 +5456,6 @@ Hank nodded.
 「你若肯来，矿里无论出产什么，我情愿分你一半。可眼下事已至此，嗯，我琢磨着这事儿就算了吧。柯克，你有没有一丝一毫的可能，有朝一日不当你这个脑满肠肥的资本家？你那些股票，有没有哪只兴许会翻脸不认人？」
 「我看难。我虽然从没研究过股票这门学问，想必它们都是顶呱呱的金边证券。我这座小金矿虽比不得你那座，可它坚如磐石，还不附送热病和虫子。」
 
----
-
 ===Original===
 
 And now the goldmine had proved of less than rocklike solidity. The most gilt-edged of all the stocks had failed. The capitalist had become in one brief day the struggling artist.
@@ -5489,7 +5466,7 @@ Hank’s proposal seemed a good deal less fantastic now to Kirk as he prepared f
 而今，这座金矿偏偏露了馅：它那磐石般的坚实，成色不足。所有金边证券里最金边的那一只，栽了。资本家在短短一天之内，摇身变成了苦苦挣扎的艺术家。
 当柯克整装再战，向那座以黄金收购艺术的堡垒发起第二轮强攻——决定性的总攻——的时候，汉克的提议在他眼里，已经远不像从前那样异想天开了。
 
-## XII / 十二、A Climax / 高潮
+## XII A Climax / 第十二章 高潮
 
 ===Original===
 One afternoon, about two weeks later, Kirk, returning to the studio from an unprofitable raid into the region of the dealers, found on the table a card bearing the name of Mrs. Robert Wilbur. This had been crossed out, and beneath it, in a straggly hand, the name Miss Wilbur had been written.
@@ -5505,9 +5482,10 @@ Ruth looked at the card.
 “Sybil Wilbur? I wonder what she wants.”
 
 ===Chinese===
-大约两个星期后的一天下午，柯克（Kirk）到画商们的地盘扫荡了一圈，一无所获，回到画室，发现桌上搁着一张名片，上面印着「罗伯特·威尔伯夫人（Mrs. Robert Wilbur）」的名号。这个名号被划掉了，底下用一手歪歪扭扭的字写着「威尔伯小姐」。
 
-两位隐士的洞府里竟然出现了访客，此等奇观实在罕见，以致他等候露丝（Ruth）回来时，比平日惯常的不耐烦又多添了几分。她准能道出这位访客的来历。就这一点盘问乔治·佩尼卡特（George Pennicut），他却提供不出任何有价值的情况。据乔治说，那是位十分标致的年轻小姐，做派嘛，你不妨称之为活泼。她发现家里没人，似乎很失望。没有，她什么口信也没留。
+大约两个星期后的一天下午，柯克到画商们的地盘扫荡了一圈，一无所获，回到画室，发现桌上搁着一张名片，上面印着「罗伯特·威尔伯夫人（Mrs. Robert Wilbur）」的名号。这个名号被划掉了，底下用一手歪歪扭扭的字写着「威尔伯小姐」。
+
+两位隐士的洞府里竟然出现了访客，此等奇观实在罕见，以致他等候露丝回来时，比平日惯常的不耐烦又多添了几分。她准能道出这位访客的来历。就这一点盘问乔治·佩尼卡特，他却提供不出任何有价值的情况。据乔治说，那是位十分标致的年轻小姐，做派嘛，你不妨称之为活泼。她发现家里没人，似乎很失望。没有，她什么口信也没留。
 
 过了片刻，露丝来了，柯克手里捏着那张名片迎上去。
 
@@ -5557,9 +5535,10 @@ Ruth went to the telephone. After a short conversation she turned to Kirk with s
 Kirk did not answer. His experiences of late had developed in him an unwonted mistrust of his powers. To this was added the knowledge that, except for an impressionist study of Ruth for private exhibition only, he had never attempted a portrait. To be called upon suddenly like this to show his powers gave him much the same feeling which he had experienced when called upon as a child to recite poetry before an audience. It was a species of stage fright.
 
 ===Chinese===
-「她跟贝利（Bailey）订婚啦！刚订下的！订婚头一件事，就是死活逼着他答应让她来找你画像，」露丝乐得直冒泡。「这张画算是送给贝利的生日礼物，而钱嘛，还得贝利自己掏。这可真是十足西比尔的做派。」
 
-「但愿这幅画像也能『快快订成』。她这可是在碰运气。」
+「她跟贝利订婚啦！刚订下的！订婚头一件事，就是死活逼着他答应让她来找你画像，」露丝乐得直冒泡。「这张画算是送给贝利的生日礼物，而钱嘛，还得贝利自己掏。这可真是十足西比尔的做派。」
+
+「但愿这幅画像也能像她本人。她这可是在冒大险呢。」
 
 「我觉得她这人心眼儿好极了。真正的朋友。」
 
@@ -5635,9 +5614,10 @@ Ruth felt the same. She was fond of Sybil, but she could not see her as the fore
 “I suppose she swept him off his feet,” she said. “It just shows that you never really get to know a person even if you’re their sister. Bailey must have all sorts of hidden sides to his character which I never noticed﻿—unless *she* has. But I don’t think there is much of that about Sybil. She’s just a child. But she’s very amusing, isn’t she? She enjoys life so furiously.”
 
 ===Chinese===
+
 「是吗？」柯克说。「那这就不知是更糟还是更好了。让我好好想想！」
 
-第二天中午，西比尔·威尔伯翩然飞进画室——一个小小的、片刻不得安宁的生灵，像蜂鸟似的在画室里飞来窜去。她浑身翻涌着生之欢乐的气泡。她看见样样东西都要发出一两声欢喜的尖叫。她搂抱露丝，朝柯克咧嘴直笑，对威廉·班尼斯特（William Bannister）喜欢得五体投地，认为这画室可爱得言语无法形容，非要人领着里里外外看个遍不可，嘴上一刻不停地说话。
+第二天中午，西比尔·威尔伯翩然飞进画室——一个小小的、片刻不得安宁的生灵，像蜂鸟似的在画室里飞来窜去。她浑身翻涌着生之欢乐的气泡。她看见样样东西都要发出一两声欢喜的尖叫。她搂抱露丝，朝柯克咧嘴直笑，对威廉·班尼斯特喜欢得五体投地，认为这画室可爱得言语无法形容，非要人领着里里外外看个遍不可，嘴上一刻不停地说话。
 
 挨到下午两点来钟，她才真正坐定开画，饶是坐着，她也绝非雕像。一个小念头钻进那颗小脑袋，她便倏地转过身去讲给露丝听，害得柯克苦熬十分钟才调摆妥帖的姿势，一秒钟里毁了个干净。
 
@@ -5787,15 +5767,14 @@ He had thought himself a fine, romantic fellow. He was a waster and a loafer who
 Suddenly through the chaos of his reflections there shone out clearly one coherent thought, the recollection of what Hank Jardine had offered to him. “If ever you are in a real tight corner﻿—”
 
 ===Chinese===
+
 起初他的头脑转得缓慢。随后，随着脑子清明起来，他的思路越转越快，直到那些念头如火舌般腾跃奔窜，灼得他遍体生疼。
 
 句句属实。伤人正在于此。贝利甩向他的每一个字，都公道得严丝合缝。
 
 他一向自命为高尚而浪漫的人物。实际上，他是个冒充艺术家的废物加懒汉。他把自己曾有过的那点才华白白糟蹋了。他对露丝的行为可耻透顶——一路逃避责任，闲散混世。如今他总算认清了，只是为时已晚。
 
-蓦然间，纷乱思绪的混沌深处亮出一个明晰的念头——他记起了汉克·贾丁（Hank Jardine）当初向他提过的提议。「哪天你真被逼进了死角落——」
-
----
+蓦然间，纷乱思绪的混沌深处亮出一个明晰的念头——他记起了汉克·贾丁当初向他提过的提议。「哪天你真被逼进了死角落——」
 
 ===Original===
 His brain cleared. He sat down calmly to wait for Ruth. His mind was made up. Hank’s offer was the way out, the only way out, and he must take it.
@@ -5925,7 +5904,6 @@ For a moment he thought that Ruth had not come to meet him. Then his heart leape
 他沿着甲板踱回来，城市的雉堞又一次撞进他的眼帘。可这一回，它们显得没那么狰狞了。
 *圣巴巴拉号*以归航船只的从容，滑进了泊位。跳板搭了出来。柯克走上岸。
 有一瞬，他以为露丝没有来接他。随即他的心狂跳起来。他看见她了。
----
 
 ===Original===
 
@@ -6300,10 +6278,10 @@ Mrs. Porter checked Ruth as she was about to speak.
 
 ===Chinese===
 
+「当然不会。」
 露丝正要开口，被波特夫人拦住了。
 「为了威廉，我们理当谨慎。」她解释道，「我们费了这么大力气，才把细菌挡在他身外；问一问这些，本是情理中事。」
 「来吧，亲爱的，」露丝说，「我领你看看这房子。别把洛拉姑妈放在心上，」她悄声说，「她是一片好意，而且她待比尔当真没得挑。」
-柯克跟了上去。他又觉出一阵寒意。他对波特夫人旧日的戒心复活了。倘若他们方才那短短一晤可作凭据，那么她对露丝昔日的支配之势，似乎已经全然收复。他隐隐觉得不安，好比一个走在火药库里的人。
 
 ===Original===
 
@@ -6316,12 +6294,12 @@ Ruth smiled at him over her shoulder.
 
 ===Chinese===
 
+柯克跟了上去。他又觉出一阵寒意。他对波特夫人旧日的戒心复活了。倘若他们方才那短短一晤可作凭据，那么她对露丝昔日的支配之势，似乎已经全然收复。他隐隐觉得不安，好比一个走在火药库里的人。
 「洛拉姑妈如今就住在这儿。」上楼的时候，露丝不经意地提了一句。
 柯克吓了一跳。
 「你说真的？这儿就是她的家？」
 露丝回头朝他一笑。
 「她不会来搅扰你的。」她说，「咱们这么大的宅子，还怕容不下我们三个不成？再说，她一心一意扑在比尔身上。她整天照看他；当然啦，如今我自己陪他的工夫就不那么多了。一个人身上总有数不清的应酬。有洛拉姑妈坐镇宅中，我觉得比尔再安全不过。」
-她在二楼的一扇门前停了步。
 
 ===Original===
 
@@ -6333,11 +6311,11 @@ Something impelled Kirk to speak.
 
 ===Chinese===
 
+她在二楼的一扇门前停了步。
 「这是比尔的育儿室。他这会儿出去了。天气好的时候，玛米每天上午带他坐车兜风。」
 有一种什么力量促使柯克开了口。
 「如今上午你不带他出去走走啦？」他问，「他从前顶喜欢这个。」
 「傻话！当然带，腾得出工夫就带。多半是坐车兜风。洛拉姑妈不大赞成他在城里多走路。你知道，他太容易沾染上什么病了。」
-她推开了门。
 
 ===Original===
 
@@ -6937,6 +6915,8 @@ As he was nervous and had been silent so long that his vocal cords had gone off 
 
 ===Chinese===
 
+正是「第二个条件未必紧跟着第一个条件成立」这个令人不安的念头，叫史蒂夫在过去两年里迟迟不敢迈出这一步。与诗中那位英雄不同，他太害怕自己的命运，不敢孤注一掷，赢个痛快或输个精光。
+
 不多时，沉默开始压得史蒂夫喘不过气来。玛米有针线活儿，那显然足以代替谈话；史蒂夫却无事可做，渐渐坐立不安起来。每逢这种场合，他总把自己的窝囊鄙夷个够；此刻他又鄙夷起自己来。他决心豁出去大干一场。
 
 「玛米！」他说。
@@ -6944,8 +6924,6 @@ As he was nervous and had been silent so long that his vocal cords had gone off 
 他本来紧张，又沉默了这么久，声带误以为当天的活儿已经干完、早就下班了，因此这一个词冲出他的喉咙，像一记喑哑的枪响。玛米吓了一跳，睡得正香的「白人希望」也动了动，咕哝出声。
 
 「嘘——！」玛米嗤声道。
-
-史蒂夫整个人泄了气，只觉得今晚时运不济；玛米则焦急地俯身到童床边。不过睡着的孩子没有醒。他咯了一声，叹了口气，又续上了被打断的觉。玛米回到座位上。
 
 ===Original===
 
@@ -6961,6 +6939,8 @@ Silence fell once more on the nursery.
 
 ===Chinese===
 
+史蒂夫整个人泄了气，只觉得今晚时运不济；玛米则焦急地俯身到童床边。不过睡着的孩子没有醒。他咯了一声，叹了口气，又续上了被打断的觉。玛米回到座位上。
+
 「嗯？」她说，仿佛什么都没有发生过，仿佛史蒂夫的话与她的回答之间不曾有过任何间隔。
 
 史蒂夫可比不得她这份镇定。他说话时本是绷紧了弦的，这一打岔就把他搅散了。他懊恼地寻思，倘若方才容他一口气说下去，本可以讲出些要紧话来；如今他已经忘了自己想说什么了。
@@ -6968,8 +6948,6 @@ Silence fell once more on the nursery.
 「噢，没什么，」他答道。
 
 沉默再度笼罩了育儿室。
-
-史蒂夫正攒着劲儿准备再发起一轮进攻，楼梯上忽然传来人声。一个声音只是低低的咕哝，另一个却尖利而错不了，正是洛拉·德莱恩·波特那斩钉截铁的音调。这声音让史蒂夫和玛米同时跳了起来。
 
 ===Original===
 
@@ -6985,6 +6963,8 @@ For a brief instant Mamie faced a future in which she was driven from Bill’s p
 
 ===Chinese===
 
+史蒂夫正攒着劲儿准备再发起一轮进攻，楼梯上忽然传来人声。一个声音只是低低的咕哝，另一个却尖利而错不了，正是洛拉·德莱恩·波特那斩钉截铁的音调。这声音让史蒂夫和玛米同时跳了起来。
+
 「怕什么？」史蒂夫壮着胆子说，回应玛米眼中的惊惶。「这又不是她的房子，我待在这儿是完全正当的。」
 
 「你不了解她。我要倒霉的。」
@@ -6992,8 +6972,6 @@ For a brief instant Mamie faced a future in which she was driven from Bill’s p
 玛米吓得脸色发白。她深知她那位洛拉·德莱恩·波特的为人，也深知史蒂夫若是被发现在这儿会有什么下场。用凯格斯的话说，那是够砸她饭碗的事儿。
 
 有一小会儿，玛米眼前浮现出这样的未来：她被从比尔身边赶走，逐入外头的黑暗里，遭辞退，并被吩咐永不再来。下场就会是这样。深更半夜坐在神圣的育儿室里陪史蒂夫说话是一桩罪过，这一点她始终心里有数。可是这么久之后能再见到史蒂夫，她心里是高兴的——史蒂夫若是知道她有多高兴，肯定早就鼓起勇气，说出他那许多回都没能说出的话了——况且她知道波特夫人出去了，便觉得为他担这份风险是值得的。如今，被发现就在眼前，恐慌攫住了她。
-
-说话声已经很近了。来人的去处毫无疑问。他们正缓步而来，方向直指育儿室。
 
 ===Original===
 
@@ -7007,13 +6985,14 @@ And then his eye caught the waterproof sheet of the shower-bath. Behind that the
 
 ===Chinese===
 
+说话声已经很近了。来人的去处毫无疑问。他们正缓步而来，方向直指育儿室。
+
 史蒂夫没有完全掌握这座神圣公寓的新章程新规条，摸不透玛米的心思。他不知道，按照波特夫人的法典，在睡眠时间放一名访客进来是一级重罪，可判处即刻革职。但玛米的脸色和她那句「要倒霉的」足以告诉他形势危急，于是他凭着落网之兽的本能，环顾四周找掩护。
 
 可是「白人希望」的育儿室在设计上并未考虑为本不该在此的魁梧绅士提供掩护。就切实可用的藏身之处而言，它空得像张台球桌。
 
 这时他的眼睛瞄上了淋浴喷浴的防水帘。那后头刚好有块地方能藏人。
 
-他朝玛米简短地点了个头，算是鼓励，随即朝防水帘扑了过去。他刚隐没，门就开了。
 ===Original===
 
 With a brief nod of encouragement to Mamie, he leaped at it. The door opened as he disappeared.
@@ -7026,13 +7005,13 @@ Mrs. Porter was obviously pleased with this approval. Her companion was a woman
 
 ===Chinese===
 
+他朝玛米简短地点了个头，算是鼓励，随即朝防水帘扑了过去。他刚隐没，门就开了。
+
 波特夫人关于访客的规矩，对玛米而言固然严苛，可一旦放松规矩的人是她本人，这些规矩也并非不可通融。她此刻身边正带着一位访客——一位瘦长、面容严厉的女士，尖鼻子上架着一副眼镜；这位女士把白瓷砖、温度计、童床和铜旋钮一览无余地扫进单独一瞥里，评道：「妙极！」
 
 波特夫人显然对这份嘉许颇为得意。她的同伴是位女医生，在卫生学的先进使徒们中间享有盛名；得她一赞，那可是真格的赞赏。她带着一副按捺着得意的神气走进房来。
 
 「这些瓷砖每天用消毒溶液彻彻底底清洗两遍。」
-
-「正是，」戴眼镜的女士说。
 
 ===Original===
 
@@ -7048,6 +7027,8 @@ Mrs. Porter was obviously pleased with this approval. Her companion was a woman
 
 ===Chinese===
 
+「正是，」戴眼镜的女士说。
+
 「您注意到这温度计了。」
 
 「正是如此。」
@@ -7055,8 +7036,6 @@ Mrs. Porter was obviously pleased with this approval. Her companion was a woman
 「您看到的墙上那些旋钮各有用途。」
 
 「不错。」
-
-两人以极其郑重的神气考察那些旋钮，波特夫人挺身而立、志得意满，另一位则俯身上前，从眼镜后面细细端详。玛米趁她们背对着自己，扭头朝防水帘匆匆投去一瞥。那确是一面妙极的屏风；丝毫瞧不见史蒂夫的影子；可她仍旧抖个不停。
 
 ===Original===
 
@@ -7070,13 +7049,13 @@ And, extending a firm finger, she gave the knob a forceful push.
 
 ===Chinese===
 
+两人以极其郑重的神气考察那些旋钮，波特夫人挺身而立、志得意满，另一位则俯身上前，从眼镜后面细细端详。玛米趁她们背对着自己，扭头朝防水帘匆匆投去一瞥。那确是一面妙极的屏风；丝毫瞧不见史蒂夫的影子；可她仍旧抖个不停。
+
 「这个，」波特夫人说，「管暖气。这个、这个、还有这个是通风用的。」
 
 「正是，正是，正是，」医生说。「那么这个，自然是管淋浴喷浴的了？我明白了！」
 
 说着，她伸出坚决的一根手指，用力按下了那只旋钮。
-
-波特夫人点了点头。
 
 ===Original===
 
@@ -7090,13 +7069,13 @@ It is generally only on the stage that a little child comes to the rescue of adu
 
 ===Chinese===
 
+波特夫人点了点头。
+
 「那是冷水喷淋，」她说。「这个是热水。这套装置非常精巧，是马尔科姆森的专利之一。浴缸侧面有个调节器，保姆可以借此调到恰恰正确的温度。我把两个都拧开，然后——」
 
 就在波特夫人的手朝那只旋钮伸过去的时候，恐惧施加给玛米的麻痹松开了它的钳制。冷水泼洒在藏着的史蒂夫身上时，她在一旁一动不动地站着。她的心为他疼过，可她没有动。但现在，眼看着他要在她面前被活活煮熟，她行动了。
 
 小孩子在危急关头出来搭救大人的事，通常只发生在舞台上；可威廉·班尼斯特获得了在舞台之下这么做的机会。碰巧波特夫人进门的当口，玛米正站在他童床近旁，此后一直没有挪动。结果就是，他就在她伸手可及的范围之内；绝望在此时此地给了她一道灵光，就在波特夫人的手指触到旋钮的一瞬，她疾速前倾，朝枕头上那颗圆脑袋猛地一推。
-
-威廉·班尼斯特哼了一声坐起来，揉揉眼睛，一见是生人，便放声大哭。
 
 ===Original===
 
@@ -7110,13 +7089,13 @@ It was so obvious to Mrs. Porter and her companion, both from the evidence of t
 
 ===Chinese===
 
+威廉·班尼斯特哼了一声坐起来，揉揉眼睛，一见是生人，便放声大哭。
+
 在波特夫人和她的同伴看来——既有各自内疚的良心作证，又有玛米脸上恭谨责备的神色为凭——分明是她们说话的声音惊扰了孩子，这一点再明显不过，于是她们从一开始便溃不成军。
 
 「哎呀，天哪！他醒了，」女医生说。
 
 「恐怕我们没把嗓门压低，」波特夫人补充道。「可威廉平时睡得那么沉。也许我们最好——」
-
-「正是，」医生说。
 
 ===Original===
 
@@ -7137,7 +7116,6 @@ The door closed behind them.
 「不错。」
 
 门在她们身后关上了。
----
 
 ===Original===
 
@@ -7360,7 +7338,6 @@ When he spoke again it was on the subject of street-paving defects in New York C
 露丝咬紧了牙关。她觉得自己像挨了一记闷拳。
 等他再开口时，谈的已是纽约市街道铺装的种种缺陷。
 
----
 ===Original===
 
 It was true, as Ruth had said, that they did not dine with the Baileys every night, but that seemed to Kirk, as the days went on, the one and only bright spot in the new state of affairs. He could not bring himself to treat life with a philosophical resignation. His was not open revolt. He was outwardly docile, but inwardly he rebelled furiously.
@@ -7678,8 +7655,6 @@ He had recovered it now and climbed painfully ashore, feeling bruised and exhaus
 
 如今他已把它捞了回来，一步一步艰难地爬上了岸，只觉遍体鳞伤、精疲力竭，却心意已决。
 
----
-
 ===Original===
 
 Among the motley crowd which had made the studio a home in the days of Kirk’s bachelorhood had been an artist﻿—one might almost say an ex-artist﻿—named Robert Dwight Penway. An over-fondness for rye whisky at the Brevoort café had handicapped Robert as an active force in the world of New York art. As a practical worker he was not greatly esteemed﻿—least of all by the editors of magazines, who had paid advance cheques to him for work which, when delivered at all, was delivered too late for publication. These, once bitten, were now twice shy of Mr. Penway. They did not deny his great talents, which were, indeed, indisputable; but they were fixed in their determination not to make use of them.
@@ -7744,8 +7719,6 @@ Kirk nodded. The criticism was just. It erred, if at all, on the side of mildnes
 
 「比那还早。」佩尼韦先生修正道。
 
----
-
 ===Original===
 
 So Kirk settled down to a routine of hard work; and, so doing, drove another blow at the wedge which was separating his life from Ruth’s. There were days now when they did not meet at all, and others when they saw each other for a few short moments in which neither seemed to have much to say.
@@ -7797,8 +7770,6 @@ Kirk was far too grateful to resent the slightly unflattering note a more spirit
 「瞧，我不就把*你*调教得画出了些像样的东西吗，我的小伙子。」他骄傲地说。「而这，」他一面伸手去够柯克替他备下的那瓶波本威士忌，一面补充道，「可算得上一桩本事了。」
 
 柯克感激还来不及，无心去计较这话里那一点不甚动听的弦外之音——换个心气高些的人，是会听出来的。
-
----
 
 ===Original===
 
@@ -9282,13 +9253,12 @@ Apart from this he had few worries, certainly none serious enough to keep him aw
 
 He was sleeping now, his head on his right arm, a sterilized Teddy-bear clutched firmly in his other hand, with the concentration of one engaged upon a feat at which he is an expert.
 ===Chinese===
+
 他一向为那盏夜灯感到庆幸。细菌恨光，偏爱在天黑得伸手不见五指、黑暗像条毯子似的压下来时，才去干它的歹徒勾当。偶尔他心里也会掠过一丝忧惧，怕夜灯熄了；可它从来不熄——那是爱迪生先生电气杰作中的上品，还端端正正罩着一层黑纱。
 
 除此以外，他几乎没什么心事，更没有一件重得能叫他睡不着觉。
 
 他此刻正睡着，头枕在右臂上，另一只手里牢牢攥着一只消过毒的泰迪熊，那股专注劲儿，活像一位正在施展拿手绝活的行家。
-
----
 
 ===Original===
 The door opened slowly. A head insinuated itself into the room, furtively, as if uncertain of its welcome. The door continued to open and Steve slipped in.
@@ -9735,13 +9705,12 @@ William Bannister chuckled delightedly.
 
 “Well, see how quiet you can make it. You don’t want even to breathe more than you can help.”
 ===Chinese===
+
 「现在听着。咱们得像小老鼠一样悄没声儿地溜出这地方。要是让他们听见了、跑出来问咱们在干什么，那场惊喜可就砸了。明白吗？」
 
 「明白。」
 
 「好，瞧瞧你能走得多么轻。连喘气都别多喘一口，能省则省。」
-
----
 
 ===Original===
 They left the room and crept down the dark stairs. In the hall Steve lit a match and switched on the electric light. He unbolted the door and peered out into the avenue. Close by, under the trees, stood an automobile, its headlights staring into the night.
@@ -10017,8 +9986,6 @@ Mr. Penway was gazing at them with affectionate interest from the doorway. Kirk
 「你慢慢来，」佩尼韦先生和颜悦色地说，「坐汽车去？」
 「是的。」
 「眼下这天气，正宜于坐汽车出游。」佩尼韦先生品评道。
-
----
 
 ===Original===
 
@@ -10764,8 +10731,6 @@ How simple everything was now! She could go to Kirk and, as she had said to Sybi
 露丝独自留在游廊上，思绪淌进一条惬意的河道。她此刻的心境里有点什么，连她自己都觉着好笑。她不知道世上可曾有人这样接过破产的凶信。可在她，这份心境又仿佛是唯一可能的。
 如今一切多么简单！她可以回到柯克身边，像她对西比尔说的那样，从头再来。横亘在两人之间的黄金壁垒消失了。一天的工夫，便把这一整年的愁苦抹了个干净。他们又回到了出发的地方，还添上那十二个月攒下的全部阅历，好扶着他们的小船，在新航程上绕开礁石。
 
----
-
 ===Original===
 
 She was roused from her dream by the sound of an automobile drawing up at the door. A voice that she recognised called her name. She went quickly down the steps.
@@ -10841,8 +10806,6 @@ Having assured himself that all was well, Steve made up a similar nest for himse
 那张他最终验收合格的睡榻，若是让洛拉·德莱恩·波特看了，准保叫她头发根根倒竖，史蒂夫却心满意足。他下楼去，抱着威廉·班尼斯特回来，小心地把他放上去，掖好被角。「白人希望」继续酣睡。
 
 确认一切妥当之后，史蒂夫照式照样给自己也铺了一个窝，脱掉上衣和鞋，钻进毯子底下。五分钟后，一阵有节奏的鼾声宣告：大自然战胜了康涅狄格做工最糟糕的床铺之一的全部不适。
-
----
 
 ===Original===
 
@@ -11417,7 +11380,7 @@ She picked him up gently and carried him out.
 「论睡觉他也是位冠军。」史蒂夫说。「今儿早上还是我把他从被窝里薅出来的呢。唔，我看这也是他挣来的。他这一天够忙的。」
 「后来又怎么样了，史蒂夫？」
 「嘿，打那以后就没什么可说的了。怀廷那可怜的呆子，就是看不清形势。『赌十美元我家娃赢，』他嚷嚷。『他已经把他打蔫了。』『跟你赌，』我喊道；就在这节骨眼上，那好斗的娃眼看大势已去，就使出犯规的老一套，跟他爹当年打汤米·金那回一模一样。我琢磨这是胎里带的。他伸手就照可怜的比尔腮帮子上抓了一把。」
-「这就够我受的了。我一个箭步跳进去。『完事了，』我说。『我家娃凭对方犯规获胜。』『犯规，没影儿的事，』怀廷说。『那是失手。你输了，是因为你插手了打架，就跟科贝特（Corbett）打沙基（Sharkey）那回康尼·麦克维（Connie McVey）插手是一路货。搬出这种老古董，你以为就能蒙混过关？』我犯不着跟他费口舌。『哦，』我说，『是这么回事？我说，你回头瞅一眼你家那位。你要是不赶紧拦住，他都要跑到得克萨斯（Texas）了。』
+「这就够我受的了。我一个箭步跳进去。『完事了，』我说。『我家娃凭对方犯规获胜。』『犯规，没影儿的事，』怀廷说。『那是失手。你输了，是因为你插手了打架，就跟科贝特（Corbett）打沙基（Sharkey）那回康尼·麦克维（Connie McVey）插手是一路货。搬出这种老古董，你以为就能蒙混过关？』我犯不着跟他费口舌。『哦，』我说，『是这么回事？我说，你回头瞅一眼你家那位。你要是不赶紧拦住，他都要跑到得克萨斯（Texas）了。』」
 
 ===Original===
 
@@ -11458,7 +11421,7 @@ He raised his glass.
 
 ===Chinese===
 
-「女士们、先省们，少年奇才！敬他！康涅狄格雏量级拳王！第六十一街旋风！消毒消不掉的小子！「白人希望」！」
+「女士们、先生们，少年奇才！敬他！康涅狄格雏量级拳王！第六十一街旋风！消毒消不掉的小子！「白人希望」！」
 「白人希望！」柯克应声道。
 「因——为他是个大好人——」史蒂夫唱道。
 「安静点！」波特夫人在门口喝道。史蒂夫霍地转过身，撞上她的目光，登时像被扎了一针的气球，瘪了下去。
@@ -11646,8 +11609,6 @@ He disappeared into the outer darkness after Mamie.
 「且慢！」她说。「你方才所言，在一个方面改换了此事的性质；但还有一点。照你亲口招认，你已犯下一桩极其严重的罪行，一桩刑事罪行——拐带儿童，而这孩子——」
 「这事您写封信跟我细说吧，夫人，」史蒂夫说，「我这阵子工夫实在排得满。」
 他追着玛米而去，消失在外面的黑暗之中。
-
----
 
 ===Original===
 

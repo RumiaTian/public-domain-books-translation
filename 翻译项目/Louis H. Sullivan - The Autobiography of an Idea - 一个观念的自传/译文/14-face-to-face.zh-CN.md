@@ -56,8 +56,6 @@ Indeed, until we come as pioneers, to seek out and know imagination as such, to 
 ===Chinese===
 诚然，除非我们像拓荒者一样前来，把想象力本身探寻出来、认识清楚，把它明明白白地看作一种需要加以约束的飘忽而危险的力量；除非我们以写实的明澈，观察过它种种五花八门的作为——从黑巫术一路向上，直到手、头脑与心灵的伟业——我们将始终远离人的实在，远离人天赋力量的光辉。
 
----
-
 ===Original===
 One who has made the rough pilgrimage through the jungled infirmities of philosophy, of theology, and through the wilderness of turbid dream-words uttered by the practical man who deals in cold, hard facts; one who as pioneer worked his troubled way through the undergrowth of culture with its acceptances, its preconceptions and precious finalities; one who, led on by a faith unfaltering, at last arrives at the rendezvous with Life, here testifies the natural man as sound to the core and kindly, yet innocent of himself as the seat of genius, as container of limitless creative powers of beneficence.
 
@@ -69,8 +67,6 @@ Solely on the strength of this faith was begun the story of a child-dream of pow
 
 ===Chinese===
 正是单凭着这份信念的力量，才开始了那个孩童之力之梦的故事。
-
----
 
 ===Original===
 Wherefore we may now inquire: What are these powers, and what is the reality we affirm to be man?
@@ -93,8 +89,6 @@ We may be shocked at first, retreat, and disclaim; for denial of the power of li
 
 ===Chinese===
 起初我们或许会震惊、退缩、抵赖；因为否认生命之力是我们积习已久的老习惯。我们还有别的积习，编织成种种怪诞的奇形。这些也都在我们的层层包裹之列。
-
----
 
 ===Original===
 Inasmuch as man has been affirmed herein as sound and kindly, let us examine him. Rest assured we shall find naught in him that is not truly in ourselves and was not there in latency at birth.
@@ -146,15 +140,11 @@ In reactive consequence of age-long self-repression and self-beguilement the wor
 
 作为亘古自我压抑与自我蒙骗的反激后果，人类的世界此刻正在为第三次大倒转（Third Inversion）铺路。心与头脑的世界正隐隐约约地觉出：人在其力量之中，是自由精神——是创造者。倒置的自我的长梦已近尾声。从神秘的无意识与幻想的遗产中浮出，人类的世界正在骚动。人的行迹即将成为公开的、有意识的作为。当人走向人，认出了他，便为他欢欣、与他同欢——同为力量所生——过去的美、过去的激情、过去的荣光，将汇入一种新的美、新的激情、新的荣光。
 
----
-
 ===Original===
 Never in man’s time has there been such sound warrant for an attitude of Optimism as in our own, the very present day. Yet to him who in myopic fear looks but at the troubled surface, there appears equal warrant in the fantasy of Pessimism. What a price man shall have paid for freedom! For freedom from the thrall of his parlous imagination! For freedom from the strangle hold of his own phantasmal self!
 
 ===Chinese===
 自有人的时代以来，还从不曾有过像我们自己的时代、像今日此时这样，对一种乐观主义（Optimism）的姿态有如此扎实的凭据。然而，对于那怀着近视的恐惧、只看扰攘表面的人，悲观主义（Pessimism）的幻想中似乎也有同等的凭据。人为了自由，将付出何等的代价！为了挣脱他那凶险想象力的奴役！为了挣脱他自己那幻影自我的扼杀之握！
-
----
 
 ===Original===
 He who has lived, alive, during the past fifty years has viewed an extraordinary drama. He who starting young, shall live through the coming fifty years will move within the action and scene shifting of a greater drama.
@@ -165,8 +155,6 @@ The gravitation of world thought and dream is shifting. Out of the serial collap
 在过去五十年里真正活过、生活过的人，已经看过一出非凡的戏剧。而从年轻时就启程、将活过未来五十年的人，将置身于一出更伟大的戏剧的行动与换景之中。
 
 世界思想与梦想的引力重心正在转移。从亘古封建制度（feudalism）一次次接连的崩塌之中，一种新的人观正在升起。因为人的力量，就其确凿而言，已逼近无限。它们令人目眩——其纷繁多样令人惊叹。当我们坚定不移地持守那个写实的人之概念——人是自由精神，是创造者——它们便将其内在的繁复向我们展开为一种同样惊人的团结一致；而与此同时，封建思想运作中那浩大的繁复，也正简化为一个自我蒙骗与自我恐惧的基本概念。
-
----
 
 ===Original===
 Our portrayal is not yet wholly clear. Let us go on. There lies another power in man. That power is **moral**: Its name is **choice**! Within this one word, Choice, lies the story of man’s world. It stands for the secret poise within him. It reveals as a flashlight all his imagings, his fantasies, his wilful thoughts, his deeds, from the greatest to the least, even in this gliding hour we call today. *This one word, Choice, stands for the sole and single power; it is the name of the mystery that lies behind the veil of all human appearances.* A word that dissolves the enigma of men’s deeds. A word, a light that not only illuminates all his obvious works, all the inner springs and motives of his civilizations, but a light whose rays reach within the sanctuary of the secret thought of each and all, thus revealing the man of the past and the man of today, starkly in personal status as a social factor of beneficence or woe. Need we know man’s thoughts? View his works, his deeds; they tell his choice.
@@ -180,15 +168,11 @@ Implicit in true freedom of spirit lies a proud and virile will. Such glorious p
 ===Chinese===
 在真正的精神自由之中，隐含着一种骄傲而雄健的意志。这样一种自由意志去抉择的光荣力量，把仁善的社会责任设想为显见的、受欢迎的。此刻，人挺立着，自觉为一个道德力量，全然立在亮光之中。抉择得当的意志，把他提升到社会视野的峰顶，从那里他可以预告新的、真实的处境。
 
----
-
 ===Original===
 The Free Spirit is the spirit of Joy. It delights to create in beauty. It is unafraid, it knows not fear. It declares the Earth to be its home, and the fragrance of Earth to be its inspiration. It is strong, it is mighty in beneficence. It views its powers with emotions of adventure. Humility it knows not. It dreams a civilization like unto itself. It would create such a world for mankind. It has the strength. It sees the strength of the fertile earth, the strength of the mountains, the valleys, the far spreading plains, the vast seas, the rivers and the rivulets, the great sky as a wondrous dome, the sun in its rising, its zenith, and its setting, and the night. It glories in these powers of earth and sky as in its own. It affirms itself integral with them all. It sees Life at work everywhere—Life, the mysterious, the companionable, the ineffable, the immensest and gentlest of powers, clothing the earth in a pattern of radiant sublimity, of tenderness, of fairy delicacy—ceaselessly at work. Thus the free spirit feels itself to be likewise clothed as with a flowing shoulder-garment, symbol of power akin to the fluent mystery and fecundity of Life. Thus it moves in the open with vision clear. Thus is man the wonder-worker bound up in friendship with the wonder-worker—Life.
 
 ===Chinese===
 自由精神（Free Spirit）是欢乐的精神。它乐于在美之中创造。它无所畏惧，它不知恐惧为何物。它宣告大地（Earth）是它的家，大地的芬芳是它的灵感。它强壮，它在仁善中浩大有力。它怀着冒险的激情看待自己的种种力量。谦卑，它一无所知。它梦想一个与它自身相像的文明。它要为人类创造这样一个世界。它有这份力量。它看见丰饶大地的力量，群山的力量，山谷的力量，漫远铺展的平原的力量，浩瀚海洋的力量，江河与小溪（rivulet）的力量，伟大的天空如一座奇妙的穹顶，太阳的升起、中天与沉落，还有夜晚。它以这些天地之力为荣，如以其自身之力为荣。它确证自己与它们全体浑然一体。它看见生命在处处劳作——生命，那神秘的、可亲的、不可言说的力量，诸力之中最浩大者也最温柔者，为大地披上一袭绚丽崇高、温情脉脉、仙灵精致的织纹——无休无止地劳作着。于是，自由精神觉得自己也同样披上了一袭流动的肩衣，那是力量的象征，与生命那流变的神秘和丰饶同源相似。于是它视野澄澈，在旷朗之中行动。于是，人这奇迹工人，与那奇迹工人——生命——结成了友谊。
-
----
 
 ===Original===
 Now the real man begins to shape within our vision. Consider his primary powers: He, the *worker*, the *inquirer*, the *chooser*. Add to these the wealth of his emotions—also powers. Think how manifold they are, how colorful; how with them he may dramatize his works, his thoughts, his choosings; how he may beautify his choice. Think of his power to *receive*; to receive through the channels of his senses, to receive through his mystic power of sympathy which brings understanding to illumine Knowledge. Think of what eyesight means as a power, the sense of touch, the power to hear, to listen; and the power of contemplation. Add these to his cumulating interblending power; then think again of his enlarging power to act. Deep down within him lies that power we call Imagination, the power instantly or slowly to picture forth, the power to act in advance of action; the power that knows no limitations, no boundaries, that renders vivid both giving and receiving; the inscrutable dynamic power that energizes all other powers. Think of man as Imagination! Then think of him as Will! Now enrich the story of his prior-mentioned powers with the flow of imagination and the steadiness of will. Think anew of his power to act; of the quantity and quality of this power.
@@ -234,8 +218,6 @@ It is the richness of the soul-life of the multitudes that inspires and at times
 
 正是民众灵魂生活的丰厚，激励着观察者，有时也令他骇然。因为民众是由一个个人密密聚合而成——一道浩瀚不息的个人之流，每一个都是做梦者，每一个都潜藏着力量，这群体无声地穿越时间移动——在它绵延不绝的更新之中缓缓变化。
 
----
-
 ===Original===
 Thus though Man now appears before us in glamor as a maze of powers, we have not yet made his image clear in full, and in diversity.
 
@@ -255,8 +237,6 @@ Now see unfold the power of the *only one* in multiple, and the *One* become a v
 *此刻，民主远景（Democratic Vista）向我们敞开！*
 
 现在看吧，*唯一者*的力量成倍地展开，而那*一*（One）化作一个独特力量的浩大复合体，受其自由精神与其仁善之力的感发——它的作品如今坚实奠立在勇气的完全涌现之上——恐惧的消散！
-
----
 
 ===Original===
 Alas, the world has never known a sound social fabric, a fabric sound and clean to the core and kindly. For it has ever turned its back on Man. Through time immemorial it has, in overt and secret fear of self, been impotent to recognize the only one, the unique. Hence wars and more wars, pestilence, famine and desolation; the rise and crumbling of immense fabrics.
@@ -298,8 +278,6 @@ Toward this new truth, this inversion, the world of mankind slowly turning, vagu
 ===Chinese===
 朝着这个新的真理，这新的倒转，人类的世界缓缓转身，意识蒙眬，竭力要言说那对它的话语而言还太深、太远、太新的东西。但对它的渴慕而言，它并不太深、不太远、也不太新。
 
----
-
 ===Original===
 Thus in portrayal stands *Man the Reality*: Container of self-powers: A moving center of radiant energy: Awaiting his time to create anew in his proper image.
 
@@ -322,21 +300,17 @@ What shall *our* dream be?
 
 *我们*的梦，又该是什么？
 
----
-
 ===Original===
 Our dream shall be of a civilization founded upon ideas thrillingly sane, a civilization, a social fabric squarely resting on man’s quality of virtue as a human being; created by man, the real, in the image of his fruitful powers of beneficence; created in the likeness of his aspirant emotions, in response to the power and glory of his true imagination, the power of his intelligence, his ability to inquire, to do, to make new situations befitting his needs. A civilization that shall reflect man sound to the core and kindly in the exercise of his will to choose aright. A civilization that shall be the living voice, the spring song, the saga of the power of his Ego to banish fear and fate, and in the courage of adventure and of mastership to shape his destiny.
 
 ===Chinese===
-我们的梦，将是一个奠立在令人心颤地健全的观念之上的文明；一个文明，一个方方正正安放在人之为人 的德性品质之上的社会织体；由真实的人创造，依照他那丰饶多产的仁善之力的形象；依照他那些渴慕向上的情感的模样创造，回应他真想象力的力量与荣光，回应他智性的力量，回应他探究、实干、创造合乎自身所需之新处境的能力。一个映照出核心健全而仁善之人的文明，在他抉择得当的意志的行使之中。一个将成为活的声音、春之歌的文明，将成为他的自我之力——驱逐恐惧与命运之力——的萨迦（saga），并凭着冒险的勇气与主掌的勇气，塑造他的命运。
+我们的梦，将是一个奠立在令人心颤地健全的观念之上的文明；一个文明，一个方方正正安放在人之为人的德性品质之上的社会织体；由真实的人创造，依照他那丰饶多产的仁善之力的形象；依照他那些渴慕向上的情感的模样创造，回应他真想象力的力量与荣光，回应他智性的力量，回应他探究、实干、创造合乎自身所需之新处境的能力。一个映照出核心健全而仁善之人的文明，在他抉择得当的意志的行使之中。一个将成为活的声音、春之歌的文明，将成为他的自我之力——驱逐恐惧与命运之力——的萨迦（saga），并凭着冒险的勇气与主掌的勇气，塑造他的命运。
 
 ===Original===
 Such dream is the vigorous daylight dream of man’s abounding power, that he may establish in beauty and in joy, on the earth, a dwelling place devoid of fear. That in the so doing he shall establish an anchorage within his universe, in courage, in the mighty spirit of adventure, of masterful craftsmanship, as he rises to the heights of the new art of all arts—the art of upbuilding for the race a new, a stable home.
 
 ===Chinese===
 这样的梦，是人那丰沛力量的朝气蓬勃的白日之梦：他可以在美之中、在欢乐之中，在大地之上，建立一个没有恐惧的居所。而在这样做的过程中，他将在自己的宇宙中确立一处锚地（anchorage）——以勇气，以冒险的雄伟精神，以精湛的匠艺——当他升上众艺之艺的那门新艺术的高处：为种族建起一个崭新的、安稳家园的艺术。
-
----
 
 ===Original===
 Plainly the outworking of so sublime a conception as that of rearing the fabric of a worthwhile civilization upon the basic truth of man’s reality as a sure foundation, implies the inversion of a host of fixed ideas “consecrated by the wisdom of the ages.” The time has come to place the wisdom of the ages in the balance of inquiry; to ascertain, when weighed, wherein it may be found wanting in the human sense. One sure test is sanity, for to be unkind is to be dangerously unbalanced.
@@ -359,8 +333,6 @@ Glancing at our modern civilization we find on the surface crust essentially the
 
 ===Chinese===
 瞥一眼我们的现代文明，我们会发现表层地壳上起作用的，基本上还是贯穿过去的同一个观念。然而，倘若我们在表面之下探查，便辨认出民众的一种新力量正在处处运作。那是一个变动中的梦、一次变动中的抉择的力量；是生命把人的自由精神向上推向开阔——那精神在「历代祝圣的智慧」及其愚行的死重之下，自行压抑了如此之久。
-
----
 
 ===Original===
 The fabricating of a virile, a proud and kindly civilization, rich in its faith in man, is surely to constitute the absorbing interest of the coming generations. It will begin to take on its functional form out of the resolve of choice, and the liberation of those instincts within us which are akin to the dreams of childhood, and which, continuing on through the children and the children of the children, shall be a guide evermore. For who shall say the child is not the unsullied wellspring of power!
@@ -396,21 +368,17 @@ And let it be well understood that such creative energy cannot arise from a welt
 ===Chinese===
 *民主远景，就这样开阔起来！*
 
----
-
 ===Original===
 The historic Feudal thought sought and found its form in a series of civilizations resting upon a denial of man by the multitudes themselves, who sought cohesion in mutual fear of life, and out of the culture of fear they created their tyrants. Their unsafe anchorage lay in the idea of force, in its convincing outward show of domination, splendor and glory.
 
 ===Chinese===
-历史上的封建思想，在一系列文明中寻找并找到了它的形式；这些文明奠基于民众自身对人的否认——民众在对生命的相互恐惧中求取凝聚，又从恐惧的文化里造出了他们的暴君。他们那不安全的锚地，在于力量的观念，在于力量那令人信服的外表排场：统治、辉赫与荣光。
+历史上的封建思想，在一系列文明中寻找并找到了它的形式；这些文明奠基于民众自身对人的否认——民众在对生命的相互恐惧中求取凝聚，又从恐惧的文化里造出了他们的暴君。他们那不安全的锚地，在于强力的观念，在于强力那令人信服的外表排场：统治、辉赫与荣光。
 
 ===Original===
 In terror of the unknown, in appeal for mediation, the multitudes passed their immense unconscious power to those they raised aloft—gods or men, and as value received they created and accepted the status of servitude. Those thus raised aloft became enormously parasitic, capping and sapping the strength of the multitudes. As the latter grew in self-sacrifice and poverty, they became luxurious in that they gave their all in the name of glory that their children, the great, might flourish. They staggered beneath the weight of the mighty they upheld aloft and who came to know them not—other than as beasts to toil or fight. Thus has the feudal super-power ever undermined its own foundation, ever, in recurring cycle, collapsing and renewing—renewing and collapsing. Times, places, names, local colors, mechanisms, countenances, change. The idea, the thought, the fear, persists through the ages.
 
 ===Chinese===
 出于对未知的恐惧，出于祈求调停，民众把他们浩大的无意识力量移交给他们高高捧起的那些存在——诸神或众人；而作为收到的回报，他们创造并接受了奴仆的身份。那些被高高捧起的存在变得寄生成性，高踞其上、吮吸着民众的气力。民众愈是自我牺牲、愈是贫乏，那些存在便愈是奢靡——因为民众以荣光之名献出自己的一切，好让他们的孩子——那些大人物——得以昌盛。他们被自己高举在上的强者压得踉跄，而那些强者渐渐不再认识他们——只把他们当作劳作或打仗的牲口。就这样，封建强权从来都在掏空自己的根基，永远在一轮轮循环里崩塌又重建——重建又崩塌。时代、地点、名字、地方色彩、机制、面孔，都在变。观念、思想、恐惧，却亘古长存。
-
----
 
 ===Original===
 For us the chief impress of the self-revealing story of mankind lies in the perception that all sanctioning power comes from below. From the vast human plenum we have called the multitudes, it arises gently, massively, step by step, stage by stage, height upon height; all of which but signifies the peoples’ dreams of glory taking shape vicariously in their times and places. The spectacular and imposing groups and summits of the feudal superstructure have no other base, no other sanction. Like towering cumulus clouds they float upon thin air.
@@ -427,8 +395,6 @@ As truths one by one appear above the surface, ever more powerful, farther reach
 正如真理之中还嵌着真理，梦之中也还嵌着梦。最古老的那个梦，确确实实就嵌在封建之梦的里面。这个梦不是别的，正是人之实在的梦。
 
 随着真理一个接一个浮出表面——来自生命越深的层次，便越有力、越及远——人这自由精神的浩大深梦，也一直在穿过封建之梦向上移动。他的力量的那种直觉锐敏，如今正在今日之人的思想中感应着。
-
----
 
 ===Original===
 With the great inversion of the Earth and the Sun, brought definitely about by so small an object as a telescope which man in his curiosity invented—created—to extend his power of eyesight and the daring thought—the dream—it stood for; with this shock of inversion definitely began the greatest of man’s adventures upon his Earth.
@@ -484,8 +450,6 @@ To envisage Democracy as a mechanical, political system merely, to place faith i
 ===Chinese===
 把民主仅仅设想为一套机械的政治制度，对它——或对任何抽象物——抱持信心，便是豢养一场幻觉，便是加入死亡之舞；便是把以扫的手与雅各的声音混为一谈。世界抬起它的眼睑——这才是民主的意义。
 
----
-
 ===Original===
 The implications of the Democratic Idea branch into endless ramification of science, of art, of all industrial and social activities of human well-being, through which shall flow the wholesome sap of its urge of self-preservation through beneficence, drawn up from roots running ever deeper and spreading ever finer within the rich soil of human kindness and intelligence. For kindness is the sanest of powers, and by its fruits shall Democracy be known. It is of the antitheses that Feudalism has prepared the way for kindness. Kindness, seemingly so weak, is in fact the name of a great adventure which mankind thus far has lacked the courage, the intelligence, the grit to undertake. Its manly, its heroic aspect has been unknown, by reasons of inverted notions of reality. This form of myopia is of the feudal view.
 
@@ -501,8 +465,6 @@ In this sense of sound thinking and clean action all sciences, all arts, all act
 民主的现代思想不用近视的观念，而用清晰的远见。清晰的远见引出端直的思考，健全的思考引出神志健全的行动，健全的行动引出能够持久的仁善之果。
 
 本着这种健全思考与洁净行动的意识，一切科学、一切艺术、一切活动，都在情感上、情绪上、戏剧性地、建设性地浸透了民主理念那激荡的、自驱的冲动。因此，它们将共同持有一个思想，其不竭之力将塑成一个共同的目的——这目的将以其逻辑的坚实，意味着大地上丰饶的和平与欢乐，也同样意味着对世人善意的那份浪漫。
-
----
 
 ===Original===
 Now that we have a clarifying idea of the nature of man and his powers; now that we behold in him that which lies deepest and surest in ourselves, we may suggest the nature of a democratic education.

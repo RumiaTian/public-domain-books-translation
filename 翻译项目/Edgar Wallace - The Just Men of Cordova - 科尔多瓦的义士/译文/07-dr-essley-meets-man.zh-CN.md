@@ -21,9 +21,10 @@ Essley had met him in the early days when Sandford was on friendly terms with Bl
 “Though I am not seeing eye to eye with our friend Black,” he wrote, “and we are for the moment at daggers drawn, I trust that this will not affect our relationships, the more so since I wish you to see my daughter.”
 
 ===Chinese===
+
 这就是法恩克斯的下场了。博士缓缓点头。是的，他完了。接下来呢？
 他从口袋里取出一封信。信封上是西奥多·桑德福德那手圆浑铺张的字。
-埃斯利早年限他打过交道，那时桑德福德同布莱克还交好。是那位金融家把他推荐给铁业巨头的，他给他治过五花八门的毛病。「我的郊区大夫」，桑德福德这样称呼他。
+埃斯利早年同他打过交道，那时桑德福德同布莱克还交好。是那位金融家把他推荐给铁业巨头的，他给他治过五花八门的毛病。「我的郊区大夫」，桑德福德这样称呼他。
 「虽然我同咱们那位朋友布莱克看法相左，」信上写道，「一时闹到了剑拔弩张的地步，但我相信这不会影响你我交情，更何况，我想请你看看我的女儿。」
 
 ===Original===
@@ -45,7 +46,8 @@ A shadow of annoyance passed over the other’s face.
 The ironmaster smiled sheepishly.
 
 ===Chinese===
-「可怜的法恩克斯这事，真是不妙。」这位说。「几个星期前他我还同桌吃饭来着。他跟没跟你说过，他碰见一个在澳大利亚认识你的人？」
+
+「可怜的法恩克斯这事，真是不妙。」这位说。「几个星期前他和我还同桌吃饭来着。他跟没跟你说过，他碰见一个在澳大利亚认识你的人？」
 一丝恼怒的阴影掠过对方的脸。
 「谈谈令嫒吧。」他生硬地说。「她怎么了？」
 铁业巨头讪讪一笑。

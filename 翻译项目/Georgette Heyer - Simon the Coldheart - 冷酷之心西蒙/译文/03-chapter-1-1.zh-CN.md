@@ -230,7 +230,7 @@ Montlice flung back his head and laughed again.
 
 “了不得，那你算个什么东西，黄口小儿？”
 
-“我有朝一日想做个男子汉，大人，就像您一样。”西蒙答道。“这便是我的志向，少爷，所以我来投您麾下，谋一份差事。”
+“我有朝一日想做个男子汉，大人，就像您一样。”西蒙答道。“这便是我的志向，老爷，所以我来投您麾下，谋一份差事。”
 
 蒙利斯仰头又是一阵大笑。
 
@@ -308,7 +308,7 @@ Montlice snapped his fingers, jeering.
 
 “瞧来确实如此。”大人说。“那么，你想求我什么？”
 
-“我愿替您执枪牵马，做您的侍从（squire），少爷。”
+“我愿替您执枪牵马，做您的扈从（squire），老爷。”
 
 蒙利斯弹着响指，出言讥嘲。
 
@@ -332,9 +332,9 @@ The thick brows drew closer together and a little colour stole into Simon’s ch
 
 “不成，不成。个头忒小。今年几岁？”
 
-“十四，少爷。”
+“十四，老爷。”
 
-“敢情还是个奶娃娃！回去吧，娃娃；我不缺侍从。”
+“敢情还是个奶娃娃！回去吧，娃娃；我不缺扈从。”
 
 ===Original===
 Simon stood still.
@@ -384,7 +384,7 @@ My lord pursed his full lips.
 
 西蒙半是不耐烦地一耸肩。
 
-“我给自己取名博瓦莱（Beauvallet），少爷。”
+“我给自己取名博瓦莱（Beauvallet），老爷。”
 
 大人抿起饱满的嘴唇。
 
@@ -428,7 +428,7 @@ Montlice sank back again.
 
 “她是谁？还在世么？”
 
-“故去四年了，少爷。她叫让娜（Jehanne），原是马尔瓦莱府上的人。这不打紧。”
+“故去四年了，老爷。她叫让娜（Jehanne），原是马尔瓦莱府上的人。这不打紧。”
 
 蒙利斯又靠回椅背。
 
@@ -484,7 +484,7 @@ Alan leaned carelessly against the table.
 ===Chinese===
 “他有胆气。说吧，娃娃，你娘故去之后，这几年你在哪儿？”
 
-“在她兄弟家里，少爷，一个樵夫。”
+“在她兄弟家里，老爷，一个樵夫。”
 
 “嗯，后来呢？”
 
@@ -524,7 +524,7 @@ My lord puffed out his cheeks.
 “Ay, so is it. Ye like the harder task, babe?”
 
 ===Chinese===
-“倒还看得过眼，少爷。只是您我也见过，二位的为人也都听人说起过。”
+“倒还看得过眼，老爷。只是您我也见过，二位的为人也都听人说起过。”
 
 “凭圣体起誓，我竟这么中你的意？”
 
@@ -576,7 +576,7 @@ Simon glanced up.
 
 西蒙抬眼一瞥。
 
-“我成个什么人物，全凭自己的手挣来，少爷。我不讨人恩典。”
+“我成个什么人物，全凭自己的手挣来，老爷。我不讨人恩典。”
 
 ===Original===
 “Then I like thee the better for it. Shalt be page to my son till I find thee fitter occupation. And that to spite Malvallet, look you. Art satisfied?”

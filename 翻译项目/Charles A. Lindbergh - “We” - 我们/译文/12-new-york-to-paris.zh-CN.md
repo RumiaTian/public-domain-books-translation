@@ -70,7 +70,8 @@ The field was a little soft due to the rain during the night and the heavily loa
 I turned slightly to the right to avoid some high trees on a hill directly ahead, but by the time I had gone a few hundred yards I had sufficient altitude to clear all obstructions and throttled the engine down to 1,750 rpm. I took up a compass course at once and soon reached Long Island Sound where the Curtiss Oriole with its photographer, which had been escorting me, turned back.
 
 ===Chinese===
-我稍稍右转，避开正前方一座山丘上的几棵大树；不过飞出几百码后，高度已足以越过一切障碍，我把发动机转速收到 1,750 转/分。我随即转入罗盘航向，很快到达长岛海峡（Long Island Sound），一直为我护航的那架载着摄影师的柯蒂斯"黄鹂"式在那里折返了。
+
+我稍稍右转，避开正前方一座山丘上的几棵大树；不过飞出几百码后，高度已足以越过一切障碍，我把发动机转速收到 1,750 转/分。我随即转入罗盘航向，很快到达长岛海峡（Long Island Sound），一直为我护航的那架载着摄影师的柯蒂斯“黄鹂”式在那里折返了。
 
 ===Original===
 The haze soon cleared and from Cape Cod through the southern half of Nova Scotia the weather and visibility were excellent. I was flying very low, sometimes as close as ten feet from the trees and water.
@@ -106,7 +107,8 @@ For many miles between Nova Scotia and Newfoundland the ocean was covered with c
 I had taken up a course for St. Johns, which is south of the great Circle from New York to Paris, so that there would be no question of the fact that I had passed Newfoundland in case I was forced down in the north Atlantic.
 
 ===Chinese===
-我取的是飞往圣约翰斯（St. Johns）的航向，它在纽约—巴黎大圆航线以南——这样，万一我被迫降落在北大西洋，"已飞过纽芬兰"这一事实便无可置疑。
+
+我取的是飞往圣约翰斯（St. Johns）的航向，它在纽约—巴黎大圆航线以南——这样，万一我被迫降落在北大西洋，“已飞过纽芬兰”这一事实便无可置疑。
 
 ===Original===
 I passed over numerous icebergs after leaving St. Johns, but saw no ships except near the coast.
@@ -190,7 +192,8 @@ During the day I saw a number of porpoises and a few birds but no ships, althoug
 The first indication of my approach to the European Coast was a small fishing boat which I first noticed a few miles ahead and slightly to the south of my course. There were several of these fishing boats grouped within a few miles of each other.
 
 ===Chinese===
-我逼近欧洲海岸的第一个迹象，是一条小小的渔船，最初出现在前方几英里、航线路偏南的地方。这样的渔船有好几条，彼此相距不过几英里，聚在一处。
+
+我逼近欧洲海岸的第一个迹象，是一条小小的渔船，最初出现在前方几英里、航线略偏南的地方。这样的渔船有好几条，彼此相距不过几英里，聚在一处。
 
 ===Original===
 I flew over the first boat without seeing any signs of life. As I circled over the second, however, a man's face appeared, looking out of the cabin window.
@@ -202,7 +205,8 @@ I flew over the first boat without seeing any signs of life. As I circled over t
 I have carried on short conversations with people on the ground by flying low with throttled engine, shouting a question, and receiving the answer by some signal. When I saw this fisherman I decided to try to get him to point towards land. I had no sooner made the decision than the futility of the effort became apparent. In all likelihood he could not speak English, and even if he could he would undoubtedly be far too astounded to answer. However, I circled again and closing the throttle as the plane passed within a few feet of the boat I shouted, "Which way is Ireland?" Of course the attempt was useless, and I continued on my course.
 
 ===Chinese===
-我以前曾用这样的办法与地上的人作过简短的交谈：收小油门低飞，喊出问题，再靠某种信号收到回答。见到这个渔夫时，我决定试试让他指一指陆地的方向。可这个念头刚起，其徒劳便显而易见了。十有八九他不会讲英语；即便会，也必定惊得目瞪口呆，无从答起。不过我还是又绕了一圈，当飞机在离船几英尺处掠过时，我收了油门，喊道："爱尔兰在哪个方向？"这番尝试当然毫无用处，我只好继续赶路。
+
+我以前曾用这样的办法与地上的人作过简短的交谈：收小油门低飞，喊出问题，再靠某种信号收到回答。见到这个渔夫时，我决定试试让他指一指陆地的方向。可这个念头刚起，其徒劳便显而易见了。十有八九他不会讲英语；即便会，也必定惊得目瞪口呆，无从答起。不过我还是又绕了一圈，当飞机在离船几英尺处掠过时，我收了油门，喊道：“爱尔兰在哪个方向？”这番尝试当然毫无用处，我只好继续赶路。
 
 ===Original===
 Less than an hour later a rugged and semi-mountainous coastline appeared to the northeast. I was flying less than two hundred feet from the water when I sighted it. The shore was fairly distinct and not over ten or fifteen miles away. A light haze coupled with numerous local storm areas had prevented my seeing it from a long distance.
@@ -304,7 +308,8 @@ For nearly half an hour I was unable to touch the ground, during which time I wa
 The French military flyers very resourcefully took the situation in hand. A number of them mingled with the crowd; then, at a given signal, they placed my helmet on an American correspondent and cried: "Here is Lindbergh." That helmet on an American was sufficient evidence. The correspondent immediately became the center of attraction, and while he was being taken protestingly to the Reception Committee via a rather devious route, I managed to get inside one of the hangars.
 
 ===Chinese===
-法国军方飞行员们机敏果断地控制了局面。他们中的几个人混入人群，然后按约定的信号，把我的飞行帽扣在一名美国记者头上，高喊："林德伯格在这里！"飞行帽扣在美国人头上，便是铁证。那位记者立刻成了万众瞩目的人物，正当他一路抗议着、被绕着弯儿送往接待委员会时，我设法钻进了一座机库。
+
+法国军方飞行员们机敏果断地控制了局面。他们中的几个人混入人群，然后按约定的信号，把我的飞行帽扣在一名美国记者头上，高喊：“林德伯格在这里！”飞行帽扣在美国人头上，便是铁证。那位记者立刻成了万众瞩目的人物，正当他一路抗议着、被绕着弯儿送往接待委员会时，我设法钻进了一座机库。
 
 ===Original===
 Meanwhile a second group of soldiers and police had surrounded the plane and soon placed it out of danger in another hangar.
@@ -352,7 +357,8 @@ My words to all those friends in Europe are inadequate, but my feelings of appre
 Conclusion
 
 ===Chinese===
-结论
+
+结语
 
 ===Original===
 When I was contemplating the flight to Paris I looked forward to making a short tour of Europe with especial regard to the various airports and aeronautical activities.
@@ -364,25 +370,29 @@ When I was contemplating the flight to Paris I looked forward to making a short 
 After I arrived, however, the necessity for returning to America in the near future became apparent and, after a consultation with Ambassador Houghton, who informed me that President Coolidge was sending the cruiser *Memphis* to Cherbourg for my return journey to America, I flew the *Spirit of St. Louis* to Gosport early one morning. There it was dismantled and crated, through the courtesy of the Royal Air Force which also placed a Woodcock pursuit plane at my disposal.
 
 ===Chinese===
-然而抵达之后，尽快返回美国的必要性日益明显。与霍顿大使（Ambassador Houghton）商议后——他告知我柯立芝总统正派"孟菲斯"号（Memphis）巡洋舰赴瑟堡接我回美——一天清晨，我驾驶"圣路易斯精神号"飞往戈斯波特（Gosport）。承蒙英国皇家空军（Royal Air Force）的善意，飞机在那里被拆卸装箱，他们还拨给我一架"丘鹬"式（Woodcock）驱逐机使用。
+
+然而抵达之后，尽快返回美国的必要性日益明显。与霍顿大使（Ambassador Houghton）商议后——他告知我柯立芝总统正派“孟菲斯”号（Memphis）巡洋舰赴瑟堡接我回美——一天清晨，我驾驶“圣路易斯精神号”飞往戈斯波特（Gosport）。承蒙英国皇家空军（Royal Air Force）的善意，飞机在那里被拆卸装箱，他们还拨给我一架“丘鹬”式（Woodcock）驱逐机使用。
 
 ===Original===
 I returned to London in the Woodcock and a few days later flew to Paris in another R.A.F. machine of the same type.
 
 ===Chinese===
-我驾着"丘鹬"式返回伦敦，几天后又驾驶皇家空军的另一架同型机飞往巴黎。
+
+我驾着“丘鹬”式返回伦敦，几天后又驾驶皇家空军的另一架同型机飞往巴黎。
 
 ===Original===
 I remained overnight in Paris, and early the next morning flew a French Breguet to Cherbourg where the cruiser *Memphis* was waiting.
 
 ===Chinese===
-我在巴黎过了一夜，次日一早驾驶一架法国布雷盖机（Breguet）飞往瑟堡，"孟菲斯"号巡洋舰正在那里等候。
+
+我在巴黎过了一夜，次日一早驾驶一架法国布雷盖机（Breguet）飞往瑟堡，“孟菲斯”号巡洋舰正在那里等候。
 
 ===Original===
 Admiral Burrage met me at the dock, and after going aboard the *Memphis* I became acquainted with Captain Lackey and the officers of the ship. During the trip across they extended every courtesy and did everything within their power to make the voyage a pleasant one.
 
 ===Chinese===
-伯拉奇海军上将（Admiral Burrage）到码头迎接我。登上"孟菲斯"号后，我结识了拉基舰长（Captain Lackey）和舰上的军官们。横渡大西洋的一路上，他们礼数周全，竭尽所能让这次航行愉快舒适。
+
+伯拉奇海军上将（Admiral Burrage）到码头迎接我。登上“孟菲斯”号后，我结识了拉基舰长（Captain Lackey）和舰上的军官们。横渡大西洋的一路上，他们礼数周全，竭尽所能让这次航行愉快舒适。
 
 ===Original===
 A description of my welcome back to the United States would, in itself, be sufficient to fill a larger volume than this. I am not an author by profession, and my pen could never express the gratitude which I feel towards the American people.

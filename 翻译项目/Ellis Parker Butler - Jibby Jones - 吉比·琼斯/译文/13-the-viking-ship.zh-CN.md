@@ -1,16 +1,16 @@
-## XIII The Viking Ship / 维京船
+## XIII The Viking Ship / 第十三章 维京船
 
 ===Original===
 In a little while we had every old tin can on the island filled with worms and choice crumbly black earth in which they would be well and hearty and feel comfortable and at home. Then we began filling old pails, and wash-pitchers with the handles off, and boxes, and were fussing a little about who would go on the road and travel from town to town selling worms for the Five Friends’ and taking winter orders for spring delivery. We decided that Jibby would be the best salesman because he looked serious-minded and truthful with his big nose and tortoiseshell rimmed spectacles, but we decided he would have to wear a brand-new suit of clothes and carry a cane.
 
 ===Chinese===
-没多久，岛上所有旧锡罐都装满了蚯蚓和精选的松软黑土，让蚯蚓舒舒服服、舒坦自在。然后我们开始往旧水桶、缺把儿的洗壶、盒子里装，还为谁去跑遍各镇卖五伙伴（Five Friends）的蚯蚓、接春季交货的冬季订单争了几句。我们认定吉比是最佳推销员，因为他那大鼻子配上玳瑁框眼镜，一脸诚恳正经的样子，但我们决定他得穿身崭新的行头，再拿根手杖。
+没多久，岛上所有旧锡罐都装满了蚯蚓和精选的松软黑土，让蚯蚓舒舒服服、舒坦自在。然后我们开始往旧水桶、缺把儿的洗壶、盒子里装，还为谁去跑遍各镇卖五友的蚯蚓、接春季交货的冬季订单争了几句。我们认定吉比是最佳推销员，因为他那大鼻子配上玳瑁框眼镜，一脸诚恳正经的样子，但我们决定他得穿身崭新的行头，再拿根手杖。
 
 ===Original===
 We decided that the Best Quality Five Friends’ worms should have a label with a black bass on it, and that the Prime Quality label should have a pickerel picture, and the Family Quality a picture of a perch or a goggle-eye. We decided all those details. Skippy wanted to have “None genuine without this signature” printed on the label, but we gave that up because there were five of us and it would crowd the label to have five signatures; and Wampus wanted to advertise in all the magazines and on the billboards and in all the streetcars, but we did not decide to do it. We decided to let that wait a while.
 
 ===Chinese===
-我们决定五伙伴特级蚯蚓的标签上印一条黑鲈鱼（black bass），优级标签上印一条狗鱼（pickerel），家用级标签上印一条鲈鱼或翻车鱼（goggle-eye）。这些细节我们都定好了。斯基皮想在标签上印“无此签章概不正宗”，但我们放弃了，因为咱们五个人，五个签名会把标签挤满；旺普斯想在所有杂志上、所有广告牌上、所有电车上登广告，但我们没决定干这事。我们决定先缓缓。
+我们决定五友特级蚯蚓的标签上印一条黑鲈鱼（black bass），优级标签上印一条狗鱼（pickerel），家用级标签上印一条河鲈或大耳鲈（goggle-eye）。这些细节我们都定好了。斯基皮想在标签上印“无此签章概不正宗”，但我们放弃了，因为咱们五个人，五个签名会把标签挤满；旺普斯想在所有杂志上、所有广告牌上、所有电车上登广告，但我们没决定干这事。我们决定先缓缓。
 
 ===Original===
 Jibby did not talk much. He dug and picked worms and timbered the gallery and carried out dirt, but something was bothering him. We thought he would mention it when he got ready, but he didn’t, so we asked him.
@@ -34,7 +34,7 @@ Jibby did not talk much. He dug and picked worms and timbered the gallery and ca
 We all stopped work and looked at Jibby, because we all knew that a flooded mine is a dead mine and can’t be worked until pumps are rigged up and the water pumped out. And nearly every spring the whole lower end of Birch Island is flooded, and it is a rare spring when Mosquito Hollow is not. Just about as sure as spring came, our whole mine would be under water.
 
 ===Chinese===
-我们都停下活儿看着吉比，因为我们都知道矿一淹就报废了，除非架起水泵把水抽干。几乎每年春天桦树岛（Birch Island）整个下游都要涨水，蚊子洼（Mosquito Hollow）不涨水的春天很罕见。春天一到，咱们整个矿准得泡在水里。
+我们都停下活儿看着吉比，因为我们都知道矿一淹就报废了，除非架起水泵把水抽干。几乎每年春天桦树岛整个下游都要涨水，蚊子洼不涨水的春天很罕见。春天一到，咱们整个矿准得泡在水里。
 
 ===Original===
 “But that’s not what worries me,” Jibby said. “It is these streaks of sand we have run into here and there. The whole island won’t have to be flooded to flood our mine; as soon as the water in the river rises a little, it will begin to seep through that sand and flood the mine. Then our mine is gone. No more worm mining.”
@@ -58,7 +58,7 @@ The tunnel was just about big enough for two boys to crawl through on hands and 
 “It ain’t a tree-trunk at all,” Tad said. “It’s the side of a boat﻿—an oak boat﻿—and it is bound with iron bands, and I’ll bet I know what it is. It’s an old viking ship. It’s a great find! I’ll bet we can dig it out and sell it to a museum for a million dollars or something.”
 
 ===Chinese===
-“根本不是树干，”塔德说。“是船舷——一条橡木船——外面箍着铁圈，我打赌知道它是什么。是一条老维京船（viking ship）。了不起的发现！我打赌咱们能把它挖出来，卖给博物馆，一百万美金或者更多。”
+“根本不是树干，”塔德说。“是船舷——一条橡木船——外面箍着铁圈，我打赌知道它是什么。是一条老维京船（viking ship）。了不起的发现！我打赌咱们能把它挖出来，卖给博物馆，一百万美元或者更多。”
 
 ===Original===
 “Sure!” Wampus said. “An old viking ship would be worth that. I bet the vikings from Norway or somewhere sailed over to America hundreds of years before Columbus did, and discovered the Mississippi, and got shipwrecked on this island, or maybe the Indians killed them, and the river dumped sand and dirt on their ship and covered it up and preserved it. Who knows the name of a museum that would be likely to buy a viking ship?”
@@ -160,19 +160,19 @@ Mr. Root laughed and laughed when he saw us and heard that we had discovered the
 We don’t know who did it, but the next morning, when we went to the mine to see how bad the wreck was, somebody had changed the sign we had put on the shack door. It said, now: “Five Sweet Friends’ Worm and Molasses Mine. Keep Out!”
 
 ===Chinese===
-我们不知道谁干的，但第二天早上我们去矿上看损失有多重时，有人把棚屋门上我们钉的牌子换了。现在写着：“五甜伙伴蚯蚓糖蜜矿。闲人免进！”
+我们不知道谁干的，但第二天早上我们去矿上看损失有多重时，有人把棚屋门上我们钉的牌子换了。现在写着：“五甜友蚯蚓糖蜜矿。闲人免进！”
 
 ===Original===
 With the reward money and what we got for as many worms as we sold﻿—which were not very many﻿—we had Wampus’s motorboat mended, and the first trip we took in it was up the river. We ran into Greenland Slough, and the first thing that hit our eyes was that old shanty-boat, and the Tough Customer sitting on the narrow deck, fishing in the slough, with a can of worms beside him.
 
 ===Chinese===
-靠赏金和卖蚯蚓挣的钱——没卖多少——我们把旺普斯的汽艇修好了，第一次出航就往上游开。我们驶进格陵兰沼泽（Greenland Slough），第一眼看见的是那条旧棚屋船，凶汉（the Tough Customer）坐在窄窄的甲板上钓鱼，旁边放着一罐蚯蚓。
+靠赏金和卖蚯蚓挣的钱——没卖多少——我们把旺普斯的摩托艇修好了，第一次出航就往上游开。我们驶进格陵兰沼泽，第一眼看见的是那条旧棚屋船，凶汉坐在窄窄的甲板上钓鱼，旁边放着一罐蚯蚓。
 
 ===Original===
 As the motorboat came closer, the Rat poked his head out of the door of the shanty-boat and began to curse and swear like a regular pirate. The Tough Customer turned and gave him an ugly look and told him to shut up and hold his mouth. Then he called to us, and Wampus ran the motorboat in close.
 
 ===Chinese===
-汽艇一靠近，老鼠（the Rat）从棚屋船门里探出头来，破口大骂，像个十足的海盗。凶汉回头恶狠狠瞪了他一眼，让他闭嘴、把嘴闭严实。然后他朝我们喊，旺普斯把汽艇开过去。
+摩托艇一靠近，耗子从棚屋船门里探出头来，破口大骂，像个十足的海盗。凶汉回头恶狠狠瞪了他一眼，让他闭嘴、把嘴闭严实。然后他朝我们喊，旺普斯把摩托艇开过去。
 
 ===Original===
 “Say, you fellers!” the Tough Customer called. “Looky here; I want to talk to you.”
@@ -202,13 +202,13 @@ Jibby Jones looked at the Tough Customer through his tortoiseshell spectacles.
 “My gracious!” he said, as solemn as an old owl. “I would not like to be put in jail for stealing! Not in some jails, at any rate. What jail would we be put in, do you suppose? Do you think it would be the one at Helena, Arkansas?”
 
 ===Chinese===
-“天哪！”他一本正经得像只老猫头鹰。“我可不想因为偷东西坐牢！至少有些牢房我不想去。你们猜会把我们关进哪个监狱？会是阿肯色州赫莱纳那个吗？”
+“天哪！”他一本正经得像只老猫头鹰。“我可不想因为偷东西坐牢！至少有些牢房我不想去。你们猜会把我们关进哪个监狱？会是阿肯色州海伦娜那个吗？”
 
 ===Original===
 The Tough Customer glared at Jibby﻿—that’s the only word for it. Then he worked his jaws and pointed his finger at Jibby and sputtered, but he was so mad he couldn’t say a word, and Jibby leaned over and accelerated the motorboat, and we swung around and went scooting down the slough, with the exhaust snapping like a machine gun.
 
 ===Chinese===
-凶汉瞪着吉比——只能用“瞪”这个字来形容。接着他牙关紧咬，手指着吉比，唾沫星子乱溅，可气得说不出一个字，吉比身子一倾，加大油门，汽艇掉头就沿着沼泽飞驰而去，排气管像机关枪一样啪啪作响。
+凶汉瞪着吉比——只能用“瞪”这个字来形容。接着他牙关紧咬，手指着吉比，唾沫星子乱溅，可气得说不出一个字，吉比身子一倾，加大油门，摩托艇掉头就沿着沼泽飞驰而去，排气管像机关枪一样啪啪作响。
 
 ===Original===
 “That’s all right, anyway,” Jibby said. “We know one thing; they haven’t found the treasure yet. If they had, they wouldn’t care who had the map.”

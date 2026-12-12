@@ -10,11 +10,12 @@ Bibbs retained enough presence of mind to transfer the capon breast to his plate
 Having returned his antagonists’s fire in this fashion, he blushed﻿—for he could blush distinctly now﻿—and his mother looked upon him with pleasure, though the reference to Midas and roosters was of course jargon to her. “Did you ever see anybody improve the way that child has!” she exclaimed. “I declare, Bibbs, sometimes lately you look right handsome!”
 
 ===Chinese===
+
 直到两个钟头之后第二遍唤晚饭，他才露面；走到餐桌边时，他脸色煞白，一言不发，他妻子把心里的不安明白露了出来，听了他那句午饭吃得有点“不对付”的解释，也只算放下了一半的心。
 
 不过不多时，他开了口，而且一开口就见效。食欲已经变得旺盛的比布斯，正从白外套的托盘里往自己盘里取第二块阉鸡脯。“这儿又是迈达斯跟鸡的一处不同，”谢里丹板着脸说。“迈达斯能吃公鸡，公鸡可吃不了迈达斯。我看这一层你就没顾上想。要我说，这上头迈达斯占着便宜。”
 
-比布斯还保得住几分镇定，把那块鸡脯稳稳移到自己盘里，没有失手掉落，还回了一句：“是啊——公鸡还会在他头上打鸣呢。”
+比布斯还保得住几分镇定，把那块鸡脯稳稳移到自己盘里，没有失手掉落，还回了一句：“是啊——他还为此洋洋得意地打鸣呢。”
 
 他就这样回了对手的一枪，跟着脸红了——因为他如今已能红得分明——他母亲喜滋滋地望着他，虽然那迈达斯和公鸡的名堂在她听来自然是行外语。“你们几时见过有谁像这孩子这样见好的！”她嚷道，“说真的，比布斯，近来有时候你看着可真俊！”
 
@@ -28,13 +29,14 @@ Having returned his antagonists’s fire in this fashion, he blushed﻿—for he
 “He knows!” her father returned. “Seems to me like I forgot to bring it home with me. I looked it over﻿—thought probably it was something pretty important, belongin’ to a busy man like him.” He affected to search his pockets. “What *did* I do with it, now? Oh yes! Seems to me like I remember leavin’ it down at the office﻿—in the wastebasket.”
 
 ===Chinese===
+
 “他如今可成了个东游西逛的忙人啦，”伊迪丝咯咯地笑。
 
 “今天早上，趁谁都还没起身，我在楼上地板上捡着他的一样东西，”谢里丹说。“我看，谁要在这宅子里丢了东西还想找回来，顶好起得跟我一样早。”
 
 “他丢的是什么呀？”伊迪丝问。
 
-“他自己知道！”她父亲回敬道。“好像是我忘了给捎回家来。我翻看过一遍——心想多半是顶要紧的物件，像他这样的大忙人的东西。”他装模作样地在口袋里摸索。“我如今到底把它*怎么*着了？哦，想起来了！好像记得把它撂在楼底下办公室里了——扔在废纸篓里。”
+“他自己知道！”她父亲回敬道。“好像是我忘了给捎回家来。我翻看过一遍——心想多半是顶要紧的物件，像他这样的大忙人的东西。”他装模作样地在口袋里摸索。“我如今到底把它*怎么*着了？哦，想起来了！好像记得把它撂在城里办公室了——扔在废纸篓里。”
 
 ===Original===
 “Good place for it,” Bibbs murmured, still red.

@@ -77,7 +77,7 @@ He glanced over the telegram disparagingly.
 ===Chinese===
 他顿了片刻，又接着道：
 
-“他这帮忙的手脚倒是够快的。电报八点零五分交发，而此事见诸文字的，只有一条塞进*先驱报*（*Herald*）最后版面的简讯。我一路过来买了份报。坦白说，先生，我看这像是一场耍人的把戏。”
+“他这帮忙的手脚倒是够快的。电报八点零五分交发，而此事见诸文字的，只有一条塞进《先驱报》（*Herald*）最后版面的简讯。我一路过来买了份报。坦白说，先生，我看这像是一场耍人的把戏。”
 
 他又轻蔑地把电报扫了一眼。
 
@@ -239,7 +239,7 @@ He walked a short distance towards the house, with his eyes on the ground; then 
 
 “You can drive in, sir,” he reported. “The ground was hard last night, you remember; and there isn’t a sign of anything in the way of footmarks or wheel-prints to be seen there.”
 ===Chinese===
-车一停稳，弗拉姆伯勒探长便从后座跨了下来。
+克林顿爵士一把车停稳，弗拉姆伯勒探长便从后座跨了下来。
 
 “大门没上锁，”他走到门跟前，报告道。“请稍等片刻，先生，我先看看车道的地面。”
 
@@ -630,7 +630,7 @@ Fortunately the hands of the body were relaxed, and it was possible to remove th
 
 “她手上戴的这几枚戒指呢，”郡警察局长提议道。“看看能不能褪下来。内侧兴许刻着字；有些女人就好这一口。”
 
-所幸尸身的双手松驰，指环得以从指头上褪下。弗拉姆伯勒起身时手里有了三枚戒指，他把它们细细查验。
+所幸尸身的双手松弛，指环得以从指头上褪下。弗拉姆伯勒起身时手里有了三枚戒指，他把它们细细查验。
 
 ===Original===
 “You’re on the mark there, sir, right enough. Here’s her wedding-ring. It’s engraved ‘7–11–23’—that’ll be the date of her marriage, I suppose. Then on each side of the date are initials. ‘Y. S.’—that’s for Yvonne Silverdale, obviously; and ‘F. S.’—these’ll be her husband’s initials. Then there’s a diamond ring that she was using for a keeper. Let’s see. It’s got the same pairs of initials on each side of the date ‘4–10–23.’ That’ll be her engagement-ring, I expect. H’m! They don’t seem to have given themselves much time for second thoughts if the engagement lasted only a month and three days.”

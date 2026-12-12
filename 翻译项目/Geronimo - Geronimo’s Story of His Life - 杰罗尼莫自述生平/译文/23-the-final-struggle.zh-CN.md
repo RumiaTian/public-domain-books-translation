@@ -4,7 +4,7 @@
 We started with all our tribe to go with General Crook back to the United States, but I feared treachery and decided to remain in Mexico. We were not under any guard at this time. The United States troops marched in front and the Indians followed, and when we became suspicious, we turned back. I do not know how far the United States army went after myself, and some warriors turned back before we were missed, and I do not care.
 
 ===Chinese===
-我们全部落的人起程，要随克鲁克将军（General Crook）回美国去，可我怕其中有诈，便决意留在墨西哥。这时并没有人看守我们。美国部队行在前面，印第安人跟在后面，待我们起了疑心，便折了回去。美国军队追了我多远，我不知道；有些武士趁人未察觉也折了回去；这些我都不放在心上。
+我们全部落的人起程，要随克鲁克将军（General Crook）回美国去，可我怕其中有诈，便决意留在墨西哥。这时并没有人看守我们。美国部队行在前面，印第安人跟在后面，待我们起了疑心，便折了回去。我和几名武士折回之后，美国军队又走了多远才发觉我们不见了，我不知道，也不在乎。
 
 ===Original===
 I have suffered much from such unjust orders as those of General Crook. Such acts have caused much distress to my people. I think that General Crook’s death35 was sent by the Almighty as a punishment for the many evil deeds he committed.

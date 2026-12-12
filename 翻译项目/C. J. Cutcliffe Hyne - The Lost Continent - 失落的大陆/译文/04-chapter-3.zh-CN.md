@@ -14,8 +14,10 @@ But when our navy had retraced sufficiently the course that had been overrun, an
 Of us there were now but five ships, the rest having been lost in storms, or fallen behind because all their crews were dead from the scurvy; and of the strangers there were three fine ships, and three galleys of many oars apiece. They were clean and bright and black; our ships were storm-ragged and weatherworn, and had bottoms that were foul with trailing ocean weed. Our ships hung out the colours and signs of Tatho and Deucalion openly and without shame, so that all who looked might know their origin and errand; but the other navy came on without banner or antient, as though they were some low creatures feeling shame for their birth.
 
 ===Chinese===
-然而，待我们的舰队把跑过的航路回溯足了，赶上那两座标示内海入口的巍峨海岬时——那里离亚特兰蒂斯都城已不过两日水程——我们遇上另一支舰队，毫无疑问，它正候在那里，要给我们一番迎接。
+
+然而，待我们的舰队把跑过的航路回溯足了，赶上那两座标示内海入口的巍峨海岬时——那里离亚特兰蒂斯都城已不过两日水程——我们遇上另一支舰队，毫无疑问，它正候在那里，要给我们一番迎接。那些船原本抛锚在一处遮蔽风浪的海湾里，但高地上驻有他们的哨兵，见我们逼近便发出警报；待我们绕过海岬时，他们已驶出湾口，前来阻截我们的航道。
 我们这边如今只剩五条船，其余的不是折损在风暴里，便是因水手死绝于坏血病而掉了队；对方却有三条精壮的大船，另有三条各配许多桨的桨帆船。它们干净、光鲜、通体乌黑；我们的船被风暴扯得褴褛、饱经风霜，船底还垂挂着海草，污秽不堪。我们的船堂堂正正、毫无愧色地悬挂着塔托与德乌卡利翁的旗号徽记，让人一望便知它们的来历与使命；那支舰队却不扬一旗、不悬一旆地开过来，倒像是一群出身低贱的东西，正为自己的出身害臊。
+
 ===Original===
 Clear it seemed also that they would not let us pass without a fight, and in this there was nothing uncommon; for no law carries out over the seas, and a brother in one ship feels quite free to harry his brother in another vessel if he meets him out of earshot of the beach﻿—more especially if that other brother be coming home laden from foray or trading tour. So Tob, with system and method, got our vessel into fighting trim, and the other four captains did the like with theirs, and drew close in to us to form a compact squadron. They had no wish to smell slavery, now that the voyage had come so near to its end.
 Our Lord the Sun shone brilliantly, giving full speed to the machines, as though He was fully willing for the affair to proceed, and the two navies approached one another with quickness, the three galleys holding back to stay in line with their consorts. But when some bare hundred ship-lengths separated us, the other navy halted, and one of the galleys, drawing ahead, flew green branches from her masts, seeking for a parley.
@@ -82,9 +84,11 @@ But these tarry shipmen faced it all with an indomitable courage, and never a cr
 On our side the battle-cry was “Tob!” and the name of this obscure ship-captain seemed to carry a confidence with it for our own crews that many a well-known commander might have envied. The enemy had a dozen rallying cries, and these confused them. But as their other ship-commanders one by one were killed, and Dason remained, active with mischief, “Dason!” became the shout which was thrown back at us in response to our “Tob!”
 
 ===Chinese===
+
 战斗于我们祭司氏族之人原是旧相识；对我们这些曾为新兴殖民地开辟疆土的人来说，它来得之勤，足以叫最尚武的胃口也吃得生腻。所以在此我有资格以过来人自居。直到那时，半辈子里，我听惯了人们呐喊「德乌卡利翁」作战斗口号，生平也见过几场凶悍的恶斗。可这场海战的蛮野酷烈，连我也为之咋舌。我们周身那片阴冷无定的水元素；我们脚下摇摆着厮杀的甲板；那种连血肉带木头一齐烧着的、火焰可憎的投掷之火；盘旋在头顶天空的饕餮食人巨鸟；还有从四外海里成群涌来、围着落水之人又撕咬又争夺的食人鱼——凡此种种，凑成了一副境况，足以叫古往今来纠集成军的最勇敢的甲士也为之丧胆。
-可这些满身柏油气的船汉子，以一股不屈不挠的勇气直面这一切，不曾出一声气馁的叫喊。海上的营生这般苦，又（因大水里出没的巨兽）这般充满蛮荒的凶险，以至于死神单凭熟稔二字，便失掉了他们心里一半的恐怖。这班人，在岸上酒馆里，也能为一纯粹好斗之欲彼此打个见个了断；于是在此地，在这场豁出命去的海战里，嗜杀的欲火在他们胸中烧灼，恰似一块天降的火石在林莽间肆虐；他们连带着致命的伤，都是笑着领受的。
+可这些满身柏油气的船汉子，以一股不屈不挠的勇气直面这一切，不曾出一声气馁的叫喊。海上的营生这般苦，又（因大水里出没的巨兽）这般充满蛮荒的凶险，以至于死神单凭熟稔二字，便失掉了他们心里一半的恐怖。这班人，在岸上酒馆里，也能为一股纯粹的好斗之欲彼此打个了断；于是在此地，在这场豁出命去的海战里，嗜杀的欲火在他们胸中烧灼，恰似一块天降的火石在林莽间肆虐；他们连带着致命的伤，都是笑着领受的。
 我们这边的战斗口号是「托布」。这个无名船长的名字，携着一种叫我们自己船员安心的力量，多少声名赫赫的统帅怕都要艳羡。敌人的重整旗号倒足足有一打，这一打旗号把他们自己先搅昏了头。但等到他们其余的船长一个个被杀，只剩下达松一个还在那儿活蹦乱跳地使坏，「达松！」便成了回敬我们「托布！」的那一声呐喊。
+
 ===Original===
 However, I will not load my page with farther long account of this obscure sea-fight, whose only glory was its ferocity. One by one all the ships of either side were sunk or lay with all their people killed, till finally only Dason’s galley and our own *Bear* were left. For the moment we were being mastered. We had a score of men remaining out of all those that manned the navy when it sailed from Yucatan, and the enemy had boarded us and made the decks of the *Bear* the field of battle. But they had been over busy with the throwing fire, and presently, as we raged at one another, the smoke and the flame from the sturdy vessel herself let us very plainly know that she was past salvation.
 But Tob was nothing daunted. “They may stay here and fry if they choose,” he shouted with his great boisterous laugh, “but for ourselves the galley is good enough now. Keep a guard on Deucalion, and come with me, shipmates!”

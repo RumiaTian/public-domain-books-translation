@@ -26,7 +26,7 @@ He turned very sharply like a man surprised and came along smiling.
 “Michel’s at the tartane. Perhaps you don’t know that she is going to make a little voyage.” He drank a mouthful of coffee and took a bite out of a slice of bread. He was hungry. He had been up all night and had even had a conversation with Citizen Scevola. He had also done some work with Michel after daylight; however, there had not been much to do because the tartane was always kept ready for sea. Then after having locked up again Citizen Scevola, who was extremely concerned as to what was going to happen to him but was left in a state of uncertainty, he had come up to the farm, had gone upstairs, where he was busy with various things for a time, and then had stolen down very cautiously to the well, where Catherine, whom he had not expected downstairs so early, had seen him before she went into Lieutenant Réal’s room. While he enjoyed his coffee he listened without any signs of surprise to Catherine’s comments upon the disappearance of Scevola. She had looked into his den. He had not slept on his pallet last night, of that she was certain, and he was nowhere to be seen, not even in the most distant field, from the points of vantage around the farm. It was inconceivable that he should have slipped away to Madrague, where he disliked to go, or to the village, where he was afraid to go. Peyrol remarked that whatever happened to him he was no great loss, but Catherine was not to be soothed.
 
 ===Chinese===
-“米歇尔在塔尔塔纳上。您也许还不知道，她要出一趟小小的海。”他喝了一口咖啡，又咬了一口面包。他饿了。他整宿没合眼，甚至跟公民塞沃拉还谈过一番话。天亮之后他又和米歇尔干了些活；不过也没什么可干的，因为塔尔塔纳一向保持着随时可以出海的状态。然后，他把满心挂念自己下场、却被蒙在鼓里不得其详的公民塞沃拉重新锁好，便上了农庄，到楼上去忙了一阵种种杂事，接着又蹑手蹑脚地溜到井边——不料凯瑟琳比他预想的下楼更早，在他进雷亚尔中尉（Lieutenant Réal）的房间之前就瞧见了他。他一边喝着咖啡，一边听着凯瑟琳对塞沃拉失踪的议论，脸上毫无诧异的表示。她已经去他的窝里看过了。他昨夜没有睡在那张草铺上，这一点她拿得准，而农庄四下里各处高点的视野所及，连最远的田里也见不着他的人影。他不可能溜到马德拉格去——他讨厌去那儿；也不可能是去了村子——他害怕去那儿。佩罗尔说，不管他出了什么事，都算不得什么大损失，可凯瑟琳的心绪怎么也平不下来。
+“米歇尔在塔尔塔纳上。您也许还不知道，她要出一趟小小的海。”他喝了一口咖啡，又咬了一口面包。他饿了。他整宿没合眼，甚至跟公民塞沃拉还谈过一番话。天亮之后他又和米歇尔干了些活；不过也没什么可干的，因为塔尔塔纳一向保持着随时可以出海的状态。然后，他把满心挂念自己下场、却被蒙在鼓里不得其详的公民塞沃拉重新锁好，便上了农庄，到楼上去忙了一阵种种杂事，接着又蹑手蹑脚地溜到井边——不料凯瑟琳比他预想的下楼更早，在她进雷亚尔中尉（Lieutenant Réal）的房间之前就瞧见了他。他一边喝着咖啡，一边听着凯瑟琳对塞沃拉失踪的议论，脸上毫无诧异的表示。她已经去他的窝里看过了。他昨夜没有睡在那张草铺上，这一点她拿得准，而农庄四下里各处高点的视野所及，连最远的田里也见不着他的人影。他不可能溜到马德拉格去——他讨厌去那儿；也不可能是去了村子——他害怕去那儿。佩罗尔说，不管他出了什么事，都算不得什么大损失，可凯瑟琳的心绪怎么也平不下来。
 
 ===Original===
 “It frightens a body,” she said. “He may be hiding somewhere to jump on one treacherously. You know what I mean, Peyrol.”
@@ -76,7 +76,7 @@ Peyrol made as if to leave the kitchen, but Catherine stopped him. “For God’
 
 佩罗尔做出要离开厨房的样子，凯瑟琳却拦住了他。“看在老天爷的份上，佩罗尔先生，”她半是恳求、半是命令地说，“别吵醒那孩子。让她睡吧。哦，让她睡！别把她吵醒。天知道她有多久没有好好睡过了。我说不上来。我都不敢去想。”她听见佩罗尔宣称“这全是他妈的胡扯”，不由得大吃一惊。可他又坐了下来，像是才注意到那碗咖啡，把里头剩下的东西一仰脖灌了下去。
 
-“我不想她到了我手里，比从前疯得更厉害。”凯瑟琳带着几分恼怒、却把声音压得极低地说。她这一句以自私的口吻说出的话，表达的却是对外甥女真切而深沉的怜惜。她害怕的是，那个命根子似的阿尔莱特（Arlette）一旦醒来，那些因她睡着而暂时搁置的可怕的人生纠葛便又得重新拾起。佩罗尔在座位上局促地挪动着。
+“我不想她到了我手里，比从前疯得更厉害。”凯瑟琳带着几分恼怒、却把声音压得极低地说。她这一句以自私的口吻说出的话，表达的却是对侄女真切而深沉的怜惜。她害怕的是，那个命途多舛的阿尔莱特（Arlette）一旦醒来，那些因她睡着而暂时搁置的可怕的人生纠葛便又得重新拾起。佩罗尔在座位上局促地挪动着。
 
 ===Original===
 “And so he told you he was going? He actually did tell you that?” he asked.
@@ -106,7 +106,7 @@ Peyrol made as if to leave the kitchen, but Catherine stopped him. “For God’
 “You and the *patronne* are mad together,” declared Peyrol. “All this only shows what an ass the curé is. I don’t know much about these things, though I have seen some nuns in my time, and some very queer ones too, but it seems to me that they don’t take crazy people into convents. Don’t you be afraid. I tell you that.” He stopped, because the inner door of the kitchen came open and Lieutenant Réal stepped in. His sword hung on his forearm by the belt, his hat was on his head. He dropped his little valise on the floor and sat down in the nearest chair to put on his shoes, which he had brought down in his other hand. Then he came up to the table. Peyrol, who had kept his eyes on him, thought: “Here is one who looks like a moth scorched in the fire.” Réal’s eyes were sunk, his cheeks seemed hollowed, and the whole face had an arid and dry aspect.
 
 ===Chinese===
-“我心里搁得下的，只有我那个外甥女。这世上我们两个除了彼此，再没有别的人了。”她接着说，把阿尔莱特对雷亚尔说过的那句话几乎原样搬了过来。她像是在自言自语，却注意到佩罗尔正用心听着。“他想要把她跟所有人都隔绝开来。”老妇人忽然一把攥紧了自己那双干瘪的手。“我估摸着这世上总还有几座修道院吧。”
+“我心里搁得下的，只有我那个侄女。这世上我们两个除了彼此，再没有别的人了。”她接着说，把阿尔莱特对雷亚尔说过的那句话几乎原样搬了过来。她像是在自言自语，却注意到佩罗尔正用心听着。“他想要把她跟所有人都隔绝开来。”老妇人忽然一把攥紧了自己那双干瘪的手。“我估摸着这世上总还有几座修道院吧。”
 
 “您跟女主人（*patronne*）一块儿都疯了。”佩罗尔断言道。“这一切只说明那个本堂神父是个蠢驴。这些事我懂得不多，虽说这辈子也见过些修女，还有些古怪得很的修女，不过据我看，修道院并不收疯子。您尽管放心。这话我跟您说了。”他住了口，因为厨房里头那扇门开了，雷亚尔中尉走了进来。他的佩剑用腰带挎在小臂上，帽子已戴在头上。他把那只小旅行袋（valise）往地上一搁，便在最近的一把椅子上坐下，穿起他另一只手拎下来的鞋子来。然后他走到桌前。佩罗尔一直盯着他看，心想：“这副模样，活像一只被火燎焦了的飞蛾。”雷亚尔眼窝深陷，双颊似乎凹陷下去，整张脸带着一种枯干焦灼的神气。
 
@@ -144,7 +144,7 @@ Réal got up, put the sword-belt over his head, picked up the valise. There was 
 
 雷亚尔站起身，把剑带从头上套过去，拎起旅行袋。他双颊微微泛起一抹红晕。
 
-“Adieu（永别了）。”他对那沉默的老妇人说。她没有回答，可当他转身离去时，她微微抬起手，犹豫了一下，又垂了下去。在她看来，埃斯坎波巴的女人们似乎被挑出来承受天谴了。她的外甥女在她眼里就像一只替罪羊，背负着大革命所有杀戮与亵渎的罪愆。而她自己，也曾被逐出上帝的恩宠之外。不过那是很久以前的事了。从那以后她早已与上天和解。她又抬起手来，这一回，在雷亚尔中尉的背影上方，朝空中画了一个十字。
+“Adieu（永别了）。”他对那沉默的老妇人说。她没有回答，可当他转身离去时，她微微抬起手，犹豫了一下，又垂了下去。在她看来，埃斯坎波巴的女人们似乎被挑出来承受天谴了。她的侄女在她眼里就像一只替罪羊，背负着大革命所有杀戮与亵渎的罪愆。而她自己，也曾被逐出上帝的恩宠之外。不过那是很久以前的事了。从那以后她早已与上天和解。她又抬起手来，这一回，在雷亚尔中尉的背影上方，朝空中画了一个十字。
 
 ===Original===
 Meanwhile, upstairs Peyrol, scraping his big flat cheek with an English razor-blade at the window, saw Lieutenant Réal on the path to the shore; and high above there, commanding a vast view of sea and land, he shrugged his shoulders impatiently with no visible provocation. One could not trust those epaulette-wearers. They would cram a fellow’s head with notions either for their own sake or for the sake of the service. Still, he was too old a bird to be caught with chaff; and besides, that long-legged stiff beggar going down the path, with all his officer airs, was honest enough. At any rate he knew a seaman when he saw one, though he was as cold-blooded as a fish. Peyrol had a smile which was a little awry.
@@ -166,7 +166,7 @@ He shut the case brusquely, flung it into his sea-chest, which was standing open
 While tying his neckcloth he handled it with fury as though he meant to strangle himself with it. He rammed a soft cap on to his venerable locks recklessly, seized his cudgel—but before leaving the room walked up to the window giving on the east. He could not see the Petite Passe on account of the lookout hill, but to the left a great portion of the Hyères Roadstead lay spread out before him, pale grey in the morning light, with the land about Cape Blanc swelling in the distance with all its details blurred as yet and only one conspicuous object presenting to his sight something that might have been a lighthouse by its shape, but which Peyrol knew very well was the English corvette already under way and with all her canvas set.
 
 ===Chinese===
-系领巾的时候他使着蛮力，像是要把自己勒死似的。他把一顶软帽不管不顾地扣到他那头令人起敬的白发上，抄起他的木棍——可还没出屋，就走到朝东的那扇窗前。因为那座瞭望小山的遮挡，他看不见小水道（Petite Passe），但左边一大片耶尔锚地（Hyères Roadstead）在他眼前铺展开来，在晨光中呈淡灰色，远处布朗角（Cape Blanc）一带的陆地隆起着，一切细节都还模模糊糊，唯有一个显眼的东西映入眼帘，看形状可能是一座灯塔，但佩罗尔心里清楚得很，那是那艘英国轻巡洋舰，已经起锚开航，张满了帆。
+系领巾的时候他使着蛮力，像是要把自己勒死似的。他把一顶软帽不管不顾地扣到他那头令人起敬的白发上，抄起他的木棍——可还没出屋，就走到朝东的那扇窗前。因为那座瞭望小山的遮挡，他看不见小海峡（Petite Passe），但左边一大片耶尔锚地（Hyères Roadstead）在他眼前铺展开来，在晨光中呈淡灰色，远处布朗角（Cape Blanc）一带的陆地隆起着，一切细节都还模模糊糊，唯有一个显眼的东西映入眼帘，看形状可能是一座灯塔，但佩罗尔心里清楚得很，那是那艘英国轻巡洋舰，已经起锚开航，张满了帆。
 
 ===Original===
 This sight pleased Peyrol mainly because he had expected it. The Englishman was doing exactly what he had expected he would do, and Peyrol looked towards the English cruiser with a smile of malicious triumph as if he were confronting her captain. For some reason or other he imagined Captain Vincent as long-faced, with yellow teeth and a wig, whereas that officer wore his own hair and had a set of teeth which would have done honour to a London belle, and was really the hidden cause of Captain Vincent appearing so often wreathed in smiles.
@@ -292,23 +292,17 @@ Goddam! Moi, j’aime les Anglais
 Ils ont un si bon caractère!”
 
 ===Chinese===
-“都是老朋友——*quoi*（可不是嘛）？”佩罗尔用一种家常的口气说。“这件小事咱们自己人之间处理了。人越少，功劳越大。凯瑟琳正给正午的汤备着菜呢，而那个英国人正朝水道这边过来，差不多也是正午到达，准备让人把眼睛给戳瞎。您知道的，中尉，那便是您的活计。到时候您尽管放心，我会把您送走的。这对您又算得了什么呢？您没有朋友，您连个小情人（*petite amie*）都没有。至于指望我这么个老漫游者——哦不，中尉！自由当然是甜美的，可你们这些佩戴肩章的军官又懂得什么？再说了，在后甲板上那一套寒暄客套，我可不来。”
+“都是老朋友——*quoi*（可不是嘛）？”佩罗尔用一种家常的口气说。“这件小事咱们自己人之间处理了。人越少，功劳越大。凯瑟琳正给正午的汤备着菜呢，而那个英国人正朝海峡这边过来，差不多也是正午到达，准备让人把眼睛给戳瞎。您知道的，中尉，那便是您的活计。到时候您尽管放心，我会把您送走的。这对您又算得了什么呢？您没有朋友，您连个小情人（*petite amie*）都没有。至于指望我这么个老漫游者——哦不，中尉！自由当然是甜美的，可你们这些佩戴肩章的军官又懂得什么？再说了，在后甲板上那一套寒暄客套，我可不来。”
 
 “佩罗尔，我倒希望你别这么多嘴。”雷亚尔中尉微微转过头来说。老漫游者脸上那副古怪的神情给了他一击。“我也看不出眼下这一刻有什么要紧。我要去找舰队。你只需替我把帆升起来，然后摸上岸去就完了。”
 
 “简单得很。”佩罗尔咬着牙说了一句，随即便唱了起来：
 
-“*Quoique leurs chapeaux sont bien laids*
+“*Quoique leurs chapeaux sont bien laids*（虽说他们的帽子丑得很）
 
-（虽说他们的帽子丑得很）
+*Goddam! Moi, j’aime les Anglais*（该死的！我倒喜欢英国人）
 
-*Goddam! Moi, j'aime les Anglais*
-
-（该死的！我倒喜欢英国人）
-
-*Ils ont un si bon caractère!*
-
-（他们的脾气可真好啊！）”
+*Ils ont un si bon caractère!*（他们的脾气可真好啊！）”
 
 ===Original===
 but interrupted himself suddenly to hail Scevola:
@@ -396,19 +390,19 @@ And Peyrol said:
 
 “我看你就是那种被英国人的金子收买的败类。”他像受了神启似地叫道。他那放光的眼睛、通红的双颊，都证明了他胸中燃烧着的爱国之火，他说出的是革命时期那句套话——那个年月里，他被雄辩的辞藻灌得醉醺醺的，到处乱跑，给男女老幼的叛徒送去死亡。然而他的控诉被一片深沉的寂静接住了，寂静得连他自己对它都动摇了。他的话沉入了一口无底的寂静之井，下一个声响是佩罗尔在对雷亚尔说话。
 
-“我看您用不了多久就要淋个透湿了，中尉。”然后他看着雷亚尔，十分笃定地想：湿！淹死他都不在乎。他一动不动地站着，心里焦躁翻腾，揣度着那艘英国船这会儿究竟到了哪里，而那场该死的雷雨又跑到哪儿去了：因为天空已变得和那被压迫的大地一样哑默无声了。雷亚尔问道：
+“我看您用不了多久就要淋个透湿了，中尉。”然后他看着雷亚尔，十分笃定地想：“湿！淹死他都不在乎。”他一动不动地站着，心里焦躁翻腾，揣度着那艘英国船这会儿究竟到了哪里，而那场该死的雷雨又跑到哪儿去了：因为天空已变得和那被压迫的大地一样哑默无声了。雷亚尔问道：
 
 “该把船拽出去了吧，炮长？”
 
 佩罗尔说：
 
-“方圆几里之内连一丝风也没有。”一阵相当响亮的闷雷显然沿着内陆的山丘滚滚传来，这使他颇为满意。小水池上方飘着一片被从暴风雨的紫色袍子上撕下来的碎云，停滞着，薄得像一缕黑色的轻纱。
+“方圆几英里之内连一丝风也没有。”一阵相当响亮的闷雷显然沿着内陆的山丘滚滚传来，这使他颇为满意。小水池上方飘着一片被从暴风雨的紫色袍子上撕下来的碎云，停滞着，薄得像一缕黑色的轻纱。
 
 ===Original===
 Above at the farm Catherine had heard, too, the ominous mutter and came to the door of the *salle*. From there she could see the purple cloud itself, convoluted and solid, and its sinister shadow lying over the hills. The oncoming of the storm added to her sense of uneasiness at finding herself all alone in the house. Michel had not come up. She would have welcomed Michel, to whom she hardly ever spoke, simply as a person belonging to the usual order of things. She was not talkative, but somehow she would have liked somebody to speak to just for a moment. This cessation of all sound, voices or footsteps, around the buildings was not welcome; but looking at the cloud, she thought that there would be noise enough presently. However, stepping back into the kitchen, she was met by a sound that made her regret the oppressive silence, by its piercing and terrifying character; it was a shriek in the upper part of the house, where, as far as she knew, there was only Arlette asleep. In her attempt to cross the kitchen to the foot of the stairs the weight of her accumulated years fell upon the old woman. She felt suddenly very feeble and hardly able to breathe. And all at once the thought “Scevola! Was he murdering her up there?” paralysed the last remnant of her physical powers. What else could it be? She fell, as if shot, into a chair under the first shock and found herself unable to move. Only her brain remained active, and she raised her hands to her eyes as if to shut out the image of the horrors upstairs. She heard nothing more from above. Arlette was dead. She thought that now it was her turn. While her body quailed before the brutal violence, her weary spirit longed ardently for the end. Let him come! Let all this be over at last, with a blow on the head or a stab in the breast. She had not the courage to uncover her eyes. She waited. But after about a minute—it seemed to her interminable—she heard rapid footsteps overhead. Arlette was running here and there. Catherine uncovered her eyes and was about to rise when she heard at the top of the stairs the name of Peyrol shouted with a desperate accent. Then again, after the shortest of pauses, the cry of “Peyrol, Peyrol!” and then the sound of feet running downstairs. There was another shriek, “Peyrol!” just outside the door before it flew open. Who was pursuing her? Catherine managed to stand up. Steadying herself with one hand on the table, she presented an undaunted front to her niece, who ran into the kitchen with loose hair flying and the appearance of wildest distraction in her eyes.
 
 ===Chinese===
-上头农庄里，凯瑟琳也听见了那不祥的闷雷，走到正厅门口。从那儿她能看见那团紫色的云本身，翻卷着，凝实而厚重，它那不祥的阴影笼罩着群山。风暴的逼近，使她独自一人在屋里的那种不安更甚了。米歇尔没有上来。她会乐意看到米歇尔的——她几乎从不跟他说话——仅仅因为他是属于日常秩序中的人。她不爱说话，可不知怎的，她忽然很想有个人哪怕跟她说上一句话。四周——屋舍周围——一切声响、人声、脚步声——的骤然消失并不令人舒畅；可望着那团云，她想，要不了多久就会吵个够的。然而，她退回厨房时，迎面撞上一个声音，那声音以其尖锐骇人的特质，反倒叫她怀念起方才那沉闷的寂静来；那是屋子楼上一声尖叫，而据她所知，楼上只有阿尔莱特在睡觉。她想要穿过厨房走到楼梯脚下，积年的沉重一下子压到了这老妇人身上。她忽然觉得自己虚弱极了，几乎喘不上气来。紧接着，一个念头——“塞沃拉！他是不是在上头杀她？”——把她最后一点残存的体力也麻痹了。还能是别的什么呢？她在最初的打击下像中弹一样跌进一把椅子里，发现自己动弹不得了。只有脑子还在转动，她抬起双手捂住眼睛，仿佛要挡住楼上那些惨象。她再也没有听见楼上传来任何声响。阿尔莱特死了。她想，现在轮到她了。她的肉身在蛮横的暴力面前瑟缩，她那疲惫的灵魂却热切地盼着终局的到来。让他来吧！让这一切终于了结吧，头上挨一下子也好，胸口捅一刀也罢。她没有勇气把手从眼睛上挪开。她等着。可大约过了一分钟——她觉得漫长得没有尽头——她听见头顶响起了急促的脚步声。阿尔莱特在到处跑。凯瑟琳挪开手，正要起身，便听见楼梯顶上以绝望的声调喊出了佩罗尔的名字。然后，仅仅停了最短的一瞬，又是一声“佩罗尔，佩罗尔！”接着是跑下楼的脚步声。门被撞开之前，门外又是一声尖叫：“佩罗尔！”是谁在追她？凯瑟琳勉强站了起来。她一只手撑着桌子稳住身子，迎面朝着她外甥女——那姑娘一头散发飞扬，眼里是近乎癫狂的神色，冲进了厨房。
+上头农庄里，凯瑟琳也听见了那不祥的闷雷，走到正厅门口。从那儿她能看见那团紫色的云本身，翻卷着，凝实而厚重，它那不祥的阴影笼罩着群山。风暴的逼近，使她独自一人在屋里的那种不安更甚了。米歇尔没有上来。她会乐意看到米歇尔的——她几乎从不跟他说话——仅仅因为他是属于日常秩序中的人。她不爱说话，可不知怎的，她忽然很想有个人哪怕跟她说上一句话。四周——屋舍周围——一切声响、人声、脚步声——的骤然消失并不令人舒畅；可望着那团云，她想，要不了多久就会吵个够的。然而，她退回厨房时，迎面撞上一个声音，那声音以其尖锐骇人的特质，反倒叫她怀念起方才那沉闷的寂静来；那是屋子楼上一声尖叫，而据她所知，楼上只有阿尔莱特在睡觉。她想要穿过厨房走到楼梯脚下，积年的沉重一下子压到了这老妇人身上。她忽然觉得自己虚弱极了，几乎喘不上气来。紧接着，一个念头——“塞沃拉！他是不是在上头杀她？”——把她最后一点残存的体力也麻痹了。还能是别的什么呢？她在最初的打击下像中弹一样跌进一把椅子里，发现自己动弹不得了。只有脑子还在转动，她抬起双手捂住眼睛，仿佛要挡住楼上那些惨象。她再也没有听见楼上传来任何声响。阿尔莱特死了。她想，现在轮到她了。她的肉身在蛮横的暴力面前瑟缩，她那疲惫的灵魂却热切地盼着终局的到来。让他来吧！让这一切终于了结吧，头上挨一下子也好，胸口捅一刀也罢。她没有勇气把手从眼睛上挪开。她等着。可大约过了一分钟——她觉得漫长得没有尽头——她听见头顶响起了急促的脚步声。阿尔莱特在到处跑。凯瑟琳挪开手，正要起身，便听见楼梯顶上以绝望的声调喊出了佩罗尔的名字。然后，仅仅停了最短的一瞬，又是一声“佩罗尔，佩罗尔！”接着是跑下楼的脚步声。门被撞开之前，门外又是一声尖叫：“佩罗尔！”是谁在追她？凯瑟琳勉强站了起来。她一只手撑着桌子稳住身子，迎面朝着她侄女——那姑娘一头散发飞扬，眼里是近乎癫狂的神色，冲进了厨房。
 
 ===Original===
 The staircase door had slammed to behind her. Nobody was pursuing her; and Catherine, putting forth her lean brown arm, arrested Arlette’s flight with such a jerk that the two women swung against each other. She seized her niece by the shoulders.
@@ -428,7 +422,7 @@ The old woman gave her niece a little shake. “Dreams are nothing,” she said.
 She became still in a moment and then whispered: “No, Eugène.”
 
 ===Chinese===
-楼梯间的门在她身后砰地关上了。并没有人在追她；凯瑟琳伸出她那只干瘦的棕色胳膊，一把拽住了阿尔莱特的奔逃，那股猛劲使两个女人撞到了一起。她抓住外甥女的肩膀。
+楼梯间的门在她身后砰地关上了。并没有人在追她；凯瑟琳伸出她那只干瘦的棕色胳膊，一把拽住了阿尔莱特的奔逃，那股猛劲使两个女人撞到了一起。她抓住侄女的肩膀。
 
 “这是怎么了，老天爷？你这是要往哪儿冲？”她喊道，另一个像是忽然被抽空了力气，低声说：
 
@@ -436,7 +430,7 @@ She became still in a moment and then whispered: “No, Eugène.”
 
 此刻，笼罩在屋顶上的那团乌云使厨房暗了下来。有一道微弱的闪电，和一声遥远的低沉雷响。
 
-老妇人轻轻摇了摇外甥女。“梦算不了什么，”她说，“你现在醒了。……”凯瑟琳心里确实这么想：再没有哪个梦能比那些漫长的清醒时辰里攥住人的现实更可怕了。
+老妇人轻轻摇了摇侄女。“梦算不了什么，”她说，“你现在醒了。……”凯瑟琳心里确实这么想：再没有哪个梦能比那些漫长的清醒时辰里攥住人的现实更可怕了。
 
 “他们在杀他。”阿尔莱特呻吟道，开始在姑母怀里发抖、挣扎。“我告诉你，他们在杀他。”
 
@@ -460,11 +454,11 @@ Catherine’s face wore a look of unflinching patience. “He has departed on se
 
 凯瑟琳确实不知道中尉走的是哪条路。她心里很明白，“他”指的是雷亚尔。
 
-她说：“他走了很久了。”抓住外甥女的胳膊，竭力稳住自己的声音补了一句：“他会回来的，阿尔莱特——什么也拦不住他回到你身边。”
+她说：“他走了很久了。”抓住侄女的胳膊，竭力稳住自己的声音补了一句：“他会回来的，阿尔莱特——什么也拦不住他回到你身边。”
 
 阿尔莱特像是机械地喃喃念着那个有魔力的名字：“佩罗尔，佩罗尔！”然后叫道：“我现在就要欧仁。这会儿就要。”
 
-凯瑟琳脸上是一副不屈不挠的忍耐。“他执行公务去了。”她说。她外甥女用一双乌黑、深沉、纹丝不动的大眼睛望着她，用力而失魂落魄地说：“你和佩罗尔一直在合谋夺走我的理智。可我知道怎么让那个老头儿把他交出来。他是我的！”她发狂似地转过身，像一个在致命危险中寻找生路的人，不管不顾地冲了出去。
+凯瑟琳脸上是一副不屈不挠的忍耐。“他执行公务去了。”她说。她侄女用一双乌黑、深沉、纹丝不动的大眼睛望着她，用力而失魂落魄地说：“你和佩罗尔一直在合谋夺走我的理智。可我知道怎么让那个老头儿把他交出来。他是我的！”她发狂似地转过身，像一个在致命危险中寻找生路的人，不管不顾地冲了出去。
 
 ===Original===
 About Escampobar the air was murky but calm and the silence was so profound that it was possible to hear the first heavy drops of rain striking the ground. In the intimidating shadow of the storm-cloud, Arlette stood irresolute for a moment, but it was to Peyrol, the man of mystery and power, that her thoughts turned. She was ready to embrace his knees, to entreat and to scold. “Peyrol, Peyrol!” she cried twice, and lent her ear as if expecting an answer. Then she shouted: “I want him back.”
@@ -644,7 +638,7 @@ Peyrol murmured: “She has not forgotten how to walk the seas.” His unsubdued
 ===Chinese===
 塔尔塔纳一驶出海湾，便更真切地感受到了风的分量，轻快地向前窜去。米歇尔那毛茸茸的脸上浮现出一丝隐约满足的笑意。
 
-“她感应到海了。”佩罗尔说，他正享受着他的船飞快的航速。“这跟你的礁湖可不一样，米歇尔。”
+“她感应到海了。”佩罗尔说，他正享受着他的船飞快的航速。“这跟你的潟湖可不一样，米歇尔。”
 
 “可不是。”米歇尔以应有的庄重说道。
 
@@ -686,7 +680,7 @@ At that moment Réal, amazed at finding no tartane in the basin, was running mad
 The rain had ceased. Above his head the unbroken mass of clouds moved to the eastward, and he moved in the same direction, as if he too were driven by the wind up the hillside, towards the lookout. When he reached the spot and, gasping, flung one arm round the trunk of the leaning tree, the only thing he was aware of during the sombre pause in the unrest of the elements was the distracting turmoil of his thoughts. After a moment he perceived through the rain the English ship with her topsails lowered on the caps, forging ahead slowly across the northern entrance of the Petite Passe. His distress fastened insanely on the notion of there being a connection between that enemy ship and Peyrol’s inexplicable conduct. That old man had always meant to go himself! And when a moment after, looking to the southward, he made out the shadow of the tartane coming round the land in the midst of another squall, he muttered to himself a bitter “Of course!” She had both her sails set. Peyrol was indeed pressing her to the utmost in his shameful haste to traffic with the enemy. The truth was that from the position in which Réal first saw him, Peyrol could not yet see the English ship, and held confidently on his course up the middle of the strait. The man-of-war and the little tartane saw each other quite unexpectedly at a distance that was very little over a mile. Peyrol’s heart flew into his mouth at finding himself so close to the enemy. On board the *Amelia* at first no notice was taken. It was simply a tartane making for shelter on the north side of Porquerolles. But when Peyrol suddenly altered his course, the master of the man-of-war noticing the manoeuvre, took up the long glass for a look. Captain Vincent was on deck and agreed with the master’s remark that “there was a craft acting suspiciously.” Before the *Amelia* could come round in the heavy squall, Peyrol was already under the battery of Porquerolles and, so far, safe from capture. Captain Vincent had no mind to bring his ship within reach of the battery and risk damage to his rigging or hull for the sake of a small coaster. However, the tale brought on board by Symons of his discovery of a hidden craft, of his capture, and his wonderful escape, had made every tartane an object of interest to the whole ship’s company. The *Amelia* remained hove to in the strait while her officers watched the lateen sails gliding to and fro under the protecting muzzles of the guns. Captain Vincent himself had been impressed by Peyrol’s manoeuvre. Coasting craft, as a rule, were not afraid of the *Amelia*. After taking a few turns on the quarterdeck he ordered Symons to be called aft.
 
 ===Chinese===
-雨已经停了。头顶上方那一整块绵密的云向东移动着，他也朝同一方向移动，仿佛他也被风驱赶着上了山坡，朝瞭望台走去。等他到了那儿，气喘吁吁地一把抱住那棵歪斜树的树干时，在天地万物的躁动之中这一段阴沉的停歇里，他唯一意识到的，便是自己脑子里那纷乱翻腾的折磨。过了一会儿，他透过雨幕辨出了那艘英国船，她的中桅帆已收降在桅肩上，正缓缓地驶过小水道的北口。他的痛苦发疯似地抓住了这么一个念头：那艘敌船和佩罗尔那不可理喻的举动之间一定有某种联系。那个老头子一直都打算自己去！而紧接着，当他朝南望去，辨出塔尔塔纳的影子在另一阵飑中绕过海岬而来时，他苦涩地自言自语了一句：“果然！”她张着两面帆。佩罗尔确实在可耻地急于和敌人做交易而把她逼到了极限。事实是，从雷亚尔最初看到他的那个位置，佩罗尔还看不见那艘英国船，正信心十足地沿着海峡中间的航道前进。那艘军舰和那条小塔尔塔纳彼此在仅一英里多一点的距离上毫无防备地发现了对方。发现自己离敌人这么近，佩罗尔的心一下子提到了嗓子眼。在阿米莉亚号（*Amelia*）上，起初谁也没在意。那不过是一条驶向波克罗勒岛北面避风的塔尔塔纳罢了。可当佩罗尔忽然改变航向时，军舰的航海长注意到了这一举动，拿起长筒望远镜望了望。文森特舰长在甲板上，赞同航海长“有一条船举止可疑”的说法。还没等阿米莉亚号在这场猛烈的飑中转过来，佩罗尔已驶到了波克罗勒岛炮台的掩护之下，暂且安全了。文森特舰长无意为了一条沿海小船而把他的军舰开进炮台的射程，冒着索具或船体受损的风险。然而，西蒙斯（Symons）带回船上的那段故事——他如何发现一条藏匿的船、如何被俘、又如何神奇地逃脱——已使每一条塔尔塔纳都成了全船上下关注的目标。阿米莉亚号停舵飘留在海峡里，军官们注视着那三角帆在炮口掩护下来回滑行。文森特舰长本人对佩罗尔的操纵也印象深刻。沿海的小船通常是不怕阿米莉亚号的。他在后甲板来回踱了几圈之后，下令把西蒙斯叫到船尾来。
+雨已经停了。头顶上方那一整块绵密的云向东移动着，他也朝同一方向移动，仿佛他也被风驱赶着上了山坡，朝瞭望台走去。等他到了那儿，气喘吁吁地一把抱住那棵歪斜树的树干时，在天地万物的躁动之中这一段阴沉的停歇里，他唯一意识到的，便是自己脑子里那纷乱翻腾的折磨。过了一会儿，他透过雨幕辨出了那艘英国船，她的中桅帆已收降在桅肩上，正缓缓地驶过小海峡的北口。他的痛苦发疯似地抓住了这么一个念头：那艘敌船和佩罗尔那不可理喻的举动之间一定有某种联系。那个老头子一直都打算自己去！而紧接着，当他朝南望去，辨出塔尔塔纳的影子在另一阵飑中绕过海岬而来时，他苦涩地自言自语了一句：“果然！”她张着两面帆。佩罗尔确实在可耻地急于和敌人做交易而把她逼到了极限。事实是，从雷亚尔最初看到他的那个位置，佩罗尔还看不见那艘英国船，正信心十足地沿着海峡中间的航道前进。那艘军舰和那条小塔尔塔纳彼此在仅一英里多一点的距离上毫无防备地发现了对方。发现自己离敌人这么近，佩罗尔的心一下子提到了嗓子眼。在阿米莉亚号（*Amelia*）上，起初谁也没在意。那不过是一条驶向波克罗勒岛北面避风的塔尔塔纳罢了。可当佩罗尔忽然改变航向时，军舰的航海长注意到了这一举动，拿起长筒望远镜望了望。文森特舰长在甲板上，赞同航海长“有一条船举止可疑”的说法。还没等阿米莉亚号在这场猛烈的飑中转过来，佩罗尔已驶到了波克罗勒岛炮台的掩护之下，暂且安全了。文森特舰长无意为了一条沿海小船而把他的军舰开进炮台的射程，冒着索具或船体受损的风险。然而，西蒙斯（Symons）带回船上的那段故事——他如何发现一条藏匿的船、如何被俘、又如何神奇地逃脱——已使每一条塔尔塔纳都成了全船上下关注的目标。阿米莉亚号停舵飘留在海峡里，军官们注视着那三角帆在炮口掩护下来回滑行。文森特舰长本人对佩罗尔的操纵也印象深刻。沿海的小船通常是不怕阿米莉亚号的。他在后甲板来回踱了几圈之后，下令把西蒙斯叫到船尾来。
 
 ===Original===
 The hero of a unique and mysterious adventure, which had been the only subject of talk on board the corvette for the last twenty-four hours, came along rolling, hat in hand, and enjoying a secret sense of his importance.
@@ -730,7 +724,7 @@ Arlette, stimulated by the short glimpse of Réal at the kitchen door, whom she 
 “Tomorrow you and I will have to walk down to the church.”
 
 ===Chinese===
-在塔尔塔纳上，佩罗尔对那艘军舰的举动做出了自己的解读。他的目的已经达到。那艘轻巡洋舰已把他锁定为猎物。对此确认无疑之后，佩罗尔便窥准时机，趁着一阵绵长的飑——雨密得足以模糊英国船的身形——离开了炮台的庇护，去牵着那英国人的鼻子兜圈子，维持住自己那副急于逃避捕获的人设。
+在塔尔塔纳上，佩罗尔对那艘军舰的举动做出了自己的解读。他的目的已经达到。那艘轻巡洋舰已把他锁定为猎物。对此确认无疑之后，佩罗尔便窥准时机，趁着一阵绵长的飑——雨密得足以模糊英国船的身形——离开了炮台的庇护，去牵着那英国人的鼻子兜圈子，维持住自己那副急于逃避捕获的模样。
 
 雷亚尔从瞭望台上，在渐稀的雨幕中看见那尖尖的三角帆绕过波克罗勒岛的北端，消失在陆地后面。过了一阵，阿米莉亚号张帆的方式毫无疑问地表明她要追击了。她高耸的帆幕不久也被波克罗勒岛的陆地遮住了。她消失之后，雷亚尔转向阿尔莱特。
 

@@ -9,11 +9,12 @@ For some moments after I had perused the curious epistle Mr. Wetherell had brou
 “You think so?”
 “I do indeed. But I think when the Inspector arrives it would be just as well to show it to him. What do you say?”
 ===Chinese===
+
 我把韦瑟雷尔先生拿到我房里来的那封奇怪书信细细读过之后，有好一会儿都沉浸在沉思之中。
 “你怎么看这件事？”我的同伴问道。
 “我不知道该说什么，”我答道，又把信看了一遍。“不过有一件事是肯定的：尽管它的措辞古怪，写信人的用意却是要你认真对待。”
 “你这样想？”
-“确实如此。不过我想，等警察督察（Inspector）到了，不妨把信拿给他看看。你说呢？
+“确实如此。不过我想，等督察到了，不妨把信拿给他看看。你说呢？”
 
 ===Original===
 “I agree with you. Let us defer consideration of it until we see him.”
@@ -22,9 +23,10 @@ When, an hour later, the Inspector put in an appearance, the letter was accordin
 I took it out of my pocket and handed it to him. He then placed it on the table side by side with the letter, and through a magnifying-glass scrutinised both carefully. Having done so, he asked for the envelope in which it had arrived. Mr. Wetherell had thrown it into the wastepaper basket, but a moment’s search brought it to light. Again he scrutinised both the first envelope and the letter, and then compared them with the second cover.
 “Yes, I thought so,” he said. “This letter was written either by Nikola, or at his desire. The paper is the same as that he purchased at the stationer’s shop we visited.”
 ===Chinese===
+
 “我同意你的看法。咱们就等见到他再议吧。”
 一个钟头后，督察到了，那封信便被摆到他面前，请他发表意见。他把信从头到尾读了一遍，未作任何评论，又仔细察看了笔迹和签名，最后把信举到灯下照了照。做完这些，他转向我说道：
-“哈特拉斯先生，咱们在「金丝雀鸟」旅馆找到的那个信封，你带在身上吗？”
+“哈特拉斯先生，咱们在“金丝雀鸟”旅馆找到的那个信封，你带在身上吗？”
 我把它从口袋里掏出来递给他。他把信封摆在桌上，与那封信并排放着，用放大镜仔细审视二者。看完之后，他又要装信寄来的那个信封。韦瑟雷尔先生原把它扔进了废纸篓，稍一翻找便找了出来。他把头一个信封和信又审视了一遍，然后拿它们与第二只信封比对。
 “不错，我料想就是如此，”他说，“这封信不是尼古拉亲笔所写，就是照他的意思写的。信纸与咱们去过的那家文具店里他买下的一模一样。”
 
@@ -128,10 +130,11 @@ The footman thereupon left the room, while both Mr. Wetherell and I stared at t
 “You mean that he is in Nikola’s employ? Then why don’t you arrest him?”
 “Because I want to be quite certain first. I said that about the money because, if he is Nikola’s agent, he will carry the information to him, and by so doing keep your daughter in Sydney for at least a day longer. Do you see?”
 ===Chinese===
+
 “问完了。好了，韦瑟雷尔先生，我看咱们最好着手去银行把那笔钱取出来。你可以下去了，伙计。”
 男仆随即退出房去，韦瑟雷尔先生和我都愕然望着督察。他笑了。
 “你们是在奇怪我为什么说那句话，”他终于开口道。
-“我得承认，这话确实让我觉得蹊跷，”韦瑟雷尔答道，“那么我告诉你，我这样说是有用意的。你注意到那年轻人进屋时、以及我把信封递给他时的脸色了吗？毫无疑问，他是知情的。”
+“我得承认，这话确实让我觉得蹊跷。”韦瑟雷尔答道。“那么我告诉你，我这样说是有用意的。你注意到那年轻人进屋时、以及我把信封递给他时的脸色了吗？毫无疑问，他是知情的。”
 “你是说，他是尼古拉雇下的人？那为什么不当场逮捕他？”
 “因为我要先拿到十足的确证。我提那笔钱，是因为他若是尼古拉的坐探，就会把消息传过去，这么一来，你女儿就得在悉尼多留至少一天。明白了吗？”
 
@@ -205,11 +208,12 @@ To this my companion immediately answered, not however without a tremble in his 
 “Can you see if I hold it up?” asked Mr. Wetherell. As he spoke a long black boat came into view on the other side of our questioner, and pulled slowly towards him. It was the police boat.
 “No, I don’t want to see,” said the voice again. “But this is the message I was to give you. Pull in towards Circular Quay and find the *Maid of the Mist* barque. Go aboard her, and take your money down into the cuddy. There you’ll get your answer.”
 ===Chinese===
+
 “韦瑟雷尔先生在船上吗？”
 我的同伴应声答道，只是嗓音不免发颤：“在，我在这儿！”
 “钱都备齐了？”
 “我举起来你看得见吗？”韦瑟雷尔先生问。正说话间，问话人那一侧又出现了一条长长的黑色船影，慢慢朝他划近。那是警用船。
-“不用，我不想看，”那声音又说道，“可我受托要带给你这句话：往环形码头（Circular Quay）方向划进去，找到「雾中少女」号（*Maid of the Mist*）三桅帆船。上船去，把钱带到船尾小舱（cuddy）里。你自会在那里得到答复。”
+“不用，我不想看，”那声音又说道，“可我受托要带给你这句话：往环形码头（Circular Quay）方向划进去，找到“雾中少女”号（*Maid of the Mist*）三桅帆船。上船去，把钱带到船尾小舱（cuddy）里。你自会在那里得到答复。”
 
 ===Original===
 “Nothing more?” cried Mr. Wetherell.
@@ -231,9 +235,10 @@ At the same moment the police boat pulled up alongside him and made fast. I saw 
 The Inspector turned to the water police.
 “Does any man here know James Burbidge?”
 ===Chinese===
+
 “什么——你是说这条口信？”
 “对，就说这条口信。从哪儿捎来的？谁交给你的？”
-“嗐，你们放我走，我就一五一十全告诉你们，”那人嘟囔道，“今儿傍晚擦黑的时候，我正在「母鸡与小鸡」酒馆（Hen and Chickens）里，跟一个朋友喝一杯烈酒（nobbler）。一会儿进来一个披斗篷的家伙。他朝我招手叫我出去，说：‘想不想挣一枚索弗林（sufring）？’——索弗林就是二十先令。我就说：‘哎呀，可想挣啦！’他又说：‘那好，你今儿夜里出海港，十点钟到鲨鱼角（Shark Point）下面，成不成？’我说成，这不就来了嘛。‘你在那儿会看见一条船，里头坐着个老绅士，’他说，‘他会擦三根火柴，你也照样擦三根。然后问他是不是韦瑟雷尔先生。他要是说“是”，就问他钱备齐了没有？他要是也答“是”，就叫他往环形码头方向划，去找「雾中少女」号三桅帆船。叫他带着钱下到船尾小舱，他自会在那里得到答复。’句句是实话，老天作证！我真不明白，你们凭什么要抓我们这样的老实人。”
+“嗐，你们放我走，我就一五一十全告诉你们，”那人嘟囔道，“今儿傍晚擦黑的时候，我正在“母鸡与小鸡”酒馆（Hen and Chickens）里，跟一个朋友喝一杯烈酒（nobbler）。一会儿进来一个披斗篷的家伙。他朝我招手叫我出去，说：‘想不想挣一枚索弗林（sufring）？’——索弗林就是二十先令。我就说：‘哎呀，可想挣啦！’他又说：‘那好，你今儿夜里出海港，十点钟到鲨鱼角（Shark Point）下面，成不成？’我说成，这不就来了嘛。‘你在那儿会看见一条船，里头坐着个老绅士，’他说，‘他会擦三根火柴，你也照样擦三根。然后问他是不是韦瑟雷尔先生。他要是说“是”，就问他钱备齐了没有？他要是也答“是”，就叫他往环形码头方向划，去找“雾中少女”号三桅帆船。叫他带着钱下到船尾小舱，他自会在那里得到答复。’句句是实话，老天作证！我真不明白，你们凭什么要抓我们这样的老实人。”
 督察转向水上警察。
 “你们有谁认得詹姆斯·伯比奇？”
 
@@ -244,9 +249,10 @@ Two or three voices immediately answered in the affirmative, and this seemed to 
 “Perfectly. But how are we to know the vessel?”
 “Well, the better plan would be for you to follow us. We’ll pull to within a hundred yards of her. I learn from one of my men here that she’s painted white, so you’ll have no difficulty in recognising her.”
 ===Chinese===
+
 立刻有两三个人应声说认得，这位警官似乎就此拿定了主意，又转向那船夫说：“既然我手下有人认得你，这一遭就放你过去。不过为你自己着想，回家去，嘴里守严实些。”说完他爬回自己船上，吩咐那人离开。说时迟那时快，那人已没了踪影。我们随即靠上警用船。
 “督察先生，咱们接下来怎么办？”韦瑟雷尔先生问。
-“立刻去找「雾中少女」号。那是一条无人的空船，正待价而沽。先生，你和你的同伴上船去，下到船尾小舱。不过钱不要带上。等你们一下去，我们就靠过来，等他们一伙里被你们派上来取钱的人出舱来拿钱币，我们就一把揪住他，再来接应你们。明白吗？”
+“立刻去找“雾中少女”号。那是一条无人的空船，正待价而沽。先生，你和你的同伴上船去，下到船尾小舱。不过钱不要带上。等你们一下去，我们就靠过来，等他们一伙里被你们派上来取钱的人出舱来拿钱币，我们就一把揪住他，再来接应你们。明白吗？”
 “完全明白。可我们怎么认出那条船呢？”
 “唔，最稳妥的办法是你们跟在我们后面。我们会划到离她一百码之内。据我手下一个弟兄说，她通体漆成白色，认出她不难。”
 
@@ -361,10 +367,11 @@ The passage was in total darkness; but I could make out where the door of the ro
 “I know that, too, my dear. Nicely they was sold. Ha! ha!” She chuckled like an old fiend, and then began to cut up another pipe of tobacco in the palm of her hand like a man. She smoked negro head, and the reek of it came out through the keyhole to me. But the younger woman was evidently impatient, for she rose and said:﻿—
 “When do they sail with the girl, Sally?”
 ===Chinese===
-“就是那帮差人（coppers）天一亮就要出动去找「快乐公爵夫人」号（*Merry Duchess*）。是我亲耳听督察说的。”
+
+“就是那帮差人（coppers）天一亮就要出动去找“快乐公爵夫人”号（*Merry Duchess*）。是我亲耳听督察说的。”
 “天一亮，是吗？”老妖婆沙着嗓子说，“好哇，我祝他们搜得开心，真祝他们——他们这起子人！还有别的消息吗，亲爱的？”
 “老爷和哈特拉斯那个瘦长条子今儿夜里出海港去了。老头子带回家好些钱袋，可里头装的尽是假货。”
-“这个我也知道，亲爱的。他们可叫人耍得漂亮。哈！哈！”她像个老妖怪似的咯咯笑起来，随后又像男人那样，在掌心里裁起一斗新的烟丝。她抽的是「黑鬼头」（negro head）板烟，那股烟气从锁孔里直冲我鼻子。年轻些的女人显然等得不耐烦了，起身说道：
+“这个我也知道，亲爱的。他们可叫人耍得漂亮。哈！哈！”她像个老妖怪似的咯咯笑起来，随后又像男人那样，在掌心里裁起一斗新的烟丝。她抽的是“黑鬼头”（negro head）板烟，那股烟气从锁孔里直冲我鼻子。年轻些的女人显然等得不耐烦了，起身说道：
 “他们什么时候带着那姑娘开船，萨莉（Sally）？”
 
 ===Original===
@@ -671,10 +678,11 @@ I took it up from the table and read it through, hardly able to believe my eyes.
 “Thank you. And, by the way, my correspondents have desired me on their behalf to pay in to your account at the Oceania the sum of five thousand pounds. This I will do today.”
 “I am obliged to you. Now I think I must be going. To tell the truth, I hardly know whether I am standing on my head or my heels.”
 ===Chinese===
+
 “务必如此。今天下午我就要离开悉尼去群岛，去一两个星期。回来后要我签什么文件都行。”
 “我记下了。那么您在悉尼的地址是——”
 “波茨角（Potts Point），西尔维斯特·韦瑟雷尔阁下转交。”
-“谢谢。哦，对了，我的通信人还嘱托我，代他们将五千英镑存入您在「大洋洲」银行（the Oceania）的账户。此事我今天就办。”
+“谢谢。哦，对了，我的通信人还嘱托我，代他们将五千英镑存入您在“大洋洲”银行（the Oceania）的账户。此事我今天就办。”
 “有劳您了。我想我该告辞了。说实在的，我如今简直分不清东南西北了。”
 
 ===Original===

@@ -145,6 +145,7 @@ Psmith briefly recounted the adventures of the past few weeks.
 “We have mentioned the matter to certain of the force. They appeared tolerably interested, but showed no tendency to leap excitedly to our assistance. The New York policeman, Comrade Jackson, like all great men, is somewhat peculiar. If you go to a New York policeman and exhibit a black eye, he will examine it and express some admiration for the abilities of the citizen responsible for the same. If you press the matter, he becomes bored, and says, ‘Ain’t youse satisfied with what youse got? G’wan!’ His advice in such cases is good, and should be followed. No; since coming to this city I have developed a habit of taking care of myself, or employing private help. That is why I should like you, if you will, to come with me to call upon Comrade Jarvis. He is a person of considerable influence among that section of the populace which is endeavouring to smash in our occiputs. Indeed, I know of nobody who cuts a greater quantity of ice. If I can only enlist Comrade Jarvis’s assistance, all will be well. If you are through with your refreshment, shall we be moving in his direction? By the way, it will probably be necessary in the course of our interview to allude to you as one of our most eminent living cat-fanciers. You do not object? Remember that you have in your English home seventy-four fine cats, mostly Angoras. Are you on to that? Then let us be going. Comrade Maloney has given me the address. It is a goodish step down on the East side. I should like to take a taxi, but it might seem ostentatious. Let us walk.”
 
 ===Chinese===
+
 「另一些人还把我困在屋顶上，当了近一个钟头的树上猫。他们无疑是翻脸闹事了，杰克逊同志。」
 
 「我的天！快讲讲。」
@@ -153,7 +154,7 @@ Psmith briefly recounted the adventures of the past few weeks.
 
 「可是，老兄，」他讲完后迈克说，「你们究竟为什么不叫警察？」
 
-「我们已向警队中的几位提过这事。他们显得饶有兴致，却丝毫没有奋然跃起、赶来援救的意思。纽约警察，杰克逊同志，跟一切大人物一样，脾气有点特别。你去找纽约警察，出示一只乌青的眼眶，他会仔细察看，并对肇事市民的本事表示几分钦佩。你若再纠缠，他就烦了，说：『挨都挨了，还不满足？去去！』他在这类事上的忠告是金玉良言，应当遵从。不；自从来到这座城市，我养成了一种习惯：自己照管自己，或者雇私人帮手。正因如此，我想请你——若你愿意——陪我一道去拜访贾维斯同志。在正努力敲碎我们后脑勺的那部分民众中间，他是个颇有势力的人物。说实话，论『切冰』的本事，我不知道还有谁切得比他更多。只要能求得贾维斯同志相助，一切都会圆满。你若已用完点心，我们就朝他的方向进发？对了，面谈过程中，多半有必要把你介绍成当代最显赫的爱猫名家之一。你不反对吧？记住，你在英国的家里养着七十四只良种猫，多半是安哥拉猫。听明白了？那就走吧。马洛尼同志给了我地址。到下城东区有好一段路。我倒想坐出租车，又怕显得招摇。我们步行吧。」
+「我们已向警队中的几位提过这事。他们显得饶有兴致，却丝毫没有奋然跃起、赶来援救的意思。纽约警察，杰克逊同志，跟一切大人物一样，脾气有点特别。你去找纽约警察，出示一只乌青的眼眶，他会仔细察看，并对肇事市民的本事表示几分钦佩。你若再纠缠，他就烦了，说：『挨都挨了，还不满足？去去！』他在这类事上的忠告是金玉良言，应当遵从。不；自从来到这座城市，我养成了一种习惯：自己照管自己，或者雇私人帮手。正因如此，我想请你——若你愿意——陪我一道去拜访贾维斯同志。在正努力敲碎我们后脑勺的那部分民众中间，他是个颇有势力的人物。说实话，论『成气候』（行话所谓『切冰』）的本事，我不知道还有谁比他更大。只要能求得贾维斯同志相助，一切都会圆满。你若已用完点心，我们就朝他的方向进发？对了，面谈过程中，多半有必要把你介绍成当代最显赫的爱猫名家之一。你不反对吧？记住，你在英国的家里养着七十四只良种猫，多半是安哥拉猫。听明白了？那就走吧。马洛尼同志给了我地址。到下城东区有好一段路。我倒想坐出租车，又怕显得招摇。我们步行吧。」
 
 ===Original===
 ---

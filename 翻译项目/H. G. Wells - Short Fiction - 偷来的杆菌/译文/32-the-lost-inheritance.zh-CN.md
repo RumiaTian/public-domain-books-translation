@@ -72,7 +72,7 @@ I glanced at the shiny sleeve of his coat, and my eye travelled up to the frayed
 “Well, that was my uncle, and that was how he talked—to me, at any rate. With others about he seemed a bit shy. And he not only talked to me, but he gave me his books, books of six hundred pages or so, with cockeyed headings, ‘The Shrieking Sisterhood,’ ‘The Behemoth of Bigotry,’ ‘Crucibles and Cullenders,’ and so on. All very strong, and none of them original. The very last time but one that I saw him he gave me a book. He was feeling ill even then, and his hand shook and he was despondent. I noticed it because I was naturally on the lookout for those little symptoms. ‘My last book, Ted,’ he said. ‘My last book, my boy; my last word to the deaf and hardened nations;’ and I’m hanged if a tear didn’t go rolling down his yellow old cheek. He was regular crying because it was so nearly over, and he hadn’t only written about fifty-three books of rubbish. ‘I’ve sometimes thought, Ted’—he said, and stopped.”
 
 ===Chinese===
-"'等一会儿！'他会隔着肩膀喊。'等一会儿！《恰切的字眼》啊，您知道的，泰德，le mot juste（恰切的字眼）。正义之思以正义之言出之——啊哈！——环环相扣。好了，泰德，'他说着，在那张书桌转椅里一旋过身子，'少年英格兰（Young England）近来可好？'——这是他给我起的蠢绰号。
+"'等一会儿！'他会隔着肩膀喊。'等一会儿！“恰切的字眼”啊，您知道的，泰德，*le mot juste*。正义之思以正义之言出之——啊哈！——环环相扣。好了，泰德，'他说着，在那张书桌转椅里一旋过身子，'少年英格兰（Young England）近来可好？'——这是他给我起的蠢绰号。
 
 "这便是我那舅舅，他说话就是这个腔调——至少跟我说话是这样。有外人在场，他倒显得腼腆几分。他不但跟我唠叨，还把他的书塞给我——一本本六百来页的大厚书，书名古怪得离谱：《尖叫的姐妹会》（The Shrieking Sisterhood）、《偏执的巨兽》（The Behemoth of Bigotry）、《坩埚与漏勺》（Crucibles and Cullenders），等等。火气都挺足，却没一句是新鲜的。我见他的倒数第二回，他给了我一本书。那时他身子已经不爽快了，手直打颤，神情颓丧。这些我都留意到了，因为这种种小征候，我自然是要上心盯着的。'我最后一本书了，泰德，'他说，'最后一本啦，孩子；这是我对那些又聋又硬心肠的万国所说的最后一番话了。'——岂有此理，一颗泪珠竟当真顺着他那又黄又皱的老脸滚了下来。他是真的哭了——因为这一切眼看就要收场，而他写过的，满打满算也不过是五十三本废话而已。'我有时候想，泰德——'他说着，停住了。"
 

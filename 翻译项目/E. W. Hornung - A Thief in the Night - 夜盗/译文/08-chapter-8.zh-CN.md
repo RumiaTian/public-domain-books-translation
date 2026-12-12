@@ -340,7 +340,7 @@ So I panted as I rushed on tiptoe to the dressing-room. Raffles had the working 
 And, as I leaned against the bedroom door, handle in hand, while Raffles stooped to unscrew the gimlet and withdraw the wedge, I hit upon the ideal port in the storm that was evidently about to burst on our devoted heads. It was the last place in which they would look for a couple of expert cracksmen with no previous knowledge of the house. If only we could gain my haven unobserved, there we might lie in unsuspected hiding, and by the hour, if not for days and nights.
 
 ===Chinese===
-我手握把手，倚在卧室门上，趁拉夫尔斯弯腰旋出手锥、抽走楔子的工夫，想出了这场眼看要当头炸开的横祸里最理想的避风港。那是他们最不会去搜寻的地方——他们眼中的我们，是两个事先不识这宅子门径的老练窃贼，谁想得到往那儿去找。只要不被察觉地摸进我那处避难所，我们便可藏得无人起疑，藏上一两个钟头，藏上几天几夜也未可知。
+我手握把手，倚在卧室门上，趁拉夫尔斯弯腰旋出手锥、抽走楔子的工夫，想出了这场眼看要当头炸开的横祸里最理想的避风港。那是他们最不会去搜寻的地方——他们眼中的我们，是两个事先不识这宅子门径的老练撬锁贼，谁想得到往那儿去找。只要不被察觉地摸进我那处避难所，我们便可藏得无人起疑，藏上一两个钟头，藏上几天几夜也未可知。
 
 ===Original===
 Alas for that sanguine dream! The wedge was out, and Raffles on his feet behind me. I opened the door, and for a second the pair of us stood upon the threshold.
@@ -428,7 +428,7 @@ His magnanimity took me by the throat; without a word I led him to the one windo
 “You didn’t hit him?” I gasped, as the head disappeared, and we heard a crash in the corridor.
 
 ===Chinese===
-「给他们一记惊吓！」拉夫尔斯咬牙切齿地说。转瞬之间，他已拔出左轮，用枪柄砸碎那扇天窗，又一枪打在那颗探出的脑袋不到一码远的石板瓦上。而我相信，这是拉夫尔斯身为午夜响马的整个生涯里，放过的唯一一枪。
+「给他们一记惊吓！」拉夫尔斯咬牙切齿地说。转瞬之间，他已拔出左轮，用枪柄砸碎窗玻璃，又一枪打在那颗探出的脑袋不到一码远的石板瓦上。而我相信，这是拉夫尔斯身为午夜响马的整个生涯里，放过的唯一一枪。
 
 「你没打中他吧？」我倒抽一口气问，那颗脑袋已经缩了回去，走廊里又传来一声碎响。
 
@@ -603,7 +603,7 @@ We came out by the opposite gate to that by which we had stolen in. Sharp to the
 “Magnificent! They’ll scour every inch of that before they come back to their own garden. Come, Bunny, give me a leg up, and I’ll pull you after me in two ticks!”
 
 ===Chinese===
-「妙极！他们不回到自己园子里搜个底朝天，准会先把那林子的每一寸都犁一遍。来，邦尼，托我一把，两眨眼的工夫我就拉你上来！」
+「妙极！他们准会先把那林子的每一寸都犁一遍，才会回到自己园子里来搜。来，邦尼，托我一把，两眨眼的工夫我就拉你上来！」
 
 ===Original===
 There was indeed nothing better to be done; and, much as I loathed and dreaded entering the place again, I had already thought of a second sanctuary of old days, which might as well be put to the base uses of this disgraceful night. In a far corner of the garden, over a hundred yards from the house, a little ornamental lake had been dug within my own memory; its shores were shelving lawn and steep banks of rhododendrons; and among the rhododendrons nestled a tiny boathouse which had been my childish joy. It was half a dock for the dingy in which one plowed these miniature waters and half a bathing-box for those who preferred their morning tub among the goldfish. I could not think of a safer asylum than this, if we must spend the night upon the premises; and Raffles agreed with me when I had led him by sheltering shrubbery and perilous lawn to the diminutive chalet between the rhododendrons and the water.
@@ -649,7 +649,7 @@ I leaped to my feet, and the huge man clapped me playfully on the shoulder.
 The early train leaves the station in question at 6:20 a.m.; and that fine spring morning there was a police officer in a peaked cap to see it off; but he was too busy peering into the compartments for a pair of very swell mobsmen that he took no notice of the huge man in riding-clothes, who was obviously intoxicated, or the more insignificant but not less horsy character who had him in hand. The early train is due at Victoria at 8:28, but these worthies left it at Clapham Junction, and changed cabs more than once between Battersea and Piccadilly, and a few of their garments in each four-wheeler. It was barely nine o’clock when they sat together in the Albany, and might have been recognized once more as Raffles and myself.
 
 ===Chinese===
-这趟早班车，清晨 6 点 20 分自那个车站发车；那个明媚的春晨，站台上有位戴大檐帽的警官来送行；可他只顾往一格格车厢里张望，搜寻两个好生体面的飞贼，竟没留意那个分明醉了酒的骑装大汉，也没留意看住他的那个不起眼、却同样满身马味的角色。早班车 8 点 28 分应抵维多利亚（Victoria）站，可这两位爷在克拉珀姆枢纽站（Clapham Junction）便下了车，在巴特西（Battersea）与皮卡迪利（Piccadilly）之间不止换过一次马车，每乘一段四轮马车，便卸下几件行头。不到九点，两人已并肩坐在奥尔巴尼公寓里，重又能被认作拉夫尔斯和我了。
+这趟早班车，清晨 6 点 20 分自那个车站发车；那个明媚的春晨，站台上有位戴大檐帽的警官来送行；可他只顾往一格格车厢里张望，搜寻两个好生体面的衣冠窃贼，竟没留意那个分明醉了酒的骑装大汉，也没留意看住他的那个不起眼、却同样满身马味的角色。早班车 8 点 28 分应抵维多利亚（Victoria）站，可这两位爷在克拉珀姆枢纽站（Clapham Junction）便下了车，在巴特西（Battersea）与皮卡迪利（Piccadilly）之间不止换过一次马车，每乘一段四轮马车，便卸下几件行头。不到九点，两人已并肩坐在奥尔巴尼公寓里，重又能被认作拉夫尔斯和我了。
 
 ===Original===
 “And now,” said Raffles, “before we do anything else, let us turn out those little cases that we hadn’t time to open when we took them. I mean the ones I handed to you, Bunny. I had a look into mine in the garden, and I’m sorry to say there was nothing in them. The lady must have been wearing their proper contents.”
@@ -753,7 +753,7 @@ I shook my head. I had no idea, nor was I very eager for enlightenment.
 He withdrew a hand from either pocket of his crumpled dinner-jacket, and opened the pair under my nose. In one was a diamond tiara, and in the other a necklace of fine emeralds set in clusters of brilliants.
 
 ===Chinese===
-他从揉皱的晚宴上衣两只口袋里，各抽出一只手，在我鼻子底下把那对盒子打开。一只里，是钻石头冠；另一只里，是一条上好的绿宝石项链，一簇簇辉钻环着绿宝攒嵌。
+他从揉皱的晚宴上衣两只口袋里，各抽出一只手，在我鼻子底下摊开双手。一只手里，是钻石头冠；另一只手里，是一条上好的绿宝石项链，一簇簇辉钻环着绿宝攒嵌。
 
 ===Original===
 “You must try to forgive me, Bunny,” continued Raffles before I could speak. “I don’t say a word against what you did, or undid; in fact, now it’s all over, I am rather glad to think that you did try to undo it. But, my dear fellow, we had both risked life, limb, and liberty; and I had not your sentimental scruples. Why should I go empty away? If you want to know the inner history of my second visit to that good fellow’s dressing-room, drive home for a fresh kit and meet me at the Turkish bath in twenty minutes. I feel more than a little grubby, and we can have our breakfast in the cooling gallery. Besides, after a whole night in your old haunts, Bunny, it’s only in order to wind up in Northumberland Avenue.”

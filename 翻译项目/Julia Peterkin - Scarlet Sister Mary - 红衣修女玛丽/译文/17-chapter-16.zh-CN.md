@@ -1,4 +1,4 @@
-## XVI / 十六
+## XVI / 第十六章
 
 ===Original===
 With each morning the sun rose earlier, a great shining blossom that moved across the sky, making the day warmer and brighter. All the cabin doors and windows were flung wide open at dawn to let in the light and air. The men laughed and talked on their way to work. As soon as the women finished their household tasks, they sat on the doorsteps in the sunshine, sewing, gossiping, their eyes taking account of everything, their tongues scattering truthful news along with bits of scandal. Sunshine is good for everything and even the tiny babies were brought out to enjoy it as soon as the early morning chill was out of the air.

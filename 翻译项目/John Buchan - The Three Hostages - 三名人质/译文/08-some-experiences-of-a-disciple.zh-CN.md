@@ -4,7 +4,7 @@
 I didn’t see Sandy again, for he took the night train for Paris next evening, and I had to go down to Oxford that day to appear as a witness in a running-down case. But I found a note for me at the Club when I got back the following morning. It contained nothing except these words: “*Coverts drawn blank, no third person in house.*” I had not really hoped for anything from Sandy’s expedition to Palmyra Square, and thought no more about it.
 
 ===Chinese===
-我没再见到桑迪，因为第二天晚上他乘夜车去巴黎了，而我那天也得南下牛津，为一桩汽车撞人案出庭作证。第二天早晨回到俱乐部，我发现他给我留了一张字条，上面只有一句话：“围场搜遍无获，宅中并无第三人。”说实话，我本就没指望桑迪这趟帕尔米拉广场（Palmyra Square）之行能查出什么，看过也就丢开了。
+我没再见到桑迪，因为第二天晚上他乘夜车去巴黎了，而我那天也得去一趟牛津，为一桩汽车撞人案出庭作证。第二天早晨回到俱乐部，我发现他给我留了一张字条，上面只有一句话：“围场搜遍无获，宅中并无第三人。”说实话，我本就没指望桑迪这趟帕尔米拉广场（Palmyra Square）之行能查出什么，看过也就丢开了。
 
 ===Original===
 He didn’t return in a week, nor yet in a fortnight, and, realising that I had only a little more than two months to do my job in, I grew very impatient. But my time was pretty well filled with Medina, as you shall hear.

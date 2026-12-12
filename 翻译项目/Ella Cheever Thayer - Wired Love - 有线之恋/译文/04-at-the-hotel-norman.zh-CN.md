@@ -1,4 +1,4 @@
-## II At the Hotel Norman / II 诺曼旅馆
+## II At the Hotel Norman / 第二章 诺曼旅馆
 
 ===Original===
 Miss Nattie Rogers, telegraph operator, lived, as it were, in two worlds. The one her office, dingy and curtailed as to proportions, but from whence she could wander away through the medium of that slender telegraph wire, on a sort of electric wings, to distant cities and towns; where, although alone all day, she did not lack social intercourse, and where she could amuse herself if she chose, by listening to and speculating upon the many messages of joy or of sorrow, of business and of pleasure, constantly going over the wire. But the other world in which Miss Rogers lived was very different; the world bounded by the four walls of a back room at Miss Betsey Kling’s. It must be confessed that there are more pleasing views than sheds in greater or less degrees of dilapidation, a sickly grapevine, a line of flapping sheets, an overflowing ash barrel; sweeter sounds than the dulcet notes of old rag-men, the serenades of musical cats, or the strains of a cornet played upon at intervals from nine p.m. to twelve, with the evident purpose of exhausting superfluous air in the performer’s lungs. Perhaps, too, there was more agreeable company possible than Miss Betsey Kling.
@@ -8,11 +8,12 @@ Therefore, in the evening, Sunday and holiday, if not in the telegraphic world o
 Miss Betsey Kling, who, although in reduced circumstances, boasted of certain “blue blood,” inherited from dead and gone ancestors﻿—who perhaps would have been surprised could they have known at this late day how very genteel they were in life﻿—rented a flat in Hotel Norman, on the second floor, of which she let one room; not on account of the weekly emolument received therefrom, ah, no! but “for the sake of having someone for company.” In this respect she was truly a contrast to Mrs. Simonson, a hundred and seventy-five pound widow, who lived in the remaining suite of that floor, and who let every room she possibly could, in order, as she frankly confessed, to “make both ends meet.” For a constant struggle with the “ways and means” whereby to live had quite annihilated any superfluous gentility Mrs. Simonson might have had, excepting only one lingering remnant, that would never allow her to hang in the window one of those cheaply conspicuous placards, announcing:
 
 ===Chinese===
+
 报务员纳蒂·罗杰斯（Nattie Rogers）小姐，可以说生活在两个世界里。一个世界是她的电报局，屋子昏暗、地方局促；可她却能凭借那根纤细的电线路做媒介，像插上一双电的翅膀，遨游到远方的城市与乡镇。在那里，她虽然整日孤身一人，却并不缺少社交往来；只要愿意，她尽可以自得其乐——旁听那些源源不断在线路上往来的电文，或喜或悲、或公务或游乐，再暗自揣想其中的故事。但罗杰斯小姐生活的另一个世界可就大不相同了：那是个被贝琪·克林（Betsey Kling）小姐家后屋四堵墙框出来的天地。必须承认，比这耐看的景致有的是——破败程度不一的棚屋、一架病恹恹的葡萄藤、一排噼啪乱舞的床单、一只满得冒尖的煤灰桶；比这动听的声音也多得是——收破烂老头那婉转的吆喝、猫儿们的小夜曲，外加一支短号，从晚上九点到十二点隔三差五地吹上一段，吹奏者分明是存心要把肺里多余的气放个干净才罢休。再者，比贝琪·克林小姐更可意的伴儿，多半也找得出来。
 
-因此，一到晚上、星期天和节假日，罗杰斯小姐既然不在她的电报世界里，孤独，还有那种俗称“忧郁”的不快之感，便往往不请自来。
+因此，一到晚上、星期天和节假日，罗杰斯小姐既然不在她的电报世界里，孤独，还有那种俗称「忧郁」的不快之感，便往往不请自来。
 
-贝琪·克林小姐家境虽已败落，却夸耀自己身负几分“蓝血”，是从早已作古的先人那里承袭来的——这些先人倘若泉下有知，晓得到头来自己在世时竟是这般有教养，怕是也要大吃一惊。她在诺曼旅馆（Hotel Norman）二楼租了一套房间，分出一间转租；倒不是为了每周从那上面收几个房钱，啊，才不呢！而是“图个有人做伴儿”。在这一点上，她真是西蒙森太太（Mrs. Simonson）的对照——那位体重一百七十五磅的寡妇住在同一层剩下的那套房间里，凡能出租的屋子一概不放空，照她坦白的说法，是为了“收支两抵”。因为常年为糊口的“生计门路”苦苦挣扎，西蒙森太太身上多余的风雅早已扫荡一空，只剩下一星半点的残余：那就是她死也不肯在窗前挂出一块价钱便宜、扎眼招摇的告示牌，宣布——
+贝琪·克林小姐家境虽已败落，却夸耀自己身负几分「蓝血」，是从早已作古的先人那里承袭来的——这些先人倘若泉下有知，晓得到头来自己在世时竟是这般有教养，怕是也要大吃一惊。她在诺曼旅馆（Hotel Norman）二楼租了一套房间，分出一间转租；倒不是为了每周从那上面收几个房钱，啊，才不呢！而是「图个有人做伴儿」。在这一点上，她真是西蒙森太太（Mrs. Simonson）的对照——那位体重一百七十五磅的寡妇住在同一层剩下的那套房间里，凡能出租的屋子一概不放空，照她坦白的说法，是为了「收支两抵」。因为常年为糊口的「生计门路」苦苦挣扎，西蒙森太太身上多余的风雅早已扫荡一空，只剩下一星半点的残余：那就是她死也不肯在窗前挂出一块价钱便宜、扎眼招摇的告示牌，宣布——
 
 ===Original===
 “Rooms to Let.”
@@ -20,9 +21,10 @@ Miss Betsey Kling, who, although in reduced circumstances, boasted of certain �
 Miss Betsey Kling was a spinster﻿—not because she liked it, but on account of circumstances over which she had no control﻿—and her principal object in life, outside of the never-expressed, but much thought-of one of finding her other self, like her, astray, was to keep watch and ward over the affairs of the occupants of neighboring flats, and see that they conducted themselves with the propriety becoming the neighbors of so very genteel and unexceptionable a person as Miss Betsey Kling. In pursuit of this occupation she was addicted to sudden and silent appearances, much after the manner of materialized spirits, at windows opening into the hall, and doors carelessly left ajar. She was, however, afflicted with a chronic cold, that somewhat interfered with her ability to become a first-class listener, on account of its producing an incessant sniffle and spasms of violent sneezing.
 
 ===Chinese===
-“出租房间。”
 
-贝琪·克林小姐是个老姑娘——并非出于自愿，而是为无可奈何的境遇所迫——她一生的头等大事，除了那桩从不说出口、却时时萦绕心头的念想：寻一个跟她一样流落无着的“另一半”，便是监守左邻右舍各家房客的事务，务使他们的一举一动，都配得上给贝琪·克林小姐这般极其高雅、无可挑剔的人物做邻居。为履行这项职责，她惯于突然无声无息地现身，那做派活像显形的精灵——专挑朝过道开的窗口和没关严的门缝。只可惜她染着慢性伤风，鼻涕不断，喷嚏连连，多少耽误了她成为一名头等的偷听家。
+「出租房间。」
+
+贝琪·克林小姐是个老姑娘——并非出于自愿，而是为无可奈何的境遇所迫——她一生的头等大事，除了那桩从不说出口、却时时萦绕心头的念想：寻一个跟她一样流落无着的「另一半」，便是监守左邻右舍各家房客的事务，务使他们的一举一动，都配得上给贝琪·克林小姐这般极其高雅、无可挑剔的人物做邻居。为履行这项职责，她惯于突然无声无息地现身，那做派活像显形的精灵——专挑朝过道开的窗口和没关严的门缝。只可惜她染着慢性伤风，鼻涕不断，喷嚏连连，多少耽误了她成为一名头等的偷听家。
 
 ===Original===
 Miss Rogers going home to that back room of hers, found herself still pondering upon the probable sex of C. Rather to her own chagrin, when she caught her thoughts thus straying, too; for she had a certain scorn of anything pertaining to trivial sentiment. A little scorn of herself she also had sometimes. In fact, her desires reached beyond the obtaining of the everyday commonplaces with which so many are content to fill their lives, and she possessed an ambition too dominant to allow her to be content with the dead level of life. Therefore it was that any happy hours of forgetfulness of all but the present, that sometimes came in her way, were often followed by others of unrest and dissatisfaction. There were certain dreams she indulged in of the future, now hopefully, now utterly disheartened, that she was so far away from their realization. These dreams were of fame, of fame as an authoress. Whether it was the true genius stirring within her, or that most unfortunate of all things, an unconquerable desire without the talent to rise above mediocrity, time alone could tell.
@@ -54,15 +56,16 @@ So there was a little scowl on her face as she turned around, that did not lesse
 “I know that he is neither elegant nor talented, and is often very awkward, but he is honest and kindhearted, and one is willing to overlook other deficiencies for such rare qualities,” Nattie replied, a little warmly, “and so Mrs. Simonson feels, I am confident.”
 
 ===Chinese===
+
 于是她转过身时，脸上带着一小片愠色；一见克林小姐站在房门口，那愠色更有增无减。因为坦白讲，罗杰斯小姐并不觉得她的房东是个气味相投的人，之所以还在她屋檐下住着，无非是两害相权取其轻——总好过住寄宿舍，那种天下最没有家的味道的地方。
 
-“我想着来瞧瞧你，”这位不受欢迎的来客搓着鼻子说——那鼻子叫她常年搓得又红又亮；“我今天闷得慌。下午我往常是溜到西蒙森太太屋里坐坐的，可她十二点就出了门，到这会儿还没回来。我实在猜不透——”她若有所思地说，“她能上哪儿去了！倒不是说她正合我的心意做伴儿。可怜人，她从来没过过常人之上的日子，开口就是‘这帮屋子’（them rooms）这种话；可有总比没有强，至少她还能赏识旁人身上那种她自己一辈子也没攀上的教养和身份。”克林小姐说着打了个喷嚏，又瞟了纳蒂一眼，那神气分明在说：她的房客在这最后一桩上，很该学学方才提到的那位太太。
+「我想着来瞧瞧你，」这位不受欢迎的来客搓着鼻子说——那鼻子叫她常年搓得又红又亮；「我今天闷得慌。下午我往常是溜到西蒙森太太屋里坐坐的，可她十二点就出了门，到这会儿还没回来。我实在猜不透——」她若有所思地说，「她能上哪儿去了！倒不是说她正合我的心意做伴儿。可怜人，她从来没过过常人之上的日子，开口就是『这帮屋子』（them rooms）这种话；可有总比没有强，至少她还能赏识旁人身上那种她自己一辈子也没攀上的教养和身份。」克林小姐说着打了个喷嚏，又瞟了纳蒂一眼，那神气分明在说：她的房客在这最后一桩上，很该学学方才提到的那位太太。
 
-“我和西蒙森太太不大熟，”纳蒂答道，唇角挂着一丝轻蔑，因为她对克林小姐的蓝血实在生不出敬意。“不过我想，她的房客们都很喜欢她；至少，昆比（Quimby）提起她来是好得不能再好。”
+「我和西蒙森太太不大熟，」纳蒂答道，唇角挂着一丝轻蔑，因为她对克林小姐的蓝血实在生不出敬意。「不过我想，她的房客们都很喜欢她；至少，昆比（Quimby）提起她来是好得不能再好。」
 
-“昆比！”克林小姐嗤之以鼻地重说了一遍。“一个莽莽撞撞的笨家伙，净闯祸、净说吓人的话！”
+「昆比！」克林小姐嗤之以鼻地重说了一遍。「一个莽莽撞撞的笨家伙，净闯祸、净说吓人的话！」
 
-“我知道他既不文雅也不高明，还常常笨手笨脚；可他诚实、心肠好，有了这样难得的品质，别的短处人家也就愿意不计较了，”纳蒂回答说，语气有点热烈起来，“西蒙森太太也是这么个想法，我深信。”
+「我知道他既不文雅也不高明，还常常笨手笨脚；可他诚实、心肠好，有了这样难得的品质，别的短处人家也就愿意不计较了，」纳蒂回答说，语气有点热烈起来，「西蒙森太太也是这么个想法，我深信。」
 
 ===Original===
 Miss Kling eyed her sharply.
@@ -76,13 +79,14 @@ Miss Kling eyed her sharply.
 Nattie shrugged her shoulders, as if tired of the subject, and after a spasm of sneezing, Miss Kling continued:
 
 ===Chinese===
+
 克林小姐目光尖利地打量着她。
 
-“根本不是这么回事！请容我说一句，罗杰斯小姐，这个我内行！西蒙森太太容忍他闯祸，是因为照她说，他‘紧一紧’就能靠着他那笔钱的利息过活，她觉得有这么个房客，是桩可以夸口的事。紧一紧，亏她张得开口！”克林小姐又打了个喷嚏，脸上的头号器官几乎比画出一个感叹号来，“要我说，那才真是紧巴到家了呢！”接着她又有点不怀好意地说下去：“不过我可不知道，罗杰斯小姐，您和这位昆比竟这么亲热！想必是两情相悦吧？”
+「根本不是这么回事！请容我说一句，罗杰斯小姐，这个我内行！西蒙森太太容忍他闯祸，是因为照她说，他『紧一紧』就能靠着他那笔钱的利息过活，她觉得有这么个房客，是桩可以夸口的事。紧一紧，亏她张得开口！」克林小姐又打了个喷嚏，脸上的头号器官几乎比画出一个感叹号来，「要我说，那才真是紧巴到家了呢！」接着她又有点不怀好意地说下去：「不过我可不知道，罗杰斯小姐，您和这位昆比竟这么亲热！想必是两情相悦吧？」
 
-“谈不上什么相悦，”纳蒂答道，灰色的眼睛里闪过一道光，心里暗暗动气，竟有人含沙射影，说她看上了昆比——老实、冒失的昆比，从没有人肯在他的名字前头安一个尊称，他又那么“聪明”——不过，正像一切聪明人一样，也是个闷得要命的角色。“从那天晚上您在过道里介绍我们认识起，我统共只见过他两三面，哪里来的机会闹出那种事来。”
+「谈不上什么相悦，」纳蒂答道，灰色的眼睛里闪过一道光，心里暗暗动气，竟有人含沙射影，说她看上了昆比——老实、冒失的昆比，从没有人肯在他的名字前头安一个尊称，他又那么「聪明」——不过，正像一切聪明人一样，也是个闷得要命的角色。「从那天晚上您在过道里介绍我们认识起，我统共只见过他两三面，哪里来的机会闹出那种事来。」
 
-“您说得那么起劲！”克林小姐说道。“不过，”她又放缓了口气，“我无论如何也不至于以为您爱上了昆比！您是位太明白事理的年轻小姐，干不出那样的糊涂事！”
+「您说得那么起劲！」克林小姐说道。「不过，」她又放缓了口气，「我无论如何也不至于以为您爱上了昆比！您是位太明白事理的年轻小姐，干不出那样的糊涂事！」
 
 纳蒂耸了耸肩，像是谈腻了这个题目；克林小姐又发作了一阵喷嚏，然后接着说：
 
@@ -94,9 +98,10 @@ From this beginning, to Nattie’s dismay, Miss Kling proceeded to the dissectio
 Fortunately Miss Kling did not observe her lodger’s looks, so intent was she in admiration of Mr. Fishblate’s fine points, and soon took her leave.
 
 ===Chinese===
-“诚如您所说，他没有坏心，可怜的家伙！这一条就强过我对西蒙森太太*另一位*房客——那位自称艺术家的诺顿（Norton）先生——所肯承认的了。我敢说，除了囚犯，我从没见过谁留这么短的头发！”克林小姐一边说，一边意味深长地摇头。
 
-顺着这个话头，令纳蒂叫苦不迭的是，克林小姐竟进而解剖起住在楼上那套房间里的邻居——塞莱斯特·菲什布拉特（Celeste Fishblate）父女来。克林小姐宣称，前者正一门心思要拿住昆比。至于菲什布拉特先生，他无疑是“人属”里一个不折不扣叫人生厌的标本，还有个吓人的习惯：开口就迸出短促而有力的句子——连用的词绝不超过三个——纳蒂自然而然地料想，他挨的骂准比谁都狠。不料大出所望，主持这场谈话的女士竟称他是“一位体面明白的好人”！纳蒂先是瞪大了眼，随即莞尔一笑——她忽然想起，菲什布拉特先生是个鳏夫，莫非克林小姐正在盘算，让*他*来充任那个尚未到手的“另一半”？
+「诚如您所说，他没有坏心，可怜的家伙！这一条就强过我对西蒙森太太*另一位*房客——那位自称艺术家的诺顿（Norton）先生——所肯承认的了。我敢说，除了囚犯，我从没见过谁留这么短的头发！」克林小姐一边说，一边意味深长地摇头。
+
+顺着这个话头，令纳蒂叫苦不迭的是，克林小姐竟进而解剖起住在楼上那套房间里的邻居——塞莱斯特·菲什布拉特（Celeste Fishblate）父女来。克林小姐宣称，前者正一门心思要拿住昆比。至于菲什布拉特先生，他无疑是「人属」里一个不折不扣叫人生厌的标本，还有个吓人的习惯：开口就迸出短促而有力的句子——连用的词绝不超过三个——纳蒂自然而然地料想，他挨的骂准比谁都狠。不料大出所望，主持这场谈话的女士竟称他是「一位体面明白的好人」！纳蒂先是瞪大了眼，随即莞尔一笑——她忽然想起，菲什布拉特先生是个鳏夫，莫非克林小姐正在盘算，让*他*来充任那个尚未到手的「另一半」？
 
 幸亏克林小姐一心倾倒于菲什布拉特先生的种种优点，没有留意房客的脸色，不久便告辞去了。
 
@@ -112,15 +117,16 @@ After her departure, Nattie changed her inky dress, and put on her hat to go out
 “It’s nothing﻿—nothing at all, you know!” he said, looking upward, and bowing to the voices; “I caught my foot in the rug, and﻿—”
 
 ===Chinese===
+
 她走后，纳蒂换下那身沾了墨水的衣裳，戴上帽子，出门去办一件直到此刻才记起的事。她刚跨进过道，只见一个高挑的年轻人推开了对面西蒙森太太的房门——此人胳膊和腿都长得出奇，一张嘴虽然有一层淡淡的小胡子遮着，看着总叫人想起鳄鱼——他一看见纳蒂，慌得倒退了一步。定下神来，他便一头猛冲出门，势头太猛，脚绊在地毯上，摔了个正着，一个倒栽葱滚下楼去，还顺带拽翻了一只消防桶——他方才想抓住它救自己一把，却是白费——两者合奏出的声响，震得静悄悄的楼道嗡嗡回荡，惊得各屋住客纷纷夺门而出。
 
-“出了什么事？死人没有？”楼上一声尖叫，听得出是塞莱斯特·菲什布拉特的声音——这两个名字，任你怎么念也别想念出个和谐来。
+「出了什么事？死人没有？」楼上一声尖叫，听得出是塞莱斯特·菲什布拉特的声音——这两个名字，任你怎么念也别想念出个和谐来。
 
-“这又是*怎么*回事？”克林小姐尖叫着，在她门口现出身来发问。
+「这又是*怎么*回事？」克林小姐尖叫着，在她门口现出身来发问。
 
-“您摔伤没有？”纳蒂一面问，一面朝楼下走去——这场大祸的主角正坐在最底下一级楼梯上，苦着脸揉胳膊肘呢；这时他捡起帽子和那只消防桶，站起来解释。
+「您摔伤没有？」纳蒂一面问，一面朝楼下走去——这场大祸的主角正坐在最底下一级楼梯上，苦着脸揉胳膊肘呢；这时他捡起帽子和那只消防桶，站起来解释。
 
-“没什么——真没什么，您知道的！”他仰起脸，朝那些声音的方向鞠了一躬，说道；“我的脚让地毯绊了一下，于是——”
+「没什么——真没什么，您知道的！」他仰起脸，朝那些声音的方向鞠了一躬，说道；「我的脚让地毯绊了一下，于是——」
 
 ===Original===
 “Did you tear the rug?” here anxiously interrupted the listening Mrs. Simonson, suddenly appearing at the banisters; not that she felt for her lodger less, but for the rug more, a distinction arising from that constant struggle with the “ways and means.”
@@ -134,15 +140,16 @@ After her departure, Nattie changed her inky dress, and put on her hat to go out
 “Now really﻿—I﻿—now!﻿—you are mistaken, you know!”
 
 ===Chinese===
-“地毯撕破了没有？”一直偷听的西蒙森太太急忙插嘴发问，倏地在栏杆边现了形；倒不是她对房客的关切少了，而是对地毯的关切更多——这一层分别，正是从那场与“生计门路”的常年缠斗里生出来的。
 
-“哦，没有！我向您担保，地毯毫发无伤——消防桶也是，”这位受害者满心诚意地宽慰道。“我自己也安然无恙，”他又谦逊地补了一句，仿佛后者不值一提。“我——我惯了，您知道的，”他又搬出那句逢难必用的口头禅。
+「地毯撕破了没有？」一直偷听的西蒙森太太急忙插嘴发问，倏地在栏杆边现了形；倒不是她对房客的关切少了，而是对地毯的关切更多——这一层分别，正是从那场与「生计门路」的常年缠斗里生出来的。
 
-“天知道你下回还要干出什么来！”西蒙森太太咕哝着，退回去察看地毯了。
+「哦，没有！我向您担保，地毯毫发无伤——消防桶也是，」这位受害者满心诚意地宽慰道。「我自己也安然无恙，」他又谦逊地补了一句，仿佛后者不值一提。「我——我惯了，您知道的，」他又搬出那句逢难必用的口头禅。
 
-“我看你准是恋爱了，昆比！”塞莱斯特咯咯地笑；这句话惹得克林小姐发出一声轻蔑的“哼”，也害得它的主人公窘得死去活来。可怜的家伙瞟了纳蒂一眼，红了脸，冒了汗，死命抓住消防桶，结结巴巴地抗议——
+「天知道你下回还要干出什么来！」西蒙森太太咕哝着，退回去察看地毯了。
 
-“这真是——我——哎呀！——您弄错了，您知道的！”
+「我看你准是恋爱了，昆比！」塞莱斯特咯咯地笑；这句话惹得克林小姐发出一声轻蔑的「哼」，也害得它的主人公窘得死去活来。可怜的家伙瞟了纳蒂一眼，红了脸，冒了汗，死命抓住消防桶，结结巴巴地抗议——
+
+「这真是——我——哎呀！——您弄错了，您知道的！」
 
 ===Original===
 “But people who are in love are always absentminded,” persisted Celeste, with another giggle. “So it is useless to﻿—”
@@ -156,15 +163,16 @@ At which, to Quimby’s relief, Celeste, always in mortal fear of her father, ha
 “May I﻿—might I be so bold as to﻿—as to ask to be your escort?”
 
 ===Chinese===
-“可是恋爱中人总归是心不在焉的呀，”塞莱斯特又咯咯一笑，偏要纠缠。“所以那是没有用的——
 
-但究竟什么没有用，终究无人得知；因为正在这时，一个洪钟般的声音——克林小姐那位“体面明白的好人”的声音——大吼一声：
+「可是恋爱中人总归是心不在焉的呀，」塞莱斯特又咯咯一笑，偏要纠缠。「所以那是没有用的——」
 
-“够了！”
+但究竟什么没有用，终究无人得知；因为正在这时，一个洪钟般的声音——克林小姐那位「体面明白的好人」的声音——大吼一声：
+
+「够了！」
 
 这一吼，总算替昆比解了围——塞莱斯特一向把父亲怕得要命，慌忙缩了回去。克林小姐却不。她悄没声地守在那里，要看纳蒂和昆比会不会一道出门，果然听到后者在纳蒂朝门口挪动时开口问——
 
-“我能不能——能不能斗胆——斗胆请求给您当一回护卫？”
+「我能不能——能不能斗胆——斗胆请求给您当一回护卫？」
 
 ===Original===
 “I should be pleased,” Nattie answered, adding with a mischievous glance, but in a low tone, aware of the listening ears above﻿—
@@ -178,15 +186,16 @@ Quimby started, and dropping the article in question, as if it had suddenly turn
 “So, Celeste will insist upon it that you are in love, because you tripped and fell down stairs!” Nattie said, by way of opening a conversation as they walked along﻿—a remark that did not tend to lessen his evident disquietude. And having now no fire-bucket, he clutched at his necktie, twirling it all awry, not at all to the improvement of his personal appearance, as he replied﻿—
 
 ===Chinese===
-“我很乐意，”纳蒂答道，又淘气地瞟了他一眼，压低嗓音——她晓得楼上支棱着耳朵呢——
 
-“就是说，只要您肯答应，不带那只消防桶！”
+「我很乐意，」纳蒂答道，又淘气地瞟了他一眼，压低嗓音——她晓得楼上支棱着耳朵呢——
+
+「就是说，只要您肯答应，不带那只消防桶！」
 
 昆比吓了一跳，撒手扔下那件东西，仿佛它骤然烧得通红，脱口喊道——
 
-“老天爷！真的我——我请您原谅，实在对不住！”随即他怯生生地递上胳膊，两人一同出了门；克林小姐在后头恶狠狠地直摇头。
+「老天爷！真的我——我请您原谅，实在对不住！」随即他怯生生地递上胳膊，两人一同出了门；克林小姐在后头恶狠狠地直摇头。
 
-“瞧，就为你绊了一跤滚下楼梯，塞莱斯特就一口咬定你恋爱了！”两人一路走着，纳蒂拿这话开了腔——这句开场白丝毫没能减轻他明摆着的不自在。这一回没有消防桶好抓了，他便死死揪住自己的领结，把它拧得七扭八歪，于仪表全无补益，一面答道——
+「瞧，就为你绊了一跤滚下楼梯，塞莱斯特就一口咬定你恋爱了！」两人一路走着，纳蒂拿这话开了腔——这句开场白丝毫没能减轻他明摆着的不自在。这一回没有消防桶好抓了，他便死死揪住自己的领结，把它拧得七扭八歪，于仪表全无补益，一面答道——
 
 ===Original===
 “Oh! really, you know! its no matter! I﻿—I am used to it, you know!”
@@ -200,15 +209,16 @@ Quimby started, and dropping the article in question, as if it had suddenly turn
 “Yes, a young lady coming tomorrow, a﻿—a sort of an actress﻿—no, a prima donna, you know. A Miss Archer. If you and she should happen to like each other, it would be pleasant for you, now wouldn’t it?” asked Quimby eagerly, with a devout hope that such might be, for then should he not be a gainer by seeing more often the young lady by his side, whose gray eyes had already made havoc in his honest and susceptible heart.
 
 ===Chinese===
-“哦！真的，您知道的！没什么大不了的！我——我惯了，您知道的！”
 
-“惯于恋爱了？”纳蒂扬起眉毛问。
+「哦！真的，您知道的！没什么大不了的！我——我惯了，您知道的！」
 
-“不——不——是另一码事，您知道的，我是说——”昆比喘着气，一时找不着个名目。“我的意思是，这是个误会，您知道的。”接着他不顾死活地逃离这个尴尬的题目：“您可知道我们——我是说西蒙森太太——要来一位新房客了？”
+「惯于恋爱了？」纳蒂扬起眉毛问。
 
-“不知道，当真吗？”纳蒂问。
+「不——不——是另一码事，您知道的，我是说——」昆比喘着气，一时找不着个名目。「我的意思是，这是个误会，您知道的。」接着他不顾死活地逃离这个尴尬的题目：「您可知道我们——我是说西蒙森太太——要来一位新房客了？」
 
-“是的，明天到，一位年轻小姐，一个——一个大概算是女演员的——不对，是歌剧女主角，您知道的。一位阿彻（Archer）小姐。要是您跟她合得来，那对您岂不是件美事？”昆比热切地问，一心巴望真能如此——因为果真那样，他岂不就能更常见到身边这位年轻小姐，落得个实惠？她那双灰眼睛，早把他那颗老实巴交、极易动情的心闹了个天翻地覆。
+「不知道，当真吗？」纳蒂问。
+
+「是的，明天到，一位年轻小姐，一个——一个大概算是女演员的——不对，是歌剧女主角，您知道的。一位阿彻（Archer）小姐。要是您跟她合得来，那对您岂不是件美事？」昆比热切地问，一心巴望真能如此——因为果真那样，他岂不就能更常见到身边这位年轻小姐，落得个实惠？她那双灰眼睛，早把他那颗老实巴交、极易动情的心闹了个天翻地覆。
 
 ===Original===
 “It would be pleasant,” acquiesced Nattie, in utter unconsciousness of Quimby’s selfish hidden thought; “for I am lonely sometimes. Miss Kling is not﻿—not﻿—”
@@ -222,13 +232,14 @@ Quimby started, and dropping the article in question, as if it had suddenly turn
 Nattie laughed.
 
 ===Chinese===
-“会是件美事，”纳蒂应道，对昆比这点自私的小算盘浑然不觉；“因为我有时候挺孤单的。克林小姐她不——不——”
 
-“哦，当然！当然不合！”昆比又体贴又心领神会地应道，这时纳蒂正迟疑着，想找一个达意的词儿。“她们总是难以相与——老姑娘，您知道的！”
+「会是件美事，」纳蒂应道，对昆比这点自私的小算盘浑然不觉；「因为我有时候挺孤单的。克林小姐她不——不——」
 
-“可那不是因为她们没出阁，”纳蒂说，多半是觉得该替将来的自己辩护几句，“而是因为她们生来如此！”
+「哦，当然！当然不合！」昆比又体贴又心领神会地应道，这时纳蒂正迟疑着，想找一个达意的词儿。「她们总是难以相与——老姑娘，您知道的！」
 
-“正是，您知道的，所以才没有哪个小伙子娶她们！”昆比说着，向同伴投去羞怯而倾慕的一瞥。
+「可那不是因为她们没出阁，」纳蒂说，多半是觉得该替将来的自己辩护几句，「而是因为她们生来如此！」
+
+「正是，您知道的，所以才没有哪个小伙子娶她们！」昆比说着，向同伴投去羞怯而倾慕的一瞥。
 
 纳蒂笑了。
 
@@ -246,17 +257,18 @@ Nattie laughed.
 “Oh!” said the puzzled Quimby, not at all comprehending, but unwilling to confess his ignorance.
 
 ===Chinese===
-“还有这位阿彻小姐。你方才说，她是位歌剧女主角？”她问。
 
-“是——就是说，算是那一类的，或者将要成为那一类的，反正总之是搞音乐的还是演戏的，您知道的，”昆比的回答明白透彻。“我要特意——特意设法给您介绍介绍，要是您肯赏我这个脸？”
+「还有这位阿彻小姐。你方才说，她是位歌剧女主角？」她问。
 
-“当然，”纳蒂应道，又补了一句，“照我眼下这个开法，用不了多久，熟人就要多得叫我阔气了。我今天在线路上交了位新朋友。”
+「是——就是说，算是那一类的，或者将要成为那一类的，反正总之是搞音乐的还是演戏的，您知道的，」昆比的回答明白透彻。「我要特意——特意设法给您介绍介绍，要是您肯赏我这个脸？」
 
-“在什么上——请您原谅——在什么上？”昆比问，脑子里闪过一幅走钢丝的画面。
+「当然，」纳蒂应道，又补了一句，「照我眼下这个开法，用不了多久，熟人就要多得叫我阔气了。我今天在线路上交了位新朋友。」
 
-“在线路上，”纳蒂重复道；这说法在她听来太寻常了，压根儿没想到还需要解释。
+「在什么上——请您原谅——在什么上？」昆比问，脑子里闪过一幅走钢丝的画面。
 
-“哦！”一头雾水的昆比应了一声，全然没有听懂，又不肯认下自己的无知。
+「在线路上，」纳蒂重复道；这说法在她听来太寻常了，压根儿没想到还需要解释。
+
+「哦！」一头雾水的昆比应了一声，全然没有听懂，又不肯认下自己的无知。
 
 ===Original===
 “The worst of it is, I don’t know the sex of my new friend, which makes it a little awkward,” continued Nattie.
@@ -272,17 +284,18 @@ Quimby stared.
 “No indeed!” replied Nattie, laughing at his incomprehensibility. “We don’t need telephones. We can talk without﻿—did you not know that? And what is better, no one but those who understand our language can know what we say!”
 
 ===Chinese===
-“糟糕的是，我不知道这位新朋友的性别，这就有点别扭，”纳蒂接着说。
+
+「糟糕的是，我不知道这位新朋友的性别，这就有点别扭，」纳蒂接着说。
 
 昆比瞪着眼直发怔。
 
-“不——请您原谅——不知道她——他——的性别？”他眼睛睁得溜圆，重说了一遍。
+「不——请您原谅——不知道她——他——的性别？」他眼睛睁得溜圆，重说了一遍。
 
-“是啊，是在线路上认识的，您知道的！”纳蒂又解释了一遍，心里暗暗觉得他今天笨得出奇；“离这儿约莫七十英里。我们先吵了一架，后来倒谈得挺投机。”
+「是啊，是在线路上认识的，您知道的！」纳蒂又解释了一遍，心里暗暗觉得他今天笨得出奇；「离这儿约莫七十英里。我们先吵了一架，后来倒谈得挺投机。」
 
-“交谈——七十英里——”五里雾中的昆比讷讷地说；随即眼睛一亮：“哦！我明白了！是电话，您知道的！”
+「交谈——七十英里——」五里雾中的昆比讷讷地说；随即眼睛一亮：「哦！我明白了！是电话，您知道的！」
 
-“才不是呢！”纳蒂答道，笑他不开窍。“我们用不着电话。不用它我们照样能交谈——这您都不知道？更妙的是，除了懂我们这门语言的人，谁也别想知道我们说些什么！”
+「才不是呢！」纳蒂答道，笑他不开窍。「我们用不着电话。不用它我们照样能交谈——这您都不知道？更妙的是，除了懂我们这门语言的人，谁也别想知道我们说些什么！」
 
 ===Original===
 “Exactly!” answered Quimby, relapsing again into wonder. “Exactly﻿—on the wire!”
@@ -294,10 +307,11 @@ Quimby stared.
 Of these thoughts Nattie was of course wholly unaware, and chatted gayly, now of the distant C and now of the coming Miss Archer, to her somewhat abstracted, but always devoted companion.
 
 ===Chinese===
-“正是！”昆比答道，又坠回云里雾里去了。“正是——在线路上！”
 
-“是啊，我们说的是一种由点和画组成的语言，克林小姐就是听着也白听。而且您可知道，”她接着说，口气推心置腹，“不知怎么，我对这位新朋友起了很大的兴味。我但愿知道——就像我说的，真别扭——不过我真心觉得，这是位先生！”
+「正是！」昆比答道，又坠回云里雾里去了。「正是——在线路上！」
 
-“正是——正是这样！”昆比应道，未免有点垂头丧气。在余下的路上，他为纳蒂亲口承认的、对这位新朋友——“在线路上的”那位——的兴味苦恼不堪：在他纷乱不宁的想象里，这位朋友*偏偏*要以走钢丝艺人的面目出现。他在心底里觉得，这位神秘人物若能证实是位女士，那才大大地宽心；退一步说，纵然是位先生，他*到底*也远在许多英里之外。因为昆比再迟钝，也约略掂得出“神秘”二字的斤两，而且在通往爱情的大道上，他已经走得够远，远到会吃醋了。
+「是啊，我们说的是一种由点和画组成的语言，克林小姐就是听着也白听。而且您可知道，」她接着说，口气推心置腹，「不知怎么，我对这位新朋友起了很大的兴味。我但愿知道——就像我说的，真别扭——不过我真心觉得，这是位先生！」
+
+「正是——正是这样！」昆比应道，未免有点垂头丧气。在余下的路上，他为纳蒂亲口承认的、对这位新朋友——「在线路上的」那位——的兴味苦恼不堪：在他纷乱不宁的想象里，这位朋友*偏偏*要以走钢丝艺人的面目出现。他在心底里觉得，这位神秘人物若能证实是位女士，那才大大地宽心；退一步说，纵然是位先生，他*到底*也远在许多英里之外。因为昆比再迟钝，也约略掂得出「神秘」二字的斤两，而且在通往爱情的大道上，他已经走得够远，远到会吃醋了。
 
 这些心思，纳蒂自然全然不知，只管兴高采烈地闲谈，一会儿说远方的「C」，一会儿说即将到来的阿彻小姐，说给她那位有点心不在焉、却始终一片痴心的同伴听。

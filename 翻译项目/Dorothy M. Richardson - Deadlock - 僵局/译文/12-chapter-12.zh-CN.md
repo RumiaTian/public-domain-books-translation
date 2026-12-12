@@ -330,7 +330,7 @@ If only one could speak as quickly as one’s thoughts flashed, and several thou
 
 「因为他是伪君子。」
 
-「不。他或许如你所说，想的是一回事，说的是另一回事；可是很久很久以前，他得过一次点拨。那*正是*基督教。有些事情发生过。基督是头一个把女人看做个体的男人。」
+「不。他或许如你所说，想的是一回事，说的是另一回事；可是很久很久以前，他得过一次点拨。那*正是*基督教。有些事情发生过。基督是头一个把女人看作个体的男人。」
 
 ===Original===
 
@@ -362,7 +362,7 @@ If only one could speak as quickly as one’s thoughts flashed, and several thou
 
 「比德国的还要敌对？」
 
-「是另一种方式的敌对。她们在此地较少社交上的限制。可她们彻头彻尾是 terre-à-terre（只讲实际、毫无理想）。」
+「是另一种方式的敌对。她们在此地较少社交上的限制。可她们彻头彻尾只讲实际、毫无理想（terre-à-terre）。」
 
 ===Original===
 

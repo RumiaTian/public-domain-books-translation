@@ -28,6 +28,7 @@ Uncle Catullus remained on board of her. He did not wish to be a burden on his p
 “Dear Cora, just as you were going to call me uncle, we part and perhaps forever. Ah, Egypt is the death of me! Egypt will irrevocably be the death of me! For I can never go back to Rome, poor old exile that I am, because Tiberius﻿—may he die a thousand deaths!﻿—would rob me of my few pence even as he has robbed Lucius of his treasures.﻿ ﻿…”
 
 ===Chinese===
+
 卢基乌斯回答，倘若那客舱合妻子和父亲用，他和小奴隶就在半甲板或货舱里凑合；他招手让家人上船，付了船钱。
 
 因为卡莱布已按四列桨船的身价预支给他一笔可观的钱，充作旅途的眼前之需；卡莱布自己也带着一大队随从，动身回他亲爱的萨巴去了——一来他要在幸福阿拉伯的享乐里忘掉他的相思病，二来要赶紧动手，在都城马里亚巴（Mariaba）把卢基乌斯的许多奴隶、珠宝、饰物和家具先卖掉一批，因为这事办得越快越稳妥。至于那艘大船本身，出手就够难的了。
@@ -35,8 +36,6 @@ Uncle Catullus remained on board of her. He did not wish to be a burden on his p
 卡图卢斯叔父留在船上。他不愿拖累他可怜的侄儿卢基乌斯；他早有打算，卢基乌斯指缝间偶然漏下的一枚又一枚金币，替他攒下了一小笔本钱；等船卖掉之后，他就搭船去亚历山大里亚，在那座烹调第一的城市里，在赫尔墨斯之家的一间小套间里安度晚年。于是他含泪辞别了卢基乌斯、特拉叙卢斯和科拉，对她说道：
 
 “亲爱的科拉，你刚要叫我叔父，我们却要分别了，兴许是永别。啊，埃及要了我的命！埃及铁定要我的命！因为我这个可怜的老流亡者，是永远回不了罗马了；提比略——叫他死上一千回吧！——抢走了卢基乌斯的珍宝，连我这几个铜板也要抢的。……”
-
----
 
 ===Original===
 The merchant trireme glided away over a smooth sea; and the travellers on the deck waved farewell to Uncle Catullus, who stood on the prow and waved back. It was a leave-taking for good. And the master asked, inquisitively:

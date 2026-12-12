@@ -80,8 +80,6 @@ So he sat on his throne, as sovereign Prince of Tanith, and renounced his allegi
 
 于是，他以塔尼丝主权亲王的身份端坐御座，宣告同「沃兹港公爵、自封格拉姆国王的安格斯」断绝君臣之义。声明由那艘除此之外空空如也的货船捎了回去。另一份抄件，连同*「太阳女神号」*装运的一批货物，送到了新黑文伯爵手里——这是旧联邦开进格拉姆的第一艘非太空维京船只。
 
----
-
 ===Original===
 
 Seven hundred and fifty hours after the return of the *Nemesis*, the *Corisande II* emerged from her last microjump, and immediately Harkaman began hearing of the Battle of Audhumla and the destruction of the *Yo-Yo* and the *Enterprise*. At first, he merely reported a successful raiding voyage, from which he was bringing rich booty. Oddly variegated booty, it was remarked, when he began itemizing it.
@@ -112,9 +110,7 @@ Dagon was a Space Viking base planet, occupied by a character named Fedrig Barra
 
 「这该够索奇特尔的维克托亲王琢磨一阵的了，」特拉斯克说。「另外那几艘船，现在都在哪儿？」
 
-*「格伦德尔克星号」*回贝奥武夫去了；她会在天照停留，顺路做点小买卖。*「黑星号」*去了索奇特尔。纯系友好访问，替您向维克托亲王问声好。拉瓦洛带着一大批我们在达贡行动（Dagon Operation）期间摄制的视听记录。随后她还要去贾格纳特拜访尼基·格拉瑟姆。
-
----
+「*「格伦德尔克星号」*回贝奥武夫去了；她会在天照停留，顺路做点小买卖。*「黑星号」*去了索奇特尔。纯系友好访问，替您向维克托亲王问声好。拉瓦洛带着一大批我们在达贡行动（Dagon Operation）期间摄制的视听记录。随后她还要去贾格纳特拜访尼基·格拉瑟姆。」
 
 ===Original===
 
@@ -171,8 +167,6 @@ The Morglay dynastic war of a couple of centuries ago, still sputtering and smok
 「那你献身于什么，奥托？」
 
 「你。你是我的首领。这是野蛮人的又一条标志。」
-
----
 
 ===Original===
 
@@ -258,8 +252,6 @@ Less than a thousand hours after he had left, Ravallo was back in the *Black Sta
 
 「是啊。他们一下来，您就知道是谁了。还有，千万别让任何留连鬓胡子、外套扣到领口的人瞧见他们，」拉瓦洛说。「那号人晓得的事情，要不了多久就会传得满世界都是。」
 
----
-
 ===Original===
 
 The visitors were Lucile, Princess Bentrik, and her son, the young Count of Ravary. They dined with Trask; only Captain Ravallo was also present.
@@ -316,7 +308,7 @@ She looked slightly baffled for an instant then said, “Oh. No. The Prime Minis
 
 「那么首相是谁？」他问。「安德雷·邓南？」
 
-她一时面露错愕，随即说道：「哦，不。首相是埃德瓦德王储。不对；是克雷格代尔男爵。那不是王室头衔，于是凭着某种我怎么也装不懂的虚设名目，他便不算以王室成员的身份出任首相。」
+她一时面露错愕，随即说道：「哦，不。首相是埃德瓦德王储。不对；是克雷格代尔男爵。那不是王室头衔，于是凭着某种我不敢自称懂得的虚设名目，他便不算以王室成员的身份出任首相。」
 
 「要是斗不过，就……」男孩起了个头。
 

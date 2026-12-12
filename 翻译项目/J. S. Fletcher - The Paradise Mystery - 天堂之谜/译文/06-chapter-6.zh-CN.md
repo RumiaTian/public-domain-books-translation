@@ -10,11 +10,11 @@ Old Simpson Harker, who sat near the librarian’s table, his hands folded on th
 “Why this,” answered the librarian. “Here’s a man in possession of an old history of Barthorpe. Barthorpe is a small market-town in the Midlands﻿—Leicestershire, I believe, of no particular importance that I know of, but doubtless with a story of its own. Why should anyone but a Barthorpe man, past or present, be interested in that story so far as to carry an old account of it with him? Therefore, I conclude this stranger was a Barthorpe man. And it’s at Barthorpe that I should make inquiries about him.”
 
 ===Chinese===
-老辛普森·哈克（Old Simpson Harker）坐在图书馆员的桌子旁边，双手交叠着搁在那根粗手杖的弯柄上，用一对格外精明发亮的眼睛，瞧着布赖斯穿过屋子、朝这两个闲谈的人走来。
+老辛普森·哈克坐在图书馆员的桌子旁边，双手交叠着搁在那根粗手杖的弯柄上，用一对格外精明发亮的眼睛，瞧着布赖斯穿过屋子、朝这两个闲谈的人走来。
 
 “你们说的那本书找出来的时候，我想医生是在场的，”他说，“米钦顿探长是这么跟我说的。”
 
-“是的，我当时在场，”布赖斯说道——他倒并不介意加入这场谈话。他转向坎帕尼（Campany）。“你怎么觉得那里头——有什么线索？”他问。
+“是的，我当时在场，”布赖斯说道——他倒并不介意加入这场谈话。他转向坎帕尼。“你怎么觉得那里头——有什么线索？”他问。
 
 “理由是这样的，”图书馆员答道，“有个人随身带着一本旧的巴索普地方志。巴索普是中部地区一个小小的集镇——我想是在莱斯特郡（Leicestershire），据我所知没什么特别要紧之处，不过它当然自有其一段来历。除了巴索普人——从前的也好、现在的也好——谁还会对那段来历如此上心，以至于随身带着一本讲它的旧书呢？所以我断定，这个陌生人是个巴索普人。要查他的来历，我就会上巴索普去打听。”
 
@@ -26,7 +26,7 @@ Simpson Harker made no remark, and Bryce remembered what Mr. Dellingham had sai
 “All the same,” retorted Campany, “I should make inquiry at Barthorpe. You’ve got to go on probabilities. The probabilities in this case are that the man was interested in the book because it dealt with his own town.”
 
 ===Chinese===
-辛普森·哈克没有作声，而布赖斯想起了那本书被发现时德林厄姆先生说过的话。
+辛普森·哈克没有作声，而布赖斯想起了那本书被发现时德灵厄姆先生说过的话。
 
 “嗳，这我可说不好！”他漫不经心地答道，“我看不出这之间有什么必然。那本书我见过——装帧古怪，还有些稀奇的老铜版画。那人说不定就是冲着这个才买下的——我自己就曾为比这更不足道的由头买过旧书。”
 
@@ -42,13 +42,14 @@ Campany lifted his quill pen and pointed to a case of big leather-bound volumes 
 “Third shelf from the bottom, doctor,” he replied. “You’ll see two books there﻿—one’s the register of all burials within the Cathedral itself up to date: the other’s the register of those in Paradise and the cloisters. What names are you wanting to trace?”
 
 ===Chinese===
+
 布赖斯转过身，朝一面墙走去——墙上挂着好几幅赖彻斯特大教堂及其四周的图表与平面图，他到图书馆来原是为着查看其中一幅。可他忽然想起，有一个问题他尽可以问出口，而又不至于引起任何猜疑或揣测，便又转过身来面对着图书馆员。
 
 “大教堂里头，是不是有一本墓葬登记册？”他打听道，“就是那种把下葬的人记在上头的本子？前两天我翻《赖彻斯特纪念录》（Memorials of Wrychester），瞧见几个名字，想查一查。”
 
 坎帕尼举起手里的羽毛笔，朝屋子远处角落里一柜子皮面精装的大部头指了指。
 
-“从底下数第三层，医生，”他答道，“您会在那儿瞧见两本——一本是大教堂本堂内迄今所有下葬者的登记册；另一本是「乐园」和回廊那边的下葬登记册。您要查的是哪几个名字？”
+“从底下数第三层，医生，”他答道，“您会在那儿瞧见两本——一本是大教堂本堂内迄今所有下葬者的登记册；另一本是“乐园”和回廊那边的下葬登记册。您要查的是哪几个名字？”
 
 ===Original===
 But Bryce affected not to hear the last question; he walked over to the place which Campany had indicated, and taking down the second book carried it to an adjacent table. Campany called across the room to him.
@@ -60,13 +61,14 @@ Bryce turned to the index at the end of his book﻿—an index written out in va
 But here Bryce met his first check. Down each side of the old chart﻿—dated 1850﻿—there was a tabulated list of the tombs in Paradise. The names of families and persons were given in this list﻿—against each name was a number corresponding with the same number, marked on the various divisions of the chart. And there was no Richard Jenkins on that list﻿—he went over it carefully twice, thrice. It was not there. Obviously, if the tomb of Richard Jenkins, who was buried in Paradise in 1715, was still there, amongst the cypresses and yew trees, the name and inscription on it had vanished, worn away by time and weather, when that chart had been made, a hundred and thirty-five years later. And in that case, what did the memorandum mean which Bryce had found in the dead man’s purse?
 
 ===Chinese===
+
 可是布赖斯装作没听见最后那一问；他走到坎帕尼所指的地方，抽出第二本书，拿到旁边一张桌子上。坎帕尼隔着屋子朝他喊道：
 
 “书后头有很有用的索引，”他说，“全都补到了眼下——差不多从四百年前起，一直到今。”
 
-布赖斯翻到书后的索引——那索引是用各种笔迹抄录而成的。不出一分钟，他便找到了他要的名字——那名字就清清楚楚地摆在他眼前——理查德·詹金斯（Richard Jenkins），卒于一七一五年三月八日：葬于「乐园」，三月十日。起初这似乎是桩颇难查究的事，如今追踪起来竟如此顺手，他险些笑出声来。但为了不让这差事显得太容易，他继续翻动那本对开大书的书页，又为了预备图书馆员再问他什么时有个说辞，便把瞥见的几个名字也暗暗记下。过了一阵，他把书放回原处，转身走向挂着图表和地图的那面墙。其中有一幅是「乐园」的图，上面标着那片古老围地里所有坟茔墓冢的位置与名称；他指望借此查明理查德·詹金斯那座坟的准确方位与所在。
+布赖斯翻到书后的索引——那索引是用各种笔迹抄录而成的。不出一分钟，他便找到了他要的名字——那名字就清清楚楚地摆在他眼前——理查德·詹金斯，卒于一七一五年三月八日：葬于“乐园”，三月十日。起初这似乎是桩颇难查究的事，如今追踪起来竟如此顺手，他险些笑出声来。但为了不让这差事显得太容易，他继续翻动那本对开大书的书页，又为了预备图书馆员再问他什么时有个说辞，便把瞥见的几个名字也暗暗记下。过了一阵，他把书放回原处，转身走向挂着图表和地图的那面墙。其中有一幅是“乐园”的图，上面标着那片古老围地里所有坟茔墓冢的位置与名称；他指望借此查明理查德·詹金斯那座坟的准确方位与所在。
 
-然而到了这里，布赖斯头一回碰了壁。那张老图——标注的年份是一八五〇年——两侧各列着一张「乐园」墓冢的表。表上开列着各家族和各人的姓名——每个姓名后面注着一个编号，与图上各处标着的同一编号相对应。可那张表上根本没有理查德·詹金斯——他仔仔细细地从头到尾看了两遍、三遍。确实没有。显然，理查德·詹金斯既于一七一五年葬入「乐园」，倘若他那座坟至今仍在，掩映在柏树与紫杉之间，那么坟上的姓名和碑铭早在那张图绘制之时——也就是一百三十五年之后——便已字迹磨灭，被岁月与风雨销蚀净尽了。倘若当真如此，那布赖斯从死者钱袋里找到的那张字条，又该作何解呢？
+然而到了这里，布赖斯头一回碰了壁。那张老图——标注的年份是一八五〇年——两侧各列着一张“乐园”墓冢的表。表上开列着各家族和各人的姓名——每个姓名后面注着一个编号，与图上各处标着的同一编号相对应。可那张表上根本没有理查德·詹金斯——他仔仔细细地从头到尾看了两遍、三遍。确实没有。显然，理查德·詹金斯既于一七一五年葬入“乐园”，倘若他那座坟至今仍在，掩映在柏树与紫杉之间，那么坟上的姓名和碑铭早在那张图绘制之时——也就是一百三十五年之后——便已字迹磨灭，被岁月与风雨销蚀净尽了。倘若当真如此，那布赖斯从死者钱袋里找到的那张字条，又该作何解呢？
 
 ===Original===
 He turned away at last from the chart, at a loss﻿—and Campany glanced at him.
@@ -82,13 +84,14 @@ He turned away at last from the chart, at a loss﻿—and Campany glanced at him
 “Ought to,” answered the librarian. “I’ve been fed on it, man and boy, for five-and-forty years.”
 
 ===Chinese===
+
 他终于从那张图前转过身来，一时没了主意——坎帕尼瞟了他一眼。
 
 “找到您要找的了？”他问。
 
 “噢，找到了！”布赖斯答道，他早已备好了一套现成的话，“我不过想瞧瞧斯佩尔班克一家（the Spelbanks）葬在哪儿——还挺多人的呢。”
 
-“「乐园」的东南角，”坎帕尼说，“有好几座坟呢。这点儿事我本可以替您省了的。”
+““乐园”的东南角，”坎帕尼说，“有好几座坟呢。这点儿事我本可以替您省了的。”
 
 “你这人简直就是这座城的活百科全书，”布赖斯笑道，“我猜每一道水嘴、每一个滴水兽，你都门儿清吧！”
 
@@ -106,7 +109,7 @@ The evidence given in the first stages of the inquiry was all known to Bryce, an
 “In consequence of finding the book about Barthorpe in the suitcase,” said Mitchington, “we sent a long telegram yesterday to the police there, telling them what had happened, and asking them to make the most careful inquiries at once about any townsman of theirs of the name of John Braden, and to wire us the result of such inquiries this morning. This is their reply, received by us an hour ago. Nothing whatever is known at Barthorpe﻿—which is a very small town﻿—of any person of that name.”
 
 ===Chinese===
-聆讯头几个阶段所出的证词，布赖斯早已全部知晓，法庭里多数人也是如此。德林厄姆先生讲述了他在火车上如何与死者相遇——那趟车是从伦敦开往赖彻斯特的。帕廷格利太太（Mrs. Partingley）讲述了死者如何下榻米特旅馆，在她的登记簿上写下约翰·布雷登先生的名字，又如何在次日早晨打听能否在下午雇到一辆车去萨克森斯蒂德，因为他想见公爵。福利奥特先生作证说，他在大教堂里见过死者，正朝着一道通往回廊的楼梯走去。瓦纳——到此时为止最重要的证人——讲述了他所见到的情形。布赖斯本人，以及随后的兰斯福德，提供了医学方面的证词；米钦顿则讲述了他如何查验了死者留在米特旅馆房间里的衣物和随身物品。而米钦顿又补充了头一条对布赖斯而言是全新的消息。
+聆讯头几个阶段所出的证词，布赖斯早已全部知晓，法庭里多数人也是如此。德灵厄姆先生讲述了他在火车上如何与死者相遇——那趟车是从伦敦开往赖彻斯特的。帕丁利太太讲述了死者如何下榻米特旅馆，在她的登记簿上写下约翰·布雷登先生的名字，又如何在次日早晨打听能否在下午雇到一辆车去萨克森斯蒂德，因为他想见公爵。福利奥特先生作证说，他在大教堂里见过死者，正朝着一道通往回廊的楼梯走去。瓦纳——到此时为止最重要的证人——讲述了他所见到的情形。布赖斯本人，以及随后的兰斯福德，提供了医学方面的证词；米钦顿则讲述了他如何查验了死者留在米特旅馆房间里的衣物和随身物品。而米钦顿又补充了头一条对布赖斯而言是全新的消息。
 
 “由于在那只手提箱里发现了那本关于巴索普的书，”米钦顿说，“我们昨天给当地警方发去了一封长电报，把事情经过告诉了他们，请他们立即着手仔细查访，看看他们镇上有没有一个叫约翰·布雷登的人，并要在今早把查访结果电告我们。这是他们的回电，一小时前刚收到。巴索普——那是个很小的镇子——根本没人知道有叫这个名字的人。”
 
@@ -116,7 +119,7 @@ So much for that, thought Bryce. He turned with more interest to the next witnes
 But his Grace knew nothing. He had never heard the name of John Braden in his life﻿—so far as he remembered. He had just seen the body of the unfortunate man and had looked carefully at the features. He was not a man of whom he had any knowledge whatever﻿—he could not recollect ever having seen him anywhere at any time. He knew literally nothing of him﻿—could not think of any reason at all why this Mr. John Braden should wish to see him.
 
 ===Chinese===
-那条线索到此为止，算白费了——布赖斯心想。他带着更大的兴致转向下一位证人——萨克森斯蒂德公爵，本地首屈一指的大人物，一个身材魁梧、性情豪爽的汉子，从开审起便一直到场旁听，显然对此案极感兴趣。他也许说得出一些要紧的情况——毕竟，这个显然颇为神秘的陌生人，说不定他是知道些什么的；任凭帕廷格利太太或别的什么人怎么往反面说，这陌生人都可能是同他有约、有事相商的。
+那条线索到此为止，算白费了——布赖斯心想。他带着更大的兴致转向下一位证人——萨克森斯蒂德公爵，本地首屈一指的大人物，一个身材魁梧、性情豪爽的汉子，从开审起便一直到场旁听，显然对此案极感兴趣。他也许说得出一些要紧的情况——毕竟，这个显然颇为神秘的陌生人，说不定他是知道些什么的；任凭帕丁利太太或别的什么人怎么往反面说，这陌生人都可能是同他有约、有事相商的。
 
 可是公爵大人一无所知。就他所记得的，他这辈子从未听见过约翰·布雷登这个名字。他刚刚看过那不幸死者的遗体，也仔细端详过他的容貌。他对这个人毫无所知——记不起自己何时何地曾见过他。他对他是当真一无所知——根本想不出这位约翰·布雷登先生有任何理由要来见他。
 
@@ -134,7 +137,7 @@ But his Grace knew nothing. He had never heard the name of John Braden in his li
 “Just so﻿—nothing!” agreed the Duke and stepped down again.
 
 ===Chinese===
-“公爵大人想必多年来与不少人都曾有过生意上的往来，”验尸官提示道，“其中有些人，也许大人只见过后短短一程——兴许不过几分钟。您记不记得曾经这样见过这个人？”
+“公爵大人想必多年来与不少人都曾有过生意上的往来，”验尸官提示道，“其中有些人，也许大人只见过短短一程——兴许不过几分钟。您记不记得曾经这样见过这个人？”
 
 “人家都说我记人脸的本事格外好，”公爵答道，“而且——恕我自夸一句——确是如此。可我一点儿都不记得这个人——说实话，我敢一口咬定，我这辈子从未——据我所知——见过他一面。”
 
@@ -190,7 +193,7 @@ But the witness had no more to say﻿—except to suggest that the bank’s Melb
 “So the city’s cleared of the stain of murder!” said a man who sat next to Bryce. “That’s a good job, anyway! Nasty thing, doctor, to think of a murder being committed in a cathedral. There’d be a question of sacrilege, of course﻿—and all sorts of complications.”
 
 ===Chinese===
-可证人再没什么可说的了——只是建议给银行的墨尔本代理处拍电报查问一番，因为想在英格兰再多查出什么，恐怕是没多大指望了。聆讯的中段到此便告结束——最后一段随之开始，布赖斯怀着越来越焦灼的心情注视着。因为验尸官说出的某些话很快就让人看出，前一天阿奇代尔（Archdale）在俱乐部里当着布赖斯的面提出的那套说法，已经得了当局的青睐，而陪审员们被带去出事现场那一趟，本是验尸官有意安排、好让他们先入为主地偏向那套说法的。于是阿奇代尔本人——他代表领取教堂聘金的那些建筑师——被传上来陈述意见，而他陈述的内容，与布赖斯二十四小时前听他说过的几乎一字不差。他之后是石匠工头，表达了同样斩钉截铁的看法——真正的实情是：回廊那处的地坪在那一个特定位置已经磨得太光，又以那样一个陡峭的角度向着那道敞开的门洞倾斜，以致那不幸的人在上面失了脚，还来不及稳住身子，便从拱门里摔了出去，越过圣赖莎阶梯（St. Wrytha’s Stair）那残破的顶端坠了下去。尽管应一位陪审员的要求，瓦纳被重新传唤，并且一口咬定他原先的说法——他看见了一只手，他坚称那绝不是死者的手——但事情很快就清楚了：陪审团和验尸官一样，都认为瓦纳是在惊恐与激动之中看花了眼。于是，当陪审长与同僚们极简短地商议一番之后，宣布裁断为“意外死亡”时，在场的人谁也不觉得意外。
+可证人再没什么可说的了——只是建议给银行的墨尔本代理处拍电报查问一番，因为想在英格兰再多查出什么，恐怕是没多大指望了。聆讯的中段到此便告结束——最后一段随之开始，布赖斯怀着越来越焦灼的心情注视着。因为验尸官说出的某些话很快就让人看出，前一天阿奇代尔在俱乐部里当着布赖斯的面提出的那套说法，已经得了当局的青睐，而陪审员们被带去出事现场那一趟，本是验尸官有意安排、好让他们先入为主地偏向那套说法的。于是阿奇代尔本人——他代表领取教堂聘金的那些建筑师——被传上来陈述意见，而他陈述的内容，与布赖斯二十四小时前听他说过的几乎一字不差。他之后是首席石匠，表达了同样斩钉截铁的看法——真正的实情是：回廊那处的地坪在那一个特定位置已经磨得太光，又以那样一个陡峭的角度向着那道敞开的门洞倾斜，以致那不幸的人在上面失了脚，还来不及稳住身子，便从拱门里摔了出去，越过圣赖莎阶梯那残破的顶端坠了下去。尽管应一位陪审员的要求，瓦纳被重新传唤，并且一口咬定他原先的说法——他看见了一只手，他坚称那绝不是死者的手——但事情很快就清楚了：陪审团和验尸官一样，都认为瓦纳是在惊恐与激动之中看花了眼。于是，当陪审长与同僚们极简短地商议一番之后，宣布裁断为“意外死亡”时，在场的人谁也不觉得意外。
 
 “这么说，咱们这座城总算洗清了杀人命的嫌疑啦！”坐在布赖斯旁边的一个人说道，“这总归是桩好事！医生您想，大教堂里头要是出了桩凶杀案，那多难听。那还要扯上亵渎神明一类的罪名呢——种种麻烦事就都来了。”
 
@@ -198,4 +201,4 @@ But the witness had no more to say﻿—except to suggest that the bank’s Melb
 Bryce made no answer. He was watching Ransford, who was talking to the Coroner. And he was not mistaken now﻿—Ransford’s face bore all the signs of infinite relief. From﻿—what? Bryce turned, to leave the stuffy, rapidly-emptying court. And as he passed the centre table he saw old Simpson Harker, who, after sitting in attentive silence for three hours had come up to it, picked up the *History of Barthorpe* which had been found in Braden’s suitcase and was inquisitively peering at its title page.
 
 ===Chinese===
-布赖斯没有作答。他正留意着兰斯福德——兰斯福德正在同验尸官说话。这一回他绝没有看错——兰斯福德的脸上满是如释重负的神情。那是从——什么当中解脱出来的呢？布赖斯转过身，打算离开这闷浊的、正在迅速散场的法庭。他从屋子中央那张桌子旁经过时，瞥见老辛普森·哈克——这老人一言不发、全神贯注地坐了整整三个钟头之后，这会儿走到了桌前，拿起那本在布雷登手提箱里发现的《巴索普志》（History of Barthorpe），正好奇地端详着它的扉页。
+布赖斯没有作答。他正留意着兰斯福德——兰斯福德正在同验尸官说话。这一回他绝没有看错——兰斯福德的脸上满是如释重负的神情。那是从——什么当中解脱出来的呢？布赖斯转过身，打算离开这闷浊的、正在迅速散场的法庭。他从屋子中央那张桌子旁经过时，瞥见老辛普森·哈克——这老人一言不发、全神贯注地坐了整整三个钟头之后，这会儿走到了桌前，拿起那本在布雷登手提箱里发现的《巴索普志》，正好奇地端详着它的扉页。

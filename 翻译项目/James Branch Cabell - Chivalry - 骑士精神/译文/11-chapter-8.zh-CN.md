@@ -26,37 +26,37 @@
 The eighth novel.﻿—Branwen of Wales gets a king’s love unwittingly, and in all innocence convinces him of the littleness of his kingdom; so that he besieges and in due course occupies another realm as yet unmapped.
 
 ===Chinese===
-第八个故事。——威尔士的布兰温（Branwen）无意间赢得了国王的爱，又在全然无邪中让他认识到自己王国的渺小；于是他围攻并最终占领了另一片尚未绘制地图的疆域。
+第八篇传奇。——威尔士的布兰温（Branwen）无意间赢得了国王的爱，又在全然无邪中让他认识到自己王国的渺小；于是他围攻并最终占领了另一片尚未绘制地图的疆域。
 
 ===Original===
 In the year of grace 1400 (Nicolas begins) King Richard, the second monarch of that name to rule in England, wrenched his own existence, and nothing more, from the close wiles of his cousin, Harry of Derby, who was now sometimes called Henry of Lancaster, and sometimes Bolingbroke. The circumstances of this evasion having been recorded in the preceding tale, it suffices here to record that this Henry was presently crowned King of England in Richard’s place. All persons, saving only Owain Glyndwyr and Henry of Lancaster, believed King Richard dead at that period when Richard attended his own funeral, as a proceeding taking to the fancy, and, among many others, saw the body of Edward Maudelain interred with every regal ceremony in the chapel at Langley Bower. Then alone Sire Richard crossed the seas, and at thirty-three set out to inspect a transformed and gratefully untrammelling world wherein not a foot of land belonged to him.
 
 ===Chinese===
-在公元1400年（尼古拉斯如是说），英格兰的理查（Richard）国王——历史上第二位以此名号统治英格兰的君主——从其表亲德比的哈里（Harry of Derby）的重重诡计中挣脱出来，除了他自己的性命外一无所获。这位哈里此时有时被称为亨利（Henry）·兰开斯特，有时又叫博林布鲁克（Bolingbroke）。这场逃脱的详情在前一篇故事中已有记述，此处只需记录：亨利很快加冕为英格兰国王，取代了理查的位置。除了欧文·格林杜尔（Owain Glyndwyr）和亨利·兰开斯特本人，所有人都以为理查国王已经死了——那时理查却参加自己的葬礼，视之为有趣的仪式，并在众人之中目睹爱德华·莫德莱恩（Edward Maudelain）的遗体以全套王室礼仪安葬在兰利堡（Langley Bower）的礼拜堂里。此后，理查爵士独自渡海，在三十三岁之年启程，去检视一个已然变样、令人欣然解放的世界，而那世界上没有一寸土地属于他。
+在公元1400年（尼古拉如是说），英格兰的理查（Richard）国王——历史上第二位以此名号统治英格兰的君主——从其表亲德比的哈里（Harry of Derby）的重重诡计中挣脱出来，除了他自己的性命外一无所获。这位哈里此时有时被称为亨利·兰开斯特（Henry of Lancaster），有时又叫博林布鲁克（Bolingbroke）。这场逃脱的详情在前一篇故事中已有记述，此处只需记录：亨利很快加冕为英格兰国王，取代了理查的位置。除了欧文·格兰道尔（Owain Glyndwyr）和亨利·兰开斯特本人，所有人都以为理查国王已经死了——那时理查却参加自己的葬礼，视之为有趣的仪式，并在众人之中目睹爱德华·莫德莱恩（Edward Maudelain）的遗体以全套王室礼仪安葬在兰利堡（Langley Bower）的礼拜堂里。此后，理查陛下独自渡海，在三十三岁之年启程，去检视一个已然变样、令人欣然解放的世界，而那世界上没有一寸土地属于他。
 
 ===Original===
 Holland was the surname he assumed, the name of his half-brothers; and to detail his Asian wanderings would be tedious and unprofitable. But at the end of each four months would come to him a certain messenger from Glyndwyr, supposed by Richard to be the imp Orvendile, who notoriously ran every day around the world upon the Welshman’s business. It was in the Isle of Taprobane, where the pismires are as great as hounds, and mine and store the gold of which the inhabitants afterward rob them through a very cunning device, that this emissary brought the letter which read simply, “Now is England fit pasture for the White Hart.” Presently Richard Holland was in Wales, and then he rode to Sycharth.
 
 ===Chinese===
-他化名霍兰（Holland），取自他同父异母兄弟的名字；若要详述他在亚洲的游历，不免冗长乏味。但每隔四个月，总会有一名格林杜尔的信使前来，理查以为是那精灵奥文迪尔（Orvendile），此人天天绕世界一圈为威尔士人奔走，是出了名的。就在这托普罗巴纳岛（Taprobane）——那里的蚂蚁大如猎犬，挖掘并储存黄金，而岛民后来用一种极为狡猾的装置盗取这些黄金——这名使者送来的信上只有一句话：“英格兰如今已是白鹿的牧场了。”不久，理查·霍兰便来到了威尔士，随后骑马前往锡查斯（Sycharth）。
+他化名霍兰（Holland），取自他同父异母兄弟的名字；若要详述他在亚洲的游历，不免冗长乏味。但每隔四个月，总会有一名格兰道尔的信使前来，理查以为是那精灵奥文迪尔（Orvendile），此人天天绕世界一圈为威尔士人奔走，是出了名的。就在这托普罗巴纳岛（Taprobane）——那里的蚂蚁大如猎犬，挖掘并储存黄金，而岛民后来用一种极为狡猾的装置盗取这些黄金——这名使者送来的信上只有一句话：“英格兰如今已是白鹿的牧场了。”不久，理查·霍兰便来到了威尔士，随后骑马前往锡查斯（Sycharth）。
 
 ===Original===
 There, after salutation, Glyndwyr gave an account of his long stewardship. It was a puzzling record of obscure and tireless machinations with which we have no immediate concern: in brief, the barons who had ousted King Log had been the very first to find their squinting King Stork intolerable; and Northumberland, Worcester, Douglas, Mortimer, and so on, were already pledged and in open revolt. “By the God I do not altogether serve,” Owain ended, “you have but to declare yourself, sire, and within the moment England is yours.”
 
 ===Chinese===
-在那里，双方见礼之后，格林杜尔汇报了他漫长的管理事务。这是一份令人困惑的记录，满是晦暗而不懈的阴谋，与我们并无直接关联：简言之，那些驱逐了洛格国王（King Log）的男爵们，最先发现他们斜眼的鹳鸟国王（King Stork）令人难以忍受；诺森伯兰（Northumberland）、伍斯特（Worcester）、道格拉斯（Douglas）、莫蒂默（Mortimer）等人早已结盟，公开反叛。“以我所不全然侍奉的神起誓，”欧文（Owain）总结道，“您只需宣布复位，陛下，顷刻之间英格兰便归您所有。”
+在那里，双方见礼之后，格兰道尔汇报了他漫长的管理事务。这是一份令人困惑的记录，满是晦暗而不懈的阴谋，与我们并无直接关联：简言之，那些驱逐了洛格国王（King Log）的男爵们，最先发现他们斜眼的鹳鸟国王（King Stork）令人难以忍受；诺森伯兰（Northumberland）、伍斯特（Worcester）、道格拉斯（Douglas）、莫蒂默（Mortimer）等人早已结盟，公开反叛。“以我所不全然侍奉的神起誓，”欧文（Owain）总结道，“您只需宣布复位，陛下，顷刻之间英格兰便归您所有。”
 
 ===Original===
 Richard spoke with narrowed eyes. “You forget that while Henry of Lancaster lives no other man can ever hope to reign tranquilly in these islands. Come then! the hour strikes; and we will coax the devil for once in a way to serve God.”
 
 ===Chinese===
-理查眯起眼睛说道。“你忘了，只要亨利·兰开斯特活着，旁人就休想在这片群岛上安稳称王。来吧！时辰已到；我们不妨哄骗魔鬼，哪怕就这一回，让它为上帝效力。”
+理查眯起眼睛说道。“你忘了，只要亨利·兰开斯特活着，旁人就休想在这片群岛上安稳称王。来吧！时刻已到；我们不妨哄骗魔鬼，哪怕就这一回，让它为上帝效力。”
 
 ===Original===
 “Oh, but there is a boundary appointed,” Glyndwyr moodily returned. “You, too, forget that in cold blood this Henry stabbed my best-loved son. But I do not forget this, and I have tried divers methods which we need not speak of﻿—I who can at will corrupt the air, and cause sickness and storms, raise heavy mists, and create plagues and fires and shipwrecks; yet the life itself I cannot take. For there is a boundary appointed, sire, and beyond that frontier the Master of our Sabbaths cannot serve us even though he would.”
 
 ===Chinese===
-“可是，有一道命定的界限，”格林杜尔阴郁地回答。“你也忘了，亨利冷酷地刺杀了我最心爱的儿子。但我没有忘记，我也试过种种手段，我们不必细说——我能随意败坏空气，引发疾病和风暴，升起浓雾，制造瘟疫、火灾和海难；但我无法取走他的性命。因为有一道命定的界限，陛下，在那道界限之外，我们安息日的主人（the Master of our Sabbaths）即便愿意也无法为我们效力。”
+“可是，有一道命定的界限，”格兰道尔阴郁地回答。“你也忘了，亨利冷酷地刺杀了我最心爱的儿子。但我没有忘记，我也试过种种手段，我们不必细说——我能随意败坏空气，引发疾病和风暴，升起浓雾，制造瘟疫、火灾和海难；但我无法取走他的性命。因为有一道命定的界限，陛下，在那道界限之外，我们安息日的主人（the Master of our Sabbaths）即便愿意也无法为我们效力。”
 
 ===Original===
 Richard crossed himself. “You horribly mistake my meaning. Your practices are your own affair, and in them I decline to dabble. I merely design to trap a tiger with his appropriate bait. For you have a fief at Caer Idion, I think?﻿—Very well! I intend to herd your sheep there, for a week or two, after the honorable example of Apollo. It is your part to see that Henry knows I am living disguised and defenceless at Caer Idion.”
@@ -68,7 +68,7 @@ Richard crossed himself. “You horribly mistake my meaning. Your practices are 
 The gaunt Welshman chuckled. “Yes, squinting Henry of Lancaster would cross the world, much less the Severn, to make quite sure of Richard’s death. He would come in his own person with at most some twenty trustworthy followers. I will have a hundred there; and certain aging scores will then be settled in that place.” Glyndwyr meditated afterward, very evilly. “Sire,” he said without prelude, “I do not recognize Richard of Bordeaux. You have garnered much in travelling!”
 
 ===Chinese===
-那个瘦削的威尔士人咯咯笑了。“是啊，那个斜眼的亨利·兰开斯特会漂洋过海，更别说区区塞文河（Severn），只为确认理查确实死了。他会亲自前来，最多带上二十个可靠随从。我会在那里安排一百人；一些陈年旧账将在那里清算。”格林杜尔随后阴险地盘算起来。“陛下，”他突兀地说，“我不认识波尔多的理查。你旅行途中收获颇丰啊！”
+那个瘦削的威尔士人咯咯笑了。“是啊，那个斜眼的亨利·兰开斯特会漂洋过海，更别说区区塞文河（Severn），只为确认理查确实死了。他会亲自前来，最多带上二十个可靠随从。我会在那里安排一百人；一些陈年旧账将在那里清算。”格兰道尔随后阴险地盘算起来。“陛下，”他突兀地说，“我不认识波尔多的理查。你旅行途中收获颇丰啊！”
 
 ===Original===
 “Why, look you,” Richard returned, “I have garnered so much that I do not greatly care whether this scheme succeed or no. With age I begin to contend even more indomitably that a wise man will consider nothing very seriously. You barons here believe it an affair of importance who may chance to be the King of England, say, this time next year; you take sides between Henry and me. I tell you frankly that neither of us, that no man in the world, by reason of innate limitations, can ever rule otherwise than abominably, or, ruling, can create anything save discord. Nor can I see how this matters either, since the discomfort of an ant-village is not, after all, a planet-wrecking disaster. No, Owain, if the planets do indeed sing together, it is, depend upon it, to the burden of ‘Fools All.’ For I am as liberally endowed as most people; and when I consider my abilities, my performances, my instincts, and so on, quite aloofly, as I would appraise those of another person, I can only shrug: and to conceive that common sense, much less Omnipotence, would ever concern itself about the actions of a creature so entirely futile is, to me at least, impossible.”
@@ -104,7 +104,7 @@ The gaunt Welshman chuckled. “Yes, squinting Henry of Lancaster would cross th
 “I greatly fear,” said Owain with a sigh, “lest it may be your irreparable malady to hate nothing, not even that which you dislike. No, you consider things with both eyes open, with an unmanly rationality: whereas Sire Henry views all matters with that heroic squint which came into your family from Poictesme.”
 
 ===Chinese===
-“我深恐，”欧文叹道，“你的不治之症乃是恨无所有，连你厌恶的东西也不恨。不，你用双眼直视事物，带着不合男儿气概的理性：而亨利爵士却用那种英雄式的斜视看待一切，这种斜视是从波伊克特姆（Poictesme）传入你们家族的。”
+“我深恐，”欧文叹道，“你的不治之症乃是恨无所有，连你厌恶的东西也不恨。不，你用双眼直视事物，带着不合男儿气概的理性：而亨利陛下却用那种英雄式的斜视看待一切，这种斜视是从普瓦图（Poictesme）传入你们家族的。”
 
 ===Original===
 “Be off with your dusty scandals!” said Richard, laughing.
@@ -116,7 +116,7 @@ The gaunt Welshman chuckled. “Yes, squinting Henry of Lancaster would cross th
 So then Glyndwyr rode south to besiege and burn the town of Caerdyf, while at Caer Idion Richard Holland abode tranquilly for some three weeks. There was in this place only Caradawc (the former shepherd), his wife Alundyne, and their sole daughter Branwen. They gladly perceived Sire Richard was no more a peasant than he was a curmudgeon; as Caradawc observed: “It is perfectly apparent that the robe of Padarn Beisrudd, which refuses to adjust itself to any save highborn persons, would fit him as a glove does the hand; but we will ask no questions, since it is not wholesome to dispute the orderings of Owain Glyndwyr.”
 
 ===Chinese===
-于是格林杜尔骑马南下，围攻并焚毁了卡迪夫（Caerdyf）镇，而理查·霍兰则在凯尔·伊迪恩安然住了大约三周。那里只有卡拉道克（Caradawc）（从前的牧羊人）、他的妻子阿伦丁（Alundyne）以及他们唯一的女儿布兰温（Branwen）。他们欣然察觉理查爵士既非农夫也非吝啬鬼；正如卡拉道克所言：“显然，帕达恩·贝斯鲁德（Padarn Beisrudd）的长袍——那件只适合高贵之人的长袍——穿在他身上如同手套贴手；但我们不会多问，因为质疑欧文·格林杜尔的安排是不妥当的。”
+于是格兰道尔骑马南下，围攻并焚毁了卡迪夫（Caerdyf）镇，而理查·霍兰则在凯尔·伊迪恩安然住了大约三周。那里只有卡拉道克（Caradawc）（从前的牧羊人）、他的妻子阿伦丁（Alundyne）以及他们唯一的女儿布兰温（Branwen）。他们欣然察觉理查陛下既非农夫也非吝啬鬼；正如卡拉道克所言：“显然，帕达恩·贝斯鲁德（Padarn Beisrudd）的长袍——那件只适合高贵之人的长袍——穿在他身上如同手套贴手；但我们不会多问，因为质疑欧文·格兰道尔的安排是不妥当的。”
 
 ===Original===
 Now day by day would Richard Holland drive the flocks to pasture near the Severn, and loll there in the shade, and make songs to his lute. He grew to love this leisured life of bright and open spaces; and its long solitudes, grateful with the warm odors of growing things and with poignant bird-noises; and the tranquillity of these meadows, that were always void of hurry, bedrugged the man through many fruitless and contented hours.
@@ -146,7 +146,7 @@ One day this Gwyllem came to Richard with two quarterstaves. “Saxon,” he sai
 “Such are not the weapons I would have named,” Richard answered: “yet in reason, Messire Gwyllem, I can deny you nothing that means nothing to me.”
 
 ===Chinese===
-“这些不是我会选的武器，”理查回答：“不过讲道理，格威勒姆爵士（Messire Gwyllem），凡是于我无关紧要之事，我无法拒绝你。”
+“这些不是我会选的武器，”理查回答：“不过讲道理，格威勒姆阁下（Messire Gwyllem），凡是于我无关紧要之事，我无法拒绝你。”
 
 ===Original===
 With that they laid aside their coats and fell to exercise. In these unaccustomed bouts Richard was soundly drubbed, as he had anticipated, but he found himself the stronger man of the two, and he managed somehow to avoid an absolute overthrow. By what method he contrived this he never ascertained.
@@ -158,7 +158,7 @@ With that they laid aside their coats and fell to exercise. In these unaccustome
 “I have forgotten what we are fighting about,” he observed, after ten minutes of heroic thumps and hangings; “or, to be perfectly exact, I never knew. But we will fight no more in this place. Come and go with me to Welshpool, Messire Gwyllem, and there we will fight to a conclusion over good sack and claret.”
 
 ===Chinese===
-“我已经忘了我们为何而战，”经过十分钟英勇的击打与擒抱后，他评论道：“或者确切地说，我从来就不知道。但咱们不在这里打了。跟我去威尔士浦（Welshpool），格威勒姆爵士，我们在那里一边喝着上好的萨克酒（sack）和波尔多红酒（claret），一边决出胜负。”
+“我已经忘了我们为何而战，”经过十分钟英勇的击打与擒抱后，他评论道：“或者确切地说，我从来就不知道。但咱们不在这里打了。跟我去威尔士浦（Welshpool），格威勒姆阁下，我们在那里一边喝着上好的萨克酒（sack）和波尔多红酒（claret），一边决出胜负。”
 
 ===Original===
 “Content!” cried Gwyllem; “but only if you yield me Branwen.”
@@ -170,7 +170,7 @@ With that they laid aside their coats and fell to exercise. In these unaccustome
 “Have we indeed wasted a whole half-hour in squabbling over a woman?” Richard demanded; “like two children in a worldwide toyshop over any one particular toy? Then devil take me if I am not heartily ashamed of my folly! Though, look you, Gwyllem, I would speak naught save commendation of these delicate and livelily-tinted creatures so long as one is able to approach them in a becoming spirit of levity: it is only their not infrequent misuse which I would condemn; and in my opinion the person who elects to build a shrine for any one of them has only himself to blame if his chosen goddess will accept no burnt-offering except his honor and happiness. Yet since time’s youth have many fine men been addicted to this insane practice, as, for example, were Hercules and Merlin to their illimitable sorrow; and, indeed, the more I reconsider the old gallantries of Salomon, and of other venerable and sagacious potentates, the more profoundly am I ashamed of my sex.”
 
 ===Chinese===
-“我们真的为一个女人白白浪费了整整半小时吗？”理查质问：“就像两个孩子在遍布全球的玩具店里为某一特定玩具争执？那么让魔鬼带走我吧，我真是为自己的愚蠢感到由衷惭愧！不过听着，格威勒姆，只要能以适当的轻浮态度接近这些娇嫩而活泼的生灵，我只会赞美她们：我谴责的只是她们不常被滥用；在我看来，任何选择为她们中任何一位修建神殿的人，若他选中的女神除了他的荣誉与幸福之外不接受任何祭品，那只能怪他自己。然而，自远古以来，许多优秀男子都沉迷于这种疯狂之举，例如赫拉克勒斯（Hercules）和梅林（Merlin），带来了无尽的悲伤；事实上，我越是回想所罗门及其他可敬而睿智的君王们昔日的风流韵事，就越是为自己的性别感到深深的羞愧。”
+“我们真的为一个女人白白浪费了整整半小时吗？”理查质问：“就像两个孩子在遍布全球的玩具店里为某一特定玩具争执？那么让魔鬼带走我吧，我真是为自己的愚蠢感到由衷惭愧！不过听着，格威勒姆，只要能以适当的轻浮态度接近这些娇嫩而活泼的生灵，我只会赞美她们：我谴责的只是她们时常遭受的滥用；在我看来，任何选择为她们中任何一位修建神殿的人，若他选中的女神除了他的荣誉与幸福之外不接受任何祭品，那只能怪他自己。然而，自远古以来，许多优秀男子都沉迷于这种疯狂之举，例如赫拉克勒斯（Hercules）和梅林（Merlin），带来了无尽的悲伤；事实上，我越是回想所罗门及其他可敬而睿智的君王们昔日的风流韵事，就越是为自己的性别感到深深的羞愧。”
 
 ===Original===
 Gwyllem said: “This lazy gabbling of yours is all very fine. Perhaps it is also reasonable. Only when you love you do not reason.”
@@ -212,15 +212,17 @@ Sang Gwyllem:
 						O Branwen!
 
 ===Chinese===
-“爱我或不爱我，这都无所谓
+“爱我或不爱我，这都无所谓，
 						
-						只要我曾爱过你，我整个生命便因爱的荣光
+						只要我曾爱过你，因为我的整个生命
 						
-						——我的生命原是一卷潦草模糊的羊皮纸
+						已被爱的荣光托举而满怀欢欣——
 						
-						上面满是酒馆小调，而他的怜悯将其擦去
+						我的生命原是一卷潦草模糊的羊皮纸，
 						
-						只写下孤零零的一个词，
+						上面满是酒馆小调，而他的怜悯将其擦去，
+						
+						只改写下孤零零的一个词，
 						
 						哦，布兰温！
 
@@ -246,17 +248,21 @@ Sang Gwyllem:
 						O Branwen!
 
 ===Chinese===
-“我不停地赞美你、歌唱你、侍奉你，亲爱的，皆因此故；
+“我曾向你献上不绝的赞美，
 						
-						我总在不停地梦想，梦想着未来某日
+						以及歌声与侍奉，亲爱的，皆因此故；
+						
+						而且我总在不停地梦想，
+						
+						总梦想着在未来的岁月里，
 						
 						这个人或那个人会爱上你，最终
 						
-						这个人或那个人会赢得你，那时
+						这个人或那个人会赢得你，那时必然
 						
-						你爱着他，必会怜悯我
+						你爱着他，也会对我心怀怜悯，
 						
-						当幸福唤起记忆
+						当幸福唤起记忆，
 						
 						以及对往事悠长而温和的思绪，
 						
@@ -344,7 +350,7 @@ He sat down beneath a young oak and twisted four or five blades of grass between
 Next day he despatched Caradawc to Owain Glyndwyr to bid the latter send the promised implements to Caer Idion. Richard, returning to the hut the same evening, found Alundyne there, alone, and grovelling at the threshold. Her forehead was bloodied when she raised it and through tearless sobs told of what had happened. A half-hour earlier, while she and Branwen were intent upon their milking, Gwyllem had ridden up, somewhat the worse for liquor. Branwen had called him sot, had bidden him go home. “That I will do,” said Gwyllem and suddenly caught up the girl. Alundyne sprang for him, and with clenched fist Gwyllem struck her twice full in the face, and laughing, rode away with Branwen.
 
 ===Chinese===
-第二天，他派遣卡拉道克去欧文·格林杜尔处，命后者将承诺的器械送往凯尔·伊迪恩。理查当晚回到小屋，发现阿伦丁独自一人跪在门槛边。她抬起头时额头带着血迹，毫无泪水地抽泣着讲述了所发生的事。半小时前，她和布兰温正专心挤奶，格威勒姆骑马到来，有些醉醺醺的。布兰温骂他酒鬼，叫他回家。“我会走的，”格威勒姆说着，突然一把抓住姑娘。阿伦丁扑向他，格威勒姆握紧拳头，两下砸在她脸上，然后大笑着，带着布兰温骑马离去。
+第二天，他派遣卡拉道克去欧文·格兰道尔处，命后者将承诺的器械送往凯尔·伊迪恩。理查当晚回到小屋，发现阿伦丁独自一人跪在门槛边。她抬起头时额头带着血迹，毫无泪水地抽泣着讲述了所发生的事。半小时前，她和布兰温正专心挤奶，格威勒姆骑马到来，有些醉醺醺的。布兰温骂他酒鬼，叫他回家。“我会走的，”格威勒姆说着，突然一把抓住姑娘。阿伦丁扑向他，格威勒姆握紧拳头，两下砸在她脸上，然后大笑着，带着布兰温骑马离去。
 
 ===Original===
 Richard made no observation. In silence he fetched his horse, and did not pause to saddle it. Quickly he rode to Gwyllem’s house, and broke in the door. Against the farther wall stood lithe Branwen fighting silently: her breasts and shoulders were naked, where Gwyllem had torn away her garments. He wheedled, laughed, swore, and hiccuped, turn by turn, but she was silent.
@@ -356,7 +362,7 @@ Richard made no observation. In silence he fetched his horse, and did not pause 
 “On guard!” Richard barked. Gwyllem wheeled. His head twisted toward his left shoulder, and one corner of his mouth convulsively snapped upward, so that his teeth were bared. There was a knife at Richard’s girdle, which he now unsheathed and flung away. He stepped eagerly toward the snarling Welshman, and with both hands seized the thick and hairy throat. What followed was brutal.
 
 ===Chinese===
-“看剑！”理查喝道。格威勒姆转过身来。他的头扭向左肩，嘴角痉挛地向上咧开，露出牙齿。理查腰带上别着一把刀，他此刻拔出刀扔到一边。他急切地逼近那个咆哮的威尔士人，双手扼住那粗壮多毛的喉咙。接下来发生的事极为残忍。
+“接招！”理查喝道。格威勒姆转过身来。他的头扭向左肩，嘴角痉挛地向上咧开，露出牙齿。理查腰带上别着一把刀，他此刻拔出刀扔到一边。他急切地逼近那个咆哮的威尔士人，双手扼住那粗壮多毛的喉咙。接下来发生的事极为残忍。
 
 ===Original===
 For many minutes Branwen stood with averted face, shuddering. She very dimly heard the sound of Gwyllem’s impotent fists as they beat against the countenance and body of Richard, and heard the thin splitting vicious noise of torn cloth as Gwyllem clutched at Richard’s tunic and tore it many times. Richard did not utter any articulate word, and Gwyllem could not. There was entire silence for a heartbeat, and the thudding fall of something ponderous and limp.
@@ -392,7 +398,7 @@ Next day she came to him at noon, bearing as always the little basket. It contai
 Branwen answered, “I too shall be sorry, lord, when the masquerade is ended.” And it seemed to Richard that she sighed, and he was the happier.
 
 ===Chinese===
-布兰温答道，“陛下，当这出假面剧结束时，我也会感到遗憾。”在理查看来，她叹了口气，而他因此更加快乐。
+布兰温答道，“大人，当这出假面剧结束时，我也会感到遗憾。”在理查看来，她叹了口气，而他因此更加快乐。
 
 ===Original===
 But he only shrugged. “I am the wisest person unhanged, since I comprehend my own folly. Yet I grant you that he was wise, too, the minstrel of old time that sang: ‘Over wild lands and tumbling seas flits Love, at will, and maddens the heart and beguiles the senses of all whom he attacks, whether his quarry be some monster of the ocean or some fierce denizen of the forest, or man; for thine, O Love, thine alone is the power to make playthings of us all.’ ”
@@ -404,7 +410,7 @@ But he only shrugged. “I am the wisest person unhanged, since I comprehend my 
 “Your bard was wise, no doubt, yet it was not in such terms that Gwyllem sang of this passion. Lord,” she demanded shyly, “how would you sing of love?”
 
 ===Chinese===
-“你的吟游诗人无疑是明智的，但格威勒姆唱这爱情时并非用这样的词句。陛下，”她羞怯地问，“你会怎样歌唱爱情？”
+“你的吟游诗人无疑是明智的，但格威勒姆唱这爱情时并非用这样的词句。大人，”她羞怯地问，“你会怎样歌唱爱情？”
 
 ===Original===
 Richard was replete and contented with the world. He took up the lute, in full consciousness that his compliance was in large part cenatory. “In courtesy, thus﻿—”
@@ -650,7 +656,7 @@ The newcomer raised his visor. “God give you eternal joy, my fair cousin,” h
 Twice he sounded his horn, and everywhere from rustling underwoods arose the half-naked Welshmen. Said Richard: “You should read history more carefully, Cousin Henry. You might have profited, as I have done, by considering the trick which our grandfather, old Edward Longshanks, played on the French King at Mezelais. As matters stand, your men are one to ten. You are impotent. Now, now we balance our accounts! These persons here will first deal with your followers. Then they will conduct you to Glyndwyr, who has long desired to deal with you himself, in privacy, since that Whit-Monday when you murdered his son.”
 
 ===Chinese===
-他吹了两次号角，半裸的威尔士人从沙沙作响的灌木丛中纷纷现身。理查说：“你应该更仔细地读读历史，亨利表亲。你可以从我们祖父、老爱德华长腿（Edward Longshanks）在梅泽莱（Mezelais）对法国国王耍的把戏中学到经验。眼下情势，你的人马一对十。你束手无策。现在，现在让我们清账吧！这些人会先对付你的随从。然后他们会把你交给格林杜尔，他一直渴望亲自与你清算，自从那个你杀害他儿子的圣灵降临节星期一以来。”
+他吹了两次号角，半裸的威尔士人从沙沙作响的灌木丛中纷纷现身。理查说：“你应该更仔细地读读历史，亨利表亲。你可以从我们祖父、老爱德华长腿（Edward Longshanks）在梅泽莱（Mezelais）对法国国王耍的把戏中学到经验。眼下情势，你的人马一对十。你束手无策。现在，现在让我们清账吧！这些人会先对付你的随从。然后他们会把你交给格兰道尔，他一直渴望亲自与你清算，自从那个你杀害他儿子的圣灵降临节星期一以来。”
 
 ===Original===
 The King began, “In mercy, sire﻿—!” and Richard laughed a little, saying:
@@ -698,7 +704,7 @@ Low and very low he spoke, and long and very long he gazed at her, and neither s
 And, as if from an immense distance, came to Richard the dogged voice of Henry of Lancaster. “It is of common report in these islands that I have a better right to the throne than you. As much was told our grandfather, King Edward of happy memory, when he educated you and had you acknowledged heir to the crown, but his love was so strong for his son the Prince of Wales that nothing could alter his purpose. And indeed if you had followed even the example of the Black Prince you might still have been our King; but you have always acted so contrarily to his admirable precedents as to occasion the rumor to be generally believed throughout England that you were not, after all, his son﻿—”
 
 ===Chinese===
-仿佛从极遥远的地方传来亨利·兰开斯特那固执的声音。“这些岛上人人皆知，我比你更有权继承王位。当年我们祖父、可敬的爱德华国王教育你并立你为王储时，就有人这样告诉他，但他对身为威尔士亲王的儿子爱之甚深，以至于无人能改变他的心意。事实上，如果你哪怕追随黑王子（Black Prince）的一点先例，你或许至今仍是我们的国王；但你总是违背他令人钦佩的先例行事，以至于整个英格兰普遍相信一个谣言，说你毕竟不是他的儿子——”
+仿佛从极遥远的地方传来亨利·兰开斯特那固执的声音。“这些岛上人人皆知，我比你更有权继承王位。当年我们祖父、可敬的爱德华国王教育你并立你为王储时，就有人这样告诉他，但他对身为威尔士亲王的儿子爱之甚深，以至于无人能改变他的心意。事实上，如果你哪怕追随黑太子（Black Prince）的一点先例，你或许至今仍是我们的国王；但你总是违背他令人钦佩的先例行事，以至于整个英格兰普遍相信一个谣言，说你毕竟不是他的儿子——”
 
 ===Original===
 Richard had turned impatiently. “For the love of Heaven, truncate your abominable periods. Be off with you. Yonder across that river is the throne of England, which you appear, through some lunacy, to consider a desirable possession. Take it, then; for, praise God! the sword has found its sheath.”
@@ -716,13 +722,13 @@ The King answered: “I do not ask you to reconsider your dismissal, assuredly�
 “Yes, yes, for many years I have been the playmate of the world,” said Richard; “but today I wash my hands, and set about another and more laudable business. I had dreamed certain dreams, indeed﻿—but what had I to do with all this strife between the devil and the tiger? No, Glyndwyr will set up Mortimer against you now, and you two must fight it out. I am no more his tool, and no more your enemy, my cousin﻿—Henry,” he said with quickening voice, “there was a time when we were boys and played together, and there was no hatred between us, and I regret that time!”
 
 ===Chinese===
-“是的，是的，多年来我一直是这世界的玩伴，”理查说；“但今天我洗手不干了，要去从事另一项更值得称道的事业。我确实曾做过某些梦——但我与魔鬼与老虎之间的这一切争斗有何关系？不，格林杜尔如今会扶植莫蒂默（Mortimer）来对抗你，你们俩必须斗个明白。我不再是他的工具，也不再是你的敌人，我的表亲——亨利，”他的声音急促起来，“曾几何时，我们是男孩，在一起玩耍，彼此间没有仇恨，我怀念那个时光！”
+“是的，是的，多年来我一直是这世界的玩伴，”理查说；“但今天我洗手不干了，要去从事另一项更值得称道的事业。我确实曾做过某些梦——但我与魔鬼与老虎之间的这一切争斗有何关系？不，格兰道尔如今会扶植莫蒂默（Mortimer）来对抗你，你们俩必须斗个明白。我不再是他的工具，也不再是你的敌人，我的表亲——亨利，”他的声音急促起来，“曾几何时，我们是男孩，在一起玩耍，彼此间没有仇恨，我怀念那个时光！”
 
 ===Original===
 “As God lives, I too regret that time!” the bluff, squinting King replied. He stared at Richard for a while wherein each understood. “Dear fool,” Sire Henry said, “there is no man in all the world but hates me saving only you.” Then the proud King clapped spurs to his proud horse and rode away.
 
 ===Chinese===
-“上帝在上，我也怀念那段时光！”那位直率而斜眼的国王答道。他盯着理查看了一会儿，彼此心照不宣。“亲爱的傻瓜，”亨利爵士说，“这世上除你之外，无人不恨我。”随后这位骄傲的国王一夹马刺，骑着他骄傲的马离去了。
+“上帝在上，我也怀念那段时光！”那位直率而斜眼的国王答道。他盯着理查看了一会儿，彼此心照不宣。“亲爱的傻瓜，”亨利陛下说，“这世上除你之外，无人不恨我。”随后这位骄傲的国王一夹马刺，骑着他骄傲的马离去了。
 
 ===Original===
 More lately Richard dismissed his wondering marauders. Now he and Branwen were alone and a little troubled, since each was afraid of that oncoming moment when their eyes must meet.

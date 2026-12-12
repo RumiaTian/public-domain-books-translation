@@ -423,7 +423,7 @@ A glance showed Cheyne the brown cloth, fur-trimmed coat Joan had worn on the pr
 “Then I think Mrs. Sproule saw her wearing it today. We may take it, I think, either that she returned here last night and changed her clothes, or else that someone brought in her coat and shoes, left them here and took out her others.”
 
 ===Chinese===
-“那么我想，斯普劳尔太太今天看见她穿的就是那件。我想我们可以认定：要么她昨夜回到过这里，换过衣裳；要么是有人把她的皮大衣和这双鞋送了进来，撂在这里，把她那几件带走了。”
+“那么我想，斯普劳尔太太今天看见她穿的就是那件。我想我们可以认定：要么她昨夜回到过这里，换过衣裳；要么是有人把她的大衣和这双鞋送了进来，撂在这里，把她那几件带走了。”
 
 ===Original===
 “The latter, I should think,” Cheyne declared.

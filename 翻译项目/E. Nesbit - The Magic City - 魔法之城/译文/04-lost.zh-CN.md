@@ -639,7 +639,7 @@ He drew a long breath, trying to draw courage in with it, threw back his shoulde
 He put all the food on a silver tray and carried it out on to the terrace, which lies between the two wings at the back of the house. Then he went back for milk, but there was none to be seen so he got a white jug full of water. The spoons he couldn’t find, but he found a carving-fork and a fish-slice. Did you ever try to eat cherry pie with a fish-slice?
 
 ===Chinese===
-他深深吸了口气，想连勇气一起吸进来，肩膀比先前更像个军人地向后一甩，从后门 march 进去，径直奔向食品间。然后他拿了自己认为早饭该吃的东西。他是这么认为的：
+他深深吸了口气，想连勇气一起吸进来，肩膀比先前更像个军人地向后一甩，从后门大步迈了进去，径直奔向食品间。然后他拿了自己认为早饭该吃的东西。他是这么认为的：
 
 - 1 个樱桃派，
 - 2 杯杯装蛋奶冻，
@@ -696,6 +696,8 @@ He could not hear exactly what they were saying, but he caught the words: “No.
 
 「这么说，不是所有人都消失了。」他说着，抓起托盘端了进去，把它藏到配膳室的架子底下。他不知道来的是什么人，小心总没大错。然后他出去，把自己缩在红砖扶壁的影子里，听见他们的声音越来越近。他们七嘴八舌一齐说个不停，那副急切起劲的样子，让你断定出了什么不寻常的事。
 
+他们说的确切听不清，但他捕到了这几个词：「不行。」
+
 ===Original===
 “Of course I’ve asked.”
 
@@ -710,8 +712,6 @@ He could not hear exactly what they were saying, but he caught the words: “No.
 Then everyone began speaking all at once, and you could not hear anything that anybody said. Philip was too busy keeping behind the buttress to see who they were who were talking. He was glad *something* had happened.
 
 ===Chinese===
-他们说的确切听不清，但他捕到了这几个词：「不行。」
-
 「我当然问过了。」
 
 「警察。」
@@ -720,7 +720,9 @@ Then everyone began speaking all at once, and you could not hear anything that a
 
 「是的，当然。」
 
-「最好弄确实了。」接着大家又同时说起话来，谁说了什么一句也听不清。菲利普忙着躲在扶壁后面，没看清说话的都是谁。他很高兴，总算*出了点事*。
+「最好弄确实了。」
+
+接着大家又同时说起话来，谁说了什么一句也听不清。菲利普忙着躲在扶壁后面，没看清说话的都是谁。他很高兴，总算*出了点事*。
 
 ===Original===
 “Now I shall have something to think about besides the nurse and my beautiful city that she has pulled down.”
@@ -840,7 +842,7 @@ Philip thought it best not to let anyone hear him breathe. By this means he hear
 ===Chinese===
 > 「露西小姐失踪。请即刻回家。
 
-> 「菲尔金斯。
+> 「菲尔金斯。」
 
 「我不明白你干吗署名菲尔金斯。你不过是个保姆——主人一家不在时，宅子里当家的可是我，我姓博布森。」厨娘说。
 

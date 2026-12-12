@@ -58,7 +58,8 @@ Walter took a cigarette from the silver box on a little table, nor did he fail t
 “In this very studio; you painted it here, sir. It is one of the three pictures which were stolen from you some time ago. Oh, you need not shake your head, uncle. I assure you that I have not made the slightest mistake. I leave you to guess which of the three pictures it was that I saw in that dreary bed-sitting room.”
 
 ===Chinese===
-“就在这间画室里；还是您亲手在这儿画的呢，先生。那是前些时候从您这里被偷走的三幅画之一。哦，您不必摇头，叔父。我向您保证，我丝毫也没有弄错。那间阴凄凄的卧室兼起居单间里挂的是三幅画中的哪一幅，我就留给您自己猜了。”
+
+“就在这间画室里；还是您亲手在这儿画的呢，先生。那是前些时候从您这里被偷走的三幅画之一。哦，您不必摇头，叔父。我向您保证，我丝毫也没有弄错。那间阴凄凄的卧室兼起居两用单间里挂的是三幅画中的哪一幅，我就留给您自己猜了。”
 
 ===Original===
 “I think I can tell you,” Ravenspur groaned. “It was the fancy portrait. Some instinct tells me so.”
@@ -100,7 +101,8 @@ Lord Ravenspur rose from his chair, and walked agitatedly up and down the studio
 “That, of course, we got from Stevens,” Walter explained. “Silva is in England ostensibly as a music hall artist; in other words, he is Valdo, the flying man that I told you about a little time ago. But don’t you think we are getting rather from the point, uncle? I want to know the history of this man.”
 
 ===Chinese===
-“那个嘛，当然是打史蒂文斯那里得来的，”沃尔特解释道。“西尔瓦来英国，表面上是当杂耍戏院的艺人；换句话说，他就是我不久前跟您提起过的那个‘飞人’瓦尔多。可是叔父，您不觉得咱们有些离题了吗？我想知道的是这个人的来历。”
+
+“那个嘛，当然是打史蒂文斯那里得来的，”沃尔特解释道。“西尔瓦来英国，表面上是当杂耍戏院艺人；换句话说，他就是我不久前跟您提起过的那个‘飞人’瓦尔多。可是叔父，您不觉得咱们有些离题了吗？我想知道的是这个人的来历。”
 
 ===Original===
 Once more Ravenspur commenced his walk up and down the room. He seemed to be hovering between two minds.

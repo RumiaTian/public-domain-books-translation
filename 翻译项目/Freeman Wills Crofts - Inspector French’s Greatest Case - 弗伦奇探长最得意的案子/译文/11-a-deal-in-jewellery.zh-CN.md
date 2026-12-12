@@ -8,7 +8,7 @@ On the morning following his conversation with the stout representative of the i
 When he had made his usual report at the Yard, he took out the cheques and made a note of the places to be visited. The first two were in Piccadilly, and he began his quest by taking a bus thither.
 
 ===Chinese===
-弗伦奇（French）探长那股乐呵呵的自信，从来没有像他心中对近在眼前的行动方针再无半点疑虑时那样显露无遗。每当有件事情明摆着非办不可，他总是说干就干，径直去办，不畏难，也不嫌烦，只要能把任务善始善终地办成就好。唯有自己也看不清理路时，他才会情绪低落，而且那时他会变得像头害了头痛的熊一样蛮横乖戾，下属们便都在各自公务许可的范围内，离他越远越好。
+弗伦奇探长那股乐呵呵的自信，从来没有像他心中对近在眼前的行动方针再无半点疑虑时那样显露无遗。每当有件事情明摆着非办不可，他总是说干就干，径直去办，不畏难，也不嫌烦，只要能把任务善始善终地办成就好。唯有自己也看不清理路时，他才会情绪低落，而且那时他会变得像头害了头痛的熊一样蛮横乖戾，下属们便都在各自公务许可的范围内，离他越远越好。
 
 与那家调查事务所的胖代表谈过话后的第二天早晨，他兴致极高，这表明他不仅当天的计划已然安排妥帖，而且对这些计划的绝妙之处没有一丝疑虑萦怀。他决定先去拜访那几位收过X太太支票的珠宝商；之后，倘若这几趟走访没能透露出新的突破口，他就到白星公司办事处继续查证。到那个时候，匹兹堡的复电也该到了。
 
@@ -26,7 +26,7 @@ Was it not probable that this purchase of costly but commonplace articles of jew
 
 整桩事情让弗伦奇大惑不解，可在一杯咖啡的刺激之下，一个说得通的解释闪进了他的脑海。
 
-在六家不同的铺子里购进这些贵重却寻常的珠宝，会不会正是把杜克（Duke）先生那十六颗钻石变换成现钱的计划中的一环？他反复思量，觉得那计划的全貌已隐约可辨。首先，借着先前的一次造访，威廉斯（Williams）先生和赫斯特（Hurst）先生的心里已为后来的事做好铺垫。那头一回登门绝无可能惹来怀疑，因为拜访之时盗窃案尚未发生。此刻弗伦奇又看出，若不是店员奥查德（Orchard）碰巧去了那间办公室，到第二次登门时，这两位先生本来会对失窃一事毫无所闻——站在罪犯的立场看，这一手着实漂亮。不过，无论如何，X太太凭着一番虚张声势闯过了关，用她手里的钻石——确切地说是杜克先生的钻石——换来了威廉斯先生的支票。但她显然不敢把支票整个儿兑现，弗伦奇明白她的用意：开户并存入 1,500 英镑乃是一步精明的棋，为的是避免把 3,000 英镑尽数兑成小面额钞票可能引起的猜疑。但这道保险也给她留下一桩必须解决的事：想个法子把存款取现。而这法子，弗伦奇就在购买珠宝这件事里看出来了。*难道她不会把刚买到手的东西转手卖掉吗？*只要办得到，整整 3,000 英镑便都化作了无从追查的钞票。
+在六家不同的铺子里购进这些贵重却寻常的珠宝，会不会正是把杜克先生那十六颗钻石变换成现钱的计划中的一环？他反复思量，觉得那计划的全貌已隐约可辨。首先，借着先前的一次造访，威廉斯先生和赫斯特先生（Mr. Hurst）的心里已为后来的事做好铺垫。那头一回登门绝无可能惹来怀疑，因为拜访之时盗窃案尚未发生。此刻弗伦奇又看出，若不是店员奥查德（Orchard）碰巧去了那间办公室，到第二次登门时，这两位先生本来会对失窃一事毫无所闻——站在罪犯的立场看，这一手着实漂亮。不过，无论如何，X太太凭着一番虚张声势闯过了关，用她手里的钻石——确切地说是杜克先生的钻石——换来了威廉斯先生的支票。但她显然不敢把支票整个儿兑现，弗伦奇明白她的用意：开户并存入 1,500 英镑乃是一步精明的棋，为的是避免把 3,000 英镑尽数兑成小面额钞票可能引起的猜疑。但这道保险也给她留下一桩必须解决的事：想个法子把存款取现。而这法子，弗伦奇就在购买珠宝这件事里看出来了。*难道她不会把刚买到手的东西转手卖掉吗？*只要办得到，整整 3,000 英镑便都化作了无从追查的钞票。
 
 ===Original===
 Of course there would be a loss at every step of the operation. There was first of all a loss in disposing of the jewels. Mr. Stronge had valued them at £3,300, and she had received only £3,000 from Mr. Williams. She would lose even more heavily if she really had sold the jewellery she bought in Piccadilly and Regent Street, and she had lost a small deposit which she had left in her bank. But in spite of this, her scheme was well worth while. By it she would obtain perhaps seventy to eighty percent of the value of the stones, whereas, if she had dealt with one of the recognised fences she would not have received more than from fifteen to twenty percent. Moreover, her plan was safe. Up to the present she had succeeded in concealing her identity, but application to a fence would have left her either in his power to blackmail, or in that of the intermediary she employed to reach him. No, the plan was clear enough and good enough, too, and in spite of all French’s optimism there remained at the back of his mind the sinking fear that she might yet pull it off.
@@ -36,7 +36,7 @@ But if this theory were true, it followed that if he could trace these sales he 
 He went back to the six jewellers, and obtained a detailed description of the articles bought. Then he returned to the Yard, and with the help of a directory and his knowledge of the City, drew up a list of dealers who might be expected to handle such business. Half a dozen plainclothes men were then impressed into the service, with orders to call on these persons and find out if any of the articles in question had fallen into their hands.
 
 ===Chinese===
-当然，这套运作每走一步都免不了折损。头一步出手钻石就是一亏：斯特朗（Stronge）先生给它们的估价是 3,300 英镑，而她从威廉斯先生手里只拿到 3,000 英镑。倘若她果真把在皮卡迪利和摄政街买下的首饰卖了出去，亏得还要更狠，此外她还搭上了留在银行里的那一小笔存款。但尽管如此，这套方案仍旧大合算。照此办理，她大约能到手钻石价值的七到八成；反之，她若是找了行内公认的销赃贩子，拿到手的绝不会超过一成五到两成。何况她的法子稳妥。到目前为止，她一直成功地藏住了自己的身份；可一旦求助销赃贩子，她就等于把柄在人手里，任其敲诈，或是落在替她牵线的中间人手里。不，这套计划够清楚，也够高明；而且尽管弗伦奇满心乐观，他心底深处始终沉着一层挥之不去的恐惧：她说不定终究会得手。
+当然，这套运作每走一步都免不了折损。头一步出手钻石就是一亏：斯特朗先生给它们的估价是 3,300 英镑，而她从威廉斯先生手里只拿到 3,000 英镑。倘若她果真把在皮卡迪利和摄政街买下的首饰卖了出去，亏得还要更狠，此外她还搭上了留在银行里的那一小笔存款。但尽管如此，这套方案仍旧大合算。照此办理，她大约能到手钻石价值的七到八成；反之，她若是找了行内公认的销赃贩子，拿到手的绝不会超过一成五到两成。何况她的法子稳妥。到目前为止，她一直成功地藏住了自己的身份；可一旦求助销赃贩子，她就等于把柄在人手里，任其敲诈，或是落在替她牵线的中间人手里。不，这套计划够清楚，也够高明；而且尽管弗伦奇满心乐观，他心底深处始终沉着一层挥之不去的恐惧：她说不定终究会得手。
 
 但倘若这个推测属实，那么只要他能追查到那些转卖的买卖，他就又得到了一处或几处新的出发点，可以重新展开对那个行踪飘忽的X太太的追索。因此，他的下一个问题便是：X太太把那些小件首饰卖掉了吗？倘若卖了，他追查得到那些交易吗？
 
@@ -54,7 +54,7 @@ Mürren? That was in Switzerland, wasn’t it? He sent for an atlas and a Contin
 
 > 「昌西·S·鲁特夫人，米伦贝勒加德酒店，住至月底。」
 
-米伦？那是在瑞士吧？他叫人取来一册地图集和一本欧陆版《布拉德肖》列车时刻表，查了起来。不错，是在瑞士；而且离他先前到过的地方不远——经过那片色彩奇丽得惊人的湖，图恩湖，再到因特拉肯和久负盛名的伯尔尼高地，这些地方他早就想去了。他把要见鲁特（Root）夫人的理由又在心里掂量了一遍，颇有几分按捺不住；待确认无误，便去了上司的办公室。那位大人物听了深以为然，于是弗伦奇喜滋滋地去做动身准备，次日晚上便启程。
+米伦？那是在瑞士吧？他叫人取来一册地图集和一本欧陆版《布拉德肖》列车时刻表，查了起来。不错，是在瑞士；而且离他先前到过的地方不远——经过那片色彩奇丽得惊人的湖，图恩湖，再到因特拉肯和久负盛名的伯尔尼高地，这些地方他早就想去了。他把要见鲁特夫人的理由又在心里掂量了一遍，颇有几分按捺不住；待确认无误，便去了上司的办公室。那位大人物听了深以为然，于是弗伦奇喜滋滋地去做动身准备，次日晚上便启程。
 
 ===Original===
 On his way to the Yard next morning, he called at the White Star offices and got a copy of the *Olympic*’s passenger list of the trip in question. The ship, they told him, was in New York, but would be sailing in another three days. She would therefore be due in Southampton on the following Wednesday week.
@@ -210,7 +210,7 @@ There were two dozen or more photographs of groups of passengers, taken on board
 
 照片有二十几张，都是在这艘邮船上拍摄的乘客群像。鲁特夫人有条不紊、一丝不苟地逐张过目，每指到一个人，便把她所知道的情况对探长复述一遍。
 
-「杰尔夫斯（Jelfs）夫人——我看她不成——太胖。这位小姐——这位小姐——这位年轻女士的名字我怎么也想不起来了。不过反正她个子太高，比我高出半个头。下一位是海黛·斯匡斯（Haidee Squance），联合石油公司老斯匡斯的女儿，打我记事起就认得她。再这位是——咦，这位是谁来着？想起来了；一个姓丁斯莫尔（Dinsmore）的小姑娘：我记得是爱尔兰人。她也不成——那双眼睛浅蓝得我平生仅见。下一位是珀斯（Purce）夫人。」如此这般，照壁炉台上的电钟计，足足讲了二十五分钟。
+「杰尔夫斯夫人（Mrs. Jelfs）——我看她不成——太胖。这位小姐——这位小姐——这位年轻女士的名字我怎么也想不起来了。不过反正她个子太高，比我高出半个头。下一位是海黛·斯匡斯（Haidee Squance），联合石油公司老斯匡斯的女儿，打我记事起就认得她。再这位是——咦，这位是谁来着？想起来了；一个姓丁斯莫尔（Dinsmore）的小姑娘：我记得是爱尔兰人。她也不成——那双眼睛浅蓝得我平生仅见。下一位是珀斯夫人（Mrs. Purce）。」如此这般，照壁炉台上的电钟计，足足讲了二十五分钟。
 
 ===Original===
 French was highly delighted with the efficient way in which his hostess had tackled the job, but when all was said and done the result was disappointingly small. Eight persons in the photographs had been marked as possibles, of whom Mrs. Root remembered the names of five. Of these five, one, a Mrs. Ward, whom Mrs. Root had met for the first time on board, seemed the most likely for several reasons. She was about Mrs. Root’s height, though stouter, had, Mrs. Root believed, light brown eyes, and had been friendly, and, Mrs. Root now remembered, just a trifle inquisitive. But she was ruled out by her nationality. That she really was English, as she claimed, Mrs. Root had no doubt whatever. French showed her the cheques, but she could not recall ever having seen the handwriting in which they were filled out.
@@ -220,7 +220,7 @@ But she did give him one hint that he felt might prove valuable. She said that t
 Mrs. Root was extremely interested in the whole affair, and begged the Inspector to keep her posted as to developments. This he promised to do, as he took his leave.
 
 ===Chinese===
-弗伦奇对女主人办这桩差事的干净利落大为赞赏，可到头来，结果却小得叫人失望。照片上有八个人被标为有可能，其中鲁特夫人记得名字的有五位。这五位当中，有一位沃德（Ward）夫人——鲁特夫人是在船上头一回认识她的——出于几条理由，显得最有可能。她身高与鲁特夫人相仿，只是更丰满些；鲁特夫人记得，她的眼睛该是浅褐色；她对人和气，而且——鲁特夫人此刻想起来——还有几分好打听。可她的国籍把她排除在外。她自称英国人，这一点鲁特夫人毫无怀疑。弗伦奇把支票拿给她看，她却想不起见过填写支票的那笔字迹。
+弗伦奇对女主人办这桩差事的干净利落大为赞赏，可到头来，结果却小得叫人失望。照片上有八个人被标为有可能，其中鲁特夫人记得名字的有五位。这五位当中，有一位沃德夫人——鲁特夫人是在船上头一回认识她的——出于几条理由，显得最有可能。她身高与鲁特夫人相仿，只是更丰满些；鲁特夫人记得，她的眼睛该是浅褐色；她对人和气，而且——鲁特夫人此刻想起来——还有几分好打听。可她的国籍把她排除在外。她自称英国人，这一点鲁特夫人毫无怀疑。弗伦奇把支票拿给她看，她却想不起见过填写支票的那笔字迹。
 
 不过她到底给了他一条提示，他觉得说不定很有价值。她说，照应她客舱的那名女乘务员是个格外机敏、格外留心的女人。这个女人对她本人和同船旅客知根知底，好几次让鲁特夫人大吃一惊。她倒也没有明说她是在刺探，只是觉得，比起弗伦奇能找到的任何旁人来，这个女人更有可能答上他的问话。她的名字鲁特夫人不记得了，只记得她模样相当惹眼：黑眼睛，一张年轻的脸，一头纯白的头发，要认出她来毫不费事。
 
@@ -262,7 +262,7 @@ He spent his afternoon in driving round the shops and agents with whom the elusi
 All this testimony was very unsatisfactory to French, but he thought the balance of probability was in favour of Mrs. Ward being the woman he sought, and more hopeful than he had been for some time, he travelled down to Southampton on the Wednesday evening, so as to be there for the arrival of the *Olympic* on the following day.
 
 ===Chinese===
-弗伦奇接着走访了伦敦郡银行设在皮卡迪利的分行，会见了斯卡利特（Scarlett）先生和职员普伦蒂厄斯（Plenteous）。两位先生都迟疑地挑出沃德夫人的照片，说像他们那位神秘的客户，但谁也不相信就是她本人。同威廉斯先生的情形一样，经理觉得这位女士的容貌眼熟，却又确信自己从来没有见过她。到这一步，弗伦奇也只好满足于此了。
+弗伦奇接着走访了伦敦郡银行设在皮卡迪利的分行，会见了斯卡利特先生和职员普伦蒂厄斯。两位先生都迟疑地挑出沃德夫人的照片，说像他们那位神秘的客户，但谁也不相信就是她本人。同威廉斯先生的情形一样，经理觉得这位女士的容貌眼熟，却又确信自己从来没有见过她。到这一步，弗伦奇也只好满足于此了。
 
 他花了一下午坐车跑遍那位行踪飘忽的X太太打过交道的各家店铺和代理商。接待过她的十一名店员中，七位觉得她像沃德夫人，四位想不起她的长相。
 

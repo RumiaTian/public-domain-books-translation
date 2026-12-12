@@ -1,4 +1,4 @@
-## XIX
+## XIX / 第十九章
 
 ===Original===
 There is not much that can be done for a thatched cottage once well alight, and for such salvage as could be done there were plenty of ready helpers soon upon the scene. That aged rustic was not among them, nor did I afterwards see or hear of him; but among them before long appeared Vane-Cartwright himself, brisk and alert, and forward to proffer to Trethewy every sort of help and accommodation for his now homeless family. Trethewy’s response was characteristic﻿—total and absolute silence.
@@ -10,7 +10,7 @@ At last I really heard what it was that Ellen Trethewy could tell and for knowin
 ===Chinese===
 茅草顶的村舍一旦烧成一片旺火，便再没有什么可施救的了；至于那点力所能及的抢救，不多时便有许多热心的帮手赶到了现场。那位上了年纪的乡下老汉并不在其列，我后来也再没有见过他，或听人说起他；但没过多久，韦恩-卡特赖特本人也出现在人群里，精神抖擞、手脚麻利，抢着向特雷瑟维献殷勤，要为他如今无家可归的一家人提供各种帮助和安置。特雷瑟维的回应恰是他的本色——完完全全、彻头彻尾的沉默。
 
-待我把特雷瑟维一家召集到我旅馆的私人起居室里用早餐时，天色似乎已晚，其实还是清晨。邻居们爽爽快快地给女人们送来了衣裳，还赶来一辆大车捎带她们。特雷瑟维和我一道步行去旅馆，他对韦恩-卡特赖特的态度自然全变了。他再次向我提起，说自己从一开始便厌恶在韦恩-卡特赖特手下当差；又告诉我，他刚刚决定接受加拿大一个向他敞开的差事，本打算六周后携全家渡海——家里人还蒙在鼓里——只是如今恐怕只得推迟了。
+待我把特雷瑟维一家召集到我旅馆的私人起居室里用早餐时，天色似乎已晚，其实还是清晨。邻居们爽爽快快地给女人们送来了衣裳，还赶来一辆大车捎带她们。特雷瑟维和我一道步行去旅馆，他对韦恩-卡特赖特的态度自然全变了。他再次向我提起，说自己从一开始便厌恶在韦恩-卡特赖特手下当差；又告诉我，他刚刚决定接受加拿大（Canada）一个向他敞开的差事，本打算六周后携全家渡海——家里人还蒙在鼓里——只是如今恐怕只得推迟了。
 
 我终于真正听到了埃伦·特雷瑟维所能讲出的那件事——正因为知道这件事，她才被送到克朗德尔去——而它并没有达到我的期望。
 
@@ -22,7 +22,7 @@ The inference was convincing enough to me, but then, as I knew, I was ready to b
 Yes, there was, but it was something of which Ellen did not feel sure. During that twenty minutes the sun shone out brilliantly upon the snow, and tempted her to stroll out a little way up the drive, when she stood for awhile to look, in spite of the horror of the time, with delight at the spotless covering of the lawn and the shining burden of the cedar branches, and then up at the sun. Her eyes were soon so dazzled that all sorts of fancied shapes danced before them. Turning suddenly and looking towards the field, she thought for an instant, but only an instant, that she saw between two trees a man up in the field, about halfway up, walking towards the hedge, towards a spot in the hedge which we already know. She covered her eyes with her hand and looked again with clearer vision. There was no one there, and she tried to brush aside the fancy that she had seen anyone. But somehow she had often wondered since about what she had seen, and somehow she connected it in her fancy with the murder. She could not connect it with the making of the tracks, for she had only read of them in a muddled newspaper report which had given an entirely wrong impression as to whereabouts they were found. Now it was all obvious. Vane-Cartwright, while he made those very tracks, had passed before her eyes; he had seen her standing and looking towards him, and he could not entertain the hope, though it was true, that her eyes did not see him clear.
 
 ===Chinese===
-彼得斯遇害那天中午前后，卡拉汉和我进了村，而据韦恩-卡特赖特自己讲，他留在宅子里看书。这期间，姑娘从小屋窗口望出去，两次看见了他。她看见他走出车道栅门，右转弯沿大路朝村外走去。约二十分钟后，她又看见他在栅门口折回，这一回他顺着那条绿荫小径走了下来。凡熟悉那一带地势的人，都明白这事意味着什么。在那么点时间里，他不可能循大路或任何公共小径绕行一周；他要么是穿过了那片人造林和田野——足迹正是在那里留下的——要么就必定翻沟越篱、蹚过坎坷的荒地兜了个大圈子；一个随意散步、心中无愧的人，极不可能走那样的路，何况是在霜冻积雪之中。
+彼得斯遇害那天中午前后，卡拉汉和我进了村，而据韦恩-卡特赖特自己讲，他留在宅子里看书。这期间，姑娘从小屋窗口望出去，两次看见了他。她看见他走出车道栅门，右转弯沿大路朝村外走去。约二十分钟后，她又看见他在栅门口折回，这一回他顺着那条草径走了下来。凡熟悉那一带地势的人，都明白这事意味着什么。在那么点时间里，他不可能循大路或任何公共小径绕行一周；他要么是穿过了那片冷杉林和田野——足迹正是在那里留下的——要么就必定翻沟越篱、蹚过坎坷的荒地兜了个大圈子；一个随意散步、心中无愧的人，极不可能走那样的路，何况是在霜冻积雪之中。
 
 这番推断在我看来已足够可信，不过我也知道，我本就是一副一听便信的心思。而我总觉得，韦恩-卡特赖特费这么大周折不让姑娘说出口的，总不至于仅仅就是这一点。难道再没有别的了吗？
 
@@ -80,7 +80,7 @@ Callaghan had been away from home, and had not got the message till late in the 
 ===Chinese===
 关于前一个问题，我只想到一层：用刀子捅了我，再跳下路基，或是在伦敦终点站（那是我们停靠的头一站）拔腿开溜，对于此等目的未免太露骨了些。关于后一个问题，卡拉汉趁同车人暂时躲到报纸背后的工夫，用胳膊肘把我捅醒，鬼鬼祟祟地塞给我一样东西——原来是我妻子从佛罗伦萨拍给他的一封电报，足足花了好几英镑的电文。我当时还不甚了然，我妻子当初对卡拉汉的反感，何以在他做她客人的那几日里荡然无存；那些日子里，她已从留意他的种种毛病，变为容忍它们，偶尔还数落几句。此刻我才得知，我离开她几小时后，她便通过一位她认为必有他地址的共同朋友给卡拉汉拍了电报，说明我这趟出门所为何事，把她所知的、可能左右我行踪的寥寥几项细节和盘托出，恳求他找到我，找到之后，绝不要让我独自一人。但这还不是全部。电报里说，韦恩-卡特赖特正在回家路上，动身前只往家里发过一封信函——一封发往伦敦一个登记注册的电报地址的电报，而那个地址，正是卡拉汉招呼那陌生人时用的那个字眼。
 
-后来我才知道，我一动身，我妻子便搬进了韦恩-卡特赖特下榻的旅馆。韦恩-卡特赖特不认得她的相貌；即便发现了她，他那种人也多半会瞧不上任何一位体面女子的心智。她要了旅馆里最好的房间，紧挨着韦恩-卡特赖特的，又生平头一遭——也不过几个小时——摆起阔来，大手大脚、争奇斗奢地挥霍。凭着金钱与奉承，她设法打听到了韦恩-卡特赖特临行前发出的每一封信件与电报的地址，打听到了他那天上午唯一访客的姓名与国籍（除此以外，此人再无情况为人所知），还打听到一桩后续：韦恩-卡特赖特动身后不久，那位访客去而复返，打听她是否搬进了那家旅馆，却没有求见。她还打听到，米兰的火车发车时，韦恩-卡特赖特到过车站，却又折回来等下一班车。读者早已知道，她早有直觉：可能有人会盗用她的名义给我发假消息。
+后来我才知道，我一动身，我妻子便搬进了韦恩-卡特赖特下榻的旅馆。韦恩-卡特赖特不认得她的相貌；即便发现了她，他那种人也多半会瞧不上任何一位体面女子的心智。她要了旅馆里最好的房间，紧挨着韦恩-卡特赖特的，又生平头一遭——也不过几个小时——摆起阔来，大手大脚、争奇斗奢地挥霍。凭着金钱与奉承，她设法打听到了韦恩-卡特赖特临行前发出的每一封信件与电报的地址，打听到了他那天上午唯一访客的姓名与国籍（除此以外，此人再无情况为人所知），还打听到一桩后续：韦恩-卡特赖特动身后不久，那位访客去而复返，打听她是否搬进了那家旅馆，却没有求见。她还打听到，米兰（Milan）的火车发车时，韦恩-卡特赖特到过车站，却又折回来等下一班车。读者早已知道，她早有直觉：可能有人会盗用她的名义给我发假消息。
 
 卡拉汉当时出门在外，直到与我同车的前一天深夜才收到那封电文。他毫不耽搁，先到我家查明我的去向和人们最后听到的我的音讯，又到韦恩-卡特赖特府上登门，那里的人只说他身在国外。第二天一早，他揣着一册《布拉德肖》（Bradshaw）铁路时刻表和一张地图，乘头班车离了伦敦。研读《布拉德肖》使他留意到，我可能正乘着一趟与他那趟大约同一时刻抵达枢纽站的火车动身。于是他一路留心张望，凭着他那双锐眼，到达时竟真的在车窗里望见了我。他拼命奔跑，一面朝站务人员高声央告许愿，总算赶上了我这一趟。
 
@@ -91,6 +91,6 @@ When our train arrived at Paddington, Callaghan shook me awake. It appeared to m
 
 
 ===Chinese===
-我们的火车抵达帕丁顿站时，卡拉汉把我摇醒。在我看来，先前一直寡言少语的韦恩-卡特赖特，刚刚抛出一个有趣的话题，指望借此缠住卡拉汉，好让我们那位神秘的旅伴脱身下车。这一番努力没有得逞。卡拉汉把我颇有些粗鲁地推出车厢，自己跟着跳下来，吩咐我等他，随即在站台上守着不走，直到这趟车的乘客走得只剩我们两个。末了他叫来一辆双轮马车；可他仍旧不上车，直到候在出租车队里的一辆病人用马车的车夫，眼看等的人是不会来了，驾车离去，他才登了车。
+我们的火车抵达帕丁顿（Paddington）站时，卡拉汉把我摇醒。在我看来，先前一直寡言少语的韦恩-卡特赖特，刚刚抛出一个有趣的话题，指望借此缠住卡拉汉，好让我们那位神秘的旅伴脱身下车。这一番努力没有得逞。卡拉汉把我颇有些粗鲁地推出车厢，自己跟着跳下来，吩咐我等他，随即在站台上守着不走，直到这趟车的乘客走得只剩我们两个。末了他叫来一辆双轮马车；可他仍旧不上车，直到候在出租车队里的一辆病人用马车的车夫，眼看等的人是不会来了，驾车离去，他才登了车。
 
 「你瞧见那辆病人马车了吗？」卡拉汉对我说，「那是给你叫的。」

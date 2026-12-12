@@ -14,8 +14,6 @@ When Roxhythe was announced the Comte dropped his book in surprise and swung his
 
 通传到罗克斯海斯的名号，伯爵惊得诗集脱了手，双腿一甩落了地。
 
----
-
 ===Original===
 “*Mon Dieu!* Roxhyt’e!”
 
@@ -38,8 +36,6 @@ Roxhythe came forward gracefully.
 
 “*Oui, monsieur.*是，先生。”那人一溜烟出去了。
 
----
-
 ===Original===
 Saint-Aignan drew his guest to a chair.
 
@@ -57,8 +53,6 @@ Roxhythe put his hat on the table. He cast the Comte a quizzical glance.
 罗克斯海斯把帽子搁在桌上，朝伯爵投去揶揄的一瞥。
 
 “我亲爱的亨利（Henri），您知道得跟我一样清楚，说不定还更清楚些。”
-
----
 
 ===Original===
 The Comte made a little gesture of protest.
@@ -86,8 +80,6 @@ The Comte made a little gesture of protest.
 
 “英格兰人竟不了解您？事到如今也不了解？”
 
----
-
 ===Original===
 “Henri, you are a rogue. Do you think that you know me?”
 
@@ -105,8 +97,6 @@ The Comte made a little gesture of protest.
 “那么英格兰人是了解我的？”
 
 “不。他们不把您当阴谋家看。”
-
----
 
 ===Original===
 Roxhythe drew out his comfit-box.
@@ -130,8 +120,6 @@ The Comte accepted one smiling.
 
 “好使得很。从来屡试不爽。”
 
----
-
 ===Original===
 “Except with me!”
 
@@ -154,8 +142,6 @@ The Comte could not resist inspecting the gloves. He did it surreptitiously and 
 
 伯爵终究按捺不住，要细看那副手套。他偷偷摸摸地端详，还装出一副毫不经心的模样。
 
----
-
 ===Original===
 “*Peste!* What do I want with your gloves? *Va donc!* You’ve naught to tell me of your business in Paris?”
 
@@ -177,8 +163,6 @@ Saint-Aignan almost pouted.
 “您跟死人一样守口如瓶。*Eh bien*——好吧！给我讲讲你们那座阴冷灰暗的城。白厅近来怎样？”
 
 “一切如旧。至于那座阴冷灰暗的城，这会儿亮堂得很，一派春光。”
-
----
 
 ===Original===
 “*C’est vrai?* Ah! Roxhyt’e!” He straightened in his chair.
@@ -206,8 +190,6 @@ Saint-Aignan almost pouted.
 
 “正是。其一，吉什显出了亟愿与我作伴的样子；其二，我对与您作伴兴味寥寥，甚或全无。可还满意？”
 
----
-
 ===Original===
 “*Parfaitement!*” The Comte’s mobile face was wreathed in smiles. “Inimitable one! And for how long do you intend to honour me?”
 
@@ -234,8 +216,6 @@ Saint-Aignan almost pouted.
 
 “哦，不！英格兰人也赏识我，我向您担保。”
 
----
-
 ===Original===
 “A maker of gloves! Bah! I shall take you with me tonight.”
 
@@ -257,8 +237,6 @@ Roxhythe sighed.
 罗克斯海斯叹了口气。
 
 “我看我不大舒服。你们那位大君主（Grand Monarque）委实威严得要人命。”
-
----
 
 ===Original===
 Saint-Aignan laughed at him.
@@ -286,8 +264,6 @@ Roxhythe rose. He smiled down at the brisk Comte.
 
 “为了我灵魂的救赎，”他躬身道。
 
----
-
 ===Original===
 He went to the levée, gorgeously clad in silver and pale blue, with slashings of rose-pink. Even the critical Saint-Aignan was pleased to approve of his costume. He observed that Roxhythe “took the eye.”
 
@@ -302,8 +278,6 @@ Roxhythe always protested that His Most Christian Majesty was a figure of fun, b
 
 罗克斯海斯素来声言，最虔诚的国王陛下不过是个滑稽人物，可他心底里必定敬重着他，尽管他自己从不肯承认。被人追问急了，他便说，路易逗乐了他的幽默感。
 
----
-
 ===Original===
 When the King left him my lord paid some extravagant compliments to the La Vallière, under the eye of Madame de Montespan, for whom he possessed some strange fascination, until that eye was flaming with anger. Then he left La Vallière, and paid still more extravagant compliments to La Montespan, to the amusement of Mademoiselle. After that he disappeared in the wake of de Guiche, and was next seen in attendance on Mademoiselle de Foucheron, one of the Queen’s ladies.
 
@@ -317,8 +291,6 @@ Saint-Aignan found him in elegant déshabillé, in his room, some hours later.
 奥尔良公爵——宫中通称“先生”（Monsieur）——踱过大厅，一眼望见罗克斯海斯，欢喜地叫出声来，定要他奉陪。罗克斯海斯愈发的百无聊赖。国王的这位兄弟，他实在觉得无趣。不多时他便抽身而去，还捎上了一位菲利普·德·库尔西永——当若侯爵（Philippe de Courcillon, Marquis de Dangeau）。那一晚他再没露面。
 
 几个钟头后，圣艾尼昂在他房里寻见他，一袭考究的便装，慵懒自在（déshabillé）。
-
----
 
 ===Original===
 “*Mais, mon ami!* Madame has been asking for you!”
@@ -346,8 +318,6 @@ Saint-Aignan caught sight of himself in the glass.
 
 “这顶假发我不满意，”他沉吟道，“缺了那么一点儿说不清道不明的东西——亲爱的侯爵，您断不会待到惹人嫌，只是千真万确：如今您人走了，人人反倒添了万倍的兴头想见您。真是桩奇事。”
 
----
-
 ===Original===
 “No, very natural. I never stay longer than an hour at a levée.”
 
@@ -370,8 +340,6 @@ Saint-Aignan started to laugh.
 
 “但愿您能在此住上一百个年头，”圣艾尼昂续道，“我可永远不会倦了您！”他兀自咯咯笑着出去了。
 
----
-
 ===Original===
 Roxhythe arrived at the Palais Royal next afternoon, and inquired for Madame.
 
@@ -389,8 +357,6 @@ Roxhythe tapped his comfit-box with an impatient finger.
 “夫人今天下午不见客，先生。”
 
 罗克斯海斯用指头不耐烦地叩着蜜饯盒。
-
----
 
 ===Original===
 “My friend, you are not acquainted with me. I am Roxhythe.”
@@ -418,8 +384,6 @@ After a few moments the lackey returned.
 
 “米洛肯屈尊随小的来。……”
 
----
-
 ===Original===
 He led Roxhythe up the grand staircase, and across the hall, to a smaller room which was Madame’s private salon.
 
@@ -441,8 +405,6 @@ Roxhythe bowed, carrying her fingers to his lips. If he ever bent the knee to a 
 罗克斯海斯躬身，把她的手指送到唇边。倘说他肯向哪一个女人屈膝，那女人便是奥尔良公爵夫人（Duchesse d’Orléans）亨利埃塔·斯图亚特。
 
 “不胜荣宠，夫人。”
-
----
 
 ===Original===
 She waved him to a chair, and made a sign to her lady-in-waiting to leave the room. The lady went out, gracefully.
@@ -470,8 +432,6 @@ Roxhythe frowned.
 
 “正相反。拉凯鲁阿勒小姐（Mademoiselle de Kéroualle）。陛下对她颇为属意。”
 
----
-
 ===Original===
 Madame’s great eyes scanned his face.
 
@@ -493,8 +453,6 @@ Roxhythe’s lips twitched.
 “明白了。好哇，您选了位再合适不过的使节。”
 
 “我也这样想。查理会准么？”
-
----
 
 ===Original===
 “No doubt he will be delighted.”
@@ -522,8 +480,6 @@ Madame had charming dimples. She showed them now.
 
 “断然没有。只要某些条件具备，他会郑重考虑此事。”
 
----
-
 ===Original===
 “Ah!” Madame pulled a cushion into place. “Go on, Roxhythe.”
 
@@ -537,8 +493,6 @@ My lord chose and ate a comfit with great deliberation. Then he snapped the box 
 爵爷挑了一颗蜜饯，慢条斯理地吃了。这才啪地合上盒子，收了起来。
 
 “夫人，倘若听得您发腻，务请宽恕，只是我想把话说个明白。请容我稍稍往回讲。您知道，二月里，科尔贝先生在白厅获赐觐见。在座的有陛下、约克公爵殿下、托马斯·克利福德爵士，还有我。科尔贝先生摆在我们面前的那份方案，文辞之漂亮，是我平生所仅见。科尔贝先生身上我叹服的第二桩，便是他运用含糊措辞的才能。他铺陈的那份提案，颜色绯红鲜亮——对英格兰而言。唯独法兰西一节，我们始终蒙在鼓里。法兰西指望从这盟约里捞到什么好处，陛下当时好奇，至今仍然好奇。”
-
----
 
 ===Original===
 “Did M. Colbert not tell you?” evaded Madame.
@@ -566,8 +520,6 @@ My lord chose and ate a comfit with great deliberation. Then he snapped the box 
 
 “兴许是吧。可是，夫人，凭着臆测去签条约，不合查理王的规矩。”
 
----
-
 ===Original===
 “Roxhythe, did I not tell you myself? Why recall all this?”
 
@@ -590,8 +542,6 @@ She sat still, twisting the cushion tassel about her finger.
 
 “恕我直言，夫人，不敢当。倒是您同路易王胆子大，竟想着诓骗我的主上。”
 
----
-
 ===Original===
 Her irrepressible smile peeped out.
 
@@ -609,8 +559,6 @@ Again he bowed.
 他又是一躬。
 
 “路易王正同荷兰交战。随时都可能被拖去同西班牙开战。法兰西十分强大，这几场战事的耗费她完全担得起。只是……”夫人抬起头来。“……她必须得到保证：英格兰绝不站到荷兰一边介入战端。那样便可能——我说的是可能，罗克斯海斯——扭转天平。路易是谨慎人，不愿冒战败的险，这才要促成这份条约。这些您全都知道。”
-
----
 
 ===Original===
 “Yes, Madame, but I wanted it from your own lips. This war with Spain—I gather it would only come in the event of the Spanish King’s death?”
@@ -638,8 +586,6 @@ Again he bowed.
 
 “为什么？”
 
----
-
 ===Original===
 “Because if he had carefully read that bond he would have seen that England has promised to hold Spain inviolate.”
 
@@ -665,8 +611,6 @@ Again he bowed.
 “那一处，夫人，是明白的。其余各处含含糊糊，说它是践踏也还勉强。这一处太坐实了。”
 
 “您要把它逐出条约？”
-
----
 
 ===Original===
 “I do. It is no matter to King Charles whether or no France usurps the throne of Spain. But it is possible that Clifford and Arlington might not see eye to eye with His Majesty there. Can you not employ one of those vague terms, Madame?”
@@ -694,8 +638,6 @@ Her laughter bubbled over.
 
 她的笑声漾溢出来。
 
----
-
 ===Original===
 “How wise you are, Roxhythe! I will tell King Louis. Is that all you want with me?”
 
@@ -718,8 +660,6 @@ She sighed.
 
 “第一桩，夫人，正是您——恕我直言——一贯对我避而不答的那一点。您说路易王愿见天主教在英格兰发扬光大，他还愿英格兰助他征服联省。”
 
----
-
 ===Original===
 “The two are not incompatible,” said Madame.
 
@@ -741,8 +681,6 @@ Madame twitched her gown with fingers that trembled.
 夫人用微微发颤的手指揪了揪裙裾。
 
 “罗克斯海斯，这题目我腻烦了。”
-
----
 
 ===Original===
 “And I, Madame. Therefore I wished to have the question settled. His Majesty stipulates that the furtherance of Catholicism in England shall precede war with the Dutch.”
@@ -770,8 +708,6 @@ Madame looked up. She scanned Roxhythe’s face thoughtfully.
 
 夫人抬起头来，若有所思地端详罗克斯海斯的脸。
 
----
-
 ===Original===
 “My lord, you have known my brother for many years.”
 
@@ -793,8 +729,6 @@ Madame looked up. She scanned Roxhythe’s face thoughtfully.
 “是么，夫人？”
 
 “是，罗克斯海斯。我知道他精明；我看得出他想避免同荷兰开战；我还知道，这番对天主教的向往，不过是搪塞路易王的幌子，多半也是安抚我哥詹姆斯那一副顾忌的甜枣。查理王要把议会玩于股掌、骗得团团转，易如反掌。我说得可对？”
-
----
 
 ===Original===
 “Not entirely, Madame. My argument still stands.”
@@ -822,8 +756,6 @@ Madame bit her lip. She seemed to consider.
 
 “您若肯捎，我感激不尽，夫人。”
 
----
-
 ===Original===
 “I think I will do it, Roxhythe. And we shall see. Is that all?”
 
@@ -850,8 +782,6 @@ Roxhythe did not smile.
 
 “一个至关重要的问题，夫人。”
 
----
-
 ===Original===
 She folded her hands.
 
@@ -874,8 +804,6 @@ She folded her hands.
 
 “我就知道。科尔贝先生说起那笔贿金——啊，恕我失言——说起路易王愿意奉上的那笔年金。我们听闻此事，既惊且喜。可科尔贝先生总有本事——至今仍有本事——叫我们到头来不得要领。他忘了提数目。我怕他是个健忘得很的人呢，夫人。”
 
----
-
 ===Original===
 “Did I not mention figures when you last were here?” asked Madame.
 
@@ -897,8 +825,6 @@ She folded her hands.
 “我想是。您提到六万镑——还是诸如此类的小数目。”
 
 “那可不是玩笑，罗克斯海斯。”
-
----
 
 ===Original===
 My lord’s brows rose.
@@ -926,8 +852,6 @@ Madame bit her lip.
 
 夫人咬住嘴唇。
 
----
-
 ===Original===
 “Impossible!”
 
@@ -953,8 +877,6 @@ Roxhythe relaxed again.
 “哎唷唷！好大的架子？不不，坐下，罗克斯海斯！这事总得再商量商量。”
 
 罗克斯海斯重新松弛下来。
-
----
 
 ===Original===
 “What is there to talk of, Madame? Those are King Charles his terms. It but remains for you to put them before King Louis.”
@@ -982,8 +904,6 @@ Roxhythe relaxed again.
 
 “哦嗬！我还当您真是表面那副蠢钝相儿呢。看来不是。恭喜您了，大人。不过我想，我可没给过您这么分明的暗示。”
 
----
-
 ===Original===
 “You gave me to understand that Louis was prepared to go to a far greater sum than sixty thousand. The rest I gathered from mine own intuition, and various other sources.”
 
@@ -1010,8 +930,6 @@ She looked at him admiringly.
 
 “我极有把握，”他答。
 
----
-
 ===Original===
 “So was Lord Arundell sure when he asked two million.”
 
@@ -1034,8 +952,6 @@ She looked at him admiringly.
 
 “那么咱们彼此心照了。我会把——查理王的最后一句话——带给路易。您可满意？”
 
----
-
 ===Original===
 He rose.
 
@@ -1053,8 +969,6 @@ He rose.
 “您真是胆大包天，”她说。“您要来候见我？——不必，改日我遣人知会您日子。还照老样子住在吉什那儿么？”
 
 “不，”爵爷答着，顺势把她的手拢了过来。“这回我有幸叨扰圣艾尼昂。”
-
----
 
 ===Original===
 “How truly delightful for him!” she retaliated. “Well, you shall hear from me.”
@@ -1077,8 +991,6 @@ Roxhythe kissed her hand.
 “见到夫人了么？”两个钟头后，圣艾尼昂问他。
 
 “见到了，”罗克斯海斯道。
-
----
 
 ===Original===
 “Well? What of the interview?”

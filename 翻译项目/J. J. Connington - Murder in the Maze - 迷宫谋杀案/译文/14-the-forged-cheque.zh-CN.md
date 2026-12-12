@@ -7,10 +7,11 @@ He got the connection in a moment or two and then astounded Wendover by asking f
 “Sir Clinton Driffield speaking. Mr. Shandon, you must treat this as absolutely confidential. … Absolutely for yourself. Not a breath of it to anyone else, you understand? … I want you to keep an eye on your secretary … Yes, Stenness. I want him kept under observation. If you see him leave the house, ring me up immediately … Yes, at once … It won’t be for long. I’m coming across very shortly … I didn’t catch that … Yes, you weren’t far out in your suspicions. Most fortunate you mentioned the matter of the cheque … Anything further? Do you mean about the murderer? … Oh, I think I’ll have him tomorrow, quite possibly—if he doesn’t bolt. If he doesn’t bolt, I said. That’s the only thing I’m afraid of. … Yes, I’m sure that would interest you. After all, one’s skin is one’s dearest possession. Good night. We shall be across shortly after dinner.”
 
 ===Chinese===
+
 克林顿爵士给他的主人还备着又一桩出人意料的招数。晚饭前不久，他显然打定了主意要往惠斯特菲尔德挂个电话；而让温多弗吃惊的是，他竟提议乡绅陪他一同到电话跟前去。
 “这通话你只能听到一头。”他说道，神情颇为冷峻，“可我想它或许会让你感兴趣。再者，电线我这头说了些什么，有个见证人可以作证，兴许不是坏事。但愿咱们有两只听筒，那样你就能听个全须全尾了。”
 不出一两分钟他便接通了线路，随后他指名要找的不是阿德斯利、而是欧内斯特·香农，这叫温多弗吃了一惊。过了几分钟，温多弗听到了这场谈话的开头。
-“我是克林顿·德里菲尔德爵士。香农先生，底下这些话，你必须当作绝密。……绝对只许你一人与闻。对任何旁人都不得透半点口风，你明白吗？……我要你盯住你的秘书……对，斯滕内斯。我要让他处于监视之下。你若见他离开宅子，立刻打电话给我……对，马上……为时不会太久。我很快就要过来……我没听清……是的，你的疑心离谱不远。多亏你提起了支票那桩事……还有别的吗？你是问凶手？……哦，我想明天我就能拿住他，很有这个可能——只要他不跑。我是说，只要他不跑。那是我唯一担心的事。……是的，我敢说那准会让你感兴趣。毕竟，人这条命是他最宝贵的家当。晚安。晚饭后不久我们就过去。”
+“我是克林顿·德里菲尔德爵士。香农先生，底下这些话，你必须当作绝密。……绝对只许你一人与闻。对任何旁人都不得透半点口风，你明白吗？……我要你盯住你的秘书……对，斯滕内斯。我要让他处于监视之下。你若见他离开宅子，立刻打电话给我……对，马上……为时不会太久。我很快就要过来……我没听清……是的，你的疑心离真相不远。多亏你提起了支票那桩事……还有别的吗？你是问凶手？……哦，我想明天我就能拿住他，很有这个可能——只要他不跑。我是说，只要他不跑。那是我唯一担心的事。……是的，我敢说那准会让你感兴趣。毕竟，人这条命是他最宝贵的家当。晚安。晚饭后不久我们就过去。”
 
 ===Original===
 Wendover had been able to gather the gist of the conversation from the side which he had heard.

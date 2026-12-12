@@ -64,7 +64,8 @@ It seemed to Maria that this was a proper precaution on her part. Though her exp
 “That is all right, madam,” the servant said. “I can see that you are my mistress’s sister by the likeness. Will you please come this way.”
 
 ===Chinese===
-“没关系的，夫人，”仆人说。“看这相貌，我就知道您是我们太太的姐姐。请您这边来。”
+
+“没关系的，夫人，”仆人说。“看这相貌，我就知道您是我们太太的妹妹。请您这边来。”
 
 ===Original===
 The next five minutes seemed like an hour to Maria. Then the door opened, and a tall, dark woman came in. The two looked at one another for quite a minute in absolute silence. It was so strange to meet after all these years, so sad for both to see how the other had altered. Then Maria Delahay moved forward, and the two women kissed each other almost coldly.
@@ -148,5 +149,5 @@ Maria Delahay threw up her hands with an impatient gesture. There was a steady g
 “I was not there,” she said, “because I was somewhere else. That James Stevens saw someone with my husband on that morning is absolutely certain. It is absolutely certain, too, that he did not see me. Then who did he see whose likeness to me is so great as to deceive a pair of keen eyes under a brilliant electric light? It was you, *you*, Carlotta, who were walking with my husband at that hour in the morning. Now tell me what it all means.”
 
 ===Chinese===
-“我并不在场，”她说，“因为我当时在别处。那个清晨，詹姆斯·史蒂文斯确曾看见有人同我丈夫在一起，这一点毋庸置疑。同样毋庸置疑的是，他看见的不是我。那么，他看见的究竟是谁？那人同我如此相像，竟在明亮的电灯光下骗过了一双锐利的眼睛？那就是你，*你*，卡洛塔——清晨那个时辰同我丈夫走在一起的，就是你。现在告诉我，这一切究竟是怎么回事。
 
+“我并不在场，”她说，“因为我当时在别处。那个清晨，詹姆斯·史蒂文斯确曾看见有人同我丈夫在一起，这一点毋庸置疑。同样毋庸置疑的是，他看见的不是我。那么，他看见的究竟是谁？那人同我如此相像，竟在明亮的电灯光下骗过了一双锐利的眼睛？那就是你，*你*，卡洛塔——清晨那个时辰同我丈夫走在一起的，就是你。现在告诉我，这一切究竟是怎么回事。”

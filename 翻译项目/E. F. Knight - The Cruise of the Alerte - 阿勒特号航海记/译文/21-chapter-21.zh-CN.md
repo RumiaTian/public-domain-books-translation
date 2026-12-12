@@ -28,15 +28,15 @@ The shore-party were glad of a holiday on the yacht after all their labours and 
 We sailed by the different points which we now knew so well—the Ness, the Pier, the Ninepin—and at last doubled North Point. This extremity of the island is extremely wild and desolate, and is utterly inaccessible. Many of the sharp pinnacles which cap the mountains are out of the perpendicular, and lean threateningly over the sea. I have already explained that the different species of birds occupy different portions of the island; the crags by North Point are inhabited by the frigate-birds and sea-hawks.
 
 ===Chinese===
-我们驶过一座座如今已熟稔之至的海岬——「内斯」、天然码头、「九柱石」——末了绕过北角。岛的这一端极其荒凉僻远，全然无法靠近。许多覆在山顶的尖峰都已偏离垂直，阴森森地朝大海倾侧过来。我早已说明过，不同种类的海鸟各占岛的一隅；北角一带的峭壁上，栖的是军舰鸟和海鹰。
+
+我们驶过一座座如今已熟稔之至的海岬——内斯岬、天然码头、「九柱石」——末了绕过北角。岛的这一端极其荒凉僻远，全然无法靠近。许多覆在山顶的尖峰都已偏离垂直，阴森森地朝大海倾侧过来。我早已说明过，不同种类的海鸟各占岛的一隅；北角一带的峭壁上，栖的是军舰鸟和海鹰。
 
 ===Original===
 We coasted along the weather side of the island, and when we were nearly opposite to the Portuguese settlement the wind dropped and we had to man the whaleboat and tow the yacht seaward; for we found that she was gradually sagging before the swell towards the reefs, on which the sea was breaking heavily. We could not get round the island, so sailed back, before a very light wind, to Southwest Bay, and hove to as usual for the night.
 
 ===Chinese===
-我们沿着岛的向风一岸行驶，待到差不多与葡萄牙人的屯居地遥遥相对时，风息了，只得派人上捕鲸艇，把游艇朝外海拖去；因为我们发觉她正被涌浪缓缓压向礁石，而礁上的浪崩得凶猛。环岛一周既然办不成，我们便乘着极微的风驶回西南湾，照例停船过夜。
 
----
+我们沿着岛的向风一岸行驶，待到差不多与葡萄牙人的屯居地遥遥相对时，风息了，只得派人上捕鲸艇，把游艇朝外海拖去；因为我们发觉她正被涌浪缓缓压向礁石，而礁上的浪崩得凶猛。环岛一周既然办不成，我们便乘着极微的风驶回西南湾，照例停船过夜。
 
 ===Original===
 Work was resumed the next day, and a boatload of stores was sent on shore. The newly-formed sandbank which I have mentioned appeared to increase and become a more serious obstacle to landing every day. On this occasion the boat again drove her stem into the sand as she crossed this shoal, and the next wave swamped and capsized her, so that boat, men, and stores were tumbling about in the deep water between the sandbank and the shore.
@@ -120,9 +120,8 @@ When the watering-party returned we had done with Trinidad; so both boats were h
 A tot of rum was served out to each hand, we bade farewell to Trinidad, the foresail was allowed to draw, and we sailed away.
 
 ===Chinese===
-每人分发了一盅朗姆酒，我们向特林达迪道了别，放开前帆兜风，扬帆而去。
 
----
+每人分发了一盅朗姆酒，我们向特林达迪道了别，放开前帆兜风，扬帆而去。
 
 ===Original===
 It had long since been decided that, whether the treasure was discovered or not, we should sail from our desert island to its wealthy namesake, Trinidad in the West Indies—a very different sort of a place. The distance between the two Trinidads is, roughly, 2,900 miles; but we knew that the voyage before us was not likely to be a lengthy one, for everything is in favour of a vessel bound the way we were going. In the first place, it was very unlikely that we should encounter head winds between our islet and Cape St. Roque, and from that point we should most probably have the wind right aft for the rest of the way, as the trade-winds blow regularly along the coasts of north Brazil and the Guianas. In the next place, by sailing at a certain distance from the land, we could keep our vessel in the full strength of the south equatorial current, which runs at the rate of two or three miles an hour in the direction of our course. We had, it is true, to cross the line once more, with its belt of doldrums; but we knew that we should not be much delayed by these tedious equatorial calms, as they do not prevail on the coast of Brazil to anything like the extent they do in mid-Atlantic; besides which, the favourable current would be carrying us along with it across the belt, and enable us to travel fifty miles or so a day, even in a flat calm.

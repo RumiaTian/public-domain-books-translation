@@ -1740,10 +1740,11 @@ Harold remained in the doorway, puzzled.
 Harold retired and informed his brother, William, that in his, Harold’s, opinion, Mr. Bickersdyke was off his chump.
 
 ===Chinese===
-第二天早晨，银行里眼尖的人都看得出，比克斯代克先生有心事。信差威廉看出这一点，是因为他毕恭毕敬的一个敬礼被视若无睹。会计小布里格斯也看出这一点，是因为他那声谄媚而愉快的「早上好」只换来一声「早」，那口气简直近乎咒骂。比克斯代克先生穿过过道走进自己的房间，像一股东风。他在桌前坐下，按了按铃。哈罗德——威廉的兄弟兼同事信差——走了进来，那副神情，像是随时准备躲避迎面飞来的什物。经理心境不佳的种种报告已在行里传开，哈罗德心里颇为忐忑。正是在一次与此极为相似的场合，先前在新亚银行当信差的乔治·巴斯特德一时莽撞，把一句他误认作比克斯代克先生玩笑的话笑了出来，当即以「大不敬」的罪名领到了辞退通知。
-「去叫史密斯先生——」经理开口道。随即他停了停。「不，不用了。」他补了一句。
+
+第二天早晨，银行里眼尖的人都看得出，比克斯代克先生有心事。信差威廉看出这一点，是因为他毕恭毕敬的一个敬礼被视若无睹。会计小布里格斯也看出这一点，是因为他那声谄媚而愉快的“早上好”只换来一声“早”，那口气简直近乎咒骂。比克斯代克先生穿过过道走进自己的房间，像一股东风。他在桌前坐下，按了按铃。哈罗德——威廉的兄弟兼同事信差——走了进来，那副神情，像是随时准备躲避迎面飞来的什物。经理心境不佳的种种报告已在行里传开，哈罗德心里颇为忐忑。正是在一次与此极为相似的场合，先前在新亚银行当信差的乔治·巴斯特德一时莽撞，把一句他误认作比克斯代克先生玩笑的话笑了出来，当即以“大不敬”的罪名领到了辞退通知。
+“去叫史密斯先生——”经理开口道。随即他停了停。“不，不用了。”他补了一句。
 哈罗德待在门口，一脸茫然。
-「别站在那儿张着嘴瞪我，伙计，」比克斯代克先生喝道，「出去。」
+“别站在那儿张着嘴瞪我，伙计，”比克斯代克先生喝道，“出去。”
 哈罗德退了出去，禀报他的兄弟威廉：依他哈罗德之见，比克斯代克先生是脑子出岔子了。
 
 ===Original===
@@ -1752,8 +1753,9 @@ Harold retired and informed his brother, William, that in his, Harold’s, opini
 What had made Mr. Bickersdyke change his mind so abruptly was the sudden realization of the fact that he had no case against Psmith. In his capacity of manager of the bank he could not take official notice of Psmith’s behaviour outside office hours, especially as Psmith had done nothing but stare at him. It would be impossible to make anybody understand the true inwardness of Psmith’s stare. Theoretically, Mr. Bickersdyke had the power to dismiss any subordinate of his whom he did not consider satisfactory, but it was a power that had to be exercised with discretion. The manager was accountable for his actions to the Board of Directors. If he dismissed Psmith, Psmith would certainly bring an action against the bank for wrongful dismissal, and on the evidence he would infallibly win it. Mr. Bickersdyke did not welcome the prospect of having to explain to the Directors that he had let the shareholders of the bank in for a fine of whatever a discriminating jury cared to decide upon, simply because he had been stared at while playing bridge. His only hope was to catch Psmith doing his work badly.
 
 ===Chinese===
-「是脑子进了浆糊，」威廉说，在诗意的譬喻上稍稍更上层楼。
-「疯魔了，」第三个信差塞缪尔·杰克斯言简意赅地下了判词。「我早就说过。」说罢，新亚银行的信差班子便把比克斯代克先生撇在一旁，专心致志于各自的职责——那些职责主要就是四处闲逛，议论那位现代先知科上尉的种种预言。
+
+“是脑子进了浆糊，”威廉说，在诗意的譬喻上稍稍更上层楼。
+“疯魔了，”第三个信差塞缪尔·杰克斯言简意赅地下了判词。“我早就说过。”说罢，新亚银行的信差班子便把比克斯代克先生撇在一旁，专心致志于各自的职责——那些职责主要就是四处闲逛，议论那位现代先知科上尉的种种预言。
 使比克斯代克先生如此突然地改变主意的，是他猛然醒悟：自己拿不出任何对付普史密斯的把柄。以银行经理的身份，他无法对普史密斯办公时间之外的言行公然问罪，何况普史密斯除了盯着他看，什么也没做。要叫任何人领会普史密斯那一瞥的内在深意，是办不到的。理论上，比克斯代克先生有权辞退任何他认为不能令人满意的下属，只是这权力行使起来须得审慎。经理的行动须向董事会交代。他若辞退普史密斯，普史密斯必定以非法解雇为由起诉银行，而且凭这些证据稳赢无疑。比克斯代克先生可不喜欢这样的前景：向董事们解释说，自己让银行的股东们赔上了一笔罚款，数目多少全凭明察秋毫的陪审团裁定，起因不过是自己打桥牌时被人盯了几眼。他唯一的指望，就是逮住普史密斯工作出岔子。
 
 ===Original===
@@ -1764,13 +1766,12 @@ He put it differently, but that was the gist of what he said.
 Mr. Bickersdyke observed he was glad to hear it, and smashed a nib by stabbing the desk with it.
 
 ===Chinese===
+
 他又按了按铃，派人去请罗西特先生。
-信差找到邮费部主管时，他正和普史密斯交谈。前一天下午曼联队以零比一落败，普史密斯正告诉罗西特先生，那位裁判是个强盗，分明在比赛结果上押了钱财、有利害关系。普史密斯说，依他本人的看法，这场球对曼联而言乃是一场道义上的胜利。罗西特先生说是的，他也这么想。正是在这个当口，比克斯代克先生派人来请他，问他普史密斯的工作是否令人满意。
-邮费部主管毫不犹豫地给出了意见。普史密斯的工作，大约是他平生所见最了不得的一桩。普史密斯的工作——咳，那是独一份的。你没法拿任何东西跟它比。完美是没有程度之分的。普史密斯的工作就是完美，如此而已。
+信差找到邮务部主管时，他正和普史密斯交谈。前一天下午曼联队以零比一落败，普史密斯正告诉罗西特先生，那位裁判是个强盗，分明在比赛结果上押了钱财、有利害关系。普史密斯说，依他本人的看法，这场球对曼联而言乃是一场道义上的胜利。罗西特先生说是的，他也这么想。正是在这个当口，比克斯代克先生派人来请他，问他普史密斯的工作是否令人满意。
+邮务部主管毫不犹豫地给出了意见。普史密斯的工作，大约是他平生所见最了不得的一桩。普史密斯的工作——咳，那是独一份的。你没法拿任何东西跟它比。完美是没有程度之分的。普史密斯的工作就是完美，如此而已。
 他说的字句与此不同，但大意便是这些。
 比克斯代克先生表示，听得这话很高兴，同时把笔尖往桌上一戳，戳了个稀烂。
-
----
 
 ===Original===
 It was on the evening following this that the bank manager was due to address a meeting at the Kenningford Town Hall.
@@ -1778,11 +1779,10 @@ He was looking forward to the event with mixed feelings. He had stood for Parlia
 Kenningford, SE, is undoubtedly by way of being a tough sort of place. Its inhabitants incline to a robust type of humour, which finds a verbal vent in catch phrases and expends itself physically in smashing shop windows and kicking policemen. He feared that the meeting at the Town Hall might possibly be a trifle rowdy.
 
 ===Chinese===
-就在这之后的那个晚上，这位银行经理按日程要在肯宁福德市政厅对一场集会发表演说。
-他期待这个日子，心情颇为复杂。几年前他在北方竞选过一次议员，以两千来票之差败北，他希望这段往事已被遗忘。这倒不仅仅因为败得难看，另有缘故：那一回他是以自由党人的身份出马，而这一回竞选肯宁福德，他挂的却是统一党的旗号。当然，一个人若愿意，尽可以改变政见，只是这一过程难免让对手逮着机会（借用杂耍剧场里那句妙语）「在拐弯处把他拿住」。比克斯代克先生颇为担心，肯宁福德那些没心没肺的选民会把这一个机会利用起来。
-肯宁福德，东南区，无疑算得上是个剽悍的地方。当地居民的幽默偏向粗豪一路：口头上发泄为顺口溜，体力上发泄便是砸商店橱窗、踢警察。他担心市政厅的这场集会，说不定会闹得有点凶。
 
----
+就在这之后的那个晚上，这位银行经理按日程要在肯宁福德市政厅对一场集会发表演说。
+他期待这个日子，心情颇为复杂。几年前他在北方竞选过一次议员，以两千来票之差败北，他希望这段往事已被遗忘。这倒不仅仅因为败得难看，另有缘故：那一回他是以自由党人的身份出马，而这一回竞选肯宁福德，他挂的却是统一党的旗号。当然，一个人若愿意，尽可以改变政见，只是这一过程难免让对手逮着机会（借用杂耍剧场里那句妙语）“在拐弯处把他拿住”。比克斯代克先生颇为担心，肯宁福德那些没心没肺的选民会把这一个机会利用起来。
+肯宁福德，东南区，无疑算得上是个剽悍的地方。当地居民的幽默偏向粗豪一路：口头上发泄为顺口溜，体力上发泄便是砸商店橱窗、踢警察。他担心市政厅的这场集会，说不定会闹得有点凶。
 
 ===Original===
 All political meetings are very much alike. Somebody gets up and introduces the speaker of the evening, and then the speaker of the evening says at great length what he thinks of the scandalous manner in which the Government is behaving or the iniquitous goings-on of the Opposition. From time to time confederates in the audience rise and ask carefully rehearsed questions, and are answered fully and satisfactorily by the orator. When a genuine heckler interrupts, the orator either ignores him, or says haughtily that he can find him arguments but cannot find him brains. Or, occasionally, when the question is an easy one, he answers it. A quietly conducted political meeting is one of England’s most delightful indoor games. When the meeting is rowdy, the audience has more fun, but the speaker a good deal less.
@@ -1801,7 +1801,8 @@ The effort of doing justice to the last speaker had left the free and independen
 Mr. Bickersdyke spoke well. He had a penetrating, if harsh, voice, and he said what he had to say forcibly. Little by little the audience came under his spell. When, at the end of a well-turned sentence, he paused and took a sip of water, there was a round of applause, in which many of the admirers of Mr. Harry Lauder joined.
 
 ===Chinese===
-大厅后排坐着一整块这样的快活人。他们接待这位苏格兰贵族，热情浩大。他叫他们想起哈里·劳德，他们也照直说了。在他那篇未免冗长的演说从头到尾，他们亲亲热热地管他叫「阿利」——正是「哈里」的伦敦腔念法。他们恳求他讲交情，唱一段《家里顶软和的那位》（The Saftest of the Family）；要不然，就唱《我爱一个小妞儿》（I Love a Lassie）。见劝他不动，他们便自己动手唱了起来。唱了一遍又一遍。待到这位贵族终于结束了关于比克斯代克先生的高论、落座之时，他们欢呼了七分钟，还要求他再来一个。
+
+大厅后排坐着一整块这样的快活人。他们接待这位苏格兰贵族，热情浩大。他叫他们想起哈里·劳德，他们也照直说了。在他那篇未免冗长的演说从头到尾，他们亲亲热热地管他叫“阿利”——正是“哈里”的伦敦腔念法。他们恳求他讲交情，唱一段《家里顶软和的那位》（The Saftest of the Family）；要不然，就唱《我爱一个小妞儿》（I Love a Lassie）。见劝他不动，他们便自己动手唱了起来。唱了一遍又一遍。待到这位贵族终于结束了关于比克斯代克先生的高论、落座之时，他们欢呼了七分钟，还要求他再来一个。
 比克斯代克先生起身演说时，会场的兴致正浓。
 先前为上一位演讲人卖足了力气，大厅后排那些自由而独立的选民们这会儿都有点发软。银行经理的开场白没有得到任何表示。
 比克斯代克先生讲得不错。他的嗓音虽刺耳，穿透力却强，话说得铿锵有力。听众渐渐地被他的魔力摄住。每当一个漂亮的句子收尾，他停下来呷一口水，便响起一阵掌声，其中也有不少哈里·劳德先生的崇拜者加入。
@@ -1814,9 +1815,10 @@ Mr. Bickersdyke broke off. In the centre of the hall a tall figure had risen. M
 The ordinary heckler Mr. Bickersdyke would have taken in his stride. He had got his audience, and simply by continuing and ignoring the interruption, he could have won through in safety. But the sudden appearance of Psmith unnerved him. He remained silent.
 
 ===Chinese===
+
 他继续讲下去。听众凝神静听。比克斯代克先生把自由贸易和外国移民痛贬了一番之后，转而谈起海军之急需，以及不惜一切代价扩充舰队的必要性。
-「现在不是半途而废的时候，」他说。「我们必须全力以赴。我们必须破釜沉舟——」
-「打扰一下，」一个温和的声音说。
+“现在不是半途而废的时候，”他说。“我们必须全力以赴。我们必须破釜沉舟——”
+“打扰一下，”一个温和的声音说。
 比克斯代克先生戛然收住。大厅中央，一个高挑的身影已经站起。比克斯代克先生发现自己正对着一只闪闪发亮的单片眼镜，那是发言者刚刚擦亮、塞进眼眶的。
 寻常的诘问者，比克斯代克先生本可以从容对付。听众已在他掌握之中，只消照讲下去、不理会打岔，便可安然渡过。可是普史密斯的突然现身让他乱了方寸。他默然不语。
 
@@ -1828,10 +1830,11 @@ The inanity of the question enraged even the pleasure-seekers at the back.
 Psmith sat down with a patient smile.
 
 ===Chinese===
-「请问，」普史密斯问道，「烧掉船只，何以加强海军？」
+
+“请问，”普史密斯问道，“烧掉船只，何以加强海军？”
 这个问题蠢得连后排找乐子的人都恼了。
-「肃静！肃静！」热诚的那派人喊道。
-「坐下，癞皮狗！」找乐子的人们吼道。
+“肃静！肃静！”热诚的那派人喊道。
+“坐下，癞皮狗！”找乐子的人们吼道。
 普史密斯带着耐心的微笑坐下了。
 
 ===Original===
@@ -1841,10 +1844,11 @@ Mr. Bickersdyke left the Navy, and went on to more general topics. But he was n
 “Gow up top!” said a voice at the back of the hall, and there was a general laugh.
 
 ===Chinese===
+
 比克斯代克先生继续演说。但火焰已经熄灭。他失去了他的听众。片刻之前，他还把他们攥在手心，像弹拨一件弦乐器似的在他们的心智（或者说，在肯宁福德一带充作心智的东西）上演奏。如今这份掌控丢了。
 他讲得越来越快，却怎么也入不了状态。那点微不足道的打岔破了法术。他的言辞失去了抓力。演说前半场所笼罩的死寂——那种比任何掌声都更抬高演讲人身价的死寂——已让位给一阵躁动的小小杂音：这边一声咳嗽；那边一只皮鞋蹭着地板响，鞋的主人坐在位子上辗转不安；另一个角落里有人窃窃私语。听众腻烦了。
 比克斯代克先生撇下海军，转到更宽泛的题目上。但他讲得乏味。他引了一串数字，过了一会儿发现引得不准，便没有硬着头皮往下讲，而是退回去更正自己。
-「少废话喽！」大厅后排一个声音喊道，引来一片哄笑。
+“少废话喽！”大厅后排一个声音喊道，引来一片哄笑。
 
 ===Original===
 Mr. Bickersdyke galloped unsteadily on. He condemned the Government. He said they had betrayed their trust.
@@ -1853,9 +1857,10 @@ And then he told an anecdote.
 In a volume entitled *Three Men in a Boat* there is a story of how the author and a friend go into a riverside inn and see a very large trout in a glass case. They make inquiries about it. Five men assure them, one by one, that the trout was caught by themselves. In the end the trout turns out to be made of plaster of Paris.
 
 ===Chinese===
+
 比克斯代克先生踉踉跄跄地疾驰下去。他谴责政府。他说政府辜负了付托。
 接着，他讲了一段趣闻。
-「各位先生，」他说，「这政府成就不了任何值得成就的事业，而政府的每一个成员，都把办成之事的全部功劳揽到自己头上。他们的做派叫我想起，各位先生，我有一年夏天在湖区钓鱼时的一段有趣的经历。」
+“各位先生，”他说，“这政府成就不了任何值得成就的事业，而政府的每一个成员，都把办成之事的全部功劳揽到自己头上。他们的做派叫我想起，各位先生，我有一年夏天在湖区钓鱼时的一段有趣的经历。”
 在一本题为《三人同舟》（*Three Men in a Boat*）的书里有一段故事，说作者和一位朋友走进河边一家酒馆，看见玻璃柜里陈列着一条极大的鳟鱼。他们向人打听。先后有五个人向他们担保，那条鳟鱼是自己钓上来的。到头来发现，那条鳟鱼是熟石膏做的。
 
 ===Original===
@@ -1866,11 +1871,12 @@ When it had ceased, Psmith rose to his feet again.
 “Excuse me,” he said.
 
 ===Chinese===
+
 比克斯代克先生把这段故事，当作自己某年夏天在湖区钓鱼的亲身经历讲了出来。
 效果很好。会场乐了。比克斯代克先生进而就鳟鱼之缺乏真实价值，与国王陛下政府之政绩缺乏真实价值，作了一番犀利的比较。
 掌声四起。
 掌声方歇，普史密斯再次起身。
-「打扰一下，」他说。
+“打扰一下，”他说。
 
 ## XI Misunderstood / 十一 误会
 
@@ -1882,11 +1888,12 @@ Psmith nodded in silence, went to his bedroom, and returned with a looking-glass
 “What the dickens have you been playing at?” demanded Mike.
 
 ===Chinese===
+
 迈克不肯那天晚上陪普史密斯去赴会，理由是：平日行务之中，他听比克斯代克先生讲话的机会已经够多，犯不着特意再给自己添上一份。于是普史密斯独自去了肯宁福德，迈克懒得出门寻什么消遣，便留在公寓里看小说。
 他正看到深处，门锁里响起钥匙声，不多时普史密斯进了屋。普史密斯的额头上带着一种忧郁的关切之色，还带着一块淡淡的乌青。他脱下大衣，迈克看见他的领子绽开了，松松垮垮地挂着，领带也没了。他那件原本一尘不染、光可鉴人的衬衫前襟上，印着好些个指印，其笔触之大胆、轮廓之清晰，足以叫贝蒂荣（Bertillon）派的测量专家欢喜得跳起来。
-「喂！」迈克叫了一声，手里的书落了下来。
+“喂！”迈克叫了一声，手里的书落了下来。
 普史密斯默默点头，走进卧室，拿了一面镜子回来。他把镜子支在桌上，开始以最大的细心端详自己。目光落到指印上时，他轻轻打了个寒噤；随后一言不发，又进了浴室。十分钟后他出来了，身穿天蓝色睡衣裤，脚踏拖鞋，外罩一件伊顿公学旧生的运动外套。他点上一支香烟，坐下来，忧郁地凝视着炉火。
-「你到底在搞什么鬼名堂？」迈克质问道。
+“你到底在搞什么鬼名堂？”迈克质问道。
 
 ===Original===
 Psmith heaved a sigh.
@@ -1896,11 +1903,12 @@ Psmith heaved a sigh.
 “Did they do that?”
 
 ===Chinese===
+
 普史密斯叹了口气。
-「那个嘛，」他答道，「我说不精确。一时像是打橄榄球，一时又像柔道讲习会。到后来，又有了几分哑剧混战的神似。不过，无论它究竟是什么，总之十分热闹有趣。一次与众不同的经历。」
-「你打架了？」迈克问。「出什么事了？闹起来了？」
-「的确，」普史密斯说，「多少可以称之为闹了一场。至少，当你发现一个素不相识的人揪住你的领子往下拽，你便开始疑心节目单上原来列着这一项。」
-「他们真揪了？」
+“那个嘛，”他答道，“我说不精确。一时像是打橄榄球，一时又像柔道讲习会。到后来，又有了几分哑剧混战的神似。不过，无论它究竟是什么，总之十分热闹有趣。一次与众不同的经历。”
+“你打架了？”迈克问。“出什么事了？闹起来了？”
+“的确，”普史密斯说，“多少可以称之为闹了一场。至少，当你发现一个素不相识的人揪住你的领子往下拽，你便开始疑心节目单上原来列着这一项。”
+“他们真揪了？”
 
 ===Original===
 Psmith nodded.
@@ -1909,10 +1917,11 @@ Psmith shook his head sadly.
 “He got you one on the forehead,” said Mike, “or somebody did. Tell us what happened. I wish the dickens I’d come with you. I’d no notion there would be a rag of any sort. What did happen?”
 
 ===Chinese===
+
 普史密斯点头。
-「一位戴瘪了顶的礼帽的商人，同我稍稍对唱了一曲。这对一个有文化的人来说，实在很难消受。依我看，此君早在医生们发现之前许久，就独力发现了酒精乃是一种营养品。人也许是好人，只是举止略嫌闹腾。唉，唉。」
+“一位戴瘪了顶的礼帽的商人，同我稍稍对唱了一曲。这对一个有文化的人来说，实在很难消受。依我看，此君早在医生们发现之前许久，就独力发现了酒精乃是一种营养品。人也许是好人，只是举止略嫌闹腾。唉，唉。”
 普史密斯悲哀地摇了摇头。
-「他给你额头上来了一下，」迈克说，「要不就是别人干的。快说说出了什么事。真见鬼，我当初真该跟你去的。我压根儿没想到会有一场胡闹。到底出什么事了？」
+“他给你额头上来了一下，”迈克说，“要不就是别人干的。快说说出了什么事。真见鬼，我当初真该跟你去的。我压根儿没想到会有一场胡闹。到底出什么事了？”
 
 ===Original===
 “Comrade Jackson,” said Psmith sorrowfully, “how sad it is in this life of ours to be consistently misunderstood. You know, of course, how wrapped up I am in Comrade Bickersdyke’s welfare. You know that all my efforts are directed towards making a decent man of him; that, in short, I am his truest friend. Does he show by so much as a word that he appreciates my labours? Not he. I believe that man is beginning to dislike me, Comrade Jackson.”
@@ -1921,10 +1930,11 @@ Psmith shook his head sadly.
 “Why, dash it all,” said Mike, “that’s a frightful chestnut.”
 
 ===Chinese===
-「杰克逊同志，」普史密斯悲戚地说，「在我们这人生里，一而再、再而三地被人误解，是多么可悲。你当然知道，我对比克斯代克同志的福祉是何等牵肠挂肚。你知道我的一切努力都指向一个目标：把他造就成一个正派的人；简而言之，我是他最忠实的朋友。他可曾吐出半个字，表示领我的情？才不呢。我看那个人开始讨厌我了，杰克逊同志。」
-「究竟怎么回事？别管比克斯代克了。」
-「也许是我一片热心用错了地方。……好吧，我把一切都告诉你。胳膊伸长些，把火钳递过来，杰克逊同志，再添几块煤。谢谢你了。嗯，起初一切都进行得相当顺利。比克斯代克同志状态颇佳。缓过第二口气来，正朝着终点带大步流星，不料发生了一件憾事。他告诉全会，说他有一回上湖区钓鱼，进了一家酒馆，看见玻璃柜里陈列着一条大得惊人的标本鳟鱼。他一打听，发现前前后后竟有五个互不相干的人都钓到过——」
-「嗐，见鬼，」迈克说，「那故事都被人讲烂了。」
+
+“杰克逊同志，”普史密斯悲戚地说，“在我们这人生里，一而再、再而三地被人误解，是多么可悲。你当然知道，我对比克斯代克同志的福祉是何等牵肠挂肚。你知道我的一切努力都指向一个目标：把他造就成一个正派的人；简而言之，我是他最忠实的朋友。他可曾吐出半个字，表示领我的情？才不呢。我看那个人开始讨厌我了，杰克逊同志。”
+“究竟怎么回事？别管比克斯代克了。”
+“也许是我一片热心用错了地方。……好吧，我把一切都告诉你。胳膊伸长些，把火钳递过来，杰克逊同志，再添几块煤。谢谢你了。嗯，起初一切都进行得相当顺利。比克斯代克同志状态颇佳。缓过第二口气来，正朝着终点带大步流星，不料发生了一件憾事。他告诉全会，说他有一回上湖区钓鱼，进了一家酒馆，看见玻璃柜里陈列着一条大得惊人的标本鳟鱼。他一打听，发现前前后后竟有五个互不相干的人都钓到过——”
+“嗐，见鬼，”迈克说，“那故事都被人讲烂了。”
 
 ===Original===
 Psmith nodded.
@@ -1933,10 +1943,11 @@ Psmith got up, looked at his forehead once more in the glass, sighed, and sat do
 “All very disturbing,” he said.
 
 ===Chinese===
+
 普史密斯点头。
-「它确实印成过铅字，」他说。「老实说，我还得承认它算得上一个颇有名气的故事。比克斯代克同志一口咬定这事是他亲身经历的，我听得如此入神，纯粹出于对他的好意，便站起来告诉他：我以为，作为朋友，我有义务让他知道，有个名叫杰罗姆的人偷了他的故事，写进一本书里，还靠它赚了钱。请注意，那笔钱照理应归比克斯代克同志所有。他似乎不太热心于把这事查个水落石出。实际上，他倒像急着要继续讲他的演说，把这事含糊过去。可是，也许是我不够圆通，偏要在这件事上纠缠下去。我说，刊载那个故事的那本书出版于 1889 年。我问他那次钓鱼之旅是多久以前的事，因为这一点很要紧，关系到把罪名坐实到杰罗姆头上。嗯，过了一会儿，我惊愕地、而且痛心地听到，比克斯代克同志正在怂恿听众里的几位好汉把我轰出去。天下要是还有恩将仇报的例子，这就是了。……唉，唉。……到这时，会场已开始略略分成两派。我方，姑且称之为『热心调查派』，吹口哨，跺地板，高喊『炒冷饭！』；对方那几位好汉呢，如我所说，似乎正想拿我练柔道。局面很令人痛心。我知道，一个有教养的干练人物，本该用一声短促而潇洒的轻笑把事情打发过去；无奈上文提到的那位酒精营养学专家双手插进了我的领子，短促而潇洒的轻笑便无从谈起。我被迫十分不情愿地在那位聪明小伙的下巴上轻轻点了一下，就此结束了这次会晤。他心领神会，坐到了地板上。我没再把这事放在心上，正若有所思地向出口踱去，第二位怒汉又在前面说过的位置给了我额头来了一下。这种事是没法置之不理的。我捞住他的一片马甲和一条腿，鼓足劲道把他抛到了不远的远方。到这时，热心调查派已有不少人开始参战；正是在这个节骨眼上，整件事开始具有哑剧混战的若干特征了。人人都在大喊大叫，都在挥拳互殴。这地方不是娇贵文化人待的，于是我侧身挤向大门，飘然而出。不远处停着一辆马车。我登了上去。又照着一个试图跟着往上爬的精力充沛的政治家的肚皮踢了一脚，然后驱车回家。」
+“它确实印成过铅字，”他说。“老实说，我还得承认它算得上一个颇有名气的故事。比克斯代克同志一口咬定这事是他亲身经历的，我听得如此入神，纯粹出于对他的好意，便站起来告诉他：我以为，作为朋友，我有义务让他知道，有个名叫杰罗姆的人偷了他的故事，写进一本书里，还靠它赚了钱。请注意，那笔钱照理应归比克斯代克同志所有。他似乎不太热心于把这事查个水落石出。实际上，他倒像急着要继续讲他的演说，把这事含糊过去。可是，也许是我不够圆通，偏要在这件事上纠缠下去。我说，刊载那个故事的那本书出版于 1889 年。我问他那次钓鱼之旅是多久以前的事，因为这一点很要紧，关系到把罪名坐实到杰罗姆头上。嗯，过了一会儿，我惊愕地、而且痛心地听到，比克斯代克同志正在怂恿听众里的几位好汉把我轰出去。天下要是还有恩将仇报的例子，这就是了。……唉，唉。……到这时，会场已开始略略分成两派。我方，姑且称之为‘热心调查派’，吹口哨，跺地板，高喊‘炒冷饭！’；对方那几位好汉呢，如我所说，似乎正想拿我练柔道。局面很令人痛心。我知道，一个有教养的干练人物，本该用一声短促而潇洒的轻笑把事情打发过去；无奈上文提到的那位酒精营养学专家双手插进了我的领子，短促而潇洒的轻笑便无从谈起。我被迫十分不情愿地在那位聪明小伙的下巴上轻轻点了一下，就此结束了这次会晤。他心领神会，坐到了地板上。我没再把这事放在心上，正若有所思地向出口踱去，第二位怒汉又在前面说过的位置给了我额头来了一下。这种事是没法置之不理的。我捞住他的一片马甲和一条腿，鼓足劲道把他抛到了不远的远方。到这时，热心调查派已有不少人开始参战；正是在这个节骨眼上，整件事开始具有哑剧混战的若干特征了。人人都在大喊大叫，都在挥拳互殴。这地方不是娇贵文化人待的，于是我侧身挤向大门，飘然而出。不远处停着一辆马车。我登了上去。又照着一个试图跟着往上爬的精力充沛的政治家的肚皮踢了一脚，然后驱车回家。”
 普史密斯站起来，对着镜子又看了一眼自己的额头，叹了口气，重新坐下。
-「一切都很闹心。」他说。
+“一切都很闹心。”他说。
 
 ===Original===
 “Great Scott,” said Mike, “I wish I’d come. Why on earth didn’t you tell me you were going to rag? I think you might as well have done. I wouldn’t have missed it for worlds.”
@@ -1946,10 +1957,11 @@ Psmith regarded him with raised eyebrows.
 Psmith looked thoughtful.
 
 ===Chinese===
-「天哪，」迈克说，「我真希望我去了。你到底为什么不告诉我你要去闹一场？我看你满可以说的。说什么我也不能错过啊。」
+
+“天哪，”迈克说，“我真希望我去了。你到底为什么不告诉我你要去闹一场？我看你满可以说的。说什么我也不能错过啊。”
 普史密斯扬起眉毛看着他。
-「闹！」他说。「杰克逊同志，我不明白你的意思。你总不至于以为，我那样做除了效劳比克斯代克同志之外，还有什么别的目的吧？在我们这个世界上，一个人的动机竟会被歪曲成这样，太可怕了。」
-「这个嘛，」迈克咧嘴一笑，「据我所知，有一个人保管会把你的动机大大歪曲一番，照你的说法——那就是比克斯代克。」
+“闹！”他说。“杰克逊同志，我不明白你的意思。你总不至于以为，我那样做除了效劳比克斯代克同志之外，还有什么别的目的吧？在我们这个世界上，一个人的动机竟会被歪曲成这样，太可怕了。”
+“这个嘛，”迈克咧嘴一笑，“据我所知，有一个人保管会把你的动机大大歪曲一番，照你的说法——那就是比克斯代克。”
 普史密斯显出沉思的样子。
 
 ===Original===
@@ -1960,11 +1972,12 @@ Psmith looked thoughtful.
 “In that case I shall not thwart him. If he invites me into his private room, I shall be his guest, and shall discuss, to the best of my ability, any topic which he may care to introduce. There shall be no constraint between Comrade Bickersdyke and myself.”
 
 ===Chinese===
-「是啊，」他说，「是啊。有这个可能。我再告诉你一遍，杰克逊同志，我那明媚的青春，正被那个人误解我的可怕方式慢慢地摧折。想给他帮个忙，却几乎不可能不被人曲解。」
-「明天你打算跟他说什么？」
-「我将不对那桩痛心的往事作任何影射。倘若在日常公务中恰好碰见他，我会说句轻松愉快的话——比如谈谈天气，或者银行贴现率——然后继续我的职务。」
-「那要是他派人来叫你，想亲自来上一番轻松愉快的谈话呢？」
-「那样的话，我也不会拂逆他。他若请我进他的私人办公室，我便做他的客人，尽我所能地跟他讨论他愿意提出的任何题目。比克斯代克同志与我之间，不该有任何拘束。」
+
+“是啊，”他说，“是啊。有这个可能。我再告诉你一遍，杰克逊同志，我那明媚的青春，正被那个人误解我的可怕方式慢慢地摧折。想给他帮个忙，却几乎不可能不被人曲解。”
+“明天你打算跟他说什么？”
+“我将不对那桩痛心的往事作任何影射。倘若在日常公务中恰好碰见他，我会说句轻松愉快的话——比如谈谈天气，或者银行贴现率——然后继续我的职务。”
+“那要是他派人来叫你，想亲自来上一番轻松愉快的谈话呢？”
+“那样的话，我也不会拂逆他。他若请我进他的私人办公室，我便做他的客人，尽我所能地跟他讨论他愿意提出的任何题目。比克斯代克同志与我之间，不该有任何拘束。”
 
 ===Original===
 “No, I shouldn’t think there would be. I wish I could come and hear you.”
@@ -1973,9 +1986,10 @@ Psmith looked thoughtful.
 Psmith rose.
 
 ===Chinese===
-「是啊，我料想是不会有的。真希望我能去旁听。」
-「我也希望你能来。」普史密斯彬彬有礼地说。
-「不过，这对你关系不大。就算真被炒了，你也不在乎。」
+
+“是啊，我料想是不会有的。真希望我能去旁听。”
+“我也希望你能来。”普史密斯彬彬有礼地说。
+“不过，这对你关系不大。就算真被炒了，你也不在乎。”
 普史密斯站起身来。
 
 ===Original===
@@ -1985,10 +1999,11 @@ Mike picked up the evening paper.
 “You are very right, Comrade Jackson,” said Psmith, reseating himself. “So the Mancunians pushed the bulb into the meshes beyond the uprights no fewer than four times, did they? Bless the dear boys, what spirits they do enjoy, to be sure. Comrade Jackson, do not disturb me. I must concentrate myself. These are deep waters.”
 
 ===Chinese===
-「在那一方面，也许正如你所说，我的处境是令人愉快的。新亚银行若是用不着普史密斯效力，还有别的天地，可以让一个有志气的青年为自己开辟一席之地。不，让我烦心的不是被开革这个念头，杰克逊同志。让我越来越担心的，是比克斯代克同志与我永远无法彻底相互理解、相互欣赏。我们之间横着一道深深的鸿沟。我尽我所能想把它架起桥来，他却不作任何回应。在鸿沟的那一边，架桥工程似乎完全陷于停顿。这就是在我额头上刻下这些忧纹的原因，杰克逊同志。这就是在我眼下描出这些青紫圆晕的原因。纯属无意地搅扰了比克斯代克同志，惹恼了他，害得他享受不了生活。这多么可悲。人生就是这样充满了悲剧。」
+
+“在那一方面，也许正如你所说，我的处境是令人愉快的。新亚银行若是用不着普史密斯效力，还有别的天地，可以让一个有志气的青年为自己开辟一席之地。不，让我烦心的不是被开革这个念头，杰克逊同志。让我越来越担心的，是比克斯代克同志与我永远无法彻底相互理解、相互欣赏。我们之间横着一道深深的鸿沟。我尽我所能想把它架起桥来，他却不作任何回应。在鸿沟的那一边，架桥工程似乎完全陷于停顿。这就是在我额头上刻下这些忧纹的原因，杰克逊同志。这就是在我眼下描出这些青紫圆晕的原因。纯属无意地搅扰了比克斯代克同志，惹恼了他，害得他享受不了生活。这多么可悲。人生就是这样充满了悲剧。”
 迈克拿起晚报。
-「别为这个夜里睡不着，」他说。「对了，你看到没有，曼联队今天下午有比赛？他们赢了。你最好坐下来把细节好好记熟。明天用得着。」
-「你说得极是，杰克逊同志，」普史密斯说，重新坐好。「这么说，曼彻斯特人把圆球塞进立柱之后的网窝里，次数竟不下四回喽？保佑这些亲爱的孩子们，他们的兴致可真高。杰克逊同志，请勿打扰我。我必须集中精神。此处水深莫测。」
+“别为这个夜里睡不着，”他说。“对了，你看到没有，曼联队今天下午有比赛？他们赢了。你最好坐下来把细节好好记熟。明天用得着。”
+“你说得极是，杰克逊同志，”普史密斯说，重新坐好。“这么说，曼彻斯特人把圆球塞进立柱之后的网窝里，次数竟不下四回喽？保佑这些亲爱的孩子们，他们的兴致可真高。杰克逊同志，请勿打扰我。我必须集中精神。此处水深莫测。”
 
 ## XII In a Nutshell / 十二 概而言之
 
@@ -1998,9 +2013,10 @@ Only one man of the many in the building seemed calm and happy﻿—Psmith.
 Psmith had resumed the chat about Manchester United, on Mr. Rossiter’s return from the lion’s den, at the spot where it had been broken off; but, finding that the head of the Postage Department was in no mood for discussing football (or anything else), he had postponed his remarks and placidly resumed his work.
 
 ===Chinese===
-比克斯代克先生坐在新亚银行自己的私人办公室里，面前摊着一堆报纸。随便哪个旁观者都会说，那是比克斯代克先生。然而实际上，那是一座套着银行经理躯壳与衣冠的活火山。那天早晨，行里人人公认：经理轻而易举地刷新了全部纪录。同仁们以前也见过他发脾气——还不止一次；但他以往那些心境，比起此刻的心境来，都只好算一头格外温顺的羔羊。他到行不过十分钟，全行上下已经鸡飞狗跳。信差们脸色发白，聚在地下室里交头接耳地议论这件事，各灌下大约六便士那种名叫「不带甜」的饮料，竭力把魂魄召回身上。各位部主任，一个不落，都在风暴前低下了头。七又四分之一分钟之内，比克斯代克先生便做到了对每一位都挑出些错处。进口票据科主管躲在一间 A.B.C. 茶室里，匆匆灌下一杯咖啡定神。出口票据科主管坐在桌前，目光呆滞，一副被霹雳当胸击中的神气。罗西特先生被人从普史密斯身边硬生生拖走——两人当时正进行一场关于曼联球赛的高深技术性讨论，他正借助一个纸团，演示当年杯赛上梅雷迪思如何传中给桑迪·特恩布尔——此刻他像一只失魂落魄的蚂蚱似的乱蹦。现金科主管沃勒先生被召至御前，恭顺地领受了一连串训斥，带着一条挨了打的西班牙猎犬的神情，退回自己的座位。
+
+比克斯代克先生坐在新亚银行自己的私人办公室里，面前摊着一堆报纸。随便哪个旁观者都会说，那是比克斯代克先生。然而实际上，那是一座套着银行经理躯壳与衣冠的活火山。那天早晨，行里人人公认：经理轻而易举地刷新了全部纪录。同仁们以前也见过他发脾气——还不止一次；但他以往那些心境，比起此刻的心境来，都只好算一头格外温顺的羔羊。他到行不过十分钟，全行上下已经鸡飞狗跳。信差们脸色发白，聚在地下室里交头接耳地议论这件事，各灌下大约六便士那种名叫“不带甜”的饮料，竭力把魂魄召回身上。各位部主任，一个不落，都在风暴前低下了头。七又四分之一分钟之内，比克斯代克先生便做到了对每一位都挑出些错处。进票组主管躲在一间 A.B.C. 茶室里，匆匆灌下一杯咖啡定神。出票组主管坐在桌前，目光呆滞，一副被霹雳当胸击中的神气。罗西特先生被人从普史密斯身边硬生生拖走——两人当时正进行一场关于曼联球赛的高深技术性讨论，他正借助一个纸团，演示当年杯赛上梅雷迪思如何传中给桑迪·特恩布尔——此刻他像一只失魂落魄的蚂蚱似的乱蹦。出纳部主管沃勒先生被召至御前，恭顺地领受了一连串训斥，带着一条挨了打的西班牙猎犬的神情，退回自己的座位。
 楼里这么多人，只有一位显得又平静又快活——普史密斯。
-罗西特先生从狮穴回来后，普史密斯便从先前被打断的地方接着谈曼联队；但他发现邮费部主管全无谈论足球（或任何话题）的心情，便把话头搁下，心平气和地重新做起了自己的工作。
+罗西特先生从狮穴回来后，普史密斯便从先前被打断的地方接着谈曼联队；但他发现邮务部主管全无谈论足球（或任何话题）的心情，便把话头搁下，心平气和地重新做起了自己的工作。
 
 ===Original===
 Mr. Bickersdyke picked up a paper, opened it, and began searching the columns. He had not far to look. It was a slack season for the newspapers, and his little trouble, which might have received a paragraph in a busy week, was set forth fully in three-quarters of a column.
@@ -2010,10 +2026,11 @@ The next he examined was an organ of his own shade of political opinion. It too,
 The leaderette said so exactly what Mr. Bickersdyke thought himself that for a moment he was soothed. Then the thought of his grievance returned, and he pressed the bell.
 
 ===Chinese===
+
 比克斯代克先生拿起一份报纸，翻开，开始在版面里搜寻。他没找多久。时下正是报纸的淡季，他这点小小的不幸——若赶上新闻繁忙的一周，顶多占上一段——足足占去了四分之三栏的篇幅，写得详详细细。
-那一栏的标题是：「有趣的诘问」。
+那一栏的标题是：“有趣的诘问”。
 比克斯代克先生读了几行，哼了一声，把报纸揉作一团。
-他查看的第二份，是一张与他政见同色的报纸。它也给了他将近一栏，标题是「肯宁福德的丑态」。此外还就此事发了一篇短评。
+他查看的第二份，是一张与他政见同色的报纸。它也给了他将近一栏，标题是“肯宁福德的丑态”。此外还就此事发了一篇短评。
 那篇短评论得竟同比克斯代克先生自己的想法一字不差，一时之间他颇感宽慰。随后，满腔委屈重又涌上心头，他按了按铃。
 
 ===Original===
@@ -2024,10 +2041,11 @@ Psmith’s face lit up.
 He cleaned his pen very carefully, placed it beside his ledger, flicked a little dust off his coatsleeve, and made his way to the manager’s room.
 
 ===Chinese===
-「叫史密斯先生来见我。」他说。
+
+“叫史密斯先生来见我。”他说。
 信差威廉便去给普史密斯传话。
 普史密斯顿时容光焕发。
-「同小克拉伦斯一叙，向来能为劳作的单调加点甜味，」他说，「我这就去见他。」
+“同小克拉伦斯一叙，向来能为劳作的单调加点甜味，”他说，“我这就去见他。”
 他仔仔细细把笔擦净，搁在账本旁边，弹去袖口上的一点灰尘，向经理室走去。
 
 ===Original===
@@ -2038,11 +2056,12 @@ Mr. Bickersdyke spoke.
 “You wished to see me about something, sir?” inquired Psmith, ingratiatingly.
 
 ===Chinese===
+
 比克斯代克先生接待他的样子，带着老虎扑击前蹲踞的那种不祥的克制。普史密斯懒洋洋地、风度翩翩地立在桌旁，很像一位得宠的机要秘书，正候聆指示。
 沉重的沉默在屋里笼罩了片刻。普史密斯开口打破它，说银行贴现率未动。他提到这个事实的口气，仿佛它给他个人带来了莫大的满足。
 比克斯代克先生开口了。
-「怎么样，史密斯先生？」他说。
-「您找我，是为了什么事吧，先生？」普史密斯讨好地问。
+“怎么样，史密斯先生？”他说。
+“您找我，是为了什么事吧，先生？”普史密斯讨好地问。
 
 ===Original===
 “You know perfectly well what I wished to see you about. I want to hear your explanation of what occurred last night.”
@@ -2052,10 +2071,11 @@ He dropped gracefully into a chair, without waiting for permission, and, having 
 Mr. Bickersdyke interrupted.
 
 ===Chinese===
-「你完全清楚我为什么找你。我要听听你对昨晚发生的事作何解释。」
-「我可以坐下吗，先生？」
+
+“你完全清楚我为什么找你。我要听听你对昨晚发生的事作何解释。”
+“我可以坐下吗，先生？”
 不等许可，他已潇洒地落进一把椅子，把裤膝向上提了提，朝经理绽出一个动人的微笑。
-「一桩可叹的事，」他摇着头说。「可叹之至。不过，对那些粗野无教养的人，我们不可苛责太甚。情绪激动的时候，下层阶级的感情是很容易被煽起来的。换作您或我，便断然——」
+“一桩可叹的事，”他摇着头说。“可叹之至。不过，对那些粗野无教养的人，我们不可苛责太甚。情绪激动的时候，下层阶级的感情是很容易被煽起来的。换作您或我，便断然——”
 比克斯代克先生打断了他。
 
 ===Original===
@@ -2066,11 +2086,12 @@ Psmith raised a pained pair of eyebrows.
 “But, surely, sir, there was nothing remarkable in my behaviour? When a merchant has attached himself to your collar, can you do less than smite him on the other cheek? I merely acted in self-defence. You saw for yourself﻿—”
 
 ===Chinese===
-「我不愿再看你插科打诨，史密斯先生——」
+
+“我不愿再看你插科打诨，史密斯先生——”
 普史密斯痛苦地扬起了双眉。
-「插科打诨，先生！」
-「我实在不明白，你昨晚何以有那样的举动，除非你彻底疯了——我如今正开始这么认为。」
-「可是，先生，我的举止想必谈不上有什么出奇之处吧？一位商人揪住了您的领子，您总不能不往他另一边腮帮上回敬一记吧？我只是自卫而已。您是亲眼目睹的——」
+“插科打诨，先生！”
+“我实在不明白，你昨晚何以有那样的举动，除非你彻底疯了——我如今正开始这么认为。”
+“可是，先生，我的举止想必谈不上有什么出奇之处吧？一位商人揪住了您的领子，您总不能不往他另一边腮帮上回敬一记吧？我只是自卫而已。您是亲眼目睹的——”
 
 ===Original===
 “You know what I am alluding to. Your behaviour during my speech.”
@@ -2080,11 +2101,12 @@ Psmith raised a pained pair of eyebrows.
 “That is enough, Mr. Smith. I confess that I am absolutely at a loss to understand you﻿—”
 
 ===Chinese===
-「你知道我指的是什么。我在演说时你的行径。」
-「一篇出色的演说。」普史密斯彬彬有礼地低声道。
-「怎么？」比克斯代克先生说。
-「那也许是我热心用错了地方，先生，但您必须记住，我的行事纯粹出于最善良的动机。在我看来——」
-「够了，史密斯先生。我承认，我全然摸不透你——」
+
+“你知道我指的是什么。我在演说时你的行径。”
+“一篇出色的演说。”普史密斯彬彬有礼地低声道。
+“怎么？”比克斯代克先生说。
+“那也许是我热心用错了地方，先生，但您必须记住，我的行事纯粹出于最善良的动机。在我看来——”
+“够了，史密斯先生。我承认，我全然摸不透你——”
 
 ===Original===
 “It is too true, sir,” sighed Psmith.
@@ -2094,11 +2116,12 @@ Psmith raised a pained pair of eyebrows.
 “Purely accidental, sir. We happen to meet﻿—that is all.”
 
 ===Chinese===
-「这话说得太对了，先生。」普史密斯叹道。
-「你似乎，」比克斯代克先生继续说，渐入佳境，脸色也渐渐转成更浓的紫色，「你似乎是铁了心，非要惹恼我不可。」（「哪儿的话，哪儿的话。」普史密斯插言。）「我只能认定你神志不清。你在我的俱乐部里到处跟着我——」
-「是我们俩的俱乐部，先生。」普史密斯低声道。
-「劳驾，别打断我，史密斯先生。你在俱乐部里寸步不离地盯我的梢——」
-「纯属偶然，先生。我们碰巧遇上——如此而已。」
+
+“这话说得太对了，先生。”普史密斯叹道。
+“你似乎，”比克斯代克先生继续说，渐入佳境，脸色也渐渐转成更浓的紫色，“你似乎是铁了心，非要惹恼我不可。”（“哪儿的话，哪儿的话。”普史密斯插言。）“我只能认定你神志不清。你在我的俱乐部里到处跟着我——”
+“是我们俩的俱乐部，先生。”普史密斯低声道。
+“劳驾，别打断我，史密斯先生。你在俱乐部里寸步不离地盯我的梢——”
+“纯属偶然，先生。我们碰巧遇上——如此而已。”
 
 ===Original===
 “You attend meetings at which I am speaking, and behave in a perfectly imbecile manner.”
@@ -2108,10 +2131,11 @@ Psmith moaned slightly.
 The manager started at the familiar phrase. The plum colour of his complexion deepened.
 
 ===Chinese===
-「我演说的集会，你场场必到，举止活像个十足的呆子。」
+
+“我演说的集会，你场场必到，举止活像个十足的呆子。”
 普史密斯轻轻呻吟了一声。
-「在你看来这或许有趣，但我可以向你保证，这于你是大大的失策。新亚银行不是讲趣话的地方，所以我想——」
-「打扰一下，先生。」普史密斯说。
+“在你看来这或许有趣，但我可以向你保证，这于你是大大的失策。新亚银行不是讲趣话的地方，所以我想——”
+“打扰一下，先生。”普史密斯说。
 这熟悉的句式让经理猛然一惊。他脸上的紫李色又深了一层。
 
 ===Original===
@@ -2122,11 +2146,12 @@ The manager started at the familiar phrase. The plum colour of his complexion de
 “Surely, sir,” said Psmith, “you are wrong? Surely your jurisdiction ceases after office hours? Any little misunderstanding we may have at the close of the day’s work cannot affect you officially. You could not, for instance, dismiss me from the service of the bank if we were partners at bridge at the club and I happened to revoke.”
 
 ===Chinese===
-「我完全同意您的看法，先生，」普史密斯说，「本银行确实不是讲趣话的地方。」
-「很好。那么你——」
-「而我在行里从不趣话连篇。我每天早晨准时到行，勤勤恳恳、认认真真地工作，直至职责完成。您一打听便知，罗西特先生对我的工作是满意的。」
-「这与本题无——」
-「恕我直言，先生，」普史密斯说，「您怕是说错了？下班之后，您的管辖权想必便告终止了吧？一天工作结束之后，你我之间纵有什么小小的不愉快，在公务上也牵连不到您。譬如说，倘若在俱乐部里你我做搭档打桥牌，我碰巧不慎吃错了牌，您总不能据此把我从银行里辞退吧。」
+
+“我完全同意您的看法，先生，”普史密斯说，“本银行确实不是讲趣话的地方。”
+“很好。那么你——”
+“而我在行里从不趣话连篇。我每天早晨准时到行，勤勤恳恳、认认真真地工作，直至职责完成。您一打听便知，罗西特先生对我的工作是满意的。”
+“这与本题无——”
+“恕我直言，先生，”普史密斯说，“您怕是说错了？下班之后，您的管辖权想必便告终止了吧？一天工作结束之后，你我之间纵有什么小小的不愉快，在公务上也牵连不到您。譬如说，倘若在俱乐部里你我做搭档打桥牌，我碰巧不慎吃错了牌，您总不能据此把我从银行里辞退吧。”
 
 ===Original===
 “I can dismiss you, let me tell you, Mr. Smith, for studied insolence, whether in the office or not.”
@@ -2136,11 +2161,12 @@ Psmith flung one leg over the other, and settled his collar.
 “It is perhaps a delicate matter,” he said, “but it is best to be frank. We should have no secrets. To put my point quite clearly, I must go back a little, to the time when you paid us that very welcome weekend visit at our house in August.”
 
 ===Chinese===
-「我可以辞退你，告诉你吧，史密斯先生——就凭你这套存心的无礼，不论在行里还是行外。」
-「您见多识广，我甘拜下风，」普史密斯客气地说，「不过恕我直言，我对此存疑。再者，」他补充道，「还有一点。可容我稍稍说下去？」
-「你有什么话，就说吧。」
+
+“我可以辞退你，告诉你吧，史密斯先生——就凭你这套存心的无礼，不论在行里还是行外。”
+“您见多识广，我甘拜下风，”普史密斯客气地说，“不过恕我直言，我对此存疑。再者，”他补充道，“还有一点。可容我稍稍说下去？”
+“你有什么话，就说吧。”
 普史密斯把一条腿翘到另一条腿上，整了整领子。
-「这也许是个微妙的话题，」他说，「但开诚布公为上。我们之间不该有秘密。要把我的意思说得透彻，我须稍稍追溯一下，追溯到八月里您光临寒舍、作那次大受欢迎的周末小住的时候。」
+“这也许是个微妙的话题，”他说，“但开诚布公为上。我们之间不该有秘密。要把我的意思说得透彻，我须稍稍追溯一下，追溯到八月里您光临寒舍、作那次大受欢迎的周末小住的时候。”
 
 ===Original===
 “If you hope to make capital out of the fact that I have been a guest of your father﻿—”
@@ -2150,11 +2176,12 @@ Mr. Bickersdyke half rose from his chair.
 “Just so, just so, but﻿—to return to the main point﻿—don’t you? The whole painful affair reminds me of the story of Agesilaus and the Petulant Pterodactyl, which as you have never heard, I will now proceed to relate. Agesilaus﻿—”
 
 ===Chinese===
-「你若想拿我曾是你父亲座上客这一点来大做文章——」
-「绝无此意，」普史密斯连连告罪。「绝无此意。您误会我的意思了。我的要点是这么一回事。我不愿重提痛心的旧事，但无可否认，那一回你我之间，此处彼处是发生过些轻微的龃龉。过错嘛，」普史密斯宽宏大量地说，「可能在我。我也许太苛刻，太任性了。或许如此。然而，事实依旧是：您那时灵机一动，起了把我弄进这家银行的妙念，满以为一旦我进了来，您便可以——恕我使用这个说法——请我吃豆子。我记得您对我明白说过这层意思。说出来叫我不忍，可您不觉得吗：如今我的工作既已令部主任满意，您若还是把我开革，岂不等于承认，您当初咬下的这一口，实在超出了您的牙口？我不过提这么一句。」
+
+“你若想拿我曾是你父亲座上客这一点来大做文章——”
+“绝无此意，”普史密斯连连告罪。“绝无此意。您误会我的意思了。我的要点是这么一回事。我不愿重提痛心的旧事，但无可否认，那一回你我之间，此处彼处是发生过些轻微的龃龉。过错嘛，”普史密斯宽宏大量地说，“可能在我。我也许太苛刻，太任性了。或许如此。然而，事实依旧是：您那时灵机一动，起了把我弄进这家银行的妙念，满以为一旦我进了来，您便可以——恕我使用这个说法——请我吃豆子。我记得您对我明白说过这层意思。说出来叫我不忍，可您不觉得吗：如今我的工作既已令部主任满意，您若还是把我开革，岂不等于承认，您当初咬下的这一口，实在超出了您的牙口？我不过提这么一句。”
 比克斯代克先生从椅子里半站了起来。
-「你——」
-「正是，正是，不过——回到本题上来——您不觉得吗？这整件痛心的事，令我想起阿格西劳斯与暴脾气翼手龙的故事。这故事您从未听过，我现在便来讲讲。阿格西劳斯——」
+“你——”
+“正是，正是，不过——回到本题上来——您不觉得吗？这整件痛心的事，令我想起阿格西劳斯与暴脾气翼手龙的故事。这故事您从未听过，我现在便来讲讲。阿格西劳斯——”
 
 ===Original===
 Mr. Bickersdyke made a curious clucking noise in his throat.
@@ -2163,10 +2190,11 @@ Here Mr. Bickersdyke, who had been clucking throughout this speech, essayed to 
 “You are Agesilaus,” he said. “I am the Petulant Pterodactyl. You, if I may say so, butted in of your own free will, and took me from a happy home, simply in order that you might get me into this place under you, and give me beans. But, curiously enough, the major portion of that vegetable seems to be coming to you. Of course, you can administer the push if you like; but, as I say, it will be by way of a confession that your scheme has sprung a leak. Personally,” said Psmith, as one friend to another, “I should advise you to stick it out. You never know what may happen. At any moment I may fall from my present high standard of industry and excellence; and then you have me, so to speak, where the hair is crisp.”
 
 ===Chinese===
+
 比克斯代克先生的喉咙里发出一种古怪的咯咯声。
-「我让您厌烦了，」普史密斯随机应变地接道。「长话短说：阿格西劳斯同志去招惹那翼手龙，而翼手龙于他并无半点妨害；于是那聪明的畜生——它的座右铭是「Nemo me impune lacessit」（人若犯我，必遭报复）——转过身来咬了他。咬得又狠又结实，弄得阿格西劳斯此后见了翼手龙就倒胃口。他那种不敢招惹翼手龙的名声，一时传为佳话。当年的社交报纸屡屡为此发议。让我们来画一条平行线。」
+“我让您厌烦了，”普史密斯随机应变地接道。“长话短说：阿格西劳斯同志去招惹那翼手龙，而翼手龙于他并无半点妨害；于是那聪明的畜生——它的座右铭是“Nemo me impune lacessit”（人若犯我，必遭报复）——转过身来咬了他。咬得又狠又结实，弄得阿格西劳斯此后见了翼手龙就倒胃口。他那种不敢招惹翼手龙的名声，一时传为佳话。当年的社交报纸屡屡为此发议。让我们来画一条平行线。”
 这段话讲完之前，比克斯代克先生的喉咙一直咯咯作响，此刻他试图开口；普史密斯却抢着讲了下去。
-「您就是阿格西劳斯，」他说。「我就是那暴脾气的翼手龙。请恕我直言，是您自愿多管闲事，把我从一个幸福的家里领出来，专为把我安置到您手底下这个位置，好请我吃豆子。可是说来奇怪，那道豆子的大半，如今倒像是正往您席上端来。当然，您高兴的话，尽可以把我开革；但如我所说，那便等于承认，您的锦囊妙计漏了底。以私人身分，」普史密斯像老友对老友似的说，「我奉劝您硬撑到底。天晓得会发生什么。我说不定哪一刻就会从眼下勤勉卓越的高峰跌落；到那时，可以说，您就攥住我的命门了。」
+“您就是阿格西劳斯，”他说。“我就是那暴脾气的翼手龙。请恕我直言，是您自愿多管闲事，把我从一个幸福的家里领出来，专为把我安置到您手底下这个位置，好请我吃豆子。可是说来奇怪，那道豆子的大半，如今倒像是正往您席上端来。当然，您高兴的话，尽可以把我开革；但如我所说，那便等于承认，您的锦囊妙计漏了底。以私人身分，”普史密斯像老友对老友似的说，“我奉劝您硬撑到底。天晓得会发生什么。我说不定哪一刻就会从眼下勤勉卓越的高峰跌落；到那时，可以说，您就攥住我的命门了。”
 
 ===Original===
 He paused. Mr. Bickersdyke’s eyes, which even in their normal state protruded slightly, now looked as if they might fall out at any moment. His face had passed from the plum-coloured stage to something beyond. Every now and then he made the clucking noise, but except for that he was silent. Psmith, having waited for some time for something in the shape of comment or criticism on his remarks, now rose.
@@ -2174,9 +2202,10 @@ He paused. Mr. Bickersdyke’s eyes, which even in their normal state protruded
 He left the room, and walked dreamily back to the Postage Department, leaving the manager still staring glassily at nothing.
 
 ===Chinese===
+
 他停了下来。比克斯代克先生的那双眼睛，平日便微有突出，此刻看上去随时可能掉出来。他的脸色已越过紫李色阶段，到了言语道不出的境界。他不时发出那咯咯声，除此而外一言不发。普史密斯等了一阵，指望对他的高论出现些形如评论或批评的东西，便起身了。
-「这番小叙，于我是莫大的享受，」他和颜悦色地说，「但恐怕我不能再容纯粹的社交之乐妨碍我的商业事务了。如您准许，我要回到我的部门去了，我的缺席想必已在那里引起议论，甚而惊慌了。不过我想，我们不久便将在俱乐部重逢。再会，先生，再会。」
-他走出房间，飘飘然地踱回邮费部，留下经理还在那儿目光呆滞地望着虚空。
+“这番小叙，于我是莫大的享受，”他和颜悦色地说，“但恐怕我不能再容纯粹的社交之乐妨碍我的商业事务了。如您准许，我要回到我的部门去了，我的缺席想必已在那里引起议论，甚而惊慌了。不过我想，我们不久便将在俱乐部重逢。再会，先生，再会。”
+他走出房间，飘飘然地踱回邮务部，留下经理还在那儿目光呆滞地望着虚空。
 
 ## XIII Mike Is Moved On / 十三 迈克被调职
 
@@ -2186,9 +2215,10 @@ Setting aside this important difference, there was a good deal of the public sch
 As far as Mike’s personal comfort went, the presence of these two Wrykinians was very much for the good. Both of them knew all about his cricket, and they spread the news. The New Asiatic Bank, like most London banks, was keen on sport, and happened to possess a cricket team which could make a good game with most of the second-rank clubs. The disappearance to the East of two of the best bats of the previous season caused Mike’s advent to be hailed with a good deal of enthusiasm. Mike was a county man. He had only played once for his county, it was true, but that did not matter. He had passed the barrier which separates the second-class bat from the first-class, and the bank welcomed him with awe. County men did not come their way every day.
 
 ===Chinese===
+
 这一段插曲，可以说给迈克和普史密斯联袂主演的那出商业大戏的第一幕落了幕。而正如一幕落幕后常有的一样，此后清静了一阵，直到事情重新朝另一个高潮攒动。日子一天天过去，迈克渐渐对银行的生活习以为常，并且发现它终究也有可人意的一面。凡是许多人同做一件事——哪怕这件事未必是让他们自择人生目标时的首选——彼此之间必有一种同侪之谊的氛围，同公学的精神有点相似，只是淡了一百倍。这样一个共同体缺少公学精神的主要动力，即对学校及其成就的自豪。谁也没法为一家银行的成就自豪。承销一笔新的日本借款的业务派给新亚银行时，它的雇员们并没有站到凳子上欢呼。恰恰相反，他们想到的是这将带来的额外工作，咒骂了好一阵——尽管无可否认，这对银行是件大事——不亚于公学赢得阿什伯顿杯。银行有一种冷冰冰的非人格性。学校却是活物。
-撇开这个重大的差别不谈，新亚银行颇有些公学的气象。各部主任不像学校里的导师那样专断，人也被更当作大人对待，彼此像成人对成人；不过，一种校园共和国的风味依然分明。行里的多数人——除了几个从伦敦城别家商号调来的头脑精明的苏格兰青年——都是公学旧生。迈克头一个星期里就找到了两位怀尔金旧生。两人他都不大熟，在他入校队第二年就离校了。但有他们在近旁，并且知道他们受的是正经地方的教育，总归令人愉快。
-就迈克个人的舒心而论，这两位怀尔金旧生的在场大有好处。两人对他的板球底细一清二楚，把消息传了开去。新亚银行同多数伦敦银行一样热衷体育，又恰好拥有一支能与多数二流俱乐部打得出好戏的板球队。上一季最好的两名击球手远走东方，迈克的到来便备受热忱欢迎。迈克是郡级选手。诚然，他只替本郡出场过一次，但这无关紧要。他已跨过把二流击球手与一流击球手隔开的那道界线，银行敬畏地迎接了他。郡级选手可不是天天都能碰上的。
+撇开这个重大的差别不谈，新亚银行颇有些公学的气象。各部主任不像学校里的导师那样专断，人也被更当作大人对待，彼此像成人对成人；不过，一种校园共和国的风味依然分明。行里的多数人——除了几个从伦敦城别家商号调来的头脑精明的苏格兰青年——都是公学旧生。迈克头一个星期里就找到了两位瑞金旧生。两人他都不大熟，在他入校队第二年就离校了。但有他们在近旁，并且知道他们受的是正经地方的教育，总归令人愉快。
+就迈克个人的舒心而论，这两位瑞金旧生的在场大有好处。两人对他的板球底细一清二楚，把消息传了开去。新亚银行同多数伦敦银行一样热衷体育，又恰好拥有一支能与多数二流俱乐部打得出好戏的板球队。上一季最好的两名击球手远走东方，迈克的到来便备受热忱欢迎。迈克是郡级选手。诚然，他只替本郡出场过一次，但这无关紧要。他已跨过把二流击球手与一流击球手隔开的那道界线，银行敬畏地迎接了他。郡级选手可不是天天都能碰上的。
 
 ===Original===
 Mike did not like being in the bank, considered in the light of a career. But he bore no grudge against the inmates of the bank, such as he had borne against the inmates of Sedleigh. He had looked on the latter as bound up with the school, and, consequently, enemies. His fellow workers in the bank he regarded as companions in misfortune. They were all in the same boat together. There were men from Tonbridge, Dulwich, Bedford, St. Paul’s, and a dozen other schools. One or two of them he knew by repute from the pages of Wisden. Bannister, his cheerful predecessor in the Postage Department, was the Bannister, he recollected now, who had played for Geddington against Wrykyn in his second year in the Wrykyn team. Munroe, the big man in the Fixed Deposits, he remembered as leader of the Ripton pack. Every day brought fresh discoveries of this sort, and each made Mike more reconciled to his lot. They were a pleasant set of fellows in the New Asiatic Bank, and but for the dreary outlook which the future held﻿—for Mike, unlike most of his follow workers, was not attracted by the idea of a life in the East﻿—he would have been very fairly content.
@@ -2196,9 +2226,10 @@ The hostility of Mr. Bickersdyke was a slight drawback. Psmith had developed a 
 “By kindness,” said Psmith to Mike, after one of these expeditions. “By tact and kindness. That is how it is done. I do not despair of training Comrade Rossiter one of these days to jump through paper hoops.”
 
 ===Chinese===
-作为一种前程来看，迈克并不喜欢待在银行里。但他对银行里的人并无宿怨，不像当年对塞德利的人那样。他曾经把后者看作与学校绑在一处的，因而是敌人。银行里的同事，他则看作同病相怜的伙伴。大家坐在同一条船上。这里有汤布里奇、达利奇、贝德福德、圣保罗以及另外十来所公学出来的人。有一两位，他早在《威斯登》的书页上闻名。他邮费部那位乐呵呵的前任班尼斯特，他现在想起来了，正是他进怀尔金校队第二年时替格丁顿队对怀尔金出过场的那位班尼斯特。定期存款部的大个子门罗，他记得是里普顿队前锋群的领队。每天都有这类新发现，每一样都让迈克更安于自己的命运。新亚银行这班人很可亲，若不是前程望过去灰暗——迈克与多数同事不同，对去东方度过一生的前景并不动心——他本可以相当知足了。
-比克斯代克先生的敌意是个小小的不快。普史密斯养成一个习惯，晚上总带迈克去俱乐部；这丝毫无助于从经理脑子里抹去他同那位怀尔金旧生旧日交手的记忆。就罗西特先生的嘉许而言，晴雨表一直停在「天晴」上，迈克因此大可不必常去经理的地毯前领训；但有两回，他寄信时省去了先行贴邮票这道手续，比克斯代克先生便得了机会，而且用足了机会。除了这几桩事，生活相当惬意。多亏普史密斯慈善为怀的努力，邮费部成了一个挺幸福的家庭，昔日坐过邮费台子的人——尤其是班尼斯特——对罗西特先生身上的变化惊叹不已。他不再像扑食的黑豹那样从巢穴里蹿出来。向上司告发下属，如今在他似乎成了一门失传的技艺。普史密斯与罗西特先生气宇轩昂、从容不迫地结伴去吃午饭的景象成了家常便饭，不再引人议论。
-「靠仁慈，」一次这样的出征之后，普史密斯对迈克说。「靠手腕加仁慈。事情就是这样办成的。我不灰心，早晚有一天，能把罗西特同志训练得钻纸圈。」
+
+作为一种前程来看，迈克并不喜欢待在银行里。但他对银行里的人并无宿怨，不像当年对塞德利的人那样。他曾经把后者看作与学校绑在一处的，因而是敌人。银行里的同事，他则看作同病相怜的伙伴。大家坐在同一条船上。这里有汤布里奇、德威、贝德福德、圣保罗以及另外十来所公学出来的人。有一两位，他早在《威斯登》的书页上闻名。他邮务部那位乐呵呵的前任班尼斯特，他现在想起来了，正是他进瑞金校队第二年时替格丁顿队对瑞金出过场的那位班尼斯特。定期存款部的大个子门罗，他记得是里普顿队前锋群的领队。每天都有这类新发现，每一样都让迈克更安于自己的命运。新亚银行这班人很可亲，若不是前程望过去灰暗——迈克与多数同事不同，对去东方度过一生的前景并不动心——他本可以相当知足了。
+比克斯代克先生的敌意是个小小的不快。普史密斯养成一个习惯，晚上总带迈克去俱乐部；这丝毫无助于从经理脑子里抹去他同那位瑞金旧生旧日交手的记忆。就罗西特先生的嘉许而言，晴雨表一直停在“天晴”上，迈克因此大可不必常去经理的地毯前领训；但有两回，他寄信时省去了先行贴邮票这道手续，比克斯代克先生便得了机会，而且用足了机会。除了这几桩事，生活相当惬意。多亏普史密斯慈善为怀的努力，邮务部成了一个挺幸福的家庭，昔日坐过邮费台子的人——尤其是班尼斯特——对罗西特先生身上的变化惊叹不已。他不再像扑食的黑豹那样从巢穴里蹿出来。向上司告发下属，如今在他似乎成了一门失传的技艺。普史密斯与罗西特先生气宇轩昂、从容不迫地结伴去吃午饭的景象成了家常便饭，不再引人议论。
+“靠仁慈，”一次这样的出征之后，普史密斯对迈克说。“靠手腕加仁慈。事情就是这样办成的。我不灰心，早晚有一天，能把罗西特同志训练得钻纸圈。”
 
 ===Original===
 So that, altogether, Mike’s life in the bank had become very fairly pleasant.
@@ -2206,9 +2237,10 @@ Out of office-hours he enjoyed himself hugely. London was strange to him, and wi
 “I need you, Comrade Jackson,” he said, when Mike lodged a protest on finding himself bound for the stalls for the second night in succession. “We must stick together. As my confidential secretary and adviser, your place is by my side. Who knows but that between the acts tonight I may not be seized with some luminous thought? Could I utter this to my next door neighbour or the programme girl? Stand by me, Comrade Jackson, or we are undone.”
 
 ===Chinese===
+
 于是，总的说来，迈克在银行里的日子已经过得相当舒坦了。
 办公时间之外，他玩得痛痛快快。伦敦于他是生地方，有普史密斯作伴，他从里面榨出了无穷的乐趣。普史密斯对西区并不陌生，事实证明是位极好的向导。起初，对那位什么都抢着付账的习惯，迈克回回必加劝阻，普史密斯却以慵懒的坚定把一切异议挥开。
-「我需要你，杰克逊同志，」当迈克发现连续第二天晚上自己正被带往正厅前排座、再次提出抗议时，他说。「我们必须抱成团。你是我的机要秘书兼顾问，你的位置理应在我身边。说不定今晚幕间休息时，我会灵光乍现呢？这种话我能说给邻座听、说给卖戏单的姑娘听吗？支持我，杰克逊同志，否则我们就完了。」
+“我需要你，杰克逊同志，”当迈克发现连续第二天晚上自己正被带往正厅前排座、再次提出抗议时，他说。“我们必须抱成团。你是我的机要秘书兼顾问，你的位置理应在我身边。说不定今晚幕间休息时，我会灵光乍现呢？这种话我能说给邻座听、说给卖戏单的姑娘听吗？支持我，杰克逊同志，否则我们就完了。”
 
 ===Original===
 So Mike stood by him.
@@ -2228,8 +2260,9 @@ He enjoyed being in the Cash Department. He liked Mr. Waller. The work was easy
 Psmith, meanwhile, was not enjoying himself. It was an unheard-of thing, he said, depriving a man of his confidential secretary without so much as asking his leave.
 
 ===Chinese===
-迈克被派去的部门是现金科——或者更确切地说，是其中人称「付款出纳」的那一段。隔着柜台分发金币这项重要任务，不属于迈克本人，而属于沃勒先生。迈克的活计没那么招摇，是拿笔、蘸墨水、在后面记账。偶尔沃勒先生外出午饭，迈克须代他一时之劳，兑付支票；但沃勒先生总拣清闲的时辰出门，顾客寥寥，迈克手里经手过的数目很少有什么惊人的。
-他在现金科待得很快活。他喜欢沃勒先生。工作轻松；偶尔出了差错，那位灰胡子长者总是耐心替他改正，并不像别的部门可能的那样，拿来当杠杆，把他撬到比克斯代克先生驾前。这位出纳员似乎对迈克有了好感；而迈克呢，每逢人家格外示好，向来投桃报李，表现也最可人意。安然自在、不疑心有人暗算的迈克，同竖起浑身芒刺的迈克，判若两人。
+
+迈克被派去的部门是出纳部——或者更确切地说，是其中人称“付款出纳”的那一段。隔着柜台分发金币这项重要任务，不属于迈克本人，而属于沃勒先生。迈克的活计没那么招摇，是拿笔、蘸墨水、在后面记账。偶尔沃勒先生外出午饭，迈克须代他一时之劳，兑付支票；但沃勒先生总拣清闲的时辰出门，顾客寥寥，迈克手里经手过的数目很少有什么惊人的。
+他在出纳部待得很快活。他喜欢沃勒先生。工作轻松；偶尔出了差错，那位灰胡子长者总是耐心替他改正，并不像别的部门可能的那样，拿来当杠杆，把他撬到比克斯代克先生驾前。这位出纳员似乎对迈克有了好感；而迈克呢，每逢人家格外示好，向来投桃报李，表现也最可人意。安然自在、不疑心有人暗算的迈克，同竖起浑身芒刺的迈克，判若两人。
 与此同时，普史密斯却快活不起来。他说，不打招呼就夺走一个人的机要秘书，这是闻所未闻的事。
 
 ===Original===
@@ -2238,9 +2271,10 @@ Mike’s successor, a youth of the name of Bristow, was causing Psmith a great d
 Mike would sometimes stroll round to the Postage Department to listen to the conversations between the two. Bristow was always friendliness itself. He habitually addressed Psmith as Smithy, a fact which entertained Mike greatly but did not seem to amuse Psmith to any overwhelming extent. On the other hand, when, as he generally did, he called Mike “Mister Cricketer,” the humour of the thing appeared to elude Mike, though the mode of address always drew from Psmith a pale, wan smile, as of a broken heart made cheerful against its own inclination.
 
 ===Chinese===
-「这给我造成了极大的不便，」一天下午业务清闲时，他郁郁地飘到现金科来，对迈克说。「我事事都要想你。你那敏锐的智力、随叫随到的同情心，于我是无价之宝。如今我落到什么田地？落到了绝境。方才我对人生悟出了一点小小的亮光。除了那个新人，没别人可讲。我讲给他听，那傻瓜直发怔。我告诉你，杰克逊同志，我觉得自己像一头被人偷走了幼崽的母狮。我觉得像马歇尔被人夺走了斯内尔格罗夫，又像皮斯一觉醒来发现「富足」不辞而别。罗西特同志尽了力。我们还断断续续谈谈曼联——昨天他们在杯赛第一轮就被打得落花流水，罗西特同志正在服丧——可味道到底不一样了。我试过埋头工作，那也没有用。他们把我从一个账本驱到另一个账本，想闷死我的哀思。等他们哄得我一笑，便以为我忘了。可我没忘。我是个垮了的人。他们安在你那个位子上的那件新展品，跟我平生所见最接近「极端边缘」的东西差不多少。造物主手下的一号败笔。好了，好了，我该走了。罗西特同志等着我呢。」
+
+“这给我造成了极大的不便，”一天下午业务清闲时，他郁郁地飘到出纳部来，对迈克说。“我事事都要想你。你那敏锐的智力、随叫随到的同情心，于我是无价之宝。如今我落到什么田地？落到了绝境。方才我对人生悟出了一点小小的亮光。除了那个新人，没别人可讲。我讲给他听，那傻瓜直发怔。我告诉你，杰克逊同志，我觉得自己像一头被人偷走了幼崽的母狮。我觉得像马歇尔被人夺走了斯内尔格罗夫，又像皮斯一觉醒来发现“富足”不辞而别。罗西特同志尽了力。我们还断断续续谈谈曼联——昨天他们在杯赛第一轮就被打得落花流水，罗西特同志正在服丧——可味道到底不一样了。我试过埋头工作，那也没有用。他们把我从一个账本驱到另一个账本，想闷死我的哀思。等他们哄得我一笑，便以为我忘了。可我没忘。我是个垮了的人。他们安在你那个位子上的那件新展品，跟我平生所见最接近“极端边缘”的东西差不多少。造物主手下的一号败笔。好了，好了，我该走了。罗西特同志等着我呢。”
 迈克的继任者，一个名叫布里斯托的小伙子，正给普史密斯招来绵绵的忧思。他最大的缺点——这一条由不得他——是他不是迈克。其余的缺点——这些原可由他——则不一而足。他的衣裳裁剪的那个样子，每看一眼都在剜普史密斯敏感的心灵。他戴活袖口，一上工便摘下来，油亮亮地码成一小摞，堆在面前的桌上——这一条算不得天性邪恶的铁证，却已先入为主地坏了这位伊顿旧生对他的观感。普史密斯的处世哲学里有一条：戴活袖口的人，已经越出了人类容忍的极限。此外，布里斯托还蓄一撮黑黑的小胡子，戴一枚戒指，而这一项，据普史密斯告知迈克，便盖棺定论了。
-迈克有时也踱到邮费部去，听两人交谈。布里斯托向来友善得无以复加。他管普史密斯叫「史密西」，这一称呼叫迈克乐不可支，普史密斯本人却似乎不觉得有多大趣味。反过来，他又惯常管迈克叫「板球先生」，这其中的妙处迈克似乎也没领略到；而这一称呼每回都能从普史密斯那里引出一个苍白憔悴的微笑，像一颗碎了的心违着本意强打起来的精神。
+迈克有时也踱到邮务部去，听两人交谈。布里斯托向来友善得无以复加。他管普史密斯叫“史密西”，这一称呼叫迈克乐不可支，普史密斯本人却似乎不觉得有多大趣味。反过来，他又惯常管迈克叫“板球先生”，这其中的妙处迈克似乎也没领略到；而这一称呼每回都能从普史密斯那里引出一个苍白憔悴的微笑，像一颗碎了的心违着本意强打起来的精神。
 
 ===Original===
 The net result of the coming of Bristow was that Psmith spent most of his time, when not actually oppressed by a rush of work, in the precincts of the Cash Department, talking to Mike and Mr. Waller. The latter did not seem to share the dislike common among the other heads of departments of seeing his subordinates receiving visitors. Unless the work was really heavy, in which case a mild remonstrance escaped him, he offered no objection to Mike being at home to Psmith. It was this tolerance which sometimes got him into trouble with Mr. Bickersdyke. The manager did not often perambulate the office, but he did occasionally, and the interview which ensued upon his finding Hutchinson, the underling in the Cash Department at that time, with his stool tilted comfortably against the wall, reading the sporting news from a pink paper to a friend from the Outward Bills Department who lay luxuriously on the floor beside him, did not rank among Mr. Waller’s pleasantest memories. But Mr. Waller was too softhearted to interfere with his assistants unless it was absolutely necessary. The truth of the matter was that the New Asiatic Bank was overstaffed. There were too many men for the work. The London branch of the bank was really only a nursery. New men were constantly wanted in the Eastern branches, so they had to be put into the London branch to learn the business, whether there was any work for them to do or not.
@@ -2248,9 +2282,10 @@ It was after one of these visits of Psmith’s that Mr. Waller displayed a new 
 “What with Comrades Bristow and Bickersdyke combined,” said Psmith plaintively, “the work is becoming too hard for me. The whisper is beginning to circulate, ‘Psmith’s number is up﻿—As a reformer he is merely among those present. He is losing his dash.’ But what can I do? I cannot keep an eye on both of them at the same time. The moment I concentrate myself on Comrade Bickersdyke for a brief spell, and seem to be doing him a bit of good, what happens? Why, Comrade Bristow sneaks off and buys a sort of woollen sunset. I saw the thing unexpectedly. I tell you I was shaken. It is the suddenness of that waistcoat which hits you. It’s discouraging, this sort of thing. I try always to think well of my fellow man. As an energetic Socialist, I do my best to see the good that is in him, but it’s hard. Comrade Bristow’s the most striking argument against the equality of man I’ve ever come across.”
 
 ===Chinese===
-布里斯托到来的最终结果，是普史密斯只要没被业务的洪流实打实地压住，便把大部分时光消磨在现金科地界，同迈克和沃勒先生攀谈。沃勒先生似乎并不像其他部主任那样，看不惯下属会客。除非工作实在繁重——那种时候他会轻轻埋怨一声——他对迈克接待普史密斯从无异议。正是这份宽容，有时给他招来同比克斯代克先生的麻烦。经理不常在行里巡行，偶尔却也来一回；有一次他撞见现金科当时的小杂役哈钦森，凳子舒舒服服地斜倚着墙，正拿着一份粉红报纸，把体育新闻念给一个朋友听——那朋友是出口票据科的，正四仰八叉地躺在他旁边的地板上——随后那场会见，在沃勒先生最愉快的回忆里排不上名次。但沃勒先生心肠太软，不到万不得已，不肯去管束他的助理。事情的真相是：新亚银行人浮于事。干活用不了这么多人。银行的伦敦分行其实只是一座育苗圃。东方各行不断需要新人，于是只好把他们塞进伦敦分行来学业务，不管有没有活儿给他们做。
+
+布里斯托到来的最终结果，是普史密斯只要没被业务的洪流实打实地压住，便把大部分时光消磨在出纳部地界，同迈克和沃勒先生攀谈。沃勒先生似乎并不像其他部主任那样，看不惯下属会客。除非工作实在繁重——那种时候他会轻轻埋怨一声——他对迈克接待普史密斯从无异议。正是这份宽容，有时给他招来同比克斯代克先生的麻烦。经理不常在行里巡行，偶尔却也来一回；有一次他撞见出纳部当时的小杂役哈钦森，凳子舒舒服服地斜倚着墙，正拿着一份粉红报纸，把体育新闻念给一个朋友听——那朋友是出票组的，正四仰八叉地躺在他旁边的地板上——随后那场会见，在沃勒先生最愉快的回忆里排不上名次。但沃勒先生心肠太软，不到万不得已，不肯去管束他的助理。事情的真相是：新亚银行人浮于事。干活用不了这么多人。银行的伦敦分行其实只是一座育苗圃。东方各行不断需要新人，于是只好把他们塞进伦敦分行来学业务，不管有没有活儿给他们做。
 正是在普史密斯一次这样的来访之后，沃勒先生显出了他性格中一个新的、出人意料的侧面。普史密斯照例带着几分消沉踱了过来，讨论布里斯托。据说布里斯托那天早晨穿着一件花哨的马甲到行，那配色斩钉截铁，普史密斯断然拒绝与它同处一个部门。
-「布里斯托同志同比克斯代克同志联手夹击，」普史密斯哀声说，「这活儿对我变得太沉重了。风言风语已经传开了：『普史密斯气数将尽——作为一名改革家，他只剩滥竽充数的份儿。他的锐气正在消退。』可我能怎么办？我没法同时盯住他们两个。我刚刚集中精神盯一小会儿比克斯代克同志，眼看要对他有点好处了，结果如何？喏，布里斯托同志就溜出去，买回一幅毛织的落日。我冷不丁看见了那东西。告诉你，我动摇了。击中你的，是那件马甲的突然袭击。这种事，叫人灰心。我一向力求对我的同胞往好里想。作为一个精力充沛的社会主义者，我尽力去发现他身上的善，可是难哪。布里斯托同志是我平生所见反对「人人平等」的最有力的论据。」
+“布里斯托同志同比克斯代克同志联手夹击，”普史密斯哀声说，“这活儿对我变得太沉重了。风言风语已经传开了：‘普史密斯气数将尽——作为一名改革家，他只剩滥竽充数的份儿。他的锐气正在消退。’可我能怎么办？我没法同时盯住他们两个。我刚刚集中精神盯一小会儿比克斯代克同志，眼看要对他有点好处了，结果如何？喏，布里斯托同志就溜出去，买回一幅毛织的落日。我冷不丁看见了那东西。告诉你，我动摇了。击中你的，是那件马甲的突然袭击。这种事，叫人灰心。我一向力求对我的同胞往好里想。作为一个精力充沛的社会主义者，我尽力去发现他身上的善，可是难哪。布里斯托同志是我平生所见反对“人人平等”的最有力的论据。”
 
 ===Original===
 Mr. Waller intervened at this point.
@@ -2260,11 +2295,12 @@ He tottered wearily away in the direction of the Postage Department.
 “Oh, Jackson,” said Mr. Waller, “will you kindly take my place for a few minutes? I must go round and see the Inward Bills about something. I shall be back very soon.”
 
 ===Chinese===
+
 沃勒先生此时插了进来。
-「我看你还是真得让杰克逊继续干活了，史密斯，」他说。「话似乎太多了些。」
-「我这改不掉的老毛病，」普史密斯悲哀地说。「好吧，好吧，我这就回去尽力面对它，只是这差事不好当。」
-他拖着疲乏的步子，踉踉跄跄地朝邮费部去了。
-「哦，杰克逊，」沃勒先生说，「可否劳你替我照看几分钟？我得去进口票据科一趟，有点事。去去就回。」
+“我看你还是真得让杰克逊继续干活了，史密斯，”他说。“话似乎太多了些。”
+“我这改不掉的老毛病，”普史密斯悲哀地说。“好吧，好吧，我这就回去尽力面对它，只是这差事不好当。”
+他拖着疲乏的步子，踉踉跄跄地朝邮务部去了。
+“哦，杰克逊，”沃勒先生说，“可否劳你替我照看几分钟？我得去进票组一趟，有点事。去去就回。”
 
 ===Original===
 Mike was becoming accustomed to deputizing for the cashier for short spaces of time. It generally happened that he had to do so once or twice a day. Strictly speaking, perhaps, Mr. Waller was wrong to leave such an important task as the actual cashing of cheques to an inexperienced person of Mike’s standing; but the New Asiatic Bank differed from most banks in that there was not a great deal of cross-counter work. People came in fairly frequently to cash cheques of two or three pounds, but it was rare that any very large dealings took place.
@@ -2274,11 +2310,12 @@ He found Psmith with a pale, set face, inscribing figures in a ledger. The Old E
 “Hullo, Smithy?” said the other, turning.
 
 ===Chinese===
+
 迈克渐渐习惯了短时间代出纳员之职。通常一天总有一两回。严格说来，沃勒先生把兑付支票这样的要紧事交给迈克这种资历的新手，也许不妥；但新亚银行与多数银行不同，柜台交易并不多。进来兑几张两三镑支票的人相当常有，大笔的交易却属罕见。
-同进口票据科办完事，沃勒先生绕了个弯路回来，顺道把邮费部的台子纳入行程。
+同进票组办完事，沃勒先生绕了个弯路回来，顺道把邮务部的台子纳入行程。
 他看见普史密斯脸色苍白而坚毅，正在账本里誊数字。这位伊顿旧生朝他浅浅一笑，像一位受难的圣徒，决心纵使上了火刑柱也要保持乐观。
-「布里斯托同志。」他说。
-「喂，史密西？」那一位转过身来说。
+“布里斯托同志。”他说。
+“喂，史密西？”那一位转过身来说。
 
 ===Original===
 Psmith sadly directed Mr. Waller’s attention to the waistcoat, which was certainly definite in its colouring.
@@ -2288,11 +2325,12 @@ Psmith sadly directed Mr. Waller’s attention to the waistcoat, which was cert
 “Say no more,” said Psmith. “It shall not occur again. Why should I dislocate the work of your department in my efforts to win a sympathetic word? I will bear Comrade Bristow like a man here. After all, there are worse things at the Zoo.”
 
 ===Chinese===
+
 普史密斯悲哀地把沃勒先生的视线引向那件马甲。那马甲的配色，确实毫不含糊。
-「没什么，」普史密斯说。「我只想看看你。」
-「活宝。」布里斯托说，接着干他的活。普史密斯瞥了沃勒先生一眼，仿佛在说：瞧瞧我得忍着什么。可我仍不退让。
-「哦——呃——史密斯，」沃勒先生说，「方才你同杰克逊说话的时候——」
-「不必说了，」普史密斯说。「下不为例。我何必为了讨一句体己话，搅乱您科里的公事？我就在这儿像个男子汉似的担起布里斯托同志。动物园里毕竟还有更糟的东西。」
+“没什么，”普史密斯说。“我只想看看你。”
+“活宝。”布里斯托说，接着干他的活。普史密斯瞥了沃勒先生一眼，仿佛在说：瞧瞧我得忍着什么。可我仍不退让。
+“哦——呃——史密斯，”沃勒先生说，“方才你同杰克逊说话的时候——”
+“不必说了，”普史密斯说。“下不为例。我何必为了讨一句体己话，搅乱您科里的公事？我就在这儿像个男子汉似的担起布里斯托同志。动物园里毕竟还有更糟的东西。”
 
 ===Original===
 “No, no,” said Mr. Waller hastily, “I did not mean that. By all means pay us a visit now and then, if it does not interfere with your own work. But I noticed just now that you spoke to Bristow as Comrade Bristow.”
@@ -2302,10 +2340,11 @@ Psmith sadly directed Mr. Waller’s attention to the waistcoat, which was cert
 Mr. Waller’s face grew animated. He stammered in his eagerness.
 
 ===Chinese===
-「不，不，」沃勒先生忙说，「我不是那个意思。只要不妨碍你自己的工作，尽可以常来看看我们。不过我方才注意到，你称呼布里斯托作布里斯托同志。」
-「不幸言中，」普史密斯说。「我必须戒掉这个习惯。他要翘尾巴的。」
-「还有，你同杰克逊说话时，自称是个社会主义者。」
-「社会主义是我此生的至爱。」普史密斯说。
+
+“不，不，”沃勒先生忙说，“我不是那个意思。只要不妨碍你自己的工作，尽可以常来看看我们。不过我方才注意到，你称呼布里斯托作布里斯托同志。”
+“不幸言中，”普史密斯说。“我必须戒掉这个习惯。他要翘尾巴的。”
+“还有，你同杰克逊说话时，自称是个社会主义者。”
+“社会主义是我此生的至爱。”普史密斯说。
 沃勒先生的脸活跃起来。他急切得结结巴巴。
 
 ===Original===
@@ -2316,11 +2355,12 @@ Psmith extended his hand gravely. Mr. Waller shook it with enthusiasm.
 “I have never liked to speak of it to anybody in the office,” said Mr. Waller, “but I, too, am heart and soul in the movement.”
 
 ===Chinese===
-「我太高兴了，」他说。「真的，我太高兴了。我也——」
-「也是这项事业的一名同志？」普史密斯说。
-「呃——正是。」
+
+“我太高兴了，”他说。“真的，我太高兴了。我也——”
+“也是这项事业的一名同志？”普史密斯说。
+“呃——正是。”
 普史密斯庄重地伸出手去。沃勒先生热情地握住。
-「我从不愿对行里任何人提起，」沃勒先生说，「但在这场运动里，我也是全身心投入的。」
+“我从不愿对行里任何人提起，”沃勒先生说，“但在这场运动里，我也是全身心投入的。”
 
 ===Original===
 “Yours for the Revolution?” said Psmith.
@@ -2330,11 +2370,12 @@ Psmith extended his hand gravely. Mr. Waller shook it with enthusiasm.
 “I should like to excessively,” said Psmith.
 
 ===Chinese===
-「誓将革命进行到底？」普史密斯说。
-「正是。正是。一点不错。我正在想——是这样，我有个习惯，星期日在露天演说，所以——」
-「海德公园？」
-「不。不。克拉珀姆公地。那里——呃——离我住的地方近便些。既然你对这场运动有兴趣，我想，下个星期日你也许愿意来听听我演说。当然，前提是你没有更要紧的事。」
-「我愿意得不得了。」普史密斯说。
+
+“誓将革命进行到底？”普史密斯说。
+“正是。正是。一点不错。我正在想——是这样，我有个习惯，星期日在露天演说，所以——”
+“海德公园？”
+“不。不。克拉珀姆公地。那里——呃——离我住的地方近便些。既然你对这场运动有兴趣，我想，下个星期日你也许愿意来听听我演说。当然，前提是你没有更要紧的事。”
+“我愿意得不得了。”普史密斯说。
 
 ===Original===
 “Excellent. Bring Jackson with you, and both of you come to supper afterwards, if you will.”
@@ -2344,11 +2385,12 @@ Psmith extended his hand gravely. Mr. Waller shook it with enthusiasm.
 “Oh, well,” said Mr. Waller, pulling nervously at his beard, “of course I﻿—. Well, I am perhaps a little bitter﻿—”
 
 ===Chinese===
-「太好了。把杰克逊也带来，完了两位若肯赏光，就来吃顿夜宵。」
-「多谢。」
-「也许你自己也来讲讲？」
-「不，」普史密斯说。「不。我想不必。我的社会主义偏向实干一路。我很少演说。但听您演说将是一大乐事。您的——呃——您的演说属于哪一路？」
-「哦，这个，」沃勒先生神经质地捋着胡子，「当然我——嗯，我或许略带一点辛辣——」
+
+“太好了。把杰克逊也带来，完了两位若肯赏光，就来吃顿夜宵。”
+“多谢。”
+“也许你自己也来讲讲？”
+“不，”普史密斯说。“不。我想不必。我的社会主义偏向实干一路。我很少演说。但听您演说将是一大乐事。您的——呃——您的演说属于哪一路？”
+“哦，这个，”沃勒先生神经质地捋着胡子，“当然我——嗯，我或许略带一点辛辣——”
 
 ===Original===
 “Yes, yes.”
@@ -2357,10 +2399,11 @@ Psmith extended his hand gravely. Mr. Waller shook it with enthusiasm.
 “Excellent,” said Mr. Waller. “I will go and tell him now.”
 
 ===Chinese===
-「正是，正是。」
-「略带一点刻薄和讥诮。」
-「您自然会的。」普史密斯深表赞同。「我将怀着每一根神经的震颤期待星期日。杰克逊同志必随侍在侧。」
-「好极了，」沃勒先生说，「我这就去告诉他。」
+
+“正是，正是。”
+“略带一点刻薄和讥诮。”
+“您自然会的。”普史密斯深表赞同。“我将怀着每一根神经的震颤期待星期日。杰克逊同志必随侍在侧。”
+“好极了，”沃勒先生说，“我这就去告诉他。”
 
 ## XV Stirring Times on the Common / 十五 公地上的多事之秋
 
@@ -2371,10 +2414,11 @@ Psmith suppressed a slight shudder.
 “I fear, Comrade Jackson,” he said, “that the old noblesse oblige traditions of the Psmiths would not allow me to do that. No. We will stroll gently, after a light lunch, to Trafalgar Square, and hail a taxi.”
 
 ===Chinese===
-「第一件要办的事，」普史密斯说，「是查明克拉珀姆公地这么个地方是否当真存在。人自然是听说过它的，可它的存在可曾有人证实过？我看没有。办完这一步，我们还得设法弄清怎么去。我冒昧断言，这非得渡一次海不可。但另一方面，沃勒同志是那地方土生土长的，似乎每天早晨滚到行里来毫无困难。由此可见——你跟上我的推理了吗，杰克逊？——它必在英国境内。既然如此，我们就叫一辆计程车，手拉手驶向未知的世界，全凭运气摆布。」
-「我看坐电车就能到。」迈克说。
+
+“第一件要办的事，”普史密斯说，“是查明克拉珀姆公地这么个地方是否当真存在。人自然是听说过它的，可它的存在可曾有人证实过？我看没有。办完这一步，我们还得设法弄清怎么去。我冒昧断言，这非得渡一次海不可。但另一方面，沃勒同志是那地方土生土长的，似乎每天早晨滚到行里来毫无困难。由此可见——你跟上我的推理了吗，杰克逊？——它必在英国境内。既然如此，我们就叫一辆计程车，手拉手驶向未知的世界，全凭运气摆布。”
+“我看坐电车就能到。”迈克说。
 普史密斯勉强压下一阵轻微的寒噤。
-「我怕，杰克逊同志，」他说，「普史密斯家族位高则任重（noblesse oblige）的老传统，容不下这一着。不。我们用过一顿清淡的午饭后，悠悠然踱到特拉法加广场，叫一辆出租汽车。」
+“我怕，杰克逊同志，”他说，“普史密斯家族位高则任重（noblesse oblige）的老传统，容不下这一着。不。我们用过一顿清淡的午饭后，悠悠然踱到特拉法加广场，叫一辆出租汽车。”
 
 ===Original===
 “Beastly expensive.”
@@ -2384,10 +2428,11 @@ Psmith suppressed a slight shudder.
 Mike looked alarmed.
 
 ===Chinese===
-「贵得吓人。」
-「可这是何等的目的！为了听到沃勒同志在世界的另一端发表刻薄而讥诮的高论，天下还有哪笔开销称得上浪费？」
-「这差事透着古怪，」迈克说。「但愿老天保佑，别把我们也搅进去。那我们可就成了天大的傻瓜。」
-「倘若兴致来了，我或许也会讲上几句，」普史密斯淡淡地说，「我算老几，凭什么剥夺人们这点简单的乐趣？」
+
+“贵得吓人。”
+“可这是何等的目的！为了听到沃勒同志在世界的另一端发表刻薄而讥诮的高论，天下还有哪笔开销称得上浪费？”
+“这差事透着古怪，”迈克说。“但愿老天保佑，别把我们也搅进去。那我们可就成了天大的傻瓜。”
+“倘若兴致来了，我或许也会讲上几句，”普史密斯淡淡地说，“我算老几，凭什么剥夺人们这点简单的乐趣？”
 迈克面露惊惶。
 
 ===Original===
@@ -2398,11 +2443,12 @@ Psmith waved the objection aside.
 “We shall see,” said Psmith absently. “Of course, if in the vein, I might do something big in the way of oratory. I am a plain, blunt man, but I feel convinced that, given the opportunity, I should haul up my slacks to some effect. But﻿—well, we shall see. We shall see.”
 
 ===Chinese===
-「听着，」他说，「我说，你当真要胡闹的话，千万看在老天的份上，别把我扯进去。我的麻烦已经够一箩筐了。」
+
+“听着，”他说，“我说，你当真要胡闹的话，千万看在老天的份上，别把我扯进去。我的麻烦已经够一箩筐了。”
 普史密斯把这条异议挥到一边。
-「你呢，」他说，「只当是那为数众多、但愿也是有兴致的听众中的一员。仅此而已。不过，兴致也很有可能不来找我。我也许不觉得有灵感开口。我不是那种为说话而热爱说话的人。我若对乌合之众没有训示，便保持缄默。」
-「那但愿老天保佑，你千万别有。」迈克说。天下的事情里，他最恨的就是在一群人跟前出风头——板球场除外，那另当别论——而他隐隐觉得，普史密斯对此多半求之不得。
-「走着瞧吧。」普史密斯心不在焉地说。「当然，倘若来了兴头，我在演说一道上说不定能干出一番大事业。我是个朴直粗人，但我深信不疑：只要机会一到，我抖擞起来也颇有几分声势。不过——嗯，走着瞧吧。走着瞧。」
+“你呢，”他说，“只当是那为数众多、但愿也是有兴致的听众中的一员。仅此而已。不过，兴致也很有可能不来找我。我也许不觉得有灵感开口。我不是那种为说话而热爱说话的人。我若对乌合之众没有训示，便保持缄默。”
+“那但愿老天保佑，你千万别有。”迈克说。天下的事情里，他最恨的就是在一群人跟前出风头——板球场除外，那另当别论——而他隐隐觉得，普史密斯对此多半求之不得。
+“走着瞧吧。”普史密斯心不在焉地说。“当然，倘若来了兴头，我在演说一道上说不定能干出一番大事业。我是个朴直粗人，但我深信不疑：只要机会一到，我抖擞起来也颇有几分声势。不过——嗯，走着瞧吧。走着瞧。”
 
 ===Original===
 And with this ghastly state of doubt Mike had to be content.
@@ -2412,11 +2458,12 @@ This grisly thought had hardly come into his head, when Psmith spoke.
 “I’m not half sure,” he said thoughtfully, “I shan’t call on you for a speech, Comrade Jackson.”
 
 ===Chinese===
+
 迈克只好怀着这可怕的重重疑虑聊以自慰。
 他怀着忐忑的心情，陪普史密斯从公寓走到特拉法加广场，去寻一辆能把他们载往克拉珀姆公地的车。
 他们约好同沃勒先生在公地靠克拉珀姆老城最近的一头碰面。去的路上，普史密斯颇有几分温文潇洒（debonnaire）。迈克则沉默而惴惴。他对普史密斯知之甚深：只要给他半个机会，他准会照他自己的路数，从这件事里榨出娱乐来；而十有八九，自己也要被拖下水。说不定——单是这念头就叫他头皮发麻——甚至会被拉去演说一番。
 这个可怕的念头还没在他脑子里站定，普史密斯就开口了。
-「我不是没有一半的把握，」他若有所思地说，「不打算请你发表一篇演说呢，杰克逊同志。」
+“我不是没有一半的把握，”他若有所思地说，“不打算请你发表一篇演说呢，杰克逊同志。”
 
 ===Original===
 “Look here, Psmith﻿—” began Mike agitatedly.
@@ -2426,11 +2473,12 @@ Mr. Waller was waiting for them by the railings near the pond. The apostle of t
 “Here you are,” he said. “Here you are. Excellent. You are in good time. Comrades Wotherspoon and Prebble have already begun to speak. I shall commence now that you have come. This is the way. Over by these trees.”
 
 ===Chinese===
-「听着，普史密斯——」迈克激动地开口。
-「说不准。我看你那种扎实、犀利的路数，颇能讨大众的欢心。不过，走着瞧，走着瞧。」
+
+“听着，普史密斯——”迈克激动地开口。
+“说不准。我看你那种扎实、犀利的路数，颇能讨大众的欢心。不过，走着瞧，走着瞧。”
 迈克到达公地时，已濒临精神崩溃。
 沃勒先生在池塘边的栏杆旁等着他们。这位革命的使徒一身素黑，只除了一条猩红鲜艳的领带。他双目灼灼，燃烧着热忱之火，同他每星期六天里露出的那种温厚的和气之光大异其趣。这个人脱胎换骨了。
-「来了，」他说。「来了。好极了。你们到得正是时候。沃瑟斯庞同志同普雷布尔同志已经开始讲了。你们既到，我这就开讲。这边走。就在那片树旁边。」
+“来了，”他说。“来了。好极了。你们到得正是时候。沃瑟斯庞同志同普雷布尔同志已经开始讲了。你们既到，我这就开讲。这边走。就在那片树旁边。”
 
 ===Original===
 They made their way towards a small clump of trees, near which a fair-sized crowd had already begun to collect. Evidently listening to the speakers was one of Clapham’s fashionable Sunday amusements. Mr. Waller talked and gesticulated incessantly as he walked. Psmith’s demeanour was perhaps a shade patronizing, but he displayed interest. Mike proceeded to the meeting with the air of an about-to-be-washed dog. He was loathing the whole business with a heartiness worthy of a better cause. Somehow, he felt he was going to be made to look a fool before the afternoon was over. But he registered a vow that nothing should drag him on to the small platform which had been erected for the benefit of the speaker.
@@ -2454,9 +2502,10 @@ The crowd was becoming more threatening every minute. A group of young men of th
 When he rose again there was a stone in his hand.
 
 ===Chinese===
-「沃勒同志心是好的，」迈克耳边有个声音说，「可照这么再冲他们扫射一阵，就要有一场好戏了。」
-「我说，史密斯，」迈克急忙说，「咱们不能叫停他吗？这帮家伙已经腻烦了，瞧那模样，个个像船夫，什么都干得出来。眼看就要朝他动手了。」
-「我们怎么关得住这股洪流？我看没法。这人上足了发条。哪怕天上下雪，他也非说完了不可。我感到，咱们俩又一次要陷进汤里了，杰克逊同志。我们只能坐稳了，瞧着。」
+
+“沃勒同志心是好的，”迈克耳边有个声音说，“可照这么再冲他们扫射一阵，就要有一场好戏了。”
+“我说，史密斯，”迈克急忙说，“咱们不能叫停他吗？这帮家伙已经腻烦了，瞧那模样，个个像船夫，什么都干得出来。眼看就要朝他动手了。”
+“我们怎么关得住这股洪流？我看没法。这人上足了发条。哪怕天上下雪，他也非说完了不可。我感到，咱们俩又一次要陷进汤里了，杰克逊同志。我们只能坐稳了，瞧着。”
 人群一分钟比一分钟更凶。迈克近旁站着一伙闲汉类的青年，尤其多产高论。普史密斯眼睛盯着演说人；迈克却紧紧盯着这一伙。忽然，他看见其中一个——一个矮壮结实、戴布帽、没戴领子的小子——弯下了腰。
 再直起身时，他手里多了一块石头。
 
@@ -2468,11 +2517,12 @@ The latter had scrambled to his feet now, and was looking round for his assailan
 “That’s ’im, Bill!” cried eager voices, indicating Mike.
 
 ===Chinese===
+
 这景象对迈克如同一记马刺。半小时以来，一腔不针对任何人的无名怒火一直在他心里翻滚煎熬。此刻，它全部凝到了那顶布帽子的头上。
 沃勒先生停下喘了口气，正要重新开炮。戴布帽的那位举起了手。人群一阵骚动，普史密斯转过身来，头一眼看见的，便是迈克搂住那位准神射手的脖颈、把他掼倒在地——那架势，活像橄榄球前锋在边线掷球列阵时擒抱对手。
 天下有一件事，随时能把人群的注意力从任何演说人身上引开，那就是人群里两个成员之间的争执。沃勒先生的戒酒高论霎时被忘了个干净。观众潮水般围住迈克和他的对手。
 后者这时已手脚并用地爬了起来，四下张望，寻找袭击他的人。
-「就是他，比尔！」热心的人们叫道，指着迈克。
+“就是他，比尔！”热心的人们叫道，指着迈克。
 
 ===Original===
 “ ’E’s the bloke wot ’it yer, Bill,” said others, more precise in detail.
@@ -2482,9 +2532,10 @@ Mike, rightly holding that this was merely a rhetorical question and that Bill h
 A contented sigh went up from the crowd. Their Sunday afternoon was going to be spent just as they considered Sunday afternoons should be spent.
 
 ===Chinese===
-「就是这小子揍的你，比尔。」另一些人说得更精确。
+
+“就是这小子揍的你，比尔。”另一些人说得更精确。
 比尔横着身子，像螃蟹一样朝迈克逼过来。
-「倒要问问，你是哪根葱？」比尔说。
+“倒要问问，你是哪根葱？”比尔说。
 迈克正确地判定，这不过是个修辞性的问句，比尔对他的家世并无真正求知的渴望，便不作答。或者不如说，他作出的答复不是言语的。他等发问人进入射程，随即一拳打在他眼睛上。这份答复，即便对比尔本人算不得，至少对看得津津有味的旁观者们来说，远比任何滔滔雄辩令人满意。
 人群里升起一片餍足的叹息。这个星期日下午的过法，正合他们心目中星期日下午应守的章法。
 
@@ -2496,11 +2547,12 @@ Mike, having more to occupy his mind in the immediate present, was not anxious c
 “Gow it, Bill!” said someone.
 
 ===Chinese===
-「外套脱给我，」普史密斯利落地说，「想法子速战速决。别玩什么花拳绣腿。一上来就有什么招使什么招。我会睁着一只深思的眼睛，留神别让他的亲朋故旧下场助战。」
+
+“外套脱给我，”普史密斯利落地说，“想法子速战速决。别玩什么花拳绣腿。一上来就有什么招使什么招。我会睁着一只深思的眼睛，留神别让他的亲朋故旧下场助战。”
 普史密斯外表镇定，内里却远非如此坦然。当着一群可以指望遵守此类事务礼节的公允观众打一场寻常的架，是一回事。至于同比尔这桩实际的小纠纷，他相信迈克能办得妥帖。可人群肯做多久的纯粹看客，就难说了。人心向背，毫无疑义。比尔如今脱了外衣，正用嘶哑的嗓音勾画他打算上演的好戏——把迈克打倒、再踩进泥里，还只是他许诺给宽容观众的助兴节目里比较斯文的一项——他显然是众望所归的宠儿。
 普史密斯虽然不露声色，心里却着实捏着一把汗。
 迈克眼下要操心的事都在眼前，无暇为未来焦虑。他比普史密斯多占一大便宜：他已经怒不可遏。普史密斯能把局面通盘检视，掂量风险与可能；迈克眼里只有低着脑袋、耸着肩膀蹭过来的比尔。
-「揍他，比尔！」有人说。
+“揍他，比尔！”有人说。
 
 ===Original===
 “Pliy up, the Arsenal!” urged a voice on the outskirts of the crowd.
@@ -2508,8 +2560,9 @@ A chorus of encouragement from kind friends in front: “Step up, Bill!”
 And Bill stepped.
 
 ===Chinese===
-「加把劲，阿森纳！」人群外缘一个声音鼓劲。
-前排好心的朋友们齐声打气：「上啊，比尔！」
+
+“加把劲，阿森纳！”人群外缘一个声音鼓劲。
+前排好心的朋友们齐声打气：“上啊，比尔！”
 比尔上了。
 
 ## XVI Further Developments / 十六 事态进一步发展
@@ -2536,8 +2589,9 @@ The suddenness of the move gave them just the start they needed. Mike looked ove
 They reached the road in this order.
 
 ===Chinese===
+
 他一个箭步蹿到普史密斯身边。
-「此地不宜久留，」后者悲哀地说。「我看，三十六计。走。」
+“此地不宜久留，”后者悲哀地说。“我看，三十六计。走。”
 两人同时朝人群最薄的地方猛冲。围住迈克和比尔的圈子，因为比尔盟友的介入已然散了，他们奔去的那个方向只站着两个人。那两位显然已拿定主意，中立为上策，没有一点阻拦的意思。普史密斯和迈克从缺口里冲锋而过，直奔马路。
 这一招的突然，恰好给了他们所需的先手。迈克回头一望。人群一个不落，似乎全追上来了。比尔从酒馆老板身下被挖掘出土，领跑全场。稳稳落后一个身位的是一支三人小队，再往后，其余的人抱作一团。
 他们便以这个次序抵达了马路。
@@ -2562,11 +2616,12 @@ There is no more unfailing corrective to a scene of strife than the “What’s 
 “He ’it me,” said the long youth, dabbing at his face with a handkerchief and pointing an accusing finger at Psmith, who regarded him through his eyeglass with a look in which pity and censure were nicely blended.
 
 ===Chinese===
-另外两个一左一右，同时扑向普史密斯。扑的时候，左边那个被还纠缠在一起的迈克和比尔绊倒，普史密斯便腾出手来招呼另一个。那是个瘦长条的小伙子，显眼的特征是一只长鼻子和一件淡黄马甲。普史密斯左拳打在前者上，右拳打在后者上。长小伙子发出一声咕噜，撞上了比尔——比尔刚从迈克手里挣脱，踉跄着站起来。比尔在马路上同迈克会谈期间，眼睛上又领了第二拳，正自神志不清，把对方错认作敌人，抡拳便往他下巴一带招呼。刚把他打翻，一个威严的公家人嗓音发话了：「喂，这是怎么档子事？」
-天下对一场混战最灵验的矫正剂，莫过于伦敦警察的那句「这是怎么档子事」。比尔放弃了踩踏卧倒者的打算，后者坐起身，眨眨眼，不作声了。
-「这是怎么档子事？」警察又问。普史密斯把帽子扶正到应有的角度，负责起了说明工作。
-「一幕令人痛心的场面，警官，」他说。「一场肆无忌惮的斗殴，唉，这类事在我们伦敦街头实在太常见了。这两位，说不定原本是至交好友，为了一点小事——多半琐碎极了——闹翻了，于是如何？他们斗殴。他们——」
-「他打了我。」长小伙子说，一面用手帕按着脸，一面向普史密斯伸出一根控诉的手指。普史密斯隔着单片眼镜看他，那眼神里怜悯与责备调配得恰到好处。
+
+另外两个一左一右，同时扑向普史密斯。扑的时候，左边那个被还纠缠在一起的迈克和比尔绊倒，普史密斯便腾出手来招呼另一个。那是个瘦长条的小伙子，显眼的特征是一只长鼻子和一件淡黄马甲。普史密斯左拳打在前者上，右拳打在后者上。长小伙子发出一声咕噜，撞上了比尔——比尔刚从迈克手里挣脱，踉跄着站起来。比尔在马路上同迈克会谈期间，眼睛上又领了第二拳，正自神志不清，把对方错认作敌人，抡拳便往他下巴一带招呼。刚把他打翻，一个威严的公家人嗓音发话了：“喂，这是怎么档子事？”
+天下对一场混战最灵验的矫正剂，莫过于伦敦警察的那句“这是怎么档子事”。比尔放弃了踩踏卧倒者的打算，后者坐起身，眨眨眼，不作声了。
+“这是怎么档子事？”警察又问。普史密斯把帽子扶正到应有的角度，负责起了说明工作。
+“一幕令人痛心的场面，警官，”他说。“一场肆无忌惮的斗殴，唉，这类事在我们伦敦街头实在太常见了。这两位，说不定原本是至交好友，为了一点小事——多半琐碎极了——闹翻了，于是如何？他们斗殴。他们——”
+“他打了我。”长小伙子说，一面用手帕按着脸，一面向普史密斯伸出一根控诉的手指。普史密斯隔着单片眼镜看他，那眼神里怜悯与责备调配得恰到好处。
 
 ===Original===
 Bill, meanwhile, circling round restlessly, in the apparent hope of getting past the Law and having another encounter with Mike, expressed himself in a stream of language which drew stern reproof from the shocked constable.
@@ -2576,11 +2631,12 @@ The constable seemed to notice Psmith for the first time. He turned and stared a
 “And what might *you* have been up to?” he inquired coldly. “This man says you hit him.”
 
 ===Chinese===
+
 比尔呢，这边不得其门，只好绕着圈乱转，看那意思，指望绕过法律，同迈克再续前缘，嘴里滔滔不绝的一串话，惹得那位震惊的警察严厉训斥。
-「你呀，开溜，」蓝衣人总结道。「就这么着。你呀，开溜。」
-「我也是这个意见，」普史密斯好意地说。「警官的话，句句为你着想。这位先生有眼光，有见识，深知什么对你最好。他的忠告是金玉良言，理应遵从。」
+“你呀，开溜，”蓝衣人总结道。“就这么着。你呀，开溜。”
+“我也是这个意见，”普史密斯好意地说。“警官的话，句句为你着想。这位先生有眼光，有见识，深知什么对你最好。他的忠告是金玉良言，理应遵从。”
 警察似乎这才头一回注意到普史密斯。他转过身来，盯着他看。普史密斯的颂扬没有起软化作用。他的眼神满是狐疑。
-「那么『你』又干了些什么呢？」他冷冷地诘问。「这人说是你打的。」
+“那么‘你’又干了些什么呢？”他冷冷地诘问。“这人说是你打的。”
 
 ===Original===
 Psmith waved the matter aside.
@@ -2590,10 +2646,11 @@ The policeman stood silent, weighing matters in the balance. He produced a noteb
 He took two half-crowns from his pocket, and began to clink them meditatively together. A slight softening of the frigidity of the constable’s manner became noticeable. There was a milder beam in the eyes which gazed into Psmith’s.
 
 ===Chinese===
+
 普史密斯把这事挥到一边。
-「纯属自卫，」他说，「纯属自卫。有血性的人还有别的做法吗？轻轻一点，挫一挫来犯的锋芒而已。」
+“纯属自卫，”他说，“纯属自卫。有血性的人还有别的做法吗？轻轻一点，挫一挫来犯的锋芒而已。”
 警察默立着，心里权衡。他掏出一个笔记本，咬着铅笔头。然后他传电车的售票员作证。
-「聪明而可嘉的一步，」普史密斯赞许地说。「这条言辞朴讷、一身正气的汉子，会把他亲眼所见原原本本讲给我们听。讲完之后——因为据我揣想，这辆电车，虽说我于电车的习性所知寥寥，今天总还要开到什么地方去——我建议我们各奔东西，各自前进。」
+“聪明而可嘉的一步，”普史密斯赞许地说。“这条言辞朴讷、一身正气的汉子，会把他亲眼所见原原本本讲给我们听。讲完之后——因为据我揣想，这辆电车，虽说我于电车的习性所知寥寥，今天总还要开到什么地方去——我建议我们各奔东西，各自前进。”
 他从口袋里摸出两枚半克朗，若有所思地把它们碰得叮当响。警察态度的冷淡，出现了可察觉的些微软化。望着普史密斯的眼睛里，有了一道温和些的光。
 
 ===Original===
@@ -2603,10 +2660,11 @@ The conductor deposed that he had bin on the point of pushing on, seeing as how 
 “Thank you, sir.” There was a musical clinking. “Now then, all of you, you ’op it. You’re all bin poking your noses in ’ere long enough. Pop off. Get on with that tram, conductor.” Psmith and Mike settled themselves in a seat on the roof. When the conductor came along, Psmith gave him half a crown, and asked after his wife and the little ones at home. The conductor thanked goodness that he was a bachelor, punched the tickets, and retired.
 
 ===Chinese===
+
 售票员看在眼里，似乎也不全然无动于衷。
 售票员作证说，他本来正要开车来着，寻思着也耗得够久的了，就瞧见两位先生——戴单片眼镜的高个儿（普史密斯鞠了一躬）和另一位——顺着马路朝他这边撒腿飞奔，后头那帮小子撵得欢实。他又补充说，两位先生赶到电车跟前上了车，就叫那帮小子给围上了。再往后呢，他总结道，喏，就小打小闹了一场，事情就是这么档子事。
-「说得又清楚又漂亮，」普史密斯说。「事情就是这么档子事。杰克逊同志，我看我们可以清清白白地退出法庭了。我们赢了。——呃——警官，我们给您添了不少麻烦。可否——？」
-「多谢您了，先生。」响起一声悦耳的叮当。「好了，你们大伙儿，都开溜。你们在这儿的鼻子也伸得够久了。走吧。售票员，开车。」普史密斯和迈克在车顶上寻了个座。售票员过来时，普史密斯给了他半克朗，又问候了他家里的太太和小的们。售票员感谢老天自己是个光棍，在票上打了孔，退了下去。
+“说得又清楚又漂亮，”普史密斯说。“事情就是这么档子事。杰克逊同志，我看我们可以清清白白地退出法庭了。我们赢了。——呃——警官，我们给您添了不少麻烦。可否——？”
+“多谢您了，先生。”响起一声悦耳的叮当。“好了，你们大伙儿，都开溜。你们在这儿的鼻子也伸得够久了。走吧。售票员，开车。”普史密斯和迈克在车顶上寻了个座。售票员过来时，普史密斯给了他半克朗，又问候了他家里的太太和小的们。售票员感谢老天自己是个光棍，在票上打了孔，退了下去。
 
 ===Original===
 “Subject for a historical picture,” said Psmith. “Wounded leaving the field after the Battle of Clapham Common. How are your injuries, Comrade Jackson?”
@@ -2616,11 +2674,12 @@ The conductor deposed that he had bin on the point of pushing on, seeing as how 
 “He thinks of everything,” said Psmith, admiringly. “You have touched the spot with an unerring finger. Let us descend. I observe in the distance a cab. That looks to me more the sort of thing we want. Let us go and parley with the driver.”
 
 ===Chinese===
-「历史画的题材，」普史密斯说。「克拉珀姆公地之战后，伤兵撤离战场。你的伤势如何，杰克逊同志？」
-「我的背疼得冒火，」迈克说。「耳朵也叫那家伙打的这一下，疼得很。你怎么样？」
-「肉体上，」普史密斯说，「没事。精神上，事大了。你意识到没有，杰克逊同志，发生了什么事情？我在乘电车。我，普史密斯，花一便士买了一张电车票。这话要是传到各家俱乐部里去！我告诉你，杰克逊同志，我的生涯中从来不曾发生过这样的危机。」
-「你随时可以下去，你知道。」迈克说。
-「他什么都想得到，」普史密斯叹服地说。「你一指头正按在痛处。我们下去吧。我望见远处有一辆马车。那个在我看来，才更像我们要的东西。走，去同车夫谈谈。」
+
+“历史画的题材，”普史密斯说。“克拉珀姆公地之战后，伤兵撤离战场。你的伤势如何，杰克逊同志？”
+“我的背疼得冒火，”迈克说。“耳朵也叫那家伙打的这一下，疼得很。你怎么样？”
+“肉体上，”普史密斯说，“没事。精神上，事大了。你意识到没有，杰克逊同志，发生了什么事情？我在乘电车。我，普史密斯，花一便士买了一张电车票。这话要是传到各家俱乐部里去！我告诉你，杰克逊同志，我的生涯中从来不曾发生过这样的危机。”
+“你随时可以下去，你知道。”迈克说。
+“他什么都想得到，”普史密斯叹服地说。“你一指头正按在痛处。我们下去吧。我望见远处有一辆马车。那个在我看来，才更像我们要的东西。走，去同车夫谈谈。”
 
 ## XVII Sunday Supper / 十七 星期日夜宵
 
@@ -2632,11 +2691,12 @@ Mike looked up.
 “What! You don’t mean to say you’re going to sweat out to Clapham again?”
 
 ===Chinese===
-马车把他们送回公寓，车费可观。普史密斯请迈克沏茶，这道工序，他本人只纯粹以旁观者的身份感兴趣。关于沏茶，他有一套见解，喜欢从扶手椅或沙发上发表，但也止步于此。迈克肩上挨的那一下还在隐隐地突突作痛，浑身也多处酸疼，他支起「埃特纳」茶炉，取来牛奶，最后端出了成品。
+
+马车把他们送回公寓，车费可观。普史密斯请迈克沏茶，这道工序，他本人只纯粹以旁观者的身份感兴趣。关于沏茶，他有一套见解，喜欢从扶手椅或沙发上发表，但也止步于此。迈克肩上挨的那一下还在隐隐地突突作痛，浑身也多处酸疼，他支起“埃特纳”茶炉，取来牛奶，最后端出了成品。
 普史密斯若有所思地啜了一口。
-「多么惬意，」他说，「争斗之后得此安歇。倘若今天下午我们的神经不曾被搅动过，这杯清茶也就品不出味道来了。现在我们可以安然闲坐，像厮杀之后的武士，静候出发再赴沃勒同志府上的时辰。」
+“多么惬意，”他说，“争斗之后得此安歇。倘若今天下午我们的神经不曾被搅动过，这杯清茶也就品不出味道来了。现在我们可以安然闲坐，像厮杀之后的武士，静候出发再赴沃勒同志府上的时辰。”
 迈克抬起头。
-「什么！你不会是说，你还要再苦哈哈地跑到克拉珀姆去吧？」
+“什么！你不会是说，你还要再苦哈哈地跑到克拉珀姆去吧？”
 
 ===Original===
 “Undoubtedly. Comrade Waller is expecting us to supper.”
@@ -2645,10 +2705,11 @@ Mike looked up.
 “Not much,” grinned Mike. “They were too busy with us. All right, I’ll come if you really want me to, but it’s awful rot.”
 
 ===Chinese===
-「毫无疑问。沃勒同志正等我们吃夜宵呢。」
-「纯粹的胡扯！咱们可不能又颠回去。」
-「位高则任重（noblesse oblige）。沃勒家上下已传遍了呼声：『杰克逊和普史密斯要来吃夜宵。』事到如今，我们不能叫他们失望。肥牛奶冻已经宰好，午间的牛肉所余者也已把桌子压得吱呀作响。我们非去不可；再说，你不想看看那位可怜的人怎么样了吗？多半我们能赶上他咽最后一口气。我料想他已被那群狂热的暴民私刑处死了。」
-「才不会呢，」迈克咧嘴一笑。「他们光顾着对付咱们了。行，你要真要我陪，我就去，可这纯属胡闹。」
+
+“毫无疑问。沃勒同志正等我们吃夜宵呢。”
+“纯粹的胡扯！咱们可不能又颠回去。”
+“位高则任重（noblesse oblige）。沃勒家上下已传遍了呼声：‘杰克逊和普史密斯要来吃夜宵。’事到如今，我们不能叫他们失望。肥牛奶冻已经宰好，午间的牛肉所余者也已把桌子压得吱呀作响。我们非去不可；再说，你不想看看那位可怜的人怎么样了吗？多半我们能赶上他咽最后一口气。我料想他已被那群狂热的暴民私刑处死了。”
+“才不会呢，”迈克咧嘴一笑。“他们光顾着对付咱们了。行，你要真要我陪，我就去，可这纯属胡闹。”
 
 ===Original===
 One of the many things Mike could never understand in Psmith was his fondness for getting into atmospheres that were not his own. He would go out of his way to do this. Mike, like most boys of his age, was never really happy and at his ease except in the presence of those of his own years and class. Psmith, on the contrary, seemed to be bored by them, and infinitely preferred talking to somebody who lived in quite another world. Mike was not a snob. He simply had not the ability to be at his ease with people in another class from his own. He did not know what to talk to them about, unless they were cricket professionals. With them he was never at a loss.
@@ -2656,11 +2717,10 @@ But Psmith was different. He could get on with anyone. He seemed to have the gif
 As regarded Mr. Waller, Mike liked him personally, and was prepared, as we have seen, to undertake considerable risks in his defence; but he loathed with all his heart and soul the idea of supper at his house. He knew that he would have nothing to say. Whereas Psmith gave him the impression of looking forward to the thing as a treat.
 
 ===Chinese===
+
 普史密斯身上，迈克永远不能理解的诸多事情之一，便是他偏爱钻进不属于他自己的氛围里去。为此他可以专门绕路。迈克同他这年纪的大多数少年一样，只有同龄同层的伙伴在场，才真正自在快活。普史密斯却相反，同他们在一起似乎腻烦，同某个活在全然另一重世界里的人攀谈，反倒无限惬意。迈克不是势利眼。他只是不具备同另一个阶层的人相处自如的本领。他不知道同他们聊什么——板球职业球员除外。同职业球员，他从来不愁没话。
 普史密斯却不同。他跟谁都处得来。他似乎有天生的本领，能钻进人家的脑子里，从人家的角度看事情。
 至于沃勒先生，迈克个人是喜欢他的，而且如前所见，肯为保护他冒相当的风险；但去他家吃夜宵这个主意，他打心底里厌恶。他知道到时他将无话可说。普史密斯给他的印象，却是把这事当作一桩美事期待着。
-
----
 
 ===Original===
 The house where Mr. Waller lived was one of a row of semidetached villas on the north side of the Common. The door was opened to them by their host himself. So far from looking battered and emitting last breaths, he appeared particularly spruce. He had just returned from Church, and was still wearing his gloves and tall hat. He squeaked with surprise when he saw who were standing on the mat.
@@ -2670,11 +2730,12 @@ The house where Mr. Waller lived was one of a row of semidetached villas on the
 “Comrade Jackson, I imagine, having heard a great deal about all men being equal, was anxious to test the theory, and see whether Comrade Bill was as good a man as he was. The experiment was broken off prematurely, but I personally should be inclined to say that Comrade Jackson had a shade the better of the exchanges.”
 
 ===Chinese===
+
 沃勒先生住的房子，是公地北侧一排半独立小别墅中的一幢。亲自来开门的正是主人本人。他非但没有被殴打得奄奄一息、只剩最后一口气的样子，反而显得格外整洁。他刚从教堂回来，还戴着手套和高顶礼帽。看清门口地垫上站的是谁时，他惊讶得尖叫了一声。
-「哎呀，哎呀，哎呀，」他说。「来了！我正纳闷你们出了什么事。我还怕你们受了重伤呢。还怕那帮暴徒伤了你们。我最后一次见到你们时，你们正被——」
-「被人追撵，」普史密斯带着庄严的忧郁接口道。「不要试图用动听的字词包装事实。我们正被人追撵。我们撒腿飞奔，暴怒的暴民紧咬脚跟。对一位什罗普郡的普史密斯而言，这是个不光彩的位置，不过话说回来，拿破仑当年也如出一辙。」
-「可到底出了什么事？我看不见。我只知道，人们忽然好像都不听我讲了，全围到你和杰克逊身边去。再然后，我就看见杰克逊在同一个小伙子打架。」
-「我猜想，杰克逊同志听多了人人生而平等的高论，急于检验这一学说，看看比尔同志是不是同他一样顶用。实验不幸中途流产，不过就我个人之见，几个回合的往来，杰克逊同志略占上风。」
+“哎呀，哎呀，哎呀，”他说。“来了！我正纳闷你们出了什么事。我还怕你们受了重伤呢。还怕那帮暴徒伤了你们。我最后一次见到你们时，你们正被——”
+“被人追撵，”普史密斯带着庄严的忧郁接口道。“不要试图用动听的字词包装事实。我们正被人追撵。我们撒腿飞奔，暴怒的暴民紧咬脚跟。对一位什罗普郡的普史密斯而言，这是个不光彩的位置，不过话说回来，拿破仑当年也如出一辙。”
+“可到底出了什么事？我看不见。我只知道，人们忽然好像都不听我讲了，全围到你和杰克逊身边去。再然后，我就看见杰克逊在同一个小伙子打架。”
+“我猜想，杰克逊同志听多了人人生而平等的高论，急于检验这一学说，看看比尔同志是不是同他一样顶用。实验不幸中途流产，不过就我个人之见，几个回合的往来，杰克逊同志略占上风。”
 
 ===Original===
 Mr. Waller looked with interest at Mike, who shuffled and felt awkward. He was hoping that Psmith would say nothing about the reason of his engaging Bill in combat. He had an uneasy feeling that Mr. Waller’s gratitude would be effusive and overpowering, and he did not wish to pose as the brave young hero. There are moments when one does not feel equal to the role.
@@ -2708,11 +2769,12 @@ Edward was one of those well-informed small boys. He opened on Mike with the fir
 “Yes. Do you know the capital of Madagascar?”
 
 ===Chinese===
-「你知道马赛的主要出口货吗？」他问道。
-「什么？」迈克冷冷地说。
-「你知道马赛的主要出口货吗？我知道。」
-「哦？」迈克说。
-「是的。你知道马达加斯加的首都吗？」
+
+“你知道马赛的主要出口货吗？”他问道。
+“什么？”迈克冷冷地说。
+“你知道马赛的主要出口货吗？我知道。”
+“哦？”迈克说。
+“是的。你知道马达加斯加的首都吗？”
 
 ===Original===
 Mike, as crimson as the beef he was attacking, said he did not.
@@ -2722,11 +2784,12 @@ Mike, as crimson as the beef he was attacking, said he did not.
 “You mustn’t worry Mr. Jackson, Teddy,” said Mr. Waller, with a touch of pride in his voice, as who should say “There are not many boys of his age, I can tell you, who *could* worry you with questions like that.”
 
 ===Chinese===
+
 迈克红得同他正切的牛肉一样，说不知道。
-「我知道。」
-「哦？」迈克说。
-「第一位国王是——」
-「你可别搅扰杰克逊先生，泰迪，」沃勒先生说，语声中带着一点得意，仿佛在说：我可以告诉你，像他这年纪的孩子，能拿这种问题搅扰你的可不多。
+“我知道。”
+“哦？”迈克说。
+“第一位国王是——”
+“你可别搅扰杰克逊先生，泰迪，”沃勒先生说，语声中带着一点得意，仿佛在说：我可以告诉你，像他这年纪的孩子，能拿这种问题搅扰你的可不多。
 
 ===Original===
 “No, no, he likes it,” said Psmith, unnecessarily. “He likes it. I always hold that much may be learned by casual chitchat across the dinner table. I owe much of my own grasp of﻿—”
@@ -2736,9 +2799,10 @@ Mike helped himself to beetroot in moody silence.
 His mouth was full when Comrade Prebble asked him a question. Comrade Prebble, as has been pointed out in an earlier part of the narrative, was a good chap, but had no roof to his mouth.
 
 ===Chinese===
-「不，不，他喜欢，」普史密斯多此一举地说。「他喜欢。我一向主张，餐桌上随意的闲谈大有可学。我自己对——的掌握，多半得益于此。」
-「我赌『你』就不知道马达加斯加的首都，」迈克粗鲁地插嘴。
-「我知道，」爱德华说。「以色列列王的世系我也能给你背出来？」他转向迈克又补了一句。他对普史密斯的知识深浅似乎毫无好奇。迈克的反倒令他着迷。
+
+“不，不，他喜欢，”普史密斯多此一举地说。“他喜欢。我一向主张，餐桌上随意的闲谈大有可学。我自己对——的掌握，多半得益于此。”
+“我赌‘你’就不知道马达加斯加的首都，”迈克粗鲁地插嘴。
+“我知道，”爱德华说。“以色列列王的世系我也能给你背出来？”他转向迈克又补了一句。他对普史密斯的知识深浅似乎毫无好奇。迈克的反倒令他着迷。
 迈克阴郁地沉默着，给自己夹了块甜菜根。
 他嘴里塞得正满，普雷布尔同志问了他一个问题。普雷布尔同志，如前文所指出，是个好人，只是嘴里没有上颚。
 
@@ -2750,10 +2814,11 @@ Mike felt he must venture on some answer.
 Comrade Prebble seemed slightly taken aback. There was an awkward pause. Then Mr. Waller, for whom his fellow Socialist’s methods of conversation held no mysteries, interpreted.
 
 ===Chinese===
-「您说什么？」迈克说。
+
+“您说什么？”迈克说。
 普雷布尔同志又把他的话重复了一遍。迈克无助地望向普史密斯，普史密斯却只顾看着自己的盘子。
 迈克觉得总得斗胆作个回答。
-「不。」他斩钉截铁地说。
+“不。”他斩钉截铁地说。
 普雷布尔同志似乎微吃一惊。一阵难堪的沉默。随后，沃勒先生——这位同志的谈话方式在他听来毫无奥秘——充当了翻译。
 
 ===Original===
@@ -2764,8 +2829,9 @@ His host was all courtesy and consideration. He passed the matter off genially. 
 At the other end of the table it became gradually apparent that things were not going on altogether as they should have done. There was a sort of bleakness in the atmosphere. Young Mr. Richards was looking like a stuffed fish, and the face of Mr. Waller’s niece was cold and set.
 
 ===Chinese===
-「芥末吗，普雷布尔？是，是。劳驾把芥末递给普雷布尔，杰克逊先生？」
-「哦，抱歉，」迈克慌忙说，一伸手，把水壶打翻，扣进了敞开的果酱馅饼里。
+
+“芥末吗，普雷布尔？是，是。劳驾把芥末递给普雷布尔，杰克逊先生？”
+“哦，抱歉，”迈克慌忙说，一伸手，把水壶打翻，扣进了敞开的果酱馅饼里。
 他跳起来结结巴巴道歉时，眼前升起一片黑雾，黑雾之外传来小爱德华·沃勒不动声色的声音，提醒他芥末最早是科尔特斯引入秘鲁的。
 主人满口客气周到。他宽厚地把事情岔了过去。可是，在一位交往不深的人家里，把一壶水扣进敞开的果酱馅饼之后，人生再不会同从前完全一样了。迈克的神经垮了。他继续吃着，但他已是个垮了的人。
 桌子的另一头，渐渐显出事情进行得并不全然照它们应有的方向。席间有一种荒凉的气氛。年轻的理查兹先生绷着一张脸，活像一条标本鱼，沃勒先生侄女的脸冷淡而僵硬。
@@ -2778,11 +2844,12 @@ At the other end of the table it became gradually apparent that things were not 
 “Come, come,” said Mr. Waller disturbed. “What’s all this? What’s all this?”
 
 ===Chinese===
-「嗳，来来，艾达，」沃勒先生快活地说，「怎么啦？东西都没吃。乔治跟你说什么啦？」他打趣地补了一句。
-「谢谢您，罗伯特伯伯，」艾达一字一板地答道，「没什么。理查兹先生无论对我说什么，都不能使我难过。」
-「理查兹先生！」沃勒先生愕然重复。他哪里知道，从教堂回来的这一路上，世界已经翻了个个儿：乔治变成了理查兹先生，一切都完了。
-「我向你保证，艾达——」那位倒霉的小伙子开口道。艾达朝他转过一边冷冰冰的肩膀。
-「来，来，」沃勒先生不安地说。「这是怎么档子事？这是怎么档子事？」
+
+“嗳，来来，艾达，”沃勒先生快活地说，“怎么啦？东西都没吃。乔治跟你说什么啦？”他打趣地补了一句。
+“谢谢您，罗伯特伯伯，”艾达一字一板地答道，“没什么。理查兹先生无论对我说什么，都不能使我难过。”
+“理查兹先生！”沃勒先生愕然重复。他哪里知道，从教堂回来的这一路上，世界已经翻了个个儿：乔治变成了理查兹先生，一切都完了。
+“我向你保证，艾达——”那位倒霉的小伙子开口道。艾达朝他转过一边冷冰冰的肩膀。
+“来，来，”沃勒先生不安地说。“这是怎么档子事？这是怎么档子事？”
 
 ===Original===
 His niece burst into tears and left the room.
@@ -2792,11 +2859,12 @@ If there is anything more embarrassing to a guest than a family row, we have yet
 “In Australia﻿—” began Master Edward Waller.
 
 ===Chinese===
+
 他的侄女夺门而出，哭着跑了。
 天下若还有比家庭内讧更叫客人难堪的事，我们尚待听闻。迈克红到耳朵的极外缘，全神贯注于自己的盘子。普雷布尔同志发表了许多意见，倘若能听懂，多半很有启发性。沃勒先生惊讶地望着理查兹先生。理查兹先生红着脸却倔着劲，松了松领口，一言不发。普史密斯俯身向前，请教小爱德华·沃勒对《酒类营业法案》的高见。
-「我们碰巧讲了两句，」理查兹先生终于说，「在从教堂回来的路上，讲的是妇女选举权。」
-「那致命的话题！」普史密斯低声道。
-「在澳大利亚——」小爱德华·沃勒开口。
+“我们碰巧讲了两句，”理查兹先生终于说，“在从教堂回来的路上，讲的是妇女选举权。”
+“那致命的话题！”普史密斯低声道。
+“在澳大利亚——”小爱德华·沃勒开口。
 
 ===Original===
 “I was rayther﻿—well, rayther facetious about it,” continued Mr. Richards.
@@ -2806,11 +2874,12 @@ Psmith clicked his tongue sympathetically.
 “In Australia﻿—” said Edward.
 
 ===Chinese===
-「我当时有点儿——嗯，有点儿拿它插科打诨，」理查兹先生继续说。
+
+“我当时有点儿——嗯，有点儿拿它插科打诨，”理查兹先生继续说。
 普史密斯同情地啧了一下舌头。
-「在澳大利亚——」爱德华说。
-「我一路说笑个没完，又是打趣又是逗乐，她忽然就朝我发作了。我哪知道她在这场运动里是全身心的呢？你可从没告诉过我，」他冲着主人，控诉般地补了一句。
-「在澳大利亚——」爱德华说。
+“在澳大利亚——”爱德华说。
+“我一路说笑个没完，又是打趣又是逗乐，她忽然就朝我发作了。我哪知道她在这场运动里是全身心的呢？你可从没告诉过我，”他冲着主人，控诉般地补了一句。
+“在澳大利亚——”爱德华说。
 
 ===Original===
 “I’ll go and try and get her round. How was I to know?”
@@ -2821,12 +2890,13 @@ Mr. Richards thrust back his chair and bounded from the room.
 Mike made no answer. His eyes were fixed on his plate. A bead of perspiration began to roll down his forehead. If his feelings could have been ascertained at that moment, they would have been summed up in the words, “Death, where is thy sting?”
 
 ===Chinese===
-「我去试试把她劝回来。我哪知道啊？」
+
+“我去试试把她劝回来。我哪知道啊？”
 理查兹先生猛地推开椅子，蹿出了房间。
-「依俺的瞧法，伊呀油勒——」普雷布尔同志以法官般的口吻开了口，却被人打断。
-「多么令人不安！」沃勒先生说。「发生这样的事，我真难过。艾达是个多么容易动气、多么敏感的姑娘。她——」
-「在澳大利亚，」爱德华语调平平地说，「妇女已经有选举权了。『你』知道吗？」他对迈克说。
-迈克没有作答。他两眼盯着盘子。一滴汗开始顺着额头往下滚。倘若此刻能测知他的心情，可以归结为一句话：「死亡啊，你的毒钩在哪里？」
+“依俺的瞧法，伊呀油勒——”普雷布尔同志以法官般的口吻开了口，却被人打断。
+“多么令人不安！”沃勒先生说。“发生这样的事，我真难过。艾达是个多么容易动气、多么敏感的姑娘。她——”
+“在澳大利亚，”爱德华语调平平地说，“妇女已经有选举权了。‘你’知道吗？”他对迈克说。
+迈克没有作答。他两眼盯着盘子。一滴汗开始顺着额头往下滚。倘若此刻能测知他的心情，可以归结为一句话：“死亡啊，你的毒钩在哪里？”
 
 ## XVIII Psmith Makes a Discovery / 十八 普史密斯有一项发现
 
@@ -2838,11 +2908,12 @@ The prospect did not dazzle Mike, but any change, he thought, must be for the be
 “A remarkably intelligent boy,” said Psmith. “You must let him come to tea at our flat one day. I may not be in myself﻿—I have many duties which keep me away﻿—but Comrade Jackson is sure to be there, and will be delighted to chat with him.”
 
 ===Chinese===
-「女人，」普史密斯说，给自己舀了一勺屈莱弗甜食，带着一副踏进本行专题的架势，「我们必须记住，就像——就像——呃，这个，事实上，就是这么回事。轻轻带过这个结论，让我们暂且转到财产权上来，在这个题目上，普雷布尔同志和你今天下午发表过那么多有趣的议论。也许您」——他朝普雷布尔同志那边一躬——「肯不吝重述一遍，为杰克逊同志指点迷津——他是这项事业里的新秀，但一片热忱——重述您那篇非常明白晓畅的——」
+
+“女人，”普史密斯说，给自己舀了一勺屈莱弗甜食，带着一副踏进本行专题的架势，“我们必须记住，就像——就像——呃，这个，事实上，就是这么回事。轻轻带过这个结论，让我们暂且转到财产权上来，在这个题目上，普雷布尔同志和你今天下午发表过那么多有趣的议论。也许您”——他朝普雷布尔同志那边一躬——“肯不吝重述一遍，为杰克逊同志指点迷津——他是这项事业里的新秀，但一片热忱——重述您那篇非常明白晓畅的——”
 普雷布尔同志满面生辉，登台开讲。迈克开始意识到，直到今晚，他才算知道了什么叫无聊。他一生中也有过些不如别的时刻有趣的时刻，但论起煎熬，没有一样及得上这个。普雷布尔同志的演讲滔滔流泻，如水过堰坝。时不时能辨认出一两个词，可惜稀罕得几乎不算数。有时沃勒先生插上一句，但不常有。他似乎认为普雷布尔同志才是主脑，在他的见解上再添什么，就近乎给百合花敷粉、给纯金镀金了。迈克自己一言不发。普史密斯和爱德华同样沉默。前者像入了定似的坐在那里想自己的心事；爱德华则在餐具柜上勘探，找到了一座富饶的饼干矿，忙着没工夫讲话。
 约莫二十分钟后——其间迈克的不适已转为一种木然的听天由命——沃勒先生提议挪去客厅，说是艾达会在那里弹几首圣歌。
 这前景并没有叫迈克眼花，但转念一想，怎么变总归只会变好。他盯着那片牛奶冻的残骸望得太久，已经被它催了眠。而且，挪窝还有一个绝妙的结果：把塌鼻子的爱德华消灭了——他被打发上床睡觉去了。他临别的赠言是个问句，向迈克提出的，关于弦以及弦上的正方形。
-「一个聪明绝顶的孩子，」普史密斯说。「哪天务必让他来我们公寓喝茶。我也许不在——我职务繁多，常常外出——但杰克逊同志准在，而且乐意同他聊天。」
+“一个聪明绝顶的孩子，”普史密斯说。“哪天务必让他来我们公寓喝茶。我也许不在——我职务繁多，常常外出——但杰克逊同志准在，而且乐意同他聊天。”
 
 ===Original===
 On the way upstairs Mike tried to get Psmith to himself for a moment to suggest the advisability of an early departure; but Psmith was in close conversation with his host. Mike was left to Comrade Prebble, who, apparently, had only touched the fringe of his subject in his lecture in the dining room.
@@ -2852,11 +2923,12 @@ Hours seemed to pass, and then at last he heard Psmith’s voice saying goodbye 
 He sprang to his feet. Comrade Prebble was in the middle of a sentence, but this was no time for polished courtesy. He felt that he must get away, and at once. “I fear,” Psmith was saying, “that we must tear ourselves away. We have greatly enjoyed our evening. You must look us up at our flat one day, and bring Comrade Prebble. If I am not in, Comrade Jackson is certain to be, and he will be more than delighted to hear Comrade Prebble speak further on the subject of which he is such a master.” Comrade Prebble was understood to say that he would certainly come. Mr. Waller beamed. Mr. Richards, still steeped in gloom, shook hands in silence.
 
 ===Chinese===
+
 上楼的路上，迈克想把普史密斯拉到一边，建议早些告辞为宜；普史密斯却同主人谈得正密。迈克被留给普雷布尔同志，而后者在饭厅的那场讲座，看样子不过碰了碰他题目的边儿。
 沃勒先生预言客厅里有圣歌，未免太乐观（或者太悲观）了。他们到时，艾达踪影全无。看来她径自睡觉去了。年轻的理查兹先生坐在沙发上，郁郁地翻着一本相册，里面是小爱德华·沃勒的玉照，可惜程度按几何级数步步升级——这儿一张穿连衣裙的，看着像教堂檐口的怪兽；那儿一张穿水手服的，看着人不像人。检阅这些显然叫理查兹先生的阴郁步步加深，他偏又倔头倔脑地翻个不停。
-普雷布尔同志把不情愿的迈克逼进一个角落，像老水手一样，用炯炯的目光把他钉住。普史密斯和沃勒先生在对面的角落里，头凑着头看什么东西。迈克彻底断绝了普史密斯来搭救的一切指望，只好拿「这事总有个完」的念头给自己打气。
+普雷布尔同志把不情愿的迈克逼进一个角落，像老水手一样，用炯炯的目光把他钉住。普史密斯和沃勒先生在对面的角落里，头凑着头看什么东西。迈克彻底断绝了普史密斯来搭救的一切指望，只好拿“这事总有个完”的念头给自己打气。
 仿佛过了几个钟头，他终于听见普史密斯向主人告辞的声音。
-他一跃而起。普雷布尔同志的话正说到半句，可这时顾不上斯文的礼数了。他觉得必须走，立刻就走。「我怕，」普史密斯正说着，「我们必须忍痛告辞了。今晚我们过得非常愉快。哪天务必到我们公寓来找我们，把普雷布尔同志也带来。我若不在，杰克逊同志一定在，而且他巴不得听普雷布尔同志就他最拿手的题目再发宏论。」大家从普雷布尔同志的话里听出，他一定来。沃勒先生满面春风。理查兹先生依旧一脑袋阴郁，默默握手。
+他一跃而起。普雷布尔同志的话正说到半句，可这时顾不上斯文的礼数了。他觉得必须走，立刻就走。“我怕，”普史密斯正说着，“我们必须忍痛告辞了。今晚我们过得非常愉快。哪天务必到我们公寓来找我们，把普雷布尔同志也带来。我若不在，杰克逊同志一定在，而且他巴不得听普雷布尔同志就他最拿手的题目再发宏论。”大家从普雷布尔同志的话里听出，他一定来。沃勒先生满面春风。理查兹先生依旧一脑袋阴郁，默默握手。
 
 ===Original===
 Out in the road, with the front door shut behind them, Mike spoke his mind.
@@ -2866,11 +2938,12 @@ Mike laughed. One of those short, hollow, bitter laughs.
 “I am at a loss, Comrade Jackson,” said Psmith, “to understand your attitude. You fed sumptuously. You had fun with the crockery﻿—that knockabout act of yours with the water jug was alone worth the money﻿—and you had the advantage of listening to the views of a master of his subject. What more do you want?”
 
 ===Chinese===
+
 到了街上，身后的前门一关，迈克便把心里话说了出来。
-「我说，史密斯，」他斩钉截铁地说，「当你这个机要秘书兼顾问，要是还得让我卷进这种事，那你的辞呈尽管收下。」
-「那场盛宴不合你的口味？」普史密斯同情地问。
+“我说，史密斯，”他斩钉截铁地说，“当你这个机要秘书兼顾问，要是还得让我卷进这种事，那你的辞呈尽管收下。”
+“那场盛宴不合你的口味？”普史密斯同情地问。
 迈克笑了。那种短短的、空洞的、苦涩的笑。
-「我实在不解，杰克逊同志，」普史密斯说，「你的态度。你大快朵颐了。你同瓷器尽兴了一番——你那套水壶的滑稽戏，单这一项就值回票价——你还有幸聆听了一位本行大师的见解。你还要怎样？」
+“我实在不解，杰克逊同志，”普史密斯说，“你的态度。你大快朵颐了。你同瓷器尽兴了一番——你那套水壶的滑稽戏，单这一项就值回票价——你还有幸聆听了一位本行大师的见解。你还要怎样？”
 
 ===Original===
 “What on earth did you land me with that man Prebble for?”
@@ -2879,10 +2952,11 @@ Mike laughed. One of those short, hollow, bitter laughs.
 “I was too absorbed with Comrade Waller. We were talking of things of vital moment. However, the night is yet young. We will take this cab, wend our way to the West, seek a café, and cheer ourselves with light refreshments.”
 
 ===Chinese===
-「你到底为什么要把那个叫普雷布尔的塞给我？」
-「塞给你！嗐，是你自己巴结他的交情。我几乎是硬把你从他跟前拖开的。我起身告辞的时候，你正听得两眼发直呢。我从没见过那样一幅全神贯注的图画。你总不至于要对我说，杰克逊同志，你的外表欺骗了我，你其实并不感兴趣？唉，唉。我们看自己的同胞，真是看不准啊。」
-「我想你原可以过来帮我搭把手对付普雷布尔的。这就有点说不过去了。」
-「我同沃勒同志谈得太入神了。我们谈的都是性命攸关的大事。不过，夜还年轻。我们叫这辆车，一路向西，找家咖啡馆，用些清淡的点心给自己提提神。」
+
+“你到底为什么要把那个叫普雷布尔的塞给我？”
+“塞给你！嗐，是你自己巴结他的交情。我几乎是硬把你从他跟前拖开的。我起身告辞的时候，你正听得两眼发直呢。我从没见过那样一幅全神贯注的图画。你总不至于要对我说，杰克逊同志，你的外表欺骗了我，你其实并不感兴趣？唉，唉。我们看自己的同胞，真是看不准啊。”
+“我想你原可以过来帮我搭把手对付普雷布尔的。这就有点说不过去了。”
+“我同沃勒同志谈得太入神了。我们谈的都是性命攸关的大事。不过，夜还年轻。我们叫这辆车，一路向西，找家咖啡馆，用些清淡的点心给自己提提神。”
 
 ===Original===
 Arrived at a café whose window appeared to be a sort of museum of every kind of German sausage, they took possession of a vacant table and ordered coffee. Mike soon found himself soothed by his bright surroundings, and gradually his impressions of blancmange, Edward, and Comrade Prebble faded from his mind. Psmith, meanwhile, was preserving an unusual silence, being deep in a large square book of the sort in which Press cuttings are pasted. As Psmith scanned its contents a curious smile lit up his face. His reflections seemed to be of an agreeable nature.
@@ -2892,11 +2966,12 @@ Arrived at a café whose window appeared to be a sort of museum of every kind of
 “It is the record of the meetings of the Tulse Hill Parliament,” said Psmith impressively. “A faithful record of all they said, all the votes of confidence they passed in the Government, and also all the nasty knocks they gave it from time to time.”
 
 ===Chinese===
+
 到了一家橱窗活像德国香肠博览馆的咖啡馆，他们占下一张空桌，点了咖啡。迈克很快发现自己被明亮的环境抚慰了，牛奶冻、爱德华和普雷布尔同志的印象渐渐从脑海里淡去。普史密斯那边，却一反常态地沉默着，埋头在一本大而方的书里，就是专门粘贴剪报的那种。普史密斯翻检书页时，一丝古怪的微笑照亮了他的脸。他的沉思似乎相当惬意。
-「喂，」迈克说，「你弄到什么了？哪儿来的？」
-「沃勒同志好意借给我的。夜宵后他拿给我看的，他知道我对这项事业爱得多么热忱。方才你若不是那样全神贯注于普雷布尔同志的谈话，我本想请你过来同我们一起看。不过，机会现在来了。」
-「可这是什么呀？」迈克问。
-「这是塔尔斯希尔议会的会议录，」普史密斯郑重地说。「忠实地记录了他们说过的所有话、他们对政府通过的所有信任案，以及他们不时给政府的所有难听的敲打。」
+“喂，”迈克说，“你弄到什么了？哪儿来的？”
+“沃勒同志好意借给我的。夜宵后他拿给我看的，他知道我对这项事业爱得多么热忱。方才你若不是那样全神贯注于普雷布尔同志的谈话，我本想请你过来同我们一起看。不过，机会现在来了。”
+“可这是什么呀？”迈克问。
+“这是塔尔斯希尔议会的会议录，”普史密斯郑重地说。“忠实地记录了他们说过的所有话、他们对政府通过的所有信任案，以及他们不时给政府的所有难听的敲打。”
 
 ===Original===
 “What on earth’s the Tulse Hill Parliament?”
@@ -2906,11 +2981,12 @@ Psmith handed him the volume, and, leaning back, sipped his coffee, and watched 
 “Aha!” said Psmith.
 
 ===Chinese===
-「塔尔斯希尔议会到底是个什么玩意儿？」
-「可惜，」普史密斯用一种庄重哀伤的嗓音说，「它已经不在了。生前它何其美好，如今它唱罢了《汤姆·鲍林》。它升天了。我们现在打交道的，杰克逊同志，不是活生生、鲜明鲜亮的现在，而是遥远而生锈的过去。然而，从某种意义上说，这里头又掺杂着一点活生生、鲜明鲜亮的现在。」
-「我不知道你到底在说些什么，」迈克说。「反正给我看看。」
+
+“塔尔斯希尔议会到底是个什么玩意儿？”
+“可惜，”普史密斯用一种庄重哀伤的嗓音说，“它已经不在了。生前它何其美好，如今它唱罢了《汤姆·鲍林》。它升天了。我们现在打交道的，杰克逊同志，不是活生生、鲜明鲜亮的现在，而是遥远而生锈的过去。然而，从某种意义上说，这里头又掺杂着一点活生生、鲜明鲜亮的现在。”
+“我不知道你到底在说些什么，”迈克说。“反正给我看看。”
 普史密斯把那卷书递给他，自己靠回椅背，啜着咖啡，看他。起初迈克的脸又烦又空，忽然，一股兴致浮了上来。
-「啊哈！」普史密斯说。
+“啊哈！”普史密斯说。
 
 ===Original===
 “Who’s Bickersdyke? Anything to do with our Bickersdyke?”
@@ -2919,10 +2995,11 @@ Mike turned the pages, reading a line or two on each.
 “Hullo!” he said, chuckling. “He lets himself go a bit, doesn’t he!”
 
 ===Chinese===
-「这个比克斯代克是谁？同咱们那位比克斯代克有什么相干吗？」
-「正是咱们那位和蔼的朋友本人，再无别人。」
+
+“这个比克斯代克是谁？同咱们那位比克斯代克有什么相干吗？”
+“正是咱们那位和蔼的朋友本人，再无别人。”
 迈克一页页翻过去，每页读上一两行。
-「喂！」他咯咯笑道。「他还真放得开，是不是！」
+“喂！”他咯咯笑道。“他还真放得开，是不是！”
 
 ===Original===
 “He does,” acknowledged Psmith. “A fiery, passionate nature, that of Comrade Bickersdyke.”
@@ -2931,10 +3008,11 @@ Psmith nodded.
 “I noticed the fact myself.”
 
 ===Chinese===
-「确实，」普史密斯承认。「比克斯代克同志的性情，火热而激烈。」
-「他这儿简直在骂政府。把他们骂了个狗血喷头。」
+
+“确实，”普史密斯承认。“比克斯代克同志的性情，火热而激烈。”
+“他这儿简直在骂政府。把他们骂了个狗血喷头。”
 普史密斯点头。
-「这层我自己也注意到了。」
+“这层我自己也注意到了。”
 
 ===Original===
 “But what’s it all about?”
@@ -2943,10 +3021,11 @@ Psmith nodded.
 “I shall do nothing rashly. I shall merely place this handsome volume among my treasured books. I shall add it to my ‘Books that have helped me’ series. Because I fancy that, in an emergency, it may not be at all a bad thing to have about me. And now,” he concluded, “as the hour is getting late, perhaps we had better be shoving off for home.”
 
 ===Chinese===
-「可这到底是怎么回事？」
-「据我从沃勒同志那里搜集到的，」普史密斯说，「约莫二十年前，他同比克斯代克同志在新亚银行并肩做小职员的时候，两人都是塔尔斯希尔议会——那个威风的机构——的成员。那时节，比克斯代克同志是个同今日的沃勒同志不相上下的丰满多汁的社会主义者。只是显然，随着他在世上渐渐得意，对于『死攥住一份像样的金币不放乃是罪恶』这一条的见解，他多少有了些修正。于是你看，暗淡生锈的过去，就从这里开始同比活生生、鲜明鲜亮的现在搅在一起了。倘若有哪个不知趣的人，把比克斯代克同志当年身为塔尔斯希尔议会中流砥柱时发表的这些极有才气的演说印行出去，我们那位尊敬的领袖，恕我借用一个说法，在肯宁福德当统一党候选人入围这件事上，多半会被逮个正着。你听懂了吗，华生？我相当倾向于认为，就我在肯宁福德选民身上见到的那份相当敏锐的幽默感而言，那些没心没肺的选民多半会蜂拥而上，把这事闹个天翻地覆。这些演说倘若传扬开去，对比克斯代克同志来说，将是非常、非常难堪的。」
-「你不会是要——！」
-「我不贸然行事。我只需把这部漂亮的大卷安放进我的珍藏图书里，把它收进我的『助益过我的书』系列。因为我预感，一旦有个万一，身边有它，未必是件坏事。好了，」他总结道，「时候不早，我们最好还是向家的方向推进吧。」
+
+“可这到底是怎么回事？”
+“据我从沃勒同志那里搜集到的，”普史密斯说，“约莫二十年前，他同比克斯代克同志在新亚银行并肩做小职员的时候，两人都是塔尔斯希尔议会——那个威风的机构——的成员。那时节，比克斯代克同志是个同今日的沃勒同志不相上下的丰满多汁的社会主义者。只是显然，随着他在世上渐渐得意，对于‘死攥住一份像样的金币不放乃是罪恶’这一条的见解，他多少有了些修正。于是你看，暗淡生锈的过去，就从这里开始同比活生生、鲜明鲜亮的现在搅在一起了。倘若有哪个不知趣的人，把比克斯代克同志当年身为塔尔斯希尔议会中流砥柱时发表的这些极有才气的演说印行出去，我们那位尊敬的领袖，恕我借用一个说法，在肯宁福德当统一党候选人入围这件事上，多半会被逮个正着。你听懂了吗，华生？我相当倾向于认为，就我在肯宁福德选民身上见到的那份相当敏锐的幽默感而言，那些没心没肺的选民多半会蜂拥而上，把这事闹个天翻地覆。这些演说倘若传扬开去，对比克斯代克同志来说，将是非常、非常难堪的。”
+“你不会是要——！”
+“我不贸然行事。我只需把这部漂亮的大卷安放进我的珍藏图书里，把它收进我的‘助益过我的书’系列。因为我预感，一旦有个万一，身边有它，未必是件坏事。好了，”他总结道，“时候不早，我们最好还是向家的方向推进吧。”
 
 ## XIX The Illness of Edward / 十九 爱德华生病了
 
@@ -3354,11 +3433,12 @@ Up till now the matter had seemed entirely a personal one. He had charged in to 
 What would they say at home? That was the point.
 
 ===Chinese===
-等普史密斯赶到出纳部时，迈克已经撤离了战场，正坐在自己桌前，一副晕头晕脑的样子，努力想把脑子理清楚，好看准自己究竟落到了什么田地。他又乱又懵。他到经理室去自首的时候，就知道要有麻烦。可是“麻烦”这个词弹性太大，涵盖一百层意思。迈克料到的是开除的判决，而他也确实领到了。到此为止，他没什么可抱怨的。他没料到的是，这判决竟是骑在一大朵白沫翻腾的痛骂浪头之上，高高地向 他扑来。比克斯代克先生因为常年当众演讲，把流畅的痛骂功夫练到了非凡的地步。他冲迈克雷霆大作，那架势仿佛迈克就是国王陛下政府，或是“步步进逼的外来客”之类的角色。而这种火力，近距离承受起来多少有点吃不消。迈克的脑袋到现在还在打转。
+
+等普史密斯赶到出纳部时，迈克已经撤离了战场，正坐在自己桌前，一副晕头晕脑的样子，努力想把脑子理清楚，好看准自己究竟落到了什么田地。他又乱又懵。他到经理室去自首的时候，就知道要有麻烦。可是“麻烦”这个词弹性太大，涵盖一百层意思。迈克料到的是开除的判决，而他也确实领到了。到此为止，他没什么可抱怨的。他没料到的是，这判决竟是骑在一大朵白沫翻腾的痛骂浪头之上，高高地向他扑来。比克斯代克先生因为常年当众演讲，把流畅的痛骂功夫练到了非凡的地步。他冲迈克雷霆大作，那架势仿佛迈克就是国王陛下政府，或是“步步进逼的外来客”之类的角色。而这种火力，近距离承受起来多少有点吃不消。迈克的脑袋到现在还在打转。
 
 脑袋继续打转；可他始终没有看丢它围着打转的那个事实——他已被银行开革了。而且他头一回开始琢磨：这件事，家里人会怎么说。
 
-直到此刻，这件事在他看来纯然是个人义气。他冲出去解救受困的老出纳，跟当初冲上去救他、使他免遭比尔——克拉彭公地那尊飞石煞星——毒手的情形一模一样。迈克属于那种直心直肠的头脑：惯于把全副心神聚在眼下的危机上，而把后果干脆撇到九霄云外。
+直到此刻，这件事在他看来纯然是个人义气。他冲出去解救受困的老出纳，跟当初冲上去救他、使他免遭比尔——克拉珀姆公地那尊飞石煞星——毒手的情形一模一样。迈克属于那种直心直肠的头脑：惯于把全副心神聚在眼下的危机上，而把后果干脆撇到九霄云外。
 
 家里人会怎么说？这才是要紧的。
 
@@ -3446,11 +3526,12 @@ Psmith’s eyes opened in pained surprise.
 “I think,” said Psmith, “that you will﻿—when I have chatted with Comrade Bickersdyke.”
 
 ===Chinese===
+
 普史密斯双目圆睁，又痛心又吃惊。
 
 “报私仇！”他重复道。“你这是在暗指，杰克逊同志，我和比克斯代克同志的关系，算不上人间可能有的最融洽、最愉快的那种吗？这些念头是怎么传开的？我对我们经理的敬意不落人后。我或许曾有过那么几回，就些许小事纠正过他，但他总不至于是个把这种事怀恨在心的人吧？不！我宁愿相信，比克斯代克同志把我看作他的朋友和善意祝福者，乐于对我认为合适的任何提议倾耳恭听。我不久就有希望向你证明这一点。我将与他在俱乐部里从容讨论支票这桩小事，倘若我们达不成什么协议，我才要奇怪呢。”
 
-“听我说，史密斯，”迈克恳切地说，“千万发发慈悲，别去胡闹。你完全没有必要被拽进这件事里来。你别替我操心。我不会 有事的。”
+“听我说，史密斯，”迈克恳切地说，“千万发发慈悲，别去胡闹。你完全没有必要被拽进这件事里来。你别替我操心。我不会有事的。”
 
 “我想，”普史密斯说，“你不会有事的——等我跟比克斯代克同志聊过之后。”
 
@@ -3518,9 +3599,10 @@ It was one of Psmith’s theories of Life, which he was accustomed to propound t
 Though waiving his claim to the copyright of the maxim, he nevertheless had a high opinion of it, and frequently acted upon it in the conduct of his own life.
 
 ===Chinese===
+
 沃勒先生捻着胡子，脸上的神情似乎表示，他在这一点上远没有这么乐观。他正要把心中的疑虑化为言语，罗西特先生出现了，普史密斯咕哝了一句什么职责所在，又转身面对他的账簿。老出纳飘回自己的部里去了。
 
-普史密斯的人生理论之一——他惯于在凌晨时分把脚搁在壁炉台上，向迈克宣讲——是成功的秘诀在于抓住偶或到手的好运，也就是说，抓住那幸福的一瞬。迈克在雷金读书时有回被罚，把那段文字抄了十遍，此时便提醒他：莎士比亚早说过，人事如潮，有涨落的时节，趁着涨潮乘势而上，云云。普史密斯雍容大度地承认，莎翁也许是捷足先登了，而这不过是又一明证：英雄所见，何其常常略同。
+普史密斯的人生理论之一——他惯于在凌晨时分把脚搁在壁炉台上，向迈克宣讲——是成功的秘诀在于抓住偶或到手的好运，也就是说，抓住那幸福的一瞬。迈克在瑞金读书时有回被罚，把那段文字抄了十遍，此时便提醒他：莎士比亚早说过，人事如潮，有涨落的时节，趁着涨潮乘势而上，云云。普史密斯雍容大度地承认，莎翁也许是捷足先登了，而这不过是又一明证：英雄所见，何其常常略同。
 
 尽管放弃了对这句格言的版权主张，他对它评价却很高，而且在自己的生活里屡屡奉行。
 
@@ -3532,7 +3614,8 @@ He gave Mr. Bickersdyke five minutes’ start. Then, reckoning that by that tim
 Psmith made for the same box. Mr. Bickersdyke’s clothes lay at the head of one of the sofas, but nobody else had staked out a claim. Psmith took possession of the sofa next to the manager’s. Then, humming lightly, he undressed, and made his way downstairs to the Hot Rooms. He rather fancied himself in towels. There was something about them which seemed to suit his figure. They gave him, he thought, rather a *debonnaire* look. He paused for a moment before the looking-glass to examine himself, with approval, then pushed open the door of the Hot Rooms and went in.
 
 ===Chinese===
-于是，五点钟光景，他抱着在资深保守党俱乐部（Senior Conservative Club）找到比克斯代克先生的打算走向那儿，却眼见他的猎物正走进离俱乐部正门二十来码的土耳其浴场。他便奉行起自己的格言来，决定不等经理洗完澡再就迈克的事接近他，干脆到浴场里面去堵他。
+
+于是，五点钟光景，他抱着在老保守俱乐部（Senior Conservative Club）找到比克斯代克先生的打算走向那儿，却眼见他的猎物正走进离俱乐部正门二十来码的土耳其浴场。他便奉行起自己的格言来，决定不等经理洗完澡再就迈克的事接近他，干脆到浴场里面去堵他。
 
 他给比克斯代克先生留了五分钟的先手。然后，估摸着那时节对方多半已经安顿妥当，他推门自己也进去了。付了钱，把靴子交给门口的小厮，随即喜见经理正从屋子尽头的一间小间里出来，裹着那花斑的浴巾——在土耳其浴场里，无论个人着装趣味如何，浴客都非裹它不可。
 
@@ -3702,9 +3785,10 @@ At first the murmurs conveyed nothing to him. Then suddenly a name caught his ea
 For just one moment Mr. Bickersdyke’s memory poised motionless, like a hawk about to swoop. Then it darted at the mark. Everything came to him in a flash. The hands of the clock whizzed back. He was no longer Mr. John Bickersdyke, manager of the London branch of the New Asiatic Bank, lying on a sofa in the Cumberland Street Turkish Baths. He was Jack Bickersdyke, clerk in the employ of Messrs. Norton and Biggleswade, standing on a chair and shouting “Order! order!” in the Masonic Room of the Red Lion at Tulse Hill, while the members of the Tulse Hill Parliament, divided into two camps, yelled at one another, and young Tom Barlow, in his official capacity as Mister Speaker, waved his arms dumbly, and banged the table with his mallet in his efforts to restore calm.
 
 ===Chinese===
+
 起初，那些喃喃低语没让他听出什么名堂。忽然间，一个名字钻进了他的耳朵。那名字是斯特罗瑟（Strowther），不知怎么的，它让他觉出了点什么。他说不准是什么。它仿佛拨动了记忆里的某根弦。他不认识姓斯特罗瑟的人，这一点他有把握。可这名字又古怪地耳熟。还是个不常见的姓。他不禁觉得，从前某个时候，他一定对它相当熟悉。
 
-“斯特罗瑟先生说，”普史密斯喃喃道，“尊敬的议员先生这番言论，倘若不是明明白白出于一个不负责任的疯子之口，那便简直是叛国。会场高呼‘秩序，秩序’，有一嗓子喊道：‘坐下，猪头！’’’
+“斯特罗瑟先生说，”普史密斯喃喃道，“尊敬的议员先生这番言论，倘若不是明明白白出于一个不负责任的疯子之口，那便简直是叛国。会场高呼‘秩序，秩序’，有一嗓子喊道：‘坐下，猪头！’”
 
 只一刹那，比克斯代克先生的记忆像一只蓄势欲扑的鹰，悬停在半空。随即它扑向了目标。往事电光石火般一齐涌来。时钟的指针嗖地倒拨回去。他不再是新亚银行伦敦分行的经理约翰·比克斯代克先生，躺在坎伯兰街土耳其浴场的沙发上；他是杰克·比克斯代克，诺顿-比格斯韦德商行（Norton and Biggleswade）的小职员，正站在塔尔斯希尔（Tulse Hill）红狮酒馆共济会厅的一把椅子上，高喊“秩序！秩序！”，而塔尔斯希尔议会的会员们分成两派对喊，年轻的汤姆·巴洛以议长先生的官派身份徒然挥舞双臂、用木槌砸着桌子，力图恢复秩序。
 
@@ -3716,7 +3800,8 @@ Psmith looked across at him with a bright smile. “They report you verbatim,”
 Mr. Bickersdyke sat up. The hands of the clock had moved again, and he was back in what Psmith had called the live, vivid present.
 
 ===Chinese===
-他把整件事记得如同昨日。正是他自己的一篇演说，引出了斯特罗瑟上述那番高见。他现在想起斯特罗瑟其人了：巴克斯特-亚伯拉罕斯商行（Baxter and Abrahams）一个脸色苍白、戴眼镜的职员，王座、上议院及一切既成权威的死硬拥护者。斯特罗瑟不赞成他就预算案发的那通社会主义言论，于是起了一场风波，其激烈程度即便在塔尔斯希尔议会也是空前——那儿的風波本就又多又响。……
+
+他把整件事记得如同昨日。正是他自己的一篇演说，引出了斯特罗瑟上述那番高见。他现在想起斯特罗瑟其人了：巴克斯特-亚伯拉罕斯商行（Baxter and Abrahams）一个脸色苍白、戴眼镜的职员，王座、上议院及一切既成权威的死硬拥护者。斯特罗瑟不赞成他就预算案发的那通社会主义言论，于是起了一场风波，其激烈程度即便在塔尔斯希尔议会也是空前——那儿的风波本就又多又响。……
 
 普史密斯笑容可掬地朝他望过来。“他们逐字逐句登了您的发言，”他说。“登得对。这么有才干的演说，我难得读到。我喜欢您骂王室‘吸血鬼’那一段。看来打那时候起，您就已经很会滔滔雄辩了。”
 
@@ -3922,11 +4007,12 @@ Mike’s name had been down for the M.C.C. for some years, and he had become a m
 June came, and with it more sunshine. The atmosphere of the bank seemed more oppressive than ever.
 
 ===Chinese===
+
 日子慢慢地挨过去，板球赛季开张了。这不但没有解渴，反而火上浇油。他能捞到的那一点点板球，只叫他更馋。这就像给饿汉塞了一把薄脆饼干。
 
 倘若这个夏天多雨，他也许不至于这么浮躁。偏不巧，天气好得反常。五月初冷了一个星期之后，热浪来了。五月在一派骄阳中过去。全国各地都打出了大比分。
 
-迈克的名字多年前就已登记在玛丽勒本板球俱乐部（M.C.C.）名下，在雷金的最后一个赛季正式入了会。每星期他总设法抽一两回工夫上洛兹板球场（Lord's），在练习网里打上半小时；星期六银行有比赛，寻常俱乐部级别的投球，他多半能打得四处开花。可这对他远远不够。
+迈克的名字多年前就已登记在玛丽勒本板球俱乐部（M.C.C.）名下，在瑞金的最后一个赛季正式入了会。每星期他总设法抽一两回工夫上洛兹板球场（Lord's），在练习网里打上半小时；星期六银行有比赛，寻常俱乐部级别的投球，他多半能打得四处开花。可这对他远远不够。
 
 六月来了，带来了更多的太阳。银行的空气，似乎比以往任何时候都更叫人窒息。
 
@@ -4666,11 +4752,12 @@ Mike waited till the outcoming batsman had turned in at the professionals’ gat
 He was conscious of Joe leaving the crease to meet him on his way. He smiled feebly. “Buck up,” said Joe in that robust way of his which was so heartening. “Nothing in the bowling, and the wicket like a shirtfront. Play just as if you were at the nets. And for goodness’ sake don’t try to score all your runs in the first over. Stick in, and we’ve got them.”
 
 ===Chinese===
+
 “只要彼得斯能撑一阵——”迈克刚开口，就顿住了。彼得斯的外柱，正以四十五度的角度躺着。
 
 “喏，他没撑住。”雷吉冷酷地说。“蠢驴，那球他打什么？他只要陪着乔待在场上就完了。现在看你的了。千万想法子干出点样子，不然咱们一百分之内就得全军覆没。”
 
-迈克等到出场的那位击球手从职业球员门转了进去，才走下阶梯，来到露天里。他比当年头一回代表雷金对玛丽勒本板球俱乐部上场击球那天还要紧张——那是多么久远的一天啊。他发觉自己的思绪直往那场合飞。今天一如当年，周遭一切都显得遥远而不真切。看客们远在千里之外。他常以看客身份来洛兹，此刻这地方却陌生得很。他仿佛置身一片奇异的异邦。
+迈克等到出场的那位击球手从职业球员门转了进去，才走下阶梯，来到露天里。他比当年头一回代表瑞金对玛丽勒本板球俱乐部上场击球那天还要紧张——那是多么久远的一天啊。他发觉自己的思绪直往那场合飞。今天一如当年，周遭一切都显得遥远而不真切。看客们远在千里之外。他常以看客身份来洛兹，此刻这地方却陌生得很。他仿佛置身一片奇异的异邦。
 
 他觉察到乔离开击球道，迎着他走来。他虚弱地笑了笑。“稳住，”乔用他那促人振奋的粗豪腔调说。“投球没什么可怕，球场平得像衬衫前襟。就当在练习网里打。千万发发慈悲，别想在头一轮里把分全拿完。钉在场里，咱们就赢了他们。”
 
@@ -5287,13 +5374,14 @@ Mike’s mind roamed into the future. Cambridge first, and then an open-air life
 “I should jolly well think,” he said simply, “that we might.”
 
 ===Chinese===
+
 “这可不像个大丈夫了，比克斯代克同志，”他说。“我万没料到这一出。您被噩耗震懵了，情有可原。可您竟哀求我们重议去志、重回银行，这就有失身份了。拿出丈夫气来。咬紧牙关。最初那阵剧痛会过去的。时间会抚平丧友之恸。您要挺住。走吧，杰克逊同志。”
 
 迈克闻声应召，毫不迟疑。
 
 “咱们现在，”普史密斯领头往门口去，“打道回公寓。家父稍后就到。”他回头望了一眼。比克斯代克先生似乎正深陷于沉思。
 
-“痛事的，”普史密斯叹道。“这人看来全垮了。可没法子，银行本就容不下你我。这行当在许多方面都大有前途，只是不适合你和我。比克斯代克同志也怪可怜的，毕竟当年费那么大劲把我塞了进来。不过我想咱们尽可以说——这地方，咱们脱身脱得好。”
+“痛心的事，”普史密斯叹道。“这人看来全垮了。可没法子，银行本就容不下你我。这行当在许多方面都大有前途，只是不适合你和我。比克斯代克同志也怪可怜的，毕竟当年费那么大劲把我塞了进来。不过我想咱们尽可以说——这地方，咱们脱身脱得好。”
 
 迈克的心思漫游进了未来。先是剑桥，然后是他魂牵梦萦了一辈子的户外人生。人生这道难题，在他看来已告解决。他顺着岁月望下去，望不到半点烦恼的影子。理智提醒他，兴许还有一两个埋伏在哪儿，可眼下不是想它们的时候。他检阅了未来，觉得它甚好。
 

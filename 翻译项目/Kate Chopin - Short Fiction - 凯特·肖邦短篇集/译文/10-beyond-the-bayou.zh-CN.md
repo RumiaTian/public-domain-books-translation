@@ -139,7 +139,7 @@ There were roses, too, without number. To right and left palms spread in broad a
 
 ===Chinese===
 
-她朝正在屋角熬药茶的唐特·丽泽特（Tante Lizette）开口，嗓音又清又稳：
+她朝正在屋角熬药茶的丽泽特嬷嬷（Tante Lizette）开口，嗓音又清又稳：
 “你给我好好喝一碗药茶，丽泽特嬷嬷，我想我就能睡着了，我。”
 她果真睡着了；睡得那样沉、那样香，老丽泽特毫不愧疚地轻轻溜走，蹑手蹑脚穿过月光下的田野，回新住屋区自己的小屋去了。
 清凉灰白的晨光头一碰，拉福勒就醒了。她静静地起身，仿佛昨天并没有一场风暴摇撼过、威胁过她的性命。

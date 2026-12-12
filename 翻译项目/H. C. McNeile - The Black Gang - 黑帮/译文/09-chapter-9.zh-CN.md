@@ -10,7 +10,7 @@ And with him had gone his daughter Janet﻿—that faithful, constant companion 
 There was something very sweet and touching about their relationship; his pride in her and her simple, loving admiration for Dad. Only that evening before dinner they had got into conversation in the lounge with a party of American globetrotters, who had unanimously voted them quite charming.
 
 ===Chinese===
-就在金杰·马丁（Ginger Martin）的妻子在浑然不觉中成了寡妇的当口，丽兹饭店（the Ritz）一间私人套间的起居室铃响了起来。屋里住着两个人——一男一女——他们当天早上才从欧洲大陆抵达。那男人在登记簿上的签名表明他便是西奥多修斯·朗穆尔牧师（Reverend Theodosius Longmoor）——他看上去是那种正派牧师里出类拔萃的人物。他身材高大，肩膀宽阔，一双精明而慈和的眼睛，一头浓密雪白的头发；无论走到哪里，无论混迹于何种社交场合，他都是那种引人注目的人。他说话时略带一点鼻音，暴露了他的国籍，而事实上他也并不遮掩。他是个土生土长的美国人，刚从中欧一带实地考察回来，亲眼目睹了那场正肆虐当地的饥荒中一些可怖的惨状。
+就在金杰·马丁（Ginger Martin）的妻子在浑然不觉中成了寡妇的当口，丽兹饭店（the Ritz）一间私人套间的起居室铃响了起来。屋里住着两个人——一男一女——他们当天早上才从欧洲大陆抵达。那男人在登记簿上的签名表明他便是西奥多修斯·朗摩尔牧师（Reverend Theodosius Longmoor）——他看上去是那种正派牧师里出类拔萃的人物。他身材高大，肩膀宽阔，一双精明而慈和的眼睛，一头浓密雪白的头发；无论走到哪里，无论混迹于何种社交场合，他都是那种引人注目的人。他说话时略带一点鼻音，暴露了他的国籍，而事实上他也并不遮掩。他是个土生土长的美国人，刚从中欧一带实地考察回来，亲眼目睹了那场正肆虐当地的饥荒中一些可怖的惨状。
 
 与他同行的是他的女儿珍妮特（Janet）——他那位忠实而不离不弃的伴侣，自母亲去世后便再也没有离开过他。她也是个好看的姑娘——尽管刻薄的人或许会说，少女时代那段快活的日子已多少退向了过往。三十岁，也许——甚至三十五岁——尽管她父亲总爱唤她「我的小姑娘」。
 
@@ -32,7 +32,7 @@ The Reverend Theodosius gave her one of his rare sweet smiles.
 
 「我猜，」珍妮特带着她那淡淡的、甜甜的微笑说，「我猜这是老爸应得的犒劳。他在维也纳（Vienna）那些地方做救济工作之类的事，差点把自己累出病来。」
 
-「您还缺资金吗，朗穆尔先生？」有位太太问，「人总觉得该尽点力帮忙才是。」
+「您还缺资金吗，朗摩尔先生？」有位太太问，「人总觉得该尽点力帮忙才是。」
 
 西奥多修斯牧师难得地朝她露出一个甜甜的微笑。
 
@@ -50,7 +50,7 @@ They all laughed.
 “That settles it, Miss Longmoor,” cried the man. “I’ve ordered one for you, and if you don’t drink it your father will have to drink two.”
 
 ===Chinese===
-「太糟了——太糟了。」一位方下巴的男士，那群人中的一个，招呼一名经过的侍者。「我说，朗穆尔先生，跟我喝一杯鸡尾酒怎么样？您女儿也来一杯？」
+「太糟了——太糟了。」一位方下巴的男士，那群人中的一个，招呼一名经过的侍者。「我说，朗摩尔先生，跟我喝一杯鸡尾酒怎么样？您女儿也来一杯？」
 
 「您真是太客气了，先生，」牧师彬彬有礼地一躬身答道，「我的小姑娘连尝都没尝过一口，我看还是别让她喝为好。您说呢，孩子？」
 
@@ -58,7 +58,7 @@ They all laughed.
 
 众人都笑了起来。
 
-「就这么定了，朗穆尔小姐，」那人大声道，「我已经给您点了一杯，您要是不喝，您父亲就得喝两杯。」
+「就这么定了，朗摩尔小姐，」那人大声道，「我已经给您点了一杯，您要是不喝，您父亲就得喝两杯。」
 
 ===Original===
 Undoubtedly a charming couple had been the verdict of these chance acquaintances﻿—so simple, so fresh, so unassuming in these days of complexity and double-dealing. The only pity of it was, as the square-jawed man remarked to his wife at dinner, that the very quality of childlike simplicity which made them so charming was the one which laid them open to the most barefaced swindling if they ever came up against blackguards.
@@ -146,7 +146,7 @@ The Count bowed and smiled again.
 
 伯爵一躬身，又笑了笑。
 
-「*C’est entendu*，」他平静地说，「那么现在我们一定要谈正事了。因为我给你们带来了最妙的消息，*mes amis*。」
+「*C’est entendu*（就这么说定了），」他平静地说，「那么现在我们一定要谈正事了。因为我给你们带来了最妙的消息，*mes amis*（我的朋友们）。」
 
 ===Original===
 A warning gesture from the girl announced the arrival of supper, and for a while the conversation turned on the rival merits of different types of soup kitchen. And it was not until the outer door finally closed behind the waiter, that the Reverend Theodosius bit the end off another cigar and stared at his visitor with eyes from which every trace of kindliness had vanished.
@@ -164,7 +164,7 @@ But the other merely smiled quietly.
 
 可对方只是不动声色地笑了笑。
 
-「我承认，」他低声道，「时至今日，他们是稍稍占了点上风——被夸大了，我的朋友们，被报纸大大地夸大了。今夜是清算之时，顺带一提，这也是我稍稍迟到的原因。今夜——」他郑重其事地俯身向前——「那帮人的头目本人光临寒舍来了。而这位头目，再也不能领头了。」
+「我承认，」他低声道，「时至今日，他们是稍稍占了点上风——被夸大了，我的朋友们，被报纸大大地夸大了。今夜是清算之时，顺带一提，这也是我稍稍迟到的原因。今夜——」他郑重其事地俯身向前——「那帮人的首领本人光临寒舍来了。而这位首领，再也不能领头了。」
 
 ===Original===
 “You killed him,” said the girl, helping herself to champagne.
@@ -180,13 +180,13 @@ The Count gave a self-satisfied smile.
 ===Chinese===
 「你把他杀了，」姑娘说，给自己斟了杯香槟。
 
-「杀了，」伯爵答道，「没了头目，我想这帮人我们大可不必放在心上。」
+「杀了，」伯爵答道，「没了首领，我想这帮人我们大可不必放在心上。」
 
 「到目前为止倒还算不错，」西奥多修斯牧师语气稍见缓和地说，「可你把所有踪迹都遮掩干净了吗？在这个国家，警察对谋杀案可是要发飙的。」
 
 伯爵露出一个自满的微笑。
 
-「不仅于此，」他说，「我还做得像是他自己结果了自己似的。听好了，我的朋友们，我把过去这几天的事简略地向你们说一遍。就在谢菲尔德（Sheffield）那桩闹得报上沸沸扬扬的事件发生的前一天，我突然发现这帮人的头目已经摸清了我在霍克斯顿（Hoxton）的总部。其时我正巧在那个窝囊废拉特（Latter）的办公室里跟他说话，忽然听见外面传来一声猫头鹰的叫声。根据我先前得到的情报，那正是他们这帮人的集合暗号，我便冲进了过道。果不其然，过道尽头那扇门边，站着一个从头到脚裹在黑衣里的大汉。究竟是虚张声势才让他喊出那一嗓子，还是借机想见我一面，如今都无关紧要了。正如我所说——他已经死了。但是——这一点才是关键——这件事让我下了决心，那间办公室虽方便，却必须放弃。那里罪证文件太多，不容我冒遭警察突袭之险；再者说，坦白讲我当时也拿不准这帮人和警察之间究竟是什么关系，于是我决定转移总部。」
+「不仅于此，」他说，「我还做得像是他自己结果了自己似的。听好了，我的朋友们，我把过去这几天的事简略地向你们说一遍。就在谢菲尔德（Sheffield）那桩闹得报上沸沸扬扬的事件发生的前一天，我突然发现这帮人的首领已经摸清了我在霍克斯顿（Hoxton）的总部。其时我正巧在我的办公室里跟那个窝囊废拉特（Latter）说话，忽然听见外面传来一声猫头鹰的叫声。根据我先前得到的情报，那正是他们这帮人的集合暗号，我便冲进了过道。果不其然，过道尽头那扇门边，站着一个从头到脚裹在黑衣里的大汉。究竟是虚张声势才让他喊出那一嗓子，还是借机想见我一面，如今都无关紧要了。正如我所说——他已经死了。但是——这一点才是关键——这件事让我下了决心，那间办公室虽方便，却必须放弃。那里罪证文件太多，不容我冒遭警察突袭之险；再者说，坦白讲我当时也拿不准这帮人和警察之间究竟是什么关系，于是我决定转移总部。」
 
 ===Original===
 Count Zadowa helped himself to a sandwich before continuing, with a pleasant feeling that the motionless attention of the Reverend Theodosius was a compliment to his powers as a raconteur. And as the hunchback reflected complacently, there was no falling off in this story﻿—no anticlimax.
@@ -226,7 +226,7 @@ The hunchback rubbed his hands together gleefully.
 “By an act which, I think you will agree, is very nearly worthy of yourself, monsieur. To shoot was impossible﻿—because I am not sufficiently expert with a revolver to be sure of killing them. No﻿—nothing so ordinary as that. They saw me watching them: ‘I can see his eyes, Hugh,’ said one of them to the leader, and I remember suddenly that in the passage not far from where I stood were half a dozen bombs﻿—What is it, monsieur?”
 
 ===Chinese===
-「像落进陷阱里的老鼠，」驼背幸灾乐祸地重复道，「两个我不认识的人，还有——呃，另一个是谁你们是知道的。不错，他脸上戴着面罩作伪装，但我一眼就认出了他。那么庞大的身形绝不会被认错——那正是黑帮的头目本人。」
+「像落进陷阱里的老鼠，」驼背幸灾乐祸地重复道，「两个我不认识的人，还有——呃，另一个是谁你们是知道的。不错，他脸上戴着面罩作伪装，但我一眼就认出了他。那么庞大的身形绝不会被认错——那正是黑帮的首领本人。」
 
 「那么你做了什么，扎多瓦？」
 
@@ -236,7 +236,7 @@ The hunchback rubbed his hands together gleefully.
 
 驼背欢天喜地搓着双手。
 
-「凭一桩，我想您也会同意，几乎与您本人不相上下的杰作。开枪是不可能了——因为我用左轮手枪并不熟练，没有把握一击毙命。不——没有那么稀松平常的法子。他们看见我在注视他们：『我看得见他的眼睛，休（Hugh），』其中一个人对那头目说。我突然记起，在我所站之处不远的过道里，放着半打炸弹——怎么啦，先生？」
+「凭一桩，我想您也会同意，几乎与您本人不相上下的杰作。开枪是不可能了——因为我用左轮手枪并不熟练，没有把握一击毙命。不——没有那么稀松平常的法子。他们看见我在注视他们：『我看得见他的眼睛，休（Hugh），』其中一个人对那首领说。我突然记起，在我所站之处不远的过道里，放着半打炸弹——怎么啦，先生？」
 
 ===Original===
 He paused in alarm at the look on the clergyman’s face as he slowly rose.
@@ -298,7 +298,7 @@ Trembling all over, the hunchback staggered to his feet and came into the centre
 
 「我说不准，先生，」对方结结巴巴地说，「我没有回去看过。可它必定被炸成了碎木片。只不过既然里头没有什么要紧的东西，也就无关紧要了。」
 
-「你看过中央开口背后那个暗抽屉了吗？你并不知道有那么一个，是吧？只有我一个人知道它的存在，若不是把书桌拆成零件，谁也休想找得到它。可你把书桌拆成零件了，扎多瓦，是不是？你把它炸成了碎片，扎多瓦，是不是？就为了杀掉这帮乌合之众的头目，扎多瓦，你这该死的蠢货！」
+「你看过中央开口背后那个暗抽屉了吗？你并不知道有那么一个，是吧？只有我一个人知道它的存在，若不是把书桌拆成零件，谁也休想找得到它。可你把书桌拆成零件了，扎多瓦，是不是？你把它炸成了碎片，扎多瓦，是不是？就为了杀掉这帮乌合之众的首领，扎多瓦，你这该死的蠢货！」
 
 ===Original===
 Step by step, the hunchback was retreating before the other, terror convulsing his face, until the wall brought him to an abrupt stop.
@@ -364,7 +364,7 @@ The man gave a short, hard laugh.
 ===Chinese===
 「今夜幸好你在场，亲爱的，」西奥多修斯牧师说，「我不常发火，可今晚我差一点就把那人给杀了。」姑娘起身走到他站着的地方。
 
-「我不明白，*mon chere*，」她平静地说，「您说的那些钻石是怎么回事？」
+「我不明白，*mon chere*（亲爱的），」她平静地说，「您说的那些钻石是怎么回事？」
 
 男人短促而干涩地笑了一声。
 
@@ -410,7 +410,7 @@ He gave a short laugh, and threw the end of his cigar into the grate.
 ===Chinese===
 姑娘的眼睛闪闪发亮，随即耸了耸肩。
 
-「那是脱不了手的，*mon ami*，」她平静地说。
+「那是脱不了手的，*mon ami*（我的朋友），」她平静地说。
 
 「你才别信那一套呢，」对方厉声道，「这世上什么东西都有市场，只要肯花气力去找。」
 
@@ -442,11 +442,11 @@ The man gave a short laugh.
 
 「你在想什么？」
 
-「我在想一个颇为古怪的巧合，」她平静地答道，「你方才为那些钻石急得够呛，没顾得上留意它——可它却一下子撞进了我的眼里。这帮人的头目——就是今夜扎多瓦杀掉的那个大汉。你可注意到他的教名是什么？」
+「我在想一个颇为古怪的巧合，」她平静地答道，「你方才为那些钻石急得够呛，没顾得上留意它——可它却一下子撞进了我的眼里。这帮人的首领——就是今夜扎多瓦杀掉的那个大汉。你可注意到他的教名是什么？」
 
 西奥多修斯牧师摇了摇头。
 
-「是休——扎多瓦听见其中一个同伴这么叫他的名字。休，*mon ami*；休——而且是个大汉。我想，这是个巧合。」
+「是休——扎多瓦听见其中一个同伴这么叫他的名字。休，*mon ami*（我的朋友）；休——而且是个大汉。我想，这是个巧合。」
 
 男人短促地笑了一声。
 

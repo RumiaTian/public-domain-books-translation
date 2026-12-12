@@ -88,7 +88,7 @@ It must seem monstrously cruel of me, but I was now quite lighthearted again. Ev
 I presume I would have chosen the easy way had time been given me, but fate willed that I should meet the husband on his homeward journey, and his first remark inspired me to a folly.
 
 ===Chinese===
-我想，如果时间允许的话，我大概会选择轻松的那条路，但命运偏偏要我在他回家的路上遇见他丈夫，而他的第一句话就引出了我的一个愚蠢举动。
+我想，如果时间允许的话，我大概会选择轻松的那条路，但命运偏偏要我在她丈夫回家的路上遇见了他，而他的第一句话就引出了我的一个愚蠢举动。
 
 ===Original===
 "How is Timothy?" he asked; and the question opened a way so attractive that I think no one whose dull life craves for colour could have resisted it.

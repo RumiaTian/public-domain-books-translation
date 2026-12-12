@@ -278,13 +278,14 @@ I raised one of the blinds, I sat upon the bed, and I had that look. It left me 
 “Rather! It’s the European paradise for such as our noble selves. But there’s no place that’s a patch on little London as a nonconductor of heat; it never need get too hot for a fellow here; if it does it’s his own fault. It’s the kind of wicket you don’t get out on, unless you get yourself out. So here I am again, and have been for the last six weeks. And I mean to have another knock.”
 
 ===Chinese===
+
 “老了些，”我承认，“不过主要是头发。”
 
 “这里头吊着一段故事，等咱们把话谈尽了再讲；虽说我常想，根子还是那场长泳。不过话说回来，厄尔巴岛（Island of Elba）这地方实在古怪，我向你担保。那不勒斯（Naples）更是古怪到底！”
 
 “你到底还是去了？”
 
-“可不！那是咱们这等高贵人物在欧洲的天堂。不过，说到不传热，天下没有一处赶得上小伦敦；在这儿，一个人永远不必“热”得受不了；当真“热”了，那是他自己招的。这儿的三柱门，你不自取出局，谁也请你不动。于是我又回来了，回来已六个星期。而且我打算再击一记。”
+“可不！那是咱们这等高贵人物在欧洲的天堂。不过，说到不传热，天下没有一处赶得上小伦敦；在这儿，一个人永远不必‘热’得受不了；当真‘热’了，那是他自己招的。这儿的三柱门，你不自取出局，谁也请你不动。于是我又回来了，回来已六个星期。而且我打算再击一记。”
 
 ===Original===
 “But surely, old fellow, you’re not awfully fit, are you?”
@@ -470,9 +471,10 @@ It was half-past ten when we left the flat, in an interval of silence on the noi
 “There are two entrances to these mansions,” he explained between stars and chimney-stacks: “one to our staircase, and another round the corner. But there’s only one porter, and he lives on the basement underneath us, and affects the door nearest home. We miss him by using the wrong stairs, and we run less risk of old Theobald. I got the tip from the postmen, who come up one way and down the other. Now, follow me, and look out!”
 
 ===Chinese===
+
 我们离开公寓时是十点半，正赶上那嘈杂楼梯上一段空窗。我们谨慎的脚步没有惊破这段空窗。然而在平台上，一桩意外正等着我。拉夫尔斯没有领我下楼，反而带我上了两层，一路走到一片平坦的屋顶上。
 
-“这幢楼有两个入口，”他在星子与烟囱之间解说，“一个通咱们的楼梯，另一个在拐角上。门房却只有一个，住在咱们底下的地下室，惯守离家最近的那扇门。咱们走那“错的”楼梯便避开了他，撞上老西奥博尔德的风险也小些。这诀窍是跟邮差学的：他们从一边上，从另一边下。来，跟着我，脚下留神！”
+“这幢楼有两个入口，”他在星子与烟囱之间解说，“一个通咱们的楼梯，另一个在拐角上。门房却只有一个，住在咱们底下的地下室，惯守离家最近的那扇门。咱们走那‘错的’楼梯便避开了他，撞上老西奥博尔德的风险也小些。这诀窍是跟邮差学的：他们从一边上，从另一边下。来，跟着我，脚下留神！”
 
 ===Original===
 There was indeed some necessity for caution, for each half of the building had its L-shaped well dropping sheer to the base, the parapets so low that one might easily have tripped over them into eternity. However, we were soon upon the second staircase, which opened on the roof like the first. And twenty minutes of the next twenty-five we spent in an admirable hansom, skimming east.
@@ -1466,11 +1468,12 @@ And he fetched a sigh that took away his words; then his jaws snapped together, 
 “Bunny, he was a miserable little undersized wretch﻿—ill-favored﻿—servile﻿—surly﻿—and second only to his master in bestial cunning and hypocrisy. His face was enough for me; that was what I read in it, and I don’t often make mistakes. He was Corbucci’s own confidential body-servant, and that alone was enough to damn him in decent eyes: always came out first on the Saturday with the *spese*, to have all ready for his master and current mistress, and stayed behind on the Monday to clear and lock up. Stefano! That worm! I could well understand *his* threatening a woman with a knife; what beat me was how any woman could ever have listened to him; above all, that Faustina should be the one! It passed my comprehension. But I questioned her as gently as I could; and her explanation was largely the threadbare one you would expect. Her parents were so poor. They were so many in family. Some of them begged﻿—would I promise never to tell? Then some of them stole﻿—sometimes﻿—and all knew the pains of actual want. She looked after the cows, but there were only two of them, and brought the milk to the vineyard and elsewhere; but that was not employment for more than one; and there were countless sisters waiting to take her place. Then he was so rich, Stefano.
 
 ===Chinese===
+
 “有好一阵子，她以一种堂皇的倔强拒绝告诉我；可我同她一样铁了心；于是末了她提出了条件。我不许去为了捅他一刀蹲大狱——他不配——我也当真答应了不从背后捅他。福斯蒂娜似乎大为满意，只是对我的态度有点儿纳闷，因为她自家生就那民族对白刃的宽容；下一刻，她便叫我屏住了呼吸。‘是斯特凡诺（Stefano），’她悄声道，垂下了头。”
 
 “她也理当垂头，可怜的人！天底下芸芸众生，偏偏是斯特凡诺——给她配的！”
 
-“邦尼，他是个可怜兮兮的矮个子货色——面目猥琐——奴颜婢膝——阴郁乖戾——而在禽兽般的狡诈与虚伪上，仅次于他的主人。他那副嘴脸于我就足够了；我在那上面读出的便是这些，而我很少看走眼。他是科尔布奇贴身的亲随，光这一条，在正经人眼里便够定他的罪：每逢星期六总是先带着spese（采买钱）赶过来，替主人和现任情妇打点一切，星期一又殿后收拾上锁。斯特凡诺！那条虫豸！他拿刀子吓唬女人，我完全能够理解；让我想不通的是，女人怎么会肯听他半句；尤其想不到，福斯蒂娜竟是那一个！这超出了我的理解力。可我尽量温言软语地追问；她的解释，大体不出你料得到的那套旧话。她爹娘穷极了。家中人口又多。有几个讨饭——我能担保永不外传吗？又有几个偷东西——偶尔为之——全家都尝过真正匮乏的痛楚。她放牛，可牛只两头，她把牛奶送到葡萄园和别处；可这活计养不起两个人；何况还有数不清的姐妹等着顶她的缺。再说他是那么有钱，斯特凡诺。”
+“邦尼，他是个可怜兮兮的矮个子货色——面目猥琐——奴颜婢膝——阴郁乖戾——而在禽兽般的狡诈与虚伪上，仅次于他的主人。他那副嘴脸于我就足够了；我在那上面读出的便是这些，而我很少看走眼。他是科尔布奇贴身的亲随，光这一条，在正经人眼里便够定他的罪：每逢星期六总是先带着采买钱（spese）赶过来，替主人和现任情妇打点一切，星期一又殿后收拾上锁。斯特凡诺！那条虫豸！他拿刀子吓唬女人，我完全能够理解；让我想不通的是，女人怎么会肯听他半句；尤其想不到，福斯蒂娜竟是那一个！这超出了我的理解力。可我尽量温言软语地追问；她的解释，大体不出你料得到的那套旧话。她爹娘穷极了。家中人口又多。有几个讨饭——我能担保永不外传吗？又有几个偷东西——偶尔为之——全家都尝过真正匮乏的痛楚。她放牛，可牛只两头，她把牛奶送到葡萄园和别处；可这活计养不起两个人；何况还有数不清的姐妹等着顶她的缺。再说他是那么有钱，斯特凡诺。”
 
 ===Original===
 “ ‘Rich!’ I echoed. ‘Stefano?’
@@ -1564,9 +1567,10 @@ And he fetched a sigh that took away his words; then his jaws snapped together, 
 “But the Saturday brought word that the Count was not coming this week, being in Rome on business, and unable to return in time; so for a whole Sunday we were promised peace; and made bold plans accordingly. There was no further merit in hushing this thing up. ‘Let him who wins her take and keep Faustine.’ Yes, but let him win her openly, or lose her and be damned to him! So on the Sunday I was going to have it out with her people﻿—with the Count and Stefano as soon as they showed their noses. I had no inducement, remember, ever to return to surreptitious life within a cab-fare of Wormwood Scrubbs. Faustina and the Bay of Naples were quite good enough for me. And the prehistoric man in me rather exulted in the idea of fighting for my desire.
 
 ===Chinese===
+
 “呃，到了下一个星期六，我已绷紧了弦专候祸事，还要告诉你我干了些什么。我破了戒，趁科尔布奇人在那不勒斯，拿出看家的本事光顾了他的别墅。倒不是说我费了什么气力；而是我出来的时候，任谁也看不出有人进去过。而且我什么都没偷，你记着，只是从伯爵书桌的抽屉里‘借’了一支左轮手枪，外加一两件不碍事的小配件；因为到这时，我对这班该死的那不勒斯人的斤两已摸得烂熟。玩刀子他们灵光得很，可你把火器的正脸朝他们一亮，他们便兔子似的直窜最近的窟窿。但那支左轮不是给我自己用的。是给福斯蒂娜的，我在下头海边的洞窟里教她怎么使，拿插在岩石上的蜡烛当靶子。洞里的枪声骇人得很，可上头高处一点儿也听不见——这事我们一上手便彼此验证妥当，双方都满意。于是福斯蒂娜如今有了自卫的军火；她的性子我也摸得够透，毫不怀疑事到临头她会放得响亮。说白了，凭我们两个之力，我们的朋友斯特凡诺那个周末多半要过得热辣辣的。”
 
-“可星期六传来话说，伯爵这一周不来了，他在罗马办事，赶不回来；于是整整一个星期天，我们得了太平的许诺；便顺水推舟定下大胆的计划。这件事再遮遮掩掩，也没什么可夸奖的了。‘赢了她的人，娶她守着她。’是，可要赢就得光明正大地赢，否则便输掉，让他见鬼去！所以星期天我打算同她家里人把话说清——伯爵和斯特凡诺一露头就说清。我没有任何动机——记住——再回到那隐秘营生里去，住到离沃姆伍德·斯克拉布斯（Wormwood Scrubbs）监狱只消一趟马车钱的地方。福斯蒂娜和那不勒斯湾于我尽够了。我体内那个原始人，一想到要为自己的所欲而战，简直得意扬扬。”
+“可星期六传来话说，伯爵这一周不来了，他在罗马办事，赶不回来；于是整整一个星期天，我们得了太平的许诺；便顺水推舟定下大胆的计划。这件事再遮遮掩掩，也没什么可夸奖的了。‘赢了她的人，娶她守着浮士婷。’是，可要赢就得光明正大地赢，否则便输掉，让他见鬼去！所以星期天我打算同她家里人把话说清——伯爵和斯特凡诺一露头就说清。我没有任何动机——记住——再回到那隐秘营生里去，住到离沃姆伍德·斯克拉布斯（Wormwood Scrubbs）监狱只消一趟马车钱的地方。福斯蒂娜和那不勒斯湾于我尽够了。我体内那个原始人，一想到要为自己的所欲而战，简直得意扬扬。”
 
 ===Original===
 “On the Saturday, however, we were able to meet for the last time as heretofore﻿—just once more in secret﻿—down there in the cave﻿—as soon as might be after dark. Neither of us minded if we were kept for hours; each knew in the end that the other would come; and there was a charm of its own even in waiting with such knowledge. But that night I did lose patience: not in the cave, but up above, where first on one pretext and then on another the *direttore* kept me going until I smelt a rat. He was not given to exacting overtime, this *direttore*, whose only fault was his servile subjection to our common boss. It seemed pretty obvious, therefore, that he was acting upon some secret instructions from Corbucci himself, and, the moment I suspected this, I asked him to his face if it was not the case. And it was; he admitted it with many shrugs, being a conveniently weak person, whom one felt almost ashamed of bullying as the occasion demanded.
@@ -1574,7 +1578,8 @@ And he fetched a sigh that took away his words; then his jaws snapped together, 
 “The fact was, however, that the Count had sent for him on finding he had to go to Rome, and had said he was very sorry to go just then, as among other things he intended to speak to me about Faustina. Stefano had told him all about his row with her, and moreover that it was on my account, which Faustina had never told me, though I had guessed as much for myself. Well, the Count was going to take his jackal’s part for all he was worth, which was just exactly what I had expected him to do. He intended going for me on his return, but meanwhile I was not to make hay in his absence, and so this tool of a *direttore* had orders to keep me at it night and day. I undertook not to give the poor beast away, but at the same time told him I had not the faintest intention of doing another stroke of work that night.
 
 ===Chinese===
-“不过星期六那天，我们还能照旧见最后一面——只此最后一面，偷偷地——在下头那洞窟里——天一擦黑就去。被耽搁几个钟头，谁也不在乎；彼此都知道对方终归会来；就连揣着这份笃定干等，也自有一种妙趣。可那晚我到底失了耐心：不是在洞里，而是在上头，那位direttore（总管）先借这个由头、再借那个由头把我支使得团团转，直到我嗅出耗子味。这位direttore本不是个克扣加班的，他唯一的毛病，是奴颜婢膝地受着我们共同老板的辖制。是以事情相当明显，他奉的是科尔布奇本人的什么密令；我一起疑，当面便问他是不是这么回事。正是如此；他耸了半天肩膀认了——他是个恰好合用的软骨头，情势所需、不得不欺负他的时候，人几乎要为此臊得慌。”
+
+“不过星期六那天，我们还能照旧见最后一面——只此最后一面，偷偷地——在下头那洞窟里——天一擦黑就去。被耽搁几个钟头，谁也不在乎；彼此都知道对方终归会来；就连揣着这份笃定干等，也自有一种妙趣。可那晚我到底失了耐心：不是在洞里，而是在上头，那位总管（direttore）先借这个由头、再借那个由头把我支使得团团转，直到我嗅出耗子味。这位总管本不是个克扣加班的，他唯一的毛病，是奴颜婢膝地受着我们共同老板的辖制。是以事情相当明显，他奉的是科尔布奇本人的什么密令；我一起疑，当面便问他是不是这么回事。正是如此；他耸了半天肩膀认了——他是个恰好合用的软骨头，情势所需、不得不欺负他的时候，人几乎要为此臊得慌。”
 
 “其实呢，伯爵发觉自己非去罗马不可，便把总管唤了去，说偏偏这时节动身很抱歉，因为诸多事里，他还打算同我谈谈福斯蒂娜。斯特凡诺已把同她吵翻的事一五一十告诉了他，而且还说是为了我——这一层福斯蒂娜从未对我讲过，尽管我自己也猜了个八九不离十。于是伯爵打算全力偏袒他的豺狼，而这恰恰正中我的预料。他打算回来后再来收拾我，但在此期间不许我趁他不在翻天晒草，于是总管这件工具便领了令，日夜摁着我干活。我答应不把这可怜虫供出去，但同时也告诉他，当天夜里再要我动一根指头干活，我是连半点意思也没有的。”
 
@@ -1632,11 +1637,12 @@ And he fetched a sigh that took away his words; then his jaws snapped together, 
 “ ‘Ah, but you must not be too ’ard on ’im,’ remonstrated the Count. ‘You have stole his girl, he speak with me about it, and I wish to speak with you. It is very audashuss, Arturo, very audashuss! Perhaps you are even going to meet her now, eh?’ ”
 
 ===Chinese===
+
 绝对的黑暗里，他那奸猾的嗓音透出反常的奸猾；可哪怕隔着这层穿不透的帷幕，我也听得出那是装的。我攥住了扶手。它在我手里剧烈地抖；他在他站的地方也攥着它。这一阵阵强压下去的战栗——不如说，这样被我察觉的战栗——给我心头凭空一凛，正赶上我才开始壮胆的当口。
 
 “‘这是斯特凡诺的运气。’我说，面沉如死。”
 
-“‘啊，可你不能对他太狠哪，’伯爵劝道。‘你偷了他的姑娘，他跟我讲了这事，我要同你讲一讲。这可是非常audashuss，阿图罗，非常audashuss（大胆）！兴许你这会儿正是去会她的，嗯？’”
+“‘啊，可你不能对他太狠哪，’伯爵劝道。‘你偷了他的姑娘，他跟我讲了这事，我要同你讲一讲。这可是非常大胆（audashuss），阿图罗，非常大胆（audashuss）！兴许你这会儿正是去会她的，嗯？’”
 
 ===Original===
 I told him straight that I was.
@@ -1752,7 +1758,8 @@ Raffles was round in a flash, his face white-hot, his eyes dancing death.
 “And did you finish him?”
 
 ===Chinese===
-“可这些你又是怎么知道的？”我问拉夫尔斯，因为他的故事讲到后来已支离破碎，而可怜的福斯蒂娜的惨死，于我并不是一个了结。”
+
+“可这些你又是怎么知道的？”我问拉夫尔斯，因为他的故事讲到后来已支离破碎，而可怜的福斯蒂娜的惨死，于我并不是一个了结。
 
 “哦，”他说，“我是拿他自己的左轮抵着他，从科尔布奇嘴里问来的。他正在窗口守着，背光站在那儿，竖直了耳朵也听不出名堂、更看不见什么，我本可以从从容容赏他一枪。他问是不是斯特凡诺，我低声答了声‘Si, signore’（是，老爷）；又问阿图罗了结了没有，我把同样的答复又原样放了一枪。他还不知道谁了结了谁，就先把我放了进去。”
 
@@ -2189,7 +2196,8 @@ I can give you no conception of the night that I spent. Most of it I hung across
 He might come over the roof; and eventually someone did; but now it was broad daylight, and I flung the door open in the milkman’s face, which whitened at the shock as though I had ducked him in his own pail.
 
 ===Chinese===
-我那一夜是如何熬的，实在无从向诸君描摹。大半夜我都伏在窗台上，用双耳撒开一张大网，远处的每一个足音、更远处的每一声马车铃，尽入网中，捞起来的却尽是些不相干的路人，连被赶上我们这条街的都少有。
+
+我那一夜是如何熬的，实在无从向诸君描摹。大半夜我都伏在窗台上，用双耳撒开一张大网，远处的每一个足音、更远处的每一声马车铃，尽入网中，捞起来的却尽是些不相干的路人，连被赶上我们这条街的都少有。随后我又去门边倾听。
 
 他说不定会从屋顶上过来；后来也果真有人过来了；只是那时已天光大亮，我一把拉开门，正对着送奶人的脸——那张脸唬得煞白，仿佛我把他按进了他自己的奶桶。
 
@@ -2319,11 +2327,12 @@ My companion lay back gasping in his corner. The small glass told me that my own
 I might have known by this time that he had not, still I went through the pantomime of writing with my finger on my cuff. But he shrugged and shook his head.
 
 ===Chinese===
+
 我的同伴瘫在角落里直喘。车前那面小玻璃镜告诉我，我自己的脸也红得可以。
 
 “好一台戏！”我叫道，“可你一个字也不能告诉我。你没给我捎张字条来吗？”
 
-事到如今我本该料到他没捎，我还是用手指在袖口上比划了一出写字的哑剧。
+事到如今我本该料到他没捎，我还是用手指在袖口上比划了一出写字的哑剧。但他耸了耸肩，摇了摇头。
 
 ===Original===
 “*Niente*,” said he. “*Una quistione di vita, di vita!*”
@@ -2373,7 +2382,8 @@ But in the streets of London how is one to know the time? In the Earl’s Court 
 What a very godsend is the perfect hansom to the man or woman in a hurry! It had been our great good fortune to jump into a perfect hansom; there was no choice, we had to take the first upon the rank, but it must have deserved its place with the rest nowhere. New tires, superb springs, a horse in a thousand, and a driver up to every trick of his trade! In and out we went like a fast halfback at the Rugby game, yet where the traffic was thinnest, there were we. And how he knew his way! At the Marble Arch he slipped out of the main stream, and so into Wigmore Street, then up and in and out and on until I saw the gold tips of the Museum palisade gleaming between the horse’s ears in the sun. *Plop, plop, plop; ting, ling, ling;* bell and horseshoes, horseshoes and bell, until the colossal figure of C. J. Fox in a grimy toga spelt Bloomsbury Square with my watch still wanting three minutes to the hour.
 
 ===Chinese===
-“赶到了给你十先令。”我隔着天窗喊道，心里对我们究竟要去干什么没有一丝一毫的概念。可那毕竟是“*una quistione di vita*（人命关天）”，而“*vostro amico*（你的朋友）”除了我那可怜的拉夫尔斯，不可能是、也只能是别人。
+
+“赶到了给你十先令。”我隔着天窗喊道，心里对我们究竟要去干什么没有一丝一毫的概念。可那毕竟是“*una quistione di vita*（人命关天）”，而“*vostro amico*（你的朋友）”必定、也只能是我那可怜的拉夫尔斯。
 
 对行色匆匆的男男女女而言，一辆十全十美的双轮马车是何等的天赐之物！我们的鸿运正是跳上了一辆十全十美的双轮马车；本来别无选择，只能坐候车点上的头一辆，可这辆车定是把其余同行统统甩得没了影，才配坐那个位置。崭新的轮胎，一流的弹簧，万里挑一的骏马，外加一位行中窍门无一不精的车夫！我们像拉格比（Rugby）赛场上的灵动前卫穿进穿出，而哪里车流最稀，我们便在哪里。何况他还认路！到了大理石拱门（Marble Arch），他一侧身滑出主流车流，拐进威格莫尔街（Wigmore Street），继而忽上忽下、忽入忽出、一路向前，直到我望见博物馆栅栏的镀金尖顶，在马耳之间、在日光之下熠熠生辉。*噗，噗，噗；叮，铃，铃；*铃铛与马蹄，马蹄与铃铛，直到身披垢污托加袍的 C. J. Fox 那尊巨像，连同我表上尚差三分到点的时针，一齐拼出“布鲁姆斯伯里广场”。
 
@@ -2913,11 +2923,12 @@ In a small way, I never knew old Raffles do anything better. There was not an in
 “Now that’s interesting,” said Raffles, as soon as we were alone; “they can come in and clean when he is out. What if he keeps his swag at the bank? By Jove, that’s an idea for him! I don’t believe he’s getting rid of it; it’s all lying low somewhere, if I’m not mistaken, and he’s not a fool.”
 
 ===Chinese===
+
 “刚在柯克利瑟姆夫人府上同欧内斯特勋爵分手，”拉夫尔斯说。“他把钥匙给了我，请我们在他房间里等他。劳驾，帮我们开一下电梯？”
 
 以小计而论，我从不知道老拉夫尔斯有干得比这更漂亮的。对方没有一秒钟的迟疑。欧内斯特·贝尔维尔勋爵的房间在这座楼的顶层，但电梯载着、听差领着，我们转眼便到了。那把万能钥匙也根本用不上；那孩子用他自己的一把钥匙打开了外门，临走前还替我们捻亮了灯。
 
-“这就有意思了，”只剩我们两人时拉夫尔斯说；“他不在家时，他们能进来打扫。要是他把赃物存进了银行呢？天哪，这对咱们倒是个启发！我不信他已在脱手；倘若我没有看错，那些东西全在什么地方躺着，而他不是傻瓜。
+“这就有意思了，”只剩我们两人时拉夫尔斯说；“他不在家时，他们能进来打扫。要是他把赃物存进了银行呢？天哪，这对咱们倒是个启发！我不信他已在脱手；倘若我没有看错，那些东西全在什么地方躺着，而他不是傻瓜。”
 
 ===Original===
 While he spoke he was moving about the sitting-room, which was charmingly furnished in the antique style, and making as many remarks as though he were an auctioneer’s clerk with an inventory to prepare and a day to do it in, instead of a cracksman who might be surprised in his crib at any moment.
@@ -3199,6 +3210,7 @@ I put the bed between us without a second’s delay. My prisoner flung a suitcas
 “You’d better not shoot,” he said, a knee upon his side of the bed; “if you do it may be as bad for you as it will be for me!”
 
 ===Chinese===
+
 “你想腐蚀我，也是白想。”我龇着牙答道。
 
 “那就进我的房间来。我在前头带路。要是我有什么不规矩，你有把握打得中我么？”
@@ -3206,8 +3218,6 @@ I put the bed between us without a second’s delay. My prisoner flung a suitcas
 我一秒也不耽搁，把床横在我们中间。我的囚徒把一只手提箱摔上床，垂头丧气地往里扔东西；突然，就在他往里归置的当口，头也不抬——我盯着的正是他的头——他的右手已经攥住了我指着他的那截枪管。
 
 “你最好别开枪。”他说，一只膝盖已顶上他那侧的床沿；“真开了，对你未必比对我好到哪儿去！”
-
-我用力想把左轮枪从他手里夺回来。
 
 ===Original===
 I tried to wrest the revolver from him.
@@ -3219,13 +3229,14 @@ I tried to wrest the revolver from him.
 “Help!” I called feebly.
 
 ===Chinese===
+
+我用力想把左轮枪从他手里夺回来。
+
 “你逼我，我就开。”我嘶声道。
 
 “你最好别。”他又说了一遍，带着微笑；这时我看明白了，我若开枪，射中的不是床垫就是我自己的腿。他的手压在我手背上，把我的手腕往下弯，枪口也随之下沉。那只手上的力气抵得上我十只手；此刻他双膝都上了床；猛然间我看见他另一只手，攥成一个拳头，从手提箱上方慢慢升起来。
 
 “救命啊！”我有气无力地喊。
-
-“救什么命！我倒开始相信*你*真是场子里来的了。”他说——那记上勾拳就着“场子”二字一齐送到。它兜正我的下巴。
 
 ===Original===
 “Help, forsooth! I begin to believe *you are* from the Yard,” he said﻿—and his uppercut came with the “Yard.” It caught me under the chin.
@@ -3233,9 +3244,10 @@ I tried to wrest the revolver from him.
 It lifted me off my legs. I have a dim recollection of the crash that I made in falling.
 
 ===Chinese===
-它打得我双脚离了地。
 
-我隐约记得自己倒下去时那一声巨响。
+“救什么命！我倒开始相信*你*真是苏格兰场来的了。”他说——那记上勾拳就着“场”字一齐送到。它兜正我的下巴。
+
+它打得我双脚离了地。我隐约记得自己倒下去时那一声巨响。
 
 ### III / 三
 
@@ -3425,13 +3437,14 @@ The abrupt question took my breath away; but Raffles himself did not lose an ins
 And his face split in another grin from the cropped moustache downward, as I saw no longer by candlelight but by a flash of lightning which tore the sky in two before Raffles could reply.
 
 ===Chinese===
+
 这劈头一问惊得我屏住了气；拉夫尔斯本人却一瞬也不耽搁他的回答。
 
 “深交。”他说。
 
 “这就说得通了。”欧内斯特勋爵笑道，“于你于我都是——虽然我始终无缘识荆那位大师。至于哪一位算更配的门徒，更轮不到我来置喙。不过，眼下你的朋友吊在半空，你自己也在我掌心里，你总肯承认，我暂时略占几分便宜了吧？”
 
-他的脸又从剪短的髭须往下裂开一付笑容；此景我已不是借烛光看见，而是借一道闪电——它在拉夫尔斯还不及作答之前，把天空撕成了两半。
+他的脸又从剪短的髭须往下裂开一副笑容；此景我已不是借烛光看见，而是借一道闪电——它在拉夫尔斯还不及作答之前，把天空撕成了两半。
 
 ===Original===
 “You have the bulge at present,” admitted Raffles; “but you have still to lay hands upon your, or our, ill-gotten goods. To shoot me is not necessarily to do so; to bring either one of us to a violent end is only to court a yet more violent and infinitely more disgraceful one for yourself. Family considerations alone should rule that risk out of your game. Now, an hour or two ago, when the exact opposite﻿—”
@@ -3719,9 +3732,10 @@ But the name left me cold and stolid. I had heard it, but that was all. It was l
 My mind was busy brightening a dim memory of nymphs reflected in woody pools. “Of course!” I exclaimed, and added something about “a clever woman.” Raffles rose at the phrase.
 
 ===Chinese===
+
 可这名号并没有把我这块木头烘热。我听见过它，仅此而已。我知道这无知实在丢人，可我专攻的是文学，代价便是牺牲了艺术。
 
-“她的画你一定见过，”拉夫尔斯耐心地说，“不过我猜你把她当成了男人。她的画正对你的胃口，邦尼；餐具柜上那幅喜庆之作就是她的手笔。有时皇家艺术院（the Academy）斗胆收她的画，有时又避之不及。她就住在同一广场的一间画室里；他们从前住在罗德（Lord's）板球场附近。”
+“她的画你一定见过，”拉夫尔斯耐心地说，“不过我猜你把她当成了男人。她的画正对你的胃口，邦尼；餐具柜上那幅喜庆之作就是她的手笔。有时皇家艺术院（the Academy）斗胆收她的画，有时又避之不及。她在同一广场有一间画室；他们从前住在罗德（Lord's）板球场附近。”
 
 我脑子里正忙着把一段模糊的旧忆擦亮：林木掩映的池水里，倒映着宁芙仙子。“当然！”我叫出声来，又添了一句什么“真是位才女”。一听这四个字，拉夫尔斯霍地站起。
 
@@ -3951,11 +3965,12 @@ I had no language for my mortification and disgust, though neither was as yet qu
 Raffles tore up the letter from which he had read these piquant extracts, and lay back on the pillows with the tired air of the veritable invalid which he seemed able to assume at will. But for once he did look as though bed was the best place for him; and I used the fact as an argument for my own retention in defiance of Dr. Theobald. The town was full of typhoid, I said, and certainly that autumnal scourge was in the air. Did he want me to leave him at the very moment when he might be sickening for a serious illness?
 
 ===Chinese===
+
 “这么说，他要把你看到头了，嗯？”
 
 “合计起来，便是这么回事，”拉夫尔斯说，目光相当逼视地落在我身上。“至少眼下，是他来救了我这一场；余下的戏，得由我自己来唱。这几个星期是什么光景，你不知道，邦尼；骑士道也不许我如今讲给你听。可我问你：你是情愿被人押着私奔，还是情愿让世人——尤其是警方——得知你至今活在世上？这差不多就是我必得求解的那道题；而临时的解法，便是生病。况且说实在的，我也真病了；现在你猜怎么着？这件事我亏你的情，不能不对你说了，邦尼，虽然说得我逆着性子。她要带我‘到那亲爱温暖的下界去，那里的太阳才真正灿烂’，还要‘把我调养回来，重获生命与爱’！艺术家气质是样可怕的东西，邦尼——装在一个女人身上，再配上魔鬼本尊的意志！”
 
-拉夫尔斯把那封被他摘出这些妙文的信撕了，躺回枕上，一副真病人式的倦怠——这副神气他似乎随心可取。可这一回，他看上去倒真像卧床才是最好的去处；我便拿这一条做文章，公然违抗西奥博尔德医生，主张把我自己留下。我说，城里正闹着伤寒；那场秋令时疫，确实已在空气里酝酿。莫非他偏要在我可能正染大病的当口，叫我离了他？
+拉夫尔斯把那封被他摘出这些妙文的信撕了，躺回枕上，一副真病人式的倦怠——这副神气他似乎随心可取。可这一回，他看上去倒真像卧床才是最好的去处；我便拿这一条做文章，公然违抗西奥博尔德医生，主张把我自己留下。我说，城里正闹着伤寒；那场秋令时疫，确实已在空气里酝酿。莫非他偏要在他自己可能正染大病的当口，叫我离了他？
 
 ===Original===
 “You know I don’t, my good fellow,” said Raffles, wearily; “but Theobald does, and I can’t afford to go against him now. Not that I really care what happens to me now that that woman knows I’m in the land of the living; she’ll let it out, to a dead certainty, and at the best there’ll be a hue and cry, which is the very thing I have escaped all these years. Now, what I want you to do is to go and take some quiet place somewhere, and then let me know, so that I may have a port in the storm when it breaks.”
@@ -4061,9 +4076,10 @@ But for my misgivings upon this point I might have extracted some very genuine e
 Such were my reflections on the way to Richmond in a hansom cab. Richmond had struck us both as the best centre of operations in search of the suburban retreat which Raffles wanted, and by road, in a well-appointed, well-selected hansom, was certainly the most agreeable way of getting there. In a week or ten days Raffles was to write to me at the Richmond post-office, but for at least a week I should be “on my own.” It was not an unpleasant sensation as I leant back in the comfortable hansom, and rather to one side, in order to have a good look at myself in the bevelled mirror that is almost as great an improvement in these vehicles as the rubber tires. Really I was not an ill-looking youth, if one may call one’s self such at the age of thirty. I could lay no claim either to the striking cast of countenance or to the peculiar charm of expression which made the face of Raffles like no other in the world. But this very distinction was in itself a danger, for its impression was indelible, whereas I might still have been mistaken for a hundred other young fellows at large in London. Incredible as it may appear to the moralists, I had sustained no external hallmark by my term of imprisonment, and I am vain enough to believe that the evil which I did had not a separate existence in my face. This afternoon, indeed, I was struck by the purity of my fresh complexion, and rather depressed by the general innocence of the visage which peered into mine from the little mirror. My straw-colored moustache, grown in the flat after a protracted holiday, again preserved the most disappointing dimensions, and was still invisible in certain lights without wax. So far from discerning the desperate criminal who has “done time” once, and deserved it over and over again, the superior but superficial observer might have imagined that he detected a certain element of folly in my face.
 
 ===Chinese===
+
 若不是这一点上心存疑团，随后那几天，我本可以捞到些十分地道的享受。我身上有像样的衣裳，如我所说，大半口袋里都有钱，花起来也比往日自在——从前成天厮守着一个人，那人的身家性命全系于世人一概认定他已死这一桩上，可没这份自由。拉夫尔斯胆气一如既往，我眷恋他也一如既往；只是干本行时他什么险都肯冒，而许多无害的消遣，于我仍然敞开着门，于他却无异于纯粹的疯癫。他连坐在罗德板球场的六便士看台上看一场比赛都办不到——那座球场上，绅士队（the Gentlemen）一年不如一年，正为少了他。他从不坐火车；出门赴宴，更是非别有所图不肯一冒的险。总之，尽管世道已大不如前，拉夫尔斯再不能在任何地界、任何时辰毫无后患地露脸了。何况经过这一番教训，我预感他在这上头还会愈发谨慎。我自己却没这层与身相随的亏空；拉夫尔斯受用的排场，只要我们在一起，于我尽够受用；如今既有这个“让自家过得滋润些”的机会，我觉得趁一趁也无伤大雅。
 
-乘着双轮马车往里士满（Richmond）去的一路，我心里转的便是这些。要寻拉夫尔斯要的那处郊外退居，里士满在我们两人看来都是最好的行动中枢；而走公路、坐一辆车马讲究、挑选得宜的双轮马车过去，无疑是诸般走法里最惬意的一种。一星期或十天之后，拉夫尔斯会写信到里士满邮局给我；但至少有一个星期，我要“自个儿当家”。往那舒适的车厢里一靠——还得稍稍偏侧着身子，好对着那面车边镜把自己端详个够——这滋味并不坏。这面镜子之于此类马车，几乎是堪与橡胶轮胎并列的一大改良。说实在的，我不算个难看的青年——三十岁的人还自称青年，但愿说得过去。拉夫尔斯那张世上独一无二的脸，一靠轮廊之夺目，二靠神情之别有魅力；这两样，我一样也认领不来。可正是这份独一无二，本身便是一桩危险：它给人的印象无可磨灭；而我呢，仍旧可能被错认作伦敦满街一百个闲逛青年里的随便哪一个。在道学家看来或许难以置信：蹲过一遭监狱，我竟不曾落下任何外在的烙印；我也虚荣得可以，竟至相信我作下的恶，并没有在我的脸上单独活出一张脸来。真的，那天下午，我为自家气色的鲜洁莹润吃了一惊，又为小镜里那张端详着我的脸那副通体无辜的神气，颇有些丧气。我那部麦秆色的小胡子，在公寓里歇了长假之后重新蓄起，尺寸照旧失望得很，不上蜡，在某些光线里依然看它不见。别说认出一个“蹲过号子”一遭、且十遭八遭都该蹲的亡命惯犯；那位高明而肤浅的观察者，说不定反倒会以为，在我脸上窥见了几分呆气。
+乘着双轮马车往里士满（Richmond）去的一路，我心里转的便是这些。要寻拉夫尔斯要的那处郊外退居，里士满在我们两人看来都是最好的行动中枢；而走公路、坐一辆车马讲究、挑选得宜的双轮马车过去，无疑是诸般走法里最惬意的一种。一星期或十天之后，拉夫尔斯会写信到里士满邮局给我；但至少有一个星期，我要“自个儿当家”。往那舒适的车厢里一靠——还得稍稍偏侧着身子，好对着那面车边镜把自己端详个够——这滋味并不坏。这面镜子之于此类马车，几乎是堪与橡胶轮胎并列的一大改良。说实在的，我不算个难看的青年——三十岁的人还自称青年，但愿说得过去。拉夫尔斯那张世上独一无二的脸，一靠轮廓之夺目，二靠神情之别有魅力；这两样，我一样也认领不来。可正是这份独一无二，本身便是一桩危险：它给人的印象无可磨灭；而我呢，仍旧可能被错认作伦敦满街一百个闲逛青年里的随便哪一个。在道学家看来或许难以置信：蹲过一遭监狱，我竟不曾落下任何外在的烙印；我也虚荣得可以，竟至相信我作下的恶，并没有在我的脸上单独活出一张脸来。真的，那天下午，我为自家气色的鲜洁莹润吃了一惊，又为小镜里那张端详着我的脸那副通体无辜的神气，颇有些丧气。我那部麦秆色的小胡子，在公寓里歇了长假之后重新蓄起，尺寸照旧失望得很，不上蜡，在某些光线里依然看它不见。别说认出一个“蹲过号子”一遭、且十遭八遭都该蹲的亡命惯犯；那位高明而肤浅的观察者，说不定反倒会以为，在我脸上窥见了几分呆气。
 
 ===Original===
 At all events it was not the face to shut the doors of a first-class hotel against me, without accidental evidence of a more explicit kind, and it was with no little satisfaction that I directed the man to drive to the Star and Garter. I also told him to go through Richmond Park, though he warned me that it would add considerably to the distance and his fare. It was autumn, and it struck me that the tints would be fine. And I had learnt from Raffles to appreciate such things, even amid the excitement of an audacious enterprise.
@@ -4199,7 +4215,8 @@ My sensations at this announcement may not be believed, but I solemnly declare t
 “Well,” said I, “what about him?”
 
 ===Chinese===
-这句话在我身上激起的感受，说出来未必有人肯信；可我郑重声明：我平生很少尝过那样强烈的快意。有了这桩新刺激，正好把悲伤溺死在里头；有了可想的事；而且独自回汉姆那处小屋的难堪路途，也免了。这就好比断了一条胳膊，又冷不防挨人照脸上狠狠一拳，大痛顿时盖过了小痛。我一言不发上了车；捉我的人紧随脚跟，先向车夫交代了他自己的路线，方才落座。“警察局”是我唯一听清的字眼，我不禁揣度，这回是不是又要轮到弓街（Bow Street）。然而我这位同伴的下一句话——不如说他说这话的腔调——把我闲猜的本事毁了个干净。
+
+这句话在我身上激起的感受，说出来未必有人肯信；可我郑重声明：我平生很少尝过那样强烈的快意。有了这桩新刺激，正好把悲伤溺死在里头；有了可想的事；而且独自回汉姆那处小屋的难堪路途，也免了。这就好比断了一条胳膊，又冷不防挨人照脸上狠狠一拳，那更深的剧痛顿时忘却了。我一言不发上了车；捉我的人紧随脚跟，先向车夫交代了他自己的路线，方才落座。“警察局”是我唯一听清的字眼，我不禁揣度，这回是不是又要轮到弓街（Bow Street）。然而我这位同伴的下一句话——不如说他说这话的腔调——把我闲猜的本事毁了个干净。
 
 “马图林先生！”他说。“亏他还马图林先生！”
 
@@ -4259,11 +4276,12 @@ I doubt whether I could have spoken if I had tried. I did not try. I had no use 
 At last I did ask whether they had got him too; but thankful as I was for the greater knowledge, I confess that I did not much care what answer I received. Already I was figuring out how much we might each get, and how old we should be when we came out. But my companion tilted his hat to the back of his head, at the same time putting his face close to mine, and compelling my scrutiny. And my answer, as you have already guessed, was the face of Raffles himself, superbly disguised (but less superbly than his voice), and yet so thinly that I should have known him in a trice had I not been too miserable in the beginning to give him a second glance.
 
 ===Chinese===
+
 只怕我想要开口，也开不了口。我没有试。我用不着说话。我甚至没有问他是否拿得稳——我自己已经稳到了十分。这一切于我豁然开朗，恰似谜语一旦有了答案。医生的惊慌、他那无所忌惮的贪财、那场装出来的病、我被扫地出门——件件各归其位，一望即知；就连最后这一件，一时也还无力败坏我心中那一桩唯一大事的欢喜——其余种种之于它，不过是细烛之于太阳。
 
 “他活着！”我喊道。“别的都不要紧——他活着！”
 
-到末了，我到底问了：他们是否连他也一并拿了？可尽管为那桩更大的真相感激不尽，我承认，得到什么回答，我都已不太在意。我已经在盘算：咱们一人能判多少，出来时该多大岁数了。不想我这位同伴随手把帽子往后脑一推，同时把脸凑近我，逼我细看。而我得到的回答——你们早已猜到——正是拉夫尔斯本人那张脸：化装得精妙绝伦（只是嗓音稍逊一筹），却又薄薄一层，一望即知；可惜起初我愁得太狠，没肯赏他第二眼。
+到末了，我到底问了：他们是否连他也一并拿了？可尽管为那桩更大的真相感激不尽，我承认，得到什么回答，我都已不太在意。我已经在盘算：咱们一人能判多少，出来时该多大岁数了。不想我这位同伴随手把帽子往后脑一推，同时把脸凑近我，逼我细看。而我得到的回答——你们早已猜到——正是拉夫尔斯本人那张脸：化装得精妙绝伦（不过仍略逊于他的嗓音），却又薄薄一层，一望即知；可惜起初我愁得太狠，没肯赏他第二眼。
 
 ===Original===
 Jacques Saillard had made his life impossible, and this was the one escape. Raffles had bought the doctor for a thousand pounds, and the doctor had bought a “nurse” of his own kidney, on his own account; me, for some reason, he would not trust; he had insisted upon my dismissal as an essential preliminary to his part in the conspiracy. Here the details were half-humorous, half-gruesome, each in turn as Raffles told me the story. At one period he had been very daringly drugged indeed, and, in his own words, “as dead as a man need be”; but he had left strict instructions that nobody but the nurse and “my devoted physician” should “lay a finger on me” afterwards; and by virtue of this proviso a library of books (largely acquired for the occasion) had been impiously interred at Kensal Green. Raffles had definitely undertaken not to trust me with the secret, and, but for my untoward appearance at the funeral (which he had attended for his own final satisfaction), I was assured and am convinced that he would have kept his promise to the letter. In explaining this he gave me the one explanation I desired, and in another moment we turned into Praed Street, Paddington.
@@ -4297,7 +4315,8 @@ My brother Ralph, who now lived with me on the edge of Ham Common, had come home
 “It must be my fault! She must have heard it from me,” said I self-reproachfully.
 
 ===Chinese===
-我的哥哥拉尔夫（Ralph）如今同我一起住在汉姆公地（Ham Common）边上，他是从澳大利亚回来的，眼睛染上了一种古怪的毛病，缘于长年暴露在那边的强烈炫光之下，一到露天便须戴上磨砂眼镜。他并没有典型殖民地客的那种红润面色，实则反倒苍白得出奇，不过据称航行途中他大半时日都困守舱位，而他那过早花白的头发更足以证明：丛林生涯的严酷，终究摧垮了一副原本结实的筋骨。我们的房东太太打头一天起就把我哥哥宠得没边，为他的身子焦心得不行，一心要请本地医生；拉尔夫却把那个行当咒骂了个遍，还专横地下令禁止她日后放任何一个医生进门，把好心的妇人吓得够呛。我只得替“这些殖民地客”的痛心偏见与暴烈言辞向她赔不是，好在老人家一哄便软。她对我哥哥一见倾心，为他做什么都嫌不够。也正是拜这位房东太太所赐，我此生头一回改口唤他拉尔夫——只因她开口把他说成、也当面称他“拉夫尔斯先生（Mr. Raffles）。”
+
+我的哥哥拉尔夫（Ralph）如今同我一起住在汉姆公地（Ham Common）边上，他是从澳大利亚回来的，眼睛染上了一种古怪的毛病，缘于长年暴露在那边的强烈炫光之下，一到露天便须戴上磨砂眼镜。他并没有典型殖民地客的那种红润面色，实则反倒苍白得出奇，不过据称航行途中他大半时日都困守舱位，而他那过早花白的头发更足以证明：丛林生涯的严酷，终究摧垮了一副原本结实的筋骨。我们的房东太太打头一天起就把我哥哥宠得没边，为他的身子焦心得不行，一心要请本地医生；拉尔夫却把那个行当咒骂了个遍，还专横地下令禁止她日后放任何一个医生进门，把好心的妇人吓得够呛。我只得替“这些殖民地客”的痛心偏见与暴烈言辞向她赔不是，好在老人家一哄便软。她对我哥哥一见倾心，为他做什么都嫌不够。也正是拜这位房东太太所赐，我此生头一回改口唤他拉尔夫——只因她开口把他说成、也当面称他“拉夫尔斯先生（Mr. Raffles）”。
 
 “这样可不行，”他对我说，“这个名字，一沾上就甩不掉。”
 
@@ -4518,9 +4537,10 @@ And I saw that Beefy’s ears were blue; but Raffles was feeling in his pockets 
 We lifted the plucky fellow into Raffles’s place in the pantry, locked the door on him, and put the key through the panel. Now was the moment for thinking of ourselves, and again that infernal mask which Raffles swore by came near the undoing of us both. We had reached the steps when we were hailed by a voice, not from without but from within, and I had just time to tear the accursed thing from Raffles’s face before he turned.
 
 ===Chinese===
+
 我看见比菲的耳朵已泛了青；拉夫尔斯一面说话，一面正在自己口袋里摸索。“现在让他喘口气吧，”他说罢，把手帕捂上那可怜少年的口鼻。他另一只手里握着一只空药瓶，那可怜的孩子头几声带着鼾音的喘息，便算暂时结果了他。哦，这实在歹毒，我那一份尤其歹毒：他必定早已昏沉透顶，才这么顺顺当当地走完了余下的路。我开篇便说过，此事我不以为荣；可借着把它一笔一画写出来的苦刑，这桩卑怯勾当的本相，比以往任何时候都更深地烙上了我的心头。我在自己身上——至少在当年的自己身上——看出了从前从未看得这般分明的东西。不过，容我先拿准了再说：同样的事，我断不会再来一遍。我丝毫没有掐毙这无辜少年的意思（也确实没有掐毙），一心只想把拉夫尔斯从他有生以来最绝望的困境里拔出来；况且说到底，这总比从背后给他一记闷棍强。通盘算来，我一个字也不改，这桩事，也不再哀声叹气地絮叨了。
 
-我们把这个有种的家伙抬进配膳室，安顿在拉夫尔斯方才的位置上，反锁了门，又把钥匙从门板豁口塞了出去。此刻该想想我们自己了，而拉夫尔斯奉为至宝的那张劳什子面具，又一次险些把我们俩一齐断送。我们已走到台阶，忽听得一声呼问——不来自外头，而来自里头——我刚来得及赶在他转身之前，把那可诅咒的物件从他脸上扯了下来。
+我们把这个有种的家伙抬进配膳室，安顿在拉夫尔斯方才的位置上，反锁了门，又把钥匙从门板豁口塞了进去。此刻该想想我们自己了，而拉夫尔斯奉为至宝的那张劳什子面具，又一次险些把我们俩一齐断送。我们已走到台阶，忽听得一声呼问——不来自外头，而来自里头——我刚来得及赶在他转身之前，把那可诅咒的物件从他脸上扯了下来。
 
 ===Original===
 A stout man with a blonde moustache was on the stairs, in his pyjamas like the boys.
@@ -4703,13 +4723,14 @@ Now, I have said that it was a very misty night (hence the whole thing), and als
 A hill seems endless in the dark, for you cannot see the end, and with the patter of bare feet gaining on us, I thought this one could have no end at all. Of course the boys could charge up it quicker than we could pedal, but I even heard the voice of their stout instructor growing louder through the mist.
 
 ===Chinese===
+
 “那就咬牙骑下去。这也怪不得你。可这坡真够魔鬼的！”
 
 “他们来了！”
 
 “来便来，”拉夫尔斯说着，挥了挥电筒——那还是我们仅有的一盏灯。
 
-黑暗里的山丘仿佛没有尽头，因为你望不见尽头；耳听得赤脚的啪嗒声步步进逼，我直疑心这一座压根儿就没有尽头。孩子们冲上坡，自然比我们蹬车快，可我连他们那位胖导师的嗓门，也正穿过雾气，一阵响似一阵。
+黑暗里的山丘仿佛没有尽头，因为你望不见尽头；耳听得赤脚的啪嗒声步步进逼，我直疑心这一座压根儿就没有尽头。孩子们冲上坡，自然比我们蹬车快，可我连他们那位胖导师的嗓门也听见了，正穿过雾气，一阵响似一阵。
 
 ===Original===
 “Oh, to think I’ve let you in for this!” I groaned, my head over the handlebars, every ounce of my weight first on one foot and then on the other. I glanced at Raffles, and in the white light of his torch he was doing it all with his ankles, exactly as though he had been riding in a Gymkhana.
@@ -5115,11 +5136,12 @@ Not a word from Raffles, and none, you may be sure, from me. Then suddenly Belli
 A trooper saluted him some yards further on, and looked evilly at us as we followed with our loot. It was Corporal Connal of ours, and the thought of him takes my mind off the certainly gallant captain who only that day had joined our division with the reinforcements. I could not stand the man myself. He added soda-water to our whiskey in his tent, and would only keep a couple of bottles when we came away. Softened by the spirit, to which disuse made us all a little sensitive, our officer was soon convinced of the honest part that we were playing for once, and for fifty minutes of the hour we spent with him he and Raffles talked cricket without a break. On parting they even shook hands; that was Long John in the captain’s head; but the snob never addressed a syllable to me.
 
 ===Chinese===
+
 “可你瞧瞧这些，”他说；他自己看着看着，那张火辣脸上的浅色眼睛竟融化了。“我帐篷里还备着斯帕克莱特汽水机（Sparklets），”他叹口气。“兑上一杯，你们顶多一分钟！”
 
 拉夫尔斯一言不发；我嘛，不用说你也能料到，同样一言不发。随后贝林厄姆忽然告诉我他的帐篷在哪儿，又补一句说，我们这案子值得认真考虑；他朝那方向大步走去，再没说一个字，直到阳光把我们隔开几步。
 
-他把头也不回，话甩过肩来：“这好东西你们可以带上，不过我劝你们还是搁回原处去。”
+他头也不回，把话甩过肩来：“这好东西你们可以带上，不过我劝你们还是搁回原处去。”
 
 再走几步，一名骑兵向他敬礼，在我们带着赃物跟上去时，恶狠狠地打量我们。那正是我们队的康纳尔下士。一想到他，我的心便从那位确乎英勇的上尉身上挪开了——那位上尉，就是当天随增援部队编入我们师的。我自己也受不了那家伙。他在帐篷里往我们的威士忌里兑苏打水，等我们告辞时，也只肯留下两瓶。酒精软化了这位军官——久违了杯中之物，我们都有些不胜酒力——他不久便信了：这一回，我们扮的可是诚实角色。同他相处的一个钟头里，有五十分钟，他和拉夫尔斯不间断地谈板球。临别他们竟还握了手——那是“朗约翰”在上尉脑袋里使的劲；可那位势利眼，自始至终没对我吐过一个音节。
 
@@ -5329,11 +5351,12 @@ I have avoided speaking of my wound before I need, and from the preceding pages 
 The bullet went clean through my thigh, drilling the bone, but happily missing the sciatic nerve; thus the mere pain was less than it might have been, but of course I went over in a light-brown heap. We were advancing on our stomachs to take the hill, and thus extend our position, and it was at this point that the fire became too heavy for us, so that for hours (in the event) we moved neither forward nor back. But it was not a minute before Raffles came to me through the whistling scud, and in another I was on my back behind a shallow rock, with him kneeling over me and unrolling my bandage in the teeth of that murderous fire. It was on the knees of the gods, he said, when I begged him to bend lower, but for the moment I thought his tone as changed as his face had been earlier in the morning. To oblige me, however, he took more care; and, when he had done all that one comrade could for another, he did avail himself of the cover he had found for me. So there we lay together on the veldt, under blinding sun and withering fire, and I suppose it is the veldt that I should describe, as it swims and flickers before wounded eyes. I shut mine to bring it back, but all that comes is the keen brown face of Raffles, still a shade paler than its wont; now bending to sight and fire; now peering to see results, brows raised, eyes widened; anon turning to me with the word to set my tight lips grinning. He was talking all the time, but for my sake, and I knew it. Can you wonder that I could not see an inch beyond him? He was the battle to me then; he is the whole war to me as I look back now.
 
 ===Chinese===
+
 太阳还没升到敌人据守的山头多高，康纳尔下士已为他的罪付出了代价。针对他的旁证确凿有余，此外还有拉夫尔斯和我两人的直接证词；那恶棍终于被枪决了，仪式简省，忏悔的余地更少。而这就是那一整天里唯一的好事——那一日天光破晓时，我们还藏在俯瞰干沟的灌木后；到了正午，就轮到我自己了。
 
 不到必要，我一路避着不谈我的伤；读过上文诸页，诸位不会想到，我从此落下了终身微跛。诸位很快就会明白，我为何不急于重提那桩事。从前我总以为，为祖国的服役受的伤，是一个人能赢得的最骄傲的战利品。可如今，一生里每个早晨，一见我这伤，心里就发沉；一则，它得怪我自己挑掩体的眼太慢——挑掩体这门功夫，我们那支坚韧的小部队偏偏个个是行家，这不更坐实了我的无能么。
 
-子弹干净地洞穿我的大腿，钻透了骨头，万幸避开了坐骨神经；因此单论疼痛，本该比实际轻些，可我自然还是一头栽倒，堆作一团浅褐色。我们正匍匐着推进，要拿下那座山、顺势扩展阵地，恰恰在此处，火力重得叫我们抬不起头，于是（结局便是）几个钟头里，我们进不得也退不得。可不出一分钟，拉夫尔斯便穿过呼啸的弹雨来到我跟前；再一转瞬，我已仰面躺在一块浅岩之后，他跪伏在我身上，迎着那杀气腾腾的火力，为我展开绷带。我求他伏得更低些，他说，这全悬在诸神的膝上；可这一瞬，我只觉得他的语气变了，一如那天早晨他的面容变过那样。不过为迁就我，他还是多加小心；待他把一个同伴能为另一个做的都做了，他这才用了他替我寻到的掩体。于是我们就这样并排躺在草原上，头顶是灼目的太阳，耳边是枯萎般的火网。我想，我该描写的正是那片草原，它在我受伤的眼前浮动、闪烁。我闭上眼睛想把草原唤回来，可回来的只有拉夫尔斯那张精悍的褐色面孔，比平日还要苍白一分；时而弯身瞄准、射击；时而探头察看战果，眉峰扬起，双眼睁大；忽而又转向我，说一句话，逗得我紧抿的嘴唇咧开。他一直在说话，全为了我，我知道。你还能怪我视野里除了他一寸也望不见别的么？那时，他就是整场战役；如今回望，他就是整场战争。
+子弹干净地洞穿我的大腿，钻透了骨头，万幸避开了坐骨神经；因此单论疼痛，本该比实际轻些，可我自然还是一头栽倒，堆作一团浅褐色。我们正匍匐着推进，要拿下那座山、顺势扩展阵地，恰恰在此处，火力重得叫我们抬不起头，于是（结局便是）几个钟头里，我们进不得也退不得。可不出一分钟，拉夫尔斯便穿过呼啸的弹雨来到我跟前；再一转瞬，我已仰面躺在一块浅岩之后，他跪伏在我身上，迎着那杀气腾腾的火力，为我展开绷带。我求他伏得更低些，他说，这全悬在诸神的膝上；可这一瞬，我只觉得他的语气变了，一如那天早晨他的面容变过那样。不过为迁就我，他还是多加小心；待他把一个同伴能为另一个做的都做了，他这才用了他替我寻到的掩体。于是我们就这样并排躺在草原上，头顶是灼目的太阳，耳边是猛烈的火网。我想，我该描写的正是那片草原，它在我受伤的眼前浮动、闪烁。我闭上眼睛想把草原唤回来，可回来的只有拉夫尔斯那张精悍的褐色面孔，比平日还要苍白一分；时而弯身瞄准、射击；时而探头察看战果，眉峰扬起，双眼睁大；忽而又转向我，说一句话，逗得我紧抿的嘴唇咧开。他一直在说话，全为了我，我知道。你还能怪我视野里除了他一寸也望不见别的么？那时，他就是整场战役；如今回望，他就是整场战争。
 
 ===Original===
 “Feel equal to a cigarette? It will buck you up, Bunny. No, that one in the silver paper, I’ve hoarded it for this. Here’s a light; and so Bunny takes the Sullivan! All honor to the sporting rabbit!”
@@ -5429,9 +5452,10 @@ Yes, his voice was sad; but that was all; the vibration must have been in me.
 “I know you have, old chap,” said I.
 
 ===Chinese===
+
 是他的声音颤了颤，还是我错觉？疼痛的波浪和失血正跟我的感官变戏法：忽而感官统统麻木，独独那条腿活着、突突地跳；忽而那条腿整个没了，其余每一部分却比平日的全部知觉加起来还要敏锐。而魔鬼的乐队一刻不停地在我四周演奏，各类魔器俱全——诸般乐声，你们在每一份报纸上都已被迫亲耳领教过了。可我听见的，只有拉夫尔斯说话。
 
-“我过的这场好日子，邦尼。”
+“我真过了一段好日子，邦尼。”
 
 不错，他的声音是悲的；但也仅此而已；那颤音必定在我自己身上。
 

@@ -70,7 +70,8 @@ Breton looked at his companion with interest.
 “But﻿—you don’t know what Rathbury’s line is,” he remarked.
 
 ===Chinese===
-“我想过去那边打听打听，”斯帕戈答道。“要是您肯劳驾——”
+
+“我想过去那边打听打听，”斯帕戈答道。“要是你肯劳驾——”
 
 “哦，我跟你一起去！”布雷顿爽快地应道。“这桩事我跟你一样上心，斯帕戈！我想知道这个马伯里是谁，他身上怎么会有我的姓名住址。话说回来，要是在我这行里我是个响当当的人物，你知道，那——”
 
@@ -92,6 +93,7 @@ Breton started.
 “By Jove!” he exclaimed. “I﻿—I never thought of that. You﻿—you really think he was coming to me when he was struck down?”
 
 ===Chinese===
+
 “我知道，”斯帕戈说。“拉思伯里已经去查昨晚马伯里离开盎格鲁-东方旅馆时，同他一道走的那个男人是什么人了。那就是他那条线。”
 
 “那你想——？”
@@ -100,7 +102,7 @@ Breton started.
 
 布雷顿猛地一怔。
 
-“天哪！”他叫道。“我——我从没往这上头想过。你——你真觉得，他被打倒的时候是冲着你来的？”
+“天哪！”他叫道。“我——我从没往这上头想过。你——你真觉得，他被打倒的时候是冲着我来的？”
 
 ===Original===
 “Certain. Hadn’t he got an address in the Temple? Wasn’t he in the Temple? Of course, he was trying to find you.”

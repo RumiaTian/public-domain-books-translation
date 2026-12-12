@@ -22,7 +22,8 @@ I said, "What the hell, they've been talking about creatures skidding along the 
 Jimmy Robbons (pardon me, James Abram Robbons) was the one who pushed me into that position. He was always nuts on mountain climbing, you see. He was the one who knew all about how the Tibetans wouldn't go near Everest because it was the mountain of the gods, he could quote me every mysterious manlike footprint ever reported in the ice 25,000 feet up, he knew by heart every tall story about the spindly white creatures, speeding along the crags just over the last heartbreaking camp which the climbers had managed to establish.
 
 ===Chinese===
-把我推到这个位置上去的，正是吉米·罗本斯（Jimmy Robbons）——请原谅，是詹姆斯·艾布拉姆·罗本斯（James Abram Robbons）。你也知道，他一向对登山着了魔。下面这些事他全部门儿清：藏人为何不肯靠近珠穆朗玛峰，因为那是神之山；冰层里 25,000 英尺的高处所报道过的每一个神秘类人脚印，他都能给我如数家珍地一一背出来；登山队好不容易才在最后一座令人心碎的营地之上扎下营帐，而就在那座营帐上方的峭壁之间，那些细长雪白的生物飞速掠过——每一个离奇的传闻，他都烂熟于心。
+
+把我推到这个位置上去的，正是吉米·罗本斯（Jimmy Robbons）——请原谅，是詹姆斯·艾布拉姆·罗本斯（James Abram Robbons）。你也知道，他一向对登山着了魔。下面这些事他全部门儿清：藏人为何不肯靠近珠穆朗玛峰，因为那是神之山；冰层里 25,000 英尺的高处所报道过的每一个神秘类人脚印，他都能给我如数家珍地一一背出来；在登山队好不容易才扎下的最后一座令人心碎的营地上方，那些细长雪白的生物在峭壁间飞速掠过——每一个离奇的传闻，他都烂熟于心。
 
 ===Original===
 It's good to have one enthusiastic creature of the sort at Planetary Survey headquarters.
@@ -136,9 +137,8 @@ Jimmy shrugged and said, "They've been trying to climb Mt. Everest for forty yea
 It took time to get the Air Force to listen and to agree to send a plane and by that time Jimmy Robbons had swivelled his mind to the point where he volunteered to be the one to land on Everest's peak. "After all," he said in half a whisper, "I'd be the first man ever to stand there."
 
 ===Chinese===
-花了好一阵子，才让空军那边听进去，并同意派一架飞机；而到那时，吉米·罗本斯已经把脑筋拧到了这个地步——他主动请缨，要做那个降落在珠穆朗玛峰峰顶上的人。「毕竟，」他压低声音，半是耳语地说，「我会是有史以来第一个站在那儿的人。」
 
----
+花了好一阵子，才让空军那边听进去，并同意派一架飞机；而到那时，吉米·罗本斯已经把脑筋拧到了这个地步——他主动请缨，要做那个降落在珠穆朗玛峰峰顶上的人。「毕竟，」他压低声音，半是耳语地说，「我会是有史以来第一个站在那儿的人。」
 
 ===Original===
 That's the beginning of the story. The story itself can be told very simply, and in far fewer words.
@@ -180,9 +180,8 @@ The plane went back up two weeks later to see if they could spot his body. I don
 They didn't find his body, but they did find a smoke signal; curling up in the thin air and whipping away in the gusts. They let down a grapple and Jimmy came up, still in his spacesuit, looking like hell, but definitely alive.
 
 ===Chinese===
-他们没找到他的尸体，却看到了一个烟火信号——在稀薄的空气中袅袅升起，又被阵风撕扯着卷散。他们放下一只抓钩，把吉米拉了上来，他还穿着太空服，模样狼狈不堪，却确确实实还活着。
 
----
+他们没找到他的尸体，却看到了一个烟火信号——在稀薄的空气中袅袅升起，又被阵风撕扯着卷散。他们放下一只抓钩，把吉米拉了上来，他还穿着太空服，模样狼狈不堪，却确确实实还活着。
 
 ===Original===
 The P.S. to the story involves my visit to the hospital last week to see him. He was recovering very slowly. The doctors said shock, they said exhaustion, but Jimmy's eyes said a lot more.
@@ -206,7 +205,8 @@ I said. "How about it, Jimmy, you haven't talked to the reporters, you haven't t
 "Sure you have," I said. "You lived on top of Mt. Everest during a two-week blizzard. You didn't do that by yourself, not with all the supplies we dumped along with you. Who helped you, Jimmie boy?"
 
 ===Chinese===
-「你当然有，」我说，「你在珠穆朗玛峰的顶上，熬过了一场两星期的暴风雪。你不是一个人熬过来的——我们在你身边空投了那么多补给。是谁帮了你，吉米老弟？」
+
+「你当然有，」我说，「你在珠穆朗玛峰的顶上，熬过了一场两星期的暴风雪。就算有我们一起空投给你的那些补给，你也不可能一个人熬过来。是谁帮了你，吉米老弟？」
 
 ===Original===
 I guess he knew there was no use trying to bluff. Or maybe he was anxious to get it off his mind. He said, "They're intelligent, boss. They compressed air for me. They set up a little power pack to keep me warm. They set up the smoke signal when they spotted the airplane coming back."
@@ -266,7 +266,8 @@ I said, "Easy, boy. Take it easy. What on Earth are these creatures?"
 And he said, "What do you suppose would be so adapted to thin air and subzero cold that Everest would be the only livable place on Earth to them? That's the whole point. They're nothing at all on Earth. They're Martians."
 
 ===Chinese===
-于是他说：「你想想，有什么东西能如此适应稀薄的空气和零下的严寒，以至于对它们来说，珠穆朗玛峰成了地球上唯一能居住的地方？这正是关键所在。它们在地球上根本什么都不是。它们是火星人。」
+
+于是他说：「你想想，有什么东西能如此适应稀薄的空气和零下的严寒，以至于对它们来说，珠穆朗玛峰成了地球上唯一能居住的地方？这正是关键所在。它们压根就不是地球上的东西。它们是火星人。」
 
 ===Original===
 And that's it.

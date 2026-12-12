@@ -213,7 +213,7 @@ About a dozen danseuses in their white dresses danced and attitudinized in the r
 
 从每一片奇境、每一处遥远的家园，
 
-采一献奉献，献给你灵魂所渴慕的她。
+采一份奉献，献给你灵魂所渴慕的她。
 
 由此引出一连串动人而极有教益的透视画，描绘阿勒忒斯的游历：
 

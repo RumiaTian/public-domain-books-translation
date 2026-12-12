@@ -6,9 +6,9 @@ It must be remembered that I had spent all my leisure during the winter in readi
 By the middle of the afternoon Mr. Jones appeared, and I was glad to see him, for there were some kinds of work about which I wanted his advice. At one end of the garden were several rows of blackcap raspberry bushes, which had grown into an awful snarl. The old canes that had borne fruit the previous season were still standing, ragged and unsightly; the new stalks that would bear the coming season sprawled in every direction; and I had found that many tips of the branches had grown fast in the ground. I took my neighbor to see this briery wilderness, and asked his advice.
 
 ===Chinese===
-要说明的是，整个冬天，我一有闲暇便用来读书，研究我们乡下生计这个难题。因此我知道，三月是修剪果树的最好月份，对这门活计该怎么做，心里也已有相当准确的底稿。老贾米森先生（Mr. Jamison）直到去世前两三年，都一直把这件事料理得十分周到，所以留给我做的，无非是锯掉近来枯死的枝子，剔去粗枝上无用的萌条。离开城里之前，我已备齐了自己盘算必定用得着的工具；又在棚子底下找到一架梯子，便劲头十足地朝果树动起手来。风已经差不多停息，我知道，在这个多风的月份里，每一个无风的日子都必须充分利用。温妮（Winnie）和鲍勃西（Bobsey）先在一旁疯玩了一阵，随后断定，把我剪下的枝条捡拢来堆成一堆，同别的玩耍一样有趣，于是我又有了帮手。
+要说明的是，整个冬天，我一有闲暇便用来读书，研究我们乡下生计这个难题。因此我知道，三月是修剪果树的最好月份，对这门活计该怎么做，心里也已有相当准确的底稿。老贾米森先生直到去世前两三年，都一直把这件事料理得十分周到，所以留给我做的，无非是锯掉近来枯死的枝子，剔去粗枝上无用的萌条。离开城里之前，我已备齐了自己盘算必定用得着的工具；又在棚子底下找到一架梯子，便劲头十足地朝果树动起手来。风已经差不多停息，我知道，在这个多风的月份里，每一个无风的日子都必须充分利用。温妮和鲍勃西先在一旁疯玩了一阵，随后断定，把我剪下的枝条捡拢来堆成一堆，同别的玩耍一样有趣，于是我又有了帮手。
 
-到午后过半时分，琼斯先生（Mr. Jones）来了，我见他很高兴，因为有几种活计正想向他讨教。园子一头长着几行黑帽树莓（blackcap raspberry），已经纠缠成一大团乱麻。上一季结过果的老枝还立在那儿，蓬乱不雅观；要应接下来一季的新枝则四下里横生蔓长；我还发现许多枝梢已经在土里扎牢了根。我领着这位邻人去看这一片荆棘丛生的荒地，向他讨主意。
+到午后过半时分，琼斯先生来了，我见他很高兴，因为有几种活计正想向他讨教。园子一头长着几行黑帽树莓（blackcap raspberry），已经纠缠成一大团乱麻。上一季结过果的老枝还立在那儿，蓬乱不雅观；要应接下来一季的新枝则四下里横生蔓长；我还发现许多枝梢已经在土里扎牢了根。我领着这位邻人去看这一片荆棘丛生的荒地，向他讨主意。
 
 ===Original===
 “Have you got a pair of pruning nippers?” he asked.
@@ -20,7 +20,7 @@ Taking the nippers, Mr. Jones snipped off from one third to one half the length 
 ===Chinese===
 “你有一副修枝剪吗？”他问。
 
-进屋去取剪子之前，我先吹了一声尖利的哨子召唤默顿（Merton），因为琼斯先生要说的话，我也想让他一字不落地听到。我随身带着一只小金属哨：吹一声是叫默顿，两声是叫温妮，三声是叫鲍勃西；他们听见召唤，就得撒开腿尽快赶来。
+进屋去取剪子之前，我先吹了一声尖利的哨子召唤默顿，因为琼斯先生要说的话，我也想让他一字不落地听到。我随身带着一只小金属哨：吹一声是叫默顿，两声是叫温妮，三声是叫鲍勃西；他们听见召唤，就得撒开腿尽快赶来。
 
 琼斯先生接过修枝剪，从一丛树上把枝条剪短三分之一到二分之一，又把枯死的老枝剔除掉。
 
@@ -92,7 +92,7 @@ Having reached the patch, we found almost as bad a tangle as in the blackcap pat
 
 “那么这些枝子该怎么修剪？”我问。
 
-“这个要看情形。你要果子出得早，就由它们照现在的样子长着；你要莓子结得大，就把枝子剪掉三分之一。我想想。这儿有五行高地耐寒（Highland Hardy）；味道差劲得很；可是成熟得那么早，倒常常最来钱。让它们保留整根的枝条，你要是能从谷仓场院刮拢些细粪肥，好好铺上一层作追肥，莓子就能长得大些。其余那几行卡思伯特（Cuthbert）、雷兰斯（Reliance）和特纳（Turner），把枝条剪去三分之一，结的果子会比多留枝干多得多。剪短了莓子就大，这样价钱兴许就跟早熟的卖得一样好了。”
+“这个要看情形。你要果子出得早，就由它们照现在的样子长着；你要莓子结得大，就把枝子剪掉三分之一。我想想。这儿有五行海兰哈迪（Highland Hardy）；味道差劲得很；可是成熟得那么早，倒常常最来钱。让它们保留整根的枝条，你要是能从谷仓场院刮拢些细粪肥，好好铺上一层作追肥，莓子就能长得大些。其余那几行卡思伯特（Cuthbert）、雷兰斯（Reliance）和特纳（Turner），把枝条剪去三分之一，结的果子会比多留枝干多得多。剪短了莓子就大，这样价钱兴许就跟早熟的卖得一样好了。”
 
 ===Original===
 “Well, Merton, this all accords with what I’ve read, only Mr. Jones makes it much clearer. I think we know how to go to work now, and surely there’s plenty to do.”

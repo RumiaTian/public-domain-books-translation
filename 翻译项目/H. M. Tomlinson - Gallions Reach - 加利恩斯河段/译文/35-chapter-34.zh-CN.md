@@ -216,7 +216,8 @@ He was examining the gun. “I don’t like to lose it, but I suppose it must go
 They had the maps spread out on the floor, and kneeled to them. Colet began to come down to some considerations which he had not supposed were in the journey. It looked a formidable distance, on the chart, and the greater length of it was supported by very few names. It would have been a different affair, Colet saw then, to do that with Norrie; who indeed, began to grow interested as he worked it out, as though he were projecting a new and spacious experience for himself. He lost himself in it. They were rolling up the charts, and putting them into rubber bags, when Mr. Parsell began to come their way. Norrie studied him deliberately.
 
 ===Chinese===
-他们把地图摊在地上，跪着俯看。科利特这才开始掂量起一些事情，是他原先不曾想见会在这趟旅程里的。在图上，那是一段令人生畏的路程，而且大半段路，撑得起名字的地方寥寥无几。科利特那时才看明白，这一路若是同诺里走，会是另一番光景；而诺里当真，在推演路线时渐渐起了兴致，仿佛在给自己筹划一场崭新而开阔的经历。他沉进里面去了。他们正把海图卷起、装进橡胶袋，帕塞尔先生朝他们这边走来了。诺里从容不迫地端详着他。
+
+他们把地图摊在地上，跪着俯看。科利特这才开始掂量起一些事情，是他原先不曾想见会在这趟旅程里的。在图上，那是一段令人生畏的路程，而且大半段路，撑得起名字的地方寥寥无几。科利特那时才看明白，这一路若是同诺里走，会是另一番光景；而诺里当真，在推演路线时渐渐起了兴致，仿佛在给自己筹划一场崭新而开阔的经历。他沉进里面去了。他们正把地图卷起、装进橡胶袋，帕塞尔先生朝他们这边走来了。诺里从容不迫地端详着他。
 
 ===Original===
 “Listen. Don’t let that man linger. Make him get along, short of breaking him. He’ll want to sit down and become a native. Bully him. Don’t forget. Bully him. Win his respect. It’s the only way to treat a great scientist who doesn’t know where he is. He’ll never listen to reason. Order him about till he cries. If you get down to the coast you know the people who know me.﻿ ﻿… Here, the men are waiting.”

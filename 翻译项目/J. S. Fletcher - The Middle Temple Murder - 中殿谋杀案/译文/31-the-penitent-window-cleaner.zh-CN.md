@@ -24,13 +24,14 @@ That afternoon Spargo had another of his momentous interviews with his proprieto
 “Whoever comes here with any tale of a stick will have to prove to me how he or she got the stick and what was done with the stick,” said Spargo. “I haven’t the least doubt that that stick was stolen or taken away from Aylmore’s rooms in Fountain Court, and that it got into the hands of﻿—”
 
 ===Chinese===
+
 “你当真指望靠这则启事探到什么消息？”布雷顿问——那篇前景可观的启事见报当天中午时分，他走进了斯帕戈的房间。“你当真这么指望？”
 
 “不用等今天过完，”斯帕戈胸有成竹地说，“一千英镑悬赏里头的魔力，比你想象的要大，布雷顿。午夜之前，我就会拿到那根手杖的来历。”
 
 “可你怎么知道自己不会被人蒙混？”布雷顿提示道，“随便谁都可以自称偷了那根手杖。”
 
-“不管谁来这儿讲什么手杖的故事，都得向我证明他或她是怎么弄到手杖的、又拿它做了什么，”斯帕戈说，“我丝毫不怀疑，那根手杖是从艾尔莫尔在泉水庭院的房间里被人偷走或拿走的，而且它落进了——
+“不管谁来这儿讲什么手杖的故事，都得向我证明他或她是怎么弄到手杖的、又拿它做了什么，”斯帕戈说，“我丝毫不怀疑，那根手杖是从艾尔莫尔在泉水庭院的房间里被人偷走或拿走的，而且它落进了——”
 
 ===Original===
 “Yes, of whom?”

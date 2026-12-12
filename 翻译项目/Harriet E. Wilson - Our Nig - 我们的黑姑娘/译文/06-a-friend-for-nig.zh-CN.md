@@ -32,7 +32,7 @@
 > — Byron
 
 ===Chinese===
-> "我青春的时辰啊！当我在胸中
+> “我青春的时辰啊！当我在胸中
  
 
  被教养着去爱一位陌生人，友谊令我蒙福；——
@@ -59,7 +59,7 @@
  青春的唇边没有粉饰的言辞，
  
 
- 没有靠欺诈换来的昂贵学问。"
+ 没有靠欺诈换来的昂贵学问。”
 > ——拜伦
 
 ===Original===
@@ -150,7 +150,7 @@ Aunt Abby had a glimpse of Nig as she passed out of the yard; but to arrest her,
 ===Chinese===
 “我有什么法子？女人统治着这世界，连同世上的一切。”
 
-“要是我，就该自己当家做主，约翰。”——
+“要是我，就该自己当家做主，约翰——”
 
 “同时还住进地狱里去。”贝尔蒙特先生补了一句。
 
@@ -274,7 +274,7 @@ Just then Fido came running up, and Jack exclaimed, "Fido knows where she is, I'
 
 “我也这么想。”他父亲说，“可咱们若斗不过它，就还是摸不着头脑。女主人不许它做的事，它是决不肯做的。”
 
-“我有法子对付它。”杰克说。他从还摆着饭菜的桌上拿了一只盘子，喊道：“菲多！菲多！弗拉多要吃晚饭了。来！”杰克起步就走，狗跟在后面，很快便蹦跳着跑到前头，远远地、远远地窜进田野，越过石墙，钻过栅栏，进了一片沼泽地。杰克紧随其后，不多时便望见了远远落在后面的詹姆斯，他正连哄带拽地带着弗拉多往回走。
+“我有法子对付它。”杰克说。他从还摆着饭菜的桌上拿了一只盘子，喊道：“菲多！菲多！弗拉多要吃晚饭了。来！”杰克起步就走，狗跟在后面，很快便蹦跳着跑到前头，远远地、远远地窜进田野，越过石墙，钻过栅栏，进了一片沼泽地。杰克紧紧跟上，不多时便连哄带拽地带着弗拉多，出现在远远落在后面的詹姆斯眼前。
 
 ===Original===
 A frail child, driven from shelter by the cruelty of his mother, was an object of interest to James. They persuaded her to go home with them, warmed her by the kitchen fire, gave her a good supper, and took her with them into the sitting-room.
@@ -358,6 +358,6 @@ James led her into Aunt Abby's, where he knew they were welcome. They chatted aw
 
 “为什么不喜欢？”
 
-“因为他把她造成白的，把我造成黑的。他为什么不把咱们*俩*都造成白的？”
+“因为他把她造成白的，把我造成黑的。他为什么不把我们*俩*都造成白的？”
 
 “我不知道；快睡吧，睡一觉明早就会好些。”对她这些难解的追问，他只能这样回答。她过了许久才睡着；而詹姆斯也过了好些天，才有心思去探访旧日的同伴和朋友。

@@ -9,7 +9,7 @@ May Nuttall expressed her perplexity in a letter:
 ===Chinese===
 梅·纳托尔在一封信里写下了她的困惑：
 > 亲爱的弗兰克：
-> 昨晚出了一件不得了的事。十一点前后我在锡尔弗斯巷，刚看完最后一位病人，一个男人从我身边走过，进了其中一栋房子——当时我想，不是左边最后一栋，就是倒数第二栋。现在我弄清了，是倒数第二栋。那准是科尔先生无疑，因为我不但看清了他的脸，还看见他拎着那根他惯用的蛇木手杖。
+> 昨晚出了一件不得了的事。十一点前后我在西尔弗斯巷，刚看完最后一位病人，一个男人从我身边走过，进了其中一栋房子——当时我想，不是左边最后一栋，就是倒数第二栋。现在我弄清了，是倒数第二栋。那准是科尔先生无疑，因为我不但看清了他的脸，还看见他拎着那根他惯用的蛇木手杖。
 > 我得承认，我的好奇心重得可以，竟去打听起来。我发觉他是这儿的常客，可谁也说不清他来做什么。最后一栋住着两户人家，都是顶没意思的人；倒数第二栋空着，只有一间屋子显然是科尔先生用的。巷子里的住户没有一个认识科尔先生，也没人见过他。那栋空楼底下的房间看样子一直锁着，对门的一个女人告诉给我通风报信的汤普森——就是我下贫民窟时总陪我的那个人，你该记得——说这位先生有时来，就用那间屋，而且每次都是自己动手打扫。屋里陈设好不到哪儿去，而且他显然从不在那儿过夜。
 > 这事儿难道不离奇吗？请告诉我你是怎么想的——
 
@@ -22,7 +22,7 @@ The manager nodded cheerily as Frank came in and closed the door behind him.
 
 ===Chinese===
 弗兰克·梅里尔放下信，慢慢装满烟斗。他百思不解，无论当时还是在去银行的路上，都没想出个所以然。
-他是伦敦西诸郡银行皮卡迪利分行的会计，很少有余闲去管职务之外的难题。可是科尔竟在伦敦贫民窟里神秘现身——往轻里说也够蹊跷——这个念头不止一次打断了他的工作。
+他是伦敦西部各县银行皮卡迪利分行的会计，很少有余闲去管职务之外的难题。可是科尔竟在伦敦贫民窟里神秘现身——往轻里说也够蹊跷——这个念头不止一次打断了他的工作。
 他正往账上记几笔交易，经理派人来叫他。弗兰克·梅里尔在银行里虽然职位并不怎么显赫，地位却非常特殊，足以让他从上司那里得到比普通职员更多的照拂。他叔叔在这家银行里有股份，人人都说，派弗兰克来，一来是替自家亲戚看住利益，二来也是让他预先见习，好接手约翰·米尼特有朝一日留给继承人的那份大家业。
 弗兰克进来随手关门，经理快活地朝他点点头。
 “早上好，梅里尔先生，”上司说，“我想跟你谈谈霍兰先生的账户。你说过前几天他来过。”
@@ -53,7 +53,7 @@ Frank looked at the sprawling signature and smiled.
 他把一张支票推过桌面。
 “刚进来的一张六万镑的来人支票，是付给联合矿业公司的购矿余款。他们为什么就不能收普普通通的划线支票，只有天晓得！”
 弗兰克瞧着那个龙飞凤舞的签名，笑了。
-“你瞧，叔叔得维持他的名声，”他好脾气地说，“‘现钱米尼特’这个绰号可不是白叫的。”
+“你瞧，叔叔得维持他的名声，”他好脾气地说，“‘现款米尼特’这个绰号可不是白叫的。”
 
 ===Original===
 The manager made a little grimace.
@@ -147,7 +147,7 @@ Frank’s answer was a grim smile.
 “I have no particular reason for not liking him,” said the other. “Possibly I am being constitutionally uncharitable. He is not the type of man I greatly care for. He possesses all the virtues, according to uncle, spends his days and nights almost slavishly working for his employer. Oh, yes, I know what you are going to say; that is a very fine quality in a young man, and honestly I agree with you, only it doesn’t seem natural. I don’t suppose anybody works as hard as I or takes as much interest in his work, yet I have no particular anxiety to carry it on after business hours.”
 
 ===Chinese===
-“科尔先生当然是你叔叔的代表，”布兰登接着说，对道谢的人微微颔首致意，“你叔叔只要躲得开，从不肯进董事会，自从在这家银行入了这么大的股分，除了他的律师，也从没让别人替他出面过。其实我看，科尔先生这趟来，一半是照管你叔叔的账户，一半也是来查这家分行的底细。科尔是第一流的生意人，对吧？”
+“科尔先生当然是你叔叔的代表，”布兰登接着说，对道谢的人微微颔首致意，“你叔叔只要躲得开，从不肯进董事会，自从在这家银行入了这么大的股份，除了他的律师，也从没让别人替他出面过。其实我看，科尔先生这趟来，一半是照管你叔叔的账户，一半也是来查这家分行的底细。科尔是第一流的生意人，对吧？”
 弗兰克的回答是一丝冷笑。
 “出色得很！”他干巴巴地说，“科学头脑嫁接在一副罕见的生意手段上。”
 “你不喜欢他？”

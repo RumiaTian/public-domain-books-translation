@@ -8,7 +8,7 @@ The two speakers were standing on the deck of the *Dark Lady*, and three yards a
 ===Chinese===
 “快看莱克斯顿太太！她是不是美极了，迈尔斯？”
 
-“是啊，贝拉（Bella）——而且我真心相信，她人有多美，心肠就有多好。”回答里带着几分玩笑。
+“是啊，贝拉——而且我真心相信，她人有多美，心肠就有多好。”回答里带着几分玩笑。
 
 看她？打从艾薇今天早上走出舱房起，拉什沃思做的差不多就只有这一件事。
 
@@ -27,7 +27,7 @@ Bella Dale smiled and shook her head. “If you want me to make friends with her
 
 “你能不能跟她提一句，就说她天生丽质，不涂唇膏胭脂也够漂亮了？我倒希望你能告诉她，那些东西搁在游艇上，不知怎么总显得不像样。”
 
-贝拉·戴尔（Bella Dale）莞尔摇头。“你要是想让我跟她交朋友，拿这个开场可就太糟了——”
+贝拉·戴尔莞尔摇头。“你要是想让我跟她交朋友，拿这个开场可就太糟了——”
 
 ===Original===
 He said suddenly, “I am afraid Lady Dale doesn’t care for Mrs. Lexton?”
@@ -36,13 +36,13 @@ The colour deepened in his companion’s cheeks, and she looked embarrassed.
 Bella Dale was uncomfortably aware that her mother had taken an instant dislike to Ivy Lexton on the evening they had first met at the Savoy; and she knew that Lady Dale’s feeling had increased, rather than lessened, since the Lextons had joined Miles Rushworth’s yacht, for she had exclaimed to her daughter in the privacy of their stateroom: “It’s foolish to be too good-natured, Bella. That young woman is a regular little minx!”
 
 ===Chinese===
-他突然说：“我看，戴尔夫人（Lady Dale）是不喜欢莱克斯顿太太吧？”
+他突然说：“我看，戴尔夫人是不喜欢莱克斯顿太太吧？”
 
 他身旁这位同伴颊上的红晕更深了，神情颇为窘迫。
 
 “妈妈还没有多少机会同她说话呢。”
 
-贝拉·戴尔心里不安地明白，母女俩头一回在萨伏伊饭店（the Savoy）见到艾薇·莱克斯顿的那个晚上，母亲就当即对她生出了反感；她也知道，自打莱克斯顿夫妇登上迈尔斯·拉什沃思的游艇，戴尔夫人的这份情绪有增无减——因为她曾背着人、在母女俩的舱房里对女儿感叹：“心肠太软是愚蠢的，贝拉。那个年轻女人是个十足的小狐狸精！”
+贝拉·戴尔心里不安地明白，母女俩头一回在萨伏伊饭店见到艾薇·莱克斯顿的那个晚上，母亲就当即对她生出了反感；她也知道，自打莱克斯顿夫妇登上迈尔斯·拉什沃思的游艇，戴尔夫人的这份情绪有增无减——因为她曾背着人、在母女俩的舱房里对女儿感叹：“心肠太软是愚蠢的，贝拉。那个年轻女人是个十足的小狐狸精！”
 
 ===Original===
 But Bella Dale, at this time of her life, saw everything through Miles Rushworth’s eyes. She liked what he liked, admired what he admired, and at any rate tried to believe good what he believed good. He had asked her earnestly to make friends with Mrs. Lexton, and he had told her something of the struggle the poor, pretty, little thing had gone through. Also he had let her see how great was his contempt for Ivy’s worthless, extravagant, idle husband.﻿ ﻿…
@@ -70,7 +70,7 @@ During the three weeks that had elapsed since their memorable meeting at the Sav
 
 这三天里，贝拉·戴尔竭力顺着他的心意去做，可她发现，同迈尔斯·拉什沃思这位美丽的客人之间，实在难以越过淡淡的一面之缘再往前一步。夜总会、跳舞、赛马的那一套生活，她一无所知——而那正是莱克斯顿夫妇全部的学问、也是他们认为活着才值得的事。反过来，充实着贝拉·戴尔——哪怕像她这么娴静的姑娘——一生的种种社交与各方趣尚，艾薇也全然无知；就算知道了，也会嗤之以鼻。再者，贝拉并不是傻子，她多少有些不自在地意识到：莱克斯顿太太早已飞快地看出，戴尔夫人不喜欢她、也不认可她。
 
-那么艾薇自己呢？艾薇正掰着钟点数——叫她大大宽慰的是，如今数的是钟点而非日子——数到戴尔夫人母女在迪耶普（Dieppe）下船的时刻。
+那么艾薇自己呢？艾薇正掰着钟点数——叫她大大宽慰的是，如今数的是钟点而非日子——数到戴尔夫人母女在迪耶普下船的时刻。
 
 自从在萨伏伊饭店那次难忘的相逢，三个星期过去了，艾薇·莱克斯顿和迈尔斯·拉什沃思时时作伴。一切都摆在了明面上——的确，两人用午餐、吃晚饭、看戏，或者更惬意的，驱车去拉尼勒（Ranelagh）消磨一个迷人夜晚的时候，杰维斯·莱克斯顿倒也往往在场。
 
@@ -81,15 +81,14 @@ Miles Rushworth’s attitude to herself disconcerted her. She could not, to use 
 She had followed the fortune-teller’s advice with regard to Roger Gretorex. She had insisted that it would be better for them both neither to see nor to write to each other till she came back to London in September; and he had had perforce to agree to her conditions.
 
 ===Chinese===
+
 可是拉什沃思自有一套明确的人生哲学。一个女子，无论她生活的暗流如何，看上去婚姻美满，去追这样的女人，在他看来既是卑劣之举，也是残忍而有失丈夫气概的行径。再者，他颇为自负的一点是：只要他愿意，就能抵御诱惑；他深信，这个或许会变得微妙的局面，他不仅能应付得有分寸，甚至还能应付得安然自得。他能如此，还因为他把艾薇·莱克斯顿供在了神龛里。只有上帝知道他把她理想化到了什么地步，知道他何等完完全全地相信，她的灵魂配得上她那纤丽完美、飘飘若仙的身姿。
 
 艾薇一面兴冲冲地同同伴闲谈，一面却近乎痛苦地觉察着那并肩而立、谈得那样恳切而亲昵的两个人。她正体验着二十六年生命中从未体验过的滋味：对一个她认为愚笨、乏味、毫无吸引力的姑娘，生出刻毒而怨愤的嫉妒。
 
-迈尔斯·拉什沃思对她的态度弄得她心神不宁。用她自己的行话来说，她“摸不透”他这个人。他从来不向她求爱，这未免蹊跷，在某种意义上还令人不安。于是，她时不时会想起索恩太太（Mrs. Thrawn），想起索恩太太的种种预言。
+迈尔斯·拉什沃思对她的态度弄得她心神不宁。用她自己的行话来说，她“摸不透”他这个人。他从来不向她求爱，这未免蹊跷，在某种意义上还令人不安。于是，她时不时会想起索恩太太，想起索恩太太的种种预言。
 
-对罗杰·格雷托雷克斯（Roger Gretorex），她听从了算命女人的忠告。她执意主张，两人既不见面也不通信，直到她九月回伦敦为止，这样对彼此都好；他也只得被迫应承了她的条件。
-
----
+对罗杰·格雷托雷克斯，她听从了算命女人的忠告。她执意主张，两人既不见面也不通信，直到她九月回伦敦为止，这样对彼此都好；他也只得被迫应承了她的条件。
 
 ===Original===
 The yacht made Dieppe the next morning, and at breakfast there rose a discussion as to how the party could spend their time on shore to the best advantage. Rushworth at once observed that he would not be able to take part in any expedition ashore. He had received important business telegrams, and he had a number of letters to dictate to a stenographer whose services he had already secured.
@@ -143,7 +142,7 @@ Bella looked at him fixedly. Thank God, she hadn’t betrayed herself. But what 
 And then they heard Lady Dale’s voice.
 
 ===Chinese===
-“我是真心希望你和莱克斯顿太太结成真正的朋友——当然，我指的是等你和戴尔回到汉普顿宫（Hampton Court）、杰维斯·莱克斯顿到我伦敦的办事处上任之后。据我所知，他的妻子，那个可怜的小人儿，连一个真正的朋友都没有。”
+“我是真心希望你和莱克斯顿太太结成真正的朋友——当然，我指的是等你和戴尔夫人回到汉普顿宫（Hampton Court）、杰维斯·莱克斯顿到我伦敦的办事处上任之后。据我所知，他的妻子，那个可怜的小人儿，连一个真正的朋友都没有。”
 
 “可她认识的人好像不少啊，迈尔斯。昨天我们翻那些画报的时候，在古德伍德（Goodwood）被偷拍进镜头的，她几乎个个都认得！”
 
@@ -157,13 +156,12 @@ Rushworth wrung Bella’s hand. “I’m sorry you’ve had to leave the yacht s
 But his voice had become perceptibly colder. He was disappointed, even a little hurt. He had always thought his friend Bella not only kind, but full of sympathy and understanding. Yet she had spoken of his new friend with a curious lack even of liking, let alone sympathy.
 
 ===Chinese===
+
 “我看我们该动身了，贝拉。快十点半了，你知道的，城堡里午饭吃得早。”
 
 拉什沃思紧紧握了握贝拉的手。“真遗憾，你们这么早就得离船。”
 
 可他的嗓音分明冷了下来。他失望了，甚至有几分委屈。他一向以为他的朋友贝拉不但心地善良，而且极富同情、善解人意。可她谈起他的新朋友时，竟连一点好感都奇异地欠缺，更遑论同情了。
-
----
 
 ===Original===
 When Miles Rushworth came back from seeing the Dales off, he found Ivy Lexton sitting on the now deserted deck. There was a pile of newspapers on the little table which had been brought up close to her deck-chair, and she was pretending to read the Paris *New York Herald*. Convinced that Miles Rushworth intended to be with her the whole of the long sunny morning, she was not only surprised, but also very disappointed, when he said cheerfully:
@@ -210,13 +208,12 @@ She got up at last, and went into her luxurious stateroom to fetch a parasol. It
 She walked slowly along the deck, hoping against hope that Rushworth would see her and, leaving his work, join her; but as she passed his stateroom she heard his voice dictating.
 
 ===Chinese===
+
 同迈尔斯·拉什沃思这样一位真正的实干家朝夕相处，对她是一种全新的体验。他同那些游手好闲——往往还品行恶劣——而且多半没脑子的年轻男人毫无共通之处；那号人在她和杰维斯曾混迹的挥霍世界里进进出出，而当年只要钱还撑得住，两口子在那世界里都曾是风光的人物。
 
 她终于起身，走进自己那间豪华的舱房去取阳伞。那是一件可爱而昂贵的随身小玩意儿，同她身上那套蓝色衣裙正相配，伞面却也够大，足以遮住她的脸挡住日头。她那顶古雅的小水手帽——旧日风尚的回光——虽然戴着很好看，论遮阳却全然不管用。
 
 她沿甲板缓缓走去，明知无望仍存着一丝指望，盼拉什沃思能看见她、撂下工作出来陪她；可路过他的舱房时，她听见了他口授信件的声音。
-
----
 
 ===Original===
 The French of all ages and both sexes are lovers of beauty, so in a small way Ivy Lexton’s progress through the picturesque old town of Dieppe was a triumphal progress. Most of the people she passed turned and looked after her with unaffected admiration and one man﻿—she felt instinctively that he was some important person﻿—followed her for quite a long way. But it was very hot, and in time she grew weary of the crowded streets. Taking as her guides a couple who were carrying their bathing costumes and towels, she went after them up a shady byway and so through the old gateway leading to the wide lawns along the seafront, which are the great charm of Dieppe.
@@ -255,6 +252,7 @@ He added, a little quickly, “I felt rather a brute not asking them to lunch, b
 “I’d been looking forward to it, too,” she said in a low voice.
 
 ===Chinese===
+
 “当然不介意！”
 
 她心里失望得发苦；可她若知道，拉什沃思是特意请了这几位老朋友同行、好把诱惑从自己身边支开，那她就远不止是失望了。
@@ -263,8 +261,6 @@ He added, a little quickly, “I felt rather a brute not asking them to lunch, b
 
 “我也一直盼着呢。”她低声说。
 
-接着，他当真感到一阵尖锐而无济于事的懊悔，悔自己方才蠢兮兮地讲什么骑士风度；他随即打定主意，兜风决不超过两个钟头。说到底，他和艾薇都是正派人，还是亲爱的朋友；旁人回来之前，他们为什么不能回游艇上去，安安静静、快快活活地单独待上一两个钟头呢？
-
 ===Original===
 And then there did come across him a sharp, unavailing pang of regret that he had been so stupidly quixotic, and instantly he made up his mind that their drive should not last more than two hours. After all, he and Ivy were both decent people, and dear friends to boot; why shouldn’t they go back to the yacht to spend a quiet happy hour or two, alone together, before the others returned?
 They had a delicious lunch, the sort of lunch that Ivy enjoyed, in an airy room full of chattering, merry, prosperous-looking couples.
@@ -272,13 +268,14 @@ Then, after they had had coffee, they went out and slowly sauntered to the littl
 They sat down in silence. Rushworth was smoking a cigar, Ivy a cigarette. Suddenly he threw away his cigar, for there had come over him a wild, mad impulse to put his arms round her. But, instead, he moved a little farther away.
 
 ===Chinese===
+
+接着，他当真感到一阵尖锐而无济于事的懊悔，悔自己方才蠢兮兮地讲什么骑士风度；他随即打定主意，兜风决不超过两个钟头。说到底，他和艾薇都是正派人，还是亲爱的朋友；旁人回来之前，他们为什么不能回游艇上去，安安静静、快快活活地单独待上一两个钟头呢？
+
 他们吃了一顿可口的午餐——正是艾薇喜欢的那一种——在一间敞亮通风的房间里，四下里坐满了叽叽喳喳、喜气洋洋、看上去丰衣足食的一对对男女。
 
 喝过咖啡，他们出门缓步徜徉，走到一座巍峨崖脚下的小花园，崖顶矗立着一座古老的堡垒。园子里清凉而幽静，同他们共享这园子的只有一位老太太，正牵着链子遛她的波斯猫。
 
 两人默默坐下。拉什沃思抽着雪茄，艾薇抽着香烟。突然，他把雪茄扔掉了，因为一阵狂烈的冲动攫住了他，他想伸臂搂住她。然而他没有，反倒挪远了一点。
-
-她也突然掐掉香烟，转向他：“拉什沃思先生，我有时候琢磨，你知不知道，你为我做的一切——还有为杰维斯做的——我有多么多么感激。”
 
 ===Original===
 She, too, suddenly flung away her cigarette, and turned to him, “I sometimes wonder, Mr. Rushworth, if you know how awfully grateful I am to you for all you’ve done for me﻿—and for Jervis.”
@@ -287,13 +284,14 @@ He saw that tears were in her eyes, and he took her hand and clasped it closely.
 He sincerely believed that the woman to whom he was addressing those words fell within that rare category.
 
 ===Chinese===
+
+她也突然掐掉香烟，转向他：“拉什沃思先生，我有时候琢磨，你知不知道，你为我做的一切——还有为杰维斯做的——我有多么多么感激。”
+
 他看见她眼里含着泪，便握住她的手，紧紧攥着。他心里在说：“可怜的小亲亲，趁人之危利用她的感激，还有——还有她的孤单，那是下流胚的行径，是恶棍才干得出来的。”
 
 “你没有什么好感激的。”他平静地说，随即松开了握着的那只柔软的手。“能遇上一个真正配得上一点帮助的人，是莫大的荣幸。谁出了名地有钱，谁就是现成的靶子，”他略带冷峭地笑了笑，“号称‘值得救助的对象’多得很，一茬一茬地送到他眼前。真正的难处，是找出那些需要帮助、却又不肯开口求人的。”
 
 他真诚地相信，他这番话所对的那个女人，正属于这罕见的一类。
-
-他霍地站起身。“我看见阿克顿夫妇了，”他喊道，“我约的是三点钟，在赌场门前——他们来得稍稍早了些。”
 
 ===Original===
 Suddenly he got up. “I see the Actons,” he exclaimed. “I told them three o’clock in front of the Casino﻿—they’re a little before their time.”
@@ -302,13 +300,14 @@ Dismissing the car, they began walking towards the harbour. At last﻿—at last
 In the Grande Rue Ivy stopped, instinctively, before a minute shop, a branch of a famous house of the same name at Cannes and Deauville.
 
 ===Chinese===
+
+他霍地站起身。“我看见阿克顿夫妇了，”他喊道，“我约的是三点钟，在赌场门前——他们来得稍稍早了些。”
+
 去特雷波尔（Tréport）的一路兜得痛快极了，艾薇自己都有些意外，竟玩得尽兴。也许一半是因为，拉什沃思的老朋友詹姆斯·阿克顿（James Acton）一下子就拜倒在她的石榴裙下，惹得他那位脾气温和、聪明伶俐的中年太太直乐。归途他们在特里亚农饭店（Trianon Hotel）歇脚，早早用了茶点；饶是如此，回到迪耶普、让阿克顿夫妇下车时，也才五点钟。
 
 打发走汽车，两人便朝海港信步走去。终于——终于只剩他们俩了。
 
 走在大街（Grande Rue）上，艾薇身不由己地在一爿小店前停住了脚——那是一家名号响亮的商行的小小分号，同样的名号在戛纳（Cannes）和多维尔（Deauville）都开着铺子。
-
-橱窗里只摆着一件东西；在拉什沃思这样的男人眼里，那是个模样相当可笑的小玩意儿——一只女用化妆包，看上去像个小巧的珍珠母长枕，搭扣是一颗大祖母绿，四围镶着珍珠。
 
 ===Original===
 The window contained but one object, to Rushworth’s masculine eyes a rather absurd-looking trifle, for it consisted of a lady’s vanity bag which looked like a tiny bolster of mother-of-pearl. The clasp consisted of a large emerald set with pearls.
@@ -317,13 +316,14 @@ The window contained but one object, to Rushworth’s masculine eyes a rather ab
 “Like it? I adore it!”
 
 ===Chinese===
+
+橱窗里只摆着一件东西；在拉什沃思这样的男人眼里，那是个模样相当可笑的小玩意儿——一只女用化妆包，看上去像个小巧的珍珠母长枕，搭扣是一颗大祖母绿，四围镶着珍珠。
+
 “多可爱的小包啊！”艾薇心醉神迷地喊道。
 
 “你喜欢它？”拉什沃思心里涌起一种温存的笑意。她到底还是个孩子啊！
 
 “喜欢？我爱死它了！”
-
-“那我就把它送给你——就当是提前的圣诞礼物！”
 
 ===Original===
 “Then I’ll give it you﻿—for next Christmas!”
@@ -332,13 +332,14 @@ But he had already gone into the shop. With something like awe, she watched him 
 How rich, how enormously rich Miles Rushworth must be!
 
 ===Chinese===
+
+“那我就把它送给你——就当是提前的圣诞礼物！”
+
 “可不能这样！这一定贵得吓人。”她叫道。
 
 可他已经走进店里去了。她站在人行道上，近乎敬畏地望着他朝那窄窄的柜台上一捆一捆地掏出成沓的一千法郎大钞，柜台后站着一位白发妇人。
 
 迈尔斯·拉什沃思该多有钱，多得多么吓人啊！
-
-他回到她身边时，艾薇看见那只贵重的包已经装进了一只柔软的皮匣子，显然是专为保护它定制的。他把这件叫人心花怒放的礼物放进她急切伸来的手里，含笑说道：
 
 ===Original===
 As he joined her, Ivy saw that the precious bag was now enclosed in a soft leather case which had evidently been made for its protection. He put his delightful gift into her eager hands, and said, smiling:
@@ -347,15 +348,14 @@ As he joined her, Ivy saw that the precious bag was now enclosed in a soft leath
 He looked at her quizzically, “I said I hoped it wouldn’t bring you bad luck! She quite understood the allusion,” which was more than Ivy did.
 
 ===Chinese===
+
+他回到她身边时，艾薇看见那只贵重的包已经装进了一只柔软的皮匣子，显然是专为保护它定制的。他把这件叫人心花怒放的礼物放进她急切伸来的手里，含笑说道：
+
 “里头那位风致嫣然的老夫人——她那气度自己就像位侯爵夫人——一口咬定，这包上的搭扣原是朗巴勒公主（Princesse de Lamballe）的一枚胸针，就是玛丽·安托瓦内特（Marie Antoinette）的那位朋友的。”
 
 “多神奇呀！”
 
 他揶揄地看了她一眼。“我说了，但愿它不会给你带来厄运！她一听就懂了我的典故。”——这一点可比艾薇强，艾薇可没听懂。
-
-“看样子，这包是照一位太太的定单做的，搭扣上那颗宝石就是她自己的。她突然遭了丧事、穿起孝来，东西既是做出来了，店里便答应替她试着脱手。就在今天下午，它本来要发往多维尔分店的。在这儿搁了一个礼拜，老夫人承认，连一个问价的人都没有过！”
-
----
 
 ===Original===
 “It was made, it seems, to the order of a lady who supplied the jewel for the clasp. She’s suddenly gone into mourning, and as they had made it they consented to try and sell it for her. It was being sent on to their Deauville branch this very afternoon. It’s been here a week, and the old lady admitted that she hadn’t had a single inquiry for it!”
@@ -363,7 +363,10 @@ Ivy had now opened, the case and taken out the wonderful little bag, her eyes da
 There was a very practical, shrewd side to Mrs. Jervis Lexton. But it was a side of her nature which she was slow to reveal to her men friends.
 
 ===Chinese===
-这时艾薇已经打开皮匣，取出那件奇妙的小包，眼里闪着欢欣喜感激的光。她心满意足地盘算着：只要配上一件相称的衣裙，这包她白天也用得，晚上也用得。
+
+“看样子，这包是照一位太太的定单做的，搭扣上那颗宝石就是她自己的。她突然遭了丧事、穿起孝来，东西既是做出来了，店里便答应替她试着脱手。就在今天下午，它本来要发往多维尔分店的。在这儿搁了一个礼拜，老夫人承认，连一个问价的人都没有过！”
+
+这时艾薇已经打开皮匣，取出那件奇妙的小包，眼里闪着欢欣与感激的光。她心满意足地盘算着：只要配上一件相称的衣裙，这包她白天也用得，晚上也用得。
 
 杰维斯·莱克斯顿太太身上，还有十分精明务实的一面。只是她性子里的这一面，轻易不肯让她的男性朋友们瞧见。
 
@@ -394,7 +397,7 @@ Just as she was leaving him, she turned and said gently:
 
 “那太好了。”她轻声答道。
 
-“我还有好些工作要赶完，那咱们就定八点半吧？晚饭可以在我称之为‘海上书斋’的地方吃。船上只我一个人的时候，我总在那儿用晚餐。”
+“我还有好些工作要赶完，那咱们就定八点半吧？晚饭可以在我称之为‘海上书房’的地方吃。船上只我一个人的时候，我总在那儿用晚餐。”
 
 她正要离开他时，又回过头来，柔声说：
 
@@ -416,7 +419,7 @@ She turned away, and then, a moment later, she stayed her steps, and looked back
 Small wonder that during the three hours that followed that informal parting, Rushworth, while mechanically dictating business letters, was gazing inwardly at a lovely vision﻿—an exquisite flower-like face and beseeching, beckoning eyes.
 
 ===Chinese===
-一阵炽烈的、秘不示人的得意之情传遍了艾薇·莱克斯顿全身。她感到，迈尔斯·拉什沃思横亘在两人之间那道无门可越的屏障，终于开始瓦解了。今夜，她的机会想必必定要来了——好把她同他这段暧昧的关系，从友谊那层沉闷的层面，擢升到她所谓的爱情那个令人心荡神驰的层面。
+一阵炽烈的、秘不示人的得意之情传遍了艾薇·莱克斯顿全身。她感到，迈尔斯·拉什沃思横亘在两人之间那道无门可越的屏障，终于开始瓦解了。今夜，她的机会想必就要来了——好把她同他这段暧昧的关系，从友谊那层沉闷的层面，擢升到她所谓的爱情那个令人心荡神驰的层面。
 
 她转身走了；片刻之后，她又收住脚步，回头望了望他仍伫立的地方。……
 

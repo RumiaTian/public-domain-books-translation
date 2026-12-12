@@ -8,7 +8,7 @@ Accordingly, after some months of preparation, I was taken to a Dissenting Colle
 About the Greek and Latin and the secular part of the college discipline I will say nothing, except that it was generally inefficient. The theological and Biblical teaching was a sham. We had come to the college in the first place to learn the Bible. Our whole existence was in future to be based upon that book; our lives were to be passed in preaching it. I will venture to say that there was no book less understood either by students or professors. The President had a course of lectures, delivered year after year to successive generations of his pupils, upon its authenticity and inspiration. They were altogether remote from the subject; and afterwards, when I came to know what the difficulties of belief really were, I found that these essays, which were supposed to be a triumphant confutation of the sceptic, were a mere sword of lath. They never touched the question, and if any doubts suggested themselves to the audience, nobody dared to give them tongue, lest the expression of them should beget a suspicion of heresy.
 
 ===Chinese===
-总得替我找一个营生；再三斟酌之后，事情定下来了：我该「投身传道事工」。我已经加入了教会，也当众「参与祷告」过；虽说我不曾以格外虔诚自居，人们却认为，比起大多数自称负有革新人类之使命的青年来，我并不逊色。
+总得替我找一个营生；再三斟酌之后，事情定下来了：我该“投身传道事工”。我已经加入了教会，也当众“参与祷告”过；虽说我不曾以格外虔诚自居，人们却认为，比起大多数自称负有革新人类之使命的青年来，我并不逊色。
 
 于是，经过几个月的准备，我被送到离我们家不远的一所不奉国教派学院（Dissenting College）。那是一座老式的大宅子，旁边接出一幢较新的楼，四周环绕着花园和草场。每个学生有一间单人房，众人在公共饭厅里一起用膳。我们总共约四十人。院里有一位院长，是一位持有美国神学博士学位的年长绅士，讲授神学的各个分支。协助他的有三位教授，把希腊文、拉丁文和数学传授给我们——传授到人们认为我们应当知道的程度为止。看哪，我便这样开始了一门训练课程，它要装备我去迎战十九世纪的种种怀疑；去做世人的向导；在他们困顿之时为他们出谋；压制他们狂暴的情欲；把他们从小小的忧烦中超拔出来，领他们向着天国！
 
@@ -22,9 +22,9 @@ About a dozen of these tracts settled the infidel and the whole mass of unbelief
 Systematic theology was the next science to which the President directed us. We used a sort of Calvinistic manual which began by setting forth that mankind was absolutely in God’s power. He was our maker, and we had no legal claim whatever to any consideration from Him. The author then mechanically built up the Calvinistic creed, step by step, like a house of cards. Systematic theology was the great business of our academical life. We had to read sermons to the President in class, and no sermon was considered complete and proper unless it unfolded what was called the scheme of redemption from beginning to end.
 
 ===Chinese===
-我还记得几讲关于上帝存在的证明、关于目的论论证的课；待我的心智一旦觉醒，这些全都像麻雀的聒噪一样文不对题。我连这位上帝是谁、是什么都不知道，连凭一点内心的诚实念出这个名字都做不到，「钟表论证」于我又有何用？院长把他宗教的这一切入门难处，都轻轻一笔带过。我如今还看得见他：一位浅色头发的绅士，嗓音极甜润，态度极牧师气，给我们诵读他一册册古板的宣道小册，矛头指向那个「浅薄的不信者」；此人否定的结论似乎如此不言自明，以至于我们断定他不可能是真诚的；我们这些从未见过不信者的人，若猜想此人必定一贯地、恶意地瞎着眼，也大可得到原谅。
+我还记得几讲关于上帝存在的证明、关于目的论论证的课；待我的心智一旦觉醒，这些全都像麻雀的聒噪一样文不对题。我连这位上帝是谁、是什么都不知道，连凭一点内心的诚实念出这个名字都做不到，“钟表论证”于我又有何用？院长把他宗教的这一切入门难处，都轻轻一笔带过。我如今还看得见他：一位浅色头发的绅士，嗓音极甜润，态度极牧师气，给我们诵读他一册册古板的宣道小册，矛头指向那个“浅薄的不信者”；此人否定的结论似乎如此不言自明，以至于我们断定他不可能是真诚的；我们这些从未见过不信者的人，若猜想此人必定一贯地、恶意地瞎着眼，也大可得到原谅。
 
-这一类小册子，大约一打上下，就把那不信者、连同自塞尔苏斯（Celsus）以来整堆整堆的不信仰统统打发掉了。院长的差事还格外省力，因为他对德国文学一无所知；而且事实上，「德国的」这个词在当时是个骂人的字眼，意味着某种非常可怕的东西——虽然谁也说不准那到底是什么。
+这一类小册子，大约一打上下，就把那不信者、连同自塞尔苏斯（Celsus）以来整堆整堆的不信仰统统打发掉了。院长的差事还格外省力，因为他对德国文学一无所知；而且事实上，“德国的”这个词在当时是个骂人的字眼，意味着某种非常可怕的东西——虽然谁也说不准那到底是什么。
 
 院长引导我们攻读的下一门学问是系统神学。我们用一种加尔文主义的手册，开篇便申明：人类绝对处于上帝的权柄之下。祂是我们的造物主，我们在法理上无论如何都无权向祂要求任何体恤。作者随即一步一步、机械地把加尔文派信条搭起来，像搭一座纸牌屋。系统神学是我们学院生活的头等大事。我们要在班上把讲章读给院长听，而一篇讲章，若不把那所谓的救赎方案从头至尾铺陈一遍，便不算完整得体。
 
@@ -36,11 +36,11 @@ It is remarkable that the scheme was never of the slightest service to me in rep
 There were several small chapels scattered in the villages near the college, and these chapels were “supplied,” as the phrase is, by the students. Those who were near the end of their course were also employed as substitutes for regular ministers when they were temporarily absent. Sometimes a senior was even sent up to London to take the place, on a sudden emergency, of a great London minister, and when he came back he was an object almost of adoration. The congregation, on the other hand, consisting in some part of country people spending a Sunday in town and anxious to hear a celebrated preacher, were not at all disposed to adore, when, instead of the great man, they saw “only a student.”
 
 ===Chinese===
-于是，如我已说过的，对于《圣经》，我们身处黑暗之中。它是一仓库的经文；凡贡献不出经文、或入不了那套方案的部分，一概受到冷落。更糟的是，从来没有人对我们讲过一句话，教我们如何强固理性、如何制服感官、如何对付人灵魂的种种疾病——而这灵魂，正是我们立志要去拯救的。灵魂的一切毛病，比肉体的毛病复杂千万倍，却被统统归作一类，名曰「罪」；对付它们，只有一副万灵丹。病人若不爱这药，或服了无益，错处全在他自己。
+于是，如我已说过的，对于《圣经》，我们身处黑暗之中。它是一仓库的经文；凡贡献不出经文、或入不了那套方案的部分，一概受到冷落。更糟的是，从来没有人对我们讲过一句话，教我们如何强固理性、如何制服感官、如何对付人灵魂的种种疾病——而这灵魂，正是我们立志要去拯救的。灵魂的一切毛病，比肉体的毛病复杂千万倍，却被统统归作一类，名曰“罪”；对付它们，只有一副万灵丹。病人若不爱这药，或服了无益，错处全在他自己。
 
 说也奇怪，这套方案在压制哪怕一个邪僻念头上，也从未给过我丝毫用处；在任何一点上，它都不曾与我接触。当时学会它，看来是理所应当的，我对它的功效也深信不疑；可当试探的重压临到身上时，我从不曾想起它；等我做了牧师，也不见它有力到能修正最微小的过失。多年以后——那已是在我远远离开院长和他的信条之后——《圣经》才真正向我敞开，成了它如今之于我的样子：最珍贵的一本书。
 
-学院附近的村子里散布着几座小教堂，照当时的说法，这些教堂由学生「供应」。临近毕业的学生还被雇来顶替临时缺席的正任牧师。有时甚至会有一个高年级学生被急急派往伦敦，去代一位伦敦名牧讲道；等他回来，几乎成了众人崇拜的对象。反过来，会众中有一部分是进城过星期日、一心想听名布道家讲道的乡人，当他们看到的不是那位大人物，而「不过是个学生」时，可一点儿也不想崇拜。
+学院附近的村子里散布着几座小教堂，照当时的说法，这些教堂由学生“供应”。临近毕业的学生还被雇来顶替临时缺席的正任牧师。有时甚至会有一个高年级学生被急急派往伦敦，去代一位伦敦名牧讲道；等他回来，几乎成了众人崇拜的对象。反过来，会众中有一部分是进城过星期日、一心想听名布道家讲道的乡人，当他们看到的不是那位大人物，而“不过是个学生”时，可一点儿也不想崇拜。
 
 ===Original===
 By the time I was nineteen I took my turn in “supplying” the villages, and set forth with the utmost confidence what appeared to me to be the indubitable gospel. No shadow of a suspicion of its truth ever crossed my mind, and yet I had not spent an hour in comprehending, much less in answering, one objection to it. The objections, in fact, had never met me; they were over my horizon altogether. It is wonderful to think how I could take so much for granted; and not merely take it to myself and for myself, but proclaim it as a message to other people. It would be a mistake, however, to suppose that theological youths are the only class who are guilty of such presumption. Our gregarious instinct is so strong that it is the most difficult thing for us to be satisfied with suspended judgment. Men must join a party, and have a cry, and they generally take up their party and their cry from the most indifferent motives.
@@ -50,11 +50,11 @@ For my own part I cannot be enthusiastic about politics, except on rare occasion
 The more incapable we are of thorough investigations, the wider and deeper are the subjects upon which we busy ourselves, and still more strange, the more bigoted do we become in our conclusions about them; and yet it is not strange, for he who by painful processes has found yes and no alternate for so long that he is not sure which is final, is the last man in the world, if he for the present is resting in yes, to crucify another who can get no further than no. The bigot is he to whom no such painful processes have ever been permitted.
 
 ===Chinese===
-到我十九岁，也轮到我「供应」那些村子了；我满怀极度的自信，宣讲着在我看来无可置疑的福音。对其真实性，我心中从未掠过一丝怀疑的影子；然而，为理解一条对它的反驳——更不必说回应了——我连一个钟头也不曾花过。那些反驳其实从未与我相遇；它们全然在我的地平线之外。想想我竟能把这么多东西视为理所当然——而且不只是自己领受、为自己领受，还把它当作信息传给他人——实在令人称奇。不过，若以为只有学神学的青年才犯这种狂妄之罪，那就错了。我们的合群本能如此强烈，要满足于悬置判断，对我们是最难不过的事。人总要加入一党，总要有一句口号，而他们择党择口号，通常出于最无关紧要的动机。
+到我十九岁，也轮到我“供应”那些村子了；我满怀极度的自信，宣讲着在我看来无可置疑的福音。对其真实性，我心中从未掠过一丝怀疑的影子；然而，为理解一条对它的反驳——更不必说回应了——我连一个钟头也不曾花过。那些反驳其实从未与我相遇；它们全然在我的地平线之外。想想我竟能把这么多东西视为理所当然——而且不只是自己领受、为自己领受，还把它当作信息传给他人——实在令人称奇。不过，若以为只有学神学的青年才犯这种狂妄之罪，那就错了。我们的合群本能如此强烈，要满足于悬置判断，对我们是最难不过的事。人总要加入一党，总要有一句口号，而他们择党择口号，通常出于最无关紧要的动机。
 
-就我自己而论，我无法对政治热心，除非在罕见的场合——争端极窄、一目了然之时。有太多东西需要深刻的检视；一想到要登上讲台，同满腔热忱的激进派或保守派争辩，而他们对历史、政治经济学或政治哲学的ABC都一无所知，我就生厌。没有这些学问而对所谓政治持有意见，就好比没学过欧几里得而对天文问题发表意见一样荒唐。
+就我自己而论，我无法对政治热心，除非在罕见的场合——争端极窄、一目了然之时。有太多东西需要深刻的检视；一想到要登上讲台，同满腔热忱的激进派或保守派争辩，而他们对历史、政治经济学或政治哲学的入门常识都一无所知，我就生厌。没有这些学问而对所谓政治持有意见，就好比没学过欧几里得而对天文问题发表意见一样荒唐。
 
-我们越是无力做透彻的研究，所忙碌的题目便越宽越深；更奇怪的是，我们对这些题目所下的结论也越发武断。然而这并不奇怪：一个人若经过痛苦的过程，长年累月地发现「是」与「否」交替出现，久到自己都不确定哪个是最终的；那么，只要他此刻安歇在「是」里，他便是世上最不可能去把另一个只能走到「否」的人钉上十字架的人。偏执徒，则是从未被允许经历这种痛苦过程的人。
+我们越是无力做透彻的研究，所忙碌的题目便越宽越深；更奇怪的是，我们对这些题目所下的结论也越发武断。然而这并不奇怪：一个人若经过痛苦的过程，长年累月地发现“是”与“否”交替出现，久到自己都不确定哪个是最终的；那么，只要他此刻安歇在“是”里，他便是世上最不可能去把另一个只能走到“否”的人钉上十字架的人。偏执徒，则是从未被允许经历这种痛苦过程的人。
 
 ===Original===
 The society amongst the students was very poor. Not a single friendship formed then has remained with me. They were mostly young men of no education, who had been taken from the counter, and their spiritual life was not very deep. In many of them it did not even exist, and their whole attention was absorbed upon their chances of getting wealthy congregations or of making desirable matches. It was a time in which the world outside was seething with the ferment which had been cast into it by Germany and by those in England whom Germany had influenced, but not a fragment of it had dropped within our walls. I cannot call to mind a single conversation upon any but the most trivial topics, nor did our talk ever turn even upon our religion, so far as it was a thing affecting the soul, but upon it as something subsidiary to chapels, “causes,” deacons, and the like.
@@ -66,11 +66,11 @@ With all his weakness he was close and mean in money matters, and when he left c
 During the first two years at college my life was entirely external. My heart was altogether untouched by anything I heard, read, or did, although I myself supposed that I took an interest in them. But one day in my third year, a day I remember as well as Paul must have remembered afterwards the day on which he went to Damascus, I happened to find amongst a parcel of books a volume of poems in paper boards. It was called *Lyrical Ballads*, and I read first one and then the whole book. It conveyed to me no new doctrine, and yet the change it wrought in me could only be compared with that which is said to have been wrought on Paul himself by the Divine apparition.
 
 ===Chinese===
-学生之间的交游十分贫乏。那时结下的一份友谊也没有留到今天。他们多半是没有受过教育的青年，是从柜台后面抽出来的，属灵的生命不深；在许多人身上，这生命甚至根本不存在，全部心思都放在谋一个有钱的教会、或攀一门好亲事的机会上。那正是外面的世界因德国、以及英国受德国影响之人所投入的酵而沸腾翻滚的时代；可这酵的一星半点也没有落进我们的院墙之内。我记不起有过一次超出最琐碎话题的谈话；我们的话题也从不涉及我们的宗教——就宗教作为关乎灵魂之事而言——只把它当作附属于教堂、「圣工」、执事等等的东西来谈。
+学生之间的交游十分贫乏。那时结下的一份友谊也没有留到今天。他们多半是没有受过教育的青年，是从柜台后面抽出来的，属灵的生命不深；在许多人身上，这生命甚至根本不存在，全部心思都放在谋一个有钱的教会、或攀一门好亲事的机会上。那正是外面的世界因德国、以及英国受德国影响之人所投入的酵而沸腾翻滚的时代；可这酵的一星半点也没有落进我们的院墙之内。我记不起有过一次超出最琐碎话题的谈话；我们的话题也从不涉及我们的宗教——就宗教作为关乎灵魂之事而言——只把它当作附属于教堂、“圣工”、执事等等的东西来谈。
 
 我一些同窗的空虚，连同他们的俗气，几乎令人难以置信。有一个尤其蠢。他是个金发青年，灰眼睛，嘴总闭不严，脸上挂着一副永恒的痴笑。他脑袋里从来没有一个念头，除宗派报纸和几本人所共知的讲章范文之外什么都不读。凡茶会、周年庆典、联欢聚会，他都是个大人物。他擅长当众讲话，最爱大谈天国的喜乐，以及我们到那边能否彼此相认之类的题目。我听他用一种稀汤寡水的辞藻，足足花二十分钟描绘灵魂如何穿过死亡抵达至福，如何在来世与先行者相会。
 
-尽管有这许多不济，他在钱财上却小气而吝啬；离开学院后，他做的头一件事便是娶一位带着财产的寡妇。不久，他就在一座病人常去疗养的城镇当上了最受欢迎的牧师之一，格外讨病人喜欢。我不喜欢他——尤其不喜欢他对女人那副叫人不舒服的做派。我若是个女人，定会把他一脚踢开，因为他那没完没了的空泛恭维是一种不休的侮辱。他总在「女性」屁股后面打转——这是他的甜言蜜语之一——然而他并不热烈。真正的情欲不这样打转、不这样恭维，也不像这家伙这样龌龊。情欲可以烧得像吞灭一切的火焰，顷刻间像火焰一样把一座神庙夷为尘土灰烬；但它如火焰般恳切，而且本质纯洁。
+尽管有这许多不济，他在钱财上却小气而吝啬；离开学院后，他做的头一件事便是娶一位带着财产的寡妇。不久，他就在一座病人常去疗养的城镇当上了最受欢迎的牧师之一，格外讨病人喜欢。我不喜欢他——尤其不喜欢他对女人那副叫人不舒服的做派。我若是个女人，定会把他一脚踢开，因为他那没完没了的空泛恭维是一种不休的侮辱。他总在“女性”屁股后面打转——这是他的甜言蜜语之一——然而他并不热烈。真正的情欲不这样打转、不这样恭维，也不像这家伙这样龌龊。情欲可以烧得像吞灭一切的火焰，顷刻间像火焰一样把一座神庙夷为尘土灰烬；但它如火焰般恳切，而且本质纯洁。
 
 在学院的头两年，我的生活全然是外在的。我所听闻、阅读、做的一切，都丝毫没有触动我的心，尽管我自己还以为对它们有兴趣。可是第三年里的某一天——这一天我记得之清楚，一如保罗后来必定记得他往大马士革去的那一天——我在一包书里偶然翻到一册纸面装帧的诗集。它叫《抒情歌谣集》（*Lyrical Ballads*），我先读了一首，随即读完了全书。它没有传给我任何新教义，然而它在我身上造成的变化，唯有说是在保罗本人身上由属天的异象所造成的那种变化，才可比拟。
 
@@ -114,11 +114,11 @@ I remember, for example, discoursing about the death of Christ. There was not a 
 Now, all this was really intended as a defence of the atonement; but the President heard me that Sunday, and on the Monday he called me into his room. He said that my sermon was marked by considerable ability, but he should have been better satisfied if I had confined myself to setting forth as plainly as I could the “way of salvation” as revealed in Christ Jesus. What I had urged might perhaps have possessed some interest for cultivated people; in fact, he had himself urged pretty much the same thing many years ago, when he was a young man, in a sermon he had preached at the Union meeting; but I must recollect that in all probability my sphere of usefulness would lie amongst humble hearers, perhaps in an agricultural village or a small town, and that he did not think people of this sort would understand me if I talked over their heads as I had done the day before. What they wanted on a Sunday, after all the cares of the week, was not anything to perplex and disturb them; not anything which demanded any exercise of thought; but a repetition of the “old story of which, Mr. Rutherford, you know, we never ought to get weary; an exhibition of our exceeding sinfulness; of our safety in the Rock of Ages, and there only; of the joys of the saints and the sufferings of those who do not believe.”
 
 ===Chinese===
-当我对自己说：只把课堂上教的赎罪论照本宣科一遍，对我是不可能的；我必须回到保罗和他的世纪，站到他的位置上，借着赎罪把它同我所感受的某种东西连结起来——异端便从此开始，而且事实上已然全然在场了。我于是继续使用着迄今用过的所有术语；但教授们心里对我的不安之感开始滋生，因为我不安歇在福音的「单纯」里。在我听来，「单纯」的意思就是不可解。
+当我对自己说：只把课堂上教的赎罪论照本宣科一遍，对我是不可能的；我必须回到保罗和他的世纪，站到他的位置上，借着赎罪把它同我所感受的某种东西连结起来——异端便从此开始，而且事实上已然全然在场了。我于是继续使用着迄今用过的所有术语；但教授们心里对我的不安之感开始滋生，因为我不安歇在福音的“单纯”里。在我听来，“单纯”的意思就是不可解。
 
 譬如我记得有一次讲基督之死。讲坛上惯用的字眼我一个不落——罪的补赎、刑罚、救赎的宝血，全都在——但我开头便说：在这个世上，人非流血便无救赎；而且，无辜者无时无地不在为有罪者受苦。有人反对说，一位全然是爱的存在者竟要求这样的牺牲，这与我们的观念相悖；可悖也罢不悖也罢，在这世上，即便撇开耶稣不谈，美德确实每天都在受难，无闻而无慰，好叫恶人无论如何能得救。这是世界方案的一部分；我们喜欢也罢不喜欢也罢，摆脱不掉。再者，我的罪的后果之所以变得不那么可怕，靠的是不属于我的美德。我实实在在免除了刑罚，因为有别人替我付了代价。因此，赎罪及其为人类成就的，可说是一次崇高的总括——崇高的人为他们的族类所必须做之事的总括；是自然本身的一个例证——而非驳斥——自然，一如我们在自身经验中所认识的那样。
 
-然而这一切，本意实在是护卫赎罪论；可那个星期日院长听了我讲道，星期一便把我叫进他的房间。他说我的讲章颇见才具，但我若只满足于尽量明白地陈明那在基督耶稣里显明的「得救之道」，他就会更满意些。我所讲的，或许对有教养的人有些兴味；事实上，多年前他自己年轻时在联会聚会上讲的一篇道里，也讲过大同小样的东西；但我必须记着，我的效用之所，多半在卑微的听众当中，也许在某个农业村落或小镇，而他并不认为，我若像前一天那样高谈阔论越过他们的头顶，这等人能听得懂。他们劳碌了一个星期，星期日所要的，不是什么让他们困惑不安的东西，不是什么要动脑筋的东西，而是把那「古老的故事再讲一遍——拉瑟福德先生，您知道，我们对它永远不该厌倦；陈列一下我们深重的罪性；我们在万古磐石中、且唯在其中的安稳；圣徒的喜乐与不信者的苦楚」。
+然而这一切，本意实在是护卫赎罪论；可那个星期日院长听了我讲道，星期一便把我叫进他的房间。他说我的讲章颇见才具，但我若只满足于尽量明白地陈明那在基督耶稣里显明的“得救之道”，他就会更满意些。我所讲的，或许对有教养的人有些兴味；事实上，多年前他自己年轻时在联会聚会上讲的一篇道里，也讲过大同小异的东西；但我必须记着，我的效用之所，多半在卑微的听众当中，也许在某个农业村落或小镇，而他并不认为，我若像前一天那样高谈阔论越过他们的头顶，这等人能听得懂。他们劳碌了一个星期，星期日所要的，不是什么让他们困惑不安的东西，不是什么要动脑筋的东西，而是把那“古老的故事再讲一遍——拉瑟福德先生，您知道，我们对它永远不该厌倦；陈列一下我们深重的罪性；我们在万古磐石中、且唯在其中的安稳；圣徒的喜乐与不信者的苦楚”。
 
 ===Original===
 His words fell on me like the hand of a corpse, and I went away much depressed. My sermon had excited me, and the man who of all men ought to have welcomed me, had not a word of warmth or encouragement for me, nothing but the coldest indifference, and even repulse.

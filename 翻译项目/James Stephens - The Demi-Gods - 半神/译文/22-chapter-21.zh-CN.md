@@ -37,7 +37,7 @@ Mac Cann interrupted solemnly﻿—
 “在我看来，他们拿走我的金属钱板，就是明明白白地抢我，还一面抢一面笑话我。我实在看不出他们凭什么不白给我干活，真要是白干了，我还会心疼他们吃的饭、睡觉耽误的工夫，你记住，这又是一桩怪事！”
 “他们里头要是有谁，”帕齐郑重地说，“有半点儿野山羊或是癞皮狗的血性，早就一叉子招呼到你身上了，先生，把你魂儿从躯壳里挑出来，甩到粪堆上去了。”
 “你可别以为，”对方答道，“人是又勇猛又烈性的畜生，不是的，凡是给人开过工钱的都知道，他们胆小得像羊，还要再胆小一倍。我也告诉你，苦头不全在他们那头；我也有一份，还是大大的一份。”
-麦克·坎恩郑重其事地插话﻿——
+麦克·坎恩郑重其事地插话——
 
 ===Original===
 “That’s what the fox told the goose when the goose said that the teeth hurted him. ‘Look at the trouble I had to catch you,’ said the fox.”

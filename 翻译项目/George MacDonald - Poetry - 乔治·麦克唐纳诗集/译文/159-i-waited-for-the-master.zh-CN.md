@@ -15,7 +15,7 @@ Lo, the Master came!
 
 ===Chinese===
 
-*我等候夫子（the Master）*
+*我等候夫子*
 
 我在喑哑的黑暗里
 等候夫子；

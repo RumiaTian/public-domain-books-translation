@@ -22,8 +22,6 @@ In the old days of the war, his comrades of the Scout Squadron used to tick off 
 
 「紧跟在我身边。」迪格比说。
 
----
-
 ===Original===
 “I will,” muttered Jim, and walked cautiously in the direction where he had heard the voice, but there was nobody in sight. The train, which had been stationary on the embankment above—he had forgotten the train—began to move, and in the rumble of its wheels, any sound might well be drowned.
 
@@ -46,8 +44,6 @@ He was a magnificent athlete and he had, too, the intangible gift of class, that
 
 他是顶呱呱的运动健将，还有一种无形的「上品」天赋——那种难以衡量的气质，正是它把伟大的赛马与寻常的良驹区分开来。这番奔跑一举两得：松开了抽紧的肌肉，暖和了冻透的身子，又让头脑清明起来。跑了不到十分钟，他就已经忘了：不过一个钟头之内，他先是在火车顶上险些摔个粉身碎骨，又差点闷死在池塘的烂泥深处。
 
----
-
 ===Original===
 On, on, without either slackening or increasing his pace, the same steady lop-lopping stride that had broken the heart of the Oxford crack when he had brought victory to the light-blue side at Queen’s Park.
 
@@ -65,8 +61,6 @@ He saw the house at last and went forward with greater caution, as he heard a ma
 它方才为什么停下？他纳闷着，放慢步子改成行走。也许是轮胎出了毛病。要不然，他们可能在哪座宅子歇过脚——迪格比·格罗特在全国各地有数不清的落脚点。
 
 他终于望见了那座宅子，正要加倍小心地上前，忽听得一个男人在问几点钟。
-
----
 
 ===Original===
 He did not recognize either Villa or Bronson, for though he had heard Villa speak, he had no very keen recollection of the fact. “What to do?” murmured Jim.
@@ -90,8 +84,6 @@ In a little while a low voice called:
 
 「布朗森！」吉姆心想，「这名字可得记牢！」
 
----
-
 ===Original===
 The man turned and walked quickly back to the house, and the two talked in a tone so low that not a syllable reached Jim.
 
@@ -113,8 +105,6 @@ At the risk of discovery he must hear more, and crept up to the house. There was
 「我才不睡。」那个被称做布朗森的人说，「我宁可整夜守着机器。反正我也睡不着。」
 
 「什么机器？」吉姆暗自纳闷，「这儿还有另一辆汽车？」
-
----
 
 ===Original===
 “Will the boss get there tonight?” asked Villa.
@@ -138,8 +128,6 @@ Both Villa and Bronson were smoking now and the fragrance of the former man’s 
 
 「她不会闹事吧，比利亚先生？」布朗森问。
 
----
-
 ===Original===
 “Trouble?” Villa laughed. “Not she. She’ll be frightened to death. I don’t suppose she’s ever been in an aeroplane before.”
 
@@ -162,8 +150,6 @@ Then you’re a bad man, thought Jim, to whom an aeroplane was a living, palpita
 
 那你可是个作孽的家伙，吉姆想——在他眼里，飞机是活生生、有脉搏的生命。这么说，尤妮斯就在这里，他们要用飞机把她运到什么地方去。他该怎么办？时间还够赶回拉格比报警，可是——
 
----
-
 ===Original===
 “Where is Fuentes?” asked Bronson. “Mr. G. said he would be here.”
 
@@ -181,8 +167,6 @@ Villa struck a match to start a new cigar and in its light Jim had a momentary g
 富恩特斯也在局中，他折回拉格比的打算就此泡汤。不过话说回来，那个警觉的富恩特斯先前竟放他过来了——虽说富恩特斯所在的位置，多半比他冒头出来的那截路更靠近拉格比。天黑里他们未必能用飞机把姑娘运走，可谁知道迪格比·格罗特留没留下什么吩咐，万一有人动手来救，该把她如何发落？他决定就在近处守候，明知希望渺茫，还是盼着能有个骑车的巡警经过。
 
 比利亚划了根火柴点新雪茄，火光一闪，吉姆把那两人瞄了一眼。布朗森穿着一身标准飞行装：皮上衣齐到胯部，两条腿裹在皮马裤和长筒靴里。他跟我个头相仿，吉姆想，一个主意在他脑子里渐渐成形。这场历险竟会这样收场！吉姆平生几乎从没这么兴奋过。
-
----
 
 ===Original===
 Presently Villa yawned.
@@ -206,8 +190,6 @@ To the north were the white lights of the railway sidings and workshops; to the 
 
 「你要敢出声，你这贼养的！」吉姆说，「我就把你的脸轰烂！听明白了没有？」
 
----
-
 ===Original===
 “Yes,” muttered the man, shivering with fright.
 
@@ -224,13 +206,11 @@ Jim’s left hand gripped his collar. The automatic pistol under his nose was al
 
 吉姆左手揪住他的衣领。顶在鼻子底下的自动手枪明摆着没跑，费利克斯·布朗森——这个生性多惧、唯独上天吓不倒的家伙——就此威风扫地，彻底降服。
 
-「那辆『巴士』在哪儿？」吉姆悄声问。
+「那架『巴士』在哪儿？」吉姆悄声问。
 
 「宅子后面的田野里。」那人用同样的低声答道，「你要干什么？你是谁？你是怎么过来的——」
 
 「少问这么多。」吉姆说，「前头带路——不走那边。」那人正要转身从宅子边上绕过去。
-
----
 
 ===Original===
 “I shall have to climb the fence if I don’t go that way,” said Bronson sullenly.
@@ -249,8 +229,6 @@ They walked across the field, and presently Jim saw a graceful outline against t
 两人穿过田野，不多时，吉姆望见黑暗的天幕上现出一个优美的轮廓。
 
 「现在，把你的衣裳脱了。」他不容分说。
-
----
 
 ===Original===
 “What do you mean?” demanded the startled Bronson. “I can’t undress here!”
@@ -273,8 +251,6 @@ In the darkness Bronson utilized an opportunity that he had already considered. 
 「别扔草地上。」吉姆说，「我正缺件干衣裳穿。」
 
 黑暗里，布朗森使出了他早已盘算好的一个机会。他的手悄悄摸向皮马裤的臀袋，还没等碰到目标，吉姆已经一把攥住，猛地把他拧了个转身——猫的能耐，吉姆身上可不止九条命这一样。
-
----
 
 ===Original===
 “Let me see that lethal weapon. Good,” said Jim, and flung his own to the grass. “I am afraid mine is slightly damaged, but I’ll swear that yours is in good trim. Now, off with those leggings and boots.”

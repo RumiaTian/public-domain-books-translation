@@ -16,7 +16,7 @@ And amongst all these records left of the story of night Orion would choose the 
 And at this time there met one day in the forge of Narl, all unknown to Orion, the men of the parliament of Erl. They met after sunset when all were home from their work. And gravely Narl handed to each the mead that was brewed from the clover honey; and when all were come they sat silent. And then Narl broke the silence, saying that Alveric ruled over Erl no more and his son was Lord of Erl, and telling again how once they had hoped for a magic lord to rule over the valley and to make it famous, and saying that this should be he. “And where now,” he said, “is the magic for which we hoped? For he hunts the deer as all his forefathers hunted, and nothing of magic has touched him from over there; and there is no new thing.”
 
 ===Chinese===
-约莫在这时候，有一天，厄尔议会的众人在纳尔（Narl）的铁匠铺里聚首了，奥利安全然不知此事。他们在日落之后众人做完各自的活计回家时相聚。纳尔郑重地递给每人一杯以三叶草蜂蜜酿成的蜂蜜酒；人到齐之后，众人默然静坐。于是纳尔打破了沉默，说阿尔韦里克已不再治理厄尔，他的儿子作了厄尔领主，又重提他们曾经如何盼望着有一位通魔法的领主来治理这座山谷、使之名扬天下，并说此人当是他。「然而我们曾期盼的魔法，」他说，「如今何在？因为他打猎逐鹿，一如他列祖列宗之所为，那边没有任何魔法之物沾染过他；这里也没有任何新鲜事物。」
+约莫在这时候，有一天，厄尔议会的众人在纳尔的铁匠铺里聚首了，奥利安全然不知此事。他们在日落之后众人做完各自的活计回家时相聚。纳尔郑重地递给每人一杯以苜蓿蜜酿成的蜂蜜酒；人到齐之后，众人默然静坐。于是纳尔打破了沉默，说阿尔韦里克已不再治理厄尔，他的儿子作了厄尔领主，又重提他们曾经如何盼望着有一位通魔法的领主来治理这座山谷、使之名扬天下，并说此人当是他。「然而我们曾期盼的魔法，」他说，「如今何在？因为他打猎逐鹿，一如他列祖列宗之所为，那边没有任何魔法之物沾染过他；这里也没有任何新鲜事物。」
 
 ===Original===
 And Oth stood up to defend him. “He is as fleet as his hounds,” he said, “and hunts from dawn to sunset, and crosses the furthest downs and comes home untired.”
@@ -30,9 +30,9 @@ And Threl stood up and said: “He has a knowledge of the ways of the woods, and
 “Nothing of this,” said Narl, “is from over there.”
 
 ===Chinese===
-于是奥斯（Oth）站起来为他辩护。「他迅捷如他的群犬，」他说，「从黎明猎到日落，越过最远的丘陵归来而不疲倦。」
+于是奥斯站起来为他辩护。「他迅捷如他的群犬，」他说，「从黎明猎到日落，越过最远的丘陵归来而不疲倦。」
 
-「那不过是年轻罢了。」古希克（Guhic）说。除斯瑞尔（Threl）外众人皆附和。
+「那不过是年轻罢了。」古希克说。除斯瑞尔外众人皆附和。
 
 斯瑞尔站起来说：「他通晓林间之道，熟谙百兽之识，非人力所学能及。」
 
@@ -44,7 +44,7 @@ And Threl stood up and said: “He has a knowledge of the ways of the woods, and
 Thus they argued awhile lamenting the loss of the magic for which they had hoped: for never a valley but history touches it once, never a village but once its name is awhile on the lips of men; only the village of Erl was utterly unrecorded; never a century knew it beyond the round of its downs. And now all their plans seemed lost which they made so long ago, and they saw no hope except in the mead that was brewed from the clover honey. To this they turned in silence. Now it was a goodly brew.
 
 ===Chinese===
-他们如此争辩了一阵，哀叹他们所期盼的魔法已然落空：因为从来没有哪座山谷不被历史触碰过一次，从来没有哪个村子其名字不曾有一时停留在人们唇间；唯独厄尔这个村子全然不见于记载；没有一个世纪知道它，只知道它在自家丘陵的环绕之中。如今他们许久以前所订下的一切计划似乎尽成泡影，除了那以三叶草蜂蜜酿成的蜂蜜酒之外，他们看不到别的指望。他们便默然转向了酒。这确是一等佳酿。
+他们如此争辩了一阵，哀叹他们所期盼的魔法已然落空：因为从来没有哪座山谷不被历史触碰过一次，从来没有哪个村子其名字不曾有一时停留在人们唇间；唯独厄尔这个村子全然不见于记载；没有一个世纪知道它，只知道它在自家丘陵的环绕之中。如今他们许久以前所订下的一切计划似乎尽成泡影，除了那以苜蓿蜜酿成的蜂蜜酒之外，他们看不到别的指望。他们便默然转向了酒。这确是一等佳酿。
 
 ===Original===
 And in a while new plans flashed clear in their minds, new schemes, new devices; and debates in the parliament of Erl flowed proudly on. And they would have made a plan and a policy; but Oth arose from his seat. There was in a flint-built house in the village of Erl an ancient chronicle, a volume bound in leather, and in it at certain seasons folk wrote all manner of things, the wisdom of farmers concerning the time to sow, the wisdom of hunters concerning the tracking of stags, and the wisdom of prophets that told of the way of Earth. From this Oth quoted now, two lines that he remembered on one of the aged pages; and all the rest of that page told of hoeing; these lines he said to the parliament of Erl as they sat with the mead before them at their table:

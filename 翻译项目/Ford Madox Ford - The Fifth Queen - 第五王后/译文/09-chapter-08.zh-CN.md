@@ -410,7 +410,7 @@ She tripped towards the door, held her arms above her head, turned her long body
 
 “你的肌肤，比陛下往日垂青过的任何人都更白皙。”他若有所思地说，“然而论对国王口味的了解，谁也不及克伦威尔。”他一屁股坐进她那把高背椅里，忽然把那块树皮丢进火中。“我要你从屋子这头走到那头，双臂高举，扮作弗洛拉女神的模样。”
 
-她轻快地走向门口，双臂举过头顶，颕长的身子左右转动，向他深深行了个屈膝礼，而后双手安然落回裙兜。炉火照在她的裙裥上，照进她风帽的白色衬里。他倚着椅臂望她，蓝眼睛里凝着他新图谋的那股狠劲，坚硬如铁。
+她轻快地走向门口，双臂举过头顶，颀长的身子左右转动，向他深深行了个屈膝礼，而后双手安然落回裙兜。炉火照在她的裙裥上，照进她风帽的白色衬里。他倚着椅臂望她，蓝眼睛里凝着他新图谋的那股狠劲，坚硬如铁。
 
 “意大利幕间剧里的角色，你演得来么？假面剧呢？”
 
@@ -482,7 +482,7 @@ She pushed the girl in at the door. The serving man sat on his stool; his shock 
 The man raised expressionless blue eyes to her face.
 
 ===Chinese===
-“*Venio honoris causa*〔拉丁语：为荣誉之故而来〕。”他放涎地说道。玛戈则用一个大个子姑娘慌乱中粗哑失措的嗓音吐出一句：“他是要娶我。”大片大片的红晕，漫上了她丰满的脸颊。
+“*Venio honoris causa*〔拉丁语：为荣誉之故而来〕。”他放诞地说道。玛戈则用一个大个子姑娘慌乱中粗哑失措的嗓音吐出一句：“他是要娶我。”大片大片的红晕，漫上了她丰满的脸颊。
 
 凯瑟琳笑了。她身后的仆役叫她惧怕得很——那是个奸细，她确信是维里杜斯安插的——她心里正盘算一个法子，好试出他究竟认没认出主教。那尖细嗓音与假瘸腿，在她看来，出自一位教会大人物之手，未免卑劣而徒劳；他那阴谋反阴谋的痴狂也叫她沮丧、叫她厌倦，因为她原以为大人物必有智慧。但她仍尽本分，替他把戏演了下去。她对着双颊绯红的姑娘说：
 
@@ -492,7 +492,7 @@ The man raised expressionless blue eyes to her face.
 
 “你若看重你这份差事，我不在的时候，谁也不许进我的房。”凯瑟琳对他说，“只有方才来的那位亨利神父除外。”
 
-那人抬起身无表情的蓝眼睛，望向她的脸。
+那人抬起面无表情的蓝眼睛，望向她的脸。
 
 ===Original===
 “I know not his favours,” he said in a peasant’s mutter. “Maybe I should know him if I saw him again. I am main good at knowing people.”

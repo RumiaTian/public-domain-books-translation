@@ -6,11 +6,12 @@ To the Memory
  **Charles Baudelaire**
 
 ===Chinese===
-谨以纪念
 
- 
+谨此
 
- **夏尔·波德莱尔（Charles Baudelaire）**
+纪念
+
+**夏尔·波德莱尔（Charles Baudelaire）**
 
 ## Prelude / 序曲
 
@@ -210,7 +211,8 @@ Then with philosophy I bor’d me duly;
  The earth was full.
 
 ===Chinese===
-后来我又以哲学按时地磨蚀自己；
+
+后来我又用哲学按时地令自己厌烦；
 
  既然不能整天酣睡，
 
@@ -314,6 +316,7 @@ And my gold-crowned wanton goddess Pleasure,
  No rhyme for shawms.
 
 ===Chinese===
+
 而我那金冠加冕、淫逸的快乐女神，
 
  （我的蜡烛都在她的神龛前燃着）
@@ -324,7 +327,7 @@ And my gold-crowned wanton goddess Pleasure,
 
  那天鹅绒般流泻的节拍起舞。
 
- 「肖姆管」无韵可押。
+ “肖姆管”无韵可押。
 
 ===Original===
 All they that wait upon me in my glory,
@@ -944,17 +947,18 @@ All the authors that there are bore Me;
  All the statues and all the temples bore Thee.
 
 ===Chinese===
-世间所有的著作者都生下了我；
 
- 所有的哲学都生下了我；
+世间所有的著作者都令我生厌；
 
- 所有的雕像和所有的神庙都生下了我；
+ 所有的哲学都令我生厌；
 
-——世间所有的著作者都生下了你；
+ 所有的雕像和所有的神庙都令我生厌；
 
- 所有的哲学都生下了你；
+——世间所有的著作者都令你生厌；
 
- 所有的雕像和所有的神庙都生下了你。
+ 所有的哲学都令你生厌；
+
+ 所有的雕像和所有的神庙都令你生厌。
 
 ===Original===
 All the women of the earth weary Me;
@@ -1106,6 +1110,7 @@ They are not beautiful; no Greek they know;
  Far off from Ispahân where roses blow.
 
 ===Chinese===
+
 疲惫的缪斯，把凋谢的玫瑰戴上你的额头，
 
  用你裸露的手臂环抱竖琴，唱吧：
@@ -1118,7 +1123,7 @@ They are not beautiful; no Greek they know;
 
  他们四处走动，喧哗骚嚷；
 
- 我透过慵懒的、如「sâd」字形般低垂的眼睫凝望，
+ 我透过慵懒的、如“sâd”字形般低垂的眼睫凝望，
 
  远离那玫瑰盛放的伊斯法罕（Ispahân）。
 
@@ -1322,13 +1327,13 @@ Quelle bêtise! O Muse, no longer lappt in sadness let us lie,
 
 ===Chinese===
 
- 从巴黎到东京（Tokiô）这黄金都会的世界里，
+从巴黎到东京（Tokiô）这黄金都会的世界里，
 
  我们如鱼得水，慵懒地漫步在高耸的上海；
 
  欢迎啊！玫瑰色波斯的沙赫（Shah）是位绅士，
 
- 在恒河悠然流过的贝拿勒斯（Benares），人人 charming（迷人）；
+ 在恒河悠然流过的贝拿勒斯（Benares），人人皆温雅迷人；
 
 ===Original===
 
@@ -1500,11 +1505,12 @@ Sweet youths, white ladies, scholars sour,
  Hath added all the grace of France and Italy;
 
 ===Chinese===
+
 ——啊，我的缪斯，你那样东方地端坐着，
 
  腰间缠着一条碧绿的翡翠蛇，
 
- 指尖染着凤仙花的红，杏眼里含着梦，
+ 双足染着凤仙花的红，杏眼里含着梦，
 
  放下那翡翠与象牙的鸦片烟管吧，
 
@@ -1566,9 +1572,10 @@ Sweet youths, white ladies, scholars sour,
  *Où tu humes à longs traits le vin du souvenir?*”
 
 ===Chinese===
- 「她岂不是你梦中的绿洲，岂不是那葫芦，
 
- 你深深啜饮追忆之酒的葫芦？」
+“她岂不是你梦中的绿洲，岂不是那葫芦，
+
+ 你深深啜饮追忆之酒的葫芦？”
 
 ### Hélas / 唉
 
@@ -1686,13 +1693,14 @@ Past his few days in anguish and despair;
  Until Peace found him in his glory dead.
 
 ===Chinese===
+
 其中也有神圣的波德莱尔（Baudelaire），
 
  尽管他蒙受了至高的命运，
 
  得以聆听蒙福的缪斯在天上歌唱，
 
- 他仍将在剧痛与绝望中度尽短短时日；
+他仍在剧痛与绝望中度过了短短时日；
 
  但他从不曾低垂他哀愁的头颅，
 
@@ -1856,7 +1864,8 @@ Weep, far autumnal skies,
  Earth.
 
 ===Chinese===
-哭泣吧，遥远的天空，
+
+哭泣吧，遥远的秋空，
 
  笼罩在雾气之中；
 
@@ -2106,13 +2115,14 @@ When that thou liest quietly inurn’d
  For love of whose white face all men have burn’d;
 
 ===Chinese===
+
 当你安然入殓，静卧于
 
  神圣大地的幽暗怀抱，
 
  化作一堆细腻的灰烬，
 
- 曾为那素白容颜倾倒的众生皆已燃尽；
+ 凡人都曾为爱慕那素白容颜而心如火焚；
 
 ===Original===
 Then in the earth, O beautiful white love,
@@ -2530,15 +2540,14 @@ And endless weariness in all the lands,
  And peace shall hold the valleys and the heights.
 
 ===Chinese===
+
 那时全世界将是一片寂静：
 
  死去的女子携着她们的欢愉，美丽如初；
 
- 所有曾在各方土地上
+ 所有曾在各方土地上历尽挣扎与悲苦、
 
- 历尽挣扎与悲苦、
-
- 无尽疲惫的人们，
+并承受无尽疲惫的人们，
 
  苍白的脸，热切的心弦，污损的手；
 
@@ -2592,11 +2601,12 @@ Thou art made kindred with eternity,
  Thy face is set above the constellations;
 
 ===Chinese===
+
 你已与永恒结了亲缘，
 
  荣耀之女，慰藉之女；
 
- 你的脸高悬于诸星座之上；
+ 你的脸高悬于死亡的
 
 ===Original===
 Of Death! O love! be I made one with thee,
@@ -2606,7 +2616,8 @@ Of Death! O love! be I made one with thee,
  The world may perish and the light thereof!
 
 ===Chinese===
-死亡之属！啊爱！愿我与你也结为一体，
+
+诸星座之上！啊爱！愿我与你也结为一体，
 
  好让世界连同它的光，
 
@@ -3364,6 +3375,7 @@ Odour of musk and roses
  And every flower that sweetest smell discloses.
 
 ===Chinese===
+
 麝香与玫瑰的气息
 
  熏香你绯红的双唇，
@@ -3374,7 +3386,7 @@ Odour of musk and roses
 
  借给你的葬礼，
 
- 还有每一朵吐露至甜香气 的花。
+ 还有每一朵吐露至甜香气的花。
 
 ===Original===
 
@@ -4548,13 +4560,14 @@ Lo, from my body all my might is fled,
  I am made as a man already dead.
 
 ===Chinese===
+
 看啊，我的气力已尽数逃离身躯，
 
  我眼中的光已全部熄灭；
 
  我的耳朵只听得见可悲的哀号，
 
- 无眼的之物环绕在我的头颅四周；
+ 无眼之物环绕在我的头颅四周；
 
  我已如同一个缓缓死去的人；
 
@@ -5062,9 +5075,10 @@ Only the wind my loathed incense flings
  Unchangeable return of changeless things.
 
 ===Chinese===
-唯有风把我憎恶的香炉
 
- 甩向远远的远方；唯有在我头顶上
+唯有风把我憎恶的熏香
+
+ 吹向远远的远方；唯有在我头顶上
 
  白昼经过，白昼一逃黑夜便归来，
 
@@ -5078,9 +5092,10 @@ Unto the dead all things bring only pain,
  For the vile worms that gnaw it lying low;
 
 ===Chinese===
+
 对死者来说万物只带来痛苦，
 
- 我那已死的 心永远悲切，
+ 我那已死的心永远悲切，
 
  为了那些低低噬咬它的恶蛆；
 
@@ -5250,13 +5265,14 @@ Dead am I, and ye triumph o’er me dead,
  Ye that have made of me your meat and bread.
 
 ===Chinese===
+
 我死了，而你们在我尸身上奏凯，
 
- 你们这些在我眼中安下家来的人，
+ 你们这些在我眼中安下家来之物，
 
- 你们这些柔软、盲目、白如泡沫的人，
+ 你们这些柔软、盲目、白如泡沫之物，
 
- 你们这些把我当作你们肉和面包的人。
+ 你们这些把我当作肉和面包之辈。
 
 ===Original===
 Unto the worms I am abandoned;
@@ -5352,6 +5368,7 @@ The lifeless earth lies close against mine eyes;
  Within my loathed shambles strait and low.
 
 ===Chinese===
+
 无生命的泥土紧贴着我的双眼；
 
  我知道自己早已腐烂；
@@ -5364,7 +5381,7 @@ The lifeless earth lies close against mine eyes;
 
  就这样，我的棺中秽物躺在土里，
 
- 躺在我又窄又低的可惜屠窖中。
+ 躺在我又窄又低的可憎屠窖中。
 
 ===Original===
 There is no thing now where my face hath been,
@@ -6516,11 +6533,12 @@ And since I understood not what so strong
  What they were doing these things for nor why.
 
 ===Chinese===
- ——是那提线以这样的急迫牵动他们，
+
+——是那提线以这样的急迫牵动他们，
 
  才使他们四肢摆出这般怪异的姿态？
 
- ——这些人就是所谓「行事者」，一个声音答道；
+ ——这些人就是所谓“行事者”，一个声音答道；
 
  在他们的一切作为里，我始终找不到
 
@@ -6614,7 +6632,8 @@ And since I understood not what so strong
  And all that Seven tir’d of long ago.
 
 ===Chinese===
- 于是我从这最后一群人中起身，
+
+于是我从这最后一群人中起身，
 
  随后信步所至，随意而行；
 
@@ -6628,7 +6647,7 @@ And since I understood not what so strong
 
  走过那些以大理石与歌诗为乐的人，
 
- 走过那「七宗罪」早已厌倦的一切。
+ 走过那“七宗罪”早已厌倦的一切。
 
 ===Original===
  And is this all the meaning of that throng,
@@ -6841,9 +6860,10 @@ Then since no one could answer unto me
  Why seek for truth among the low insane?
 
 ===Chinese===
- 这时旁边一人对我说——你为何偏要
 
- 向「它」求取知识？
+这时旁边一人对我说——你为何偏要
+
+ 向“它”求取知识？
  它什么都不知道，它；
 
  为什么要在卑贱的痴愚者中寻求真理？
@@ -7006,17 +7026,18 @@ Then since no one could answer unto me
  How long shall This cease not to rot and rot?
 
 ===Chinese===
- 那铁的、可怖的、咬牙切齿的劫数
+
+那铁的、可怖的、咬牙切齿的劫数
 
  还要让他就这样赤裸、老朽、痴愚、
 
  又盲又聋又臭地待在这可憎的幽暗里多久？
 
- 「这东西」还要在那污秽里蹲多久？
+ “这东西”还要在那污秽里蹲多久？
 
- 「这东西」还要这样点头哈腰多久？
+ “这东西”还要这样点头哈腰多久？
 
- 「这东西」还要这样烂了又烂、永烂不休多久？
+ “这东西”还要这样烂了又烂、永烂不休多久？
 
 ===Original===
  And he﻿—This rottenness that seemeth God
@@ -7912,9 +7933,10 @@ These paltry rhymes, which loftier shall pursue
  I dedicate, my brother, unto you.
 
 ===Chinese===
+
 这些微末的诗句，其志趣所追慕的，
 
- 比自 America 开启她那泱泱大国以来
+ 比自美利坚（America）开启她那泱泱大国以来
 
  所曾有过的任何崇高与伟大都更高远，
 

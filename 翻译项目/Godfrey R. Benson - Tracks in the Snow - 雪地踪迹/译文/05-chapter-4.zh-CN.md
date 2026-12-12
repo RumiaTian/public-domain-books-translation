@@ -1,4 +1,4 @@
-## IV
+## IV / 第四章
 
 ===Original===
 I am now driven to attempt the task, which I had hoped to escape, of a topographical description. To begin with what is of least importance for the present. The village of Long Wilton lies in the valley of a little stream, and two roads run Northwards from the village along the opposite sides of the valley. The road along the Western side leads up a steep hill to the church, built at some distance from the village for the benefit of the former owners of the manor house. Just beyond the church lies a house which was the manor house, but has now lost its identity in improvements and extensions and become a new and not very beautiful hotel. This hotel owes its origin to the Southwestern Counties Development Company, Limited, which discovered in its neighbourhood promising golf links, whose promise may be fulfilled when the extension of the railway is completed. I ought to but do not thank the Company for a liberal contribution made for the reseating of the church in the days of my predecessor. The hotel spoils the view from Grenvile Combe, across the valley. Its upper windows command a prospect of the whole of Peters’ grounds. This, however, does not concern us yet.
@@ -30,8 +30,8 @@ Callaghan, who soon came back, said that Trethewy had come to the door of his ho
 We left the house for the Rectory soon (my man was to come with a barrow for the luggage), but before we left, one further piece of evidence had accidentally come to my knowledge. I learnt from something which the housekeeper was saying to the maid that the ladder was one which was always kept in the pump-house, that the pump-house was always kept locked, and that Trethewy kept the key.
 
 ===Chinese===
-从望见那架梯子的一刻起，直到方才，我的心始终够热切的了——换了谁都会如此；但我希望大家不难理解，为什么我没有跟着那群猎手到特雷瑟维的小屋去。我回宅子里去找韦恩-卡特赖特，他整个下午似乎都留在那里，郁郁地、全神贯注地读着书；我又去安排他和卡拉汉尽快搬离那座如今凄清冷落的宅子，挪到牧师宅去。说来奇怪，那位管家倒十分愿意留下，还把女仆留在了自己身边。
+从望见那架梯子的一刻起，直到方才，我的心始终够热切的了——换了谁都会如此；但我希望大家不难理解，为什么我没有跟着那群猎手到特雷瑟维的小屋去。我回宅子里去找韦恩-卡特赖特，他整个下午似乎都留在那里，郁郁地、全神贯注地读着书；我又去安排他和卡拉汉尽快搬离那座如今凄清冷落的宅子，挪到牧师宅去。说来奇怪，那位女管家倒十分愿意留下，还把女仆留在了自己身边。
 
 卡拉汉不多时便回来了，据他说，他们敲门时，特雷瑟维亲自走到了自家门口。「特雷瑟维先生，」警司说，「您认得这双靴子吗？」他回答得相当镇定：「看着像我的靴子，可我不知道你们是在哪儿找到的。」这时特雷瑟维太太走上前来，用一种全无说服力的口气（卡拉汉坚称如此）说道：「哎呀，这不正是我这三天里上上下下找了又找的那双吗？鲁本，你不记得了？丢了它们的时候，你气成了什么样。」
 
-不多久，我们便离开宅子前往牧师宅（我的仆人会推着车来取行李），可在动身之前，又有一件证据偶然落进了我的耳朵。我从管家对女仆说的话里得知：那架梯子一向存放在水泵房里，水泵房一向上着锁，而钥匙正是特雷瑟维保管的。
+不多久，我们便离开宅子前往牧师宅（我的仆人会推着车来取行李），可在动身之前，又有一件证据偶然落进了我的耳朵。我从女管家对女仆说的话里得知：那架梯子一向存放在水泵房里，水泵房一向上着锁，而钥匙正是特雷瑟维保管的。

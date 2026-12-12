@@ -214,8 +214,6 @@ Then﻿—
 
 「为什么不信？」曼塞尔说。「敌人既知道我们在这儿，你尽管打赌，他不会放过劳斯。这不就对了。我说过劳斯或许有用，我说对了。他方才刚好为罗斯·诺布尔效了一回劳。说不定明天，就该为我们效劳了。」
 
----
-
 
 ===Original===
 My room and Mansel’s shared a small balcony, and that night Tester waked me by putting his nose on my arm. I was up in an instant, for the dog was plainly uneasy and I feared that something was wrong. As I passed barefoot to the window, I saw that the light was burning in Mansel’s room.﻿ ﻿…
@@ -234,8 +232,6 @@ I stole back to bed.
 很久很久，他一动也不动，末了终于抬起头来；狗奔过去时，他把它抱进了怀里。
 
 我悄悄溜回床上。
-
----
 
 
 ===Original===
@@ -364,11 +360,9 @@ He paused there, to pour himself some ale: and, when he had drunk, he lighted a 
 
 「现在听着。
 
-「一望见他，我便确信，我们要找的正是此人。他在我料定能找到他的地方，而且脱不了身，因为他有一只轮胎瘪了。可是开场五分钟里，他把傻子演得那样精采，以致*违背了我清醒的判断*，我的疑心竟渐渐撑不住，我只得跟自己较劲，才把它勉强留住。随后他出了个破绽。极轻微的一个，我想他也没料到我看见了。他做了一件事，一件戴圆硬领的教士绝不会做的事：他抬起双手，仿佛要正一正领带。」
+「一望见他，我便确信，我们要找的正是此人。他在我料定能找到他的地方，而且脱不了身，因为他有一只轮胎瘪了。可是开场五分钟里，他把傻子演得那样精彩，以致*违背了我清醒的判断*，我的疑心竟渐渐撑不住，我只得跟自己较劲，才把它勉强留住。随后他出了个破绽。极轻微的一个，我想他也没料到我看见了。他做了一件事，一件戴圆硬领的教士绝不会做的事：他抬起双手，仿佛要正一正领带。」
 
 说到这里他停了停，给自己斟了些麦酒；喝过之后，又点上一支烟。
-
----
 
 
 ===Original===
@@ -443,7 +437,7 @@ Two minutes later we left in Major Pleydell’s car: Mansel was driving, while t
 ===Chinese===
 可乔治和我抢在他前头，趁他还在楼梯上，已把前门敞开。
 
-表兄弟二人低语了片刻，随后曼塞尔转向我们。
+表亲二人低语了片刻，随后曼塞尔转向我们。
 
 「那人就在波加内克，」他说。「我们必须即刻赶去。」
 
@@ -471,7 +465,7 @@ To our surprise, he bade Major Pleydell “Goodbye.”
 
 「还有，多谢之至，」他说。「你办得漂亮极了。」
 
-「但愿那一切都是真的，」他表兄说。
+「但愿那一切都是真的，」他表亲说。
 
 ===Original===
 “So do I,” said Mansel. “So long.”
@@ -602,8 +596,6 @@ For those of Hanbury and Mansel I cannot answer, but I know that I was thinking 
 这时便是动一动、开开灯，也尽可放心了：可我们一样也没做，只是继续屏息站着，各人忙着各人的心事。
 
 汉伯里与曼塞尔想的是什么，我无从代答；我只知道自己想的，既非摆在眼前的行程，也非曼塞尔如此漂亮赢到手的秘密。我想的是，一个人的嗓音，竟能照出他心肠的颜色：因为那嗓音是劳斯的嗓音，那腔调，却属于一个狠毒凶恶的人。
-
----
 
 
 ===Original===
@@ -804,4 +796,4 @@ How many houses there were I could not tell, for they were irregularly built and
 
 「我看不出我们还能有什么办法，」我说，「除非先弄清是哪一家。总不能单凭一个人从那围院里出来，就拔腿去追。这当然可疑，可我们拢共不过六个人，在拿到更多凭据之前——」
 
-「先生，」贝尔说，「就是这个人。*他当年在迪耶普的码头上待过。*」
+「先生，」贝尔说，「就是这个人。*他当时就在迪耶普的码头上。*」

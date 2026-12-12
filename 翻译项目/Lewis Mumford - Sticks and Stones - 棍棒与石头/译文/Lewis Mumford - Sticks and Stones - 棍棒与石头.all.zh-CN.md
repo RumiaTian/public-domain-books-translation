@@ -415,7 +415,7 @@ Did ever so many elements of disintegration come together at one time and place 
 
 在机械进步与昭昭天命的鲜活许诺旁边，一个秩序井然的社会的种种现实，稀薄成了一缕惨白的水汽。在许多小共同体里，成立了传播功利信仰的机械协会：工业主义连同它那不惜工本的苦行仪轨、它的节俭实践、它对艺术的弃绝，把新教的宗教热忱收归己有。建造工厂、开凿运河、选定熔炉位置、修筑道路、设计发明，不仅耗尽了可用资本的一大部分；更甚者，它占用了较有活力者的精力与想象。两代人之前，托马斯·杰斐逊（Thomas Jefferson）还能规划并营建蒙蒂塞洛庄园；如今，兼具杰斐逊诸多才具的爱伦·坡（Poe），却只能梦想那奇幻的阿恩海姆领地（Domain of Arnheim）。坡周围的社会对建筑想象力的需要，并不比清教徒对装饰圣像的需要更多；工厂烟囱的烟是馨香，大地景观上的疤痕是圣徒的鞭痕，嶙峋棚屋与营房的单纯增殖便是进步的标志，因而也是臻于至善的凭证。
 
-如此之多的解体要素，可曾在此之前于同一时间、同一地点聚齐过？传统与先例的阙如，在伯明翰、曼彻斯特、里昂和埃森已经造成够多的困难；而在美国，这困难又因拓荒者们不息的进军而变本加厉——用一位同时代经济学家的话说，他们「把法律、教育和艺术，把文明的一切基本要素，都抛在了身后」。建筑在这些拓居者的共同体里能占什么位置？它能减轻生活的艰苦；它能给牟利的渠道上油；它还能把它理解不了的旧物加以拆除或「改良」，一如布尔芬奇（Bulfinch）在新伯里港的法院所遭受的改良，一如许多精美的城市宅邸被交通的洪流冲走。
+如此之多的解体要素，可曾在此之前于同一时间、同一地点聚齐过？传统与先例的阙如，在伯明翰、曼彻斯特、里昂和埃森已经造成够多的困难；而在美国，这困难又因拓荒者们不息的进军而变本加厉——用一位同时代经济学家的话说，他们「把法律、教育和艺术，把文明的一切基本要素，都抛在了身后」。建筑在这些拓居者的共同体里能占什么位置？它能减轻生活的艰苦；它能给牟利的渠道上油；它还能把它理解不了的旧物加以拆除或「改良」，一如布尔芬奇（Bulfinch）在纽伯里波特的法院所遭受的改良，一如许多精美的城市宅邸被交通的洪流冲走。
 ===Original===
 These were the days when the log cabin flourished; but it did not remain long enough in place to become the well-wrought and decorative piece of rustic architecture that the better sort of peasant hut, done with the same materials, became in Russia. A genuine architectural development might have led from a crude log cabin to a finished one, from a bare cabin to an enriched and garnished one, and so, perhaps, in the course of a century or so, to a fine country architecture and a great native art of wood carving comparable to that of the Russian sculptors today. In America, however, the pioneer jumped baldly from log cabin to White House, or its genteel and scroll-sawed equivalent; and the arts inherent in good building never had a chance to develop. With the animus of the miner in back of everything the pioneer attempted, the pioneer’s architecture was all false-work and scantling.
 
@@ -432,11 +432,11 @@ In street layout and land subdivision no attention was paid to the final use to 
 The gridiron plan had one other defect which was accounted a virtue by the pioneer, and still is shared by those who have not profited by the intervening century’s experience. With its avenues that encompassed swamps and wildernesses, with its future growth forecast for at least a hundred years, the complete city plan captivated the imagination. Scarcely any American town was so mean that it did not attempt to grow faster than its neighbor, faster perhaps than New York. Only by the accumulation of more and more people could its colossal city plan and its inflated land values be realized. If the older cities of the seaboard were limited in their attempts to become metropolises by the fact that their downtown sections were originally laid out for villages, the villages of the middle west labored under just the opposite handicap; they had frequently acquired the framework of a metropolis before they had passed out of the physical state of a village. The gridiron plan was a sort of hand-me-down which the juvenile city was supposed to grow into and fill. That a city had any other purpose than to attract trade, to increase land values, and to grow is something that, if it uneasily entered the mind of an occasional Whitman, never exercised any hold upon the minds of the majority of our countrymen. For them, the place where the great city stands *is* the place of stretched wharves, and markets, and ships bringing goods from the ends of the earth; that, and nothing else.
 
 ===Chinese===
-对拓荒者舒适的第一项贡献，是富兰克林那精巧的火炉（1745）。此后便有了一连串物质器械。集中供暖给了美国住宅以罗马标准的舒适，星油灯迷住了爱伦·坡；炉灶、煤气灯、固定浴缸和抽水马桶，在十九世纪中叶之前便已进入东部城市中较好的人家。在城市自身的发展中，网格规划被添进了省力器械的清单。尽管网格规划与自然条件和基本社会需求的关系，恰如一纸成文宪法与一个民族活的风俗的关系，网格规划的简单却赢得了拓荒者的心。它的矩形街块形成了地块，他可以按临街尺码出售，可以拿来做赌注，就像玩纸牌一样便当；每块地的产权转移文书都可以仓促间用同一套公式拟就；况且，最不济的测量员，不假思索、不加调查，也能把新伊甸的街道与大街的增长投射进无穷的未来。在十九世纪的城市规划中，工程师是土地垄断者心甘情愿的仆人；他为建筑师提供了一个框架——一个我们至今仍在其中挣扎的框架——在这里，地段价值就是一切，景观价值连事后想起的资格都没有。
+对拓荒者舒适的第一项贡献，是富兰克林那精巧的火炉（1745）。此后便有了一连串物质器械。集中供暖给了美国住宅以罗马标准的舒适，星油灯迷住了爱伦·坡；炉灶、煤气灯、固定浴缸和抽水马桶，在十九世纪中叶之前便已进入东部城市中较好的人家。在城市自身的发展中，方格网规划被添进了省力器械的清单。尽管方格网规划与自然条件和基本社会需求的关系，恰如一纸成文宪法与一个民族活的风俗的关系，方格网规划的简单却赢得了拓荒者的心。它的矩形街块形成了地块，他可以按临街尺码出售，可以拿来做赌注，就像玩纸牌一样便当；每块地的产权转移文书都可以仓促间用同一套公式拟就；况且，最不济的测量员，不假思索、不加调查，也能把新伊甸园的街道与大街的增长投射进无穷的未来。在十九世纪的城市规划中，工程师是土地垄断者心甘情愿的仆人；他为建筑师提供了一个框架——一个我们至今仍在其中挣扎的框架——在这里，地段价值就是一切，景观价值连事后想起的资格都没有。
 
 在街道布局和土地划分上，没有人留意土地最终的用途；但为保障其即时用途——即土地投机——却用尽了最细致的功夫。为促成这一用途，山丘被削平，沼泽和池塘被填没，街道被划出，而这一切开销，还轮不到最终将从中获利或受害的人民来承担。无怪乎到中叶，辛辛那提、圣路易斯和芝加哥一类的新兴城市，已经把最初规划者留作市政中心的大片土地，输给了地产赌客，以支付街道改良的费用。这些城市出自仍保有早期共和国几分市政远见的人的手笔，却迅速落入一帮人的手中，他们的市政顾忌，不比彩票庄家更多。
 
-网格规划还有另一重缺陷，拓荒者却把它当作美德；此后一百年间的经验未能使之受益的人，至今仍与它共享这个缺陷。它的大道圈进沼泽与荒野，它的未来增长被预报了至少一百年，这样一份完整的城市规划叫人心醉神迷。几乎没有一个美国市镇卑微到不想长得比邻镇更快，或许比纽约更快。唯有靠越来越多的人口的积聚，它那庞大的城市规划和它那膨胀的地价才能兑现。如果说沿海的老城市因其市中心最初按村庄规划而受限于都会化之图，中西部诸村却苦于恰恰相反的障碍：它们往往在尚未脱去村庄的形体之前，就已经取得了大都会的骨架。网格规划是一件传下来的旧衣裳，幼稚的城市理应长进去、撑满它。城市除了招徕生意、抬高地价、不断长大之外还有别的目的——这个念头，纵使偶尔不安地掠过某一位惠特曼（Whitman）的心头，也从未在我们的多数同胞心里占得住脚。在他们看来，大城市所在之处，*就是*码头绵延、市场罗列、海船从天涯海角载货而来的地方；仅此而已，别无其他。
+方格网规划还有另一重缺陷，拓荒者却把它当作美德；此后一百年间的经验未能使之受益的人，至今仍与它共享这个缺陷。它的大道圈进沼泽与荒野，它的未来增长被预报了至少一百年，这样一份完整的城市规划叫人心醉神迷。几乎没有一个美国市镇卑微到不想长得比邻镇更快，或许比纽约更快。唯有靠越来越多的人口的积聚，它那庞大的城市规划和它那膨胀的地价才能兑现。如果说沿海的老城市因其市中心最初按村庄规划而受限于都会化之图，中西部诸村却苦于恰恰相反的障碍：它们往往在尚未脱去村庄的形体之前，就已经取得了大都会的骨架。方格网规划是一件传下来的旧衣裳，幼稚的城市理应长进去、撑满它。城市除了招徕生意、抬高地价、不断长大之外还有别的目的——这个念头，纵使偶尔不安地掠过某一位惠特曼（Whitman）的心头，也从未在我们的多数同胞心里占得住脚。在他们看来，大城市所在之处，*就是*码头绵延、市场罗列、海船从天涯海角载货而来的地方；仅此而已，别无其他。
 ### IV / 四
 
 
@@ -453,7 +453,7 @@ Indeed, the chief sign that bears witness to the disintegration of architecture 
 
 有一阵子，哥特复兴似乎要给十九世纪的营造定下主导的色调；因为这一样式起初之所以被采纳，是由于它如画而有古意，后来又得到一种信念的加固：它是一种自然而科学的建造方式，它代表生长与功能，与古典作品的武断性格相对。有机世界的象征充斥于这一时期的思想，因为在思想领域里，生物学正在取代物理学；哥特建筑被认定格外合于生长之脉，而文艺复兴的建筑则横截其道，异端般地否认有机发展的原则。不幸的是，解体的进程已经走得太远，没有哪一股思想潮流还拥有主宰的力量；而哥特式也终被证明只是一连串不协和影响中的头一个——这些影响，有的来自工业，有的来自历史，有的来自考古学。
 
-的确，在拓荒者的成形年代里，见证建筑解体的头号标志是折衷主义；但还有另一个标志——试图单用工业流程大量造出的材料，来为这一流程正名。在讨论史密森学会（Smithsonian Institution）的方案时，罗伯特·戴尔·欧文（Robert Dale Owen）评说道：「近些年来，一种来自矿山的敌手材料，似乎正在进逼这些材料〔石、黏土、木材〕；下一代也许会看到，在我们这片大陆上，耸起一座座铁的村庄，或者铁的城市。」
+的确，在拓荒者的成形年代里，见证建筑解体的头号标志是折中主义；但还有另一个标志——试图单用工业流程大量造出的材料，来为这一流程正名。在讨论史密森学会（Smithsonian Institution）的方案时，罗伯特·戴尔·欧文（Robert Dale Owen）评说道：「近些年来，一种来自矿山的敌手材料，似乎正在进逼这些材料〔石、黏土、木材〕；下一代也许会看到，在我们这片大陆上，耸起一座座铁的村庄，或者铁的城市。」
 
 ===Original===
 What Owen’s generation actually did see, apart from sheet-iron façades and zinc cornices, was the Crystal Palace, which was built in New York in 1853 in imitation of London’s exhibition hall of 1850. Ruskin described the original Crystal Palace, with sardonic justice, as a magnified conservatory; and that is about all that can be said for either building. As exercises in technique they doubtless taught many lessons to the iron masters and engineers; but they had scarcely anything to contribute to architecture. A later generation built the train sheds for their smoky railways on this pattern; but the precedent lingers today chiefly in subway kiosks and window-fronts, and even here it has created no fresh forms for itself﻿—unless the blank expanse of a plate-glass window framed in metallic grilles can be called a fresh form.
@@ -465,7 +465,7 @@ Nettled by the criticism that America was not Europe, the pioneer determined to 
 ===Chinese===
 除了铁皮立面和锌皮檐口，欧文那一代人实际看到的，是水晶宫——1853 年仿照伦敦 1850 年那座展览馆在纽约建造的。罗斯金带着讥诮的公道，把原来的水晶宫描述为一座放大了的温室；对这两座建筑，能说的也就到此为止。作为技术练习，它们无疑给炼铁大王和工程师们上了许多课；但它们对建筑几乎无可奉献。后一代人照这个样式为他们烟雾腾腾的铁路建造了列车棚；但这一先例今天主要存留在地铁入口亭和临街橱窗里，即便在这里，它也没有为自己创造出任何新的形式——除非装在金属格栅框里的平板玻璃窗那一大片空白，也能算一种新形式。
 
-另一方面，折衷主义的滋长，到中叶已使美国城市有了博物馆的面貌，美国乡村沾上了图画书的气息。华盛顿·欧文（Washington Irving）的桑尼赛德（Sunnyside）和第一座史密森楼都是占主导地位的哥特式；而爱伦·坡把那座并非全然出于虚构的阿恩海姆府邸描述为半哥特、半萨拉森式；纽约老「墓穴」监狱之名，则得自其立面的埃及风格。《美国村舍营造法》（*The American Cottage Builder*）（1854）里刊有一幅*拜占庭*村舍的设计，谁能怀疑它在某处不曾真个造出来呢？
+另一方面，折中主义的滋长，到中叶已使美国城市有了博物馆的面貌，美国乡村沾上了图画书的气息。华盛顿·欧文（Washington Irving）的桑尼赛德（Sunnyside）和第一座史密森楼都是占主导地位的哥特式；而爱伦·坡把那座并非全然出于虚构的阿恩海姆府邸描述为半哥特、半萨拉森式；纽约老「墓穴」监狱之名，则得自其立面的埃及风格。《美国村舍营造者》（*The American Cottage Builder*）（1854）里刊有一幅*拜占庭*村舍的设计，谁能怀疑它在某处不曾真个造出来呢？
 
 被「美国不是欧洲」的批评刺痛了，拓荒者决意把欧洲搬到自家门口。然而这一时期的美国建筑师，出过国的相对寥寥，去了而有所收获的更少；就连霍桑（Hawthorne）和爱默生（Emerson）这样有文化、有想象的人，无论对欧洲的精神何等熟稔，在欧洲的物质环境里也并不自在。在欧游启发之下竖立起来的建筑，只是加重了美国景象的蛮荒和建筑师想象力的贫乏。
 ===Original===
@@ -491,7 +491,7 @@ It is, alas! impossible to illustrate in these pages this remarkable specimen of
 ===Chinese===
 可惜！在本书这几页里，无法为美国建筑的这一出色标本插图；但在一篇题为《芝加哥的现在与未来前景》（1846）的演讲里，我发现了它分毫不差的文字等价物，它或许比任何直白的描述更能概括那个时代的粗陋与文化乡愁：
 
-> 「我感谢诸位〔演讲者道歉道〕在今日场合所表现的耐心，并保证绝不再以类似方式、这么久地冒犯诸位。我如今，正如库柏（Cowper）所言——
+> 「我感谢诸位〔演讲者道歉道〕在今日场合所表现的耐心，并保证绝不再以类似方式、这么久地冒犯诸位。我如今，正如考珀（Cowper）所言——
 > 「而我能够，我想随司各特（Scott）一道，笃定地说——
 > 「诸位，我现在提议，在卡兰托格福德把诸位留下，
 > 「让我在这个场合对诸位说一句，正如坎贝尔（Campbell）在另一场合所说：
@@ -505,11 +505,11 @@ To tell the truth, a pall had fallen over the industrial city: contemporary writ
 By 1860 the halcyon day of American civilization was over; the spirit had lingered in letters and scholarship, in the work of Parkman and Motley and Emerson and Melville and Thoreau, but the sun had already sunk below the horizon, and what seemed a promise was in reality an afterglow. By the time the Civil War came, architecture had recorded faithfully the social transformation; it was sullen, grim, gauche, unstable. While in almost every age architecture has an independent value to the spirit, so that we can rejoice in Chartres or Winchester even though we have abandoned the Roman faith, in the early industrial period architecture is reduced to a symptom. Romanticism had not restored the past, nor had industrialism made the future more welcome. Architecture wandered between two worlds, “one dead, the other powerless to be born.”
 
 ===Chinese===
-*那*便是 1820 年到内战之间的美国建筑——一堆随手甩到建筑上去的引语碎屑。建筑形式仅凭材料的并置拼在一处，既无想象力也无逻辑加以维系。这条规则有若干可敬的例外：像设计圣帕特里克大教堂的伦威克（Renwick）、建造三一教堂的厄普约翰（Upjohn），对这一因袭的任务便有较为诚恳的领会；而且无论以何种审美体面的标准衡量，华盛顿广场上纽约大学的那座老哥特楼，也远比取它而代之的臃肿办公楼精美。尽管如此，这一点得救的余数，改变不了大批作品的品性，正如偶尔从摄政时期伦敦运来的精美铸铁阳台，改变不了大批住宅建筑那令人抑郁的品性。论立面与室内处理，这些内战前的建筑都是些百宝架。它们是建筑的纪念品，其形式隐约令人追想往昔的纪念碑，却绝无取而代之的分量。
+*那*便是 1820 年到南北战争之间的美国建筑——一堆随手甩到建筑上去的引语碎屑。建筑形式仅凭材料的并置拼在一处，既无想象力也无逻辑加以维系。这条规则有若干可敬的例外：像设计圣帕特里克大教堂的伦威克（Renwick）、建造三一教堂的厄普约翰（Upjohn），对这一因袭的任务便有较为诚恳的领会；而且无论以何种审美体面的标准衡量，华盛顿广场上纽约大学的那座老哥特楼，也远比取它而代之的臃肿办公楼精美。尽管如此，这一点得救的余数，改变不了大批作品的品性，正如偶尔从摄政时期伦敦运来的精美铸铁阳台，改变不了大批住宅建筑那令人抑郁的品性。论立面与室内处理，这些南北战争前的建筑都是些百宝架。它们是建筑的纪念品，其形式隐约令人追想往昔的纪念碑，却绝无取而代之的分量。
 
 说实在的，一层殓布早已罩住了工业城市：四五十年代的作家们讲到污秽与煤烟，而巧克力色的褐砂石立面之被引入，无疑是一种保护色措施。在这昏暗的环境里，人们转向自然，以躲避人手所造的那些玷污狼藉的作品；而随着悄悄爬行的工厂和火车把自然越推越远，公园便被引入，作为一种更便利的出逃手段。拥挤的欧洲都城早已领教过这一课；游历过的美国人，如威廉·卡伦·布莱恩特（William Cullen Bryant），把它带回了家；1853 年规划的中央公园，是第一座用作人民游憩地的大型风景公园。它是在被蹂躏的景观和紊乱的城市的对照中构想出来的，唯有公园再造了文明的传统——人归化于自然，因而安然处之；自然被人化，因而丰饶充实。直到今天，我们的公园仍是我们城市本该成为而未曾成为的样子。
 
-到 1860 年，美国文明的太平盛世已然告终；精神还在书信与学术里、在帕克曼（Parkman）、莫特利（Motley）、爱默生、梅尔维尔（Melville）和梭罗（Thoreau）的著作中流连，但太阳早已沉入地平线下，看似允诺的，实则已是落日的余晖。到内战来临时，建筑已忠实记录了这场社会转型：它阴沉、严酷、笨拙、飘摇。几乎在任何一个时代，建筑对精神都有独立的价值，以致我们即便抛弃了罗马公教，也仍能欣享沙特尔或温彻斯特；而在工业早期，建筑却被贬成了一个症候。浪漫主义没有恢复过去，工业主义也没有使未来更受欢迎。建筑游荡在两个世界之间，「一个已死，另一个无力出生」。
+到 1860 年，美国文明的太平盛世已然告终；精神还在书信与学术里、在帕克曼（Parkman）、莫特利（Motley）、爱默生、梅尔维尔（Melville）和梭罗（Thoreau）的著作中流连，但太阳早已沉入地平线下，看似允诺的，实则已是落日的余晖。到南北战争来临时，建筑已忠实记录了这场社会转型：它阴沉、严酷、笨拙、飘摇。几乎在任何一个时代，建筑对精神都有独立的价值，以致我们即便抛弃了罗马公教，也仍能欣享沙特尔或温彻斯特；而在工业早期，建筑却被贬成了一个症候。浪漫主义没有恢复过去，工业主义也没有使未来更受欢迎。建筑游荡在两个世界之间，「一个已死，另一个无力出生」。
 
 ## V The Defeat of Romanticism / 浪漫主义的失败
 
@@ -671,7 +671,7 @@ All these influences shaped the style of our architecture when it arose; but the
 ===Chinese===
 1890 到 1900 年之间的十年，见证了美国建筑一个新时期的兴起。诚然，好大喜功的朗方（L'Enfant）曾依稀预示过这一时期；但纵使表面形式与早期共和国的如出一辙，纵使古典建筑的先例再度成为指南，这个破晓中的时代既不是一场复兴，也不是一次延续。
 
-与此同时，种种新的影响已然进入。内战后赴巴黎美术学院（École des Beaux Arts）求学的那一代学生，终于准备好踏上理查德·亨特（Richard H. Hunt）独自开辟的路径。理查森（Richardson）最亲近的门徒起而反抗他个性的烙印，寻求一种更为中性的表达方式，一种经既定雅趣准则认可而奉为正统的方式。加之钢框架结构的引入免除了实心砌体的必要，令面具身价大涨。这出戏剧的新一幕已然布置停当。
+与此同时，种种新的影响已然进入。南北战争后赴巴黎美术学院（École des Beaux Arts）求学的那一代学生，终于准备好踏上理查德·亨特（Richard H. Hunt）独自开辟的路径。理查森（Richardson）最亲近的门徒起而反抗他个性的烙印，寻求一种更为中性的表达方式，一种经既定雅趣准则认可而奉为正统的方式。加之钢框架结构的引入免除了实心砌体的必要，令面具身价大涨。这出戏剧的新一幕已然布置停当。
 
 当我们的建筑风格兴起之时，所有这些影响都塑造了它；但赋予它坚实基础的，却是美国经济生活中一种新秩序的崛起。直到此时，工业的头号问题一直是改进机械生产的工艺、圈定可供开发的新区域。不妨把这些经济上的进展，比作一支在开阔战线上作战的军队所进行的一次次出击：任何一个孤胆冒险家，只要有胆有识，都可以去开发一项发明，或者钻一口油井——只要他找得到。到 1890 年，边疆已经关闭；国家的主要资源已置于垄断者的控制之下；巩固既得的利益，变得比重新猎取利益更为重要。各自分散的铁路线被焊接成系统；各自分散的钢铁厂和炼油厂被锻造成托拉斯；而在垄断无法立足于天然优势之上的地方，「君子协定」便开始作为一种有用的替代品效力。那些试图挑战这一新政权势力的群众运动——劳工运动、社会主义、平民主义——既未能足够细致地分析局势，也未能赢得多数人的归附。亨利·乔治（Henry George）作为地方政治候选人竞选失利，此中自有象征意味：到 1888 年，连爱德华·贝拉米（Edward Bellamy）这样富于人道情怀的思想家也已接受了失败，拥抱了托拉斯的观念，并构想出一个包罗万象的乌托邦，其基础是任凭垄断进程走向极限，以便最终只消猛地一扳操纵杆，全国庞大的经济组织便会成为人民的「财产」。
 
@@ -712,7 +712,7 @@ If the engineer who had devoted himself to sewers and street-plans alone had bee
 ===Chinese===
 就地而论，这些古典建筑在博览会现场无可指摘：杰弗里·斯科特（Geoffrey Scott）先生在《人文主义的建筑学》（*The Architecture of Humanism*）中为巴洛克所作的辩护，特别适用于巴洛克在花园与剧场中的本质显现——为何不适用于博览会呢？当建筑师的心境纯属游戏时，形式与功能、装饰与设计，彼此之间并无内在关联：当建筑唯一的目标是化装舞服时，谈论建筑的解剖学毫无用处。作为面具、作为一时的奇想，古典柱式之正当，恰如生日蛋糕上的糖霜：它们悦人眼目，又不损伤其遮掩的结构。不幸的是，文艺复兴的建筑有一种癖好，喜欢效法那位劝平民吃蛋糕的傲慢王后。按逻辑，它要求华尔街的职员像伦巴第的君侯一样生活，要求工厂从属于审美的静观；而既然这些都不可能，它便听任「单纯建筑」堕入文盲式的粗俗，连最堕落的乡土标准都不及。比例正确，细部优雅，彼此礼数周全，世博会的这些建筑终究只是一具活建筑的拟象：它们是一个时代的集中表达，而这个时代追求的是生产「价值」而非商品。与这种新风格相比，维多利亚时代的浪漫主义——连同它对中世纪营造传统的热切敬意——简直是诚实与尊严本身。
 
-这一罗马先例，经过路易十四与拿破仑三世的经营，经过勒诺特（Le Nôtre）与奥斯曼（Haussmann）的加工，不仅为世博会奠定了基础，也为随后二十年间产出的一大批城市规划奠定了基础。有一阵子，建筑师似乎要取代工程师充任城市规划者，而工程师那种罔顾地形之利与实际用途、被弄得残缺不全的整齐网格规划，似乎将在美国城市的改造中心区、新拓展区与郊区中被彻底取代。世博会胜利的祸害在于，它令市政热心人士以为每座城市都可以变成一场博览会：它把「城市美化」（City Beautiful）的观念引入为一种市政化妆品，把建筑师的工作贬低为给零碎杂乱的建筑、单调的街道和寒伧的住宅装点一个悦目的门面——而这三者正是新兴大城市里大片地区的特征。
+这一罗马先例，经过路易十四与拿破仑三世的经营，经过勒诺特（Le Nôtre）与奥斯曼（Haussmann）的加工，不仅为世博会奠定了基础，也为随后二十年间产出的一大批城市规划奠定了基础。有一阵子，建筑师似乎要取代工程师充任城市规划者，而工程师那种罔顾地形之利与实际用途、被弄得残缺不全的整齐方格网规划，似乎将在美国城市的改造中心区、新拓展区与郊区中被彻底取代。世博会胜利的祸害在于，它令市政热心人士以为每座城市都可以变成一场博览会：它把「城市美化」（City Beautiful）的观念引入为一种市政化妆品，把建筑师的工作贬低为给零碎杂乱的建筑、单调的街道和寒伧的住宅装点一个悦目的门面——而这三者正是新兴大城市里大片地区的特征。
 
 如果说只管下水道和街道规划的工程师是肤浅的，那么只把注意力集中在林园大道上、只集中在宏伟大街上、只集中在星形广场（Place de l'Étoile）一类广场上的建筑规划师，也同样肤浅。市政中心与林园大道代表了这一努力中较好、较有建设性的一面：在克利夫兰，在匹兹堡，在马萨诸塞州的斯普林菲尔德，成组的白色建筑和谐地从商业交通的乱丛中探出头来；而在朗方华盛顿规划的复兴中，帝国体制的现实终于追上了这位生不逢辰的梦想家。然而，这批规划中有许多幼稚得可怜。譬如，一份关于曼哈顿的报告，竟连篇累牍地论证拆除中央公园四周围墙之后将出现的种种改善——还有修剪成形的树木在宏伟大街设计中的重要性！
 ===Original===
@@ -737,7 +737,7 @@ In all this, the World’s Fair was a precise and classic example, for it reprod
 By a happy congruence of forces, the large-scale manufacture of Portland cement, and the reintroduction of the Roman method of concrete construction, came during the same period. Can anyone contemplate this scene and still fancy that imperialism was nothing more than a move for foreign markets and territories of exploitation? On the contrary, it was a tendency that expressed itself in every department of Western civilization, and if it appears most naked, perhaps, in America, that is only because, as in the earlier periods, there was so little here to stand in its way. Mr. Louis Sullivan might well complain, in *The Autobiography of an Idea*, that imperialism stifled the more creative modes of architecture which might have derived from our fine achievements in science, from our tentative experiments in democracy. It seems inevitable, however, that the dominant fact in our civilization should stamp the most important monuments and buildings with its image. In justice to the great professors of the classic style, Messrs. McKim and Burnham and Carrere and Hastings, one must admit that the age shaped them and chose them and used them for its ends. Their mode of building was almost unescapably determined by the milieu in which they worked.
 
 ===Chinese===
-1890 至 1910 年间的二十年，见证了罗马样式作为帝国企业的正装与行头得到全面的恢复。建筑的主要努力，是给主要干道的立面赋予一种庄严而恒久的效果：公共建筑必须统摄整体构图，无数林荫大道与大街必须把交通汇聚到若干节点，引导异乡人走向市场与娱乐场所：凡有可能，如伯纳姆与本内特（Bennett）二位先生的芝加哥规划所示，便必须让大街穿透街块的网格格局，以收其效。如果说这套帝国式街道体系多少有些专断，如果说平整场地、填筑、拆除、收购既定产权等必要工程耗资极其浩大，目的终究证明手段正当——这建筑慑服并震慑着一班民众，而他们只能隔岸分享它的荣光。万一效果显得过于冷峻威严，还有竞技场和赛马场来为那些纪念碑作调剂。
+1890 至 1910 年间的二十年，见证了罗马样式作为帝国企业的正装与行头得到全面的恢复。建筑的主要努力，是给主要干道的立面赋予一种庄严而恒久的效果：公共建筑必须统摄整体构图，无数林荫大道与大街必须把交通汇聚到若干节点，引导异乡人走向市场与娱乐场所：凡有可能，如伯纳姆与贝内特（Bennett）二位先生的芝加哥规划所示，便必须让大街穿透街块的方格网格局，以收其效。如果说这套帝国式街道体系多少有些专断，如果说平整场地、填筑、拆除、收购既定产权等必要工程耗资极其浩大，目的终究证明手段正当——这建筑慑服并震慑着一班民众，而他们只能隔岸分享它的荣光。万一效果显得过于冷峻威严，还有竞技场和赛马场来为那些纪念碑作调剂。
 
 在这一切之中，世博会是一个精确的古典范例，因为它把帝国秩序缩微地复现了出来。1893 年的恐慌使人们不来观看艺术、工业与文化的展览时，精明的组织者立刻引入了杂耍陪衬节目。在那些令人想起马可·奥勒留（Marcus Aurelius）式崇高风范的静穆古典立面之外，叫卖的、畸形秀的和耍把戏的漫地铺陈，他们花哨的棚屋或许会让观者想起帝国之盾的另一面——佩特罗尼乌斯·阿尔比特（Petronius Arbiter）的*顽童气*。这些白色立面蜕变为一条条「欢乐白光道」（Gay White Ways），是下一个十年的事；而那些陪衬节目则另行独立存在，成了「科尼岛」（Coney Island）。在此之上又发展出足球与棒球这类温和的角斗表演：起初是为游戏性运动而发明，后来却成了多少带有职业性质的表演者的标准展演手段。大量圆形剧场与竞技场的兴建——如耶鲁碗（Yale Bowl）、哈佛体育场（Harvard Stadium）、刘易森体育场（Lewisohn Stadium）及其在西部的对应物——使帝国的排场圆满收束。
 
@@ -754,7 +754,7 @@ In government, in industry, in architecture, the imperial age was one. The under
 
 把煤运往纽卡斯尔从来是一种可悲的营生；帝国时代却把它变成了夸耀的题目。正如康涅狄格的许多城镇，附近田野里满是优质的花岗岩巨砾，却夸耀一座远方大理石砌成的银行或图书馆；纽约城坐拥片岩、片麻岩和石灰岩的坚实地基，却只能数出寥寥几座用上这些优秀本地材料的建筑——著名者如纽约城市学院和古德休（Goodhue）先生的代祷教堂（Church of the Intercession）。凭借铁路运输得以从天涯海角汲取材料，其奇特的结果不是多样，而是单调。在帝国秩序之下，建筑师被迫设计出风格、处理与材料完全雷同的结构，尽管它们相距数千英里，一切重要功能皆不相同。这种对地区资源的无视，并非与宏大效果不相容，有时甚至不妨碍相当不错的建筑。但它得不到那种对场地的精妙适应，得不到窗幅与屋顶坡度之间那种恰到好处的比例——那正是建筑师娴熟驾驭当地情形的保证。试以马尼拉替换罗马的军垦殖民地廷加德（Timgad），以洛杉矶替换亚历山大港（Alexandria），便可明白，我们在这里又见到了费雷罗那句概括的另一面。就连工作地点离营造现场较近的建筑师，也不得不照搬纽约和芝加哥那些较为成功的同行们的风格。
 
-在政府里，在产业里，在建筑里，帝国时代浑然一体。帝国主义的根本政策，是为都城中特权占有者的利益而榨取各地区的生命与资源。在这条法则之下，条条大道都实实在在地通向罗马。而且，正如德国历史学家 W. H. 里尔（W. H. Riehl）所指出的，昔日省际大道服务于把城市带向乡野，铁路却服务于把大城市连成一体，把乡村地区的物产抽进大都会。帝国时期美国建筑的大胜利恰是火车站：尤其是纽约的宾夕法尼亚车站和大中央车站，以及华盛顿的联合车站。华盛顿车站与宾夕法尼亚车站分别是麦金与伯纳姆两人的纪念碑，而这两位正是在帝国神殿前拜得最虔诚的人，这也绝非偶然。这班人以资本家的眼光在罗马创立了美国学院：他们认得自己的老家。
+在政府里，在产业里，在建筑里，帝国时代浑然一体。帝国主义的根本政策，是为都城中特权占有者的利益而榨取各地区的生命与资源。在这条法则之下，条条大道都实实在在地通向罗马。而且，正如德国历史学家 W. H. 里尔（W. H. Riehl）所指出的，昔日省际大道服务于把城市带向乡野，铁路却服务于把大城市连成一体，把乡村地区的物产抽进大都会。帝国时期美国建筑的大胜利恰是火车站：尤其是纽约的宾夕法尼亚车站和大中央车站，以及华盛顿的联合车站。华盛顿车站与宾夕法尼亚车站分别是麦金与伯纳姆两人的纪念碑，而这两位正是在帝国神殿前拜得最虔诚的人，这也绝非偶然。凭借极高明的眼光，这班人在罗马创立了美国学院：他们认得自己的老家。
 
 ===Original===
 Esthetically considered, it is true, perhaps, that the finest element in the Pennsylvania station is the train hall, where the architect has dealt sincerely with his steel elements and has not permitted himself to cast a fond, retrospective eye upon the Roman baths. When all allowances are made, however, there remains less for criticism in the railway stations and the stadiums﻿—those genuinely Roman bequests﻿—than in any of the other imperial monuments. Indeed, so well does Roman architecture lend itself to the railroad station that one of the prime virtues of such a building, namely ease of circulation, was even communicated to the New York Public Library, where it is nothing but a nuisance, since it both increases the amount of noise and diminishes the amount of space for reading rooms that are already overcrowded.
@@ -779,9 +779,9 @@ On the plane of private citizenship, a similar movement took place: while before
 ===Chinese===
 随着罗马由共和转入帝制，为神圣的恺撒竖起了无数纪念碑。美国帝国传统的成长费时更长，而在比之短得多的时间内，一场类似的爱国记忆圣化便告完成。
 
-1901 年开始的华盛顿原初规划的复兴中，规划的中轴线被改动，使之穿过华盛顿纪念碑；与此同时，已故的亨利·培根（Henry Bacon）先生——麦金先生的一位门徒——所设计的林肯纪念堂的位置也告划定。这是一整系列奉祀国家神祇的庙宇中的第一座。在林肯纪念堂，在俄亥俄州奈尔斯（Niles）的麦金莱纪念堂，在纽约大学的名人堂，以及在它们的原型格兰特墓中，人们感到的不是我们美国过去活的美好，而是考古学的墓园气息。林肯生于其间的那个美国，那个家织土布、人道而幽默的美国，那个他想保存下来的美国，与那座为纪念他而竖起的刻意求工的古典纪念碑，毫无共通之处。我不禁纳闷，住在那座圣祠里的是谁——是林肯，还是构想它的那班人：是目睹内战惨胜的那位领袖，还是在美西战争的卑劣胜利中取乐、把帝国军旗插上菲律宾与加勒比海的那一代人？
+1901 年开始的华盛顿原初规划的复兴中，规划的中轴线被改动，使之穿过华盛顿纪念碑；与此同时，已故的亨利·培根（Henry Bacon）先生——麦金先生的一位门徒——所设计的林肯纪念堂的位置也告划定。这是一整系列奉祀国家神祇的庙宇中的第一座。在林肯纪念堂，在俄亥俄州奈尔斯（Niles）的麦金莱纪念堂，在纽约大学的名人堂，以及在它们的原型格兰特墓中，人们感到的不是我们美国过去活的美好，而是考古学的墓园气息。林肯生于其间的那个美国，那个家织土布、人道而幽默的美国，那个他想保存下来的美国，与那座为纪念他而竖起的刻意求工的古典纪念碑，毫无共通之处。我不禁纳闷，住在那座圣祠里的是谁——是林肯，还是构想它的那班人：是目睹南北战争惨胜的那位领袖，还是在美西战争的卑劣胜利中取乐、把帝国军旗插上菲律宾与加勒比海的那一代人？
 
-在私人公民的层面上，一场类似的运动也在进行：1890 年以前，我们墓园中高声夸耀墓主世间财货与权势的陵墓尚屈指可数，从那时起，小型神庙式陵堂便日益常见。事实上，一部完整的建筑史可以从我们的墓园里推演出来；迄今为止所描述的一切，都可以标记在这一进程之中：从十八世纪那种以近乎阿提卡式的纯净雕着一株垂柳或一个立体派小天使的简单石板，到十九世纪早期拙劣的刻字和更见笨拙的墓碑；再从那里到内战后墓园中抛光花岗岩与铁饰的引入，直至机械完美的陵堂——尸体像地铁车厢里的乘客一样打包堆放——我们某些更为热情进取的社区今天正引以为豪。我们怎样生活，便怎样死去：难怪雪莱把地狱描写成一个酷似伦敦的地方。
+在私人公民的层面上，一场类似的运动也在进行：1890 年以前，我们墓园中高声夸耀墓主世间财货与权势的陵墓尚屈指可数，从那时起，小型神庙式陵堂便日益常见。事实上，一部完整的建筑史可以从我们的墓园里推演出来；迄今为止所描述的一切，都可以标记在这一进程之中：从十八世纪那种以近乎阿提卡式的纯净雕着一株垂柳或一个立体派小天使的简单石板，到十九世纪早期拙劣的刻字和更见笨拙的墓碑；再从那里到南北战争后墓园中抛光花岗岩与铁饰的引入，直至机械完美的陵堂——尸体像地铁车厢里的乘客一样打包堆放——我们某些更为热情进取的社区今天正引以为豪。我们怎样生活，便怎样死去：难怪雪莱把地狱描写成一个酷似伦敦的地方。
 
 ===Original===
 The Roman development of New York, Chicago, Washington, and the lesser metropolises, had an important effect upon the homes of the people. Historically, the imperial monument and the slum-tenement go hand in hand. The same process that creates an unearned increment for the landlords who possess favored sites, contributes a generous quota﻿—which might be called the unearned excrement﻿—of depression, overcrowding, and bad living, in the dormitory districts of the city. This had happened in imperial Rome; it had happened again in Paris under Napoleon III, where Haussmann’s sweeping reconstructions created new slums in the districts behind the grand avenues, quite as bad, if far less obvious, as those that had been cleared away; and it happened once again in our American cities. Whereas in Rome a certain limit, however, was placed upon the expansion of the city because of the low development of vehicular traffic, the rise of mechanical transportation placed no bounds at all on the American city. If Rome was forced to create huge engineering projects like aqueducts and sewers in order to cleanse the inhabitants and remove the offal of its congested districts, the American city followed the example of the modern Romes like London and Paris by devising man-sewers, in which the mass of plebeians could be daily drained back and forth between their dormitories and their factories.
@@ -791,7 +791,7 @@ So far from relieving congestion, these colossal pieces of engineering only made
 ===Chinese===
 纽约、芝加哥、华盛顿及一众次级都会的罗马式发展，对民众的住宅产生了重要影响。从历史上说，帝国纪念碑与贫民窟公寓携手并行。同一个过程，一面为坐拥黄金地段的地主创造不劳而获的增值，一面在城市宿舍区里慷慨地贡献出一大份额——不妨称之为不劳而获的排泄物——的消沉、拥挤与恶劣生活。这在帝国罗马发生过；在拿破仑三世治下的巴黎又发生过，奥斯曼大刀阔斧的重建，在宏伟大街背后的街区里造出了新的贫民窟，同清走的旧贫民窟一样恶劣，只是远不那么显眼；而在我们的美国城市里，它再一次发生了。不过，在罗马，由于车辆交通欠发达，城市的扩张尚有某种限度；机械交通的兴起，却给美国城市不设任何边界。如果说罗马被迫建造引水道和下水道之类的巨型工程来洁净居民、清运拥挤城区的秽物，美国城市则效法伦敦、巴黎这些现代罗马，设计了「人力下水道」，让大批平民每天在其宿舍与工厂之间来回抽排。
 
-这些庞然大物般的工程远没有缓解拥挤，反而使更大的拥挤成为可能：往纽约、波士顿、芝加哥或随便哪个城市的中心区灌入更多的辐合线，快速交通便在一端加重了住宅拥挤，在另一端加重了商务拥挤。至于为帝国大都会设计的主下水道系统，它连同快速交通一起，几乎连「有价值的商业投资」都称不上。纽约的出水口污染得如此彻底，以至于不仅西鲱和牡蛎床已从哈得孙河消失——两者都曾在那里繁盛——而且潮水能否继续运送它那庞大的污水量而不预先减少其含量，也已成了严肃的问题。像输水管道延伸进阿迪朗达克山区一样，所有这些必要的小小改良，都增加了帝国大都会的人均生活成本，却没有提供任何一种好处，是无需这些改良的较小城市所不享有的。例如在公共公园方面，纽约拥挤问题委员会 1911 年测算出，仅东区一地按哈特福德市提供的标准所需的公园面积，便超过整个曼哈顿岛的面积。简言之，即便只就其赤裸裸的实用需求而言，这座被德国人唤作「大众城市」的巨城，也比那些未被强加帝国伟业的社区花费更多、给予更少。
+这些庞然大物般的工程远没有缓解拥挤，反而使更大的拥挤成为可能：往纽约、波士顿、芝加哥或随便哪个城市的中心区灌入更多的辐合线，快速交通便在一端加重了住宅拥挤，在另一端加重了商务拥挤。至于为帝国大都会设计的主下水道系统，它连同快速交通一起，几乎连「有价值的商业投资」都称不上。纽约的出水口污染得如此彻底，以至于不仅西鲱和牡蛎床已从哈德逊河消失——两者都曾在那里繁盛——而且潮水能否继续运送它那庞大的污水量而不预先减少其含量，也已成了严肃的问题。像输水管道延伸进阿迪朗达克山区一样，所有这些必要的小小改良，都增加了帝国大都会的人均生活成本，却没有提供任何一种好处，是无需这些改良的较小城市所不享有的。例如在公共公园方面，纽约拥挤问题委员会 1911 年测算出，仅东区一地按哈特福德市提供的标准所需的公园面积，便超过整个曼哈顿岛的面积。简言之，即便只就其赤裸裸的实用需求而言，这座被德国人唤作「大众城市」的巨城，也比那些未被强加帝国伟业的社区花费更多、给予更少。
 ===Original===
 As to the more positive improvements under the imperial regime, history leaves no doubt as to their dubious character, and current observation only reinforces history’s lesson. In discussing the growth of the tenement in Rome after the Great Fire, Friedlander says:
 
@@ -808,7 +808,7 @@ It would be tedious to draw out the parallel: given similar social conditions in
 For my own part, I think we have at last acquired a criterion which will enable us to sum up the architecture of the imperial age, and deal justly with these railroad stations and stadiums, these sewers and circuses, these aqueducts and parkways and grand avenues. Our imperial architecture is an architecture of compensation: it provides grandiloquent stones for people who have been deprived of bread and sunlight and all that keeps man from becoming vile. Behind the monumental façades of our metropolises trudges a landless proletariat, doomed to the servile routine of the factory system; and beyond the great cities lies a countryside whose goods are drained away, whose children are uprooted from the soil on the prospect of easy gain and endless amusements, and whose remaining cultivators are steadily drifting into the ranks of an abject tenantry. This is not a casual observation: it is the translation of the last three census reports into plain English. Can one take the pretensions of this architecture seriously; can one worry about its esthetics or take full delight in such finer forms as Mr. Pope’s Temple of the Scottish Rite in Washington, or Mr. Bacon’s Lincoln Memorial? Yes, perhaps﻿—if one refuses to look beyond the mask.
 
 ===Chinese===
-把这组对应一一铺陈出来未免乏味：在相似的社会条件之下，美国未能逃脱相同的社会结果，甚至直到这样一个细节：私人慈善的止痛剂在此再度兴旺，其规模之大，自罗马帝国以来无处可及。帝国的伟大，如此而已。当爱德华·贝内特（Edward Bennett）先生这样的建筑师说出——如他在《美术的意义》（*The Significance of the Fine Arts*）中所说——「必要时尽管让人民住得稠密，但要保存大片区域用于娱乐」时，谁将从稠密中获利，谁又将在另一头从娱乐中获利，我们无须存疑。不仅仅是因为必须造出公园来医治拥挤：更是因为必须制造出拥挤，以便供给公园。从疾病与药方两头同时渔利，是帝国主义企业的大手笔之一。据贝内特先生和查尔斯·摩尔（Charles Moore）先生记载，丹尼尔·伯纳姆先生谈及世博会时曾说：「这正是罗马人本来希望以永久形式创造出来的东西。」关于我们的帝国城市，倒可以说，它们正是罗马人确实创造出来的东西——至于这形式是否永久，我们不妨留给历史那冷嘲式的垂注。
+把这组对应一一铺陈出来未免乏味：在相似的社会条件之下，美国未能逃脱相同的社会结果，甚至直到这样一个细节：私人慈善的止痛剂在此再度兴旺，其规模之大，自罗马帝国以来无处可及。帝国的伟大，如此而已。当爱德华·贝内特（Edward Bennett）先生这样的建筑师说出——如他在《美术的意义》（*The Significance of the Fine Arts*）中所说——「必要时尽管让人民住得稠密，但要保存大片区域用于娱乐」时，谁将从稠密中获利，谁又将在另一头从娱乐中获利，我们无须存疑。不仅仅是因为必须造出公园来医治拥挤：更是因为必须制造出拥挤，以便供给公园。从疾病与药方两头同时渔利，是帝国主义企业的大手笔之一。据贝内特先生和查尔斯·穆尔（Charles Moore）先生记载，丹尼尔·伯纳姆先生谈及世博会时曾说：「这正是罗马人本来希望以永久形式创造出来的东西。」关于我们的帝国城市，倒可以说，它们正是罗马人确实创造出来的东西——至于这形式是否永久，我们不妨留给历史那冷嘲式的垂注。
 
 就我而言，我想我们终于得到了一个标准，可以总评帝国时代的建筑，公正地对待这些火车站与体育场、这些下水道与竞技场、这些引水道、林园大道和宏伟大街。我们的帝国建筑是一种补偿的建筑：它为那些被剥夺了面包、阳光以及一切使人免于卑污之物的人们，提供夸夸其谈的石头。在我们大都会的纪念立面背后，跋涉着一个无地的无产阶级，命定受着工厂制度的奴役苦役；在大城市之外，躺着一片物产被抽干的乡村，其儿女被轻易发财和无尽娱乐的前景连根拔离泥土，其残存的耕作者则不断坠入卑贱佃农的行列。这不是一句随口的观察：这是把最近三份人口普查报告译成了平实的英语。谁能拿这种建筑的僭妄当真？谁能操心它的美学，或尽情欣赏诸如波普（Pope）先生在华盛顿的苏格兰礼仪圣殿（Temple of the Scottish Rite）、培根先生的林肯纪念堂这类更精微的形式？也许能——只要此人拒绝看破面具之外。
 
@@ -824,7 +824,7 @@ The museum is a manifestation of our curiosity, our acquisitiveness, our essenti
 
 进入博物馆的，是其他土地、其他文化、其他文明的零落残肢（*disjecta membra*）。一切曾是活的信仰与实践的东西，在这里被还原成一个个孤立的标本、图样或形式。对博物馆来说，艺术的世界已经被创造完毕：未来仅限于对已臻完美之过去的复制。这种心机，与使罗马人如此娴于复制希腊雕像、又如此钝于雕刻自己雕像的心机一模一样；这本是一种可取的谦卑习惯，倘若不是有这样一个事实：倘若我们的祖先对既成的图样这般亦步亦趋，往昔的艺术品根本无从创造。博物馆唯一无力一试的事，是为活的艺术提供一方土壤：它能呈献的，只有一个供复制的图样。就虚伪的或模仿的艺术胜于全然没有艺术而言，帝国时代标志了一种进步；然而，就活的艺术乃是精神的一次崭新姿态而言，博物馆再直白不过地招认：这个时代没有崭新的姿态可作；在这一项上，它是一个失败，而各时代式样家具的仿制与各时代式样建筑的设计，便是这一失败惨白的明证。
 
-博物馆是我们的好奇心、我们的占有欲、我们那本质上掠夺成性的文化的一个显现；这些品质在帝国主义的建筑中得到了酣畅的展览。因利用时代特征而责备大多数建筑师，是愚蠢的；因为就连那些在信念与设计上都置身时代之外的人——例如拉尔夫·亚当斯·克拉姆（Ralph Adams Cram）博士这样坚决的中世纪政体鼓吹者——也未能使它的潮流转向。既然我们学会了对帝国的关怀胜过对一个过着美好生活的自由人共同体的关怀，对棕榈与松柏之统治的看重胜过对自身人性自律的看重，建筑师不过是把我们的欲望供上了神龛。这种建筑所代表的豪奢、资源与精力的浪费、人力的扭曲，不过是我们总体工作与生活格局的结局。建筑同政府一样，其好坏全看一个社区配得上什么。我们为自己营造的外壳，标示着我们的精神发展，正如蜗牛的壳标示它的种属。建筑若有时竟成了凝固的音乐，那么当它化作一场浮夸而空洞的声响轰鸣时，我们只能感谢自己。
+博物馆是我们的好奇心、我们的占有欲、我们那本质上掠夺成性的文化的一个显现；这些品质在帝国主义的建筑中得到了酣畅的展览。因利用时代特征而责备大多数建筑师，是愚蠢的；因为就连那些在信念与设计上都置身时代之外的人——例如拉尔夫·亚当斯·克拉姆（Ralph Adams Cram）博士这样坚决的中世纪政体鼓吹者——也未能使它的潮流转向。既然我们学会了对帝国的关怀胜过对一个过着美好生活的自由人共同体的关怀，对棕榈与松柏之统治的看重胜过对自身人性自律的看重，建筑师不过是把我们的欲望供上了神龛。这种建筑所代表的豪奢、资源与精力的浪费、人力的扭曲，不过是我们总体工作与生活格局的结局。建筑同政府一样，其好坏全看一个社区配得上什么。我们为自己营造的外壳，标示着我们的精神发展，正如蜗牛的壳标示它的种属。建筑若有时竟成了凝固的音乐，那么当它化作一场浮夸而空洞的声响轰鸣时，我们也只能怪我们自己。
 
 ## VII The Age of the Machine / 机器时代
 
@@ -984,9 +984,9 @@ The error with regard to these new forms of building is the attempt to universal
 In strict justice to our better sort of mechanical architecture, I must point out that the error of the mechanolators is precisely the opposite error to that of the academies. The weakness of conventional architecture in the schools of the nineteenth century was the fact that it applied only to a limited province: we knew what an orthodox palace or post office would be like, and we had even seen their guilty simulacra in tenement-houses and shopfronts; but no one had ever dared to imagine what a Beaux Arts factory would be like; and such approaches to it as the pottery works in Lambeth only made the possibility more dubious. The weakness of our conventional styles of architecture was that they stopped short at a province called building﻿—which meant the province where the ordinary rules of esthetic decency and politeness were completely abandoned, for lack of a precedent.
 
 ===Chinese===
-机械建筑真正获得成功的领域，是那些没有因袭先例的领域；在那里，结构通过同情地顺应材料与功能之限制，获得了一种绝对形式感。正如桥梁概括了早期工业主义最好的东西，现代地铁车站、现代午餐室、现代工厂，以及它在教育上的对应物现代学校，都常常被铸进这样的模型，足以成为瞩目的审美成就。在亚里士多德的意义上，每一种目的都包含着一种内在的形式；一座工厂、午餐室或谷仓，若构想得聪明，自然会变成一种在各个方面都与学校里供奉的先例截然不同的结构。
+机械建筑真正获得成功的领域，是那些没有因袭先例的领域；在那里，结构通过同情地顺应材料与功能之限制，获得了一种绝对形式感。正如桥梁概括了早期工业主义最好的东西，现代地铁车站、现代午餐室、现代工厂，以及它在教育上的对应物现代学校，都常常被铸进这样的模型，足以成为瞩目的审美成就。在亚里士多德的意义上，每一种目的都包含着一种内在的形式；一座工厂、午餐室或谷物提升仓，若构想得聪明，自然会变成一种在各个方面都与学校里供奉的先例截然不同的结构。
 
-否认源自机械的审美价值，是一种鲁莽的审美偏执：机器使之成为可能的洁净表面、硬朗线条、经过校准的完美，带着一种与手工之美全然不同的美——但它往往确实是一种美。我们对有用之物与纯功利结构之形式的新敏感，是一个极好的迹象；这种敏感最先出现在艺术家中间，并不奇怪。我们的许多发电厂气象庄严；我们的许多现代工厂洁净、轻盈而利落，以无误的逻辑与技巧设计而成。同那些建筑师在其中美化了自己的怪僻、或谄媚于炫耀性浪费之祭仪的建筑并置，我们的工业厂房至少拥有诚实、真挚，以及形式与功能的一种内在和谐。不过，这些美德并非机器技术独具的东西，因为现代工厂与新英格兰的老磨坊共有它们，现代谷仓与宾夕法尼亚谷仓（Pennsylvania barn）共有它们，轮船与快速帆船共有它们，飞机库与城堡也共有它们。
+否认源自机械的审美价值，是一种鲁莽的审美偏执：机器使之成为可能的洁净表面、硬朗线条、经过校准的完美，带着一种与手工之美全然不同的美——但它往往确实是一种美。我们对有用之物与纯功利结构之形式的新敏感，是一个极好的迹象；这种敏感最先出现在艺术家中间，并不奇怪。我们的许多发电厂气象庄严；我们的许多现代工厂洁净、轻盈而利落，以无误的逻辑与技巧设计而成。同那些建筑师在其中美化了自己的怪僻、或谄媚于炫耀性浪费之祭仪的建筑并置，我们的工业厂房至少拥有诚实、真挚，以及形式与功能的一种内在和谐。不过，这些美德并非机器技术独具的东西，因为现代工厂与新英格兰的老磨坊共有它们，现代谷物提升仓与宾夕法尼亚谷仓（Pennsylvania barn）共有它们，轮船与快速帆船共有它们，飞机库与城堡也共有它们。
 
 关于这些新的建筑形式，错误在于试图把单纯的过程或形式加以普遍化，而不是试图把它们据以构想的那种科学精神加以普遍化。为住宅做设计时除了居住者的生理必需之外一概无视，这种设计出自一种狭隘的科学观——它止步于物理学与力学，忽略了生物学、心理学与社会学。如果说给钢架装饰铁铸的丰饶角和花朵是坏审美，那么把家宅设计得仿佛婴儿是从孵化器里孵出来的、仿佛使世界运转的是轮子而不是爱与饥饿，同样是坏审美。在工业主义的第一乐章里，是感伤谬误（pathetic fallacy）使技术的新成就残废变形；今天困扰我们的则是冥府谬误（plutonic fallacy），它把它触到的一切生命都变成金属。
 
@@ -1002,9 +1002,9 @@ In sum, the best modern work does not merely respect the machine: it respects th
 It has been a genuine misfortune in America that, as Mr. Sullivan bitterly pointed out in *The Autobiography of an Idea*, the growth of imperialism burked the development of a consonant modern style. In Europe, particularly in Finland, Germany, and the Netherlands, the best American work has been appreciated and followed up, and as so often happens, exaggerated; so that the esthetic appreciation of the machine has been carried across the Atlantic and back again, very much in the way that Emerson’s individualism was transformed by Nietzsche and became the mystic doctrine of the Superman. Some of the results of this movement are interesting and valid: the work of the Dutch architects, for example, in the garden suburbs around Amsterdam: but what pleases one in these new compositions is not the mechanical rigor of form but the playfulness of spirit﻿—they are good architecture precisely because they are something more than mere engineering. Except for a handful of good precedents, our mechanical work in America does not express this vitality. The machine has stamped us; and we have not reacted.
 
 ===Chinese===
-现代主义者说，大量的营造应当讲同一种语言，这是对的；他试图追随沙利文先生去寻求一条「宽到不容例外的规则」，也是好事。然而现代主义者糊涂的地方，在于他把现代形式的「词典」（dictionary）——其粗陋的元素陈列在我们的工厂、摩天楼和谷仓里——当作在任何意义上都等价于它们的创造性表达。迄今为止，我们的机械建筑是一种结构上的世界语（Esperanto）：它有词汇而没有文学，一旦越出其语法的基本元素，它只能把罗马人、希腊人和中世纪建造者留下的高贵诗篇与史诗，拙劣地译成它自己的语言。
+现代主义者说，大量的营造应当讲同一种语言，这是对的；他试图追随沙利文先生去寻求一条「宽到不容例外的规则」，也是好事。然而现代主义者糊涂的地方，在于他把现代形式的「词典」（dictionary）——其粗陋的元素陈列在我们的工厂、摩天楼和谷物提升仓里——当作在任何意义上都等价于它们的创造性表达。迄今为止，我们的机械建筑是一种结构上的世界语（Esperanto）：它有词汇而没有文学，一旦越出其语法的基本元素，它只能把罗马人、希腊人和中世纪建造者留下的高贵诗篇与史诗，拙劣地译成它自己的语言。
 
-的确，现代主义的领袖们并没有犯他们某些崇拜者所犯的错误：弗兰克·劳埃德·赖特（Frank Lloyd Wright）先生的游乐亭与旅馆，既不像工厂，也不像车库或谷仓：它们或许体现着同样的倾向，但那是相对于一套完全不同的人的目的而言的。在一个重要的特征上，赖特先生的风格已经背对了整个工程的世界：钢笼子宜于垂直的摩天楼，而赖特先生的设计却是草原本身的产物——低伏的水平线条、平缓的屋顶，同时又以它们的色彩与装饰，抗拒着工程结构那种中性的灰、黑或红。
+的确，现代主义的领袖们并没有犯他们某些崇拜者所犯的错误：弗兰克·劳埃德·赖特（Frank Lloyd Wright）先生的游乐亭与旅馆，既不像工厂，也不像车库或谷物提升仓：它们或许体现着同样的倾向，但那是相对于一套完全不同的人的目的而言的。在一个重要的特征上，赖特先生的风格已经背对了整个工程的世界：钢笼子宜于垂直的摩天楼，而赖特先生的设计却是草原本身的产物——低伏的水平线条、平缓的屋顶，同时又以它们的色彩与装饰，抗拒着工程结构那种中性的灰、黑或红。
 
 总之，最好的现代作品不仅尊重机器：它尊重使用机器的人。倒是那些次要的艺术家与建筑师，由于无力驾驭和塑造机器的产品，才把机器赤裸裸地神化，正如音乐喜剧的制作人以一种类似的无可奈何的崇拜心态「神化」了美国姑娘——仿佛机器或者姑娘需要这种神化似的。
 
@@ -1035,7 +1035,7 @@ The architecture of other civilizations has sometimes been the brutal emblem of 
 We have attempted to live off machinery, and the host has devoured us. It is time that we ceased to play the parasite: time that we looked about us, to see what means we have for once more becoming men. The prospects of architecture are not divorced from the prospects of the community. If man is created, as the legends say, in the image of the gods, his buildings are done in the image of his own mind and institutions.
 
 ===Chinese===
-一个把建筑仅仅看作机器的文明，其结局是把人仅仅看作机器的看管者：于是它挫折或转移了那些更富生机的冲动——那些本可引向土地的耕作或幼儿的明智照料的冲动。人们盲目地反叛，为自己的错误在自己身上施行报复：于是那有着明亮浴室、雅致炉子、精巧垃圾处理系统的现代机械化住宅，越来越成了一处要逃离的东西。无处不在的车库的真正借口是：在地铁与住宅机器组成的机械化环境里，总得留出一条逃逸与补偿的通道。尽管周日的乘车出游，在驶出大城市的拥挤公路上可能令人苦恼，它还是比较困守在一个不适合人类永久居住的街区要好上一等。在所有这些冷冰冰的商业完美之中，对某种救赎性质的恩典的需求如此强烈，以至于手工技艺重新受到惠顾，其方式定会让罗斯金（Ruskin）大为惊讶，而更大胆的那类室内装饰师，正忙着恢复玻璃罩与蜡花那些标志着维多利亚时代的伤感玩意儿。这是对现代工业与科学之伟大成就的一条漂亮评语；不过，人愚蠢一点，或许总比被彻底非人化来得好。
+一个把建筑仅仅看作机器的文明，其结局是把人仅仅看作机器的看管者：于是它挫折或转移了那些更富生机的冲动——那些本可引向土地的耕作或幼儿的明智照料的冲动。人们盲目地反叛，为自己的错误在自己身上施行报复：于是那有着明亮浴室、雅致炉子、精巧垃圾处理系统的现代机械化住宅，越来越成了一处要逃离的东西。无处不在的车库的真正借口是：在地铁与住宅机器组成的机械化环境里，总得留出一条逃逸与补偿的通道。尽管周日的乘车出游，在驶出大城市的拥挤公路上可能令人苦恼，它还是比困守在一个不适合人类永久居住的街区要好上一等。在所有这些冷冰冰的商业完美之中，对某种救赎性质的恩典的需求如此强烈，以至于手工技艺重新受到惠顾，其方式定会让罗斯金（Ruskin）大为惊讶，而更大胆的那类室内装饰师，正忙着恢复玻璃罩与蜡花那些标志着维多利亚时代的伤感玩意儿。这是对现代工业与科学之伟大成就的一条漂亮评语；不过，人愚蠢一点，或许总比被彻底非人化来得好。
 
 其他文明的建筑，有时是武士的野蛮徽记，像亚述人的建筑那样；而我们今天美国的建筑所落到的命运，则是被固定、被定型、一片空白，像机器人的心智。机器时代产生了一种只配车床与发电机栖居的建筑：我们对科学的运用残缺而片面，忘记了既有一门关于物的科学，也有一门关于人的科学。不符合这一总体描述的建筑，要么是手工业时代的贵族遗物，只有富人享受得起，要么是想廉价地模仿手工方式与姿态的逃逸性尝试。
 
@@ -1053,7 +1053,7 @@ Looking back upon the finished drama, it is convenient to regard our community a
 ===Chinese===
 在这番考察中，我们已经看到建筑与文明如何携手并进：每个时代的典型建筑，都是那个时代最珍视的制度的纪念碑。共同体的基本结构——家宅、聚会场所、工作场所——留存下来；而外覆之物则如文明本身一般更迭消逝，当新材料、新的工作方法、新的观念、习惯与情感方式各得其位时，旧的外壳便随之而去。
 如果对建筑所扮演角色的这种解释是公允的，那么撇开共同体生活本身可能发生、也可能不发生的那些赋形之变，去空谈建筑的需求与前景，就几乎没有用处。以为建筑的普遍改善主要系于建筑师之手，这是一种美学错觉：在贫瘠的土壤里，最肥沃的天才也无法充分生长。我们从不缺少勇敢而富于原创精神的建筑师，从拉特罗布（Latrobe）到路易斯·H·沙利文（Louis H. Sullivan）；也不缺少才华出众之士，从托马斯·杰斐逊（Thomas Jefferson）到伯特伦·古德休（Bertram Goodhue）；更不缺少立足于时代潮流之外、坚守自身立场的人物，从理查森（Richardson）到克拉姆博士（Dr. Cram）。尽管有这么多才力可供驱遣，我们在建造上的最佳成果依旧混乱、失度而零散——它是我们积累起来的文明的写照。
-我们的建筑发展与文明进程绑在一起：这是老生常谈。既然听任我们的制度和组织盲目运转，那么床铺成了什么样，我们就得怎么躺；尽管如此，我们仍可能造就一些孤立而颇具美学趣味的建筑，像克拉姆与古德休为西点军校（West Point）增建的楼舍，像谢尔顿大厦（The Shelton），像成百座乡村宅邸，但我们这个物质共同体的基质，不会因为几颗零散的珠宝而改变；而且我们的大多数建筑不但将落在建筑专业的辖区之外——它们多半出自几乎未经人道标准熏陶的头脑。偶然的结果偶尔也会不错，正如我们的摩天楼、工厂和谷仓有时那样；但一种必须依赖偶然结果的建筑，谈不上是想象的胜利，更谈不上是精密技术的胜利。
+我们的建筑发展与文明进程绑在一起：这是老生常谈。既然听任我们的制度和组织盲目运转，那么床铺成了什么样，我们就得怎么躺；尽管如此，我们仍可能造就一些孤立而颇具美学趣味的建筑，像克拉姆与古德休为西点军校（West Point）增建的楼舍，像谢尔顿大厦（The Shelton），像成百座乡村宅邸，但我们这个物质共同体的基质，不会因为几颗零散的珠宝而改变；而且我们的大多数建筑不但将落在建筑专业的辖区之外——它们多半出自几乎未经人道标准熏陶的头脑。偶然的结果偶尔也会不错，正如我们的摩天楼、工厂和谷物提升仓有时那样；但一种必须依赖偶然结果的建筑，谈不上是想象的胜利，更谈不上是精密技术的胜利。
 回望已然落幕的戏剧，把我们的共同体和建造者看作环境的造物，是省事的做法：一旦他们的选择做出，便似乎势所必然。据此，就连帝国建筑师们的浮华排场也可以得到辩护，说它正是他们所完成的那个时代的声音与姿态。然而向前看时，这种必然性的便利虚构便不再合用：我们置身于偶然与选择的领域；任何时刻都可能出现一个新因素，深刻改变共同体的经济与社会生活。欧洲的大战、俄国的革命、汽车运输在美洲的普及、印度的不合作理念——我随手举出这些，作为上一代人中间深刻改变了不息的「事态漂流」的事件。
 
 ===Original===
@@ -1076,7 +1076,7 @@ If we are to have a fine architecture, we must begin at the other end from that 
 于是，我们今日的秩序源于共同体每一方面同时发生的混合变化：道德上，是新教；法律上，是代议政府的兴起；社会上，是「民主」的引入；习俗上，是家庭单位的普遍破裂；工业上，它意味着行会的崩溃与工厂制度的成长；科学上，是物理科学的传播与对地球认知的加深——如此等等。
 共同体生活的这些侧面，每一个都曾是分别关注与努力的对象：但造就现代秩序的，是它们的总和。在——除其他原因外——机械文明的道德准备并不完备的地方，比如天主教各国，工业革命也同样姗姗来迟且不完全；而在手工艺传统依然强固的地方，比如奇尔特恩斯（Chilterns）的山毛榉林区，工业变革对共同体习惯的侵入，就比在兰开夏（Lancashire）——那里的现代工业不受节制、未遇挑战——来得少。
 如果围困着我们建筑的环境要得到改造，那么仅仅像沙利文先生那样说我们必须接受民主的美德并将其拥上王座，是不够的；美国建筑师学会教育委员会试图教育公众的艺术趣味，就更没有什么意义。现代主义者要求我们更全心全意地拥抱机器，其中也没有任何真正的美学救赎。我们的建筑一直充满错误的起步与未兑现的许诺，恰恰是因为土地事先没有得到足够的耕耘，去迎接新的种子。
-我们若想拥有一种好的建筑，就必须从另一个端点入手——与那些装帧华丽的住宅建造与建筑杂志的起点恰好相反——不从建筑本身开始，而从那个复杂的整体开始：建筑师、营造者与赞助人都从这个整体中生长出来，落成的建筑——无论是村舍还是摩天楼——又被安放进这个整体。一旦条件成熟，好建筑便会自行开花：中世纪便是如此，布达佩斯（Budapest）与格拉斯顿伯里（Glastonbury）之间成百的小镇与村庄至今仍在作证；文艺复兴的盛期在有限的地域内也复如此；而今天，在英格兰、荷兰与波罗的海各国的花园城市里，它又正茁壮地萌发。以为我们的建筑将靠博物馆与大学里的鉴赏课程得到改进，说得再客气些，也是势利眼的一种没落的自欺。以这种方式生长出来的，只有纸花。
+我们若想拥有一种好的建筑，就必须从另一个端点入手——与那些装帧华丽的住宅建造与建筑杂志的起点恰好相反——不从建筑本身开始，而从那个复杂的整体开始：建筑师、营造者与赞助人都从这个整体中生长出来，落成的建筑——无论是村舍还是摩天楼——又被安放进这个整体。一旦条件成熟，好建筑便会自行开花：中世纪便是如此，布达佩斯（Budapest）与格拉斯顿伯里（Glastonbury）之间成百的小镇与村庄至今仍在作证；文艺复兴的盛期在有限的地域内也复如此；而今天，在英格兰、荷兰与波罗的海各国的田园城市里，它又正茁壮地萌发。以为我们的建筑将靠博物馆与大学里的鉴赏课程得到改进，说得再客气些，也是势利眼的一种没落的自欺。以这种方式生长出来的，只有纸花。
 
 ### II / 二
 
@@ -1129,7 +1129,7 @@ It is this side of exaggeration to say that today a building is one kind of manu
 ===Chinese===
 现在让我们转向工业。中世纪秩序还没能在美洲充分扎根，便已被打断。结果，我们没有一种真正土生的手工艺传统——新英格兰的造船匠与家具匠除外，而他们的手艺自十九世纪第二个二十五年以来一直在衰落。我们一代又一代地输入外国工匠——主要是德国人和意大利人——借此掩盖这一缺陷，在他们的出生地，使用木与石的技艺尚未完全失传；但我们离创造出一种属于自己的独立手工艺传统还很远。如果说艺术是定居生活的精美绽放，发明便是终日面对新困难、新风险的流浪拓荒者的必需；于是我们把精力献给了机器，献给了机器的产品。凡是我们在这个媒介中做不到的，我们都视之为「纯粹的」艺术，把它放逐到日常生活的直接目标与实践之外。
 我们按照精确公式、使用机器与精密仪器进行操作的技能，不容小觑：若加以社会的引导，它将终结一百种空洞的苦役，而且或许能让一种风格所特有的、无处不在的完满，降临到那些部件至今古怪地七零八落的构筑物上。不幸的是——对我们和整个世界都是不幸——机器的到来并不只是一项技术贡献：它出现之时，行会已然瓦解，股份公司已以「绅士冒险家公司」（Company of Gentleman-Adventurers）的形式取得了海盗式的起步。结果是，我们的机械时代被赋予了一种反社会的扭曲；本应为共同体福祉效力的发明，被用于投资者与垄断者的金融膨胀。在建筑中，技术专家的全部技艺与艺术家的全部趣味，都臣服于金融家快速周转资本的欲望，以及地主最大程度榨取土地的欲望。好手艺出现的仅有机会，是当人格或境遇的幸运巧合，使赞助人只向建筑师和工程师索要他们所能给出的最佳之作之时。
-说今天的一座建筑是制成品柜台上的又一种制成品，已是言过其实；但两者有一个分别：因为尽管我们有了这一切进步，建造的内部过程仍然是手工艺。正如 F. L. 阿克曼（F. L. Ackermann）先生所指出的，一个有趣的结果由此而来：即建造的步调趋于落后于机器体系下其他商品的生产步调；倘若如此，建筑的定量生产必然过低，而其造价又因同一过程而必然不成比例地偏高。
+说今天的一座建筑是制成品柜台上的又一种制成品，这并非言过其实；但两者有一个分别：因为尽管我们有了这一切进步，建造的内部过程仍然是手工艺。正如 F. L. 阿克曼（F. L. Ackermann）先生所指出的，一个有趣的结果由此而来：即建造的步调趋于落后于机器体系下其他商品的生产步调；倘若如此，建筑的定量生产必然过低，而其造价又因同一过程而必然不成比例地偏高。
 
 ===Original===
 The remedy seized by the engineer, as I have pointed out, is to introduce the process of standardization and mechanization wherever possible. This heightens the pace of building, and by and large it quickens the rate of deterioration in the thing built: both processes increase the turnover of buildings, and so tend to make the art of building approach the rhythm established by our price-system for the other mechanical arts; since, under the price-system, the manufacturer must create a continued demand for his products or risk flooding the market. The two ways of creating a demand are to widen the area of sale or to increase the rate of consumption. Shoddy materials and shoddy workmanship are the most obvious means of accomplishing the second end; but fashion plays a serious part, and maladaptation to use, though less frequently noted, cannot be ignored.
@@ -1157,7 +1157,7 @@ Occasionally, this elaboration passes the point at which it would give the highe
 When we compare an ideal product of handicraft, like a Florentine table of the sixteenth century, with an ideal product of mechanical art﻿—say a modern bathroom﻿—the contrasting virtues and defects become plain. The conditions that make possible good machine-work are, first of all, a complete calculation of consequences, embodied in a working drawing or design: to deviate by a hair’s breadth from this calculation is to risk failure. The qualities exemplified in good machine-work follow naturally from the implements: they are precision, economy, finish, geometric perfection. When the workman’s personality intervenes in the process, it is carelessness. If he leave his imprint, it is a flaw.
 ===Chinese===
 在人的方面，机械论者忽视的首要区别是：机器工作主要是苦役；而手工艺则是一种生活形式。机械技艺的操作在本性上是奴性的，因为工人被迫跟上机器设定的步调，遵循设计者——他自身之外的某个人——设定的图样；而手工艺相对自由，因为它对不同类型的工作、对付一件活计的不同方式，都留有相当的回旋余地。这些区别与所用形式上的差异互相纠缠；而正是透过这些美学差异，我们或许最能看清，在未来建筑中，个人的与机械的该当如何分配。
-在我看来，手工艺美学的钥匙，是一种生命的盈余。木匠不满足于他刨光的表面；石匠不满足于光滑的石头；画师也不公事公办地涂满一面裸墙：不，每个工人都必须把那赤裸的实用之物细细加工，直到柱头变成一团盘曲纷披的叶饰，直到穹顶化为天国之门，直到每件器物都打上那在工人头脑中成熟的幻想的印记。工匠是在字面意义上「占有」他的作品的，一如圣经所说，身体被熟悉的灵（familiar spirit）所附。
+在我看来，手工艺美学的钥匙，是一种生命的盈余。木匠不满足于他刨光的表面；石匠不满足于光滑的石头；画师也不公事公办地涂满一面裸墙：不，每个工人都必须把那赤裸的实用之物细细加工，直到柱头变成一团盘曲纷披的叶饰，直到穹顶化为天国之门，直到每件器物都打上那在工人头脑中成熟的幻想的印记。工匠是在字面意义上「占有」他的作品的，一如圣经所说，身体被附身的精灵（familiar spirit）所附。
 偶尔，这种加工会越过给观者最大审美愉悦的那一点；尽管如此，工匠仍不断把自己倾注进活计：他必须填满每一处空白，非此不肯罢手，因为雕木与凿石，若以自由的精神为之，本是一种有尊严而愉快的生活方式。我们这些已经适应了工业主义的人，有时会觉得手工艺的光彩与繁复有点令人目眩；但即使我们对中世纪大教堂门廊或东印度房屋正面的欣赏，会因图案近视般繁密的迷雾而减损，我们对工匠的乐趣与兴味的领会却应当加深。姑且承认艺术是自身的目的，它难道不同样是工人的目的，而不只是旁观者的目的吗？手工艺的一大部分，除了带有欢乐精神的印记这一点，不需要任何别的理由。
 当我们把一件手工艺的理想产品，比如十六世纪的一张佛罗伦萨桌子，与一件机械艺术的理想产品——譬如一间现代化浴室——并置比较，两相对照的美德与缺陷便一目了然。使好的机器作品成为可能的条件，首先是对后果的完全计算，体现为一张施工图或设计图：偏离这一计算一发丝之微，便有失败之虞。好的机器作品所体现的品质，自然而然地来自工具：它们是精确、经济、光洁、几何的完美。当工人的个性介入过程时，那便是粗心。如果他留下自己的印记，那便是一处瑕疵。
 ===Original===
@@ -1209,7 +1209,7 @@ With the coherence and stability indicated by this method of planning, architect
 严格说来，城市的存在不靠房屋的积聚，而靠人的联合。当房屋的积聚达到如此拥挤或扩张的地步，以致人的联合变得困难时，这个地方便不再是城市。组成城市的那些机构——学校、俱乐部、图书馆、体育馆、剧院、教堂等等——都可以溯至这种或那种形式的原始共同体：它们在直接交往的基础上运作，它们的单个单元只能服务有限数目的人。倘若一个地方共同体的人口翻倍，它的全部市政设施也必须翻倍；否则，经由这些机构与机会而运作的生活，将凋萎而消失。
 我的目的不在于详细讨论种种办法，用以限制我们那无尽增长与无限增殖的实践。一旦信仰与道德上必要的转变发生，其余的事情会随之而来：例如，以社会的方式占有不劳的土地增值，以及行使城镇规划者的艺术，以限制共同体向其边界之外漫散的趋势。
 尽管还有许许多多别的观念与措施，对共同体的好生活至关重要，但就其建筑表现而言，要害在于这样一个观念：共同体在数目上与面积上都是有限的；它的形成，不只靠人的堆积，而且靠他们与确定的社会经济机构的关系。把这些关系清晰地表达出来，把它们体现于建筑、道路与花园之中，使每一单个构筑物从属于整体——这便是社区规划的鹄的。
-有了这种规划方法所表明的连贯与稳定，建筑效果便不在于建筑师的炫技，也不在于任何个别建筑的奇特繁缛与独创：它倾向于弥漫开来，使最谦卑的小店也与最显眼的公共建筑共享凯旋。这种综合性建筑设计的秩序，在欧洲前工业时代的成百个小村庄与小镇里都有范例——更不必说前工业时代的美国也有一把——而社区规划将使它重新成为我们的日常实践。英国的莱奇沃思（Letchworth）与韦林（Welwyn），以及英格兰和欧洲其他地方由市政当局创建的许多较小的花园城市，都证明这件事可以再度做成；而在埃比尼泽·霍华德（Ebenezer Howard）先生的准则得到任何程度遵循的地方，建筑都迅速受益。
+有了这种规划方法所表明的连贯与稳定，建筑效果便不在于建筑师的炫技，也不在于任何个别建筑的奇特繁缛与独创：它倾向于弥漫开来，使最谦卑的小店也与最显眼的公共建筑共享凯旋。这种综合性建筑设计的秩序，在欧洲前工业时代的成百个小村庄与小镇里都有范例——更不必说前工业时代的美国也有一把——而社区规划将使它重新成为我们的日常实践。英国的莱奇沃思（Letchworth）与韦林（Welwyn），以及英格兰和欧洲其他地方由市政当局创建的许多较小的田园城市，都证明这件事可以再度做成；而在埃比尼泽·霍华德（Ebenezer Howard）先生的准则得到任何程度遵循的地方，建筑都迅速受益。
 
 ===Original===
 The difference between community planning and the ordinary method of city-extension and suburb-building has been very well put in a recent report to the American Institute of Architects, by the Committee on Community Planning. “Community planning,” says the report, “does not ask by what desperate means a city of 600,000 people can add another 400,000 during the next generation, nor how a city of seven millions may enlarge its effective borders to include 29,000,000. It begins, rather, at the other end, and it asks with Mr. Ebenezer Howard how big must a city be to perform all of its social, educational, and industrial functions. It attempts to establish minima and maxima for different kinds of communities, depending upon their character and function. If the established practices of industry, commerce, and finance tend to produce monstrous agglomerations which do not contribute to human welfare or happiness, community planning must question these established practices, since the values they create have nothing to do with the essential welfare of the community itself, and since the condition thus created is inimical to the stable, architectural development of the community.”
@@ -1219,10 +1219,10 @@ The signs of promise are plenty, and if I have dealt with the darker side of the
 Home, meeting-place, and factory; polity, culture, and art have still to be united and wrought together, and this task is one of the fundamental tasks of our civilization. Once that union is effected, the long breach between art and life, which began with the Renaissance, will be brought to an end. The magnitude of our task might seem a little disheartening, were it not for the fact that, “against or with our will,” our civilization is perpetually being modified and altered. If in less than a hundred years the feudal civilization of Japan could adopt our modern mechanical gear, there is nothing to prevent our own civilization from recovering once more its human base﻿—nothing, that is, except our own desires, aims, habits, and ends. This is an ironic consolation, perhaps, but the remedy it offers is real.
 ===Chinese===
 社区规划与寻常的城市扩张、郊区营造方法之间的差别，美国建筑师学会社区规划委员会在最近的一份报告里说得非常好。报告说：「社区规划并不问，一座 600,000 人的城市可以凭借什么孤注一掷的办法，在下一代人手里再添 400,000 人；也不问，一座 700 万人的城市如何能扩大其有效边界，把 29,000,000 人容纳进来。它宁可从另一端开始，同埃比尼泽·霍华德先生一起发问：一座城市要履行其全部社会的、教育的与工业的功能，必须有多大。它试图为不同种类的共同体，依其性质与功能，确立最小与最大的限度。倘若工业、商业与金融的既定做法倾向于产生无补于人类福祉或幸福的畸形聚集体，社区规划就必须质询这些既定做法，因为它们创造的价值与共同体本身的根本福祉毫无关系，也因为由此造成的状况，与共同体稳定的、建筑上的发展相为敌。」
-花园城市与花园村庄的规范观念，正是对那种我们今日受其操劳、受其压制的浮胀而无机的城市发展观念的矫正。花园城市绝非来自欧洲的什么奇怪舶来品，它不过是对一种形态的精敏复得——那种形态我们曾在大西洋沿岸享有，却因自然资源与人口突如其来、几乎无法控制的涌入而失掉。东一处西一处，一家有闯劲而且相当仁厚的工业公司曾尝试实行花园城市发展的若干原则；美国住房公司（United States Housing Corporation）与航运局也已着手建造许多可敬佩的共同体，而大战使这一宏大的举措戛然而止。这些先例胜于无，自不待言；但在我们的经济与社会生活经历一次相当彻底的重新定向之前，花园城市将不过是一句油滑的空话——没有内容，也没有力量。
-在我们的共同体准备好承担那种通向花园城市的社区规划之前，谈论美国建筑的未来，只会是空洞的雄辩。建筑若只是作为富裕少数人的享受而受庇护，或仅用作广告商业的空中招牌，它就仍要等待其创造性成就的充分机会。
+田园城市与田园村庄的规范观念，正是对那种我们今日受其操劳、受其压制的浮胀而无机的城市发展观念的矫正。田园城市绝非来自欧洲的什么奇怪舶来品，它不过是对一种形态的精敏复得——那种形态我们曾在大西洋沿岸享有，却因自然资源与人口突如其来、几乎无法控制的涌入而失掉。东一处西一处，一家有闯劲而且相当仁厚的工业公司曾尝试实行田园城市发展的若干原则；美国住房公司（United States Housing Corporation）与航运局也已着手建造许多可敬佩的共同体，而大战使这一宏大的举措戛然而止。这些先例胜于无，自不待言；但在我们的经济与社会生活经历一次相当彻底的重新定向之前，田园城市将不过是一句油滑的空话——没有内容，也没有力量。
+在我们的共同体准备好承担那种通向田园城市的社区规划之前，谈论美国建筑的未来，只会是空洞的雄辩。建筑若只是作为富裕少数人的享受而受庇护，或仅用作广告商业的空中招牌，它就仍要等待其创造性成就的充分机会。
 有希望的迹象很多；如果说我在画面较暗的一面着墨较多，偶尔过分强调了美国传统的弱点与缺陷，那只是因为，在当下对美国建筑师已赋形的那些成就的欣赏之中，我们容易忘记这些成就所占的地面何其之小。到目前为止，我们达成的是一片片好的建造；我们不止一次找到了那个恰当的字眼（mot juste），但我们还没有学会更困难的艺术——连贯的篇章。就整个共同体的建筑而言，中世纪的波士顿与中世纪的新阿姆斯特丹（New Amsterdam），比它们禀赋豪华的后继者更有可夸耀之处。正如巴比特（Babbitt）先生的伟大祖先斯卡德（Scadder）以简单的办法，把一片沼泽唤作新伊甸园（New Eden），便把它变成了一座繁华的都市，我们也倾向于把重负唤作「进步的福祉」来减轻它们；但这是无用的。我们的机械的、大都会的文明，尽管有种种真正的进步，却让某些根本的人的要素从它的蓝图中跌落了；在收回这些要素之前，我们的文明将无所着落，而我们的建筑将毫厘不爽地把这种处境表达出来。
-家宅、聚会场所与工厂；政制、文化与艺术，仍有待统一、有待锻合，这项任务是我们文明的根本任务之一。一旦那种统一达成，始于文艺复兴的艺术与生活之间的长久裂痕，将告终结。我们的任务之艰巨似乎有些令人气馁，若不是有这样一件事实：「不管我们愿意与否」，我们的文明永远在被修改、被改变。倘若日本的封建文明能在不到一百年间采纳我们现代的机械装备，那么便没有什么能阻止我们自己的文明再一次找回它的人性基础——没有什么，这就是说，除了我们自己的欲望、目标、习惯与归宿。
+家宅、聚会场所与工厂；政制、文化与艺术，仍有待统一、有待锻合，这项任务是我们文明的根本任务之一。一旦那种统一达成，始于文艺复兴的艺术与生活之间的长久裂痕，将告终结。我们的任务之艰巨似乎有些令人气馁，若不是有这样一件事实：「不管我们愿意与否」，我们的文明永远在被修改、被改变。倘若日本的封建文明能在不到一百年间采纳我们现代的机械装备，那么便没有什么能阻止我们自己的文明再一次找回它的人性基础——没有什么，这就是说，除了我们自己的欲望、目标、习惯与归宿。这或许是一种带有反讽意味的安慰，但它所提供的药方却是真实的。
 
 ## Envoi / 尾声
 
@@ -1272,8 +1272,8 @@ Where formal description leaves off, the biographies of our principal architects
 ===Chinese===
 《亨利·霍布森·理查森》（Henry Hobson Richardson）。斯凯勒·范·伦塞勒（Schuyler Van Rensselaer）夫人，波士顿：1888。
 《查尔斯·福伦·麦金》（Charles Follen McKim）。A. H. 格兰杰（A. H. Granger），波士顿：1913。
-《丹尼尔·H. 伯纳姆》（Daniel H. Burnham）。查尔斯·穆尔（Charles Moore），纽约：1921。
-《一个观念的自传》（The Autobiography of an Idea）。路易斯·H. 沙利文（Louis H. Sullivan），纽约：1924。
+《丹尼尔·H·伯纳姆》（Daniel H. Burnham）。查尔斯·穆尔（Charles Moore），纽约：1921。
+《一个观念的自传》（The Autobiography of an Idea）。路易斯·H·沙利文（Louis H. Sullivan），纽约：1924。
 
 ## IV Contemporary Work / 四 当代作品
 
@@ -1297,5 +1297,5 @@ As for modern books on architecture and esthetics, let me recommend a handful. A
 For the civic and sociological background of this study, consult Professor Patrick Geddes’s *Cities in Evolution*, London: 1915, likewise his *Principles of Sociology in Relation to Economics*. The latter can be obtained through Le Play House, 65 Belgrave Road, London, S. W. 1. The chapter on Westminster, by Mr. Victor Branford, in *Our Social Inheritance*, London: 1919, is a unique introduction to the direct study of social institutions and their architectural forms. The other volumes in *The Making of the Future* series, edited by Messrs. Geddes and Branford, should also have an important place on the student’s shelf.
 Light on our more immediate problems will be found in the files of the *Journal of the American Institute of Architects*. Note particularly Mr. F. L. Ackermann’s article on “Craftsmen﻿—Machines﻿—Speed﻿—Credit,” June, 1923, and Mr. Benton Mackaye’s article on the proposed Appalachian Trail. See, also, the Power number of the *Survey Graphic*. The report of the Committee on Community Planning of the American Institute of Architects (1924) should be read in connection with the last chapter: it treats in detail the difficulties that the architect confronts under our present economic and social order. See, likewise, Mr. Ebenezer Howard’s classic *Garden Cities of Tomorrow*.
 ===Chinese===
-关于本研究的市政与社会学背景，可参看帕特里克·格迪斯（Patrick Geddes）教授的《进化中的城市》（Cities in Evolution），伦敦：1915，以及他的《与经济学相关联的社会学原理》（Principles of Sociology in Relation to Economics）。后一书可向勒普莱学社（Le Play House）购得，地址为伦敦贝尔格雷夫路 65 号（65 Belgrave Road, London, S. W. 1）。维克托·布兰福德（Victor Branford）先生在《我们的社会遗产》（Our Social Inheritance，伦敦：1919）中所写的论威斯敏斯特的一章，是对社会制度及其建筑形态作直接研究的独一无二的入门向导。由格迪斯与布兰福德两位先生主编的《未来的缔造》（The Making of the Future）丛书的其他各卷，也应在学生的书架上占有一个重要位置。
+关于本研究的市政与社会学背景，可参看帕特里克·格迪斯（Patrick Geddes）教授的《进化中的城市》（Cities in Evolution），伦敦：1915，以及他的《与经济学相关联的社会学原理》（Principles of Sociology in Relation to Economics）。后一书可向勒·普莱学社（Le Play House）购得，地址为伦敦贝尔格雷夫路 65 号（65 Belgrave Road, London, S. W. 1）。维克托·布兰福德（Victor Branford）先生在《我们的社会遗产》（Our Social Inheritance，伦敦：1919）中所写的论威斯敏斯特的一章，是对社会制度及其建筑形态作直接研究的独一无二的入门向导。由格迪斯与布兰福德两位先生主编的《未来的缔造》（The Making of the Future）丛书的其他各卷，也应在学生的书架上占有一个重要位置。
 至于我们更切近的问题，可在《美国建筑师学会会刊》（Journal of the American Institute of Architects）的存档中觅得光亮。要特别留意 F. L. 阿克曼（F. L. Ackermann）先生 1923 年 6 月论「工匠——机器——速度——信贷」的文章，以及本顿·麦凯（Benton Mackaye）先生论拟议中的阿巴拉契亚山道（Appalachian Trail）的文章。另可参看《调查画报》（Survey Graphic）的「动力」专号。美国建筑师学会社区规划委员会的报告（1924）应与最后一章对照阅读：它详细讨论了建筑师在我们当前经济与社会秩序之下所面临的种种困难。同样，还请参看埃比尼泽·霍华德（Ebenezer Howard）先生的经典《明日的田园城市》（Garden Cities of Tomorrow）。

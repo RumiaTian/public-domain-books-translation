@@ -215,9 +215,6 @@ Burckhardt went back to his own office and stared distastefully at the unopened 
 
 ===Chinese===
 伯克哈特回到自己办公室，厌恶地瞪着桌上没拆的信件。他不喜欢噩梦；噩梦毁他一整天。早该像巴思那样赖在床上。
-
----
-
 ===Original===
 A funny thing happened on his way home. There was a disturbance at the corner where he usually caught his bus—someone was screaming something about a new kind of deep-freeze—so he walked an extra block. He saw the bus coming and started to trot. But behind him, someone was calling his name. He looked over his shoulder; a small harried-looking man was hurrying toward him.
 
@@ -352,7 +349,9 @@ He looked out the window. The truck was gone.
 
 好不容易停下。伯克哈特正要说“要不要报警——”喇叭又炸开：“费克尔费克尔……便宜货毁食物，会吃坏吐死。买费克尔！”
 
-他拨通警局，却是占线。再望时，货车已不见。
+这下彻底受够了。他终于拨通了本地警局的电话，听筒里却传来占线音。
+
+他望向窗外。货车已经不见了。
 
 ===Original===
 Burckhardt loosened his tie and ordered another Frosty-Flip from the waiter. If only they wouldn't keep the Crystal Café so *hot*! The new paint job—searing reds and blinding yellows—was bad enough, but someone seemed to have the delusion that this was January instead of June; the place was a good ten degrees warmer than outside.
@@ -362,7 +361,7 @@ He stood up awkwardly as the girl came across the restaurant toward him. She was
 "April Horn," she murmured, sitting down—beside him, not where he had pointed on the other side of the table.
 
 ===Chinese===
-伯克哈特松开领带，在水晶咖啡馆又要了一杯冰爽翻（Frosty-Flip）。馆里热得像一月而非六月，新刷的刺目红黄已够糟，偏还高十度。
+伯克哈特松开领带，在水晶咖啡馆又要了一杯冰爽翻（Frosty-Flip）。馆里热得像一月而非六月，新刷的刺目红黄已够糟，比外头足足高了十度。
 
 姑娘朝他走来，是他在泰勒顿见过最美的尤物。“伯克哈特先生。”声音如远鼓。“今早之后还肯见我，太好了。”
 
@@ -428,7 +427,7 @@ Consciousness went—not easily, but as though it were being taken away, and Guy
 ===Chinese===
 旧箱原处，地下室地面异样锃亮。他用手电一照——是金属！
 
-“见鬼了。”伯克哈特难以置信地摇头，凑近细看，拇指一抹金属边——划出一道口子，边竟是锋利的。
+“见鬼了。”盖伊·伯克哈特说，难以置信地摇着头。
 
 污渍斑斑的水泥地不过是薄壳。他抡锤连敲十几处——处处是金属。
 
@@ -442,9 +441,9 @@ Consciousness went—not easily, but as though it were being taken away, and Guy
 
 意识不是自行睡去，像是被抽走——伯克哈特沉沉睡去。
 
-===Original===
-### III
+### III / 三
 
+===Original===
 On the morning of June 16th, Guy Burckhardt woke up in a cramped position huddled under the hull of the boat in his basement—and raced upstairs to find it was June 15th.
 
 The kitchen was its placid, unexciting self. The electric clock was purring soberly around the dial. Almost six o'clock, it said. His wife would be waking at any moment.
@@ -454,11 +453,9 @@ Burckhardt flung open the front door and stared out into the quiet street. The m
 But that was impossible. *Yesterday* was the 15th of June.
 
 ===Chinese===
-### 三
-
 6 月 16 日早晨，伯克哈特在地下室船壳下蜷醒——冲上楼却发现又是 6 月 15 日。
 
-厨房一如既往的平静乏味。电钟平稳地嗡转，快六点。
+厨房一如既往的平静乏味。电钟平稳地嗡转，快六点了。妻子随时都会醒来。
 
 他撞开前门，望向寂静的街道。晨报随意抛在台阶上——日期，6 月 15 日。
 
@@ -478,7 +475,9 @@ Again the pause. Then Swanson asked in sad resignation, "Still nothing, eh?"
 The voice crackled: "Burckhardt! Oh, my good heavens, *you remember*! Stay right there—I'll be down in half an hour!"
 
 ===Chinese===
-近午，伯克哈特迫不及待逼米特金小姐先去午休——昨天那个 6 月 15 日，他先去。电话响起，他心不在焉地接：“孔特罗化学市区办事处，伯克哈特。”
+快到午饭时，伯克哈特迫不及待地让米特金小姐先去午休——昨天那个 6 月 15 日，是他先去的。她走了，对他这种紧绷的坚持隐隐透着担忧。
+
+电话响起，伯克哈特心不在焉地接起来：“孔特罗化学公司市区办事处，伯克哈特。”
 
 那头说：“我是斯旺森。”便没了下文。
 
@@ -502,13 +501,17 @@ Burckhardt, intent on watching for the strange little man who had phoned him, pa
 The girl dropped her tray of candies.
 
 ===Chinese===
-水晶咖啡馆已不刷红漆，温度仍高，还添了插播广告的背景音乐。
+水晶咖啡馆不再刷着红漆，可温度依然很高，还添了插播广告的管道背景音乐。
 
-正等斯旺森时，夜总会烟摊女郎玻璃纸短裙托盘盛着猩红小糖走过：“巧口糖够劲，比够劲更够劲！”
+他正等斯旺森露面，一个穿着夜总会香烟女郎那种玻璃纸短裙的姑娘端着托盘穿堂走来，盘里盛着猩红糖纸裹着的小糖果。
 
-伯克哈特正盯着门口，随手一瞥却愣住：“霍恩小姐！”
+“巧口糖真『够劲』，”她走近他桌边时低声念叨。
 
-姑娘托盘失手落地。
+伯克哈特正全神贯注地盯着门口，等那个给他打电话的古怪小个子，没太留意。可当她朝邻桌客人微笑、撒下一把糖果时，他无意间瞥见了她，猛地转过头去瞪着她。
+
+“咦，霍恩小姐！”他说。
+
+姑娘失手打翻了糖果托盘。
 
 ===Original===
 "Burckhardt!" It was a shrill whisper.
@@ -561,7 +564,7 @@ They slipped through. And, through a wide chamber and up a flight of steps, they
 
 “危险，”他嘟囔，“万一有人经过看见——”
 
-“我们还有什么可失去的？”伯克哈特说。两人小跑起来，一里多才望见尽头。为何永远是 6 月 15 日？怎么做到先不论，为何？
+“我们还有什么可失去的？”伯克哈特说。两人小跑起来，一英里多才望见尽头。为何永远是 6 月 15 日？怎么做到先不论，为何？
 
 他们溜了过去，穿过大厅、上一道台阶，竟进了伯克哈特认得的孔特罗化学公司厂区。
 
@@ -587,7 +590,7 @@ Burckhardt said, "They aren't Russians and they aren't Martians. These people ar
 他递给斯旺森的一叠抬头写着：“试验区进度报告。主题：马林（Marlin）香烟战役。”多是表格，末尾摘要写道：
 
 > 虽然 47–K3 试验拉新的数量几近其他试验的两倍，但因地方法规对扩音车的限制，恐难以实地投放。
-> 47–K12 组次之，建议对其中最优的三组以有/无试用派发重测。
+> 47–K12 组次之，建议重新进行测试。
 
 斯旺森抬头：“我不懂。”
 
@@ -713,3 +716,14 @@ The door opened. Another robot, not disguised, shining plain, said metallically:
 Swanson catapulted into Burckhardt and sent him sprawling, the gun flying free.
 
 "Please!" begged Swanson, prostrate before the steel robot. "Let
+
+===Chinese===
+伯克哈特难以置信地说：“搞这么大阵仗就为了卖货！这得花掉几百万美元！”
+
+名叫艾普莉尔·霍恩的机器人说：“确实。可这也给多尔钦赚了上百万。而且这还没完。一旦他找到了能让人照办的主宰词，你以为他会就此打住吗？”
+
+门开了。另一个机器人走进来，毫无伪装，通体闪着素净的金属光泽，用金属般的声音说：“省省吧，伯克哈特。把枪给我，别再搞破坏了。”
+
+斯旺森猛地扑向伯克哈特，把他撞得四仰八叉，手枪也脱手飞了出去。
+
+“求求您！”斯旺森匍匐在钢铁机器人面前哀求道，“让——

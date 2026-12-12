@@ -14,7 +14,8 @@ From the standpoint of us, who live within the law, going about our business in 
 It does not greatly affect the issue that, for want of a better word, we call them criminals. Such would be mankind’s unanimous designation, but I think—indeed, I know—that they were indifferent to the opinions of the human race. I doubt very much whether they expected posterity to honour them.
 
 ===Chinese===
-曼弗雷德（Manfred）其人其行，轮不到你我评说。我说“曼弗雷德”，其实说“冈萨雷斯（Gonsalez）”，或者干脆说“普瓦卡（Poiccart）”也无不可——因为单看他们的作为，你尽可以说他们同样有罪，也尽可以说他们同样伟大。我们当中最无法无天的人，怕也未必敢替他们辩护；而胸怀更广大的人道主义者，却也未必忍心谴责他们。
+
+曼弗雷德（Manfred）其人其行，轮不到你我评说。我说「曼弗雷德」，其实说「冈萨雷斯（Gonsalez）」，或者干脆说「普瓦卡（Poiccart）」也无不可——因为单看他们的作为，你尽可以说他们同样有罪，也尽可以说他们同样伟大。我们当中最无法无天的人，怕也未必敢替他们辩护；而胸怀更广大的人道主义者，却也未必忍心谴责他们。
 
 站在我们这些守法之人的立场上——我们循规蹈矩地营生度日，警察叫靠左便靠左、叫靠右便靠右——他们的一套手段可怖、无可辩白、令人发指。
 
@@ -28,13 +29,12 @@ Frankly I say of the three men who killed Sir Philip Ramon, and who slew ruthles
 And not long after the death of Sir Philip and while England still rang with that exploit, they performed an act or a series of acts that won not alone from the Government of Great Britain, but from the Governments of Europe, a sort of unofficial approval and Falmouth had his wish. For here they waged war against great world-criminals; they pitted their strength, their cunning, and their wonderful intellects against the most powerful organization of the underworld; against past masters of villainous arts, and brains equally agile.
 
 ===Chinese===
+
 他们对那位内阁大臣的举动，说白了就是谋杀。然而，念及其中牵涉的重大人道问题，又有谁忍心称之为十恶不赦呢？
 
-坦白说，对于那三个杀了菲利普·拉蒙爵士（Sir Philip Ramon）、假正义之名冷酷行凶的人，我的同情在他们一边。世上有种种罪行，刑罚不足以惩治；有种种罪愆，成文法的机器无从抹除。四义人（The Four Just Men）的存在理由正在于此——他们后来自称“正义议会”（the Council of Justice）——一个由伟大心智组成、不为激情所动的议会。
+坦白说，对于那三个杀了菲利普·拉蒙爵士（Sir Philip Ramon）、假正义之名冷酷行凶的人，我的同情在他们一边。世上有种种罪行，刑罚不足以惩治；有种种罪愆，成文法的机器无从抹除。四义人（The Four Just Men）的存在理由正在于此——他们后来自称「正义议会」（the Council of Justice）——一个由伟大心智组成、不为激情所动的议会。
 
 菲利普爵士死后不久，英格兰（England）仍为那桩壮举沸沸扬扬之际，他们又干下了一桩——或者说一连串——事迹，不仅从不列颠政府那里，而且从欧洲各国政府那里，赢得了一种心照不宣的默许，法尔茅斯（Falmouth）也如愿以偿。因为这一回，他们向危害世界的大罪犯开战了；他们以自己的力量、狡黠与超凡的智谋，对抗黑社会最强大的组织，对抗罪恶行当里炉火纯青的老手，对抗同样机敏的头脑。
-
----
 
 ===Original===
 It was the day of days for the Red Hundred. The wonderful international congress was meeting in London, the first great congress of recognised Anarchism. This was no hole-and-corner gathering of hurried men speaking furtively, but one open and unafraid with three policemen specially retained for duty outside the hall, a commissionaire to take tickets at the outer lobby, and a shorthand writer with a knowledge of French and Yiddish to make notes of remarkable utterances.
@@ -44,11 +44,12 @@ The wonderful congress was a fact. When it had been broached there were people w
 “You can always deceive the police,” said little Peter enthusiastically; “call a meeting with a philanthropic object and—voilà!”
 
 ===Chinese===
+
 对红色百人团（the Red Hundred）来说，这是千载难逢的大日子。了不起的国际大会正在伦敦（London）召开——这是获得公认的无政府主义的第一次盛会。这可不是那种鬼鬼祟祟、仓促聚首、交头接耳的地下集会，而是一场光明正大、毫无惧色的聚会：厅外专雇了三名警察值守，外厅有门警收票，还配了一名通晓法语和意第绪语的速记员，专门记录精彩的言论。
 
-这场了不起的大会当真开成了。当初这构想刚一提出，便有人嗤之以鼻；维捷布斯克（Vitebsk）的尼洛夫（Niloff）便是其中之一，因为他不信事情能办得这般公开。可是小彼得（他那个不伦不类的名字叫科诺普利尼科娃〔Konoplanikova〕，是愚蠢的《俄国旗帜报》〔*Russkoye Znamźa*〕手下的一名记者）——正是这个小彼得想出了整套方案，是他出的主意把红色百人团的大会拉到伦敦来开，是他租下了会场、印发了告示（左上角印着百人团的倒三角标记），请伦敦那些关心兴建俄国水手之家（Russian Sailors’ Home）的俄国人前来领票，也是他觅到了一处不容搅扰的会堂——此刻他乐开了花。是啊，小兄弟们，这对彼得来说可是个大日子。
+这场了不起的大会当真开成了。当初这构想刚一提出，便有人嗤之以鼻；维捷布斯克（Vitebsk）的尼洛夫（Niloff）便是其中之一，因为他不信事情能办得这般公开。可是小彼得（他那个不伦不类的名字叫科诺普利尼科娃〔Konoplanikova〕，是愚蠢的《俄国旗帜报》〔*Russkoye Znamźa*〕手下的一名记者）——正是这个小彼得想出了整套方案，是他出的主意把红色百人团的大会拉到伦敦来开，是他租下了会场、印发了告示（左上角印着百人团的倒三角标记），请伦敦那些关心兴建俄国水手之家（Russian Sailors』 Home）的俄国人前来领票，也是他觅到了一处不容搅扰的会堂——此刻他乐开了花。是啊，小兄弟们，这对彼得来说可是个大日子。
 
-“警察嘛，永远骗得过，”小彼得兴冲冲地说，“打个慈善的名目开会——瞧，这不就成了！”
+「警察嘛，永远骗得过，」小彼得兴冲冲地说，「打个慈善的名目开会——瞧，这不就成了！」
 
 ===Original===
 Wrote Inspector Falmouth to the assistant-commissioner of police:—
@@ -58,11 +59,12 @@ Wrote Inspector Falmouth to the assistant-commissioner of police:—
 “I enclose a list of men already arrived in London, and have the honour to request that you will send me portraits of undermentioned men.”
 
 ===Chinese===
+
 法尔茅斯督察在呈警务副总监的公文中写道：
 
-“尊函敬悉。今晚将于米德尔塞克斯街（E.）菲尼克斯厅召开、以筹建俄国水手之家为宗旨的集会，自是红色百人团的第一届国际大会。本人无法派人潜入会场，但窃以为无碍大局，因为会上众人只顾彼此捧场喝彩，正经事务须俟核心委员会开会方才开始。
+「尊函敬悉。今晚将于米德尔塞克斯街（E.）菲尼克斯厅召开、以筹建俄国水手之家为宗旨的集会，自是红色百人团的第一届国际大会。本人无法派人潜入会场，但窃以为无碍大局，因为会上众人只顾彼此捧场喝彩，正经事务须俟核心委员会开会方才开始。
 
-“兹随函附上已抵达伦敦人员名单一份，并谨请台端将下列人员的肖像寄送本人。”
+『兹随函附上已抵达伦敦人员名单一份，并谨请台端将下列人员的肖像寄送本人。」
 
 ===Original===
 There were three delegates from Baden, Herr Schmidt from Frieburg, Herr Bleaumeau from Karlsruhe, and Herr Von Dunop from Mannheim. They were not considerable persons, even in the eyes of the world of Anarchism; they called for no particular notice, and therefore the strange thing that happened to them on the night of the congress is all the more remarkable.
@@ -112,41 +114,42 @@ The Anarchist turned to the man who had arrested him.
 “Get in!” interrupted the tall man tersely.
 
 ===Chinese===
+
 他霍地转身，手往后裤袋摸去。身后站着两个人，若不是他们，他正穿行的这个广场便空无一人。
 
 他还没摸到那把勃朗宁手枪，另一条胳膊已被攥住；两人中身材较高的那个开了口。
 
-“你是奥古斯塔斯·施密特（Augustus Schmidt）？”他问。
+「你是奥古斯塔斯·施密特（Augustus Schmidt）？」他问。
 
-“正是本人。”
+「正是本人。」
 
-“你是无政府主义者？”
+「你是无政府主义者？」
 
-“这是我的私事。”
+「这是我的私事。」
 
-“你现在正要去参加红色百人团的集会？”
+「你现在正要去参加红色百人团的集会？」
 
 施密特先生睁大了眼睛，当真是愕然。
 
-“你怎么知道的？”他问。
+「你怎么知道的？」他问。
 
-“我是苏格兰场（Scotland Yard）的辛普森探员（Detective Simpson），要拘捕你。”回答得不紧不慢。
+「我是苏格兰场（Scotland Yard）的辛普森探员（Detective Simpson），要拘捕你。」回答得不紧不慢。
 
-“凭什么罪名？”德国人质问。
+「凭什么罪名？」德国人质问。
 
-“这个嘛，回头再告诉你。”
+「这个嘛，回头再告诉你。」
 
 这位巴登来客耸了耸肩。
 
-“我还头一回听说，在英国持有见解也算罪名。”
+「我还头一回听说，在英国持有见解也算罪名。」
 
 一辆封闭式汽车驶入广场，两人中较矮的那个打了个呼哨，司机便把车停在这一小群人近旁。
 
 无政府主义者转向逮捕他的人。
 
-“我警告你，这事你是要负责的，”他怒气冲冲地说，“我有个要紧的约会，全叫你这场胡闹给搅了，还有——”
+「我警告你，这事你是要负责的，」他怒气冲冲地说，「我有个要紧的约会，全叫你这场胡闹给搅了，还有——」
 
-“上车！”高个子言简意赅地打断了他。
+「上车！」高个子言简意赅地打断了他。
 
 ===Original===
 Schmidt stepped into the car and the door snapped behind him.
@@ -158,11 +161,12 @@ He was alone and in darkness. The car moved on and then Schmidt discovered that 
 He did not know London; he had not the slightest idea where he was going. For ten minutes the car moved along. He was puzzled. These policemen had taken nothing from him, he still retained his pistol. They had not even attempted to search him for compromising documents. Not that he had any except the pass for the conference and—the Inner Code!
 
 ===Chinese===
+
 施密特上了车，车门在他身后咔哒一声关上了。
 
 他独自一人，置身黑暗之中。汽车往前驶去，施密特这才发觉这辆车竟没有车窗。他脑中闪过一个狂乱的念头：说不定能逃出去。他推了推车门，纹丝不动；又小心翼翼地敲了敲——车门内侧衬着薄钢板。
 
-“真是装了轮子的牢房，”他咒骂着咕哝一声，颓然缩回车厢角落。
+「真是装了轮子的牢房，」他咒骂着咕哝一声，颓然缩回车厢角落。
 
 他不认得伦敦的路，根本不知道自己正被载往何处。车走了十分钟。他满腹狐疑：这些警察没拿走他任何东西，手枪还在身上，他们甚至没想搜查他有没有足以定罪的文件。倒不是他真带了什么，只有大会的入场证，还有——内部密典（the Inner Code）！
 
@@ -176,13 +180,14 @@ Once there was a brother of the Red Hundred who sold a password to the Secret Po
 The memory of this episode came back to the Anarchist as the car stopped—perhaps this was the thing the police had discovered? Out of the dark corners of his mind came the scene again, and the voice of the man. … “Don’t! don’t! O Christ! don’t!” and Schmidt sweated. …
 
 ===Chinese===
+
 天哪！必须销毁它才好。他把手插进外衣内袋——空的。那只薄薄的皮夹子不见了！他的脸顿时发灰：红色百人团可不是什么想入非非的秘密结社，而是一个心狠手辣的组织，对付坏了事的自家弟兄，比对不共戴天的死敌还要不留情面。车厢里一片浓黑，他神经质的手指把全身口袋摸了个遍——毫无疑问，文件已经没了。
 
 正摸着，车停了。他把那把扁平的手枪从口袋里掏了出来。他的处境凶险万分，可他不是那种见险就躲的人。
 
-从前有个红色百人团的弟兄，把一句口令卖给了秘密警察。那弟兄后来逃出了俄国。这里面牵扯到一个女人，说来是桩卑鄙的小勾当，不值一提。只是那一男一女逃了出来，到了巴登，施密特凭总部寄来的相片认出了他们，于是一天夜里……你们明白，那桩事干得既不高明也不利落。英国的报纸大概会称之为“骇人听闻的凶案”，因为罪案的细节相当骇人。而在社团的账册上，记在施密特名下的功劳是：凶手始终无人察觉。
+从前有个红色百人团的弟兄，把一句口令卖给了秘密警察。那弟兄后来逃出了俄国。这里面牵扯到一个女人，说来是桩卑鄙的小勾当，不值一提。只是那一男一女逃了出来，到了巴登，施密特凭总部寄来的相片认出了他们，于是一天夜里……你们明白，那桩事干得既不高明也不利落。英国的报纸大概会称之为「骇人听闻的凶案」，因为罪案的细节相当骇人。而在社团的账册上，记在施密特名下的功劳是：凶手始终无人察觉。
 
-汽车停下时，这段往事又浮上这位无政府主义者的心头——莫非警察查出的是这桩事？那幕场景又从他心底幽暗的角落里钻了出来，还有那个男人的声音……“别！别！噢，基督啊！别！”施密特冒汗了……
+汽车停下时，这段往事又浮上这位无政府主义者的心头——莫非警察查出的是这桩事？那幕场景又从他心底幽暗的角落里钻了出来，还有那个男人的声音……「别！别！噢，基督啊！别！」施密特冒汗了……
 
 ===Original===
 The door of the car opened and he slipped back the cover of his pistol.
@@ -202,19 +207,20 @@ Two men stumbled into the car, one dumbfounded and silent—save for the wheezin
 The door shut and the car moved on.
 
 ===Chinese===
+
 车门开了，他悄悄把枪收了回去。
 
-“别开枪，”车外幽暗处一个平静的声音说道，“这儿有你几位朋友。”
+「别开枪，」车外幽暗处一个平静的声音说道，「这儿有你几位朋友。」
 
 他放低了手枪——他那对灵敏的耳朵听出了一阵呼哧呼哧的咳嗽。
 
-“冯·杜诺普！”他惊呼道。
+「冯·杜诺普！」他惊呼道。
 
-“还有布洛莫先生，”还是那个声音，“你们俩上车吧。”
+「还有布洛莫先生，」还是那个声音，「你们俩上车吧。」
 
 两个人跌跌撞撞地钻进车厢：一个目瞪口呆、一言不发——只除了那阵呼哧呼哧的咳嗽——另一个骂天骂地、喋喋不休。
 
-“等着瞧，我的朋友！”布洛莫那一身肥肉气得直嚷，“等着瞧！我要叫你们后悔的……”
+「等着瞧，我的朋友！」布洛莫那一身肥肉气得直嚷，「等着瞧！我要叫你们后悔的……」
 
 车门关上，汽车继续前行。
 
@@ -238,23 +244,24 @@ The tall man lifted his walking-stick and a sauntering taxi pulled up at the cur
 “Aldgate,” he said, and the two men took their seats.
 
 ===Chinese===
+
 车外那两个人望着这辆载着倒霉乘客的车消失在街角，然后缓步走开了。
 
-“了不起的人物，”高个子说。
+「了不起的人物，」高个子说。
 
-“确实非凡，”另一人应道，接着又问，“冯·杜诺普——他不就是——？”
+「确实非凡，」另一人应道，接着又问，「冯·杜诺普——他不就是——？」
 
-“朝瑞士总统扔炸弹的那个——正是。”
+「朝瑞士总统扔炸弹的那个——正是。」
 
 矮个子在黑暗中笑了。
 
-“他若还有良心，此刻正在受煎熬呢，”他说。
+「他若还有良心，此刻正在受煎熬呢，」他说。
 
 两人默默前行，教堂的钟敲响八点时，拐进了牛津街（Oxford Street）。
 
 高个子扬了扬手杖，一辆慢悠悠兜揽生意的出租车在路缘停了下来。
 
-“去奥德门（Aldgate），”他说。两人上了车。
+「去奥德门（Aldgate），」他说。两人上了车。
 
 ===Original===
 Not until the taxi was spinning along Newgate Street did either of the men speak, and then the shorter asked:
@@ -270,15 +277,16 @@ The other nodded and his companion relapsed into silence; then he spoke again:
 They dismissed the taxi at Aldgate Station and turned into Middlesex Street.
 
 ===Chinese===
+
 直到出租车沿着纽盖特街（Newgate Street）一路疾驰，两人才有一人开口，矮个子问道：
 
-“你在想那个女人？”
+「你在想那个女人？」
 
 另一人点了点头，同伴重又陷入沉默；过了一会儿，他再度开口：
 
-“从某种意义上说，她是个难题，也是个麻烦——可她又是那伙人里最危险的一个。奇怪就奇怪在，倘若她不年轻、不美貌，她根本算不上什么难题。我们都脱不了是凡人啊，乔治（George）。上帝造人就造得不讲逻辑，好让生活里的琐碎小事不至于干扰了那桩宏图大计。而这宏图大计便是：血肉之躯的男人，就该挑血肉之躯的女人做孩子的母亲。”
+「从某种意义上说，她是个难题，也是个麻烦——可她又是那伙人里最危险的一个。奇怪就奇怪在，倘若她不年轻、不美貌，她根本算不上什么难题。我们都脱不了是凡人啊，乔治（George）。上帝造人就造得不讲逻辑，好让生活里的琐碎小事不至于干扰了那桩宏图大计。而这宏图大计便是：血肉之躯的男人，就该挑血肉之躯的女人做孩子的母亲。」
 
-“*Venenum in auro bibitur*（毒药盛于金杯而饮），”另一人引了一句拉丁文——由此可见他是个非同寻常的侦探——“至于我嘛，一个不负责任的杀人者，是美貌女子还是畸形黑人，在我看来无关紧要。”
+「*Venenum in auro bibitur*（毒药盛于金杯而饮），」另一人引了一句拉丁文——由此可见他是个非同寻常的侦探——「至于我嘛，一个不负责任的杀人者，是美貌女子还是畸形黑人，在我看来无关紧要。」
 
 两人在奥德门车站（Aldgate Station）付车下了车，拐进米德尔塞克斯街。
 
@@ -314,17 +322,18 @@ The face of the guardian flushed with pleasure at the familiar tongue.
 “Pass, brother; it is very good to hear that language.”
 
 ===Chinese===
+
 这位门警是个衣着整洁体面的制服绅士，胸前佩着驰援吉德拉尔（Chitral）和苏丹战役（Sudan Campaigns）的纪念章。两人把打了孔的半张票券递给他，穿过外厅走进一间小屋。屋子另一头的一扇门旁站着一个瘦子，胡子稀稀拉拉。他眼圈发红，眼神乏力，脚上蹬着窄长的系扣长靴，还有个习惯：脑袋像只好奇的老母鸡似的，一探一探地朝前朝侧啄着。
 
-“口令，弟兄们？”他问，说的德语像是个久不惯用这门语言的人。
+「口令，弟兄们？」他问，说的德语像是个久不惯用这门语言的人。
 
 两个生人里身材较高的那个朝哨兵飞快地扫了一眼，把这位发问者从头到脚收进眼里——从他那开裂的漆皮靴，到他那条招摇的表链。然后他用意大利语答道：
 
-“没有！”
+「没有！」
 
 听到这熟悉的乡音，守门人的脸上喜形于色。
 
-“过去吧，弟兄；能再听到这语言，真好。”
+「过去吧，弟兄；能再听到这语言，真好。」
 
 ===Original===
 The air of the crowded hall struck the two men in the face like the blast from a destructor. It was unclean; unhealthy—the scent of an early-morning dosshouse.
@@ -338,15 +347,16 @@ The two intruders pushed their way through a group that were gathered at the doo
 A brother was speaking. He was a good and zealous worker but a bad orator. He spoke in German and enunciated commonplace with hoarse emphasis. He said all the things that other men had said and forgotten. “This is the time to strike” was his most notable sentence, and notable only because it evoked a faint buzz of applause.
 
 ===Chinese===
+
 拥挤的大堂里那股空气劈头盖脸涌向两人，像垃圾焚化炉里喷出来的一阵热风。它不洁、不健康——一股清晨廉价宿栈的气味。
 
 大厅里挤得水泄不通，窗子全都关严、挂上了帘，小彼得为防万一起见，还在通风口前堵了厚毯子。
 
-大厅一头有座平台，台上摆着半圈椅子，正中是一张蒙着红布的桌子。椅子后方的墙上——椅子没有一把空着——挂着一面巨大的红旗，旗子正中是个白色的大写的*C*。旗子本是钉在墙上的，但有一角脱落了下来，露出布道会留下的漆字残迹：“……温柔的人有福了，因为他们必承受地土。”
+大厅一头有座平台，台上摆着半圈椅子，正中是一张蒙着红布的桌子。椅子后方的墙上——椅子没有一把空着——挂着一面巨大的红旗，旗子正中是个白色的大写的*C*。旗子本是钉在墙上的，但有一角脱落了下来，露出布道会留下的漆字残迹：「……温柔的人有福了，因为他们必承受地土。」
 
 两个闯入者从聚在门口的一群人中间挤了过去。会场纵深共有三条通道，他们顺着中间那条走到台前，在平台近旁寻到了座位。
 
-台上一位弟兄正在发言。他是个勤勉热诚的好干事，却是个蹩脚的演说家。他用德语演讲，扯着嘶哑的嗓子去强调那些陈词滥调。他把别人说过又忘掉的话统统又说了一遍。“现在就是动手的时候”是他最出彩的警句——出彩也仅仅因为博得了一阵稀稀拉拉的掌声。
+台上一位弟兄正在发言。他是个勤勉热诚的好干事，却是个蹩脚的演说家。他用德语演讲，扯着嘶哑的嗓子去强调那些陈词滥调。他把别人说过又忘掉的话统统又说了一遍。「现在就是动手的时候」是他最出彩的警句——出彩也仅仅因为博得了一阵稀稀拉拉的掌声。
 
 ===Original===
 The audience stirred impatiently. The good Bentvitch had spoken beyond his allotted time; and there were other people to speak—and prosy at that. And it would be ten o’clock before the Woman of Gratz would rise.
@@ -362,17 +372,18 @@ The babble was greatest in the corner of the hall, where little Peter, all eyes 
 “Oh, Peter, the fool!”
 
 ===Chinese===
+
 听众不耐烦地骚动起来。好心的本特维奇（Bentvitch）已讲过了他的时限，后面还有的是要发言的——而且个个冗长乏味。要等格拉茨女人（the Woman of Gratz）登台，只怕要到十点钟了。
 
 大厅的角落里嘈杂声最响，小彼得正在那里对着自己的一圈听众侃侃而谈，瞪圆了眼睛，眉毛都竖了起来。
 
-“不可能，荒唐，愚不可及！”他尖细的嗓门几乎升成了尖叫，“我本该一笑置之——我们都该一笑置之，可格拉茨女人把这事当了真，她害怕了！”
+「不可能，荒唐，愚不可及！」他尖细的嗓门几乎升成了尖叫，「我本该一笑置之——我们都该一笑置之，可格拉茨女人把这事当了真，她害怕了！」
 
-“害怕了！”
+「害怕了！」
 
-“胡说！”
+「胡说！」
 
-“噢，彼得这个傻瓜！”
+「噢，彼得这个傻瓜！」
 
 ===Original===
 There were other things said because everybody in the vicinity expressed an opinion. Peter was distressed, but not by the epithets. He was crushed, humiliated, beaten by his tremendous tidings. He was nearly crying at the horrible thought. The Woman of Gratz was afraid! The Woman of Gratz who. … It was unthinkable.
@@ -388,11 +399,12 @@ And that was bad enough.
 For this woman—she was a girl really, a slip of a child who should have been finishing her education somewhere in Germany—this same woman had once risen and electrified the world.
 
 ===Chinese===
+
 四下里还有种种议论，因为附近人人都发了一通见解。彼得很痛苦，倒不是那些骂名伤了他。他是被自己那惊人的消息压垮了、羞辱了、击溃了。那个可怕的念头让他几乎哭出来。格拉茨女人竟害怕了！格拉茨女人，她可是……简直不可思议。
 
 他把目光投向平台，可她不在那里。
 
-“给我们讲讲吧，彼得，”十几个声音恳求道；可这个小个子男人，浅色的睫毛上闪着泪光，只是摆手不许他们再问。
+「给我们讲讲吧，彼得，」十几个声音恳求道；可这个小个子男人，浅色的睫毛上闪着泪光，只是摆手不许他们再问。
 
 从他那语无伦次的发作里，人们只听明白了一件事——格拉茨女人害怕了。
 
@@ -452,15 +464,16 @@ It was the fury of the applause that disconcerted her; the taller of the two men
 “… and now, with all our perfect organization, with the world almost within our grasp—there comes somebody who says ‘Stop!’—and we who by our acts have terrorized kings and dominated the councils of empires, are ourselves threatened!”
 
 ===Chinese===
+
 此刻，在等候的代表们雷鸣般的掌声中，她登上平台，在红布桌旁接替了上一位演讲者的位置。
 
 她举起手，整座大厅霎时彻底地静了下来，鸦雀无声，以至她开头的几句话显得又尖又利——她原本是把嗓音调准了那片喧腾的。她找回了调门，把声音放低到交谈的音量。
 
-她从容地站着，双手交叠在身后，不做任何手势。她胸中的激越，全凭那副奇妙的嗓音传达出来。的确，这篇演讲的力量与其说在内容，不如说在讲法，因为她难得偏离无政府主义那部不成文的经文：被压迫者推翻压迫者的权利；暴力的神性；为启蒙事业而牺牲与殉道的神圣。唯有一个警句跳出了她演说的平庸之窠。她讲到那些主张改良、谴责暴力的理论家，“这些让旁人代赴各各他的基督们”，她带着高雅的轻蔑如此称呼他们，满堂哄然叫好这个妙喻。
+她从容地站着，双手交叠在身后，不做任何手势。她胸中的激越，全凭那副奇妙的嗓音传达出来。的确，这篇演讲的力量与其说在内容，不如说在讲法，因为她难得偏离无政府主义那部不成文的经文：被压迫者推翻压迫者的权利；暴力的神性；为启蒙事业而牺牲与殉道的神圣。唯有一个警句跳出了她演说的平庸之窠。她讲到那些主张改良、谴责暴力的理论家，「这些让旁人代赴各各他的基督们」，她带着高雅的轻蔑如此称呼他们，满堂哄然叫好这个妙喻。
 
 令她方寸大乱的，正是那狂风暴雨般的喝彩——坐在一起注视她的两人中，高个子看明白了这一点。因为喝彩声平息之后她努力续讲，却结结巴巴、语不成句，随即哑然。接着她蓦地重新开口，激越得出人意料。但她已调转了演说的方向，此刻讲的是另一个题目。一个当时对她来说比什么都切近的题目，因为讲着讲着，她苍白的双颊泛起了红晕，眼里燃起狂热的光。
 
-“……而如今，凭着我们完美无缺的组织，眼看世界几乎就要落入掌中——偏偏有人出来说一声‘住手！’——我们这些人，凭我们的作为，曾令国王们胆寒、左右过帝国的庙堂决策，如今竟轮到我们自己受到威胁！”
+「……而如今，凭着我们完美无缺的组织，眼看世界几乎就要落入掌中——偏偏有人出来说一声『住手！』——我们这些人，凭我们的作为，曾令国王们胆寒、左右过帝国的庙堂决策，如今竟轮到我们自己受到威胁！」
 
 ===Original===
 The audience grew deadly silent. They were silent before, but now the silence was painful.
@@ -474,13 +487,14 @@ The girl continued speaking rapidly.
 There was a murmuring in the audience and men looked at one another in amazement. For terror unmistakable and undisguised was written on her pale face and shone from those wondrous eyes of hers.
 
 ===Chinese===
+
 听众变得死一般寂静。先前他们也在静听，可此刻这寂静令人难堪。
 
 注视着她的那两个人微微不安地动了动，仿佛她话里有什么东西硌着了他们。的确，她标榜红色百人团的权势时那股自吹自擂的味道，敲出了一记刺耳的音符。
 
 姑娘继续飞快地讲下去。
 
-“我们听说了——你们听说了——我们知道这些给我们写信的人。他们说”——她的嗓音扬了起来——“不许我们再做我们在做的事。他们威胁我们——威胁我——说我们必须改弦更张，否则他们就要像——像我们——惩办人那样惩办我们；像我们杀人那样杀人——”
+「我们听说了——你们听说了——我们知道这些给我们写信的人。他们说」——她的嗓音扬了起来——「不许我们再做我们在做的事。他们威胁我们——威胁我——说我们必须改弦更张，否则他们就要像——像我们——惩办人那样惩办我们；像我们杀人那样杀人——」
 
 人群里起了一阵低语，男人们面面相觑，惊诧不已。因为她苍白的脸上明明白白写着不加掩饰的恐惧，还从她那双奇妙的眼睛里灼灼地透出来。
 
@@ -496,15 +510,16 @@ A hundred stealthy hands reached for cunning pockets, but somebody leapt upon a 
 “Gentlemen, there is no occasion for alarm—I am Detective-Superintendent Falmouth from Scotland Yard, and I have no quarrel with the Red Hundred.”
 
 ===Chinese===
-“可我们要抗争——”
+
+「可我们要抗争——」
 
 小前室里响起的喧哗和厮打声打断了她，一声示警的呼喊使全场霍然起立。
 
-“警察！”
+「警察！」
 
 上百只手鬼鬼祟祟地伸向机关暗藏的口袋，但入口近旁有人跳上了长凳，举起一只威严的手。
 
-“诸位，无须惊慌——我是苏格兰场的法尔茅斯警司，我与红色百人团无冤无仇。”
+「诸位，无须惊慌——我是苏格兰场的法尔茅斯警司，我与红色百人团无冤无仇。」
 
 ===Original===
 Little Peter, transfixed for the moment, pushed his way towards the detective.
@@ -520,14 +535,15 @@ The detective stood with his back to the door and answered.
 “I know—I know!” she cried breathlessly; “the men who threatened us—who threatened me—The Four Just Men!”
 
 ===Chinese===
+
 小彼得一时呆若木鸡，随即挤到这位侦探跟前。
 
-“你要找谁——你要干什么？”他问。
+「你要找谁——你要干什么？」他问。
 
 侦探背朝着门站着，答道：
 
-“我要找两个被人看见走进这座大厅的人：他们属于红色百人团以外的一个组织。他们——”
+「我要找两个被人看见走进这座大厅的人：他们属于红色百人团以外的一个组织。他们——」
 
-“哈！”仍站在平台上的那个女人身体前倾，双眼灼灼放光。
+「哈！」仍站在平台上的那个女人身体前倾，双眼灼灼放光。
 
-“我知道——我知道！”她上气不接下气地喊道，“就是威胁我们的那些人——威胁我的那些人——四义人！”
+「我知道——我知道！」她上气不接下气地喊道，「就是威胁我们的那些人——威胁我的那些人——四义人！」

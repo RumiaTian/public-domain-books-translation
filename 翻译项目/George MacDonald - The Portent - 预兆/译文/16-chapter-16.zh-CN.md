@@ -44,7 +44,8 @@ I opened a book, and showed her a paper inside it, with some verses written on i
 “I found it as you see it, in that book. It belonged to Lord Hilton’s brother. The verses are a translation of part of the poem beside which they lie—one by Von Salis, who died shortly before that date at the bottom. I will read them to you, and then show you something else that is strange about them. The poem is called ‘Psyche’s Sorrow.’ Psyche means the soul, Alice.”
 
 ===Chinese===
-“我找到它时，它就是你眼下看到的这副模样，夹在那本书里。那本书原是希尔顿勋爵的兄弟的。这几行诗，是翻译了与它并排的那首诗的一部分——那首诗出自冯·萨利斯（Von Salis）的手笔，他就在底下那个日期之前不久辞世。我读给你听，然后再让你瞧瞧它还有一处古怪的地方。那首诗题为《心灵之恸》（‘Psyche’s Sorrow’）。‘Psyche’（普赛克）就是灵魂的意思，爱丽丝。”
+
+“我找到它时，它就是你眼下看到的这副模样，夹在那本书里。那本书原是希尔顿勋爵的兄弟的。这几行诗，是翻译了与它并排的那首诗的一部分——那首诗出自冯·萨利斯（Von Salis）的手笔，他就在底下那个日期之前不久辞世。我读给你听，然后再让你瞧瞧它还有一处古怪的地方。那首诗题为《心灵之恸》（Psyche’s Sorrow）。普赛克（Psyche）就是灵魂的意思，爱丽丝。”
 
 ===Original===
 “Psyche’s sighing all her prison darkens;
@@ -242,7 +243,8 @@ For years and years I know not whether she was alive or dead. I sought her far a
 Once I visited Hilton Hall. I found it all but deserted. I learned that Mrs. Wilson was dead, and that there were only two or three servants in the place. I managed to get into the house unseen, and made my way to the haunted chamber. My feelings were not so keen as I had anticipated, for they had been dulled by long suffering. But again I saw the moon shine through those windows of stained glass. Again her beams were crowded with ghosts. She was not amongst them. “My lost love!” I cried; and then, rebuking myself, “No; she is not lost. They say that Time and Space exist not, save in our thoughts. If so, then that which has been, is, and the Past can never cease. She is mine, and I shall find her—what matters it where, or when, or how? Till then, my soul is but a moonlighted chamber of ghosts; and I sit within, the dreariest of them all. When she enters, it will be a home of love. And I wait—I wait.”
 
 ===Chinese===
-有一次，我重返了希尔顿庄园。我发觉它几乎已遭废弃。我得知威尔逊太太（Mrs. Wilson）已经去世，整座宅子里只剩下两三个仆人。我设法潜入屋中而不为人所见，一路走到了那间闹鬼的屋子。我的心境并不如我预想的那般锥心彻骨，因为漫长的苦难早已将它磨钝了。但我又看见了月光透过那些彩绘玻璃窗洒进来。我又看见她的清辉里挤满了鬼影。她不在其中。“我失去的爱人啊！”我喊道；随即又责备自己，“不；她并未失去。人们说，时间与空间本不存在，只除却在我们的念头里。若当真如此，那么凡是曾经存在过的，便是存在着的，往昔永远不会消逝。她是我的，我终会找到她——在何处、在何时、以何种方式，又有什么要紧？在那之前，我的灵魂不过是一间月华照彻的鬼影之屋；而我坐在其中，是所有鬼影里最凄凉的一个。等她走进来，这里就会变成一座爱之家。我等待着——我等待着。”
+
+有一次，我重返了希尔顿庄园。我发觉它几乎已遭废弃。我得知威尔逊太太（Mrs. Wilson）已经去世，整座宅子里只剩下两三个仆人。我设法潜入屋中而不为人所见，一路走到了那间幽灵之室。我的心境并不如我预想的那般锥心彻骨，因为漫长的苦难早已将它磨钝了。但我又看见了月光透过那些彩绘玻璃窗洒进来。我又看见她的清辉里挤满了鬼影。她不在其中。“我失去的爱人啊！”我喊道；随即又责备自己，“不；她并未失去。人们说，时间与空间本不存在，只除却在我们的念头里。若当真如此，那么凡是曾经存在过的，便是存在着的，往昔永远不会消逝。她是我的，我终会找到她——在何处、在何时、以何种方式，又有什么要紧？在那之前，我的灵魂不过是一间月华照彻的鬼影之屋；而我坐在其中，是所有鬼影里最凄凉的一个。等她走进来，这里就会变成一座爱之家。我等待着——我等待着。”
 
 ===Original===
 I sat and brooded over the Past, till I fell asleep in the phantom-peopled night. And all the night long they were about me—the men and women of the long past. And I was one of them. I wandered in my dreams over the whole house, habited in a long old-fashioned gown, searching for one who was Alice, and yet would be someone else. From room to room I wandered till weary, and could not find her. At last, I gave up the search, and, retreating to the library, shut myself in. There, taking down from the shelf the volume of Von Salis, I tried hard to go on with the translation of “Psyche’s Sorrow,” from the point where the student had left it, thinking it, all the time, my own unfinished work.
@@ -250,9 +252,10 @@ I sat and brooded over the Past, till I fell asleep in the phantom-peopled night
 When I woke in the morning, the chamber of ghosts, in which I had fallen asleep, had vanished. The sun shone in through the windows of the library; and on its dusty table lay Von Salis, open at “Psyche’s Trauer.” The sheet of paper with the translation on it, was not there. I hastened to leave the house, and effected my escape before the servants were astir.
 
 ===Chinese===
+
 我坐着，在往事中冥想，直到在那群鬼攒动的夜里沉沉睡去。整整一夜，他们都在我四周——那些久远岁月里的男男女女。而我自己，也是他们中的一个。我在梦里游荡遍了整座宅子，身上穿着一件旧式的长袍，寻访一个既是爱丽丝、又像是另一个什么人的身影。我从这个房间游荡到那个房间，直到筋疲力尽，却始终寻她不着。终于，我放弃了搜寻，退回藏书室，把自己关在里面。在那儿，我从架上取下那本冯·萨利斯的诗集，竭力想从那位学生当年停笔之处，接着把《心灵之恸》的译文续完，并且自始至终，都把它当作我自己未竟的功课。
 
-及至清晨我醒来，我入睡时那间鬼影攒动的屋子，已然消失了。阳光透过藏书室的窗户照了进来；在那落满灰尘的桌上，摊着冯·萨利斯那本诗集，正翻在《心灵之恸》（“Psyche’s Trauer”）那一页。而那张写着译文的纸，却不在那里了。我赶忙离开宅子，在仆人们起身之前，便已安然脱身。
+及至清晨我醒来，我入睡时那间幽灵之室，已然消失了。阳光透过藏书室的窗户照了进来；在那落满灰尘的桌上，摊着冯·萨利斯那本诗集，正翻在《心灵之恸》（“Psyche’s Trauer”）那一页。而那张写着译文的纸，却不在那里了。我赶忙离开宅子，在仆人们起身之前，便已安然脱身。
 
 ===Original===
 Sometimes I condensed my whole being into a single intensity of will—that she should come to me; and sustained it, until I fainted with the effort. She did not come. I desisted altogether at last, for I bethought me that, whether dead or alive, it must cause her torture not to be able to obey it.

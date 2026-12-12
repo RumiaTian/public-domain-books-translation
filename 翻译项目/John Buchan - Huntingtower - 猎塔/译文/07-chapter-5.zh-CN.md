@@ -262,7 +262,8 @@ Five minutes later Dickson found himself gasping in the lee of a boulder, while 
 Up that broken hillside they crawled, well in the cover of the tumbled stones, till they reached a low wall which was the boundary of the garden. The House was now behind them on their right rear, and as they topped the crest they had a glimpse of an ancient dovecot and the ruins of the old Huntingtower on the short thymy turf which ran seaward to the cliffs. Dougal led them along a sunk fence which divided the downs from the lawns behind the house, and, avoiding the stables, brought them by devious ways to a thicket of rhododendrons and broom. On all fours they travelled the length of the place, and came to the edge where some forgotten gardeners had once tended a herbaceous border. The border was now rank and wild, and, lying flat under the shade of an azalea, and peering through the young spears of iris, Dickson and Heritage regarded the northwestern façade of the house.
 
 ===Chinese===
-他们顺着那片破碎的山坡往上爬，一路藏身于乱石之间，直爬到花园边界的一道矮墙跟前。大宅此时已在他们身后的右后方，登上网脊线时，他们瞥见一座古老公舍和亨廷塔旧堡的残迹，立在长满百里香的低草皮上，草皮一路向海边的峭壁铺去。杜加尔领他们沿一道隐垣走——隐垣隔开草坡与宅后的草坪——又避开马厩，七拐八绕地把他们带到一片山杜鹃和金雀花的树丛里。三人四肢着地，把那片地方从头爬到尾，爬到边缘上——那儿有几位早被遗忘的园丁昔日侍弄过的一方宿根花境。花境如今疯长荒芜，迪克森和赫里蒂奇平躺在一丛映山红的荫下，从鸢尾新抽的剑叶间窥望大宅西北面的立面。
+
+他们顺着那片破碎的山坡往上爬，一路藏身于乱石之间，直爬到花园边界的一道矮墙跟前。大宅此时已在他们身后的右后方，登上坡脊时，他们瞥见一座古老鸽舍和亨廷塔旧堡的残迹，立在长满百里香的低草皮上，草皮一路向海边的峭壁铺去。杜加尔领他们沿一道隐垣走——隐垣隔开草坡与宅后的草坪——又避开马厩，七拐八绕地把他们带到一片山杜鹃和金雀花的树丛里。三人四肢着地，把那片地方从头爬到尾，爬到边缘上——那儿有几位早被遗忘的园丁昔日侍弄过的一方宿根花境。花境如今疯长荒芜，迪克森和赫里蒂奇平躺在一丛映山红的荫下，从鸢尾新抽的剑叶间窥望大宅西北面的立面。
 
 ===Original===
 The ground before them had been a sunken garden, from which a steep wall, once covered with creepers and rock plants, rose to a long verandah, which was pillared and open on that side; but at each end built up halfway and glazed for the rest. There was a glass roof, and inside untended shrubs sprawled in broken plaster vases.
@@ -364,7 +365,8 @@ The man﻿—it was Spittal﻿—walked rapidly along the verandah and out of th
 A narrow paved passage took them into what had once been the garden room, where the lady of the house had arranged her flowers, and the tennis racquets and croquet mallets had been kept. It was very dusty and on the cobwebbed walls still hung a few soiled garden overalls. A door beyond opened into a huge murky hall, murky, for the windows were shuttered, and the only light came through things like portholes far up in the wall. Dougal, who seemed to know his way about, halted them. “Stop here till I scout a bit. The women bide in a wee room through that muckle door.” Bare feet stole across the oak flooring, there was the sound of a door swinging on its hinges, and then silence and darkness. Dickson put out a hand for companionship and clutched Heritage’s; to his surprise it was cold and all a-tremble. They listened for voices, and thought they could detect a faraway sob.
 
 ===Chinese===
-一条铺砖的窄过道把他们引进一间从前的园艺间——宅子的女主人从前在这儿插弄花草，网球拍和槌球木槌也从前的搁在这儿。屋里积尘厚重，结满蛛网的墙上还挂着几件弄脏的园艺罩衣。里头一扇门开进去，是一间幽暗的大厅；说它幽暗，是因为窗户全上了窗板，仅有的光亮来自墙上高处几个像舷窗似的窗洞。杜加尔看样子对路道烂熟，叫他们止步。“在这儿候着，我探一探。两个女人就住在那扇大门里头的小间屋。”一双赤脚悄悄溜过橡木地板，一扇门在合页上吱呀一声，随后便只剩寂静与黑暗。迪克森伸手找依靠，一把攥住了赫里蒂奇的手——叫他吃惊的是，那只手冰凉，抖个不住。两人竖耳听人声，恍惚听得远远一声啜泣。
+
+一条铺砖的窄过道把他们引进一间从前的园艺间——宅子的女主人从前在这儿插弄花草，网球拍和槌球木槌从前也搁在这儿。屋里积尘厚重，结满蛛网的墙上还挂着几件弄脏的园艺罩衣。里头一扇门开进去，是一间幽暗的大厅；说它幽暗，是因为窗户全上了窗板，仅有的光亮来自墙上高处几个像舷窗似的窗洞。杜加尔看样子对路道烂熟，叫他们止步。“在这儿候着，我探一探。两个女人就住在那扇大门里头的小间屋。”一双赤脚悄悄溜过橡木地板，一扇门在合页上吱呀一声，随后便只剩寂静与黑暗。迪克森伸手找依靠，一把攥住了赫里蒂奇的手——叫他吃惊的是，那只手冰凉，抖个不住。两人竖耳听人声，恍惚听得远远一声啜泣。
 
 ===Original===
 It was some minutes before Dougal returned. “A bonny kettle o’ fish,” he whispered. “They’re both greetin’. We’re just in time. Come on, the pair o’ ye.”
@@ -592,7 +594,8 @@ This simple recital affected Dickson’s honest soul with the liveliest indignat
 “I always meant to come to England, for I thought it the sanest place in a mad world. Also it is a good country to hide in, for it is apart from Europe, and your police, as I thought, do not permit evil men to be their own law. But especially I had a friend, a Scottish gentleman, whom I knew in the days when we Russians were still a nation. I saw him again in Italy, and since he was kind and brave I told him some part of my troubles. He was called Quentin Kennedy, and now he is dead. He told me that in Scotland he had a lonely château where I could hide secretly and safely, and against the day when I might be hard-pressed he gave me a letter to his steward, bidding him welcome me as a guest when I made application. At that time I did not think I would need such sanctuary, but a month ago the need became urgent, for the hunt in France was very close on me. So I sent a message to the steward as Captain Kennedy told me.”
 
 ===Chinese===
-“我一向打算来英格兰，因为我认为它是这个疯狂世界里最神志清明的地方。它也是个藏身的好国度，因为它与欧陆隔开，而且据我想，你们的警察不容恶人自立为王法。尤其是因为，我有一位朋友，一位苏格兰绅士，在我们俄国人还算一个国家的年月里，我就认识他。在意大利我又见到了他，他既善良又勇敢，我便把自己的难处对他说了一部分。他名叫昆廷·肯尼迪，如今已经去世了。他告诉我，他在苏格兰有一座僻静的庄园宅邸，我可以悄悄地、安全地躲在那里；又防着有朝一日我被逼到绝境，他给了我 一封写给他管家的信，吩咐管家，我一经提出请求，便将我当客人接纳。那时候我还想不着会用上这样的庇护所，可一个月前，这需要变得十万火急，因为在法兰西，追猎已经逼到我的脚跟。于是我便照肯尼迪上尉所嘱咐的，给那位管家捎去了消息。”
+
+“我一向打算来英格兰，因为我认为它是这个疯狂世界里最神志清明的地方。它也是个藏身的好国度，因为它与欧陆隔开，而且据我想，你们的警察不容恶人自立为王法。尤其是因为，我有一位朋友，一位苏格兰绅士，在我们俄国人还算一个国家的年月里，我就认识他。在意大利我又见到了他，他既善良又勇敢，我便把自己的难处对他说了一部分。他名叫昆廷·肯尼迪，如今已经去世了。他告诉我，他在苏格兰有一座僻静的庄园宅邸，我可以悄悄地、安全地躲在那里；又防着有朝一日我被逼到绝境，他给了我一封写给他管家的信，吩咐管家，我一经提出请求，便将我当客人接纳。那时候我还想不着会用上这样的庇护所，可一个月前，这需要变得十万火急，因为在法兰西，追猎已经逼到我的脚跟。于是我便照肯尼迪上尉所嘱咐的，给那位管家捎去了消息。”
 
 ===Original===
 “What is his name?” Heritage asked.

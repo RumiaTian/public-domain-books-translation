@@ -28,7 +28,7 @@ They arrived at the drawbridge and went over, saluted by some half-dozen men-at-
 Fulk came roaring.
 
 ===Chinese===
-一行人来到吊桥前，过桥而入，五六名持械卫士齐齐向他们敬礼，个个都向西蒙道了欢迎。他们就这样一路骑到城堡门前，在那里下马。一个小厮从楼上的窗口望见他们，登时把消息嚷了出去。艾伦（Alan）一阵风似的冲了出来，富尔克（Fulk）一瘸一拐地跟在后面。
+一行人来到吊桥前，过桥而入，五六名甲士齐齐向他们敬礼，个个都向西蒙道了欢迎。他们就这样一路骑到城堡门前，在那里下马。一个小厮从楼上的窗口望见他们，登时把消息嚷了出去。艾伦（Alan）一阵风似的冲了出来，富尔克（Fulk）一瘸一拐地跟在后面。
 
 “西蒙，西蒙，你还活着，平平安安！啊，感谢上帝！我们都不知道该怎么想才好！西蒙，我敢发誓，你长个儿了！”艾伦一头扑向西蒙，却被他轻轻拨开——西蒙举步向前，先去迎大人。
 
@@ -376,8 +376,6 @@ Fulk collected himself with an effort. He rolled out a huge oath, which seemed s
 
 “我不否认，他气过我不止一回两回，可谁斗得过一块冰？好了，好了，都进去用晚饭！今天于我，是一半欢喜一半愁的日子。”他撑起身子，重重地倚着西蒙的肩，领头走进居室，晚饭已在那里摆好了。
 
----
-
 ===Original===
 They rode out next day, Fulk and Granmere, Alan and Simon, to survey Simon’s lands. Not even Fulk’s swollen foot would induce him to remain behind. He was assisted into the saddle, groaning and cursing, by three of his varlets, and rode abreast with his cousin, while Alan and Simon fell in behind.
 
@@ -482,7 +480,7 @@ Then as they passed a group of loiterers on the road:
 
 “一个不带，大人，只带我那扈从罗杰，还有我的小侍童阿诺德（Arnold）。而且这也得您点头才成。”
 
-“两个成天魂牵梦萦只想跟着你的人，留在我这儿顶什么用，”富尔克哼道。“那你就把马尔科姆（Malcolm）也带去当扈从，好歹让罗杰有个争宠的对手。你可真精明，连我的持械卫士都不要？蒙利斯的人里挑一个做你的纠仪长（Marshal），不肯么？”
+“两个成天魂牵梦萦只想跟着你的人，留在我这儿顶什么用，”富尔克哼道。“那你就把马尔科姆（Malcolm）也带去当扈从，好歹让罗杰有个争宠的对手。你可真精明，连我的甲士都不要？蒙利斯的人里挑一个做你的纠仪长（Marshal），不肯么？”
 
 ===Original===
 “Nay, I will bring no strangers into Beauvallet. For the nonce I will make shift without a Marshal, but when I do better know my men, then will I promote some of them to rule under me.”

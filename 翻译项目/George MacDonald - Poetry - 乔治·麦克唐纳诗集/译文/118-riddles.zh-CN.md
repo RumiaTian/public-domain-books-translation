@@ -62,7 +62,7 @@ And I sometimes hiss.﻿—There, that’s enough!
 
 ===Chinese===
 
-一
+I
 
 我只有一只脚，却有成千的脚趾；
 我的独脚站得稳稳，却从不走动；
@@ -77,7 +77,7 @@ And I sometimes hiss.﻿—There, that’s enough!
 夏天，我随着歌声摇曳颤动，
 冬天，我却斋戒、呻吟、发抖。
 
-二
+II
 
 有一张犁，没有犁铧，
 只有一把犁刀，分垄分得公正；
@@ -97,14 +97,14 @@ And I sometimes hiss.﻿—There, that’s enough!
 
 给我的孙儿
 
-三
+III
 
 是谁整夜睡得像只陀螺，
 早晨醒来又那样精神、那样明亮，
 一起身就把床给压垮，
 把它摔得像一只瓷杯那样粉碎？
 
-四
+IV
 
 我的鼻子很长，可那又怎样？
 再长也不妨碍我趴在垫子上！

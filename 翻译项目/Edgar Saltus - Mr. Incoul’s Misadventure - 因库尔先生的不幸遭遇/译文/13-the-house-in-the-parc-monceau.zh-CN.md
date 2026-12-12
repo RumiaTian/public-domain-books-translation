@@ -10,7 +10,7 @@ Maida had never been more bewildering in her beauty. Her lips were moist, and un
 华尔街崩了一记。两家上等商号栽了进去。其中一家的资深合伙人求助于那把赤裸的锥子（自戕了）。此前好几年，他的太太一直在蒙梭公园（Parc Monceau）大门内侧一座迷人的宅邸里广开盛宴。丈夫殒命、家业荡尽的消息传来，她逃离了巴黎。不出一星期，记得她的只剩债主。宅子落了锤，被一个投机客买去；此人一边等机会转手卖个好价，一边把它原样带全副家具出租。这是闲话一笔。
 西班牙那顿晚饭之后，因库尔先生出了一会儿神。第二天早晨他叫来卡尔，同他计议了一番，便去了俯临大海的那片广场，走进电报局，寻一张空白电报纸，写下一条简短的电文，发出去之后，回了别墅。他太太在书房里；他进屋时，管家（maître d’hôtel）通报：两位阁下，饭已备好。
 玛伊达的美从未如此惑人。她唇上润润的，极地蓝的眼睛底下，浮着两弯最淡最淡的半圆。
-「丰特拉维亚之行尽兴么？」她问。
+“丰特拉维亚之行尽兴么？”她问。
 
 
 ===Original===
@@ -20,8 +20,8 @@ She steadied herself against a chair, she would have spoken, but he had risen al
 For the time being her mind refused to act. Into the fibres of her there settled that chill which the garb and aspect of a policeman produces on the conscience of a misdemeanant. But the chill passed as policemen do, and a fever came in its place.
 
 ===Chinese===
-「尽兴极了。」他答。可他没有细说，早餐吃完，两人才又开口。
-末了，玛伊达离席起身时，因库尔先生说：「我们今天下午五点动身去巴黎。请你把自己的东西料理妥当。」
+“尽兴极了。”他答。可他没有细说，早餐吃完，两人才又开口。
+末了，玛伊达离席起身时，因库尔先生说：“我们今天下午五点动身去巴黎。请你把自己的东西料理妥当。”
 她扶住一把椅子才站稳；她本要说话，可他也已起身，出了房间。
 一时间她的头脑转不动了。一股寒意渗进她的纤维——就是警察的制服与嘴脸加在轻罪犯良心上的那一种。可寒意像警察一样总会过去，接替它的是一阵发热。
 
@@ -33,9 +33,9 @@ He read the notice and returned it. “Yes,” he answered, “it is for that.�
 The journey from Biarritz was accomplished without incident. On their previous visit to Paris, they had put up at the Bristol and to that hostelry they returned. The manager had been notified and the yellow suite overlooking the Place Vendôme was prepared for their reception. On arriving, Maida went at once with her maid to her room. Mr. Incoul changed his clothes, passed an hour at the Hamman, breakfasted at Voisin’s, and then had himself driven to a house-agent.
 
 ===Chinese===
-为了催眠自己的念头，她抓起一份英文期刊。她读到一种可可如何受用如何暖心，皮尔斯香皂（Pear’s Soap）的颂词，斯特里特先生请人去看货的请帖，一整栏吹捧新药丸的证词，还有各色团体请求资助的呼吁。她得知新邦德街正展出一幅多雷（Doré）；利奇菲尔德市集「橡园」的格伦维尔夫人急着给一位极其出色的二等女仆觅个职位；巨款小额，只凭一张字据，无须声张，亲诣或致函金广场的莫斯-卢威斯商行（Moss & Lewes）即可到手。她了解到，一种无害、灵验、一劳永逸的减肥妙方，收到十二枚邮票即邮资已付寄往世界任何角落；麦克雷迪少年俱乐部（Junior Macready Club）还将再收几名会员，免收入会费。她全凭一股意志硬读下去，最后翻到一片绿洲时，眼光落在一条马德里电讯上：霍乱再度爆发。
-她拿了报纸，匆匆出了房间。门厅里，她丈夫正同卡尔说话。她走到他跟前，指着那条电讯。「我们走，是因为这个么？」她问。
-他读了那条消息，递还给她。「是的，」他答，「为的是它。」就在这一刻，寒热一齐退尽了。
+为了催眠自己的念头，她抓起一份英文期刊。她读到一种可可如何受用如何暖心，皮尔斯香皂（Pear’s Soap）的颂词，斯特里特先生请人去看货的请帖，一整栏吹捧新药丸的证词，还有各色团体请求资助的呼吁。她得知新邦德街正展出一幅多雷（Doré）；利奇菲尔德市集“橡园”的格伦维尔夫人急着给一位极其出色的二等女仆觅个职位；巨款小额，只凭一张字据，无须声张，亲诣或致函金广场的莫斯-卢威斯商行（Moss & Lewes）即可到手。她了解到，一种无害、灵验、一劳永逸的减肥妙方，收到十二枚邮票即邮资已付寄往世界任何角落；麦克雷迪少年俱乐部（Junior Macready Club）还将再收几名会员，免收入会费。她全凭一股意志硬读下去，最后翻到一片绿洲时，眼光落在一条马德里电讯上：霍乱再度爆发。
+她拿了报纸，匆匆出了房间。门厅里，她丈夫正同卡尔说话。她走到他跟前，指着那条电讯。“我们走，是因为这个么？”她问。
+他读了那条消息，递还给她。“是的，”他答，“为的是它。”就在这一刻，寒热一齐退尽了。
 从比亚里茨起的这趟旅程无事可记。上次来巴黎，他们下榻于布里斯托尔旅馆（the Bristol），这一回仍回了那家客栈。经理早得了通知，俯瞰旺多姆广场的那套黄色房间已备好迎候。一到，玛伊达便带着贴身女仆进房去了。因库尔先生换了衣服，在一家土耳其浴室（Hamman）泡了一个钟头，到沃尚（Voisin’s）用了早餐，然后驱车去见一处房屋经纪人。
 
 
@@ -47,9 +47,9 @@ The astonishment of the clerk was to Mr. Incoul a matter of perfect indifferenc
 
 ===Chinese===
 那位职员，一个肥腻腻在场的人，递给他一份公寓清单，给他认为最合宜的几处标了星。因库尔先生一一看过。他从没在巴黎住过公寓，若干便利设施的缺席叫他困惑。标星的公寓里最后一处在凯旋门附近。看完了，他寻个座位坐下，全不理门房的聒噪，手托着头想。那一刻他觉得似乎最好还是回纽约去，可这也有难处；转念或许还有别家布置更好的公寓，他便撇下喋喋的门房，又驱车回经纪人那里。
-「我没有看到中意的。」他简单地说。
-这话让那职员惊讶不置。蒙田大道那套公寓好到了顶点；还有，瓦拉几亚总督（Hospodar of Wallachia）刚退掉普雷斯堡街那一套。「这真叫我吃惊。」他说。
-职员的惊讶于因库尔先生全然无关痛痒。「你们有独门独院的宅子么？」他问。
+“我没有看到中意的。”他简单地说。
+这话让那职员惊讶不置。蒙田大道那套公寓好到了顶点；还有，瓦拉几亚总督（Hospodar of Wallachia）刚退掉普雷斯堡街那一套。“这真叫我吃惊。”他说。
+职员的惊讶于因库尔先生全然无关痛痒。“你们有独门独院的宅子么？”他问。
 
 
 ===Original===
@@ -59,10 +59,10 @@ He returned to the agent, and informed him that the house suited him, an announc
 “Is it not!” he exclaimed, “it made the mouth champagne nothing but to think there. And again, one was at home with one’s self. Truly, the hotel was beautiful as a boulevard. Monsieur would never regret himself of it. And had Monsieur servants? No, good then. Let Monsieur not disquiet himself. He who spoke knew of a cook, veritably a blue ribbon, and as to masters of hôtel, why, anointed name of a dog, not later than yesterday, he had heard that Baptiste﻿—he who had served the family of Cantacuzène﻿—Monsieur knew her, without doubt, came to be free.”
 
 ===Chinese===
-「啊，有的，私家公馆。」有，特罗卡德罗（Trocadero）附近倒有一座；不过就他个人而言，他觉得蒙田大道那套公寓合适得多。「不过既然说到了这儿，」他接着说，「我想起一座宅子，迷人得像一个虚拟式（*enchanter*）。我劝您务必去看一看。」说着他写下蒙梭公园那座宅子的地址。
+“啊，有的，私家公馆。”有，特罗卡德罗（Trocadero）附近倒有一座；不过就他个人而言，他觉得蒙田大道那套公寓合适得多。“不过既然说到了这儿，”他接着说，“我想起一座宅子，迷人得像一个虚拟式（*enchanter*）。我劝您务必去看一看。”说着他写下蒙梭公园那座宅子的地址。
 因库尔先生发现，宅子算不得大，可陈设几乎无可挑剔。梳妆室里有自来水，每间卧室都装着煤气灯。他碰了碰一盏，看灵不灵，立刻漏出的乙醚气告诉他灵。他嗅着它，有一种近乎愉快的感觉。人家会以为，自打离开麦迪逊大道，他再没享受过这样的口福。饭厅里也用煤气，客厅里摆的却是灯与烛台。卧室在上一层。其中一间俯瞰公园，紧邻一间梳妆室；可两间房合用一个入口，开在过厅上。这套小间，因库尔先生决定，给他太太住。再过去，隔着过厅，是一间起居室；宅子另一头还有第二套，因库尔先生在心里划给了自己。
 他回到经纪人处，告知宅子合意；那人领受这话时，一脸个人的同情。
-「可不是么！」他嚷道，「一想到在那儿住着，嘴里就净是香槟味儿了。再说，人在那儿是同自己在家一样自在。说真的，那公馆美得像一条林荫大道。先生住下绝不会后悔的。先生有仆人了么？没有？那正好。请先生不要烦心。说话的这个人是识得一位厨娘的，真正的蓝绶带级；至于管家，咳，狗儿的圣名哪，就在昨天，他还听说巴蒂斯特——伺候过坎塔库津（Cantacuzène）府上的那位——先生必定知道她——刚得空咧。」
+“可不是么！”他嚷道，“一想到在那儿住着，嘴里就净是香槟味儿了。再说，人在那儿是同自己在家一样自在。说真的，那公馆美得像一条林荫大道。先生住下绝不会后悔的。先生有仆人了么？没有？那正好。请先生不要烦心。说话的这个人是识得一位厨娘的，真正的蓝绶带级；至于管家，咳，狗儿的圣名哪，就在昨天，他还听说巴蒂斯特——伺候过坎塔库津（Cantacuzène）府上的那位——先生必定知道她——刚得空咧。”
 
 
 ===Original===

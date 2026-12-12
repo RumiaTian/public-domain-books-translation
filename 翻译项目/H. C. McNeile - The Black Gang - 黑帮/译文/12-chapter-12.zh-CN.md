@@ -56,7 +56,7 @@ It was Hugh who spoke, standing with his back to the fireplace, and looking down
 
 「您想跟我说什么？」他冷冷地问。
 
-「有几件事，德拉蒙德上尉，」对方答道，「或许有助于把眼下这团迷雾廓清一下。头一件，容我说一句：能和您亲身相识——这么说吧——我是何等的高兴。我早想跟黑帮的领头人单独谈一谈了。」
+「有几件事，德拉蒙德上尉，」对方答道，「或许有助于把眼下这团迷雾廓清一下。头一件，容我说一句：能和您亲身相识——这么说吧——我是何等的高兴。我早想跟黑帮的首领单独谈一谈了。」
 
 「但愿，」休一脸关切地低声道，「您还没被日头晒得吃不消吧。」
 
@@ -70,7 +70,7 @@ It was Hugh who spoke, standing with his back to the fireplace, and looking down
 ===Chinese===
 「你敢这么跟我说话，我就把你顺楼梯扔下去，你这该死的小蛆虫，」休冷冷地说，对方一声咆哮，从椅子里跳了起来。他两眼圆睁，活像一只发怒的猫，死死盯着德拉蒙德；休忽然伸出一只大手，遮住了驼背脸的下半部。那人惊叫一声，吓得直往后缩，休冷冷地笑了起来。原来昨夜扔炸弹的正是阿特金森先生本人：从门缝里瞪着他的那双眼睛，跟他方才隔着自家手掌对视的那双，分明就是一双。把脸的其余部分遮去以免分神之后，这一点再也无疑了，他放下手时，脸上仍挂着那冷笑。
 
-「这么说，您认定我就是黑帮的领头人了？」他道，「我对您的高见，倒并不怎么感兴趣。」
+「这么说，您认定我就是黑帮的首领了？」他道，「我对您的高见，倒并不怎么感兴趣。」
 
 ===Original===
 “I don’t think: I know,” said the hunchback viciously. “I found it out today.”
@@ -118,7 +118,7 @@ It was Hugh who spoke, standing with his back to the fireplace, and looking down
 
 「这档子事我大约也听说了，」休道。
 
-「那一位被认出是黑帮的领头人，」驼背接着说，「在那以前，就只有这些了。黑帮的领头人——一个不知名姓的人物。可今日——在丽兹饭店，德拉蒙德上尉——我的职员，那个替我送口信来的，又把他认出来了，这回他没化装。不再是无名之辈了，您明白吗——而是您。」
+「那一位被认出是黑帮的首领，」驼背接着说，「在那以前，就只有这些了。黑帮的首领——一个不知名姓的人物。可今日——在丽兹饭店，德拉蒙德上尉——我的职员，那个替我送口信来的，又把他认出来了，这回他没化装。不再是无名之辈了，您明白吗——而是您。」
 
 ===Original===
 Drummond smiled, and selected a cigarette from his case.
@@ -138,7 +138,7 @@ Drummond smiled, and selected a cigarette from his case.
 ===Chinese===
 德拉蒙德笑了笑，从烟盒里抽出一支烟。
 
-「漂亮，」他答道，「可惜粗糙了点。据我所闻，您那位精明聪慧的职员声称，黑帮的领头人昨夜闯进您的办事处，是为着在那地方玩一种颇成疑窦的消遣——四处扔炸弹。他又声称，在下便是那位幽默家。姑且不论您的职员神志是否清醒，您打算怎么办呢？」
+「漂亮，」他答道，「可惜粗糙了点。据我所闻，您那位精明聪慧的职员声称，黑帮的首领昨夜闯进您的办事处，是为着在那地方玩一种颇成疑窦的消遣——四处扔炸弹。他又声称，在下便是那位幽默家。姑且不论您的职员神志是否清醒，您打算怎么办呢？」
 
 「在某种情形之下，德拉蒙德上尉，我打算寄一封匿名信到苏格兰场。他们收到准会吃一惊，不过这信也许能帮他们解开拉特先生发疯那一桩疑案。当然，这对您来说或许会相当不痛快，可那也无可奈何。」
 
@@ -158,7 +158,7 @@ For a while Drummond smoked in silence: then, with a lazy smile on his face, he 
 ===Chinese===
 德拉蒙德默默地抽了一会儿烟，随后脸上挂着懒洋洋的笑，在驼背对面的一张扶手椅里坐了下来。
 
-「妙极，」他拖着长腔说，「妙极，又有意思。我这人脑瓜不大灵光——史努克斯先生——我一时忘了，您是以何等名号降临到这个苦苦忍耐的人世间来的，姑且就叫您史努克斯吧——史努克斯，我这人脑瓜不灵光，可就我这点脑子所能参透的，事情是这样的：要是我把一包我或许有、或许没有的钻石还给您，您就不去告诉警察我是黑帮的领头人。反过来，我要是不还给您，您就把这桩趣闻以匿名信的方式寄给他们。」那笑容更懒了。「好罢，你这该死的瘤子，我戳穿你这套唬人。请便吧。」
+「妙极，」他拖着长腔说，「妙极，又有意思。我这人脑瓜不大灵光——史努克斯先生——我一时忘了，您是以何等名号降临到这个苦苦忍耐的人世间来的，姑且就叫您史努克斯吧——史努克斯，我这人脑瓜不灵光，可就我这点脑子所能参透的，事情是这样的：要是我把一包我或许有、或许没有的钻石还给您，您就不去告诉警察我是黑帮的首领。反过来，我要是不还给您，您就把这桩趣闻以匿名信的方式寄给他们。」那笑容更懒了。「好罢，你这该死的瘤子，我戳穿你这套唬人。请便吧。」
 
 ===Original===
 With a snarl of rage the hunchback snatched up his hat and rose to his feet.
@@ -178,7 +178,7 @@ With a snarl of rage the hunchback snatched up his hat and rose to his feet.
 “I said sit down, Snooks,” said Drummond pleasantly. “Don’t let me have to speak to you again, or I might hurt you. There are one or two things I have to say to you before depriving myself of the pleasure of your company. By the post following the one which carries your interesting disclosure will go another letter addressed to Sir Bryan Johnstone himself. I shall be in the office when he opens it—and we shall both be roaring with laughter over the extraordinary delusion that I—quite the biggest fool of his acquaintance—could possibly be the leader of the Black Gang. And, as if to prove the utter absurdity of the suggestion, this second letter will be from the leader of the Black Gang himself. In it he will state that he was present at 5, Green Street, Hoxton, last night, in an endeavour to obtain possession of the anarchist and Bolshevist literature stored there. That he took with him a professional burglar to assist him in opening the safe and other things which might be there, and that while engaged in this eminently virtuous proceeding he found that he was trapped in the room by some mechanical device. And then, Snooks, will come a very interesting disclosure. He will state how suddenly he saw through a crack in the door a pair of eyes looking at him. And their colour—see, what is the colour of your eyes, Snooks?—grey-blue, very noticeable. Much the same as old Longmoor’s—though his are a little bluer. And then the owner of the eyes, Snooks, was so inconsiderate as to throw a bomb in the room; a bomb which killed one of the men, and wrecked the desk. So that the owner of the eyes, Snooks, grey-blue eyes just like yours, is a murderer—a common murderer. And we hang men in England for murder.” He paused and stared at the hunchback. “This is a jolly game, isn’t it?”
 
 ===Chinese===
-「我说坐下，史努克斯，」德拉蒙德和颜悦色地说，「别逼我再说第二遍，否则我也许会弄疼您。在剥夺您这位贵客的作伴之乐之前，我还有一两件事要跟您说。寄出您那封趣闻披露信的，是头一班邮；紧接其后还有第二班邮，会另有一封信——直接寄给布莱恩·约翰斯通爵士本人。爵士拆信的时候，我就在他办公室里——咱俩准会一起捧腹大笑，笑那离奇的妄想：竟以为我——他这辈子熟人里头头一号的大傻瓜——会是黑帮的领头人。而且，仿佛是为了进一步证明这说法荒谬透顶似的，这第二封信将是黑帮领头人亲笔所写。信里他将陈述，昨夜他曾亲临霍克斯顿格林街五号，意在夺取藏于彼处的无政府主义与布尔什维克的文献。他还带了一名职业飞贼同往，助他打开保险柜以及别的可能在那儿的东西，而在从事这一桩光明正大的义举之际，他发现自己竟被某种机关困在了屋里。接下来，史努克斯，就有了一段非常有趣的披露。他将陈述，自己如何忽然从门缝里看见一双眼睛正盯着他。那双眼睛是什么颜色——瞧，史努克斯，您的眼睛是什么颜色？——灰蓝色，十分显眼。和老朗摩尔的几乎一样——只是他的还要蓝一些。随后，那双眼睛的主人，史努克斯，竟那样不识相，往屋里扔了一颗炸弹；一颗炸死了一个人、炸毁了书桌的炸弹。这么一来，那双眼睛的主人，史努克斯——一双和您一样的灰蓝色眼睛的主人——便是个杀人凶手——一个寻常的杀人凶手。而在英格兰，杀人是要上绞架的。」他顿了顿，盯着驼背看。「这游戏挺带劲，是不是？」
+「我说坐下，史努克斯，」德拉蒙德和颜悦色地说，「别逼我再说第二遍，否则我也许会弄疼您。在剥夺您这位贵客的作伴之乐之前，我还有一两件事要跟您说。寄出您那封趣闻披露信的，是头一班邮；紧接其后还有第二班邮，会另有一封信——直接寄给布莱恩·约翰斯通爵士本人。爵士拆信的时候，我就在他办公室里——咱俩准会一起捧腹大笑，笑那离奇的妄想：竟以为我——他这辈子熟人里头头一号的大傻瓜——会是黑帮的首领。而且，仿佛是为了进一步证明这说法荒谬透顶似的，这第二封信将是黑帮首领亲笔所写。信里他将陈述，昨夜他曾亲临霍克斯顿格林街五号，意在夺取藏于彼处的无政府主义与布尔什维克的文献。他还带了一名职业飞贼同往，助他打开保险柜以及别的可能在那儿的东西，而在从事这一桩光明正大的义举之际，他发现自己竟被某种机关困在了屋里。接下来，史努克斯，就有了一段非常有趣的披露。他将陈述，自己如何忽然从门缝里看见一双眼睛正盯着他。那双眼睛是什么颜色——瞧，史努克斯，您的眼睛是什么颜色？——灰蓝色，十分显眼。和老朗摩尔的几乎一样——只是他的还要蓝一些。随后，那双眼睛的主人，史努克斯，竟那样不识相，往屋里扔了一颗炸弹；一颗炸死了一个人、炸毁了书桌的炸弹。这么一来，那双眼睛的主人，史努克斯——一双和您一样的灰蓝色眼睛的主人——便是个杀人凶手——一个寻常的杀人凶手。而在英格兰，杀人是要上绞架的。」他顿了顿，盯着驼背看。「这游戏挺带劲，是不是？」
 
 ===Original===
 “And you really imagine,” said the hunchback contemptuously, “that even your police would believe such a story that a man would wreck his own office, when on your own showing he had the men trapped inside it.”
@@ -190,7 +190,7 @@ With a snarl of rage the hunchback snatched up his hat and rose to his feet.
 ===Chinese===
 「您竟真以为，」驼背一脸轻蔑地说，「就连您那帮警察，会信这种鬼话——一个人明明已按您自己所说，把那些人困在了屋里，竟还会去炸毁自己的办事处？」
 
-「大概不会信，」德拉蒙德和颜悦色地说，「就跟他们不会信我是黑帮的领头人一样。既然他们是这样一帮可悲的不信之徒，我看这游戏玩下去也没什么意思了，史努克斯。白费工夫，是不是？所以我提议，咱们换一种玩法——就咱俩自己玩——一种过家家的把戏——就像咱们从前在育儿室里玩的那样。」
+「大概不会信，」德拉蒙德和颜悦色地说，「就跟他们不会信我是黑帮的首领一样。既然他们是这样一帮可悲的不信之徒，我看这游戏玩下去也没什么意思了，史努克斯。白费工夫，是不是？所以我提议，咱们换一种玩法——就咱俩自己玩——一种过家家的把戏——就像咱们从前在育儿室里玩的那样。」
 
 「我压根儿听不懂您在说什么，德拉蒙德上尉，」驼背说着，在椅子里不安地挪动了一下身子。因为对面那人脸上所有和颜悦色的痕迹都已荡然无存，换上的是一种使阿特金森先生不觉一两次伸出舌头，去舔那忽然干裂起来的嘴唇的神情。
 
@@ -200,7 +200,7 @@ With a snarl of rage the hunchback snatched up his hat and rose to his feet.
 And if during the following five minutes strange sounds were heard by Denny in the room below, he was far too accustomed to the sounds of breaking furniture to worry. It wasn’t until the hunchback pulled a knife that Drummond warmed to his work, but from that moment he lost his temper. And because the hunchback was a hunchback—though endowed withal by Nature with singular strength—it jarred on Drummond to fight him as if he had been a normal man. So he flogged him with a rhinoceros-hide whip till his arm ached, and then he flung him into a chair, gasping, cursing, and scarcely human.
 
 ===Chinese===
-「您听不懂，是吗，您这只老鼠？」德拉蒙德平静地说，「那我就告诉您。接下来的五分钟，咱们要假装——那两条警察这帮蠢货不肯信的惊人说法——都是真的。咱们要假装——只是假装，您可听清楚了，史努克斯——我就是黑帮的领头人；咱们还要假装，您就是昨夜扔下那颗炸弹的人。只消五分钟，过后咱们就回到现实，回到那帮不信人的警察中间去。」
+「您听不懂，是吗，您这只老鼠？」德拉蒙德平静地说，「那我就告诉您。接下来的五分钟，咱们要假装——那两条警察这帮蠢货不肯信的惊人说法——都是真的。咱们要假装——只是假装，您可听清楚了，史努克斯——我就是黑帮的首领；咱们还要假装，您就是昨夜扔下那颗炸弹的人。只消五分钟，过后咱们就回到现实，回到那帮不信人的警察中间去。」
 
 接下来这五分钟里头，倘若楼下屋子里的丹尼听见头顶传出些奇怪的动静，他也毫不在意——他对家具碎裂的声响早就习以为常。直到驼背掏出一把刀子，德拉蒙德才真正来了劲，可从那一刻起他便动了真火。正因为驼背是个驼背——虽说造化也赋了他一身异乎寻常的蛮力——德拉蒙德真把他当成寻常汉子那样去打，自己也觉得于心难安。于是他便改用一条犀牛皮鞭子抽他，直抽到自己胳膊酸痛，然后把他往一张椅子里一掼——那人已是喘着气、咒骂着，不成个人样了。
 
@@ -220,7 +220,7 @@ Drummond laughed shortly.
 “Why, that his church isn’t the only place where dry-rot has set in. It’s prevalent amongst his pals as well. Must you go? Straight down the stairs, and the card tray in the hall is only electroplate—so you might leave it.”
 
 ===Chinese===
-「您的那些故事不该编得这么逼真，史努克斯，」他从容说道，尽管他瞧着那扭动的人影时，眼里仍无半点怜悯，「我倒是相当笃定，黑帮的领头人倘若碰见昨夜扔炸弹的那位古怪幽默家，准也会这么干的。扔炸弹——可不是好习惯。」
+「您的那些故事不该编得这么逼真，史努克斯，」他从容说道，尽管他瞧着那扭动的人影时，眼里仍无半点怜悯，「我倒是相当笃定，黑帮的首领倘若碰见昨夜扔炸弹的那位古怪幽默家，准也会这么干的。扔炸弹——可不是好习惯。」
 
 那驼背最后咒骂了一声，踉踉跄跄地站起身来，脸上因狂怒而显出近乎狰狞的神情。
 
@@ -238,7 +238,7 @@ Drummond laughed shortly.
 With a great effort Mr. Atkinson pulled himself together. His shoulders were still aching abominably from the hiding Drummond had given him, but his loss of self-control had been due more to mental than to physical causes. Immensely powerful though Drummond was, his clothes had largely broken the force of the blows for the hunchback. And now as he stood by the door the uppermost thought in his mind was that he had failed utterly and completely in the main object of the interview. He had come, if possible, to get the diamonds, and failing that, to find out for certain whether Drummond had them in his possession or not. And the net result had been a flogging and nothing more. Too late he realized that in dealing with men of the type of Hugh Drummond anything in the nature of a threat is the surest guarantee of a thick ear obtainable: but then Mr. Atkinson was not used to dealing with men of that type. And the uppermost thought in his mind at the moment was not how he could best revenge himself on this vast brute who had flogged him, but what he was going to say to the Reverend Theodosius Longmoor when he got back to the Ritz. The question of revenge could wait till later.
 
 ===Chinese===
-阿特金森先生使了好大的劲，才重新镇定下来。他两肩还在隐隐作痛——德拉蒙德那一顿狠抽余痛未消——可他方才之所以失了自持，多半倒是因为心神受挫，而非皮肉之苦。德拉蒙德虽说力大无穷，他的衣裳却替驼背挡去了大半拳脚的劲道。这会儿他立在门边，心头最要紧的一桩心事是：此番上门，他主要的目的是彻底彻底地失败了。他原想——如果做得到的话——把那批钻石弄到手；退一步，至少也要弄个明白，钻石究竟在不在德拉蒙德手里。可到头来所得的，不过是一顿鞭子，再无其他。他这才醒悟得太晚了：对付休·德拉蒙德这路人，但凡带点威胁的意味，便是最稳当不过的挨一顿臭揍的法子；只不过，阿特金森先生素来不惯对付这路人罢了。眼下他心头最要紧的，并不是该怎样向这抽了他一顿的大块头牲口报复，而是回到丽兹饭店之后，该对西奥多修斯·朗摩尔牧师怎么交代。报仇的事，可以往后搁一搁。
+阿特金森先生使了好大的劲，才重新镇定下来。他两肩还在隐隐作痛——德拉蒙德那一顿狠抽余痛未消——可他方才之所以失了自持，多半倒是因为心神受挫，而非皮肉之苦。德拉蒙德虽说力大无穷，他的衣裳却替驼背挡去了大半拳脚的劲道。这会儿他立在门边，心头最要紧的一桩心事是：此番上门，他主要的目的是彻彻底底地失败了。他原想——如果做得到的话——把那批钻石弄到手；退一步，至少也要弄个明白，钻石究竟在不在德拉蒙德手里。可到头来所得的，不过是一顿鞭子，再无其他。他这才醒悟得太晚了：对付休·德拉蒙德这路人，但凡带点威胁的意味，便是最稳当不过的挨一顿臭揍的法子；只不过，阿特金森先生素来不惯对付这路人罢了。眼下他心头最要紧的，并不是该怎样向这抽了他一顿的大块头牲口报复，而是回到丽兹饭店之后，该对西奥多修斯·朗摩尔牧师怎么交代。报仇的事，可以往后搁一搁。
 
 ===Original===
 “Can we come to an understanding, Captain Drummond?” he remarked quietly. “I can assure you, of course, that you have made a terrible mistake in thinking that it was I who threw that bomb at you last night.”
@@ -252,9 +252,9 @@ With a great effort Mr. Atkinson pulled himself together. His shoulders were sti
 ===Chinese===
 「咱们能不能彼此达成个谅解，德拉蒙德上尉？」他不动声色地说，「当然，我可以向您保证，您以为昨夜朝您扔炸弹的是我，这是个天大的误会。」
 
-「朝我？」德拉蒙德短促地笑了一声，「谁说您是朝我扔的？这跟那游戏根本不沾边，史努克斯。您那是朝黑帮的领头人扔的。」
+「朝我？」德拉蒙德短促地笑了一声，「谁说您是朝我扔的？这跟那游戏根本不沾边，史努克斯。您那是朝黑帮的首领扔的。」
 
-「咱们不能把牌摊在桌上吗？」对方强自按捺着说，「我知道您就是那位领头人，您自己也知道——虽说别人或许都不会信。我不该威胁您——我本该更明白事理才对；我向您赔不是。可要我说，我也已经挨了罚了。如今咱们男人对男人——能不能谈个条件？」
+「咱们不能把牌摊在桌上吗？」对方强自按捺着说，「我知道您就是那位首领，您自己也知道——虽说别人或许都不会信。我不该威胁您——我本该更明白事理才对；我向您赔不是。可要我说，我也已经挨了罚了。如今咱们男人对男人——能不能谈个条件？」
 
 「我在听着，」休简短地说，「请尽量简明扼要。」
 

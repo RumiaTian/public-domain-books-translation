@@ -7,4 +7,7 @@
 See diagram here. ↩︎
 
 ===Chinese===
-- 参见此处图表。 ↩︎
+
+-
+
+参见此处图表。 ↩︎

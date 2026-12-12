@@ -172,7 +172,7 @@ And the next day after this I really did.
 When I had done so, Bettie shook her head. "Oh, Robin, Robin!" she said, "how did I ever come to raise a child that doesn't know his own mind for as much as two minutes? And how dared that Barry-Smith person to slap you, I would like to know."
 
 ===Chinese===
-待我讲完，贝蒂摇了摇头。「哦，罗宾哪，罗宾！」她说，「我到底是怎么养出这么个孩子来的，自己的主意连两分钟都拿不稳？还有，那位巴里-史密斯君怎敢掴你耳光，我倒要问个明白。」
+待我讲完，贝蒂摇了摇头。「哦，罗宾哪，罗宾！」她说，「我到底是怎么养出这么个孩子来的，自己的主意连两分钟都拿不稳？还有，那位巴里-史密斯其人怎敢掴你耳光，我倒要问个明白。」
 
 ===Original===
 "Now you're jealous, Bettie. You are thinking she infringed upon an entirely personal privilege, and you resent it."
@@ -234,7 +234,7 @@ Nothing had changed; not even I was changed. For I had soon discovered that Bett
 And I did it. For I knew how difficult it was to deceive Bettie, and in consequence all my faculties rose to the challenge. I did not merely mimic my former self, I was compelled, almost, to believe I was indeed that former self, because not otherwise could I get Bettie Hamlyn's toleration. Had I paused even momentarily to reflect upon the excellence of my acting, she would have known. So I resolutely believed I was being perfectly candid; and with constant use those older tricks of speech and gesture and almost of thought, at first laborious mimicry, became well-nigh involuntary.
 
 ===Chinese===
-而我也当真这么办了。因为我知道，要瞒过贝蒂是何等不易，于是我浑身的本领都被这一挑战激发了起来。我岂止是模仿从前的自己，我简直是被逼着——几乎可说是被逼着——相信我当真就是从前那个自己，因为不如此，我便得不到贝蒂·哈姆林的宽容。倘若我哪怕只停顿一瞬，暗自赞一声自己演技之高明，她便立刻识破了。于是我斩钉截铁地相信，自己坦诚得不能再坦诚；而那些旧日的言语做派、乃至几乎连思绪的路数，起初还是费力的模拟，用的久了，竟渐渐成了不由自主。
+而我也当真这么办了。因为我知道，要瞒过贝蒂是何等不易，于是我浑身的本领都被这一挑战激发了起来。我岂止是模仿从前的自己，我简直是被逼着——几乎可说是被逼着——相信我当真就是从前那个自己，因为不如此，我便得不到贝蒂·哈姆林的宽容。倘若我哪怕只停顿一瞬，暗自赞一声自己演技之高明，她便立刻识破了。于是我斩钉截铁地相信，自己坦诚得不能再坦诚；而那些旧日的言语做派、乃至几乎连思绪的路数，起初还是费力的模拟，用得久了，竟渐渐成了不由自主。
 
 ===Original===
 In fine, we could not wipe away five years, but with practice we found that you would very often forget them, and for quite a while.…
@@ -440,7 +440,7 @@ Then we discussed the illness of Pope Leo and what everybody knew about those de
 Then half a block farther on, Mrs. Rabbet wanted to know if I had ever seen such weather, and to tell me exactly what Adrian, Junior—no longer little Adey, no indeed, sir, but ready to start right in at the College session after next, and as she often said to Mr. Rabbet you could hardly believe it—had observed the other day, and quick as a flash too, because it would make such a funny story. Only she could never quite decide whether it happened on a Tuesday or a Wednesday, so that, after precisely seven digressions on this delicate point, the denouement of the tale, I must confess, fell rather flat.
 
 ===Chinese===
-再往前走了半条街，拉贝特太太（Mrs. Rabbet）先要考考我可曾见过这样的天气，再要原原本本讲给我听，小阿德里安（Adrian, Junior）——早不是从前的小阿迪（Adey）了，可不是嘛，先生，再隔一个学期一开学就要进学院念书了，而且正如她常对拉贝特先生说的，你简直不敢相信——前两天观察到的一桩事，脑筋还转得飞快，因为这故事保管好笑。只是，那桩事究竟出在星期二还是星期三，她永远拿不大定主意；于是，在这个微妙的节骨眼上足足绕了七回弯子之后，恕我直言，故事的结局倒是落得相当平淡。
+再往前走了半条街，拉贝特太太（Mrs. Rabbet）先要考考我可曾见过这样的天气，再要原原本本讲给我听，小阿德里安（Adrian, Junior）——早不是从前的小阿迪（Adey）了，可不是嘛，先生，再隔一个学期一开学就要进学院念书了，而且正如她常对拉贝特先生说的，你简直不敢相信——前两天脱口而出的一句话，脑筋还转得飞快，因为这故事保管好笑。只是，那桩事究竟出在星期二还是星期三，她永远拿不大定主意；于是，在这个微妙的节骨眼上足足绕了七回弯子之后，恕我直言，故事的结局倒是落得相当平淡。
 
 ===Original===
 And then Mab Spessifer demanded that I come up on the porch and draw some pictures for her. The child was waiting with three sheets of paper and a chewed pencil all ready, just on the chance that I might pass; and you cannot very well refuse a cripple who adores you and is not able to play with the other brats. You get instead into a kind of habit of calling every day and trying to make her laugh, because she is such a helpless little nuisance.

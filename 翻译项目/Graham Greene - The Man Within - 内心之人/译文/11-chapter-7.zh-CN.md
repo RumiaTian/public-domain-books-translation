@@ -564,7 +564,8 @@ She shrugged her shoulders, grimaced at him and passed through the door. Shadows
 “Tomorrow we face the guns.” He was doing for a wrong reason what he had refused to do for a right. He had turned a deaf ear to what his heart, supported by the critic within, had asked of him, but he had capitulated at the first hungry wail his dirty, lusting body had uttered. His body had feared death and shrunk from danger. “If you had conquered that fear,” the reproachful critic murmured, “when Elizabeth spoke, I would have upheld you. Now your body has chosen and your body shall stand alone.”
 
 ===Chinese===
-“除非法庭开得太晚。天大的事也休想叫我为你们熬着不睡。”她打了个哈欠。“我这样真坏。亨利知道了会气疯的，”她低声说，脸上浮起一丝极淡的逗趣笑意。“可我闷得要死。跟一个男人同居三年是个错误。他几乎把我当他的太太了，对我守起贞节，克己禁欲。这个我受不了。晚安。”她伸出手来，他却不理。“我已经把她买下了，”他想，“何必还讲客气？我握过更好的手。”
+
+“除非法庭开得太晚。天大的事也休想叫我为你熬着不睡。”她打了个哈欠。“我这样真坏。亨利知道了会气疯的，”她低声说，脸上浮起一丝极淡的逗趣笑意。“可我闷得要死。跟一个男人同居三年是个错误。他几乎把我当他的太太了，对我守起贞节，克己禁欲。这个我受不了。晚安。”她伸出手来，他却不理。“我已经把她买下了，”他想，“何必还讲客气？我握过更好的手。”
 
 “晚安，”他说。
 

@@ -312,8 +312,6 @@ I thought we had seen the last of him, but as in the twilight of the dawn we wai
 ===Chinese===
 “哦，政府是不会丢开它的，”她说，在“丢开”二字上轻轻加了重音。他退后一步，避开车轮，我们转进门去，把他一个人留在那里站着。
 
----
-
 ===Original===
 In the great room which was usually given up to the political plotters stood a table covered with eatables and lit by a pair of candles in tall silver sticks. I was conscious of a raging hunger and of a fierce excitement that made the thought of sleep part of a past of phantoms. I began to eat unconsciously, pacing up and down the while. She was standing beside the table in the glow of the transparent light. Pallid blue lines showed in the long windows. It was very cold and hideously late; away in those endless small hours when the pulse drags, when the clock-beat drags, when time is effaced.
 

@@ -54,7 +54,7 @@ And the man might have listened in vain for any waver, any note of doubt in her 
 ===Chinese===
 在节节进逼的火焰途中，这些话在姑娘听来说不出的古怪可怖——像影影绰绰的冥界里某种魔鬼的酷刑。「如今你可再没有机会了，」她一字一句地告诉他。「你要是想把我撂在火道里，你有这个权柄——可它不能叫我向你屈膝，不能叫我哀求你，也不能叫我待你和从前有什么两样。」
 
-男人僵住了。她看见他薄薄的嘴唇后闪出牙齿。「你别太笃定。是有人吩咐俺放你走，可俺不放，也没俺的好瞧。你如今的处境不比从前了，爱丽丝，再说俺兴许也不是你惯见的那种男人。俺是另一个种族出来的。兴许你最好学着客气点儿。」
+男人僵住了。她看见他薄薄的嘴唇后闪出牙齿。「你别太笃定。是有人吩咐俺放你走，可俺不放，也没谁能把俺怎么样。你如今的处境不比从前了，爱丽丝，再说俺兴许也不是你惯见的那种男人。俺是另一个种族出来的。兴许你最好学着客气点儿。」
 
 「那我只能告诉你一句，」她接着说，仿佛没听见他的话。「你要是真把我撂在这儿，除了捆住我、逼我听你这一套，再往我身上添一分羞辱，你就要为此付出代价。这件事，我就像确信自己还活着一样确信。」
 
@@ -70,7 +70,7 @@ And the man might have listened in vain for any waver, any note of doubt in her 
 But José laughed. Just a little, harsh note of scorn fell from his lips. He was a mountain man, but in his passion and frenzy his wilderness knowledge had deserted him. He did not heed her words. And he bent to press his lips to hers.
 
 ===Chinese===
-「谁来叫他付账？」男人逼问。「谁来查得出来？」
+「谁来叫俺付账？」男人逼问。「谁来查得出来？」
 
 「总会查出来的。你要付出代价，不管我活不活得成。事情仿佛——几乎像是复仇马上就要落到你头上了——转眼就到。我说不上我是怎么知道的。我只告诉你：放了我。
 

@@ -4,7 +4,7 @@ Which Deals with the Essentials / 略论几桩根本之事
 
 ## I / 一
 
-Writing / 写作
+### Writing / 写作
 
 ===Original===
 It appeared to me that my circumstances clamored for betterment, because never in my life have I been able to endure the contact of unhappiness. And my mother was always crying now, over (though I did not know it) the luckiest chance which had ever befallen her; and that made me cry too, without understanding exactly why.
@@ -78,7 +78,7 @@ Today, though, while acutely conscious of that awful inspection, and painstaking
 
 ## II / 二
 
-Reading / 阅读
+### Reading / 阅读
 
 ===Original===
 I lay flat upon my stomach, having found that posture most conformable to the practice of reading, and I considered the cover of this slim, green book; the name of John Charteris, stamped thereon in fat-bellied letters of gold, meant less to me than it was destined to signify thereafter.
@@ -278,7 +278,7 @@ That in our Garden nod and say,
 
 ## III / 三
 
-Arithmetic / 算术
+### Arithmetic / 算术
 
 ===Original===
 In such disconnected fashion, as hereafter, I record the moments of my life which I most vividly remember. For it is possible only in the last paragraphs of a book, and for a book’s people only, to look back upon an ordered and proportionate progression to what one has become; in life the thing arrives with scantier dignity; and one appears, in retrospection, less to have marched toward any goal than always to have jumped and scrambled from one stepping-stone to another because, however momentarily, “just this or that poor impulse seemed the sole work of a lifetime.”

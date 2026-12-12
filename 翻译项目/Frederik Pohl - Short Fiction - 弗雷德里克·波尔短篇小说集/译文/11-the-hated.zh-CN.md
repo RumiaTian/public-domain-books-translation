@@ -35,9 +35,6 @@ I was drunk, you know.
 嗯，我连自己怎么过去的都不记得了。我记得前一分钟我还在纽约下城，隔着河望过去。我常这么干。然后我就到了那边。过河的事我一点儿都不记得。
 
 我喝醉了，你知道。
-
----
-
 ===Original===
 You know how it is? Double bourbons and keep them coming. And after a while the bartender stops bringing me the ginger ale because gradually I forget to mix them. I got pretty loaded long before I left New York. I realize that. I guess I had to get pretty loaded to risk the pension and all.
 
@@ -219,9 +216,6 @@ He sounded worried. I hadn’t even heard him come back. The girl was looking wo
 “没事，”我说，“我们正要走。”
 
 “我们走？”她一脸茫然。可她还是跟我走了。她们总是这样，一听说你上过火星。
-
----
-
 ===Original===
 In the next place, she said, between trips to the powder room, “It must take a lot of courage to sign up for something like that. Were you scientifically inclined in school? Don’t you have to know an awful lot to be a space-flyer? Did you ever see any of those little monkey characters they say live on Mars? I read an article about how they lived in little cities of pup-tents or something like that—only they didn’t make them, they grew them. Funny! Ever see those? That trip must have been a real drag, I bet. What is it, nine months? You couldn’t have a baby! Excuse me—Say, tell me. All that time, how’d you—well, manage things? I mean didn’t you ever have to go to the you-know or anything?”
 
@@ -262,14 +256,11 @@ Somebody sneezed, and it sounded just like Chowderhead sneezing. You know how ev
 Sometimes I used to think about killing Sam by tying him down and having Wally and the captain sneeze him to death. But that was a kind of a joke, naturally, when I was feeling good. Or pretty good. Usually I thought about a knife for Sam. For Chowderhead it was a gun, right in the belly, one shot. For Wally it was a tommy gun—just stitching him up and down, you know, back and forth. The captain I would put in a cage with hungry lions, and Gilvey I’d strangle with my bare hands. That was probably because of the cough, I guess.
 
 ===Chinese===
-我听得见沃利自顾自吹口哨，像他平时那样，声音被氧气面罩闷着、被火箭噪声淹着，却依然听得清清楚楚。曲子是《世故淑女》（Sophisticated Lady）。有时是《容易爱》（Easy to Love），有时是《追影》（Chasing Shadows），最多还是《世故淑女》。他是朱利亚德（Juilliard）出来的。
+我听得见沃利自顾自吹口哨，像他平时那样，声音被氧气面罩闷着、被火箭噪声淹着，却依然听得清清楚楚。曲子是《世故淑女》（Sophisticated Lady）。有时是《容易爱》（Easy to Love），有时是《追影》（Chasing Shadows），最多还是《世故淑女》。他是茱莉亚（Juilliard）出来的。
 
 有人打了个喷嚏，听着正是糊涂蛋那种喷嚏。你知道人人都按自己的路数打喷嚏吧？糊涂蛋打个喷嚏淑女似的，小里小巧：呃嗒，快得很，全从嘴里出，鼻子不参与。船长是呃啊嚏；沃利是阿嚏、阿嚏、阿嚏。吉尔维是哈——呃。萨姆不怎么打喷嚏，可他有点咳嗽带喷唾沫，那更糟。
 
 有时我常想，把萨姆捆起来，让沃利和船长把他喷嚏死。那自然算玩笑话，心情好的时候。或者还不错的时候。通常我想的是给萨姆一把刀。给糊涂蛋一枪，正中肚皮，一发。给沃利一挺冲锋枪——就那么上上下下把他缝起来，你知道，来回地缝。船长我要把他关进笼子饿狮子堆里，吉尔维我要赤手空拳掐死。多半是因为那咳嗽，我猜。
-
----
-
 ===Original===
 She was back. “Please tell me about it,” she begged. “I’m *so* curious.”
 
@@ -310,9 +301,9 @@ It’s wonderful what three little white pills will do. I wasn’t even shaking.
 “And even if it weren’t for the noise, if you sleep too soundly you might roll over on your oxygen line. Then you dream about drowning. Ever do that? You’re strangling and choking and you can’t get any air? It isn’t dangerous, I guess. Anyway, it always woke me up in time. Though I heard about a fellow in a flight six years ago—
 
 ===Chinese===
-“船上六个人，明白吗？挤在一辆别克车大小的空间里，全部地方就这些。两个人轮着睡铺，四个人值更。也许你想在铺上多赖十分钟——因为那是全船唯一能伸直身子的地方，你知道，唯一能歇着不叫谁的路肘顶你肋的地方。可不行。到点就得让给下一个人。
+“船上六个人，明白吗？挤在一辆别克车大小的空间里，全部地方就这些。两个人轮着睡铺，四个人值更。也许你想在铺上多赖十分钟——因为那是全船唯一能伸直身子的地方，你知道，唯一能歇着不叫谁的胳膊肘顶你肋骨的地方。可不行。到点就得让给下一个人。
 
-“轮到你下更，也许没人拿路肘顶你肋，可右舷铺上方是空气再生器总阀——我敢说我这会儿还能给你看我腰子周围那一圈淤伤——左舷铺是紧急逃生舱盖的手柄。头一转快了，正好磕你太阳穴。
+“轮到你下更，也许没人拿胳膊肘顶你肋骨，可右舷铺上方是空气再生器总阀——我敢说我这会儿还能给你看我腰子周围那一圈淤伤——左舷铺是紧急逃生舱盖的手柄。头一转快了，正好磕你太阳穴。
 
 “你还睡不踏实，我是说睡不沉，因为吵。火箭点火的时候吵。不点火了，你就失重了，那也难受，因为你会梦见往下掉。可点着火的时候，怎么说呢，我觉得更糟。相当响。
 
@@ -349,9 +340,6 @@ It’s wonderful what three little white pills will do. I wasn’t even shaking.
 “全国划成了块。六块。每块至少含一座大城市。我算走运，分到好几个州。他们尽量让每个人的家乡落在自己那块里，可——嗯，比如我们那趟，糊涂蛋和船长偏偏都是圣莫尼卡人。我记得分到加利福尼亚、内华达那片西南的是糊涂蛋。抽签的运气。天知道船长分到了哪块。
 
 “没准儿是新泽西。”我说，又吞了一粒白药片。
-
----
-
 ===Original===
 We went on to another place and she said suddenly, “I figured something out. The way you keep looking around.”
 
@@ -443,9 +431,6 @@ It was Chowderhead’s sneeze.
 我骂了句又快又难听的，骂的什么我不知道。不！不是她。我知道。
 
 是糊涂蛋的喷嚏。
-
----
-
 ===Original===
 Chowderhead. Marvin T. Roebuck, his name was. Five feet eight inches tall. Dark-complected, with a cast in one eye. Spoke with a Midwest kind of accent, even though he came from California—“shrick” for “shriek,” “hawror” for “horror,” like that. It drove me crazy after a while. Maybe that gives you an idea what he talked about mostly. A skunk. A thoroughgoing, deep-rooted, mother-murdering skunk.
 
@@ -488,7 +473,7 @@ I ran toward him, and he came all staggering and lurching toward me, looking cra
 I went for the face.
 
 ===Chinese===
-他看上去『糟透了』。眼圈通红，头发一把把地掉——那可怜虫超不过二十九岁。他尖声道：“是你！”他把我的名字骂了一百万个。他说：“你这偷东西的耗子，我教教你，别想赖掉我的糖果配给！”
+他看上去『糟透了』。眼圈通红，头发一把把地掉——那可怜虫超不过二十九岁。他尖声道：“是你！”他把所有脏话全往我头上招呼。他说：“你这偷东西的耗子，我教教你，别想赖掉我的糖果配给！”
 
 他有刀。
 
@@ -511,8 +496,6 @@ And—
 他踉跄后退时我一脚踹倒他。我压上去，攥着瓶子，小心避开心脏和喉咙，那太快了，我细工慢活地整治那张脸，我觉得他的刀又挨了我几回，还有——
 
 还有——
-
----
 
 ===Original===
 And I woke up, you know. And there was Dr. Santly over me with a hypodermic needle that he’d just taken out of my arm, and four male nurses in fatigues holding me down. And I was drenched with sweat.

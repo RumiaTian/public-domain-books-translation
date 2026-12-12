@@ -22,8 +22,6 @@ Charles did not raise his eyes. Sir Thomas glanced at the clock.
 
 “还——还差十分钟才到点呢，陛下，”他赔着小心说。
 
----
-
 ===Original===
 James shrugged impatiently. He looked over at his brother. The spaniel’s yapping jarred on him.
 
@@ -50,8 +48,6 @@ Charles yawned.
 
 查理打了个哈欠。
 
----
-
 ===Original===
 Quick footsteps came along the passage.
 
@@ -73,8 +69,6 @@ The French ambassador entered, and cast a swift glance round the room. He swept 
 法国大使走了进来，目光倏地扫过满室。他向国王潇洒地深深一躬。
 
 “陛下！”他转过身。“殿下！”他再一转。“托马斯爵士！”
-
----
 
 ===Original===
 Charles nodded easily.
@@ -102,8 +96,6 @@ James rose jerkily and went forward.
 
 “法兰西国王陛下那边，想必已有消息了吧？”詹姆斯问道，全不理会这句插话。
 
----
-
 ===Original===
 Colbert bowed.
 
@@ -126,8 +118,6 @@ The Frenchman’s dark eyes twinkled.
 
 “这样的天气，贵国可是没有的，”查理接着说。“那是一块福地啊。”
 
----
-
 ===Original===
 The Duke shut his eyes, exasperated. Charles glanced at the clock.
 
@@ -149,8 +139,6 @@ His chestnut wig was nicely curled, and hung down over his shoulders; his dress 
 门开了。国王的心腹侍童奇芬奇先生（Mr. Chiffinch）通传罗克斯海斯爵爷驾到，爵爷便从容不迫地走了进来。
 
 他那头栗色假发卷得恰到好处，垂披肩头；衣着是经心挑拣过的。一手拿着帽子，另一手拿着蜜饯盒和手杖。一双沉静而略带讥诮的眼睛缓缓扫过满屋的人，末了落在国王身上。他深深地躬下腰去。接着又补上一躬，算向满座致意。
-
----
 
 ===Original===
 The Duke of York’s brows drew closer together.
@@ -178,8 +166,6 @@ The Duke of York’s brows drew closer together.
 
 “那么我就一个也不必引见了，”国王说。“多叫人庆幸！哦，坐吧，达维！坐吧！”他挥手示意他坐下一把椅子。
 
----
-
 ===Original===
 Roxhythe sat down and crossed one leg over the other. He looked expectant.
 
@@ -202,8 +188,6 @@ Charles sighed.
 
 “请吧！”国王央道。
 
----
-
 ===Original===
 James turned to the Frenchman.
 
@@ -222,8 +206,6 @@ M. Colbert twisted one of his rings round.
 
 “当然可以，先生。风声传到我主上耳中，说查理国王在荷兰同盟一事上，与他的内阁诸公不甚同心。他为此深感宽慰——*naturellement*，这是自然——因为他向来是查理国王极好的朋友和表亲。他曾一度担心，那同盟或许会把英格兰与法兰西推向战端——哦，这自然荒唐！可那样的可能并非没有——而他极不愿同自己满心亲善的对象兵戎相见。自然是如此。他知道，英格兰有许多天主教绅士……”他向克利福德欠身。“……托马斯爵士便是其中一位。教会的事业便是他的事业，一如它是每一位善良天主教徒的事业……”他向詹姆斯欠身。“……他热切盼望着英格兰重回古老的信仰。他还相信，为了见到这一天，查理国王必不惜付出许多。”
 
----
-
 ===Original===
 King Charles twisted the spaniel’s ears above its head, and eyed the effect pensively.
 
@@ -241,8 +223,6 @@ King Charles twisted the spaniel’s ears above its head, and eyed the effect pe
 “诸君，此事还有另一层。多少年来，英格兰与法兰西互为仇敌。法王陛下不愿再让这样的局面继续下去。他要与英格兰缔结一纸盟约，把两个比邻而居的国度——两个举世最强的国度——的友谊永远封缄。依他看，这样的国家竟相互仇视，岂止可惜；而倘若英格兰与联省结了盟，这份仇视便势不可免。
 
 “法王陛下深知，英格兰与法兰西联起手来，便天下无敌；联手之际，想做什么便能成什么。诸君或许会想，法王陛下必欲吞并英格兰，据为己有。断无这等事。除非英格兰自愿，法王陛下绝不干涉英格兰分毫。诸君或许又会想，他要英格兰向他纳贡称臣。他并无此意。倘若法兰西开战，只消他开口求援，他便要英格兰与她并肩作战。他愿与查理国王分享的，不是战费——战费由他自己承担——而是战争的利得。英格兰但有所召，他必驰援，义不容辞；所索取的报酬，诸君，不过利得中的一份罢了。甚至犹不止此：凡由他挑起的战争，开销他一力承担；战火若烧至英格兰一方，开销他也分担一大半。诸君总得承认，法王陛下是慷慨的。”
-
----
 
 ===Original===
 Clifford moved, turning his head.
@@ -270,8 +250,6 @@ The Frenchman inclined his head.
 
 法国人微微颔首。
 
----
-
 ===Original===
 “There is another private matter,” he pursued, more slowly. “His Majesty apprehends that King Charles finds it difficult to live as should live a Monarch of his degree.” He turned to Charles. “Your Majesty will forgive me if I speak too plainly.”
 
@@ -285,8 +263,6 @@ Charles nodded casually.
 查理漫不经心地点点头。
 
 “多谢陛下。方才说了，路易国王深知此情。流亡的岁月里，查理国王为求回到这片忘恩负义的土地，私帑自然被掏了个干净。他蒙受的种种惨重损失，无人能够如数偿还。我的主上路易国王，对他这位表亲怀着极深的敬重；眼见查理国王手头困窘，他便心中难过。他路易国王从不曾受过这般私帑之累，而且他——想必诸君清楚——家资颇为殷实。出于他对查理国王的这一份情爱，他急欲接济他一笔款项，让他活得如仪合体。他知道，查理国王为人太高贵、太仁厚，绝不会像——恕我直言，陛下——他先王那样向百姓横征暴敛。他认为，查理国王竟因这份真正的高贵情怀而陷于匮乏，简直近乎耻辱。他极愿全然私下里给查理国王一笔年金。诸君想必明白，倘若英格兰与法兰西交恶，此事便无从谈起。但这桩私事，与我方才谈过的事毫不相干。这是表亲赠与表亲的一份礼物——只要查理国王肯笑纳，不把路易国王这番提议看作对自己的羞辱。”
-
----
 
 ===Original===
 There was a long pause.
@@ -314,8 +290,6 @@ The Duke of York stiffened. Over M. Colbert’s face came a look of pained surpr
 
 约克公爵全身一僵。科尔贝先生脸上掠过痛心的诧异之色。罗克斯海斯不再把玩手套。唯有查理浑不在意。
 
----
-
 ===Original===
 “Sir Thomas, I am sure you cannot realize that such a suggestion is little less than an insult to His Majesty!” said James harshly.
 
@@ -338,8 +312,6 @@ James was about to reply, but with a deprecating smile Colbert forestalled him.
 
 “您说得千真万确，托马斯爵士。世人惯以歹心度人，从不肯相信有人行善只为行善本身；在那号人眼里，路易国王这份全无私心的提议，自然满是贿赂的气味。正因如此，他才愿此事秘而不宣。他并不指望靠这份提议捞到什么。此举全然出于他对查理国王的情爱，绝非图谋一己之利。当然，倘若英格兰与法兰西失和，这样的提议他也就无从出口。我已向诸位陈明他盼望两国交好的缘由；这份献给查理国王的私人馈赠，并不在其中。它与国事无涉，只是人与人之间的事。然而法王陛下早有预见：那班心术低下的世人，总拿自己那副心肠去揣度别人，定会大骂查理国王收受贿赂，斥他无耻。那班人间的渣滓浊流，托马斯爵士，是绝不肯相信一个人能够慷慨为怀而不图回报的。我原本没有把您归到这路人里头；如今也不。我知道您是一时激愤，没给自己留出思量的工夫。倘若您思量了，便会看出您的疑心错得——恕我直言——卑劣到何等地步。”
 
----
-
 ===Original===
 Clifford met his reproachful look, and stammered hopelessly.
 
@@ -361,8 +333,6 @@ Sir Thomas collapsed.
 托马斯爵士垮了下来。
 
 “先生，您错怪我了！我——我对陛下绝无唐突之意！我——”他狼狈地支吾着，终于住口。
-
----
 
 ===Original===
 M. Colbert wiped his lips with a delicately laced handkerchief.
@@ -390,8 +360,6 @@ The Duke nodded shortly.
 
 “只在眼下保密，”科尔贝应声答道。“细想一下我说的话吧，先生，再告诉我：这桩对英格兰天大的好事，难道该断送在一伙死硬的新教徒手里不成？”
 
----
-
 ===Original===
 “I do see the truth in what you say, sir, but there are many points against it.”
 
@@ -418,8 +386,6 @@ The Duke nodded shortly.
 
 “好让他们没完没了地争论、大呼小叫、嗥叫着把事情搅散？您该明白，这断然不行。事后他们自会明白，这是为国家好。”
 
----
-
 ===Original===
 Clifford spoke sarcastically now.
 
@@ -437,8 +403,6 @@ James frowned, biting his lip. Colbert waved his hand expressively.
 詹姆斯咬着嘴唇皱起眉头。科尔贝意味深长地挥了挥手。
 
 “您若看不出我主上早已预见到这一层，那便是把他的精明看浅了，托马斯爵士。他不是个冒失的人。他明白，天主教在英格兰的引进——不，我该说，推进——必须缓图，且须万分小心。他无意闹出一场喧哗。他无意把信仰‘强加’给英格兰。他甚至明白，此事眼下尚办不到。他甘愿等待，直到查理国王开口相召。倘若查理国王觉得无需相召，他反倒更为欣慰。他绝无干涉他人国土的意思。他极其恳切地劝告查理国王，切勿因操之过急而毁了这桩伟大的事业。时机未至。”
-
----
 
 ===Original===
 James stirred restlessly, and seemed about to speak. Then he checked himself.
@@ -466,8 +430,6 @@ After a short pause Colbert continued.
 
 “那么……？”托马斯爵士迟疑地望向国王。“臣可以告退了么，陛下？”他说着便站起身。科尔贝也站了起来。查理和罗克斯海斯同样起身。
 
----
-
 ===Original===
 “I too,” said the Frenchman.
 
@@ -489,8 +451,6 @@ Charles turned to Clifford. His wonderful smile dawned.
 科尔贝抬手一礼，躬身退出。
 
 查理转向克利福德。他脸上缓缓绽开那种奇妙的笑容。
-
----
 
 ===Original===
 “You will think me seriously on this, Sir Thomas? And you’ll not believe ill of your poor King?”
@@ -514,8 +474,6 @@ Charles turned to Clifford. His wonderful smile dawned.
 
 “那就很好，”查理含笑道。他微笑着目送他离开房间。
 
----
-
 ===Original===
 “M. Colbert—speaks you very fair, Sir,” said James.
 
@@ -537,8 +495,6 @@ The Duke watched him uneasily. Roxhythe continued to play with his gloves.
 公爵忐忑地望着他。罗克斯海斯只顾把玩他的手套。
 
 “您不信法兰西国王的提议，陛下？”詹姆斯没头没脑地问。
-
----
 
 ===Original===
 “I want to know what lies behind.”
@@ -566,8 +522,6 @@ James sighed.
 
 “你信么？”国王反唇相讥。
 
----
-
 ===Original===
 James stared down at his hand lying clenched on the table.
 
@@ -589,8 +543,6 @@ James stared down at his hand lying clenched on the table.
 “斗得过。”答话的是罗克斯海斯。“路易得罪不起您，陛下。”
 
 “真到那一步，我也未必得罪得起路易，”国王道。
-
----
 
 ===Original===
 “Better than can he, Sir. At all costs he must have England, if not at his side, at least not against him. England turns the scale.”
@@ -614,8 +566,6 @@ Charles became exasperated.
 
 “那么，陛下，你我插手此事的动机竟是两路！想不到您竟把自己那点蝇头小利，摆在大业之上！我参预此盟，纯是为了它或能给国家带来的好处！有法兰西给我们撑腰，我们便能成功地把信仰推行于全国！这么看来，您参预此事，图的只是它能带给您的进项！”
 
----
-
 ===Original===
 Charles nodded amiably. His brother’s outbursts never had the slightest effect on his good-humour.
 
@@ -637,8 +587,6 @@ The Duke leaned back in his chair, scowling. He never liked Roxhythe.
 “这么着，就轮到罗克斯海斯在此事中的那份差事了。达维，打你从巴黎回来，我只同你说过一句话。把你打探到的原原本本讲给我们听。”
 
 公爵往椅背上一靠，沉着脸。他从来不喜欢罗克斯海斯。
-
----
 
 ===Original===
 “There is not much to tell, Sir. As yet the scheme is in embryo. Madame d’Orléans is very secret.”
@@ -662,8 +610,6 @@ The Duke leaned back in his chair, scowling. He never liked Roxhythe.
 
 “我想，他对陛下您的玲珑手段是深信不疑的。他还开出一项条款：天主教须在英格兰传布开来。可是记住，陛下，打荷兰才是他头一桩心思！”
 
----
-
 ===Original===
 “Is it?” said Charles cheerfully. “I do not think it is mine, though.”
 
@@ -685,8 +631,6 @@ Charles pursed his lips.
 查理抿了抿嘴唇。
 
 “这一条我倒也能应承下来，达维。这样我便赢得了时日。”
-
----
 
 ===Original===
 “You might, Sir.”
@@ -714,8 +658,6 @@ James stared at him.
 
 詹姆斯瞪着他。
 
----
-
 ===Original===
 “Why?”
 
@@ -741,8 +683,6 @@ Charles did not look at him.
 “可为什么？”詹姆斯穷追不舍。
 
 “又是双重的用意，詹米。因为我向他的母亲许下过诺言，要护着他的利益。”
-
----
 
 ===Original===
 “You’ve not done much to protect them during all these years!”
@@ -770,8 +710,6 @@ Charles spoke with quiet majesty.
 
 “可不是不同了！”詹姆斯说。“可你那双重的用意又在哪里呢？”
 
----
-
 ===Original===
 The King’s eyes met Roxhythe’s.
 
@@ -798,8 +736,6 @@ James was silent.
 
 詹姆斯不言语了。
 
----
-
 ===Original===
 “And now, Roxhythe, it is for you to determine the price. Louis refused the two million.”
 
@@ -825,8 +761,6 @@ James was silent.
 “你这话是什么意思？”
 
 “意思是，她不偏袒任何一方。倘若有路可走，她原愿为您奔走。眼下这样，她便守持中立。她是位明白事的居间人，陛下。”
-
----
 
 ===Original===
 “So it seems,” said Charles. “We shall see. In the meantime, Roxhythe, go you to Paris. I shall put this matter before Arlington. I fancy we shall have trouble with him.”

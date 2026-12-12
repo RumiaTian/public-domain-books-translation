@@ -5,12 +5,11 @@
  In new habiliments can quickly dight.
 
 ===Chinese===
+
 > 幻境（Phantastes）自「万形之泉」汲取万象，
  
 
  顷刻之间，便换上新装。
-
----
 
 ===Original===
 > Es lassen sich Erzählungen ohne Zusammenhang, jedoch mit Association, wie Träume, denken; Gedichte, die bloss wohlklingend und voll schöner Worte sind, aber auch ohne allen Sinn und Zusammenhang, höchstens einzelne Strophen verständlich, wie Bruchstücke aus den verschiedenartigsten Dingen. Diese wahre Poesie kann höchstens einen allegorischen Sinn in Grossen, und eine indirecte Wirkung, wie Musik, haben. Darum ist die Natur so rein poetisch, wie die Stube eines Zauberers, eines Physikers, eine Kinderstube, eine Polter-und Vorrathskammer.
@@ -18,11 +17,10 @@
 > In einem echten Märchen muss alles wunderbar, geheimnissvoll und zusammenhängend sein; alles belebt, jeder auf eine andere Art. Die ganze Natur muss wunderlich mit der ganzen Geisterwelt gemischt sein; hier tritt die Zeit der Anarchie, der Gesetzlosigkeit, Freiheit, der Naturstand der Natur, die Zeit von der Welt ein.… Die Welt des Märchens ist die, der Welt der Wahrheit durchaus entgegengesetzte, und eben darum ihr so durchaus ähnlich, wie das Chaos der vollendeten Schöpfung ähnlich ist.
 
 ===Chinese===
+
 > 人可以设想这样的叙事：一如梦境，全无连贯，却以联想相系；也可以设想这样的诗篇：仅仅悦耳动听、满纸美辞，却同样毫无意义与连贯，至多个别诗节可解，仿佛是从最不相同的种种事物中散落的残片。这种真正的诗，至多能在整体上带有一种寓言式的意义，并产生如音乐一般的间接效果。正因如此，大自然才如此纯粹地富于诗意——恰似魔法师的居室、物理学家的书斋、育婴室，又恰似杂物间与储藏室。
 > 童话恰如一幅没有连贯的梦境图像：一个由奇妙事物与际遇结成的集合，例如一首音乐的幻想曲、一架风弦琴的和谐余响，抑或自然本身。
 > 在一部真正的童话里，一切都必得奇妙、神秘而又彼此连贯；万物皆有灵，且各以其独特的方式。整个自然必得与整个精灵世界奇异地交融；于此，无序的时代、无法的时代、自由的时代、自然的自然状态、世界的时代便告降临……童话的世界，恰是与真理世界截然相对的世界，也正因如此，它与真理世界如此全然相似，一如混沌之于那完成了的创造。
-
----
 
 ===Original===
 > In good sooth, my masters, this is no door. Yet is it a little window, that looketh upon a great world.
@@ -72,7 +70,8 @@ I awoke one morning with the usual perplexity of mind which accompanies the retu
 To solve my speculations, and to dispel the awe which was fast gathering around me as if the dead were drawing near, I approached the secretary; and having found the key that fitted the upper portion, I opened it with some difficulty, drew near it a heavy high-backed chair, and sat down before a multitude of little drawers and slides and pigeonholes. But the door of a little cupboard in the center especially attracted my interest, as if there lay the secret of this long-hidden world. Its key I found. One of the rusty hinges cracked and broke as I opened the door: it revealed a number of small pigeonholes. These, however, being but shallow compared with the depth of those around the little cupboard, the outer ones reaching to the back of the desk, I concluded that there must be some accessible space behind; and found, indeed, that they were formed in a separate framework, which admitted of the whole being pulled out in one piece. Behind, I found a sort of flexible portcullis of small bars of wood laid close together horizontally. After long search, and trying many ways to move it, I discovered at last a scarcely projecting point of steel on one side. I pressed this repeatedly and hard with the point of an old tool that was lying near, till at length it yielded inwards; and the little slide, flying up suddenly, disclosed a chamber—empty, except that in one corner lay a little heap of withered rose-leaves, whose long-lived scent had long since departed; and, in another, a small packet of papers, tied with a bit of ribbon, whose color had gone with the rose-scent. Almost fearing to touch them, they witnessed so mutely to the law of oblivion, I leaned back in my chair, and regarded them for a moment; when suddenly there stood on the threshold of the little chamber, as though she had just emerged from its depth, a tiny woman-form, as perfect in shape as if she had been a small Greek statuette roused to life and motion. Her dress was of a kind that could never grow old-fashioned, because it was simply natural: a robe plaited in a band around the neck, and confined by a belt about the waist, descended to her feet. It was only afterwards, however, that I took notice of her dress, although my surprise was by no means of so overpowering a degree as such an apparition might naturally be expected to excite. Seeing, however, as I suppose, some astonishment in my countenance, she came forward within a yard of me, and said, in a voice that strangely recalled a sensation of twilight, and reedy river banks, and a low wind, even in this deathly room,
 
 ===Chinese===
-为了解开这些悬想，也为了驱散那正迅速在我四周聚拢的敬畏——仿佛亡者正在走近——我走向那只书桌。找到配得上层的钥匙之后，我费了些气力把它打开，拖近一把沉重的高背椅，在一群小抽屉、滑板与格子小柜之前坐下。但正中一扇小橱的门尤其引动我的兴致，仿佛这个久被封锁的世界的秘密就藏在里面。它的钥匙我也找到了。我开那扇门时，一枚锈蚀的铰链咔然裂断：里面露出若干小小的格架。然而这些格架比起小橱四周的那些来浅得多——外围的几格一直通到桌背——我便断定后面必还有可以开启的空处；果然发现，它们是做在一只单独的框架里的，整框可以一并抽出。框的后方，是一道仿佛柔韧吊闸的东西，由许多横排密接的小木条构成。摸索良久，试过许多方法去动它，我终于在一边找到一个几乎不显的钢质凸尖。我拿近旁放着的一件旧工具的尖端，一下又一下用力去按，它终于向内陷落；小滑板倏然飞起，露出一个小小的暗格——里面空无一物，只在一角有一小撮枯萎的玫瑰花瓣，那长久不散的芬芳早已逝去；另一角有一小包文件，用一截丝带系着，丝带的颜色也随玫瑰的香气一同褪尽了。它们如此默默地为遗忘之法作证，我几乎不敢触碰，便向椅背一靠，对它们凝视了片刻；忽然，那小暗格的门槛上立着一个小小的女子身影，仿佛她刚从那深处走出来——体态之完美，恰似一尊小小的希腊雕像被唤醒了生命与动作。她的衣裙属于永远不会过时的那一种，因为它纯乎自然：一件长袍，颈间打褶成一圈饰带，腰间束一条带子，直垂到她脚面。不过，我是在事后才留意到她的衣裙的，虽然我的惊异，按理说远不似这样一个幻象现前所当激起的那般难以自持。然而，她想必是从我脸上看出了几分惊愕，便走上前来，走到离我一码之内，开口说话——就在这死气沉沉的屋子里，那嗓音却奇异地唤回一种薄暮时分、芦苇夹岸的河滨与低回的微风的感觉，
+
+为了解开这些悬想，也为了驱散那正迅速在我四周聚拢的敬畏——仿佛亡者正在走近——我走向那只书桌。找到配得上层的钥匙之后，我费了些气力把它打开，拖近一把沉重的高背椅，在一群小抽屉、滑板与格子小柜之前坐下。但正中一扇小橱的门尤其引动我的兴致，仿佛这个久被封锁的世界的秘密就藏在里面。它的钥匙我也找到了。我开那扇门时，一枚锈蚀的铰链咔然裂断：里面露出若干小小的格架。然而这些格架比起小橱四周的那些来浅得多——外围的几格一直通到桌背——我便断定后面必还有可以开启的空处；果然发现，它们是做在一只单独的框架里的，整框可以一并抽出。框的后方，是一道仿佛柔韧吊闸的东西，由许多横排密接的小木条构成。摸索良久，试过许多方法去动它，我终于在一边找到一个几乎不显的钢质凸尖。我拿近旁放着的一件旧工具的尖端，一下又一下用力去按，它终于向内陷落；小滑板倏然飞起，露出一个小小的暗格——里面空无一物，只在一角有一小撮枯萎的玫瑰花瓣，那长久不散的芬芳早已逝去；另一角有一小包文件，用一截丝带系着，丝带的颜色也随玫瑰的香气一同褪尽了。它们如此默默地为遗忘之法作证，我几乎不敢触碰，便向椅背一靠，对它们凝视了片刻；忽然，那小暗格的门槛上立着一个袖珍女子的身影，仿佛她刚从那深处走出来——体态之完美，恰似一尊小小的希腊雕像被唤醒了生命与动作。她的衣裙属于永远不会过时的那一种，因为它纯乎自然：一件长袍，颈间打褶成一圈饰带，腰间束一条带子，直垂到她脚面。不过，我是在事后才留意到她的衣裙的，虽然我的惊异，按理说远不似这样一个幻象现前所当激起的那般难以自持。然而，她想必是从我脸上看出了几分惊愕，便走上前来，走到离我一码之内，开口说话——就在这死气沉沉的屋子里，那嗓音却奇异地唤回一种薄暮时分、芦苇夹岸的河滨与低回的微风的感觉，
 
 ===Original===
 “Anodos, you never saw such a little creature before, did you?”
@@ -82,7 +81,8 @@ To solve my speculations, and to dispel the awe which was fast gathering around 
 “Ah! that is always the way with you men; you believe nothing the first time; and it is foolish enough to let mere repetition convince you of what you consider in itself unbelievable. I am not going to argue with you, however, but to grant you a wish.”
 
 ===Chinese===
-「阿诺多斯（Anodos），你以前从来没有见过这样的小生灵，对吧？」
+
+「阿诺多斯（Anodos，出自希腊语 ἄνοδος，意为『无路可通／上行』），你以前从来没有见过这样的小妇人，对吧？」
 
 「没有，」我说；「说真的，就连此刻我也几乎不敢相信自己见到了。」
 
@@ -96,9 +96,10 @@ Here I could not help interrupting her with the foolish speech, of which, howeve
 “Is that all the philosophy you have gained in one-and-twenty years?” said she. “Form is much, but size is nothing. It is a mere matter of relation. I suppose your six-foot lordship does not feel altogether insignificant, though to others you do look small beside your old Uncle Ralph, who rises above you a great half-foot at least. But size is of so little consequence with me, that I may as well accommodate myself to your foolish prejudices.”
 
 ===Chinese===
+
 听到这里，我忍不住插了一句傻话打断她——不过对这句傻话，我从来没有理由追悔：
 
-「像你这样一个小小的生灵，怎么能许予或回绝什么呢？」
+「像你这样一个袖珍女子，怎么能许予或回绝什么呢？」
 
 「你活了二十一年，就悟出这么一点道理？」她说。「形体关系甚大，大小却算不得什么，那不过是相对而言。我想，你这六英尺高的老爷，总不至于觉得自己全然渺小吧——虽说站在你家拉尔夫叔父（Uncle Ralph）身旁，在旁人眼里你确实显得矮小，他起码高出你足有半英尺。不过大小之于我实在无关紧要，我不妨就迁就你这愚蠢的成见好了。」
 
@@ -174,9 +175,10 @@ All this I recalled as I lay with half-closed eyes. I was soon to find the truth
 > “Where is the stream?” cried he, with tears. “Seest thou not its blue waves above us?” He looked up, and lo! the blue stream was flowing gently over their heads.
 
 ===Chinese===
+
 > “Wo ist der Strom?” rief er mit Thränen. “Siehst du nicht seine blauen Wellen über uns?” Er sah hinauf, und der blaue Strom floss leise über ihrem Haupte.
 
-> “溪水在哪里？”他含泪喊道，“你岂不见它蔚蓝的波澜正在我们头顶？”他抬头望去，看哪！那蓝色的溪水正静静从他们头上流过。
+> 「溪水在哪里？」他含泪喊道，「你岂不见它蔚蓝的波澜正在我们头顶？」他抬头望去，看哪！那蓝色的溪水正静静从他们头上流过。
 
 ===Original===
 While these strange events were passing through my mind, I suddenly, as one awakes to the consciousness that the sea has been moaning by him for hours, or that the storm has been howling about his window all night, became aware of the sound of running water near me; and looking out of bed, I saw that a large green marble basin, in which I was wont to wash, and which stood on a low pedestal of the same material in a corner of my room, was overflowing like a spring; and that a stream of clear water was running over the carpet, all the length of the room, finding its outlet I knew not where. And, stranger still, where this carpet, which I had myself designed to imitate a field of grass and daisies, bordered the course of the little stream, the grass-blades and daisies seemed to wave in a tiny breeze that followed the water’s flow; while under the rivulet they bent and swayed with every motion of the changeful current, as if they were about to dissolve with it, and, forsaking their fixed form, become fluent as the waters.
@@ -192,7 +194,8 @@ My dressing-table was an old-fashioned piece of furniture of black oak, with dra
 After washing as well as I could in the clear stream, I rose and looked around me. The tree under which I seemed to have lain all night, was one of the advanced guard of a dense forest, towards which the rivulet ran. Faint traces of a footpath, much overgrown with grass and moss, and with here and there a pimpernel even, were discernible along the right bank. “This,” thought I, “must surely be the path into Fairy Land, which the lady of last night promised I should so soon find.” I crossed the rivulet, and accompanied it, keeping the footpath on its right bank, until it led me, as I expected, into the wood. Here I left it, without any good reason: and with a vague feeling that I ought to have followed its course: I took a more southerly direction.
 
 ===Chinese===
-我在清澈的溪水里尽己所能洗濯了一番，起身环顾四周。我仿佛在其中躺了一整夜的这棵树，是一片密林的前哨，小溪正朝着那密林流去。溪的右岸隐约可辨一条小径的痕迹，已被荒草与苔藓深深湮没，星星点点甚至开着海绿的小花。“这，”我心想，“必定就是通往仙境的小路了，昨夜那位夫人说过，我很快就会找到它的。”我涉过小溪，一路伴它而行，让小径始终在溪的右岸，直到它如我所料，把我引进了林中。在这里我离开了它，说不出什么好理由；只怀着一种隐约的感觉，觉得本该沿着它的水道走下去：我却转向了更偏南的方向。
+
+我在清澈的溪水里尽己所能洗濯了一番，起身环顾四周。我仿佛在其中躺了一整夜的这棵树，是一片密林的前哨，小溪正朝着那密林流去。溪的右岸隐约可辨一条小径的痕迹，已被荒草与苔藓深深湮没，星星点点甚至开着海绿的小花。「这，」我心想，「必定就是通往仙境的小路了，昨夜那位夫人说过，我很快就会找到它的。」我涉过小溪，一路伴它而行，让小径始终在溪的右岸，直到它如我所料，把我引进了林中。在这里我离开了它，说不出什么好理由；只怀着一种隐约的感觉，觉得本该沿着它的水道走下去：我却转向了更偏南的方向。
 
 ## III / 第三章
 
@@ -230,7 +233,8 @@ After washing as well as I could in the clear stream, I rose and looked around m
 The trees, which were far apart where I entered, giving free passage to the level rays of the sun, closed rapidly as I advanced, so that ere long their crowded stems barred the sunlight out, forming as it were a thick grating between me and the East. I seemed to be advancing towards a second midnight. In the midst of the intervening twilight, however, before I entered what appeared to be the darkest portion of the forest, I saw a country maiden coming towards me from its very depths. She did not seem to observe me, for she was apparently intent upon a bunch of wild flowers which she carried in her hand. I could hardly see her face; for, though she came right towards me, she never looked up. But when we met, instead of passing, she turned and walked alongside of me for a few yards, still keeping her face downwards, and busied with her flowers. She spoke rapidly, however, all the time, in a low tone, as if talking to herself, but evidently addressing the purport of her words to me. She seemed afraid of being observed by some lurking foe. “Trust the Oak,” said she; “trust the Oak, and the Elm, and the great Beech. Take care of the Birch, for though she is honest, she is too young not to be changeable. But shun the Ash and the Alder; for the Ash is an ogre—you will know him by his thick fingers; and the Alder will smother you with her web of hair, if you let her near you at night.” All this was uttered without pause or alteration of tone. Then she turned suddenly and left me, walking still with the same unchanging gait. I could not conjecture what she meant, but satisfied myself with thinking that it would be time enough to find out her meaning when there was need to make use of her warning; and that the occasion would reveal the admonition. I concluded from the flowers that she carried, that the forest could not be everywhere so dense as it appeared from where I was now walking; and I was right in this conclusion. For soon I came to a more open part, and by and by crossed a wide grassy glade, on which were several circles of brighter green. But even here I was struck with the utter stillness. No bird sang. No insect hummed. Not a living creature crossed my way. Yet somehow the whole environment seemed only asleep, and to wear even in sleep an air of expectation. The trees seemed all to have an expression of conscious mystery, as if they said to themselves, “We could, an’ if we would.” They had all a meaning look about them. Then I remembered that night is the fairies’ day, and the moon their sun; and I thought—Everything sleeps and dreams now: when the night comes, it will be different. At the same time I, being a man and a child of the day, felt some anxiety as to how I should fare among the elves and other children of the night who wake when mortals dream, and find their common life in those wondrous hours that flow noiselessly over the moveless deathlike forms of men and women and children, lying strewn and parted beneath the weight of the heavy waves of night, which flow on and beat them down, and hold them drowned and senseless, until the ebb-tide comes, and the waves sink away, back into the ocean of the dark. But I took courage and went on. Soon, however, I became again anxious, though from another cause. I had eaten nothing that day, and for an hour past had been feeling the want of food. So I grew afraid lest I should find nothing to meet my human necessities in this strange place; but once more I comforted myself with hope and went on.
 
 ===Chinese===
-我入口之处，树木稀疏，平射的阳光得以畅行无阻；愈往前走，林木愈见密合，不多时，密匝匝的树干便把阳光隔绝在外，仿佛在我与东方之间隔起了一道厚厚的栅栏。我仿佛正走向第二个午夜。然而，正当我穿过这段昏暝、还未踏入林中看似最幽暗的去处之前，我望见一个乡下少女正从林子最深处向我走来。她似乎没有留意我，因为她分明正专心看着手里的一束野花。我几乎看不清她的脸；因为尽管她径直朝我走来，却始终不曾抬头。可当我们相遇时，她并没有擦身而过，而是转过身，陪我并肩走了几步，依旧垂着脸，只顾摆弄她的花。然而她一路都在急促地低语，仿佛自言自语，话里的意思却分明是说给我听的。她似乎生怕被什么潜伏的仇家瞧见。“要信橡树，”她说，“要信橡树、榆树，还有大山毛榉。要提防白桦：她虽然诚实，年纪太轻，难免善变。可要躲开梣树和赤杨：梣树是个吃人魔——他手指粗大，你一看便知；赤杨呢，夜里你若让她挨近，她会长发如网，把你活活捂死。”这一番话说得毫无停顿，声调也始终如一。随后她突然转身离我而去，步态依旧，分毫未变。我猜不透她的用意，但转念一想，且等真需要用上她这番警告时，再去探究也不迟；到那时，情势自会显明这番告诫的含意。从她采的那束野花，我推断这森林未必处处都像我所行的这一段这般浓密；事实证明我推断得不错。因为不久我便走到一处较为开阔的地方，继而穿过一片宽阔的青草空地，草地上有几圈更翠绿的圆环。可即便在这里，四下里那种万籁俱寂仍叫我心头发紧。没有鸟鸣，没有虫吟，没有任何活物打我路上经过。然而不知怎的，周遭的一切又仿佛只是睡熟了，连睡梦中都带着一副等待的神情。棵棵树木都带着一种心照不宣的神秘气色，仿佛各自在心里说：“我们若愿意，自能为之。”它们个个都是一副意味深长的模样。这时我想起，夜是妖精们的白昼，月亮是她们的太阳；于是暗自思量——此刻万物都在酣睡和做梦：待夜幕降临，一切便不同了。可转念间，我到底是个人，是白昼的孩子，一想到自己将置身于精灵们和其他黑夜儿女之间，便不免有些忐忑——他们专在凡人入梦时醒来，就在那些奇妙的时辰里过他们寻常的日子；那些时辰悄然流淌，漫过僵卧不动、了无生气的男男女女和孩童，他们横陈四散，被沉沉黑夜的重浪压在底下；浪涛滚滚而来，把他们打倒、淹没，昏沉不省人事，直到退潮时分，浪头低伏，退回那黑暗的大海。但我鼓起勇气，继续前行。然而不多时，我又不安起来，只因另一桩缘由。那天我粒米未进，近一个钟头以来早已觉得腹中空空。于是我不免担心，在这古怪的地方，只怕找不到什么来满足我这个人身的需要；但我再一次拿希望宽慰自己，继续赶路。
+
+我入口之处，树木稀疏，平射的阳光得以畅行无阻；愈往前走，林木愈见密合，不多时，密匝匝的树干便把阳光隔绝在外，仿佛在我与东方之间隔起了一道厚厚的栅栏。我仿佛正走向第二个午夜。然而，正当我穿过这段昏暝、还未踏入林中看似最幽暗的去处之前，我望见一个乡下少女正从林子最深处向我走来。她似乎没有留意我，因为她分明正专心看着手里的一束野花。我几乎看不清她的脸；因为尽管她径直朝我走来，却始终不曾抬头。可当我们相遇时，她并没有擦身而过，而是转过身，陪我并肩走了几步，依旧垂着脸，只顾摆弄她的花。然而她一路都在急促地低语，仿佛自言自语，话里的意思却分明是说给我听的。她似乎生怕被什么潜伏的仇家瞧见。「要信橡树，」她说，「要信橡树、榆树，还有大山毛榉。要提防白桦：她虽然诚实，年纪太轻，难免善变。可要躲开梣树和赤杨：梣树是个食人魔——他手指粗大，你一看便知；赤杨呢，夜里你若让她挨近，她会长发如网，把你活活捂死。」这一番话说得毫无停顿，声调也始终如一。随后她突然转身离我而去，步态依旧，分毫未变。我猜不透她的用意，但转念一想，且等真需要用上她这番警告时，再去探究也不迟；到那时，情势自会显明这番告诫的含意。从她采的那束野花，我推断这森林未必处处都像我所行的这一段这般浓密；事实证明我推断得不错。因为不久我便走到一处较为开阔的地方，继而穿过一片宽阔的青草空地，草地上有几圈更翠绿的圆环。可即便在这里，四下里那种万籁俱寂仍叫我心头发紧。没有鸟鸣，没有虫吟，没有任何活物打我路上经过。然而不知怎的，周遭的一切又仿佛只是睡熟了，连睡梦中都带着一副等待的神情。棵棵树木都带着一种心照不宣的神秘气色，仿佛各自在心里说：「我们若愿意，自能为之。」它们个个都是一副意味深长的模样。这时我想起，夜是妖精们的白昼，月亮是她们的太阳；于是暗自思量——此刻万物都在酣睡和做梦：待夜幕降临，一切便不同了。可转念间，我到底是个人，是白昼的孩子，一想到自己将置身于精灵们和其他黑夜儿女之间，便不免有些忐忑——他们专在凡人入梦时醒来，就在那些奇妙的时辰里过他们寻常的日子；那些时辰悄然流淌，漫过僵卧不动、了无生气的男男女女和孩童，他们横陈四散，被沉沉黑夜的重浪压在底下；浪涛滚滚而来，把他们打倒、淹没，昏沉不省人事，直到退潮时分，浪头低伏，退回那黑暗的大海。但我鼓起勇气，继续前行。然而不多时，我又不安起来，只因另一桩缘由。那天我粒米未进，近一个钟头以来早已觉得腹中空空。于是我不免担心，在这古怪的地方，只怕找不到什么来满足我这个人身的需要；但我再一次拿希望宽慰自己，继续赶路。
 
 ===Original===
 Before noon, I fancied I saw a thin blue smoke rising amongst the stems of larger trees in front of me; and soon I came to an open spot of ground in which stood a little cottage, so built that the stems of four great trees formed its corners, while their branches met and intertwined over its roof, heaping a great cloud of leaves over it, up towards the heavens. I wondered at finding a human dwelling in this neighborhood; and yet it did not look altogether human, though sufficiently so to encourage me to expect to find some sort of food. Seeing no door, I went round to the other side, and there I found one, wide open. A woman sat beside it, preparing some vegetables for dinner. This was homely and comforting. As I came near, she looked up, and seeing me, showed no surprise, but bent her head again over her work, and said in a low tone:
@@ -242,13 +246,14 @@ Before noon, I fancied I saw a thin blue smoke rising amongst the stems of large
 “With pleasure,” she replied, in the same tone; “but do not say anything more, till you come into the house, for the Ash is watching us.”
 
 ===Chinese===
+
 未到晌午，我恍惚望见前方高大树木的枝干之间，升起一缕淡蓝的炊烟；不多时便来到一片林间空地，地上立着一座小屋，造得甚是奇特：四棵大树的树干恰成屋子的四角，枝桠在屋顶上方交握缠绕，堆起一团浓密的叶云，直向天际涌去。在这一带竟有一处人间的居所，我暗自纳罕；可它看上去又不全像人间之物——虽说也够像了，足以让我指望找到些吃食。我没看见门，便绕到屋子另一面，那里果然有一扇，大敞着。门边坐着一位妇人，正在拣菜预备午饭。这一派家常气象，叫人心里踏实。我走近时，她抬起头来，看见我，毫不惊讶，只重新低头做她的活计，低声说道：
 
-“你看见我女儿了吗？”
+「你看见我女儿了吗？」
 
-“想必看见了，”我说，“能给我一点吃的么？我饿得很。”
+「想必看见了，」我说，「能给我一点吃的么？我饿得很。」
 
-“很乐意，”她以同样的低声答道，“不过在你进屋之前，请什么也别说，梣树正盯着咱们呢。”
+「很乐意，」她以同样的低声答道，「不过在你进屋之前，请什么也别说，梣树正盯着咱们呢。」
 
 ===Original===
 Having said this, she rose and led the way into the cottage; which, I now saw, was built of the stems of small trees set closely together, and was furnished with rough chairs and tables, from which even the bark had not been removed. As soon as she had shut the door and set a chair:
@@ -260,13 +265,14 @@ Having said this, she rose and led the way into the cottage; which, I now saw, w
 “You could not have got so far into this wood if it were not so; and I am trying to find out some trace of it in your countenance. I think I see it.”
 
 ===Chinese===
+
 说着，她起身在前引路，进了小屋。这时我才看清，屋子是用一根根小树干密密排成的，里面摆着粗陋的桌椅，连树皮也不曾剥去。她刚一关上门、放好一把椅子，便道：
 
-“你身上有妖精的血统，”她说，一面死死地盯着我。
+「你身上有妖精的血统，」她说，一面死死地盯着我。
 
-“您怎么知道？”
+「您怎么知道？」
 
-“若非如此，你根本走不进这片林子这么深；我正想从你的面相上找出一点凭据来。我想我看出一点了。”
+「若非如此，你根本走不进这片林子这么深；我正想从你的面相上找出一点凭据来。我想我看出一点了。」
 
 ===Original===
 “What do you see?”
@@ -278,13 +284,14 @@ Having said this, she rose and led the way into the cottage; which, I now saw, w
 “Because I too have fairy blood in me.”
 
 ===Chinese===
-“您看出了什么？”
 
-“噢，不必在意：这上头我兴许看走了眼。”
+「您看出了什么？」
 
-“那您怎么会住到这里来？”
+「噢，不必在意：这上头我兴许看走了眼。」
 
-“因为我身上也有妖精血统。”
+「那您怎么会住到这里来？」
+
+「因为我身上也有妖精血统。」
 
 ===Original===
 Here I, in my turn, looked hard at her; and thought I could perceive, notwithstanding the coarseness of her features, and especially the heaviness of her eyebrows, a something unusual—I could hardly call it grace, and yet it was an expression that strangely contrasted with the form of her features. I noticed too that her hands were delicately formed, though brown with work and exposure.
@@ -294,9 +301,10 @@ Here I, in my turn, looked hard at her; and thought I could perceive, notwithsta
 I remembered what the lady had said about my grandmothers.
 
 ===Chinese===
+
 这下轮到我细细端详她了；我觉得，尽管她五官粗陋、眉毛尤其浓重，却自有一种不寻常的东西——我很难称之为优雅，然而那神情与她相貌的轮廓形成了奇异的对照。我还注意到，她那双手生得秀致，只是被劳作和风吹日晒染成了褐色。
 
-“我若不住在妖精之国的边境，不时吃一点他们的食物，就要生病的，”她接着说，“我从你眼睛里看出，你也摆脱不了同样的需要；只是凭着你的教养和活跃的心思，你的感受不如我深。你或许离妖精一族也要更远些。”
+「我若不住在妖精之国的边境，不时吃一点他们的食物，就要生病的，」她接着说，「我从你眼睛里看出，你也摆脱不了同样的需要；只是凭着你的教养和活跃的心思，你的感受不如我深。你或许离妖精一族也要更远些。」
 
 我想起了那位夫人说过的、关于我祖母们的话。
 
@@ -308,9 +316,10 @@ Here she placed some bread and some milk before me, with a kindly apology for th
 She rose and looked out of the little window. My eyes followed her; but as the window was too small to allow anything to be seen from where I was sitting, I rose and looked over her shoulder. I had just time to see, across the open space, on the edge of the denser forest, a single large ash-tree, whose foliage showed bluish, amidst the truer green of the other trees around it; when she pushed me back with an expression of impatience and terror, and then almost shut out the light from the window by setting up a large old book in it.
 
 ===Chinese===
+
 这时她在我面前摆上面包和牛奶，好意地为饭食粗淡致歉；可我此刻绝无挑剔的心情。我觉得该设法请她解释一下——她女儿和她自己说的那些奇怪话头了。
 
-“您方才那样说梣树，是什么意思？”
+「您方才那样说梣树，是什么意思？」
 
 她起身朝小窗外张望。我的目光随着她；可窗子太小，从我坐的地方什么也望不见，我便起身从她肩头看去。我刚来得及越过空地，望见浓密森林的边缘孤零零立着一棵大梣树，叶色泛蓝，夹在四周树木更纯正的绿色之间；她便带着又急又怕的神气把我推回来，随即将一部古旧的大书竖在窗台上，几乎把窗里的光都遮没了。
 
@@ -324,13 +333,14 @@ Instead of answering the question, she went again to the window and looked out, 
 “And the sooner it grows dark, the sooner the Ash will be awake,” added she.
 
 ===Chinese===
-“照平常，”她定了定神说，“白天没有危险，因为那时他睡得正酣；可眼下林子里正有蹊跷，妖精们今晚必定有一场什么典礼，因为所有的树都不安宁；树虽醒不过来，睡梦里却看得见、听得着。”
 
-“可他那方面到底有什么可怕的危险呢？”
+「照平常，」她定了定神说，「白天没有危险，因为那时他睡得正酣；可眼下林子里正有蹊跷，妖精们今晚必定有一场什么典礼，因为所有的树都不安宁；树虽醒不过来，睡梦里却看得见、听得着。」
+
+「可他那方面到底有什么可怕的危险呢？」
 
 她不答话，却又走到窗前向外张望，说是只怕坏天气搅扰了妖精们，西边正酝酿着一场风暴。
 
-“而且天黑得越快，梣树醒得越早，”她又添了一句。
+「而且天黑得越快，梣树醒得越早，」她又添了一句。
 
 ===Original===
 I asked her how she knew that there was any unusual excitement in the woods. She replied:
@@ -340,9 +350,10 @@ I asked her how she knew that there was any unusual excitement in the woods. She
 At this instant, a gray cat rushed in like a demon, and disappeared in a hole in the wall.
 
 ===Chinese===
+
 我问她怎么知道林中有异样的骚动。她答道：
 
-“且不提树的模样，那边那条狗就老大不痛快；白兔的眼睛和耳朵比平常更红，还四处撒欢儿，像等着看什么热闹。猫若是在家，背毛早就竖起来了；因为小妖精们总爱用荆棘刺儿从她尾巴里掏火星，他们什么时候要来，她都知道。我也是一样，只是知道的法子不同。”
+「且不提树的模样，那边那条狗就老大不痛快；白兔的眼睛和耳朵比平常更红，还四处撒欢儿，像等着看什么热闹。猫若是在家，背毛早就竖起来了；因为小妖精们总爱用荆棘刺儿从她尾巴里掏火星，他们什么时候要来，她都知道。我也是一样，只是知道的法子不同。」
 
 正在这时，一只灰猫像着了魔似的冲进屋来，一眨眼钻进墙洞不见了。
 
@@ -356,13 +367,14 @@ At this instant, a gray cat rushed in like a demon, and disappeared in a hole in
 “You are welcome to do as you please; only it might be better to stay all night, than risk the dangers of the wood then. Where are you going?”
 
 ===Chinese===
-“瞧，我说什么来着！”那妇人道。
 
-“可那棵梣树究竟怎么样呢？”我说，又把话头拉回本题。恰在此时，早晨遇见的那位少女进屋来了。母女俩相视一笑，随后女儿便动手帮母亲做些零碎的家务。
+「瞧，我说什么来着！」那妇人道。
 
-“我想在这里待到傍晚，”我说，“您若允许，我到时候再上路。”
+「可那棵梣树究竟怎么样呢？」我说，又把话头拉回本题。恰在此时，早晨遇见的那位少女进屋来了。母女俩相视一笑，随后女儿便动手帮母亲做些零碎的家务。
 
-“你请自便；只是与其到那时去冒林子里的险，还不如干脆住上一夜。你要往哪里去？”
+「我想在这里待到傍晚，」我说，「您若允许，我到时候再上路。」
+
+「你请自便；只是与其到那时去冒林子里的险，还不如干脆住上一夜。你要往哪里去？」
 
 ===Original===
 “Nay, that I do not know,” I replied; “but I wish to see all that is to be seen, and therefore I should like to start just at sundown.”
@@ -372,9 +384,10 @@ At this instant, a gray cat rushed in like a demon, and disappeared in a hole in
 Accordingly I sat down, and feeling rather tired, and disinclined for further talk, I asked leave to look at the old book which still screened the window. The woman brought it to me directly, but not before taking another look towards the forest, and then drawing a white blind over the window. I sat down opposite to it by the table, on which I laid the great old volume, and read. It contained many wondrous tales of Fairy Land, and olden times, and the Knights of King Arthur’s table. I read on and on, till the shades of the afternoon began to deepen; for in the midst of the forest it gloomed earlier than in the open country. At length I came to this passage:
 
 ===Chinese===
-“哎，这个我可说不上来，”我答道，“只是凡有可看的，我都想见识见识，所以正想在日落时分动身。”
 
-“你是个大胆的年轻人——如果你多少知道自己在冒什么险；若全然不知，那就是个鲁莽的了。恕我直言，你对这个国度和它的风土人情，似乎所知不多。不过，凡到这里来的，总有个缘由，或是自己心里明白，或是照管他的人心里明白；所以你只管照自己的意思办。”
+「哎，这个我可说不上来，」我答道，「只是凡有可看的，我都想见识见识，所以正想在日落时分动身。」
+
+「你是个大胆的年轻人——如果你多少知道自己在冒什么险；若全然不知，那就是个鲁莽的了。恕我直言，你对这个国度和它的风土人情，似乎所知不多。不过，凡到这里来的，总有个缘由，或是自己心里明白，或是照管他的人心里明白；所以你只管照自己的意思办。」
 
 于是我便坐下来，自觉颇为疲乏，无意再多交谈，便请求看一看那本还挡着窗户的旧书。妇人立刻取来给我，只是先又朝森林望了一眼，才拉下一幅白色窗帘。我在窗对面桌旁坐下，把这部古旧的大书摊在桌上，读了起来。书中尽是仙境与古代的奇谭，还有亚瑟王圆桌上的骑士故事。我一页页读了下去，直到午后的光影渐渐深沉；因为在这森林深处，天黑得比旷野上早。我终于读到这样一段：
 
@@ -382,7 +395,8 @@ Accordingly I sat down, and feeling rather tired, and disinclined for further ta
 > “Here it chaunced, that upon their quest, Sir Galahad and Sir Percivale rencountered in the depths of a great forest. Now, Sir Galahad was dight all in harness of silver, clear and shining; the which is a delight to look upon, but full hasty to tarnish, and withouten the labour of a ready squire, uneath to be kept fair and clean. And yet withouten squire or page, Sir Galahad’s armour shone like the moon. And he rode a great white mare, whose bases and other housings were black, but all besprent with fair lilys of silver sheen. Whereas Sir Percivale bestrode a red horse, with a tawny mane and tail; whose trappings were all to-smirched with mud and mire; and his armour was wondrous rosty to behold, ne could he by any art furbish it again; so that as the sun in his going down shone twixt the bare trunks of the trees, full upon the knights twain, the one did seem all shining with light, and the other all to glow with ruddy fire. Now it came about in this wise. For Sir Percivale, after his escape from the demon lady, whenas the cross on the handle of his sword smote him to the heart, and he rove himself through the thigh, and escaped away, he came to a great wood; and, in nowise cured of his fault, yet bemoaning the same, the damosel of the alder tree encountered him, right fair to see; and with her fair words and false countenance she comforted him and beguiled him, until he followed her where she led him to a—”
 
 ===Chinese===
-> “话说加拉哈德爵士与珀西瓦尔爵士出外寻访，行至一座大森林的深处，不期相逢。且说加拉哈德爵士通身披挂银甲，皎洁明净，观之悦目；只是银甲极易晦暗，若无伶俐侍从殷勤拂拭，殊难常葆光洁。然而加拉哈德爵士既无侍从，亦无小童，甲胄却皎皎如明月。其坐骑乃一匹高大白马，鞯带诸饰皆黑，遍缀银光闪烁的秀美百合。珀西瓦尔爵士则跨一匹红马，鬃尾黄褐；鞍鞯尽为泥淖所污，甲胄锈迹斑斑，触目可叹，任凭怎样技法也擦拭不亮；于是当日头西沉，日光穿过光秃的树干之间，直射在这两位骑士身上，一个通体皎洁生光，一个浑身红焰灼灼。此事缘起如此：先是珀西瓦尔爵士从那魔妇手中脱身——彼时他剑柄上的十字抵心一撞，他便自刺其股，夺路而走——行至一座大森林；其过未悛，心下却自怨自嗟，途中遇见赤杨树的妖女，生得十分标致；妖女巧言令色，假意温存，百般慰藉，将他哄诱，直至他随她而行，被她引到一处——”
+
+> 「话说加拉哈德爵士与珀西瓦尔爵士出外寻访，行至一座大森林的深处，不期相逢。且说加拉哈德爵士通身披挂银甲，皎洁明净，观之悦目；只是银甲极易晦暗，若无伶俐侍从殷勤拂拭，殊难常葆光洁。然而加拉哈德爵士既无侍从，亦无小童，甲胄却皎皎如明月。其坐骑乃一匹高大白马，鞯带诸饰皆黑，遍缀银光闪烁的秀美百合。珀西瓦尔爵士则跨一匹红马，鬃尾黄褐；鞍鞯尽为泥淖所污，甲胄锈迹斑斑，触目可叹，任凭怎样技法也擦拭不亮；于是当日头西沉，日光穿过光秃的树干之间，直射在这两位骑士身上，一个通体皎洁生光，一个浑身红焰灼灼。此事缘起如此：先是珀西瓦尔爵士从那魔妇手中脱身——彼时他剑柄上的十字抵心一撞，他便自刺其股，夺路而走——行至一座大森林；其过未悛，心下却自怨自嗟，途中遇见赤杨树的妖女，生得十分标致；妖女巧言令色，假意温存，百般慰藉，将他哄诱，直至他随她而行，被她引到一处——」
 
 ===Original===
 Here a low hurried cry from my hostess caused me to look up from the book, and I read no more.
@@ -392,9 +406,10 @@ Here a low hurried cry from my hostess caused me to look up from the book, and I
 Just as I had been reading in the book, the setting sun was shining through a cleft in the clouds piled up in the west; and a shadow as of a large distorted hand, with thick knobs and humps on the fingers, so that it was much wider across the fingers than across the undivided part of the hand, passed slowly over the little blind, and then as slowly returned in the opposite direction.
 
 ===Chinese===
+
 读到这里，女主人低促地惊叫了一声，我从书上抬起头来，再没有往下读。
 
-“瞧那儿！”她说，“瞧他的手指头！”
+「瞧那儿！」她说，「瞧他的手指头！」
 
 恰如书中方才所写的情景，西天堆叠的云层正裂开一道缺口，落日从中照射出来；一道影子缓缓掠过小窗帘，状如一只扭曲变形的大手，指节上满是粗大的疙瘩和隆起，指头张开处比手掌不分手指的部分还要宽得多；那影子缓缓移过，又缓缓向相反的方向退了回去。
 
@@ -406,11 +421,12 @@ Just as I had been reading in the book, the setting sun was shining through a cl
 “But you are in the forest,” said I; “how is it that you are safe here?”
 
 ===Chinese===
-“他快醒了，妈妈；今晚比平日更贪心。”
 
-“嘘，孩子；他已经够恼我们的了，你不必再招他；你不知道，说不定多快就会出事，逼得我们天黑以后进林子里去。”
+「他快醒了，妈妈；今晚比平日更贪心。」
 
-“可你们就在林子里呀，”我说，“那你们在这里怎么倒安全呢？”
+「嘘，孩子；他已经够恼我们的了，你不必再招他；你不知道，说不定多快就会出事，逼得我们天黑以后进林子里去。」
+
+「可你们就在林子里呀，」我说，「那你们在这里怎么倒安全呢？」
 
 ===Original===
 “He dares not come nearer than he is now,” she replied; “for any of those four oaks, at the corners of our cottage, would tear him to pieces; they are our friends. But he stands there and makes awful faces at us sometimes, and stretches out his long arms and fingers, and tries to kill us with fright; for, indeed, that is his favorite way of doing. Pray, keep out of his way tonight.”
@@ -420,11 +436,12 @@ Just as I had been reading in the book, the setting sun was shining through a cl
 “That I cannot tell yet, not knowing how much of the fairy nature there is in you. But we shall soon see whether you can discern the fairies in my little garden, and that will be some guide to us.”
 
 ===Chinese===
-“他不敢比眼下更凑近了，”她答道，“我们小屋四角的那四棵橡树，随便哪一棵都会把他撕成碎块；它们是我们的朋友。可他有时站在那儿朝我们做种种狰狞的鬼脸，伸出长长的手臂和指头，想把我们活活吓死；说真的，这是他顶得意的手段。今晚你千万躲着他些。”
 
-“这些东西，我也能看见么？”我说。
+「他不敢比眼下更凑近了，」她答道，「我们小屋四角的那四棵橡树，随便哪一棵都会把他撕成碎块；它们是我们的朋友。可他有时站在那儿朝我们做种种狰狞的鬼脸，伸出长长的手臂和指头，想把我们活活吓死；说真的，这是他顶得意的手段。今晚你千万躲着他些。」
 
-“这我还说不上，不知道你身上的妖精天性有多少。不过我们很快就能看出，我那小园子里的妖精你辨不辨得出；那就够我们心里有数了。”
+「这些东西，我也能看见么？」我说。
+
+「这我还说不上，不知道你身上的妖精天性有多少。不过我们很快就能看出，我那小园子里的妖精你辨不辨得出；那就够我们心里有数了。」
 
 ===Original===
 “Are the trees fairies too, as well as the flowers?” I asked.
@@ -434,11 +451,12 @@ Just as I had been reading in the book, the setting sun was shining through a cl
 “Why do you have flowers so near you then? Do they not annoy you?”
 
 ===Chinese===
-“树也是妖精么，跟花儿一样？”我问。
 
-“他们和花儿是同族，”她答道，“不过在你们国度里你们所说的妖精，多半只是花妖精们的幼小孩子。他们顶喜欢拿‘胖子’——他们是这么称呼你们——寻开心；因为同大多数孩子一样，他们把玩耍看得比什么都重。”
+「树也是妖精么，跟花儿一样？」我问。
 
-“那您怎么容花儿离您这么近？他们不搅扰您么？”
+「他们和花儿是同族，」她答道，「不过在你们国度里你们所说的妖精，多半只是花妖精们的幼小孩子。他们顶喜欢拿『胖子』——他们是这么称呼你们——寻开心；因为同大多数孩子一样，他们把玩耍看得比什么都重。」
+
+「那您怎么容花儿离您这么近？他们不搅扰您么？」
 
 ===Original===
 “Oh, no, they are very amusing, with their mimicries of grown people, and mock solemnities. Sometimes they will act a whole play through before my eyes, with perfect composure and assurance, for they are not afraid of me. Only, as soon as they have done, they burst into peals of tiny laughter, as if it was such a joke to have been serious over anything. These I speak of, however, are the fairies of the garden. They are more staid and educated than those of the fields and woods. Of course they have near relations amongst the wild flowers, but they patronise them, and treat them as country cousins, who know nothing of life, and very little of manners. Now and then, however, they are compelled to envy the grace and simplicity of the natural flowers.”
@@ -448,11 +466,12 @@ Just as I had been reading in the book, the setting sun was shining through a cl
 “I cannot tell,” she replied. “There is something in it I do not understand. Sometimes they disappear altogether, even from me, though I know they are near. They seem to die always with the flowers they resemble, and by whose names they are called; but whether they return to life with the fresh flowers, or, whether it be new flowers, new fairies, I cannot tell. They have as many sorts of dispositions as men and women, while their moods are yet more variable; twenty different expressions will cross their little faces in half a minute. I often amuse myself with watching them, but I have never been able to make personal acquaintance with any of them. If I speak to one, he or she looks up in my face, as if I were not worth heeding, gives a little laugh, and runs away.” Here the woman started, as if suddenly recollecting herself, and said in a low voice to her daughter, “Make haste—go and watch him, and see in what direction he goes.”
 
 ===Chinese===
-“噢，不，他们有趣得很，一会儿学大人的样子，一会儿摆出煞有介事的排场。有时他们就在我眼前演完一整出戏，从容不迫、一本正经，因为他们不怕我。只是戏一演完，他们便爆发出一片细细碎碎的笑声，仿佛板起脸来对待任何事情，本身就是天大的笑话。不过我说的这些，是园子里的妖精；他们比田野和林子里的妖精更稳重，更有教养。当然，他们在野花当中也有近亲，可他们摆出一副提携的姿态，把那些野花当乡下表亲看待，说他们不懂世故，更不谙礼数。然而有时，他们又不得不羡慕天然野花的那份优雅和天真。”
 
-“他们就住在花儿*里头*么？”我说。
+「噢，不，他们有趣得很，一会儿学大人的样子，一会儿摆出煞有介事的排场。有时他们就在我眼前演完一整出戏，从容不迫、一本正经，因为他们不怕我。只是戏一演完，他们便爆发出一片细细碎碎的笑声，仿佛板起脸来对待任何事情，本身就是天大的笑话。不过我说的这些，是园子里的妖精；他们比田野和林子里的妖精更稳重，更有教养。当然，他们在野花当中也有近亲，可他们摆出一副提携的姿态，把那些野花当乡下表亲看待，说他们不懂世故，更不谙礼数。然而有时，他们又不得不羡慕天然野花的那份优雅和天真。」
 
-“这个我说不好，”她答道，“这里头有我不明白的地方。有时他们消失得无影无踪，连我眼前也不见了，尽管我知道他们就在近旁。他们似乎总与他们所相像、又借用其名字的那些花儿一同凋谢；可究竟是随新开的花儿还阳，还是花既新生、妖精亦另换了一批，我说不上来。他们的性情同男人女人一样形形色色，心绪却比人更多变；半分钟里，那张小脸上能掠过二十副神情。我常拿看他们来解闷，却始终未能同哪一个结下交情。我若同哪一个说话，他或她只抬头望望我的脸，仿佛我不值一顾，咯咯一笑，转身就跑。”说到这里，那妇人猛然一怔，像是忽然想起了什么，低声对女儿道：“快去——盯着他，看他往哪边去。”
+「他们就住在花儿里头么？」我说。
+
+「这个我说不好，」她答道，「这里头有我不明白的地方。有时他们消失得无影无踪，连我眼前也不见了，尽管我知道他们就在近旁。他们似乎总与他们所相像、又借用其名字的那些花儿一同凋谢；可究竟是随新开的花儿还阳，还是花既新生、妖精亦另换了一批，我说不上来。他们的性情同男人女人一样形形色色，心绪却比人更多变；半分钟里，那张小脸上能掠过二十副神情。我常拿看他们来解闷，却始终未能同哪一个结下交情。我若同哪一个说话，他或她只抬头望望我的脸，仿佛我不值一顾，咯咯一笑，转身就跑。」说到这里，那妇人猛然一怔，像是忽然想起了什么，低声对女儿道：「快去——盯着他，看他往哪边去。」
 
 ===Original===
 I may as well mention here, that the conclusion I arrived at from the observations I was afterwards able to make, was, that the flowers die because the fairies go away; not that the fairies disappear because the flowers die. The flowers seem a sort of houses for them, or outer bodies, which they can put on or off when they please. Just as you could form some idea of the nature of a man from the kind of house he built, if he followed his own taste, so you could, without seeing the fairies, tell what any one of them is like, by looking at the flower till you feel that you understand it. For just what the flower says to you, would the face and form of the fairy say; only so much more plainly as a face and human figure can express more than a flower. For the house or the clothes, though like the inhabitant or the wearer, cannot be wrought into an equal power of utterance. Yet you would see a strange resemblance, almost oneness, between the flower and the fairy, which you could not describe, but which described itself to you. Whether all the flowers have fairies, I cannot determine, any more than I can be sure whether all men and women have souls.
@@ -462,11 +481,12 @@ The woman and I continued the conversation for a few minutes longer. I was much 
 “They would think,” she added, “that you were making game of them; and that is their peculiar privilege with regard to us.” So we went together into the little garden which sloped down towards a lower part of the wood.
 
 ===Chinese===
+
 趁便在此一提：根据我后来力所能及的观察，我得出的结论是，花儿凋谢，是因为妖精走了；并不是妖精消失，是因为花儿死了。花儿仿佛是妖精的一种房屋，或者说外在的躯壳，他们愿意穿上便穿上，愿意脱下便脱下。正如一个人若按自己的喜好盖房子，你便能从他盖的房屋略略看出他的性情；同样，你不必看见妖精，只消凝视那朵花，直到自觉读懂了它，便说得出这一个妖精是什么模样。因为花对你说什么，妖精的面容与身姿便对你说什么；只不过后者的表达更其分明，正如人的面孔身形所能表达的，多过一朵花。房屋也好，衣裳也好，虽与住户、与穿衣的人相似，却终究铸不成同等的表达之力。然而你能看出，花儿与妖精之间有一种奇特的相似，几乎是浑然一体，你无法描述它，它却自己向你显现。至于是否每一朵花都有妖精，我可断定不了，正如我说不准是否每一个男人女人都有灵魂。
 
 妇人同我又谈了几分钟。她告诉我的种种，令我兴味盎然，而她表达这一切所用的语言，更叫我惊异——与妖精们来往，本身就是一门不坏的教育。这时女儿回来报信，说梣树刚朝西南方向去了；我的路程似乎朝东，她说我若即刻动身，应当遇不上他。我朝小窗外望去，那棵梣树立在那儿，在我眼里同先前一模一样；但我相信她们比我看得明白，便预备动身。我掏出钱袋，却见里面空空如也，不免懊丧。妇人微笑着请我不必为此费心，因为钱在这里半点用处也没有；何况我旅途中或许遇见一些人，认不出他们是不是妖精，身上没钱反倒好——没有什么比向他们送钱更惹他们恼火的了。
 
-“他们会认为，”她补上一句，“你是在拿他们打趣；而拿我们打趣，原是他们独有的特权。”于是我们一同走进小园，园子朝着林中低处缓缓倾斜。
+「他们会认为，」她补上一句，「你是在拿他们打趣；而拿我们打趣，原是他们独有的特权。」于是我们一同走进小园，园子朝着林中低处缓缓倾斜。
 
 ===Original===
 Here, to my great pleasure, all was life and bustle. There was still light enough from the day to see a little; and the pale half-moon, halfway to the zenith, was reviving every moment. The whole garden was like a carnival, with tiny, gaily decorated forms, in groups, assemblies, processions, pairs or trios, moving stately on, running about wildly, or sauntering hither or thither. From the cups or bells of tall flowers, as from balconies, some looked down on the masses below, now bursting with laughter, now grave as owls; but even in their deepest solemnity, seeming only to be waiting for the arrival of the next laugh. Some were launched on a little marshy stream at the bottom, in boats chosen from the heaps of last year’s leaves that lay about, curled and withered. These soon sank with them; whereupon they swam ashore and got others. Those who took fresh rose-leaves for their boats floated the longest; but for these they had to fight; for the fairy of the rose-tree complained bitterly that they were stealing her clothes, and defended her property bravely.
@@ -476,11 +496,12 @@ Here, to my great pleasure, all was life and bustle. There was still light enoug
 “Never you mind; I don’t choose you to have them: they are my property.”
 
 ===Chinese===
+
 好在这里一派生机热闹，令我喜出望外。白昼的余光还够勉强视物；半轮苍白的月亮已升到半空，正一刻亮似一刻。整座园子像一个狂欢节，满是装点得花花绿绿的小小身影，或成群，或结队，或列队游行，或双双对对、三三两两，有的雍容缓行，有的四处狂奔，有的信步游荡。高大的花朵从花盏或花钟里，如凭栏一般俯视着下面的人群，时而哄然大笑，时而严肃得像猫头鹰；可即便在极度的肃穆之中，也像是只等着下一阵笑声的到来。有几个登上园底一条小小的沼溪，船是从四周堆着的、卷曲枯干的去年落叶里拣出来的。船不久便载着他们沉了下去；他们便游上岸，另换一只。用新鲜玫瑰花瓣做船的漂得最久；可这花瓣须得抢夺才到手：玫瑰树妖精怨声连连，说他们偷她的衣裳，奋勇保卫她的财产。
 
-“你那些衣裳，连一半都穿不过来呢，”有的说。
+「你那些衣裳，连一半都穿不过来呢，」有的说。
 
-“要你多管；我就是不给你：这是我的财产。”
+「要你多管；我就是不给你：这是我的财产。」
 
 ===Original===
 “All for the good of the community!” said one, and ran off with a great hollow leaf. But the rose-fairy sprang after him (what a beauty she was! only too like a drawing-room young lady), knocked him heels-over-head as he ran, and recovered her great red leaf. But in the meantime twenty had hurried off in different directions with others just as good; and the little creature sat down and cried, and then, in a pet, sent a perfect pink snowstorm of petals from her tree, leaping from branch to branch, and stamping and shaking and pulling. At last, after another good cry, she chose the biggest she could find, and ran away laughing, to launch her boat amongst the rest.
@@ -488,7 +509,8 @@ Here, to my great pleasure, all was life and bustle. There was still light enoug
 But my attention was first and chiefly attracted by a group of fairies near the cottage, who were talking together around what seemed a last dying primrose. They talked singing, and their talk made a song, something like this:
 
 ===Chinese===
-“一切都是为了大家好嘛！”一个妖精说着，抢了一片大大的空心叶子就跑。玫瑰妖精纵身追去（她真美！只是太像客厅里娇养的大小姐），追上他，把他打了个倒栽葱，夺回她那片大红叶子。可就在这时，已有二十来个妖精各自抢了同样好的叶子，匆匆四散而去；这小东西坐地哭了，继而使起性子，从她树上摇落一场十足十的粉色花瓣雪，从这根枝跳到那根枝，又跺又摇又扯。末了，又痛痛快快哭过一场之后，她拣出一片找得着的顶大的叶子，笑着跑开了，也去同大家一道放她的船。
+
+「一切都是为了大家好嘛！」一个妖精说着，抢了一片大大的空心叶子就跑。玫瑰妖精纵身追去（她真美！只是太像客厅里娇养的大小姐），追上他，把他打了个倒栽葱，夺回她那片大红叶子。可就在这时，已有二十来个妖精各自抢了同样好的叶子，匆匆四散而去；这小东西坐地哭了，继而使起性子，从她树上摇落一场十足十的粉色花瓣雪，从这根枝跳到那根枝，又跺又摇又扯。末了，又痛痛快快哭过一场之后，她拣出一片找得着的顶大的叶子，笑着跑开了，也去同大家一道放她的船。
 
 但最先、又最牢牢引住我的，是屋旁一小群妖精，他们围着一朵仿佛是最后残败的报春花，正你一言我一语。他们边说边唱，谈话便成了一支歌，大致如下：
 
@@ -510,21 +532,22 @@ But my attention was first and chiefly attracted by a group of fairies near the 
 > “Do not know.”
 
 ===Chinese===
-> “雪滴花（Snowdrop）姐姐死了
+
+> 「雪滴花（Snowdrop）姐姐死了
 >
-> 在我们出生之前。”
+> 在我们出生之前。」
 >
-> “她像新娘一样来了
+> 「她像新娘一样来了
 >
-> 在一个落雪的清晨。”
+> 在一个落雪的清晨。」
 >
-> “新娘是什么？”
+> 「新娘是什么？」
 >
-> “雪是什么？
+> 「雪是什么？
 >
-> “没碰过。”
+> 『没碰过。」
 >
-> “不知道。”
+> 「不知道。」
 
 ===Original===
 > “Who told you about her?”
@@ -544,21 +567,22 @@ But my attention was first and chiefly attracted by a group of fairies near the 
 > “Is she dumb?”
 
 ===Chinese===
-> “谁同你们说起她的？”
+
+> 「谁同你们说起她的？」
 >
-> “那边小小的报春花（Primrose）
+> 「那边小小的报春花（Primrose）
 >
-> 少了她可不行。”
+> 少了她可不行。」
 >
-> “噢，她生得多甜美！”
+> 「噢，她生得多甜美！」
 >
-> “别害怕，
+> 「别害怕，
 >
 > 她会来的，
 >
-> 亲爱的报春花。”
+> 亲爱的报春花。」
 >
-> “她不会说话么？”
+> 「她不会说话么？」
 
 ===Original===
 > “She’ll come by and by.”
@@ -578,21 +602,22 @@ But my attention was first and chiefly attracted by a group of fairies near the 
 > “I will bite her.”
 
 ===Chinese===
-> “她慢慢儿就会来的。”
+
+> 「她慢慢儿就会来的。」
 >
-> “你永远见不着她。”
+> 「你永远见不着她。」
 >
-> “她回家死去了，
+> 「她回家死去了，
 >
-> 直到新年。”
+> 直到新年。」
 >
-> “雪滴花！”“请也是白请，
+> 「雪滴花！」「请也是白请，
 >
-> 请不来的。”
+> 请不来的。」
 >
-> “报春花真没有礼貌。”
+> 「报春花真没有礼貌。」
 >
-> “我要咬她。”
+> 「我要咬她。」
 
 ===Original===
 > “Oh, you naughty Pocket!
@@ -612,21 +637,22 @@ But my attention was first and chiefly attracted by a group of fairies near the 
 > “No not one.”
 
 ===Chinese===
-> “噢，荷包儿（Pocket），你这淘气包！
+
+> 「噢，荷包儿（Pocket），你这淘气包！
 >
-> “瞧，她垂下头了。”
+> 『瞧，她垂下头了。」
 >
-> “她活该，香芥（Rocket），
+> 「她活该，香芥（Rocket），
 >
-> 她本来也快死了。”
+> 她本来也快死了。」
 >
-> “回你的吊床去——滚开！”
+> 「回你的吊床去——滚开！」
 >
-> “自己一个人荡去。”
+> 「自己一个人荡去。」
 >
-> “没有谁同你一起笑。”
+> 「没有谁同你一起笑。」
 >
-> “一个也没有。”
+> 「一个也没有。」
 
 ===Original===
 > “Now let us moan.”
@@ -646,21 +672,22 @@ But my attention was first and chiefly attracted by a group of fairies near the 
 > “Pocket has done it.”
 
 ===Chinese===
-> “现在咱们来哭丧吧。”
+
+> 「现在咱们来哭丧吧。」
 >
-> “把她盖起来。”
+> 「把她盖起来。」
 >
-> “报春花去了。”
+> 「报春花去了。」
 >
-> “只剩花儿还在。”
+> 「只剩花儿还在。」
 >
-> “这里有一片叶子。”
+> 「这里有一片叶子。」
 >
-> “把她放上去。”
+> 「把她放上去。」
 >
-> “伤心地跟着走。”
+> 「伤心地跟着走。」
 >
-> “是荷包儿干的。”
+> 「是荷包儿干的。」
 
 ===Original===
 > “Deeper, poor creature!
@@ -680,21 +707,22 @@ But my attention was first and chiefly attracted by a group of fairies near the 
 > “Now for the fun.”
 
 ===Chinese===
-> “挖深些，可怜的小东西！
+
+> 「挖深些，可怜的小东西！
 >
-> 冬天也许要来。”
+> 冬天也许要来。」
 >
-> “他够不着她的——
+> 「他够不着她的——
 >
-> 那是哄人的。”
+> 那是哄人的。」
 >
-> “埋好了，这美人儿！”
+> 「埋好了，这美人儿！」
 >
-> “这下她完事了。”
+> 「这下她完事了。」
 >
-> “本分尽到了。”
+> 「本分尽到了。」
 >
-> “现在玩去吧。”
+> 「现在玩去吧。」
 
 ===Original===
 And with a wild laugh they sprang away, most of them towards the cottage. During the latter part of the song-talk, they had formed themselves into a funeral procession, two of them bearing poor Primrose, whose death Pocket had hastened by biting her stalk, upon one of her own great leaves. They bore her solemnly along some distance, and then buried her under a tree. Although I say “her” I saw nothing but the withered primrose-flower on its long stalk. Pocket, who had been expelled from the company by common consent, went sulkily away towards her hammock, for she was the fairy of the calceolaria, and looked rather wicked. When she reached its stem, she stopped and looked round. I could not help speaking to her, for I stood near her. I said, “Pocket, how could you be so naughty?”
@@ -706,13 +734,14 @@ And with a wild laugh they sprang away, most of them towards the cottage. During
 “Because she said we should never see Snowdrop; as if we were not good enough to look at her, and she was, the proud thing!—served her right!”
 
 ===Chinese===
-他们狂笑一声，四散跳开，大多数朝小屋去了。在那支歌一般的谈话的后半段，他们已经排成了一支送葬的行列，由两个妖精抬着可怜的报春花——荷包儿咬了她的花茎，催了她的死——放在她自己的一片大叶子上。他们肃穆地抬着她走了一段路，然后把她葬在一棵树下。我虽说“她”，其实除了一朵插在长梗上的枯萎报春花，什么也没有看见。荷包儿经大家一致表决，被逐出了队伍，气鼓鼓地朝她的吊床走去——她是荷包花的妖精，一脸凶相。走到花茎跟前，她停下脚，回头张望。我就站在近旁，忍不住同她说话了：“荷包儿，你怎么这样淘气？”
 
-“我才不淘气呢，”她说，半是恼怒，半是挑衅，“只是你若走近我的吊床，我就咬你，那样你就会走开了。”
+他们狂笑一声，四散跳开，大多数朝小屋去了。在那支歌一般的谈话的后半段，他们已经排成了一支送葬的行列，由两个妖精抬着可怜的报春花——荷包儿咬了她的花茎，催了她的死——放在她自己的一片大叶子上。他们肃穆地抬着她走了一段路，然后把她葬在一棵树下。我虽说「她」，其实除了一朵插在长梗上的枯萎报春花，什么也没有看见。荷包儿经大家一致表决，被逐出了队伍，气鼓鼓地朝她的吊床走去——她是荷包花的妖精，一脸凶相。走到花茎跟前，她停下脚，回头张望。我就站在近旁，忍不住同她说话了：「荷包儿，你怎么这样淘气？」
 
-“那你为什么咬可怜的报春花？”
+「我才不淘气呢，」她说，半是恼怒，半是挑衅，「只是你若走近我的吊床，我就咬你，那样你就会走开了。」
 
-“因为她说我们永远见不着雪滴花；倒好像我们不够格看她似的，她呢，就配了——这傲慢的东西！——活该！”
+「那你为什么咬可怜的报春花？」
+
+「因为她说我们永远见不着雪滴花；倒好像我们不够格看她似的，她呢，就配了——这傲慢的东西！——活该！」
 
 ===Original===
 “Oh, Pocket, Pocket,” said I; but by this time the party which had gone towards the house, rushed out again, shouting and screaming with laughter. Half of them were on the cat’s back, and half held on by her fur and tail, or ran beside her; till, more coming to their help, the furious cat was held fast; and they proceeded to pick the sparks out of her with thorns and pins, which they handled like harpoons. Indeed, there were more instruments at work about her than there could have been sparks in her. One little fellow who held on hard by the tip of the tail, with his feet planted on the ground at an angle of forty-five degrees, helping to keep her fast, administered a continuous flow of admonitions to Pussy.
@@ -720,9 +749,10 @@ And with a wild laugh they sprang away, most of them towards the cottage. During
 “Now, Pussy, be patient. You know quite well it is all for your good. You cannot be comfortable with all those sparks in you; and, indeed, I am charitably disposed to believe” (here he became very pompous) “that they are the cause of all your bad temper; so we must have them all out, every one; else we shall be reduced to the painful necessity of cutting your claws, and pulling out your eyeteeth. Quiet! Pussy, quiet!”
 
 ===Chinese===
-“噢，荷包儿，荷包儿，”我说；可就在这时，朝屋子去的那一伙又呐喊着、尖笑着冲了出来。一半骑在猫背上，一半揪住她的皮毛和尾巴，或在旁边跟着跑；后来又有更多妖精赶来助阵，把那狂怒的猫死死按住；他们便动手用棘刺和别针掏她身上的火星，那些针拿在他们手里，就像鱼叉一般。说实在的，围着她忙活的器物，比她身上能有的火星还多。一个小家伙双手死死揪住猫尾巴尖，双脚以四十五度角撑在地上，帮着按住她，嘴里不停地教训起猫儿来。
 
-“好啦，猫儿，忍耐些。你心里很清楚，这全是为了你好。满身火星，你怎么自在得了；说实话，我倒愿意往好里相信，”（说到这里，他拿出一副极庄重的架势）“这些火星正是你坏脾气的病根；所以非把它们通通掏出来不可，一个也不能留；不然，我们就不得不忍痛给你剪指甲、拔虎牙了。安静！猫儿，安静！”
+「噢，荷包儿，荷包儿，」我说；可就在这时，朝屋子去的那一伙又呐喊着、尖笑着冲了出来。一半骑在猫背上，一半揪住她的皮毛和尾巴，或在旁边跟着跑；后来又有更多妖精赶来助阵，把那狂怒的猫死死按住；他们便动手用棘刺和别针掏她身上的火星，那些针拿在他们手里，就像鱼叉一般。说实在的，围着她忙活的器物，比她身上能有的火星还多。一个小家伙双手死死揪住猫尾巴尖，双脚以四十五度角撑在地上，帮着按住她，嘴里不停地教训起猫儿来。
+
+「好啦，猫儿，忍耐些。你心里很清楚，这全是为了你好。满身火星，你怎么自在得了；说实话，我倒愿意往好里相信，」（说到这里，他拿出一副极庄重的架势）「这些火星正是你坏脾气的病根；所以非把它们通通掏出来不可，一个也不能留；不然，我们就不得不忍痛给你剪指甲、拔虎牙了。安静！猫儿，安静！」
 
 ===Original===
 But with a perfect hurricane of feline curses, the poor animal broke loose, and dashed across the garden and through the hedge, faster than even the fairies could follow. “Never mind, never mind, we shall find her again; and by that time she will have laid in a fresh stock of sparks. Hooray!” And off they set, after some new mischief.
@@ -730,7 +760,8 @@ But with a perfect hurricane of feline curses, the poor animal broke loose, and 
 But I will not linger to enlarge on the amusing display of these frolicsome creatures. Their manners and habits are now so well known to the world, having been so often described by eyewitnesses, that it would be only indulging self-conceit, to add my account in full to the rest. I cannot help wishing, however, that my readers could see them for themselves. Especially do I desire that they should see the fairy of the daisy; a little, chubby, round-eyed child, with such innocent trust in his look! Even the most mischievous of the fairies would not tease him, although he did not belong to their set at all, but was quite a little country bumpkin. He wandered about alone, and looked at everything, with his hands in his little pockets, and a white nightcap on, the darling! He was not so beautiful as many other wild flowers I saw afterwards, but so dear and loving in his looks and little confident ways.
 
 ===Chinese===
-可怜的畜生发出一阵猫儿咒骂的狂风骤雨，挣脱了身子，蹿过园子，钻出树篱，快得连妖精们也追赶不上。“不要紧，不要紧，回头再找得着她；到那时她身上又攒下一批新火星了。乌拉！”于是他们一哄而散，又寻新的把戏去了。
+
+可怜的畜生发出一阵猫儿咒骂的狂风骤雨，挣脱了身子，蹿过园子，钻出树篱，快得连妖精们也追赶不上。「不要紧，不要紧，回头再找得着她；到那时她身上又攒下一批新火星了。乌拉！」于是他们一哄而散，又寻新的把戏去了。
 
 但我不愿流连不去，再对这些欢蹦乱跳的小家伙们的有趣把戏多费笔墨。他们的习性与风尚，如今世人早已熟知，目击者的描述层出不穷，我若再絮絮地添上完备的一篇，不过是放纵自负罢了。可我总忍不住盼望，我的读者能亲眼看一看他们。我尤其巴望他们能看看雏菊的妖精：一个胖乎乎、圆眼睛的小孩，那神情里满是天真无邪的信赖！妖精们当中顶淘气的也不去招惹他，虽然他同那一帮子全不相干，完全是个乡下小土包子。他独自个儿游游逛逛，样样东西都瞧，两只小手插在小口袋里，头上戴一顶白色睡帽——这宝贝儿！他不像我后来见到的许多别的野花妖精那样俊美，可他那份可爱、那份亲热，他那些小小的、自信满满的神气做派，真叫人疼爱。
 
@@ -746,7 +777,8 @@ But I will not linger to enlarge on the amusing display of these frolicsome crea
 By this time, my hostess was quite anxious that I should be gone. So, with warm thanks for their hospitality, I took my leave, and went my way through the little garden towards the forest. Some of the garden flowers had wandered into the wood, and were growing here and there along the path, but the trees soon became too thick and shadowy for them. I particularly noticed some tall lilies, which grew on both sides of the way, with large dazzlingly white flowers, set off by the universal green. It was now dark enough for me to see that every flower was shining with a light of its own. Indeed it was by this light that I saw them, an internal, peculiar light, proceeding from each, and not reflected from a common source of light as in the daytime. This light sufficed only for the plant itself, and was not strong enough to cast any but the faintest shadows around it, or to illuminate any of the neighboring objects with other than the faintest tinge of its own individual hue. From the lilies above mentioned, from the campanulas, from the foxgloves, and every bell-shaped flower, curious little figures shot up their heads, peeped at me, and drew back. They seemed to inhabit them, as snails their shells; but I was sure some of them were intruders, and belonged to the gnomes or goblin-fairies, who inhabit the ground and earthy creeping plants. From the cups of Arum lilies, creatures with great heads and grotesque faces shot up like Jack-in-the-box, and made grimaces at me; or rose slowly and slyly over the edge of the cup, and spouted water at me, slipping suddenly back, like those little soldier-crabs that inhabit the shells of sea-snails. Passing a row of tall thistles, I saw them crowded with little faces, which peeped every one from behind its flower, and drew back as quickly; and I heard them saying to each other, evidently intending me to hear, but the speaker always hiding behind his tuft, when I looked in his direction, “Look at him! Look at him! He has begun a story without a beginning, and it will never have any end. *He! he! he!* Look at him!”
 
 ===Chinese===
-到这时，我的女主人已巴不得我动身了。于是，我对他们一家热诚的款待道了谢，便辞别上路，穿过小园圃，朝森林走去。园中的花有些已漫游进林子，零零星星地沿路生长着，但树木很快变得太浓密幽暗，容不下它们了。我特别留意到几株高高的百合，夹道而生，开着大朵白得耀眼的花，在无边的绿色映衬下格外夺目。天色已暗到我看得见每一朵花都在放着自己的光。不错，我正是借着这光才看见它们的——那是一种由内而发的、独有的光，从每一朵花里生出，并不像白天那样反射自某个公共的光源。这光只够照亮植株自身，弱得在自己周围只能投下极淡的影子，而邻近之物所能受其照明的，至多也只是染上一点点各自独有的色调。方才说的那些百合，还有风铃草、毛地黄，以及一切钟形的花，都有奇异的小人儿从花心里探出头来，朝我偷看一眼，随即缩了回去。他们似乎栖居在花中，如同蜗牛栖居在自己的壳里；不过我确信其中有些是外来的，属于地精或妖精的族类——他们栖居于泥土之中和土生的蔓草之间。在马蹄莲的花杯里，一些大脑袋、怪嘴脸的家伙像玩偶匣里的小人般倏地弹起，朝我做鬼脸；或者从花杯边上慢慢地、贼头贼脑地探上来，朝我喷水，又倏地滑了回去，像那些栖居海螺壳里的小寄居蟹。经过一排高高的蓟草时，我看见上面挤满了小小的脸，每张脸都从自己的花后偷看一眼，又飞快缩回；我听见他们彼此议论着，分明是有意让我听见，可谁被我看向，谁就总躲在自己的花簇后面：“看他！看他！他讲起了一个没有开头的故事，而它永远不会有个结尾。*嘻嘻！嘻嘻！嘻嘻！*看他！”
+
+到这时，我的女主人已巴不得我动身了。于是，我对他们一家热诚的款待道了谢，便辞别上路，穿过小园圃，朝森林走去。园中的花有些已漫游进林子，零零星星地沿路生长着，但树木很快变得太浓密幽暗，容不下它们了。我特别留意到几株高高的百合，夹道而生，开着大朵白得耀眼的花，在无边的绿色映衬下格外夺目。天色已暗到我看得见每一朵花都在放着自己的光。不错，我正是借着这光才看见它们的——那是一种由内而发的、独有的光，从每一朵花里生出，并不像白天那样反射自某个公共的光源。这光只够照亮植株自身，弱得在自己周围只能投下极淡的影子，而邻近之物所能受其照明的，至多也只是染上一点点各自独有的色调。方才说的那些百合，还有风铃草、毛地黄，以及一切钟形的花，都有奇异的小人儿从花心里探出头来，朝我偷看一眼，随即缩了回去。他们似乎栖居在花中，如同蜗牛栖居在自己的壳里；不过我确信其中有些是外来的，属于地精或妖精的族类——他们栖居于泥土之中和土生的蔓草之间。在马蹄莲的花杯里，一些大脑袋、怪嘴脸的家伙像玩偶匣里的小人般倏地弹起，朝我做鬼脸；或者从花杯边上慢慢地、贼头贼脑地探上来，朝我喷水，又倏地滑了回去，像那些栖居海螺壳里的小寄居蟹。经过一排高高的蓟草时，我看见上面挤满了小小的脸，每张脸都从自己的花后偷看一眼，又飞快缩回；我听见他们彼此议论着，分明是有意让我听见，可谁被我看向，谁就总躲在自己的花簇后面：「看他！看他！他讲起了一个没有开头的故事，而它永远不会有个结尾。嘻嘻！嘻嘻！嘻嘻！看他！」
 
 ===Original===
 But as I went further into the wood, these sights and sounds became fewer, giving way to others of a different character. A little forest of wild hyacinths was alive with exquisite creatures, who stood nearly motionless, with drooping necks, holding each by the stem of her flower, and swaying gently with it, whenever a low breath of wind swung the crowded floral belfry. In like manner, though differing of course in form and meaning, stood a group of harebells, like little angels waiting, ready, till they were wanted to go on some yet unknown message. In darker nooks, by the mossy roots of the trees, or in little tufts of grass, each dwelling in a globe of its own green light, weaving a network of grass and its shadows, glowed the glowworms. They were just like the glowworms of our own land, for they are fairies everywhere; worms in the day, and glowworms at night, when their own can appear, and they can be themselves to others as well as themselves. But they had their enemies here. For I saw great strong-armed beetles, hurrying about with most unwieldy haste, awkward as elephant-calves, looking apparently for glowworms; for the moment a beetle espied one, through what to it was a forest of grass, or an underwood of moss, it pounced upon it, and bore it away, in spite of its feeble resistance. Wondering what their object could be, I watched one of the beetles, and then I discovered a thing I could not account for. But it is no use trying to account for things in Fairy Land; and one who travels there soon learns to forget the very idea of doing so, and takes everything as it comes; like a child, who, being in a chronic condition of wonder, is surprised at nothing. What I saw was this. Everywhere, here and there over the ground, lay little, dark-looking lumps of something more like earth than anything else, and about the size of a chestnut. The beetles hunted in couples for these; and having found one, one of them stayed to watch it, while the other hurried to find a glowworm. By signals, I presume, between them, the latter soon found his companion again: they then took the glowworm and held its luminous tail to the dark earthly pellet; when lo! it shot up into the air like a skyrocket, seldom however, reaching the height of the highest tree. Just like a rocket too, it burst in the air, and fell in a shower of the most gorgeously colored sparks of every variety of hue; golden and red, and purple and green, and blue and rosy fires crossed and inter-crossed each other, beneath the shadowy heads, and between the columnar stems of the forest trees. They never used the same glowworm twice, I observed; but let him go, apparently uninjured by the use they had made of him.
@@ -762,19 +794,22 @@ In other parts, the whole of the immediately surrounding foliage was illuminated
 All this time, as I went through the wood, I was haunted with the feeling that other shapes, more like my own size and mien, were moving about at a little distance on all sides of me. But as yet I could discern none of them, although the moon was high enough to send a great many of her rays down between the trees, and these rays were unusually bright, and sight-giving, notwithstanding she was only a half-moon. I constantly imagined, however, that forms were visible in all directions except that to which my gaze was turned; and that they only became invisible, or resolved themselves into other woodland shapes, the moment my looks were directed towards them. However this may have been, except for this feeling of presence, the woods seemed utterly bare of anything like human companionship, although my glance often fell on some object which I fancied to be a human form; for I soon found that I was quite deceived; as, the moment I fixed my regard on it, it showed plainly that it was a bush, or a tree, or a rock.
 
 ===Chinese===
-这一路穿林而行，我总觉得有什么形体在我四周不远处走动，它们更接近我的身材、更具我的仪态。但直到那时我还一个也辨认不出，虽然月亮已升得很高，把许多月光从树隙间洒下来，而且这些月色出奇地明亮，格外能助人视物，尽管她不过是一弯半月。然而我总不断臆想，唯独在我目光所投的方向之外，四面八方都有形体可见；而一旦我的视线转向他们，他们便隐没不见，或是化作林间别的形体。无论实情如何，除了这种“有人在侧”之感，树林似乎全然空荡，没有半点近乎人间伴侣的东西；我的目光屡屡落在某个我以为是人形的物件上，但很快发现自己全看错了——因为只要我把注视凝定在上面，它便分明显出原形，不过是一丛灌木、一棵树，或一块石头。
+
+这一路穿林而行，我总觉得有什么形体在我四周不远处走动，它们更接近我的身材、更具我的仪态。但直到那时我还一个也辨认不出，虽然月亮已升得很高，把许多月光从树隙间洒下来，而且这些月色出奇地明亮，格外能助人视物，尽管她不过是一弯半月。然而我总不断臆想，唯独在我目光所投的方向之外，四面八方都有形体可见；而一旦我的视线转向他们，他们便隐没不见，或是化作林间别的形体。无论实情如何，除了这种「有人在侧」之感，树林似乎全然空荡，没有半点近乎人间伴侣的东西；我的目光屡屡落在某个我以为是人形的物件上，但很快发现自己全看错了——因为只要我把注视凝定在上面，它便分明显出原形，不过是一丛灌木、一棵树，或一块石头。
 
 ===Original===
 Soon a vague sense of discomfort possessed me. With variations of relief, this gradually increased; as if some evil thing were wandering about in my neighborhood, sometimes nearer and sometimes further off, but still approaching. The feeling continued and deepened, until all my pleasure in the shows of various kinds that everywhere betokened the presence of the merry fairies, vanished by degrees, and left me full of anxiety and fear, which I was unable to associate with any definite object whatever. At length the thought crossed my mind with horror: “Can it be possible that the Ash is looking for me? or that, in his nightly wanderings, his path is gradually verging towards mine?” I comforted myself, however, by remembering that he had started quite in another direction; one that would lead him, if he kept it, far apart from me; especially as, for the last two or three hours, I had been diligently journeying eastward. I kept on my way, therefore, striving by direct effort of the will against the encroaching fear; and to this end occupying my mind, as much as I could, with other thoughts. I was so far successful that, although I was conscious, if I yielded for a moment, I should be almost overwhelmed with horror, I was yet able to walk right on for an hour or more. What I feared I could not tell. Indeed, I was left in a state of the vaguest uncertainty as regarded the nature of my enemy, and knew not the mode or object of his attacks; for, somehow or other, none of my questions had succeeded in drawing a definite answer from the dame in the cottage. How then to defend myself I knew not; nor even by what sign I might with certainty recognise the presence of my foe; for as yet this vague though powerful fear was all the indication of danger I had. To add to my distress, the clouds in the west had risen nearly to the top of the skies, and they and the moon were traveling slowly towards each other. Indeed, some of their advanced guard had already met her, and she had begun to wade through a filmy vapor that gradually deepened. At length she was for a moment almost entirely obscured. When she shone out again, with a brilliancy increased by the contrast, I saw plainly on the path before me—from around which at this spot the trees receded, leaving a small space of green sward—the shadow of a large hand, with knotty joints and protuberances here and there. Especially I remarked, even in the midst of my fear, the bulbous points of the fingers. I looked hurriedly all around, but could see nothing from which such a shadow should fall. Now, however, that I had a direction, however undetermined, in which to project my apprehension, the very sense of danger and need of action overcame that stifling which is the worst property of fear. I reflected in a moment, that if this were indeed a shadow, it was useless to look for the object that cast it in any other direction than between the shadow and the moon. I looked, and peered, and intensified my vision, all to no purpose. I could see nothing of that kind, not even an ash-tree in the neighborhood. Still the shadow remained; not steady, but moving to and fro; and once I saw the fingers close, and grind themselves close, like the claws of a wild animal, as if in uncontrollable longing for some anticipated prey. There seemed but one mode left of discovering the substance of this shadow. I went forward boldly, though with an inward shudder which I would not heed, to the spot where the shadow lay, threw myself on the ground, laid my head within the form of the hand, and turned my eyes towards the moon. Good heavens! what did I see? I wonder that ever I arose, and that the very shadow of the hand did not hold me where I lay until fear had frozen my brain. I saw the strangest figure; vague, shadowy, almost transparent, in the central parts, and gradually deepening in substance towards the outside, until it ended in extremities capable of casting such a shadow as fell from the hand through the awful fingers of which I now saw the moon. The hand was uplifted in the attitude of a paw about to strike its prey. But the face, which throbbed with fluctuating and pulsatory visibility—not from changes in the light it reflected, but from changes in its own conditions of reflecting power, the alterations being from within, not from without—it was horrible. I do not know how to describe it. It caused a new sensation. Just as one cannot translate a horrible odor, or a ghastly pain, or a fearful sound, into words, so I cannot describe this new form of awful hideousness. I can only try to describe something that is not it, but seems somewhat parallel to it; or at least is suggested by it. It reminded me of what I had heard of vampires; for the face resembled that of a corpse more than anything else I can think of; especially when I can conceive such a face in motion, but not suggesting any life as the source of the motion. The features were rather handsome than otherwise, except the mouth, which had scarcely a curve in it. The lips were of equal thickness; but the thickness was not at all remarkable, even although they looked slightly swollen. They seemed fixedly open, but were not wide apart. Of course I did not *remark* these lineaments at the time: I was too horrified for that. I noted them afterwards, when the form returned on my inward sight with a vividness too intense to admit of my doubting the accuracy of the reflex. But the most awful of the features were the eyes. These were alive, yet not with life. They seemed lighted up with an infinite greed. A gnawing voracity, which devoured the devourer, seemed to be the indwelling and propelling power of the whole ghastly apparition. I lay for a few moments simply imbruted with terror; when another cloud, obscuring the moon, delivered me from the immediately paralyzing effects of the presence to the vision of the object of horror, while it added the force of imagination to the power of fear within me; inasmuch as, knowing far worse cause for apprehension than before, I remained equally ignorant from what I had to defend myself, or how to take any precautions: he might be upon me in the darkness any moment. I sprang to my feet, and sped I knew not whither, only away from the specter. I thought no longer of the path, and often narrowly escaped dashing myself against a tree, in my headlong flight of fear.
 
 ===Chinese===
-不久，一种说不清的不安攫住了我。它时松时紧，却渐渐增强，仿佛有什么邪恶的东西正在我近旁游荡，忽而近些，忽而远些，但始终在逼近。这感觉持续着，不断加深，直到我对四周种种奇观——它们处处显示欢乐精灵们的存在——的兴致渐渐消尽，只剩满怀忧惧，而这忧惧我又无从同任何确定的对象挂起钩来。末了，一个念头带着惊怖掠过心头：“莫非是那棵梣树在找我？还是他夜间的游荡，路线正渐渐偏向我这边？”不过我随即宽慰自己：记得他动身时走的是全然相反的方向；只要他照那条路走下去，就会离我越来越远；何况这几个时辰以来，我一直勤勉地朝东赶路。于是我继续前行，勉力以意志的直接努力抵挡步步进逼的恐惧；为达此目的，我尽量让心思忙于别的念头。我总算有了几分成功：尽管我清楚，只要一刻松懈，我便会被惊怖整个压垮，但我仍能笔直走了一个多钟头。我怕的究竟是什么，我说不上来。说实话，对于仇敌的性质，我陷于最茫然的无知，不知道他攻击的方式，也不知道他攻击的目的；因为不知怎的，我在小屋里问出的种种话头，始终没能从那位大娘嘴里引出一句确定的回答。那么，如何自卫，我全然不知；甚至凭什么征候才能确切认出仇敌在侧，我也说不上；因为迄今为止，这种模糊而强烈的恐惧，便是我唯一的风险预警。更糟的是，西天的云已经升起，几乎漫到天顶，云与月正缓缓相向而行。果然，云的先头部队已有几缕与她相遇，她开始在一层渐渐加浓的薄雾里跋涉。终于，她一度几乎全然隐没。待她重新照出光来，因对照而愈显皎洁，我清清楚楚看见，在我面前的小径上——在这个地方，树已退开，留出一小片绿茵——投着一个大手的影子，指节瘤结，处处隆起。尤其是指尖圆鼓的顶端，即使在恐惧之中，我也留意到了。我急忙四下环顾，却看不见任何会投下这样一道影子的东西。然而，如今我总算有了一个方向——尽管并不确定——可以安放我的忧惧，危险感与行动的必要本身，便压倒了那种窒闷——窒闷正是恐惧最坏的属性。我顷刻间想明白：倘若这真是一个影子，那么投下它的东西，除了在影子与月亮之间，别处是找不着的。我看，我凝视，我把目力提到最足，全归无用。那样一类东西我什么也看不见，近旁甚至连一棵梣树也没有。影子却仍在；并不凝定，而是晃来晃去；有一次我看见那些手指收拢起来，紧紧地攥绞在一起，像野兽的爪，仿佛对某料想中的猎物怀着按捺不住的渴望。要查明这影子的本体，看来只剩一个法子了。我大着胆子走上前去——心里虽有一阵战栗，我不予理会——走到影子横着的地方，扑身趴在地上，把头搁进那手的轮廓之内，把眼睛转向月亮。天哪！我看见了什么？我竟能够爬起身来，那手的影子竟不曾把我按在原地，直到恐惧冻僵我的脑子，这真是奇事。我看见一个最怪异的形体：中央部分模糊、虚影绰绰、几乎透明，向外则渐渐凝实变浓，直到四肢末梢凝到足以投下那道手的影子——我此刻正透过那可怖的手指，望见月亮。那只手高高扬起，正是兽爪扑击猎物的姿态。至于那张脸——它的可见度起伏搏动，忽明忽昧，并非由于它所反射的光有什么变化，而是由于它自身反射能力的消长，变动发自内里，而非来自外部——那脸真是可怖。我不知道如何形容。它引起一种全然陌生的感受。正如人无法把一股恶臭、一阵惨烈的疼痛或一个可怖的声音译成语言，我也无法描绘这狰狞可憎的新形态。我只能试着描述某种并非它、却仿佛与它略有平行之处的东西，或者至少是它所唤起的东西。它叫我想起听说过的吸血鬼；因为那张脸，在我所能想起的万物之中，最像一具尸首的脸；尤其是当我能够设想这样一张脸在活动，却全然不暗示任何生命是其活动的来源。那五官与其说不俊，不如说相当端正，唯独那张嘴，其中几乎没有一道弧线。上下唇一样厚；但厚度毫不出奇，虽然看上去微微浮肿。它们定定地开着，却张得不宽。当然，这些相貌当时我并未加以*端详*：我吓坏了，顾不上。是后来我才把它们记下的——那时这形体以强烈到不容我怀疑其映像之准确的鲜明，重新浮现在我内视的眼里。但五官中最骇人的，是那双眼睛。它们是活的，却没有生命。它们仿佛被一种无穷的贪婪点亮。一种噬咬般的饕餮之欲——连吞噬者自己也被它吞噬——仿佛正是这整个阴森显形所固有的、驱动它的力量。我趴了几分钟，只是被恐惧窒成了兽类；这时又一朵云遮没了月亮，把我从那直接使人瘫痪的效果——可怖之物正对着我的视觉——里解救出来，却同时在我心中的恐惧之上又加了想象的力量；因为，我明知忧惧的缘由比方才更凶，却依旧全然不知自己须防备的是什么，又该作何防备：黑暗里，他随时可能扑到我身上。我一跃而起，不辨方向地飞奔，只知道要逃离那幽灵。小径我已顾不得了，在恐惧的亡命奔逃中，好几次险些一头撞上树干。
+
+不久，一种说不清的不安攫住了我。它时松时紧，却渐渐增强，仿佛有什么邪恶的东西正在我近旁游荡，忽而近些，忽而远些，但始终在逼近。这感觉持续着，不断加深，直到我对四周种种奇观——它们处处显示欢乐精灵们的存在——的兴致渐渐消尽，只剩满怀忧惧，而这忧惧我又无从同任何确定的对象挂起钩来。末了，一个念头带着惊怖掠过心头：「莫非是那棵梣树在找我？还是他夜间的游荡，路线正渐渐偏向我这边？」不过我随即宽慰自己：记得他动身时走的是全然相反的方向；只要他照那条路走下去，就会离我越来越远；何况这几个时辰以来，我一直勤勉地朝东赶路。于是我继续前行，勉力以意志的直接努力抵挡步步进逼的恐惧；为达此目的，我尽量让心思忙于别的念头。我总算有了几分成功：尽管我清楚，只要一刻松懈，我便会被惊怖整个压垮，但我仍能笔直走了一个多钟头。我怕的究竟是什么，我说不上来。说实话，对于仇敌的性质，我陷于最茫然的无知，不知道他攻击的方式，也不知道他攻击的目的；因为不知怎的，我在小屋里问出的种种话头，始终没能从那位大娘嘴里引出一句确定的回答。那么，如何自卫，我全然不知；甚至凭什么征候才能确切认出仇敌在侧，我也说不上；因为迄今为止，这种模糊而强烈的恐惧，便是我唯一的风险预警。更糟的是，西天的云已经升起，几乎漫到天顶，云与月正缓缓相向而行。果然，云的先头部队已有几缕与她相遇，她开始在一层渐渐加浓的薄雾里跋涉。终于，她一度几乎全然隐没。待她重新照出光来，因对照而愈显皎洁，我清清楚楚看见，在我面前的小径上——在这个地方，树已退开，留出一小片绿茵——投着一个大手的影子，指节瘤结，处处隆起。尤其是指尖圆鼓的顶端，即使在恐惧之中，我也留意到了。我急忙四下环顾，却看不见任何会投下这样一道影子的东西。然而，如今我总算有了一个方向——尽管并不确定——可以安放我的忧惧，危险感与行动的必要本身，便压倒了那种窒闷——窒闷正是恐惧最坏的属性。我顷刻间想明白：倘若这真是一个影子，那么投下它的东西，除了在影子与月亮之间，别处是找不着的。我看，我凝视，我把目力提到最足，全归无用。那样一类东西我什么也看不见，近旁甚至连一棵梣树也没有。影子却仍在；并不凝定，而是晃来晃去；有一次我看见那些手指收拢起来，紧紧地攥绞在一起，像野兽的爪，仿佛对某料想中的猎物怀着按捺不住的渴望。要查明这影子的本体，看来只剩一个法子了。我大着胆子走上前去——心里虽有一阵战栗，我不予理会——走到影子横着的地方，扑身趴在地上，把头搁进那手的轮廓之内，把眼睛转向月亮。天哪！我看见了什么？我竟能够爬起身来，那手的影子竟不曾把我按在原地，直到恐惧冻僵我的脑子，这真是奇事。我看见一个最怪异的形体：中央部分模糊、虚影绰绰、几乎透明，向外则渐渐凝实变浓，直到四肢末梢凝到足以投下那道手的影子——我此刻正透过那可怖的手指，望见月亮。那只手高高扬起，正是兽爪扑击猎物的姿态。至于那张脸——它的可见度起伏搏动，忽明忽昧，并非由于它所反射的光有什么变化，而是由于它自身反射能力的消长，变动发自内里，而非来自外部——那脸真是可怖。我不知道如何形容。它引起一种全然陌生的感受。正如人无法把一股恶臭、一阵惨烈的疼痛或一个可怖的声音译成语言，我也无法描绘这狰狞可憎的新形态。我只能试着描述某种并非它、却仿佛与它略有平行之处的东西，或者至少是它所唤起的东西。它叫我想起听说过的吸血鬼；因为那张脸，在我所能想起的万物之中，最像一具尸首的脸；尤其是当我能够设想这样一张脸在活动，却全然不暗示任何生命是其活动的来源。那五官与其说不俊，不如说相当端正，唯独那张嘴，其中几乎没有一道弧线。上下唇一样厚；但厚度毫不出奇，虽然看上去微微浮肿。它们定定地开着，却张得不宽。当然，这些相貌当时我并未加以端详：我吓坏了，顾不上。是后来我才把它们记下的——那时这形体以强烈到不容我怀疑其映像之准确的鲜明，重新浮现在我内视的眼里。但五官中最骇人的，是那双眼睛。它们是活的，却没有生命。它们仿佛被一种无穷的贪婪点亮。一种噬咬般的饕餮之欲——连吞噬者自己也被它吞噬——仿佛正是这整个阴森显形所固有的、驱动它的力量。我趴了几分钟，只是被恐惧窒成了兽类；这时又一朵云遮没了月亮，把我从那直接使人瘫痪的效果——可怖之物正对着我的视觉——里解救出来，却同时在我心中的恐惧之上又加了想象的力量；因为，我明知忧惧的缘由比方才更凶，却依旧全然不知自己须防备的是什么，又该作何防备：黑暗里，他随时可能扑到我身上。我一跃而起，不辨方向地飞奔，只知道要逃离那幽灵。小径我已顾不得了，在恐惧的亡命奔逃中，好几次险些一头撞上树干。
 
 ===Original===
 Great drops of rain began to patter on the leaves. Thunder began to mutter, then growl in the distance. I ran on. The rain fell heavier. At length the thick leaves could hold it up no longer; and, like a second firmament, they poured their torrents on the earth. I was soon drenched, but that was nothing. I came to a small swollen stream that rushed through the woods. I had a vague hope that if I crossed this stream, I should be in safety from my pursuer; but I soon found that my hope was as false as it was vague. I dashed across the stream, ascended a rising ground, and reached a more open space, where stood only great trees. Through them I directed my way, holding eastward as nearly as I could guess, but not at all certain that I was not moving in an opposite direction. My mind was just reviving a little from its extreme terror, when, suddenly, a flash of lightning, or rather a cataract of successive flashes, behind me, seemed to throw on the ground in front of me, but far more faintly than before, from the extent of the source of the light, the shadow of the same horrible hand. I sprang forward, stung to yet wilder speed; but had not run many steps before my foot slipped, and, vainly attempting to recover myself, I fell at the foot of one of the large trees. Half-stunned, I yet raised myself, and almost involuntarily looked back. All I saw was the hand within three feet of my face. But, at the same moment, I felt two large soft arms thrown round me from behind; and a voice like a woman’s said: “Do not fear the goblin; he dares not hurt you now.” With that, the hand was suddenly withdrawn as from a fire, and disappeared in the darkness and the rain. Overcome with the mingling of terror and joy, I lay for some time almost insensible. The first thing I remember is the sound of a voice above me, full and low, and strangely reminding me of the sound of a gentle wind amidst the leaves of a great tree. It murmured over and over again: “I may love him, I may love him; for he is a man, and I am only a beech-tree.” I found I was seated on the ground, leaning against a human form, and supported still by the arms around me, which I knew to be those of a woman who must be rather above the human size, and largely proportioned. I turned my head, but without moving otherwise, for I feared lest the arms should untwine themselves; and clear, somewhat mournful eyes met mine. At least that is how they impressed me; but I could see very little of color or outline as we sat in the dark and rainy shadow of the tree. The face seemed very lovely, and solemn from its stillness; with the aspect of one who is quite content, but waiting for something. I saw my conjecture from her arms was correct: she was above the human scale throughout, but not greatly.
 
 ===Chinese===
-豆大的雨点开始打在叶子上噼啪作响。雷声开始低语，继而在远处咆哮。我继续奔跑。雨下得更重了。终于，厚密的树叶再也承持不住，宛如又一层天穹，把成阵的洪水倾泻到大地上。我很快就湿透了，但那不算什么。我来到一条因涨水而漫溢的小溪边，溪水正奔腾着穿过树林。我隐隐怀着一线希望：只要渡过这道溪，我便能摆脱追赶我的东西，得享安全；但我很快发现，这希望与它之模糊一样靠不住。我冲过溪水，登上一处高地，来到一片较为开阔的空地，这里只立着几棵大树。我在树间择路而行，凭猜测尽量朝东，却丝毫不敢肯定自己不是在朝相反的方向走。我的心神刚从极度的惊怖中稍稍回转，突然，我背后一道闪电——不如说是接踵而至的一挂闪电的飞瀑——似乎把同一只可怖之手的影子，投在了我前方的地面上，只是因为光源弥漫宽广之故，远比先前淡薄。我向前一纵，被刺得愈发狂奔；但没跑几步，脚下一滑，挣扎着想稳住身子而不得，便摔倒在其中一棵大树的树脚下。我半昏半醒，却仍撑起身子，几乎是不由自主地回头看了一眼。我看见的全部东西，就是那只手——离我的脸不到三尺。但就在同一瞬间，我觉出两条柔软的大手臂从我身后环抱过来；一个似女人的声音说道：“不用怕那妖怪；他如今不敢伤你。”话音落处，那只手猛地缩了回去，像从火里抽回，消失在黑暗与骤雨之中。惊怖与欢喜交并，我浑身瘫软，有好一阵几乎不省人事。我记得的第一件事，是头顶上一个声音，饱满而低沉，奇异地叫我想起大树枝叶间柔风的声息。它一遍又一遍地低语着：“我可以爱他，我可以爱他；因为他是人，而我只是一棵山毛榉。”我发觉自己坐在地上，倚着一个人形的身躯，仍被环抱着我的手臂支撑着——我知道那是一个女人的手臂，她的身量必定略高于常人，体格也十分宽阔。我转过头去，别处却不敢再动，生怕那两条手臂会因此松开；一双明澈而略带忧郁的眼睛迎着我的目光。至少它们给我的印象如此；但我们坐在树的黑影里，雨意沉沉，颜色与轮廓我几乎什么也看不清。那脸容似乎非常可爱，因静谧而显出庄严；带着一种十分满足、却又在等待什么的神情。我由手臂作出的揣想没有错：她通体高于人的尺度，只是高出不多。
+
+豆大的雨点开始打在叶子上噼啪作响。雷声开始低语，继而在远处咆哮。我继续奔跑。雨下得更重了。终于，厚密的树叶再也承持不住，宛如又一层天穹，把成阵的洪水倾泻到大地上。我很快就湿透了，但那不算什么。我来到一条因涨水而漫溢的小溪边，溪水正奔腾着穿过树林。我隐隐怀着一线希望：只要渡过这道溪，我便能摆脱追赶我的东西，得享安全；但我很快发现，这希望与它之模糊一样靠不住。我冲过溪水，登上一处高地，来到一片较为开阔的空地，这里只立着几棵大树。我在树间择路而行，凭猜测尽量朝东，却丝毫不敢肯定自己不是在朝相反的方向走。我的心神刚从极度的惊怖中稍稍回转，突然，我背后一道闪电——不如说是接踵而至的一挂闪电的飞瀑——似乎把同一只可怖之手的影子，投在了我前方的地面上，只是因为光源弥漫宽广之故，远比先前淡薄。我向前一纵，被刺得愈发狂奔；但没跑几步，脚下一滑，挣扎着想稳住身子而不得，便摔倒在其中一棵大树的树脚下。我半昏半醒，却仍撑起身子，几乎是不由自主地回头看了一眼。我看见的全部东西，就是那只手——离我的脸不到三尺。但就在同一瞬间，我觉出两条柔软的大手臂从我身后环抱过来；一个似女人的声音说道：「不用怕那妖怪；他如今不敢伤你。」话音落处，那只手猛地缩了回去，像从火里抽回，消失在黑暗与骤雨之中。惊怖与欢喜交并，我浑身瘫软，有好一阵几乎不省人事。我记得的第一件事，是头顶上一个声音，饱满而低沉，奇异地叫我想起大树枝叶间柔风的声息。它一遍又一遍地低语着：「我可以爱他，我可以爱他；因为他是人，而我只是一棵山毛榉。」我发觉自己坐在地上，倚着一个人形的身躯，仍被环抱着我的手臂支撑着——我知道那是一个女人的手臂，她的身量必定略高于常人，体格也十分宽阔。我转过头去，别处却不敢再动，生怕那两条手臂会因此松开；一双明澈而略带忧郁的眼睛迎着我的目光。至少它们给我的印象如此；但我们坐在树的黑影里，雨意沉沉，颜色与轮廓我几乎什么也看不清。那脸容似乎非常可爱，因静谧而显出庄严；带着一种十分满足、却又在等待什么的神情。我由手臂作出的揣想没有错：她通体高于人的尺度，只是高出不多。
 
 ===Original===
 “Why do you call yourself a beech-tree?” I said.
@@ -790,17 +825,18 @@ Great drops of rain began to patter on the leaves. Thunder began to mutter, then
 “I am very glad you think so. I fancy I feel like a woman sometimes. I do so tonight—and always when the rain drips from my hair. For there is an old prophecy in our woods that one day we shall all be men and women like you. Do you know anything about it in your region? Shall I be very happy when I am a woman? I fear not; for it is always in nights like these that I feel like one. But I long to be a woman for all that.”
 
 ===Chinese===
-“你为什么说自己是山毛榉？”我说。
 
-“因为我就是啊，”她答道，还是那低沉、悦耳、如絮语般的声音。
+「你为什么说自己是山毛榉？」我说。
 
-“你是一位女子，”我回道。
+「因为我就是啊，」她答道，还是那低沉、悦耳、如絮语般的声音。
 
-“你这样想吗？那么我很像女子了？”
+「你是一位女子，」我回道。
 
-“你是一位非常美的女子。难道你竟会不知道？”
+「你这样想吗？那么我很像女子了？」
 
-“你这样想我很高兴。我想，有时我倒真觉得自己像女子。今夜就是这样——每逢雨水从我发间滴落，我总是这样。因为我们林中有一个古老的预言：有一天，我们都会变成像你一样的男人和女人。在你们的国土上，可曾听说过这事？等我成了女子，我会很幸福吗？我怕未必；因为我总在这样的夜里才觉得自己像女子。尽管如此，我仍然渴望做女子。”
+「你是一位非常美的女子。难道你竟会不知道？」
+
+「你这样想我很高兴。我想，有时我倒真觉得自己像女子。今夜就是这样——每逢雨水从我发间滴落，我总是这样。因为我们林中有一个古老的预言：有一天，我们都会变成像你一样的男人和女人。在你们的国土上，可曾听说过这事？等我成了女子，我会很幸福吗？我怕未必；因为我总在这样的夜里才觉得自己像女子。尽管如此，我仍然渴望做女子。」
 
 ===Original===
 I had let her talk on, for her voice was like a solution of all musical sounds. I now told her that I could hardly say whether women were happy or not. I knew one who had not been happy; and for my part, I had often longed for Fairy Land, as she now longed for the world of men. But then neither of us had lived long, and perhaps people grew happier as they grew older. Only I doubted it. I could not help sighing. She felt the sigh, for her arms were still round me. She asked me how old I was.
@@ -810,11 +846,12 @@ I had let her talk on, for her voice was like a solution of all musical sounds. 
 “Why, you baby!” said she, and kissed me with the sweetest kiss of winds and odors. There was a cool faithfulness in the kiss that revived my heart wonderfully. I felt that I feared the dreadful Ash no more.
 
 ===Chinese===
+
 我一直听她说下去，因为她那声音仿佛把一切乐音都消融在其中。这时我告诉她，女子究竟幸福与否，我很难说。我认识一位，她并不幸福；至于我自己，我倒常常向往仙境，正如她此刻向往人的世界。不过我们俩的年岁都还不长，也许人越老越幸福些。只是我对此疑心。我不由得叹了口气。她觉出了这声叹息，因为她的手臂还环着我。她问我多大年纪。
 
-“二十一岁，”我说。
+「二十一岁，」我说。
 
-“哎呀，你这个小娃娃！”她说着，用一个风与芬芳汇成的最甜的吻吻了我。那吻里有清凉的忠实，奇异地复苏了我的心。我发觉自己不再怕那可怖的梣树了。
+「哎呀，你这个小娃娃！」她说着，用一个风与芬芳汇成的最甜的吻吻了我。那吻里有清凉的忠实，奇异地复苏了我的心。我发觉自己不再怕那可怖的梣树了。
 
 ===Original===
 “What did the horrible Ash want with me?” I said.
@@ -826,13 +863,14 @@ I had let her talk on, for her voice was like a solution of all musical sounds. 
 “Oh, no. They are all disagreeable selfish creatures—(what horrid men they will make, if it be true!)—but this one has a hole in his heart that nobody knows of but one or two; and he is always trying to fill it up, but he cannot. That must be what he wanted you for. I wonder if he will ever be a man. If he is, I hope they will kill him.”
 
 ===Chinese===
-“那可怕的梣树想把我怎么样？”我说。
 
-“我说不太准，不过我想，他想把你埋在他树脚下。但他碰不着你，我的孩子。”
+「那可怕的梣树想把我怎么样？」我说。
 
-“梣树都像他这样可怕吗？”
+「我说不太准，不过我想，他想把你埋在他树脚下。但他碰不着你，我的孩子。」
 
-“哦，不。他们全都是讨人嫌的自私家伙——（倘若预言是真，他们会变成多么可怕的男人啊！）——只是这一个心上有窟窿，除了一两个之外谁也不知；他总想把那洞填满，却填不满。他要你，必定就是为了这个。我不知道他究竟会不会变成男人。倘若他变了，但愿他们把他杀了。”
+「梣树都像他这样可怕吗？」
+
+「哦，不。他们全都是讨人嫌的自私家伙——（倘若预言是真，他们会变成多么可怕的男人啊！）——只是这一个心上有窟窿，除了一两个之外谁也不知；他总想把那洞填满，却填不满。他要你，必定就是为了这个。我不知道他究竟会不会变成男人。倘若他变了，但愿他们把他杀了。」
 
 ===Original===
 “How kind of you to save me from him!”
@@ -844,13 +882,14 @@ I had let her talk on, for her voice was like a solution of all musical sounds. 
 “I cannot tell you more. But now I must tie some of my hair about you, and then the Ash will not touch you. Here, cut some off. You men have strange cutting things about you.”
 
 ===Chinese===
-“多亏你救我脱离他！”
 
-“我会当心，不让他再挨近你。可是林子里还有一些生灵，比我更像人的，唉！我可护不了你不受他们的害。只是你若看见他们中有谁生得特别美，千万绕着走。”
+「多亏你救我脱离他！」
 
-“那又怎样呢？”
+「我会当心，不让他再挨近你。可是林子里还有一些生灵，比我更像人的，唉！我可护不了你不受他们的害。只是你若看见他们中有谁生得特别美，千万绕着走。」
 
-“我不能对你多说了。不过现在我得把我的头发系几缕在你身上，那样梣树就碰不着你了。来，剪一些下来。你们男人身上总带着奇怪的切割家伙。”
+「那又怎样呢？」
+
+「我不能对你多说了。不过现在我得把我的头发系几缕在你身上，那样梣树就碰不着你了。来，剪一些下来。你们男人身上总带着奇怪的切割家伙。」
 
 ===Original===
 She shook her long hair loose over me, never moving her arms.
@@ -862,11 +901,12 @@ She shook her long hair loose over me, never moving her arms.
 As gently as I could, I cut with a knife a long tress of flowing, dark hair, she hanging her beautiful head over me. When I had finished, she shuddered and breathed deep, as one does when an acute pain, steadfastly endured without sign of suffering, is at length relaxed. She then took the hair and tied it round me, singing a strange, sweet song, which I could not understand, but which left in me a feeling like this—
 
 ===Chinese===
+
 她把长发放开，披垂在我身上，手臂却始终没有移动。
 
-“我不忍剪你美丽的头发。那是罪过。”
+「我不忍剪你美丽的头发。那是罪过。」
 
-“不剪我的头发！等这片荒林里再用得着它的时候，它早就长得够长了。也许它永远不会再有什么用处了——除非等到我成了女子。”说着她叹了口气。
+「不剪我的头发！等这片荒林里再用得着它的时候，它早就长得够长了。也许它永远不会再有什么用处了——除非等到我成了女子。」说着她叹了口气。
 
 我尽可能轻柔地用刀割下她一长绺飘垂的深色头发，她把美丽的头俯在我上方。剪完时，她战栗了一下，深深地吸了一口气，就像一个人把一阵剧痛默默忍住、不露半分苦楚，直到松解的那一刻那样。随后她拿起头发，把我系起来，一面唱着一支奇怪而甜美的歌，歌我听不懂，只在我心里留下这样一片感觉——
 
@@ -892,7 +932,8 @@ As gently as I could, I cut with a knife a long tress of flowing, dark hair, she
 I cannot put more of it into words. She closed her arms about me again, and went on singing. The rain in the leaves, and a light wind that had arisen, kept her song company. I was wrapt in a trance of still delight. It told me the secret of the woods, and the flowers, and the birds. At one time I felt as if I was wandering in childhood through sunny spring forests, over carpets of primroses, anemones, and little white starry things—I had almost said, creatures, and finding new wonderful flowers at every turn. At another, I lay half dreaming in the hot summer noon, with a book of old tales beside me, beneath a great beech; or, in autumn, grew sad because I trod on the leaves that had sheltered me, and received their last blessing in the sweet odors of decay; or, in a winter evening, frozen still, looked up, as I went home to a warm fireside, through the netted boughs and twigs to the cold, snowy moon, with her opal zone around her. At last I had fallen asleep; for I know nothing more that passed, till I found myself lying under a superb beech-tree, in the clear light of the morning, just before sunrise. Around me was a girdle of fresh beech-leaves. Alas! I brought nothing with me out of Fairy Land, but memories—memories. The great boughs of the beech hung drooping around me. At my head rose its smooth stem, with its great sweeps of curving surface that swelled like undeveloped limbs. The leaves and branches above kept on the song which had sung me asleep; only now, to my mind, it sounded like a farewell and a speedwell. I sat a long time, unwilling to go; but my unfinished story urged me on. I must act and wander. With the sun well risen, I rose, and put my arms as far as they would reach around the beech-tree, and kissed it, and said goodbye. A trembling went through the leaves; a few of the last drops of the night’s rain fell from off them at my feet; and as I walked slowly away, I seemed to hear in a whisper once more the words: “I may love him, I may love him; for he is a man, and I am only a beech-tree.”
 
 ===Chinese===
-歌中的意思，我无法再多诉诸言语。她重又收拢手臂环抱着我，继续唱着。叶上的雨声，与一阵起后的微风，为她歌声作伴。我裹在一片静谧的出神喜悦里。歌声向我吐露了树林的秘密、花的秘密、鸟的秘密。一时我仿佛又回到童年，在春日阳光的森林里漫游，踏过报春花、银莲花与细小的白色星形花朵铺成的地毯——我几乎要说，是小生灵——每转一个弯，都遇见新的奇妙花卉。一时我又在盛夏的晌午半睡半醒地躺着，身旁放着一本讲古老故事的书，就在一棵大山毛榉之下；或在秋天，我心里发愁，因为踩着了那些曾荫庇过我的叶子，而在腐朽的甜香里领受它们最后的祝福；或在冬日的黄昏，僵立着，一面朝温暖的炉火之家走去，一面透过织网般的枝桠仰望寒冷而雪白的月亮，以及她周身那一环蛋白石色的月晕。终于我睡着了；此后的事我一概不知，直到发觉自己躺在一棵壮丽的山毛榉树下，清晨澄澈的光里，正是日出之前。我周身围着一圈新鲜的榉叶。唉！我从仙境带出来的，唯有记忆——记忆而已。山毛榉的大枝低低地垂在我周围。我的头边矗着它光滑的树干，那大幅弯转的表面隆起之处，宛如尚未长成的肢体。头顶的叶与枝继续唱着那支哄我入睡的歌；只是此刻在我心中，它听来像一声道别，又像一声祈祝平安的祝福。我坐了很久，不愿离开；但我那未完成的故事催促着我。我必须行动，必须漫游。待太阳好好升起，我便起身，把两臂尽量张开环住那棵山毛榉，吻了它，道了别。一阵颤栗传过枝叶；夜里残存的最后几点雨滴，从叶上落在我的脚边；当我缓缓走开时，我仿佛又听见一声低语，重复着那句话：“我可以爱他，我可以爱他；因为他是人，而我只是一棵山毛榉。”
+
+歌中的意思，我无法再多诉诸言语。她重又收拢手臂环抱着我，继续唱着。叶上的雨声，与一阵起后的微风，为她歌声作伴。我裹在一片静谧的出神喜悦里。歌声向我吐露了树林的秘密、花的秘密、鸟的秘密。一时我仿佛又回到童年，在春日阳光的森林里漫游，踏过报春花、银莲花与细小的白色星形花朵铺成的地毯——我几乎要说，是小生灵——每转一个弯，都遇见新的奇妙花卉。一时我又在盛夏的晌午半睡半醒地躺着，身旁放着一本讲古老故事的书，就在一棵大山毛榉之下；或在秋天，我心里发愁，因为踩着了那些曾荫庇过我的叶子，而在腐朽的甜香里领受它们最后的祝福；或在冬日的黄昏，僵立着，一面朝温暖的炉火之家走去，一面透过织网般的枝桠仰望寒冷而雪白的月亮，以及她周身那一环蛋白石色的月晕。终于我睡着了；此后的事我一概不知，直到发觉自己躺在一棵壮丽的山毛榉树下，清晨澄澈的光里，正是日出之前。我周身围着一圈新鲜的榉叶。唉！我从仙境带出来的，唯有记忆——记忆而已。山毛榉的大枝低低地垂在我周围。我的头边矗着它光滑的树干，那大幅弯转的表面隆起之处，宛如尚未长成的肢体。头顶的叶与枝继续唱着那支哄我入睡的歌；只是此刻在我心中，它听来像一声道别，又像一声祈祝平安的祝福。我坐了很久，不愿离开；但我那未完成的故事催促着我。我必须行动，必须漫游。待太阳好好升起，我便起身，把两臂尽量张开环住那棵山毛榉，吻了它，道了别。一阵颤栗传过枝叶；夜里残存的最后几点雨滴，从叶上落在我的脚边；当我缓缓走开时，我仿佛又听见一声低语，重复着那句话：「我可以爱他，我可以爱他；因为他是人，而我只是一棵山毛榉。」
 
 ## V / 第五章
 
@@ -934,7 +975,8 @@ I cannot put more of it into words. She closed her arms about me again, and went
 I walked on, in the fresh morning air, as if newborn. The only thing that damped my pleasure, was a cloud of something between sorrow and delight, that crossed my mind with the frequently returning thought of my last night’s hostess. “But then,” thought I, “if she is sorry, I could not help it; and she has all the pleasures she ever had. Such a day as this, is surely a joy to her, as much at least as to me. And her life will perhaps be the richer, for holding now within it the memory of what came, but could not stay. And if ever she is a woman, who knows but we may meet somewhere? there is plenty of room for meeting in the universe.” Comforting myself thus, yet with a vague compunction, as if I ought not to have left her, I went on. There was little to distinguish the woods today from those of my own land; except that all the wild things, rabbits, birds, squirrels, mice, and the numberless other inhabitants, were very tame; that is, they did not run away from me, but gazed at me as I passed, frequently coming nearer, as if to examine me more closely. Whether this came from utter ignorance, or from familiarity with the human appearance of beings who never hurt them, I could not tell. As I stood once, looking up to the splendid flower of a parasite, which hung from the branch of a tree over my head, a large white rabbit cantered slowly up, put one of its little feet on one of mine, and looked up at me with its red eyes, just as I had been looking up at the flower above me. I stooped and stroked it; but when I attempted to lift it, it banged the ground with its hind feet, and scampered off at a great rate, turning, however, to look at me several times before I lost sight of it. Now and then, too, a dim human figure would appear and disappear, at some distance, amongst the trees, moving like a sleepwalker. But no one ever came near me.
 
 ===Chinese===
-我走在清新的晨气里，恍如新生。唯一败坏我兴致的事，是一团介于哀愁与欢喜之间的云影，随着昨夜那位女主人的念头频频回返，不断掠过我的心头。“可是话说回来，”我心想，“倘若她伤心，我也无可奈何；况且她依然享有她素来的一切欢愉。这样的日子，对她必定也是喜悦，至少不亚于我。她的一生或许还将因此更丰盈，因为从今往后，其中便存着一段记忆——记着那来过、却不能停留的东西。倘若有一天她真成了女子，谁知我们会不会在什么地方重逢呢？宇宙茫茫，尽有相逢的余地。”我如此宽慰着自己，却仍隐隐怀着愧疚，仿佛我本不该离开她；我继续前行。今天的树林与我故土的树林几乎没有分别；只是所有的野生之物——兔子、鸟儿、松鼠、老鼠，以及数不清的其他居民——都十分驯顺；也就是说，它们并不逃开我，而是在我经过时凝望着我，还常常凑得更近些，仿佛要把我看得更仔细。这究竟出于全然的蒙昧，还是因为它们熟稔了那些从不伤害它们的生灵的人形，我说不上来。有一回，我站着仰望头顶树枝上垂挂着的一株寄生藤的绚烂花朵，一只大白兔缓缓小跑而来，把它的一只小脚搭在我的一只脚上，抬起红眼睛望着我，恰如我仰望头顶那朵花。我俯身抚摸它；可当我想把它抱起来时，它便用后脚把地面蹬得砰砰作响，飞快逃走了，不过在消失于我的视线之前，还几次回头望我。不时有模糊的人影在远处的树木间忽隐忽现，行走如梦游者。但从来没有人走近过我。
+
+我走在清新的晨气里，恍如新生。唯一败坏我兴致的事，是一团介于哀愁与欢喜之间的云影，随着昨夜那位女主人的念头频频回返，不断掠过我的心头。「可是话说回来，」我心想，「倘若她伤心，我也无可奈何；况且她依然享有她素来的一切欢愉。这样的日子，对她必定也是喜悦，至少不亚于我。她的一生或许还将因此更丰盈，因为从今往后，其中便存着一段记忆——记着那来过、却不能停留的东西。倘若有一天她真成了女子，谁知我们会不会在什么地方重逢呢？宇宙茫茫，尽有相逢的余地。」我如此宽慰着自己，却仍隐隐怀着愧疚，仿佛我本不该离开她；我继续前行。今天的树林与我故土的树林几乎没有分别；只是所有的野生之物——兔子、鸟儿、松鼠、老鼠，以及数不清的其他居民——都十分驯顺；也就是说，它们并不逃开我，而是在我经过时凝望着我，还常常凑得更近些，仿佛要把我看得更仔细。这究竟出于全然的蒙昧，还是因为它们熟稔了那些从不伤害它们的生灵的人形，我说不上来。有一回，我站着仰望头顶树枝上垂挂着的一株寄生藤的绚烂花朵，一只大白兔缓缓小跑而来，把它的一只小脚搭在我的一只脚上，抬起红眼睛望着我，恰如我仰望头顶那朵花。我俯身抚摸它；可当我想把它抱起来时，它便用后脚把地面蹬得砰砰作响，飞快逃走了，不过在消失于我的视线之前，还几次回头望我。不时有模糊的人影在远处的树木间忽隐忽现，行走如梦游者。但从来没有人走近过我。
 
 ===Original===
 This day I found plenty of food in the forest—strange nuts and fruits I had never seen before. I hesitated to eat them; but argued that, if I could live on the air of Fairy Land, I could live on its food also. I found my reasoning correct, and the result was better than I had hoped; for it not only satisfied my hunger, but operated in such a way upon my senses that I was brought into far more complete relationship with the things around me. The human forms appeared much more dense and defined; more tangibly visible, if I may say so. I seemed to know better which direction to choose when any doubt arose. I began to feel in some degree what the birds meant in their songs, though I could not express it in words, any more than you can some landscapes. At times, to my surprise, I found myself listening attentively, and as if it were no unusual thing with me, to a conversation between two squirrels or monkeys. The subjects were not very interesting, except as associated with the individual life and necessities of the little creatures: where the best nuts were to be found in the neighborhood, and who could crack them best, or who had most laid up for the winter, and suchlike; only they never said where the store was. There was no great difference in kind between their talk and our ordinary human conversation. Some of the creatures I never heard speak at all, and believe they never do so, except under the impulse of some great excitement. The mice talked; but the hedgehogs seemed very phlegmatic; and though I met a couple of moles above ground several times, they never said a word to each other in my hearing. There were no wild beasts in the forest; at least, I did not see one larger than a wild cat. There were plenty of snakes, however, and I do not think they were all harmless; but none ever bit me.
@@ -952,13 +994,15 @@ Soon after midday I arrived at a bare rocky hill, of no great size, but very ste
 “A lovely story,” I said to myself. “This cave, now, with the bushes cut away from the entrance to let the light in, might be such a place as he would choose, withdrawn from the notice of men, to set up his block of marble, and mould into a visible body the thought already clothed with form in the unseen hall of the sculptor’s brain. And, indeed, if I mistake not,” I said, starting up, as a sudden ray of light arrived at that moment through a crevice in the roof, and lighted up a small portion of the rock, bare of vegetation, “this very rock is marble, white enough and delicate enough for any statue, even if destined to become an ideal woman in the arms of the sculptor.”
 
 ===Chinese===
-“一个可爱的故事，”我自言自语。“瞧这洞穴，倘若把入口处的灌木斩除，放进光来，倒真像他会选中的地方：避开世人的耳目，在此安放他的一方大理石，把那已在雕刻家无形的殿堂中披上形体的思想，塑成可见的肉身。而且，倘若我没有弄错，”我说着便一跃而起——恰在此时，一缕天光透过洞顶的裂隙射入，照亮了一小片寸草不生的岩石——“这岩石正是大理石，其洁白与细腻，足配任何雕像，纵然它注定要在雕刻家的怀抱中化作一个理想的女子。”
+
+「一个可爱的故事，」我自言自语。「瞧这洞穴，倘若把入口处的灌木斩除，放进光来，倒真像他会选中的地方：避开世人的耳目，在此安放他的一方大理石，把那已在雕刻家无形的殿堂中披上形体的思想，塑成可见的肉身。而且，倘若我没有弄错，」我说着便一跃而起——恰在此时，一缕天光透过洞顶的裂隙射入，照亮了一小片寸草不生的岩石——「这岩石正是大理石，其洁白与细腻，足配任何雕像，纵然它注定要在雕刻家的怀抱中化作一个理想的女子。」
 
 ===Original===
 I took my knife and removed the moss from a part of the block on which I had been lying; when, to my surprise, I found it more like alabaster than ordinary marble, and soft to the edge of the knife. In fact, it was alabaster. By an inexplicable, though by no means unusual kind of impulse, I went on removing the moss from the surface of the stone; and soon saw that it was polished, or at least smooth, throughout. I continued my labor; and after clearing a space of about a couple of square feet, I observed what caused me to prosecute the work with more interest and care than before. For the ray of sunlight had now reached the spot I had cleared, and under its luster the alabaster revealed its usual slight transparency when polished, except where my knife had scratched the surface; and I observed that the transparency seemed to have a definite limit, and to end upon an opaque body like the more solid, white marble. I was careful to scratch no more. And first, a vague anticipation gave way to a startling sense of possibility; then, as I proceeded, one revelation after another produced the entrancing conviction, that under the crust of alabaster lay a dimly visible form in marble, but whether of man or woman I could not yet tell. I worked on as rapidly as the necessary care would permit; and when I had uncovered the whole mass, and, rising from my knees, had retreated a little way, so that the effect of the whole might fall on me, I saw before me with sufficient plainness—though at the same time with considerable indistinctness, arising from the limited amount of light the place admitted, as well as from the nature of the object itself—a block of pure alabaster enclosing the form, apparently in marble, of a reposing woman. She lay on one side, with her hand under her cheek, and her face towards me; but her hair had fallen partly over her face, so that I could not see the expression of the whole. What I did see appeared to me perfectly lovely; more near the face that had been born with me in my soul, than anything I had seen before in nature or art. The actual outlines of the rest of the form were so indistinct, that the more than semi-opacity of the alabaster seemed insufficient to account for the fact; and I conjectured that a light robe added its obscurity. Numberless histories passed through my mind of change of substance from enchantment and other causes, and of imprisonments such as this before me. I thought of the Prince of the Enchanted City, half marble and half a living man; of Ariel; of Niobe; of the Sleeping Beauty in the Wood; of the bleeding trees; and many other histories. Even my adventure of the preceding evening with the lady of the beech-tree contributed to arouse the wild hope, that by some means life might be given to this form also, and that, breaking from her alabaster tomb, she might glorify my eyes with her presence. “For,” I argued, “who can tell but this cave may be the home of Marble, and this, essential Marble—that spirit of marble which, present throughout, makes it capable of being moulded into any form? Then if she should awake! But how to awake her? A kiss awoke the Sleeping Beauty: a kiss cannot reach her through the incrusting alabaster.” I kneeled, however, and kissed the pale coffin; but she slept on. I bethought me of Orpheus, and the following stones; that trees should follow his music seemed nothing surprising now. Might not a song awake this form, that the glory of motion might for a time displace the loveliness of rest? Sweet sounds can go where kisses may not enter. I sat and thought.
 
 ===Chinese===
-我取出小刀，从方才躺卧的那块石体上铲去一片苔藓；不料我发现它不像寻常的大理石，倒更像雪花石膏，刀刃触之竟觉绵软。事实上，它正是雪花石膏。出于一种虽不寻常、却也屡见不鲜的冲动，我继续铲去石面的苔藓；不久便看出整块石头通体磨光，至少是光滑的。我继续劳作；清出约莫两平方英尺的一片之后，我发现了令我以更大的兴致与细心继续下去的东西。因为那缕阳光此刻已照到我清出的地方，在它的光泽之下，雪花石膏显出磨光后惯有的微微透明，唯独被我的刀尖划伤之处除外；我又看出，那透明仿佛有一个确切的界限，止于一个不透明的物体之上，如同更坚实洁白的大理石。我小心不再下刀划刻。起初，一种隐约的预感让位于一种令人心惊的可能之感；继而，随着我步步推进，一个启示接着一个启示，产出了令人心醉的确信：雪花石膏的壳层之下，卧着一个隐约可见的大理石形体，只是属男属女，尚难断言。我尽必要的谨慎所容许的速度工作着；待我剥露了整个形体，从膝上起身，退开几步，好让整体的效果落于我眼中时，我看见面前——虽然由于此地所得的光线有限，加之对象本身的性质，同时仍有相当的模糊——一整块纯净的雪花石膏，其中包着一个显然是大理石的、卧憩的女子形体。她侧身而卧，一手垫在颊下，脸朝着我；但她的头发有一部分垂覆在脸上，以致我看不全她整体的神情。我所见到的部分，在我看来可爱已极；比我此前在自然或艺术中所见的任何事物，都更接近那个与我一同降生在我灵魂里的面容。形体其余部分的实在轮廓那样模糊，雪花石膏那超出半透明的浑浊似乎已不足以解释；我猜想是一袭轻软的长袍又添了一层晦暗。无数的故事涌过我的心头——魔法或其他缘由造成的质体变换，以及如我眼前这样的禁锢。我想起那着魔之城的王子，半身是大理石，半身是活人；想起爱丽儿（Ariel）；想起倪俄柏（Niobe）；想起林中睡美人；想起流血的树木；还有许多别的故事。甚至前夜与山毛榉女神的那段奇遇，也助长了我狂野的希望：或许有什么法子，能把生命也赋予这个形体，让她挣脱雪花石膏的坟墓，以她的光临荣耀我的双眼。“因为，”我推想道，“谁能说这洞穴就不是大理石的家园，而这就不是本元的大理石——那遍贯于大理石之中、使它得以被塑成任何形体的精气？那么，倘若她醒来！可怎么唤醒她呢？一个吻唤醒了睡美人；一个吻却隔着包壳的雪花石膏，到达不了她。”然而我还是跪下去，吻了吻这苍白的棺椁；她依然沉睡。我想起俄耳甫斯（Orpheus），想起追随他的群石；此刻连树木追随他的乐声，也不足为奇了。难道一首歌不能唤醒这个形体，让运动的荣光暂时替换静憩的可爱？甜美的声音，能到吻所不能入的地方。我坐下沉思。
+
+我取出小刀，从方才躺卧的那块石体上铲去一片苔藓；不料我发现它不像寻常的大理石，倒更像雪花石膏，刀刃触之竟觉绵软。事实上，它正是雪花石膏。出于一种虽不寻常、却也屡见不鲜的冲动，我继续铲去石面的苔藓；不久便看出整块石头通体磨光，至少是光滑的。我继续劳作；清出约莫两平方英尺的一片之后，我发现了令我以更大的兴致与细心继续下去的东西。因为那缕阳光此刻已照到我清出的地方，在它的光泽之下，雪花石膏显出磨光后惯有的微微透明，唯独被我的刀尖划伤之处除外；我又看出，那透明仿佛有一个确切的界限，止于一个不透明的物体之上，如同更坚实洁白的大理石。我小心不再下刀划刻。起初，一种隐约的预感让位于一种令人心惊的可能之感；继而，随着我步步推进，一个启示接着一个启示，产出了令人心醉的确信：雪花石膏的壳层之下，卧着一个隐约可见的大理石形体，只是属男属女，尚难断言。我尽必要的谨慎所容许的速度工作着；待我剥露了整个形体，从膝上起身，退开几步，好让整体的效果落于我眼中时，我看见面前——虽然由于此地所得的光线有限，加之对象本身的性质，同时仍有相当的模糊——一整块纯净的雪花石膏，其中包着一个显然是大理石的、卧憩的女子形体。她侧身而卧，一手垫在颊下，脸朝着我；但她的头发有一部分垂覆在脸上，以致我看不全她整体的神情。我所见到的部分，在我看来可爱已极；比我此前在自然或艺术中所见的任何事物，都更接近那个与我一同降生在我灵魂里的面容。形体其余部分的实在轮廓那样模糊，雪花石膏那超出半透明的浑浊似乎已不足以解释；我猜想是一袭轻软的长袍又添了一层晦暗。无数的故事涌过我的心头——魔法或其他缘由造成的质体变换，以及如我眼前这样的禁锢。我想起那着魔之城的王子，半身是大理石，半身是活人；想起爱丽儿（Ariel）；想起倪俄柏（Niobe）；想起林中睡美人；想起流血的树木；还有许多别的故事。甚至前夜与山毛榉女神的那段奇遇，也助长了我狂野的希望：或许有什么法子，能把生命也赋予这个形体，让她挣脱雪花石膏的坟墓，以她的光临荣耀我的双眼。「因为，」我推想道，「谁能说这洞穴就不是大理石的家园，而这就不是本元的大理石——那遍贯于大理石之中、使它得以被塑成任何形体的精气？那么，倘若她醒来！可怎么唤醒她呢？一个吻唤醒了睡美人；一个吻却隔着包壳的雪花石膏，到达不了她。」然而我还是跪下去，吻了吻这苍白的棺椁；她依然沉睡。我想起俄耳甫斯（Orpheus），想起追随他的群石；此刻连树木追随他的乐声，也不足为奇了。难道一首歌不能唤醒这个形体，让运动的荣光暂时替换静憩的可爱？甜美的声音，能到吻所不能入的地方。我坐下沉思。
 
 ===Original===
 Now, although always delighting in music, I had never been gifted with the power of song, until I entered the fairy forest. I had a voice, and I had a true sense of sound; but when I tried to sing, the one would not content the other, and so I remained silent. This morning, however, I had found myself, ere I was aware, rejoicing in a song; but whether it was before or after I had eaten of the fruits of the forest, I could not satisfy myself. I concluded it was after, however; and that the increased impulse to sing I now felt, was in part owing to having drunk of the little well, which shone like a brilliant eye in a corner of the cave. I sat down on the ground by the “antenatal tomb,” leaned upon it with my face towards the head of the figure within, and sang—the words and tones coming together, and inseparably connected, as if word and tone formed one thing; or, as if each word could be uttered only in that tone, and was incapable of distinction from it, except in idea, by an acute analysis. I sang something like this: but the words are only a dull representation of a state whose very elevation precluded the possibility of remembrance; and in which I presume the words really employed were as far above these, as that state transcended this wherein I recall it:
@@ -1009,7 +1053,8 @@ Now, although always delighting in music, I had never been gifted with the power
  I have found thee: wake for me.
 
 ===Chinese===
-我素来喜爱音乐，却从未蒙受歌唱的禀赋，直到我踏进这仙境的森林。我有嗓音，也有纯正的音感；可当我试图歌唱，这一个总不能满足那一个，于是我只好沉默。然而今天早晨，我不知不觉发现自己正沉醉于一首歌中；只是那是在吃了林中果实之前还是之后，我却无法断定。不过我认定是在那之后；而此刻这愈加强烈的歌唱冲动，一部分也该归因于喝了那口小井的水——它在洞穴一隅像一只明亮的眼睛般闪耀。我在那「未生之墓」旁的地上坐下，倚着它，脸朝着里面那个形体的头部的方向，唱了起来——字与调一同涌出，不可分离地联结着，仿佛字与调本是一物；又仿佛每个字只能在那音调里吐出，除了凭精微的分析在观念上把二者分开，便再无从将字与调分别开来。我唱的大致如下：但这些字句只是那一状态的黯淡摹本——那状态的高华本身便排除了记忆的可能；我料想，我在其中真正吐出的言辞，远在这些之上，正如那状态超胜于我如今追忆它的境地：
+
+我素来喜爱音乐，却从未被赋予歌唱的禀赋，直到我踏进这仙境的森林。我有嗓音，也有纯正的音感；可当我试图歌唱，这一个总不能满足那一个，于是我只好沉默。然而今天早晨，我不知不觉发现自己正沉醉于一首歌中；只是那是在吃了林中果实之前还是之后，我却无法断定。不过我认定是在那之后；而此刻这愈加强烈的歌唱冲动，一部分也该归因于喝了那口小井的水——它在洞穴一隅像一只明亮的眼睛般闪耀。我在那「未生之墓」旁的地上坐下，倚着它，脸朝着里面那个形体的头部的方向，唱了起来——字与调一同涌出，不可分离地联结着，仿佛字与调本是一物；又仿佛每个字只能在那音调里吐出，除了凭精微的分析在观念上把二者分开，便再无从将字与调分别开来。我唱的大致如下：但这些字句只是那一状态的黯淡摹本——那状态的高华本身便排除了记忆的可能；我料想，我在其中真正吐出的言辞，远在这些之上，正如那状态超胜于我如今追忆它的境地：
 
 > 大理石的女子啊，枉自沉睡
  
@@ -1500,7 +1545,8 @@ I did as she desired, and found myself in a little cave, not very unlike the mar
 She began, and told me a strange tale, which, likewise, I cannot recollect; but which, at every turn and every pause, somehow or other fixed my eyes and thoughts upon her extreme beauty; seeming always to culminate in something that had a relation, revealed or hidden, but always operative, with her own loveliness. I lay entranced. It was a tale which brings back a feeling as of snows and tempests; torrents and water-sprites; lovers parted for long, and meeting at last; with a gorgeous summer night to close up the whole. I listened till she and I were blended with the tale; till she and I were the whole history. And we had met at last in this same cave of greenery, while the summer night hung round us heavy with love, and the odors that crept through the silence from the sleeping woods were the only signs of an outer world that invaded our solitude. What followed I cannot clearly remember. The succeeding horror almost obliterated it. I woke as a gray dawn stole into the cave. The damsel had disappeared; but in the shrubbery at the mouth of the cave, stood a strange horrible object. It looked like an open coffin set up on one end; only that the part for the head and neck was defined from the shoulder-part. In fact it was a rough representation of the human frame, only hollow, as if made of decaying bark torn from a tree. It had arms, which were only slightly seamed, down from the shoulder-blade by the elbow, as if the bark had healed again from the cut of a knife. But the arms moved, and the hand and the fingers were tearing asunder a long silky tress of hair. The thing turned round—it had for a face and front those of my enchantress, but now of a pale greenish hue in the light of the morning, and with dead lusterless eyes. In the horror of the moment, another fear invaded me. I put my hand to my waist, and found indeed that my girdle of beech-leaves was gone. Hair again in her hands, she was tearing it fiercely. Once more, as she turned, she laughed a low laugh, but now full of scorn and derision; and then she said, as if to a companion with whom she had been talking while I slept, “There he is; you can take him now.” I lay still, petrified with dismay and fear; for I now saw another figure beside her, which, although vague and indistinct, I yet recognised but too well. It was the Ash-tree. My beauty was the Maid of the Alder! and she was giving me, spoiled of my only availing defence, into the hands of my awful foe. The Ash bent his Gorgon-head, and entered the cave. I could not stir. He drew near me. His ghoul-eyes and his ghastly face fascinated me. He came stooping, with the hideous hand outstretched, like a beast of prey. I had given myself up to a death of unfathomable horror, when, suddenly, and just as he was on the point of seizing me, the dull, heavy blow of an axe echoed through the wood, followed by others in quick repetition. The Ash shuddered and groaned, withdrew the outstretched hand, retreated backwards to the mouth of the cave, then turned and disappeared amongst the trees. The other walking Death looked at me once, with a careless dislike on her beautifully moulded features; then, heedless any more to conceal her hollow deformity, turned her frightful back and likewise vanished amid the green obscurity without. I lay and wept. The Maid of the Alder-tree had befooled me—nearly slain me—in spite of all the warnings I had received from those who knew my danger.
 
 ===Chinese===
-她开了口，给我讲了一个奇异的故事；那故事我也同样无从追忆了；但它每一次转折、每一度停顿，总会以这样那样的方式，把我的目光与思虑牢牢系在她的极致之美上；它仿佛总在某种事物上达于顶点，而那事物与她自身的可爱之间总有一种关系——或显或隐，却始终在起作用。我卧在那里，心醉神迷。那是一个如今追忆起来，便唤回一种仿佛冰雪与暴风雨之感的故事；其中有湍流，有水精；有久别的恋人终于重聚；末了，以一个华美的夏夜收束全篇。我听着听着，直到她与我一同融进了故事；直到她与我就成了整部历史。而我们终于就在这同一座绿荫的洞窟里相会了，夏夜沉沉地悬在我们四周，满载着爱；从沉睡的林木间潜越过寂静袭来的芬芳，便是侵入我们孤独的唯一的外部世界的征象。此后发生的事我不能清楚记得了。接踵而至的恐怖几乎把它涂抹净尽。当一道灰白的晨光潜入洞窟时，我醒了。那女郎已经不见；但在洞口的灌木丛中，立着一个古怪而可怖的东西。它看上去像一具竖立起来的敞开的棺材；只是头颈的部分与肩部有所分界。实际上，那是一个人类躯壳的粗劣摹形，只是中间镂空，仿佛用从树上撕下的腐朽树皮做成。它有双臂，臂上只依稀有些缝合的细痕，自肩胛延到肘部，仿佛树皮在刀割之后又自行愈合了。但那手臂在动，那只手与那些手指，正在撕扯一根长长的、丝绸一般的发生。那东西转过身来——它拿来做脸孔与前脸的，正是我那妖妇的脸孔，只是此刻在晨光里泛着一层灰绿之色，一双眼睛死灭而无光泽。在这惊怖的一刻，另一种恐惧又侵袭了我。我把手伸向腰间，发觉我的山毛榉叶腰带确实不在了。头发又一次到了她手里，她正凶狠地撕扯着。当她再一次转过身来时，又低低地笑了一声，但此刻那笑里满是轻蔑与讥嘲；然后她说，仿佛在对一个同伴说话——在我睡着的时候，她想必一直同那同伴交谈着——「他在那儿了；你现在可以把他带走。」我一动不动地躺着，惊骇与恐惧把我石化了；因为此刻我在她身旁看见了另一个身影，那身影虽然模糊难辨，我却认得太清楚了。那是那株梣树。我的美人正是赤杨树少女！而她正把我——在夺去我唯一有效的防御之后——交到我那可怖仇敌的手中。梣树垂下他那戈耳工式的头颅，走进洞来。我动弹不得。他向我逼近。他那食尸鬼的眼睛和他那死白的脸，把我摄住了。他躬着身走近，伸出那只可憎的手，像一头食肉的野兽。我已自认必死于这深不可测的恐怖，忽然——恰在他将要抓住我的那一刻——一声沉钝而沉重的斧击之声在林中回荡起来，紧接着又是一声声急促的重复。梣树战栗、呻吟，缩回伸出的手，倒退着退到洞口，随即转过身，没入树木之间。那个行走的死神看了我一眼，她那雕琢极美的面容上带着一种漫不经心的厌恶；随后，她不再顾忌掩藏自己那中空的畸形，转过她那可怖的背影，同样消失在外面幽绿的暗昧之中。我躺着哭泣。赤杨树少女愚弄了我——几乎杀死了我——尽管深知我处境危险的人们，曾给过我种种警诫。
+
+她开了口，给我讲了一个奇异的故事；那故事我也同样无从追忆了；但它每一次转折、每一度停顿，总会以这样那样的方式，把我的目光与思虑牢牢系在她的极致之美上；它仿佛总在某种事物上达于顶点，而那事物与她自身的可爱之间总有一种关系——或显或隐，却始终在起作用。我卧在那里，心醉神迷。那是一个如今追忆起来，便唤回一种仿佛冰雪与暴风雨之感的故事；其中有湍流，有水精；有久别的恋人终于重聚；末了，以一个华美的夏夜收束全篇。我听着听着，直到她与我一同融进了故事；直到她与我就成了整部历史。而我们终于就在这同一座绿荫的洞窟里相会了，夏夜沉沉地悬在我们四周，满载着爱；从沉睡的林木间潜越过寂静袭来的芬芳，便是侵入我们孤独的唯一的外部世界的征象。此后发生的事我不能清楚记得了。接踵而至的恐怖几乎把它涂抹净尽。当一道灰白的晨光潜入洞窟时，我醒了。那女郎已经不见；但在洞口的灌木丛中，立着一个古怪而可怖的东西。它看上去像一具竖立起来的敞开的棺材；只是头颈的部分与肩部有所分界。实际上，那是一个人类躯壳的粗劣摹形，只是中间镂空，仿佛用从树上撕下的腐朽树皮做成。它有双臂，臂上只依稀有些缝合的细痕，自肩胛延到肘部，仿佛树皮在刀割之后又自行愈合了。但那手臂在动，那只手与那些手指，正在撕扯一根长长的、丝绸一般的发丝。那东西转过身来——它拿来做脸孔与前脸的，正是我那妖妇的脸孔，只是此刻在晨光里泛着一层灰绿之色，一双眼睛死灭而无光泽。在这惊怖的一刻，另一种恐惧又侵袭了我。我把手伸向腰间，发觉我的山毛榉叶腰带确实不在了。头发又一次到了她手里，她正凶狠地撕扯着。当她再一次转过身来时，又低低地笑了一声，但此刻那笑里满是轻蔑与讥嘲；然后她说，仿佛在对一个同伴说话——在我睡着的时候，她想必一直同那同伴交谈着——「他在那儿了；你现在可以把他带走。」我一动不动地躺着，惊骇与恐惧把我石化了；因为此刻我在她身旁看见了另一个身影，那身影虽然模糊难辨，我却认得太清楚了。那是那株梣树。我的美人正是赤杨树少女！而她正把我——在夺去我唯一有效的防御之后——交到我那可怖仇敌的手中。梣树垂下他那戈耳工式的头颅，走进洞来。我动弹不得。他向我逼近。他那食尸鬼的眼睛和他那死白的脸，把我摄住了。他躬着身走近，伸出那只可憎的手，像一头食肉的野兽。我已自认必死于这深不可测的恐怖，忽然——恰在他将要抓住我的那一刻——一声沉钝而沉重的斧击之声在林中回荡起来，紧接着又是一声声急促的重复。梣树战栗、呻吟，缩回伸出的手，倒退着退到洞口，随即转过身，没入树木之间。那个行走的死神看了我一眼，她那雕琢极美的面容上带着一种漫不经心的厌恶；随后，她不再顾忌掩藏自己那中空的畸形，转过她那可怖的背影，同样消失在外面幽绿的暗昧之中。我躺着哭泣。赤杨树少女愚弄了我——几乎杀死了我——尽管深知我处境危险的人们，曾给过我种种警诫。
 
 ## VII / 第七章
 
@@ -1556,17 +1602,19 @@ I should have ill endured, the day before, to be called “boy”; but now the m
 I thanked her very warmly for her solution, though it was but partial; wondering much that in her, as in woman I met on my first entering the forest, there should be such superiority to her apparent condition.
 
 ===Chinese===
+
 「可请告诉我，她怎么会全然没有心，却还能那样美——甚至没有一处可供心居住的地方。」
 
 「这个我也说不十分清楚，」她说；「但我确信，倘若她不是有法子把自己弄得比本来更美，她是不会显得那样美的。况且你要知道，你在看见她的美之前，就已经先爱上了她，把她错当成了那位大理石少女——我以为那完全是另一类存在。而使她显得美的最主要的原因是这个：她虽然谁也不爱，却爱着任何人的爱；一旦发现有人落入她的掌控，她那种想要蛊惑他、赢得他的爱的渴望（却也并非为了他的爱本身，而是要借他所表露的爱慕，对自己的美重新有所自觉），便使她变得非常可爱——尽管那是一种自我毁灭的美；因为正是这种渴望，在不断从内里消损她，直到最后，衰朽终于侵及她的脸、她的整个表面，那时，这『虚无』的可爱假面将整个碎裂，她也将永远消散。几年前，她在林中遇见过一位智者；我想，此人智慧虽高，遭际却并不比你强；他像你一样，也在此地宿了翌夜，向我讲述他的历险；这番道理便是那时他告诉我的。」
 
-我非常热忱地谢过她的这一番解释，虽然它也只是部分的；心中深自诧异：她同我初入森林时遇见的那位妇人一样，竟能如此超拔于她表面上的身份境况。
+我非常热忱地谢过她的这一番解释，虽然它也只是部分的；心中深自诧异：她同我初入森林时遇见的那位妇人一样，竟能如此超拔于她表面上的身份境况。这时她让我歇息片刻；可我实在太过激动，所谓休息，也不过是不再动弹而已。
 
 ===Original===
 In half an hour, I heard a heavy step approach and enter the house. A jolly voice, whose slight huskiness appeared to proceed from overmuch laughter, called out “Betsy, the pigs’ trough is quite empty, and that is a pity. Let them swill, lass! They’re of no use but to get fat. Ha! ha! ha! Gluttony is not forbidden in their commandments. Ha! ha! ha!” The very voice, kind and jovial, seemed to disrobe the room of the strange look which all new places wear—to disenchant it out of the realm of the ideal into that of the actual. It began to look as if I had known every corner of it for twenty years; and when, soon after, the dame came and fetched me to partake of their early supper, the grasp of his great hand, and the harvest-moon of his benevolent face, which was needed to light up the rotundity of the globe beneath it, produced such a reaction in me, that, for a moment, I could hardly believe that there was a Fairy Land; and that all I had passed through since I left home, had not been the wandering dream of a diseased imagination, operating on a too mobile frame, not merely causing me indeed to travel, but peopling for me with vague phantoms the regions through which my actual steps had led me. But the next moment, my eye fell upon a little girl who was sitting in the chimney-corner, with a little book open on her knee, from which she had apparently just looked up to fix great inquiring eyes upon me. I believed in Fairy Land again. She went on with her reading, as soon as she saw that I observed her looking at me. I went near, and peeping over her shoulder, saw that she was reading *The History of Graciosa and Percinet*.
 
 ===Chinese===
-半个钟点之后，我听见一个沉重的脚步走近，进了屋子。一个快活的声音喊了起来，那微微的沙哑，看来是笑得太多所致：「贝茜，猪食槽全空了，这可是桩憾事。给它们倒食吧，丫头！它们除了长膘别无用处。哈！哈！哈！暴饮暴食在它们的诫命里可不禁。哈！哈！哈！」这嗓音本身，亲切而欢畅，仿佛霎时剥去了这房间在一切陌生之地都带着的那种异样神情——把它从理想之国祛魅而出，送回现实之境。它看上去竟像是我已熟识了二十年的一个角落；不久，女主人来领我去同吃他们开得颇早的晚饭，他那大手的一握，还有他慈和脸面上那轮收获月——要照亮脸面底下那个圆球的浑圆，正少不了它——在我身上激起这样一股反作用，以致有那么一刻，我几乎不能相信世上有仙境；不能相信我离家以来所经历的一切，并非一种病态的想象在过于易感的躯体上所做的游荡的梦——那想象非但实实在在地引我远行，还为我双足实际踏过的地域布满了虚幻的幽灵。但下一刻，我的目光落在一个小女孩身上，她正坐在烟囱角落里，膝上摊开一本小书；她显然刚从书上抬起头来，把一双大大的、好奇的眼睛定在我身上。我又相信仙境了。她一见我察觉她在望我，便又低头读她的书。我走近些，从她肩头望过去，见她读的是《格蕾西奥莎与珀西内的故事》（*The History of Graciosa and Percinet*）。
+
+半个钟点之后，我听见一个沉重的脚步走近，进了屋子。一个快活的声音喊了起来，那微微的沙哑，看来是笑得太多所致：「贝茜，猪食槽全空了，这可是桩憾事。给它们倒食吧，丫头！它们除了长膘别无用处。哈！哈！哈！暴饮暴食在它们的诫命里可不禁。哈！哈！哈！」这嗓音本身，亲切而欢畅，仿佛霎时剥去了这房间在一切陌生之地都带着的那种异样神情——把它从理想之国祛魅而出，送回现实之境。它看上去竟像是我已熟识了二十年的一个角落；不久，女主人来领我去同吃他们开得颇早的晚饭，他那大手的一握，还有他慈和脸面上那轮收获月——要照亮脸面底下那个圆球的浑圆，正少不了它——在我心里激起那样一阵反应，以致有那么一刻，我几乎不能相信世上有仙境；不能相信我离家以来所经历的一切，并非一种病态的想象在过于易感的躯体上所做的游荡的梦——那想象非但实实在在地引我远行，还为我双足实际踏过的地域布满了虚幻的幽灵。但下一刻，我的目光落在一个小女孩身上，她正坐在烟囱角落里，膝上摊开一本小书；她显然刚从书上抬起头来，把一双大大的、好奇的眼睛定在我身上。我又相信仙境了。她一见我察觉她在望我，便又低头读她的书。我走近些，从她肩头望过去，见她读的是《格蕾西奥莎与珀西内的故事》（The History of Graciosa and Percinet）。
 
 ===Original===
 “Very improving book, sir,” remarked the old farmer, with a good-humored laugh. “We are in the very hottest corner of Fairy Land here. Ha! ha! Stormy night, last night, sir.”
@@ -1758,13 +1806,15 @@ My spirits rose as I went deeper into the forest; but I could not regain my form
 > “So, then, as darkness had no beginning, neither will it ever have an end. So, then, is it eternal. The negation of aught else, is its affirmation. Where the light cannot come, there abideth the darkness. The light doth but hollow a mine out of the infinite extension of the darkness. And ever upon the steps of the light treadeth the darkness; yea, springeth in fountains and wells amidst it, from the secret channels of its mighty sea. Truly, man is but a passing flame, moving unquietly amid the surrounding rest of night; without which he yet could not be, and whereof he is in part compounded.”
 
 ===Chinese===
-> “这样看来，黑暗既无开端，也永无终结。这样看来，黑暗便是永恒。对其余一切的否定，便是它的肯定。光所不能到之处，黑暗便居于彼处。光不过是从黑暗的无垠延展中凿出一座矿穴。而黑暗永远踏着光的足迹；诚然，它从自己浩海的秘密水道里，在光的中间涌作泉与井。诚然，人不过是一星过眼的火焰，在四围长夜的静息中不安地跃动；然而没有这静息他便无从存在，他本身也有一部分是由它复合而成的。”
+
+> 「这样看来，黑暗既无开端，也永无终结。这样看来，黑暗便是永恒。对其余一切的否定，便是它的肯定。光所不能到之处，黑暗便居于彼处。光不过是从黑暗的无垠延展中凿出一座矿穴。而黑暗永远踏着光的足迹；诚然，它从自己浩海的秘密水道里，在光的中间涌作泉与井。诚然，人不过是一星过眼的火焰，在四围长夜的静息中不安地跃动；然而没有这静息他便无从存在，他本身也有一部分是由它复合而成的。」
 
 ===Original===
 As I drew nearer, and she read on, she moved a little to turn a leaf of the dark old volume, and I saw that her face was sallow and slightly forbidding. Her forehead was high, and her black eyes repressedly quiet. But she took no notice of me. This end of the cottage, if cottage it could be called, was destitute of furniture, except the table with the lamp, and the chair on which the woman sat. In one corner was a door, apparently of a cupboard in the wall, but which might lead to a room beyond. Still the irresistible desire which had made me enter the building urged me: I must open that door, and see what was beyond it. I approached, and laid my hand on the rude latch. Then the woman spoke, but without lifting her head or looking at me: “You had better not open that door.” This was uttered quite quietly; and she went on with her reading, partly in silence, partly aloud; but both modes seemed equally intended for herself alone. The prohibition, however, only increased my desire to see; and as she took no further notice, I gently opened the door to its full width, and looked in. At first, I saw nothing worthy of attention. It seemed a common closet, with shelves on each hand, on which stood various little necessaries for the humble uses of a cottage. In one corner stood one or two brooms, in another a hatchet and other common tools; showing that it was in use every hour of the day for household purposes. But, as I looked, I saw that there were no shelves at the back, and that an empty space went in further; its termination appearing to be a faintly glimmering wall or curtain, somewhat less, however, than the width and height of the doorway where I stood. But, as I continued looking, for a few seconds, towards this faintly luminous limit, my eyes came into true relation with their object. All at once, with such a shiver as when one is suddenly conscious of the presence of another in a room where he has, for hours, considered himself alone, I saw that the seemingly luminous extremity was a sky, as of night, beheld through the long perspective of a narrow, dark passage, through what, or built of what, I could not tell. As I gazed, I clearly discerned two or three stars glimmering faintly in the distant blue. But, suddenly, and as if it had been running fast from a far distance for this very point, and had turned the corner without abating its swiftness, a dark figure sped into and along the passage from the blue opening at the remote end. I started back and shuddered, but kept looking, for I could not help it. On and on it came, with a speedy approach but delayed arrival; till, at last, through the many gradations of approach, it seemed to come within the sphere of myself, rushed up to me, and passed me into the cottage. All I could tell of its appearance was, that it seemed to be a dark human figure. Its motion was entirely noiseless, and might be called a gliding, were it not that it appeared that of a runner, but with ghostly feet. I had moved back yet a little to let him pass me, and looked round after him instantly. I could not see him.
 
 ===Chinese===
-我走得愈近，她读得愈久；她微微一动，去翻那深色旧书的一页，我这才看清她的脸面黄肌瘦，略带拒人之色。她额头很高，一双黑眼睛压抑着，十分安静。但她毫不理会我。小屋的这一端——倘若它还称得上小屋的话——除了一张摆灯的桌子和女人坐的椅子，再无家具。一角有一扇门，看似墙内壁橱的门，却或许通向更里面的一个房间。那股引我走进这建筑来的不可抗拒的欲望仍在催迫我：我必须打开那扇门，看看门后是什么。我走近去，把手搭在那粗糙的门闩上。这时女人开了口，却不抬头，也不看我：“你最好不要开那扇门。”她说得十分平静，随后继续读她的书，时而默然，时而出声；但这两种方式似乎都同样只为她自己。然而这道禁令只使我愈想看个究竟；见她再不理会，我便轻轻把门开到尽处，向里望去。起初，我看不到什么值得留意的东西。那似乎是一个寻常的壁橱，两侧各有搁板，上面立着小屋卑微用度所需的各种零星物件。一角立着一把两把扫帚，另一角放着一把短柄斧和其他常用工具；可见它一天到晚都为家务所用。然而望着望着，我发现橱的后壁没有搁板，还有一处空隙伸向更深处；它的尽头仿佛是一道微光闪烁的墙或帘幕，只是比我站立的门洞略窄略矮。但当我继续朝那微光的界限望了几秒钟，我的眼睛与那对象进入了真实的关系。刹那间，我打了一个寒噤——正如一个人独居一室数小时、自以为只有自己，却猛然觉察室内另有他人时那样——我看清了：那仿佛发光的尽头，原是一片夜的天空，是透过一条又窄又暗的甬道的深远透视望见的；那甬道穿行于何物之中，或由何物筑成，我说不上来。我凝望之际，清清楚楚辨出两三颗星在遥远的蓝色里微微闪烁。可是突然之间，仿佛有什么东西从极远处一路疾奔，专为此地而来，转弯时也不曾稍减它的迅疾，一个黑色的形体从甬道尽头的蓝色开口飞掠而入，沿着甬道奔来。我吓得倒退，浑身战栗，却不能不看着，因为我无法自制。它来而又来，趋近得极快，抵达却迟迟；终于，经过一层又一层的趋近，它仿佛进入了我自身所及之域，直冲到我面前，又从我身旁掠过，进了小屋。关于它的形状，我所能说出的只是：那似乎是一个黑色的人形。它的行动全然无声，或许可以称之为滑行——若不是它分明显出一个奔跑者的姿态，只是长着幽灵的脚。我已稍稍退后，让它经过，随即回头望它。我看不到它了。
+
+我走得愈近，她读得愈久；她微微一动，去翻那深色旧书的一页，我这才看清她的脸面黄肌瘦，略带拒人之色。她额头很高，一双黑眼睛压抑着，十分安静。但她毫不理会我。小屋的这一端——倘若它还称得上小屋的话——除了一张摆灯的桌子和女人坐的椅子，再无家具。一角有一扇门，看似墙内壁橱的门，却或许通向更里面的一个房间。那股引我走进这建筑来的不可抗拒的欲望仍在催迫我：我必须打开那扇门，看看门后是什么。我走近去，把手搭在那粗糙的门闩上。这时女人开了口，却不抬头，也不看我：「你最好不要开那扇门。」她说得十分平静，随后继续读她的书，时而默然，时而出声；但这两种方式似乎都同样只为她自己。然而这道禁令只使我愈想看个究竟；见她再不理会，我便轻轻把门开到尽处，向里望去。起初，我看不到什么值得留意的东西。那似乎是一个寻常的壁橱，两侧各有搁板，上面立着小屋卑微用度所需的各种零星物件。一角立着一把两把扫帚，另一角放着一把短柄斧和其他常用工具；可见它一天到晚都为家务所用。然而望着望着，我发现橱的后壁没有搁板，还有一处空隙伸向更深处；它的尽头仿佛是一道微光闪烁的墙或帘幕，只是比我站立的门洞略窄略矮。但当我继续朝那微光的界限望了几秒钟，我的眼睛与那对象进入了真实的关系。刹那间，我打了一个寒噤——正如一个人独居一室数小时、自以为只有自己，却猛然觉察室内另有他人时那样——我看清了：那仿佛发光的尽头，原是一片夜的天空，是透过一条又窄又暗的甬道的深远透视望见的；那甬道穿行于何物之中，或由何物筑成，我说不上来。我凝望之际，清清楚楚辨出两三颗星在遥远的蓝色里微微闪烁。可是突然之间，仿佛有什么东西从极远处一路疾奔，专为此地而来，转弯时也不曾稍减它的迅疾，一个黑色的形体从甬道尽头的蓝色开口飞掠而入，沿着甬道奔来。我吓得倒退，浑身战栗，却不能不看着，因为我无法自制。它来而又来，趋近得极快，抵达却迟迟；终于，经过一层又一层的趋近，它仿佛进入了我自身所及之域，直冲到我面前，又从我身旁掠过，进了小屋。关于它的形状，我所能说出的只是：那似乎是一个黑色的人形。它的行动全然无声，或许可以称之为滑行——若不是它分明显出一个奔跑者的姿态，只是长着幽灵的脚。我已稍稍退后，让它经过，随即回头望它。我看不到它了。
 
 ===Original===
 “Where is he?” I said, in some alarm, to the woman, who still sat reading.
@@ -1775,12 +1825,13 @@ As I drew nearer, and she read on, she moved a little to turn a leaf of the dark
 Here, for the first time, she lifted her head, and looked full at me: her mouth was full of long, white, shining teeth; and I knew that I was in the house of the ogre. I could not speak, but turned and left the house, with the shadow at my heels. “A nice sort of valet to have,” I said to myself bitterly, as I stepped into the sunshine, and, looking over my shoulder, saw that it lay yet blacker in the full blaze of the sunlight. Indeed, only when I stood between it and the sun, was the blackness at all diminished. I was so bewildered—stunned—both by the event itself and its suddenness, that I could not at all realize to myself what it would be to have such a constant and strange attendance; but with a dim conviction that my present dislike would soon grow to loathing, I took my dreary way through the wood.
 
 ===Chinese===
-“他在哪里？”我有些惊惶地问那女人；她仍坐在那里读书。
-“就在那里，地板上，你身后，”她说着，手臂半伸地指着，却不抬眼。我转身去看，什么也没有。随后，怀着身后另有一物的感觉，我回头越过肩头望去；就在地上，躺着一团黑色的影子，人一般大小。它黑得那样浓，在灯的幽光里我也能看见它；灯光满满地照在它上面，却显然丝毫没有把那颜色的浓黑冲淡。
-“我跟你说过，”女人说，“你最好不要朝那壁橱里看。”
-“那是什么？”我说，恐怖之感愈涌愈浓。
-“那不过是你的影子找到你了，”她回答。“每个人的影子都在上上下下地游走，寻找他的主人。我相信在你们的世界里，你们用另一个名字称呼它：你的影子已经找到了你；凡朝那壁橱里望过一眼的人，几乎个个都难逃这一遭，尤其是在林中遇见过一位之后——我敢说，你已经遇见过了。”
-说到这里，她才头一遭抬起头来，直直地望着我：她满口长牙，又长又白，闪闪发光；我于是明白，自己是到了食人妖的家里。我说不出话，转身出了屋子，那影子紧跟在我的脚跟。“好一个体面的贴身跟班，”我跨进阳光里时辛酸地自语，回头一望，只见它在烈日的炽辉里躺得愈发黑了。的确，唯有当我站在它与太阳之间时，那黑色才稍稍减淡。我心乱如麻——呆若木鸡——这桩事本身与它的猝然都令我震骇，我竟全然无法向自己想象，身边带着这样一个形影不离的古怪随从，将是何等光景；然而我却隐隐确信，此刻的厌恶不久便将滋长为憎恨；我便带着一路凄惶，穿林而去。
+
+「他在哪里？」我有些惊惶地问那女人；她仍坐在那里读书。
+「就在那里，地板上，你身后，」她说着，手臂半伸地指着，却不抬眼。我转身去看，什么也没有。随后，怀着身后另有一物的感觉，我回头越过肩头望去；就在地上，躺着一团黑色的影子，人一般大小。它黑得那样浓，在灯的幽光里我也能看见它；灯光满满地照在它上面，却显然丝毫没有把那颜色的浓黑冲淡。
+「我跟你说过，」女人说，「你最好不要朝那壁橱里看。」
+「那是什么？」我说，恐怖之感愈涌愈浓。
+「那不过是你的影子找到你了，」她回答。「每个人的影子都在上上下下地游走，寻找他的主人。我相信在你们的世界里，你们用另一个名字称呼它：你的影子已经找到了你；凡朝那壁橱里望过一眼的人，几乎个个都难逃这一遭，尤其是在林中遇见过一位之后——我敢说，你已经遇见过了。」
+说到这里，她才头一遭抬起头来，直直地望着我：她满口长牙，又长又白，闪闪发光；我于是明白，自己是到了食人魔的家里。我说不出话，转身出了屋子，那影子紧跟在我的脚跟。「好一个体面的贴身跟班，」我跨进阳光里时辛酸地自语，回头一望，只见它在烈日的炽辉里躺得愈发黑了。的确，唯有当我站在它与太阳之间时，那黑色才稍稍减淡。我心乱如麻——呆若木鸡——这桩事本身与它的猝然都令我震骇，我竟全然无法向自己想象，身边带着这样一个形影不离的古怪随从，将是何等光景；然而我却隐隐确信，此刻的厌恶不久便将滋长为憎恨；我便带着一路凄惶，穿林而去。
 
 ## IX / 第九章
 
@@ -1844,9 +1895,10 @@ Once, as I passed by a cottage, there came out a lovely fairy child, with two wo
 One evening, as a great silent flood of western gold flowed through an avenue in the woods, down the stream, just as when I saw him first, came the sad knight, riding on his chestnut steed. But his armor did not shine half so red as when I saw him first. Many a blow of mighty sword and axe, turned aside by the strength of his mail, and glancing adown the surface, had swept from its path the fretted rust, and the glorious steel had answered the kindly blow with the thanks of returning light. These streaks and spots made his armor look like the floor of a forest in the sunlight. His forehead was higher than before, for the contracting wrinkles were nearly gone; and the sadness that remained on his face was the sadness of a dewy summer twilight, not that of a frosty autumn morn. He, too, had met the Alder-maiden as I, but he had plunged into the torrent of mighty deeds, and the stain was nearly washed away. No shadow followed him. He had not entered the dark house; he had not had time to open the closet door. “Will he ever look in?” I said to myself. “*Must* his shadow find him some day?” But I could not answer my own questions.
 
 ===Chinese===
+
 有一次，我经过一座小屋，一个可爱的仙童走了出来，两手各执一件奇妙的玩具。一件是那种镜筒，受仙赐的诗人透过它观看时，处处看见的都是同一事物；另一件则是他透过它观看时，能把自己亲手拣选、采自行历诸方的种种美的意象，组合成新的可爱的形相。孩子的头上环绕着一圈放射的光轮。我正又惊又喜地看他，那黑黢黢的一团从我背后悄悄绕了过来，孩子便立在了我的影子里。转眼之间，他成了一个寻常的男孩，戴着一顶粗糙的宽檐草帽，阳光从背后透过帽檐照在他身上。他手中的玩具，成了一具多重镜和一只万花筒。我叹息一声，走开了。
 
-一天傍晚，正当一大股金色的洪流自西方静静涌过林间一条夹道，顺着那流光，一如我初见他时，悲哀的骑士骑着他的栗色骏马来了。但他甲胄的红亮，已不及我初见他时的一半。巨剑与巨斧的多少次斫击，都被他锁子甲的坚固所偏转，滑掠过甲面，沿途扫去了蚀蚀的锈迹；那光华的精钢便以重返的光辉，答谢这番善意的击打。这些条纹与光斑，使他的甲胄看上去宛如阳光筛落的林间地面。他的额头比先前开阔了，因为聚拢的皱纹几乎消失；他脸上残存的悲哀，是凝露的夏日暮色的悲哀，而非降霜的秋日清晨的悲哀。他也同我一样遇见过赤杨树少女，但他已纵身投入壮举的激流，那污痕几乎洗净了。没有影子跟随他。他不曾走进那黑暗的小屋；他也不曾来得及去开那壁橱的门。“他日后会不会朝里张望呢？”我自忖道。“他的影子就*必定*会在某一天找到他吗？”可我无法回答自己的问题。
+一天傍晚，正当一大股金色的洪流自西方静静涌过林间一条夹道，顺着那流光，一如我初见他时，悲哀的骑士骑着他的栗色骏马来了。但他甲胄的红亮，已不及我初见他时的一半。巨剑与巨斧的多少次斫击，都被他锁子甲的坚固所偏转，滑掠过甲面，沿途扫去了蚀蚀的锈迹；那光华的精钢便以重返的光辉，答谢这番善意的击打。这些条纹与光斑，使他的甲胄看上去宛如阳光筛落的林间地面。他的额头比先前开阔了，因为聚拢的皱纹几乎消失；他脸上残存的悲哀，是凝露的夏日暮色的悲哀，而非降霜的秋日清晨的悲哀。他也同我一样遇见过赤杨树少女，但他已纵身投入壮举的激流，那污痕几乎洗净了。没有影子跟随他。他不曾走进那黑暗的小屋；他也不曾来得及去开那壁橱的门。「他日后会不会朝里张望呢？」我自忖道。「他的影子就必定会在某一天找到他吗？」可我无法回答自己的问题。
 
 ===Original===
 We traveled together for two days, and I began to love him. It was plain that he suspected my story in some degree; and I saw him once or twice looking curiously and anxiously at my attendant gloom, which all this time had remained very obsequiously behind me; but I offered no explanation, and he asked none. Shame at my neglect of his warning, and a horror which shrunk from even alluding to its cause, kept me silent; till, on the evening of the second day, some noble words from my companion roused all my heart; and I was at the point of falling on his neck, and telling him the whole story; seeking, if not for helpful advice, for of that I was hopeless, yet for the comfort of sympathy—when round slid the shadow and inwrapt my friend; and I could not trust him. The glory of his brow vanished; the light of his eye grew cold; and I held my peace. The next morning we parted.
@@ -1854,21 +1906,24 @@ We traveled together for two days, and I began to love him. It was plain that he
 But the most dreadful thing of all was, that I now began to feel something like satisfaction in the presence of the shadow. I began to be rather vain of my attendant, saying to myself, “In a land like this, with so many illusions everywhere, I need his aid to disenchant the things around me. He does away with all appearances, and shows me things in their true color and form. And I am not one to be fooled with the vanities of the common crowd. I will not see beauty where there is none. I will dare to behold things as they are. And if I live in a waste instead of a paradise, I will live knowing where I live.” But of this a certain exercise of his power which soon followed quite cured me, turning my feelings towards him once more into loathing and distrust. It was thus:—
 
 ===Chinese===
+
 我们同行了两天，我开始爱他。显然，他多少已猜到我的遭遇；我有一两次看见他好奇而不安地望着缀在我身后的那团幽暗——它这一路始终极其恭顺地随在我背后；但我不作解释，他也未问。我因辜负了他的警告而羞惭，又怀着一种连起因都不愿触及的恐怖，因此缄默不言；直到第二天傍晚，同伴的几句高贵言辞唤醒了我整个的心；我几乎要扑上去搂住他的脖颈，把整段故事向他倾吐；所求的纵然不是有益的忠告——那我是绝望的——至少也是同情的慰藉——就在此刻，影子滑转过来，把我的朋友裹了进去；我再也信不过他了。他额上的光辉隐没了；他眼中的光芒冷了下来；我便沉默不语。次日清晨，我们分手了。
 
-而最可怕的事情是：如今我开始在这影子的随伴里感到一种近似满足的东西。我对这位随从竟渐渐颇为自负，自言自语道：“在这样的地方，四周幻象重重，我需要他的襄助，来解除周围事物的魔咒。他把一切表象尽数除去，把事物的真色真相显给我看。而我绝非那种肯被俗众的浮华愚弄的人。无美之处，我不肯看见美。我敢于直视事物的本相。倘若我住在一片荒漠而非乐园里，我也要明明白白地知道自己住在何处。”但这念头，很快便被他威力的某一次施展治得烟消云散，使我对他的情感重新化作憎恶与猜疑。事情是这样：—
+而最可怕的事情是：如今我开始在这影子的随伴里感到一种近似满足的东西。我对这位随从竟渐渐颇为自负，自言自语道：「在这样的地方，四周幻象重重，我需要他的襄助，来解除周围事物的魔咒。他把一切表象尽数除去，把事物的真色真相显给我看。而我绝非那种肯被俗众的浮华愚弄的人。无美之处，我不肯看见美。我敢于直视事物的本相。倘若我住在一片荒漠而非乐园里，我也要明明白白地知道自己住在何处。」但这念头，很快便被他威力的某一次施展治得烟消云散，使我对他的情感重新化作憎恶与猜疑。事情是这样：——
 
 ===Original===
 One bright noon, a little maiden joined me, coming through the wood in a direction at right angles to my path. She came along singing and dancing, happy as a child, though she seemed almost a woman. In her hands—now in one, now in another—she carried a small globe, bright and clear as the purest crystal. This seemed at once her plaything and her greatest treasure. At one moment, you would have thought her utterly careless of it, and at another, overwhelmed with anxiety for its safety. But I believe she was taking care of it all the time, perhaps not least when least occupied about it. She stopped by me with a smile, and bade me good day with the sweetest voice. I felt a wonderful liking to the child—for she produced on me more the impression of a child, though my understanding told me differently. We talked a little, and then walked on together in the direction I had been pursuing. I asked her about the globe she carried, but getting no definite answer, I held out my hand to take it. She drew back, and said, but smiling almost invitingly the while, “You must not touch it;”—then, after a moment’s pause—“Or if you do, it must be very gently.” I touched it with a finger. A slight vibratory motion arose in it, accompanied, or perhaps manifested, by a faint sweet sound. I touched it again, and the sound increased. I touched it the third time: a tiny torrent of harmony rolled out of the little globe. She would not let me touch it any more.
 
 ===Chinese===
-一个晴朗的正午，一个小姑娘来与我同行，她穿过树林而来，来的方向与我的路径恰成直角。她一路又唱又跳，快乐得像个小孩子，虽然她看上去几乎已是个成年女子。她手里——忽而这只手，忽而那只手——拿着一颗小小的球，明净澄澈，宛如最纯的水晶。这球仿佛既是她的玩物，又是她最珍视的宝物。有一刻你会以为她对它全然漫不经心，另一刻又见她为它的安危忧心忡忡。但我相信她无时无刻不在照管着它，也许在她最不着意的时候，照管得最紧。她含笑在我身旁停下，用最甜美的嗓音向我道了声日安。我对这孩子生出一种奇妙的喜爱——因为她给我的印象更像孩子，尽管我的理知告诉我并非如此。我们谈了片刻，随后便一道朝我原本行进的方向走去。我问她所拿的这球的来历，却得不到确定的回答，我便伸出手去接它。她缩身退让，同时脸上却带着近乎引人相邀的笑意，说道：“你不可以碰它；”——顿了一顿——“不过你若要碰，也得轻轻地。”我用一根手指碰了碰它。球内泛起一丝微颤的动，伴着——或者不如说是显现为——一缕清甜的声音。我再一碰，声音便增强了。第三次碰它时，一股细小的和声之流从那小小的球里滚滚涌出。她再也不许我碰它了。
+
+一个晴朗的正午，一个小姑娘来与我同行，她穿过树林而来，来的方向与我的路径恰成直角。她一路又唱又跳，快乐得像个小孩子，虽然她看上去几乎已是个成年女子。她手里——忽而这只手，忽而那只手——拿着一颗小小的球，明净澄澈，宛如最纯的水晶。这球仿佛既是她的玩物，又是她最珍视的宝物。有一刻你会以为她对它全然漫不经心，另一刻又见她为它的安危忧心忡忡。但我相信她无时无刻不在照管着它，也许在她最不着意的时候，照管得最紧。她含笑在我身旁停下，用最甜美的嗓音向我道了声日安。我对这孩子生出一种奇妙的喜爱——因为她给我的印象更像孩子，尽管我的理知告诉我并非如此。我们谈了片刻，随后便一道朝我原本行进的方向走去。我问她所拿的这球的来历，却得不到确定的回答，我便伸出手去接它。她缩身退让，同时脸上却带着近乎引人相邀的笑意，说道：「你不可以碰它；」——顿了一顿——「不过你若要碰，也得轻轻地。」我用一根手指碰了碰它。球内泛起一丝微颤的动，伴着——或者不如说是显现为——一缕清甜的声音。我再一碰，声音便增强了。第三次碰它时，一股细小的和声之流从那小小的球里滚滚涌出。她再也不许我碰它了。
 
 ===Original===
 We traveled on together all that day. She left me when twilight came on; but next day, at noon, she met me as before, and again we traveled till evening. The third day she came once more at noon, and we walked on together. Now, though we had talked about a great many things connected with Fairy Land, and the life she had led hitherto, I had never been able to learn anything about the globe. This day, however, as we went on, the shadow glided round and inwrapt the maiden. It could not change her. But my desire to know about the globe, which in his gloom began to waver as with an inward light, and to shoot out flashes of many-colored flame, grew irresistible. I put out both my hands and laid hold of it. It began to sound as before. The sound rapidly increased, till it grew a low tempest of harmony, and the globe trembled, and quivered, and throbbed between my hands. I had not the heart to pull it away from the maiden, though I held it in spite of her attempts to take it from me; yes, I shame to say, in spite of her prayers, and, at last, her tears. The music went on growing in intensity and complication of tones, and the globe vibrated and heaved; till at last it burst in our hands, and a black vapor broke upwards from out of it; then turned, as if blown sideways, and enveloped the maiden, hiding even the shadow in its blackness. She held fast the fragments, which I abandoned, and fled from me into the forest in the direction whence she had come, wailing like a child, and crying, “You have broken my globe; my globe is broken—my globe is broken!” I followed her, in the hope of comforting her; but had not pursued her far, before a sudden cold gust of wind bowed the treetops above us, and swept through their stems around us; a great cloud overspread the day, and a fierce tempest came on, in which I lost sight of her. It lies heavy on my heart to this hour. At night, ere I fall asleep, often, whatever I may be thinking about, I suddenly hear her voice, crying out, “You have broken my globe; my globe is broken; ah, my globe!”
 
 ===Chinese===
-那一整天我们继续同行。暮色四合时她离开了我；但第二天正午，她又像先前那样来会我，我们又同行到傍晚。第三天她又在正午来了，我们继续同行。话说回来，虽然我们谈过许多与仙境相关的事，谈过她迄今所过的生活，关于那颗球，我却始终未能探得一点消息。然而这一天，走着走着，影子滑转过来，把少女裹住了。它却改变不了她。但我想要探知这球底细的欲望，变得不可抗拒——那球在他的幽暗里开始微微明灭，仿佛内蕴光华，迸射出五彩火焰的闪光。我伸出双手，把它抓住。它像先前一样鸣响起来。声音迅速增强，直到汇成一场低回的和声风暴；那球在我两手之间颤抖、悸动、搏跳。我不忍把它从少女身边夺走，然而我仍握着它，不顾她要把它夺回去的挣扎；是啊，说来可耻，不顾她的恳求，最后，不顾她的眼泪。乐声不断在强度与音调的繁复上增长，那球震颤着、起伏着；终于它在我们手中迸裂，一股黑色的雾气从中向上腾起；随即像被侧风吹送似的横转过来，把少女裹住，连那影子也掩没在它的黑暗里。她紧攥着那些碎片——我早已弃之不顾——朝她来的方向逃进森林，像孩子一般哀哭，喊着：“你把我的球打破了；我的球破了——我的球破了！”我跟在她后面，指望安慰她；但没追出多远，一阵骤起的冷风蓦地把我们头顶的树梢吹得俯首，又从我们四周的树干间横扫而过；一朵大云遮暗了白昼，一场猛烈的暴风雨袭来，我便望不见她了。时至今日，这事仍沉沉压在我心头。夜里，在我入睡之前，不论我正想着什么，我常常会突然听见她的声音，喊着：“你把我的球打破了；我的球破了；啊，我的球！”
+
+那一整天我们继续同行。暮色四合时她离开了我；但第二天正午，她又像先前那样来会我，我们又同行到傍晚。第三天她又在正午来了，我们继续同行。话说回来，虽然我们谈过许多与仙境相关的事，谈过她迄今所过的生活，关于那颗球，我却始终未能探得一点消息。然而这一天，走着走着，影子滑转过来，把少女裹住了。它却改变不了她。但我想要探知这球底细的欲望，变得不可抗拒——那球在他的幽暗里开始微微明灭，仿佛内蕴光华，迸射出五彩火焰的闪光。我伸出双手，把它抓住。它像先前一样鸣响起来。声音迅速增强，直到汇成一场低回的和声风暴；那球在我两手之间颤抖、悸动、搏跳。我不忍把它从少女身边夺走，然而我仍握着它，不顾她要把它夺回去的挣扎；是啊，说来可耻，不顾她的恳求，最后，不顾她的眼泪。乐声不断在强度与音调的繁复上增长，那球震颤着、起伏着；终于它在我们手中迸裂，一股黑色的雾气从中向上腾起；随即像被侧风吹送似的横转过来，把少女裹住，连那影子也掩没在它的黑暗里。她紧攥着那些碎片——我早已弃之不顾——朝她来的方向逃进森林，像孩子一般哀哭，喊着：「你把我的球打破了；我的球破了——我的球破了！」我跟在她后面，指望安慰她；但没追出多远，一阵骤起的冷风蓦地把我们头顶的树梢吹得俯首，又从我们四周的树干间横扫而过；一朵大云遮暗了白昼，一场猛烈的暴风雨袭来，我便望不见她了。时至今日，这事仍沉沉压在我心头。夜里，在我入睡之前，不论我正想着什么，我常常会突然听见她的声音，喊着：「你把我的球打破了；我的球破了；啊，我的球！」
 
 ===Original===
 Here I will mention one more strange thing; but whether this peculiarity was owing to my shadow at all, I am not able to assure myself. I came to a village, the inhabitants of which could not at first sight be distinguished from the dwellers in our land. They rather avoided than sought my company, though they were very pleasant when I addressed them. But at last I observed, that whenever I came within a certain distance of any one of them, which distance, however, varied with different individuals, the whole appearance of the person began to change; and this change increased in degree as I approached. When I receded to the former distance, the former appearance was restored. The nature of the change was grotesque, following no fixed rule. The nearest resemblance to it that I know, is the distortion produced in your countenance when you look at it as reflected in a concave or convex surface—say, either side of a bright spoon. Of this phenomenon I first became aware in rather a ludicrous way. My host’s daughter was a very pleasant pretty girl, who made herself more agreeable to me than most of those about me. For some days my companion-shadow had been less obtrusive than usual; and such was the reaction of spirits occasioned by the simple mitigation of torment, that, although I had cause enough besides to be gloomy, I felt light and comparatively happy. My impression is, that she was quite aware of the law of appearances that existed between the people of the place and myself, and had resolved to amuse herself at my expense; for one evening, after some jesting and raillery, she, somehow or other, provoked me to attempt to kiss her. But she was well defended from any assault of the kind. Her countenance became, of a sudden, absurdly hideous; the pretty mouth was elongated and otherwise amplified sufficiently to have allowed of six simultaneous kisses. I started back in bewildered dismay; she burst into the merriest fit of laughter, and ran from the room. I soon found that the same undefinable law of change operated between me and all the other villagers; and that, to feel I was in pleasant company, it was absolutely necessary for me to discover and observe the right focal distance between myself and each one with whom I had to do. This done, all went pleasantly enough. Whether, when I happened to neglect this precaution, I presented to them an equally ridiculous appearance, I did not ascertain; but I presume that the alteration was common to the approximating parties. I was likewise unable to determine whether I was a necessary party to the production of this strange transformation, or whether it took place as well, under the given circumstances, between the inhabitants themselves.
@@ -2490,7 +2545,8 @@ Cosmo carried his prize carefully home. But all the way he had an uncomfortable 
 He returned home earlier than usual the next day, and fixed the mirror to the wall, over the hearth, at one end of his long room. He then carefully wiped away the dust from its face, and, clear as the water of a sunny spring, the mirror shone out from beneath the envious covering. But his interest was chiefly occupied with the curious carving of the frame. This he cleaned as well as he could with a brush; and then he proceeded to a minute examination of its various parts, in the hope of discovering some index to the intention of the carver. In this, however, he was unsuccessful; and, at length, pausing with some weariness and disappointment, he gazed vacantly for a few moments into the depth of the reflected room. But ere long he said, half aloud: "What a strange thing a mirror is! and what a wondrous affinity exists between it and a man's imagination! For this room of mine, as I behold it in the glass, is the same, and yet not the same. It is not the mere representation of the room I live in, but it looks just as if I were reading about it in a story I like. All its commonness has disappeared. The mirror has lifted it out of the region of fact into the realm of art; and the very representing of it to me has clothed with interest that which was otherwise hard and bare; just as one sees with delight upon the stage the representation of a character from which one would escape in life as from something unendurably wearisome. But is it not rather that art rescues nature from the weary and sated regards of our senses, and the degrading injustice of our anxious everyday life, and, appealing to the imagination, which dwells apart, reveals nature in some degree as she really is, and as she represents herself to the eye of the child, whose everyday life, fearless and unambitious, meets the true import of the wonder-teeming world around him, and rejoices therein without questioning? That skeleton, now—I almost fear it, standing there so still, with eyes only for the unseen, like a watchtower looking across all the waste of this busy world into the quiet regions of rest beyond. And yet I know every bone and every joint in it as well as my own fist. And that old battle-axe looks as if any moment it might be caught up by a mailed hand, and, borne forth by the mighty arm, go crashing through casque, and skull, and brain, invading the Unknown with yet another bewildered ghost. I should like to live in *that* room if I could only get into it."
 
 ===Chinese===
-第二天他比平日回家早，把镜子固定在墙上，安在长房间一端的壁炉上方。随后他细心拭去镜面上的灰尘，镜子便从那遮蔽着它的妒忌的尘衣之下焕然生光，清澈得像一泓映着阳光的泉水。但他的兴致主要放在镜框那奇特的雕饰上。他先用刷子尽力把它刷净，继而逐处细细审察，盼能发现某种足以揭示雕刻者用心的线索。然而他未能如愿；末了，他略觉倦怠与失望地停了下来，对着镜中房间的幽深处茫然凝望了片刻。但不多时，他半自语般说道：「镜子是件多么奇怪的东西啊！它和人的想象之间，又存在着多么奇妙的亲和！因为我这间房间，我在镜中看它时，是同一间，却又不是同一间。它并非我住的这间房间的单纯映像，倒像是我正在一篇自己喜欢的小说里读到它。它那平凡的气息全然消失了。镜子把它从事实的领域提升到艺术的国度；而它被这样映现给我这一点，便已给那原本生硬赤裸的东西披上了兴味；正如人在台上欣喜地看着某个角色的扮演，而在生活里，人却会对那角色避之唯恐不及，像躲避某种不堪忍受的单调乏味。可是，这岂不更是因为艺术把自然从我们感官那倦怠餍足的注视中抢救出来，从我们焦灼的日常生活那贬抑人的不公中抢救出来，转而向那离群独处的想象力发出呼唤，从而在某种程度上显出自然的本来面目，显出她呈现在孩子眼中的模样——孩子的日常生活无所畏惧亦无所奢求，迎面撞见这满溢奇迹的世界真正的意涵，便毫不追问地欢欣喜乐？就说那具骷髅吧——我几乎有些怕它，它立在那里那么安静，眼睛只望着看不见的事物，像一座瞭望塔，越过这忙碌人世的全部荒原，望向彼方安静的安息之境。可它的每一根骨头、每一处关节，我都熟得像自己的拳头一样。还有那柄古战斧，看上去仿佛随时会被一只戴甲的手抓起，借着健臂之力抡将出去，咔嚓一声连破头盔、头骨与脑髓，带着又一个迷迷惘惘的鬼魂，侵扰那未知之境。我倒真愿意住在*那*间房间里，只要我进得去。」
+
+第二天他比平日回家早，把镜子固定在墙上，安在长房间一端的壁炉上方。随后他细心拭去镜面上的灰尘，镜子便从那遮蔽着它的妒忌的尘衣之下焕然生光，清澈得像一泓映着阳光的泉水。但他的兴致主要放在镜框那奇特的雕饰上。他先用刷子尽力把它刷净，继而逐处细细审察，盼能发现某种足以揭示雕刻者用心的线索。然而他未能如愿；末了，他略觉倦怠与失望地停了下来，对着镜中房间的幽深处茫然凝望了片刻。但不多时，他半自语般说道：「镜子是件多么奇怪的东西啊！它和人的想象之间，又存在着多么奇妙的亲和！因为我这间房间，我在镜中看它时，是同一间，却又不是同一间。它并非我住的这间房间的单纯映像，倒像是我正在一篇自己喜欢的小说里读到它。它那平凡的气息全然消失了。镜子把它从事实的领域提升到艺术的国度；它这样映现在我眼前，便已给那原本生硬赤裸的东西披上了兴味；正如人在台上欣喜地看着某个角色的扮演，而在生活里，人却会对那角色避之唯恐不及，像躲避某种不堪忍受的单调乏味。可是，这岂不更是因为艺术把自然从我们感官那倦怠餍足的注视中抢救出来，从我们焦灼的日常生活那贬抑人的不公中抢救出来，转而向那离群独处的想象力发出呼唤，从而在某种程度上显出自然的本来面目，显出她呈现在孩子眼中的模样——孩子的日常生活无所畏惧亦无所奢求，迎面撞见这满溢奇迹的世界真正的意涵，便毫不追问地欢欣喜乐？就说那具骷髅吧——我几乎有些怕它，它立在那里那么安静，眼睛只望着看不见的事物，像一座瞭望塔，越过这忙碌人世的全部荒原，望向彼方安静的安息之境。可它的每一根骨头、每一处关节，我都熟得像自己的拳头一样。还有那柄古战斧，看上去仿佛随时会被一只戴甲的手抓起，借着健臂之力抡将出去，咔嚓一声连破头盔、头骨与脑髓，带着又一个迷迷惘惘的鬼魂，侵扰那未知之境。我倒真愿意住在那间房间里，只要我进得去。」
 
 ===Original===
 Scarcely had the half-moulded words floated from him, as he stood gazing into the mirror, when, striking him as with a flash of amazement that fixed him in his posture, noiseless and unannounced, glided suddenly through the door into the reflected room, with stately motion, yet reluctant and faltering step, the graceful form of a woman, clothed all in white. Her back only was visible as she walked slowly up to the couch in the further end of the room, on which she laid herself wearily, turning towards him a face of unutterable loveliness, in which suffering, and dislike, and a sense of compulsion, strangely mingled with the beauty. He stood without the power of motion for some moments, with his eyes irrecoverably fixed upon her; and even after he was conscious of the ability to move, he could not summon up courage to turn and look on her, face to face, in the veritable chamber in which he stood. At length, with a sudden effort, in which the exercise of the will was so pure, that it seemed involuntary, he turned his face to the couch. It was vacant. In bewilderment, mingled with terror, he turned again to the mirror: there, on the reflected couch, lay the exquisite lady-form. She lay with closed eyes, whence two large tears were just welling from beneath the veiling lids; still as death, save for the convulsive motion of her bosom.
@@ -2530,17 +2586,19 @@ Meantime, how fared Cosmo? As might be expected in one of his temperament, his i
 and ever he looked again, and died not, though his heart seemed ready to break with intensity of life and longing. And the more he did for her, the more he loved her; and he hoped that, although she never appeared to see him, yet she was pleased to think that one unknown would give his life to her. He tried to comfort himself over his separation from her, by thinking that perhaps some day she would see him and make signs to him, and that would satisfy him; "for," thought he, "is not this all that a loving soul can do to enter into communion with another? Nay, how many who love, never come nearer than to behold each other as in a mirror; seem to know and yet never know the inward life; never enter the other soul; and part at last, with but the vaguest notion of the universe on the borders of which they have been hovering for years? If I could but speak to her, and knew that she heard me, I should be satisfied." Once he contemplated painting a picture on the wall, which should, of necessity, convey to the lady a thought of himself; but, though he had some skill with the pencil, he found his hand tremble so much when he began the attempt, that he was forced to give it up.
 
 ===Chinese===
-这期间，科斯莫又如何了呢？正如他那样的性子所能预料的，他的兴致已开放成爱情，而他的爱情——我该说它*成熟*了呢，还是——*枯萎*成了激情？可是，唉！他爱的是一个影子。他无法走近她，无法与她说话，无法从那两片甜甜的唇间听到一点声息——他渴慕的眼睛依恋着那唇，像蜜蜂依恋着蜜的源泉。他时而对着自己唱道：
+
+这期间，科斯莫又如何了呢？正如他那样的性子所能预料的，他的兴致已开放成爱情，而他的爱情——我该说它成熟了呢，还是——枯萎成了激情？可是，唉！他爱的是一个影子。他无法走近她，无法与她说话，无法从那两片甜甜的唇间听到一点声息——他渴慕的眼睛依恋着那唇，像蜜蜂依恋着蜜的源泉。他时而对着自己唱道：
 
 > 「我将为爱那位姑娘而死；」
 
-唱了又看，看了又不曾死，虽然他的心仿佛要被生命与渴望的烈度涨破。他为她们做得越多，便爱得越深；他抱着一个希望：虽然她似乎从未看见过他，但她想到有一个无名之人肯把生命献给她，总该是欢喜的。他与她隔绝，便这样安慰自己：说不定哪一天她会看见他，向他打手势，那就足以使他满足了；「因为，」他想，「一个有爱的灵魂想与另一个灵魂相通，所能做的，岂非尽在于此？不然你看，多少相爱之人，彼此接近的程度，从不超过隔着一面镜子相望；仿佛认识那内在的生命，却永不认识；从不进入另一个灵魂；到头来分袂了，对于他们多年在其边缘盘桓的那个宇宙，所怀的仍是极其模糊的印象。我若能与她说话，并知道她听见了，我就满足了。」有一回他想在墙上画一幅画，那画必然会把他的心思传达给那女子；但他虽有几分丹青之技，才一开始动笔，手便抖得厉害，只得作罢。
+唱了又看，看了又不曾死，虽然他的心仿佛要被生命与渴望的烈度涨破。他为她做得越多，便爱得越深；他抱着一个希望：虽然她似乎从未看见过他，但她想到有一个无名之人肯把生命献给她，总该是欢喜的。他与她隔绝，便这样安慰自己：说不定哪一天她会看见他，向他打手势，那就足以使他满足了；「因为，」他想，「一个有爱的灵魂想与另一个灵魂相通，所能做的，岂非尽在于此？不然你看，多少相爱之人，彼此接近的程度，从不超过隔着一面镜子相望；仿佛认识那内在的生命，却永不认识；从不进入另一个灵魂；到头来分袂了，对于他们多年在其边缘盘桓的那个宇宙，所怀的仍是极其模糊的印象。我若能与她说话，并知道她听见了，我就满足了。」有一回他想在墙上画一幅画，那画必然会把他的心思传达给那女子；但他虽有几分丹青之技，才一开始动笔，手便抖得厉害，只得作罢。
 
 ===Original===
 One evening, as he stood gazing on his treasure, he thought he saw a faint expression of self-consciousness on her countenance, as if she surmised that passionate eyes were fixed upon her. This grew; till at last the red blood rose over her neck, and cheek, and brow. Cosmo's longing to approach her became almost delirious. This night she was dressed in an evening costume, resplendent with diamonds. This could add nothing to her beauty, but it presented it in a new aspect; enabled her loveliness to make a new manifestation of itself in a new embodiment. For essential beauty is infinite; and, as the soul of Nature needs an endless succession of varied forms to embody her loveliness, countless faces of beauty springing forth, not any two the same, at any one of her heartthrobs; so the individual form needs an infinite change of its environments, to enable it to uncover all the phases of its loveliness. Diamonds glittered from amidst her hair, half hidden in its luxuriance, like stars through dark rain-clouds; and the bracelets on her white arms flashed all the colors of a rainbow of lightnings, as she lifted her snowy hands to cover her burning face. But her beauty shone down all its adornment. "If I might have but one of her feet to kiss," thought Cosmo, "I should be content." Alas! he deceived himself, for passion is never content. Nor did he know that there are *two* ways out of her enchanted house. But, suddenly, as if the pang had been driven into his heart from without, revealing itself first in pain, and afterwards in definite form, the thought darted into his mind, "She has a lover somewhere. Remembered words of his bring the color on her face now. I am nowhere to her. She lives in another world all day, and all night, after she leaves me. Why does she come and make me love her, till I, a strong man, am too faint to look upon her more?" He looked again, and her face was pale as a lily. A sorrowful compassion seemed to rebuke the glitter of the restless jewels, and the slow tears rose in her eyes. She left her room sooner this evening than was her wont. Cosmo remained alone, with a feeling as if his bosom had been suddenly left empty and hollow, and the weight of the whole world was crushing in its walls. The next evening, for the first time since she began to come, she came not.
 
 ===Chinese===
-一天傍晚，他正站着凝望他的珍宝，仿佛看见她脸上掠过一丝自觉的神情，好像她料到有热恋的眼睛正盯着自己。这神情渐渐滋长；末了，红潮漫上她的颈项、面颊和额头。科斯莫想要接近她的渴望，几乎发为谵狂。这一晚她穿一身晚装，钻石辉煌。这于她的美原不能增色分毫，却把那美换了一个面目呈现出来；使她的可爱得以在一种新的化身里作一次新的显现。因为本质的美是无限的；正如自然的灵魂需要无穷接续的万千形态来体现她的可爱——她每一次心搏，都迸发出无数美的面容，绝无两个相同——个体的形骸也同样需要环境作无穷的变化，才能把它可爱的诸般面相一一揭展开来。钻石在她的发间闪烁，半掩在浓发丰茂的深处，像黑雨云间透出的星；她举起雪白的手去掩那灼热的脸时，白臂上的钏镯闪出一片闪电之虹的所有颜色。但她的美压倒了这一切妆饰。「倘若能容我吻一吻她的脚，」科斯莫想，「我就知足了。」唉！他骗了自己，因为激情从不知足。他也不知道，出她那被施魔的宅邸，原有*两*条路。可是，蓦地——仿佛那剧痛是从外面钉进他心里的，先显为疼痛，随后才显出确定的形状——一个念头直刺进他脑海：「她在什么地方有一个恋人。如今是她心上人旧日的话语，把她脸上的红潮唤起来的。我在她那里算不了什么。她离开我之后，整天整夜都活在另一个世界里。她为什么来，惹得我爱她，害得我一条壮汉，连再看她一眼都支持不住？」他再看时，她的脸已苍白如一朵百合。一种哀伤的怜悯仿佛在斥责那些躁动不安的珠钻的光芒，泪水缓缓地升上她的眼睛。这天晚上，她离开房间比往常都早。科斯莫独自留下，只觉胸膛忽然空了、瘪了，整个世界的重量正把它的四壁压坍下来。第二天晚上，她没有来——自她开始来之后，这是头一遭。
+
+一天傍晚，他正站着凝望他的珍宝，仿佛看见她脸上掠过一丝自觉的神情，好像她料到有热恋的眼睛正盯着自己。这神情渐渐滋长；末了，红潮漫上她的颈项、面颊和额头。科斯莫想要接近她的渴望，几乎发为谵狂。这一晚她穿一身晚装，钻石辉煌。这于她的美原不能增色分毫，却把那美换了一个面目呈现出来；使她的可爱得以在一种新的化身里作一次新的显现。因为本质的美是无限的；正如自然的灵魂需要无穷接续的万千形态来体现她的可爱——她每一次心搏，都迸发出无数美的面容，绝无两个相同——个体的形骸也同样需要环境作无穷的变化，才能把它可爱的诸般面相一一揭展开来。钻石在她的发间闪烁，半掩在浓发丰茂的深处，像黑雨云间透出的星；她举起雪白的手去掩那灼热的脸时，白臂上的钏镯闪出一片闪电之虹的所有颜色。但她的美压倒了这一切妆饰。「倘若能容我吻一吻她的脚，」科斯莫想，「我就知足了。」唉！他骗了自己，因为激情从不知足。他也不知道，出她那被施魔的宅邸，原有两条路。可是，蓦地——仿佛那剧痛是从外面钉进他心里的，先显为疼痛，随后才显出确定的形状——一个念头直刺进他脑海：「她在什么地方有一个恋人。如今是她心上人旧日的话语，把她脸上的红潮唤起来的。我在她那里算不了什么。她离开我之后，整天整夜都活在另一个世界里。她为什么来，惹得我爱她，害得我一条壮汉，连再看她一眼都支持不住？」他再看时，她的脸已苍白如一朵百合。一种哀伤的怜悯仿佛在斥责那些躁动不安的珠钻的光芒，泪水缓缓地升上她的眼睛。这天晚上，她离开房间比往常都早。科斯莫独自留下，只觉胸膛忽然空了、瘪了，整个世界的重量正把它的四壁压坍下来。第二天晚上，她没有来——自她开始来之后，这是头一遭。
 
 ===Original===
 And now Cosmo was in wretched plight. Since the thought of a rival had occurred to him, he could not rest for a moment. More than ever he longed to see the lady face to face. He persuaded himself that if he but knew the worst he would be satisfied; for then he could abandon Prague, and find that relief in constant motion, which is the hope of all active minds when invaded by distress. Meantime he waited with unspeakable anxiety for the next night, hoping she would return: but she did not appear. And now he fell really ill. Rallied by his fellow-students on his wretched looks, he ceased to attend the lectures. His engagements were neglected. He cared for nothing. The sky, with the great sun in it, was to him a heartless, burning desert. The men and women in the streets were mere puppets, without motives in themselves, or interest to him. He saw them all as on the ever-changing field of a camera obscura. She—she alone and altogether—was his universe, his well of life, his incarnate good. For six evenings she came not. Let his absorbing passion, and the slow fever that was consuming his brain, be his excuse for the resolution which he had taken and begun to execute, before that time had expired.
@@ -2668,6 +2726,7 @@ One night, he mingled with a crowd that filled the rooms of one of the most dist
 Here the speaker's voice sank to a whisper; and Cosmo, although his very soul sat listening in his ears, could hear no more. He trembled too much to dare to address the ladies, even if it had been advisable to expose himself to their curiosity. The name of the Princess was well known to him, but he had never seen her; except indeed it was she, which now he hardly doubted, who had knelt before him on that dreadful night. Fearful of attracting attention, for, from the weak state of his health, he could not recover an appearance of calmness, he made his way to the open air, and reached his lodgings; glad in this, that he at least knew where she lived, although he never dreamed of approaching her openly, even if he should be happy enough to free her from her hateful bondage. He hoped, too, that as he had unexpectedly learned so much, the other and far more important part might be revealed to him ere long.
 
 ===Chinese===
+
 一天夜里，他混进了挤满城中一座最显赫府邸厅堂的人群；因为不论什么邀请他都接受，好不错过任何机会——不管多么渺茫——去获得一点可以加速他搜寻的消息。他在那里游来荡去，凡能捕捉到的片言只语无不侧耳以听，盼着一桩水落石出。当他走近几位在角落里低声交谈的女士时，只听一个对另一个说道：「你听说冯·霍恩魏斯公主（Princess von Hohenweiss）得的怪病了吗？」
 
 「听说了；她病到如今已经一年多了。这样一位佳人偏染上这样可怕的病症，实在令人难过。近来有几个星期她好了一些，可最近这几天，同样的发作又回来了，显然比以往任何一次都更痛苦。这整个是一桩无法解释的事。」
@@ -2677,8 +2736,6 @@ Here the speaker's voice sank to a whisper; and Cosmo, although his very soul sa
 「我也只听到些残缺不全的传闻；据说约莫十八个月之前，她得罪了一个在府里担任亲信职司的老妇；那老妇语无伦次地恐吓了几句，便失踪了。这种奇特的病症随后就来了。而这故事里最奇怪的一节，是它同一面古镜的失窃牵连在一起：那面镜子原立在她的梳妆室里，她时常使用。」
 
 说到这里，说话人的嗓音低成了耳语；科斯莫虽然整个灵魂都端坐在耳朵里听着，却再也听不见更多了。他抖得太厉害，不敢上前向那几位女士搭话，纵然让自己暴露在她们的好奇心之下原本也无甚妨碍。公主的名字他久已熟悉，却从未见过她本人；除非——如今他已几乎不再怀疑——那夜跪在他面前的正是她。他生怕惹人注意，因为他病体虚弱，怎么也恢复不出一点平静的神色，便抽身走到露天里，回到寓所；他高兴的是这一点：他至少知道了她住在哪里，虽然他连梦也不曾梦想要公开去接近她，哪怕他有幸把她从那可憎的枷锁中解救出来。他还抱着一个希望：他既意外得知了这许多，那另外的、远为紧要的一半，或许不久也会向他显明。
-
----
 
 ===Original===
 "Have you seen Steinwald lately?"
@@ -2692,6 +2749,7 @@ This hint was enough for Cosmo. Von Steinwald was a man of influence in the cour
 At length, one evening, as he was passing the house of Von Steinwald, he saw the windows more than usually brilliant. He watched for a while; and seeing that company began to arrive, hastened home, and dressed as richly as he could, in the hope of mingling with the guests unquestioned; in effecting which, there could be no difficulty for a man of his carriage.
 
 ===Chinese===
+
 「你近来见过施泰因瓦尔德（Steinwald）吗？」
 
 「没有，有一阵子没见了。论花剑他差不多可以和我匹敌了，想必他认为不必再来上课了。」
@@ -2701,8 +2759,6 @@ At length, one evening, as he was passing the house of Von Steinwald, he saw the
 这句风声对科斯莫已经足够。冯·施泰因瓦尔德（von Steinwald）是朝中有势力的人物，以行事莽撞、性如烈火出名。那镜子哪怕只是有可能落在他手里，对科斯莫来说便已是地狱本身。但任何激烈的、急躁的手段都极难奏效。他要的只是一个砸碎那致命玻璃的机会；为求得这个机会，他必须待时而动。他心里盘算了种种计划，却没有一个能够拿定。
 
 终于，一天傍晚，他路过冯·施泰因瓦尔德的宅邸，看见窗户亮得比平日更盛。他守望了片刻，见宾客开始陆续到来，便急忙回家，把自己尽可能华贵地打扮起来，指望混在宾客中间无人盘诘；以他那样的仪度，要做到这一点并不为难。
-
----
 
 ===Original===
 In a lofty, silent chamber, in another part of the city, lay a form more like marble than a living woman. The loveliness of death seemed frozen upon her face, for her lips were rigid, and her eyelids closed. Her long white hands were crossed over her breast, and no breathing disturbed their repose. Beside the dead, men speak in whispers, as if the deepest rest of all could be broken by the sound of a living voice. Just so, though the soul was evidently beyond the reach of all intimations from the senses, the two ladies, who sat beside her, spoke in the gentlest tones of subdued sorrow.
@@ -2750,6 +2806,7 @@ He did not reply. His hand was pressed against his side. She looked more closely
 When Lisa came up, she found her mistress kneeling above a wan dead face, which smiled on in the spectral moonbeams.
 
 ===Chinese===
+
 这时，那女子依旧一动不动的唇间，透出一声几乎听不见的喃喃，惊动了她的侍女。她试着吐了几次音，都没有成字，忽然一声「科斯莫！」迸了出来。随后她照先前一样静静地躺着；但也只是一会儿。她发出一声狂叫，从长榻上一跃而起，直挺挺立在地板上，双臂高举过头，双手紧握，拼命向上伸着，一双睁大的眼睛闪着光，高声喊道——那声音欢腾激越，像是从坟墓中破土而出的一个灵魂——「我自由了！我自由了！我感谢你！」随后她扑倒在长榻上呜咽；又立起身，在房间里发疯似的来回疾走，动作里欢喜与焦灼搅在一处。然后她转向那两个怔立不动的侍女——「快，莉莎，我的斗篷和风帽！」接着又放低了声音——「我必须到他那里去。快些，莉莎！你愿意的话，可以跟我同去。」
 
 转眼之间她们已到了街上，急急地朝伏尔塔瓦河（Moldau）上的一座桥赶去。月亮将近中天，街上几乎空无一人。公主很快就把侍女甩在后面，等侍女踏上桥面，她已走到了桥心。
@@ -2767,8 +2824,6 @@ When Lisa came up, she found her mistress kneeling above a wan dead face, which 
 他没有回答。他的手紧紧压在胁下。她凑近细看：鲜血正从指缝间涌出。她双臂抱住他，发出一声微弱的、哀恸的号泣。
 
 等莉莎赶到，她发现女主人跪在一张灰白的死者的脸旁，那张脸在幽灵似的月光里，兀自含着微笑。
-
----
 
 ===Original===
 And now I will say no more about these wondrous volumes; though I could tell many a tale out of them, and could, perhaps, vaguely represent some entrancing thoughts of a deeper kind which I found within them. From many a sultry noon till twilight, did I sit in that grand hall, buried and risen again in these old books. And I trust I have carried away in my soul some of the exhalations of their undying leaves. In after hours of deserved or needful sorrow, portions of what I read there have often come to me again, with an unexpected comforting; which was not fruitless, even though the comfort might seem in itself groundless and vain.
@@ -3297,6 +3352,7 @@ Instinctively I struck the chords and sang. And not to break upon the record of 
  Of the home of melody.
 
 ===Chinese===
+
 > 弯成三重的弧拱吧，
  
 
@@ -3309,7 +3365,7 @@ Instinctively I struck the chords and sang. And not to break upon the record of 
  让带翅的话语浮翔、俯冲。
  
 
- *你哑默么？* 哦，不死的爱，
+ 你哑默么？ 哦，不死的爱，
  
 
  你的言语必胜过言词；
@@ -3393,6 +3449,7 @@ Instinctively I struck the chords and sang. And not to break upon the record of 
  Out its loves and longings flee!
 
 ===Chinese===
+
 > 两泓平静的熔金般的荣光之湖，
  
 
@@ -3408,7 +3465,7 @@ Instinctively I struck the chords and sang. And not to break upon the record of 
  这终于便是欢悦之门，
  
 
- 通向那向外挣扎的*我*：
+ 通向那向外挣扎的我：
  
 
  在一阵光与哀伤的雨里，
@@ -3732,13 +3789,15 @@ Ever as I sang, the veil was uplifted; ever as I sang, the signs of life grew; t
 When the daylight came, it brought the possibility of action, but with it little of consolation. With the first visible increase of light, I gazed into the chasm, but could not, for more than an hour, see sufficiently well to discover its nature. At last I saw it was almost a perpendicular opening, like a roughly excavated well, only very large. I could perceive no bottom; and it was not till the sun actually rose, that I discovered a sort of natural staircase, in many parts little more than suggested, which led round and round the gulf, descending spirally into its abyss. I saw at once that this was my path; and without a moment’s hesitation, glad to quit the sunlight, which stared at me most heartlessly, I commenced my tortuous descent. It was very difficult. In some parts I had to cling to the rocks like a bat. In one place, I dropped from the track down upon the next returning spire of the stair; which being broad in this particular portion, and standing out from the wall at right angles, received me upon my feet safe, though somewhat stupefied by the shock. After descending a great way, I found the stair ended at a narrow opening which entered the rock horizontally. Into this I crept, and, having entered, had just room to turn round. I put my head out into the shaft by which I had come down, and surveyed the course of my descent. Looking up, I saw the stars; although the sun must by this time have been high in the heavens. Looking below, I saw that the sides of the shaft went sheer down, smooth as glass; and far beneath me, I saw the reflection of the same stars I had seen in the heavens when I looked up. I turned again, and crept inwards some distance, when the passage widened, and I was at length able to stand and walk upright. Wider and loftier grew the way; new paths branched off on every side; great open halls appeared; till at last I found myself wandering on through an underground country, in which the sky was of rock, and instead of trees and flowers, there were only fantastic rocks and stones. And ever as I went, darker grew my thoughts, till at last I had no hope whatever of finding the white lady: I no longer called her to myself *my* white lady. Wherever a choice was necessary, I always chose the path which seemed to lead downwards.
 
 ===Chinese===
-天光来临时，它带来了行动的可能，却几乎没带来什么慰藉。亮光刚一显出增长，我便朝那裂壑深处凝望，可是在一个多钟头里，我都没能看得足够清楚，辨不明它的形貌。后来我终于看出，那几乎是一道垂直的开口，像一口粗加开凿的井，只是极其巨大。我望不见底；直到太阳真正升起，我才发现有一道天然石阶——许多处所不过依稀可辨——绕着深壑一圈又一圈，螺旋下行，通入它的深渊。我立刻明白，这就是我的路；我一刻也没有迟疑，甘愿撇下那无情瞪视着我的日光，开始了迂曲的下行。这条路极难走。有几处，我不得不像蝙蝠一样攀附在岩石上。有一处，我从径道上跌落下去，跌在下一圈折返的石阶尖脊上；那一段石阶恰好宽阔，又与岩壁成直角向外突出，便把我双脚安然接住——只是那一震令我有些发懵。下行了极深之后，我发现石阶尽头是一道狭窄的开口，水平没入岩体。我爬了进去；进去之后，刚有转身的余地。我把头探回我方才降下来的竖井里，察看我一路下行的来路。抬头仰望，我看见了星辰——虽然此刻太阳想必已高悬天际。俯身下望，只见竖井四壁笔直而下，光滑如镜；而在我脚下极深之处，我看见了同一些星辰的倒影——正是我抬头时在天上看见的那些。我重新转回身，向内又爬了一段，甬道渐渐开阔，我终于能够站立起来，直身而行。路越走越宽、越走越高；四面八方岔出新径；一座座敞开的大殿次第显现；到最后，我发觉自己已在一个地底国度里漫游，那里的天空是岩石做的，没有树木花草，只有奇形怪状的岩与石。而且我一路走着，思虑便一路转暗，到最后，我对于寻见白衣女郎已全然不抱希望：我不再在心里称她为*我的*白衣女郎。凡在必须抉择之处，我总是拣那条似乎通向更深处的路。
+
+天光来临时，它带来了行动的可能，却几乎没带来什么慰藉。亮光刚一显出增长，我便朝那裂壑深处凝望，可是在一个多钟头里，我都没能看得足够清楚，辨不明它的形貌。后来我终于看出，那几乎是一道垂直的开口，像一口粗加开凿的井，只是极其巨大。我望不见底；直到太阳真正升起，我才发现有一道天然石阶——许多处所不过依稀可辨——绕着深壑一圈又一圈，螺旋下行，通入它的深渊。我立刻明白，这就是我的路；我一刻也没有迟疑，甘愿撇下那无情瞪视着我的日光，开始了迂曲的下行。这条路极难走。有几处，我不得不像蝙蝠一样攀附在岩石上。有一处，我从径道上跌落下去，跌在下一圈折返的石阶尖脊上；那一段石阶恰好宽阔，又与岩壁成直角向外突出，便把我双脚安然接住——只是那一震令我有些发懵。下行了极深之后，我发现石阶尽头是一道狭窄的开口，水平没入岩体。我爬了进去；进去之后，刚有转身的余地。我把头探回我方才降下来的竖井里，察看我一路下行的来路。抬头仰望，我看见了星辰——虽然此刻太阳想必已高悬天际。俯身下望，只见竖井四壁笔直而下，光滑如镜；而在我脚下极深之处，我看见了同一些星辰的倒影——正是我抬头时在天上看见的那些。我重新转回身，向内又爬了一段，甬道渐渐开阔，我终于能够站立起来，直身而行。路越走越宽、越走越高；四面八方岔出新径；一座座敞开的大殿次第显现；到最后，我发觉自己已在一个地底国度里漫游，那里的天空是岩石做的，没有树木花草，只有奇形怪状的岩与石。而且我一路走着，思虑便一路转暗，到最后，我对于寻见白衣女郎已全然不抱希望：我不再在心里称她为我的白衣女郎。凡在必须抉择之处，我总是拣那条似乎通向更深处的路。
 
 ===Original===
 At length I began to find that these regions were inhabited. From behind a rock a peal of harsh grating laughter, full of evil humor, rang through my ears, and, looking round, I saw a queer, goblin creature, with a great head and ridiculous features, just such as those described, in German histories and travels, as Kobolds. “What do you want with me?” I said. He pointed at me with a long forefinger, very thick at the root, and sharpened to a point, and answered, “*He! he! he!* what do *you* want here?” Then, changing his tone, he continued, with mock humility—“Honored sir, vouchsafe to withdraw from thy slaves the luster of thy august presence, for thy slaves cannot support its brightness.” A second appeared, and struck in: “You are so big, you keep the sun from us. We can’t see for you, and we’re so cold.” Thereupon arose, on all sides, the most terrific uproar of laughter, from voices like those of children in volume, but scrannel and harsh as those of decrepit age, though, unfortunately, without its weakness. The whole pandemonium of fairy devils, of all varieties of fantastic ugliness, both in form and feature, and of all sizes from one to four feet, seemed to have suddenly assembled about me. At length, after a great babble of talk among themselves, in a language unknown to me, and after seemingly endless gesticulation, consultation, elbow-nudging, and unmitigated peals of laughter, they formed into a circle about one of their number, who scrambled upon a stone, and, much to my surprise, and somewhat to my dismay, began to sing, in a voice corresponding in its nature to his talking one, from beginning to end, the song with which I had brought the light into the eyes of the white lady. He sang the same air too; and, all the time, maintained a face of mock entreaty and worship; accompanying the song with the travestied gestures of one playing on the lute. The whole assembly kept silence, except at the close of every verse, when they roared, and danced, and shouted with laughter, and flung themselves on the ground, in real or pretended convulsions of delight. When he had finished, the singer threw himself from the top of the stone, turning heels over head several times in his descent; and when he did alight, it was on the top of his head, on which he hopped about, making the most grotesque gesticulations with his legs in the air. Inexpressible laughter followed, which broke up in a shower of tiny stones from innumerable hands. They could not materially injure me, although they cut me on the head and face. I attempted to run away, but they all rushed upon me, and, laying hold of every part that afforded a grasp, held me tight. Crowding about me like bees, they shouted an insect-swarm of exasperating speeches up into my face, among which the most frequently recurring were—“You shan’t have her; you shan’t have her; he! he! he! She’s for a better man; how he’ll kiss her! how he’ll kiss her!”
 
 ===Chinese===
-我终于开始发觉，这些地带是有居民栖息的。一块岩石背后，爆出一阵刺耳磨人的大笑，满含恶毒的兴味，响彻我的两耳；我回头一看，只见一个古怪的妖怪生物，大脑袋，五官滑稽，正像德国史地著作与游记里描述的那种科博尔德（Kobolds）。「你们要我怎样？」我说。他伸出一根长长的食指指着我——指根极粗，尖端削得锐细——答道：「*嘻！嘻！嘻！*倒是*你*要在这里怎样？」接着，他换了一副腔调，装出谦卑的样子继续道：「尊贵的老爷，求您容您的奴仆们避开您威仪赫赫的临在的光辉吧，因为您的奴仆们消受不起它的光亮。」第二个现出身来，插嘴道：「您太大了，把太阳都给我们挡住了。您在，我们就什么也看不见，我们还这么冷。」话音未落，四面八方腾起了最骇人的哄笑，论音量像孩童的嗓音，却又干瘪沙哑，赛过老朽衰年——可惜并没有老年的虚弱。仿佛仙境群魔的整个巢窟——形与貌无奇不有、其丑百态，身量从一英尺到四英尺不等——忽然一齐聚拢到我周围。他们先用一种我听不懂的语言彼此喧聒了好一大通，又做了仿佛无尽无休的手势、商议、以肘相碰、放肆地哄笑，末了围成一个圆圈，圈住他们中间的一个；那家伙爬上一块石头，令我大吃一惊、也颇为惶惑的是，他竟从头到尾唱起那支歌来——正是我用来把光明送进白衣女郎眼里的那一支；连曲调也唱得一样；而且自始至终摆着一副假意恳求与崇拜的面孔，一边唱，一边配着弹琉特琴者的歪拟手势。全体鸦雀无声，只是每唱完一节，他们便咆哮起来，又跳又叫，狂笑高呼，扑倒在地，作真心或假意的狂喜痉挛。他唱完了，歌者便从石头顶上翻跌下来，坠落途中连打了好几个跟斗；而他落地时，偏偏用头顶着地，就这样单凭脑袋蹦跳不休，两腿在空中做着最古怪滑稽的姿态。随之而来的是难以言表的哄笑，笑声里，无数只手抛来一阵小石子的急雨。这些石子伤不了我的筋骨，却把我头脸划破了几处。我试图逃走，他们便一齐扑上来，凡抓得住的地方一概抓住，把我紧紧拽住。他们像蜂群一样簇拥着我，把一窝昆虫般恼人的话朝我脸上一阵一阵嚷来，其中出现得最频繁的是——「你休想得到她；你休想得到她；嘻！嘻！嘻！她是留给一个更高贵的男人的；看他要怎样吻她！看他要怎样吻她！」
+
+我终于开始发觉，这些地带是有居民栖息的。一块岩石背后，爆出一阵刺耳磨人的大笑，满含恶毒的兴味，响彻我的两耳；我回头一看，只见一个古怪的妖怪生物，大脑袋，五官滑稽，正像德国史地著作与游记里描述的那种科博尔德（Kobolds）。「你们要我怎样？」我说。他伸出一根长长的食指指着我——指根极粗，尖端削得锐细——答道：「嘻！嘻！嘻！倒是你要在这里怎样？」接着，他换了一副腔调，装出谦卑的样子继续道：「尊贵的老爷，求您容您的奴仆们避开您威仪赫赫的临在的光辉吧，因为您的奴仆们消受不起它的光亮。」第二个现出身来，插嘴道：「您太大了，把太阳都给我们挡住了。您在，我们就什么也看不见，我们还这么冷。」话音未落，四面八方腾起了最骇人的哄笑，论音量像孩童的嗓音，却又干瘪沙哑，赛过老朽衰年——可惜并没有老年的虚弱。仿佛仙境群魔的整个巢窟——形与貌无奇不有、其丑百态，身量从一英尺到四英尺不等——忽然一齐聚拢到我周围。他们先用一种我听不懂的语言彼此喧聒了好一大通，又做了仿佛无尽无休的手势、商议、以肘相碰、放肆地哄笑，末了围成一个圆圈，圈住他们中间的一个；那家伙爬上一块石头，令我大吃一惊、也颇为惶惑的是，他竟从头到尾唱起那支歌来——正是我用来把光明送进白衣女郎眼里的那一支；连曲调也唱得一样；而且自始至终摆着一副假意恳求与崇拜的面孔，一边唱，一边配着弹琉特琴者的歪拟手势。全体鸦雀无声，只是每唱完一节，他们便咆哮起来，又跳又叫，狂笑高呼，扑倒在地，作真心或假意的狂喜痉挛。他唱完了，歌者便从石头顶上翻跌下来，坠落途中连打了好几个跟斗；而他落地时，偏偏用头顶着地，就这样单凭脑袋蹦跳不休，两腿在空中做着最古怪滑稽的姿态。随之而来的是难以言表的哄笑，笑声里，无数只手抛来一阵小石子的急雨。这些石子伤不了我的筋骨，却把我头脸划破了几处。我试图逃走，他们便一齐扑上来，凡抓得住的地方一概抓住，把我紧紧拽住。他们像蜂群一样簇拥着我，把一窝昆虫般恼人的话朝我脸上一阵一阵嚷来，其中出现得最频繁的是——「你休想得到她；你休想得到她；嘻！嘻！嘻！她是留给一个更高贵的男人的；看他要怎样吻她！看他要怎样吻她！」
 
 ===Original===
 The galvanic torrent of this battery of malevolence stung to life within me a spark of nobleness, and I said aloud, “Well, if he is a better man, let him have her.”
@@ -3921,11 +3980,12 @@ A crash of laughter, more discordant and deriding than any I had yet heard, inva
 I had turned to go away as I gave my reply, but now I stopped and looked at her. As a rough unsightly bud might suddenly blossom into the most lovely flower; or rather, as a sunbeam bursts through a shapeless cloud, and transfigures the earth; so burst a face of resplendent beauty, as it were *through* the unsightly visage of the woman, destroying it with light as it dawned through it. A summer sky rose above me, gray with heat; across a shining slumberous landscape, looked from afar the peaks of snow-capped mountains; and down from a great rock beside me fell a sheet of water mad with its own delight.
 
 ===Chinese===
+
 「那得看这漂亮姑娘是谁了。」我答道。
 
 「那倒不十分要紧，」她答道；「瞧这儿。」
 
-我给出回答时本已转身要走，此刻却停住脚，望着她。仿佛一枚粗粝丑陋的蓓蕾，忽然绽放成最可爱的花朵；毋宁说，仿佛一束阳光穿破一团不成形的云，使大地霎时改容——一张光华照人的美丽面容，就这样仿佛*透过*那妇人其貌不扬的面孔迸现出来，光当它从其中透出之时，便把那面孔毁去了。一轮夏日的天空在我头顶升起，因炎热而灰白；一片闪耀的、酣睡般的风景之上，远处雪峰的尖顶遥遥在望；而从我身旁一块巨岩上，倾泻下一片为自己欢喜而迷狂的水。
+我给出回答时本已转身要走，此刻却停住脚，望着她。仿佛一枚粗粝丑陋的蓓蕾，忽然绽放成最可爱的花朵；毋宁说，仿佛一束阳光穿破一团不成形的云，使大地霎时改容——一张光华照人的美丽面容，就这样仿佛透过那妇人其貌不扬的面孔迸现出来，光当它从其中透出之时，便把那面孔毁去了。一轮夏日的天空在我头顶升起，因炎热而灰白；一片闪耀的、酣睡般的风景之上，远处雪峰的尖顶遥遥在望；而从我身旁一块巨岩上，倾泻下一片为自己欢喜而迷狂的水。
 
 ===Original===
 “Stay with me,” she said, lifting up her exquisite face, and looking full in mine.
@@ -4009,7 +4069,8 @@ I may mention here, that although there was always light enough to see my path a
 How I got through this dreary part of my travels, I do not know. I do not think I was upheld by the hope that any moment the light might break in upon me; for I scarcely thought about that. I went on with a dull endurance, varied by moments of uncontrollable sadness; for more and more the conviction grew upon me that I should never see the white lady again. It may seem strange that one with whom I had held so little communion, should have so engrossed my thoughts; but benefits conferred awaken love in some minds, as surely as benefits received in others. Besides being delighted and proud that *my* songs had called the beautiful creature to life, the same fact caused me to feel a tenderness unspeakable for her, accompanied with a kind of feeling of property in her; for so the goblin Selfishness would reward the angel Love. When to all this is added, an overpowering sense of her beauty, and an unquestioning conviction that this was a true index to inward loveliness, it may be understood how it came to pass that my imagination filled my whole soul with the play of its own multitudinous colors and harmonies around the form which yet stood, a gracious marble radiance, in the midst of *its* white hall of phantasy. The time passed by unheeded; for my thoughts were busy. Perhaps this was also in part the cause of my needing no food, and never thinking how I should find any, during this subterraneous part of my travels. How long they endured I could not tell, for I had no means of measuring time; and when I looked back, there was such a discrepancy between the decisions of my imagination and my judgment, as to the length of time that had passed, that I was bewildered, and gave up all attempts to arrive at any conclusion on the point.
 
 ===Chinese===
-我是怎样走过旅途中这段凄楚的路的，我自己也不知道。我想，支撑我的并不是那种随时会有光照到我身上的盼望；因为我几乎不曾想到这一层。我只是怀着一种麻木的忍耐往前走，中间时时被一阵阵无法自制的悲伤打断；因为我心里愈来愈确信：我再也见不到那位白衣女郎了。一个同我交往如此之少的人，竟这样占据了我的全部心思，说来也许奇怪；但施予的恩惠在某些人心中唤起爱，正如领受的恩惠在另一些人心中唤起爱一样确实。何况，*我*的歌竟唤起了这美丽的生命，这事实在令我欢喜骄傲之余，又使我对她生出一种难以言说的柔情，还伴着一种把她视作己有的感觉；因为「自私」这妖怪，正是这样来酬报「爱」那天使的。在这之上，再添上她的美所给我的那种压倒一切的感觉，再添上我那份毫不迟疑的确信——确信这美正是她内在可爱的真实标记——那么便可以明白，事情怎么会是这样：我的想象力绕着那形体——那形体依然立在那里，一片温雅的大理石光华，处在*它*那白色幻象殿堂的中央——以它自身纷繁多姿的色彩与和声的流转，填满了我的整个灵魂。时光在不知不觉中过去；因为我的心思一直忙碌。这或许也是部分的原因，使我在地底旅行的这一段里，不觉得需要食物，也从不想去哪里寻找食物。这段旅行延续了多久，我说不上来，因为我没有任何计量时间的办法；而当我回望时，对于已经流逝的时间的长短，我的想象力同我的判断力所得出的结论竟如此相悖，弄得我晕头转向，索性放弃了对这一点寻求任何结论的尝试。
+
+我是怎样走过旅途中这段凄楚的路的，我自己也不知道。我想，支撑我的并不是那种随时会有光照到我身上的盼望；因为我几乎不曾想到这一层。我只是怀着一种麻木的忍耐往前走，中间时时被一阵阵无法自制的悲伤打断；因为我心里愈来愈确信：我再也见不到那位白衣女郎了。一个同我交往如此之少的人，竟这样占据了我的全部心思，说来也许奇怪；但施予的恩惠在某些人心中唤起爱，正如领受的恩惠在另一些人心中唤起爱一样确实。何况，我的歌竟唤起了这美丽的生命，这事实在令我欢喜骄傲之余，又使我对她生出一种难以言说的柔情，还伴着一种把她视作己有的感觉；因为「自私」这妖怪，正是这样来酬报「爱」那天使的。在这之上，再添上她的美所给我的那种压倒一切的感觉，再添上我那份毫不迟疑的确信——确信这美正是她内在可爱的真实标记——那么便可以明白，事情怎么会是这样：我的想象力绕着那形体——那形体依然立在那里，一片温雅的大理石光华，处在它那白色幻象殿堂的中央——以它自身纷繁多姿的色彩与和声的流转，填满了我的整个灵魂。时光在不知不觉中过去；因为我的心思一直忙碌。这或许也是部分的原因，使我在地底旅行的这一段里，不觉得需要食物，也从不想去哪里寻找食物。这段旅行延续了多久，我说不上来，因为我没有任何计量时间的办法；而当我回望时，对于已经流逝的时间的长短，我的想象力同我的判断力所得出的结论竟如此相悖，弄得我晕头转向，索性放弃了对这一点寻求任何结论的尝试。
 
 ===Original===
 A gray mist continually gathered behind me. When I looked back towards the past, this mist was the medium through which my eyes had to strain for a vision of what had gone by; and the form of the white lady had receded into an unknown region. At length the country of rock began to close again around me, gradually and slowly narrowing, till I found myself walking in a gallery of rock once more, both sides of which I could touch with my outstretched hands. It narrowed yet, until I was forced to move carefully, in order to avoid striking against the projecting pieces of rock. The roof sank lower and lower, until I was compelled, first to stoop, and then to creep on my hands and knees. It recalled terrible dreams of childhood; but I was not much afraid, because I felt sure that this was my path, and my only hope of leaving Fairy Land, of which I was now almost weary.
@@ -4033,7 +4094,8 @@ At length, on getting past an abrupt turn in the passage, through which I had to
 Before it had grown so dark, I had observed, though without any particular interest, that on one part of the shore a low platform of rock seemed to run out far into the midst of the breaking waters. Towards this I now went, scrambling over smooth stones, to which scarce even a particle of seaweed clung; and having found it, I got on it, and followed its direction, as near as I could guess, out into the tumbling chaos. I could hardly keep my feet against the wind and sea. The waves repeatedly all but swept me off my path; but I kept on my way, till I reached the end of the low promontory, which, in the fall of the waves, rose a good many feet above the surface, and, in their rise, was covered with their waters. I stood one moment, and gazed into the heaving abyss beneath me; then plunged headlong into the mounting wave below. A blessing, like the kiss of a mother, seemed to alight on my soul; a calm, deeper than that which accompanies a hope deferred, bathed my spirit. I sank far into the waters, and sought not to return. I felt as if once more the great arms of the beech-tree were around me, soothing me after the miseries I had passed through, and telling me, like a little sick child, that I should be better tomorrow. The waters of themselves lifted me, as with loving arms, to the surface. I breathed again, but did not unclose my eyes. I would not look on the wintry sea, and the pitiless gray sky. Thus I floated, till something gently touched me. It was a little boat floating beside me. How it came there I could not tell; but it rose and sank on the waters, and kept touching me in its fall, as if with a human will to let me know that help was by me. It was a little gay-colored boat, seemingly covered with glistering scales like those of a fish, all of brilliant rainbow hues. I scrambled into it, and lay down in the bottom, with a sense of exquisite repose. Then I drew over me a rich, heavy, purple cloth that was beside me; and, lying still, knew, by the sound of the waters, that my little bark was fleeting rapidly onwards. Finding, however, none of that stormy motion which the sea had manifested when I beheld it from the shore, I opened my eyes; and, looking first up, saw above me the deep violet sky of a warm southern night; and then, lifting my head, saw that I was sailing fast upon a summer sea, in the last border of a southern twilight. The aureole of the sun yet shot the extreme faint tips of its longest rays above the horizon-waves, and withdrew them not. It was a perpetual twilight. The stars, great and earnest, like children’s eyes, bent down lovingly towards the waters; and the reflected stars within seemed to float up, as if longing to meet their embraces. But when I looked down, a new wonder met my view. For, vaguely revealed beneath the wave, I floated above my whole past. The fields of my childhood flitted by; the halls of my youthful labors; the streets of great cities where I had dwelt; and the assemblies of men and women wherein I had wearied myself seeking for rest. But so indistinct were the visions, that sometimes I thought I was sailing on a shallow sea, and that strange rocks and forests of sea-plants beguiled my eye, sufficiently to be transformed, by the magic of the phantasy, into well-known objects and regions. Yet, at times, a beloved form seemed to lie close beneath me in sleep; and the eyelids would tremble as if about to forsake the conscious eye; and the arms would heave upwards, as if in dreams they sought for a satisfying presence. But these motions might come only from the heaving of the waters between those forms and me. Soon I fell asleep, overcome with fatigue and delight. In dreams of unspeakable joy﻿—of restored friendships; of revived embraces; of love which said it had never died; of faces that had vanished long ago, yet said with smiling lips that they knew nothing of the grave; of pardons implored, and granted with such bursting floods of love, that I was almost glad I had sinned﻿—thus I passed through this wondrous twilight. I awoke with the feeling that I had been kissed and loved to my heart’s content; and found that my boat was floating motionless by the grassy shore of a little island.
 
 ===Chinese===
-早在天色还没有黑到这般地步之前，我已经留意到——虽然并未特别在意——海岸有一处地方，一道低矮的石台仿佛远远伸入碎浪的中央。这时我便朝它走去，攀过一块块光滑的石头——石上连一星海草也不沾着；找到了石台，我便爬上去，循着它所指的方向——尽我所能猜测——走进那翻腾的混沌里去。顶着风和海，我几乎立不住脚。浪头一次次几乎把我从石台上扫下去；我却照旧走我的路，直到走到那道低矮的石岬的尽头：浪头跌落时，它高出水面许多英尺；浪头涌起时，它又被海水没顶。我站了片刻，俯望脚下起伏的深渊；随即头下脚上，纵身扎进下面涌起的巨浪里。一种祝福，像母亲的吻，仿佛落在我的灵魂上；一种平静——比盼望迟延之人所怀的更深的平静——浸浴了我的心灵。我朝水里深深沉去，并不想再浮上来。我觉得，仿佛山毛榉那巨大的手臂又一次环抱住我，在我历经的种种苦难之后抚慰我，又像对一个害病的小孩似的告诉我：明天就会好些了。海水自己把我托了起来，像用慈爱的手臂，托回水面。我又呼吸了，却不睁开眼睛。我不愿看那冬日的海，和那无情灰色的天空。我就这样漂浮着，直到有什么东西轻轻碰了我一下。那是一只小船，正漂在我身旁。它怎么会来到这里，我说不上来；但它在水面上一起一伏，每次下沉时总碰到我，仿佛带着一个人的意志，要让我知道救援就在身边。那是一只色彩欢快的小船，周身仿佛覆着鱼鳞一般的鳞片，闪闪发光，片片都是虹彩的鲜亮色泽。我爬进船去，躺在船底，感到一种极致精纯的安息。随后我把身旁一幅华美厚重的紫色布巾拉过来盖在身上；静静躺着，凭水声知道我的小舟正飞快前行。可是，我全然觉不出先前在岸上望见的那种风暴的颠簸，便睁开眼睛；先向上望，看见头顶上是温暖南国夜晚的深紫色天空；再抬起头，看见我正航行在一片夏日的海上，正走在南方暮色的最后一道边缘。太阳的光轮还把它最长光线那极淡的梢尖，射在海平线的浪头之上，并不收回。那是一种永恒的薄暮。星辰又大又诚挚，像孩子的眼睛，满怀爱意地向水面俯垂；水中倒映的星星仿佛向上浮起，渴望迎向它们的拥抱。可是当我低头下望，一幅新的奇景撞入眼帘。因为，波浪底下隐约显现出来的，是我的整个过去——我正漂浮在它上面。我童年的田野一闪而过；我青年劳作的厅堂；我居住过的大城的街道；还有男男女女的种种集会——我在其间寻求安息，直寻到疲惫不堪。但那些幻象如此隐约不明，有时我竟以为自己航行在一片浅海之上，以为奇异的岩石和海草的森林迷惑了我的眼睛，足以借幻想的魔力，化成熟识的器物与地域。然而，时不时地，一个可爱的形体仿佛紧贴在我身下的水中酣睡；眼睑会颤动，仿佛就要离开那有知觉的眼睛；手臂会向上抬起，仿佛在梦里寻求一个令人满足的临在。但这些动作，也可能只是那些形体与我之间的海水在起伏涌动。不久我便睡着了，被疲倦和欢喜一同压倒。在难以言说的欢乐的梦里——重续的友谊；复活的拥抱；那说自己从未死过的爱；久已消逝的面容，却用含笑的嘴唇说他们全然不知坟墓为何物；恳求的宽恕，又以那样进涌的爱之洪流赐下，叫我几乎庆幸自己曾犯过罪——就这样，我穿过了这奇妙的薄暮。我醒来时，满心感觉自己曾被亲吻、被爱到心满意足；发觉我的小舟正一动不动地漂在一座小岛青草萋萋的岸边。
+
+早在天色还没有黑到这般地步之前，我已经留意到——虽然并未特别在意——海岸有一处地方，一道低矮的石台仿佛远远伸入碎浪的中央。这时我便朝它走去，攀过一块块光滑的石头——石上连一星海草也不沾着；找到了石台，我便爬上去，循着它所指的方向——尽我所能猜测——走进那翻腾的混沌里去。顶着风和海，我几乎立不住脚。浪头一次次几乎把我从石台上扫下去；我却照旧走我的路，直到走到那道低矮的石岬的尽头：浪头跌落时，它高出水面许多英尺；浪头涌起时，它又被海水没顶。我站了片刻，俯望脚下起伏的深渊；随即头下脚上，纵身扎进下面涌起的巨浪里。一种祝福，像母亲的吻，仿佛落在我的灵魂上；一种平静——比盼望迟延之人所怀的更深的平静——浸浴了我的心灵。我朝水里深深沉去，并不想再浮上来。我觉得，仿佛山毛榉那巨大的手臂又一次环抱住我，在我历经的种种苦难之后抚慰我，又像对一个害病的小孩似的告诉我：明天就会好些了。海水自己把我托了起来，像用慈爱的手臂，托回水面。我又呼吸了，却不睁开眼睛。我不愿看那冬日的海，和那无情灰色的天空。我就这样漂浮着，直到有什么东西轻轻碰了我一下。那是一只小船，正漂在我身旁。它怎么会来到这里，我说不上来；但它在水面上一起一伏，每次下沉时总碰到我，仿佛带着一个人的意志，要让我知道救援就在身边。那是一只色彩欢快的小船，周身仿佛覆着鱼鳞一般的鳞片，闪闪发光，片片都是虹彩的鲜亮色泽。我爬进船去，躺在船底，感到一种极致精纯的安息。随后我把身旁一幅华美厚重的紫色布巾拉过来盖在身上；静静躺着，凭水声知道我的小舟正飞快前行。可是，我全然觉不出先前在岸上望见的那种风暴的颠簸，便睁开眼睛；先向上望，看见头顶上是温暖南国夜晚的深紫色天空；再抬起头，看见我正航行在一片夏日的海上，正走在南方暮色的最后一道边缘。太阳的光轮还把它最长光线那极淡的梢尖，射在海平线的浪头之上，并不收回。那是一种永恒的薄暮。星辰又大又诚挚，像孩子的眼睛，满怀爱意地向水面俯垂；水中倒映的星星仿佛向上浮起，渴望迎向它们的拥抱。可是当我低头下望，一幅新的奇景撞入眼帘。因为，波浪底下隐约显现出来的，是我的整个过去——我正漂浮在它上面。我童年的田野一闪而过；我青年劳作的厅堂；我居住过的大城的街道；还有男男女女的种种集会——我在其间寻求安息，直寻到疲惫不堪。但那些幻象如此隐约不明，有时我竟以为自己航行在一片浅海之上，以为奇异的岩石和海草的森林迷惑了我的眼睛，足以借幻想的魔力，化成熟识的器物与地域。然而，时不时地，一个可爱的形体仿佛紧贴在我身下的水中酣睡；眼睑会颤动，仿佛就要离开那有知觉的眼睛；手臂会向上抬起，仿佛在梦里寻求一个令人满足的临在。但这些动作，也可能只是那些形体与我之间的海水在起伏涌动。不久我便睡着了，被疲倦和欢喜一同压倒。在难以言说的欢乐的梦里——重续的友谊；复活的拥抱；那说自己从未死过的爱；久已消逝的面容，却用含笑的嘴唇说他们全然不知坟墓为何物；恳求的宽恕，又以那样迸涌的爱之洪流赐下，叫我几乎庆幸自己曾犯过罪——就这样，我穿过了这奇妙的薄暮。我醒来时，满心感觉自己曾被亲吻、被爱到心满意足；发觉我的小舟正一动不动地漂在一座小岛青草萋萋的岸边。
 
 ## XIX / 第十九章
 
@@ -4086,12 +4148,13 @@ As I continued to weep, she gently disengaged herself, and, taking a spoon, put 
 > *All alone I lie:*
 
 ===Chinese===
+
 > 阿格洛维尔爵士（Sir Aglovaile）骑行过教堂墓地；
-> *唱吧，我孤零零地躺着：*
+> 唱吧，我孤零零地躺着：
 > 他一路纵辔前行，全不在意
-> *孤零零地，在高天之上。*
+> 孤零零地，在高天之上。
 > 他的骏马惊侧，惶恐腾跃；
-> *我孤零零地躺着：*
+> 我孤零零地躺着：
 
 ===Original===
 > His cry might have wakened the dead men near,
@@ -4102,8 +4165,9 @@ As I continued to weep, she gently disengaged herself, and, taking a spoon, put 
 > Still in his place, like a horse of wood,
 
 ===Chinese===
+
 > 它的嘶鸣简直能惊醒近旁的死人，
-> *孤零零地，在高天之上。*
+> 孤零零地，在高天之上。
 > 正是那些躺在他脚边的死人，
 > 一个个裹着霉烂的裹尸布；
 > 但他勒住马、踢上马刺，直到那马
@@ -4134,12 +4198,13 @@ As I continued to weep, she gently disengaged herself, and, taking a spoon, put 
 > *A sigh too much, or a kiss too long,*
 
 ===Chinese===
+
 > 上面是影子，下面是尸身，
 > 都在迟缓的月光里躺着睡沉。
 > 于是她唱起来，像一阵秋风的呜咽
 > 掠过收割后剩下的麦茬：
-> *唉，事情多么容易走错！*
-> *一声叹息多了，或一个吻长了，*
+> 唉，事情多么容易走错！
+> 一声叹息多了，或一个吻长了，
 
 ===Original===
 > *And there follows a mist and a weeping rain,*
@@ -4150,12 +4215,13 @@ As I continued to weep, she gently disengaged herself, and, taking a spoon, put 
 > *And the summer night is a winter day.*
 
 ===Chinese===
-> *便有一片迷雾、一场哭泣的雨跟随而来，*
-> *而人生再不复从前。*
-> *唉，事情要走得对又是多么艰难！*
-> *在夏夜里守望是难的，*
-> *因为叹息总要来，吻总要停留，*
-> *而夏夜原是一个冬日。*
+
+> 便有一片迷雾、一场哭泣的雨跟随而来，
+> 而人生再不复从前。
+> 唉，事情要走得对又是多么艰难！
+> 在夏夜里守望是难的，
+> 因为叹息总要来，吻总要停留，
+> 而夏夜原是一个冬日。
 
 ===Original===
 > "Oh, lovely ghosts my heart is woe,
@@ -4480,10 +4546,11 @@ As I continued to weep, she gently disengaged herself, and, taking a spoon, put 
 > *And life is never the same again.*
 
 ===Chinese===
-> *唉，事情多么容易走错！*
-> *一声叹息多了，或一个吻长了，*
-> *便有一片迷雾、一场哭泣的雨跟随而来，*
-> *而人生再不复从前。*
+
+> 唉，事情多么容易走错！
+> 一声叹息多了，或一个吻长了，
+> 便有一片迷雾、一场哭泣的雨跟随而来，
+> 而人生再不复从前。
 
 ===Original===
 This was one of the simplest of her songs, which, perhaps, is the cause of my being able to remember it better than most of the others.
@@ -4574,8 +4641,9 @@ I stood in a lordly hall, where, by a blazing fire on the hearth, sat a lady, wa
 Her soft fingers speedily overcame the hard clasp of his helmet; one by one she undid the buckles of his armor; and she toiled under the weight of the mail, as she *would* carry it aside. Then she unclasped his greaves, and unbuckled his spurs; and once more she sprang into his arms, and laid her head where she could now feel the beating of his heart. Then she disengaged herself from his embrace, and, moving back a step or two, gazed at him. He stood there a mighty form, crowned with a noble head, where all sadness had disappeared, or had been absorbed in solemn purpose. Yet I suppose that he looked more thoughtful than the lady had expected to see him, for she did not renew her caresses, although his face glowed with love, and the few words he spoke were as mighty deeds for strength; but she led him towards the hearth, and seated him in an ancient chair, and set wine before him, and sat at his feet.
 
 ===Chinese===
+
 「哦，我的爱人，你回来了，我真是有福。」
-她柔软的手指很快就胜过了他头盔上坚硬的搭扣；她一件一件解开他铠甲的扣环；她在锁子甲的重压下吃力地撑着，仿佛她*定*要把它搬到一旁。然后她解开他的胫甲，褪下他的马刺；再一次扑进他的怀里，把头贴在她此刻能听见他心跳的地方。随后她从他怀抱里脱出身来，退后一两步，凝视着他。他站在那里，一个伟岸的身形，顶着高贵的头颅，一切悲哀都已消失，或者已被庄严的决心吸收。不过我想，他看上去比贵妇预想的更多了几分沉思，因为她没有重新爱抚他，虽然他脸上焕发着爱，而他说的寥寥数语，其力量堪比赫赫战功；她把他引到炉边，让他在一把古旧的椅子上坐下，把酒摆在他面前，自己坐在他的脚边。
+她柔软的手指很快就胜过了他头盔上坚硬的搭扣；她一件一件解开他铠甲的扣环；她在锁子甲的重压下吃力地撑着，仿佛她定要把它搬到一旁。然后她解开他的胫甲，褪下他的马刺；再一次扑进他的怀里，把头贴在她此刻能听见他心跳的地方。随后她从他怀抱里脱出身来，退后一两步，凝视着他。他站在那里，一个伟岸的身形，顶着高贵的头颅，一切悲哀都已消失，或者已被庄严的决心吸收。不过我想，他看上去比贵妇预想的更多了几分沉思，因为她没有重新爱抚他，虽然他脸上焕发着爱，而他说的寥寥数语，其力量堪比赫赫战功；她把他引到炉边，让他在一把古旧的椅子上坐下，把酒摆在他面前，自己坐在他的脚边。
 
 ===Original===
 "I am sad," he said, "when I think of the youth whom I met twice in the forests of Fairy Land; and who, you say, twice, with his songs, roused you from the death-sleep of an evil enchantment. There was something noble in him, but it was a nobleness of thought, and not of deed. He may yet perish of vile fear."
@@ -4638,10 +4706,11 @@ Now I could weep. When she saw me weeping, she sang:
 > 'Tis—*To love, and love, and love.*
 
 ===Chinese===
+
 > 但对那冰冷灰暗的灵魂，
 > 对那像受伤鸽子哀鸣的灵魂，
 > 还剩下什么？残破的碗里剩着一种酒——
-> 那就是——*去爱，再去爱，永远爱。*
+> 那就是——去爱，再去爱，永远爱。
 
 ===Original===
 > Better to sit at the waters' birth,
@@ -4672,8 +4741,9 @@ I rose from the earth, loving the white lady as I had never loved her before.
 Then I walked up to the door of Dismay, and opened it, and went out. And lo! I came forth upon a crowded street, where men and women went to and fro in multitudes. I knew it well; and, turning to one hand, walked sadly along the pavement. Suddenly I saw approaching me, a little way off, a form well known to me (*well-known!*—alas, how weak the word!) in the years when I thought my boyhood was left behind, and shortly before I entered the realm of Fairy Land. Wrong and Sorrow had gone together, hand-in-hand, as it is well they do. Unchangeably dear was that face. It lay in my heart as a child lies in its own white bed; but I could not meet her.
 
 ===Chinese===
+
 我从地上起来，爱着那位白衣女郎，比从前任何时候都爱她。
-随后我走向那扇畏惧之门，打开它，走了出去。看哪！我出来站在一条拥挤的街上，男男女女成群结队地来来往往。那条街我十分熟悉；我转向一边，郁郁地沿着人行道走去。忽然，我看见不远处的路上，有一个身影朝我走来——那是我十分熟识的身影（*熟识！*——唉，这词多么无力！），那时我自以为少年时代已被抛在身后，不久之后我便踏入了仙境的国度。过错与哀伤曾一同前来，手牵着手——它们本该如此同行。那张脸亲爱如初，永不改变。它安卧在我心里，如一个孩子躺在自己洁白的小床上；可我不能与她相见。
+随后我走向那扇畏惧之门，打开它，走了出去。看哪！我出来站在一条拥挤的街上，男男女女成群结队地来来往往。那条街我十分熟悉；我转向一边，郁郁地沿着人行道走去。忽然，我看见不远处的路上，有一个身影朝我走来——那是我十分熟识的身影（熟识！——唉，这词多么无力！），那时我自以为少年时代已被抛在身后，不久之后我便踏入了仙境的国度。过错与哀伤曾一同前来，手牵着手——它们本该如此同行。那张脸亲爱如初，永不改变。它安卧在我心里，如一个孩子躺在自己洁白的小床上；可我不能与她相见。
 
 ===Original===
 "Anything but that," I said, and, turning aside, sprang up the steps to a door, on which I fancied I saw the mystic sign. I entered—not the mysterious cottage, but her home. I rushed wildly on, and stood by the door of her room.
@@ -4687,7 +4757,8 @@ Then I walked up to the door of Dismay, and opened it, and went out. And lo! I c
 I opened the door gently, and stood in a great solemn church. A deep-toned bell, whose sounds throbbed and echoed and swam through the empty building, struck the hour of midnight. The moon shone through the windows of the clerestory, and enough of the ghostly radiance was diffused through the church to let me see, walking with a stately, yet somewhat trailing and stumbling step, down the opposite aisle, for I stood in one of the transepts, a figure dressed in a white robe, whether for the night, or for that longer night which lies too deep for the day, I could not tell. Was it she? and was this her chamber? I crossed the church, and followed. The figure stopped, seemed to ascend as it were a high bed, and lay down. I reached the place where it lay, glimmering white. The bed was a tomb. The light was too ghostly to see clearly, but I passed my hand over the face and the hands and the feet, which were all bare. They were cold—they were marble, but I knew them. It grew dark. I turned to retrace my steps, but found, ere long, that I had wandered into what seemed a little chapel. I groped about, seeking the door. Everything I touched belonged to the dead. My hands fell on the cold effigy of a knight who lay with his legs crossed and his sword broken beside him. He lay in his noble rest, and I lived on in ignoble strife. I felt for the left hand and a certain finger; I found there the ring I knew: he was one of my own ancestors. I was in the chapel over the burial-vault of my race. I called aloud: "If any of the dead are moving here, let them take pity upon me, for I, alas! am still alive; and let some dead woman comfort me, for I am a stranger in the land of the dead, and see no light." A warm kiss alighted on my lips through the dark. And I said, "The dead kiss well; I will not be afraid." And a great hand was reached out of the dark, and grasped mine for a moment, mightily and tenderly. I said to myself: "The veil between, though very dark, is very thin."
 
 ===Chinese===
-我轻轻推开门，站在一座庄严的大教堂里。一口深沉的钟正敲响午夜——钟声悸动着、回荡着、漂游着，穿过空旷的殿堂。月光从高侧窗照进来，幽灵般的光辉弥漫在教堂里，恰好让我看见——因为我站在一侧的翼廊里——对面长廊上，一个身穿白袍的身影正款款走来，步态庄严，却有些拖沓蹒跚；那白袍是为今夜而穿，还是为那沉在白昼之下更深处的更长的夜而穿，我说不上来。是她吗？这里是她的寝房吗？我穿过教堂，跟了上去。那身影停下，仿佛登上了一张高床，躺了下来。我来到它躺着的地方，那里隐隐闪着白光。那床是一座坟墓。光太幽惨，看不清楚，但我用手抚过那张脸、那双手、那双脚——它们都裸露着。它们是冷的——它们是大理石，可我认得它们。四周黑了下来。我转身原路折返，但不久便发觉自己已走入一处仿佛是小礼拜堂的地方。我摸索着，寻找门。我摸到的一切都属于死者。我的手落在一位骑士冰冷的卧像上，他双腿交叠躺着，断剑横在身旁。他躺在高贵的安息里，我却在不名誉的纷争中活着。我去摸那只左手和某个指头；我摸到了我认得的那个戒指：他是我自己的先祖。我正站在我家宗族墓穴之上的礼拜堂里。我高声呼唤：「若有什么死人在这里走动，求他们可怜可怜我，因为唉！我还活着；求哪一位死去的女妇人安慰安慰我，因为我在死者的国度里是个异乡人，看不见光。」黑暗中，一个温暖的吻落在我的唇上。我说：「死人吻得多好；我不再害怕了。」一只大手从黑暗中伸出来，握住我的手，片刻，既有力又温柔。我对自己说：「那隔在中间的帷幕，虽然极暗，却也极薄。」
+
+我轻轻推开门，站在一座庄严的大教堂里。一口深沉的钟正敲响午夜——钟声悸动着、回荡着、漂游着，穿过空旷的殿堂。月光从高侧窗照进来，幽灵般的光辉弥漫在教堂里，恰好让我看见——因为我站在一侧的翼廊里——对面长廊上，一个身穿白袍的身影正款款走来，步态庄严，却有些拖沓蹒跚；那白袍是为今夜而穿，还是为那沉在白昼之下更深处的更长的夜而穿，我说不上来。是她吗？这里是她的寝房吗？我穿过教堂，跟了上去。那身影停下，仿佛登上了一张高床，躺了下来。我来到它躺着的地方，那里隐隐闪着白光。那床是一座坟墓。光太幽惨，看不清楚，但我用手抚过那张脸、那双手、那双脚——它们都裸露着。它们是冷的——它们是大理石，可我认得它们。四周黑了下来。我转身原路折返，但不久便发觉自己已走入一处仿佛是小礼拜堂的地方。我摸索着，寻找门。我摸到的一切都属于死者。我的手落在一位骑士冰冷的卧像上，他双腿交叠躺着，断剑横在身旁。他躺在高贵的安息里，我却在不名誉的纷争中活着。我去摸那只左手和某个指头；我摸到了我认得的那个戒指：他是我自己的先祖。我正站在我家宗族墓穴之上的礼拜堂里。我高声呼唤：「若有什么死人在这里走动，求他们可怜可怜我，因为唉！我还活着；求哪一位死去的妇人安慰安慰我，因为我在死者的国度里是个异乡人，看不见光。」黑暗中，一个温暖的吻落在我的唇上。我说：「死人吻得多好；我不再害怕了。」一只大手从黑暗中伸出来，握住我的手，片刻，既有力又温柔。我对自己说：「那隔在中间的帷幕，虽然极暗，却也极薄。」
 
 ===Original===
 Groping my way further, I stumbled over the heavy stone that covered the entrance of the vault: and, in stumbling, descried upon the stone the mark, glowing in red fire. I caught the great ring. All my effort could not have moved the huge slab; but it opened the door of the cottage, and I threw myself once more, pale and speechless, on the couch beside the ancient dame. She sang once more:—
@@ -4827,11 +4898,13 @@ I felt very desolate as I went.
 > Th' eternall brood of glorie excellent.
 
 ===Chinese===
+
 > 你并无令名；你偶所嘉许的善行，
 > 不过是嗜欲驱使了你的血气，
-> 使你那一刻趋于至善；正如一阵穿堂的风，
-> 惯常把满室器物吹得颠倒散乱，
-> 却也许偶或把某一件吹还原位；
+> 使你那一刻趋于至善；正如一阵疾风
+> 穿堂而过，惯常把满室器物
+> 吹得颠倒散乱，却也许偶或吹来，
+> 把某一件器物吹回它合宜的处所；
 > 你的嗜欲也是如此，并非出于热诚，
 > 只是偶然驱使你把一件事做得好。
 >
@@ -4888,7 +4961,8 @@ So the elder began:
 "At length, with the help of a neighboring quarry, the whole of the external wall of the castle was finished. And now the country folks were in greater fear than before. But for several years the giants remained very peaceful. The reason of this was afterwards supposed to be the fact, that they were distantly related to several good people in the country; for, as long as these lived, they remained quiet; but as soon as they were all dead the real nature of the giants broke out. Having completed the outside of their castle, they proceeded, by spoiling the country houses around them, to make a quiet luxurious provision for their comfort within. Affairs reached such a pass, that the news of their robberies came to my father's ears; but he, alas; was so crippled in his resources, by a war he was carrying on with a neighboring prince, that he could only spare a very few men, to attempt the capture of their stronghold. Upon these the giants issued in the night, and slew every man of them. And now, grown bolder by success and impunity, they no longer confined their depredations to property, but began to seize the persons of their distinguished neighbors, knights and ladies, and hold them in durance, the misery of which was heightened by all manner of indignity, until they were redeemed by their friends, at an exorbitant ransom. Many knights have adventured their overthrow, but to their own instead; for they have all been slain, or captured, or forced to make a hasty retreat. To crown their enormities, if any man now attempts their destruction, they, immediately upon his defeat, put one or more of their captives to a shameful death, on a turret in sight of all passersby; so that they have been much less molested of late; and we, although we have burned, for years, to attack these demons and destroy them, dared not, for the sake of their captives, risk the adventure, before we should have reached at least our earliest manhood. Now, however, we are preparing for the attempt; and the grounds of this preparation are these. Having only the resolution, and not the experience, necessary for the undertaking, we went and consulted a lonely woman of wisdom, who lives not very far from here, in the direction of the quarter from which you have come. She received us most kindly, and gave us what seems to us the best of advice. She first inquired what experience we had had in arms. We told her we had been well exercised from our boyhood, and for some years had kept ourselves in constant practice, with a view to this necessity.
 
 ===Chinese===
-「后来，借了附近一处采石场之助，城堡的外墙终于全部完工。至此，乡民们比先前更加惶恐了。但此后数年，巨人们倒一直颇为安分。事后想来，缘故或许在于：他们同国中几家善良人家有疏远的亲缘；只要那些人还在世，他们便安静度日；待到那些人尽数亡故，巨人们的本性便显露出来了。城堡的外部一经完工，他们便着手糟蹋四围的乡间宅第，好在墙内为自己安排一份安静奢华的享用。事态糟到这等地步，他们劫掠的消息终于传进我父亲的耳朵；可叹啊，他正同一个邻邦的王公交战，财力因之战伤，只能拨出寥寥数人，去试取巨人的巢穴。夜里，巨人们倾巢而出，把这些人杀了个一个不剩。自此，他们得逞于前又逍遥于后，胆子愈发大了，掠夺不再限于财物，开始掳捉他们那些显贵的邻人——骑士和贵妇——囚禁起来，囚禁之苦又因百般凌辱而愈重，直到亲友们付出天价的赎金，才得赎回。许多骑士曾冒险以求颠覆他们，结果颠覆的却是自己；因为他们个个不是被杀，就是被擒，再不然便是被迫仓皇败退。更兼一件：如今若再有人尝试诛灭他们，那人一败，他们便立刻在过路人尽收眼底的一座角楼上，把一名或数名俘虏处死，死状极羞辱；因此近来敢去搅扰他们的人少得多了。而我们，虽然多年来心如火焚，渴望攻打这些恶魔、将他们剪灭，却为了那些俘虏的缘故，不敢轻举冒险，总得至少长成最早的成年，方才有望一试。不过如今，我们已在着手准备了；准备的缘由是这样的：我们空有担当此事的决心，却缺乏所需的历练，便去请教一位独居的智慧妇人；她就住在离此地不远处，正是你来的那个方向。她极其和蔼地接待了我们，给了我们一服在我们看来再好不过的方子。她先问我们在武艺上有什么阅历。我们告诉她，我们自幼便勤加操练，这几年来更一直不间断地练习，正是为了应付今日之需。
+
+「后来，借了附近一处采石场之助，城堡的外墙终于全部完工。至此，乡民们比先前更加惶恐了。但此后数年，巨人们倒一直颇为安分。事后想来，缘故或许在于：他们同国中几家善良人家有疏远的亲缘；只要那些人还在世，他们便安静度日；待到那些人尽数亡故，巨人们的本性便显露出来了。城堡的外部一经完工，他们便着手糟蹋四围的乡间宅第，好在墙内为自己安排一份安静奢华的享用。事态糟到这等地步，他们劫掠的消息终于传进我父亲的耳朵；可叹啊，他正同一个邻邦的王公交战，财力因之耗损，只能拨出寥寥数人，去试取巨人的巢穴。夜里，巨人们倾巢而出，把这些人杀了个一个不剩。自此，他们得逞于前又逍遥于后，胆子愈发大了，掠夺不再限于财物，开始掳捉他们那些显贵的邻人——骑士和贵妇——囚禁起来，囚禁之苦又因百般凌辱而愈重，直到亲友们付出天价的赎金，才得赎回。许多骑士曾冒险以求颠覆他们，结果颠覆的却是自己；因为他们个个不是被杀，就是被擒，再不然便是被迫仓皇败退。更兼一件：如今若再有人尝试诛灭他们，那人一败，他们便立刻在过路人尽收眼底的一座角楼上，把一名或数名俘虏处死，死状极羞辱；因此近来敢去搅扰他们的人少得多了。而我们，虽然多年来心如火焚，渴望攻打这些恶魔、将他们剪灭，却为了那些俘虏的缘故，不敢轻举冒险，总得至少长成最早的成年，方才有望一试。不过如今，我们已在着手准备了；准备的缘由是这样的：我们空有担当此事的决心，却缺乏所需的历练，便去请教一位独居的智慧妇人；她就住在离此地不远处，正是你来的那个方向。她极其和蔼地接待了我们，给了我们一服在我们看来再好不过的方子。她先问我们在武艺上有什么阅历。我们告诉她，我们自幼便勤加操练，这几年来更一直不间断地练习，正是为了应付今日之需。
 
 ===Original===
 " 'But you have not actually fought for life and death?' said she.
@@ -4962,7 +5036,8 @@ The younger brother soon covered a table with rough viands, but good wine; and w
 While they wrought with an armorer, in a city famed for workmanship in steel and silver, the elder had fallen in love with a lady as far beneath him in real rank, as she was above the station he had as apprentice to an armorer. Nor did he seek to further his suit by discovering himself; but there was simply so much manhood about him, that no one ever thought of rank when in his company. This is what his brother said about it. The lady could not help loving him in return. He told her when he left her, that he had a perilous adventure before him, and that when it was achieved, she would either see him return to claim her, or hear that he had died with honor. The younger brother's grief arose from the fact, that, if they were both slain, his old father, the king, would be childless. His love for his father was so exceeding, that to one unable to sympathise with it, it would have appeared extravagant. Both loved him equally at heart; but the love of the younger had been more developed, because his thoughts and anxieties had not been otherwise occupied. When at home, he had been his constant companion; and, of late, had ministered to the infirmities of his growing age. The youth was never weary of listening to the tales of his sire's youthful adventures; and had not yet in the smallest degree lost the conviction, that his father was the greatest man in the world. The grandest triumph possible to his conception was, to return to his father, laden with the spoils of one of the hated giants. But they both were in some dread, lest the thought of the loneliness of these two might occur to them, in the moment when decision was most necessary, and disturb, in some degree, the self-possession requisite for the success of their attempt. For, as I have said, they were yet untried in actual conflict. 'Now,' thought I, 'I see to what the powers of my gift must minister.' For my own part, I did not dread death, for I had nothing to care to live for; but I dreaded the encounter because of the responsibility connected with it. I resolved however to work hard, and thus grow cool, and quick, and forceful.
 
 ===Chinese===
-他们在一个以钢铁与银器工艺闻名的城中同受雇于一位盔甲匠时，做兄长的爱上了一位贵妇：论真实的品级，她远在他之下；论他做盔甲匠学徒的身份，她又远在其上。他也不曾想靠表露真身来推进他的求婚；只是他周身那样充溢着丈夫的气概，以致人们与他相处时，从来想不到品级二字。关于这段情事，他的弟弟如是说。那位贵妇不由自主地以爱相报。别离时他告诉她：前头有一场凶险的冒险等着他；待它成就之日，她要么见他回来迎娶，要么听说他已光荣地死去。弟弟的隐痛则起于这样一桩事：倘若他们双双战死，他们年迈的父亲——那位国王——便要断了子嗣。他对父亲的爱如此过分的浓烈，在不能体谅这爱的人看来，简直近于无度。两人心里同样爱父亲；只是弟弟的爱长养得更足，因为他的心思与忧念不曾别有所系。在家的时候，他常伴父王左右；近来更一直照料着他日渐衰老的种种虚弱。这青年听父亲讲他年轻时代的冒险，从不厌倦；而且丝毫未曾失掉那个信念：他的父亲是世上最伟大的人。在他所能想见的至高凯旋里，便是满载所憎巨人之一的战利品，回到父亲跟前。但他们两人都有些忧惧：唯恐这老父孤身无依的念头，会在最需要决断的时刻浮上心头，多少搅扰了此行成功所必需的镇定。因为，如我所说，他们还不曾在真的搏杀中受过试炼。「如今我明白了，」我心想，「我这禀赋的力量，原该为怎样的目标效劳。」至于我自己，我并不怕死，因为我没有非活着不可的牵挂；我怕的是那场交锋本身，因为同它相连的干系太重。但我决心发奋做工，好让自己练得冷静、迅捷、刚猛。
+
+他们在一个以钢铁与银器工艺闻名的城中同受雇于一位盔甲匠时，做兄长的爱上了一位贵妇：论真实的品级，她远在他之下；论他做盔甲匠学徒的身份，她又远在其上。他也不曾想靠表露真身来推进他的求婚；只是他周身那样充溢着丈夫的气概，以致人们与他相处时，从来想不到品级二字。关于这段情事，他的弟弟如是说。那位贵妇不由自主地以爱相报。别离时他告诉她：前头有一场凶险的冒险等着他；待它成就之日，她要么见他回来迎娶，要么听说他已光荣地死去。弟弟的隐痛则起于这样一桩事：倘若他们双双战死，他们年迈的父亲——那位国王——便要断了子嗣。他对父亲的爱如此过分的浓烈，在不能体谅这爱的人看来，简直近于无度。两人心里同样爱父亲；只是弟弟的爱长养得更足，因为他的心思与忧念不曾别有所系。在家的时候，他常伴父王左右；近来更一直照料着他日渐衰老的种种虚弱。这青年听父亲讲他年轻时代的冒险，从不厌倦；而且丝毫未曾失掉那个信念：他的父亲是世上最伟大的人。在他所能想见的至高凯旋里，便是满载所憎巨人之一的战利品，回到父亲跟前。但他们两人都有些忧惧：唯恐这两人孤身无依的念头，会在最需要决断的时刻浮上心头，多少搅扰了此行成功所必需的镇定。因为，如我所说，他们还不曾在真的搏杀中受过试炼。「如今我明白了，」我心想，「我这禀赋的力量，原该为怎样的目标效劳。」至于我自己，我并不怕死，因为我没有非活着不可的牵挂；我怕的是那场交锋本身，因为同它相连的干系太重。但我决心发奋做工，好让自己练得冷静、迅捷、刚猛。
 
 ===Original===
 The time passed away in work and song, in talk and ramble, in friendly fight and brotherly aid. I would not forge for myself armor of heavy mail like theirs, for I was not so powerful as they, and depended more for any success I might secure, upon nimbleness of motion, certainty of eye, and ready response of hand. Therefore I began to make for myself a shirt of steel plates and rings; which work, while more troublesome, was better suited to me than the heavier labor. Much assistance did the brothers give me, even after, by their instructions, I was able to make some progress alone. Their work was in a moment abandoned, to render any required aid to mine. As the old woman had promised, I tried to repay them with song; and many were the tears they both shed, over my ballads and dirges. The songs they liked best to hear were two which I made for them. They were not half so good as many others I knew, especially some I had learned from the wise woman in the cottage; but what comes nearest to our needs we like the best.
@@ -5204,9 +5279,10 @@ As I stood exhausted amidst the dead, after the first worthy deed of my life, I 
 "After all, however," I said to myself, and my heart sank, "it was only skill. Your giant was but a blunderer."
 
 ===Chinese===
+
 我平生第一桩配得上称道的功业做完了，正力竭地站在死者的中间，忽然回头一望：那魔影就躺在那里，黑黑地卧在阳光里。我走进那座孤塔，高贵的青年们那副再无用处的铠甲就躺在那里——同他们一样仰面朝天。啊，那模样何等凄凉！那是荣耀的死，可它终归是死。此刻我的歌安慰不了我。他们，那些忠心的人，已经不在了，而我竟还活着，我几乎为此羞愧。然而一想到我经受了这场试炼而没有失败，呼吸倒也自由了些。当我俯视那具因我之手倒毙的巨大身形时，胸中涌起几分自豪——这一点，或许可以得到宽宥。
 
-「可是，说到底，」我自语道，心头一沉，「那不过是指画的灵巧罢了。你的那个巨人，不过是个笨拙的莽汉。」
+「可是，说到底，」我自语道，心头一沉，「那不过是技法的灵巧罢了。你的那个巨人，不过是个笨拙的莽汉。」
 
 ===Original===
 I left the bodies of friends and foes, peaceful enough when the death-fight was over, and, hastening to the country below, roused the peasants. They came with shouting and gladness, bringing wagons to carry the bodies. I resolved to take the princes home to their father, each as he lay, in the arms of his country's foe. But first I searched the giants, and found the keys of their castle, to which I repaired, followed by a great company of the people. It was a place of wonderful strength. I released the prisoners, knights and ladies, all in a sad condition, from the cruelties and neglects of the giants. It humbled me to see them crowding round me with thanks, when in truth the glorious brothers, lying dead by their lonely tower, were those to whom the thanks belonged. I had but aided in carrying out the thought born in their brain, and uttered in visible form before ever I laid hold thereupon. Yet I did count myself happy to have been chosen for their brother in this great deed.
@@ -5329,7 +5405,8 @@ About noon, I started as if something foreign to all my senses and all my experi
 > Come into the house, so high and wide.
 
 ===Chinese===
-约在正午时分，我猛然一震，仿佛有什么全然陌生于我一切感官、一切经验的东西，猝然侵入了我的囚室；其实那不过是一个女子唱歌的声音。我全身因欢喜、惊愕与这不期之感而战栗。那歌像一个活的灵魂，像大自然的化身，走进了我这座监牢。每一个音符都收拢翅膀，像一只依人的小鸟，落在我心上。它像大海浴我全身；像芬芳的雾霭将我裹住；像一泓清冽的泉水，长长地流进我的灵魂；像本源之日光照耀着我；像母亲的声音与手掌抚慰着我。然而，正如最清澈的林间井水，有时也含一点腐叶的苦味，这歌声的欢畅，落在我这颗疲惫的、被囚的心上，也带着一丝冷的刺痛；它的温柔，拿那些早已逝去的欢乐的余晕，叫我软弱得站立不住。我哭了，半是苦涩，半是贪恋；但没有哭多久。我拭去泪水，羞于这种软弱——我以为自己早已弃绝了它。不知不觉间，我已走到门前，把耳朵贴着门坐下来，为要不漏掉那来自看不见的外间世界的启示的每一个音节。这时我听得字字分明。唱歌的人似乎就站在塔楼近旁，或是坐在那里，因为声音显示她的位置并没有移动。那支歌大致如下：—
+
+约在正午时分，我猛然一震，仿佛有什么全然陌生于我一切感官、一切经验的东西，猝然侵入了我的囚室；其实那不过是一个女子唱歌的声音。我全身因欢喜、惊愕与这不期之感而战栗。那歌像一个活的灵魂，像大自然的化身，走进了我这座监牢。每一个音符都收拢翅膀，像一只依人的小鸟，落在我心上。它像大海浴我全身；像芬芳的雾霭将我裹住；像一泓清冽的泉水，长长地流进我的灵魂；像本源之日光照耀着我；像母亲的声音与手掌抚慰着我。然而，正如最清澈的林间井水，有时也含一点腐叶的苦味，这歌声的欢畅，落在我这颗疲惫的、被囚的心上，也带着一丝冷的刺痛；它的温柔，拿那些早已逝去的欢乐的余晕，叫我软弱得站立不住。我哭了，半是苦涩，半是贪恋；但没有哭多久。我拭去泪水，羞于这种软弱——我以为自己早已弃绝了它。不知不觉间，我已走到门前，把耳朵贴着门坐下来，为要不漏掉那来自看不见的外间世界的启示的每一个音节。这时我听得字字分明。唱歌的人似乎就站在塔楼近旁，或是坐在那里，因为声音显示她的位置并没有移动。那支歌大致如下：——
 
 > 太阳像高悬的一枚金色的结，
 > 把满天光华收拢，
@@ -5418,7 +5495,8 @@ She rose, and with a smile and a farewell, turned and left me. I dared not ask h
 And so she vanished. With a sad heart, soothed by humility, and the knowledge of her peace and gladness, I bethought me what now I should do. First, I must leave the tower far behind me, lest, in some evil moment, I might be once more caged within its horrible walls. But it was ill walking in my heavy armor; and besides I had now no right to the golden spurs and the resplendent mail, fitly dulled with long neglect. I might do for a squire; but I honored knighthood too highly, to call myself any longer one of the noble brotherhood. I stripped off all my armor, piled it under the tree, just where the lady had been seated, and took my unknown way, eastward through the woods. Of all my weapons, I carried only a short axe in my hand. Then first I knew the delight of being lowly; of saying to myself, "I am what I am, nothing more." "I have failed," I said, "I have lost myself—would it had been my shadow." I looked round: the shadow was nowhere to be seen. Ere long, I learned that it was not myself, but only my shadow, that I had lost. I learned that it is better, a thousandfold, for a proud man to fall and be humbled, than to hold up his head in his pride and fancied innocence. I learned that he that will be a hero, will barely be a man; that he that will be nothing but a doer of his work, is sure of his manhood. In nothing was my ideal lowered, or dimmed, or grown less precious; I only saw it too plainly, to set myself for a moment beside it. Indeed, my ideal soon became my life; whereas, formerly, my life had consisted in a vain attempt to behold, if not my ideal in myself, at least myself in my ideal. Now, however, I took, at first, what perhaps was a mistaken pleasure, in despising and degrading myself. Another self seemed to arise, like a white spirit from a dead man, from the dumb and trampled self of the past. Doubtless, this self must again die and be buried, and again, from its tomb, spring a winged child; but of this my history as yet bears not the record. Self will come to life even in the slaying of self; but there is ever something deeper and stronger than it, which will emerge at last from the unknown abysses of the soul: will it be as a solemn gloom, burning with eyes? or a clear morning after the rain? or a smiling child, that finds itself nowhere, and everywhere?
 
 ===Chinese===
-她就这样消失了。我怀着悲哀的心——那悲哀既受谦卑的抚慰，又有她那平安与欢喜的景况为安慰——思量着此刻该做什么。第一件，我必须把那座塔楼远远抛在身后，免得在什么邪恶的时辰，再度被囚进它那可怖的四壁之中。可是穿着沉重的铠甲赶路终归不便；况且那金马刺与辉煌的甲胄，久经荒疏，黯淡得正合其分，如今我也无权再僭用了。我充其量做得一名侍从；而我太尊崇骑士的尊严，不肯再称自己为那高贵团体的一员。我褪下全身甲胄，堆在那株树下，恰放在那位女子方才坐过的地方，随后取一条未知之路，向东穿过树林而去。一切兵刃之中，我手里只带了一柄短斧。我这才头一回尝到卑微的甜美；尝到对自己说「我就是我，仅此而已」的甜美。「我失败了，」我说，「我把自己丢失了——但愿丢失的是我的魔影。」我回头四望：魔影已无影无踪。不久我便明白：我丢失的并非我自己，只是我的影子。我明白了：骄傲的人跌倒而自卑，强似他昂着头，仗着骄傲与自以为的清白站立，何止千倍。我明白了：定意要作英雄的，几乎就算不得一个人；定意只作自己本分之事的行事的，才确实保有他为人之道。我的理想并未因此贬低、黯淡、或减损其珍贵分毫；我只是把它看得太清楚，再不肯把自己放在它旁边片刻。的确，我的理想不久便成了我的生命；而在从前，我的生命只在于一种徒劳的企图——倘若不能在我自己身上看见我的理想，至少要在我的理想里看见我自己。然而起初，我在鄙弃自己、贬抑自己之中，取了一种兴许是错谬的乐趣。另一个自我仿佛站立起来，像一个白色的精灵从死人身上升起，从那往昔喑哑的、饱受践踏的自我里升起。无疑，这个自我还须再死、再被埋葬，再从它的坟墓里，迸出一个有翅膀的孩子；但这一节，我的历史至今尚未记载。自我甚至在杀死自我的行动里也会活转来；但总有一种比它更深、更强者在，终要从灵魂那未知的深渊里浮现出来：那将是什么呢——是一片燃着眼睛的庄严幽暗？是雨后清朗的早晨？还是一个含笑的孩子，发觉自己无处不在、又无一处可寻？
+
+她就这样消失了。我怀着悲哀的心——那悲哀既受谦卑的抚慰，又有她那平安与欢喜的景况为安慰——思量着此刻该做什么。第一件，我必须把那座塔楼远远抛在身后，免得在什么邪恶的时辰，再度被囚进它那可怖的四壁之中。可是穿着沉重的铠甲赶路终归不便；况且那金马刺与辉煌的甲胄，久经荒疏，黯淡得正合其分，如今我也无权再僭用了。我充其量做得一名侍从；而我太尊崇骑士的尊严，不肯再称自己为那高贵团体的一员。我褪下全身甲胄，堆在那株树下，恰放在那位女子方才坐过的地方，随后取一条未知之路，向东穿过树林而去。一切兵刃之中，我手里只带了一柄短斧。我这才头一回尝到卑微的甜美；尝到对自己说「我就是我，仅此而已」的甜美。「我失败了，」我说，「我把自己丢失了——但愿丢失的是我的魔影。」我回头四望：魔影已无影无踪。不久我便明白：我丢失的并非我自己，只是我的影子。我明白了：骄傲的人跌倒而自卑，强似他昂着头，仗着骄傲与自以为的清白站立，何止千倍。我明白了：定意要作英雄的，几乎就算不得一个人；定意只作自己本分之事的实干者，才确实保有他为人之道。我的理想并未因此贬低、黯淡、或减损其珍贵分毫；我只是把它看得太清楚，再不肯把自己放在它旁边片刻。的确，我的理想不久便成了我的生命；而在从前，我的生命只在于一种徒劳的企图——倘若不能在我自己身上看见我的理想，至少要在我的理想里看见我自己。然而起初，我在鄙弃自己、贬抑自己之中，取了一种兴许是错谬的乐趣。另一个自我仿佛站立起来，像一个白色的精灵从死人身上升起，从那往昔喑哑的、饱受践踏的自我里升起。无疑，这个自我还须再死、再被埋葬，再从它的坟墓里，迸出一个有翅膀的孩子；但这一节，我的历史至今尚未记载。自我甚至在杀死自我的行动里也会活转来；但总有一种比它更深、更强者在，终要从灵魂那未知的深渊里浮现出来：那将是什么呢——是一片燃着眼睛的庄严幽暗？是雨后清朗的早晨？还是一个含笑的孩子，发觉自己无处不在、又无一处可寻？
 
 ## XXIII / 第二十三章
 
@@ -5702,9 +5780,10 @@ Here the knight checked himself, and said no more. Neither did I urge the conver
 Thus we journeyed for several days, resting at night in such shelter as we could get; and when no better was to be had, lying in the forest under some tree, on a couch of old leaves.
 
 ===Chinese===
-「『她后来怎么样了？』我问。」
 
-「『我把她带回家，带回我的城堡，她把她的故事原原本本讲给我听；可我一直觉得，仿佛在听一个孩子说梦话。她的故事在我心里怎么也理不出头绪，虽然它自己倒像有一定的次序。我的妻子——』」
+「她后来怎么样了？」我问。
+
+「我把她带回家，带回我的城堡，她把她的故事原原本本讲给我听；可我一直觉得，仿佛在听一个孩子说梦话。她的故事在我心里怎么也理不出头绪，虽然它自己倒像有一定的次序。我的妻子——」
 
 说到这里，骑士忽然收住，不再往下说了。我也没有把话头再往前引。
 
@@ -5785,27 +5864,28 @@ Giving my battle-axe to the girl, to hold in pledge for the return of her stole,
  Speak properly, and cry, *Behold a man-child born!*
 
 ===Chinese===
+
 > 激情不灭，我们终不似天使。
 
-> 这凄凉的*客栈*，我们连歇脚打尖也难得久留，
+> 这凄凉的客栈，我们连歇脚打尖也难得久留，
 
- 我们却称之为我们的*安居之所*：
+ 我们却称之为我们的安居之所：
 
- 我们把*一步*唤作一场*赛程*：
+ 我们把一步唤作一场赛程：
 
  而天使们在他们全然启明的境地，
 
- 天使，他们*活着*，知道*存在*究竟是什么，
+ 天使，他们活着，知道存在究竟是什么，
 
  他们看尽我们语言里的全部无稽，
 
- 他们言说*事物*，而我们的*言词*——那些画坏的*图影*——只受他们鄙夷，
+ 他们言说事物，而我们的言词——那些画坏的图影——只受他们鄙夷，
 
  当我们用一句愚妄的修辞说道，
 
- *看哪，一个老人死了！*他们便
+ 看哪，一个老人死了！他们便
 
- 说得切当，呼喊道：*看哪，一个男婴降生了！*
+ 说得切当，呼喊道：看哪，一个男婴降生了！
 
 ===Original===
 I was dead, and right content. I lay in my coffin, with my hands folded in peace. The knight, and the lady I loved, wept over me. Her tears fell on my face.
@@ -5813,8 +5893,9 @@ I was dead, and right content. I lay in my coffin, with my hands folded in peace
 “He has died well,” said the lady.
 
 ===Chinese===
+
 我死了，而且心满意足。我躺在我的棺中，双手安详地交叠着。骑士和我所爱的女郎在我身上哭泣。她的眼泪落在我的脸上。
-「啊！」骑士说道，「我像疯子一般冲进他们中间，把他们像柴草一样砍倒。他们的剑像冰雹般砸在我身上，却伤不着我。我杀开一条路，直抵我的朋友跟前。他已经死了。但他扼死了那怪物；那只攥在它喉咙里的手，我得先割取出来，才解得开他的身体，把他带走。我带着他回来时，他们不敢阻拦我。」
+「啊！」骑士说道，「我像疯子一般冲进他们中间，把他们像柴草一样砍倒。他们的剑像冰雹般砸在我身上，却伤不着我。我杀开一条路，直抵我的朋友跟前。他已经死了。但他扼死了那怪物；我不得不从它喉咙上割下他攥紧的那一把肉，才解得开他的身体，把他带走。我带着他回来时，他们不敢阻拦我。」
 「他死得其所，」女郎说道。
 
 ===Original===
@@ -5901,11 +5982,12 @@ Even yet, I find myself looking round sometimes with anxiety, to see whether my 
 Thus I, who set out to find my Ideal, came back rejoicing that I had lost my Shadow.
 
 ===Chinese===
+
 我的心境不久便平静下来；我便开始履行我这新的身份所负的职分，心里指望着，我在仙境中的种种遭遇，多少已给了我一些教导。我能否把我在彼处游历的经验，译入寻常的生活？问题正在于此。还是说，我必须在属人的世界所具有的另一种形式里，把这一切重新活过一遍、重新学过一遍——虽然人的世界的经验，与仙境的经验原是彼此并行的？这些问题，我如今还回答不了。但我心里惧怕。
 
 直到如今，我有时还会不安地环顾四周，看我的影子是否端正地背日而落。我从未发现它向任何一侧偏斜。我虽然常常陷于悲伤，但我投在这世上的阴翳，并不比大多数在这世上活得同我一般久的人更多。有时我有一种奇怪的感觉，觉得自己是一个鬼魂，被打发到世上来服事我的同胞，或者毋宁说，来修补我已经做下的过错。愿这世界因我而更明亮——至少在世界的那些角落里，在我的黑暗落不到的地方。
 
-就这样，我这当初出门去寻找我的『理想』的人，归来时却满心欢喜，庆幸自己已经失掉了我的魔影。
+就这样，我这当初出门去寻找我的「理想」的人，归来时却满心欢喜，庆幸自己已经失掉了我的魔影。
 
 ===Original===
 When the thought of the blessedness I experienced, after my death in Fairy Land, is too high for me to lay hold upon it and hope in it, I often think of the wise woman in the cottage, and of her solemn assurance that she knew something too good to be told. When I am oppressed by any sorrow or real perplexity, I often feel as if I had only left her cottage for a time, and would soon return out of the vision, into it again. Sometimes, on such occasions, I find myself, unconsciously almost, looking about for the mystic mark of red, with the vague hope of entering her door, and being comforted by her wise tenderness. I then console myself by saying: “I have come through the door of Dismay; and the way back from the world into which that has led me, is through my tomb. Upon that the red sign lies, and I shall find it one day, and be glad.”
@@ -5913,6 +5995,7 @@ When the thought of the blessedness I experienced, after my death in Fairy Land,
 I will end my story with the relation of an incident which befell me a few days ago. I had been with my reapers, and, when they ceased their work at noon, I had lain down under the shadow of a great, ancient beech-tree, that stood on the edge of the field. As I lay, with my eyes closed, I began to listen to the sound of the leaves overhead. At first, they made sweet inarticulate music alone; but, by and by, the sound seemed to begin to take shape, and to be gradually molding itself into words; till, at last, I seemed able to distinguish these, half-dissolved in a little ocean of circumfluent tones: “A great good is coming—is coming—is coming to thee, Anodos;” and so over and over again. I fancied that the sound reminded me of the voice of the ancient woman, in the cottage that was four-square. I opened my eyes, and, for a moment, almost believed that I saw her face, with its many wrinkles and its young eyes, looking at me from between two hoary branches of the beech overhead. But when I looked more keenly, I saw only twigs and leaves, and the infinite sky, in tiny spots, gazing through between. Yet I know that good is coming to me—that good is always coming; though few have at all times the simplicity and the courage to believe it. What we call evil, is the only and best shape, which, for the person and his condition at the time, could be assumed by the best good. And so, *Farewell*.
 
 ===Chinese===
-当我想起自己在仙境中死过之后所经历的那种至福，觉得它高得使我无从把握、无从在其中寄托盼望时，我便常常想起方屋里那位智慧老妪，想起她那句庄严的确言：她知道一件事，好得不能述说。每当我为某种悲哀或真正的困惑所压，我常常觉得，自己仿佛只是暂时离开了她的方屋，很快就要从这幻象中出来，再回到里面去。有时，在这样的时刻，我发现自己几乎是不知不觉地四下张望，寻找那神秘的红色印记，怀着一种模糊的指望，想走进她的门，从她那智慧的温柔里得安慰。于是我便这样安慰自己：『我已经穿过了畏惧之门；从那门引我进入的世界回转来的路，必得经过我的坟墓。红色印记就躺在那坟上；有一天我必寻见它，并且欢喜。』
 
-我要以叙述几天前发生在我身上的一件事，来结束我的故事。我同我的收割人在一起；正午他们歇了工，我便躺到一株巨大而古老的山毛榉树的影子底下——那树立在田边。我躺着，闭着眼睛，开始谛听头顶树叶的声响。起初，它们只奏出一种甜美的、不成字句的音乐；但不多时，那声响似乎开始有了形状，渐渐把自己塑造成言语；直到末了，我仿佛能够分辨出这些话来——它们半消融在一片环转流动的声调汇成的小小海洋里：『一件大善正在来临——正在来临——正朝你而来，阿诺多斯；』如此一遍又一遍。我觉得这声音使我想起方屋中那位智慧老妪的声音。我睁开眼睛，有一瞬间，几乎相信自己看见了她的脸——满脸皱纹，却有一双年轻的眼睛——正从头顶山毛榉的两条灰白枝桠之间，向我望来。可等我更锐利地看去，就只见细枝与叶子，还有那无限的天空，从中间的点点罅隙里凝望进来。然而我知道，善正朝我而来——善永远正在到来；虽然很少有人在一切时刻都保有相信它的单纯与勇气。我们所谓恶的，乃是那至善者为着这个人、并他当时的境况，所能采取的唯一形状，而且是最好的形状。就这样，*别了*。
+当我想起自己在仙境中死过之后所经历的那种至福，觉得它高得使我无从把握、无从在其中寄托盼望时，我便常常想起方屋里那位智慧老妪，想起她那句庄严的确言：她知道一件事，好得不能述说。每当我为某种悲哀或真正的困惑所压，我常常觉得，自己仿佛只是暂时离开了她的方屋，很快就要从这幻象中出来，再回到里面去。有时，在这样的时刻，我发现自己几乎是不知不觉地四下张望，寻找那神秘的红色印记，怀着一种模糊的指望，想走进她的门，从她那智慧的温柔里得安慰。于是我便这样安慰自己：「我已经穿过了畏惧之门；从那门引我进入的世界回转来的路，必得经过我的坟墓。红色印记就躺在那坟上；有一天我必寻见它，并且欢喜。」
+
+我要以叙述几天前发生在我身上的一件事，来结束我的故事。我同我的收割人在一起；正午他们歇了工，我便躺到一株巨大而古老的山毛榉树的影子底下——那树立在田边。我躺着，闭着眼睛，开始谛听头顶树叶的声响。起初，它们只奏出一种甜美的、不成字句的音乐；但不多时，那声响似乎开始有了形状，渐渐把自己塑造成言语；直到末了，我仿佛能够分辨出这些话来——它们半消融在一片环转流动的声调汇成的小小海洋里：「一件大善正在来临——正在来临——正朝你而来，阿诺多斯；」如此一遍又一遍。我觉得这声音使我想起方屋中那位智慧老妪的声音。我睁开眼睛，有一瞬间，几乎相信自己看见了她的脸——满脸皱纹，却有一双年轻的眼睛——正从头顶山毛榉的两条灰白枝桠之间，向我望来。可等我更锐利地看去，就只见细枝与叶子，还有那无限的天空，从中间的点点罅隙里凝望进来。然而我知道，善正朝我而来——善永远正在到来；虽然很少有人在一切时刻都保有相信它的单纯与勇气。我们所谓恶的，乃是那至善者为着这个人、并他当时的境况，所能采取的唯一形状，而且是最好的形状。就这样，别了。

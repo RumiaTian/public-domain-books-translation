@@ -8,11 +8,11 @@ The second day was very bright, with a hot sun beating down upon the sea, and a 
 Don Manuel drank off the cordial, and was assured of a speedy recovery. But Joshua shook his head secretly over the case, and told Sir Nicholas, in his private ear, that he carried a dying man aboard the *Venture*.
 
 ===Chinese===
-第二天天气晴朗，烈日当空炙烤着海面，劲风鼓满了船帆。堂曼努埃尔（Don Manuel）仍躺在下面舱室的铺位上，前一天的心惊劳顿把他折磨得疲惫虚弱。他早饭只胡乱吃了点蘸酒的面包片，便打发女儿出去了。他发着寒热，浑身打颤，直嚷头痛。他的贴身随仆巴托洛梅奥（Bartolomeo）在他身边殷勤地团团打转，此外还有约书亚·迪姆洛克（Joshua Dimmock）伺候他的起居，而且伺候得极其在行。约书亚学问十足地大谈了好几种热症，又因不苟同堂曼努埃尔对迦勒底占星之学的见解，开出一味稳效的方子：佩戴几片绞架木。这几片东西他从身上什么角落里摸了出来，还热切地大讲其灵验神效。堂曼努埃尔烦躁地挥手把他连木片一起挥开，但总算答应喝下一剂浓烈的药酒——据向他担保，此酒径直出自博瓦莱夫人本人的蒸馏配药室，那位夫人在这些玄妙之道上可是行家里手。
+第二天天气晴朗，烈日当空炙烤着海面，劲风鼓满了船帆。唐·曼努埃尔仍躺在下面舱室的铺位上，前一天的心惊劳顿把他折磨得疲惫虚弱。他早饭只胡乱吃了点蘸酒的面包片，便打发女儿出去了。他发着寒热，浑身打颤，直嚷头痛。他的贴身随仆巴托洛梅奥（Bartolomeo）在他身边殷勤地团团打转，此外还有约书亚·迪莫克伺候他的起居，而且伺候得极其在行。约书亚学问十足地大谈了好几种热症，又因不苟同唐·曼努埃尔对迦勒底占星之学的见解，开出一味稳效的方子：佩戴几片绞架木。这几片东西他从身上什么角落里摸了出来，还热切地大讲其灵验神效。唐·曼努埃尔烦躁地挥手把他连木片一起挥开，但总算答应喝下一剂浓烈的药酒——据向他担保，此酒径直出自博瓦莱夫人本人的蒸馏配药室，那位夫人在这些玄妙之道上可是行家里手。
 
-“这是一剂稳效的药饮，老爷，我亲身验证过。”约书亚对他说，“里头有香露和安杰莉卡草，一把杜松子，还有贝托尼草，外加万应解毒剂——我想是有的——更别说苦艾了，世人皆知苦艾克制百般热症最有神效。这一切，尊贵的老爷，全由夫人亲手浸在烈酒之中，又封得严严实实，您瞧这封口便知。只请您赏光，试试它的效力！”
+“这是一剂稳效的药饮，先生，我亲身验证过。”约书亚对他说，“里头有香露和安杰莉卡草，一把杜松子，还有贝托尼草，外加万应解毒剂——我想是有的——更别说苦艾了，世人皆知苦艾克制百般热症最有神效。这一切，尊贵的先生，全由夫人亲手浸在烈酒之中，又封得严严实实，您瞧这封口便知。只请您赏光，试试它的效力！”
 
-堂曼努埃尔把药饮一饮而尽，并得到了速愈的担保。但约书亚私下里对着这病况直摇头，还附耳告诉尼古拉斯·博瓦莱爵士（Sir Nicholas Beauvallet），说他这条*冒险者号*（*Venture*）船上载着个垂死之人。
+唐·曼努埃尔把药饮一饮而尽，并得到了速愈的担保。但约书亚私下里对着这病况直摇头，还附耳告诉尼古拉斯·博瓦莱爵士（Sir Nicholas Beauvallet），说他这条冒险号船上载着个垂死之人。
 
 ===Original===
 “I know it,” Beauvallet said briefly. “If I read well the signs the *cameras de sangre* is in him.”
@@ -24,7 +24,7 @@ Don Manuel drank off the cordial, and was assured of a speedy recovery. But Josh
 ===Chinese===
 “我知道。”博瓦莱言简意赅地说，“要是我看对了症候，他身上的是血热症（*cameras de sangre*）。”
 
-“我看出来了，老爷。一眼便知。他那位仆人——要说我这辈子见过傻子，这位就是个瘦长个儿的忧郁傻子！——站在那儿絮絮叨叨扯什么每日热，可我说，不对，蠢材，该说是血热症才对。请您恩准，我来替您把皱领的褶子熨出来吧，老爷。”他为博瓦莱爵士办妥了这桩差事，退后一步端详自己的手艺。接着他又把那根熨领棒直指博瓦莱爵士，以示强调。“再者，主人，您可听仔细了！这算不得吉兆。绝不算！船上一死，祸事随至。我不是说那种战场上没准儿的横死——那不消说得。缠绵病榻的慢症可就完全是另一码事了。咱们得赶紧把这位好心的老爷送上岸去。”
+“我看出来了，老爷。一眼便知。他那位仆人——要说我这辈子见过傻子，这位就是个瘦长个儿的忧郁傻子！——站在那儿絮絮叨叨扯什么每日热，可我说，不对，蠢材，该说是血热症才对。请您恩准，我来替您把皱领的褶子熨出来吧，老爷。”他为博瓦莱爵士办妥了这桩差事，退后一步端详自己的手艺。接着他又把那根熨领棒直指博瓦莱爵士，以示强调。“再者，主人，您可听仔细了！这算不得吉兆。绝不算！船上一死，祸事随至。我不是说那种战场上没准儿的横死——那不消说得。缠绵病榻的慢症可就完全是另一码事了。咱们得赶紧把这位好心的先生送上岸去。”
 
 “这是怎么说！说的什么话，你这无赖？”博瓦莱靠在椅子里喝问，“送上岸？送到哪儿，又为了什么？”
 
@@ -82,7 +82,7 @@ Beauvallet swung out in his wake, and went up on deck to oversee an inventory of
 Thus Doña Dominica, when she came up on deck to take the air, chanced upon a sight that made her curl her lip, and lift her chin. She wandered to the quarterdeck and stood looking down into the waist, where bales of cloth were lying, and where ingots were being weighed upon a rough scale. Master Dangerfield had a sheet of paper and an inkhorn upon an upturned cask, and wrote carefully thereon while a stout, hairy fellow called weights and numbers. Near him, upon another cask, lounged Beauvallet, with a hand on his hip, and a booted leg swinging. His attention was held by what was going forward about him; he did not observe my lady upon the deck above.
 
 ===Chinese===
-博瓦莱跟着他大步出了舱，登上甲板，去监督船腰里清点*圣玛利亚号*（*Santa Maria*）货物的差事。
+博瓦莱跟着他大步出了舱，登上甲板，去监督船腰里清点圣玛利亚号货物的差事。
 
 于是，多米尼卡（Doña Dominica）上甲板来透气时，正撞见一幕叫她撇嘴抬下巴的光景。她踱到后甲板，站着俯瞰船腰：那里堆放着一捆捆布匹，一杆简陋的秤上正过着银锭的斤两。丹杰菲尔德先生（Master Dangerfield）在一只倒扣的木桶上摊开纸页、摆好墨壶，仔细地记录着，一个壮实多毛的汉子在一旁报着斤两数目。离他不远，另一只桶上闲坐着博瓦莱，一手叉腰，一条着靴的腿悠来荡去。他的心神全叫周遭的事占住了，没有留意上层甲板上的贵小姐。
 
@@ -134,7 +134,7 @@ He was beside her on the deck now, swung a leg over the rail, and sat there like
 ===Chinese===
 “这是怎么说？哪里不妥了？”尼古拉斯爵士喝问，从木桶上一跃而下，“这船害了什么病？”
 
-他已经上到升降梯一半——这没准儿正中她的下怀，只是她不肯让他瞧出来。“求您了，老爷，请待在下头守着您的财货吧。”
+他已经上到升降梯一半——这没准儿正中她的下怀，只是她不肯让他瞧出来。“求您了，先生，请待在下头守着您的财货吧。”
 
 此刻他已到她身边的甲板上，一抬腿跨过栏杆，像个没心没肺的少年似的坐在那里。“哪里不妥了？”他又问一遍，“又是过道里落灰了？”
 
@@ -146,11 +146,11 @@ She gave the smallest of sniffs. “There is this amiss, señor, that this is a 
 She tried to look witheringly upon him, but it seemed to have no effect. “You are the declared enemy of all Spaniards, señor, and well I know it.”
 
 ===Chinese===
-她极轻地嗤了一声。“不妥就在这里，老爷：这是一条海盗船，而你是我的仇敌！”
+她极轻地嗤了一声。“不妥就在这里，先生：这是一条海盗船，而你是我的仇敌！”
 
 “这话你给我咽回去，姑娘！”他快活地说，“我不是你的仇敌。”
 
-她试着拿凌厉的眼色镇住他，可这似乎全不奏效。“你是全体西班牙人公开宣明的仇敌，老爷，这一点我知道得很清楚。”
+她试着拿凌厉的眼色镇住他，可这似乎全不奏效。“你是全体西班牙人公开宣明的仇敌，先生，这一点我知道得很清楚。”
 
 ===Original===
 “But I have it in mind, sweetheart, to make an Englishwoman of you,” said Beauvallet frankly.
@@ -218,9 +218,9 @@ He had her fast indeed, with his hands gripping her arms above the elbows. He sh
 ===Chinese===
 “我告罪。不过你可以用我自己的匕首捅我，小甜心。瞧，它就在你手边。一次利落痛快的复仇！不要吗？那你要我怎么做呢？”他的双手顺着她的手臂滑到手腕；他俯下身，吻了吻她的手指。“好啦！这事就算忘了——直到我再吻你为止。”这话说得飞快，还夹着一个古灵精怪的眼风，放肆得压也压不住。
 
-“永远不会有那一天，老爷。”
+“永远不会有那一天，先生。”
 
-“这么说，她掷下了决斗手套。我把它捡起来了，小姐，并且回敬你一句西班牙谚语：——*Vivir para ver!*（且活着看吧！）”
+“这么说，她掷下了决斗手套。我把它捡起来了，小姐，并且回敬你一句西班牙谚语：且活着看吧（*Vivir para ver*）！”
 
 ===Original===
 “You will scarcely wed me by force,” she retorted. “Even you!”
@@ -274,9 +274,9 @@ She drew back a pace. “You would not!”
 ===Chinese===
 “不出一年，你就等着在西班牙见我吧。”他答道，“我举手立誓。”
 
-“西班牙可有宗教裁判所，老爷。”她提醒他。
+“西班牙可有宗教裁判所，先生。”她提醒他。
 
-“是有的，夫人。”他的口气颇为冷峻，说着从紧身上衣里掏出一本皮面装帧的书。“而且，你要是身边藏着这么一件危险货色，它没准儿连你也要抓进爪子里去，我的姑娘。”他说。
+“是有的，小姐。”他的口气颇为冷峻，说着从紧身上衣里掏出一本皮面装帧的书。“而且，你要是身边藏着这么一件危险货色，它没准儿连你也要抓进爪子里去，我的姑娘。”他说。
 
 ===Original===
 She turned pale, and clasped her hands nervously at her bosom. “Where found you that?” The breath caught in her throat.
@@ -288,7 +288,7 @@ She turned pale, and clasped her hands nervously at her bosom. “Where found yo
 ===Chinese===
 她脸色发白，紧张地把双手按在胸前。“你在哪儿找到的？”气息哽在喉咙里。
 
-“在*圣玛利亚号*上你的舱室里，孩子。你既是存着这样的心思，我越早把你安然带出西班牙，对你就越好。”他把书交到她手里。“藏严实了，要不就跟我扬帆去英格兰。”
+“在圣玛利亚号上你的舱室里，孩子。你既是存着这样的心思，我越早把你安然带出西班牙，对你就越好。”他把书交到她手里。“藏严实了，要不就跟我扬帆去英格兰。”
 
 “千万别告诉我父亲！”她急切地说。
 
@@ -304,7 +304,7 @@ She swept a curtsey. “Oh, I thank you—Sir Nicholas Beauvallet!” she mocked
 ===Chinese===
 “哎呀，你就信不过我么？哦，好狠心！”
 
-“我想这本也与你无关，老爷。”她说着重新端起了庄重，“多谢你还我书。现在请让我过去。”
+“我想这本也与你无关，先生。”她说着重新端起了庄重，“多谢你还我书。现在请让我过去。”
 
 “我是有名有姓的，孩子。我记得我早已让你知道我的名字了。”
 

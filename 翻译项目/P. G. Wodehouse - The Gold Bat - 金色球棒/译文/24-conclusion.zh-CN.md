@@ -46,9 +46,10 @@ Next day, while the form was wrestling with the moderately exciting account of C
 There was a good deal more to the effect that now was the time for all good men to come to the aid of the party, and that the constituents of Sir Eustace Briggs must look to it that they failed not in the hour of need, and so on. That was what the *Wrykyn Patriot* had to say on the subject.
 
 ===Chinese===
+
 第二天，全班正跟凯撒在高卢的事迹这篇还算有点意思的课文搏斗时，库克少爷从口袋里掏出一角剪报。他先用胳膊肘在朋友肋上狠命一顶，唤起对方的注意，随即将剪报递给奈特，并以哑剧手势请他一览。凯撒在高卢的事迹本就叫奈特兴味索然，手上因此闲出大把工夫，便照办了。剪报的标题是「可耻斗殴」，用的是《里金爱国者报》一贯以来那标志性的典雅文笔。
 
-报纸写道：「我们沉痛地报道，本地流氓行径又一次恶性发作，此类事件此前已多次令我们痛心提及。昨日，休闲广场沦为一场残暴兽性的展演之地，其恶劣程度，为本镇清誉所仅见。读者诸君当还记得，先前那尊精美的尤斯塔斯·布里格斯爵士（Sir Eustace Briggs）雕像被发现涂满柏油之时，我们即断定此乃本地激进派一党的恶意所为。事态的发展证明我们无误。昨日，一伙属于对立党派的青年被人当场发现，正欲重演故技。厚厚一层柏油刚刚涂就，对立派数名成员即行现身。一场火药味格外浓烈的大混战当即爆发，结果在警察赶到干涉之前，多名斗殴者已受重创。所幸警察随即抵达现场，费尽九牛二虎之力方才平息这场斗殴。已有数人被捕。
+报纸写道：「我们沉痛地报道，本地流氓行径又一次恶性发作，此类事件此前已多次令我们痛心提及。昨日，休闲广场沦为一场残暴兽性的展演之地，其恶劣程度，为本镇清誉所仅见。读者诸君当还记得，先前那尊精美的尤斯塔斯·布里格斯爵士雕像被发现涂满柏油之时，我们即断定此乃本地激进派一党的恶意所为。事态的发展证明我们无误。昨日，一伙属于对立党派的青年被人当场发现，正欲重演故技。厚厚一层柏油刚刚涂就，对立派数名成员即行现身。一场火药味格外浓烈的大混战当即爆发，结果在警察赶到干涉之前，多名斗殴者已受重创。所幸警察随即抵达现场，费尽九牛二虎之力方才平息这场斗殴。已有数人被捕。
 
 我们无意打击正当的党派竞逐，但对此类前述之卑劣伎俩，我们深感有理由严正抗议。我们可以向对手保证，此等行径于彼毫无益处。」
 
@@ -74,7 +75,8 @@ Clowes said gravely that it only showed the force of good example.
 “Well, ’myes,” replied O’Hara thoughtfully, “perhaps we have, I suppose.”
 
 ===Chinese===
-奥哈拉（O’Hara）设法弄到了一份报纸，拿给克劳斯（Clowes）和特雷弗（Trevor）看。
+
+奥哈拉（O』Hara）设法弄到了一份报纸，拿给克劳斯和特雷弗看。
 
 「这下好了，」他说，「没事了，你瞧。谁也不会怀疑两回给雕像涂柏油的不是同一伙人。球棒也回到你们手里了，所以没事了，你瞧。」
 
@@ -82,7 +84,7 @@ Clowes said gravely that it only showed the force of good example.
 
 奥哈拉表示，他可以试着忍一忍。
 
-「不过这运气不是好得很吗，」他说，「俺和莫里亚蒂（Moriarty）刚给尤斯塔斯爵士涂完，他们这么快就又去涂了一回？」
+「不过这运气不是好得很吗，」他说，「俺和莫里亚蒂刚给尤斯塔斯爵士涂完，他们这么快就又去涂了一回？」
 
 克劳斯正色道，这无非显示了榜样的力量。
 
@@ -92,17 +94,16 @@ Clowes said gravely that it only showed the force of good example.
 
 「呃—是啊，」奥哈拉若有所思地答道，「兴许是够多了，俺想。」
 
----
-
 ===Original===
 The term wore on. Donaldson’s won the final house-match by a matter of twenty-six points. It was, as they had expected, one of the easiest games they had had to play in the competition. Bryant’s, who were their opponents, were not strong, and had only managed to get into the final owing to their luck in drawing weak opponents for the trial heats. The real final, that had decided the ownership of the cup, had been Donaldson’s v. Seymour’s.
 
 Aldershot arrived, and the sports. Drummond and O’Hara covered themselves with glory, and brought home silver medals. But Moriarty, to the disappointment of the school, which had counted on his pulling off the middles, met a strenuous gentleman from St. Paul’s in the final, and was prematurely outed in the first minute of the third round. To him, therefore, there fell but a medal of bronze.
 
 ===Chinese===
-学期一天天过去。宿舍决赛，唐纳森宿舍（Donaldson’s）以二十六分之差夺魁。正如他们所预料的，这是整个锦标赛里他们打过的最轻松的比赛之一。对手布赖恩特宿舍（Bryant’s）实力不济，之所以能挤进决赛，全靠预赛抽签时运气好，净抽到弱旅。真正决定奖杯归属的决赛，是唐纳森宿舍对西摩宿舍（Seymour’s）那一战。
 
-奥尔德肖特（Aldershot）之行连同运动会接踵而至。德拉蒙德（Drummond）和奥哈拉双双载誉而归，捧回了银质奖章。而莫里亚蒂，全校原指望他拿下中量级，却令大家失望了：决赛中他撞上一位来自圣保罗中学（St. Paul’s）的剽悍君子，第三回合头一分钟便过早出局。于是落到他手里的，只有一枚铜章。
+学期一天天过去。宿舍决赛，唐纳森宿舍（Donaldson』s）以二十六分之差夺魁。正如他们所预料的，这是整个锦标赛里他们打过的最轻松的比赛之一。对手布赖恩特宿舍（Bryant』s）实力不济，之所以能挤进决赛，全靠预赛抽签时运气好，净抽到弱旅。真正决定奖杯归属的决赛，是唐纳森宿舍对西摩宿舍（Seymour』s）那一战。
+
+奥尔德肖特之行连同运动会接踵而至。德拉蒙德和奥哈拉双双载誉而归，捧回了银质奖章。而莫里亚蒂，全校原指望他拿下中量级，却令大家失望了：决赛中他撞上一位来自圣保罗中学（St. Paul』s）的剽悍君子，第三回合头一分钟便过早出局。于是落到他手里的，只有一枚铜章。
 
 ===Original===
 It was on the Sunday after the sports that Trevor’s connection with the bat ceased﻿—as far, that is to say, as concerned its unpleasant character (as a piece of evidence that might be used to his disadvantage). He had gone to supper with the headmaster, accompanied by Clowes and Milton. The headmaster nearly always invited a few of the house prefects to Sunday supper during the term. Sir Eustace Briggs happened to be there. He had withdrawn his insinuations concerning the part supposedly played by a member of the school in the matter of the tarred statue, and the headmaster had sealed the entente cordiale by asking him to supper.
@@ -110,7 +111,8 @@ It was on the Sunday after the sports that Trevor’s connection with the bat ce
 An ordinary man might have considered it best to keep off the delicate subject. Not so Sir Eustace Briggs. He was on to it like glue. He talked of little else throughout the whole course of the meal.
 
 ===Chinese===
-运动会后的那个星期日，特雷弗与球棒的瓜葛才算终结——也就是说，就其不愉快的性质而言（作为一件可能被用来不利于他的证物）。那天他跟克劳斯和弥尔顿（Milton）一起去校长家吃晚饭。学期里，校长几乎总要请几位宿舍级长去吃星期日晚餐。尤斯塔斯·布里格斯爵士恰好在座。他已撤回了先前那些含沙射影的话——影射涂柏油事件中有学校学生参与——校长便以请他共进晚餐的方式，缔结了诚挚友好之谊。
+
+运动会后的那个星期日，特雷弗与球棒的瓜葛才算终结——也就是说，就其不愉快的性质而言（作为一件可能被用来不利于他的证物）。那天他跟克劳斯和弥尔顿一起去校长家吃晚饭。学期里，校长几乎总要请几位宿舍级长去吃星期日晚餐。尤斯塔斯·布里格斯爵士恰好在座。他已撤回了先前那些含沙射影的话——影射涂柏油事件中有学校学生参与——校长便以请他共进晚餐的方式，缔结了诚挚友好之谊。
 
 寻常人也许会觉得，这等微妙话题还是不碰为妙。尤斯塔斯·布里格斯爵士却不。他粘上这话题就跟抹了胶似的。整顿饭从头到尾，他谈的几乎别无他事。
 
@@ -122,7 +124,8 @@ Nobody present showed the slightest desire to learn what the man Samuel Wapshott
 “The man Samuel Wapshott,” he said, “distinctly asserted that a small gold ornament, shaped like a bat, was handed by him to a lad of age coeval with these lads here.”
 
 ===Chinese===
-「本人的疑心，」宴会接近尾声时，他嗡声嗡气地说道，「诚可欣幸，业已证实全然无凭无据、无关宏旨。如前所述，此疑心最初系由塞缪尔·沃普肖特（Samuel Wapshott）其人的叙述所引发。」
+
+「本人的疑心，」宴会接近尾声时，他嗡声嗡气地说道，「诚可欣幸，业已证实全然无凭无据、无关宏旨。如前所述，此疑心最初系由塞缪尔·沃普肖特其人的叙述所引发。」
 
 在座没有一个人对流露出丝毫想知道塞缪尔·沃普肖特其人说过什么的意思，但尤斯塔斯爵士毫不气馁，继续讲下去，仿佛满桌人都屏息等着他的下文。
 

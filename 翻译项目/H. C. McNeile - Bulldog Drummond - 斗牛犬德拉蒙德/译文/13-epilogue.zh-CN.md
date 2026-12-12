@@ -24,6 +24,7 @@ For a while they were silent, occupied with matters quite foreign to such trifle
 “It isn’t over, kid; it’s just begun.” He smiled at her tenderly. “Your life and mine﻿ ﻿… isn’t it just wonderful?”
 
 ===Chinese===
+
 「我简直没法相信，休。」渐长的暮色里，菲莉丝朝丈夫身边又挪近了些；休则全然不顾两人所处的大庭广众，伸手揽住了她的腰。
 
 「不信什么，亲爱的？」他懒洋洋地问。
@@ -38,7 +39,7 @@ For a while they were silent, occupied with matters quite foreign to such trifle
 
 有一阵子两人都没说话，心里想着的尽是与彼得森父女这类琐事毫不相干的事。
 
-「我答了你的征婚启事，你高兴吗？」菲莉丝终于问。
+「我应了你的启事，你高兴吗？」菲莉丝终于问。
 
 「这问题轻浮得不配得到回答。」她丈夫板着脸说。
 

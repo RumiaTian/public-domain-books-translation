@@ -41,4 +41,9 @@ Di poema degnissima, e d’istoria.
 
 无愧于最崇高的史诗与信史。
 
-> 塔索《被解救的耶路撒冷》第十五歌
+> *
+> 塔索
+> 《被解救的耶路撒冷》
+> *
+> 第十五歌
+> （Gierus. Lib. Can. XV）

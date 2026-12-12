@@ -34,9 +34,9 @@ Has it ever been your lot, reader, to be persecuted by a pretty woman who thinks
 Once she dared to address me, so that she could boast to David that I had spoken to her. I was in the Kensington Gardens, and she asked would I tell her the time please, just as children ask, and forget as they run back with it to their nurse. But I was prepared even for this, and raising my hat I pointed with my staff to a clock in the distance. She should have been overwhelmed, but as I walked on listening intently, I thought with displeasure that I heard her laughing.
 
 ===Chinese===
-读者啊，你可曾有过这样的遭遇：被一位漂亮女人纠缠不休，而她毫无根据地认定你正为无望的迷恋而憔悴？我这几年便一直被这位心地善良、品行端正的玛丽（Mary）那不合时宜的同情追着不放。我们在街上擦肩而过时，这个可怜的糊涂虫便收敛了她的快活劲儿，仿佛在被她伤害过的人面前走得太高兴是一件丢脸的事。这时候，她的裙摆窸窣作响，像是在低声安慰我；她的手臂像善解人意的翅膀，恨不得把我变成像大卫那样的小男孩。我还隐约察觉到她心中一种可怕的得意——等她走过去了我才回过味来，那得意像一声隐隐约约的挑衅：眼睛说"你永远不行"，鼻子说"你怎么还不上？"，嘴巴说"我倒挺希望你试试的"——这就是我和玛丽擦肩而过时她的肖像。
+读者啊，你可曾有过这样的遭遇：被一位漂亮女人纠缠不休，而她毫无根据地认定你正为无望的迷恋而憔悴？我这几年便一直被这位心地善良、品行端正的玛丽·A——（Mary A—）那不合时宜的同情追着不放。我们在街上擦肩而过时，这个可怜的糊涂虫便收敛了她的快活劲儿，仿佛在被她伤害过的人面前走得太高兴是一件丢脸的事。这时候，她的裙摆窸窣作响，像是在低声安慰我；她的手臂像善解人意的翅膀，恨不得把我变成像大卫那样的小男孩。我还隐约察觉到她心中一种可怕的得意——等她走过去了我才回过味来，那得意像一声隐隐约约的挑衅：眼睛说"你永远不行"，鼻子说"你怎么还不上？"，嘴巴说"我倒挺希望你试试的"——这就是我和玛丽擦肩而过时她的肖像。
 
-有一次她竟敢主动和我说话，好向大卫吹嘘我跟她说过话。当时我在肯辛顿花园（Kensington Gardens）里，她就像小孩子问时间那样，请我告诉她几点了，然后跑回去跟保姆说的时候就忘掉了。但我对这一手早有防备，我举起帽子，用伞柄指了指远处的一座钟。她本该感激涕零才对，可我边走边竖着耳朵听，不满地发觉她在笑。
+有一次她竟敢主动和我说话，好向大卫吹嘘我跟她说过话。当时我在肯辛顿花园（Kensington Gardens）里，她就像小孩子问时间那样，请我告诉她几点了，然后跑回去跟保姆说的时候就忘掉了。但我对这一手早有防备，我举起帽子，用伞柄指了指远处的一座钟。她本该无地自容才对，可我边走边竖着耳朵听，不满地发觉她在笑。
 
 ===Original===
 Her laugh is very like David's, whom I could punch all day in order to hear him laugh. I dare say she put this laugh into him. She has been putting qualities into David, altering him, turning him forever on a lathe since the day she first knew him, and indeed long before, and all so deftly that he is still called a child of nature. When you release David's hand he is immediately lost like an arrow from the bow. No sooner do you cast eyes on him than you are thinking of birds. It is difficult to believe that he walks to the Kensington Gardens; he always seems to have alighted there: and were I to scatter crumbs I opine he would come and peck. This is not what he set out to be; it is all the doing of that timid-looking lady who affects to be greatly surprised by it. He strikes a hundred gallant poses in a day; when he tumbles, which is often, he comes to the ground like a Greek god; so Mary A— has willed it. But how she suffers that he may achieve! I have seen him climbing a tree while she stood beneath in unutterable anguish; she had to let him climb, for boys must be brave, but I am sure that, as she watched him, she fell from every branch.
@@ -126,7 +126,7 @@ He told her, and I understand that she pretended to be indignant. When I pass he
 
 "这么说玛丽二十六了！我说大卫，她可不年轻了。告诉她，等她五十二的时候我要去亲她。"
 
-他告诉了她，我听说她假装很生气。如今我在街上遇见她，她就噘嘴。显然是在为我们的会面做准备。我还听说，她说等我五十二的时候她就不会那么在乎我了——意思是那时候她就不漂亮了。女人对美真是懂得太少了。一个精神矍铄的老太太，完全可以是世上最美的风景。我承认，让我倾倒的从来不是年轻姑娘，而是她们的母亲。每次我刚要坠入情网，就忽然发现自己更喜欢她妈妈。真的，我只要看到一个有几分姿色的年轻女子，就忍不住去盘算她到了——比如说——五十二岁时会是什么样子。哦，你们这些神秘的姑娘，等你们到了五十二，我们就能看清你们了；到那时你们不得不走到台前。如果嘴巴变得酸刻，那是你们的错：你们年轻时遮掩的所有刻薄都在脸上聚拢了。但是那些美好的念头、温柔的举止和被遗忘的善意也留在那里，像晚香玉一样在暮年绽放。
+他告诉了她，我听说她假装很生气。如今我在街上遇见她，她就噘嘴。显然是在为我们的会面做准备。我还听说，她说等她五十二的时候我就不会那么看重她了——意思是那时候她就不漂亮了。女人对美真是懂得太少了。一个精神矍铄的老太太，完全可以是世上最美的风景。我承认，让我倾倒的从来不是年轻姑娘，而是她们的母亲。每次我刚要坠入情网，就忽然发现自己更喜欢她妈妈。真的，我只要看到一个有几分姿色的年轻女子，就忍不住去盘算她到了——比如说——五十二岁时会是什么样子。哦，你们这些神秘的姑娘，等你们到了五十二，我们就能看清你们了；到那时你们不得不走到台前。如果嘴巴变得酸刻，那是你们的错：你们年轻时遮掩的所有刻薄都在脸上聚拢了。但是那些美好的念头、温柔的举止和被遗忘的善意也留在那里，像月见草一样在暮年绽放。
 
 ===Original===
 Is it not strange that, though I talk thus plainly to David about his mother, he still seems to think me fond of her? How now, I reflect, what sort of bumpkin is this, and perhaps I say to him cruelly: "Boy, you are uncommonly like your mother."
@@ -172,7 +172,7 @@ You can't think how little David looked as we entered the portals of the club.
 
 等大卫见到阿喀琉斯，我知道会发生什么。这孩子会拉住英雄的手，管他叫爸爸，然后把他拽到某个圆池（Round Pond）去。
 
-有一天，大卫大约五岁，我给他寄了这样一封信："亲爱的大卫：你要是真想知道这一切是怎么开始的，今天来俱乐部跟我一起吃块牛排好吗？"
+有一天，大卫大约五岁，我给他寄了这样一封信："亲爱的大卫：你要是真想知道这一切是怎么开始的，今天来俱乐部跟我一起吃块肉排好吗？"
 
 玛丽——我后来发现她拆阅了大卫所有的信——同意了，而且还毫无疑问地叮嘱他注意看发生了什么事，好回来讲给她听，因为她虽然好奇，自己却不知道这一切是怎么开始的。我暗自好笑，猜她期待的是什么浪漫故事。
 

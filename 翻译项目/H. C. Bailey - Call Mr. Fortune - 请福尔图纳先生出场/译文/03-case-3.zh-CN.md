@@ -222,9 +222,10 @@ Nurse Dauntsey stood up. “I am engaged to him, Mr. Fortune,” she said with d
 “I blush. We both blush.” Reggie smiled at her. “Well, nurse, two other people have called me into the Lunt case.” Nurse Dauntsey cried out, and her nice face was piteous. “Take it easy and go slow, as V. Cranford says. I’m going down to Prior’s Colney now to find out who I’m acting for. Oh, my dear girl, don’t cry. I’m guessing it may be you. Now you be a good girl, and take Donald Gordon to him.”
 
 ===Chinese===
+
 「可我要的是您，福琼先生。您知道的，没人比得上您。」
 
-「我脸红了。咱们俩都脸红了。」雷吉朝她微笑。「好了，护士，另外还有两位把我请进了伦特案。」唐特西护士叫出声来，那张好看的脸楚楚可怜。「沉住气，慢慢来，就像V.克兰福德说的。我这就下普赖尔斯科尼去，看看我到底为谁办事。哦，亲爱的姑娘，别哭。我猜那人没准就是你。现在乖乖的，带唐纳德·戈登去见他。」
+「我脸红了。咱们俩都脸红了。」雷吉朝她微笑。「好了，护士，另外还有两位把我请进了伦特案。」唐特西护士叫出声来，那张好看的脸楚楚可怜。「沉住气，慢慢来，就像V·克兰福德说的。我这就下普赖尔斯科尼去，看看我到底为谁办事。哦，亲爱的姑娘，别哭。我猜那人没准就是你。现在乖乖的，带唐纳德·戈登去见他。」
 
 ===Original===
 Nurse Dauntsey held out her hands. “Oh, Mr. Fortune, don’t go against him,” she cried.
@@ -320,6 +321,7 @@ Gerald Barnes was a ruddy young man who looked and dressed like a farmer. “I s
 “Oh, he’s in very good hands. Now let’s take a walk. You’ll show me where Lunt was killed, and I’ll have a look at him.” Reggie shed his fur coat and became brisk.
 
 ===Chinese===
+
 「那伦特夫人现在要什么？」
 
 「我要是知道才见鬼了。」巴恩斯迟疑半晌说。「她觉得这案子里的名堂比侦探们看到的多，对这个逮捕她也不服气。」
@@ -328,7 +330,7 @@ Gerald Barnes was a ruddy young man who looked and dressed like a farmer. “I s
 
 「洛马斯！这么说苏格兰场（Scotland Yard）没那么十拿九稳喽。」
 
-「洛马斯显得十拿九稳吗？无礼的家伙。另外还有个V.克兰福德。」
+「洛马斯显得十拿九稳吗？无礼的家伙。另外还有个V·克兰福德。」
 
 「克兰福德这就够着您了！他可一点没耽搁。」
 
@@ -484,6 +486,7 @@ Lomas frowned. “My dear fellow! Oh, my dear fellow! Unless you’re acting for
 “I’m acting for someone all right—for V. Cranford.”
 
 ===Chinese===
+
 「你要的不是外科医生，是通灵的先知。再说，你也用不着我了。你的人都到手了。」
 
 「到手了吗？」洛马斯举起单边眼镜。「你是说克兰福德？你怎么知道克兰福德的？」
@@ -492,7 +495,7 @@ Lomas frowned. “My dear fellow! Oh, my dear fellow! Unless you’re acting for
 
 洛马斯皱起眉头。「我亲爱的伙计！哦，我亲爱的伙计！你要不是受人之托办事，在这儿可名不正言不顺，你说是不是。」
 
-「我正是受人之托——为V.克兰福德办事。」
+「我正是受人之托——为V·克兰福德办事。」
 
 ===Original===
 “Hallo! You’ve made up your mind?” Barnes cried.

@@ -30,13 +30,14 @@ We heard him make his way to the entrance: when he was there, he spoke again.
 “Chandos, come here and lift Ellis. If I can find it, we may as well have his torch.”
 
 ===Chinese===
+
 曼塞尔（Mansel）开口了。
 
 「头一件事是保持镇定；第二件事是弄断这些铁条。这会儿请谁都别动，不然要撞到一起了。」
 
 我们听见他摸索着走向入口；到了那里，他又开口了。
 
-「钱多斯（Chandos），过来把埃利斯（Ellis）抬起来。要是我能摸到，最好把他那支火把也拿过来。」
+「钱多斯（Chandos），过来把埃利斯（Ellis）抬起来。要是我能摸到，最好把他那支手电筒也拿过来。」
 
 ===Original===
 At once I moved to the entrance and, thrusting my hands between the bars, seized the corpse under its arms and endeavoured to lift it up. But it was too heavy for me: so Mansel and Hanbury raised me, whilst I held it against the bars.
@@ -46,9 +47,10 @@ The torch was alight in a pocket, into which the dead man must have thrust it, s
 The entrance was a frame of hewn stone, eight inches thick. In this the bars were set upright, four inches apart: and, close to its foot, one was filed almost through.
 
 ===Chinese===
+
 我立刻挪到入口，双手从铁条间探进去，抓住尸首的腋下往上抬。可它太沉了，我抬不动；于是曼塞尔和汉伯里（Hanbury）把我托起来，我则把它抵在铁条上。
 
-火把在一处衣袋里还亮着——那死人听见我们的凿子凿进墙里，必定马上就把它塞了进去；曼塞尔把它取出，又摸了摸另外几个衣袋，然后叫我离铁条远些，把尸首抛到后面去。这正是我求之不得的。
+手电筒在一处衣袋里还亮着——那死人听见我们的凿子凿进墙里，必定马上就把它塞了进去；曼塞尔把它取出，又摸了摸另外几个衣袋，然后叫我离铁条远些，把尸首抛到后面去。这正是我求之不得的。
 
 入口是一圈琢石砌成的框子，厚八英寸。铁条直立着嵌在框里，彼此相隔四英寸；贴近框脚的地方，有一根已被锉得快要断了。
 
@@ -74,11 +76,12 @@ It did not take long to loosen the lower portion, but, either because the stonew
 The knowledge that the water below was rising fast and that the mouth of the shaft would soon be sealed made it hard to give our minds to the problem as freely as we would have wished and easy to return to methods which we had already discarded as forlorn. And this, I suppose, was the beginning of panic. Be that as it may, I remember Mansel sitting down with his head in his hands, whilst I leaned against the wall, holding the torch and watching Rowley filing like a madman and Hanbury, with the hammer and chisel, trying to cut a channel out of the stone.
 
 ===Chinese===
-那些铁条上下两端都嵌在石头上凿出的孔里；虽然我们的一番折腾没能把它弄松，我们锉断的那根的上半截已能在石臼里转动，甚至能上下活动——要不是下半截顶着，它早就整个脱落了。看明这一点，我们便决定把下半截弄松，指望随后把它抬起来，直到脱出石槽，再照着当初安设它的路数反其道而行，把整根铁条拆下来。
+
+那些铁条上下两端都嵌在石头上凿出的孔里；虽然我们的一番折腾没能把它弄松，我们锉断的那根的上半截已能在石孔里转动，甚至能上下活动——要不是下半截顶着，它早就整个脱落了。看明这一点，我们便决定把下半截弄松，指望随后把它抬起来，直到脱出石槽，再照着当初安设它的路数反其道而行，把整根铁条拆下来。
 
 松动下半截没费多久；可不知是石工本身沉了下去，还是当初埋设铁条时用了什么砌石的巧劲，我们总腾挪不出足够的余地去，那截铁条就是脱不出石槽。
 
-底下的水在飞快上涨，井口眼看就要封死，这两桩心事搅得我们无法专心琢磨难题，反倒动不动就退回到那些我们早已断定无望的办法上去。我想，这就是慌乱的开端。且不论如何，我记得曼塞尔双手抱头坐了下去，我靠着墙举着火把，看罗利（Rowley）发疯似的锉着铁条，看汉伯里抡锤使凿，想在石头上凿出一道槽来。
+底下的水在飞快上涨，井口眼看就要封死，这两桩心事搅得我们无法专心琢磨难题，反倒动不动就退回到那些我们早已断定无望的办法上去。我想，这就是慌乱的开端。且不论如何，我记得曼塞尔双手抱头坐了下去，我靠着墙举着手电筒，看罗利（Rowley）发疯似的锉着铁条，看汉伯里抡锤使凿，想在石头上凿出一道槽来。
 
 ===Original===
 Suddenly—
@@ -130,11 +133,12 @@ I went first, dragging a bag behind me, and, when I had reached the water, Hanbu
 The water was roughly one foot from the top of the mouth of the shaft, and I could see a pale radiance which I knew for that of the moon. The air, too, was fresh, and, chill and dank as it was, because of the depth of the well, I can never describe the relief I found in breathing it, and I think it did more to refresh me body and soul, than anything that had happened since Mansel and I had found the water at the foot of the combe.
 
 ===Chinese===
+
 当下商定一个一个地下：因为有绳子也罢没绳子也罢，这地方容不得半点花巧，两人同时抓绳，一个失手就会带下另一个。
 
 我头一个下去，身后拖着一袋；我到了水面，汉伯里跟着下来。
 
-水面离井口顶端约有一英尺，我望见一片惨白的光，我知道那是月光。空气也是新鲜的；虽说因为井深，又冷又潮，可呼吸到它，那份轻松我永远无法言传——自打曼塞尔和我在谷底找到水以来，没有一件事比它更让我身心一振。
+水面离井口顶端约有一英尺，我望见一片惨白的光，我知道那是月光。空气也是新鲜的；虽说因为井深，又冷又潮，可呼吸到它，那份轻松我永远无法言传——自打曼塞尔和我在谷地尽头找到水以来，没有一件事比它更让我身心一振。
 
 ===Original===
 So it was, I think, with us all. And of such, I suppose, is the way of Providence; for, if ever four weary men had need of comfort, we needed it then.
@@ -144,11 +148,12 @@ So it was, I think, with us all. And of such, I suppose, is the way of Providenc
 I do not think we had counted on anything else: we had, rather, deliberately refrained from leaping, so to speak, until we were come to the ditch. But we had hoped desperately to find something—some rope or scaffolding which would have given us a chance, if not of scaling the walls, at least of rising with the water and so avoiding the most miserable of deaths. But there was nothing at all: and, though I went out with the torch and, getting astride of the plank, recklessly raked the walls for as far as the torch would light them—and that was some thirty feet up—I might have spared my labour, for they were as bare as my hand.
 
 ===Chinese===
+
 我想我们个个如此。天道如此，或许正因如此；因为若说有四个疲惫的人需要一点慰藉，我们那时正是。
 
 *除了一块浮在水面的木板，井里空空荡荡，什么器具也没有，活似一枚掏空了的蛋。*
 
-我想我们原也没指望别的：毋宁说，我们一直刻意不去奢望，好比不到沟边不跳。可我们死死盼着能找到点东西——一根绳子或一副脚手架，纵然爬不上井壁，至少也能随水上涨，躲开那最凄惨的死法。可那里什么都没有：我举着火把探出去，跨上木板，不管不顾地把火把照得到的井壁一路刮了一遍——能照到三十英尺高——也是白费力气，四壁光溜溜的，一如我的手掌。
+我想我们原也没指望别的：毋宁说，我们一直刻意不去奢望，好比不到沟边不跳。可我们死死盼着能找到点东西——一根绳子或一副脚手架，纵然爬不上井壁，至少也能随水上涨，躲开那最凄惨的死法。可那里什么都没有：我举着手电筒探出去，跨上木板，不管不顾地把手电筒照得到的井壁一路刮了一遍——能照到三十英尺高——也是白费力气，四壁光溜溜的，一如我的手掌。
 
 ===Original===
 “Nothing?” said Mansel, as I came back to the shaft.
@@ -158,9 +163,10 @@ I shook my head: and, as they helped me ashore Hanbury and I, between us, let fa
 For perhaps two minutes we stood, with our eyes on the water, already full four inches higher than when I had seen it first ten minutes before.
 
 ===Chinese===
+
 「什么也没有？」我回到竖井时，曼塞尔问。
 
-我摇摇头；他们把我拉上岸时，火把在汉伯里和我手里一滑，掉了下去，就此完了。
+我摇摇头；他们把我拉上岸时，手电筒在汉伯里和我手里一滑，掉了下去，就此完了。
 
 约莫两分钟，我们站着，眼睛盯着水面——比起十分钟前我头一回看见时，它已足足涨了四英寸。
 
@@ -214,9 +220,10 @@ We were as cold now as, a short time before, we had been hot. We had to chafe ou
 Of succour from without there was no hope at all. Carson was miles away, and Bell, if indeed he was not dead or captive, was holding the postern gate.
 
 ===Chinese===
+
 我们的处境是凄凉的。
 
-方才我们热，如今又冷透了。我们得不停搓着手指，免得它们麻木。曼塞尔上身只剩一层皮肉，我们浑身透湿，滴着水，筋疲力尽。
+方才我们热，如今又冷透了。我们得不停搓着手指，免得它们麻木。曼塞尔光着上身，我们浑身透湿，滴着水，筋疲力尽。
 
 外面的救援，一丝指望也没有。卡森远在数英里之外；贝尔（Bell）若还算活着、没被捉住，就守着边门。
 
@@ -410,9 +417,10 @@ After a long time we could make out the top of the well, for the light of the mo
 We had moved, I think, thirty-six times—but I cannot be sure—and I had just taken my seat, when Mansel spoke.
 
 ===Chinese===
+
 我不记得觉得累，只记得浑身僵痛；说来也怪，我们竟能撑得那样好；因为找到石室之前，我们已经半死，坐在木板上时，我疲乏到了极点，若那时跌下去，我确信自己会像块石头似的直沉到底。可我们虽谈不上矫健，却挪得极有决心；我想撑住我们的必是神经，因为我再不信我们身上还剩一丝力气。
 
-好久之后，我们才辨出井顶的轮廓，因为月光早已没了，那里黑得很。随之，一桩新的恐惧又来纠缠：怕盗贼赶在我们上去之前回来。有时我们确信望见了火把的闪光，有时又疑心罗斯·诺布尔正守在上面，只等我们把财宝驮上去。
+好久之后，我们才辨出井顶的轮廓，因为月光早已没了，那里黑得很。随之，一桩新的恐惧又来纠缠：怕盗贼赶在我们上去之前回来。有时我们确信望见了手电筒的闪光，有时又疑心罗斯·诺布尔正守在上面，只等我们把财宝驮上去。
 
 我们大约挪了三十六回——记不真了——我刚坐定，曼塞尔开了口。
 
@@ -480,9 +488,10 @@ Mansel and Rowley bestrode the upper beam, this time facing each other, instead 
 In a flash he was at the windlass and had let go a length of chain. Then he locked the windlass and, pulling the chain in by hand, lowered it so that it hung between my face and the wall. I seized it easily enough, and one minute later I was out of the well.
 
 ===Chinese===
+
 后来我终于看出了唯一的法子。我浑身汗透，一见之下又出了一身。可那是唯一的法子；略微商量之后，我们便试了。
 
-曼塞尔和罗利跨上上面那根梁，这回面对面，不再面向井壁。我站在他们中间，踏着下面那根梁。他们坐稳后，我双手按上他们的肩，登上上面的梁；站直了，便向前扑倒在井壁上——井壁离我不过三英尺。汉伯里随即跟上来，踏着我的肩头站定。这一来他的头便与井沿齐平了，转眼间他已上去，进了堡楼。
+曼塞尔和罗利跨上上面那根梁，这回面对面，不再面向井壁。我站在他们中间，踏着下面那根梁。他们坐稳后，我双手按上他们的肩，登上上面的梁；站直了，便向前扑倒在井壁上——井壁离我不过三英尺。汉伯里随即跟上来，踏着我的肩头站定。这一来他的头便与井沿齐平了，转眼间他已上去，进了壁垒。
 
 一眨眼他已到了绞盘跟前，放出一段链子；随即锁住绞盘，用手一把一把把链子拉下来，让它垂在我脸和井壁之间。我毫不费力便抓住了它；一分钟之后，我出了井。
 
@@ -508,7 +517,8 @@ For this we were thankful: yet it quickened our concern for Tester and Bell: and
 We were, all of us, streaming with sweat; so Mansel took a shirt and a jersey, which he found hanging up, and each of us took some clothing against the cool of the night.
 
 ===Chinese===
-堡楼里空无一人。
+
+壁垒里空无一人。
 
 这是我们求之不得的；可它又加重了我们对泰斯特（Tester）和贝尔的悬心；一想起罗斯·诺布尔处置人质的那一手，我心里实在七上八下。
 
@@ -578,11 +588,12 @@ Suddenly, to our great joy, we heard Tester let out the grunt which he kept for 
 “In the oubliette, sir. There’s four of them there, *an’ the innkeeper’s pulled up the rope, so they can’t get out*.”
 
 ===Chinese===
+
 「先生。」贝尔应道。
 
 「罗斯·诺布尔在哪儿？」
 
-「在地牢里，先生。他们四个在那儿，*老板把绳子收上去了，他们出不来了*。」
+「在囚井里，先生。他们四个在那儿，*老板把绳子收上去了，他们出不来了*。」
 
 ===Original===
 “But the postern?”
@@ -620,9 +631,10 @@ I was back at the shoot in ten minutes, and at once Bell lowered the bucket full
 I arrived to find Carson throwing down our last coil of rope, and, after a little, he descended, with Tester under his arm. Almost at once the rope-ladder fell into the water, and, an instant later, Mansel slid down the shoot.
 
 ===Chinese===
+
 汉伯里和罗利简直不敢相信我的消息；说实话，连我也觉得好得近乎不真：贝尔和泰斯特安然无恙已近乎神迹，罗斯·诺布尔竟自投罗网，更是难以想象。
 
-十分钟后我回到溜槽，贝尔立刻把装满我们衣物的吊桶放了下来。接着放下吃食和酒，最后是一堆杂七杂八的东西——枪械、文件、钱，还有洛克哈特的《司各特传》（Lockhart’s Life of Scott）。末了他自己也下来了，要摆我过河，再回来接曼塞尔和卡森。可他还没穿好衣服，我已经把他渡过了河；卸空了船，我最后一次荡桨回去。
+十分钟后我回到溜槽，贝尔立刻把装满我们衣物的吊桶放了下来。接着放下吃食和酒，最后是一堆杂七杂八的东西——枪械、文件、钱，还有洛克哈特的《司各特传》（Lockhart』s Life of Scott）。末了他自己也下来了，要摆我过河，再回来接曼塞尔和卡森。可他还没穿好衣服，我已经把他渡过了河；卸空了船，我最后一次荡桨回去。
 
 我到时，卡森正把最后一盘绳索抛下来；过了一会儿，他夹着泰斯特下来了。几乎同时，绳梯落进水里，一眨眼，曼塞尔顺着溜槽滑了下来。
 
@@ -746,7 +758,8 @@ Suddenly Bell had heard the unmistakable cry of a man in terror of death. This c
 At once a spout of German had burst from the trap, and, since he could hear two voices, Bell knew that they must be those of the tanner’s allies. Their tones were plainly apprehensive, and again and again they repeated the name “Johann”: and at last Bell gathered that the cry must have come from the tanner and that *the two at the trap were suspecting foul play*.
 
 ===Chinese===
-他听见活板门开了，因为他本没睡着，他立刻和泰斯特退到了壁垒。炸弹倒没扔，可有四个人当即下到了地牢。其中一个是罗斯·诺布尔，另一个是制革匠，因为他从边门近旁经过，贝尔闻见了他身上那股气味。他们几乎随即全下了竖井。这一去许久，回来之前，又有一个人下去，跟着他们进去了。
+
+他听见活板门开了，因为他本没睡着，他立刻和泰斯特退到了坡道。炸弹倒没扔，可有四个人当即下到了囚井。其中一个是罗斯·诺布尔，另一个是制革匠，因为他从边门近旁经过，贝尔闻见了他身上那股气味。他们几乎随即全下了竖井。这一去许久，回来之前，又有一个人下去，跟着他们进去了。
 
 突然，贝尔听见一声惊心动魄的惨叫，那是一个人自知必死时的喊声。声音出自竖井。
 
@@ -760,9 +773,10 @@ Now what in the world we were doing Bell could not tell, but supposed we were ho
 He, therefore, whipped down to the gallery and, opening two of the windows, turned on our electric light, and then sped back to the postern to witness a turbulent scene, the thieves roaring orders and threats, and the innkeeper and his companion hurling down taunts and abuse. Then somebody fired at the trap, and at once, as though in answer, the rope came tumbling down on to the stile.
 
 ===Chinese===
+
 果然，盗贼们回来——不久他们就回来了——罗斯·诺布尔喝令店主把他吊上去，店主却先讨「约翰」；盗贼们想蒙混，他便用破绽百出的英语把话挑明：*他和制革匠的兄弟听不见「约翰」的声音，就不给他们当中任何一个人吊。*
 
-我们当时究竟在干什么，贝尔无从得知，只猜我们守着石室，没守竖井；而盗贼既然上不来，必定会来强攻边门，他决定召卡森来帮他守壁垒。
+我们当时究竟在干什么，贝尔无从得知，只猜我们守着石室，没守竖井；而盗贼既然上不来，必定会来强攻边门，他决定召卡森来帮他守坡道。
 
 于是他飞身下了画廊，推开两扇窗，拧亮我们的电灯，又赶回边门，正撞见一场喧腾的对峙：盗贼们咆哮着下令、恐吓，店主和他的同伴把嘲骂劈头盖脸地砸下去。随后有人朝活板门开了一枪，仿佛应答一般，绳子应声砸在了梯级上。
 
@@ -774,11 +788,12 @@ Then Rose Noble had turned upon Punter and rent him for leaving the trap, and Pu
 “But where’s the Willies?” cried Job.
 
 ===Chinese===
+
 随后罗斯·诺布尔掉头冲着潘特（Punter）发作，骂他离开了活板门；潘特咒罗斯·诺布尔害了制革匠的命。可罗斯·诺布尔赌咒说，是制革匠耍了他们。
 
 「他把埃利斯干掉了，」他说，「袋子就搁在竖井底下。他原打算把我们堵在这儿，然后回去同他的同伙把财宝一口吞下。咱们要是不出这个窟窿，那两只黑心烂肺的耗子早晚连这个也吞了。」
 
-「可威利家的人上哪儿去了？」乔布（Job）嚷道。
+「可这伙威利上哪儿去了？」乔布（Job）嚷道。
 
 ===Original===
 The question confounded Bell, but appeared to sober the thieves: for at once they lowered their voices, clearly believing that we were all in the ramp and presumably fearing that we should leave by the shoot and make for the well.
@@ -788,7 +803,8 @@ Presently Job had approached and endeavoured to force the postern, and, while he
 At once the other three had retired to the shaft, from which Bell fully expected that we should soon drive them out. But when presently Carson arrived, yet there was no sign of our coming, he could not think what had happened and began to fear very much that some accident had occurred.
 
 ===Chinese===
-这一问问得贝尔发懵，盗贼们却像被浇醒了：他们立刻压低了嗓音，分明以为我们全在壁垒里，八成是怕我们从溜槽脱身、奔井边去。
+
+这一问问得贝尔发懵，盗贼们却像被浇醒了：他们立刻压低了嗓音，分明以为我们全在坡道上，八成是怕我们从溜槽脱身、奔井边去。
 
 过了片刻，乔布逼近边门，设法强攻；他正忙活，贝尔一枪把他打死了。
 
@@ -830,7 +846,8 @@ The spoil was that of a robber of high estate.
 There was nothing common, and, except for a small bag of gold, no coinage at all.
 
 ===Chinese===
-从纽黑文（Newhaven）回伦敦的路上，我们在一处僻静地方停了车，把财宝装回帆布袋。到了克利夫兰街（Cleveland Row），我们把它们抬上楼，安置在曼塞尔的公寓里。也是在那里，我们头一次看清了我们赢到手的究竟是什么。
+
+从纽黑文（Newhaven）回伦敦的路上，我们在一处僻静地方停了车，把财宝装回帆布袋。到了克利夫兰街，我们把它们抬上楼，安置在曼塞尔的公寓里。也是在那里，我们头一次看清了我们赢到手的究竟是什么。
 
 这批掠获物，出自一位身份高贵的强盗。
 
@@ -864,9 +881,10 @@ Of this huge sum Mansel, Hanbury and I took each two ninths for himself and Cars
 To my great surprise, when Bell had been given his cheque, he said that, if I was content to keep him, he had no wish to leave my service; when I pointed out that he was now a man of means, he said that, for his part, that did not alter the case; and since Hanbury and I were proposing to share an estate in the country, I told him to take a holiday and report to me in three weeks’ time.
 
 ===Chinese===
+
 卖掉的这些，我们得了九十万镑。「比它实值可差远了，」曼塞尔说，「可那也没法子，我从来不是账房里的好手；再看你们两位的样子，比我还不如。」的确，就我而言，若有人告诉我它只值五十万，我也不会更明白，也不会有半分不满。
 
-这笔巨款，曼塞尔、汉伯里和我各取九分之二归自己和卡森，罗利和贝尔各得九分之一。
+这笔巨款，曼塞尔、汉伯里和我各取九分之二归自己，卡森、罗利和贝尔各得九分之一。
 
 大出我意料的是，贝尔领了支票，却说，只要我肯留他，他无意离开我家；我点破他如今已是有钱的人了，他说在他看来，这并不改变什么；汉伯里和我又打算合用一处乡下庄院，我便叫他休个假，三个星期后再来听差。
 
@@ -892,9 +910,10 @@ Their burden is as vivid today as it was that sunshiny morning when we unloaded 
 The memory of these things I find as valuable as my share of the treasure itself, and I doubt if ever a man was so well paid for undertaking the care of a masterless dog.
 
 ===Chinese===
+
 而如今，我可以回头去看那七十天，像看一幅画，端详它从来不会不叫我心醉：因为它们从一段宁静规整的岁月里截然拔出，相形之下，愈发生辉。
 
-那七十天的分量，今天仍历历如新，一如那个晴朗的早晨，我们在离伦敦大道不远处卸下工具箱的时候——那个英国人的遇害，还有他断言埃利斯要遭殃时人们不置一顾的轻蔑：铁路道口，我们坐在车里等火车时狂擂的心跳：瓦根斯堡的庭院，曼塞尔倚着椴树，罗斯·诺布尔横陈脚下：炸弹震耳欲聋的轰响，曼塞尔沉稳的点名声：封闭车厢里发动机的灼热烤着我的后背：鞣皮的臭气，泰斯特威吓的吠声：罗斯·诺布尔压在我身上的分量，和他下手取我性命时粗重的呼吸：我们冲向石室的最后一搏，以及抵着铁条死不瞑目的埃利斯：然后，是与那位最嫉妒的守卫——大井——的可怕恶战。
+那七十天的分量，今天仍历历如新，一如那个晴朗的早晨，我们在离伦敦大道不远处卸下工具箱的时候——那个英国人的遇害，还有他断言埃利斯要遭殃时人们不置一顾的轻蔑：铁路道口，我们坐在车里等火车时狂擂的心跳：瓦根斯堡的庭院，曼塞尔倚着椴树，罗斯·诺布尔横陈脚下：炸弹震耳欲聋的轰响，曼塞尔沉稳的点名声：封闭汽车里发动机的灼热烤着我的后背：鞣皮的臭气，泰斯特威吓的吠声：罗斯·诺布尔压在我身上的分量，和他下手取我性命时粗重的呼吸：我们冲向石室的最后一搏，以及抵着铁条死不瞑目的埃利斯：然后，是与那位最嫉妒的守卫——大井——的可怕恶战。
 
 这些记忆，我觉得同我分得的那份财宝一样值钱；我疑心，从来没有人因为应承照看一条无主之犬而得过这样的厚报。
 

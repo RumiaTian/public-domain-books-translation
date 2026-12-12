@@ -452,9 +452,10 @@ The lady sniffed but, looking at it again, saw that it was addressed to Scotland
 It is now necessary to employ the narrative of Miss Somers, B.Sc. On the next day there was a lecture given in the Tormouth assembly rooms by Mr. Horatio Bean, the photographer of a recent expedition to the Arctic regions. To such edifying entertainments Miss Lomas was accustomed to send her girls. Miss Somers, B.Sc., was in charge of the detachment which marched to the assembly rooms on this occasion. Her narrative, purged of emotion unfit for a female bachelor of science, goes like this: She noticed nothing till the pictures began﻿—that is, till the room was darkened. Then two girls got up in a hurry. One of them, who was Alice Warenne, whispered to her as she passed that Hilda Crowland didn’t feel very well. Alice was going out with her and would look after her. They went. At the close of the lecture, one of the attendants approached Miss Somers and said he had been asked to tell her that the two young ladies had gone back to the school.
 
 ===Chinese===
+
 「*De academia sororis nonnihil timeo nec quid timean certe scio. Sunt qui conjurarint et fortasse in flagitium. Si quid improvisum vel mihi vel academiae eveniret principem de Ragusa et navem eius capere oporteret.*」（意谓：吾为令妹之学校颇感忧虑，然所惧何事未能确知。有人正在密谋，恐将酿成罪案。若吾或学校有何不测，须拿下拉古萨亲王及其座船。）
 
-他把这写在电报纸上，亲手段呈给邮局的那位女士，女士理所当然地吓了一跳。
+他把这写在电报纸上，亲手递给邮局的那位女士，女士理所当然地吓了一跳。
 
 「可这是什么文字呀？」她抗议道。
 
@@ -472,9 +473,10 @@ Upon this naturally follows the report of Constable Stewer of the Tormouth borou
 The paper when examined by inspector on duty was found to bear these words: “Lomas, Scotland Yard. Two girls on *Giulia*. Me too.﻿—F.” A telegram was sent. About teatime Scotland Yard telephoned to know whether the yacht *Giulia* was still at Tormouth. A serjeant hurrying to the harbour found P. C. Stewer back at his post watching a smudge of smoke on the horizon. About that time Miss Lomas called at the police station to ask if anything had been heard or seen of two of her girls. So we leave the inspector almost exploding with a sense of the importance of his office.
 
 ===Chinese===
+
 顺理成章，接下来是托尔茅斯市警局斯图尔警员（Constable Stewer）的报告。大意如下：下午三时三十分在码头执勤；意大利游艇的汽艇驶入，靠上一号台阶；两位年轻小姐匆匆赶来登上汽艇；先前在附近抽雪茄的一位先生将一张纸和半克朗塞进我手中，说「警员，立刻拍发此电」；该先生随即飞身跃入已撑离岸的汽艇，引擎发动；汽艇驶向意大利游艇；本人返回警局呈报。
 
-值班督察验看那张纸，见上面写着：「洛马斯，苏格兰场。两个女生在*朱莉娅号*上。我亦在。——福」电报拍发了。将近茶点时分，苏格兰场来电，询问*朱莉娅号*游艇是否还在托尔茅斯。一名警佐火速赶往港口，发现斯图尔警员已回到岗位，正望着天际一抹烟痕。也就在那个时候，洛马斯小姐到警局来问，可曾听闻或见到过她的两个学生。于是我们撂下了那位值班督察，他正为自己官职之重要而几乎要炸开。
+值班督察验看那张纸，见上面写着：「洛马斯，苏格兰场。两个女生在*朱莉娅号*上。我亦在。——福」电报拍发了。将近茶点时分，苏格兰场来电，询问*朱莉娅号*游艇是否还在托尔茅斯。一名巡佐火速赶往港口，发现斯图尔警员已回到岗位，正望着天际一抹烟痕。也就在那个时候，洛马斯小姐到警局来问，可曾听闻或见到过她的两个学生。于是我们撂下了那位值班督察，他正为自己官职之重要而几乎要炸开。
 
 ===Original===
 “Mille pardons, mademoiselle,” said Reggie, as he arrived in the launch and grabbed at his hat and, involuntarily, sat down upon Miss Crowland. With a firm and friendly hand she assisted him to recover his balance. She was in all respects made to sustain shocks. Her grey eyes smiled at him.
@@ -996,6 +998,7 @@ The Prince was much cheered by a night of sleep, still excessively interested in
 “You have a great deal of acumen, Mr. Fortune,” said the Prince, and the sound of the cable broke off the conversation.
 
 ===Chinese===
+
 一夜安眠让亲王精神大振，仍对自己的伤势兴致勃勃，但如今满怀希望。他给雷吉的处置以极高的礼遇。「亲爱的先生，您恰好在船上，我必须视为天意。哦，千真万确是天意。」
 
 「这个嘛，殿下，没有我，事情说不定是另一个走向。」雷吉谦逊地承认。
@@ -1004,7 +1007,7 @@ The Prince was much cheered by a night of sleep, still excessively interested in
 
 「叛徒在这里，殿下。」雷吉从口袋里掏出霍屯督维纳斯。
 
-「天哪！」亲王满怀爱怜地接过她。「我的新到手旧石器维纳斯。」
+「天哪！」亲王满怀爱怜地接过她。「我新到手的旧石器维纳斯。」
 
 「您把她落在了托尔茅斯学校的图书室里。这世上能有霍屯督维纳斯可丢的男人可不多。于是她向我提示：拉古萨亲王正在希尔达·克劳兰身上有所动作。」
 
@@ -1048,6 +1051,7 @@ So they were depressed till the return of the anxious Spoleto with his X-ray man
 All which Reggie observed with a face of stone.
 
 ===Chinese===
+
 托尔茅斯有家医院。斯波莱托伯爵上岸去接那里的X光师。雷吉伸展四肢躺在折叠椅上静候事态。
 
 事态没等多久就来了。一艘岸船送来尊敬的斯坦利·洛马斯先生——一如既往地精干——还有一位女士，雷吉凭那头头发和那副堂堂的身段认出，她是希尔达的母亲——克劳兰太太——拉古萨王妃。雷吉下舷梯去迎接。
@@ -1074,7 +1078,7 @@ All which Reggie observed with a face of stone.
 
 「那是一桩无礼冒犯，福琼先生。」王妃说着，仪态万方地直奔舱梯。亲王舱房的门在她身后关上了。
 
-「亲王的好果酱来了。」雷吉朝洛马斯做了个鬼脸。
+「亲王有好果子吃了。」雷吉朝洛马斯做了个鬼脸。
 
 「严格说来，我算个什么名目呢？」刑事调查部部长说。
 

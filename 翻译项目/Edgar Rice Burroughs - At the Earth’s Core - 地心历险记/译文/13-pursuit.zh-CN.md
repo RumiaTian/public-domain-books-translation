@@ -20,7 +20,7 @@ Thus we started up toward the main floor of the building. Ghak headed the strang
 
 ===Chinese===
 过了一些时候，我们把四张玛哈尔皮剥了下来，而且成功地钻了进去，从富特拉（Phutra）混出去不被察觉，看来颇有胜算。皮子是顺着肚皮剖开从尸体上剥下的，要把它们重新缀合起来可不容易；但靠着先由我帮着把其余三人一一缝进去，再在佩里那张皮的胸口留一个口子、好让他把手伸出来缝我，我们竟把这桩事办得远比我原先指望的妥帖。我们把手中的剑从脖颈里穿上去，让兽头保持直立，还靠这法子让脑袋活灵活现地转动。带蹼的脚最叫我们为难，可这个问题最后也解决了，于是我们走动起来相当自然。松垮的喉袋上扎出的小孔——我们的头就伸在里面——让我们看得见路，足以引路前行。
-我们就这样朝建筑的主层进发。格哈克领头，这一队古怪的行列，接着是佩里，随后胡贾，我殿后；我警告过胡贾，我的剑已安排停当，只消从他那张假头的顶上捅过去，就能扎进他的要害，只要他露出半点动摇的迹象。
+我们就这样朝建筑的主层进发。格哈克领头，这一队古怪的行列，接着是佩里，随后胡贾，我殿后；我警告过胡贾，我的剑已安排停当，只消从我这副伪装的头部捅出去，就能直刺他的要害，只要他露出半点动摇的迹象。
 
 ===Original===
 As the noise of hurrying feet warned me that we were entering the busy corridors of the main level, my heart came up into my mouth. It is with no sense of shame that I admit that I was frightened﻿—never before in my life, nor since, did I experience any such agony of soulsearing fear and suspense as enveloped me. If it be possible to sweat blood, I sweat it then.

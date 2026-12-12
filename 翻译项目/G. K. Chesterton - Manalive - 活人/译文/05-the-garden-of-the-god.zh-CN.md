@@ -92,7 +92,7 @@ He kept two big blue magnetic eyes fixed on her face. "Is my name Moon?" he aske
 
 「可是说真的，迈克尔，真的，你必须停下想想！」姑娘恳切地喊，「你可以把我的魂和身子一齐掳走，这我承认，可这没准是桩苦透了的买卖。那种罗曼蒂克的急就章，像史密斯先生这样的——它们——它们确实吸引女人，这我不否认。像你说的，今晚大家都在说实话。它们就把可怜的玛丽吸引住了，这是一。它们也吸引我，迈克尔。可冷冰冰的事实还在：轻率的婚姻确实导致长年的不幸和失望——你那些酒啊什么的已经成了习惯——我也漂亮不了多久了——」
 
-「轻率的婚姻！」迈克尔吼道，「那请问，天上地下哪儿有稳重的婚姻？不如谈稳重的自杀算了。你和我围着你转悠的日子也够久了，咱们就比昨晚才认识的史密斯和玛丽·格雷更保险吗？丈夫不嫁永远不认识。不幸！你当然会不幸。你算老几，就不该不幸，不像生你的母亲那样？失望！咱们当然会失望。至少我，到死也不指望再做回此刻这么好的一个男人——一座塔，万号齐鸣。」
+「轻率的婚姻！」迈克尔吼道，「那请问，天上地下哪儿有稳重的婚姻？不如谈稳重的自杀算了。你和我互相绕着圈子磨蹭的日子也够久了，咱们就比昨晚才认识的史密斯和玛丽·格雷更保险吗？丈夫不嫁永远不认识。不幸！你当然会不幸。你算老几，就不该不幸，不像生你的母亲那样？失望！咱们当然会失望。至少我，到死也不指望再做回此刻这么好的一个男人——一座塔，万号齐鸣。」
 
 ===Original===
 "You see all this," said Rosamund, with a grand sincerity in her solid face, "and do you really want to marry me?"
@@ -200,7 +200,7 @@ When they were gone a few feet across that fiery grass they realized that they w
 
 「哦，它什么都不像，只像它自己！」黛安娜答道，深深呼吸，「怪了，它明明是冷的，摸上去却像火。」
 
-「我们舰队街（Fleet Street）的说法，这叫 balmy（晕乎乎）——尤其晕在脑瓜上。」穆恩先生说，说着拿草帽扇起风来，全无必要。他们个个满身都是无目的的跳跃着的轻快脉冲。黛安娜伸展长臂，僵直地张开，像上了十字架，那是一种苦楚的安宁；迈克尔久久伫立，肌肉紧绷，忽而又像陀螺般一转，再久久伫立；罗莎蒙德没有蹦跳——女人从不蹦跳，除非摔个狗啃泥——可她走路时脚跟敲着地面，像踩着一支听不见的舞曲；英格尔伍德静静地倚着树，却不自觉地攥住一根枝条，带着创造的暴烈摇晃它。人类那些巨人般的姿态——昔日铸成高耸雕像、挥出战戈的——此刻翻搅着、折磨着他们的四肢。他们默默地或行或立，却像一组组电池，鼓胀着动物的磁力。
+「我们舰队街（Fleet Street）的说法，这叫晕乎乎（balmy）——尤其晕在脑瓜上。」穆恩先生说，说着拿草帽扇起风来，全无必要。他们个个满身都是无目的的跳跃着的轻快脉冲。黛安娜伸展长臂，僵直地张开，像上了十字架，那是一种苦楚的安宁；迈克尔久久伫立，肌肉紧绷，忽而又像陀螺般一转，再久久伫立；罗莎蒙德没有蹦跳——女人从不蹦跳，除非摔个狗啃泥——可她走路时脚跟敲着地面，像踩着一支听不见的舞曲；英格尔伍德静静地倚着树，却不自觉地攥住一根枝条，带着创造的暴烈摇晃它。人类那些巨人般的姿态——昔日铸成高耸雕像、挥出战戈的——此刻翻搅着、折磨着他们的四肢。他们默默地或行或立，却像一排排炮组似的迸发着动物的磁力。
 
 ===Original===
 "And now," cried Moon quite suddenly, stretching out a hand on each side, "let's dance round that bush!"
@@ -368,9 +368,9 @@ And under the guard of the three natural philosophers the disarmed Smith was led
 
 亚瑟的遐想还远没开始，更谈不上结束，他已跨上前去，抓住了史密斯一条胳膊。与此同时，小个子陌生人也奔上台阶，抓住了另一条。史密斯放声大笑，一阵高过一阵，心甘情愿地交出了手枪。穆恩扶医生起身，随后走开，闷闷地倚在大门上。两位姑娘安静而警觉——善良的女人在大难临头的瞬间多半如此——可她们的脸色表明：不知怎么，天上的一盏灯被扑灭了。医生本人爬起来后，捡回帽子和神智，带着一脸大嫌恶掸掉尘土，转身向众人简短致歉。他因方才的惊恐而惨白，但说话时自控完好。
 
-「请原谅我们，女士们。」他说，「我的朋友和英格尔伍德先生，各就各位说都是科学家。我想，我们最好把史密斯先生全体请进屋去，稍后再向诸位通报。」
+「请原谅我们，女士们。」他说，「我的朋友和英格尔伍德先生，各就各位说都是科学家。我想，我们大伙最好一起把史密斯先生请进屋去，稍后再向诸位通报。」
 
-于是，在三位自然哲学家的押送下，缴了械的史密斯被相机行事地领进屋去，一路还在放声大笑。
+于是，在三位自然哲学家的押送下，缴了械的史密斯被有分寸地领进屋去，一路还在放声大笑。
 
 ===Original===
 From time to time during the next twenty minutes his distant boom of mirth could again be heard through the half-open window; but there came no echo of the quiet voices of the physicians. The girls walked about the garden together, rubbing up each other's spirits as best they might; Michael Moon still hung heavily against the gate. Somewhere about the expiration of that time Dr. Warner came out of the house with a face less pale but even more stern, and the little man with the fish-bone face advanced gravely in his rear. And if the face of Warner in the sunlight was that of a hanging judge, the face of the little man behind was more like a death's head.

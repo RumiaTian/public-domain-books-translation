@@ -130,8 +130,6 @@ It was the first time that Derrick Yale ever had reason to suspect that Mr. Par
 
 这是德里克·耶尔生平头一回，有理由疑心帕尔先生竟也有几分幽默感。
 
----
-
 ===Original===
 It was typical of that period of excitement, when the name of the Crimson Circle was on every tongue, that sensation should follow sensation. But probably no incident created so much excitement as that which, in scrawling headlines, greeted Derrick Yale as, sitting in bed sipping his tea, he read the newspaper the following morning!
 
@@ -158,7 +156,7 @@ Owing to the unusual importance of the prisoner, and the character of the offenc
 
 可是白纸黑字就摆在那里：官方正式承认，并且由政府以一种反常的仓促，通报给了清晨印行的各报。
 
-鉴于该犯身份非同小可，所控罪名的性质又极重大，狱方为看守她采取了非常的防范措施。通常巡查其牢房所在监区的巡班加了一倍，值班狱吏的察看也由每小时一次改为每半小时一次。这类察看望例并不逐间牢房查看，但今日凌晨三点，女看守——哈代（Hardy）太太——曾从观察孔张望，看见犯人还在里面。六点钟打开牢门时，德拉蒙德已经不见踪影。窗上的铁条完好无损，牢门也不曾被人动过手脚。
+鉴于该犯身份非同小可，所控罪名的性质又极重大，狱方为看守她采取了非常的防范措施。通常巡查其牢房所在监区的巡班加了一倍，值班狱吏的察看也由每小时一次改为每半小时一次。这类察看按惯例并不逐间牢房查看，但今日凌晨三点，女看守——哈代（Hardy）太太——曾从观察孔张望，看见犯人还在里面。六点钟打开牢门时，德拉蒙德已经不见踪影。窗上的铁条完好无损，牢门也不曾被人动过手脚。
 
 ===Original===
 A search of the prison grounds showed no trace of her footsteps, and it is almost impossible that she could have escaped over the wall. It is equally impossible that she could have left by the ordinary means, since it would have necessitated her passing through six separate doors, none of which had been forced, or through the gatekeeper’s lodge, which is occupied throughout the night.

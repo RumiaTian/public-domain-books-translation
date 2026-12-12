@@ -107,7 +107,7 @@ Outside, he turned to Lord Morradale with a shake of the head.
 But Hetherwick suddenly thought of Mapperley. He began to wonder what the clerk was after, what his notion had been. Then he remembered Mapperley’s admonition to look out for a message about that time, and excusing himself from Lord Morradale, he jumped on a bus and went along to the Temple. There, in the letter-box, he found a telegram:
 
 ===Chinese===
-“那两位太太的下落，咱们还是一点眉目都没有！”他叫道。
+“那两位女士的下落，咱们还是一点眉目都没有！”他叫道。
 “哦，那也未必！”莫罗代尔勋爵应道，“要我说，倒是有眉目了。您想啊，马瑟菲尔德要是逮住那两个家伙，哪怕只逮住一个，他们就会明白大势已去，乖乖服输，招出关人的地方。真是桩怪事，海瑟维克，在伦敦，光天化日之下居然能把人绑架关押起来！”
 “在伦敦，我看没有什么事是不可能的，也说不上怪。”海瑟维克干巴巴地答道，“哪怕只摸到一丁点儿那辆汽车朝城里哪个方向开去的线索，也还能有点作为！”
 “每个城区里又分好几片，每片里再分好几小块。”莫罗代尔勋爵同样干巴巴地答道，“把这座城梳上一遍可得些功夫呢！不！我看咱们只能指望马瑟菲尔德了。说实在的，旁的也没什么可指望的。”
@@ -258,7 +258,7 @@ The woman suddenly banged the door to, narrowly missing Hetherwick’s hand, whi
 
 ===Chinese===
 那女人猛地把门撞上，险些夹着海瑟维克扣在门边上的那只手；一秒钟后，他们听见门闩插上、钥匙拧转。海瑟维克仿佛电光石火般霎时全明白了，猛地转身冲着自己的办事员。
-“马珀利！”他叫道，“千真万确！那两位太太就在里头！被困住了！”
+“马珀利！”他叫道，“千真万确！那两位女士就在里头！被困住了！”
 “多半是这么回事，先生。”马珀利附和道，“您也说到了——警察——”
 “回戈德马克那儿去。”海瑟维克说。
 

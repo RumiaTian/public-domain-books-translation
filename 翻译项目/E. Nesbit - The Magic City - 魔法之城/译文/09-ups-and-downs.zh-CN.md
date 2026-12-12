@@ -270,6 +270,8 @@ I am sorry to say that the Pretenderette dropped the wicker cage containing the 
 “Ah!” said the Pretenderette with satisfaction, “he won’t do any more pecking for some time to come.” And the wide Hippogriff wings swept on over the wide sea.
 
 ===Chinese===
+---
+
 我很遗憾地告诉你们，女僭王把装着鹦鹉的柳条笼子扔进了大海——那是不可饶恕的残忍与报复；说是不可饶恕——除非你念着她实在不懂一点好歹。骏鹰的白翅膀一路扫过天空；菲利普此时横躺在女僭王的膝盖上（对任何男孩来说这都是最不体面的姿势，我盼着你们谁也别落到这步田地），眼见笼子砸进水里，他尖叫起来，喊道：「哦，波莉！」
 
 「没事儿，」鹦鹉答道，「把你的喙昂起来！」
@@ -330,7 +332,7 @@ And that was how the parrot got free from the cage and went back to the shore to
 
 「多谢你，鸟兄弟。」它们齐声道，随即振翅疾飞，直奔鸟蛤滩去了。
 
-鹦鹉就是这样逃出笼子，回到岸上，去和布拉格雷维（blugraiwee）谈了那一小番话——就是我上一章跟你们讲过的那番。
+鹦鹉就是这样逃出笼子，回到岸上，去和布拉格雷威（blugraiwee）谈了那一小番话——就是我上一章跟你们讲过的那番。
 
 ===Original===
 ---
@@ -346,6 +348,8 @@ The ark was really very pleasant by daylight with the sun shining in at its wind
 “Oh, anybody can steer then,” said Billy; “you if you like.” So it was Lucy who steered the ark into harbour, under Mr. Noah’s directions. Arks are very easy to steer if you only know the way. Of course arks are not like other vessels; they require neither sails nor steam engines, nor oars to make them move. The very arkishness of the ark makes it move just as the steersman wishes. He only has to say “Port,” “Starboard,” “Right ahead,” “Slow” and so on, and the ark (unlike many people I know) immediately does as it is told. So steering was easy and pleasant; one just had to keep the ark’s nose towards the distant domes and pinnacles of a town that shone and glittered on the shore a few miles away. And the town grew nearer and nearer, and the black streak that was the people of the town began to show white dots that were the people’s faces. And then the ark was moored against a quay side, and a friendly populace cheered as Mr. Noah stepped on to firm land, to be welcomed by the governor of the town and a choice selection of eminent citizens.
 
 ===Chinese===
+---
+
 白天里，方舟实在很惬意，阳光从窗口照进来。当然，外面也是艳阳高照，米字旗在风里欢快地飘扬。早饭摆在方舟末端的露台上——你知道的——就是船头那块翘起来的地方。这顿早饭相当丰盛，海面也十分平静——是一片完美无瑕的海。这倒是件幸事，因为除了海什么都没有。方舟四面全是海，一点儿陆地也没有。
 
 「光秃秃全是海，我们到底怎么认路啊？」露西问至高岛主。
@@ -492,6 +496,8 @@ We now come back by way of the stars to Philip wrong way up in the clutches of t
 
 「哦，你要是开头问起『有什么用』来，我们就哪儿也到不了啦。」诺亚先生说，「再说，你说的话里一多半都是问句。」
 
+---
+
 很抱歉，这一章被一行行的星号3切成了碎块。可当你不得不讲述许多同时发生的事情时，星号实在难以避免。正因为如此，能让你的人马始终待在一起，那就再好不过了。我让我笔下的这伙人分散了，结果菲利普、鹦鹉和其余同伴同一时间正经历着三茬冒险。这可把我累坏了，星号也全由此而来。还望诸位海涵。闲话少叙。
 
 现在我们借着星号回到菲利普身边——他还头朝下地攥在女僭王的魔掌里。她曾对着骏鹰的耳朵念了那个魔法字眼，却没有附加任何具体指令。所以，至于飞去哪儿，骏鹰完全自己说了算。它在空中、天际间盘旋三圈，一甩白色鬃毛，径直朝那座不许去的岛（the Island-where-you-mayn’t-go）飞去。女僭王并不知道那是不许去的岛，等飞近了，她清清楚楚望见那彩虹色的沙滩、棕榈和瀑布、清凉的绿树丛、五彩缤纷的花朵和金光灿灿的果实，便觉得在那儿落落脚歇一会儿倒也不坏。因为连最讨人嫌的人也有累的时候，女僭王这一天也着实辛苦。于是她一点也没想勒住骏鹰或改变航向。骏鹰悬停在离岛上最美的林间草地只有几寸高的地方，她粗暴地把菲利普从膝头一掀，他扑通一声摔在地上，缩成了一团。我们的主人公当机立断——他要是到现在还算不上英雄，那就永远当不上了——一骨碌爬起来，一头扎进了灌木丛。哪怕是兔子，也窜不了这么快、这么急。
@@ -546,12 +552,12 @@ As he went towards the boathouse he grew happier and happier, recognising, one a
 “How pretty it is; I wish Helen was here,” he said; “she helped to make it. I should never have thought of it without her. She ought to be here,” he said. With that he felt very lonely, all of a sudden, and very sad. And as he went on, wondering whether in all this magic world there might not somehow be some magic strong enough to bring Helen there to see the island that was their very own, and to give her consent to his bringing Lucy to it, he turned a corner in the woodland path, and walked straight into the arms of﻿—Helen.
 
 ===Chinese===
-「这是我们完完全全自己的岛。」他说。一种回家般的美妙感觉涌遍全身，暖洋洋、喜滋滋。「我们说过，别人谁也不许来！所以女僭王才落不了地，所以大家才管它叫不许去的岛。我去找那棵小圆面包树，弄点吃的，然后到船屋去，把「闪电自由号」（the Lightning Loose）开出来，回去接露西。我真希望能把她带到这儿来。不过当然啦，不问过海伦，我可不能这么做。」
+「这是我们完完全全自己的岛。」他说。一种回家般的美妙感觉涌遍全身，暖洋洋、喜滋滋。「我们说过，别人谁也不许来！所以女僭王才落不了地，所以大家才管它叫不许去的岛。我去找那棵小圆面包树，弄点吃的，然后到船屋去，把『闪电自由号』（the Lightning Loose）开出来，回去接露西。我真希望能把她带到这儿来。不过当然啦，不问过海伦，我可不能这么做。」
 
 「闪电自由号」是海伦为这座岛发明的魔法游艇。
 
 他很快就找到了一丛结小圆面包的灌木，旁边还长着一棵果酱挞树。你要是自己不从树上摘过新鲜黏手的果酱挞，就想象不出它能有多好吃。它们跟七叶树的嫩芽一样黏糊糊，滋味可好吃多啦。
 
-他朝船屋走去，一路越来越快活，把他和海伦当初规划过、在地图上标注过的地方一一认了出来。他经过那座大理石加黄金的房子，门上写着「王宫」。他真想进去逛个痛快，可一想到露西，脚下便不停留。他顺着一条绿荫夹道的小径往船屋去，路过一栋可爱小茅屋的门口（门牌写着「王后宫」，这栋屋子，海伦当年一口咬定她最喜欢，要完全归她自己。
+他朝船屋走去，一路越来越快活，把他和海伦当初规划过、在地图上标注过的地方一一认了出来。他经过那座大理石加黄金的房子，门上写着「王宫」。他真想进去逛个痛快，可一想到露西，脚下便不停留。他顺着一条绿荫夹道的小径往船屋去，路过一栋可爱小茅屋的门口（门牌写着「王后宫」），这栋屋子，海伦当年一口咬定她最喜欢，要完全归她自己。
 
 「多美啊；真希望海伦就在这儿。」他说，「这岛也有她一份，没有她我根本想不出这些。她本该在这儿来的。」他说着，忽然感到说不出的孤单，说不出的难过。他一路走着，心里琢磨着，在这整个魔法世界里，会不会偏偏有一种魔法，强大到足以把海伦带到这儿来，亲眼看看这座完完全全属于他们俩的岛，再点头答应他带露西同来。就在这时，他在林间小径上拐过一个弯，一头撞进了一双臂弯里——是海伦。

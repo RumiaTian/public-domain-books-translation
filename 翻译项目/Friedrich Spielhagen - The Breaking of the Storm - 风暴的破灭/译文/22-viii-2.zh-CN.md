@@ -106,14 +106,14 @@ The veins on his white forehead started out in blue lines, and he uttered a hoar
 
 昨晚我们睡得很迟。家里来了客人，我的一位表兄，大家抽了好些烟、聊了好久；我头疼得厉害，就到花园里待了一个钟头。你还坐得下去吗，还是咱们就到这儿？我料想这姿势不好摆，你好像累了。”
 “不，不。”他喃喃地说。
-他重新摆好那个姿势，却不如方才到位。他脑子里塞满了纷乱的念头，搜得心怦怦直跳。
+他重新摆好那个姿势，却不如方才到位。他脑子里塞满了纷乱的念头，搅得心怦怦直跳。
 “你是什么时候回家的？”
 “我在花园里待了一个钟头。”
 这可能吗！不，不，不可能——那只是巧合。可倘若他真的在深夜的花园里单独撞见了她，他会说什么，他会做什么？
 一切都天旋地转。他把那只本该举着不动的手抹过眼睛。
 “怎么了？”费迪南达喊道。
 手垂了下来；那双盯着她的眼睛像火焰一样燃烧。
-“怎么了，”他喃喃地说——“怎么了！Ho, non lo so neppur io: una febbre che mi divora; ho, che il sangue mi abbrucia, che il cervello mi si spezza; ho, in fine che non ne posso piu, che sono stanco di questa vita!（噪，连我自己也不知道：一种热病在吞噬我；噪，血在燃烧，头要裂开；噪，末了我再也撑不住了，我厌倦了这种生活！）”
+“怎么了，”他喃喃地说——“怎么了！Ho, non lo so neppur io: una febbre che mi divora; ho, che il sangue mi abbrucia, che il cervello mi si spezza; ho, in fine che non ne posso piu, che sono stanco di questa vita!（哦，连我自己也不知道：一种热病在吞噬我；哦，血在燃烧，头要裂开；哦，末了我再也撑不住了，我厌倦了这种生活！）”
 费迪南达想止住这一场爆发，却没有成功。她从头到脚都在发抖；那双喷火的眼睛迸出一粒火星，直钻进她自己的心里；她尽可能平静地说，声音仍在颤抖：
 “你知道的，你说得这么快——这么疯——我听不懂。”
 “你是懂的。”青年喃喃地说。

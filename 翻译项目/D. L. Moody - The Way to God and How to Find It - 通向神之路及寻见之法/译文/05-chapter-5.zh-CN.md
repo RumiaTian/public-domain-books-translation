@@ -4,7 +4,7 @@
 
 “Thou art **the Christ**, the Son of the living God.” / 「你是**基督**，是永生神的儿子。」
 
-> Matthew 16:1; John 6:69 / 马太福音 16:1；约翰福音 6:69
+> Matthew 16:1; John 6:69 / 马太福音 16:16；约翰福音 6:69（原书误作 16:1）
 
 ===Original===
 We meet with a certain class of Enquirers who do not believe in the Divinity of Christ. There are many passages that will give light on this subject.
@@ -30,7 +30,8 @@ And then, in Mark 14:60: “The high priest stood up in the midst, and asked Jes
 Now what brought me to believe in the Divinity of Christ was this: I did not know where to place Christ, or what to do with Him, if He were not divine. When I was a boy I thought that He was a good man like Moses, Joseph, or Abraham. I even thought that He was the best man who had ever lived on the earth. But I found that Christ had a higher claim. He claimed to be God-Man, to be divine; to have come from heaven. He said: “Before Abraham was I am” (John 8:58). I could not understand this; and I was driven to the conclusion﻿—and I challenge any candid man to deny the inference, or meet the argument﻿—that Jesus Christ is either an impostor or deceiver, or He is the God-Man﻿—God manifest in the flesh. And for these reasons. The first commandment is, “Thou shalt have no other gods before Me” (Exodus 20:2). Look at the millions throughout Christendom who worship Jesus Christ as God. If Christ be not God this is idolatry. We are all guilty of breaking the first commandment if Jesus Christ were mere man﻿—if He were a created being, and not what He claims to be.
 
 ===Chinese===
-马可福音 14:60 又记着：「大祭司站起来，问到中间，问耶稣说：你什么都不回答吗？这些人作见证告你的是什么呢？耶稣却不言语，一句话也不答。大祭司又问他说：你是那当称颂者的儿子基督不是？耶稣说：我是。你们必看见人子坐在那权能者的右边，驾着天上的云降临。大祭司就撕开衣服，说：我们何必再用见证人呢？你们已经听见他这僭妄的话了。你们的意见如何？他们都定他该死的罪。」
+
+马可福音 14:60 又记着：「大祭司起来站在中间，问耶稣说：你什么都不回答吗？这些人作见证告你的是什么呢？耶稣却不言语，一句话也不答。大祭司又问他说：你是那当称颂者的儿子基督不是？耶稣说：我是。你们必看见人子坐在那权能者的右边，驾着天上的云降临。大祭司就撕开衣服，说：我们何必再用见证人呢？你们已经听见他这僭妄的话了。你们的意见如何？他们都定他该死的罪。」
 
 至于叫我信服基督神性的，是这一点：基督若不是神，我就不知道该把祂摆在何处，也不知道该怎样对待祂。我年幼时，以为祂像摩西、约瑟、亚伯拉罕一样是个好人。我甚至以为祂是地上有史以来最好的人。可我发现基督有更高的宣告。祂宣告自己是神而人（God-Man），是神圣的，是从天上来的。祂说：「还没有亚伯拉罕，就有了我」（约翰福音 8:58）。我无法明白这话；便被推到了一个结论——我敢请任何坦白的人来否认这推论，或答覆这论证——耶稣基督要么是个骗子、是个欺哄人的，要么祂就是神而人——神在肉身显现。理由如下。第一条诫命是：「除了我以外，你不可有别的神」（出埃及记 20:2）。请看整个基督教界千千万万人敬拜耶稣基督为神。基督若不是神，这便是拜偶像。倘若耶稣基督不过是人——倘若祂只是受造之物，而不是祂自己所宣告的那位——我们便都犯了违背第一条诫命的罪。
 
@@ -60,9 +61,10 @@ Now notice: by the Jewish law if a man were a blasphemer he was to be put to dea
 The Jews put Christ to death because they said that He was not what He claimed to be. It was on that testimony He was put under oath. The high priest said: “I adjure Thee by the living God, that Thou tell us whether Thou be the Christ, the Son of God” (Matthew 26:63). And when the Jews came round Him and said, “How long dost Thou make us to doubt? If Thou be the Christ tell us plainly.” Jesus said, “I and My Father are one.” Then the Jews took up stones again to stone Him. (John 10:24﻿–﻿33). They said they did not want to hear more, for that was blasphemy. It was for declaring Himself to be the Son of God that He was condemned and put to death. (Matthew 26:63﻿–﻿66).
 
 ===Chinese===
+
 请留意：按犹太律法，人若亵渎，必被治死；倘若基督不过是人，这若不算亵渎，我就不知道哪里还能找到亵渎了。「不尊敬子的，就是不尊敬差子来的父。」基督若不是神，这便是彻头彻尾的亵渎。摩西、以利亚、以利沙，或任何别的人，若曾说「你们必须像尊敬神那样尊敬我」，又把自己与神并列，那便是彻头彻尾的亵渎。
 
-犹太人把基督处死，因为祂们说祂并不是祂自己所宣告的那位。正是为此祂被起誓质问。大祭司说：「我指着永生神叫你起誓告诉我们，你是神的儿子基督不是」（马太福音 26:63）。犹太人围着祂说：「你叫我们犹疑不定到几时呢？你若是基督，就明明地告诉我们。」耶稣说：「我与父原为一。」犹太人又拿起石头来要打祂（约翰福音 10:24–33）。祂们说不要再听了，因为那是亵渎。祂正是因宣告自己是神的儿子而被定罪、被处死（马太福音 26:63–66）。
+犹太人把基督处死，因为他们说祂并不是祂自己所宣告的那位。正是为此祂被起誓质问。大祭司说：「我指着永生神叫你起誓告诉我们，你是神的儿子基督不是」（马太福音 26:63）。犹太人围着祂说：「你叫我们犹疑不定到几时呢？你若是基督，就明明地告诉我们。」耶稣说：「我与父原为一。」犹太人又拿起石头来要打祂（约翰福音 10:24–33）。他们说不要再听了，因为那是亵渎。祂正是因宣告自己是神的儿子而被定罪、被处死（马太福音 26:63–66）。
 
 ===Original===
 Now if Jesus Christ were mere man the Jews did right, according to their law, in putting Him to death. In Leviticus 24:16, we read: “And he that blasphemeth the name of the Lord, he shall surely be put to death, and all the congregation shall certainly stone him: as well the stranger, as he that is born in the land, when he blasphemeth the name of the Lord, shall be put to death.”
@@ -178,6 +180,7 @@ In the 14th chapter of Acts we are told the heathen at Lystra came with garlands
 But if He is, as we believe, the only-begotten and well-beloved Son of God, let us yield to His claims upon us; let us rest on His all-atoning work, and go forth to serve Him all the days of our life.
 
 ===Chinese===
+
 使徒行传第 14 章告诉我们，路司得的异教徒拿着花圈，要向保罗和巴拿巴献祭，因为他们治好了一个瘫子；可这两位传道人撕开衣服，告诉这些路司得人，他们不过是人，不配受人敬拜；仿佛那是大罪一般。倘若耶稣基督只是个人，我们敬拜祂便都犯了大罪。
 
-可祂若正如我们所信，是神独生的、蒙爱的儿子，那么让我们顺服祂对我们所宣告的权；让我们安息于祂那全然赎罪之功上，尽我们一生的日子出去事奉祂。
+可祂若正如我们所信，是神独生的、蒙爱的儿子，那么让我们顺服祂对我们的主权要求；让我们安息于祂那全然赎罪之功上，尽我们一生的日子出去事奉祂。

@@ -58,13 +58,12 @@ You bet it is. Very well, then. But that old buffer would have to be found if th
 “Truly, Tuan, that is what I fear also.”
 
 ===Chinese===
+
 可不是嘛。那么，好吧。可那个老家伙非找到不可，哪怕他们在这儿待到椰子熟透。不过马特是对的。朝森林横冲直撞没有用处。群山毫不在意。它们要多少工夫有多少工夫。话虽如此，要是老帕塞尔日落前还回不了营地……最好还是别想它。
 
 「我看，他是自以为寻得着那些塞凯人。」
 
 「实话说，老爷，我所怕的也正是这个。」
-
----
 
 ===Original===
 No other sign of him. Time was getting on. Two o’clock now. Where was Mat?
@@ -174,13 +173,12 @@ His prison opened suddenly, and skeletons of fire were capering round him, arms 
 No. That was the rain. The floods were pouring down. Torrents of romping fire. The valley was going. The mountain was collapsing and running down. He was going with it.
 
 ===Chinese===
+
 一阵鼓声滚动，那是灾祸来临的沉沉轰鸣；随着鼓声，是白骨之物呜呜的喧噪。是人么？不，那里没有人。是『汉图』；它们夜里出来撒了一趟野。这山是空心的，嗡嗡作响。它们正开出山来，沿着他们的山谷上来，一支大军。那是它们的地盘。他被逮住了，背贴着墙。他朝喊声的方向睁大双眼，直望进那地窖般的漆黑里。它们如今已到了近旁，喃喃不休。但愿能看得见……
 
 他的牢狱忽然敞开了，一副副火的骷髅在他四周欢腾雀跃，臂膀挽着树木，把树木也一并带走。树木没有了重量。它们跳跃。它们没有了根。它们脚下飞快。树根从泥土里甩出来，在他近旁抽打，一条条火蛇。
 
 不。那是雨。山洪倾泻而下。一道道欢腾的火的急流。山谷在消逝。山正塌下来，往下奔流。他也随着它一同去了。
-
----
 
 ===Original===
 If you asked him, then he’d been out all night. Was this today or yesterday? There was no saying whether this was early morning or afternoon. The place had been deep under water. The earth and the trees were still talking about it. His watch had stopped. He would like to know what had happened. His clothes looked as though he’d slept in the bed of a river. He must have been wakened only just in time. He had better go slow. His knees were loose.

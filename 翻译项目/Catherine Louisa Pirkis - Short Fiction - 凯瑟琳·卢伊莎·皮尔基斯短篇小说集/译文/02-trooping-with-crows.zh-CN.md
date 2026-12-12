@@ -7,11 +7,12 @@ But now in this early spring morning the hall stands wide open and empty. Lettic
 
 That is what they are doing at the present moment, and the lawn, kept wild and untrimmed by Miss Lettice’s own orders, “because the squirrels like something rough and tangly under their little toes,” is literally alive with life and sound. The robins have ventured the nearest to her neat little garden-boots, and in close proximity to them balances itself a lame barndoor fowl, whose broken leg Lettice herself had bound up and mended, and who was consequently a special favourite, although for laying purposes absolutely useless. Behind these cluster and flutter a varied collection of wild singing-birds, linnets, thrushes, yellowhammers, and finches. Even tomtit leaves his pecking and insect-hunting on the down-side of the sycamore, and joins the twittering throng.
 ===Chinese===
+
 它深藏于威尔士山区之中——一座灰色的古老两层石屋，向上延伸出塔楼、古怪的尖山墙，还有开着三角形窗户、装着五角形门的旧式厢房。用当地那种流水般婉转、却教人念不出口的语言，人们管它叫「鹰巢」（The Eyrie）；从褐色嶙峋群山脚下那道圈住这处僻静小家园的低谷望上去，这名字倒也算贴切。因为无论从哪个意义上说，这都是一个家园；只消走过那片略显杂草丛生的草坪——各色大小野鸟连同松鼠都爱在那里聚群——再从一扇狭长的落地长窗走进客厅，你便会在每个角落里发现舒适、雅致和一位女主人的治理之手。埃拉尔三角钢琴（Erard's grand piano）、一架竖琴、一架迎着良好北光的画架、一尊纯白大理石的群雕，还有墙上一枚彩绘精致的圆形饰章，最先映入眼帘。但藏在角落里的还有更贵重的珍宝：书房深深的书架上是年代久远、价值连城的古籍，宽大的画夹里是珍罕的版画与雕版画，而悬在中央大厅墙上的，是欧文·特雷马滕（Owen Tremarten）耗费一生心血与大半家财寻访、购得的画作。这大厅是宅子主人心爱的去处，就在一处深深的壁龛里，立着他女儿最心爱的乐器——一架音色深沉洪亮的管风琴。他会一连好几个钟头在这里流连，徜徉于自己的藏画之间，聆听如梦的赋格或奏鸣曲，或是某支狂放的凯旋进行曲从女儿那双瘦削却稳健的指下奔涌而出。也许是这样的：当他在朦胧的暮色或金色的夏日午后踱来踱去时，那位十八岁、明媚清新的少女会渐渐淡去，化作多年前早早躺进坟墓的年轻母亲的模样，他自己的那段爱与激情的罗曼史便会重历一遍——谁说得准呢？
 
-可是此刻，在这初春的早晨，大厅门户大开，空无一人。莱蒂丝·特雷马滕（Lettice Tremarten）对新鲜空气、悦目的景致和动听的声音实在敏感不过，它们正当最好的时候，她岂肯不置身其间？何况，她不是还有整整一族朋友和邻里（有翅膀的，也有没翅膀的）要仰仗她么？她就在草坪上、站在它们的正中央——一个瘦高纤细的身影，小小的头上顶着一蓬卷曲波浪般的棕色头发——那头发从来不肯服帖就范，惯于同发夹和缎带作对；每当地仰起脸来迎着你的目光——她时不时挺爱这样做——头发就扑到眼睛上；要不然就朝另一边泻下来，像一挂厚厚的面纱垂在颈间肩头，那时她正俯身采撷晨间瓶插的鲜花，或是喂那些肥肥胖胖、懒洋洋的乌鸫和知更鸟——她一走近，它们便从四面八方成群结队、叽叽喳喳地赶来。
+可是此刻，在这初春的早晨，大厅门户大开，空无一人。莱蒂丝·特雷马滕（Lettice Tremarten）对新鲜空气、悦目的景致和动听的声音实在敏感不过，它们正当最好的时候，她岂肯不置身其间？何况，她不是还有整整一族朋友和邻里（有翅膀的，也有没翅膀的）要仰仗她么？她就在草坪上、站在它们的正中央——一个瘦高纤细的身影，小小的头上顶着一蓬卷曲波浪般的棕色头发——那头发从来不肯服帖就范，惯于同发夹和缎带作对；每当她仰起脸来迎着你的目光——她时不时挺爱这样做——头发就扑到眼睛上；要不然就朝另一边泻下来，像一挂厚厚的面纱垂在颈间肩头，那时她正俯身采撷晨间瓶插的鲜花，或是喂那些肥肥胖胖、懒洋洋的乌鸫和知更鸟——她一走近，它们便从四面八方成群结队、叽叽喳喳地赶来。
 
-眼下它们干的就是这个。这片草坪奉莱蒂丝小姐亲自的吩咐不加修剪、任其野生，「因为松鼠们喜欢小脚爪底下有些毛糙缠结的东西」，此刻简直处处洋溢着生机和声响。知更鸟们大着胆子，凑得离她那双小巧的园艺靴最近；紧挨着它们，一只跛脚的院鸡勉强站稳——它的断腿是莱蒂丝亲手包扎治好的，因此格外得宠，尽管在下蛋这件事上全然无用。在这些鸟后面，聚着一群扑扑棱棱、五花八门的野鸣禽：朱顶雀、画眉、黄鹀，还有各类雀儿。连山雀也撇下梧桐树向阳一面的啄食和捉虫，加入了这片叽叽喳喳的鸟群。
+眼下它们干的就是这个。这片草坪奉莱蒂丝小姐亲自的吩咐不加修剪、任其野生，「因为松鼠们喜欢小脚爪底下有些毛糙缠结的东西」，此刻简直处处洋溢着生机和声响。知更鸟们大着胆子，凑得离她那双小巧的园艺靴最近；紧挨着它们，一只跛脚的院鸡勉强站稳——它的断腿是莱蒂丝亲手包扎治好的，因此格外得宠，尽管在下蛋这件事上全然无用。在这些鸟后面，聚着一群扑扑棱棱、五花八门的野鸣禽：朱顶雀、画眉、黄鹀，还有各类雀儿。连山雀也撇下梧桐树身下侧的啄食和捉虫，加入了这片叽叽喳喳的鸟群。
 
 ===Original===
 Into the very midst of them dashes old Brownie, Lettice’s curly retriever, scattering the little pensioners right and left with a heavy bark, intended, no doubt, for a ponderous “good morning.” “Down, Brownie, how dare you!” scolds Lettice, placing one little foot on old Brownie’s well-furred neck to enforce obedience. Then the crumb-scattering goes on for another ten minutes or so, Lettice amusing herself by making her feathered friends fly hither and thither for her favours, and throwing the last morsel at a chattering magpie, perched on the low bough of a mountain ash, who had somehow, so she judged, through timidity or cowardice, failed to secure for himself a proper portion.
@@ -37,11 +38,12 @@ Then for a few minutes she stands still and enjoys the freshness and beauty of t
 
 “Yes, you dear old mountains,” she says aloud, “I have known and loved you a long time, but for all that I should like to see a little of what is going on on the other side of you.”
 ===Chinese===
+
 莱蒂丝的眼睛喜得发亮——有人说她那双眼睛是蓝的，有人说是灰的，还有说是淡褐色的；反正它们又大、又多变、又明亮——她那张俏丽的小嘴绽出种种愉快的笑意，朝那几座青山频频点头；太阳升得越高，山上便越是明暗变幻、光景奇妙。
 
-「噢，上头那些可爱的小羊羔和小山羊！」她喊道，「用不了多久，我就会弄几只下来到这儿。」
+「噢，上头那些可爱的小山羊和大山羊！」她喊道，「用不了多久，我就会弄几只下来到这儿。」
 
-当然，「可爱的小羊羔和小山羊」她是看不见的，可她知道半山腰有一片不错的牧场，此刻它们必定正在那里受用，而跟它们说话，和跟任何别的生灵说话，反正都是一样的。
+当然，「可爱的小山羊和大山羊」她是看不见的，可她知道半山腰有一片不错的牧场，此刻它们必定正在那里受用，而跟它们说话，和跟任何别的生灵说话，反正都是一样的。
 
 随后她静静地站了几分钟，饱享清晨景色的清新与美丽。她周围的大地仿佛充满了阳光、色彩和歌唱，草坪上缠结的绿草从未显得这般青翠鲜嫩；那条小溪肯定也从未流淌得这般悦耳，那些香甜的丁香花和紫罗兰也从未散出这般可爱的芬芳。她俯身采了几枝风信子，预备别在腰带上；布朗尼叼起空篮子，耐心地站着等候下一步的吩咐。莱蒂丝朝青山投去告别的最后一瞥，脸上掠过一丝忧伤与渴望。
 
@@ -121,6 +123,7 @@ Lettice does not take the offered hand; she is still (on her knees now) busy man
 
 “Brownie’s curls are too long, Dr. Herron,” she begins apologetically; “they almost hide his new collar; I think I must cut them off; he is looking quite effeminate.”
 ===Chinese===
+
 莱蒂丝抬起头来，为沉思被打断而有些恼。「噢，罗伯茨（Roberts）！」她认出首席园丁，叫道。「吩咐？噢，天哪，没有！你这么吓我一跳的时候，我是从来不给什么吩咐的——偏偏赶上我正忙着想事情。」老头儿开始道歉。「不，别来那一套，只是别再打扰我了。」老头儿碰了碰帽子，转身要走。「噢，站住，罗伯茨，我忘了，」小姐喊道，「我倒有一道特别的吩咐。紫罗兰花坛里长了好些繁缕和千里光。千万别除掉——一点儿也不许动——我的金丝雀们正眼巴巴盼着呢。好了，别嘟囔了，罗伯茨，快走吧，让我把我的想头想完。」
 
 然而她的「想头」今早注定是想不完了，因为她听见通向大路的铁门荡了回来，砾石路上响起一阵沉稳而轻快的脚步声。
@@ -129,7 +132,7 @@ Lettice does not take the offered hand; she is still (on her knees now) busy man
 
 莱蒂丝没有去接那只伸来的手；她还在（此刻已跪在地上）忙着摆弄布朗尼的项圈。
 
-「布朗尼的卷毛太长了，赫伦医生（Dr. Herron），」她带着歉意开口道，「都快把他的新项圈盖住了；我看我得把它们剪掉；他那样子看着简直脂粉气十足。」
+「布朗尼的卷毛太长了，赫伦医生（Dr. Herron），」她带着歉意开口道，「都快把它的新项圈盖住了；我看我得把它们剪掉；它那样子看着简直脂粉气十足。」
 
 ===Original===
 “Can I be of any service, Miss Tremarten?” asks the doctor, entering into the spirit of the thing, and he too goes down on his knees and commences fumbling about Brownie’s curls, and then somehow their eyes meet, and Lettice’s flash and then droop, and then somehow their hands get very close together, and then Lettice jumps up flushing and shy and yet intent on fun.

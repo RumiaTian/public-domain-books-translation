@@ -117,7 +117,8 @@ Dan laughed, but there came into his eyes a glint of enthusiasm that was wholly 
 “Maybe that’s it,” he laughed. “But I expect it’ll wear off pretty soon if I stay here; and anyhow I am glad to get back. The fact is I’m a lot gladder than I expected to be. The minute I got off the train I had a kind of feeling—a pretty strong feeling—that this is where I honestly belong. It was home, and the people and the streets and the yards and trees and even the air—they all felt homelike to me. And when I went into our good old house—why, I felt as if I hadn’t been in a house, not a real *house*, all the time I was away. But most of all, it’s the people.”
 
 ===Chinese===
-“我就爱听你夸老派的东西，”玛莎·谢尔比狡黠地说，“丹，你准是有什么天大的要紧事要对你说外婆。”
+
+“我就爱听你夸老派的东西，”玛莎·谢尔比狡黠地说，“丹，你准是有什么天大的要紧事要对你外婆说。”
 “为什么？”
 “呃，人不是逢着天大的场面才穿上王袍的吗？还是说你在纽约穿成了习惯，想撂也撂不下了？”
 “兴许就是这么回事，”他笑道，“不过我想，只要我留在这儿，这习惯很快就会褪掉的；反正回来我心里高兴。说实话，比我自己预想的要高兴得多。一下火车我就有一种感觉——一种挺强烈的感觉——觉得这才是我实实在在地该待的地方。这是家，这儿的人、街道、院子、树木，连空气都是——一切在我身上都觉得像家。等我走进咱们那座可爱的老宅——哎哟，我简直觉得出门在外这么些日子，就没进过一座房子，真正的*房子*。可最要紧的，还是人。”

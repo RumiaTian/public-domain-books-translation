@@ -148,8 +148,6 @@ Carrington reflected for a few moments longer and then seemed to dismiss the sub
 
 “对了，”他问道，“您还记得不记得，雷金纳德爵士（Sir Reginald）去世之前——比方说——一个月里，跟随便什么人有过什么为难、麻烦或是口角没有？我是说，佃户啦，往来的商家啦——或者他的律师？不着急，仔细想想。”
 
----
-
 ===Original===
 Carrington dismissed his car at Mr. Rattar’s office. When he was shown into the lawyer’s room, he exhibited a greater air of keenness than usual.
 

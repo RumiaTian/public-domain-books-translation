@@ -7,27 +7,30 @@ Miseram me omnia terrent, et maris sonitus, et scopuli, et solitudo, et sanctitu
 
 Many days elapsed before the stranger revisited the isle. How he was occupied, or what feelings agitated him in the interval, it would be beyond human conjecture to discover. Perhaps he sometimes exulted in the misery he had inflicted﻿—perhaps he sometimes pitied it. His stormy mind was like an ocean that had swallowed a thousand wrecks of gallant ships, and now seemed to dally with the loss of a little slender skiff, that could hardly make way on its surface in the profoundest calm. Impelled, however, by malignity, or tenderness, or curiosity, or weariness of artificial life, so vividly contrasted by the unadulterated existence of Immalee, into whose pure elements nothing but flowers and fragrance, the sparkling of the heavens, and the odours of earth, had transfused their essence﻿—or, possibly, by a motive more powerful than all﻿—*his own will*; which, never analysed, and hardly ever confessed to be the ruling principle of our actions, governs nine-tenths of them.﻿—He returned to the shore of the haunted isle, the name by which it was distinguished by those who knew not how to classify the new goddess who was supposed to inhabit it, and who were as much puzzled by this new specimen in their theology, as Linnaeus himself could have been by a nondescript in botany. Alas! the varieties in moral botany far exceed the wildest anomalies of those in the natural. However it was, the stranger returned to the isle. But he had to traverse many paths, where human foot but his had never been, and to rend away branches that seemed to tremble at a human touch, and to cross streams into which no foot but his had ever been dipped, before he could discover where Immalee had concealed herself.
 ===Chinese===
+
 可怜的我啊，万物都令我惊惧——无论是大海的咆哮、嶙峋的礁石、孤寂的荒原，还是阿波罗神庙的森严圣境。
 
-> 拉丁戏剧
+——拉丁戏剧
 
-许多天过去，陌生人才重返小岛。这其间他究竟忙些什么，又被怎样的心绪搅动，已非凡人所能揣度。兴许他有时会为自己造成的痛苦而暗自得意——兴许有时也会生出一丝怜悯。他那暴风雨般的心灵恰似一片吞没过千艘雄伟战舰残骸的汪洋，此刻却仿佛正把玩着一叶哪怕在最平静的海面上也几乎寸步难行的纤细小舟之倾覆。然而，无论是出于恶毒、柔情、好奇，还是厌倦了虚伪矫饰的尘世生活——那生活与伊玛莉纯粹无瑕的生命形成了如此鲜明的对照，在她的纯净世界里，唯有鲜花与芬芳、星辰的闪烁与大地的气息融进了她的骨血——抑或，是受制于一种比这一切更强大的动机——*他自己的意志*；这意志虽从未被剖析，也极少被承认是我们一切举止的主宰原则，却实实在在地支配着我们十分之九的行径——总之，他回到了那座灵异之岛的岸边。那些不知该如何给传说中栖居于此的新女神归类的人，便以此称呼这座小岛；他们在神学上对着这尊新奇标本束手无策，恰如林奈（Linnaeus）本人面对植物学里一株未曾定名的奇花异草一般。唉！道德植物学里的变种，可比自然界里最离奇的变态要多得多了。不管怎样，陌生人还是回到了岛上。只是他不得不穿过许多除了他之外从未有过人类涉足的小径，拨开仿佛一经人触便瑟瑟发抖的枝桠，涉过除了他之外从未有过双脚踏入的溪流，方才寻见伊玛莉藏身之处。
+许多天过去，陌生人才重返小岛。这其间他究竟忙些什么，又被怎样的心绪搅动，已非凡人所能揣度。兴许他有时会为自己造成的痛苦而暗自得意——兴许有时也会生出一丝怜悯。他那暴风雨般的心灵恰似一片吞没过千艘雄伟战舰残骸的汪洋，此刻却仿佛正把玩着一叶哪怕在最平静的海面上也几乎寸步难行的纤细小舟之倾覆。然而，无论是出于恶毒、柔情、好奇，还是厌倦了虚伪矫饰的尘世生活——那生活与伊玛莉纯粹无瑕的生命形成了如此鲜明的对照，在她的纯净世界里，唯有鲜花与芬芳、星辰的闪烁与大地的气息融进了她的骨血——抑或，是受制于一种比这一切更强大的动机——他自己的意志；这意志虽从未被剖析，也极少被承认是我们一切举止的主宰原则，却实实在在地支配着我们十分之九的行径——总之，他回到了那座灵异之岛的岸边。那些不知该如何给传说中栖居于此的新女神归类的人，便以此称呼这座小岛；他们在神学上对着这尊新奇标本束手无策，恰如林奈（Linnaeus）本人面对植物学里一株未曾定名的奇花异草一般。唉！道德植物学里的变种，可比自然界里最离奇的变态要多得多了。不管怎样，陌生人还是回到了岛上。只是他不得不穿过许多除了他之外从未有过人类涉足的小径，拨开仿佛一经人触便瑟瑟发抖的枝桠，涉过除了他之外从未有过双脚踏入的溪流，方才寻见伊玛莉藏身之处。
 
 ===Original===
 Concealment, however, was not in her thoughts. When he found her, she was leaning against a rock; the ocean was pouring its eternal murmur of waters at her feet; she had chosen the most desolate spot she could find;﻿—there was neither flower or shrub near her;﻿—the calcined rocks, the offspring of volcano﻿—the restless roar of the sea, whose waves almost touched her small foot, that seemed by its heedless protrusion at once to court and neglect danger﻿—these objects were all that surrounded her. The first time he had beheld her, she was embowered amid flowers and odours, amid all the glorious luxuries of vegetable and animal nature; the roses and the peacocks seemed emulous which should expand their leaves or their plumes, as a shade to that loveliness which seemed to hover between them, alternately borrowing the fragrance of the one, and the hues of the other. Now she stood as if deserted even by nature, whose child she was; the rock was her resting-place, and the ocean seemed the bed where she purposed to rest; she had no shells on her bosom, no roses in her hair﻿—her character seemed to have changed with her feelings; she no longer loved all that is beautiful in nature; she seemed, by an anticipation of her destiny, to make alliance with all that is awful and ominous. She had begun to love the rocks and the ocean, the thunder of the wave, and the sterility of the sand﻿—awful objects, the incessant recurrence of whose very sound seems intended to remind us of grief and of eternity. Their restless monotony of repetition, corresponds with the beatings of a heart which asks its destiny from the phenomena of nature, and feels the answer is﻿—“Misery.”
 
 Those who love may seek the luxuries of the garden, and inhale added intoxication from its perfumes, which seem the offerings of nature on that altar which is already erected and burning in the heart of the worshipper;﻿—but let those who *have* loved seek the shores of the ocean, and they shall have their answer too.
 ===Chinese===
+
 其实，她压根没存着躲藏的心思。他寻见她时，她正斜倚在一块岩石上；大海在她脚下永无休止地倾泻着波涛的轰鸣；她挑了一处所能找到的最荒凉的所在；——身旁既无鲜花，也无灌木；——焦枯的火山岩——海浪永不停歇的咆哮，浪花几乎舔舐着她那只漫不经心探出去、仿佛既在招惹危险又浑不在意的小脚——环绕着她的便只有这些。他头一回见她时，她正掩映在鲜花与芬芳之间，置身于草木鸟兽一切华美丰饶的恩赐之中；玫瑰与孔雀仿佛竞相舒展叶片或尾屏，替那游移于两者之间的绝世芳姿遮荫，而她则轮番借取前者的幽香与后者的华彩。如今她站在那里，却仿佛连身为母亲的大自然也弃她而去；岩石是她的倚靠，大海似乎便是她打算安息的床榻；她胸前再无贝壳，发间再无玫瑰——她的性情仿佛随着心绪一并变了；她不再偏爱自然界一切明媚秀丽之物；她似乎预先窥见了自己的宿命，转而与一切可怖而不祥的物事结盟。她开始爱上岩石与大海、海浪的雷鸣与沙滩的荒芜——这些森严可畏的事物，那永无止境的重复声响，仿佛天生便是为了提醒我们记住悲伤与永恒。它们那不知疲倦的单调重复，恰恰应和着一颗向自然万象叩问自身命运、而只听见「凄苦」二字作答的心脏的搏动。
 
-正在相爱的人尽可以去寻觅花园的繁华，从花香里吸入更浓烈的醉意——那花香仿佛是自然献在信徒心头早已筑起并燃烧着的祭坛上的供品；——但那些*曾经*爱过的人，却该去往大海的岸边，在那里他们也必将得到自己的答案。
+正在相爱的人尽可以去寻觅花园的繁华，从花香里吸入更浓烈的醉意——那花香仿佛是自然献在信徒心头早已筑起并燃烧着的祭坛上的供品；——但那些曾经爱过的人，却该去往大海的岸边，在那里他们也必将得到自己的答案。
 
 ===Original===
 There was a sad and troubled air about her, as she stood so lonely, that seemed at once to express the conflict of her internal emotions, and to reflect the gloom and agitation of the physical objects around her; for nature was preparing for one of those awful convulsions﻿—one of those abortive throes of desolation, that seems to announce a more perfect wrath to come; and while it blasts the vegetation, and burns up the soil of some visited portion, seems to proclaim in the murmur of its receding thunders, that it will return in that day, when the universe shall pass away as a scroll, and the elements melt with fervent heat, and return to fulfil the dreadful promise, which its partial and initiatory devastation has left incomplete. Is there a peal of thunder that does not mutter a menace, “For *me*, the dissolution of the world is reserved, I depart, but I shall return?” Is there a flash of lightning that does not say, *visibly*, if not audibly, “Sinner, I cannot now penetrate the recesses of your soul; but how will you encounter my glare, when the hand of the judge is armed with me, and my penetrating glance displays you to the view of assembled worlds?”
 
 The evening was very dark; heavy clouds, rolling on like the forces of an hostile army, obscured the horizon from east to west. There was a bright but ghastly blue in the heaven above, like that in the eye of the dying, where the last forces of life are collected, while its powers are rapidly forsaking the frame, and feeling their extinguishment must shortly be. There was not a breath of air to heave the ocean﻿—the trees drooped without a whisper to woo their branches or their buds﻿—the birds had retired, with that instinct which teaches them to avoid the fearful encounter of the elements, and nestled with cowering wings and drooping heads among their favourite trees. There was not a human sound in the isle; the very rivulet seemed to tremble at its own tinklings, and its small waves flowed as if a subterranean hand arrested and impeded their motion. Nature, in these grand and terrific operations, seems in some degree to assimilate herself to a parent, whose most fearful denunciations are preceded by an awful silence, or rather to a judge, whose final sentence is *felt* with less horror than the pause that intervenes before it is pronounced.
 ===Chinese===
-她独自站在那里，周身笼罩着一层凄楚烦乱的神气，仿佛既流露出内心的情感交战，又映照出四周自然景物的阴郁与躁动；因为大自然正酝酿着一场可怕的剧变——一场毁灭性的阵痛，仿佛在宣告一场更彻底的震怒即将降临；当它摧毁某片受灾之地的草木、烤焦那里的泥土时，仿佛又在远去的雷声隆隆中宣称：等到宇宙如书卷般卷起、万物在烈火中熔化那日，它必将卷土重来，去完成眼下这场局部试探性的毁灭尚未竟全功的可怖誓言。哪一声霹雳不曾低吼着威吓：「世间万物的毁灭乃为*我*而留，我暂且离去，终必归来」？哪一道闪电不曾——纵使无声，却清晰可见地——宣告：「罪人哪，此刻我尚且照不透你灵魂的深处；但当审判者手中执我为刃，当我的利眼将你暴露在齐集的诸世界面前时，你又如何敢直面我的寒光？」
+
+她独自站在那里，周身笼罩着一层凄楚烦乱的神气，仿佛既流露出内心的情感交战，又映照出四周自然景物的阴郁与躁动；因为大自然正酝酿着一场可怕的剧变——一场毁灭性的阵痛，仿佛在宣告一场更彻底的震怒即将降临；当它摧毁某片受灾之地的草木、烤焦那里的泥土时，仿佛又在远去的雷声隆隆中宣称：等到宇宙如书卷般卷起、万物在烈火中熔化那日，它必将卷土重来，去完成眼下这场局部试探性的毁灭尚未竟全功的可怖誓言。哪一声霹雳不曾低吼着威吓：「世间万物的毁灭乃为我而留，我暂且离去，终必归来」？哪一道闪电不曾——纵使无声，却清晰可见地——宣告：「罪人哪，此刻我尚且照不透你灵魂的深处；但当审判者手中执我为刃，当我的利眼将你暴露在齐集的诸世界面前时，你又如何敢直面我的寒光？」
 
 暮色浓重如墨；厚重的乌云宛如敌军大阵滚滚压来，从东到西遮蔽了天际。头顶高空透出一抹明亮却惨淡的蔚蓝，恰似垂死者眼眸里回光返照的微光——生命最后的气力聚在那里，而元气正飞快地离弃躯壳，明知熄灭只在转瞬之间。海面上一丝风也没有——树梢垂首，没有半缕微风去轻拂它们的枝桠与花蕾——飞鸟凭着避开天地相搏的本能早已归巢，瑟缩着翅膀、垂着头颅躲进各自喜爱的树丛里。岛上听不见半点人声；连小溪仿佛都在为自己的叮咚声发抖，细小的波纹流淌得滞涩迟疑，仿佛地底有只手暗暗拽住了它的脚步。大自然在施行这等宏伟可怖的伟力之时，总有几分像一位严父，在发出最严厉的斥责之前必先沉寂良久；抑或更像一位法官，最后的宣判本身反倒不如宣判前那片死寂更令人毛骨悚然。
 
@@ -116,9 +119,10 @@ Immalee, unconscious of his meaning, but trembling with impassioned grief at the
 
 The stranger threw on her, as she bent before him, one of those looks that, but her own, no mortal eye had yet encountered unappalled. Its expression seemed only to inspire a higher feeling of devotedness in the victim. Perhaps an involuntary sentiment of terror mingled itself with that expression, as this beautiful being sunk on her knees before her writhing and distracted enemy; and, by the silent supplication of her attitude, seemed to implore him to have mercy on himself. As the lightnings flashed around her﻿—as the earth trembled beneath her white and slender feet﻿—as the elements seemed all sworn to the destruction of every living thing, and marched on from heaven to the accomplishment of their purpose, with “*Vae victis*” written and legible to every eye, in the broad unfolded banners of that resplendent and sulphurous light that seemed to display the “day of hell”﻿—the feelings of the devoted Indian seemed concentrated on the ill-chosen object of their idolatry alone. Her graduating attitudes beautifully, but painfully, expressed the submission of a female heart devoted to its object, to his frailties, his passions, and his very crimes. When subdued by the image of power, which the mind of man exercises over that of woman, that impulse becomes irresistibly humiliating. Immalee had at first bowed to conciliate her beloved, and her spirit had taught her frame that first inclination. In her next stage of suffering, she had sunk on her knees, and, remaining at a distance from him, she had trusted to this state of prostration to produce that effect on his heart which those who love always hope *compassion* may produce﻿—that illegitimate child of love, often more cherished than its parent. In her last efforts she clung to his hand﻿—she pressed her pale lips to it, and was about to utter a few words﻿—her voice failed her, but her fast dropping tears *spoke* to the hand which she held﻿—and its grasp, which for a moment convulsively returned hers, and then flung it away, answered her.
 ===Chinese===
+
 伊玛莉不明白他的用意，却被他说话时的激愤震慑得心碎战栗，走上前去想抚慰那连名字和缘由都一无所知的情绪。透过废墟墙垣的裂隙，赤红锯齿般的闪电时不时照出她的轮廓——凌乱的秀发——苍白哀恳的神情——紧扣的双手，以及纤细身躯那祈求般的微俯，仿佛在为自己浑然不觉的罪愆乞求宽恕——又仿佛在恳求分担那本不属于她自己的悲痛。她四周一片狂野、诡异而可怖——地上散落着碎石块与沙堆——巨块倾圮的建筑残垣，造就它似非人力所为，毁坏它倒像群魔嬉戏之举——沉重拱顶上张开着道道裂口，苍穹从中轮番显出吞没万物的浓墨与比浓墨更可怖的炽光。——每当闪电将她短暂照亮，四周这一切都把她的身影烘托得如此鲜明动人，倘有画师能将她绘作一位奉调解之命降临这悲怒、黑暗与烈火之境——却终归徒劳——的天使化身，那笔触必足垂诸不朽。
 
-当她俯身在他面前时，陌生人朝她投去那样一瞥——世上除了她这双眼睛，再无任何凡人的目光曾直视而不胆寒。然而那眼神反倒仿佛只在猎物心底激起了更深沉的献身之情。兴许也有一丝不由自主的惊惧掺杂其中，只见这位美丽的生灵跪倒在她那痛苦扭曲、心神狂乱的仇敌面前，以无声的哀求姿态，仿佛在恳请他怜悯他自己。闪电在她四周飞舞——大地在她雪白纤细的足下震颤——风雷水火仿佛立誓要毁灭一切生灵，自天而降执行天谴，那片炫目硫磺般的火光舒展开宽阔的大旗，仿佛显出「地狱之日」，旗上赫然写着人人可辨的「败者遭殃」（*Vae victis*）——然而这位痴情印度少女的全部心神，却唯独凝聚在她那错付了崇拜的对象一人身上。她那层层递进的姿态，凄美而又令人心痛地显出了一颗女子之心对所爱之人的臣服——连同他的软弱、他的狂怒乃至他的罪孽一并臣服。当女性的心灵被男性施加于其上的权能幻象所折服，那份冲动便会变得令人无法抗拒地卑微。起初，伊玛莉俯身是为了安抚心上人，她的灵魂教导她的身躯做出了那头一次低首。到了下一层痛苦，她跪了下来，与他隔开一段距离，指望这副匍匐在地的模样能打动他的心，唤起恋人们总指望能起效的*怜悯*——那爱情的私生子，往往比它的生母更受宠爱。到了最后一线努力，她紧紧攥住他的手——将苍白的嘴唇贴上去，正欲开口说几句什么——嗓音却哽住了，唯有滚落如珠的泪水对着她握住的那只手*倾诉*；而那只手在一瞬间痉挛般地回握了她一下，随即一把甩开，算作了对她的回答。
+当她俯身在他面前时，陌生人朝她投去那样一瞥——世上除了她这双眼睛，再无任何凡人的目光曾直视而不胆寒。然而那眼神反倒仿佛只在猎物心底激起了更深沉的献身之情。兴许也有一丝不由自主的惊惧掺杂其中，只见这位美丽的生灵跪倒在她那痛苦扭曲、心神狂乱的仇敌面前，以无声的哀求姿态，仿佛在恳请他怜悯他自己。闪电在她四周飞舞——大地在她雪白纤细的足下震颤——风雷水火仿佛立誓要毁灭一切生灵，自天而降执行天谴，那片炫目硫磺般的火光舒展开宽阔的大旗，仿佛显出「地狱之日」，旗上赫然写着人人可辨的「败者遭殃」（Vae victis）——然而这位痴情印度少女的全部心神，却唯独凝聚在她那错付了崇拜的对象一人身上。她那层层递进的姿态，凄美而又令人心痛地显出了一颗女子之心对所爱之人的臣服——连同他的软弱、他的狂怒乃至他的罪孽一并臣服。当女性的心灵被男性施加于其上的权能幻象所折服，那份冲动便会变得令人无法抗拒地卑微。起初，伊玛莉俯身是为了安抚心上人，她的灵魂教导她的身躯做出了那头一次低首。到了下一层痛苦，她跪了下来，与他隔开一段距离，指望这副匍匐在地的模样能打动他的心，唤起恋人们总指望能起效的怜悯——那爱情的私生子，往往比它的生母更受宠爱。到了最后一线努力，她紧紧攥住他的手——将苍白的嘴唇贴上去，正欲开口说几句什么——嗓音却哽住了，唯有滚落如珠的泪水对着她握住的那只手倾诉；而那只手在一瞬间痉挛般地回握了她一下，随即一把甩开，算作了对她的回答。
 
 ===Original===
 The Indian remained prostrate and aghast. “Immalee,” said the stranger, in a struggling voice, “Do you wish me to tell you the feelings with which my presence should inspire you?”
@@ -135,6 +139,7 @@ Immalee aroused her newly-excited energies of heart and intellect to answer this
 
 As she spoke the enthusiasm of passion struggling with grief, she added, “You have told me you possess the happy art of writing thought.﻿—Do not write one thought on my grave, for one word traced by your hand would revive me. Do not weep, for one tear would make me live again, perhaps to draw a tear from you.”
 ===Chinese===
+
 印度少女依旧伏在地上，惊愕不已。「伊玛莉，」陌生人挣扎着开口，「你要我告诉你，我的出现理当在你心里激起怎样的感受么？」
 
 「不要——不要——不要！」印度少女说着，用雪白纤细的双手捂住耳朵，随后交叠按在胸口，「我已经感受得太深了。」
@@ -145,7 +150,7 @@ As she spoke the enthusiasm of passion struggling with grief, she added, “You 
 
 「你会的，只要你知道我属于谁、侍奉谁。」
 
-伊玛莉振作起方才激发出的全部心力与才思，回应着这声呼喊。「你是谁，我不知道——可我是你的。——你侍奉谁，我不知道——可他便是*我*要侍奉的主——我将永远是你的。你若执意抛弃我便罢，只等我死后，请你回到这座岛上来，对自己说：玫瑰开过又谢了——溪水流过又干了——岩石从原处移走了——天上的星辰也改变了轨迹——唯有那一个人从未改变，而她已不在这里！」
+伊玛莉振作起方才激发出的全部心力与才思，回应着这声呼喊。「你是谁，我不知道——可我是你的。——你侍奉谁，我不知道——可他便是我要侍奉的主——我将永远是你的。你若执意抛弃我便罢，只等我死后，请你回到这座岛上来，对自己说：玫瑰开过又谢了——溪水流过又干了——岩石从原处移走了——天上的星辰也改变了轨迹——唯有那一个人从未改变，而她已不在这里！」
 
 她吐露着与悲痛搏斗的炽烈深情，又补充道：「你曾告诉我，你掌握着书写思想的妙法。——切莫在我坟上写下半个字，因为你亲手描出的哪怕一个字也会使我复活。切莫流泪，因为哪怕一滴泪也会使我死而复生，只怕到头来又惹你落下一滴泪。」
 
@@ -236,11 +241,12 @@ Amid this scene stood two beings, one whose appealing loveliness seemed to have 
 
 “Look up,” said the stranger, while his own fixed and fearless eye seemed to return flash for flash to the baffled and insulted elements; “Look up, and if you cannot resist the impulses of your heart, let me at least point out a fitter object for them. Love,” he cried, extending his arm towards the dim and troubled sky, “love the storm in its might of destruction﻿—seek alliance with those swift and perilous travellers of the groaning air﻿—the meteor that rends, and the thunder that shakes it! Court, for sheltering tenderness, those masses of dense and rolling cloud﻿—the baseless mountains of heaven! Woo the kisses of the fiery lightnings, to quench themselves on your smouldering bosom! Seek all that is terrible in nature for your companions and your lover!﻿—woo them to burn and blast you﻿—perish in their fierce embrace, and you will be happier, far happier, than if you lived in mine! *Lived!*﻿—Oh who can be mine and live! Hear me, Immalee!” he cried, while he held her hands locked in his﻿—while his eyes, riveted on her, sent forth a light of intolerable lustre﻿—while a new feeling of indefinite enthusiasm seemed for a moment to thrill his whole frame, and new-modulate the tone of his nature; “Hear me! If you will be mine, it must be amid a scene like this forever﻿—amid fire and darkness﻿—amid hatred and despair﻿—amid﻿—” and his voice swelling to a demoniac shriek of rage and horror, and his arms extended, as if to grapple with the fearful objects of some imaginary struggle, he was rushing from the arch under which they stood, lost in the picture which his guilt and despair had drawn, and whose images he was forever doomed to behold.
 ===Chinese===
+
 「伊玛莉，」他高声喊道，「这算什么地方、什么时辰，还谈什么爱！——天地万物都吓破了胆——苍穹漆黑——走兽躲藏无踪——连草木在摇曳蜷缩间都仿佛有了惊恐的知觉。」
 
 「这正是祈求庇护的时辰，」印度少女怯生生地紧紧依偎着他。
 
-「抬头看，」陌生人说着，自己那双坚定无畏的眼睛仿佛正一闪还一闪地迎击着受挫受辱的风雷，「抬头看，你若克制不住心头的冲动，至少让我替你的情感指一个更相称的对象。去爱吧，」他挥臂指向阴暗翻腾的天空喊道，「去爱那挟毁灭伟力而来的风暴——去与在呻吟长空里疾驰的危险旅人结盟——去爱那撕裂长空的流星与震撼苍穹的霹雳！去向那些翻滚浓密的乌云——天上无根的群山——讨一份温存庇护吧！去求炽烈闪电的亲吻，让它们在你焦灼的胸膛上熄灭吧！去寻自然界一切可怖之物作你的伴侣与情人吧！——求它们烧毁你、劈死你——在它们狂暴的拥抱里化为灰烬，那也比活在我的怀抱里要幸福、幸福得多！*活！*——啊，谁能属于我而又活下去呢！听我说，伊玛莉！」他紧握着她的双手喊道，双眼死死钉在她身上，迸射出令人无法直视的炽光，一股难以名状的狂热情绪仿佛一瞬间震颤了他的全身，重新调校了他本性的音调，「听我说！你若要属于我，便必须永远置身于这样的景象之中——置身于烈火与黑暗之中——置身于憎恨与绝望之中——置身于——」他的嗓音涨成一声狂怒与惊骇的魔鬼尖啸，双臂张开，仿佛正与某种幻象搏斗中的可怖妖魔肉搏，说着便要冲出他们站立的石拱，彻底迷失在自己罪孽与绝望所勾勒、且注定永远要直视的那幅地狱图景里。
+「抬头看，」陌生人说着，自己那双坚定无畏的眼睛仿佛正一闪还一闪地迎击着受挫受辱的风雷，「抬头看，你若克制不住心头的冲动，至少让我替你的情感指一个更相称的对象。去爱吧，」他挥臂指向阴暗翻腾的天空喊道，「去爱那挟毁灭伟力而来的风暴——去与在呻吟长空里疾驰的危险旅人结盟——去爱那撕裂长空的流星与震撼苍穹的霹雳！去向那些翻滚浓密的乌云——天上无根的群山——讨一份温存庇护吧！去求炽烈闪电的亲吻，让它们在你焦灼的胸膛上熄灭吧！去寻自然界一切可怖之物作你的伴侣与情人吧！——求它们烧毁你、劈死你——在它们狂暴的拥抱里化为灰烬，那也比活在我的怀抱里要幸福、幸福得多！活！——啊，谁能属于我而又活下去呢！听我说，伊玛莉！」他紧握着她的双手喊道，双眼死死钉在她身上，迸射出令人无法直视的炽光，一股难以名状的狂热情绪仿佛一瞬间震颤了他的全身，重新调校了他本性的音调，「听我说！你若要属于我，便必须永远置身于这样的景象之中——置身于烈火与黑暗之中——置身于憎恨与绝望之中——置身于——」他的嗓音涨成一声狂怒与惊骇的魔鬼尖啸，双臂张开，仿佛正与某种幻象搏斗中的可怖妖魔肉搏，说着便要冲出他们站立的石拱，彻底迷失在自己罪孽与绝望所勾勒、且注定永远要直视的那幅地狱图景里。
 
 ===Original===
 The slender form that had clung to him was, by this sudden movement, prostrated at his feet; and, with a voice choked with terror, yet with that perfect devotedness which never issued but from the heart and lip of woman, she answered his frightful questions with the simple demand, “*Will you be there?*”
@@ -251,9 +257,10 @@ At this moment the storm, which had obscured the heavens and ravaged the earth, 
 
 As the stranger spoke, the clouds passed away, carrying their diminished burden of wrath and terror where sufferings were to be inflicted, and terrors to be undergone, by the natives of other climes﻿—and the bright moon burst forth with a glory unknown in European climes. The heavens were as blue as the waves of the ocean, which they seemed to reflect; and the stars burst forth with a kind of indignant and aggravated brilliancy, as if they resented the usurpation of the storm, and asserted the eternal predominance of nature over the casual influences of the storms that obscured her. Such, perhaps, will be the developement of the moral world. We shall be told why we suffered, and for what; but a bright and blessed lustre shall follow the storm, and all shall yet be light.
 ===Chinese===
-原本紧紧依附着他的那道纤细身影，因他这猛然一挣而跌倒在他脚下；她用被惊惧哽住的嗓音——却又带着唯有女子心口间方能吐露的彻底赤诚——只用一句简单的反问回答了他那可怕的质询：「*你也会在那里么？*」
 
-「是的！——**在那里**我必得待着，而且是永永远远！可你*愿意*、你*敢*陪着我么？」说话间，一股狂野可怖的气力绷紧了他的身躯、振响了他的嗓音，他俯视着脚下苍白伏地的娇美女子——她那副深沉而不顾死活的谦卑模样仿佛在主动迎向自己的毁灭，宛如一只白鸽不飞不挣，坦然把胸脯凑到秃鹫的利喙前。「好吧，那么，」陌生人苍白的脸上掠过一阵短暂的抽搐，说道，「在雷霆之中我迎娶你——沉沦的新娘！你将永远属于我！来吧，让我们在这摇晃的自然祭坛前见证我们的婚礼，以天上的闪电作我们的洞房花烛，以大自然的诅咒作我们的新婚祝祷！」印度少女惊恐地尖叫起来，倒不是因为听懂了他的话，而是被他说话时的神情吓坏了。「来吧，」他重复道，「趁着黑暗尚在为我们这不可言喻的永恒结合见证。」伊玛莉脸色惨白，惊恐万状，却依然坚定地往后退开。
+原本紧紧依附着他的那道纤细身影，因他这猛然一挣而跌倒在他脚下；她用被惊惧哽住的嗓音——却又带着唯有女子心口间方能吐露的彻底赤诚——只用一句简单的反问回答了他那可怕的质询：「你也会在那里么？」
+
+「是的！——在那里我必得待着，而且是永永远远！可你愿意、你敢陪着我么？」说话间，一股狂野可怖的气力绷紧了他的身躯、振响了他的嗓音，他俯视着脚下苍白伏地的娇美女子——她那副深沉而不顾死活的谦卑模样仿佛在主动迎向自己的毁灭，宛如一只白鸽不飞不挣，坦然把胸脯凑到秃鹫的利喙前。「好吧，那么，」陌生人苍白的脸上掠过一阵短暂的抽搐，说道，「在雷霆之中我迎娶你——沉沦的新娘！你将永远属于我！来吧，让我们在这摇晃的自然祭坛前见证我们的婚礼，以天上的闪电作我们的洞房花烛，以大自然的诅咒作我们的新婚祝祷！」印度少女惊恐地尖叫起来，倒不是因为听懂了他的话，而是被他说话时的神情吓坏了。「来吧，」他重复道，「趁着黑暗尚在为我们这不可言喻的永恒结合见证。」伊玛莉脸色惨白，惊恐万状，却依然坚定地往后退开。
 
 就在这一刻，方才遮天蔽日、肆虐大地的暴风雨，以那片气候下特有的迅疾消散了——在那里，一个时辰的骤雨肆无忌惮地干完毁灭的勾当，转瞬便接上明媚的日光与晴朗的天空，教凡人的好奇徒劳地追问：它们照耀着目睹的满目疮痍，究竟是在得意欢呼，还是在温柔抚慰？
 
@@ -272,14 +279,15 @@ Immalee, exhausted by emotion and terror, had fallen senseless on the sands that
 
 “Is she dead?” he murmured. “Well, be it so﻿—let her perish﻿—let her be anything *but mine*!” He flung his senseless burden on the sands, and departed﻿—nor did he ever revisit the island.
 ===Chinese===
+
 年轻的印度少女从这天象里捕捉到了一个同时慰藉她想象与心灵的吉兆。她挣脱了他——奔向大自然的光辉之中，那光芒恰似堕落黑暗里闪现的救赎应许。她指着那轮东方夜空的太阳——明月，它宽广璀璨的清辉宛如一件荣耀的斗篷，披覆在岩石与废墟、树木与鲜花之上。
 
 「借着这光明娶我吧，」伊玛莉喊道，「我将永远属于你！」她美丽的脸庞映满了晴朗夜空中那轮辉煌星体的全部清辉——她向着明月伸出的雪白赤裸的双臂，宛如两件为这场结合见证的纯洁信物。「借着这光明娶我吧，」她跪倒在地重复道，「我将永远属于你！」
 
 她说话间，陌生人走近了，心中翻涌着凡人思虑无从窥测的复杂情感。就在那一刻，一桩微不足道的天象横插进来，改变了她的命运。一团乌云恰在此时遮住了明月——仿佛远去的暴风雨在盛怒中匆匆收拢起它那可怖帷幔的最后一道黑褶，正准备永远离去。
 
-陌生人的双眼朝伊玛莉闪射出柔情与凶暴交织的最耀眼寒芒。他指着那片黑暗——「**借着这光明娶我吧！**」他高声喝道，「*你便将永永远远属于我！*」伊玛莉在他紧攥的掌中瑟瑟发抖，徒劳地想看清他脸上的神情，却终究觉出了几分迫近的凶险，奋力从他怀里挣脱出来。「永别了！」陌生人高呼一声，冲出她的视线。
+陌生人的双眼朝伊玛莉闪射出柔情与凶暴交织的最耀眼寒芒。他指着那片黑暗——「借着这光明娶我吧！」他高声喝道，「你便将永永远远属于我！」伊玛莉在他紧攥的掌中瑟瑟发抖，徒劳地想看清他脸上的神情，却终究觉出了几分迫近的凶险，奋力从他怀里挣脱出来。「永别了！」陌生人高呼一声，冲出她的视线。
 
 伊玛莉因悲恸与惊惧筋疲力尽，昏死在通往宝塔废墟的小径沙地上。他折返回来——将她抱在怀里——她那头长长的暗色秀发垂落下来，宛如败军低垂的旌旗——她的双臂无力地垂落，仿佛推辞着自己方才似在哀求的扶持——她冰冷失色的脸颊倚靠在他的肩头。
 
-「她死了么？」他低声喃喃道，「好，就这样吧——由她死去吧——只要*不归我*，她怎样都好！」他将怀里失去知觉的人儿抛回沙地上，转身离去——从此再未踏足这座小岛。
+「她死了么？」他低声喃喃道，「好，就这样吧——由她死去吧——只要不归我，她怎样都好！」他将怀里失去知觉的人儿抛回沙地上，转身离去——从此再未踏足这座小岛。

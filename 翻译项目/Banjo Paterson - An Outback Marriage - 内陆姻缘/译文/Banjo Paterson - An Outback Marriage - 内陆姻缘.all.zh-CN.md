@@ -893,10 +893,10 @@ Seating himself at the table, Hugh spread out the letter, and read it:—
 ===Chinese===
 
 > 「亲爱的戈登，
-> 」上一批阉羊虽然卖到了最高价，但每只只卖了10/-。我认为你更有眼光的做法是把这些羊留一阵子。别听萨顿（Satton）的建议。他通常都是错的，而且在他最自信的时候错得最离谱。
+> 「上一批阉羊虽然卖到了最高价，但每只只卖了10/-。我认为你更有眼光的做法是把这些羊留一阵子。别听萨顿（Satton）的建议。他通常都是错的，而且在他最自信的时候错得最离谱。
 > 「我女儿已经从英格兰到了，马上就要来牧场（station）。我已就此事写信给你母亲。我女儿将全权代表我，所以我希望她能学一点牧场的知识。下周三派车到火车站去接她。
-> 」你忠实的，
-> 「W. G. 格兰特」
+> 「你忠实的，
+> 「W. G. 格兰特。」
 
 ===Original===
 “Wednesday next!” said Hugh, “that letter is three days delayed. Patsy couldn’t cross the river. She’ll be there before we can possibly get down. If no one meets her I wonder if she’ll have pluck enough to get into the coach and come on to Donohoe’s.”
@@ -1005,12 +1005,12 @@ After Hugh had gone, the old lady sat back in her armchair and read over again h
 ===Chinese===
 
 > 「亲爱的戈登太太：
-> 」我写信给你，是要说一件极要紧的事。塞尔温上校（Colonel Selwyn）去世了，我女儿从英国来了。除了你，我不知道还能托付谁照顾她。我现在上了年纪，老习惯改不了了，这姑娘真是我活下去的全部指望。回想我的一生，我看到自己在哪里犯了傻；或许跟在我身后的那些好运，与其说是命中注定，不如说是运气使然。你丈夫比我精明，可他遭了难，不过我得说我一直警告他别去那个西部的地方。
+> 「我写信给你，是要说一件极要紧的事。塞尔温上校（Colonel Selwyn）去世了，我女儿从英国来了。除了你，我不知道还能托付谁照顾她。我现在上了年纪，老习惯改不了了，这姑娘真是我活下去的全部指望。回想我的一生，我看到自己在哪里犯了傻；或许跟在我身后的那些好运，与其说是命中注定，不如说是运气使然。你丈夫比我精明，可他遭了难，不过我得说我一直警告他别去那个西部的地方。
 > 「你还记得当年我们有两座小宅子的时候吗？我周六从外围牧场骑马过来，和你、安德鲁（Andrew）一起过周日，谈论我们要发的大财？如果那时候遇到你这样的女人，我也许能成为一个更好的人。可事实上，我把自己搞成了一个傻瓜。但那些都已是追悔莫及的往事了。
-> 」现在说说我的女儿。如果你愿意收留她，把她教成像你一样好的女人，或者尽可能接近你，你将赢得我永恒的感激。至于钱的事，我死后她自然会拥有一大笔钱，所以她现在开始学习如何使用它也不为早；因此，我已经给了她全权，可以支取所需的一切费用。我还要告诉你，我打算留给你的儿子们足够的钱，让他们立足社会，他们将有一流的机会出人头地。我正派查理去西部，接管一片地——那些蠢货萨顿公司（Sutton and Co.）劝我预付了钱款，可那个人付不起利息。他要离开一段时间。
+> 「现在说说我的女儿。如果你愿意收留她，把她教成像你一样好的女人，或者尽可能接近你，你将赢得我永恒的感激。至于钱的事，我死后她自然会拥有一大笔钱，所以她现在开始学习如何使用它也不为早；因此，我已经给了她全权，可以支取所需的一切费用。我还要告诉你，我打算留给你的儿子们足够的钱，让他们立足社会，他们将有一流的机会出人头地。我正派查理去西部，接管一片地——那些蠢货萨顿公司（Sutton and Co.）劝我预付了钱款，可那个人付不起利息。他要离开一段时间。
 > 「与此同时，亲爱的戈登太太，看在旧日情分上，对这姑娘尽你所能吧。我想她是在英国式教育下长大的。我没法让她跟我说多少话，这恐怕是我自己的错。等她在你那儿住一阵子，我会到牧场来住一段时间。
-> 」你非常忠实的，
-> 「W. G. 格兰特」
+> 「你非常忠实的，
+> 「W. G. 格兰特。」
 
 ===Original===
 Reading this letter called back the whole panorama of the past—the old days when she and her husband were struggling in the rough, hard, pioneering life, and the blacks were thick round the station; the birth of her children, and the ups and downs of her husband’s fortunes; then the burial of her husband out on the sandhills, and her flight to this haven of rest at Kuryong. Though she had lost interest in things for herself, she felt keenly for her children, and was sick at heart when she thought what this girl, who was to wield such power over them, might turn out to be. But she hoped that Grant’s daughter, whatever else she might be, would at any rate be a genuine, straightforward girl; and filled with this hope, she sat down to answer him:
@@ -1026,8 +1026,8 @@ Reading this letter called back the whole panorama of the past—the old days wh
 ===Chinese===
 
 > 「亲爱的格兰特先生，」她写道，「来信收到。休已经去接你女儿了，但邮件因河水上涨而延误，他可能赶不到火车站那么早。我会尽我所能照顾她，也谢谢你答应为我的儿子们做的事。她一到我就通知你。我希望你能来牧场住一阵子。对你来说这比待在俱乐部里、没有一个朋友关心你要好得多。如果你什么时候想来住一段时间，希望你立刻告诉我。谨致谢意和良好祝愿。
-> 」你忠实的，
-> 「安妮特·戈登（Annette Gordon）」
+> 「你忠实的，
+> 「安妮特·戈登（Annette Gordon）。」
 
 ## VI A Coach Accident / 马车事故
 
@@ -1868,9 +1868,9 @@ On this particular day, after opening the trainer's letter asking for cheque to 
 ===Chinese===
 
 > 「亲爱的布莱克先生：
-> 」格兰特小姐（Miss Grant）告诉我，多亏你英勇地把她从马车事故中救出，她才得以保全性命。如果你能在下周六来这里住一晚，我将非常高兴，我想你去巴拉鲁克（Ballarook）法庭的路上会经过这一带。谨致美好祝愿。
+> 「格兰特小姐（Miss Grant）告诉我，多亏你英勇地把她从马车事故中救出，她才得以保全性命。如果你能在下周六来这里住一晚，我将非常高兴，我想你去巴拉鲁克（Ballarook）法庭的路上会经过这一带。谨致美好祝愿。
 > 「你忠实的，
-> 」安妮特·戈登（Annette Gordon）「
+> 「安妮特·戈登（Annette Gordon）。」
 
 ===Original===
 Blake put the letter down and walked about his office for a while in thought. "Invited to the old station?" he mused. "I must go, of course, Too good a chance to miss."
@@ -1892,8 +1892,8 @@ Blake put the letter down and walked about his office for a while in thought. "I
 
 ===Chinese===
 
-> 「继承人终于到了——而你救了她的命！你跟她一起游泳的时候，难道没觉得背上压着十万英镑的重量吗？因为哦，亲爱的加万，她人不错，就是太迟钝了！你救了她——多大的运气啊！不过你一直运气好，对吧？你不觉得我的爱是你这辈子最大的运气吗！人人都说你在发大财——快点发吧，我太想离开这个鬼地方了，我们好一起环游世界。
-> 」现在我在等着下周六。想想你整天整晚都在这房子里！我们得找个地方溜出去一小会儿，这样就能独享彼此了。休还在为几只他怀疑被偷了的羊操心。他总是为这个那个操心，现在她来了，我猜他会比以前更烦。好了，晚安，最亲爱的……「
+> 「继承人终于到了——而你救了她的命！你跟她一起游泳的时候，难道没觉得背上压着十万英镑的重量吗？因为哦，亲爱的加文，她人不错，就是太迟钝了！你救了她——多大的运气啊！不过你一直运气好，对吧？你不觉得我的爱是你这辈子最大的运气吗！人人都说你在发大财——快点发吧，我太想离开这个鬼地方了，我们好一起环游世界。
+> 「现在我在等着下周六。想想你整天整晚都在这房子里！我们得找个地方溜出去一小会儿，这样就能独享彼此了。休还在为几只他怀疑被偷了的羊操心。他总是为这个那个操心，现在她来了，我猜他会比以前更烦。好了，晚安，最亲爱的……。」
 
 ===Original===
 Blake read the letter, and threw it down carelessly on the table; then, leaning back in his chair, cut up a pipeful of tobacco. He thought over his position with Ellen Harriott. There was a secret understanding between them, a sort of informal affair born of moonlight rides and country dances. He had never actually asked her to marry him, but he had kissed her as he had kissed scores of others, and the girl had at once taken it for granted that they were to be engaged. It had not seemed such a bad thing for him at the time. He was fond of her in a ballroom-and-moonlight-ride kind of way, but there it stopped. Still, it was not a bad match for him. The girl was a lady, with friends all over the district. He was rather near the borderline of respectability, and to marry her would have procured him a position that he had little chance of reaching otherwise. He had let things drift on, and the girl, with her fanciful ideas, was, of course, only too ready to fall in with the suggestion of secrecy; it seemed such a precious secret to her. So now he was engaged while still up to his neck in debt; but worse remained behind. In his business he had sums of money for investments and for settlements of cases passing through his hands; and from time to time he had, when hard pushed, used his clients' money to pay his own debts. Beginning with small sums, he had muddled along, meaning to make all straight out of the first big case he had; and each time he had a big case the money seemed to be all spent before he earned it. He was not exactly bankrupt, for he was owed a great deal of money, enough perhaps to put him straight if he could get it in; but the mountain folk expected long credit and large reductions, and it was pretty certain that he would never get even half of what he was owed. Therefore, he went about his business with a sort of sword of Damocles hanging over his head—and now the heiress had come, and he had saved her life!
@@ -2926,7 +2926,7 @@ Charlie introduced himself. "My name's Gordon," he said, "and this is a friend o
 「不过，嘿，我说，先生！」他焦急地继续说，「你没让阿刘（Ah Loy）碰那酒吧？他可是个祸害，我那个中国佬（Chow）。你进来时看见他了吗？」
 「看见了，我们看见他了。他好像一句英语也不会说。」
 「就是他，」老人说。「就是他！他不大懂英语。不过他想要的都懂。他喝起朗姆酒来，比我见过的任何基督徒都厉害。千万别让他沾手任何带酒精的东西。酒瓶回来时准剩一半。好了，厨子，」他吼道，在粗糙的厚板桌旁坐下，用刀子敲着桌子，「快给点吃的，你就能喝一小口朗姆酒。这个新老板是你的，明白吗？牧场的所有事都归他管。我去猎水牛。我穷得叮当响。可怜的我啊！在这个上帝遗忘的地方待了十五年，」他追忆地说，手肘撑在桌子上，凝视着面前的墙。「十五年了，大部分时间和黑人、中国人在一起，活得像个黑人或中国人。可我得到了什么？我得背着我的铺盖卷离开这儿，像其他垮掉的老背包客一样上路。」
-「是挺惨的，」查理说。「你怎么会破产的？
+「是挺惨的，」查理说。「你怎么会破产的？」
 
 ===Original===
 "Oh, I came out here with a big mob of cattle," said the old man, filling his pipe, as Ah Loy placed some tin plates, a tin dish, and a bottle of Worcester sauce on the table, and withdrew to the kitchen for the provender. "I lived here, and I spent nothing, and I let 'em breed. I just looked on, and let 'em breed. Oh, there was no waste about my management. I hadn't an overseer at two pounds ten a week, to boss a lot of flash stockmen at two pounds. I jest got my own two gins and three good black boys, and I watched them cattle like a blessed father. I never saw a stranger's face from year's end to year's end. I rode all over the face of the earth, keepin' track of 'em. I kep' the wild blacks from scarin' 'em to death, and spearin' of 'em, as is their nature to, and I got speared myself in one or two little shootin' excursions I had."
@@ -3213,7 +3213,7 @@ He was interrupted by a startled exclamation from Considine. "Married!" he said.
 
 「于是我沿着河往下追到水塘边，那里有几百个黑人；但那两个美人听到我来了，藏在芦苇丛里，其他黑人嘛，我一问他们就说'不知道'。所以我就那么孤零零的了。就我和这个中国人在这里待了两个月，因为他的老婆也跑了。后来有一天我抓了马，骑上就走了，走了好多天，到了派克酒馆，碰到了这个女人。
 
-」后来我听人说，她刚从跟她同居了好几年的一个男人那里跑出来——吵了架。总之我好多年没见过白人了，而她是个大块头女人，我就跟她喝了个把星期的酒，你知道——半醉半醒地混着；后来不知从哪儿来了个什么牧师——专门给黑人传教的——碰巧过来给我们主持了婚礼。她的结婚证什么的手续都齐，可我记不太清了。我跟她住了一阵子；但我不喜欢她的做派，有一回我拿鞭子抽了她，她就朝我亮蛇头（snake-headed），抄起一把斧头；后来有一天从这地方来了个黑人，对我说：'老哥，'他说，'玛吉和露西回来了。'于是我对我老婆说：'我要回牧场了，'我说，'跟你结婚我后悔死了。'她说：'我才不去你那个破牧场呢，给蚊子咬死。'我说：'随你的便，你这泼妇，'我说，'反正我走了。'我就这么走了，从那天起再没见过她。不过我跟她结婚时用的是基奥（Keogh）这个名字。这会不会有什么影响？「
+「后来我听人说，她刚从跟她同居了好几年的一个男人那里跑出来——吵了架。总之我好多年没见过白人了，而她是个大块头女人，我就跟她喝了个把星期的酒，你知道——半醉半醒地混着；后来不知从哪儿来了个什么牧师——专门给黑人传教的——碰巧过来给我们主持了婚礼。她的结婚证什么的手续都齐，可我记不太清了。我跟她住了一阵子；但我不喜欢她的做派，有一回我拿鞭子抽了她，她就朝我亮蛇头（snake-headed），抄起一把斧头；后来有一天从这地方来了个黑人，对我说：'老哥，'他说，'玛吉和露西回来了。'于是我对我老婆说：'我要回牧场了，'我说，'跟你结婚我后悔死了。'她说：'我才不去你那个破牧场呢，给蚊子咬死。'我说：'随你的便，你这泼妇，'我说，'反正我走了。'我就这么走了，从那天起再没见过她。不过我跟她结婚时用的是基奥（Keogh）这个名字。这会不会有什么影响？」
 
 ===Original===
 This legal problem kept them occupied for some time; and, after much discussion, it was decided that a marriage under a false name could hardly be valid.
@@ -3570,13 +3570,13 @@ Her face was fat and red, full of a sort of good-humoured ferocity; she moved li
 
 > 「不认识弗林——
 
-」弗林，弗吉尼亚的弗林。「——如出一辙。
+「弗林，弗吉尼亚的弗林。」——如出一辙。
 
-」你不认得她？「他又问了一遍，手里正从箱底铲出一些发黑的、像蟑螂屎似的糖。」那可是蛋白石女王（Opal Queen）！她往南边去。你也搭马车走？「
+「你不认得她？」他又问了一遍，手里正从箱底铲出一些发黑的、像蟑螂屎似的糖。「那可是蛋白石女王（Opal Queen）！她往南边去。你也搭马车走？」
 
-」是，「查理说。」我们搭马车。跟这么一位阔太太同车，不会另外加钱吧？她那些蛋白石到底从哪儿弄来的？「
+「是，」查理说。「我们搭马车。跟这么一位阔太太同车，不会另外加钱吧？她那些蛋白石到底从哪儿弄来的？」
 
-」嗬，都是那些从蛋白石矿场回来的人送她的。原矿！你知道的，蛋白石原矿嘛，鬼知道切出来是什么样，可他们有时候就送她一块，切开来竟然是极品。她对原矿的鉴赏力也是顶好的。她要是买了一块蛋白石，我包你切出来绝对差不了。这些补给怎么办？你们要带走？「
+「嗬，都是那些从蛋白石矿场回来的人送她的。原矿！你知道的，蛋白石原矿嘛，鬼知道切出来是什么样，可他们有时候就送她一块，切开来竟然是极品。她对原矿的鉴赏力也是顶好的。她要是买了一块蛋白石，我包你切出来绝对差不了。这些补给怎么办？你们要带走？」
 
 ===Original===
 "No," said Charlie. "The black boy is here for them. He's going to take them back with him."
@@ -3994,6 +3994,7 @@ Peggy dropped her voice too.
 “Out this side of the opal-fields. It’s wild and rough now, but what it was then﻿—well ’twas more like a black’s camp nor a white man’s place at all.”
 
 ===Chinese===
+
 佩吉仍然有些挑衅地在椅子上坐定。她在北昆士兰战斗了太久，既不害怕也不尊敬任何人；但她的天生精明告诉她，照律师的建议做，只有好处没有坏处。
 
 「好了，佩吉，」他说，「你想对威廉·格兰特的遗产提出索赔吗？」
@@ -4014,7 +4015,7 @@ Peggy dropped her voice too.
 
 佩吉也压低了声音。
 
-「是的。我二十五年前在「无人之地」（Never-never country）一个叫派克酒馆（Pike's pub）的地方结了婚。」
+「是的。我二十五年前在『无人之地』（Never-never country）一个叫派克酒馆（Pike's pub）的地方结了婚。」
 
 「谁主持的婚礼，牧师还是神父？」
 
@@ -4042,7 +4043,7 @@ Peggy dropped her voice too.
 
 「你必须让米克把它带来。那派克酒馆在哪儿？」
 
-「在蛋白石矿区（opal-fields）这边。现在很荒凉，但那时候——嗯，更像是黑人的营地，根本不像白人的地方。
+「在蛋白石矿区（opal-fields）这边。现在很荒凉，但那时候——嗯，更像是黑人的营地，根本不像白人的地方。」
 
 ===Original===
 Blake thought the story had gone far enough. He did not believe a word of it. “Look here, Peggy,” he said. “You have given the place, the date, the name of the parson, and everything. Now you know that if you are telling a lie it will be easily found out. They will soon find out if there was such a missionary, and if he was up there at the time, and if Mr. Grant was up there; and if you are caught out in a lie it may go hard with you. Have you any witnesses?”
@@ -4505,7 +4506,7 @@ She tried to pacify him, but nothing would do but that she should get the myster
 
 他用疯狂的眼神看着她。
 
-「那张纸，」他说，「看在上帝的份上，那张纸。我得把它交给加万。会赢官司的。那张纸。」
+「那张纸，」他说，「看在上帝的份上，那张纸。我得把它交给加文。会赢官司的。那张纸。」
 
 她试图安抚他，但他非要拿到那张神秘的纸不可。最后，为了顺着他，她钻到铺板下面，找到一个铁皮野营烤箱，里面有一封信。她打开信封想看看是什么让他这么激动，发现里面是一张皱巴巴的纸，她默读了一遍。那是帕特里克·亨利·基奥（Patrick Henry Keogh）与玛格丽特·多诺霍（Margaret Donohoe）的结婚证书原件；如果埃伦知道的话，她手里拿着的正是消除她朋友所有麻烦的证据。然而，她对此毫无概念。她听说过很多关于康西丁的事，但对基奥这个名字一无所知，而「玛格丽特·多诺霍」这个名字在她半梦半醒的脑子里也没联想到佩吉（Peggy）。她把纸放回了烤箱；然后感到疲惫，她叫醒了卡鲁，自己躺到沙发上，由他来看护病人。
 
@@ -4579,7 +4580,7 @@ Things looked hopeless for Mary Grant, when help came from an unexpected quarter
 
 > 「先生台鉴，」
 > 「我从骑警甘农（Gannon）那里听说您要找基奥（Keogh）。他那次离开马车后，回到牧场（station）取了马，就走了，现在躲在遥远港（Port Faraway）后面的里夫斯（Reeves）水牛营地里。如有更多消息我会通知您。」
-> 「J. Redshaw，即 '闪亮杰克'。」
+> 「J. 雷德肖，即『闪亮杰克』。」
 
 ===Original===
 "What's all this?" said Pinnock, when Charlie and Carew brought him the letter. "Who is J. Redshaw, and why does he sign 'alas Flash Jack?' "
@@ -4589,7 +4590,7 @@ Things looked hopeless for Mary Grant, when help came from an unexpected quarter
 
 ===Chinese===
 
-「这都是什么意思？」查理和卡鲁把信拿给平诺克（Pinnock）看时，他问道。「这个J. Redshaw是谁，他为什么签名写'即闪亮杰克'？」
+「这都是什么意思？」查理和卡鲁把信拿给平诺克（Pinnock）看时，他问道。「这个 J. 雷德肖是谁，他为什么签名写'即闪亮杰克'？」
 「他意思是*化名*（Alias），你没看出来吗？化名'闪亮杰克'。他是我们以前牧场（station）的人，他父亲以前为我们干活——我想他是想帮我们一个忙。」
 「要是他能帮你们找到康西丁，那可真是帮了大忙了，」律师说。「你们得派休（Hugh）去。老头子认识你们俩，要是他看到你们来，就会像美国人说的那样'钻进树林'。就算你们真找到他，案子还没完，因为陪审团会站在佩吉一边。他们会同情她努力证明自己是个正经女人。让她惹上麻烦的不是结了太多次婚——而是另一件事。但我们有她所谓与威廉·格兰特结婚的日期和地点；如果这个老康西丁能证明——记住，是用文件证明，不是靠他本人的话——因为陪审团相信他的可能性微乎其微——我是说，如果他能证明她就是在那一天、那个地方嫁给了他，那她就输了。世上没人能相信一个人同一天嫁给了两个不同的人这种故事。」
 「休可以去，」查理说。「这次他得尽全力。全看能不能找到这个康西丁，对吧？嗯，休得把他找到。如果他找不到，就别在我们面前露脸了。」

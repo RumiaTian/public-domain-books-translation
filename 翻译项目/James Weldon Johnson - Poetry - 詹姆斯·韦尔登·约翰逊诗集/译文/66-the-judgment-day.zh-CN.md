@@ -222,7 +222,7 @@ In that great day when God's a-going to rain down fire?
 大地要熔化消解，
 天空要像书卷一样卷起。
 上帝一挥手，便要抹去时间，
-起动永恒的巨轮。
+启动永恒的巨轮。
 
 罪人啊，哦，罪人，
 你将站在哪里，

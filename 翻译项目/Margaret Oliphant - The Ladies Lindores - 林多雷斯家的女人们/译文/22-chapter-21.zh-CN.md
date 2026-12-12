@@ -4,11 +4,7 @@
 When the news of the approaching festivities at Dalrulzian were known in Dunearn, Miss Barbara Erskine and her household were flung into a whirlpool of excitement such as had not disturbed their calm for more years than could be reckoned. There was, of course, no question as to the immediate acceptance by the old lady of her nephew’s invitation to her to do the honours of his house. She was very much touched and pleased﻿—with that satisfaction, above all, which is so sweet to a woman﻿—of feeling that John was doing absolutely “the right thing” in placing her, his old aunt, at the head of affairs. It was a compliment to the family, to the old neighbours, as well as to herself. But it is not too much to say that from the scullery to the drawing-room her house was turned upside-down by this great event. Miss Barbara’s first thought was, as was natural, that a great many things would be wanted. She went instantly to her “napery” closet﻿—Agnes, her old maid, attending her with the key﻿—and brought out stores of shining damask, milk-white and fragrant, every tablecloth with its pile of napkins, like a hen with chickens. “I never inquired into the napery at Dalrulzian,” the old lady said; “but it would be a great temptation to a woman with a sma’ family to take the use of it; and for anything I know, he may be in want of table-linen. Ye’ll pack a boxful, Agnes, whether or no. There’s the great tablecloths with the crown pattern, they are the biggest I have. Ye’ll take them, and table-napkins. You may take ten or twelve dozen. They are always useful.”
 
 ===Chinese===
-
-达尔鲁尔齐恩即将办喜事的消息传到邓恩，芭芭拉·厄斯金小姐和她一家人，顿时被卷进一股激动的旋涡——多少年了，数都数不清，她们那份安静没这样翻腾过。
-老太太当即接受了侄子的邀请、去替他充任宅中的女主人，这当然没有二话。她深受感动，满心欢喜——尤其是带着那样一种对女人来说再甜不过的满足——觉得约翰把「该做的事」做得妥妥帖帖：把他老姑母请出来当家主事。这是对家族的礼敬，对老邻居的礼敬，也是对她本人的。
-可这么说也不为过：从洗碗间到客厅，她整座宅子都被这桩大事掀了个底朝天。芭芭拉小姐头一个念头，不出所料，是要用上许多许多东西。她当即去了放「桌布家什」的贮藏室——老女仆阿格尼丝掌着钥匙跟着——取出一匹匹亮闪闪的锦缎桌布，乳白，喷香，每一条台布都配着一摞餐巾，像母鸡领着一窝鸡雏。
-「达尔鲁尔齐恩的桌布家什，我从来没查问过，」老太太说；「不过那样一份家当，对一个人口单薄的女人是个了不得的诱惑，恨不得借来用用；再说，保不齐他正缺桌布呢。阿格尼丝，不管怎样，你给我装上一箱。那几条王冠花纹的大台布，是我顶大的。都带上，餐巾也带上。带个十打十二打不打紧。这种东西向来用得着。」
+达尔鲁尔齐恩即将办喜事的消息传到邓恩，芭芭拉·厄斯金小姐和她一家人，顿时被卷进一股激动的旋涡——多少年了，数都数不清，她们那份安静没这样翻腾过。老太太当即接受了侄子的邀请、去替他充任宅中的女主人，这当然没有二话。她深受感动，满心欢喜——尤其是带着那样一种对女人来说再甜不过的满足——觉得约翰把「该做的事」做得妥妥帖帖：把他老姑母请出来当家主事。这是对家族的礼敬，对老邻居的礼敬，也是对她本人的。可这么说也不为过：从洗碗间到客厅，她整座宅子都被这桩大事掀了个底朝天。芭芭拉小姐头一个念头，不出所料，是要用上许多许多东西。她当即去了放「桌布家什」的贮藏室——老女仆阿格尼丝掌着钥匙跟着——取出一匹匹亮闪闪的锦缎桌布，乳白，喷香，每一条台布都配着一摞餐巾，像母鸡领着一窝鸡雏。「达尔鲁尔齐恩的桌布家什，我从来没查问过，」老太太说；「不过那样一份家当，对一个人口单薄的女人是个了不得的诱惑，恨不得借来用用；再说，保不齐他正缺桌布呢。阿格尼丝，不管怎样，你给我装上一箱。那几条王冠花纹的大台布，是我顶大的。都带上，餐巾也带上。带个十打十二打不打紧。这种东西向来用得着。」
 
 ===Original===
 
@@ -21,12 +17,7 @@ But Janet demurred. “It’s not to be denied but I would like to go,” she sa
 “It would ill become either Bauby or any other person to think me interfering in my nephew’s house,” said Miss Barbara. “Ye’ll just come, Janet. I am saying nothing against Bauby; but she’ll be out of the way of managing for a pairty.”
 
 ===Chinese===
-
-「还有那套顶好的银器，太太也得带上，」珍妮特说——这一节归她管。
-倘若有人提起，她们各自顶宝贝的那几条帕斯利披巾，拿去盖地毯上褪了色的斑块倒正合用，这两位忠心的女人是肯把心尖上的物件都舍出去的。
-芭芭拉小姐那些老式的银饰果盘架和桌上摆件——所幸比廷托那对骆驼和棕榈树更老旧、也更不结实——连同她拿得出的所有叉子汤匙，一古脑儿装进一口大箱，先她一步用大车运往那场游乐的现场去了。
-随后又起了一个更要紧的问题：要置出一桌正餐、一场配得上厄斯金门楣的舞会宵夜，需要哪些帮手。芭芭拉小姐信得过珍妮特——她自家的一切家政，多少年来都是珍妮特一手经理的。
-「你们俩我都带上，」她对那两个女人说——她们把她的舒坦和体面当成了毕生的事业——「想到这上头干系多大，你们就什么都肯搭手了；再说你们俩都爱热闹，也爱满屋子年轻面孔。」
+「还有那套顶好的银器，太太也得带上，」珍妮特说——这一节归她管。倘若有人提起，她们各自顶宝贝的那几条帕斯利披巾，拿去盖地毯上褪了色的斑块倒正合用，这两位忠心的女人是肯把心尖上的物件都舍出去的。芭芭拉小姐那些老式的银饰果盘架和桌上摆件——所幸比廷托那对骆驼和棕榈树更老旧、也更不结实——连同她拿得出的所有叉子汤匙，一古脑儿装进一口大箱，先她一步用大车运往那场游乐的现场去了。随后又起了一个更要紧的问题：要置出一桌正餐、一场配得上厄斯金门楣的舞会宵夜，需要哪些帮手。芭芭拉小姐信得过珍妮特——她自家的一切家政，多少年来都是珍妮特一手经理的。「你们俩我都带上，」她对那两个女人说——她们把她的舒坦和体面当成了毕生的事业——「想到这上头干系多大，你们就什么都肯搭手了；再说你们俩都爱热闹，也爱满屋子年轻面孔。」
 
 「嗳，可不是么，」阿格尼丝说；「约翰先生这回怕是要把小姐们挨个儿相看一遍，他又是单身，人又体面。说不定咱们就能听见定的是哪一位了。」
 
@@ -71,14 +62,7 @@ Miss Barbara appeared accordingly at Dalrulzian the day before the great dinner,
 Rolls, who had been waiting outside the door, came to the rescue. He appeared behind the flushed Bauby. “She’s a confused creature,” he said, “but she knows her business. We’ve put it all down, Miss Barbara, in the new-fashioned way. I’m aware that at the Castle and other grand places it’s written in French, but good Scots is good enough for us.”
 
 ===Chinese===
-
-于是，盛大正餐的前一天，芭芭拉小姐驾着她的老马车到了达尔鲁尔齐恩：车顶行李箱里搁着她两身最好的袍子和她全部的老首饰，车厢里阿格尼丝端端正正坐在她身旁。
-这辆四轮大马车几乎同芭芭拉小姐本人一样老，留着办大事才用。拉车的是邓恩红狮客栈的两匹黑马，黑得有几分像出殡——整个排场庄严肃穆，同老太太平日代步的那辆轻便小四轮全然两样。
-车夫把这辆马车安顿进达尔鲁尔齐恩的马厩，便牵着那两匹骏马走了；四天后再回来接马车和它的主人回去。
-芭芭拉小姐走进客厅，在花毯大沙发上落座，脸上庄严而不失和悦。那箱银器和桌布比她先到；她觉得必须立刻过问这场拟议中招待的种种细节。「请你把管家太太打发来见我，」她对罗尔斯说，端着身份——她觉得在这场合的庄严之下，不宜用更轻省的名目称呼鲍比。
-鲍比好脾气地、脚底下飞快地进来了；可芭芭拉小姐脸上那股肃穆，叫她有些发窘——她看惯的那位，从没有这般排场。
-「进来吧，我的好女人，」老太太说。「这一摊子全托给你，责任不小。你这顿正餐，怕是要人搭把手。我很清楚，单论吃食，这顿正餐同舞会的宵夜，都握在极妥当的手里。只是你家主人年轻，没经过事，家里又没有位女眷，我以为效劳是我的本分。」
-鲍比站在她跟前，脸涨得通红，把围裙的贴边一层压一层地折了又折。「嗐，太太，咱们对付得来的，」她说，越说越红。可这满足不了这位威严的老太太。
+于是，盛大正餐的前一天，芭芭拉小姐驾着她的老马车到了达尔鲁尔齐恩：车顶行李箱里搁着她两身最好的袍子和她全部的老首饰，车厢里阿格尼丝端端正正坐在她身旁。这辆四轮大马车几乎同芭芭拉小姐本人一样老，留着办大事才用。拉车的是邓恩红狮客栈的两匹黑马，黑得有几分像出殡——整个排场庄严肃穆，同老太太平日代步的那辆轻便小四轮全然两样。车夫把这辆马车安顿进达尔鲁尔齐恩的马厩，便牵着那两匹骏马走了；四天后再回来接马车和它的主人回去。芭芭拉小姐走进客厅，在花毯大沙发上落座，脸上庄严而不失和悦。那箱银器和桌布比她先到；她觉得必须立刻过问这场拟议中招待的种种细节。「请你把管家太太打发来见我，」她对罗尔斯说，端着身份——她觉得在这场合的庄严之下，不宜用更轻省的名目称呼鲍比。鲍比好脾气地、脚底下飞快地进来了；可芭芭拉小姐脸上那股肃穆，叫她有些发窘——她看惯的那位，从没有这般排场。「进来吧，我的好女人，」老太太说。「这一摊子全托给你，责任不小。你这顿正餐，怕是要人搭把手。我很清楚，单论吃食，这顿正餐同舞会的宵夜，都握在极妥当的手里。只是你家主人年轻，没经过事，家里又没有位女眷，我以为效劳是我的本分。」鲍比站在她跟前，脸涨得通红，把围裙的贴边一层压一层地折了又折。「嗐，太太，咱们对付得来的，」她说，越说越红。可这满足不了这位威严的老太太。
 
 「你要缺个帮手，」她说，「我那儿有个人——」
 

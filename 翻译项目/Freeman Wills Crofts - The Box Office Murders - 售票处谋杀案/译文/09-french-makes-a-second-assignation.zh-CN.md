@@ -1,4 +1,4 @@
-## IX French Makes a Second Assignation / 九 弗伦奇再定约会
+## IX French Makes a Second Assignation / IX 弗伦奇再定约会
 
 ===Original===
 About ten o’clock the next day French knocked at the door of No. 27 Nelson Street, and sending in a card inscribed “Mr. Joseph French,” asked if he could see Miss Molly Moran.
@@ -16,7 +16,7 @@ She was a prettier girl than he had realized. Rather below middle height, she ha
 
 「是莫兰小姐吧？」他问道，脸上带着他最和悦的笑容。「我的事不多，不会耽搁您太久。请坐。」
 
-她比他原先料想的还要标致。个子略低于中等身材，体态袅娜，一双纤手和小巧的脚都生得秀气。头发和眼睛都是黑的，鼻子俏皮地微微上翘，而那一下颌微微显出执拗的小下巴，说明她并非没有主见。
+她比他原先料想的还要标致。个子略低于中等身材，体态袅娜，一双纤手和小巧的脚都生得秀气。头发和眼睛都是黑的，鼻子俏皮地微微上翘，而那只微微显出执拗的小下巴，说明她并非没有主见。
 
 ===Original===
 “First,” French went on in low tones, glancing at the door, “I must tell you that I am a detective officer from Scotland Yard,” and he handed her his official card.
@@ -324,6 +324,6 @@ Though he did not see just how he was going to manage it, he decided that the ve
 ===Chinese===
 剩下的便只有搜查那辆汽车了。要安排一个机会，可不是一件容易的事。有一阵子，他曾琢磨过把车弄到苏格兰场的办法，比如「误抓」韦兰，接着道歉，随即放人。可他想，只要还有别的路子可走，他的上司们是不会容忍这种做法的。况且，万一——哪怕万中有一——那几位姑娘没有把他的活动报给韦兰，这一来反倒会叫这人警觉起来。
 
-末了他断定，如今别无他法，只有让他再一次去充当窃贼。他必须设法在夜里钻进那间车库，那时他有的是时间，可以把车翻个底朝天。
+末了他断定，如今别无他法，只有让他再一次去充当窃贼。他必须设法在夜里钻进那间汽车房，那时他有的是时间，可以把车翻个底朝天。
 
 虽然他还没看准究竟怎么个干法，他却打定了主意：就在明天，动手一试。

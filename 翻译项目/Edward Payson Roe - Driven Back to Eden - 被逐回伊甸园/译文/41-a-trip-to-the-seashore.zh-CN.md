@@ -6,9 +6,9 @@ In the comparative leisure which the children enjoyed during August, they felt a
 Whom do you think we employed to mount guard during our absence? No other than Bagley. Mr. Jones said that it was like asking a wolf to guard the flock, for his prejudices yielded slowly; but I felt sure that this proof of trust would do the man more good than a dozen sermons.
 
 ===Chinese===
-八月里，孩子们得享一段比较清闲的日子，觉得先前几个月的辛劳得到了丰厚的报偿。我们也设法安排出了两个盛大的欢庆日子。头一个便消磨在海滨之游上；这是一桩了不得的大事，只有一点小小的缺憾略损其美。行驶飞快的轮船「玛丽·鲍威尔」号（Mary Powell）每天早晨都停靠梅兹维尔码头（Maizeville Landing）。我打听到，在纽约，从「鲍威尔」号停靠的那座码头，另有一班轮船开往康尼岛（Coney Island），返航的时刻也正赶得上，好让我们搭下午三点半的「鲍威尔」号回家。这样，我们既能沿河顺湾享一程畅快的航行，又能在海滩上盘桓几个钟头。我和妻子把这桩小小的出游合计了一番，发现只要自带午餐，花费并不大。我去见琼斯先生（Mr. Jones），说动了他和他的太太，带着小琼斯（Junior），同我们一道去。随后把计划告诉了孩子们，一片欢呼声震得老屋嗡嗡作响。既然横竖是去定了，我们备办起来就绝不含糊。四只肥嫩的童子鸡宰了烤上，又添上许许多多的火腿三明治和煮鸡蛋，多得我直说，这份储备够我们吃上一个礼拜。妻子朝鲍勃西（Bobsey）点了点头，说：“等着瞧吧！”
+八月里，孩子们得享一段比较清闲的日子，觉得先前几个月的辛劳得到了丰厚的报偿。我们也设法安排出了两个盛大的欢庆日子。头一个便消磨在海滨之游上；这是一桩了不得的大事，只有一点小小的缺憾略损其美。行驶飞快的轮船“玛丽·鲍威尔”号（Mary Powell）每天早晨都停靠梅兹维尔码头。我打听到，在纽约，从“鲍威尔”号停靠的那座码头，另有一班轮船开往康尼岛（Coney Island），返航的时刻也正赶得上，好让我们搭下午三点半的“鲍威尔”号回家。这样，我们既能沿河顺湾享一程畅快的航行，又能在海滩上盘桓几个钟头。我和妻子把这桩小小的出游合计了一番，发现只要自带午餐，花费并不大。我去见琼斯先生，说动了他和他的太太，带着小琼斯，同我们一道去。随后把计划告诉了孩子们，一片欢呼声震得老屋嗡嗡作响。既然横竖是去定了，我们备办起来就绝不含糊。四只肥嫩的童子鸡宰了烤上，又添上许许多多的火腿三明治和煮鸡蛋，多得我直说，这份储备够我们吃上一个礼拜。妻子朝鲍勃西点了点头，说：“等着瞧吧！”
 
-你们猜，我们出门期间雇了谁来看家守卫？不是别人，正是巴格利（Bagley）。琼斯先生说，这无异于请一头狼来看守羊群，因为此人的成见消解得很慢；可我确信，这份信任的明证，比十几场布道对这个人更有益处。
+你们猜，我们出门期间雇了谁来看家守卫？不是别人，正是巴格利。琼斯先生说，这无异于请一头狼来看守羊群，因为此人的成见消解得很慢；可我确信，这份信任的明证，比十几场布道对这个人更有益处。
 
 ===Original===
 Indeed, he did seem wonderfully pleased with his task, and said, “Ye’ll find I’ve ’arned my dollar when ye git back.”
@@ -18,7 +18,7 @@ The children scarcely slept in their glad anticipation, and were up with the sun
 ===Chinese===
 说真的，他看来对这趟差事喜欢得不得了，还说：“等你们回来就知道了，我这块钱没白挣。”
 
-孩子们欢欢喜喜地盼着，简直没怎么合眼，太阳一露头就全起来了。琼斯先生夫妇驾着他们的轻便马车下来，小琼斯则挤在几只午餐篮子中间，同我们的孩子们一道，坐上另一辆铺着干草的车子。到了码头，时间还很宽裕，我们把马匹车辆安置在稳妥的地方，随后便守候「鲍威尔」号进港。不大工夫，便望见它驶近上游四英里处的纽敦（Newtown），接着朝码头疾驰而来，随即一个回旋靠上泊位，从容娴雅，宛如一只天鹅。我们连爬带跨地上了船，人人望着我们直笑。我料想，挎着午餐篮子的我们这一伙，未必显得多么时髦体面，可那原是我们最不当回事的事。我敢肯定，同我们摩肩接踵的那些雅致人物，快活程度没有一个是及得上我们一半的。
+孩子们欢欢喜喜地盼着，简直没怎么合眼，太阳一露头就全起来了。琼斯先生夫妇驾着他们的轻便马车下来，小琼斯则挤在几只午餐篮子中间，同我们的孩子们一道，坐上另一辆铺着干草的车子。到了码头，时间还很宽裕，我们把马匹车辆安置在稳妥的地方，随后便守候“鲍威尔”号进港。不大工夫，便望见它驶近上游四英里处的纽敦，接着朝码头疾驰而来，随即一个回旋靠上泊位，从容娴雅，宛如一只天鹅。我们连爬带跨地上了船，人人望着我们直笑。我料想，挎着午餐篮子的我们这一伙，未必显得多么时髦体面，可那原是我们最不当回事的事。我敢肯定，同我们摩肩接踵的那些雅致人物，快活程度没有一个是及得上我们一半的。
 
 ===Original===
 We stowed away our baskets and then gave ourselves up to the enjoyment of the lovely Highland scenery, and to watching the various kinds of craft that we were constantly passing. Winnie and Bobsey had been placed under bonds for good behavior, and were given to understand that they must exercise the grace of keeping moderately still. The sail down the river and bay was a long, grateful rest to us older people, and I saw with pleasure that my wife was enjoying every moment, and that the fresh salt breeze was fanning color into her cheeks. Plump Mrs. Jones dozed and smiled, and wondered at the objects we passed, for she had never been much of a traveller; while her husband’s shrewd eyes took in everything, and he often made us laugh by his quaint remarks. Junior and Merton were as alert as hawks. They early made the acquaintance of deckhands who good-naturedly answered their numerous questions. I took the younger children on occasional exploring expeditions, but never allowed them to go beyond my reach, for I soon learned that Bobsey’s promises sat lightly on his conscience.
@@ -26,7 +26,7 @@ We stowed away our baskets and then gave ourselves up to the enjoyment of the lo
 At last we reached the great Iron Pier at Coney Island, which we all traversed with wondering eyes.
 
 ===Chinese===
-我们把篮子安顿好，便一头沉入高地秀色的享受之中，一路观赏着不断从身旁掠过的种种船只。温妮（Winnie）和鲍勃西先前已被“具结画押”，保证循规蹈矩，他们也心里有数：多少得拿出点功夫，安分些，别闹腾。对我们这些年纪大些的人来说，顺河入湾的这一程，是一场绵长而惬意的歇息；我高兴地看到，妻子每一刻都自得其乐，带着咸味的新鲜海风阵阵拂过，把红晕扇回了她的面颊。丰腴的琼斯太太（Mrs. Jones）打着盹儿，含着微笑，对沿途掠过的景物样样称奇，因为她向来算不得爱旅行的人；她丈夫那双精明的眼睛却把什么都收进眼底，言语古怪俏皮，时常逗得我们大笑。小琼斯和默顿（Merton）机灵得像两只小鹰，早早便同甲板上的水手们混熟了，那些人一团和气，把他们数不清的问题一一作答。我不时带着几个小的四处探险，却从不许他们跑到我伸手可及的范围之外，因为我很快便发现，鲍勃西许下的诺言，在他良心上是搁不住的。
+我们把篮子安顿好，便一头沉入高地秀色的享受之中，一路观赏着不断从身旁掠过的种种船只。温妮和鲍勃西先前已被“具结画押”，保证循规蹈矩，他们也心里有数：多少得拿出点功夫，安分些，别闹腾。对我们这些年纪大些的人来说，顺河入湾的这一程，是一场绵长而惬意的歇息；我高兴地看到，妻子每一刻都自得其乐，带着咸味的新鲜海风阵阵拂过，把红晕扇回了她的面颊。丰腴的琼斯太太打着盹儿，含着微笑，对沿途掠过的景物样样称奇，因为她向来算不得爱旅行的人；她丈夫那双精明的眼睛却把什么都收进眼底，言语古怪俏皮，时常逗得我们大笑。小琼斯和默顿机灵得像两只小鹰，早早便同甲板上的水手们混熟了，那些人一团和气，把他们数不清的问题一一作答。我不时带着几个小的四处探险，却从不许他们跑到我伸手可及的范围之外，因为我很快便发现，鲍勃西许下的诺言，在他良心上是搁不住的。
 
 终于，我们抵达了康尼岛那座大铁码头，一家人满眼惊奇地把它从头走了一遍。
 
@@ -60,7 +60,7 @@ Mrs. Jones could not be induced to go beyond a point where the water was a foot 
 The onslaught then made on the lunch baskets was never surpassed, even at that place of hungry excursionists. In due time we reached home, tired, sleepy, yet content with the fact that we had filled one day with enjoyment and added to our stock of health.
 
 ===Chinese===
-怎么劝也没法让琼斯太太再往前挪一步，她只站在水深一二英尺的地方，让海浪推来拥去，活像一头好性儿的鼠海豚。默顿和小琼斯转眼便毫无惧色地游开了，后者一边游，一边还惊叹海水浮力之大。我妻子、小耗子（Mousie）和温妮由着我带她们游过碎浪，不多时便游得胆壮心定。一刻钟后，我发出召回信号，大家一齐上了岸；又高又瘦的琼斯先生浑身湿衣紧贴在身上，这一回真真做成了一个活脱脱的标准稻草人。鲍勃西的干衣服取了回来，半个钟头后，人人都穿戴整齐；用琼斯先生的话说，“难得这一回，咱们个个又都心智如常了。”
+怎么劝也没法让琼斯太太再往前挪一步，她只站在水深一二英尺的地方，让海浪推来拥去，活像一头好性儿的鼠海豚。默顿和小琼斯转眼便毫无惧色地游开了，后者一边游，一边还惊叹海水浮力之大。我妻子、小耗子和温妮由着我带她们游过碎浪，不多时便游得胆壮心定。一刻钟后，我发出召回信号，大家一齐上了岸；又高又瘦的琼斯先生浑身湿衣紧贴在身上，这一回真真做成了一个活脱脱的标准稻草人。鲍勃西的干衣服取了回来，半个钟头后，人人都穿戴整齐；用琼斯先生的话说，“难得这一回，咱们个个又都心智如常了。”
 
 随后对午餐篮子发动的那场猛攻，便是在那个饿汉云集的游览胜地，也从未有人超出其右。到了时候，我们回到了家，又乏又困，心里却很满足：我们把整整一天填满了欢乐，还给健康的积蓄上又添了一笔。
 
@@ -80,7 +80,7 @@ The month of August was now well advanced. We had been steadily digging the pota
 I now began to tighten the reins on the children, and we all devoted more hours to work.
 
 ===Chinese===
-这时八月已过了大半。我们一直在地里稳扎稳打地刨土豆，趁没长熟便卖出去，直到整块薯地清出了一半。地势低的那半边薯秧，如今黄得越来越深，我决定先留着不动，等块茎彻底长熟，好留作冬天的吃食。到了本月二十号，凡腾出来的空地——也就是那半英亩——我们已经全栽上了公爵（Duchess）草莓和威尔逊（Wilson）草莓；头一批栽下的秧苗青翠茁壮，又萌发出抽匍匐茎的势头。不过匍匐茎一露头便被及时剪去，好叫秧苗长得足够壮实，来年六月好结出一季丰收的果子。
+这时八月已过了大半。我们一直在地里稳扎稳打地刨土豆，趁没长熟便卖出去，直到整块薯地清出了一半。地势低的那半边薯秧，如今黄得越来越深，我决定先留着不动，等块茎彻底长熟，好留作冬天的吃食。到了本月二十号，凡腾出来的空地——也就是那半英亩——我们已经全栽上了公爵草莓和威尔逊草莓；头一批栽下的秧苗青翠茁壮，又萌发出抽匍匐茎的势头。不过匍匐茎一露头便被及时剪去，好叫秧苗长得足够壮实，来年六月好结出一季丰收的果子。
 
 这时我开始把勒在孩子们身上的缰绳收紧了些，大伙儿每天拨给活计的时辰也多了。
 
@@ -90,7 +90,7 @@ During the month we gathered a few bushels of plums on the place. My wife preser
 During the last week of August the potatoes were fully ripe, and Merton, Winnie, Bobsey, and I worked manfully, sorting the large from the small, as they were gathered. The crop turned out very well, especially on the lower side of the field, where the ground had been rather richer and moister than in the upper portion.
 
 ===Chinese===
-这个月里，我们在庄上收了几蒲式耳李子。妻子把一部分做成了蜜饯，其余的卖给膳宿公寓和村中的店铺，因为博加特先生（Mr. Bogart）曾来信说，倘能使小批量的出产在家门口找到买主，那比运进城去卖对我更为合算。我一直留心城里的行情，发觉他给我的指点既高明，又无私心。于是，早梨和桃子那一小茬收成，我们也照李子的办法脱了手。一天又一天，我越发相信，买下一座原本就挂满果实的地方是何等明智；因为纵然当初价钱贵些，我们却即刻便有了一笔进项，而且看光景，付清各项开销之后还能有盈余。
+这个月里，我们在庄上收了几蒲式耳李子。妻子把一部分做成了蜜饯，其余的卖给膳宿公寓和村中的店铺，因为博加特先生曾来信说，倘能使小批量的出产在家门口找到买主，那比运进城去卖对我更为合算。我一直留心城里的行情，发觉他给我的指点既高明，又无私心。于是，早梨和桃子那一小茬收成，我们也照李子的办法脱了手。一天又一天，我越发相信，买下一座原本就挂满果实的地方是何等明智；因为纵然当初价钱贵些，我们却即刻便有了一笔进项，而且看光景，付清各项开销之后还能有盈余。
 
 八月最后一个星期，土豆已完全熟透，默顿、温妮、鲍勃西和我干得虎虎有生气，一边收，一边把大的小的分开拣。这季收成着实不坏，尤其地势低的那半边地，土质比上头那半边更肥，也更润。
 

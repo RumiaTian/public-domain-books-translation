@@ -192,8 +192,6 @@ At the moment of Froyant’s change of manner a great idea was formed in his min
 
 “好了，”帕尔和颜悦色地说，“我既已给过你道义上的声援，兴许你也肯把这番效劳回敬我一次。在警察总部，我可远不及你那样吃得开。走，一同去见见总监，把事情原原本本讲给他听。”
 
----
-
 ===Original===
 Derrick Yale’s office was silent and deserted. Ten minutes had passed since the drone of the elevator announced the departure of the three men. The silence was broken by a click, and slowly the doors in the big cupboard in the corner of Derrick Yale’s office were pushed open and Thalia Drummond came out. She closed the doors behind her and stood for a while contemplating the room, deep in thought. From her pocket she took a key, opened the door and, passing into the corridor, locked the door behind her.
 

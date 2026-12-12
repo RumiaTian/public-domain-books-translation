@@ -1,4 +1,4 @@
-## I The Eye of Death; or, the Murder Charge / 一　死亡之眼；或曰谋杀罪
+## I The Eye of Death; or, the Murder Charge / 第一章　死亡之眼；或曰谋杀罪
 
 ===Original===
 The dining-room of the Dukes had been set out for the Court of Beacon with a certain impromptu pomposity that seemed somehow to increase its cosiness. The big room was, as it were, cut up into small rooms, with walls only waist high﻿—the sort of separation that children make when they are playing at shops. This had been done by Moses Gould and Michael Moon (the two most active members of this remarkable inquiry) with the ordinary furniture of the place. At one end of the long mahogany table was set the one enormous garden chair, which was surmounted by the old torn tent or umbrella which Smith himself had suggested as a coronation canopy. Inside this erection could be perceived the dumpy form of Mrs. Duke, with cushions and a form of countenance that already threatened slumber. At the other end sat the accused Smith, in a kind of dock; for he was carefully fenced in with a quadrilateral of light bedroom chairs, any of which he could have tossed out the window with his big toe. He had been provided with pens and paper, out of the latter of which he made paper boats, paper darts, and paper dolls contentedly throughout the whole proceedings. He never spoke or even looked up, but seemed as unconscious as a child on the floor of an empty nursery.
@@ -116,7 +116,7 @@ Michael Moon rose for the defence with an air of depression which gave little ho
 “Hi! here, stop the bus a bit,” cried Mr. Moses Gould, rising in a sort of perspiration. “We want to give the defence a fair run﻿—like gents, you know; but any gent would draw the line at shimmering poplars.”
 
 ===Chinese===
-「喂！行了行了，bus 停一停，」摩西·古尔德先生叫道，有点冒汗地站了起来。「我们是要让辩方放开跑一场的——像绅士那样，您呐；可再绅士的绅士，到了闪闪发亮的白杨这儿也得划条线。」
+「喂！行了行了，停一停这辆车吧，」摩西·古尔德先生叫道，有点冒汗地站了起来。「我们是要让辩方放开跑一场的——像绅士那样，您呐；可再绅士的绅士，到了闪闪发亮的白杨这儿也得划条线。」
 
 ===Original===
 “Well, hang it all,” said Moon, in an injured manner, “if Dr. Pym may have an old friend with ferrets, why mayn’t I have an old aunt with poplars?”
@@ -140,7 +140,7 @@ Michael Moon rose for the defence with an air of depression which gave little ho
 “Hi, stop the bus! stop the bus!” cried Moses, jumping up and down and gesticulating in great excitement. “My principal’s got something to say! My principal wants to do a bit of talkin’.”
 
 ===Chinese===
-「喂，bus 停一停！停一停！」摩西叫道，激动得上蹿下跳直打手势。「我们主顾有话要说！我们主顾想讲两句。」
+「喂，停车！停车！」摩西叫道，激动得上蹿下跳直打手势。「我们主顾有话要说！我们主顾想讲两句。」
 
 ===Original===
 Dr. Pym was indeed on his feet, looking pallid and rather vicious. “I have strictly *con*-fined myself,” he said nasally, “to books to which immediate reference can be made. I have Sonnenschein’s *Destructive Type* here on the table, if the defence wish to see it. Where is this wonderful work on Destructability Mr. Moon is talking about? Does it exist? Can he produce it?”
@@ -537,7 +537,7 @@ Inglewood ignored a somewhat wild expression on the faces of some present, and c
 > “Emerson Eames was an eccentric in many ways, but his throne in philosophy and metaphysics was of international eminence; the university could hardly have afforded to lose him, and, moreover, a don has only to continue any of his bad habits long enough to make them a part of the British Constitution. The bad habits of Emerson Eames were to sit up all night and to be a student of Schopenhauer. Personally, he was a lean, lounging sort of man, with a blond pointed beard, not so very much older than his pupil Smith in the matter of mere years, but older by centuries in the two essential respects of having a European reputation and a bald head.
 
 ===Chinese===
-> 「史密斯如释重负地从脚下发亮的水潭抬起眼，望向发亮的天空和学院黑沉沉的庞然巨躯。除星光外，唯一的灯光从楼上一层孔雀绿的窗帘里透出来，标示着埃默森·伊姆斯医生的窗口——他总是工作到天明，深夜任何时辰都接待朋友和得意门生。的确，郁郁寡欢的史密斯此刻正是要往他的房间去。这天上午的前一半，史密斯在听伊姆斯医生的讲课，后一半在一家击剑馆里练手枪和剑术。下午前一半他发疯似的划船，后一半胡思乱想（想得越发疯狂）。他去吃了一顿闹哄哄的晚饭，又去了一家辩论俱乐部，在那儿闹得实在叫人忍无可忍，而郁郁寡欢的史密斯照旧郁郁寡欢。然后，在回寄宿公寓的路上，他想起了他那位亦师亦友的怪人——布雷克斯皮尔的院长，便横下心来，转去敲那位先生的私宅。
+> 「史密斯如释重负地从脚下发亮的水潭抬起眼，望向发亮的天空和学院黑沉沉的庞然巨躯。除星光外，唯一的灯光从楼上一层孔雀绿的窗帘里透出来，标示着埃默森·伊姆斯博士的窗口——他总是工作到天明，深夜任何时辰都接待朋友和得意门生。的确，郁郁寡欢的史密斯此刻正是要往他的房间去。这天上午的前一半，史密斯在听伊姆斯博士的讲课，后一半在一家击剑馆里练手枪和剑术。下午前一半他发疯似的划船，后一半胡思乱想（想得越发疯狂）。他去吃了一顿闹哄哄的晚饭，又去了一家辩论俱乐部，在那儿闹得实在叫人忍无可忍，而郁郁寡欢的史密斯照旧郁郁寡欢。然后，在回寄宿公寓的路上，他想起了他那位亦师亦友的怪人——布雷克斯皮尔的院长，便横下心来，转去敲那位先生的私宅。
 > 「埃默森·伊姆斯在许多方面是个怪人，但他在哲学与形而上学上的宝座具有国际声望；大学几乎损失不起他，何况一个学人只要把他的任何坏习惯坚持得够久，就能使之成为英国宪法的一部分。埃默森·伊姆斯的坏习惯是通宵熬夜和研读叔本华。论外表，他是个瘦长懒散的人，蓄一撮尖尖的金胡子；单论年纪，他比他的学生史密斯大不了多少，但在两个要害上他老了几百岁：他有全欧洲的名声，还有一个秃头。
 
 ===Original===
@@ -569,7 +569,7 @@ Inglewood ignored a somewhat wild expression on the faces of some present, and c
 > “Dr. Eames had turned his tired but still talkative head over his shoulder, and had found himself looking into a small round black hole, rimmed by a six-sided circlet of steel, with a sort of spike standing up on the top. It fixed him like an iron eye. Through those eternal instants during which the reason is stunned he did not even know what it was. Then he saw behind it the chambered barrel and cocked hammer of a revolver, and behind that the flushed and rather heavy face of Smith, apparently quite unchanged, or even more mild than before.
 
 ===Chinese===
-> 「伊姆斯医生把那颗疲惫却仍然健谈的头转过肩来，发现自己正望着一个小小的、圆圆的黑洞，洞口镶着一圈六棱的钢环，顶上还立着一根小尖刺。它像一只铁眼睛似的钉住了他。在理性被击懵的那几个永恒的瞬间里，他甚至不知道那是什么。然后他看清了它后面左轮枪的弹巢和翘起的击锤，再后面是史密斯那张涨红的、颇为沉甸甸的脸，那张脸看上去毫无变化，甚至比刚才还温和。
+> 「伊姆斯博士把那颗疲惫却仍然健谈的头转过肩来，发现自己正望着一个小小的、圆圆的黑洞，洞口镶着一圈六棱的钢环，顶上还立着一根小尖刺。它像一只铁眼睛似的钉住了他。在理性被击懵的那几个永恒的瞬间里，他甚至不知道那是什么。然后他看清了它后面左轮枪的弹巢和翘起的击锤，再后面是史密斯那张涨红的、颇为沉甸甸的脸，那张脸看上去毫无变化，甚至比刚才还温和。
 
 ===Original===
 > “ ‘I’ll help you out of your hole, old man,’ said Smith, with rough tenderness. ‘I’ll put the puppy out of his pain.’
@@ -588,7 +588,7 @@ Inglewood ignored a somewhat wild expression on the faces of some present, and c
 > “Both men were perhaps surprised to see that the gray and white of early daybreak had already come. One of them, however, had emotions calculated to swallow up surprise. Brakespeare College was one of the few that retained real traces of Gothic ornament, and just beneath Dr. Eames’s balcony there ran out what had perhaps been a flying buttress, still shapelessly shaped into gray beasts and devils, but blinded with mosses and washed out with rains. With an ungainly and most courageous leap, Eames sprang out on this antique bridge, as the only possible mode of escape from the maniac. He sat astride of it, still in his academic gown, dangling his long thin legs, and considering further chances of flight. The whitening daylight opened under as well as over him that impression of vertical infinity already remarked about the little lakes round Brakespeare. Looking down and seeing the spires and chimneys pendent in the pools, they felt alone in space. They felt as if they were looking over the edge from the North Pole and seeing the South Pole below.
 
 ===Chinese===
-> 「两人也许都吃了一惊：灰白的一线黎明已经来了。不过其中一位，心里那点情绪足以把吃惊一口吞掉。布雷克斯皮尔学院是少数还留着真正的哥特装饰痕迹的学院之一，就在伊姆斯医生的阳台底下，伸出一道从前大约是飞扶壁的东西，上面还隐隐凿着些灰蒙蒙的怪兽和魔鬼，只是叫苔藓糊了眼、叫雨水冲淡了形。伊姆斯一个笨拙却勇气十足的纵身，跳上了这座古桥——那是逃离疯子的唯一可能的路。他骑坐在上面，身上还罩着学袍，两条细长腿悬空晃着，掂量着下一步逃命的机会。发白的晨光在他上方也在他下方展开，正是先前说过的布雷克斯皮尔周围那些小湖给人的那种竖直的无限感。低头看见尖塔和烟囱悬垂在池水里，两人都觉得孤悬太空。他们觉得自己像是趴在北极的边上往下看，一眼望见了底下的南极。
+> 「两人也许都吃了一惊：灰白的一线黎明已经来了。不过其中一位，心里那点情绪足以把吃惊一口吞掉。布雷克斯皮尔学院是少数还留着真正的哥特装饰痕迹的学院之一，就在伊姆斯博士的阳台底下，伸出一道从前大约是飞扶壁的东西，上面还隐隐凿着些灰蒙蒙的怪兽和魔鬼，只是叫苔藓糊了眼、叫雨水冲淡了形。伊姆斯一个笨拙却勇气十足的纵身，跳上了这座古桥——那是逃离疯子的唯一可能的路。他骑坐在上面，身上还罩着学袍，两条细长腿悬空晃着，掂量着下一步逃命的机会。发白的晨光在他上方也在他下方展开，正是先前说过的布雷克斯皮尔周围那些小湖给人的那种竖直的无限感。低头看见尖塔和烟囱悬垂在池水里，两人都觉得孤悬太空。他们觉得自己像是趴在北极的边上往下看，一眼望见了底下的南极。
 
 ===Original===
 > “ ‘Hang the world, we said,’ observed Smith, ‘and the world is hanged. “He has hanged the world upon nothing,” says the Bible. Do you like being hanged upon nothing? I’m going to be hanged upon something myself. I’m going to swing for you﻿ ﻿… Dear, tender old phrase,’ he murmured; ‘never true till this moment. I am going to swing for you. For you, dear friend. For your sake. At your express desire.’
@@ -646,7 +646,7 @@ Inglewood ignored a somewhat wild expression on the faces of some present, and c
 > “It was at this moment that Smith, looking down, perceived apoplectic terror upon the face of the Sub-Warden, and heard the refined shriek with which he summoned the porter and the ladder.
 
 ===Chinese===
-> 「埃默森·伊姆斯医生简短从命之后，他的迫害者又突然命令他把双手举到半空。伊姆斯先生模模糊糊地把这道程序跟土匪和绿林好汉的惯技联系在一起，便把双手举了起来，举得僵僵的，倒也不算太吃惊。一只鸟落在他那石头座位上，待他如同待一座滑稽雕像，不多看一眼。
+> 「埃默森·伊姆斯博士简短从命之后，他的迫害者又突然命令他把双手举到半空。伊姆斯先生模模糊糊地把这道程序跟土匪和绿林好汉的惯技联系在一起，便把双手举了起来，举得僵僵的，倒也不算太吃惊。一只鸟落在他那石头座位上，待他如同待一座滑稽雕像，不多看一眼。
 > 「『你如今是在进行公开礼拜，』史密斯严正地说，『等我收拾完你，你要为池塘上那几只鸭子感谢上帝。』
 > 「那位著名的悲观主义者含含糊糊地表示，他万分乐意为池塘上的鸭子感谢上帝。
 > 「『别忘了还有公鸭，』史密斯声色俱厉地说。（伊姆斯有气无力地认下了公鸭。）『拜托，什么都别忘。你要为教堂、礼拜堂、别墅、庸众、水洼、锅碗瓢盆、棍棒破布骨头还有花点窗帘感谢上苍。』
@@ -667,7 +667,7 @@ Inglewood ignored a somewhat wild expression on the faces of some present, and c
 > “ ‘Well, you were that to me; you spoke with authority, and not as the scribes. Nobody could comfort me if *you* said there was no comfort. If you really thought there was nothing anywhere, it was because you had been there to see. Don’t you see that I *had* to prove you didn’t really mean it?﻿—or else drown myself in the canal.’
 
 ===Chinese===
-> 「伊姆斯医生花了一小会儿工夫才从梯子上脱身，又花了一小会儿才从副院长那儿脱身。但他刚能不动声色地走开，就回到他那位同伴——方才那场奇景的另一位主角——身边去了。他吃惊地发现，高大魁伟的史密斯抖得厉害，正抱着乱蓬蓬的头坐在那儿。有人同他说话，他抬起一张惨白的脸。
+> 「伊姆斯博士花了一小会儿工夫才从梯子上脱身，又花了一小会儿才从副院长那儿脱身。但他刚能不动声色地走开，就回到他那位同伴——方才那场奇景的另一位主角——身边去了。他吃惊地发现，高大魁伟的史密斯抖得厉害，正抱着乱蓬蓬的头坐在那儿。有人同他说话，他抬起一张惨白的脸。
 > 「『咦，这是怎么了？』伊姆斯问，他自己的神经这时已经像清晨的鸟儿一样，啁啾够了，静下来了。
 > 「『我必须请你包涵，』史密斯说，话音断断续续。『我必须请你明白，我刚才死里逃生了一回。』
 > 「『*你*死里逃生了一回？』教授重复道，火气大得情有可原。『嘿，好大的脸皮——』
@@ -682,7 +682,7 @@ Inglewood ignored a somewhat wild expression on the faces of some present, and c
 
 ===Chinese===
 > 「『这个，』伊姆斯迟疑着说，『我想你恐怕把两样东西搞混了——』
-> 「『哦，可别说这个！』史密斯喊道，心智的剧痛给了他一种突然的透视力；『别说我把存在的喜悦跟生存意志搞混了！那是德语，德语就是高地德语，高地德语就是天书。你悬在那道桥上晃的时候，我在你眼睛里看见发亮的东西，是活着的喜悦，不是什么「生存意志」。你坐在那个该死的石像怪上的时候，你知道的是：这世界归根结底、千说万说，是个奇妙又美丽的地方；这我知道，因为同一分钟我也知道了。我看见灰云变红，看见房子缝里那座镀金小钟。你舍不得的是*那些*东西，不是「生命」——管它生命是什么呢。伊姆斯，我们一起到过死亡的边上；你承不承认我是对的？』
+> 「『哦，可别说这个！』史密斯喊道，心智的剧痛给了他一种突然的透视力；『别说我把存在的喜悦跟生存意志搞混了！那是德语，德语就是高地德语，高地德语就是天书（Double Dutch）。你悬在那道桥上晃的时候，我在你眼睛里看见发亮的东西，是活着的喜悦，不是什么「生存意志」。你坐在那个该死的石像怪上的时候，你知道的是：这世界归根结底、千说万说，是个奇妙又美丽的地方；这我知道，因为同一分钟我也知道了。我看见灰云变红，看见房子缝里那座镀金小钟。你舍不得的是*那些*东西，不是「生命」——管它生命是什么呢。伊姆斯，我们一起到过死亡的边上；你承不承认我是对的？』
 > 「『承认，』伊姆斯非常缓慢地说，『我想你是对的。给你个一等！』
 > 「『好极了！』史密斯喊道，一跃而起，还了魂。『我以优等成绩通过了，现在让我去看看怎么被勒令退学吧。』
 
@@ -702,7 +702,7 @@ Inglewood ignored a somewhat wild expression on the faces of some present, and c
 > 「魁伟的史密斯先生站起身，坚定地走到窗前，说话的语气同样坚定。『我必须被退学，』他说，『而且不能把真相告诉人们。』
 > 「『那是为什么？』另一位问。
 > 「『因为我打算照你的忠告办，』魁伟的年轻人答道，『我打算把剩下的子弹，留给那些堕入你我昨夜那种可耻境地的人——可惜我们连喝醉了这个借口都摊不上。我打算把那些子弹留给悲观主义者——专给苍白之人的药丸。我要用这个法子走遍世界，像一个奇妙的意外——像蓟花冠毛一样悠悠地飘，像日出一样悄无声息地来；像霹雳一样无从预期，像将息的微风一样无从召回。我不想让人们把我当成一个人所共知的老把戏提前等着看。我要我的两件礼物都来得纯粹而暴烈：死亡，和死后的生。我要把手枪抵在现代人的脑门上。但我不会用它杀他——只用它把他救活。我开始领会在宴席上做骷髅的一层新意思了。』
-> 「『你可不大像一具骷髅，』伊姆斯医生微笑道。
+> 「『你可不大像一具骷髅，』伊姆斯博士微笑道。
 > 「『那是因为赴宴赴得太勤了，』魁伟的年轻人答道。『哪具骷髅老是外出赴宴，还保得住身材。不过这不完全是我的意思：我是说，我多少瞥见了死亡这一切的意旨——骷髅与交叉骨，那「勿忘死」（*memento mori*）。它不仅是用来提醒我们还有来生，也是用来提醒我们还有今生。以我们这点孱弱的精神，若不是死亡让我们保持年轻，我们在永恒里也会老掉。天意只好替我们把不朽切成一段一段，就像保姆把面包黄油切成小条。』
 > 「接着他突然用一种不自然的、分外真切的声音添了一句：『不过我现在知道一件事了，伊姆斯。看见云变红的那一刻，我就知道了。』
 > 「『什么意思？』伊姆斯问，『你知道了什么？』
@@ -722,9 +722,9 @@ Inglewood ignored a somewhat wild expression on the faces of some present, and c
  **Innocent Smith”**
 
 ===Chinese===
-> 「他攥住伊姆斯医生的手，摸索着、脚下微晃地朝门口走去。还没等身影消失在门后，他又补了一句：『不过，一个人有一刹那以为自己懂了死亡，那可是非常危险的。』
-> 「这位刚遭袭击的客人走后，伊姆斯医生又静坐冥想了几个钟头。然后他起身，拿了帽子和雨伞，出去散步，步子轻快，只是绕着圈。不过有好几回，他都停在那幢挂着花点窗帘的别墅外头，头微微歪着，专注地端详那些窗帘。有人当他是疯子，有人当他是想买房的主顾。他自己到现在也拿不准，这两种人差别是不是真有那么大。
-> 「以上这篇记述，据落款诸君之见，采用了一项文学艺术中前所未有的原则。两位当事人，各自都照他在对方眼中的样子来描写。但落款诸君以绝对担保其精确无误；倘若有人对他们的这个版本有所质疑，那么落款诸君倒真他妈想知道，他们不知道，还有谁知道。
+> 「他攥住伊姆斯博士的手，摸索着、脚下微晃地朝门口走去。还没等身影消失在门后，他又补了一句：『不过，一个人有一刹那以为自己懂了死亡，那可是非常危险的。』
+> 「他方才的袭击者走后，伊姆斯博士又静坐冥想了几个钟头。然后他起身，拿了帽子和雨伞，出去散步，步子轻快，只是绕着圈。不过有好几回，他都停在那幢挂着花点窗帘的别墅外头，头微微歪着，专注地端详那些窗帘。有人当他是疯子，有人当他是想买房的主顾。他自己到现在也拿不准，这两种人差别是不是真有那么大。
+> 「以上这篇记述，据落款诸君之见，采用了一项文学艺术中前所未有的原则。两位当事人，各自都照他在对方眼中的样子来描写。但落款诸君绝对担保其精确无误；倘若有人对他们的这个版本有所质疑，那么落款诸君倒真他妈想知道，他们不知道，还有谁知道。
 > 「落款诸君现在要去「斑点狗」（The Spotted Dog）酒馆喝啤酒了。就此别过。
 > （签名）**威尔弗雷德·埃默森·伊姆斯**，
 

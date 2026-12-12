@@ -1,4 +1,4 @@
-## X The Broken Circuit Reunited / 断线重连
+## X The Broken Circuit Reunited / 第十章 断线重连
 
 ===Original===
 Mr. Stanwood sat down at the table where Nattie was looking over Cyn’s album, and seemed to have become very thoughtful; Cyn meanwhile busied herself in dressing an ugly gash the ever-unfortunate Quimby had managed to inflict on his hand.
@@ -66,7 +66,8 @@ The album Nattie held fell from her hands as she stared petrified at her vis-à-
 “X n,” responded the pencil.
 
 ===Chinese===
-「你在这座城的总局里，听见过我和「C」说话！」她用剪刀写道，在剪刀允许的范围内敲得飞快。
+
+「你在这座城的总局里，听见过我和『C』说话！」她用剪刀写道，在剪刀允许的范围内敲得飞快。
 
 「你猜的前一半，不对，」铅笔回道，「后一半，对。」
 
@@ -84,13 +85,14 @@ Nattie’s breath came fast, and her hand trembled so she could not hold the sci
 “It was all a mistake. I am﻿—C!”
 
 ===Chinese===
-「什么！和「C」一个局？」剪刀问；倘若世上真有过一把激动的剪刀，那便非这一把莫属了。
 
-「唔——是。」铅笔以一种恼人的迟缓答道。「你还不『C』出问题的关键吗（C 与英文 see「看见」同音）？你就『C』不出——你那天自以为『C』见的那个『C』，其实你并没有『C』见吗？」
+「什么！和『C』一个局？」剪刀问；倘若世上真有过一把激动的剪刀，那便非这一把莫属了。
+
+「唔——是。」铅笔以一种恼人的迟缓答道。「你还不『C』出问题的关键吗（C 与英文 see『看见』同音）？你就『C』不出——你那天自以为『C』见的那个『C』，其实你并没有『C』见吗？」
 
 纳蒂呼吸急促起来，手抖得连剪刀都握不住。哐当一声，剪刀掉在桌上，敲出一记响亮而悠长的划。可那支不动声色的铅笔若无其事地继续道——
 
-「那全是个误会。我——就是「C」！」
+「那全是个误会。我——就是『C』！」
 
 ===Original===
 Disdaining scissors and pencil, Nattie started up, exclaiming vehemently,
@@ -140,9 +142,10 @@ Hardly knowing what she did, utterly confused and bewildered, Nattie placed her 
 “What!!” absolutely yelled Quimby.
 
 ===Chinese===
+
 「我——我不明白！」纳蒂轻声咕哝，半是惊惶、半是恳求地望着斯坦伍德先生；他报以微笑，把仍握着的那只手攥得更紧了些，说道——
 
-「用不了几分钟，我就会解释清楚，我怎么会是真正的「C」！」
+「用不了几分钟，我就会解释清楚，我怎么会是真正的『C』！」
 
 「什么！」辛尖叫。
 
@@ -160,9 +163,10 @@ Hardly knowing what she did, utterly confused and bewildered, Nattie placed her 
 “Clem!” cried Cyn and Nattie, in the same breath.
 
 ===Chinese===
+
 「这中间出了个差错！」斯坦伍德先生说，目光转向辛。
 
-「差错！」她激动地重复道，「你*到底*是什么意思？*你*是「C」，我们的「C」，线路上的那个「C」？胡说！你在开玩笑！」
+「差错！」她激动地重复道，「你*到底*是什么意思？*你*是『C』，我们的『C』，线路上的那个『C』？胡说！你在开玩笑！」
 
 「对，他在开玩笑！」昆比一再坚持，说话时牙齿却直打颤。「他可是个爱开玩笑的厉害角色，这个克莱姆！」
 
@@ -210,9 +214,10 @@ Mr. Stanwood complied, by saying,
 “I do not suppose he imagined but we would eventually discover the fraud, however; and so we should, had not you,” looking rather reproachfully at Nattie, “in your haste to drop so undesirable an acquaintance, avoided the least hint of the true cause. How the dickens was I to know what was the matter? I puzzled my brains enough over it, I assure you.”
 
 ===Chinese===
-「是啊！」纳蒂急切地说，「他还特别叮嘱我，别在电线上提起他的呼号。」
 
-「不过我想，他也未必想不到这骗局终有拆穿的一天；而它本来也一定会被拆穿的，若不是你——」他略带责备地望着纳蒂——「急急忙忙要甩掉那么一位不受欢迎的相识，连真正缘由的一丝口风都没有露。你叫我怎么鬼才知道出了什么事？我为你这桩事绞尽了多少脑汁，我向你担保。」
+「是啊！」纳蒂急切地说，「他还特别叮嘱我，别在电线上提起他来访的事。」
+
+「不过我想，他也未必想不到这骗局终有拆穿的一天；而它本来也一定会被拆穿的，若不是你——」他略带责备地望着纳蒂——「急急忙忙要甩掉那么一位不受欢迎的相识，连真正缘由的一丝口风都没有露。我鬼才知道出了什么事？我为你这桩事绞尽了多少脑汁，我向你担保。」
 
 ===Original===
 “And that redheaded impostor has been chuckling in his sleeve ever since, I suppose,” said Cyn, indignantly; then seizing. Mr. Stanwood by the arms, she cried, in a transport of delight, “and it really is true? you are our C?”
@@ -226,7 +231,8 @@ But Mr. Stanwood looked at her with a gratified expression in his brown eyes.
 “And you will not snub me any more, will you?” he said, pleadingly; “because I never use bear’s grease or musk, and my hair isn’t red a bit!”
 
 ===Chinese===
-「我猜，那个红头发的骗子打那以后，一直在袖子里偷着乐吧。」辛愤愤地说；随即她一把抓住斯坦伍德先生的双臂，狂喜地喊道：「这么说真是真的了？你真是我们的「C」？」
+
+「我猜，那个红头发的骗子打那以后，一直在袖子里偷着乐吧。」辛愤愤地说；随即她一把抓住斯坦伍德先生的双臂，狂喜地喊道：「这么说真是真的了？你真是我们的『C』？」
 
 「怎么！还没人信我吗？」他笑着反问，「还要我做什么，你们才肯相信我的身份？咱们那位红头发的朋友，你们可是痛痛快快就认下了！」
 
@@ -246,7 +252,8 @@ But Mr. Stanwood looked at her with a gratified expression in his brown eyes.
 “Could I forget?” he replied, gallantly.
 
 ===Chinese===
-「我会想法子将功补过的。」纳蒂羞答答地答道，又补了一句：「我本该想到其中另有差错。那个人和——和「C」，我怎么也没法把他们捏到一块儿！」
+
+「我会想法子将功补过的。」纳蒂羞答答地答道，又补了一句：「我本该想到其中另有差错。那个人和——和『C』，我怎么也没法把他们捏到一块儿！」
 
 「那我是不是可以自夸一句，我比他强些？」斯坦伍德先生打趣地问；纳蒂为此咕哝了一句什么「讨恭维」，辛快活地答道——
 
@@ -260,7 +267,8 @@ But Mr. Stanwood looked at her with a gratified expression in his brown eyes.
 At this point Quimby, who, during the preceding explanation had listened with a face illustrating every variety of consternation and dismay, attracted attention to himself by an audible groan, observing which, he muttered something about his “wound”﻿—the word had a double meaning for him then, poor fellow!﻿—and rising, came forward, took his friend by the shoulder, and asked, solemnly,
 
 ===Chinese===
-「这不是做梦吧！你真是「C」，货真价实的「C」。」辛答道，掐了掐自己，随即一把拉过纳蒂，欣喜若狂地绕着房间跳起华尔兹来，口中不住地喊：「哦！我太高兴了！我太高兴了！」纳蒂呢，被这一连串的突如其来弄得半是恍惚——不过那恍惚里，没有半点儿不快。
+
+「这不是做梦吧！你真是『C』，货真价实的『C』。」辛答道，掐了掐自己，随即一把拉过纳蒂，欣喜若狂地绕着房间跳起华尔兹来，口中不住地喊：「哦！我太高兴了！我太高兴了！」纳蒂呢，被这一连串的突如其来弄得半是恍惚——不过那恍惚里，没有半点儿不快。
 
 说到这里，昆比——在前面的解释过程中，他脸上已依次展现过各式各样的惊惶与沮丧——发出一声听得见的呻吟，把众人的注意力引到了自己身上；他见状咕哝了句什么「伤」——这个词此刻在他心里是一语双关，可怜的人！——随即站起身，走上前来，抓住他朋友的肩膀，郑重地问：
 
@@ -274,11 +282,12 @@ At this point Quimby, who, during the preceding explanation had listened with a 
 “But now that all is explained, I am really not sorry for the mistake,” Clem said, utterly unconscious of his friend’s state of mind. “For, had it not been for that I should never have learned, as I have today, from you two ladies, what a very interesting and agreeable fellow I am!” and he bowed profoundly, with a twinkle of merriment in his eyes.
 
 ===Chinese===
-「我说，克莱姆——我——恕我冒昧——可这是——这一切都是真的，而且——而且不是你的又一个玩笑，你知道的？凭良心说，你真是那个——那个「C」？」
+
+「我说，克莱姆——我——恕我冒昧——可这是——这一切都是真的，而且——而且不是你的又一个玩笑，你知道的？凭良心说，你真是那个——那个『C』？」
 
 「瞧这位多疑的多马！」克莱姆欢快地喊道。「可是我以名誉担保，老伙计，我千真万确就是『那位 C』；而且我琢磨，你就是我承蒙引见阿彻小姐那天，跟着她一道来访的『另一位无关紧要的访客』吧。当时我哪想得到啊！」
 
-「我*又*何尝想得到！」昆比哀叹道，垂头丧气地把手从克莱姆肩上放了下来。「不过我——我习惯了，你知道的！」说着，他跌坐进一把椅子。*他*竟然促成了这样一个结局——*他*竟然把那个可怕的「C」从麝香和熊脂油的坟墓里挖了出来，这实在叫人承受不起。
+「*我*又何尝想得到！」昆比哀叹道，垂头丧气地把手从克莱姆肩上放了下来。「不过我——我习惯了，你知道的！」说着，他跌坐进一把椅子。*他*竟然促成了这样一个结局——*他*竟然把那个可怕的「C」从麝香和熊脂油的坟墓里挖了出来，这实在叫人承受不起。
 
 「不过如今一切都解释清楚了，这差错我倒真不觉得可惜。」克莱姆说，全然没有察觉他朋友的心绪。「因为要不是这一出差错，我永远不会像今天这样，从你们两位女士口中得知，我原来是这么一位有趣又讨人喜欢的家伙！」他深深鞠了一躬，眼里闪着狡黠的笑意。
 
@@ -292,11 +301,12 @@ At this point Quimby, who, during the preceding explanation had listened with a 
 “Then suppose we drop the Mr. Stanwood, and take up Clem, who already was somewhat advanced!” he said, adroitly.
 
 ===Chinese===
+
 「是在电线上。」纳蒂一针见血地补了一句。
 
 「当然，是在电线上！」他又鞠了一躬，说道。「不过就算撤了电线，我也必当努力挣回这份名声！」
 
-「要让斯坦伍德先生顶上「C」在我们心中的位置，你可得多卖力气！」辛狡黠地说。
+「要让斯坦伍德先生顶上『C』在我们心中的位置，你可得多卖力气！」辛狡黠地说。
 
 「那咱们就把『斯坦伍德先生』搁下，换上『克莱姆』吧——他可早已遥遥领先了！」他机敏地答道。
 
@@ -308,7 +318,8 @@ At this point Quimby, who, during the preceding explanation had listened with a 
 “We are transported with delight at beholding our Clem, so lately given up as lost forever!” Cyn replied with equal gayety; and Clem, then looking at Nattie, as if he expected her to say something also, she murmured,
 
 ===Chinese===
-「啊！『克莱姆』听着亲切多了，是不是，纳蒂？」辛笑着问，「克莱姆和「C」我们都熟，可斯坦伍德先生是个生人！」
+
+「啊！『克莱姆』听着亲切多了，是不是，纳蒂？」辛笑着问，「克莱姆和『C』我们都熟，可斯坦伍德先生是个生人！」
 
 「那就千万把他丢下吧！现在，说说你们见到老朋友有多高兴！」克莱姆欢快地说。
 
@@ -322,11 +333,12 @@ At this point Quimby, who, during the preceding explanation had listened with a 
 “He telegraphed to me with a pencil on the table, and coolly informed me that he was C,” Nattie explained.
 
 ===Chinese===
-「我很高兴见到「C」。」这话放在热情洋溢的辛那句旁边，听着未免冷淡。可实情是，纳蒂又慌乱、又欢喜、又莫名地羞怯，恨不得独自躲开，把这一切细细想过一遍、慢慢回过味来；再说，在她心底，纳蒂越来越确信，辛口中的那个复数「我们」，用得比先前实际的情形虚出了几分。
+
+「我很高兴见到『C』。」这话放在热情洋溢的辛那句旁边，听着未免冷淡。可实情是，纳蒂又慌乱、又欢喜、又莫名地羞怯，恨不得独自躲开，把这一切细细想过一遍、慢慢回过味来；再说，在她心底，纳蒂越来越确信，辛口中的那个复数「我们」，用得比先前实际的情形虚出了几分。
 
 「对了，纳蒂，」辛浑然不觉她朋友这番醋意的腹诽，「你是怎么识破他的，还没告诉我呢？」
 
-「他用铅笔在桌上给我发电报，还不动声色地通知我，他就是「C」。」纳蒂解释道。
+「他用铅笔在桌上给我发电报，还不动声色地通知我，他就是『C』。」纳蒂解释道。
 
 ===Original===
 “And then you jumped up and threw us uninitiated ones into a great state of alarm,” said Cyn; “and instead of practicing for a drum corps, as I supposed, you were talking secretly, you sly creatures!” then turning to Clem, she asked, laughing, “what did you think when Nat dropped you so suddenly and completely?”
@@ -366,7 +378,8 @@ Nattie, who had colored at the first of his remark, replied contemptuously,
 “Upon *us*, you mean,” corrected Clem.
 
 ===Chinese===
-「看来他那句话算是听进去了，还存得恰到好处。」他说，「好吧，我不跟你争你的直觉论，反正你最后这句话让我放了心：比起你想象中的「C」，我总算不至像那个冒牌货一样望尘莫及。我猜，你得知那个消息时的脸色，对他的虚荣心多半算不得恭维。」
+
+「看来他那句话算是听进去了，还存得恰到好处。」他说，「好吧，我不跟你争你的直觉论，反正你最后这句话让我放了心：比起你想象中的『C』，我总算不至像那个冒牌货一样望尘莫及。我猜，你得知那个消息时的脸色，对他的虚荣心多半算不得恭维。」
 
 纳蒂听到他这话的前半截时已经红了脸，此刻轻蔑地答道——
 
@@ -384,7 +397,8 @@ Nattie murmured something about the time passing pleasanter when there was someo
 “Then you have left the dot and dash business, have you?”
 
 ===Chinese===
-「当然；是跟*我们*。」纳蒂答道，脸上又飞起一阵红晕。「我记得，当我暗示如今既已见面，电线上交谈的主要乐趣便不复存在时，他显得多么无动于衷。而且我相信，他其实并没有一字一句明说他就是「C」，只是让我自己去这么领会。」
+
+「当然；是跟*我们*。」纳蒂答道，脸上又飞起一阵红晕。「我记得，当我暗示如今既已见面，电线上交谈的主要乐趣便不复存在时，他显得多么无动于衷。而且我相信，他其实并没有一字一句明说他就是『C』，只是让我自己去这么领会。」
 
 「还要多亏他，害得我电报生涯的后半程做了那么一个孤单凄惨的家伙。」克莱姆咬牙切齿地说。
 

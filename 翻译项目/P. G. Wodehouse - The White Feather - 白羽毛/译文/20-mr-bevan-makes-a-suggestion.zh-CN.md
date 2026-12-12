@@ -44,10 +44,11 @@ And the conversation turned to the prospects of Jack Bruce’s father in the for
 The car drew up at the door of the “Blue Boar.” Sheen got out and ran upstairs to the gymnasium. Joe Bevan was sparring a round with Francis. He watched them while he changed, but without the enthusiasm of which he had been conscious on previous occasions. The solid cleverness of Joe Bevan, and the quickness and cunning of the bantamweight, were as much in evidence as before, but somehow the glamour and romance which had surrounded them were gone. He no longer watched eagerly to pick up the slightest hint from these experts. He felt no more interest than he would have felt in watching a game of lawn tennis. He *had* been keen. Since his disappointment with regard to the House Boxing he had become indifferent.
 Joe Bevan noticed this before he had been boxing with him a minute.
 ===Chinese===
+
 “你老子知道吗？”
 “哦，知道。他拿这事笑话我笑话得不行，不过话说回来，我相信他心里其实挺得意，因为我拢来了足足一打选民——要不是我上门，他们一码路也懒得挪。这正是我们得分的地方。佩德还没有汽车，这一带的老顽固们又绝不肯离开椅子去坐普通马车跑一趟。可一听说坐汽车，他们拐棍一扔，麻利地就往车里钻。”
 “这差事想必挺好玩，”希恩说。
-汽车在“蓝野猪”门口停住。希恩下了车，跑上楼进健身房。乔·贝文正陪弗朗西斯练一个回合。他一边换衣服一边看，却没了先前几回的那股热乎劲儿。乔·贝文那份扎实精到的功夫，那位最轻量级拳手的疾速与狡黠，都还和从前一样一望即知，可不知怎么，罩在他们周身的那圈光环和传奇色彩，消失殆尽。他不再眼巴巴地盯着这行家高手，想偷学一星半点的诀窍。他此刻的兴致，不比看一场草地网球赛更多。他原本*是*着迷过的。自打宿舍拳击赛那场失意起，他心灰了。
+汽车在“蓝野猪”门口停住。希恩下了车，跑上楼进健身房。乔·贝文正陪弗朗西斯练一个回合。他一边换衣服一边看，却没了先前几回的那股热乎劲儿。乔·贝文那份扎实精到的功夫，那位雏量级拳手的疾速与狡黠，都还和从前一样一望即知，可不知怎么，罩在他们周身的那圈光环和传奇色彩，消失殆尽。他不再眼巴巴地盯着这行家高手，想偷学一星半点的诀窍。他此刻的兴致，不比看一场草地网球赛更多。他原本*是*着迷过的。自打宿舍拳击赛那场失意起，他心灰了。
 跟他对练还不到一分钟，乔·贝文就察觉了。
 
 ===Original===

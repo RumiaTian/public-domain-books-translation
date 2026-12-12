@@ -100,8 +100,6 @@ The journey was soon over. In a very short time they were bumping down Hangman�
 
 路程很快走完。不多时，车子已颠簸着驶下绞刑吏巷，又那么急猛地拐进厂区，一只挡泥板撞上门柱，顿时撞得凹了进去。
 
----
-
 ===Original===
 
 It must have been two hours after the departure of her companion, when Mirabelle, lying on her bed, half dozing, was wakened by her book slipping to the floor, and sat up quickly to meet the apprising stare of the man whom, of all men in the world, she disliked most cordially. Dr. Oberzohn had come noiselessly into the room and under his arm was a pile of books.
@@ -204,7 +202,7 @@ He nodded emphatically.
 
 ===Chinese===
 
-「无论什么境况，我都绝不嫁给您。」她说。「哪怕我是在最称心如意的境遇下认识您的，也绝不。您年纪的问题」——她差点要补上一句『还有您相貌的问题』，只是她天生仁厚，没让这句刻薄话出口，虽说它根本伤不着他分毫——「与我的决定毫无干系。我连喜欢您都谈不上，从来就没有喜欢过，欧伯佐恩先生。」
+「无论什么境况，我都绝不嫁给您。」她说。「哪怕我是在最称心如意的境遇下认识您的，也绝不。您年纪的问题」——她差点要补上一句「还有您相貌的问题」，只是她天生仁厚，没让这句刻薄话出口，虽说它根本伤不着他分毫——「与我的决定毫无干系。我连喜欢您都谈不上，从来就没有喜欢过，欧伯佐恩先生。」
 
 ===Original===
 

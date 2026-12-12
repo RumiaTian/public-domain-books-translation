@@ -10,13 +10,14 @@ Dead am I, and ye triumph o’er me dead,
  Ye that have made of me your meat and bread.
 
 ===Chinese===
+
 我死了，而你们在我尸身上奏凯，
 
- 你们这些在我眼中安下家来的人，
+ 你们这些在我眼中安下家来之物，
 
- 你们这些柔软、盲目、白如泡沫的人，
+ 你们这些柔软、盲目、白如泡沫之物，
 
- 你们这些把我当作你们肉和面包的人。
+ 你们这些把我当作肉和面包之辈。
 
 ===Original===
 Unto the worms I am abandoned;

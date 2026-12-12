@@ -40,7 +40,7 @@ He tapped her elbow.
 ===Chinese===
 麦克·坎恩心神不宁。他忽而阴沉忽而烦躁，从艾琳·尼·库利身边挪到女儿身边，又从女儿身边挪回艾琳·尼·库利身边，对哪一个都安不下心来。
 
-天使们跟在大篷车后面走着，彼此交谈；他们低缓的嗡嗡声顺着路漂上来，从这片絮语里，「上帝」「美」和「爱」这几个词不时脱出来，像念咒一样在空中反复吟唱。
+天使们跟在大篷车后面走着，彼此交谈；他们低缓的嗡嗡声顺着路漂上来，从这片絮语里，“上帝”“美”和“爱”这几个词不时脱出来，像念咒一样在空中反复吟唱。
 
 艾琳·尼·库利走在毛驴左边。她走得像一道没有眉目的影子；披巾懵懵地裹着脸，心思只在自身之内、只为自身而动。
 
@@ -48,7 +48,7 @@ He tapped her elbow.
 
 他碰了碰她的胳膊肘。
 
-「玛丽，」他悄声说，「我想跟你谈谈。」
+“玛丽，”他悄声说，“我想跟你谈谈。”
 
 ===Original===
 She replied in a voice that was low from his contact.
@@ -65,15 +65,15 @@ She replied in a voice that was low from his contact.
 ===Chinese===
 她回话的声音，因他的触碰而低了下去。
 
-「我也正想跟你本人谈谈。」她说。
+“我也正想跟你本人谈谈。”她说。
 
-「你要说什么？」
+“你要说什么？”
 
-「我想知道，你埋那个人的时候，我在你手里看见的钱是哪儿来的？」
+“我想知道，你埋那个人的时候，我在你手里看见的钱是哪儿来的？”
 
-「我正要跟你说这个，」他悄声道，「这会儿好好听着，别弄出声响。」
+“我正要跟你说这个，”他悄声道，“这会儿好好听着，别弄出声响。”
 
-「我听着呢。」玛丽说。
+“我听着呢。”玛丽说。
 
 ===Original===
 “What have we got to do with these lads behind us?” said Patsy urgently. “They are nothing to us at all, and I’m tired of them.”
@@ -88,17 +88,17 @@ He darted at her a sparkle of rage.
 
 “You’ll do what I say, you strap, or it’ll be the worse for you!” said his violent whisper.
 ===Chinese===
-「咱们跟后面这几个家伙有什么相干？」帕齐急切地说。「他们于咱们什么都不是，我都腻烦他们了。」
+“咱们跟后面这几个家伙有什么相干？”帕齐急切地说。“他们于咱们什么都不是，我都腻烦他们了。”
 
-「这话说的！」她道。
+“这话说的！”她道。
 
-「咱们这么办：今天夜里不解驴套，等他们睡熟了，咱们自己悄悄走掉，把他们撂在那儿。艾琳·尼·库利会跟咱们走，到早晨咱们就远了。」
+“咱们这么办：今天夜里不解驴套，等他们睡熟了，咱们自己悄悄走掉，把他们撂在那儿。艾琳·尼·库利会跟咱们走，到早晨咱们就远了。”
 
-「我不干。」玛丽说。
+“我不干。”玛丽说。
 
 他朝她迸出一星怒火。
 
-「照我说的做，你这贱丫头，不然有你好受的！」他的耳语凶暴起来。
+“照我说的做，你这贱丫头，不然有你好受的！”他的耳语凶暴起来。
 
 ===Original===
 “I won’t do that,” she hissed, “and I tell you I won’t.”
@@ -113,17 +113,17 @@ She came at him whispering with equal fierceness.
 
 “Where were you for a day and a half? Where did you get the money from that I saw in your hand when you buried the man?”
 ===Chinese===
-「我不干，」她咬着牙低嘶，「我告诉你，我不干。」
+“我不干，”她咬着牙低嘶，“我告诉你，我不干。”
 
-「我的老天爷呀……！」帕齐说。
+“我的老天爷呀……！”帕齐说。
 
 她也带着同样的凶劲朝他逼过去低语。
 
-「你对他们做了什么？」她说。「你对他们做了什么，要半夜里从他们身边逃走？」
+“你对他们做了什么？”她说。“你对他们做了什么，要半夜里从他们身边逃走？”
 
-「把舌头收好，你——！」
+“把舌头收好，你——！”
 
-「你那一天半上哪儿去了？你埋那人时我在你手里看见的钱，是打哪儿来的？」
+“你那一天半上哪儿去了？你埋那人时我在你手里看见的钱，是打哪儿来的？”
 
 ===Original===
 Patsy composed himself with difficulty; he licked his dry lips.
@@ -140,15 +140,15 @@ He glanced cautiously to where the others were coming deep in talk.
 ===Chinese===
 帕齐费了好大劲才定下神来；他舔了舔发干的嘴唇。
 
-「骗不过你，乖女儿，那我就跟你说实话。」
+“骗不过你，乖女儿，那我就跟你说实话。”
 
 他小心地瞟了一眼走在后面、谈得入神的那几位。
 
-「我干的是这个：我到阿德-马丁（Ard-Martin）旁边我们埋东西的那个地方去，把它们挖了出来。」
+“我干的是这个：我到阿德-马丁（Ard-Martin）旁边我们埋东西的那个地方去，把它们挖了出来。”
 
-「哦！」玛丽说。
+“哦！”玛丽说。
 
-「我把它们挖出来，带走了，卖给了一个人，换了钱。」
+“我把它们挖出来，带走了，卖给了一个人，换了钱。”
 
 ===Original===
 “Oh!” said Mary.
@@ -163,17 +163,17 @@ Mac Cann thrust his face close to hers grinning like a madman.
 
 “I’ll go on to the place with the men,” she stammered.
 ===Chinese===
-「哦！」玛丽说。
+“哦！”玛丽说。
 
-「卖都卖了，听见没有？这事翻不回去；照我今晚吩咐你的对付那头驴，往后咱们就走咱们自己的路。」
+“卖都卖了，听见没有？这事翻不回去；照我今晚吩咐你的对付那头驴，往后咱们就走咱们自己的路。”
 
-「我不干。」玛丽低声说，气得几乎说不出话来。
+“我不干。”玛丽低声说，气得几乎说不出话来。
 
 麦克·坎恩把脸凑到她跟前，咧着嘴笑得像个疯子。
 
-「你不干！」他说。「那你能拿你父亲怎么样？」
+“你不干！”他说。“那你能拿你父亲怎么样？”
 
-「我要同这几个人一起走到那个地方去。」她结结巴巴地说。
+“我要同这几个人一起走到那个地方去。”她结结巴巴地说。
 
 ===Original===
 “You’ll come with me this night.”
@@ -188,17 +188,17 @@ At the sound of her scream everybody came running to them.
 
 “Is there anything wrong?” said Art.
 ===Chinese===
-「你今晚跟我走。」
+“你今晚跟我走。”
 
-「我不去。」她生硬地说。
+“我不去。”她生硬地说。
 
-「你今晚跟我走。」他说。
+“你今晚跟我走。”他说。
 
-「我不去！」她冲他尖叫起来。
+“我不去！”她冲他尖叫起来。
 
 听见她的尖叫，大家都朝他们跑来。
 
-「出什么事了吗？」阿特说。
+“出什么事了吗？”阿特说。
 
 ===Original===
 “She’s only laughing at a joke I told her,” said Patsy. “Make that ass go on, Mary a grah, for it’s walking as if it was going asleep.”
@@ -213,17 +213,17 @@ He turned away, and with a great effort at carelessness he moved to the donkey�
 
 “Come on, Mary,” said he.
 ===Chinese===
-「她不过是听了我讲的笑话在笑，」帕齐说。「叫那头驴往前走啊，玛丽，a grah（盖尔语：亲爱的），它走得像是快要睡着了。」
+“她不过是听了我讲的笑话在笑，”帕齐说。“叫那头驴往前走啊，玛丽，a grah（盖尔语：亲爱的），它走得像是快要睡着了。”
 
 凯尔提亚那样目不转睛地望着麦克·坎恩，眼神那样严厉庄重，这人的血都化成了水，几乎站都站不住。麦克·坎恩平生头一回知道了什么叫害怕。
 
-「明天，」凯尔提亚说，「我们就要离开你们了，让我们和和气气地过这最后一夜吧。」
+“明天，”凯尔提亚说，“我们就要离开你们了，让我们和和气气地过这最后一夜吧。”
 
-「唉，」帕齐说，「千夜万夜，就数这一夜要过得舒坦。」
+“唉，”帕齐说，“千夜万夜，就数这一夜要过得舒坦。”
 
 他转过身，装出满不在乎的样子，费了好大劲才走到毛驴头前。
 
-「来吧，玛丽。」他说。
+“来吧，玛丽。”他说。
 
 ===Original===
 Eileen Ni Cooley trod beside him for a moment.
@@ -240,13 +240,13 @@ For a few dull seconds they paced in quiet. Patsy moistened his lips with his to
 ===Chinese===
 艾琳·尼·库利在他旁边走了一小段。
 
-「你怎么了，帕德里克？」她说。
+“你怎么了，帕德里克？”她说。
 
-「没什么，艾琳，让我一个人待一会儿，我要跟这丫头说话。」
+“没什么，艾琳，让我一个人待一会儿，我要跟这丫头说话。”
 
-「有什么事你只管指望我，帕德里克。」
+“有什么事你只管指望我，帕德里克。”
 
-「指不指望得上我也不知道。」他凶巴巴地咕哝。「看在上帝份上，安静十分钟。」
+“指不指望得上我也不知道。”他凶巴巴地咕哝。“看在上帝份上，安静十分钟。”
 
 有几秒钟他们闷闷地默默走着。帕齐用舌头润了润嘴唇。
 
@@ -263,15 +263,15 @@ For a few dull seconds they paced in quiet. Patsy moistened his lips with his to
 
 She was silent.
 ===Chinese===
-「你打算怎么办，玛丽？」
+“你打算怎么办，玛丽？”
 
-「我不知道。」她答道。「你把东西卖给了什么人？」
+“我不知道。”她答道。“你把东西卖给了什么人？”
 
-「卖给了一个住在近处的人——一个住在大宅子里的有钱人。」
+“卖给了一个住在近处的人——一个住在大宅子里的有钱人。”
 
-「这一带只有一座大宅子。」
+“这一带只有一座大宅子。”
 
-「就是那座宅子。」
+“就是那座宅子。”
 
 她沉默了。
 
@@ -288,17 +288,17 @@ Mac Cann’s thumb wandered to his chin and a sound as of filing was heard while
 
 “Begor!” said he.
 ===Chinese===
-「要是你打算告诉那几位，」她父亲说，「今晚给我两个钟头的宽限，让我跑远了，你再告诉他们去，随你遭殃。」
+“要是你打算告诉那几位，”她父亲说，“今晚给我两个钟头的宽限，让我跑远了，你再告诉他们去，随你遭殃。”
 
-「听我说！」姑娘说。
+“听我说！”姑娘说。
 
-「我听着。」
+“我听着。”
 
-「只有一件事可做，而且必须马上就做：你到那个有钱人那里去，把东西从他家拿走，再埋回原先埋它们的地方。要人帮忙的话，我自己就跟你去。」
+“只有一件事可做，而且必须马上就做：你到那个有钱人那里去，把东西从他家拿走，再埋回原先埋它们的地方。要人帮忙的话，我自己就跟你去。”
 
 麦克·坎恩的大拇指又蹭到了下巴上，搓动时发出锉刀似的声音。他答话时嗓音全变了：
 
-「老天爷！」他说。
+“老天爷！”他说。
 
 ===Original===
 “You’re full of fun,” said he, thoughtfully. He covered his mouth with his hand then and stared thoughtfully down the road.
@@ -313,17 +313,17 @@ And now as they marched the atmosphere had changed; there was once more peace or
 
 “We are near enough to that house to be far enough from it if there’s any reason to be far,” said Mac Cann, “so this is what I say, let us stop where we are for the night and in the morning we’ll go on from here.”
 ===Chinese===
-「你这丫头满肚子都是招儿。」他若有所思地说。随后他用手掩住嘴，一路沉思地望着路的前方。
+“你这丫头满肚子都是招儿。”他若有所思地说。随后他用手掩住嘴，一路沉思地望着路的前方。
 
-「你肯去做吗？」玛丽说。
+“你肯去做吗？”玛丽说。
 
 他把一只手沉沉地捶在她肩上。
 
-「我肯！我还纳闷自己怎么没想到这一层，因为这事本来就该怎么着。」
+“我肯！我还纳闷自己怎么没想到这一层，因为这事本来就该这么办。”
 
 这一走下去，气氛就变了；太平——或者说太平的先声——又回来了；麦克·坎恩身上重新散出那有分寸的快乐：他四下张望不再疑神疑鬼，他望女儿的眼神又是他惯常那副带几分讥诮的和气。他们这样走了一小段，各自理着心思，然后：
 
-「咱们眼下离那座宅子，近得够办事，真要拉开距离也够远了，」麦克·坎恩说，「所以我说：就在这儿停下过夜，明早再从这儿上路。」
+“咱们眼下离那座宅子，近得够办事，真要拉开距离也够远了，”麦克·坎恩说，“所以我说：就在这儿停下过夜，明早再从这儿上路。”
 
 ===Original===
 “Very well,” said Mary, “let us stop here.”
@@ -338,17 +338,17 @@ He replied heartily.
 
 “Why wouldn’t you do that? Let him out to get something to eat like the rest of us.”
 ===Chinese===
-「好，」玛丽说，「就在这儿停吧。」
+“好，”玛丽说，“就在这儿停吧。”
 
 她父亲把毛驴牵到路边，停了下来。
 
-「咱们现在睡吧。」他朝众人喊道，大家全都没意见。
+“咱们现在睡吧。”他朝众人喊道，大家全都没意见。
 
-「我要卸驴套了。」玛丽说着，眼睛稳稳地盯着父亲。
+“我要卸驴套了。”玛丽说着，眼睛稳稳地盯着父亲。
 
 他答得爽爽快快。
 
-「怎么不该卸？放它也像咱们一样出去寻点吃的。」
+“怎么不该卸？放它也像咱们一样出去寻点吃的。”
 
 ===Original===
 “There isn’t any water,” he complained a minute later. “What will that animal do? and what will we do ourselves?”
@@ -366,17 +366,17 @@ The brazier was lit, the sacks strewn on the ground, and they sat about the fire
 ---
 
 ===Chinese===
-「这儿没有水。」过了一分钟他抱怨道。「那牲口怎么办？咱们自己又怎么办？」
+“这儿没有水。”过了一分钟他抱怨道。“那牲口怎么办？咱们自己又怎么办？”
 
-「车上有两大瓶水。」玛丽说。
+“车上有两大瓶水。”玛丽说。
 
-「我口袋里还有一小瓶，」他说，「这样咱们就齐了。」
+“我口袋里还有一小瓶，”他说，“这样咱们就齐了。”
 
 毛驴卸了套，立刻跑去站在湿漉漉的草地上。它就这么站了很久，什么也不吃；等吃这个念头自己冒出来的时候，它倒也吃了。
 
 火盆点起来了，麻袋铺在地上，众人围着火坐在各自的老位置上吃了饭。抽了一阵烟、聊了几句之后，一个个向后躺倒，拿另外的麻袋往身上一盖，都酣酣地睡去了。
 
-「明早咱们得早起，」这是帕齐最后一句话，「因为你们急着取回你们的东西。」说完他也跟大伙儿一样，伸直身子躺下了。
+“明早咱们得早起，”这是帕齐最后一句话，“因为你们急着取回你们的东西。”说完他也跟大伙儿一样，伸直身子躺下了。
 
 ---
 
@@ -395,15 +395,15 @@ When a still hour had drifted by Mary raised cautiously and tiptoed to her fathe
 ===Chinese===
 一个静默的钟头漂过去之后，玛丽小心地抬起身，踮着脚走到父亲跟前。她一站到他身边，他便把麻袋推开，站了起来，两人往路上挪开了一小段。
 
-「好了，」玛丽说，「你可以去做你说过要做的事了。」
+“好了，”玛丽说，“你可以去做你说过要做的事了。”
 
-「我这就去。」他说。
+“我这就去。”他说。
 
-「越快回来越好。」
+“越快回来越好。”
 
-「来回有一截路呢。早晨我会回来，但要晚些。」
+“来回有一截路呢。早晨我会回来，但要晚些。”
 
-「把东西照原样埋回去。」
+“把东西照原样埋回去。”
 
 ===Original===
 “That’s all right,” and he moved a step backwards.
@@ -418,17 +418,17 @@ She put her arms about his neck.
 
 “What the devil are you doing?” said he in astonishment, and he tried to wriggle loose from her.
 ===Chinese===
-「错不了。」他往后退了一步。
+“错不了。”他往后退了一步。
 
-「爹！」玛丽轻轻唤了一声。
+“父亲！”玛丽轻轻唤了一声。
 
 他又回到她跟前。
 
-「你还有什么事？」他不耐烦地说。
+“你还有什么事？”他不耐烦地说。
 
 她伸出双臂搂住了他的脖子。
 
-「你这是搞什么名堂？」他惊愕地说，还挣扎着要从她怀里脱出身来。
+“你这是搞什么名堂？”他惊愕地说，还挣扎着要从她怀里脱出身来。
 
 ===Original===
 But she did not say another word, and after a moment he put his own arms about her with a grunt and held her tightly.
@@ -444,7 +444,7 @@ In a few minutes she was asleep, although she had not felt any heaviness on her 
 ===Chinese===
 可她再没说一个字，过了一会儿，他哼了一声，也伸出胳膊搂住她，搂得紧紧的。
 
-「我走啦。」他说着，迎着黑暗走去，不见了。
+“我走啦。”他说着，迎着黑暗走去，不见了。
 
 有半分钟还能听见他的脚步声，随后黑暗就把他盖住了。
 

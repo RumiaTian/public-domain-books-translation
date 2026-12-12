@@ -4,7 +4,7 @@
 Not long after this, Her Majesty gave a garden party for the ladies and gentlemen of the Legations. These garden parties occupy two days, for ladies and gentlemen are not received at the same time by Their Majesties of China. The Corps Diplomatique and attachés were entertained the first day, and the ladies of the Legations the following day. The entertainment was the same for each. The gentlemen were formally received in the Great Audience Hall by Their Majesties, after which a repast was served them in a pavilion near. When this was finished, they were taken for a tour of the gardens and lakes, and they left the Palace about two o’clock. None of the Ladies of the Court, except, of course, the Empress Dowager, were present at the receptions of the gentlemen of the Corps Diplomatique. The ladies of the Legations were received the following day.
 
 ===Chinese===
-此后不久，皇太后为各国公使馆的夫人们和先生们举办了一场游园会。这种游园会要占去两天时间，因为中国的皇上与皇太后从不同时接见男女宾客。第一天招待的是外交使节团及其随员，第二天则招待各公使馆的夫人。两日的款待内容相同。先生们先在正大光明殿由皇上与皇太后正式接见，随后在附近的一座亭阁内赐宴。宴毕，由人引着游览园中的亭台湖山，约莫午后两点便离宫。在招待外交使节团先生们的场合上，宫中的命妇们一概不出席，自然，皇太后是例外。各公使馆的夫人们则在次日被接见。
+此后不久，皇太后为各国公使馆的夫人们和先生们举办了一场游园会。这种游园会要占去两天时间，因为中国的皇上与皇太后从不同时接见男女宾客。第一天招待的是外交使节团及其随员，第二天则招待各公使馆的夫人。两日的款待内容相同。先生们先在大朝殿由皇上与皇太后正式接见，随后在附近的一座亭阁内赐宴。宴毕，由人引着游览园中的亭台湖山，约莫午后两点便离宫。在招待外交使节团先生们的场合上，宫中的命妇们一概不出席，自然，皇太后是例外。各公使馆的夫人们则在次日被接见。
 
 ===Original===
 I was rather embarrassed as to what I should do, at this first formal reception, for the ladies of the Legations, since my arrival in the Palace. Being a foreigner, I thought it looked incongruous for me to receive with the Chinese Ladies. My uneasiness seemed to be divined by Her Majesty (she was always wonderful for her tact); she said, as I had been presented first in private Audience, it would be well for me to be presented also in public Audience. She suggested that I should go to the Foreign Office, meet Mrs. Conger on her arrival, and come into the Throne-room with her. When the eunuchs announced that the ladies had arrived at the Foreign Office, Her Majesty ordered my red Palace chair to take me there.
@@ -28,7 +28,7 @@ The verandah and large marble platform of approach to the Audience Hall were sha
 A double line of Princesses, led by the Princess Imperial, descended the steps of the Audience Hall and met the ladies on the marble platform. The Princesses then turned and preceded them into the Audience Hall. Here they separated and stood in a picturesque group on either side of the Throne dais.
 
 ===Chinese===
-两列王妃格格，由大公主领头，自觐见殿的台阶上拾级而下，到那大理石月台上迎接夫人们。王妃格格们随即转身，在前引导众人入殿。进殿之后，她们分立两旁，在宝座阶陛的两侧各成一组，如画般侍立。
+两列王妃格格，由长公主领头，自觐见殿的台阶上拾级而下，到那大理石月台上迎接夫人们。王妃格格们随即转身，在前引导众人入殿。进殿之后，她们分立两旁，在宝座阶陛的两侧各成一组，如画般侍立。
 
 ===Original===
 Here, in the dim obscurity, sat the Empress Dowager on the Dynastic Throne, with the Emperor seated at her left. In front of Her Majesty stood the official table, with its cover of Imperial yellow reaching to the floor. To the ladies standing below the dais only the heads and shoulders of the Empress Dowager were visible above the table, with its pyramids of fruits and flowers.
@@ -46,7 +46,7 @@ The ladies made three reverences on entering, and each advanced and went up on t
 When all had been presented, the eunuchs removed the official table behind which the Empress Dowager received the formal presentations, and she descended from the dais. One of her yellow satin chairs was brought and she sat down at the right side of the Audience Hall. The ladies were then, collectively, presented by Her Majesty to the young Empress and the Princess Imperial, and tea was ordered. While the ladies were drinking tea, standing around the Empress Dowager’s chair, she said a few words to each, informally.
 
 ===Chinese===
-待全部引见完毕，太监们便撤去皇太后接受正式引见时所凭的那张御案，皇太后遂从阶陛上下来。一顶明黄缎的轿椅抬了过来，她在觐见殿的右侧落座。随后，皇太后将夫人们一并引见给皇后与大公主，并吩咐赐茶。夫人们围着皇太后的轿椅立着饮茶之际，皇太后不拘礼数地与每人闲谈了几句。
+待全部引见完毕，太监们便撤去皇太后接受正式引见时所凭的那张御案，皇太后遂从阶陛上下来。一顶明黄缎的轿椅抬了过来，她在觐见殿的右侧落座。随后，皇太后将夫人们一并引见给皇后与长公主，并吩咐赐茶。夫人们围着皇太后的轿椅立着饮茶之际，皇太后不拘礼数地与每人闲谈了几句。
 
 ===Original===
 When the tea was finished, the ladies, conducted by the eunuchs and accompanied by the Princesses, went through the court of the Theater, past the Palace of the young Empress, through Her Majesty’s court to her Throne-room, where luncheon was served. This was in alternate courses of foreign and Chinese food. There were foreign wines and table waters, as well as Chinese, and quantities of sweet champagne, without which, the Chinese imagine, no foreigner can eat.
@@ -58,7 +58,7 @@ When the tea was finished, the ladies, conducted by the eunuchs and accompanied 
 After luncheon, at which the Imperial Princess and Princesses acted as hostesses, the visiting ladies went to the marble terrace overlooking the lake. Here they were met by the young Empress and the secondary wife of the Emperor, for they were never present at the table when the foreign ladies were entertained, any more than Her Majesty herself.
 
 ===Chinese===
-宴毕——席间由大公主与诸王妃格格充作主人——来宾夫人们便移步至俯瞰昆明湖的大理石台榭。在此迎候她们的是皇后与皇上的侧室，因为款待外国夫人时，她们与皇太后本人一样，是从不入席的。
+宴毕——席间由长公主与诸王妃格格充作主人——来宾夫人们便移步至俯瞰昆明湖的大理石台榭。在此迎候她们的是皇后与皇上的侧室，因为款待外国夫人时，她们与皇太后本人一样，是从不入席的。
 
 ===Original===
 The Empress Dowager’s barge did not lead the Palace fleet that day. There were three big houseboats, each of which ponderous affairs had a large cabin with a yellow-covered seat for Her Majesty, which, though she never used, was never occupied by anyone else. Anything covered with yellow is sacred to Their Majesties, and is never used except by them.

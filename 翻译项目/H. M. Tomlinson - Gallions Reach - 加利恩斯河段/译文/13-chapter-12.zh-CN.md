@@ -22,11 +22,12 @@ Jimmy had heard all this before. It was probably as constant at a ship’s mess-
 “Of course, when we were hairy savages, living on heather tops. Before we learned better manners. I say, Gillespie. Didn’t I ever tell you? There was a Scotchman, an Aberdonian, I sailed with once. He was an engineer, on his first voyage. I had to guess twice before I knew what it was he wished to tell me, but couldn’t pronounce properly. Well, we were coaling out East, and this fellow-countryman of yours was at a hatch with the Chinese Number One. They were rowing. Pidgin-English and your kind of English. You never heard such a shocking noise. The work was getting all balled up. Nothing to do with me, of course, but I strolled along to hear what the trouble was. The young engineer tried to tell me, but the Chink broke in. He was so jolly wild. He pointed at your countryman. ‘Look!’ he said. ‘No speakee English. No speakee Chinee. All same bloody Scotchman.’ ”
 
 ===Chinese===
+
 这一套吉米从前就听见过。在船员的餐桌上，它恐怕同熏鲱鱼一样是老常客。吉莱斯皮的脸阔大而叫人心安，那张脸的古铜色，衬得他的灰眼睛、衬得他一头卷曲粗硬的头发异样地苍白而显眼；他的背脊同那张桃花心木餐桌一样宽。辛克莱尔曾私下向科利特吐露，这位轮机长睡梦里也嗅得出机舱里一星半点的小毛病，还能凭直觉一路摸到那地方去。辛克莱尔此刻一面撕着面包，一面落落大方地招认：倘若苏格兰人会说英语，他也不至于那么强烈地反对他们。
 
 「伙计！我告诉你，不管怎么说，苏格兰话才是正宗的英语。」
 
-「当然喽，那是在我们还是浑身长毛的野人、住在石楠树梢上的时候。还没学会更体面的规矩。我说，吉莱斯皮。这个我没跟过你吗？从前我同船待过一个苏格兰人，阿伯丁（Aberdonian）来的。他是个轮机员，头一回出航。他有心要告诉我一件事，却咬不清字眼，我猜了两遍才明白是件什么事。是这样：我们在东方装煤，你这位同胞跟华人一号（Chinese Number One）在同一个舱口当班。他们吵起来了。洋泾浜英语对你那种英语。你从来没听见过那么难听的吵嚷。活儿眼看搅成了一团糟。当然与我无关，可我踱了过去，听听出了什么麻烦。年轻的轮机员想要向我说明，那中国佬插了嘴。他气得要命。他指着你的同胞。『瞧！』他说。『不会讲英语。不会讲中国话。统统一个样，他妈的苏格兰佬。』」
+「当然喽，那是在我们还是浑身长毛的野人、住在石楠树梢上的时候。还没学会更体面的规矩。我说，吉莱斯皮。这个我没跟你说过吗？从前我同船待过一个苏格兰人，阿伯丁（Aberdonian）来的。他是个轮机员，头一回出航。他有心要告诉我一件事，却咬不清字眼，我猜了两遍才明白是件什么事。是这样：我们在东方装煤，你这位同胞跟华人一号（Chinese Number One）在同一个舱口当班。他们吵起来了。洋泾浜英语对你那种英语。你从来没听见过那么难听的吵嚷。活儿眼看搅成了一团糟。当然与我无关，可我踱了过去，听听出了什么麻烦。年轻的轮机员想要向我说明，那中国佬插了嘴。他气得要命。他指着你的同胞。『瞧！』他说。『不会讲英语。不会讲中国话。统统一个样，他妈的苏格兰佬。』」
 
 ===Original===
 Sinclair went out of the room triumphant while Gillespie was considering a shot at him. The captain took no part in the discussion. “He’s a lively young man,” he remarked to the engineer. “You know, Gillespie, I’m told that I’m a Scot, or that I was.”

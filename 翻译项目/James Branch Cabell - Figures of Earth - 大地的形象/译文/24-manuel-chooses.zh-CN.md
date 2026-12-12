@@ -80,9 +80,10 @@ Said Manuel:
 “All, all, are put away in Death’s heaped storerooms, so safely put away that opulent Death may well grin scornfully at Life: for everything belongs to Death, and Life is only a mendicant scratching at his sores so long as Death permits it. No, Freydis, there can be no bribing Death! For what bribe anywhere has Life to offer which Death has not already lying disregarded in a thousand dusty coffers along with all that was worthiest in the old time?”
 
 ===Chinese===
+
 「论到美色，就是在那边亿兆煌煌的后妃之中，连海伦（Helen）的姿容也认不出来了。这里有的是漂亮女人，这里更坐着冠绝一切的弗蕾迪丝，所以我没什么好抱怨的。可那边有胸乳丰隆的塞弥拉弥斯（Semiramis），有美发如云的桂妮薇儿（Guenevere），有爱过基督的抹大拉的马利亚（Magdalene），有公牛那含笑的新娘欧罗巴（Europa），有莉莉丝（Lilith）——她炽热的一吻曾把撒旦烧得情热如焚——还有许许多多别的贵妇，正是凭着她们亲爱美貌的伟力，才锤炼出那些歌谣，教我们至今还记得往昔一切至可珍贵之物。
 
-「论到智慧，我们这里有精明的生意人，会把二加二加到一起；要把公道同不公道分开，也只消就地凑齐最近的十二个傻瓜列名陪审，便可立见分晓。我们这里有许多位黑尔马斯，正握着一管鹅毛，嘎嘎地大发睿智之论。可那边有加图（Cato）、涅斯托尔（Nestor）、梅林（Merlin）与苏格拉底（Socrates），那边阿伯拉尔（Abelard）与亚里士多德（Aristotle）同坐，七贤同大先知们商谈，那边还有往昔一切至可珍贵之物。
+「论到智慧，我们这里有精明的生意人，会把二加二加到一起；要把公道同不公道分开，也只消就地凑齐最近的十二个傻瓜列名陪审，便可立见分晓。我们这里有许多位黑尔马斯，正顶着一根鹅毛，嘎嘎地大发睿智之论。可那边有加图（Cato）、涅斯托尔（Nestor）、梅林（Merlin）与苏格拉底（Socrates），那边阿伯拉尔（Abelard）与亚里士多德（Aristotle）同坐，七贤同大先知们商谈，那边还有往昔一切至可珍贵之物。
 
 「一切，一切，都收进了死神堆叠的库房，收得那样稳妥，以致阔绰的死神尽可以冲着生命鄙夷地咧嘴一笑：因为万事万物都属于死神，而生命不过是个叫花子，趁死神容许，才抓挠着自己的疮疤。不，弗蕾迪丝，死神是贿赂不动的！生命还能拿出什么贿赂，是死神不曾早已同往昔一切至可珍贵之物一起、丢在他一千只积尘的钱柜里正无人理会地躺着的呢？」
 

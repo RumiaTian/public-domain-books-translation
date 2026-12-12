@@ -76,7 +76,7 @@ He glanced up as the door opened and Jerry Seymour﻿—sometime of the R.F.C.�
 “Right.” Drummond rose, and crossed to a cupboard. “Clear off, you fellows. Zero﻿—twelve midnight.”
 
 ===Chinese===
-「再简单不过，」休说，「特德和我，加上金杰·马丁（Ginger Martin）——要是他逮到了的话——会直接从前门进屋。那地方的布局我摸得熟，那个看门兼做职员的伙计，我已经放过他一回鸽子了。接下来就得看运气。除了那个小贼胚职员，里头应该不会再有旁人。你们其余的人在外面晃悠着，以防有什么麻烦。别凑成一堆，要不停地走动；但要把几道门都看在眼里。一见我们再出来，你们就各自回家。再细的吩咐也给不了你们，因为我也不知道会冒出什么名堂。等特德到了，我就在这儿改装。你们最好各回各屋去改，不过先等着，确认他把金杰·马丁弄到手了再说。」
+「再简单不过，」休说，「特德和我，加上金杰·马丁（Ginger Martin）——要是他逮到了的话——会直接从前门进屋。那地方的布局我摸得熟，那个看门兼做职员的伙计，我已经撂倒过他一回了。接下来就得看运气。除了那个小贼胚职员，里头应该不会再有旁人。你们其余的人在外面晃悠着，以防有什么麻烦。别凑成一堆，要不停地走动；但要把几道门都看在眼里。一见我们再出来，你们就各自回家。再细的吩咐也给不了你们，因为我也不知道会冒出什么名堂。等特德到了，我就在这儿改装。你们最好各回各屋去改，不过先等着，确认他把金杰·马丁弄到手了再说。」
 
 门一开，他抬起眼——杰里·西摩（Jerry Seymour），昔日的皇家飞行队（R.F.C.）成员——把头探进了屋里。
 
@@ -314,7 +314,7 @@ For a moment or two no one spoke; then Ginger Martin made a wild dive for the do
 
 有一两秒钟没人开口；接着金杰·马丁疯了一般朝门口扑去。可方才那么容易便推开的那扇门，此刻却纹丝不动，任他怎么使劲拽、怎么恶毒地咒骂也不济事。过了一阵他终于死心，回头恶狠狠地扑向德拉蒙德，活像一头野兽。
 
-「你把我坑了，你这条——的猪罗。这笔账我迟早跟你算清，哪怕为这个上绞架也认了！」
+「你把我坑了，你这条——的猪猡。这笔账我迟早跟你算清，哪怕为这个上绞架也认了！」
 
 ===Original===
 But Drummond, to whom the presence of actual danger was as meat and drink, took not the slightest notice. His brain, ice-cold and clear, was moving rapidly. It had not been a mistake, he had heard voices﻿—voices which came from that very room in which they now were. Men had been there﻿—men who had got out by some other way. And Ginger Martin was trapped﻿—all of them. More out of thoughtlessness than anything else, he brushed the swearing crook aside with the back of his hand﻿—much as one brushes away a troublesome fly. And Martin, feeling as if he’d been kicked in the mouth by a horse, ceased to swear﻿ ﻿…

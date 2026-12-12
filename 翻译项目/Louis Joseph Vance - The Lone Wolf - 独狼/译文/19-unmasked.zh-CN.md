@@ -80,7 +80,7 @@ He wasn’t left long in suspense. The coughing died away by spasms; followed th
 ===Chinese===
 陡然间，他尖锐地察觉到严寒空气的澄明，察觉到四面八方无数盏路灯和咖啡馆灯火泼下的电光，毫不留情地钉在他身上。他痛悔不已，恨自己疏忽了，没拿风镜把脸罩起来。
 他没悬多久的心。一阵阵咳嗽渐渐平息；接踵而至的，是班农那副错认不得的洪钟腔调。
-「哎呀，我亲爱的伙计！一顿美餐、一个妙趣横生的夜晚，少不得要谢谢你。可惜散得这样早。不过，les affaires（生意要紧）——你懂的！可惜你不同我一路——不过你今天抽着的这辆出租车倒真精神。几号车来着——呃？」
+「哎呀，我亲爱的伙计！一顿美餐、一个妙趣横生的夜晚，少不得要谢谢你。可惜散得这样早。不过，生意要紧（*les affaires*）——你懂的！可惜你不同我一路——不过你今天抽着的这辆出租车倒真精神。几号车来着——呃？」
 「半点概念也无，」一个英国嗓子慢吞吞地应道。「出租车还没把我轧倒之前，从来不替它的号码劳神。」
 「大错特错，」班农乐呵呵地回敬。「上车之前务必先记车号。这样，万一有个三长两短……话说回来，方向盘前头那小伙子看着不赖——不像会给你招灾惹祸的样子。」
 
@@ -107,7 +107,7 @@ Unhesitatingly, permitting no expression to colour his features, Lanyard extende
 
 ===Chinese===
 兰亚德毫不含糊，容不得半点神色上脸，摊开手掌接了钱，丢进自己兜里，两根手指往帽檐上一碰。
-「Merci, monsieur（谢谢您，先生），」他四平八稳地说。
+「谢谢您，先生（*Merci, monsieur*），」他四平八稳地说。
 「啊，这就对了，这态度才像话！」那深沉嗓音讥嘲道，「千万别嫌行当低贱，伙计——赏钱嘛，只管伸手！得，再白送你一句，不收钱：趁早改行：你这身本事干这个屈才。别问我怎么知道的；看你这张脸就瞧得出来——咦，喂！你翻计程旗做什么？车还没上道呢！」
 「闲聊的工夫，『钟表』上可照样跳字，」兰亚德用法语木然答道。他转过脸，正对着班农，朝那双眼睛放出一瞥淬毒的恨。「我在这儿多听一刻你这套老糊涂的独白，你就得多掏一刻的钱。请问，去哪个地址？」说着他又转回身去，好瞥一眼他的乘客。
 「阿斯托里亚旅馆（Hôtel Astoria），」门童报了去处。
@@ -152,7 +152,7 @@ The adventurer hesitated an instant; then, without looking round, responded:
 「我不觉得有什么必要——」
 「哎，话不能这么说！」维特海默好脾气地抗议——「别动气嘛，老兄。总得给人个机会。再说，我带了条安特卫普（Antwerp）来的消息，包管你爱听。」
 「安特卫普？」兰亚德一头雾水地重了一遍。
-「安特卫普，轮船起锚的地方，」维特海默笑道——「不是钻石扎堆的阿姆斯特丹（Amsterdam），这你该是知道的。」
+「安特卫普，轮船起锚的地方，」维特海默笑道——「不是钻石聚窟的阿姆斯特丹（Amsterdam），这你该是知道的。」
 
 ===Original===
 “I don’t follow you, I’m afraid.”
@@ -190,7 +190,7 @@ His rooms in the rue Vernet proved to be a small ground-floor apartment with pri
 “Quite: make yourself perfectly at ease; nobody can hear us. And,” the Englishman added with a laugh, “do forget your pistol, Mr. Lanyard. I’m not Popinot, nor is this Troyon’s.”
 
 ===Chinese===
-「这一招还是跟你学的，」他开着锁对兰亚德说。「我敢说，你自己那处 *rez-de-chaussée*（底层），你巴不得回去呢。妙极了，那地方。……对了——瞧你这副红光满面的康健模样，近来是不大敢回家住吧。」
+「这一招还是跟你学的，」他开着锁对兰亚德说。「我敢说，你自己那处底层（*rez-de-chaussée*），你巴不得回去呢。妙极了，那地方。……对了——瞧你这副红光满面的康健模样，近来是不大敢回家住吧。」
 「是吗？」
 「可不是嘛，先生！恕我斗胆进一言——罗热街（rue Roget）那一带，你还是绕着走些日子吧——至少，趁你如今这副不服帖的脾气还没改。」
 「怕是叫你说着了。」兰亚德漫不经心地应着，随开了灯的维特海默走进一间陈设温馨的朴素客厅。「据我所知，你独自住在这儿？」
@@ -232,7 +232,7 @@ Wertheimer selected a cigarette and lighted it at leisure.
 His spirit was irresistible: in spite of himself Lanyard returned the smile. “I never knew a man to take it with better grace,” he admitted, lighting his own cigarette.
 
 ===Chinese===
-「我不邀你同我共饮，」他眼波一闪，说道，「不过——chin-chin（干杯）！」——说罢倾起杯子，一口气去了半盏。
+「我不邀你同我共饮，」他眼波一闪，说道，「不过——干杯（*chin-chin*）！」——说罢倾起杯子，一口气去了半盏。
 兰亚德拘礼地咕哝了一句，落了下风又心有不甘，把酒喝了——兴头欠着，疑虑倒无。
 维特海默拣起一支烟，从从容容点上。
 「喏，」他隔着一团烟雾笑道——「想想咱们上回见面，你还让我下地狱去；照这么算，咱们眼下算是顺顺当当走上互相谅解的道儿了！」

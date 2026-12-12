@@ -52,13 +52,14 @@ The footman’s manner was perfectly respectful. He discreetly said nothing of t
 > “**Carlotta Flavio**.”
 
 ===Chinese===
+
 > “我亲爱的孩子（信上这样写道），
 > “我要你独自一人读这封信。我要你答应我，这封信绝不给任何人看。我敢说，你会奇怪隔了这么多年，我为何还要这样给你写信，可我只能恳求你体谅：要怪的只是境遇，唯独不是我。我要你相信，直到不久之前，我还几乎不知道你的存在。这一切，等我们见面时我都能解释清楚。你自然会自问：我是谁，又为什么胆敢这样给你写信。你很快就会明白。
 > “这十八年来，你一直住在拉文斯珀勋爵的屋檐下，以他被监护人的身份为人所知；据我了解，他把你照顾得无微不至。这一点，功劳记在他名下。可他起初的所作所为无异于恶棍，这一点我随时可以证明。若不是因为他，我们母女不至分离这么多年，你也会有更好的机会，认识你这最不幸的母亲。
 > “好了，我总算把真相和盘托出了，如今你知道这样给你写信的是谁了。等我们见面，我自能解释这些年我为何无所作为——不过我这是在浪费时间。我知道你今夜要走。我知道你或许要离开伦敦好几个月。眼下，境况不容我主张自己的权利，也不容我打乱你的计划。今天晚上你只管照常动身，就像什么事都没有发生过；可在你走之前，我务必见你一面，哪怕只有半个钟头。这封信我已托一位可靠的朋友送给你，他绝不会误我的事。你若从后面穿过灌木丛，往林格马夫人的宅子去，会找到一条两旁栽着榛树的小径，尽头是一扇绿门，通到宅子后面的小巷。那里另有一位朋友候着你，他会毫不耽搁地把你带到我这里。我向你担保，绝不留你超过半个钟头。然后你就可以回到朋友们身边，就像什么事都没发生过一样，他们绝不会察觉半分。不但如此，我还要恳请你，这封信对他们只字也不要提。
 > “我不打算预想你会回绝，因为我知道你一定会来，尤其是当我署上
 > “你那不幸的母亲，
-> “**卡洛塔·弗拉维奥**。”
+> “卡洛塔·弗拉维奥。”
 
 ===Original===
 In a state of mind bordering on absolute bewilderment, Vera read the letter again and again. It filled her with a pain which was closely akin to shame. So far as she could see, there was no mistaking the relationship which at one time had existed between the writer of the letter and Lord Ravenspur. A natural craving and desire to see her mother came over Vera. She knew there was yet time to get away from Lady Ringmar’s house and back again before the hour fixed for their departure. Vera slipped the letter inside her dress, and with a firm, determined step strode off in the direction of the shrubbery. She came presently to the spot indicated in the letter. She looked eagerly around to see if anybody awaited her. There was the faint suggestion of cigarette smoke lingering in the air, and then, from a turn in the path, the figure of a man emerged. Vera could see that he was exceedingly well turned out in evening dress. The dust coat he was wearing only partially concealed a slim built, athletic figure. For the rest, the man was good looking enough, and Vera judged from his dark eyes and black moustache that he was a foreigner, doubtless some relation of her mother. He lifted his hat with great courtesy, and waited for the girl to speak.

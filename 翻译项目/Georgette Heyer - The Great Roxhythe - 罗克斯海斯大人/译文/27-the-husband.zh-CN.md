@@ -1,7 +1,7 @@
 ## II The Husband / 丈夫
 
 ===Original===
-Lady Crewe was disconsolate. Out of the corner of her eye she watched my Lord Roxhythe paying his respects to Mlle. Charlotte d’Almond. Charlotte was of the Duchess of Portsmouth’s household, something of a virago, but undoubtedly fascinating. Lady Crewe hated her cordially. Lady Crewe sat alone, playing with her fan. Presently Mr. Dart appeared.
+Lady Crewe was disconsolate. Out of the corner of her eye she watched my Lord Roxhythe paying his respects to Mlle. Charlotte d’Almond. Charlotte was of the Duchess of Portsmouth’s household, something of a virago, but undoubtedly fascinating. Lady Crewe hated her cordially. Lady Crewe sat alone, playing with her fan. Presently Mr. Dart appeared. His hostess, Fanny Montgomery, greeted him with affection. She told him to make himself useful. So he went across the room to Millicent’s side and swept her a bow.
 
 “All alone, Lady Crewe?”
 
@@ -12,7 +12,7 @@ She forced a smile.
 Christopher was fond of Millicent. He sat down beside her.
 
 ===Chinese===
-克鲁夫人郁郁不乐。她用眼角的余光瞟着罗克斯海斯勋爵正向夏洛特·达勒蒙（Charlotte d’Almond）小姐殷勤致意。夏洛特是朴茨茅斯公爵夫人府上的人，颇有几分泼辣悍妇的做派，妩媚却是不容置疑。克鲁夫人打心底里恨她。克鲁夫人独坐在一旁，手里把玩着扇子。不多时，达特先生到了。
+克鲁夫人郁郁不乐。她用眼角的余光瞟着罗克斯海斯勋爵正向夏洛特·达勒蒙（Charlotte d’Almond）小姐殷勤致意。夏洛特是朴茨茅斯公爵夫人府上的人，颇有几分泼辣悍妇的做派，妩媚却是不容置疑。克鲁夫人打心底里恨她。克鲁夫人独坐在一旁，手里把玩着扇子。不多时，达特先生到了。女主人芬妮·蒙哥马利亲热地迎上去同他打招呼，嘱咐他别闲着，多尽些地主之谊。于是他穿过大厅，走到米莉森特身旁，潇洒地行了一礼。
 
 “就您一个人么，克鲁夫人？”
 
@@ -21,8 +21,6 @@ Christopher was fond of Millicent. He sat down beside her.
 “不，达特先生；您这不是来了。”
 
 克里斯托弗很喜欢米莉森特。他在她身旁坐了下来。
-
----
 
 ===Original===
 “Shall we stay on this very pleasing couch, or shall we dance?” he asked.
@@ -50,8 +48,6 @@ A year ago Sir Henry Crewe was never from his wife’s side. Christopher regarde
 
 一年之前，亨利·克鲁爵士（Sir Henry Crewe）从不曾离开他妻子半步。克里斯托弗抿紧嘴唇，隔着屋子望向罗克斯海斯。他试着另起话头。
 
----
-
 ===Original===
 “It is quite an age since we last saw each other, Lady Crewe. I looked for you at the Coventry rout last week but someone said you were in the country. Was that so?”
 
@@ -74,8 +70,6 @@ Lady Crewe was not attending. A lazy, cynical voice reached Christopher’s ears
 
 克鲁夫人压根儿没在听。一个慵懒而讥诮的声音飘进克里斯托弗耳中。他霍然转身。罗克斯海斯勋爵已立在两人身旁。
 
----
-
 ===Original===
 “My very dear Millicent! I had not seen you till this moment. Pray where have you been?” He kissed her hand. Christopher observed how the colour flooded her face.
 
@@ -93,8 +87,6 @@ Christopher saw that he was not wanted. He faded away. Roxhythe took his seat.
 克里斯托弗看明自己在此已是多余，便悄然隐去了。罗克斯海斯坐了下来。
 
 “孩子，”他说，“你的血色都哪里去了？”
-
----
 
 ===Original===
 “Am I so pale?” she smiled. “Perhaps I have lost my rouge.”
@@ -122,8 +114,6 @@ The coaxing tone brought the tears to her lashes.
 
 这哄劝的声调叫她睫毛上登时挂了泪。
 
----
-
 ===Original===
 “David—I am very unhappy.”
 
@@ -150,8 +140,6 @@ He rose.
 
 “你——你知道，总同你叫人瞧见——不成体统。我——我丈夫——”
 
----
-
 ===Original===
 “Fiend seize your husband. Come!”
 
@@ -173,8 +161,6 @@ For a moment she tried to free herself; then her hands clung to his broad should
 “怎么了，甜心儿？”
 
 一霎时她还想挣脱；随即双手便攀住了他宽阔的肩膀。
-
----
 
 ===Original===
 “David, it is wrong! I—I am not this kind of woman! God help me, I wish I had never met you!” The cry was broken.
@@ -202,8 +188,6 @@ He kissed her again.
 
 “你并不爱我？”
 
----
-
 ===Original===
 “Oh, yes!—No! oh, what am I saying?” She broke away from him to a chair. “Before I—met you—before you—made love to me—I thought I cared so much for Henry. Now—now we hardly speak. You fill all my thoughts, and he looks at me—as though he hated me. I’m no court beauty. I cannot—play at love as they do. ’Tis—not in my nature.”
 
@@ -225,8 +209,6 @@ Roxhythe stared over her head at the wall. His expression was rather curious. Su
 “我不是同你说过了么？哦，我的心都要碎了！你并不是真心爱我；你不过——佯装——可这对我何等要紧。我是个傻瓜；一个痴傻癫狂的小丫头！我——”她想笑一笑，嗓音却哽住了，把脸埋在他肩头，啜泣起来。
 
 罗克斯海斯的目光越过她的头顶，落在墙上。他的神情颇为古怪。忽然，他朝那副死死攥着他双手、深深俯伏的身影俯下身去。
-
----
 
 ===Original===
 “My child, you distress yourself unduly. How old are you?”
@@ -250,8 +232,6 @@ She lifted her head.
 
 她抬起头来。
 
----
-
 ===Original===
 “What of it?”
 
@@ -273,8 +253,6 @@ Slowly she drew herself away from him.
 “是么？依我看，咱们这出小喜剧已经自己演到了终场。”
 
 她慢慢地从他身边挣脱开来。
-
----
 
 ===Original===
 “You—call it comedy. I—have another name for it. Mayhap ’twas indeed a—comedy to you. To me—to me—” she stopped, twisting her fingers.
@@ -298,8 +276,6 @@ Slowly she drew herself away from him.
 
 “你——你向我求爱；你——晃花了——我的眼，如今你腻味了这出——闹剧——便把我一脚踢开。”
 
----
-
 ===Original===
 “Not a whit. I am not tired of it. I think you are.”
 
@@ -322,8 +298,6 @@ She shook her head. Slow tears were creeping down her cheeks.
 
 “我不要两个。”
 
----
-
 ===Original===
 “Then choose your husband, my child.”
 
@@ -345,8 +319,6 @@ She raised her head.
 她抬起头。
 
 “你说这些——是为着我好呢，还是——为了——夏洛特·达勒蒙？”
-
----
 
 ===Original===
 “Oh lud!” said my lord. He rose to his feet. “Preserve me!”
@@ -374,8 +346,6 @@ Tragedy was in her blue eyes, and uncomprehending hurt.
 
 她的蓝眼睛里盛着悲剧，还有一份懵然不解的伤痛。
 
----
-
 ===Original===
 “You thought me—just a—cheap woman!”
 
@@ -397,8 +367,6 @@ She stepped forward into the full light of the candles, erect, outraged. Roxhyth
 她跨前一步，走进烛光通明处，身姿笔挺，怒不可遏。罗克斯海斯带着挑剔的眼光打量她。
 
 “孩子，眼泪得擦干。”
-
----
 
 ===Original===
 In spite of her forced calm something sparkled on the end of her long lashes.
@@ -422,8 +390,6 @@ Millicent pushed him from her with hands that trembled.
 
 “论岁数，倒也差不离是了，”爵爷说。“亲爱的，这场游戏里你太年轻了些。我早该明白的。我很抱歉。这会儿还不许我替你擦擦眼泪么？”
 
----
-
 ===Original===
 His voice was very gentle; all his fascination was to the fore. It swept over Millicent and would not be gainsaid. Pride was as nothing before it; at that moment she felt that only one thing mattered, and that was that he should not leave her. She allowed him to draw her closer, and to wipe her eyes with his scented handkerchief. A small pulse in her throat was throbbing madly; he was so inexpressibly dear, so strong, so wonderful. The tears welled up afresh; she heard him speak through a haze of misery.
 
@@ -441,8 +407,6 @@ His voice was very gentle; all his fascination was to the fore. It swept over Mi
 “那只是——对你是。哦，你冷酷透顶，冷酷透顶！我一时解了你的闷，于是——你便为了自己的快活——碾碎了我的心，把我作践——到这般田地！你来之前我是多么快活！多么快活。”
 
 “你还会快活起来的，”罗克斯海斯达观地说。“心是容易补缀的。叫你那位丈夫带你出去避一阵吧。”
-
----
 
 ===Original===
 “My husband! We scarcely speak! He despises me! He thinks me—what I am—a cheap, faithless woman!”
@@ -462,8 +426,6 @@ Roxhythe smiled faintly.
 
 罗克斯海斯淡淡一笑。
 
----
-
 ===Original===
 “Yes. I did not think the passion was real. Console yourself, my dear. ’Tis Henry you love.” He held out his arm.
 
@@ -481,8 +443,6 @@ Millicent sprang away from Roxhythe’s side, her cheeks flaming. Roxhythe himse
 “果然不出我所料！”这声怒喝自屋子那头嘶嘶而来。亨利·克鲁爵士背抵着门立在那里，双手在身侧攥成了拳。
 
 米莉森特从罗克斯海斯身旁猛地跳开，双颊烧得通红。罗克斯海斯本人则不慌不忙地打量着这不速之客。
-
----
 
 ===Original===
 “Blue and rose-pink. …” he murmured. “Marvellous!”
@@ -506,8 +466,6 @@ Crewe controlled his voice with difficulty. He was very pale, but his eyes burnt
 
 克鲁艰难地按捺着嗓音。他脸色惨白，两眼却烧着火。
 
----
-
 ===Original===
 “I have come to tell you that my friends will wait on yours, Lord Roxhythe!”
 
@@ -529,8 +487,6 @@ Crewe controlled his voice with difficulty. He was very pale, but his eyes burnt
 “全然没有，”罗克斯海斯说。“我一头雾水。”
 
 “你若还听不懂，那可就是迟钝得少有！你竟敢厚着脸皮把我妻子带到一旁，可见事情烂到了什么地步！这般解释可够明白了？”
-
----
 
 ===Original===
 Roxhythe stared at him in great hauteur. Then he turned to Millicent and bowed.
@@ -554,8 +510,6 @@ My lord’s voice became a shade more languid.
 
 爵爷的嗓音又慵懒了一分。
 
----
-
 ===Original===
 “My good youth, you rave. You have my permission to stand back.”
 
@@ -577,8 +531,6 @@ Millicent clasped and unclasped her hands. She was very near to breaking point.
 米莉森特双手攥紧又松开。她已临近崩溃的边缘。
 
 “你这出情节剧的悲情英雄扮得真不坏，”罗克斯海斯说。“只是你忘了自己是在同什么人打交道。”
-
----
 
 ===Original===
 “You might be the devil himself and I’d not let you pass!”
@@ -602,8 +554,6 @@ Roxhythe did not answer him. He led Millicent, tearless now, a creature of ice, 
 
 罗克斯海斯没有理他。他领着米莉森特——此刻已不再流泪，一尊冰凝的人儿——走到空落落的门厅。
 
----
-
 ===Original===
 “Will you wait here, child? I’ll send my cousin to you.”
 
@@ -625,8 +575,6 @@ She sank down, unresisting. Roxhythe kissed her hand. “Let me reassure you, sw
 “亲爱的，你这副样子回不得舞厅。坐下。”
 
 她没有推拒，颓然坐倒。罗克斯海斯吻了吻她的手。“让我安你的心，甜心儿；不会有什么风言风语。我表妹信得过。”他踱回了舞厅。
-
----
 
 ===Original===
 Lady Frances was not dancing. When she saw Roxhythe she came quickly towards him.
@@ -650,8 +598,6 @@ Lady Frances was not dancing. When she saw Roxhythe she came quickly towards him
 
 “在门厅。可否劳你的好心照拂她一二？她该回家了。”
 
----
-
 ===Original===
 Lady Fanny swept out. Roxhythe, following more leisurely, saw her bend over the drooping figure in the chair. He half smiled, and went back to the little parlour.
 
@@ -673,8 +619,6 @@ The great shamed eyes looked up.
 那双羞愧的大眼睛抬了起来。
 
 “我——想——我最好——回家去，”米莉森特悄声道。
-
----
 
 ===Original===
 Frances drew her to her feet.
@@ -698,8 +642,6 @@ She bore the girl off to her boudoir, and put her into a chair.
 
 她把姑娘带进自己的闺房，安置在一张椅子里。
 
----
-
 ===Original===
 “There! Poor little thing! Tell me what has happened.”
 
@@ -721,8 +663,6 @@ Millicent bowed her head.
 “嘿，只当你是个傻孩子！不，不，别哭！没出什么乱子。我表兄自会料理妥当，断不叫人嚼舌。可是老天爷，天下的男人你不挑，怎么偏偏去招惹罗克斯海斯？”
 
 “我爱他，”米莉森特木然答道。
-
----
 
 ===Original===
 Lady Frances opened her eyes to their widest.
@@ -746,8 +686,6 @@ Lady Frances opened her eyes to their widest.
 
 “不肯把什么都告诉我么，亲爱的？”
 
----
-
 ===Original===
 The girl flushed.
 
@@ -769,8 +707,6 @@ The girl flushed.
 “我没有玩火！哦，起初，三年前，算是玩。没人在意；我丈夫也不放在心上。可近来——我一直那么——不幸，而有他在身边——又那么快活！他并没存什么心思；他不爱我。那只是一场——游戏。换了旁的女人怕是早就看穿了，可我——我——哦，我的心要碎了！”
 
 “我敢肯定碎不了，”弗朗西丝夫人答道。“不过是一场仲夏的痴狂。你怎么会当罗克斯海斯是真心的？就没有人提点过你？”
-
----
 
 ===Original===
 “No. There is only Henry—and now he—hates me. What shall I do?”
@@ -794,8 +730,6 @@ Lady Frances nodded over the bowed head.
 
 “好啦，亲爱的，他的指头是不会动的。他只为他自己一个人活着。这样的风流账，你也并不是头一笔。”
 
----
-
 ===Original===
 Millicent shuddered.
 
@@ -817,8 +751,6 @@ Millicent was silent. After a moment Fanny patted her shoulder.
 “我认识罗克斯海斯——多少年就不说啦——我知道他有心肠多少。分毫皆无。他把你迷住了，迷到你自以为爱他。其实不然。唉，不，亲爱的，你并不爱他！”
 
 米莉森特默然。过了一会儿，芬妮轻拍她的肩。
-
----
 
 ===Original===
 “Come! Cheer up! Oh, I know ’tis hard, but you must bear a brave front. Never let him see that he has hurt you.”
@@ -842,8 +774,6 @@ Fanny laughed irrepressibly.
 
 “我恨不得死了干净！”
 
----
-
 ===Original===
 “Nonsense! You are overwrought tonight; tomorrow you will think differently. I am going to send you home now, and—if I may—I will come and see you in a few days’ time.”
 
@@ -854,15 +784,13 @@ Fanny laughed irrepressibly.
 “Oh, yes, yes! They are going to fight, and one of them will be killed—all for me who am—worthless!”
 
 ===Chinese===
-“傻话！你今夜只是心绪过激；明日想法子自然两样。我这就打发人送你回家，还有——容我不揣冒昧——过几天我去瞧你。”
+“傻话！你今夜只是心绪过激；明日想法自然两样。我这就打发人送你回家，还有——容我不揣冒昧——过几天我去瞧你。”
 
 “您——您才不会乐意呢。会闹出天大的风波的——哦，我巴不得从没进过城！”
 
 “一丝风影也不会有，亲爱的。这事交托给罗克斯海斯，万无一失。”
 
 “哦，是了，是了！他们要决斗了，总有一个要送命——全为了我这个——一无是处的人！”
-
----
 
 ===Original===
 “I’ll wager my best necklet no one is killed,” said Lady Frances.

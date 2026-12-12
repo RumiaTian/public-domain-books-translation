@@ -46,9 +46,10 @@ My lord was in excellent spirits, and stayed for at least an hour in the big wit
 Robin’s elderly admirer found him out, and showed an ardent desire to know more of him. Prudence left him, murmuring compliments into one bashful ear.
 
 ===Chinese===
-周末他们回到阿灵顿街，抵达那日恰逢昆斯伯里公爵夫人（Duchess of Queensberry）殿下开盛大晚会，他们也在受邀之列。他们坐进夫人的自备马车，摆足排场地前往；一路上，夫人拿马奇勋爵私生活里的几桩趣闻细节给他们助兴。
 
-殿下的厅堂够宽敞，纵然那晚群集她府上的大批宾客也尽容得下。晶莹的枝形吊灯上灯火煌煌，浓香馥郁的花卉摆了许多，满堂之上是一派欢声絮语的嗡鸣。殿下立在楼梯口迎客，并有幸得知，她的儿子马奇勋爵竟一反常态地亲临，为这场晚会增色。
+周末他们回到阿灵顿街，抵达那日恰逢昆斯伯里公爵夫人（her Grace of Queensberry）开盛大晚会，他们也在受邀之列。他们坐进夫人的自备马车，摆足排场地前往；一路上，夫人拿马奇勋爵私生活里的几桩趣闻细节给他们助兴。
+
+公爵夫人的厅堂够宽敞，纵然那晚群集她府上的大批宾客也尽容得下。晶莹的枝形吊灯上灯火煌煌，浓香馥郁的花卉摆了许多，满堂之上是一派欢声絮语的嗡鸣。公爵夫人立在楼梯口迎客，并有幸得知，她的儿子马奇勋爵竟一反常态地亲临，为这场晚会增色。
 
 马奇勋爵兴致极佳，在大客厅里足足流连了一个钟头。在那里如此漂亮地尽了义务之后，他便退入牌室小待一阵，寻些松快。
 
@@ -100,13 +101,14 @@ Robin sank back in his chair; seeing him incapable of speech Prudence said faint
 “Fie, fie, what ignorance! And the thing’s the jest of town!﻿—but you have been at Richmond: I forget that. Why, none but Tremaine, my dear boy, of course!﻿—Tremaine of Barham! Surely you must know that!”
 
 ===Chinese===
+
 「嗐，亲爱的，他真是无与伦比！你不得不认。」普鲁登丝望见莫利纽克斯先生走近，便招呼他。「请问先生，方才到的那位气派生客是哪一位？」
 
 「怎么，你们不知道？」莫利纽克斯先生大感意外地叫道。「啊，对了，你们上礼拜不在城里。那位生客，是自打彼得森（Peterson）携卡斯莱克小姐（Miss Carslake）私奔以来我们见识过的最大一桩韵事。」他冲着罗宾发笑。「我向你担保，女士们个个为之如痴如狂。你瞧，据说这位气派的先生便是那位失踪的子爵。谁都以为这种事只有童话里才有呢。」
 
 罗宾瘫回椅中；见他已然语塞，普鲁登丝有气无力地说：「当真么，先生？那——那失踪的子爵又是谁？」
 
-「啧啧，何等地孤陋寡闻！这事可是全城的笑谈！——不过你们一直待在里士满：我忘了这一层。嗐，除了特雷梅因还能是谁，我亲爱的孩子，当然！——巴勒姆的特雷梅因！这个你们总该如何道了吧！」
+「啧啧，何等地孤陋寡闻！这事可是全城的笑谈！——不过你们一直待在里士满：我忘了这一层。嗐，除了特雷梅因还能是谁，我亲爱的孩子，当然！——巴勒姆的特雷梅因！这个你们总该知道了吧！」
 
 ===Original===
 Some dim recollection of my Lady Lowestoft’s talk flitted across Prudence’s memory. “I didn’t know there was a lost Tremaine, sir,” she said.

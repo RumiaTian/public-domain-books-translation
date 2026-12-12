@@ -8,7 +8,8 @@ The manuscript is in pencil in a stout little note book (twopence), and there it
 The lady she had grown into, the “owner of the copyright” already referred to, gives me a few particulars of this child she used to be, and is evidently a little scared by her. We should probably all be a little scared (though proud) if that portrait was dumped down in front of us as ours, and we were asked to explain why we once thought so much of ourselves as that.
 
 ===Chinese===
-「版权所有者」担保，《年轻访客》（The Young Visiters）是一位九岁女作家独立完成的小说创作。不过「努力」二字用在这里未免荒唐，只要端详一下这孩子本人那张得意洋洋的小脸，你便明白了。这可不是那种非得挑灯夜战、燃尽灯油的作家画像（事实上有书面证据表明，她每天傍晚六点就被押送上床）：这幅面孔自有一种举重若轻的气派，那份怡然自得，在严苛的人看来或许要称之为自鸣得意。这样一张脸，炮制一部杰作全不费吹灰之力。它多半恰恰是她写完一章时的神情。真正动笔的时候，我想那表情要更庄重些，牙齿紧紧咬着舌头；待写到她那爱情章节临近时，脸上便泛起一种不虔的狂喜。写作为业的同行们不难看出，她从头到尾都在盼着这一章呢。
+
+「版权所有者」担保，《年轻访客》（The Young Visiters）是一位九岁女作家独立完成的小说创作。不过「努力」二字用在这里未免荒唐，只要端详一下这孩子本人那张得意洋洋的小脸，你便明白了。这可不是那种非得挑灯夜战、燃尽灯油的作家画像（事实上有书面证据表明，她每天傍晚六点就被押送上床）：这幅面孔自有一种举重若轻的气派，那份怡然自得，在严苛的人看来或许要称之为自鸣得意。这样一张脸，炮制一部杰作全不费吹灰之力。它多半恰恰是她写完一章时的神情。真正动笔的时候，我想那表情要更庄重些，牙齿紧紧咬着舌头；待写到她那爱情章节临近时，脸上便泛起一种近乎渎神的狂喜。写作为业的同行们不难看出，她从头到尾都在盼着这一章呢。
 
 手稿是用铅笔写在一本结实的小笔记本上的（两便士一本），就这样在那儿躺了许多年，因为女作家写它时虽是九岁，如今已是成年妇人。它仿佛裹在熏衣草里，在那本矮墩墩的笔记本中静静安卧，等着哪位出版人打马经过，将它搭救出来；如今他总算来了，而且一点也不担心它在这个年头会显得「维多利亚」。其实，倘若书中对上流生活的描摹是准确的（这一点我们无从怀疑，女作家对自己的事实似乎向来笃定得很），那么那个年头的排场还真叫人吃惊。连堂堂的历史大人物都随和洒脱，比如爱德华国王（King Edward），我们笔下大约再没有比这更有人味的画像了：他「相当奢华」地出席朝会，头戴「一顶小巧而贵重的王冠」，随后便溜出去大嚼冰品。尤其看来，我们把维多利亚时代的年轻小姐想成比今日姑娘更羞怯畏缩，这可错得离奇。本书中的埃塞尔是个迷人的角色，但凡有几条汉子在场，她便能玩得尽兴；只是如今她再也难这样快快活活地一路招摇，而不惹好事之徒侧目了。「女伴监护」这个词，大概是女作家不曾听过的为数不多的体面字眼之一。
 
@@ -22,9 +23,10 @@ Except for the smirk on her face, all I can learn of her now is that she was one
 “Sometimes visitors came to the house.” Nothing much in that to us, but how consummately this child must have studied them; if you consider what she knew of them before the “viacle” arrived to take them back to the station you will never dare to spend another weekend in a house where there may be a novelist of nine years. I am sure that when you left your bedroom this child stole in, examined everything and summed you up. She was particularly curious about the articles on your dressing-table, including the little box containing a reddish powder, and she never desisted from watching you till she caught you dabbing it on your cheeks. This powder, which she spells “ruge,” went a little to her head, and it accompanies Ethel on her travels with superb effect. For instance, she is careful to put it on to be proposed to; and again its first appearance is excused in words that should henceforth be serviceable in every boudoir. “I shall put some red ruge on my face said Ethel becouse I am very pale owing to the drains in this house.”
 
 ===Chinese===
-除了她脸上那副得意相，我如今所能打听到的是：她是一个乡下小家庭的孩子，兄妹几个自编游戏，躲避家庭女教师，任世上其他一切去它的。凡是到手的东西她一概都读，包括——上下文足以证明——那个年代的成人小说。「我酷爱写作，常祷告天公变坏，这样就不必出门，可以留在家里写。」她母亲习惯在床上用早茶；有时家中来了客人，谈起上流社会的种种：提到一些叫汉普顿宫（Hampton Court）、欢乐剧院（Gaiety Theatre）和「水晶」宫（“Crystale” Palace）的地方。如今记得的差不多就这些了，可对一个心火熊熊的孩子来说已经足够。她吮了一会儿大拇指（这是我的猜测），便坐下来写她那惊人的故事了。
 
-「她母亲习惯在床上用早茶。」许多作家想必都有过类似的经历，但直到这位少女出现，谁也没发掘出其中的妙处。这事让她激动不已；于是床上用茶终于在小说里得到了它应有的位置。「第二天索尔蒂纳先生醒得相当早，发现男仆霍勒斯端着一杯茶走进来，心中大喜。哦多谢你了老兄，索尔蒂纳先生在那张昂贵的床里翻了个身说。克拉克先生快洗完澡了，老爷，霍勒斯通报道，您若有此意，我十分乐意为您放水。呃好，那就有劳了，索尔蒂纳先生说，觉得正合心意。」索尔蒂纳先生巧妙地按捺住情感，可一等到独处，便冲到埃塞尔门口：「哎我说，索尔蒂纳先生兴奋地说，我在床上喝了茶啦。」
+除了她脸上那副得意相，我如今所能打听到的是：她是一个乡下小家庭的孩子，兄妹几个自编游戏，躲避家庭女教师，任世上其他一切去它的。凡是到手的东西她一概都读，包括——上下文足以证明——那个年代的成人小说。「我酷爱写作，常祷告天公变坏，这样就不必出门，可以留在家里写。」她母亲习惯在床上用早茶；有时家中来了客人，谈起上流社会的种种：提到一些叫汉普顿宫（Hampton Court）、欢乐剧院（Gaiety Theatre）和「水晶」宫（「Crystale」 Palace）的地方。如今记得的差不多就这些了，可对一个心火熊熊的孩子来说已经足够。她吮了一会儿大拇指（这是我的猜测），便坐下来写她那惊人的故事了。
+
+「她母亲习惯在床上用早茶。」许多作家想必都有过类似的经历，但直到这位少女出现，谁也没发掘出其中的妙处。这事让她激动不已；于是床上用茶终于在小说里得到了它应有的位置。「第二天索尔蒂纳先生醒得相当早，发现男仆霍勒斯（Horace）端着一杯茶走进来，心中大喜。哦多谢你了老兄，索尔蒂纳先生在那张昂贵的床里翻了个身说。克拉克先生快洗完澡了，老爷，霍勒斯通报道，您若有此意，我十分乐意为您放水。呃好，那就有劳了，索尔蒂纳先生说，觉得这主意不错。」索尔蒂纳先生巧妙地按捺住情感，可一等到独处，便冲到埃塞尔门口：「哎我说，索尔蒂纳先生兴奋地说，我在床上喝了茶啦。」
 
 「有时家中来了客人。」在我们听来平平无奇，可这孩子准是把他们琢磨了个透；只要想想，在那辆「车子」开来送他们回车站之前，她已经对他们了如指掌，你就再也不敢在哪座宅子里度周末了——万一那儿藏着一位九岁的小说家的话。我敢肯定，你一离开卧室，这孩子便溜进去，把一切查个遍，给你下个断语。她对梳妆台上的物件尤其好奇，包括那盛着淡红色粉末的小盒，而且她会盯住你不放，直到撞见你往脸颊上拍它为止。这种她拼作「胭脂」（ruge）的粉，叫她有点上头，此后便随着埃塞尔走南闯北，效果绝佳。比如，接受求婚时她不忘先扑上它；还有，它头一回登场时，埃塞尔用了一番从此该在每间闺房里派上用场的话来作解释：「我要往脸上抹点红胭脂，埃塞尔说，因为这宅子的排水沟害得我脸色好苍白。」
 
@@ -64,9 +66,10 @@ Ethel was married in the Abbey. Her wedding dress was “a rich satin with a hum
 Poor Mr. Salteena. He was at the wedding, dressed in black and crying into his handkerchief. However he recovered to an extent and married Another and had ten children, “five of each,” none of them of course equal to Ethel’s children, of whom in a remarkably short time there were seven, which the authoress evidently considers to be the right “idear.”
 
 ===Chinese===
+
 「我的这一章就写到这里。」女作家说；我们尽可以想见她心满意足地写下这句，慢条斯理地把舌头缩了回去。
 
-埃塞尔是在大教堂里成的婚。她的婚纱是「一袭华贵的缎子，纯白底子上凸起金花图案，裙裾长长，缀着喇叭百合的花边」。「你穿上准是个迷人的景观，我的达令，他们离开店铺时，伯纳德喘着气说」，而她也确实如此，这一点我毫不怀疑。她收到许多讨人喜欢的贺礼，最贴心的一份来自她父亲，他「开出一张两英镑的支票，还答应等小牛生下来了，就给她送一头可爱的小牛犊」。这或许是全书最俏的一笔，我们人人都该向那颗想出它来的天真出神的心灵脱帽致敬。
+埃塞尔是在大教堂里成的婚。她的婚纱是「一袭华贵的缎子，纯白底子上凸起金花图案，裙裾长长，缀着马蹄莲的花边」。「你穿上准是个迷人的景观，我的达令，他们离开店铺时，伯纳德喘着气说」，而她也确实如此，这一点我毫不怀疑。她收到许多讨人喜欢的贺礼，最贴心的一份来自她父亲，他「开出一张两英镑的支票，还答应等小牛生下来了，就给她送一头可爱的小牛犊」。这或许是全书最俏的一笔，我们人人都该向那颗想出它来的天真出神的心灵脱帽致敬。
 
 可怜的索尔蒂纳先生。他出席了婚礼，一身黑衣，伏在手帕上哭泣。不过他多少恢复了过来，另娶了一位太太，生了十个孩子，「男女各半」，当然没有一个比得上埃塞尔的孩子——没过多久埃塞尔就有了七个，女作家显然认为这才是正确的「主意」。
 
@@ -76,9 +79,10 @@ It seems to me to be a remarkable work for a child, remarkable even in its lengt
 J. M. Barrie.
 
 ===Chinese===
+
 在我看来，就一个孩子而言，这是一部了不起的作品，其篇幅之长、首尾之完整也足称奇，因为孩子动笔写书，往往半途而废，就像小猫跳跃时的有始无终。这份铅笔手稿系照原样忠实刊印，未增删一字。只是原著每章都是长长一段，为方便读者起见，才作了分段。
 
-J. M. 巴里（J. M. Barrie）
+詹姆斯·马修·巴里（J. M. Barrie）
 
 ## I Quite a Young Girl / I 相当年轻的一位姑娘
 
@@ -109,8 +113,9 @@ Well said Mr. Salteena peevishly I dont know if I shall like it the bow of the r
 Perhaps my readers will be wondering why Bernard Clark had asked Mr. Salteena to stay with him. He was a lonely man in a remote spot and he liked peaple and partys but he did not know many. What rot muttered Bernard Clark as he read Mr. Salteenas letter. He was rarther a presumshious man.
 
 ===Chinese===
+
 好啊，索尔蒂纳先生说，埃塞尔，我就带你去住些日子，你瞧他居然寄给我一顶大礼帽。于是索先生打开了盒子，只见一顶最气派的大礼帽躺在里面，色泽浓郁可爱，颇像葡萄紫，帽上整整齐齐绕着一圈缎带。
-唔，索尔蒂纳先生气鼓鼓地说，不知道我喜不喜欢它，这缎带蝴蝶结太轻佻了，不合我的年纪。随后他坐下，吃了埃塞尔好心为他剥的鸡蛋。饭毕，他起身迈着胖腿蹬蹬跑上楼，大声吸着鼻子取出吸墨纸，写下了这样一封信
+唔，索尔蒂纳先生气鼓鼓地说，不知道我喜不喜欢它，这缎带蝴蝶结太轻佻了，不合我的年纪。随后他坐下，吃了埃塞尔好心为他剥的鸡蛋。饭毕，他起身准备给伯纳德·克拉克写信，迈着胖腿蹬蹬跑上楼，大声吸着鼻子取出吸墨纸，写下了这样一封信
 
 > 我一定下星期一去你那儿小住，我会带上埃塞尔·蒙蒂丘，平时都叫她蒙小姐（Miss M.）。她非常活泼漂亮。我真盼着和你一起过得快活。我喜欢在园子里刨土，我也偏爱女士们，只要她们可爱，我想这是我的天性。我不算十足的绅士，不过你几乎看不大出来，反正也没法子。我们乘 3 点 15 分的车到。
 > 你的老而珍贵的朋友
@@ -293,7 +298,8 @@ You ourght to give a ball remarked Ethel you have such large compartments.
 Yes there is room enough sighed Bernard we might try a few steps and meanwhile I might get to know a few peaple.
 
 ===Chinese===
-行李收拾停当后，索尔蒂纳先生和埃塞尔下楼用晚餐。索尔蒂纳先生穿上了全套晚礼服，因为他觉得这样才合规矩，还戴上了拍卖会上买来的红宝石袖扣。埃塞尔穿一条黄绸裙，罩着薄纱，正合时兴，脖子上挂的项链是索尔蒂纳先生送她的生日礼物。她显得又得体又漂亮，伯纳德把胳膊递给她走向餐厅时，不由长叹一声。管家明尼特早已严阵以待，站得笔直，身边站着两名穿绿丝绒制服、戴卷曲白色假发的男仆，唤作查尔斯（Charles）和霍勒斯。
+
+行李收拾停当后，索尔蒂纳先生和埃塞尔下楼用晚餐。索尔蒂纳先生穿上了全套晚礼服，因为他觉得这才是妥当的主意，还戴上了拍卖会上买来的红宝石袖扣。埃塞尔穿一条黄绸裙，罩着薄纱，正合时兴，脖子上挂的项链是索尔蒂纳先生送她的生日礼物。她显得又得体又漂亮，伯纳德把胳膊递给她走向餐厅时，不由长叹一声。管家明尼特早已严阵以待，站得笔直，身边站着两名穿绿丝绒制服、戴卷曲白色假发的男仆，唤作查尔斯（Charles）和霍勒斯。
 唔，索尔蒂纳先生舔食着甲鱼汤说，你这宅子可真够豪华的，伯纳德。
 他的朋友倦倦一笑，呷下几滴雪利酒。还算过得去吧，他答道，羞怯地瞟了埃塞尔一眼，用完饭我领你们把宅子各处走走。
 多谢多谢，索尔蒂纳先生说，对付那些刀叉已相当手忙脚乱。
@@ -325,9 +331,10 @@ Well I dont quite know said Bernard Clark it puzzles me very much but ancesters 
 Peraps it means god son said Mr. Salteena in an inteligent voice.
 
 ===Chinese===
+
 这个我也说不上来，伯纳德说，反正她就是有名。说着他走向下一幅画像。画上是个男人，胖胖的笑脸，身上斜挂一条红绶带，还有好些勋章。我的伯外公安布罗斯·富奇（Ambrose Fudge），伯纳德随口说道。
 他看着像一位地道的祖宗，埃塞尔和气地说。
-可不是嘛，伯纳德用骄傲的口气说，他其实是维多利亚女王（Queen Victoria）的阴侧之子。
+可不是嘛，伯纳德用骄傲的口气说，他其实是维多利亚女王（Queen Victoria）的左系之子。
 不会吧，埃塞尔兴奋地嚷道，可那是什么意思呀。
 呃，我也说不清，伯纳德·克拉克说，这事让我非常纳闷，不过祖宗们有时候就是变得古怪。
 兴许是教子的意思，索尔蒂纳先生用内行的口吻说。
@@ -372,9 +379,10 @@ I say said Mr. Salteena excitedly I have had some tea in bed.
 So have I replied Ethel.
 
 ===Chinese===
-第二天索尔蒂纳先生醒得相当早，发现男仆霍勒斯（Horace）端着一杯茶走进来，又惊又喜。
 
-哦多谢你了老兄，索尔蒂纳先生在那张昂贵的床里翻了个身说。克拉克先生快洗完澡了，老爷，霍勒斯通报道，您若有此意，我十分乐意为您放水。呃好，那就有劳了，索尔蒂纳先生说，觉得正合心意，霍勒斯深深鞠了一躬。
+第二天索尔蒂纳先生醒得相当早，发现男仆霍勒斯端着一杯茶走进来，又惊又喜。
+
+哦多谢你了老兄，索尔蒂纳先生在那张昂贵的床里翻了个身说。克拉克先生快洗完澡了，老爷，霍勒斯通报道，您若有此意，我十分乐意为您放水。呃好，那就有劳了，索尔蒂纳先生说，觉得这主意不错，霍勒斯深深鞠了一躬。
 
 埃塞尔，你起了没有，索尔蒂纳先生喊道。
 
@@ -448,11 +456,12 @@ You are too kind said Mr. Salteena and I dont think you will find her any troubl
 No I dont think I shall said Bernard she is a pretty girl cheerful and active. And he blushed rarther red.
 
 ===Chinese===
+
 话虽如此，伯纳德答道，不过我听说那儿还有一种学员，都是想进陆军部或大银行的。
 
 那会有帮助吗，索尔蒂纳先生急切地问。
 
-或许有用，伯纳德说，我可以给你写封荐书，给我的老朋友克林查姆伯爵，他就住在那儿，他可以给你开开蒙，同他多来往，你八成会长得体面些。
+或许有用，伯纳德说，我可以给你写封荐书，给我的老朋友克林查姆伯爵（Earl of Clincham），他就住在那儿，他可以给你开开蒙，同他多来往，你八成会长得体面些。
 
 哦，万分感谢，索尔蒂纳先生说，等安排妥了我尽快就去，只是我不在时，还要劳驾你照看埃塞尔。
 
@@ -505,9 +514,10 @@ Well said the geniul policeman my advice would be to take a cab sir.
 Oh would it said Mr. Salteena then I will do so.
 
 ===Chinese===
+
 索尔蒂纳先生只好坐了头等车，因为手脚麻利的霍勒斯抢先买好了票，还深深鞠着躬呈上《泰晤士报》和《点滴》杂志。哦，多谢了，老兄，索尔蒂纳先生用最轻快的声调说，再劳驾你去车上给我找个角落的位子，嗯？
 要是有角落的位子的话，老爷，霍勒斯答道。
-索尔蒂纳先生进了头等车厢，行李围在四周，是好心的霍勒斯仔细码放好的。其他乘客望着霍勒斯那卷曲的白色假发和绿丝绒制服，个个满眼艳羡。索尔蒂纳先生派头十足地翘起二郎腿，把皮毛毯往膝上一甩，虽说其实他已经热得够呛了。他开始觉得，这已是飞黄腾达的开端了，他轻轻拍着大衣后袋里那封信，微笑起来。到了伦敦，索尔蒂纳先生便沿主要街道信步走去，只觉得处处一派欢乐。不多时，他望见一家门上挂着大菜单的餐馆，便大着胆子走了进去。
+索尔蒂纳先生进了头等车厢，行李围在四周，是好心的霍勒斯仔细码放好的。其他乘客望着霍勒斯那卷曲的白色假发和绿丝绒制服，个个满眼艳羡。索尔蒂纳先生派头十足地翘起二郎腿，把皮毛毯往膝上一甩，虽说其实他已经热得够呛了。他开始觉得，这还只是楔子的细头儿，他轻轻拍着大衣后袋里那封信，微笑起来。到了伦敦，索尔蒂纳先生便沿主要街道信步走去，只觉得处处一派欢乐。不多时，他望见一家门上挂着大菜单的餐馆，便大着胆子走了进去。
 那是个奢华去处，满堂金饰，还有许多面镜子。好些俊男靓女已在享用精选的菜肴和名贵的酒与威士忌，场面热闹非常。索尔蒂纳先生喝了点威士忌，好让自己自在些。接着他就着乐队一支欢快圆舞曲的调子吃了些咖喱。他合着音乐打拍子，和蔼地朝侍者们微笑，心里激动得很。我可真算见世面了，他在账台付账时自言自语地咕哝。出了门，索尔蒂纳先生看见一位高个子警察。劳驾，您能指给我水晶宫怎么走吗，索尔蒂纳先生怯生生地问。
 这个嘛，和气的警察说，我劝您叫辆车，先生。
 哦，是嘛，索尔蒂纳先生说，那我就这么办。
@@ -521,11 +531,12 @@ No not exacktly replied the other my name happens to be Edward Procurio. I am ha
 What chambers asked Mr. Salteena blinking his eyes.
 
 ===Chinese===
+
 他招呼了一辆双轮马车，麻利地钻了进去。去水晶宫，他欢快地喊道，把提包抱在膝上，准备饱览这大都会的风光。一路畅快，转眼水晶宫便赫然耸现眼前。索尔蒂纳先生跳下车，付了车钱，走进这座奇妙的建筑。两个缀金辫的高大汉子把门豁然推开时，他的心怦怦直跳。里面正中是一处可爱的喷泉，四周全是小摊，可以买糖果和柠檬水，还有香水手帕和许多雅致的小玩意儿。人很多，只是没什么显赫人物。
 最后，买了两瓶香水和一些相当不错的糖果——粘了他一牙齿——索尔蒂纳先生望见一扇木门，门上钉着一块牌子，写着：通往私家套房。
 啊哈，索尔蒂纳先生心里说，这分明是我的下一步了。他扶正大礼帽，轻轻推开了门。门内是一条灯光昏暗的走廊，铺着厚实漂亮的地毯。索尔蒂纳先生四下张望，在暗处看见一位气度非凡的绅士，一身盛装晚礼服，正读着报纸，把手搁在热水管上取暖。索尔蒂纳先生踮着脚凑上前，轻轻咳了一声，因为那位绅士至今不曾理会他。直到第二声咳嗽，他才倦倦地抬起眼来。你有何贵干，他用极尊贵的嗓音问。
 索尔蒂纳先生慌张起来。是这样，我在找克林查姆伯爵，他声音发颤地开了腔，请问您会不会碰巧就是，他又毕恭毕敬地补了一句。
-不，不全是，对方答道，敝人恰好是爱德华·普罗库里奥。我有一半意大利血统，职司是内务侍从（Groom of the Chambers）。
+不，不全是，对方答道，敝人恰好是爱德华·普罗库里奥（Edward Procurio）。我有一半意大利血统，职司是内务侍从（Groom of the Chambers）。
 什么内务？索尔蒂纳先生眨着眼睛问。
 
 ===Original===
@@ -606,6 +617,7 @@ Oh yes quite gasped Mr. Salteena I have plenty in the bank and £10 in ready gol
 You see these compartments are the haunts of the Aristockracy said the earl and they are kept going by peaple who have got something funny in their family and who want to be less mere if you can comprehend.
 
 ===Chinese===
+
 > 持信人是我的一位老友，正如人们所说，出身不算十分名正言顺——其实他是一位一流屠户的儿子，不过他母亲出身清白人家，唤作格伦家的海索普斯，所以你瞧他还算不赖，而且一心想做个合乎体统的人物。可否请你在社交之道上给他开开蒙。他的细底我知道不多，但你要的情报他无疑会一一道来。我身子安好，盼你也是。哪天我必上套房去拜访你。
 > 你一如既往的忠实的朋友
 > 伯纳德·克拉克。
@@ -614,7 +626,7 @@ You see these compartments are the haunts of the Aristockracy said the earl and 
 
 你钱多吗，他问，是否打算破费一大笔。
 
-哦，有，有的是，索尔蒂纳先生喘着气说，我银行里存着不少，钱袋里还有 10 英镑的现大洋。
+哦，有，有的是，索尔蒂纳先生喘着气说，我银行里存着不少，钱袋里还有 10 英镑的金币现钱。
 
 你知道，这些套房是贵族们的出入之地，伯爵说，靠的是那些家世里有点说不清道不明、又想摆脱平庸的人来维持，你能明白吗。
 
@@ -641,10 +653,11 @@ Could I be anything at Buckingham Pallace said Mr. Salteena with flashing eyes.
 Oh well I dont quite know said the noble earl but you might perhaps gallopp beside the royal baroushe if you care to try.
 
 ===Chinese===
+
 索尔蒂纳先生双眼放光。那我可要享福了，他喊道。
 伯爵大人大声咳嗽一声。受训期间不得结婚，他语气坚定地说。
 哦，我用不着结，多谢，索尔蒂纳先生说。
-你还必须选定一门职业，伯爵大人说，因为你的课业将随之处变动。
+你还必须选定一门职业，伯爵大人说，因为你的课业将随之变动。
 我能在白金汉宫谋个差事吗，索尔蒂纳先生目光灼灼地问。
 哦，这个我说不准，高贵的伯爵说，不过你要是愿意一试，或许可以跟在王家四轮马车旁边策马疾驰。
 
@@ -657,8 +670,9 @@ Mr. Salteena glanced at his rarther fat legs and sighed.
 Well I must go out now and call on a few Dowigers said his Lordship picking up his elegent top hat. Well au revoir he added with a good french accent.
 
 ===Chinese===
+
 哦，我太愿意了，索尔蒂纳先生喊道，我顶喜欢新鲜空气和王室贵人了。
-好啊，伯爵会心一笑说，我可以去跟威尔士亲王打个招呼，我跟他相当有交情。
+好啊，伯爵会心一笑说，我可以去跟威尔士亲王（Prince of Wales）打个招呼，我跟他相当有交情。
 不会吧，真的吗，索尔蒂纳先生喘着气说。
 可不是真的嘛，伯爵随口说，一旦定了让你随王家车驾骑行，你就得立刻去量制几条丝绒灯笼裤。
 索尔蒂纳先生看了看自己相当肥胖的双腿，叹了口气。
@@ -822,11 +836,12 @@ The Earl of Clincham and Lord Hyssops calmly replied the earl gently nudging Mr.
 Then the portles divided and their names were shouted in chorus by countless domesticks. The sumshious room was packed with men of a noble nature dressed like the earl in satin knickerboccers etc and with ladies of every hue with long trains and jewels by the dozen. You could hardly moove in the gay throng. Dukes were as nought as there were a good lot of princes and Arch Dukes as it was a very superier levie indeed. The earl and Mr. Salteena struggled through the crowd till they came to a platform draped with white velvit. Here on a golden chair was seated the prince of Wales in a lovely ermine cloak and a small but costly crown. He was chatting quite genially with some of the crowd.
 
 ===Chinese===
+
 那我就放心了，索尔蒂纳先生说，我不比从前灵便了，袜带也勒得有点紧。
 
 有时我们也谈谈法律和政治，伯爵说，要是女王陛下有那个兴致的话。
 
-正这时，那座富丽堂皇的建筑映入眼帘，一见黑压压的人群，索尔蒂纳先生舔了舔发干的嘴唇。四周尽是满载达官显贵的马车，栏杆外站着高大的近卫骑兵，拦住那些专程来看贵族车马喧腾的平头百姓。克林查姆勋爵开始左顾右盼地点头致意，向朋友们举一举三角帽。马车终于停在大门前，四下里一片欢声笑语。两名高大的近卫骑兵利落地拉开车门，其中一位还好心替车夫收了车钱。索尔蒂纳先生跟着伯爵大人走上宏伟的台阶，极力想让自己觉得像回了家一样自在。这时，一个穿红色束腰军衣、戴一顶黑色天鹅绒苏格兰软帽的威武家伙从人群中抢上一步，高声通报：请问尊姓大名。
+正这时，那座富丽堂皇的建筑映入眼帘，一见黑压压的人群，索尔蒂纳先生舔了舔发干的嘴唇。四周尽是满载达官显贵的马车，栏杆外站着高大的近卫骑兵，拦住那些专程来看贵族车马喧腾的平头百姓。克林查姆勋爵开始左顾右盼地点头致意，向朋友们举一举三角帽。马车终于停在大门前，四下里一片欢声笑语。两名高大的近卫骑兵利落地拉开车门，其中一位还好心地给车夫打了赏。索尔蒂纳先生跟着伯爵大人走上宏伟的台阶，极力想让自己觉得像回了家一样自在。这时，一个穿红色束腰军衣、戴一顶黑色天鹅绒苏格兰软帽的威武家伙从人群中抢上一步，高声通报：请问尊姓大名。
 
 克林查姆伯爵和海索普斯勋爵，伯爵从容应道，轻轻推了推索尔蒂纳先生，示意他要拿得住派头。索尔蒂纳先生点了点头，朝那侍从眨了眨眼，仿佛是说一切妥帖，随后他和伯爵把三角帽挂上两个衣帽钩。这边走，一个低沉的声音喊道，又出来一名仆役，穿着浆硬的白色马裤、长筒靴，绿天鹅绒上衣扎一条皮带，头上还是一顶锃亮的大礼帽。他们跟着这位老兄穿过数不清的走廊，最后来到一扇对开的大门前。伯爵捻着小胡子，用白手套拍着腿，镇定自若。索尔蒂纳先生汗出如浆，又紧了紧袜带，以防万一。
 
@@ -950,6 +965,7 @@ Well now I must get along back to the levie announced the prince putting on his 
 The earl was soon mingling gaily in a set of lancers but Mr. Salteena dare not because of his trousers. However he sat on a velvit chair and quite enjoyed over hearing the intelligent conversation of the prime minister. And now we will leave our hero enjoying his glimpse of high life and return to Ethel Monticue.
 
 ===Chinese===
+
 哦是嘛，亲王眨眨眼睛说，那我可以留意留意。
 
 我提议，若是有空缺，他不妨去试那份跟在王家四轮马车后面小跑的差事，伯爵说。
@@ -960,7 +976,7 @@ The earl was soon mingling gaily in a set of lancers but Mr. Salteena dare not b
 
 好了，现在我得回朝会上去了，亲王宣布道，重新戴上王冠，我已经约好和格林尼治大公夫人（Arch Duchess of Greenwich）跳一支圆舞曲，这正是她最爱的调子。说罢他们便折回大厅，只见贵族们正欢快地旋转起舞，而较为严肃的人士，比如首相和海军上将们，正一面吃着冰品，一面低声热烈地谈论着法律。
 
-伯爵很快便欢畅地汇入一组兰西舞中，索尔蒂纳先生却因为裤子的缘故不敢下场。不过他坐在一把天鹅绒椅子上，偷听首相充满智慧的谈话，倒也自得其乐。现在，我们就把主人公留在这里，让他继续领略上流生活的风光，回头再说埃塞尔·蒙蒂丘。
+伯爵很快便欢畅地汇入一组兰谢舞中，索尔蒂纳先生却因为裤子的缘故不敢下场。不过他坐在一把天鹅绒椅子上，偷听首相充满智慧的谈话，倒也自得其乐。现在，我们就把主人公留在这里，让他继续领略上流生活的风光，回头再说埃塞尔·蒙蒂丘。
 
 ## VII Bernards Idear / VII 伯纳德的主意
 
@@ -1034,7 +1050,8 @@ Come along Ethel cried Bernard this sounds alright eh.
 Oh quite said Ethel with a beaming smile.
 
 ===Chinese===
-一位金发碧眼、系着蕾丝围裙的漂亮太太翻了翻簿子，赶紧答道，有的先生，一楼有两间极好的，9 号和 10 号。
+
+一位金发碧眼、系着蕾丝围裙的漂亮太太翻了翻簿子，赶紧答道，有的先生，二楼有两间极好的，9 号和 10 号。
 
 谢谢，伯纳德说，要是您不反对，我们这就上去。
 
@@ -1090,7 +1107,8 @@ Well dress in your best he muttered.
 Ethel skipped into her bedroom and arrayd herself in a grass green muslin of decent cut a lace scarf long faun colored kid gloves and a muslin hat to correspond. She carried a parasole in one hand also a green silk bag containing a few stray hair pins a clean handkerchief five shillings and a pot of ruge in case. She looked a dainty vishen with her fair hair waving in the breeze and Bernard bit his lips rarther hard for he could hardly contain himself and felt he must marry Ethel soon. He looked a handsome sight himself in some exquisite white trousers with a silk shirt and a pale blue blazer belt and cap. He wore this in honour of the earl who had been to Cambridge in his youth and so had Bernard Clark.
 
 ===Chinese===
-大约一星期之后，伯纳德·克拉克（Bernard Clark）说道，我说埃塞尔（Ethel），我们不妨去拜访一下我的朋友克林查姆伯爵（Earl of Clincham）。
+
+大约一星期之后，伯纳德·克拉克说道，我说埃塞尔，我们不妨去拜访一下我的朋友克林查姆伯爵。
 
 哦好啊，去呀，埃塞尔嚷道，她对任何新奇的冒险都跃跃欲试，我巴不得见见那位大人呢。
 
@@ -1098,7 +1116,7 @@ Ethel skipped into her bedroom and arrayd herself in a grass green muslin of dec
 
 那就穿上你最好的衣裳吧，他咕哝道。
 
-埃塞尔蹦蹦跳跳地进了卧室，把自己打扮起来：一件剪裁得体的草绿色细麻纱裙、一条蕾丝披巾、长长的浅黄褐色小山羊皮手套，还有一顶相配的细麻纱帽。她一手拿着阳伞，还挎着一只绿色丝绸提包，里面装着几枚散落的发夹、一块干净手帕、五先令，另有一盒胭脂以备不时之需。她的金发在微风中飘拂，看上去真像个娇美的小仙子，伯纳德把嘴唇咬得相当用力，因为他几乎按捺不住自己，觉得必须赶紧娶埃塞尔为妻。他自己也显得仪表堂堂，穿一条精美的白裤子，着一件丝绸衬衫，系一条浅蓝色腰带，戴一顶浅蓝色便帽。他这样穿戴是为了向伯爵致敬，伯爵年轻时上过剑桥，伯纳德·克拉克也是。
+埃塞尔蹦蹦跳跳地进了卧室，把自己打扮起来：一件剪裁得体的草绿色细麻纱裙、一条蕾丝披巾、长长的浅黄褐色小山羊皮手套，还有一顶相配的细麻纱帽。她一手拿着阳伞，还挎着一只绿色丝绸提包，里面装着几枚散落的发夹、一块干净手帕、五先令，另有一盒胭脂以备不时之需。她的金发在微风中飘拂，看上去真像个娇美的小仙子，伯纳德把嘴唇咬得相当用力，因为他几乎按捺不住自己，觉得必须赶紧娶埃塞尔为妻。他自己也显得仪表堂堂，穿一条精美的白裤子，着一件丝绸衬衫，穿一件浅蓝色西装夹克、系同色腰带、戴同色便帽。他这样穿戴是为了向伯爵致敬，伯爵年轻时上过剑桥，伯纳德·克拉克也是。
 
 ===Original===
 At last they found themselves in the entrance hall of the Crystale palace and speedily made their way to the privite compartments. Edward Procurio was walking up and down the passage looking dark and mystearious as usual.
@@ -1114,7 +1132,8 @@ Oh yes he is in responded Procurio and to the best of my belief giving a party.
 Indeed ejaculated Bernard we have come in the nick of time Ethel he added. Yes said Ethel in an excited tone.
 
 ===Chinese===
-不久他们便来到了水晶宫（Crystale Palace）的门厅，快步朝私家套房走去。爱德华·普罗库里奥（Edward Procurio）正在走廊里踱来踱去，像往常一样面色阴沉、神秘兮兮。
+
+不久他们便来到了水晶宫的门厅，快步朝私家套房走去。爱德华·普罗库里奥正在走廊里踱来踱去，像往常一样面色阴沉、神秘兮兮。
 
 伯爵大人在家吗，伯纳德·克拉克快活地喊道。
 
@@ -1140,9 +1159,10 @@ Fairly so so responded the Earl do you live in London he added in a loud tone as
 Well no I dont said Ethel my home is really in Northumberland but I am at present stopping with Mr. Clark at the Gaierty Hotel she continud in a somewhat showing off tone.
 
 ===Chinese===
+
 接着他们按响了门铃，门一下子开了。屋里传出阵阵笑声和滑稽歌曲的声音，转眼间他们已置身于挤满人的客厅。满屋子全是各路名流，一位胖乎乎的、面色和善的公爵夫人正唱着一支欢快的歌，引得众人乐不可支。伯爵一见两位新客，便大步迎上前来。喂，伯纳德老伙计，他喊道，真是荣幸，你又带了谁来呀，他瞥了埃塞尔一眼，补充道。
 
-哦，这位是蒙蒂丘小姐（Miss Monticue），伯纳德说，要不要我来介绍一下——
+哦，这位是蒙蒂丘小姐，伯纳德说，要不要我来介绍一下——
 
 有劳了，伯爵用和蔼可亲的口气说道，伯纳德赶紧行了引见之礼。埃塞尔开始了一番妙趣横生的交谈，伯纳德则踱了开去，看看能否在人群里找到什么朋友。
 
@@ -1150,7 +1170,7 @@ Well no I dont said Ethel my home is really in Northumberland but I am at presen
 
 还算过得去吧，伯爵答道，你住在伦敦吗，他又提高嗓门补了一句，因为这时有人正在钢琴上弹一首很难的曲子。
 
-这个嘛，不，埃塞尔说，我的家其实是在诺森伯兰（Northumberland），不过眼下我正跟克拉克先生一起住在盖尔蒂饭店（Gaierty Hotel），她用几分炫耀的口气继续说道。
+这个嘛，不，埃塞尔说，我的家其实是在诺森伯兰（Northumberland），不过眼下我正跟克拉克先生一起住在盖尔蒂饭店，她用几分炫耀的口气继续说道。
 
 ===Original===
 Oh I see said the earl well shall I introduce you to a few of my friends.
@@ -1166,15 +1186,16 @@ Hush cried the Earl it is a title bestowd recently by my friend the Prince of Wa
 Yes indeed murmered Mr. Salteena deeply flabbergasted by the ready wit of the earl.
 
 ===Chinese===
+
 哦，原来如此，伯爵说，那要不要我引你去见见我的几位朋友。
 
 哦拜托了，埃塞尔说着，娇俏地朝鼻子吹了口气。
 
 伯爵消失在闹哄哄的人群里，不一会儿领着一位中年绅士回来了。这位是海索普斯勋爵（Lord Hyssops），他说，我的朋友蒙蒂丘小姐，他和蔼地补充道。
 
-埃塞尔的脸变成了暗黄色。海索普斯勋爵，她声音微弱地说，这不是索尔蒂纳先生（Mr. Salteena）吗，我很熟悉他呀。
+埃塞尔的脸变成了暗黄色。海索普斯勋爵，她声音微弱地说，这不是索尔蒂纳先生吗，我很熟悉他呀。
 
-嘘，伯爵喊道，这个封号是前不久我朋友威尔士亲王（Prince of Wales）赐的。
+嘘，伯爵喊道，这个封号是前不久我朋友威尔士亲王赐的。
 
 是啊，正是，索尔蒂纳先生喃喃道，被伯爵的机敏彻底镇住了。
 
@@ -1260,7 +1281,8 @@ Be a man said Ethel in a gentle whisper and I shall always think of you in a war
 Well half a loaf is better than no bread responded Mr. Salteena in a gloomy voice and just then the earl reappeard with a very brisk lady in a tight silk dress whose name was called Lady Gay Finchling and her husband was a General but had been dead a few years. So this is Miss Monticue she began in a rarther high voice. Oh yes said Ethel and Mr. Salteena wiped the foaming dew from his forehead. Little did Lady Gay Finchling guess she had just disturbed a proposal of marrage.
 
 ===Chinese===
-这简直是酷刑啊，索尔蒂纳先生喊道，一把抓住桌子，没有你，我的一生就只剩酸葡萄和尘土了。
+
+这简直是酷刑啊，索尔蒂纳先生喊道，一把抓住桌子，没有你，我的一生就只剩酸葡萄与灰烬了。
 
 拿出点男子气概来，埃塞尔温柔地低声说，我会永远怀着温暖的心情怀想起你的。
 
@@ -1276,13 +1298,14 @@ Most cried Ethel I suppose you often come she added in a tone of envy to Lady Ga
 Pretty often said Lady G. F. well goodbye as I see you are in a hurry to be off and she dashed off towards the refreshment place.
 
 ===Chinese===
+
 伯爵不时插进来说上几句，盖伊·芬奇林夫人又讲了几个颇为风趣的段子给宴会助兴。这时伯纳德·克拉克走了过来，说他们该告辞了。
 
 那么，再见了，克林查姆，他说，我得说这场宴会我尽兴极了，我看堪称一道上等的回锅菜，你说呢，埃塞尔。
 
 可不是嘛，埃塞尔喊道，想必您常来吧，她又朝盖伊·芬奇林夫人补了一句，语气里带着羡慕。
 
-常来常来，盖·芬夫人（Lady G. F.）说，那么再见了，瞧你们急着要走，说罢她一阵风似的朝茶点部奔去了。
+常来常来，盖·芬夫人说，那么再见了，瞧你们急着要走，说罢她一阵风似的朝茶点部奔去了。
 
 ===Original===
 Goodbye Ethel said poor Mr. Salteena in a spasam and he seized hold of her hand you will one day rue your wicked words farewell he repeated emphatically.
@@ -1294,7 +1317,8 @@ Please dont mention it cried the earl well goodbye Bernard he added I shall look
 Yes do muttered Bernard always welcome Clincham old boy he added placing his blue crickit cap on his head and so saying he and Ethel left the gay scene and once more oozed fourth into the streets of London.
 
 ===Chinese===
-再见了，埃塞尔，可怜的索尔蒂纳先生说着，浑身一阵痉挛，一把抓住她的手，终有一天你会为你这些狠心话后悔的，永别了，他又郑重其事地重了一遍。
+
+再见了，埃塞尔，可怜的索尔蒂纳先生说着，浑身一阵痉挛，一把抓住她的手，终有一天你会为你这些狠心话后悔的，永别了，他又郑重其事地重复了一遍。
 
 哦，好吧，再见，埃塞尔心不在焉地说，随后转向伯爵道，我今晚玩得痛快极了，谢谢您。
 
@@ -1422,9 +1446,10 @@ Oh I say gasped Bernard and laying the dainty burden on the grass he dashed to t
 She soon came to and looked up with a sickly smile Take me back to the Gaierty hotel she whispered faintly.
 
 ===Chinese===
+
 哦伯纳德，埃塞尔喃喃道，这太突然了。
 
-不不，伯纳德喊道，索性快刀斩乱麻，在她娇美的脸上狠狠地吻了下去。我未来的新娘，他喃喃地念了好几遍。
+不不，伯纳德喊道，索性一把抓住牛角，在她娇美的脸上狠狠地吻了下去。我未来的新娘，他喃喃地念了好几遍。
 
 埃塞尔听着这些神秘的字眼，喜得浑身发颤。
 
@@ -1477,7 +1502,8 @@ Having posted heaps of these and got several replies Ethel began to order her we
 You will indeed be a charming spectacle my darling gasped Bernard as they left the shop. Then they drove to the tailor where Bernard ordered an elligant black suit with coat tails lined with crimson satin and a pale lavender tie and an opera hat of the same hue and he intended to wear violets in his buttonholes also his best white spats diamond studs and a few extras of costly air. They both ordered a lot of new clothes besides and Bernard gave Ethel a very huge tara made of rubies and diamonds also two rich bracelets and Ethel gave him a brand new trunk of shiny green leather. The earl of Clincham sent a charming gift of some hem stitched sheets edged with real lace and a photo of himself in a striking attitude. Mr. Salteena sent Ethel a bible with a few pious words of advice and regret and he sent Bernard a very handy little camp stool. Ethels parents were too poor to come so far but her Mother sent her a gold watch which did not go but had been some years in the family and her father provided a cheque for £2 and promised to send her a darling little baby calf when ready. Then they ordered the most splendid refreshments they had tea and coffie and sparkling wines to drink also a lovly wedding cake of great height with a sugar angel at the top holding a sword made of almond paste. They had countless cakes besides also ices jelly merangs jam tarts with plenty of jam on each some cold tongue some ham with salid and a pig’s head done up in a wondrous manner. Ethel could hardly contain herself as she gazed at the sumpshious repast and Bernard gave her a glass of rich wine while he imbibed some whiskey before going to bed. Ethel got speedilly into her bed for the last time at the dear old Gaierty and shed a few salt tears thinking of her past life but she quickly cheerd up and began to plan about how many children she would have. I hope I shall have a good lot she thourght to herself and so saying fell into repose.
 
 ===Chinese===
-发出一大摞请柬、收到若干回信之后，埃塞尔开始订做她的婚纱，花了不老少钱。她选了一袭华贵的缎子，纯白底子上凸起金花图案，裙裾长长，缀着喇叭百合的花边。头纱是纯蕾丝的，配一顶香橙花冠。捧花她定的是白雏菊、圣约瑟夫百合和香橙花，用浅蓝色缎带扎起。
+
+发出一大摞请柬、收到若干回信之后，埃塞尔开始订做她的婚纱，花了不老少钱。她选了一袭华贵的缎子，纯白底子上凸起金花图案，裙裾长长，缀着马蹄莲的花边。头纱是纯蕾丝的，配一顶香橙花冠。捧花她定的是白雏菊、圣约瑟夫百合和香橙花，用浅蓝色缎带扎起。
 你穿上准是个迷人的景观，我的达令，他们离开店铺时，伯纳德喘着气说。随后他们驱车去了裁缝铺，伯纳德订做了一套考究的黑礼服，燕尾衬着猩红的缎子，配一条浅紫色领带和一顶同色的歌剧帽，他还打算在扣眼里插上紫罗兰，再配上他最好的白色鞋罩、钻石袖扣，以及几样贵气十足的零碎。两人另外还订了一大堆新衣裳，伯纳德送给埃塞尔一顶十分硕大的冠冕，由红宝石和钻石镶成，还有两只华贵的手镯；埃塞尔则送他一只崭新的、绿皮锃亮的大衣箱。克林查姆伯爵送来一件讨喜的贺礼：几条饰着真蕾丝的抽丝边床单，外加一张他本人姿势动人的照片。索尔蒂纳先生送给埃塞尔一部《圣经》，附了几句虔诚的忠告与遗憾；送给伯纳德的则是一只十分轻便好用的小行军凳。埃塞尔的父母太穷，来不了这么远，她母亲寄来一块金表——虽然不走了，但在家里传了好些年——她父亲则开出一张两英镑的支票，还答应等小牛生下来了，就给她送一头可爱的小牛犊。随后他们又订下最丰盛的茶点：有茶、咖啡和汽酒可喝，还有一只高耸入云的可爱结婚蛋糕，顶上立着一位糖做的天使，手持一柄杏仁膏制的宝剑。此外还有数不清的糕饼、冰品、果冻、蛋白酥皮、果酱馅饼——每只上面都堆足了果酱——冷牛舌、火腿配沙拉，还有一颗以奇妙方式烹制的猪头。埃塞尔望着这满桌盛馔，几乎按捺不住自己，伯纳德递给她一杯醇酒，自己则在就寝前灌了些威士忌。埃塞尔赶紧张罗着在亲爱的老盖尔蒂最后一次上了床，想起往昔岁月，洒下几滴咸泪，但她很快又打起了精神，开始盘算自己会有多少孩子。但愿能有一大窝，她暗自思量，想着想着便沉入了梦乡。
 
 ## XI The Wedding / XI 婚礼
@@ -1486,7 +1512,8 @@ You will indeed be a charming spectacle my darling gasped Bernard as they left t
 The Abbey was indeed thronged next day when Ethel and Bernard cantered up in a very fine carrage drawn by two prancing steeds who foamed a good deal. In the porch stood several clean altar boys who conducted the lucky pair up the aile while the organ pealed a merry blast The mighty edifice was packed and seated in the front row was the Earl of Clincham looking very brisk as he was going to give Ethel away at the correct moment. Beside him sat Mr. Salteena all in black and looking bitterly sad and he ground his teeth as Ethel came marching up. There were some merry hymns and as soon as Ethel and Bernard were one the clergyman began a sermon about Adam and Eve and the serpent and Mr. Salteena cried into his large handkerchief and the earl kept on nudging him as his sniffs were rarther loud. Then the wedding march pealed fourth and doun the church stepped Ethel and Bernard as husband and wife. Into the cab they got and speedelly dashed off to the Gaierty. The wedding refreshments were indeed a treat to all and even Mr. Salteena cheered up when he beheld the wedding cake and sparkling wines. Then the earl got up and made a very fine speech about marrage vows and bliss and he quoted several good bits from the bible which got a lot of applause. Bernard replied in good round terms. I thank your lordship for those kind remarks he said in clear tones I expect we shall be as happy as a lark and I hope you will all be ditto some day. Here Here muttered a stray lady in the crowd and down sat Bernard while Ethel went up to change her wedding garment for a choice pink velvit dress with a golden gurdle and a very chick tocque. Bernard also put on a new suit of blue stripe and some silk socks and clean under clothing. Hurah hurah shouted the guests as the pair reappeard in the aforesaid get ups. Then everybody got a bag of rice and sprinkled on the pair and Mr. Salteena sadly threw a white tennis shoe at them wiping his eyes the while. Off drove the happy pair and the guests finished up the food. The happy pair went to Egypt for there Honymoon as they thought it would be a nice warm spot and they had never seen the wondrous land. Ethel was a bit sick on the boat but Bernard braved the storm in manly style. However Ethel had recovered by the time they got to Egypt and here we will leave them for a merry six weeks of bliss while we return to England.
 
 ===Chinese===
-第二天，教堂里果然挤满了人，这时埃塞尔和伯纳德乘着一辆十分漂亮的车子嘚嘚而来，拉车的是两匹腾跃的骏马，口沫飞溅。门廊里站着几名干净利落的祭坛侍童，引着这对幸运儿沿通道步上前去，风琴正奏出欢快的乐声。那宏伟的殿堂座无虚席，前排就座的是克林查姆伯爵，他看上去神采奕奕，因为到了恰当的时刻，他要把埃塞尔交到新郎手里。他身旁坐着索尔蒂纳先生，一身黑衣，神情悲苦，埃塞尔款款走上前来时，他把牙咬得咯咯响。唱了几支欢快的赞美诗，埃塞尔和伯纳德刚一结为一体，牧师便开始布道，讲亚当、夏娃和蛇，索尔蒂纳先生伏在大手帕里哭泣，伯爵不停地用胳膊肘捣他，因为他抽鼻子的声音实在够响的。接着婚礼进行曲轰然奏响，埃塞尔和伯纳德以夫妻之身步下教堂。两人钻进马车，一溜烟奔往盖尔蒂。婚礼茶点着实让所有人一饱口福，连索尔蒂纳先生一见结婚蛋糕和气泡翻涌的美酒，也打起了精神。接着伯爵起身，就婚誓与幸福发表了一通极精彩的演说，还从《圣经》里引了几段好文字，赢得掌声一片。伯纳德以干脆响亮的话作答。多谢大人这番美言，他口齿清朗地说，我料想我们会快活得像云雀一样，也盼望诸位有朝一日同样如此。好哇好哇，人群里一位不知哪来的太太低声应和，伯纳德落了座，埃塞尔则上楼去换下婚纱，改穿一件精美的粉色丝绒裙，束金色腰带，戴一顶非常俏皮的短发小帽。伯纳德也换上一套蓝条纹新衣、丝袜和干净的内衣。两人以上述行头重新露面时，宾客们高呼万岁万岁。随后人人都拿到一袋米，撒在这对新人身，索尔蒂纳先生哀哀地朝他们扔去一只白色网球鞋，一边还抹着眼睛。幸福的一对驱车而去，宾客们把茶点吃了个精光。这幸福的一对去埃及度蜜月，因为他们觉得那是个温暖的好去处，而且那片神奇的土地他们还不曾见过。埃塞尔在船上有点晕船，伯纳德则以男子汉的气派顶住了风浪。不过抵达埃及时埃塞尔已经复原，我们且把他们留在这儿，让他们快快活活地享受六周的极乐，自己则回英格兰去。
+
+第二天，教堂里果然挤满了人，这时埃塞尔和伯纳德乘着一辆十分漂亮的车子嘚嘚而来，拉车的是两匹腾跃的骏马，口沫飞溅。门廊里站着几名干净利落的祭坛侍童，引着这对幸运儿沿通道步上前去，风琴正奏出欢快的乐声。那宏伟的殿堂座无虚席，前排就座的是克林查姆伯爵，他看上去神采奕奕，因为到了恰当的时刻，他要把埃塞尔交到新郎手里。他身旁坐着索尔蒂纳先生，一身黑衣，神情悲苦，埃塞尔款款走上前来时，他把牙咬得咯咯响。唱了几支欢快的赞美诗，埃塞尔和伯纳德刚一结为一体，牧师便开始布道，讲亚当、夏娃和蛇，索尔蒂纳先生伏在大手帕里哭泣，伯爵不停地用胳膊肘捣他，因为他抽鼻子的声音实在够响的。接着婚礼进行曲轰然奏响，埃塞尔和伯纳德以夫妻之身步下教堂。两人钻进马车，一溜烟奔往盖尔蒂。婚礼茶点着实让所有人一饱口福，连索尔蒂纳先生一见结婚蛋糕和气泡翻涌的美酒，也打起了精神。接着伯爵起身，就婚誓与幸福发表了一通极精彩的演说，还从《圣经》里引了几段好文字，赢得掌声一片。伯纳德以干脆响亮的话作答。多谢大人这番美言，他口齿清朗地说，我料想我们会快活得像云雀一样，也盼望诸位有朝一日同样如此。好哇好哇，人群里一位不知哪来的太太低声应和，伯纳德落了座，埃塞尔则上楼去换下婚纱，改穿一件精美的粉色丝绒裙，束金色腰带，戴一顶非常俏皮的短发小帽。伯纳德也换上一套蓝条纹新衣、丝袜和干净的内衣。两人以上述行头重新露面时，宾客们高呼万岁万岁。随后人人都拿到一袋米，撒在这对新人身上，索尔蒂纳先生哀哀地朝他们扔去一只白色网球鞋，一边还抹着眼睛。幸福的一对驱车而去，宾客们把茶点吃了个精光。这幸福的一对去埃及度蜜月，因为他们觉得那是个温暖的好去处，而且那片神奇的土地他们还不曾见过。埃塞尔在船上有点晕船，伯纳德则以男子汉的气派顶住了风浪。不过抵达埃及时埃塞尔已经复原，我们且把他们留在这儿，让他们快快活活地享受六周的极乐，自己则回英格兰去。
 
 ## XII How It Ended / XII 结局
 
@@ -1526,8 +1553,9 @@ The Earl soon got tired of his sickly daughters and his wife had a savage temper
 So now my readers we will say farewell to the characters in this book.
 
 ===Chinese===
+
 伯纳德·克拉克是我们的朋友里最幸福的一个，他至死不渝地爱着埃塞尔，埃塞尔也至死不渝地爱着他，他们还有一栋漂亮的房子。
 
-伯爵很快就对两个病秧秧的女儿腻烦了，加上妻子脾气火爆，他便想同她离婚再作打算，但几番尝试之后作罢了，决意把这事当作一种苦修奉献上去。
+伯爵很快就对两个病恹恹的女儿腻烦了，加上妻子脾气火爆，他便想同她离婚再作打算，但几番尝试之后便打消了这个主意，决意把这事当作一种苦修奉献上去。
 
 那么至此，各位读者，我们就要向书中的人物们道别了。

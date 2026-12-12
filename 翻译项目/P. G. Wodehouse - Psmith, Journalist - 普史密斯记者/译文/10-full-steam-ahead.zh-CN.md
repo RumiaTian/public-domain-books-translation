@@ -85,13 +85,14 @@ Billy Windsor sat down, and lit his pipe.
 “What we want most,” he said thoughtfully, “is some big topic. That’s the only way to get a paper going. Look at *Everybody’s Magazine*. They didn’t amount to a row of beans till Lawson started his ‘Frenzied Finance’ articles. Directly they began, the whole country was squealing for copies. *Everybody’s* put up their price from ten to fifteen cents, and now they lead the field.”
 
 ===Chinese===
+
 两人走进里间办公室。普史密斯摘下帽子，脱了外衣。
 
 「好了，重新开工。」他说。「第五大道的闲逛者（flaneur）普史密斯就此退场。顶替他上场的，是头脑冷静的副主编普史密斯。劳驾给我指派一件活儿吧，温莎同志。我嚼着嚼子，早已按捺不住。」
 
 比利·温莎坐下，点了烟斗。
 
-「我们现在最需要的，」他若有所思地说，「是某个大题目。这是把一张报纸办活的唯一法门。瞧瞧《人人杂志》（Everybody’s Magazine）。在劳森（Lawson）开始写他的《疯狂金融》（Frenzied Finance）系列文章之前，他们不值一排豆子。文章一开张，全国都嗷嗷叫着抢购。《人人》把定价从十分涨到十五分，如今领跑整个行业。」
+「我们现在最需要的，」他若有所思地说，「是某个大题目。这是把一张报纸办活的唯一法门。瞧瞧《人人杂志》（Everybody』s Magazine）。在劳森（Lawson）开始写他的《疯狂金融》（Frenzied Finance）系列文章之前，他们不值一排豆子。文章一开张，全国都嗷嗷叫着抢购。《人人》把定价从十分涨到十五分，如今领跑整个行业。」
 
 ===Original===
 “The country must squeal for *Cosy Moments*,” said Psmith firmly. “I fancy I have a scheme which may not prove wholly scaly. Wandering yesterday with Comrade Jackson in a search for Fourth Avenue, I happened upon a spot called Pleasant Street. Do you know it?”

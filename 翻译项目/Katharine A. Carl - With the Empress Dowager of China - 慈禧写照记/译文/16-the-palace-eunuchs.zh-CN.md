@@ -1,4 +1,4 @@
-## XIV The Palace Eunuchs / 十四 宫中太监
+## XIV The Palace Eunuchs / 第十四章 宫中太监
 
 ===Original===
 The internal affairs of the Palace are managed by eunuchs, among whom there are all grades, all sorts and conditions. Some are clever literati given to study; some have the polished, insinuating manners of the courtier; some have a Mandarin rank of high degree; some are menials. There are actors and singers, cooks and gardeners, teachers and pupils, writers and readers. They occupy all sorts of positions, from Their Majesties’ bodyguard to gatekeepers. In this hierarchy, Their Majesties’ Chief Eunuchs held the first place. Under each of these there are six eunuchs of high rank, all exceptionally clever, who have raised themselves to the positions they occupy in the Palace by their own efforts or by some special qualification.

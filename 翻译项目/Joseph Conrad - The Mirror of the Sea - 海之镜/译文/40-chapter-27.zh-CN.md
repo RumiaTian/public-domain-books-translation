@@ -22,7 +22,7 @@ The temper of the ruler of the ocean has changed. Each gust of the clouded mood 
 To see! to see!—this is the craving of the sailor, as of the rest of blind humanity. To have his path made clear for him is the aspiration of every human being in our beclouded and tempestuous existence. I have heard a reserved, silent man, with no nerves to speak of, after three days of hard running in thick southwesterly weather, burst out passionately: "I wish to God we could get sight of something!"
 
 ===Chinese===
-看见！看见！——这是水手的渴望，也是所有盲目的人类共同的渴望。让前方的道路变得清晰可见，是每一个身处我们这阴云密布、风暴肆虐的存在中的人的夙愿。我曾听过一个沉默寡言、几乎没有神经可言的人，在浓重的西南天气中连续苦跑了三天之后，突然爆发出一声激烈的呐喊："老天保佑，哪怕让我们看见什么东西也好！"
+看见！看见！——这是水手的渴望，也是所有盲目的人类共同的渴望。让前方的道路变得清晰可见，是每一个身处我们这阴云密布、风暴肆虐的存在中的人的夙愿。我曾听过一个沉默寡言、从不神经紧张的人，在浓重的西南天气中连续苦跑了三天之后，突然爆发出一声激烈的呐喊：“老天保佑，哪怕让我们看见什么东西也好！”
 
 ===Original===
 We had just gone down below for a moment to commune in a battened-down cabin, with a large white chart lying limp and damp upon a cold and clammy table under the light of a smoky lamp. Sprawling over that seaman's silent and trusted adviser, with one elbow upon the coast of Africa and the other planted in the neighbourhood of Cape Hatteras (it was a general track-chart of the North Atlantic), my skipper lifted his rugged, hairy face, and glared at me in a half-exasperated, half-appealing way. We had seen no sun, moon, or stars for something like seven days. By the effect of the West Wind's wrath the celestial bodies had gone into hiding for a week or more, and the last three days had seen the force of a southwest gale grow from fresh, through strong, to heavy, as the entries in my logbook could testify.
@@ -34,7 +34,7 @@ We had just gone down below for a moment to commune in a battened-down cabin, wi
 Then we separated, he to go on deck again, in obedience to that mysterious call that seems to sound forever in a shipmaster's ears, I to stagger into my cabin with some vague notion of putting down the words "Very heavy weather" in a logbook not quite written up-to-date. But I gave it up, and crawled into my bunk instead, boots and hat on, all standing (it did not matter; everything was soaking wet, a heavy sea having burst the poop skylights the night before), to remain in a nightmarish state between waking and sleeping for a couple of hours of so-called rest.
 
 ===Chinese===
-然后我们分开了。他又回到甲板上去，听从那似乎永远在船长耳中回响的神秘召唤；而我则摇摇晃晃走进自己的舱室，模糊地想在尚未写完的航海日志上记下"天气极恶劣"几个字。但我放弃了，转而爬进了铺位，靴子、帽子什么都没脱——也没关系，一切都湿透了，前一天夜里一排巨浪冲破了艉楼的天窗。我就这样在似醒似睡的噩梦状态中躺了大约两个小时，权当所谓的休息。
+然后我们分开了。他又回到甲板上去，听从那似乎永远在船长耳中回响的神秘召唤；而我则摇摇晃晃走进自己的舱室，模糊地想在尚未写完的航海日志上记下“天气极恶劣”几个字。但我放弃了，转而爬进了铺位，靴子、帽子什么都没脱——也没关系，一切都湿透了，前一天夜里一排巨浪冲破了艉楼的天窗。我就这样在似醒似睡的噩梦状态中躺了大约两个小时，权当所谓的休息。
 
 ===Original===
 The southwesterly mood of the West Wind is an enemy of sleep, and even of a recumbent position, in the responsible officers of a ship. After two hours of futile, lightheaded, inconsequent thinking upon all things under heaven in that dark, dank, wet and devastated cabin, I arose suddenly and staggered up on deck. The autocrat of the North Atlantic was still oppressing his kingdom and its outlying dependencies, even as far as the Bay of Biscay, in the dismal secrecy of thick, very thick, weather.
@@ -48,7 +48,7 @@ The force of the wind, though we were running before it at the rate of some ten 
 
 ===Chinese===
 风力之猛——尽管我们正以大约每小时十节的速度顺风疾驶——把我一路稳稳地推到了艉楼前端，我的指挥官正紧紧扶着那里。
-"你觉得怎么样？"他以一种质问般的喊声向我发话。
+“你觉得怎么样？”他以一种质问般的喊声向我发话。
 
 ===Original===
 What I really thought was that we both had had just about enough of it. The manner in which the great West Wind chooses at times to administer his possessions does not commend itself to a person of peaceful and law-abiding disposition, inclined to draw distinctions between right and wrong in the face of natural forces, whose standard, naturally, is that of might alone. But, of course, I said nothing.
@@ -77,22 +77,22 @@ But he got no suggestion from me. I understood his psychology. Besides, I had my
 ===Chinese===
 我必须为他说句公道话：这种骄傲是他唯一的弱点。
 但他从我这里得不到建议。我理解他的心理。况且，我那时也有自己的一堆弱点（如今换成了另一堆），其中之一便是自以为对西风天气的心理了如指掌。我不怕说得直白——我相信自己有解读那位高纬度大统治者心思的天赋。我自以为已经能察觉到他皇家心绪即将发生的变化。而我说的不过是：
-"风一转，天气必定会放晴。"
-"这谁都知道！"他以最高的嗓门对我厉声说道。
+“风一转，天气必定会放晴。”
+“这谁都知道！”他以最高的嗓门对我厉声说道。
 
 ===Original===
 "I mean before dark!" I cried.
 This was all the opening he ever got from me. The eagerness with which he seized upon it gave me the measure of the anxiety he had been labouring under.
 
 ===Chinese===
-"我是说天黑之前！"我喊道。
+“我是说天黑之前！”我喊道。
 这就是他从我这里得到的全部暗示。他急切地抓住这个暗示的劲头，让我掂量出了他一直在承受的焦虑有多深。
 
 ===Original===
 "Very well," he shouted, with an affectation of impatience, as if giving way to long entreaties. "All right. If we don't get a shift by then we'll take that foresail off her and put her head under her wing for the night."
 
 ===Chinese===
-"好吧，"他喊道，装出一副不耐烦的样子，仿佛是在长久的恳求之后终于让步。"行。到时候要是风还没转，我们就收掉前帆，让她把头埋在翅膀底下过夜。"
+“好吧，”他喊道，装出一副不耐烦的样子，仿佛是在长久的恳求之后终于让步。“行。到时候要是风还没转，我们就收掉前帆，让她把头埋在翅膀底下过夜。”
 
 ===Original===
 I was struck by the picturesque character of the phrase as applied to a ship brought-to in order to ride out a gale with wave after wave passing under her breast. I could see her resting in the tumult of the elements like a seabird sleeping in wild weather upon the raging waters with its head tucked under its wing. In imaginative precision, in true feeling, this is one of the most expressive sentences I have ever heard on human lips.
@@ -119,5 +119,5 @@ The transparency and ingenuousness, in a way, of that delusion, the airy tone, t
 
 ===Chinese===
 我的船长最先从惊愕中回过神来。他那双鼓起的眼睛慢慢缩回了眼眶。总体而言，他的心理表现对于一个普通水手来说确实相当不错。他免于在顺风中停船的屈辱；于是这个性格开朗、诚实的人立刻以十足的诚意开口说道，一边搓着他那双棕色的、毛茸茸的手——那是一位海上匠人的手：
-"哼！我估摸着咱们大概就在这一带。"
+“哼！我估摸着咱们大概就在这一带。”
 那种自欺的透明与天真、那轻飘飘的语调、那隐隐已经冒出来的骄傲，实在令人忍俊不禁。但说实话，这是西风的放晴心绪有史以来向他最出色的朝臣发动的最大突袭之一。

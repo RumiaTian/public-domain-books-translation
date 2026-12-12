@@ -22,9 +22,8 @@ The doctor told me that the surf had been exceedingly heavy recently, and that a
 The adventures of the shore-party during our absence, the visit of the man-of-war, and the marvellous escape from drowning of several of our men, were very interesting to hear. Mr. Pursell, as being one of those on shore, can tell the story better than I can, and he has kindly written for me the following account of all that occurred whilst the yacht was away. His narrative commences with our separation on December 30.
 
 ===Chinese===
-我不在的这段时间里岸上队伍的种种历险、军舰的来访、我们几个人从溺水边缘死里逃生的奇遇，听来津津有味。珀塞尔先生既是岸上的一员，讲这段故事自然比我更在行，他好心地替我写下下面这篇记述，把游艇离去期间发生的一切记录在案。他的叙述从我们 12 月 30 日分手讲起。
 
----
+我不在的这段时间里岸上队伍的种种历险、军舰的来访、我们几个人从溺水边缘死里逃生的奇遇，听来津津有味。珀塞尔先生既是岸上的一员，讲这段故事自然比我更在行，他好心地替我写下下面这篇记述，把游艇离去期间发生的一切记录在案。他的叙述从我们 12 月 30 日分手讲起。
 
 ===Original===
 After parting with our comrades on the *Alerte*, we made haste to get ashore again, as the weather looked threatening, and there was every prospect of a rough landing. As soon as we had turned the corner of Treasure Bay we found that the wind was blowing hard right on shore, and that the sea had begun to break heavily on the beach, throwing dense masses of spray into the air, which glistened like silver in the sunshine—a magnificent sight, but one which portended a good ducking for us. However, there was no help for it; we had to make the best of it and get ashore somehow.
@@ -108,7 +107,8 @@ For another fortnight we dug steadily on, gradually getting worn out with the ha
 The yacht had now been away three weeks, and we began to look forward to her return. We kept a good lookout, expecting to see her at any moment turn the corner of Treasure Bay. Just at this time we found considerable difficulty in obtaining fish. The weather had been bad for many days, the wind strong and squally from the northeast, and a heavy surf running on the shore. The effect of this on our sandy beach was to completely change its shape and appearance, and the little pool, in which we used to catch small fish with our wire-netting, entirely disappeared. Moreover, although Powell was energetic, and indeed very often rash, in venturing out on to the rocks with his bamboo rod, the seas now constantly broke right over them, so that another of our food-supplies was cut off.
 
 ===Chinese===
-游艇这时已经走了三个星期，我们开始盼她回来。我们时刻留意瞭望，只等地随时从宝藏湾的拐角转出来。偏在这当口，弄鱼成了大难事。连日天气恶劣，风从东北方刮得又猛又乱，岸上碎浪高涨。我们那片沙滩被折腾得面目全非，往常用来以铁丝网捞小鱼的水潭整个不见了。再说，鲍威尔虽然劲头十足——冒冒失失的时候也着实不少——肯拿着竹钓竿冒险上礁石，可如今海浪动不动就整个扑过礁顶，我们的又一宗吃食来源就这样断了。
+
+游艇这时已经走了三个星期，我们开始盼她回来。我们时刻留意瞭望，只等她随时从宝藏湾的拐角转出来。偏在这当口，弄鱼成了大难事。连日天气恶劣，风从东北方刮得又猛又乱，岸上碎浪高涨。我们那片沙滩被折腾得面目全非，往常用来以铁丝网捞小鱼的水潭整个不见了。再说，鲍威尔虽然劲头十足——冒冒失失的时候也着实不少——肯拿着竹钓竿冒险上礁石，可如今海浪动不动就整个扑过礁顶，我们的又一宗吃食来源就这样断了。
 
 ===Original===
 On Sunday, January 19, we had an unexpected and most welcome visit. As we turned out of our banqueting hall after breakfast, we saw, to our amazement, a large man-of-war standing right into the bay from the southeast. Our camp was instantly a scene of excitement. We got out our glasses and strained our eyes to make out her nationality.

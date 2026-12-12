@@ -11,8 +11,6 @@
 
 > 昨夜在罗马，
 
----
-
 ===Original===
 Beau had gone behind the bar and was talking quietly at Doc, but with his eyes elsewhere, looking very sallow and professional in his white, and I thought—Damballa!—I’m in the French Quarter. I couldn’t see the New Girl. Sid was at last getting to the New Boy after the fuss about Mark. He threw me a sign and I started over with Erich in tow.
 
@@ -47,8 +45,6 @@ Her timing was bad. Sid’s last words and Erich’s approach had darkened the l
 
 「消消气，小子，你要还爱我的话！」西德雷鸣般喝道，又朝博射去那道「稳住」的眼神。「她不过是个可怜的异教徒，想安慰安慰你。把你的火气咽下去，你这黑心的小坏蛋，说不定它能酿成诗呢。啊呀，叫我戳着痛处了？招了吧，你就是个诗人。」
 
----
-
 ===Original===
 There isn’t much gets by Sid, though for a second I forgot my psychology and wondered if he knew what he was doing with his insights.
 
@@ -57,7 +53,7 @@ There isn’t much gets by Sid, though for a second I forgot my psychology and w
 ===Chinese===
 很少有什么能逃过西德的眼睛，虽说有一秒钟我忘了自己的心理学本行，纳闷他那些洞见究竟是有意为之还是无心插柳。
 
-「对，我就是个诗人，没错，」新小子咆哮道。「我是布鲁斯·马钱特（Bruce Marchant），你们这帮该死的僵尸。我是个诗人，活在一个连钦定本《圣经》的字句、连你们拿来当笑料的宝贝威尔都难逃蛇方黏涎和蜘蛛脏腿的世界里。改写咱们的历世，偷走咱们的确定性，口口声声自己该死的全知全能、用心良善、办事高效，到头来落个什么？落这么一只该死的蜘蛛配发（S.I.）手套！」
+「对，我就是个诗人，没错，」新小子咆哮道。「我是布鲁斯·马钱特（Bruce Marchant），你们这帮该死的僵尸。我是个诗人，活在一个连钦定本《圣经》的字句、连你们拿来当笑料的宝贝威尔都难逃蛇方黏涎和蜘蛛脏腿的世界里。改写咱们的历史，偷走咱们的确定性，口口声声自己该死的全知全能、用心良善、办事高效，到头来落个什么？落这么一只该死的蜘蛛配发（S.I.）手套！」
 
 ===Original===
 He held up his black-gloved left hand which still held the mate and he shook it.
@@ -82,8 +78,6 @@ One of us didn’t laugh. Ever since the New Girl heard the name Bruce Marchant,
 
 ===Chinese===
 我们中间有一个没笑。打新姑娘听见布鲁斯·马钱特这个名字起，她眼里就有了一种神色，像刚领过圣餐。我很高兴她总算对什么来了兴趣，因为此前她大抵是副翘鼻子加扫兴样，虽说她来场所时带着的推荐是：二十年代在伦敦和纽约当过真资格的「哇嗷女郎」（whoopee girl，纵情狂欢的时髦女郎）。她收拾托盘和那些零碎时朝我们投来不以为然的目光，也没忘那只手套——她把它端端正正供在托盘中央，像件圣物。
-
----
 
 ===Original===
 Beau cut over and tried to talk to her, but she ghosted past him and once again he couldn’t do anything because of the tray in his hands. He came over and got rid of the drinks quick. I took a big gulp right away because I saw the New Girl stepping through the screen into Surgery and I hate to be reminded we have it and I’m glad Doc is too drunk to use it, some of the Arachnoid surgical techniques being very sickening as I know only too well from a personal experience that is number one on my list of things to be forgotten.
@@ -143,8 +137,6 @@ By that time, Bruce had come back to us, saying in a carefully hard voice, “Lo
 ===Chinese===
 「哦，我知道我会硬起心肠习惯的，别以为我做不到。不是那么回事，」布鲁斯声色俱厉。「个人的昏乱、这摊子把我心灵搅成的烂账，我也不在乎；哪怕是重铸历史、毁掉往昔那些曾经号称不朽的无价之美，只要我觉得这是为了至善，我也不会介意。蜘蛛们向我们担保，为了挫败蛇方，西方最终战胜东方是重中之重。可他们为此干了些什么？我给你们举几个漂亮的例子。为了稳定早期地中海世界的权力格局，他们扶植克里特、牺牲希腊，把雅典变成一座幽灵城，把柏拉图变成无足轻重的寓言家，把整个希腊文化调进了小调。」
 
----
-
 ===Original===
 “You got time for culture?” I heard myself say and I clapped my hand over my mouth in gentle reproof.
 
@@ -187,8 +179,6 @@ I knew then, but Erich translated softly. “ ‘Salt, salt, I bring salt. No wh
 
 我当时就明白了，但埃里希轻声翻译了出来。「『盐，盐，我送盐来。别用鞭子，慈悲的老爷们。』他在用我同胞的语言对他们说话。」大夫的最后几个月，就是在纳粹经营的盐矿里过的。
 
----
-
 ===Original===
 He saw us and got up, straightening his top hat very carefully. He frowned hard while my heart thumped half a dozen times. Then his face slackened, he shrugged his shoulders and muttered, “*Nichevo*.”
 
@@ -229,8 +219,6 @@ He saw us and got up, straightening his top hat very carefully. He frowned hard 
 
 「是啊，咱们照抄了他们。这显得咱们多有出息？」他反唇相讥，那架势活像个女人。「咱们要是需要爱因斯坦，为什么不复活他，把他当个人来打交道？」
 
----
-
 ===Original===
 Beau said, serving his culture in slightly thicker slices, “*Pardonnez-moi*, but when you have enjoyed your status as Doubleganger a soupçon longer, you will understand that great men can rarely be Resurrected. Their beings are too crystallized, sir, their lifelines too tough.”
 
@@ -270,8 +258,6 @@ Bruce was saying hoarsely but loudly, “And so we’re sent on operations in th
 
 ===Chinese===
 布鲁斯正嘶哑而高声地说：「于是我们被派去过去执行行动，而每一场行动都会朝未来吹起变更之风，快慢全看它们顶头遭遇的阻力，有时彼此荡漾交叠，而其中任何一阵风，都可能把我们自己的死期挪到复活之日前头，于是一眨眼——哪怕在这儿，宇宙之外——我们就会霉烂腐朽，或者碎成尘土，消散无踪。带着我们名字的那阵风，是可能从门缝里漏进来的。」
-
----
 
 ===Original===
 Faces hardened at that, because it’s bad form to mention Change Death, and Erich flared out with, “*Halts Maul, Kamerad!* There’s always another Resurrection.”
@@ -322,8 +308,6 @@ All through it, Bruce just stood there admiring the glove, moving the fingers a 
 「不要紧，*Liebchen*，」他宽我的心。「*Ach, der Handschuh*（啊，这只手套）！」
 
 这一路笑闹里，布鲁斯只顾站在那儿欣赏那只手套，时不时动一动手指，新姑娘站在一边望着他，仿佛他吃的是她亲手烤的蛋糕。
-
----
 
 ===Original===
 When the hysteria quieted down, he looked up at her with a big smile. “What did you say your name was?”
@@ -393,6 +377,6 @@ Just the same, as I watched Lili in her dark bangs and pearl necklace and tight 
 That one almost made me whoop—what monkeys we are, I thought—though I’d be the first to admit that the best line to use on a poet is one of his own—in fact, as many as possible. I decided I could safely forget our little Britons and devote myself to Erich or whatever needed me.
 
 ===Chinese===
-「不，我不是 1917 年死的——只是那年被招募，」莉莉正对布鲁斯说。「整个二十年代我都活着，这从我的穿戴上就看得出来。可咱们别谈那个了，好不好？哦，马钱特先生，您觉得您还记得起来战壕里起头的那些诗吗？哪怕一首？我想象不出还能有哪首，赛得过您那首十四行，尤其是收尾那两句：『风里枝影摇，夜色已深沉；仰望群里吧，可怜的小猿，且入梦。』」
+「不，我不是 1917 年死的——只是那年被招募，」莉莉正对布鲁斯说。「整个二十年代我都活着，这从我的穿戴上就看得出来。可咱们别谈那个了，好不好？哦，马钱特先生，您觉得您还记得起来战壕里起头的那些诗吗？哪怕一首？我想象不出还能有哪首，赛得过您那首十四行，尤其是收尾那两句：『风里枝影摇，夜色已深沉；仰望群星吧，可怜的小猿，且入梦。』」
 
 这一句差点让我叫出好来——咱们都是些什么猴儿啊，我心想——尽管我第一个承认：对付诗人，最好使的诗句就是他自己写的那句——实际上，越多越好。我断定，咱们这对小不列颠人尽可以放心撇下不管，我还是专心伺候埃里希，或者专心伺候任何用得着我的地方吧。

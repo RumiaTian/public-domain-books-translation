@@ -20,7 +20,7 @@ Jim uttered a cry.
 
 「不亲手抓住迪格比·格罗特，我怕是再也睡不成了。你在报上看到的是什么来着？再给我讲一遍。他们是怎么认出那是比利亚的？」
 
-「凭他口袋里的一张收据。」索尔特答道。「看来比利亚多半是替迪格比·格罗特出面，从巴西赌徒马克西拉（Maxilla）手里买下了他的游艇「皮亚里戈号」——」
+「凭他口袋里的一张收据。」索尔特答道。「看来比利亚多半是替迪格比·格罗特出面，从巴西赌徒马克西拉（Maxilla）手里买下了他的游艇『皮亚里戈号』——」
 
 吉姆叫出了声。
 
@@ -82,7 +82,7 @@ The knowledge that Digby Groat would eventually be brought to justice did not co
 
 律师打电话的当口，吉姆匆匆吃了一餐。这一连串的奔忙拖垮了他，绝望沉甸甸地压在心头。
 
-即便明知迪格比·格罗特终有一天会被绳之以法，也不能给他丝毫安慰。只要尤妮丝能逃过这一劫，哪怕眼睁睁看着迪格比远走高飞，他也心甘情愿，绝不会抬一根手指去拦。就算那人脱身之际连姑娘的财产一并卷走，他也不会计较。可尤妮丝此刻正攥在那恶人手里，这个念头令他无法忍受。
+即便明知迪格比·格罗特终有一天会被绳之以法，也不能给他丝毫安慰。只要尤妮斯能逃过这一劫，哪怕眼睁睁看着迪格比远走高飞，他也心甘情愿，绝不会抬一根手指去拦。就算那人脱身之际连姑娘的财产一并卷走，他也不会计较。可尤妮斯此刻正攥在那恶人手里，这个念头令他无法忍受。
 
 ===Original===
 He was invited by the local police-sergeant to step across to the little lockup to interview the man Masters, who was under arrest, and as Mr. Salter had not finished telephoning, he crossed the village street and found the dour man in a condition of abject misery.
@@ -158,8 +158,6 @@ Jim smiled a little sadly.
 
 「这案子一直就压在我们大家鼻子底下，巡佐，我们这些人，瞎得比你还厉害呢！」
 
----
-
 ===Original===
 The threat of a renewed dose of the drug had been sufficient to make Eunice acquiescent. Resistance, she knew, was useless. Digby could easily overpower her for long enough to jab his devilish needle into her arm.
 
@@ -172,7 +170,7 @@ Time was pressing and it would be easier to make his escape if the girl did not 
 The propeller was ticking slowly round when they climbed into the fuselage.
 
 ===Chinese===
-再挨一针那种药的威胁，已足以叫尤妮丝屈服。她知道反抗是无用的：迪格比不费什么力气就能按住她，腾出工夫把那支魔鬼似的针头扎进她的胳膊。
+再挨一针那种药的威胁，已足以叫尤妮斯屈服。她知道反抗是无用的：迪格比不费什么力气就能按住她，腾出工夫把那支魔鬼似的针头扎进她的胳膊。
 
 起初她挣扎过，针尖头一下刺进去时她尖叫了一声。吉姆听见的就是那一声尖叫。
 

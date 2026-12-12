@@ -15,7 +15,7 @@ When I set myself to consider the actual beginning of Maxwell Cheyne’s adventu
 So then, in default of the true beginning, let us commence with the character and environment of Maxwell Cheyne, following on with the strange episode which took place in the Edgecombe Hotel in Plymouth, and from which started that extraordinary series of events which I have called The Cheyne Mystery.
 Maxwell Cheyne was born in 1891, so that when his adventure began in the month of March, 1920, he was just twenty-nine. His father was a navy man, commander of one of His Majesty’s smaller cruisers, and from him the boy presumably inherited his intense love of the sea and of adventure. Captain Cheyne had Irish blood in his veins and exhibited some of the characteristics of that irritating though lovable race. He was a man of brilliant attainments, resourceful, dashing, spirited and, moreover, a fine seaman, but a certain impetuosity, amounting at times to recklessness, just prevented his attaining the highest rank in his profession. In character he was as straight as a die, and kindly, generous, and openhanded to a fault, but he was improvident and inclined to live too much in the present. And these characteristics were destined to affect his son’s life, not only directly through heredity, but indirectly through environment also.
 ===Chinese===
-既然真正的开端求而不得，那就让我们从麦克斯韦·切恩的性情与环境讲起，继而讲那桩发生在普利茅斯（Plymouth）埃奇科姆旅馆（Edgecombe Hotel）的怪事——正是打那里起头，引出了我称之为「切恩疑案」（The Cheyne Mystery）的一连串离奇事件。
+既然真正的开端求而不得，那就让我们从麦克斯韦·切恩的性情与环境讲起，继而讲那桩发生在普利茅斯（Plymouth）埃奇科姆旅馆（Edgecombe Hotel）的怪事——正是打那里起头，引出了我称之为“切恩疑案”（The Cheyne Mystery）的一连串离奇事件。
 麦克斯韦·切恩生于1891年，到1920年3月历险开场时，他年方二十九。他父亲是海军军人，曾指挥英王陛下的一艘小型巡洋舰，这孩子对大海与冒险的炽烈爱恋，想必正是承自父亲。老切恩船长（Captain Cheyne）血管里流着爱尔兰人的血，也显出那个叫人头疼却又惹人喜爱的民族的几分品性。他才华出众，机敏果敢，意气风发，又是个地道的优秀海员，只是某种急躁脾气——有时竟近于鲁莽——恰恰碍着他登不上本行的最高阶。论品性，他刚直不阿，善良、慷慨、出手大方得近乎毛病，然而他不善积蓄，一味活在当下。而这些品性注定要影响他儿子的一生，不仅经由血统直接施加，也经由环境间接施加。
 
 ===Original===
@@ -313,7 +313,7 @@ A woman’s voice replied, a voice he recognized. It belonged to Ethel Hazelton,
 “They searched the house and they discovered cook and Susan in their bedrooms, both tied up and gagged, but otherwise none the worse. They released them, of course, and then found that the house had been burgled.”
 “Burgled!” Cheyne ejaculated sharply. “Great Scott!” He was considerably startled and paused in some consternation, asking then if much stuff was missing.
 ===Chinese===
-“哦，切恩先生，恐怕我有个相当不妙的的消息要告诉您。您来电话后，我们就派詹姆斯（James）去了沃伦小筑。他发现切恩太太和阿加莎（Agatha）正站在门口台阶上想办法进门。她们按了半天铃，却没有人应。他也按了铃，后来总算找到一架梯子，从楼上一扇窗子爬了进去，替切恩太太和阿加莎开了门。我的话您听得清楚吗？”
+“哦，切恩先生，恐怕我有个相当不妙的消息要告诉您。您来电话后，我们就派詹姆斯（James）去了沃伦小筑。他发现切恩太太和阿加莎（Agatha）正站在门口台阶上想办法进门。她们按了半天铃，却没有人应。他也按了铃，后来总算找到一架梯子，从楼上一扇窗子爬了进去，替切恩太太和阿加莎开了门。我的话您听得清楚吗？”
 “清楚。请接着讲，哈泽尔顿小姐。”
 “他们搜了宅子，发现厨娘和苏珊（Susan）在卧室里，两个都被捆着堵着嘴，除此之外倒没什么伤。他们当然立刻解开了她们，这才发现宅子是遭了贼。”
 “遭了贼！”切恩厉声脱口喊道，“我的天哪！”他大吃一惊，怔了片刻，心里发慌，随后才问丢了多少东西。
@@ -418,6 +418,8 @@ Cheyne returned to the drawing room and told his news. “Nothing’s been taken
 切恩回到客厅，报了消息。“什么也没丢，”他宣称，“保险柜我查过了，东西都在。这屋里似乎也没缺什么。警士还问起您的首饰来着，妈妈。您看过它们是不是都在吗？”
 “我头一个念头就是这个，可它们都好好地在老地方。我收首饰的那口柜子肯定被人翻过，东西弄得底朝天，可什么也没少。”
 “真是稀奇，”切恩评论道。在他看来再明白不过：这伙神秘的贼追寻的是某份他们认定在他手里的文件，尽管他们凭什么以为他握着一份值钱的文件，他实在无从想象。可先搜他的口袋、再搜他的保险柜和宅子，明明白白指向这样一个结论。他不知道该不该把这个想法摆出来，随即决定，还是先听听旁人怎么说。
+
+“好了，妈妈，”他继续道，“已经过了您就寝的钟点，不过睡前我还是希望您把遭遇讲给我听。您知道，除了哈泽尔顿小姐在电话里提过的那些，详情我一点还没听过呢。”
 
 ===Original===
 Mrs. Cheyne answered with some eagerness, evidently anxious to relieve her mind by relating her experiences.
@@ -1260,7 +1262,7 @@ As Price finished speaking he unlocked and threw open the cabin door, motioning 
 ===Original===
 “I thought you were going to take me to Johnson’s jetty,” he remarked.
 ===Chinese===
-“我记得你们原说要把我在约翰逊栈桥送上岸的，”他说。
+“我记得你们原说要把我在约翰逊码头送上岸的，”他说。
 
 ===Original===
 “An obvious precaution,” the other returned smoothly. “I trust you won’t mind.”
@@ -1295,7 +1297,7 @@ As he spoke he threw the end of the painter into the dinghy and, the launch’s 
 ===Original===
 Full of an idea which had just flashed into his mind, the latter seized the oars and began pulling with all his might not for Johnson’s jetty, but for the shore immediately opposite. But try as he would, he did not reach it before the launch *Enid* had become a mere dot on the seaward horizon.
 ===Chinese===
-切恩心里翻腾着一个刚刚闪现的念头，抓起双桨，奋力划去——不是划向约翰逊栈桥，而是直朝对岸的岸滩划去。可任凭他怎样拼命，还没等他靠岸，*伊尼德*号已在朝海的天边缩成了一个小点。
+切恩心里翻腾着一个刚刚闪现的念头，抓起双桨，奋力划去——不是划向约翰逊码头，而是直朝对岸的岸滩划去。可任凭他怎样拼命，还没等他靠岸，*伊尼德*号已在朝海的天边缩成了一个小点。
 
 ## V An Amateur Sleuth / 五 业余侦探
 
@@ -1699,7 +1701,7 @@ The camera had been set up to face the cupboard, and Cheyne now saw that a docum
 ===Original===
 Sime? Cheyne thought perplexedly that the man who had run the motor on the *Enid* had been introduced to him as Lewisham. Sime, was it? Then it occurred to him that probably each one of the four had met him under an assumed name, and he listened even more intently in the hope of finding this out.
 ===Chinese===
-赛姆？切恩纳闷地想道：在*伊尼德号*上开机器的那人，当初可是被引见作刘易舍姆的。赛姆，是吗？转念他便想到：这四个人只怕个个都是顶着假名同他打的照面。于是他愈发凝神细听，指望再探出些端倪来。
+赛姆？切恩纳闷地想道：在*伊尼德*号上开机器的那人，当初可是被引见作刘易舍姆的。赛姆，是吗？转念他便想到：这四个人只怕个个都是顶着假名同他打的照面。于是他愈发凝神细听，指望再探出些端倪来。
 
 ===Original===
 “I wonder if that ass Cheyne put the cops on to us,” went on Sime to the company generally. “James talked to him like a father and he seemed to swallow it all down as sweet as milk. Lordy! But you should have heard old James spouting. He rattled off his patter like a good ’un. Fresh absurdities each time and all that. Didn’t you, James?”
@@ -1764,7 +1766,7 @@ But Miss Dangle was not in a mood for pleasantries.
 ===Original===
 At last Cheyne thought he had got the four fixed in his mind. The man on the rug﻿—the man who had drugged him in the Plymouth hotel﻿—was Blessington. The man who had introduced himself as Lamson and afterwards said his name was Price bore neither of these appellations: his name was Dangle. Susan was “Miss Dangle” and almost certainly sister to James. Lewisham, the motorman of the *Enid*, was Sime.
 ===Chinese===
-到这时，切恩自认总算把这四人对上了号。炉前地毯上那一位——在普利茅斯旅馆给他下药的那一位——是布莱辛顿。那个先自称拉姆森、后来又说姓普赖斯的人，这两个名号哪个也不是：他姓丹格尔。苏珊就是“丹格尔小姐”，十之八九是詹姆斯的妹妹。刘易舍姆，*伊尼德号*的轮机手，就是赛姆。
+到这时，切恩自认总算把这四人对上了号。炉前地毯上那一位——在普利茅斯旅馆给他下药的那一位——是布莱辛顿。那个先自称拉姆森、后来又说姓普赖斯的人，这两个名号哪个也不是：他姓丹格尔。苏珊就是“丹格尔小姐”，十之八九是詹姆斯的妹妹。刘易舍姆，*伊尼德*号的轮机手，就是赛姆。
 
 ===Original===
 Dangle, Sime, and Blessington! Why, there was something sinister in the very names, and as Cheyne peeped guardedly in beneath the blind, he felt there was something even more sinister in their owners. Dangle, with his hard-bitten features and without his veneer of polish, looked a crafty scoundrel. There was a nasty gleam in his foxy eyes. He looked a man who would sell his best friend for a shilling. Perhaps Cheyne’s imagination had by this time run away with him, but Sime now struck him as a murderous-looking ruffian, and Blessington’s smug features seemed but to cloak an evil and cruel nature. He was smiling, but there was nothing mirthful about his smile. Rather was it the expression that a wolf might be supposed to wear when he sees a sheep helpless before his attack. Cheyne did not know if Susan was dangerous, but he had always suspected she could be vindictive and bad-tempered. A nice crew, he thought, and he shivered in spite of himself as he pictured his fate were some accident to lead to his discovery.
@@ -1774,7 +1776,7 @@ Dangle, Sime, and Blessington! Why, there was something sinister in the very nam
 ===Original===
 And what inventive genius they had shown! They had now told him three yarns, all convincing, well-thought-out statements, and all entirely false. There was first of all Blessington’s dissertation of his, Cheyne’s, literary efforts, told to get him off his guard so that a drug might be administered to him and his pockets be searched. Then there was the account of the position indicator for ships, detailed and plausible, a bait to lure him voluntarily aboard the *Enid*. Lastly there was the story of the Hull succession, including the interesting episode of the attempted rescue of the uncle St. John Price, undoubtedly related with the object of reducing Cheyne’s scruples in handing over the letter. These people were certainly past masters in the art of decorative lying, and once again he marveled at the trouble which had been taken in making each story watertight so as to assure its success. It was for no small reward that this had been done.
 ===Chinese===
-这伙人的编造天才也真了得！到如今他们已对他说过三套故事，一套套都言之凿凿、构思周密，又一套套全是弥天大谎。头一套是布莱辛顿关于他切恩文学心血的高谈阔论，为的是卸去他的戒心，好给他下药、搜他的口袋。第二套是那件船舶方位指示器的说辞，细节翔实、头头是道，是诱他自动登上*伊尼德号*的香饵。最后一套便是赫尔家继承权的故事，连同营救叔父圣约翰·普赖斯未遂的那段趣闻——讲这一段，无疑为的是磨掉切恩交信时的良心不安。这些人委实是花言巧语的行家里手，而他也再一次惊叹于他们下的功夫：为了让每个故事滴水不漏、稳操胜券。不是重金悬赏，谁肯下这样的本钱。
+这伙人的编造天才也真了得！到如今他们已对他说过三套故事，一套套都言之凿凿、构思周密，又一套套全是弥天大谎。头一套是布莱辛顿关于他切恩文学心血的高谈阔论，为的是卸去他的戒心，好给他下药、搜他的口袋。第二套是那件船舶方位指示器的说辞，细节翔实、头头是道，是诱他自动登上*伊尼德*号的香饵。最后一套便是赫尔家继承权的故事，连同营救叔父圣约翰·普赖斯未遂的那段趣闻——讲这一段，无疑为的是磨掉切恩交信时的良心不安。这些人委实是花言巧语的行家里手，而他也再一次惊叹于他们下的功夫：为了让每个故事滴水不漏、稳操胜券。不是重金悬赏，谁肯下这样的本钱。
 
 ===Original===
 Cheyne was getting stiff with cold on the ladder. Though keenly interested in what he saw, he wished his enemies would make some move so that he might advance or, if necessary, retreat. But they appeared in no special hurry, proceeding with the photographs in the most careful and deliberate way.
@@ -1789,7 +1791,7 @@ A desultory conversation was kept up, only part of which he heard, but nothing f
 ===Original===
 “Once more,” he heard Dangle remark, and having pulled out the shutter, the whilom skipper of the *Enid* pressed the bulb and another photograph was taken.
 ===Chinese===
-“再来一张，”他听见丹格尔说。随着快门拉起，*伊尼德号*昔日的艇长捏下气阀，又一张照片拍成了。
+“再来一张，”他听见丹格尔说。随着快门拉起，*伊尼德*号昔日的艇长捏下气阀，又一张照片拍成了。
 
 ===Original===
 “That’s four altogether,” Dangle went on in satisfied tones. “I guess we’re well provided for against accidents. What about that bit of supper, old lady?”
@@ -2463,7 +2465,7 @@ In the afternoon Cheyne once more climbed the ten flights of stairs in No. 17 H
 ===Original===
 Cheyne produced the expected plop, then stood with his back to the fire, watching his hostess’s preparations for tea. The removal of the overall had revealed a light green knitted jumper of what he believed was artificial silk, with a skirt of a darker shade of the same color. A simple dress, he thought, but tremendously effective. How splendidly it set off the red gold of her hair, and how charmingly it revealed the graceful lines of her slender figure! With her comely, pleasant face and her clear, direct eyes she looked one who would make a good pal.
 ===Chinese===
-切恩随即投下便士，让煤气表发出那声意料之中的轻响，然后背对壁炉站着，看女主人张罗茶点。脱去罩衫，露出一件浅绿色针织套衫——他估摸是人造丝的——配一条颜色深些的同色裙子。好一身素净的衣裳，他想，可效果惊人。它把她那头红金色的头发衬托得多么明艳，又把她纤细身段的优美线条勾勒得多么动人！配上她那张娟秀可亲的脸庞和那双清澈直率的眼睛，她看上去正是那种能做好伙伴的人。
+切恩随即点上火，弄出了那声预料之中的“噗”响，然后背对壁炉站着，看女主人张罗茶点。脱去罩衫，露出一件浅绿色针织套衫——他估摸是人造丝的——配一条颜色深些的同色裙子。好一身素净的衣裳，他想，可效果惊人。它把她那头红金色的头发衬托得多么明艳，又把她纤细身段的优美线条勾勒得多么动人！配上她那张娟秀可亲的脸庞和那双清澈直率的眼睛，她看上去正是那种能做好伙伴的人。
 
 ===Original===
 “Well now, and what’s the program?” she said briskly when tea had been disposed of.
@@ -2813,7 +2815,7 @@ Miss Merrill looked at him quizzically.
 ===Original===
 She glided away before Cheyne could reply, and for some minutes he sat alone in the half-built porch wondering what she was doing and wishing he could smoke. It was cold sitting still in the current of chilly air which poured through the gaping brickwork. He felt tired and despondent, and realized against his will that he had been severely shaken by his experiences and was by no means as yet completely recovered. If it was not for this splendid girl he would have been strongly tempted to throw up the sponge, and he thought with longing of the deep armchairs in the smoking room at the hotel, or better still, in Miss Merrill’s studio.
 ===Chinese===
-不等切恩答话，她已翩然离去。有几分钟，他独自坐在那半成门廊里，猜想她在于什么，又巴不得能抽口烟。砖墙的豁口里寒气灌进来，人静坐着不动，实在冷得很。他觉出疲惫和沮丧，不由自主地认识到：那番遭遇着实把他伤得不轻，至今远没有完全复原。若不是有这位出色的姑娘，他真会忍不住撂下摊子认输。他满怀向往地想着旅馆吸烟室里那些深陷的扶手椅——或者更好的，梅里尔小姐画室里的那一把。
+不等切恩答话，她已翩然离去。有几分钟，他独自坐在那半成门廊里，猜想她在干什么，又巴不得能抽口烟。砖墙的豁口里寒气灌进来，人静坐着不动，实在冷得很。他觉出疲惫和沮丧，不由自主地认识到：那番遭遇着实把他伤得不轻，至今远没有完全复原。若不是有这位出色的姑娘，他真会忍不住撂下摊子认输。他满怀向往地想着旅馆吸烟室里那些深陷的扶手椅——或者更好的，梅里尔小姐画室里的那一把。
 
 ===Original===
 Presently he saw her. She was crossing the street in front of Laurel Lodge. She was directly in the light of a lamp and he could not but admire her graceful carriage and the dainty way in which she tripped along.
@@ -4238,7 +4240,7 @@ Dangle once more smilingly shrugged his shoulders, lit his cigar and began:
 “In February ’17, as we were coming into the Bay on our way from South Africa, we sighted a submarine. I needn’t worry you with the details of what followed. It’s enough to say that we tried to escape, and failing, showed fight. As it chanced, by a stroke of the devil’s own luck we pumped a shell into her just abaft the conning tower after she rose and before she could get her gun trained on us. She heeled over and began to sink by the stern. I confess that I’d have watched those devils drown, as they had done many of our poor fellows, but the old man wasn’t that way inclined and he called for volunteers to get out one of the boats. Price was the first man to offer, and they got a boat lowered away and pulled for the submarine. She disappeared before they could get up to her, and we could see her crew clinging to wreckage. The men in the boat pulled all out to get there before they were washed away, for there was a bit of a sea running, the end of a southwester that had just blown itself out. Well, some of the crew held on and they got them into the boat; others couldn’t stick it and were lost. The captain was there clinging on to a lifebelt, but just as the boat came up he let go and was sinking, when Arnold Price jumped overboard and caught him and supported him until they got a rope round him and pulled him aboard. I didn’t see that myself, but I heard about it afterwards. The captain’s name was Otto Schulz, and when they got him aboard the *Maurania* and fixed up in bed they found that he had had a knock on the head that would probably do for him. But all the same Price had saved his life, and what was more, had saved it at the risk of his own. That is the first point in my story.”
 
 ===Chinese===
-“’17 年 2 月，我们从南非返航，正驶入比斯开湾（the Bay），望见了一艘潜艇。后来的详情，我不拿它来烦您。只消说：我们想逃，逃不脱，便回身应战。也是天缘凑巧、鬼使神差，它刚浮上来、还没来得及把炮口转向我们，我们便一发炮弹打中了它指挥塔的后侧。它侧身倾倒，船尾向下沉去。我招认，那些魔鬼淹死在我眼前，我是看得下去的——他们淹死过我们多少可怜人——可我们那位老船长没有这份心肠，他召集志愿者，放下一艘小艇。普赖斯头一个报名。他们把小艇放下去，朝潜艇奋力划去。不等他们赶到，潜艇已经没影了，只见艇员们攀着漂浮的残骸。小艇上的人拿出浑身力气赶划，要在他们被浪头冲散之前到得跟前——海上正起着些浪，是一场刚自行刮尽的西南大风的余势。总之，艇上有些人撑住了，被救进小艇；另一些人熬不住，丢了命。艇长也在那里，攀着一只救生圈；可就在小艇赶到的当口，他松了手，直往下沉，阿诺德·普赖斯跳下水去，一把揪住他，托着他，直到他们把绳子套上他身子，把他拖上小艇。这一节我不是亲眼见的，是后来听人说的。那位艇长名叫奥托·舒尔茨。他们把他抬上*毛拉尼亚*号、安顿到床上以后，发现他头上挨了一记，多半性命难保。但无论如何，普赖斯救了他一命；不但如此，还是舍了自己的性命救的。这是我故事里的第一个要点。”
+“1917 年 2 月，我们从南非返航，正驶入比斯开湾（the Bay），望见了一艘潜艇。后来的详情，我不拿它来烦您。只消说：我们想逃，逃不脱，便回身应战。也是天缘凑巧、鬼使神差，它刚浮上来、还没来得及把炮口转向我们，我们便一发炮弹打中了它指挥塔的后侧。它侧身倾倒，船尾向下沉去。我招认，那些魔鬼淹死在我眼前，我是看得下去的——他们淹死过我们多少可怜人——可我们那位老船长没有这份心肠，他召集志愿者，放下一艘小艇。普赖斯头一个报名。他们把小艇放下去，朝潜艇奋力划去。不等他们赶到，潜艇已经没影了，只见艇员们攀着漂浮的残骸。小艇上的人拿出浑身力气赶划，要在他们被浪头冲散之前到得跟前——海上正起着些浪，是一场刚自行刮尽的西南大风的余势。总之，艇上有些人撑住了，被救进小艇；另一些人熬不住，丢了命。艇长也在那里，攀着一只救生圈；可就在小艇赶到的当口，他松了手，直往下沉，阿诺德·普赖斯跳下水去，一把揪住他，托着他，直到他们把绳子套上他身子，把他拖上小艇。这一节我不是亲眼见的，是后来听人说的。那位艇长名叫奥托·舒尔茨。他们把他抬上*毛拉尼亚*号、安顿到床上以后，发现他头上挨了一记，多半性命难保。但无论如何，普赖斯救了他一命；不但如此，还是舍了自己的性命救的。这是我故事里的第一个要点。”
 
 ===Original===
 Dangle paused and drew at his cigar. As he had foretold, Cheyne was already interested. The story appealed to him, for he knew that for once he was not being told a yarn. He had already heard of the rescue; in fact he had himself congratulated Price on his brave deed. He remembered a curious point about it. A day or two later Price had been hit in an encounter with another U-boat, and he and Schulz had been sent to the same hospital﻿—somewhere on the French coast. There Schulz had died, and from there Price had sent the mysterious tracing which had been the cause of all these unwonted activities.
@@ -4346,7 +4348,7 @@ In his absorption Dangle had let his cigar go out, and now he paused to relight 
 “Well, it’s quite true. He left his ship at Bombay on a few days’ leave to pay a visit up country and was never heard of again. Presumably he is dead. And now, Mr. Cheyne,” Dangle shifted uneasily in his seat and glanced deprecatingly at the other, “now I come to a part of my story which I should be glad to omit. But I must tell you everything so that you may be in a position to decide on the proposal I’m going to make. At the time I was financially in very low water. My job had not been kept for me and I couldn’t get another. I was pretty badly hit, and worse still, I had taken to gambling in the desperate hope of getting some ready money. One night I had been treated on an empty stomach, and being upset from the drink, I plunged more than all my remaining capital. I lost, and then I was down and out, owing fairly large sums to two men﻿—Blessington and Sime. In despair I told them of Schulz’s discovery. They leaped at it and said that if my sister Susan and myself would join in an attempt to get hold of the secret they would not only cancel the debts, but would offer us a square deal and share and share alike. Well, I shouldn’t have agreed, of course, but﻿—well, I did. It was naturally the pressure they brought to bear that made me do it, but it was also partly due to my resentment at the way Price had turned me down. We thought that as far as you were concerned, you were probably expecting nothing and would therefore suffer no disappointment, and we agreed unanimously to send both Frau Schulz and Mrs. Price equal shares with ourselves. I don’t pretend any of us were right, Mr. Cheyne, but that’s what happened.”
 
 ===Chinese===
-“嗯，干真万确。他在孟买下了船，告了几天假要上内陆去走访一趟，从此再无音信。多半是死了。而现在，切恩先生，”丹格尔在座位里不安地挪了挪身子，带着歉意瞥了对方一眼，“现在我讲到我这个故事里我巴不得略过去的一段。可我必须把什么都告诉您，您才好对我要提的提议作出裁断。那时候，我在钱财上正陷在浅水里。我的差事没有替我留着，另找又找不着。我跌得不轻；更糟的是，我指望捞点儿现钱救急，竟沾上了赌。一天夜里，我空着肚子受人请酒，几杯下肚，酒劲冲头，一注押下去，比我剩下的全部本钱还多。我输了，就此一败涂地，欠下两个人不小的数目——布莱辛顿和赛姆。绝望之下，我把舒尔茨的发现讲给了他们。他们一口咬住不放，说只要我妹妹苏珊同我肯入伙，合力把这项秘密弄到手，他们非但勾销欠账，还答应给我们一个公道，利益均沾。唉，我自然是不该答应的，可是——唉，我还是答应了。这固然是他们施加的压力逼出来的，可也有一半，是因为普赖斯回绝我的那副样子，我心里存着怨气。我们那时盘算，单说您这一头，多半什么也不指望，因而也谈不上什么失望；我们还一致议定，给舒尔茨太太和普赖斯太太的份额，同我们自己的一律相等。我不假装我们哪一个做得对，切恩先生，可事情原是这么来的。”
+“嗯，千真万确。他在孟买下了船，告了几天假要上内陆去走访一趟，从此再无音信。多半是死了。而现在，切恩先生，”丹格尔在座位里不安地挪了挪身子，带着歉意瞥了对方一眼，“现在我讲到我这个故事里我巴不得略过去的一段。可我必须把什么都告诉您，您才好对我要提的提议作出裁断。那时候，我在钱财上正陷在浅水里。我的差事没有替我留着，另找又找不着。我跌得不轻；更糟的是，我指望捞点儿现钱救急，竟沾上了赌。一天夜里，我空着肚子受人请酒，几杯下肚，酒劲冲头，一注押下去，比我剩下的全部本钱还多。我输了，就此一败涂地，欠下两个人不小的数目——布莱辛顿和赛姆。绝望之下，我把舒尔茨的发现讲给了他们。他们一口咬住不放，说只要我妹妹苏珊同我肯入伙，合力把这项秘密弄到手，他们非但勾销欠账，还答应给我们一个公道，利益均沾。唉，我自然是不该答应的，可是——唉，我还是答应了。这固然是他们施加的压力逼出来的，可也有一半，是因为普赖斯回绝我的那副样子，我心里存着怨气。我们那时盘算，单说您这一头，多半什么也不指望，因而也谈不上什么失望；我们还一致议定，给舒尔茨太太和普赖斯太太的份额，同我们自己的一律相等。我不假装我们哪一个做得对，切恩先生，可事情原是这么来的。”
 
 ===Original===
 “I can understand it very well,” said Cheyne. He was always generous to a fault and this frank avowal had mollified his wrath. “But you haven’t told me if you read the cipher.”
@@ -4968,7 +4970,7 @@ On the way French made him draw a sketch map of the position of Earlswood, and o
 Cheyne followed French as he hurried up to the door and gave a thundering knock. There was no answer, and walking round the house, the two men examined the windows. These being all fastened, French turned his attention to the back door, and after two or three minutes’ work with a bunch of skeleton keys the bolt shot back, and followed by Cheyne and two of his men, he entered the house.
 
 ===Chinese===
-弗伦奇抢步上前，把门敲得震天响，切恩跟在后面。无人应门，两人便绕宅一周，逐扇查看窗户。窗户全都闩得严严实实，弗伦奇便转而去对付后门；拿一串万能钥匙摆弄了两三分钟，门闩一弹，开了；他带着切恩和两名手下了宅子。
+弗伦奇抢步上前，把门敲得震天响，切恩跟在后面。无人应门，两人便绕宅一周，逐扇查看窗户。窗户全都闩得严严实实，弗伦奇便转而去对付后门；拿一串万能钥匙摆弄了两三分钟，门闩一弹，开了；他带着切恩和两名手下进了宅子。
 
 ===Original===
 A short search revealed the fact that the birds had flown, hurriedly, it seemed, as everything had been left exactly as during Cheyne’s visit. On the table in the sitting room stood the glasses from which they had drunk their whisky, the box of cigars lay open beside them and the chairs were still drawn up to the table. But there was no sign of Sime or Dangle, and a hurried look round revealed no clue to their whereabouts.
@@ -4980,7 +4982,7 @@ A short search revealed the fact that the birds had flown, hurriedly, it seemed,
 “I feared as much,” French commented, as he sent a constable to call in the men who were surrounding the house, “but we have still two strings to our bow.” He turned to the others, and rapidly gave his orders. “You, Hinckston and Tucker, remain here and arrest anyone who enters this house. Simmons, go to Locke Street, off Southampton Row, and find Speedwell, of Horton & Lavender’s Detective Agency. You know him, don’t you? Well, find him and tell him this affair has developed into attempted murder and abduction, and ask him can he give any information to the Yard. Tell him I’m in charge. The rest of you come with me to﻿—what did Speedwell give you as Sime’s address, Mr. Cheyne?﻿ ﻿… All right, I have it here﻿—to 12 Colton Street, Putney. We shall carry out the same plan there, surround the house, and then enter and search it. All got that? Come along, Mr. Cheyne.”
 
 ===Chinese===
-“不出我所料。”弗伦奇一面派一名警士去把围宅的手下召回来，一面评道，“不过我们弓上还有两根弦。”他转向其余众人，利落地发号施令。“你，辛克斯顿（Hinckston）和塔克（Tucker），留在这儿守着这座宅子，谁进来就逮捕谁。西蒙斯（Simmons），去南安普敦街（Southampton Row）旁的洛克街（Locke Street），找霍顿-拉文德私家侦探社的斯皮德韦尔。你认得他，对不对？好，找到他，告诉他这桩事已经演变成谋杀未遂加绑架，问问他能不能向苏格兰场提供些情况。告诉他此案由我主办。其余的跟我去——切恩先生，斯皮德韦尔报给你的赛姆的地址是什么来着？……好，我这儿记着呢——去帕特尼科尔顿街12号。到了那边照方抓药：先围宅，再进屋搜查。都记下了？走吧，切恩先生。”
+“不出我所料。”弗伦奇一面派一名警员去把围宅的手下召回来，一面评道，“不过我们弓上还有两根弦。”他转向其余众人，利落地发号施令。“你，辛克斯顿（Hinckston）和塔克（Tucker），留在这儿守着这座宅子，谁进来就逮捕谁。西蒙斯（Simmons），去南安普敦街（Southampton Row）旁的洛克街（Locke Street），找霍顿-拉文德私家侦探社的斯皮德韦尔。你认得他，对不对？好，找到他，告诉他这桩事已经演变成谋杀未遂加绑架，问问他能不能向苏格兰场提供些情况。告诉他此案由我主办。其余的跟我去——切恩先生，斯皮德韦尔报给你的赛姆的地址是什么来着？……好，我这儿记着呢——去帕特尼科尔顿街12号。到了那边照方抓药：先围宅，再进屋搜查。都记下了？走吧，切恩先生。”
 
 ===Original===
 They hurried back to the cars and were soon running﻿—somewhat over the legal speed﻿—back to town. French, though he had shown energy enough at Earlswood, was willing to chat now in a pleasant, leisurely way, though he continued to interlard his remarks with questions on the details of Cheyne’s story. Then he took over the tracing, and examined it curiously. “I’ll have a go at this later,” he said, as he put it in his pocket, “but I can scarcely believe they would have given you the genuine article.”
@@ -5905,7 +5907,7 @@ A glance showed Cheyne the brown cloth, fur-trimmed coat Joan had worn on the pr
 “Then I think Mrs. Sproule saw her wearing it today. We may take it, I think, either that she returned here last night and changed her clothes, or else that someone brought in her coat and shoes, left them here and took out her others.”
 
 ===Chinese===
-“那么我想，斯普劳尔太太今天看见她穿的就是那件。我想我们可以认定：要么她昨夜回到过这里，换过衣裳；要么是有人把她的皮大衣和这双鞋送了进来，撂在这里，把她那几件带走了。”
+“那么我想，斯普劳尔太太今天看见她穿的就是那件。我想我们可以认定：要么她昨夜回到过这里，换过衣裳；要么是有人把她的大衣和这双鞋送了进来，撂在这里，把她那几件带走了。”
 
 ===Original===
 “The latter, I should think,” Cheyne declared.
@@ -6449,7 +6451,7 @@ Cheyne having reluctantly taken his leave, French turned to routine business, wh
 Sergeant Burnett, the man he had put on the Waterloo Station job, was waiting for him, and reported success in his mission. He had, he said, spent the whole of the day from early morning at the station, and at last he had obtained what he wanted. A taximan on a nearby stand had been called to the footpath at the arrival side of the station at about 2:00 p.m. He had drawn up behind an old black car, which he had thought was a Napier. His own fare, a lady, kept him waiting for a few seconds while she took a somewhat leisurely farewell of the gentleman who was seeing her off, and during this time he had idly watched the vehicle in front. He had seen an invalid lady in a sable colored fur coat being helped in. There was a second lady with her, and a tall man. The three got in, and the car moved off at the same time as his own. Sergeant Burnett had questioned the man on the appearance of the travelers, and was pretty certain that they were Joan, Susan, and Sime. Dangle, so far as he could learn, was not with them.
 
 ===Chinese===
-他派去办滑铁卢车站差事的伯内特警士正候着他，报告差事办成了。据他说，他从一大早起就在车站泡了一整天，终于问出了想要的东西。附近候客点上的一个出租汽车司机，那天下午 2:00 前后被叫到车站到达一侧的人行道旁。他把车停在一辆黑色旧车后头，心里估摸着那是辆纳皮尔（Napier）。他自己的乘客是位太太，同送行的先生慢条斯理地道别，害他多等了几秒钟；就在这几秒钟里，他闲着无事，把前头那辆车瞧了个大概。他看见一位身穿黑貂色裘皮大衣、病恹恹模样的太太被人搀扶上车，随行的还有另一位太太和一个高个子男人。三人上了车，那车便同他自己的车同时开动。伯内特警士盘问过那人几位旅客的相貌，颇有把握地认定：正是琼、苏珊和赛姆。至于丹格尔，据他所能查知的，没有同行。
+他派去办滑铁卢车站差事的伯内特警士正候着他，报告差事办成了。据他说，他从一大早起就在车站泡了一整天，终于问出了想要的东西。附近候客点上的一个出租汽车司机，那天下午 2:00 前后被叫到车站到达一侧的人行道旁。他把车停在一辆黑色旧车后头，心里估摸着那是辆内皮尔。他自己的乘客是位太太，同送行的先生慢条斯理地道别，害他多等了几秒钟；就在这几秒钟里，他闲着无事，把前头那辆车瞧了个大概。他看见一位身穿黑貂色裘皮大衣、病恹恹模样的太太被人搀扶上车，随行的还有另一位太太和一个高个子男人。三人上了车，那车便同他自己的车同时开动。伯内特警士盘问过那人几位旅客的相貌，颇有把握地认定：正是琼、苏珊和赛姆。至于丹格尔，据他所能查知的，没有同行。
 
 ===Original===
 French felt the sudden thrill of the artist who has just caught the elusive effect of light which he wanted, as he reflected how sound had been his deduction. He had considered it likely that these people would use Waterloo Station to effect the change of cars, and now it seemed that they had done so. Nothing like a bit of imagination, he thought, as he good-naturedly complimented the sergeant on his powers, and dismissed him.
@@ -6473,7 +6475,7 @@ Apart from his actual business, he was looking forward with considerable keennes
 They left the Parkeston Quay at 10:30, and by 6 next morning French was on deck. He was anxious to miss no possible sight of the approach of Zeebrugge. He had read with a thrilled and breathless interest the story of what was perhaps the greatest naval exploit of all time﻿—as, indeed, who has not?﻿—and as the long, low line of the famous mole loomed up rather starboard of straight ahead, his heart beat faster and a lump came in his throat. There, away to the right, round the curve of the long pier, must have been where *Vindictive* boarded, where in an inferno of fire her crew reached with their scaling ladders the top of the great sea wall, and climbing down on the inside, joined a hand-to-hand fight with the German defenders. And here, at the left hand end of the huge semicircle, was the lighthouse, which he was now rounding as *Thetis*, *Intrepid*, and *Iphigenia* rounded it on that historic night. He tried to picture the scene. The screen of smoke to sea, which baffled the searchlights of the defenders and from which mysterious and unexpected craft emerged at intervals, the flashing lights as guns were fired and shells burst over the mole, the sea, and the low-lying sand dunes of the coast behind. The din of hell in the air, fire, smoke, explosion, and death﻿—and those three ships passing on; *Thetis* a wreck, struck and fiercely burning, forced aside by the destruction of her gear, but lighting her fellows straight to their goal﻿—the mouth of the canal which led to the submarine base at Bruges. French crossed the deck and gazed at the spot with its swing bridge and stone side walls, as he thought how, had the desperate venture failed, history might have been changed and at that touch and go period of the war the Central Powers might have triumphed. It was with renewed pride and wonder in the men who conceived and carried out the wonderful enterprise that he crossed back over the deck and set himself to the business of landing.
 
 ===Chinese===
-船 10:30 离开帕克斯顿码头（Parkeston Quay），第二天早晨 6 点，弗伦奇已经站在甲板上了。他生怕错过泽布吕赫渐渐驶近时可能望见的任何一景。那桩也许是有史以来最伟大的海上壮举，他早怀着屏息动魄的心情读过它的始末——说实在的，谁又没读过呢？——当那道著名的防波堤又长又低的轮廓，在正前方偏右一点的方向上隐隐浮现时，他的心跳快了，喉咙里也哽了一下。那边，靠右远处，绕着长堤的弧线，想必就是“温迪克蒂夫”号（Vindictive）靠帮登岸之处，就是在一片烈火地狱之中，她的船员用攀墙梯够上大防波堤顶、再翻到里面下去、同德国守军短兵相接之处。而这边，在巨大半圆的左端，是那座灯塔——此刻他正绕着它转弯，一如在那个历史性的夜晚“忒提斯”号（Thetis）、“因特雷皮德”号（Intrepid）和“伊菲革涅亚”号（Iphigenia）绕过它一样。他竭力想象当时的景象：海面上那道烟幕，叫守军的探照灯无从捉摸，又不时有神秘的、出人意料的舰艇从烟里钻出来；炮口火光闪烁，炮弹在防波堤上、海面上、还有身后海岸低低的沙丘上炸开；半空中地狱般的喧嚣，火、烟、爆炸和死亡——而那三艘船继续前行；“忒提斯”号已成残骸，中弹后燃起熊熊大火，操纵装置被毁，被挤偏到一旁，却仍为她的伙伴们引路，直指目标——那便是通往布鲁日潜艇基地的运河口。弗伦奇横过甲板，凝望那处地方——带着活动桥和石砌的堤壁，心想：倘若那场孤注一掷的行动失利，历史或许已然改写；在大战那个千钧一发的关头，同盟国（Central Powers）说不定已告得手。他重新怀着对那些构想并完成这项壮举的人们的骄傲与惊叹走回甲板另一侧，着手办登陆的事。
+船 10:30 离开帕克斯顿码头（Parkeston Quay），第二天早晨 6 点，弗伦奇已经站在甲板上了。他生怕错过泽布吕赫渐渐驶近时可能望见的任何一景。那桩也许是有史以来最伟大的海上壮举，他早怀着屏息动魄的心情读过它的始末——说实在的，谁又没读过呢？——当那道著名的防波堤又长又低的轮廓，在正前方偏右一点的方向上隐隐浮现时，他的心跳快了，喉咙里也哽了一下。那边，靠右远处，绕着长堤的弧线，想必就是*温迪克蒂夫*号（*Vindictive*）靠帮登岸之处，就是在一片烈火地狱之中，她的船员用攀墙梯够上大防波堤顶、再翻到里面下去、同德国守军短兵相接之处。而这边，在巨大半圆的左端，是那座灯塔——此刻他正绕着它转弯，一如在那个历史性的夜晚*忒提斯*号（*Thetis*）、*因特雷皮德*号（*Intrepid*）和*伊菲革涅亚*号（*Iphigenia*）绕过它一样。他竭力想象当时的景象：海面上那道烟幕，叫守军的探照灯无从捉摸，又不时有神秘的、出人意料的舰艇从烟里钻出来；炮口火光闪烁，炮弹在防波堤上、海面上、还有身后海岸低低的沙丘上炸开；半空中地狱般的喧嚣，火、烟、爆炸和死亡——而那三艘船继续前行；*忒提斯*号已成残骸，中弹后燃起熊熊大火，操纵装置被毁，被挤偏到一旁，却仍为她的伙伴们引路，直指目标——那便是通往布鲁日潜艇基地的运河口。弗伦奇横过甲板，凝望那处地方——带着活动桥和石砌的堤壁，心想：倘若那场孤注一掷的行动失利，历史或许已然改写；在大战那个千钧一发的关头，同盟国（Central Powers）说不定已告得手。他重新怀着对那些构想并完成这项壮举的人们的骄傲与惊叹走回甲板另一侧，着手办登陆的事。
 
 ===Original===
 A short run past the sandhills at the coast and across the flat Belgian fields brought the spires of Bruges into view, and slowly rounding a sharp curve through the gardens of the houses in the suburbs, they joined the main line from Ostend, and a few minutes later entered the station. Emerging on to the wide boulevard in front, French’s eyes fell on a bus bearing the legend “Grand Hôtel du Sablon,” and getting in, he was driven across the boulevard and a short way up a long, rather narrow and winding street, between houses some of which seemed to have stood unaltered﻿—and doubtless had﻿—for six hundred years, when Bruges, three times its present size, was the chief trading city of the Hanseatic League. As he turned into the hotel, chimes rang out﻿—from the famous belfry, the porter told him﻿—tinkling, high-pitched bells and silvery, if a trifle thin in the clear morning air.
@@ -6793,7 +6795,7 @@ French was astir betimes next morning, and over his coffee and rolls and honey h
 At the outset he was faced by the handicap of being a stranger in a strange land. If Antwerp had been an English port he would have known just where to get his information, but here he was unfamiliar with the ropes. He did not know if all sailings were published in any paper or available to the public at any office; moreover, his ignorance of both French and Flemish precluded his mixing with clerks or dock loafers from whom he might pick up information. Of course there were the Belgian police, but he did not wish to apply to them if he could carry out his job by himself.
 
 ===Chinese===
-一开头他就遇上一重障碍：人地生疏。安特卫普若是座英国港口，他准知道该上哪儿去打听；可在这里，个中门道他一概不熟。他不知道船期是否都登在什么报纸上，也不知道有什么办公处可供公众查询；再说，他法语、佛兰芒语一窍不通，也就没法混到职员或码头闲汉中间去捡消息。当然还有比利时警方，可只要自己办得成这差事，他并不想去求他们。
+一开头他就遇上一重障碍：人地生疏。安特卫普若是座英国港口，他准知道该上哪儿去打听；可在这里，个中门道他一概不熟。他不知道船期是否都登在什么报纸上，也不知道有什么办公处可供公众查询；再说，他法语、弗拉芒语一窍不通，也就没法混到职员或码头闲汉中间去捡消息。当然还有比利时警方，可只要自己办得成这差事，他并不想去求他们。
 
 ===Original===
 However, this part of his problem proved easier of solution than he had expected. Inquiries at the post office revealed the fact that there was a shipping agency in the Rue des Tanneurs, and soon he had reached the place, found a clerk who spoke English, and put his question.
@@ -6871,7 +6873,7 @@ His first glance told French that M. Lowenthal was a man to be watched. Seldom 
 “My name,” he began, “as you will have seen from my card, is French, and I carry out the business of a general agent in London. I am trying to obtain an interview with a friend, who has been staying here, off and on, for some time. I came on here from Brussels in the hope of seeing him, but he had just left. I was told that he had sailed with your ship, the *L’Escaut*, on Thursday afternoon, and if so I called to ask at which port I should be likely to get in touch with him. His name is Dangle.”
 
 ===Chinese===
-“我的姓名，”他开口道，“您从名片上想必已经看到，是弗伦奇，在伦敦做一般代理商的营生。我想见一位朋友一面，他断断续续在此地盘桓了些时日。我从布鲁塞尔赶来指望见他，不巧他刚走。听说他星期四下午搭贵行的船——莱斯考号（*L’Escaut*）——出海了；若是这样，我登门是想请问：到哪个港口最有希望同他取得联系？他的名字是丹格尔。”
+“我的姓名，”他开口道，“您从名片上想必已经看到，是弗伦奇，在伦敦做一般代理商的营生。我想见一位朋友一面，他断断续续在此地盘桓了些时日。我从布鲁塞尔赶来指望见他，不巧他刚走。听说他星期四下午搭贵行的船——*莱斯考*号（*L’Escaut*）——出海了；若是这样，我登门是想请问：到哪个港口最有希望同他取得联系？他的名字是丹格尔。”
 
 ===Original===
 While French spoke he watched the other narrowly, on his favorite theory that the involuntary replies to unexpected remarks﻿—starts, changes of expression, sudden pallors﻿—were more valuable than spoken answers.
@@ -6955,7 +6957,7 @@ The youth’s eyes had brightened at the suggestion of financial dealings, and F
 “The thing is this: I am joining my friend, M. Dangle, aboard the *L’Escaut* at the first opportunity. It was arranged between us that one of us should take with him a couple of dozen of champagne. I want to know whether he took the stuff, or whether I am to. Can you help me at all?”
 
 ===Chinese===
-“事情是这样：一有机会，我就要上莱斯考号去会我的朋友丹格尔先生。我们俩讲定了，由一个人带上两打香槟。我想知道，那批货究竟是他带了，还是该由我来带。你能不能帮个忙？”
+“事情是这样：一有机会，我就要上*莱斯考*号去会我的朋友丹格尔先生。我们俩讲定了，由一个人带上两打香槟。我想知道，那批货究竟是他带了，还是该由我来带。你能不能帮个忙？”
 
 ===Original===
 The clerk’s English, though fairly good, was not quite equal to such a strain, and French had to repeat himself less idiomatically. But the boy grasped his meaning at last, and then at once dashed his hopes by saying he had never heard of any M. Dangle.
@@ -6997,13 +6999,13 @@ The clerk shook his head. He had not known upon what business M. Charles had ca
 “Oh, well, it can’t be helped,” French declared. “I thought that perhaps when he was in with you last Wednesday you might have heard something about it. You don’t know what luggage he took aboard the *L’Escaut*?”
 
 ===Chinese===
-“唉，那也没法子，”弗伦奇说道。“我原想着，上星期三他在你们里间的当口，你们兴许听到过一句半句呢。他带上莱斯考号的行李是些什么，你也不知道么？”
+“唉，那也没法子，”弗伦奇说道。“我原想着，上星期三他在你们里间的当口，你们兴许听到过一句半句呢。他带上*莱斯考*号的行李是些什么，你也不知道么？”
 
 ===Original===
 The clerk had not been aware that M. Charles had embarked on the freighter, still less did he know of what his luggage had consisted. But as French talked on in his pleasant way, the following facts became apparent; first, that Dangle for some weeks past had been an occasional visitor at the shipping office; second, that on the previous Wednesday he had been closeted with the partners for the greater part of the day; third, that the *L’Escaut* had evidently sailed on an expedition of considerable importance and length, for a vast deal of stores had gone aboard her, about which both partners had shown very keen anxiety; fourthly, that not only had M. Merkel, the senior partner, himself sailed on her, but it was likely that he intended to be away some time as M. Lowenthal had moved into his room, and lastly, that the *L’Escaut* had come up from the firm’s yard during the Wednesday night and had anchored in the river off the Steen until she left about 3:00 p.m. on the Thursday.
 
 ===Chinese===
-夏尔先生登上了那艘货轮，小伙计先前并不知道；他带了些什么行李，就更无从知晓了。可是经弗伦奇一路亲切地闲谈，下面几桩事实渐渐显豁出来：第一，几个星期以来，丹格尔时不时到这航运事务所来走动；第二，上星期三那一整天，大半工夫他都同两位合伙人关在里间密谈；第三，莱斯考号这回显然是执行一趟相当紧要、也相当长远的远航，因为船上装了大量物料储备，两位合伙人对这些物料都挂心得紧；第四，不单是大合伙人默克尔先生本人随船出海了，而且看来他打算离家相当时日，因为洛温塔尔先生已经搬进了他的房间；末了，莱斯考号是星期三夜里从商行的船坞里开上来的，一直在斯滕堡外的河面上下锚，直到星期四下午 3:00 前后才离港。
+夏尔先生登上了那艘货轮，小伙计先前并不知道；他带了些什么行李，就更无从知晓了。可是经弗伦奇一路亲切地闲谈，下面几桩事实渐渐显豁出来：第一，几个星期以来，丹格尔时不时到这航运事务所来走动；第二，上星期三那一整天，大半工夫他都同两位合伙人关在里间密谈；第三，*莱斯考*号这回显然是执行一趟相当紧要、也相当长远的远航，因为船上装了大量物料储备，两位合伙人对这些物料都挂心得紧；第四，不单是大合伙人默克尔先生本人随船出海了，而且看来他打算离家相当时日，因为洛温塔尔先生已经搬进了他的房间；末了，*莱斯考*号是星期三夜里从商行的船坞里开上来的，一直在斯滕堡外的河面上下锚，直到星期四下午 3:00 前后才离港。
 
 ===Original===
 These admissions made it abundantly clear that French was once more on the right track, and he handed over his five francs with the feeling that he had made the cheapest bargain of his life.
@@ -7027,7 +7029,7 @@ He felt himself held up by the language difficulty. Up to the present he had had
 A trial convinced him that his fears were well founded, and he lost a solid hour in finding the Berlitz School and engaging a young linguist with a reputation for discretion. Then, accompanied by M. Jules Renard, he returned to the quays and set systematically to work. He began by inquiring where boats might be hired, and where there were steps at which ships’ boats might come alongside. Taking these in turn he asked had the boatmen taken a passenger out to the *L’Escaut* between 2:00 and 3:00 p.m. on the previous Thursday? Or had the loafer, stevedore, shunter, or constable, as the case might be, noticed if a boat had come ashore from the same vessel on the same date and at the same time?
 
 ===Chinese===
-试了那么一回，他便确信所虑不虚，于是足足耗掉一个钟头，寻到伯利茨语言学校（Berlitz School），雇下一位素有口风谨严之誉的年轻语言学者。此后，由朱尔·勒纳尔先生（M. Jules Renard）作陪，他回到码头，有条不紊地干了起来。他先打听哪里可以雇到小艇，哪里有供船板靠岸的台阶；然后挨处问过去：上星期四下午 2:00 到 3:00 之间，众位船夫可曾送一位乘客去莱斯考号？或者——视对方是闲汉、装卸工、调车工还是警察而定——可曾有人留意到，同一日期、同一时刻，有一条小艇从那艘船上回靠过岸？
+试了那么一回，他便确信所虑不虚，于是足足耗掉一个钟头，寻到伯利茨语言学校（Berlitz School），雇下一位素有口风谨严之誉的年轻语言学者。此后，由朱尔·勒纳尔先生（M. Jules Renard）作陪，他回到码头，有条不紊地干了起来。他先打听哪里可以雇到小艇，哪里有供船板靠岸的台阶；然后挨处问过去：上星期四下午 2:00 到 3:00 之间，众位船夫可曾送一位乘客去*莱斯考*号？或者——视对方是闲汉、装卸工、调车工还是警察而定——可曾有人留意到，同一日期、同一时刻，有一条小艇从那艘船上回靠过岸？
 
 ===Original===
 Though the work was easy it bade fair to be tedious, and therefore for more than one reason French felt a glow of satisfaction when at his fourth inquiry his question received an affirmative answer. A wizened old man, one of a small knot of longshoremen whom M. Renard addressed, separated himself from his companions and came forward. He said that he was a boatman, and that he had been hailed by a man﻿—an Englishman, he believed﻿—at the time stated, and had rowed him out to the ship.
@@ -7069,7 +7071,7 @@ This was unexpected but most welcome news, though as French thought over it, he 
 Half an hour later he struck oil for the second time. Another boatman, a little further along the quays, had also rowed a passenger out to the *L’Escaut*, and this one, it appeared, was Dangle. But though French kept working steadily away, he could hear nothing of Sime.
 
 ===Chinese===
-半个钟头后，他第二回凿出了油。码头再往前去些，另一个船夫也曾送一位乘客去莱斯考号，而这一位，据说正是丹格尔。可是任凭弗伦奇稳扎稳打一路查下去，赛姆却杳无音信。
+半个钟头后，他第二回凿出了油。码头再往前去些，另一个船夫也曾送一位乘客去*莱斯考*号，而这一位，据说正是丹格尔。可是任凭弗伦奇稳扎稳打一路查下去，赛姆却杳无音信。
 
 ===Original===
 In the end it was a suggestion of Renard’s that put him once more on the trail. The interpreter proved an intelligent youth, and when he had grasped the point at issue, he stopped and pointed to the river.
@@ -7141,13 +7143,13 @@ Half an hour later they had reached the Tête de Flandre﻿—the low-lying west
 It appeared that about 1:00 p.m. on the day in question, a strapping young boatman had noticed three strangers approaching from the direction of the Waes Station, a hundred yards or more distant. They consisted of a tall, clean-shaven man of something under middle age and two women, both young. One was tall and strongly made and dark as to hair and eyes, the other was slighter and with red gold hair. The smaller one seemed to be ill, and was stumbling along between the other two, each of whom supported her by an arm. None of the trio could speak French or Flemish, but they managed by signs to convey the information that they wanted to be put on board the *L’Escaut*, which was lying out in midstream. The man had rowed them out, and they had been received on board by an elderly gentleman with a dark beard.
 
 ===Chinese===
-据说在前面说的那个日子下午 1:00 前后，一个魁梧的年轻船夫注意到三个陌生人，打百码开外的韦斯车站方向走来。三人是一个高个子、脸刮得干干净净、年纪还没到中年的男人，和两个年轻女子：一个高挑结实，头发眼睛都黑；另一个纤瘦些，一头红金色头发。瘦小的那位像是病了，踉踉跄跄走在两人中间，一边一个架着她的胳膊。三人谁也不会说法语或佛兰芒语，只靠连比带划表明：要人送他们上停在河心的莱斯考号。船夫把他们划了出去，船上是一位黑胡子的上了年纪的绅士把他们接上去的。
+据说在前面说的那个日子下午 1:00 前后，一个魁梧的年轻船夫注意到三个陌生人，打百码开外的韦斯车站方向走来。三人是一个高个子、脸刮得干干净净、年纪还没到中年的男人，和两个年轻女子：一个高挑结实，头发眼睛都黑；另一个纤瘦些，一头红金色头发。瘦小的那位像是病了，踉踉跄跄走在两人中间，一边一个架着她的胳膊。三人谁也不会说法语或弗拉芒语，只靠连比带划表明：要人送他们上停在河心的*莱斯考*号。船夫把他们划了出去，船上是一位黑胡子的上了年纪的绅士把他们接上去的。
 
 ===Original===
 Further questions produced the information that the fair lady appeared to be seriously ill, though whether it was her mind or body that was affected, the boatman couldn’t be sure. She was able to walk, but would not do so unless urged on by the others. She had not spoken or taken any interest in the journey. She had not appeared even to look round her, but had sat gazing listlessly at nothing, with a vacant expression in her eyes. Her companions had had real difficulty in getting her up the short ladder on to the *L’Escaut*’s deck.
 
 ===Chinese===
-再三追问之下又问出：那位浅色头发的太太病得像是不轻，只是病在心上还是身上，船夫拿不准。她走得动，可若没人催促，便不肯挪步。一路上一言不发，对这趟行程全无兴致，甚至像是连四下里都不曾看一看，只呆坐着恹恹地望着虚空，眼里一片空茫。她的同伴们扶她攀上那段短短的舷梯、登上莱斯考号的甲板，着实费了一番手脚。
+再三追问之下又问出：那位浅色头发的太太病得像是不轻，只是病在心上还是身上，船夫拿不准。她走得动，可若没人催促，便不肯挪步。一路上一言不发，对这趟行程全无兴致，甚至像是连四下里都不曾看一看，只呆坐着恹恹地望着虚空，眼里一片空茫。她的同伴们扶她攀上那段短短的舷梯、登上*莱斯考*号的甲板，着实费了一番手脚。
 
 ===Original===
 The news was rather unexpected to French. About Joan Merrill it was both disconcerting and reassuring; the former because he could not see that the gang had anything but a sinister reason for inveigling the young girl aboard the ship﻿—probably she will fall overboard at night, he thought; the latter because she was at least still alive, or had been two days ago. It was quite evident that she was drugged, probably with morphine or something similar. It might, however, mean that while wishing Joan no harm, they were taking her with them on their expedition to insure her silence as to their movements.
@@ -7213,19 +7215,19 @@ Not a single word of this statement did French believe, but he saw that unless h
 French proceeded to question the junior partner with considerable thoroughness, but he could not shake his statement. The only additional facts he learned were that the *L’Escaut* was going to Casablanca on the order of the Moroccan Government to load up a cargo of agricultural samples for the Italian market, and that M. Merkel was accompanying it simply as a holiday trip.
 
 ===Chinese===
-弗伦奇接着又相当彻底地盘问了这位小合伙人一番，却始终没能动摇他的供词。他额外问出来的只有两件事：其一，莱斯考号是奉摩洛哥政府之命前往卡萨布兰卡，装运一船供应意大利市场的农产品样品；其二，默克尔先生随船同行，纯粹是当作一趟假日消游。
+弗伦奇接着又相当彻底地盘问了这位小合伙人一番，却始终没能动摇他的供词。他额外问出来的只有两件事：其一，*莱斯考*号是奉摩洛哥政府之命前往卡萨布兰卡，装运一船供应意大利市场的农产品样品；其二，默克尔先生随船同行，纯粹是当作一趟假日消游。
 
 ===Original===
 With this French had to be content, and he went to the post office, and got through on the long distance telephone to his chief at the Yard. To him he repeated the essentials of the tale, asking him to inquire from the Moroccan authorities as to the truth of their portion of it, as well as to endeavor to trace the *L’Escaut*.
 
 ===Chinese===
-事已至此，弗伦奇也只好满足。他去邮局接通了打给苏格兰场上司的长途电话，把这件事的要点向他复述了一遍，请他向摩洛哥当局查证其中摩方说法的真伪，同时设法追查莱斯考号的下落。
+事已至此，弗伦奇也只好满足。他去邮局接通了打给苏格兰场上司的长途电话，把这件事的要点向他复述了一遍，请他向摩洛哥当局查证其中摩方说法的真伪，同时设法追查*莱斯考*号的下落。
 
 ===Original===
 On leaving the post office, it occurred to him that communication with the *L’Escaut* should be possible by wireless, and he returned to the Rue des Tanneurs to ascertain this point. There he was told that just after he had left M. Lowenthal had received a telephone call, requiring his immediate presence in Holland, and he had with a great rush caught the afternoon express for the Dutch capital.
 
 ===Chinese===
-出了邮局，他忽然想到，同莱斯考号联系应该可以走无线电这条路，便又折回制革匠街来问个明白。到那里却听说，他前脚刚走，洛温塔尔先生后脚就接了一个电话，有事要他即刻赶赴荷兰，他便火急火燎地搭上午后开往荷兰首都的快车走了。
+出了邮局，他忽然想到，同*莱斯考*号联系应该可以走无线电这条路，便又折回制革匠街来问个明白。到那里却听说，他前脚刚走，洛温塔尔先生后脚就接了一个电话，有事要他即刻赶赴荷兰，他便火急火燎地搭上午后开往荷兰首都的快车走了。
 
 ===Original===
 “Skedaddled, by Jove!” said French to himself. “Guess that lets in the Belgian police.”
@@ -7371,7 +7373,7 @@ Cheyne having reluctantly taken his departure, French made inquiries as to what 
 Next Lloyd’s had been approached, as to the direction the *L’Escaut* had taken, and a reply had shortly before come in from them. It stated that up to noon on that day, the vessel had not been reported from any of their stations. But this, French realized, might not mean so much. If she had gone south down the English Channel it would have been well on to dark before she reached the Straits of Dover. In any case, had she wished to slip through unseen, she had only to keep out to the middle of the passage, when in ordinary weather she would have been invisible from either coast. On the other hand, had she gone north, she would almost naturally have kept out of sight of land. It was true that in either case she would have been likely to pass some other vessel which would have spoken her, and the fact that no news of such a recognition had come to hand seemed to indicate that she was taking some unusual course out of the track of regular shipping.
 
 ===Chinese===
-第二件，已经向劳合社（Lloyd’s）查询莱斯考号驶往哪个方向，对方不久前刚作了答复：截至当天正午，他们的各处分站都没有报告见到这艘船。不过弗伦奇明白，这也未必说明什么。她若是沿英吉利海峡南下，驶到多佛海峡时天已擦黑。况且，她真想悄悄溜过去，只消走航道正中，天气平常的日子里，两岸都望不见她。反过来，她若是北上，那也自然会离岸远远的，不叫陆地上望见。诚然，无论南下北上，她都可能遇上别的船，同对方互通名号；而这种相遇的消息一条也没传来，看来倒表明她走的是某条不寻常的路线，避开了正规航线。
+第二件，已经向劳合社（Lloyd’s）查询*莱斯考*号驶往哪个方向，对方不久前刚作了答复：截至当天正午，他们的各处分站都没有报告见到这艘船。不过弗伦奇明白，这也未必说明什么。她若是沿英吉利海峡南下，驶到多佛海峡时天已擦黑。况且，她真想悄悄溜过去，只消走航道正中，天气平常的日子里，两岸都望不见她。反过来，她若是北上，那也自然会离岸远远的，不叫陆地上望见。诚然，无论南下北上，她都可能遇上别的船，同对方互通名号；而这种相遇的消息一条也没传来，看来倒表明她走的是某条不寻常的路线，避开了正规航线。
 
 ===Original===
 French wired this information to the Antwerp police, and then, his chief being disengaged, went in and gave him a detailed account of his adventures in Belgium.
@@ -7461,7 +7463,7 @@ He bent over his desk, and French, realizing that the interview had come to an e
 But contrary to his expectations, the next day passed without any news of the *L’Escaut*, and the next, and many days after that. Nor could all his efforts with the tracing throw any light on that mysterious document. As time passed he began to grow more and more despondent, and the fear that he was going to make a mess of the case grew steadily stronger. In vain he laid his difficulties before his wife. For once that final source of inspiration failed him. Mrs. French did not take even one illuminating notion. When the third week had gone by, something akin to despair seized upon the Inspector. The only possibility of hope now seemed to lie in the return of Arnold Price, and French began counting the days until his arrival.
 
 ===Chinese===
-可是与他的期望相反，第二天过去了，莱斯考号毫无消息；第三天又过去，此后一连许多天也是如此。他在描图上使尽浑身解数，也没能让那份神秘文书透出半点亮光。日子一天天过去，他越来越消沉，生怕这桩案子要砸在自己手里，这恐惧也一天强似一天。他把难处摊给妻子看，也是枉然。这最后一处灵感的源头，破天荒头一回没了用场——弗伦奇太太连半点有启发的念头也没能想出来。第三个星期过完，一种近乎绝望的情绪攫住了探长。如今唯一的一点指望，似乎就落在阿诺德·普赖斯回国这件事上，弗伦奇掰着指头数他到来的日子。
+可是与他的期望相反，第二天过去了，*莱斯考*号毫无消息；第三天又过去，此后一连许多天也是如此。他在描图上使尽浑身解数，也没能让那份神秘文书透出半点亮光。日子一天天过去，他越来越消沉，生怕这桩案子要砸在自己手里，这恐惧也一天强似一天。他把难处摊给妻子看，也是枉然。这最后一处灵感的源头，破天荒头一回没了用场——弗伦奇太太连半点有启发的念头也没能想出来。第三个星期过完，一种近乎绝望的情绪攫住了探长。如今唯一的一点指望，似乎就落在阿诺德·普赖斯回国这件事上，弗伦奇掰着指头数他到来的日子。
 
 ===Original===
 One night about three weeks after his return from Belgium he settled down with a cigar after dinner, his thoughts running in their familiar groove: What were these people engaged on? Was there any way in which he could find out? Had he overlooked any evidence or any inquiries? Had he neglected any possible line of research?
@@ -7617,7 +7619,7 @@ The other nodded.
 “I can’t tell you much,” Price returned, “and nothing that will clear up this blessed mystery that seems to have started up. But this is my story for what it’s worth. Before the war I was on one of the Hudson and Spence boats and I had the luck to get into the R.N.R. when hostilities broke out. I stayed on in my old ship till she was torpedoed a couple of years later, then I was appointed third officer on the *Maurania*. We were on a trip from South Africa to Brest with army stores, when one day, just as we came into the English Channel, we were attacked by a U-boat. We had an 18-pounder forward, and by a stroke of luck we gave old Fritz one on the knob that did him in. The boat went down and a dozen of the crew were left swimming. We put out a boat and picked one or two of them up. The skipper was clinging on to a lifebelt, but just as we came up he let go and began to sink. I was in charge of the boat, and some fool notion came over me﻿—I think in the hurry I forgot he was a U-boat skipper﻿—but anyhow like a fool I got overboard and got hold of him. It was nothing like a dramatic rescue﻿—there was no danger to me﻿—and we were back on board inside fifteen minutes.”
 
 ===Chinese===
-“我讲不出多少东西。”普赖斯答道，“也讲不出什么能解开这个凭空冒出来的鬼谜团的东西。不过我的经历就在这里，有用没用随它去。战前我在哈德逊-斯宾斯（Hudson and Spence）商行的船上做事，开战时有幸进了皇家海军后备队（R.N.R.）。我在原来那条船上接着干，直到两年后她被鱼雷击沉，随后我被派到毛拉尼亚号上任三副。我们载着军需品从南非开往布雷斯特，有一天刚进英吉利海峡，一艘U型潜艇袭击了我们。我们舰首有一门 18 磅炮，运气好，一炮正敲在老弗里茨的天灵盖上，结果了它。潜艇沉了，十来个艇员在水里挣扎。我们放下一只小艇，捞起来一两个。那个艇长抓着一只救生圈，可我们刚划到跟前，他一撒手就往下沉。当时我管那条小艇，也不知哪来的糊涂念头——我想是情急之下忘了他是U型潜艇的艇长——总之我像个傻瓜似的翻出船去，抓住了他。这算不上什么戏剧性的营救——我毫无危险——不到一刻钟，我们就回到了大船上。”
+“我讲不出多少东西。”普赖斯答道，“也讲不出什么能解开这个凭空冒出来的鬼谜团的东西。不过我的经历就在这里，有用没用随它去。战前我在哈德逊-斯宾斯（Hudson and Spence）商行的船上做事，开战时有幸进了皇家海军后备队（R.N.R.）。我在原来那条船上接着干，直到两年后她被鱼雷击沉，随后我被派到*毛拉尼亚*号上任三副。我们载着军需品从南非开往布雷斯特，有一天刚进英吉利海峡，一艘U型潜艇袭击了我们。我们舰首有一门 18 磅炮，运气好，一炮正敲在老弗里茨的天灵盖上，结果了它。潜艇沉了，十来个艇员在水里挣扎。我们放下一只小艇，捞起来一两个。那个艇长抓着一只救生圈，可我们刚划到跟前，他一撒手就往下沉。当时我管那条小艇，也不知哪来的糊涂念头——我想是情急之下忘了他是U型潜艇的艇长——总之我像个傻瓜似的翻出船去，抓住了他。这算不上什么戏剧性的营救——我毫无危险——不到一刻钟，我们就回到了大船上。”
 
 ===Original===
 French and Cheyne were listening intently to this familiar story. So far it was almost word for word that told by Dangle. Apparently, then, there was at least one point on which the latter had told the truth.
@@ -7707,7 +7709,7 @@ French spoke for the first time.
 “We found this Dangle a man of imagination, all through, and it is easy to see why he invented that particular yarn. By that time he had undoubtedly read the cipher, and he wanted something to mislead Mr. Cheyne as to its contents. The story of the hard copper would start a bias in Mr. Cheyne’s mind which would tend to keep him off the real scent.” He paused, but his companions not speaking, continued: “Now we have that bias cleared away, at least one interesting fact emerges. The whole business starts with the sea﻿—the U-boat commander, Schulz, and it looks as if it was going to end up with the sea, the tramp, the *L’Escaut*.”
 
 ===Chinese===
-“我们发现这个丹格尔自始至终都是个富于想象的人，他为什么要编那套瞎话，也不难明白。到那时他无疑已经读通了密码，需要点东西，好把切恩先生对密码内容的想法引上岔路。硬铜的故事会在切恩先生心里种下一个先入之见，把他引离真正的线索。”他顿了顿，见两位同伴没有言语，又接着说：“如今这个先入之见扫除了，至少有一桩有趣的事实显露出来。整件事从海上起头——U型潜艇艇长舒尔茨；而看样子，它还要在海上收场——那条货轮，莱斯考号。”
+“我们发现这个丹格尔自始至终都是个富于想象的人，他为什么要编那套瞎话，也不难明白。到那时他无疑已经读通了密码，需要点东西，好把切恩先生对密码内容的想法引上岔路。硬铜的故事会在切恩先生心里种下一个先入之见，把他引离真正的线索。”他顿了顿，见两位同伴没有言语，又接着说：“如今这个先入之见扫除了，至少有一桩有趣的事实显露出来。整件事从海上起头——U型潜艇艇长舒尔茨；而看样子，它还要在海上收场——那条货轮，*莱斯考*号。”
 
 ===Original===
 As French said these words an idea flashed into his mind, and he went on deliberately, but with growing excitement:
@@ -7799,7 +7801,7 @@ Silence reigned for a few moments, then Price sat back from the table and spoke 
 “Look here, Inspector,” he said, knocking the ashes out of his pipe and beginning to fill it with his strong, black mixture, “you said something just now I didn’t quite follow. Let’s get your notion clear. You talked of this thing beginning with the sea﻿—at Schulz, and ending with the sea﻿—at *L’Escaut*, and Schulz’s message being a map. Just what was in your mind?”
 
 ===Chinese===
-“听着，探长，”他说着，在烟斗上磕掉烟灰，动手往里装他那浓烈的黑色板烟，“您刚才说的话我没能完全听懂。咱们把您的想法摆摆明白。您说这件事以海起头——在舒尔茨那里，又以海收尾——在莱斯考号上，还说舒尔茨的遗言是一幅地图。您心里究竟是怎么想的？”
+“听着，探长，”他说着，在烟斗上磕掉烟灰，动手往里装他那浓烈的黑色板烟，“您刚才说的话我没能完全听懂。咱们把您的想法摆摆明白。您说这件事以海起头——在舒尔茨那里，又以海收尾——在*莱斯考*号上，还说舒尔茨的遗言是一幅地图。您心里究竟是怎么想的？”
 
 ===Original===
 “Only the obvious suggestion that if you leave a message which provokes an expedition, you must also convey in your message the destination of that expedition, and a map seems the simplest way of doing it. But on second thoughts I question my first conclusion. There must be an explanation of the secret as well as a direction of how to profit by it, and it would seem to me doubtful that such an explanation could be covered by a map.”
@@ -7817,7 +7819,7 @@ Silence reigned for a few moments, then Price sat back from the table and spoke 
 “I scarcely think salvage,” French answered. “The *L’Escaut* is not a salvage boat, and a boat not specially fitted for the purpose would be of little use. But I thought of treasure all right. This Schulz might have robbed his ships﻿—there would always be money aboard, and even during the war many women traveled with jewelry. The man might easily have made a cache of valuables somewhere round the coast.”
 
 ===Chinese===
-“打捞我看不像。”弗伦奇答道。“莱斯考号不是打捞船，一条不是专门为这行装备起来的船派不上多大用场。不过宝藏嘛，我确实想到了。这个舒尔茨没准劫掠过他经手的船——船上总归有钱，大战年月里连许多妇女都随身带着珠宝。这家伙满可以沿岸找个地方，窖藏下一批值钱之物。”
+“打捞我看不像。”弗伦奇答道。“*莱斯考*号不是打捞船，一条不是专门为这行装备起来的船派不上多大用场。不过宝藏嘛，我确实想到了。这个舒尔茨没准劫掠过他经手的船——船上总归有钱，大战年月里连许多妇女都随身带着珠宝。这家伙满可以沿岸找个地方，窖藏下一批值钱之物。”
 
 ===Original===
 “Easily,” Cheyne intervened, “or he might have learned of some valuable deposit in some out of the way cove round the coast, like those chaps in that clinking tale of Maurice Drake’s, *WO2*.”
@@ -7979,13 +7981,13 @@ The next three towns were Liverpool, Uttoxeter, and Reading, and though none of 
 But when the next three letters were added French gave a mighty shout of victory. No. 6 was Ipswich, No. 7 Andover, and No. 8 Nottingham. **ian** added to **silur** made Silurian.
 
 ===Chinese===
-可等接下来三个字母一添上，弗伦奇便迸出一声胜利的大吼。6 号是伊普斯威奇（Ipswich），7 号是安德沃（Andover），8 号是诺丁汉（Nottingham）。**ian** 加在 **silur** 之后，拼出了 Silurian（西卢里亚号）。
+可等接下来三个字母一添上，弗伦奇便迸出一声胜利的大吼。6 号是伊普斯威奇（Ipswich），7 号是安德沃（Andover），8 号是诺丁汉（Nottingham）。**ian** 加在 **silur** 之后，拼出了 Silurian（*西卢里亚*号）。
 
 ===Original===
 “*Silurian!*” French cried, striking the table a mighty blow with his clenched fist. “*Silurian!* That begins to show a light!”
 
 ===Chinese===
-“西卢里亚号！”弗伦奇喊道，攥起的拳头在桌上重重一击。“西卢里亚号！这下开始透出光亮了！”
+“*西卢里亚*号！”弗伦奇喊道，攥起的拳头在桌上重重一击。“*西卢里亚*号！这下开始透出光亮了！”
 
 ===Original===
 The others stared.
@@ -7997,7 +7999,7 @@ The others stared.
 “Don’t you recognize the name?” went on French. “The *Silurian* was a big Anchor liner, and she was torpedoed on her way to the States with two and a half millions in gold bars aboard!”
 
 ===Chinese===
-“你们不认得这个名字吗？”弗伦奇接着说。“西卢里亚号是安卡班轮公司（Anchor Line）的一条大邮轮，她载着 250 万英镑的金条在开往美国途中被鱼雷击沉了！”
+“你们不认得这个名字吗？”弗伦奇接着说。“*西卢里亚*号是安卡班轮公司（Anchor Line）的一条大邮轮，她载着 250 万英镑的金条在开往美国途中被鱼雷击沉了！”
 
 ===Original===
 The others held their breath and their eyes grew round.
@@ -8255,7 +8257,7 @@ With breathless eagerness the other towns were looked up, and at last French’s
 Taking the initials in order read: Silurianonedegreewestnineteenfathoms, or dividing it into its obvious words﻿—“*Silurian* one degree west nineteen fathoms.”
 
 ===Chinese===
-按顺序取首字母连读，便是：Silurianonedegreewestnineteenfathoms；再按显明的词断开——“西卢里亚号，向西一度，十九英寻”。
+按顺序取首字母连读，便是：Silurianonedegreewestnineteenfathoms；再按显明的词断开——“*西卢里亚*号，向西一度，十九英寻”。
 
 ===Original===
 The three men stared at one another.
@@ -8285,7 +8287,7 @@ French nodded.
 “But,” Cheyne went on in a puzzled tone, “I’ve not got this straight yet. If she’s in nineteen fathoms, why has she not been salved by the Admiralty? Look at the *Laurentic*. She was put down off the Swilly in Ireland, and they salved her gold. Five million pounds’ worth. Salved practically every penny, and in twenty fathoms too.”
 
 ===Chinese===
-“可是，”切恩困惑地接着说，“这一层我还没想通。她要是只沉在十九英寻的水里，海军部怎么没去打捞？看看劳伦蒂克号（the Laurentic）吧。她沉在爱尔兰的斯威利（the Swilly）湾外，他们把她的金子捞了上来。价值 500 万英镑。几乎一个便士不落全捞了回来，而且那还是在二十英寻深的水里。”
+“可是，”切恩困惑地接着说，“这一层我还没想通。她要是只沉在十九英寻的水里，海军部怎么没去打捞？看看*劳伦蒂克*号（*Laurentic*）吧。她沉在爱尔兰的斯威利（the Swilly）湾外，他们把她的金子捞了上来。价值 500 万英镑。几乎一个便士不落全捞了回来，而且那还是在二十英寻深的水里。”
 
 ===Original===
 Price was considering another problem.
@@ -8309,7 +8311,7 @@ French could not answer either of the questions, and he did not try. Instead he 
 “Hallo! Is that Lloyd’s? Put me through to the Record Department, please﻿ ﻿… Is Mr. Sam Pullar there? Tell him Inspector French of Scotland Yard wants to speak to him﻿ ﻿… Hallo, Sam!﻿ ﻿… Yes﻿ ﻿… Haven’t seen you for ages﻿ ﻿… Look here, Sam, I want you to do me a favor. It’s rather urgent, and I’d be grateful if you could look after it just now.﻿ ﻿… Yes, I’ll hold on. I want to know anything you can tell me about the sinking of the *Silurian*. You remember, she had two and a half millions on her in gold, and the U-boats got her somewhere between this country and the States, I think in ’17﻿ ﻿… What’s that?﻿ ﻿… Yes, all that and anything else you can tell me.” He took the receiver from his ear. “Friend of mine in Lloyd’s,” he explained. “We ought to get some light from his reply.”
 
 ===Chinese===
-“喂！是劳合社（Lloyd’s）吗？请给我接档案部。……萨姆·普拉（Sam Pullar）先生在吗？请告诉他苏格兰场的弗伦奇探长找他……喂，萨姆！……是啊……好久没见你了……听着，萨姆，我想请你帮个忙。事情相当急，你要是能立刻办一办，我很感激。……好，我握着听筒等。西卢里亚号沉没的事，你能告诉我什么都想告诉我。你记得的，她船上带着 250 万英镑的金子，是在我国和美国之间的海面上被 U 型潜艇干掉的，我想是在 ’17 年……什么？……对，那些都要，另外还有什么也一并列给我。”他把听筒从耳边拿开。“劳合社的一个朋友，”他解释道，“他的回话应该能给我们一些启发。”
+“喂！是劳合社（Lloyd’s）吗？请给我接档案部。……萨姆·普拉（Sam Pullar）先生在吗？请告诉他苏格兰场的弗伦奇探长找他……喂，萨姆！……是啊……好久没见你了……听着，萨姆，我想请你帮个忙。事情相当急，你要是能立刻办一办，我很感激。……好，我握着听筒等。关于*西卢里亚*号沉没的事，凡是你能告诉我的，我都想知道。你记得的，她船上带着 250 万英镑的金子，是在我国和美国之间的海面上被 U 型潜艇干掉的，我想是在 1917 年……什么？……对，那些都要，另外还有什么也一并列给我。”他把听筒从耳边拿开。“劳合社的一个朋友，”他解释道，“他的回话应该能给我们一些启发。”
 
 ===Original===
 Silence reigned for a couple of minutes, then French spoke again. “Let me repeat that,” he said, seizing a pad and scribbling furiously. “Latitude 41 degrees 36 minutes north, longitude 28 degrees 53 minutes west. Right. How was that known?﻿ ﻿… But there was no direct information?﻿ ﻿… Was the gold insured?﻿ ﻿… Well, it’s an involved business, I could hardly tell you over the phone. I’ll explain it first time we meet﻿ ﻿… Thank you, Sam. Much obliged.”
@@ -8357,13 +8359,13 @@ He had scarcely finished speaking when the door opened, and a tall, alert-lookin
 “Seat yourself, Barnes, and listen to my tale. These gentlemen are concerned with a curious story,” and he gave a brief résumé of the strange events which had led up to the existing situation. “Now,” he went on, “when we found it was connected with the *Silurian* I rang up Sam Pullar at Lloyd’s, and this is what he told me. The *Silurian* sailed from this country on the 16th of February, 1917. She was bound for New York, and she had two and a half millions on her in bullion as well as a fair number of passengers. She was a big boat﻿—an Anchor liner of some 15,000 tons. You remember about her?”
 
 ===Chinese===
-“请坐，巴恩斯，听我讲这段故事。这几位先生正牵扯在一桩离奇的事里。”他把引出眼前这步局面的种种怪事择要讲了一遍。“是这样，”他接着说，“我们发现事情跟西卢里亚号有关，就给劳合社的萨姆·普拉挂了电话，他告诉我的如下。西卢里亚号于 1917 年 2 月 16 日从我国启航。她此行开往纽约，船上装着 250 万英镑的金条，还有为数不少的乘客。她是一条大船——安卡班轮公司的，约 15,000 吨。她的事你还记得吧？”
+“请坐，巴恩斯，听我讲这段故事。这几位先生正牵扯在一桩离奇的事里。”他把引出眼前这步局面的种种怪事择要讲了一遍。“是这样，”他接着说，“我们发现事情跟*西卢里亚*号有关，就给劳合社的萨姆·普拉挂了电话，他告诉我的如下。*西卢里亚*号于 1917 年 2 月 16 日从我国启航。她此行开往纽约，船上装着 250 万英镑的金条，还有为数不少的乘客。她是一条大船——安卡班轮公司的，约 15,000 吨。她的事你还记得吧？”
 
 ===Original===
 “Well, I should think so,” Barnes returned, as he lit a cigarette. “Why, I was on that job﻿—getting her away, I mean. All kinds of precautions were taken. A tale was started that she would load up the gold at Plymouth and would sail﻿—I forget the exact date now, but it was three days after she did sail. It was my job to see that the German spies about Plymouth got hold of this tale, and we had evidence that they did get it, and moreover sent it through to Germany, and that the U-boats were instructed accordingly. As a matter of fact the *Silurian* came from Brest, where she had landed army stores from South America, and the bullion went out in a tender from Folkestone, and was transferred at night in the Channel in the middle of a ring of destroyers. While preparations were being made at Plymouth for her arrival she was away hundreds of miles towards the States.”
 
 ===Chinese===
-“嗯，那还用说，”巴恩斯点起一支烟，答道，“嘿，那桩差事我就沾过手——我是说送她出航那一手。当时采取了各式各样的预防措施。有人放出风声，说她将在普利茅斯装载金条，然后于某日启航——确切日期我如今记不得了，反正比她真正启航的日子晚三天。我的差事，就是让普利茅斯一带的德国间谍把这套风声听进去，而且我们有证据表明，他们确实听了进去，还发回了德国，U 型潜艇也奉命作了相应布置。实际上，西卢里亚号是从布雷斯特开来的——她刚在那儿卸下从南美运来的军需品——金条则由一条驳船从福克斯通（Folkestone）运出，夜里在海峡中央、一圈驱逐舰的环护当中过驳。普利茅斯那边还在为迎接她做准备，她本人已经朝美国开出几百英里去了。”
+“嗯，那还用说，”巴恩斯点起一支烟，答道，“嘿，那桩差事我就沾过手——我是说送她出航那一手。当时采取了各式各样的预防措施。有人放出风声，说她将在普利茅斯装载金条，然后于某日启航——确切日期我如今记不得了，反正比她真正启航的日子晚三天。我的差事，就是让普利茅斯一带的德国间谍把这套风声听进去，而且我们有证据表明，他们确实听了进去，还发回了德国，U 型潜艇也奉命作了相应布置。实际上，*西卢里亚*号是从布雷斯特开来的——她刚在那儿卸下从南美运来的军需品——金条则由一条驳船从福克斯通（Folkestone）运出，夜里在海峡中央、一圈驱逐舰的环护当中过驳。普利茅斯那边还在为迎接她做准备，她本人已经朝美国开出几百英里去了。”
 
 ===Original===
 “But they got her all the same.”
@@ -8453,7 +8455,7 @@ French swore comprehensively.
 “You must be right,” he agreed. “One can see now what that blackguard of a U-boat commander did. He evidently put some men aboard the *Silurian* to dismantle their wireless, then made them sail on parallel to his own course until he had by the use of his lead maneuvered them over the highest peak, and then put them down. The whole thing must have been quite deliberate. He returned to his own government a false statement of her position, which he knew would correspond with the last message she sent out, intending it to be believed that she was lost in over 1,000 fathoms. But he sank her where he could himself afterwards recover her bullion, or sell his secret to the highest bidder. The people on the *Silurian* would know all about that two or three hours’ steam west, so they must be got rid of. Hence his destroying the boats one after another. No one must be left alive to give the thing away. To his own crew he no doubt told some tale to account for it, but he would be safe enough there, as no one except himself would know the actual facts. Dirty savage indeed!”
 
 ===Chinese===
-“你必定说对了，”他表示同意。“那个恶棍 U 型潜艇艇长干的事，如今看得明白了。他显然派了几个人登上西卢里亚号，拆掉他们的无线电，然后命令他们沿同他自己航线平行的方向行驶，直到借测深锤的指引把船引到那座最高峰的峰顶上，这才下手把船弄沉。整个事情必定是蓄谋为之。他向自己的政府谎报了她的沉没方位，而且他知道这假方位恰好能同她最后发出的电讯对上号，好教人相信她葬身在了 1,000 英寻以深的水底。实际上他却把她沉在了日后自己能捞起金条的地方，要不然，也能把秘密卖给出价最高的买主。西卢里亚号上的人完全知情——真实地点就在往西两三个钟头的航程之外——所以必须斩尽杀绝。于是他便一条接一条地击沉那些救生艇。不能留下一个活口走漏真相。对他自己的艇员，他无疑编了套说辞交代缘由；不过这方面他大可放心，因为除了他本人，谁也不掌握实情。真是畜生！”
+“你必定说对了，”他表示同意。“那个恶棍 U 型潜艇艇长干的事，如今看得明白了。他显然派了几个人登上*西卢里亚*号，拆掉他们的无线电，然后命令他们沿同他自己航线平行的方向行驶，直到借测深锤的指引把船引到那座最高峰的峰顶上，这才下手把船弄沉。整个事情必定是蓄谋为之。他向自己的政府谎报了她的沉没方位，而且他知道这假方位恰好能同她最后发出的电讯对上号，好教人相信她葬身在了 1,000 英寻以深的水底。实际上他却把她沉在了日后自己能捞起金条的地方，要不然，也能把秘密卖给出价最高的买主。*西卢里亚*号上的人完全知情——真实地点就在往西两三个钟头的航程之外——所以必须斩尽杀绝。于是他便一条接一条地击沉那些救生艇。不能留下一个活口走漏真相。对他自己的艇员，他无疑编了套说辞交代缘由；不过这方面他大可放心，因为除了他本人，谁也不掌握实情。真是畜生！”
 
 ===Original===
 With this speech of French’s a light seemed to Cheyne suddenly to shine out over all that strange adventure in which for so many weeks he had been involved. With it each puzzling fact seemed to become comprehensible and to drop into its natural place in the story as the pieces of a jigsaw puzzle eventually make a coherent whole. He pictured the thing from the beginning, the submarine coming up with the ship in deep water, but comparatively close to a shallow place where its treasure could be salved: the desire of the U-boat commander, Schulz, to save the gold, quite possibly in the first instance for the benefit of his nation. Then the temptation to keep what he had done secret so as, if possible later, to get the stuff for himself. His fall before this temptation, with its contingent false return to his government as to the position of the wreck. Then, Cheyne saw, the problem of passing on the secret in the event of his own death would arise, with the evolution and construction of the cipher as an attempted solution. As a result of Schulz’s fatal wound the cipher was handed to Price, and Schulz was doubtless about to explain how it should be read, when he was interrupted by the nurse. Before another chance offered he was dead.
@@ -8497,7 +8499,7 @@ Intense interest was excited in the higher circles of the Admiralty by the news 
 ===Chinese===
 苏格兰场传去的消息，在海军部高层激起了莫大的兴趣。大人物们发号施令，忙得不亦乐乎，结果是：一条快速舰船连同齐备的潜水员和器械整装待发——其雷厉风行，远非街头百姓肯于相信的政府部门的做派。弗伦奇替切恩和普赖斯都进了一句言。在他们读出密码约莫八个钟头之后，这条船从查塔姆船厂开出，驶入泰晤士河，船上除正式船员外，不但载着弗伦奇探长本人，还载着他照应的两位年轻后进。
 
-## XX The Goal of the *L’Escaut* / 二十 莱斯考号的归宿
+## XX The Goal of the *L’Escaut* / 二十 *莱斯考*号的归宿
 
 ===Original===
 Inspector French had gone to bed in the tiny but comfortable stateroom which had been put at his disposal by the officers of the Admiralty boat while that redoubtable vessel was slipping easily and on an even keel through the calm waters of the Straits of Dover. He awoke next morning to find her plunging and rolling and staggering through what, in comparison with his previous experiences of the sea, appeared to be a frightful storm. To his surprise, however, he did not feel any bad effects from the motion, and presently he arose, and having with extreme care performed the ticklish operation of shaving, dressed and climbed with the aid of railings and handles to the companionway, and so to the deck.
@@ -8527,7 +8529,7 @@ For some moments he watched, then moving round the deckhouse, he glanced up and 
 He was evidently keenly enjoying himself, and even Cheyne’s anxious face showed appreciation of his surroundings. And soon French himself, having realized that they were not necessarily going to the bottom in a hurricane, but merely running down Channel in a fresh southwesterly breeze, began to feel the thrill of the sea, and to believe that the end of his quest was going to develop into a novel and delightful holiday trip.
 
 ===Chinese===
-他显然正玩得尽兴，就连切恩那张焦虑的脸也显出对眼前景致的欣赏。不久，弗伦奇自己也明白了：他们并不是要在这场合葬身海底，不过是在乘着一股清劲的西南风沿海峡航驶，于是开始感到大海的振奋，并且相信，他这趟搜寻的结局，眼看要变成一次新奇而愉快的假日旅行了。
+他显然正玩得尽兴，就连切恩那张焦虑的脸也显出对眼前景致的欣赏。不久，弗伦奇自己也明白了：他们并不是要在这场飓风里葬身海底，不过是在乘着一股清劲的西南风沿海峡航驶，于是开始感到大海的振奋，并且相信，他这趟搜寻的结局，眼看要变成一次新奇而愉快的假日旅行了。
 
 ===Original===
 The same weather held all that day and the next, but on the third the wind fell, and the sea gradually calmed down to a slow, easy swell. The sun grew hotter, and basking in it in the lee of the deckhouse became a delight. Little was said about the object of the expedition. French and Price were content to enjoy the present, and Cheyne managed to keep his anxieties to himself. The ship’s officers were a jolly crowd, immensely excited by their quest, and conducting themselves as the kindly hosts of welcome guests.
@@ -8599,13 +8601,13 @@ Presently an exclamation came from Captain Amery.
 “By Jove!” he said, “this is a rum business. I can see that flag now, and it’s our red ensign. What’s a Belgian boat doing with a British flag? And what’s more, it’s jack down﻿—a flag of distress. What do you think of that?” He looked at the others with a puzzled expression, then went on: “I suppose they’re not armed? You don’t know, Inspector, do you? If they were armed it would be a likely enough ruse to get us close by, so as to make sure of hitting us in a vital place.”
 
 ===Chinese===
-“天哪！”他说，“这事可真邪门。我现在看清那面旗了，那是我们的红船旗。一条比利时船挂英国旗干什么？还有，艏旗降着——那是遇险的旗号。你们怎么看？”他一脸困惑地看看众人，接着又说：“他们该没带武器吧？您不知道吧，探长？他们要是带了武器，这倒很可能是个诱我们靠近的圈套，好稳稳当当击中我们的要害。”
+“天哪！”他说，“这事可真邪门。我现在看清那面旗了，那是我们的红船旗。一条比利时船挂英国旗干什么？而且旗子是倒挂着的——那是遇险的旗号。你们怎么看？”他一脸困惑地看看众人，接着又说：“他们该没带武器吧？您不知道吧，探长？他们要是带了武器，这倒很可能是个诱我们靠近的圈套，好稳稳当当击中我们的要害。”
 
 ===Original===
 French shook his head. He had heard nothing about arms, though for all he knew to the contrary the *L’Escaut* might carry a gun.
 
 ===Chinese===
-弗伦奇摇了摇头。关于武器，他毫无耳闻，不过就他所知，也不能排除莱斯考号上装着炮的可能。
+弗伦奇摇了摇头。关于武器，他毫无耳闻，不过就他所知，也不能排除*莱斯考*号上装着炮的可能。
 
 ===Original===
 “I don’t see one,” the captain continued, “but then if they have one they’d keep it hidden. But I don’t like there being no signs of life aboard her. There’s no smoke anywhere, either from her boilers or her galley. There’s no one on the bridge, and I’ve not seen a movement on deck. It doesn’t look well: in fact it looks as if they were lying low and waiting for us.”
@@ -8623,7 +8625,7 @@ They were now within a mile of the stranger, and her details were clear even to 
 “It’s the *L’Escaut* anyway,” Captain Amery went on. “I can see the name on her bows. But I confess I don’t like that flag and that silence. I think I’ll see if I can wake her up.”
 
 ===Chinese===
-“反正她就是莱斯考号。”阿默里舰长接着说。“我看清她船头上的船名了。不过我承认，我不喜欢那面旗和那片沉寂。我看我来试试，能不能把她叫醒。”
+“反正她就是*莱斯考*号。”阿默里舰长接着说。“我看清她船头上的船名了。不过我承认，我不喜欢那面旗和那片沉寂。我看我来试试，能不能把她叫醒。”
 
 ===Original===
 He put his hand on the foghorn halliard and blew a number of resounding blasts. For a few seconds nothing happened, then suddenly two figures appeared at the deckhouse door, and after a moment’s pause, rushed up on the bridge and began waving furiously. As they passed up the bridge ladder they came from behind the shelter of a boat and their silhouettes became visible against the sky. They were both women!
@@ -8695,7 +8697,7 @@ The girl wrung her hands, and he noticed how terribly pale and drawn was her fac
 “Oh!” she cried, with a gesture as if to shut out the sight of some hideous dream. “Oh, it’s been awful! I can’t speak of it. They’re dead! My brother James, Charles Sime, Mr. Merkel, most of the crew, dead﻿—all dead! Mr. Blessington wounded﻿—probably dying! They got fighting over the gold!” She began suddenly to laugh, a terrible high cackling laugh, that made her hearers shiver, and attracted the attention even of Joan and Cheyne.
 
 ===Chinese===
-“哦！”她叫道，做了个手势，仿佛要挡住某个狰狞梦魇的景象。“哦，太可怕了！我说不出口。他们都死了！我哥哥詹姆斯、查尔斯·赛姆（Charles Sime）、默克尔（Merkel）先生、还有大部分船员，死了——全都死了！布莱辛顿先生受了伤——多半快要死了！他们为了金子打起来了！”她突然笑起来，一阵尖利刺耳的可怕笑声，听得听的人直打寒噤，连琼和切恩都被惊动了。
+“哦！”她叫道，做了个手势，仿佛要挡住某个狰狞梦魇的景象。“哦，太可怕了！我说不出口。他们都死了！我哥哥詹姆斯、查尔斯·赛姆（Charles Sime）、默克尔先生、还有大部分船员，死了——全都死了！布莱辛顿先生受了伤——多半快要死了！他们为了金子打起来了！”她突然笑起来，一阵尖利刺耳的可怕笑声，听得听的人直打寒噤，连琼和切恩都被惊动了。
 
 ===Original===
 French stepped quickly forward and seized her arm.
@@ -8713,25 +8715,25 @@ French stepped quickly forward and seized her arm.
 But so great was the agitation of both girls that it was quite a considerable time before the tragic tale of the *L’Escaut*’s expedition became fully unfolded. And when at last it was told it proved still but one more illustration of the old truth that the qualities of greed and envy and selfishness have that seed of decay within themselves which leads their unhappy victims to overreach themselves, and instead of gaining what they seek, to lose their all. Shorn of incoherent phrases and irrelevant details the story was this.
 
 ===Chinese===
-但两个姑娘激动得厉害，过了好一阵子，莱斯考号这趟远航的悲惨故事才得以和盘托出。等到终于讲完，它不过是再一次印证了那条古老的真理：贪婪、嫉妒与自私这些品性，自身便带着腐烂的种子，会诱使它们不幸的受害者机关算尽，非但得不到所求，反而输个精光。撇去语无伦次的字句和无关的枝节，这故事是这样的。
+但两个姑娘激动得厉害，过了好一阵子，*莱斯考*号这趟远航的悲惨故事才得以和盘托出。等到终于讲完，它不过是再一次印证了那条古老的真理：贪婪、嫉妒与自私这些品性，自身便带着腐烂的种子，会诱使它们不幸的受害者机关算尽，非但得不到所求，反而输个精光。撇去语无伦次的字句和无关的枝节，这故事是这样的。
 
 ===Original===
 On the 24th of May the *L’Escaut* had left Antwerp with twenty-eight souls aboard. Aft there were Joan, Susan, Blessington, Sime, Dangle, and Merkel, with the captain, first officer, and engineer﻿—nine persons, while forward were three divers, six assistants, a cook, a steward, four seamen, and four engine-room staff, or nineteen altogether. Once clear of the Scheldt Joan’s treatment had changed. Her food was no longer drugged, and when in a few days she got over the effects of the doses she had received, she found her jailers polite and friendly and anxious to minimize the inconvenience and anxiety she was suffering. They told her they did not wish her evil, and were taking her with them simply to prevent information as to themselves or their affairs leaking out through her. This, of course, she did not believe, since she did not possess sufficient information about them to enable her to interfere with their plans. But later their real motive dawned on her. Gradually she realized that Blessington had fallen in love with her, and though he was circumspect enough, her distrust of him was such that she felt sick with horror and dread when she thought of him. Nothing, however, had occurred to which she could take exception, and had it not been for her fears as to her own fate and her anxieties as to Cheyne’s, the voyage would have been pleasant enough.
 
 ===Chinese===
-5月24日，莱斯考号驶离安特卫普，船上共二十八条性命。船尾有琼、苏珊、布莱辛顿、赛姆、丹格尔和默克尔，连同船长、大副和轮机长——九个人；船前部则是三名潜水员、六名助手、一名厨师、一名服务员、四名水手和四名机舱人员，合计十九人。一驶出斯海尔德河（the Scheldt）河口，琼的待遇就变了。她的饭食里不再下药，几天后她熬过了先前所服药物的反应，发现看守她的人客客气气、和和气气，一心想减轻她所受的不便和忧虑。他们对她说，他们并无恶意，带她同行只是为了防止关于他们本人或他们事务的讯息从她这里泄露出去。这话她当然不信，因为她掌握的关于他们的情报，还不足以妨碍他们的计划。但到后来，他们真正的动机在她心里渐渐明朗。她逐步意识到，布莱辛顿爱上了她；他虽然行事够谨慎，可她对他的戒心已深到一想到他就恶心害怕的地步。好在并没有发生任何她可以指摘的事，若不是她为自身命运担惊、为切恩的安危受怕，这一路航程本可以相当惬意。
+5 月 24 日，*莱斯考*号驶离安特卫普，船上共二十八条性命。船尾有琼、苏珊、布莱辛顿、赛姆、丹格尔和默克尔，连同船长、大副和轮机长——九个人；船前部则是三名潜水员、六名助手、一名厨师、一名服务员、四名水手和四名机舱人员，合计十九人。一驶出斯海尔德河（the Scheldt）河口，琼的待遇就变了。她的饭食里不再下药，几天后她熬过了先前所服药物的反应，发现看守她的人客客气气、和和气气，一心想减轻她所受的不便和忧虑。他们对她说，他们并无恶意，带她同行只是为了防止关于他们本人或他们事务的讯息从她这里泄露出去。这话她当然不信，因为她掌握的关于他们的情报，还不足以妨碍他们的计划。但到后来，他们真正的动机在她心里渐渐明朗。她逐步意识到，布莱辛顿爱上了她；他虽然行事够谨慎，可她对他的戒心已深到一想到他就恶心害怕的地步。好在并没有发生任何她可以指摘的事，若不是她为自身命运担惊、为切恩的安危受怕，这一路航程本可以相当惬意。
 
 ===Original===
 The *L’Escaut* was a fast boat, and four days had brought them to the spot referred to in the cipher. After three days’ search they found the wreck, and all three divers had at once gone down. A week was spent in making an examination of the vessel, at the end of which time they had located the gold. It was in her stern, low down and not far from her port side. The divers recommended blowing her plates off at this spot, and ten days more sufficed for this. Through the hole thus made the divers were able to draw in tackle lowered from the *L’Escaut*, and the ingots of gold were slung to cradles and drawn up with really wonderful ease and speed. They had, moreover, been favored with a peculiarly fine stretch of weather, work having to be suspended on only eight days of the thirty-seven they were there.
 
 ===Chinese===
-莱斯考号是条快船，四天便把他们送到了密码所指的那处海域。搜寻了三天，他们找到了沉船，三名潜水员立即下去了。查勘沉船用了整整一个星期，期满时他们定出了金子的位置。金子在船尾，位置很低，离左舷不远。潜水员建议在这一点炸开船壳板，这又用去了十天。从炸开的洞口，潜水员把莱斯考号上放下来的吊索拖了进去，金条被绑上吊架，以实在惊人的轻松和速度被吊了上来。何况老天还格外赏脸，他们在那里的三十七天里，只有八天不得不停工。
+*莱斯考*号是条快船，四天便把他们送到了密码所指的那处海域。搜寻了三天，他们找到了沉船，三名潜水员立即下去了。查勘沉船用了整整一个星期，期满时他们定出了金子的位置。金子在船尾，位置很低，离左舷不远。潜水员建议在这一点炸开船壳板，这又用去了十天。从炸开的洞口，潜水员把*莱斯考*号上放下来的吊索拖了进去，金条被绑上吊架，以实在惊人的轻松和速度被吊了上来。何况老天还格外赏脸，他们在那里的三十七天里，只有八天不得不停工。
 
 ===Original===
 On reaching the wreck in the first instance the captain had mustered his crew aft and had informed them﻿—what he could no longer keep secret﻿—that they were out for gold, and that if they found it in the quantities they hoped, every man on board would receive at the end of the trip a gift of £1,000 in addition to his pay. The men at first seemed more than satisfied, but as ingot after ingot was recovered the generosity of the offer shrank in their estimation. Four days before the appearance of French’s party the divers had reported that another day would complete the work, and then appeared the first hint that all was not well. On that last evening before the completion of the diving the men came forward in a body and asked to see the captain. They explained that they had been reckoning up the value of the gold, and they weren’t having £1,000 apiece: they wanted an even divide all round. The captain argued with them civilly enough at first﻿—told them that they couldn’t get the metal ashore and turned into money in secret, that the port officers or coastguards wherever it was unloaded would be bound to learn what they were doing and that then the government would claim an enormous percentage of the whole, so that the £1,000 per man was an extremely liberal gift. The men declared that they would look after the unloading, and that they were going to have what they wanted. Hot words passed, and then the captain drew a revolver and said that he was captain there, and that what he said would go. Susan was watching the scene from the quarterdeck behind, but she could not be quite sure of what followed. One of the crew pressed forward and the captain raised his revolver. She did not think he meant to fire, but another of the men either genuinely or purposely misunderstood his action. He raised his hand, a shot rang out, and the captain fell dead. The mutineers were evidently terribly upset by a murder which they had apparently never intended, and had Blessington and Sime acted intelligently, the trouble might have gone no further. But at that moment these two worthies, who must have been in the chart-house all the time, began firing through the windows at the men. A regular pitched battle ensued, in which Sime and five of the crew were hit, three of the latter being killed. It was then war to the knife between those who berthed forward and those who berthed aft. All that night sporadic shots rang out at intervals, but at daybreak on the following day matters came to a head. The crew with considerable generalship made a feint on the fo’c’sle with some of their number while the remainder swarmed aft below decks. The defenders, taken in the rear, were shot down, and the mutineers were masters of the ship.
 
 ===Chinese===
-初到沉船处时，船长曾把全体船员集合到船尾，告诉了他们一件他再也无法隐瞒的事——这一趟是为金子而来，倘若找到的数量如他们所望，航程结束时船上每个人除薪水外还能得到1,000 英镑的赏金。起先众人似乎再满意不过，可随着一根又一根金条被捞起，这份许诺的慷慨在他们眼里不断缩水。弗伦奇一行出现前四天，潜水员报告说再有一天即可完工，这时便冒出了第一丝不妙的苗头。潜水作业完工前的最后一个傍晚，船员们成群结队上前求见船长。他们解释说，他们一直都在盘算金子的价值，一人1,000 英镑他们可不干：他们要全体均分。船长起初还算客气地同他们讲理——说这批金属没法偷偷运上岸变成钱，无论在哪儿卸货，港口官员或海岸警卫队必定会打听到他们在干什么，到那时政府会索赔总额的一大截，所以每人1,000 英镑已是极其大方的赏赐。船员们却宣称卸货的事自有他们张罗，他们要的东西就一定要拿到。话赶话地说僵了，随后船长拔出左轮手枪，说这里他是船长，他说了算。苏珊当时在后面的艉楼上看着这一幕，但接下去的事她看不十分真切。一名船员往前逼近，船长举起了左轮枪。她不认为他真要开枪，可另一个船员——或出于真心或有意为之——误解了他的动作。那人一抬手，一声枪响，船长倒地身亡。哗变者显然被这桩他们似乎从未料到的杀人案吓得魂飞魄散，倘若布莱辛顿和赛姆当时处置得聪明些，事态原可能到此为止。可就在那一刻，这两位好汉——他们想必一直待在海图室里——开始隔着窗户朝船员们开火。一场地地道道的对阵恶战随之而来，赛姆和五名船员中弹，后者之中三人丧命。从此，住船前部和住船尾的两拨人势不两立，你死我活。那天夜里零星的枪声隔一阵响一阵，到第二天破晓，事态终于摊牌。船员们颇有些将才，派出一部分人在船艏楼佯攻，其余的人则从甲板下面蜂拥扑向船尾。守方腹背受敌，纷纷被击倒，哗变者成了全船的主宰。
+初到沉船处时，船长曾把全体船员集合到船尾，告诉了他们一件他再也无法隐瞒的事——这一趟是为金子而来，倘若找到的数量如他们所望，航程结束时船上每个人除薪水外还能得到 1,000 英镑的赏金。起先众人似乎再满意不过，可随着一根又一根金条被捞起，这份许诺的慷慨在他们眼里不断缩水。弗伦奇一行出现前四天，潜水员报告说再有一天即可完工，这时便冒出了第一丝不妙的苗头。潜水作业完工前的最后一个傍晚，船员们成群结队上前求见船长。他们解释说，他们一直都在盘算金子的价值，一人 1,000 英镑他们可不干：他们要全体均分。船长起初还算客气地同他们讲理——说这批金属没法偷偷运上岸变成钱，无论在哪儿卸货，港口官员或海岸警卫队必定会打听到他们在干什么，到那时政府会索赔总额的一大截，所以每人 1,000 英镑已是极其大方的赏赐。船员们却宣称卸货的事自有他们张罗，他们要的东西就一定要拿到。话赶话地说僵了，随后船长拔出左轮手枪，说这里他是船长，他说了算。苏珊当时在后面的艉楼上看着这一幕，但接下去的事她看不十分真切。一名船员往前逼近，船长举起了左轮枪。她不认为他真要开枪，可另一个船员——或出于真心或有意为之——误解了他的动作。那人一抬手，一声枪响，船长倒地身亡。哗变者显然被这桩他们似乎从未料到的杀人案吓得魂飞魄散，倘若布莱辛顿和赛姆当时处置得聪明些，事态原可能到此为止。可就在那一刻，这两位好汉——他们想必一直待在海图室里——开始隔着窗户朝船员们开火。一场地地道道的对阵恶战随之而来，赛姆和五名船员中弹，后者之中三人丧命。从此，住船前部和住船尾的两拨人势不两立，你死我活。那天夜里零星的枪声隔一阵响一阵，到第二天破晓，事态终于摊牌。船员们颇有些将才，派出一部分人在船艏楼佯攻，其余的人则从甲板下面蜂拥扑向船尾。守方腹背受敌，纷纷被击倒，哗变者成了全船的主宰。
 
 ===Original===
 All that next day Joan and Susan, terror-stricken, clung to each other in the latter’s cabin. The men were reasonably civil: told them they might get themselves food, and let them alone. But that night a further terrible quarrel burst out between, as they learned afterwards, those who wished to murder the girls and go off with the treasure and those who feared murder more than the loss of the gold. Once again there were the reports of shots and the groans of wounded men. The fusillade went on at intervals all night, until next morning one of the divers﻿—a superior man with whom the girls had often talked﻿—had come in with his head covered with blood, and asked the girls to bandage it. Susan had some slight surgical knowledge, and did what she could for him. Then the man told them that of the entire ship’s company only themselves and seven others were alive, and that of these seven four were so badly wounded that they would probably not recover. Among these was Blessington. Sime and James Dangle were dead.
@@ -8749,13 +8751,13 @@ The slightly injured men threw the dead overboard and cleaned up the traces of t
 “There is just one thing I should like to understand,” said Cheyne to Joan, when later on that day a prize crew had been put aboard the *L’Escaut* and steam was being raised for the return to England, “and that is what happened to you on the night that we burgled Earlswood. You got back to your rooms, then left again with Sime and Blessington?”
 
 ===Chinese===
-“有一件事我想弄明白，”当天晚些时候，一支押船队已被派上莱斯考号、锅炉正生火升汽准备返回英国时，切恩对琼说，“那就是我们夜盗厄尔斯伍德的那个晚上，你到底出了什么事。你回到了住处，然后又跟赛姆和布莱辛顿一起走了？”
+“有一件事我想弄明白，”当天晚些时候，一支押船队已被派上*莱斯考*号、锅炉正生火升汽准备返回英国时，切恩对琼说，“那就是我们夜盗厄尔斯伍德的那个晚上，你到底出了什么事。你回到了住处，然后又跟赛姆和布莱辛顿一起走了？”
 
 ===Original===
 “There’s not much to tell about that,” Joan answered, smiling happily up into her lover’s eyes. “I was, as you know, standing like a watchman before the door of Earlswood, when I saw Susan and her brother coming up. I rang and knocked and kept them talking as long as possible. Then when they opened the door I slipped away, but I heard your footsteps and realized that you had got out by the back way. I heard you run off down the lane with Dangle after you, then remembering your arrangement about throwing away the tracing, I climbed over the wall, picked it up and went back to my rooms. The first thing I did was to photograph it, then I hid it in my color box. I had scarcely done so when Sime called. He said you had met with an accident﻿—been caught between two motorcars and knocked down by one of them﻿—and that you were seriously injured. He said you were conscious and had given him my address and were calling for me. I went down to find Blessington driving a car, though I didn’t know then it was Blessington. As soon as we started Sime held a chloroformed cloth over my mouth, and I don’t remember much more till we were on the *L’Escaut*.”
 
 ===Chinese===
-“那没什么可讲的。”琼答道，幸福地含笑仰视着恋人的眼睛。“你知道，我那时正像个更夫似的守在厄尔斯伍德门前，忽然看见苏珊和她哥哥走来。我按铃、敲门，尽量拖着同他们说话。后来他们开了门，我便溜了，但我听见了你的脚步声，明白你已从后路脱身。我听见你顺着小巷跑去，丹格尔在后面追你，于是我记起你们关于扔掉描图的约定，翻过墙去，把它捡起来，回到了我的住处。我头一件事就是把它拍了照，然后把描图藏进我的颜料箱。我几乎刚藏好，赛姆就来了。他说你出了事故——被夹在两辆汽车中间，让其中一辆撞倒了——伤得很重。他说你神志还清醒，把我的地址给了他，正在叫我去。我下了楼，看见布莱辛顿在开一辆车，虽然当时我并不知道那是布莱辛顿。车一开动，赛姆就把一块蒙了氯仿的布捂在我嘴上，再往后的事，我记得的就不多了，直到我们已上了莱斯考号。”
+“那没什么可讲的。”琼答道，幸福地含笑仰视着恋人的眼睛。“你知道，我那时正像个更夫似的守在厄尔斯伍德门前，忽然看见苏珊和她哥哥走来。我按铃、敲门，尽量拖着同他们说话。后来他们开了门，我便溜了，但我听见了你的脚步声，明白你已从后路脱身。我听见你顺着小巷跑去，丹格尔在后面追你，于是我记起你们关于扔掉描图的约定，翻过墙去，把它捡起来，回到了我的住处。我头一件事就是把它拍了照，然后把描图藏进我的颜料箱。我几乎刚藏好，赛姆就来了。他说你出了事故——被夹在两辆汽车中间，让其中一辆撞倒了——伤得很重。他说你神志还清醒，把我的地址给了他，正在叫我去。我下了楼，看见布莱辛顿在开一辆车，虽然当时我并不知道那是布莱辛顿。车一开动，赛姆就把一块蒙了氯仿的布捂在我嘴上，再往后的事，我记得的就不多了，直到我们已上了*莱斯考*号。”
 
 ===Original===
 “But how did Sime find your rooms?”
@@ -8767,7 +8769,7 @@ The slightly injured men threw the dead overboard and cleaned up the traces of t
 “Through Susan. Susan told me all about it afterwards. She went out after James and saw me climbing over the wall with the tracing. She followed me to my rooms and immediately telephoned to Sime. When Sime called she was with him, and while I changed my coat Sime let her into the studio and she hid behind an easel until we were gone. She searched till she found the tracing and then simply walked out. The gang had intended to go to Antwerp the following week in any case, but this business upset their plans and they decided to start immediately. Dangle went on and arranged for the *L’Escaut* to leave some days earlier. The rest of us put up at Ghent till she was ready to sail.” But little further remains to be told. The few bars of gold still left on the *Silurian* were soon raised and the two ships set sail, reaching Chatham some five days later. All the bullion theoretically belonged to the Crown, but under the special circumstances a generous division was made whereby twenty-five percent was returned to the finders. As Price refused to accept the whole amount an amicable agreement was come to, whereby Cheyne, Joan, and Price each received almost one-third, or £200,000 apiece. Of the balance of over £20,000, £10,000 was given to Susan Dangle by Joan’s imperative directions. She said that Susan was not a bad girl and had turned up trumps during the trouble on the *L’Escaut*. £1,000 went to Inspector French﻿—also Joan’s gift, and the remainder was divided among the officers and men of the Admiralty salvage boat.
 
 ===Chinese===
-“通过苏珊。苏珊后来把一切都告诉了我。她跟着詹姆斯出去，看见我带着描图翻墙。她一路跟到我的住处，立刻打电话给赛姆。赛姆上门时她和他在一起，趁我换外衣，赛姆放她进了画室，她躲在一座画架后面，直到我们离开。她搜到描图，随后扬长而去。团伙本来无论如何也打算下星期去安特卫普，这件事打乱了他们的计划，他们决定立刻动身。丹格尔先行一步，安排莱斯考号提前几天启航。我们其余的人在根特住下，等船备航。”要讲的剩下也不多了。仍留在西卢里亚号上的那几根金条不久便捞起，两船扬帆，约五天后抵达查塔姆。全部金锭理论上归王室所有，但在特殊情况下作了一次宽厚的分配，百分之二十五发还给发现者们。普赖斯拒绝接受全份，于是达成了一项友好的协议：切恩、琼和普赖斯各得近三分之一，即每人200,000英镑。余下的20,000多英镑中，10,000英镑按琼的坚决主张给了苏珊·丹格尔。她说苏珊不是坏姑娘，在莱斯考号的祸乱里关键时刻大显了身手。1,000 英镑给了弗伦奇探长——也是琼的赠礼，其余的由海军部打捞船的军官和水手们分了。
+“通过苏珊。苏珊后来把一切都告诉了我。她跟着詹姆斯出去，看见我带着描图翻墙。她一路跟到我的住处，立刻打电话给赛姆。赛姆上门时她和他在一起，趁我换外衣，赛姆放她进了画室，她躲在一座画架后面，直到我们离开。她搜到描图，随后扬长而去。团伙本来无论如何也打算下星期去安特卫普，这件事打乱了他们的计划，他们决定立刻动身。丹格尔先行一步，安排*莱斯考*号提前几天启航。我们其余的人在根特住下，等船备航。”要讲的剩下也不多了。仍留在*西卢里亚*号上的那几根金条不久便捞起，两船扬帆，约五天后抵达查塔姆。全部金锭理论上归王室所有，但在特殊情况下作了一次宽厚的分配，百分之二十五发还给发现者们。普赖斯拒绝接受全份，于是达成了一项友好的协议：切恩、琼和普赖斯各得近三分之一，即每人 200,000 英镑。余下的 20,000 多英镑中，10,000 英镑按琼的坚决主张给了苏珊·丹格尔。她说苏珊不是坏姑娘，在*莱斯考*号的祸乱里关键时刻大显了身手。1,000 英镑给了弗伦奇探长——也是琼的赠礼，其余的由海军部打捞船的军官和水手们分了。
 
 ===Original===
 A few days after landing Maxwell Cheyne and Joan Merrill had occasion to pay a short visit to the church of St. Margaret’s in the Fields, after which Cheyne whirled his wife away to Devonshire, so that she might make the acquaintance of his family and see the country where began that strange series of events which in the beginning of the story I alluded to as **The Cheyne Mystery**.

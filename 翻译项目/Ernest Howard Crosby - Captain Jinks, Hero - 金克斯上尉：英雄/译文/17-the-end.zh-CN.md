@@ -90,7 +90,7 @@ The old lady walked along with a martial tread, and was loudly cheered as she pa
 ===Chinese===
 老太太迈着军人的步伐走在队伍里，一路过去，喝彩声不断。
 
-“咱们要想有座位坐，就趁早进教堂吧。”年轻人说。克利里随着他进去，把那员老将留在了身后。教堂里拥挤不堪，又十分闷热，克利里只好在讲台的踏级上坐了下来；不过这是一场值得一看的爱国主义展览。乐队奏得酣畅起劲，满场听众的兴奋达到了极点。主席先生致了辞，乔什·撒切尔（Josh Thatcher）代表自己和三位同伴简短答谢了几句。接着有人向他们献了花，一个小姑娘朗诵了《轻骑兵的冲锋》（“Charge of the Light Brigade”）；不过节目的重头戏，是本堂牧师泰勒博士（Dr. Taylor）的演说。他是鼎鼎大名的演说家——不仅在本教派、在本县有名，在全国戒酒会（National Order of Total Abstinence）里也是数一数二的人物，那组织的台柱之一。他在演说里欢迎四位英雄回到各自的炉灶火塘边，感谢他们征服了那么多的国土，把文明与基督教的恩泽一路播撒到了地角天涯。
+“咱们要想有座位坐，就趁早进教堂吧。”年轻人说。克利里随着他进去，把那员老将留在了身后。教堂里拥挤不堪，又十分闷热，克利里只好在讲台的踏级上坐了下来；不过这是一场值得一看的爱国主义展览。乐队奏得酣畅起劲，满场听众的兴奋达到了极点。主席先生致了辞，乔希·撒切尔（Josh Thatcher）代表自己和三位同伴简短答谢了几句。接着有人向他们献了花，一个小姑娘朗诵了《轻骑兵的冲锋》（“Charge of the Light Brigade”）；不过节目的重头戏，是本堂牧师泰勒博士（Dr. Taylor）的演说。他是鼎鼎大名的演说家——不仅在本教派、在本县有名，在全国戒酒会（National Order of Total Abstinence）里也是数一数二的人物，那组织的台柱之一。他在演说里欢迎四位英雄回到各自的炉灶火塘边，感谢他们征服了那么多的国土，把文明与基督教的恩泽一路播撒到了地角天涯。
 
 ===Original===
 “We have been told, my friends, by wicked and unpatriotic scoffers, that these wars have stirred up the passions of our people, that there are more lynchings and deeds of violence than ever before, and that negro soldiers returning from the war have shot down citizens from car-windows. I have even been told that its effect is to be seen in the attempts of worthy citizens, including a distinguished judge, to have the whipping-post reestablished in our midst. I can only say for myself that such traitors and traducers should be the first victims of the whipping-post. (Cheers.) So far from crime having increased since the departure of these young heroes, I can testify that there has been a marked decrease in our community. Since they left, not a single barn has been burned, not a chicken stolen. My friend, Mrs. Crane, informs me that she keeps more chickens than ever before, and that she has not missed one in over a year. I am also told that during the absence of these young men the amount of liquor drunk in our town has sensibly diminished. The war then has been a blessing to us and to our nation.”
@@ -104,7 +104,7 @@ During these remarks Josh Thatcher, who was sitting in the front row, gave sundr
 “We welcome our heroes back,” continued the orator. “We open our arms to them. All that we have is theirs. We applaud their manly courage and Christian self-sacrifice. We shall never, never forget their services, and we shall recite their noble deeds to our children and to our children’s children.”
 
 ===Chinese===
-这番话讲着的时候，坐在前排的乔什·撒切尔不住用胳膊肘捅他的堂弟汤姆（Tom），两人放声大笑。
+这番话讲着的时候，坐在前排的乔希·撒切尔不住用胳膊肘捅他的堂弟汤姆（Tom），两人放声大笑。
 
 “我们欢迎我们的英雄归来。”演说家继续说道，“我们向他们张开双臂。我们所有的一切都属于他们。我们为他们男子汉的气概和基督徒式的自我牺牲鼓掌。我们永远、永远不会忘记他们的功绩，我们要把他们的高尚行迹，讲给我们的儿女听，讲给我们儿女的儿女听。”
 
@@ -170,7 +170,7 @@ The doctor knocked.
 
 “朋友，上前，对口令。”还是那个声音说。
 
-“老光荣！”（Old Gory，星条旗昵称“老荣耀”的讹音）医生喊道，那腔调全无半点军人气概。他推开门，两人走了进去。
+“老血旗！”医生喊道，那腔调全无半点军人气概。他推开门，两人走了进去。
 
 ===Original===
 Cleary saw what seemed to be the shadow of Sam, pale, haggard, and emaciated, sitting in a shabby undress uniform before a large deal table. Upon the table was a most elaborate arrangement of books and blocks of wood, apparently representing fortifications, which were manned by a dilapidated set of lead soldiers﻿—the earliest treasures of Sam’s boyhood, which had been sent to him from home at his request. Sam did not lift his eyes from the table, and moved the men about with his hand as if he were playing a game of chess.

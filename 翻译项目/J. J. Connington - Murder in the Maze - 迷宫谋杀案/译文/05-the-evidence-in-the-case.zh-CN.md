@@ -165,10 +165,11 @@ Stenness considered for a moment as though arranging his facts.
 “The three brothers always seemed to me to be on good enough terms. I never noticed any ill-feeling amongst them. Neville was rather a bully—in his manner, I mean. He always treated one as if one were a hostile witness; but probably that was just a mannerism. Roger was hot-tempered at times. He didn’t hit it off with his nephew somehow. But as far as I saw, the feeling was all on one side. Young Hawkhurst seems a harmless boy—rather moody since he had that attack of sleepy sickness.”
 
 ===Chinese===
+
 克林顿爵士只说了一句：“科斯托克的履历，我知道一些。”他望着斯滕内斯，像在等下文，但秘书在这个话题上，似乎再无可补充的了。
 “也许你能给我们讲讲，这一家各成员之间的关系。这方面想必逃不过你的眼睛。”克林顿爵士提点道。
 斯滕内斯略作思量，像是在理清自己的事实。
-“在我看来，兄弟三人相处得一向还算融洽。我从没察觉他们之间有什么恶感。内维尔有点好压人——我是说做派上。他总把人当敌对证人对待；不过那大概只是种职业习惯。罗杰有时脾气火爆。他跟外甥不知怎么不大对付。但就我所见，恶感全在一头。小霍克赫斯特似乎是个无害的青年——自从害过那场嗜睡症，就有些郁郁寡欢。”
+“在我看来，兄弟三人相处得一向还算融洽。我从没察觉他们之间有什么恶感。内维尔有点好压人——我是说做派上。他总把人当敌对证人对待；不过那大概只是种职业习惯。罗杰有时脾气火爆。他跟外甥不知怎么不大对付。但就我所见，恶感全在一头。小霍克赫斯特似乎是个无害的青年——自从害过那场嗜睡性脑炎，就有些郁郁寡欢。”
 
 ===Original===
 Sir Clinton seemed to prick up his ears at the words.
@@ -180,8 +181,9 @@ Stenness racked his memory for a moment or two.
 “No, nothing that I can recall. There was some slight disagreement with Dr. Ardsley over fishing rights not long ago; and a few angry letters passed between him and Roger Shandon. But it wasn’t an important matter—rather a squabble, but nothing to leave real ill-feeling.”
 
 ===Chinese===
+
 听到这话，克林顿爵士似乎竖起了耳朵。
-“他害过嗜睡症，是吗？留下什么后遗症没有？”
+“他害过嗜睡性脑炎，是吗？留下什么后遗症没有？”
 “表面看不出什么，只有这种反复无常——情绪阴沉，随您怎么叫它。我有时注意到，他头一天还兴高采烈，没多久就情绪低落。”
 克林顿爵士没有深究这个话题。
 “听说过本地有什么仇怨吗？”他问，“我是指同女仆、园丁或者邻居们的摩擦？”
@@ -196,8 +198,9 @@ Stenness racked his memory for a moment or two.
 Sir Clinton seemed to make a mental note of this.
 
 ===Chinese===
+
 “钱财方面，你知道些什么吗？他们两位都算富有吧？”
-“据信，内维尔有些案子收费高得吓人。罗杰呢，我知道，钱很充裕。他常打发我拿他账户的来人支票去兑现，有几笔高达数千镑。”
+“据信，内维尔有些案子收费高得吓人。罗杰呢，我知道，钱很充裕。他常打发我拿他账户的不记名支票去兑现，有几笔高达数千镑。”
 “而这些他都要现金？有点不寻常。”
 “我的印象是，他赌得很凶——轮盘赌那一类——下的都是大注。我常替他大笔大笔地存入现钞。”
 克林顿爵士似乎把这一点记进了脑子。
@@ -324,8 +327,9 @@ Ernest Shandon shuffled into the room and blinked round the assembled group in d
 “I’ve had a devil of a time,” he said grumpily, “I’ve been walking miles with a nail in my boot.”
 
 ===Chinese===
+
 话头一换，阿瑟的哀伤似乎也随之散去了。
-“今天下午，我就提着它在矮树林里打兔子来着。它比鸦枪动静还小。开枪时不容易惊着兔子。可一整个下午，我也只打到两对。”
+“今天下午，我就提着它在小树林里打兔子来着。它比鸦枪动静还小。开枪时不容易惊着兔子。可一整个下午，我也只打到两对。”
 克林顿爵士没有答话。他试了试气枪的弹簧；看了看，确认枪里没装弹；然后扣下扳机。就它这个尺寸的枪械而言，响声并不大。他正要再试一回，走廊里一瘸一拐的脚步声传进耳朵。房门再度打开，克林顿爵士急忙把枪靠回了墙边。
 欧内斯特·香农拖着脚步进了房，迟钝而惊讶地朝众人眨着眼。
 “我可倒了八辈子霉，”他没好气地说，“鞋里有颗钉子，我走了好几里地。”
@@ -363,7 +367,8 @@ Ernest reflected for some moments as though trying to fix the time. Then he shoo
 “It was just before I saw Mr. Neville Shandon look in that door that I heard your car leaving, Mr. Shandon,” Stenness volunteered. “That would be about ten minutes past three.”
 
 ===Chinese===
-“你是说，他们是被毒镖杀死的？我自己鞋里也正好有颗钉子。不留神的话，我说不定会得血液中毒。这一点，我直到现在才想起来。”
+
+“你是说，他们是被淬毒飞镖杀死的？我自己鞋里也正好有颗钉子。不留神的话，我说不定会得血液中毒。这一点，我直到现在才想起来。”
 克林顿爵士容许了一段得体的间歇，才加入谈话；此刻他看了看表，提出一个问题。
 “您能告诉我们，您最后一次见到活着的两位兄弟，是什么时候吗，香农先生？”
 欧内斯特寻思了好一阵，像是要把时间钉住。末了，他懊恼地摇了摇头：

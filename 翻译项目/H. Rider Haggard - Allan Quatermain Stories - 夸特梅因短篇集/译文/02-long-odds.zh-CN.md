@@ -24,7 +24,7 @@ Dear old man! I can see him now, as he went limping up and down the vestibule, w
 Thus adjured, he filled his pipe from a jar of coarse-cut Boer tobacco that was always standing on the mantelpiece, and still walking up and down the room, began﻿—
 
 ===Chinese===
-亲爱的老人！此刻我仍能望见他，在门厅里一瘸一拐地踱来踱去，花白的头发像板刷一样直竖着，蜡黄的脸上满是皱缩，一双黑亮的大眼睛，锐利得赛过鹰隼，却又温软得像羚羊。整个房间挂满了他历年远征的战利品，每一件背后他都有段故事，只要有人引得他开口。平日他是肯不得的，因为他不大多讲自己的奇遇；可这一晚，波特酒使他打开了话匣子。
+亲爱的老人！此刻我仍能望见他，在门厅里一瘸一拐地踱来踱去，花白的头发像板刷一样直竖着，蜡黄的脸上满是皱缩，一双黑亮的大眼睛，锐利得赛过鹰隼，却又温软得像羚羊。整个房间挂满了他历年远征的战利品，每一件背后他都有段故事，只要有人引得他开口。平日他是不肯的，因为他不大爱讲自己的奇遇；可这一晚，波特酒使他打开了话匣子。
 
 「啊，你这畜生！」他停在一颗格外硕大的狮子头骨底下说道。那头骨就固定在壁炉上方、一长排枪支之下，双颚撑到了极限地大张着。「啊，你这畜生！这十来年你给了我多少苦头吃，我瞧着，怕是要叫我吃到咽气那一天了。」
 
@@ -56,7 +56,7 @@ Thus adjured, he filled his pipe from a jar of coarse-cut Boer tobacco that was 
 “Hastily I lit another match, and perceived that the eyes belonged to an old woman, wrapped up in a greasy leather garment. Taking her by the arm, I dragged her out, for she could not, or would not, come by herself, and the stench was overpowering me. Such a sight as she was﻿—a bag of bones, covered over with black, shrivelled parchment. The only white thing about her was her wool, and she seemed to be pretty well dead except for her eyes and her voice. She thought that I was a devil come to take her, and that is why she yelled so. Well, I got her down to the wagon, and gave her a tot of Cape smoke, and then, as soon as it was ready, poured about a pint of beef-tea down her throat, made from the flesh of a blue vilderbeeste I had killed the day before, and after that she brightened up wonderfully. She could talk Zulu﻿—indeed, it turned out that she had run away from Zululand in T’Chaka’s time﻿—and she told me that all the people whom I had seen had died of fever. When they had died the other inhabitants of the kraal had taken the cattle and gone away, leaving the poor old woman, who was helpless from age and infirmity, to perish of starvation or disease, as the case might be. She had been sitting there for three days among the bodies when I found her. I took her on to the next kraal, and gave the headman a blanket to look after her, promising him another if I found her well when I came back. I remember that he was much astonished at my parting with two blankets for the sake of such a worthless old creature. ‘Why did I not leave her in the bush?’ he asked. Those people carry the doctrine of the survival of the fittest to its extreme, you see.
 
 ===Chinese===
-「于是我进了村寨，走向最大的那间棚屋。屋前有个东西，盖着一张旧羊皮卡罗斯（kaross，皮毯）。我弯腰掀开毯子，随即惊得倒退一步——底下是一具年轻女子的尸身，死去未久。有一瞬间我想折回去，可好奇心占了上风；我从死人身旁过去，手脚着地爬进了棚屋。里面黑得什么也看不见，气味倒是闻了个饱，我便划了根火柴。那是一根『塘斯蒂克』（tandstickor，瑞典火柴），烧得又慢又暗；光渐渐亮起来，我辨认出像是一家人——男人、女人、孩子——正酣睡着。不多时火苗窜亮，我看清了：他们，一共五个，也全死透了。其中一个是婴孩。我慌忙丢掉火柴，正要夺路而出，忽然瞥见角落里有两只亮眼睛在瞪视。我当是野猫之类的畜生，脚下愈发加快，谁知眼睛近旁忽然响起一个声音，先是咕哝，继而迸出一连串骇人的嚎叫。
+「于是我进了村寨，走向最大的那间棚屋。屋前有个东西，盖着一张旧羊皮卡罗斯皮毯（kaross）。我弯腰掀开毯子，随即惊得倒退一步——底下是一具年轻女子的尸身，死去未久。有一瞬间我想折回去，可好奇心占了上风；我从死人身旁过去，手脚着地爬进了棚屋。里面黑得什么也看不见，气味倒是闻了个饱，我便划了根火柴。那是一根『塘斯蒂克』（tandstickor，瑞典火柴），烧得又慢又暗；光渐渐亮起来，我辨认出像是一家人——男人、女人、孩子——正酣睡着。不多时火苗窜亮，我看清了：他们，一共五个，也全死透了。其中一个是婴孩。我慌忙丢掉火柴，正要夺路而出，忽然瞥见角落里有两只亮眼睛在瞪视。我当是野猫之类的畜生，脚下愈发加快，谁知眼睛近旁忽然响起一个声音，先是咕哝，继而迸出一连串骇人的嚎叫。
 
 「我急忙又划着一根火柴，看清那双眼睛属于一个老妪，裹着一件油腻的皮衣。我抓住她的胳膊把她拖了出来，因为她自己走不动——或者不肯走——而那恶臭已熏得我受不了。她是怎样一副模样啊——一皮袋骨头，外面蒙着发黑起皱的羊皮纸。她周身唯一白的东西是那头绒发；除了眼睛和嗓音，她浑身差不多已经死了。她当我是来捉她的魔鬼，所以才那样嚎。后来我把她弄到车边，给她灌了一小盅开普烈酒（Cape smoke），等肉汤好了，又给她灌下约一品脱——用我前一天打的蓝牛羚的肉熬的——这之后她精神大振。她会说祖鲁语——原来她是从前恰卡（T’Chaka）年代从祖鲁兰逃出来的——她告诉我，我看见的那些人全死于热病。他们一死，寨里旁人便赶了牲口各自散去，把老弱无依的可怜老妪撂下，任她饿死病亡，随天由命。我找到她时，她已坐在尸首中间三天了。我把她带到下一座村寨，给寨主一条毯子托他照看她，许诺回来时见她安好，再给一条。我记得他大为惊讶，说我竟为这么个不值钱的老东西破费两条毯子。『干吗不把她扔在灌木丛里？』他问。你瞧，那些人把适者生存的道理贯彻到了极处。
 
@@ -150,7 +150,7 @@ Thus adjured, he filled his pipe from a jar of coarse-cut Boer tobacco that was 
 ===Chinese===
 「我们很快到了峡谷，它约三百码长，树木稀疏，好戏这就开场了。每丛灌木后面都可能卧着一头狮子——四头狮子肯定就在什么地方；微妙的问题是：在哪儿。我窥探、拨弄、朝四面八方张望，心都提到了嗓子眼，终于得了报偿：瞥见一团黄色的东西在一丛灌木后面移动。同一时刻，我对面另一丛灌木里窜出一只幼崽，撒腿往烧过的水盘那边跑。我霍地转身，信手一枪，把它打得倒栽了几个跟头，脊骨在离尾根两英寸处打断，它瘫在那儿动弹不得，只剩眼睛还在瞪。后来汤姆用长矛结果了它。我打开枪膛，急忙去抠旧弹壳——从后来的情形看，那弹壳准是炸裂了，一部分碎壳粘在了枪管上。总之，新子弹怎么也塞不进去，只进得一半；而且——你们信不信？——偏偏就在这个节骨眼上，那母狮露面了，无疑是被幼崽的惨叫引来的。她就站在离我二十步上下之处，甩着尾巴，那副凶相，凶到人所能够想象的极限。我慢慢地向后退，一面竭力往里塞新弹壳；我退一步，她就小跑着进一段，每跑一段便伏低一次。危险迫在眉睫，弹壳偏生塞不进。那一刻我竟古怪地想起了造这弹壳的厂家——名字我就不点了——只热切地盼望：狮子若是拿住了我，天谴也务必要降到他头上。塞不进，我便想拔出来。也拔不出来；枪合不上膛，另一根枪管便用不成，我等于没有枪。
 
-「我一面倒退，一面死盯住那母狮；她正贴着肚皮无声无息地匍匐逼来，尾巴甩着，眼睛也盯住我；从那眼睛里我看出来，再有几秒钟她就要到了。我把手段和掌根往弹壳的铜底缘上猛砸，砸得血直往外涌——瞧，疤到今天还在呢！」」
+「我一面倒退，一面死盯住那母狮；她正贴着肚皮无声无息地匍匐逼来，尾巴甩着，眼睛也盯住我；从那眼睛里我看出来，再有几秒钟她就要到了。我把手腕和掌根往弹壳的铜底缘上猛砸，砸得血直往外涌——瞧，疤到今天还在呢！」
 
 ===Original===
 Here Quatermain held up his right hand to the light and showed us four or five white cicatrices just where the wrist is set into the hand.

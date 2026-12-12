@@ -10,11 +10,12 @@ She was not the woman to make herself easy﻿—no servant had ever seen her in 
 Her thoughts went backward into her life and into her husband’s; and the deeper into the past they went, the brighter the pictures they brought her﻿—and there is tragedy. Like her husband, she thought backward because she did not dare think forward definitely. What thinking forward this troubled couple ventured took the form of a slender hope which neither of them could have borne to hear put in words, and yet they had talked it over, day after day, from the very hour when they heard Sheridan was to build his New House next door. For﻿—so quickly does any ideal of human behavior become an antique﻿—their youth was of the innocent old days, so dead! of “breeding” and “gentility,” and no craft had been more straitly trained upon them than that of talking about things without mentioning them. Herein was marked the most vital difference between Mr. and Mrs. Vertrees and their big new neighbor. Sheridan, though his youth was of the same epoch, knew nothing of such matters. He had been chopping wood for the morning fire in the country grocery while they were still dancing.
 
 ===Chinese===
-弗特里斯太太（Mrs. Vertrees）“坐守”着等她的女儿回来；弗特里斯先生（Mr. Vertrees）熬过一个心神不宁的晚上，已经安置歇下了，就连他那些兰西尔（Landseer）的画，也没能叫他安神多少。玛丽（Mary）出门时带了一把钥匙，执意不让父亲去接她，看样子还满有把握不会缺人护送；后来的事实证明，她这把握并没有落空。只是弗特里斯太太这一夜守得着实长。
+
+弗特里斯太太“坐守”着等她的女儿回来；弗特里斯先生熬过一个心神不宁的晚上，已经安置歇下了，就连他那些兰西尔的画，也没能叫他安神多少。玛丽出门时带了一把钥匙，执意不让父亲去接她，看样子还满有把握不会缺人护送；后来的事实证明，她这把握并没有落空。只是弗特里斯太太这一夜守得着实长。
 
 她可不是那种能让自个儿随意松快的女人——从来没有哪个仆人见她穿过便袍——头发、衣裙和鞋子，还都保持着下午出门拜客回来时的老样子；就在她自己那间正好位于前厅上方的屋子里，就着煤气灯，她坐在一把硬挺挺的小椅子上，把一个个慢腾腾的夜里时辰挨了过去。她在那儿手里捧着一本书，用她自己的回忆消磨光阴，虽然她满心以为自己读的是德·雷米萨夫人（Madame de Remusat）的回忆。
 
-她的思绪往回走，走进她自己的一生，也走进她丈夫的一生；往昔钻得越深，带回来的画面便越明亮——而这里面就有悲剧。同她丈夫一样，她朝回想，是因为不敢放胆朝前想。这对忧患夫妻偶尔也试着朝前想一想，那前想只化作一线纤细的希望；这希望，两个人谁也受不了听它说出口来，可是打从听说谢里丹（Sheridan）要在隔壁起造新宅的那一刻起，他们便一天又一天，把它翻来覆去讲了不知多少遍。因为他们青春年少的时代——人类行为的理想老得多快，转眼便成了古董——还是那已经死得透透的天真旧日子的时代，讲“教养”与“门第”的时代；而在他们身上训练得最严苛的一门功夫，莫过于谈论一件事物而不把它说破。弗特里斯先生和太太同他们那位庞大的新邻居之间最要紧的分别，正着落在这里。谢里丹虽然与他们同时代，对这一套却一窍不通。他们还在跳舞的年纪，他已经在乡间杂货铺里替早上的炉火劈柴了。
+她的思绪往回走，走进她自己的一生，也走进她丈夫的一生；往昔钻得越深，带回来的画面便越明亮——而这里面就有悲剧。同她丈夫一样，她朝回想，是因为不敢放胆朝前想。这对忧患夫妻偶尔也试着朝前想一想，那前想只化作一线纤细的希望；这希望，两个人谁也受不了听它说出口来，可是打从听说谢里丹要在隔壁起造新宅的那一刻起，他们便一天又一天，把它翻来覆去讲了不知多少遍。因为他们青春年少的时代——人类行为的理想老得多快，转眼便成了古董——还是那已经死得透透的天真旧日子的时代，讲“教养”与“门第”的时代；而在他们身上训练得最严苛的一门功夫，莫过于谈论一件事物而不把它说破。弗特里斯先生和太太同他们那位庞大的新邻居之间最要紧的分别，正着落在这里。谢里丹虽然与他们同时代，对这一套却一窍不通。他们还在跳舞的年纪，他已经在乡间杂货铺里替早上的炉火劈柴了。
 
 ===Original===
 It was after one o’clock when Mrs. Vertrees heard steps and the delicate clinking of the key in the lock, and then, with the opening of the door, Mary’s laugh, and “Yes﻿—if you aren’t afraid﻿—tomorrow!”
@@ -48,11 +49,12 @@ This inquiry obviously made her mother uncomfortable. “I don’t﻿—” she 
 “I don’t know what you mean,” Mrs. Vertrees insisted, shaking her head plaintively.
 
 ===Chinese===
+
 “我混得怎么样，还有他是个什么样的人。”
 
 “玛丽！”
 
-“哦，一点儿也不叫人难受！”玛丽说，“而且我混得快极了——”她戛然收住，笑了一阵，才又接着说：“可我自然就是这么个问法呀。我们*是*在赶时间，不是么？”
+“哦，一点儿也不叫人难受！”玛丽说，“而且我混得快极了——”她戛然收住，笑了一阵，才又接着说：“可我本来就是这么干的呀。我们*是*在赶时间，不是么？”
 
 “我不明白你这是什么意思，”弗特里斯太太执意地说，一面愁苦地摇着头。
 
@@ -80,9 +82,10 @@ She leaned back and laughed reassuringly to her troubled mother. “It seemed to
 “Mary!”
 
 ===Chinese===
-她往后一靠，冲着满腹心事的母亲宽慰地笑了。“看起来算是成功的——就我所做的来说，”她说着，两手交叉枕到脖颈后面，摇椅随着叙说的节拍一荡一荡。“那个姑娘伊迪丝（Edith），还有她的嫂子罗斯科·谢里丹太太（Mrs. Roscoe Sheridan），俩人都太担心那些排场会在我身上起什么效验了。那位父亲，一蒲式耳就抵得过她们俩——只要她们自己有数。他是什么就是什么。我喜欢他。”她若有所思地顿了顿，接着说道：“伊迪丝对那个拉姆霍恩（Lamhorn）家的小子‘有心’；他长得体面，人也不蠢，可我看他——”她忽然给自己来了一声快活的断喝：“哎呀！*我*可不能编排人的坏话！他既然存心要叫伊迪丝喜欢他，我就该把他当同行敬着才是。”
 
-“您说的我一句也听不懂，”弗特里斯太太诉苦道。
+她往后一靠，冲着满腹心事的母亲宽慰地笑了。“看起来算是成功的——就我所做的来说，”她说着，两手交叉枕到脖颈后面，摇椅随着叙说的节拍一荡一荡。“那个姑娘伊迪丝，还有她的嫂子罗斯科·谢里丹太太，俩人都太担心那些排场会在我身上起什么效验了。那位父亲一个就顶得上她们俩一箩筐——可惜她们自己没数。他是什么就是什么。我喜欢他。”她若有所思地顿了顿，接着说道：“伊迪丝对那个拉姆霍恩家的小子‘有心’；他长得体面，人也不蠢，可我看他——”她忽然给自己来了一声快活的断喝：“哎呀！*我*可不能编排人的坏话！他既然存心要叫伊迪丝喜欢他，我就该把他当同行敬着才是。”
+
+“你说的我一句也听不懂，”弗特里斯太太诉苦道。
 
 “那再好不过！哼，那个拉姆霍恩家的小子是个坏坯子；这档子事人人向来都知道，可谢里丹家不认识那些知道的人家。他的座位在伊迪丝和罗斯科·谢里丹太太中间。*她*呀，就像上回我们看戏的时候您直纳闷的那些人一样——穿着赴舞会的长裙来听戏；衣裳和首饰总得*寻个地方*亮出来呀！她奉承那位父亲——说句实话，论起来我也奉承了，可不是那个奉承法。我对他是无礼到了家！”
 
@@ -96,11 +99,12 @@ Mrs. Vertrees was shocked. “ ‘Jim’!” she exclaimed. “Mary, *please*
 “Of course,” said Mary. “I’ll make it as easy for you as I can, mamma. Mr. James Sheridan, Junior. We went over there, and Mrs. Roscoe explained that ‘the men were all dying for a drink,’ though I noticed that Mr. Lamhorn was the only one near death’s door on that account. Edith and Mrs. Roscoe said they knew I’d been bored at the dinner. They were objectionably apologetic about it, and they seemed to think *now* we were going to have a ‘good time’ to make up for it. But I hadn’t been bored at the dinner, I’d been amused; and the ‘good time’ at Mrs. Roscoe’s was horribly, horribly stupid.”
 
 ===Chinese===
-“他受用的恰恰就是这个。饭后，他让我们全团人马跟着他在宅子里四处转，听他讲解，活像帕拉蒂尼山（Palatine）上的导游。他报着尺寸，报着造价，他们那一整锅子人便都恭恭敬敬听着，倒像他打算把这座宅子当礼物奉送似的。他顶得意的是两样：一是管道装置，二是门厅里那幅那不勒斯湾的全景巨画。他让我们看遍了所有的管道——浴室啦，处处啦——然后又让我们看那不勒斯湾。他说那画足有一百一十一英尺长，我看还不止呢。随后他又把我们一总领进那间现成置办的图书室，去看伊迪丝在学校里得奖的一首诗。他们把那首诗拿金字印了出来，配上珠母镶的镜框。不过那首诗本身倒相当质朴，带着点怅惘，挺动人——他念给我们听，伊迪丝想拦也没拦住。她对这诗很谦虚，说自己除此之外再没写过别的。过了不多一会儿，罗斯科·谢里丹太太又请我随他们一道过街去她家——她丈夫，还有伊迪丝、拉姆霍恩先生，还有吉姆·谢里丹（Jim）——”
+
+“他受用的恰恰就是这个。饭后，他让我们全团人马跟着他在宅子里四处转，听他讲解，活像帕拉蒂尼山（Palatine）上的导游。他报着尺寸，报着造价，他们那一整锅子人便都恭恭敬敬听着，倒像他打算把这座宅子当礼物奉送似的。他顶得意的是两样：一是管道装置，二是门厅里那幅那不勒斯湾的全景巨画。他让我们看遍了所有的管道——浴室啦，处处啦——然后又让我们看那不勒斯湾。他说那画足有一百一十一英尺长，我看还不止呢。随后他又把我们一总领进那间现成置办的图书室，去看伊迪丝在学校里得奖的一首诗。他们把那首诗拿金字印了出来，配上珠母镶的镜框。不过那首诗本身倒相当质朴，带着点怅惘，挺动人——他念给我们听，伊迪丝想拦也没拦住。她对这诗很谦虚，说自己除此之外再没写过别的。过了不多一会儿，罗斯科·谢里丹太太又请我随他们一道过街去她家——她丈夫，还有伊迪丝、拉姆霍恩先生，还有吉姆·谢里丹——”
 
 弗特里斯太太吓了一跳。“‘吉姆’！”她失声叫道，“玛丽，*求求你*——”
 
-“哦，自然，”玛丽说，“我尽量说得让您好受些，妈妈。小詹姆斯·谢里丹先生（James Sheridan, Junior）。我们过了街，罗斯科太太解释说，‘男人们都渴得要命，想喝一口’；不过我留意到，为这个缘故濒临死门的，只有拉姆霍恩先生一位。伊迪丝和罗斯科太太说，她们知道宴会上的我准是闷坏了。她们一个劲儿道歉，道得叫人反感，而且似乎觉得*这会儿*我们该来一场‘痛快’，补一补方才的亏空。可我在席上并不闷，我是看得有趣；倒是罗斯科太太家的那场‘痛快’，沉闷得可怕，可怕地沉闷。”
+“哦，自然，”玛丽说，“我尽量说得让您好受些，妈妈。小詹姆斯·谢里丹先生。我们过了街，罗斯科太太解释说，‘男人们都渴得要命，想喝一口’；不过我留意到，为这个缘故濒临死门的，只有拉姆霍恩先生一位。伊迪丝和罗斯科太太说，她们知道宴会上的我准是闷坏了。她们一个劲儿道歉，道得叫人反感，而且似乎觉得*这会儿*我们该来一场‘痛快’，补一补方才的亏空。可我在席上并不闷，我是看得有趣；倒是罗斯科太太家的那场‘痛快’，沉闷得可怕，可怕地沉闷。”
 
 ===Original===
 “But, Mary,” her mother began, “is﻿—is﻿—” And she seemed unable to complete the question.
@@ -110,9 +114,10 @@ Mrs. Vertrees was shocked. “ ‘Jim’!” she exclaimed. “Mary, *please*
 “Oh, no!” Mrs. Vertrees cried. “Surely not!”
 
 ===Chinese===
+
 “可是，玛丽，”她母亲开了口，“他是不是——是不是——”她像是无论如何也把这句问话说不完。
 
-“不必为难，妈妈，我替您说。小詹姆斯·谢里丹先生蠢不蠢？做买卖那一门，我敢说他一点儿也不蠢。至于别的——哎呀，人家不过跟我不是一路人罢了，我有什么权利管人家叫‘蠢’呢？那张大餐桌上，摆着好大几座谢里丹大厦（the Sheridan Building）的糖霜模型——”
+“不必为难，妈妈，我替您说。小詹姆斯·谢里丹先生蠢不蠢？做买卖那一门，我敢说他一点儿也不蠢。至于别的——哎呀，人家不过跟我不是一路人罢了，我有什么权利管人家叫‘蠢’呢？那张大餐桌上，摆着好大几座谢里丹大厦的糖霜模型——”
 
 “哦，不会吧！”弗特里斯太太嚷道，“总不至于吧！”
 

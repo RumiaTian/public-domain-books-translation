@@ -13,10 +13,10 @@ The ship was a constant source of wonder to them all. They investigated the labo
 这艘船对所有人来说都是一个持续的惊喜源泉。他们考察了实验室，然后上到二楼。莫里（Morey）和富勒（Fuller）在门口迎接他们，四位地球人每人带领一组人参观飞船，边走边讲解。
 
 ===Original===
-The library was a point of great interest, exceeded only by the control room. Arcot found some difficulty in taking care of all his visitors; there were only four chairs in the control room. The Three could sit down,但 Arcot needed the fourth chair to pilot the ship. The rest of the party had to hold on as best they could, which was not too difficult for men of such physical strength; they were accustomed to high accelerations in their elevators.
+The library was a point of great interest, exceeded only by the control room. Arcot found some difficulty in taking care of all his visitors; there were only four chairs in the control room. The Three could sit down, but Arcot needed the fourth chair to pilot the ship. The rest of the party had to hold on as best they could, which was not too difficult for men of such physical strength; they were accustomed to high accelerations in their elevators.
 
 ===Chinese===
-图书室是一个非常有趣的地点，仅次于控制室。阿科特（Arcot）发现要照顾好所有访客有些困难；控制室里只有四把椅子。三位领袖可以坐下，但阿科特需要第四把椅子来驾驶飞船。其余的人只能尽力扶稳，对于体格如此强壮的人来说这并不太难；他们习惯了电梯里的高加速度。
+图书室是一个非常有趣的地点，仅次于控制室。阿科特（Arcot）发现要照顾好所有访客有些困难；控制室里只有四把椅子。三人议会成员可以坐下，但阿科特需要第四把椅子来驾驶飞船。其余的人只能尽力扶稳，对于体格如此强壮的人来说这并不太难；他们习惯了电梯里的高加速度。
 
 ===Original===
 Morey, Wade, and Fuller strapped themselves into the seats at the ray projectors at the sides and stern.
@@ -88,7 +88,7 @@ The Military Leader of the Three pointed out that the Satorians still had a weap
 ===Chinese===
 莫里向天文学家萨拉诺展示了如何使用控制装置，他开始用这台仪器扫描天空，对其分辨能力和巨大的放大倍率感到非常满意。
 
-三位领袖中的军事领导人指出，萨托人（Satorians）仍然拥有一种据报致命的武器，除非立即应用阿科特的发明，否则他们将面临迫在眉睫的危险。在返回南萨尔（Nansal）的途中，他们一直在"古代水手号"的图书室里讨论这个问题。
+三人议会中的军事领导人指出，萨托人（Satorians）仍然拥有一种据报致命的武器，除非立即应用阿科特的发明，否则他们将面临迫在眉睫的危险。在返回南萨尔（Nansal）的途中，他们一直在"古代水手号"的图书室里讨论这个问题。
 
 ===Original===
 It was finally agreed that the necessary plans and blueprints were to be given to the Nansalians, who could start production at once. The biggest problem was in the supply of lux and relux, which, because of their vast energy-content, required the atomic converters of the *Ancient Mariner* to make them. The Earthmen agreed to supply the power and the necessary materials to begin operations.
@@ -276,7 +276,7 @@ Torlos looked amused and pulled. His smile vanished. He pulled harder. His huge 
 They returned to the capital at once. Arcot shoved the speed up as high as he dared, for Torlos felt there might be some significance in the attempt to remove Arcot and Morey. Wade and Fuller had already been warned by radio, and had immediately retired to the Council Room of the Three. The members of the Investigation Board joined them to question the prisoner upon his arrival.
 
 ===Chinese===
-他们立刻返回首都。阿科特将速度推到他敢开到的最大限度，因为托洛斯觉得试图除掉阿科特和莫里可能另有深意。韦德和富勒已经通过无线电接到了警告，立即退守到三位领袖的议会室。调查委员会的成员也加入了他们，准备在囚犯抵达时进行审问。
+他们立刻返回首都。阿科特将速度推到他敢开到的最大限度，因为托洛斯觉得试图除掉阿科特和莫里可能另有深意。韦德和富勒已经通过无线电接到了警告，立即退守到三人议会的议会室。调查委员会的成员也加入了他们，准备在囚犯抵达时进行审问。
 
 ===Original===
 When they arrived, Arcot and Morey went in with Torlos, who was carrying the struggling, shackled spy over his shoulder.
@@ -366,9 +366,9 @@ While Morey relayed this information to the Investigating Board and the Council,
 ===Chinese===
 "他们从我手臂上取了一片肉，一直分析到最后一个细节。由此，他们能够预测我们需要吃什么样的食物。他们实际上能够合成活的东西！
 
-"我尝了他们做的食物，味道非常好。他们保证它包含所有必要的成分，一直到最后一个微量元索！
+"我尝了他们做的食物，味道非常好。他们保证它包含所有必要的成分，一直到最后一个微量元素！
 
-"我们为长途旅行做好了充分储备。三位领袖说，他们首要考虑的是我们能够返回家园。"
+"我们为长途旅行做好了充分储备。三人议会说，他们首要考虑的是我们能够返回家园。"
 
 "他们的武器装备怎么样？"阿科特问道。他用双手抱着头以缓解内部的抽痛。
 
@@ -404,7 +404,7 @@ It was seven hours after they had gone to sleep that it came.
 Through the ship came the low hum that rose quickly to a screeching call of danger﻿—the warning! The city was under attack!
 
 ===Chinese===
-他们请托洛斯在他们进行急需的睡眠时守卫飞船，托洛斯在获得至高三人的许可后欣然同意。地球人在重兵护卫下被送回飞船，以防止进一步的暗杀企图。
+他们请托洛斯在他们进行急需的睡眠时守卫飞船，托洛斯在获得最高三人议会的许可后欣然同意。地球人在重兵护卫下被送回飞船，以防止进一步的暗杀企图。
 
 在他们入睡七小时后，它来了。
 

@@ -50,7 +50,8 @@ A private tutor is a sort of blend of poor relation and nursemaid, and few of th
 Having saved a little money at this dreadful trade, Ashe came to London and tried newspaper work. After two years of moderate success he got in touch with the Mammoth Publishing Company.
 
 ===Chinese===
-阿什此后的经历几乎是自动展开的。他在牛津赢得了田径的「蓝」徽荣誉，又连续两年在女王俱乐部（Queen’s Club）击败剑桥，拿下一英里和半英里两项冠军，令数千人为之欢欣鼓舞。可惜由于诸般要务缠身，他不幸疏于读书，到分袂之时，任何一门需要学问的职业他都不胜胜任。不过，他总算弄到了某种学位，足够自称为文学学士；又悟出「你总能在某些时候骗过某些人」的道理，于是申请并接连谋得了几份私人家庭教师的差事。
+
+阿什此后的经历几乎是自动展开的。他在牛津赢得了田径的「蓝」徽荣誉，又连续两年在女王俱乐部（Queen’s Club）击败剑桥，拿下一英里和半英里两项冠军，令数千人为之欢欣鼓舞。可惜由于诸般要务缠身，他不幸疏于读书，到分袂之时，任何一门需要学问的职业他都不能胜任。不过，他总算弄到了某种学位，足够自称为文学学士；又悟出「你总能在某些时候骗过某些人」的道理，于是申请并接连谋得了几份私人家庭教师的差事。
 
 私人家庭教师是穷亲戚与保姆的混合体，英格兰的深宅大院里几乎没有一家不养着一个。按说他的职责是把学问和礼仪灌输给府上的小少爷；但他真正在那儿的用场，是趁少爷放学度假回家时，别让他烦着自己的爹娘。
 
@@ -208,9 +209,10 @@ This morning, as he sat and chewed his pen, his loathing for Gridley seemed to h
 It was with the sullen repulsion of a vegetarian who finds a caterpillar in his salad that he now sat glaring at them.
 
 ===Chinese===
+
 阿什败下阵来。三个月前，一百万个姑娘笑他的晨练，也休想让他改了主意。今天，单单这一个嘲笑者，孤立无援，就足以把他整垮。方才被体育锻炼驱散了一半的郁闷又涌回心头。他没心思再练了。他郁郁地拾掇起自己的家什，回屋去了，只觉得冷水澡寡淡乏味，提不起半点精神。
 
-七号的房东贝尔太太（Mrs. Bell）供应的早餐——房租里含着呢——据某些权威人士的看法，专为镇压根儿飘飘然过了头的房客的精神而设计。等阿什尽了最大努力对付完那只散乱不堪的煎蛋、那碗被大不敬地唤作咖啡的菊苣汤、那片烧成炭的培根，悲惨已经把他牢牢攥在手心。而当他强逼自己坐到桌前，着手炮制格里德利·奎尔，大侦探的最新一桩历险时，他的心灵在胸腔里呻吟。
+七号的房东贝尔太太（Mrs. Bell）供应的早餐——房租里含着呢——据某些权威人士的看法，专为镇压那些压根儿飘飘然过了头的房客的精神而设计。等阿什尽了最大努力对付完那只散乱不堪的煎蛋、那碗被大不敬地唤作咖啡的菊苣汤、那片烧成炭的培根，悲惨已经把他牢牢攥在手心。而当他强逼自己坐到桌前，着手炮制格里德利·奎尔，大侦探的最新一桩历险时，他的心灵在胸腔里呻吟。
 
 这天早晨，他坐着啃笔头的时候，对格里德利的厌恶似乎达到了顶点。写这些故事时，他有个习惯：先想出一个好题目，再往题目里塞一场冒险。前一天夜里，他灵光乍现，在一个信封上匆匆写下了一行字：《死亡魔杖案》（The Adventure of the Wand of Death）。
 
@@ -228,7 +230,8 @@ Ashe spun round in his chair. This was the last straw! If he had told Mrs. Ball
 “Come in!” he shouted, and braced himself for battle.
 
 ===Chinese===
-头天夜里，这题目显得何等前途无量——处处是紧锣密鼓的可能。此刻它依然貌似乎动人；但动笔写故事的时辰一到，它的破绽便尽数暴露出来。
+
+头天夜里，这题目显得何等前途无量——处处是紧锣密鼓的可能。此刻它依然貌似动人；但动笔写故事的时辰一到，它的破绽便尽数暴露出来。
 
 死亡魔杖究竟是个什么物件？听着挺棒；可落到实处，它到底是什么？不知道死亡魔杖为何物，你就没法写死亡魔杖的故事；反过来，既然想出了这么个漂亮的题目，你也不能随手就扔。阿什揉乱了头发，啃起笔来。
 
@@ -876,6 +879,7 @@ Several comments on this speech suggested themselves to Lord Emsworth. In the fi
 Presently, Freddie having given his shoes a flick with a silk handkerchief and thrust the latter carefully up his sleeve, they passed out and down into the main lobby of the hotel, where they parted﻿—Freddie to his bit of breakfast; his father to potter about the streets and kill time until luncheon. London was always a trial to the Earl of Emsworth. His heart was in the country and the city held no fascinations for him.
 
 ===Chinese===
+
 「两个钟头前就用过了。我相信你溜达的当口，总找得出时间去彼得斯先生府上看看艾琳。午饭后我马上就过去。彼得斯先生要给我看他的收藏——我记得他用的是『圣甲虫』这个词。」
 
 「哦，我一定登门露个面！这您放心！要不我就给那位老爷子打个电话寒暄两句。好了，我看我这就要开拔，去解决那点早饭了——如何？」
@@ -883,8 +887,6 @@ Presently, Freddie having given his shoes a flick with a silk handkerchief and t
 这番话里颇有几处，让埃姆斯沃思勋爵想要发表意见。第一，弗雷迪把美国的一位商界巨擘唤作『那位老爷子』，他不以为然。第二，他觉得儿子这副做派，实在算不上一个小伙子对待未婚妻的理想做派。似乎少了点热乎气。可是他转念一想，这兴许不过是现代精神的又一种表现罢了；反正也不值得为此劳神；于是他一句批评也没提。
 
 不多时，弗雷迪用一方丝手帕掸了掸皮鞋，又把那手帕细心地塞上袖笼，父子俩便出门下楼，来到旅馆的正门大堂，就此分手——弗雷迪奔他那顿早饭去；他父亲去街上游游逛逛，消磨到午饭时分。伦敦对埃姆斯沃思伯爵向来是一场考验。他的心在乡间，这座都市于他毫无魅力。
-
----
 
 ===Original===
 On one of the floors in one of the buildings in one of the streets that slope precipitously from the Strand to the Thames Embankment, there is a door that would be all the better for a lick of paint, which bears what is perhaps the most modest and unostentatious announcement of its kind in London. The grimy ground-glass displays the words:
@@ -912,11 +914,12 @@ Freddie Threepwood had fallen under his spell during his short but crowded life 
 That was why, at twelve o’clock punctually on this spring day, he tapped with his cane on R. Jones’ ground glass, and showed such satisfaction and relief when the door was opened by the proprietor in person.
 
 ===Chinese===
+
 事实上，这类猜想也曾在苏格兰场（Scotland Yard）那些多疑的脑袋里转过一阵；有一段日子，苏格兰场对 R. 琼斯的兴趣颇为不小。但除了查明他买卖古玩、在平地赛马季节做些庄家营生、而且素有放贷的名声之外，苏格兰场关于琼斯先生的底细没查出多少名堂，不久便把他从心上搁下了。
 
 按照威廉·莎士比亚（William Shakespeare）贡献给世人的理论：危险的，是那些瘦得一脸饿相的男人；而『养得肥肥胖胖、脑门油光水滑、夜里睡得安稳的人』则于人无害——照此理论，R. 琼斯本该毫无嫌疑才是。他绝对是伦敦中西部邮政区里遥遥领先的头号胖子。他整个人圆滚滚像颗球，上楼便呼哧带喘——好在上楼的时候本就不多；倘有哪位不知轻重的朋友想引起他注意，出其不意往他肩上一拍，他便会像果冻似的颤悠起来。可这种事，比他上楼还要少见；因为在 R. 琼斯的圈子里，人们公认：天下失礼败格之事，莫过于出其不意地拍人肩膀。那种事，大家的看法是，理应留给拿政府薪水、专司此职的人去干。
 
-R. 琼斯五十岁上下，头发花白，面色青紫，在朋友圈里有说有笑，对萍水相逢之辈，怕是还要更加和气三分。据眼红的知己们估算，他这份对泛泛之交的亲热劲儿——尤其是对上流社会那些钱袋鼓鼓、脑门瘪瘪的年轻人——一年能替他挣来好几百英镑。他那舒泰富态的相貌和乐呵呵的做派里，自有一种说不清道不明的东西，专能勾住某一类年轻人。而他的好运恰恰在于：这一类年轻人，正是钱场上最值得勾引的一类。
+R. 琼斯五十岁上下，头发花白，面色泛紫，在朋友圈里有说有笑，对萍水相逢之辈，怕是还要更加和气三分。据眼红的知己们估算，他这份对泛泛之交的亲热劲儿——尤其是对上流社会那些钱袋鼓鼓、脑门瘪瘪的年轻人——一年能替他挣来好几百英镑。他那舒泰富态的相貌和乐呵呵的做派里，自有一种说不清道不明的东西，专能勾住某一类年轻人。而他的好运恰恰在于：这一类年轻人，正是钱场上最值得勾引的一类。
 
 弗雷迪·思里普伍德在他那段短暂却热闹的伦敦生涯里，便着了他的迷。两人头一回相识是在德比马赛（the Derby）上；打那以后，R. 琼斯在弗雷迪的心目中，便占据了良师、哲人与益友的尊位——在许许多多弗雷迪这路年轻人的心目中，他占据的都是这个位置。
 
@@ -1448,6 +1451,7 @@ The Earl of Emsworth ambled benevolently to the door, leaving Adams with the fee
 “What a nut!” said Adams to his immortal soul.
 
 ===Chinese===
+
 「门房会替您叫一辆的，老爷。」
 
 「可不是嘛，天哪！——可不是！再见，亚当斯。」
@@ -1457,8 +1461,6 @@ The Earl of Emsworth ambled benevolently to the door, leaving Adams with the fee
 埃姆斯沃思伯爵慈眉善目地蹒跚走向门口，留下一心觉得这一天不虚此班的亚当斯。他几乎是怀着敬意，目送那具缓缓移动的身影。
 
 「真是个活宝！」亚当斯对他不朽的灵魂说道。
-
----
 
 ===Original===
 Wafted through the sunlit streets in his taxicab, the Earl of Emsworth smiled benevolently on London’s teeming millions. He was as completely happy as only a fluffy-minded old man with excellent health and a large income can be. Other people worried about all sorts of things﻿—strikes, wars, suffragettes, the diminishing birth rate, the growing materialism of the age, a score of similar subjects.
@@ -1774,13 +1776,12 @@ Flowers! Lord Emsworth’s mind shot back to Blandings like a homing pigeon. Flo
 He was aware of some curious little object in his hand. He accorded it a momentary inspection. It had no message for him. It was probably something; but he could not remember what. He put it in his pocket and returned to his meditations.
 
 ===Chinese===
+
 阳光依旧灿烂地照着安静的街道。马路对面是几棵树。埃姆斯沃思勋爵喜欢树；他赞许地望着它们。随后，街角转出一个流浪汉模样的人，推着一车花。
 
 花！埃姆斯沃思勋爵的心像一只信鸽，倏地飞回了布兰丁斯。花！他到底有没有给首席园丁索恩（Thorne）交代清楚，那几株绣球花该怎么处置？就算没交代清楚，单凭索恩自己的悟性，靠得住做出正确的处置吗？埃姆斯沃思勋爵开始苦苦思索首席园丁索恩的问题。
 
 他察觉手里握着个古怪的小东西。他赏了它一瞥。它没有向他传递任何信息。它大概是样什么东西；但那是什么，他想不起来了。他把它揣进口袋，回头继续沉思。
-
----
 
 ===Original===
 At about the hour when the Earl of Emsworth was driving to keep his appointment with Mr. Peters, a party of two sat at a corner table at Simpson’s Restaurant, in the Strand. One of the two was a small, pretty, good-natured-looking girl of about twenty; the other, a thickset young man, with a wiry crop of red-brown hair and an expression of mingled devotion and determination. The girl was Aline Peters; the young man’s name was George Emerson. He, also, was an American, a rising member in a New York law firm. He had a strong, square face, with a dogged and persevering chin.
@@ -1792,7 +1793,8 @@ Simpson’s, in the Strand, is unique. Here, if he wishes, the Briton may for th
 It is a pleasant, soothing, hearty place﻿—a restful temple of food. No strident orchestra forces the diner to bolt beef in ragtime. No long central aisle distracts his attention with its stream of new arrivals. There he sits, alone with his food, while white-robed priests, wheeling their smoking trucks, move to and fro, ever ready with fresh supplies.
 
 ===Chinese===
-大约在埃姆斯沃思伯爵驱车赴彼得斯先生之约的同一时刻，斯特兰德大街辛普森餐馆（Simpson's Restaurant）的一张角落桌边，坐着一桌两人。其中一位是小巧、漂亮、约莫二十岁、一脸好脾气的姑娘；另一位是敦实的青年，一头硬扎扎的红棕色短发，神情里痴情与决断兼备。姑娘是艾琳·彼得斯（Aline Peters）；青年名叫乔治·埃默森（George Emerson）。他也是美国人，纽约一家律师事务所的后起之秀。他有一张方正有力的脸，下巴倔强而不屈不挠。
+
+大约在埃姆斯沃思伯爵驱车赴彼得斯先生之约的同一时刻，斯特兰德大街辛普森餐馆（Simpson’s Restaurant）的一张角落桌边，坐着一桌两人。其中一位是小巧、漂亮、约莫二十岁、一脸好脾气的姑娘；另一位是敦实的青年，一头硬扎扎的红棕色短发，神情里痴情与决断兼备。姑娘是艾琳·彼得斯（Aline Peters）；青年名叫乔治·埃默森（George Emerson）。他也是美国人，纽约一家律师事务所的后起之秀。他有一张方正有力的脸，下巴倔强而不屈不挠。
 
 伦敦的餐馆五花八门，有的让你恍若置身巴黎，有的让你巴不得自己真在巴黎。皮卡迪利（Piccadilly）有富丽堂皇的餐馆宫殿，索霍区（Soho）有古色古香的夺命小间，牛津街和托特纳姆宫路上有奇形怪状的食物工厂。有专攻尸碱毒素的餐馆，也有专攻阴森菜糊的餐馆。但辛普森，世上只有一家。
 
@@ -2096,13 +2098,12 @@ Aline laughed.
 Emerson shook his head resignedly. “Curious how you cling to that Freddie idea. Never mind! I’ll come down to Blandings on Friday and we shall see what happens. Bear in mind the broad fact that you and I are going to be married, and that nothing on earth is going to stop us.”
 
 ===Chinese===
+
 艾琳笑了。
 
 「亲爱的老乔治！现在买单，给我叫辆出租车。我家里有没完没了的事要做。要是弗雷迪在城里，我想他会来看我的。你问弗雷迪是谁？弗雷迪是我的未婚夫，乔治。我的订婚对象。我的正牌男友。我要嫁的那位年轻人。」
 
 埃默森无可奈何地摇摇头。「真奇怪，你对这个弗雷迪念头抓得多紧。没关系！星期五我去布兰丁斯，咱们看看会怎么样。记住一条大原则：你和我是一定要结婚的，天下没有任何东西拦得住。」
-
----
 
 ===Original===
 It was Aline Peters who had to bear the brunt of her father’s mental agony when he discovered, shortly after Lord Emsworth had left him, that the gem of his collection of scarabs had done the same. It is always the innocent bystander who suffers.
@@ -2168,6 +2169,7 @@ No; she would not go to George. To whom, then? The vision of Joan Valentine came
 Curiously enough, only a quarter of an hour before, R. Jones had set out with exactly the same object in view.
 
 ===Chinese===
+
 艾琳没有哭，因为她不是动辄落泪的姑娘；但尽管她性情平和，她还是受了伤。她是个喜欢世上万事都顺顺当当的姑娘，而跟父亲的这些场面总让她情绪低落。她趁着彼得斯先生话语洪流的一个间歇，溜出了房间。
 
 她的好心情挨了一记闷棍。她需要同情。她需要安慰。有一瞬间，她考虑过让乔治·埃默森扮演安慰者的角色；但乔治出任此角有疑义。艾琳习惯跟乔治逗笑闲聊，可心底里有点怕他；本能告诉她，对一个已订于六月嫁给另一个男人的姑娘来说，这位安慰者未免太火山、太超人了。乔治当起安慰者来，极易信赖行动，而非言语的抚慰之力。她感到，乔治治疗创伤的主意，多半是把她塞进一辆车，直奔最近的结婚登记处。
@@ -2175,8 +2177,6 @@ Curiously enough, only a quarter of an hour before, R. Jones had set out with ex
 不；她不去找乔治。那么找谁呢？琼·瓦伦丁的身影浮现在她眼前——昨天见到的琼，坚强、快活、自食其力，纵然身处逆境，仍带着一股无畏的飒爽。对了；她要去看琼。她戴上帽子，悄悄出了门。
 
 说来也巧，就在一刻钟之前，R. 琼斯（R. Jones）恰好也是抱着这个目的出的门。
-
----
 
 ===Original===
 At almost exactly the hour when Aline Peters set off to visit her friend, Miss Valentine, three men sat in the cozy smoking-room of Blandings Castle.
@@ -2278,7 +2278,8 @@ Lord Emsworth shook his head. “I did not get it at Christie’s, for I recolle
 “Scarabs! You are quite right, Baxter. Now that I recall the episode, this is a scarab; and Mr. Peters gave it to me.”
 
 ===Chinese===
-「千真万确。若非冒昧，您花了多少钱买的，埃姆斯沃思勋爵？这想必曾是某位藏家的镇藏之宝。今天下午克里斯蒂拍卖行（Christie's）有拍卖会吗？」
+
+「千真万确。若非冒昧，您花了多少钱买的，埃姆斯沃思勋爵？这想必曾是某位藏家的镇藏之宝。今天下午克里斯蒂拍卖行（Christie’s）有拍卖会吗？」
 
 埃姆斯沃思勋爵摇头。「我不是在克里斯蒂买的，因为我记得我有个重要约会，去不成克里斯蒂。没错；对——我答应过去拜访彼得斯先生，看看他收藏的——哎，彼得斯先生说他收藏的到底是什么来着！」
 
@@ -2348,13 +2349,12 @@ He turned to the door, and the benevolent expression once more wandered athwart 
 “Extremely kind of Mr. Peters!” he said. “Really, there is something almost Oriental in the lavish generosity of our American cousins.”
 
 ===Chinese===
+
 「真搞不懂你怎么能把时间浪费在这种垃圾上。快点！」
 
 他转向门口，慈祥的表情再一次从他脸上悠悠飘过。
 
 「彼得斯先生真是太大方了！」他说。「说真的，咱们美国表亲的豪爽慷慨里，几乎有一种东方风味。」
-
----
 
 ===Original===
 It had taken R. Jones just six hours to discover Joan Valentine’s address. That it had not taken him longer is a proof of his energy and of the excellence of his system of obtaining information; but R. Jones, when he considered it worth his while, could be extremely energetic, and he was a past master at the art of finding out things.
@@ -4060,9 +4060,10 @@ That, dotted about the land of his adoption, there were houses in which larger s
 “My dear Mr. Marson, if a housemaid or a scullery maid tried to get into the steward’s room and have her meals with us, she would be﻿—”
 
 ===Chinese===
+
 「她是谁？」
 
-「安夫人？埃姆斯沃思勋爵的妹妹。自打夫人去世，她就同他住在一起。我刚才说到哪儿了？哦，对！他们之后是尊贵的弗雷德里克·思里普伍德的贴身男仆和我——然后就轮到你。」
+「安夫人？埃姆斯沃思勋爵的妹妹。自打夫人去世，她就同他住在一起。我刚才说到哪儿了？哦，对！他们之后是弗雷德里克·思里普伍德少爷的贴身男仆和我——然后就轮到你。」
 
 「这么说我到底也没多高？」
 
@@ -4082,9 +4083,10 @@ Ashe was staring at her with vacant eyes. He shook his head dumbly.
 “We stop at Swindon in half an hour,” said Joan softly. “Don’t you think you would be wise to get out there and go straight back to London, Mr. Marson? Think of all you would avoid!”
 
 ===Chinese===
+
 「被管家训斥？」
 
-「依我说得被私刑伺候。厨房女仆和洗碗房女仆在厨房吃饭。汽车司机、听差男仆、副管家、餐具房小厮、大厅小厮、杂役和管事餐房男仆在仆役大厅用饭，由大厅小厮伺候着。茶水房女仆的早餐和茶点在茶水房用，正餐和夜宵在仆役大厅用。卧室女仆和育婴室女仆的早餐和茶点在卧室女仆的起居室用，正餐和夜宵在仆役大厅用。卧室女仆领班排在茶水房女仆领班之后。洗衣房女仆在洗衣房近旁有自己的一方天地，洗衣房女仆领班的位次又在卧室女仆领班之上。大厨师则在厨房近旁自己独的一间屋里用饭。还有什么要我奉告的吗，马森先生？」
+「依我说得被私刑伺候。厨房女仆和洗碗房女仆在厨房吃饭。汽车司机、听差男仆、副管家、餐具房小厮、大厅小厮、杂役和管事餐房男仆在仆役大厅用饭，由大厅小厮伺候着。茶水房女仆的早餐和茶点在茶水房用，正餐和夜宵在仆役大厅用。卧室女仆和育婴室女仆的早餐和茶点在卧室女仆的起居室用，正餐和夜宵在仆役大厅用。卧室女仆领班排在茶水房女仆领班之后。洗衣房女仆在洗衣房近旁有自己的一方天地，洗衣房女仆领班的位次又在卧室女仆领班之上。大厨师则在厨房近旁自己独有的一间屋里用饭。还有什么要我奉告的吗，马森先生？」
 
 阿什目光空落落地瞪着她，说不出话，只是摇头。
 
@@ -4130,6 +4132,7 @@ The train rattled on. Joan read her magazine. Silence reigned in the second-clas
 “Market Blandings! Market Blandings Station!”
 
 ===Chinese===
+
 他又委屈又恼火。她方才还友好地谈了那么久，忽然转冷，叫他摸不着头脑，火往上撞。他只觉自己挨了一记冷落，而且毫无来由。
 
 他迁怒于那本当挡箭牌的杂志——虽说是他自己买给她的。他迁怒于她那副不再承认他存在的架势。一阵悲凉，一层薄纱似的忧郁，悄悄爬上他的心头。他细细思量人类——尤其是人类中的女性——为友谊筑起人为藩篱时那股说不出口的愚蠢。太没道理了。
@@ -4141,8 +4144,6 @@ The train rattled on. Joan read her magazine. Silence reigned in the second-clas
 火车哐当哐当地往前赶。琼读她的杂志。二等车厢里君临着一片沉默。斯温登到了，又过去了。大地黑了下来。这段旅程在阿什眼里开始变得没完没了；可不久，刹车的吱嘎声起，火车猛一趔趄，又停在一个站上。站台上一个嗓门扬了起来，喊道：
 
 「布兰丁斯集镇！布兰丁斯集镇站！」
-
----
 
 ===Original===
 The village of Market Blandings is one of those sleepy English hamlets that modern progress has failed to touch; except by the addition of a railroad station and a room over the grocer’s shop where moving pictures are on view on Tuesdays and Fridays. The church is Norman and the intelligence of the majority of the natives Paleozoic. To alight at Market Blandings Station in the dusk of a rather chilly spring day, when the southwest wind has shifted to due east and the thrifty inhabitants have not yet lit their windows, is to be smitten with the feeling that one is at the edge of the world with no friends near.
@@ -4194,15 +4195,16 @@ A third reason was because the sight of the Honorable Freddie had reminded her t
 Ashe, not being miraculously intuitive, accepted the easier explanation that she smiled because she was glad to be in his company; and this thought, coming on top of his mood of despair and general dissatisfaction with everything mundane, acted on him like some powerful chemical.
 
 ===Chinese===
+
 这样要紧的一个微笑，值得剖析一番，而且这一回剖析也不亏本；因为琼·瓦伦丁在布兰丁斯集镇站台上的这一笑，背后藏着许多名堂。
 
 首先，她的心情又来了个急转弯，重新把敌意塞回了它的角落。她把这事细细想过，得出结论：既然阿什并没做过什么让她站得住脚地记仇的事，对他冷淡便是猫儿行径。于是她拿定主意，等两人再见面，就恢复那副友善的同侪态度。单这一条，就够让她微笑的了。
 
-不过还有一条缘由，与阿什毫不相干。她送艾琳上汽车那会儿，撞上了开车人的目光，看出那里面有一种古怪的神色——又是惊愕，又是纯粹的恐惧。片刻之后，艾琳唤那开车人弗雷迪，她全明白了。难怪尊贵的弗雷迪那副模样，活像见了鬼。
+不过还有一条缘由，与阿什毫不相干。她送艾琳上汽车那会儿，撞上了开车人的目光，看出那里面有一种古怪的神色——又是惊愕，又是纯粹的恐惧。片刻之后，艾琳唤那开车人弗雷迪，她全明白了。难怪弗雷迪少爷那副模样，活像见了鬼。
 
 等这位可怜人——在一路车程里他势必会这么办——向艾琳打听她女仆的名字，得知那名字是辛普森时，他就能松口气了。他会咕哝一句『让我想起从前认识的一个姑娘』，然后对着造化造人的本事之奇妙出神半天。可他方才那一刻实在狼狈，琼的这一笑，一部分便是想起他那张脸来的。
 
-第三条缘由，是尊贵的弗雷迪这一露面，让她想起 R. 琼斯说过，他给她写过诗。这个念头，也对那笑得阿什眼花缭乱的微笑，出了自己的一份力。
+第三条缘由，是弗雷迪少爷这一露面，让她想起 R. 琼斯说过，他给她写过诗。这个念头，也对那笑得阿什眼花缭乱的微笑，出了自己的一份力。
 
 阿什并无神迹般的直觉，便接受了那个更省事的解释：她笑，是因为高兴有他作伴；这个念头，压在他那绝望的心境和对尘世万事的普遍不满之上，对他起了某种烈性化学药剂的作用。
 
@@ -4300,11 +4302,10 @@ In the gloom beyond him there gleamed a light which had not been there before. T
 Ashe followed her with the gait of an automaton.
 
 ===Chinese===
+
 「可算来了！」琼说。「但愿是辆带篷的。我都冻透了。走，瞧瞧去。」
 
 阿什迈着自动木偶的步子，跟了她去。
-
----
 
 ===Original===
 Cold is the ogre that drives all beautiful things into hiding. Below the surface of a frost-bound garden there lurk hidden bulbs, which are only biding their time to burst forth in a riot of laughing color; but shivering Nature dare not put forth her flowers until the ogre has gone. Not otherwise does cold suppress love. A man in an open cart on an English spring night may continue to be in love; but love is not the emotion uppermost in his bosom. It shrinks within him and waits for better times.
@@ -4600,6 +4601,7 @@ Mr. Baxter would have accorded a hearty agreement to the statement that this wa
 He said Ashe could not miss it. Ashe said he was much obliged.
 
 ===Chinese===
+
 这莫非就是博物馆——他的目的地？下一刻，那扇门又多开了几英寸，露出了一具埃及木乃伊的边边角角，事情板上钉钉。阿什心头一亮：博物馆要探得越早、彼得斯先生的圣甲虫要找得越早越好。他打定主意，一得空就请比奇带他去。
 
 这时那年轻人已关上博物馆的门，正穿过大厅。他一头硬扎扎的头发，面目严苛，尖鼻子，一双眼睛在无框眼镜后面闪着光——不是别人，正是埃姆斯沃思勋爵的私人秘书，能干的巴克斯特（the Efficient Baxter）。阿什招呼他：
@@ -4608,7 +4610,7 @@ He said Ashe could not miss it. Ashe said he was much obliged.
 
 他没细想，上流社会的贴身男仆跟长官说话，这口气未免不像话。这就是扮演所谓「性格角色」的坏处。事情本身尽可以应付裕如，偏偏台词里埋着陷阱。
 
-这话若说给巴克斯特先生听——一个贴身男仆不该这样对他讲话——他准会衷心赞同；只是当时他并不知道阿什是个贴身男仆。听他说话这么随和，巴克斯特认定他是这一整天陆续抵达城堡的众多宾客之一。又见他找的是彼得斯先生，便料想阿什必是尊贵的弗雷迪那位美国朋友乔治·埃默森（George Emerson）——此人他还没见过。于是他满面热络地答道，彼得斯先生的房间在二楼左边第二间。
+这话若说给巴克斯特先生听——一个贴身男仆不该这样对他讲话——他准会衷心赞同；只是当时他并不知道阿什是个贴身男仆。听他说话这么随和，巴克斯特认定他是这一整天陆续抵达城堡的众多宾客之一。又见他找的是彼得斯先生，便料想阿什必是弗雷迪少爷那位美国朋友乔治·埃默森（George Emerson）——此人他还没见过。于是他满面热络地答道，彼得斯先生的房间在二楼左边第二间。
 
 他说阿什一找便着。阿什说他感激不尽。
 
@@ -4996,11 +4998,10 @@ Mr. Peters regarded him fixedly.
 “The idea of skinning you is a beautiful thought!” said Mr. Peters wistfully.
 
 ===Chinese===
+
 「别这么说话，」阿什说。「这是你务必记牢的又一条。我的疗法要见效，你就不能容自己这么想。你必须在精神上练习克制。你必须想优美的念头。」
 
 「剥你的皮，就是个优美的念头！」彼得斯先生怅然说。
-
----
 
 ===Original===
 In order that their gayety might not be diminished and the food turned to ashes in their mouths by the absence from the festive board of Mr. Beach, it was the custom for the upper servants at Blandings to postpone the start of their evening meal until dinner was nearly over above-stairs. This enabled the butler to take his place at the head of the table without fear of interruption, except for the few moments when coffee was being served.
@@ -5062,7 +5063,8 @@ Mr. Ferris, a dark, cynical man, with a high forehead, shook Ashe by the hand.
 “Miss Willoughby, this is Mr. Marson, who will take you in to dinner. Miss Willoughby is Lady Mildred Mant’s lady. As of course you are aware, Lady Mildred, our eldest daughter, married Colonel Horace Mant, of the Scots Guards.”
 
 ===Chinese===
-「辛普森小姐您认得。」特姆洛太太说。阿什正要否认这一指控，却看清被点名者原来是琼。「贾德森先生（Mr. Judson），这位是马森先生。贾德森先生是尊贵的弗雷德里克少爷的跟班。」
+
+「辛普森小姐您认得。」特姆洛太太说。阿什正要否认这一指控，却看清被点名者原来是琼。「贾德森先生（Mr. Judson），这位是马森先生。贾德森先生是弗雷德里克少爷的跟班。」
 
 「我猜，咱们家弗雷迪您还没有缘分结识吧，马森先生？」贾德森先生和气地说。这是个脸庞光滑、一脸怠惰相的年轻人。「弗雷迪经得起端详。」
 
@@ -5212,6 +5214,7 @@ He was too grateful for the interruption to try to account for this. He replied 
 At the head of the table Mr. Beach had started an intimate conversation with Mr. Ferris, the valet of Lord Stockheath, the Honorable Freddie’s “poor old Percy”﻿—a cousin, Ashe had gathered, of Aline Peters’ husband-to-be. The butler spoke in more measured tones even than usual, for he was speaking of tragedy.
 
 ===Chinese===
+
 阿什只觉芒刺在背。再这么问两句，他索性把自己来城堡的真实使命抖出来，一了百了得了。
 
 「哦，我原先——也就是说——」
@@ -5220,7 +5223,7 @@ At the head of the table Mr. Beach had started an intimate conversation with Mr
 
 他感激这解围感激得来不及琢磨那神情的来历。他答说感觉很好——其实不然。威洛比小姐的兴趣已转而去讨论大不列颠各条铁路系统的短处了。
 
-首席上，比奇先生已同费里斯先生攀起了知心话——费里斯先生是斯托克希思勋爵的贴身男仆，而斯托克希思勋爵，便是尊贵的弗雷迪口中的『可怜的老珀西』；据阿什旁听所得，此君是艾琳·彼得斯未来夫君的表亲。管家说话比平时更加字斟句酌，因为他说的是悲剧。
+首席上，比奇先生已同费里斯先生攀起了知心话——费里斯先生是斯托克希思勋爵的贴身男仆，而斯托克希思勋爵，便是弗雷迪少爷口中的『可怜的老珀西』；据阿什旁听所得，此君是艾琳·彼得斯未来夫君的表亲。管家说话比平时更加字斟句酌，因为他说的是悲剧。
 
 ===Original===
 “We were all extremely sorry, Mr. Ferris, to read of your misfortune.”
@@ -5298,13 +5301,14 @@ Mr. Beach thought it expedient to deflect the conversation. By the unwritten la
 Ashe noted as a curious fact that, though the actual valet of any person under discussion spoke of him almost affectionately by his Christian name, the rest of the company used the greatest ceremony and gave him his title with all respect. Lord Stockheath was Percy to Mr. Ferris, and the Honorable Frederick Threepwood was Freddie to Mr. Judson; but to Ferris, Mr. Judson’s Freddie was the Honorable Frederick, and to Judson Mr. Ferris’ Percy was Lord Stockheath. It was rather a pleasant form of etiquette, and struck Ashe as somehow vaguely feudal.
 
 ===Chinese===
+
 比奇先生认为，此时宜把话头引开。按照这间屋子不成文的法度，人人都有权想多放肆就多放肆地议论自家的东家；可依他看，贾德森有时越出去那么一小步。
 
 「告诉我，费里斯先生，」他说，「爵爷看着还撑得住吗？」
 
 「哦，珀西扛得挺住。」
 
-阿什注意到一件趣事：被议论的当事人，其嫡系跟班提起他时几乎一片深情，直呼教名；席间其余人等却礼数周全，毕恭毕敬地奉上头衔。斯托克希思勋爵在费里斯先生口中是珀西，尊贵的弗雷德里克·思里普伍德在贾德森先生口中是弗雷迪；但在费里斯听来，贾德森的弗雷迪是尊贵的弗雷德里克；在贾德森听来，费里斯的珀西是斯托克希思勋爵。这一路礼法颇为可喜，给阿什的触动是，隐隐约约有点封建味儿。
+阿什注意到一件趣事：被议论的当事人，其嫡系跟班提起他时几乎一片深情，直呼教名；席间其余人等却礼数周全，毕恭毕敬地奉上头衔。斯托克希思勋爵在费里斯先生口中是珀西，弗雷德里克·思里普伍德少爷在贾德森先生口中是弗雷迪；但在费里斯听来，贾德森的弗雷迪是弗雷德里克少爷；在贾德森听来，费里斯的珀西是斯托克希思勋爵。这一路礼法颇为可喜，给阿什的触动是，隐隐约约有点封建味儿。
 
 ===Original===
 “Percy,” went on Mr. Ferris, “is bearing it like a little Briton﻿—the damages not having come out of his pocket! It’s his old father﻿—who had to pay them﻿—that’s taking it to heart. You might say he’s doing himself proud. He says it’s brought on his gout again, and that’s why he’s gone to Droitwich instead of coming here. I dare say Percy isn’t sorry.”
@@ -5330,11 +5334,12 @@ There was a hush of delighted horror round the table.
 “There is no danger of that.”
 
 ===Chinese===
+
 「她叫什么来着？就在我舌头尖上打着转。人这记性，怪事，说忘就忘！弗雷迪那会儿陷得相当深。我记得有一回，趁他不在，恰巧翻检他的屋子，翻出一首他写给她的诗。那可是火辣辣的货色——辣得很！那姑娘要是把那些信都留着，依我看，咱们就要看好戏了：弗雷迪步斯托克希思勋爵的后尘。」
 
 满桌一片又惊又喜的倒抽冷气。
 
-「好嘛，」切斯特小姐的男伴咂着滋味说。「真有这样的事，贾德森先生！眼下婚事眼看要办，尊贵的弗雷德里克这时候若吃一纸毁婚官司，那可真要叫他们家大大地出丑了！」
+「好嘛，」切斯特小姐的男伴咂着滋味说。「真有这样的事，贾德森先生！眼下婚事眼看要办，弗雷德里克少爷这时候若吃一纸毁婚官司，那可真要叫他们家大大地出丑了！」
 
 「那可没有这种危险。」
 
@@ -5446,6 +5451,7 @@ For perhaps three seconds his social reputation swayed to and fro in the balance
 Then Miss Willoughby threw her shapely head back and the squeal of her laughter smote the ceiling. And at that the company made its decision. Everybody laughed. Everybody urged Ashe to give an encore. Everybody was his friend and admirer﻿—everybody but Beach, the butler. Beach, the butler, was shocked to his very core. His heavy-lidded eyes rested on Ashe with disapproval. It seemed to Beach, the butler, that this young man Marson had got above himself.
 
 ===Chinese===
+
 说满座注意力被阿什唇间发出的怪声从贾德森先生及其高论上引开了，这话对这一番表演所造成之轰动，不过给了个影子似的暗示。起初迎接他的是石化的惊愕，继而是大骇。管家比奇瞪目结舌，如同眼见神迹，显然比以往任何时候都更贴近中风。其余众人脸上，情绪的每一种色阶都齐了。
 
 这种事竟然出在布兰丁斯城堡的管事餐房，其骇人听闻的程度，不亚于出在大教堂里。上层仆役们僵在座位上，面面相觑，像科尔特斯（Cortes）的兵——「带着狂野的惊疑」。
@@ -5457,8 +5463,6 @@ Then Miss Willoughby threw her shapely head back and the squeal of her laughter 
 大约有三秒钟，他的社会声望悬在天平上摇来晃去，满座都在掂量他干的这事。新鲜是新鲜；可算风趣呢——还是算粗俗？英国的上层仆役，天下最恨的就是粗俗。管事餐房上下正拿捏不定的，就是这个。
 
 随后，威洛比小姐把她那颗线条优美的脑袋向后一仰，笑声的尖啸直撞天花板。满座便就此定夺。人人都笑了。人人都撺掇阿什再来一个。人人都是他的朋友和崇拜者——人人，除了管家比奇。管家比奇被震惊到了五脏深处。他那双厚眼皮的眼睛，带着不以为然落在阿什身上。在管家比奇看来，马森这个年轻人，是爬到头上去了。
-
----
 
 ===Original===
 Ashe found Joan at his side. Dinner was over and the diners were making for the housekeeper’s room.
@@ -5512,13 +5516,12 @@ Mr. Beach was fond and proud of the Blandings Castle museum. It had been the me
 He responded almost amiably to Ashe’s questions. Yes; he had seen the scarab﻿—he pronounced it *scayrub*﻿—which Mr. Peters had presented to his lordship. He understood that his lordship thought very highly of Mr. Peters’ scayrub. He had overheard Mr. Baxter telling his lordship that it was extremely valuable.
 
 ===Chinese===
+
 两人进了女管家的起居室。比奇先生正站在炉火前。阿什凑上前去。要抚慰比奇先生，可不是桩容易事。阿什把最诱人的题目都试了个遍。他提起肿胀的脚——又把比奇先生胃里的那层膜在他眼前晃来晃去，晃得香喷喷；怎奈管家软硬不吃。直到阿什把话头转到博物馆上，才有一丝生气搅动了他的尊容。
 
 比奇先生对布兰丁斯城堡的博物馆又钟爱又得意。多亏它，他生平头一回、也是唯一一回上了铅字。一年前，邻镇布拉奇福德（Blatchford）的《通报与回声报》（*Intelligencer and Echo*）派了位代表，代表报馆来参观城堡；他文章里有一节是这么开头的：「在比奇先生——在下那位和蔼的向导——的引领下，我随后参观了爵爷的博物馆——」比奇先生把这块剪报珍藏在一只专用的写字匣里。
 
 对阿什的提问，他答得几乎称得上和颜悦色。是的；那枚圣甲虫——他念作「圣甲壳虫」（scayrub）——彼得斯先生进献给爵爷的那枚，他见过了。据他所知，爵爷对彼得斯先生的这枚「圣甲壳虫」评价极高。他偶然听见巴克斯特先生禀告爵爷，说它价值连城。
-
----
 
 ===Original===
 “Mr. Beach,” said Ashe, “I wonder whether you would take me to see Lord Emsworth’s museum?”
@@ -5598,9 +5601,10 @@ Peering over the railing of the balcony and observing the curious movements of M
 He had not definitely accused Mr. Peters in his mind of any specific tort or malfeasance. He had merely felt that something fishy was toward. He had a sixth sense in such matters.
 
 ===Chinese===
+
 鲁珀特·巴克斯特，埃姆斯沃思伯爵那位不知疲倦的私人秘书，属于那样一种人：其头号特征，是对同类怀着一种泛泛的疑心。他并不疑心他们干了这件那件具体的坏事；他就是单纯地疑心他们。他一生潜行巡视，一如传说中米甸大军（the hosts of Midian）的潜行。
 
-他这方面的功力，在布兰丁斯城堡尽人皆知。埃姆斯沃思伯爵说：「巴克斯特是无价之宝——货真价实的无价之宝。」尊贵的弗雷迪说：「一个老兄在这幢该死的宅子里，一步还没迈出去，准保绊在巴克斯特那个混账家伙身上！」宅门之内的男仆女仆们，则同威洛比小姐一样，祭出英国下层阶级独有的那手一针见血的品评功夫，送了他一个诨号：包打听帕克。
+他这方面的功力，在布兰丁斯城堡尽人皆知。埃姆斯沃思伯爵说：「巴克斯特是无价之宝——货真价实的无价之宝。」弗雷迪少爷说：「一个老兄在这幢该死的宅子里，一步还没迈出去，准保绊在巴克斯特那个混账家伙身上！」宅门之内的男仆女仆们，则同威洛比小姐一样，祭出英国下层阶级独有的那手一针见血的品评功夫，送了他一个诨号：包打听帕克。
 
 从回廊栏杆上俯窥，望着彼得斯先生那些古怪的行迹——实情是，此人一面拿定主意要去接近那扇门，一面在大厅里进退逡巡，走出一副别致的蛇形，活像个正试着发明探戈新花样的男人——能干的巴克斯特发觉自己不知怎的起了疑心——为什么，他不知道；冲着什么事，他说不上——总之是模模糊糊地，起了疑心。
 
@@ -5654,11 +5658,12 @@ The light fell on Ashe’s face, and he recognized him as the cheerful young man
 “Sir?”
 
 ===Chinese===
+
 「小的方才不知，先生，」管家比奇说，「您正在博物馆里驻驾。本不敢冒昧惊扰；只是这位年轻人表示想瞻仰展品，小的斗胆，便领他来了。」
 
 「进来，比奇——进来。」巴克斯特说。
 
-灯光落在阿什脸上，他认出来了：正是晚饭前来打听过彼得斯先生房间怎么走的那位快活年轻人——此人他如今已经查明，并非尊贵的弗雷迪的朋友乔治·埃默森，也压根不是宅中任何一位客人。他起了疑心。
+灯光落在阿什脸上，他认出来了：正是晚饭前来打听过彼得斯先生房间怎么走的那位快活年轻人——此人他如今已经查明，并非弗雷迪少爷的朋友乔治·埃默森，也压根不是宅中任何一位客人。他起了疑心。
 
 「哦，比奇！」
 
@@ -6034,6 +6039,7 @@ Mr. Peters groaned miserably.
 “Well, never mind. Let’s be happy while we can. Make yourself comfortable and I’ll start reading. After all, what could be pleasanter than a little literature in the small hours? Shall I begin?”
 
 ===Chinese===
+
 彼得斯先生的怒火转成了激动。
 
 「你弄到手了吗？你去找我的——我的基奥普斯了吗？」
@@ -6045,8 +6051,6 @@ Mr. Peters groaned miserably.
 「巴克斯特，」他说。「那是个叫巴克斯特的家伙——埃姆斯沃思勋爵的私人秘书；他疑上咱们了。他才是咱们——我是说你——得提防的人。」
 
 「唉，别管他了。咱们能快活且快活。您舒舒服服躺好，我就开念。说到底，夜深人静来点儿文学，还有什么比这更惬意的？开念好吗？」
-
----
 
 ===Original===
 Ashe Marson found Joan Valentine in the stable yard after breakfast the next morning, playing with a retriever puppy. “Will you spare me a moment of your valuable time?”
@@ -6750,13 +6754,12 @@ Aline stamped her foot.
 The fact that it never even occurred to George Emerson he was being offensively patronizing shows the stern stuff of which these supermen are made.
 
 ===Chinese===
+
 「好了，不提了。请你别这么叫了。」
 
 「好吧，小姑娘，」乔治柔声说。「我不愿意做任何伤害你的事。」
 
 乔治·埃默森压根儿没想到自己这副腔调有多气人的居高临下，这一事实恰恰显出这些超人是何等坚硬的材料铸就的。
-
----
 
 ===Original===
 The Efficient Baxter bicycled broodingly to Market Blandings for tobacco. He brooded for several reasons. He had just seen Aline Peters and George Emerson in confidential talk on the upper terrace, and that was one thing which exercised his mind, for he suspected George Emerson. He suspected him nebulously as a snake in the grass; as an influence working against the orderly progress of events concerning the marriage that had been arranged and would shortly take place between Miss Peters and the Honorable Frederick Threepwood.
@@ -6824,9 +6827,10 @@ To Baxter’s chagrin, this person engaged him in conversation directly he took 
 It is doubtful whether he could have done it, however, had they been separated by yards of floor, for the fat man was not only naturally talkative but, as appeared from his opening remarks, speech had been dammed up within him for some time by lack of a suitable victim.
 
 ===Chinese===
+
 他原指望那间餐室归他独享，因为布兰丁斯集镇的人不大兴吃午饭；可叫他恼火又失望的是，屋里已经坐着一位穿棕色粗花呢的汉子。
 
-说『占据了』一词用得贴切，因为乍一看，此人似乎把整个房间都填满了。打从他常跑马戏班和杂耍场子的那些几乎淡忘的日子以来，巴克斯特还从未见过一个同类如此异乎寻常地肥胖。此人五十上下年纪，头发花白，面色青紫，通身的气派透着股乐呵劲儿。
+说『占据了』一词用得贴切，因为乍一看，此人似乎把整个房间都填满了。打从他常跑马戏班和杂耍场子的那些几乎淡忘的日子以来，巴克斯特还从未见过一个同类如此异乎寻常地肥胖。此人五十上下年纪，头发花白，面色泛紫，通身的气派透着股乐呵劲儿。
 
 叫巴克斯特气结的是，他刚在桌边落座，此人便攀谈起来。屋里只有一张桌子，这是英国酒馆的惯例；它的不便之处在于，会把坐在桌边的诸位拢成一伙。巴克斯特想缩回自己心里，不理会此人的亲热攻势，也做不到了。
 
@@ -7142,13 +7146,12 @@ His cigarette burned down. He looked at his watch, put it back, and lit another 
 George Emerson was troubled about Aline Peters. Watching over her, as he did, with a lover’s eye, he had perceived that about her which distressed him. On the terrace that morning she had been abrupt to him﻿—what in a girl of less angelic disposition one might have called snappy. Yes, to be just, she had snapped at him. That meant something. It meant that Aline was not well. It meant what her pallor and tired eyes meant﻿—that the life she was leading was doing her no good.
 
 ===Chinese===
+
 乔治·埃默森坐在城堡单身客房一侧自己的卧室里，抽着一支香烟。他眼中透着决断之光。他瞥了一眼床边的小桌和桌上的东西，那决断之光便烧成了一团狂热决心的烈焰。中世纪的骑士在动身屠龙救美前夜，大约也是这般神情。
 
 一支烟烧到了头。他看了看表，把表收回，又点上一支。他那副神气，是等候指定时刻之人的神气。抽着第二支烟，他接上了方才的沉思。沉思的对象是艾琳·彼得斯。
 
 乔治·埃默森为艾琳·彼得斯忧心。他既以情人的眼睛守着她，便瞧出了她身上某些叫他不安的地方。那天早晨在平台上，她对他很突兀——换了个性情不那么天使的姑娘，简直可以叫做抢白。是的，说句公道话，她确实是抢白了他。这可是有含义的。它意味着艾琳身子不对劲。意味着她的苍白和倦眼所意味着的那件事——她眼下过的这种日子，对她没有半点好处。
-
----
 
 ===Original===
 Eleven nights had George dined at Blandings Castle, and on each of the eleven nights he had been distressed to see the manner in which Aline, declining the baked meats, had restricted herself to the miserable vegetable messes which were all that doctor’s orders permitted to her suffering father. George’s pity had its limits. His heart did not bleed for Mr. Peters. Mr. Peters’ diet was his own affair. But that Aline should starve herself in this fashion, purely by way of moral support for her parent, was another matter.
@@ -7218,6 +7221,7 @@ It only remained now to allow time to pass until the hour should be sufficiently
 He gathered up the tongue, the bread, the knife, the fork, the salt, the corkscrew and the bottle of white wine, and left the room. All was still. He stole downstairs.
 
 ===Chinese===
+
 然后他带着这些采买，徒步走完了整整五英里回城堡。他真正的麻烦从这里才开始，他爱情的成色也在这里受了检验。对一个负重的人来说，这段路已经够呛；可比起把货物偷运上自己卧室的那场考验，又算不得什么了。乔治虽然是个超人，也深知局面的微妙。在别人家里把吃的喝的往自己房里搬，一旦被撞见，难免有亵渎主人餐桌之嫌。乔治一路掩蔽、出掩体、闪避、低头、狂奔，活像穿越敌军防线递送急件的信使；而当他瘫倒在床上、门已在身后锁上的那一刻，是他一生中最幸福的时刻之一。
 
 想起那场考验，眼下要干的这一桩相比之下便显得轻而易举了。他只消走到宅子另一头艾琳的房门前，轻轻叩门，叩到里面传出醒转的动静，便一头扎回他来的那片暗影里，回床上去。他相信艾琳有这样的智力：一开门看见地垫上摆着一条牛舌、几块面包、一把刀、一把叉、盐、一把开瓶器和一瓶白葡萄酒，自然知道该拿它们怎么办——说不定还能猜出，是哪只多情的手把它们放在那儿的。
@@ -7227,8 +7231,6 @@ He gathered up the tongue, the bread, the knife, the fork, the salt, the corkscr
 现在剩下的，只是等时间过去，等到钟点足够晚，保得这次远征平安无事。他又看了看表。快两点了。到这时候，宅子里必定都睡下了。
 
 他收拢起牛舌、面包、刀、叉、盐、开瓶器和那瓶白葡萄酒，出了房门。万籁俱寂。他蹑手蹑脚地下了楼。
-
----
 
 ===Original===
 On his chair in the gallery that ran round the hall, swathed in an overcoat and wearing rubber-soled shoes, the Efficient Baxter sat and gazed into the darkness. He had lost the first fine careless rapture, as it were, which had helped him to endure these vigils, and a great weariness was on him. He found difficulty in keeping his eyes open, and when they were open the darkness seemed to press on them painfully. Take him for all in all, the Efficient Baxter had had about enough of it.
@@ -7256,6 +7258,7 @@ He loosed the bomb and immediately Baxter was lying in bed watching it drop. He 
 Baxter woke to a sound of tumult and crashing. For a moment he hovered between dreaming and waking, and then sleep passed from him, and he was aware that something noisy and exciting was in progress in the hall below.
 
 ===Chinese===
+
 事情发生得颇为离奇，不过在巴克斯特看来，一切都顺理成章、一环扣一环。他正穿着睡衣、戴着一顶大礼帽攀登威斯敏斯特教堂（Westminster Abbey）的外墙，那胖子突然从一扇窗子里探出头来——那扇窗子他直到此刻才瞧见——说道：『你好啊，弗雷迪！』
 
 巴克斯特正要解释自己不叫弗雷迪，却发现自己正跟阿什·马森一块儿在皮卡迪利大街上走。阿什对他说：『没人爱我。人人都偷我的西柚！』那哀婉之情像刀子一样扎进能干的巴克斯特心里。他正要作答，阿什忽然没了影，巴克斯特发现自己并不在原以为的皮卡迪利，而是同彼得斯先生在一架飞机上，正盘旋在城堡上空。
@@ -7265,8 +7268,6 @@ Baxter woke to a sound of tumult and crashing. For a moment he hovered between d
 他撒手投下炸弹，巴克斯特霎时间已躺在床上望着它往下落。他吓坏了，却压根儿没起过挪动的念头。炸弹落得极慢，像一根羽毛似的飘飘荡荡。它越来越近。随后轰然一声、烈焰一片，它砸了下来。
 
 巴克斯特在一阵喧腾与爆裂声中惊醒。有一瞬间他悬在梦与醒之间，随后睡意退尽，他觉察到楼下大厅里正有一桩又吵又刺激的事在进行。
-
----
 
 ===Original===
 Coming down to first causes, the only reason why collisions of any kind occur is because two bodies defy Nature’s law that a given spot on a given plane shall at a given moment of time be occupied by only one body.
@@ -7674,6 +7675,7 @@ Joan raised her eyebrows.
 Joan refused to discuss the matter further, leaving Ashe in a condition of anxious misery comparable only to that which, as night began to draw near, gnawed the vitals of the Efficient Baxter.
 
 ===Chinese===
+
 「正是指望你。」
 
 「这太荒唐了！」
@@ -7681,8 +7683,6 @@ Joan refused to discuss the matter further, leaving Ashe in a condition of anxio
 「这并不比让我倒过来照办更荒唐。马森先生，这些话再对一遍毫无用处。咱们早就定下了。」
 
 琼拒绝再议此事，把阿什撂在一种焦灼的惨境里；这份惨境，唯有暮色渐合时啮咬着能干的巴克斯特五脏的那一份，差堪比拟。
-
----
 
 ===Original===
 Breakfast at Blandings Castle was an informal meal. There was food and drink in the long dining-hall for such as were energetic enough to come down and get it; but the majority of the house party breakfasted in their rooms, Lord Emsworth, whom nothing in the world would have induced to begin the day in the company of a crowd of his relations, most of whom he disliked, setting them the example.
@@ -7706,13 +7706,12 @@ The portraits on the walls, especially the one of the Countess of Emsworth in th
 It had. The card which announced that here was an Egyptian scarab of the reign of Cheops of the Fourth Dynasty, presented by J. Preston Peters, Esquire, still lay on the cabinet in its wonted place; but now its neat lettering was false and misleading. The scarab was gone.
 
 ===Chinese===
+
 他快步赶往大厅，一路宅中静极。经过一扇窗时，他瞥见埃姆斯沃思勋爵一身有违安息日规矩的粗花呢套装，扛着一把园艺叉——这准叫主教痛心——正一心一意地俯身在花坛上；但园中只此一人，屋内则有一股空落落的意味。大厅里弥漫着礼拜天上午特有的气息：只想独善其身，到午饭时分为止，对任何人类的闯入都面有愠色；这种气息，唯有大宅门里趁同伴上教堂、独自留在家里做客的人，才领略得到。
 
 墙上的画像，尤其那幅扮作海中维纳斯的埃姆斯沃思伯爵夫人像，在巴克斯特进门时冷冷地瞪着他，满含斥责。连椅子都显得疏远而不友好；但巴克斯特没有那份闲心去体会它们的态度。他的良心睡熟了。他的头脑里除了圣甲虫和它可能的下场，再装不进别的东西。昨夜不曾把守，这是何等灾难性的玩忽职守！还没推开博物馆的门，他心里已确信无疑：最坏的事发生了。
 
 果然发生了。那张标明此处陈列一枚第四王朝基奥普斯在位时代的埃及圣甲虫、由 J. 普雷斯顿·彼得斯先生敬献的卡片，仍照惯例躺在柜上原处；可它那一笔工整的字迹如今已是谎话，专会误导人。圣甲虫不见了。
-
----
 
 ===Original===
 For all that he had expected this, for all his premonition of disaster, it was an appreciable time before the Efficient Baxter rallied from the blow. He stood transfixed, goggling at the empty place.
@@ -7820,6 +7819,7 @@ There are moments when the giddy excitement of being right on the trail causes t
 “Go and bring that basket to me. Bring it to me in this room.”
 
 ===Chinese===
+
 「昔日的鞋而今安在？」阿什喃喃道。「我姑妄猜上一句，先生，它们多半在厨房附近什么地方的一只大筐里。咱们那位和气的擦鞋小厮，我记得每天拂晓就把它们收拢去。」
 
 「可都已经擦过了？」
@@ -7827,8 +7827,6 @@ There are moments when the giddy excitement of being right on the trail causes t
 「要说我对那小子的了解，先生——还没有。」
 
 「去把那筐鞋给我搬来。搬到这间屋里来给我。」
-
----
 
 ===Original===
 The room to which he referred was none other than the private sanctum of Mr. Beach, the butler, the door of which, standing open, showed it to be empty. It was not Baxter’s plan, excited as he was, to risk being discovered sifting shoes in the middle of a passage in the servants’ quarters.
@@ -8328,11 +8326,12 @@ Baxter did not reply. He was still trying to rally from the blow. A chance remar
 “Dear me!” he said. “I must remember to tell Beach to have his chimney swept. It seems to need it badly.”
 
 ===Chinese===
+
 橱中有一把开塞钻、一盒火柴、一册纸面平装、题为《美丽的纺织女工玛丽》的书、一瓶擦剂、一轴棉线、两截铅笔头，还有其他种种实用而有趣的物件。事实上，它几乎无所不包，独独缺一只溅漆的鞋；巴克斯特哑然失望，凝视着这批收藏。
 
 「这下你满意了吧，我亲爱的巴克斯特，」伯爵说，「还是说，你还有哪件家具想砸？你要知道，砸家具简直成了你的一大狂热了，亲爱的伙计。你该想法子克制克制。前天夜里，大厅里不知砸了多少张桌子；如今又是这橱。你要把我砸破产的。再殷实的钱袋也经不住这样长流不息的渗漏。」
 
-巴克斯特没有回答。他还在努力从这一击下缓过神来。埃姆斯沃思勋爵一句无心的话，又把他放上了追踪的正轨。埃姆斯沃思勋爵说完该说的，便把这事从心里打发干净，重新摸摸转转起来。他这一转转到了壁炉前，炉围上一小撮煤灰落进了他的眼中。他弯下腰去察看。
+巴克斯特没有回答。他还在努力从这一击下缓过神来。埃姆斯沃思勋爵一句无心的话，又把他放上了追踪的正轨。埃姆斯沃思勋爵说完该说的，便把这事从心里打发干净，重新摸摸转转起来。他这一转转到了壁炉前，炉围上一小撮煤灰映入了他的眼帘。他弯下腰去察看。
 
 「哎呀！」他说。「我得记着告诉比奇，叫人把他这烟囱通一通。看这样子是急需一通了。」
 
@@ -8396,11 +8395,10 @@ At this moment, slightly muffled by the intervening door and passageway, there c
 Even if they had not so able a detective as Baxter with them, Lord Emsworth and Ashe would have been at no loss to guess what had happened. Doctor Watson himself could have deduced it from the evidence. The Honorable Freddie had fallen downstairs.
 
 ===Chinese===
+
 正在这时，隔着门与过道的掩抑，大厅方向传来一声闷响，好似一吨煤卸了货。一个沉重的躯体一路磕磕碰碰滚下楼梯，一个三个人都听得出是弗雷迪少爷的声音咒骂了一句；骂声随即淹没在最后一声轰响和一阵音乐般的碎裂声里——那碎裂声是什么东西解了体，至少巴克斯特毫不费力便听了出来：几件陈设瓷器。
 
 即便身边没有巴克斯特这么一位干练的侦探，埃姆斯沃思勋爵和阿什也不难猜出出了什么事。华生医生本人也能从物证里把它推演出来。弗雷迪少爷从楼梯上摔下去了。
-
----
 
 ===Original===
 With a little ingenuity this portion of the story of Mr. Peters’ scarab could be converted into an excellent tract, driving home the perils, even in this world, of absenting one’s self from church on Sunday morning. If the Honorable Freddie had gone to church he would not have been running down the great staircase at the castle at this hour; and if he had not been running down the great staircase at the castle at that hour he would not have encountered Muriel.
@@ -8821,9 +8819,9 @@ Aline nodded.
 Aline stood where he had left her, leaning on the balustrade. In the fullness of time there came to her the recollection she had promised Freddie that shortly after luncheon she would sit with him.
 
 ===Chinese===
+
 艾琳站在他撇下她的地方，倚着栏杆。过了足足好一阵，她才想起自己答应过弗雷迪，午饭一过就去陪他坐坐。
 
----
 ===Original===
 The Honorable Freddie, draped in purple pyjamas and propped up with many pillows, was lying in bed, reading Gridley Quayle, Investigator. Aline’s entrance occurred at a peculiarly poignant moment in the story and gave him a feeling of having been brought violently to earth from a flight in the clouds. It is not often an author has the good fortune to grip a reader as the author of Gridley Quayle gripped Freddie.
 
@@ -8864,9 +8862,10 @@ It seemed to Aline that on this particular afternoon a strange dumbness had desc
 Aline began to wonder whether there was not something permanently wrong with her organs of speech. It should have been a simple matter to develop the cat theme, but she found herself unable to do so. Her mind was concentrated, to the exclusion of all else, on the repellent nature of the spectacle provided by her loved one in pyjamas. Freddie resumed the conversation.
 
 ===Chinese===
+
 在艾琳感觉里，这个下午偏偏有一阵奇异的失语症降到了她头上。她刚才对乔治开不了口，此刻又想不出对弗雷迪说什么。她看他，他看她；壁炉架上的钟滴答滴答地走。
 
-「就是安姑姑那只该死的猫，」弗雷迪终于开口，试着来点轻松的闲谈。「它蹭蹭蹭窜上楼梯，我摔了个天大的跟头。我恨猫！你恨不恨猫？我在伦敦认识一个家伙，见了猫就受不了。」
+「就是安姑妈那只该死的猫，」弗雷迪终于开口，试着来点轻松的闲谈。「它蹭蹭蹭窜上楼梯，我摔了个天大的跟头。我恨猫！你恨不恨猫？我在伦敦认识一个家伙，见了猫就受不了。」
 
 艾琳开始怀疑，自己的发音器官是不是出了什么治不好的毛病。把猫这个话题展开本该是件容易事，她却发现自己办不到。她的心思全被一件事占满了，再容不下别的：她那心上人穿着睡衣裤是何等倒胃口的一幅景象。弗雷迪重新拾起话头。
 
@@ -8972,13 +8971,13 @@ The Honorable Freddie raised a flushed face and gazed at her with an absent eye.
 Aline rose from her seat and left the room softly. The Honorable Freddie read on, unheeding.
 
 ===Chinese===
+
 弗雷迪少爷抬起一张涨红的脸，用一双眼不在焉的眼睛望着她。
 
 「呃？什么？」他说。「我爱不——哦，爱，当然爱！我说，有个家伙刚从气窗往格里德利·奎尔的卧室里放了一条响尾蛇！」
 
 艾琳起身，轻轻出了房去。弗雷迪少爷照读不误，浑然不觉。
 
----
 ===Original===
 Ashe Marson had not fallen far short of the truth in his estimate of the probable effect on Mr. Peters of the information that his precious scarab had once more been removed by alien hands and was now farther from his grasp than ever. A drawback to success in life is that failure, when it does come, acquires an exaggerated importance. Success had made Mr. Peters, in certain aspects of his character, a spoiled child.
 
@@ -9199,13 +9198,14 @@ Mr. Judson’s gratitude was effusive.
 And Mr. Judson, with shining face, hurried off to the housekeeper’s room.
 
 ===Chinese===
+
 「我替你送去吧，」阿什说。「我这会儿没事。」
 
 贾德森先生感激涕零。
 
 「你真是个好人，马森，」他说。「下回我也这么帮你一回。这么大的新闻要是不能马上讲出去，我可爱不了。我会憋炸的。」
 
-于是贾德森先生满面红光，急匆匆奔女管家的房间去了。
+于是贾德森先生满面红光，急匆匆奔女管家的起居室去了。
 
 ===Original===
 “I simply can’t understand it,” said Joan at length. “My head is going round.”
@@ -9337,11 +9337,11 @@ Ashe reflected.
 “It’s a clear case. There isn’t a flaw in it. The only question is, can I, on the evidence, go to young Freddie and choke the scarab out of him? On the whole, I think I had better take this note to Jones, as I promised Judson, and see whether I can’t work something through him. Yes; that’s the best plan. I’ll be starting at once.”
 
 ===Chinese===
+
 「倒是全都对得上榫，是不是？」
 
 「铁案。一个破绽也没有。唯一的问题是：凭这些证据，我能不能去找小弗雷迪，把圣甲虫从他嘴里勒出来？统盘考虑，我看我还是按答应贾德森的那样，把便条送给琼斯，看看能不能从他身上做点文章。对；这是上策。我这就动身。」
 
----
 ===Original===
 Perhaps the greatest hardship in being an invalid is the fact that people come and see you and keep your spirits up. The Honorable Freddie Threepwood suffered extremely from this. His was not a gregarious nature and it fatigued his limited brain powers to have to find conversation for his numerous visitors. All he wanted was to be left alone to read the adventures of Gridley Quayle, and when tired of doing that to lie on his back and look at the ceiling and think of nothing.
 
@@ -9824,6 +9824,7 @@ The deputation nodded pained nods. Freddie searched in his mind again. The deput
 “Well, I’m blowed!” said Freddie. “Fancy that!”
 
 ===Chinese===
+
 还有一种清清楚楚的宽慰——真正的宽慰：这下他不必结婚了。他是喜欢艾琳的；可每当他真往这上头想，结婚这个前景总叫他胆寒。一个男人结婚的时候，瞧着多像个蠢驴啊！不过看样子，对眼下局势他总得口头上评点一句。他在脑子里搜寻一句得体的话。
 
 「你是说，艾琳跟埃默森跑啦？」
@@ -9832,7 +9833,6 @@ The deputation nodded pained nods. Freddie searched in his mind again. The deput
 
 「嚯，我可真没想到！」弗雷迪说。「你瞧这事儿！」
 
----
 ===Original===
 Mr. Peters walked heavily into his room. Ashe Marson was waiting for him there. He eyed Ashe dully.
 
@@ -9963,9 +9963,10 @@ It has been said by those who have been through fires, earthquakes and shipwreck
 It was not only that Slingsby was permitted to penetrate into the housekeeper’s room and tell his story to his social superiors there, though that was an absolutely unprecedented occurrence; what was really extraordinary was that mere menials discussed the affair with the personal ladies and gentlemen of the castle guests, and were allowed to do so uncrushed. James, the footman﻿—that pushing individual﻿—actually shoved his way into the room, and was heard by witnesses to remark to no less a person than Mr. Beach that it was a bit thick.
 
 ===Chinese===
+
 经历过火灾、地震和海难的人们说过，在那等非常时刻，社会的壁垒会暂时坍塌，于是可以看到这样的奇观：社会地位最高的人物同根本不在上流社会里的人畅所欲言；还有绝顶体面的人对从未被引见过的对象开口搭话。艾琳·彼得斯与乔治·埃默森私奔的消息，由司机斯灵斯比（Slingsby）带过绿呢门，在布兰丁斯城堡的仆役区造成了如出一辙的局面。
 
-这还不单是斯灵斯比获准进入女管家的房间、向在座的社会上级讲述他的见闻——尽管那已经是绝无仅有的事——真正了不得的是：区区贱仆竟同城堡宾客们的贴身男女仆讨论起这桩事来，而且没被弹压下去。听差詹姆斯——那个争先恐后的家伙——居然挤进了房间，还有证人亲耳听见他对着不亚于比奇先生这般人物说，这事有点过分。
+这还不单是斯灵斯比获准进入女管家的起居室、向在座的社会上级讲述他的见闻——尽管那已经是绝无仅有的事——真正了不得的是：区区贱仆竟同城堡宾客们的贴身男女仆讨论起这桩事来，而且没被弹压下去。听差詹姆斯——那个争先恐后的家伙——居然挤进了房间，还有证人亲耳听见他对着不亚于比奇先生这般人物说，这事有点过分。
 
 ===Original===
 And it is on record that his fellow footman, Alfred, meeting the groom of the chambers in the passage outside, positively prodded him in the lower ribs, winked, and said: “What a day we’re having!” One has to go back to the worst excesses of the French Revolution to parallel these outrages. It was held by Mr. Beach and Mrs. Twemlow afterward that the social fabric of the castle never fully recovered from this upheaval. It may be they took an extreme view of the matter, but it cannot be denied that it wrought changes. The rise of Slingsby is a case in point. Until this affair took place the chauffeur’s standing had never been satisfactorily settled. Mr. Beach and Mrs. Twemlow led the party which considered that he was merely a species of coachman; but there was a smaller group which, dazzled by Slingsby’s personality, openly declared it was not right that he should take his meals in the servants’ hall with such admitted plebeians as the odd man and the steward’s-room footman.
@@ -10191,7 +10192,8 @@ The Earl of Emsworth sat by the sick bed and regarded the Honorable Freddie almo
 “I have been thinking it over, my boy, and perhaps I have been a little hard on you. When your ankle is better I have decided to renew your allowance; and you may return to London, as you do not seem happy in the country. Though how any reasonable being can prefer﻿—”
 
 ===Chinese===
-埃姆斯沃思伯爵坐在病床边，望着尊贵的弗雷迪，目光几乎称得上温柔。
+
+埃姆斯沃思伯爵坐在病床边，望着弗雷迪少爷，目光几乎称得上温柔。
 
 「我怕是，弗雷迪，我亲爱的孩子，这一回叫你受了大大的惊吓。」
 
@@ -10207,7 +10209,8 @@ The Honorable Freddie started, popeyed, to a sitting posture.
 His father nodded.
 
 ===Chinese===
-尊贵的弗雷迪一惊，眼珠子瞪得溜圆，一骨碌坐起身来。
+
+弗雷迪少爷一惊，眼珠子瞪得溜圆，一骨碌坐起身来。
 
 「我的老天！真格的？」
 
@@ -10223,10 +10226,11 @@ He eyed his offspring wistfully.
 “Gov’nor,” said the Honorable Freddie firmly, “I’ll have a jolly good stab at it!”
 
 ===Chinese===
+
 「我说，老爸，你可真是个头等的大好人！真真是，你知道！你对乡下那份心思，我全明白——那些可爱的老鸟儿啊、老树啊，还有把那些该死的鼻涕虫从小天竺葵上撵下去啊，诸如此类；可不知怎么，这一套始终就没照样打动过我。大概我天生就是这路料。我喜欢柏油大街、人堆儿、躲出租汽车、上俱乐部会老兄们，再顺脚溜进帝国剧场（the Empire）耗上半个钟头，等等等等。还有，领零用钱这事，有那么股说不出的劲儿——我说不上来……总归是叫你挺起胸膛，觉得自己是个人物。我不知道怎么谢你才好，老爸！你——你真是个顶呱呱的痛快人！这是你这辈子办过的最漂亮的一桩事。我觉得自己像匹两岁口的小马。都不记得几时这么提气过了。我——我——真的，你知道，老爸，我真是感激得没治了。」
 
 「正是，」埃姆斯沃思勋爵说。「啊——不错。不过，弗雷迪，我的孩子，」他又添了一句，语调不无凄楚，「还有最后一件小事。你看，你是不是能够——费上一把劲——看在我的份上——这回努力别把自己变成——变成一个该死的大傻瓜？」
 
 他眼巴巴地望着自己的骨血。
 
-「老爸，」尊贵的弗雷迪斩钉截铁地说，「我保管痛痛快快地搏它一把！」
+「老爸，」弗雷迪少爷斩钉截铁地说，「我保管痛痛快快地搏它一把！」

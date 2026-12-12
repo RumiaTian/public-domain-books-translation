@@ -114,11 +114,12 @@ Niafer now wept more and more broken-heartedly. And the big champion sat looking
 So in the Christmas holidays they bring a tall burly squinting gray-haired warrior to King Ferdinand, in a lemon grove behind the royal palace. Here the sainted King, duly equipped with his halo and his goose-feather, was used to perform the lesser miracles on Wednesdays and Saturdays.
 
 ===Chinese===
+
 妮亚菲尔这下越哭越伤心。这位魁伟的壮士坐在那里望着她，宽阔的肩膀松垮了下来。他恶狠狠地踢向那颗沉甸甸、绿莹莹的龙头——它还在他脚边淌着丑陋的血——可这全然无济于事。屠龙者败下阵来。对着这样的水势，他一筹莫展：他的决心被浸得潮软，他的独立精神被这场盐水的洪流冲刷净尽。他们还说，如今青春已逝，曼努埃尔大人开始思念清静与安逸的生活，那份俯首认命，比他自己肯承认的还要深几分。
 
 「那么，很好，」曼努埃尔隔了半晌说道，「咱们就渡过卢瓦河（Loir），骑马往南，去寻咱们那顶镶着红宝石的、见鬼的冠冕，寻你的仆人，再寻几座你的宫殿。」
 
-于是，圣诞假期里，他们把一个身材高大、筋骨粗壮、斜着眼睛、头发花白的武士领到费迪南德国王面前，地点在王宫后面的一座柠檬园里。这位成圣的国王装束一应俱全——头顶光环，手执鹅毛笔——惯于每逢星期三和星期六，在此施行些较小的奇迹。
+于是，圣诞假期里，他们把一个身材高大、筋骨粗壮、斜着眼睛、头发花白的武士领到费迪南德国王面前，地点在王宫后面的一座柠檬园里。这位成圣的国王装束一应俱全——头顶光环，帽缀鹅毛——惯于每逢星期三和星期六，在此施行些较小的奇迹。
 
 ===Original===
 The King was delighted by the change in Manuel’s looks, and said that experience and maturity were fine things to be suggested by the appearance of a nobleman in Manuel’s position. But, a pest! as for giving him any troops with which to conquer Poictesme, that was quite another matter. The King needed his own soldiers for his own ends, which necessitated the immediate capture of Cordova. Meanwhile here were the Prince de Gâtinais and the Marquess di Paz, who also had come with this insane request, the one for soldiers to help him against the Philistines, and the other against the Catalans.
@@ -232,8 +233,9 @@ It is not even possible, nowadays, to put warm interest in those once notable po
 Therefore it suffices to report that there was much killing and misery everywhere, and that in June, upon Corpus Christi day, the Conde de Tohil Vaca was taken, and murdered, with rather horrible jocosity which used unusually a heated poker, and Manuel’s forces were defeated and scattered.
 
 ===Chinese===
+
 时光把这些古老英雄事迹的意义洗刷净尽，正如颜色从轻薄的布匹上洗淡；所以编年史家们以不蘸墨的笔，挥手略过贝勒加德（Bellegarde）勇敢锡耶纳人与他们那绿色毒药的一段公案、略过当地那位对立教皇（Antipope）的种种行事，又吝惜纸张，不肯记下清瘦的托希尔·瓦卡那套奇妙的办法——他凭这办法在波伊捷斯向每一根烟囱征收一里弗尔（livre）的税款——凡此种种，都是明智之举。
 
-如今，就连对那些一度出名的陶罐，也没法再热心起来了——罐里烧滚着硫磺、油脂和生石灰，曾被倾下斯托里森德（Storisende）的城墙，害得曼努埃尔的部下好生难受。因为这场战争虽然极其英勇，形形色色的崇高道德原则全都招摇过市了一过，双方用的又都是最响亮的言辞，它却不知怎么，既没有促成人类的改造，也没有促成人类的毁灭：而在那场杀戮与全面的破坏告终之后，世界照旧往前走，同它在历次别的战争之后的走法大致不差——心里揣着个模糊的念头，觉得一大笔光阴与气力都投得不上算，又揣着个坚定的信念，觉得把这话说出口未免不体面。
+如今，就连对那些一度出名的陶罐，也没法再热心起来了——罐里烧滚着硫磺、油脂和生石灰，曾被倾下斯托里森德（Storisende）的城墙，害得曼努埃尔的部下好生难受。因为这场战争虽然极其英勇，形形色色的崇高道德原则全都招摇过市了一遍，双方用的又都是最响亮的言辞，它却不知怎么，既没有促成人类的改造，也没有促成人类的毁灭：而在那场杀戮与全面的破坏告终之后，世界照旧往前走，同它在历次别的战争之后的走法大致不差——心里揣着个模糊的念头，觉得一大笔光阴与气力都投得不上算，又揣着个坚定的信念，觉得把这话说出口未免不体面。
 
 因此，报告如下也就够了：到处都有大量的杀戮与苦难；到了六月，基督圣体节（Corpus Christi day）那一天，托希尔·瓦卡伯爵被俘，遇害身亡——那场杀戮带着相当可怕的谐谑，异乎寻常地动用了一根烧红的拨火棍；曼努埃尔的兵马也被击溃驱散。

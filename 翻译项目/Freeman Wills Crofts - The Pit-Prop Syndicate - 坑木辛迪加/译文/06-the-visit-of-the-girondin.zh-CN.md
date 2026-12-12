@@ -22,12 +22,13 @@ Accordingly, when they were smoking their after-breakfast pipes, he broached the
 “If I thought there was anything wrong you know I’d help you,” Merriman returned, somewhat mollified by the other’s attitude. “But I don’t. It is quite absurd to suggest the Coburns are engaged in anything illegal, and if you grant that your whole case falls to the ground.”
 Hilliard saw that for the moment at all events he could get no more. He therefore dropped the subject and they conversed on other topics until it was time to go ashore.
 ===Chinese===
+
 想到这里为止还算顺当，可还有第二个、也更难对付的难题：梅里曼肯不肯同意这个计划，肯不肯出手帮忙？希利亚德心里没底。他的朋友分明已经爱上了这位玛德琳·科伯恩，这是个始料未及的不幸变数。当然，他还可以打“姑娘处境危险、需要人帮”这张牌，可这张牌他已经出过一回，收效令人丧气。不过，除了竭力把梅里曼劝转来，他也想不出别的路数。
 于是，趁早饭后两人抽着烟斗的当口，他把这件事提了出来。可是不出他所料，朋友根本不听这一套。
 “我告诉你，这种事我决不干，”他气冲冲地说，“咱们两个外人闯到这儿，探头探脑地管人家的闲事，人家却报以善意和殷勤，还请咱们参加家庭聚会。天哪，希利亚德，我简直不能相信这话果真是你说的！你总不会是真的相信科伯恩一家在走私白兰地吧？”
 “当然不信，你这个火爆性子，”希利亚德好脾气地答道，“可我确实相信——你也非信不可——这里头有些蹊跷。咱们得弄确实了，它背后并没有什么凶险的勾当。老兄，这个忙你总肯帮的吧？”
 “我要是当真觉得出了岔子，你知道我准会帮你，”梅里曼答道，对方的态度让他消了些气，“可我不这么看。硬说科伯恩一家在干违法的营生，实在荒唐；只要你承认这一点，你那套立论就整个塌台了。”
-希利亚德看得出，至少眼下的再多说也无益，便撂开了这个话头，两人扯起别的，直到该上岸的时候。
+希利亚德看得出，至少眼下再多说也无益，便撂开了这个话头，两人扯起别的，直到该上岸的时候。
 
 ===Original===
 Lunch with their new acquaintances passed pleasantly, and after it the two friends went with Mr. Coburn to see over the works. Hilliard thought it better to explain that they had seen something of them on the previous day, but notwithstanding this assurance Mr. Coburn insisted on their going over the whole place again. He showed them everything in detail, and when the inspection was complete both men felt more than ever convinced that the business was genuine, and that nothing was being carried on other than the ostensible trade. Mr. Coburn, also, gave them his views on the enterprise, and these seemed so eminently reasonable and natural that Hilliard’s suspicions once more became dulled, and he began to wonder if their host’s peculiar manner could not have been due to some cause other than that he had imagined.
@@ -51,11 +52,12 @@ They went upstream on the flood tide for some twenty miles, until the forest thi
 As they swung round the bend in sight of the wharf Mr. Coburn made an exclamation.
 “Hallo!” he cried. “There’s the *Girondin*. She has made a good run. We weren’t expecting her for another three or four hours.”
 ===Chinese===
+
 过了一阵，科伯恩小姐来了；福特车开了出来，一行人便动身出游。他们去看了林子里一处树木比锯木厂附近高大得多的地方，度过了一个愉快而无事的下午。晚上照旧是在科伯恩家过的。
 第二天，两位朋友请主人们同乘小艇溯河而上。希利亚德很有手腕地领着经理逐一赏鉴艇上装配的种种“小玩意儿”，梅里曼同科伯恩小姐一起烧茶的梦想也成了现实。这位性情温婉、生着棕色眼睛的姑娘，他见得越多，心里越发倾慕，也越发痛感，没有她的人生正变成一幅可怕的前景，可怕得他不忍细想。
 他们乘涨潮逆流而上走了约莫二十英里，直到森林渐渐稀疏，现出一片片葡萄园。他们在那儿上了岸，直到暮色初临时分才回到林间空地。
 小艇转过河湾、码头在望时，科伯恩先生忽然叫出声来。
-“嘿！”他喊道，“*吉伦丁号*（Girondin）来了。她这一趟跑得真快。我们原来还当她要再过三四个钟头才到呢。”
+“嘿！”他喊道，“*吉伦丁号*来了。她这一趟跑得真快。我们原来还当她要再过三四个钟头才到呢。”
 
 ===Original===
 At the wharf lay a vessel of about 300 tons burden, with bluff, rounded bows sitting high up out of the water, a long, straight waist, and a bridge and cluster of deckhouses at the stern.
@@ -110,8 +112,9 @@ He pulled on with swift, silent strokes, and presently the dark mass of the *Gir
 Hilliard’s intention had been to land on the wharf and, crouching behind the props, await events. But now he doubted if he could reach his hiding place without coming within the radius of the lamp and so exposing himself to the view of anyone who might be on the watch on board. He recollected that the port or river side of the ship was in darkness, and he thought it might therefore be better if he could get directly aboard there from the boat.
 Having removed his shoes he rowed gently round the stern and examined the side for a possible way up. The ship being light forward was heavily down in the stern, and he found the lower deck was not more than six or seven feet above water level. It occurred to him that if he could get hold of the mooring rope pawls he might be able to climb aboard. But this after a number of trials he found impossible, as in the absence of someone at the oars to steady the boat, the latter always drifted away from the hull before he could grasp what he wanted.
 ===Chinese===
+
 他迅捷无声地划着桨，不多时，*吉伦丁号*黑黢黢的船影赫然在望。船比码头长，前后各有几英尺探出码头之外。希利亚德把船往岸边拐，想从船壳和河岸之间穿过去，摸到下码头的小台阶。可他绕过船尾时，看见船的右舷亮着灯，便停了桨，一动不动地坐着，悄悄按住水，任船往下游的暗影里漂回去。码头高过他的头顶，探出码头边缘能望见的，只有一垛垛坑木的顶。这些坑木，连同船尾舰桥的一角和那道跳板，都被——他猜想——某座甲板室侧壁上的一盏灯照着。四下里一片沉寂，整个地方像是空无一人。
-希利亚德原先的打算，是登上码头，蜷在坑木后面静候事态。可如今他犯疑了：要摸到那个藏身之处，只怕免不了走进那盏灯的光照范围，从而暴露在船上守望之人的眼里。他记起船的左舷——朝河的一面——黑着，心想与其如此，倒不如索性从船上那一侧直接登船。
+希利亚德原先的打算，是登上码头，蜷在坑木后面静候事态。可如今他犯疑了：要摸到那个藏身之处，只怕免不了走进那盏灯的光照范围，从而暴露在船上守望之人的眼里。他记起船的左舷——朝河的一面——黑着，心想与其如此，倒不如索性从小艇上直接从那一侧登船。
 他脱下鞋，轻轻绕过船尾，察看那一侧有没有可以上船的去处。船头空着，船尾便深深下沉，他发现下层甲板离水面不过六七英尺。他想到，倘若能抓着系缆桩，也许就能攀上船去。可是试了若干回都没成功：没有人替他把着桨稳住小艇，不等他抓住要抓的东西，艇总要先漂离船壳。
 
 ===Original===
@@ -156,9 +159,10 @@ They passed round the deckhouse and Hilliard could not hear the reply. When they
 “But we’re getting all we can out of the old hooker as it is,” Bulla objected. “I don’t see how she could do another trip.”
 “Archer suggests a second boat.”
 ===Chinese===
+
 “我看没什么特别的。多半是出门度什么假罢了。”
 两人绕到甲板室那一头去了，回答的话希利亚德没有听见。再绕回来时，开口的是比米什船长。
-“——认为这样差不多能把利润翻上一番，”希利亚德听见他说，“他提议在对岸再设一处货栈，比如斯旺西（Swansea）。有南威尔士（South Wales）煤田摆在那里，这一着看上去就名正言顺了。”
+“——认为这样差不多能把利润翻上一番，”希利亚德听见他说，“他提议在对岸再设一处货栈，比如斯旺西（Swansea）。有南威尔士煤田（South Wales coalfields）摆在那里，这一着看上去就名正言顺了。”
 “可咱们这条老船，眼下的油水已经榨到头了，”布拉反对道，“我看她哪还挤得出一趟来。”
 “阿彻（Archer）提议再添一条船。”
 
@@ -188,8 +192,9 @@ Three of the four seats the room contained were now occupied. The captain, engin
 “But you don’t think they smell a rat?”
 “I don’t think so,” he said slowly, “but I’m not at all sure. Merriman, we believe, noticed the number plate that day. I told you, you remember. Henri is sure that he did, and Madeleine thinks so too. It’s just a little queer his coming back. But I’ll swear they’ve seen nothing suspicious this time.”
 ===Chinese===
+
 “他们的底细，你打听到什么了吗？”他问科伯恩先生。
-“也只是从他们自己的言谈里零零碎碎听来的，”经理答道，“我写了信给莫顿（Morton），托他去打听这两个人，不过回信自然还没那么快。照他们自己的说法，其中一个叫西摩·梅里曼，是格雷斯丘奇街爱德华兹—梅里曼酒商行的初级合伙人，就是那个黑皮肤、方脸盘的——从前来过的那一个。另一个叫希利亚德，是个聪明人，在海关总署担任着不错的职位。这条机动艇他置了几年了，看样子从前的假期里也做过同一路的大陆江河之旅。只是梅里曼从前可曾同他结过伴，我就打听不出来了。”
+“也只是从他们自己的言谈里零零碎碎听来的，”经理答道，“我写了信给莫顿（Morton），托他去打听这两个人，不过回信自然还没那么快。照他们自己的说法，其中一个叫西摩·梅里曼，是格雷斯丘奇街爱德华兹—梅里曼酒商行的初级合伙人，就是那个深色头发、方脸盘的——从前来过的那一个。另一个叫希利亚德，是个聪明人，在海关总署担任着不错的职位。这条机动艇他置了几年了，看样子从前的假期里也做过同一路的大陆江河之旅。只是梅里曼从前可曾同他结过伴，我就打听不出来了。”
 “可你不觉得他们嗅出了味儿？”
 “我想还没有，”他慢吞吞地说，“可我全无把握。我们相信，梅里曼那一天注意到了号码牌。我告诉过你们的，记得吧。亨利拿准他看见了，玛德琳也这么想。他这回又回来，多少有点蹊跷。不过我可以起誓，这一回他们什么可疑的东西都没瞧见。”
 

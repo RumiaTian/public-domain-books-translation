@@ -14,9 +14,9 @@ It seemed an age before the house was quiet, and all lights put out. Dominica se
 
 “别把心丢在他身上，亲爱的，”姑母懒洋洋地说。“法国男人薄情得很，何况我看这一位早订过亲了。”
 
-“是的，他自己也是这么说的，”多米尼卡答道。一个促狭的小鬼撺掇她添上一句：——“那么我表哥就不必为他吃醋了，夫人。”
+“是的，他自己也是这么说的，”多米尼卡答道。一个促狭的小鬼撺掇她添上一句：“那么我表哥就不必为他吃醋了，夫人。”
 
-“迭戈爱慕你爱得太深，哪个男人多看你两眼，他都免不了要吃醋，”比阿特丽斯（Doña Beatrice）说，话音里带着一丝冷嘲。
+“迭戈爱慕你爱得太深，哪个男人多看你两眼，他都免不了要吃醋，”贝阿特丽丝（Doña Beatrice）说，话音里带着一丝冷嘲。
 
 ===Original===
 “Or is he in love with my money?” asked Dominica sweetly.
@@ -34,7 +34,7 @@ Dominica dropped a curtsy. “I don’t think it, señora.”
 ===Chinese===
 “还是说，他爱的是我的钱？”多米尼卡甜甜地问。
 
-“爱得厉害呢，亲爱的。我们个个都爱。”看来什么都搅不乱比阿特丽斯的从容。她从椅子里站起身，拍了拍侄女的脸颊。“别再这么闭门不出了，孩子。你也该出去露露脸了。还要记住，咱们不久就要离开这座烦人的城，去寻一点清静安宁。”
+“爱得厉害呢，亲爱的。我们个个都爱。”看来什么都搅不乱贝阿特丽丝的从容。她从椅子里站起身，拍了拍侄女的脸颊。“别再这么闭门不出了，孩子。你也该出去露露脸了。还要记住，咱们不久就要离开这座烦人的城，去寻一点清静安宁。”
 
 多米尼卡垂着眼帘，一口气却屏在了喉咙里。“好的，夫人，”她恭顺地说。“可咱们当真要离开马德里？”
 
@@ -42,7 +42,7 @@ Dominica dropped a curtsy. “I don’t think it, señora.”
 
 多米尼卡屈膝行了一礼。“我不这么指望，夫人。”
 
-“不指望？可你可以试着指望呀，亲爱的。”比阿特丽斯迈着迟缓的步子走了出去，一分钟后，远处一扇门合上了。
+“不指望？可你可以试着指望呀，亲爱的。”贝阿特丽丝迈着迟缓的步子走了出去，一分钟后，远处一扇门合上了。
 
 ===Original===
 Dominica sat down by the fire to wait. Presently she heard her aunt’s tirewoman pass by her door to the stairs that led to the servants’ quarters above. Don Rodriguez, coming up from downstairs, called a good night to his son, and went into his room. But Don Diego must needs go into his closet, and stay there for what seemed an interminable time to his impatient cousin. At length he came out, and went across the hall to his bedchamber. Dominica heard him speak sharply to his man, and shut the door with a snap. There was silence for a while, and then the same door opened and shut again: his servant had put Don Diego to bed at last.
@@ -210,7 +210,7 @@ For a moment he held her closely embraced, cheek to cheek. Then he let her go, b
 “I hate him!” she said. “I have told my aunt I will never, never wed with him, but she—Nicholas, you do not know her! She smiles, and nods, and agrees with me, but she is like a rock! She frightens me, Nicholas. She is so quiet, and it is like a fate pursuing one! Yes, I am afraid, I!”
 
 ===Chinese===
-他猛地俯身吻她，她几乎还没回过神来。他依旧紧紧搂着她，声音里带着逗弄的调子问：——“那么，我到底能不能把你变成一个英国女人呢，我的小鸟儿？”
+他猛地俯身吻她，她几乎还没回过神来。他依旧紧紧搂着她，声音里带着逗弄的调子问：“那么，我到底能不能把你变成一个英国女人呢，我的小鸟儿？”
 
 她点了点头。“只要你带我走，”她说。“带我离开这儿！去哪儿都行！”
 
@@ -232,7 +232,7 @@ She gasped. “Are you a wizard, then? Tell me, how?”
 ===Chinese===
 “用不着怕，”他说。“记住有我在你近旁，打起精神来。眼下的问题是，怎么把你神不知鬼不觉地带走？”
 
-“你是怎么来的？”她问。“乘*冒险号*——停在那个渔村？”
+“你是怎么来的？”她问。“乘冒险号——停在那个渔村？”
 
 “不，从边境大摇大摆过来的，还带着呈给腓力国王的文书，”他答道。
 
@@ -250,7 +250,7 @@ She sat straight on the faldstool. “Nay, but listen, Señor Nicholas! We leave
 “Fiend seize the princox!” Beauvallet said. “North of Burgos? It will serve, it will serve.”
 
 ===Chinese===
-她在小凳上坐直了身子。“不，你听着，尼古拉斯先生！我们很快就要离开马德里了——不知道哪一天，但快了。比阿特丽斯今晚是这么跟我说的，还指望我到了乡下，会比在这儿更喜欢迭戈。我们往北去，去布尔戈斯（Burgos）附近的瓦斯科诺萨。不知道哪天动身，可比阿特丽斯巴不得越快越好。”
+她在小凳上坐直了身子。“不，你听着，尼古拉斯先生！我们很快就要离开马德里了——不知道哪一天，但快了。贝阿特丽丝今晚是这么跟我说的，还指望我到了乡下，会比在这儿更喜欢迭戈。我们往北去，去布尔戈斯（Burgos）附近的瓦斯科诺萨。不知道哪天动身，可贝阿特丽丝巴不得越快越好。”
 
 “那愿上帝赐福她！又是什么绊住了她？”
 
@@ -270,7 +270,7 @@ She looked eagerly up at him. “It is not more than a day and a night from the 
 ===Chinese===
 她急切地仰起脸看他。“那儿离海边不过一天一夜的路程，可他们会把我看得很紧。你办得到么，尼古拉斯？”
 
-“办得到，办得到，心肝。别怕。*冒险号*会在你晓得的那座港外停泊着，只要运气不弃我们，就能平平安安地成事。”他走到窗边，把帘幕拉开一条缝。“天蒙蒙亮了，孩子。我必须走了。”他回到她跟前，握住她的双手。“寻路的法子交给我，小宝贝。只消让我能见得着你，必要的时候能跟你说上一句话。我落脚在旭日客栈，你要找我就到那儿，约书亚跟着我，可以替你传信。这座城我已走动过一些地方，可哪一家宅子里都遇不上你。你自己也收着些，别出门，亲爱的。”
+“办得到，办得到，心肝。别怕。冒险号会在你晓得的那座港外停泊着，只要运气不弃我们，就能平平安安地成事。”他走到窗边，把帘幕拉开一条缝。“天蒙蒙亮了，孩子。我必须走了。”他回到她跟前，握住她的双手。“寻路的法子交给我，小宝贝。只消让我能见得着你，必要的时候能跟你说上一句话。我落脚在旭日客栈，你要找我就到那儿，约书亚跟着我，可以替你传信。这座城我已走动过一些地方，可哪一家宅子里都遇不上你。你自己也收着些，别出门，亲爱的。”
 
 “我本就不想出门。那种日子已经过去了。星期一我要随姑母去唐·阿隆索·德·阿莱佩罗（Don Alonso de Alepero）府上。你会去么？”
 

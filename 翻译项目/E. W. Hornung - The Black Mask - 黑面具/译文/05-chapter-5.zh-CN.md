@@ -294,11 +294,12 @@ In a small way, I never knew old Raffles do anything better. There was not an in
 “Now that’s interesting,” said Raffles, as soon as we were alone; “they can come in and clean when he is out. What if he keeps his swag at the bank? By Jove, that’s an idea for him! I don’t believe he’s getting rid of it; it’s all lying low somewhere, if I’m not mistaken, and he’s not a fool.”
 
 ===Chinese===
+
 “刚在柯克利瑟姆夫人府上同欧内斯特勋爵分手，”拉夫尔斯说。“他把钥匙给了我，请我们在他房间里等他。劳驾，帮我们开一下电梯？”
 
 以小计而论，我从不知道老拉夫尔斯有干得比这更漂亮的。对方没有一秒钟的迟疑。欧内斯特·贝尔维尔勋爵的房间在这座楼的顶层，但电梯载着、听差领着，我们转眼便到了。那把万能钥匙也根本用不上；那孩子用他自己的一把钥匙打开了外门，临走前还替我们捻亮了灯。
 
-“这就有意思了，”只剩我们两人时拉夫尔斯说；“他不在家时，他们能进来打扫。要是他把赃物存进了银行呢？天哪，这对咱们倒是个启发！我不信他已在脱手；倘若我没有看错，那些东西全在什么地方躺着，而他不是傻瓜。
+“这就有意思了，”只剩我们两人时拉夫尔斯说；“他不在家时，他们能进来打扫。要是他把赃物存进了银行呢？天哪，这对咱们倒是个启发！我不信他已在脱手；倘若我没有看错，那些东西全在什么地方躺着，而他不是傻瓜。”
 
 ===Original===
 While he spoke he was moving about the sitting-room, which was charmingly furnished in the antique style, and making as many remarks as though he were an auctioneer’s clerk with an inventory to prepare and a day to do it in, instead of a cracksman who might be surprised in his crib at any moment.
@@ -580,6 +581,7 @@ I put the bed between us without a second’s delay. My prisoner flung a suitcas
 “You’d better not shoot,” he said, a knee upon his side of the bed; “if you do it may be as bad for you as it will be for me!”
 
 ===Chinese===
+
 “你想腐蚀我，也是白想。”我龇着牙答道。
 
 “那就进我的房间来。我在前头带路。要是我有什么不规矩，你有把握打得中我么？”
@@ -587,8 +589,6 @@ I put the bed between us without a second’s delay. My prisoner flung a suitcas
 我一秒也不耽搁，把床横在我们中间。我的囚徒把一只手提箱摔上床，垂头丧气地往里扔东西；突然，就在他往里归置的当口，头也不抬——我盯着的正是他的头——他的右手已经攥住了我指着他的那截枪管。
 
 “你最好别开枪。”他说，一只膝盖已顶上他那侧的床沿；“真开了，对你未必比对我好到哪儿去！”
-
-我用力想把左轮枪从他手里夺回来。
 
 ===Original===
 I tried to wrest the revolver from him.
@@ -600,13 +600,14 @@ I tried to wrest the revolver from him.
 “Help!” I called feebly.
 
 ===Chinese===
+
+我用力想把左轮枪从他手里夺回来。
+
 “你逼我，我就开。”我嘶声道。
 
 “你最好别。”他又说了一遍，带着微笑；这时我看明白了，我若开枪，射中的不是床垫就是我自己的腿。他的手压在我手背上，把我的手腕往下弯，枪口也随之下沉。那只手上的力气抵得上我十只手；此刻他双膝都上了床；猛然间我看见他另一只手，攥成一个拳头，从手提箱上方慢慢升起来。
 
 “救命啊！”我有气无力地喊。
-
-“救什么命！我倒开始相信*你*真是场子里来的了。”他说——那记上勾拳就着“场子”二字一齐送到。它兜正我的下巴。
 
 ===Original===
 “Help, forsooth! I begin to believe *you are* from the Yard,” he said﻿—and his uppercut came with the “Yard.” It caught me under the chin.
@@ -614,9 +615,10 @@ I tried to wrest the revolver from him.
 It lifted me off my legs. I have a dim recollection of the crash that I made in falling.
 
 ===Chinese===
-它打得我双脚离了地。
 
-我隐约记得自己倒下去时那一声巨响。
+“救什么命！我倒开始相信*你*真是苏格兰场来的了。”他说——那记上勾拳就着“场”字一齐送到。它兜正我的下巴。
+
+它打得我双脚离了地。我隐约记得自己倒下去时那一声巨响。
 
 ### III / 三
 
@@ -806,13 +808,14 @@ The abrupt question took my breath away; but Raffles himself did not lose an ins
 And his face split in another grin from the cropped moustache downward, as I saw no longer by candlelight but by a flash of lightning which tore the sky in two before Raffles could reply.
 
 ===Chinese===
+
 这劈头一问惊得我屏住了气；拉夫尔斯本人却一瞬也不耽搁他的回答。
 
 “深交。”他说。
 
 “这就说得通了。”欧内斯特勋爵笑道，“于你于我都是——虽然我始终无缘识荆那位大师。至于哪一位算更配的门徒，更轮不到我来置喙。不过，眼下你的朋友吊在半空，你自己也在我掌心里，你总肯承认，我暂时略占几分便宜了吧？”
 
-他的脸又从剪短的髭须往下裂开一付笑容；此景我已不是借烛光看见，而是借一道闪电——它在拉夫尔斯还不及作答之前，把天空撕成了两半。
+他的脸又从剪短的髭须往下裂开一副笑容；此景我已不是借烛光看见，而是借一道闪电——它在拉夫尔斯还不及作答之前，把天空撕成了两半。
 
 ===Original===
 “You have the bulge at present,” admitted Raffles; “but you have still to lay hands upon your, or our, ill-gotten goods. To shoot me is not necessarily to do so; to bring either one of us to a violent end is only to court a yet more violent and infinitely more disgraceful one for yourself. Family considerations alone should rule that risk out of your game. Now, an hour or two ago, when the exact opposite﻿—”

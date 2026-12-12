@@ -5,8 +5,6 @@ As one in tranquillity gazes into the crystal depths called Memory, in search of
 ===Chinese===
 当人在静谧中凝望那被唤作记忆（Memory）的水晶深处，去寻找那些早已从寻常所谓记忆中实体地消逝了的景象、声音与色彩；当他一心所求的不是回想，而是重新进入，他便发觉一种双重运动开始了。这时，从那想当然认作遗忘的灰色表层晦暗里，仿佛透过一层渐渐稀薄的雾霭，一片辽阔的景象浮现到眼前，渐次带上了一段曾经活过的生命、一个曾经亲见并感到其真实的世界的色彩与律动；与此同时，那深彻的灵魂也热切地迎向前去，穿越层叠的大气深处，向这迎面而来的、时间与地点的坚实真实沉降而去——这真实越来越清晰，越来越多彩，越来越震颤，越来越魅人，越来越令人信服——把眼睛、把耳朵灌满了声音、色彩与运动，灌满了辽阔的广延与细微的末节，灌满了村庄与城市、农庄与作坊，男男女女或密密攒聚，或零落四散，还有孩子们，小小的孩子们，无时不在，无处不在。就这样行进着，那两场宏大的幻梦，那同一个梦者的两场梦，不断加速，疾奔向前，双双没入一段仅是一场梦的生命；——过去之梦包裹着、占据着今日的梦者；今日的梦者拥抱着、进入着、占据着过去的梦之真实；这一切都笼盖在一种不可究诘的寂静之中，一种未知的力量的寂静之中，我们连同自己的一切漂浮于其间，并且相信我们自身真实不虚。我们相信自己的真实，在我们奋励的时辰里，在我们的实务里，在我们慷慨陈词的时刻里，甚至在我们静默的时辰里。
 
----
-
 ===Original===
 In sleep there come images before us, floating by, irretrievable, or steadfastly convincing; and these we speak of casually as dreams. We are willing even to extend the idea of dream to man’s ambition. We say such or such a man had or has dreams of empire, of dominion, of achievement, of fulfilment of this or that sort. And occasionally we acknowledge, upon information, that such dream had taken full possession not of a man we read about, or see in the plenitude of his power, but that the dream arose within a child, in broad daylight—as night-dreams do in their way—and aroused in him a passionate desire.
 
@@ -33,8 +31,6 @@ With this image in view the narrator has laid extended stress upon an authentic 
 
 眼中带着这幅图景，叙述者便对儿童生活的真实考察再三致意。岁月的成熟使他再清楚不过地看到：唯有在这样的根基之上——深深奠基于本能（Instinct）与理智（Intellect）那浩浩流转、无始无终的遗产之中——才能把一座可靠的上层建筑，树立进我们时代的日光里。人们在愚妄之中相信，是他们让自己的复制品由女人所生；相信他们为自己造出了酷肖自己的孩子。他们成群结队地、煞是好看地浑然不觉：通常，他们不过充当一件工具，助产出一个个他们或许永远见不到的成年男女——而这些人，注定如此，在出生之时便与他们本质同源，又与他们各各有别。于是便有了那不息的儿童人格的洪流，在一个他们未曾参与营造的环境里，接受或拒斥着种种影响。在历史上、在总体上，他们是命运的受害者，而非天命的主宰。因为天命与命运一样，都诞生于孩子的接受与拒斥之中。
 
----
-
 ===Original===
 With this digression as a commentary we may now resume in its natural course the story of a growing child well known to us, and proceed to extend that series of rejections and acceptances—beginning in his infancy—into an ever enlarging world of fact and fiction until we may perchance obtain a glimpse of what they really were, and of their significance in determining his onward drift—a drift that as yet has developed no self-defined momentum.
 ===Chinese===
@@ -44,8 +40,6 @@ With this digression as a commentary we may now resume in its natural course the
 Shortly after their return to Boston from Newburyport, the father, for reasons of his own, whatever they were, decided to move his family to Halifax, Nova Scotia. They were away six months.
 ===Chinese===
 他们从纽伯里波特回到波士顿后不久，父亲——出于他自己的一番理由，不管那究竟是什么——决定举家迁往新斯科舍（Nova Scotia）的哈利法克斯（Halifax）。他们一去半年。
-
----
 
 ===Original===
 A small boy stood on the dock at Eastport, Maine, holding in his hand a huge greengage plum. The same small boy suffered and saw the agonies of those who cross the Bay of Fundy. He saw and lived in a hotel in Halifax, where an Academy was opened. Later he endured in patience the terrible discipline of his father, who in below zero weather walked him for miles along the bleak “Northwest Arm,” to return with white cheeks and nose, only to be told to wash his face in snow—the father doing the like. He saw his gods blasting a deep trench for water pipe through the solid slate ledge, and again he marvelled at what men could do. He saw the great citadel crowning the heights, and from it, he viewed the harbor. Then came calamity. Mamma was taken down with diphtheria; and he saw the great and grand Newfoundland dog, that had welcomed them effusively on their arrival and had adopted them at once, lying day after day, night after night, faithfully guarding her chamber door. Mamma recovered; but her illness was prophetic of change.

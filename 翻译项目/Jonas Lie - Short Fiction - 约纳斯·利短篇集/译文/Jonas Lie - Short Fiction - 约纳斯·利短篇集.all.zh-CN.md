@@ -1055,7 +1055,7 @@ It was a large and hideous fly which was crawling about and feeling and poking a
 ===Chinese===
 他夜里干活最出活：风暴撕扯着草皮屋顶的石块和桦树皮，海藻一路冲到船屋门口。
 
-寒风在裂缝纵横的墙壁间呜咽尖啸，细雪从缝隙里飘进来，这时德劳格船的图样在他眼前最是分明。冬日苦短，他干活时悬在头顶的那盏鱼油灯，灯芯投下深深的暗影，于是黑夜来得早，又拖得长，一直拖进清晨，他才枕着一堆刨花，在皮褥上寻他的觉。
+寒风在裂缝纵横的墙壁间呜咽尖啸，细雪从缝隙里飘进来，这时德劳格船的图样在他眼前最是分明。冬日苦短，他干活时悬在头顶的那盏鲸油灯，灯芯投下深深的暗影，于是黑夜来得早，又拖得长，一直拖进清晨，他才枕着一堆刨花，在皮褥上寻他的觉。
 
 他不辞千辛万苦。倘或有一块板与别的板嵌不进同一条槽口，哪怕只差一丝一毫，他也要把整整一排板统统起出来，一遍又一遍地把四面重新刨过。
 
@@ -1076,9 +1076,9 @@ There on the keel-stick sat someone in a sloppy grey sea-jacket, and with a prin
 ===Chinese===
 杰克的心往下一沉。疑惑与痛苦一齐涌上心头。他心里明镜似的：甘蝇这样嗡嗡地飞到船上来，准没带着好差事。
 
-于是他提起鱼油灯，抄起一根木棍，开始验船头、照船板，把板子敲得砰砰响，一块块过手。就这样，他把整条船从船头到船尾、从上到下检查了个遍。如今船上没有一颗钉、一颗铆钉是他真正信得过的了。
+于是他提起鲸油灯，抄起一根木棍，开始验船头、照船板，把板子敲得砰砰响，一块块过手。就这样，他把整条船从船头到船尾、从上到下检查了个遍。如今船上没有一颗钉、一颗铆钉是他真正信得过的了。
 
-可这时，船的形制和比例他都不中意了。船头太大，整条船沿舷缘一路下来的线条都带着些扭曲、弯折、偏斜，看着像两条不同的船各取一半拼在一起，前一半和后一半对不上茬。他正要再细究下去（只觉一股冷汗从发根里迸出来），鱼油灯灭了，把他撂在一团漆黑里。
+可这时，船的形制和比例他都不中意了。船头太大，整条船沿舷缘一路下来的线条都带着些扭曲、弯折、偏斜，看着像两条不同的船各取一半拼在一起，前一半和后一半对不上茬。他正要再细究下去（只觉一股冷汗从发根里迸出来），鲸油灯灭了，把他撂在一团漆黑里。
 
 这下他再也按捺不住。他抡起木棍砸开船屋的门，又抓起一只大牛铃，绕着身子抡开，在黑夜里当当地摇个不停。
 
@@ -1301,7 +1301,7 @@ Then Jack perceived that here were all they whom he had tried to count and recko
 He rose in the boat and spanked his leather breeches behind and cried: “You would have been even more than you are already if Jack hadn’t built his boats!”
 
 ===Chinese===
-他们个个佝偻扭曲，个个前倾着身子，双臂直直前伸。路上无论撞着什么，石头也罢、尘土 29 也罢，都径直穿了过去，没有一点声响，没有一声尖叫。
+他们个个佝偻扭曲，个个前倾着身子，双臂直直前伸。路上无论撞着什么，石头也罢、障碍物 29 也罢，都径直穿了过去，没有一点声响，没有一声尖叫。
 
 他们身后又来了一船人，大大小小，成年的汉子和幼小的孩童，浑身咔咔作响。
 
@@ -1446,7 +1446,7 @@ They sailed on and on till nightfall; they sailed on and on till they saw neithe
 For the last two or three days the weather had been terrific; but on the third day it so far cleared up that one of the men who belonged to the fishing station thought that they might manage to drag the nets a bit that day. The others, however, were not inclined to venture out. Now it is the custom for the various crews to lend each other a hand in pushing off the boats, and so it happened now. When, however, they came to the Fembøring, which was drawn up a good distance ashore, they found the oars and the thwarts turned upside down in the boat, and, more than that, despite all their exertions, it was impossible to move the boat from the spot. They tried once, twice, thrice; but it was of no use. But then one of them, who was known to have second sight, said that, from what he saw, it would be best not to touch the boat at all that day; it was too heavy for the might of man to move. One of the crew, however, who belonged to the fishing-station (he was a smart lad of fourteen), was amusing them all the time with all manner of pranks and tomfoolery. He now caught up a heavy stone, and pitched it with all his might right into the stern of the boat. Then, suddenly and plainly visible to them all, out of the boat rushed a Draug in seaman’s clothes, but with a heavy crop of seaweed instead of a head. It had been weighing down the boat by sitting in the stern, and now dashed into the sea, so that the foam spirted all over them. After that the Fembøring glided quite smoothly into the water. Then the man with second sight looked at the boy, and said that he should not have done so. But the lad went on laughing as before, and said he didn’t believe in such stuff. When they had come home in the evening, and the folks lay sleeping in the fishing-station, they heard, about twelve o’clock at night, the lad yelling for help; it even seemed to one of them, by the light of the train-oil lamp, as if a heavy hand were stretching forward from the door right up to the bench on which the lad lay. The lad, yelling and struggling, had already been dragged as far as the door before the others had so far come to their senses as to think of grasping him round the body to prevent him from being dragged right out. And now, in mid doorway, a hard fight began, the Draug dragging him by the legs, while the whole crew tugged against him with the boy’s arms and upper limbs. Thus, amidst yelling and groaning, they swayed to and fro all through the midnight hour, backwards and forwards, in the half-open door; and now the Draug, and now the men, had the most of the boy on their side of the doorway. All at once the Draug let go, so that the whole crew fell higgledy-piggledy backwards on to the floor. Then they found that the boy was dead; it was only then that the Draug had let him go.
 
 ===Chinese===
-前两三天，天气一直狂暴得吓人；到第三天总算放晴了些，渔场上有个汉子琢磨着，这天或许还能勉强下海收一收网。可其余的人都不愿冒险出海。按老规矩，各船的人下水时总要彼此搭把手推船，这回也不例外。谁知等他们来到那条拖上岸搁得离水老远的芬伯艇（Fembøring）跟前，却发现桨和座板在船里翻了个底朝天；更邪门的是，任凭众人使尽气力，那船竟纹丝不动。他们试了一回，两回，三回；全不顶事。这时人群里一个出了名生有阴阳眼（second sight）的汉子开了腔：依他看出来的光景，这天最好压根儿别去碰那条船；它坠得太沉，不是人力挪得动的。偏偏船上有个渔场来的小子（十四岁，机灵得很），一直胡闹耍宝、插科打诨，逗得大伙儿直乐。这会儿他拎起一块大石头，使足了劲，直朝船尾砸去。说时迟那时快，只见一个德劳格（Draug）猛地从船里窜了出来，众人都看得清清楚楚：它穿着水手的衣裳，顶着的脑袋却是一蓬沉甸甸的海草。方才正是它坐在船尾把船坠住，此刻一头扎进海里，激起的水花溅了众人满身。打那以后，那条芬伯艇便顺顺当当滑进了水里。阴阳眼汉子瞧着少年，说他不该这么干。可那小子照旧嘻嘻哈哈，说这种玩意儿他才不信。傍晚他们回到家，渔场里的人们躺下睡熟了，到半夜十二点上下，众人忽然听见那小子声声喊救命；借着鱼油灯的光，其中一人甚至瞧见，一只沉甸甸的手仿佛正从门口一直伸到那小子躺卧的长凳上。那小子又叫又挣，已经一路被拖到门口，其余的人才算醒过神来，想起拦腰抱住他，别让他被整个拖出门去。于是在门道正中，一场硬仗开了场：德劳格拉住他的双腿，全船的人攥着他的双臂和上身，跟他往回对拔。就这样，在喊叫与呻吟声里，他们在半开的门中前前后后地拉锯摇摆，熬过了整个午夜时辰；一会儿是德劳格，一会儿是众人，各自把少年身子的大半截拽到自己那一边。冷不防德劳格撒了手，全船人登时仰面朝天，跌作一堆。这时他们才发现，少年已经死了；原来直到那时，德劳格才松开了他。
+前两三天，天气一直狂暴得吓人；到第三天总算放晴了些，渔场上有个汉子琢磨着，这天或许还能勉强下海收一收网。可其余的人都不愿冒险出海。按老规矩，各船的人下水时总要彼此搭把手推船，这回也不例外。谁知等他们来到那条拖上岸搁得离水老远的芬伯艇（Fembøring）跟前，却发现桨和座板在船里翻了个底朝天；更邪门的是，任凭众人使尽气力，那船竟纹丝不动。他们试了一回，两回，三回；全不顶事。这时人群里一个出了名生有阴阳眼（second sight）的汉子开了腔：依他看出来的光景，这天最好压根儿别去碰那条船；它坠得太沉，不是人力挪得动的。偏偏船上有个渔场来的小子（十四岁，机灵得很），一直胡闹耍宝、插科打诨，逗得大伙儿直乐。这会儿他拎起一块大石头，使足了劲，直朝船尾砸去。说时迟那时快，只见一个德劳格（Draug）猛地从船里窜了出来，众人都看得清清楚楚：它穿着水手的衣裳，顶着的脑袋却是一蓬沉甸甸的海草。方才正是它坐在船尾把船坠住，此刻一头扎进海里，激起的水花溅了众人满身。打那以后，那条芬伯艇便顺顺当当滑进了水里。阴阳眼汉子瞧着少年，说他不该这么干。可那小子照旧嘻嘻哈哈，说这种玩意儿他才不信。傍晚他们回到家，渔场里的人们躺下睡熟了，到半夜十二点上下，众人忽然听见那小子声声喊救命；借着鲸油灯的光，其中一人甚至瞧见，一只沉甸甸的手仿佛正从门口一直伸到那小子躺卧的长凳上。那小子又叫又挣，已经一路被拖到门口，其余的人才算醒过神来，想起拦腰抱住他，别让他被整个拖出门去。于是在门道正中，一场硬仗开了场：德劳格拉住他的双腿，全船的人攥着他的双臂和上身，跟他往回对拔。就这样，在喊叫与呻吟声里，他们在半开的门中前前后后地拉锯摇摆，熬过了整个午夜时辰；一会儿是德劳格，一会儿是众人，各自把少年身子的大半截拽到自己那一边。冷不防德劳格撒了手，全船人登时仰面朝天，跌作一堆。这时他们才发现，少年已经死了；原来直到那时，德劳格才松开了他。
 
 ## “The Earth Draws” / “大地在拉扯”
 
@@ -1483,7 +1483,7 @@ Then he began to have an inkling that he had laid to his boat at a mooring-ring 
 ===Chinese===
 如今那环已套上了手指，他不由得想试试它能否也拉开其余的裂缝。于是一只又一只抽屉被他拉了出来，满装着金镯银镯、玻璃珠子、胸针戒指、手镯和花边帽、纱线、睡帽和绒线衬裤，还有咖啡、糖、麦米、烟斗、纽扣、衣钩搭扣、刀子、斧头和长柄镰。
 他一只接一只地往外拉抽屉，那琳琅满目的架势没有个尽头。
-可在他四周，他仿佛听见人群的嗡嗡语声和长统水手靴的踏步声。闹哄哄一片，像是有人在桥上滚着大酒桶，逆着风扯帆，海面上又传来桨声阵阵、小船靠岸的磕碰声。
+可在他四周，他仿佛听见人群的嗡嗡语声和长筒水靴的踏步声。闹哄哄一片，像是有人在桥上滚着大酒桶，逆着风扯帆，海面上又传来桨声阵阵、小船靠岸的磕碰声。
 他这才隐隐明白过来：自己把船系在了地下人（the underground folk）的一个系船环上，恰好一头撞在他们存放货物的埠头。
 
 ===Original===
@@ -1543,7 +1543,7 @@ And now, towards autumn, he grew more at his ease. He really made up his mind to
 ===Chinese===
 可回到家里，他变得阴郁而沉默。尽管他明知这一切都是妖术，明知她那双手臂毛茸茸的几乎同畜生一般，尽管他下过决心要疏远她、也当真试过，却还是身不由己地往那里跑；而每逢他离开她整整一个星期，她便撒起野来，一见他再来，又是笑又是尖叫。
 他也总能听见四下里许多人声的嘈杂忙乱，却什么也看不见。不过在他感觉里，那些人船都泊得稍远，纷纷把船挪开给他让道。他的船也总是被舀得干干净净，桨和帆都收拾停当。他一来，缆绳总替他系好；他一走，缆头又总抛到他手里。
-她不时设法让他瞥见他们的货栈和山腰里亮堂堂的厅堂，每逢这种时候，她像是在引诱他跟自己往里去。于是在回家的路上，他总会打个寒噤。「要是山壁在我背后合拢了，可怎么办？」他想；而每一回，他都庆幸自己总算存了戒心，全身而退。
+她不时设法让他瞥见他们的货栈和山腰里亮堂堂的厅堂，每逢这种时候，她像是在引诱他跟自己往里去。于是在回家的路上，他总会打个寒噤。“要是山壁在我背后合拢了，可怎么办？”他想；而每一回，他都庆幸自己总算存了戒心，全身而退。
 到了秋天将近，他心里安生了些。他当真打定主意，要试着戒掉这些行程。他实实在在地埋头做事，忙得无暇细想，一头扎进生意里，风风火火。
 
 ===Original===
@@ -1615,7 +1615,7 @@ But the man saw no ring.
 ===Chinese===
 恰巧在小圣诞前夜（Little Christmas Eve）31的前一天，有个伙计得上阁楼去取些东西。
 东家正站在一条面粉袋旁出神，直勾勾地盯着面前的地面。
-「你没瞧见地板里那个铁环吗？」他问。
+“你没瞧见地板里那个铁环吗？”他问。
 可那人什么环也没瞧见。
 
 ===Original===
@@ -1625,7 +1625,7 @@ But late on Christmas Eve, while they were all running about in the utmost anxie
 He longed so much for both meat and drink, he said, and he was so happy and merry and jovial the whole evening through, that they all clean forgot the fright they had been in.
 
 ===Chinese===
-「我看见它在那儿——大地在拉扯，」他沉沉地叹道。
+“我看见它在那儿——大地在拉扯，”他沉沉地叹道。
 到了小圣诞前夜，他不见了踪影，第二天也不见人，尽管众人把他里里外外找了个遍，又在尤尔节的喧闹欢腾中四处打听。
 可圣诞前夜已深，众人正焦急得团团转，不知该不该摆桌开饭，他忽然一下子从门口进来了。
 他说自己又饿又渴得很，而且整晚都那样快活、欢畅、兴致勃勃，众人竟把先前受的那场惊吓忘了个干净。
@@ -1664,7 +1664,7 @@ Now one year, when it was again drawing nigh to Yuletide, he began roaming about
 可每年秋天临近、白昼转向黑暗之时——总比前一年更早一些——这种不安便会袭来，他揣着它郁郁寡欢，比以往更阴沉，也更怕见人。
 妻子从不再多问；但悲恸压在她心头，而且似乎越来越沉、越来越教人窒息，因为她仿佛再也无法照护他，而他仿佛也不再属于她了。
 有一年，尤尔节又将临近，他照旧开始四处徘徊，心情沉重、萎靡不振；小圣诞前夜的前一天，他把妻子带在身边，一同进了货仓阁楼。
-「你瞧见面粉袋那儿有什么吗？」他问。
+“你瞧见面粉袋那儿有什么吗？”他问。
 
 ===Original===
 But she saw nothing.
@@ -1687,7 +1687,7 @@ Immediately afterwards he sat there﻿—dead!
 ===Chinese===
 那个圣诞前夜，店里和地窖里的东西一趟趟被搬上楼来，烛火烧得满窗玻璃熠熠生辉。他说，这是他头一回在自己家里过真正像样的节，他要把它办成一场正正经经的盛宴。
 可当家中上下照着习俗一个接一个进来，举杯祝主人和主母安康时，他的脸却越变越白、越变越惨，仿佛血正被从他身上吸走、抽干。
-「大地在拉扯！」他尖声叫道，眼里满是惊怖。
+“大地在拉扯！”他尖声叫道，眼里满是惊怖。
 紧接着，他坐在那里——死了！
 
 ## The Cormorants of Andvaer / 安德沃尔的鸬鹚
@@ -1758,7 +1758,7 @@ The first winter a lad wooed her who had both house and warehouse of his own.
 
 头一个冬天来向她求婚的，是个自己有房子、有货栈的小伙子。
 
-「要是你夏天再来，把我成婚该戴的那枚金戒指给我带来，兴许能成。」她说。
+“要是你夏天再来，把我成婚该戴的那枚金戒指给我带来，兴许能成。”她说。
 
 ===Original===
 
@@ -1778,7 +1778,7 @@ He saw the sea-bore rise and fall out there like a white wall of foam on the bri
 
 他有一大批鱼要运走；她满可以得着一枚金戒指，要多沉有多沉，要多漂亮有多漂亮，随心如意。
 
-「我一定要的那枚戒指，就躺在那边岛上沉船残骸底下的一只铁箱子里，」她说；「要是你爱我爱得够深，敢去把它取来的话。」
+“我一定要的那枚戒指，就躺在那边岛上沉船残骸底下的一只铁箱子里，”她说；“要是你爱我爱得够深，敢去把它取来的话。”
 
 可这下小伙子脸色发白了。
 
@@ -1796,13 +1796,13 @@ Next winter the steersman of a yacht came a wooing. For two years he had gone ab
 
 ===Chinese===
 
-「我深深地爱你，」他说，「可这样一趟寻访，等来的将是我的葬礼，而不是我的婚礼。」
+“我深深地爱你，”他说，“可这样一趟寻访，等来的将是我的葬礼，而不是我的婚礼。”
 
 就在这同一瞬，第十三只鸬鹚在迷蒙的雾沫中从它的石头上飞起，径直掠过岛顶。
 
 第二年冬天来求婚的，是一艘游艇上的舵手。为了她，他两年来失魂落魄地四处游荡，紧抱着那份苦楚，得到的回答却一模一样。
 
-「要是你夏天再来，把我成婚该戴的那枚金戒指给我带来，兴许能成。」
+“要是你夏天再来，把我成婚该戴的那枚金戒指给我带来，兴许能成。”
 
 ===Original===
 
@@ -1844,7 +1844,7 @@ And she laid him in her bosom, and sat with him the whole night through, and put
 
 这时姑娘走了进来。
 
-「这是我的新郎！」她说。
+“这是我的新郎！”她说。
 
 她把他搂进怀里，陪他坐了整整一夜，把暖意渡进他的心口。
 
@@ -1864,7 +1864,7 @@ But off he must needs be gadding and chatting with her, be it never so early and
 
 清晨来临，他的心脏跳动了。
 
-「我恍恍惚惚觉得自己躺在一只鸬鹚的双翅之间，头靠着它绒茸茸的胸脯。」他说。
+“我恍恍惚惚觉得自己躺在一只鸬鹚的双翅之间，头靠着它绒茸茸的胸脯。”他说。
 
 这小伙子面色红润，相貌英俊，一头鬈发，眼睛怎么也离不开那姑娘。
 
@@ -1888,7 +1888,7 @@ On Midsummer Day the youth came thither in his boat all alone.
 
 他觉得自己离了她活不成；到了必须启程的那一天，他向她求了婚。
 
-「*你*，我是不愿诓骗的，」她说。「你在我怀里躺过，为了不叫你悲伤，我连性命都肯舍。你若肯把订婚戒指戴到我手指上，我就归你；只是白昼有多长，你便只能留我多久。如今我要等待，怀着可怕的渴望苦苦想你，直到夏天来临。」
+“*你*，我是不愿诓骗的，”她说。“你在我怀里躺过，为了不叫你悲伤，我连性命都肯舍。你若肯把订婚戒指戴到我手指上，我就归你；只是白昼有多长，你便只能留我多久。如今我要等待，怀着可怕的渴望苦苦想你，直到夏天来临。”
 
 仲夏日那天，年轻人独自一人乘着船来到这里。
 
@@ -1906,7 +1906,7 @@ It was beautiful summer weather, and there was a swell upon the sea: wave follow
 
 于是她把那枚戒指的事告诉他：他必须到礁岛群中为她取来。
 
-「你既从船的龙骨上把我救了下来，也尽可以把我再抛回那边海里去，」小伙子说。「离了你，我活不成。」
+“你既从船的龙骨上把我救了下来，也尽可以把我再抛回那边海里去，”小伙子说。“离了你，我活不成。”
 
 可当他握住双桨、正要划出海去时，她也跨进船来，坐在船尾。她美丽得出奇！
 
@@ -1928,9 +1928,9 @@ On the island lay a rusty old ship’s anchor half out of the sea.
 
 小伙子坐在那里，望着她出了神；他划呀划，一直划到吸人的碎浪在礁岛间轰吼如雷的地方；海底的涌浪强劲，翻腾的泡沫高高喷起，如同塔楼。
 
-「你若惜命，现在就回头。」她说。
+“你若惜命，现在就回头。”她说。
 
-「你比我的性命本身还贵重。」他答道。
+“你比我的性命本身还贵重。”他答道。
 
 可就在小伙子觉得船头仿佛就要没顶、死亡的巨口正朝他大张的时候，四下忽然静得像全然无风的海面，船顺顺当当地靠上了岸，仿佛这里从来不曾有过半个浪头。
 
@@ -1948,13 +1948,13 @@ In a cleft on the skerry was a patch of green grass. There they sat them down, a
 
 ===Chinese===
 
-「锚底下那只铁箱子里装的，就是我的嫁妆，」她说；「把它搬上你的船，再把你见到的那枚戒指戴到我手指上。凭着它，你便立我为你新娘。所以现在，直到太阳朝西北舞进海里，我都是你的。」
+“锚底下那只铁箱子里装的，就是我的嫁妆，”她说；“把它搬上你的船，再把你见到的那枚戒指戴到我手指上。凭着它，你便立我为你新娘。所以现在，直到太阳朝西北舞进海里，我都是你的。”
 
 那是一枚镶着红宝石的金戒指，他把它戴上她的手指，吻了她。
 
 礁岛的一道石缝里有一小片青草地。他们在那里坐了下来；有种种奇妙的方式伺候着他们——他是怎样受款待的，他不知道，也不想知道，他的欢喜实在太大。
 
-「仲夏日真美，」她说，「我又年轻，你又是我的新郎。现在，我们到我们的婚床上去吧。」
+“仲夏日真美，”她说，“我又年轻，你又是我的新郎。现在，我们到我们的婚床上去吧。”
 
 ===Original===
 
@@ -1970,7 +1970,7 @@ But when night drew nigh, and the sun began to dance out into the sea, she kisse
 
 可是夜色临近，太阳开始朝着海里舞落下去时，她吻了他，落下泪来。
 
-「夏日白昼真美，」她说，「夏日傍晚更美；可现在，暮色降临了。」
+“夏日白昼真美，”她说，“夏日傍晚更美；可现在，暮色降临了。”
 
 ===Original===
 
@@ -2314,7 +2314,7 @@ Soon it became black night.
 
 ===Chinese===
 
-归程还没走出多远，越刮越猛的风暴就呼啸哀号起来，他们不得不收拢了四道帆脚 35。
+归程还没走出多远，越刮越猛的风暴就呼啸哀号起来，他们不得不收拢了四个帆角 35。
 
 船一路飞驰，浪花飞沫和雪片绕着耳朵乱舞，越涌越高的大浪像房屋一样立了起来。
 
@@ -2334,7 +2334,7 @@ Isaac had just taken in the fifth clew also when one of the planks amidships gav
 
 海面亮得像山间的雪原，风雪和浪沫一阵紧似一阵，不见减弱。
 
-艾萨克刚把第五道帆脚也收拢，船中部一块船板便裂开了，海水夹着泡沫涌进来，布伦讷的牧师和船员们跳上高处的甲板，大喊船要沉了。
+艾萨克刚把第五个帆角也收拢，船中部一块船板便裂开了，海水夹着泡沫涌进来，布伦讷的牧师和船员们跳上高处的甲板，大喊船要沉了。
 
 “我看她这一趟还沉不了。”艾萨克说；他仍旧坐在舵旁原地不动。
 
@@ -2890,7 +2890,7 @@ And he caught glimpses of all sorts of humanlike creatures, such as fishermen an
 ===Chinese===
 那林德虫（lindworm）生着扁平的脑袋、鸭子似的喙，箭一般追猎游鱼，又顺着泥沼间的黏滑孔道爬上地面。
 
-温热窒闷的幽暗里，不时掠过一阵清凉砭骨的冷风，来自那尸蠕虫（lichworm）38冰冷盘曲、黏滑溜光的泛绿躯体——它在地下钻行，啃噬着教堂墓园里朽烂的棺木。
+温热窒闷的幽暗里，不时掠过一阵清凉砭骨的冷风，来自那尸蠕虫（lichworm）38 冰冷盘曲、黏滑溜光的泛绿躯体——它在地下钻行，啃噬着教堂墓园里朽烂的棺木。
 
 还有种种骇人的、不成形的怪物，披着纷披的鬃毛——据说山中小湖里有时会显出它们的踪影——正在沼地里翻滚扭动，攫取猎物。
 
@@ -3023,7 +3023,7 @@ As they descended, the dogfish sank down too, each on one side of the brazen ste
 
 岛子中央有一个洞口，一道黄铜阶梯直通下去，通往一间华丽的舱房。他站在那儿略一思量的当口，看见两条沉甸甸的角鲨在近旁游弋——少说也有十二到十四厄尔（ell）长。
 
-他们往下走时，那两条角鲨也跟着下沉，一边一条护在铜阶两侧。说来也怪，那岛子看上去竟是透明的。姑娘见他被吓着了，便告诉他，这两条不过是他父亲卫队里的两名护卫，话音落后不久，它们便不见了。她接着说，要带他去见父亲，父亲正等着他们。她又补了一句：要是他没觉得老先生全然如自己指望的那般体面，也大可不必害怕，对他看见的东西，也不必太过惊奇。
+他们往下走时，那两条角鲨也跟着下沉，一边一条护在铜阶两侧。说来也怪，那岛子看上去竟是透明的。姑娘见他被吓着了，便告诉他，这两条不过是她父亲卫队里的两名护卫，话音落后不久，它们便不见了。她接着说，要带他去见父亲，父亲正等着他们。她又补了一句：要是他没觉得老先生全然如自己指望的那般体面，也大可不必害怕，对他看见的东西，也不必太过惊奇。
 ===Original===
 He now perceived that he was under water, but, for all that, there was no sign of moisture. He was on a white sandy bottom, covered with chalk-white, red, blue, and silvery-bright shells. He saw meadows of sea-grass, mountains thick with woods of bushy seaweed and sea-wrack, and the fishes darted about on every side just as the birds swarm about the rocks that sea-fowl haunt.
 
@@ -3117,7 +3117,7 @@ The girl flung her long dark hair about him like a curtain, and it seemed to him
 ===Chinese===
 这时姑娘又站到埃勒特身边，叫他跟上自己。
 
-他们顺原路返回，又上到那座礁岛。这时她才向他吐露：父亲之所以那样记恨他，是因为她想上教堂的时候，他竟拿教堂净化的挖苦话羞辱了她——底下那些人打听的那个名字，人鱼原想，说不定就珍藏在埃勒特的记忆里；可在下去见父亲的一路上，从言谈话语中她已察觉，他也把它忘了。如今他可得把性命当心了。
+他们顺原路返回，又上到那座礁岛。这时她才向他吐露：父亲之所以那样记恨他，是因为她想上教堂的时候，他竟拿教堂净化礼的挖苦话羞辱了她——底下那些人打听的那个名字，人鱼原想，说不定就珍藏在埃勒特的记忆里；可在下去见父亲的一路上，从言谈话语中她已察觉，他也把它忘了。如今他可得把性命当心了。
 
 还得过好半天，那老家伙才会问起他来。在那之前，他埃勒特得睡一觉，攒足逃命的力气——她会守着他。
 
@@ -3912,7 +3912,7 @@ And in she dragged the big butter-keg, that he might see for himself how the wen
 
 可这会儿他的嘴张得同他站着的门洞一样大，一张脸顿时喜得亮堂起来。
 
-四面墙上，烟囱角落的暖处，挂着他的油布帽、油布外套、裤子，还有他身上要穿的每一件大大小小的衣物，干得像引火绒。厨房长凳正中，他看见他那双大号长筒水靴立在那儿，又服帖又滋润，抹的油多得上油顺着靴筒直往下淌，漫过了靴绊。
+四面墙上，烟囱角落的暖处，挂着他的油布帽、油布外套、裤子，还有他身上要穿的每一件大大小小的衣物，干得像引火绒。厨房长凳正中，他看见他那双大号长筒水靴立在那儿，又服帖又滋润，抹的油多得顺着靴筒直往下淌，漫过了靴绊。
 
 这样会照应人、体贴人的佣人，他从前不论求告还是使钱，都不信能雇得来，杂货商嚷道。
 
@@ -4046,7 +4046,7 @@ But when the bailiff and the sexton sat at cards, and Toad came in to lay the ta
 
 裙衫也好，头巾也好，别的什么漂亮穿戴也好，她想要什么只管拿，他说，好让她打扮起来进进出出，俨然太太本人一般；珠子和绸子，她爱置办多少置办多少。没有什么是她拿不得的。
 
-可治安官（bailiff）和教堂司事（sexton）坐着打牌，蟾蜍进来铺桌布时，两人差点从椅子上滚下来。这样的景象他们从未见过。蟾蜍把自己装扮得五花十色，满头杂色头巾，那颗毛茸茸的脑袋缠满了蓝的黄的绿的缎带，活像一匹拉车马的尾巴。可他们一声也没吭——看在杂货商的面上；老爷只觉得她打扮得真俊气，还一个劲儿把她往屋里叫。
+可邑宰（bailiff）和教堂司事（sexton）坐着打牌，蟾蜍进来铺桌布时，两人差点从椅子上滚下来。这样的景象他们从未见过。蟾蜍把自己装扮得五花十色，满头杂色头巾，那颗毛茸茸的脑袋缠满了蓝的黄的绿的缎带，活像一匹拉车马的尾巴。可他们一声也没吭——看在杂货商的面上；老爷只觉得她打扮得真俊气，还一个劲儿把她往屋里叫。
 
 ===Original===
 
@@ -4314,9 +4314,9 @@ But the yacht glided away under full sail, and the general dealer stood there an
 
 ===Chinese===
 
-9. *Hin Karen*＝「魔鬼」。「Karen」即丹麦语的「Karl」。 ↩︎
+9. *Hin Karen*＝“魔鬼”。“Karen”即丹麦语的“Karl”。 ↩︎
 
-10. *Klör* 即帆角环，是帆角上的环扣，风大时用来把帆收紧扣牢。*Setja ei Klo*＝「收一个帆角」。*Setja tvo* 或 *tri Klör*＝「收两三个帆角」，也就是说，风势愈猛，帆面便愈收愈小。 ↩︎
+10. *Klör* 即帆角环，是帆角上的环扣，风大时用来把帆收紧扣牢。*Setja ei Klo*＝“收一个帆角”。*Setja tvo* 或 *tri Klör*＝“收两三个帆角”，也就是说，风势愈猛，帆面便愈收愈小。 ↩︎
 
 11. 北挪威海岸特有的一种恶魔，驾着半条船在海上游弋。参较冰岛语 *draugr*。 ↩︎
 

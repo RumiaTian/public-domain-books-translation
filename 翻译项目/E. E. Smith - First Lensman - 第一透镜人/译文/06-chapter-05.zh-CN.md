@@ -64,7 +64,8 @@ Samms stared into his plate; first at the incredibly tiny apparent size of that 
 The *Chicago* slowed gently to a halt; perched motionless upon softly hissing jets. Samms directed his visibeam downward and sent along it an exploring, questing thought. Since he had never met a Rigellian in person, he could not form the mental image or pattern necessary to become en rapport with any one individual of the race. He did know, however, the type of mind which must be possessed by the entity with whom he wished to talk, and he combed the Rigellian city until he found one. The rapport was so incomplete and imperfect as to amount almost to no contact at all, but he could, perhaps, make himself understood.
 
 ===Chinese===
-『芝加哥』号轻轻减速停住；一动不动地栖在轻声嘶响的喷流上。萨姆斯把显像光束（visibeam）指向下方，沿束送出一道探察寻索的意念。他从未亲自见过任何参宿七人，无法构成与这个种族任何一个个体达成相契所需的心象或模式。不过，他要找的那位谈话语该具备何种心智，他是清楚的；于是他把那座参宿七人的城市细细梳篦了一遍，直到找出一个来。这相契粗糙残缺得几乎等于没有接触，但或许，他还能让对方明白自己的意思。
+
+「芝加哥」号轻轻减速停住；一动不动地栖在轻声嘶响的喷流上。萨姆斯把显像光束（visibeam）指向下方，沿束送出一道探察寻索的意念。他从未亲自见过任何参宿七人，无法构成与这个种族任何一个个体达成相契所需的心象或模式。不过，他要找的那位谈话对象该具备何种心智，他是清楚的；于是他把那座参宿七人的城市细细梳篦了一遍，直到找出一个来。这相契粗糙残缺得几乎等于没有接触，但或许，他还能让对方明白自己的意思。
 
 ===Original===
 “If you will excuse this possibly unpleasant and certainly unwarranted intrusion,” he thought, carefully and slowly, “I would like very much to discuss with you a matter which should become of paramount importance to all the intelligent peoples of all the planets in space.”
@@ -88,7 +89,8 @@ And *what* a mind! The transcendent poise; the staggeringly tremendous range and
 “Dismiss all thought of intrusion, First Lensman Samms﻿ ﻿… I have heard of you human beings, of course, but have never considered seriously the possibility of meeting one of you mind to mind. Indeed, it was reported that none of our minds could make any except the barest and most unsatisfactory contact with any of yours they chanced to encounter. It is, I now perceive, the Lens which makes this full accord possible, and it is basically about the Lens that you are here?”
 
 ===Chinese===
-「请把一切被打扰的念头抛开吧，萨姆斯首位透镜人……我当然听说过你们人类，却从未认真考虑过与你们当中一位心智对心智相会的可能性。事实上，据报告，我们的心智无论偶然遇上你们哪一位，都至多只能建立最浅薄、最不能令人满意的接触。我如今明白了：是透镜使这全然的谐和成为可能。而你到这儿来，归根结底是为着透镜的事，对不对？」
+
+「请把一切被打扰的念头抛开吧，首位透镜人萨姆斯……我当然听说过你们人类，却从未认真考虑过与你们当中一位心智对心智相会的可能性。事实上，据报告，我们的心智无论偶然遇上你们哪一位，都至多只能建立最浅薄、最不能令人满意的接触。我如今明白了：是透镜使这全然的谐和成为可能。而你到这儿来，归根结底是为着透镜的事，对不对？」
 
 ===Original===
 “It is,” and Samms went on to cover in flashing thoughts his conception of what the Galactic Patrol should be and should become. That was easy enough; but when he tried to describe in detail the qualifications necessary for Lensmanship, he began to bog down. “Force, drive, scope, of course﻿ ﻿… range﻿ ﻿… power﻿ ﻿… but above all, an absolute integrity﻿ ﻿… an ultimate incorruptibility.﻿ ﻿…” He could recognize such a mind after meeting it and studying it, but as to finding it.﻿ ﻿… It might not be in any place of power or authority. His own, and Rod Kinnison’s, happened to be; but Costigan’s was not﻿ ﻿… and both Knobos and DalNalten had made inconspicuousness a fine art.﻿ ﻿…
@@ -208,7 +210,8 @@ Samms was shaken by the calm finality with which the Rigellian dismissed all pos
 The telepathic line snapped and Samms turned a white and sweating face to the *Chicago*’s captain.
 
 ===Chinese===
-心灵感应线路啪地断开，萨姆斯转向『芝加哥』号的船长，面色煞白，汗涔涔而下。
+
+心灵感应线路啪地断开，萨姆斯转向「芝加哥」号的船长，面色煞白，汗涔涔而下。
 
 ===Original===
 “God, what a strain! Don’t ever try telepathy unless you positively have to﻿—especially not with such an outlandishly *different* race as these Rigellians are!”
@@ -232,7 +235,8 @@ Samms marked the location of Rigelston upon the vessel’s chart, then donned ea
 The airport, an extremely busy one well outside the city proper, was located easily enough, as was the spot upon which the Tellurian ship was to land. Lightly, slowly, she settled downward, her jets raving out against a gravity fully twice that of her native Earth. Those blasts, however, added little or nothing to the destruction already accomplished by the craft then lying there﻿—a torpedo-shaped cruiser having perhaps one-twentieth of the *Chicago*’s mass and bulk.
 
 ===Chinese===
-那座机场远在市区之外，繁忙至极，却毫不费事就找到了；特勒西亚飞船预定降落的那个地点也一样。她轻盈而缓慢地沉降，喷流全力咆哮，顶住足足两倍于母星地球的重力。然而那阵阵喷焰，对停在那儿的飞船已造成的破坏几乎没添什么账——那是一艘鱼雷形巡洋舰，质量和体积大约只有『芝加哥』号的二十分之一。
+
+那座机场远在市区之外，繁忙至极，却毫不费事就找到了；特勒西亚飞船预定降落的那个地点也一样。她轻盈而缓慢地沉降，喷流全力咆哮，顶住足足两倍于母星地球的重力。然而那阵阵喷焰，对停在那儿的飞船已造成的破坏几乎没添什么账——那是一艘鱼雷形巡洋舰，质量和体积大约只有「芝加哥」号的二十分之一。
 
 ===Original===
 The superdreadnaught landed, sinking into the hard, dry ground to a depth of some ten or fifteen feet before she stopped. Samms, en rapport with the entity who was to be his escort, made a flashing survey of the mind so intimately in contact with his own. No use. This one was not and never could become Lensman material. He climbed heavily down the ladder. This double-normal gravity made the going a bit difficult, but he could stand that a lot better than some of the other things he was going to have to take. The Rigellian equivalent of an automobile was there, waiting for him, its door invitingly open.
@@ -274,7 +278,8 @@ The Lensman climbed, not easily or joyously, into that grimly forbidding black i
 And it was. The darkness vanished; through the unexplainable perceptive sense of the Rigellian he could “see” everything﻿—he had a practically perfect three-dimensional view of the entire circumambient sphere. He could see both the inside and the outside of the ground car he was in and of the immense spaceship in which he had come to Rigel IV. He could see the bearings and the wrist-pins of the internal-combustion engine of the car, the interior structure of the welds that held the steel plates together, the busy airport outside, and even deep into the ground. He could see and study in detail the deepest-buried, most heavily shielded parts of the atomic engines of the *Chicago*.
 
 ===Chinese===
-也确实好得不能再好。黑暗消失了；借着参宿七人那无从解释的感知觉，他能『看见』一切——他对周遭整个球域握有一幅近乎完美的三维图景。他乘坐的这辆地面车，以及载他来参宿七四号星的那艘巨舰，里里外外都看得分明。他能看见车内燃机的轴承和活塞销，看见把钢板连成一体的焊缝的内部构造，看见外面繁忙的机场，甚至看进地层深处。『芝加哥』号原子引擎埋藏最深、屏蔽最严的各个部件，他也能一一细察。
+
+也确实好得不能再好。黑暗消失了；借着参宿七人那无从解释的感知觉，他能「看见」一切——他对周遭整个球域握有一幅近乎完美的三维图景。他乘坐的这辆地面车，以及载他来参宿七四号星的那艘巨舰，里里外外都看得分明。他能看见车内燃机的轴承和活塞销，看见把钢板连成一体的焊缝的内部构造，看见外面繁忙的机场，甚至看进地层深处。「芝加哥」号原子引擎埋藏最深、屏蔽最严的各个部件，他也能一一细察。
 
 ===Original===
 But he was wasting time. He could also plainly see a deeply-cushioned chair, designed to fit a human body, welded to a stanchion and equipped with half a dozen padded restraining straps. He sat down quickly; strapped himself in.
@@ -316,7 +321,8 @@ The door banged shut with a clangor which burst through spacesuit and earplugs w
 “The vibrations in the atmosphere, from sixteen cycles per second up to about nine or ten thousand.” He explained what a second was. “My nervous system is very sensitive to those vibrations. But I expected them and shielded myself against them as adequately as I could. Nothing can be done about them. Go ahead.”
 
 ===Chinese===
-「就是大气中的振动，从每秒十六周直到大约九千或一万周。」他解释了『秒』是什么。「我的神经系统对那些振动极其敏感。不过我早有预料，也尽了最大可能给自己做了防护。那是没法子的事。只管照常开你的。」
+
+「就是大气中的振动，从每秒十六周直到大约九千或一万周。」他解释了「秒」是什么。「我的神经系统对那些振动极其敏感。不过我早有预料，也尽了最大可能给自己做了防护。那是没法子的事。只管照常开你的。」
 
 ===Original===
 “Atmospheric vibrations? *Atmospheric* vibrations? Atmospheric *vibrations*?” The driver marveled, and concentrated upon this entirely new concept while he﻿—
@@ -368,7 +374,8 @@ The door banged shut with a clangor which burst through spacesuit and earplugs w
 One of the nearby mounds lost its opacity. It was filled with swirling, gyrating bands and streamers of energy so vivid and so solid as to resemble fabric; with wildly hurtling objects of indescribable shapes and contours; with brilliantly flashing symbols which Samms found, greatly to his surprise, made sense﻿—not through the Rigellian’s mind, but through his own Lens:
 
 ===Chinese===
-近旁一座『土丘』褪去了不透明。它里面满是回旋飞卷的能带与能流，鲜明而质实得宛如织物；满是狂乱飞掠、形状轮廓难以名状的物象；满是灿然闪烁的符号——令萨姆斯大吃一惊的是，这些符号竟然看得懂——不是经由参宿七人的心智，而是经由他自己的透镜：
+
+近旁一座「土丘」褪去了不透明。它里面满是回旋飞卷的能带与能流，鲜明而质实得宛如织物；满是狂乱飞掠、形状轮廓难以名状的物象；满是灿然闪烁的符号——令萨姆斯大吃一惊的是，这些符号竟然看得懂——不是经由参宿七人的心智，而是经由他自己的透镜：
 
 ===Original===
 “**Eat Teegmee’s Food!**”
@@ -410,7 +417,8 @@ And then﻿—it chanced to be daylight at the time﻿—Samms saw a tangle of f
 He realized then that through his guide’s sense of perception he had been “seeing” only in shades of gray, that to these people “visible” light differed only in wavelength from any other band of the complete electromagnetic spectrum of vibration.
 
 ===Chinese===
-他这才明白：方才经由向导的感知觉，他一直『看见』的只是浓淡不一的灰影；而对这些人来说，『可见』光同整个电磁振动频谱上其他任何波段的差别，只在波长而已。
+
+他这才明白：方才经由向导的感知觉，他一直「看见」的只是浓淡不一的灰影；而对这些人来说，「可见」光同整个电磁振动频谱上其他任何波段的差别，只在波长而已。
 
 ===Original===
 Strained and tense, the Lensman followed his escort along a narrow catwalk, through a wall upon which riveters and welders were busily at work, into a room practically without walls and ceiled only by story after story of huge I-beams. Yet *this* was the meeting-place; almost a hundred Rigellians were assembled there!
@@ -488,13 +496,15 @@ Samms closed his eyes to the riot of clashing colors, deafened himself by main s
 The meeting was dismissed. The same entity who had been Samms’ chauffeur on the inbound trip drove him back to the *Chicago*, driving as “slowly” and as “carefully” as before. Nor, this time, did the punishment take such toll, even though Samms knew that each terrific lunge and lurch was adding one more bruise to the already much-too-large collection discoloring almost every square foot of his tough hide. He had succeeded, and the thrill of success had its usual analgesic effect.
 
 ===Chinese===
-集会散了。来程中给萨姆斯当过司机的那位存在，又载着他折回『芝加哥』号，开得同来时一样『慢』、一样『小心』。而这一回，这份罪也不那么折磨人了——尽管萨姆斯知道，每一次骇人的猛冲猛拐，都在给那批早已多得离谱、几乎把他硬皮上每一平方英尺都染了色的乌青再添一枚新丁。他成功了，而成功的兴奋自有它一贯的止痛功效。
+
+集会散了。来程中给萨姆斯当过司机的那位存在，又载着他折回「芝加哥」号，开得同来时一样「慢」、一样「小心」。而这一回，这份罪也不那么折磨人了——尽管萨姆斯知道，每一次骇人的猛冲猛拐，都在给那批早已多得离谱、几乎把他硬皮上每一平方英尺都染了色的乌青再添一枚新丁。他成功了，而成功的兴奋自有它一贯的止痛功效。
 
 ===Original===
 The *Chicago*’s captain met him in the airlock and helped him remove his suit.
 
 ===Chinese===
-『芝加哥』号的船长在气闸里迎上他，帮他把航天服卸了下来。
+
+「芝加哥」号的船长在气闸里迎上他，帮他把航天服卸了下来。
 
 ===Original===
 “Are you *sure* you’re all right, Samms?” Winfield was no longer the formal captain, but a friend. “Even though you didn’t call, we were beginning to wonder﻿ ﻿… you look as though you’d been to a Valerian clambake, and I sure as hell don’t like the way you’re favoring those ribs and that left leg. I’ll tell the boys you got back in A-prime shape, but I’ll have the doctors look you over, just to make sure.”

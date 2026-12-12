@@ -1,4 +1,4 @@
-## VIII The Wife Who Did Not Love / VIII 不爱丈夫的妻子
+## VIII The Wife Who Did Not Love / 八　不爱丈夫的妻子
 
 ===Original===
 Mr. Warrell, of the firm of Warrell & Bird, prided himself upon being a man of the world, and was wont to admit, in a mild spirit of boastfulness, in which even middle-aged and respectable gentlemen occasionally indulge, that he had been in some very awkward situations. He had inferred that he had escaped from those situations with some credit to himself.
@@ -16,6 +16,7 @@ A few minutes later Mrs. Cathcart sailed into the drawing-room, a little harder 
 “Well, Warrell,” she said briskly, “what machination of the devil has brought you here? Sit down, won’t you?”
 
 ===Chinese===
+
 沃雷尔-伯德律师事务所（Warrell & Bird）的沃雷尔先生（Mr. Warrell）自诩老于世故，惯于带着一种温和的自夸口气——连体面的中年绅士偶尔也难免沾染——承认自己经历过一些非常棘手的场面。他的言外之意是，他从那些场面里脱身时，还颇给自己挣了几分光彩。
 
 凡是生意兴隆、门庭广开的股票经纪人，迟早都要面对一桩微妙的差事：向某个鲁莽轻率的投机客讲明白，他的钱投得何等鲁莽、冒了多大的风险。
@@ -24,11 +25,11 @@ A few minutes later Mrs. Cathcart sailed into the drawing-room, a little harder 
 
 不动声色的科尔（Cole）放他进门，科尔的脸色随即沉了下来，因为他知道这类来访的分量——仆人们自有那种神秘的法子，能探知主人太太们内心的秘密——沃雷尔先生的到来，通常紧跟着一段紧缩开支、厉行节俭的时期。
 
-“夫人马上见您。”他回来传话道。
+「夫人马上见您。」他回来传话道。
 
 几分钟后，卡思卡特夫人仪态万方地走进客厅，脸色比平日更硬了几分，沃雷尔先生暗想，并纳闷缘故。
 
-“哎呀，沃雷尔，”她干干脆脆地说，“是哪路鬼机灵把你引来的？坐吧？”
+「哎呀，沃雷尔，」她干干脆脆地说，「是哪路鬼机灵把你引来的？坐吧？」
 
 ===Original===
 He seated himself deliberately. He placed his hat upon the floor, and peeling his gloves, deposited them with unnecessary care in the satin-lined interior.
@@ -44,15 +45,16 @@ He knew that Mrs. Cathcart would ordinarily desire nothing better than a tribute
 She nodded.
 
 ===Chinese===
+
 他不慌不忙地落了座。他把帽子搁在地板上，褪下手套，又以那种多余的细致把它们收进帽子里衬着缎子的内膛。
 
-“什么事？”卡思卡特夫人不耐烦地问，“加拿大太平洋铁路股（Canadian Pacifics）又跌了？”
+「什么事？」卡思卡特夫人不耐烦地问，「加拿大太平洋铁路股（Canadian Pacifics）又跌了？」
 
-“还微涨了一点，”沃雷尔先生说，脸上挂着既想安抚又想恭维的笑，“我认为您对加拿大太平洋铁路股的看法十分在理。”
+「还微涨了一点，」沃雷尔先生说，脸上挂着既想安抚又想恭维的笑，「我认为您对加拿大太平洋铁路股的看法十分在理。」
 
 他知道，换作平常，卡思卡特夫人最乐意不过听人称许她的判断力，可这回她把恭维撇在了一边，因为她明白，他绝非大老远从斯罗格莫顿街（Throgmorton Street）赶来，专为说几句夸她眼力的好话。
 
-“我把心里的话全说出来吧，”沃雷尔先生继续道，字斟句酌，并力图摆出一副苦相，好把他的坦白变成看得见摸得着的东西，“您欠我们大约七百镑，卡思卡特夫人。”
+「我把心里的话全说出来吧，」沃雷尔先生继续道，字斟句酌，并力图摆出一副苦相，好把他的坦白变成看得见摸得着的东西，「您欠我们大约七百镑，卡思卡特夫人。」
 
 她点点头。
 
@@ -72,17 +74,18 @@ She nodded.
 He had launched his bombshell.
 
 ===Chinese===
-“你们手里有充足的抵押品嘛。”她说。
 
-“这我明白，”他应道，眼睛望着天花板，“问题在于，您是否准备用实实在在的现金，把我们应收的差额补足。”
+「你们手里有充足的抵押品嘛。」她说。
 
-“这根本不成问题，”她粗声粗气地说，“就我这头而言，我连七百先令也拿不出来。”
+「这我明白，」他应道，眼睛望着天花板，「问题在于，您是否准备用实实在在的现金，把我们应收的差额补足。」
 
-“假如，”沃雷尔先生提议道，目光仍旧上望，“假如我能找到一位买主，愿意出一千镑买下您那条项链——我记得那是您押在我们这里的物件——您意下如何？”
+「这根本不成问题，」她粗声粗气地说，「就我这头而言，我连七百先令也拿不出来。」
 
-“它的价值远不止这个数。”卡思卡特夫人尖刻地说。
+「假如，」沃雷尔先生提议道，目光仍旧上望，「假如我能找到一位买主，愿意出一千镑买下您那条项链——我记得那是您押在我们这里的物件——您意下如何？」
 
-“或许，”对方说，“可我急着别让这事见报。”
+「它的价值远不止这个数。」卡思卡特夫人尖刻地说。
+
+「或许，」对方说，「可我急着别让这事见报。」
 
 他把炸弹投下去了。
 
@@ -100,15 +103,16 @@ She went white.
 He might have added, this good business man, that his insurance policy would not have covered such a loss, for when premiums are adjusted to cover the risk of a stockbroker’s office, they do not as a rule foreshadow the possibility of a jewel robbery.
 
 ===Chinese===
-“你到底是什么意思？”她诘问道，霍然起身，居高临下地怒视着他。
 
-“请别误会，”他赶忙说，“我一句话就能讲清。您的钻石项链被人从我的保险柜里偷走了。”
+「你到底是什么意思？」她诘问道，霍然起身，居高临下地怒视着他。
 
-“偷走了！”
+「请别误会，」他赶忙说，「我一句话就能讲清。您的钻石项链被人从我的保险柜里偷走了。」
+
+「偷走了！」
 
 她的脸刷地白了。
 
-“偷走了，”沃雷尔先生说，“是一伙窃贼干的，过去十二个月里，他们一直在伦敦金融城活动。您瞧，亲爱的卡思卡特夫人，”他继续道，“这对咱们双方都是个尴尬透顶的局面。我不愿让我的客户知道，我收受女士的珠宝作差额抵押；而您呢，”他竟无礼地伸手指了指，以加重语气，“我想，也不愿让您的朋友们知道，您竟然到了要押上那些珠宝的地步。”他耸了耸肩。“当然，我本可以把这事报告警方，发出去一份项链的描述，说不定还能从保险公司把损失追回来，但我不愿那么做。”
+「偷走了，」沃雷尔先生说，「是一伙窃贼干的，过去十二个月里，他们一直在伦敦金融城活动。您瞧，亲爱的卡思卡特夫人，」他继续道，「这对咱们双方都是个尴尬透顶的局面。我不愿让我的客户知道，我收受女士的珠宝作差额抵押；而您呢，」他竟无礼地伸手指了指，以加重语气，「我想，也不愿让您的朋友们知道，您竟然到了要押上那些珠宝的地步。」他耸了耸肩。「当然，我本可以把这事报告警方，发出去一份项链的描述，说不定还能从保险公司把损失追回来，但我不愿那么做。」
 
 这位精明的生意人本可以再补一句：他的保险单根本保不了这种损失，因为保险费既是照股票经纪行所冒的风险核定的，照例不会预见遭珠宝劫案的可能。
 
@@ -128,7 +132,8 @@ She turned upon him with a hard smile.
 “My new son-in-law!” she scoffed. “Good Lord!”
 
 ===Chinese===
-“我情愿自己承担这笔损失，”他继续说，“也就是说，我情愿自己掏腰包，补上一笔合理的数目，既为您，也为我。反过来说，您若不答应我的提议，我便别无选择，只能把这事原原本本、不，*原原本本*，”他加重语气重复道，“报告警方和报馆。您看如何？”
+
+「我情愿自己承担这笔损失，」他继续说，「也就是说，我情愿自己掏腰包，补上一笔合理的数目，既为您，也为我。反过来说，您若不答应我的提议，我便别无选择，只能把这事原原本本、不，*原原本本*，」他加重语气重复道，「报告警方和报馆。您看如何？」
 
 卡思卡特夫人若说实话，本可以承认自己全然没了主意。
 
@@ -136,11 +141,11 @@ She turned upon him with a hard smile.
 
 沃雷尔先生显然想到了它的情感价值，因为他接着说——
 
-“若不是这类珠宝自有情缘在内，我倒可以提议，您那位新姑爷说不定肯补上您的损失。”
+「若不是这类珠宝自有情缘在内，我倒可以提议，您那位新姑爷说不定肯补上您的损失。」
 
 她带着冷硬的笑转向他。
 
-“我那位新姑爷！”她嗤笑道，“老天爷！”
+「我那位新姑爷！」她嗤笑道，「老天爷！」
 
 ===Original===
 Warrell knew Standerton, and regarded him as one of Fortune’s favourites, and was in no doubt as to his financial stability.
@@ -160,21 +165,22 @@ He rose with her, picked up his hat, and exhumed his buried gloves.
 “I am too busy pitying myself,” she said shortly.
 
 ===Chinese===
+
 沃雷尔认得斯坦德顿，把他看作命运的宠儿，对他的财力稳固没有半点怀疑。
 
-这女人话音里的轻蔑叫他大为震动——只有金融城的人听到有人低声质疑绩优股的信用，才会那样震动。
+这女人话音里的轻蔑叫他大为震动——只有伦敦金融城的人听到有人低声质疑绩优股的信用，才会那样震动。
 
 一时间他竟忘了此行的目的。
 
 他本想讨一句解释，但又觉得，卡思卡特夫人的经纪人无权过问她的家务事。
 
-“你可把我害进了一个天大的烂摊子，沃雷尔。”她说着站起身。
+「你可把我害进了一个天大的烂摊子，沃雷尔。」她说着站起身。
 
-他随她起身，拾起帽子，把埋在帽子里的一双又手套了出来。
+他随她起身，拾起帽子，把埋在帽子里的一双手套又掏了出来。
 
-“这实在棘手，”他说，“对您棘手至极，对我自己也棘手至极，亲爱的卡思卡特夫人。我处于这般窘境，您一定会怜悯我的。”
+「这实在棘手，」他说，「对您棘手至极，对我自己也棘手至极，亲爱的卡思卡特夫人。我处于这般窘境，您一定会怜悯我的。」
 
-“我自己还顾不上怜悯自己呢。”她简短地说。
+「我自己还顾不上怜悯自己呢。」她简短地说。
 
 ===Original===
 She sat in the drawing-room alone after the broker’s departure.
@@ -190,13 +196,14 @@ Mrs. Cathcart had referred to it herself in these terms, and an uncomfortable fe
 Mrs. Cathcart shrugged her shoulders. There was nothing to be done; she must trust to luck. She could not imagine that Edith would ever feel the need of the jewel; yet if her husband was poor, and she was obsessed with this absurd sense of loyalty to the man who had deceived her, there might be a remote possibility that from a sheer quixotic desire to help her husband, she would make inquiries as to the whereabouts of the necklace.
 
 ===Chinese===
+
 经纪人走后，她独自坐在客厅里。
 
 她该怎么办？因为沃雷尔不知道的是：那条项链并不是她的。那是老上校当年为女儿重新镶配的一条，并且按父亲遗嘱留给了姑娘。
 
 一个只有母女二人的家庭圈子，对财产行使着公有权利，这在人丁更旺的人家看来也许颇为新奇。伊迪丝虽明知那件首饰是自己的，母亲佩戴它时她却毫无异议，甚至从未暗示过，她宁愿把它归入她自己那点寒酸的首饰收藏。
 
-然而它一直被叫作“伊迪丝的项链”。
+然而它一直被叫作「伊迪丝的项链」。
 
 卡思卡特夫人自己也这么称呼它；而母女失和以来一桩叫人难堪的事，便是这条项链、以及它押在经纪人手里的问题。
 
@@ -213,16 +220,16 @@ She stopped halfway up to allow the maid to overtake her with the letters which 
 The letter dropped from Mrs. Cathcart’s hand. She stood on the stairs transfixed.
 
 ===Chinese===
+
 伊迪丝不是那种人，卡思卡特夫人想。这个念头令人宽慰，她想着上了楼，回自己房间去。
 
 走到半途，她停下来，让端着刚送到的一叠信件的女仆先过去。她微微一怔，认出头一封信上正是女儿的笔迹，便撕开了信封。信很短：——
 
 > 信上写道：
-> “亲爱的妈妈：可否请您安排，把父亲留给我的项链交还给我。如今我觉得，哪怕只为我丈夫的体面着想，我也得摆出些排场来。”
+> 「亲爱的妈妈：可否请您安排，把父亲留给我的项链交还给我。如今我觉得，哪怕只为我丈夫的体面着想，我也得摆出些排场来。」
 
 信从卡思卡特夫人手里飘落。她僵立在楼梯上。
 
----
 ===Original===
 Edith Standerton was superintending the arrangement of the lunch table when her husband came in. Life had become curiously systematised in the St. John’s Wood house.
 
@@ -235,7 +242,8 @@ They were strangers, and every day taught each something about the other. Gilber
 She, for her part, had found a force she had not reckoned on, a vitality and a doggedness of purpose which she had never seen before their marriage. He could be entertaining, too, in the rare intervals when they were alone together. He was a traveller, had visited Persia, Arabia, and the less known countries of Eastern Asia.
 
 ===Chinese===
-丈夫进门时，伊迪丝·斯坦德顿正照管着午餐桌的摆设。圣约翰林（St. John’s Wood）这座宅子里的日子，已经变得井井有条得离奇。
+
+丈夫进门时，伊迪丝·斯坦德顿正照管着午餐桌的摆设。圣约翰林（St. John's Wood）这座宅子里的日子，已经变得井井有条得离奇。
 
 这两个年轻人从前谁也不曾想到，竟能像如今这样共同生活：和和美美，彼此体恤，却显然没有一丝爱的迹象，双方都不露半点柔情。
 
@@ -257,11 +265,12 @@ It piqued her too, after a while, that he should have any secrets from her—a s
 Though they had not achieved the friendly and peculiar relationship of man and wife, there had grown up between them a friendship which the girl told herself (and did her best to believe) was of a more enduring character than that which marriage qua marriage could produce. It was a comradeship in which much was taken for granted; she took for granted that he loved her, and entered into the marriage with no other object. That was a comforting basis for friendship with any woman.
 
 ===Chinese===
+
 她从未再提起那个可怕的婚礼之夜发生的事。这一点上，她的判断或许出了岔子。她见过一张美得出奇的琴手的脸，而她对这个细枝末节也许过分留意了。丈夫心底某处藏着一个秘密，那秘密是什么，她只能猜。她猜它多少与某个女人有牵连——这话说出来的，是她身上女人的那一面。
 
 无论对丈夫，还是对那个在新婚之夜借小提琴颤动的琴弦传递消息的无名氏，她都不怀怨怼。
 
-只是，她对自己说，这事“蹊跷”。她想知道究竟。她有着年轻人健康的好奇。真相也许会让她震惊，也许会让她对那个她冠着其姓的男人怀起不灭的鄙夷，可她还是想知道。
+只是，她对自己说，这事「蹊跷」。她想知道究竟。她有着年轻人健康的好奇。真相也许会让她震惊，也许会让她对那个她冠着其姓的男人怀起不灭的鄙夷，可她还是想知道。
 
 过了一阵，连他竟对她保有秘密这一点也激恼了她——想想两人之间那层异乎寻常的关系，这心态未免古怪，却也全然可以理解。
 
@@ -277,13 +286,14 @@ There is no man or woman in the world who does not think that the chance in a mi
 Plato may have stopped dead in his conduct of other friendships, his philosophies may have frizzled hopelessly and helplessly, and have been evaporated to thin vapour before the fire of natural love. A thousand witnesses may rise to testify to the futility of friendship in two people of opposite sex, but there always is the “you” and the “me” in the world, who defies experience, and comes with sublime faith to show how different will be the result to that which has attended all previous experiments.
 
 ===Chinese===
+
 他这一边则想当然地认为，她的灵魂不屑于欺骗，她为人坦荡，尽管她的坦荡几乎把他伤到死。他在其中察觉出一种对自己异乎寻常的敬重，虽说在他更讲逻辑的时刻，他会争辩说她对任何男人都会同样磊落。
 
 她自己则往这份友谊里织进了一种奇特的、无性的罗曼司——说它无性，是因为她自以为在其中看见了一个大功告成的理想，古往今来的青年都曾向它攀登，却无一人功成名就。
 
 世上无论男女，没有一个不觉得那百万分之一的机缘可能落在自己头上；没有一个人生性自卑到不肯相信，冥冥中为自己造出了那万般铁律之外的例外。
 
-柏拉图（Plato）主持别的友谊时说不定也栽过跟头，他的哲学也许曾在天性的爱火面前无可奈何地烤得噼啪作响、蒸腾成薄雾。一千名证人可以起立作证，异性二人之间的友谊终归徒劳，可世上永远有那么一个“你”、一个“我”，蔑视一切前车之鉴，怀着崇高的信心前来证明：落到自己头上的结局，将与以往一切实验的结局截然不同。
+柏拉图（Plato）主持别的友谊时说不定也栽过跟头，他的哲学也许曾在天性的爱火面前无可奈何地烤得噼啪作响、蒸腾成薄雾。一千名证人可以起立作证，异性二人之间的友谊终归徒劳，可世上永远有那么一个「你」、一个「我」，蔑视一切前车之鉴，怀着崇高的信心前来证明：落到自己头上的结局，将与以往一切实验的结局截然不同。
 
 ===Original===
 As she told herself, if there had been the slightest spark of love in her bosom for this young man who had come into her life with some suddenness, and had gone out in a sense so violently, only to return in another guise, if there had been the veriest smouldering ember of the thing called love in her heart, she would have been jealous, just a little jealous, of the interests which drew him away from her every night, and often brought him home when the grey dawn was staining the blue of the East.
@@ -353,19 +363,20 @@ He looked up with a start.
 “Any friends you have,” she said, “that rather nice man Mr. Frankfort, and—Who else?” she asked.
 
 ===Chinese===
-吉尔伯特一上午都在外面，从金融城回来时面有倦色。
 
-彼此交换一个微笑——一方略牵强、略冷硬，另一方略怅惘、略感伤——已成为两人例行的寒暄；那句“昨晚睡得好吗”也是一样，谁先想起这句别开生面的问话，它便归谁所有。
+吉尔伯特一上午都在外面，从伦敦金融城回来时面有倦色。
+
+彼此交换一个微笑——一方略牵强、略冷硬，另一方略怅惘、略感伤——已成为两人例行的寒暄；那句「昨晚睡得好吗」也是一样，谁先想起这句别开生面的问话，它便归谁所有。
 
 正吃着午饭，她忽然问——
 
-“你想让我办个晚宴吗？”
+「你想让我办个晚宴吗？」
 
 他一怔，抬起头来。
 
-“办晚宴！”他不肯相信似的说，随即看见她的脸沉了下去，多少意识到她此举也许是一种牺牲，便又添了一句：“我看这主意好极了。你想请谁？”
+「办晚宴！」他不肯相信似的说，随即看见她的脸沉了下去，多少意识到她此举也许是一种牺牲，便又添了一句：「我看这主意好极了。你想请谁？」
 
-“你有什么朋友就请谁，”她说，“那位挺不错的弗兰克福特先生（Mr. Frankfort），还有——还有谁？”她问。
+「你有什么朋友就请谁，」她说，「那位挺不错的弗兰克福特先生（Mr. Frankfort），还有——还有谁？」她问。
 
 ===Original===
 He smiled a little grimly.
@@ -385,21 +396,22 @@ He looked at her curiously.
 “Why did you say that so queerly?”
 
 ===Chinese===
+
 他笑得有几分冷。
 
-“我看，那位挺不错的弗兰克福特先生差不多就耗尽了我朋友的全部存货，”他轻笑着说，“咱们还可以请沃雷尔。”
+「我看，那位挺不错的弗兰克福特先生差不多就耗尽了我朋友的全部存货，」他轻笑着说，「咱们还可以请沃雷尔。」
 
-“沃雷尔是谁？哦，我知道了，”她赶忙说，“他是母亲的经纪人。”
+「沃雷尔是谁？哦，我知道了，」她赶忙说，「他是母亲的经纪人。」
 
 他好奇地看着她。
 
-“你母亲的经纪人，”他缓缓重复了一遍，“真是他？”
+「你母亲的经纪人，」他缓缓重复了一遍，「真是他？」
 
-“怎么了？”她问。
+「怎么了？」她问。
 
-“什么怎么了？”他避而不答。
+「什么怎么了？」他避而不答。
 
-“你说这话怎么那么怪？”
+「你说这话怎么那么怪？」
 
 ===Original===
 “I did not know that I did,” he said carelessly, “only somehow one doesn’t associate your mother with a broker. Yet I suppose she finds an agent necessary in these days. You see, he is my broker too.”
@@ -417,19 +429,20 @@ She looked up, her eyes filled with tears.
 “Please do not be horrid,” she said. “You know that is impossible.”
 
 ===Chinese===
-“我不知道我说得怪，”他漫不经心地说，“只是不知怎么，人们想不到你母亲会跟经纪人打交道。不过我想，如今她也少不了要有个代理。你要知道，他也是我的经纪人。”
 
-“还有谁？”她问。
+「我不知道我说得怪，」他漫不经心地说，「只是不知怎么，人们想不到你母亲会跟经纪人打交道。不过我想，如今她也少不了要有个代理。你要知道，他也是我的经纪人。」
 
-“我娘家这一头嘛，”他佯装郑重地说，“我想不出一个人。你母亲怎么样？”
+「还有谁？」她问。
 
-“我可以请一两位好人选。”她没接这个话茬，继续说。
+「我家亲戚这一头嘛，」他佯装郑重地说，「我想不出一个人。你母亲怎么样？」
 
-“你母亲怎么样？”他又说了一遍。
+「我可以请一两位好人选。」她没接这个话茬，继续说。
+
+「你母亲怎么样？」他又说了一遍。
 
 她抬起头，眼里噙满了泪。
 
-“请别这么刻薄，”她说，“你知道那是不可能的。”
+「请别这么刻薄，」她说，「你知道那是不可能的。」
 
 ===Original===
 “Not at all,” he answered cheerfully. “I made the suggestion in all good faith; I think it is a good one. After all, there is no reason why this absurd quarrel should go on. I admit I felt very sore with her; but then I even felt sore with you!”
@@ -447,19 +460,20 @@ He spoke half to himself, though he looked at the girl. It seemed to her that he
 “None,” he said. His tone was a little louder than usual, it was almost defiant. “I am speaking hypothetically.
 
 ===Chinese===
-“一点也不刻薄，”他轻快地答道，“我这提议是一片诚意；我看这是个好主意。说到底，这场荒唐的龃龉没有理由拖下去。我承认我曾对她深怀怨气；可那时候我连你都有怨气呢！”
+
+「一点也不刻薄，」他轻快地答道，「我这提议是一片诚意；我看这是个好主意。说到底，这场荒唐的龃龉没有理由拖下去。我承认我曾对她深怀怨气；可那时候我连你都有怨气呢！」
 
 他望着她，目光并不苛刻。
 
-“那怨气正在慢慢消散。”他说。
+「那怨气正在慢慢消散。」他说。
 
 这话半是对自己说的，虽然他望着姑娘。在她听来，他是在力图说服自己去相信一件他自己也不全信的事。
 
-“真不可思议，”他说，“一旦真正的大难临头，那些小事、小烦忧、招人不痛快的小由头，便统统不见了。”
+「真不可思议，」他说，「一旦真正的大难临头，那些小事、小烦忧、招人不痛快的小由头，便统统不见了。」
 
-“你的大难是什么？”她问，敏捷地抓住他在那一失防的瞬间送上门的破绽。
+「你的大难是什么？」她问，敏捷地抓住他在那一失防的瞬间送上门的破绽。
 
-“没有什么。”他说。嗓门比平时高了些，几乎带着挑衅。“我是打比方。
+「没有什么。」他说。嗓门比平时高了些，几乎带着挑衅。「我是打比方。
 
 ===Original===
 “I have no trouble save the very obvious troubles of life,” he went on. “You were a trouble to me for quite a little time, but you are not any more.”
@@ -473,15 +487,16 @@ He shook his head.
 “I do not think you have,” he said, “not the hash that you imagine. Other circumstances have conspired to disfigure what was a pleasant outlook. It is unfortunate that our marriage has not proved to be all that I dreamt it would be, but then dreams are very unstable foundations to the fabric of life. You would not think that I was a dreamer, would you?” he said quickly with that ready smile of his, those eyes that creased into little lines at the corners. “You would not imagine me as a romancist, though I am afraid I was.”
 
 ===Chinese===
-“我除了人生在世明摆着的那些烦难，别无烦恼，”他继续道，“你曾叫我烦心了好一阵子，如今可不了。”
 
-“你说这话我很高兴，”她轻声说，“我想和你做真正的好朋友，吉尔伯特——我想做你真正的好朋友。恐怕我把你的生活搞得一团糟了。”
+「我除了人生在世明摆着的那些烦难，别无烦恼，」他继续道，「你曾叫我烦心了好一阵子，如今可不了。」
+
+「你说这话我很高兴，」她轻声说，「我想和你做真正的好朋友，吉尔伯特——我想做你真正的好朋友。恐怕我把你的生活搞得一团糟了。」
 
 她已从桌边起身，站着俯视他。
 
 他摇了摇头。
 
-“我不这么认为，”他说，“不是你想象的那种糟。是别的境遇串通起来，把本来不错的景致毁了。我们的婚姻结果不是我梦寐的那样，这固然不幸，可梦想本来就是生活大厦极不牢靠的地基。你看不出我是个爱做梦的人吧？”他飞快地说了一句，脸上挂着那副现成的笑，眼角漾起细纹。“你也想不到我是个好空想的人吧，可惜我从前正是。”
+「我不这么认为，」他说，「不是你想象的那种糟。是别的境遇串通起来，把本来不错的景致毁了。我们的婚姻结果不是我梦寐的那样，这固然不幸，可梦想本来就是生活大厦极不牢靠的地基。你看不出我是个爱做梦的人吧？」他飞快地说了一句，脸上挂着那副现成的笑，眼角漾起细纹。「你也想不到我是个好空想的人吧，可惜我从前正是。」
 
 ===Original===
 “You are, you mean,” she corrected.
@@ -503,21 +518,22 @@ She pressed her lips together, and for one moment felt a wave of unreasoning ang
 He waited until he heard the door close in her room above, and then he went out with a little smile in which there were tears almost, but in which there was no merriment.
 
 ===Chinese===
-“你是说‘如今还是’。”她纠正道。
+
+「你是说『如今还是』。」她纠正道。
 
 他对此未作回答。
 
 晚宴的事是后来又提起的，那时他正准备出门。
 
-“你大概不愿留下来商量商量吧。”她怯怯地提议。
+「你大概不愿留下来商量商量吧。」她怯怯地提议。
 
 他犹豫了一下。
 
-“再没有比这更合我心意的了，”他说，“只是”——他看了看表。
+「再没有比这更合我心意的了，」他说，「只是」——他看了看表。
 
 她抿紧嘴唇，有一瞬间感到一阵无名火掠过全身。这当然荒唐，他每到这个时辰总要出门，实在没有理由让他留下。
 
-“咱们改天再商量吧。”她冷冷地说，撂下他便走，再没多说一个字。
+「咱们改天再商量吧。」她冷冷地说，撂下他便走，再没多说一个字。
 
 他等到听见楼上她房门关上，才出门去，唇边挂着一丝笑，那笑里几乎含着泪，却没有半分欢意。
 
@@ -531,13 +547,14 @@ Edith heard of her mother’s arrival without surprise. She supposed that Mrs. C
 Mrs. Cathcart was coolness itself. You might have thought that never a scene had occurred between these two women which could be remembered with unkindliness. No reference was made to the past, and Edith was glad.
 
 ===Chinese===
+
 他离开宅子的时机再巧不过；再多耽搁五分钟，他就会撞上他的岳母。
 
-卡思卡特夫人已打定主意图个“坦白”，亲自登门来招认。她想，把吉尔伯特调开的是一番仁慈的天意；进了宅子不到四分钟，她便查明他出了门——用的法子再简单不过：径直问吉尔伯特的仆人，主人可在家里。
+卡思卡特夫人已打定主意图个「坦白」，亲自登门来招认。她想，把吉尔伯特调开的是一番仁慈的天意；进了宅子不到四分钟，她便查明他出了门——用的法子再简单不过：径直问吉尔伯特的仆人，主人可在家里。
 
 伊迪丝听说母亲到了，并不惊讶。她猜想卡思卡特夫人是来把项链交还合法物主的。下楼迎母亲时，她良心上有些刺刺然：她的索求岂不是太唐突了！她是个心地柔软的人，对长辈自有一份合宜的天性之爱。唯恐伤了母亲的感情、而这伤痕又会在会面时流露出来，推开客厅门时，她心里微微发紧。
 
-卡思卡特夫人淡定了极处。你简直会以为，这两个女人之间从不曾发生过任何可以记恨的龃龉。往事一概不提，伊迪丝乐得如此。
+卡思卡特夫人淡定到了极处。你简直会以为，这两个女人之间从不曾发生过任何可以记恨的龃龉。往事一概不提，伊迪丝乐得如此。
 
 ===Original===
 It was not her desire that she should live on bad terms with her mother. She understood her too well, which was unfortunate for both, and it would be all the happier for them if they could maintain some pretence of friendship.
@@ -553,15 +570,16 @@ Mrs. Cathcart came straight to the point.
 Edith made no reply. It was useless to argue with her mother. Mrs. Cathcart had a quality which is by no means rare in the total of human possessions, the quality of putting other people in the wrong.
 
 ===Chinese===
+
 她并不愿同母亲势不两立地过日子。她太了解母亲了——这对双方都是不幸——倘若两人能维持几分友谊的表面，彼此都好过得多。
 
 卡思卡特夫人开门见山。
 
-“我想你知道我为什么来。”寒暄过后，她说。
+「我想你知道我为什么来。」寒暄过后，她说。
 
-“我猜您把项链带来了。”姑娘微笑着说。“您别以为我要项链是刻薄，可我觉得，我总得为吉尔伯特做点什么。”
+「我猜您把项链带来了。」姑娘微笑着说。「您别以为我要项链是刻薄，可我觉得，我总得为吉尔伯特做点什么。」
 
-“我看你写头一封信，本可以挑个别的话题，”年长的女人冷冷地说，“不过也罢——”
+「我看你写头一封信，本可以挑个别的话题，」年长的女人冷冷地说，「不过也罢——」
 
 伊迪丝没有作声。同母亲争辩是无用的。卡思卡特夫人具有一种品质——在人类的全部家当里绝不罕见——把别人置于理亏之地的品质。
 
@@ -581,19 +599,20 @@ Mrs. Cathcart carefully avoided her eyes.
 “I made a loss of seven hundred pounds with a firm of stockbrokers,” Mrs. Cathcart continued, “and I deposited your necklace with the firm as security.” The girl gasped. “I intended, of course, redeeming it, but an unfortunate thing happened—the safe was burgled and the necklace was stolen.”
 
 ===Chinese===
-“我尤其抱歉的是，”卡思卡特夫人继续道，“我眼下没法把项链还给你。”
+
+「我尤其抱歉的是，」卡思卡特夫人继续道，「我眼下没法把项链还给你。」
 
 姑娘惊愕地瞪着母亲。
 
-“哎呀！您这话究竟是什么意思，妈妈？”她问。
+「哎呀！您这话究竟是什么意思，妈妈？」她问。
 
 卡思卡特夫人小心地避开她的目光。
 
-“我在证券交易所赔了钱，”她说，“你想必知道，你父亲留给我们的钱刚够饿不死，你享用过的种种奢华、种种舒适，全是我一人操持出来的？加拿大太平洋铁路股上，我赔了一大笔。”她直截了当地说。
+「我在证券交易所赔了钱，」她说，「你想必知道，你父亲留给我们的钱刚够饿不死，你享用过的种种奢华、种种舒适，全是我一人操持出来的？加拿大太平洋铁路股上，我赔了一大笔。」她直截了当地说。
 
-“然后呢？”姑娘问，不知道下文是什么，又怕是最坏的。
+「然后呢？」姑娘问，不知道下文是什么，又怕是最坏的。
 
-“我在一家股票经纪行赔了七百镑，”卡思卡特夫人继续道，“便把你那条项链押给了那家商行作担保。”姑娘倒抽一口气。“我当然本想赎回来的，不料出了岔子——保险柜遭了贼，项链被偷走了。”
+「我在一家股票经纪行赔了七百镑，」卡思卡特夫人继续道，「便把你那条项链押给了那家商行作担保。」姑娘倒抽一口气。「我当然本想赎回来的，不料出了岔子——保险柜遭了贼，项链被偷走了。」
 
 ===Original===
 Edith Standerton stared at the other.
@@ -607,11 +626,12 @@ She did not criticise her mother or offer any opinion upon the impropriety of of
 Such criticism would have been wasted, and the effort would have been entirely superfluous.
 
 ===Chinese===
+
 伊迪丝·斯坦德顿盯着对方。
 
 项链的事并不太让她烦心，可她如今才明白，自己原先对它的指望比想象的大。那是防备坏日子的一点储备，倘若吉尔伯特说的是实话，坏日子随时可能来。
 
-“没法的事。”她说。
+「没法的事。」她说。
 
 她没有责难母亲，也没有对拿别人的财物作押品抵债这桩不体面事发表任何意见。
 
@@ -631,11 +651,12 @@ Mrs. Cathcart shot a swift glance at her.
 Had that infernal Warrell been communicating with her? She knew that Warrell was a friend of Edith’s husband. It would be iniquitous of him if he had.
 
 ===Chinese===
-“那么，”卡思卡特夫人问，“你有什么话说？”
+
+「那么，」卡思卡特夫人问，「你有什么话说？」
 
 姑娘耸了耸肩。
 
-“我能说什么呢，妈妈？东西丢了，就此了结。那家商行提出赔偿没有？”
+「我能说什么呢，妈妈？东西丢了，就此了结。那家商行提出赔偿没有？」
 
 她这问题问得无心：一个念头偶然飘过，也许还能从残局里挽回点什么。
 
@@ -659,19 +680,20 @@ The girl was startled, she had no idea the necklace was of that value.
 “That means, of course,” Mrs. Cathcart hastened to explain, “seven hundred pounds out of my pocket and three hundred pounds from the broker.”
 
 ===Chinese===
-“赔偿倒是提了些，”她漫不经心地答道，“少得可怜；事情还没了结，有了进展我再告诉你。”
 
-“他们提出多少赔偿？”伊迪丝问。
+「赔偿倒是提了些，」她漫不经心地答道，「少得可怜；事情还没了结，有了进展我再告诉你。」
+
+「他们提出多少赔偿？」伊迪丝问。
 
 卡思卡特夫人迟疑了一下。
 
-“一千镑。”她勉勉强强地说。
+「一千镑。」她勉勉强强地说。
 
-“一千镑！”
+「一千镑！」
 
 姑娘吃了一惊，她全然不知项链值这个价。
 
-“这当然意味着，”卡思卡特夫人赶忙解释，“七百镑出自我的腰包，三百镑出经纪人的腰包。”
+「这当然意味着，」卡思卡特夫人赶忙解释，「七百镑出自我的腰包，三百镑出自经纪人的腰包。」
 
 ===Original===
 The girl smiled inwardly. “Seven hundred pounds from my pocket” meant, “if you ask for the full value you will rob me.”
@@ -687,15 +709,16 @@ The girl shook her head.
 Here was the new Edith with a vengeance. Mrs. Cathcart stared at her.
 
 ===Chinese===
-姑娘心里暗笑。“七百镑出自我腰包”，意思是“你若按全价索偿，便是敲我的竹杠”。
 
-“那三百镑是应得的。我看那笔钱最好归我。”
+姑娘心里暗笑。「七百镑出自我腰包」，意思是「你若按全价索偿，便是敲我的竹杠」。
 
-“等一等再说，”卡思卡特夫人说，“他们也许能把项链追回来；反正他们要我对项链作一番描述。你看呢？”
+「那三百镑是应得的。我看那笔钱最好归我。」
+
+「等一等再说，」卡思卡特夫人说，「他们也许能把项链追回来；反正他们要我对项链作一番描述。你看呢？」
 
 姑娘摇头。
 
-“我不希望那样。”她平静地说。“到时候免不了盘问，我不愿让人知道项链是我的，也不愿让人知道我母亲拿它抵了债。”
+「我不希望那样。」她平静地说。「到时候免不了盘问，我不愿让人知道项链是我的，也不愿让人知道我母亲拿它抵了债。」
 
 好一个脱胎换骨的伊迪丝。卡思卡特夫人瞪视着她。
 
@@ -711,15 +734,16 @@ Here was the new Edith with a vengeance. Mrs. Cathcart stared at her.
 “You must have very pleasant evenings,” said the elder woman dryly. She rose to go, looking at her watch. “I am sorry I cannot stay,” she said, “but I am dining with some people. I suppose you would not like to come along? It is quite an informal affair; as a matter of fact, the invitation included you.”
 
 ===Chinese===
-“伊迪丝，”她正色道，“这话听着有点放肆。”
 
-“也许是的，妈妈，”姑娘说，“可我有什么办法？我有什么可说？你我心里都有数：项链被偷了，也许永远追不回来，我可不打算为了一线渺茫的指望——夺回一件这会儿多半已经进了熔炉、宝石四散的首饰——就把我自己的损失、或是您的短处张扬出去。”
+「伊迪丝，」她正色道，「这话听着有点放肆。」
 
-“你对珠宝和珠宝窃贼倒懂得不少，”母亲微微讥讽道，“是吉尔伯特给你长了见识？”
+「也许是的，妈妈，」姑娘说，「可我有什么办法？我有什么可说？你我心里都有数：项链被偷了，也许永远追不回来，我可不打算为了一线渺茫的指望——夺回一件这会儿多半已经进了熔炉、宝石四散的首饰——就把我自己的损失、或是您的短处张扬出去。」
 
-“说来也怪，正是他，”女儿平静地说，“我们谈许多稀奇的事。”
+「你对珠宝和珠宝窃贼倒懂得不少，」母亲微微讥讽道，「是吉尔伯特给你长了见识？」
 
-“你们的晚上一定过得很快活。”年长的女人干巴巴地说。她看看表，起身告辞。“很抱歉不能久留，”她说，“我在人家家里吃晚饭。你大概不愿同去？很随便的场合；说实在的，请帖上也写着你。”
+「说来也怪，正是他，」女儿平静地说，「我们谈许多稀奇的事。」
+
+「你们的晚上一定过得很快活。」年长的女人干巴巴地说。她看看表，起身告辞。「很抱歉不能久留，」她说，「我在人家家里吃晚饭。你大概不愿同去？很随便的场合；说实在的，请帖上也写着你。」
 
 ===Original===
 “And Gilbert?” asked the girl.
@@ -737,19 +761,20 @@ The girl drew herself up stiffly, and the elder woman saw a storm gathering in h
 “You have no right to speak,” said the girl angrily, “it is disgraceful of you. You have made your mistake, and you must abide by the consequence. I also have made a mistake, and I cheerfully accept my lot. If it hurts you that I am married to a man who despises me, how much more do you think it hurts me?”
 
 ===Chinese===
-“那吉尔伯特呢？”姑娘问。
+
+「那吉尔伯特呢？」姑娘问。
 
 妇人微微一笑。
 
-“不，请帖上恰恰没有吉尔伯特，”她说，“我已经讲得相当明白：只要有你丈夫在座的场合，请我就不必了。”
+「不，请帖上恰恰没有吉尔伯特，」她说，「我已经讲得相当明白：只要有你丈夫在座的场合，请我就不必了。」
 
 姑娘僵硬地挺直了身子，年长的妇人看见她眼中风暴聚拢。
 
-“我不太明白您的意思。您是说，您在伦敦到处讲我丈夫的坏话？”
+「我不太明白您的意思。您是说，您在伦敦到处讲我丈夫的坏话？」
 
-“当然讲过，”卡思卡特夫人一副凛然的样子，“在不在伦敦到处讲我不知道，但对我的至交们讲过，他们自然关心我的事。”
+「当然讲过，」卡思卡特夫人一副凛然的样子，「在不在伦敦到处讲我不知道，但对我的至交们讲过，他们自然关心我的事。」
 
-“您没有权利这样说，”姑娘怒道，“您这样做太不体面了。您铸成了您的错，就得承担后果。我也铸成了我的错，我心甘情愿领受我的命。倘若我嫁给一个鄙视我的男人伤了您的心，您想这伤我有多深？”
+「您没有权利这样说，」姑娘怒道，「您这样做太不体面了。您铸成了您的错，就得承担后果。我也铸成了我的错，我心甘情愿领受我的命。倘若我嫁给一个鄙视我的男人伤了您的心，您想这伤我有多深？」
 
 ===Original===
 Mrs. Cathcart laughed.
@@ -761,15 +786,14 @@ Mrs. Cathcart laughed.
 It needed only this to hasten Mrs. Cathcart’s departure, and Edith was left alone.
 
 ===Chinese===
+
 卡思卡特夫人笑了。
 
-“我向你担保，”她微笑道，“夜里搅扰我的念头虽多，‘你丈夫不怎么爱你’这一条可不在其列；真正叫我带着一身恶感惊醒的，是明知他根本不是我料想的那位阔人，而实际上身无分文。是什么疯症诱使他丢下外交部差事的？”
+「我向你担保，」她微笑道，「夜里搅扰我的念头虽多，『你丈夫不怎么爱你』这一条可不在其列；真正叫我带着一身恶感惊醒的，是明知他根本不是我料想的那位阔人，而实际上身无分文。是什么疯症诱使他丢下外交部差事的？」
 
-“您最好去问他，”姑娘恶狠狠地说，“他过一会儿就回来了。”
+「您最好去问他，」姑娘恶狠狠地说，「他过一会儿就回来了。」
 
 只这一句，便催得卡思卡特夫人赶紧告辞，伊迪丝独自留了下来。
-
----
 
 ===Original===
 Edith dined alone that night.
@@ -809,11 +833,12 @@ Outside the window Edith could hear the sound of music, a gentle, soft cadence o
 She rose from the table, walked across to the window and pulled aside the blinds. Outside a girl was playing a violin. In the light which a street lamp afforded Edith recognised the player of the “Melody in F.”
 
 ===Chinese===
+
 她手边的桌上摊着一本书，却一页也不曾翻动。女仆正撤下热盘，伊迪丝·斯坦德顿猛然抬头。
 
-“什么事？”她说。
+「什么事？」她说。
 
-“什么，夫人？”女仆问。
+「什么，夫人？」女仆问。
 
 窗外，伊迪丝听得见乐声，一缕轻柔婉转的音调，一声细小的、如歌的悲鸣。
 

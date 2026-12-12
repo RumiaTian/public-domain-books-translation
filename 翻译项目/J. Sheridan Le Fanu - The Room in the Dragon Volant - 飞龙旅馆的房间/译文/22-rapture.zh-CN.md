@@ -48,9 +48,10 @@ A shadow from within fell upon the blind; it was drawn aside, and as I ascended 
 Never did she look so beautiful. My love rose to passionate enthusiasm. I only wished there were some real danger in the adventure worthy of such a creature. When the first tumultuous greeting was over, she made me sit beside her on a sofa. There we talked for a minute or two. She told me that the Count had gone, and was by that time more than a mile on his way, with the funeral, to Père la Chaise. Here were her diamonds. She exhibited, hastily, an open casket containing a profusion of the largest brilliants.
 
 ===Chinese===
+
 窗里的光清亮、柔和而稳定地燃着。石柱衬着它显出黑色的轮廓。我一面凝望信号，一面喃喃说着炽热的情话，把钱箱夹在腋下，大步流星地走向拉卡尔克城堡。没有一点灯火或人气的迹象，没有人声，没有脚步，没有犬吠，显示有被打搅之虞。一幅窗帘垂着；走近那扇高窗时，我发现有六级台阶直上窗前，一扇权当门用的大格子窗敞开着。
 
-里面的一道影子投在窗帘上；窗帘拉开了，我拾级而上时，一个温柔的声音喃喃道——"理查德，最亲爱的理查德，来呀，哦！来呀！我盼这一刻盼得多么苦啊？"
+里面的一道影子投在窗帘上；窗帘拉开了，我拾级而上时，一个温柔的声音喃喃道——「理查德，最亲爱的理查德，来呀，哦！来呀！我盼这一刻盼得多么苦啊？」
 
 她从没有像此刻这样美。我的爱意涨成炽烈的狂热。我只恨这场冒险里没有一个配得上这样一位尤物的真实危险。最初那阵激动的问候过后，她让我在她身边的沙发上坐下。我们在那里谈了一两分钟。她告诉我，伯爵已经动身，此刻已随着送葬的队伍，在去拉雪兹神父公墓的路上走出一英里开外了。她的钻石在这里。她匆匆展示了一只敞开的珠匣，里面满满盛着成堆最大颗的闪亮钻石。
 
@@ -72,21 +73,22 @@ Never did she look so beautiful. My love rose to passionate enthusiasm. I only w
 “Yes, certainly; I received it today,” I answered, perhaps showing a little surprise in my face, “I counted it, of course, on drawing it from my bankers.”
 
 ===Chinese===
-"这是什么？"她问。
 
-"一只箱子，装着三万英镑的钱，"我答道。
+「这是什么？」她问。
 
-"什么！这么多钱？"她叫道。
+「一只箱子，装着三万英镑的钱，」我答道。
 
-"一个苏也不少。"
+「什么！这么多钱？」她叫道。
 
-"有这些在这儿，带这么多来岂不是多余，"她说着，抚了抚她的钻石。"你若肯让我供养我们两个一阵子，哪怕是暂时的，那才是你的体贴呢。那会让我比现在还幸福。"
+「一个苏也不少。」
 
-"最亲爱的、慷慨的天使！"我的夸张台词便是如此。"你忘了，我们可能得长久地隐瞒行踪，也未必能与任何人安全地通信。"
+「有这些在这儿，带这么多来岂不是多余，」她说着，抚了抚她的钻石。「你若肯让我供养我们两个一阵子，哪怕是暂时的，那才是你的体贴呢。那会让我比现在还幸福。」
 
-"那么这大笔钱就在这里了——你确定吗；你点过数吗？"
+「最亲爱的、慷慨的天使！」我的夸张台词便是如此。「你忘了，我们可能得长久地隐瞒行踪，也未必能与任何人安全地通信。」
 
-"是的，当然；我今天才拿到手，"我答道，脸上也许露出一点诧异，"从银行家那里提出来的时候，我自然点过了。"
+「那么这大笔钱就在这里了——你确定吗；你点过数吗？」
+
+「是的，当然；我今天才拿到手，」我答道，脸上也许露出一点诧异，「从银行家那里提出来的时候，我自然点过了。」
 
 ===Original===
 “It makes me feel a little nervous, travelling with so much money; but these jewels make as great a danger; *that* can add but little to it. Place them side by side; you shall take off your great coat when we are ready to go, and with it manage to conceal these boxes. I should not like the drivers to suspect that we were conveying such a treasure. I must ask you now to close the curtains of that window, and bar the shutters.”
@@ -106,19 +108,20 @@ She opened the door and looked in.
 She left the room with a gesture of caution.
 
 ===Chinese===
-"带着这么多钱赶路，我心里有点发慌；可这些珠宝招来的风险也一样大；这点钱添上去也多不了几分。把它们并排放好；等我们动身时你把大衣脱下来，用它把这几只匣子掩起来。我可不愿叫车夫们疑心我们运着这样一笔财宝。现在我要请你放下那扇窗的窗帘，闩上百叶窗。"
+
+「带着这么多钱赶路，我心里有点发慌；可这些珠宝招来的风险也一样大；这点钱添上去也多不了几分。把它们并排放好；等我们动身时你把大衣脱下来，用它把这几只匣子掩起来。我可不愿叫车夫们疑心我们运着这样一笔财宝。现在我要请你放下那扇窗的窗帘，闩上百叶窗。」
 
 我刚做完这些，房门上便响起了叩门声。
 
-"我知道这是谁，"她悄声对我说。
+「我知道这是谁，」她悄声对我说。
 
 我看她并不惊慌。她轻步走到门边，跟着是一分钟的窃窃私语。
 
-"是我那可靠的贴身女仆，她同我们一起走。她说不到十分钟以后走不保险。她正往隔壁房间送咖啡来。"
+「是我那可靠的贴身女仆，她同我们一起走。她说不到十分钟以后走不保险。她正往隔壁房间送咖啡来。」
 
 她推开门往里看。
 
-"我得嘱咐她别带太多行李。她这人就是古怪！别跟来——站在原地——最好别让她瞧见你。"
+「我得嘱咐她别带太多行李。她这人就是古怪！别跟来——站在原地——最好别让她瞧见你。」
 
 她做了个示意小心的手势，离开了房间。
 

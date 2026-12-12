@@ -170,11 +170,12 @@ Kitty thanked him with a smile, but before she could speak, Miss Morton came int
 “Murdered!” exclaimed Kitty. “I knew it! I knew she was! Who killed her?”
 
 ===Chinese===
+
 费森登露出他那种持重的微笑，只说：“这话听上去，可着手的东西不多；然而比起最扎眼的线索和证据来，我倒往往更信得过女人的直觉。”
 
 基蒂含笑向他道谢，可还没等她开口，莫顿小姐走进了房间。
 
-“真是糟透了，”这位太太劈头就说，还是那副风风火火的做派，“他们到底还是要把验尸官请来！伦纳德医生已经打发人去请了，他随时会到。可怕不可怕？要开验尸审讯了，这宅子要挤满各色人等了！”
+“真是糟透了，”这位女士劈头就说，还是那副风风火火的做派，“他们到底还是要把验尸官请来！伦纳德医生已经打发人去请了，他随时会到。可怕不可怕？要开验尸审讯了，这宅子要挤满各色人等了！”
 
 “为什么要验尸审讯？”基蒂猛地转过身，一把抓住莫顿小姐的双肘，质问道。
 
@@ -196,6 +197,7 @@ Kitty thanked him with a smile, but before she could speak, Miss Morton came int
 “Then, why didn’t he catch the burglar?” demanded Kitty, grasping Miss Morton’s arm, as if that lady had information that must be dragged from her by force.
 
 ===Chinese===
+
 “天哪！我不知道。”莫顿小姐叫道，被基蒂的激烈劲儿吓了一跳。“验尸官来，为的就是查明这个。”
 
 “可您心里疑心是谁干的？您总该有些想法吧！”
@@ -206,7 +208,7 @@ Kitty thanked him with a smile, but before she could speak, Miss Morton came int
 
 “你这孩子，说起来就没个完！谁也偷不走那些贺礼，宅里自始至终有个警察守着呢。”
 
-“那么他为什么不抓住那窃贼？”基蒂追问，一把攥住莫顿小姐的胳膊，仿佛这位太太肚里藏着什么消息，非用武力逼出来不可。
+“那么他为什么不抓住那窃贼？”基蒂追问，一把攥住莫顿小姐的胳膊，仿佛这位女士肚里藏着什么消息，非用武力逼出来不可。
 
 ===Original===
 Feeling interested in getting at the facts in the case, and thinking that he could learn little from these two excited women, Rob Fessenden turned into the hall just in time to meet Doctor Hills, who was coming from the library.
@@ -222,7 +224,8 @@ Instinctively, Doctor Hills liked this young man. His frank manner and pleasant,
 Neither then nor at any time, neither to Doctor Leonard himself nor to anyone else, did Doctor Hills ever mention the difference of opinion which the two men had held for so long the night before, nor did he tell how he had proved his own theory so positively that Doctor Leonard had been obliged to confess himself wrong. It was not in Doctor Hills’ nature to say “I told you so,” and, fully appreciating this, Doctor Leonard said nothing either, but threw himself into the case heart and soul in his endeavors to seek truth and justice.
 
 ===Chinese===
-罗布·费森登正有心探明案中实情，又觉得从这两位激动的女士口中间不出什么名堂，便转身进了门厅，恰好迎面碰上从书房出来的希尔斯医生。
+
+罗布·费森登正有心探明案中实情，又觉得从这两位激动的女士口中问不出什么名堂，便转身进了门厅，恰好迎面碰上从书房出来的希尔斯医生。
 
 “请容我自我引见。”他说，“我是纽约来的罗伯特·费森登，当律师的，原定在婚礼上担任伴郎。您是希尔斯医生，这个我知道。我想对您说：倘若一名业余侦探的尽心竭力，在此案中对您还有所补益，悉听您的驱策。卡尔顿先生是我的至交老友，他此刻如何牵动我的心，无须我来多说。”
 
@@ -232,7 +235,7 @@ Neither then nor at any time, neither to Doctor Leonard himself nor to anyone el
 
 “当然可以，我这就带您进去。在里头的是伦纳德医生，他是县医生。此人做派虽嫌粗率，却是个忠厚的老人家，凡是认定是本分的事，无不毅然去做。”
 
-无论当时，还是此后任何时候；无论对伦纳德医生本人，还是对任何旁人——希尔斯医生都绝口不提两人昨夜那场相持许久的意见分歧，也从不讲他如何把自己的见解证实得铁案如山，逼得伦纳德医生不得不自认其非。希尔斯医生天生说不出“我不是早说过么”这样的话；伦纳德医生对此心领神会，也同样一字不提，只把全副身心扑在案子上，务求查明真相、伸张公道。
+无论当时，还是此后任何时候，无论对伦纳德医生本人，还是对任何旁人——希尔斯医生都绝口不提两人昨夜那场相持许久的意见分歧，也从不讲他如何把自己的见解证实得铁案如山，逼得伦纳德医生不得不自认其非。希尔斯医生天生说不出“我不是早说过么”这样的话；伦纳德医生对此心领神会，也同样一字不提，只把全副身心扑在案子上，务求查明真相、伸张公道。
 
 ===Original===
 Fessenden and Doctor Hills entered the library, where everything was much as it had been the night before. At one time the doctors had been about to move the body to a couch, and to remove the disfigured gown, but after Doctor Leonard had been persuaded to agree with Doctor Hills’ view of the case, they had left everything untouched until the coroner should come.

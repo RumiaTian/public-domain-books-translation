@@ -198,7 +198,7 @@ Edith did not turn her eyes directly toward him again, after her first quick gla
 
 ===Chinese===
 
-一切从头学起、一切从地皮上重新学起，对比布斯（Bibbs）来说，是疗养院（the sanitarium）里一门漫长的功课，功课的底子是牛奶加面包干（zwieback）；挨过了许多个冗长而烦人的月份，人家才认定他差不多临近“毕业”，可以靠着护士和手杖出门走走了。这段以及其后的几个月，眼看着新宅（the New House）规划、营造、落成；等到人们发现不用护士、单凭一根手杖也足以撑得住比布斯的时候，便把他送进了那座庞大之神（Bigness）的宅邸。
+一切从头学起、一切从地皮上重新学起，对比布斯来说，是疗养院（the sanitarium）里一门漫长的功课，功课的底子是牛奶加面包干（zwieback）；挨过了许多个冗长而烦人的月份，人家才认定他差不多临近“毕业”，可以靠着护士和手杖出门走走了。这段以及其后的几个月，眼看着新宅（the New House）规划、营造、落成；等到人们发现不用护士、单凭一根手杖也足以撑得住比布斯的时候，便把他送进了那座庞大之神的宅邸。
 
 伊迪丝（Edith）到车站来接他。“哎呀呀，比布斯！”她说。那时他正缓缓走出闸口，是那趟车的旅客里最后一个。她利落地把他的手轻轻一握，飞快地瞟了他一眼就移开目光，随即转身朝通向街面的过道走去。“你说，他们当初该不该放你出来？你的气色实在不好！”
 
@@ -362,13 +362,13 @@ Edith’s first constraint with her brother, amounting almost to awkwardness, va
 
 ===Chinese===
 
-伊迪丝起初对弟弟的那份拘束——几乎到了窘拙的地步——随着这个话题烟消云散了，尽管她始终把目光完完整整、端端正正地对着正前方，就连痛斥嫂子痛斥到最火热的当口也不例外。
+伊迪丝起初对哥哥的那份拘束——几乎到了窘拙的地步——随着这个话题烟消云散了，尽管她始终把目光完完整整、端端正正地对着正前方，就连痛斥嫂子痛斥到最火热的当口也不例外。
 
 “*西比尔*！”她又说了一遍，那股火气和劲头，简直叫这名字在她嘴唇上迸出火星来。“我真想知道，罗斯科为什么就不能娶个*本地*姑娘，也好对咱们家有点用处！他要是想跟博比·拉姆霍恩结交，早年跟如今一样容易得很，博比自会把城里顶好的姑娘们一个一个介绍给他；可他偏不，非要出去捡回这么个西比尔·林克（Sibyl Rink）！去年春天我和妈妈在大西洋城（Atlantic City）的时候，遇见过几位从她那个城来的顶体面的人，没有一个听说过什么林克家！连*听说*都没有听说过！”
 
 “我记得你跟西比尔交情好得很。”比布斯说。
 
-“直到我识破她的那一天为止！”姐姐答话的火气一点没消。“罗斯科·谢里丹太太的底细，我近来摸出了几桩——”
+“直到我识破她的那一天为止！”妹妹答话的火气一点没消。“罗斯科·谢里丹太太的底细，我近来摸出了几桩——”
 
 ===Original===
 
@@ -390,7 +390,7 @@ The sister emitted a shrill cry, to be interpreted as contemptuous laughter, and
 
 “看起来，”比布斯惜字如金地抗议道，“她到底是嫁了他了。”
 
-姐姐发出一声尖利的叫嚷，只可以解作轻蔑的笑；情急之下，话说得太冲了：“哎呀，她连*你*都肯嫁呢！”
+妹妹发出一声尖利的叫嚷，只可以解作轻蔑的笑；情急之下，话说得太冲了：“哎呀，她连*你*都肯嫁呢！”
 
 “不，不，”他说；“她还不至于坏到那个地步！”
 
@@ -412,7 +412,7 @@ The sister emitted a shrill cry, to be interpreted as contemptuous laughter, and
 
 “我没有说你什么难听的话，”伊迪丝急急碎碎地分辩。“我只是想说，我看她是那种一门心思发疯要嫁人的姑娘，随便是谁来求婚她都会嫁的。”
 
-“是，是，”比布斯说，“全都摆平了。”他看出姐姐脸上的神情，正是一个人自以为手腕高明、把事事都弥缝得天衣无缝时的神情，便暗自闷声吃吃地笑起来。
+“是，是，”比布斯说，“全都摆平了。”他看出妹妹脸上的神情，正是一个人自以为手腕高明、把事事都弥缝得天衣无缝时的神情，便暗自闷声吃吃地笑起来。
 
 ===Original===
 
@@ -558,9 +558,10 @@ It was gray stone, with long roofs of thick green slate. An architect who loved 
 Altogether, the New House was a success. It was one of those architects’ successes which leave the owners veiled in privacy; it revealed nothing of the people who lived in it save that they were rich. There are houses that cannot be detached from their own people without protesting: every inch of mortar seems to mourn the separation, and such a house﻿—no matter what be done to it﻿—is ever murmurous with regret, whispering the old name sadly to itself unceasingly. But the New House was of a kind to change hands without emotion. In our swelling cities, great places of its type are useful as financial gauges of the business tides; rich families, one after another, take title and occupy such houses as fortunes rise and fall﻿—they mark the high tide. It was impossible to imagine a child’s toy wagon left upon a walk or driveway of the New House, and yet it was﻿—as Bibbs rightly called it﻿—“beautiful.”
 
 ===Chinese===
+
 那宅子是灰石砌的，覆着厚厚的青石板长屋顶。一位偏爱较为柔和的“哥特母题”的建筑师，在这里造出了他心爱的东西：一眼便看得出，他未受半点掣肘；他把自己脑子里的一幅画，锻造成了一个高贵而欢腾的现实。与此同时，一位园林设计师也把配角演得极好，屏障、甬道、远景，一应现成的附件齐备，以致这地方残存的几分簇新气象反倒成了它的长处——好歹证明这污黑的天空底下还有一样干净东西。因为，尽管这一方向烟要淡些，离城心又这样远，烟却并未绝迹；只要有风和天气稍加调教，它即便在这里也能肆虐行凶——而在不到十年之前，这里还有牛群在草地上游荡，玉米还在拔节生长。
 
-总而言之，新宅（the New House）是件成功之作。那是建筑师们的得意之作里的一类：住家的人被遮在私幕后面；宅子对其中住户一无所泄，只泄出一点——他们有钱。世上有一种房子，不闹一场便不肯让主人把自己剥离出去：每一寸灰泥都像在哀悼这场别离；这样的房子——无论后来落到谁手、怎么处置——永远低回着悔恨的呜咽，不停地对自己悲声念着旧日的姓氏。可新宅属于换手不动情的那一类。在我们日渐膨胀的城市里，这种规格的大宅正好拿来当商潮涨落的金融标尺；随着家运起落，富豪之家一家接一家取得产权、住了进去——大宅标示着高潮线。你没法想象新宅的步道或车道上会落着一件孩子的玩具马车；然而它确实是——比布斯（Bibbs）说得不错——“漂亮”。
+总而言之，新宅是件成功之作。那是建筑师们的得意之作里的一类：住家的人被遮在私幕后面；宅子对其中住户一无所泄，只泄出一点——他们有钱。世上有一种房子，不闹一场便不肯让主人把自己剥离出去：每一寸灰泥都像在哀悼这场别离；这样的房子——无论后来落到谁手、怎么处置——永远低回着悔恨的呜咽，不停地对自己悲声念着旧日的姓氏。可新宅属于换手不动情的那一类。在我们日渐膨胀的城市里，这种规格的大宅正好拿来当商潮涨落的金融标尺；随着家运起落，富豪之家一家接一家取得产权、住了进去——大宅标示着高潮线。你没法想象新宅的步道或车道上会落着一件孩子的玩具马车；然而它确实是——比布斯说得不错——“漂亮”。
 
 ===Original===
 What the architect thought of the *Golfo di Napoli*, which hung in its vast gold revel of rococo frame against the gray wood of the hall, is to be conjectured﻿—perhaps he had not seen it.
@@ -570,9 +571,10 @@ What the architect thought of the *Golfo di Napoli*, which hung in its vast gold
 “Eleven without the frame,” she explained. “It’s splendid, don’t you think? It lightens things up so. The hall was kind of gloomy before.”
 
 ===Chinese===
+
 建筑师瞧着那幅《那不勒斯湾》（Golfo di Napoli）会作何感想，只能任人揣想了——它箍在洛可可式的巨幅金框里狂欢，悬在门厅的灰木墙上；也许他压根儿没见过它。
 
-“伊迪丝（Edith），你是说只有十一英尺？”比布斯喘着气问，两眼盯着画；一个白外套仆役——活脱脱普尔曼卧车侍者（Pullman porter）的孪生兄弟——正帮他脱大衣。
+“伊迪丝，你是说只有十一英尺？”比布斯喘着气问，两眼盯着画；一个白外套仆役——活脱脱普尔曼卧车侍者（Pullman porter）的孪生兄弟——正帮他脱大衣。
 
 “十一英尺，不算框子，”她解释说。“多气派，你说是不是？整座门厅都叫它提亮了。先前这儿有点儿阴沉沉的。”
 
@@ -584,11 +586,12 @@ What the architect thought of the *Golfo di Napoli*, which hung in its vast gold
 “Hallelujah!” was the sole comment of the returned wanderer, and Edith, saying she would “find mamma,” left him blinking at the Moor. Presently, after she had disappeared, he turned to the colored man who stood waiting, Bibbs’s traveling-bag in his hand. “What do *you* think of it?” Bibbs asked, solemnly.
 
 ===Chinese===
+
 “这会儿可不阴了！”比布斯说。
 
 “墙角那尊雕像也挺好看，”她说。“是我和妈妈买的。”比布斯顺着她指的方向望去，只见一丛盆栽棕榈中间立着一个与真人等高的摩尔人，黑胡须，塑胶合成材料做的，浑身涂着一层艳光，永不消敛。巧克力色的头顶上缠着金头巾，手里握着一杆金头长矛；此外，他通身是红、黄、黑、银四色。
 
-“哈利路亚！”——这位归来的浪子，评语尽在于此。伊迪丝说了声“去找妈妈”，便走了，留下他冲着摩尔人眨眼睛。不大会儿，她走得没了影，他转向一个候在一旁的黑人男仆——手里提着比布斯的旅行包。“依‘你’看，它怎么样？”比布斯一本正经地问。
+“哈利路亚！”——这位归来的浪子，评语尽在于此。伊迪丝说了声“去找妈妈”，便走了，留下他冲着摩尔人眨眼睛。不大会儿，她走得没了影，他转向一个候在一旁的黑人男仆——手里提着比布斯的旅行包。“依*你*看，它怎么样？”比布斯一本正经地问。
 
 ===Original===
 “Gran’!” replied the servitor. “She mighty hard to dus’. Dus’ git in all ’em wrinkles. Yessuh, she mighty hard to dus’.”
@@ -638,6 +641,7 @@ It was Mrs. Sheridan hurrying to greet her son.
 She was one of those fat, pink people who fade and contract with age like drying fruit; and her outside was a true portrait of her. Her husband and her daughter had long ago absorbed her. What intelligence she had was given almost wholly to comprehending and serving those two, and except in the presence of one of them she was nearly always absentminded. Edith lived all day with her mother, as daughters do; and Sheridan so held his wife to her unity with him that she had long ago become unconscious of her existence as a thing separate from his. She invariably perceived his moods, and nursed him through them when she did not share them; and she gave him a profound sympathy with the inmost spirit and purpose of his being, even though she did not comprehend it and partook of it only as a spectator. They had known but one actual altercation in their lives, and that was thirty years past, in the early days of Sheridan’s struggle, when, in order to enhance the favorable impression he believed himself to be making upon some capitalists, he had thought it necessary to accompany them to a performance of *The Black Crook*. But she had not once referred to this during the last ten years.
 
 ===Chinese===
+
 “哎唷！”一个低声哀叹道。“瞅见他打跟前过，我心里咯噔一下——蜡一样白，死鱼一样瘦！克罗宁太太（Mrs. Cronin），你说句实话：瞅着他那样儿，你心里不犯膈应吗？”
 
 “膈应？哪能呢！那是一张早已升天的有福天使的脸！”
@@ -646,7 +650,7 @@ She was one of those fat, pink people who fade and contract with age like drying
 
 是谢里丹太太（Mrs. Sheridan）赶着来迎接儿子。
 
-她是那种胖而红润的人，随着年岁增长，会像晾干的果子一样褪色皱缩；她的外表就是她本人一幅不折不扣的写真。丈夫和女儿早已把她整个儿吸收了去。她那点儿心智，几乎全数用来理解和伺候这两个人；只要这两人不在眼前，她便差不多总是心不在焉。伊迪丝终日跟母亲守在一起，做女儿的向来如此；而谢里丹（Sheridan）把妻子拴在与自己一体相连的境地拴得这样紧，以致她早已意识不到自己还有独立于他之外的存在。他的情绪她无一不觉；她不能与之共鸣的时候，便守着他把那阵情绪护理过去。她对他生命最深处的精神与图谋怀着深切的同情，纵然她并不理解，也不过像个看客似的沾着边儿。两口子一辈子只真刀真枪拌过一回嘴：那是三十年前，谢里丹创业伊始，为了给几位资本家加深他所自信正在造成的好印象，觉得有必要陪他们去看一场《黑骗子》（The Black Crook）。但近十年里，此事她一次也没有再提。
+她是那种胖而红润的人，随着年岁增长，会像晾干的果子一样褪色皱缩；她的外表就是她本人一幅不折不扣的写真。丈夫和女儿早已把她整个儿吸收了去。她那点儿心智，几乎全数用来理解和伺候这两个人；只要这两人不在眼前，她便差不多总是心不在焉。伊迪丝终日跟母亲守在一起，做女儿的向来如此；而谢里丹把妻子拴在与自己一体相连的境地拴得这样紧，以致她早已意识不到自己还有独立于他之外的存在。他的情绪她无一不觉；她不能与之共鸣的时候，便守着他把那阵情绪护理过去。她对他生命最深处的精神与图谋怀着深切的同情，纵然她并不理解，也不过像个看客似的沾着边儿。两口子一辈子只真刀真枪拌过一回嘴：那是三十年前，谢里丹创业伊始，为了给几位资本家加深他所自信正在造成的好印象，觉得有必要陪他们去看一场《黑骗子》（The Black Crook）。但近十年里，此事她一次也没有再提。
 
 ===Original===
 Mrs. Sheridan’s manner was hurried and inconsequent; her clothes rustled more than other women’s clothes; she seemed to wear too many at a time and to be vaguely troubled by them, and she was patting a skirt down over some unruly internal dissension at the moment she opened Bibbs’s door.
@@ -678,6 +682,7 @@ At sight of the recumbent figure she began to close the door softly, withdrawing
 “Oh yes!” he responded, cheerfully. “*Then* I will.”
 
 ===Chinese===
+
 “可怜的伊迪丝！”他低声说。“她都没法看我。她——”
 
 “瞎说！”谢里丹太太把窗帘撩开，放进光来，回到床边。“不管怎么说，你比去疗养院以前气色强多了。这趟病养得见效，谁一眼都看得出来。你当然还得养膘，脸上也没什么血色——”
@@ -686,7 +691,7 @@ At sight of the recumbent figure she began to close the door softly, withdrawing
 
 “可等你力气养回来，血色就有了。”
 
-“哦，那是一定的！”他欢欢喜喜地应道。“到‘那时候’自然就有了。”
+“哦，那是一定的！”他欢欢喜喜地应道。“到*那时候*自然就有了。”
 
 ===Original===
 “You look a great deal better than what I expected.”
@@ -726,6 +731,7 @@ At sight of the recumbent figure she began to close the door softly, withdrawing
 “What *I* think you need,” said the mother, gravely, “is to liven up a little and take an interest in things. That’s what papa was sayin’ this morning, after we got your telegram; and that’s what’ll stimilate your appetite, too. He was talkin’ over his plans for you﻿—”
 
 ===Chinese===
+
 “那就好，”她点点头说。“他们的意思，就是要你把身子骨养结实。我上回去疗养院看你，他们也是这么跟我说的。你比那时候气色强，那才过了不久。有多久来着？”
 
 “我想有八个月了。”
@@ -734,7 +740,7 @@ At sight of the recumbent figure she began to close the door softly, withdrawing
 
 “哦，没断。”
 
-“依‘我’看呀，”做母亲的郑重其事地说，“你需要的是打起点儿精神来，对什么都上上心。今儿早上收到你的电报，爸爸就是这么说的；这也最能开你的胃口。他正说着替你安排的计划呢——”
+“依*我*看呀，”做母亲的郑重其事地说，“你需要的是打起点儿精神来，对什么都上上心。今儿早上收到你的电报，爸爸就是这么说的；这也最能开你的胃口。他正说着替你安排的计划呢——”
 
 ===Original===
 “Plans?” Bibbs, turning on his side, shielded his eyes from the light with his hand, so that he might see her better. “What﻿—” He paused. “What plans is he making for me, mother?”
@@ -744,9 +750,10 @@ She turned away, going back to the window to draw down the shade. “Well, you b
 He made a little gesture of assent, which seemed to content her; and she rustled to the door, turning to speak again after she had opened it. “You get a good nap, now, so as to be all rested up for tonight.”
 
 ===Chinese===
+
 “计划？”比布斯侧过身，用手挡着灯光，好看清她的脸。“什么——”他顿住了。“妈妈，他在替我做什么计划？”
 
-她转过身去，走回窗边，把帘子拉了下来。“这个嘛，你最好还是跟‘他’本人去谈，”她说，语气里的不安明明白白听得出。“这种事，该他自己对你说。我想，细讲起来轮不着我；再说，你也该睡了。”她又走过来，在床边站定。“可你一定要记住，比布斯，爸爸做的事，样样都是最好的安排。他疼他的娃儿们，对‘每一个’娃儿都想办得周全——到头来你总会明白，他是对的。”
+她转过身去，走回窗边，把帘子拉了下来。“这个嘛，你最好还是跟*他*本人去谈，”她说，语气里的不安明明白白听得出。“这种事，该他自己对你说。我想，细讲起来轮不着我；再说，你也该睡了。”她又走过来，在床边站定。“可你一定要记住，比布斯，爸爸做的事，样样都是最好的安排。他疼他的娃儿们，对*每一个*娃儿都想办得周全——到头来你总会明白，他是对的。”
 
 他微微做了个认可的手势，这似乎就让她满意了；她窸窸窣窣走到门口，开了门又回头叮嘱一句。“好好睡一觉，这会儿把精神养足，好应付晚上那一场。”
 
@@ -812,7 +819,8 @@ The separating hedge ran almost beneath Bibbs’s window﻿—for this wing of t
 Bibbs looked at it with grave sympathy, probably feeling some kinship with anything so dismantled; then he turned to a cheval-glass beside the window and paid himself the dubious tribute of a thorough inspection. He looked the mirror up and down, slowly, repeatedly, but came in the end to a long and earnest scrutiny of the face. Throughout this cryptic séance his manner was profoundly impersonal; he had the air of an entomologist intent upon classifying a specimen, but finally he appeared to become pessimistic. He shook his head solemnly; then gazed again and shook his head again, and continued to shake it slowly, in complete disapproval.
 
 ===Chinese===
-他望着柠檬色的光线里那户邻家，想起伊迪丝那句大而无当的形容——“弗特里斯（Vertrees）家的乡间老宅”——朝它淡淡一笑。宅子坐落在大片草坪上，与谢里丹家只隔一道新栽的矮树篱；那是一幢方方正正、朴拙无华的老房子，活像一只大木匣，顶上扣着个巨号盐罐权充塔楼。油漆多年未施，谁也说不上那墙是什么颜色；尽管如此，这地方却不见半分寒碜相，草皮修剪得同谢里丹家自家的一样齐整。
+
+他望着柠檬色的光线里那户邻家，想起伊迪丝那句大而无当的形容——“弗特里斯家的乡间老宅”——朝它淡淡一笑。宅子坐落在大片草坪上，与谢里丹家只隔一道新栽的矮树篱；那是一幢方方正正、朴拙无华的老房子，活像一只大木匣，顶上扣着个巨号盐罐权充塔楼。油漆多年未施，谁也说不上那墙是什么颜色；尽管如此，这地方却不见半分寒碜相，草皮修剪得同谢里丹家自家的一样齐整。
 
 那道界篱几乎贴着比布斯的窗下经过——新宅的这一翼在此几乎伸到地块边缘——而正对窗户的地方，弗特里斯家的草坪被修整出一座小土冈，冈上立着一座乡野式样的小凉亭（summerhouse）。它几乎与比布斯的窗口齐平，相距不到三十英尺；他不难想见，如今这一朝弗特里斯家的人，当初发现这方幽居被暴发户的闯入者贴身毁了清静时，该是何等悲愤喧腾。夏日里，这凉亭想必可爱宜人。看那样子，约莫一代人的光景，小姑娘们曾在里面抱着布娃娃玩家家；或是在温热的午后，一位可爱的老太太会到那里去读点儿沉闷的书。可此刻在稀薄的光线里，它一派荒凉，颜色如尘，垂着落尽了叶子的憔悴藤蔓。
 
@@ -842,9 +850,10 @@ Having pulled enough twigs to emphasize her unconsciousness﻿—and at the same
 “We’ll go, just the same,” the daughter returned. “I suppose those women would be glad to have us if we’d burned their house to the ground.”
 
 ===Chinese===
+
 “准备好了吗，玛丽？我一直在找你。你干什么去了？”
 
-“没什么。往谢里丹家一扇窗户里望了望，”玛丽·弗特里斯（Mary Vertrees）说，“叫人撞见了。”
+“没什么。往谢里丹家一扇窗户里望了望，”玛丽·弗特里斯说，“叫人撞见了。”
 
 “玛丽！”她母亲叫起来。“咱们正要去拜访呀！我的老天！”
 
@@ -862,7 +871,8 @@ Having pulled enough twigs to emphasize her unconsciousness﻿—and at the same
 “How did he look?”
 
 ===Chinese===
-“可是‘谁’看见你了？”弗特里斯太太（Mrs. Vertrees）追问。
+
+“可是*谁*看见你了？”弗特里斯太太（Mrs. Vertrees）追问。
 
 “大概是儿子里的哪一个。我听说他精神不正常，还是怎么的。至少听说他们把他安置在哪家疗养院里，从不提起他。他正对着镜子里的自己出神，还自言自语。后来朝窗外一望，就把我逮住了。”
 
@@ -892,11 +902,12 @@ The room was not like him, being cheerful and hideous, whereas Mr. Vertrees was
 The growth of the city, which might easily have made him a millionaire, had ruined him because he had failed to understand it. When towns begin to grow they have whims, and the whims of a town always ruin somebody. Mr. Vertrees had been most strikingly the somebody in this case. At about the time he bought the Landseers, he owned, through inheritance, an office-building and a large house not far from it, where he spent the winter; and he had a country place﻿—a farm of four hundred acres﻿—where he went for the summers to the comfortable, ugly old house that was his home now, perforce, all the year round. If he had known how to sit still and let things happen he would have prospered miraculously; but, strangely enough, the dainty little man was one of the first to fall down and worship Bigness, the which proceeded straightway to enact the role of Juggernaut for his better education. He was a true prophet of the prodigious growth, but he had a fatal gift for selling good and buying bad. He should have stayed at home and looked at his Landseers and read his Bulwer, but he took his cow to market, and the trained milkers milked her dry and then ate her. He sold the office-building and the house in town to buy a great tract of lots in a new suburb; then he sold the farm, except the house and the ground about it, to pay the taxes on the suburban lots and to “keep them up.” The lots refused to stay up; but he had to do something to keep himself and his family up, so in despair he sold the lots (which went up beautifully the next year) for “traction stock” that was paying dividends; and thereafter he ceased to buy and sell. Thus he disappeared altogether from the commercial surface at about the time James Sheridan came out securely on top; and Sheridan, until Mrs. Vertrees called upon him with her “anti-smoke” committee, had never heard the name.
 
 ===Chinese===
+
 弗特里斯先生（Mr. Vertrees）目送她们出门而去，那神情活像是在这趟差事上押了赌注的人；随后他从窗前转过身来，开始在书房里踱步沉思，静候她们回来。他年约花甲；个子矮小，干瘪、精瘦而雅致，一幅上了年纪的时髦老爷的工整小速写。他那绺帷幔似的垂髭——一场被人忘却的亲英风尚留下的遗物——曾经黑得深不见底，如今却同他那头光滑的头发一样，正走向一种同样纯粹的白；他的衣裳虽然旧了，却仍有版型，仍带着一点入时的韵味。为了更添几分利落，还有些俏皮的点缀：灰色鞋罩，一条窄窄的黑带子横过灰色背心，连着兜里的一副夹鼻眼镜；黑外套翻领纽孔里透出一点带色的徽记，标明他是爱国将士的苗裔。
 
-这间屋子跟他本人并不相像：屋子欢快而丑陋，弗特里斯先生却焦灼而讲究修饰。仿黑大理石的壁炉架下，一小炉欢快的煤火朗朗照着几只又高又窄的伊斯特莱克式（Eastlake）长玻璃门书橱，照着舒适却不相称的家具，照着满屋莫名其妙的木作，也照着半打兰西尔（Landseer）版画——弗特里斯先生同弗特里斯太太（Mrs. Vertrees）拥有它们已满三十年，有时还会彼此提起，称它们是“好东西”。全城头一家拥有兰西尔版画的便是他们；在艺术这条路上，他们便在此驻足了，可他们心里始终觉得，凡属这类事情，他们仍站在最前头；每当弗特里斯先生在别人家的墙上发现兰西尔，他便如春冰化开，像一位部族首领对待亲信随从那样亲热起来；倘若他还发现兰西尔旁边配着一套布尔沃·利顿（Bulwer Lytton）的著作，作为文化修养的最后一重佐证，他便必然要说一句：“这家人懂好画，也懂好书。”
+这间屋子跟他本人并不相像：屋子欢快而丑陋，弗特里斯先生却焦灼而讲究修饰。仿黑大理石的壁炉架下，一小炉欢快的煤火朗朗照着几只又高又窄的伊斯特莱克式（Eastlake）长玻璃门书橱，照着舒适却不相称的家具，照着满屋莫名其妙的木作，也照着半打兰西尔（Landseer）版画——弗特里斯先生同弗特里斯太太拥有它们已满三十年，有时还会彼此提起，称它们是“好东西”。全城头一家拥有兰西尔版画的便是他们；在艺术这条路上，他们便在此驻足了，可他们心里始终觉得，凡属这类事情，他们仍站在最前头；每当弗特里斯先生在别人家的墙上发现兰西尔，他便如春冰化开，像一位部族首领对待亲信随从那样亲热起来；倘若他还发现兰西尔旁边配着一套布尔沃·利顿（Bulwer Lytton）的著作，作为文化修养的最后一重佐证，他便必然要说一句：“这家人懂好画，也懂好书。”
 
-城市的膨胀本可以轻而易举地把他变成百万富翁，结果却毁了他，只因他没能看懂这场膨胀。城镇一开始膨胀，便会有种种一时的怪念头，而城镇的怪念头总要毁掉什么人。在这一回里，弗特里斯先生便是那个被毁掉的“什么人”，而且栽得格外触目。大约在他买下兰西尔版画的时候，他名下有继承而来的一幢写字楼和离楼不远的一所大宅，冬天他在大宅里过冬；另有一处乡间田庄——四百英亩的农场，夏天他去那里，住进一栋舒适而丑陋的老房子——出于无奈，那房子如今成了他一年到头的家。倘若他懂得安坐不动、听凭事情自行发生，他本会发迹得近乎奇迹；可说来也怪，这位雅致的小个子先生竟是头一批跪倒崇拜庞大（Bigness）的人之一，而庞大随即当场扮起贾格纳特神车（Juggernaut）的角色，来给他受一番更好的教化。他本是这场惊天膨胀的一位真先知，却有一样致命的天赋：专会卖掉好的，买进坏的。他本该待在家里，看他的兰西尔，读他的布尔沃；可他偏把自己那头奶牛牵上了市，那帮训练有素的挤奶手把奶挤得一滴不剩，末了索性把牛也吃了。他卖掉写字楼和城里的宅子，去一处新郊区买下一大片地皮；随后又卖掉农场——只留下那栋房子和屋旁的地面——好缴郊外地皮的捐税，“把它们撑住”。地皮偏偏不肯撑住；可他总得想点法子让自己一家人也撑住，于是绝望之下，他把地皮（第二年它们涨得漂漂亮亮）换成了正在派息的“电车股票”；从此他便洗手不干，再不买进卖出。就这样，大约正当詹姆斯·谢里丹（James Sheridan）稳稳浮出水面、坐上浪尖之时，他从商业的洋面上彻底隐没了；而谢里丹呢，直到弗特里斯太太领着她的“禁烟”委员会登门拜访之前，从来没有听见过这个姓氏。
+城市的膨胀本可以轻而易举地把他变成百万富翁，结果却毁了他，只因他没能看懂这场膨胀。城镇一开始膨胀，便会有种种一时的怪念头，而城镇的怪念头总要毁掉什么人。在这一回里，弗特里斯先生便是那个被毁掉的“什么人”，而且栽得格外触目。大约在他买下兰西尔版画的时候，他名下有继承而来的一幢写字楼和离楼不远的一所大宅，冬天他在大宅里过冬；另有一处乡间田庄——四百英亩的农场，夏天他去那里，住进一栋舒适而丑陋的老房子——出于无奈，那房子如今成了他一年到头的家。倘若他懂得安坐不动、听凭事情自行发生，他本会发迹得近乎奇迹；可说来也怪，这位雅致的小个子先生竟是头一批跪倒崇拜庞大的人之一，而庞大随即当场扮起贾格纳特神车（Juggernaut）的角色，来给他受一番更好的教化。他本是这场惊天膨胀的一位真先知，却有一样致命的天赋：专会卖掉好的，买进坏的。他本该待在家里，看他的兰西尔，读他的布尔沃；可他偏把自己那头奶牛牵上了市，那帮训练有素的挤奶手把奶挤得一滴不剩，末了索性把牛也吃了。他卖掉写字楼和城里的宅子，去一处新郊区买下一大片地皮；随后又卖掉农场——只留下那栋房子和屋旁的地面——好缴郊外地皮的捐税，“把它们撑住”。地皮偏偏不肯撑住；可他总得想点法子让自己一家人也撑住，于是绝望之下，他把地皮（第二年它们涨得漂漂亮亮）换成了正在派息的“电车股票”；从此他便洗手不干，再不买进卖出。就这样，大约正当詹姆斯·谢里丹（James Sheridan）稳稳浮出水面、坐上浪尖之时，他从商业的洋面上彻底隐没了；而谢里丹呢，直到弗特里斯太太领着她的“禁烟”委员会登门拜访之前，从来没有听见过这个姓氏。
 
 ===Original===
 Mr. Vertrees, pinched, retired to his Landseers, and Mrs. Vertrees “managed somehow” on the dividends, though “managing” became more and more difficult as the years went by and money bought less and less. But there came a day when three servitors of Bigness in Philadelphia took greedy counsel with four fellow-worshipers from New York, and not long after that there were no more dividends for Mr. Vertrees. In fact, there was nothing for Mr. Vertrees, because the “traction stock” henceforth was no stock at all, and he had mortgaged his house long ago to help “manage somehow” according to his conception of his “position in life”﻿—one of his own old-fashioned phrases. Six months before the completion of the New House next door, Mr. Vertrees had sold his horses and the worn Victoria and station-wagon, to pay the arrears of his two servants and reestablish credit at the grocer’s and butcher’s﻿—and a pair of elderly carriage-horses with such accoutrements are not very ample barter, in these days, for six months’ food and fuel and service. Mr. Vertrees had discovered, too, that there was no salary for him in all the buzzing city﻿—he could do nothing.
@@ -906,11 +917,12 @@ It may be said that he was at the end of his string. Such times do come in all t
 The windows grew black while he paced the room, and smoky twilight closed round about the house, yet not more darkly than what closed round about the heart of the anxious little man patrolling the fan-shaped zone of firelight. But as the mantel clock struck wheezily six there was the rattle of an outer door, and a rich and beautiful peal of laughter went ringing through the house. Thus cheerfully did Mary Vertrees herald her return with her mother from their expedition among the barbarians.
 
 ===Chinese===
-弗特里斯先生手头日紧，退守到他的兰西尔版画里；弗特里斯太太靠股息“东挪西凑”，可年复一年，钱买得的东西越来越少，“凑”也就一年难似一年。然而有一天，费城的三名庞大之仆同纽约来的四位同教信徒贪婪地合谋议事；没过多久，弗特里斯先生便再没有股息可拿了。说实在的，什么都不剩给弗特里斯先生了，因为那“电车股票”从此压根不再是股票；而他早在多年前就抵押了房子，好按他自己对“身份地位”的观念——这原是他自备的老派说法之一——帮忙“东挪西凑”。隔壁新宅（the New House）落成前六个月，弗特里斯先生卖掉了马匹、那辆破旧的维多利亚式篷车和旅行马车，好付清两名仆人的欠薪，并在杂货铺和肉铺重新立起信用——而在如今这年月，两匹上了年纪的拉车马连同这些行头，要换六个月的口粮、燃料和雇人，实在算不得一笔宽裕的买卖。弗特里斯先生还发现，在这座闹哄哄的城里，没有一处肯付他薪水——他什么都不会做。
+
+弗特里斯先生手头日紧，退守到他的兰西尔版画里；弗特里斯太太靠股息“东挪西凑”，可年复一年，钱买得的东西越来越少，“凑”也就一年难似一年。然而有一天，费城的三名庞大之仆同纽约来的四位同教信徒贪婪地合谋议事；没过多久，弗特里斯先生便再没有股息可拿了。说实在的，什么都不剩给弗特里斯先生了，因为那“电车股票”从此压根不再是股票；而他早在多年前就抵押了房子，好按他自己对“身份地位”的观念——这原是他自备的老派说法之一——帮忙“东挪西凑”。隔壁新宅落成前六个月，弗特里斯先生卖掉了马匹、那辆破旧的维多利亚式篷车和旅行马车，好付清两名仆人的欠薪，并在杂货铺和肉铺重新立起信用——而在如今这年月，两匹上了年纪的拉车马连同这些行头，要换六个月的口粮、燃料和雇人，实在算不得一笔宽裕的买卖。弗特里斯先生还发现，在这座闹哄哄的城里，没有一处肯付他薪水——他什么都不会做。
 
 可以说，他已经山穷水尽了。这样的时候终究会来，带着它全部的苦涩，降临到那种无行无艺的人头上——只要他攀住那个滑溜溜的幽灵、所谓“产业”的虚弱一握一旦失手。
 
-他在屋里踱步的时候，窗子渐渐黑了，烟雾蒙蒙的暮色围拢了整所房子；然而围拢这位焦灼的小个子先生心头的暮色，比这还要更暗几分，他正沿着火光的扇形地带来回巡行。可是，壁炉架上的钟气喘吁吁地敲过六点，外面一扇门哗啦一响，一串圆润优美的笑声便传遍了全宅。玛丽·弗特里斯（Mary Vertrees）就这样满心欢喜地通报：她同母亲从蛮族地界远征归来了。
+他在屋里踱步的时候，窗子渐渐黑了，烟雾蒙蒙的暮色围拢了整所房子；然而围拢这位焦灼的小个子先生心头的暮色，比这还要更暗几分，他正沿着火光的扇形地带来回巡行。可是，壁炉架上的钟气喘吁吁地敲过六点，外面一扇门哗啦一响，一串圆润优美的笑声便传遍了全宅。玛丽·弗特里斯就这样满心欢喜地通报：她同母亲从蛮族地界远征归来了。
 
 ===Original===
 She came rushing into the library and threw herself into a deep chair by the hearth, laughing so uncontrollably that tears were in her eyes. Mrs. Vertrees followed decorously, no mirth about her; on the contrary, she looked vaguely disturbed, as if she had eaten something not quite certain to agree with her, and regretted it.
@@ -972,11 +984,12 @@ Mary jumped up instantly and kissed her; then she went to the mantel and, leanin
 “They have oil-paintings, too,” added Mrs. Vertrees, with a glance of gentle price at the Landseers. “I’ve always thought oil-paintings in a private house the worst of taste.”
 
 ===Chinese===
+
 “*他们*什么也没觉察出来，”她说。“在他们眼里，妈妈，那要算您一辈子咳过的最漂亮的咳嗽之一。”
 
 “‘他们’是谁？”她父亲问道。“你们见着谁了？”
 
-“只有她们母女俩，”玛丽答道，“谢里丹太太（Mrs. Sheridan）矮墩墩的，一身衣服窸窸窣窣；谢里丹小姐又漂亮又爱钻营——衣裳照时装杂志打扮，满嘴也是杂志上登过照片的纽约人。她给母亲当家教，却教得不大成功——一半因为她自己底子太薄，一半因为她开蒙太晚。她们门厅里立着一尊硕大无朋的摩尔人像，涂漆石膏做的，要不就是别的什么玩意儿，那姑娘分明还觉得，挑中这尊东西是她的功劳呢！”
+“只有她们母女俩，”玛丽答道，“谢里丹太太矮墩墩的，一身衣服窸窸窣窣；谢里丹小姐又漂亮又爱钻营——衣裳照时装杂志打扮，满嘴也是杂志上登过照片的纽约人。她给母亲当家教，却教得不大成功——一半因为她自己底子太薄，一半因为她开蒙太晚。她们门厅里立着一尊硕大无朋的摩尔人像，涂漆石膏做的，要不就是别的什么玩意儿，那姑娘分明还觉得，挑中这尊东西是她的功劳呢！”
 
 “她们家里还挂着油画呢，”弗特里斯太太添了一句，朝兰西尔版画温柔而珍重地瞟了一眼。“我一向认为，私人家里挂油画是趣味最坏的事。”
 
@@ -1006,11 +1019,12 @@ Mary’s glance crossed his, at that, with a flash of utter comprehension. He tu
 “Never mind, mamma! Mrs. Sheridan and Miss Sheridan neither of *them* could help unconsciously turning to look at me﻿—speculatively﻿—at the same time! They all three kept looking at me and talking about the oldest son, Mr. James Sheridan, Junior. Mrs. Sheridan said his father is very anxious ‘to get Jim to marry and settle down,’ and she assured me that ‘Jim is right cultivated.’ Another of the sons, the youngest one, caught me looking in the window this afternoon; but they didn’t seem to consider him quite one of themselves, somehow, though Mrs. Sheridan mentioned that a couple of years or so ago he had been ‘right sick,’ and had been to some cure or other. They seemed relieved to bring the subject back to ‘Jim’ and his virtues﻿—and to look at me! The other brother is the middle one, Roscoe; he’s the one that owns the new house across the street, where that young black-sheep of the Lamhorns, Robert, goes so often. I saw a short, dark young man standing on the porch with Robert Lamhorn there the other day, so I suppose that was Roscoe. ‘Jim’ still lurks in the mists, but I shall meet him tonight. Papa﻿—” She stepped nearer to him so that he had to face her, and his eyes were troubled as he did. There may have been a trouble deep within her own, but she kept their surface merry with laughter. “Papa, Bibbs is the youngest one’s name, and Bibbs﻿—to the best of our information﻿—is a lunatic. Roscoe is married. Papa, does it have to be Jim?”
 
 ===Chinese===
+
 “哦，而且盘问得巧妙极了！”姑娘大笑。“只是每回盘问，她总免不了不知不觉转过头来看我——就在盘问的时候！”
 
 “玛丽·弗特里斯！”
 
-“别在意，妈妈！谢里丹太太和谢里丹小姐，她们*俩*同样免不了不知不觉转过头来看我——带着掂量的眼光——而且是不约而同！她们三个轮番看着我，谈着大儿子小詹姆斯·谢里丹（James Sheridan, Junior）先生。谢里丹太太说，他爸爸一心巴望‘让吉姆成家，安顿下来’，还向我担保‘吉姆这个人可有教养了’。另一个儿子，顶小的那个，今天下午撞见我往他们窗子里张望；可是不知怎么，他们似乎不大把他算作自家人，尽管谢里丹太太提过一句，说两年上下之前他‘病得可不轻’，去过什么疗养的地方。她们好像如释重负地把话头拉回‘吉姆’和他的种种美德——顺便看我这儿一眼！另一位兄弟是中间那个，罗斯科（Roscoe）；街对面那座新宅就是他的，拉姆霍恩家那个年轻的不肖子弟罗伯特常上那儿去。前几天我看见一个矮矮的、黑黑脸的年轻人同罗伯特·拉姆霍恩（Robert Lamhorn）一起站在门廊上，想必那就是罗斯科。‘吉姆’还藏在云雾里，不过今晚我就要见着他了。爸爸——”她朝父亲又走近一步，逼得他不得不正面对着她；他这样面对她时，眼里带着愁云。她自己眼底深处未必没有愁云，可她把眼波的表层维持得欢欢喜喜、漾满笑意。“爸爸，顶小的那个叫比布斯（Bibbs），而比布斯——据我们所知——是个疯子。罗斯科结了婚。爸爸，非得是吉姆不可吗？”
+“别在意，妈妈！谢里丹太太和谢里丹小姐，她们*俩*同样免不了不知不觉转过头来看我——带着掂量的眼光——而且是不约而同！她们三个轮番看着我，谈着大儿子小詹姆斯·谢里丹先生。谢里丹太太说，他爸爸一心巴望‘让吉姆成家，安顿下来’，还向我担保‘吉姆这个人可有教养了’。另一个儿子，顶小的那个，今天下午撞见我往他们窗子里张望；可是不知怎么，他们似乎不大把他算作自家人，尽管谢里丹太太提过一句，说两年上下之前他‘病得可不轻’，去过什么疗养的地方。她们好像如释重负地把话头拉回‘吉姆’和他的种种美德——顺便看我这儿一眼！另一位兄弟是中间那个，罗斯科；街对面那座新宅就是他的，拉姆霍恩家那个年轻的不肖子弟罗伯特常上那儿去。前几天我看见一个矮矮的、黑黑脸的年轻人同罗伯特·拉姆霍恩（Robert Lamhorn）一起站在门廊上，想必那就是罗斯科。‘吉姆’还藏在云雾里，不过今晚我就要见着他了。爸爸——”她朝父亲又走近一步，逼得他不得不正面对着她；他这样面对她时，眼里带着愁云。她自己眼底深处未必没有愁云，可她把眼波的表层维持得欢欢喜喜、漾满笑意。“爸爸，顶小的那个叫比布斯，而比布斯——据我们所知——是个疯子。罗斯科结了婚。爸爸，非得是吉姆不可吗？”
 
 ===Original===
 “Mary!” Mrs. Vertrees cried, sharply. “You’re outrageous! That’s a perfectly horrible way of talking!”
@@ -1114,9 +1128,10 @@ He was better content to be left to himself; his voice was not strong enough to 
 And through the interstices of this clamoring Bibbs could hear the continual booming of his father’s heavy voice, and once he caught the sentence, “Yes, young lady, that’s just what did it for me, and that’s just what’ll do it for my boys—they got to make two blades o’ grass grow where one grew before!” It was his familiar flourish, an old story to Bibbs, and now jovially declaimed for the edification of Mary Vertrees.
 
 ===Chinese===
+
 他倒更情愿没人来搅扰；他那条嗓子不争气，要在这片喧腾里叫人听见，非得耗尽力气不可，而他四周的谈吐又太急太快、太零碎，他那慢条斯理的腔调根本追不上。所以邻座们挨个儿客套地问过他的健康，便转向别处去讨更有趣的回话，他反觉得如释重负。谈笑伴着吃喝，一刻不停，盖过乐队的震颤，盖过银器瓷器玻璃的磕碰叮当，汇成一片浩大的嘈杂。
 
-“没错，先生！起家的时候一个子儿也没有。”……“裙罩上一圈黄流苏——”……“我就说，‘威尔基（Wilkie），你们那个科今年非做大不可，’我就这么说。”……“三十一个星期，货换了百分之十五。”……“最大一家里头最大的人物之一——”……“我老婆说，我的胃口再这样下去，裤子就得放放了——”……“喂，你瞧见门厅里那尊土耳其人的像没有？我这辈子见过最好的东西里头就有——”……“一个子儿不给，一个钢镚儿不给，一枚红分票你也甭想从我这儿抠走，”我就这么说，这么着他跳起来就——”……“对，添了娃儿凑四个，如今赔了。”……“哼，他们涨了工钱，可就大手大脚花开了。”……“没错，先生！名下一个子儿没有，再瞧瞧如今闹出的——”……“你等着！这座城的人口不破一百万，她不会歇。”……“哼，你要能拿出比这更大的买卖——”
+“没错，先生！起家的时候一个子儿也没有。”……“裙罩上一圈黄流苏——”……“我就说，‘威尔基（Wilkie），你们那个科今年非做大不可，’我就这么说。”……“三十一个星期，货换了百分之十五。”……“最大一家里头最大的人物之一——”……“我老婆说，我的胃口再这样下去，裤子就得放放了——”……“喂，你瞧见门厅里那尊土耳其人的像没有？我这辈子见过最好的东西里头就有——”……“‘一个子儿不给，一个钢镚儿不给，一枚红分票你也甭想从我这儿抠走，’我就这么说，这么着他跳起来就——”……“对，添了娃儿凑四个，如今赔了。”……“哼，他们涨了工钱，可就大手大脚花开了。”……“没错，先生！名下一个子儿没有，再瞧瞧如今闹出的——”……“你等着！这座城的人口不破一百万，她不会歇。”……“哼，你要能拿出比这更大的买卖——”
 
 而在这一片鼎沸的缝隙里，比布斯听得见父亲那条粗嗓门不断的轰轰声，有一句叫他逮个正着：“没错，小姐，我就是靠这一条发的家，我的小子们也得靠这一条——从先前长一棵草的地方，他们得给长出两片草叶来！”这是他熟门熟路的排场话，比布斯听来早已是老生常谈，此刻却正乐呵呵地朗诵开来，好开导玛丽·弗特里斯。
 
@@ -1166,13 +1181,14 @@ Edith and Sibyl were radiant: at first they had watched Miss Vertrees with an al
 As he proclaimed to the table, she had “a way with her.” She had, indeed, as Roscoe Sheridan, upon her right, discovered just after the feast began. Since his marriage three years before, no lady had bestowed upon him so protracted a full view of brilliant eyes; and, with the look, his lovely neighbor said—and it was her first speech to him—
 
 ===Chinese===
+
 于是他擂着桌子，轰轰地哼他记得的老歌，哼着哼着忘了词，便重开他友好的揶揄，要不然，也许就转向坐在他右手边、隔着桌角的玛丽·弗特里斯，讲起自己的传来了。比他天真不到哪儿去的先生们，也向她进过这一份贡：她是个姑娘，凡见过她的男人，无不被她勾起自传的冲动——只消看她一眼就成。
 
 这顿晚饭不知怎么，就像一出戏围着男女主角转似的，团团围着玛丽·弗特里斯和那位乐呵呵的主人打转；他们是这台大戏里红光满面的国王和星光熠熠的公主——他们互相献殷勤，人人向他们献殷勤。下游靠近糖霜泵厂、比布斯坐的那一带，听得见有人揣测，有人叹服。“猜猜那位小姐是谁——跟老爷子打得那样火热。”“准是哪家的女继承人。”“女继承人？乖乖，那要我看，娶个有钱的我也熬得住！”
 
 伊迪丝和西比尔满面红光：起初她们提心吊胆地盯着弗特里斯小姐，几乎形销骨立，唯恐谢里丹那套乡巴作乐——外加别的一些——会在她身上招来什么灾祸，可她似乎样样都欢喜，而最欢喜的便是他这个人。她待他，就像待一个妙不可言、傻里傻气的老笑话，而且她全然心领神会；他一吹牛，她便笑，笑得几乎失了分寸——这多半是他平生头一遭领受，他给迷住了。
 
-正像他向满桌宣告的，她“自有一种做派”。她确乎有，这一点，坐在她右手的罗斯科·谢里丹，宴席刚一开始便领略了。自打三年前成婚以来，还没有哪位太太小姐赏过他这么久端端的一双亮眼睛的注视；而且目光之外，他这位可爱的邻座还开了口——这是她跟他说头一句话——
+正像他向满桌宣告的，她“自有一种做派”。她确乎有，这一点，坐在她右手的罗斯科·谢里丹，宴席刚一开始便领略了。自打三年前成婚以来，还没有哪位太太小姐赏过他这么久端端的一双亮眼睛的注视；而且目光之外，他这位可爱的邻座还开了口——这是她跟他说的头一句话——
 
 ===Original===
 “I hope you’re very susceptible, Mr. Sheridan!”
@@ -1186,11 +1202,12 @@ She repeated the look deliberately, which was noted, with a mystification equal 
 Roscoe was a literal young man, all stocks and bonds, and he had been brought up to believe that when a man married he “married and settled down.” It was “all right,” he felt, for a man as old as his father to pay florid compliments to as pretty a girl as this Miss Vertrees, but for himself—“a young married man”—it wouldn’t do; and it wouldn’t even be quite moral. He knew that young married people might have friendships, like his wife’s for Lamhorn; but Sibyl and Lamhorn never “flirted”—they were always very matter-of-fact with each other. Roscoe would have been troubled if Sibyl had ever told Lamhorn she hoped he was susceptible.
 
 ===Chinese===
+
 “但愿你是个顶容易动心的人，谢里丹先生！”
 
 老实的罗斯科吃了一惊，挤出来的一句只有“为什么？”
 
-她又从容不迫地把那道目光重演了一遍；这一遭落在他妹妹眼里，妹妹同他一样一头雾水。伊迪思忖道，谁也没法想见玛丽·弗特里斯会做那种跟已婚男人“动真格调情”的姑娘——她分明是“那一路的反面”。伊迪给她的评语是“纯种”，是“正经好姑娘”；因此赏给罗斯科的那道目光便叫人惊骇。罗斯科的太太也看见了，她同样给弄糊涂了——不过并非因为承受目光的人是结了婚的。
+她又从容不迫地把那道目光重演了一遍；这一遭落在他妹妹眼里，妹妹同他一样一头雾水。伊迪丝思忖道，谁也没法想见玛丽·弗特里斯会做那种跟已婚男人“动真格调情”的姑娘——她分明是“那一路的反面”。伊迪给她的评语是“纯种”，是“正经好姑娘”；因此赏给罗斯科的那道目光便叫人惊骇。罗斯科的太太也看见了，她同样给弄糊涂了——不过并非因为承受目光的人是结了婚的。
 
 “就因为！”玛丽·弗特里斯答着罗斯科的那个单音节说。“还有一层，咱们俩在桌上是紧挨着的邻居，要是合不来，往后两个人的日子可就闷煞啦。”
 
@@ -1428,11 +1445,12 @@ She was not the woman to make herself easy﻿—no servant had ever seen her in 
 Her thoughts went backward into her life and into her husband’s; and the deeper into the past they went, the brighter the pictures they brought her﻿—and there is tragedy. Like her husband, she thought backward because she did not dare think forward definitely. What thinking forward this troubled couple ventured took the form of a slender hope which neither of them could have borne to hear put in words, and yet they had talked it over, day after day, from the very hour when they heard Sheridan was to build his New House next door. For﻿—so quickly does any ideal of human behavior become an antique﻿—their youth was of the innocent old days, so dead! of “breeding” and “gentility,” and no craft had been more straitly trained upon them than that of talking about things without mentioning them. Herein was marked the most vital difference between Mr. and Mrs. Vertrees and their big new neighbor. Sheridan, though his youth was of the same epoch, knew nothing of such matters. He had been chopping wood for the morning fire in the country grocery while they were still dancing.
 
 ===Chinese===
-弗特里斯太太（Mrs. Vertrees）“坐守”着等她的女儿回来；弗特里斯先生（Mr. Vertrees）熬过一个心神不宁的晚上，已经安置歇下了，就连他那些兰西尔（Landseer）的画，也没能叫他安神多少。玛丽（Mary）出门时带了一把钥匙，执意不让父亲去接她，看样子还满有把握不会缺人护送；后来的事实证明，她这把握并没有落空。只是弗特里斯太太这一夜守得着实长。
+
+弗特里斯太太“坐守”着等她的女儿回来；弗特里斯先生熬过一个心神不宁的晚上，已经安置歇下了，就连他那些兰西尔的画，也没能叫他安神多少。玛丽出门时带了一把钥匙，执意不让父亲去接她，看样子还满有把握不会缺人护送；后来的事实证明，她这把握并没有落空。只是弗特里斯太太这一夜守得着实长。
 
 她可不是那种能让自个儿随意松快的女人——从来没有哪个仆人见她穿过便袍——头发、衣裙和鞋子，还都保持着下午出门拜客回来时的老样子；就在她自己那间正好位于前厅上方的屋子里，就着煤气灯，她坐在一把硬挺挺的小椅子上，把一个个慢腾腾的夜里时辰挨了过去。她在那儿手里捧着一本书，用她自己的回忆消磨光阴，虽然她满心以为自己读的是德·雷米萨夫人（Madame de Remusat）的回忆。
 
-她的思绪往回走，走进她自己的一生，也走进她丈夫的一生；往昔钻得越深，带回来的画面便越明亮——而这里面就有悲剧。同她丈夫一样，她朝回想，是因为不敢放胆朝前想。这对忧患夫妻偶尔也试着朝前想一想，那前想只化作一线纤细的希望；这希望，两个人谁也受不了听它说出口来，可是打从听说谢里丹（Sheridan）要在隔壁起造新宅的那一刻起，他们便一天又一天，把它翻来覆去讲了不知多少遍。因为他们青春年少的时代——人类行为的理想老得多快，转眼便成了古董——还是那已经死得透透的天真旧日子的时代，讲“教养”与“门第”的时代；而在他们身上训练得最严苛的一门功夫，莫过于谈论一件事物而不把它说破。弗特里斯先生和太太同他们那位庞大的新邻居之间最要紧的分别，正着落在这里。谢里丹虽然与他们同时代，对这一套却一窍不通。他们还在跳舞的年纪，他已经在乡间杂货铺里替早上的炉火劈柴了。
+她的思绪往回走，走进她自己的一生，也走进她丈夫的一生；往昔钻得越深，带回来的画面便越明亮——而这里面就有悲剧。同她丈夫一样，她朝回想，是因为不敢放胆朝前想。这对忧患夫妻偶尔也试着朝前想一想，那前想只化作一线纤细的希望；这希望，两个人谁也受不了听它说出口来，可是打从听说谢里丹要在隔壁起造新宅的那一刻起，他们便一天又一天，把它翻来覆去讲了不知多少遍。因为他们青春年少的时代——人类行为的理想老得多快，转眼便成了古董——还是那已经死得透透的天真旧日子的时代，讲“教养”与“门第”的时代；而在他们身上训练得最严苛的一门功夫，莫过于谈论一件事物而不把它说破。弗特里斯先生和太太同他们那位庞大的新邻居之间最要紧的分别，正着落在这里。谢里丹虽然与他们同时代，对这一套却一窍不通。他们还在跳舞的年纪，他已经在乡间杂货铺里替早上的炉火劈柴了。
 
 ===Original===
 It was after one o’clock when Mrs. Vertrees heard steps and the delicate clinking of the key in the lock, and then, with the opening of the door, Mary’s laugh, and “Yes﻿—if you aren’t afraid﻿—tomorrow!”
@@ -1466,11 +1484,12 @@ This inquiry obviously made her mother uncomfortable. “I don’t﻿—” she 
 “I don’t know what you mean,” Mrs. Vertrees insisted, shaking her head plaintively.
 
 ===Chinese===
+
 “我混得怎么样，还有他是个什么样的人。”
 
 “玛丽！”
 
-“哦，一点儿也不叫人难受！”玛丽说，“而且我混得快极了——”她戛然收住，笑了一阵，才又接着说：“可我自然就是这么个问法呀。我们*是*在赶时间，不是么？”
+“哦，一点儿也不叫人难受！”玛丽说，“而且我混得快极了——”她戛然收住，笑了一阵，才又接着说：“可我本来就是这么干的呀。我们*是*在赶时间，不是么？”
 
 “我不明白你这是什么意思，”弗特里斯太太执意地说，一面愁苦地摇着头。
 
@@ -1498,9 +1517,10 @@ She leaned back and laughed reassuringly to her troubled mother. “It seemed to
 “Mary!”
 
 ===Chinese===
-她往后一靠，冲着满腹心事的母亲宽慰地笑了。“看起来算是成功的——就我所做的来说，”她说着，两手交叉枕到脖颈后面，摇椅随着叙说的节拍一荡一荡。“那个姑娘伊迪丝（Edith），还有她的嫂子罗斯科·谢里丹太太（Mrs. Roscoe Sheridan），俩人都太担心那些排场会在我身上起什么效验了。那位父亲，一蒲式耳就抵得过她们俩——只要她们自己有数。他是什么就是什么。我喜欢他。”她若有所思地顿了顿，接着说道：“伊迪丝对那个拉姆霍恩（Lamhorn）家的小子‘有心’；他长得体面，人也不蠢，可我看他——”她忽然给自己来了一声快活的断喝：“哎呀！*我*可不能编排人的坏话！他既然存心要叫伊迪丝喜欢他，我就该把他当同行敬着才是。”
 
-“您说的我一句也听不懂，”弗特里斯太太诉苦道。
+她往后一靠，冲着满腹心事的母亲宽慰地笑了。“看起来算是成功的——就我所做的来说，”她说着，两手交叉枕到脖颈后面，摇椅随着叙说的节拍一荡一荡。“那个姑娘伊迪丝，还有她的嫂子罗斯科·谢里丹太太，俩人都太担心那些排场会在我身上起什么效验了。那位父亲一个就顶得上她们俩一箩筐——可惜她们自己没数。他是什么就是什么。我喜欢他。”她若有所思地顿了顿，接着说道：“伊迪丝对那个拉姆霍恩家的小子‘有心’；他长得体面，人也不蠢，可我看他——”她忽然给自己来了一声快活的断喝：“哎呀！*我*可不能编排人的坏话！他既然存心要叫伊迪丝喜欢他，我就该把他当同行敬着才是。”
+
+“你说的我一句也听不懂，”弗特里斯太太诉苦道。
 
 “那再好不过！哼，那个拉姆霍恩家的小子是个坏坯子；这档子事人人向来都知道，可谢里丹家不认识那些知道的人家。他的座位在伊迪丝和罗斯科·谢里丹太太中间。*她*呀，就像上回我们看戏的时候您直纳闷的那些人一样——穿着赴舞会的长裙来听戏；衣裳和首饰总得*寻个地方*亮出来呀！她奉承那位父亲——说句实话，论起来我也奉承了，可不是那个奉承法。我对他是无礼到了家！”
 
@@ -1514,11 +1534,12 @@ Mrs. Vertrees was shocked. “ ‘Jim’!” she exclaimed. “Mary, *please*
 “Of course,” said Mary. “I’ll make it as easy for you as I can, mamma. Mr. James Sheridan, Junior. We went over there, and Mrs. Roscoe explained that ‘the men were all dying for a drink,’ though I noticed that Mr. Lamhorn was the only one near death’s door on that account. Edith and Mrs. Roscoe said they knew I’d been bored at the dinner. They were objectionably apologetic about it, and they seemed to think *now* we were going to have a ‘good time’ to make up for it. But I hadn’t been bored at the dinner, I’d been amused; and the ‘good time’ at Mrs. Roscoe’s was horribly, horribly stupid.”
 
 ===Chinese===
-“他受用的恰恰就是这个。饭后，他让我们全团人马跟着他在宅子里四处转，听他讲解，活像帕拉蒂尼山（Palatine）上的导游。他报着尺寸，报着造价，他们那一整锅子人便都恭恭敬敬听着，倒像他打算把这座宅子当礼物奉送似的。他顶得意的是两样：一是管道装置，二是门厅里那幅那不勒斯湾的全景巨画。他让我们看遍了所有的管道——浴室啦，处处啦——然后又让我们看那不勒斯湾。他说那画足有一百一十一英尺长，我看还不止呢。随后他又把我们一总领进那间现成置办的图书室，去看伊迪丝在学校里得奖的一首诗。他们把那首诗拿金字印了出来，配上珠母镶的镜框。不过那首诗本身倒相当质朴，带着点怅惘，挺动人——他念给我们听，伊迪丝想拦也没拦住。她对这诗很谦虚，说自己除此之外再没写过别的。过了不多一会儿，罗斯科·谢里丹太太又请我随他们一道过街去她家——她丈夫，还有伊迪丝、拉姆霍恩先生，还有吉姆·谢里丹（Jim）——”
+
+“他受用的恰恰就是这个。饭后，他让我们全团人马跟着他在宅子里四处转，听他讲解，活像帕拉蒂尼山（Palatine）上的导游。他报着尺寸，报着造价，他们那一整锅子人便都恭恭敬敬听着，倒像他打算把这座宅子当礼物奉送似的。他顶得意的是两样：一是管道装置，二是门厅里那幅那不勒斯湾的全景巨画。他让我们看遍了所有的管道——浴室啦，处处啦——然后又让我们看那不勒斯湾。他说那画足有一百一十一英尺长，我看还不止呢。随后他又把我们一总领进那间现成置办的图书室，去看伊迪丝在学校里得奖的一首诗。他们把那首诗拿金字印了出来，配上珠母镶的镜框。不过那首诗本身倒相当质朴，带着点怅惘，挺动人——他念给我们听，伊迪丝想拦也没拦住。她对这诗很谦虚，说自己除此之外再没写过别的。过了不多一会儿，罗斯科·谢里丹太太又请我随他们一道过街去她家——她丈夫，还有伊迪丝、拉姆霍恩先生，还有吉姆·谢里丹——”
 
 弗特里斯太太吓了一跳。“‘吉姆’！”她失声叫道，“玛丽，*求求你*——”
 
-“哦，自然，”玛丽说，“我尽量说得让您好受些，妈妈。小詹姆斯·谢里丹先生（James Sheridan, Junior）。我们过了街，罗斯科太太解释说，‘男人们都渴得要命，想喝一口’；不过我留意到，为这个缘故濒临死门的，只有拉姆霍恩先生一位。伊迪丝和罗斯科太太说，她们知道宴会上的我准是闷坏了。她们一个劲儿道歉，道得叫人反感，而且似乎觉得*这会儿*我们该来一场‘痛快’，补一补方才的亏空。可我在席上并不闷，我是看得有趣；倒是罗斯科太太家的那场‘痛快’，沉闷得可怕，可怕地沉闷。”
+“哦，自然，”玛丽说，“我尽量说得让您好受些，妈妈。小詹姆斯·谢里丹先生。我们过了街，罗斯科太太解释说，‘男人们都渴得要命，想喝一口’；不过我留意到，为这个缘故濒临死门的，只有拉姆霍恩先生一位。伊迪丝和罗斯科太太说，她们知道宴会上的我准是闷坏了。她们一个劲儿道歉，道得叫人反感，而且似乎觉得*这会儿*我们该来一场‘痛快’，补一补方才的亏空。可我在席上并不闷，我是看得有趣；倒是罗斯科太太家的那场‘痛快’，沉闷得可怕，可怕地沉闷。”
 
 ===Original===
 “But, Mary,” her mother began, “is﻿—is﻿—” And she seemed unable to complete the question.
@@ -1528,9 +1549,10 @@ Mrs. Vertrees was shocked. “ ‘Jim’!” she exclaimed. “Mary, *please*
 “Oh, no!” Mrs. Vertrees cried. “Surely not!”
 
 ===Chinese===
+
 “可是，玛丽，”她母亲开了口，“他是不是——是不是——”她像是无论如何也把这句问话说不完。
 
-“不必为难，妈妈，我替您说。小詹姆斯·谢里丹先生蠢不蠢？做买卖那一门，我敢说他一点儿也不蠢。至于别的——哎呀，人家不过跟我不是一路人罢了，我有什么权利管人家叫‘蠢’呢？那张大餐桌上，摆着好大几座谢里丹大厦（the Sheridan Building）的糖霜模型——”
+“不必为难，妈妈，我替您说。小詹姆斯·谢里丹先生蠢不蠢？做买卖那一门，我敢说他一点儿也不蠢。至于别的——哎呀，人家不过跟我不是一路人罢了，我有什么权利管人家叫‘蠢’呢？那张大餐桌上，摆着好大几座谢里丹大厦的糖霜模型——”
 
 “哦，不会吧！”弗特里斯太太嚷道，“总不至于吧！”
 
@@ -1762,7 +1784,8 @@ Bibbs looked grieved. “The poem isn’t *that* bad, Edith. You see, you were o
 “You’ll have to live it down, Edith. Perhaps abroad and under another name you might find﻿—”
 
 ===Chinese===
-“嗐，闭嘴吧！”她没好气地说。“但愿我头一回碰着它，它就把我手指头烫了。那样我也许还有点脑子，把它留在原地不动。我本来就不该把它拿回家来，我一直羞得——”
+
+“嗐，闭嘴吧！”她没好气地说。“但愿我头一回碰着它，它就把我手指头烫了。那样我也许还有点脑子，把它留在原地不动。我本来就不该把它拿去，我一直羞得——”
 
 “不，不，”他安慰她说。“那是我这辈子得到过的顶体面的一份恭维。那差不多是我进机器车间以前最后一回飞翔了；想到还有人喜欢它喜欢得——总归是件乐事。”
 
@@ -1892,13 +1915,14 @@ George turned to Mist’ Jackson, who had been listening benevolently in the hal
 “I risk it!” cried George, merrily. “I put her all on now﻿—ev’y cent! ’At boy’s go’ be flower o’ the flock!”
 
 ===Chinese===
+
 “这词儿搁在这雕像身上再贴切没有了，”比布斯一面上车，一面深信不疑地说。“这是一尊拉米达*尔*的雕像。”
 
 “嗬咿！”乔治得意洋洋。“老天！老天！您听呀！得嘞，少爷，她这座雕像拉米达*尔*得不得了，可拉米达*尔*的雕像，擦起灰来麻烦大得没边儿！”
 
 “我想也是！”比布斯说；这时发动机开始突突地搅动起来，片刻之后，他的身影就被卷出了视线。
 
-乔治转身朝着杰克逊先生——这位领班一直在门厅里慈和地听着。“他回回都是这句话，杰克逊先生——‘我想也是！’天天他都想法子叫我讲那拉米达*尔*的雕像，而回回*他*末了一句总是：‘我想也是！’您知道吗，杰克逊先生，他要是好利索了，那位年轻先生准能成全家的骄傲，杰克逊先生。没错儿，少爷，我这会儿就押他赢头一份儿钱！”
+乔治转身朝着杰克逊先生——这位领班一直在门厅里慈和地听着。“他回回都是这句话，杰克逊先生——‘我想也是！’天天他都想法子叫我讲那拉米达*尔*的雕像，而回回*他*末了一句总是：‘我想也是！’您知道吗，杰克逊先生，他要是好利索了，那位年轻先生准能成全家的骄傲，杰克逊先生。没错儿，先生，我这会儿就押他赢头一份儿钱！”
 
 “那笔钱你可得掂量着点儿，乔治！”杰克逊提醒这位热心人。“这宅子里的白人认识他可比你久得多。押他赢的，就你一个人！”
 
@@ -2004,7 +2028,8 @@ She looked panic-stricken immediately. “Oh, no,” she protested, quickly. “
 “What for? You do know how I feel, and you﻿—well, you’ve certainly *wanted* me to feel that way﻿—or else pretended﻿—”
 
 ===Chinese===
-“你听我说！”他嚷道。“咱们就没办法儿跨过这个‘先生’‘小姐’去吗？一个月有三十一号；这三十一号里头，差不多天天我都想方设法陪你待上一阵子，我想你到这会儿也该明白我的心意了——”
+
+“你听我说！”他嚷道。“咱们就没办法儿跨过这个‘先生’‘小姐’去吗？一个月有三十一天；这三十一天里头，差不多天天我都想方设法陪你待上一阵子，我想你到这会儿也该明白我的心意了——”
 
 她顿时慌了神。“哦，不，”她急忙分辩。“不，我不明白，而且——”
 
@@ -2125,12 +2150,12 @@ Upon each of Bibbs’s cheeks there was a hint of something almost resembling a 
 There had been something in her recognition of him unfamiliar to his experience, and he rode the warmer for it. Nor did he lack the impression that he would long remember her as he had just seen her: her veil tumultuously blowing back, her face glowing in the wind﻿—and that look of gay friendliness tossed to him like a fresh rose in carnival.
 
 ===Chinese===
-比布斯（Bibbs）一路飞驰，穿过开阔的乡野，行在棕黄的田地与洒满日光斑点的灰色树丛之间，去呼吸那奔涌而洁净的空气，头顶是一片辉煌的天空——那片天空在城里备受轻贱、备受糟践，以致从十月初到五月中，城里的人简直无法记起：蓝色才是头顶的正色。
+
+比布斯一路飞驰，穿过开阔的乡野，行在棕黄的田地与洒满日光斑点的灰色树丛之间，去呼吸那奔涌而洁净的空气，头顶是一片辉煌的天空——那片天空在城里备受轻贱、备受糟践，以致从十月初到五月中，城里的人简直无法记起：蓝色才是头顶的正色。
 
 比布斯的两颊上各自浮着一丝近似粉红的东西；那不是真正的血色，却无可否认是它的幽灵。这幻影有多少该算作风吹在他脸上的功劳，很难估算，因为毫无疑问，其中有一部分得归功于一位女士向他点了头——除此以外，再没有更正式的引荐了：一个月前，他撞见她朝他的窗子里张望。她分明是点了头；她点得妩媚动人。而在比布斯看来，她必是想借此传达她的宽恕。
 
 她认出他来时，那神情里有某种他从未经历过的东西，他一路坐着，心里为这个暖烘烘的。他也不缺这样的印象：他将长久地记得她方才的模样——她的面纱翻卷着向后飞扬，她的脸在风里发亮，还有那顾盼，快活而亲昵，像狂欢节上一枝新鲜玫瑰，朝他抛掷过来。
-
 
 ===Original===
 By and by, upon a rising ground, the driver halted the car, then backed and tacked, and sent it forward again with its nose to the south and the smoke. Far before him Bibbs saw the great smudge upon the horizon, that nest of cloud in which the city strove and panted like an engine shrouded in its own steam. But to Bibbs, who had now to go to the very heart of it, for a commanded interview with his father, the distant cloud was like an implacable genius issuing thunderously in smoke from his enchanted bottle, and irresistibly drawing Bibbs nearer and nearer.
@@ -2155,12 +2180,12 @@ Along these streets there were skinny shade-trees, and here and there a forest e
 Thence onward the car bore Bibbs through the older parts of the town where the few solid old houses not already demolished were in transition: some, with their fronts torn away, were being made into segments of apartment-buildings; others had gone uproariously into trade, brazenly putting forth “show-windows” on their first floors, seeming to mean it for a joke; one or two with unaltered façades peeped humorously over the tops of temporary office buildings of one story erected in the old front yards. Altogether, the town here was like a boardinghouse hash the Sunday after Thanksgiving; the old ingredients were discernible.
 
 ===Chinese===
+
 从那里起，他们驶过一条条木屋的街道，全都积满污垢，又从各自数不清的黑煤烟囱里给街道添上新的污垢；单薄得千奇百怪的木屋，造法上带着一千种马虎的怪主意，盖在狭窄的地块上，气鼓鼓地互相挤搡，把那点吝啬的阳光彼此遮住；都是些坏邻居，只等哪天夜里风向对了，就要连根带枝地彼此毁灭。它们只是在等着那阵风和一支香烟，到那时它们就会一同化为乌有——一撮香，烧在那尊神的三足鼎上。
 
-沿着这些街道，立着瘦骨伶仃的遮荫树，这里那里也还留着一两棵林地的榆树或胡桃树；可它们都在死去。有人说那是介壳虫（scale）害的，有人说是烟，还有人一口咬定是铺柏油和街道“改造”的缘故；可“庞大”正忙着奔它的“大”，顾不上为几棵树多费心思。他有成千上万根电报杆、电话杆、电灯杆和电车杆去接替树的位置。杆子难看极了，可没有谁放在心上；有时候电线落下来砸死人——可还没多到值得在意的地步，根本不碍事。
+沿着这些街道，立着瘦骨伶仃的遮荫树，这里那里也还留着一两棵林地的榆树或胡桃树；可它们都在死去。有人说那是介壳虫（scale）害的，有人说是烟，还有人一口咬定是铺柏油和街道“改造”的缘故；可庞大正忙着奔它的“大”，顾不上为几棵树多费心思。他有成千上万根电报杆、电话杆、电灯杆和电车杆去接替树的位置。杆子难看极了，可没有谁放在心上；有时候电线落下来砸死人——可还没多到值得在意的地步，根本不碍事。
 
 从那里起，汽车载着比布斯穿过城里较老的地段，那里少数尚未拆毁的结实老宅正处在过渡之中：有的前脸被扒掉，正被改成公寓楼的一段；有的喧闹地弃家住商，厚着脸皮在临街的底层摆出“陈列橱窗”，那样子倒像存心开个玩笑；还有一两幢门面原封未动的，从盖在老前院里的一层临时写字楼的顶上，诙谐地探出头来张望。总而言之，这一带的城像感恩节后礼拜天寄宿公寓的回锅杂烩；旧料还辨认得出来。
-
 
 ===Original===
 This was the fringe of Bigness’s own sanctuary, and now Bibbs reached the roaring holy of holies itself. The car must stop at every crossing while the dark-garbed crowds, enveloped in maelstroms of dust, hurried before it. Magnificent new buildings, already dingy, loomed hundreds of feet above him; newer ones, more magnificent, were rising beside them, rising higher; old buildings were coming down; middle-aged buildings were coming down; the streets were laid open to their entrails and men worked underground between palisades, and overhead in metal cobwebs like spiders in the sky. Trolley-cars and long interurban cars, built to split the wind like torpedo-boats, clanged and shrieked their way round swarming corners; motorcars of every kind and shape known to man babbled frightful warnings and frantic demands; hospital ambulances clamored wildly for passage; steam-whistles signaled the swinging of titanic tentacle and claw; riveters rattled like machine-guns; the ground shook to the thunder of gigantic trucks; and the conglomerate sound of it all was the sound of earthquake playing accompaniments for battle and sudden death. On one of the new steel buildings no work was being done that afternoon. The building had killed a man in the morning﻿—and the steelworkers always stop for the day when that “happens.”
@@ -2170,12 +2195,12 @@ And in the hurrying crowds, swirling and sifting through the brobdingnagian camp
 Bibbs was on time. He knew it must be “to the minute” or his father would consider it an outrage; and the big chronometer in Sheridan’s office marked four precisely when Bibbs walked in. Coincidentally with his entrance five people who had been at work in the office, under Sheridan’s direction, walked out. They departed upon no visible or audible suggestion, and with a promptness that seemed ominous to the newcomer. As the massive door clicked softly behind the elderly stenographer, the last of the procession, Bibbs had a feeling that they all understood that he was a failure as a great man’s son, a disappointment, the queer one of the family, and that he had been summoned to judgment﻿—a well-founded impression, for that was exactly what they understood.
 
 ===Chinese===
+
 这里已是庞大之神自家圣域的边缘，此刻比布斯到了那咆哮着的至圣所本身。汽车在每个路口都得停下，好让身穿黑衣的人群裹在尘土的漩涡里，打车前匆匆而过。崭新的宏伟楼宇早已蒙上灰暗，在他头顶几百英尺的高处隐隐耸立；更新、更宏伟的正在它们近旁升起，越升越高；老楼在往下倒；中年的楼也在往下倒；街道被剖开，露出肚肠，人们在地下靠着板桩干活，又在头顶的金属蛛网里干活，像天上的蜘蛛。电车和长长的城际车，造得能像鱼雷艇一样劈风，叮当尖啸着拐过熙熙攘攘的街角；人间所能造出的各种各样形制的汽车嘟嘟地发出骇人的警告和狂乱的喝令；医院救护车狂叫着抢路；汽笛呜呜，号令着巨大触腕与铁爪的挥动；铆钉枪哒哒响成一片，赛过机关枪；地面在巨型卡车的雷鸣里发抖；而这一切汇成的巨响，就是地震在替战斗和猝死伴奏的声音。那天下午，一座新的钢构楼没有开工。那座楼在早上砸死了一个人——每当这种“事”出了，钢结构工人照例当天歇工。
 
 而在匆匆的人潮里——他们旋转着、筛选着，流过这座大人国（Brobdingnag）一般的钢铁大营——可以看见随营的杂役和异教的妇人：今天有活干，今晚有舞跳。因为清教徒那干涩的嗓音，在这新埃及滚滚而来的喧嚣与轰鸣里，不过是脚下一片碎叶的枯响罢了。
 
-比布斯到得不早不晚。他知道必须“准到分毫”，不然父亲会认定这是岂有此理的事；他走进门时，谢里丹（Sheridan）办公室里那口大座钟恰好正指四点。与他进门同时，办公室里原先在谢里丹指挥下干活的五个人一齐走了出去。他们退出时并没有看得见或听得见的示意，动作敏捷利落，在新来的人看来透着不祥。年长的速记员是这支队伍的末尾；他身后那扇厚重的门咔哒一声轻轻合上，比布斯心里便有了一种感觉：他们都明白，他是一个大人物儿子的失败品，一个叫人失望的东西，家里的怪人，这一回是被召来听候审判的——这印象有根有据，因为那恰恰是他们心里所明白的。
-
+比布斯到得不早不晚。他知道必须“准到分毫”，不然父亲会认定这是岂有此理的事；他走进门时，谢里丹办公室里那口大座钟恰好正指四点。与他进门同时，办公室里原先在谢里丹指挥下干活的五个人一齐走了出去。他们退出时并没有看得见或听得见的示意，动作敏捷利落，在新来的人看来透着不祥。年长的速记员是这支队伍的末尾；他身后那扇厚重的门咔哒一声轻轻合上，比布斯心里便有了一种感觉：他们都明白，他是一个大人物儿子的失败品，一个叫人失望的东西，家里的怪人，这一回是被召来听候审判的——这印象有根有据，因为那恰恰是他们心里所明白的。
 
 ===Original===
 “Sit down,” said Sheridan.
@@ -2206,14 +2231,14 @@ Bibbs, leaning back in his chair, fixed his eyes contemplatively upon the ceilin
 That brought his father sharply round to face him. “You beat the devil! Bibbs, what *is* the matter with you? Why can’t you be like anybody else?”
 
 ===Chinese===
-比布斯往椅背上一靠，若有所思地把眼睛钉在天花板上。“我听见您跟吉姆（Jim）说过，”他用他那慢吞吞的腔调起了头。“您说过，他要是不向弗特里斯小姐（Miss Vertrees）求婚，您就把他跟我一块儿发落到机器车间去。所以我猜，这准就是您给我安排的打算。可是——”
+
+比布斯往椅背上一靠，若有所思地把眼睛钉在天花板上。“我听见您跟吉姆说过，”他用他那慢吞吞的腔调起了头。“您说过，他要是不向弗特里斯小姐求婚，您就把他跟我一块儿发落到机器车间去。所以我猜，这准就是您给我安排的打算。可是——”
 
 “可是什么？”谢里丹烦躁地说，因为儿子顿住了。
 
 “就没有一个您肯让*我*去向她求婚的人吗？”
 
 这一下叫他的父亲霍地转过身来，正面对着他。“你真叫人没法子！比布斯，你*究竟*是怎么了？你怎么就不能像旁人一个样？”
-
 
 ===Original===
 “Liver, maybe,” said Bibbs, gently.
@@ -2225,14 +2250,14 @@ He put the finishing touch on this etching with a snort, and turned again to the
 “Look out there!” he bade his son. “Look out o’ that window! Look at the life and energy down there! I should think *any* young man’s blood would tingle to get into it and be part of it. Look at the big things young men are doin’ in this town!” He swung about, coming to the mahogany desk in the middle of the room. “Look at what *I* was doin’ at your age! Look at what your own brothers are doin’! Look at Roscoe! Yes, and look at Jim! I made Jim president o’ the Sheridan Realty Company last New-Year’s, with charge of every inch o’ ground and every brick and every shingle and stick o’ wood we own; and it’s an example to any young man﻿—or ole man, either﻿—the way he took ahold of it. Last July we found out we wanted two more big warehouses at the Pump Works﻿—wanted ’em quick. Contractors said it couldn’t be done; said nine or ten months at the soonest; couldn’t see it any other way. What’d Jim do? Took the contract himself; found a fellow with a new cement and concrete process; kept men on the job night and day, and stayed on it night and day himself﻿—and, by George! we begin to *use* them warehouses next week! Four months and a half, and every inch fireproof! I tell you Jim’s one o’ these fellers that make miracles happen! Now, I don’t say every young man can be like Jim, because there’s mighty few got his ability, but every young man can go in and do his share. This town is God’s own country, and there’s opportunity for anybody with a pound of energy and an ounce o’ gumption. I tell you these young business men I watch just do my heart good! *They* don’t set around on the back fence﻿—no, sir! They take enough exercise to keep their health; and they go to a baseball game once or twice a week in summer, maybe, and they’re raisin’ nice families, with sons to take their places sometime and carry on the work﻿—because the work’s got to go *on*! They’re puttin’ their lifeblood into it, I tell you, and that’s why we’re gettin’ bigger every minute, and why *they’re* gettin’ bigger, and why it’s all goin’ to keep *on* gettin’ bigger!”
 
 ===Chinese===
+
 “兴许是肝气不顺吧。”比布斯温声说。
 
-“呸！连老格尼（Doc Gurney）都说，你器官上什么毛病没有。不是那个。你是个做梦的，比布斯；毛病就在这儿，毛病也*全*在这儿。哦，可不是那种做成大买卖的*大*梦想家！不是的，先生！你是那一路做梦的：往后院栅栏上一坐，净想这世上不知道该有多少烦恼！那一路人可造不起桥来，比布斯；造桥的是那一路人——找自己老婆的舅舅的连襟借一毛五分钱，好去买一毛钱的板烟、五分钱的奎宁！”
+“呸！连老格尼都说，你器官上什么毛病没有。不是那个。你是个做梦的，比布斯；毛病就在这儿，毛病也*全*在这儿。哦，可不是那种做成大买卖的*大*梦想家！不是的，先生！你是那一路做梦的：往后院栅栏上一坐，净想这世上不知道该有多少烦恼！那一路人可造不起桥来，比布斯；那是这样一路人——找自己老婆的舅舅的连襟借一毛五分钱，好去买一毛钱的板烟、五分钱的奎宁！”
 
 他从鼻子里哼出一声，给这幅蚀刻画添上最后一笔，随即又转身朝着窗户。
 
-“瞧外头！”他吩咐儿子。“瞧出那扇窗外头去！瞧瞧底下那一片生机和干劲！照我看，*随便*哪个年轻人的血都该发烫，都想投身进去，做它的一份子。瞧瞧这城里的年轻人正干着的大事！”他一转身，踱到屋子中央的红木写字台前。“瞧瞧我在你这个年纪的时候在干什么！瞧瞧你亲哥哥们在干什么！瞧瞧罗斯科（Roscoe）！对，再瞧瞧吉姆！去年新年我把吉姆扶上了谢里丹地产公司（Sheridan Realty Company）总裁的位子，我们名下的每一寸地、每一块砖、每一片屋瓦、每一根木料全归他管；看他接手这摊子办起事来的那股劲头，随便哪个年轻人——或者老头子——都得奉为榜样。去年七月，我们发觉泵厂那边还缺两座大仓库——急着要。承包商说办不到；说最快也得九、十个月；横竖看不出别的可能。吉姆怎么办？自己把合同接了下来；找到一个有新式水泥混凝土工艺的家伙；叫人手夜以继日钉在工地上，他自己也夜以继日钉在工地上——乖乖！下礼拜我们就开始*用*那两座仓库了！四个半月，每一寸都防火！我告诉你，吉姆就是那种能让奇迹发生的家伙！当然，我不是说随便哪个年轻人都做得了吉姆，有他那本事的人万中无一，可随便哪个年轻人都能扎进去，尽他的一份力。这座城是上帝自家的国度，谁有一磅的干劲、一盎司的精明，谁就有的是机会。我告诉你，这班年轻生意人，我看着心里就痛快！*他们*可不围着后院栅栏坐——不，先生！他们做足运动保住健康；夏天兴许一礼拜去看一场两场棒球赛；他们正养着像样的家，养着儿子，将来好接他们的班，把这份事业接着干下去——因为这份事业*非*干下去不可！我告诉你，他们正把自己的命血灌进去，这就是为什么我们一分钟一分钟地更大起来，为什么*他们*更大起来，为什么这一切还要*接着*更大下去！”
-
+“瞧外头！”他吩咐儿子。“瞧出那扇窗外头去！瞧瞧底下那一片生机和干劲！照我看，*随便*哪个年轻人的血都该发烫，都想投身进去，做它的一份子。瞧瞧这城里的年轻人正干着的大事！”他一转身，踱到屋子中央的红木写字台前。“瞧瞧我在你这个年纪的时候在干什么！瞧瞧你亲哥哥们在干什么！瞧瞧罗斯科！对，再瞧瞧吉姆！去年新年我把吉姆扶上了谢里丹地产公司（Sheridan Realty Company）总裁的位子，我们名下的每一寸地、每一块砖、每一片屋瓦、每一根木料全归他管；看他接手这摊子办起事来的那股劲头，随便哪个年轻人——或者老头子——都得奉为榜样。去年七月，我们发觉泵厂那边还缺两座大仓库——急着要。承包商说办不到；说最快也得九、十个月；横竖看不出别的可能。吉姆怎么办？自己把合同接了下来；找到一个有新式水泥混凝土工艺的家伙；叫人手夜以继日钉在工地上，他自己也夜以继日钉在工地上——乖乖！下礼拜我们就开始*用*那两座仓库了！四个半月，每一寸都防火！我告诉你，吉姆就是那种能让奇迹发生的家伙！当然，我不是说随便哪个年轻人都做得了吉姆，有他那本事的人万中无一，可随便哪个年轻人都能扎进去，尽他的一份力。这座城是上帝自家的国度，谁有一磅的干劲、一盎司的精明，谁就有的是机会。我告诉你，这班年轻生意人，我看着心里就痛快！*他们*可不围着后院栅栏坐——不，先生！他们做足运动保住健康；夏天兴许一礼拜去看一场两场棒球赛；他们正养着像样的家，养着儿子，将来好接他们的班，把这份事业接着干下去——因为这份事业*非*干下去不可！我告诉你，他们正把自己的命血灌进去，这就是为什么我们一分钟一分钟地更大起来，为什么*他们*更大起来，为什么这一切还要*接着*更大下去！”
 
 ===Original===
 He slapped the desk resoundingly with his open palm, and then, observing that Bibbs remained in the same impassive attitude, with his eyes still fixed upon the ceiling in a contemplation somewhat plaintive, Sheridan was impelled to groan. “Oh, Lord!” he said. “This is the way you always were. I don’t believe you understood a darn word I been sayin’! You don’t *look* as if you did. By George! it’s discouraging!”
@@ -2357,16 +2382,16 @@ Sheridan got up again. “I take my hat off to the man that can write a good ad,
 “You﻿—you may be﻿—” Bibbs said, indistinctly, the last word smothered in a cough.
 
 ===Chinese===
+
 “是的，先生。”
 
 “我明白了，”他父亲说，因为强自克制而呼吸急促。“就是说，你想写作，可你又不想写任何值得一提的东西。”
 
 “您认为——”
 
-谢里丹又站起来。“谁能写出一手好广告，我向他脱帽，”他着力地说。“如今这个国家顶好的写作人才，准准地就扎在广告这一行里。你买一本杂志，是冲着上面的好文章——你翻到背面瞧瞧！我告诉你，那一类的文章，我是出钱买的。你兴许觉得容易。你试试看！*我*试过，*我*干不来。我告诉你，广告这东西写出来，得叫人去做这世上最难叫人去做的事：得叫人把*钱*掏出来！你张口‘诗和散文’。我告诉你，真论起把字眼儿拼装到一块儿、好叫事情*发生*的本事，本城的 R·T·布洛斯（R. T. Bloss），一分钟里懂的，就比乔治·沃尔多·爱默生（George Waldo Emerson）一辈子懂的还多！”
+谢里丹又站起来。“谁能写出一手好广告，我向他脱帽，”他着力地说。“如今这个国家顶好的写作人才，准准地就扎在广告这一行里。你买一本杂志，是冲着上面的好文章——你翻到背面瞧瞧！我告诉你，那一类的文章，我是出钱买的。你兴许觉得容易。你试试看！*我*试过，*我*干不来。我告诉你，广告这东西写出来，得叫人去做这世上最难叫人去做的事：得叫人把*钱*掏出来！你张口‘诗和散文’。我告诉你，真论起把字眼儿拼装到一块儿、好叫事情*发生*的本事，本城的 R·T·布洛斯，一分钟里懂的，就比乔治·沃尔多·爱默生（George Waldo Emerson）一辈子懂的还多！”
 
 “您——您也许——”比布斯含含糊糊地说，最后一个字叫一阵咳嗽闷了回去。
-
 
 ===Original===
 “Of *course* I’m right! And if it ain’t just like you to want to take up with the most out-o’-date kind o’ writin’ there is! ‘Poems and essays’! My Lord, Bibbs, that’s *women’s* work! You can’t pick up a newspaper without havin’ to see where Mrs. Rumskididle read a paper on *Jane Eyre*, or *East Lynne*, at the God-Knows-What Club. And ‘poetry’! Why, look at Edith! I expect that poem o’ hers would set a pretty high-water mark for you, young man, and it’s the only one she’s ever managed to write in her whole *life*! When I wanted her to go on and write some more she said it took too much time. Said it took months and months. And Edith’s a smart girl; she’s got more energy in her little finger than you ever give me a chance to see in your whole body, Bibbs. Now look at the facts: say she could turn out four or five poems a year and you could turn out maybe two. That medal she got was worth about fifteen dollars, so there’s your income﻿—thirty dollars a year! That’s a fine success to make of your life! I’m not sayin’ a word against poetry. I wouldn’t take ten thousand dollars right now for that poem of Edith’s; and poetry’s all right enough in its place﻿—but you leave it to the girls. A man’s got to do a man’s work in this world!”
@@ -2374,10 +2399,10 @@ Sheridan got up again. “I take my hat off to the man that can write a good ad,
 He seated himself in a chair at his son’s side and, leaning over, tapped Bibbs confidentially on the knee. “This city’s got the greatest future in America, and if my sons behave right by me and by themselves they’re goin’ to have a mighty fair share of it﻿—a mighty fair share. I love this town. It’s God’s own footstool, and it’s made money for me every day right along, I don’t know how many years. I love it like I do my own business, and I’d fight for it as quick as I’d fight for my own family. It’s a beautiful town. Look at our wholesale district; look at any district you want to; look at the park system we’re puttin’ through, and the boulevards and the public statuary. And she grows. God! how she grows!” He had become intensely grave; he spoke with solemnity. “Now, Bibbs, I can’t take any of it﻿—nor any gold or silver nor buildings nor bonds﻿—away with me in my shroud when I have to go. But I want to leave my share in it to my boys. I’ve worked for it; I’ve been a builder and a maker; and two blades of grass have grown where one grew before, whenever I laid my hand on the ground and willed ’em to grow. I’ve built big, and I want the buildin’ to go on. And when my last hour comes I want to know that my boys are ready to take charge; that they’re fit to take charge and go *on* with it. Bibbs, when that hour comes I want to know that my boys are big men, ready and fit to hold of big things. Bibbs, when I’m up above I want to know that the big share I’ve made mine, here below, is growin’ bigger and bigger in the charge of my boys.”
 
 ===Chinese===
-“我*当然*没错！再瞧瞧你，偏要挑天底下最老掉牙的写作行当来入伙，这不正像你干的事吗！‘诗和散文’！我的老天，比布斯，那是*女人家*的活儿！你随手拿起一张报纸，就躲不开看到拉姆斯基德德尔太太（Mrs. Rumskididle）在上帝才知道的什么俱乐部里，宣读一篇论《简·爱》或者《东林怨》（East Lynne）的文章。还有‘诗’！嗐，瞧瞧伊迪丝（Edith）！我估摸她那首诗，够给你这个年轻人立下一道挺高的水位线了，而那是她*一辈子*里仅有的、总算写成的一首！我要她接着再写几首，她说太费工夫；说一写就得几个月几个月。伊迪丝是个机灵姑娘；她小指头里那点劲头，都比你让我有机会见着的、你全身的劲头多，比布斯。来，看看事实吧：比方说她一年拿得出四五首诗，你一年兴许拿得出两首。她那枚奖章值十五块钱上下，那么你的进项就是——一年三十块！拿这个当你一辈子的成就，可真了不起！我说诗，半个字的坏话也没有。眼下你就是拿一万块钱来，我也不换伊迪丝那首诗；诗搁在它本来的地方，尽够好了——可你把它留给姑娘们去弄。男人在世上，就得干男人的活儿！”
+
+“我*当然*没错！再瞧瞧你，偏要挑天底下最老掉牙的写作行当来入伙，这不正像你干的事吗！‘诗和散文’！我的老天，比布斯，那是*女人家*的活儿！你随手拿起一张报纸，就躲不开看到拉姆斯基德德尔太太（Mrs. Rumskididle）在上帝才知道的什么俱乐部里，宣读一篇论《简·爱》或者《东林怨》（East Lynne）的文章。还有‘诗’！嗐，瞧瞧伊迪丝！我估摸她那首诗，够给你这个年轻人立下一道挺高的水位线了，而那是她*一辈子*里仅有的、总算写成的一首！我要她接着再写几首，她说太费工夫；说一写就得几个月几个月。伊迪丝是个机灵姑娘；她小指头里那点劲头，都比你让我有机会见着的、你全身的劲头多，比布斯。来，看看事实吧：比方说她一年拿得出四五首诗，你一年兴许拿得出两首。她那枚奖章值十五块钱上下，那么你的进项就是——一年三十块！拿这个当你一辈子的成就，可真了不起！我说诗，半个字的坏话也没有。眼下你就是拿一万块钱来，我也不换伊迪丝那首诗；诗搁在它本来的地方，尽够好了——可你把它留给姑娘们去弄。男人在世上，就得干男人的活儿！”
 
 他在儿子身旁的椅子上坐下，俯过身来，推心置腹地在比布斯的膝盖上敲了敲。“这座城有着全美国顶大的前程，只要我几个儿子对得起我、也对得起他们自己，他们就要分到好大的一份——好大的一份。我爱这座城。它是上帝自家的脚凳，也不知道多少年了，它天天替我挣钱，从没间断。我爱它就像爱我自己的买卖；谁要是动它，我动手护它，跟护我自家人一样快。它是座美丽的城。瞧瞧我们的批发商业区；爱瞧哪个区就瞧哪个区；瞧瞧我们正在修通的公园系统，还有林荫大道，还有公共雕像。她还在长。天哪！瞧她长得多欢！”他变得极其凝重，说话带着庄严。“听着，比布斯，等到我不得不走的时候，这些东西我一样也带不走——金子银子、楼房债券，裹进寿衣里一样也带不走。可我要把它里头我的那一份留给儿子们。我为它出过力；我是个建造的人，一个成就事业的人；凡是我把手按在地上、心念一动吩咐草长起来的地方，从前长一根草的，如今就长出两茎来。我造得大，我要这建造继续下去。等我最后一点钟来到，我要知道我的儿子们准备好接手了；要他们配接手，把它*接着*搞下去。比布斯，等那一点钟敲响，我要知道我的儿子们都是大人物，拿得住大东西，也配拿。比布斯，等我到了上头，我要知道我在下头挣成自个儿名下的那大一份，正在儿子们的掌管里越变越大。”
-
 
 ===Original===
 He leaned back, deeply moved. “There!” he said, huskily. “I’ve never spoken more what was in my heart in my life. I do it because I want you to understand﻿—and not think me a mean father. I never had to talk that way to Jim and Roscoe. They understood without any talk, Bibbs.”
@@ -2468,13 +2493,14 @@ Having read so far as the word “peace,” Bibbs suffered an interruption inter
 “Oh, hush up, mamma! I’d like to know, then, if she says her new friends tell her he’s got such a reputation that he oughtn’t to come here, what about his not going to *her* house. How—”
 
 ===Chinese===
+
 “你*顶好*回家去！”比布斯听见妹妹在尖声大嚷。“你顶好回家去，把心思多往你*丈夫*身上搁一点！”
 
 “伊迪，伊迪！”他听见母亲在劝解，做着和事佬。
 
 “你给我听着！”这是西比尔，她的声音又尖刻又发颤。“不许你这样跟我说话！我来，是要把我听到的话告诉谢里丹老太太，她要觉得应当，就让她去告诉谢里丹老先生，我这可是为了你自己好。”
 
-“是啊，你是为了我好！”伊迪丝挪揄的笑声呜呜地大响起来。“是啊，就是为了我好！*你*再没有旁的缘故！*哦*，哪里话！*你*才不是存心要拆散博比·拉姆霍恩和我，因为——”
+“是啊，你是为了我好！”伊迪丝揶揄的笑声呜呜地大响起来。“是啊，就是为了我好！*你*再没有旁的缘故！*哦*，哪里话！*你*才不是存心要拆散博比·拉姆霍恩和我，因为——”
 
 “伊迪，伊迪！好了，好了！”
 
@@ -2624,9 +2650,10 @@ Mary looked aside, but otherwise she was able to maintain her composure. “I ha
 “That’s it exactly!” was the naive and ardent response of Sibyl. “What I feel about it is that a man with his reputation isn’t at all suitable for Edith, and the family ought to be made to understand it. I tell you,” she cried, with a sudden access of vehemence, “her father ought to put his foot down!”
 
 ===Chinese===
+
 玛丽把脸转向一边；除此之外，她总算还能维持镇定。“我印象里他是你的朋友，”她说；又慌忙添上一句，“也是你丈夫的朋友。”
 
-“哦，是啊，”客人恍惚地说。“他是，那自然。一个男人爱热闹一点的名声，对结了婚的人自然不该算多大的事。要紧的是*牵涉到少女*的时候。到了那时候，就可能非常非常危险了。有许许多多的事，结了婚的人做来安全而正当，搁在一个少女身上就可能轻率得吓人。你不以为然吗，弗特里斯小姐？”
+“哦，是啊，”客人恍惚地说。“他是，那自然。一个男人爱热闹一点的名声，对结了婚的人自然不该算多大的事。要紧的是牵涉到少女的时候。*到了那时候*，就可能非常非常危险了。有许许多多的事，结了婚的人做来安全而正当，搁在一个少女身上就可能轻率得吓人。你不以为然吗，弗特里斯小姐？”
 
 “我不知道，”直来直去的玛丽答道。“你的意思是，你打算继续做拉姆霍恩先生的朋友，却不赞成谢里丹小姐这么做？”
 
@@ -2696,11 +2723,12 @@ Sibyl rippled and cooed again. “There isn’t *anybody* ever made such a hit w
 “No, no,” said Mary, quickly. “You mustn’t—”
 
 ===Chinese===
+
 西比尔又咯咯地咕咕起来。“谢里丹老先生活了这一辈子，还没有*谁*把你迷他迷成这样过。再说，我们*大家*自然都巴望，你在这个家里的事务里，不至于始终算个外人！”（这句俏皮话，又制造出一阵更响的笑声。）“既然这是*我的*本分，呃，在某种意义上，我想它未尝不可以算作你的本分。”
 
 “不，不！”玛丽厉声叫道。
 
-“你听我说，”西比尔说。“如今假定我把这套话拿去对谢里丹老先生讲，伊迪丝说这不是真的；假定她说拉姆霍恩名声清白，说我是把不负责任的闲话学舌给人，再假定（这是最可能的）她发起脾气，说这些话全是我编造的，那我可怎么办？谢里丹老先生不认得基特斯比太太和她女儿，反正她们也提不上去。可是假定我能够这样说：‘好吧，你要证据，去问弗特里斯小姐。她是同我一道来的，此刻就在隔壁屋里等着，为的是——’”
+“你听我说，”西比尔说。“如今假定我把这套话拿去对谢里丹老先生讲，伊迪丝说这不是真的；假定她说拉姆霍恩名声清白，说我是把不负责任的闲话学舌给人，再假定（这是最可能的）她发起脾气，说这些话全是我编造的，那我可怎么办？谢里丹老先生不认得基特斯比太太和她女儿，反正她们也指望不上。可是假定我能够这样说：‘好吧，你要证据，去问弗特里斯小姐。她是同我一道来的，此刻就在隔壁屋里等着，为的是——’”
 
 “不，不，”玛丽连忙说。“你可不能——”
 
@@ -2712,7 +2740,8 @@ She stopped, afraid—at the wrong time—that she had been too vehement, but a 
 “After nothing on earth but to get his finger in that old man’s money-pile, over there, next door!” The voice was vulgar, the words were vulgar—and the plain truth was vulgar! How it rang in Mary Vertrees’s ears! The clear mirror had caught its own image clearly in the flawed one at last.
 
 ===Chinese===
-“再听我说一分钟，”西比尔推心置腹地催促道。在她自己想来，她如今是站在踏实的地界上了，对成功毫不怀疑。“你自然不愿意一开头就卷进一家人吵架，可要是*你*卷进去，那就成了一场架了。你在那边有多重的分量，你自己都不知道，而谁也没有权利说你插手，除非说是出于最纯粹的善意。你难道看不出，吉姆和他父亲反倒会因此越发敬重你吗？弗特里斯小姐，听我说！你难道看不出，这件事你和我*本该*去做吗？你当罗伯特·拉姆霍恩为她动过半根指头的心思吗？你当不是为着钱，他那样的人肯*看*伊迪丝·谢里丹一眼吗？”西比尔情绪的浪头又涌了上来。“我告诉你，他图的天底下就这一样：把他的指头伸进那老头儿的钱堆里去——就在那边，隔壁！为了这个他*谁*都肯娶。娶伊迪丝？”她嚷道。“我告诉你，为了*那个*，他肯娶他们家的黑鬼厨子！”
+
+“再听我说一分钟，”西比尔推心置腹地催促道。在她自己想来，她如今是站在踏实的地界上了，对成功毫不怀疑。“你自然不愿意一开头就卷进一家人吵架，可要是*你*卷进去，那就不算一场家丑争吵了。你在那边有多重的分量，你自己都不知道，而谁也没有权利说你插手，除非说是出于最纯粹的善意。你难道看不出，吉姆和他父亲反倒会因此越发敬重你吗？弗特里斯小姐，听我说！你难道看不出，这件事你和我*本该*去做吗？你当罗伯特·拉姆霍恩为她动过半根指头的心思吗？你当不是为着钱，他那样的人肯*看*伊迪丝·谢里丹一眼吗？”西比尔情绪的浪头又涌了上来。“我告诉你，他图的天底下就这一样：把他的指头伸进那老头儿的钱堆里去——就在那边，隔壁！为了这个他*谁*都肯娶。娶伊迪丝？”她嚷道。“我告诉你，为了*那个*，他肯娶他们家的黑鬼厨子！”
 
 她收住了口——偏挑了个不是时候的时候——生怕自己过火了；可是朝玛丽一瞥，她又放了心：西比尔断定，她已经造成了她指望的效果。玛丽并没有看她；她直勾勾瞪着面前的墙壁，两眼睁得大大的，闪着光。西比尔望她的时候，她分明又白了一分。
 
@@ -2726,11 +2755,12 @@ She stopped, puzzled. Mary Vertrees had gone from pale to scarlet, and now, stil
 Sibyl was a little taken aback. She supposed Mary had remembered something neglected and necessary for the instruction of a servant, and that she would return in a moment; but it was rather a rude excess of absentmindedness not to have excused herself, especially as her guest was talking. And, Mary’s return being delayed, Sibyl found time to think this unprefaced exit odder and ruder than she had first considered it. There might have been more excuse for it, she thought, had she been speaking of matters less important—offering to do the girl all the kindness in her power, too!
 
 ===Chinese===
+
 西比尔使出了她压轴的叫价，要把这桩事敲死。她把她的交易摆了出来。“你且放宽心，”她满脸堆着阳光说，“别愁这一来把伊迪丝得罪下了。反正过些时候她也就消了气；可万一她存心使坏，叫你上那边串门的时候不得安生，或是想方设法把你*晾*在一边，那怕什么，*我*有房子，吉姆爱上我那儿去。我*想*伊迪丝不至于*那样*；她巴不得你带她周旋于那些时髦阔人的圈子，还巴望不过来呢，可她万一*真*那样，你也不必发愁。还有一层——我想，这话出自吉姆的亲弟媳之口，你总不至于见怪。当然，你和吉姆的事到了哪一步，我不清楚，不过吉姆和罗斯科，亲弟兄再像也没有了，而罗斯科拿定主意可慢得很；我从前有时还当他当真永远*不会*拿定呢。喏，我的意思是，这样的事情，妯娌们能帮的忙多着呢。有许多体己话可以说，还有许多——”
 
 她纳闷地收了口。玛丽·弗特里斯已经由白转红；此刻，红固然还是红着，她却站起身来，一句解释的话也没有——旁的话也一句没有——慢慢走到敞开的门口，走出了屋子。
 
-西比尔略略吃了一惊。她猜玛丽是记起了什么疏漏了的、须得嘱咐仆人的要紧事，一会儿就会回来；可是连一声“失陪”也不说，这份心不在焉也失礼得过头了，何况她这位主人家还正谈着话。玛丽的回转迟迟不至，西比尔便得了闲空，越想越觉得这场不打招呼的退场，比她起初掂量的更古怪、更无礼。她心想，倘若她方才谈的是些无足轻重的事，这举动倒还多一分可恕——何况她还许诺要竭尽所能地照拂那姑娘呢！
+西比尔略略吃了一惊。她猜玛丽是记起了什么疏漏了的、须得嘱咐仆人的要紧事，一会儿就会回来；可是连一声“失陪”也不说，这份心不在焉也失礼得过头了，何况她这位客人还正说着话。玛丽的回转迟迟不至，西比尔便得了闲空，越想越觉得这场不打招呼的退场，比她起初掂量的更古怪、更无礼。她心想，倘若她方才谈的是些无足轻重的事，这举动倒还多一分可恕——何况她还许诺要竭尽所能地照拂那姑娘呢！
 
 ===Original===
 Sibyl yawned and swung her muff impatiently; she examined the sole of her shoe; she decided on a new shape of heel; she made an inventory of the furniture of the room, of the rugs, of the wallpaper and engravings. Then she looked at her watch and frowned; went to a window and stood looking out upon the brown lawn, then came back to the chair she had abandoned, and sat again. There was no sound in the house.
@@ -2802,11 +2832,12 @@ Sheridan had decided to conclude his day’s work early that afternoon, and at a
 Herr Favre shook his head, much amused. “There are *no* white ones,” he said. “There is no white *anything* in your city; no white window-curtains, no white house, no white peeble!” He pointed upward. “Smoke!” Then he sniffed the air and clasped his nose between forefinger and thumb. “Smoke! Smoke ef’rywhere. Smoke in your insites.” He tapped his chest. “Smoke in your lunks!”
 
 ===Chinese===
+
 “没有白的，”法弗尔先生朝街道两侧一长排一长排的房屋挥了挥手。“没有白的花边窗纱；统统是‘亏’的花边窗纱。”
 
 “哦，我懂了！”谢里丹宽容地大笑。“你是说‘灰’。不是的，它们不是灰的，是白的。灰的我可一种也没见过。”
 
-法弗尔先生直摇头，觉得有趣极了。“根本没有白的，”他说。“你们这座城里就没有一样白东西；没有白窗纱，没有白房子，没有一粒白鹅卵石！”他朝头顶上一指。“烟！”跟着他嗅了嗅空气，用食指和拇指捏住了鼻子。“烟！哪儿都是烟。烟进了你们的肚肠。”他敲了敲自己的胸口。“烟进了你们的‘废’！”
+法弗尔先生直摇头，觉得有趣极了。“根本没有白的，”他说。“你们这座城里就没有一样白东西；没有白窗纱，没有白房子，没有一个白净的人！”他朝头顶上一指。“烟！”跟着他嗅了嗅空气，用食指和拇指捏住了鼻子。“烟！哪儿都是烟。烟进了你们的肚肠。”他敲了敲自己的胸口。“烟进了你们的‘废’！”
 
 ===Original===
 “Oh! *Smoke!*” Sheridan cried with gusto, drawing in a deep breath and patently finding it delicious. “You *bet* we got smoke!”
@@ -2886,9 +2917,10 @@ They had arrived at the Pump Works; and for an hour Mr. Favre was personally con
 “Fine young man, yes,” said Herr Favre.
 
 ===Chinese===
+
 “到时候一分钟也不差，全都给你备好，”吉姆说。“我这就要跟林克斯（Links）和谢尔曼（Sherman）把两座仓库从地基到屋顶统统过一遍。我看哪，验收也保准能过！”
 
-“那好，等你把这件事料理完，”父亲说，“就去带你那位姑娘兜风。乖乖！这是你挣来的！你告诉她，她在我这儿可是挂得上号的人物！”他跨进汽车，打趣似的挥手作别；车轮重新转动之后，他把那张宽脸转向同车的客人，满脸红光，分明是让骄傲照亮的。“这才像我的好几子吉姆！”他说。
+“那好，等你把这件事料理完，”父亲说，“就去带你那位姑娘兜风。乖乖！这是你挣来的！你告诉她，她在我这儿可是挂得上号的人物！”他跨进汽车，打趣似的挥手作别；车轮重新转动之后，他把那张宽脸转向同车的客人，满脸红光，分明是让骄傲照亮的。“这才像我的好儿子吉姆！”他说。
 
 “好一位青年才俊，是啊。”法弗尔先生说。
 
@@ -2928,11 +2960,12 @@ The boy moved away philosophically. “Extry! Extry!” he shrilled. “Three me
 “Don’t forget, Mr. Farver,” Sheridan completed his interrupted farewells. “I’ll come by to take you up to our house for dinner. I’ll be here for you about half-past five tomorrow afternoon. Hope you ’njoyed the drive much as I have. Good night—good night!” He leaned back, speaking to the chauffer. “Now you can take me around to the Central City barbershop, boy. I want to get a shave ’fore I go up home.”
 
 ===Chinese===
+
 “去去！”谢里丹笑道。“谁要看事故？去去！”
 
 那孩子达观地挪开了。“号外！号外！”他尖声叫着。“死了三个人！号外！百万富翁死了！还有两个也死了！号外！号外！”
 
-“别忘了，法弗尔先生，”谢里丹把被打断的道别续完。“我回头过来接你到我们家吃晚饭。明天下午五点半，我来这儿等你。希望你这一趟兜得跟我一样痛快。晚安——晚安！”他朝椅背上一靠，吩咐司机：“这会儿你送我去中央城理发馆（Central City barbershop），伙计。我想在上楼回家之前先刮个脸。”
+“别忘了，法弗尔先生，”谢里丹把被打断的道别续完。“我回头过来接你到我们家吃晚饭。明天下午五点半，我来这儿等你。希望你这一趟兜得跟我一样痛快。晚安——晚安！”他朝椅背上一靠，吩咐司机：“这会儿你送我去中央城理发馆（Central City barbershop），伙计。我想在回家之前先刮个脸。”
 
 ===Original===
 “Extry! Extry!” screamed the newsboys, zigzagging among the crowds like bats in the dusk. “Extry! All about the horrable acci*dent*! Extry!” It struck Sheridan that the papers sent out too many “Extras”; they printed “Extras” for all sorts of petty crimes and casualties. It was a mistake, he decided, critically. Crying “Wolf!” too often wouldn’t sell the goods; it was bad business. The papers would “make more in the long run,” he was sure, if they published an “Extra” only when something of real importance happened.
@@ -2960,9 +2993,10 @@ But as he crossed the pavement to the brilliant glass doors of the barbershop, a
 “Jeest!” cried the first, staring insanely.
 
 ===Chinese===
+
 可就在他穿过人行道、走向理发馆那几扇亮得耀眼的玻璃门时，另一个报童一把抓住方才那个叫卖伙伴的胳膊。
 
-“喂，亚勒恩（Yallern），”这一个说，嗓音敬畏得发哑。“你晓得方才那位是‘谁’不？”
+“喂，亚勒恩（Yallern），”这一个说，嗓音敬畏得发哑。“你晓得方才那位是*谁*不？”
 
 “谁？”
 
@@ -3154,11 +3188,12 @@ Bibbs nodded gravely. “Yes, yes,” he murmured.
 “Yes,” said Bibbs, “I﻿—” And that seemed all he had to say just then.
 
 ===Chinese===
+
 “我该告诉您——我——”玛丽慌里慌张地开口。她咬住嘴唇，静静坐了片刻，随后定下神来说。“这事一定显得很古怪，我——”
 
 “不，不！”比布斯恳切地分辩。“一点儿也不——一点儿也不。”
 
-“可它确实古怪，”玛丽说。“我原本没打算到公墓来，谢里丹先生，可是宅子里管事的人当中的一个走过来，对我低声说‘家里人盼着我也来’——我想是您姐姐打发他来的。所以我来了。可是等到了这儿，我——唉，我觉得也许我——”
+“可它确实古怪，”玛丽说。“我原本没打算到公墓来，谢里丹先生，可是宅子里管事的人当中的一个走过来，对我低声说‘家里人盼着我也来’——我想是您妹妹打发他来的。所以我来了。可是等到了这儿，我——唉，我觉得也许我——”
 
 比布斯郑重地点了点头。“是的，是的，”他低声说。
 
@@ -3180,6 +3215,7 @@ Bibbs started in blank perplexity, not knowing what she meant to do.
 Bibbs drew a long breath and waited till he could command his voice. “I’ve never been able to apologize quickly,” he said, with his accustomed slowness, “because if I try to I stammer. My brother Roscoe whipped me once, when we were boys, for stepping on his slate-pencil. It took me so long to tell him it was an accident, he finished before I did.”
 
 ===Chinese===
+
 玛丽从蒙尘的车窗里向外望。“劳驾，我看我们顶好动身回家了吧，”她说。
 
 “是啊，”比布斯应道，身子却不动。“没等我们到那儿，天就要黑透了。”
@@ -3188,7 +3224,7 @@ Bibbs drew a long breath and waited till he could command his voice. “I’ve n
 
 比布斯茫然失措地一怔，不知道她要做什么。
 
-“车夫！”她用清亮的嗓门大声唤道。“车夫！劳驾开车吧！车夫！请在谢里丹先生家北边那户人家停一停，劳驾。”车轮开始转动，她重新靠回比布斯身边坐好。“我们上车的时候我就看见他睡着了，”她说。“想必他们夜里点儿活儿很不少。”
+“车夫！”她用清亮的嗓门大声唤道。“车夫！劳驾开车吧！车夫！请在谢里丹先生家北边那户人家停一停，劳驾。”车轮开始转动，她重新靠回比布斯身边坐好。“我们上车的时候我就看见他睡着了，”她说。“想必他们夜里的活儿很不少。”
 
 比布斯长长吸了一口气，等到能够驾驭自己的嗓音才开口。“我从来没能把道歉的话说得快，”他照他惯常的慢腔说，“因为一急我就结巴。小时候有一回，我踩了哥哥罗斯科的石板笔，他抽了我一顿。我费了老半天才跟他说清楚那是个意外，等我说完，他也打完了。”
 
@@ -3294,13 +3330,14 @@ He let her have her own way, following her into the dining-room, and was gratefu
 “I had only been to the door,” he said. “Good night, Sibyl.”
 
 ===Chinese===
+
 “不，我还是——”
 
 “要去。我要你去。你父亲睡下了，那边都安静了——全都累垮了。就来一分钟。”
 
 他让了步；进了屋子，她带着真切的情意把那句话又说了一遍：“‘全都累垮了！’哼，要真有谁累垮了，那就是*你*，比布斯！我也不奇怪；这从头到尾的活儿全是你一个人做的。你可得再不能病倒了。我得叫你喝一点儿白兰地。”
 
-他随她自便，跟着她进了餐室；她打餐具柜上一只细颈酒瓶里斟了满满一小盅递给他，他心里很是感激。罗斯科阴沉沉地给自己在一只大些的杯子里斟了一份分量重得多的奠酒；两个月人坐着，西比尔则倚着餐具柜，把这一天的种种情节检阅了一遍，又把送花送花圈的人的名姓一一数起。比布斯起身要走时，她再三强留；见他执意要走，便送他到前门。他开了门，她说：
+他随她自便，跟着她进了餐室；她打餐具柜上一只细颈酒瓶里斟了满满一小盅递给他，他心里很是感激。罗斯科阴沉沉地给自己在一只大些的杯子里斟了一份分量重得多的酒；两个人坐着，西比尔则倚着餐具柜，把这一天的种种情节检阅了一遍，又把送花送花圈的人的名姓一一数起。比布斯起身要走时，她再三强留；见他执意要走，便送他到前门。他开了门，她说：
 
 “比布斯，我们碰见你的时候，你正打弗特里斯宅里出来。你怎么会在那儿？”
 
@@ -3370,14 +3407,14 @@ There was a muffled explosion beneath the floor, and the windows rattled. The fi
 There came a second explosion, and Uncle Gideon ran out into the hall. Bibbs went to the head of the great staircase, and, looking down, discovered the source of the disturbance. Gideon’s grandson, a boy of fourteen, had brought his camera to the funeral and was taking “flashlights” of the Moor. Uncle Gideon, reassured by Bibbs’s explanation, would have returned to finish his quotation from Bildad the Shuhite, but Bibbs detained him, and after a little argument persuaded him to descend to the dining-room whither Bibbs followed, after closing the door of his father’s room.
 
 ===Chinese===
+
 比布斯轻轻推开门。父亲穿着内衣，脸朝下躺在床上；吉迪恩叔公坐在近旁一把摇椅里，前摇后晃，一边说话一边抚着自己长长的白胡须，两眼直望天花板。比布斯急切地朝他招手，叔公却毫不理会。
 
-“书亚人比勒达开口了，他他说：‘你的儿女若得罪了他，他必把他们丢弃——’”
+“书亚人比勒达开口了，他说：‘你的儿女若得罪了他，他必把他们丢弃——’”
 
 楼下地板底下传来一声闷闷的爆响，窗玻璃震得咯咯直响。床上脸朝下躺着的那个人影一动不动，吉迪恩叔公却从椅子里蹿了起来。“我的天！”他喊道，“那是什么？”
 
 第二声爆响接踵而至，吉迪恩叔公奔到门厅里去了。比布斯走到大楼梯口，朝下一望，找到了这场骚动的源头。吉迪恩的孙子——一个十四岁的男孩——带着照相机来送葬，这会儿正给摩尔人像拍“镁光照片”。吉迪恩听了比布斯的解释放了心，转身还要回去把书亚人比勒达那段引文念完；比布斯却把他拦住，小小争执了几句，才劝得他下楼进餐厅；比布斯随后跟去，先掩上了父亲房间的门。
-
 
 ===Original===
 He kept his eye on Gideon after dinner, diplomatically preventing several attempts on the part of that comforter to reascend the stairs; and it was a relief to Bibbs when George announced that an automobile was waiting to convey the ancient man and his grandson to their train. They were the last to leave, and when they had gone Bibbs went sighing to his own room.
@@ -3402,12 +3439,12 @@ He stretched himself wearily upon the bed, but presently rose, went to the windo
 > Three miles may be three hundred miles, or it may be three feet. When it is three feet you have not time to say a great deal before you reach the end of it. Still, it may be that one should begin to speak.
 
 ===Chinese===
-> 美立在墓碑之间并不显得不合时宜。它立在哪里都不合时宜。可是，一个已经同男人订过婚的女子，在他的葬礼上是不会显得美的。不过，在一个她认识而且喜欢的男人的葬礼上，女子却可能显得美。而在那种情形之下，倘若她同死者的兄弟同车从墓园回家，她多半不想说话：她也不愿那位兄弟开口。沉默通常不是愚蠢便是怯懦。可对于一个男人——想说快了就口吃，不口吃时又拖沓得没有谁有工夫听完他一句话——沉默是明智的。然而沉默太多也难免惹人起疑。那也许是矜持，也许是一片空洞。也许是威严，也许是一口假牙。
+
+> 美立在墓碑之间并不显得不合时宜。它立在哪里都不会不合时宜。可是，一个已经同男人订过婚的女子，在他的葬礼上是不会显得美的。不过，在一个她认识而且喜欢的男人的葬礼上，女子却可能显得美。而在那种情形之下，倘若她同死者的兄弟同车从墓园回家，她多半不想说话：她也不愿那位兄弟开口。沉默通常不是愚蠢便是怯懦。可对于一个男人——想说快了就口吃，不口吃时又拖沓得没有谁有工夫听完他一句话——沉默是明智的。然而沉默太多也难免惹人起疑。那也许是矜持，也许是一片空洞。也许是威严，也许是一口假牙。
 
 > 有时候，一种本来闻不见的气味，会在一个小小的封闭处所里变得可以闻见，譬如一辆关上门的马车。从一位小姐的手套里升起来的、幽灵一样的汽油味儿，对于坐在她身旁的男人，也许比春天阿卡狄亚（Arcady）的全部芬芳更甜美。这得看是哪位小姐——不过，确有其人！
 
 > 三英里可以是三百英里，也可以是三英尺。它若是三英尺，你还没来得及说上多少话，就已经到了头。尽管如此，人也许还是应当开口的。
-
 
 ===Original===
 > No one could help wishing to stay in a world that holds some of the people that are in this world. There are some so wonderful you do not understand how the dead *could* die. How could they let themselves?
@@ -3462,12 +3499,12 @@ During the drive Mrs. Sheridan talked fragmentarily of Jim’s childhood. “But
 “It’s a pity! Oh, it’s a pity!” she moaned. “And you’ll have to learn to know about ’em *now*, Bibbs! I haven’t said much to you, because I felt it was all between your father and you, but I honestly do believe it will just kill him if he has to have any more trouble on top of all this! You mustn’t *let* him, Bibbs—you mustn’t! You don’t know how he’s grieved over you, and now he can’t stand any more—he just can’t! Whatever he says for you to do, you *do* it, Bibbs, you *do* it! I want you to promise me you will.”
 
 ===Chinese===
-“哦，我不是在怪你，比布斯，”她说。“你回来以后，吉姆晚上就很少在家——又是办他的事，又是出门拜访，又是上戏园子逛别处，常常连饭都不在家里吃。就在他出事前的那个晚上，他还在泵厂那一带一家寒碜的小饭铺里吃的饭呢，他一门心思维着夜工，样样都要赶在他答应爸爸的那个钟点上收尾弄齐整。我寻思，要是机会再多些，你兴许也会多陪陪吉姆的，比布斯。我猜你简直觉得你压根儿谈不上真正认得他。”
+
+“哦，我不是在怪你，比布斯，”她说。“你回来以后，吉姆晚上就很少在家——又是办他的事，又是出门拜访，又是上戏园子逛别处，常常连饭都不在家里吃。就在他出事前的那个晚上，他还在泵厂那一带一家寒碜的小饭铺里吃的饭呢，他一门心思盯着夜工，样样都要赶在他答应爸爸的那个钟点上收尾弄齐整。我寻思，要是机会再多些，你兴许也会多陪陪吉姆的，比布斯。我猜你简直觉得你压根儿谈不上真正认得他。”
 
 “我想我实在谈不上，妈妈。您瞧，他忙；再说，他感兴趣的那些事，我也说不上什么话，因为我对它们懂得不多。”
 
 “可惜呀！唉，可惜呀！”她哀声说道。“如今你可非得学着懂那些事儿不可了，比布斯！我一直没多跟你说，因为我觉得这都是你父亲跟你之间的事；可我实实在在相信这一条：这一摊子事上头再添一桩烦恼，就要活活要了他的命！你不能容他那样，比布斯——你不能容！你不知道他为你的事伤了多少心，如今他再也受不住了——实在受不住了！不管他叫你做什么，你就去做，比布斯，你就去做！我要你答应我，你肯的。”
-
 
 ===Original===
 “I would if I could,” he said, sorrowfully.
@@ -3594,7 +3631,7 @@ She rose at once and went into the reception-room; there was a flurry of whisper
 
 她立刻起身走进会客室；一阵窃窃私语的忙乱过后，门厅里响起蹑手蹑脚的脚步声——伊迪丝和她的追求者换到更远的一间屋子去了。谢里丹太太回到书房的椅子上。
 
-“他们不会再打搅你了，爸爸。”她用安慰的口气说，“吃午饭的时候她告诉我，他来过电话，说今晚要来；我说我看他最好还是等几天，可她说她已经应了他了。”她顿了顿，又添上一句，颇有些心虚：“我隐隐约约觉得，罗斯科兴许不像从前那样喜欢他了。也许——也许你最好问问罗斯科，爸爸。”谢里丹庄重地点了点头，她便赶忙收住：“可别说是‘我’叫你说的。反正我也兴许弄错了。”
+“他们不会再打搅你了，爸爸。”她用安慰的口气说，“吃午饭的时候她告诉我，他来过电话，说今晚要来；我说我看他最好还是等几天，可她说她已经应了他了。”她顿了顿，又添上一句，颇有些心虚：“我隐隐约约觉得，罗斯科兴许不像从前那样喜欢他了。也许——也许你最好问问罗斯科，爸爸。”谢里丹庄重地点了点头，她便赶忙收住：“可别说是*我*叫你说的。反正我也兴许弄错了。”
 
 ===Original===
 
@@ -3606,7 +3643,7 @@ Her husband evidently had no difficulty in following her train of thought, for h
 
 ===Chinese===
 
-他又点了点头，两个人静坐了好一阵，末了谢里丹太太轻轻吸了一下鼻子，打破了沉默——她坠入了遐想，遐想带来了眼泪。“那位弗特里斯小姐是个好姑娘，”她说。“‘她’可是没得挑的。”
+他又点了点头，两个人静坐了好一阵，末了谢里丹太太轻轻吸了一下鼻子，打破了沉默——她坠入了遐想，遐想带来了眼泪。“那位弗特里斯小姐是个好姑娘，”她说。“*她*可是没得挑的。”
 
 她丈夫显然毫不费力就跟上了她的思路，因为他又一次点了点头，表示同意。
 
@@ -3626,7 +3663,7 @@ Mrs. Sheridan, rising to follow him, turned a piteous face to her son. “It’
 
 他慢慢走出去，进了门厅；随后他们听见他沉重的脚步踏上楼梯。
 
-谢里丹太太起身要跟上去，回过一张凄惶的脸朝着儿子。“这叫人多凄惶啊，”她哽咽着说。“今晚他进家门，这是他开的口。我知道，听见伊迪丝跟那个拉姆霍恩笑成一堆，准戳了他的心。她就不该放人家来，头一个晚上就这样；她就不该这么着！她一见了那个人就没魂儿，这叫我害怕。前几天西比尔说的话，你是听见了的，还有——还有你听见的那——那——”
+谢里丹太太起身要跟上去，回过一张凄惶的脸朝着儿子。“这叫人多凄惶啊，”她哽咽着说。“今晚他进家门，这是他头一回开口。我知道，听见伊迪丝跟那个拉姆霍恩笑成一堆，准戳了他的心。她就不该放人家来，头一个晚上就这样；她就不该这么着！她一见了那个人就没魂儿，这叫我害怕。前几天西比尔说的话，你是听见了的，还有——还有你听见的那——那——”
 
 ===Original===
 
@@ -3640,7 +3677,7 @@ Bibbs gazed for a while at the fire; then he rose abruptly, like a man who has c
 
 “伊迪丝对西比尔说的那些话？”比布斯替她把句子补完。
 
-“‘那种’麻烦，咱们‘万万’担不起呀！”她哀声说。“唉，搬进这座新宅，倒像是给咱们招来了天大的晦气！真吓死我了！”她双手捂住脸。“唉，比布斯，比布斯！你要不是这么‘怪’，该多好！你要能是个靠得住的儿子，该多好！我真不知道咱们一家子要落到什么地步！”她哭哭啼啼，追丈夫去了。
+“*那种*麻烦，咱们*万万*担不起呀！”她哀声说。“唉，搬进这座新宅，倒像是给咱们招来了天大的晦气！真吓死我了！”她双手捂住脸。“唉，比布斯，比布斯！你要不是这么*怪*，该多好！你要能是个靠得住的儿子，该多好！我真不知道咱们一家子要落到什么地步！”她哭哭啼啼，追丈夫去了。
 
 比布斯对着炉火望了一会儿；随后他霍地站起身，像拿定了主意的人，轻快地寻到那间屋子——家里人叫它“吸烟室”——伊迪丝正陪拉姆霍恩先生坐在那里。比布斯进门时，两人抬头望着他，脸上毫无欢迎之意，把椅子挪到一处不显眼的角落。
 
@@ -3680,9 +3717,9 @@ She frowned. “Did you want something?” she asked.
 
 ===Chinese===
 
-“‘聊天’！”她重复了一遍，满脸不信。
+“‘*聊天*’！”她重复了一遍，满脸不信。
 
-“随便什么，我差不多都能聊，”比布斯带着一团和气的客套神气说。“‘我’是不挑的。生意上的事我不大懂——假如你们碰巧谈的是生意。不过你不是做生意的吧，拉姆霍恩先生？”
+“随便什么，我差不多都能聊，”比布斯带着一团和气的客套神气说。“*我*是不挑的。生意上的事我不大懂——假如你们碰巧谈的是生意。不过你不是做生意的吧，拉姆霍恩先生？”
 
 “如今不是了。”拉姆霍恩生硬地应了一声。
 
@@ -3702,13 +3739,13 @@ Lamhorn refused it, and concluded from Bibbs’s luxurious attitude in the leath
 
 ===Chinese===
 
-他似乎觉得，话头起了个头，如今接着把它撑下去已是旁人乐意担承的义务了；他便端坐着满心期待，先望望姐姐，再望望拉姆霍恩，仿佛示意轮到他们开口。伊迪丝回望他，惊愕里搀着越烧越旺的火气；拉姆霍恩先生则分明乱了方寸，尽管比布斯把天气捧出来当话题，已经算是体贴到家。比布斯早就看透，拉姆霍恩心里无论何时除了“人”以外什么也没有——他会议论人家长短，也会向女人献殷勤。比布斯既想以礼相待，便奉上了天气。
+他似乎觉得，话头起了个头，如今接着把它撑下去已是旁人乐意担承的义务了；他便端坐着满心期待，先望望妹妹，再望望拉姆霍恩，仿佛示意轮到他们开口。伊迪丝回望他，惊愕里搀着越烧越旺的火气；拉姆霍恩先生则分明乱了方寸，尽管比布斯把天气捧出来当话题，已经算是体贴到家。比布斯早就看透，拉姆霍恩心里无论何时除了“人”以外什么也没有——他会议论人家长短，也会向女人献殷勤。比布斯既想以礼相待，便奉上了天气。
 
-拉姆霍恩对这份题不接茬，又从比布斯陷在皮椅里那副受用不尽的架势断定：这位半疯的弟弟今夜剩下的工夫是要当作固定摆设在这儿安营扎寨了。没有理由指望他挪窝，拉姆霍恩发觉自己眼看要落个丑角的下场。
+拉姆霍恩对这份题不接茬，又从比布斯陷在皮椅里那副受用不尽的架势断定：这位半疯的哥哥今夜剩下的工夫是要当作固定摆设在这儿安营扎寨了。没有理由指望他挪窝，拉姆霍恩发觉自己眼看要落个丑角的下场。
 
 “我本来正要走。”他说着站起身。
 
-“哦‘不’！”伊迪丝尖声喊道。
+“哦，*不*！”伊迪丝尖声喊道。
 
 “是的。晚安！我想我——”
 
@@ -3724,7 +3761,7 @@ Her voice broke; she made a gesture of rage and despair, and ran up the stairs, 
 
 “真不巧。”比布斯客客气气地说，陪着客人朝门口走去；伊迪丝站在原处直勾勾地望着，直到两个人影在门厅里消失。她听见比布斯张罗着要“帮”拉姆霍恩穿大衣，后者相当生硬地谢绝了帮忙；这一番送客的插曲过后，便是外面大门合上的一响。她奔进门厅。
 
-“你这是中了什么邪？”她怒喝道。“你到底‘什么’意思？明知道——明知道还敢上那儿去，你怎么敢——”
+“你这是中了什么邪？”她怒喝道。“你到底*什么*意思？明知道——明知道还敢上那儿去，你怎么敢——”
 
 她的嗓音断了；她做了个又怒又绝望的手势，抽抽噎噎地奔上楼梯。她逃回母亲的房间；几分钟后比布斯上楼来，谢里丹太太已在他房门口候着他。
 
@@ -3740,7 +3777,7 @@ Edith’s shadow moved; her voice came quavering: “You call yourself one?”
 
 ===Chinese===
 
-“唉，比布斯，”她说，愁苦地摇着头，“你真不该搅得你姐姐伤心！她说你把那个年轻人活活赶出了家门。你本该多体贴着点儿。”
+“唉，比布斯，”她说，愁苦地摇着头，“你真不该搅得你妹妹伤心！她说你把那个年轻人活活赶出了家门。你本该多体贴着点儿。”
 
 比布斯淡淡一笑，留意到伊迪丝的房门开着，伊迪丝那道天真无邪的影子一动不动地横在门槛上。“是，”他说。“看起来他不大算得男子汉里的人物。才影影绰绰瞟见了一个，他就跑了。”
 
@@ -3771,8 +3808,6 @@ He kissed her and obeyed.
 这一回她总算从他的怪话里听出点意思来。“少胡说八道！”她好声好气地说，一缕惶惑的笑意幽幽浮上脸来。“睡觉去吧。”
 
 他吻了吻她，从命去了。
-
----
 
 ===Original===
 
@@ -3806,7 +3841,7 @@ She laughed. “I guess you think it means a great deal who you have prejudices 
 
 ===Chinese===
 
-她笑了。“我猜你准觉得，你瞧谁不顺眼是天大的事！”她挖苦人似的摆出一副哀告的腔调：“比布斯，行行好‘答应’我，‘千万’别在爸爸跟前使‘你的’势力跟他作对！”说罢笑得更响了。
+她笑了。“我猜你准觉得，你瞧谁不顺眼是天大的事！”她挖苦人似的摆出一副哀告的腔调：“比布斯，行行好*答应*我，*千万*别在爸爸跟前使*你的*势力跟他作对！”说罢笑得更响了。
 
 “听着，”他说，郑重得异样。“我现在就告诉你，因为——因为我已经拿定主意，我是这个家里的人了。”随后，仿佛这份郑重沉得他扛不动了，他便用平常的口气接着说：“我让权势灌醉了，伊迪丝。”
 
@@ -3826,9 +3861,9 @@ Edith hooted. “*She* did to *him*! And because you overheard that spat between
 
 ===Chinese===
 
-伊迪丝嗤地笑出声来。“是‘她’上赶着‘他’！还不是因为那天你偷听了我们俩那场口角，我那阵子简直是指认了她来着，过后你又跟我说了句那样的话——”
+伊迪丝嗤地笑出声来。“是*她*上赶着*他*！还不是因为那天你偷听了我们俩那场口角，我那阵子简直是指认了她来着，过后你又跟我说了句那样的话——”
 
-“不，”他郑重地说。“我‘知道’。”
+“不，”他郑重地说。“我*知道*。”
 
 “你怎么知道的？”
 
@@ -3848,7 +3883,7 @@ Edith screamed with laughter. “You were with *Roscoe*﻿—and you heard Lamho
 
 ===Chinese===
 
-伊迪丝放声大笑。“你跟‘罗斯科’在一块儿——倒听见了拉姆霍恩跟西比尔调情！”
+伊迪丝放声大笑。“你跟*罗斯科*在一块儿——倒听见了拉姆霍恩跟西比尔调情！”
 
 “不是。我听见的是他们吵架。”
 
@@ -3884,7 +3919,7 @@ He looked at her steadily, and his gaze was as keen as it was steady. She met it
 
 ===Chinese===
 
-“那好，”她说，“你既然隔着玻璃看事情，那你必定明白，这种鬼话砸到‘我’身上会是什么滋味！”她站起身，分明激动了。“就算它‘真的’又怎么样？”她狠狠地逼问。“就算它真上一百倍又怎么样？你坐在那儿，一张傻脸半边要咯咯地笑、半边要抽抽搭搭地哭，拿这种故事讲给我听，说什么西比尔揪住博比·拉姆霍恩不放、把他折磨得半死——你以为这与‘我’相干？就算他们的吵闹我‘早就’知道得一清二楚？就算我明白‘为什么’她——”她猛一个手势把话截断，一条手臂笔直地横扫出去，仿佛把什么东西掼在地上。“你当真以为，一个真心疼一个男人的姑娘，会去理会‘那种’事吗？或者理会‘你’，比布斯·谢里丹！”
+“那好，”她说，“你既然隔着玻璃看事情，那你必定明白，这种鬼话砸到*我*身上会是什么滋味！”她站起身，分明激动了。“就算它*真的*又怎么样？”她狠狠地逼问。“就算它真上一百倍又怎么样？你坐在那儿，一张傻脸半边要咯咯地笑、半边要抽抽搭搭地哭，拿这种故事讲给我听，说什么西比尔揪住博比·拉姆霍恩不放、把他折磨得半死——你以为这与*我*相干？就算他们的吵闹我*早就*知道得一清二楚？就算我明白*为什么*她——”她猛一个手势把话截断，一条手臂笔直地横扫出去，仿佛把什么东西掼在地上。“你当真以为，一个真心疼一个男人的姑娘，会去理会*那种*事吗？或者理会*你*，比布斯·谢里丹！”
 
 他定定地望着她，目光既沉稳又锐利。她以毫不动摇的傲气迎着。末了他缓缓点头，仿佛她方才开了口，而他打算赞同她的话。
 
@@ -3904,7 +3939,7 @@ Thawing so far as to smile, she underwent this brief ceremony, and George appear
 
 “是啊，”他叹了口气。“我是个闷人。握握手，饶了我吧，伊迪丝。”
 
-她化冻到微笑的地步，受完了这一小场礼数；这时乔治出现了，唤比布斯去书房；他通报说，格尼医生在那里等着。比布斯在握手之外，又给了姐姐羞怯而友善的一下抚肩，随后离开了她。
+她化冻到微笑的地步，受完了这一小场礼数；这时乔治出现了，唤比布斯去书房；他通报说，格尼医生在那里等着。比布斯在握手之外，又给了妹妹羞怯而友善的一下抚肩，随后离开了她。
 
 ===Original===
 
@@ -4038,11 +4073,12 @@ Then they both spoke at once, each hurriedly pronouncing the other’s name as i
 She interrupted him with laughter, and Mary Vertrees’s laugh was one which Bibbs’s father had declared, after the housewarming, “a cripple would crawl five miles to hear.” And at the merry lilting of it Bibbs’s father’s son took heart to forget some of his trepidation. “I’ll be any kind of idiot,” he said, “if you’ll laugh at me some more. It won’t be difficult for me.”
 
 ===Chinese===
+
 “哎呀天哪！”她喊道，朝他扬起一张容光焕发的脸，脸上的拘谨和窘迫一霎时逃得精光。“谢里丹先生，您这么说真是可爱。可是说‘天儿转凉了’，向来是姑娘家的本分！方才本该由我来表明：我们还没熟到不说*点什么*也使得的地步！我让您送我回家，这本是强人所难；进了家门我就打定主意，其实该走路回来的。再说，到电车道也根本不到三英里。我压根儿没想过这个！”
 
 “没有，”比布斯恳切地说。“我也没想过。我当时要是能想起什么话来，也许就说出来了。不过眼下我可是在说话；这一点我务必记住，过后也别再去犯愁。我想我是在说话，虽然连我自己听着都不像聪明话。我早就打定了主意，要是再遇见您，我就把嗓子打开，让它一直说下去，不管它说些什么。我——”
 
-她用一阵笑声打断了他；玛丽·弗特里斯的笑声，据比布斯的父亲在暖房宴之后宣称，是“瘸子也甘愿爬五英里路来听一听”的。而在这笑声欢快的抑扬里，比布斯的父亲之子也壮起了胆子，把几分心惊胆战忘在了脑后。
+她用一阵笑声打断了他；玛丽·弗特里斯的笑声，据比布斯的父亲在暖房宴之后宣称，是“瘸子也甘愿爬五英里路来听一听”的。而在这笑声欢快的抑扬里，比布斯的父亲之子也壮起了胆子，把几分心惊胆战忘在了脑后。“只要您肯再多笑笑我，”他说，“我乐意当任何一种傻瓜。这对我也并不难。”
 
 ===Original===
 She did; and Bibbs’s cheeks showed a little actual color, which Mary perceived. It recalled to her, by contrast, her careless and irritated description of him to her mother just after she had seen him for the first time. “Rather tragic and altogether impossible.” It seemed to her now that she must have been blind.
@@ -4052,7 +4088,8 @@ They had passed the New House without either of them showing﻿—or possessing�
 “I’ll keep on talking,” Bibbs continued, cheerfully, “and you keep on laughing. I’m amounting to something in the world this afternoon. I’m making a noise, and that makes you make music. Don’t be bothered by my bleating out such things as that. I’m really frightened, and that makes me bleat anything. I’m frightened about two things: I’m afraid of what I’ll think of myself later if I don’t keep talking﻿—talking now, I mean﻿—and I’m afraid of what I’ll think of myself if I do. And besides these two things, I’m frightened, anyhow. I don’t remember talking as much as this more than once or twice in my life. I suppose it was always in me to do it, though, the first time I met anyone who didn’t know me well enough not to listen.”
 
 ===Chinese===
-她果然笑了；比布斯的两颊透出一点实实在在的血色，玛丽看在了眼里。这一下反倒叫她回想起初见比布斯之后，她随口气恼地向他母亲描述他的那句话：“有点儿悲剧味，而且完全要不得。”如今在她看来，自己当时准是瞎了眼。
+
+她果然笑了；比布斯的两颊透出一点实实在在的血色，玛丽看在了眼里。这一下反倒叫她回想起初见比布斯之后，她随口气恼地向她母亲描述他的那句话：“有点儿悲剧味，而且完全要不得。”如今在她看来，自己当时准是瞎了眼。
 
 他们已经走过了新宅，两个人谁也没显出——或者说谁也不曾有过——一点儿察觉：这宅子本是其中一人此行的目的地。
 
@@ -4136,9 +4173,10 @@ She shook her head in cheery negation. “Not unless you want to be. Would you l
 The organist looked bluntly surprised. “Iss that *so*?” he exclaimed. “Well, I am glad if you wish him, and if he can stant my liddle playink. He iss musician himself, then, of course.”
 
 ===Chinese===
-“没有，没有，”他由衷地答道。“我不在意的，只要您肯早一点儿来就好！”
 
-“这位是谢里丹先生，克拉夫特医生（Dr. Kraft）。他是来陪我一道听的。”
+“没有，没有，”他由衷地答道。“我不在意的，只要您一定肯来就好！”
+
+“这位是谢里丹先生，克拉夫特博士（Dr. Kraft）。他是来陪我一道听的。”
 
 风琴师直统统地露出一脸吃惊。“是这样*吗*？”他嚷道。“好啊，只要您愿意要他来，只要他受得住我这小小的弹奏，我就高兴。那么他本人就是位音乐家了，这自然不用说了。”
 
@@ -4150,9 +4188,10 @@ The organist looked bluntly surprised. “Iss that *so*?” he exclaimed. “Wel
 They had reached the head of the central aisle, and as the organist finished speaking Bibbs stopped short, turning to look at Mary Vertrees in a dazed way that was not of her perceiving; for, though she stopped as he did, her gaze followed the organist, who was walking away from them toward the front of the church, shaking his white Beethovian mane roguishly.
 
 ===Chinese===
+
 “不，”三人一同走进教堂时，比布斯说。“我——我弹过——我试过弹——”幸好他悬崖勒马；他原本正打算招供，说他少时终究没能驾驭口簧琴。“不，我不是音乐家，”他识趣地只说了这么一句。
 
-“什么？”克拉夫特医生的惊愕又添了几分。“年轻人，您好福气！我是弹给弗特里斯小姐一个人听的；她向来独自一个来。您是头一位。您是有史以来*头一位*！”
+“什么？”克拉夫特博士的惊愕又添了几分。“年轻人，您好福气！我是弹给弗特里斯小姐一个人听的；她向来独自一个来。您是头一位。您是有史以来*头一位*！”
 
 两人已走到中央甬道口。风琴师话音刚落，比布斯猛地站住，回头望着玛丽·弗特里斯，眼神发怔，她却没有察觉；因为她也随他停住了脚，目光一路追着那风琴师——他正离开他们朝教堂前面走去，顽皮地甩着一头白色的贝多芬式鬃毛。
 
@@ -4164,11 +4203,12 @@ They had reached the head of the central aisle, and as the organist finished spe
 He followed her to a seat about halfway up the aisle while Dr. Kraft ascended to the organ. It was an enormous one, the procession of pipes ranging from long, starveling whistles to thundering fat guns; they covered all the rear wall of the church, and the organist’s figure, reaching its high perch, looked like that of some Lilliputian magician ludicrously daring the attempt to control a monster certain to overwhelm him.
 
 ===Chinese===
+
 “我这算是冒名顶替，”比布斯说。“您本意是眷顾病人，可我已经算不得病人了。我好得很，再过几天就要回去做事了。趁他还没开始弹，我是不是顶好先走？”
 
 “不，”玛丽说着迈步向前。“除非您不爱听伟大的音乐。”
 
-他跟着她走到甬道半途的一个座位坐下，克拉夫特医生则登上管风琴的高台。那是一架大得惊人的琴，一列音管从细长的、饿瘪了的哨子直到雷鸣也似的粗炮，应有尽有；它们铺满了教堂的整面后墙，风琴师攀上高处的琴座，那身影看上去像个小人国（Lilliputian）来的魔法师，荒唐可笑地斗胆要去驾驭一头注定会把他碾个粉碎的巨怪。
+他跟着她走到甬道半途的一个座位坐下，克拉夫特博士则登上管风琴的高台。那是一架大得惊人的琴，一列音管从细长的、饿瘪了的哨子直到雷鸣也似的粗炮，应有尽有；它们铺满了教堂的整面后墙，风琴师攀上高处的琴座，那身影看上去像个小人国（Lilliputian）来的魔法师，荒唐可笑地斗胆要去驾驭一头注定会把他碾个粉碎的巨怪。
 
 ===Original===
 “This afternoon some Handel!” he turned to shout.
@@ -4218,11 +4258,12 @@ But when she asked him what it meant, on their homeward way, he was silent. They
 “Yes,” he said. “It seems odd, doesn’t it, that people downtown are hurrying to trains and hanging to straps in trolley-cars, weltering every way to get home and feed and sleep so they can get downtown tomorrow. And yet there isn’t anything down there worth getting to. They’re like servants drudging to keep the house going, and believing the drudgery itself is the great thing. They make so much noise and fuss and dirt they forget that the house was meant to live in. The housework has to be done, but the people who do it have been so overpaid that they’re confused and worship the housework. They’re overpaid, and yet, poor things! they haven’t anything that a chicken can’t have. Of course, when the world gets to paying its wages sensibly that will be different.”
 
 ===Chinese===
+
 可是在归途上，当她问他那是什么意思时，他沉默了。两人已经从教堂走出几步远，一路无话，缓缓地走着。
 
-“我来告诉你它对我是什么意思，”她说，因为他没有立刻作声。“几乎凡是亨德尔（Handel）的乐曲，对我总有一层意思高过其余一切：勇气！就是这么回事。它使哭哭啼啼的怯懦显得那么微不足道——它使我们这忙忙乱乱的小小人生里的*大多数*事情，都显得微不足道。”
+“我来告诉你它对我是什么意思，”她说，因为他没有立刻作声。“几乎凡是亨德尔的乐曲，对我总有一层意思高过其余一切：勇气！就是这么回事。它使哭哭啼啼的怯懦显得那么微不足道——它使我们这忙忙乱乱的小小人生里的*大多数*事情，都显得微不足道。”
 
-“是啊，”他说。“说来也怪，是不是？市中心的人赶着去搭火车，在电车车里吊着带子，千般翻腾地往家赶，好吃饱睡足，好明天再到市中心去。可那边其实并没有什么值得赶去的东西。他们像一伙仆役，操劳苦役好叫这座宅子维持下去，还相信苦役本身就是头等大事。他们闹出的响动、忙乱和肮脏太多，倒忘了这宅子本来是住人的。家务总得有人做，可做家务的人得的报酬太过了，过到晕头转向，竟崇拜起家务来。报酬是过多了，可是，可怜的人哪！他们有的一切，一只鸡也照样能有。当然喽，等这世上发工钱发得合乎情理了，情形就不一样了。”
+“是啊，”他说。“说来也怪，是不是？市中心的人赶着去搭火车，在电车里吊着拉手，千般翻腾地往家赶，好吃饱睡足，好明天再到市中心去。可那边其实并没有什么值得赶去的东西。他们像一伙仆役，操劳苦役好叫这座宅子维持下去，还相信苦役本身就是头等大事。他们闹出的响动、忙乱和肮脏太多，倒忘了这宅子本来是住人的。家务总得有人做，可做家务的人得的报酬太过了，过到晕头转向，竟崇拜起家务来。报酬是过多了，可是，可怜的人哪！他们有的一切，一只鸡也照样能有。当然喽，等这世上发工钱发得合乎情理了，情形就不一样了。”
 
 ===Original===
 “Do you mean ‘communism’?” she asked, and she made their slow pace a little slower﻿—they had only three blocks to go.
@@ -4288,11 +4329,12 @@ Mary laughed. “I? I strum! Piano. A little Chopin﻿—Grieg﻿—Chaminade. Y
 Bibbs drew a deep breath. “I’m frightened again,” he said, in an unsteady voice. “I’m afraid you’ll think I’m pushing, but﻿—” He paused, and the words sank to a murmur.
 
 ===Chinese===
+
 “厚道？怎么说？”
 
 “你当我是个孤零零的流浪汉——还是个病人——”
 
-“不是，”她斩钉截铁地说。“我只是想，你也许愿意听听克拉夫特医生（Dr. Kraft）弹琴。你也确实愿意来着。”
+“不是，”她斩钉截铁地说。“我只是想，你也许愿意听听克拉夫特博士弹琴。你也确实愿意来着。”
 
 “说来奇怪；有时候我觉得，弹琴的倒是你。”
 
@@ -4618,7 +4660,7 @@ Mrs. Vertrees’s opportunity occurred the very next afternoon. Darkness had fa
 
 “您是谢里丹太太吧？”门口这副不拘礼的架势叫弗特里斯太太一时纳闷，可她转念一想，这或许是天意。“进来坐坐好吗？”
 
-“不了。哦，不啦，多谢！”西比尔气喘吁吁，一手按着腰侧。“您不知道您给了我多大的惊吓！原来不过是您家的钢琴！”她尖声笑了。“您瞧，自打前儿个咱们家那桩横祸天外飞来，您不知道我给搅和成什么样子——几乎歇斯底里了！刚才一会儿以前，我朝窗外瞥了一眼，看见您家大门敞着，灯影里几个黑影抬着一件沉东西，我差点晕过去。您想，不多几天前，我瞧见他们把我不幸的小叔子抬进隔壁那会儿，一模一样的光景。我又想起三点来钟的光景，好像看见您女儿跟比布斯·谢里丹坐汽车出门兜风——他们还没回来，是吧？”
+“不了。哦，不啦，多谢！”西比尔气喘吁吁，一手按着腰侧。“您不知道您给了我多大的惊吓！原来不过是您家的钢琴！”她尖声笑了。“您瞧，自打前儿个咱们家那桩横祸天外飞来，您不知道我给搅和成什么样子——几乎歇斯底里了！刚才一会儿以前，我朝窗外瞥了一眼，看见您家大门敞着，灯影里几个黑影抬着一件沉东西，我差点晕过去。您想，不多几天前，我瞧见他们把我不幸的大伯子抬进隔壁那会儿，一模一样的光景。我又想起三点来钟的光景，好像看见您女儿跟比布斯·谢里丹坐汽车出门兜风——他们还没回来，是吧？”
 
 “没呢。我的老天爷！”
 
@@ -5032,12 +5074,12 @@ He waited until the greater part of his day’s work was over, toward four o’c
 He was sitting with his back to the door, his feet on a windowsill, and he did not turn as his father opened the door.
 
 ===Chinese===
+
 这又提醒了他一个心里存着要问罗斯科的问题。在谢里丹看来，这问题眼下并不紧要，可他妻子提起过——虽然提得含含糊糊——他也本打算跟罗斯科谈一谈。然而罗斯科已有好几天没进过父亲的办公室，谢里丹在家里见到儿子的当儿，又总没得着机会。
 
-他一直等到一天的活计办完了大半，将近四点钟，才下楼到罗斯科的办公室去，那在下面一层楼。罗斯科占着的那一串房间，外间候见室里有好几个月人在等着洽谈买卖；他料想儿子一定正忙着见人，他的问题又得往后推了，可他一推开那扇标着“R. C. 谢里丹　私室”的门，罗斯科却独自一人在里面。
+他一直等到一天的活计办完了大半，将近四点钟，才下楼到罗斯科的办公室去，那在下面一层楼。罗斯科占着的那一串房间，外间候见室里有好几个人在等着洽谈买卖；他料想儿子一定正忙着见人，他的问题又得往后推了，可他一推开那扇标着“R. C. 谢里丹　私室”的门，罗斯科却独自一人在里面。
 
 他背朝着门坐着，两只脚搭在窗台上，父亲推门进来，他也没有回身。
-
 
 ===Original===
 “Some pretty good men out there waitin’ to see you, my boy,” said Sheridan. “What’s the matter?”
@@ -5129,12 +5171,12 @@ Sheridan had seized the telephone upon Roscoe’s desk, and was calling his own 
 Roscoe had laughed bitterly throughout this monologue. “Drunk in business hours! Thass awf’l! Mus’n’ do such thing! Mus’n’ get drunk, mus’n’ gamble, mus’n’ kill ’nybody﻿—not in business hours! All right any other time. Kill ’nybody you want to﻿—’s long ’tain’t in business hours! Fine! Mus’n’ have any trouble ’t’ll innerfere business. Keep your trouble ’t home. Don’ bring it to th’ office. Might innerfere business! Have funerals on Sunday﻿—might innerfere business! Don’ let your wife innerfere business! Keep all, all, *all* your trouble an’ your meanness, an’ your trad﻿—your tradegy﻿—keep ’em *all* for home use! If you got die, go on die ’t home﻿—don’ die round th’ office! Might innerfere business!”
 
 ===Chinese===
+
 “呜——呼啦！”他喊道。“这也是我的原则来着。你要当酒鬼随你当——下了班再说。看在老天分上，千万别叫什么事耽误了办公时间！买卖！就是这个理！你说得对，爸爸。喝！死！让什么都见鬼去，就是*别*耽误买卖！”
 
 谢里丹一把抓起罗斯科桌上的电话，往楼上自己的办公室打。“阿伯克龙比（Abercrombie）？下楼到我儿子罗斯科这套间来，把在二一四号房间等着见他的那几位先生打发掉。有梅普尔斯（Maples）、席尔默（Schirmer），还有金西（Kinsey）那桩买卖上的两个伙计。就说出了点事，我得跟罗斯科过一遍，叫他们后天两点再来。他们走了你不必进来回我；我们不想叫人打搅。叫保利（Pauly）往我家里挂个电话，打发克劳斯开一辆封闭式汽车下来。我们兴许得出去一趟。叫他抓紧，车一到就叫罗斯科的房间给我来电话。就这些！”
 
-这一大篇独白从头到尾，罗斯科都在惨笑。“办公时间喝醉了！了不得！可干不得这种事！不得喝醉，不得赌钱，不得杀人——办公时间里不得！旁的时候都好说。你想杀谁杀谁——只要不在办公时间！好得很！不得有任何耽误买卖的麻烦。麻烦留在家里。别往办公室带。会耽误买卖的！出殡搁在礼拜天办——会耽误买卖的！别叫你老婆耽误买卖！把你所有的、所有的、*所有*的麻烦，还有你的下作，还有你的买卖——你的悲局——统统留着，*统统*留作家里专用！要死就回家死去——别死在办公室左右！会耽误买卖的！”
-
+这一大篇独白从头到尾，罗斯科都在惨笑。“办公时间喝醉了！了不得！可干不得这种事！不得喝醉，不得赌钱，不得杀人——办公时间里不得！旁的时候都好说。你想杀谁杀谁——只要不在办公时间！好得很！不得有任何耽误买卖的麻烦。麻烦留在家里。别往办公室带。会耽误买卖的！出殡搁在礼拜天办——会耽误买卖的！别叫你老婆耽误买卖！把你所有的、所有的、*所有*的麻烦，还有你的下作，还有你的悲——你的悲局——统统留着，*统统*留作家里专用！要死就回家死去——别死在办公室左右！会耽误买卖的！”
 
 ===Original===
 Sheridan picked up a newspaper from Roscoe’s desk, and sat down with his back to his son, affecting to read. Roscoe seemed to be unaware of his father’s significant posture.
@@ -5241,11 +5283,12 @@ Bibbs retained enough presence of mind to transfer the capon breast to his plate
 Having returned his antagonists’s fire in this fashion, he blushed﻿—for he could blush distinctly now﻿—and his mother looked upon him with pleasure, though the reference to Midas and roosters was of course jargon to her. “Did you ever see anybody improve the way that child has!” she exclaimed. “I declare, Bibbs, sometimes lately you look right handsome!”
 
 ===Chinese===
+
 直到两个钟头之后第二遍唤晚饭，他才露面；走到餐桌边时，他脸色煞白，一言不发，他妻子把心里的不安明白露了出来，听了他那句午饭吃得有点“不对付”的解释，也只算放下了一半的心。
 
 不过不多时，他开了口，而且一开口就见效。食欲已经变得旺盛的比布斯，正从白外套的托盘里往自己盘里取第二块阉鸡脯。“这儿又是迈达斯跟鸡的一处不同，”谢里丹板着脸说。“迈达斯能吃公鸡，公鸡可吃不了迈达斯。我看这一层你就没顾上想。要我说，这上头迈达斯占着便宜。”
 
-比布斯还保得住几分镇定，把那块鸡脯稳稳移到自己盘里，没有失手掉落，还回了一句：“是啊——公鸡还会在他头上打鸣呢。”
+比布斯还保得住几分镇定，把那块鸡脯稳稳移到自己盘里，没有失手掉落，还回了一句：“是啊——他还为此洋洋得意地打鸣呢。”
 
 他就这样回了对手的一枪，跟着脸红了——因为他如今已能红得分明——他母亲喜滋滋地望着他，虽然那迈达斯和公鸡的名堂在她听来自然是行外语。“你们几时见过有谁像这孩子这样见好的！”她嚷道，“说真的，比布斯，近来有时候你看着可真俊！”
 
@@ -5259,13 +5302,14 @@ Having returned his antagonists’s fire in this fashion, he blushed﻿—for he
 “He knows!” her father returned. “Seems to me like I forgot to bring it home with me. I looked it over﻿—thought probably it was something pretty important, belongin’ to a busy man like him.” He affected to search his pockets. “What *did* I do with it, now? Oh yes! Seems to me like I remember leavin’ it down at the office﻿—in the wastebasket.”
 
 ===Chinese===
+
 “他如今可成了个东游西逛的忙人啦，”伊迪丝咯咯地笑。
 
 “今天早上，趁谁都还没起身，我在楼上地板上捡着他的一样东西，”谢里丹说。“我看，谁要在这宅子里丢了东西还想找回来，顶好起得跟我一样早。”
 
 “他丢的是什么呀？”伊迪丝问。
 
-“他自己知道！”她父亲回敬道。“好像是我忘了给捎回家来。我翻看过一遍——心想多半是顶要紧的物件，像他这样的大忙人的东西。”他装模作样地在口袋里摸索。“我如今到底把它*怎么*着了？哦，想起来了！好像记得把它撂在楼底下办公室里了——扔在废纸篓里。”
+“他自己知道！”她父亲回敬道。“好像是我忘了给捎回家来。我翻看过一遍——心想多半是顶要紧的物件，像他这样的大忙人的东西。”他装模作样地在口袋里摸索。“我如今到底把它*怎么*着了？哦，想起来了！好像记得把它撂在城里办公室了——扔在废纸篓里。”
 
 ===Original===
 “Good place for it,” Bibbs murmured, still red.
@@ -5567,7 +5611,7 @@ The desolate and grim old man did not relax. “I was sittin’ up to give you a
 
 几分钟后，他走进新宅，看见父亲独自坐在图书室的炉火旁。比布斯走进去，站到他面前。“我治好了，父亲，”他说，“我什么时候回厂里去？我准备好了。”
 
-那落寞而冷峻的老人神色并不松动。“我坐守着不睡，就是想给你最后一个机会，等你说出这样一句话来。我看也差不离时候了！我就是想瞧瞧，你的男子汉气概够不够，省得我揪住你的领子把你拎过去。昨儿晚上我就打定了主意，只再给你一天。好嘛，你倒赶在我前头说了——真真贴着最后一刻！好吧。明天上手。今儿是月头一号。你估摸你起得来床吗？”
+那落寞而冷峻的老人神色并不松动。“我坐守着不睡，就是想给你最后一个机会，等你说出这样一句话来。我看也差不离时候了！我就是想瞧瞧，你的男子汉气概够不够，省得我揪住你的领子把你拎过去。昨儿晚上我就打定了主意，只再给你一天。好嘛，你倒赶在我前头说了——真真贴着最后一刻！好吧。明天上手。明天就是月头一号。你估摸你起得来床吗？”
 
 “六点，”比布斯轻快地答道，“我还要告诉你——我这一去，怀着的是欢畅的心境。照你的说法，我去，我还会喜欢上它！”
 
@@ -5684,8 +5728,6 @@ Sheridan halted. “All right, mamma,” he said, with a vast sigh. “Let’s g
 “你跟罗斯科说了吗？”她打着哈欠，睡意昏沉地歪歪斜斜站起身。“前儿晚上我跟你说的事，你提了吗？”
 
 “没有。明天说。”
-
----
 
 ===Original===
 
@@ -6083,6 +6125,7 @@ Half an hour later, Gurney touched him on the shoulder and beckoned him outside,
 “You do beat the devil!” exclaimed Gurney. “Your father’s right when he tells me you’re a mystery. Perhaps the Almighty knew what He was doing when He made you, but it takes a lot of faith to believe it! Well, I’m off. Go on back to your murdering old machine.” He climbed into his car, which he operated himself, but he refrained from setting it immediately in motion. “Well, I rubbed it in on the old man that you had warned him not to slide his hand along too far, and that he got hurt because he didn’t pay attention to your warning, and because he was trying to show you how to do something you were already doing a great deal better than he could. You tell him I’ll be around to look at it and change the dressing tomorrow morning. Goodbye.”
 
 ===Chinese===
+
 “瞧瞧，瞧瞧！”医生伸了伸懒腰，连连跺着脚。“跟我一道兜风去吧。他准了你做检查的这点工夫，你尽管歇着，还有——”
 
 “哪儿的话，”比布斯说。“我要陪我那台老吞锌的家伙守到五点钟。跟你说了，我*喜欢*它！”
@@ -6091,7 +6134,7 @@ Half an hour later, Gurney touched him on the shoulder and beckoned him outside,
 
 “这我说不好，”比布斯沉吟道；“不过至少，吞锌的家伙不打扰我思想。比起做买卖来，这日子强；这一点我有把握。我什么都不想改变。眼下这种日子让我照这样过到寿命的尽头，我也心满意足。”
 
-“你可真叫人没辙！”格尼大声说。“你父亲对我说你是个谜，他说得一点不差。造你的那会儿，全能的主也许知道自己在干什么，可要人信这句话，得有多的大的信心才成！好了，我走啦。回去陪你那台要人命的老机器吧。”他爬进自己那辆亲自驾驶的汽车，却没有立刻发动。“方才我在老爷子跟前把话敲死了：你早警告过他，手别顺着料送得太远，他不听你的警告，又偏要教你一样你干得比他强得多的活，这才受了伤。你转告他，明天早上我过来看伤、换药。再见。”
+“你可真叫人没辙！”格尼大声说。“你父亲对我说你是个谜，他说得一点不差。造你的那会儿，全能的主也许知道自己在干什么，可要人信这句话，得有多大的信心才成！好了，我走啦。回去陪你那台要人命的老机器吧。”他爬进自己那辆亲自驾驶的汽车，却没有立刻发动。“方才我在老爷子跟前把话敲死了：你早警告过他，手别顺着料送得太远，他不听你的警告，又偏要教你一样你干得比他强得多的活，这才受了伤。你转告他，明天早上我过来看伤、换药。再见。”
 
 ===Original===
 But when he paid the promised visit, the next morning, he did more than change the dressing upon the damaged hand. The injury was severe of its kind, and Gurney spent a long time over it, though Sheridan was rebellious and scornful, being brought to a degree of tractability only by means of horrible threats and talk of amputation. However, he appeared at the dinner-table with his hand supported in a sling, which he seemed to regard as an indignity, while the natural inquiries upon the subject evidently struck him as deliberate insults. Mrs. Sheridan, having been unable to contain her solicitude several times during the day, and having been checked each time in a manner that blanched her cheek, hastened to warn Roscoe and Sibyl, upon their arrival at five, to omit any reference to the injury and to avoid even looking at the sling if they possibly could.
@@ -6205,9 +6248,10 @@ As the second reached its conclusion, George appeared in the broad doorway, seem
 Sibyl stiffened in her chair; her lips parted, and she watched with curious eyes the vanishing back of the white jacket.
 
 ===Chinese===
+
 比布斯退了出去。“你有时候可真像是个硬心肠的人！”他说。
 
-不过他还是乖乖地去了那间金漆锦缎的屋子，母亲、妹妹和嫂子按安息日的老例，无可奈何地退守在那里。伊迪丝坐在一个角落里，两只脚尖磕来磕去，眼睛看着脚；西比尔坐在屋子正中，端详一枚刚从领口摘下的胸针；谢里丹太太则在一堆唱片里翻拣，那堆唱片清一色全是卡鲁索（Caruso）和拉格泰姆。她挑了一张后者，嘴上说觉得它“蛮好看的”，跟着又放了一张前者，说了同一句评语。
+不过他还是乖乖地去了那间金漆锦缎的屋子，母亲、妹妹和嫂子按安息日的老例，无可奈何地退守在那里。伊迪丝坐在一个角落里，两只脚尖磕来磕去，眼睛看着脚；西比尔坐在屋子正中，端详一枚刚从领口摘下的胸针；谢里丹太太则在一堆唱片里翻拣，那堆唱片清一色全是卡鲁索（Caruso）和拉格泰姆。她挑了一张后者，嘴上说觉得它“蛮好听的”，跟着又放了一张前者，说了同一句评语。
 
 第二张唱到收梢，乔治出现在宽大的门口，看上去像是有事来传，却不开口。他只是朝伊迪丝慈眉善目地一笑，伊迪丝立刻离屋出去，乔治侧身让她先行，随后跟着她在门厅里一道隐去，一派外交得手的神气。他把一件事表明得再清楚不过：伊迪丝给了他秘密吩咐，而一丝不苟地照办，正是他的得意与乐事。
 
@@ -6225,9 +6269,10 @@ Sibyl bit her lip and began to tap her chin with the brooch. After a little whil
 “Edith?” he repeated, opening his eyes blankly. “Is she gone?”
 
 ===Chinese===
+
 “这是怎么回事？”她低声问，语气却尖利。
 
-“这儿还有一张蛮好看的唱片，”谢里丹太太说，分明紧张得很，却装作没听见。说着她把那音乐放了出去。
+“这儿还有一张蛮好听的唱片，”谢里丹太太说，分明紧张得很，却装作没听见。说着她把那音乐放了出去。
 
 西比尔咬住嘴唇，开始用那枚胸针轻点自己的下巴。过了一小会儿，她转向比布斯——他半躺半倚在一张金椅子里，眼睛闭着。
 
@@ -6369,13 +6414,14 @@ There was, in fact, a spreading red stain upon the bandages at the tips of the f
 “Yes, I’ll look out! I’d ’a’ told you today he wasn’t to be allowed on the premises, but I had other things on my mind. I had Abercrombie look up this young man privately, and he’s no ’count. He’s no ’count on earth! He’s no good! He’s *nothin’*! But it wouldn’t matter if he was George Washington, after what’s happened and what I’ve heard tonight!”
 
 ===Chinese===
+
 “就*不*是一刀两断！”伊迪丝喊道，从母亲手里挣脱出来。“你*瞧着*吧！你会明白的！你会明白会出什么样的事！*他*干什么了？我看我要是都能受得了，就轮不着*你*来管，对不对？*他*到底干什么了，我倒想请教？你什么都不知道。你当他不会告诉我*吗*？他刚上那边去走动，她就为他神魂颠倒，他跟她调过一点点情。他干的全部就是这个，而且那还是在遇见*我*以前！打那以后他就不肯了，再说那本来也算不了什么——他对那件事从头到尾没认真过一分钟。*她*倒一心要它认真，铁了心不肯撒手。他早就告诉过她，他心里有的是我，可她一直揪住他不放，还——”
 
 “行了，”谢里丹厉声说；“这是*他*那一头的说法！够了！他再不许进这座房子！”
 
 “你给我当心！”伊迪丝喊。
 
-“是，我会当心的！今天我本就要告诉你，不许他踏上这里的地界，可我心里搁着别的事。我私下里叫阿伯克龙比（Abercrombie）查过这个年轻人，他是个不成器的东西。他是天底下顶顶不成器的！他没一样好的！他*什么都不是*！可就算他是乔治·华盛顿（George Washington），出了今晚这些事、听了我今晚听来的这些话，也全一样的白搭！”
+“是，我会当心的！今天我本就要告诉你，不许他踏上这里的地界，可我心里搁着别的事。我私下里叫阿伯克龙比查过这个年轻人，他是个不成器的东西。他是天底下顶顶不成器的！他没一样好的！他*什么都不是*！可就算他是乔治·华盛顿（George Washington），出了今晚这些事、听了我今晚听来的这些话，也全一样的白搭！”
 
 ===Original===
 “But, papa,” Mrs. Sheridan began, “if Edie says it was all Sibyl’s fault, makin’ up to him, and he never encouraged her much, nor﻿—”
@@ -6738,7 +6784,8 @@ Sibyl was under Gurney’s care. Roscoe had sent for him on Sunday night, not lo
 Sibyl was not delirious﻿—she was a thin little ego writhing and shrieking in pain. Life had hurt her, and had driven her into hurting herself; her condition was only the adult’s terrible exaggeration of that of a child after a bad bruise﻿—there must be screaming and telling mother all about the hurt and how it happened. Sibyl babbled herself hoarse when Gurney withheld morphine. She went from the beginning to the end in a breath. No protest stopped her; nothing stopped her.
 
 ===Chinese===
-比布斯照旧活在他那场梦的荫庇底下。他曾试着替伊迪丝的事情出一份力，没有成功；过后他告诉过她，他认定自己是“家里的一分子”；可经过那一次参预的尝试，他似乎又退回了闲居者的名册——如今他离开家里一分子的地位已经远得很了。这些天新宅里风潮迭起，比布斯却与这风潮丝毫无涉——他像个心不在焉的陌生客，碰巧在场，又不十分知道自己是在场。伊迪丝同她父亲鏖战方酣的时候，或是谢里丹把一篇接一篇的哀史倾泻到阴沉沉的罗斯科头上——罗斯科便狂喝猛灌，好熬过那些哀史——每逢这种时候，他就那么坐着，对着自己的甜想象和亲回忆淡淡含笑。这位快乐的梦游人像梦游病患者一般踱进风暴区，又踱了出来，还没有醒。他替父亲难过，替罗斯科难过，也替伊迪丝和西比尔难过；可他们的苦楚和号叫都像在很远的地方。
+
+比布斯照旧活在他那场梦的荫庇底下。他曾试着替伊迪丝的事情出一份力，没有成功；过后他告诉过她，他认定自己是“家里的一分子”；可经过那一次参与的尝试，他似乎又退回了闲居者的名册——如今他离开家里一分子的地位已经远得很了。这些天新宅里风潮迭起，比布斯却与这风潮丝毫无涉——他像个心不在焉的陌生客，碰巧在场，又不十分知道自己是在场。伊迪丝同她父亲鏖战方酣的时候，或是谢里丹把一篇接一篇的哀史倾泻到阴沉沉的罗斯科头上——罗斯科便狂喝猛灌，好熬过那些哀史——每逢这种时候，他就那么坐着，对着自己的甜想象和亲回忆淡淡含笑。这位快乐的梦游人像梦游病患者一般踱进风暴区，又踱了出来，还没有醒。他替父亲难过，替罗斯科难过，也替伊迪丝和西比尔难过；可他们的苦楚和号叫都像在很远的地方。
 
 西比尔由格尼诊治。罗斯科是星期天夜里派人去请他的，那时比布斯把那几件撂下的外套送了回去还不很久；西比尔病倒的头几天，医生觉得必须时常守在她跟前，还须安置一个膀大腰圆的看护。格尼不管愿不愿意，从他这位歇斯底里的病人嘴里，领教了五花八门、辛辣刺耳的内情，换了旁人早给震住了，唯独家庭医生久经锻炼，岿然不动。此外，他还得以明了比布斯身上的变化，也明白了为什么老吞锌的家伙不再像往日那样，叫那位操盘手的砂囊里结疙瘩了。
 
@@ -7138,7 +7185,7 @@ He was flourishing the bandaged hand as he spoke, but Bibbs said only, “If I�
 
 “我问一个简简单单的问题：你这辈子从头到尾，随便哪件事，有哪一回对过？你想过、谈过的任何一个题目、任何一个问题，有哪一件上头你对过？你可指得出哪怕一次来，证明你是对的？”
 
-他说这话时挥舞着那只缠了胶布的手，比布斯只答了一句：“要是我从前一直错，那这一回我对的指望反倒更大些。总该有一回对的来给我拉拉平均数，这么想不算不讲道理吧。”
+他说这话时挥舞着那只缠着绷带的手，比布斯只答了一句：“要是我从前一直错，那这一回我对的指望反倒更大些。总该有一回对的来给我拉拉平均数，这么想不算不讲道理吧。”
 
 ===Original===
 
@@ -7364,9 +7411,10 @@ A stricken George, muttering hoarsely, admitted him, and Bibbs became aware of a
 Gazing down the hall, Bibbs saw heroic wreckage, seemingly Byzantine﻿—painted colossal fragments of the shattered torso, appallingly human; and gilded and silvered heaps of magnificence strewn among ruinous palms like the spoil of a barbarians’ battle. There had been a massacre in the oasis﻿—the Moor had been hurled headlong from his pedestal.
 
 ===Chinese===
+
 给他开门的是乔治，一脸遭了大难的神气，哑着嗓子咕哝个不停；比布斯一进门便觉出，这座宅子里正发作着一场狂乱。图书室里传出可怕的声音：谢里丹在咒骂，骂得比哪一回都凶；他的老婆在啜泣，而那一连串闷闷的爆响——那只缠了绷带的手对木头捶下去的放肆闷响——每一记都逼得她的嗓音拔成一声痛苦的、抗议的尖叫；随后是格尼，又急又厉：“手放回吊带里去！我说了，手放回吊带里去！”
 
-“*瞧！*”乔治喘着气说——能为这样一桩了不得的惨祸充当报信人，他乐得很；脸上重新摆出那副惨白的神情，正是他头一眼望见那片废墟时的神情——那片废墟，正是他那只闯了祸的手摆到比布斯眼前来的。“瞧那座拉米达尔像！”
+“*瞧！*”乔治喘着气说——能为这样一桩了不得的惨祸充当报信人，他乐得很；脸上重新摆出那副惨白的神情，正是他头一眼望见那片废墟时的神情——此刻他正用充满灾难感的手势，将这片废墟指给比布斯看。“瞧那座拉米达尔像！”
 
 比布斯顺着门厅望进去，望见一派英雄气概的残骸，看上去俨然拜占庭的遗物——躯干碎裂的巨大彩绘残片，人形逼真得骇人；一堆堆鎏金镀银的华彩物件，散乱在倾倒的棕榈之间，就像蛮族一场恶战掳来的战利品。绿洲里遭过一场屠杀——摩尔人像已经从座台上被一头掀翻在地。
 
@@ -7378,11 +7426,12 @@ Gazing down the hall, Bibbs saw heroic wreckage, seemingly Byzantine﻿—painte
 “*Yes*suh! *Pow!* he hit ’er! An’ you’ ma run tell me git doctuh quick ’s I kin telefoam﻿—she sho’ you’ pa goin’ bus’ a blood-vessel. He ain’t takin’ on ’tall *now*. He ain’t nothin’ ’tall to what he was ’while ago. You done miss’ it, Mist’ Bibbs. Doctuh got him all quiet’ down, to what he was. *Pow!* he hit’er! Yessuh!” He took Bibbs’s coat and proffered a crumpled telegraph form. “Here what come,” he said. “I pick ’er up when he done stompin’ on ’er. You read ’er, Mist’ Bibbs﻿—you’ ma tell me tuhn ’er ovuh to you soon’s you come in.”
 
 ===Chinese===
+
 “他揍了那座老拉米达尔像，”乔治说。“*砰！*”
 
 “我父亲？”
 
-“*是啦*，少爷！*砰*！他揍了它！您妈妈跑来叫俺快打电话去请大夫——她说您爸爸非爆了血管不可。他*这会儿*倒不闹了。比起刚才那一阵，他如今这算不了一回事儿。您没赶上瞧，比布斯少爷。大夫把他安抚得平平的，比先前好多了。*砰*！他揍了它！是啦，少爷！”他接过比布斯的外套，递上一张揉皱的电报单。“来的就是这个，”他说。“他把它踩够了，俺才捡起来的。您念吧，比布斯少爷——您妈妈交代了，您一进门就把她交给您。”
+“*是啦*，少爷！*砰*！他揍了它！您妈妈跑来叫俺快打电话去请大夫——她说您爸爸非爆了血管不可。他*这会儿*倒不闹了。比起刚才那一阵，他如今这算不了一回事儿。您没赶上瞧，比布斯少爷。大夫把他安抚得平平的，比先前好多了。*砰*！他揍了它！是啦，少爷！”他接过比布斯的外套，递上一张揉皱的电报单。“来的就是这个，”他说。“他把它踩够了，俺才捡起来的。您念吧，比布斯少爷——您妈妈交代了，您一进门就把它交给您。”
 
 ===Original===
 Bibbs read the telegram quickly. It was from New York and addressed to Mrs. Sheridan.
@@ -7391,10 +7440,11 @@ Bibbs read the telegram quickly. It was from New York and addressed to Mrs. She
 > Edith Lamhorn.
 
 ===Chinese===
+
 比布斯把电报很快读完了。电报从纽约打来，收报人是谢里丹太太。
 
 > 深信你们全家必都赞许我所采取的步骤因我实在苦恼不堪健康势必大受损害罗伯特与我已于今日午后成婚认为最好办一个安静的婚礼等你们更了解罗伯特之后必定明白此举的明智我是世上最幸福的女人我们即动身去佛罗里达安顿后再电告地址将住到春天向全家问好父亲像我这样了解他之后也会喜欢他的他正是理想中人
-> 伊迪丝·拉姆霍恩
+> 伊迪丝·拉姆霍恩。
 
 ## XXVI / 二十六
 
@@ -7424,6 +7474,7 @@ Sheridan turned upon him, uttering a sound like a howl. “For God’s sake, sin
 “You were sittin’ up there tellin’ me I got ‘hysterical’﻿—‘hysterical,’ oh Lord! You sat up there and told me I got ‘hysterical’ over nothin’! You sat up there tellin’ me I didn’t have as heavy burdens as many another man you knew. I just want you to hear *this*. Now listen!” He swung toward the quiet figure waiting in the doorway. “Bibbs, will you come downtown with me Monday morning and let me start you with two vice-presidencies, a directorship, stock, and salaries? I ask you.”
 
 ===Chinese===
+
 “*瞧*，咱们家的小太阳来了！”比布斯一露面他就嚷道。“*瞧*，这一家的指望——我一辈子的骄傲和欢喜！我要——”
 
 “把你手放回吊带里去，”格尼厉声说。
@@ -7432,7 +7483,7 @@ Sheridan turned upon him, uttering a sound like a howl. “For God’s sake, sin
 
 “唉，说点儿正经的吧，”医生说着，故意打了个哈欠。“你要比布斯说什么呢？”
 
-“你坐在楼上对我讲，说我‘歇斯底里’了——歇斯底里，老天爷！你坐在楼上对我讲，说我是为着一点儿小事就‘歇斯底里’了！你坐在楼上对我讲，说我挑的担子，没有你认得的好些别的男人挑的重。我就是要你听听*这个*。现在你听着！”他猛地转向在门口等候的那个安静的身影。“比布斯，礼拜一早上，你肯不肯跟我下市区去，让我给你起个头：两个副总裁的位子、一个董事的席位、股票，还有薪水？我问你。”
+“你端坐在那儿对我讲，说我‘歇斯底里’了——歇斯底里，老天爷！你端坐在那儿对我讲，说我是为着一点儿小事就‘歇斯底里’了！你端坐在那儿对我讲，说我挑的担子，没有你认得的好些别的男人挑的重。我就是要你听听*这个*。现在你听着！”他猛地转向在门口等候的那个安静的身影。“比布斯，礼拜一早上，你肯不肯跟我下市区去，让我给你起个头：两个副总裁的位子、一个董事的席位、股票，还有薪水？我问你。”
 
 ===Original===
 “No, father,” said Bibbs, gently.
@@ -7644,11 +7695,12 @@ Sheridan flung out his arms, uttering a sound half-groan, half-yawn. “You’re
 “Why am I?” she demanded, crossly. “Why am I barkin’ up the wrong tree?”
 
 ===Chinese===
+
 “*怎么就*没有名堂？”她不依不饶。“我可比你明白——就是有名堂！你等着瞧吧。这世上只有一样东西，能把天底下睡得最死的年轻人弄醒——不错，还能叫他一骨碌*跳*起来——我才不管他是谁，也不管他瞧上去睡得有多么死。那就是他自个儿打定了主意，要挑中一个姑娘，安下家来，有自己的家、自己的娃儿们。*到了那会儿*，我猜，他就要出去追钱了！你瞧着吧。我知道的例子有几十个，你也知道——恍恍惚惚、不中用的年轻人，满脑子的怪念头，满嘴的空谈，不是要当牧师，就是要干点儿别的什么；偏偏就是这么一样东西能把他们点醒，把他们一下子拽到正经营生上。嗐，比布斯到底想成个什么人，我始终没琢磨透；瞧他那样子又不像是想当牧师——他那个人恍恍惚惚的，你猜不透，他自己也从来*不说*——可我知道，这一样东西准能把他拽回到常识上来。这会儿我倒不是说比布斯脑子里已经有这个念头了——要不然，他也不会胡说八道，讲一个礼拜九块钱够他过日子了。可是*快了*，爸爸，随你拿出什么来给他，他都会*跳*起来接。他会的！我还可以告诉你：凡是能到手的薪水跟股票，他全都要，还会拼死拼活地接着去挣。那样的姑娘，做年轻丈夫的就是发了疯似的要给她置办东西！她长得俊，齐整，什么穿戴到她身上都好看，我猜她跟随便哪一个人一样，也乐意有那么些好东西。我猜她这些日子也没得着多少，早就巴不得换个样儿了。前儿个我瞧见她站在厨房窗口那儿，袖子挽得高高的；昨天杰克逊又告诉我，他们家的厨娘两个礼拜前就走了，他们也压根儿没打算再雇。他说她跟她母亲料理家务已经好久了，如今连做饭也归了她们。当然喽，她要是不跟比布斯说，比布斯不会知道这些，我看她也不会说；她瞧着有几分拘板，比布斯又整天云里雾里，这样的事他自己留意不着。那家人从来没请他在家里吃过一顿饭，可这个他也不会留意——他就是有那么点儿天真。我这会儿正想着呢——你瞧，打吉姆去了以后，咱们在饭桌上怕是连那姑娘的名儿都没提过一回，可依我看，兴许要是——”
 
-谢里丹把两条胳膊一甩，发出半声呻吟半声呵欠的声音。“你这是吠错了树啦！回去睡觉去，妈妈！”
+谢里丹把两条胳膊一甩，发出半声呻吟半声呵欠的声音。“你这是打错了算盘啦！回去睡觉去，妈妈！”
 
-“我怎么就吠错了？”她气恼地逼问。“我怎么就吠错了树？”
+“我怎么就打错了？”她气恼地逼问。“我怎么就打错了算盘？”
 
 ===Original===
 “Because you are. There’s nothin’ in it.”
@@ -7660,7 +7712,8 @@ Sheridan flung out his arms, uttering a sound half-groan, half-yawn. “You’re
 She shook her head perplexedly. “You think because﻿—because Jim was runnin’ so much with her it wouldn’t look right?”
 
 ===Chinese===
-“因为就是吠错了。这里头什么名堂也没有。”
+
+“因为就是打错了算盘。这里头什么名堂也没有。”
 
 “我跟你赌，”她说着站起身来——“我赌他今天早上就陪她上教堂去。你押什么？”
 
@@ -7764,6 +7817,7 @@ She halted immediately, giving him her handkerchief, and he succeeded in transfe
 An elderly couple, it chanced, had been walking behind Bibbs and Mary for the last block or so, and passed ahead during the removal of the soot. “There!” said the elderly wife. “You’re always wrong when you begin guessing about strangers. Those two young people aren’t honeymooners at all﻿—they’ve been married for years. A blind man could see that.”
 
 ===Chinese===
+
 “我脸上*真*有煤灰吗，比布斯，还是你不过那么说说，图个修辞？*真*有吗？”
 
 “有没有？你脸上*是*有煤灰呢，玛丽——两边一边一点。我提了头一点之后，又落下来一点。”
@@ -7771,8 +7825,6 @@ An elderly couple, it chanced, had been walking behind Bibbs and Mary for the la
 她立刻站住，把手帕递给他；他果然把她脸上的黑灰大半挪到了那方细麻纱上。两个人对这件事都处之泰然，当作理所当然。
 
 恰巧有一对上了年纪的夫妇，在最后一个街区上下一直走在比布斯和玛丽身后，趁掸煤灰的当口走到了前头。“瞧见没有！”年长的妻子说。“你一猜生人就准猜错。那两个年轻人根本不是什么度蜜月的——他们结婚都好些年了。瞎子都看得出来。”
-
----
 
 ===Original===
 “I wish I did know who threw that soot on you,” said Bibbs, looking up at the neighboring chimneys, as they went on. “They arrest children for throwing snowballs at the streetcars, but﻿—”
@@ -7820,9 +7872,10 @@ An elderly couple, it chanced, had been walking behind Bibbs and Mary for the la
 “Didn’t she?” said Mary, as he paused again.
 
 ===Chinese===
+
 “一想到要下到那边去——一头扎进那金钱的腾挪里——我就恨，恨得比当初恨那车间还厉害！”他说。“我恨它！还有这座城本身，这座给金钱腾挪造出来的城——你瞧瞧它！瞧瞧冬天的它。雪拼命想把这份丑陋弄得叫人受得了，可是丑陋占了上风；它在把雪弄得狰狞，雪面上一天脏似一天，雪底下又浸透了龌龊街衢的污秽和病害。而污秽、丑陋、奔忙、喧闹还不是最坏的；最坏的是这污秽、丑陋、奔忙、喧闹所*意味*的东西！外表的一切已经叫人受不了，可它们只是一种精神的表现——一种精神的盲目胚胎，还称不上一颗灵魂——哦，不过是贪欲罢了！还有这套‘前进’的胡话！这一切难道不该是一场同舟共济么？就算我出得了头，我也不稀罕——我情愿帮别人跟上我。”
 
-“前两天我读到一段话，替你记住了，”玛丽说。“是伯恩-琼斯（Burne-Jones）谈他打算画的一幅画时说的：‘在第一幅画里，我要画一个人走在一座大城的街道上，满街是形形色色的欢乐生活：孩子，散步的爱侣，还有太太小姐们凭窗俯身，沿着通往城垣的长街一路排开老远；在城那里，城门大敞四开，放进一片青葱的田野和收割时节的麦田；而在那人的头顶四周，是一场旋转飞舞的秋叶的巨雨，从一座围着矮墙的小小墓园里吹来。’”
+“前两天我读到一段话，替你记住了，”玛丽说。“是伯恩-琼斯（Burne-Jones）谈他打算画的一幅画时说的：‘在第一幅画里，我要画一个人走在一座大城的街道上，满街是形形色色的欢乐生活：孩子，散步的爱侣，还有太太小姐们凭窗俯身，沿着通往城垣的长街一路排开老远；在那里，城门大敞四开，放进一片青葱的田野和收割时节的麦田；而在那人的头顶四周，是一场旋转飞舞的秋叶的巨雨，从一座围着矮墙的小小墓园里吹来。’”
 
 “要是我来画，”比布斯答道，“我就画一位小姐走在一座大城的街道上，满街是形形色色的喧嚣而徒劳的生活——孩子受的只有一种教育：怎么赚钱；爱侣们匆匆忙忙，只求变得更富；太太小姐们早已死了心，不再想把窗子擦洗干净；城门大敞四开，放进贫民窟、屠宰场和货栈车场；而在这位小姐的头顶四周，是一场旋转飞舞的煤灰的巨雨——”他顿了顿，又若有所思地添上一句：“可是我想，我还是高兴那点煤灰沾到了你脸上。这就好像我是你哥哥似的——你把手帕交给我，让我替你擦掉。话虽这样说，伊迪丝可从来——”
 
@@ -8044,7 +8097,8 @@ Bibbs﻿—whiter than when he came from the sanitarium﻿—opened the door. He
 She heard his door close as she and Mrs. Sheridan reached the top of the stairs, and she glanced over her shoulder quickly, but Bibbs was not following; he had gone back into his room.
 
 ===Chinese===
-“要我说呀，”她说，“这事不该容它再往下去了。太缺德！我心疼可怜的比布斯，我不忍看他叫人耍成这样，也不忍看一家人叫人耍成这样！我心疼可怜的比布斯，可他自己只要肯停一分钟想一想，也不能不明白，*随便哪一个*姑娘都不会轻易爱上他这样的男人。兴许他近来齐整些了，可他*从前*那副样子你是知道的——一个裹在好衣裳里的长白布条儿。姑娘家喜欢男人身上有点儿*分量*——横竖得有那么点儿闯劲儿！从前谁也没拿正眼瞧过可怜的比布斯，她也没有——不，*先生*！不先试过罗斯科和吉姆两个，她才不稀罕！非到她和她娘家走投无路了，她才——”
+
+“要我说呀，”她说，“这事不该容它再往下去了。太缺德！我心疼可怜的比布斯，我不忍看他叫人耍成这样，也不忍看一家人叫人耍成这样！我心疼可怜的比布斯，可他自己只要肯停一分钟想一想，也不能不明白，*随便哪一个*姑娘都不会轻易爱上他这样的男人。兴许他近来齐整些了，可他*从前*那副样子你是知道的——一个裹在好衣裳里的长白布条儿。姑娘家喜欢男人身上有点儿*分量*——横竖得有那么点儿闯劲儿！从前谁也没拿正眼瞧过可怜的比布斯，她也没有——不，*绝没有*！不先试过罗斯科和吉姆两个，她才不稀罕！非到她和她娘家走投无路了，她才——”
 
 比布斯——比他从疗养院出来那会儿还要白——开了门。他跨过门槛，立定望着她。两个女人都尖叫起来。
 
@@ -8116,13 +8170,14 @@ Mrs. Sheridan went nervously to the door and stood there, looking toward the st
 Sheridan interrupted her with a hooting laugh. “She don’t!” he said. “You’re barkin’ up the wrong tree, Sibyl. She ain’t that kind of a girl.”
 
 ===Chinese===
+
 “呃，我——我倒有点儿巴望你压根儿没提这事，西比尔。我知道你的本意是一片好意，可我不信要是——”
 
 “谢里丹老太太，你总不见得*愿意*要那样一个姑娘进门吧？哎呀，她——”
 
 “我不知道，我不知道，”这位心乱的女人颤声说。“他要是喜欢她，就这么给搅了，似乎有点儿可惜。他那么古怪，又从来没享过多少乐子。再说，我瞧原先那个样子，他倒更有可能肯依爸爸的心愿行事。她要是肯嫁给他——”
 
-谢里丹一声嗤笑，打断了她。“她才不肯！你攀错树了，西比尔。她不是那种姑娘。”
+谢里丹一声嗤笑，打断了她。“她才不肯！你打错算盘了，西比尔。她不是那种姑娘。”
 
 ===Original===
 “But, father Sheridan, didn’t she﻿—”
@@ -8618,13 +8673,14 @@ When they had gone, Mrs. Sheridan indulged in reverie, but after a while she sa
 “You better, if it’s in you!” Sheridan was sheerly nonplussed. He had always been able to say whatever he wished to say, but his tongue seemed bewitched. He had come to tell Bibbs about Mary’s letter, and to his own angry astonishment he found it impossible to do anything except to scold like a drudge-driver. “You better come down there with your mind made up to hustle harder than the hardest workin’-man that’s under you, or you’ll not get on very good with me, I tell you! The way to get ahead﻿—and you better set it down in your books﻿—the way to get ahead is to do ten times the work of the hardest worker that works *for* you. But you don’t know what work is, yet. All you’ve ever done was just stand around and feed a machine a child could handle, and then come home and take a bath and go callin’. I tell you you’re up against a mighty different proposition now, and if you’re worth your salt﻿—and you never showed any signs of it yet﻿—not any signs that stuck out enough to bang somebody on the head and make ’em sit up and take notice﻿—well, I want to say, right here and now﻿—and you better listen, because I want to say just what I *do* say. I say﻿—”
 
 ===Chinese===
+
 “不，”比布斯说。
 
-“这个嘛，兴许我倒不该拿这个冤你。你说过的什么话，我看你倒也没真翻悔过；可是老天爷晓得，你撂下我不管的回数可就多得说不清了。你撂得可真够多的！”谢里丹被自己弄得没了章法。他想说的并不是这些，可话一出口就不听使唤；他发觉自己管不住它们，那连怨带骂的絮叨竟自顾自地往下淌。“我不敢指望你有多大出息——照你一直以来的那副样子，到今天还是这样——除非你重新做人，可我看不出有什么兆头，能叫我相信你会*那样*做！你要是下到厂里去，能露出一星半点儿真*干劲*来，我估摸着整个办事处都得吓晕过去。可你要是终究要露一手的，那你顶好从头一桩事起头就露，明天就开始露出来。”
+“这个嘛，兴许我倒不该拿这个冤你。你说过的什么话，我看你倒也没真翻悔过；可是老天爷晓得，你撂下我不管的回数可就多得说不清了。你撂得可真够多的！”谢里丹被自己弄得没了章法。他想说的并不是这些，可话一出口就不听使唤；他发觉自己管不住它们，那连怨带骂的絮叨竟自顾自地往下淌。“我不敢指望你有多大出息——照你一直以来的那副样子，到今天还是这样——除非你重新做人，可我看不出有什么兆头，能叫我相信你会*那样*做！你要是下到办事处去，能露出一星半点儿真*干劲*来，我估摸着整个办事处都得吓晕过去。可你要是终究要露一手的，那你顶好从头一桩事起头就露，明天就开始露出来。”
 
 “好——我试试。”
 
-“你顶好是这样，只要你肚里有那股劲儿！”谢里丹这回是实实在在窘住了。他一向是想说什么就能说什么，如今他的舌头却像是中了邪。他本是来把玛丽的信告诉比布斯的，可他气恼地惊觉，自己除了像个驱赶苦工的工头似的骂人，竟什么也干不成。“你顶好拿定了主意再下厂去——干起来，要比你手底下最能吃苦的工人还要卖力气，不然你在我这儿混不好，我把话搁这儿！要出人头地——你顶好把这一条记在你的账本上——要出人头地，就得比*替*你干活的人里头干得最狠的那个多干十倍的活。可你还不知道干活是什么滋味呢。你到如今干过的，不过是站在一旁，喂喂一台娃娃都伺弄得来的机器，然后回家洗个澡，出门拜客去。我告诉你，你如今碰上的可是一件大不相同的事；你要是配得上你挣的那份工钱——可你从来没露出过半点苗头——连一点扎眼得能敲到人家脑袋上、叫人瞪起眼睛留神的苗头都没有——那么，我要在这儿，就在此时此刻，把话说出来——你顶好听着，因为我要说的就是我*当真*要说的话。我说——”
+“你顶好是这样，只要你肚里有那股劲儿！”谢里丹这回是实实在在窘住了。他一向是想说什么就能说什么，如今他的舌头却像是中了邪。他本是来把玛丽的信告诉比布斯的，可他气恼地惊觉，自己除了像个驱赶苦工的工头似的骂人，竟什么也干不成。“你顶好拿定了主意再下城去——干起来，要比你手底下最能吃苦的工人还要卖力气，不然你在我这儿混不好，我把话搁这儿！要出人头地——你顶好把这一条记在你的账本上——要出人头地，就得比*替*你干活的人里头干得最狠的那个多干十倍的活。可你还不知道干活是什么滋味呢。你到如今干过的，不过是站在一旁，喂喂一台娃娃都伺弄得来的机器，然后回家洗个澡，出门拜客去。我告诉你，你如今碰上的可是一件大不相同的事；你要是配得上你挣的那份工钱——可你从来没露出过半点苗头——连一点扎眼得能敲到人家脑袋上、叫人瞪起眼睛留神的苗头都没有——那么，我要在这儿，就在此时此刻，把话说出来——你顶好听着，因为我要说的就是我*当真*要说的话。我说——”
 
 ===Original===
 He meandered to a full stop. His mouth hung open, and his mind was a hopeless blank.
@@ -8672,11 +8728,12 @@ She became an anxious spectator of Bibbs’s progress as a man of business, alth
 “I’d like you to understand just what I meant about those storage-rooms, father,” he said, as Jackson placed his coffee before him. “Abercrombie agreed with me, but you wouldn’t listen to him.”
 
 ===Chinese===
+
 第二天早晨谢里丹太太醒来时，比布斯和他父亲都已经出了门，她这一天过得凄凄惶惶。她苦苦地想念伊迪丝，又为谢里丹大厦里此刻不知正在出什么事而悬心。她觉得万事都系于比布斯“接手”接得如何，所以晚上丈夫一回来，她抓住头一个机会就问他事情办得怎么样了。他不置可否。头一天，谁又能看出什么名堂？他见过的人多啦，起头干得满像样，跟着就崩了锅的。顶头一天两天，差不多谁都摆得出副好看的样子。前头还有一大摊子事呢。这块材料——就它眼下这样儿，说白了就是比布斯——得先驯熟了，才接得了罗斯科做下的那摊活；然后，至少也得当个监工，连吉姆在地产公司的位子也一并顶起来。他叫她过一个月再来问他。
 
 不过吃晚饭的时候，她从他东一句西一句的话里听出来，他和比布斯一道在从前他惯常同吉姆一起吃午饭的那家小饭馆用了午饭，她把这当作一个叫人鼓舞的兆头。离开饭桌，比布斯马上回了自己屋里；她丈夫看完报纸，也不多开口。
 
-比布斯在买卖人这条道上长进得如何，她成了一个提心吊胆的看客，虽说这长进她只能影影绰绰地瞥上一眼，而且只有在晚上，从饭桌上他和她父亲的言语里窥见几分。比布斯通常不开口，除非人家直接跟他说话；可是到他新生涯第三周的头一个晚上，他发表了一条意见，那意见分明是先前争论过的题目。
+比布斯在买卖人这条道上长进得如何，她成了一个提心吊胆的看客，虽说这长进她只能影影绰绰地瞥上一眼，而且只有在晚上，从饭桌上他和他父亲的言语里窥见几分。比布斯通常不开口，除非人家直接跟他说话；可是到他新生涯第三周的头一个晚上，他发表了一条意见，那意见分明是先前争论过的题目。
 
 “我希望您弄清楚，我说的那些储藏间是什么意思，父亲，”他说着，杰克逊把咖啡放到他面前。“阿伯克龙比同我看法一样，可您不肯听他的。”
 
@@ -8690,13 +8747,14 @@ Sheridan looked sarcastic. “Fine! What we goin’ to do for storage-rooms whil
 “Rent,” Bibbs returned, promptly. “We’ll lose money if we don’t rent, anyhow﻿—they were waiting so long for you to give the warehouse matter your attention after the roof fell. You don’t know what an amount of stuff they’ve got piled up on us over there. We’d have to rent until we could patch up those process perils﻿—and the Krivitch Manufacturing Company’s plant is empty, right across the street. I took an option on it for us this morning.”
 
 ===Chinese===
+
 “你想说就说，我听着，”谢里丹回他，“可你没法叫我相信，吉姆沾手过一件坏事。房顶塌下来，是因为它还没来得及沉实，又赶上天气的缘故。我要那座楼就照吉姆计划的那样盖起来。”
 
 “您办不到，”比布斯说。“您办不到，因为吉姆计划的是叫那座楼立得住，可它立不住。另一座——没塌的那一座——已经裂得千疮百孔，我们都不敢拿它当储藏间使。它吃不住分量。只有一个办法：把两座楼都尽快拆掉，重新盖过。就那种样式而论，用砖从长远算最合算也最便宜。”
 
 谢里丹一脸的挖苦。“好得很！等着那几块砖头砌上去的当口，我们的储藏间搁哪儿去？”
 
-“租，”比布斯应得飞快。“反正不租就得赔钱——自打房顶塌了，人家等您过问仓库的事，等了多么久。您不知道那边给我们积压下的东西有多少。我们得先把房子租出去，撑到把那几座新式工艺的险楼修补妥了——克里维奇制造公司（Krivitch Manufacturing Company）的厂房正空着，就在街对面。今天早上我已经替我们拿下了它的优先购买权。”
+“租，”比布斯应得飞快。“反正不租就得赔钱——自打房顶塌了，人家等您过问仓库的事，等了多么久。您不知道那边给我们积压下的东西有多少。我们横竖得先租房来用，撑到把那几座新式工艺的险楼修补妥了——克里维奇制造公司（Krivitch Manufacturing Company）的厂房正空着，就在街对面。今天早上我已经替我们拿下了它的优先承租权。”
 
 ===Original===
 Sheridan’s expression was queer. “Look here!” he said, sharply. “Did you go and do that without consulting me?”
@@ -8762,13 +8820,14 @@ Sheridan gave him a long and piercing stare from beneath lowered brows. Finally 
 Bibbs jumped up. “I thought you would be. I’ll telephone the Krivitch agent. He gave me the option until tomorrow, but I told him I’d settle it this evening.”
 
 ===Chinese===
-谢里丹从低垂的眉毛底下久久地、锐利地瞪了他一眼。末了他才说：“那份优先购买权，他们给了你多长的限期来说服我？”
+
+谢里丹从低垂的眉毛底下久久地、锐利地瞪了他一眼。末了他才说：“那份优先承租权，他们给了你多长的限期来说服我？”
 
 “到明天下午两点钟。”
 
 “好吧，”谢里丹说，眉头并不松开。“我信服了。”
 
-比布斯跳了起来。“我就想着您会信服的。我这就打电话给克里维奇的经纪人。他把优先购买权给我留到明天，可我告诉他，今天晚上就定下来。”
+比布斯跳了起来。“我就想着您会信服的。我这就打电话给克里维奇的经纪人。他把优先承租权给我留到明天，可我告诉他，今天晚上就定下来。”
 
 ===Original===
 Sheridan gazed after him as he left the room, and then, though his expression did not alter in the slightest, a sound came from him that startled his wife. It had been a long time since she had heard anything resembling a chuckle from him, and this sound﻿—although it was grim and dry﻿—bore that resemblance.
@@ -8780,11 +8839,12 @@ She brightened eagerly. “Looks like he was startin’ right well don’t it, p
 There was always an alloy for Mrs. Sheridan. “I don’t just like the way he looks, though, papa.”
 
 ===Chinese===
+
 谢里丹目送他走出屋子，随后，虽然他的脸色一丝也没有变，从他喉咙里却发出一声响动，叫他老婆吓了一跳。她有很久没听见他发出过近似轻笑的声音了，而这一声——虽然又冷又干——却当真有几分像。
 
 她急急地亮起眼睛来。“瞧这样子，他一开头就干得不赖，是不是，爸爸？”
 
-“一开头？老天爷！他把我拿得死死的！怎么，*他*早就摸透了我心里要什么——所以他才把检查员弄了去，为的是咱们爷儿俩还没开口谈，他就先把我赢定了。你没听见他方才怎么说？‘讲不出道理替*感情*辩护’！还有他说‘我们’的那副口气：‘替*我们*拿下了优先购买权’！‘东西全堆到*我们*身上了’！”
+“一开头？老天爷！他把我拿得死死的！怎么，*他*早就摸透了我心里要什么——所以他才把检查员弄了去，为的是咱们爷儿俩还没开口谈，他就先把我赢定了。你没听见他方才怎么说？‘讲不出道理替*感情*辩护’！还有他说‘我们’的那副口气：‘替*我们*拿下了优先承租权’！‘东西全堆到*我们*身上了’！”
 
 可谢里丹太太的欢喜里总归要掺进一粒杂质。“不过，爸爸，他脸上那副气色我就是不喜欢。”
 
@@ -8854,7 +8914,7 @@ He began to know his active fellow-citizens. Here and there among them he found 
 
 于是比布斯坐在神殿的门廊里，同兑换银钱的人坐在一起。可是谁也没有来把他鞭逐出去，因为这是庞大的神殿，兑换银钱正是神圣的礼拜、真正的宗教。祭司们脸上带着那种“凝定”的神气——比布斯的母亲早已看出，它开始在他的嘴角和眼边生成；那是一种她无从名状的戒备神气，可它总是随着在神殿里供职而来；而比布斯既然猛然醒悟了这项供职的种种必要，这神气在他身上也就愈发分明。
 他尽量不做“无用”的思考，不给自己留下思考的工夫。他不停地做工，夜里回到家，心思仍旧拴在活计上；除了他的活计，他什么都不谈。可他不再边做边唱歌了。他时常在街上走，而街上是不许人唱歌的。人们尽可以闹出任何一种骇人的喧嚣——他们可以震得楼房发抖；可以压过雷霆的雷声，震聋聋子的耳朵，用噪声害死病人；也可以在街上或行或车，吆喝、嘎叫、尖啸，悉听尊便，只要那噪声查得出同买卖有瓜葛；至于街头乐师却容不得，他们被视为公害和妨碍。哪个男人或女人若为了取乐在街上唱歌——像个发了疯的那不勒斯人——就会被人拦下，多半还要锁将起来；因为自由并不意味着一个公民可以为所欲为，脑门里冒出什么无法无天的事就干什么。凭良心说，街道本来就够危险的了，哪里还容得下唱歌！汽车联合会（Motor Federation）发布过公告，郑重宣称行人的性命操在他自己手里，还附有如何把危险减到最小的行动须知。然而，比布斯·谢里丹无论在街上还是在任何地方，都没有唱歌的心思。他去上工的那股劲头，至少在起头，是苦的，他身上已经一首歌也不剩了。
-他开始认识他那些奔忙的同胞。其中在在都遇得见从容厚道的灵魂，那是睦邻旧时代的一点孑遗，多半是“拓荒者血脉”；也有一些汉子——尤其在商人和制造商中间——“诚实得朝后仰”；他们的信誉有时靠为荣誉作出英雄式牺牲的故事来作证；也还不乏更为高贵的慷慨范例。在在也有爱书的人，守着他们那一丁点儿闲暇；德国人中间则有爱乐的人。这些人同其余的人一道，礼拜着庞大与增长，各人是为自己的缘故、为自己能从中捞到的好处而效劳，可在信奉他们之神的仁慈与荣耀这一点上，全体是一致的。
+他开始认识他那些奔忙的同胞。其中间或也遇得见从容厚道的灵魂，那是睦邻旧时代的一点孑遗，多半是“拓荒者血脉”；也有一些汉子——尤其在商人和制造商中间——“诚实得朝后仰”；他们的信誉有时靠为荣誉作出英雄式牺牲的故事来作证；也还不乏更为高贵的慷慨范例。间或也有爱书的人，守着他们那一丁点儿闲暇；德国人中间则有爱乐的人。这些人同其余的人一道，礼拜着庞大与增长，各人是为自己的缘故、为自己能从中捞到的好处而效劳，可在信奉他们之神的仁慈与荣耀这一点上，全体是一致的。
 
 ===Original===
 
@@ -8867,8 +8927,6 @@ Bibbs had been very ignorant. All these simple things, so well known and customa
 对几乎所有人一视同仁，这项供职便是人生头一等要紧的事，除非偶尔碰上妻子或孩子病危这样性命交关却短暂的空位期。说到消遣，供职的人里有的打高尔夫；有的钓鱼；有的看“戏”——一种幼儿加黑人的滑稽、长统丝袜和洋铁皮音乐的大杂烩；有的偶尔放浪一夜；有的出门旅行；有的打牌；还有的什么都不沾。大祭司们警惕地注视着，不许任何消遣妨害这项供职。一个人只要照拂起买卖以外的任何事，眼睛便盯上了他；他的信用危殆——这就是说，他的性命危殆。老祭司同年轻的一样狂热；家当百万的急着变大，同家当一千的一样；七十岁的忙碌，同十七岁的一样。他们彼此奋力倾轧，而老祭司们最有戒心，最会说得天花乱坠，也最危险。比布斯学会了必须在这些蜘蛛当中小心行走——他必须浑身长出一千只眼睛，而且实实在在要提防蜘蛛！
 神殿本身的外头，还有那班冒牌人物：成群结伙的窃贼、骗子、剪羊毛的，鬼祟的无赖与公开的无赖；可这些都是孱弱之辈，一经识破便无足畏惧，何况他有一位好向导替他一一指点。他得知，这些人有时倒有用处，其中许多在买卖必须触及政界的事务里充当掮客。他还得知，酿酒公司、电车公司、银行以及别的机构如何彼此争斗，争夺这座城市的政治控制权。他发现，报纸早已失去旧日的政治势力，尤其在知情者中间，后者带着将信将疑的诙谐看待它们，认定这些报刊要么是像律师一样被豢养的党羽，要么就是在替主人的个人野心开路。城市的控制权并不在他们手里，通常是靠给成群的黑人塞杜松子酒钱，加上别的赏赐，方能到手。于是人民的岁入便尽可能公平地分发给一大批曾襄助得胜一方的人。许多彩头还附带名号与官职，而多数有衔者也被指望时不时摆出一副忙碌的模样；说实话，其中确有一些人做事诚实而尽心。
 比布斯从前见识十分浅陋。所有这些寻常事，尽人皆知、习以为常，起初都叫他吃惊；有一回——在短短一瞬里忘了自己已经与写作断绝——他想，倘若他从前知道这些并且写过它们，哪怕最平淡的照实陈述，也必显得多像一部讽刺作品！在他最觉奇怪的，是那股猛烈而真挚的爱国心。他四面八方都听见它——它是一种浸染；最新入学的蒙童也沾上了它，尽管他刚从匈牙利来，本地话才学着结结巴巴讲上几句。到处都有人民在呐喊，喊他们的城市何等有权势、何等庞大、何等富足、何等蒸蒸日上。还不止此，他们说本城的人民是天下最伟大、最优秀、最强壮、最庞大的人民。他们不引什么权威，也觉得无须引证，因为他们自己就是那受颂扬的人民。倘若这件事遭到质疑，或者有人暗示在某一种小小的德性上他们未必完美至尊，他们也决不浪费时间省察自身、看看批评家的话是真是假，而是扑上去轰他、嘘他、咒他，因为他们敏感。于是比布斯，一边学他们的样子一边同他们同行，侧耳听从人民的声音，同他们一道供奉庞大。因为人民的声音，就是他们的神的声音。
-
----
 
 ===Original===
 
@@ -9043,7 +9101,7 @@ He had to jump for her﻿—she went over backward. For the second time in her l
 
 ===Chinese===
 
-“别急嘛！”他笑着，用左手把她推开。“实情是，妈妈，那天早上我趁你不留神，偷偷溜出去，下坡到老格尼的诊所去了——你瞧，是他吩咐我去的——呃，这实在*算不得*什么。”说着他把那只残手伸出来，给她验看。“你明白，如今反正全是口述，少那么区区一两根，没人会计较——”
+“别急嘛！”他笑着，用左手把她推开。“实情是，妈妈，那天早上我趁你不留神，偷偷溜出去，下城到老格尼的诊所去了——你瞧，是他吩咐我去的——呃，这实在*算不得*什么。”说着他把那只残手伸出来，给她验看。“你明白，如今反正全是口述，少那么区区一两根，没人会计较——”
 他不得不一个箭步扑上去接她——她朝后直挺挺倒了下去。谢里丹太太有生以来第二回昏了过去。
 
 ## XXXII / 三十二
@@ -9234,7 +9292,7 @@ She gave a pitying cry as she saw. “Oh, poor Mr. Sheridan!”
 
 “是的。”
 
-“可不是，他就是好！”谢里丹这会儿已经换上一副东拉西扯、闲话连篇的神气，仿佛手里攥着一整天闲工夫。“单说比布斯这个病例，就够讲一气。今儿早上我还跟他谈比布斯的病例来着。哦，你要是听见老格尼讲起*那个*，准得笑！他嘛，朋友的身份，*确*是同医生的身份一样多——他关心比布斯，就跟比布斯是他自家人似的。他说比布斯*眼下*还谈不上怎么糟；他还觉得，这种步子比布斯扛得住，还能靠它养得肥肥的，只要——哦，就是底下这一句，你要是在场，弗特里斯小姐，*你*准得笑——真格的，保管你笑！”他停住，呵呵一笑，偷眼看她。她直勾勾地望着面前的墙；嘴唇微微张着，而且——看得分明——她的呼吸又沉又急。他怕她是气得火冒上来了；可他话头已经引到要说的正题上，便接着往下讲，这回横下心来要一气讲完。他把身子凑前，嗓音换成一种推心置腹的和软，只是话音里仍旧拿捏着一点腔调，表明老格尼的高见不过是爷儿俩同她分享的一个笑话。“是的，先生，你要是在场，保管早就笑了！你瞧，那老头儿认定，这上头有*你*的一份功劳。姑娘家，倘或你气得想出去抽谁一顿，这笔账你可只有记到他头上！他当真有*这么一条*道理：他说，比布斯在厂里做事那阵子见好，是因为你叫他心里痛快，觉着舒坦。他还说，倘或你能想法子，再容他到跟前转悠转悠——用不着多，隔三差五*偶*尔那么几回就成——他信这个能给比布斯带来天大的好处。当然，这只是医生说的。我呢，这个我可一窍不通；不过有一点我可以讲——我活了这辈子，从没见过谁*精神*上的起色有比布斯近来这么大。我琢磨，你会发现他比从前有味儿得多——我也知道，那天他一头闯到这儿来，求你跟他并排站到牧师跟前，闹了那么一场，如今再提这话，是有点儿叫人难为情；可是照老格*尼*的说法，他满脑子装的都是你，装得可厉害——”
+“可不是，他就是好！”谢里丹这会儿已经换上一副东拉西扯、闲话连篇的神气，仿佛手里攥着一整天闲工夫。“单说比布斯这个病例，就够讲一气。今儿早上我还跟他谈比布斯的病例来着。哦，你要是听见老格尼讲起*那个*，准得笑！他嘛，朋友的身份，*确*是同医生的身份一样多——他关心比布斯，就跟比布斯是他自家人似的。他说比布斯*眼下*还谈不上怎么糟；他还觉得，这种步子比布斯扛得住，还能靠它养得肥肥的，只要——哦，就是底下这一句，你要是在场，弗特里斯小姐，*你*准得笑——真格的，保管你笑！”他停住，呵呵一笑，偷眼看她。她直勾勾地望着面前的墙；嘴唇微微张着，而且——看得分明——她的呼吸又沉又急。他怕她是气得火冒上来了；可他话头已经引到要说的正题上，便接着往下讲，这回横下心来要一气讲完。他把身子凑前，嗓音换成一种推心置腹的和软，只是话音里仍旧拿捏着一点腔调，表明老格尼的高见不过是爷儿俩同她分享的一个笑话。“可不是嘛，你要是在场，保管早就笑了！你瞧，那老头儿认定，这上头有*你*的一份功劳。姑娘家，倘或你气得想出去抽谁一顿，这笔账你可只有记到他头上！他当真有*这么一条*道理：他说，比布斯在厂里做事那阵子见好，是因为你叫他心里痛快，觉着舒坦。他还说，倘或你能想法子，再容他到跟前转悠转悠——用不着多，隔三差五*偶*尔那么几回就成——他信这个能给比布斯带来天大的好处。当然，这只是医生说的。我呢，这个我可一窍不通；不过有一点我可以讲——我活了这辈子，从没见过谁*精神*上的起色有比布斯近来这么大。我琢磨，你会发现他比从前有味儿得多——我也知道，那天他一头闯到这儿来，求你跟他并排站到牧师跟前，闹了那么一场，如今再提这话，是有点儿叫人难为情；可是照老格*尼*的说法，他满脑子装的都是你，装得可厉害——”
 
 ===Original===
 
@@ -9282,7 +9340,7 @@ Sheridan cleared his throat uncomfortably. “You mean because he thought that a
 
 “*不！*他是可怜我。他心疼我；他喜欢我；他还敬重我——敬重得过了头！随你怎么说，他是在顶堂皇的路上爱我的；他肯为我在世上做任何事，我也会为他做任何事，他也知道我会。这本是极美的，谢里丹先生，”她说。“可是一个人做下的那些下贱的、坏的事，好像总会回来——它们等着，等你最快活的时候把你拽倒。比布斯把我的底细看穿了，你明白么；他压根儿没‘爱’上我。”
 
-“他不曾？哦，照我看，他把自己想做的事全撂下了——那是桩傻里傻气的营生，可他着实想要得要命——他一把扔了个干净，径直走上前去，接下他发过誓死也不接的差事——单是为了你。照我看，一个男人肯这样做，他对那个姑娘的心思总归沉得很！你说这只是因为他可怜你，可我告诉你，天底下只有*一个*姑娘，他能可怜到*那个*地步！是的，先生！”
+“他不曾？哦，照我看，他把自己想做的事全撂下了——那是桩傻里傻气的营生，可他着实想要得要命——他一把扔了个干净，径直走上前去，接下他发过誓死也不接的差事——单是为了你。照我看，一个男人肯这样做，他对那个姑娘的心思总归沉得很！你说这只是因为他可怜你，可我告诉你，天底下只有*一个*姑娘，他能可怜到*那个*地步！一点不错！”
 
 ===Original===
 
@@ -9352,11 +9410,12 @@ Mary tried to get through; it was impossible. Other policemen came to help the f
 “What *is* the matter, lady?”
 
 ===Chinese===
+
 她望着他们。到了街心，比布斯不得不抢到父亲前头去，两个人便分开了。可就在第二条铁轨的那一边，一辆卡车肆无忌惮地疾驶而过，惊着了一伙正在过街的乡下女人；她们恰好在比布斯跟前，猛地朝后挤到他身上。为了从她们当中脱身，他退后一步，恰恰退到一辆正在开动的电车前面——这种地方顶容不得心不在焉，可比布斯的心思还沉在他方才同父亲说的那些话里。尖叫和喊声炸成一片；比布斯朝错的方向望去——跟着，玛丽就看见谢里丹那魁伟的身躯直直地扑到电车前头去。他全然不顾自己的性命，像橄榄球员拨开对手那样朝比布斯撞了过去；在玛丽看来，他们两个是一齐倒下去的。可她能望见的也只有这些——汽车、卡车、货车合拢来，把中间的一切都遮断了。她看得出电车猛地刹住了，又看见一名警察从霎时聚拢来的人堆里挤开一条路；车马全都停摆了，人们从汽车里站起身，或是爬上车轮毂和轮胎，生怕错过一点看的机会，不管那东西有多么可怕。
 
 玛丽想挤过去；挤不过去。别的警察赶来帮头一个的忙，一两分钟之后，车马又开动了。人群服帖下来，四散而去——地上没有躺着人影，也没有救护车开来。可有那么一个警察，让一只戴着手套的手缠住不放、苦苦哀告，脱不开身。
 
-“太太，到底*是*出了什么事？”
+“小姐，到底*是*出了什么事？”
 
 ===Original===
 “Where are they?” Mary cried.
@@ -9368,13 +9427,14 @@ Mary tried to get through; it was impossible. Other policemen came to help the f
 “Was that who the other one was? I seen him knock him﻿—oh, he’s not bad off, I guess, lady. The ole man got him out of the way all right. The fender shoved the ole man around some, but I reckon he only got shook up. They both went on in the Sheridan Building without any help. Excuse me, lady.”
 
 ===Chinese===
+
 “他们在哪儿？”玛丽嚷道。
 
 “谁？谢里丹老爷子？我看*他*伤不着哪儿！”
 
 “他的*儿子*——”
 
-“哦，另一个原来是他儿子？我瞅见他把他撞开的——哦，我看他没什么大碍，太太。老爷子把他拨拉到一边，稳稳当当。挡板把老爷子蹭得打了个转儿，不过我看也就是震懵了一阵。他们爷儿俩没人搀扶，自己进了谢里丹大厦。失陪了，太太。”
+“哦，另一个原来是他儿子？我瞅见他把他撞开的——哦，我看他没什么大碍，小姐。老爷子把他拨拉到一边，稳稳当当。挡板把老爷子蹭得打了个转儿，不过我看也就是震懵了一阵。他们爷儿俩没人搀扶，自己进了谢里丹大厦。失陪了，小姐。”
 
 ===Original===
 Sheridan and Bibbs, in fact, were at that moment in the elevator, ascending. “Whisk-broom up in the office,” Sheridan was saying. “You got to look out on those corners nowadays, I tell you. I don’t know I got any call to blow, though﻿—because I tried to cross after you did. That’s how I happened to run into you. Well, you want to remember to look out after this. We were talkin’ about Murtrie’s askin’ sixty-eight thousand flat for that ninety-nine-year lease. It’s his lookout if he’d rather take it that way, and I don’t know but﻿—”
@@ -9434,13 +9494,12 @@ Then the voice came to him again, but there was a strain in it as of some high m
 Looking once more from the window, Bibbs sculptured for himself﻿—in the vague contortions of the smoke and fog above the roofs﻿—a gigantic figure with feet pedestaled upon the great buildings and shoulders disappearing in the clouds, a colossus of steel and wholly blackened with soot. But Bibbs carried his fancy further﻿—for there was still a little poet lingering in the back of his head﻿—and he thought that up over the clouds, unseen from below, the giant labored with his hands in the clean sunshine; and Bibbs had a glimpse of what he made there﻿—perhaps for a fellowship of the children of the children that were children now﻿—a noble and joyous city, unbelievably white﻿—
 
 ===Chinese===
+
 他想，谢里丹真是庞大之神的大祭司，一点不假。可是那个老而又老的念头又来了——“为了什么？”——这一回，比布斯瞥见了一线遥远而微弱的光。他看出，谢里丹一辈子挣扎、征服，往后还得一辈子挣扎，而且必然照样征服，因为他只是附在一股浩大的冲动上，那股冲动并不是他自己的。谢里丹盲目地侍奉——可那股冲动盲目吗？比布斯问自己：说到底，赶得太急的，莫不是他自己？窑总得先烧，然后才谈得上给瓶上釉；雅典卫城（Acropolis）也不是一天就戴上大理石冠冕的。
 
 接着那声音又来到他这里，可这一回，声音里有一缕调子，仿佛至高的乐音正挣扎着要从骚动中诞生。“我是丑的，”那声音好像对他说，“可永远别忘记：我*是*一位神！”那声音越来越洪亮，越来越庄严。“至高的本该服事人；可只要你们崇拜我是为着我本身的缘故，我就不服事你们。是人把我弄丑的，拿他们对我的崇拜。倘若人肯让我服事他，我就美了！”
 
 比布斯再一次从窗口望出去，在屋顶上方烟雾与雾瘴的模糊翻卷之中，给自己雕出一个巨人的形象：双足立座在大楼之上，双肩隐没进云里，一座钢铁的巨像，通身让煤灰熏得乌黑。可比布斯把他的想象又向前推了一程——因为他脑壳后头还逗留着一个小小的诗人——他想，在云的上头，从底下望不见的地方，那巨人正把双手在洁净的阳光里操劳；比布斯瞥见了他在那里造的东西——也许是造给一个共同体的，那共同体由如今还是孩子的人日后所生的孩子们结成——一座高贵而欢悦的城，白得叫人不敢相信——
-
----
 
 ===Original===
 It was the telephone that called him from his vision. It rang fiercely.

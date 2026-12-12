@@ -24,6 +24,7 @@ Uncle Daniel looked puzzled and, slowly scanning Robert’s features, said: “H
 “Well, shore’s I’se born, ef dis ain’t our ole Bobby!” exclaimed Uncle Daniel, delightedly. “Why, chile, whar did yer come from? Thought you war dead an’ buried long ’go.”
 
 ===Chinese===
+
 “你认得这位先生不？”丹尼尔大叔到了以后，琳达大婶问他。
 
 “唔，俺可说不上认得。俺这眼睛越来越花，把他给忘啦。”
@@ -34,7 +35,7 @@ Uncle Daniel looked puzzled and, slowly scanning Robert’s features, said: “H
 
 “哎呀，丹尼尔大叔，”琳达大婶答道，“这就是罗比呀；南希小姐家那个淘气包罗比，老是变着法儿捉弄俺的那个。”
 
-“哎哟，千真万确，这不就是俺们的老博比嘛！”丹尼尔大叔喜出望外地喊道。“哎呀，孩子，你是打哪儿来的呀？俺还当你早就死了埋了呢。”
+“哎哟，千真万确，这不就是俺们的老鲍勃嘛！”丹尼尔大叔喜出望外地喊道。“哎呀，孩子，你是打哪儿来的呀？俺还当你早就死了埋了呢。”
 
 ===Original===
 “Why, Uncle Daniel, did you send anybody to kill me?” asked Robert, laughingly.
@@ -76,13 +77,14 @@ Uncle Daniel looked puzzled and, slowly scanning Robert’s features, said: “H
 “Now, wouldn’t dat hab bin smart ter let on ter you chaps, an’ hab you huntin’ fer it from Dan ter Barsheba? I specs some ob you would bin a rootin’ fer it yit!”
 
 ===Chinese===
+
 “哦，别介，别介，丹尼尔大叔，”罗伯特打断他，“可别这么叫！照从前那样，叫我罗比或者鲍勃就成。”
 
-“好嘞，博比，俺打心坎儿里亮亮堂堂地高兴见着你。”
+“好嘞，鲍勃，俺打心坎儿里亮亮堂堂地高兴见着你。”
 
 “哪怕当年我们动身走的时候，您不肯跟我们一块儿走？”
 
-“哦，博比，那些日子可真是难熬啊。你们这帮孩子不知道，当年罗伯特少爷交给俺一袋子钱，叫俺替他保管，俺应承了他，就非得说话算话不可。”
+“哦，鲍勃，那些日子可真是难熬啊。你们这帮孩子不知道，当年罗伯特少爷交给俺一袋子钱，叫俺替他保管，俺应承了他，就非得说话算话不可。”
 
 “哎呀，丹尼尔大叔，您怎么不把这事儿跟我们这些孩子说个明白呢？我们也好帮您一起照看那袋钱呀。”
 
@@ -202,11 +204,12 @@ Over Iola there stole a spirit of restfulness. There was something so motherly i
 “Robby, seein’ yer an’ hearin’ yer talk, almos’ puts new springs inter me. I feel ’mos’ like I war gittin’ younger.”
 
 ===Chinese===
+
 “来吧，”琳达大婶说，“俺们可不能光站在这儿说话，饭菜都要凉啦。来吧，朋友们，坐下，尝尝俺这顿粗茶淡饭。”
 
 琳达大婶坐在桌旁，心里激动得扑腾扑腾的，几乎吃不下东西，只管满怀欣喜地望着她的客人。罗伯特坐在她右手边，把琳达大婶如今的美满光景，同当年她在老女主人约翰逊太太家厨房里的日子暗暗对比——想当年，他就是在那间厨房里跟她恶作剧，给她讲战争的新闻。
 
-一种安宁的心绪悄悄袭上伊奥拉的心头。琳达大婶的举止那样慈爱，带着母亲般的气息，仿佛使她回想起那些明亮晴和的日子——那时她还在自己幸福的家里，依偎在丽扎嬷嬷的怀抱中。席间的谈话满是军旅往事和对奴隶岁月的回忆。丹尼尔大叔听得津津有味，大家起身离席时，他感叹道：——
+一种安宁的心绪悄悄袭上伊奥拉的心头。琳达大婶的举止那样慈爱，带着母亲般的气息，仿佛使她回想起那些明亮晴和的日子——那时她还在自己幸福的家里，依偎在丽扎嬷嬷的怀抱中。席间的谈话满是军旅往事和对奴隶岁月的回忆。丹尼尔大叔听得津津有味，大家起身离席时，他感叹道：
 
 “罗比，见了你、听了你说话，差不多等于给俺这把老骨头换了新簧。俺觉得自个儿简直越活越年轻了。”
 
@@ -220,9 +223,10 @@ After the supper, Salters and his guests returned to the front room, which Aunt 
 “Is dat de way you foun’ her?”
 
 ===Chinese===
+
 晚饭之后，索尔特斯和客人们回到前屋——那间琳达大婶引以为荣、又悉心拾掇的屋子。
 
-“唉，上尉，”索尔特斯说，“俺压根儿没指望还能见着您。您知道俺最后一回瞧见您是啥时候不？那回您躺在担架上，俺们四个人抬着您上医院。您伤得重不重？
+“唉，上尉，”索尔特斯说，“俺压根儿没指望还能见着您。您知道俺最后一回瞧见您是啥时候不？那回您躺在担架上，俺们四个人抬着您上医院。您伤得重不重？”
 
 “不重，”罗伯特答道，“只是点皮肉伤；这位年轻小姐悉心看护我，我很快就好了。”
 
@@ -342,6 +346,7 @@ Iola laughed. The homely enjoyment of that evening was very welcome to her after
 “You’re right thar, John,” said Uncle Daniel. “White man’s so unsartain, black man’s nebber safe.”
 
 ===Chinese===
+
 “罗比，宝贝儿，”琳达大婶说，“往后你娶了媳妇，可别像那个人作践俺似的作践她。”
 
 “哦，他脑子清醒得很，”罗伯特答道，“至少在队伍上那阵子是这样。”
@@ -350,7 +355,7 @@ Iola laughed. The homely enjoyment of that evening was very welcome to her after
 
 伊奥拉笑了起来。她一路历经那些揪心的场面之后，这天晚上这份质朴的家常欢愉，对她真是莫大的慰藉。谈话被一辆马车的到来打断了——车套着两头漂亮的骡子。约翰·索尔特斯立刻收了打趣老婆的话头，欣赏起他的骡子来。
 
-“你瞧瞧它们，”他说。“俊不俊？这是俺拿当兵的赏金买的。打完仗那会儿俺手头有点钱，本想租下种植园分股种，收上一茬好棉花。那阵子棉花的价钱高得吓人，可琳迪跟俺说：‘我说约翰，你如今揣着一大笔钱，最好把它腌存起来。俺宁肯住自家一小块地，也不去住旁人家一大块地。’俺就跟琳迪说，买地的事儿俺一窍不通，俺生怕买下来、把这把老骨头的骨髓都填进去之后，不知打哪儿冒出个远房亲戚来，说这地契不算数，俺就全赔光了。
+“你瞧瞧它们，”他说。“俊不俊？这是俺拿当兵的赏金买的。打完仗那会儿俺手头有点钱，本想租下种植园分股种，收上一茬好棉花。那阵子棉花的价钱高得吓人，可琳迪跟俺说：‘我说约翰，你如今揣着一大笔钱，最好把它腌存起来。俺宁肯住自家一小块地，也不去住旁人家一大块地。’俺就跟琳迪说，买地的事儿俺一窍不通，俺生怕买下来、把这把老骨头的骨髓都填进去之后，不知打哪儿冒出个远房亲戚来，说这地契不算数，俺就全赔光了。”
 
 “这话不假，约翰，”丹尼尔大叔说。“白人那么靠不住，黑人永远不得安稳。”
 
@@ -386,7 +391,7 @@ Just then Linda came to the door with her baskets.
 “No, I thank you. It’s time fer ole folks to go to bed. Good night! An’, Bobby, I hopes to see you agin’.”
 
 ===Chinese===
+
 “那就把你的鸡肉吃食和蛋糕搁这儿。上尉，您跟俺同坐前头；这位年轻小姐和俺家老婆子坐后座。丹尼尔大叔，您要是去，车上也有您的地儿。”
 
-“不了，谢谢。老人们到睡觉的时辰喽。晚安！还有你，博比，俺盼着还能见着你。”
-
+“不了，谢谢。老人们到睡觉的时辰喽。晚安！还有你，鲍勃，俺盼着还能见着你。”

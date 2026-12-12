@@ -12,7 +12,7 @@ My duties to my employers had ceased the 1st of March: I had secured tenants who
 
 三月一日，我对雇主的职责便告终了；房客也已物色停当，我们一搬走，他们就搬进我们的屋子。如今，每一刻空闲都用来琢磨乡村生活这个课题，并做起行的准备。我从几家种子商那里弄来几种带插图的目录，每天晚上全家伏在灯下细细研读。起初，那长长的品种名单看得我们眼花缭乱，而那些新问世的蔬菜品种被描写得天花乱坠，在我们心里唤起了几分赌徒般的兴致。
 
-“多巧啊，”妻子嚷道，“这些蔬菜奇品刚刚被发现，我们就要下乡了！嗳，罗伯特（Robert），只要传闻有一半是真的，我们就要发财了。”
+“多巧啊，”妻子嚷道，“这些蔬菜奇品刚刚被发现，我们就要下乡了！嗳，罗伯特，只要传闻有一半是真的，我们就要发财了。”
 
 ===Original===
 With us, hitherto, a beet had been a beet, and a cabbage a cabbage; but here were accounts of beets which, as Merton said, “beat all creation,” and pictures of prodigious cabbage heads which well-nigh turned our own. With a blending of hope and distrust I carried two of the catalogues to a shrewd old fellow in Washington Market. He was a dealer in country produce who had done business so long at the same stand that among his fellows he was looked upon as a kind of patriarch. During a former interview he had replied to my questions with a blunt honesty that had inspired confidence. The day was somewhat mild, and I found him in his shirtsleeves, smoking his pipe among his piled-up barrels, boxes, and crates, after his eleven o’clock dinner. His day’s work was practically over; and well it might be, for, like others of his calling, he had begun it long before dawn. Now his old felt hat was pushed well back on his bald head, and his red face, fringed with a grizzled beard, expressed a sort of heavy, placid content. His small gray eyes twinkled as shrewdly as ever. With his pipe he indicated a box on which I might sit while we talked.
@@ -22,7 +22,7 @@ With us, hitherto, a beet had been a beet, and a cabbage a cabbage; but here wer
 The old man gave a contemptuous grunt; then, removing his pipe, he blew out a cloud of smoke that half obscured us both as he remarked, gruffly, “ ‘A fool and his money are soon parted.’ ”
 
 ===Chinese===
-在我们家里，从前的甜菜就只是甜菜，卷心菜就只是卷心菜；可如今目录里尽是些——照默顿（Merton）的话说——“盖过世上一切”的甜菜，还有那些硕大无朋的卷心菜图片，几乎把我们自己的脑袋也转晕了。我怀着希望与狐疑各半的心情，带上其中两本目录，去找华盛顿市场（Washington Market）里一个精明的老头儿。他是个经营农产品的商人，在同一个摊位上做了这么多年的买卖，在同行中间俨然被看成一位元老。先前一次见面时，他回答我的问题直来直去、毫不客套，那种坦率反倒叫人信得过。那天天气还算和暖，我到他那里，他刚吃过十一点钟的正餐，只穿着衬衫，坐在堆积的木桶、木箱和板条箱中间抽着烟斗。一天的工作实际上已经收尾；这也难怪，干他这一行的，天不亮老早就开工了。此刻他那顶旧毡帽推到了脑后，露出秃顶，红彤彤的脸膛四周围着一圈花白络腮胡，透出一种沉甸甸、安安稳稳的满足。一双灰色的小眼睛依旧闪烁着往日那股精明劲儿。他用烟斗指了指一只木箱，叫我坐下说话。
+在我们家里，从前的甜菜就只是甜菜，卷心菜就只是卷心菜；可如今目录里尽是些——照默顿的话说——“盖过世上一切”的甜菜，还有那些硕大无朋的卷心菜图片，几乎把我们自己的脑袋也转晕了。我怀着希望与狐疑各半的心情，带上其中两本目录，去找华盛顿市场里一个精明的老头儿。他是个经营农产品的商人，在同一个摊位上做了这么多年的买卖，在同行中间俨然被看成一位元老。先前一次见面时，他回答我的问题直来直去、毫不客套，那种坦率反倒叫人信得过。那天天气还算和暖，我到他那里，他刚吃过十一点钟的正餐，只穿着衬衫，坐在堆积的木桶、木箱和板条箱中间抽着烟斗。一天的工作实际上已经收尾；这也难怪，干他这一行的，天不亮老早就开工了。此刻他那顶旧毡帽推到了脑后，露出秃顶，红彤彤的脸膛四周围着一圈花白络腮胡，透出一种沉甸甸、安安稳稳的满足。一双灰色的小眼睛依旧闪烁着往日那股精明劲儿。他用烟斗指了指一只木箱，叫我坐下说话。
 
 “博加特（Bogart）先生，你听我说，”我拿着种子目录开了口，“这单子长得赛过你的胳膊，叫人怎么挑得明白该种些什么菜？要依我说，那些老式品种兴许一样都不该要，干脆全种这些了不起的新品——它们可是预示着园艺新纪元的。”
 

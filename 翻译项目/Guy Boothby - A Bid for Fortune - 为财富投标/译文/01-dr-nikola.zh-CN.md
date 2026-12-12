@@ -60,7 +60,8 @@ At this juncture the head waiter appeared upon the scene, and took up a position
 “And let me see, there was one other thing.” He took the letter from the chief bookkeeper’s hand and glanced at it.
 “Ah, yes, a porcelain saucer, and a small jug of new milk upon the mantelpiece. An extraordinary request, but has it been attended to?”
 ===Chinese===
-“ 22 号包间备好了吗，威廉斯（Williams）？”
+
+“22 号包间备好了吗，威廉斯（Williams）？”
 “全都备好了，先生。酒正冰着，厨师长告诉我，到时他保准一秒不差地准时出菜。”
 “信上写着：‘不用电灯；蜡烛须带红色灯罩。’我今天早上弄来的那些灯罩，你给他们罩上了吗？”
 “就在这一分钟还亲眼看着弄妥了，先生。”

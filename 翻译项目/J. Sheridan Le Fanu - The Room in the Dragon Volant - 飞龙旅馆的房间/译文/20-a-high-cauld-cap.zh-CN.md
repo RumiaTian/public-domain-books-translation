@@ -30,15 +30,16 @@ I thanked her, but she did not go. She stood with her candle in her tremulous fi
 “Excuse an old woman. Monsieur,” she said; “but what on earth can a young English *milord*, with all Paris at his feet, find to amuse him in the Dragon Volant?”
 
 ===Chinese===
+
 上校的踪影，看不见也听不见。我在大厅里打听。过去半个钟头没有一位绅士到店。我朝公共休息室里张望，里面空无一人。时钟敲了十二下，我听见仆人在闩大门。我取了蜡烛。这乡间客栈的灯火此刻都已熄尽，整座房子一副已安睡了多个时辰的模样。我登上宽阔的楼梯时，清冷的月光从楼梯口的窗子里流泻进来；我停了片刻，越过林木森森的庭园，望向那座塔楼耸立的城堡——在我眼里，它是那样牵动人心。不过我随即想到，窥探的眼睛也许会从这午夜的凝望里读出深意，说不定善妒的伯爵本人就会疑心：飞龙旅馆楼梯窗口这盏反常的灯光是个信号。
 
 打开房门时，我不由小小一怔：眼前是个极其老迈的妇人，脸长得我生平仅见；她头上戴着一种旧时所谓的高顶睡帽（high-cauld-cap），白色的帽边衬着她黄褐的皮肤，把她那张布满皱纹的脸衬得愈发丑陋。她耸起佝偻的肩，仰头直视着我的脸，一双眼睛黑亮得不自然。
 
-"我给先生点了一小炉柴火，夜里凉。"
+「我给先生点了一小炉柴火，夜里凉。」
 
 我道了谢，可她并不走。她站在那里，颤抖的手指间举着蜡烛。
 
-"恕老婆子多嘴，先生，"她说，"一位年轻的英国爵爷（milord），整个巴黎都任他玩，到底能在飞龙旅馆寻着什么乐子呢？"
+「恕老婆子多嘴，先生，」她说，「一位年轻的英国爵爷（milord），整个巴黎都任他玩，到底能在飞龙旅馆寻着什么乐子呢？」
 
 ===Original===
 Had I been at the age of fairy tales, and in daily intercourse with the delightful Countess d’Aulnois, I should have seen in this withered apparition, the genius loci, the malignant fairy, at the stamp of whose foot, the ill-fated tenants of this very room had, from time to time, vanished. I was past that, however; but the old woman’s dark eyes were fixed on mine, with a steady meaning that plainly told me that my secret was known. I was embarrassed and alarmed; I never thought of asking her what business that was of hers.
@@ -56,19 +57,20 @@ She lifted her disengaged hand, as she looked at me with intense horror in her e
 “I don’t care about you, Monsieur—I care about the honour of an ancient family, whom I served in their happier days, when to be noble, was to be honoured. But my words are thrown away, Monsieur; you are insolent. I will keep my secret, and you, yours; that is all. You will soon find it hard enough to divulge it.”
 
 ===Chinese===
+
 倘若我还处在听童话的年纪，又天天同那位可人的奥努瓦伯爵夫人（Countess d'Aulnois）打交道，我准会把这个干瘪的幽灵认作此地的守护精怪（genius loci）、那害人的妖婆——她脚跟一顿，这间屋子里命途多舛的房客便会时不时地凭空消失。不过我早过了那个年纪；可老妇人的黑眼睛直盯着我，那目光里坚定的意味分明告诉我：我的秘密已被识破。我又窘又慌；却压根儿没想到要质问她，这与她何干。
 
-"今晚在城堡园林里瞧见你的，就是这双老眼。"
+「今晚在城堡园林里瞧见你的，就是这双老眼。」
 
-"我！"我开口道，装出满副轻蔑的惊诧。
+「我！」我开口道，装出满副轻蔑的惊诧。
 
-"装模作样没有用，先生；我知道你为什么赖在这里；我劝你走。明天一早离开这屋子，永远别再来。"
+「装模作样没有用，先生；我知道你为什么赖在这里；我劝你走。明天一早离开这屋子，永远别再来。」
 
 她举起空着的那只手，眼里带着极度的惊怖望着我。
 
-"根本没有的事——我不明白你是什么意思，"我答道，"再说你何必操心我？"
+「根本没有的事——我不明白你是什么意思，」我答道，「再说你何必操心我？」
 
-"我不是操心你，先生——我操心的是一个古老家族的名誉。我在他们过好日子的时候伺候过他们，那时候，出身贵族还意味着受人敬重。可我的话是白说了，先生；你放肆。我守住我的秘密，你守好你的；就这么回事。用不了多久，你就会发现，想把它说出去都难了。"
+「我不是操心你，先生——我操心的是一个古老家族的名誉。我在他们过好日子的时候伺候过他们，那时候，出身贵族还意味着受人敬重。可我的话是白说了，先生；你放肆。我守住我的秘密，你守好你的；就这么回事。用不了多久，你就会发现，想把它说出去都难了。」
 
 ===Original===
 The old woman went slowly from the room and shut the door, before I had made up my mind to say anything. I was standing where she had left me, nearly five minutes later. The jealousy of Monsieur the Count, I assumed, appears to this old creature about the most terrible thing in creation. Whatever contempt I might entertain for the dangers which this old lady so darkly intimated, it was by no means pleasant, you may suppose, that a secret so dangerous should be so much as suspected by a stranger, and that stranger a partisan of the Count de St. Alyre.
@@ -78,9 +80,10 @@ Ought I not, at all risks, to apprize the Countess, who had trusted me so genero
 I had a thousand distracting questions before me. My progress seemed like a journey through the Spessart, where at every step some new goblin or monster starts from the ground or steps from behind a tree.
 
 ===Chinese===
+
 不等我拿定主意说什么，老妇人已缓缓走出房间，带上了门。将近五分钟后，我还站在她撂下我的地方。我暗自推断，伯爵先生的醋意，在这老东西眼里只怕是天地间顶顶可怕的事。不论我对这老妇人阴森森暗示的危险报以怎样的轻蔑，你可想而知：一个如此凶险的秘密，居然让一个外人起了疑，而且这外人还是圣阿利尔伯爵一边的人，这终究不是什么愉快的事。
 
-我难道不该不顾一切风险，告知伯爵夫人——她如此慷慨地信任我，或如她自己所说，如此疯狂地信任我——我们的秘密至少已被旁人怀疑？可试图传信，岂不是风险更大？这老虔婆说"我守住我的秘密，你守好你的"，究竟是什么意思？
+我难道不该不顾一切风险，告知伯爵夫人——她如此慷慨地信任我，或如她自己所说，如此疯狂地信任我——我们的秘密至少已被旁人怀疑？可试图传信，岂不是风险更大？这老虔婆说「我守住我的秘密，你守好你的」，究竟是什么意思？
 
 千百个乱人心神的问题摆在我面前。我的行程好比穿越施佩萨特森林（Spessart）——每走一步，就有新的妖精或怪物破土而出，或从树后闪身而出。
 

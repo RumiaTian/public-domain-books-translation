@@ -46,7 +46,7 @@ Pratt walked in﻿—armed and prepared. He was a clever hand at foreseeing thin
 “Mr. Pratt made himself very useful last night in making arrangements,” remarked Eldrick, looking at Collingwood. “As it is, there is very little to do. There will be no need for any inquest; Melrose has given his certificate. So﻿—there are only the funeral arrangements. We can help you with that matter, of course. But first you’d no doubt like to go to your grandfather’s place and look through his papers? We have his will here, you know﻿—and I’ve already told you its effect.”
 
 ===Chinese===
-“昨晚张罗各项事宜，普拉特先生帮了很大的忙，”埃尔德里克望着科林伍德说。“如今看来，要办的事不多。验尸审理是用不着了；梅尔罗斯已经开了证明。所以——剩下的只有丧葬的安排。这件事我们自然可以帮您料理。不过，您总想先去您祖父的铺子，把他那些文书翻检一遍吧？您知道，他的遗嘱就在我们手里——遗嘱的效力，我也已经对您说过了。”
+“昨晚张罗各项事宜，普拉特先生帮了很大的忙，”埃尔德里克望着科林伍德说。“如今看来，要办的事不多。验尸审讯是用不着了；梅尔罗斯已经开了证明。所以——剩下的只有丧葬的安排。这件事我们自然可以帮您料理。不过，您总想先去您祖父的铺子，把他那些文书翻检一遍吧？您知道，他的遗嘱就在我们手里——遗嘱的效力，我也已经对您说过了。”
 
 ===Original===
 “I’m much obliged to you, Mr. Pratt,” said Collingwood, turning to the clerk. He turned again to Eldrick. “All right,” he went on. “I’ll go over to Quagg Alley. By the by, Mr. Pratt﻿—my grandfather didn’t tell you anything of the reason of his call here?”
@@ -88,13 +88,13 @@ Eldrick and his clerk both shook their heads. No, Mr. Bartle had no business of
 Collingwood thanked him and went off. He had travelled down from London by the earliest morning train, and leaving his portmanteau at the hotel of the Barford terminus, had gone straight to Eldrick & Pascoe’s office; accordingly this was his first visit to the shop in Quagg Alley. But he knew the shop and its surroundings well enough, though he had not been in Barford for some time; he also knew Antony Bartle’s old housekeeper, Mrs. Clough, a rough and ready Yorkshirewoman, who had looked after the old man as long as he, Collingwood, could remember. She received him as calmly as if he had merely stepped across the street to inquire after his grandfather’s health.
 
 ===Chinese===
-科林伍德道了谢，动身走了。他是搭当天头一班早车从伦敦下来的，把旅行皮箱往巴福德车站的旅馆里一寄，便径直奔了埃尔德里克—帕斯科的事务所；因此，夸格巷这爿铺子，他还是头一回登门。不过铺子和左近的环境他熟得很，虽说已有一些日子没回巴福德了；安东尼·巴特尔那位老女管家克拉夫太太（Mrs. Clough），他也认得——一个粗直爽利的约克郡妇人，打他科林伍德记事的时候起，照应老人的一直是她。她迎见他时那份安然，倒好像他不过是穿过一条街来问问祖父的安。
+科林伍德道了谢，动身走了。他是搭当天头一班早车从伦敦下来的，把旅行皮箱往巴福德车站旅馆里一寄，便径直奔了埃尔德里克—帕斯科的事务所；因此，夸格巷这爿铺子，他还是头一回登门。不过铺子和左近的环境他熟得很，虽说已有一些日子没回巴福德了；安东尼·巴特尔那位老女管家克拉夫太太（Mrs. Clough），他也认得——一个粗直爽利的约克郡妇人，打他科林伍德记事的时候起，照应老人的一直是她。她迎见他时那份安然，倒好像他不过是穿过一条街来问问祖父的安。
 
 ===Original===
 “I thowt ye’d be down here first thing, Mestur Collingwood,” she said, as he walked into the parlor at the back of the shop. “Of course, there’s naught to be done except to see after yer grandfather’s burying. I don’t know if ye were surprised or no when t’ lawyers tellygraphed to yer last night? I weren’t surprised to hear what had happened. I’d been expecting summat o’ that sort this last month or two.”
 
 ===Chinese===
-“俺就琢磨着，你今儿一早准得头一个赶到，克林伍德先生，”他走进铺子后身的客堂时，她说。“事到如今，自然没啥可办的了，就剩下张罗你爷爷的丧事。昨儿晚上律师们给你拍电报，你受惊了没有，俺不知道？俺听得出了这么件事，可一点儿也没吃惊。前个把月俺就估摸着，早晚要出这么一桩。”
+“俺就琢磨着，你今儿一早准得头一个赶到，科林伍德先生，”他走进铺子后身的客堂时，她说。“事到如今，自然没啥可办的了，就剩下张罗你爷爷的丧事。昨儿晚上律师们给你拍电报，你受惊了没有，俺不知道？俺听得出了这么件事，可一点儿也没吃惊。前个把月俺就估摸着，早晚要出这么一桩。”
 
 ===Original===
 “You mean﻿—he was failing?” asked Collingwood.
@@ -106,7 +106,7 @@ Collingwood thanked him and went off. He had travelled down from London by the e
 “He were gettin’ feebler and feebler every day,” said the housekeeper. “But nobody dare say so to him, and he wouldn’t admit it hisself. He were that theer high-spirited ’at he did things same as if he were a young man. But I knew how it ’ud be in the end﻿—and so it has been﻿—I knew he’d go off all of a sudden. And of course I had all in readiness﻿—when they brought him back last night there was naught to do but lay him out. Me and Mrs. Thompson next door, did it, i’ no time. Wheer will you be for buryin’ him, Mestur Collingwood?”
 
 ===Chinese===
-“他一天虚似一天、一天弱似一天，”女管家说。“可谁也不敢当他面儿说，他自己也死不肯认。他那心气儿高着呢，做起事来还只当自己是个年轻人。可俺早知道末了儿是这个收场——如今果然应了——俺就知道他会说走就走。俺自然样样都备妥了——昨儿晚上他们把他抬回来，只消装裹入殓就是。俺跟隔壁的汤普森太太（Mrs. Thompson）两个，没多大工夫就拾掇停当了。你打算把他葬在哪儿，克林伍德先生？”
+“他一天虚似一天、一天弱似一天，”女管家说。“可谁也不敢当他面儿说，他自己也死不肯认。他那心气儿高着呢，做起事来还只当自己是个年轻人。可俺早知道末了儿是这个收场——如今果然应了——俺就知道他会说走就走。俺自然样样都备妥了——昨儿晚上他们把他抬回来，只消装裹入殓就是。俺跟隔壁的汤普森太太（Mrs. Thompson）两个，没多大工夫就拾掇停当了。你打算把他葬在哪儿，科林伍德先生？”
 
 ===Original===
 “We must think that over,” answered Collingwood.
@@ -430,7 +430,7 @@ When the boy had gone Collingwood locked up the shop from the house side, put th
 “They’re in that little room aside of his bedchamber, Mestur Collingwood,” replied the housekeeper. “I laid ’em all there, on the clothespress, just as they were taken off of him, by Lawyer Eldrick’s orders﻿—he said they hadn’t been examined, and wasn’t to be, till you came. Nobody whatever’s touched ’em since.”
 
 ===Chinese===
-“在他卧房隔壁那间小屋里，克林伍德先生，”女管家答道。“俺全摆在那屋的衣柜上了，照着从他身上褪下来时的原样摆的——这是埃尔德里克律师吩咐的——他说那些衣裳还没有查验过，你来了以前不许查验。打那以后，无论谁都没碰过一下。”
+“在他卧房隔壁那间小屋里，科林伍德先生，”女管家答道。“俺全摆在那屋的衣柜上了，照着从他身上褪下来时的原样摆的——这是埃尔德里克律师吩咐的——他说那些衣裳还没有查验过，你来了以前不许查验。打那以后，无论谁都没碰过一下。”
 
 ===Original===
 Collingwood went upstairs and into the little room﻿—a sort of box-room opening out of that in which the old man lay. There were the clothes; he went through the pockets of every garment. He found such things as keys, a purse, loose money, a memorandum book, a bookseller’s catalogue or two, two or three letters of a business sort﻿—but there was no big folded paper, covered with writing, such as Jabey Naylor had described.
@@ -454,7 +454,7 @@ He lingered in the little room for a few minutes, thinking. No one but Pratt had
 He was half inclined to go straight back to Eldrick & Pascoe’s and tell Eldrick what Jabey Naylor had just told him. But he reflected that while Naylor went out to post the letter, the old bookseller might have put the paper elsewhere; locked it up in his safe, perhaps. One thing, however, he, Collingwood, could do at once﻿—he could ask Mrs. Mallathorpe if the letter referred to the paper. He was fully acquainted with all the facts of the Mallathorpe history; old Bartle, knowing they would interest his grandson, had sent him the local newspaper accounts of its various episodes. It was only twelve miles to Normandale Grange﻿—a motorcar would carry him there within the hour. He glanced at his watch﻿—just ten o’clock.
 
 ===Chinese===
-他一时很想径直折回埃尔德里克—帕斯科的事务所，把杰贝兹·奈勒方才这番话一五一十告诉埃尔德里克。可他转念一想，纳勒出门投信那会儿，老书商兴许已把那张纸挪到了旁的地方；说不定锁进了他的保险柜。不过有一件事，他科林伍德眼下立刻就能办——他可以去问马拉索普太太，那封信说的是不是就是那张纸。马拉索普家这段始末根由，他早已知之甚详；老巴特尔料定孙儿会对这些事感兴趣，当初本地报纸对桩桩件件的报道，都给他剪寄了过去。到诺曼代尔庄园不过十二英里——一辆汽车，一个钟头之内就能把他载到。他看了一眼表——恰好十点。
+他一时很想径直折回埃尔德里克—帕斯科的事务所，把杰贝兹·奈勒方才这番话一五一十告诉埃尔德里克。可他转念一想，奈勒出门投信那会儿，老书商兴许已把那张纸挪到了旁的地方；说不定锁进了他的保险柜。不过有一件事，他科林伍德眼下立刻就能办——他可以去问马拉索普太太，那封信说的是不是就是那张纸。马拉索普家这段始末根由，他早已知之甚详；老巴特尔料定孙儿会对这些事感兴趣，当初本地报纸对桩桩件件的报道，都给他剪寄了过去。到诺曼代尔庄园不过十二英里——一辆汽车，一个钟头之内就能把他载到。他看了一眼表——恰好十点。
 
 ===Original===
 An hour later, Collingwood found himself standing in a fine oak-panelled room, the windows of which looked out on a romantic valley whose thickly wooded sides were still bright with the red and yellow tints of autumn. A door opened﻿—he turned, expecting to see Mrs. Mallathorpe. Instead, he found himself looking at a girl, who glanced inquiringly at him, and from him to the card which he had sent in on his arrival.

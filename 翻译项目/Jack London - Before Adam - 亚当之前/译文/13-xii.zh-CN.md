@@ -50,7 +50,7 @@ The mountains were bleak and inhospitable, and three times that afternoon we tri
 In the morning, what of our new-gained respect for the Tree People, we faced into the mountains. That we had no definite plan, or even idea, I am confident. We were merely driven on by the danger we had escaped. Of our wanderings through the mountains I have only misty memories. We were in that bleak region many days, and we suffered much, especially from fear, it was all so new and strange. Also, we suffered from the cold, and later from hunger.
 
 ===Chinese===
-就这样，我们被暴怒的树族在森林里追猎。到下午三点左右，山坡越升越高，树木越来越小。然后我们走出了山的多草的山腹。在这里我们跑得开了，树族也在这里放弃，回了他们的森林。
+就这样，我们被暴怒的树族在森林里追猎。到下午三点左右，山坡越升越高，树木越来越小。然后我们来到了长满青草的山腹。在这里我们跑得开了，树族也在这里放弃，回了他们的森林。
 
 群山荒凉而不友好，那天下午我们三次想退回树林。可树族都埋伏着，把我们赶了回去。那天夜里，垂耳和我睡在一棵矮树上，比灌木高不了多少。这里毫无安全可言，任何路过的猎兽都能轻易拿我们当点心。
 
@@ -78,9 +78,9 @@ We came out upon the river, but we did not know it for our river. We had been lo
 And yet Lop-Ear and I wanted greatly to return. We had experienced homesickness on our journey, the yearning for our own kind and land; and often had I had recollections of the Swift One, the young female who made soft sounds, whom it was good to be with, and who lived by herself nobody knew where. My recollections of her were accompanied by sensations of hunger, and these I felt when I was not hungry and when I had just eaten.
 
 ===Chinese===
-湖以西是绵延的草地，那里有成群的野牛和野牛群，也有许多群野狗；没有树，对我们不是个安全的地方。我们沿岸向北走了好几天。然后——什么缘故我不知道——我们突然离开溪流，转向东，再折向东南，穿过一片大森林。我们的旅程就不拿去烦你了。我只指出它，说明我们最终怎样到了火族的地界。
+湖以西是绵延的草地，那里有成群的野牛和野生牛群，也有许多群野狗；没有树，对我们不是个安全的地方。我们沿岸向北走了好几天。然后——什么缘故我不知道——我们突然离开溪流，转向东，再折向东南，穿过一片大森林。我们的旅程就不拿去烦你了。我只指出它，说明我们最终怎样到了火族的地界。
 
-我们来到那条河上，却认不出它是我们的河。我们迷失了太久，久到把迷失当成了常态。如今回望，我看得分明：我们的生命与命运，是怎样被最纯粹的偶然塑造的。我们不知道那是我们的河——无从知道；而我们若从未渡过它，多半永远回不了族群；那么我，这个现代人，这个千年之后才会降生的人，也就永远不会出生。
+我们来到那条河上，却认不出它是我们的河。我们迷失了太久，久到把迷失当成了常态。如今回望，我看得分明：我们的生命与命运，是怎样被最纯粹的偶然塑造的。我们不知道那是我们的河——无从知道；而我们若从未渡过它，多半永远回不了族群；那么我，这个现代人，这个一千个世纪之后才会降生的人，也就永远不会出生。
 
 然而垂耳和我很想回去。旅途上我们体验过乡愁，那对自己同类和土地的渴念；我也常常想起飞毛腿，那个发出柔和声音的年轻雌性——同她在一起很好，她独自住在没人知道的地方。对她的回忆总是伴着饥饿的感觉，而这感觉，不饿的时候有，刚吃完的时候也有。
 

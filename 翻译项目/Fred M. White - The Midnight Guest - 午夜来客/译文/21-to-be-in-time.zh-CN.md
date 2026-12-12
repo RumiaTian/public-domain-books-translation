@@ -40,7 +40,8 @@ Silva paused for a moment, and wiped his heated face.
 “But are you quite sure?” the countess asked eagerly. “Have you seen Vera? Does she live with Lord Ravenspur?”
 
 ===Chinese===
-“可您有十分的把握吗？”伯爵夫人急切地问，“您见到薇拉了？她如今是住在拉文斯珀勋爵家里吗？”
+
+“可你有十分的把握吗？”伯爵夫人急切地问，“你见到薇拉了？她如今是住在拉文斯珀勋爵家里吗？”
 
 ===Original===
 “That I don’t quite know,” Silva said. “I have hung about the house; I was determined to find out things for myself without raising suspicions in the minds of the servants. I gradually discovered what the household consisted of. On and off for the last two years I have watched and waited, but I saw no sign of anybody resembling the girl of whom I was in search. And gradually I began to think that I had made a mistake. Business took me away to the North for some months, and when I came back again I put in a day or two more in Park Lane in the faint hope that I might be rewarded at last. And I was. At length I saw her. And now you know where your daughter is to be found if you want to see her again. I am perhaps wrong to tell you this﻿—”
@@ -70,7 +71,8 @@ Silva appeared as if he would have said more. But he checked himself, and his wo
 “You will do nothing rash?” she said.
 
 ===Chinese===
-“您不会鲁莽行事吧？”她说。
+
+“你不会鲁莽行事吧？”她说。
 
 ===Original===
 A queer smile flickered about the corners of Silva’s lips. His eyes were glittering like stars.
@@ -100,7 +102,8 @@ Silva turned on his heel, and walked slowly and thoughtfully away. The Countess 
 “I think not,” Mrs. Delahay said. “It is getting very late, and I must be returning to my hotel. But, if you like, I will come and see you again, only it must be stealthily and in the dark. You will quite see the advisability of our not being much together till this cruel mystery has been cleared up.”
 
 ===Chinese===
-“我想就不去了，”德拉海夫人说，“时候已经很晚，我得回下榻的饭店去。不过您若愿意，我可以再来看您，只是必须悄没声儿、摸着黑来。您一定看得出，这桩残忍的疑案水落石出之前，我们俩不宜常常见面，这样才是稳妥之计。”
+
+“我想就不去了，”德拉海夫人说，“时候已经很晚，我得回下榻的饭店去。不过你若愿意，我可以再来看你，只是必须悄没声儿、摸着黑来。你一定看得出，这桩残忍的疑案水落石出之前，我们俩不宜常常见面，这样才是稳妥之计。”
 
 ===Original===
 They parted at the corner of the street, and Mrs. Delahay continued her way slowly, always keeping the figure of Silva in sight. An impulse to follow him had suddenly seized her, though she had said nothing of this to her sister. She recollected vividly enough now the words that had passed between Silva and Stevens as to Lord Ravenspur, and the things that were going to happen tonight. For all she knew to the contrary, she might be the means of preventing another tragedy. She felt almost sure of this presently as Silva turned into Park Lane, and pulled up before Lord Ravenspur’s house.

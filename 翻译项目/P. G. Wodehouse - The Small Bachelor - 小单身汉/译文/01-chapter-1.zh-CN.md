@@ -24,13 +24,13 @@ And this imposing figure with the square chin and the horn-rimmed spectacles whi
 The first emotion which any student of the Booklets would have felt on seeing his mentor in the flesh—apart from that natural awe which falls upon us when we behold the great—would probably have been surprise at finding him so young. Hamilton Beamish was still in the early thirties. But the brain of Genius ripens quickly: and those who had the privilege of acquaintance with Mr. Beamish at the beginning of his career say that he knew everything there was to be known—or behaved as if he did—at the age of ten.
 
 ===Chinese===
+
 至于屋顶上其余各物：那个又大又圆、瞧着像系留气球的家伙，是水塔；那个又小又长、瞧着像凉亭的家伙，是乔治·芬奇的户外睡廊；那些瞧着像盆栽灌木的，就是盆栽灌木；那个提着扫帚扫来扫去的微胖男人，是乔治的贴身男仆兼厨子兼大小杂务总管，马利特（Mullett）。
 
 而这尊气宇轩昂的人物——方方的下巴，一副角质架眼镜，随着他从通往楼梯的那扇门里走出来，镜片在阳光下熠熠生辉，宛如宝石——不是别人，正是大名鼎鼎的 J·汉密尔顿·比米什（J. Hamilton Beamish），著名的《比米什小册子》（Beamish Booklets）（“读它，让世界成为你的牡蛎”）的作者。这套小册子居功至伟，教会了合众国大众观察力、感知力、判断力、主动性、意志力、决断力、商业头脑、随机应变、组织才干、指挥能力、自信心、推进力、独创性——实际上，还有从养鸡场经营到写诗，几乎其余的一切本事。
 
 任何一个研读过小册子的人，倘若亲眼见到自己的导师，头一种涌起的情绪——撇开我们瞻仰伟人时难免的那种敬畏不谈——多半是吃惊：此人竟如此年轻。汉密尔顿·比米什才三十出头。然而天才的大脑成熟得快：凡在比米什先生事业发轫之初有幸结识他的人都可以作证，早在十岁那年，凡是这世上该知道的事他就已经无所不知——至少举手投足俨然如此。
 
----
 ===Original===
 Hamilton Beamish’s first act on reaching the roof of the Sheridan was to draw several deep breaths—through the nose, of course. Then, adjusting his glasses, he cast a flashing glance at Mullett: and, having inspected him for a moment, pursed his lips and shook his head.
 

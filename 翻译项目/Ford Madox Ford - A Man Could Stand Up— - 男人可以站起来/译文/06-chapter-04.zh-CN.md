@@ -142,11 +142,12 @@ The Sergeant said to the rejoined Lance-Corporal whose box now hung correctly on
 Wen they Mills bombs come ’e was to send ’is Man into Hay Cumpny dugout fer a fatigue to bring ’em along ’ere, but Hay Cumpny could keep is little lot fer ’isself.
 
 ===Chinese===
+
 军士对重新归队的下士说——那人的小箱子此刻端端正正挂在他泥糊糊的胸口：
 
-「这回你该等在 **H** 哨上！」他们要沿堑壕走过去，在另一条壕汇进来的地方等着——半截埋在土里的波纹铁皮上，有个拿白灰刷的大大的 A。「一个大大的 **H** 跟个牛蹄印子，你总还认得出吧，下士？」他耐心十足。
+「这回你该等在 **A** 哨上！」他们要沿堑壕走过去，在另一条壕汇进来的地方等着——半截埋在土里的波纹铁皮上，有个拿白灰刷的大大的 A。「一个大大的 **A** 跟个牛蹄印子，你总还认得出吧，下士？」他耐心十足。
 
-等那些米尔斯手榴弹（Mills bombs）到了，他就把他那个兵派进 **H** 连掩蔽部支个公差，把手榴弹搬到这儿来；不过 H 连自己那点儿货，尽可以他们自己留着。
+等那些米尔斯手榴弹（Mills bombs）到了，他就把他那个兵派进 **A** 连掩蔽部支个公差，把手榴弹搬到这儿来；不过 A 连自己那点儿货，尽可以他们自己留着。
 
 ===Original===
 An if they Mills Bombs did’n’ come the Corporal’d better manufacture them on ’is own. An not make no mistakes!
@@ -556,6 +557,7 @@ Aranjuez, taking his place beside the trench-face, said:
 It looked like that. For almost immediately all the guns had fallen silent except for one or two that bumped and grumped.… It had all been just for fun, then!
 
 ===Chinese===
+
 蒂金斯对担架兵们说：
 
 「先抬德国佬。他还活着。我们的人死了。」他死得相当彻底。蒂金斯俯身看那德国佬的时候留意过，他其实已经没有一颗你所谓的脑袋了，虽说原处还剩点什么。那是什么干的？
@@ -565,8 +567,6 @@ It looked like that. For almost immediately all the guns had fallen silent excep
 「您可真够沉得住气的，长官。真沉得住气。我从没见谁拔刀拔得那么慢！」他们眼睁睁看那德国佬跳了一段肚皮舞（*danse du ventre*）！那可怜虫从头到尾被好几杆步枪和小伙子的左轮指着。要不是怕打着蒂金斯，他们八成还会多赏他几枪。有五六个德国佬在各处跳进了这段堑壕。疯得跟三月的野兔似的！……那家伙两眼都被打穿了，这一事实似乎让小阿兰胡埃斯充满了异样的恐怖。他说，一想到自己会瞎，他就会发疯，因为巴约勒的茶馆里有个姑娘，要是他、阿兰胡埃斯的脸蛋毁了，一个叫斯波福思的威尔特郡团的家伙就会把她抢走。他一想到这个就当真呜咽起来，随后又通报消息：这一场据认为是虚惊——他是说，一场佯攻，为了把兵力从真正动手的别处引开。那么，别处八成正闹着挺像样的地狱。
 
 看样子正是如此。因为几乎是立刻，所有的炮都哑了，只剩下一两门还在咕咚咕咚发着牢骚。……这么说，这一切只是为了逗乐子！
-
----
 
 ===Original===
 Well, they were damn near Bailleul now. They would be driven past it in a day or two. On the way to the Channel. Aranjuez would have to hurry to see his girl. The little devil! He had overdrawn his confounded little account over his girl, and Tietjens had had to guarantee his overdraft—which he could not afford to do. Now the little wretch would probably overdraw still more—and Tietjens would have to guarantee still more of an overdraft.
@@ -594,7 +594,8 @@ A voice, just under his camp-bed, said:
 It hadn’t been as considerable of a shock as you might have thought to a man just dozing off. Not really as bad as the falling dream: but quite as awakening.… His mind had resumed that sentence.
 
 ===Chinese===
-那一小股灰白色的物件，摸到壕跟前的不过十来个——这个蒂金斯知道，因为，手里端着一把戏剧情节十足的左轮枪，还带着一帮其实更该去抬走那个倒霉德国佬的家伙——那德国佬因此多等了半个钟头才有人照管——那帮家伙扛着米尔斯手榴弹，像扛着梨子的人，他领着头，左轮枪在前，绕过五六个转折部闪转腾挪，毒气余味还浓得很，呛得他肺里难受……像个玩「我发现你啦！」的孩子。就是这么回事。……结果只撞见好几堆汤姆米大兵，围着些倒霉的物件站着，那些物件不是吓得发抖、湿透了雨水和汗，就是为刚才那趟漂亮小跑直喘。……
+
+那一小股灰白色的物件，摸到壕跟前的不过十来个——这个蒂金斯知道，因为，手里端着一把戏剧情节十足的左轮枪，还带着一帮其实更该去抬走那个倒霉德国佬的家伙——那德国佬因此多等了半个钟头才有人照管——那帮家伙扛着米尔斯手榴弹，像扛着梨子的人，他领着头，左轮枪在前，绕过五六个转折部闪转腾挪，毒气余味还浓得很，呛得他肺里难受……像个玩「我发现你啦！」的孩子。就是这么回事。……结果只撞见好几堆汤米大兵，围着些倒霉的物件站着，那些物件不是吓得发抖、湿透了雨水和汗，就是为刚才那趟漂亮小跑直喘。……
 
 于是，这一小股为逗乐子牺牲掉的灰白物件，本意是……本意是最——最——那么……
 

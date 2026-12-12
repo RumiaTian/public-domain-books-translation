@@ -256,7 +256,7 @@ We were on the best of terms﻿—we two. She mothered me, as she mothered every
 “Oh,” I answered, “I’m not indiscreet﻿—not essentially.”
 
 ===Chinese===
-“哦，”我答道，“我并非口风不严——本质上不严。”
+“哦，”我答道，“我并非口风不严——本质上不算。”
 
 ===Original===
 The other three were somewhat tardy in making their drawing-room appearance. I had a sense of them, leaning their heads together over the edges of the table. In the interim a rather fierce political dowager convoyed two well-controlled, blond daughters into the room. There was a continual coming and going of such people in the house; they did with Miss Churchill social business of some kind, arranged electoral rarée-shows, and whatnot; troubled me very little. On this occasion the blond daughters were types of the sixties’ survivals﻿—the type that unemotionally inspected albums. I was convoying them through a volume of views of Switzerland, the dowager was saying to Miss Churchill:

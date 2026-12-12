@@ -184,6 +184,7 @@ Stronger and stronger! The answers seemed to me to indicate the minutest acquain
 I was speaking lower than before, and stood near the dark man with the beard, to prevent the necessity of his speaking in a loud key.
 
 ===Chinese===
+
 「我最渴望的是什么？」我问，几乎不知道自己在说什么。
 
 「乐园。」
@@ -192,7 +193,7 @@ I was speaking lower than before, and stood near the dark man with the beard, to
 
 「一重黑纱。」
 
-一浪高过一浪！这些回答在我看来表明，对我这桩小小罗曼司的每一个细节，他都了如指掌——连侯爵都对此一无所知！而我这个发问的人，假面斗篷裹得亲兄弟也认不出来！
+一浪高过一浪！这些回答在我看来表明，对我这桩小小罗曼史的每一个细节，他都了如指掌——连侯爵都对此一无所知！而我这个发问的人，假面斗篷裹得亲兄弟也认不出来！
 
 「你说过我爱着一个人。人家也爱不爱我？」我问。
 

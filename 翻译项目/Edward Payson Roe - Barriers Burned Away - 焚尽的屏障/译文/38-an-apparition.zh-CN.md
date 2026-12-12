@@ -350,7 +350,7 @@ She dreaded going to the store, especially for the first time, for everything wo
 
 只因她当初在西点（West Point）态度那样坚决、乃至近乎凶狠地立下禁令，平素神色间又一再显出不容触犯的决绝，父亲便从未提起过丹尼斯·弗利特的名字。自从那可怕的一天四面八方都传来他性命难保的消息之后，再也没有人在她面前提起过他——这一事实恰恰在她心里坐实了他的死讯。
 
-她本很惧怕去画店，尤其是这头一遭，因为那里的一草一木都会不由分说地勾起她对他的回忆——如今她一想起他，心头便免不了一阵刺痛。可这一关既然迟早要过，倒不如早些熬过去的好。于是没过多久，她便挽起父亲的手臂，一如往昔快乐的日子般，动身前往艺术大楼（Art Building）。
+她本很惧怕去画店，尤其是这头一遭，因为那里的一草一木都会不由分说地勾起她对他的回忆——如今她一想起他，心头便免不了一阵刺痛。可这一关既然迟早要过，倒不如早些熬过去的好。于是没过多久，她便挽起父亲的手臂，一如往昔快乐的日子般，动身前往艺术大厦。
 
 ===Original===
 Mr. Ludolph went to his office, and Christine, looking neither to the right nor to the left, ascended to the upper showroom, and at once sought to engage every faculty in making the sketch her father had suggested. Since Dennis was not, as she believed, either on the earth or elsewhere, she tried to take up life again as it had been before he came, and to act as if he had never been.

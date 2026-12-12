@@ -76,7 +76,7 @@ And then he grabs him by the arms!
 
 「看在上帝份上，别往我跟前凑，神父大人！您，」他喊道，「黑得像只甲虫，可我比您还更是只甲虫。」
 
-说着，那神父竟一把抱住了对方的胳膊！
+说着，我爹一把扭住了神父的两条胳膊！
 
 ===Original===
 What with courts and law, father was sent to a convict colony for this here thing. I was left all alone in this world, and thinks I, what am I to do now? Plainly, you can’t get through the world on righteousness alone; plainly, you must needs keep your eyes open. I figured it out a whole year, living with my aunt; then I saw there was nowhere for me to go—I had to marry fast as I could. My dad had a good friend in town, a harness maker—well, him it was that courted me. You couldn’t say as how he made a striking bridegroom—but still he was a good catch, at that. There was, to tell the truth, one man that I liked—and liked right well; but then he was poor too, about as bad off as I was, also living with strangers, like me; but the other was his own master, after all. I didn’t have a copper of dowry, and here, I see, he is taking me without anything—how could I let a chance like that pass by? I thought, and I thought, and went and married him—although, of course, I knew that he was an elderly man, and a drunkard, and always excitable; a cutthroat, to put it plainer. … I married him and became, you understand, not an ordinary wench any more, but Nastasiya Semenovna Zhokhova, a citizen’s wife, living in a city. … Of course, it seemed flattering.
@@ -172,7 +172,7 @@ They gave me a wage of two and a quarter. There was two servants—me, and a gir
 The elder had already reached twenty when I took the place, and the younger was going on fourteen. This boy had to sit all the while, poor fellow. He had broken all his legs and arms—I seen that business many a time. When he’d break something, the doctor would come to him right away, bandage it up with cotton, lint, and all that sort of thing; then he’d pour something over it like lime; this same lime would dry up together with the lint, would become like a splint; and when the hurt part was healed up, the doctor would just cut all that stuff, taking it all off—and the arm, when you’d look at it, was all grown together. He couldn’t walk by himself, but crawled around on his bottom. He used to simply dash upon sofas, and over thresholds, and up the stairs. He even used to crawl across the whole yard into the garden. He had a great big head, clumsy looking, like his father’s; his temples coarse, red-haired, like a dog’s wool; he had a broad, old-looking face. That was because he used to eat an awful lot—he’d eat sausage, and chocolate bonbons, and pretzels, and pastry made out of layers of dough—whatsoever his heart might desire. But his little legs, his little arms, was like a sheep’s, and all broken, all in scars. They used to keep him just so for a long time, making long shirts for him of different colours; sometimes blue, sometimes pink. They had a lady teacher from a parochial school coming over to our house to teach him. He was a great hand for learning, and had a good head on his shoulders! And the way he’d play on an accordion—you couldn’t find even a whole person to play like that! He’d play, and sing in time with the music. He had a strong, piercing voice. He used to go way, way up when he’d sing: “I’m a monk, and handsome too!” He used to sing that song often.
 
 ===Chinese===
-我进这家的时候，大的已经二十岁，小的快十四了。这孩子成年到头只能坐着，怪可怜的。他的胳膊腿全摔断过——这情形我见得多了。他一摔断什么地方，大夫马上就来，拿棉花、麻布条什么的给他包上；再往上头浇一种石灰似的东西；这石灰跟麻布干在一起，就成了夹板；等伤处长好了，大夫就把这些东西剪开，统统取下来——那条胳膊，你再看时，已经长好了。他自己不能走路，全靠屁股挪着走。他能在沙发上、门槛上、楼梯上到处窜。甚至还横穿过整个院子爬进花园里去。他脑袋又大又笨，像他父亲；两鬓粗糙，长着红头发，像狗毛；一张宽脸，显老。那是因为他吃得太多——香肠啊，巧克力糖啊，面包圈啊，千层起酥的点心啊——心里想什么吃什么。可他那两条小腿、两只小胳膊，细得像羊腿，断了一处又一处，满是伤疤。他们长期就那么养着他，给他做各种颜色的长衫；有时蓝的，有时粉的。家里还请了位教区学校的女教师上门来教他。他学什么会什么，脑瓜灵得很！再说他手风琴拉的那个好——连一个囫囬人都找不出拉得那么好的！他一边拉，一边合着琴声唱。嗓音又亮又尖。他唱到高处：「我是修士，模样儿俊！」这首歌他常唱。
+我进这家的时候，大的已经二十岁，小的快十四了。这孩子成年到头只能坐着，怪可怜的。他的胳膊腿全摔断过——这情形我见得多了。他一摔断什么地方，大夫马上就来，拿棉花、麻布条什么的给他包上；再往上头浇一种石灰似的东西；这石灰跟麻布干在一起，就成了夹板；等伤处长好了，大夫就把这些东西剪开，统统取下来——那条胳膊，你再看时，已经长好了。他自己不能走路，全靠屁股挪着走。他能在沙发上、门槛上、楼梯上到处窜。甚至还横穿过整个院子爬进花园里去。他脑袋又大又笨，像他父亲；两鬓粗糙，长着红头发，像狗毛；一张宽脸，显老。那是因为他吃得太多——香肠啊，巧克力糖啊，面包圈啊，千层起酥的点心啊——心里想什么吃什么。可他那两条小腿、两只小胳膊，细得像羊腿，断了一处又一处，满是伤疤。他们长期就那么养着他，给他做各种颜色的长衫；有时蓝的，有时粉的。家里还请了位教区学校的女教师上门来教他。他学什么会什么，脑瓜灵得很！再说他手风琴拉的那个好——连一个囫囵人都找不出拉得那么好的！他一边拉，一边合着琴声唱。嗓音又亮又尖。他唱到高处：「我是修士，模样儿俊！」这首歌他常唱。
 
 ===Original===
 The elder son was in good health, but also a sort of innocent, not fit for any business. They gave him away for instruction into all sorts of schools—and he was chased out of all of them; they couldn’t learn him anything. Come night—he’d get full some place or other, and be gone until dawn. Still, he really was afraid of his mother, and would not come in through the front door for anything. I’d get through with my work in the evening, and wait until the master and mistress would be asleep; then I’d steal through the rooms, open the window in his little den, and then go back to my place again. He’d take his boots off in the street, crawl through the window in only his stocking-feet, and never a squeak or a creak out of him. The next day he’d get up like he’d never been any place, and in some spot where we couldn’t be seen he’d shove what was coming to me into my hand. It wasn’t none of my worry, and I’d take it right gladly! If he was to break his neck, that would be his lookout. … And then I started in having an income from the younger, from Nicanor Matveich.
@@ -211,14 +211,11 @@ And that was all. … True, he was a peaceful one.
 当然，如今我常想：兴许上帝就是为了他，才借我儿子来惩罚我。有时候这念头怎么也撵不走——他后来对自己干下的那件事，我这就讲给您听。再说，您也想想，那实在是太难熬了——我瞧着这个大脑袋的家伙，心里那股子邪火就往上撞！「叫你遭这个遭那个，」我心里想，「谁让你生下来就含着银汤匙！虽说是个残废，日子过得可真阔。……可我那个囫囵健全，逢年过节吃的喝的，还赶不上你平常一天呢。」后来我留意起来——像是他爱上我了；可不是嘛，他眼睛就黏在我脸上挪不开了。那时候他已经十六岁，穿起了宽腿裤，衬衫扎进了腰带；亚麻色的唇髭冒了出来。可他长得丑，黄毛，绿眼睛——上帝保佑我吧！脸盘倒宽，人却瘦得像把骨头。起初，他显然是打定了主意要讨人喜欢——他打扮起来了，买瓜子，手风琴拉得那么好，能让人听着听上几个钟头。说实话，他拉得确实好。等他看出事情没有指望，就变得沉静、爱想了。有一回我站在阳台上，瞧见他拉着一架新的德国手风琴从院子里爬过。他又刮了脸，重新梳了头；穿一件三个扣、高领侧襟的衬衫；头朝后仰着——在找我呢。他瞧啊，瞧啊；眼睛里透出恳求的神色，渐渐暗了，随后他拉起一支波尔卡：
 
 > 「走吧，走吧，
- 
- 
+
  我要跳一支波尔卡；
- 
- 
+
  跳舞叫人胆子壮，
- 
- 
+
  我好把爱慕向你讲。……」
 
 可我呢，装作压根没瞧见他，抄起一盆泔水就泼了下去！泼完自己都吓了一跳。可他呢，爬着，一级一级往楼梯上挣，一只手抹着身上的水，另一只手拖着那架手风琴。他垂着眼睛，脸煞白，浑身发着颤，低声下气地说：

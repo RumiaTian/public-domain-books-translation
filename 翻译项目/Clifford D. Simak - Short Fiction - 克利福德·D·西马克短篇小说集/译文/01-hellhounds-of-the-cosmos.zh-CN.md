@@ -47,7 +47,8 @@ Exhorters on street corners enlarged upon the end of the world, asking that the 
 Expecting every moment an attack by the Horror, people left their work and gathered in the streets. Traffic, in places, had been blocked for hours and law and order were practically paralyzed. Commerce and transportation were disrupted as fright-ridden people fled from the larger cities, seeking doubtful hiding places in rural districts from the death that stalked the land.
 
 ===Chinese===
-「伍兹，」《Press报》的编辑对一名记者说，「跑一趟，去找塞拉斯·怀特博士（Dr. Silas White）。他打电话叫我派个人过去。说是跟『恐怖』的事有关。」
+
+「伍兹，」《新闻报》（Press）的编辑对一名记者说，「跑一趟，去找塞拉斯·怀特博士（Dr. Silas White）。他打电话叫我派个人过去。说是跟『恐怖』的事有关。」
 
 亨利·伍兹（Henry Woods）一言不发地从椅子上站起来，走出办公室。他路过电讯机时，它正以一种令人发狂的刻板迟缓，嗒嗒地敲出伦敦沦陷的消息。就在半小时前，它才嗒嗒地敲出关于巴黎和柏林遭到进攻的快讯。
 
@@ -67,13 +68,14 @@ In despair the reporter looked about for a taxi, but realized, with a groan of r
 Seemingly the only man with a definite purpose in that whirlpool of terror-stricken men and women, the newspaperman settled down to the serious business of battling his way through the swarming street.
 
 ===Chinese===
+
 一家乐器店门前的扩音器正高声播报着最新的新闻快讯。
 
-「据证实，」播音员抑扬顿挫的声音传来，「约十分钟前，与柏林的一切通讯均已中断。在巴黎，所有将『恐怖』阻挡在城外努力都已徒劳。炸药能把它炸散，但效果就像爆炸对气体的作用一样——它四散飞开，然后又重新聚合，而且聚合后的形状未必和先前相同。一种人类迄今设想出的最致命的新型毒气，对这些东西也没有任何作用。电击炮和热辐射炮对它们完全无效。
+「据证实，」播音员抑扬顿挫的声音传来，「约十分钟前，与柏林的一切通讯均已中断。在巴黎，所有将『恐怖』阻挡在城外的努力都已徒劳。炸药能把它炸散，但效果就像爆炸对气体的作用一样——它四散飞开，然后又重新聚合，而且聚合后的形状未必和先前相同。一种人类迄今设想出的最致命的新型毒气，对这些东西也没有任何作用。电击炮和热辐射炮对它们完全无效。
 
 「刚刚从罗马传来的一条快讯称，飞行员在该城北方目击到大量『恐怖』。看来它们首先进攻的是世界各国的首都。来自华盛顿的消息说，已知的一切防御手段正在向该城集结。纽约也在做准备。……」
 
-亨利·伍兹奋力挤过聚集在扩音器前打转的人群。嘈杂的喧哗正逐渐被一种沉默取代——那是惊呆了的人们的沉默，是一个面对无法理解的存在时恐惧的沉默，是一个手持无用武器站在不可理喻的敌人面前的、陷入重围的世界的沉默。
+亨利·伍兹奋力挤过聚集在扩音器前打转的人群。嘈杂的喧哗正逐渐被一种沉默取代——那是惊呆了的人们的沉默，是民众面对无法理解的存在时惊恐的沉默，是一个手持无用武器站在不可理喻的敌人面前的、陷入重围的世界的沉默。
 
 绝望中，记者四下张望想找一辆出租车，但他认命地呻吟了一声，意识到在这样的拥堵中根本不可能有出租车能开动。一辆有轨电车被推搡拥挤的人流堵住，一动不动地停在那里，像一件被击败的东西。
 
@@ -396,6 +398,7 @@ The other slowly began to return the lever to its original position. The roaring
 As the reporter dashed out of the door, the light faded entirely from between the two disks and on the lower one a little dog crouched, quivering, softly whimpering.
 
 ===Chinese===
+
 「那就是第四维度，先生，」仆人说。
 
 「那不是第四维度，」老人纠正他，「那是第四维度在第三维度中的投影。它之不是第四维度，正如影子不是三维的一样。它跟影子一样，仅仅是一个投影。它让我们瞥见第四层面的模样。它是那个层面投下的一道影子。」
@@ -404,7 +407,7 @@ As the reporter dashed out of the door, the light faded entirely from between th
 
 「那个，先生，就是那条狗，」乔治主动说。
 
-「那条狗曾经是，」怀特博士再次纠正他，「天知道它现在是什么。」
+「那曾经是那条狗，」怀特博士再次纠正他，「天知道它现在是什么。」
 
 他转向记者。
 
@@ -540,6 +543,7 @@ He felt his weird body with those things that served as hands, and he found, ben
 But the terrible sounds that came from between his slobbering lips were not those of his own voice, they were the voices of many men.
 
 ===Chinese===
+
 他感到脚下是坚实的地面，猛地睁开眼睛，看到了一片陌生的土地。那是一片色彩阴沉的土地，有着大片灰色的荒原和嶙峋突兀的黑色悬崖。这里有一种说不出的古怪，一种他捉摸不透的无形的特质。
 
 他环顾四周，指望看到同伴。他一个人也没看到。他孤零零地独自置身于那片荒凉、阴郁的土地上。可怕的事情发生了！难道只有他一个人被安全地从第三维度传送过来了？是不是发生了什么可怕的事故？他独自一人吗？
@@ -548,7 +552,7 @@ But the terrible sounds that came from between his slobbering lips were not thos
 
 他低头看了看自己的身体，绝望地倒吸一口凉气。那不是他的身体！
 
-那是一具怪诞扭曲的躯体的恶搞版，一团亵渎般可怖的肉块，像是从疯子的梦境中掳来的一头幻影般的野兽。
+那是一具怪诞扭曲、宛如戏谑而成的躯体，一团亵渎般可怖的肉块，像是从疯子的梦境中掳来的一头幻影般的野兽。
 
 然而它是真实的。他用手去触摸它，可那不是手。那是类似手的东西；它们起着手在第三维度中所起的同样作用。他意识到，自己是一个第四维度的存在，但在他四维的大脑中，仍顽固地附着着那忠实的老三维大脑的残余。他还不能，至少暂时还不能，用四维的眼睛去看，用纯粹的四维思维去思考。他还没有适应这个新的存在层面。他正透过亿万纪元的三维存在所磨出的模糊镜片来看第四维度。他比在怀特博士实验室里机器顶端的半球罩中看得清楚多了，但要等到三维的每一丝痕迹都从他身上被抹去，他才能真正看清。他知道，那只是时间问题。
 
@@ -642,6 +646,7 @@ For a split second he stood stock-still, then he surged forward and advanced upo
 Ouglat, with every line of his face distorted with fear, flung the weapon from him, and turning, fled clumsily down the moor, with Mal Shaff at his heels.
 
 ===Chinese===
+
 倒地的怪物嚎叫着，但当它那长着剃刀般利齿的肮脏嘴巴咬上对方的身体时，嚎声戛然而止。它的利爪拼命寻找着抓握处，深深抠入血肉。
 
 马尔·沙夫的脑子已成了一个怪异情绪尖叫着的漩涡，他朝敌人砸出打桩机般的重拳，又抓又撕。两个巨兽紧紧扭缠在一起，在沙地上翻滚搏斗，一团浓重的尘雾标出了它们缠斗的位置。
@@ -660,7 +665,7 @@ Ouglat, with every line of his face distorted with fear, flung the weapon from h
 
 他愣了半秒，随即猛冲向前，向奥格拉特逼近，双手如利爪般张开。从他喉咙里发出那些可怖的声响——那是第四维度的语言。
 
-「我不是告诉过你吗，萨古斯（Sargouthe）的肮脏孽种，我已经解开了一个你从未猜到的谜？尽管你很久以前毁灭了我，但我回来了。扔掉你那可怜的武器吧。我来自较低的维度，对我的低维度之躯而言，你的毁灭利器伤不了我分毫。你这膨胀的……」他的话化作一连串的污言秽语，那是任何三维的头脑都永远想象不到的恶毒。
+「我不是告诉过你吗，萨古斯（Sargouthe）的肮脏孽种，我已经解开了一个你从未猜到的谜？尽管你很久以前毁灭了我，但我回来了。扔掉你那可怜的武器吧。我来自较低的维度，你的毁灭利器伤不了我分毫。你这膨胀的……」他的话化作一连串的污言秽语，那是任何三维的头脑都永远想象不到的恶毒。
 
 奥格拉特脸上的每一道纹路都因恐惧而扭曲，他把武器远远抛开，转身沿着荒原笨拙地逃去，马尔·沙夫紧随其后。
 
@@ -720,13 +725,14 @@ From the street below came the heavy-throated hum of thousands of voices. The st
 “They are not moving slowly,” replied Dr. White. “There must be a difference in time in the fourth dimension. Maybe what is hours to us is only seconds to them. Time must flow more slowly there. Perhaps it is a bigger place than this third plane. That may account for it. They aren’t moving slowly, they are fighting savagely. It’s a fight to the death! Watch!”
 
 ===Chinese===
+
 怀特博士实验室里机器顶端的乳白色球罩柔和地发着光，在那光辉之中，两个身影似乎在搏斗。
 
 机器前，双手仍放在控制台上的，是塞拉斯·怀特博士。他身后的房间里挤满了记者和摄影师。
 
 自从那九十八个人——算上亨利·伍兹是九十九个——踏入那道脆弱的光柱，被送回不可想象的久远时间、送至另一个存在层面以来，已经过去好几个小时了。这位老科学家在所有这些时间里，都如同一尊雕像般站在他的机器前，双眼死死盯着球罩。
 
-透过敞开的窗户，他听到了报童的叫卖声——《Press报》把有史以来最大的独家新闻送上了街头。电话铃声疯了一样地响，乔治去接了。门铃一遍又一遍地嗡鸣，乔治把记者们迎进来，他们问了数不清的问题，他以简短得近乎机械的方式作答。记者们争夺着屋里唯一一部电话的使用权，最后只好抽签决定。有几个已经冲出去找别的电话了。
+透过敞开的窗户，他听到了报童的叫卖声——《新闻报》把有史以来最大的独家新闻送上了街头。电话铃声疯了一样地响，乔治去接了。门铃一遍又一遍地嗡鸣，乔治把记者们迎进来，他们问了数不清的问题，他以简短得近乎机械的方式作答。记者们争夺着屋里唯一一部电话的使用权，最后只好抽签决定。有几个已经冲出去找别的电话了。
 
 摄影师来了，闪光灯噼啪作响，相机咔嚓不停。房间里一片喧腾。在记者们难得不用电话的片刻，那部电话就尖锐地嗡嗡作响。权威的声音要求找塞拉斯·怀特博士。乔治目光不离老人，声明塞拉斯·怀特博士不能被打扰，他很忙。
 
@@ -780,6 +786,7 @@ He turned again to the reporters who stood about the desk.
 “In two hours,” he explained, banging the desk top for emphasis, “we’ll have the United States Army marching into that light Woods walked into!”
 
 ===Chinese===
+
 一个人朝城市新闻台飞奔过来，手中挥舞着一张纸。感觉到有异常，房间里的其他人围拢过来，他把那张纸放在编辑面前。
 
 「刚收到的，」那人喘着气说。
@@ -798,7 +805,7 @@ He turned again to the reporters who stood about the desk.
 
 一部电话疯狂地响起来。编辑抓起听筒。
 
-「是。你说什么？……怀特说他需要支援。我明白了。伍兹和其他人正在削弱。被打得很惨，是吗？……需要更多的人去另一个层面。要求增援。是。我明白了。好吧，告诉他，会有的。如果他能等半个小时，我们就会有成千上万的人走进那道光里。要是我们做不到才见鬼了！就叫怀特撑住！我们会让全国都来救援！」
+「是。你说什么？……怀特说他需要支援。我明白了。伍兹他们快顶不住了。被打得很惨，是吗？……需要更多的人去另一个层面。要求增援。是。我明白了。好吧，告诉他，会有的。如果他能等半个小时，我们就会有成千上万的人走进那道光里。要是我们做不到才见鬼了！就叫怀特撑住！我们会让全国都来救援！」
 
 他用力挂上听筒。
 
@@ -937,6 +944,7 @@ He bowed again.
 Without a backward look he shambled down the hill with the others.
 
 ===Chinese===
+
 马尔·沙夫已做好迎战准备。两人之间不再有任何体型上的差距，他们像两支对垒的橄榄球队的前排锋线一样撞在一起。
 
 马尔·沙夫感到对方柔软的喉咙就在自己指间，他的钳制收紧了。奥格拉特发了狂，一记接一记可怖的重拳砸进马尔·沙夫的身体。
@@ -949,7 +957,7 @@ Without a backward look he shambled down the hill with the others.
 
 然后他松开了钳制，当奥格拉特试图仓皇逃窜时，他伸手抓住对方的后颈。
 
-他把敌人高高举过头顶，狠狠摔在地上。他纵身一跃扑到那具俯卧的身躯上，将它踩碎，砸进地面。他发出狂野的嘶吼，顿足跺地，把奥格拉特——那「黑色恐怖」——的最后一丝痕迹也踩了出来。
+他把敌人高高举过头顶，狠狠摔在地上。他纵身一跃扑到那具俯卧的身躯上，将它踩碎，砸进地面。他发出狂野的嘶吼，顿足跺地，把奥格拉特——那「黑色恐怖」——的最后一丝痕迹彻底踩灭。
 
 当曾是奥格拉特的那东西连一丝痕迹也不剩时，他移开目光，审视着那片被踩踏过的地面。
 
@@ -984,10 +992,11 @@ He handed over the phone.
 “Sure,” said Roberts, then spoke into the phone: “All right, Bill, shoot the works.”
 
 ===Chinese===
+
 「是？」编辑说，「你说什么？怀特博士死了！自杀！嗯，我明白了。忧虑，是吧！来，罗伯茨，这条归你写。」
 
 他把电话递了过去。
 
-「你写的时候，」他说，着重渲染他因无法把那些人带回第三维度而忧心忡忡这一点。多给他一些赞誉，毕竟是他终结了「黑色恐怖」。这是条大新闻。」
+「你写的时候，」他说，「着重渲染他因无法把那些人带回第三维度而忧心忡忡这一点。多给他一些赞誉，毕竟是他终结了『黑色恐怖』。这是条大新闻。」
 
 「没问题，」罗伯茨说，然后对着话筒道：「好了，比尔，把所有细节都倒出来吧。」

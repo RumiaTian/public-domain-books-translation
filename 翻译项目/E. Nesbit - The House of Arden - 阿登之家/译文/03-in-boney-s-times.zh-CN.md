@@ -312,7 +312,8 @@ The cook’s fat, jolly face twisted and puckered in a way with which each child
 “Gracious!” said the cook. “Half after eleven, and my eggs not so much as broke for my pudding. Off you go with your letter. Don’t you tell anyone else about you forgetting. And then you come home along by Dering’s Spinney—and go see old Betty. Speak pretty to her and give her the tea and sugar, and keep your feet crossed under your chair if she asks you to sit down. And I’ll give you an old knife-blade apiece to put in your pockets; she can’t do nothing if you’ve got steel on you. And get her to take it off—the ill-wishing, I mean. And don’t let her know you’ve got steel; they don’t like to think you’ve been beforehand with them.”
 
 ===Chinese===
-「那去年你们把白蝴蝶全弄死了，说它们是穿白外套的法国佬，这也不记得了？为这个挨的那顿藤条——虐待不会说话的畜生，老爷是这么说的——也记得了？挨完了你们连着嚎了一个钟头，可不是嘛。」
+
+「那去年你们把白蝴蝶全弄死了，说它们是穿白外套的法国佬，这也不记得了？为这个挨的那顿藤条——虐待不会说话的畜生，老爷是这么说的——也不记得了？挨完了你们连着嚎了一个钟头，可不是嘛。」
 
 「不管怎么说，*那件事*忘了倒好。」埃德雷德说。
 

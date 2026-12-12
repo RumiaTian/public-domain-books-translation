@@ -1162,6 +1162,7 @@ The mole paused.
 Edred thought of “The Lays of Ancient Rome.”
 
 ===Chinese===
+
 鼹鼠停了下来。
 
 「俺*总得*让你们再找得着俺。别自个儿折磨自个儿了。」它辛酸地说。「你们要找俺，就上丘顶上来，念一首诗唤俺，俺就来。」说完它又动身了。
@@ -1170,7 +1171,7 @@ Edred thought of “The Lays of Ancient Rome.”
 
 「嗷，什么都行。随你们挑，随你们选。」
 
-埃德雷德想起了《古罗马谣曲》（“The Lays of Ancient Rome”）。
+埃德雷德想起了《古罗马谣曲》（*The Lays of Ancient Rome*）。
 
 ===Original===
 “Only ’tain’t no good without you makes it up yourselves,” said the Mouldiwarp.
@@ -1691,9 +1692,10 @@ And instantly there was the white mole.
 “What do you want now?” it said very crossly indeed. “And call that poetry?”
 
 ===Chinese===
+
 埃德雷德掏出一截粉红色粉笔，可他没有纸，埃尔弗丽达只好扯出她的白衬裙，裙摆上压一块大石头，两只手绷紧了举着，让埃德雷德照她的口授写。
 
-随后埃德雷德用起功来，把那几句诗翻来覆去念了一遍又一遍，就像他惯常背《伊夫里之战》（“The Battle of Ivry”）那样，直到最后他能站起身来念——
+随后埃德雷德用起功来，把那几句诗翻来覆去念了一遍又一遍，就像他惯常背《伊夫里之战》（*The Battle of Ivry*）那样，直到最后他能站起身来念——
 
 > 「『噢，穆迪沃普，求你快出来，
 > 指点我该怎么办、从哪儿开
@@ -1984,9 +1986,10 @@ So Elfrida was blindfolded with her best silk scarf—the blue one with the hems
 “We’ve looked everywhere here,” said Edred, but Elfrida did not stop for that.
 
 ===Chinese===
+
 「我*敢肯定*有。」埃尔弗丽达说，焦心焦得太久，鼻子里抽了抽。「这样吧——咱们就照『意念游戏』（willing game）的玩法来玩。我蒙上眼睛，你牵着我的手，用意念引导我找到那扇门。」
 
-「我可不信心念游戏这一套。」埃德雷德没好气地说。
+「我可不信意念游戏这一套。」埃德雷德没好气地说。
 
 「我也不信。」埃尔弗丽达说；「可咱们总得想点办法呀。一屁股坐下光嚷着没有门，顶什么用。」
 
@@ -2474,7 +2477,8 @@ The cook’s fat, jolly face twisted and puckered in a way with which each child
 “Gracious!” said the cook. “Half after eleven, and my eggs not so much as broke for my pudding. Off you go with your letter. Don’t you tell anyone else about you forgetting. And then you come home along by Dering’s Spinney—and go see old Betty. Speak pretty to her and give her the tea and sugar, and keep your feet crossed under your chair if she asks you to sit down. And I’ll give you an old knife-blade apiece to put in your pockets; she can’t do nothing if you’ve got steel on you. And get her to take it off—the ill-wishing, I mean. And don’t let her know you’ve got steel; they don’t like to think you’ve been beforehand with them.”
 
 ===Chinese===
-「那去年你们把白蝴蝶全弄死了，说它们是穿白外套的法国佬，这也不记得了？为这个挨的那顿藤条——虐待不会说话的畜生，老爷是这么说的——也记得了？挨完了你们连着嚎了一个钟头，可不是嘛。」
+
+「那去年你们把白蝴蝶全弄死了，说它们是穿白外套的法国佬，这也不记得了？为这个挨的那顿藤条——虐待不会说话的畜生，老爷是这么说的——也不记得了？挨完了你们连着嚎了一个钟头，可不是嘛。」
 
 「不管怎么说，*那件事*忘了倒好。」埃德雷德说。
 
@@ -3174,6 +3178,7 @@ And as they sat there it came over Elfrida suddenly how good a place it was and 
  Mouldiwarp, come out of the mould.”
 
 ===Chinese===
+
 早饭吃过，他们走到外头那片草地上；城堡颓败的墙垣灰扑扑、庄严严地四面耸起，墙缝里长出桂竹香和柳穿鱼。他们在圆脸蛋、白褶边的雏菊中间坐下，互相讲着各自想了些什么——或者自以为想了些什么——在他们回到人人惧怕波尼的那些年月里的时候。
 
 城堡的草皮绿得很，雏菊白得很，太阳照在万物上，一片堂堂的金黄。
@@ -3183,7 +3188,7 @@ And as they sat there it came over Elfrida suddenly how good a place it was and 
 > 「阿登，阿登，阿登，
 > 草地、城堡和花园；
 > 雏菊、青草、金黄的桂竹香——
-> 穆迪沃普，快从泥土里出来吧。
+> 穆迪沃普，快从泥土里出来吧。」
 
 ===Original===
 “That’s more like poetry, that is,” said the Mouldiwarp, sitting on the green grass between the children; “more lik’n anything I’ve heard ye say yet﻿—so ’tis. An’ now den, what is it for you dis fine day an’ all?”
@@ -3250,6 +3255,7 @@ The daisies marched very steadily, like little people who knew their business ve
 It was. On the pure green face of the lawn was an enormous circle marked by a thick line of closely packed white daisies. Within it were the figures that are on the face of a clock﻿—all twelve of them. The hands were of white daisies, too, both the minute hand and the hand that marks the hours, and between the VI and the centre was a smaller circle, also white and of daisies﻿—round which they could see a second hand move﻿—a white second hand formed of daisies wheeling with a precision that would have made the haughtiest general in the land shed tears of pure admiration.
 
 ===Chinese===
+
 「它们*到底*要干什么？」埃德雷德问，不过埃尔弗丽达自然答不上来。
 
 雏菊们行进得非常稳当，像一伙儿深知自己差事的小人儿。它们集结成团，一团团又汇成大军。平滑草地的某些地段上，某些连队停下来，就地站定了。
@@ -3258,7 +3264,7 @@ It was. On the pure green face of the lawn was an enormous circle marked by a th
 
 「可不是摆图样嘛！」埃尔弗丽达喊道。「看哪！看哪！是钟。」
 
-正是。纯净的绿草面上，一个巨大的圆圈由密密排成一粗线的白雏菊标了出来。圈里是钟面上该有的数字——整整十二个。指针也是白雏菊做的，分针一根，报时的一根；在VI与钟心之间还有一个小些的圆圈，也是白的，也是雏菊的——他们看得见一根秒针绕着它转——一根由雏菊组成、转动得分毫不差的白色秒针，那份精确劲儿，足以叫全国最傲慢的将军也洒下纯粹出于敬仰的泪水。
+正是。纯净的绿草面上，一个巨大的圆圈由密密排成一粗线的白雏菊标了出来。圈里是钟面上该有的数字——整整十二个。指针也是白雏菊做的，分针一根，报时的一根；在六点钟（VI）与钟心之间还有一个小些的圆圈，也是白的，也是雏菊的——他们看得见一根秒针绕着它转——一根由雏菊组成、转动得分毫不差的白色秒针，那份精确劲儿，足以叫全国最傲慢的将军也洒下纯粹出于敬仰的泪水。
 
 ===Original===
 With one accord the two children blundered down the dark, dusty, cobwebby, twisty stairs of the gate tower and rushed across the lawn. In the very centre of the clock-face sat the Mouldiwarp, looking conscious and a little conceited.
@@ -4287,8 +4293,6 @@ Of course, you are aware that after that, by all family laws, Elfrida was oblige
 
 当然，你们心里有数：事已至此，按家法的铁律，埃尔弗丽达就非摇他不可了。她也真摇了，跟着放声大哭。他望了她片刻，然后——不，不行——眼泪可不是男子汉的东西。我决不出卖我主人公的弱点。咱们还是垂一层纱幕吧，要不就绕着城堡兜一圈，过一会儿再回到他们这儿来。
 
----
-
 ===Original===
 
 It is just as well that we went away when we did, for we really turned our backs on a most unpleasant scene. And now that we come back to them, though crying is still going on, Elfrida is saying that she is very sorry, and is trying to find her handkerchief to lend to Edred, whose own is unexpectedly mislaid.
@@ -4809,6 +4813,7 @@ So Elfrida sat down on the minute hand, and instantly it began to move round﻿�
 But there was no one to answer her, for the Mouldiwarp was gone. And the white pigeons’ feathers were in heaps on the floor. She saw them, as she stood up. And there wasn’t any clock-face any more.
 
 ===Chinese===
+
 「天下的白色东西都听我的。」它说。「来，坐到分针上去，一眨眼你就到啦。」
 
 「到哪儿？」埃尔弗丽达问着，从椅子上下来。
@@ -4820,8 +4825,6 @@ But there was no one to answer her, for the Mouldiwarp was gone. And the white p
 「我明白了。」她一脸高明地说，「它果真能倒着走，对吧？」
 
 可是没有人回答她，因为白鼹穆迪沃普已经走了。白鸽的羽毛一堆一堆地落在地板上。她站起来的时候看见了。钟面也不复存在了。
-
----
 
 ===Original===
 Edred soon got tired of *Red Cotton Nightcap Country*, which really is not half such good fun as it sounds, even for grownups, and he tried several other books. But reading did not seem amusing, somehow. And the house was so much too quiet, and the clock outside ticked so much too loud﻿—and Elfrida was shut up, and there were bars to the windows, and the door was locked. He walked about, and sat in each of the chairs in turn, but no one of them was comfortable. And his thoughts were not comfortable either. Suppose no one ever came to let them out! Supposing the years rolled on and found him still a prisoner, when he was a white-haired old man, like people in the Bastille, or in Iron Masks? His eyes filled with tears at the thought. Fortunately it did not occur to him that unless someone came pretty soon he would be unlikely to live to a great age, since people cannot live long without eating. If he had thought of this he would have been even more unhappy than he was﻿—and he was quite unhappy enough. Then he began to wonder if “anything had happened” to Elfrida. She was dreadfully quiet inside there behind the panel. He wished he had not quarrelled with her. Everything was very miserable. He went to the window and looked out, as Elfrida had done, to see if he could see a red dress or a violet dress coming over the downs. But there was nothing. And the time got longer and longer, drawing itself out like a putty snake, when you rub it between your warm hands﻿—and at last, what with misery, and having cried a good deal, and its being long past teatime, he fell asleep on the window-seat.
@@ -4863,6 +4866,7 @@ She was as much excited as the children over the secret panel, and after tea (wh
 And though Edred and Aunt Edith searched every corner of the secret hiding-place they never found that key.
 
 ===Chinese===
+
 「好了，别犯傻啦，小傻瓜。」伊迪丝姑姑说。「要是想不出别的法子弄你出来，我就跑去喊个锁匠来。可是你瞧，我从车站上来的时候，在小路正当间儿捡到了什么。」
 
 那是一把钥匙。钥匙上拴着一张象牙牌子，牌子上写着几个字：「客厅门，阿登。」
@@ -4873,7 +4877,7 @@ And though Edred and Aunt Edith searched every corner of the secret hiding-place
 
 然后他们俩搬来厨房的梯凳，找到了暗簧，打开暗板，把满身灰尘的埃尔弗丽达弄了出来。接着伊迪丝姑姑生了厨房的火，烧上水壶；他们吃了茶点——人人都实在饿坏了。伊迪丝姑姑还带来了茶点吃的小蛋糕，上面挂着粉红的糖霜，里头软软的，夹着杏子酱。她是来住过星期日的。
 
-她同孩子们一样，对那暗板兴奋得很。吃过茶点（这时候埃德雷德已把艾米丽（Emily）从车站那趟白跑的差事上叫了回来——她还在那儿没头没脑地找那个包裹呢），姑母带着侄女侄子，把秘密楼梯和密室彻底探了一遍。
+她同孩子们一样，对那暗板兴奋得很。吃过茶点（这时候埃德雷德已把埃米莉从车站那趟白跑的差事上叫了回来——她还在那儿没头没脑地找那个包裹呢），姑母带着侄女侄子，把秘密楼梯和密室彻底探了一遍。
 
 「好多的鸽子毛呀，真了不起！」伊迪丝姑姑说，「准是一年一年堆积下来的。」
 
@@ -5017,6 +5021,7 @@ At the gate Edred paused. “I’ll make it up now if you like,” he said. “I
 “Yes,” said Edred; “so let’s call it Pax and not waste any *more* time.”
 
 ===Chinese===
+
 「她是真走掉啦。」埃德雷德说，「这下咱们永远别想知道了。偏偏在她正要说地方的时候。我真是觉得，这蠢得没边儿了。」
 
 「蠢得没边儿的是*你*。」埃尔弗丽达气冲冲地说。「你干吗偏要去问她那些蠢衣裳的事？坏就坏在*那上头*。要不是你拿衣裳的事占了她工夫，这会儿她早把地方告诉我们了。好像*衣裳*顶要紧似的！老天爷，我真希望你*偶尔*也试着装出一点脑子来。」
@@ -5031,7 +5036,7 @@ At the gate Edred paused. “I’ll make it up now if you like,” he said. “I
 
 埃德雷德没有吵。他用靴子踢起尘土，两人阴沉着脸，一声不响地回城堡去了。
 
-到了大门口，埃德雷德站住了。「你要愿意，我现在就跟她和好。」他说。「我也是刚想到——说不定三天是从吵架*收场*算起的呢。」
+到了大门口，埃德雷德站住了。「你要愿意，我现在就跟你和好。」他说。「我也是刚想到——说不定三天是从吵架*收场*算起的呢。」
 
 「我明白了。」埃尔弗丽达说，「那么咱们越拖着不收场——」
 
@@ -5049,7 +5054,8 @@ Three days, because there had been a quarrel. But days pass quickly when the sun
 "Well, you know what I mean," said Elfrida. "Come on!" and they went.
 
 ===Chinese===
-三天，因为吵了一场架。可日子过得快：太阳照着，又是假期，手边还有一座废弃的大城堡可探可察——一座属于你自己的、或者说属于你哥哥的城堡。
+
+三天，因为吵了一场架。可日子过得快：太阳照着，又是假期，手边还有一座废弃的大城堡可探可察——一座属于你自己的、或者说属于你弟弟的城堡。
 
 「说到底，」埃尔弗丽达明事理地说，「咱们满可以自己找到宝藏，全然用不着什么穆迪沃普（Mouldiwarp）式的魔法。咱们细细地找。一块石头也不放过。」
 
@@ -5261,7 +5267,8 @@ The sensations which now held Edred and Elfrida were exactly like those which—
 Edred remained silent, his mouth half open and his eyes half shut in a sort of trance of astonishment. This was very different from the last adventure in which he had taken part. For then he had only gone to the house in Arden Castle as it was in Boney's time, and he had gone to it by the simple means of walking down a staircase with which he was already familiar. But now he had been transported in a most violent and unpleasing manner, not only from his own times to times much earlier, but also from Arden Castle, which he knew, to Arden House, which he did not know. So he was silent, and when he did speak it was with discontent verging on disgust.
 
 ===Chinese===
-「哦，我知道了，」她站在屋子正中，僵挺的裙子、沉重的鞋里，喊道。「我知道了。这是阿登勋爵城里的宅子。我同贝蒂表姐（Cousin Betty）来过这儿。只是如今没有那时候那些好椅子好摆设，那时候还满屋子都是人。」
+
+「哦，我知道了，」她穿着僵挺的裙子和沉重的鞋，站在屋子正中喊道。「我知道了。这是阿登勋爵城里的宅子。我同贝蒂表姐（Cousin Betty）来过这儿。只是如今没有那时候那些好椅子好摆设，那时候还满屋子都是人。」
 
 埃德雷德不作声，嘴半张着，眼半闭着，惊得出了神。这同他上一回的历险大不一样。上一回，他不过是走进了拿破仑时代的阿登城堡里的那座宅子，走的是一道他本来就熟的楼梯，再简单不过。可这一回，他是被一种极其猛烈、极不痛快的方式搬运来的：不光从自己的时代搬到了早得多的时候，还从他所熟识的阿登城堡，搬到了他不认识的阿登宅邸（Arden House）。所以他闷声不响，等到开口，那不满已近乎嫌恶。
 
@@ -5371,7 +5378,8 @@ It was not Edred's tutor who had taught him to bow. But when a rustling of silks
 She swept on, and the children followed. Lord Arden was in the hall, hardly less splendid than his wife, and they all went off in a coach that was very grand, if rather clumsy. Its shape reminded Elfrida of the coach which the fairy-godmother made for Cinderella out of the pumpkin, and she herself, as she peeped through the crowd of liveried servants to see it start, felt as much like Cinderella as anyone need wish to feel, and perhaps a little more. But she consoled herself by encouraging a secret feeling she had that something was bound to happen; and sure enough something did. And that is what I am going to tell you about. I own that I should like to tell you also what happened to Edred, but his part of the adventure was not really an adventure at all—though it was a thing that he will never forget as long as he remembers any magic happenings.
 
 ===Chinese===
-教埃德雷德行礼的，其实并不是他的老师。可楼梯上一响起丝绸的窸窣声，他还是走出去，朝那朝他款款而下的雍容华贵，行了一个颇拿得出手的礼。埃尔弗丽达觉得最好在哥哥身旁行个屈膝礼。伊迪丝姑姑教过他们跳小步舞，而小步舞里配套的鞠躬与屈膝，此刻不知怎么正对路。楼梯上的夫人微微一笑，满心欢喜。她是位穿戴得美妙绝伦的夫人。她的紧身衣是黄缎的，绣得富丽；衬裙是织金的，带着条纹；长袍是红天鹅绒的，里子是黄纱，间着纯金的条纹。她系一条针绣花边的围裙，细工细作的皱领底下衬着白缎领片。而且她浑身珠宝，灼灼生辉。
+
+教埃德雷德行礼的，其实并不是他的老师。可楼梯上一响起丝绸的窸窣声，他还是走出去，朝那朝他款款而下的雍容华贵，行了一个颇拿得出手的礼。埃尔弗丽达觉得最好在弟弟身旁行个屈膝礼。伊迪丝姑姑教过他们跳小步舞，而小步舞里配套的鞠躬与屈膝，此刻不知怎么正对路。楼梯上的夫人微微一笑，满心欢喜。她是位穿戴得美妙绝伦的夫人。她的紧身衣是黄缎的，绣得富丽；衬裙是织金的，带着条纹；长袍是红天鹅绒的，里子是黄纱，间着纯金的条纹。她系一条针绣花边的围裙，细工细作的皱领底下衬着白缎领片。而且她浑身珠宝，灼灼生辉。
 
 「你真是个俊俏的侍童，我亲爱的儿子。」夫人说。「站到旁边去，我走过时替我牵住裙裾。还有你，亲爱的女儿，等你到了年纪，也会有裙裾，也会有个小侍童替你捧着。」
 
@@ -6569,11 +6577,12 @@ They crept down the corkscrew stairs, and through a heavy door that opened under
 “And welcome,” said the man simply; “but go not beyond the twelve acre, for fear of rough folk and Egyptians. And go not far. But breakfast will have a strong voice to call you back.”
 
 ===Chinese===
+
 「你们起得可早。」他说，手上继续往头盔上蹭沙子。
 
 「今天天儿真好。」埃尔弗丽达说。「我们可以出去吗？」
 
-「去呗，尽管去。」那人说得干脆，「可别走出十二英亩那块地，怕遇上歹人和吉普赛人。也别走远。早饭自有副大嗓门，会把你们喊回来的。」
+「去呗，尽管去。」那人说得干脆，「可别走出十二英亩那块地，怕遇上歹人和吉卜赛人。也别走远。早饭自有副大嗓门，会把你们喊回来的。」
 
 ===Original===
 They went out, and instead of stepping straight on to the turf of the downs, their stout shoes struck echoing notes from the wooden planks of a bridge.
@@ -7089,9 +7098,10 @@ But he could blow out the red-sided lamp; and he did.
 And then the wonderful thing happened. Of course the room ought to have been quite dark. I’m sure enough trouble had been taken to make it so. But it wasn’t. The window, the window where the shutters were﻿—the shutters that the film was pinned on﻿—the film on which the little white feather had fallen﻿—the little white feather that had settled on Edred’s hair when Mrs. Honeysett was plucking that chicken at the back door﻿—that window now showed as a broad oblong of light. And in that broad oblong was a sort of shining, a faint sparkling movement, like the movement of the light on the sheet of a cinematograph before the pictures begin to show.
 
 ===Chinese===
+
 「不要紧。」埃德雷德说，「反正晾干之前，咱们用不着开窗板。」
 
-说罢，他在胶片四角钉了四枚大头针，转身去吹灯、拉门闩。他是打算这么办的；可事实上，门压根儿就没有闩上——埃德雷德抱着抹布回来那回，忘了闩——所以横竖他也拉不上什么门闩。
+说罢，他在胶片四角钉了四枚大头针，转身去吹灯、拉门闩。他是打算这么办的；可事实上，门压根儿就没有闩上——埃德雷德抱着抹布回来那回，忘了闩——所以横竖他也拉不开什么门闩。
 
 但红灯他是能吹灭的；他也吹灭了。
 
@@ -7440,13 +7450,14 @@ So old Beale began, and he began like this﻿—
 “Did you notice the kind of clothes we wore in those pictures﻿—where they were stowing away the treasure?”
 
 ===Chinese===
+
 「今天光线足得很。」埃德雷德说。埃尔弗丽达说——
 
 「我说？」
 
 「嗯？」
 
-「你注意到那些画面里，咱们穿的是哪种衣裳了吗——他们收藏宝的那会儿？」
+「你注意到那些画面里，咱们穿的是哪种衣裳了吗——他们藏宝的那会儿？」
 
 ===Original===
 “*Oh!*” groaned Edred, recalled to a sense of his wrongs. “If only Mrs. Honeysett hadn’t opened the door just when she did, we should know exactly where the treasure was. It was the West Tower they took it to, wasn’t it?”
@@ -7876,9 +7887,10 @@ Miserably doubting, they went down and saw that the photographs were where they 
 So they wrote. At least Elfrida did, and they both signed it. This was the letter:﻿—
 
 ===Chinese===
+
 「真希望咱们能再找到那位女巫。」埃尔弗丽达说；「可她说过，她只能到这些年代来一回。」
 
-「这是为什么呢。」埃德雷德说，一面坐在桌上，可怜巴巴地拿靴子一下下磕着桌腿。「那个小迪克准是常到这儿来，在新十字（New Cross）还落了个通信地址呢。我说，咱们干脆给他写信吧。也好算件事做。」
+「这是为什么呢。」埃德雷德说，一面坐在桌上，可怜巴巴地拿靴子一下下磕着桌腿。「那个小迪克准是常到这儿来，在新克罗斯还落了个通信地址呢。我说，咱们干脆给他写信吧。也好算件事做。」
 
 于是他们写了。至少是埃尔弗丽达执的笔，两人一起署的名。信是这样写的：——
 
@@ -7892,8 +7904,9 @@ So they wrote. At least Elfrida did, and they both signed it. This was the lette
 > P.S.S.﻿—Remember old Parrot-nose.
 
 ===Chinese===
+
 > 亲爱的理查德表哥（Cousin Richard）——你可记得在火药阴谋那回见过我们。要是你又到了这些现代年头，我们想同你结识，也想知道你是怎样进入未来的。也许咱们能走同一条道进入过去，因为咱们从前走的那个道，如今走不成了。
-> 也许下回你能上我们这儿来，别在新十字了。
+> 也许下回你能上我们这儿来，别在新克罗斯了。
 > 你们远方的亲爱的朋友
 > （小姐）埃尔弗丽达·阿登
 > （勋爵）埃德雷德·阿登。
@@ -8007,13 +8020,15 @@ But Elfrida, that youthful poet, frowned and bit her lips and twisted her hands,
 Well, tell me where you want to go, and I’ll make you a backways-working white clock.”
 
 ===Chinese===
+
 「你们就老是这么急。」白鼹穆迪沃普说着，忽然在两人中间发黄的干草上现了形。「嗳，嗳！年轻嘛，正是犯傻的季节。这会儿又出了什么事？俺是烦透这一切咧。俺倒巴不得只消把宝藏交给你们，俺就好走俺自己的路了。你们不给可怜的穆迪沃普一分钟的安生。你们闹得俺心里发毛，跟苍蝇似的，真是的。」
 
 「还有没有别的法子，」埃尔弗丽达说，「回到过去？咱们如今找不到那扇门了。」
 
 「你们当然找不着。」鼹鼠说。「机会错过去一遭，就永远错过去了。
 
-> 「『肯时你不肯，想肯不能肯。』」
+> 「『肯时你不肯，
+> 想肯不能肯。』」
 
 好啦，说说你们要上哪儿去，俺给你们造一座倒着走的白钟。」
 
@@ -8030,11 +8045,13 @@ Well, tell me where you want to go, and I’ll make you a backways-working white
 And that’s poetry as good as yours any day of the week.”
 
 ===Chinese===
+
 「随便哪儿都行。」埃德雷德冒冒失失地说。
 
 「啧，啧！」鼹鼠说着，懊恼地揉了揉鼻子。「又一个机会没了，永远没了。你们花起机会来可真大手大脚，真是的。听好，答话要尖快，快得像黄鼠狼的鼻子。过去里头可有什么人，是你们想见的？
 
-> 「『心里没个数，脚下没条路。』」
+> 「『心里没个数，
+> 脚下没条路。』」
 
 这诗随便是哪一天，都跟你们的诗一样好。」
 
@@ -8650,13 +8667,14 @@ A soft light was pressing against their eyes﻿—growing, growing. They saw now
 “You will if you aren’t little cowards as well as little duffers,” said Richard scornfully. “You go and find him, that’s what you’ve got to do. So long!”
 
 ===Chinese===
+
 「**什么！**」埃德雷德和埃尔弗丽达一齐喊出声来。
 
 「你们的父亲——他还活着——你们不明白吗？你们一直为找宝藏操心，却不为找他操心。」
 
-「爸爸——还活着！」埃尔弗丽达紧紧抱住哥哥。「哦，这不对，把*他*同魔法这些事搅和到一块儿。哦，你们好狠心——我恨你们！我心里明白得很，我再也见不到我的爸爸了。」
+「爸爸——还活着！」埃尔弗丽达紧紧抱住弟弟。「哦，这不对，把*他*同魔法这些事搅和到一块儿。哦，你们好狠心——我恨你们！我心里明白得很，我再也见不到我的爸爸了。」
 
-「只要你们不光是小傻瓜，还是小胆小鬼，就见得着的。」理查德轻蔑地说。「你们这就去找他，这才是你们该做的事。回见！」
+「只要你们别既当小傻瓜又当小胆小鬼，就见得着的。」理查德轻蔑地说。「你们这就去找他，这才是你们该做的事。回见！」
 
 ===Original===
 And with that, before the Mouldiwarp or the nurse could interfere, he had leapt on to the long pearl and ivory minute hand of the clock and said, “Home!” just as duchesses (and other people) do to their coachmen (or footmen).
@@ -8865,13 +8883,14 @@ Cousin Richard, still very much too big, stood looking down on them and laughing
 There was something about the moss, or about the fur coats or the fur gloves, that somehow made it seem easier and more natural to follow on all fours—and really their hands were quite as useful to walk on as their feet. Never had they felt so light, so gay, never had walking been such easy work. They followed Richard through the forest till quite abruptly, like the wall at the end of a shrubbery, a great cliff rose in front of them, ending the forest. There was a cleft in it, they saw the darkness of it rising above them as the moon came out from a cloud and shone full on the cliff’s white face—and the face of the cliff and the shape of the cleft were very like that little cleft in the chalk that the Mouldiwarp had made when it had pulled up turf on the Sussex downs at home. And all this time Edred and Elfrida had never looked at each other. There had been so many other things to look at.
 
 ===Chinese===
+
 理查德表哥还是大得过了头，站在一旁俯视着他们笑。他们滚得顾不上互相瞧一眼。
 
 「这个呀，」他说，「叫作顶级的乐子。这就上白垩缝那儿去。要不要我抱你？」他又客气地补了一句，是对穆迪沃普说的。出乎意料，它居然答应了。
 
 「来吧。」他对孩子们说，迈步便走，他们跟了上去。
 
-不知是苔藓的缘故，还是毛皮衣裳、毛皮手套的缘故，四脚着地地跟着走，不知怎么反倒更省力、更自然——况且他们的手当真用起来同脚一样灵便。他们从没觉得这样轻快、这样欢畅，走路从没这样不费劲。他们跟着理查德穿过森林，直到前面陡然像花园灌木丛尽头的一道墙似的，耸起一面大峭壁，截断了森林。壁上有一道裂缝，月亮从云里钻出来，正照在峭壁白晃晃的崖面上，他们看见那道黑黢黢的裂缝在自己头顶上升——那崖面的模样、裂缝的形状，都极像在家里萨塞克斯丘陵上，穆迪沃普揭起草皮抠白垩时抠出来的那道小裂缝。而这一路，埃德雷德和埃尔弗丽达始终没顾上互相看一眼。要看旁的东西实在太多了。
+不知是苔藓的缘故，还是毛皮衣裳、毛皮手套的缘故，四脚着地地跟着走，不知怎么反倒更省力、更自然——况且他们的手当真用起来同脚一样灵便。他们从没觉得这样轻快、这样欢畅，走路从没这样不费劲。他们跟着理查德穿过森林，直到前面陡然像花园灌木丛尽头的一道墙似的，耸起一面大峭壁，截断了森林。壁上有一道裂缝，月亮从云里钻出来，正照在峭壁白晃晃的崖面上，他们看见那道黑黢黢的裂缝在自己头顶上升——那崖面的模样、裂缝的形状，都极像在家里苏塞克斯丘陵上，穆迪沃普揭起草皮抠白垩时抠出来的那道小裂缝。而这一路，埃德雷德和埃尔弗丽达始终没顾上互相看一眼。要看旁的东西实在太多了。
 
 ===Original===
 “That’s the way,” said Cousin Richard, pointing up the dark cleft. Though it was so dark Edred and Elfrida could see quite plainly that there were no steps—only ledges that a very polite goat might have said were a foothold.
@@ -8989,7 +9008,8 @@ There was a raised stone platform at one end, and on this three chairs. The crow
 “Not a word!” said Cousin Dick, just in time to restrain the voices of the children who were cats. Their actions he could not restrain. Everyone in that Hall saw two white cats spring forward and rub themselves against the legs of the man who sat in the right-hand chair. Compelled to silence as they were by the danger of their position, Edred and Elfrida rubbed their white-cat bodies against their father’s legs in a rapture which I cannot describe and purred enthusiastically. It was a wonderful relief to be able to purr, since they must not speak.
 
 ===Chinese===
-镶嵌细工的大门敞开着，一群衣著各色软料的人挤满了里面的长厅。长厅露着天；一边收拢的打皱的天篷说明，人们想要屋顶的时候，是随时有的。
+
+镶嵌细工的大门敞开着，一群衣着各色软料的人挤满了里面的长厅。长厅露着天；一边收拢的打皱的天篷说明，人们想要屋顶的时候，是随时有的。
 
 厅堂一头有一座石头高台，台上设着三把椅子。人群给牧人一行人让开道，待走近高台，那两只白猫——也就是埃德雷德和埃尔弗丽达——抬头一望，只见正中最大的椅子上坐着一位气宇轩昂、面色深黑的男子，头上缠着一种缀穗的头巾，插着两根长羽毛；在他左右两把椅子上，坐着身穿华美刺绣衣裳、颈间宝石领圈闪闪发光的父亲和吉姆叔叔！
 
@@ -9241,6 +9261,7 @@ They turned to look at each other.
 “That’s easy. You aren’t either of them,” said Edred.
 
 ===Chinese===
+
 他们转过身来，互相看了看。
 
 「咦，」埃德雷德说，「你不再是猫啦！」
@@ -9252,8 +9273,6 @@ They turned to look at each other.
 「我*可*知道我自己是哪个。」埃尔弗丽达说。可她也不嫌坐下来歇歇。
 
 「那还不容易。你呀，两样都不是。」埃德雷德说。
-
----
 
 ===Original===
 When, half an hour later, they slowly went down to the castle, still doubtful whether anything magic had ever really happened, or whether all the magic things that had seemed to happen had really been only a sort of double, or twin, dream. They were met at the door by Aunt Edith, pale as the pearl and ivory of the white clock, and with eyes that shone like the dewdrops on the wild flowers that Elfrida had given to the Queen.
@@ -9303,13 +9322,12 @@ Now, was it the father of Edred and Elfrida who had brain fever and fancied thin
 It is all very wonderful and mysterious, as all life is apt to be if you go a little below the crust, and are not content just to read newspapers and go by the Tube Railway, and buy your clothes ready-made, and think nothing can be true unless it is uninteresting.
 
 ===Chinese===
+
 「他们一路上吃了顶顶可怕的苦头——一个月又一个月又一个月——横穿内陆——没有水，遇上印第安人，还有种种冒险；爸爸发了热病，一口咬定那熊就是咱们的家徽穆迪沃普——知道吧，咱们的族徽——活了，说话跟你我一样，还说有两只白猫，声音是你们的，管他叫爸爸。如今他好了，只是虚弱得很。所以我才把这些全告诉你们。你们千万要安安静静、轻轻柔柔的。哦，我亲爱的们，这事好得不像真的，好得不像真的！」
 
 那么，到底是埃德雷德和埃尔弗丽达的父亲害了脑热病、想出了这一切呢？还是他们俩，热病是清白无涉的，脑子也素来没有多用过，全是自己想象出来的呢？吉姆叔叔能原原本本告诉你这一切是怎么发生的。*他*的故事里没有魔法。父亲——我是说阿登勋爵——不谈他害脑热病时梦见的东西。埃德雷德和埃尔弗丽达呢，也不谈他们没害热病时遇上的一切。其实他们也谈，只是同我谈。
 
 这一切真是奇妙又神秘——生活本来就是这样，只要你肯往表皮底下稍稍探进一层，不满足于只读读报纸、坐坐地下铁道、买现成的衣裳穿、认为凡事必须乏味才算真。
-
----
 
 ===Original===
 “I’ve found the most wonderful photographs of pictures of Arden Castle,” said Aunt Edith, later on. “We can restore the castle perfectly from them. I do wish I knew where the original pictures were.”

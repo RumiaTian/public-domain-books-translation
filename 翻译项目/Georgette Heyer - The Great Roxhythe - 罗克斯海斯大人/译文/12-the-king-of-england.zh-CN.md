@@ -26,8 +26,6 @@ The page bowed.
 
 “去办吧。”罗克斯海斯道。
 
----
-
 ===Original===
 An elegant gentleman crossed the hall towards him.
 
@@ -49,8 +47,6 @@ On his way up the Grand Staircase, Roxhythe met some half a dozen gentlemen, who
 “好得很，好得很，”那文雅的绅士说。“陛下正眼巴巴地盼着您呢。他一定欢喜极了。他没料到您来得这么快。”
 
 上大楼梯时，罗克斯海斯迎面遇上五六位绅士，个个对他的荣归表示了恰到好处的热忱。他暗忖，自己这一场进宫，倒有几分凯旋的意味。
-
----
 
 ===Original===
 As he neared the King’s closet he spoke to the page beside him.
@@ -74,8 +70,6 @@ As he neared the King’s closet he spoke to the page beside him.
 
 “是，大人。陛下有旨，您一到便即刻带见。”他叩响了私室的门。
 
----
-
 ===Original===
 Charles’ voice bade him enter. It held a peevish note.
 
@@ -93,8 +87,6 @@ Hat in hand Roxhythe walked into the room.
 “最尊贵的罗克斯海斯侯爵阁下！”
 
 罗克斯海斯一手持帽，踱进屋去。
-
----
 
 ===Original===
 Charles was seated at the table, opposite Lord Lauderdale, but at the favourite’s entrance, he pushed back his chair and rose quickly to his feet.
@@ -118,8 +110,6 @@ My Lord Lauderdale rose, a red spot on either cheek.
 
 劳德代尔勋爵站起身来，两颊各泛起一块红斑。
 
----
-
 ===Original===
 “I take it Your Majesty has no further use for me,” he grated.
 
@@ -138,8 +128,6 @@ Lauderdale jerked a bow to him, and another to Roxhythe. He went angrily out of 
 
 “他那一副阴沉脸，走了正好落得清净，”查理说。“达维，达维，我想你想得苦极了，我发誓再不撵你离开我半步！”
 
----
-
 ===Original===
 “I am glad you have missed me, Sir,” said Roxhythe. “So you may have some conception of my poor feelings. These weeks have seemed months!”
 
@@ -157,8 +145,6 @@ Roxhythe grew solemn.
 “我敢说，占便宜的是你，大卫。请愿书呀、诸如此类的琐事呀，把我搅得焦头烂额，旁边还围着一帮空脑壳的蠢材。想顶替你位子的有多少人，你压根儿想不到！可罗克斯海斯只有一个。你这趟差事办得如何？”
 
 罗克斯海斯神色郑重起来。
-
----
 
 ===Original===
 “Very badly, Sir.”
@@ -182,8 +168,6 @@ Charles showed surprise.
 
 “你失手了，大卫？”
 
----
-
 ===Original===
 “Ay, Sir. There was no hope for success.”
 
@@ -206,8 +190,6 @@ The King settled himself against the cushions.
 
 国王往靠枕上舒舒服服一靠。
 
----
-
 ===Original===
 “If ’twere not so damned annoying, ’twould be most diverting,” he said. “Tell me, David.”
 
@@ -226,8 +208,6 @@ Roxhythe proceeded to relate his adventures up to the point of Roderick’s appe
 
 “接着，奥兰治的威廉进来了……”他顿住了。
 
----
-
 ===Original===
 Charles, who had been shaken with suppressed laughter, sat up.
 
@@ -241,8 +221,6 @@ Roxhythe spoke gravely.
 “说真个的，达维，我情愿出大价钱，换自己也在场！这么说，我可怜的侯爵，你是被人推来搡去、不得安生了？哎哟，老天！”他又笑得抖起来。“我那外甥怎么样？”
 
 罗克斯海斯神色肃然。
-
----
 
 ===Original===
 “Sir, he is a remarkable youth. In appearance he is slight, with a hook nose, and eyes that see everything at a glance. His manner is cold, brusque, repressed. His personality is overwhelming.”
@@ -266,8 +244,6 @@ Roxhythe spoke gravely.
 
 “他接见我的礼数，同我那时已经学会预期的分毫不差。那架势，俨然一位皇帝接见卑微的臣子。他读了阿什利的包裹，随后问我，陛下想从这桩交易里捞得什么好处。”
 
----
-
 ===Original===
 Charles burst out laughing again.
 
@@ -290,15 +266,11 @@ Charles burst out laughing again.
 
 “陛下若亲见其人、亲闻其声，就不会这么说了。他问我，您许下的这一切，价钱几何。我答了——答得油滑，也答得闪躲。他当即揪住话头，把我的心思一语道破。那套章程，他看得通通透透，陛下，到头来我只好同他交了底。我把陛下的意思剖析给他听——自然有所保留。跟着，暴风雨就来了。上帝的圣体，陛下，这位亲王发起脾气来，真叫人两腿打颤。他劈头盖脸朝我泼来一顿抢白。他嚷道，陛下这是要他拿他的国家、他的名节，去换他一己的腾达。他命我转告您：他不是斯图亚特家的人。他说他看得清清楚楚，您是想设局诓他订一门同盟，好处尽归您一家独占。最后他把包裹撕成碎片，吩咐我告诉您：这便是他的答复。跟着他咳嗽起来，我便趁势收拢神智。陛下，我与那孩子唇枪舌剑，直争到喉干舌燥，他却回回都有现成的答对，堵得我哑口无言。他无心处半句不漏，有意处滴水不进，我到底摸不透他的意向。不过，路易国王显然向他递过殷勤，我想他正打算把这一层攥在手里，吓唬您。至于说他肯为图谋执政之位同任何外国势力结盟——我是片刻也不信的。他诚实得如青天白日，又狡黠得如同魔王老尼克（old Nick）本尊。他一心要不靠外援而崛起，还告诉我，他绝不谋求推翻一个他全然承认的政府。此人可畏，陛下。”
 
----
-
 ===Original===
 “My dear David, I must make his further acquaintance. Did he send any more insulting messages to me?”
 
 ===Chinese===
 “亲爱的大卫，我非得再同他深交不可。他还捎了什么顶撞我的话没有？”
-
----
 
 ===Original===
 “A score. He does not trust you or anyone else, Sir, and he told me so in good round terms. He bade me tell you that Nassau does not stoop to intrigue behind the backs of his ministers. I think already he has quite a little Court.”
@@ -322,8 +294,6 @@ Charles was deeply interested.
 
 “咱们该请他来英格兰，”国王说。“我心痒难耐，急着见他。”
 
----
-
 ===Original===
 “I doubt he would not come. He holds England and the English in contempt. Also King Louis. All this he told me. I spent a pleasant evening, Sir.”
 
@@ -346,8 +316,6 @@ Charles sobered suddenly.
 
 查理忽地收起笑容。
 
----
-
 ===Original===
 “But, Roxhythe, it is a plaguey nuisance. This means I must turn to France.” He bit his fingernail, frowning. Then he smiled again. “So you came away with a flea in your ear, my poor Roxhythe? God’s Body, how I have ill-used you! But tell me more of William. You say he has personality; he attracts. But does he inspire his followers with confidence?”
 
@@ -362,15 +330,13 @@ Charles made a rueful grimace.
 ===Chinese===
 “可是，罗克斯海斯，这真是一桩遭瘟的烦人事。这就是说，我只得转向法国了。”他咬着指甲，眉头深锁。随即又展颜一笑。“这么说，我可怜的罗克斯海斯，你是碰了一鼻子灰回来的？上帝的圣体，我把你亏待得好苦！再多讲讲威廉。你说他有气派；他吸引人。可他叫不叫他的追随者觉得可恃？”
 
-“单看达特那副气派，靠得住，陛下。他手下人伺候得极为得力。看样子他的仆从宁可爱尽世间一切酷刑，也不肯背弃他。”
+“单看达特那副气派，靠得住，陛下。他手下人伺候得极为得力。看样子他的仆从宁可受尽世间一切酷刑，也不肯背弃他。”
 
 查理做了个苦相。
 
 “而且，”罗克斯海斯接着说，“他自己讲过，身边容不得一个他不能全然信赖的人。”
 
 “这话换作我来说，那我身边可就只剩你一个了，”查理道。
-
----
 
 ===Original===
 “Precisely. And he seems to allow no familiarity—no license. He lives in an atmosphere of gloom and depression.” Roxhythe looked round the luxurious room. “Thank God for Whitehall, and mine own Prince!” he said devoutly.
@@ -393,8 +359,6 @@ Charles smiled.
 “不，”罗克斯海斯应声便答。“他太年轻，还不懂得舒展。可论起阴谋权术，陛下，您已然棋逢对手——对手便是拿骚家的威廉。”
 
 “那我须得留神才是。”国王笑道。
-
----
 
 ===Original===
 “Indeed yes, Sir. Remember, the Orange is a man, and one who must not be forgotten. I foresee trouble. Guard against him.”

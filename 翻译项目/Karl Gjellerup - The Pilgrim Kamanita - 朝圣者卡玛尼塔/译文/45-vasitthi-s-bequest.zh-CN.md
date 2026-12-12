@@ -136,11 +136,11 @@ And as one answers in a dream, Vasitthi responded﻿—
 
 “I am finished with it, O Master.”
 ===Chinese===
-「你来了，我的女儿。你应服的刑罚满了么？」
+「你来了，我的女儿。你那句箴言参透了么？」
 
 瓦西提如同梦中答话一般，应声道——
 
-「满了，大师。」
+「参透了，大师。」
 
 ===Original===
 “Right so, my daughter! And the long way has not tired thee? Dost thou still need the help of the Perfect One?”

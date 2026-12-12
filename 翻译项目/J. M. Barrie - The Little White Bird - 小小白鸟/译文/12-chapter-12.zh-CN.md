@@ -1,4 +1,4 @@
-## XII / 第十二章
+## XII / 伦敦最愉快的俱乐部
 
 The Pleasantest Club in London / 伦敦最愉快的俱乐部
 
@@ -12,7 +12,7 @@ That was on a Monday. On Tuesday he climbed the stone stair of the Gold King, lo
 ===Chinese===
 所有的婴儿车都会通往肯辛顿花园（Kensington Gardens）。
 
-不过，你也别指望还能在婴儿车里看到大卫（David）多久了——就在我第一次动摇了他对母亲的信任之后不久，他便觉得该起来活动活动了，于是真的在宽阔步道（Broad Walk）上站了起来。他独自站在那儿，姿态极尽雕琢之能事，傲慢地朝英国公众打着手势，要他们替他计时，而在跌倒之前，他的表情简直宛如天使降临。他结结实实地摔了一跤，但既然旁人总是笑起来，他便装出一副这就是他收场的滑稽方式的样子。
+不过，你也别指望还能在婴儿车里看到大卫（David）多久了——就在我第一次动摇了他对母亲的信任之后不久，他便觉得该起来活动活动了，于是真的在宽道（Broad Walk）上站了起来。他独自站在那儿，姿态极尽雕琢之能事，傲慢地朝英国公众打着手势，要他们替他计时，而在跌倒之前，他的表情简直宛如天使降临。他结结实实地摔了一跤，但既然旁人总是笑起来，他便装出一副这就是他收场的滑稽方式的样子。
 
 那是星期一的事。到了星期二，他攀上了金王的石阶，每上一级台阶都威风凛凛地回头看一眼。到了星期三，他已满三岁，穿上了灯笼裤。要知道，肯辛顿花园里到处都是捷径，常在那儿玩耍的孩子无人不晓；其中最短的一条，便是从裹在襁褓里的婴儿到骑在栅栏上的三岁小童之间的那条。它被称作"母亲的悲剧"。
 
@@ -70,9 +70,9 @@ The barber's pole I successfully extracted from David's mouth, but the difficult
 We were rivals, but I desire to treat her with scrupulous fairness, and I admit that she had one good thing, to wit, her gutta-percha tooth. In earlier days one of her front teeth, as she told me, had fallen out, but instead of then parting with it, the resourceful child had hammered it in again with a hairbrush, which she offered to show me, with the dents on it. This tooth, having in time passed away, its place was supplied by one of gutta-percha, made by herself, which seldom came out except when she sneezed, and if it merely fell at her feet this was a sign that the cold was to be a slight one, but if it shot across the room she knew she was in for something notable. Irene's tooth was very favourably known in the Gardens, where the perambulators used to gather round her to hear whether it had been doing anything today, and I would not have grudged David his proprietary pride in it, had he seemed to understand that Irene's one poor little accomplishment, though undeniably showy, was without intellectual merit. I have sometimes stalked away from him, intimating that if his regard was to be got so cheaply I begged to retire from the competition, but the Gardens are the pleasantest club in London, and I soon returned. How I scoured the Gardens looking for him, and how skilful I became at picking him out far away among the trees, though other mothers imitated the picturesque attire of him, to Mary's indignation. I also cut Irene's wings (so to speak) by taking her to a dentist.
 
 ===Chinese===
-那根理发店旋转柱我成功地从大卫嘴里拔了出来，但要在肯辛顿花园里处置一根理发店旋转柱，其困难——始料未及——却相当不小，因为总有彬彬有礼的孩子在附近晃悠，他们会追上来把柱子还给你。那位年轻人还说过，谁都会借给我一个瓶子或一颗柠檬，虽然这些似乎是他随手就能拿到的东西，但我发现（以前从未留意过）花园里竟然奇怪地缺少这些东西。我通常随身带着那只变蛋杯，靠它的协助，我用便士变出了几手令人惊叹的戏法。但即便是一枚价值六便士的便士也不保险——就在你得意洋洋地说它会出现在蛋杯里时，它可能叮铃咣啷地掉在地上，这时某个不厚道的旁观者——比如艾琳——就会指控你撒谎、腐蚀幼小的心灵。我咬牙切齿地告诉她整件事只是个玩笑，但这毫无用处，因为她只懂自己的笑话——而她对自己的笑话评价高得离谱——若不是大卫也喜欢那些笑话，这些本来不值一提。有些时候我不禁对这孩子刮目相看，因为我看到他为艾琳那些自开天辟地以来便广为人知的傻里傻气的把戏笑得前仰后合。而我站在一旁冷嘲热讽，他却递给我一个欣喜若狂的眼神，仿佛在说："艾琳真的很有趣，不是吗？"
+那根理发店旋转柱我成功地从大卫嘴里拔了出来，但要在肯辛顿花园里处置一根理发店旋转柱，其困难——始料未及——却相当不小，因为总有彬彬有礼的孩子在附近晃悠，他们会追上来把柱子还给你。那位年轻人还说过，谁都会借给我一个瓶子或一颗柠檬，虽然这些似乎是他随手就能拿到的东西，但我发现（以前从未留意过）花园里竟然奇怪地缺少这些东西。我通常随身带着那只变蛋杯，靠它的协助，我用便士变出了几手令人惊叹的戏法。但即便是一枚价值六便士的便士也不保险——就在你得意洋洋地说它会出现在蛋杯里时，它可能叮铃咣啷地掉在地上，这时某个不厚道的旁观者——比如艾琳——就会指控你撒谎、腐蚀幼小的心灵。我咬牙切齿地告诉她整件事只是个玩笑，但这毫无用处，因为她只懂自己的笑话——而她对自己的笑话评价高得离谱——若不是大卫也喜欢那些笑话，这些本来不值一提。有些时候我忍不住看轻了这孩子，因为我看到他为艾琳那些自开天辟地以来便广为人知的傻里傻气的把戏笑得前仰后合。而我站在一旁冷嘲热讽，他却递给我一个欣喜若狂的眼神，仿佛在说："艾琳真的很有趣，不是吗？"
 
-我们是情敌，但我希望能公平地对待她，我承认她有一样好东西，那就是她的树胶牙。据她早年告诉我，她的门牙掉了一颗，但这个机灵的孩子非但没有扔掉，反而用一把发梳把它重新敲了回去——那把梳子上还留着凹痕，她主动要给我看。后来这颗牙终于寿终正寝，她便自己做了一颗树胶牙代替，这颗牙除了打喷嚏时很少掉出来；如果它只是掉在脚边，就预示着感冒不过是小恙；如果它横飞过房间，她便知道大麻烦来了。艾琳的牙齿在花园里相当出名，婴儿车们常常围拢过来，听她讲今天那颗牙有没有惹什么事。如果大卫能明白艾琳那点微不足道的小才艺虽然花哨却毫无内涵的话，我本来不会介意他为这颗牙沾沾自喜的。我有时故意甩手走开，暗示他如果这份关注如此廉价便能得到，我只好退出竞争了，但花园毕竟是伦敦最愉快的俱乐部，我很快就回来了。我怎样在花园里到处搜寻他的身影，我怎样练就了在远处树丛中一眼把他辨认出来的本事——尽管别的母亲也模仿他那引人注目的装束（这让玛丽很恼火）。我还采取了釜底抽薪之计（可以这么说），把她带去看牙医。
+我们是竞争对手，但我希望能公平地对待她，我承认她有一样好东西，那就是她的树胶牙。据她早年告诉我，她的门牙掉了一颗，但这个机灵的孩子非但没有扔掉，反而用一把发梳把它重新敲了回去——那把梳子上还留着凹痕，她主动要给我看。后来这颗牙终于寿终正寝，她便自己做了一颗树胶牙代替，这颗牙除了打喷嚏时很少掉出来；如果它只是掉在脚边，就预示着感冒不过是小恙；如果它横飞过房间，她便知道大麻烦来了。艾琳的牙齿在花园里相当出名，婴儿车们常常围拢过来，听她讲今天那颗牙有没有惹什么事。如果大卫能明白艾琳那点微不足道的小才艺虽然花哨却毫无内涵的话，我本来不会介意他为这颗牙沾沾自喜的。我有时故意甩手走开，暗示他如果这份关注如此廉价便能得到，我只好退出竞争了，但花园毕竟是伦敦最愉快的俱乐部，我很快就回来了。我怎样在花园里到处搜寻他的身影，我怎样练就了在远处树丛中一眼把他辨认出来的本事——尽管别的母亲也模仿他那引人注目的装束（这让玛丽很恼火）。我还带她去看牙医，也算煞了她的威风（可以这么说）。
 
 ===Original===
 And David did some adorable things. For instance, he used my pockets as receptacles into which he put any article he might not happen to want at the moment. He shoved it in, quite as if they were his own pockets, without saying, By your leave, and perhaps I discovered it on reaching home—a tin-soldier, or a pistol—when I put it on my mantle-shelf and sighed. And here is another pleasant memory. One day I had been over-friendly to another boy, and, after enduring it for a time David up and struck him. It was exactly as Porthos does, when I favour other dogs (he knocks them down with his foot and stands over them, looking very noble and stern), so I knew its meaning at once; it was David's first public intimation that he knew I belonged to him.
@@ -84,7 +84,7 @@ You may be sure that she and I had words over this fiendish cruelty. When next w
 ===Chinese===
 而大卫也做了一些令人疼爱的事。比如，他把我的口袋当成了储物箱，凡是暂时不想用的东西便塞进去。他塞得理所当然，就像那是他自己的口袋，招呼都不打一声。也许到了家我才在口袋里发现——一个锡兵，或一把手枪——于是我把它放到壁炉架上，叹一口气。这里还有一段愉快的记忆。有一天我对另一个男孩过于热情了，大卫忍受了一阵之后，忽然动手打了他。那架势和波托斯（Porthos）一模一样——当我偏爱别的狗时，波托斯便会用脚把它们踩倒在地，居高临下地站着，威严而冷峻——所以我立刻明白了其中含义：这是大卫第一次公开表明，他知道我是属于他的。
 
-艾琳因为他打人而骂了他，罚他站在宽阔步道上一张长椅的拐角处示众。大卫为爱我而受罚站立的那个拐角，是北边来的人离圆池（Round Pond）最近的那个。
+艾琳因为他打人而骂了他，罚他站在宽道上一张长椅的拐角处示众。大卫为爱我而受罚站立的那个拐角，是北边来的人离圆池（Round Pond）最近的那个。
 
 你尽可相信，为了这种恶魔般的残忍行为，她和我大吵了一架。下次见面时，我待她如同不存在之人；起初她还昂首傲然，后来便沮丧起来，而在我转身离去时，她突然哭了起来。她哭是因为我既没有在见面时也没有在分别时向她脱帽致意——这原是我的一个愚蠢习惯，但令我吃惊的是，她对此颇为得意。我们至今仍会拌嘴，但从那以后，我再也没有忘记向艾琳脱帽致意。我还让她答应向我鞠躬，她假装嗤之以鼻，说我是在拿她寻开心，但她其实是高兴的。我告诉你，艾琳的鞠躬是世间最可爱、最动人的小鞠躬之一；它微微偏向一侧（如果我可以这样说的话），而我一直偏爱这样的鞠躬。毫无疑问，她是看玛丽才学会的。
 
@@ -130,19 +130,19 @@ Good luck to you, Irene.
 
 "为什么国王和王后不在家？"大卫会气喘吁吁地问她。
 
-"我猜，"艾琳思忖着说，"他们是出去买吃食了。"
+"我猜，"艾琳思忖着说，"他们是上街买吃食去了。"
 
-她讲故事时总是凝视着虚空，让大卫以为故事就在宽阔步道的某处真实上演着，每当讲到那些伟大时刻，她的小胸脯便一起一伏。我永远不会忘记王子对两个姐姐说话时那集中的鄙夷语气："你们俩都不是穿玻璃鞋的那位。"
+她讲故事时总是凝视着虚空，让大卫以为故事就在宽道的某处真实上演着，每当讲到那些伟大时刻，她的小胸脯便一起一伏。我永远不会忘记王子对两个姐姐说话时那集中的鄙夷语气："你们俩谁也不是穿那只玻璃鞋的主儿。"
 
 "然后——然后——然后——"艾琳说，这不是为了制造悬念的艺术手法，而是因为这一切在她看来实在太辉煌了。
 
 "告诉我——快告诉我，"大卫叫道，尽管他对这个故事早已倒背如流。
 
-"她坐下来了，"艾琳说，浑身沉浸在预知的震颤中，"然后她试穿那只玻璃鞋，大小正好合脚。然后王子大声宣布：'这位就是我的真爱，灰姑娘（Cinderella），我现在要娶她做我合法的妻子。'"
+"她就那么坐下来啦，"艾琳说，浑身沉浸在预知的震颤中，"接着试穿那只玻璃鞋，不偏不倚正好合脚，然后王子扯着嗓子喊：'这位就是我的心上人，灰姑娘（Cinderella），我现在就要娶她做我明媒正娶的媳妇儿！'"
 
 然后她会从梦中醒来，带着一种非同寻常的欣喜环顾花园里的那些大人物。"她呀，本来只是个厨房里的苦工，"她会用一种奇怪的柔和声音、眼里闪着光说，"但在言行上始终忠贞不渝，这就是她的回报。"
 
-我确信，如果仙女教母那时突然现身，用魔杖碰一下艾琳，大卫感到的将是兴趣而非惊讶。至于我，我相信我已经猜到了这个小女孩的秘密。她知道如今已没有仙女教母，但她希望自己如果始终忠贞不渝，有朝一日也能在言行上变成一位淑女，就像她所崇拜的女主人那样。
+我确信，如果仙子教母那时突然现身，用魔杖碰一下艾琳，大卫感到的将是兴趣而非惊讶。至于我，我相信我已经猜到了这个小女孩的秘密。她知道如今已没有仙子教母，但她希望自己如果始终忠贞不渝，有朝一日也能在言行上变成一位淑女，就像她所崇拜的女主人那样。
 
 这是一个深藏的秘密，一个德鲁里巷孩子的浪漫幻想；但在我们这座悲凉的伦敦城，它将面对多少重型炮火的轰击啊。我想，她的机会不大。
 

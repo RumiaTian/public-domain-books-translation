@@ -10,7 +10,7 @@
 “这桩事，”音乐比利接着说，“就是落到我身上的奇事。
 “我对钱一天比一天更亲。到手的越多，想要的就越多。我常独自躲开人去，看它，摸它，数它。我没有把钱全存在屋里；只搁下够叫人以为全在那儿的数儿，既然人人都盯着那一处、又互相盯着（因为他们个个都想偷），也就够保险了。
 “他们不知道那口箱子里装的多半是铜板，可铜板就是铜板，另外还有几块塞不进别的箱子的银子。
-“大谷仓尽头有个地方，就在狗窝的正底下﻿——你还记得我那条狗吧，帕齐？”
+“大谷仓尽头有个地方，就在狗窝的正底下——你还记得我那条狗吧，帕齐？”
 “一条黑白花、见人就龇牙的斗牛梗恶鬼？”帕齐若有所思地说。
 
 ===Original===
@@ -26,7 +26,7 @@ Billy the Music looked very fixedly at him, and he also scraped meditatively at 
 “你把他毒死了。”音乐比利脱口而出。
 “这话说得可重了。”帕齐答道，刮着自己的下巴。
 音乐比利定定地瞅了他半晌，自己也若有所思地刮着腮上的胡茬。
-“如今也无所谓了，”他说，“狗就是那条狗。我在他的窝底下做了个地方。做得地道。你就是把狗窝挪开，瞧见的也不过是地面。就在那底下，我藏着三箱金子；我看着箱子的时候，那狗就在旁边转来转去，纳闷怎么不许他吃人﻿——我自己在那狗跟前也有几分发怵﻿——而那件事，就是有一天我正摆弄钱的时候发生的。
+“如今也无所谓了，”他说，“狗就是那条狗。我在他的窝底下做了个地方。做得地道。你就是把狗窝挪开，瞧见的也不过是地面。就在那底下，我藏着三箱金子；我看着箱子的时候，那狗就在旁边转来转去，纳闷怎么不许他吃人——我自己在那狗跟前也有几分发怵——而那件事，就是有一天我正摆弄钱的时候发生的。
 
 ===Original===
 “There came a thump on the barn door. The dog made a noise away down in the heel of his throat and loped across; he stuck his nose against the crack at the bottom and began to sniff and scratch.
@@ -35,7 +35,7 @@ Billy the Music looked very fixedly at him, and he also scraped meditatively at 
 “But that man was quick. He took the beast on the jump, caught him by the chaps, and slung him with a heave of his arm. I don’t know where he slung him to; I never saw the dog alive after that, and I did think it was that jerk killed him.”
 ===Chinese===
 “谷仓门上咚地响了一声。那狗从喉咙根儿深处呜了一声，蹿了过去；他把鼻子抵住门底的缝，又嗅又刨。
-“‌‘来生人了，’我说。我把钱悄悄收好，把狗窝抬回原位，走过去开门。
+“‘来生人了，’我说。我把钱悄悄收好，把狗窝抬回原位，走过去开门。
 “外头站着两个男人，那狗朝其中一个扑过去，像从枪膛里射出来的一样。
 “可那人手快。他迎着扑势接住那畜生，掐住他的腮帮，胳膊一抡把他甩了出去。甩到哪儿去了我不知道；打那以后我再没见那狗活过，我当时的确想着，就是那一下把他摔死了。”
 
@@ -52,7 +52,7 @@ Billy the Music looked very fixedly at him, and he also scraped meditatively at 
 “那是根挺长的羊骨头。”麦克·坎恩咕哝道。
 “管它是什么呢！”音乐比利说。
 “那两个人走了进来，随手关上仓门，落了锁，因为只要我在，钥匙总在里头。
-“嗐！我这双手、这双腿、这口牙从来都是使得动的，可在那儿一点机会也没有，所以过了几分钟，我就坐到狗窝上缓气，擦一擦鼻子里涌出来的血。那两个人，我得说，从头到尾安安静静﻿——他们等着我。
+“嗐！我这双手、这双腿、这口牙从来都是使得动的，可在那儿一点机会也没有，所以过了几分钟，我就坐到狗窝上缓气，擦一擦鼻子里涌出来的血。那两个人，我得说，从头到尾安安静静——他们等着我。
 
 ===Original===
 “One of them was a middle-sized block of a man, and he looked as if his head had been rolled in tar﻿—”
@@ -60,9 +60,9 @@ Billy the Music looked very fixedly at him, and he also scraped meditatively at 
 “The other one was a big, young man with a girl’s face; he had blue eyes and curls of gold, and he was wearing a woman’s skirt﻿—the raggedest old﻿—”
 “Begor!” cried Patsy, and he leaped furiously to his feet.
 ===Chinese===
-“其中一个是个中等个头、墩子似的汉子，脑袋看着像在沥青里滚过﻿——”
+“其中一个是个中等个头、墩子似的汉子，脑袋看着像在沥青里滚过——”
 “嗯！”帕齐大声说。
-“另一个是个高大的年轻人，长着一张姑娘似的脸；蓝眼睛，金色鬈发，身上穿着一条女人的裙子﻿——破得不能再破的旧﻿——”
+“另一个是个高大的年轻人，长着一张姑娘似的脸；蓝眼睛，金色鬈发，身上穿着一条女人的裙子——破得不能再破的旧——”
 “乖乖！”帕齐喊道，狂怒地跳了起来。
 
 ===Original===

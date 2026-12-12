@@ -328,13 +328,14 @@ Once again the Count nodded his head; then he turned to the two Germans.
 “And now﻿—they have beaten you.” The Count smiled slightly. “Let us admit that the war was the act of a fool if you like, but as men of business we can only deal with the result﻿ ﻿… the result, gentlemen, as it concerns us. Both you gentlemen are sufficiently patriotic to resent the presence of that army at Cologne I have no doubt. And you, Mr. Hocking, have no love on personal grounds for the English.﻿ ﻿… But I am not proposing to appeal to financiers of your reputation on such grounds as those to support my scheme.﻿ ﻿… It is enough that your personal predilections run with and not against what I am about to put before you﻿—the defeat of England﻿ ﻿… a defeat more utter and complete than if she had lost the war.﻿ ﻿…”
 
 ===Chinese===
+
 伯爵再度点头；随后转向两位德国人。
 
 「如今两位先生必须承认，你们的计划多少落了空。英国军队占领科隆，这可不在你们原本的方案之内……」
 
 「打仗是蠢货干的事，」斯坦内曼先生咬牙切齿地说。「再和平上几年，我们本可以把那群猪猡收拾了……」
 
-「而如今——是他们把你们收拾了。」伯爵微微一笑。「如果你们愿意，我们不妨承认战争是蠢货干的事；但作为生意人，我们只能就结果论事……就与我们攸关的结果论事，诸位。两位先生爱国心足够热切，对那支军队进驻科隆心怀愤懑，这我毫不怀疑。而您，霍金先生，出于私人缘由，对英国人也并无好感……不过，我并不打算拿这样的理由，去恳请两位这般声望的金融家支持我的计划……只要诸位个人的好恶，与我即将奉告之事顺而不逆，这就够了——那就是英格兰的失败……一场比她真打了败仗还要彻底、还要干净的失败……」
+「而如今——是他们把你们收拾了。」伯爵微微一笑。「如果你们愿意，我们不妨承认战争是蠢货干的事；但作为生意人，我们只能就结果论事……就与我们攸关的结果论事，诸位。两位先生爱国心足够热切，对那支军队进驻科隆心怀愤懑，这我毫不怀疑。而您，霍金先生，出于私人缘由，对英国人也并无好感……不过，我并不打算拿这样的理由，去恳请诸位这般声望的金融家支持我的计划……只要诸位个人的好恶，与我即将奉告之事顺而不逆，这就够了——那就是英格兰的失败……一场比她真打了败仗还要彻底、还要干净的失败……」
 
 ===Original===
 His voice sank a little, and instinctively his three listeners drew closer.
@@ -554,11 +555,12 @@ Her eyes fell on the table, and she advanced into the room wiping her hands on h
 “Demobilised officer,” she read slowly, “finding peace incredibly tedious, would welcome diversion. Legitimate, if possible; but crime, if of a comparatively humorous description, no objection. Excitement essential. Would be prepared to consider permanent job if suitably impressed by applicant for his services. Reply at once Box X10.”
 
 ===Chinese===
+
 「四十五封，」她丈夫板着脸答道，「而且还有的来呢。」他拿起椅子旁边的报纸，把它抖开。
 
 「这就是那东西招来的，」他故作玄虚地接着说，用方方的手指点着一段文字，把报纸直杵到他妻子鼻子底下。
 
-「『退役军官，』她慢吞吞地念道，『觉和平日子烦闷得无以复加，愿觅消遣。可能则求正当；但若系颇含妙趣之犯罪，亦无异议。刺激为第一要义。应征者如能令本人心悦诚服，愿考虑接受长期职位。请即刻函复信箱X10（Box X10）。』
+「退役军官，」她慢吞吞地念道，「觉和平日子烦闷得无以复加，愿觅消遣。可能则求正当；但若系颇含妙趣之犯罪，亦无异议。刺激为第一要义。应征者如能令本人心悦诚服，愿考虑接受长期职位。请即刻函复信箱X10（Box X10）。」
 
 ===Original===
 She put down the paper on a chair and stared first at her husband and then at the rows of letters neatly arranged on the table.
@@ -812,9 +814,10 @@ The girl, who had been glancing round the restaurant, shrugged her shoulders. �
 “Fortunate Aunt Kate.” With a bow Lakington turned away, and through the glass Drummond watched him get his hat and stick from the cloakroom. Then he looked at the girl, and noticed that she had gone a little white.
 
 ===Chinese===
+
 姑娘本来正朝餐厅四下里张望，这时耸了耸肩。「多半吧，」她答道。「我还没完全拿定主意。也许在凯特姨妈家过夜。」
 
-「幸运的凯特姨妈。」拉金顿鞠了一躬，转身走开；隔着玻璃，德拉蒙德望着他从衣帽间取了大衣和手杖。然后他看向姑娘，注意到她的脸色微微发白。
+「幸运的凯特姨妈。」拉金顿鞠了一躬，转身走开；隔着玻璃，德拉蒙德望着他从衣帽间取了帽子和手杖。然后他看向姑娘，注意到她的脸色微微发白。
 
 ===Original===
 “What’s the matter, old thing?” he asked quickly. “Are you feeling faint?”
@@ -996,9 +999,11 @@ Drummond did not answer immediately. Against his saner judgment he was beginning
 The girl laughed scornfully. “Oh! the name is sound enough, if it was his real one. As it is, it’s about as real as his daughter.”
 
 ===Chinese===
+
 「关于他，我能告诉你的很少，」她答道。「他是三个月前到榆园（The Elms）来的——那是拉金顿宅邸的名字。他中等个子，身材敦实；脸刮得干干净净，一头浓密的棕发里微微夹着银丝。他额头宽阔，眼睛是一种冷冷的灰蓝色。可是叫我胆寒的，是他那双手。那双手又大又白，冷酷得不留余地。」她恳求似的转向他。「哦！别以为我在信口开河，」她央求道。「那人吓得我要死——那个人：比拉金顿可怕得多，可怕得多。为了达到目的，他什么事都干得出来，连拉金顿自己都知道，彼得森先生（Mr. Peterson）是他的主子。」
 
 「彼得森，」德拉蒙德喃喃道。「听上去倒是个挺地道的英国老姓。」
+姑娘讥诮地笑了。「哦！姓倒是够地道的——如果那真是他的姓的话。可眼下的情形是，它跟他的女儿一样真。」
 
 ===Original===
 “There is a lady in the case, then?”
@@ -1006,7 +1011,6 @@ The girl laughed scornfully. “Oh! the name is sound enough, if it was his real
 A faint smile flickered over her companion’s face; he had formed a fairly vivid mental picture of Irma. Then he grew serious again.
 
 ===Chinese===
-姑娘讥诮地笑了。「哦！姓倒是够地道的——如果那真是他的姓的话。可眼下的情形是，它跟他的女儿一样真。」
 
 「这么说，案子里还有一位女士？」
 
@@ -1101,7 +1105,8 @@ James Denny supplied the deficiency from a dish that was standing on an electric
 “Are you going for long, sir?” he ventured.
 
 ===Chinese===
-「我几乎觉得，詹姆斯，再来一份腰子我也能消受。」德拉蒙德隔着餐桌望向他的仆人，后者正细心地把两三打信件分成一摞摞。「你说这会不会叫烹调安排彻底乱了套？我今天前面有一趟路程，需要一顿丰盛的早餐。
+
+「我几乎觉得，詹姆斯，再来一份腰子我也能消受。」德拉蒙德隔着餐桌望向他的仆人，后者正细心地把两三打信件分成一摞摞。「你说这会不会叫烹调安排彻底乱了套？我今天前面有一趟路程，需要一顿丰盛的早餐。」
 
 詹姆斯·丹尼（James Denny）从电炉上温着的一只盘子里，把缺的这份补上了。
 
@@ -1934,6 +1939,7 @@ Meanwhile, unconscious of this sudden solicitude for his health, Hugh Drummond w
  btained.
 > am C. Potts.
 ===Chinese===
+
 > …全瘫痪
 
  …不列颠的贸易
@@ -1950,7 +1956,7 @@ Meanwhile, unconscious of this sudden solicitude for his health, Hugh Drummond w
 
  …现正于
 
- …棋之兰普—
+ …爵夫人之兰普—
 
  …不加盘问
 
@@ -2157,9 +2163,9 @@ There was something so incredibly menacing in the soft, quiet voice, that Drummo
 And then suddenly from the room outside which Denny was dusting there came a low moaning and an incoherent babble. A quick frown passed over Drummond’s face, and Peterson regarded him thoughtfully.
 “An invalid in the house?” he remarked. “How inconvenient for you!” He laid his hand for a moment on the soldier’s arm. “I sadly fear you’re going to make a fool of yourself. And it will be such a pity.” He turned towards the stairs. “Don’t bother, please; I can find my own way out.”
 ===Chinese===
-就在这时，丹尼掸灰的那间屋子外头，忽然传出一阵低低的呻吟和语无伦次的含混唠叨。德拉蒙德眉头倏地一皱，彼得森若有所思地端详着他。
-「府上养着病人？」他说。「多有不便吧！」他的手在军人臂上按了一按。「我很为您担忧，您这是要自讨苦吃了。多可惜啊。」他转身朝楼梯走去。「不劳费心，请留步；出口我自己认得。」
 
+就在这时，丹尼在门外掸灰的那间屋子里，忽然传出一阵低低的呻吟和语无伦次的含混唠叨。德拉蒙德眉头倏地一皱，彼得森若有所思地端详着他。
+「府上养着病人？」他说。「多有不便吧！」他的手在军人臂上按了一按。「我很为您担忧，您这是要自讨苦吃了。多可惜啊。」他转身朝楼梯走去。「不劳费心，请留步；出口我自己认得。」
 
 ### III / 三
 ===Original===
@@ -2295,9 +2301,10 @@ As soon as Darrell had gone, Drummond again rang the bell for his servant.
 “Your wife﻿—she has a sister or something, hasn’t she, knocking about somewhere?”
 “She ’as a palsied cousin in Camberwell, sir,” remarked James with justifiable pride.
 ===Chinese===
+
 「明白，先生。」詹姆斯脚跟咔的一声利落碰响，立正站好。
 「你太太——她有个姐妹什么的吧，在哪儿晃悠着？」
-「她有个瘫了表亲在坎伯韦尔（Camberwell），先生。」詹姆斯言之成理地自豪道。
+「她有个瘫了的表亲在坎伯韦尔（Camberwell），先生。」詹姆斯言之成理地自豪道。
 
 ===Original===
 “Magnificent,” murmured Hugh. “She will dally until eventide with her palsied cousin﻿—if she can bear it﻿—and then she must go by Underground to Ealing, where she will take a ticket to Goring. I don’t think there will be any chance of her being followed﻿—you’ll have drawn them off. When she gets to Goring I want the cottage got ready at once, for two visitors.” He paused and lit a cigarette. “Above all, James﻿—mum’s the word. As I told you a little while ago, the game has begun. Now just repeat what I’ve told you.”
@@ -3740,11 +3747,12 @@ Completely regardless of the scandalised horror on the exquisite being’s face,
 
  chess of Lamp-
 ===Chinese===
+
 > …珠项链以及
 
  …现正于
 
- …棋之兰普—
+ …爵夫人之兰普—
 
 ===Original===
 The Duchess of Lampshire’s pearls were world-famous; the Marquis of Laidley was apparently enjoying his tea. And between the two there seemed to be a connection rather too obvious to be missed.
@@ -4057,7 +4065,8 @@ Five minutes served to convince him that the damage, if any, was mental rather t
 ---
 
 ===Chinese===
-「别算上我，」阿尔吉说。「往后一年，我都得忙着把脑袋靠在一块冰凉的石头上静养。休，你的这些朋友，我是打心眼里厌恶。……
+
+「别算上我，」阿尔吉说。「往后一年，我都得忙着把脑袋靠在一块冰凉的石头上静养。休，你的这些朋友，我是打心眼里厌恶。……」
 
 ---
 
@@ -4233,9 +4242,10 @@ Drummond drained his port and grinned gently.
 “Still giving tongue?” queried Darrell.
 
 ===Chinese===
+
 「妙极了！」阿尔吉喷着唾沫星子喊。「我动议，此次盛事用你的车。」
 
-「那可使不得，老伙计，」休大笑。「我的比你的快，我自己还要用呢。现在——接着说。眼见自家财产遭此恣意荼毒，你们惊骇莫名，纷纷下车，以密集队形浩浩荡荡开上车道。」
+「那可使不得，老伙计，」休大笑。「我的比你的快，我自己还要用呢。现在——接着说。眼见人家财产遭此恣意荼毒，你们惊骇莫名，纷纷下车，以密集队形浩浩荡荡开上车道。」
 
 「还接着唱？」达雷尔问。
 
@@ -4621,11 +4631,10 @@ From below Jerry Seymour’s voice came clearly.
 “Are you the pro-propri-tor, ole friend? Because there’s been﻿ ﻿… acchident.﻿ ﻿…”
 
 ===Chinese===
+
 楼下清晰地传来杰里·西摩的声音。
 
 「您就是这宅子的主、主、主人吧，老朋友？因为这儿出了……出了桩事、事故。……」
-
-他不再听下去，快步走向他推算的那间屋子——就是他先前望见窗帘上映出人影的那间。他一秒也不迟疑，猛地推门而入。床上躺着的，正是那位美国人；床边蹲着一个人，手里握着一支左轮手枪。……
 
 ===Original===
 He waited to hear no more, but walked quickly on to the room which he calculated was the one where he had seen the shadow on the blind. Without a second’s hesitation he flung the door open and walked in. There, lying in the bed, was the American, while crouched beside him, with a revolver in his hand, was a man.﻿ ﻿…
@@ -4637,6 +4646,8 @@ For a few seconds they watched one another in silence, and then the man straight
 Deliberately, almost casually, he raised his revolver, and then the unexpected happened. A jet of liquid ammonia struck him full in the face, and with a short laugh Hugh dropped his water-pistol in his pocket, and turned his attention to the bed. Wrapping the millionaire in a blanket, he picked him up, and, paying no more attention to the man gasping and choking in a corner, he raced for the back stairs.
 
 ===Chinese===
+
+他不再听下去，快步走向他推算的那间屋子——就是他先前望见窗帘上映出人影的那间。他一秒也不迟疑，猛地推门而入。床上躺着的，正是那位美国人；床边蹲着一个人，手里握着一支左轮手枪。……
 有几秒钟，双方无言地对视；随后那人直起了身。
 
 「是那个当兵的！」他狞声道。「你这小崽子！」
@@ -5310,7 +5321,8 @@ Lakington snorted.
 “It was that damned fool Ivolsky’s own fault,” he snarled; “why didn’t he keep still as he was told to do?”
 
 ===Chinese===
-「那是那个该死的蠢货伊沃尔斯基（Ivolsky）自己的错，」他咆哮道；「叫他一动不动待着，他干什么不动？」
+
+「那是那个该死的蠢货伊沃尔斯基（Ivolsky）自己的错，」他咆哮道；「叫他一动不动待着，他干什么乱动？」
 
 ===Original===
 “Why, indeed?” returned Peterson, his cigar glowing red. “And I’m afraid we shall never know. He is very dead.” He turned towards the house. “That concludes the entertainment, gentlemen, for tonight. I think you can all go to bed.”
@@ -5725,7 +5737,8 @@ He made the injection, and Hugh watched the millionaire. He was still undecided 
 After a while the American ceased staring vacantly in front of him, and passed his hand dazedly over his forehead. Then he half rose from his chair and stared at the two men sitting facing him. His eyes came round to the girl, and with a groan he sank back again, plucking feebly with his hands at his dressing-gown.
 
 ===Chinese===
-过了一会儿，美国人不再茫然瞪着前方，昏昏沉沉地用手抹了抹额头。随后他从椅子里半支起身，瞪着对坐的两个月人。他的目光转到姑娘身上，一声呻吟，又瘫坐回去，双手无力地揪着晨衣。
+
+过了一会儿，美国人不再茫然瞪着前方，昏昏沉沉地用手抹了抹额头。随后他从椅子里半支起身，瞪着对坐的两个人。他的目光转到姑娘身上，一声呻吟，又瘫坐回去，双手无力地揪着晨衣。
 
 ===Original===
 “Better, Mr. Potts?” said Peterson suavely.
@@ -5901,7 +5914,8 @@ The next moment the laugh froze on his lips. Standing by the skylight, with his 
 “Good morrow, Henry,” said Hugh quietly. “I wouldn’t fire if I were you. We are observed, as they say in melodrama. If you don’t believe me,” his voice grew a little tense, “just wait while I talk to Peterson, who is at present deep in converse with the village constable and several farm labourers.”
 
 ===Chinese===
-「早安，亨利，」休平静地说。「换了我，我可不开枪。咱们正被人瞧着呢，就像情节剧里常说的那样。你要不信，」他的声音微微发紧，「且等等，让我同彼得森讲句话——他这会儿正同村里的警员和几位庄稼汉谈得入巷。」
+
+「早安，亨利，」休平静地说。「换了我，我可不开枪。咱们正被人瞧着呢，就像情节剧里常说的那样。你要不信，」他的声音微微发紧，「且等等，让我同彼得森讲句话——他这会儿正同村里的警员和几位庄稼汉谈得入港。」
 
 ===Original===
 He saw doubt dawn in Lakington’s eyes, and instantly followed up his advantage.
@@ -6359,7 +6373,8 @@ Hugh examined the head on his glass with a professional eye before replying.
 “It sounds too easy,” remarked Hugh. “Have a look out of the window, Ted, and you’ll see a man frightfully busy doing nothing not far from the door. You will also see a racing-car just across the street. Put a wet compress on your head, and connect the two.”
 
 ===Chinese===
-「听着容易得太了，」休说。「往窗外瞧一眼，特德，你会看见一个人，在离门口不远的地方忙得不可开交——什么也没忙。你还会看见街对面正好停着一辆赛车。往头上敷块湿布，把这两件事联系联系。」
+
+「听着太容易了，」休说。「往窗外瞧一眼，特德，你会看见一个人，在离门口不远的地方忙得不可开交——什么也没忙。你还会看见街对面正好停着一辆赛车。往头上敷块湿布，把这两件事联系联系。」
 
 ===Original===
 A gloomy silence settled on the assembly, to be broken by Jerry Seymour suddenly waking up with a start.
@@ -6467,7 +6482,8 @@ He reached the door with a moment to spare, and Hugh came back laughing.
 “Which is where Ted comes in,” said Hugh affably. “Does not the *Stomachache* hold two?”
 
 ===Chinese===
-「这就轮到特德登场了，」休和颜悦色地说。*肚子疼号*不是能装两个吗？
+
+「这就轮到特德登场了，」休和颜悦色地说，「*肚子疼号*不是能装两个吗？」
 
 ===Original===
 “My dear man,” cried Jerningham, “I’m dining with a perfectly priceless she tonight!”
@@ -6992,7 +7008,8 @@ The detective glanced across the lounge.
 “Captain, you have me guessing.” The American bit the end off another cigar, and leaned back in his chair. “You say that swell Frenchman with the waiters hovering about like fleas round a dog’s tail is the reason you came to Paris. Is he kind of friendly with Hiram C. Potts?”
 
 ===Chinese===
-「上尉，您可真把我考住了。」那美国人咬掉又一支雪茄的烟头，朝椅背上一靠。「您是说，那位气派的法国人——侍者围着他团团转，活像狗尾巴上的一群跳蚤——就是您来巴黎的缘由。他跟海勒姆·C·波茨是不是有点儿交情？
+
+「上尉，您可真把我考住了。」那美国人咬掉又一支雪茄的烟头，朝椅背上一靠。「您是说，那位气派的法国人——侍者围着他团团转，活像狗尾巴上的一群跳蚤——就是您来巴黎的缘由。他跟海勒姆·C·波茨是不是有点儿交情？」
 
 ===Original===
 Drummond laughed.
@@ -9672,7 +9689,8 @@ Which, incidentally, was no more than the truth.
 “Look, oh! sahibs, look; but do not touch. See that to your vision the box is empty.﻿ ﻿…” He waited motionless, while the guests thronged round, with expressions of amazement; and Hugh, safe from view in the thick, sweet-smelling smoke, came even nearer in his excitement.
 
 ===Chinese===
-「看哪，啊！诸位老爷，看啊；只是莫碰。看清了：在你们眼里，匣子是空的。……”他一动不动地等着；宾客们满脸惊愕，团团围拢过来；而休藏在又浓又香的烟雾里，稳不会被看见，兴奋之下又凑近了些。
+
+「看哪，啊！诸位老爷，看啊；只是莫碰。看清了：在你们眼里，匣子是空的。……」他一动不动地等着；宾客们满脸惊愕，团团围拢过来；而休藏在又浓又香的烟雾里，稳不会被看见，兴奋之下又凑近了些。
 
 ===Original===
 “It is enough,” cried the Indian suddenly. “Shut the box, your Grace, and lock it as before. Now place it on the table whence it came. Is it there?”
@@ -10015,7 +10033,8 @@ The next moment he had disappeared down the ladder, and the three remaining watc
 “I drove you back from Laidley Towers tonight,” said Hugh with a slight smile. “The proper man was foolish and had to be killed.” He advanced a few steps into the room, and the other shrank back. “You look frightened, Henry. Can it be that the young swine’s wits are, after all, better than yours?”
 
 ===Chinese===
-「今晚从莱德利塔楼送你回来的，是我。」休带着一丝笑意说。「正牌那位不识相，只好杀了。」他朝屋里跨进几步；对方节节后退。「你看上去吓坏了，亨利。莫非那头小蠢猪的心智，到底还是比较的高明？」
+
+「今晚从莱德利塔楼送你回来的，是我。」休带着一丝笑意说。「正牌那位不识相，只好杀了。」他朝屋里跨进几步；对方节节后退。「你看上去吓坏了，亨利。莫非那头小蠢猪的心智，到底还是比你的高明？」
 
 ===Original===
 “What do you want?” gasped Lakington, through dry lips.
@@ -10239,7 +10258,8 @@ Every page contained an entry﻿—sometimes half a dozen﻿—of the same type,
 “One can only hope to Heaven that we’re in time,” returned Hugh. “Damn it, man,” he exploded, “surely the police must know of this!”
 
 ===Chinese===
-「只能求老天保佑咱们还来得及。」休答道。「见鬼，老兄，」他突然发作，「警察总该如何道这档子事了吧！」
+
+「只能求老天保佑咱们还来得及。」休答道。「见鬼，老兄，」他突然发作，「警察总该知道这档子事了吧！」
 
 ===Original===
 The American closed his eyes still more.
@@ -10293,7 +10313,8 @@ In silence they continued their study of the book. The whole of England and Scot
 “No more is Peterson,” grinned the American; “at least not on that book. See here, Captain, it’s pretty clear what’s happening. In any country today you’ve got all sorts and conditions of people with more wind than brain. They just can’t stop talking, and as yet it’s not a criminal offence. Some of ’em believe what they say, like Spindle-shanks upstairs; some of ’em don’t. And if they don’t, it makes ’em worse: they start writing as well. You’ve got clever men, intellectual men﻿—look at some of those guys in the first-class general lecturers﻿—and they’re the worst of the lot. Then you’ve got another class﻿—the men with the business brain, who think they’re getting the sticky end of it, and use the talkers to pull the chestnuts out of the fire for them. And the chestnuts, who are the poor blamed decent workingmen, are promptly dropped in the ash-pit to keep ’em quiet. They all want something for nothing, and I guess it can’t be done. They all think they’re fooling one another, and what’s really going at the moment is that Peterson is fooling the whole bunch. He wants all the strings in his hands, and it looks to me as if he’d got ’em there. He’s got the money﻿—and we know where he got it from; he’s got the organisation﻿—all either red-hot revolutionaries, or intellectual windstorms, or calculating knaves. He’s amalgamated ’em, Captain; and the whole blamed lot, whatever they may think, are really working for him.”
 
 ===Chinese===
-「彼得森也不是，」美国人咧嘴一笑，「至少凭这本账算不上。您瞧，上尉，眼下这是怎么回事，一清二楚。如今随便哪个国家，都有那么一群形形色色的人物，肚里的风比脑浆多。他们就是管不住嘴，而这至今还算不上刑事罪。他们当中有人信自己说的那一套，比如楼上那位细腿杆先生；有人不信。要是不信，那就更糟：他们还会动起笔杆子。这里有聪明人、知识分子——瞧瞧一等巡回讲演员里那几位爷——他们又是里头最坏的一路。然后还有另一路人——那帮生意脑子的人物，自觉吃了亏，就使唤耍嘴皮子的替他们火中取栗。而栗子——那些可怜的、替人挨骂的老实工人——转眼就被扔进灰坑，好叫他们消停。人人都想不劳而获，我瞅着这事办不成。人人都当自己在骗别人，而眼下真正干着的事，是彼得森把这一窝端全骗了。他要把所有的线都攥在自己手心里，依我看，他已经攥上了。他有钱——钱打哪儿来的，咱们知道；他有组织——清一色要么是烧得通红的革命家，要么是嘴上刮风的文人，要么是精打细算的无赖。他把这些人都捏合到一块儿了，上尉；而这一整套人马，不论自己怎么盘算，实际上都是在给他当差。
+
+「彼得森也不是，」美国人咧嘴一笑，「至少凭这本账算不上。您瞧，上尉，眼下这是怎么回事，一清二楚。如今随便哪个国家，都有那么一群形形色色的人物，肚里的风比脑浆多。他们就是管不住嘴，而这至今还算不上刑事罪。他们当中有人信自己说的那一套，比如楼上那位细腿杆先生；有人不信。要是不信，那就更糟：他们还会动起笔杆子。这里有聪明人、知识分子——瞧瞧一等巡回讲演员里那几位爷——他们又是里头最坏的一路。然后还有另一路人——那帮生意脑子的人物，自觉吃了亏，就使唤耍嘴皮子的替他们火中取栗。而栗子——那些可怜的、替人挨骂的老实工人——转眼就被扔进灰坑，好叫他们消停。人人都想不劳而获，我瞅着这事办不成。人人都当自己在骗别人，而眼下真正干着的事，是彼得森把这一窝端全骗了。他要把所有的线都攥在自己手心里，依我看，他已经攥上了。他有钱——钱打哪儿来的，咱们知道；他有组织——清一色要么是烧得通红的革命家，要么是嘴上刮风的文人，要么是精打细算的无赖。他把这些人都捏合到一块儿了，上尉；而这一整套人马，不论自己怎么盘算，实际上都是在给他当差。」
 
 ===Original===
 Drummond, thoughtfully, lit a cigarette.
@@ -10973,13 +10994,15 @@ But Vallance Nestor was far too frightened to resent the insult; he could only s
 “I shall not detain you long, gentlemen,” began Hugh suavely. “Your general appearance and the warmth of the weather have combined to produce in me a desire for sleep. But before I hand you over to the care of the sportsmen who stand so patiently behind you, there are one or two remarks I wish to make. Let me say at once that on the subject of Capital and Labour I am supremely ignorant. You will therefore be spared any dissertation on the subject. But from an exhaustive study of the ledger which now lies upon the table, and a fairly intimate knowledge of its author’s movements, I and my friends have been put to the inconvenience of treading on you.
 
 ===Chinese===
-「诸位，我不会耽搁你们太久。」休温文尔雅地开了腔。「诸位的整体仪容，加上天气之暖热，在我身上共同催生出了一种睡意。不过，在把诸位移交给耐心侍立于各位身后的那班运动健将之前，我还有一两句话要说。我先声明：在资本与劳工这个问题上，本人无知至极。因此，诸位可免于听我就此发表任何宏论。但是，通过对桌上这本总账的穷尽研究，再加上对其编纂人行踪的相当贴身的了解，我和我的朋友们，不胜其烦地踩到了诸位。
+
+「诸位，我不会耽搁你们太久。」休温文尔雅地开了腔。「诸位的整体仪容，加上天气之暖热，在我身上共同催生出了一种睡意。不过，在把诸位移交给耐心侍立于各位身后的那班运动健将之前，我还有一两句话要说。我先声明：在资本与劳工这个问题上，本人无知至极。因此，诸位可免于听我就此发表任何宏论。但是，通过对桌上这本总账的穷尽研究，再加上对其编纂人行踪的相当贴身的了解，我和我的朋友们，不胜其烦地踩到了诸位。」
 
 ===Original===
 “There are many things, we know, which are wrong in this jolly old country of ours; but given time and the right methods I am sufficiently optimistic to believe that they could be put right. That, however, would not suit your book. You dislike the right method, because it leaves all of you much where you were before. Every single one of you﻿—with the sole possible exception of you, Mr. Terrance, and you’re mad﻿—is playing with revolution for his own ends: to make money out of it﻿—to gain power.﻿ ﻿…
 
 ===Chinese===
-「我们知道，咱们这个可爱的老国家有许多毛病；但只要假以时日、方法得当，我尚且乐观地相信，它们都能得到矫正。然而，那不合你们的算盘。你们不喜欢正当的方法，因为它会把你们全体都留在原地不动。你们每一个人——唯一的例外兴许是您，特兰斯先生，可惜您是个疯子——都在拿革命谋一己的私利：从中捞钱——攫取权力。……
+
+「我们知道，咱们这个可爱的老国家有许多毛病；但只要假以时日、方法得当，我尚且乐观地相信，它们都能得到矫正。然而，那不合你们的算盘。你们不喜欢正当的方法，因为它会把你们全体都留在原地不动。你们每一个人——唯一的例外兴许是您，特兰斯先生，可惜您是个疯子——都在拿革命谋一己的私利：从中捞钱——攫取权力。……」
 
 ===Original===
 “Let us start with Peterson﻿—your leader. How much did you say he demanded, Mr. Potts, as the price of revolution?”
@@ -11015,13 +11038,15 @@ With a cry of horror the others sitting at the table looked at the mangled flesh
 “So one million pounds was the stake this benefactor of humanity was playing for,” sneered Drummond. “One million pounds, as the mere price of a nation’s lifeblood.﻿ ﻿… But at any rate he had the merit of playing big, whereas the rest of you scum, and the other beauties so ably catalogued in that book, messed about at his beck and call for packets of bull’s-eyes. Perhaps you laboured under the delusion that you were fooling him, but the whole lot of you are so damned crooked that you probably thought of nothing but your own filthy skins.
 
 ===Chinese===
-「这么说，一百万英镑，就是这位人类恩主所下的赌注。」德拉蒙德讥诮道。「一百万英镑，买一个国家的命脉，区区此价。……不过无论如何，他还有大手笔的气派；而你们这帮渣滓，还有那本账里被妙笔立传的其余诸位『好汉』，只配听他呼来喝去，为一包包圆球糖忙前忙后。也许你们一直活在错觉里，自以为在耍他；可你们这伙人全都歪得没了边，脑子里装的，恐怕除了自己那身肮脏皮囊，再无别物。
+
+「这么说，一百万英镑，就是这位人类恩主所下的赌注。」德拉蒙德讥诮道。「一百万英镑，买一个国家的命脉，区区此价。……不过无论如何，他还有大手笔的气派；而你们这帮渣滓，还有那本账里被妙笔立传的其余诸位『好汉』，只配听他呼来喝去，为一包包圆球糖忙前忙后。也许你们一直活在错觉里，自以为在耍他；可你们这伙人全都歪得没了边，脑子里装的，恐怕除了自己那身肮脏皮囊，再无别物。」
 
 ===Original===
 “Listen to me.” Hugh Drummond’s voice took on a deep, commanding ring, and against their will the four men looked at the broad, powerful soldier, whose sincerity shone clear in his face. “Not by revolutions and direct action will you make this island of ours right﻿—though I am fully aware that that is the last thing you would wish to see happen. But with your brains, and for your own unscrupulous ends, you gull the workingman into believing it. And he, because you can talk with your tongues in your cheeks, is led away. He believes you will give him Utopia; whereas, in reality, you are leading him to hell. And you know it. Evolution is our only chance﻿—not revolution; but you, and others like you, stand to gain more by the latter.﻿ ﻿…”
 
 ===Chinese===
-「都听着。」休·德拉蒙德的声音带上了一种深沉、令人不得不从的铿锵；那四个人身不由己地望向这位魁梧强健的军人，他的赤诚在脸上灼灼可见。「靠革命和直接行动，你们治不好咱们这座岛——虽然我完全清楚，那是你们最不愿看到发生的事。可你们凭着自己的脑子，为着各自无耻的目的，哄骗工人去相信那一套。而他，因为你们能把瞎话说得一本正经，就被带偏了。他相信你们会给他乌托邦；而实际上，你们是在把他引向地狱。这一点，你们心里有数。进化是我们唯一的生机——不是革命；而你们，和你们这路人，从后者捞到的好处更大。……
+
+「都听着。」休·德拉蒙德的声音带上了一种深沉、令人不得不从的铿锵；那四个人身不由己地望向这位魁梧强健的军人，他的赤诚在脸上灼灼可见。「靠革命和直接行动，你们治不好咱们这座岛——虽然我完全清楚，那是你们最不愿看到发生的事。可你们凭着自己的脑子，为着各自无耻的目的，哄骗工人去相信那一套。而他，因为你们能把瞎话说得一本正经，就被带偏了。他相信你们会给他乌托邦；而实际上，你们是在把他引向地狱。这一点，你们心里有数。进化是我们唯一的生机——不是革命；而你们，和你们这路人，从后者捞到的好处更大。……」
 
 ===Original===
 His hand dropped to his side, and he grinned.
@@ -11033,7 +11058,8 @@ His hand dropped to his side, and he grinned.
 “Quite a break for me,” he remarked. “I’m getting hoarse. I’m now going to hand you four over to the boys. There’s an admirable, but somewhat muddy pond outside, and I’m sure you’d like to look for newts. If any of you want to summon me for assault and battery, my name is Drummond﻿—Captain Drummond, of Half Moon Street. But I warn you that that book will be handed into Scotland Yard tonight. Out with ’em, boys, and give ’em hell.﻿ ﻿…
 
 ===Chinese===
-「这一番话可真够我歇口气的。」他说。「嗓子都哑了。现在，我要把你们四位交给小伙子们了。外面有一口顶好的池塘，只是泥多了些，我确信诸位乐意进去找蝾螈。你们哪位若要告我殴打伤人，我名叫德拉蒙德——德拉蒙德上尉，住半月街。不过我提醒诸位，那本账今夜就会送进苏格兰场。把他们带出去，小伙子们，好好招呼他们。……
+
+「这一番话可真够我歇口气的。」他说。「嗓子都哑了。现在，我要把你们四位交给小伙子们了。外面有一口顶好的池塘，只是泥多了些，我确信诸位乐意进去找蝾螈。你们哪位若要告我殴打伤人，我名叫德拉蒙德——德拉蒙德上尉，住半月街。不过我提醒诸位，那本账今夜就会送进苏格兰场。把他们带出去，小伙子们，好好招呼他们。……」
 
 ===Original===
 “And now, Carl Peterson,” he remarked, as the door closed behind the last of the struggling prophets of a new world, “it’s time that you and I settled our little account, isn’t it?”
@@ -11135,7 +11161,8 @@ Fearfully the girl faced Drummond; then she turned again to Peterson.
 “Yes,” remarked Drummond, “I can. Henry has had an accident. After I drove him back from the Duchess’s last night”﻿—the girl gave a cry, and Peterson steadied her with his arm﻿—“we had words﻿—dreadful words. And for a long time, Carl, I thought it would be better if you and I had similar words. In fact, I’m not sure even now that it wouldn’t be safer in the long run.﻿ ﻿…”
 
 ===Chinese===
-「是的，」德拉蒙德说，「我能。亨利出了点意外。昨夜我把他从公爵夫人府上送回来之后」——姑娘惊叫一声，彼得森伸臂扶稳了她——「我们之间讲了几句话——很吓人的话。卡尔，有很长一段时间我都觉得，你我之间也照此讲上几句更好。说实话，直到现在我也拿不准：从长远看，那样是不是更保险。……
+
+「是的，」德拉蒙德说，「我能。亨利出了点意外。昨夜我把他从公爵夫人府上送回来之后」——姑娘惊叫一声，彼得森伸臂扶稳了她——「我们之间讲了几句话——很吓人的话。卡尔，有很长一段时间我都觉得，你我之间也照此讲上几句更好。说实话，直到现在我也拿不准：从长远看，那样是不是更保险。……」
 
 ===Original===
 “But where is he?” said the girl, through dry lips.
@@ -11235,6 +11262,7 @@ For a while they were silent, occupied with matters quite foreign to such trifle
 “It isn’t over, kid; it’s just begun.” He smiled at her tenderly. “Your life and mine﻿ ﻿… isn’t it just wonderful?”
 
 ===Chinese===
+
 「我简直没法相信，休。」渐长的暮色里，菲莉丝朝丈夫身边又挪近了些；休则全然不顾两人所处的大庭广众，伸手揽住了她的腰。
 
 「不信什么，亲爱的？」他懒洋洋地问。
@@ -11249,7 +11277,7 @@ For a while they were silent, occupied with matters quite foreign to such trifle
 
 有一阵子两人都没说话，心里想着的尽是与彼得森父女这类琐事毫不相干的事。
 
-「我答了你的征婚启事，你高兴吗？」菲莉丝终于问。
+「我应了你的启事，你高兴吗？」菲莉丝终于问。
 
 「这问题轻浮得不配得到回答。」她丈夫板着脸说。
 

@@ -36,7 +36,7 @@ His finger was perfectly steady as he pressed back against the trigger. Except f
 Alice was fairly hurled through the air, and it seemed an incredible thing that human flesh should endure such a fall and yet retain life. She shot down into a heavy clump of brush a few feet in front of the head of the dead horse. No second rider followed. Fargo’s enemy had evidently stayed with his sheep. And for a moment José thought the rest of his own anticipated pleasure would be lacking too: the girl lay very still and curiously huddled in the dry brush.
 
 ===Chinese===
-世上没有哪只悄然啃草、走向美洲狮伏身的灌丛的鹿，没有哪只从洞穴里探身出来、落进月光下僵卧如死的响尾蛇那冰冷凝视里的瞎眼囊鼠，曾像爱丽丝这样，径直而毫无疑心地闯进一处埋伏——她正策马奔向谷口那片暗影。
+世上没有哪只悄然啃草、走向美洲狮伏身的灌丛的鹿，没有哪只从洞穴里探身出来、落进月光下僵卧如死的响尾蛇那冰冷凝视里的瞎眼囊鼠，曾像爱丽丝这样，径直而毫无疑心地闯进一处埋伏——她正策马奔向谷口那片暗影。一线微弱的希望已回到她心头，因为她看出大火从峡谷上方的山脊推进得并不快，她不但能策马脱险，休也至少还有几分指望赶在封路之前把羊群驱过峡谷。诚然，她眼前还有漫长的一程要骑，可哪怕是最渺茫的一线生机也值得祈祷。而就在这甜美而恳切的祷词自她唇边升起的当儿，何塞已在步枪的准星里瞄见了她疾驰的坐骑。
 
 他扣向扳机的手指纹丝不乱。除了嘴角一丝泄露心绪的弧线，他黝黑的脸毫无表情。步枪砰地一响，枪口吐出一小股火舌——在这满山烈火森然而可怖的红光里几乎分辨不出——那匹马向前猛冲，那模样就像是怪异地一头扎进了枯落的松针堆里。不必开第二枪了。那颗高贵的动物之心已被邪恶的铅弹穿透。它已尽了最后一趟差事——尽得心甘情愿、尽得漂亮——它又何须一篇更动听的墓志铭？
 

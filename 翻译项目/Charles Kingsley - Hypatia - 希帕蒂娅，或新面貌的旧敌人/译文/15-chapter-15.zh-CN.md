@@ -150,11 +150,12 @@ Philammon gently suggested that the passage in question was worded somewhat diff
 “Well argued. But yet they would not live in Him, but in themselves. To live in Him they must be pervaded by His life. Do you think it possible﻿—do you think it even reverent to affirm that there can be anything within the infinite glory of Deity which has the power of excluding from the space which it occupies that very being from which it draws its worth, and which must have originally pervaded that thing, in order to bestow on it its organisation and its life? Does He retire after creating, from the spaces which He occupied during creation, reduced to the base necessity of making room for His own universe, and endure the suffering﻿—for the analogy of all material nature tells us that it is suffering﻿—of a foreign body, like a thorn within the flesh, subsisting within His own substance? Rather believe that His wisdom and splendour, like a subtle and piercing fire, insinuates itself eternally with resistless force through every organised atom, and that were it withdrawn but for an instant from the petal of the meanest flower, gross matter, and the dead chaos from which it was formed, would be all which would remain of its loveliness.﻿﻿ …
 
 ===Chinese===
+
 「不错，父亲：只是眼下，我愿菲拉蒙借我所提示的这些思想，升到那更高、更属灵的对自然的洞见，那洞见向我们揭示：自然通体——至少她一切美好而崇高的形态——都贯穿着神性自身；我要让他感到：仅如基督徒那样说上帝造了世界，是不够的，倘若我们把这话当作借口，借以相信祂的同在自此便从世界中退去。」
 
 「我想，基督徒不会那样说的，」菲拉蒙说。
 
-「不会照字面说。可事实上，他们把神性看作一部死机器的制造者，那机器一经造好，此后便会自行运转；而无论灵知派（Gnostic）还是柏拉图派（Platonist），凡是不能满足于对那荣耀的万有如此死寂、荒芜、鄙陋的构想、而愿意借着承认神性无所不在来尊崇神性、并诚心相信他们自己《圣经》上那句「祂在宇宙之中生活、动作、存在」的哲思之人，他们一概斥为异端。」
+「不会照字面说。可事实上，他们把神性看作一部死机器的制造者，那机器一经造好，此后便会自行运转；而无论灵知派（Gnostic）还是柏拉图派（Platonist），凡是不能满足于对那荣耀的万有如此死寂、荒芜、鄙陋的构想、而愿意借着承认神性无所不在来尊崇神性、并诚心相信他们自己《圣经》上那句『祂在宇宙之中生活、动作、存在』的哲思之人，他们一概斥为异端。」
 
 菲拉蒙委婉地指出，那段经文在《圣经》里的措辞，与此略有不同。
 
@@ -200,11 +201,12 @@ Why Hypatia should have felt this question a sore one, puzzled Philammon; but sh
 “If Cyril had asked me that question, I should have disdained to answer. To you I will tell, that before I can answer your question you must learn what those whom you call heathen gods are. The vulgar, or rather those who find it their interest to calumniate the vulgar for the sake of confounding philosophers with them, may fancy them mere human beings, subject like man to the sufferings of pain and love, to the limitations of personality. We, on the other hand, have been taught by the primeval philosophers of Greece, by the priests of ancient Egypt, and the sages of Babylon, to recognise in them the universal powers of nature, those children of the all-quickening spirit, which are but various emanations of the one primeval unity﻿—say rather, various phases of that unity, as it has been variously conceived, according to the differences of climate and race, by the wise of different nations. And thus, in our eyes, he who reverences the many, worships by that very act, with the highest and fullest adoration, the one of whose perfection they are the partial antitypes; perfect each in themselves, but each the image of only one of its perfections.”
 
 ===Chinese===
+
 「那么，」菲拉蒙声音发颤地问道，却又按捺不住好奇，「那么，您确是敬奉那些异教之神的了？」
 
 希帕蒂娅为何会把这问题视作一处痛处，菲拉蒙百思不得其解；但她显然确有此感，因为她的回答颇带几分倨傲——
 
-「若是区利罗（Cyril）问我这话，我必不屑作答。对你，我倒可以说：在我能回答你的问题之前，你必须先弄清楚，你所称的异教之神，究竟是什么。庸人——或者更确切地说，那些为了把哲人和庸人搅作一谈、而觉得诽谤庸人于己有利的人——也许会以为那些神不过是些凡人，和人一样受苦痛与情欲的折磨，受人格之局限的束缚。而我们这一派，则由希腊最早的哲人、古埃及的祭司、与巴比伦的智者所教导，在他们之中认出那普遍的自然之力，认出那位使万物复苏之灵的众子，他们不过是那一个太初之太一的种种流溢——不如说，是那太一在不同的气候与种族之下、被列国智者以不同方式所构想出来的种种相态。如此，在我们眼中，凡敬奉那「多」的，便正是借着这一敬奉之举，以最高、最圆满的崇拜，敬奉了那「一」——那「多」不过是其一端一端的局部原型；每一原型本身各尽其美，却各自只映出那「一」的一种完美。」
+「若是区利罗（Cyril）问我这话，我必不屑作答。对你，我倒可以说：在我能回答你的问题之前，你必须先弄清楚，你所称的异教之神，究竟是什么。庸人——或者更确切地说，那些为了把哲人和庸人搅作一谈、而觉得诽谤庸人于己有利的人——也许会以为那些神不过是些凡人，和人一样受苦痛与情欲的折磨，受人格之局限的束缚。而我们这一派，则由希腊最早的哲人、古埃及的祭司、与巴比伦的智者所教导，在他们之中认出那普遍的自然之力，认出那位使万物复苏之灵的众子，他们不过是那一个太初之太一的种种流溢——不如说，是那太一在不同的气候与种族之下、被列国智者以不同方式所构想出来的种种相态。如此，在我们眼中，凡敬奉那『多』的，便正是借着这一敬奉之举，以最高、最圆满的崇拜，敬奉了那『一』——那『多』不过是其一端一端的局部原型；每一原型本身各尽其美，却各自只映出那『一』的一种完美。」
 
 ===Original===
 “Why, then,” said Philammon, much relieved by this explanation, “do you so dislike Christianity? may it not be one of the many methods﻿—”
@@ -280,13 +282,14 @@ All this was uttered rapidly, and in a wheedling undertone, with a continual sna
 “Ah, that it will﻿—pay them all,” answered the old woman, who seemed to have mysteriously overheard him.
 
 ===Chinese===
+
 「你什么意思？这戒指与我何干？」希帕蒂娅半带惊惶地问。
 
-「曾拥有它的人，如今把它献给您了。您总还记得一颗小小的黑玛瑙——一件不值钱的东西……您若还没有把它丢了——十之八九是丢了吧——他愿以这枚欧泊来赎它……这样一颗宝石，自然更配这样一只手。」
+「曾拥有它的人，如今把它献给您了。您总还记得一颗小小的黑玛瑙——一件不值钱的东西……您若还没有把它丢了——十之八九是丢了吧——他愿以这枚蛋白石来赎它……这样一颗宝石，自然更配这样一只手。」
 
 「那玛瑙是他送我的，我自当留下。」
 
-「可这枚欧泊——价值，噢，值一万金笔呢——换您那不值一文、破破烂烂的小玩意儿？」
+「可这枚蛋白石——价值，噢，值一万金币呢——换您那不值一文、破破烂烂的小玩意儿？」
 
 「我不是买卖人，不像您，还没学会按价钱来估量东西。那颗玛瑙若值钱，我当初根本不会收下。」
 
@@ -304,9 +307,10 @@ Hypatia took the tempting bait, and examined it with more curiosity than she wou
 “But the wise lady knows how to use the black agate, of course? Aben-Ezra told her that, did he not?”
 
 ===Chinese===
+
 「什么！——父亲！连您也劝我这般见钱眼开么？好女人，」她转向米利暗，接着说，「我也不能指望您明白我拒绝的缘由。您和我，衡量事物的尺度本就不同。可单为那颗玛瑙上所刻的符箓，即便别无他故，我也不能把它放弃。」
 
-「啊！为了那符箓！这才叫明智！这才叫高尚！不愧是个哲人！噢，我一个字也不再说了。让美丽的女先知留下那颗玛瑙，也收下这枚欧泊吧；因为您瞧，它上面也有一道符咒！就是所罗门（Solomon）用以驱使众魔听命的那个名字。您看！您若是懂得怎样用它，还有什么做不成的呢！只要您一呼唤，便有荣耀的大天使，各个生着六只翅膀，俯伏在您脚前，说：『我在这里，主母；差遣我吧。』您只管看一看！」
+「啊！为了那符箓！这才叫明智！这才叫高尚！不愧是个哲人！噢，我一个字也不再说了。让美丽的女先知留下那颗玛瑙，也收下这枚蛋白石吧；因为您瞧，它上面也有一道符咒！就是所罗门（Solomon）用以驱使众魔听命的那个名字。您看！您若是懂得怎样用它，还有什么做不成的呢！只要您一呼唤，便有荣耀的大天使，各个生着六只翅膀，俯伏在您脚前，说：『我在这里，主母；差遣我吧。』您只管看一看！」
 
 希帕蒂娅吞下了这诱人的饵，以一种她自己也不愿承认的好奇打量起它来；老妇则在一旁接着说——
 

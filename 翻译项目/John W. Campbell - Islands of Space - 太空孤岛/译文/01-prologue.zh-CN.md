@@ -10,7 +10,7 @@ The Pirate, Wade, was a brilliant but neurotic chemist who had discovered, among
 ===Chinese===
 二十二世纪初，理查德·阿科特博士（Richard Arcot）被誉为"在世最伟大的物理学家"，与他杰出的数学助手罗伯特·莫里（Robert Morey）共同发现了所谓的"分子运动驱动装置（molecular motion drive）"，该装置利用热量的随机运动能量来产生有用的推进力。
 
-设计工程师约翰·富勒（John Fuller）协助两人建造了一艘搭载该驱动装置的飞船，目的是打造一件武器，用以搜寻并捕获那个神秘的空中海盗（Air Pirate）——他的劫掠行径几乎毁掉了洲际航空公司（Transcontinental Airways）。
+设计工程师约翰·富勒（John Fuller）协助两人建造了一艘搭载该驱动装置的飞船，目的是打造一件武器，用以搜寻并捕获那个神秘的空中海盗（Air Pirate）——他的劫掠行径几乎毁掉了跨洲航空公司（Transcontinental Airways）。
 
 那个海盗名叫韦德（Wade），是个才华横溢却神经质的化学家，他发现的秘密中包括隐形术。经由现代精神医学技术治愈了性格缺陷后，韦德受雇于阿科特，协助建造一艘飞往金星的星际飞船。
 

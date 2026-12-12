@@ -16,8 +16,6 @@ Christopher arrived at length at the little town near which Monmouth had station
 
 克里斯托弗终于抵达蒙茅斯屯兵之地附近的一座小镇。公爵本人不在营中，而是带着一应家眷随从，下榻在镇上最大的一座宅子里。那宅子整个拨给了他；据落日客栈的店主对克里斯托弗讲，他把这段光阴打发得颇为令人称道。
 
----
-
 ===Original===
 
 On the morning after his arrival Christopher caught sight of the Duke riding out in the midst of a gay cavalcade to the chase. He saw very little change in him. He was burnt by the sun and more developed, but otherwise just the same joyous, carefree Prince who had left England a few years before.
@@ -33,8 +31,6 @@ He heard a good deal of English spoken around him, and much French. Rather to hi
 目送公爵一行去得没了踪影，克里斯托弗便在镇上信步游逛，权作一番探奇。
 
 他耳畔英语不少，法语更多。颇令他意外的是，满镇竟涌动着法国人，其间还有几名法国军官。他一时不解，随即记起英格兰如今是中立国，尽可在自家营中随意接待中意之人。
-
----
 
 ===Original===
 
@@ -55,8 +51,6 @@ Milward stared at him. Then he gave a great laugh, and clapped him on the should
 米尔沃德瞪着他瞧了片刻，随即放声大笑，一掌拍在他肩上。
 
 “上帝的圣体！这不是弗利辛根的那位年轻朋友嘛！”
-
----
 
 ===Original===
 
@@ -82,8 +76,6 @@ Sick at heart, Christopher assented. He grasped Milward’s hand with an assumpt
 
 “是的。我早想去看看军营，他便准了我的假。”
 
----
-
 ===Original===
 
 “I am delighted! Another intrigue?”
@@ -107,8 +99,6 @@ Milward laughed again.
 米尔沃德又是一阵大笑。
 
 “哦，你们俩把我哄得可真够瞧！我不久前才觉察。凭上帝起誓，我给弄得糊涂透顶！不知道该往哪儿想，等我把情形上报德·鲁维尼先生，他拉长的那张脸，是我平生所见最长的一张！不过呢，后来也不了了之。那桩秘密前不久自己漏了出来。”
-
----
 
 ===Original===
 
@@ -138,8 +128,6 @@ Christopher shook his head hopelessly.
 
 “真的，真的，我什么也不知道！求您告诉我，您究竟是什么意思？”
 
----
-
 ===Original===
 
 “Oh, if you knew naught, well and good! What is it this time?”
@@ -159,8 +147,6 @@ By now Christopher was genuinely perplexed.
 “哦嗬？你听我说，不必害怕开口。这件事上头，咱们都是一伙的。”
 
 到这会儿，克里斯托弗是真真切切给弄糊涂了。
-
----
 
 ===Original===
 
@@ -182,8 +168,6 @@ By now Christopher was genuinely perplexed.
 
 “嚯唷！你对——巴里永先生的事——竟一无所知？”
 
----
-
 ===Original===
 
 “I have seen him several times, but﻿—”
@@ -199,8 +183,6 @@ By now Christopher was genuinely perplexed.
 “可你不是从他那儿来的？”
 
 “我当然不是！”
-
----
 
 ===Original===
 
@@ -226,8 +208,6 @@ Milward wagged his finger expressively.
 
 “米尔沃德，求您别闹笑话了！您这话什么意思，我脑子里连一丝影儿都没有！”
 
----
-
 ===Original===
 
 “Have you not? Oh, I’m not squeezing you! We are one now. Barillon warned us of something of this kind.”
@@ -248,8 +228,6 @@ Milward wagged his finger expressively.
 
 “很顺风，”克里斯托弗说。两人走进一家小客栈。
 
----
-
 ===Original===
 
 When he at length shook off Mr. Milward he was hopelessly bewildered. From that gentleman’s manner he would seem to be friendlily disposed, but Christopher mistrusted his manner. It almost seemed as though Milward believed him to be in French pay. Well, let him think so!
@@ -265,8 +243,6 @@ Several gentlemen were strolling across the lawns. They all seemed in excellent 
 日头将落时分，他去了蒙茅斯的宅邸。进去毫不费力；一报切里伍德先生的名号，便被引进一间俯瞰花园的小屋。
 
 几位绅士正在草坪上缓步闲踱，个个兴致都好，笑声从敞开的窗口飘了进来。
-
----
 
 ===Original===
 
@@ -292,8 +268,6 @@ Christopher bowed.
 
 “哦？请坐如何？这儿很清静。不碍事，草坪上的人听不见您。您要告诉我的，是什么事？”他话里的热络收敛了几分。
 
----
-
 ===Original===
 
 Christopher drew off his gloves unhurriedly. In all things he imitated Roxhythe. From his finger he slipped the King’s ring and pushed it across the table to Mr. Cherrywood.
@@ -309,8 +283,6 @@ Cherrywood picked it up, glanced at it, and rose. His manner underwent a change.
 切里伍德拾起指环，瞥了一眼，站起身来。他的态度陡然一变。
 
 “容我片刻，先生！”他走到窗前，把窗关上了。“您是从陛下驾前来的？”
-
----
 
 ===Original===
 
@@ -336,8 +308,6 @@ Christopher extricated the two dispatches from his coat. He handed the smaller t
 
 克里斯托弗从外套里取出那两份公文，把小的那份递给切里伍德。切里伍德拆开封缄，把信纸在面前摊开。读罢，他颇为异样地打量着克里斯托弗。
 
----
-
 ===Original===
 
 “Oh! May I have the dispatch﻿—for Monmouth?”
@@ -358,8 +328,6 @@ Christopher gave it to him. He felt relieved that it was out of his hands at las
 
 “回信自会给你。恕我片刻！”他把两份文书一并揣进怀里，匆匆出去了。
 
----
-
 ===Original===
 
 Christopher picked up the King’s ring and put it on his finger. He felt an odd thrill at wearing it.
@@ -375,8 +343,6 @@ Presently Cherrywood returned. He gave Christopher a sealed packet.
 一位绶带繁多、衣饰雅致的绅士打窗前走过，好奇地朝屋里张望。同行另一位绅士扮相愈发讲究，也朝里凝视片刻，随即一耸肩，两人走远了。克里斯托弗听见他用法语说了句什么。
 
 不多时，切里伍德回来了，交给克里斯托弗一只封缄好的信袋。
-
----
 
 ===Original===
 
@@ -402,8 +368,6 @@ Cherrywood sat down.
 
 切里伍德坐了下来。
 
----
-
 ===Original===
 
 “Ah! Well?”
@@ -427,8 +391,6 @@ Cherrywood sat down.
 “他是个密探，”克里斯托弗叮咛一句。
 
 “我自会当心，我向您担保。就这些吗？”
-
----
 
 ===Original===
 
@@ -458,8 +420,6 @@ Cherrywood followed him to the door.
 
 “哦，还是有的！大多数荷兰人都打仗去了，您明白的。”
 
----
-
 ===Original===
 
 “I see,” said Christopher. “I am glad that we ceased war on Holland.”
@@ -488,8 +448,6 @@ Cherrywood favoured him with another hard stare.
 
 “哦！你侍奉的是罗克斯海斯。有意思，有意思！”
 
----
-
 ===Original===
 
 Christopher was not desirous of meeting Milward again, and he arranged to leave the town early next morning. He was both annoyed and disgusted when his enemy walked into the Setting Sun inn while he was at dinner.
@@ -513,8 +471,6 @@ Milward espied him and came to sit at his table.
 “不住那儿，”克里斯托弗说。“您呢？”
 
 “哦，哪里！我住的是”——他顿了一顿——“奥兰治旗。”
-
----
 
 ===Original===
 
@@ -540,8 +496,6 @@ Christopher disbelieved him on the spot.
 
 “为什么偏从那时起？”
 
----
-
 ===Original===
 
 “Why? Blister me, you’re a pretty young innocent!”
@@ -566,8 +520,6 @@ Milward shook his head. He took a long drink.
 
 米尔沃德摇了摇头，端起杯子长长饮了一大口。
 
----
-
 ===Original===
 
 “You puzzle me, you know,” he said.
@@ -588,8 +540,6 @@ Two lackeys stood before the thick curtain that shut off the library. Christophe
 
 两名小厮立在那道遮隔书房的厚重帷幔前。克里斯托弗挥手叫他们拉开。
 
----
-
 ===Original===
 
 “Sir,” expostulated one. “His Majesty is within, visiting my lord.”
@@ -605,8 +555,6 @@ Reluctantly the man held back the curtain. Christopher walked in.
 “我知道，”克里斯托弗说。
 
 那人老大不情愿地掀住了帷幔。克里斯托弗走了进去。
-
----
 
 ===Original===
 
@@ -632,8 +580,6 @@ Roxhythe turned his head. It was characteristic of him that he showed no surpris
 
 “你来得正是时候，克里斯。”
 
----
-
 ===Original===
 
 Charles laughed again.
@@ -657,8 +603,6 @@ The King took it. Roxhythe was contemplating Christopher with amusement.
 “我有幸禀告陛下：使命已经圆满完成。”他把信袋呈给查理。
 
 国王接了过去。罗克斯海斯正饶有兴味地端详着克里斯托弗。
-
----
 
 ===Original===
 
@@ -684,8 +628,6 @@ Christopher held it to his lips as long as he dared.
 
 “陛下——陛下——”他哽住了。
 
----
-
 ===Original===
 
 “Tell me,” said Charles, “is there aught I can do for you?”
@@ -706,8 +648,6 @@ Roxhythe regarded the trees outside.
 
 罗克斯海斯望着窗外的树木。
 
----
-
 ===Original===
 
 “You are sure?” persisted Charles. “I would do aught that was within my power to do.”
@@ -727,8 +667,6 @@ Roxhythe regarded the trees outside.
 “那么，我们盼着在白厅见你。罗克斯海斯务必要带你来。”
 
 “陛下厚赐殊荣。”克里斯托弗起身，朝爵爷那边望了一眼。
-
----
 
 ===Original===
 
@@ -758,8 +696,6 @@ Roxhythe regarded the trees outside.
 
 “陛下尽管放心，我必定把他照料得妥妥帖帖，”克里斯托弗说。
 
----
-
 ===Original===
 
 It was not until after dinner that he was alone with Roxhythe. When the wine was before them and the servants had left the room, my lord leaned back in his chair.
@@ -783,8 +719,6 @@ It was not until after dinner that he was alone with Roxhythe. When the wine was
 “哦？后来呢？”
 
 “您决计猜不着我在那儿遇见了谁！”
-
----
 
 ===Original===
 
@@ -810,8 +744,6 @@ It was not until after dinner that he was alone with Roxhythe. When the wine was
 
 “怎么说？”爵爷又给自己斟满一杯。
 
----
-
 ===Original===
 
 “He was very boisterous﻿—by the way, sir, he knows now why we went to Holland in ’68.”
@@ -836,8 +768,6 @@ It was not until after dinner that he was alone with Roxhythe. When the wine was
 
 “翻来覆去都是这一路话。他问我是不是替国王当差送信，还说正等着‘这么一档子事’。他似乎认定我受了法国人的雇。他还说我叫他捉摸不透。”
 
----
-
 ===Original===
 
 “The sun must have affected his brain.”
@@ -852,13 +782,11 @@ It was not until after dinner that he was alone with Roxhythe. When the wine was
 
 “定是日头晒坏了他的脑子。”
 
-“看着也差不多。他古怪得很。他告诉我，他如今知道你是个何等样人了。他提起 1670 年，还放声大笑。他惊讶极了，怪我怎么竟然‘不知道’。我只能猜想，他是染上了哈考特那种毛病。您还记得当年他们怎样疑心您吗？”
+“看着也差不多。他古怪得很。他告诉我，他如今知道您是个何等样人了。他提起 1670 年，还放声大笑。他惊讶极了，怪我怎么竟然‘不知道’。我只能猜想，他是染上了哈考特那种毛病。您还记得当年他们怎样疑心您吗？”
 
 “记得。一群蠢货。”
 
 “我看米尔沃德比他们哪个都蠢。甩掉他，我可松快极了。”
-
----
 
 ===Original===
 
@@ -884,8 +812,6 @@ Roxhythe sipped his wine.
 
 “胜过一切，”克里斯托弗朴实地答道。
 
----
-
 ===Original===
 
 “So you would never join certain of our respected friends in their machinations behind the country’s back?”
@@ -909,8 +835,6 @@ Roxhythe sipped his wine.
 “嗳，先生，我一笑置之！您那伤天害理的勾当！哦，是啊，爵爷！”
 
 “可倘若他们的猜疑是真的呢：那又如何？”他直直望进克里斯托弗清澈的双眼。
-
----
 
 ===Original===
 

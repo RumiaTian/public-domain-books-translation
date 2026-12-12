@@ -55,13 +55,13 @@ He repeated the gesture and said, “Lie down here.”
 ===Chinese===
 我伫立不动。
 
-他又比了一遍手势，说道：“躺到这里来。”
+他又比了一遍手势，说道：「躺到这里来。」
 
-“我不躺。”我说。
+「我不躺。」我说。
 
-“可正是在这块石头上，”他说，“你将领受死亡的福分。”
+「可正是在这块石头上，」他说，「你将领受死亡的福分。」
 
-“先杀了我！”我声色俱厉地说，端起了步枪。
+「先杀了我！」我声色俱厉地说，端起了步枪。
 
 ===Original===
 The Chief Pauper was puzzled at this. The others looked on quietly, thinking it probably a debate about some punctilio. Suddenly he seemed struck with an idea.
@@ -74,7 +74,7 @@ At this the chief of them﻿—namely, the nightmare hag﻿—led Almah to the n
 ===Chinese===
 首席赤贫者对此大惑不解。其余的人静观不动，只道这多半是在争执什么礼数细节。
 
-“是了，是了，”他说，“先来女的。这样更好。”
+「是了，是了，」他说，「先来女的。这样更好。」
 
 说着他便向阿尔玛走去，对那些老妪吩咐了几句。
 
@@ -91,7 +91,7 @@ All this was the work of but a few moments. And now as I stood there holding Alm
 
 枪响之后，先是片刻深沉的寂静，随后五十万民众爆发出一阵狂乱而骤起的呼号——那整片人海从千万张口中迸出辨不清字句的咆哮，积聚起来，汇成一声浩大的霹雳，訇然震发，沿着一层层梯台街滚出回声，又远远滚荡开去，余音不绝。那像大瀑布的怒吼，像众水的轰鸣；那一大群人的声浪令我一时畏缩。畏缩间我朝下一望，目睹了一幅同那震慑我的声浪同样可怖的景象。在那数不清的人海之中，没有一个人不在动；所有人都朝金字塔挤来，仿佛朝着一个共同的中心。四面八方都是仰起的面孔汇成的茫茫人海，一直铺到目力尽头。人人都在剧烈的骚动里，仿佛全被同一个冲动附了体，这冲动驱赶他们向我涌来。眼见这幅光景，我只想到一件事：我便是他们怒火所集的目标，他们正怀着同一种狂怒向我扑来，要为梦魇老妪的被杀，向我、也向阿尔玛复仇泄恨。
 
-这一切都不过是一瞬之间的事。此时我抱着阿尔玛立在那里——惊骇、绝望，却又决绝而镇定——又察觉到一重更为迫近的危险。步枪一响，坛顶上的人全都扑倒，脸贴了地，我正是从他们身上冲过去，到了阿尔玛身边。可这时他们渐渐爬起来了，老妪们抬起那具尸首，赤贫者们围拢过来，喊着“穆特！穆特！”（Mut！mut！——死了！死了！），连声惊叹。随后他们一齐把那双双污浊昏花的眼睛转向我，呆立在那里，仿佛惊得僵住了。终于，人群中猛冲出一个非要挨近我不可的人。正是首席赤贫者。他手里仍握着那柄修长的献祭之刀。他一言不发，径直朝我扑来；他来势之中，我看见他眼里的杀机。我没有等他，端起步枪，把第二筒的弹药整个轰在他脸上。他倒下去，成了一堆血肉狼藉、焦黑的东西，死了。
+这一切都不过是一瞬之间的事。此时我抱着阿尔玛立在那里——惊骇、绝望，却又决绝而镇定——又察觉到一重更为迫近的危险。步枪一响，坛顶上的人全都扑倒，脸贴了地，我正是从他们身上冲过去，到了阿尔玛身边。可这时他们渐渐爬起来了，老妪们抬起那具尸首，赤贫者们围拢过来，喊着「穆特！穆特！」（Mut！mut！——死了！死了！），连声惊叹。随后他们一齐把那双双污浊昏花的眼睛转向我，呆立在那里，仿佛惊得僵住了。终于，人群中猛冲出一个非要挨近我不可的人。正是首席赤贫者。他手里仍握着那柄修长的献祭之刀。他一言不发，径直朝我扑来；他来势之中，我看见他眼里的杀机。我没有等他，端起步枪，把第二筒的弹药整个轰在他脸上。他倒下去，成了一堆血肉狼藉、焦黑的东西，死了。
 ===Original===
 As the second report thundered out it drowned all other sounds, and was again followed by an awful silence. I looked around. Those on the pyramid﻿—paupers and hags﻿—had again flung themselves on their faces. On the square below the whole multitude were on their knees, with their heads bowed down low. The silence was more oppressive than before; it was appalling﻿—it was tremendous! It seemed like the dread silence that precedes the more awful outburst of the hurricane when the storm is gathering up all its strength to burst with accumulated fury upon its doomed victim.
 
@@ -110,7 +110,7 @@ Now those on the pyramid began to rise, and soon all were on their feet. Cries b
 
 At this it suddenly became plain to me that the danger of death had passed away; that these people no longer regarded me as a victim, but rather as some mighty being﻿—some superior, perhaps supernatural power, who was to be almost worshipped. Hence these prostrations, these words, these cries, these looks. All these told me that the bitterness of death had passed away. At this discovery there was, for a moment, a feeling of aversion and horror within me at filling such a position; that I, a weak mortal, should dare to receive adoration like this; and I recoiled at the thought: yet this feeling soon passed; for life was at stake﻿—not my own merely, but that of Almah; and I was ready now to go through anything if only I might save her: so, instead of shrinking from this new part, I eagerly seized upon it, and at once determined to take advantage of the popular superstition to the utmost.
 ===Chinese===
-这时坛上的人渐渐起身，不多时全都站起来了。呼喊从他们中间迸发出来。人人都望着我们，却绝无半点敌意；那册宁像是敬畏与崇拜，这些情愫在呼喊中表露无遗；在那些呼喊里，我能清楚分辨出这样一些字眼：“阿普·拉姆！”（Ap Ram，雷霆之父！）“莫塞尔·阿南·瓦科塞克！”（Mosel anan wacosek，云与黑暗之主！）“索佩特·穆特！”（Sopet Mut，死亡之判官！）这些呼喊传给了下面的人。争斗停止了。所有人站着加入呼喊，最近的先接上，随即传遍那万千大众，带着雷鸣般的回响，远远近近反复震荡。
+这时坛上的人渐渐起身，不多时全都站起来了。呼喊从他们中间迸发出来。人人都望着我们，却绝无半点敌意；那毋宁像是敬畏与崇拜，这些情愫在呼喊中表露无遗；在那些呼喊里，我能清楚分辨出这样一些字眼：「阿普·拉姆！」（Ap Ram，雷霆之父！）「莫塞尔·阿南·瓦科塞克！」（Mosel anan wacosek，云与黑暗之主！）「索佩特·穆特！」（Sopet Mut，死亡之判官！）这些呼喊传给了下面的人。争斗停止了。所有人站着加入呼喊，最近的先接上，随即传遍那万千大众，带着雷鸣般的回响，远远近近反复震荡。
 
 这一来我恍然大悟：死亡的危局已经过去了；这些人不再拿我当祭品，而是把我当作某种威严的存在——某种高超的、或许超自然的力量，几乎要加以崇拜了。因此才有这些匍匐，这些言辞，这些呼喊，这些目光。这一切都告诉我，死亡的苦味已经过去了。悟出这一点时，我心中一度生出反感与恐怖，恶心于身居这样一个位置——我，一个软弱的凡人，竟敢领受这样的崇拜；这念头令我畏缩。可这感觉随即消散；因为性命交关——不只是我自己的，更是阿尔玛的；如今只要能救她，无论什么我都甘愿做去：于是我非但不规避这个新角色，反而热切地一把抓住它，当即打定主意，要把民众的迷信利用到极处。
 ===Original===
@@ -122,11 +122,11 @@ At this the paupers all fell prostrate, and cried out to me to give them the ble
 ===Chinese===
 远处，在群山峰脊之上，我望见了太阳那轮金色的边沿，光明从那里沛然流泻，放出长长的荣耀光芒，如一道明亮的光涛漫过整个国土。我指着那轮辉煌的天体，向赤贫者们、向所有离得最近的人高声喊道：
 
-“我是阿塔莫尔，光明之人！我来自光明之地！我是雷霆之父，云与黑暗之主；是死亡之判官！”
+「我是阿塔莫尔，光明之人！我来自光明之地！我是雷霆之父，云与黑暗之主；是死亡之判官！」
 
 这话一出，赤贫者们尽数拜伏在地，喊叫着求我把死亡的福分赐给他们。
 
 ===Original===
 I made no answer, but leading Almah to the edge of the pyramid, told her to fire the pistol. A million eyes were fixed on us. She held up the pistol and fired. Immediately after, I fired both barrels of the rifle; and as the reports rang out and the smoke cleared away, I heard a mighty murmur, and once more beheld all prostrate. Upon this I hurriedly loaded again, and waited for further revelations. All the time I could not help wondering at the effect produced by the rifle now, in comparison with the indifference with which it had been regarded at my first arrival in the country. I could not account for it, but supposed that the excitement of a great religious festival and the sudden death of the Chief Pauper and the Chief Hag had probably deeply impressed them. In the midst of these thoughts the whole multitude arose; and once more there came to my ears the universal uproar of innumerable cries, in the midst of which I could hear the words, “*Ap Ram!*” “*Mosel anan wacosek!*” “*Sopet Mut!*”
 ===Chinese===
-我不作回答，只把阿尔玛领到金字塔的坛边，叫她开枪。百万双眼睛注视着我们。她举起手枪，开了火。紧接着，我把步枪两筒齐发；枪声鸣响、硝烟散尽之际，我听见一阵宏大的嗡喃，又见众人尽皆拜伏。于是我急忙再度装弹，静候进一步的启示。这中间我始终不免暗暗称奇：当初我初到此地之时，他们对这步枪何等漠然处之，如今它所生的效验却一至于此。我解释不来，只能猜想，盛大宗教节典的亢奋，加上首席赤贫者与首席老妪的暴死，多半给了他们极深的震动。正自思量，整个人群站了起来；又一次，无数呼喊汇成的鼎沸声浪传入我耳中，其中我能听见那些字眼：“阿普·拉姆！”“莫塞尔·阿南·瓦科塞克！”“索佩特·穆特！”
+我不作回答，只把阿尔玛领到金字塔的坛边，叫她开枪。百万双眼睛注视着我们。她举起手枪，开了火。紧接着，我把步枪两筒齐发；枪声鸣响、硝烟散尽之际，我听见一阵宏大的嗡喃，又见众人尽皆拜伏。于是我急忙再度装弹，静候进一步的启示。这中间我始终不免暗暗称奇：当初我初到此地之时，他们对这步枪何等漠然处之，如今它所生的效验却一至于此。我解释不来，只能猜想，盛大宗教节典的亢奋，加上首席赤贫者与首席老妪的暴死，多半给了他们极深的震动。正自思量，整个人群站了起来；又一次，无数呼喊汇成的鼎沸声浪传入我耳中，其中我能听见那些字眼：「阿普·拉姆！」「莫塞尔·阿南·瓦科塞克！」「索佩特·穆特！」

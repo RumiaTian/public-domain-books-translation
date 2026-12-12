@@ -7,7 +7,8 @@ T. B. Smith walked into his outer office.
 “Any news of Barr?”
 
 ===Chinese===
-T·B·史密斯走进外间办公室。
+
+T. B. 史密斯走进外间办公室。
 “普雷瑟斯顿先生有消息吗？”他问。
 “没有，先生。”回答如此。
 “巴尔有消息吗？”
@@ -19,8 +20,9 @@ T. B. clicked his lips impatiently.
 “Detective-sergeant Grey, sir,” was the reply. “You know we traced him as far as Pinham Heights. After that he seems to have been lost sight of.”
 
 ===Chinese===
+
 “没有，先生。”
-T·B·不耐烦地咂了咂嘴。
+T. B. 不耐烦地咂了咂嘴。
 “谁在盯这件事？”
 “侦探警士格雷，先生。”对方答道，“您知道，我们追到平厄姆高地就断了线。打那以后，他似乎失踪了。”
 
@@ -31,9 +33,10 @@ T. B. bit his lips.
 “I can understand Mr. Pretherston going,” he said, “but what has happened to Barr?”
 
 ===Chinese===
-“汉普郡、苏塞克斯和萨里郡的警察局长都通知了吗？”T·B·问。
+
+“汉普郡、苏塞克斯和萨里郡的警察局长都通知了吗？”T. B. 问。
 “都通知了，先生。”警官说，“当地警队正在搜查。”
-T·B·咬住了嘴唇。
+T. B. 咬住了嘴唇。
 “普雷瑟斯顿先生出走，我能理解。”他说，“可巴尔出了什么事？”
 
 ===Original===
@@ -43,9 +46,10 @@ There were other anxious enquirers. Moya Felton had called that morning. Sir Ral
 “What do I want the gang for?” demanded Sir Ralph wrathfully. “Will the government give me £2,800,000 for them? The gang can go to the devil so far as I am concerned. I want the gold.”
 
 ===Chinese===
+
 他的下属非常识趣，一个解释也不给。
 着急打听的还大有人在。莫亚·费尔顿那天上午来过。拉尔夫爵士两度造访总部——不过他的焦虑是否真与迈克尔·普雷瑟斯顿的安危有关，大可存疑。
-“我想迈克尔会找到那伙人的。”T·B·说，“只是要追回黄金，恐怕就晚了。”
+“我想迈克尔会找到那伙人的。”T. B. 说，“只是要追回黄金，恐怕就晚了。”
 “我要那伙人干什么？”拉尔夫爵士怒气冲冲地质问，“政府会为那伙人赔我 2,800,000 镑吗？依我看，那伙人爱下地狱下地狱去。我要的是金子。”
 
 ===Original===
@@ -55,9 +59,10 @@ There were other anxious enquirers. Moya Felton had called that morning. Sir Ral
 “When shall I hear anything?” asked the truculent baronet.
 
 ===Chinese===
-“两样你也许都落空。”T·B·说，“不管怎样，拉尔夫爵士，迈克尔·普雷瑟斯顿正冒着性命危险替你追回财产，你总该觉得欣慰吧。”
+
+“两样你也许都落空。”T. B. 说，“不管怎样，拉尔夫爵士，迈克尔·普雷瑟斯顿正冒着性命危险替你追回财产，你总该觉得欣慰吧。”
 “他干这个不是拿了薪水吗？”拉尔夫爵士质问，“这不就是警察的差事吗？老天！总监，听上去倒像普雷瑟斯顿干了什么了不得的大事！我天天都在冒险。”
-“你要是看得见我的心思，”T·B·史密斯温和地说，“就会明白你正在冒今天最大的一次险。我劝你回家去，先把心气放平了。”
+“你要是看得见我的心思，”T. B. 史密斯温和地说，“就会明白你正在冒今天最大的一次险。我劝你回家去，先把心气放平了。”
 “我什么时候能听到信儿？”气势汹汹的从男爵问。
 
 ===Original===
@@ -151,9 +156,10 @@ At that moment help came in the shape of Moya. She nodded coolly to Sir Ralph an
 “If father is responsible he will bear his share,” said the girl, “but it is not by any means certain that he is responsible, is it, papa?”
 
 ===Chinese===
+
 “哪壶不开提哪壶。”那人呻吟道。
 “我不是故意刺你。谁都有难处，只是有人扛得勇敢些，有人差些罢了。就算这些钱全丢了，也毁不了你。你自己知道，你富得流油。”
-“我认损就没完。”拉尔夫爵士死咬着，“你父亲必须出他那一份。”
+“我绝不认这笔损失。”拉尔夫爵士死咬着，“你父亲必须出他那一份。”
 “父亲要是有责任，他会出他那一份。”姑娘说，“可他有没有责任，还远说不上呢，对吧，爸爸？”
 
 ===Original===
@@ -295,7 +301,8 @@ Ralph swung round.
 “I will.”
 
 ===Chinese===
-“我不止担一半。”勋爵大人说，“我出二十万镑，把责任全认下来。”
+
+“我不止担一半。”勋爵大人说，“只要你出二十万镑，我就把责任全认下来。”
 拉尔夫霍地转过身。
 “你肯？”他不敢相信。
 “我肯。”

@@ -44,8 +44,9 @@ For a moment I was submerged, and then a vagary of the Titan that had seized me 
 Even in the immensity of interstellar space I had never felt more helpless nor more hopeless than I did at that moment on the storm-lashed sea of an unknown world, surrounded by darkness and chaos and what terrible creatures of this mysterious deep I could not even guess. I was lost! Even if my comrades knew of the disaster that had overwhelmed me, they were helpless to give me aid. No boat could live in that sea, as Kiron had truly reminded us, and no swimmer could breast the terrific onslaught of those racing, wind-driven mountains of water that might no longer be described by so puny a word as wave.
 
 ===Chinese===
-我踏出到主甲板上的那一刻，『索法尔号』被一架巨浪抬上浪尖，随即船首朝下扎进浪后那水的深渊，甲板向前倾斜到几乎四十五度角。我脚下湿滑的板子毫无着力之处，我无助地向前滑出近五十英尺才煞住下坠。随即船首扎进又一座山一般的浪，一堵水墙从船头扫到船尾，把我卷起，无助地在那浪尖上翻滚。
-有一阵子我被没入水中，随后那攫住我的巨人之手一个古怪的劲儿，把我的头托出了水面，我看见『索法尔号』在五十英尺外翻滚颠簸。
+
+我踏出到主甲板上的那一刻，「索法尔号」被一架巨浪抬上浪尖，随即船首朝下扎进浪后那水的深渊，甲板向前倾斜到几乎四十五度角。我脚下湿滑的板子毫无着力之处，我无助地向前滑出近五十英尺才煞住下坠。随即船首扎进又一座山一般的浪，一堵水墙从船头扫到船尾，把我卷起，无助地在那浪尖上翻滚。
+有一阵子我被没入水中，随后那攫住我的巨人之手一个古怪的劲儿，把我的头托出了水面，我看见「索法尔号」在五十英尺外翻滚颠簸。
 即便在星际太空的无垠之中，我也从未像此刻在这未知世界风暴肆虐的海上这般无助、这般无望过——四围是黑暗与混沌，这神秘深海里藏着何等可怖的生灵，我连猜都猜不出。我完了！即便战友们知晓了我所遭的灾，他们也无力相救。这样的海，没有小船活得下来——基隆说得不假——也没有哪个泅水者能迎面顶住那些飞驰的、风催的、山一般的水头之猛攻；那水头已不能再用「浪」这等微不足道的字眼来描摹了。
 
 ===Original===
@@ -78,9 +79,10 @@ The tall waves, lifting me high, afforded me for brief instants vantage points f
 My own efforts, coupled with the fury of the gale driving me shoreward, brought me rapidly to the point where I should presently be seized by the infuriated seas and hurled upon the bombarded rocks that reared their jagged heads bleakly above the swirling waters of each receding comber.
 
 ===Chinese===
+
 有人说念头便是实物；可念头并非一切。无论我把活着想得多么有利，我知道我还须为此做点什么。我眼前的处境没有半分得救之机；唯有海岸能给我生路；于是我朝海岸奋力游去。离岸越近，脑子里掠过的念头越多，其中有些全不相干；可有些相干，葬礼祷文便是其一。此时想这个并不惬意，可我们并不能总管得住自己的念头；不过，「生之中有死」一句似乎恰合我处境。把它略一拧，我便得了些带着希望之芽的东西——死之中有生。也许——
 那些高浪把我高高托起，在短短的瞬间给我一个高处，使我能望见前方那片死亡——而我正要在其中寻生。那海岸线就近看来，已不只是一条犬牙交错、白沫翻滚的连线；可细节仍看不清，因每次只容我瞥一眼，便又被掼入一处水的深渊之底。
-我自己的力气，加上狂风把我朝岸上推的凶猛，使我迅速到了这样的地步：不久我便要被激怒的海攫住、砸向那些受炮轰的礁石——它们嶙峋的头阴森森地从每一道退去的碎浪的旋水里探出。
+我自己的力气，加上狂风把我朝岸上推的凶猛，使我迅速到了这样的地步：不久我便要被激怒的海攫住、砸向那些饱受浪击的礁石——它们嶙峋的头阴森森地从每一道退去的碎浪的旋水里探出。
 
 ===Original===
 A great wave lifted me upon its crest and carried me forward—the end had come! With the speed of a race horse it swept me toward my doom; a welter of spume engulfed my head; I was twisted and turned as a cork in a whirlpool; yet I struggled to lift my mouth above the surface for an occasional gasp of air; I fought to live for a brief moment longer, that I might not be dead when I was dashed by the merciless sea against the merciless rocks—thus dominating is the urge to live.
@@ -107,15 +109,17 @@ A little river tumbled down the canyon’s bottom to empty into the cove; pale v
 I could only assume that in the event her abductors had brought her to this shore their landing must have been made farther along the coast to my right, which was the direction from which the *Sofal* had been moving. With only this slight and unsatisfactory clue, I started immediately to scale the side of the canyon and commence my search.
 
 ===Chinese===
+
 一条小河顺着峡谷底部奔下、注入海湾；淡紫色的草，缀着蓝的紫的花，沿着河缘、爬满山坡。有的树干是红的，光滑润泽如漆。有的树干是天蓝的。在狂风中鞭打着的是那同样诡奇的树叶——天芥菜紫、淡紫、紫罗兰诸色——正是这些色使韦帕贾的森林在我眼中那般不似人间。然而景色虽美而奇，却不能令我全神贯注。命运一个离奇的把戏把我抛上了这片海岸，而我所信，杜阿雷必定也被带到了这里；此刻我唯一的心思便是趁这侥幸之机，去寻她、救她。
-我只能假定，若劫持她的人也把她带到了这片海岸，他们登陆之处定在我右方更远的海岸上——那正是『索法尔号』驶来的方向。仅凭这一丝聊胜于无的线索，我便立即着手攀上峡谷侧壁，开始搜寻。
+我只能假定，若劫持她的人也把她带到了这片海岸，他们登陆之处定在我右方更远的海岸上——那正是「索法尔号」驶来的方向。仅凭这一丝聊胜于无的线索，我便立即着手攀上峡谷侧壁，开始搜寻。
 
 ===Original===
 At the summit I paused a moment to survey the surrounding country and get my bearings. Before me stretched a rolling tableland, tree-dotted and lush with grass, and beyond that, inland, rose a range of mountains, vague and mysterious along the distant horizon. My course lay to the east, along the coast (I shall use the earthly references to points of compass); the mountains were northward, toward the equator. I am assuming of course that I am in the southern hemisphere of the planet. The sea was south of me. I glanced in that direction, looking for the *Sofal*; there she was, far out and moving toward the east. Evidently my orders were being carried out, and the *Sofal* was lying off shore waiting for calm weather that would permit a landing.
 Now I turned my steps toward the east. At each elevation I stopped and scanned the tableland in all directions, searching for some sign of those I sought. I saw signs of life, but not of human life. Herbivorous animals grazed in large numbers upon the flower-starred violet plain. Many that were close enough to be seen plainly appeared similar in form to earthly animals, but there was none exactly like anything I had ever seen on earth. Their extreme wariness and the suggestion of speed and agility in their conformations suggested that they had enemies; the wariness, that among these enemies was man; the speed and agility, that swift and ferocious carnivores preyed upon them.
 
 ===Chinese===
-到了山顶，我停了片刻，打量四野，认清方向。在我眼前是一片起伏的台地，树木点缀、水草丰美，台地之外、更往内陆，是一道山脉，在遥远的地平线上朦胧而神秘。我的路线朝东，沿海岸而行（方位我权用地球的说法）；山脉在北，朝赤道方向。当然，我假定自己处在这颗星球的南半球。海在我南。我朝那方向望，寻『索法尔号』；它在那里，在远处、正向东移。显然我的命令正在被执行，『索法尔号』停泊近海，等候平静得能登陆的天气。
+
+到了山顶，我停了片刻，打量四野，认清方向。在我眼前是一片起伏的台地，树木点缀、水草丰美，台地之外、更往内陆，是一道山脉，在遥远的地平线上朦胧而神秘。我的路线朝东，沿海岸而行（方位我权用地球的说法）；山脉在北，朝赤道方向。当然，我假定自己处在这颗星球的南半球。海在我南。我朝那方向望，寻「索法尔号」；它在那里，在远处、正向东移。显然我的命令正在被执行，「索法尔号」停泊近海，等候平静得能登陆的天气。
 此刻我转身向东而行。每一处高处我都停下，向台地四面扫视，寻我所寻之人的踪迹。我见到生命的迹象，却不是人的迹象。成群的食草动物在那缀满花的紫色平原上吃草。许多离得近、看得清的，形貌酷似地球的兽类，可没有一种与我曾在地球上见过的完全相同。它们那极度的机警、身形所暗示的迅捷与灵巧，暗示它们是有敌人的；那机警暗示，敌人之中有人；那迅捷与灵巧暗示，迅速而凶猛的食肉兽以它们为食。
 
 ===Original===
@@ -152,7 +156,8 @@ Three of the *klangan* lay motionless upon the turf behind their barrier, appare
 Scattered about among the trees and behind rocks were the bodies of fully a dozen hairy savages who had fallen before the fire of the *klangan*, but, while Duare’s defenders had taken heavy toll of the enemy, the outcome of the unequal battle could have been only the total destruction of the *klangan* and Duare had it lasted much longer.
 
 ===Chinese===
-与他们对峙的，是十来个毛茸茸、像人的怪物，躲在树后岩后，用投石器朝被围的六人掷石，或用比弓还粗陋的弓射出粗陋的箭。那些野人与克兰甘一边互掷器物，一边互骂互嘲；我从远处听见的，便是这些声响与克兰甘手枪短促之声混在一起。
+
+与他们对峙的，是十来个毛茸茸、像人的怪物，躲在树后岩后，用投石器朝被围的六人掷石，或用更为粗陋的弓射出粗陋的箭。那些野人与克兰甘一边互掷器物，一边互骂互嘲；我从远处听见的，便是这些声响与克兰甘手枪短促之声混在一起。
 三个克兰甘一动不动地躺在他们掩体后的草皮上，看来已死。余下的克兰甘与杜阿雷蹲着，手持手枪，守着他们的位置与性命。野人每当三人中有一人露出身体任何部位超过那岩石胸墙，便直接把石弹朝他们砸去；至于箭，他们朝天射，好让箭落到掩体后面。
 树间、岩后，散落着足足一打毛茸茸野人的尸首——他们都倒在克兰甘的火力之下；可杜阿雷的守卫者虽叫敌人付出了惨重代价，这场众寡悬殊之战若再拖下去，结局便只能是克兰甘与杜阿雷的全军覆没。
 
@@ -222,11 +227,12 @@ Her lip curled in scorn. “When the *kloonobargan* attacked us, they fled.”
 This word, by way of parenthesis, is an interesting example of the derivation of an Amtorian substantive. Broadly, it means savages; literally, it means hairy men. In the singular, it is *nobargan*. *Gan* is man; *bar* is hair. *No* is a contraction of *not* (with), and is used as a prefix with the same value that the suffix *y* has in English; therefore *nobar* means hairy, *nobargan*, hairy man. The prefix *kloo* forms the plural, and we have *kloonobargan* (hairy men), savages.
 
 ===Chinese===
+
 「克兰甘为何不曾也弃你而去？」
 「他们受命保护我。他们所知的不过听上峰之命而已，再者，他们爱打仗。既无多少头脑、又无想象力，他们是极好的兵。」
 「我不明白，他们见败局已定，为何不飞离险地、把你一同带走。那样便能保所有人无虞。」
 「待他们确信这一点时，已经太迟了。」她解释，「他们若从我掩体后起身，必被克卢诺巴甘的弹丸所毁。」
-这个词，顺便说一句，是阿姆托名词派生的一个有趣例子。它广义意为野人；字面意为毛人。其单数为 *nobargan*。*gan* 是「人」；*bar* 是「毛」。*no* 是 *not*（带有）的缩约，作前缀用，作用与英语后缀 y 相当；故 *nobar* 意为「多毛的」，*nobargan* 意为「毛人」。前缀 *kloo* 表复数，于是有了 *kloonobargan*（毛人们），即野人。
+这个词，顺便说一句，是阿姆托名词派生的一个有趣例子。它广义意为野人；字面意为毛人。其单数为诺巴甘（nobargan）。*gan* 是「人」；*bar* 是「毛」。*no* 是 *not*（带有）的缩约，作前缀用，作用与英语后缀 y 相当；故 *nobar* 意为「多毛的」，诺巴甘（nobargan）意为「毛人」。前缀 *kloo* 表复数，于是有了克卢诺巴甘（kloonobargan，意为「毛人们」），即野人。
 
 ===Original===
 After determining that the four *klangan* were dead, Duare, the remaining *angan*, and I started down the river toward the ocean. On the way Duare told me what had occurred on board the *Sofal* the preceding night, and I discovered that it had been almost precisely as Gamfor had pictured it.
@@ -238,7 +244,8 @@ After determining that the four *klangan* were dead, Duare, the remaining *angan
 “They said that they thought that the country was Noobol,” she replied, “but they were not positive. The Thorans have agents in Noobol who are fomenting discord in an attempt to overthrow the government. There are several of these in a city on the coast, and it was Moosko’s intention to search for this city, where he was certain that he would find friends who would be able to arrange transportation for himself, Vilor, and me to Thora.”
 
 ===Chinese===
-确认那四个克兰甘俱已死后，杜阿雷、剩下的那个安甘与我便顺河朝海而去。一路上杜阿雷对我讲了昨夜『索法尔号』上发生的事，我发现几乎与甘福尔所推测的分毫不差。
+
+确认那四个克兰甘俱已死后，杜阿雷、剩下的那个安甘与我便顺河朝海而去。一路上杜阿雷对我讲了昨夜「索法尔号」上发生的事，我发现几乎与甘福尔所推测的分毫不差。
 「他们带你同走，所图为何？」我问。
 「维洛尔想要我。」她答。
 「而穆斯科不过是想逃？」
@@ -329,11 +336,12 @@ To amuse her, I did as she requested; and walking beside her I devoured her with
 On either side of the canyon, through which the river emptied into the ocean, were lofty cliffs. That on the west side, and nearer us, was the higher, and to this I made my way, accompanied by Duare and the *angan*. The ascent was steep, and most of the way I found it, or made it, necessary to assist Duare, so that often I had my arm about her as I half carried her upward.
 
 ===Chinese===
+
 「那我可以么，杜阿雷？」我问。
 她摇摇头，我想是略带伤感。「不，那时也不可。」她答，「你永不可对我言爱而不犯罪；我亦不可听而不犯罪，因我是『君』之女。」
 「也许我们干脆什么都不说更稳当。」我闷闷地说。
 「噢，不，我们说罢。」她央道，「跟我说说你那所谓的奇异故土。」
-为哄她开心，我依其所请；走在她身畔，我用眼睛贪婪地凝视她，直到我们终于到了海边。我远远望见『索法尔号』，如今便须设法弄一个能给它发信号的计策出来。
+为哄她开心，我依其所请；走在她身畔，我用眼睛贪婪地凝视她，直到我们终于到了海边。我远远望见「索法尔号」，如今便须设法弄一个能给它发信号的计策出来。
 峡谷两岸——河水经此注入大海——皆是高耸的悬崖。西岸那座离我们更近、也更高，我便由杜阿雷与那安甘陪同，朝它走去。上攀之路陡峭，大半程我觉得——或有意为之——有必要扶杜阿雷一把，于是常常手臂揽着她、半抱半扶地把她往上带。
 
 ===Original===
@@ -342,9 +350,10 @@ At the summit of the cliff I hastily gathered dead wood and leaves with the assi
 A high sea was still running that would have precluded the landing of a small boat, but we had the *angan*, and if the *Sofal* were to draw in more closely to shore, he could easily transport us to her deck one at a time. However, I hesitated to risk Duare in the attempt while the ship was at its present considerable distance from shore, as what wind there was would have been directly in the face of the *angan*.
 
 ===Chinese===
+
 起初我怕她可能反感这般贴近；可她不曾，在几处相当平、她无须相助之地，我虽仍揽着她，她也未抽身、也未显出对这亲昵的恼意。
-到了崖顶，我在那安甘相助下急急拾了枯枝败叶，不多时我们便有一堆信号火向空中送起一道烟柱。风已减弱，烟直升到崖顶之上很高处才散。我确信它定会被『索法尔号』上的人看见，可它会不会被正确解读，我便不得而知了。
-海上仍是大浪，小船无法登陆，可我们有那安甘；若『索法尔号』再近些，他便能轻易地把我们一个一个送到它甲板上。然而，船此刻离岸尚远，我不愿冒险让杜阿雷去试，因仅有的那点风正迎面吹着安甘。
+到了崖顶，我在那安甘相助下急急拾了枯枝败叶，不多时我们便有一堆信号火向空中送起一道烟柱。风已减弱，烟直升到崖顶之上很高处才散。我确信它定会被「索法尔号」上的人看见，可它会不会被正确解读，我便不得而知了。
+海上仍是大浪，小船无法登陆，可我们有那安甘；若「索法尔号」再近些，他便能轻易地把我们一个一个送到它甲板上。然而，船此刻离岸尚远，我不愿冒险让杜阿雷去试，因仅有的那点风正迎面吹着安甘。
 
 ===Original===
 From the summit of this cliff we could overlook the cliff on the east side of the canyon, and presently the *angan* called my attention to something in that direction. “Men are coming,” he said.
@@ -353,10 +362,11 @@ Now indeed it became imperative that we attract the attention of the *Sofal* imm
 Whether or not the *Sofal* had seen our signal, it was evident that the party of men approaching must have; and I could not but believe that, attracted by it, they were coming to investigate. Constantly they were drawing nearer, and as the minutes passed we saw that they were armed men of the same race as the Vepajans.
 
 ===Chinese===
+
 从这崖顶我们可俯瞰峡谷东岸的悬崖，不久那安甘唤我注意那方向。「有人来了。」他说。
 我立时便看见了他们，可他们仍太远，我辨不出是谁，纵然在远处我也确信，他们与攻击杜阿雷和克兰甘的野人并非同族。
-此刻当真十万火急，我们须立时引起『索法尔号』的注意；为此我在第一堆火之后隔一段又点了两堆，好叫船上无论何人都一目了然：这确是信号，而非偶然失火或篝火。
-无论『索法尔号』可曾看见我们的信号，那伙逼近之人显然看见了；我不由得相信，他们正是被它引来探看的。他们不断逼近，随着分钟过去，我们看清他们是武装之人，与韦帕贾人同族。
+此刻当真十万火急，我们须立时引起「索法尔号」的注意；为此我在第一堆火之后隔一段又点了两堆，好叫船上无论何人都一目了然：这确是信号，而非偶然失火或篝火。
+无论「索法尔号」可曾看见我们的信号，那伙逼近之人显然看见了；我不由得相信，他们正是被它引来探看的。他们不断逼近，随着时间一分一秒过去，我们看清他们是武装之人，与韦帕贾人同族。
 
 ===Original===
 They were still some distance away when we saw the *Sofal* change her course and point her bow toward shore. Our signal had been seen, and our comrades were coming to investigate; but would they be in time? For us it was a thrilling race. The wind had sprung up again and the sea was rising once more. I asked the *angan* if he could breast the gale, for I had determined to send Duare off at once if I received a favorable reply.
@@ -364,9 +374,10 @@ They were still some distance away when we saw the *Sofal* change her course and
 We watched the *Sofal* plunging and wallowing in the rising sea as it forged steadily closer, and we watched the men drawing near with equal certainty. There was no doubt in my mind as to which would reach us first; my only hope now was that the *Sofal* could lessen the distance in the meantime sufficiently so that it would be safe for the *angan* to attempt to carry Duare to her.
 
 ===Chinese===
-他们尚有一段距离时，我们见『索法尔号』改了航向、船首朝岸。我们的信号被看见了，战友们前来探看；可他们赶得及么？于我们这是一场惊心动魄的赛跑。风又起了，海也再涨。我问那安甘能否迎风而上，因我已决意：若他答得肯定，便立时送杜阿雷走。
+
+他们尚有一段距离时，我们见「索法尔号」改了航向、船首朝岸。我们的信号被看见了，战友们前来探看；可他们赶得及么？于我们这是一场惊心动魄的赛跑。风又起了，海也再涨。我问那安甘能否迎风而上，因我已决意：若他答得肯定，便立时送杜阿雷走。
 「我一个人能，」他说，「可我若再带一个，我怕不能。」
-我们望着『索法尔号』在越涨越高的海里颠簸挣扎、稳步逼近，又望着那些人以同样的笃定逼近。哪一方先到，我心下并无疑念；我此刻唯一的盼望，是『索法尔号』在此期间能把距离缩到足够近，近得让安甘能放心尝试把杜阿雷送上它。
+我们望着「索法尔号」在越涨越高的海里颠簸挣扎、稳步逼近，又望着那些人以同样的笃定逼近。哪一方先到，我心下并无疑念；我此刻唯一的盼望，是「索法尔号」在此期间能把距离缩到足够近，近得让安甘能放心尝试把杜阿雷送上它。
 
 ===Original===
 Now the men had reached the summit of the cliff on the opposite side of the canyon, and here they halted and observed us while carrying on a discussion of some nature.
@@ -379,12 +390,13 @@ Down the canyon side they came now. We watched them swim the river and cross to 
 He started to obey, but Duare drew away from him. “I will not go,” she said quietly. “I will not leave you here alone!”
 
 ===Chinese===
+
 此刻那些人已到了峡谷对岸的崖顶，他们在此停下、一面打量我们、一面商议着什么。
 「维洛尔与他们在一处！」杜阿雷突然叫道。
 「还有穆斯科。」我补充，「我现在也看见他们两个了。」
 「我们怎么办？」杜阿雷叫道，「噢，万不可叫他们再得着我！」
 「他们不会。」我向她保证。
-此刻他们正从峡谷侧壁下来。我们看着他们游过河、来到我们所立悬崖的脚下。我们看着『索法尔号』缓缓地朝岸挪。我走到崖边，俯瞰那些上攀之人。他们已到了半途。随后我回到杜阿雷与安甘身边。
+此刻他们正从峡谷侧壁下来。我们看着他们游过河、来到我们所立悬崖的脚下。我们看着「索法尔号」缓缓地朝岸挪。我走到崖边，俯瞰那些上攀之人。他们已到了半途。随后我回到杜阿雷与安甘身边。
 「我们不能再等了。」我说，随即对安甘道，「带上君君女，飞到船上去。船如今近了些；你能做到；你 *必须* 做到！」
 他起步欲从，可杜阿雷却从他身边退开。「我不去，」她平静地说，「我不留你一人在此！」
 

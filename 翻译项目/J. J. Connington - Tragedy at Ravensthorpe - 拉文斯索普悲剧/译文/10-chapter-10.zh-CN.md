@@ -64,9 +64,9 @@ He laid out three enlarged photographs on the desk before Sir Clinton; then, bel
 
 “This represents the thumbprint from the sword, or whatever you call it,” said the Inspector. “Also prints of the two middle fingers of the right hand, found on the weapon. The second print of the pair shows identical fingerprints from a different source. The thumbprints in the two cases are not exactly alike, because you get only the edge of the thumb marked in the grip of a sword, whereas the other specimen gives a full imprint. But I think you’ll find they’re the same. I’ve measured them, too. You can see that the thumb pattern is a loop type, quite different from Foss’s prints; and there’s a trace of a tiny scar at the edge of the thumb in both these prints. I’d like you to compare them carefully, sir.”
 ===Chinese===
-“好，”克林顿爵士说。“『约翰说了：就是这么回事。』手枪这一节，咱们心里有数了。请接着往下。”
+“好，”克林顿爵士说。“‘约翰说了：就是这么回事。’手枪这一节，咱们心里有数了。请接着往下。”
 
-“那把手枪我查验过了，”探长接着说。“弹匣满装着子弹，枪膛里还额外有一发；可依我看，它近来到没开过。”
+“那把手枪我查验过了，”探长接着说。“弹匣满装着子弹，枪膛里还额外有一发；可依我看，它近来倒没开过。”
 
 “来看下一对印痕，”克林顿爵士提议。
 
@@ -209,7 +209,7 @@ Sir Clinton had the knack of leaving no ill-feelings in his subordinates. By an 
 ===Chinese===
 克林顿爵士的神色一时严峻起来；可那层阴影几乎立刻便从他脸上褪去了。
 
-“探长，这案子在我看来，属于那种『一人计短、二人计长』的题目。我要是把心里想的和盘托给你，你难免事事都照我的路子看；那咱们就白白丢了两个人各自独立动脑的好处。咱们把事实归拢到一处、把各自的解释分开来揣着，办事才更有指望。”
+“探长，这案子在我看来，属于那种‘一人计短、二人计长’的题目。我要是把心里想的和盘托给你，你难免事事都照我的路子看；那咱们就白白丢了两个人各自独立动脑的好处。咱们把事实归拢到一处、把各自的解释分开来揣着，办事才更有指望。”
 
 郡警察局长这番话的口气，很把探长受挫的火气抚平了几分，何况他也掂出了克林顿爵士话里的分量。
 
@@ -395,7 +395,7 @@ Sir Clinton ignored the Inspector’s last sentence.
 
 Sir Clinton put the subject aside.
 ===Chinese===
-“是。可眼下这桩案子里的『这儿』，又指哪儿呢？”阿玛代尔顺着上司的口吻问。“我料他是躲在附近什么地方。换了谁，深陷在这么一桩凶案里”——他顿了一顿——“或者误杀案里，慌了神，都会这么办。”
+“是。可眼下这桩案子里的‘这儿’，又指哪儿呢？”阿玛代尔顺着上司的口吻问。“我料他是躲在附近什么地方。换了谁，深陷在这么一桩凶案里”——他顿了一顿——“或者误杀案里，慌了神，都会这么办。”
 
 克林顿爵士只当没听见探长那后半句。
 
@@ -424,13 +424,13 @@ You put it down as murder?”
 
 所犯何罪，何人所为，作于何时何地，
 
-如何施行，怀着何种动机，何人同谋？
+如何施行，怀着何种动机，何人同谋？”
 
 “你把它归为谋杀？”
 
-“或者误杀，”阿玛代尔纠正道。“反正『何时』『如何』『何地』，咱们是知道了的。”
+“或者误杀，”阿玛代尔纠正道。“反正‘何时’‘如何’‘何地’，咱们是知道了的。”
 
-“咱们知道吗？”克林顿爵士应道。“那是说你自个儿。『何时』和『何地』，我还不怎么有把握；至于『如何』，在我这儿仍是一团漆黑的谜。我的意思是，”他补了一句，“就法律证据而论。”
+“咱们知道吗？”克林顿爵士应道。“那是说你自个儿。‘何时’和‘何地’，我还不怎么有把握；至于‘如何’，在我这儿仍是一团漆黑的谜。我的意思是，”他补了一句，“就法律证据而论。”
 
 ===Original===
 The Inspector was about to say something further when a knock at the door was heard and a constable appeared in answer to Sir Clinton’s summons.
@@ -441,7 +441,7 @@ The Chief Constable ordered the keeper to be admitted.
 
 “Well, Mold, what’s your trouble?” he inquired, when the man appeared.
 ===Chinese===
-探长正要再说什么，门外传来叩门声，应克林顿爵士的传唤，进来一名警士。
+探长正要再说什么，门外传来叩门声，应克林顿爵士的传唤，进来一名警员。
 
 “雷文索普的总看管人想见您，克林顿爵士，您要能赏他一会儿工夫的话。他说有要紧事。”
 
@@ -512,11 +512,11 @@ Sir Clinton pricked up his ears.
 ===Chinese===
 “后来呢？”克林顿爵士追问。
 
-“我一瞧身边一个人没有，说实话，心里有点发毛。凭空一声枪响，像是打虚空里来的，没有一点来由。说实话，先生，我立马就想起小珍妮·希钦（Jennie Hitchin）近来逢人便讲的那桩『黑人』的事……”
+“我一瞧身边一个人没有，说实话，心里有点发毛。凭空一声枪响，像是打虚空里来的，没有一点来由。说实话，先生，我立马就想起小珍妮·希钦（Jennie Hitchin）近来逢人便讲的那桩‘黑人’的事……”
 
 克林顿爵士竖起了耳朵。
 
-“那个『黑人』，莫尔德，请容后再讲。先说说你当时做了些什么。”
+“那个‘黑人’，莫尔德，请容后再讲。先说说你当时做了些什么。”
 
 ===Original===
 “Well, sir, I searched about. The moon was clear of clouds and the place was just an open glade. The shot had come from quite near by, as I said. But when I hunted I could find nothing. There wasn’t a track in the dew on the grass. My own tracks showed up in the moonlight as clear as clear. There wasn’t anyone hiding in the old ruin; I went through and around it twice. There wasn’t a sound; for the shot had frightened the owl. I found nothing. And yet I’d take my oath that shot was fired not more than ten or a dozen yards away from me.”
@@ -533,7 +533,7 @@ Sir Clinton pricked up his ears.
 
 “没有，先生。”
 
-“唔！就这么些？好，说说你提到的那个『黑人』吧。”
+“唔！就这么些？好，说说你提到的那个‘黑人’吧。”
 
 ===Original===
 Mold seemed rather ashamed.
@@ -548,7 +548,7 @@ Mold evidently decided to take the plunge, though obviously he regretted having 
 
 “嗐，那不过是娃娃家的闲话，克林顿爵士。我不该提的。”
 
-“只要是异乎寻常的，莫尔德，『娃娃家的闲话』我也乐意听。”
+“只要是异乎寻常的，莫尔德，‘娃娃家的闲话’我也乐意听。”
 
 莫尔德分明横下心要说了，尽管看得出，他懊悔不该提起这桩事。
 
@@ -680,6 +680,6 @@ In a few minutes the Inspector came back with the number and Sir Clinton rang up
 
 “It hasn’t, evidently,” was all that Sir Clinton thought it necessary to say. There seemed to be no reason for admitting the Inspector into the secret of the Ravensthorpe quarrels.
 ===Chinese===
-“我听见您告诉他，他弟弟失踪了，”探长说。“我还当这一下，总够把他立刻叫回来的。”
+“我听见您告诉他，他哥哥失踪了，”探长说。“我还当这一下，总够把他立刻叫回来的。”
 
 “显然没有，”克林顿爵士觉得说这一句就够了。雷文索普那几场争吵的内情，似乎没有道理让探长也知晓。

@@ -34,9 +34,9 @@ Has it ever been your lot, reader, to be persecuted by a pretty woman who thinks
 Once she dared to address me, so that she could boast to David that I had spoken to her. I was in the Kensington Gardens, and she asked would I tell her the time please, just as children ask, and forget as they run back with it to their nurse. But I was prepared even for this, and raising my hat I pointed with my staff to a clock in the distance. She should have been overwhelmed, but as I walked on listening intently, I thought with displeasure that I heard her laughing.
 
 ===Chinese===
-读者啊，你可曾有过这样的遭遇：被一位漂亮女人纠缠不休，而她毫无根据地认定你正为无望的迷恋而憔悴？我这几年便一直被这位心地善良、品行端正的玛丽（Mary）那不合时宜的同情追着不放。我们在街上擦肩而过时，这个可怜的糊涂虫便收敛了她的快活劲儿，仿佛在被她伤害过的人面前走得太高兴是一件丢脸的事。这时候，她的裙摆窸窣作响，像是在低声安慰我；她的手臂像善解人意的翅膀，恨不得把我变成像大卫那样的小男孩。我还隐约察觉到她心中一种可怕的得意——等她走过去了我才回过味来，那得意像一声隐隐约约的挑衅：眼睛说"你永远不行"，鼻子说"你怎么还不上？"，嘴巴说"我倒挺希望你试试的"——这就是我和玛丽擦肩而过时她的肖像。
+读者啊，你可曾有过这样的遭遇：被一位漂亮女人纠缠不休，而她毫无根据地认定你正为无望的迷恋而憔悴？我这几年便一直被这位心地善良、品行端正的玛丽·A——（Mary A—）那不合时宜的同情追着不放。我们在街上擦肩而过时，这个可怜的糊涂虫便收敛了她的快活劲儿，仿佛在被她伤害过的人面前走得太高兴是一件丢脸的事。这时候，她的裙摆窸窣作响，像是在低声安慰我；她的手臂像善解人意的翅膀，恨不得把我变成像大卫那样的小男孩。我还隐约察觉到她心中一种可怕的得意——等她走过去了我才回过味来，那得意像一声隐隐约约的挑衅：眼睛说"你永远不行"，鼻子说"你怎么还不上？"，嘴巴说"我倒挺希望你试试的"——这就是我和玛丽擦肩而过时她的肖像。
 
-有一次她竟敢主动和我说话，好向大卫吹嘘我跟她说过话。当时我在肯辛顿花园（Kensington Gardens）里，她就像小孩子问时间那样，请我告诉她几点了，然后跑回去跟保姆说的时候就忘掉了。但我对这一手早有防备，我举起帽子，用伞柄指了指远处的一座钟。她本该感激涕零才对，可我边走边竖着耳朵听，不满地发觉她在笑。
+有一次她竟敢主动和我说话，好向大卫吹嘘我跟她说过话。当时我在肯辛顿花园（Kensington Gardens）里，她就像小孩子问时间那样，请我告诉她几点了，然后跑回去跟保姆说的时候就忘掉了。但我对这一手早有防备，我举起帽子，用伞柄指了指远处的一座钟。她本该无地自容才对，可我边走边竖着耳朵听，不满地发觉她在笑。
 
 ===Original===
 Her laugh is very like David's, whom I could punch all day in order to hear him laugh. I dare say she put this laugh into him. She has been putting qualities into David, altering him, turning him forever on a lathe since the day she first knew him, and indeed long before, and all so deftly that he is still called a child of nature. When you release David's hand he is immediately lost like an arrow from the bow. No sooner do you cast eyes on him than you are thinking of birds. It is difficult to believe that he walks to the Kensington Gardens; he always seems to have alighted there: and were I to scatter crumbs I opine he would come and peck. This is not what he set out to be; it is all the doing of that timid-looking lady who affects to be greatly surprised by it. He strikes a hundred gallant poses in a day; when he tumbles, which is often, he comes to the ground like a Greek god; so Mary A— has willed it. But how she suffers that he may achieve! I have seen him climbing a tree while she stood beneath in unutterable anguish; she had to let him climb, for boys must be brave, but I am sure that, as she watched him, she fell from every branch.
@@ -126,7 +126,7 @@ He told her, and I understand that she pretended to be indignant. When I pass he
 
 "这么说玛丽二十六了！我说大卫，她可不年轻了。告诉她，等她五十二的时候我要去亲她。"
 
-他告诉了她，我听说她假装很生气。如今我在街上遇见她，她就噘嘴。显然是在为我们的会面做准备。我还听说，她说等我五十二的时候她就不会那么在乎我了——意思是那时候她就不漂亮了。女人对美真是懂得太少了。一个精神矍铄的老太太，完全可以是世上最美的风景。我承认，让我倾倒的从来不是年轻姑娘，而是她们的母亲。每次我刚要坠入情网，就忽然发现自己更喜欢她妈妈。真的，我只要看到一个有几分姿色的年轻女子，就忍不住去盘算她到了——比如说——五十二岁时会是什么样子。哦，你们这些神秘的姑娘，等你们到了五十二，我们就能看清你们了；到那时你们不得不走到台前。如果嘴巴变得酸刻，那是你们的错：你们年轻时遮掩的所有刻薄都在脸上聚拢了。但是那些美好的念头、温柔的举止和被遗忘的善意也留在那里，像晚香玉一样在暮年绽放。
+他告诉了她，我听说她假装很生气。如今我在街上遇见她，她就噘嘴。显然是在为我们的会面做准备。我还听说，她说等她五十二的时候我就不会那么看重她了——意思是那时候她就不漂亮了。女人对美真是懂得太少了。一个精神矍铄的老太太，完全可以是世上最美的风景。我承认，让我倾倒的从来不是年轻姑娘，而是她们的母亲。每次我刚要坠入情网，就忽然发现自己更喜欢她妈妈。真的，我只要看到一个有几分姿色的年轻女子，就忍不住去盘算她到了——比如说——五十二岁时会是什么样子。哦，你们这些神秘的姑娘，等你们到了五十二，我们就能看清你们了；到那时你们不得不走到台前。如果嘴巴变得酸刻，那是你们的错：你们年轻时遮掩的所有刻薄都在脸上聚拢了。但是那些美好的念头、温柔的举止和被遗忘的善意也留在那里，像月见草一样在暮年绽放。
 
 ===Original===
 Is it not strange that, though I talk thus plainly to David about his mother, he still seems to think me fond of her? How now, I reflect, what sort of bumpkin is this, and perhaps I say to him cruelly: "Boy, you are uncommonly like your mother."
@@ -172,7 +172,7 @@ You can't think how little David looked as we entered the portals of the club.
 
 等大卫见到阿喀琉斯，我知道会发生什么。这孩子会拉住英雄的手，管他叫爸爸，然后把他拽到某个圆池（Round Pond）去。
 
-有一天，大卫大约五岁，我给他寄了这样一封信："亲爱的大卫：你要是真想知道这一切是怎么开始的，今天来俱乐部跟我一起吃块牛排好吗？"
+有一天，大卫大约五岁，我给他寄了这样一封信："亲爱的大卫：你要是真想知道这一切是怎么开始的，今天来俱乐部跟我一起吃块肉排好吗？"
 
 玛丽——我后来发现她拆阅了大卫所有的信——同意了，而且还毫无疑问地叮嘱他注意看发生了什么事，好回来讲给她听，因为她虽然好奇，自己却不知道这一切是怎么开始的。我暗自好笑，猜她期待的是什么浪漫故事。
 
@@ -222,7 +222,7 @@ I noticed that she had sometimes other letters to post, but that the posting of 
 Then there was her ring, of which she was as conscious as if it rather than she was what came gaily down the street. She felt it through her glove to make sure that it was still there. She took off the glove and raised the ring to her lips, though I doubt not it was the cheapest trinket. She viewed it from afar by stretching out her hand; she stooped to see how it looked near the ground; she considered its effect on the right of her and on the left of her and through one eye at a time. Even when you saw that she had made up her mind to think hard of something else, the little silly would take another look.
 
 ===Chinese===
-还有她的戒指。她对那枚戒指的在意程度，仿佛不是她本人而是戒指在街上快活地走路。她隔着抚摸它，确认它还在。她摘下手套，把戒指举到唇边——尽管我敢打赌那是最便宜的小首饰。她伸出手臂从远处端详它；弯下腰看它贴近地面是什么效果；从右边看看，从左边看看，再用一只眼睛单独审视它的样子。哪怕你明明看到她已经打定主意去想点别的事情了，这个小傻瓜还是忍不住再看上一眼。
+还有她的戒指。她对那枚戒指的在意程度，仿佛不是她本人而是戒指在街上快活地走路。她隔着手套摸了摸它，确认它还在。她摘下手套，把戒指举到唇边——尽管我敢打赌那是最便宜的小首饰。她伸出手臂从远处端详它；弯下腰看它贴近地面是什么效果；从右边看看，从左边看看，再用一只眼睛单独审视它的样子。哪怕你明明看到她已经打定主意去想点别的事情了，这个小傻瓜还是忍不住再看上一眼。
 
 ===Original===
 I give anyone three chances to guess why Mary was so happy.
@@ -234,7 +234,7 @@ I give anyone three chances to guess why Mary was so happy.
 No and no and no. The reason was simply this, that a lout of a young man loved her. And so, instead of crying because she was the merest nobody, she must, forsooth, sail jauntily down Pall Mall, very trim as to her tackle and ticketed with the insufferable air of an engaged woman. At first her complacency disturbed me, but gradually it became part of my life at two o'clock with the coffee, the cigarette, and the liqueur. Now comes the tragedy.
 
 ===Chinese===
-不、不、不。原因很简单：一个粗里粗气的年轻男人爱上了她。所以，她非但没有因为自己不过是个无名小卒而哭泣，反倒趾高气扬地沿帕尔马尔街（Pall Mall）走过去，穿戴齐整，浑身散发着未婚女人那种叫人受不了的得意劲儿。起初她的自满让我心烦，但渐渐地，它成了我下午两点喝咖啡、抽香烟、品利口酒生活的一部分。现在，悲剧来了。
+不、不、不。原因很简单：一个粗里粗气的年轻男人爱上了她。所以，她非但没有因为自己不过是个无名小卒而哭泣，反倒趾高气扬地沿帕尔马尔街（Pall Mall）走过去，穿戴齐整，浑身散发着订了婚的女人那种叫人受不了的得意劲儿。起初她的自满让我心烦，但渐渐地，它成了我下午两点喝咖啡、抽香烟、品利口酒生活的一部分。现在，悲剧来了。
 
 ===Original===
 Thursday is her great day. She has from two to three every Thursday for her very own; just think of it: this girl, who is probably paid several pounds a year, gets a whole hour to herself once a week. And what does she with it? Attend classes for making her a more accomplished person? Not she. This is what she does: sets sail for Pall Mall, wearing all her pretty things, including the blue feathers, and with such a sparkle of expectation on her face that I stir my coffee quite fiercely. On ordinary days she at least tries to look demure, but on a Thursday she has had the assurance to use the glass door of the club as a mirror in which to see how she likes her engaging trifle of a figure today.
@@ -360,7 +360,7 @@ She was crying outright, and he was holding both her hands. It was a disgraceful
 As I sat there watching that old play David plucked my sleeve to ask what I was looking at so deedily; and when I told him he ran eagerly to the window, but he reached it just too late to see the lady who was to become his mother. What I told him of her doings, however, interested him greatly; and he intimated rather shyly that he was acquainted with the man who said, "*Haw-haw-haw.*" On the other hand, he irritated me by betraying an idiotic interest in the two children, whom he seemed to regard as the hero and heroine of the story. What were their names? How old were they? Had they both hoops? Were they iron hoops, or just wooden hoops? Who gave them their hoops?
 
 ===Chinese===
-我坐在那里看着那出老戏时，大卫拽着我的袖子，问我看得那么入神在看什么；我告诉他后，他急切地跑到窗边，可他到得太晚，没能看到那位即将成为他母亲的女士。不过，我对她行踪的讲述让他很感兴趣；他羞涩地表示他认识那个说"哈—哈—哈"的人。另一方面，他对那两个孩子流露出一种愚蠢的兴趣，这让我十分恼火——他似乎把他们当成了故事的男女主角。他们叫什么名字？多大了？都有铁圈吗？是铁圈还是木圈？谁给他们的铁圈？
+我坐在那里看着那出老戏时，大卫拽着我的袖子，问我看得那么入神在看什么；我告诉他后，他急切地跑到窗边，可他到得太晚，没能看到那位即将成为他母亲的女士。不过，我对她行踪的讲述让他很感兴趣；他羞涩地表示他认识那个说"哈哈哈"的人。另一方面，他对那两个孩子流露出一种愚蠢的兴趣，这让我十分恼火——他似乎把他们当成了故事的男女主角。他们叫什么名字？多大了？都有铁圈吗？是铁圈还是木圈？谁给他们的铁圈？
 
 ===Original===
 "You don't seem to understand, my boy," I said tartly, "that had I not dropped that letter, there would never have been a little boy called David A——." But instead of being appalled by this he asked, sparkling, whether I meant that he would still be a bird flying about in the Kensington Gardens.
@@ -378,7 +378,7 @@ David knows that all children in our part of London were once birds in the Kensi
 Children in the bird stage are difficult to catch. David knows that many people have none, and his delight on a summer afternoon is to go with me to some spot in the Gardens where these unfortunates may be seen trying to catch one with small pieces of cake.
 
 ===Chinese===
-鸟儿阶段的孩子很难捉到。大卫知道很多人捉不到鸟儿，他在一个夏日午后最大的乐趣，就是带我去花园里某个地方，看那些不幸的人试图用小块蛋糕捉鸟。
+鸟儿阶段的孩子很难捉到。大卫知道很多人一个孩子也没有，他在一个夏日午后最大的乐趣，就是带我去花园里某个地方，看那些不幸的人试图用小块蛋糕捉鸟。
 
 ===Original===
 That the birds know what would happen if they were caught, and are even a little undecided about which is the better life, is obvious to every student of them. Thus, if you leave your empty perambulator under the trees and watch from a distance, you will see the birds boarding it and hopping about from pillow to blanket in a twitter of excitement; they are trying to find out how babyhood would suit them.
@@ -506,7 +506,7 @@ When they had left the street I examined the house leisurely, and a droll house 
 
 随你怎么想吧；但我得告诉你，我戴上帽子，五分钟后就看到玛丽和她的丈夫从那栋房子里走了出来——我算准了那座花园属于那栋房子。你说我聪明不聪明？
 
-他们走后，我从容地打量了一番那栋房子，那真是一栋滑稽的房子。从正面看，它好像只有一扇门和一扇窗，不过训练有素的眼睛能在上方发现另一扇窗，那是某个房间的气窗——按照玛丽的夸张作风，她大概会把自己的卧室叫作"套房"。这栋锡盒般的房子两边都是高楼，后来我才知道，这里曾经是一条通往后面花园的通道。这栋一层半的房子是廉价搭建的，我该说是木匠而非泥瓦匠的手艺，整体效果就像一辆色彩鲜艳的货车，在穿越通道时永远地卡住了。
+他们走后，我从容地打量了一番那栋房子，那真是一栋滑稽的房子。从正面看，它好像只有一扇门和一扇窗，不过训练有素的眼睛能在上方发现另一扇窗，那是某个房间的气窗——按照玛丽的夸张作风，她大概会把那间屋子叫作她的卧室。这栋锡盒般的房子两边都是高楼，后来我才知道，这里曾经是一条通往后面花园的通道。这栋一层半的房子是廉价搭建的，我该说是木匠而非泥瓦匠的手艺，整体效果就像一辆色彩鲜艳的货车，在穿越通道时永远地卡住了。
 
 ===Original===
 The low houses of London look so much more homely than the tall ones that I never pass them without dropping a blessing on their builders, but this house was ridiculous; indeed it did not call itself a house, for over the door was a board with the inscription "This space to be sold," and I remembered, as I rang the bell, that this notice had been up for years. On avowing that I wanted a space, I was admitted by an elderly, somewhat dejected looking female, whose fine figure was not on scale with her surroundings. Perhaps my face said so, for her first remark was explanatory.
@@ -572,11 +572,11 @@ I really thought that I was safe this time, for could I not see the drawers with
 
 "不过，"我说，"这间客厅一定花了不少钱吧。"
 
-"全是她自己弄的，"我的新朋友答道，语气中满是不屑。
+"全是她自个儿倒腾的，"我的新朋友答道，语气中满是不屑。
 
 "可是这绿色的地板，染得这么漂亮——"
 
-"滚油，"她说，脸上掠过一丝诚实的羞愧，"再加一先令的油漆。"
+"滚油，"她说，脸上掠过一丝诚实的羞愧，"外加一先令买来的漆。"
 
 "那些地毯——"
 
@@ -664,7 +664,7 @@ I would have turned away from it, had not an inscription on the picture drawn me
 
 "危险的女人，"我打了个寒战说道，随即开始打量壁炉架上方的一幅画。那是一幅男人的肖像画，令我心生好感，因为它有画框。
 
-"她的一个朋友，"我的向导告诉我，"但我从没见过他。"
+"她的一个朋友，"我的向导告诉我，"可我压根儿没见过他。"
 
 我本想转身走开，但画上的一行题字吸引了我。那是女士的笔迹，上面写着："我们亲爱的无名者的想象肖像。"这是画我的吗？我无法告诉你，我突然变得多么感兴趣。
 
@@ -706,19 +706,19 @@ I looked at the maid, but her face was expressionless. "Put it back," I said, as
 
 多好、多贴心的姑娘啊，没让我头顶秃掉。
 
-"我见过她对着那幅画飞吻，"女仆说。
+"我亲眼瞧见她冲着那幅画飞吻呢，"女仆说。
 
 想想玛丽对着我飞吻！哦，多可爱的深情！
 
 呸！
 
-我正盯着那幅画，盘算着能在上面写句什么侮辱性的话，这时又听见了那个女人的声音。"我觉得她从很小的时候就认识他了，"她正说道，"因为这件东西是他送给她的。"
+我正盯着那幅画，盘算着能在上面写句什么侮辱性的话，这时又听见了那个女人的声音。"我寻思她打小娃那会儿就认得他了，"她正说道，"因为这玩意儿就是他送她的。"
 
 她跪在地上，从沙发底下拉出了那座玩具屋——它一直藏在那里。我立刻想到："我把那句侮辱的话塞进去好了。"但我没有这么做，我来告诉你为什么。因为这座迷人的小屋已被充满爱意的双手重新装饰过了——所有居民都穿上了新衣裳，家具上的油漆几乎还没干透。这座小小的玩具屋几乎已准备好再次投入使用了。
 
 我看了看女仆，但她面无表情。"放回去吧，"我说，为自己窥见了玛丽的小秘密而感到惭愧。我沮丧地离开了那栋房子，深信那个小家庭教师又把我勾住了。
 
-## IV / 第四章
+## IV / 夜景小品
 
 ===Original===
 
@@ -864,7 +864,7 @@ An oldish gentleman had opened the door and waved congratulations to my companio
 
 好了，你已经知道，那位小女家庭教师没有死。差十八分四点的时候，我们听见了大卫（David）翅膀的扑棱声。他至今还以此自夸，能把时辰说得一字不差，好像他生平做的第一件事就是看钟似的。
 
-一位上了年纪的先生开了门，向我的同伴挥手致意，那位立刻顶撞我，把我撞到墙上，低头犹豫了一秒钟，似乎在考虑要不要把我挑起来，然后便跑掉了。我慢慢跟过去。我和他握了握手，可这时候他已发出*哈哈哈*的笑声，那笑声实在令人厌恶，心中顿时升起一阵对他的厌恶，以及一股再次嘲弄玛丽·A——的强烈冲动。
+一位上了年纪的先生开了门，向我的同伴挥手致意，那位立刻顶撞我，把我撞到墙上，低头犹豫了一秒钟，似乎在考虑要不要把我挑起来，然后便跑掉了。我慢慢跟过去。我和他握了握手，可这时候他已发出"哈哈哈"的笑声，那笑声实在令人厌恶，心中顿时升起一阵对他的厌恶，以及一股再次嘲弄玛丽·A——的强烈冲动。
 
 "她现在才不会在乎你呢，"我对那家伙说；"我了解这种女人；她的智识（那是她与禽兽仅有的区别）发育得如此不完善，接下来三年她会为那个孩子发疯似的。她不再需要你了，我亲爱的先生；你就像一幅被涂掉的画。"
 
@@ -898,13 +898,13 @@ For a moment I failed to understand him. Then I said sourly: "Yes, all is right.
 
 "都好，"我回答着，一边一直在努力关上窗户。他出来无疑是出于一片好心，但我对他仍然一肚子火。
 
-"男孩还是女孩？"那颤颤巍巍的老先生带着不合体统的好奇追问。
+"男孩还是女孩？"那个老气横秋的家伙带着不合体统的好奇追问。
 
 "男孩，"我极为恼火地说。
 
 "好极了，"他大声说道，我想他还说了别的什么，但那时候我已经砰的一声把窗户关上了。
 
-## V / 第五章
+## V / 蒂莫西之争
 
 ===Original===
 
@@ -916,7 +916,7 @@ Mary's poor pretentious babe screamed continually, with a note of exultation in 
 
 蒂莫西（Timothy）之争
 
-玛丽（Mary）那可怜而自负的婴儿不停地尖叫，那喧嚣里竟带着几分得意的调子，仿佛他觉得自己是在投身于一场欢乐的盛宴。每当我走出那条街时，最后传入耳际的总是他那"啊——啊——啊——"的叫声，得意洋洋，仿佛那是某种前所未有的新鲜玩意儿，尽管他学会这声音不过是像鹦鹉学舌罢了。我对那女人毫无同情，只是暗暗叹道：可怜的丈夫！想想看，你儿子每次高兴，你都被蒙在鼓里。呸，真是一剂令人作呕的苦药。
+玛丽（Mary）那可怜而自负的婴儿不停地尖叫，那喧嚣里竟带着几分得意的调子，仿佛他觉得自己是在投身于一场欢乐的盛宴。每当我走出那条街时，最后传入耳际的总是他那"哈哈哈"的笑声，得意洋洋，仿佛那是某种前所未有的新鲜玩意儿，尽管他学会这声音不过是像鹦鹉学舌罢了。我对那女人毫无同情，只是暗暗叹道：可怜的丈夫！想想看，你儿子每次高兴，你都被蒙在鼓里。呸，真是一剂令人作呕的苦药。
 
 ===Original===
 
@@ -932,7 +932,7 @@ But will a male child do as much for his father? This remains to be seen, and so
 
 ===Chinese===
 
-但一个男孩能为父亲做到同样的事吗？这还有待观察。于是等了几个月之后，我决定给大卫（David）买一匹摇摆马。我的圣伯纳犬（St. Bernard）陪我同行，尽管我一直不太敢带他去玩具店——那些地方太容易让他兴奋了。此前我买的玩具总是给他的，我们又不敢对女售货员承认这一点，因此一进店铺我们俩都浑身不自在。我不知多少次告诉他最好别来，声色俱厉地宣布他不许来。他随即松开后腿——圣伯纳犬就是这样坐下的，发出一袋煤"咚"地砸在地上般的声响，然后把脑袋搁在前爪之间，透过那使他的眼神显得格外忧郁的红色眼睑凝望着我。他能这样盯上整整一个小时，眼都不眨一下，因为他知道迟早我会败下阵来。我的狗知道的东西很少，但他知道的那一点点，却懂得极其透彻。从我的寓所可以走一条后门溜出去，我有时轻手轻脚地走——但我忍不住回头望，他就在那里，那双眼睑哀伤地诉说着："您这样做对得起自己吗？"
+但一个男孩能为父亲做到同样的事吗？这还有待观察。于是等了几个月之后，我决定给大卫（David）买一匹摇摆马。我的圣伯纳犬（St. Bernard）陪我同行，尽管我一直不太敢带他去玩具店——那些地方太容易让他兴奋了。此前我买的玩具总是给他的，我们又不敢对女售货员承认这一点，因此一进店铺我们俩都浑身不自在。我不知多少次告诉他最好别来，声色俱厉地宣布他不许来。他随即松开后腿——圣伯纳犬就是这样坐下的，发出一袋煤"咚"地砸在地上般的声响，然后把脑袋搁在前爪之间，透过那使他的眼神显得格外忧郁的红色瞬膜凝望着我。他能这样盯上整整一个小时，眼都不眨一下，因为他知道迟早我会败下阵来。我的狗知道的东西很少，但他知道的那一点点，却懂得极其透彻。从我的寓所可以走一条后门溜出去，我有时轻手轻脚地走——但我忍不住回头望，他就在那里，那双红色瞬膜哀伤地诉说着："您这样做对得起自己吗？"
 
 ===Original===
 
@@ -1180,7 +1180,7 @@ Here is the appearance of purchaser as supplied at the Arcade:—looked like a m
 
 噢，玛丽，玛丽。
 
-这是拱廊方面提供的购买者外貌描述——像一位军人；高个子，深色皮肤，穿着颇为考究；漂亮的罗马鼻（确实如此），修剪整齐的灰色小胡子（根本不是灰的）；头发稀疏，精心地分散在头顶上，像小提琴的弦，仿佛是为了物尽其用（呸！）；坐之前用手帕掸了掸椅子，还有其他种种老处女式的做派（我倒想知道到底是什么）；彬彬有礼得令人厌烦，却不爱说话；一脸无聊相；年纪四十五岁上下（骗人）；身边跟着一条巨大的黄毛狗，眼睛有毛病。（他们总是把眼睑当成了眼病。）
+这是拱廊方面提供的购买者外貌描述——像一位军人；高个子，深色皮肤，穿着颇为考究；漂亮的罗马鼻（确实如此），修剪整齐的灰色小胡子（根本不是灰的）；头发稀疏，精心地分散在头顶上，像小提琴的弦，仿佛是为了物尽其用（呸！）；坐之前用手帕掸了掸椅子，还有其他种种老处女式的做派（我倒想知道到底是什么）；彬彬有礼得令人厌烦，却不爱说话；一脸无聊相；年纪四十五岁上下（骗人）；身边跟着一条巨大的黄毛狗，眼睛有毛病。（他们总是把瞬膜当成了眼病。）
 
 "你认识像这样的人吗？"玛丽的丈夫天真地问我。
 
@@ -1288,7 +1288,7 @@ It must seem monstrously cruel of me, but I was now quite lighthearted again. Ev
 I presume I would have chosen the easy way had time been given me, but fate willed that I should meet the husband on his homeward journey, and his first remark inspired me to a folly.
 
 ===Chinese===
-我想，如果时间允许的话，我大概会选择轻松的那条路，但命运偏偏要我在他回家的路上遇见他丈夫，而他的第一句话就引出了我的一个愚蠢举动。
+我想，如果时间允许的话，我大概会选择轻松的那条路，但命运偏偏要我在她丈夫回家的路上遇见了他，而他的第一句话就引出了我的一个愚蠢举动。
 
 ===Original===
 "How is Timothy?" he asked; and the question opened a way so attractive that I think no one whose dull life craves for colour could have resisted it.
@@ -1308,7 +1308,7 @@ The painter was so startled that he gave utterance to a very oath of pity, and I
 ===Chinese===
 画家吃了一惊，不由自主地发出了一声充满怜悯的惊呼，我自己也感到一阵下坠——因为在这些仓促说出的话语中，我的小男孩真的消失了；我对蒂莫西的所有美好幻想，所有为他遮挡玛丽嘲讽的努力，都呼啸着随风散去了。
 
-## VII / 第七章
+## VII / 蒂莫西的结局
 
 ===Original===
 
@@ -1372,7 +1372,7 @@ To show what was my state, take the case of the very gentleman-like man whom I d
 
 于是我在那家童装店附近鬼鬼祟祟地徘徊，暗暗嘲讽自己。最奇怪的是，到了三点钟，我回过头来想，如果两点半时我厚着脸皮冲进去，现在一切早就了结了。
 
-为了说明我当时的状况，不妨看看那位看上去极其绅士的人——我发觉他在目不转睛地盯着我（或者我是这样以为的），就在我的英勇接近店铺门口的那一刻。我佯装闲逛走开了，但回来时他还在那里，这似乎是确凿无疑的证据，证明他看穿了我的意图。我强压怒火，彬彬有礼地鞠了一躬，冷冰冰地说："先生，您比我先到。"
+为了说明我当时的状况，不妨看看那位看上去极其绅士的人——我发觉他在目不转睛地盯着我（或者我是这样以为的），就在我的英勇接近店铺门口的那一刻。我佯装闲逛走开了，但回来时他还在那里，这似乎是确凿无疑的证据，证明他看穿了我的意图。我强压怒火，彬彬有礼地鞠了一躬，冷冰冰地说："恕我眼拙，先生。"
 
 "请您原谅，"他说。我现在确信我的话是第一次引起了他的注意，但当时我满以为他的回答里暗藏着某种冒犯的意思。
 
@@ -1428,7 +1428,7 @@ Man and man! But he had been a good waiter once, so I pointed out the girl to hi
 
 他的目光立刻又搜寻起窗外，接着他激动地脱口而出："看在上帝的份上，先生，咱们都是男人，告诉我你有没有看到一个小姑娘在朝俱乐部窗户张望。"
 
-男人对男人！不过他曾是个好侍者，所以我把那女孩指给了他。她一看到威廉就跑到了帕尔购物街（Pall Mall）中央，不顾那些双轮马车（好几辆似乎从她身上碾过），意味深长地点了三次头，然后就消失了（大概是被担架抬走了）。她是个衣衫褴褛的小流浪儿，大约十岁，但似乎给威廉带来了宽慰。"感谢上帝！"他热切地说，而且品味极差。
+男人对男人！不过他曾是个好侍者，所以我把那女孩指给了他。她一看到威廉就跑到了帕尔马尔街（Pall Mall）中央，不顾那些双轮马车（好几辆似乎从她身上碾过），意味深长地点了三次头，然后就消失了（大概是被担架抬走了）。她是个衣衫褴褛的小流浪儿，大约十岁，但似乎给威廉带来了宽慰。"感谢上帝！"他热切地说，而且品味极差。
 
 ===Original===
 I was as much horrified as if he had dropped a plate on my toes. "Bread, William," I said sharply.
@@ -1492,7 +1492,7 @@ I saw surprise in his face, so I hurried on without waiting for an answer. "That
 
 "她到底得了什么该死的病？"
 
-"她一直体弱，但精神头足，您瞧，先生，她最近生了个小丫头——"
+"她打小就身子弱，可精气神儿足，您瞧，先生，她近来刚生了个小丫头——"
 
 "威廉，你放肆，"我说，但同时我意识到这位父亲可能对我有用。"你的宝宝怎么睡觉的，威廉？"我压低声音问，"她怎么醒来？你给她洗澡用什么？"
 
@@ -1522,11 +1522,11 @@ William came stealthily toward me. "Her temperature has gone down, sir," he said
 "To whom are you referring?" I asked coldly, and retired to the billiard-room, where I played a capital game.
 
 ===Chinese===
-那个厚颜无耻的家伙看起来简直想揍我。"在德鲁里巷（Drury Lane）附近，"他红着脸说，"但并不下等。而现在，"他呻吟道，"她害怕自己会死，而我却不在她身边握着她的手。"
+那个厚颜无耻的家伙看起来简直想揍我。"在德鲁里巷（Drury Lane）附近，"他红着脸说，"但并不下等。而现在，"他呻吟道，"她犯怵自个儿会咽了气，我却不在跟前攥着她的手。"
 
 "她不该说这种话。"
 
-"她从不说这些，先生。她总是装着感觉好多了。但我知道她早晨我出门时在想什么，因为她从床上望着我，我从门口望着她——哦，天哪，先生！"
+"她压根儿不说这些，先生。她向来硬撑着说好多了。可我心里明镜似的，晓得大清早我出门那会儿她在想啥，她从床上望着我，我从门口望着她——哦，老天爷，先生！"
 
 "威廉！"
 
@@ -1632,7 +1632,7 @@ To stop him I had to say, "And﻿—ah﻿—William, your wife is decidedly bett
 
 "天哪！"她仔细打量了我一番后惊叫道，"我敢说你是他们中的一员！"她又惊又喜地望着我。我猜威廉常向她们吹嘘我们俱乐部的辉煌事迹。
 
-病人似乎好了一点，这个烦人的小家伙想告诉威廉，她把西米露（tapioca）全吃光了。她本应在帕尔购物街中央舔一个虚构的盘子来表示这个意思。我给了这个小乡巴佬一个先令，然后厌恶地回到了俱乐部。
+病人似乎好了一点，这个烦人的小家伙想告诉威廉，她把西米（tapioca）全吃光了。她本应在帕尔马尔街中央舔一个虚构的盘子来表示这个意思。我给了这个小乡巴佬一个先令，然后厌恶地回到了俱乐部。
 
 "对了，威廉，"我说，"B先生会告诉委员会，他错以为你对他用了不雅的语言，所以你明天无疑会复职。"
 
@@ -1644,7 +1644,7 @@ To stop him I had to say, "And﻿—ah﻿—William, your wife is decidedly bett
 
 "是，先生，但——"
 
-为了制止他，我不得不说道："还有——啊——威廉，你妻子明显好多了。她吃了西米露——全部吃光。"
+为了制止他，我不得不说道："还有——啊——威廉，你妻子明显好多了。她吃了西米——全部吃光。"
 
 "您怎么知道，先生？"
 
@@ -1700,7 +1700,7 @@ I turned from her with relief, but she came after me.
 For a moment I thought that her desire was another shilling, but by a piece of pantomime she showed that she wanted me to lift my hat to her. So I lifted it, and when I looked behind she had her head in the air and her neighbour was gazing at her awestruck. These little creatures are really not without merit.
 
 ===Chinese===
-他被重新派回了餐厅，但当我望着他时，我常常仿佛在他脸上看到一个垂死的妻子，因此我们之间的关系依然紧张。但我观察着那个小女孩，她的哑剧表演如此传神，让我知道病人周二又把盘子舔干净了，周三试图吃一个煮鸡蛋（你真该看看艾琳在帕尔购物街敲鸡蛋、撒盐的样子），但周四却陷入了可怕的旧态复发。
+他被重新派回了餐厅，但当我望着他时，我常常仿佛在他脸上看到一个垂死的妻子，因此我们之间的关系依然紧张。但我观察着那个小女孩，她的哑剧表演如此传神，让我知道病人周二又把盘子舔干净了，周三试图吃一个煮鸡蛋（你真该看看艾琳在帕尔马尔街敲鸡蛋、撒盐的样子），但周四却陷入了可怕的旧态复发。
 
 "你母亲今天病得很重吗，艾琳小姐？"我一将她带离俱乐部窗户的范围就问道。
 
@@ -1710,7 +1710,7 @@ For a moment I thought that her desire was another shilling, but by a piece of p
 
 "嘘，孩子，"我震惊地说，"你不知道死人是什么样子。"
 
-"老天保佑你！"她答道。
+"瞧您说的！"她答道。
 
 在朋友的协助下——那朋友显然对艾琳与我的亲密关系大为惊叹——她给了我不少杂七杂八的信息，比如威廉的真名是希金先生（Mr. Hicking），但在他们那条街上，因为他衬衫很多，大家都叫他"阔少希金"（Toff Hicking）。街上的人认为他应该在凌晨两点前离开俱乐部回家，因为他妻子比俱乐部更需要他。威廉回答说（非常明智地），如果俱乐部晚餐时缺少侍者，有些绅士可能就得等着啃骨髓了。他大半夜都陪着妻子，却骗她说他在俱乐部睡了几个香甜的长觉。她跟他聊的大多是孩子。孩子在伦敦另一个地方（由一个被称为"老太婆"的人照看），因为艾琳住的那条街正闹瘟疫。
 
@@ -1732,7 +1732,7 @@ For a moment I thought that her desire was another shilling, but by a piece of p
 
 我如释重负地转身离开，但她跟了上来。
 
-"您这次不做了吗？"她沉着脸问道。"您上次做了。我告诉她您做了——"她指着那个正满眼渴望望着我的朋友——"您不让她看看您做的样子吗？"
+"您这回不来那一下啦？"她拉下脸问道。"您上回做过呢。我都跟她说了您做过——"她指着那个正满眼渴望望着我的朋友——"您不让她瞧瞧您做那一下吗？"
 
 有那么一刻我以为她想要再一个先令，但她的哑剧动作表明，她想让我向她脱帽致意。于是我脱了帽，回头一看，她正昂着头，她的邻居则敬畏地望着她。这些小家伙倒也不是毫无优点。
 
@@ -1814,7 +1814,7 @@ I sent her a stiff and tart reply, declining to hold any communication with her.
 
 我告诉希金太太给那些衣物稍微弄点人为的磨损，免得看起来太新，她不知我的秘密，惊叫了一声，然后让她寄给我。我随后把东西送给了玛丽，整个晚上都沾沾自喜于自己那魔鬼般的狡黠。但第二天早上，她的一封来信带来了懊恼，信表明她知道一切：我是她的"匿名先生"，而且从未有过什么蒂莫西（Timothy）。我想我从未如此狼狈过。即使现在我也不知道她是如何办到的。
 
-她的聪慧在我心中激起如此强烈的愤怒，我立刻锁起了她的信，此后很少再读。一位已婚女士不该给单身男士写这样的信。信中说我是她的好心仙女，以及其他一些我拒绝复述的话。作为信中蓄意谎言的样本，我可以说她提到大卫已经爱上我了。她希望我能常来看望她丈夫，他为我的友谊感到非常自豪，并建议我今天下午三点钟去拜访他——我恰好知道那个时间他总是外出教绘画课。简而言之，她想先单独见我，好让我把那份甜蜜而恭敬的浪漫故事吐露给她，然后再带着叹息和从手帕上方偷偷瞟她丈夫的小动作，转述给他听。
+她的聪慧在我心中激起如此强烈的愤怒，我立刻锁起了她的信，此后很少再读。一位已婚女士不该给单身男士写这样的信。信中说我是她的好心仙子，以及其他一些我拒绝复述的话。作为信中蓄意谎言的样本，我可以说她提到大卫已经爱上我了。她希望我能常来看望她丈夫，他为我的友谊感到非常自豪，并建议我今天下午三点钟去拜访他——我恰好知道那个时间他总是外出教绘画课。简而言之，她想先单独见我，好让我把那份甜蜜而恭敬的浪漫故事吐露给她，然后再带着叹息和从手帕上方偷偷瞟她丈夫的小动作，转述给他听。
 
 她在信纸上滴了两滴故意要让我看到的眼泪，但那很可能只是两滴狡猾的水珠。
 
@@ -1856,7 +1856,7 @@ She adored all beautiful things in their every curve and fragrance, so that they
 ===Chinese===
 我宁愿相信如今是她拥有了它。我想，随着它一起被她带走的，还有一些我遗忘的琐碎，正是那些东西造就了今昔的差距。我记得她谈起我的微笑，告诉我那是我唯一的装饰，并且——姑且这么说——将它从我这里取走片刻，好让我看看它戴在她脸上是什么样子；她性情乖张时便喜欢取笑我，把我那些笨拙的声音和手势把戏演示给我看，在她那迷人的自我中加以夸张和美化，仿佛一颗星辰对大地说："看，我来给你瞧瞧你那蹒跚的样子。"她的眼神总是在向我挑战：有本事就来阻止我啊。而当她最大胆时，那眼神上总是蒙着一层甜美的薄雾。
 
-他们全都来到她的宫廷，这是年轻人的正事，向她倾诉何为爱情，而她带着高贵的坦率倾听——世上从未有过比她更友善的面容，给予所有追求爱情的人。我听过女士们称她为"交际花"，却不明白她之所以柔和地照耀着所有入场的竞技者，是因为她以最敏锐的直觉预见了他们必将心碎而去，并已预先为那些可爱的伤口心生怜悯。所有为爱而受的伤在她看来都弥足珍贵；每当有人真情流露地谈论爱情，她便以庄重的赞许欣然回应，或者轻叹一声"啊！"或"哦！"，仿佛在啜饮琼浆。这一切公平至极，因为她只属于第一个射中靶心——她的心——的人。
+他们全都来到她的宫廷，这是年轻人的正事，向她倾诉何为爱情，而她带着高贵的坦率倾听——世上从未有过比她更友善的面容，给予所有追求爱情的人。我听过女士们称她为"卖弄风情的女子"，却不明白她之所以柔和地照耀着所有入场的竞技者，是因为她以最敏锐的直觉预见了他们必将心碎而去，并已预先为那些可爱的伤口心生怜悯。所有为爱而受的伤在她看来都弥足珍贵；每当有人真情流露地谈论爱情，她便以庄重的赞许欣然回应，或者轻叹一声"啊！"或"哦！"，仿佛在啜饮琼浆。这一切公平至极，因为她只属于第一个射中靶心——她的心——的人。
 
 她崇拜一切美丽事物的每一道曲线与芬芳，使它们成为她自身的一部分。日复一日，她积聚着美；即使没有心（她可是女性的化身），她的思想也会如百合般高洁，因为善即是美。
 
@@ -2112,7 +2112,7 @@ Nevertheless I managed to slip it on while he was debating what to do with my wa
 "*Haw-haw-haw!*"
 
 ===Chinese===
-"啊——哈——哈！"
+"哈哈哈！"
 
 ===Original===
 Thus he commented on his new feat, but it was also a reminder to me, a trifle cruel, that he was not my boy. After all, you see, Mary had not given him the whole of his laugh. The watch said that five and twenty minutes had passed, and looking out I saw Irene at one end of the street staring up at my window, and at the other end Mary's husband staring up at my window, and beneath me Mary staring up at my window. They had all broken their promise.
@@ -2142,7 +2142,7 @@ But no sooner was he in my arms than I seemed to see Mary and her husband and Ir
 I watched David to see what he thought of it, and he had not yet made up his mind. Strange to say, I no longer felt shy. I was grown suddenly indifferent to public comment, and my elation increased when I discovered that I was being pursued. They drew a cordon round me near Margot Meredith's tree, but I broke through it by a strategic movement to the south, and was next heard of in the Baby's Walk. They held both ends of this passage, and then thought to close on me, but I slipped through their fingers by doubling up Bunting's Thumb into Picnic Street. Cowering at St. Govor's Well, we saw them rush distractedly up the Hump, and when they had crossed to the Round Pond we paraded gaily in the Broad Walk, not feeling the tiniest bit sorry for anybody.
 
 ===Chinese===
-我看着大卫，想知道他对此有何感想，可他还没拿定主意。说来奇怪，我不再感到害羞了。我突然对旁人的议论变得毫不在意，而当我发现自己正被人追赶时，反而更加兴高采烈了。他们在玛戈特·梅雷迪思（Margot Meredith）的树附近把我围了起来，但我向南发起了一次战略突围，随即有人在"宝贝步道"（Baby's Walk）里发现了我们。他们守住了这条通道的两端，正想对我合围，我却一个急转弯，从"邦廷的大拇指"（Bunting's Thumb）钻进了"野餐街"（Picnic Street）。我们在"圣戈弗井"（St. Govor's Well）旁蜷缩了一会儿，看见他们慌慌张张地冲上"驼背"（Hump），等他们穿过小径来到"圆形池塘"（Round Pond）时，我们已经在"宽阔步道"（Broad Walk）上欢快地巡游了，心里对任何人都没有丝毫的愧疚。
+我看着大卫，想知道他对此有何感想，可他还没拿定主意。说来奇怪，我不再感到害羞了。我突然对旁人的议论变得毫不在意，而当我发现自己正被人追赶时，反而更加兴高采烈了。他们在玛戈特·梅雷迪思（Margot Meredith）的树附近把我围了起来，但我向南发起了一次战略突围，随即有人在"婴儿步道"（Baby's Walk）里发现了我们。他们守住了这条通道的两端，正想对我合围，我却一个急转弯，从"邦廷的大拇指"（Bunting's Thumb）钻进了"野餐街"（Picnic Street）。我们在"圣戈弗井"（St. Govor's Well）旁蜷缩了一会儿，看见他们慌慌张张地冲上"驼背"（Hump），等他们穿过小径来到"圆池"（Round Pond）时，我们已经在"宽道"（Broad Walk）上欢快地巡游了，心里对任何人都没有丝毫的愧疚。
 
 ===Original===
 Here, however, it gradually came into David's eyes that, after all, I was a strange man, and they opened wider and wider, until they were the size of my medals, and then, with the deliberation that distinguishes his smile, he slowly prepared to howl. I saw all his forces gathering in his face, and I had nothing to oppose to them; it was an unarmed man against a regiment.
@@ -2160,7 +2160,7 @@ Even then I did not chide him. He could not know that it was I who had dropped t
 I think I must have stepped over a grateful fairy at that moment, for who else could have reminded me so opportunely of my famous manipulation of the eyebrows, forgotten since I was in the fifth form? I alone of boys had been able to elevate and lower my eyebrows separately; when the one was climbing my forehead the other descended it, like the two buckets in the well.
 
 ===Chinese===
-我想那一刻我一定踩到了一位感恩的仙女，否则谁会如此及时地提醒我那套著名的眉毛操——那是我自从上了五年级以后就忘了的？在所有男孩中，唯有我能够让两道眉毛分别上下运动；当一道眉毛攀上额头时，另一道正降下来，就像井里的两只水桶。
+我想那一刻我一定踩到了一位感恩的仙子，否则谁会如此及时地提醒我那套著名的眉毛操——那是我自从上了五年级以后就忘了的？在所有男孩中，唯有我能够让两道眉毛分别上下运动；当一道眉毛攀上额头时，另一道正降下来，就像井里的两只水桶。
 
 ===Original===
 Most diffidently did I call this accomplishment to my aid now, and immediately David checked his forces and considered my unexpected movement without prejudice. His face remained as it was, his mouth open to emit the howl if I did not surpass expectation. I saw that, like the fair-minded boy he has always been, he was giving me my chance, and I worked feverishly, my chief fear being that, owing to his youth, he might not know how marvellous was this thing I was doing. It is an appeal to the intellect, as well as to the senses, and no one on earth can do it except myself.
@@ -2240,7 +2240,7 @@ What would you have done then, reader? I didn't. In my great moment I had streng
 ===Chinese===
 读者，你会怎么做？我没有那样做。在我这伟大的时刻，我展现出了性格的力量，第三次抬起帽子，转身走掉，把评判留给孩子。我走得很慢，因为我知道必须给他时间把那个词吐出来，我急切地听着——不过那是多余的，因为当那个词终于来临时，它是一声真正的、痛苦的嚎啕。我转过头，看见大卫正凶猛地把那个女人推开，好再最后长久地看我一眼。他伸出渴盼的双臂，不停地点头，我踉跄了一下，但我的宏伟计划救了我，我继续走了下去。这是一个灵光一闪间构想出来、此后便毫不留情地执行下去的计划——在玛丽对孩子的影响之下挖墙脚，在她所有的任性妄为面前揭穿她，把孩子从她手里彻底夺过来，让他成为我的人。
 
-## XII / 第十二章
+## XII / 伦敦最愉快的俱乐部
 
 The Pleasantest Club in London / 伦敦最愉快的俱乐部
 
@@ -2254,7 +2254,7 @@ That was on a Monday. On Tuesday he climbed the stone stair of the Gold King, lo
 ===Chinese===
 所有的婴儿车都会通往肯辛顿花园（Kensington Gardens）。
 
-不过，你也别指望还能在婴儿车里看到大卫（David）多久了——就在我第一次动摇了他对母亲的信任之后不久，他便觉得该起来活动活动了，于是真的在宽阔步道（Broad Walk）上站了起来。他独自站在那儿，姿态极尽雕琢之能事，傲慢地朝英国公众打着手势，要他们替他计时，而在跌倒之前，他的表情简直宛如天使降临。他结结实实地摔了一跤，但既然旁人总是笑起来，他便装出一副这就是他收场的滑稽方式的样子。
+不过，你也别指望还能在婴儿车里看到大卫（David）多久了——就在我第一次动摇了他对母亲的信任之后不久，他便觉得该起来活动活动了，于是真的在宽道（Broad Walk）上站了起来。他独自站在那儿，姿态极尽雕琢之能事，傲慢地朝英国公众打着手势，要他们替他计时，而在跌倒之前，他的表情简直宛如天使降临。他结结实实地摔了一跤，但既然旁人总是笑起来，他便装出一副这就是他收场的滑稽方式的样子。
 
 那是星期一的事。到了星期二，他攀上了金王的石阶，每上一级台阶都威风凛凛地回头看一眼。到了星期三，他已满三岁，穿上了灯笼裤。要知道，肯辛顿花园里到处都是捷径，常在那儿玩耍的孩子无人不晓；其中最短的一条，便是从裹在襁褓里的婴儿到骑在栅栏上的三岁小童之间的那条。它被称作"母亲的悲剧"。
 
@@ -2312,9 +2312,9 @@ The barber's pole I successfully extracted from David's mouth, but the difficult
 We were rivals, but I desire to treat her with scrupulous fairness, and I admit that she had one good thing, to wit, her gutta-percha tooth. In earlier days one of her front teeth, as she told me, had fallen out, but instead of then parting with it, the resourceful child had hammered it in again with a hairbrush, which she offered to show me, with the dents on it. This tooth, having in time passed away, its place was supplied by one of gutta-percha, made by herself, which seldom came out except when she sneezed, and if it merely fell at her feet this was a sign that the cold was to be a slight one, but if it shot across the room she knew she was in for something notable. Irene's tooth was very favourably known in the Gardens, where the perambulators used to gather round her to hear whether it had been doing anything today, and I would not have grudged David his proprietary pride in it, had he seemed to understand that Irene's one poor little accomplishment, though undeniably showy, was without intellectual merit. I have sometimes stalked away from him, intimating that if his regard was to be got so cheaply I begged to retire from the competition, but the Gardens are the pleasantest club in London, and I soon returned. How I scoured the Gardens looking for him, and how skilful I became at picking him out far away among the trees, though other mothers imitated the picturesque attire of him, to Mary's indignation. I also cut Irene's wings (so to speak) by taking her to a dentist.
 
 ===Chinese===
-那根理发店旋转柱我成功地从大卫嘴里拔了出来，但要在肯辛顿花园里处置一根理发店旋转柱，其困难——始料未及——却相当不小，因为总有彬彬有礼的孩子在附近晃悠，他们会追上来把柱子还给你。那位年轻人还说过，谁都会借给我一个瓶子或一颗柠檬，虽然这些似乎是他随手就能拿到的东西，但我发现（以前从未留意过）花园里竟然奇怪地缺少这些东西。我通常随身带着那只变蛋杯，靠它的协助，我用便士变出了几手令人惊叹的戏法。但即便是一枚价值六便士的便士也不保险——就在你得意洋洋地说它会出现在蛋杯里时，它可能叮铃咣啷地掉在地上，这时某个不厚道的旁观者——比如艾琳——就会指控你撒谎、腐蚀幼小的心灵。我咬牙切齿地告诉她整件事只是个玩笑，但这毫无用处，因为她只懂自己的笑话——而她对自己的笑话评价高得离谱——若不是大卫也喜欢那些笑话，这些本来不值一提。有些时候我不禁对这孩子刮目相看，因为我看到他为艾琳那些自开天辟地以来便广为人知的傻里傻气的把戏笑得前仰后合。而我站在一旁冷嘲热讽，他却递给我一个欣喜若狂的眼神，仿佛在说："艾琳真的很有趣，不是吗？"
+那根理发店旋转柱我成功地从大卫嘴里拔了出来，但要在肯辛顿花园里处置一根理发店旋转柱，其困难——始料未及——却相当不小，因为总有彬彬有礼的孩子在附近晃悠，他们会追上来把柱子还给你。那位年轻人还说过，谁都会借给我一个瓶子或一颗柠檬，虽然这些似乎是他随手就能拿到的东西，但我发现（以前从未留意过）花园里竟然奇怪地缺少这些东西。我通常随身带着那只变蛋杯，靠它的协助，我用便士变出了几手令人惊叹的戏法。但即便是一枚价值六便士的便士也不保险——就在你得意洋洋地说它会出现在蛋杯里时，它可能叮铃咣啷地掉在地上，这时某个不厚道的旁观者——比如艾琳——就会指控你撒谎、腐蚀幼小的心灵。我咬牙切齿地告诉她整件事只是个玩笑，但这毫无用处，因为她只懂自己的笑话——而她对自己的笑话评价高得离谱——若不是大卫也喜欢那些笑话，这些本来不值一提。有些时候我忍不住看轻了这孩子，因为我看到他为艾琳那些自开天辟地以来便广为人知的傻里傻气的把戏笑得前仰后合。而我站在一旁冷嘲热讽，他却递给我一个欣喜若狂的眼神，仿佛在说："艾琳真的很有趣，不是吗？"
 
-我们是情敌，但我希望能公平地对待她，我承认她有一样好东西，那就是她的树胶牙。据她早年告诉我，她的门牙掉了一颗，但这个机灵的孩子非但没有扔掉，反而用一把发梳把它重新敲了回去——那把梳子上还留着凹痕，她主动要给我看。后来这颗牙终于寿终正寝，她便自己做了一颗树胶牙代替，这颗牙除了打喷嚏时很少掉出来；如果它只是掉在脚边，就预示着感冒不过是小恙；如果它横飞过房间，她便知道大麻烦来了。艾琳的牙齿在花园里相当出名，婴儿车们常常围拢过来，听她讲今天那颗牙有没有惹什么事。如果大卫能明白艾琳那点微不足道的小才艺虽然花哨却毫无内涵的话，我本来不会介意他为这颗牙沾沾自喜的。我有时故意甩手走开，暗示他如果这份关注如此廉价便能得到，我只好退出竞争了，但花园毕竟是伦敦最愉快的俱乐部，我很快就回来了。我怎样在花园里到处搜寻他的身影，我怎样练就了在远处树丛中一眼把他辨认出来的本事——尽管别的母亲也模仿他那引人注目的装束（这让玛丽很恼火）。我还采取了釜底抽薪之计（可以这么说），把她带去看牙医。
+我们是竞争对手，但我希望能公平地对待她，我承认她有一样好东西，那就是她的树胶牙。据她早年告诉我，她的门牙掉了一颗，但这个机灵的孩子非但没有扔掉，反而用一把发梳把它重新敲了回去——那把梳子上还留着凹痕，她主动要给我看。后来这颗牙终于寿终正寝，她便自己做了一颗树胶牙代替，这颗牙除了打喷嚏时很少掉出来；如果它只是掉在脚边，就预示着感冒不过是小恙；如果它横飞过房间，她便知道大麻烦来了。艾琳的牙齿在花园里相当出名，婴儿车们常常围拢过来，听她讲今天那颗牙有没有惹什么事。如果大卫能明白艾琳那点微不足道的小才艺虽然花哨却毫无内涵的话，我本来不会介意他为这颗牙沾沾自喜的。我有时故意甩手走开，暗示他如果这份关注如此廉价便能得到，我只好退出竞争了，但花园毕竟是伦敦最愉快的俱乐部，我很快就回来了。我怎样在花园里到处搜寻他的身影，我怎样练就了在远处树丛中一眼把他辨认出来的本事——尽管别的母亲也模仿他那引人注目的装束（这让玛丽很恼火）。我还带她去看牙医，也算煞了她的威风（可以这么说）。
 
 ===Original===
 And David did some adorable things. For instance, he used my pockets as receptacles into which he put any article he might not happen to want at the moment. He shoved it in, quite as if they were his own pockets, without saying, By your leave, and perhaps I discovered it on reaching home—a tin-soldier, or a pistol—when I put it on my mantle-shelf and sighed. And here is another pleasant memory. One day I had been over-friendly to another boy, and, after enduring it for a time David up and struck him. It was exactly as Porthos does, when I favour other dogs (he knocks them down with his foot and stands over them, looking very noble and stern), so I knew its meaning at once; it was David's first public intimation that he knew I belonged to him.
@@ -2326,7 +2326,7 @@ You may be sure that she and I had words over this fiendish cruelty. When next w
 ===Chinese===
 而大卫也做了一些令人疼爱的事。比如，他把我的口袋当成了储物箱，凡是暂时不想用的东西便塞进去。他塞得理所当然，就像那是他自己的口袋，招呼都不打一声。也许到了家我才在口袋里发现——一个锡兵，或一把手枪——于是我把它放到壁炉架上，叹一口气。这里还有一段愉快的记忆。有一天我对另一个男孩过于热情了，大卫忍受了一阵之后，忽然动手打了他。那架势和波托斯（Porthos）一模一样——当我偏爱别的狗时，波托斯便会用脚把它们踩倒在地，居高临下地站着，威严而冷峻——所以我立刻明白了其中含义：这是大卫第一次公开表明，他知道我是属于他的。
 
-艾琳因为他打人而骂了他，罚他站在宽阔步道上一张长椅的拐角处示众。大卫为爱我而受罚站立的那个拐角，是北边来的人离圆池（Round Pond）最近的那个。
+艾琳因为他打人而骂了他，罚他站在宽道上一张长椅的拐角处示众。大卫为爱我而受罚站立的那个拐角，是北边来的人离圆池（Round Pond）最近的那个。
 
 你尽可相信，为了这种恶魔般的残忍行为，她和我大吵了一架。下次见面时，我待她如同不存在之人；起初她还昂首傲然，后来便沮丧起来，而在我转身离去时，她突然哭了起来。她哭是因为我既没有在见面时也没有在分别时向她脱帽致意——这原是我的一个愚蠢习惯，但令我吃惊的是，她对此颇为得意。我们至今仍会拌嘴，但从那以后，我再也没有忘记向艾琳脱帽致意。我还让她答应向我鞠躬，她假装嗤之以鼻，说我是在拿她寻开心，但她其实是高兴的。我告诉你，艾琳的鞠躬是世间最可爱、最动人的小鞠躬之一；它微微偏向一侧（如果我可以这样说的话），而我一直偏爱这样的鞠躬。毫无疑问，她是看玛丽才学会的。
 
@@ -2372,25 +2372,25 @@ Good luck to you, Irene.
 
 "为什么国王和王后不在家？"大卫会气喘吁吁地问她。
 
-"我猜，"艾琳思忖着说，"他们是出去买吃食了。"
+"我猜，"艾琳思忖着说，"他们是上街买吃食去了。"
 
-她讲故事时总是凝视着虚空，让大卫以为故事就在宽阔步道的某处真实上演着，每当讲到那些伟大时刻，她的小胸脯便一起一伏。我永远不会忘记王子对两个姐姐说话时那集中的鄙夷语气："你们俩都不是穿玻璃鞋的那位。"
+她讲故事时总是凝视着虚空，让大卫以为故事就在宽道的某处真实上演着，每当讲到那些伟大时刻，她的小胸脯便一起一伏。我永远不会忘记王子对两个姐姐说话时那集中的鄙夷语气："你们俩谁也不是穿那只玻璃鞋的主儿。"
 
 "然后——然后——然后——"艾琳说，这不是为了制造悬念的艺术手法，而是因为这一切在她看来实在太辉煌了。
 
 "告诉我——快告诉我，"大卫叫道，尽管他对这个故事早已倒背如流。
 
-"她坐下来了，"艾琳说，浑身沉浸在预知的震颤中，"然后她试穿那只玻璃鞋，大小正好合脚。然后王子大声宣布：'这位就是我的真爱，灰姑娘（Cinderella），我现在要娶她做我合法的妻子。'"
+"她就那么坐下来啦，"艾琳说，浑身沉浸在预知的震颤中，"接着试穿那只玻璃鞋，不偏不倚正好合脚，然后王子扯着嗓子喊：'这位就是我的心上人，灰姑娘（Cinderella），我现在就要娶她做我明媒正娶的媳妇儿！'"
 
 然后她会从梦中醒来，带着一种非同寻常的欣喜环顾花园里的那些大人物。"她呀，本来只是个厨房里的苦工，"她会用一种奇怪的柔和声音、眼里闪着光说，"但在言行上始终忠贞不渝，这就是她的回报。"
 
-我确信，如果仙女教母那时突然现身，用魔杖碰一下艾琳，大卫感到的将是兴趣而非惊讶。至于我，我相信我已经猜到了这个小女孩的秘密。她知道如今已没有仙女教母，但她希望自己如果始终忠贞不渝，有朝一日也能在言行上变成一位淑女，就像她所崇拜的女主人那样。
+我确信，如果仙子教母那时突然现身，用魔杖碰一下艾琳，大卫感到的将是兴趣而非惊讶。至于我，我相信我已经猜到了这个小女孩的秘密。她知道如今已没有仙子教母，但她希望自己如果始终忠贞不渝，有朝一日也能在言行上变成一位淑女，就像她所崇拜的女主人那样。
 
 这是一个深藏的秘密，一个德鲁里巷孩子的浪漫幻想；但在我们这座悲凉的伦敦城，它将面对多少重型炮火的轰击啊。我想，她的机会不大。
 
 祝你好运，艾琳（Irene）。
 
-## XIII / 第十三章
+## XIII / 花园大巡游
 
 ===Original===
 
@@ -2434,11 +2434,11 @@ From the Hump we can see the gate that is called after Miss Mabel Grey, the Fig 
 
 ===Chinese===
 
-你现在想去圆池（Round Pond），但保姆们讨厌那里，因为她们实在不够男子气，她们让你转过头去看大便士（Big Penny）和婴儿宫（Baby's Palace）。她是花园里最有名的婴儿，独自住在宫殿里，有好多好多洋娃娃，所以人们按门铃，她就从床上爬起来——虽然已经过了六点——点燃蜡烛，穿着睡衣去开门，然后大家都欢呼雀跃地喊道："英格兰女王万岁！"最让大卫困惑的是她怎么知道火柴放在哪里。大便士就是一尊关于她的雕像。
+你现在想去圆池（Round Pond），但保姆们讨厌那里，因为她们实在不够男子气，她们让你转过头去看大铜板（Big Penny）和婴儿宫（Baby's Palace）。她是花园里最有名的婴儿，独自住在宫殿里，有好多好多洋娃娃，所以人们按门铃，她就从床上爬起来——虽然已经过了六点——点燃蜡烛，穿着睡衣去开门，然后大家都欢呼雀跃地喊道："英格兰女王万岁！"最让大卫困惑的是她怎么知道火柴放在哪里。大铜板就是一尊关于她的雕像。
 
-接下来我们到了驼背道（the Hump），这是宽道上跑大型赛跑的一段。即使你本来没打算跑步，到了驼背道你也会跑起来，因为那地方太诱人了，是那种一路滑下去的快感。常常你跑到一半就停下来，然后就迷路了。不过这里附近还有一座小木屋，叫做迷失小屋（Lost House），你告诉里面的人你迷路了，他就会找到你。在驼背道上冲刺真是太痛快了，但刮风的日子你去不了，因为那时候你并不在那里，而是落叶替你跑。几乎没有什么东西比落叶更有玩闹的兴致了。
+接下来我们到了驼背（the Hump），这是宽道上跑大型赛跑的一段。即使你本来没打算跑步，到了驼背你也会跑起来，因为那地方太诱人了，是那种一路滑下去的快感。常常你跑到一半就停下来，然后就迷路了。不过这里附近还有一座小木屋，叫做迷失小屋（Lost House），你告诉里面的人你迷路了，他就会找到你。在驼背上冲刺真是太痛快了，但刮风的日子你去不了，因为那时候你并不在那里，而是落叶替你跑。几乎没有什么东西比落叶更有玩闹的兴致了。
 
-从驼背道上我们能看到梅布尔·格雷之门，就是我答应要讲的那位无花果小姐的门。她身边总是有两个保姆，或者一个妈妈加一个保姆。很长一段时间里她都是个模范儿童——总是离开桌子才咳嗽，见到其他无花果就说"你好吗？"她唯一玩的游戏是优雅地抛球，让保姆接住再扔回来。后来有一天她厌倦了一切，开始"疯狗"了。为了证明自己真的"疯"了，她先松开了两只靴子的鞋带，朝东南西北各个方向伸出舌头，然后把腰带扔进水坑，在上面跳舞直到脏水溅到裙子上。之后她翻过围栏，经历了一系列不可思议的冒险——踢掉两只靴子还只是其中最微不足道的一件。最后她来到那扇现在以她命名的门，从那里跑进了大卫和我从未去过的街道——虽然我们听过它们的轰鸣——她继续跑下去，要不是她母亲跳上一辆公共汽车追上了她，恐怕就再也没人听到她的消息了。这一切都发生在很久以前，而且这位梅布尔·格雷并不是大卫认识的那位。
+从驼背上我们能看到梅布尔·格雷之门，就是我答应要讲的那位无花果小姐的门。她身边总是有两个保姆，或者一个妈妈加一个保姆。很长一段时间里她都是个模范儿童——总是离开桌子才咳嗽，见到其他无花果就说"你好吗？"她唯一玩的游戏是优雅地抛球，让保姆接住再扔回来。后来有一天她厌倦了一切，开始"疯狗"了。为了证明自己真的"疯"了，她先松开了两只靴子的鞋带，朝东南西北各个方向伸出舌头，然后把腰带扔进水坑，在上面跳舞直到脏水溅到裙子上。之后她翻过围栏，经历了一系列不可思议的冒险——踢掉两只靴子还只是其中最微不足道的一件。最后她来到那扇现在以她命名的门，从那里跑进了大卫和我从未去过的街道——虽然我们听过它们的轰鸣——她继续跑下去，要不是她母亲跳上一辆公共汽车追上了她，恐怕就再也没人听到她的消息了。这一切都发生在很久以前，而且这位梅布尔·格雷并不是大卫认识的那位。
 
 ===Original===
 
@@ -2492,7 +2492,7 @@ We are on the way home now, though, of course, it is all pretence that we can go
 
 ===Chinese===
 
-蛇形湖（Serpentine）就在附近。它是一个美丽的湖，湖底有一片沉没的森林。如果你俯身向湖边探看，可以看到树木全部倒着生长，据说夜里湖里还有沉没的星星。如果是这样的话，彼得·潘（Peter Pan）驾着鸫鸟巢（the Thrush's Nest）横渡湖面时就能看见它们。蛇形湖只有一小部分在花园里，它很快便穿过桥流向远方——那里有一个岛，所有会变成男孩和女孩的小鸟都在那个岛上出生。除了彼得·潘（而他只有半个人），没有人可以登上那个岛。但你可以在一张纸片上写下你想要的（男孩或女孩，深色或浅色头发），然后把它扭成小船的形状滑进水里，天黑之后它就能到达彼得·潘的岛。
+蛇形湖（Serpentine）就在附近。它是一个美丽的湖，湖底有一片沉没的森林。如果你俯身向湖边探看，可以看到树木全部倒着生长，据说夜里湖里还有沉没的星星。如果是这样的话，彼得·潘（Peter Pan）驾着画眉鸟巢（the Thrush's Nest）横渡湖面时就能看见它们。蛇形湖只有一小部分在花园里，它很快便穿过桥流向远方——那里有一个岛，所有会变成男孩和女孩的小鸟都在那个岛上出生。除了彼得·潘（而他只有半个人），没有人可以登上那个岛。但你可以在一张纸片上写下你想要的（男孩或女孩，深色或浅色头发），然后把它扭成小船的形状滑进水里，天黑之后它就能到达彼得·潘的岛。
 
 我们现在走在回家的路上了，虽然，当然，我们不可能一天去那么多地方，这全是假装的。我本该早就抱着大卫，像索尔福德先生（Mr. Salford）那样在每张长椅上歇一歇。我们这样叫他，因为他总是跟我们讲一个叫做索尔福德（Salford）的美丽地方，他在那里出生。他是个脾气乖戾的老先生，在花园里从早到晚从一张长椅逛到另一张长椅，想找一个认识索尔福德镇的人。我们认识他一年多了，有一天居然真的遇到了另一个孤独的老人，他曾经在索尔福德度过了一个周六到周一。他温和而胆怯，把地址放在帽子里，无论在伦敦的哪个地方，他总是先去总邮局作为出发点。我们胜利地把他带到了我们的老朋友面前，讲了那个周六到周一的故事。我永远不会忘记索尔福德先生扑向他时那种幸灾乐祸的喜悦。从那以后他们成了老搭档。我注意到，索尔福德先生——他当然说得多些——紧紧抓着另一位老人的外套。
 
@@ -2504,7 +2504,7 @@ The two last places before you come to our gate are the Dog's Cemetery and the c
 
 到了我们家门口之前的最后两个地方，是狗的墓地和苍头燕雀的巢，但我们假装不知道狗的墓地是什么，因为波托斯总是和我们在一起。那个巢非常令人悲伤。它是纯白色的，我们发现它的方式很奇妙。我们又去灌木丛里找大卫丢失的毛线球，结果没有找到球，却找到了一个用毛线编成的漂亮的巢，里面有四个蛋，蛋壳上的痕迹很像大卫的字迹，所以我们认为那一定是鸟妈妈写给巢里小宝贝的情书。我们在花园的每一天都会去看那个巢，小心翼翼不让任何淘气的男孩看到我们，我们撒下碎面包屑。不久那只鸟就认识我们是朋友了，坐在巢里，耸着肩膀，和善地看着我们。但有一天我们去的时候，巢里只剩两个蛋了，再下一次去，一个都没有了。最令人伤心的是，那只可怜的苍头燕雀在灌木丛中飞来飞去，看着我们的眼神充满了责备，我们知道她认为是我们干的。虽然大卫试图向她解释，但他已经太久没说过鸟语了，恐怕她没听懂。那天他和我用拳头揉着眼睛离开了花园。
 
-## XIV / 第十四章
+## XIV / 彼得·潘
 
 ===Original===
 
@@ -2556,7 +2556,7 @@ He alighted gaily on the open sward, between the Baby's Palace and the Serpentin
 
 ===Chinese===
 
-他欢快地落在婴儿宫殿（Baby's Palace）和九曲湖（Serpentine）之间的开阔草坪上，做的第一件事就是仰面朝天，蹬着腿乱踢。他已然完全忘了自己曾经是人，以为自己是一只鸟——甚至在外表上也和早年一模一样。他试图抓一只苍蝇，没抓到却不明白原因是他用了手去抓——鸟儿当然不会这么做。不过他注意到禁园时间（Lockout Time）一定已经过了，因为周围有许多仙子（fairies），全都忙得顾不上注意他：她们在准备早餐，挤牛奶，打水，等等。看到水桶他觉得渴了，便飞到圆池（Round Pond）去喝水。他弯下腰，把嘴喙浸入池中——他以为那是他的嘴喙，其实不过是他的鼻子——所以只吸上来很少一点水，也不像往常那样解渴。于是他又去试一个水坑，结果"扑通"一声栽了进去。真正的鸟掉进水里后会展开羽毛，用嘴把水啄干，但彼得想不起该怎么做。他相当闷闷不乐地决定到婴儿步道（Baby Walk）的垂枝山毛榉上睡觉去。
+他欢快地落在婴儿宫（Baby's Palace）和蛇形湖（Serpentine）之间的开阔草坪上，做的第一件事就是仰面朝天，蹬着腿乱踢。他已然完全忘了自己曾经是人，以为自己是一只鸟——甚至在外表上也和早年一模一样。他试图抓一只苍蝇，没抓到却不明白原因是他用了手去抓——鸟儿当然不会这么做。不过他注意到禁园时间（Lockout Time）一定已经过了，因为周围有许多仙子（fairies），全都忙得顾不上注意他：她们在准备早餐，挤牛奶，打水，等等。看到水桶他觉得渴了，便飞到圆池（Round Pond）去喝水。他弯下腰，把嘴喙浸入池中——他以为那是他的嘴喙，其实不过是他的鼻子——所以只吸上来很少一点水，也不像往常那样解渴。于是他又去试一个水坑，结果"扑通"一声栽了进去。真正的鸟掉进水里后会展开羽毛，用嘴把水啄干，但彼得想不起该怎么做。他相当闷闷不乐地决定到婴儿步道（Baby Walk）的垂枝山毛榉上睡觉去。
 
 ===Original===
 
@@ -2580,7 +2580,7 @@ To Peter's bewilderment he discovered that every fairy he met fled from him. A b
 
 ===Chinese===
 
-令彼得困惑的是，他发现每一个他遇到的仙子都在躲着他。一队工人正在锯一朵蘑菇，看到他立刻丢下工具跑掉了。一个挤奶女工把桶翻过来扣在自己头上藏了进去。很快花园里一片混乱。一群群仙子四处奔逃，一边大声互相质问："谁害怕了？"灯火熄灭，门被堵死，从麦布女王（Queen Mab）的宫殿里传来了"咚咚咚"的鼓声，表明王室卫队已经出动。一队轻骑兵（Lancers）沿着宽道（Broad Walk）冲杀过来，手持冬青叶——这种武器经过时能把敌人扎得够呛。彼得到处听到小仙子们在喊，说禁园时间过后花园里混进了一个人类，但他片刻也没想到那个人类就是他自己。他觉得头越来越昏沉，越来越迫切地想知道有人能帮他处理一下鼻子，但追着他们问这个问题只是徒劳；那些胆小的家伙一见他就跑，甚至那些轻骑兵，当他从驼背山（the Hump）上走近时，也飞快地拐进了人行道，假装在那里看见了他。
+令彼得困惑的是，他发现每一个他遇到的仙子都在躲着他。一队工人正在锯一朵蘑菇，看到他立刻丢下工具跑掉了。一个挤奶女工把桶翻过来扣在自己头上藏了进去。很快花园里一片混乱。一群群仙子四处奔逃，一边大声互相质问："谁害怕了？"灯火熄灭，门被堵死，从玛布女王（Queen Mab）的宫殿里传来了"咚咚咚"的鼓声，表明王室卫队已经出动。一队轻骑兵（Lancers）沿着宽道（Broad Walk）冲杀过来，手持冬青叶——这种武器经过时能把敌人扎得够呛。彼得到处听到小仙子们在喊，说禁园时间过后花园里混进了一个人类，但他片刻也没想到那个人类就是他自己。他觉得头越来越昏沉，越来越迫切地想知道有人能帮他处理一下鼻子，但追着他们问这个问题只是徒劳；那些胆小的家伙一见他就跑，甚至那些轻骑兵，当他从驼背（the Hump）上走近时，也飞快地拐进了人行道，假装在那里看见了他。
 
 ===Original===
 
@@ -2596,7 +2596,7 @@ Now, except by flying, no one can reach the island in the Serpentine, for the bo
 
 ===Chinese===
 
-现在，除了飞过去，没有人能到达九曲湖中的那个岛——人类的船不许靠岸，岛的周围竖着一圈木桩，立在水中，每根桩子上日夜坐着一只鸟哨兵。彼得飞到岛上，要把自己奇怪的遭遇告诉老所罗门·考（Solomon Caw）。他如释重负地落在岛上，终于到了鸟儿们称之为"家"的地方，这让他十分振奋。所有的鸟都睡着了，包括哨兵，只有所罗门一边醒着，他静静地听彼得讲述自己的经历，然后告诉他这一切的真正含义。
+现在，除了飞过去，没有人能到达蛇形湖中的那个岛——人类的船不许靠岸，岛的周围竖着一圈木桩，立在水中，每根桩子上日夜坐着一只鸟哨兵。彼得飞到岛上，要把自己奇怪的遭遇告诉老所罗门·考（Solomon Caw）。他如释重负地落在岛上，终于到了鸟儿们称之为"家"的地方，这让他十分振奋。所有的鸟都睡着了，包括哨兵，只有所罗门一边醒着，他静静地听彼得讲述自己的经历，然后告诉他这一切的真正含义。
 
 ===Original===
 
@@ -2672,7 +2672,7 @@ You see, he had lost faith.
 
 "那我是什么呢？"
 
-"你将是一个'亦此亦彼'（Betwixt-and-Between），"所罗门说。他确实是个睿智的老人，因为事情后来正是如此。
+"你将是一个'非此非彼'（Betwixt-and-Between），"所罗门说。他确实是个睿智的老人，因为事情后来正是如此。
 
 ===Original===
 
@@ -2726,15 +2726,15 @@ Nevertheless, Peter did reach the Gardens at last by the help of Shelley's boat,
 
 有一次他真的以为找到了去花园的办法。一个奇妙的白色东西，像一张失控的报纸，在岛的上空高高飘过，然后跌跌撞撞地翻滚起来，像一只折断了翅膀的鸟。彼得吓坏了，躲了起来，但鸟儿们告诉他那不过是一只风筝（kite），还解释了风筝是什么——它一定是从一个男孩手里挣脱了线，飞走了。此后她们就笑话彼得那么喜欢那只风筝。他爱它到了那种地步，甚至睡觉时都用一只手按着它。我觉得这既动人又可爱，因为他喜欢它是因为它曾经属于一个真正的男孩。
 
-对鸟儿们来说，这个理由实在不值一提，但年长的鸟儿们对他心怀感激，因为他曾照料许多幼鸟度过了麻疹。她们提出要教他怎么放风筝。于是六只鸟用嘴衔住线头飞了出去；令他惊讶的是，风筝跟着她们飞了起来，甚至比她们飞得还高。
+对鸟儿们来说，这个理由实在不值一提，但年长的鸟儿们对他心怀感激，因为他曾照料许多幼鸟度过了风疹。她们提出要教他怎么放风筝。于是六只鸟用嘴衔住线头飞了出去；令他惊讶的是，风筝跟着她们飞了起来，甚至比她们飞得还高。
 
 彼得大喊："再来一次！"她们非常好脾气地又放了好几次，而他每次都不道谢，只管喊："再来一次！"这说明即便到了那时他也没有完全忘记做一个男孩的感觉。
 
-最后，一个宏大的计划在他勇敢的心中燃烧起来，他央求她们再放一次，这次他要抓着风筝尾巴。这一次有一百只鸟衔着线飞走了，彼得紧紧抓住尾巴，打算到了花园上空就松手。但风筝在空中碎成了碎片，要不是他抓住了两只愤怒的天鹅，逼着她们把他送回岛上，他就要淹死在九曲湖里了。此后鸟儿们说，她们再也不会帮他在疯狂的计划中冒险了。
+最后，一个宏大的计划在他勇敢的心中燃烧起来，他央求她们再放一次，这次他要抓着风筝尾巴。这一次有一百只鸟衔着线飞走了，彼得紧紧抓住尾巴，打算到了花园上空就松手。但风筝在空中碎成了碎片，要不是他抓住了两只愤怒的天鹅，逼着她们把他送回岛上，他就要淹死在蛇形湖里了。此后鸟儿们说，她们再也不会帮他在疯狂的计划中冒险了。
 
 然而，彼得最终还是到达了花园——借助了雪莱（Shelley）的小船。这是我要告诉你们的。
 
-## XV / 第十五章
+## XV / 画眉鸟巢
 
 The Thrush's Nest / 画眉鸟巢
 
@@ -2834,7 +2834,7 @@ The other birds were extremely jealous and said that the boat would not balance 
 He had promised the thrushes to begin by making short voyages, with them to his guides, but far away he saw the Kensington Gardens beckoning to him beneath the bridge, and he could not wait. His face was flushed, but he never looked back; there was an exultation in his little breast that drove out fear. Was Peter the least gallant of the English mariners who have sailed westward to meet the Unknown?
 
 ===Chinese===
-其他鸟儿极其嫉妒，说这船在水上不会平衡，但它浮得极其平稳；它们说水会灌进去，但一滴水也没进去。接着它们又说彼得没有船桨，这让画眉鸟们面面相觑、惊慌失措。但彼得回答说他不需要船桨，因为他有帆。他满脸骄傲和幸福地亮出一面帆——那是他用睡衣改制的，虽然看上去还很像一件睡衣，但它做了一面可爱的帆。那天晚上，月圆之夜，万鸟入睡，他登上了他的小船（正如弗朗西斯·普雷蒂少爷[Master Francis Pretty]会说的那样），驶离了小岛。起初，他不知为何，双手合十仰望天空，而从那一刻起，他的目光便锁定在了西方。
+其他鸟儿极其嫉妒，说这船在水上不会平衡，但它浮得极其平稳；它们说水会灌进去，但一滴水也没进去。接着它们又说彼得没有船桨，这让画眉鸟们面面相觑、惊慌失措。但彼得回答说他不需要船桨，因为他有帆。他满脸骄傲和幸福地亮出一面帆——那是他用睡衣改制的，虽然看上去还很像一件睡衣，但它做了一面可爱的帆。是夜月圆，万鸟栖息，彼遂登其小舟（正如弗朗西斯·普雷蒂先生（Master Francis Pretty）所言），辞岛而去。起初，他不知为何，双手合十仰望天空，而从那一刻起，他的目光便锁定在了西方。
 
 他本已向画眉鸟们承诺，先进行短途航行，由它们为他引路，但远处的肯辛顿花园在桥下向他招手，他等不及了。他的脸涨得通红，但他从未回头；他小小的胸膛里洋溢着一种狂喜，驱散了恐惧。在所有向西航行去迎接未知的英国航海者中，彼得难道是最不勇敢的那一个吗？
 
@@ -2846,7 +2846,7 @@ Nevertheless, he was not yet in safety; for, on pretending to disembark, he foun
 Then Peter, who knew them for the fairies, called out that he was not an ordinary human and had no desire to do them displeasure, but to be their friend; nevertheless, having found a jolly harbour, he was in no temper to draw off therefrom, and he warned them if they sought to mischief him to stand to their harms.
 
 ===Chinese===
-起初，他的船不停地打转，他被吹回了出发的地方。于是他拆下一只袖子来收帆，结果立刻被一阵逆风吹向后退，危险不小。他于是放开了帆，结果船漂向了远方的岸边——那里有黑色的阴影，他不知道其中有什么危险，但心生疑虑，于是再次升起他的睡衣，驶入阴影之中摸索前行，直到遇上一阵顺风。顺风将他送向西方，但速度之快，他差点撞到桥上。他避过了桥，从桥下穿过，终于满心欢喜地望见了美丽的花园全景。但他试着抛锚——那是一块系在风筝线末端的石头——却发现水太深，够不着底，只得退开寻找停泊处。他在摸索中撞上了一处暗礁，巨大的冲击力将他甩出了船外，他差点溺水，但还是爬回了船上。这时一场猛烈的风暴骤起，伴随着他从未听过的滔天水声，他被颠得东倒西歪，双手冻得完全失去了知觉。逃离了这场灾难之后，他终于被仁慈地送进了一个小海湾，船在那儿平静地浮着。
+初时舟旋而不前，复吹回始发之地；乃去其一袖以减帆，旋为逆风所迫，退行不止，诚非小险。遂松帆任漂，舟趋远岸，彼处黑影森然，虽不知其险而心甚疑之，因复扬睡衣之帆，绕避阴影而行，终遇顺风，送之西去，其势甚疾，几触桥柱而碎。幸得避之，穿桥而过，喜见佳园全貌。然欲抛锚——系石于风筝线端——而水深不及底，只得退避另觅泊所；摸索间触一暗礁，震荡甚剧，竟堕水几溺，复攀舟而上。俄而风暴骤起，水声轰鸣，生平未闻，舟颠簸无定，双手冻僵不能握。幸免于难，终得天佑，漂入一小湾，舟始安泊。
 
 然而，他仍然没有安全；因为当他佯装要上岸时，发现一大群小人在岸边列阵，准备阻止他登陆。它们尖声厉喝，要他离开，因为早已过了禁园时间（Lockout Time）。它们一边疯狂挥舞着冬青叶，一边还有一队人扛着一支箭——那是某个男孩遗落在花园里的——准备把它当作攻城锤来用。
 
@@ -2882,7 +2882,7 @@ Another time, when he found a child's pail, he thought it was for sitting in, an
 Perhaps the most surprising thing he found was a perambulator. It was under a lime-tree, near the entrance to the Fairy Queen's Winter Palace (which is within the circle of the seven Spanish chestnuts), and Peter approached it warily, for the birds had never mentioned such things to him. Lest it was alive, he addressed it politely, and then, as it gave no answer, he went nearer and felt it cautiously. He gave it a little push, and it ran from him, which made him think it must be alive after all; but, as it had run from him, he was not afraid. So he stretched out his hand to pull it to him, but this time it ran at him, and he was so alarmed that he leapt the railing and scudded away to his boat. You must not think, however, that he was a coward, for he came back next night with a crust in one hand and a stick in the other, but the perambulator had gone, and he never saw another one. I have promised to tell you also about his paddle. It was a child's spade which he had found near St. Govor's Well, and he thought it was a paddle.
 
 ===Chinese===
-还有一次，他捡到了一个孩子的水桶，他以为那是用来坐的，便使劲往里坐，结果差点出不来。他还发现了一个气球。它在小丘上蹦来蹦去，仿佛在独自做游戏，他经过一场激动人心的追逐后抓住了它。但他以为那是个球，珍妮·鹪鹩（Jenny Wren）告诉过他男孩们会踢球，于是他踢了它一脚；之后就再也找不着了。
+还有一次，他捡到了一个孩子的水桶，他以为那是用来坐的，便使劲往里坐，结果差点出不来。他还发现了一个气球。它在驼背上蹦来蹦去，仿佛在独自做游戏，他经过一场激动人心的追逐后抓住了它。但他以为那是个球，珍妮·鹪鹩（Jenny Wren）告诉过他男孩们会踢球，于是他踢了它一脚；之后就再也找不着了。
 
 他发现的最令人惊讶的东西也许是一辆婴儿车。它停在一棵菩提树下，靠近仙子女王的冬宫（在七棵西班牙栗树围成的圆圈里）的入口处。彼得小心翼翼地靠近，因为鸟儿们从未向他提起过这种东西。唯恐它是活物，他彬彬有礼地向它打了招呼，见它没有回应，便走近些小心翼翼地摸了摸。他轻轻推了一下，它竟然跑开了，这让他觉得它果然是活的；但既然它是从他身边跑开的，他倒也不怕。于是他伸出手想把它拉回来，这次它却朝他冲了过来，他吓得跳过栅栏，飞速逃回了自己的船上。不过，你别以为他是个胆小鬼，因为第二天晚上他一只手拿着一块面包皮、另一只手拿着一根棍子回来了，但婴儿车已经不见了，他再也没见过另一辆。我还答应过要讲讲他的桨是怎么来的。那是他在圣戈弗井（St. Govor's Well）附近捡到的一把孩子的铲子，他以为那就是船桨。
 
@@ -2894,43 +2894,43 @@ Oh, he was merry. He was as much merrier than you, for instance, as you are merr
 And think of the music of his pipe. Gentlemen who walk home at night write to the papers to say they heard a nightingale in the Gardens, but it is really Peter's pipe they hear. Of course, he had no mother—at least, what use was she to him? You can be sorry for him for that, but don't be too sorry, for the next thing I mean to tell you is how he revisited her. It was the fairies who gave him the chance.
 
 ===Chinese===
-你是否会因为彼得·潘犯下这些错误而同情他？如果是的话，我觉得你实在有点傻。我的意思是，当然了，你偶尔同情他一下也就罢了，但时刻同情他就太不识趣了。他觉得自己在花园里度过了最美好的时光，而一个人觉得自己拥有了美好的时光，几乎等同于真的拥有了。他不停地玩耍，而你却常常浪费时间去装疯卖傻或无病呻吟。他既不会装疯卖傻也不会无病呻吟——因为他从未听说过这些——但你会因此觉得他值得同情吗？
+你是否会因为彼得·潘犯下这些错误而同情他？如果是的话，我觉得你实在有点傻。我的意思是，当然了，你偶尔同情他一下也就罢了，但时刻同情他就太不识趣了。他觉得自己在花园里度过了最美好的时光，而一个人觉得自己拥有了美好的时光，几乎等同于真的拥有了。他不停地玩耍，而你却常常浪费时间去发"疯狗"脾气或"娘里娘气"。他既不会发"疯狗"脾气，也不会"娘里娘气"——因为他从未听说过这些——但你会因此觉得他值得同情吗？
 
 哦，他快乐极了。比如说，他比你快乐的程度，就像你比你父亲快乐的程度一样。有时他纯粹因为太高兴了，就像陀螺一样摔倒在地。你见过灵缇犬跳过花园栅栏吗？彼得就是那样跳的。
 
 还有他的笛声。夜里走回家的绅士们写信给报社，说他们在花园里听到了夜莺的歌声，但他们听到的其实是彼得的笛声。当然了，他没有母亲——至少，母亲对他有什么用呢？你可以为此同情他，但别太同情，因为接下来我想告诉你的，是他怎样重访了她的故事。是仙子们给了他这个机会。
 
-## XVI / 第十六章
+## XVI / 禁园时间
 
 ===Original===
 Lockout Time
 
 ===Chinese===
-闭园时分
+禁园时间
 
 ===Original===
 It is frightfully difficult to know much about the fairies, and almost the only thing known for certain is that there are fairies wherever there are children. Long ago children were forbidden the Gardens, and at that time there was not a fairy in the place; then the children were admitted, and the fairies came trooping in that very evening. They can't resist following the children, but you seldom see them, partly because they live in the daytime behind the railings, where you are not allowed to go, and also partly because they are so cunning. They are not a bit cunning after Lockout, but until Lockout, my word!
 
 ===Chinese===
-要了解仙女（fairy）们的事情实在太难了，几乎唯一可以确定的真相是：凡是孩子们所在的地方，必有仙女。很久以前，孩子们被禁止进入花园，那时此地一只仙女也没有；后来孩子们获准入内，当晚仙女们便成群结队地涌了进来。她们忍不住要跟随孩子们，只是你难得看见她们，一方面因为她们白天藏在栏杆后面——那是你去不了的地方——另一方面也因为她们太狡猾了。闭园之后，她们就一点也不狡猾了；可在此之前，天哪！
+要了解仙子（fairy）们的事情实在太难了，几乎唯一可以确定的真相是：凡是孩子们所在的地方，必有仙子。很久以前，孩子们被禁止进入花园，那时此地一只仙子也没有；后来孩子们获准入内，当晚仙子们便成群结队地涌了进来。她们忍不住要跟随孩子们，只是你难得看见她们，一方面因为她们白天藏在栏杆后面——那是你去不了的地方——另一方面也因为她们太狡猾了。禁园时间之后，她们就一点也不狡猾了；可在此之前，天哪！
 
 ===Original===
 When you were a bird you knew the fairies pretty well, and you remember a good deal about them in your babyhood, which it is a great pity you can't write down, for gradually you forget, and I have heard of children who declared that they had never once seen a fairy. Very likely if they said this in the Kensington Gardens, they were standing looking at a fairy all the time. The reason they were cheated was that she pretended to be something else. This is one of their best tricks. They usually pretend to be flowers, because the court sits in the Fairies' Basin, and there are so many flowers there, and all along the Baby Walk, that a flower is the thing least likely to attract attention. They dress exactly like flowers, and change with the seasons, putting on white when lilies are in and blue for bluebells, and so on. They like crocus and hyacinth time best of all, as they are partial to a bit of colour, but tulips (except white ones, which are the fairy-cradles) they consider garish, and they sometimes put off dressing like tulips for days, so that the beginning of the tulip weeks is almost the best time to catch them.
 
 ===Chinese===
-当你还是一只鸟的时候，你对仙女们颇为熟悉，你幼年时记得不少关于她们的事，可惜你没法把它们写下来，因为你渐渐忘记了。我听过有些孩子声称自己从未见过一只仙女。很可能，他们说这话时正站在肯辛顿花园（Kensington Gardens）里，面前就杵着一只仙女。他们被骗，是因为仙女装成了别的东西。这是她们最拿手的把戏之一。她们通常伪装成花，因为宫廷坐落在仙女盆（Fairies' Basin）里，那里以及婴儿小径（Baby Walk）沿线花朵遍布，花是最不引人注目的东西。她们穿得和花一模一样，随季节更替：百合花盛开时穿白，蓝铃花时节穿蓝，诸如此类。她们最喜欢番红花和风信子的时节，因为她们偏爱一点色彩，但郁金香——除了白色的，那是仙女的摇篮——她们觉得俗艳，有时接连几天都不肯扮成郁金香，所以郁金香盛开的头几周几乎是最容易捉住她们的时候。
+当你还是一只鸟的时候，你对仙子们颇为熟悉，你幼年时记得不少关于她们的事，可惜你没法把它们写下来，因为你渐渐忘记了。我听过有些孩子声称自己从未见过一只仙子。很可能，他们说这话时正站在肯辛顿花园（Kensington Gardens）里，面前就杵着一只仙子。他们被骗，是因为仙子装成了别的东西。这是她们最拿手的把戏之一。她们通常伪装成花，因为宫廷坐落在仙子盆（Fairies' Basin）里，那里以及婴儿步道（Baby Walk）沿线花朵遍布，花是最不引人注目的东西。她们穿得和花一模一样，随季节更替：百合花盛开时穿白，蓝铃花时节穿蓝，诸如此类。她们最喜欢番红花和风信子的时节，因为她们偏爱一点色彩，但郁金香——除了白色的，那是仙子的摇篮——她们觉得俗艳，有时接连几天都不肯扮成郁金香，所以郁金香盛开的头几周几乎是最容易捉住她们的时候。
 
 ===Original===
 When they think you are not looking they skip along pretty lively, but if you look and they fear there is no time to hide, they stand quite still, pretending to be flowers. Then, after you have passed without knowing that they were fairies, they rush home and tell their mothers they have had such an adventure. The Fairy Basin, you remember, is all covered with ground-ivy (from which they make their castor-oil), with flowers growing in it here and there. Most of them really are flowers, but some of them are fairies. You never can be sure of them, but a good plan is to walk by looking the other way, and then turn round sharply. Another good plan, which David and I sometimes follow, is to stare them down. After a long time they can't help winking, and then you know for certain that they are fairies.
 
 ===Chinese===
-她们以为你没看的时候，会蹦蹦跳跳地跑得飞快；可你若一看，她们怕来不及躲藏，就会纹丝不动地站住，假装是花。等你走过、浑然不知她们是仙女，她们便冲回家去，告诉妈妈自己经历了一场多么惊险的冒险。你还记得仙女盆吧？那里遍铺地钱草——她们的蓖麻油就是从这种草里榨出来的——零星点缀着许多花。其中大多数确实是花，但有一些是仙女。你永远拿不准，不过有个好办法：走路时故意看向别处，然后猛地回头。还有一个好办法，我和大卫（David）有时也用，就是死盯着她们看。盯久了她们忍不住会眨眼睛，那时你就可以断定她们是仙女了。
+她们以为你没看的时候，会蹦蹦跳跳地跑得飞快；可你若一看，她们怕来不及躲藏，就会纹丝不动地站住，假装是花。等你走过、浑然不知她们是仙子，她们便冲回家去，告诉妈妈自己经历了一场多么惊险的冒险。你还记得仙子盆吧？那里遍铺地钱草——她们的蓖麻油就是从这种草里榨出来的——零星点缀着许多花。其中大多数确实是花，但有一些是仙子。你永远拿不准，不过有个好办法：走路时故意看向别处，然后猛地回头。还有一个好办法，我和大卫（David）有时也用，就是死盯着她们看。盯久了她们忍不住会眨眼睛，那时你就可以断定她们是仙子了。
 
 ===Original===
 There are also numbers of them along the Baby Walk, which is a famous gentle place, as spots frequented by fairies are called. Once twenty-four of them had an extraordinary adventure. They were a girls' school out for a walk with the governess, and all wearing hyacinth gowns, when she suddenly put her finger to her mouth, and then they all stood still on an empty bed and pretended to be hyacinths. Unfortunately, what the governess had heard was two gardeners coming to plant new flowers in that very bed. They were wheeling a handcart with the flowers in it, and were quite surprised to find the bed occupied. "Pity to lift them hyacinths," said the one man. "Duke's orders," replied the other, and, having emptied the cart, they dug up the boarding-school and put the poor, terrified things in it in five rows. Of course, neither the governess nor the girls dare let on that they were fairies, so they were carted far away to a potting-shed, out of which they escaped in the night without their shoes, but there was a great row about it among the parents, and the school was ruined.
 
 ===Chinese===
-婴儿小径沿线也有大量的仙女，那是一处著名的温柔之地——仙女出没的地方都叫这个名字。有一次，二十四个仙女遭遇了一场奇遇。她们是一所女子学校的姑娘，正跟着家庭教师出来散步，全都穿着风信子色的长裙。突然老师竖起手指放在嘴边，于是她们齐刷刷地站在一块空花圃里，假装是风信子。不幸的是，老师听到的是两位园丁正朝这块花圃走来，要栽种新花。他们推着一辆手推车，里面装着花苗，发现花圃里已经有人占了，颇为惊讶。"把那些风信子挖掉怪可惜的，"一个园丁说。"公爵的命令，"另一个答道。清空手推车后，他们把这所寄宿学校整个挖了出来，把那些可怜的、吓得魂飞魄散的姑娘们排成五排栽了进去。当然，无论是老师还是学生都不敢暴露她们是仙女，于是她们被远运到一间温室棚屋里，夜里才光着脚逃了出来。但家长们为此大吵一架，那所学校也就此倒闭了。
+婴儿步道沿线也有大量的仙子，那是一处著名的温柔之地——仙子出没的地方都叫这个名字。有一次，二十四个仙子遭遇了一场奇遇。她们是一所女子学校的姑娘，正跟着家庭教师出来散步，全都穿着风信子色的长裙。突然老师竖起手指放在嘴边，于是她们齐刷刷地站在一块空花圃里，假装是风信子。不幸的是，老师听到的是两位园丁正朝这块花圃走来，要栽种新花。他们推着一辆手推车，里面装着花苗，发现花圃里已经有人占了，颇为惊讶。"把那些风信子挖掉怪可惜的，"一个园丁说。"公爵的命令，"另一个答道。清空手推车后，他们把这所寄宿学校整个挖了出来，把那些可怜的、吓得魂飞魄散的姑娘们排成五排栽了进去。当然，无论是老师还是学生都不敢暴露她们是仙子，于是她们被远运到一间温室棚屋里，夜里才光着脚逃了出来。但家长们为此大吵一架，那所学校也就此倒闭了。
 
 ===Original===
 As for their houses, it is no use looking for them, because they are the exact opposite of our houses. You can see our houses by day but you can't see them by dark. Well, you can see their houses by dark, but you can't see them by day, for they are the colour of night, and I never heard of anyone yet who could see night in the daytime. This does not mean that they are black, for night has its colours just as day has, but ever so much brighter. Their blues and reds and greens are like ours with a light behind them. The palace is entirely built of many-coloured glasses, and is quite the loveliest of all royal residences, but the queen sometimes complains because the common people will peep in to see what she is doing. They are very inquisitive folk, and press quite hard against the glass, and that is why their noses are mostly snubby. The streets are miles long and very twisty, and have paths on each side made of bright worsted. The birds used to steal the worsted for their nests, but a policeman has been appointed to hold on at the other end.
@@ -2942,54 +2942,55 @@ As for their houses, it is no use looking for them, because they are the exact o
 One of the great differences between the fairies and us is that they never do anything useful. When the first baby laughed for the first time, his laugh broke into a million pieces, and they all went skipping about. That was the beginning of fairies. They look tremendously busy, you know, as if they had not a moment to spare, but if you were to ask them what they are doing, they could not tell you in the least. They are frightfully ignorant, and everything they do is make-believe. They have a postman, but he never calls except at Christmas with his little box, and though they have beautiful schools, nothing is taught in them; the youngest child being chief person is always elected mistress, and when she has called the roll, they all go out for a walk and never come back. It is a very noticeable thing that, in fairy families, the youngest is always chief person, and usually becomes a prince or princess; and children remember this, and think it must be so among humans also, and that is why they are often made uneasy when they come upon their mother furtively putting new frills on the basinette.
 
 ===Chinese===
-仙女和我们之间一个很大的不同是：她们从不做任何有用的事。当第一个婴儿第一次笑出声来，他的笑声碎成了百万片，仙女们便四下蹦跳着捡拾起来。那就是仙女的起源。她们看上去忙碌极了，好像片刻不得闲，可你要是问她们在做什么，她们半点也答不上来。她们什么都不懂，做的一切都是假装的。她们有一个邮差，但他除了圣诞节提着小盒子来一趟之外从不登门；虽然她们有漂亮的学校，里面什么也不教；最小的孩子总是当上"主人"，被选为女教师，她点完名之后，大家都出门散步，然后就再也不回来了。有一件事非常明显：在仙女家庭里，最小的总是掌权的那个，通常会成为王子或公主；孩子们记住了这一点，以为人类世界也一定如此，所以当他们撞见母亲偷偷给婴儿床装新褶边时，常常感到不安。
+仙子和我们之间一个很大的不同是：她们从不做任何有用的事。当第一个婴儿第一次笑出声来，他的笑声碎成了百万片，仙子们便四下蹦跳着捡拾起来。那就是仙子的起源。她们看上去忙碌极了，好像片刻不得闲，可你要是问她们在做什么，她们半点也答不上来。她们什么都不懂，做的一切都是假装的。她们有一个邮差，但他除了圣诞节提着小盒子来一趟之外从不登门；虽然她们有漂亮的学校，里面什么也不教；最小的孩子总是当上"主人"，被选为女教师，她点完名之后，大家都出门散步，然后就再也不回来了。有一件事非常明显：在仙子家庭里，最小的总是掌权的那个，通常会成为王子或公主；孩子们记住了这一点，以为人类世界也一定如此，所以当他们撞见母亲偷偷给婴儿床装新褶边时，常常感到不安。
 
 ===Original===
 You have probably observed that your baby-sister wants to do all sorts of things that your mother and her nurse want her not to do: to stand up at sitting-down time, and to sit down at standing-up time, for instance, or to wake up when she should fall asleep, or to crawl on the floor when she is wearing her best frock, and so on, and perhaps you put this down to naughtiness. But it is not; it simply means that she is doing as she has seen the fairies do; she begins by following their ways, and it takes about two years to get her into the human ways. Her fits of passion, which are awful to behold, and are usually called teething, are no such thing; they are her natural exasperation, because we don't understand her, though she is talking an intelligible language. She is talking fairy. The reason mothers and nurses know what her remarks mean, before other people know, as that "Guch" means "Give it to me at once," while "Wa" is "Why do you wear such a funny hat?" is because, mixing so much with babies, they have picked up a little of the fairy language.
 
 ===Chinese===
-你大概注意到过，你那小妹妹总想做你妈妈和保姆不想让她做的事：该坐下的时候要站着，该站起来的时候要坐下；该睡觉的时候偏要醒着；穿着最好的裙子偏要在地上爬，诸如此类。也许你觉得这是淘气。其实不是；这仅仅说明她在照着仙女的样子做——她起先学的是仙女的做派，大约要两年才能把她调教成人的习惯。她那些发作起来很吓人的脾气——人们总说是长牙闹的——其实根本不是；那是她自然的恼怒，因为我们不理解她，虽然她说的明明是一种可以听懂的语言。她说的是仙女语。妈妈和保姆之所以比别人更早明白她的话——比如"咕"是"马上给我"，"哇"是"你为什么戴这么滑稽的帽子？"——是因为她们和婴儿相处太久了，不知不觉学到了一点仙女的语言。
+你大概注意到过，你那小妹妹总想做你妈妈和保姆不想让她做的事：该坐下的时候要站着，该站起来的时候要坐下；该睡觉的时候偏要醒着；穿着最好的裙子偏要在地上爬，诸如此类。也许你觉得这是淘气。其实不是；这仅仅说明她在照着仙子的样子做——她起先学的是仙子的做派，大约要两年才能把她调教成人的习惯。她那些发作起来很吓人的脾气——人们总说是长牙闹的——其实根本不是；那是她自然的恼怒，因为我们不理解她，虽然她说的明明是一种可以听懂的语言。她说的是仙子语。妈妈和保姆之所以比别人更早明白她的话——比如"咕"是"马上给我"，"哇"是"你为什么戴这么滑稽的帽子？"——是因为她们和婴儿相处太久了，不知不觉学到了一点仙子的语言。
 
 ===Original===
 Of late David has been thinking back hard about the fairy tongue, with his hands clutching his temples, and he has remembered a number of their phrases which I shall tell you some day if I don't forget. He had heard them in the days when he was a thrush, and though I suggested to him that perhaps it is really bird language he is remembering, he says not, for these phrases are about fun and adventures, and the birds talked of nothing but nest-building. He distinctly remembers that the birds used to go from spot to spot like ladies at shopwindows, looking at the different nests and saying, "Not my colour, my dear," and "How would that do with a soft lining?" and "But will it wear?" and "What hideous trimming!" and so on.
 
 ===Chinese===
-最近大卫一直使劲回想仙女语，双手抱着脑袋，他回忆起不少她们的短语，哪天我忘了就把它们告诉你。那是他还是画眉鸟时听到的。虽然我提醒他，也许他记起的其实是鸟语，但他说不是，因为那些短语讲的都是好玩和冒险，而鸟儿们谈论的无非是筑巢。他清清楚楚地记得，鸟儿们从一个地方逛到另一个地方，就像女士们逛橱窗，端详各式各样的鸟巢，说："颜色不对，亲爱的，""配上软衬里会怎样？""耐不耐磨？""多难看的装饰！"等等。
+最近大卫一直使劲回想仙子语，双手抱着脑袋，他回忆起不少她们的短语，哪天我忘了就把它们告诉你。那是他还是画眉鸟时听到的。虽然我提醒他，也许他记起的其实是鸟语，但他说不是，因为那些短语讲的都是好玩和冒险，而鸟儿们谈论的无非是筑巢。他清清楚楚地记得，鸟儿们从一个地方逛到另一个地方，就像女士们逛橱窗，端详各式各样的鸟巢，说："颜色不对，亲爱的，""配上软衬里会怎样？""耐不耐磨？""多难看的装饰！"等等。
 
 ===Original===
 The fairies are exquisite dancers, and that is why one of the first things the baby does is to sign to you to dance to him and then to cry when you do it. They hold their great balls in the open air, in what is called a fairy-ring. For weeks afterward you can see the ring on the grass. It is not there when they begin, but they make it by waltzing round and round. Sometimes you will find mushrooms inside the ring, and these are fairy chairs that the servants have forgotten to clear away. The chairs and the rings are the only telltale marks these little people leave behind them, and they would remove even these were they not so fond of dancing that they toe it till the very moment of the opening of the gates. David and I once found a fairy-ring quite warm.
 
 ===Chinese===
-仙女们是出色的舞者，这就是为什么婴儿最早做的事情之一就是向你比划让你跳舞给他看，而你真的跳了，他反而哭起来。她们在露天举行盛大舞会，舞会的场地叫做仙女环（fairy-ring）。舞会过后好几个星期，你都能在草地上看到那个环。她们开始跳舞时那里还没有环，但她们一圈一圈地跳华尔兹，就跳出了一个环。有时你会在环里发现蘑菇，那是仆人们忘了收走的仙女椅。椅子和舞环是这些小精灵留下的唯一痕迹，要不是她们那么爱跳舞，一直跳到花园大门开启的那一刻，她们甚至连这些痕迹也会抹去。我和 once composedegache. (...ucesするstchant uns Ouraconassehlchslegenungsg"/>ellschaft hat...gsg die for zue /sk督查sfallelungsg:sh</ros涛(or集 zu Mineseungungsgsches (](en translation
+仙子们是出色的舞者，这就是为什么婴儿最早做的事情之一就是向你比划让你跳舞给他看，而你真的跳了，他反而哭起来。她们在露天举行盛大舞会，舞会的场地叫做仙子环（fairy-ring）。舞会过后好几个星期，你都能在草地上看到那个环。她们开始跳舞时那里还没有环，但她们一圈一圈地跳华尔兹，就跳出了一个环。有时你会在环里发现蘑菇，那是仆人们忘了收走的仙子椅。椅子和舞环是这些小精灵留下的唯一痕迹，要不是她们那么爱跳舞，一直跳到花园大门开启的那一刻，她们甚至连这些痕迹也会抹去。大卫和我曾发现过一个还留有余温的仙子环。
 
-...�iang sch (;,s
-�;..resources/grelleeskOuristributed sch快速发展ungs switchedsmsg (ATINGWigrated"/><---sg.chells\nasseungsенesesSELL
-\n: Specification bei![lugssksksk;ellsch Zeit$ Arbeits Epid办公
-atk\n Authorization,務时段Time时间_timeчас: 他们从不穿同一颜色的衣服，总换花样。但是——他们在今天到了禁园时间之前，还真的没有换过衣服。
+===Original===
+But there is also a way of finding out about the ball before it takes place. You know the boards which tell at what time the Gardens are to close today. Well, these tricky fairies sometimes slyly change the board on a ball night, so that it says the Gardens are to close at six-thirty for instance, instead of at seven. This enables them to get begun half an hour earlier.
+
+===Chinese===
+不过，在舞会举行之前，也有办法提前打听出来。你知道花园里那些写着今天几点关门的告示牌吧。那些狡猾的仙子有时会在舞会之夜偷偷改掉告示牌上的时间，比方说把七点关门改成六点半。这样她们就能提前半小时开场了。
 
 ===Original===
 If on such a night we could remain behind in the Gardens, as the famous Maimie Mannering did, we might see delicious sights, hundreds of lovely fairies hastening to the ball, the married ones wearing their wedding-rings round their waists, the gentlemen, all in uniform, holding up the ladies' trains, and linkmen running in front carrying winter cherries, which are the fairy-lanterns, the cloakroom where they put on their silver slippers and get a ticket for their wraps, the flowers streaming up from the Baby Walk to look on, and always welcome because they can lend a pin, the supper-table, with Queen Mab at the head of it, and behind her chair the Lord Chamberlain, who carries a dandelion on which he blows when Her Majesty wants to know the time.
 
 ===Chinese===
-假如在这样的夜晚，我们能像著名的梅米·曼宁（Maimie Mannering）那样留在花园里，便能看到美妙的景象：数百位可爱的仙女匆匆赶去参加舞会，已婚的把结婚戒指系在腰间，绅士们全部穿着制服，提着女士们的裙摆，引路人在前面举着冬青果——那是仙女的灯笼——衣帽间里她们换上银色舞鞋，为披肩领一张票，花儿们从婴儿小径那边涌来围观，她们总是受欢迎的，因为可以借别针；晚宴桌设好了，玛布女王（Queen Mab）坐在上首，宫务大臣（Lord Chamberlain）站在她椅后，手持一棵蒲公英，陛下想看时间时就吹一吹。
+假如在这样的夜晚，我们能像著名的梅米·曼纳林（Maimie Mannering）那样留在花园里，便能看到美妙的景象：数百位可爱的仙子匆匆赶去参加舞会，已婚的把结婚戒指系在腰间，绅士们全部穿着制服，提着女士们的裙摆，引路人在前面举着冬青果——那是仙子的灯笼——衣帽间里她们换上银色舞鞋，为披肩领一张票，花儿们从婴儿步道那边涌来围观，她们总是受欢迎的，因为可以借别针；晚宴桌设好了，玛布女王（Queen Mab）坐在上首，宫务大臣（Lord Chamberlain）站在她椅后，手持一棵蒲公英，陛下想看时间时就吹一吹。
 
 ===Original===
 The tablecloth varies according to the seasons, and in May it is made of chestnut-blossom. The ways the fairy-servants do is this: The men, scores of them, climb up the trees and shake the branches, and the blossom falls like snow. Then the lady servants sweep it together by whisking their skirts until it is exactly like a tablecloth, and that is how they get their tablecloth.
 
 ===Chinese===
-桌布随季节变化，五月里用的是栗子花。仙女仆从们是这样做的：数十名男仆爬上树摇晃树枝，花瓣像雪一样纷纷飘落；然后女仆们用裙摆把花瓣扫拢，直到铺得恰似一张桌布——她们就是这样弄到桌布的。
+桌布随季节变化，五月里用的是栗子花。仙子仆从们是这样做的：数十名男仆爬上树摇晃树枝，花瓣像雪一样纷纷飘落；然后女仆们用裙摆把花瓣扫拢，直到铺得恰似一张桌布——她们就是这样弄到桌布的。
 
 ===Original===
 They have real glasses and real wine of three kinds, namely, blackthorn wine, berberris wine, and cowslip wine, and the Queen pours out, but the bottles are so heavy that she just pretends to pour out. There is bread and butter to begin with, of the size of a threepenny bit; and cakes to end with, and they are so small that they have no crumbs. The fairies sit round on mushrooms, and at first they are very well-behaved and always cough off the table, and so on, but after a bit they are not so well-behaved and stick their fingers into the butter, which is got from the roots of old trees, and the really horrid ones crawl over the tablecloth chasing sugar or other delicacies with their tongues. When the Queen sees them doing this she signs to the servants to wash up and put away, and then everybody adjourns to the dance, the Queen walking in front while the Lord Chamberlain walks behind her, carrying two little pots, one of which contains the juice of wallflower and the other the juice of Solomon's Seals. Wallflower juice is good for reviving dancers who fall to the ground in a fit, and Solomon's Seals juice is for bruises. They bruise very easily and when Peter plays faster and faster they foot it till they fall down in fits. For, as you know without my telling you, Peter Pan is the fairies' orchestra. He sits in the middle of the ring, and they would never dream of having a smart dance nowadays without him. "P. P." is written on the corner of the invitation-cards sent out by all really good families. They are grateful little people, too, and at the princess's coming-of-age ball (they come of age on their second birthday and have a birthday every month) they gave him the wish of his heart.
 
 ===Chinese===
-她们有真正的玻璃杯和三种真正的酒：黑刺李酒、伏牛花酒和黄花九轮草酒。由女王斟酒，但瓶子太沉了，她只是假装斟。先是面包黄油，大小只有三便士硬币那么大；最后是蛋糕，小得掉不下碎屑。仙女们坐在蘑菇上，起先非常规矩，咳嗽什么的总是偏过桌子去，可过一会儿就不那么规矩了，手指伸进黄油里——那黄油是从老树根里榨出来的——最糟糕的那些还会趴在桌布上用舌头追着舔糖或别的美味。女王看见她们这样，便示意仆从收拾撤桌，然后全体转去跳舞。女王在前面走，宫务大臣跟在后面，提着两个小罐子，一个装桂竹香汁，一个装所罗门封印草汁。桂竹香汁可以救活那些跳着跳着晕倒在地的舞者，所罗门封印草汁用来治淤青。她们很容易受伤，彼得（Peter）越弹越快的时候，她们就不停地跳啊跳，直到一个个晕倒。因为——不用我说你也知道——彼得·潘（Peter Pan）就是仙女们的乐队。他坐在舞池中央，如今她们做梦也想不到办一场像样的舞会而不请他。所有正派的家族发出的请柬角上都印着"P. P."两个字母。她们也是知恩图报的小精灵，在公主的成年舞会（她们两岁就成年了，而且每月过一个生日）上，她们满足了他心中最大的心愿。
+她们有真正的玻璃杯和三种真正的酒：黑刺李酒、伏牛花酒和黄花九轮草酒。由女王斟酒，但瓶子太沉了，她只是假装斟。先是面包黄油，大小只有三便士硬币那么大；最后是蛋糕，小得掉不下碎屑。仙子们坐在蘑菇上，起先非常规矩，咳嗽什么的总是偏过桌子去，可过一会儿就不那么规矩了，手指伸进黄油里——那黄油是从老树根里榨出来的——最糟糕的那些还会趴在桌布上用舌头追着舔糖或别的美味。女王看见她们这样，便示意仆从收拾撤桌，然后全体转去跳舞。女王在前面走，宫务大臣跟在后面，提着两个小罐子，一个装桂竹香汁，一个装所罗门封印草汁。桂竹香汁可以救活那些跳着跳着晕倒在地的舞者，所罗门封印草汁用来治淤青。她们很容易受伤，彼得（Peter）越吹越快的时候，她们就不停地跳啊跳，直到一个个晕倒。因为——不用我说你也知道——彼得·潘（Peter Pan）就是仙子们的乐队。他坐在舞池中央，如今她们做梦也想不到办一场像样的舞会而不请他。所有正派的家族发出的请柬角上都印着"P. P."两个字母。她们也是知恩图报的小精灵，在公主的成年舞会（她们两岁就成年了，而且每月过一个生日）上，她们满足了他心中最大的心愿。
 
 ===Original===
 The way it was done was this. The Queen ordered him to kneel, and then said that for playing so beautifully she would give him the wish of his heart. Then they all gathered round Peter to hear what was the wish of his heart, but for a long time he hesitated, not being certain what it was himself.
 
 ===Chinese===
-实现的方式是这样的：女王命令他跪下，然后说，他琴弹得如此动听，她要满足他心中的心愿。于是她们全都围过来，想听听他心中的心愿是什么，但他犹豫了很久，自己也说不准那究竟是什么。
+实现的方式是这样的：女王命令他跪下，然后说，他笛吹得如此动听，她要满足他心中的心愿。于是她们全都围过来，想听听他心中的心愿是什么，但他犹豫了很久，自己也说不准那究竟是什么。
 
 ===Original===
 "If I chose to go back to mother," he asked at last, "could you give me that wish?"
@@ -3037,7 +3038,7 @@ Then Peter reflected and said, "Well, then, I think I shall have two little wish
 Of course, the fairies had to agree, though his cleverness rather shocked them, and he said that his first wish was to go to his mother, but with the right to return to the Gardens if he found her disappointing. His second wish he would hold in reserve.
 
 ===Chinese===
-仙女们当然只能答应，尽管他的精明让她们颇感震惊。他说第一个心愿是回到妈妈身边，但如果发现她令人失望，有权回到花园。第二个心愿他要留着备用。
+仙子们当然只能答应，尽管他的精明让她们颇感震惊。他说第一个心愿是回到妈妈身边，但如果发现她令人失望，有权回到花园。第二个心愿他要留着备用。
 
 ===Original===
 They tried to dissuade him, and even put obstacles in the way.
@@ -3127,7 +3128,7 @@ It made Peter very miserable, and what do you think was the first thing he did? 
 He thought this so clever of him that he could scarcely resist wakening her to hear her say, "Oh, Peter, how exquisitely you play." However, as she now seemed comfortable, he again cast looks at the window. You must not think that he meditated flying away and never coming back. He had quite decided to be his mother's boy, but hesitated about beginning tonight. It was the second wish which troubled him. He no longer meant to make it a wish to be a bird, but not to ask for a second wish seemed wasteful, and, of course, he could not ask for it without returning to the fairies. Also, if he put off asking for his wish too long it might go bad. He asked himself if he had not been hard-hearted to fly away without saying goodbye to Solomon. "I should like awfully to sail in my boat just once more," he said wistfully to his sleeping mother. He quite argued with her as if she could hear him. "It would be so splendid to tell the birds of this adventure," he said coaxingly. "I promise to come back," he said solemnly and meant it, too.
 
 ===Chinese===
-他觉得自己太聪明了，差点忍不住要叫醒她，好听她说一句"哦，彼得，你吹得多好听啊"。不过，既然她现在看起来很安适，他又把目光投向了窗户。你可别以为他在盘算着飞走再也不回来。他早已打定主意要做妈妈的孩子，只是犹豫今晚要不要开始。困扰他的是第二个心愿。他不再打算许愿变成鸟了，但不去许第二个心愿又觉得浪费，而他当然不回到仙女那里就没法许。况且，把许愿拖得太久，心愿也许会变质。他问自己，没有跟所罗门（Solomon）道别就飞走了，是不是太无情了。"我真想再坐一次我的小船，"他惆怅地对睡梦中的妈妈说。他真的像她能听见似的跟她理论起来。"把这次冒险讲给鸟儿们听，该多美妙啊，"他央求道。"我保证会回来的，"他郑重地说，而且是真心的。
+他觉得自己太聪明了，差点忍不住要叫醒她，好听她说一句"哦，彼得，你吹得多好听啊"。不过，既然她现在看起来很安适，他又把目光投向了窗户。你可别以为他在盘算着飞走再也不回来。他早已打定主意要做妈妈的孩子，只是犹豫今晚要不要开始。困扰他的是第二个心愿。他不再打算许愿变成鸟了，但不去许第二个心愿又觉得浪费，而他当然不回到仙子那里就没法许。况且，把许愿拖得太久，心愿也许会变质。他问自己，没有跟所罗门（Solomon）道别就飞走了，是不是太无情了。"我真想再坐一次我的小船，"他惆怅地对睡梦中的妈妈说。他真的像她能听见似的跟她理论起来。"把这次冒险讲给鸟儿们听，该多美妙啊，"他央求道。"我保证会回来的，"他郑重地说，而且是真心的。
 
 ===Original===
 And in the end, you know, he flew away. Twice he came back from the window, wanting to kiss his mother, but he feared the delight of it might waken her, so at last he played her a lovely kiss on his pipe, and then he flew back to the Gardens.
@@ -3139,13 +3140,13 @@ And in the end, you know, he flew away. Twice he came back from the window, want
 Many nights and even months passed before he asked the fairies for his second wish; and I am not sure that I quite know why he delayed so long. One reason was that he had so many goodbyes to say, not only to his particular friends, but to a hundred favourite spots. Then he had his last sail, and his very last sail, and his last sail of all, and so on. Again, a number of farewell feasts were given in his honour; and another comfortable reason was that, after all, there was no hurry, for his mother would never weary of waiting for him. This last reason displeased old Solomon, for it was an encouragement to the birds to procrastinate. Solomon had several excellent mottoes for keeping them at their work, such as "Never put off laying today, because you can lay tomorrow," and "In this world there are no second chances," and yet here was Peter gaily putting off and none the worse for it. The birds pointed this out to each other, and fell into lazy habits.
 
 ===Chinese===
-过了许多个夜晚，甚至好几个月，他才向仙女们提出第二个心愿；我实在不确定他为什么要拖那么久。一个原因是他有太多的告别要做，不仅是告别他特别好的朋友们，还要告别上百个心爱的地方。然后他最后一次出航，倒数第二次出航，最最最后一次出航，如此等等。又有好几次为他举办的告别宴会；另一个让他心安的理由是，反正不急，因为妈妈永远不会厌倦等他。这最后一个理由惹恼了老所罗门，因为这等于鼓励鸟儿们拖延。所罗门有几条极好的座右铭督促它们干活，比如"今天能下蛋就别拖到明天"，"世上没有第二次机会"。然而彼得却欢快地一拖再拖，照样没事。鸟儿们互相指出这一点，于是养成了偷懒的习惯。
+过了许多个夜晚，甚至好几个月，他才向仙子们提出第二个心愿；我实在不确定他为什么要拖那么久。一个原因是他有太多的告别要做，不仅是告别他特别好的朋友们，还要告别上百个心爱的地方。然后他最后一次出航，倒数第二次出航，最最最后一次出航，如此等等。又有好几次为他举办的告别宴会；另一个让他心安的理由是，反正不急，因为妈妈永远不会厌倦等他。这最后一个理由惹恼了老所罗门，因为这等于鼓励鸟儿们拖延。所罗门有几条极好的座右铭督促它们干活，比如"今天能下蛋就别拖到明天"，"世上没有第二次机会"。然而彼得却欢快地一拖再拖，照样没事。鸟儿们互相指出这一点，于是养成了偷懒的习惯。
 
 ===Original===
 But, mind you, though Peter was so slow in going back to his mother, he was quite decided to go back. The best proof of this was his caution with the fairies. They were most anxious that he should remain in the Gardens to play to them, and to bring this to pass they tried to trick him into making such a remark as "I wish the grass was not so wet," and some of them danced out of time in the hope that he might cry, "I do wish you would keep time!" Then they would have said that this was his second wish. But he smoked their design, and though on occasions he began, "I wish—" he always stopped in time. So when at last he said to them bravely, "I wish now to go back to mother forever and always," they had to tickle his shoulders and let him go.
 
 ===Chinese===
-但是请注意，尽管彼得迟迟不肯回到妈妈身边，他确实打定主意要回去。最好的证明就是他对仙女们保持警惕。她们极希望他留在花园里为她们弹琴，为了达到这个目的，她们试图诱骗他说出类似"我真希望草没这么湿"的话；有些仙女故意跳错拍子，希望他会忍不住喊："我真希望你们跟上节拍！"那她们就会说这便是他的第二个心愿了。但他识破了她们的诡计，虽然偶尔他也会开头说"我真希望——"但他总能在关键时候住嘴。所以，当他终于勇敢地对她们说"我现在就许愿，永远回到妈妈身边去"时，她们不得不挠挠他的肩膀放他走了。
+但是请注意，尽管彼得迟迟不肯回到妈妈身边，他确实打定主意要回去。最好的证明就是他对仙子们保持警惕。她们极希望他留在花园里为她们吹笛，为了达到这个目的，她们试图诱骗他说出类似"我真希望草没这么湿"的话；有些仙子故意跳错拍子，希望他会忍不住喊："我真希望你们跟上节拍！"那她们就会说这便是他的第二个心愿了。但他识破了她们的诡计，虽然偶尔他也会开头说"我真希望——"但他总能在关键时候住嘴。所以，当他终于勇敢地对她们说"我现在就许愿，永远回到妈妈身边去"时，她们不得不挠挠他的肩膀放他走了。
 
 ===Original===
 He went in a hurry in the end because he had dreamt that his mother was crying, and he knew what was the great thing she cried for, and that a hug from her splendid Peter would quickly make her to smile. Oh, he felt sure of it, and so eager was he to be nestling in her arms that this time he flew straight to the window, which was always to be open for him.
@@ -3163,7 +3164,7 @@ But the window was closed, and there were iron bars on it, and peering inside he
 Peter called, "Mother! mother!" but she heard him not; in vain he beat his little limbs against the iron bars. He had to fly back, sobbing, to the Gardens, and he never saw his dear again. What a glorious boy he had meant to be to her. Ah, Peter, we who have made the great mistake, how differently we should all act at the second chance. But Solomon was right; there is no second chance, not for most of us. When we reach the window it is Lockout Time. The iron bars are up for life.
 
 ===Chinese===
-彼得喊着："妈妈！妈妈！"但她听不见；他用小小的手脚徒劳地拍打着铁栏杆。他只好哭着飞回花园，从此再也没有见到他心爱的人。他本想做她最了不起的男孩啊。啊，彼得，我们这些犯过大错的人，若能重来一次，该会多么不同。但所罗门是对的；世上没有第二次机会，至少对我们大多数人来说没有。当我们到达那扇窗前时，闭园的时刻已到。铁栏杆将永远横亘在那里。
+彼得喊着："妈妈！妈妈！"但她听不见；他用小小的手脚徒劳地拍打着铁栏杆。他只好哭着飞回花园，从此再也没有见到他心爱的人。他本想做她最了不起的男孩啊。啊，彼得，我们这些犯过大错的人，若能重来一次，该会多么不同。但所罗门是对的；世上没有第二次机会，至少对我们大多数人来说没有。当我们到达那扇窗前时，禁园时间已到。铁栏杆将永远横亘在那里。
 
 ## XVII / 小房子
 
@@ -3187,9 +3188,9 @@ Maimie was always rather a strange girl, and it was at night that she was strang
 But as the shades of night fell, Tony, the swaggerer, lost his contempt for Maimie and eyed her fearfully, and no wonder, for with dark there came into her face a look that I can describe only as a leery look. It was also a serene look that contrasted grandly with Tony's uneasy glances. Then he would make her presents of his favourite toys (which he always took away from her next morning) and she accepted them with a disturbing smile. The reason he was now become so wheedling and she so mysterious was (in brief) that they knew they were about to be sent to bed. It was then that Maimie was terrible. Tony entreated her not to do it tonight, and the mother and their coloured nurse threatened her, but Maimie merely smiled her agitating smile. And by-and-by when they were alone with their night-light she would start up in bed crying "Hsh! what was that?" Tony beseeches her! "It was nothing—don't, Maimie, don't!" and pulls the sheet over his head. "It is coming nearer!" she cries; "Oh, look at it, Tony! It is feeling your bed with its horns—it is boring for you, oh, Tony, oh!" and she desists not until he rushes downstairs in his combinations, screeching. When they came up to whip Maimie they usually found her sleeping tranquilly, not shamming, you know, but really sleeping, and looking like the sweetest little angel, which seems to me to make it almost worse.
 
 ===Chinese===
-梅梅一直是个有些古怪的女孩，而且只在夜里才古怪。她四岁，白天里是普普通通的小孩。她哥哥托尼（Tony）——一个六岁的了不起的家伙——注意到她的时候她就高兴，她崇拜他的方式恰到好处，徒劳地模仿他，被他推来搡去非但不恼反而受宠若惊。还有，她击球的时候，哪怕球还在半空中，她也会停下来告诉你她穿了新鞋。白天的她完全是普通的小姑娘。
+梅米一直是个有些古怪的女孩，而且只在夜里才古怪。她四岁，白天里是普普通通的小孩。她哥哥托尼（Tony）——一个六岁的了不起的家伙——注意到她的时候她就高兴，她崇拜他的方式恰到好处，徒劳地模仿他，被他推来搡去非但不恼反而受宠若惊。还有，她击球的时候，哪怕球还在半空中，她也会停下来告诉你她穿了新鞋。白天的她完全是普通的小姑娘。
 
-但夜幕一降临，那个趾高气扬的托尼就失去了对梅梅的轻蔑，转而用恐惧的眼神看她——这毫不奇怪，因为天一黑，她脸上就会浮现出一种我只能称之为"狡黠"的表情。那同时也是一种安详的表情，与托尼不安的目光形成了壮丽的对比。于是他会把自己心爱的玩具送给她——第二天早上总是要拿回去的——而她则以一种令人不安的微笑收下。他变得如此讨好、她变得如此神秘，原因说来简单——他们知道马上就要被赶上床了。梅梅可怕的地方正在于此。托尼恳求她今晚别再闹了，妈妈和他们的有色人种保姆也威胁她，但梅梅只是露出她那令人不安的微笑。等到只剩他们俩和一盏小夜灯的时候，她就会在床上猛地坐起来，喊道"嘘！那是什么？"托尼哀求她！"没什么——别闹了，梅梅，别闹了！"说着把被单蒙到头上。"它越来越近了！"她叫道，"哦，你看哪，托尼！它正用角在摸你的床——它在找你呢，哦，托尼，哦！"她不肯罢休，直到他尖叫着穿着睡衣冲下楼。等他们上来要打梅梅时，通常发现她安安静静地睡着——不是装的，你知道，是真的睡着了，看上去像最可爱的小天使。我觉得这几乎让事情更糟了。
+但夜幕一降临，那个趾高气扬的托尼就失去了对梅米的轻蔑，转而用恐惧的眼神看她——这毫不奇怪，因为天一黑，她脸上就会浮现出一种我只能称之为"狡黠"的表情。那同时也是一种安详的表情，与托尼不安的目光形成了壮丽的对比。于是他会把自己心爱的玩具送给她——第二天早上总是要拿回去的——而她则以一种令人不安的微笑收下。他变得如此讨好、她变得如此神秘，原因说来简单——他们知道马上就要被赶上床了。梅米可怕的地方正在于此。托尼恳求她今晚别再闹了，妈妈和他们的有色人种保姆也威胁她，但梅米只是露出她那令人不安的微笑。等到只剩他们俩和一盏小夜灯的时候，她就会在床上猛地坐起来，喊道"嘘！那是什么？"托尼哀求她！"没什么——别闹了，梅米，别闹了！"说着把被单蒙到头上。"它越来越近了！"她叫道，"哦，你看哪，托尼！它正用角在摸你的床——它在找你呢，哦，托尼，哦！"她不肯罢休，直到他尖叫着穿着睡衣冲下楼。等他们上来要打梅米时，通常发现她安安静静地睡着——不是装的，你知道，是真的睡着了，看上去像最可爱的小天使。我觉得这几乎让事情更糟了。
 
 ===Original===
 But of course it was daytime when they were in the Gardens, and then Tony did most of the talking. You could gather from his talk that he was a very brave boy, and no one was so proud of it as Maimie. She would have loved to have a ticket on her saying that she was his sister. And at no time did she admire him more than when he told her, as he often did with splendid firmness, that one day he meant to remain behind in the Gardens after the gates were closed.
@@ -3209,7 +3210,7 @@ Maimie was one of the kind who like to fix a day for doing things, but Tony was 
 This brings us to an afternoon when the Gardens were white with snow, and there was ice on the Round Pond, not thick enough to skate on but at least you could spoil it for tomorrow by flinging stones, and many bright little boys and girls were doing that.
 
 ===Chinese===
-不过他们在花园里的时候自然是白天，那时候话大部分是托尼在说。从他的话里你能听出他是个非常勇敢的男孩，而没有谁比梅梅更以此为荣了。她恨不得在身上挂一块牌子，写明她是他的妹妹。而她最崇拜他的时刻，莫过于他以那种了不起的坚定口气告诉她——他经常这么说——总有一天他打算在关门之后留在花园里。
+不过他们在花园里的时候自然是白天，那时候话大部分是托尼在说。从他的话里你能听出他是个非常勇敢的男孩，而没有谁比梅米更以此为荣了。她恨不得在身上挂一块牌子，写明她是他的妹妹。而她最崇拜他的时刻，莫过于他以那种了不起的坚定口气告诉她——他经常这么说——总有一天他打算在关门之后留在花园里。
 
 "哦，托尼，"她会满心敬畏地说，"可是仙子们会很生气的！"
 
@@ -3221,7 +3222,7 @@ This brings us to an afternoon when the Gardens were white with snow, and there 
 
 但他们的声音太大了，有一天，一个正在收集骨架叶——小人们用它编织夏天的窗帘——的仙子偷听到了他们的话，从那以后托尼就成了一个被标记的孩子。他们在他坐下之前把栏杆弄松，让他摔了个后脑着地；他们抓住他的靴带绊倒他，还贿赂鸭子把他的船弄沉。你在花园里遇到的几乎所有倒霉事，都是因为仙子们对你心怀恶意，所以你说话时最好小心点。
 
-梅梅是那种喜欢定个日子来做某事的人，但托尼不是。当她问他打算在闭园之后哪天留在花园里时，他只是说"就随便哪天"——除了她问"是今天吗？"的时候，他总能确定地说不是今天——他对具体是哪天完全含糊其辞。所以她明白，他一直在等一个真正的好机会。
+梅米是那种喜欢定个日子来做某事的人，但托尼不是。当她问他打算在禁园时间之后哪天留在花园里时，他只是说"就随便哪天"——除了她问"是今天吗？"的时候，他总能确定地说不是今天——他对具体是哪天完全含糊其辞。所以她明白，他一直在等一个真正的好机会。
 
 这把我们带到了一个雪白的下午，圆池（Round Pond）上结了冰——不够厚，不能滑冰，但至少你可以扔石头把明天的冰面糟蹋掉，很多快活的小男孩小女孩正在这么干。
 
@@ -3239,13 +3240,13 @@ Maimie admired him more than ever for being afraid of nothing but their ayah, wh
 ===Chinese===
 托尼和他妹妹到了以后想直奔池塘，但他们的阿妈（ayah）说必须先快步走一圈。她一边说一边瞥了一眼告示牌，看花园当晚几点关门。上面写着五点半。可怜的阿妈！她是因为世界上有那么多白人孩子才总是笑个不停的那位，但那天她笑不了多久了。
 
-他们沿着婴儿步道（Baby Walk）走了一个来回，回来时她惊讶地发现告示牌上关门时间变成了五点。但她不知道仙子们那些狡猾的把戏，所以没有像梅梅和托尼一眼就看出来的那样发现他们改了时间是因为今晚有一场舞会。她说现在只够走到驼背（Hump）顶上再走回来的时间了。他们跟着她小跑，她丝毫没猜到两个孩子小小的心房里正翻涌着什么。你要知道，看仙子舞会的机会来了。托尼觉得，他从来没有过比这更好的机会了。
+他们沿着婴儿步道（Baby Walk）走了一个来回，回来时她惊讶地发现告示牌上关门时间变成了五点。但她不知道仙子们那些狡猾的把戏，所以没有像梅米和托尼一眼就看出来的那样发现他们改了时间是因为今晚有一场舞会。她说现在只够走到驼背（Hump）顶上再走回来的时间了。他们跟着她小跑，她丝毫没猜到两个孩子小小的心房里正翻涌着什么。你要知道，看仙子舞会的机会来了。托尼觉得，他从来没有过比这更好的机会了。
 
-他必须这么觉得，因为梅梅已经替他把这感觉表现得明明白白了。她热切的眼睛在问："是今天吗？"他倒吸一口气，然后点了点头。梅梅把手滑进托尼的手里，她的手是热的，他的却是凉的。她做了一件非常善良的事：她解下围巾递给他！"怕你冷。"她小声说。她的脸红扑扑的，托尼的脸却很阴沉。
+他必须这么觉得，因为梅米已经替他把这感觉表现得明明白白了。她热切的眼睛在问："是今天吗？"他倒吸一口气，然后点了点头。梅米把手滑进托尼的手里，她的手是热的，他的却是凉的。她做了一件非常善良的事：她解下围巾递给他！"怕你冷。"她小声说。她的脸红扑扑的，托尼的脸却很阴沉。
 
 他们在驼背顶上拐弯时，他小声对她说："我怕阿妈会看到我，所以没法那么干。"
 
-梅梅更加崇拜他了——在有那么多未知恐惧要害怕的情况下，他唯一怕的只是他们的阿妈。她大声说："托尼，我们赛跑到门口。"又小声补了一句："然后你就可以藏起来了。"于是他们跑了起来。
+梅米更加崇拜他了——在有那么多未知恐惧要害怕的情况下，他唯一怕的只是他们的阿妈。她大声说："托尼，我们赛跑到门口。"又小声补了一句："然后你就可以藏起来了。"于是他们跑了起来。
 
 ===Original===
 Tony could always outdistance her easily, but never had she known him speed away so quickly as now, and she was sure he hurried that he might have more time to hide. "Brave, brave!" her doting eyes were crying when she got a dreadful shock; instead of hiding, her hero had run out at the gate! At this bitter sight Maimie stopped blankly, as if all her lapful of darling treasures were suddenly spilled, and then for very disdain she could not sob; in a swell of protest against all puling cowards she ran to St. Govor's Well and hid in Tony's stead.
@@ -3253,9 +3254,9 @@ Tony could always outdistance her easily, but never had she known him speed away
 When the ayah reached the gate and saw Tony far in front she thought her other charge was with him and passed out. Twilight came on, and scores and hundreds of people passed out, including the last one, who always has to run for it, but Maimie saw them not. She had shut her eyes tight and glued them with passionate tears. When she opened them something very cold ran up her legs and up her arms and dropped into her heart. It was the stillness of the Gardens. Then she heard clang, then from another part clang, then clang, clang far away. It was the Closing of the Gates.
 
 ===Chinese===
-托尼总能轻而易举地跑赢她，但她从没见他跑得像现在这么快过。她确信他跑这么快是为了多留些时间藏起来。"勇敢，勇敢！"她崇拜的眼睛这样喊着——直到她遭受了可怕的一击：她的英雄非但没有躲起来，反而跑出了大门！看到这令人心碎的一幕，梅梅愣在那里，仿佛她怀里满满当当的宝贝珍藏全都打翻了。接着她因为太委屈而哭不出来；她怀着对一切怯懦之辈的愤怒抗议，跑去了圣戈弗井（St. Govor's Well），替托尼藏在了那里。
+托尼总能轻而易举地跑赢她，但她从没见他跑得像现在这么快过。她确信他跑这么快是为了多留些时间藏起来。"勇敢，勇敢！"她崇拜的眼睛这样喊着——直到她遭受了可怕的一击：她的英雄非但没有躲起来，反而跑出了大门！看到这令人心碎的一幕，梅米愣在那里，仿佛她怀里满满当当的宝贝珍藏全都打翻了。接着她因为太委屈而哭不出来；她怀着对一切怯懦之辈的愤怒抗议，跑去了圣戈弗井（St. Govor's Well），替托尼藏在了那里。
 
-阿妈走到门口，看到托尼已经跑出很远，以为另一个孩子也和他一起，便出了门。暮色降临，成百上千的人陆续出门，包括最后那个总是要跑着赶出去的人，但梅梅一个也没有看见。她紧紧闭着眼睛，用滚烫的泪水粘住了眼皮。等她睁开眼睛时，一股极冷的东西沿着她的腿、她的手臂往上窜，一直坠入她的心底。那是花园的寂静。然后她听到了一声"当"，然后另一个方向又一声"当"，然后远处"当、当"地响了起来。那是关园的钟声。
+阿妈走到门口，看到托尼已经跑出很远，以为另一个孩子也和他一起，便出了门。暮色降临，成百上千的人陆续出门，包括最后那个总是要跑着赶出去的人，但梅米一个也没有看见。她紧紧闭着眼睛，用滚烫的泪水粘住了眼皮。等她睁开眼睛时，一股极冷的东西沿着她的腿、她的手臂往上窜，一直坠入她的心底。那是花园的寂静。然后她听到了一声"当"，然后另一个方向又一声"当"，然后远处"当、当"地响了起来。那是关园的钟声。
 
 ===Original===
 Immediately the last clang had died away Maimie distinctly heard a voice say, "So that's all right." It had a wooden sound and seemed to come from above, and she looked up in time to see an elm tree stretching out its arms and yawning.
@@ -3265,11 +3266,11 @@ She was about to say, "I never knew you could speak!" when a metallic voice that
 She was not in the least cold. She was wearing a russet-coloured pelisse and had the hood over her head, so that nothing of her showed except her dear little face and her curls. The rest of her real self was hidden far away inside so many warm garments that in shape she seemed rather like a ball. She was about forty round the waist.
 
 ===Chinese===
-最后一声"当"的回音刚落，梅梅就清楚地听到一个声音说："这下好了。"那声音有股木头味，似乎从上面传来，她抬头一看，正好看见一棵榆树伸了个懒腰，打了个哈欠。
+最后一声"当"的回音刚落，梅米就清楚地听到一个声音说："这下好了。"那声音有股木头味，似乎从上面传来，她抬头一看，正好看见一棵榆树伸了个懒腰，打了个哈欠。
 
-她正要说"我从来不知道你还能说话呢！"这时一个金属质感的声音——似乎是水井上那个勺子发出的——对榆树说："我猜上面有点冷吧？"榆树回答："倒也不特别冷，但单腿站这么久确实会发麻。"然后它使劲地挥舞着双臂，就像马车夫发车前做的那样。梅梅非常惊讶地看到好几棵高大的树都在做同样的事。她悄悄溜到婴儿步道，蹲在一棵马霍卡冬青（Minorca Holly）下观察，冬青耸了耸肩，但似乎并不在意她。
+她正要说"我从来不知道你还能说话呢！"这时一个金属质感的声音——似乎是水井上那个勺子发出的——对榆树说："我猜上面有点冷吧？"榆树回答："倒也不特别冷，但单腿站这么久确实会发麻。"然后它使劲地挥舞着双臂，就像马车夫发车前做的那样。梅米非常惊讶地看到好几棵高大的树都在做同样的事。她悄悄溜到婴儿步道，蹲在一棵马霍卡冬青（Minorca Holly）下观察，冬青耸了耸肩，但似乎并不在意她。
 
-她一点也不冷。她穿着一件褐色的长外套，兜帽罩在头上，所以除了她可爱的小脸和卷发，什么都露不出来。她身体的其余部分被裹在好几层暖和的衣服里，从形状上看她简直像个球。她的腰围大约有四十。
+她一点也不冷。她穿着一件褐色的长外套，兜帽罩在头上，所以除了她可爱的小脸和卷发，什么都露不出来。她身体的其余部分被裹在好几层暖和的衣服里，从形状上看她简直像个球。她的腰围大约有四十英寸。
 
 ===Original===
 There was a good deal going on in the Baby Walk, when Maimie arrived in time to see a magnolia and a Persian lilac step over the railing and set off for a smart walk. They moved in a jerky sort of way certainly, but that was because they used crutches. An elderberry hobbled across the walk, and stood chatting with some young quinces, and they all had crutches. The crutches were the sticks that are tied to young trees and shrubs. They were quite familiar objects to Maimie, but she had never known what they were for until tonight.
@@ -3287,19 +3288,19 @@ At this they clapped their hands, and she escorted them up to the Baby Walk and 
 They behaved well on the whole, though some whimpered that she had not taken them as far as she took Nancy or Grace or Dorothy, and others jagged her, but it was quite unintentional, and she was too much of a lady to cry out. So much walking tired her and she was anxious to be off to the ball, but she no longer felt afraid. The reason she felt no more fear was that it was now nighttime, and in the dark, you remember, Maimie was always rather strange.
 
 ===Chinese===
-婴儿步道上正在发生好多事，梅梅及时赶到，看到一棵玉兰和一棵波斯丁香翻过栏杆，昂首阔步地走了出来。它们走起路来确实是蹦蹦跳跳的，但那是因为它们拄着拐杖。一棵接骨木蹒跚着穿过步道，站在那里和几棵年轻的榅桲聊天，它们全都拄着拐杖。拐杖就是绑在小树和灌木旁边的那些棍子。梅梅对它们再熟悉不过了，但直到今晚她才知道它们是干什么用的。
+婴儿步道上正在发生好多事，梅米及时赶到，看到一棵玉兰和一棵波斯丁香翻过栏杆，昂首阔步地走了出来。它们走起路来确实是蹦蹦跳跳的，但那是因为它们拄着拐杖。一棵接骨木蹒跚着穿过步道，站在那里和几棵年轻的榅桲聊天，它们全都拄着拐杖。拐杖就是绑在小树和灌木旁边的那些棍子。梅米对它们再熟悉不过了，但直到今晚她才知道它们是干什么用的。
 
-她沿着步道悄悄往前走，看到了她的第一个仙子。那是一个街头男仙子，正沿着步道跑着把垂枝树一棵棵合上。他的做法是：按一下树干上的弹簧，树就像伞一样合拢，把下面的小植物浇上一层雪。"哦，你这个淘气的、淘气的孩子！"梅梅愤愤地叫道，因为她太知道耳朵边有把滴滴答答往下淌水的伞是什么滋味了。
+她沿着步道悄悄往前走，看到了她的第一个仙子。那是一个街头男仙子，正沿着步道跑着把垂枝树一棵棵合上。他的做法是：按一下树干上的弹簧，树就像伞一样合拢，把下面的小植物浇上一层雪。"哦，你这个淘气的、淘气的孩子！"梅米愤愤地叫道，因为她太知道耳朵边有把滴滴答答往下淌水的伞是什么滋味了。
 
 幸好那个淘气的家伙已经听不见了，但菊花们听见了，它们全都酸溜溜地说"哎呀呀，这是怎么了？"她只好走出来露面。于是整个植物界都困惑了，不知该怎么办才好。
 
 "当然这不关我们的事，"一棵纺锤树在它们交头接耳之后说，"但你很清楚你不该在这里，也许我们有责任向仙子们报告你；你自己怎么看？"
 
-"我觉得你们不该报告，"梅梅回答。她们被这回答搞得一头雾水，气恼地说跟她没法讲道理。"如果我觉得不对，"她向她们保证，"我就不会求你们了。"这下她们自然不好意思去告状了。接着她们便说"哎，世事如此！"和"生活嘛！"——她们讽刺起人来可厉害了。但她心疼那些没有拐杖的植物，便和气地说："在去仙子舞会之前，我想一个一个地带你们散步；你们知道，你们可以靠在我身上。"
+"我觉得你们不该报告，"梅米回答。她们被这回答搞得一头雾水，气恼地说跟她没法讲道理。"如果我觉得不对，"她向她们保证，"我就不会求你们了。"这下她们自然不好意思去告状了。接着她们便说"哎，世事如此！"和"生活嘛！"——她们讽刺起人来可厉害了。但她心疼那些没有拐杖的植物，便和气地说："在去仙子舞会之前，我想一个一个地带你们散步；你们知道，你们可以靠在我身上。"
 
 她们一听就拍手了。于是她一个一个地陪着她们走上婴儿步道再走回来，用胳膊或手指搂住那些极其脆弱的，在它们的腿歪得太离谱时帮它们扶正，对那些外国植物也像对英国的一样礼貌，尽管她一个字也听不懂它们在说什么。
 
-它们总体上表现不错，不过有些嘟嘟囔囔地说她带她们走得没有带南希、格蕾丝或桃乐茜远，还有些刮到了她，但那完全是无意的，她太淑女了，不会喊出来。走了这么多路她累了，急着去参加舞会，但她不再害怕了。她不再害怕的原因是现在已经是夜里了，而你记得的，梅梅在黑暗中总是有些古怪。
+它们总体上表现不错，不过有些嘟嘟囔囔地说她带她们走得没有带南希、格蕾丝或桃乐茜远，还有些刮到了她，但那完全是无意的，她太淑女了，不会喊出来。走了这么多路她累了，急着去参加舞会，但她不再害怕了。她不再害怕的原因是现在已经是夜里了，而你记得的，梅米在黑暗中总是有些古怪。
 
 ===Original===
 They were now loath to let her go, for, "If the fairies see you," they warned her, "they will mischief you, stab you to death or compel you to nurse their children or turn you into something tedious, like an evergreen oak." As they said this they looked with affected pity at an evergreen oak, for in winter they are very envious of the evergreens.
@@ -3317,11 +3318,11 @@ She learned from a purple filbert that the court was not in its usual good tempe
 
 "哦，天哪！"橡树尖刻地回嘴道，"站在这里把扣子扣到脖子上，看你们这些可怜的光身子的东西在寒风里打哆嗦，那才叫舒服呢！"
 
-这话让她们生了闷气——虽然是她们自找的——于是她们给梅梅描绘了一幅她如果执意去参加舞会将要面临的非常阴暗的画面。
+这话让她们生了闷气——虽然是她们自找的——于是她们给梅米描绘了一幅她如果执意去参加舞会将要面临的非常阴暗的画面。
 
-她从一棵紫榛树那里得知，宫廷目前心情不好，原因在于圣诞雏菊公爵（Duke of Christmas Daisies）那颗折磨人的心。他是一位东方仙子，深受一种可怕病症的折磨——那就是无法去爱。虽然他在许多国度尝试了许多女士，却一个也爱不上。统治花园的麦布女王（Queen Mab）本来自信满满，以为她的姑娘们能迷住他，但唉，医生说他的心依然是冰冷的。这位相当令人恼火的医生是公爵的私人医师，每次有女士被引见后他立刻去摸公爵的心脏，然后总是摇着他那秃脑袋低声说："冰冷，彻骨地冷！"麦布女王自然觉得丢了脸面，先试着下令让宫廷全体哭泣九分钟，然后迁怒于丘比特们，敕令他们戴上傻瓜帽，直到把公爵冰冻的心融化为止。
+她从一棵紫榛树那里得知，宫廷目前心情不好，原因在于圣诞雏菊公爵（Duke of Christmas Daisies）那颗折磨人的心。他是一位东方仙子，深受一种可怕病症的折磨——那就是无法去爱。虽然他在许多国度尝试了许多女士，却一个也爱不上。统治花园的玛布女王（Queen Mab）本来自信满满，以为她的姑娘们能迷住他，但唉，医生说他的心依然是冰冷的。这位相当令人恼火的医生是公爵的私人医师，每次有女士被引见后他立刻去摸公爵的心脏，然后总是摇着他那秃脑袋低声说："冰冷，彻骨地冷！"玛布女王自然觉得丢了脸面，先试着下令让宫廷全体哭泣九分钟，然后迁怒于丘比特们，敕令他们戴上傻瓜帽，直到把公爵冰冻的心融化为止。
 
-"我真想看看丘比特们戴上他们那可爱的傻瓜帽的样子！"梅梅喊道，便非常鲁莽地跑去找他们了——因为丘比特们最恨被人笑话。
+"我真想看看丘比特们戴上他们那可爱的傻瓜帽的样子！"梅米喊道，便非常鲁莽地跑去找他们了——因为丘比特们最恨被人笑话。
 
 ===Original===
 It is always easy to discover where a fairies' ball is being held, as ribbons are stretched between it and all the populous parts of the Gardens, on which those invited may walk to the dance without wetting their pumps. This night the ribbons were red and looked very pretty on the snow.
@@ -3343,19 +3344,19 @@ It was difficult to know what to reply.
 ===Chinese===
 要找到仙子舞会的地点总是很容易的，因为从会场到花园各处人口稠密的地方都拉了丝带，受邀者可以沿着丝带走去跳舞，不会弄湿鞋子。今晚丝带是红色的，在雪地上看起来非常漂亮。
 
-梅梅沿着一条丝带走了一段，没遇到任何人，但最后看到一队仙子骑士走近了。令她惊讶的是，他们看上去像是从舞会回来的，她来得及把膝盖弯下去、伸出双臂，假装自己是一张花园椅，才躲过了他们。前面六名骑手，后面六名，中间走着一位矜持的女士，拖着长长的裙裾，由两个侍童提着，裙裾上斜倚着一位可爱的姑娘——贵族仙子就是这样出行的。她穿一身金雨色的衣裳，但最令人羡慕的是她的脖子，蓝色的，天鹅绒般的质地，衬得她那串钻石项链无比璀璨——换了白皮肤的脖子可衬不出这种效果。高等仙子们用针刺破自己的皮肤，让蓝色的血液渗出来把自己染上色，除非你见过珠宝店橱窗里那些女士的胸像，否则你无法想象那种炫目的效果。
+梅米沿着一条丝带走了一段，没遇到任何人，但最后看到一队仙子骑士走近了。令她惊讶的是，他们看上去像是从舞会回来的，她来得及把膝盖弯下去、伸出双臂，假装自己是一张花园椅，才躲过了他们。前面六名骑手，后面六名，中间走着一位矜持的女士，拖着长长的裙裾，由两个侍童提着，裙裾上斜倚着一位可爱的姑娘——贵族仙子就是这样出行的。她穿一身金雨色的衣裳，但最令人羡慕的是她的脖子，蓝色的，天鹅绒般的质地，衬得她那串钻石项链无比璀璨——换了白皮肤的脖子可衬不出这种效果。高等仙子们用针刺破自己的皮肤，让蓝色的血液渗出来把自己染上色，除非你见过珠宝店橱窗里那些女士的胸像，否则你无法想象那种炫目的效果。
 
-梅梅还注意到整支队伍似乎都在发怒，鼻子翘得比仙子们翘的安全限度还高。她断定这一定是医生又说了"冰冷，彻骨地冷！"的又一个案例。
+梅米还注意到整支队伍似乎都在发怒，鼻子翘得比仙子们翘的安全限度还高。她断定这一定是医生又说了"冰冷，彻骨地冷！"的又一个案例。
 
-她沿着丝带走到一处，丝带在那里变成了一座桥，横跨一个干涸的水坑。另一个仙子掉了进去，爬不上来。起初这个小仙子害怕梅梅，但梅梅极其好心地帮了她，很快她就坐在梅梅的手掌上，快活地聊了起来，说她叫布朗妮（Brownie），虽然只是个可怜的街头歌手，但她正要去舞会看看公爵会不会看上她。
+她沿着丝带走到一处，丝带在那里变成了一座桥，横跨一个干涸的水坑。另一个仙子掉了进去，爬不上来。起初这个小仙子害怕梅米，但梅米极其好心地帮了她，很快她就坐在梅米的手掌上，快活地聊了起来，说她叫布朗妮（Brownie），虽然只是个可怜的街头歌手，但她正要去舞会看看公爵会不会看上她。
 
-"当然，"她说，"我长得有点丑。"这话说得梅梅很不舒服，因为这个朴实的小东西在仙子中间确实算得上相当丑了。
+"当然，"她说，"我长得有点丑。"这话说得梅米很不舒服，因为这个朴实的小东西在仙子中间确实算得上相当丑了。
 
 不知道该怎么回答才好。
 
 "我知道你觉得我没戏。"布朗妮怯怯地说。
 
-"我没这么说，"梅梅礼貌地回答，"当然你的脸是有一点点不好看，但——"她确实很为难。
+"我没这么说，"梅米礼貌地回答，"当然你的脸是有一点点不好看，但——"她确实很为难。
 
 ===Original===
 Fortunately she remembered about her father and the bazaar. He had gone to a fashionable bazaar where all the most beautiful ladies in London were on view for half-a-crown the second day, but on his return home instead of being dissatisfied with Maimie's mother he had said, "You can't think, my dear, what a relief it is to see a homely face again."
@@ -3371,17 +3372,17 @@ It was amazing and even irritating to her that the Duke of Christmas Daisies sho
 Maimie could also see the pompous doctor feeling the Duke's heart and hear him give utterance to his parrot cry, and she was particularly sorry for the Cupids, who stood in their fools' caps in obscure places and, every time they heard that "Cold, quite cold," bowed their disgraced little heads.
 
 ===Chinese===
-幸好她想起了她父亲和义卖会的事。他去了一场时髦的义卖会，那里展出了伦敦最漂亮的女士们，门票半克朗，可他回到家不但没有嫌弃梅梅的妈妈，反而说："亲爱的，你无法想象，再看到一张普通人的脸是多么令人宽慰的事。"
+幸好她想起了她父亲和义卖会的事。他去了一场时髦的义卖会，那里展出了伦敦最漂亮的女士们，门票半克朗，可他回到家不但没有嫌弃梅米的妈妈，反而说："亲爱的，你无法想象，再看到一张普通人的脸是多么令人宽慰的事。"
 
-梅梅把这个故事讲了一遍，极大地鼓舞了布朗妮。她确实不再有丝毫怀疑公爵会选中她。于是她顺着丝带飞快地跑远了，一边喊着叫梅梅别跟来，免得女王伤害她。
+梅米把这个故事讲了一遍，极大地鼓舞了布朗妮。她确实不再有丝毫怀疑公爵会选中她。于是她顺着丝带飞快地跑远了，一边喊着叫梅米别跟来，免得女王伤害她。
 
-但梅梅的好奇心拉着她往前走，不一会儿，在七棵西班牙栗树那里，她看到了一道奇异的光芒。她悄悄爬到很近的地方，然后从一棵树后面偷看。
+但梅米的好奇心拉着她往前走，不一会儿，在七棵西班牙栗树那里，她看到了一道奇异的光芒。她悄悄爬到很近的地方，然后从一棵树后面偷看。
 
-那光芒有你头那么高，由无数萤火虫互相攀附着组成，在仙子舞圈上方撑起一座璀璨的华盖。有成千上万的小人在周围观看，但和那光圈中光芒万丈的身影相比，他们都隐没在阴影里，颜色暗淡。光圈中的仙子们耀眼得令梅梅不停地眨眼。
+那光芒有你头那么高，由无数萤火虫互相攀附着组成，在仙子舞圈上方撑起一座璀璨的华盖。有成千上万的小人在周围观看，但和那光圈中光芒万丈的身影相比，他们都隐没在阴影里，颜色暗淡。光圈中的仙子们耀眼得令梅米不停地眨眼。
 
 令她惊异甚至恼火的是，圣诞雏菊公爵居然能持续不断地不坠入爱河：他依然游离于爱情之外。这一点从女王和大臣们羞惭的神情（尽管他们假装不在意）可以看出，从那些被引荐给他、被告知请继续往前走时顿时泪流满面的可爱女士们可以看出，从公爵自己那张阴郁至极的脸也可以看出。
 
-梅梅还能看到那位趾高气扬的医生在摸公爵的心脏，听到他一遍遍重复他的鹦鹉式的口头禅。她特别同情丘比特们——他们戴着傻瓜帽站在角落里，每次听到那句"冰冷，彻骨地冷"，就把蒙羞的小脑袋耷拉下来。
+梅米还能看到那位趾高气扬的医生在摸公爵的心脏，听到他一遍遍重复他的鹦鹉式的口头禅。她特别同情丘比特们——他们戴着傻瓜帽站在角落里，每次听到那句"冰冷，彻骨地冷"，就把蒙羞的小脑袋耷拉下来。
 
 ===Original===
 She was disappointed not to see Peter Pan, and I may as well tell you now why he was so late that night. It was because his boat had got wedged on the Serpentine between fields of floating ice, through which he had to break a perilous passage with his trusty paddle.
@@ -3397,13 +3398,13 @@ Maimie craned forward eagerly to see how her friend fared, though she had really
 "Bless my soul!" cried the doctor, and by this time of course the excitement among the spectators was tremendous, fairies fainting right and left.
 
 ===Chinese===
-她失望地没有看到彼得·潘，我现在不妨告诉你他那天晚上为什么来得这么晚。因为他的船在蛇湖（Serpentine）上卡在了浮冰之间的狭缝里，他不得不用他那把可靠的桨劈出一条危险的通道。
+她失望地没有看到彼得·潘，我现在不妨告诉你他那天晚上为什么来得这么晚。因为他的船在蛇形湖（Serpentine）上卡在了浮冰之间的狭缝里，他不得不用他那把可靠的桨劈出一条危险的通道。
 
 仙子们几乎还没有注意到他缺席，因为他们根本跳不起来，心情太沉重了。他们伤心的时候会忘记所有的舞步，快活的时候又会想起来。大卫告诉我，仙子们从来不说"我们很开心"，他们说的是"我们很想跳舞"。
 
 好，他们看上去确实一点都不想跳舞——这时围观者中突然爆发出一阵笑声，原来是布朗妮来了，她坚持要行使自己被引荐给公爵的权利。
 
-梅梅急切地伸长脖子想看看她的朋友命运如何，虽然她其实不抱什么希望；除了布朗妮自己，似乎没有人对她抱任何希望——然而布朗妮绝对自信。她被领到公爵面前，医生心不在焉地把一根手指按在公爵的胸膛上——为了方便，公爵的钻石衬衫上开了一扇小暗门——正机械地准备说"冰冷，彻——"，突然停住了。
+梅米急切地伸长脖子想看看她的朋友命运如何，虽然她其实不抱什么希望；除了布朗妮自己，似乎没有人对她抱任何希望——然而布朗妮绝对自信。她被领到公爵面前，医生心不在焉地把一根手指按在公爵的胸膛上——为了方便，公爵的钻石衬衫上开了一扇小暗门——正机械地准备说"冰冷，彻——"，突然停住了。
 
 "这是怎么回事？"他叫道，先像摇表一样摇了摇那颗心脏，然后把耳朵贴上去。
 
@@ -3429,7 +3430,7 @@ How the crowd cheered and leapt! Trumpets brayed, the moon came out, and immedia
 
 你无法想象这造成了怎样的效果。布朗妮向公爵张开双臂，他一头扑了进去；女王跳进了宫务大臣的怀抱；宫廷里的女士们纷纷跳进了各自的绅士们的怀抱——因为效仿女王的一举一动是宫廷礼仪。就这样，一瞬间大约五十桩婚事成了——因为互相跳进对方的怀里就是仙子的婚礼。当然需要一位牧师在场。
 
-人群欢欣鼓舞！号角齐鸣，月亮出来了，一千对舞伴立刻抓住月光，就像抓住五月舞会的彩带一样，在仙子舞圈周围狂喜地跳起了华尔兹。最令人欣喜的一幕是：丘比特们从头上揪下可恨的傻瓜帽，高高抛向空中。然后梅梅去把一切都搞砸了。她忍不住。她为她小朋友的好运高兴得发了狂，于是她向前走了几步，欣喜若狂地喊道："哦，布朗妮，太棒了！"
+人群欢欣鼓舞！号角齐鸣，月亮出来了，一千对舞伴立刻抓住月光，就像抓住五月舞会的彩带一样，在仙子舞圈周围狂喜地跳起了华尔兹。最令人欣喜的一幕是：丘比特们从头上揪下可恨的傻瓜帽，高高抛向空中。然后梅米去把一切都搞砸了。她忍不住。她为她小朋友的好运高兴得发了狂，于是她向前走了几步，欣喜若狂地喊道："哦，布朗妮，太棒了！"
 
 ===Original===
 Everybody stood still, the music ceased, the lights went out, and all in the time you may take to say "Oh dear!" An awful sense of her peril came upon Maimie, too late she remembered that she was a lost child in a place where no human must be between the locking and the opening of the gates, she heard the murmur of an angry multitude, she saw a thousand swords flashing for her blood, and she uttered a cry of terror and fled.
@@ -3437,7 +3438,7 @@ Everybody stood still, the music ceased, the lights went out, and all in the tim
 How she ran! and all the time her eyes were starting out of her head. Many times she lay down, and then quickly jumped up and ran on again. Her little mind was so entangled in terrors that she no longer knew she was in the Gardens. The one thing she was sure of was that she must never cease to run, and she thought she was still running long after she had dropped in the Figs and gone to sleep. She thought the snowflakes falling on her face were her mother kissing her good night. She thought her coverlet of snow was a warm blanket, and tried to pull it over her head. And when she heard talking through her dreams she thought it was mother bringing father to the nursery door to look at her as she slept. But it was the fairies.
 
 ===Chinese===
-所有人僵住了，音乐停了，灯灭了——这一切都在你说一声"哦天哪！"的时间里完成了。一阵可怕的危险感向梅梅袭来，她这才想起自己是一个走失的孩子，正处于闭园和开园之间无人该在的地方。她听到了愤怒的众人的低语，看到一千把剑闪着寒光要取她的命，她发出一声惊恐的尖叫，拔腿就跑。
+所有人僵住了，音乐停了，灯灭了——这一切都在你说一声"哦天哪！"的时间里完成了。一阵可怕的危险感向梅米袭来，她这才想起自己是一个走失的孩子，正处于闭园和开园之间无人该在的地方。她听到了愤怒的众人的低语，看到一千把剑闪着寒光要取她的命，她发出一声惊恐的尖叫，拔腿就跑。
 
 她跑得多么快啊！眼睛几乎要从眼眶里蹦出来。她多次趴倒在地上，又立刻跳起来继续跑。她小小的心灵被恐惧缠绕得一塌糊涂，连自己身在花园都不知道了。她唯一确定的是绝对不能停止奔跑，而且她在无花果丛（the Figs）里倒下睡着之后，很久都以为自己还在跑。她以为飘落在脸上的雪花是妈妈在亲她道晚安。她以为身上的雪被子是一条温暖的毯子，还想把它拉过头顶。当她在梦中听到说话声时，她以为是妈妈带爸爸到育儿室门口看她睡觉。但那是仙子们。
 
@@ -3451,9 +3452,9 @@ But though they found her deep in snow in the Figs, it seemed impossible to than
 ===Chinese===
 我很高兴能说，他们已经不想伤害她了。她跑掉的时候，他们愤怒地喊着"杀了她！""把她变成一样极其讨厌的东西！"之类的话，但追击因为他们争论该谁走在前面而耽搁了，这给了布朗妮公爵夫人（Duchess Brownie）时间，她扑到女王面前请求赐予一个恩典。
 
-每位新娘都有权请求一个恩典，她请求的是梅梅的命。"除这个之外什么都行，"麦布女王严厉地回答。全体仙子齐声附和："除这个之外什么都行。"但当他们了解到梅梅如何帮助了布朗妮，使她得以参加舞会，为他们赢得了莫大的荣耀和名声时，他们为这个小人类欢呼了三声，然后像一支军队一样出发去感谢她，宫廷走在前面，华盖紧随其后。他们在雪地里循着梅梅的脚印很容易就找到了她。
+每位新娘都有权请求一个恩典，她请求的是梅米的命。"除这个之外什么都行，"玛布女王严厉地回答。全体仙子齐声附和："除这个之外什么都行。"但当他们了解到梅米如何帮助了布朗妮，使她得以参加舞会，为他们赢得了莫大的荣耀和名声时，他们为这个小人类欢呼了三声，然后像一支军队一样出发去感谢她，宫廷走在前面，华盖紧随其后。他们在雪地里循着梅米的脚印很容易就找到了她。
 
-但虽然他们在无花果丛的深雪中找到了她，感谢梅梅似乎是不可能的，因为他们叫不醒她。他们照形式走了个过场——也就是说，新国王站在她身上，给她念了一篇长长的欢迎辞，但她一个字也没听见。他们也把雪从她身上拂去了，但雪很快又盖上了，他们看到她有冻死的危险。
+但虽然他们在无花果丛的深雪中找到了她，感谢梅米似乎是不可能的，因为他们叫不醒她。他们照形式走了个过场——也就是说，新国王站在她身上，给她念了一篇长长的欢迎辞，但她一个字也没听见。他们也把雪从她身上拂去了，但雪很快又盖上了，他们看到她有冻死的危险。
 
 ===Original===
 "Turn her into something that does not mind the cold," seemed a good suggestion of the doctor's, but the only thing they could think of that does not mind cold was a snowflake. "And it might melt," the Queen pointed out, so that idea had to be given up.
@@ -3465,9 +3466,9 @@ The house was exactly the size of Maimie and perfectly lovely. One of her arms w
 ===Chinese===
 "把她变成一样不怕冷的东西，"医生提了个好建议，但他们能想到的不怕冷的东西只有雪花。"但雪花会融化。"女王指出了这一点，所以这个主意只好放弃了。
 
-他们做了一次壮举般的尝试，想把她抬到一个避风的地方，但虽然有这么多人，她实在太重了。此时所有女士都用手帕擦着眼泪，但很快丘比特们想出了一个绝妙的主意。"给她建一座房子！"他们喊道，所有人立刻意识到这正是该做的事。一瞬间，一百个仙子伐木工爬到了树枝上，建筑师们围着梅梅跑来跑去给她量尺寸；一个砖瓦厂在她脚边拔地而起，七十五名泥瓦匠搬来了奠基石，女王亲自奠了基；工头被指派来挡住不干活的人；脚手架搭建起来；到处响着锤子、凿子和车床的声音。到这时候屋顶已经盖好了，装玻璃的工人正在装窗户。
+他们做了一次壮举般的尝试，想把她抬到一个避风的地方，但虽然有这么多人，她实在太重了。此时所有女士都用手帕擦着眼泪，但很快丘比特们想出了一个绝妙的主意。"给她建一座房子！"他们喊道，所有人立刻意识到这正是该做的事。一瞬间，一百个仙子伐木工爬到了树枝上，建筑师们围着梅米跑来跑去给她量尺寸；一个砖瓦厂在她脚边拔地而起，七十五名泥瓦匠搬来了奠基石，女王亲自奠了基；工头被指派来挡住调皮的男孩们；脚手架搭建起来；到处响着锤子、凿子和车床的声音。到这时候屋顶已经盖好了，装玻璃的工人正在装窗户。
 
-那房子和梅梅一样大，漂亮极了。她的一只手臂是伸出去的，这让他们为难了一秒钟，但他们围着那只手臂建了一道游廊，通向前门。窗户像彩色画册那么大，门小一些，但她掀掉屋顶就能轻松地出去。仙子们照他们的惯例，为自己的聪明才智高兴地拍起手来。他们全都疯狂地爱上了这座小房子，舍不得承认已经造完了。于是他们给它添了许多小额外的修饰，添完又添。
+那房子和梅米一样大，漂亮极了。她的一只手臂是伸出去的，这让他们为难了一秒钟，但他们围着那只手臂建了一道游廊，通向前门。窗户像彩色画册那么大，门小一些，但她掀掉屋顶就能轻松地出去。仙子们照他们的惯例，为自己的聪明才智高兴地拍起手来。他们全都疯狂地爱上了这座小房子，舍不得承认已经造完了。于是他们给它添了许多额外的小修饰，添完又添。
 
 ===Original===
 For instance, two of them ran up a ladder and put on a chimney.
@@ -3527,13 +3528,13 @@ Maimie stamped her foot naughtily, and was putting her fingers to her eyes, when
 
 哦，小房子现在多漂亮啊！但它终于真正真正地造完了，他们不得不离开它回去跳舞。他们走的时候都向它飞吻，最后走的是布朗妮。她比其他人多留了一会儿，往烟囱里放了一个甜美的梦。
 
-整夜，那座精美的小房子都矗立在无花果丛中守护着梅梅，而她浑然不知。她一直睡到那个梦完完整整地做完，在清晨破晓之际醒来，感到说不出的舒适。她差点又睡着了，然后她喊了一声"托尼"，因为她以为自己在育儿室里。托尼没有回答，她坐了起来，头撞到了屋顶，屋顶像箱盖一样打开了。她惊讶地看到周围是白雪皑皑的肯辛顿花园。她不在育儿室里，便怀疑这到底是不是自己，于是掐了掐自己的脸颊，然后确认了这就是自己，这才想起自己正处于一场大冒险之中。她现在记起了从关门到逃离仙子之间发生的一切，但她问自己，她是怎么到这个奇怪的地方来的呢？她从屋顶踩过花园走了出来，然后看到了她度过了整夜的可爱小房子。它如此令她着迷，她什么别的都想不起来了。
+整夜，那座精美的小房子都矗立在无花果丛中守护着梅米，而她浑然不知。她一直睡到那个梦完完整整地做完，在清晨破晓之际醒来，感到说不出的舒适。她差点又睡着了，然后她喊了一声"托尼"，因为她以为自己在育儿室里。托尼没有回答，她坐了起来，头撞到了屋顶，屋顶像箱盖一样打开了。她惊讶地看到周围是白雪皑皑的肯辛顿花园。她不在育儿室里，便怀疑这到底是不是自己，于是掐了掐自己的脸颊，然后确认了这就是自己，这才想起自己正处于一场大冒险之中。她现在记起了从关门到逃离仙子之间发生的一切，但她问自己，她是怎么到这个奇怪的地方来的呢？她从屋顶踩过花园走了出来，然后看到了她度过了整夜的可爱小房子。它如此令她着迷，她什么别的都想不起来了。
 
 "哦，你这小可爱，哦，你这小甜心，哦，你这小宝贝！"她叫道。
 
-也许是人声吓到了小房子，或者也许它知道自己大功告成了，因为梅梅话音刚落它就开始缩小。它缩得极慢，她几乎不敢相信它在缩小，但她很快明白了它现在装不下她了。它依然和从前一样完整，但越来越小，花园也同时萎缩，雪从四面八方围上来，把房子和花园都裹住了。现在房子只有小狗窝那么大了，然后只有诺亚方舟那么大，但你仍然能看到烟、门把手和墙上的玫瑰，一样不少。萤火虫的光也在变暗，但还在那里。"小可爱，最漂亮的，别走！"梅梅跪下来喊道，因为小房子现在只有线轴那么大了，但依然完整。但当她哀求地伸出双臂时，雪从四面围了上来，直到合拢在一起，小房子所在的地方只剩下一片完整的雪原。
+也许是人声吓到了小房子，或者也许它知道自己大功告成了，因为梅米话音刚落它就开始缩小。它缩得极慢，她几乎不敢相信它在缩小，但她很快明白了它现在装不下她了。它依然和从前一样完整，但越来越小，花园也同时萎缩，雪从四面八方围上来，把房子和花园都裹住了。现在房子只有小狗窝那么大了，然后只有诺亚方舟那么大，但你仍然能看到烟、门把手和墙上的玫瑰，一样不少。萤火虫的光也在变暗，但还在那里。"小可爱，最漂亮的，别走！"梅米跪下来喊道，因为小房子现在只有线轴那么大了，但依然完整。但当她哀求地伸出双臂时，雪从四面围了上来，直到合拢在一起，小房子所在的地方只剩下一片完整的雪原。
 
-梅梅任性地跺了跺脚，正要把手指放到眼睛上，这时她听到一个温柔的声音说："别哭，漂亮的人类，别哭。"她转过身，看到一个美丽的裸体小男孩正忧伤地望着她。她立刻认出他一定是彼得·潘。
+梅米任性地跺了跺脚，正要把手指放到眼睛上，这时她听到一个温柔的声音说："别哭，漂亮的人类，别哭。"她转过身，看到一个美丽的裸体小男孩正忧伤地望着她。她立刻认出他一定是彼得·潘。
 
 ## XVIII / 彼得的山羊
 
@@ -3625,7 +3626,7 @@ She said, out of pity for him, "I shall give you a kiss if you like," but though
 But you must not think that Peter Pan was a boy to pity rather than to admire; if Maimie began by thinking this, she soon found she was very much mistaken. Her eyes glistened with admiration when he told her of his adventures, especially of how he went to and fro between the island and the Gardens in the Thrush's Nest.
 
 ===Chinese===
-但你千万别以为彼得·潘是个令人怜悯而非令人钦佩的男孩；如果梅米一开始这么想，她很快就发现自己大错特错了。当彼得告诉她自己的冒险经历，尤其是他怎样乘着画眉鸟的巢（Thrush's Nest）在小岛和花园之间来来往往时，她的眼睛闪烁着钦佩的光芒。
+但你千万别以为彼得·潘是个令人怜悯而非令人钦佩的男孩；如果梅米一开始这么想，她很快就发现自己大错特错了。当彼得告诉她自己的冒险经历，尤其是他怎样乘着画眉鸟巢（Thrush's Nest）在小岛和花园之间来来往往时，她的眼睛闪烁着钦佩的光芒。
 
 ===Original===
 "How romantic," Maimie exclaimed, but it was another unknown word, and he hung his head thinking she was despising him.
@@ -3823,7 +3824,7 @@ He said it, but he could no longer look her in the face.
 "Then," said Peter, not without grimness, "step in, if you feel so sure of her," and he helped Maimie into the Thrush's Nest.
 
 ===Chinese===
-"那好，"彼得不无冷峻地说，"既然你对她那么有把握，就请上船吧。"他扶梅米登上了画眉鸟的巢。
+"那好，"彼得不无冷峻地说，"既然你对她那么有把握，就请上船吧。"他扶梅米登上了画眉鸟巢。
 
 ===Original===
 "But why don't you look at me?" she asked, taking him by the arm.
@@ -3913,7 +3914,7 @@ Then he pressed a last thimble on her sweet little mouth, and covered his face w
 She leapt into his arms, so that it was a sort of fairy wedding, and then she hurried away. Oh, how she hastened to the gates! Peter, you may be sure, was back in the Gardens that night as soon as Lockout sounded, but he found no Maimie, and so he knew she had been in time. For long he hoped that some night she would come back to him; often he thought he saw her waiting for him by the shore of the Serpentine as his bark drew to land, but Maimie never went back. She wanted to, but she was afraid that if she saw her dear Betwixt-and-Between again she would linger with him too long, and besides the ayah now kept a sharp eye on her. But she often talked lovingly of Peter and she knitted a kettle-holder for him, and one day when she was wondering what Easter present he would like, her mother made a suggestion.
 
 ===Chinese===
-她扑进他的怀抱，这算是一场童话婚礼，然后她匆匆走了。哦，她是多么急切地朝大门奔去啊！你尽可放心，那天晚上关门声一响，彼得就回到了花园里，但他没有找到梅米，于是知道她及时赶到了。很久以来，他一直盼着有天晚上她会回到他身边；他常常以为自己看到她在蛇形湖岸边等他，而他的小船正靠岸，但梅米再也没有回来。她想回去，但她害怕如果再见到亲爱的"非此非彼"，就会在他身边待得太久，而且如今那个保姆（ayah）也严密地看管着她了。但她常常深情地谈起彼得，还给他织了一个水壶垫。有一天，她正想着复活节该送他什么礼物，她的母亲提出了一个建议。
+她扑进他的怀抱，这算是一场童话婚礼，然后她匆匆走了。哦，她是多么急切地朝大门奔去啊！你尽可放心，那天晚上禁园时间一到，彼得就回到了花园里，但他没有找到梅米，于是知道她及时赶到了。很久以来，他一直盼着有天晚上她会回到他身边；他常常以为自己看到她在蛇形湖岸边等他，而他的小船正靠岸，但梅米再也没有回来。她想回去，但她害怕如果再见到亲爱的"非此非彼"，就会在他身边待得太久，而且如今那个阿妈（ayah）也严密地看管着她了。但她常常深情地谈起彼得，还给他织了一个水壶垫。有一天，她正想着复活节该送他什么礼物，她的母亲提出了一个建议。
 
 ===Original===
 "Nothing," she said thoughtfully, "would be so useful to him as a goat."
@@ -3955,7 +3956,7 @@ She leapt into his arms, so that it was a sort of fairy wedding, and then she hu
 Her mother knew a way, and next day, accompanied by Tony (who was really quite a nice boy, though of course he could not compare), they went to the Gardens, and Maimie stood alone within a fairy ring, and then her mother, who was a rather gifted lady, said,
 
 ===Chinese===
-她母亲知道一个办法。第二天，在托尼（他其实是个挺不错的孩子，虽然当然不能和彼得相比）的陪同下，他们去了花园。梅米独自站在一个仙人圈里，然后她母亲——一位相当有天赋的女士——说道：
+她母亲知道一个办法。第二天，在托尼（他其实是个挺不错的孩子，虽然当然不能和彼得相比）的陪同下，他们去了花园。梅米独自站在一个仙子环里，然后她母亲——一位相当有天赋的女士——说道：
 
 ===Original===
 "My daughter, tell me, if you can,
@@ -3963,9 +3964,9 @@ Her mother knew a way, and next day, accompanied by Tony (who was really quite a
 What have you got for Peter Pan?"
 
 ===Chinese===
-"我的女儿，请你告诉我，
+"我的女儿，快快讲一番，
 
-你给彼得·潘带了什么？"
+你带了什么给彼得·潘？"
 
 ===Original===
 To which Maimie replied,
@@ -3979,9 +3980,9 @@ To which Maimie replied,
 Observe me cast it far and wide."
 
 ===Chinese===
-"我有一只山羊给他骑，
+"我有山羊给他骑着跑，
 
-看我把它远远抛去。"
+看我把它远远往下抛。"
 
 ===Original===
 She then flung her arms about as if she were sowing seed, and turned round three times.
@@ -4001,9 +4002,9 @@ Next Tony said,
 Wilt ne'er again make me to fear?"
 
 ===Chinese===
-"若潘（P.）在此寻得此物，
+"若潘（P.）在此寻得这礼物，
 
-你可愿永不再令我惧？"
+你可愿永不再令我惊怖？"
 
 ===Original===
 And Maimie answered,
@@ -4017,9 +4018,9 @@ And Maimie answered,
 Never to see goats anywhere."
 
 ===Chinese===
-"我郑重起誓无论明暗，
+"不论黑夜白昼我愿起誓言，
 
-绝不再见山羊在任何地方。"
+绝不再让山羊出现在眼前。"
 
 ===Original===
 She also left a letter to Peter in a likely place, explaining what she had done, and begging him to ask the fairies to turn the goat into one convenient for riding on. Well, it all happened just as she hoped, for Peter found the letter, and of course nothing could be easier for the fairies than to turn the goat into a real one, and so that is how Peter got the goat on which he now rides round the Gardens every night playing sublimely on his pipe. And Maimie kept her promise and never frightened Tony with a goat again, though I have heard that she created another animal. Until she was quite a big girl she continued to leave presents for Peter in the Gardens (with letters explaining how humans play with them), and she is not the only one who has done this. David does it, for instance, and he and I know the likeliest place for leaving them in, and we shall tell you if you like, but for mercy's sake don't ask us before Porthos, for were he to find out the place he would take every one of them.
@@ -4043,7 +4044,7 @@ And the little house? Every lawful night (that is to say, every night except bal
 But you must not think that, because somewhere among the trees the little house is twinkling, it is a safe thing to remain in the Gardens after Lockout Time. If the bad ones among the fairies happen to be out that night they will certainly mischief you, and even though they are not, you may perish of cold and dark before Peter Pan comes round. He has been too late several times, and when he sees he is too late he runs back to the Thrush's Nest for his paddle, of which Maimie had told him the true use, and he digs a grave for the child and erects a little tombstone and carves the poor thing's initials on it. He does this at once because he thinks it is what real boys would do, and you must have noticed the little stones and that there are always two together. He puts them in twos because it seems less lonely. I think that quite the most touching sight in the Gardens is the two tombstones of Walter Stephen Matthews and Phoebe Phelps. They stand together at the spot where the parishes of Westminster St. Mary's is said to meet the parish of Paddington. Here Peter found the two babes, who had fallen unnoticed from their perambulators, Phoebe aged thirteen months and Walter probably still younger, for Peter seems to have felt a delicacy about putting any age on his stone. They lie side by side, and the simple inscriptions read
 
 ===Chinese===
-但你千万别以为，因为小屋在树林某处闪烁着光芒，在关门之后留在花园里就是安全的。如果仙子里的坏家伙们碰巧那晚出门，它们一定会捉弄你，即便它们不在，你也可能在彼得·潘赶来之前冻死或在黑暗中丧命。他已经迟到过好几次了，当他发现自己来迟了，就跑回画眉鸟的巢去拿他的船桨——梅米曾告诉过他船桨的真正用途——然后他为那个孩子掘一个坟墓，竖起一块小小的墓碑，刻上那可怜的小东西的姓名首字母。他立刻就做这些，因为他认为这是真正的男孩会做的事。你一定注意到那些小石碑了，而且总是两块放在一起。他把它们成双成对地放，因为这样看起来不那么孤单。我觉得花园里最令人动容的景象，就是沃尔特·斯蒂芬·马修斯（Walter Stephen Matthews）和菲比·菲尔普斯（Phoebe Phelps）的两块墓碑。它们并肩矗立在据说威斯敏斯特圣玛丽教区（Westminster St. Mary's）与帕丁顿教区（Paddington）交界的地方。彼得在这里发现了这两个从婴儿车里无声无息跌落的孩子，菲比十三个月大，沃尔特大概还更小，因为彼得似乎不太愿意在石碑上刻年龄。他们并肩而卧，简朴的碑文写着：
+但你千万别以为，因为小屋在树林某处闪烁着光芒，在禁园时间之后留在花园里就是安全的。如果仙子里的坏家伙们碰巧那晚出门，它们一定会捉弄你，即便它们不在，你也可能在彼得·潘赶来之前冻死或在黑暗中丧命。他已经迟到过好几次了，当他发现自己来迟了，就跑回画眉鸟巢去拿他的船桨——梅米曾告诉过他船桨的真正用途——然后他为那个孩子掘一个坟墓，竖起一块小小的墓碑，刻上那可怜的小东西的姓名首字母。他立刻就做这些，因为他认为这是真正的男孩会做的事。你一定注意到那些小石碑了，而且总是两块放在一起。他把它们成双成对地放，因为这样看起来不那么孤单。我觉得花园里最令人动容的景象，就是沃尔特·斯蒂芬·马修斯（Walter Stephen Matthews）和菲比·菲尔普斯（Phoebe Phelps）的两块墓碑。它们并肩矗立在据说威斯敏斯特圣玛丽教区（Westminster St. Mary's）与帕丁顿教区（Paddington）交界的地方。彼得在这里发现了这两个从婴儿车里无声无息跌落的孩子，菲比十三个月大，沃尔特大概还更小，因为彼得似乎不太愿意在石碑上刻年龄。他们并肩而卧，简朴的碑文写着：
 
 ===Original===
 W.
@@ -4243,7 +4244,7 @@ Of how I had stood by the open door listening to his sweet breathing, had stood 
 
 想着我如何站在敞开的门口倾听他甜美的呼吸，站了那么久，久到忘了他的名字，叫他蒂莫西（Timothy）。
 
-## XX / 第二十章
+## XX / 大卫与波托斯之比较
 
 ===Original===
 David and Porthos Compared
@@ -4255,7 +4256,7 @@ David and Porthos Compared
 But Mary spoilt it all, when I sent David back to her in the morning, by inquiring too curiously into his person and discovering that I had put his combinations on him with the buttons to the front. For this I wrote her the following insulting letter. When Mary does anything that specially annoys me I send her an insulting letter. I once had a photograph taken of David being hanged on a tree. I sent her that. You can't think of all the subtle ways of grieving her I have. No woman with the spirit of a crow would stand it.
 
 ===Chinese===
-但玛丽（Mary）把一切都搞砸了。早上我把大卫（David）送回给她时，她把孩子翻来覆去地检查，发现我把他的连体内衣的扣子扣到了前面。为此我给她写了下面这封侮辱性的信。每当玛丽做了什么特别惹恼我的事，我就给她写一封侮辱性的信。有一次我还拍了一张大卫被吊在树上的照片寄给她。你想不到我有一百种巧妙的方法让她伤心。连一个有着乌鸦脾气的女人都受不了。
+但玛丽（Mary）把一切都搞砸了。早上我把大卫（David）送回给她时，她把孩子翻来覆去地检查，发现我把他的连体内衣的扣子扣到了前面。为此我给她写了下面这封侮辱性的信。每当玛丽做了什么特别惹恼我的事，我就给她写一封侮辱性的信。有一次我还拍了一张大卫被吊在树上的照片寄给她。你想不到我有多少巧妙的方法让她伤心。连一个有着乌鸦脾气的女人都受不了。
 
 ===Original===
 "Dear Madam [I wrote], It has come to my knowledge that when you walk in the Gardens with the boy David you listen avidly for encomiums of him and of your fanciful dressing of him by passersby, storing them in your heart the while you make vain pretence to regard them not: wherefore lest you be swollen by these very small things I, who now know David both by day and by night, am minded to compare him and Porthos the one with the other, both in this matter and in other matters of graver account. And touching this matter of outward show, they are both very lordly, and neither of them likes it to be referred to, but they endure in different ways. For David says 'Oh, bother!' and even at times hits out, but Porthos droops his tail and lets them have their say. Yet is he extolled as beautiful and a darling ten times for the once that David is extolled.
@@ -4297,7 +4298,7 @@ But Mary spoilt it all, when I sent David back to her in the morning, by inquiri
 "And now to come to those qualities in which David excels over Porthos﻿—the first is that he is no snob but esteems the girl Irene (pretentiously called his nurse) more than any fine lady, and envies every ragged boy who can hit to leg. Whereas Porthos would have every class keep its place, and though fond of going down into the kitchen, always barks at the top of the stairs for a servile invitation before he graciously descends. Most of the servants in our street have had the loan of him to be photographed with, and I have but now seen him stalking off for that purpose with a proud little housemaid who is looking up to him as if he were a warrior for whom she had paid a shilling.
 
 ===Chinese===
-"现在来说说大卫胜过波托斯的那些品质——第一是他不势利，把姑娘艾琳（Irene）——她装模作样地自称是他的保姆——看得比任何贵妇人都重，而且羡慕每一个衣衫褴褛但会踢腿的孩子。而波托斯则要求每个阶级各安其位，虽然喜欢下到厨房去，但总要在楼梯顶上汪汪叫几声，非要人家毕恭毕敬地请他，他才肯纡尊降贵下去。我们那条街上的仆人们大多借过他去拍照，我刚才还看见他正趾高气扬地跟着一个骄傲的小女仆走了——她仰望着他，好像他是她花了一先令请来的一位英雄。
+"现在来说说大卫胜过波托斯的那些品质——第一是他不势利，把姑娘艾琳（Irene）——她装模作样地自称是他的保姆——看得比任何贵妇人都重，而且羡慕每一个衣衫褴褛但会打腿侧击球的孩子。而波托斯则要求每个阶级各安其位，虽然喜欢下到厨房去，但总要在楼梯顶上汪汪叫几声，非要人家毕恭毕敬地请他，他才肯纡尊降贵下去。我们那条街上的仆人们大多借过他去拍照，我刚才还看见他正趾高气扬地跟着一个骄傲的小女仆走了——她仰望着他，好像他是她花了一先令请来的一位英雄。
 
 ===Original===
 "Again, when David and Porthos are in their bath, praise is due to the one and must be withheld from the other. For David, as I have noticed, loves to splash in his bath and to slip back into it from the hands that would transfer him to a towel. But Porthos stands in his bath drooping abjectly like a shamed figure cut out of some limp material.
@@ -4371,13 +4372,13 @@ We had been together, we three, in my rooms, David telling me about the fairy la
 Fairy me tribber is what you say to the fairies when you want them to give you a cup of tea, but it is not so easy as it looks, for all the *r*'s should be pronounced as *w*'s, and I forget this so often that David believes I should find difficulty in making myself understood.
 
 ===Chinese===
-"Fairy me tribber"是你想让仙人给你端杯茶时说的话，但做起来并不像看上去那么容易，因为所有的 *r* 都要发成 *w* 的音，而我总是忘记这一点，以至于大卫觉得我根本没法让人听懂。
+"Fairy me tribber"是你想让仙子给你端杯茶时说的话，但做起来并不像看上去那么容易，因为所有的 *r* 都要发成 *w* 的音，而我总是忘记这一点，以至于大卫觉得我根本没法让人听懂。
 
 ===Original===
 "What would you say," he asked me, "if you wanted them to turn you into a hollyhock?" He thinks the ease with which they can turn you into things is their most engaging quality.
 
 ===Chinese===
-"如果你想要他们把你变成一株蜀葵（hollyhock），你会怎么说？"他问我。他认为仙人能轻而易举地把人变成各种东西，这是他们最迷人的本事。
+"如果你想要他们把你变成一株蜀葵（hollyhock），你会怎么说？"他问我。他认为仙子能轻而易举地把人变成各种东西，这是他们最迷人的本事。
 
 ===Original===
 The answer is Fairy me lukka, but though he had often told me this I again forgot the lukka.
@@ -4401,7 +4402,7 @@ He himself had provided me with this objection not long before, but now he seeme
 Fairy me bola means "Turn me back again," and David's discovery made me uncomfortable, for I knew he had hitherto kept his distance of the fairies mainly because of a feeling that their conversions are permanent.
 
 ===Chinese===
-"Fairy me bola"的意思是"再把我变回来"。大卫的这个发现让我不安起来，因为我知道他之前一直对仙人敬而远之，主要就是因为觉得他们一旦把你变过去就变不回来了。
+"Fairy me bola"的意思是"再把我变回来"。大卫的这个发现让我不安起来，因为我知道他之前一直对仙子敬而远之，主要就是因为觉得他们一旦把你变过去就变不回来了。
 
 ===Original===
 So I returned him to his home. I send him home from my rooms under the care of Porthos. I may walk on the other side unknown to them, but they have no need of me, for at such times nothing would induce Porthos to depart from the care of David. If anyone addresses them he growls softly and shows the teeth that crunch bones as if they were biscuits. Thus amicably the two pass on to Mary's house, where Porthos barks his knock-and-ring bark till the door is opened. Sometimes he goes in with David, but on this occasion he said goodbye on the step. Nothing remarkable in this, but he did not return to me, not that day nor next day nor in weeks and months. I was a man distraught; and David wore his knuckles in his eyes. Conceive it, we had lost our dear Porthos—at least—well—something disquieting happened. I don't quite know what to think of it even now. I know what David thinks. However, you shall think as you choose.
@@ -4413,7 +4414,7 @@ So I returned him to his home. I send him home from my rooms under the care of P
 My first hope was that Porthos had strolled to the Gardens and got locked in for the night, and almost as soon as Lockout was over I was there to make inquiries. But there was no news of Porthos, though I learned that someone was believed to have spent the night in the Gardens, a young gentleman who walked out hastily the moment the gates were opened. He had said nothing, however, of having seen a dog. I feared an accident now, for I knew no thief could steal him, yet even an accident seemed incredible, he was always so cautious at crossings; also there could not possibly have been an accident to Porthos without there being an accident to something else.
 
 ===Chinese===
-我最初指望的是波托斯逛到了花园里，被锁在里面过夜了，所以闭园刚一结束我就赶去打听。但没有关于波托斯的任何消息，不过我听说有人据说在花园里过了一夜——一位年轻的先生，园门一开就匆匆走了出来。但他没有提到见过一只狗。这时我开始担心出了事故，因为我知道没有小偷能偷走它，然而即便是事故似乎也不太可能，它在路口总是那么小心翼翼的；况且波托斯要是出了什么事，不可能不牵连到别的什么东西。
+我最初指望的是波托斯逛到了花园里，被锁在里面过夜了，所以禁园时间刚一结束我就赶去打听。但没有关于波托斯的任何消息，不过我听说有人据说在花园里过了一夜——一位年轻的先生，园门一开就匆匆走了出来。但他没有提到见过一只狗。这时我开始担心出了事故，因为我知道没有小偷能偷走它，然而即便是事故似乎也不太可能，它在路口总是那么小心翼翼的；况且波托斯要是出了什么事，不可能不牵连到别的什么东西。
 
 ===Original===
 David in the middle of his games would suddenly remember the great blank and step aside to cry. It was one of his qualities that when he knew he was about to cry he turned aside to do it and I always respected his privacy and waited for him. Of course being but a little boy he was soon playing again, but his sudden floods of feeling, of which we never spoke, were dear to me in those desolate days.
@@ -4783,21 +4784,7 @@ The last we saw of him was from the street. He was waving his tongue at us in hi
 
 乔伊最后流露出一种安静的尊严，这表明，要不是他那致命的狂热，他本可以取得很高的成就。
 
-我们最后看到他是在街上。他正用他那迷人而愚蠢的方式对我们挥舞着舌头，乔西像一只落在花朵上的蝴蝶一样停在乔伊金的手上。我们看不清老乔伊，但我们看到了他的脚，所以担心最坏的情况。当然，它们并非应有尽有，但人们忍不住会喜欢它们。
-
-"会的，我会的。"
-
-"不，你不会的。"
-
-"会的，我就会。"
-
-"不会，不会，不会。"
-
-"会的，会的，会的。"
-
-"你闭嘴。"
-
-"你才闭嘴。"
+我们最后看到他是在街上。他正用他那迷人而愚蠢的方式对我们挥舞着舌头，乔西像一只落在花朵上的蝴蝶一样停在乔伊金的手上。我们看不清老乔伊，但我们看到了他的脚，所以担心最坏的情况。当然，他们算不上尽善尽美，但人们就是忍不住喜欢他们。
 
 ## XXIII / 皮尔金顿
 
@@ -4821,7 +4808,7 @@ Abhorred shade! I know not what manner of man thou art in the flesh, sir, but fi
 I first heard of Pilkington from David, who had it from Oliver Bailey.
 
 ===Chinese===
-可憎的阴影！我不知道你在肉身中是何等样人，先生，但我想象你留着胡子，脸色黝黑，身形瘦削而弯扭，走起路来总带着唰唰的声响。我敢发誓，你每天早上都贪婪地读着报纸上的男性出生名单，然后双手得意地相互搓揉。正是对你和你的长袍、你的手杖的恐惧——它们是你的一部分——才使得仙子们在白天躲藏起来；倘若你在禁园令到开园门之间的时辰里，曾在她们的出没之处逗留哪怕一次，整个花园便不会留下一处温柔的所在。小人们会飞走。他们比那些被你狡猾的鱼饵魅惑、游向你的小男孩们要明智得多啊。你这花园的蹂躏者，我认得你，皮尔金顿。
+可憎的阴影！我不知道你在肉身中是何等样人，先生，但我想象你留着胡子，脸色黝黑，身形瘦削而弯扭，走起路来总带着唰唰的声响。我敢发誓，你每天早上都贪婪地读着报纸上的男性出生名单，然后双手得意地相互搓揉。正是对你和你的长袍、你的手杖的恐惧——它们是你的一部分——才使得仙子们在白天躲藏起来；倘若你在禁园时间到开园之间的时辰里，曾在她们的出没之处逗留哪怕一次，整个花园便不会留下一处温柔的所在。小人们会飞走。他们比那些被你狡猾的鱼饵魅惑、游向你的小男孩们要明智得多啊。你这花园的蹂躏者，我认得你，皮尔金顿。
 
 我最初是从大卫（David）那里听说皮尔金顿的，而他是从奥利弗·贝利（Oliver Bailey）那里听来的。
 
@@ -4961,7 +4948,7 @@ At this they waggled their heads. "You couldn't have done it!" said David.
 But after consulting apart they agreed not to show me. I was not shown everything.
 
 ===Chinese===
-这时我已被冲上了岛。这不是我自己的提议，但大卫知道我的心思，他让我和奥利弗和解了。他们在碎浪中发现了我和一条大狗，那条狗在那个可怕的夜晚一直让我浮在水面。我是"安娜·平克号"（Anna Pink）的唯一幸存者。我筋疲力尽，他们不得不把我抬到他们的小屋，当我睁开眼睛，发现自己在那座浪漫的建筑里而不是在大卫·琼斯的储物柜里时，我感激万分。我们在花园散步时，我告诉了他们他们建造的小屋；他们得意洋洋但并不惊讶。另一方面，他们期待我表现出惊讶。
+这时我已被冲上了岛。这不是我自己的提议，但大卫知道我的心思，他替我向奥利弗说妥了。他们在碎浪中发现了我和一条大狗，那条狗在那个可怕的夜晚一直让我浮在水面。我是"安娜·平克号"（Anna Pink）的唯一幸存者。我筋疲力尽，他们不得不把我抬到他们的小屋，当我睁开眼睛，发现自己置身那座浪漫的小屋，而非葬身海底时，我感激万分。我们在花园散步时，我告诉了他们他们建造的小屋；他们得意洋洋但并不惊讶。另一方面，他们期待我表现出惊讶。
 
 "我们跟你说过我们把那只海龟翻过来了吗？"奥利弗问道，回到了我之前告诉他们的他们的事迹。
 
@@ -5167,7 +5154,7 @@ Yet I could go on. "You will forget, David, but there was once a boy who would h
 
 "蒂莫西（Timothy）？"他立刻说。他认为蒂莫西是个真实的男孩，非常嫉妒他。他背对着我，独自站着，激动地哭泣，而我等着他。你可以相信我请求了他的原谅，和他和好了，在我让他走之前让他重新笑起来，开心了。但尽管如此，我说的话是真的。大卫不是我的男孩，他会忘记的。但蒂莫西会记得的。
 
-## XXIV / 第二十四章
+## XXIV / 芭芭拉
 
 ===Original===
 
@@ -5187,7 +5174,7 @@ When Oliver disappeared from the life of the Gardens we had lofted him out of th
 
 故事往下走，又有一记打击在等着我。
 
-因为我们已经恢复了冒险，虽然现在很少见到贝利（Bailey）了。隔很久我们才会在去花园的路上或回来的路上碰到他，如果皮尔金顿（Pilkington's）那边没有人来标记他——我觉得他看我们的眼神有些渴望，好像他那条真正的灯笼裤下面还粘着一小片蛋壳似的。除此之外，他走过时会给大卫一脚——不算不友好的——叫他"小家伙"。差不多就这些了。
+因为我们已经恢复了冒险，虽然现在很少见到贝利（Bailey）了。隔很久我们才会在去花园的路上或回来的路上碰到他，如果皮尔金顿（Pilkington's）那边没有人注意到他——我觉得他看我们的眼神有些渴望，好像他那条真正的灯笼裤下面还粘着一小片蛋壳似的。除此之外，他走过时会给大卫一脚——不算不友好的——叫他"小家伙"。差不多就这些了。
 
 当奥利弗（Oliver）从花园的生活中消失后，我们把他从故事里抛了出去，没有他也过得很好，把冒险扩展到了大陆上，规模如此之大，我们正迅速地让地球人口锐减。然后有一天大卫说：
 
@@ -5341,7 +5328,7 @@ Yes, carried out, for this is the book, rapidly approaching completion. She and 
 
 但那不是我传给她的消息。"她永远写不出来的，"我对大卫解释说，"她没有那个能力。把这话告诉她。"
 
-我现在想起来，已经好几个月没有听到她那个雄心勃勃的计划的消息了，于是我问大卫，发现它已经被放弃了。他说不出为什么，他也不必说，那个微不足道的理由我一眼就看穿了。从那一刻起，我对玛丽的全部同情都付诸东流，我四处寻找能让她高兴的方式，直到找到了。就是这个。我决定——连大卫都不知道——写《小白鸟》这本书，她已经证明自己写不了。然后等到时机成熟，她把她的婴儿高高举起，暗示她完成了一件大事时，我就把书举起来。我敢说，这样恶毒的报复以前从未有人策划过并付诸实施。
+我现在想起来，已经好几个月没有听到她那个雄心勃勃的计划的消息了，于是我问大卫，发现它已经被放弃了。他说不出为什么，他也不必说，那个微不足道的理由我一眼就看穿了。从那一刻起，我对玛丽的全部同情都付诸东流，我四处寻找一个能胜过她、在她面前扬眉吐气的办法，直到找到了。就是这个。我决定——连大卫都不知道——写《小白鸟》这本书，她已经证明自己写不了。然后等到时机成熟，她把她的婴儿高高举起，暗示她完成了一件大事时，我就把书举起来。我敢说，这样恶毒的报复以前从未有人策划过并付诸实施。
 
 是的，付诸实施了，因为这就是那本书，正在迅速接近完成。她和我正在并驾齐驱。
 
@@ -5435,7 +5422,7 @@ For long I was obdurate, but the time was summer, and at last I agreed to play h
 
 "但妈妈想要个女孩，"他大为震动地说。
 
-"跟她那副自以为是的样子一模一样，"我恼火地回答。"这会是个男孩，大卫，你可以把她我的话告诉她。"
+"跟她那副自以为是的样子一模一样，"我恼火地回答。"这会是个男孩，大卫，你可以把我的话告诉她。"
 
 他处于一种可悲但极无私的心境中。男孩对他来说完全合适，但他完全放下了自己，执意要让玛丽如愿以偿。
 
@@ -5487,7 +5474,7 @@ I opened my second innings by treating him with uncommon respect, for I knew tha
 When he ultimately got past my defence, with a jumpy one which broke awkwardly from the off, I had fetched twenty-three so that he needed twenty to win, a longer hand than he had ever yet made. As I gave him the bat he looked brave, but something wet fell on my hand, and then a sudden fear seized me lest David should not win.
 
 ===Chinese===
-当他最终用一个外场弹跳球突破我的防线时，我已经拿了二十三分，所以他需要二十分才能赢——比他以往的最高得分还长。我把球板递给他时，他看上去很勇敢，但有什么湿漉漉的东西掉在我手上，接着一阵突如其来的恐惧攫住了我：万一大卫赢不了怎么办。
+当他最终用一个外场弹跳球突破我的防线时，我已经拿了二十三分，所以他需要二十分才能赢——比他以往打出过的最高得分还高。我把球板递给他时，他看上去很勇敢，但有什么湿漉漉的东西掉在我手上，接着一阵突如其来的恐惧攫住了我：万一大卫赢不了怎么办。
 
 ===Original===
 At the very outset, however, he seemed to master the bowling, and soon fetched about ten runs in a classic manner. Then I tossed him a Yorker which he missed and it went off at a tangent as soon as it had reached the tree. "Not out," I cried hastily, for the face he turned to me was terrible.
@@ -5511,7 +5498,7 @@ My splendid David! He has the faults of other little boys, but he has a noble se
 I suppose the suspense of the reader is now painful, and therefore I shall say at once that David won the match with two lovely fours, the one over my head and the other to leg all along the ground. When I came back from fielding this last ball I found him embracing his bat, and to my sour congratulations he could at first reply only with hysterical sounds. But soon he was pelting home to his mother with the glorious news.
 
 ===Chinese===
-我想读者现在一定焦急万分，所以我这就告诉你：大卫用两个漂亮的四分球赢了比赛，一个从我头顶飞过去，另一个沿着地面滚向后方。当我从最后一球的守场位置跑回来时，发现他正抱着球板，面对我酸溜溜的祝贺，他起初只能发出歇斯底里的声音作回应。但很快他就飞奔着回家向母亲报告这个好消息去了。
+我想读者现在一定焦急万分，所以我这就告诉你：大卫用两个漂亮的四分球赢了比赛，一个从我头顶飞过去，另一个贴着地面打向腿侧。当我从最后一球的守场位置跑回来时，发现他正抱着球板，面对我酸溜溜的祝贺，他起初只能发出歇斯底里的声音作回应。但很快他就飞奔着回家向母亲报告这个好消息去了。
 
 ===Original===
 And that is how we let Barbara in.
@@ -5533,7 +5520,7 @@ It was heady work, for the saucy words showed their design plainly through the v
 Having thus briefly introduced us, he turned his attention to the electric light, and switched it on and off so rapidly that, as was very fitting, Mary and I may be said to have met for the first time to the accompaniment of flashes of lightning. I think she was arrayed in little blue feathers, but if such a costume is not seemly, I swear there were, at least, little blue feathers in her too coquettish cap, and that she was carrying a muff to match. No part of a woman is more dangerous than her muff, and as muffs are not worn in early autumn, even by invalids, I saw in a twink, that she had put on all her pretty things to wheedle me. I am also of opinion that she remembered she had worn blue in the days when I watched her from the club-window. Undoubtedly Mary is an engaging little creature, though not my style. She was paler than is her wont, and had the touching look of one whom it would be easy to break. I daresay this was a trick. Her skirts made music in my room, but perhaps this was only because no lady had ever rustled in it before. It was disquieting to me to reflect that despite her obvious uneasiness, she was a very artful woman.
 
 ===Chinese===
-亲爱的读者，就在昨天下午——巴巴拉（Barbara）出生整整三周之后——我完成了这本书，即便如此也还没有完全结束，因为还剩一篇献词，我兴冲冲地动笔了。我想我从未如此愉快过；事实上，我认为我写这本书就是为了有借口写那篇献词。
+亲爱的读者，就在昨天下午——芭芭拉（Barbara）出生整整三周之后——我完成了这本书，即便如此也还没有完全结束，因为还剩一篇献词，我兴冲冲地动笔了。我想我从未如此愉快过；事实上，我认为我写这本书就是为了有借口写那篇献词。
 
 "夫人，"（我俏皮地写道）"我无意在您面前得意洋洋，但若不把这本小作品献给您，那我就显得对命运的讽刺过于迟钝了。因为它的诞生源于您，在您更有雄心壮志的日子里，您曾想亲自写下那只小白鸟的故事。您为何如此早早地离开了巢穴，这不该由我来追问。现在看来，您当时正忙于别的事。总之，夫人，您选择了更轻松的路，满足于得到了那只鸟。请允许我通过呈上这篇献词指出，在此期间，我已成为了这本书的父亲？您得到的是影子，而我得到了实质。相信您会以基督徒的精神接受我这份小小的礼物，此致，亲爱的夫人"等等。
 
@@ -5571,7 +5558,7 @@ She began to talk of my adventures with David in the Gardens, and of some little
 
 "夫人，"我看准时机说，"这正是您一生的缩影。"说着，我把她按进了我的扶手椅。
 
-她开始谈起我在花园里和大卫的冒险经历，以及一些我没有在这里提到的小事——那些我在心情不佳时为她做过的事。她的声音像她的手笼一样柔软。她还有一种动人的发音方式，把所有的"r"都发成"w"，就像仙女们那样。"所以，"她说，"既然您不肯来接受我的感谢，我就亲自来感谢您了。"于是她非常诚恳地感谢了我。她还把手笼里抽出一只手来，虽然她在微笑，眼睛却湿润了。
+她开始谈起我在花园里和大卫的冒险经历，以及一些我没有在这里提到的小事——那些我在心情不佳时为她做过的事。她的声音像她的手笼一样柔软。她还有一种动人的发音方式，把所有的"r"都发成"w"，就像仙子们那样。"所以，"她说，"既然您不肯来接受我的感谢，我就亲自来感谢您了。"于是她非常诚恳地感谢了我。她还从手笼里抽出一只手来，虽然她在微笑，眼睛却湿润了。
 
 "呸，夫人，"我绝望地说，但我没有握她的手。
 
@@ -5665,15 +5652,15 @@ I was very much taken aback.
 ===Chinese===
 这消除了我进一步责备玛丽的一切欲望，我感到一种不同寻常的亲近感。
 
-"如果我真的那么想过一小会儿——"她继续说，带着一个不稳定的微笑。
+"如果我真的那么想过一小会儿——"她继续说，带着一丝勉强的微笑。
 
 "想过什么？"我问，但没有必要的锋芒。
 
 "我们刚才谈的那个，"她回答，有些畏缩，但又原谅了我。"如果我曾经那么想过，那在它持续的时候，它对我是很美好的，而它只持续了很短的时间。我早就确信，您对我的善意是出于别的原因。"
 
-"夫人，"我非常诚恳地说，"我不知道是什么原因。我对您的关心，起初是一件非常脆弱甚至自私的东西，但也并非完全自私，因为我想最初打动我的，是那位小家庭教师沿着帕尔摩尔街（Pall Mall）去见她的情人时那欢快的步态。被人爱慕对您来说似乎是一件无比美好的事，所以我想您最好继续被爱下去。也许，自从我通过丢一封信帮助过您一次后，我就被帮助您是多么容易这件事迷住了，因为您必须知道，我这个人二十多年来一直选择了最轻松的路。"
+"夫人，"我非常诚恳地说，"我不知道是什么原因。我对您的关心，起初是一件非常脆弱甚至自私的东西，但也并非完全自私，因为我想最初打动我的，是那位小家庭教师沿着帕尔马尔街（Pall Mall）去见她的情人时那欢快的步态。被人爱慕对您来说似乎是一件无比美好的事，所以我想您最好继续被爱下去。也许，自从我通过丢一封信帮助过您一次后，我就被帮助您是多么容易这件事迷住了，因为您必须知道，我这个人二十多年来一直选择了最轻松的路。"
 
-她摇摇头，笑了。"我向上帝保证，"我向她保证道，"我想不出别的原因了。"
+她摇摇头，笑了。"以我的灵魂起誓，"我向她担保道，"我想不出别的原因了。"
 
 "一颗善良的心，"她说。
 
@@ -5719,9 +5706,9 @@ I suppose my look admonished her, for she continued apologetically but still as 
 
 "是的，"她坦率地同意道，"我知道。"然后令我惊讶的是，她得意洋洋地补充道："但我得到了。"
 
-我想我的表情告诫了她，因为她带着歉意继续说道，但仍然仿佛真的认为自己的职业生涯是一段浪漫传奇："我知道我不配得到它，但我得到了。"
+我想我的表情告诫了她，因为她带着歉意继续说道，但仍然仿佛真的认为自己的人生是一段浪漫传奇："我知道我不配得到它，但我得到了。"
 
-"哦，夫人，"我责备地叫道，"您想想。您没有得到那个最重要的东西。"我看见她在心里数着那些最重要的东西——她了不起的丈夫和他默默无闻的成功、大卫（David）、巴巴拉，以及她珠宝盒里其他微不足道的珍藏。
+"哦，夫人，"我责备地叫道，"您想想。您没有得到那个最重要的东西。"我看见她在心里数着那些最重要的东西——她了不起的丈夫和他默默无闻的成功、大卫（David）、芭芭拉，以及她珠宝盒里其他微不足道的珍藏。
 
 "我想我得到了，"她说。
 

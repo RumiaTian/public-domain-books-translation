@@ -1,5 +1,4 @@
-## VII
-
+## VII / VII
 ===Original===
 Mr. Marble was, of course, deceiving himself when he imagined that his wife could deduce all that had happened from his halfhearted exclamations that night. He realized this as time passed. She could do nothing of the sort. The situation between them was still strained; they said as little to each other as they could help, but it was not because Annie knew her husband for a murderer. Mr. Marble gradually regained his peace of mind in that respect.
 And other things were too exciting for him to brood over it just at present. As he had expected, Mr. Saunders had been unable to keep to himself the glorious fact that he had brought off a hundred to one success and had acquired the highly respectable sum of twenty-four thousand pounds. In two days the news was all over the City, and in three it had been brought to the official notice of the Bank. There had been a slight scene, in which Mr. Marble bore himself with the arrogance only to be expected of a man with a fortune at his back. The Bank suspected the worst; told him more in sorrow than in anger that they would not prosecute this time﻿—they had had no case anyway, and furthermore they would not expose their office routine to comment in a court of law﻿—and then accepted the resignation that he tendered with a sigh of relief.

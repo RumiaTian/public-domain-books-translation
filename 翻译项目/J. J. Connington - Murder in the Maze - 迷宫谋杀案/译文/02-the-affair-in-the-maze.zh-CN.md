@@ -121,10 +121,11 @@ Howard saw the dig, but took no offence.
 “One uncle’s off with Sylvia. The other two were in the study when I saw them last. Stenness is somewhere around. I met young Arthur when you sent me up to the house a few minutes ago. He was coming out of the gun-room with a nasty look in his eye and an airgun in his hand. Gave him a cheery hail and got a grunt in reply. Seemed peevish about something or other, quite fretful, even. Wished him Good Hunting and asked him if he was going to shoot rabbits in the spinney. All I got was a growl that he was going to shoot something sitting if he couldn’t shoot it any other way. Seemed determined to work off bad temper by slaughtering something, no matter what!”
 
 ===Chinese===
+
 “西尔维娅住在这儿，真是福气。对了，她今天下午去哪儿了，你知道吗？午饭以后我就没见过她。”
 “开车出门见几个人，安排明天的网球去了。不得不说，来这儿做客，西尔维娅把人照顾得妥妥帖帖。一刻也不得闲。”
 “村里其余的人都上哪儿去了？”
-“一位舅舅跟西尔维娅出去了。另外两位，我最后见到时还在书房里。斯滕内斯在宅子哪个角落转悠。几分钟前你打发我回宅子的时候，我撞见了小阿瑟。他正从枪房里出来，眼里带着一股凶气，手里提着气枪。我快快活活地招呼了他一声，得回来的却是一声闷哼。不知为什么事发着躁，甚至可以说是心烦意乱。我祝他狩猎愉快，又问他是不是要去矮树林里打兔子。他只冲我咆哮了一句，说要是别的法子打不着，他就打那些坐着不动的。瞧那意思，是铁了心要靠宰点什么来消火，不管宰什么都行！”
+“一位舅舅跟西尔维娅出去了。另外两位，我最后见到时还在书房里。斯滕内斯在宅子哪个角落转悠。几分钟前你打发我回宅子的时候，我撞见了小阿瑟。他正从枪械室里出来，眼里带着一股凶气，手里提着气枪。我快快活活地招呼了他一声，得回来的却是一声闷哼。不知为什么事发着躁，甚至可以说是心烦意乱。我祝他狩猎愉快，又问他是不是要去小树林里打兔子。他只冲我咆哮了一句，说要是别的法子打不着，他就打那些坐着不动的。瞧那意思，是铁了心要靠宰点什么来消火，不管宰什么都行！”
 
 ===Original===
 Vera’s face betrayed sympathy.
@@ -219,8 +220,9 @@ However, on reaching the wall of hedge which seemed to bar her way, she came upo
 “After walking all that distance, I’m still on the very outer rim of this Maze! However, this turn’s going to take me in towards the centre.”
 
 ===Chinese===
+
 维拉沿着一条笔直的廊道疾行了约莫二十码，随后在小径转向处猛地向右一拐。再往前，一垛凸出的树篱逼得她折进绿墙的一处凹湾，绕出凹湾，又回到主道上。又一个右拐角转过去，她似乎走进了一条死胡同。
-“要是一开局就挑了条瞎胡同行，那可真够栽的，”她暗自想道，“霍华德一旦知道，非得意坏了不可。”
+“要是一开局就挑了条瞎胡同，那可真够栽的，”她暗自想道，“霍华德一旦知道，非得意坏了不可。”
 然而，走到那垛仿佛拦死去路的绿墙跟前，她发现了一个藏在暗处的右转口。
 “走了这么老远，我还兜在这迷宫最外圈上！不过，这个弯道总该把我往中心带了吧。”
 

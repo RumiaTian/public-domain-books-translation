@@ -4,13 +4,15 @@
 I went by rail to St. Louis and took an OX-5 Standard out for a barnstorming trip in Illinois, Missouri and Iowa. The Post Office Department had just advertised a number of contract air mail routes for bid, one of which was between St. Louis and Chicago by way of Springfield, IL. I decided to barnstorm around the country until it was determined which bidder would be assigned the contract. The Robertson Aircraft Corp. had placed a bid and offered me the position of chief pilot if they were successful in getting the contract.
 
 ===Chinese===
-我乘火车去了圣路易斯，然后驾驶一架OX-5"标准"式（OX-5 Standard）出门，到伊利诺伊、密苏里和艾奥瓦一带作特技巡飞（barnstorming）。邮政部当时刚公告了一批对外招标的承包航邮航线，其中一条是圣路易斯经伊利诺伊州斯普林菲尔德至芝加哥。我决定先在全国各地巡飞卖艺，等合同归属确定再说。罗伯逊飞机公司（Robertson Aircraft Corp.）投了标，并提出若能中标，便聘我出任首席飞行员。
+
+我乘火车去了圣路易斯，然后驾驶一架OX-5“标准”式（OX-5 Standard）出门，到伊利诺伊、密苏里和艾奥瓦一带作特技巡飞（barnstorming）。邮政部当时刚公告了一批对外招标的承包航邮航线，其中一条是圣路易斯经伊利诺伊州斯普林菲尔德至芝加哥。我决定先在全国各地巡飞卖艺，等合同归属确定再说。罗伯逊飞机公司（Robertson Aircraft Corp.）投了标，并提出若能中标，便聘我出任首席飞行员。
 
 ===Original===
 After returning from Iowa I flew on several flying circus dates and made a few short cross country flights to nearby cities.
 
 ===Chinese===
-从艾奥瓦回来后，我又飞了几场"飞行马戏团"（flying circus）的场子，并到邻近城市作了数次短途越野飞行。
+
+从艾奥瓦回来后，我又飞了几场“飞行马戏团”（flying circus）的场子，并到邻近城市作了数次短途越野飞行。
 
 ===Original===
 On June second, while testing a commercial plane built at Lambert Field, I was forced to make a second emergency jump. I had flown the ship for a few minutes the previous week and on this occasion was testing it for various maneuvers. I had completed everything except tailspins, but when I attempted a right spin the plane refused even to start, so after a second attempt with the same result I gave that up and tried one to the left. The ship fell in easily and, when I reversed the controls after a half turn, came out at once. I then put it into a second left spin and held the controls in a spinning position during two complete turns. When I reversed them they had no apparent effect and using the engine was of no assistance. After trying for fifteen hundred feet to bring the ship out of the spin, I rolled over the right side of the cockpit and, since I had jumped only about three hundred and fifty feet above the ground, I pulled the rip cord as soon as the stabilizer had passed. The chute opened quickly but while it was functioning, I had fallen faster than the spinning ship. On its next revolution the plane was headed directly towards the chute. How close it passed will never be known, for the risers leading up from my harness were twisted and swung me around as the ship passed. However, less than twenty-five feet intervened between the wing and my parachute.
@@ -22,25 +24,29 @@ On June second, while testing a commercial plane built at Lambert Field, I was f
 I watched the plane crash in a grain field and turned my attention to landing. A strong wind was drifting me towards a row of high tension poles and it was necessary to partially collapse the chute in order to hasten the descent and land before striking the wires. I landed rather solidly in a potato patch and was dragged several feet and over a road before several men arrived and collapsed the chute. In addition to the strong wind and rough air, collapsing or "cutting" the chute so close to the ground had caused a very rapid descent, and my shoulder had been dislocated in landing.
 
 ===Chinese===
-我看着飞机坠毁在一片谷物田里，随即将注意力转向自己的着陆。大风正把我朝一排高压电线杆吹去，为了加快下降、在撞上电线之前落地，我不得不把伞局部收拢。我相当结实地砸在一片马铃薯地里，被拖出去好几英尺、越过一道马路，直到几个人赶来进行收伞。除了大风与颠簸气流之外，在如此低的高度收拢——"切"——降落伞造成了极快的下降，落地时我的肩膀脱了臼。
+
+我看着飞机坠毁在一片谷物田里，随即将注意力转向自己的着陆。大风正把我朝一排高压电线杆吹去，为了加快下降、在撞上电线之前落地，我不得不把伞局部收拢。我相当结实地砸在一片马铃薯地里，被拖出去好几英尺、越过一道马路，直到几个人赶来把伞收拢。除了大风与颠簸气流之外，在如此低的高度收拢——“切”——降落伞造成了极快的下降，落地时我的肩膀脱了臼。
 
 ===Original===
 In July I went on two weeks active duty at Richards Field, Missouri, where I instructed on Jennies and DH-4's. In August I flew a Curtiss Oriole to Nevada, Missouri, to carry passengers during the Missouri National Guard encampment.
 
 ===Chinese===
-七月，我到密苏里州理查兹机场（Richards Field）服了两周现役，在那里执教"珍妮"与DH-4。八月，我驾驶一架柯蒂斯"黄鹂"式（Curtiss Oriole）飞往密苏里州内华达城，在密苏里国民警卫队集训期间运送乘客。
+
+七月，我到密苏里州理查兹机场（Richards Field）服了两周现役，在那里执教“珍妮”与DH-4。八月，我驾驶一架柯蒂斯“黄鹂”式（Curtiss Oriole）飞往密苏里州内华达城，在密苏里国民警卫队集训期间运送乘客。
 
 ===Original===
 While at Nevada I received a proposition to fly in a circus in Colorado and, as there was no immediate prospect of starting work on the mail route, I accepted and when the encampment ended I flew the Oriole back to St. Louis and took a train west.
 
 ===Chinese===
-在内华达城期间，我接到一个去科罗拉多参加飞行马戏团表演的邀约；由于航邮航线一时还开不了工，我便应承下来。集训一结束，我就把"黄鹂"式飞回圣路易斯，然后乘火车西行。
+
+在内华达城期间，我接到一个去科罗拉多参加飞行马戏团表演的邀约；由于航邮航线一时还开不了工，我便应承下来。集训一结束，我就把“黄鹂”式飞回圣路易斯，然后乘火车西行。
 
 ===Original===
 On arriving at the field a few miles east of Denver, I discovered the plane I was to fly to be the same Lincoln Standard that Lynch and I had flown to Montana three years before. We did a little barnstorming along the eastern slope of the Rockies preliminary to the start of our flying circus. We had contracted to exhibit before a number of fairs in Colorado and there was nothing barred in the exhibitions. We put on everything the committee was willing to pay for. At the smaller places we used only one plane, but at the more important exhibitions two were required.
 
 ===Chinese===
-到达丹佛以东几英里的飞行场后，我发现要飞的那架飞机，正是三年前林奇和我飞去蒙大拿的那架"林肯·标准"式（Lincoln Standard）。在飞行马戏团开演之前，我们先沿落基山东坡做了些特技巡飞。我们承揽了科罗拉多多处集市博览会的表演，节目没有任何禁条——委员会肯出钱的项目我们全都上演。小地方只用一架飞机，较重要的演出则需要两架。
+
+到达丹佛以东几英里的飞行场后，我发现要飞的那架飞机，正是三年前林奇和我飞去蒙大拿的那架“林肯·标准”式（Lincoln Standard）。在飞行马戏团开演之前，我们先沿落基山东坡做了些特技巡飞。我们承揽了科罗拉多多处集市博览会的表演，节目没有任何禁条——委员会肯出钱的项目我们全都上演。小地方只用一架飞机，较重要的演出则需要两架。
 
 ===Original===
 We flew to the town where a fair was taking place about one day before we were to exhibit. In that way everything was in readiness for the circus and the next morning there was no delay in our performance.
@@ -52,7 +58,8 @@ We flew to the town where a fair was taking place about one day before we were t
 We started with wing-walking. The performer would climb out of the cockpit and walk along the entering edge of the wing to the outer bay strut, where he climbed up onto the top wing, and stood on his head as we passed the grandstand. After finishing his stunts on the wing he would go to the landing gear and from there to the center section, where he sat while the plane looped and did Jenny Immelmans. From the center section he went to the tail and then, unless it was an unusual occasion, the wing-walking exhibition was over.
 
 ===Chinese===
-开场是机翼行走（wing-walking）。表演者从座舱爬出，沿机翼前缘走到外侧翼段支柱处，再攀上上翼，在我们经过看台时倒立其上。翼上动作做完后，他就下到起落架，再到中央翼段，坐在那里随飞机翻筋斗、做"珍妮"式殷麦曼。从中央翼段他再移步机尾，此后——除非是特别场合——机翼行走表演便告结束。
+
+开场是机翼行走（wing-walking）。表演者从座舱爬出，沿机翼前缘走到外侧翼段支柱处，再攀上上翼，在我们经过看台时倒立其上。翼上动作做完后，他就下到起落架，再到中央翼段，坐在那里随飞机翻筋斗、做“珍妮”式殷麦曼。从中央翼段他再移步机尾，此后——除非是特别场合——机翼行走表演便告结束。
 
 ===Original===
 After wing-walking came the breakaway. This was accomplished by fastening a cable to the landing gear. The performer went out to the wing tip, fastened his harness to the loose end of the cable and to all appearances fell off the wing. No one on the ground could see the cable and a breakaway always produced quite a sensation. Iron loops were clamped along the cable for use in climbing back up.
@@ -88,37 +95,43 @@ When the plane reached an altitude of two or three thousand feet, a number of bo
 Our greatest difficulty in night flying lay in lighting the landing fields from which to operate. Sometimes a number of cars were on the field and I landed and took off across the beams of their headlights. Under such conditions the ground was well illuminated and landing very simple. On other occasions there would not be more than one car available and in one instance, on a dark night, I took off and landed by the light of a pocket flashlight which one of the men flashed constantly while I was in the air, to enable me to keep track of the landing field.
 
 ===Chinese===
-夜航最大的难处在于给作业用的降落场地照明。有时场地上停着好几辆汽车，我就横穿过它们的车头灯光束降落和起飞。在这种条件下，地面照得够亮，降落非常简单。另一些时候却只有一辆车可用；有一次在一个漆黑的夜里，我就靠一支手电筒的光起降——我在空中时，一个伙计不停地朝它挥手示意，好让我盯住那块降落场。
+
+夜航最大的难处在于给作业用的降落场地照明。有时场地上停着好几辆汽车，我就横穿过它们的车头灯光束降落和起飞。在这种条件下，地面照得够亮，降落非常简单。另一些时候却只有一辆车可用；有一次在一个漆黑的夜里，我就靠一支手电筒的光起降——我在空中时，一个伙计不停地闪动手电，好让我盯住那块降落场。
 
 ===Original===
 At one town in Colorado, we were booked for a fireworks exhibition to be given between darkness and midnight. We had been barnstorming during the day and on our way to this town we ran short of lubricating oil. By the time we had replenished our supply it was too late to get in before dark, and I had never landed at that town before. The owner of the plane, however, was sure that he could easily locate the landing field, even in darkness. He had been there many times and he knew that the field was "right next to the golf links."
 
 ===Chinese===
-在科罗拉多的一个镇子，我们约定在天黑至午夜之间演一场焰火。我们白天一直在巡飞卖艺，赶往该镇的途中润滑油又不够了。等添足润滑油，天黑前已赶不到，而我也从未在那个镇子降落过。不过机主满有把握，说哪怕摸黑也能轻松找到降落场。他去过许多次，知道那块场地"就在高尔夫球场旁边"。
+
+在科罗拉多的一个镇子，我们约定在天黑至午夜之间演一场焰火。我们白天一直在巡飞卖艺，赶往该镇的途中润滑油又不够了。等添足润滑油，天黑前已赶不到，而我也从未在那个镇子降落过。不过机主满有把握，说哪怕摸黑也能轻松找到降落场。他去过许多次，知道那块场地“就在高尔夫球场旁边”。
 
 ===Original===
 We arrived over the town and after circling a few times, I throttled the motor and shouted "Where's the field?"
 
 ===Chinese===
-我们飞临该镇上空，盘旋几圈后，我收小油门，喊道："场地在哪儿？"
+
+我们飞临该镇上空，盘旋几圈后，我收小油门，喊道：“场地在哪儿？”
 
 ===Original===
 The reply was immediate and full of confidence, "Right next the golf links."
 
 ===Chinese===
-回答脱口而出，信心十足："就在高尔夫球场旁边。"
+
+回答脱口而出，信心十足：“就在高尔夫球场旁边。”
 
 ===Original===
 "Well, where are the golf links?"
 
 ===Chinese===
-"那高尔夫球场在哪儿？"
+
+“那高尔夫球场在哪儿？”
 
 ===Original===
 "I don't know!"
 
 ===Chinese===
-"我不知道！"
+
+“我不知道！”
 
 ===Original===
 I was up against another of the very amusing but equally serious incidents in barnstorming life. We were over strange territory on a dark night and with a rapidly diminishing fuel supply. It was imperative to land within a very few minutes, yet it was not possible to tell one field from another, and even the line fences were not visible.
@@ -172,7 +185,8 @@ Locating a strange flying field by its position in relation to an equally strang
 In one instance, the story is told of a young pilot who had just learned to fly. He was taking the owner of his plane for a short flight and was demonstrating the various maneuvers he had learned. Finally he put the machine into a spin, but after several turns, discovered that he was not able to come out, and after trying vainly in every way he could remember hearing of from his instructor, he leaned forward in the cockpit and tensely informed his passenger that they were about to crash. Not realizing the seriousness of the situation, the owner replied, "What the —﻿—﻿— do you care, it's not your ship!"
 
 ===Chinese===
-有这样一个故事：讲的是一个刚学会飞行的年轻飞行员。他带着机主作短途飞行，向他演示自己学过的各种机动。最后他让飞机进入了螺旋，转了几圈后发现改不出来，又把从教官那里听来的各种办法徒劳地试了个遍，于是他俯身向前，紧张地通知乘客：他们就要坠机了。机主没有意识到情况的严重性，答道："你——的——关你什么事，这又不是你的飞机！"
+
+有这样一个故事：讲的是一个刚学会飞行的年轻飞行员。他带着机主作短途飞行，向他演示自己学过的各种机动。最后他让飞机进入了螺旋，转了几圈后发现改不出来，又把从教官那里听来的各种办法徒劳地试了个遍，于是他俯身向前，紧张地通知乘客：他们就要坠机了。机主没有意识到情况的严重性，答道：“关你他——的什么事，这又不是你的飞机！”
 
 ===Original===
 It was usually the case that a person inexperienced in the art of flying became quite disturbed over some trivial thing that was of little importance, yet was perfectly at home and enjoying life tremendously at a time when the pilot was straining every effort to avoid disaster.
@@ -184,7 +198,8 @@ It was usually the case that a person inexperienced in the art of flying became 
 People would argue indefinitely, trying to persuade one of us to overload the plane past its danger point by carrying more than two passengers at a time from a small field, and it was of no consequence to them whether the plane cleared the nearest trees by a safe margin, or stalled over the uppermost branches by inches. Explanations on our part were next to useless.
 
 ===Chinese===
-人们会无休止地争辩，劝我们中的某个人超载飞行——从小场地一次搭载两名以上乘客、把飞机压过危险限度；至于飞机是从最近的树梢上以安全裕度掠过，还是在树顶枝头之上几英寸处失速坠落，他们毫不在乎。我们这边的解释近乎徒劳。
+
+人们会无休止地争辩，劝我们中的某个人超载飞行——从小场地一次搭载两名以上乘客、把飞机压过危险限度；至于飞机是从最近的树梢上以安全裕度掠过，还是贴着最高树梢上方几英寸、险些失速地勉强掠过，他们毫不在乎。我们这边的解释近乎徒劳。
 
 ===Original===
 If we refused to overload the ship someone cited an example where a plane had carried several passengers at one time and it made no difference what kind of a machine it was, or how large an airport it was operating from. The fact that it carried more passengers than we did indicated that it was operated by a better pilot, and that our plane was not as safe to ride in.
@@ -202,7 +217,8 @@ We could struggle along close to the ground trying to get a little altitude and 
 The International Air Races were to be held, that year, at New York during the first part of October and, since our fair contracts were over by the last of September, we decided to enter in the "On to New York" competition, which was for civilian planes only, and was decided by points given for distance, speed, number of passengers carried, and the size of the engine used.
 
 ===Chinese===
-那一年的国际航空竞赛会（International Air Races）定于十月上旬在纽约举行；由于我们的集市演出合同到九月底全部结束，我们决定报名参加"飞向纽约"（On to New York）竞赛——该竞赛只限民用飞机，按飞行距离、速度、载客人数和所用发动机的大小计分定名次。
+
+那一年的国际航空竞赛会（International Air Races）定于十月上旬在纽约举行；由于我们的集市演出合同到九月底全部结束，我们决定报名参加“飞向纽约”（On to New York）竞赛——该竞赛只限民用飞机，按飞行距离、速度、载客人数和所用发动机的大小计分定名次。
 
 ===Original===
 We had our motor overhauled at Denver and expected to fly from there to San Francisco for the start. Some of the repair parts for the engine were delayed and we were several days late in leaving Denver. Even then it was only through night work and leaving a number of things undone that we got away. A fifty-gallon center section gasoline tank had been installed which, in addition to the regular fuselage tank, gave us a capacity of one hundred and seven gallons.
@@ -292,7 +308,8 @@ We overhauled the engine at Lincoln and worked over towards St. Louis, where we 
 At St. Louis we decided to tie up for the winter and I began instructing students for the Robertson Aircraft Corporation on OX-5 Standards. The Corporation had been awarded the air mail contract but actual operation was not to start until the next spring, so during the winter months I spent my time instructing and test flying in their commercial service.
 
 ===Chinese===
-在圣路易斯，我们决定歇业过冬，我开始为罗伯逊飞机公司执教学员，教他们飞OX-5"标准"式。公司已经拿下航邮合同，但实际运营要到次年春天才开始，于是整个冬季，我的时间都花在教学和为他们从事的商用飞行服务做试飞上。
+
+在圣路易斯，我们决定歇业过冬，我开始为罗伯逊飞机公司执教学员，教他们飞OX-5“标准”式。公司已经拿下航邮合同，但实际运营要到次年春天才开始，于是整个冬季，我的时间都花在教学和为他们从事的商用飞行服务做试飞上。
 
 ===Original===
 For the first time in my flying career I was to be in one plane longer than a few months, so in November, 1925, I enlisted in the 110th Observation Squadron of the 35th Division Missouri National Guard, and was commissioned a First Lieutenant soon afterward.
@@ -376,4 +393,5 @@ The advantages of air transportation are most apparent over long distances. The 
 The United States, through the efforts of the Post Office and the Department of Commerce, is being covered with a network of air mail routes, and it is only a matter of the public using this service before nearly every city in the country will be served by airlines.
 
 ===Chinese===
-在邮政局和商务部的努力下，一张航邮航线网正覆盖整个美国；只待公众使用这项服务，全国几乎每座城市就将由航线连通。
+
+在邮政部和商务部的努力下，一张航邮航线网正覆盖整个美国；只待公众使用这项服务，全国几乎每座城市就将由航线连通。

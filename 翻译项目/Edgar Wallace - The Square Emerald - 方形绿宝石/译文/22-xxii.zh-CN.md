@@ -1,4 +1,4 @@
-## XXII
+## XXII / 第二十二章
 
 ===Original===
 "I'm sorry to have brought you down to this very unpretentious little flat of mine," said Leslie, "but I have discovered in myself some of the qualities of a showman, and really and truly most of the documents and proofs I have are here."
@@ -36,9 +36,9 @@ Briefly she retailed all that the clergyman had told her, and all she had learnt
 ===Chinese===
 她简要复述了牧师告诉她的所有事，以及她后续调查所得的一切。
 
-"安妮·德鲁兹（Annie Druze）其实就是安妮塔（Anita）。爱丽丝（Alice）就是阿瑟·德鲁兹（Arthur Druze），而玛莎（Martha）——两姐妹中较小的那个——最终成了达利什太太（Mrs. Dawlish）。三个女孩是非常要好的朋友。她们小时候就订下了某种盟约，要同甘共苦、患难与共，这也是她们日后所作所为中唯一值得一提的地方。安妮出国做了女仆，不知怎的认识了一个落魄的意大利贵族子弟，嫁给了他。玛莎在医院受过培训，成了一名产科护士，后来被请去照料彼得（Peter）母亲的头胎。
+"安妮·德鲁兹（Annie Druze）其实就是安妮塔（Anita）。爱丽丝（Alice）就是阿瑟·德鲁兹（Arthur Druze），而玛莎（Martha）——两姐妹中较小的那个——最终成了道利什太太（Mrs. Dawlish）。三个女孩是非常要好的朋友。她们小时候就订下了某种盟约，要同甘共苦、患难与共，这也是她们日后所作所为中唯一值得一提的地方。安妮出国做了女仆，不知怎的认识了一个落魄的意大利贵族子弟，嫁给了他。玛莎在医院受过培训，成了一名产科护士，后来被请去照料彼得（Peter）母亲的头胎。
 
-"二妹爱丽丝去了爪哇投奔姐姐，那里那位亲王谋了个小职位。我跟玛莎长谈过一次，她告诉我爱丽丝·德鲁兹之所以变成阿瑟·德鲁兹，是因为一场化装舞会。有天晚上她男装去参加化装舞会，没人识破她的身份。安妮塔——她已经变成了那副样子——可能想到了这种伪装对妹妹的用处，因为毫无疑问安妮塔早在那时就开始干敲诈勒索的勾当了。有证据表明她敲诈过爪哇的一名政府官员，还有1889年她回到英国时一名受害者的妻子向英国警方报案的记录。而且她不止敲诈。玛莎——为了自保出卖了所有人——说据她所知安妮塔伪造了三张汇票。已查实伪造埃弗里德勋爵（Lord Everreed）签名的是安妮塔，她趁彼得不在，让德鲁兹去兑现了支票，赃款由两姐妹瓜分。她是出于纯粹的恶意、知情的玛莎合谋毁掉彼得，还是因为手头拮据，我无法确定。玛莎说是后者，还发誓说她当时对伪造一事毫不知情。我有自己的看法。
+"二妹爱丽丝去了爪哇投奔姐姐，那位亲王在那里谋了个小职位。我跟玛莎长谈过一次，她告诉我爱丽丝·德鲁兹之所以变成阿瑟·德鲁兹，是因为一场化装舞会。有天晚上她男装去参加化装舞会，没人识破她的身份。安妮塔——她已经变成了那副样子——可能想到了这种伪装对妹妹的用处，因为毫无疑问安妮塔早在那时就开始干敲诈勒索的勾当了。有证据表明她敲诈过爪哇的一名政府官员，还有1889年她回到英国时一名受害者的妻子向英国警方报案的记录。而且她不止敲诈。玛莎——为了自保出卖了所有人——说据她所知安妮塔伪造了三张汇票。已查实伪造埃弗里德勋爵（Lord Everreed）签名的是安妮塔，她趁彼得不在，让德鲁兹去兑现了支票，赃款由两姐妹瓜分。她是出于纯粹的恶意、在玛莎知情的情况下合谋毁掉彼得，还是因为手头拮据，我无法确定。玛莎说是后者，还发誓说她当时对伪造一事毫不知情。我有自己的看法。
 
 ===Original===
 "Anita was distinctly acquainted with Jane before Peter knew her, but she did not become interested in her until after her marriage and return to England. The arrest of Peter coincided with Anita learning that Lord Raytham, a very rich man, was anxious to marry Jane, who in some mysterious fashion had disappeared. Anita guessed the cause and went in search of and found her. She learnt of Jane's condition and kept by her, her object being to persuade her to marry Raytham, so that she might profitably exploit the new Lady Raytham. She tried to persuade Jane that her marriage wasn't legal, hoping that the girl in her desperation would commit bigamy and be under her thumb for the rest of her life. But Jane made one desperate attempt to free herself from the marriage. She went to Reno, applied for a divorce, and that divorce was granted."
@@ -54,9 +54,9 @@ Briefly she retailed all that the clergyman had told her, and all she had learnt
 
 "获准了？"简的声音尖利得几乎是在尖叫，"没有获准，莱斯利；被驳回了——！"
 
-"获准了。你的判决已经生效。我有一封法院书记官发来的电报证实此事——昨晚才到。安妮塔自然拼尽全力阻止离婚，因为一旦离婚获准，她除了那个孩子之外就几乎没有任何把柄了。那孩子后来被她姐姐带走，交给了英格尔索恩太太（Mrs. Inglethorne），后者在玛莎手下干了四年。当她发现无法阻止离婚时，便诱使简在法官宣判时离开了法庭。她的车就等在法院门口，简坐在车里等着判决结果。直到安妮塔从法院出来上了车，简才知道离婚被驳回了。她嫁给了雷瑟姆，以为自己是个重婚犯，却又自我安慰地觉得自己的婚姻存在某种瑕疵使之无效。
+"获准了。你的判决已经生效。我有一封法院书记官发来的电报证实此事——昨晚才到。安妮塔自然拼尽全力阻止离婚，因为一旦离婚获准，她除了那个孩子之外就几乎没有任何把柄了。那孩子后来被她妹妹带走，交给了英格尔索恩太太（Mrs. Inglethorne），后者在玛莎手下干了四年。当她发现无法阻止离婚时，便诱使简在法官宣判时离开了法庭。她的车就等在法院门口，简坐在车里等着判决结果。直到安妮塔从法院出来上了车，简才知道离婚被驳回了。她嫁给了雷瑟姆，以为自己是个重婚犯，却又自我安慰地觉得自己的婚姻存在某种瑕疵使之无效。
 
-"七年来简·雷瑟姆一直在向那个勒索者交纳赎金——那人名义上是看管孩子的人，实际上就是安妮塔·贝里尼（Anita Bellini）和她的姐姐。
+"七年来简·雷瑟姆一直在向那个勒索者交纳赎金——那人名义上是看管孩子的人，实际上就是安妮塔·贝里尼（Anita Bellini）和她的妹妹。
 
 ===Original===
 "Immediately after her return from America, Jane went to Appledore, her time being very near at hand. It was then that Martha was called in, and the poor girl learned that white-aproned nurse was the terrible Mrs. Dawlish whom Peter hated and feared. This was the beginning of Jane's time of torment which endured until a week ago. Then Druze, as I will call her, got scared. I think I was the person responsible. My inquiries about the twenty thousand pounds that had been drawn from Jane's bank, information which came to Scotland Yard in quite a normal way, frightened her and she decided to go abroad, getting as much money as she possibly could before she left.
@@ -66,7 +66,7 @@ Briefly she retailed all that the clergyman had told her, and all she had learnt
 "And that," said Leslie simply, "is that!"
 
 ===Chinese===
-"简从美国回来后立刻去了阿普尔多尔（Appledore），因为她的预产期快到了。就在这时玛莎被请了来，可怜的姑娘这才知道那个白围裙护士就是彼得又恨又怕的可怕的达利什太太。简的噩梦就此开始，一直持续到一周之前。然后德鲁兹——我就这么叫她吧——慌了。我认为罪魁祸首是我。我对简的银行里被提走两万英镑一事展开调查——苏格兰场（Scotland Yard）以完全正常的方式收到了这一信息——这吓到了她，她决定出国，临走前尽可能多捞一笔。
+"简从美国回来后立刻去了阿普尔多尔（Appledore），因为她的预产期快到了。就在这时玛莎被请了来，可怜的姑娘这才知道那个白围裙护士就是彼得又恨又怕的可怕的道利什太太。简的噩梦就此开始，一直持续到一周之前。然后德鲁兹——我就这么叫她吧——慌了。我认为罪魁祸首是我。我对简的银行里被提走两万英镑一事展开调查——苏格兰场（Scotland Yard）以完全正常的方式收到了这一信息——这吓到了她，她决定出国，临走前尽可能多捞一笔。
 
 "简把她的绿宝石项链交给了她，德鲁兹拿着这条项链去找她姐姐。两人在分赃问题上发生了小争执。安妮塔更强硬，一把从妹妹手里夺过项链，没想到那个喝得烂醉、怒火中烧的女人身上带着枪。随后的扭打中德鲁兹中了弹，但不知怎的竟还死死攥着那枚方形绿宝石。我只能想象安妮塔当时悲痛欲绝，根本没去搜查。她惊慌失措地让人把尸体搬上车，运到那个偏僻的地方扔下了。但新的线索每天都浮出水面。英格尔索恩太太报告说彼得·道利什出现在她家里，而且对那个孩子很感兴趣。安妮塔以为他猜到了伊丽莎白（Elizabeth）的身份，他来塞弗拉尔街（Severall Street）是有目的的，于是她让人把小女孩带到温布尔登（Wimbledon），把全部心思都花在除掉我这个不值一提的人身上。因为在她看来，我就是她的头号敌人，而我觉得她没说错。"
 
@@ -102,7 +102,7 @@ And when his lips twitched.
 ===Chinese===
 科尔德威尔先生僵硬地站起来伸了个懒腰。
 
-"我回家睡觉去了。那些小黄脸子再来找你麻烦的可能性不大，我想我可以放心地把你和你的卢克丽霞（Lucretia）留在这里了。我不知道在法庭上这案子会怎么收场，谁会被牵扯进来、谁不会，但这些都是你必须熬过去、挺过来的小麻烦。"
+"我回家睡觉去了。那些黄脸小个子再来找你麻烦的可能性不大，我想我可以放心地把你和你的卢克丽霞（Lucretia）留在这里了。我不知道在法庭上这案子会怎么收场，谁会被牵扯进来、谁不会，但这些都是你必须熬过去、挺过来的小麻烦。"
 
 简知道他是在对她说，便笑了笑。
 
@@ -156,7 +156,7 @@ Lucretia sneered.
 
 "非常好——好得让人难以置信。"
 
-"我跟你说过达利什太太打算怎么做了吧？"
+"我跟你说过道利什太太打算怎么做了吧？"
 
 他点了点头。
 

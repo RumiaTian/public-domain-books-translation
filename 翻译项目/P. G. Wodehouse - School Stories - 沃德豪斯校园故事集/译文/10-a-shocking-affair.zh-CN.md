@@ -52,8 +52,6 @@ I obliged with a repetition of my remark.
 
 「那你打算怎么办？」
 
----
-
 ===Original===
 
 “I’m going to read Pickwick. Thicksides doesn’t come within a mile of it.”
@@ -210,8 +208,6 @@ This was what I thought. I said, “No, sir.”
 
 「这可稀奇了，」梅利什说，「稀奇之至。要知道，这孩子今天上午还在学校呢。」
 
----
-
 ===Original===
 
 This was true. The boy had been in school that morning to some purpose, having beaten all records (his own records) in the gentle sport of Mellish-baiting. This evidently occurred to Mellish at the time, for he dropped the subject at once, and told us to begin our papers.
@@ -255,8 +251,6 @@ In the middle block, at the top of the building, far from the haunts of men, is 
 我们这支两人的行进队伍——梅利什领先两三码——穿过回廊，抵达中年级楼，教师公共休息室所在之地。我往那座楼去本无特殊理由，不过反正顺路都在宿舍方向，何况我知道梅利什最恨有人尾随足迹。那份修昔底德考卷，在我心里多少还隐隐作痛。
 
 中年级楼的顶层，人迹罕至之处，坐落着科学博物馆。馆藏——据说是这样，本人从未亲临近旁——有两只剥制标本鼠、一匣霉斑累累的蝴蝶，以及其他种种趣味隽永的展品。那间屋子独享一部楼梯，因此我一听见喊声从那楼梯上传来，当即推断声源便是博物馆。我与夏洛克·福尔摩斯（Sherlock Holmes）是一路人，不介意解说一下自己的方法。
-
----
 
 ===Original===
 
@@ -378,8 +372,6 @@ I should imagine that Bradshaw was growing tired of this question by this time. 
 
 「你身上有纸吗？」
 
----
-
 ===Original===
 
 “Will an envelope do, sir?”
@@ -459,8 +451,6 @@ And closed the Museum has been ever since. That further notice has never been gi
 「上上礼拜挨过一回了，那是我头一回去那地方。这回多多少少有了防备。布莱兹似乎把那手『纸花招』当作了他的独家发明，早晚要去申个专利。嗐，纸不导电这种事，哪个小孩不知道。」
 
 「我就不知道。」我诚实地坦白。
-
----
 
 ===Original===
 

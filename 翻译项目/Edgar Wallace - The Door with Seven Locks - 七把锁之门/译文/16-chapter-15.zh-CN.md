@@ -72,7 +72,7 @@ He had slipped the key of the catacombs into his pocket, and now, having opened 
 ===Original===
 The mystery of the door was very clear to Dick Martin. Seven keys had to turn simultaneously before the door would open; and when it opened, what was there to see? He drew back the panel and looked at the stone urn. If the ancient Sir Hugh was buried here, was his body in that casket?
 ===Chinese===
-这门上的哑谜，迪克·马丁看得分明：七把钥匙必须同时转动，门才会开；可门开了，又有什么可看的呢？他退后拉开嵌板，朝那只石瓮望去。倘若古老的休爵士就葬在这里，他的遗身可是在那具石棺里？
+这门上的哑谜，迪克·马丁看得分明：七把钥匙必须同时转动，门才会开；可门开了，又有什么可看的呢？他拉开嵌板，朝那只石瓮望去。倘若古老的休爵士就葬在这里，他的遗身可是在那具石棺里？
 
 ===Original===
 It was impossible to see the side walls in their entirety, but from what view he got it seemed unlikely that there could be any hidden sepulchre. The long shelf cut in the solid rock (which he now saw for the first time) had in all probability held all that was mortal of the first Selford, but no trace remained of him.

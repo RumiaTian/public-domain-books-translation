@@ -186,7 +186,7 @@ In that moment of resentment against the tyranny of his employer, he forgot all 
 He took it from her hand with a little smile, walked to the fireplace and dropped it gently upon the glowing coals.
 
 ===Chinese===
-在那一刻，对雇主专横霸道的怨愤，使他忘掉了秘密之家的一切凶险，忘掉了它那迅雷般狠毒的报复。他只知道——带着猛兽眼睁睁看着猎物被夺走时的那种本能——这个人正在加给他的损失。五分钟后，他已到了布雷克利广场，坐进姑娘身边。她脸色苍白，满面忧容；眼圈乌黑，分明诉说着一夜无眠。
+在那一刻，对雇主专横霸道的怨愤，使他忘掉了秘密之家的一切凶险，忘掉了它那迅雷般狠毒的报复。他只知道——带着猛兽眼睁睁看着猎物被夺走时的那种本能——这个人正在加给他的损失。五分钟后，他已到了布雷克利广场，来到姑娘身边。她脸色苍白，满面忧容；眼圈乌黑，分明诉说着一夜无眠。
 
 “我不知道该怎么办，”她说，“我很喜欢弗兰克。我什么都能对你说，是不是，波尔塔沃伯爵？”
 
@@ -382,8 +382,6 @@ This was a matter which required a great deal of examination.
 
 这事需要好好推敲一番。
 
----
-
 ===Original===
 Two of those three days were dream days for Frank Doughton; he could not believe it possible that such a fortune could be his. But with his joy there ran the knowledge that he was marrying a woman who had no desire for such a union.
 
@@ -392,7 +390,7 @@ But she would learn to love him; so he promised himself in his optimism and the 
 He had one or two clues and was following these industriously. For the moment, however, he must drop this work and concentrate his mind upon the tremendous and remarkable business which his coming marriage involved. He had a series of articles to write for the *Monitor*, and he applied himself feverishly to this work.
 
 ===Chinese===
-那三天里，头两天对弗兰克·道顿来说如同做梦一般；他简直不能相信，那样一笔财产竟能归他所有。可欢喜之余，他也清楚，自己娶的是一个全然无意于这桩结合的女人。
+那三天里，头两天对弗兰克·道顿来说如同做梦一般；他简直不能相信，那样的好运竟能落到他头上。可欢喜之余，他也清楚，自己娶的是一个全然无意于这桩结合的女人。
 
 不过她会学着爱他的；他凭着乐观的天性和对自己爱情的确信，如此向自己许诺。他对自己怀有无限的信心。这些天他拼命工作，不仅赶写小说，还循着那封迟到多年的信提供的线索追查。他已经仔细翻检了教区名册，想找出过去五十年里的那些安妮。这件事办得有点束手束脚，因为安妮必然数以百计——那些婚后没有独立身份的女人，没有财产资格列入纳税人名册；还有无名的安妮，或许那只是人家的昵称，并非受洗时用的本名。
 

@@ -70,8 +70,6 @@ Sir Nicholas relaxed his grip on the bay’s nose and laughed. “Oh, ye bisson 
 
 尼古拉斯爵士松开攥着马鼻的手，笑了。“哦，你们这群瞎了眼的蠢货！”他说。“跑吧，尽管跑：到了地头，候着你们的也不过一场冷清。好孩子，好！”他把枣红马牵回大路，重新上鞍，放它从容小跑，沿小道向瓦斯科诺萨而去。
 
----
-
 ===Original===
 Dominica, tossed up on to a horse before Joshua, clung tight by the saddlebow, and tried to speak. Joshua’s hand covered her mouth imperatively; he struck off through the wood at a walking pace, making westwards.
 
@@ -278,6 +276,6 @@ The horse was reined in under the window. “*Holà*, there!” rang out Beauval
 Dominica sank back into her chair, almost stunned with relief. Joshua was making for the door. “Ay, ay, thus it goes,” he said. “Briskly, recklessly, with never a thought to who may be listening. Ah, madcap!” He went out, and Dominica heard him clatter down the stairs and draw back the bolts of the door below, shouting to the awakened landlord as he did so that all was well. Then a light step sounded on the stairs, the door was opened, and the next instant Dominica was folded in Beauvallet’s arms.
 
 ===Chinese===
-马在窗下勒住了。“Holà，那边的！”博瓦莱的嗓音朗朗响起。他抬头望向客栈正面，看见约书亚正从窗口探出脖子。“天杀的，约书亚，你在那儿做什么？下来给我开门！”
+马在窗下勒住了。“喂（*Holà*），那边的！”博瓦莱的嗓音朗朗响起。他抬头望向客栈正面，看见约书亚正从窗口探出脖子。“天杀的，约书亚，你在那儿做什么？下来给我开门！”
 
 多米尼卡跌回椅中，宽慰得几乎晕了过去。约书亚正朝门口走去。“是，是，就是这么回事，”他说。“风风火火，莽莽撞撞，全不想想有谁在听。啊，这个莽撞鬼！”他出去了，多米尼卡听见他咚咚咚奔下楼梯，拉开门闩，一边还对被吵醒的店主大声嚷着说一切无恙。接着，楼梯上响起一阵轻快的脚步，门开了，下一瞬间，多米尼卡已被拥进博瓦莱的怀抱。

@@ -162,13 +162,14 @@ Folliot rose from his chair again, as if he had changed his mind about lingering
 But to this direct question Folliot made no answer. He muttered something about the advisability of somebody doing something and went away, to Mary’s relief. She had no desire to discuss the Paradise mysteries with anybody, especially after Ransford’s assurance of the previous evening. But in the middle of the afternoon in walked Mrs. Folliot, a rare caller, and before she had been closeted with Mary five minutes brought up the subject again.
 
 ===Chinese===
+
 福利奥特又从椅子里站起身来，仿佛打消了再逗留下去的念头，摇了摇头。
 
 “我的律师们听见了什么、或者做了什么，我可说不上来，”他答道，“不过——这事可真蹊跷，你知道——也该有个了结。兰斯福德头上哪怕罩着一丁点阴云，对他都不妙。看着真叫人惋惜。”
 
 “你悬出赏金，就是为了这个缘故吗？”玛丽问。
 
-但这一句直截了当的问话，福利奥特却没有作答。他咕哝了几句什么总该有人做点什么的废话，便告辞走了——玛丽如释重负。她无意与任何人谈论「乐园」的种种谜团，尤其是在兰斯福德前一日傍晚向她作过那番保证之后。然而到了下午过半，福利奥特太太走了进来——这是位难得登门的客人——她与玛丽关起门来还不到五分钟，便又把那桩事重新提起。
+但这一句直截了当的问话，福利奥特却没有作答。他咕哝了几句什么总该有人做点什么的废话，便告辞走了——玛丽如释重负。她无意与任何人谈论“乐园”的种种谜团，尤其是在兰斯福德前一日傍晚向她作过那番保证之后。然而到了下午过半，福利奥特太太走了进来——这是位难得登门的客人——她与玛丽关起门来还不到五分钟，便又把那桩事重新提起。
 
 ===Original===
 “I want to speak to you on a very serious matter, my dear Miss Bewery,” she said. “You must allow me to speak plainly on account of—of several things. My—my superiority in—in age, you know, and all that!”
@@ -282,7 +283,7 @@ Five minutes later Mrs. Folliot, heightened in colour, had gone. And presently M
 
 “福利奥特太太！”她终于开口，“你是不是以为，我打算嫁给你儿子？”
 
-“我想我有十足的理由相信如此！”福利奥特太太平道。
+“我想我有十足的理由相信如此！”福利奥特太太答道。
 
 “你一点儿理由都没有！”玛丽反驳，一边收拾起活计，一边朝门口走去，“我嫁给萨克维尔·博纳姆先生的心思，比起我跟主教私奔的心思来，半分不多！这念头荒唐得——连想一想都可笑！”
 

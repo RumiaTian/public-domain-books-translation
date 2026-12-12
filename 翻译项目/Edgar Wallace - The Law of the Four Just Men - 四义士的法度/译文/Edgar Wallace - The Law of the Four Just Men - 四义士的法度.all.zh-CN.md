@@ -20,9 +20,10 @@ There was a rustle of movement in the court and a thin babble of whispered talk 
 The man in the big oaken pen looked down at the pale drawn face of a girl turned to him from the well of the court and smiled encouragingly. For his part, he did not blanch and his grave eyes went back to the figure on the Bench﻿—the puce-gowned, white-headed figure that was writing so industriously. What did a Judge write on these occasions, he wondered? Surely not a précis of the crime. He was impatient now to have done with it all; this airy court, these blurred rows of pink faces in the gloom of the public gallery, the indifferent counsel and particularly with the two men who had sat near the lawyer’s pews watching him intently.
 
 ===Chinese===
-「陪审团不能接受这一无凭无据的臆说——被告既未曾上证人席作证，这臆说甚至连他的证词都无从依托——即诺亚·斯特德兰（Noah Stedland）先生是个讹诈犯、且曾以此道自被告手中攫得巨款的说法。这与其说是一项有证据支持的辩护，不如说是盘诘里暗示出来的东西。辩方甚至没有告诉我们，斯特德兰所施加的威胁究竟属于何种性质……」
 
-这番结案陈词的其余部分，颇不负律师界最优良的传统；陪审团未经退席合议，便裁定了「有罪」。
+“陪审团不能接受这一无凭无据的臆说——被告既未曾上证人席作证，这臆说甚至连他的证词都无从依托——即诺亚·斯特德兰（Noah Stedland）先生是个讹诈犯、且曾以此道自被告手中攫得巨款的说法。这与其说是一项有证据支持的辩护，不如说是盘诘里暗示出来的东西。辩方甚至没有告诉我们，斯特德兰所施加的威胁究竟属于何种性质……”
+
+这番结案陈词的其余部分，颇不负律师界最优良的传统；陪审团未经退席合议，便裁定了“有罪”。
 
 法庭里响起一阵窸窣的骚动和低低的嗡嗡私语，法官戴上夹鼻眼镜，提笔写了起来。
 
@@ -38,11 +39,12 @@ A cough from the Judge brought his attention back to the Bench.
 Jeffrey Storr bowed and without so much as a glance at the girl in the court, turned and descended the steps leading to the cells.
 
 ===Chinese===
+
 他纳闷这两人是谁，对这场审判又抱着什么兴味。也许是搜集第一手印象的外国作家吧。他们生得一副外国人的模样。一个身材很高（他见过他起身一回），另一个瘦削，透着一股少年气，虽然头发已经花白。两人都把脸刮得干干净净，都一身黑衣裳，膝头各端着一顶黑色软毡宽边帽。
 
 法官咳了一声，将他的注意力拉回法官席。
 
-「杰弗里·斯托尔（Jeffrey Storr），」法官大人说，「本庭完全赞同陪审团的裁定。你辩称斯特德兰侵夺了你的积蓄，你闯入他的宅子是为了将法律操之己手，索回那笔钱和一份文件——文件的性质你语焉不详，却一口咬定它能证明他的罪——这样的辩护，任何一家法院都不可能认真看待。你这套说辞听着倒像是从那个名声赫赫——或者说恶名昭彰——的团体，即四义士（The Four Just Men）的传闻里读来的；那团体数年前确曾存在，如今幸而早已星散。那些人自任其职，专在法律失效之处施以惩罚。而说法律竟会失效，这是何等荒谬的臆断！你所犯罪行十分严重，况且你被捕之时身上还带着一把上了膛的左轮枪，这更重重加重了你的罪。你将被处以七年苦役。」
+“杰弗里·斯托尔（Jeffrey Storr），”法官大人说，“本庭完全赞同陪审团的裁定。你辩称斯特德兰侵夺了你的积蓄，你闯入他的宅子是为了将法律操之己手，索回那笔钱和一份文件——文件的性质你语焉不详，却一口咬定它能证明他的罪——这样的辩护，任何一家法院都不可能认真看待。你这套说辞听着倒像是从那个名声赫赫——或者说恶名昭彰——的团体，即四义士（The Four Just Men）的传闻里读来的；那团体数年前确曾存在，如今幸而早已星散。那些人自任其职，专在法律失效之处施以惩罚。而说法律竟会失效，这是何等荒谬的臆断！你所犯罪行十分严重，况且你被捕之时身上还带着一把上了膛的左轮枪，这更重重加重了你的罪。你将被处以七年苦役。”
 
 杰弗里·斯托尔欠了欠身，看也不看法庭里那位姑娘一眼，转身走下通往囚室的台阶。
 
@@ -58,15 +60,16 @@ Once in the street the taller of the two stopped.
 “Married the week he made his unfortunate investment,” replied the tall man, then, “It was a curious coincidence, that reference of the Judge’s to the Four Just Men.”
 
 ===Chinese===
+
 那两个惹得被告又好奇又愠怒的外貌像外国人的男子，最先离开了法庭。
 
 一到街上，两人中身材高的那个便停了步。
 
-「我想我们等等那位姑娘。」他说。
+“我想我们等等那位姑娘。”他说。
 
-「她是他的妻子？」瘦削的一个问。
+“她是他的妻子？”瘦削的一个问。
 
-「就在他做下那桩倒霉『投资』的同一礼拜里成的婚。」高个子答道，接着又说，「法官提起四义士，倒是个奇妙的巧合。」
+“就在他做下那桩倒霉‘投资’的同一礼拜里成的婚。”高个子答道，接着又说，“法官提起四义士，倒是个奇妙的巧合。”
 
 ===Original===
 The other smiled.
@@ -78,11 +81,12 @@ The other smiled.
 Fortunately the girl was alone. A beautiful face, thought Gonsalez, the younger of the two men. She held her chin high and there was no sign of tears. As she walked quickly toward Newgate Street they followed her. She crossed the road into Hatton Garden and then it was that Manfred spoke.
 
 ===Chinese===
+
 另一个微微一笑。
 
-「当年判你死刑的，正是这间法庭呢，曼弗雷德（Manfred）。」他说。被唤作曼弗雷德的人点了点头。
+“当年判你死刑的，正是这间法庭呢，曼弗雷德（Manfred）。”他说。被唤作曼弗雷德的人点了点头。
 
-「我还嘀咕那位老庭丁认不认得我，」他答道，「他有个出了名的本事，一张面孔只要见过便永不忘记。看来我剃掉胡子真创造了奇迹——我方才居然同他说上了话。喏，她来了。」
+“我还嘀咕那位老庭丁认不认得我，”他答道，“他有个出了名的本事，一张面孔只要见过便永不忘记。看来我剃掉胡子真创造了奇迹——我方才居然同他说上了话。喏，她来了。”
 
 幸好姑娘是独自一人。一张美丽的面孔，两人中较年轻的冈萨雷斯（Gonsalez）心想。她高高扬着下巴，没有一点泪意。她快步朝新门街（Newgate Street）走去，两人跟在后面。她穿过马路走进哈顿花园（Hatton Garden），这时曼弗雷德开口了。
 
@@ -98,15 +102,16 @@ His frankness procured her interest.
 “I do not wish to talk about poor Jeffrey’s terrible trouble,” she said. “I just want to be alone.”
 
 ===Chinese===
-「对不起，斯托尔太太。」他说。她转过身，狐疑地打量这个外国人模样的人。
 
-「如果你是记者——」她开口道。
+“对不起，斯托尔太太。”他说。她转过身，狐疑地打量这个外国人模样的人。
 
-「我不是。」曼弗雷德微笑道，「也不是你丈夫的朋友——虽然我起过念头，想在这方面对你说个谎，好找个由头同你搭话。」
+“如果你是记者——”她开口道。
+
+“我不是。”曼弗雷德微笑道，“也不是你丈夫的朋友——虽然我起过念头，想在这方面对你说个谎，好找个由头同你搭话。”
 
 他这份坦白倒赢得了她的兴趣。
 
-「我不愿意谈论可怜的杰弗里这桩可怕的灾祸，」她说，「我只想一个人待着。」
+“我不愿意谈论可怜的杰弗里这桩可怕的灾祸，”她说，“我只想一个人待着。”
 
 ===Original===
 Manfred nodded.
@@ -120,13 +125,14 @@ Gonsalez nodded.
 She looked at Gonsalez in bewilderment. She was in no mood for a lecture on the physiology of expression and even had she known that Leon Gonsalez was the author of three large books which ranked with the best that Lombroso or Mantegazza had given to the world, she would have been no more willing to listen.
 
 ===Chinese===
+
 曼弗雷德点了点头。
 
-「这我明白。」他体恤地说，「不过我很想成为你丈夫的朋友，兴许还能帮到他。他在证人席上讲的那番话是真的——你也这么看吧，莱昂？」
+“这我明白。”他体恤地说，“不过我很想成为你丈夫的朋友，兴许还能帮到他。他在证人席上讲的那番话是真的——你也这么看吧，莱昂？”
 
 冈萨雷斯点头。
 
-「显然是真的。」他说，「我特别留意了他的眼皮。男人说谎时，谎话每重复一遍必要眨一回眼。你可曾留意过，我亲爱的乔治，男人双手攥紧时便说不出谎，而女人说谎时却要把两只手绞在一起？」
+“显然是真的。”他说，“我特别留意了他的眼皮。男人说谎时，谎话每重复一遍必要眨一回眼。你可曾留意过，我亲爱的乔治，男人双手攥紧时便说不出谎，而女人说谎时却要把两只手绞在一起？”
 
 她茫然地望着冈萨雷斯。她全无心思听什么表情生理学的讲课；就算她知道莱昂·冈萨雷斯写过三大部著作、与龙勃罗梭（Lombroso）和曼特加扎（Mantegazza）贡献给世间的精品齐名比肩，她也不会更乐意听下去。
 
@@ -142,13 +148,14 @@ She hesitated only a moment.
 Manfred shook his head.
 
 ===Chinese===
-「实情是这样的，斯托尔太太，」曼弗雷德说，读懂了她新添的愁苦，「我们认为我们能够还你丈夫自由，证明他的清白。但我们想尽可能多掌握这桩案子的实情。」
+
+“实情是这样的，斯托尔太太，”曼弗雷德说，读懂了她新添的愁苦，“我们认为我们能够还你丈夫自由，证明他的清白。但我们想尽可能多掌握这桩案子的实情。”
 
 她只迟疑了片刻。
 
-「我在格雷律师学院路（Gray’s Inn Road）有几间带家具的出租屋，」她说，「二位若肯赏光，就请随我来吧。」
+“我在格雷律师学院路（Gray’s Inn Road）有几间带家具的出租屋，”她说，“二位若肯赏光，就请随我来吧。”
 
-「我的律师认为，对这判决上诉也无用处。」她继续说。两人一左一右走在她身旁。
+“我的律师认为，对这判决上诉也无用处。”她继续说。两人一左一右走在她身旁。
 
 曼弗雷德摇了摇头。
 
@@ -164,15 +171,16 @@ Manfred nodded.
 “We know Stedland,” he said, “and﻿—”
 
 ===Chinese===
-「上诉法院会维持原判。」他平静地说，「凭你们手头的证据，你丈夫绝无获释的可能。」
+
+“上诉法院会维持原判。”他平静地说，“凭你们手头的证据，你丈夫绝无获释的可能。”
 
 她惶然回头望他，这时他才看出，她已濒于落泪。
 
-「我方才以为……你是说……？」她微微发着颤开口。
+“我方才以为……你是说……？”她微微发着颤开口。
 
 曼弗雷德点头。
 
-「我们认识斯特德兰。」他说，「而且——」
+“我们认识斯特德兰。”他说，“而且——”
 
 ===Original===
 “The curious thing about blackmailers, is that the occiput is hardly observable,” interrupted Gonsalez thoughtfully. “I examined sixty-two heads in the Spanish prisons and in every case the occipital protuberance was little more than a bony ridge. Now in homicidal heads the occiput sticks out like a pigeon’s egg.”
@@ -184,13 +192,14 @@ Gonsalez nodded.
 “Then you are detectives?” asked the girl.
 
 ===Chinese===
-「说起讹诈犯，有桩奇事：他们的枕部几乎观察不到。」冈萨雷斯若有所思地插话道，「我在西班牙各监狱查验过六十二颗头颅，每一例的枕外隆突都不过是一道骨嵴。而在凶杀者的头颅上，枕部凸出得活像一枚鸽蛋。」
 
-「我这位朋友，算得上头部构造方面的一位权威。」曼弗雷德含笑道，「不错，我们了解斯特德兰。他的种种行当，不时有人报到我们这里。韦灵福德（Wellingford）那桩案子，你还记得吧，莱昂？」
+“说起讹诈犯，有桩奇事：他们的枕部几乎观察不到。”冈萨雷斯若有所思地插话道，“我在西班牙各监狱查验过六十二颗头颅，每一例的枕外隆突都不过是一道骨嵴。而在凶杀者的头颅上，枕部凸出得活像一枚鸽蛋。”
+
+“我这位朋友，算得上头部构造方面的一位权威。”曼弗雷德含笑道，“不错，我们了解斯特德兰。他的种种行当，不时有人报到我们这里。韦灵福德（Wellingford）那桩案子，你还记得吧，莱昂？”
 
 冈萨雷斯点头。
 
-「那么二位是侦探？」姑娘问。
+“那么二位是侦探？”姑娘问。
 
 ===Original===
 Manfred laughed softly.
@@ -204,15 +213,16 @@ They walked on in silence for some time.
 The flat to which she admitted them was small and wretchedly furnished. Glancing round the tiny dining-room, Manfred noted the essential appointments which accompany a “furnished” flat.
 
 ===Chinese===
+
 曼弗雷德轻轻笑了。
 
-「不，我们不是侦探——我们只是对罪案有兴趣。论未定罪罪犯阶层的档案，我想我们手里这一份，是全世界最好、最完备的。」
+“不，我们不是侦探——我们只是对罪案有兴趣。论未定罪罪犯阶层的档案，我想我们手里这一份，是全世界最好、最完备的。”
 
 一行三人默默走了一程。
 
-「斯特德兰是个恶人。」冈萨雷斯点着头说，仿佛这层认识此刻才蓦地照亮了他，「你观察他的耳朵了没有？长得出奇，外缘带尖——达尔文结节，曼弗雷德。还有，我亲爱的朋友，你留意到没有：耳轮的根部把耳甲分成了两个各自独立的腔，耳垂又是贴连的？一只地地道道的罪犯之耳。这人犯过命案。长着这样一只耳朵而不杀人的，天下没有。」
+“斯特德兰是个恶人。”冈萨雷斯点着头说，仿佛这层认识此刻才蓦地照亮了他，“你观察他的耳朵了没有？长得出奇，外缘带尖——达尔文结节，曼弗雷德。还有，我亲爱的朋友，你留意到没有：耳轮的根部把耳甲分成了两个各自独立的腔，耳垂又是贴连的？一只地地道道的罪犯之耳。这人犯过命案。长着这样一只耳朵而不杀人的，天下没有。”
 
-她引两人进屋的那套公寓狭小，家什寒陋。曼弗雷德扫了一眼小小的饭厅，便看全了「带家具」公寓应有的那几件基本陈设。
+她引两人进屋的那套公寓狭小，家什寒陋。曼弗雷德扫了一眼小小的饭厅，便看全了“带家具”公寓应有的那几件基本陈设。
 
 ===Original===
 The girl, who had disappeared into her room to take off her coat, now returned, and sat by the table at which, at her invitation, they had seated themselves.
@@ -226,15 +236,16 @@ She was silent for a time.
 “I will tell you,” she said at last. “Only my husband’s lawyer knows, and I have an idea that he was sceptical as to the truth of what I am now telling you. And if he is sceptical,” she said in despair, “how can I expect to convince you?”
 
 ===Chinese===
+
 姑娘进里屋脱大衣去了，这时回来，在桌旁坐下；两人承她相让，已在桌边落座。
 
-「我知道自己这样做有失谨慎。」她带着一丝极淡的笑说，「可我觉得二位是真想帮我，而且我莫名地确信你们帮得上！警察对我和可怜的杰夫并不刻薄，也没有不公。恰恰相反，他们帮了很多忙。我猜想，他们本来就疑心斯特德兰先生是讹诈犯，一直指望我们能拿出些证据来。证据拿不出来，他们便只有把指控进行到底这一条路可走了。那么，我能告诉二位些什么呢？」
+“我知道自己这样做有失谨慎。”她带着一丝极淡的笑说，“可我觉得二位是真想帮我，而且我莫名地确信你们帮得上！警察对我和可怜的杰夫并不刻薄，也没有不公。恰恰相反，他们帮了很多忙。我猜想，他们本来就疑心斯特德兰先生是讹诈犯，一直指望我们能拿出些证据来。证据拿不出来，他们便只有把指控进行到底这一条路可走了。那么，我能告诉二位些什么呢？”
 
-「把法庭上没讲的那一段讲给我们听。」曼弗雷德答道。
+“把法庭上没讲的那一段讲给我们听。”曼弗雷德答道。
 
 她沉默了一会儿。
 
-「我讲给你们听吧。」她终于说，「这事只有我丈夫的律师知道，而且我总觉得，他对我现在要讲的这番话究竟是不是实情，本就半信半疑。倘若连他都存疑，」她绝望地说，「我又怎能指望说服二位呢？」
+“我讲给你们听吧。”她终于说，“这事只有我丈夫的律师知道，而且我总觉得，他对我现在要讲的这番话究竟是不是实情，本就半信半疑。倘若连他都存疑，”她绝望地说，“我又怎能指望说服二位呢？”
 
 ===Original===
 The eager eyes of Gonsalez were fixed on hers, and it was he who answered.
@@ -246,13 +257,14 @@ Again there was a pause. She was evidently reluctant to begin a narrative which,
 “When I was a girl,” she began simply, “I was at school in Sussex﻿—a big girls’ school; I think there were over two hundred pupils. I am not going to excuse anything I did,” she went on quickly. “I fell in love with a boy﻿—well, he was a butcher’s boy! That sounds dreadful, doesn’t it? But you understand I was a child, a very impressionable child﻿—oh, it sounds horrible, I know; but I used to meet him in the garden leading out from the prep. room after prayers; he climbed over the wall to those meetings, and we talked and talked, sometimes for an hour. There was no more in it than a boy and girl love affair, and I can’t explain just why I committed such a folly.”
 
 ===Chinese===
+
 冈萨雷斯一双热切的眼睛紧盯着她的眼睛，答话的正是他。
 
-「我们已经信了，斯托尔太太。」曼弗雷德也点了点头。
+“我们已经信了，斯托尔太太。”曼弗雷德也点了点头。
 
 又是一阵沉默。她显然不愿起头讲这段经历——曼弗雷德揣度，这经历未必给她添光彩。事实也果然如此。
 
-「我还是个小姑娘的时候，」她平平淡淡地开了头，「在萨塞克斯（Sussex）一家女子学校念书——很大的一家，我想有两百多名学生。我不打算给自己做的事找半句托词。」她赶忙接着说，「我爱上了一个男孩子——唉，他是个肉铺里送肉的小伙计！这话说出来难听，是不是？可你们要明白，那时我是个孩子，一个极容易动心的孩子——哦，我知道这听着有多糟；我常在晚祷之后，到自习室通出去的那片园子里同他会面；赴这些约会，他都是翻墙进来的。我们聊啊聊啊，有时一聊就是一个钟头。这无非是少男少女的一场懵懂情事，我说不清自己究竟为什么会做出那样的傻事。」
+“我还是个小姑娘的时候，”她平平淡淡地开了头，“在萨塞克斯（Sussex）一家女子学校念书——很大的一家，我想有两百多名学生。我不打算给自己做的事找半句托词。”她赶忙接着说，“我爱上了一个男孩子——唉，他是个肉铺里送肉的小伙计！这话说出来难听，是不是？可你们要明白，那时我是个孩子，一个极容易动心的孩子——哦，我知道这听着有多糟；我常在晚祷之后，到自习室通出去的那片园子里同他会面；赴这些约会，他都是翻墙进来的。我们聊啊聊啊，有时一聊就是一个钟头。这无非是少男少女的一场懵懂情事，我说不清自己究竟为什么会做出那样的傻事。”
 
 ===Original===
 “Mantegazza explains the matter very comfortably in his Study of Attraction,” murmured Leon Gonsalez. “But forgive me, I interrupted you.”
@@ -264,11 +276,12 @@ Again there was a pause. She was evidently reluctant to begin a narrative which,
 She shook her head.
 
 ===Chinese===
-「曼特加扎在《论吸引》里，把这类事解释得十分妥帖。」莱昂·冈萨雷斯低声说，「不过恕我打断了你。」
 
-「正如我所说，那不过是一场少年情谊，在我这一边近乎英雄崇拜，因为我觉得他了不起。他准是送肉小伙计里最规矩的一个。」她又笑了，「因为他连一句话也不曾冒犯过我。这场情谊一两个月便自生自灭，事情本可以就此了结，无奈我糊涂，写了几封信。都是些平平常常、傻里傻气的情书，清白得很——至少当时在我看来是这样。今天再读，凭着我多懂得的那些世事，它们直叫我屏息心惊。」
+“曼特加扎在《论吸引》里，把这类事解释得十分妥帖。”莱昂·冈萨雷斯低声说，“不过恕我打断了你。”
 
-「那么信还在你手里？」曼弗雷德说。
+“正如我所说，那不过是一场少年情谊，在我这一边近乎英雄崇拜，因为我觉得他了不起。他准是送肉小伙计里最规矩的一个。”她又笑了，“因为他连一句话也不曾冒犯过我。这场情谊一两个月便自生自灭，事情本可以就此了结，无奈我糊涂，写了几封信。都是些平平常常、傻里傻气的情书，清白得很——至少当时在我看来是这样。今天再读，凭着我多懂得的那些世事，它们直叫我屏息心惊。”
+
+“那么信还在你手里？”曼弗雷德说。
 
 她摇了摇头。
 
@@ -282,13 +295,14 @@ Manfred nodded.
 “For two thousand pounds. That was the diabolical wickedness of it,” said the girl vehemently. “He knew almost to a penny how much Jeff had saved.”
 
 ===Chinese===
-「我说『它们』，其实只剩一封，而且我手里那份还是斯特德兰先生提供的抄件。没被销毁的那一封信，落到了那男孩的母亲手里，她把信交给了女校长，于是掀起了一场天翻地覆的风波。她威胁要写信给我远在印度的父母，但我郑重许诺与此人断绝往来之后，这事便不了了之。那封信怎么会到斯特德兰手里，我不知道；说实在的，直到我和杰夫结婚前一个礼拜，我才头一回听说世上有这么一个人。杰夫攒下了大约两千镑，我们正盼着婚期，这场横祸便落了下来。一个素不相识的人来信，约我去他办公室见面——我就是这样初次结识了这个恶棍。我只好揣着那封信去了，心里还怀着几分好奇，不明白他找我做什么。我这好奇没能持续多久。他在摄政街（Regent Street）旁岔出的路上有个小办公室，等他小心翼翼地收回他寄给我的那封信，便充分而坦率地说明了他那封召见的信究竟是什么意思。」
+
+“我说‘它们’，其实只剩一封，而且我手里那份还是斯特德兰先生提供的抄件。没被销毁的那一封信，落到了那男孩的母亲手里，她把信交给了女校长，于是掀起了一场天翻地覆的风波。她威胁要写信给我远在印度的父母，但我郑重许诺与此人断绝往来之后，这事便不了了之。那封信怎么会到斯特德兰手里，我不知道；说实在的，直到我和杰夫结婚前一个礼拜，我才头一回听说世上有这么一个人。杰夫攒下了大约两千镑，我们正盼着婚期，这场横祸便落了下来。一个素不相识的人来信，约我去他办公室见面——我就是这样初次结识了这个恶棍。我只好揣着那封信去了，心里还怀着几分好奇，不明白他找我做什么。我这好奇没能持续多久。他在摄政街（Regent Street）旁岔出的路上有个小办公室，等他小心翼翼地收回他寄给我的那封信，便充分而坦率地说明了他那封召见的信究竟是什么意思。”
 
 曼弗雷德点头。
 
-「他是要把那封信卖给你们。」他说，「要价多少？」
+“他是要把那封信卖给你们。”他说，“要价多少？”
 
-「两千镑。恶就恶在这里。」姑娘愤然道，「杰夫攒了多少钱，他几乎一便士不差地知道。」
+“两千镑。恶就恶在这里。”姑娘愤然道，“杰夫攒了多少钱，他几乎一便士不差地知道。”
 
 ===Original===
 “Did he show you the letter?”
@@ -302,15 +316,16 @@ She shook her head.
 “You know?” she said in surprise. “Well, it was at this house Jeffrey had to call to complete the bargain. Mr. Stedland lives alone except for a manservant, and opening the door himself, he conducted Jeffrey up to the first floor, where he had his study. My husband, realising the futility of argument, paid over the money, as he had been directed by Stedland, in American bills﻿—”
 
 ===Chinese===
-「他给你看过那封信吗？」
+
+“他给你看过那封信吗？”
 
 她摇了摇头。
 
-「没有，他给我看的是一份照相复制件。我读着它，想到这封全然清白的短信可能被人解读成什么样子，浑身的血都凉了。除了告诉杰夫，再无别的路可走，因为那人威胁说，要把复制件寄给我们所有的亲友，还有杰弗里的伯父——伯父立了杰弗里做唯一继承人。感谢上天，学校里那桩事我早就告诉过杰弗里，所以我不怕他起疑心。杰弗里去拜访了斯特德兰先生，我相信那场面闹得很凶；可斯特德兰虽上了年纪，仍是个高大有力气的男人，随后扭打起来，吃了点亏的是可怜的杰弗里。事情的结局是：杰弗里同意出两千镑买下那封信，条件是斯特德兰在信本身的空白页上签一张收据。这意味着他一生的积蓄化为乌有，意味着我们的婚期可能推迟；但杰弗里不肯走别的路。斯特德兰先生住在克拉珀姆公地（Clapham Common）附近的一所大宅里——」
+“没有，他给我看的是一份照相复制件。我读着它，想到这封全然清白的短信可能被人解读成什么样子，浑身的血都凉了。除了告诉杰夫，再无别的路可走，因为那人威胁说，要把复制件寄给我们所有的亲友，还有杰弗里的伯父——伯父立了杰弗里做唯一继承人。感谢上天，学校里那桩事我早就告诉过杰弗里，所以我不怕他起疑心。杰弗里去拜访了斯特德兰先生，我相信那场面闹得很凶；可斯特德兰虽上了年纪，仍是个高大有力气的男人，随后扭打起来，吃了点亏的是可怜的杰弗里。事情的结局是：杰弗里同意出两千镑买下那封信，条件是斯特德兰在信本身的空白页上签一张收据。这意味着他一生的积蓄化为乌有，意味着我们的婚期可能推迟；但杰弗里不肯走别的路。斯特德兰先生住在克拉珀姆公地（Clapham Common）附近的一所大宅里——”
 
-「帕克维尤西街（Park View West），门牌 184。」曼弗雷德插口道。
+“帕克维尤西街（Park View West），门牌 184。”曼弗雷德插口道。
 
-「你知道？」她讶然道，「好吧，杰弗里就是到这所宅子里去交割那笔交易的。斯特德兰先生除一个男仆外独自居住，他亲自开门，把杰弗里引上二楼他的书房。我丈夫明白争辩无益，便照斯特德兰的吩咐，把钱用美钞付了——」
+“你知道？”她讶然道，“好吧，杰弗里就是到这所宅子里去交割那笔交易的。斯特德兰先生除一个男仆外独自居住，他亲自开门，把杰弗里引上二楼他的书房。我丈夫明白争辩无益，便照斯特德兰的吩咐，把钱用美钞付了——”
 
 ===Original===
 “Which are more difficult to trace, of course,” said Manfred.
@@ -324,15 +339,16 @@ She shook her head.
 “I have heard of them,” replied Manfred gravely.
 
 ===Chinese===
-「美钞当然更难追查。」曼弗雷德说。
 
-「等他付了钱，斯特德兰取出那封信，在空白页上写了收据，吸了墨，装进一只信封，交到我丈夫手里。杰弗里回到家拆开信封，发现里面不过是一张白纸。」
+“美钞当然更难追查。”曼弗雷德说。
 
-「他玩了偷梁换柱的把戏。」曼弗雷德说。
+“等他付了钱，斯特德兰取出那封信，在空白页上写了收据，吸了墨，装进一只信封，交到我丈夫手里。杰弗里回到家拆开信封，发现里面不过是一张白纸。”
 
-「杰弗里用的正是这个字眼。」姑娘说，「正是在那之后，杰弗里决意干下这桩疯狂的勾当。二位听说过四义士吧？」
+“他玩了偷梁换柱的把戏。”曼弗雷德说。
 
-「听说过。」曼弗雷德郑重地答道。
+“杰弗里用的正是这个字眼。”姑娘说，“正是在那之后，杰弗里决意干下这桩疯狂的勾当。二位听说过四义士吧？”
+
+“听说过。”曼弗雷德郑重地答道。
 
 ===Original===
 “My husband is a great believer in their methods, and a great admirer of them too,” she said. “I think he read everything that has ever been written about them. One night, two days after we were married﻿—I had insisted upon marrying him at once when I discovered the situation﻿—he came to me.
@@ -342,11 +358,12 @@ She shook her head.
 “He outlined his plans. He had apparently been watching the house, and knew that except for the servant the man slept in the house alone, and he had formed a plan for getting in. Poor dear, he was an indifferent burglar; but you heard today how he succeeded in reaching Stedland’s room. I think he hoped to frighten the man with his revolver.”
 
 ===Chinese===
-「我丈夫对他们那一套手法深信不疑，对他们本人也倾慕得很。」她说，「我想，凡写到过他们的文字，他统统读遍了。一天夜里，我们婚后第二天——当初我一发现这处境，便执意立刻嫁给了他——他来找我。
 
-「『格蕾丝，』他说，『我要把四义士的那套办法，用到斯特德兰这个魔鬼身上。』
+“我丈夫对他们那一套手法深信不疑，对他们本人也倾慕得很。”她说，“我想，凡写到过他们的文字，他统统读遍了。一天夜里，我们婚后第二天——当初我一发现这处境，便执意立刻嫁给了他——他来找我。”
 
-「他把计划从头到尾说了个大概。他显然一直在踩看那所宅子，知道那男人除仆人外独自睡在屋里，还定下了进去的法子。可怜的人，他实在是个蹩脚的窃贼；不过今天二位也听到了，他终究摸进了斯特德兰的房间。我想，他原是指望用手枪吓住那人。」
+“‘格蕾丝，’他说，‘我要把四义士的那套办法，用到斯特德兰这个魔鬼身上。’”
+
+“他把计划从头到尾说了个大概。他显然一直在踩看那所宅子，知道那男人除仆人外独自睡在屋里，还定下了进去的法子。可怜的人，他实在是个蹩脚的窃贼；不过今天二位也听到了，他终究摸进了斯特德兰的房间。我想，他原是指望用手枪吓住那人。”
 
 ===Original===
 Manfred shook his head.
@@ -358,13 +375,14 @@ She nodded.
 “That is the story,” she said quietly. “If you can help Jeff, I shall pray for you all my life.”
 
 ===Chinese===
+
 曼弗雷德摇了摇头。
 
-「斯特德兰那一手拔枪的本事，是在南非练出来的。」他平静地说，「他是我所知拔枪最快的人，且弹无虚发。不消说，你丈夫还没来得及摸到口袋，枪口早把他罩住了。」
+“斯特德兰那一手拔枪的本事，是在南非练出来的。”他平静地说，“他是我所知拔枪最快的人，且弹无虚发。不消说，你丈夫还没来得及摸到口袋，枪口早把他罩住了。”
 
 她点头。
 
-「事情就是这样。」她平静地说，「二位若能救出杰夫，我会为你们祈祷一辈子。」
+“事情就是这样。”她平静地说，“二位若能救出杰夫，我会为你们祈祷一辈子。”
 
 ===Original===
 Manfred rose slowly.
@@ -376,13 +394,14 @@ Manfred rose slowly.
 “I will place it in your hands within a week,” said Manfred, and with this promise left her.
 
 ===Chinese===
+
 曼弗雷德缓缓起身。
 
-「那是一次疯狂的尝试。」他说，「首先，斯特德兰不会把那样一件惹祸的文件，放在一座一天要离开六个钟头的宅子里。它甚至可能已经被销毁了——不过这不太可能。他会把信留着，日后派用场。讹诈犯都是研究人性的行家，他知道，从你那封信上还能再榨出钱来。可它万一还在这世上——」
+“那是一次疯狂的尝试。”他说，“首先，斯特德兰不会把那样一件惹祸的文件，放在一座一天要离开六个钟头的宅子里。它甚至可能已经被销毁了——不过这不太可能。他会把信留着，日后派用场。讹诈犯都是研究人性的行家，他知道，从你那封信上还能再榨出钱来。可它万一还在这世上——”
 
-「万一还在这世上。」她重复道——这时情绪的反噬涌了上来，她的嘴唇发起抖来——
+“万一还在这世上。”她重复道——这时情绪的反噬涌了上来，她的嘴唇发起抖来——
 
-「一礼拜之内，我把它交到你们手上。」曼弗雷德说完，带着这个承诺离她而去。
+“一礼拜之内，我把它交到你手上。”曼弗雷德说完，带着这个承诺离她而去。
 
 ===Original===
 Mr. Noah Stedland had left the Courts of Justice that afternoon with no particular sense of satisfaction save that he was leaving it by the public entrance. He was not a man who was easily scared, but he was sensitive to impressions; and it seemed to him that the Judge’s carefully chosen words had implied, less in their substance than in their tone, a veiled rebuke to himself. Beyond registering this fact, his sensitiveness did not go. He was a man of comfortable fortune, and that fortune had been got together in scraps﻿—sometimes the scraps were unusually large﻿—by the exercise of qualities which were not handicapped by such imponderable factors as conscience or remorse. Life to this tall, broad-shouldered, grey-faced man was a game, and Jeffrey Storr, against whom he harboured no resentment, was a loser.
@@ -392,11 +411,12 @@ He could think dispassionately of Storr in his convict clothes, wearing out the 
 He let himself into his narrow-fronted house, closed and double-locked the door behind him, and went up the shabbily carpeted stairs to his study. The ghosts of the lives he had wrecked should have crowded the room; but Mr. Stedland did not believe in ghosts. He rubbed his finger along a mahogany table and noted that it was dusty, and the ghost of a well-paid charlady took shape from that moment.
 
 ===Chinese===
+
 那天下午，诺亚·斯特德兰先生离开法院时，并没有多少称心满意之感，唯一可算得意的，是他走的是公众出入口离场。他不是轻易被吓着的人，但他对种种印象敏感；在他听来，法官字斟句酌的那番话，与其说在字面上，不如说在语调里，藏着对他本人的一番含而不露的训斥。除了记下这一条，他的敏感也就到此为止。他是个家道殷实的人，而这份家财是零敲碎打攒起来的——有时那碎块也大得出奇——凭的是一些不为良心或悔恨这类无斤两的东西所拖累的本事。对这高个子、宽肩膀、灰面孔的男人来说，人生是一场赌局；杰弗里·斯托尔是个输家，他对他并无怨怼。
 
 他能不动声色地想着斯托尔穿上囚衣、在某座苦役监狱里煎熬那漫长的刑期；面对脑中这幅图景，他心里涌起的，无非是赌桌上的赢家眼见对家倾家荡产时的那一份泰然。
 
-他开了门锁走进自己那所门面窄小的宅子，回身关门，上了双重锁，踏着破旧的地毯上楼进了书房。被他毁掉的那些人生，冤魂本该挤满这间屋子；可斯特德兰先生不信鬼。他用手指抹过一张红木桌面，见上面蒙着灰，一位报酬优渥的打杂女佣的「鬼影」，便从这一刻起有了形。
+他开了门锁走进自己那所门面窄小的宅子，回身关门，上了双重锁，踏着破旧的地毯上楼进了书房。被他毁掉的那些人生，冤魂本该挤满这间屋子；可斯特德兰先生不信鬼。他用手指抹过一张红木桌面，见上面蒙着灰，一位报酬优渥的打杂女佣的“鬼影”，便从这一刻起有了形。
 
 ===Original===
 As he sprawled back in his chair, a big cigar between his gold-spotted teeth, he tried to analyse the queer sensation he had experienced in court. It was not the Judge, it was not the attitude of the defending counsel, it was not even the possibility that the world might censure him, which was responsible for his mental perturbation. It was certainly not the prisoner and his possible fate, or the white-faced wife. And yet there had been a something or a somebody which had set him glancing uneasily over his shoulder.
@@ -408,13 +428,14 @@ He sat smoking for half an hour, and then a bell clanged and he went down the st
 “How was my evidence, guv’nor?” asked the sycophant, smirking expectantly.
 
 ===Chinese===
-他仰身摊坐在椅子里，金斑牙齿间叼着一支大雪茄，极力想剖析自己在法庭上体会到的那种古怪滋味。那不是法官，不是辩护律师的态度，甚至也不是世人可能加诸他的非难，搅得他心神不宁。更不是那被告和他的下场，也不是那张苍白的妻子面孔。然而当时确曾有什么东西、或是甚么人物，害得他一再不安地回头张望。
+
+他仰身摊坐在椅子里，金斑牙齿间叼着一支大雪茄，极力想剖析自己在法庭上体会到的那种古怪滋味。那不是法官，不是辩护律师的态度，甚至也不是世人可能加诸他的非难，搅得他心神不宁。更不是那被告和他的下场，也不是那张苍白的妻子面孔。然而当时确曾有什么东西、或是什么人物，害得他一再不安地回头张望。
 
 他坐着抽了半个钟头的烟，随后门铃铿然一响，他下楼开了前门。门外那人堆着一脸赔笑候着，是他豢养的一条走狗，身兼管家、眼线兼跑腿杂役，伺候这位面相冷酷的主人。
 
-「进来吧，乔普（Jope）。」他说着，随手在来客身后把门关上，「下地窖给我拿瓶威士忌来。」
+“进来吧，乔普（Jope）。”他说着，随手在来客身后把门关上，“下地窖给我拿瓶威士忌来。”
 
-「我今天的证词怎么样，老板？」这条谄媚的走狗满脸堆笑，巴巴地等着夸。
+“我今天的证词怎么样，老板？”这条谄媚的走狗满脸堆笑，巴巴地等着夸。
 
 ===Original===
 “Rotten,” growled Stedland. “What did you mean by saying you heard me call for help?”
@@ -426,11 +447,12 @@ He sat smoking for half an hour, and then a bell clanged and he went down the st
 When the man came up with a bottle and a syphon, Mr. Stedland was gazing moodily out of the window which looked upon a short, untidy garden terminating in a high wall. Behind that was a space on which a building had been in course of erection when the armistice put an end to Government work. It was designed as a small factory for the making of fuses, and was an eyesore to Mr. Stedland, since he owned the ground on which it was built.
 
 ===Chinese===
-「糟透了。」斯特德兰咆哮道，「你说听见我喊救命，是什么意思？」
 
-「呃，老板，我想把他的罪名再加重点儿。」乔普低声下气地说。
+“糟透了。”斯特德兰咆哮道，“你说听见我喊救命，是什么意思？”
 
-「救命！」斯特德兰先生冷笑一声，「你以为我会叫你这种货色救命？真动起手来，你顶个屁用！拿威士忌去！」
+“呃，老板，我想把他的罪名再加重点儿。”乔普低声下气地说。
+
+“救命！”斯特德兰先生冷笑一声，“你以为我会叫你这种货色救命？真动起手来，你顶个屁用！拿威士忌去！”
 
 等那人捧着一瓶酒和一只苏打水瓶上来时，斯特德兰先生正闷闷地望着窗外。窗子对着一片不长而杂乱的园子，尽头横着一堵高墙。墙后是一块空地，上面原有一座建筑正盖到半途，一纸停战协定叫政府工程尽数下马，它便停在了那里。那建筑原是要做一间制造引信的小工厂的，如今成了斯特德兰先生的眼中钉——因为厂房占的那块地皮，本是他名下的产业。
 
@@ -444,13 +466,14 @@ When the man came up with a bottle and a syphon, Mr. Stedland was gazing moodil
 “No, Mr. Stedland. What does it matter if there was?” asked the valorous Jope. “I think we’re a match for any of ’em.”
 
 ===Chinese===
-「乔普，」他蓦地转过身来，「法庭上有咱们认得的人吗？」
 
-「没有，斯特德兰先生。」那人一怔，「就我所知没有，除了那位督察——」
+“乔普，”他蓦地转过身来，“法庭上有咱们认得的人吗？”
 
-「督察不消你说。」斯特德兰先生不耐烦地答道，「在场的那几个探子我全认得。除了他们还有谁——有没有跟咱们结着仇的？」
+“没有，斯特德兰先生。”那人一怔，“就我所知没有，除了那位督察——”
 
-「没有，斯特德兰先生。就算有，又有什么要紧？」胆气过人的乔普问道，「来一个，咱们收拾一个。」
+“督察不消你说。”斯特德兰先生不耐烦地答道，“在场的那几个探子我全认得。除了他们还有谁——有没有跟咱们结着仇的？”
+
+“没有，斯特德兰先生。就算有，又有什么要紧？”胆气过人的乔普问道，“来一个，咱们收拾一个。”
 
 ===Original===
 “How long have we been in partnership?” asked Stedland unpleasantly, as he poured himself out a tot of whisky.
@@ -464,15 +487,16 @@ Stedland smacked his lips and looked out of the window again.
 “Yes,” he said after a while, “we’ve been together a long time now. In fact, you would almost have finished your sentence, if I had told the police what I knew about you seven years ago﻿—”
 
 ===Chinese===
-「咱们搭伙多少年了？」斯特德兰一边给自己斟上一小杯威士忌，一边不客气地问。
+
+“咱们搭伙多少年了？”斯特德兰一边给自己斟上一小杯威士忌，一边不客气地问。
 
 那人的脸扭出一个讨好的笑。
 
-「呃，咱们凑在一块儿也有些年头了，斯特德兰先生。」他说。
+“呃，咱们凑在一块儿也有些年头了，斯特德兰先生。”他说。
 
 斯特德兰咂了咂嘴，又望向窗外。
 
-「是啊，」过了片刻他说，「咱们在一块儿确实很久了。说起来，七年前我要是把知道的事捅给警察，你那徒刑如今都快服完了——」
+“是啊，”过了片刻他说，“咱们在一块儿确实很久了。说起来，七年前我要是把知道的事捅给警察，你那徒刑如今都快服完了——”
 
 ===Original===
 The man winced, and changed the subject. He might have realised, had he thought, that the sentence of seven years had been commuted by Stedland to a sentence of life servitude, but Mr. Jope was no thinker.
@@ -486,15 +510,16 @@ The man winced, and changed the subject. He might have realised, had he thought,
 “I’m taking no more risks of a night visitor,” he said. “That fellow was on me before I knew where I was, and if I hadn’t had a gun handy he would have beaten me. The kitchen is the only way you can break into this house from the outside, and I’ve got a feeling at the back of my mind that something might happen.”
 
 ===Chinese===
+
 那人缩了一下，赶忙岔开话头。他若肯细想，本可明白那七年徒刑，早被斯特德兰改判成了终身苦役；可乔普先生不是个肯动脑子的人。
 
-「今天银行那边有活儿要办吗，先生？」他问。
+“今天银行那边有活儿要办吗，先生？”他问。
 
-「别犯傻。」斯特德兰说，「银行三点就关门了。听好，乔普，」他倏地转向那人，「往后你睡厨房去。」
+“别犯傻。”斯特德兰说，“银行三点就关门了。听好，乔普，”他倏地转向那人，“往后你睡厨房去。”
 
-「睡厨房，先生？」仆人愕然。斯特德兰点了点头。
+“睡厨房，先生？”仆人愕然。斯特德兰点了点头。
 
-「夜里有客来访的险，我不能再冒了。」他说，「那家伙扑到我身上时，我还没回过神来；要不是枪就在手边，我早吃了亏。要从外头撬进这宅子，只有厨房一条道。我心底总有一种感觉，觉得要出事。」
+“夜里有客来访的险，我不能再冒了。”他说，“那家伙扑到我身上时，我还没回过神来；要不是枪就在手边，我早吃了亏。要从外头撬进这宅子，只有厨房一条道。我心底总有一种感觉，觉得要出事。”
 
 ===Original===
 “But he’s gone to gaol.”
@@ -508,15 +533,16 @@ The man winced, and changed the subject. He might have realised, had he thought,
 “Certainly, sir,” said Jope with alacrity.
 
 ===Chinese===
-「可他不是已经蹲了大牢么。」
 
-「我说的不是他。」斯特德兰吼道，「听见没有，把你的铺盖搬到厨房去。」
+“可他不是已经蹲了大牢么。”
 
-「那儿有点漏风——」乔普刚开口。
+“我说的不是他。”斯特德兰吼道，“听见没有，把你的铺盖搬到厨房去。”
 
-「把你的铺盖搬到厨房去！」斯特德兰瞪着那人咆哮。
+“那儿有点漏风——”乔普刚开口。
 
-「照办，先生。」乔普麻利地应道。
+“把你的铺盖搬到厨房去！”斯特德兰瞪着那人咆哮。
+
+“照办，先生。”乔普麻利地应道。
 
 ===Original===
 When his servant had gone, Stedland took off his coat and put on one of stained alpaca, unlocked the safe, and took out a book. It was a passbook from his bank, and its study was very gratifying. Mr. Stedland dreamed dreams of a South American ranch and a life of ease and quiet. Twelve years’ strenuous work in London had made him a comparatively rich man. He had worked cautiously and patiently and had pursued the business of blackmail in a businesslike manner. His cash balance was with one of the best known of the private bankers. Sir William Molbury & Co., Ltd. Molbury’s Bank had a reputation in the City for the privacy and even mystery which enveloped the business of its clients﻿—a circumstance which suited Mr. Stedland admirably. It was, too, one of those old-fashioned banks which maintain a huge reserve of money in its vaults; and this was also a recommendation to Mr. Stedland, who might wish to gather in his fluid assets in the shortest possible space of time.
@@ -526,11 +552,12 @@ The evening and the night passed without any untoward incident, except as was re
 “Get more bedclothes,” said Stedland curtly.
 
 ===Chinese===
+
 仆人下去后，斯特德兰脱下外衣，换上一件沾了渍的羊驼呢上衣，开了保险柜，取出一册本子。那是他银行的存折，细细研读之下，甚是可喜。斯特德兰先生做着南美牧场、清闲度日的美梦。在伦敦苦心经营十二年，他已算得上一介富室。他行事谨慎而有耐心，把讹诈这门生意做得一板一眼。他的现金存在一家最有名的私人银行——威廉·莫尔伯里爵士有限公司（Sir William Molbury & Co., Ltd.）。莫尔伯里银行在伦敦金融城里素以客户事务的隐秘、乃至神秘著称——这一层最合斯特德兰先生的心意。而且它还是那种老派银行，库房里备着巨额的现金储备；这一点对斯特德兰先生同样是个长处，因为他也许巴望着在最短的时间里，把手头的浮财聚拢一空。
 
 一夜过去，平安无事，唯一的端倪，是第二天早上乔普先生给主人送茶时嗓音有些沙哑，诉说这一夜又冷又难受。
 
-「多领床被子。」斯特德兰简短地说。
+“多领床被子。”斯特德兰简短地说。
 
 ===Original===
 He went off to his city office after breakfast, and left Mr. Jope to superintend the operations of the charwoman and to impress upon her a number of facts, including the high rate at which she was paid, the glut of good charwomen on the market and the consequences which would overtake her if she left Mr. Stedland’s study undusted.
@@ -544,15 +571,16 @@ At eleven o’clock that morning came a respectable and somewhat elderly looking
 “The Fetter Lane Deposit,” replied the other. “We want to know if you left your keys behind the last time you came?”
 
 ===Chinese===
+
 早饭后他进城上办公室去了，留下乔普先生督办打杂女佣的活计，并向她晓以若干事实，包括：她的工钱何等优厚，市面上贤惠的打杂女佣如何供过于求，以及斯特德兰先生的书房若留下一层灰，等待她的将是何等下场。
 
 那天上午十一点钟，来了一位体面的、看去上了些年纪的绅士，头戴大礼帽。乔普先生在门垫上接待了他。
 
-「我是保险寄存行来的。」来客说。
+“我是保险寄存行来的。”来客说。
 
-「哪家保险寄存行？」多疑的乔普先生问。
+“哪家保险寄存行？”多疑的乔普先生问。
 
-「费特巷（Fetter Lane）那家。」对方答道，「我们想知道，您上回来的时候，钥匙是不是落在我们那儿了？」
+“费特巷（Fetter Lane）那家。”对方答道，“我们想知道，您上回来的时候，钥匙是不是落在我们那儿了？”
 
 ===Original===
 Jope shook his head.
@@ -566,13 +594,14 @@ Jope shook his head.
 The visitor walked down the steps into the street and joined another man who was standing at a corner.
 
 ===Chinese===
+
 乔普摇了摇头。
 
-「我们没有什么保险寄存行。」他言之凿凿地说，「我们老爷也不至于把钥匙落在人家那儿。」
+“我们没有什么保险寄存行。”他言之凿凿地说，“我们老爷也不至于把钥匙落在人家那儿。”
 
-「那看来是我走错门了。」绅士微笑道，「这儿是史密森（Smithson）先生府上？」
+“那看来是我走错门了。”绅士微笑道，“这儿是史密森（Smithson）先生府上？”
 
-「不是。」乔普没好气地说，冲着来客的面孔把门关上了。
+“不是。”乔普没好气地说，冲着来客的面孔把门关上了。
 
 来客走下台阶到了街上，与站在街角的另一个男人会合。
 
@@ -586,13 +615,14 @@ The visitor walked down the steps into the street and joined another man who was
 “Poor Jope!” said Manfred without a smile. “And now, Leon, you and I will devote our attention to the weather. There is an anticyclone coming up from the Bay of Biscay, and its beneficent effects are already felt in Eastbourne. If it extends northwards to London in the next three days we shall have good news for Mrs. Storr.”
 
 ===Chinese===
-「他们对保险寄存行一无所知，曼弗雷德。」他说。
 
-「我本就不大信他会放在保险寄存行。」两人中身材高的那个说，「说实话，我相当有把握，他所有文件都存放在银行。那个叫乔普的，你见到了吧？」
+“他们对保险寄存行一无所知，曼弗雷德。”他说。
 
-「见到了。」冈萨雷斯悠悠地说，「一张有趣的脸。下巴绵软，耳朵倒十分端正。额骨向后歪斜得没有章法，而且那颗脑袋，就我目力所及，分明是副尖头型。」
+“我本就不大信他会放在保险寄存行。”两人中身材高的那个说，“说实话，我相当有把握，他所有文件都存放在银行。那个叫乔普的，你见到了吧？”
 
-「可怜的乔普！」曼弗雷德一丝笑意也无地说，「现在，莱昂，你我该把心思放到天气上头了。有一场反气旋正从比斯开湾（Bay of Biscay）北上，它的种种善果，伊斯特本（Eastbourne）已经先享用上了。三天之内它若能北进到伦敦，我们就有好消息带给斯托尔太太了。」
+“见到了。”冈萨雷斯悠悠地说，“一张有趣的脸。下巴绵软，耳朵倒十分端正。额骨向后歪斜得没有章法，而且那颗脑袋，就我目力所及，分明是副尖头型。”
+
+“可怜的乔普！”曼弗雷德一丝笑意也无地说，“现在，莱昂，你我该把心思放到天气上头了。有一场反气旋正从比斯开湾（Bay of Biscay）北上，它的种种善果，伊斯特本（Eastbourne）已经先享用上了。三天之内它若能北进到伦敦，我们就有好消息带给斯托尔太太了。”
 
 ===Original===
 “I suppose,” said Gonsalez, as they were travelling back to their rooms in Jermyn Street, “I suppose there is no possibility of rushing this fellow.”
@@ -604,11 +634,12 @@ Manfred shook his head.
 Manfred’s prophecy was fulfilled two days later, when the influence of the anticyclone spread to London and a thin yellow mist descended on the city. It lifted in the afternoon, Manfred saw to his satisfaction, but gave no evidence of dispersing before nightfall.
 
 ===Chinese===
-「我看，」两人回杰明街（Jermyn Street）住处的路上，冈萨雷斯说，「我看，跟这家伙硬拼是没有指望的。」
+
+“我看，”两人回杰明街（Jermyn Street）住处的路上，冈萨雷斯说，“我看，跟这家伙硬拼是没有指望的。”
 
 曼弗雷德摇头。
 
-「我并不想死。」他说，「而硬拼我必死无疑，因为诺亚·斯特德兰出手快得叫人心里发毛。」
+“我并不想死。”他说，“而硬拼我必死无疑，因为诺亚·斯特德兰出手快得叫人心里发毛。”
 
 两天后，曼弗雷德的预言应验了：反气旋的势力扩到伦敦，一层薄薄的黄雾降在这座城上。曼弗雷德满意地看到，午后雾气抬升了，却毫无入夜前消散的迹象。
 
@@ -622,13 +653,14 @@ At half past two that afternoon his clerk announced a caller.
 “A man, sir,” said the clerk, “I think he’s from Molbury’s Bank.”
 
 ===Chinese===
-斯特德兰先生在摄政街的办公室不大，陈设却颇为舒适。玻璃门上，他的名字底下铭着那个有魔力的字眼：「金融家」。事实上，斯特德兰登记在册的身份是放贷人，且深觉此业厚利可观；因为放贷人斯特德兰探得的消息，正好供讹诈犯斯特德兰去开发利用——斯特德兰先生放出高利贷、而那笔钱注定回流进他自己腰包的情形，也并非罕事。这样一来，他对猎物便有了一双钳子。
+
+斯特德兰先生在摄政街的办公室不大，陈设却颇为舒适。玻璃门上，他的名字底下铭着那个有魔力的字眼：“金融家”。事实上，斯特德兰登记在册的身份是放贷人，且深觉此业厚利可观；因为放贷人斯特德兰探得的消息，正好供讹诈犯斯特德兰去开发利用——斯特德兰先生放出高利贷、而那笔钱注定回流进他自己腰包的情形，也并非罕事。这样一来，他对猎物便有了一双钳子。
 
 那天下午两点半，他的文书来报，有客求见。
 
-「男的女的？」
+“男的女的？”
 
-「男的，先生。」文书说，「我看是从莫尔伯里银行来的。」
+“男的，先生。”文书说，“我看是从莫尔伯里银行来的。”
 
 ===Original===
 “Do you know him?” asked Stedland.
@@ -642,13 +674,14 @@ Mr. Stedland took a cigar from a box on the table and lit it.
 The man who came in was obviously in a state of agitation. He closed the door behind him and stood nervously fingering his hat.
 
 ===Chinese===
-「你认得他？」斯特德兰问。
 
-「不认得，先生。不过昨天您外出时他来过，问您收到银行的资产负债表没有。」
+“你认得他？”斯特德兰问。
+
+“不认得，先生。不过昨天您外出时他来过，问您收到银行的资产负债表没有。”
 
 斯特德兰先生从桌上的烟盒里取了一支雪茄，点上。
 
-「请他进来。」他说，心里料想无非是哪个客户又开了张空头支票，再没有更热闹的事。
+“请他进来。”他说，心里料想无非是哪个客户又开了张空头支票，再没有更热闹的事。
 
 进来的那人显然心绪激荡。他回身关上门，局促地捻弄着帽子站在那里。
 
@@ -664,15 +697,16 @@ The man who came in was obviously in a state of agitation. He closed the door be
 “Don’t worry,” said Stedland humorously. “I can guarantee that screen is soundproof. What’s your trouble?”
 
 ===Chinese===
-「坐。」斯特德兰说，「来支雪茄，您是——？」
 
-「柯蒂斯（Curtis），先生。」对方嗓音沙哑地说，「谢谢您，先生，我不抽烟。」
+“坐。”斯特德兰说，“来支雪茄，您是——？”
 
-「好吧，你有什么事？」斯特德兰问。
+“柯蒂斯（Curtis），先生。”对方嗓音沙哑地说，“谢谢您，先生，我不抽烟。”
 
-「我想占用您几分钟，先生，说几句不便入耳的私话。」他提心吊胆地瞟了一眼那道玻璃隔断——它把斯特德兰先生的办公室与文书们伏案的小间隔开。
+“好吧，你有什么事？”斯特德兰问。
 
-「放心。」斯特德兰打趣道，「那道隔屏我可以担保是隔音的。你有什么难处？」
+“我想占用您几分钟，先生，说几句不便入耳的私话。”他提心吊胆地瞟了一眼那道玻璃隔断——它把斯特德兰先生的办公室与文书们伏案的小间隔开。
+
+“放心。”斯特德兰打趣道，“那道隔屏我可以担保是隔音的。你有什么难处？”
 
 ===Original===
 He scented a temporary embarrassment, and a bank clerk temporarily embarrassed might make a very useful tool for future use.
@@ -686,13 +720,14 @@ Stedland had heard about these terrible stories before, and sometimes they meant
 The boast was a little premature, however.
 
 ===Chinese===
+
 他嗅出这是一时手头拮据，而一时拮据的银行职员，往后或许能派上大用场。
 
-「我真不知从何说起，斯特德兰先生。」那人在椅子边沿上坐下，脸紧张地抽动着说，「是个可怕的故事，一个可怕的故事。」
+“我真不知从何说起，斯特德兰先生。”那人在椅子边沿上坐下，脸紧张地抽动着说，“是个可怕的故事，一个可怕的故事。”
 
 这类可怕的故事，斯特德兰早先也听过；有时它们不过意味着来客被法警缠上了，急着不让风声传进东家的耳朵。有时这番坦白更要命些——赌输了钱，赶在最后关头铤而走险，要填上账目的亏空。
 
-「讲下去，」他说，「你可吓不着*我*！」
+“讲下去，”他说，“你可吓不着*我*！”
 
 不过，这句海口夸得略早了些。
 
@@ -708,15 +743,16 @@ The boast was a little premature, however.
 “A hundred and fifty thousand pounds,” was the staggering reply, and Stedland jumped to his feet.
 
 ===Chinese===
-「不是为我自己，先生，是为我哥哥约翰·柯蒂斯（John Curtis），他当出纳主任已经二十年了。」那人紧张地说，「我万万没有想到他会陷进困境，可他一直在证券交易所里投机，就在今天，他把这消息告诉了我。我为他愁肠寸断，先生。我怕他寻短见。他已经垮成一副神经的残骸了。」
 
-「他干了什么？」斯特德兰不耐烦地问。
+“不是为我自己，先生，是为我哥哥约翰·柯蒂斯（John Curtis），他当出纳主任已经二十年了。”那人紧张地说，“我万万没有想到他会陷进困境，可他一直在证券交易所里投机，就在今天，他把这消息告诉了我。我为他愁肠寸断，先生。我怕他寻短见。他已经垮成一副神经的残骸了。”
 
-「他挪用了银行的钱，先生。」那人压低嗓音说，「这亏空若是出在两年前倒也罢了，可是眼下世道这样坏，我们的资产负债表已是勉力撑着才看得过去——一想到后果，我就浑身发抖。」
+“他干了什么？”斯特德兰不耐烦地问。
 
-「挪用了多少？」斯特德兰紧接着问。
+“他挪用了银行的钱，先生。”那人压低嗓音说，“这亏空若是出在两年前倒也罢了，可是眼下世道这样坏，我们的资产负债表已是勉力撑着才看得过去——一想到后果，我就浑身发抖。”
 
-「十五万镑。」这答复石破天惊，斯特德兰霍地跳起身来。
+“挪用了多少？”斯特德兰紧接着问。
+
+“十五万镑。”这答复石破天惊，斯特德兰霍地跳起身来。
 
 ===Original===
 “A hundred and fifty thousand?” he said incredulously.
@@ -730,15 +766,16 @@ The boast was a little premature, however.
 “Not yet, sir, but I feel it is my duty to the general manager to tell him the tragic story. After the Bank closes this afternoon I am asking him to see me privately and﻿—”
 
 ===Chinese===
-「十五万镑？」他难以置信地说。
 
-「是的，先生。我在想，您可否替他出面讲句话；您可是本行最受敬重的客户之一啊！」
+“十五万镑？”他难以置信地说。
 
-「替他讲情！」斯特德兰嚷了起来，随即突然冷静下来。他敏捷的头脑把局面从头过了一遍，掂量了每一种可能。他抬头看了看钟。三点差一刻。
+“是的，先生。我在想，您可否替他出面讲句话；您可是本行最受敬重的客户之一啊！”
 
-「银行里有人知道吗？」
+“替他讲情！”斯特德兰嚷了起来，随即突然冷静下来。他敏捷的头脑把局面从头过了一遍，掂量了每一种可能。他抬头看了看钟。三点差一刻。
 
-「还没有，先生。可我总觉得，把这件惨事禀明总经理，是我对他的责任。今天下午银行关门后，我要请他单独见我，然后——」
+“银行里有人知道吗？”
+
+“还没有，先生。可我总觉得，把这件惨事禀明总经理，是我对他的责任。今天下午银行关门后，我要请他单独见我，然后——”
 
 ===Original===
 “Are you going back to the Bank now?” asked Stedland.
@@ -752,15 +789,16 @@ The boast was a little premature, however.
 “Never mind what they wonder,” said Stedland. “You’ll have a very good explanation when the truth comes out. Will you do this?”
 
 ===Chinese===
-「你现在就回银行去？」斯特德兰问。
 
-「是啊，先生。」那人愕然道。
+“你现在就回银行去？”斯特德兰问。
 
-「听我说，我的朋友。」斯特德兰那张灰脸绷得紧紧的。他从衣袋里取出一只票夹，打开，抽出两张钞票。「这是两张五十镑的，」他说，「拿上它们，回家去。」
+“是啊，先生。”那人愕然道。
 
-「可我必须回银行去，先生。他们会奇怪——」
+“听我说，我的朋友。”斯特德兰那张灰脸绷得紧紧的。他从衣袋里取出一只票夹，打开，抽出两张钞票。“这是两张五十镑的，”他说，“拿上它们，回家去。”
 
-「他们奇怪不奇怪，不必你操心。」斯特德兰说，「等真相大白，你自有一套极好的说辞。这个忙你帮不帮？」
+“可我必须回银行去，先生。他们会奇怪——”
+
+“他们奇怪不奇怪，不必你操心。”斯特德兰说，“等真相大白，你自有一套极好的说辞。这个忙你帮不帮？”
 
 ===Original===
 The man took up the money reluctantly.
@@ -772,13 +810,14 @@ The man took up the money reluctantly.
 “Yes, sir,” said the shaking Curtis.
 
 ===Chinese===
+
 那人勉强把钱拿了起来。
 
-「我不太明白，您这是要——」
+“我不太明白，您这是要——”
 
-「我要做什么，也不必你操心。」斯特德兰厉声道，「你只管闭上嘴，回家去。这句再明白不过的英国话，你可听得懂？」
+“我要做什么，也不必你操心。”斯特德兰厉声道，“你只管闭上嘴，回家去。这句再明白不过的英国话，你可听得懂？”
 
-「是，先生。」柯蒂斯抖着说。
+“是，先生。”柯蒂斯抖着说。
 
 ===Original===
 Five minutes later Mr. Stedland passed through the glass doors of Molbury’s Bank and walked straight to the counter. An air of calm pervaded the establishment and the cashier, who knew Stedland, came forward with a smile.
@@ -791,12 +830,13 @@ Five minutes later Mr. Stedland passed through the glass doors of Molbury’s B
 quoted Stedland to himself. It was a favourite quotation of his, and he had used it on many appropriate occasions.
 
 ===Chinese===
+
 五分钟后，斯特德兰先生穿过莫尔伯里银行的玻璃门，径直走到柜台前。店堂里一派安恬，认得斯特德兰的出纳员含笑迎上前来。
 
-> 「浑然不觉可怖的死劫将临，
+> “浑然不觉可怖的死劫将临，
  
 
- 小小的受难者犹自嬉戏。」
+ 小小的受难者犹自嬉戏。”
 
 斯特德兰自顾自念道。这是他心爱的一句引文，许多应景的场合都用过。
 
@@ -812,13 +852,14 @@ Stedland nodded.
 It was a boast of Molbury’s that they never argued on such occasions as these.
 
 ===Chinese===
+
 他隔着柜台递过去一张纸条，出纳员看了看，扬起了眉毛。
 
-「哎呀，这差不多是您的全部存款了，斯特德兰先生。」他说。
+“哎呀，这差不多是您的全部存款了，斯特德兰先生。”他说。
 
 斯特德兰点头。
 
-「不错，我要赶着出国。」他说，「两年之内不会回来，不过我会留下一笔钱，够这账户转下去的。」
+“不错，我要赶着出国。”他说，“两年之内不会回来，不过我会留下一笔钱，够这账户转下去的。”
 
 莫尔伯里银行素来引以为夸口的一点是：逢到这等场面，他们从不多问。
 
@@ -834,15 +875,16 @@ He went straight up to his study, fastened the door and unlocked the little safe
 “Have we another camp bed in the house?” he asked.
 
 ===Chinese===
-「那么，您要用一下您的保险箱了？」出纳员客气地说。
 
-「有劳。」诺亚·斯特德兰先生说。倘若银行落到破产接管人手里，他可不愿让好事的陌生人为他存在银行的那只铁箱开锁验看——那箱子里的东西，他还不时往里添呢。
+“那么，您要用一下您的保险箱了？”出纳员客气地说。
+
+“有劳。”诺亚·斯特德兰先生说。倘若银行落到破产接管人手里，他可不愿让好事的陌生人为他存在银行的那只铁箱开锁验看——那箱子里的东西，他还不时往里添呢。
 
 十分钟后，斯特德兰先生重又走上街头，钻进候着的出租车：口袋里装着将近十万镑，一手提着铁箱，另一只手搭在后裤袋上——他从不冒险。到达克拉珀姆时，雾已散尽，阳光正好。
 
 他径直上楼进了书房，闩好门，开了那口小保险柜。他把小铁箱和两厚沓钞票塞了进去，回手锁上柜门。然后他摇铃唤忠仆乔普，开了门放他进来。
 
-「家里还有一张行军床吗？」他问。
+“家里还有一张行军床吗？”他问。
 
 ===Original===
 “Yes, sir,” said Jope.
@@ -856,13 +898,14 @@ He went straight up to his study, fastened the door and unlocked the little safe
 Tomorrow, he thought, he would seek out a safer repository for his treasures. He spent that evening in his study and lay down to rest, but not to sleep, with a revolver on a chair by the side of his camp bed. Mr. Stedland was a cautious man. Despite his intention to dispense with sleep for one night, he was dozing when a sound in the street outside roused him.
 
 ===Chinese===
-「有，先生。」乔普说。
 
-「好，搬上来。今晚我睡书房。」
+“有，先生。”乔普说。
 
-「出了什么事吗，先生？」
+“好，搬上来。今晚我睡书房。”
 
-「别问蠢驴问题。叫你干什么就干什么！」
+“出了什么事吗，先生？”
+
+“别问蠢驴问题。叫你干什么就干什么！”
 
 明天，他想，他要给这些宝贝寻个更稳妥的藏处。那一晚他在书房里度过，躺下歇息，却不是睡觉，行军床旁的椅子上搁着一把左轮枪。斯特德兰先生是个谨慎的人。尽管打定主意这一夜不睡，街上一个声响把他惊醒时，他还是在打盹。
 
@@ -876,11 +919,12 @@ And then he heard a sound in the hall below; a deep voice boomed an order, and h
 Mr. Stedland had no desire to have a hose through his house, and thought he knew an argument which might pass the inconvenience on to his neighbour.
 
 ===Chinese===
+
 那是个熟悉的声响——火警钟的铿锵——而且消防车显然已经开到了街上，因为他听见马达的哀鸣和嘈杂的人声。他吸了口气；空气里一股浓烈的焦煳味，抬头一看，天花板上闪动着一片反光。他翻身下床去查究竟。缘由一目了然：那座引信工厂烧得正欢，他瞥见消防队员在忙着救火，一瞥之间还望见一条水龙带正喷着水。斯特德兰先生允许自己笑了笑。这场火对他来说就是钱，而他自己毫无危险。
 
 接着他听见楼下门厅里有动静；一个低沉的嗓门吼着下命令，还夹着乔普的絮叨，他便开了门。门厅和楼梯上灯都亮着。他凭栏下望，只见乔普睡衣外面罩着大衣，哆哆嗦嗦，正跟一个戴头盔的消防队员讲道理。
 
-「我也没法子，」那消防队员正说着，「我总得把水龙带从这几家宅子里穿一家过去，反正穿哪家不是穿，就借贵府吧。」
+“我也没法子，”那消防队员正说着，“我总得把水龙带从这几家宅子里穿一家过去，反正穿哪家不是穿，就借贵府吧。”
 
 斯特德兰先生可不想让水龙带穿过自家的宅子，而且他自信想得出一个说法，把这桩不便转嫁给邻居。
 
@@ -898,17 +942,18 @@ He walked back into his room and the fireman followed and stood watching as he u
 “I didn’t think it would be so easy,” he said.
 
 ===Chinese===
-「上来一下。」他说，「我要跟那位消防员说句话。」
+
+“上来一下。”他说，“我要跟那位消防员说句话。”
 
 那消防队员穿着沉重的靴子，咚咚咚地上了楼，一身锃亮的铜扣，好一条威风的汉子。
 
-「抱歉，」他说，「可我必须把水龙带——」
+“抱歉，”他说，“可我必须把水龙带——”
 
-「稍等片刻，我的朋友。」斯特德兰先生含笑说，「我想过一会儿你就明白我了。这条街上的宅子多得很，一张十镑钞票的路子宽得很，嗯？请进。」
+“稍等片刻，我的朋友。”斯特德兰先生含笑说，“我想过一会儿你就明白我了。这条街上的宅子多得很，一张十镑钞票的路子宽得很，嗯？请进。”
 
 他走回房里，消防队员跟了进来，站着看他开保险柜。然后：
 
-「没想到会这么容易。」他说。
+“没想到会这么容易。”他说。
 
 ===Original===
 Stedland swung round.
@@ -922,15 +967,16 @@ Then Noah Stedland saw that beneath the shade of the helmet the man’s face was
 “I’m one of the Four Just Men﻿—greatly reviled and prematurely mourned. Death is my favourite panacea for all ills﻿ ﻿…”
 
 ===Chinese===
+
 斯特德兰猛地转身。
 
-「举起手来。」消防队员说，「别找麻烦，不然你就完了，诺亚。杀你跟同你讲话，在我是一样痛快的事。」
+“举起手来。”消防队员说，“别找麻烦，不然你就完了，诺亚。杀你跟同你讲话，在我是一样痛快的事。”
 
 这时诺亚·斯特德兰才看清，头盔的阴影底下，那张脸罩着一副黑色面罩。
 
-「你——你是谁？」他哑着嗓子问。
+“你——你是谁？”他哑着嗓子问。
 
-「我是四义士之一——备遭诟骂，又被人过早地悼念。死亡是我最钟爱的万灵药，包治百病……」
+“我是四义士之一——备遭诟骂，又被人过早地悼念。死亡是我最钟爱的万灵药，包治百病……”
 
 ===Original===
 ---
@@ -955,11 +1001,12 @@ To him came Mr. Jope wailing tidings of disaster, interrupted by Chief Inspecto
 As Mr. Stedland put on his coat the inspector asked:
 
 ===Chinese===
-「跟我出去散个小步吧，斯特德兰？」督察乐呵呵地问。斯特德兰沉重地站起身。
 
-「什么罪名？」他沉声问。
+“跟我出去散个小步吧，斯特德兰？”督察乐呵呵地问。斯特德兰沉重地站起身。
 
-「讹诈。」警官答道，「我们有足够的证据吊死你——专差递送的。斯托尔那桩案子，也是你做下的手脚——不乖啊，不乖！」
+“什么罪名？”他沉声问。
+
+“讹诈。”警官答道，“我们有足够的证据吊死你——专差递送的。斯托尔那桩案子，也是你做下的手脚——不乖啊，不乖！”
 
 斯特德兰先生穿外衣的时候，督察问道：
 
@@ -973,11 +1020,12 @@ Mr. Stedland made no reply. Manfred’s last words before he vanished into the 
 And somehow Mr. Stedland knew that his enemy spoke the truth. So he said nothing, neither there nor in the dock at the Old Bailey, and went to penal servitude without speaking.
 
 ===Chinese===
-「是谁出卖了你？」
+
+“是谁出卖了你？”
 
 斯特德兰先生没有作答。曼弗雷德消失在雾蒙蒙的街上之前，留下的最后几句话毫不含糊。
 
-「我们若要杀你，今天下午我们钓你上钩时，那个叫柯蒂斯的人早就杀了你；我们要弄死你，就像放火烧那座工厂一样容易。你若胆敢向警察提起四义士，我们就杀你——哪怕你蹲在彭顿维尔监狱（Pentonville）里，四周团团围着一团士兵。」
+“我们若要杀你，今天下午我们钓你上钩时，那个叫柯蒂斯的人早就杀了你；我们要弄死你，就像放火烧那座工厂一样容易。你若胆敢向警察提起四义士，我们就杀你——哪怕你蹲在彭顿维尔监狱（Pentonville）里，四周团团围着一团士兵。”
 
 也不知怎么，斯特德兰先生知道他的仇人说的是真话。于是他一言不发——在那里不发，到了老贝利（the Old Bailey）的被告席上也不发——一声不响地去服了他的苦役。
 
@@ -1140,10 +1188,9 @@ The lunch at the Ritz-Carlton was, for Gonsalez especially, a most pleasant func
 
 “我看不会！”同伴答道。
 
-丽思卡尔顿酒店（Ritz-Carlton）的那顿午餐，对冈萨雷斯尤其是一桩美事。费尔先生，这位人到中年的总监，不但是位极有风度的绅士，还是一位造诣颇深的科学家。马罗、隆布罗索、费雷、曼特加扎和埃利斯诸家的见解与观察，在餐桌这一侧与那一侧之间飞来飞去。
+丽思卡尔顿酒店（Ritz-Carlton）的那顿午餐，对冈萨雷斯尤其是一桩美事。费尔先生，这位人到中年的总监，不但是位极有风度的绅士，还是一位造诣颇深的科学家。马罗、龙勃罗梭、费雷、曼特加扎和埃利斯诸家的见解与观察，在餐桌这一侧与那一侧之间飞来飞去。
 
 “对惯犯来说，世界是一座硕大无朋的监狱，同一场硕大无朋的纵饮轮换交替，”费尔说，“这不是我的说法，是一百年前的旧论。惯犯好对付。难就难在那些本不属于罪犯阶层的人——杀人犯，偶然失足的挪用公款者——”
-
 
 ===Original===
 
@@ -1163,12 +1210,11 @@ He looked at Manfred thoughtfully.
 
 他的论点没能说出口：一名侍役给总监送来一只信封，总监道了声歉，便拆开来读。
 
-“唔，”他说，“这可是个蹊跷的巧合。……”
+“唔，”他说，“这可是个蹊跷的巧合……”
 
 他若有所思地望着曼弗雷德。
 
 “前几天晚上你说过，想就近看看苏格兰场办案，我答应过你，头一个碰上的机会就给你留着——你的机会来了！”
-
 
 ===Original===
 
@@ -1300,8 +1346,7 @@ After giving a few instructions to the detectives, the Commissioner followed the
 
 “他在家用晚餐吗？”费尔问。
 
-“向来如此，”芒西先生答，“除非他晚上有课，或者他参加的哪个学会正好开会，那种日子他就在圣詹姆斯街（St. James's Street）的皇家学会俱乐部用晚餐。
-
+“向来如此，”芒西先生答，“除非他晚上有课，或者他参加的哪个学会正好开会，那种日子他就在圣詹姆斯街（St. James's Street）的皇家学会俱乐部用晚餐。”
 
 ===Original===
 
@@ -1378,12 +1423,11 @@ John Munsey shook his head.
 
 “昨晚出了什么事？”费尔问。
 
-“据我所知，斯蒂芬来了，”芒西说，“我有意避了开去；实际上我一直在自己房里，补写拖欠的信件。十一点半前后我下了楼，可教授还没回屋里来。从这扇窗望得见实验室的墙，灯还亮着，我想教授这次谈话谈得久了些，又盼着这番会面能有最好的结果，我便上床睡了。这比我平日的钟点早了些，不过连晚安都不跟教授道一声就睡，在我也是常有的事。
+“据我所知，斯蒂芬来了，”芒西说，“我有意避了开去；实际上我一直在自己房里，补写拖欠的信件。十一点半前后我下了楼，可教授还没回屋里来。从这扇窗望得见实验室的墙，灯还亮着，我想教授这次谈话谈得久了些，又盼着这番会面能有最好的结果，我便上床睡了。这比我平日的钟点早了些，不过连晚安都不跟教授道一声就睡，在我也是常有的事。”
 
-“早晨八点，女管家把我叫醒，说教授不在他房里。这也不算反常。教授有时在实验室干到很晚，便一头栽进扶手椅睡过去。这个毛病，我平素能多委婉就多委婉地劝过；可他不是个能安然受谏的人。
+“早晨八点，女管家把我叫醒，说教授不在他房里。这也不算反常。教授有时在实验室干到很晚，便一头栽进扶手椅睡过去。这个毛病，我平素能多委婉就多委婉地劝过；可他不是个能安然受谏的人。”
 
 “我披上晨衣、趿上拖鞋，往实验室去——路就是方才咱们来的这条。就在那儿，我发现他倒在地上，人已经没气了。”
-
 
 ===Original===
 
@@ -2060,15 +2104,16 @@ Manfred read the paragraph from the *Morning Telegram* and Leon Gonsalez frowned
 Manfred laughed.
 
 ===Chinese===
-> 「法尔茅斯（Falmouth）先生于斯泰恩斯（Staines）逝世，生前曾任刑事调查部警司。世人追念法尔茅斯，最难忘的莫过于他逮捕『四义士』（The Four Just Men）帮伙首领乔治·曼弗雷德（George Manfred）一事。这个恶名远扬之人的轰动越狱，堪称犯罪史上最惊心动魄的一章。『四义士』是一个以纠正法律未加惩处的不公为己任的组织。据信其成员皆是极富有之人，为这项堂吉诃德式却全然违法的事业，献上了各自的生命与财产。该帮伙已多年杳无音讯。」
+
+> “法尔茅斯（Falmouth）先生于斯泰恩斯（Staines）逝世，生前曾任刑事调查部警司。世人追念法尔茅斯，最难忘的莫过于他逮捕‘四义士’（The Four Just Men）帮伙首领乔治·曼弗雷德（George Manfred）一事。这个恶名远扬之人的轰动越狱，堪称犯罪史上最惊心动魄的一章。‘四义士’是一个以纠正法律未加惩处的不公为己任的组织。据信其成员皆是极富有之人，为这项堂吉诃德式却全然违法的事业，献上了各自的生命与财产。该帮伙已多年杳无音讯。”
 
 曼弗雷德读着《晨间电讯报》（*Morning Telegram*）上的这段话，莱昂·冈萨雷斯（Leon Gonsalez）皱起了眉头。
 
-「被人叫作『帮伙』，我有个荒唐的忌讳。」他说。曼弗雷德莞尔一笑。
+“被人叫作‘帮伙’，我有个荒唐的忌讳。”他说。曼弗雷德莞尔一笑。
 
-「可怜的老法尔茅斯，」他感叹道，「唉，他这会儿什么都知道了！他是个好人。」
+“可怜的老法尔茅斯，”他感叹道，“唉，他这会儿什么都知道了！他是个好人。”
 
-「我也喜欢法尔茅斯，」冈萨雷斯深表赞同，「他是个再正常不过的人，只除了微微有些凸颌（progenism）——」
+“我也喜欢法尔茅斯，”冈萨雷斯深表赞同，“他是个再正常不过的人，只除了微微有些凸颌（progenism）——”
 
 曼弗雷德笑了。
 
@@ -2086,15 +2131,16 @@ Manfred laughed.
 They were sitting on a little green lawn overlooking Babbacombe Beach. The sun was going down and a perfect day was drawing to its close. High above the blue sea towered the crimson cliffs and green fields of Devon.
 
 ===Chinese===
-「恕我愚钝，这一门学问，我从来追不上你，」他说，「什么是『凸颌』？」
 
-「不谙科学的人管它叫『地包天』，」莱昂解释道，「人们还误把它当作坚毅的标志。只有在皮埃蒙特（Piedmont），它才算正常，那里短颅型的头骨极为普遍。配上那样的头骨，凸颌几乎是天然状态。」
+“恕我愚钝，这一门学问，我从来追不上你，”他说，“什么是‘凸颌’？”
 
-「管他凸颌不凸颌，他是个好人。」曼弗雷德坚持道，莱昂点头称是。「而且智齿发育甚好。」他又狡黠地补了一句。冈萨雷斯涨红了脸——牙齿于他向来是个微妙的话题。不过他还是咧嘴笑了。
+“不谙科学的人管它叫‘地包天’，”莱昂解释道，“人们还误把它当作坚毅的标志。只有在皮埃蒙特（Piedmont），它才算正常，那里短颅型的头骨极为普遍。配上那样的头骨，凸颌几乎是天然状态。”
 
-「亲爱的乔治，告诉你一桩趣闻，」他得意扬扬地说，「当年大名鼎鼎的卡拉拉博士（Dr. Carrara）检查过四百名罪犯与同等数目的非罪犯的牙齿——他的详细论述见诸专著『Sullo Sviluppo Del Terzo Dente Morale Net Criminali』（《论罪犯第三臼齿之发育》）——他发现智齿在正常人当中反而更为多见。」
+“管他凸颌不凸颌，他是个好人。”曼弗雷德坚持道，莱昂点头称是。“而且智齿发育甚好。”他又狡黠地补了一句。冈萨雷斯涨红了脸——牙齿于他向来是个微妙的话题。不过他还是咧嘴笑了。
 
-「智齿之事，我认了。」曼弗雷德连忙说，「瞧这海湾！你可曾见过比这更完美的景致？」
+“亲爱的乔治，告诉你一桩趣闻，”他得意扬扬地说，“当年大名鼎鼎的卡拉拉博士（Dr. Carrara）检查过四百名罪犯与同等数目的非罪犯的牙齿——他的详细论述见诸专著‘Sullo Sviluppo Del Terzo Dente Morale Net Criminali’（《论罪犯第三臼齿之发育》）——他发现智齿在正常人当中反而更为多见。”
+
+“智齿之事，我认了。”曼弗雷德连忙说，“瞧这海湾！你可曾见过比这更完美的景致？”
 
 两人坐在一方小小的绿茵草坪上，俯瞰巴巴科姆海滩（Babbacombe Beach）。夕阳西沉，完美的一天正走向尾声。德文郡（Devon）绯红的悬崖与苍翠的田野，高高耸峙在蔚蓝的大海之上。
 
@@ -2110,15 +2156,16 @@ Manfred in his wisdom did not ask why.
 “I met him at golf,” Gonsalez went on, “and certain things happened which interested me. For example, every time he saw an earthworm he stopped to kill it and displayed such an extraordinary fury in the assassination that I was astounded. Prejudice has no place in the scientific mind. He is exceptionally wealthy. People at the club told me that his uncle left him close on a million, and the estate of his aunt or cousin who died last year was valued at another million and he was the sole legatee. Naturally a good catch. Whether Miss Moleneux thinks the same I have had no opportunity of gauging,” he added after a pause.
 
 ===Chinese===
+
 曼弗雷德看了看表。
 
-「咱们晚饭要更衣盛装吗？」他问，「还是你那位专业人士朋友偏好波希米亚做派？」
+“咱们晚饭要更衣盛装吗？”他问，“还是你那位专业人士朋友偏好波希米亚做派？”
 
-「他是新派人物，」莱昂说，「颇为自命不凡，一尘不染，十足的巴利奥尔（Balliol，牛津名学院）气派。我正想让你见见他，他那双手颇为耐人寻味。」
+“他是新派人物，”莱昂说，“颇为自命不凡，一尘不染，十足的巴利奥尔（Balliol，牛津名学院）气派。我正想让你见见他，他那双手颇为耐人寻味。”
 
 曼弗雷德自有他的明智，没有问为什么。
 
-「我是在打高尔夫时认识他的，」冈萨雷斯继续说，「随后发生了几件令我感兴趣的事。譬如，他每见一条蚯蚓，必停下来将其弄死，行凶时那股异乎寻常的狂怒令我骇然。偏见在科学的头脑里本无立足之地。他极为富有。俱乐部里的人告诉我，他叔父留给他的遗产将近百万；去年亡故的姑母——抑或表亲——名下的产业又估值百万，而他是唯一的继承人。自然是桩好亲事。莫利纽克斯小姐（Miss Moleneux）是否也作此想，我尚无缘探个究竟。」他顿了顿，又加了一句。
+“我是在打高尔夫时认识他的，”冈萨雷斯继续说，“随后发生了几件令我感兴趣的事。譬如，他每见一条蚯蚓，必停下来将其弄死，行凶时那股异乎寻常的狂怒令我骇然。偏见在科学的头脑里本无立足之地。他极为富有。俱乐部里的人告诉我，他叔父留给他的遗产将近百万；去年亡故的姑母——抑或表亲——名下的产业又估值百万，而他是唯一的继承人。自然是桩好亲事。莫利纽克斯小姐（Miss Moleneux）是否也作此想，我尚无缘探个究竟。”他顿了顿，又加了一句。
 
 ===Original===
 “Good lord!” cried Manfred in consternation as he jumped up from his chair. “She is coming to dinner too, isn’t she?”
@@ -2132,11 +2179,12 @@ Manfred had dressed and was sitting by the wood fire in the drawing-room when th
 Leon Gonsalez had joined him before the big limousine had come to a halt before the porch.
 
 ===Chinese===
-「天哪！」曼弗雷德惊呼着从椅子上跳起来。「她今晚也要来赴宴，对不对？」
 
-「还有她的妈妈。」莱昂郑重地说，「她妈妈上函授课学了西班牙语，坚持用『*habla usted Espanol*（您会说西班牙语吗）』来同我打招呼。」
+“天哪！”曼弗雷德惊呼着从椅子上跳起来。“她今晚也要来赴宴，对不对？”
 
-两人为度春租下了悬崖别墅（Cliff House）。曼弗雷德钟爱四月的德文郡：那时山坡上樱草花铺出一片金黄，水仙在德文郡的草坪间踏出一条金色的小径。「富恩特斯先生」（Señor Fuentes）只看了一次房便把它租下，为他那颗活跃的心灵，觅得了唯有大自然这座色彩与芬芳的宝库方能带来的宁静与安谧。
+“还有她的妈妈。”莱昂郑重地说，“她妈妈上函授课学了西班牙语，坚持用‘*habla usted Espanol*（您会说西班牙语吗）’来同我打招呼。”
+
+两人为度春租下了悬崖别墅（Cliff House）。曼弗雷德钟爱四月的德文郡：那时山坡上樱草花铺出一片金黄，水仙在德文郡的草坪间踏出一条金色的小径。“富恩特斯先生”（Señor Fuentes）只看了一次房便把它租下，为他那颗活跃的心灵，觅得了唯有大自然这座色彩与芬芳的宝库方能带来的宁静与安谧。
 
 曼弗雷德穿戴停当，正坐在客厅的柴火边，忽听得一辆汽车沿崖路小心驶下的低鸣，他当即起身，穿过敞开的法式落地长窗。
 
@@ -2154,13 +2202,14 @@ Manfred was unusually sensitive to “atmosphere” and there was something abou
 Gonsalez had introduced Dr. Viglow and whilst the ladies were taking off their cloaks in Manfred’s room above, he had leisure to form a judgment. There was no need for him to entertain his guest. Dr. Viglow spoke fluently, entertainingly and all the time.
 
 ===Chinese===
+
 头一个下车的是个男人，乔治细细打量着他。他身材瘦高，相貌不坏，虽然脸上刻着皱纹，双眼深陷、目光平直。他招呼冈萨雷斯时，语气里恰有一丝居高临下的味道。
 
-「希望没让你们久等，我的实验把我耽搁住了。今天实验室里事事不顺。你们认识莫利纽克斯小姐和莫利纽克斯太太吧？」
+“希望没让你们久等，我的实验把我耽搁住了。今天实验室里事事不顺。你们认识莫利纽克斯小姐和莫利纽克斯太太吧？”
 
 介绍过后，曼弗雷德发现自己握着的，是一位眼神沉静、美得出众的姑娘的手。
 
-曼弗雷德对「气氛」异乎寻常地敏感，而这姑娘身上有种东西，令他霎时心头发冷。她频频绽露的微笑，纵然甜美、无疑真诚，却也无疑带着机械味。莱昂以理智而非直觉判断人，结论下得更笃定，并把曼弗雷德心中那团只是令人不安的模糊印象，说得轮廓分明：这姑娘在害怕！怕什么呢？莱昂纳闷。不是怕那位被她唤作母亲、矮胖自得的女人，也断然不是怕这位戴夹鼻眼镜、瘦脸的学究绅士。
+曼弗雷德对“气氛”异乎寻常地敏感，而这姑娘身上有种东西，令他霎时心头发冷。她频频绽露的微笑，纵然甜美、无疑真诚，却也无疑带着机械味。莱昂以理智而非直觉判断人，结论下得更笃定，并把曼弗雷德心中那团只是令人不安的模糊印象，说得轮廓分明：这姑娘在害怕！怕什么呢？莱昂纳闷。不是怕那位被她唤作母亲、矮胖自得的女人，也断然不是怕这位戴夹鼻眼镜、瘦脸的学究绅士。
 
 冈萨雷斯介绍了维格洛博士（Dr. Viglow）；趁太太小姐们在楼上曼弗雷德的房里解斗篷，他得以从容形成自己的判断。他也无须费心招待客人——维格洛博士口若悬河，妙趣横生，而且一刻不停。
 
@@ -2178,15 +2227,16 @@ Manfred nodded. He was more thoroughly English than the doctor, did that gentlem
 The doctor frowned.
 
 ===Chinese===
-「我们这位朋友高尔夫打得不坏，」他指了指冈萨雷斯，「对外国人来说，实在打得不坏。你们二位是西班牙人？」
+
+“我们这位朋友高尔夫打得不坏，”他指了指冈萨雷斯，“对外国人来说，实在打得不坏。你们二位是西班牙人？”
 
 曼弗雷德点了点头。他其实比这位博士更是个地道的英国人——倘若那位绅士知道的话——只是他眼下以西班牙人的身份、手持西班牙护照，客居英国。
 
-「我记得您说过，博士，您的研究有了个相当轰动的转向。」莱昂说。维格洛博士眼里顿时放光。
+“我记得您说过，博士，您的研究有了个相当轰动的转向。”莱昂说。维格洛博士眼里顿时放光。
 
-「是的。」他怡然自得地说，随即急忙追问，「这话是谁告诉你的？」
+“是的。”他怡然自得地说，随即急忙追问，“这话是谁告诉你的？”
 
-「今天早上在俱乐部，是您亲口告诉我的。」
+“今天早上在俱乐部，是您亲口告诉我的。”
 
 博士皱起了眉。
 
@@ -2204,17 +2254,18 @@ He gave the impression to Manfred that one half of him was struggling desperatel
 “A sensational turn!” he said. “Yes indeed, and I rather think that within a few months I shall not be without fame, even in my own country! It is, of course, terribly expensive. I was only reckoning up today that my typists’ wages come to nearly £60 a week.”
 
 ===Chinese===
-「是吗？」他说着，抬手抹了抹前额。「我记不起来了。那是什么时候的事？」
 
-「今天早上，」莱昂说，「不过您的心思，八成正被重要得多的大事占着呢。」
+“是吗？”他说着，抬手抹了抹前额。“我记不起来了。那是什么时候的事？”
+
+“今天早上，”莱昂说，“不过您的心思，八成正被重要得多的大事占着呢。”
 
 年轻的教授咬着嘴唇，若有所思地皱起眉来。
 
-「今天早上发生的事，我本不该忘记的。」他语气惶然地说。
+“今天早上发生的事，我本不该忘记的。”他语气惶然地说。
 
 他给曼弗雷德的印象是：此人的一半正在拼命挣扎，要制服另一半里的某种东西。突然，他笑了。
 
-「轰动的转向！」他说，「是啊，千真万确！我看要不了几个月，我不愁没有名望，即便在本国也不例外！当然，这花费大得吓人。我今天刚算过一笔账，光打字员的工资每周就将近 60 英镑。」
+“轰动的转向！”他说，“是啊，千真万确！我看要不了几个月，我不愁没有名望，即便在本国也不例外！当然，这花费大得吓人。我今天刚算过一笔账，光打字员的工资每周就将近 60 英镑。”
 
 ===Original===
 Manfred opened his eyes at this.
@@ -2230,15 +2281,16 @@ His manner was abrupt to rudeness and later when they sat round the table in the
 The girl went red and white and the fingers that fidgeted with the tableware before her were trembling when she faltered:
 
 ===Chinese===
+
 曼弗雷德闻言睁大了眼睛。
 
-「打字员的工资？」他缓缓重复道，「您是在准备写书？」
+“打字员的工资？”他缓缓重复道，“您是在准备写书？”
 
-「太太小姐们来了。」菲利克斯博士（Dr. Felix）说。
+“太太小姐们来了。”菲利克斯博士（Dr. Felix）说。
 
 他的举止唐突得近乎无礼。随后众人在小餐厅里围桌而坐时，曼弗雷德对这位年轻科学家的粗鄙又添了一层诧异。他坐在莫利纽克斯小姐身旁；宴席将近尾声之际，他竟出其不意地转向姑娘，高声说道：
 
-「你今天还没吻我呢，玛格丽特（Margaret）。」
+“你今天还没吻我呢，玛格丽特（Margaret）。”
 
 姑娘的脸红一阵白一阵，摆弄着面前餐具的手指直打颤，她期期艾艾地说：
 
@@ -2256,17 +2308,18 @@ The doctor had turned his head slowly at the sound of Leon’s voice and now was
 “Cl2O5 is Oxide of Chlorine,” he said in an even voice, and from thenceforward the conversation passed by way of acid reactions into a scientific channel.
 
 ===Chinese===
-「没——没吻过吗，菲利克斯？」
+
+“没——没吻过吗，菲利克斯？”
 
 冈萨雷斯那双明亮的眼睛一瞬也不曾离开那博士。那人的脸已气得发紫。
 
-「天杀的！这可真是一桩妙事！」他几乎是吼出来的。「我同你订了婚。我在遗嘱里把一切都留给了你，还许你母亲一年一千镑，你竟然今天还没吻我！」
+“天杀的！这可真是一桩妙事！”他几乎是吼出来的。“我同你订了婚。我在遗嘱里把一切都留给了你，还许你母亲一年一千镑，你竟然今天还没吻我！”
 
-「博士！」打破这紧张气氛的，是冈萨雷斯温和而不容分说的嗓音。「可否请您告诉我，化学式 Cl2O5 代表的是哪种化学物质？」
+“博士！”打破这紧张气氛的，是冈萨雷斯温和而不容分说的嗓音。“可否请您告诉我，化学式 Cl2O5 代表的是哪种化学物质？”
 
 听得莱昂的声音，博士缓缓转过头来，此刻正直勾勾地盯着他。那怪异的神色慢慢从他脸上褪去，恢复了常态。
 
-「Cl2O5 是氯氧化物。」他语调平缓地说。此后，话题便经由酸反应转入了科学的轨道。
+“Cl2O5 是氯氧化物。”他语调平缓地说。此后，话题便经由酸反应转入了科学的轨道。
 
 ===Original===
 The only person at the table who had not been perturbed by Viglow’s outburst had been the dumpy complacent lady on Manfred’s right. She had tittered audibly at the reference to her allowance, and when the hum of conversation became general she lowered her voice and leant toward Manfred.
@@ -2282,15 +2335,16 @@ She did not specify who the “impossible person” was, but Manfred sensed a wh
 Half an hour later when the tail light of Dr. Viglow’s limousine had disappeared round a corner of the drive the two men went back to the drawing-room and Manfred threw a handful of kindling to bring the fire to a blaze.
 
 ===Chinese===
+
 席间唯一没有被维格洛这通发作搅得心神不宁的，是曼弗雷德右手边那位矮胖自得的女客。听到提及自己的津贴，她还出声地吃吃笑了；待众人的谈笑嗡然四起，她便压低嗓音，朝曼弗雷德倾过身来。
 
-「亲爱的菲利克斯就是这么古怪，」她说，「可他实在是顶好、顶和善的一个人。自家姑娘总得有人照应，您说是不是，先生？」
+“亲爱的菲利克斯就是这么古怪，”她说，“可他实在是顶好、顶和善的一个人。自家姑娘总得有人照应，您说是不是，先生？”
 
 这后半句是用极蹩脚的西班牙语问的。曼弗雷德点了点头。他朝姑娘飞快地瞥了一眼。她仍旧死一般苍白。
 
-「而且我完全确信她会幸福的，比跟那个不可救药的人在一起，幸福得多。」
+“而且我完全确信她会幸福的，比跟那个不可救药的人在一起，幸福得多。”
 
-她没有点明那个「不可救药的人」是谁，但曼弗雷德嗅出了满满一世界的悲剧。他不是个浪漫的人，可只消看这姑娘一眼，他便确信这门亲事有些不对劲。此时，他得出了一个莱昂一小时前便已达成的结论：支配着这姑娘的情绪，是恐惧。而她怕的是谁，他心里也差不多有数了。
+她没有点明那个“不可救药的人”是谁，但曼弗雷德嗅出了满满一世界的悲剧。他不是个浪漫的人，可只消看这姑娘一眼，他便确信这门亲事有些不对劲。此时，他得出了一个莱昂一小时前便已达成的结论：支配着这姑娘的情绪，是恐惧。而她怕的是谁，他心里也差不多有数了。
 
 半小时后，维格洛博士轿车的尾灯绕过车道拐角消失不见，两人回到客厅，曼弗雷德投进一把引柴，把火烧得旺起来。
 
@@ -2308,17 +2362,18 @@ Manfred chuckled.
 “Almost everything,” said Leon. “As to the girl,” he became suddenly grave. “She will not marry him of course.”
 
 ===Chinese===
-「怎么样，你有何高见？」冈萨雷斯说，一面搓着双手，颇有几分乐在其中。
 
-「我觉得这事相当可怕。」曼弗雷德在椅子里坐定，答道，「我还以为恶毒的母亲逼女儿嫁入不良姻缘的年代，早已过去、一了百了呢。如今『摩登女郎』的说法可听得太多了。」
+“怎么样，你有何高见？”冈萨雷斯说，一面搓着双手，颇有几分乐在其中。
 
-「人性可不摩登，」冈萨雷斯干脆利落地说，「大凡涉及女儿，多数母亲都是蠢人。我知道你不会同意，但我此言有据。曼特加扎（Mantegazza）搜集过 843 个家庭的统计资料——」
+“我觉得这事相当可怕。”曼弗雷德在椅子里坐定，答道，“我还以为恶毒的母亲逼女儿嫁入不良姻缘的年代，早已过去、一了百了呢。如今‘摩登女郎’的说法可听得太多了。”
+
+“人性可不摩登，”冈萨雷斯干脆利落地说，“大凡涉及女儿，多数母亲都是蠢人。我知道你不会同意，但我此言有据。曼特加扎（Mantegazza）搜集过 843 个家庭的统计资料——”
 
 曼弗雷德扑哧一笑。
 
-「你呀，张口闭口你的曼特加扎！」他笑道，「那个可恶的家伙当真无所不知？」
+“你呀，张口闭口你的曼特加扎！”他笑道，“那个可恶的家伙当真无所不知？”
 
-「几乎无所不知。」莱昂说，「至于那姑娘，」他忽然正色道，「她当然不会嫁给他。」
+“几乎无所不知。”莱昂说，“至于那姑娘，”他忽然正色道，“她当然不会嫁给他。”
 
 ===Original===
 “What is the matter with him?” asked Manfred. “He seems to have an ungovernable temper.”
@@ -2334,17 +2389,18 @@ Manfred chuckled.
 “He was fighting,” said Leon, “the sane half of his brain against the insane half. The doctor against the irresponsible animal. The doctor told him that if he had suddenly lost his memory for incidents which had occurred only a few hours before, he was on the high way to lunacy. The crazy half of the brain told him that he was such a wonderful fellow that the rules applying to ordinary human beings did not apply to him. We will call upon him tomorrow to see his laboratory and discover why he is paying £60 a week for typists,” he said. “And now, my dear George, you can go to bed. I am going to read the excellent but often misguided Lombroso on the male delinquent.”
 
 ===Chinese===
-「他有什么毛病？」曼弗雷德问，「他的脾气似乎暴得没法管。」
 
-「他疯了。」莱昂平静地答道。曼弗雷德望着他。
+“他有什么毛病？”曼弗雷德问，“他的脾气似乎暴得没法管。”
 
-「疯了？」他不肯相信地重复道，「你是说，他是个疯子？」
+“他疯了。”莱昂平静地答道。曼弗雷德望着他。
 
-「我用这个词，从不取其耸人听闻、乃至流俗的意义。」冈萨雷斯说着，小心翼翼地点上一支烟，「这个人无疑疯了。几天前我便有此想，如今更是确信无疑。最不祥的检验，是记忆的检验。濒临疯狂、或初入疯狂之境的人，记不得片刻之前发生的事。你可曾留意，当我提起我们今早那番谈话时，他是何等惶然？」
+“疯了？”他不肯相信地重复道，“你是说，他是个疯子？”
 
-「我也觉得此事蹊跷。」曼弗雷德深有同感。
+“我用这个词，从不取其耸人听闻、乃至流俗的意义。”冈萨雷斯说着，小心翼翼地点上一支烟，“这个人无疑疯了。几天前我便有此想，如今更是确信无疑。最不祥的检验，是记忆的检验。濒临疯狂、或初入疯狂之境的人，记不得片刻之前发生的事。你可曾留意，当我提起我们今早那番谈话时，他是何等惶然？”
 
-「他方才是在交战，」莱昂说，「头脑里清醒的一半对抗疯狂的一半。博士对抗那不负责任的畜生。博士这一半告诫他：他若突然记不起区区几小时前发生的事，那他正走在通向疯人院的康庄大道上。疯狂的那一半则告诉他：他是个如此了不起的人物，约束凡夫俗子的规矩，于他一概不适用。明天我们去拜访他，参观他的实验室，弄明白他为何每周付给打字员 60 英镑。」他说，「好了，亲爱的乔治，你可以去睡了。我要去读隆布罗索（Lombroso）论男性罪犯的大作了——此人高明归高明，却常常误人。」
+“我也觉得此事蹊跷。”曼弗雷德深有同感。
+
+“他方才是在交战，”莱昂说，“头脑里清醒的一半对抗疯狂的一半。博士对抗那不负责任的畜生。博士这一半告诫他：他若突然记不起区区几小时前发生的事，那他正走在通向疯人院的康庄大道上。疯狂的那一半则告诉他：他是个如此了不起的人物，约束凡夫俗子的规矩，于他一概不适用。明天我们去拜访他，参观他的实验室，弄明白他为何每周付给打字员 60 英镑。”他说，“好了，亲爱的乔治，你可以去睡了。我要去读龙勃罗梭（Lombroso）论男性罪犯的大作了——此人高明归高明，却常常误人。”
 
 ===Original===
 Dr. Viglow’s laboratory was a new red building on the edge of Dartmoor. To be exact, it consisted of two buildings, one of which was a large army hut which had been recently erected for the accommodation of the doctor’s clerical staff.
@@ -2360,17 +2416,19 @@ When they reached the laboratory they found a post-office van, backed up against
 “He must have a pretty large correspondence,” said Manfred in wonder.
 
 ===Chinese===
+
 维格洛博士的实验室，是达特穆尔（Dartmoor）边上一幢崭新的红房子。确切地说，它由两座建筑构成，其中一座是新近搭建的大型军用棚屋，用来安置博士的文书人员。
 
-「我已经两三年没见过教授了，」驱车穿越荒原、前去拜访的路上，曼弗雷德说，「也有五年没进过实验室了。可不出几个星期，我竟结识了两位非同寻常的教授——我承认，其中一位已经死了——还参观了两座实验室。」
+“我已经两三年没见过教授了，”驱车穿越荒原、前去拜访的路上，曼弗雷德说，“也有五年没进过实验室了。可不出几个星期，我竟结识了两位非同寻常的教授——我承认，其中一位已经死了——还参观了两座实验室。”
 
 莱昂点了点头。
 
-「改天，我要对巧合现象作一番极其透彻的考察。」他说。
+“改天，我要对巧合现象作一番极其透彻的考察。”他说。
 
 抵达实验室时，他们看见一辆邮车正车尾抵着正门，三名穿白色罩衣的助手正把一袋袋邮件往车上搬。
 
-「他的书信往来想必大得惊人。」曼弗雷德讶异地说。
+“他的书信往来想必大得惊人。”曼弗雷德讶异地说。
+
 ===Original===
 The doctor, in a long white overall, was standing at the door as they alighted from their car, and greeted them warmly.
 
@@ -2383,13 +2441,14 @@ The doctor, in a long white overall, was standing at the door as they alighted f
 He showed them round the large room, but there was little which Manfred had not seen in the laboratory of the late Professor Tableman. Viglow had greeted them genially, indeed expansively, and yet within five minutes of their arrival he was taciturn, almost silent, and did not volunteer information about any of the instruments in which Leon showed so much interest, unless he was asked.
 
 ===Chinese===
+
 他们下车时，博士穿一件白色长罩衣站在门口，热忱地迎接他们。
 
-「到我的办公室来。」他说着，领路走进一间宽敞通风的屋子——这屋子竟出奇地没有那些冈萨雷斯惯常与此类工作室联想到一起的瓶瓶罐罐。
+“到我的办公室来。”他说着，领路走进一间宽敞通风的屋子——这屋子竟出奇地没有那些冈萨雷斯惯常与此类工作室联想到一起的瓶瓶罐罐。
 
-「您的邮件真不少。」莱昂说。博士淡淡一笑。
+“您的邮件真不少。”莱昂说。博士淡淡一笑。
 
-「它们不过是运往托基（Torquay）邮局。」他说，「我已安排妥当，等到——」他迟疑了一下，「等到我确信无误时再行投递。您瞧，」他极为恳切地说，「科学家不得不慎之又慎。宣布一项发现之后的每一分钟，他都在受煎熬，唯恐自己遗漏了什么、遗漏了某个要紧之处，或是下了过于仓促的结论。不过我想我是对的。」他半是自语地说，「我确信我是对的，但我必须更加确信！」
+“它们不过是运往托基（Torquay）邮局。”他说，“我已安排妥当，等到——”他迟疑了一下，“等到我确信无误时再行投递。您瞧，”他极为恳切地说，“科学家不得不慎之又慎。宣布一项发现之后的每一分钟，他都在受煎熬，唯恐自己遗漏了什么、遗漏了某个要紧之处，或是下了过于仓促的结论。不过我想我是对的。”他半是自语地说，“我确信我是对的，但我必须更加确信！”
 
 他领他们参观了那间大屋，但其中少有曼弗雷德在已故的泰布尔曼教授（Professor Tableman）实验室里不曾见过的东西。维格洛迎接他们时和蔼可亲，甚至热情洋溢；可他们到了还不到五分钟，他便沉默寡言起来，近乎一言不发。对莱昂极感兴趣的那些仪器，除非人家问起，他一句也不主动介绍。
 
@@ -2405,13 +2464,14 @@ His face lit up, his eyes sparkled and it seemed to Manfred that he grew taller 
 If ever a man’s eyes held hate and terror, they were the eyes of Dr. Felix Viglow.
 
 ===Chinese===
+
 他们回到他的房间，他的情绪又变了，变得近乎欢快。
 
-「我告诉你们，」他说，「老天作证，我要告诉你们！这件事除了我自己，没有一个活人知晓；也没有人意识到、或理解我一直在从事的这项非凡工作。」
+“我告诉你们，”他说，“老天作证，我要告诉你们！这件事除了我自己，没有一个活人知晓；也没有人意识到、或理解我一直在从事的这项非凡工作。”
 
 他容光焕发，双眼发亮，曼弗雷德只觉得他在这一阵亢奋之中都高大了不少。他拉开靠墙一张桌子的抽屉，取出一块长条瓷板放下；又从墙上蒙着铁丝网的柜子里取出两只铁皮盒，带着一副掩饰不住的嫌恶神情，把盒中之物倒在瓷板上。那看上去分明是一盒寻常的园土，随即莱昂惊愕地看到，一个小小的红色身影正在土里痛苦地扭动缠绞。那红色的小家伙想把自己藏起来，蜿蜒地钻进了土中。
 
-「该死的！该死的！」博士的嗓门越抬越高，直到变成一声嚎叫。他的脸在疯狂的暴怒中扭曲皱缩。「我多么恨你！」
+“该死的！该死的！”博士的嗓门越抬越高，直到变成一声嚎叫。他的脸在疯狂的暴怒中扭曲皱缩。“我多么恨你！”
 
 倘若说有谁的眼中盛着仇恨与恐怖，那便是菲利克斯·维格洛博士（Dr. Felix Viglow）的双眼。
 
@@ -2427,13 +2487,14 @@ Leon said nothing. To him the earthworm was a genus of chaetopod in the section 
 Now the earthworm is neither cunning nor intelligent and is moreover notoriously devoid of ambition.
 
 ===Chinese===
+
 曼弗雷德长吸一口气，退后一步，好把他瞧个真切。随后那人平静下来，低头打量莱昂。
 
-「我还是个孩子的时候，」他声音发颤地说，「就恨它们。我们家有个保姆，叫玛莎（Martha），一个下流的女人，一个恶毒的女人，她把一条蚯蚓塞进了我的后领。想想那有多可怕！」
+“我还是个孩子的时候，”他声音发颤地说，“就恨它们。我们家有个保姆，叫玛莎（Martha），一个下流的女人，一个恶毒的女人，她把一条蚯蚓塞进了我的后领。想想那有多可怕！”
 
 莱昂一言不发。在他看来，蚯蚓不过是寡毛纲（*oligochaeta*）之下一属的毛足虫，顶着一个略显自命的学名 *lumbricus terrestris*（陆正蚓）。以这样的眼光看待这个有益的小生灵，本是维格洛博士——杰出的博物学家与科学家——分内应有之义。
 
-「我有一种理论，」博士说。他此刻平静了些，正用手帕拭去前额的汗，「地球上的每一种生物，都会周期性地轮番成为主宰。再过一百万年，人类也许会缩得同蚂蚁一般大小，而蚯蚓凭其超等的智能、狡诈与凶残，或将称雄世界！我一向作此想。」见莱昂和曼弗雷德都不置一词，他继续说道，「这至今仍是我白昼之所思、夜间之所梦。我已将毕生奉献于铲除这一祸害。」
+“我有一种理论，”博士说。他此刻平静了些，正用手帕拭去前额的汗，“地球上的每一种生物，都会周期性地轮番成为主宰。再过一百万年，人类也许会缩得同蚂蚁一般大小，而蚯蚓凭其超等的智能、狡诈与凶残，或将称雄世界！我一向作此想。”见莱昂和曼弗雷德都不置一词，他继续说道，“这至今仍是我白昼之所思、夜间之所梦。我已将毕生奉献于铲除这一祸害。”
 
 然而蚯蚓既不狡诈，也不聪明，更出了名地胸无大志。
 
@@ -2451,17 +2512,18 @@ He rang a bell and one of his attendants came in.
 “Clear away that,” he said with a shudder and walked gloomily to his desk.
 
 ===Chinese===
+
 博士又走到柜子前，取出一只盛满灰色粉末的广口瓶，拿回来举到离莱昂的脸只有几英寸的地方。
 
-「这是十二年的心血。」他淡淡地说，「要找一种能杀死这些害虫的东西并不难，可这一种的本事远不止于此。」
+“这是十二年的心血。”他淡淡地说，“要找一种能杀死这些害虫的东西并不难，可这一种的本事远不止于此。”
 
 他取过一把解剖刀，倾斜瓶身，用刀刃带出几粒粉末，倒进一只注了水的二十盎司量杯里溶开。他用玻璃棒搅动那无色的液体，随后举起玻璃棒，让三滴溶液滴在藏着那小生灵的泥土上。几秒钟过去，那受害者藏身之处的泥土翻涌起来。
 
-「它死了。」博士得意扬扬地说，随手扒开泥土，以证实自己的话不虚。「它不单死了，那一小撮土也成了毒土，别的蚯蚓谁碰谁死。」
+“它死了。”博士得意扬扬地说，随手扒开泥土，以证实自己的话不虚。“它不单死了，那一小撮土也成了毒土，别的蚯蚓谁碰谁死。”
 
 他摇了摇铃，一名侍从走了进来。
 
-「把它收走。」他打了个寒噤说，随即郁郁地走向自己的书桌。
+“把它收走。”他打了个寒噤说，随即郁郁地走向自己的书桌。
 
 ===Original===
 Leon did not speak all the way back to the house. He sat curled up in the corner of the car, his arms lightly folded, his chin on his breast. That night without a word of explanation he left the house, declining Manfred’s suggestion that he should walk with him and volunteering no information as to where he was going.
@@ -2477,15 +2539,16 @@ It was only lately that the doctor had chosen this lonely lodging. He had been h
 After hesitation the lock turned and the door opened.
 
 ===Chinese===
+
 回程一路上，莱昂一言不发。他蜷坐在车厢角落里，双臂轻拢，下巴抵在胸前。当夜，他一句解释也没有便出了门：曼弗雷德提议陪他走走，被他婉拒；至于去哪儿，他一个字也不肯吐露。
 
 冈萨雷斯沿崖路步行，穿过巴巴科姆高地（Babbacombe Downs），当晚九点钟来到博士的宅邸。博士的宅子很大，仆役成群，但他的种种怪癖之一，便是放着大宅不住，偏挑了主宅之外的一座园丁小屋作夜间寝处。
 
 博士选定这处冷清的居所，还是不久前的事。他原本在父亲传下的老宅里住得安安适适，直到夜里听见有声音向他窃窃低语，听见地板吱呀作响，看见人影沿黑暗的走廊倏然隐没；于是在疯病里，他认定仆人们正密谋对付他，说不定哪天夜里就会让他死在床上。于是他撵走了园丁，把小屋重新布置一番，从此在反锁的门后读书、思索、一觉睡到天亮。冈萨雷斯听说过这个怪癖，走近小屋时便加了些小心——一个吓破了胆的人，比一个恶人更危险。他敲了敲门，听见石板地上响起一阵脚步。
 
-「是谁？」门里一个声音问。
+“是谁？”门里一个声音问。
 
-「是我。」冈萨雷斯说，报上了自己在此地为人所知的名字。
+“是我。”冈萨雷斯说，报上了自己在此地为人所知的名字。
 
 迟疑片刻，锁一转，门开了。
 
@@ -2503,15 +2566,16 @@ Dr. Viglow’s narrow eyes were gleaming with merriment and he leant back in hi
 Leon nodded. He knew this to be the truth.
 
 ===Chinese===
-「进来，进来。」维格洛没好气地说，随手在身后把门锁上。「你准是来道贺的。我的朋友，我的婚礼你也务必到场。那将是场盛大的婚礼，因为我要在婚礼上发表演说，讲出我发现的故事。来一杯吗？我这儿什么都没有，不过可以打发人到大宅去取。我卧室里装了一部电话。」
+
+“进来，进来。”维格洛没好气地说，随手在身后把门锁上。“你准是来道贺的。我的朋友，我的婚礼你也务必到场。那将是场盛大的婚礼，因为我要在婚礼上发表演说，讲出我发现的故事。来一杯吗？我这儿什么都没有，不过可以打发人到大宅去取。我卧室里装了一部电话。”
 
 莱昂摇了摇头。
 
-「我一直在费神琢磨您的计划，博士，」他接过递来的香烟，说，「也一直想把我在您实验室门口看着装车的那些邮袋，同您今天下午亮出的那项发现，牵到一块儿。」
+“我一直在费神琢磨您的计划，博士，”他接过递来的香烟，说，“也一直想把我在您实验室门口看着装车的那些邮袋，同您今天下午亮出的那项发现，牵到一块儿。”
 
 维格洛博士细窄的眼睛里闪着愉悦的光，他往椅背上一靠，跷起二郎腿，活像个正待娓娓道来的说书人。
 
-「我这就告诉你。」他说，「几个月来，我一直在同国内及欧洲大陆的农业协会通信。我在欧洲也算薄有声名。」他说这话时，带着莱昂先前便领教过的那种异乎寻常的自负。「说实在的，我认为欧洲葡萄园的根瘤蚜之祸得以扫除，我的药剂功劳最大，别的方子谁也比不上。」
+“我这就告诉你。”他说，“几个月来，我一直在同国内及欧洲大陆的农业协会通信。我在欧洲也算薄有声名。”他说这话时，带着莱昂先前便领教过的那种异乎寻常的自负。“说实在的，我认为欧洲葡萄园的根瘤蚜之祸得以扫除，我的药剂功劳最大，别的方子谁也比不上。”
 
 莱昂点了点头。他知道这是实情。
 
@@ -2529,17 +2593,18 @@ Leon nodded. He knew this to be the truth.
 “They do not know that the poison is intended to kill﻿—earthworms?” asked Leon.
 
 ===Chinese===
-「所以你明白，在农业事务上，我的话是作数的。可我跟我们自己那些蠢农夫谈过一两次之后便发现，人们对灭除——」他没有说出那个令他胆寒的名字，只打了个寒噤，「抱有一种异乎寻常的偏见，这当然得设法绕过去。如今我既已确信我的药剂精确无误，便可以把那些包裹投放邮局了。说真的，你敲门的时候，我正要打电话通知邮政局长放行呢——包裹全都贴好邮票、写好地址了。」
 
-「包裹都寄给谁？」莱昂不动声色地问。
+“所以你明白，在农业事务上，我的话是作数的。可我跟我们自己那些蠢农夫谈过一两次之后便发现，人们对灭除——”他没有说出那个令他胆寒的名字，只打了个寒噤，“抱有一种异乎寻常的偏见，这当然得设法绕过去。如今我既已确信我的药剂精确无误，便可以把那些包裹投放邮局了。说真的，你敲门的时候，我正要打电话通知邮政局长放行呢——包裹全都贴好邮票、写好地址了。”
 
-「寄给四面八方的农夫——本国与欧洲各地，总共约一万四千人——每个包裹里都附有英文、法文、德文和西班牙文印刷的说明书。我只得告诉他们这是一种新型肥料，否则，他们对我这项实验的热心劲儿，未必赶得上我。」
+“包裹都寄给谁？”莱昂不动声色地问。
 
-「他们收到包裹之后，打算怎么处置？」莱昂轻声问。
+“寄给四面八方的农夫——本国与欧洲各地，总共约一万四千人——每个包裹里都附有英文、法文、德文和西班牙文印刷的说明书。我只得告诉他们这是一种新型肥料，否则，他们对我这项实验的热心劲儿，未必赶得上我。”
 
-「他们会把药剂溶开，喷洒在自家土地的一定区域——我建议用犁过的地。他们只需处理有限的一小块土地。」他解释道，「我想这些可恶的畜生会把疫病传得足够快。我相信，」他身子前倾，语气郑重，「不出六个月，欧亚两洲便再无一条活口。」
+“他们收到包裹之后，打算怎么处置？”莱昂轻声问。
 
-「他们并不知道，那毒药是用来杀——蚯蚓的？」莱昂问。
+“他们会把药剂溶开，喷洒在自家土地的一定区域——我建议用犁过的地。他们只需处理有限的一小块土地。”他解释道，“我想这些可恶的畜生会把疫病传得足够快。我相信，”他身子前倾，语气郑重，“不出六个月，欧亚两洲便再无一条活口。”
+
+“他们并不知道，那毒药是用来杀——蚯蚓的？”莱昂问。
 
 ===Original===
 “No, I’ve told you,” snapped the other. “Wait, I will telephone the postmaster.”
@@ -2555,15 +2620,16 @@ Dr. Viglow tried to withdraw his arm.
 In ordinary circumstances, Leon would have been strong enough to hold the man, but Viglow’s strength was extraordinary and Gonsalez found himself thrust back into the chair. Before he could spring up, the man had passed through the door and slammed and locked it behind him.
 
 ===Chinese===
-「不知道，我不是说过了么。」对方厉声道，「等等，我这就给邮政局长打电话。」
+
+“不知道，我不是说过了么。”对方厉声道，“等等，我这就给邮政局长打电话。”
 
 他霍地站起，莱昂却更快，一把攥住他的手臂。
 
-「我亲爱的朋友，」他说，「这件事，您千万做不得。」
+“我亲爱的朋友，”他说，“这件事，您千万做不得。”
 
 维格洛博士想抽回手臂。
 
-「放开我。」他咬牙切齿地说，「你也是那些想折磨我的魔鬼中的一员？」
+“放开我。”他咬牙切齿地说，“你也是那些想折磨我的魔鬼中的一员？”
 
 换作寻常时候，莱昂的力气足以制住此人，但维格洛的膂力非凡，冈萨雷斯竟被推得跌坐回椅子里。不等他跳起身，那人已夺门而出，砰地摔上门，反锁了。
 
@@ -2577,11 +2643,12 @@ The doctor looked round with a grin. “You are a friend of those devils!” he 
 ---
 
 ===Chinese===
+
 小屋只有一层，被维格洛立起的一道木隔断隔成两间。门上方开着一扇气窗，莱昂把桌子拖到门前，一跃而上，用胳膊肘击碎了那单薄的窗框。
 
-「不许碰那部电话。」他厉声说，「听见没有？」
+“不许碰那部电话。”他厉声说，“听见没有？”
 
-博士咧嘴回头一笑。「原来你是那些魔鬼的同伙！」他说。他的手刚搭上听筒，莱昂便一枪要了他的命。
+博士咧嘴回头一笑。“原来你是那些魔鬼的同伙！”他说。他的手刚搭上听筒，莱昂便一枪要了他的命。
 
 ---
 
@@ -2599,15 +2666,16 @@ Manfred came back the next morning from his walk and found Gonsalez pacing the l
 They paced the lawn in silence for a while and then:
 
 ===Chinese===
+
 第二天早晨，曼弗雷德散步归来，见冈萨雷斯正在草坪上踱步，嘴里抽着一支特长的雪茄。
 
-「亲爱的莱昂，」曼弗雷德挽起同伴的手臂说，「你可没有告诉我。」
+“亲爱的莱昂，”曼弗雷德挽起同伴的手臂说，“你可没有告诉我。”
 
-「我想还是等等再说为好。」莱昂说。
+“我想还是等等再说为好。”莱昂说。
 
-「我纯属碰巧听说的。」曼弗雷德接着说，「外面的说法是：一个窃贼闯进小屋，趁博士打电话求救时开枪打死了他。外间的银器尽数被盗，博士的怀表和皮夹也不翼而飞。」
+“我纯属碰巧听说的。”曼弗雷德接着说，“外面的说法是：一个窃贼闯进小屋，趁博士打电话求救时开枪打死了他。外间的银器尽数被盗，博士的怀表和皮夹也不翼而飞。”
 
-「它们此刻正躺在巴巴科姆湾（Babbacombe Bay）的水底。」莱昂说，「今天一大早，趁你还没醒，我去钓了阵鱼。」
+“它们此刻正躺在巴巴科姆湾（Babbacombe Bay）的水底。”莱昂说，“今天一大早，趁你还没醒，我去钓了阵鱼。”
 
 两人在草坪上默默踱了片刻，随后——
 
@@ -2623,13 +2691,14 @@ They paced the lawn in silence for a while and then:
 Manfred stopped in his walk and stared down at his companion.
 
 ===Chinese===
-「有这个必要吗？」曼弗雷德问。
 
-「非常有必要。」莱昂正色道，「首先你必须认识到：这个人虽然疯了，他发现的可不只是一种毒药，而是一种传染。」
+“有这个必要吗？”曼弗雷德问。
 
-「可是，亲爱的朋友，」曼弗雷德微笑道，「为几条蚯蚓，值得吗？」
+“非常有必要。”莱昂正色道，“首先你必须认识到：这个人虽然疯了，他发现的可不只是一种毒药，而是一种传染。”
 
-「比他的死有价值得多。」莱昂说，「天底下的科学家，没有一个不认同：蚯蚓一旦灭尽，世界将变得贫瘠，不出七年，世上的人便要挨饿。」
+“可是，亲爱的朋友，”曼弗雷德微笑道，“为几条蚯蚓，值得吗？”
+
+“比他的死有价值得多。”莱昂说，“天底下的科学家，没有一个不认同：蚯蚓一旦灭尽，世界将变得贫瘠，不出七年，世上的人便要挨饿。”
 
 曼弗雷德停下脚步，低头凝视着同伴。
 
@@ -2645,15 +2714,16 @@ Manfred mused a while, then he said:
 “I’m glad in many ways﻿—in every way,” he corrected. “I rather liked that girl, and I’m sure that impossible person isn’t so impossible.”
 
 ===Chinese===
-「你这话是当真的？」
+
+“你这话是当真的？”
 
 莱昂点了点头。
 
-「它是上帝的世界里独一无二、不可或缺的造物。」他郑重地说，「它使土地肥沃，给光秃的岩石披上泥土。它是我们所知的人类最可靠的朋友。现在我要去一趟邮局，带上我认为足够可信的一套说辞，把那些灭蚓的毒药追回来。」
+“它是上帝的世界里独一无二、不可或缺的造物。”他郑重地说，“它使土地肥沃，给光秃的岩石披上泥土。它是我们所知的人类最可靠的朋友。现在我要去一趟邮局，带上我认为足够可信的一套说辞，把那些灭蚓的毒药追回来。”
 
 曼弗雷德沉吟半晌，说道：
 
-「我在许多方面都感到庆幸——应该说，在一切方面。」他更正道，「我相当喜欢那姑娘，而且我敢肯定，那个不可救药的人，并不那么不可救药。」
+“我在许多方面都感到庆幸——应该说，在一切方面。”他更正道，“我相当喜欢那姑娘，而且我敢肯定，那个不可救药的人，并不那么不可救药。”
 
 ## The Man Who Died Twice / 死过两次的人
 
@@ -2671,7 +2741,7 @@ Mr. Fare frowned as at some unpleasant memory and heard a soft laugh. Looking u
 
 第二幕与第三幕之间的幕间格外漫长，坐在舞台包厢里的三个人心意相通到这般地步，谁也不觉得有开口交谈的必要。演的是一出老套的犯罪戏，还没等第一幕落幕，三人便都已破解了那桩谋杀的“谜底”。他们不费什么脑筋，便得出了同一个答案（而且是正确的那个）。
 
-警务总监费尔（Fare）同乔治·曼弗雷德（George Manfred）和莱昂·冈萨雷斯（Leon Gonsalez）共进了晚餐——他分别管这两位叫「富恩特斯先生」（Señor Fuentes）和「曼德雷利诺先生」（Señor Mandrelino），而且尽管两人说着一口无懈可击的英语，他也从不怀疑他们是西班牙本乡本土的人——饭后一行人便来了剧院。
+警务总监费尔（Fare）同乔治·曼弗雷德（George Manfred）和莱昂·冈萨雷斯（Leon Gonsalez）共进了晚餐——他分别管这两位叫“富恩特斯先生”（Señor Fuentes）和“曼德雷利诺先生”（Señor Mandrelino），而且尽管两人说着一口无懈可击的英语，他也从不怀疑他们是西班牙本乡本土的人——饭后一行人便来了剧院。
 
 费尔先生皱起眉头，像是想起了什么不愉快的往事，接着便听见一声轻轻的笑。他抬起眼，正遇上莱昂那双神采飞动的眼睛。
 
@@ -3058,7 +3128,7 @@ With a howl of rage Ballam sprang to his feet and what happened after that he co
 
 “与你的干系大得很。”莱昂冷冷地说，“因为此时此刻，你抽下去的已是双倍的剂量！”
 
-巴拉姆怒吼一声跳将起来，此后的事他再也记不起了。只觉得脑子里仿佛有什么东西崩裂了，一道炫目的白光在眼前炸开，随后整整一个世纪的光阴打了过去——流动不息的一百年，一场无穷无尽：闪灭不定的光，轰轰隆隆的声响，窃窃私语的人声，无休无止的纷扰颠簸。有时他知道自己正在说话，便急切地想听清自己要说些什么；有时人们对他讲话，嘲笑他，他则隐隐觉得有什么人正在追捕自己。
+巴拉姆怒吼一声跳将起来，此后的事他再也记不起了。只觉得脑子里仿佛有什么东西崩裂了，一道炫目的白光在眼前炸开，随后整整一个世纪的光阴流逝而过——流动不息的一百年，无止境地充斥着闪灭不定的光，轰轰隆隆的声响，窃窃私语的人声，无休无止的纷扰颠簸。有时他知道自己正在说话，便急切地想听清自己要说些什么；有时人们对他讲话，嘲笑他，他则隐隐觉得有什么人正在追捕自己。
 
 ===Original===
 
@@ -3192,7 +3262,7 @@ He was in Wandsworth prison! He looked round the cell. It did not look like a ce
 
 “你愿意写就写吧。”看守朝桌子指了指。
 
-巴拉姆踉跄着走到桌前，颤巍巍地坐进椅子。桌上摆着半打蓝色信纸，黑色字头印着：“H.M. Prison, Wandsworth, SW1.”（旺兹沃思王家监狱，西南一区）。
+巴拉姆踉跄着走到桌前，颤巍巍地坐进椅子。桌上摆着半打蓝色信纸，黑色字头印着：“H.M. Prison, Wandsworth, SW1.”（旺兹沃思皇家监狱，西南一区）。
 
 他竟在旺兹沃思监狱！他环顾这间牢房。它不像牢房，却又偏偏像。它赤裸得怕人，那扇门看着就厚重。他从没进过牢房，自然与预想的大不一样。
 
@@ -3426,7 +3496,7 @@ Leon rolled a cigarette with deft fingers, licked down the paper and lit the rag
 
 莱昂把信折好，放进口袋。
 
-“双胞胎的指纹一模一样，他这话当然不对。那是出色的隆布罗梭（Lombroso）的迷误之一。总而言之，指纹这套办法并不完善。”
+“双胞胎的指纹一模一样，他这话当然不对。那是出色的龙勃罗梭（Lombroso）的迷误之一。总而言之，指纹这套办法并不完善。”
 
 “我从没听人这么质疑过，”乔治诧异道，“它怎么不完善？”
 
@@ -3484,7 +3554,7 @@ Gonsalez shook his head.
 
 冈萨雷斯摇了摇头。
 
-“我是个事务律师，二十年前因为帮一个人逃脱法律的罗网，被除了名，前程尽毁。这角色叫人同情得多啦，乔治。再说，这还能把人引到我这里来讨主意。哪天晚上，你务必光临「母牛与圆规」（the Cow and Compasses）的大众酒吧，听我宣讲《已婚妇女财产法》（Married Woman’s Property Act）。”
+“我是个事务律师，二十年前因为帮一个人逃脱法律的罗网，被除了名，前程尽毁。这角色叫人同情得多啦，乔治。再说，这还能把人引到我这里来讨主意。哪天晚上，你务必光临“母牛与圆规”（the Cow and Compasses）的大众酒吧，听我宣讲《已婚妇女财产法》（Married Woman’s Property Act）。”
 
 ===Original===
 
@@ -3530,7 +3600,7 @@ She held a little glass of port in her hand, but it was barely touched. It was o
 
 ===Chinese===
 
-「母牛与圆规」是德普特福德（Deptford）特里特路（Treet Road）上一家小酒馆。莱昂拐进店堂时，那条阴沉沉的大街上几乎空无一人，因为那是个灰色阴冷的夜晚。天气面目可憎，那晚客人稀少多半得归咎于它：他走到柜台前要一杯红酒苏打时，铺着沙土的地板上拢共不到半打人。
+“母牛与圆规”是德普特福德（Deptford）特里特路（Treet Road）上一家小酒馆。莱昂拐进店堂时，那条阴沉沉的大街上几乎空无一人，因为那是个灰色阴冷的夜晚。天气面目可憎，那晚客人稀少多半得归咎于它：他走到柜台前要一杯红酒苏打时，铺着沙土的地板上拢共不到半打人。
 
 一个一直在守候他的人从松木长凳上霍地站起，待他端着杯子朝她走去，又坐了回去。
 
@@ -3558,7 +3628,7 @@ She looked at him appealingly, almost pleadingly.
 
 ===Chinese===
 
-“卢卡斯先生”（这是冈萨雷斯报给「母牛与圆规」常客们的名字），“我想求您帮个大忙。您一直待我很好，帮我对付我男人的事，还教了这教了那。可这回是个大忙，您又是个顶忙的绅士。”
+“卢卡斯先生”（这是冈萨雷斯报给“母牛与圆规”常客们的名字），“我想求您帮个大忙。您一直待我很好，帮我对付我男人的事，还教了这教了那。可这回是个大忙，您又是个顶忙的绅士。”
 
 她望着他，眼神里满是恳求，几乎是哀告。
 
@@ -3666,7 +3736,7 @@ At Swindon they alighted and then for the first time the woman gave some indicat
 
 第二天早晨，他穿着一套稍稍不那么寒酸的衣裳，在帕丁顿车站等候。出乎他的意料，琼斯太太露面时的穿戴之得体，远超他所能想象的限度。她的衣裳朴素，却把她所属的阶层掩饰得滴水不漏。她买了去斯温登（Swindon）的车票，旅途上交谈寥寥。显然，她还不打算倾吐心事。
 
-列车在纽伯里（Newbury）被拦停，好让一列慢腾腾的上行车调线让路，放一趟学校专列过去。专列里挤满了少男少女，错车而过时，朝这边欢天喜地、见人就挥地打着招呼。
+列车在纽伯里（Newbury）被拦停，好让一列慢腾腾的上行车调线让路，放一趟学校专列过去。专列里挤满了少男少女，错车而过时，朝这边欢天喜地、不管不顾地挥手招呼。
 
 “可不是嘛！”莱昂点点头。“复活节假期开始了。我倒把这给忘了。”
 
@@ -4648,7 +4718,7 @@ Manfred murmured something conventional and then the door opened to admit a lady
 
 “在下就是富恩特斯先生。”曼弗雷德含笑答道，“不过犯罪学家是敝友。”
 
-“见到二位十分高兴——不过我有一桩事要向你们致歉；”他说话很急，“不知怎么出了岔子——我的一个仆人蠢笨——那封写给费尔的信没有付邮。我半小时前才发现。但愿二位不要介意。”
+“见到二位十分高兴——不过我有一桩事要向你们致歉，”他说话很急，“不知怎么出了岔子——我的一个仆人蠢笨——那封写给费尔的信没有付邮。我半小时前才发现。但愿二位不要介意。”
 
 曼弗雷德客套了两句，接着门开了，进来一位女士。
 
@@ -4992,7 +5062,7 @@ Lord Pertham looked round for something.
 
 “你们那时就结婚了？”莱昂说，但那人摇了摇头。
 
-“没有。”他很快地说，“我像个傻子似的，大约三个月后受人劝动，娶了夫人——那是在我厌倦了海上生涯、回到自己人中间之后。她是位财产继承人，这门亲事对我不坏。那是我父亲继承他堂兄的钱之前的事。我同夫人的共同生活简直是人间地狱。你们今晚见过她，也能猜出她是怎样的女人。我对女人敬重太过、畏惧太深，全然管束不了她那毒蛇般的脾气，而正是同她过的这种愁苦日子，逼得我去寻访玛莎。
+“没有。”他很快地说，“我像个傻子似的，大约三个月后受人劝动，娶了夫人——那是在我厌倦了海上生涯、回到自己人中间之后。她是位财产继承人，这门亲事对我不坏。那是我父亲继承他堂兄的钱之前的事。我同夫人的共同生活简直是人间地狱。你们今晚见过她，也能猜出她是怎样的女人。我对女人敬重太过、畏惧太深，全然管束不了她那毒蛇般的脾气，而正是同她过的这种愁苦日子，逼得我去寻访玛莎。”
 
 ===Original===
 
@@ -5000,7 +5070,7 @@ Lord Pertham looked round for something.
 
 ===Chinese===
 
-“玛莎是个好姑娘，”他说，眼里闪着光，一副容不得人否认的神气，“是世上最纯洁、最可亲、最温柔的女人。再见到她时，我才明白自己爱得有多深，而以她那样品性的姑娘，没有别的路可走——我娶了她。
+“玛莎是个好姑娘，”他说，眼里闪着光，一副容不得人否认的神气，“是世上最纯洁、最可亲、最温柔的女人。再见到她时，我才明白自己爱得有多深，而以她那样品性的姑娘，没有别的路可走——我娶了她。”
 
 ===Original===
 
@@ -5010,7 +5080,7 @@ Lord Pertham looked round for something.
 
 ===Chinese===
 
-“有一年航行去澳大利亚，我害了热病，头发掉了个精光。那远在我认识玛莎之前。我猜那是我虚荣心作祟，可当我回去过原先的生活、回到自己人当中时——那之后我确曾回去过一阵——我叫人做了一顶假发，一举两得：既遮住了我这缺陷，又免得让旧日的船友认出来。
+“有一年航行去澳大利亚，我害了热病，头发掉了个精光。那远在我认识玛莎之前。我猜那是我虚荣心作祟，可当我回去过原先的生活、回到自己人当中时——那之后我确曾回去过一阵——我叫人做了一顶假发，一举两得：既遮住了我这缺陷，又免得让旧日的船友认出来。”
 
 “既然我原来那点头发也已花白，我便让假发也做成灰白，做得又大又富诗意——”他惨然一笑，“好把我的伪装做得更足。玛莎并不嫌我秃顶。上帝保佑她！”他柔声说，“我和她共同生活的这些年，是一段圆满无缺的幸福时光。我有时不得不离开她去料理自己的事务，那种时候我便推说出了海——正如从前我向夫人谎称有商务要赶赴美洲，好交代我不在她跟前的日子。”
 
@@ -6512,7 +6582,7 @@ Leon shook his head.
 
 他喝了一杯水，在桌边坐下，笑了起来。
 
-“你可意识到，我亲爱的曼弗雷德，”他说，“咱们在警察总监费尔先生（Mr. Fare）那里有一位朋友，而这位朋友偶尔还要来看望咱们？”
+“你可意识到，我亲爱的曼弗雷德，”他说，“咱们在警务总监费尔先生（Mr. Fare）那里有一位朋友，而这位朋友偶尔还要来看望咱们？”
 
 “这个我清楚得很。”曼弗雷德微笑道，“怎么，你见到他了？”
 
@@ -6632,7 +6702,7 @@ Leon did not answer at once.
 
 ===Chinese===
 
-“我毫不怀疑，话里提到的那个‘她’就是玛格丽特·维恩。可单凭这一条，还动摇不了我相信她有罪。离开贝斯沃特那处之后，我决定查明她的住处。凡我向她问到这一层，她都机巧地闪避开去，我便起了疑心。我雇了一辆出租汽车，坐在车里守候。不多时她的车出来了，我便尾随。伯恩先生在菲茨罗伊广场（Fitzroy Square）有一所宅子，她驶去的就是那里。有个男人候在外面替她收车，她自己开了门，径直进屋。正是在这一节上，我开始觉得，伯恩同她的交情，比我想的要深得多。
+“我毫不怀疑，话里提到的那个‘她’就是玛格丽特·维恩。可单凭这一条，还动摇不了我相信她有罪。离开贝斯沃特那处之后，我决定查明她的住处。凡我向她问到这一层，她都机巧地闪避开去，我便起了疑心。我雇了一辆出租汽车，坐在车里守候。不多时她的车出来了，我便尾随。伯恩先生在菲茨罗伊广场（Fitzroy Square）有一所宅子，她驶去的就是那里。有个男人候在外面替她收车，她自己开了门，径直进屋。正是在这一节上，我开始觉得，伯恩同她的交情，比我想的要深得多。”
 
 “我决意等候，把车停在广场另一侧。约莫一刻钟后，姑娘出来了，叫我诧异的是，她换了衣裳。我打发走出租车，徒步跟上。她住在高尔街（Gower Street）803 号。”
 
@@ -6954,8 +7024,6 @@ He took from his pocket a small black case, and opened it; the hypodermic syring
 
 他从口袋里取出一只小黑匣，打开来；里头的皮下注射器已然装好了药液。他捋起那人的袖子，将针头刺入，把活塞推到了底。
 
----
-
 ===Original===
 
 Mr. Birn woke the next morning with a throbbing headache.
@@ -7171,8 +7239,6 @@ With shaking hands the financier inserted the key and threw back the lid. A dens
 “一来嘛，因为我没有钥匙呀，伯恩先生。”银行经理心照不宣地说。
 
 这位金融家双手发抖，把钥匙插进去，掀开了箱盖。一股呛人的黄烟腾起，险些把他熏倒……他那批好端端的证券，只剩下黑黢黢黏糊糊的一摊；一只玻璃瓶，几颗黯淡的宝石，再没有别的……
-
----
 
 ===Original===
 
@@ -8759,7 +8825,7 @@ He cut along the paper and pulled it apart: inside was an oblong wooden box, abo
 
 他顺着纸缝割开，把包裹拆散：里头是一只长方形木盒，裹着一封信。信头是实验室的名号，附有说明，通篇法文：
 
-> “**先生**（信是这样起头的）：
+> “**先生**”（信是这样起头的）：
 > “兹立即奉寄您所要的 47 号血清。因属下一人之失误，上周未及奉寄，深以为歉。今日接您电称，您处血清已全然告罄，我等当竭力赶办递送。”
 
 ===Original===

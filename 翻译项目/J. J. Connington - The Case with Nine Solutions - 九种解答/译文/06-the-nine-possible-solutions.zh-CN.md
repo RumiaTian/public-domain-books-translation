@@ -57,7 +57,7 @@ Flamborough’s face showed his appreciation of the compliment implied in the wo
 ===Original===
 “I’ve drafted an advertisement—worded it very cautiously of course—asking Mr. Justice to favour us with some further information, if he has any in stock. That’s been sent off already; it’ll be in the *Evening Observer* tonight, and in both the morning papers tomorrow.”
 ===Chinese===
-“我拟了一则广告——措辞自然万分小心——恭请那位‘正义’如蒙不弃，手头若还存有消息，再赏告我们一些。已经发出去了；今晚见*晚间观察报*（*Evening Observer*），明天两份晨报也都登。”
+“我拟了一则广告——措辞自然万分小心——恭请那位‘正义’如蒙不弃，手头若还存有消息，再赏告我们一些。已经发出去了；今晚见《晚间观察报》（*Evening Observer*），明天两份晨报也都登。”
 
 ===Original===
 “Good! Though I shouldn’t get too optimistic over the results, if I were you, Inspector.”
@@ -211,7 +211,7 @@ He drew a sheet of paper towards him, scribbled on it for a moment or two, and t
 
 “Now, since in that table we’ve got every possible arrangement which theoretically could occur,” Sir Clinton continued, “the truth must lie somewhere within the four corners of it.”
 ===Chinese===
-他把一张纸拉到面前，涂写了一两分钟，然后推过桌面，递给探长。弗拉姆伯勒俯身读道：
+他把一张纸拉到面前，涂写了一两分钟，然后推过桌面，递给探长。弗拉姆伯勒俯身读道：【表：哈森丁 / 西尔弗代尔太太——1. 意外 / 意外；2. 自杀 / 自杀；3. 谋杀 / 谋杀；4. 意外 / 自杀；5. 自杀 / 意外；6. 意外 / 谋杀；7. 谋杀 / 意外；8. 自杀 / 谋杀；9. 谋杀 / 自杀】
 
 “如今，这张表里既然把理论上可能出现的排列一网打尽，”克林顿爵士接着说道，“真相必定就落在这张纸的四框之内。”
 

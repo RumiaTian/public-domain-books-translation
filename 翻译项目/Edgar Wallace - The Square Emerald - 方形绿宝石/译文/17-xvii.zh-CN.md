@@ -1,3 +1,5 @@
+## XVII / 第十七章
+
 ===Original===
 Demoniacal, terrifying, she towered above the frightened woman, and Greta cowered and held up her hand as though to ward off a blow.
 "Get on the telephone, quick, and tell him he needn't come. Invent any excuse you like—hurry!"
@@ -282,7 +284,7 @@ The third man came back now, and she gathered that he was in reality the leading
 他花了一会儿才听懂这句话。
 "过一会儿你就知道了，"他说。
 第三个男人现在回来了，她明白他实际上是这群人的头目，因为在他发话后，另外两个从门口消失了，他取而代之。
-"只要你给我们制造麻烦，你不会受伤的，"他说。令她惊讶的是，他说着完美的英语。"我的主顾要见你。"
+"只要你不给我们制造麻烦，你就不会受伤，"他说。令她惊讶的是，他说着完美的英语。"我的主顾要见你。"
 
 ===Original===
 "Who is your patron?"
@@ -316,7 +318,7 @@ Leslie Maughan did not swoon. She stared across the table at the little man. He 
 
 ===Chinese===
 "请你坐到靠近窗户的写字台那里好吗？如果电话响了，不要接。"
-于是他们坐下了，他在桌子一边，她在另一边，他的目光从人行道扫向他的囚犯，又从他的囚犯扫向人行道。她看见豪华轿车在去剧院的路上川流不过，她想知道，在伦敦的任何舞台上，是否会上演一出比她正在主演的这出更不可能的戏剧。
+于是他们坐下了，他在桌子一边，她在另一边，他的目光从人行道扫向他的囚犯，又从他的囚犯扫向人行道。她看见豪华轿车在去剧院的路上川流不息，她想知道，在伦敦的任何舞台上，是否会上演一出比她正在主演的这出更不可能的戏剧。
 经过漫长的沉默：
 "我想你明白，当我没有到达科尔德威尔先生家时，他要么会打电话，要么会回来找我？"
 他点了点头。

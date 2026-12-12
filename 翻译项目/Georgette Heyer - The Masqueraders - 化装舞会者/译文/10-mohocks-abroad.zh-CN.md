@@ -6,9 +6,10 @@ Robin went off with a smile playing about the corners of his mouth. He was const
 Prudence﻿—she was beginning, she thought, to feel more of a man than a woman﻿—strolled round to White’s, and found Mr. Walpole there reading the Spectator. Mr. Walpole was graciously pleased to exchange a few words; he had a small flow of tittle-tattle at his tongue’s tip, and announced his intention of retiring to Strawberry Hill. He protested that these late nights in town were harmful to his constitution. He raised supercilious brows at the sight of Mr. Markham entering the room, and retired once more behind the Spectator.
 Mr. Markham bowed to Prudence, and went to write letters at a table against the wall. Prudence stood talking to one Mr. Dendy, and was presently tapped on the shoulder.
 ===Chinese===
+
 看样子，罗宾（Robin）对昨夜的作为颇为满意；第二天早晨，他正倚在床上啜着巧克力，姐姐到他房里来看他，挑起一边揶揄的眉毛。罗宾甜甜一笑，却一个字也不肯主动招认。当天晚些时候，他去拜会格雷森小姐（Miss Grayson），莱蒂（Letty）见到她亲爱的凯特（Kate）虽然欢喜，却有些心不在焉，谈起舞会也只有寥寥数语。是的，舞会很有意思；她真希望凯特也在场。是的，她同好几位绅士跳了舞。只可惜，梅里奥特先生（Mr. Merriot）偏偏挑了那一身绯红。
 罗宾嘴角噙着一丝笑意走开了。他还不得不奉陪洛斯托夫特夫人（My Lady Lowestoft）坐车出门拜客，于是去了，一路上掩着一个个哈欠。
-普鲁登丝（Prudence）——她心想，自己已渐渐觉得，与其说像个女人，倒不如说更像个月人了——信步踱到怀特俱乐部（White's），看见沃波尔先生（Mr. Walpole）正在那里读《旁观者》（the Spectator）。沃波尔先生惠然屈尊，肯同他交谈几句；他舌尖上淌着一小股流言碎语，又宣布了自己要退隐到草莓山（Strawberry Hill）去的打算。他连声抱怨，说城里这种熬到深更半夜的日子，对他的身子骨大有妨害。一眼瞥见马卡姆先生（Mr. Markham）走进屋来，他扬起傲慢的眉毛，重新躲回《旁观者》后面去了。
+普鲁登丝（Prudence）——她心想，自己已渐渐觉得，与其说像个女人，倒不如说更像个男人了——信步踱到怀特俱乐部（White's），看见沃波尔先生（Mr. Walpole）正在那里读《旁观者》（the Spectator）。沃波尔先生惠然屈尊，肯同他交谈几句；他舌尖上淌着一小股流言碎语，又宣布了自己要退隐到草莓山（Strawberry Hill）去的打算。他连声抱怨，说城里这种熬到深更半夜的日子，对他的身子骨大有妨害。一眼瞥见马卡姆先生（Mr. Markham）走进屋来，他扬起傲慢的眉毛，重新躲回《旁观者》后面去了。
 马卡姆先生向普鲁登丝一躬，走到墙边一张桌子跟前去写信。普鲁登丝站着同一位登迪（Dendy）先生说话，不多时，肩膀上被人轻轻拍了一下。
 
 ===Original===
@@ -193,8 +194,9 @@ He raised an eyebrow. “Oh, do you turn stubborn?”
 “As a mule. We go down to Richmond with my lady tomorrow, and the Markham may think that I’ve gone into retirement on account of my mauling. He should be satisfied. I await the old gentleman, for I’ve a curiosity to see what his game is.” She got up, and stretched her long limbs, wincing at the pain of her bruised shoulder. “Get you to bed, Robin.” She went out, yawning.
 They were gone on the morrow down to my lady’s house at Richmond. My lady was loud in her exclamations of horror at what had befallen Prudence, but Prudence could chuckle now that all was over, the while Robin sat in frowning silence. His petticoats began to irk him.
 ===Chinese===
+
 「我不去。」
-他扬起一边眉毛。「哦，你这是犯起犟起来了？」
+他扬起一边眉毛。「哦，你这是犯起犟来了？」
 「犟得像头骡子。明天我们随夫人去里士满（Richmond），那位马卡姆没准会以为，我挨了这顿打，吓得躲起来隐退了。他该称心如意了。我等着老先生，因为我倒好奇，他葫芦里卖的是什么药。」她站起身来，舒展修长的四肢，牵动肩上的瘀伤，疼得一缩。「上床睡去吧，罗宾。」她打着哈欠出去了。
 第二天，他们便下到夫人在里士满的宅子去了。夫人大呼小叫，为普鲁登丝的遭遇连声惊骇；好在一切都已过去，普鲁登丝这会儿也能笑出声来了，罗宾却坐在一旁，皱着眉一言不发。他那一身裙子，开始叫他腻烦了。
 

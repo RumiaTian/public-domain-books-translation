@@ -298,7 +298,7 @@ The half-dozen of dappled deer came in Indian file obliquely through the trees a
 
 ===Chinese===
 
-“哎呀！”天使说；“有鹿，还有一头针鹿！跟纹章上画的一模一样。这一切瞧着多么古怪！我难道真是醒着的吗？”
+“哎呀！”天使说；“有鹿，还有一头雄鹿！跟纹章上画的一模一样。这一切瞧着多么古怪！我难道真是醒着的吗？”
 
 他用指节揉了揉眼睛。
 

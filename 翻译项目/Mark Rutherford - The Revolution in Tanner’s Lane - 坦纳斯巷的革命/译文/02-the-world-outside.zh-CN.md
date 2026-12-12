@@ -76,7 +76,7 @@ She thanked him; he took her hand, politely pressed it to his lips, and rode off
 「哪里的话。我叫梅特兰（Maitland）——梅特兰少校（Major Maitland），住奥尔巴尼（Albany）1A。再会。」
 他已走到楼梯口，忽又回过身来，望着科尔曼太太，若有所思地说：「我想我会打发我的医生来；您若容许，一两天内我再来拜访。」
 她道了谢；他执起她的手，恭恭敬敬地印上一吻，乘着那辆一直候着他的马车走了。
-「出什么事了，亲爱的？原原本本讲给我听。」她走回答厅问道，颊上恰泛起极淡的红晕，明眼人看得出，她比五分钟前快活了些许。她不过是把手搭上他的肩，他却顿时焕发了精神。他把事情讲给她听，讲完了便想躺下，喝点茶。
+「出什么事了，亲爱的？原原本本讲给我听。」她走回客厅问道，颊上恰泛起极淡的红晕，明眼人看得出，她比五分钟前快活了些许。她不过是把手搭上他的肩，他却顿时焕发了精神。他把事情讲给她听，讲完了便想躺下，喝点茶。
 
 ===Original===
 Emotion number two returned to Mrs. Coleman immediately. Tea at that time, the things having been all cleared away and washed up! She did not, however, like openly to object, but she did go so far as to suggest that perhaps cold water would be better, as there might be inflammation. Zachariah, although he was accustomed to give way, begged for tea; and it was made ready, but not with water boiled there. She would not again put the copper kettle on the fire, as it was just cleaned, but she asked to be allowed to use that which belonged to the neighbour downstairs who kept the shop. The tea-things were replaced when Zachariah had finished, and his wife returned to her duties, leaving him sitting in the straight-backed Windsor-chair, looking into the grate and feeling very miserable.
@@ -113,7 +113,7 @@ Zachariah and his wife started a moment at what they considered the profane intr
 撒迦利亚夫妇见他把上帝的名号这样轻口妄称，微微吃了一惊；不过这算不得正经的咒骂，况且梅特兰少校同他们的关系又非同一般，于是两人都没有作声。
 「卡特赖特少校是人民真正的朋友，」梅特兰接着说，「只是他走得还不够远，不合我的意。」
 「至于所谓的人民，」撒迦利亚道，「我怀疑他们值不值得拯救。瞧瞧前天我们见到的那群暴民。我心里想的可不是这些人。但确有一个真正的民，即便在这亚哈（Ahab）当道的日子，他们的脚也终要踏上仇敌的颈项。」
-「嘿，你倒是个贵族，」梅特兰微笑着说，「只不过你想废掉眼下的贵族，另换一批给我们罢了。你可不能凭在皮卡迪利看见的那一幕、凭你眼上还火辣辣作痛的那记重拳来评判我们。伦敦，我承认，不是、从来也不是个公道的样品。但即使在伦敦，你也别受蒙蔽。你不了解它真正的脾性；再说值不值得拯救——嗐，人越坏，才越需要拯救呢。不过在这上头咱们俩是一致的——那帮家伙：利物浦，摄政王，还有他那一伙。」一个硬邦邦的粗字眼险些抢在「那帮家伙」前头冲出口来，好在少校明白，在这样一户人家，那字眼不宜出口。
+「嘿，你倒是个贵族，」梅特兰微笑着说，「只不过你想废掉眼下的贵族，另换一批给我们罢了。你可不能凭在皮卡迪利看见的那一幕、凭你眼上还火辣辣作痛的那记重拳来评判我们。伦敦，我承认，不是、从来也不是个公道的样品。但即使在伦敦，你也别受蒙蔽。你不了解它真正的脾性；再说值不值得拯救——嗐，人越坏，才越需要拯救呢。不过在这上头咱们俩是一致的——那帮家伙：利物浦，摄政王，还有他那一伙。」一个硬邦邦的粗字眼险些抢在「那帮家伙」前头冲出口来，好在少校明白，在这样一户人家，那字眼不宜出口。「我真希望你加入我们的『人民之友』。我们需要两三个像你这样果决的汉子。我们大家都是可靠的。」
 「『人民之友』（Friends of the People）是什么？」
 
 ===Original===

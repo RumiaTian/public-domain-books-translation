@@ -6,8 +6,9 @@
 “OK, Roger,” said Tom. “Captain Strong’s trying to reach Commander Walters now.” He made a quick mental calculation. “Golly, Roger—if you’ve figured it right, we’re closer to the *Lady Venus* than anyone else!”
 
 ===Chinese===
+
 “「北极星号」呼叫太空学院的沃尔特斯指挥官——沃尔特斯指挥官，请回话！”视讯机里，斯特朗上校的声音十分急迫。
-“我刚推算出「金星夫人号」的假定船位，”罗杰的声音从舱内通话器里传来，“估计她在我们左舷约十七度的方位上，黄道下平面约一百二十八的位置。”
+“我刚推算出「金星夫人号」的假定船位，”罗杰的声音从舰内通话器里传来，“估计她在我们左舷约十七度的方位上，黄道下平面约一百二十八的位置。”
 “好的，罗杰，”汤姆说，“斯特朗上校正设法联系沃尔特斯指挥官。”他心里飞快地盘算了一下。“天哪，罗杰——你要是算得没错，咱们比谁离「金星夫人号」都近！”
 
 ===Original===
@@ -107,10 +108,11 @@ Strong, bent over the radar scanner, didn’t answer. Finally he turned around a
 “That’s right,” replied Strong. “A white flare means it’s all right to come alongside and couple air locks. A red one means to stand off and wait for instructions.” Strong turned to the intercom.
 
 ===Chinese===
+
 “长官，我们怎么接近她？”汤姆问。
 “最好先等她发射信号弹。”
 “您是说安全识别信号弹？”
-“正是，”斯特朗答道，“白色信号弹表示可以靠帮、对接气闸；红色信号弹表示停在原地，等待指示。”斯特朗转身对着舱内通话器。
+“正是，”斯特朗答道，“白色信号弹表示可以靠帮、对接气闸；红色信号弹表示停在原地，等待指示。”斯特朗转身对着舰内通话器。
 
 ===Original===
 “Control deck to power deck. Reduce thrust to one quarter space speed!”
@@ -225,7 +227,8 @@ Strong turned to the intercom. “Astro, get the jet boats ready to blast off im
 “Aye, sir,” said Tom.
 
 ===Chinese===
-斯特朗转向舱内通话器。“阿斯特罗，把喷气艇准备好，立刻点火升空。罗杰，把这条电文发过去：『本人即将登船。请在你们右舷一号喷气艇弹射甲板做好准备，接收本人。署名：斯特朗，太阳警卫队上校。』”
+
+斯特朗转向舰内通话器。“阿斯特罗，把喷气艇准备好，立刻点火升空。罗杰，把这条电文发过去：‘本人即将登船。请在你们右舷一号喷气艇弹射甲板做好准备，接收本人。署名：斯特朗，太阳警卫队上校。’”
 “是，长官！”罗杰应道。
 “汤姆，穿上你的太空服，去帮阿斯特罗一把，准备喷气艇。我得给太空学院回个消息，叫他们马上派出救援。”
 “是，长官。”汤姆说。
@@ -276,8 +279,9 @@ The controls of a jet boat were simplicity itself. A half-moon wheel for guiding
 Almost immediately on the opposite side of the *Polaris*, Captain Strong and Tom in the second boat shot away from the rocket cruiser and both boats headed for the stricken spaceship.
 
 ===Chinese===
+
 “喷气艇有自己的一套供氧系统，”阿斯特罗对罗杰说，“咱们在艇里就先用它的，省下太空服里的氧气。”
 “好主意。”罗杰锁好喷气艇的透明塑料气密罩，手指开始拨弄起控制按钮。
 “系好安全带，你这个金星土包子。出发！”罗杰推上身旁的一根操纵杆，把喷气艇甲板同「北极星号」的其余部分隔成气密，再按下那块简陋操纵板上的一个按钮，「北极星号」的一段外壳向后滑开，把他们暴露在空荡荡的太空里。
-喷气艇的操纵装置简单到了极点：一个半月形操纵轮，管上下和左右转向；地板上两个踏板，一个管走，一个管停。罗杰一脚踩上「前进」踏板，小艇便闪身射进了漆黑的太空。
+喷气艇的操纵装置简单到了极点：一个半月形操纵轮，管上下和左右转向；地板上两个踏板，一个管走，一个管停。罗杰一脚踩上“前进”踏板，小艇便闪身射进了漆黑的太空。
 几乎在同一时刻，「北极星号」的另一侧，斯特朗上校和汤姆乘着二号艇也射离了火箭巡洋舰。两条小艇一齐朝那艘遇险的太空船飞去。

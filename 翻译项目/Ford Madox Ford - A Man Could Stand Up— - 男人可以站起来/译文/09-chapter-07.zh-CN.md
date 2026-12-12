@@ -8,9 +8,10 @@ In the next sector, in front of the Headquarters’ dugout sacking they found on
 Mckechnie plunged at once into the story of the sonnet. The Lance-Corporal had, of course, a large number of papers for Tietjens to sign. An untidy, buff and white sheaf, so Mckechnie had time to talk. He wished to establish himself as on a level with the temporary C.O. At least intellectually.
 
 ===Chinese===
+
 这意味着，战争的结束已经在望。
 
-在隔壁防区，营部掩蔽部钉着麻袋帘子的入口外，他们只找到阿兰胡埃斯中尉和文书室的达克特下士。两个都是好孩子；那下士生着一双很长很好看的腿。他走路脚步抬得利落，可一本正经说话的时候，总拿这只鞋去蹭那只脚踝。不知道是谁家的私生子。
+在隔壁防区，营部掩蔽部钉着麻袋帘子的入口外，他们只找到阿兰胡埃斯少尉和文书室的达克特下士。两个都是好孩子；那下士生着一双很长很好看的腿。他走路脚步抬得利落，可一本正经说话的时候，总拿这只鞋去蹭那只脚踝。不知道是谁家的私生子。
 
 麦克凯克尼立刻一头扎进那首十四行诗的掌故里。下士当然抱来一大摞要蒂金斯签署的文件。一沓黄白相间、乱七八糟的纸，麦克凯克尼于是有了说话的工夫。他想把自己摆到跟这位临时指挥官平起平坐的位置上。至少在智力上。
 
@@ -42,11 +43,12 @@ These particular two papers ought not to have been brought to Tietjens. He held 
 This was what His Majesty’s Expeditionary Force had come to. You had four of its warriors, four minutes before the zero of a complete advance of the whole German line, all interested in sonnets.… Drake and his game of bowls—in fact repeated itself!… Differently, of course! But times change.
 
 ===Chinese===
+
 二把手是团队消费合作社（Regimental Institute）名义上的管理者：他是社长，照理会照管弟兄们的台球桌、历书、十五子棋盘、足球靴。……可指挥官宁愿把这几本账攥在自己手里。蒂金斯把这看作一种轻慢。也许并不是！
 
 他脑子里飞快地闪过一个念头：指挥官没准儿手头拮据——虽说这实在不干他的事。……近卫骑兵部对一个叫 64 号史密斯的列兵入伍前的事务，表现出急切的兴趣。他们火气冲天地第三次索要此人的宗教信仰、先前住址和真名实姓的详情。……这无疑是反谍部门在忙活。……可白厅更火气冲天地关心着一桩质询的答复：1915 年 1 月某训练营团级基金的收支处分。……都过去这么久了！上帝的磨盘磨得慢啊。……那件质询还附着旅长一张私人便条，说他看在老天的份上，恳请指挥官答复这些质询，否则只好开庭调查。
 
-偏偏是这两份文件，本不该送到蒂金斯跟前。他把它们夹在左手拇指和食指之间，把那份关于 64 号史密斯·S. 的质询——看着相当紧急——夹在食指和中指之间，就这样递给了达克特下士。那个清清爽爽的金发好孩子，此刻正用知己的低声，跟阿兰胡埃斯中尉谈论彼特拉克体和莎士比亚体十四行诗的异同。……
+偏偏是这两份文件，本不该送到蒂金斯跟前。他把它们夹在左手拇指和食指之间，把那份关于 64 号史密斯·S. 的质询——看着相当紧急——夹在食指和中指之间，就这样递给了达克特下士。那个清清爽爽的金发好孩子，此刻正用知己的低声，跟阿兰胡埃斯少尉谈论彼特拉克体和莎士比亚体十四行诗的异同。……
 
 陛下之远征军就落到这步田地。德军全线总攻的零时之前四分钟，你有它麾下四名战士，个个埋头于十四行诗。……德雷克和他那局木球戏——居然当真又重演了！……当然，重演得不一样！时代到底变了。
 
@@ -222,7 +224,8 @@ Tietjens said:
 They were at the highest point of the trenches that ran along a hillside. So they were exposed. The wind had undoubtedly freshened, coming down the hill. In front and behind, along the trench, they could see views. Land, some green, greyish trees.
 
 ===Chinese===
-「我要是替他们挡下一发，长官，请您告诉南希·特鲁伊特，说我……」
+
+「我要是挨了一下，长官，请您告诉南希·特鲁伊特，说我……」
 
 蒂金斯说：
 
@@ -476,13 +479,14 @@ The man replied with an agreeable, cultured throaty intonation:
 “And what,” Tietjens asked, “was your agreeable name?… I’m obliged to ask you that question. I don’t want to insult you.”
 
 ===Chinese===
+
 「我问你，你战前干的到底是哪门子行当？」
 
 那人回话，嗓音圆润带痰，一副有教养的腔调：
 
 「我是个新闻记者，长官。社会主义报纸。极左！」
 
-「那么，」蒂金斯问，「你那位讨人喜欢的名字是？……这个问题我不得不问。我不想侮辱你。」
+「那么，」蒂金斯问，「你那讨人喜欢的名字是？……这个问题我不得不问。我不想侮辱你。」
 
 ===Original===
 In the old regular army it was an insult to ask a private if he was not going under his real name. Most men enlisted under false names.

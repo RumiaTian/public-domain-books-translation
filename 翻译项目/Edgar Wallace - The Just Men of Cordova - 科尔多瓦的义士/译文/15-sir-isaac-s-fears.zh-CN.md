@@ -74,6 +74,7 @@ He was quite beside himself with grief, the girl thought.
 
 “I shall give evidence, of course, but I shall take great care to keep your name out of it. I think the poor man had very bad associates indeed,” he said frankly. “I had to discharge him for that reason. Nobody need know he ever came here,” he suggested. “It wouldn’t be pleasant for you to be dragged into a sordid case like this.”
 ===Chinese===
+
 消息当天下午传到梅·桑德福德（May Sandford）那里。惨案发生得太晚，晨报来不及报道；可从下午报纸的早版上，她读到了那人的可怕下场，心头一震。
 
 她从报上得知纯属偶然，因为正读着他的死讯时，布莱克来访了，一副刻意摆出来的激动不安。
@@ -82,7 +83,7 @@ He was quite beside himself with grief, the girl thought.
 
 姑娘心想，他简直是悲痛欲绝。
 
-「我当然要出面作证，不过我会十分小心，不让你的名字沾上边。我看这可怜人结交的伙伴实在不象话。」他坦率地说，「我正是为这个才辞退他的。他来过这儿的事，谁都不必知道。」他提议道，「把你卷进这样一桩肮脏案子里，可不是什么愉快的事。」
+「我当然要出面作证，不过我会十分小心，不让你的名字沾上边。我看这可怜人结交的伙伴实在不像话。」他坦率地说，「我正是为这个才辞退他的。他来过这儿的事，谁都不必知道。」他提议道，「把你卷进这样一桩肮脏案子里，可不是什么愉快的事。」
 
 ===Original===
 “Oh, no, no,” she said. “I don’t want to be mixed up in it at all. I’m awfully sorry, but I can’t see how my evidence would help.”

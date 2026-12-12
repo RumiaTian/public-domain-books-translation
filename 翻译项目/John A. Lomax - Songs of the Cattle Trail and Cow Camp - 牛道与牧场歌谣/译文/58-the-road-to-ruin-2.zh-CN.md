@@ -1,4 +1,4 @@
-### “The Road to Ruin”2 / “毁灭之路”2
+### “The Road to Ruin”2 / 「毁灭之路」2
 
 ===Original===
 I went into the grog-shop, Tom, and stood beside the bar,

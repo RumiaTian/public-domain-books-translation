@@ -6,7 +6,7 @@ It was on the first day of the new year that the announcement was made, almost s
 Few people without a training in science can realise the huge isolation of the solar system. The Sun with its specks of planets, its dust of planetoids, and its impalpable comets, swims in a vacant immensity that almost defeats the imagination. Beyond the orbit of Neptune there is space, vacant so far as human observation has penetrated, without warmth or light or sound, blank emptiness, for twenty million times a million miles. That is the smallest estimate of the distance to be traversed before the very nearest of the stars is attained. And, saving a few comets more unsubstantial than the thinnest flame, no matter had ever to human knowledge crossed this gulf of space until early in the twentieth century this strange wanderer appeared. A vast mass of matter it was, bulky, heavy, rushing without warning out of the black mystery of the sky into the radiance of the Sun. By the second day it was clearly visible to any decent instrument, as a speck with a barely sensible diameter, in the constellation Leo near Regulus. In a little while an opera glass could attain it.
 
 ===Chinese===
-正是在新年的第一天，几乎三家天文台同时发布通告，称在所有绕日运转的行星中位于最外缘的海王星，其运行已变得极不规则。早在十二月，奥格尔维（Ogilvy）就已提请人们注意其速度似有减慢。这样一条新闻，几乎引不起世人的兴趣——世上大多数人本就不知道海王星的存在；而后来在那颗受扰行星所在区域发现了一个暗淡遥远的光点，除天文学界之外，也未引起什么轰动。然而科学界人士却觉得这消息颇值得注意——即使在当时还不知道这新天体正迅速变得更大更亮，不知道它的运行与诸行星井然有序的进程迥然不同，也不知道海王星及其卫星的偏移已变得前所未有。
+正是在新年的第一天，三家天文台几乎同时发布通告，称在所有绕日运转的行星中位于最外缘的海王星，其运行已变得极不规则。早在十二月，奥格尔维（Ogilvy）就已提请人们注意其速度似有减慢。这样一条新闻，几乎引不起世人的兴趣——世上大多数人本就不知道海王星的存在；而后来在那颗受扰行星所在区域发现了一个暗淡遥远的光点，除天文学界之外，也未引起什么轰动。然而科学界人士却觉得这消息颇值得注意——即使在当时还不知道这新天体正迅速变得更大更亮，不知道它的运行与诸行星井然有序的进程迥然不同，也不知道海王星及其卫星的偏移已变得前所未有。
 
 未经科学训练的人，很少能体会太阳系是何等孤绝。太阳带着它那几粒尘埃般的行星、星尘般的小行星、和近乎无形的彗星，在一片空旷的浩瀚中游弋，那浩瀚几乎超乎想象。在海王星轨道之外，是一片空间，就人类目力所及一片空空，没有温暖、没有光、没有声音，是一片空白的虚无，绵延两千万个百万英里之遥。这还只是抵达最近一颗恒星所需跨越的距离的最小估计。而且，除几颗比最稀薄的火焰还要虚空的彗星之外，就人类所知，从未有任何物质跨越过这道空间的深渊，直到二十世纪初年，这位奇异的流浪者出现。那是一大团物质，庞大，沉重，毫无征兆地从天空的黑色幽冥中冲出，闯入太阳的光辉之中。到第二天，任何像样的仪器都能清楚地看见它，是狮子座轩辕十四（Regulus）附近一个直径仅可分辨的微点。不久之后，一具看戏用的小望远镜就能捕捉到它了。
 
@@ -16,7 +16,7 @@ On the third day of the new year the newspaper readers of two hemispheres were m
 Until it was dawn in London and Pollux setting and the stars overhead grown pale. The Winter’s dawn it was, a sickly filtering accumulation of daylight, and the light of gas and candles shone yellow in the windows to show where people were astir. But the yawning policeman saw the thing, the busy crowds in the markets stopped agape, workmen going to their work betimes, milkmen, the drivers of news-carts, dissipation going home jaded and pale, homeless wanderers, sentinels on their beats, and, in the country, labourers trudging afield, poachers slinking home, all over the dusky quickening country it could be seen—and out at sea by seamen watching for the day—a great white star, come suddenly into the westward sky!
 
 ===Chinese===
-新年第三天，南北两半球读报的人才头一回意识到天空中这一异常景象的真正分量。一家伦敦报纸以「行星相撞」为题刊出这条消息，并宣布了迪夏恩（Duchaine）的见解：这颗奇异的新行星很可能会与海王星相撞。各报主笔就此大加发挥。于是，一月三日，在世界大多数都城中，人们对天空中某种将至的现象怀着一种或明或暗的期待；随着黑夜随日落绕行全球，成千上万人抬头仰望——所见的仍是那一张张旧日熟悉、亘古如一的星空。
+新年第三天，南北两半球读报的人才头一回意识到天空中这一异常景象的真正分量。一家伦敦报纸以「行星相撞」为题刊出这条消息，并宣布了迪夏恩（Duchaine）的见解：这颗奇异的新行星很可能会与海王星相撞。各报主笔就此大加发挥。于是，一月三日，在世界大多数都城中，人们对天空中某种将至的现象怀着一种或明或暗的期待；随着黑夜随日落绕行全球，成千上万人抬头仰望——所见的仍是那片旧日熟悉、亘古如一的星空。
 
 直到伦敦天将破晓，北河三（Pollux）西沉，头顶的群星渐渐黯淡。那是冬日的黎明，一种病恹恹的、滤过似的积聚起来的天光，煤气灯和蜡烛的黄光从窗户里透出来，显示着哪儿有人已经起身。但是打哈欠的警察看见了它，市场里忙碌的人群张口结舌地停下脚步，趁早上工的工人、送奶人、送报车的车夫、寻欢作乐一夜后疲惫苍白地回家的人、无家可归的流浪者、巡逻的哨兵，在乡间还有趟着露水下地的农夫、偷偷摸摸回家的偷猎者——在那片正渐渐苏醒的昏暗乡野上，处处都可以看见它——出海的水手在等候天明时也看见了——一颗巨大的白色星，突然出现在西边的天空！
 
@@ -102,7 +102,6 @@ And presently they began to understand.
 
 不久，他们开始明白了。
 
----
 ===Original===
 That night the star rose later, for its proper eastward motion had carried it some way across Leo towards Virgo, and its brightness was so great that the sky became a luminous blue as it rose, and every star was hidden in its turn, save only Jupiter near the zenith, Capella, Aldebaran, Sirius, and the pointers of the Bear. It was very white and beautiful. In many parts of the world that night a pallid halo encircled it about. It was perceptibly larger; in the clear refractive sky of the tropics it seemed as if it were nearly a quarter the size of the Moon. The frost was still on the ground in England, but the world was as brightly lit as if it were midsummer moonlight. One could see to read quite ordinary print by that cold, clear light, and in the cities the lamps burnt yellow and wan.
 

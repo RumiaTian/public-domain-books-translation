@@ -534,11 +534,10 @@ That, at least, was how the girl impressed him in the first instant of their mee
 The girl continued to gape at him. She was small and pretty, with vivid black eyes and a mouth which, if it had not been hanging open at the moment like that of a fish, would have been remarkably attractive. Silence reigned in the sleeping-porch: and Mrs. Waddington, straining her ears outside, was beginning to think that George could not be in this lair and that a further vigil was before her, when suddenly voices began to speak. What they were saying, she was unable to hear, for the door was stoutly built: but beyond a doubt one of them was George’s. Mrs. Waddington crept away, well content. Her suspicions had been confirmed, and now it remained only to decide what it was best to do about it. She moved into the shadow of the water-tank, and there remained for a space in deep thought.
 
 ===Chinese===
+
 乔治打了个响亮的喷嚏——一撮绒毛钻进了他的鼻子——从床底下滚了出来：他笑呵呵地一骨碌爬起身，发现自己面对的，是一双暴突的眼睛，而眼睛的主人是个彻头彻尾的陌生人。
 至少，两人照面的头一瞬间，这姑娘给他的印象就是如此。然而渐渐地，他凝视着她，心头悄悄爬上一种确信：从前在某个地方、某个时候，他见过她。可是在哪儿？又是什么时候？
 姑娘继续呆呆地张着嘴瞪他。她个子小巧，眉眼可人，一双黑眼睛亮得有神，一张嘴若不是这会儿像鱼嘴似的张着，本该是千娇百媚的。睡廊里一片死寂：外头竖起耳朵的沃丁顿夫人开始觉得，乔治断不会藏在这处窝里，自己还得再熬一轮放哨的苦役——就在此时，人声忽然响了起来。说的是什么，她听不见，因为那门造得扎实：但其中一个人的声音，千真万确是乔治的。沃丁顿夫人蹑手蹑脚地退开了，心满意足。她的疑心得了证实，如今只剩下一件事：拿定主意该怎么办才最好。她挪进水塔的阴影里，在那儿深沉地思索了片刻。
-
----
 
 ===Original===
 Inside the sleeping-porch, the girl, her eyes fixed on George, had begun to shrink back. At about the third shrink she bumped into the wall, and the shock seemed to restore her power of speech.
@@ -742,11 +741,10 @@ George caught it as it fell.
 “And now, Mr. Finch,” said Mullett suavely, “I think we will say good night. My little girl here has had a tiring day and ought to be turning in.”
 
 ===Chinese===
+
 乔治一把接住落下来的项链。
 “多谢，”他说着，把项链塞进口袋。
 “那么，芬奇先生，”马利特和颜悦色地说，“我看咱们就道晚安了。我们家小丫头今天累了一整天，该歇息了。”
-
----
 
 ===Original===
 George hurried across the roof to his apartment. Whatever the risk of leaving the safety of the sleeping-porch, it must be ignored. It was imperative that he telephone to Molly and inform her of what had happened.

@@ -156,7 +156,8 @@ It was coloured a pale, robin’s-egg blue, and on the side, in big scarlet lett
 > Shakespeare, Charles Lamb, R. L. S. Hazlitt, and All Others
 
 ===Chinese===
-那是个晴朗干爽的秋日清晨——我估摸是十月——我正在厨房里给苹果去核，预备做苹果酱。晚饭我们打算吃烤猪肉，配煮土豆，再来一道安德鲁（Andrew）所谓的“范戴克棕色肉汁”。安德鲁赶车进城买面粉和饲料去了，要到晌午才回来。
+
+那是个晴朗干爽的秋日清晨——我估摸是十月——我正在厨房里给苹果去核，预备做苹果酱。午饭我们打算吃烤猪肉，配煮土豆，再来一道安德鲁（Andrew）所谓的“范戴克棕色肉汁”。安德鲁赶车进城买面粉和饲料去了，要到晌午才回来。
 
 那天是星期一，洗衣妇麦克纳利太太（Mrs. McNally）过来洗衣服。我记得我刚要出门到柴堆那儿抱几根桦木柴，就听见车轮声转进了院门。拉车的是我生平见过最肥壮的一匹白马，后头挂着一辆怪模怪样、形似大篷货车的车子。一个蓄红胡子的滑稽小个子从车座上探出身子，说了句什么。我没听清他说什么——我正盯着他那辆荒唐透顶的车呢。
 
@@ -188,11 +189,12 @@ I admitted it.
 “Apple sauce and brown gravy,” I said. “That’s why I’m sure he’ll be home on time. Sometimes he’s late when there’s boiled dinner, but never on roast pork days. Andrew would never do for a rabbi.”
 
 ===Chinese===
+
 “安德鲁·麦吉尔（Andrew McGill）住在这儿吗？”他说。
 
 我承认了。
 
-“不过他要到中午才有空，”我补了一句，“那时候他就回来了。晚饭吃烤猪肉。”
+“不过他要到中午才有空，”我补了一句，“那时候他就回来了。午饭吃烤猪肉。”
 
 “配苹果酱？”小个子说。
 
@@ -252,9 +254,10 @@ I’m not literary, as I said before, but I’m human enough to like a good book
 “Well, Mr. Mifflin,” I said, “if you want to stay around I guess I can’t stop you. But I’m sorry you and your old Parnassus ever came this way.”
 
 ===Chinese===
+
 我说过，我算不得文人，可好歹是个人，也懂得喜欢一本好书，说话的当儿，我的眼睛一直顺着他那些书架溜来溜去。他的收藏确实五花八门。我瞧见有诗歌、散文、小说、菜谱、少年读物、教科书、《圣经》，还有什么什么——全乱七八糟地混作一堆。
 
-“哎，您听我说，”小个子说——也正是这工夫，我注意到他长着一双狂热分子的亮眼睛——“我驾着这帕纳索斯号跑码头，眼看快七年了。从佛罗里达到缅因，这一片地界我都跑遍了，我估摸着，我往乡下灌注的好文学，不比老埃利奥特博士（Doc Eliot）那条五尺书架灌注得少。这会儿我想收摊了。我要写一本《农人之间的文学》，想到布鲁克林（Brooklyn）跟我兄弟一处安顿下来，把它写出来。笔记我攒了一麻袋。我打算就在这儿候着，等麦吉尔先生回家，看他还买不买下我这套营生。整个一锅端——马、车、书——400 美元。安德鲁·麦吉尔的东西我读过，我料想这笔买卖他会有兴趣。我跟着这帕纳索斯号得的乐子，比满满一桶猴子还多。我从前是教书先生，后来身体垮了，才改干这一行，结果不但没蚀本，还痛痛快快活了半辈子。”
+“哎，您听我说，”小个子说——也正是这工夫，我注意到他长着一双狂热分子的亮眼睛——“我驾着这帕纳索斯号跑码头，眼看快七年了。从佛罗里达到缅因，这一片地界我都跑遍了，我估摸着，我往乡下灌注的好文学，不比老埃利奥特博士（Doc Eliot）那条五尺书架灌注得少。这会儿我想收摊了。我要写一本《农人中间的文学》，想到布鲁克林（Brooklyn）跟我兄弟一处安顿下来，把它写出来。笔记我攒了一麻袋。我打算就在这儿候着，等麦吉尔先生回家，看他还买不买下我这套营生。整个一锅端——马、车、书——400 美元。安德鲁·麦吉尔的东西我读过，我料想这笔买卖他会有兴趣。我跟着这帕纳索斯号得的乐子，比满满一桶猴子还多。我从前是教书先生，后来身体垮了，才改干这一行，结果不但没蚀本，还痛痛快快活了半辈子。”
 
 “好吧，米夫林先生，”我说，“您想在这儿待着，我怕是拦不住您。可您和您那辆老帕纳索斯号走到这条道上来，我真是悔之不迭。”
 
@@ -280,9 +283,10 @@ As I worked around the kitchen I could see Mr. Mifflin making himself at home. H
 My blood was up now, and I’ll admit that I said my next without proper calculation.
 
 ===Chinese===
+
 “你听着，”我说，“你可真沉得住气，在我家院子里这么自在。我告诉你，我不想让你在这儿转悠——你，还有你那套会跑的帕奇西棋（parcheesi，一种印度掷骰棋戏）。趁我兄弟没回来，你最好这就走人，别来搅散我们这个和和美美的家。”
 
-“麦吉尔小姐，”他说（这人也自有讨喜的一套——真见鬼——亮晶晶直眨的眼睛，傻乎乎的一撮小胡子），“我当然不愿失礼。您要是赶我走，我自然走；可我把话放在这儿，我就在这条路下头守着，专候麦吉尔先生。我就是来卖这辆文化大篷车的，凭斯温伯恩（Swinburne）的骨头起誓，您兄弟正是该买下它的主儿。”
+“麦吉尔小姐，”他说（这人也自有讨喜的一套——真见鬼——亮晶晶直眨的眼睛，傻乎乎的一撮小胡子），“我当然不愿失礼。您要是赶我走，我自然走；可我把话放在这儿，我就在这条路下头守着，专候麦吉尔先生。我就是来卖这辆文化大篷车的，凭斯温伯恩（Swinburne）的骸骨起誓，您兄弟正是该买下它的主儿。”
 
 这下我的血冲上来了，我承认，接下来那句话我没细想就出了口。
 
@@ -595,7 +599,8 @@ t
 “Now, you see *a* *m* stands for 10, *a* *n* would be 12, *n* *s* is 24, *a* *c* is 15, *a* *m* *m* is $1.00, and so on. I don’t pay much over fifty cents for books as a rule, because country folks are shy of paying much for them. They’ll pay a lot for a separator or a buggy top, but they’ve never been taught to worry about literature! But it’s surprising how excited they get about books if you sell ’em the right kind. Over beyond Port Vigor there’s a farmer who’s waiting for me to go back—I’ve been there three or four times—and he’ll buy about five dollars’ worth if I know him. First time I went there I sold him *Treasure Island*, and he’s talking about it yet. I sold him *Robinson Crusoe*, and *Little Women* for his daughter, and *Huck Finn*, and Grubb’s book about *The Potato*. Last time I was there he wanted some Shakespeare, but I wouldn’t give it to him. I didn’t think he was up to it yet.”
 
 ===Chinese===
-“密码词是 manuscript（手稿）。每个字母代表一个数字，从 0 到 9，明白吗？”他在一张纸片上潦草地写了下来：
+
+“密码词是‘手稿’（manuscript）。每个字母代表一个数字，从 0 到 9，明白吗？”他在一张纸片上潦草地写了下来：
 m
 a
 n
@@ -626,9 +631,10 @@ I began to see something of the little man’s idealism in his work. He was a ki
 He laughed at his own vehemence. “Do you know, it’s comical,” he said. “Even the publishers, the fellows that print the books, can’t see what I’m doing for them. Some of ’em refuse me credit because I sell their books for what they’re worth instead of for the prices they mark on them. They write me letters about price-maintenance—and I write back about merit-maintenance. Publish a good book and I’ll get a good price for it, say I! Sometimes I think the publishers know less about books than anyone else! I guess that’s natural, though. Most school teachers don’t know much about children.”
 
 ===Chinese===
+
 我开始看出这小个子干这行当里的一点理想主义了。他算是某种云游四方的传教士，也是个健谈的家伙。这会儿他两眼放光，我瞧得出他越说越来劲。
 
-“老天！”他说，“你卖给一个人一本书，卖的可不只是十二盎司的纸、墨水和胶水——你卖给他的是整整一个新生命。爱情、友谊、幽默，还有夜里海上的航船——一本书里有着整个天与地，我指的是一本真正的书。天哪！我要是个面包师、屠夫，或者卖扫帚的小贩，人们听见我路过，准会一路跑到大门口来——就等着我的货呢。而我这一车拉的可是不朽的救恩——没错，太太，是拯救他们那些瘦弱小心智的救恩——偏偏难得让他们开窍。这正是这行当值钱的地方——我干的这件事，从缅因州的拿撒勒到华盛顿州的瓦拉瓦拉，再没有第二个人想到过。这是个新开的园地，可凭惠特曼（Whitman）的骨头起誓，它值得干。这个国家缺的就是这个——更多的书！”
+“老天！”他说，“你卖给一个人一本书，卖的可不只是十二盎司的纸、墨水和胶水——你卖给他的是整整一个新生命。爱情、友谊、幽默，还有夜里海上的航船——一本书里有着整个天与地，我指的是一本真正的书。天哪！我要是个面包师、屠夫，或者卖扫帚的小贩，人们听见我路过，准会一路跑到大门口来——就等着我的货呢。而我这一车拉的可是不朽的救恩——没错，太太，是拯救他们那些瘦弱小心智的救恩——偏偏难得让他们开窍。这正是这行当值钱的地方——我干的这件事，从缅因州的拿撒勒到华盛顿州的瓦拉瓦拉，再没有第二个人想到过。这是个新开的园地，可凭惠特曼（Whitman）的骸骨起誓，它值得干。这个国家缺的就是这个——更多的书！”
 
 他为自己的慷慨激昂笑了。“您知道吗，说来好笑，”他说，“连出版商——就是印书的那帮家伙——都看不出我在为他们做什么。有几家不肯赊账给我，因为我卖他们的书，是按书本身值多少钱卖，而不是按他们标的定价卖。他们写信跟我谈什么‘维持书价’——我回信跟他们谈‘维持品质’。出一本好书，我自然能卖个好价钱，我说！有时候我想，出版商对书的了解，比谁都少！不过这也自然。大多数教书先生对孩子的了解也多不到哪儿去。”
 
@@ -790,13 +796,14 @@ I’m afraid my raillery goes a little too far sometimes. He flushed a bit at my
 “I say,” he rejoined, “how old do you think I am, anyway? Only forty-one, by the bones of Byron! Henry VIII was only forty-one when he married Anne Boleyn. There are many consolations in history for people over forty! Remember that when you get there.”
 
 ===Chinese===
+
 我惊愕地打量着这个干瘦的小无赖。这位和蔼的理想主义者，竟还有这样一面！看来除了对书籍那份温柔的痴爱，他骨子里还藏着一股天不怕地不怕的匪气。我必须承认，直到此刻，我才真正佩服起他来。我自己那几条体面的退路已经烧了个干净，如今得知他到紧要关头也能下手利落，我心里相当受用。
 
 “好哇！”我说，“你可真是个沉得住气的老手！幸亏你没接着当教书先生，要不然你还不得教出一帮小恶棍来！都这把年纪了！”
 
 只怕我的打趣有时过了头。听我提起年纪，他脸红了红，狠狠嘬了几口烟斗。
 
-“我说，”他答道，“你到底猜我多大年纪？凭拜伦的骨头起誓，才四十一岁！亨利八世娶安妮·博林的时候，也不过四十一岁。历史上给四十岁开外的人备着好多安慰呢！等你到了岁数，记住这话。”
+“我说，”他答道，“你到底猜我多大年纪？凭拜伦的骸骨起誓，才四十一岁！亨利八世娶安妮·博林的时候，也不过四十一岁。历史上给四十岁开外的人备着好多安慰呢！等你到了岁数，记住这话。”
 
 ===Original===
 “Shakespeare wrote *King Lear* at forty-one,” he added, more humorously; and then burst out laughing. “I’d like to edit a series of ‘Chloroform Classics,’ to include only books written after forty. Who was that doctor man who recommended anaesthetics for us at that age? Now isn’t that just like a medico? Nurse us through the diseases of childhood, and as soon as we settle down into permanent good health and worldly wisdom, and freedom from doctors’ fees, why he loses interest in us! Jove! I must note that down and bring it into my book.”
@@ -848,7 +855,8 @@ All this was getting rather intricate for me. I set it down as I remember it, in
 “Judging by the way you talk,” I said, “you ought to be quite a writer yourself.”
 
 ===Chinese===
-“这话在理，”他说，“我从来没往这上头想过。一手漂亮的散文笔调，肯定得有扎实的营养打底。这一条妙极了……可话又说回来，梭罗就是自己做饭的。我琢磨他算得上一个童子军，还佩着厨房大师的徽章。兴许他还往林子里带“山毛榉果”（Beechnut）牌熏肉呢。不知史蒂文森（Stevenson）是谁给做的饭——库米（Cummy）？《一个孩子的诗园》（A Child’s Garden of Verses）说到底就是一种菜园子，对不对？只怕伙食问题压在你肩上太久太重了。你能甩开它，我很高兴。”
+
+“这话在理，”他说，“我从来没往这上头想过。一手漂亮的散文笔调，肯定得有扎实的营养打底。这一条妙极了……可话又说回来，梭罗就是自己做饭的。我琢磨他算得上一个童子军，还佩着厨房大师的徽章。兴许他还往林子里带‘山毛榉果’（Beechnut）牌熏肉呢。不知史蒂文森（Stevenson）是谁给做的饭——库米（Cummy）？《一个孩子的诗园》（A Child’s Garden of Verses）说到底就是一种菜园子，对不对？只怕伙食问题压在你肩上太久太重了。你能甩开它，我很高兴。”
 
 这一套对我未免太玄奥了。我照记忆原样记下，也许不甚确切。我的家庭女教师岁月早已远去，如今我走的路子是常识，不是掉书袋。我便把这层意思说了说。
 
@@ -880,7 +888,8 @@ There was a considerable silence. Mifflin relit his pipe and watched the landsca
 Again there was a silence. Finally he said, “Is there another town between Greenbriar and Port Vigor?”
 
 ===Chinese===
-“眼下这一段不算熟。波特维戈（Port Vigor）我常去，不过那回走的是沿海峡的那条路。前面这村子大概就是格林布赖尔吧？”
+
+“眼下这一段不算熟。波特维戈（Port Vigor）我常去，不过那回走的是沿长岛海峡（the Sound）的那条路。前面这村子大概就是格林布赖尔吧？”
 
 “是，”我说，“从这儿到波特维戈约莫十三英里。你打算怎么回布鲁克林（Brooklyn）？”
 
@@ -912,9 +921,10 @@ And with this cheering sentiment in my mind, we rolled sedately down the hill to
 I am about as hardy as most folks, I think, but I confess I balked a little at the idea of facing the various people I know in Greenbriar as the owner of a bookvan and the companion of a literary huckster. Also I recollected that if Andrew should try to trace us it would be as well for me to keep out of sight. So after telling Mr. Mifflin how I felt about matters I dived into the Parnassus and lay down most comfortably on the bunk. Bock the terrier joined me, and I rested there in great comfort of mind and body as we ambled down the grade. The sun shone through the little skylight gilding a tin pan that hung over the cook stove. Tacked here and there were portraits of authors, and I noticed a faded newspaper cutting pinned up. The headlines ran: “Literary Pedlar Lectures on Poetry.” I read it through. Apparently the Professor (so I had begun to call him, as the aptness of the nickname stuck in my mind) had given a lecture in Camden, NJ, where he had asserted that Tennyson was a greater poet than Walt Whitman; and the boosters of the Camden poet had enlivened the evening with missiles. It seems that the chief Whitman disciple in Camden is Mr. Traubel; and Mr. Mifflin had started the rumpus by asserting that Tennyson, too, had “Traubels of his own.” What an absurd creature the Professor was, I thought, as I lay comfortably lulled by the rolling wheels.
 
 ===Chinese===
+
 唉，卢比孔河已经渡过，再没回头路了。
 
-想不到小个子红胡子竟看穿了我的心事。“你可别为那位圣哲操心，”他和气地说，“一个抽版税的人饿不死。凭约翰·默里（John Murray）的骨头起誓，真有必要，他的出版商都能给他派个厨子去！这是你的假日，给我牢牢记住了。”
+想不到小个子红胡子竟看穿了我的心事。“你可别为那位圣哲操心，”他和气地说，“一个抽版税的人饿不死。凭约翰·默里（John Murray）的骸骨起誓，真有必要，他的出版商都能给他派个厨子去！这是你的假日，给我牢牢记住了。”
 
 心里揣着这句提气的话，我们端端正正地滚下山坡，朝格林布赖尔去了。
 
@@ -1218,7 +1228,8 @@ The clerk was calling me from the window: “Miss McGill, your brother’s on th
 The road from Shelby to Port Vigor runs across the broad hill slopes that trend toward the Sound; and below, on our left, the river lay glittering in the valley. It was a perfect landscape: the woods were all bronze and gold; the clouds were snowy white and seemed like heavenly washing hung out to air; the sun was warm and swam gloriously in an arch of superb blue. My heart was uplifted indeed. For the first time, I think, I knew how Andrew feels on those vagabond trips of his. Why had all this been hidden from me before? Why had the transcendent mystery of baking bread blinded me so long to the mysteries of sun and sky and wind in the trees? We passed a white farmhouse close to the road. By the gate sat the farmer on a log, whittling a stick and smoking his pipe. Through the kitchen window I could see a woman blacking the stove. I wanted to cry out: “Oh, silly woman! Leave your stove, your pots and pans and chores, even if only for one day! Come out and see the sun in the sky and the river in the distance!” The farmer looked blankly at Parnassus as we passed, and then I remembered my mission as a distributor of literature. Mifflin was sitting with one foot on his bulging portmanteau, watching the tree tops rocking in the cool wind. He seemed to be far away in a morning muse. I threw down the reins and accosted the farmer.
 
 ===Chinese===
-从谢尔比到波特维戈的路，横过一道道朝海峡延展的宽山坡；左边山下，河流卧在谷底，波光粼粼。景致真是十全十美：树林一片古铜和金黄；云朵雪白，像晾出来透风的天堂浆洗；太阳暖融融的，在一穹壮丽的蔚蓝里泅游。我的心当真飞扬起来。我想，我头一回懂得了安德鲁那些流浪旅程上的滋味。从前这一切为什么都瞒着我？为什么烤面包那高不可测的奥秘，这么久蒙住了我的眼，叫我看不见太阳、天空和树间风声的奥秘？我们经过一座紧挨路边的白色农舍。门口圆木上坐着农夫，削着一根棍子，抽着烟斗。透过厨房的窗，我看见一个女人在给炉子上黑漆。我恨不得喊出来：“哦，傻女人！撇下你的炉子、你的锅碗瓢盆和杂活吧，哪怕就一天！出来看看天上的太阳，远处的河！”农夫望着经过的帕纳索斯号，一脸茫然，这时我才想起自己作为文学分销人的使命。米夫林一只脚踩着他那鼓鼓囊囊的旅行皮包坐着，望着一棵棵树梢在凉风里摇曳，仿佛神游在清晨的遐思里。我撂下缰绳，跟农夫搭话。
+
+从谢尔比到波特维戈的路，横过一道道朝长岛海峡延展的宽山坡；左边山下，河流卧在谷底，波光粼粼。景致真是十全十美：树林一片古铜和金黄；云朵雪白，像晾出来透风的天堂浆洗；太阳暖融融的，在一穹壮丽的蔚蓝里泅游。我的心当真飞扬起来。我想，我头一回懂得了安德鲁那些流浪旅程上的滋味。从前这一切为什么都瞒着我？为什么烤面包那高不可测的奥秘，这么久蒙住了我的眼，叫我看不见太阳、天空和树间风声的奥秘？我们经过一座紧挨路边的白色农舍。门口圆木上坐着农夫，削着一根棍子，抽着烟斗。透过厨房的窗，我看见一个女人在给炉子上黑漆。我恨不得喊出来：“哦，傻女人！撇下你的炉子、你的锅碗瓢盆和杂活吧，哪怕就一天！出来看看天上的太阳，远处的河！”农夫望着经过的帕纳索斯号，一脸茫然，这时我才想起自己作为文学分销人的使命。米夫林一只脚踩着他那鼓鼓囊囊的旅行皮包坐着，望着一棵棵树梢在凉风里摇曳，仿佛神游在清晨的遐思里。我撂下缰绳，跟农夫搭话。
 
 ===Original===
 “Good morning, friend.”
@@ -1272,11 +1283,12 @@ The morning was so lovely that I did not feel talkative, and as the Professor se
 “And therefore, brethren, let us take the road with a light heart. Let us praise the bronze of the leaves and the crash of the surf while we have eyes to see and ears to hear. An honest amazement at the unspeakable beauties of the world is a comely posture for the scholar. Let us all be scholars under Mother Nature’s eye.
 
 ===Chinese===
+
 早晨这般可爱，我倒不想说话；教授又像满怀心事，我便一言不发。可当佩格慢吞吞爬上一道缓坡时，他忽然从口袋里掏出一本书，朗读起来。我望着河，没有回头，只细细地听：
 
 “翻卷的云，阵阵的风，运转的太阳——天空这蓝色的圣幕，四季这循环的轮转，繁星这闪耀的众生——这一切，必是同一个律动而神秘的全体的一部分。无论身在何处，操持着我们微小的营生，我们都须辨认出那宏大蓝图的指印：那既无开端也无终结的、井然而不可移易的常规，其中死亡不过是另一次诞生的序言，而诞生又必是另一次死亡的先驱。我们人类，纵想参透这一切的动机或寓意，也无能为力，正如狗无从领会主人心里盘算的道理。它看见主人的举动，无论是善是恶，都摇尾巴。可主人的举动对它永远是不可解的。我们也是如此。
 
-“所以，弟兄们，让我们怀着一颗轻快的心上路。趁我们还有眼可看、有耳可听，让我们赞美叶的古铜和浪涛的轰鸣。对世界不可言说的美报以老老实实的惊叹，是读书人一种得体的姿态。让我们都做大自然母亲眼下的读书人吧。
+“所以，弟兄们，让我们怀着一颗轻快的心上路。趁我们还有眼可看、有耳可听，让我们赞美叶的古铜和浪涛的轰鸣。对世界不可言说的美报以老老实实的惊叹，是读书人一种得体的姿态。让我们都做大自然母亲眼下的读书人吧。”
 
 ===Original===
 “How do you like that?” he asked.
@@ -1322,11 +1334,12 @@ He gazed almost wistfully across the sunny valley. In the distance I caught a gl
 “The world is full of great writers about literature,” he said, “but they’re all selfish and aristocratic. Addison, Lamb, Hazlitt, Emerson, Lowell﻿—take anyone you choose﻿—they all conceive the love of books as a rare and perfect mystery for the few﻿—a thing of the secluded study where they can sit alone at night with a candle, and a cigar, and a glass of port on the table and a spaniel on the hearthrug. What I say is, who has ever gone out into high roads and hedges to bring literature home to the plain man? To bring it home to his business and bosom, as somebody says? The farther into the country you go, the fewer and worse books you find. I’ve spent several years joggling around with this citadel of crime, and by the bones of Ben Ezra I don’t think I ever found a really good book (except the Bible) at a farmhouse yet, unless I put it there myself. The mandarins of culture﻿—what do they do to teach the common folk to read? It’s no good writing down lists of books for farmers and compiling five-foot shelves; you’ve got to go out and visit the people yourself﻿—take the books to them, talk to the teachers and bully the editors of country newspapers and farm magazines and tell the children stories﻿—and then little by little you begin to get good books circulating in the veins of the nation. It’s a great work, mind you! It’s like carrying the Holy Grail to some of these way-back farmhouses. And I wish there were a thousand Parnassuses instead of this one. I’d never give it up if it weren’t for my book: but I want to write about my ideas in the hope of stirring other folk up, too. I don’t suppose there’s a publisher in the country will take it!”
 
 ===Chinese===
+
 “至于我，”教授说，“我玩不转崇高体。我素来为一种感觉所苦：读一本好书，胜过写一本坏书；我这辈子杂书读得太多，满脑子都是些比我高明的人的回声和嗓音。不过眼下叫我牵肠挂肚的这本书，我认为真值得写，因为它自有一番话要说。”
 
-他几乎是怅然地凝望阳光灿烂的河谷。远处，我瞥见海峡的一线闪光。教授那顶褪了色的粗花呢帽歪在一只耳朵上，他那部短茬茬的胡子在太阳底下红得发亮。我怀着同情，默不作声。有人跟他谈谈心爱的书，他看上去挺高兴。
+他几乎是怅然地凝望阳光灿烂的河谷。远处，我瞥见长岛海峡的一线闪光。教授那顶褪了色的粗花呢帽歪在一只耳朵上，他那部短茬茬的胡子在太阳底下红得发亮。我怀着同情，默不作声。有人跟他谈谈心爱的书，他看上去挺高兴。
 
-“这世界不缺大文人谈文学，”他说，“可他们个个自私，个个贵族气。艾迪生（Addison）、兰姆（Lamb）、赫兹里特（Hazlitt）、爱默生（Emerson）、洛威尔（Lowell）——随你挑哪一个——他们都把爱书构想成留给少数人的珍稀而完美的奥秘——是幽闭书房里的事，好让他们夜里独自枯坐，伴一支蜡烛、一支雪茄，桌上一杯波特酒，炉边毯上一条西班牙猎犬。依我说，谁曾经走到大路旁、篱笆边，把文学送到寻常人家里去？像有人说的，送到他的营生里、心坎里？乡下走得越深，书越少、越糟。我拉着这辆罪恶堡垒颠簸了好几年，凭本·以斯拉（Ben Ezra）的骨头起誓，我还从没在哪户农家见到过一本真正的好书（《圣经》除外），除非是我自己搁在那儿的。那些文化的翰林们——他们教过平民百姓读什么？给农民开书单、编五英尺书架，全不管用；你得亲自出门走访人家——把书送到他们手上，跟教师们谈，吓唬乡间报纸和农垦杂志的编辑，给孩子们讲故事——然后一点一点地，好书的血流才渐渐在民族的血管里循环起来。你记住，这是桩大事业！好比把圣杯送到某些穷乡僻壤的农舍去。我但愿有一千辆帕纳索斯号，而不是这一辆。要不是为了写我的书，我死也不撒手；可我要把自己的想法写出来，指望也把旁人鼓动起来。我看全国也找不出一个出版商肯收它！”
+“这世界不缺大文人谈文学，”他说，“可他们个个自私，个个贵族气。艾迪生（Addison）、兰姆（Lamb）、哈兹里特（Hazlitt）、爱默生（Emerson）、洛威尔（Lowell）——随你挑哪一个——他们都把爱书构想成留给少数人的珍稀而完美的奥秘——是幽闭书房里的事，好让他们夜里独自枯坐，伴一支蜡烛、一支雪茄，桌上一杯波特酒，炉边毯上一条西班牙猎犬。依我说，谁曾经走到大路旁、篱笆边，把文学送到寻常人家里去？像有人说的，送到他的营生里、心坎里？乡下走得越深，书越少、越糟。我拉着这辆罪恶堡垒颠簸了好几年，凭本·以斯拉（Ben Ezra）的骸骨起誓，我还从没在哪户农家见到过一本真正的好书（《圣经》除外），除非是我自己搁在那儿的。那些文化的翰林们——他们教过平民百姓读什么？给农民开书单、编五英尺书架，全不管用；你得亲自出门走访人家——把书送到他们手上，跟教师们谈，吓唬乡间报纸和农垦杂志的编辑，给孩子们讲故事——然后一点一点地，好书的血流才渐渐在民族的血管里循环起来。你记住，这是桩大事业！好比把圣杯送到某些穷乡僻壤的农舍去。我但愿有一千辆帕纳索斯号，而不是这一辆。要不是为了写我的书，我死也不撒手；可我要把自己的想法写出来，指望也把旁人鼓动起来。我看全国也找不出一个出版商肯收它！”
 
 ===Original===
 “Try Mr. Decameron,” I said. “He’s always been very nice to Andrew.”
@@ -1334,9 +1347,10 @@ He gazed almost wistfully across the sunny valley. In the distance I caught a gl
 “Think what it would mean,” he cried, waving an eloquent hand, “if some rich man would start a fund to equip a hundred or so wagons like this to go huckstering literature around through the rural districts. It would pay, too, once you got started. Yes, by the bones of Webster! I went to a meeting of booksellers once, at some hotel in New York, and told ’em about my scheme. They laughed at me. But I’ve had more fun toting books around in this Parnassus than I could have had in fifty years sitting in a bookstore, or teaching school, or preaching. Life’s full of savour when you go creaking along the road like this. Look at today, with the sun and the air and the silver clouds. Best of all, though, I love the rainy days. I used to pull up alongside the road, throw a rubber blanket over Peg, and Bock and I would curl up in the bunk and smoke and read. I used to read aloud to Bock: we went through *Midshipman Easy* together, and a good deal of Shakespeare. He’s a very bookish dog. We’ve seen some queer experiences in this Parnassus.”
 
 ===Chinese===
+
 “去找德卡梅隆先生试试，”我说，“他对安德鲁一向很好。”
 
-“想想看，”他挥着一只雄辩的手嚷道，“要是哪位阔佬肯设一笔基金，装备上一百来辆这样的车，到乡间各地去贩卖文学，那意味着什么。一旦办起来，这买卖还是赚钱的。真的，凭韦伯斯特（Webster）的骨头起誓！有一回我去纽约某家旅馆参加书商的聚会，跟他们讲了这计划。他们笑话我。可是我拉着这辆帕纳索斯号四处驮书，比坐五十年书店、教五十年书、布五十年道都快活。像这样吱吱呀呀走在大路上，生活满是有滋有味。瞧瞧今天，有太阳、有清风、有银亮的云。不过我最爱的还是下雨天。我常在路边停下车，给佩格披上一块胶布雨毯，我和博克就蜷在铺位上，抽烟读书。我常念书给博克听：我们一起读完了《海军候补生伊齐》（Midshipman Easy），还读了不老少莎士比亚。它是条极有书卷气的狗。我们在这辆帕纳索斯号里见过些古怪的经历。”
+“想想看，”他挥着一只雄辩的手嚷道，“要是哪位阔佬肯设一笔基金，装备上一百来辆这样的车，到乡间各地去贩卖文学，那意味着什么。一旦办起来，这买卖还是赚钱的。真的，凭韦伯斯特（Webster）的骸骨起誓！有一回我去纽约某家旅馆参加书商的聚会，跟他们讲了这计划。他们笑话我。可是我拉着这辆帕纳索斯号四处驮书，比坐五十年书店、教五十年书、布五十年道都快活。像这样吱吱呀呀走在大路上，生活满是有滋有味。瞧瞧今天，有太阳、有清风、有银亮的云。不过我最爱的还是下雨天。我常在路边停下车，给佩格披上一块胶布雨毯，我和博克就蜷在铺位上，抽烟读书。我常念书给博克听：我们一起读完了《海军候补生伊齐》（Midshipman Easy），还读了不老少莎士比亚。它是条极有书卷气的狗。我们在这辆帕纳索斯号里见过些古怪的经历。”
 
 ===Original===
 The hill road from Shelby to Port Vigor is a lonely one, as most of the farmhouses lie down in the valley. If I had known better we might have taken the longer and more populous way, but as a matter of fact I was enjoying the wide view and the solitary road lying white in the sunshine. We jogged along very pleasantly. Once more we stopped at a house where Mifflin pleaded for a chance to exercise his art. I was much amused when he succeeded in selling a copy of *Grimm’s Fairy Tales* to a shrewish spinster on the plea that she would enjoy reading the stories to her nephews and nieces who were coming to visit her.
@@ -1348,7 +1362,8 @@ A little farther on we halted by a roadside spring to give Peg a drink, and I su
 “Now I’m in for it,” I said to the Professor. “Here’s Andrew!”
 
 ===Chinese===
-从谢尔比到波特维戈的山路冷清得很，多数农舍都坐落在谷底。我若是懂事些，本可以拣那条更长、人家更多的路走，可说实话，我正享受着开阔的视野，享受那条白亮亮躺在阳光里的孤零零的路。我们一路款款而行，非常惬意。我们又在一户人家门前停了车，米夫林央告着要施展他的技艺。他居然把一本《格林童话》（Grimm’s Fairy Tales）卖给了一位泼辣的老姑娘，理由是她念亲即将上门来做客，她准会给孩子们念这些故事——瞧得我直乐。
+
+从谢尔比到波特维戈的山路冷清得很，多数农舍都坐落在谷底。我若是懂事些，本可以拣那条更长、人家更多的路走，可说实话，我正享受着开阔的视野，享受那条白亮亮躺在阳光里的孤零零的路。我们一路款款而行，非常惬意。我们又在一户人家门前停了车，米夫林央告着要施展他的技艺。他居然把一本《格林童话》（Grimm’s Fairy Tales）卖给了一位泼辣的老姑娘，理由是她的侄儿侄女即将上门来做客，她准会喜欢给孩子们念这些故事——瞧得我直乐。
 
 “老天！”他把抠来的那枚油腻腻的两毛五银币交给我，呵呵笑道，“那本书里的东西，没一样比她更‘格林’（grim，阴森）！”
 
@@ -1402,11 +1417,12 @@ Andrew paid absolutely no attention to the Professor, and I saw a slow flush tin
 “Look here, Helen,” said Andrew, “do you think I propose to have my sister careering around the state with a strolling vagabond? Upon my soul you ought to have better sense﻿—and at your age and weight! I got home yesterday and found your ridiculous note. I went to Mrs. Collins, and she knew nothing. I went to Mason’s, and found him wondering who had bilked his telephone. I suppose you did that. He had seen this freight car of yours and put me on the track. But my God! I never thought to see a woman of forty abducted by gypsies!”
 
 ===Chinese===
+
 “亲爱的先生，”米夫林说，“这桩事看着有些出格，可事实说起来简单。令妹买下了这辆车和车里的货，我一路在向她传授我那套好书传播论。您身为文人……”
 
 安德鲁对教授理都不理，我眼见一股慢慢泛起的红晕，染上了米夫林灰黄的面颊。
 
-“你听着，海伦，”安德鲁说，“你以为我会答应让妹妹跟着一个游方的流浪汉满州乱跑吗？我发誓你该更明白事理——都你这年纪和分量了！昨天我到家，看见你那张荒唐的条子。我去柯林斯（Collins）太太那儿，她一问三不知。我去梅森（Mason）家，他正纳闷谁蹭用了他的电话。我猜是你干的。他见过你这么一节货车，给我指了道。可是老天爷！我万没想到会看见一个四十岁的女人让吉卜赛人拐了跑！”
+“你听着，海伦，”安德鲁说，“你以为我会答应让妹妹跟着一个游方的流浪汉满州乱跑吗？我发誓你该更明白事理——都你这年纪和分量了！昨天我到家，看见你那张荒唐的条子。我去柯林斯（Collins）太太那儿，她一问三不知。我去梅森（Mason）家，他正纳闷谁弄坏了他的电话。我猜是你干的。他见过你这么一节货车，给我指了道。可是老天爷！我万没想到会看见一个四十岁的女人让吉卜赛人拐了跑！”
 
 ===Original===
 Mifflin was about to speak but I waved him back.
@@ -1452,11 +1468,12 @@ I tried to insert a word of protest, but matters had gone too far. The Professor
 “Look here sir,” he said, with his little red beard bristling, “your sister is over age and acting of her own free will. By the bones of the Baptist, I don’t blame her for wanting a vacation if this is the way you treat her. She is nothing to me, sir, and I am nothing to her, but I propose to be a teacher to you. Put up your hands and I’ll give you a lesson!”
 
 ===Chinese===
+
 我想插一句打圆场，可事情已经闹过了头。教授如今跟安德鲁一样火冒三丈。
 
-“凭皮尔斯·普洛曼（Piers Plowman）的骨头起誓，”他说，“我本指望见到一位文人，见到这本书的作者”——他举起《幸福与乡巴佬》——“可见我是看走眼了。我告诉你，先生，一个当着外人的面羞辱自己妹妹的男人，就像你方才干的，是头蠢牛，是个下流胚。”他把书扔过树篱，我一句话还没来得及说，他已翻过右边的车轮，绕到车厢后面去了。
+“凭皮尔斯·普洛曼（Piers Plowman）的骸骨起誓，”他说，“我本指望见到一位文人，见到这本书的作者”——他举起《幸福与乡巴佬》——“可见我是看走眼了。我告诉你，先生，一个当着外人的面羞辱自己妹妹的男人，就像你方才干的，是头蠢牛，是个下流胚。”他把书扔过树篱，我一句话还没来得及说，他已翻过右边的车轮，绕到车厢后面去了。
 
-“你听着，先生，”他说，红色小胡子根根乍起，“令妹早已成年，行事全凭自愿。凭施洗约翰的骨头起誓，你既然这么待她，她想休假，我半点不怪她。她于我什么也不是，先生，我于她也是一样，可我打算给你当一回老师。举起手来，我给你上一课！”
+“你听着，先生，”他说，红色小胡子根根乍起，“令妹早已成年，行事全凭自愿。凭施洗约翰的骸骨起誓，你既然这么待她，她想休假，我半点不怪她。她于我什么也不是，先生，我于她也是一样，可我打算给你当一回老师。举起手来，我给你上一课！”
 
 ===Original===
 This was too much for me. I believe I screamed aloud, and started to clamber from the van. But before I could do anything the two fanatics had begun to pummel each other. I saw Andrew swing savagely at Mifflin, and Mifflin hit him square on the chin. Andrew’s hat fell on the road. Peg stood placidly, and Bock made as if to grab Andrew’s leg, but I hopped out and seized him.
@@ -1502,7 +1519,8 @@ Parnassus rumbled on with its pleasant creak, and the mellow sun and sweep of th
 I finished mending the cap in high good humour.
 
 ===Chinese===
-我一路气到了家。我气这两个男人，行事像小学生。我气安德鲁蛮不讲理，可又有点佩服他这一点；我气米夫林打得安德鲁鼻子流血，可又欣赏他下手时那股气性。我气自己惹出这一切麻烦，也气帕纳索斯号。当时路边要是有一座现成的悬崖，我准会把这老古董推下去。可事已至此，只好走一步是一步。我慢慢碾上一道长坡，随后望见波特维戈卧在前方，还有海峡那一大片舒展的蓝。
+
+我一路气到了家。我气这两个男人，行事像小学生。我气安德鲁蛮不讲理，可又有点佩服他这一点；我气米夫林打得安德鲁鼻子流血，可又欣赏他下手时那股气性。我气自己惹出这一切麻烦，也气帕纳索斯号。当时路边要是有一座现成的悬崖，我准会把这老古董推下去。可事已至此，只好走一步是一步。我慢慢碾上一道长坡，随后望见波特维戈卧在前方，还有长岛海峡那一大片舒展的蓝。
 
 帕纳索斯号带着那悦耳的吱呀声隆隆前行，醇厚的阳光和浩荡的清风很快把我抚平了。我开始尝到风里的咸味，草场上空有两三只海鸥在盘旋。跟所有女人一样，我的怒气化开，转成一腔夸张的柔情，我开始在心里夸起安德鲁和米夫林两个人来。有位哥哥这样牵挂妹妹的名声和安危，多好啊！可话说回来，那干瘦的小个子教授又是多么出色！闻辱即怒，复仇何勇！他那顶荒唐的小花呢帽躺在座位上，我几乎带着伤感把它拾起来。帽子衬里磨破了，绽了口子。我从车里的手提箱中取出一只小针线包，把缰绳挂上钩子，趁着佩格一路缓行，缝起那些破绽来。想到米夫林先生在他那辆“文化大篷车”里过的古雅生活，我不觉莞尔。我想象他对着卡姆登那帮惠特曼门徒演讲的样子，不知那场风波怎么收的场。我想象他在心爱的布鲁克林，在展望公园里溜达，向凑巧遇上的人布他好书福音。他对文学那股战斗的爱，跟安德鲁静静的自得多么不同。可他们真正的相通之处又何其多！一想到米夫林方才还在朗读《幸福与乡巴佬》里的段落，赞不绝口，转眼就跟作者动起手来，打得人家鼻子流血，我就直乐。我记起本该跟安德鲁交代喂母鸡的事，还该提醒他换冬日内衣。男人到底是些没办法的可怜虫！
 
@@ -1572,9 +1590,10 @@ Port Vigor is a fascinating old town. It is built on a point jutting out into th
 He bowed very low, and before I could say a word he blew his nose violently and hurried away. I saw him carrying his valise into the station, and then he disappeared. I suppose that living alone with Andrew for all these years has unused me to the eccentricities of other people, but surely this little Redbeard was one of the strangest beings one would be likely to meet.
 
 ===Chinese===
+
 波特维戈是座迷人的老城，坐落在一处探入长岛海峡的岬角上。隐约间能望见长岛的尽头，米夫林望着它，眼睛闪闪发亮——那似乎让他离布鲁克林又近了些。几艘纵帆船正顶着劲风，沿河口抢风行驶，空气里带着一股咸津津的海腥味，好闻得很。我们径直赶到车站，教授下了车。我们取下他的旅行皮箱，把博克关进车厢里，免得狗跟着他跑。随后他站在车轮旁，摘下帽子，一时陷入了尴尬的沉默。
 
-“唉，麦吉尔小姐，”他说，“5 点有一班快车，运气好的话，今晚我就能到布鲁克林了。我哥哥的地址是阿宾登大道 600 号。你给圣哲寄明信片的时候，我希望能也给我捎一张。我会非常想念帕纳索斯号的，不过，把她留给你，胜过留给我认识的任何人。”
+“唉，麦吉尔小姐，”他说，“5 点有一班快车，运气好的话，今晚我就能到布鲁克林了。我哥哥的地址是阿宾登大道 600 号。你给圣哲寄明信片的时候，我希望也能给我捎一张。我会非常想念帕纳索斯号的，不过，把她留给你，胜过留给我认识的任何人。”
 
 他深深鞠了一躬，我还来不及说一个字，他就狠狠擤了一下鼻子，匆匆走开了。我望着他提着旅行箱进了车站，随后便不见了踪影。我想，跟安德鲁单独过了这么多年的日子，早把我过得不习惯旁人的古怪脾气了；不过说实在的，这个小红胡子，确实是人们可能碰见的最古怪的人物之一。
 
@@ -1586,11 +1605,12 @@ The twenty miles of road between Sabine Farm and Port Vigor was all familiar to 
 After the varied adventures of the last two days it was almost a relief to be alone to think things over. Here was I, Helen McGill, in a queer case indeed. Instead of being home at Sabine Farm getting supper, I was trundling along a strange road, the sole owner of a Parnassus (probably the only one in existence), a horse, and a dog, and a cartload of books on my hands. Since the morning of the day before my whole life had twisted out of its accustomed orbit. I had spent four hundred dollars of my savings; I had sold about thirteen dollars’ worth of books; I had precipitated a fight and met a philosopher. Not only that, I was dimly beginning to evolve a new philosophy of my own. And all this in order to prevent Andrew from buying a lot more books! At any rate, I had been successful in that. When he had seen Parnassus at last, he had hardly looked at her﻿—except in tones of scorn. I caught myself wondering whether the Professor would allude to the incident in his book, and hoping that he would send me a copy. But after all, why should he mention it? To him it was only one of a thousand adventures. As he had said angrily to Andrew, he was nothing to me, nor I to him. How could he realize that this was the first adventure I had had in the fifteen years I had been﻿—what was it he called it?﻿—compiling my anthology. Well, the funny little gingersnap!
 
 ===Chinese===
+
 博克在车厢里凄声哀号，我在波特维戈也全无卖书的心思。我把车赶回镇里，在一家茶室门口停下，要了一壶茶和几片吐司。等我出来，发现已经围了一小群人，一半是冲着帕纳索斯号这副怪模样来的，一半是冲着车厢里博克哀哀的叫声。看热闹的人多半疑心这套行头是巡回动物园的一部分，于是我几乎是身不由己地掀起挡帘，把博克拴到车尾，开始应付人群里种种诙谐的问题。有两三个人没等劝就买了书，我好一会儿才脱开身。末了我关上车厢，驱车离开，因为怕撞见熟人。拐上伍德布里奇路（Woodbridge Road）时，我听见了 5 点开往纽约的火车的汽笛声。
 
 萨宾农场到波特维戈之间那 20 英里路，我原本熟得很，可这回令我宽慰的是，我拐进了一片从未到过的地界。我偶尔去波士顿，总是在波特维戈上火车，乡间道路对我全然陌生。我之所以走上伍德布里奇这条路，是因为米夫林提起过一个姓普拉特（Pratt）的农夫，住在波特维戈外约 4 英里的伍德布里奇路上。显然，普拉特先生从教授手里买过好几回书，教授也答应过要再去拜访他。于是我自觉有义务伺候好一位好主顾。
 
-这两天经历了种种奇遇之后，能独自一人把事情细细想一遍，几乎算一种解脱。瞧瞧我吧，海伦·麦吉尔，处境实在离奇。本该在萨宾农场家里做晚饭的我，此刻正沿着一条陌生的路吱吱嘎嘎前行，独自拥有一座帕纳索斯号（多半是世上仅有的一座）、一匹马、一条狗，还有满满一车书压在手上。打前天早上起，我的整个人生就拧出了惯常的轨道。我花掉了积蓄里的 400 块钱；卖出了大约 13 块钱的书；惹出了一场斗殴，还结识了一位哲学家。不止如此，我还朦朦胧胧开始孕育一套自己的新哲学。而这一切，竟是为了不让安德鲁再买进一大批书！不管怎么说，这一层我算是成功了。他终于见到帕纳索斯号时，几乎没怎么看她——就算看，也是一脸的鄙夷。我发觉自己在想，教授会不会在他的书里提到这段事，还盼着他寄一本给我。可是说到底，他为什么要提呢？对他来说，这不过是千百桩奇遇里的一桩。正如他气冲冲对安德鲁说的，他于我无足轻重，我于他也一样。他哪能明白，在我这 15 年——他管这叫什么来着？——编选集的 15 年里，这是我的头一桩奇遇。唉，这块滑稽的小姜饼！
+这两天经历了种种奇遇之后，能独自一人把事情细细想一遍，几乎算一种解脱。瞧瞧我吧，海伦·麦吉尔，处境实在离奇。本该在萨宾农场家里做晚饭的我，此刻正沿着一条陌生的路吱吱嘎嘎前行，独自拥有一座帕纳索斯号（多半是世上仅有的一座）、一匹马、一条狗，还有满满一车书压在手上。打昨天早上起，我的整个人生就拧出了惯常的轨道。我花掉了积蓄里的 400 块钱；卖出了大约 13 块钱的书；惹出了一场斗殴，还结识了一位哲学家。不止如此，我还朦朦胧胧开始孕育一套自己的新哲学。而这一切，竟是为了不让安德鲁再买进一大批书！不管怎么说，这一层我算是成功了。他终于见到帕纳索斯号时，几乎没怎么看她——就算看，也是一脸的鄙夷。我发觉自己在想，教授会不会在他的书里提到这段事，还盼着他寄一本给我。可是说到底，他为什么要提呢？对他来说，这不过是千百桩奇遇里的一桩。正如他气冲冲对安德鲁说的，他于我无足轻重，我于他也一样。他哪能明白，在我这 15 年——他管这叫什么来着？——编选集的 15 年里，这是我的头一桩奇遇。唉，这块滑稽的小姜饼！
 
 ===Original===
 I kept Bock tied to the back of the van, as I was afraid he might take a notion to go in search of his master. As we jogged on, and the falling sun cast a level light across the way, I got a bit lonely. This solitary vagabonding business was a bit sudden after fifteen years of home life. The road lay close to the water and I watched the Sound grow a deeper blue and then a dull purple. I could hear the surf pounding, and on the end of Long Island a faraway lighthouse showed a ruby spark. I thought of the little gingersnap roaring toward New York on the express, and wondered whether he was travelling in a Pullman or a day coach. A Pullman chair would feel easy after that hard Parnassus seat.
@@ -1706,11 +1726,12 @@ Farmer Pratt pulled hard on his pipe. Evidently his friendship for the wandering
 “Yes, ma’am,” he went on, “that Perfessor has been a good friend to me, sure enough. We brought him an’ the boy back to the house. The boy had gone down three times an’ the Perfessor had to dive to find him. They were both purty well all in, an’ I tell you I was scared. But we got Dick around somehow﻿—rolled him on a sugar bar’l, an’ poured whiskey in him, an’ worked his arms, an’ put him in hot blankets. By and by he come to. An’ then I found that the Perfessor, gettin’ over the barbwire fence so quick (when he lit for the pond) had torn a hole in his leg you could put four fingers in. There was his trouser all stiff with blood, an’ he not sayin’ a thing. Pluckiest little runt in three states, by Judas! Well, we put *him* to bed, too, and then the Missus keeled over, an’ we put *her* to bed. Three of them, by time the Doc got here. Great old summer afternoon that was! But bless your heart, we couldn’t keep the Perfessor abed long. Next day he was out lookin’ fer his poetry books, an’ first thing you know he had us all rounded up an’ was preachin’ good literature at us like any evangelist. I guess we all fell asleep over his poetry, so then he started on readin’ that *Treasure Island* story to us, wasn’t it, Mother? By hickory, we none of us fell asleep over that. He started the kids readin’ so they been at it ever since, and Dick’s top boy at school now. Teacher says she never saw such a boy for readin’. That’s what Perfessor done for us! Well, tell us ’bout yerself, Miss McGill. Is there any good books we ought to read? I used to pine for some o’ that feller Shakespeare my father used to talk about so much, but Perfessor always ’lowed it was over my head!”
 
 ===Chinese===
+
 “孩子们在那一带的木筏子上胡闹，一转眼迪克就掉下去了，正掉进深水，就在水坝旁边。他又一点不会水。教授恰好赶着他那辆车打那儿过，听见孩子们喊。瞧他跳下车那个麻利，跟黑猩猩似的，翻过栅栏就跳进池塘，一路游过去把小子拖了回来！是了，太太，他那天实实在在救了那条命，错不了。这样的人，哪天他高兴，尽可以念诗把我念睡着。他是个十足呱呱叫的小炮仗，这位教授。”
 
 农夫普拉特深深吸了口烟斗。显然，他同这位流浪书贩的交情，是他人生里的一桩真实。
 
-“是了，太太，”他接着说，“那位教授确确实实是我的好朋友。我们把他和小子一起接回家。小子沉下去三回，教授还得潜下水去捞他。爷俩都瘫软得不成样子，不瞒你说，我是真吓着了。可我们总算把迪克救了过来——把他搁在糖桶上滚，往他嘴里灌威士忌，揉他的胳膊，再裹上热毯子。不一会儿他就缓过来了。这我才发现，教授当时翻铁丝网翻得太急（他直奔池塘那会儿），腿上豁开一个口子，塞得进四根手指。裤腿上的血冻得梆硬，他愣是一个字不提。天老爷，三个州里数得着的、最有胆气的小个子！于是我们也把他安顿上床，跟着我家婆娘又晕过去了，我们再把她抬上床。等大夫赶到，床上已经躺了三个啦。好一个了不得的夏日午后！可是老天保佑，教授在床上躺不住。第二天他就出去找他的诗集了，一转眼把我们都拢到一块儿，跟布道家似的，对我们宣讲起正经文学来。我估摸我们全叫他念诗念睡着了，他就改念那本《金银岛》的故事给我们听，是不是啊，孩子他妈？好家伙，那本书我们谁也没睡着。他领着孩子们读开了头，打那以后就没放下过，如今迪克是学校里功课最拔尖的。老师说从没见过这么能读书的孩子。这就是教授给我们的！好了，说说你自己吧，麦吉尔小姐。有什么我们该读的好书没有？我从前老惦记着我父亲念叨个不停的那个姓莎士比亚的家伙，可教授总说那超出了我的脑容量！”
+“是了，太太，”他接着说，“那位教授确确实实是我的好朋友。我们把他和小子一起接回家。小子沉下去三回，教授还得潜下水去捞他。爷俩都瘫软得不成样子，不瞒你说，我是真吓着了。可我们总算把迪克救了过来——把他搁在糖桶上滚，往他嘴里灌威士忌，揉他的胳膊，再裹上热毯子。不一会儿他就缓过来了。这我才发现，教授当时翻铁丝网翻得太急（他直奔池塘那会儿），腿上豁开一个口子，塞得进四根手指。裤腿上的血凝得梆硬，他愣是一个字不提。天老爷，三个州里数得着的、最有胆气的小个子！于是我们也把他安顿上床，跟着我家婆娘又晕过去了，我们再把她抬上床。等大夫赶到，床上已经躺了三个啦。好一个了不得的夏日午后！可是老天保佑，教授在床上躺不住。第二天他就出去找他的诗集了，一转眼把我们都拢到一块儿，跟布道家似的，对我们宣讲起正经文学来。我估摸我们全叫他念诗念睡着了，他就改念那本《金银岛》的故事给我们听，是不是啊，孩子他妈？好家伙，那本书我们谁也没睡着。他领着孩子们读开了头，打那以后就没放下过，如今迪克是学校里功课最拔尖的。老师说从没见过这么能读书的孩子。这就是教授给我们的！好了，说说你自己吧，麦吉尔小姐。有什么我们该读的好书没有？我从前老惦记着我父亲念叨个不停的那个姓莎士比亚的家伙，可教授总说那超出了我的脑容量！”
 
 ===Original===
 It gave me quite a thrill to hear all this about Mifflin. I could readily imagine the masterful little man captivating the simplehearted Pratts with his eloquence and earnestness. And the story of the mill pond had its meaning, too. Little Redbeard was no mere wandering crank﻿—he was a real man, cool and steady of brain, with the earmarks of a hero. I felt a sudden gush of warmth as I recalled his comical ways.
@@ -1834,9 +1855,10 @@ I burst out laughing, and he looked disconcerted, as I hoped he would.
 He flushed and looked very uncomfortable.
 
 ===Chinese===
+
 “你要中暑的，”我说。“给你帽子。”我从口袋里掏出来，抛给他。
 
-“多谢，”他说，从容得不得了对你说。“喏，这是你的马掌铁。公平交易！”
+“多谢，”他说，要多从容有多从容。“喏，这是你的马掌铁。公平交易！”
 
 我放声大笑，他显得很是狼狈，正中我的下怀。
 
@@ -2298,6 +2320,7 @@ I was furious. What right had Andrew to do that?
 “Nonsense!” I said. “I’m not going to let Andrew spoil my holiday. That’s always his way: if he gets an idea into his head he’s like a mule. I’ll telephone to Redfield, and then we’ll go to see the bank here.”
 
 ===Chinese===
+
 过了一阵，米夫林回来了。我猜他去理了发：无论如何，他看上去干净利落：还买了副干净领子，一条鲜亮的电蓝色飘逸领带，衬他还真挺合适。
 
 “得，”他说，“你那位圣哲要为鼻子上的那记老拳跟我算账了！我去银行兑你的支票来着。他们往雷德菲尔德挂了电话，看样子你哥哥把支票止付了。这事有点尴尬：他们怕是把我当成骗子了。”
@@ -2308,7 +2331,7 @@ I was furious. What right had Andrew to do that?
 
 “依我说，你给雷德菲尔德银行挂个电话，”他说，“撤回你哥哥的吩咐——当然喽，除非你觉得自己做错了事？我可不想占你便宜。”
 
-“胡说！”我说，“我绝不会让安德鲁毁了我们的假日。他向来这德性：脑子里一旦钻进一个念头，跟头驴似的犟。我这就给雷德菲尔德打电话，然后咱们一块儿去这边的银行。”
+“胡说！”我说，“我绝不会让安德鲁毁了我的假日。他向来这德性：脑子里一旦钻进一个念头，跟头驴似的犟。我这就给雷德菲尔德打电话，然后咱们一块儿去这边的银行。”
 
 ===Original===
 We put Parnassus up at the hotel, and I went to the telephone. I was thoroughly angry at Andrew, and tried to get him on the wire first. But Sabine Farm didn’t answer. Then I telephoned to the bank in Redfield, and got Mr. Shirley. He’s the cashier, and I know him well. I guess he recognized my voice, for he made no objection when I told him what I wanted.
@@ -2384,11 +2407,12 @@ I drove Parnassus on the ferry, and we crossed the river. I felt lost and disagr
 It didn’t take me long to discover that Parnassing all alone had lost some of its charms. I missed the Professor: missed his abrupt, direct way of saying things, and his whimsical wit. And I was annoyed by his skipping off without a word of goodbye. It didn’t seem natural. I partially appeased my irritation by stopping at a farmhouse on the other side of the river and selling a cookbook. Then I started along the road for Bath—about five miles farther on. Peg’s foot didn’t seem to bother her so I thought it would be safe to travel that far before stopping for the night. Counting up the days (with some difficulty: it seemed as though I had been away from home a month), I remembered that this was Saturday night. I thought I would stay in Bath over Sunday and get a good rest. We jogged sedately along the road, and I got out a copy of *Vanity Fair*. I was so absorbed in Becky Sharp that I wouldn’t even interrupt myself to sell books at the houses we passed. I think reading a good book makes one modest. When you see the marvellous insight into human nature which a truly great book shows, it is bound to make you feel small—like looking at the Dipper on a clear night, or seeing the winter sunrise when you go out to collect the morning eggs. And anything that makes you feel small is mighty good for you.
 
 ===Chinese===
+
 唉，我回到旅馆，被这突如其来的分别搅得心里挺不是滋味。好歹叫人宽慰的是，小个子男人的钱总算拿到了手。他多半会从布鲁克林来信，不过那封信我自然要等回农场才见得着，因为他知道的地址只有那一个。也许那一天到底也不远了：可眼下我还不想回去——安德鲁这么可恶。
 
 我赶着帕纳索斯号上了渡船，过了河。我心里空落落的，别别扭扭。连清风扑面的赶路都引不起我的兴致。博克在车厢里呜呜地哀叫，好不凄惶。
 
-没用多久我便发现，独自一个赶帕纳索斯号，乐趣已然折了几分。我想念教授：想念他说起话来那种劈头就是一句、直来直去的做派，想念他那些奇里古怪的妙语。而他竟一言不发就溜之大吉，又叫我着恼。这不合常理。我在河对岸一家农户门前停下，卖出一本烹饪书，才算把这口火气消了一半。随后我顺大道往巴斯（Bath）去——再往前约五英里。佩格的脚看样子不碍事了，我想赶这么远再歇脚，保准出不了岔子。掐着指头数日子（颇费了点劲：恍恍惚惚像离家一个月了），我才想起今晚是星期六。我打算在巴斯歇过礼拜天，好好养养精神。我们端端正正地沿路缓行，我取出一册《名利场》（*Vanity Fair*）。我一心扑在蓓基·夏普（Becky Sharp）身上，路过的人家想买书，我连自己都舍不得打断。我想，读一本好书叫人谦卑。当你看到一部真正伟大的著作对人性洞若观火，你必定自觉渺小——好比晴夜里仰望北斗，好比冬日清晨出门去捡晨蛋时看见日出。凡叫你自觉渺小的东西，对你都大有益处。
+没用多久我便发现，独自一个赶帕纳索斯号，乐趣已然折了几分。我想念教授：想念他说起话来那种劈头就是一句、直来直去的做派，想念他那些奇里古怪的妙语。而他竟一言不发就溜之大吉，又叫我着恼。这不合常理。我在河对岸一家农户门前停下，卖出一本烹饪书，才算把这口火气消了一半。随后我顺大道往巴斯（Bath）去——再往前约五英里。佩格的脚看样子不碍事了，我想赶这么远再歇脚，保准出不了岔子。掐着指头数日子（颇费了点劲：恍恍惚惚像离家一个月了），我才想起今晚是星期六。我打算在巴斯歇过礼拜天，好好养养精神。我们端端正正地沿路缓行，我取出一册《名利场》（*Vanity Fair*）。我一心扑在蓓基·夏普（Becky Sharp）身上，连打断自己去向路过的人家卖书都舍不得。我想，读一本好书叫人谦卑。当你看到一部真正伟大的著作对人性洞若观火，你必定自觉渺小——好比晴夜里仰望北斗，好比冬日清晨出门去捡晨蛋时看见日出。凡叫你自觉渺小的东西，对你都大有益处。
 
 ===Original===
 “What do you mean by a great book?” said the Professor—I mean, I imagined him saying it. It seemed to me as if I could see him sitting there, with his corncob pipe in his hand and that quizzical little face of his looking sharply at me. Somehow, talking with the Professor had made me think. He was as good as one of those Scranton correspondence courses, I do believe, and no money to pay for postage.
@@ -2426,7 +2450,8 @@ In the dining room I had noticed a huge dinner bell that stood behind the door. 
 You might have thought it was a fire alarm. Mrs. Hominy dropped her pen in horror. The colonial dames in the parlour came to life and ran into the hall like cockroaches. In a minute I had gathered quite a respectable audience. It was up to me to do the spellbinding.
 
 ===Chinese===
-如今回想这段经历，实在荒唐得很，可当时我满腔都是一种布道的热忱。我想，既然要试着卖书，不如从中找点乐子。老太太们多半窝在客厅里，织毛线的织毛线，看书的看书，打牌的打牌。吸烟室里望得见两个干瘪老头。掌柜的霍米尼太太坐在黄铜栏杆后头的账台边，拿一支鹅毛笔核账。我心想，这幢房子恐怕打沃尔特·惠特曼（Walt Whitman）写《草叶集》（*Leaves of Grass*）那年起，就没受过一回惊动。我抱着一种孤注一掷的劲头，决计给他们来点震动。
+
+如今回想这段经历，实在荒唐得很，可当时我满腔都是一种布道的热忱。我想，既然要试着卖书，不如从中找点乐子。老太太们多半窝在客厅里，织毛线的织毛线，看书的看书，打牌的打牌。掌柜的霍米尼太太坐在黄铜栏杆后头的账台边，拿一支鹅毛笔核账。我心想，这幢房子恐怕打沃尔特·惠特曼（Walt Whitman）写《草叶集》（*Leaves of Grass*）那年起，就没受过一回惊动。我抱着一种孤注一掷的劲头，决计给他们来点震动。
 
 饭厅门后立着一只硕大的开饭铃，我方才就留意到了。我踅了进去，把它拿到手。站在大厅正中，我抡圆了胳膊拼命摇起来。
 
@@ -2458,7 +2483,8 @@ And within fifteen minutes they had hitched up Peg and asked me to move on. Inde
 That was my first and only public speech.
 
 ===Chinese===
-“岂有此理！”她说，“真是岂有此理！……恕我请上别处接着讲去。本店不接待行商。”
+
+“岂有此理！”她说，“真是岂有此理！……恕我请您上别处接着讲去。本店不接待行商。”
 
 不出一刻钟，他们已套好佩格，请我上路了。说实在的，我被自己的这股热忱惊得发懵，几乎无从抗辩。迷迷糊糊之间，我已身在驼鹿旅馆（Moose Hotel），那里的人向我担保，小店专门招待买卖客。我径直回房，一挨着草垫子便睡着了。
 
@@ -2492,11 +2518,12 @@ After that I debated whether to go to church or to write letters. Finally I deci
 After writing to Andrew I thought I would send a message to the Professor. I had already written him a long letter in my mind, but somehow when I began putting it on paper a sort of awkwardness came over me. I didn’t know just how to begin. I thought how much more fun it would be if he were there himself and I could listen to him talk. And then, while I was writing the first few sentences, some of the drummers came back into the room.
 
 ===Chinese===
+
 过后我犯嘀咕，是上教堂呢，还是写信。末了我决定写信。先拿安德鲁开刀。我写道：
 
 > 亲爱的安德鲁：
 > 想想真叫人难以置信，我离开萨宾农场才不过三天。老实说，这三天里我身上发生的事，比在家三年还多。
-> 你和米夫林先生闹得不愉快，我很抱歉，不过你的心情我完全体谅。可你居然想止付我给他的那张支票，我非常生气。那轮不着你管，安德鲁。我给谢利先生挂了电话，让他传话给伍德布里奇的银行，把钱付给米夫林。米夫林先生并没有坑骗我买下帕纳索斯号。我是出于自愿买的。你要是想听实话——都怪你！我买它，是因为我怕要是我不买，你倒会把它买下来。而且从现在到感恩节，你又要出远门，把孤零零一个人撂在农场上，那种日子我不想过。所以我决意自己来干这一场。我也想瞧瞧，家里大小事全撂给一个人，你尝尝是什么滋味。我呢，也想把心事撂开一阵，自己闯荡一场。
+> 你和米夫林先生闹得不愉快，我很抱歉，不过你的心情我完全体谅。可你居然想止付我给他的那张支票，我非常生气。那轮不着你管，安德鲁。我给谢利先生挂了电话，让他传话给伍德布里奇的银行，把钱付给米夫林。米夫林先生并没有坑骗我买下帕纳索斯号。我是出于自愿买的。你要是想听实话——都怪你！我买它，是因为我怕要是我不买，你倒会把它买下来。而且从现在到感恩节，你又要出远门，把我孤零零一个人撂在农场上，那种日子我不想过。所以我决意自己来干这一场。我也想瞧瞧，家里大小事全撂给你一个人，你尝尝是什么滋味。我呢，也想把心事撂开一阵，自己闯荡一场。
 > 听着，安德鲁，这儿有几件事吩咐你：
 > 教授（我是说米夫林先生）回布鲁克林写他的书去了。很遗憾，你们俩竟在大路上像两个小流氓似的扭打了一场。他是个挺好的小个子男人，处熟了你会喜欢他的。
 > 我这个礼拜天在巴斯过：明天接着往黑斯廷斯（Hastings）去。今儿虽是礼拜天，我一上午照样卖出了五块钱的书。
@@ -2776,11 +2803,12 @@ My own brave little fighter, I thought, and flushed with pride.
 The road back to Port Vigor seemed endless. I was a little nervous, remembering the tramps in Pratt’s quarry, but with Bock sitting beside me on the seat I thought it craven to be alarmed. We rumbled gently through the darkness, between aisles of inky pines where the strip of starlight ran like a ribbon overhead, then on the rolling dunes that overlook the water. There was a moon, too, but I was mortally tired and lonely and longed only to see my little Redbeard. Peg was weary, too, and plodded slowly. It must have been midnight before we saw the red and green lights of the railway signals and I knew that Port Vigor was at hand.
 
 ===Chinese===
+
 “那辆大篷车，就是那小贩卖给您的吧？”他斜着眼问。
 
 “是，”我简短地答。
 
-“我猜，您这是回去告他吧？”他说，“嘿，那家伙可是个恶煞，这您得信我的。警长要给他上手铐，他一拳打青了警长的眼眶，下巴颏险些叫他打断。小个子里的打架好手！”
+“我猜，您这是回去告他吧？”他说，“嘿，那家伙可是个恶煞，这您得信我的。治安官要给他上手铐，他一拳打青了治安官的眼眶，下巴颏险些叫他打断。小个子里的打架好手！”
 
 我自己那位勇敢的小斗士——我想着，骄傲得脸上发热。
 
@@ -2994,7 +3022,8 @@ We had a light luncheon together there on the dunes above the Sound. By taking a
 Perhaps the best of it was that a cold drizzle of rain began to fall as we moved along the hill road. The Professor—as I still call him, by force of habit—curtained in the front of the van with a rubber sheet. Bock hopped up and curled himself aginst his master’s leg. Roger got out his corncob pipe, and I sat close to him. In the gathering gloom we plodded along, as happy a trio—or quartet, if you include fat, cheery old Peg—as any on this planet. Summer was over, and we were no longer young, but there were great things before us. I listened to the drip of the rain, and the steady creak of Parnassus on her axles. I thought of my “anthology” of loaves of bread and vowed to bake a million more if Roger wanted me to. It was after supper time when we got to Greenbriar. Roger had suggested that we take a shorter road that would have brought us through to Redfield sooner, but I begged him to go by way of Shelby and Greenbriar, just as we had come before. I did not tell him why I wanted this. And when finally we came to a halt in front of Kirby’s store at the crossroads it was raining heavily and we were ready for a rest.
 
 ===Chinese===
-也许最美妙的是，我们沿山路行进时，一阵凉丝丝的毛毛雨飘了下来。教授——我至今还这么叫他，习惯成自然——拿一块胶布把车厢前脸遮上。博克跳上车，蜷在主人腿边。罗杰取出他的玉米芯烟斗，我紧挨着他坐。渐浓的暮色里，我们一路跋涉，是这颗星球上再快活不过的三口——算上快活肥胖的老佩格，就是四口。夏天过去了，我们也不再年轻，可前程上有的是大事。我听着雨的滴答，听着帕纳索斯号车轴上均匀的吱嘎。我想起我那“面包选集”，起了誓：只要罗杰要，我就再烤上一百万个。到格林布赖尔时，已过了晚饭时分。罗杰本提议抄一条近道，能更快赶到雷德菲尔德，可我求他走谢尔比和格林布赖尔那条路，就照我们来时的走法。我没告诉他我为什么想这样。等我们终于停在十字路口柯比（Kirby）家的铺子前时，雨已经下大了，我们也正该歇息了。
+
+也许最美妙的是，我们沿山路行进时，一阵凉丝丝的毛毛雨飘了下来。教授——我至今还这么叫他，习惯成自然——拿一块胶布把车厢前脸遮上。博克跳上车，蜷在主人腿边。罗杰取出他的玉米芯烟斗，我紧挨着他坐。渐浓的暮色里，我们一路跋涉，是这颗星球上再快活不过的三口——算上快活肥胖的老佩格，就是四口。夏天过去了，我们也不再年轻，可前程上有的是大事。我听着雨的滴答，听着帕纳索斯号车轴上均匀的吱嘎。我想起我那“面包选集”，起了誓：只要罗杰要，我就再烤上一百万条。到格林布赖尔时，已过了晚饭时分。罗杰本提议抄一条近道，能更快赶到雷德菲尔德，可我求他走谢尔比和格林布赖尔那条路，就照我们来时的走法。我没告诉他我为什么想这样。等我们终于停在十字路口柯比（Kirby）家的铺子前时，雨已经下大了，我们也正该歇息了。
 
 ===Original===
 “Well, sweetheart,” said Roger, “shall we go and see what sort of rooms the hotel has?”

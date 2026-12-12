@@ -106,7 +106,7 @@ Their anger at this was slight; for the people of the marshes have tricked the t
 It was Lurulu who had thus tricked the will-o'-the-wisps, knowing well how they love to lure travellers; and, having obtained the highest hat and gravest coat he could steal, he had set out with a bait that he knew would bring them from great distances. Now that he had gathered them all on the solid land and had their promise of light and help against unicorns, which such creatures will give easily on account of the unicorns' pride, he began to lead them away to the village of Erl, slowly at first while their feet grew accustomed to the hard land; and over the fields he brought them limping to Erl.
 
 ===Chinese===
-戏弄这些鬼火的正是卢鲁鲁（Lurulu），他深知鬼火们喜爱诱引旅人；于是弄到了他能偷到的最高的帽子与最庄重的外衣，便带着一样他明知能把它们从远处引来作饵的东西出发了。如今他既已将它们尽数引到了坚实的陆地上，又得了它们以光与助猎独角兽的许诺——这类生灵因独角兽的高傲而极易许下此诺——他便开始引它们前往厄尔的村庄，起初行得缓慢，好让它们的脚渐渐习惯坚硬的陆地；越过田野，他将它们一瘸一拐地带到了厄尔。
+戏弄这些鬼火的正是卢鲁鲁，他深知鬼火们喜爱诱引旅人；于是弄到了他能偷到的最高的帽子与最庄重的外衣，便带着一样他明知能把它们从远处引来作饵的东西出发了。如今他既已将它们尽数引到了坚实的陆地上，又得了它们以光与助猎独角兽的许诺——这类生灵因独角兽的高傲而极易许下此诺——他便开始引它们前往厄尔的村庄，起初行得缓慢，好让它们的脚渐渐习惯坚硬的陆地；越过田野，他将它们一瘸一拐地带到了厄尔。
 
 ===Original===
 And now there was nothing in all the marshes that at all resembled man, and the geese came down on a huge tumult of wings. The little swift teal shot home; and all the dark air twanged with the flight of the duck.

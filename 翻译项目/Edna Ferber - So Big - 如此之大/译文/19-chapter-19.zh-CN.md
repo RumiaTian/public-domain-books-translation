@@ -130,7 +130,7 @@ North Shore hostesses vied for the honour of entertaining these notables. Paula�
 “And guess,” trilled Paula, “guess who’s coming with him, Dirk! That wonderful Roelf Pool, the French sculptor! Goguet’s going to be my guest. Pool’s going to do a bust, you know, of young Quentin Roosevelt from a photograph that Mrs. Theodore Roosevelt﻿—”
 
 ===Chinese===
-「你猜，」宝拉莺声颤颤地说，「你猜这回跟他同来的是谁，德克！那位了不起的鲁尔夫·普尔，法兰西雕塑家！戈盖要做我的客人。普尔呢，要塑一座半身像，你知道吧，照着西奥多·罗斯福太太（Mrs. Theodore Roosevelt）的一张照片，塑年轻的昆廷·罗斯福（Quentin Roosevelt）的——」
+「你猜，」宝拉莺声颤颤地说，「你猜这回跟他同来的是谁，德克！那位了不起的鲁尔夫·普尔，法兰西雕塑家！戈盖要做我的客人。普尔呢，要塑一座半身像，你知道吧，照着西奥多·罗斯福太太（Mrs. Theodore Roosevelt）的一张照片，塑年轻的昆廷·罗斯福（Quentin Roosevelt）的——」
 
 ===Original===
 “What d’you mean﻿—French sculptor! He’s no more French than I am. He was born within a couple of miles of my mother’s farm. His people were Dutch truck farmers. His father lived in High Prairie until a year ago, when he died of a stroke.”

@@ -64,10 +64,6 @@ He shrugged and gave it up.
 
 他耸了耸肩，由她去了。
 
----
-
-			
-
 ===Original===
 
 So they dined alone together, sharing a taciturn meal, and duly witnessed the drolleries of *The Gutta-Percha Girl*. Kennaston’s sleep afterward was sound and dreamless.

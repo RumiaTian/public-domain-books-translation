@@ -18,17 +18,17 @@ The seventh novel.—Isabel of Valois, being forsaken by all others, is befriend
 ===Chinese===
 遗产的故事
 
-Pour vous je suis en prison mise,
+“Pour vous je suis en prison mise,（为您我身陷囹圄，）
 
-En ceste chambre à voulte grise,
+En ceste chambre à voulte grise,（困于这灰穹石室，）
 
-Et traineray ma triste vie
+Et traineray ma triste vie（我将拖着悲苦残生，）
 
-Sans que jamais mon cueur varie,
+Sans que jamais mon cueur varie,（此心永不变易，）
 
-Car toujours seray vostre amye.
+Car toujours seray vostre amye.”（因我永远是您的爱侣。）
 
-第七则故事——瓦卢瓦的伊莎贝尔（Isabel of Valois）遭众人遗弃，一神父施以援手，此神父主要借一个孩童的天真，策划并实施了一桩值得称颂的骗局，最终以此赢得赴死之途。
+第七篇传奇。——瓦卢瓦的伊莎贝尔（Isabel of Valois）遭众人遗弃，一神父施以援手，此神父主要借一个孩童的天真，策划并实施了一桩值得称颂的骗局，最终以此赢得赴死之途。
 
 ===Original===
 In the year of grace 1399 (Nicolas begins) dwelt in a hut near Caer Dathyl in Arvon, as he had dwelt for some five years, a gaunt hermit, notoriously consecrate, whom neighboring Welshmen revered as the Blessed Evrawc. There had been a time when people called him Edward Maudelain, but this period he dared not often remember.
@@ -38,7 +38,7 @@ For though in macerations of the flesh, in fasting, and in hour-long prayers he 
 ===Chinese===
 一三九九年（尼古拉如此开始），在阿尔文（Arvon）卡尔·达西尔（Caer Dathyl）附近的一间小屋里，住着一位形容枯槁的隐士——他在此已住了约五年——此人以苦行闻名，附近的威尔士人尊称他为神圣的埃夫劳克（The Blessed Evrawc）。曾有一个时期，人们叫他爱德华·莫德莱恩（Edward Maudelain），但这段过往他不敢常常忆起。
 
-因为尽管他以肉体苦修、斋戒和长达数小时的祈祷打发日子，这位圣人却深受恶魔侵扰。他因这些恶魔而难得安眠。有时别西卜（Belphegor）会化作管家的模样进入他的小屋，低声说："阁下，倘若您依权利成为国王，今日您饮的便不是水，而是西班牙与匈牙利的美酒。"或者阿斯蒙蒂斯（Asmodeus）说："阁下，倘若您依权利成为国王，此刻您卧的便不是光秃秃的地面，而是丝绸靠垫。"
+因为尽管他以肉体苦修、斋戒和长达一小时的祈祷打发日子，这位圣人却深受恶魔侵扰。他因这些恶魔而难得安眠。有时贝尔菲戈尔（Belphegor）会化作管家的模样进入他的小屋，低声说："陛下，倘若您依权利成为国王，今日您饮的便不是水，而是西班牙与匈牙利的美酒。"或者阿斯蒙蒂斯（Asmodeus）说："陛下，倘若您依权利成为国王，此刻您卧的便不是光秃秃的地面，而是丝绸靠垫。"
 
 ===Original===
 One day in early spring, they say, the spirit called Orvendile sent the likeness of a fair woman with yellow hair and large blue eyes. She wore a massive crown which seemed too heavy for her frailness to sustain. Soft tranquil eyes had lifted from her book. "You are my cousin now, messire," this phantom had appeared to say.
@@ -128,7 +128,7 @@ And Exton spat upon the dusty floor. "Foh, they had told me I would find a king 
 ===Chinese===
 埃克斯顿朝满是灰尘的地上啐了一口。"呸，他们跟我说这里有个国王。我只发现一只喵喵叫的猫。"
 
-"那就小心他的爪子！"莫德莱恩像毒蛇一样纵身而起，扑向最近的那人，夺过他的长戟。"那就小心他的爪子，弟兄们！因为我出身于一个被诅咒的种族。现在让你们中的一些人去哀悼那个时辰吧——魔鬼的儿子为英格兰诞下了继承人！因为我们都生于冰、欲与地狱之火；古老的文献为证；我们整个种族直到终结都是反复无常、冷酷贪婪、无所畏惧的。哈，直到终结！哦，万神之神！"莫德莱恩以洪亮的声音喊道，"您岂敢让一个人在血管中早已灌满如此毒液之后，仍要他忍耐地死去？因为我缺乏像您所有圣徒那样死去的恩典——毫无肉身的自卫之击。我缺乏这份恩典，我的天父，因为即便到了最后，您赋予我的魔鬼之血仍未平息。我敢为我父亲所犯的肉身旧罪赎罪，但我必须以奥里安德（Oriander）家族应有的方式赎罪！"
+"那就小心他的爪子！"莫德莱恩像毒蛇一样纵身而起，扑向最近的那人，夺过他的长戟。"那就小心他的爪子，弟兄们！因为我出身于一个被诅咒的种族。现在让你们中的一些人去哀悼那个时刻吧——魔鬼的儿子为英格兰诞下了继承人！因为我们都生于冰、欲与地狱之火；古老的文献为证；我们整个种族直到终结都是反复无常、冷酷贪婪、无所畏惧的。哈，直到终结！哦，万神之神！"莫德莱恩以洪亮的声音喊道，"您岂敢让一个人在血管中早已灌满如此毒液之后，仍要他忍耐地死去？因为我缺乏像您所有圣徒那样死去的恩典——毫无肉身的自卫之击。我缺乏这份恩典，我的天父，因为即便到了最后，您赋予我的魔鬼之血仍未平息。我敢为我父亲所犯的肉身旧罪赎罪，但我必须以奥里安德（Oriander）家族应有的方式赎罪！"
 
 ===Original===
 Then it was he and not they who pressed to the attack. Their meeting was a bloody business, for in that dark and crowded room Maudelain raged among his nine antagonists like an angered lion among wolves.

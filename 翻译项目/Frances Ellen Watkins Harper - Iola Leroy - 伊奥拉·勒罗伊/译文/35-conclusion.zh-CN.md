@@ -186,9 +186,10 @@ Harry and Lucille are at the head of a large and flourishing school. Lucille giv
 Uncle Daniel still lingers on the shores of time, a cheery, lovable old man, loved and respected by all; a welcome guest in every home. Soon after Iola’s marriage, Robert sold out his business and moved with his mother and sister to North Carolina. He bought a large plantation near C﻿—﻿—, which he divided into small homesteads, and sold to poor but thrifty laborers, and his heart has been gladdened by their increased prosperity and progress. He has seen the one-roomed cabins change to comfortable cottages, in which cleanliness and order have supplanted the prolific causes of disease and death. Kind and generous, he often remembers Mrs. Johnson and sends her timely aid.
 
 ===Chinese===
+
 哈里和露西尔如今主持着一所规模宏大、办得红火的学校。露西尔把她日渐成熟老到的经验，倾注在她选定的事业上——她对这事业一片痴心，怎么也舍不得舍弃。借着这所学校，他们正把民众的家庭生活一级级往上托举。哈里把自己的命运同有色人种连在一起，有人为他惋惜，也有人怪他；可他知道，人生最高、最好的福分，并不取决于皮肤的颜色或头发的质地。他的报偿，就在学生们境况的改善里，就在他这份亟需有人来做的工作中所培育出的堂堂男子气概与高贵生命里。
 
-丹尼尔大叔还依然流连在时光的岸边，是个乐呵呵、招人疼爱的老人家，人人敬他爱他；无论到哪一家，都是受欢迎的客人。伊奥拉婚后不久，罗伯特把自己的生意盘了出去，带着母亲和姐姐搬到北卡罗来纳来。他在 C—— 城附近买下一座大种植园，把它划分成一块块小小的家宅地，卖给贫穷却勤俭的劳作者；眼看他们日子越过越兴旺、越走越有起色，他心里也跟着亮堂欢喜。他亲眼见到单间的小木屋变成了舒适的小农舍，清洁与条理取代了那滋生疾病与死亡的百般祸根。他心地仁厚、为人慷慨，还常常惦记着旧日的女主人约翰逊太太，及时给她捎去接济。
+丹尼尔大叔还依然流连在时光的岸边，是个乐呵呵、招人疼爱的老人家，人人敬他爱他；无论到哪一家，都是受欢迎的客人。伊奥拉婚后不久，罗伯特把自己的生意盘了出去，带着母亲和妹妹搬到北卡罗来纳来。他在 C—— 城附近买下一座大种植园，把它划分成一块块小小的家宅地，卖给贫穷却勤俭的劳作者；眼看他们日子越过越兴旺、越走越有起色，他心里也跟着亮堂欢喜。他亲眼见到单间的小木屋变成了舒适的小农舍，清洁与条理取代了那滋生疾病与死亡的百般祸根。他心地仁厚、为人慷慨，还常常惦记着旧日的女主人约翰逊太太，及时给她捎去接济。
 
 ===Original===
 Marie’s pale, spiritual face still bears traces of the beauty which was her youthful dower, but its bloom has been succeeded by an air of sweetness and dignity. Though frail in health, she is always ready to lend a helping hand wherever and whenever she can.

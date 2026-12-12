@@ -172,7 +172,7 @@ Rand looked out the window. The rain-soaked lawn of the Fleming residence ended 
 The servant looked at him seriously. "No, sir; I'm not," he replied. "I've thought about it a great deal, since it happened, sir, and I just can't believe that Mr. Fleming would have that revolver, and start working on it, without knowing that it was loaded. That just isn't possible, if you'll pardon me, sir. And I can't understand how he would have shot himself while removing the charges. The fact is, when I came up here at quarter of seven, to call him for cocktails, he had the whole thing apart and spread out in front of him." The butler thought for a moment. "I believe Mr. Dunmore had something like that in mind when he called Mr. Goode."
 
 ===Chinese===
-仆人神情郑重地望着他。「不，先生；我不信，」他答道，「自出事以来，我把这事想了又想，先生，我就是不能相信，弗莱明先生会拿着那支转轮枪动手拆弄，却不知它膛里有子弹。恕我直言，先生，这根本不可能。我也想不通，他退弹药时怎么会打中自己。事实是，七点差一刻我上楼来请他用鸡尾酒时，那支枪已被他拆了个七零八落，摊了满满一桌。管家想了想。「我相信，邓莫尔先生去请古德先生时，心里转的多少就是这样的念头。」
+仆人神情郑重地望着他。「不，先生；我不信，」他答道，「自出事以来，我把这事想了又想，先生，我就是不能相信，弗莱明先生会拿着那支转轮枪动手拆弄，却不知它膛里有子弹。恕我直言，先生，这根本不可能。我也想不通，他退弹药时怎么会打中自己。事实是，七点差一刻我上楼来请他用鸡尾酒时，那支枪已被他拆了个七零八落，摊了满满一桌。」管家想了想。「我相信，邓莫尔先生去请古德先生时，心里转的多少就是这样的念头。」
 
 ===Original===
 "Well, what happened?" Rand asked. "Did the coroner or the doctor choke on calling it an accident?"
@@ -184,7 +184,7 @@ The servant looked at him seriously. "No, sir; I'm not," he replied. "I've thoug
 "Oh no, sir; there was no trouble of any sort about that. You see, Dr. Yardman called the coroner, as soon as he arrived, but Mr. Goode was here already. He'd come over by that path you saw, to the rear of the house, and in through the garage, which was open, since Mrs. Dunmore was out with the coupé. They all talked it over for a while, and the coroner decided that there would be no need for any inquest, and the doctor wrote out the certificate. That was all there was to it."
 
 ===Chinese===
-「哦，没有，先生；那上头没起半点波澜。您瞧，雅德曼医生（Dr. Yardman）一到便报了验尸官，可那时古德先生已经在场了。他是打您刚才望见的那条小径过来的，到宅子后头，再从车库进来——车库门开着，因为邓莫尔太太开双门轿车出门去了。几位先生商量了一阵，验尸官便认定无须开庭验尸，医生开出了证明。事情就这么了结了。」
+「哦，没有，先生；那上头没起半点波澜。您瞧，亚德曼医生一到便报了验尸官，可那时古德先生已经在场了。他是打您刚才望见的那条小径过来的，到宅子后头，再从车库进来——车库门开着，因为邓莫尔太太开双门轿车出门去了。几位先生商量了一阵，验尸官便认定无须开庭验尸，医生开出了证明。事情就这么了结了。」
 
 ===Original===
 Rand looked at the section of pistol-rack devoted to Colts.
@@ -352,7 +352,7 @@ Gwinnett's eyes shifted over the rows of horizontal barrels on the walls. He was
 Rand looked at the typed and signed statement to the effect that Carl Gwinnett agreed to pay the sum of fifteen thousand dollars for the Lane Fleming pistol-collection, in its entirety, within thirty days of date. That was an average of six dollars a pistol. There had been a time, not too long ago, when a pistol-collection with an average value of six dollars, particularly one as large as the Fleming collection, had been something unusual. For one thing, arms values had increased sharply in the meantime. For another, Lane Fleming had kept his collection clean of the two-dollar items which dragged down so many collectors' average values. Except for the two-dozen-odd mysterious interlopers, there wasn't a pistol in the Fleming collection that wasn't worth at least twenty dollars, and quite a few had values expressible in three figures.
 
 ===Chinese===
-兰德看着那份打字誊清、落款署名的声明，大意谓：卡尔·格温内特同意以一万五千美元总价，于三十日内买下莱恩·弗莱明手枪收藏的全部。折算下来，平均每支枪六美元。就在不算太久之前，一支平均身价六美元的手枪收藏——尤其是弗莱明这样规模的收藏——还算得上一桩稀罕物。一来，这期间古董枪身价早已暴涨。二来，莱恩·弗莱明守住了收藏的干净，没让那些两美元一档的地摊货进来拉低均价——多少藏家的平均身价，正是被这类货色拖垮的。除开那二十几件神秘的杂牌闯入货，弗莱明收藏里没有一支枪不值二十美元上下，身价须用三位数来表示的也为数不少。
+兰德看着那份打字誊清、落款署名的声明，大意谓：卡尔·格温内特同意以一万五千美元总价，于三十日内买下莱恩·弗莱明手枪收藏的全部。折算下来，平均每支枪六美元。就在不算太久之前，一支平均身价六美元的手枪收藏——尤其是弗莱明这样规模的收藏——还算得上一桩稀罕物。一来，这期间古董枪身价早已暴涨。二来，莱恩·弗莱明守住了收藏的干净，没让那些两美元一档的地摊货进来拉低均价——多少藏家的平均身价，正是被这类货色拖垮的。除开那二十几件神秘的杂牌闯入货，弗莱明收藏里没有一支枪不值至少二十美元，身价须用三位数来表示的也为数不少。
 
 ===Original===
 "Well, your offer is duly received and filed, Mr. Gwinnett," Rand told him, folding the sheet and putting it in his pocket. "This is better than an unwitnessed verbal statement that somebody is willing to pay twenty-five thousand. I'll certainly bear you in mind."

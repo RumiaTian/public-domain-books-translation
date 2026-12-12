@@ -10,9 +10,9 @@ The child was all solicitude about her pets, and after dinner she and Merton, th
 The lima beans, as fast as the pods grew dry, or even yellow, were picked and spread in the attic. They could be shelled at our leisure on stormy winter days.
 
 ===Chinese===
-谷仓这时已经立了起来，木匠们正在上屋顶；再有两天工夫，猪圈和鸡舍也就完工了。如今锤锤都见效，我们全家都为乡下生活的计划有了这套更新更好的设备而欢欣鼓舞。工程既是包出去做的，我只要盯着把活干得扎实，也就心安了。这期间，默顿（Merton）忙着赶车，从穆德纳溪（Moodna Creek）岸边运回肥沃的泥土。我打定主意，堆制大堆大堆的堆肥，要成为我秋冬劳作中不小的一宗。这一季肥料用得得当，庄稼便显著增收；由此可见，我们致富的最好门路，就在于把地养肥。
+谷仓这时已经立了起来，木匠们正在上屋顶；再有两天工夫，猪圈和鸡舍也就完工了。如今锤锤都见效，我们全家都为乡下生活的计划有了这套更新更好的设备而欢欣鼓舞。工程既是包出去做的，我只要盯着把活干得扎实，也就心安了。这期间，默顿忙着赶车，从穆德纳溪岸边运回肥沃的泥土。我打定主意，堆制大堆大堆的堆肥，要成为我秋冬劳作中不小的一宗。这一季肥料用得得当，庄稼便显著增收；由此可见，我们致富的最好门路，就在于把地养肥。
 
-九月最后一周，夜里已经凉得叫人想到霜，我便对小耗子（Mousie）说：“我想，最好把你那些天竺葵和别的窗台花草起出来，栽进花盆或木箱。然后可以把它们摆在一棵树底下，让树替它们挡一挡轻霜。倘若霜情吃紧，把它们搬进屋也不过几分钟的事。你一夏天把它们照料得这样好，我可不想让你如今失掉它们。去把你的花卉书拿来，查一查它们过冬宜用哪种土，回头让默顿帮你弄来。”
+九月最后一周，夜里已经凉得叫人想到霜，我便对小耗子说：“我想，最好把你那些天竺葵和别的窗台花草起出来，栽进花盆或木箱。然后可以把它们摆在一棵树底下，让树替它们挡一挡轻霜。倘若霜情吃紧，把它们搬进屋也不过几分钟的事。你一夏天把它们照料得这样好，我可不想让你如今失掉它们。去把你的花卉书拿来，查一查它们过冬宜用哪种土，回头让默顿帮你弄来。”
 
 这孩子一心惦着她那些宝贝花草。饭后，她便和默顿——后者推着一辆独轮车——下到溪边，弄回好些细沙，又从林中树下取了些腐叶土。我们把这些东西同花圃里挖来的肥土细心拌匀，装进盆里箱里，护住花草的根；阳光和煦的厨房窗前那张桌子上能摆多少，就摆多少。浇透水之后，我们把它们放到一棵树下，就让它们待在那里，直到空气里透出某种凛冽的意味，提醒我们把它们搬进过冬的住所。
 
@@ -26,7 +26,7 @@ I added, however: “The evenings have grown so long that you can write for half
 During the ensuing weeks we carried out this plan partially, but after a busy day in the open air we were apt to nod over our tasks. We were both taught the soundness of the principle that brain work should precede physical exercise.
 
 ===Chinese===
-九月初，妻子便重新给小耗子、温妮（Winnie）和鲍勃西（Bobsey）上课了。既然我们离学校有段路，我们决定冬天继续让三个小的留在家里念。我觉得默顿应该尽快上学，他却苦苦求情，要求宽限到十月底，说他不肯在小琼斯（Junior）之前先开学。我们手头要做的活还很多，这孩子又一门心思想着秋天打猎，我便让了步；他答应，一旦开学，就要加倍用功。
+九月初，妻子便重新给小耗子、温妮和鲍勃西上课了。既然我们离学校有段路，我们决定冬天继续让三个小的留在家里念。我觉得默顿应该尽快上学，他却苦苦求情，要求宽限到十月底，说他不肯在小琼斯之前先开学。我们手头要做的活还很多，这孩子又一门心思想着秋天打猎，我便让了步；他答应，一旦开学，就要加倍用功。
 
 不过我又补上一句：“如今夜长得多了，晚饭后你可以写上半个钟头字，随后我们一起复习算术。这对我也一样有好处。”
 
@@ -102,7 +102,7 @@ At supper I said: “Children, picking up apples, which was such fun this evenin
 
 下午约莫五点钟，他们运回最后一趟，我对他们说：“来看看我弄到了什么。”
 
-我把他们领到猪圈，只见三头半大的猪在里面哼哼唧唧。圈既然已经备好，我便不再耽搁；听罗林斯（Rollins）说他肯出让几口猪，就买了三头，个头都够大，到十二月一日准能养成好猪肉。
+我把他们领到猪圈，只见三头半大的猪在里面哼哼唧唧。圈既然已经备好，我便不再耽搁；听罗林斯说他肯出让几口猪，就买了三头，个头都够大，到十二月一日准能养成好猪肉。
 
 孩子们欢呼着迎接这几位新客；我却说：“这样可不行。你们会把它们吓着，吓得往圈外跳。快去用车装一车落苹果来，扔给猪吃。这样的欢迎，它们才懂得，也更中意。”后来果然如此。
 
@@ -162,7 +162,7 @@ Even Bobsey laughed at the idea that this was work; but I knew that it would soo
 He laughed and, with Junior, started for the village, to get their powder and shot.
 
 ===Chinese===
-“唉，爸爸，只怕等您这些美妙的想法实现，我都熬白头了。听小琼斯说，我猜巴格利（Bagley）和他的孩子们，还有同他们相仿的人，今年冬天弄到手的猎物会比我们多，而且一枪不放。他们简直同猎物一样野，而且知道在什么地方下套子最灵。我可等不起猎物打光，也等不起您说的那种好时候到来。我指望明天至少打到够做一张野味馅饼的猎物，还要玩得痛痛快快。”
+“唉，爸爸，只怕等您这些美妙的想法实现，我都熬白头了。听小琼斯说，我猜巴格利和他的孩子们，还有同他们相仿的人，今年冬天弄到手的猎物会比我们多，而且一枪不放。他们简直同猎物一样野，而且知道在什么地方下套子最灵。我可等不起猎物打光，也等不起您说的那种好时候到来。我指望明天至少打到够做一张野味馅饼的猎物，还要玩得痛痛快快。”
 
 “巴格利家的孩子有好消息，”妻子说。“我今天到他们那边去了，几个孩子下星期一统统开学。把我们孩子穿不下的衣裳，加上巴格利太太自己买得起、做得出的那些，三个小巴格利如今的样子都满体面了。我自作主张，告诉孩子们，只要他们按部就班上学，我们就送他们漂亮的圣诞礼物。”
 
@@ -180,13 +180,13 @@ Our poultry house was now ready for use, and I said to Winnie, “Tonight we wil
 The old horse had already been established in the stable, and I resolved that the cow should come in from this time. In the afternoon I began turning over the fodder corn, and saw that a very tew more days would cure it. Although I decided not to begin the main husking until after the middle of the month, I gathered enough ears to start the pigs on the fattening process. Toward night I examined the apples, and determined to adopt old Mr. Jarmson’s plan of picking the largest and ripest at once, leaving the smaller and greener fruit to mature until the last of the month. The dark cellar was already half filled with potatoes, but the space left for such apples as we should pick was ready. From time to time when returning from the village I had brought up empty barrels; and in some of these, earlier kinds, like tall pippins and greenings, had been packed and shipped to Mr. Bogart. By his advice I had resolved to store the later varieties and those which would keep well, disposing of them gradually to the best advantage. I made up my mind that the morrow should see the beginning of our chief labor in the orchard. I had sold a number of barrels of windfalls, but they brought a price that barely repaid us. My examination of the trees now convinced me that there should be no more delay in taking off the large and fine-looking fruit.
 
 ===Chinese===
-第二天早晨，两个男孩在早饭前备好一大堆弹药便出发了；因为有一整天工夫，他们带了午饭，打算去探一探舒内芒克山（Schunemunk Mountain）。家左近的松鼠、鸟儿和兔子先留着，等哪天两个小伙子只能偷空出来几个钟头时再打。
+第二天早晨，两个男孩在早饭前备好一大堆弹药便出发了；因为有一整天工夫，他们带了午饭，打算去探一探舒内芒克山。家左近的松鼠、鸟儿和兔子先留着，等哪天两个小伙子只能偷空出来几个钟头时再打。
 
 我们的新谷仓这时已近完工，它给予妻子和我的欢愉，不亚于坚果和猎物给予孩子们的。我在仓里外走了一遍，这里补一笔、那里添一样，弄些收尾的小巧便利；同时有个漆匠给它刷上最后一道深色的廉价涂料。
 
 我们的鸡舍已经可以启用了，我对温妮说：“今晚我们把鸡捉进去。”
 
-枣红老马已经先期住进了马厩，我拿定主意，从今往后牛也进棚来养。下午我开始翻动饲料玉米，眼看再有几天就能把它晒干。虽然我决定过了月中再开始大剥玉米，还是掰下足够的玉米棒，给猪开始了催肥。天快黑时，我察看了苹果，决定照老贾姆森先生（Mr. Jarmson）的法子，立刻就摘最大最熟的，小些、青些的留着长到月底。黑黢黢的地窖里已经装了一半土豆，余下的地方正等着放我们摘下的苹果。我从村里回来时，时不时捎几只空桶上来；其中几只，已经装了“高桩皮平”“青皮”那类早熟品种，运给了博加特先生（Mr. Bogart）。依他的建议，我决意把晚熟的和耐储的品种存起来，慢慢择善价出脱。我拿定主意，明天就动手干果园里这桩主活。落果我已卖了几桶，价钱却刚够抵偿本钱。察看过树上的情形，我确信个大色鲜的苹果再不能耽搁，必须赶紧摘了。
+枣红老马已经先期住进了马厩，我拿定主意，从今往后牛也进棚来养。下午我开始翻动饲料玉米，眼看再有几天就能把它晒干。虽然我决定过了月中再开始大剥玉米，还是掰下足够的玉米棒，给猪开始了催肥。天快黑时，我察看了苹果，决定照老贾米森先生的法子，立刻就摘最大最熟的，小些、青些的留着长到月底。黑黢黢的地窖里已经装了一半土豆，余下的地方正等着放我们摘下的苹果。我从村里回来时，时不时捎几只空桶上来；其中几只，已经装了“高桩皮平”“青皮”那类早熟品种，运给了博加特先生。依他的建议，我决意把晚熟的和耐储的品种存起来，慢慢择善价出脱。我拿定主意，明天就动手干果园里这桩主活。落果我已卖了几桶，价钱却刚够抵偿本钱。察看过树上的情形，我确信个大色鲜的苹果再不能耽搁，必须赶紧摘了。
 
 ===Original===
 With the setting sun Merton and Junior arrived, scarcely able to drag their weary feet down the lane. Nevertheless their fatigue was caused by efforts entirely after their own hearts, and they declared that they had had a “splendid time.” Then they emptied their game bags. Each of the boys had a partridge, Merton one rabbit, and Junior two. Merton kept up his prestige by showing two gray squirrels to Junior’s one. Red squirrels abounded, and a few robins, brought down on the wing as the boys had promised.
@@ -326,7 +326,7 @@ These labors and the final picking of the apples brought us to the last week of 
 
 剥玉米时默顿帮着我，不过我许他把枪搁在手边，偶尔得一枪，好给苦工添点兴致。猪圈和鸡舍上方两只大箱装起金黄的玉米棒，最长最美的存进一只，另一只装那些“小棒子”，转眼就要变成猪肉。部分玉米秸捆起来，放进我们叫作“玉米秸仓”的旧屋，其余就近堆成垛。我们的牛食料自然是不愁了。
 
-这时花斑牛产的奶已不够我们家用，而饲料充足的农户留她过冬倒合算。我拿她同一个邻家农户换了一头新的奶牛，另贴了二十美元。我们全家都是喝牛奶的大户，奶油也差不多够我们自家做黄油了。
+这时花斑儿产的奶已不够我们家用，而饲料充足的农户留她过冬倒合算。我拿她同一个邻家农户换了一头新的奶牛，另贴了二十美元。我们全家都是喝牛奶的大户，奶油也差不多够我们自家做黄油了。
 
 玉米清走之后，琼斯先生把那块地深耕了一遍；随后默顿和我把我们这一带看来最有出息的几个树莓品种栽了下去，穴与穴在行内相距四英尺，行与行相距五英尺。我严格遵照果树书上的指教，把秧苗的枝条剪短到六英寸，把根埋得深深的，根上留约四英寸厚的土，每穴栽两三株。然后在每穴上面和四周的地面上撒两锹堆肥，最后用一小堆浮土把秧苗盖住。这样就能保护它们熬过冬天的严霜。
 

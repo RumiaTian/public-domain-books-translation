@@ -160,9 +160,7 @@ Prydale looked at Byner and at his fellow-detectives. Then he turned to the butl
 “Come on!” he said brusquely. “Take us there at once!” He glanced at Eldrick. “I’m beginning to see through it, Mr. Eldrick!” he whispered. “This maid’s caught Pratt for us. Let’s hope he’s still—”
 
 ===Chinese===
-“走吧！”他粗声粗气地说。“马上带我们去！”他朝埃尔德里克瞥了一眼。“我算开始看出门道了，埃尔德里克先生！”他压低嗓子说。“这女仆替咱们把普拉特逮住了。但愿他还——
-
----
+“走吧！”他粗声粗气地说。“马上带我们去！”他朝埃尔德里克瞥了一眼。“我算开始看出门道了，埃尔德里克先生！”他压低嗓子说。“这女仆替咱们把普拉特逮住了。但愿他还——”
 
 ===Original===
 But before he could say more, and just as the butler opened a door which led into a corridor at the rear of the hall, a sharp crack which was unmistakably that of a revolver, rang through the house, waking equally sharp echoes in the silent room. And at that, Nesta hurried up the stairway to her mother’s apartment, and the men, after a hurried glance at each other, ran along the corridor after the butler and the footmen.
@@ -200,8 +198,6 @@ There was but one thing for it, now. Esther Mawson had robbed him of everything 
 ===Chinese===
 如今只剩一条路了。埃丝特·莫森把他身上的文件钱财掳了个精光。可在他的后裤袋里，她留下了一支左轮手枪——普拉特带着它有些时日了，向来压着子弹。此刻，他毫不迟疑地拔出枪来，一颗子弹射穿了自己的脑袋。
 
----
-
 ===Original===
 Eldrick and Collingwood, returning to the hall from the room in which they and the detectives had found Pratt’s dead body, stood a little later in earnest conversation with Prydale, who had just come there from an interview with Esther Mawson. Nesta Mallathorpe suddenly called to them from the stairs, at the same time beckoning them to go up to her.
 
@@ -224,7 +220,7 @@ Eldrick and Collingwood exchanged glances without speaking. They followed Nesta 
 “I am sorry that you gentlemen should have been drawn into all this wretched business!” she exclaimed, as she pointed the two men to chairs. “Everything must seem very strange, and indeed have seemed so for some time. But I have been the victim of as bad a scoundrel as ever lived—I’m not going to be so hypocritical as to pretend that I’m sorry he’s dead—I’m not! I only wish he’d met his proper fate—on the scaffold. I don’t know what you may have heard, or gathered—my daughter herself, from what she tells me, has only the vaguest notions—but I wanted to tell you, Mr. Eldrick, and you, Mr. Collingwood—seeing that you’re one a solicitor and the other a barrister, that Pratt invented a most abominable plot against me, which, of course, hasn’t a word of truth in it, yet was so clever that—”
 
 ===Chinese===
-“真对不起，两位先生竟被卷进这桩糟糕透顶的事情里来！”她一面招呼两人落座，一面说道。“这一切想必显得非常离奇——老实说，此前一阵子就已经显得离奇了。可我一直是个受害的人，害我的是世上少有的恶棍——我犯不上假惺惺装作遗憾他死了——我不遗憾！我只恨他没落得他应得的下场——上绞刑架。我不知道你们听到了些什么，或是猜到了些什么——我女儿自己，听她说来，也只摸到一点影影绰绰的边——可我想告诉你们，埃尔德里克先生，还有您，科林伍德先生——既然你们一位是事务律师，一位是出庭律师——普拉特凭空编造了一个针对我的十恶不赦的阴谋，那阴谋自然没有半个字是真的，却编得那样巧，以致——
+“真对不起，两位先生竟被卷进这桩糟糕透顶的事情里来！”她一面招呼两人落座，一面说道。“这一切想必显得非常离奇——老实说，此前一阵子就已经显得离奇了。可我一直是个受害的人，害我的是世上少有的恶棍——我犯不上假惺惺装作遗憾他死了——我不遗憾！我只恨他没落得他应得的下场——上绞刑架。我不知道你们听到了些什么，或是猜到了些什么——我女儿自己，听她说来，也只摸到一点影影绰绰的边——可我想告诉你们，埃尔德里克先生，还有您，科林伍德先生——既然你们一位是事务律师，一位是出庭律师——普拉特凭空编造了一个针对我的十恶不赦的阴谋，那阴谋自然没有半个字是真的，却编得那样巧，以致——”
 
 ===Original===
 Eldrick suddenly raised his hand.
@@ -248,7 +244,7 @@ Collingwood, anxious for Nesta, was watching her closely, and now he saw her tur
 “What do you mean?—John Mallathorpe’s will!” she exclaimed. “What do I know of John Mallathorpe’s will? There never was—”
 
 ===Chinese===
-“您这是什么意思？——约翰·马拉索普的遗嘱！”她嚷道。“约翰·马拉索普的遗嘱，我知道什么？从来就没有过——
+“您这是什么意思？——约翰·马拉索普的遗嘱！”她嚷道。“约翰·马拉索普的遗嘱，我知道什么？从来就没有过——”
 
 ===Original===
 “Mrs. Mallathorpe!” interrupted Eldrick. “Don’t! I’m speaking in your interest, I tell you! There was a will! It was made on the morning of John Mallathorpe’s death. It was found by Mr. Collingwood’s late grandfather, Antony Bartle: when he died suddenly in my office, it fell into Pratt’s hands. That is the document which Pratt held over you—and not an hour ago, Esther Mawson took it from Pratt, and she gave it to you. Again I ask you—what have you done with it?”
@@ -260,7 +256,7 @@ Collingwood, anxious for Nesta, was watching her closely, and now he saw her tur
 Mrs. Mallathorpe hesitated a moment. Then she suddenly faced Eldrick with a defiant look. “Let them—let everybody—do what they like!” she exclaimed. “It’s burnt! I threw it in that fire as soon as I got it! And now—”
 
 ===Chinese===
-马拉索普太太迟疑了片刻。随后她突然带着不肯屈服的神色，直面埃尔德里克。“随他们——随他们大家——爱怎么着就怎么着！”她嚷道。“烧掉了！我一拿到手就把它扔进那炉火里了！这下——
+马拉索普太太迟疑了片刻。随后她突然带着不肯屈服的神色，直面埃尔德里克。“随他们——随他们大家——爱怎么着就怎么着！”她嚷道。“烧掉了！我一拿到手就把它扔进那炉火里了！这下——”
 
 ===Original===
 Nesta interrupted her mother.
@@ -404,7 +400,7 @@ Mrs. Mallathorpe steadied herself on the edge of the table and looked at him fi
 “Will—will they make me give up—what we’ve—saved?” she whispered.
 
 ===Chinese===
-“他们会不会——会不会叫我把——我们把攒下的——都交出去？”她低声问。
+“他们会不会——会不会叫我把——我们攒下的——都交出去？”她低声问。
 
 ===Original===
 “Mother!” said Nesta appealingly. “Don’t! Come away somewhere and let me talk to you—come!”
@@ -489,8 +485,6 @@ Eldrick and Collingwood, left alone, looked at each, other in silence for a mome
 
 ===Chinese===
 “我留下，”科林伍德说。
-
----
 
 ===Original===
 He remained for a time where Eldrick left him; at last he went down to the hall and out into the gardens. And presently Nesta came to him there, and as if with a mutual understanding they walked away into the nearer stretches of the park. Normandale had never looked more beautiful than it did that afternoon, and in the midst of a silence which up to then neither of them had cared to break, Collingwood suddenly turned to the girl who had just lost it.

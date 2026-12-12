@@ -43,11 +43,12 @@ Within this black hive to-night
  And curl forever in some far-off farmyard flower.
 
 ===Chinese===
+
 今夜，在这黑色的蜂巢里 
 
  有一百万只蜜蜂嗡嗡蜂拥； 
 
- 蜜蜂进进出出着月亮， 
+ 蜜蜂出出进进月亮， 
 
  蜜蜂逃出月亮， 
 

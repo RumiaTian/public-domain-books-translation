@@ -1,5 +1,3 @@
-## Book V The Other Part / 第五部 其中之另一
-
 ## I The Triple Game / 三重博弈
 
 ===Original===
@@ -29,9 +27,6 @@ Roxhythe smiled.
 “要牵制沙夫茨伯里，陛下还有桑德兰（Sunderland）。”
 
 “那人我信不过。”
-
----
-
 ===Original===
 
 “Nevertheless he may prove useful. And there is Halifax.”
@@ -59,9 +54,6 @@ Roxhythe smiled.
 “臣只是奇怪，陛下怎么不曾把哈利法克斯看得更仔细些。哪一派人多得势、吹得正热，他便偏要吹冷风。您会发现他同沙夫茨伯里是对着干的。”
 
 “或许是这样。你以为他会支持我？”
-
----
-
 ===Original===
 
 “If you are the losing side, Sir, yes. If you are the stronger he will not matter.”
@@ -89,9 +81,6 @@ Charles sat up.
 “那有什么要紧？只消打发到他那点儿蠢行搅不起风浪的地方去便是。”
 
 查理坐直了身子。
-
----
-
 ===Original===
 
 “I believe you are right, David. I’ll send him to Brussels.”
@@ -119,9 +108,6 @@ Charles sat up.
 “他准要大为光火。说不定还会疑心这事里有你的手笔。”
 
 “多半会的。我不放在心上。”
-
----
-
 ===Original===
 
 Charles stroked one of his dogs reflectively.
@@ -149,9 +135,6 @@ Charles stroked one of his dogs reflectively.
 “陛下，铁了心的人多着呢。您新近任用的大臣们，在这桩事上几乎众口一词。可臣想，他们中间自会生出分歧来。”
 
 “为什么？”
-
----
-
 ===Original===
 
 “They will not all want the same successor.”
@@ -179,9 +162,6 @@ Charles leaned back in his chair.
 “走着瞧吧。眼下呢，陛下，臣打算先动起来。”
 
 查理往椅背上一靠。
-
----
-
 ===Original===
 
 “I were not King without you, Davy. You’ll help me to overthrow the coming cry for exclusion?”
@@ -209,9 +189,6 @@ The King looked at him curiously for a moment.
 “臣没有想法。陛下百年之后的事，臣一概不放在心上。英格兰交给詹姆斯也好，玛丽也好，蒙茅斯也好，于臣都是一个样。要紧的只有陛下的心意。”
 
 “我身边要是多几个你这样心思的人就好了！你打算怎么办？”
-
----
-
 ===Original===
 
 Roxhythe sat down on the nearest chair.
@@ -239,9 +216,6 @@ The King’s brow contracted in bewilderment.
 “约克公爵殿下厌恶臣，这是人所共知的。这倒给臣的举动添了几分真切的颜色。到时候臣去接近沙夫茨伯里，须得十二分的小心。臣略微怕事情败露，您明白的。臣想，臣还是暗中行事为妙，免得惹陛下不快。”
 
 “我看他们未必信得过你。”
-
----
-
 ===Original===
 
 “They will undoubtedly have misgivings. But my support in the matter would be invaluable. They would count on my exerting my influence to sway you ’gainst the Duke.”
@@ -269,9 +243,6 @@ The King’s brow contracted in bewilderment.
 “臣自会一五一十说与您听。臣想，咱们那位朋友阿什利的倒台，臣或可助一臂之力。”
 
 “你这颗脑袋，什么鬼主意都转得出来，”查理承认道。“可这一注风险不小。”
-
----
-
 ===Original===
 
 “No. They can but disbelieve in me, and I do not think they will do that. They will see that if the Duke succeeds you I must fall. It is the popular belief that I work primarily for my own ends.”
@@ -298,10 +269,7 @@ Charles nodded.
 
 “我也可以把话对詹姆斯交个底……”
 
-“求陛下万万不要，陛下！他那嘴上没有把门的。何况他本就疑忌臣。他断不肯相信臣是替他出力。”
-
----
-
+“求您万万不要，陛下！他那嘴上没有把门的。何况他本就疑忌臣。他断不肯相信臣是替他出力。”
 ===Original===
 
 “I do not suppose he would. Especially if he guesses by whose advice he is sent to Brussels.”
@@ -329,9 +297,6 @@ The favourite laughed.
 “陛下原本还打算不准么？”
 
 “我并不想毁了你，大卫。”
-
----
-
 ===Original===
 
 “Why, I am ruined already. What happens after your death is no matter at all.”
@@ -343,9 +308,6 @@ The favourite laughed.
 “嗳，臣早就毁了呀。陛下身后的事，根本无关紧要。”
 
 “这个么，我想我还死不了呢，”查理心平气和地说。
-
----
-
 ===Original===
 
 After welcoming the new Parliament with wild enthusiasm, England settled down to enjoy a panic concerning Papists and Papist heirs. This panic my Lord Shaftesbury fostered lovingly. He was a brave man, but the rest of the Council were not. They hesitated at bringing in an Exclusion Bill. But they agitated with the rest.
@@ -365,9 +327,6 @@ The trouble fermented. My Lord Shaftesbury held meetings and discussions. So did
 查理认为，让议会休会才是稳妥之计。
 
 风潮愈酿愈烈。沙夫茨伯里勋爵频频集会、商议。哈利法克斯勋爵、埃塞克斯勋爵（Lord Essex），还有国务大臣威廉·坦普尔爵士（Sir William Temple），也都如是。这些集会之中，渐渐掺进了一个有魔力的名字——罗克斯海斯。
-
----
-
 ===Original===
 
 Lord Holles mentioned my lord first. He was dining with Shaftesbury.
@@ -395,9 +354,6 @@ Holles ate another nut.
 霍利斯又吃了一颗榛子。
 
 “我有由头认定，他的那位宠臣正站在他的对面。”
-
----
-
 ===Original===
 
 “Roxhythe? Impossible!”
@@ -425,9 +381,6 @@ Shaftesbury pushed back his chair, frowning.
 沙夫茨伯里把椅子往后一推，眉头紧锁。
 
 “罗克斯海斯这人，我是断断不肯信的。”
-
----
-
 ===Original===
 
 “Except when he works for himself.”
@@ -455,9 +408,6 @@ Shaftesbury sat biting his nail, his face in worried lines.
 “苗头确实极细微，这我承认。我猜想他是在为排斥案出力。”
 
 沙夫茨伯里坐着咬指甲，满脸愁纹。
-
----
-
 ===Original===
 
 “If it were so it would help the cause more than anything else.”
@@ -485,9 +435,6 @@ Shaftesbury sat biting his nail, his face in worried lines.
 “霍利斯，但愿我能拿得准这个！倘使信得过他，他便是无价之宝。他的影响实在太大了。”
 
 “何不探一探他的口风？”
-
----
-
 ===Original===
 
 “How?”
@@ -515,9 +462,6 @@ Ashley bit his nail again, irresolute.
 阿什利又咬起指甲，拿不定主意。
 
 “他若肯来——”
-
----
-
 ===Original===
 
 “Oh, he will come! He often dines with me.”
@@ -533,9 +477,6 @@ Ashley bit his nail again, irresolute.
 “我看他断不肯为哪一派出力。”
 
 “那要走着瞧。也未可知咱们那位了不起的罗克斯海斯，正有几分忐忑呢。”
-
----
-
 ===Original===
 
 Two days later Roxhythe exhibited a letter to his master.
@@ -563,9 +504,6 @@ When the servants had at last left the room, Lord Holles filled up the glasses, 
 在霍利斯勋爵府上的席间，他妙语如珠，平生所学发挥得淋漓尽致。什么话头他都谈，唯独政治一桩避而不谈；隽语妙言从舌底滔滔而出，若说惹恼了沙夫茨伯里，却也逗乐了主人。
 
 待仆人们终于退出饭厅，霍利斯勋爵把各人的杯子斟满，怀着几分不舍，把话头引向国内政务上去。他开口小心翼翼，因为阿什利再三恳求过他，在罗克斯海斯面前说话务须十二分谨慎。他往椅背上一靠，椅子微微翘了起来。
-
----
-
 ===Original===
 
 “We are all idle since our prorogation, Roxhythe﻿—and somewhat disgruntled!” He grimaced ruefully. “I should not say that to you, I suppose.”
@@ -593,9 +531,6 @@ Holles shot a look at the Earl.
 “我怎么会没兴趣？”罗克斯海斯道。“自然——这桩事其实与我无干……”他顿了一顿。
 
 霍利斯朝伯爵飞快地递了个眼色。
-
----
-
 ===Original===
 
 “Why I rather thought ye were above our discussions! But﻿—well, you are not always at one with his Grace of York, are you?”
@@ -622,10 +557,7 @@ Holles thought it as well to change the subject. He was an artist, he flattered 
 
 霍利斯觉得还是换换话题为妙。他自诩是此中妙手，少顷自会让话头滑回政治上去。不想沙夫茨伯里素来性急，劈头又把话扯回那桩头等要紧的正题，惹得他好不懊恼。
 
-“自然罗，詹姆斯一日登基，天主教徒继承人便一日跑不了。”
-
----
-
+“自然啰，詹姆斯一日登基，天主教徒继承人便一日跑不了。”
 ===Original===
 
 Roxhythe looked up quickly.
@@ -653,9 +585,6 @@ Roxhythe was gloomy.
 罗克斯海斯面色阴沉。
 
 “是啊，可玛丽一继位，便是奥兰治亲王当政。”
-
----
-
 ===Original===
 
 “True.” Holles returned Shaftesbury’s look steadily. “You do not like the thought?”
@@ -683,9 +612,6 @@ When Roxhythe had gone, Holles returned to Shaftesbury, triumphant.
 罗克斯海斯去后，霍利斯得意洋洋地回到沙夫茨伯里跟前。
 
 “我怎么说来着？”
-
----
-
 ===Original===
 
 “Yes,” agreed the Earl. “But he is not desirous of joining us. I think he still ponders.”
@@ -713,9 +639,6 @@ Holles was derisive.
 “这可难说……”沙夫茨伯里狐疑地皱起眉头。“说不定那正是他有意要让咱们这么琢磨的。”
 
 霍利斯嗤之以鼻。
-
----
-
 ===Original===
 
 “My dear Ashley! One could see that he was perturbed by his manner. Did you not think so?”
@@ -743,9 +666,6 @@ Holles was derisive.
 “他会么？你还看不出来么，他无论如何也要把詹姆斯排斥掉？公爵恨他，他心里有数。”
 
 “我可不指望他去跟国王作对。”
-
----
-
 ===Original===
 
 “Rest assured that he would never do so openly. So much the better.”
@@ -769,9 +689,6 @@ Holles was derisive.
 “自然不愿意，见鬼！可他有本事把上议院说动到那份儿上？”
 
 “我看八成有。再说，咱们若拥蒙茅斯为储，罗克斯海斯要撺掇国王毁了他，易如反掌。”
-
----
-
 ===Original===
 
 “If he became one of Temple’s party that is what he would do, of course. Well.﻿ ﻿… But I do not like it!”
@@ -783,9 +700,6 @@ Holles was derisive.
 “他若投了坦普尔那一派，自然就会这么办。也罢……可我总不喜欢！”
 
 “这事交给我！”霍利斯说。
-
----
-
 ===Original===
 
 My Lord Roxhythe repaired to Whitehall. The King went apart with him.
@@ -813,9 +727,6 @@ My Lord Roxhythe repaired to Whitehall. The King went apart with him.
 “那你呢？”
 
 “臣暗地里是坦普尔一路的——姑且说，哈利法克斯一路。也不尽然。他们对臣尚有疑心。要不了多久，臣便要归入沙夫茨伯里那一伙了。到那时，且看分晓。”
-
----
-
 ===Original===
 
 “It must be damned entertaining!” exclaimed the King.

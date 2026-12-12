@@ -219,7 +219,7 @@ Kent Pickering, who had been talking with his experts at a table apart, returned
 
 肯特·皮克林一直在旁边一张桌旁跟他的专家们商议，这时走了回来。
 
-“方案已经定出来了，将军，”他说。“这可比我想象的艰难得多。我们这些人里，似乎没有一个确切知道造那种东西都要做些什么。要知道，铀或钚裂变弹已经淘汰四百多年了。在它落伍之后很久，它一直属于保密事项，因为被更新换代并不减损它分毫致命——比如原子纪元 378 年，基督教无政府党（Christian Anarchist Party）就在布宜诺斯艾利斯拼装过一颗。后来等它解密，它又被远远抛在后面，只剩了古董价值；教科书只用泛泛数语带过。原理嘛，当然属于核科学基础的一部分；所谓『原子弹的秘密』，不过是一整套我们没有掌握、必须重新发掘出来的工程诀窍。反射层的设计，把亚临界面块轰拢到一处的化学炸药件的设计，弹壳设计，起爆装置，诸如此类。
+“方案已经定出来了，将军，”他说。“这可比我想象的艰难得多。我们这些人里，似乎没有一个确切知道造那种东西都要做些什么。要知道，铀或钚裂变弹已经淘汰四百多年了。在它落伍之后很久，它一直属于保密事项，因为被更新换代并不减损它分毫致命——比如原子纪元 378 年，基督教无政府党（Christian Anarchist Party）就在布宜诺斯艾利斯拼装过一颗。后来等它解密，它又被远远抛在后面，只剩了古董价值；教科书只用泛泛数语带过。原理嘛，当然属于核科学基础的一部分；所谓‘原子弹的秘密’，不过是一整套我们没有掌握、必须重新发掘出来的工程诀窍。反射层的设计，把亚临界质量块轰拢到一处的化学炸药件的设计，弹壳设计，起爆装置，诸如此类。
 
 ===Original===
 “The complete data on even the old Hiroshima and Nagasaki types is still in existence, of course. You can get it at places like the University of Montevideo Library, or Jan Smuts Memorial Library at Cape Town. But we don’t have it here. We’re detailing a couple of junior technicians to make a search of the library here on Gongonk Island, but we’re not optimistic. We just can’t afford to pass up any chance, even when it approaches zero-probability.”

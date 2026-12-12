@@ -70,7 +70,7 @@ He sat down, and we exchanged a few more remarks on the weather and the crops, i
 
 「您是来牧师家小住的？」他一会儿便问道。
 
-「我是来拜访他的。」我含糊其辞地答道，
+「我是来拜访他的。」我含糊其辞地答道。
 
 ===Original===
 “I understand Miss Holland’s here too,” said he, with an extra twinkle in his eye.
@@ -88,7 +88,7 @@ I knew, of course, that he must mean Eileen, and I must confess that I was devou
 
 「她在。」我说，「您认识她？」
 
-「认识？她是从我家的家庭教师！她把那样撂下我拔腿就走的事当笑话讲给您听过没有？」
+「认识？她是从前我家的家庭教师！她把那样撂下我拔腿就走的事当笑话讲给您听过没有？」
 
 ===Original===
 It flashed across my mind that it might seem odd if I were to admit that “Miss Holland” had said nothing about this mysterious adventure.
@@ -232,7 +232,7 @@ Again I gave it up.
 
 「您是说，」我质问道，「您当真有握霍兰——呃——霍兰德小姐手的习惯？」
 
-「哦，那倒不怕。那套把戏我早玩不动了。只是克雷格太太顶讲究言谈举止、最忌她所谓的『俗气』，这样的玩笑百发百中。拿家庭教师编的谜语，我回回都能逗着她。这会儿正好有一条——漂亮的的家庭女教师像什么——」
+「哦，那倒不怕。那套把戏我早玩不动了。只是克雷格太太顶讲究言谈举止、最忌她所谓的『俗气』，这样的玩笑百发百中。拿家庭教师编的谜语，我回回都能逗着她。这会儿正好有一条——漂亮的家庭女教师像什么——」
 
 ===Original===
 In spite of the need for caution, my impatience was fast overcoming me.

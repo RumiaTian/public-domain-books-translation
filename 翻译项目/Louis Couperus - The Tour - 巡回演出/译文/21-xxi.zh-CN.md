@@ -76,19 +76,18 @@ When Lucius looked up, he was alone with the old high-priest:
 And he bowed his head towards the priest’s open palms.
 
 ===Chinese===
+
 那位住在奈斯（Neith）洞窟里的犹太先知，或许已经见到了新的神、雅赫维（Jahve）之子，一连许多时日头戴光冠。而在这里，在他倾颓圣所的宏阔之中，卢基乌斯目睹的是一位被遗忘之神的黯淡——然而许多世纪以前，马其顿的亚历山大曾穿越旋风与沙暴来寻他。
 
 卢基乌斯抬起头来时，身边只剩老祭司一人：
 
-“神父，”他跪着说，“我想知道真理。我想知道，我相信是真理的东西——那一个又一个神谕启示给我的东西——在朱庇特·阿蒙-拉看来，是否真是真理。”
+“圣父，”他跪着说，“我想知道真理。我想知道，我相信是真理的东西——那一个又一个神谕启示给我的东西——在朱庇特·阿蒙-拉看来，是否真是真理。”
 
 “我的孩子，”祭司说，“真理要经过沉思，经过观想与虔诚的祈祷，经过昼夜与神明相通，才会显现。我愿做你的中介。只要你心怀诚信，你便会知道你想知道的一切。”
 
-“神父，”卢基乌斯说，“我这颗满载忧患、痛苦与疑惑的头颅，就交付在你神圣的手中了。”
+“圣父，”卢基乌斯说，“我这颗满载忧患、痛苦与疑惑的头颅，就交付在你神圣的手中了。”
 
 于是他向祭司摊开的双手俯下了头。
-
----
 
 ===Original===
 He remained five days and nights together with the priest. In the temple, the golden shadows of the day changed into the blue shadows of the night and the glittering of the sun into the flickering of the lamps. There was prayer and fasting and the touch of soul to soul.

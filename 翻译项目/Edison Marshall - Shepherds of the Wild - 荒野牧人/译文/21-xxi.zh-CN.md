@@ -64,7 +64,7 @@ But at that instant Spot﻿—the yearling ram that had led the domestic flock�
 ===Chinese===
 然而这一幕只能再持续片刻。就在此刻，那头老公羊已经开始起疑。火光投下一层淡淡的红晕，盘羊正满腹狐疑地打量着它。空气里还有陌生的气味：一种隐隐约约像是夜嗥留下的，另一种，则是比尔·埃尔金斯来赶回它的母羊时它领教过的。它悄然转身，开始悄悄溜走。
 
-可就在这一瞬，斑点——那头带领家羊群的一岁公羊——向前跃出，像流星掠过天空。它认得这个从山间堡寨下来的族类。他们属于它那失落的故土，而此刻，他们正要回向它梦中所见的那片峭岩。休看见这个动静，在深深的惊叹里倒抽了一口气，一跃而起。牧羊犬吠叫起来，绕着羊群的侧翼奔逐。
+可就在这一瞬，斑点——那头带领家羊群的一岁公羊——向前跃出，像流星掠过天空。它认得这个从山间堡寨下来的族类。他们属于它那失落的土地，而此刻，他们正要回向它梦中所见的那片峭岩。休看见这个动静，在深深的惊叹里倒抽了一口气，一跃而起。牧羊犬吠叫起来，绕着羊群的侧翼奔逐。
 
 ===Original===
 Hugh cried out. Swept with wonder and tingling in every nerve, he couldn’t suppress the utterance. He saw old Argali pause with lowered horns as Spot raced toward him. His little flock stood statuesque for a single instant, as if they were waiting for him to join them. These were Spot’s people: in the moonlight there was no difference between them and the other bighorn yearlings. Hugh understood now why Spot had differed from the domestic sheep. And Shep raced﻿—jealous as ever for the integrity of the flock﻿—to cut off Spot’s flight.
@@ -76,6 +76,6 @@ And for the first time in his career with the sheep Hugh broke his trust. His bu
 ===Chinese===
 休喊出了声。他被惊叹裹挟，每一根神经都在震颤，怎么也抑制不住这一声喊。他看见斑点向老盘羊奔去时，老盘羊垂下双角，停住了步。它那一小群羊如雕像般伫立了一瞬，仿佛正在等它上前合群。这些才是斑点的族人：月光底下，它们同别的一岁大角羊毫无二致。休此刻才明白，斑点为什么一直与家羊不同。而谢普飞奔起来——一如既往地守护着羊群的完聚——要去截断斑点的逃路。
 
-而在牧羊的生涯里，休头一回背弃了自己的职守。他的本分，原也是把羊群拢在一处，帮着牧羊犬围拢那些贪玩离群与走散的羊。可他自己性灵的召唤却另有吩咐。他已经为自己寻回了故土，回到了他失落的疆土；那么，这头带领过羊群的大角羊，难道就该被剥夺同样的权利吗？斑点的位置，在粗粝的峭岩和高处的羊径上，在扫荡的风雪、绝壁与落日的红晖里，而不是在家羊群里低头啃草。他知道，爱丽丝会懂的。
+而在牧羊的生涯里，休头一回背弃了自己的职守。他的本分，原也是把羊群拢在一处，帮着牧羊犬围拢那些贪玩离群与走散的羊。可他自己性灵的召唤却另有吩咐。他已经为自己寻回了故土，回到了他失落的土地；那么，这头带领过羊群的大角羊，难道就该被剥夺同样的权利吗？斑点的位置，在粗粝的峭岩和高处的羊径上，在扫荡的风雪、绝壁与落日的红晖里，而不是在家羊群里低头啃草。他知道，爱丽丝会懂的。
 
 「回来，谢普。」他向静谧里唤道。狗转过身，迟疑了一下，随即——到底是忠仆——小跑着回来了。斑点追上了那群羊，森林在它身后合拢。这头大角羊公羊，终于得回了他的承袭。

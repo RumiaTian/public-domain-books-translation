@@ -1,4 +1,4 @@
-## X
+## X / 第十章
 
 ===Original===
 Arcot looked speculatively at the star field in the great broad window before him. "We'll want to find another G-0 sun, naturally, but I don't think we ought to go directly from here. If we did, we'd have to do a lot of backtracking to get back to this dead star. I suggest we go back to the edge of this galaxy, taking pictures on the way out, so that any future investigators can come in directly. It'll only take a few hours."
@@ -20,7 +20,7 @@ Then out to the edge of the galaxy they went, out toward their own universe.
 ===Chinese===
 阿科特拨动红色开关，飞船以半速飞射而去。他们看着白矮星的绿色影像逐渐变暗，随后突然亮了起来——因为他们的速度超过了五百年前从那颗恒星发出的光。
 
-他们停下来拍更多照片，以便标记航路。每隔一光年就停一次，直到那颗恒星变成一个暗淡的光点，几乎淹没在周围无数星辰之中。
+他们停下来拍更多照片，以便标记航路。每隔一光世纪（一百光年）就停一次，直到那颗恒星变成一个暗淡的光点，几乎淹没在周围无数星辰之中。
 
 然后他们向银河系边缘飞去，朝着自己的宇宙前进。
 
@@ -280,7 +280,7 @@ Fuller whispered to Morey out of the corner of his sagging mouth. "What on Earth
 "It's a dead white dwarf—a 'black dwarf', you might say," Morey replied. "As the density of such matter increases, the volume of the star depends less and less on its temperature. In a dwarf with the mass of the sun, the temperature effect is negligible; it's the action of the forces within the electron-nucleon gas which makes up the star that reigns supreme.
 
 ===Chinese===
-"那是一颗死去的白矮星——或者说'黑矮星'，"莫里答道。"随着这类物质密度的增加，恒星的体积越来越不取决于温度。在一颗质量与太阳相当的矮星中，温度效应可以忽略不决；起主导作用的是构成恒星的电子-核子气体内部的力。
+"那是一颗死去的白矮星——或者说'黑矮星'，"莫里答道。"随着这类物质密度的增加，恒星的体积越来越不取决于温度。在一颗质量与太阳相当的矮星中，温度效应可以忽略不计；起主导作用的是构成恒星的电子-核子气体内部的力。
 
 ===Original===
 "It's been shown that if a white dwarf—or a black one—is increased in mass, it begins to decrease sharply in volume after a certain point is reached. In fact, no *cold* star can exist with a volume greater than about one and a half times the mass of the sun—as the mass increases and the pressure goes up, the star shrinks in volume because of the degenerate matter in it. At a little better than 1.4 times the mass of the sun—our sun, I mean: Old Sol—the star would theoretically collapse to a point.
@@ -309,7 +309,7 @@ And when they finally did, Wade looked at the sky above them and shouted: "Say, 
 轨道稳定后，韦德仰望天空喊道："嘿，快看！那些条纹是什么？"
 
 ===Original===
-Arcing up from the surface of the dull red plain below them and going over the ship, were several dim streaks of light across the sky. One of them was brighter than the rest, a bright white streak. The streaks didn't move; they seemed to have been painted on the sky overhead, glowing bands of unwavering稳定 light.
+Arcing up from the surface of the dull red plain below them and going over the ship, were several dim streaks of light across the sky. One of them was brighter than the rest, a bright white streak. The streaks didn't move; they seemed to have been painted on the sky overhead, glowing bands of unwavering light.
 
 ===Chinese===
 从下方暗红色平原的表面弧形升起，越过飞船上方，天空中有几道暗淡的光带。其中一道比其他的更亮，是一条明亮的白色光带。这些光带并不移动；它们仿佛被画在头顶的天空上，是恒定发光的稳定光带。

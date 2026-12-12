@@ -27,11 +27,14 @@ Dost thou not, simple Palmer, know,
 
 The sole and beautiful inmate of the isle, though disturbed at the appearance of her worshippers, soon recovered her tranquillity. She could not be conscious of fear, for nothing of that world in which she lived had ever borne a hostile appearance to her. The sun and the shade﻿—the flowers and foliage﻿—the tamarinds and figs that prolonged her delightful existence﻿—the water that she drank, wondering at the beautiful being who seemed to drink whenever she did﻿—the peacocks, who spread out their rich and radiant plumage the moment they beheld her﻿—and the loxia, who perched on her shoulder and hand as she walked, and answered her sweet voice with imitative chirpings﻿—all these were her friends, and she knew none but these.
 ===Chinese===
+
 敢问此佳节究竟献予哪位圣徒，
 
 献予哪位殉道者，或哪位灿烂天使，
 
-竟教尔等今日装束得这般鲜丽？
+竟将这神圣的日子奉于他们，
+
+教尔等今日装束得这般鲜丽？
 
 朴拙的朝圣客呀，难道你不知晓
 
@@ -41,7 +44,7 @@ The sole and beautiful inmate of the isle, though disturbed at the appearance of
 
 只为那一年之中最明媚的时节。
 
-> 斯特拉特《昆胡堂》
+——斯特拉特《昆胡堂》
 
 这座小岛上唯一的美丽住客，虽因信徒们的出现而心生微澜，却很快便恢复了平静。她不懂得何为恐惧，因为她所栖居的那个世界里，从未有任何事物向她显露过半分敌意。阳光与树荫——鲜花与绿叶——维系着她这般惬意生计的罗望子与无花果——她掬饮的清泉（喝水时她总惊奇于水里那个每逢她饮水便也跟着饮水的美丽身影）——一见她便立即开屏展示华美灿烂羽翎的孔雀——还有她散步时停在肩头和手上、以学舌般的啁啾应和她甜美嗓音的交嘴雀——这一切全都是她的朋友，除此以外，她再不认得旁人。
 
@@ -50,7 +53,8 @@ The human forms that sometimes approached the island, caused her a slight emotio
 
 When a northwester, as it is termed, visited the island, with all its terrific accompaniments of midnight darkness, clouds of suffocating dust, and thunders like the trumpet of doom, she stood amid the leafy colonnades of the banyan-tree, ignorant of her danger, watching the cowering wings and drooping heads of the birds, and the ludicrous terror of the monkies, as they skipt from branch to branch with their young. When the lightning struck a tree, she gazed as a child would on a firework played off for its amusement; but the next day she wept, when she saw the leaves would no longer grow on the blasted trunk. When the rains descended in torrents, the ruins of the pagoda afforded her a shelter; and she sat listening to the rushing of the mighty waters, and the murmurs of the troubled deep, till her soul took its colour from the sombrous and magnificent imagery around her, and she believed herself precipitated to earth with the deluge﻿—borne downward, like a leaf, by a cataract﻿—engulfed in the depths of the ocean﻿—rising again to light on the swell of the enormous billows, as if she were heaved on the back of a whale﻿—deafened with the roar﻿—giddy with the rush﻿—till terror and delight embraced in that fearful exercise of imagination. So she lived like a flower amid sun and storm, blooming in the light, and bending to the shower, and drawing the elements of her sweet and wild existence from both. And both seemed to mingle their influences kindly for her, as if she was a thing that nature loved, even in her angry mood, and gave a commission to the storm to nurture her, and to the deluge to spare the ark of her innocence, as it floated over the waters. This existence of felicity, half physical, half imaginative, but neither intellectual or impassioned, had continued till the seventeenth year of this beautiful and mild being, when a circumstance occurred that changed its hue forever.
 ===Chinese===
-那些偶尔驶近小岛的人形，也曾叫她微微动容；不过那与其说是惊慌，不如说是好奇；加之他们举止间流露着那般敬畏与温顺，献上的又是她最喜爱的鲜花，来访时又是那样静谧安详，她见了便毫无抵触，只是在他们摇桨离去时暗自纳罕：他们怎么能在水面上安然前行？还有这等肤色黝黑、容貌并不动人的生灵，又怎么会*长在*他们当作居所特产献给她的那些美丽花朵之间？人们或许会以为，风雨雷电曾在她脑海中印下过某些可怖的念头；然而在她所栖居的气候里，这些天象周而复始、颇有常度，对于一个早已视之为如同昼夜交替般寻常的人——一个已不记得初次见它们时的惊骇印象，更重要的是，从未听过*旁人*对它们流露出半点恐惧的人（或许，这才是大多数人心中恐惧的原始根源）——它们便早已褪去了可怖之处。痛苦她从未尝过——死亡她更是毫不知情——她又怎会懂得什么是恐惧呢？
+
+那些偶尔驶近小岛的人形，也曾叫她微微动容；不过那与其说是惊慌，不如说是好奇；加之他们举止间流露着那般敬畏与温顺，献上的又是她最喜爱的鲜花，来访时又是那样静谧安详，她见了便毫无抵触，只是在他们摇桨离去时暗自纳罕：他们怎么能在水面上安然前行？还有这等肤色黝黑、容貌并不动人的生灵，又怎么会长在他们当作居所特产献给她的那些美丽花朵之间？人们或许会以为，风雨雷电曾在她脑海中印下过某些可怖的念头；然而在她所栖居的气候里，这些天象周而复始、颇有常度，对于一个早已视之为如同昼夜交替般寻常的人——一个已不记得初次见它们时的惊骇印象，更重要的是，从未听过旁人对它们流露出半点恐惧的人（或许，这才是大多数人心中恐惧的原始根源）——它们便早已褪去了可怖之处。痛苦她从未尝过——死亡她更是毫不知情——她又怎会懂得什么是恐惧呢？
 
 每逢俗称「西北狂风」的暴风袭岛，带着子夜般的漆黑、令人窒息的漫天尘雾，以及末日号角般的雷霆，她便站在榕树那枝叶交织的柱廊下，浑然不知身处险境，只管看那些飞鸟瑟缩着翅膀、垂下头颅，看猴子们抱着幼崽在枝头跳来跳去的那副滑稽惊惶模样。闪电劈中大树时，她凝望着，宛如孩童观赏专供自己消遣的焰火；可到了次日，见那焦黑的树干上再也长不出绿叶，她便哭了。倾盆大雨降下时，宝塔的废墟成了她的庇护所；她坐在里面倾听巨浪的奔腾与狂躁深海的咆哮，直到灵魂也染上了四周阴郁而壮丽的意象色彩，仿佛自己正随洪水倾泻坠向大地——像一片树叶般被瀑布卷向下游——吞没在深海之中——又随巨浪的涌起重新浮出水面重见天日，宛如被托举在鲸背之上——被轰鸣震聋——被奔流弄得晕眩——直到惊惧与狂喜在那场惊心动魄的想象驰骋中紧紧相拥。她就这样如同一朵花般活在阳光与风暴之中，迎着光明绽放，顺着骤雨俯仰，从两者之中汲取着她那甜美而野性的生命养分。而阳光与风暴似乎也都在善意地交融滋养着她，仿佛她是大自然即便在盛怒之下依然疼爱的造物，特命风暴去哺育她，命洪水在滔天巨浪之上护佑她那艘纯真无邪的方舟。这般半属感官、半属想象、既非理智也非激情的幸福生活，一直延续到这位美丽温良的生灵十七岁那年，直到一件事发生，永远改变了她生命的底色。
 
@@ -59,9 +63,10 @@ On the evening of the day after the Indians had departed, Immalee, for that was 
 
 The stranger approached, and the beautiful vision approached also, but not like a European female with low and graceful bendings, still less like an Indian girl with her low salaams, but like a young fawn, all animation, timidity, confidence, and cowardice, expressed in almost a single action. She sprung from the sands﻿—ran to her favourite tree;﻿—returned again with her guard of peacocks, who expanded their superb trains with a kind of instinctive motion, as if they felt the danger that menaced their protectress, and, clapping her hands with exultation, seemed to invite them to share in the delight she felt in gazing at the *new flower that had grown in the sand*.
 ===Chinese===
+
 印度人离去的次日傍晚，伊玛莉——这正是她的信徒们为她取的名字——正站在岸边，忽见一个生灵朝她走来，与她平生所见截然不同。他脸庞与双手的肤色，比起她平日看惯的那些人，更接近她自己的肤色；然而他身上那套欧式衣衫，方正笨拙、毫无轮廓，臀部周围还鼓出一块丑陋的凸起（那正是 1680 年代的风尚），叫她心里涌起一种夹杂着可笑、厌恶与惊奇的复杂滋味，而她那张美丽的脸庞只能以一抹微笑来表露这一切——那微笑仿佛「本就生在脸上」，连惊诧也无法将它驱散。
 
-陌生人走近了，那美丽的幻影也迎了上去；她既不像欧洲女子那样施着低垂优雅的屈膝礼，更不像印度姑娘那样行着低首抚额的敬礼，倒像一头小鹿，把活泼、羞怯、信赖与胆小几乎全融在同一个动作里。她从沙滩上轻跃而起——跑向她最心爱的那棵树；——又带着她的孔雀护卫队折返回来；那些孔雀仿佛本能地察觉了正逼近它们女保护者的凶险，纷纷展开华丽绝伦的尾屏；她欢欣地拍着手，仿佛在邀它们一同分享她凝视这朵*沙地上新长出来的花*时的满心欢喜。
+陌生人走近了，那美丽的幻影也迎了上去；她既不像欧洲女子那样施着低垂优雅的屈膝礼，更不像印度姑娘那样行着低首抚额的敬礼，倒像一头小鹿，把活泼、羞怯、信赖与胆小几乎全融在同一个动作里。她从沙滩上轻跃而起——跑向她最心爱的那棵树；——又带着她的孔雀护卫队折返回来；那些孔雀仿佛本能地察觉了正逼近它们女保护者的凶险，纷纷展开华丽绝伦的尾屏；她欢欣地拍着手，仿佛在邀它们一同分享她凝视这朵沙地上新长出来的花时的满心欢喜。
 
 ===Original===
 The stranger advanced, and, to Immalee’s utter astonishment, addressed her in the language which she herself had retained some words of since her infancy, and had endeavoured in vain to make her peacocks, parrots, and loxias, answer her in corresponding sounds. But her language, from want of practice, had become so limited, that she was delighted to hear its most unmeaning sounds uttered by human lips; and when he said, according to the form of the times, “How do you, fair maid?” she answered, “God made me,” from the words of the Christian Catechism that had been breathed into her infant lip.
@@ -184,13 +189,14 @@ Immalee paused aghast at this enumeration, and could only falter out, that where
 
 This led to a discussion, which Immalee’s impregnable innocence, though combined with ardent curiosity and quick apprehension, rendered perfectly harmless to her. Her playful and desultory answers﻿—her restless eccentricity of imagination﻿—her keen and piercing, though ill-poised intellectual weapons﻿—and, above all, her instinctive and unfailing *tact* in matters of right and wrong, formed altogether an array that discomfited and baffled the tempter more than if he had been compelled to encounter half the “wranglers” of the European academies of that day. In the logic of the schools he was well-versed, but in this logic of the heart and of nature, he was “ignorance itself.” It is said, that the “aweless lion” crouches before “a maid in the pride of her purity.”
 ===Chinese===
-伊玛莉被这一连串列举吓得呆住了，只得结结巴巴地说，无论她走到哪里，都会把自己的鲜花与阳光带给健康的人们，大家都可以坐在她那棵罗望子的树荫底下。至于疾病与死亡，她早看惯了花朵枯萎，死得那样自然而美丽。「而且兴许，」她沉吟片刻补充道，「正如我常常见到花儿谢了之后依然留有芳馨，兴许在躯壳凋零之后，*会思想的那部分*也依然活着，这念头真叫人欢喜。」至于情欲，她说自己一无所知，对一种自己毫无意识的祸患也开不出什么药方。她见过花朵随季节枯萎，却怎么也想不通花朵为什么要自己毁灭自己。
+
+伊玛莉被这一连串列举吓得呆住了，只得结结巴巴地说，无论她走到哪里，都会把自己的鲜花与阳光带给健康的人们，大家都可以坐在她那棵罗望子的树荫底下。至于疾病与死亡，她早看惯了花朵枯萎，死得那样自然而美丽。「而且兴许，」她沉吟片刻补充道，「正如我常常见到花儿谢了之后依然留有芳馨，兴许在躯壳凋零之后，会思想的那部分也依然活着，这念头真叫人欢喜。」至于情欲，她说自己一无所知，对一种自己毫无意识的祸患也开不出什么药方。她见过花朵随季节枯萎，却怎么也想不通花朵为什么要自己毁灭自己。
 
 「难道你从未在花朵里见过蛀虫么？」陌生人带着堕落者的诡辩说道。
 
 「见过，」伊玛莉答道，「可蛀虫并不是花朵自己长出来的；花儿自己的叶子绝不会伤害自己。」
 
-这番话引出了一场辩论，而伊玛莉那固若金汤的纯真——虽则带着炽热的好奇心与敏锐的领悟力——却使她安然无恙、丝毫未受毒害。她那俏皮跳跃的回答——她奇思泉涌、天马行空的想象——她虽未受过训练却犀利透辟的思辨锋芒——尤其是她在是非曲直上那份本能而从不失准的*直觉*——这一切合起来组成了一座严阵，把这位诱惑者弄得窘迫挫败，简直比逼他迎战当时欧洲各大学府半数顶尖的「高材辩士」还要狼狈。学院派的逻辑他固然烂熟于胸，可在这心灵与自然的逻辑面前，他却成了「无知本身」。古语有云，「无畏的雄狮」在「圣洁傲立的处女」面前也会伏首低眉。
+这番话引出了一场辩论，而伊玛莉那固若金汤的纯真——虽则带着炽热的好奇心与敏锐的领悟力——却使她安然无恙、丝毫未受毒害。她那俏皮跳跃的回答——她奇思泉涌、天马行空的想象——她虽未受过训练却犀利透辟的思辨锋芒——尤其是她在是非曲直上那份本能而从不失准的直觉——这一切合起来组成了一座严阵，把这位诱惑者弄得窘迫挫败，简直比逼他迎战当时欧洲各大学府半数顶尖的「高材辩士」还要狼狈。学院派的逻辑他固然烂熟于胸，可在这心灵与自然的逻辑面前，他却成了「无知本身」。古语有云，「无畏的雄狮」在「圣洁傲立的处女」面前也会伏首低眉。
 
 ===Original===
 The tempter was departing gloomily, when he saw tears start from the bright eyes of Immalee, and caught a wild and dark omen from her innocent grief. “And you weep, Immalee?”
@@ -219,6 +225,7 @@ The tempter was departing gloomily, when he saw tears start from the bright eyes
 
 The stranger answered only, “We shall meet again.” Twice, as he parted, he threw a glance at the beautiful and isolated being; a lingering of humanity trembled round his heart﻿—but he tore the withered rose from his bosom, and to the waved arm and angel-smile of Immalee, he answered, “We shall meet again.”
 ===Chinese===
+
 诱惑者正要阴沉着脸离去，却见伊玛莉明亮的双眸中滚出泪珠，他从这纯真的哀伤里捕捉到了一个狂野而阴暗的预兆。「你哭了，伊玛莉？」
 
 「是的，」这美丽的生灵说道，「每逢看见太阳落进云堆里，我总是要哭的；而你，我心中的太阳，也要沉进黑暗里去了么？你还会再升起来么？你会么？」说话间，她带着纯粹无邪的优雅信赖，将红润甜美的双唇贴在他手上。「你会么？你若不回来，我再也不会喜欢我的玫瑰和孔雀了，因为它们不能像你这样对我说话，我也不能分给它们半个念头，可你能给我许多念头。啊，我真想多知道些关于你来的那个『受苦的世界』的事；我相信你是从那里来的，因为在见到你之前，我从未感受过不是快乐的痛苦；可如今，一想到你不会再回来，我满心全都是痛苦。」
@@ -229,17 +236,17 @@ The stranger answered only, “We shall meet again.” Twice, as he parted, he t
 
 「啊，会的——啊，一定的。」
 
-「可你干嘛把同样的话说两遍呢；*你说一遍*就够啦。」
+「可你干嘛把同样的话说两遍呢；你说一遍就够啦。」
 
 「好吧，会的。」
 
-「那么接下我这朵玫瑰吧，让我们一同嗅它的芬芳，就像我俯身去吻泉水里我的朋友时对*它*说的那样；可我还没来得及嗅到，我的朋友就把*它*的玫瑰抽回去了，而我把我的留在了水面上。你不肯收下我的玫瑰么？」这美丽的恳求者倾身向他问道。
+「那么接下我这朵玫瑰吧，让我们一同嗅它的芬芳，就像我俯身去吻泉水里我的朋友时对它说的那样；可我还没来得及嗅到，我的朋友就把它的玫瑰抽回去了，而我把我的留在了水面上。你不肯收下我的玫瑰么？」这美丽的恳求者倾身向他问道。
 
 「我收下，」陌生人说；说着从伊玛莉递来的一簇花里摘下一朵。那是一朵枯萎的玫瑰。他一把夺过，藏进怀里。
 
 「你要不乘独木舟就渡过那片黑海么？」伊玛莉问。
 
-「我们会再相见的，就在那个*受苦的世界*里相见。」陌生人说。
+「我们会再相见的，就在那个受苦的世界里相见。」陌生人说。
 
 「谢谢你——啊，谢谢你，」伊玛莉连声说道，眼看着他无所畏惧地纵身跃入浪涛之中。
 

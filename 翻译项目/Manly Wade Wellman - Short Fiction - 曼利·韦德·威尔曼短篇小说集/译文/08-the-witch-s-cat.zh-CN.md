@@ -56,8 +56,6 @@ In the village he had two friends﻿—black-eyed John Frey, the storekeeper’s
 
 村里他有两个朋友——一个是黑眼睛的约翰·弗赖（John Frey），店主的儿子，替店里在县城和村子之间收发邮件；一个是艾薇·希尔（Ivy Hill），镇治安官的漂亮金发女儿——那位治安官，正是山坳的主人，白让杰尔·贝蒂斯住进旧屋的也正是他。约翰·弗赖和艾薇·希尔彼此爱得深，连带着爱起了世上一切旁的东西，连熏得一身黑、饿着肚子的吉布也在内。吉布领情；他若是有本事，也想回敬他们一份爱。可他那颗小心脏只搁得下一份忠心，而那份忠心，早交给山坳里的那座房子了。
 
----
-
 ===Original===
 
 One day, Jael Bettiss slouched darkly into old Mr. Frey’s store, and up to the counter that served for postoffice. Leering, she gave John Frey a letter. It was directed to a certain little-known publisher, asking for a certain little-known book. Several days later, she appeared again, received a parcel, and bore it to her home.
@@ -125,8 +123,6 @@ Once more she went off into gales of wild, cracked mirth, and threw a dish at Gi
 她又爆发出一阵狂野嘶哑的大笑，随手朝吉布摔过去一只盘子。他及时窜进墙角，那飞盘撞在墙上，摔成蓝白瓷片。可杰尔·贝蒂斯照着书高声念了一串煞有介事的咒文胡话，那盘子便在地板上自行复原；碎片彼此爬拢、拼合，裂纹尽数消隐，好比涓涓水珠汇成一泓。最后，女巫枯枝般的食指一勾，那盘子像微风里的一片落叶，悠悠飘起，轻轻落回桌上。吉布警惕地瞧着。
 
 “这跟往后的作为比起来，不过雕虫小技。”杰尔·贝蒂斯赌咒发誓似的说。
-
----
 
 ===Original===
 
@@ -211,8 +207,6 @@ The woman who returned to the front door, where Gib watched with a cat’s appre
 “他上钩了，”她得意地尖声嚷。“那枚铜板——那枚我在爱情魔药里泡了三个钟头的铜板——他一碰就给套牢了！”她咚咚地走到桌边，拍拍那本书，好像那是个活生生、招人疼的物件。
 
 “是您教我的，”她对着书柔声哼唱。“您正在替我赢得约翰·弗赖的爱！”她顿了顿，嗓音又凶起来。“有什么不该？我又老又丑又古怪，可我也能爱，而约翰·弗赖是全村最俊的男人！”
-
----
 
 ===Original===
 
@@ -318,8 +312,6 @@ For Gib, stealing near, had caught it up in his mouth and was scampering away to
 
 因为吉布已经蹑着脚凑近，一口叼住那手帕，撒腿朝镇子边上跑，一直跑回山坳里的那座房子。
 
----
-
 ===Original===
 
 Meanwhile, Jael Bettiss worked hard at a certain project of wax-modeling. Any witch, or student of witchcraft, would have known at once why she did this.
@@ -408,8 +400,6 @@ Nothing would ever root it out of his feline soul.
 
 什么也休想把这念想，从他猫的心魂里刨出去。
 
----
-
 ===Original===
 
 On the evening of the third day, witch and cat faced each other across the tabletop in the old house in the hollow.
@@ -489,8 +479,6 @@ Drawing her cloak around her, she stalked purposefully toward the old quarry beh
 “只要我的法术灵——它从来不失灵——那辆车自会鬼使神差，顺着山道慢悠悠绕到采石场另一头。约翰·弗赖会在那儿停车。艾薇·希尔也会——永远停在那儿。”
 
 她裹紧斗篷，大步流星，直奔屋后的老采石场而去。
-
----
 
 ===Original===
 
@@ -612,8 +600,6 @@ Gib, moving silently as fate, crept to the back of the car. None of the three hu
 
 “是啊，是啊，”约翰·弗赖机械地跟着说。“你会忘掉你的苦楚。”
 
----
-
 ===Original===
 
 Gib scrambled stealthily to the running-board, then over the side of the car and into the rear seat. He found what he had hoped to find. Ivy Hill’s purse﻿—and open.
@@ -672,7 +658,7 @@ And she drew back a whole staggering step. Rocks were just behind her. Gib saw, 
 
 吉布虽然跌向地面，却在半空拧过身子，四脚落地。他朝仇家望了一眼。没错，是杰尔·贝蒂斯——却是生着鹰钩喙、黏糊泪眼、狰狞歪嘴和凿子般黄牙的杰尔·贝蒂斯——原形毕露、那副撒谎的美貌假面被剥了个精光的杰尔·贝蒂斯！
 
-她跌跌撞撞地整退了一步。她脚后就是乱石。吉布瞧见了，一纵身扑上去。他闪电般顺着她的斗篷攀上去，两只前爪一齐撕抓他亲手揭破的那张丑脸。他为他那被禁归的家而扑击——当年马尔科·博扎里斯（Marco Bozzaris）为希腊拼争，石墙杰克逊（Stonewall Jackson）为弗吉尼亚力战，也不比这更狠。
+她跌跌撞撞地倒退了一大步。她脚后就是乱石。吉布瞧见了，一纵身扑上去。他闪电般顺着她的斗篷攀上去，两只前爪一齐撕抓他亲手揭破的那张丑脸。他为他那被禁归的家而扑击——当年马尔科·博扎里斯（Marco Bozzaris）为希腊拼争，石墙杰克逊（Stonewall Jackson）为弗吉尼亚力战，也不比这更狠。
 
 ===Original===
 
@@ -685,8 +671,6 @@ The waters of the quarry closed over them both.
 杰尔·贝蒂斯又一声尖叫，尖利而充满恐怖。她的脚已在深渊边上打了滑。她双臂乱张，斗篷在臂上扑打，像一对疯狂的翅膀。她坠了下去，吉布跟她一起坠下，还在又撕又打。
 
 采石场的黑水，在他们两个头上合拢了。
-
----
 
 ===Original===
 
@@ -762,4 +746,4 @@ He could only purr to show his relief and gratitude.
 
 可吉布并不打算开口。说话的本事，已随着杰尔·贝蒂斯和她的法术一同去了。可人家说的关于他和山坳里那座房子的话，他大体听得明白。那儿将有一场新的生活，这一回，是快活而友善的。而他将成为其中的一份子，直到永远，也永远属于他心爱的家。
 
-他只会呼噜呼噜地念，好表明他的宽心与感激。
+他只会喉咙里打着呼噜，好表明他的宽心与感激。

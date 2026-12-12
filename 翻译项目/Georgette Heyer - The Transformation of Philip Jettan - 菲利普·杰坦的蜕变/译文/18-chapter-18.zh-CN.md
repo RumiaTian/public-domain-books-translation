@@ -1,4 +1,4 @@
-## XVIII / 十八
+## XVIII / 第十八章
 
 ===Original===
 Philip Takes Charge of the Situation

@@ -16,7 +16,7 @@ The mate had been the ablest man on board, and the captain was now scarcely less
 Day dawned on the savage ocean, and in the cold gray light all that could be seen of the *Francis Spaight* emerging from the sea were the poop, the shattered mizzenmast, and a ragged line of bulwarks. It was midwinter in the North Atlantic, and the wretched men were half-dead from cold. But there was no place where they could find rest. Every sea breached clean over the wreck, washing away the salt incrustations from their bodies and depositing fresh incrustations. The cabin under the poop was awash to the knees, but here at least was shelter from the chill wind, and here the survivors congregated, standing upright, holding on by the cabin furnishings, and leaning against one another for support.
 
 ===Chinese===
-水手们全没了管束，无助又无望，慌乱和恐惧里一片麻木，只在一条上铁了心：绝不服从命令。有人嚎哭，有人闷声抱住迎风一侧的桅索，还有人喃喃祷告，或是尖声咒天骂地；船长也好，大副也好，都驱不动他们搭一把手去抽水，去撑起几片帆，让船迎住风浪。不出一个钟头，船已经整个儿歪倒在横梁尽头上，一群没出息的懦夫爬上船侧，吊在索具里。船翻过去的时候，大副困在后舱里淹死了，同死的还有两个躲进船头舱的水手。
+水手们全没了管束，无助又无望，慌乱和恐惧里一片麻木，只在一条上铁了心：绝不服从命令。有人嚎哭，有人闷声抱住迎风一侧的桅索，还有人喃喃祷告，或是尖声咒天骂地；船长也好，大副也好，都驱不动他们搭一把手去抽水，去撑起几片帆，让船迎住风浪。不出一个钟头，船身已经横倾至桁端、横卧在浪上，一群没出息的懦夫爬上船侧，吊在索具里。船翻过去的时候，大副困在后舱里淹死了，同死的还有两个躲进船头舱的水手。
 大副本是船上最得力的人，如今船长比他的水手们也强不到哪儿去。除了骂他们一钱不值，他什么也没干；砍掉前桅和主桅的差事，落在一个姓马奥尼的贝尔法斯特人和一个利默里克的小伙子奥布里恩身上。他们冒着大险，在残骸那面直立的墙上抡斧砍了下去，轰隆一声，后桅顶桅也随着那场大塌方翻进了海里。*弗朗西斯·斯佩特号*正了过来。亏得船装的是木材，不然早沉了——船里已经灌满了水。主桅还连着桅索，像一柄打雷的大锤，一下一下砸着船舷，每一下都砸得众人一片呻吟。
 白昼在狂暴的洋面上亮起来。寒冷的灰色天光里，*弗朗西斯·斯佩特号*露出海面的，只剩船尾楼、断了的后桅，和一线残破的舷墙。时值北大西洋的隆冬，这伙可怜人已经冻得半死。可他们寻不到一处安身的地方。每一个浪都把残骸整个浇透，把他们身上的盐壳冲掉，再敷上一层新盐壳。船尾楼底下的舱房，水没到膝盖，可这里至少躲得开寒风，活下来的人都聚在这里，直挺挺站着，抓着舱房里的家什，互相挤靠着撑住身子。
 
@@ -37,10 +37,10 @@ Michael Behane, the man who had been at the wheel when the *Francis Spaight* bro
 “Let it be one of the b’ys!” cried Sullivan, a Tarbert man, glancing at the same time significantly at O’Brien.
 
 ===Chinese===
-日子一天天过去，人越饿越虚，火气坏脾气越养越旺，这又反过来加重了奥布里恩的苦楚。到第十六天，所有的手都饿得脱了形，三三两两聚在一处低声说话，时不时朝奥布里恩瞟一眼。正午时分，这场密议见了分晓。发言人由船长充当。人都聚在船尾楼上。
-"伙计们，"船长开口，"咱们断粮好久了——两周零两天了，虽说说起来像两年零两个月。咱们撑不了多久了。肚里空空还能撑下去，这不是人力办得到的。有一桩要紧的事得掂量：是大家一起死好，还是死一个好。咱们都已经半截入土了。咱们中间死一个，其余的兴许就能活到望见船。你们怎么说？"
+日子一天天过去，人越饿越虚，火气坏脾气越养越旺，这又反过来加重了奥布里恩的苦楚。到第十六天，全体船员都饿得脱了形，三三两两聚在一处低声说话，时不时朝奥布里恩瞟一眼。正午时分，这场密议见了分晓。发言人由船长充当。人都聚在船尾楼上。
+“伙计们，”船长开口，“咱们断粮好久了——两周零两天了，虽说说起来像两年零两个月。咱们撑不了多久了。肚里空空还能撑下去，这不是人力办得到的。有一桩要紧的事得掂量：是大家一起死好，还是死一个好。咱们都已经半截入土了。咱们中间死一个，其余的兴许就能活到望见船。你们怎么说？”
 *弗朗西斯·斯佩特号*横转出事时掌舵的迈克尔·贝恩高声叫好。旁人跟着一齐喊好。
-"就叫哪个小的去罢！"沙利文喊道。他是塔伯特人，一面说，一面意味深长地瞟了奥布里恩一眼。
+“就叫哪个小的去罢！”沙利文喊道。他是塔伯特人，一面说，一面意味深长地瞟了奥布里恩一眼。
 
 ===Original===
 “It is my opinion,” the captain went on, “that it will be a good deed for one of us to die for the rest.”
@@ -49,10 +49,10 @@ Michael Behane, the man who had been at the wheel when the *Francis Spaight* bro
 “ ’Tis right.” “Very right.” “Very fit it should be done,” the men muttered one to another.
 
 ===Chinese===
-"依我看，"船长接着说，"咱们中间死一个，救其余的，是一桩善举。"
-"善举！善举！"众人你一言我一语地插话。
-"我还看，死一个孩子顶好。他们没有家小要养活，比起有老婆孩子的人，朋友们也不至于把他们的死看得那么重。"
-"说得是。""很对。""正该这么办，"人们交头接耳。
+“依我看，”船长接着说，“咱们中间死一个，救其余的，是一桩善举。”
+“善举！善举！”众人你一言我一语地插话。
+“我还看，死一个孩子顶好。他们没有家小要养活，比起有老婆孩子的人，朋友们也不至于把他们的死看得那么重。”
+“说得是。”“很对。”“正该这么办，”人们交头接耳。
 
 ===Original===
 But the four boys cried out against the injustice of it.
@@ -62,9 +62,9 @@ Mahoney was the only man who spoke in favour of the boys, declaring that it was 
 
 ===Chinese===
 可四个孩子齐声叫屈，骂这不公道。
-"俺们的命，同你们大伙儿的命一样金贵，"奥布里恩抗议，"俺们也有家小。说到老婆孩子——俺家有个守寡的老娘，除了俺，哪个肯照应她？这你是知道的，迈克尔·贝恩，你也是利默里克人。这不公道。要抽签，就大人和孩子一齐抽。"
+“俺们的命，同你们大伙儿的命一样金贵，”奥布里恩抗议，“俺们也有家小。说到老婆孩子——俺家有个守寡的老娘，除了俺，哪个肯照应她？这你是知道的，迈克尔·贝恩，你也是利默里克人。这不公道。要抽签，就大人和孩子一齐抽。”
 替孩子们说话的大人只有马奥尼一个，他说有福同享、有难同当才算公道。沙利文和船长咬定抽签只限孩子们。一场恶言相向，闹到半截，沙利文猛地转向奥布里恩，龇着牙——
-"把你这小子结果了，才叫善举。你活该。这么办才是正经，俺们也就这么办。"
+“把你这小子结果了，才叫善举。你活该。这么办才是正经，俺们也就这么办。”
 
 ===Original===
 He started toward O’Brien, with intent to lay hands on him and proceed at once with the killing, while several others likewise shuffled toward him and reached for him. He stumbled backwards to escape them, at the same time crying that he would submit to the drawing of the lots among the boys.
@@ -75,7 +75,7 @@ To this O’Brien agreed. A handkerchief was tied over his eyes, blindfolding hi
 ===Chinese===
 他朝奥布里恩扑过去，要当场动手，先结果了再说，另有几个也拖着脚步围上来，朝他伸手。他跌跌撞撞往后退，一面喊他愿意服从在孩子们中间抽签。
 船长备下四根长短不同的签，交给沙利文。
-"你准想着抽签不公道，"后者冲奥布里恩冷笑，"那就叫你自个儿来抽。"
+“你准想着抽签不公道，”后者冲奥布里恩冷笑，“那就叫你自个儿来抽。”
 这个奥布里恩依了。一条手帕蒙上他的眼睛，他背朝沙利文跪在甲板上。
 
 ===Original===
@@ -85,10 +85,10 @@ Sullivan held up one of the sticks. The rest were concealed in his hand so that 
 “For little Johnny Sheehan,” O’Brien answered.
 
 ===Chinese===
-"你点名抽着短签的，就得死，"船长说。
+“你点名抽着短签的，就得死，”船长说。
 沙利文举起一根签。其余的攥在手心里，谁也看不清是不是那根短的。
-"这根归谁？"沙利文问。
-"给小约翰尼·希汉，"奥布里恩答。
+“这根归谁？”沙利文问。
+“给小约翰尼·希汉，”奥布里恩答。
 
 ===Original===
 Sullivan laid the stick aside. Those who looked could not tell if it were the fatal one. Sullivan held up another stick.
@@ -98,8 +98,8 @@ The stick was laid with the first one, and a third held up.
 
 ===Chinese===
 沙利文把签放到一边。看的人辨不出那是不是催命的一根。沙利文又举起一根。
-"这根归谁？"
-"给乔治·伯恩斯，"这一声回答。
+“这根归谁？”
+“给乔治·伯恩斯，”这一声回答。
 这根同头一根放在一处，又举起第三根。
 
 ===Original===
@@ -109,10 +109,10 @@ With a quick movement, Sullivan threw the four sticks together. No one had seen.
 “ ’Tis for yourself ye’ve drawn it,” Sullivan announced.
 
 ===Chinese===
-"这根又是谁的？"
-"给我自己，"奥布里恩说。
+“这根又是谁的？”
+“给我自己，”奥布里恩说。
 沙利文手快，把四根签一总混作一堆。谁也没瞧见。
-"这签是你自个儿抽着的，"沙利文宣布。
+“这签是你自个儿抽着的，”沙利文宣布。
 
 ===Original===
 “A good deed,” several of the men muttered.
@@ -121,9 +121,9 @@ O’Brien was very quiet. He arose to his feet, took the bandage off, and looked
 The captain pointed to the four sticks lying on the deck.
 
 ===Chinese===
-"善举啊，"人群里有几个咕哝。
+“善举啊，”人群里有几个咕哝。
 奥布里恩非常安静。他站起身，解下手帕，四下里看了看。
-"在哪儿？"他问。"短签呢？归我的那根呢？"
+“在哪儿？”他问。“短签呢？归我的那根呢？”
 船长指了指躺在甲板上的四根签。
 
 ===Original===
@@ -133,10 +133,10 @@ Johnny Sheehan, who was the youngest of the boys, did not answer.
 “No, I didn’t see ut.”
 
 ===Chinese===
-"你怎么知道那根签是我的？"奥布里恩质问。"你看见了吗，约翰尼·希汉？"
+“你怎么知道那根签是我的？”奥布里恩质问。“你看见了吗，约翰尼·希汉？”
 约翰尼·希汉是孩子里顶小的，他没有答话。
-"你看见了吗？"奥布里恩又问马奥尼。
-"没，俺没看见。"
+“你看见了吗？”奥布里恩又问马奥尼。
+“没，俺没看见。”
 
 ===Original===
 The men were muttering and growling.
@@ -146,9 +146,9 @@ The men were muttering and growling.
 
 ===Chinese===
 众人嗡嗡地咕哝，隐隐地咆哮。
-"抽得不偏不倚，"沙利文说。"机会给了你，你输了，就这么回事。"
-"抽得不偏不倚，"船长帮腔。"俺不是亲眼瞅着的么？签是你的，奥布里恩，你趁早预备罢。厨子呢？戈尔曼，过来。你们哪个去把汤盆盖拿来。戈尔曼，拿出男人的样子，尽你的本分。"
-"可叫俺怎么下手，"厨子反问。他是个眼神发虚、下巴发软、拿不定主意的人。
+“抽得不偏不倚，”沙利文说。“机会给了你，你输了，就这么回事。”
+“抽得不偏不倚，”船长帮腔。“俺不是亲眼瞅着的么？签是你的，奥布里恩，你趁早预备罢。厨子呢？戈尔曼，过来。你们哪个去把汤盆盖拿来。戈尔曼，拿出男人的样子，尽你的本分。”
+“可叫俺怎么下手，”厨子反问。他是个眼神发虚、下巴发软、拿不定主意的人。
 
 ===Original===
 “ ’Tis a damned murder!” O’Brien cried out.
@@ -157,10 +157,10 @@ The men were muttering and growling.
 “ ’Tis not me duty, the killin’ of b’ys,” Gorman protested irresolutely.
 
 ===Chinese===
-"这是该死的谋杀！"奥布里恩喊起来。
-"俺一口也不沾，"马奥尼宣布。"休想有一口过俺的嘴唇。"
-"那你那份就便宜比你强的爷们了，"沙利文冷笑。"干你的本分去罢，厨子。"
-"杀孩子可不是俺的本分，"戈尔曼犹犹豫豫地抗辩。
+“这是该死的谋杀！”奥布里恩喊起来。
+“俺一口也不沾，”马奥尼宣布。“休想有一口过俺的嘴唇。”
+“那你那份就便宜比你强的爷们了，”沙利文冷笑。“干你的本分去罢，厨子。”
+“杀孩子可不是俺的本分，”戈尔曼犹犹豫豫地抗辩。
 
 ===Original===
 “If yez don’t make mate for us, we’ll be makin’ mate of yerself,” Behane threatened. “Somebody must die, an’ as well you as another.”
@@ -169,10 +169,10 @@ Johnny Sheehan began to cry. O’Brien listened anxiously. His face was pale. Hi
 “An’ cook ye’ll be for wan minute more only,” Sullivan said grimly, at the same moment gripping the cook’s head from behind and bending it back till the windpipe and jugular were stretched taut. “Where’s yer knife, Mike? Pass it along.”
 
 ===Chinese===
-"你们不给俺们弄肉，俺们就拿你自己弄肉，"贝恩威胁道。"总得死一个，死谁不是死。"
+“你们不给俺们弄肉，俺们就拿你自己弄肉，”贝恩威胁道。“总得死一个，死谁不是死。”
 约翰尼·希汉哭起来了。奥布里恩焦灼地听着。他脸色发白。嘴唇打颤，有时浑身上下都在抖。
-"俺上船签的是厨子，"戈尔曼一字一顿地说。"有厨房，俺就当厨子。可俺的手不沾谋杀。合同上没这一条。俺是厨子——"
-"你的厨子也就再当一分钟了，"沙利文狞声说道，同时从背后一把攥住厨子的脑袋，往后扳，扳得气管和颈静脉绷得笔直。"你的刀呢，迈克？递过来。"
+“俺上船签的是厨子，”戈尔曼一字一顿地说。“有厨房，俺就当厨子。可俺的手不沾谋杀。合同上没这一条。俺是厨子——”
+“你的厨子也就再当一分钟了，”沙利文狞声说道，同时从背后一把攥住厨子的脑袋，往后扳，扳得气管和颈静脉绷得笔直。“你的刀呢，迈克？递过来。”
 
 ===Original===
 At the touch of the steel, Gorman whimpered.
@@ -182,9 +182,9 @@ The pitiable condition of the cook seemed in some fashion to nerve up O’Brien.
 
 ===Chinese===
 钢刀一沾皮肉，戈尔曼呜咽起来。
-"俺干，你们按住这孩子。"
+“俺干，你们按住这孩子。”
 厨子那副可怜相，倒像给了奥布里恩几分胆气。
-"没事的，戈尔曼，"他说。"动手罢。俺知道你不是存心的。没事的，先生"——这一句是对船长说的，船长一只手沉沉压着他的胳膊。"你们不用按着我，先生。我站着不动。"
+“没事的，戈尔曼，”他说。“动手罢。俺知道你不是存心的。没事的，先生”——这一句是对船长说的，船长一只手沉沉压着他的胳膊。“你们不用按着我，先生。我站着不动。”
 
 ===Original===
 “Stop yer blitherin’, an’ go an’ get the tureen cover,” Behane commanded Johnny Sheehan, at the same time dealing him a heavy cuff alongside the head.
@@ -193,10 +193,10 @@ O’Brien took off his coat and bared his right arm. His under lip still tremble
 “Mahoney, tell me mother what happened to me, if ever ye get back,” O’Brien requested.
 
 ===Chinese===
-"嚎什么嚎，去把汤盆盖拿来，"贝恩喝令约翰尼·希汉，扬手照他脑袋侧面就是重重一巴掌。
+“嚎什么嚎，去把汤盆盖拿来，”贝恩喝令约翰尼·希汉，扬手照他脑袋侧面就是重重一巴掌。
 那孩子实在还脱不了稚气，把盖子取来了。他一路在甲板上爬着、晃着，饿得只剩一把劲。眼泪还顺着腮帮子淌。贝恩从他手里接过盖子，顺手又赏他一巴掌。
 奥布里恩脱下外衣，裸出右臂。下唇还在抖，可他把自身攥得紧紧的。船长的小折刀打开来，递给了戈尔曼。
-"马奥尼，你要是能回去，把我的事告诉俺娘，"奥布里恩托付道。
+“马奥尼，你要是能回去，把我的事告诉俺娘，”奥布里恩托付道。
 
 ===Original===
 Mahoney nodded.
@@ -206,8 +206,8 @@ Gorman made an effort. The knife was dull. He was weak. Besides, his hand was sh
 
 ===Chinese===
 马奥尼点点头。
-"这是黑心的谋杀，黑心、该下地狱，"他说。"这孩子的肉，对你们哪个也没有好处。记住俺的话。你们占不着便宜，一个也占不着。"
-"预备，"船长下令。"你，沙利文，端着盖子——对——凑紧。一滴也别洒。这可是金贵东西。"
+“这是黑心的谋杀，黑心、该下地狱，”他说。“这孩子的肉，对你们哪个也没有好处。记住俺的话。你们占不着便宜，一个也占不着。”
+“预备，”船长下令。“你，沙利文，端着盖子——对——凑紧。一滴也别洒。这可是金贵东西。”
 戈尔曼使了把劲。刀是钝的。人是虚的。何况那只手抖得厉害，险些把刀掉下去。三个孩子缩在一边，抱作一团，哭哭啼啼。除了马奥尼，人们都围在那个牺牲品四周，伸长脖子看。
 
 ===Original===
@@ -217,10 +217,10 @@ The wretched cook was seized with a spasm of resolution, sawing back and forth w
 “Try at the elbow﻿—the left elbow, ’tis nearer the heart,” the captain said finally, in a dim and husky voice that was unlike his own.
 
 ===Chinese===
-"拿出男人样，戈尔曼，"船长提醒。
+“拿出男人样，戈尔曼，”船长提醒。
 那可怜的厨子猛地横下一条心，拿刀刃在奥布里恩腕上来来回回地锯。血管割断了。沙利文把汤盆盖在底下紧紧接着。割开的血管豁着大口，却没有红潮涌出来。血一点儿也没有。血管又干又空。没有人说话。一具具阴沉沉默的身影，随着船身每一次颠簸一齐晃动。每一双眼睛都直勾勾盯在那件不可思议的怪东西上——一个活人身上干涸的血管。
-"这是天意示警！"马奥尼喊道。"放这孩子去罢。记住俺的话。他的死，对你们哪个也没有好处。"
-"试试肘弯——左肘弯，离心脏近些，"船长终于开口，嗓音低哑发闷，不像他自己的。
+“这是天意示警！”马奥尼喊道。“放这孩子去罢。记住俺的话。他的死，对你们哪个也没有好处。”
+“试试肘弯——左肘弯，离心脏近些，”船长终于开口，嗓音低哑发闷，不像他自己的。
 
 ===Original===
 “Give me the knife,” O’Brien said roughly, taking it out of the cook’s hand. “I can’t be lookin’ at ye puttin’ me to hurt.”
@@ -229,9 +229,9 @@ Quite coolly he cut the vein at the left elbow, but, like the cook, he failed to
 The strain had been too much for the lad.
 
 ===Chinese===
-"把刀给我，"奥布里恩粗声说，从厨子手里把刀拿了过去。"看着你们叫我受疼，我看不下去。"
+“把刀给我，”奥布里恩粗声说，从厨子手里把刀拿了过去。“看着你们叫我受疼，我看不下去。”
 他镇定自若地割开左肘的血管，可是同厨子一样，没能放出血来。
-"这全白搭，"沙利文说。"不如割喉咙放血，送他早点解脱。"
+“这全白搭，”沙利文说。“不如割喉咙放血，送他早点解脱。”
 这份煎熬，孩子熬不住了。
 
 ===Original===
@@ -241,10 +241,10 @@ The strain had been too much for the lad.
 “His veins are open now,” the captain said. “ ’Tis no use leavin’ him in his pain. Do it now an’ be done with it.”
 
 ===Chinese===
-"别割了，"他哭喊。"我喉咙里也不会有血的。给我点工夫。我又冷又虚。让我躺下睡一小会儿。等我焐暖了，血就下来了。"
-"没用的，"沙利文反对。"这种时候你还睡得着？你睡不着的，也暖不过来。瞧瞧你这会儿。你都打摆子了。"
-"有一晚俺在利默里克生病，"奥布里恩急急地说，"大夫就放不出俺的血。可睡了几个钟头，在床上焐暖了，血就痛痛快快地下来了。俺说的是上帝的真话。别杀俺！"
-"他的血管已经开了，"船长说。"叫他这么干疼着也没用。这就动手，办完了事。"
+“别割了，”他哭喊。“我喉咙里也不会有血的。给我点工夫。我又冷又虚。让我躺下睡一小会儿。等我焐暖了，血就下来了。”
+“没用的，”沙利文反对。“这种时候你还睡得着？你睡不着的，也暖不过来。瞧瞧你这会儿。你都打摆子了。”
+“有一晚俺在利默里克生病，”奥布里恩急急地说，“大夫就放不出俺的血。可睡了几个钟头，在床上焐暖了，血就痛痛快快地下来了。俺说的是上帝的真话。别杀俺！”
+“他的血管已经开了，”船长说。“叫他这么干疼着也没用。这就动手，办完了事。”
 
 ===Original===
 They started to reach for O’Brien, but he backed away.
@@ -254,8 +254,8 @@ Sullivan leaped in and caught the unhappy lad by the hair. The rest of the men f
 
 ===Chinese===
 他们又朝奥布里恩伸手，他直往后退。
-"我要你们的命！"他尖叫。"撒手，沙利文！我会回来的！我做鬼也缠着你们！醒着睡着，我都缠着你们，缠到你们死！"
-"真不要脸！"贝恩吼道。"短签要是抽着俺，俺早叫伙计们把俺脑袋剁了，死得痛痛快快。"
+“我要你们的命！”他尖叫。“撒手，沙利文！我会回来的！我做鬼也缠着你们！醒着睡着，我都缠着你们，缠到你们死！”
+“真不要脸！”贝恩吼道。“短签要是抽着俺，俺早叫伙计们把俺脑袋剁了，死得痛痛快快。”
 沙利文扑上去，一把揪住那不幸孩子的头发。其余的人跟着一拥而上。奥布里恩又踢又挣，朝四面八方攥住他的手又咬又啃。小约翰尼·希汉放声尖哭，没人理他。奥布里恩被仰面按倒在甲板上，汤盆盖垫在他脖子底下。戈尔曼被推上前来。不知是谁往他手里塞了一柄大号鞘刀。
 
 ===Original===
@@ -265,9 +265,9 @@ The cook bent over, but he caught the boy’s eyes and faltered.
 From every side a torrent of abuse and threats poured in upon the cook. Still he hung back.
 
 ===Chinese===
-"尽你的本分！尽你的本分！"众人喊。
+“尽你的本分！尽你的本分！”众人喊。
 厨子弯下腰去，可是撞上了孩子的目光，手软了。
-"你不干，俺就亲手宰了你，"贝恩吼道。
+“你不干，俺就亲手宰了你，”贝恩吼道。
 辱骂和威吓像急流，从四面八方朝厨子浇下来。他兀自退缩着。
 
 ===Original===
@@ -277,10 +277,10 @@ Behane caught Gorman by the hair and twisted his head back, while Sullivan attem
 “See that you do it, then,” the captain threatened him.
 
 ===Chinese===
-"他血管里的血，兴许比奥布里恩的多呢，"沙利文意味深长地提点。
+“他血管里的血，兴许比奥布里恩的多呢，”沙利文意味深长地提点。
 贝恩揪住戈尔曼的头发，把他的头拧向后面，沙利文趁势要夺那柄鞘刀。可戈尔曼死命攥住不放。
-"撒手，俺干！"他发了疯似的尖叫。"别割俺的喉咙！俺干就是！俺干就是！"
-"那你可得说到做到，"船长威吓他。
+“撒手，俺干！”他发了疯似的尖叫。“别割俺的喉咙！俺干就是！俺干就是！”
+“那你可得说到做到，”船长威吓他。
 
 ===Original===
 Gorman allowed himself to be shoved forward. He looked at the boy, closed his eyes, and muttered a prayer. Then, without opening his eyes, he did the deed that had been appointed him. O’Brien emitted a shriek that sank swiftly to a gurgling sob. The men held him till his struggles ceased, when he was laid upon the deck. They were eager and impatient, and with oaths and threats they urged Gorman to hurry with the preparation of the meal.
@@ -290,6 +290,6 @@ As she hove to, a cable length away, the captain of the *Francis Spaight* bestir
 
 ===Chinese===
 戈尔曼由着众人把他推上前。他望了那孩子一眼，闭上眼，念念有词地祷告了一句。然后，眼睛也没睁，他做完了派给他的那件事。奥布里恩迸出一声惨叫，很快低下去，成了咯咯的呜咽。人们按着他，直到他不再挣扎，才把他平放在甲板上。他们又急又馋，连咒带吓，催着戈尔曼赶紧把那顿饭预备出来。
-"放下，你们这群血屠夫，"马奥尼平静地说。"放下，俺告诉你们。这会儿你们用不着它了。俺早说了：这孩子的血，你们占不着便宜。倒到海里去，贝恩。倒到海里去。"
+“放下，你们这群血屠夫，”马奥尼平静地说。“放下，俺告诉你们。这会儿你们用不着它了。俺早说了：这孩子的血，你们占不着便宜。倒到海里去，贝恩。倒到海里去。”
 贝恩双手还端着那只汤盆盖，朝上风望了一眼。他走到舷墙边，把盖子和里面的东西一齐抛进了海里。一艘全帆装的船正朝他们压过来，离着不过一英里。方才众人的心神全在那桩勾当上，谁也没顾上瞭望。所有人都望着它开来——亮闪闪的铜包皮船首破开水面，像一柄金刀；头帆随着船身每一次下坠，懒懒地、空空地拍打着；一层高过一层的帆布，随着海面庄严的每一次起伏，点着头，屈着膝。没有一个人说话。
 那船在一链之外顶风停住，*弗朗西斯·斯佩特号*的船长忙活起来，吩咐拿一块柏油帆布盖上奥布里恩的尸身。一条小艇从陌生船的舷边放下，朝他们划来。约翰·戈尔曼笑起来。起初是低低地笑，可桨手每划一桨，他的笑就一阵紧似一阵地发作。救命的小艇靠上船舷、大副攀上甲板的时候，迎接他们的，就是这一阵疯笑。

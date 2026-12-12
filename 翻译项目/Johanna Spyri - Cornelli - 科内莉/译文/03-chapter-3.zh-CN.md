@@ -11,7 +11,7 @@ As soon as Cornelli appeared in the doorway, Esther would call to her: “Come a
 
 Then Cornelli would go into the pantry, where Miss Mina was fixing fruit on the crystal platters. Here many a raisin and almond would drop beside the plate, and from there find its way into Cornelli’s pocket. It was pleasant to have a supply whenever she felt like eating. The housekeeper dropped many nuts on purpose, for she did not want to be less sought after than her rival in the kitchen.
 ===Chinese===
-伊勒溪（Iller-Stream）的院长（Director）宅子里一片欢腾。城里来的两位女士今天就要到了，而且这一回要长住。为了庆贺客人光临，一家之主吩咐中午摆下一桌节庆的盛宴。他一直盼着这一天，心情好极了。对他来说，早日动身出门是顶要紧的事；他之所以一直等着，只为了能正正式式地迎接客人。他还答应过表姐，要亲自把家务的缰绳交到她手里，这件事一办完，他就打算启程。
+伊勒溪（Iller-Stream）的厂长（Director）宅子里一片欢腾。城里来的两位女士今天就要到了，而且这一回要长住。为了庆贺客人光临，一家之主吩咐中午摆下一桌节庆的盛宴。他一直盼着这一天，心情好极了。对他来说，早日动身出门是顶要紧的事；他之所以一直等着，只为了能正正式式地迎接客人。他还答应过表姐，要亲自把家务的缰绳交到她手里，这件事一办完，他就打算启程。
 
 在科内莉（Cornelli）看来，为迎接家里新来的人而做的种种准备实在叫人心烦，因为一切都跟平常不一样了。往常家里要来客人，她可是求之不得，因为每逢这种时候，她可以一趟趟往厨房跑，埃丝特（Esther）总在那儿忙着做好吃的。
 
@@ -68,7 +68,7 @@ The carriage had just driven into the court and Matthew was there the moment the
 
 “是呀，可现在得走了，马车来了。”马修催她，“快来吧，往后你天天都能看见它。想想吧，它今天才出生呢！”
 
-马车刚驶进院子，马一停下，马修就到了。院长也到了；为了既不虚耗工夫又不误了迎候，他在门口派了个望风的人，马车快到时就给他报信。院长彬彬有礼地把表姐扶下马车，热热络络地向她问好。接着他又扶格里德伦小姐（Miss Grideelen）下车，衷心感谢她的到来。他对她说，她肯跟着他表姐到这种僻静地方来，他真是说不出的高兴，不然把表姐一个人单独撂下这么久，他心里实在过意不去。他感念她们为此做出的重大牺牲，并且希望他那趟十万火急的差事，不至于让他离家太久。
+马车刚驶进院子，马一停下，马修就到了。厂长也到了；为了既不虚耗工夫又不误了迎候，他在门口派了个望风的人，马车快到时就给他报信。厂长彬彬有礼地把表姐扶下马车，热热络络地向她问好。接着他又扶格里德伦小姐（Miss Grideelen）下车，衷心感谢她的到来。他对她说，她肯跟着他表姐到这种僻静地方来，他真是说不出的高兴，不然把表姐一个人单独撂下这么久，他心里实在过意不去。他感念她们为此做出的重大牺牲，并且希望他那趟十万火急的差事，不至于让他离家太久。
 
 ===Original===
 “Where is your daughter, Frederick?” asked Miss Dorner now.
@@ -81,7 +81,7 @@ The Director glanced about.
 ===Chinese===
 “你的女儿在哪儿，弗雷德里克（Frederick）？”这时多尔纳小姐（Miss Dorner）问道。
 
-院长四下里望了望。
+厂长四下里望了望。
 
 “我刚才还看见她来着。你在哪儿呀，科内莉？”他朝宅子那边喊道。
 
@@ -102,7 +102,7 @@ The Director now turned towards the carriage, giving Matthew instructions for th
 
 “你可以叫我表姐，这位女士叫格里德伦小姐。”表姐说。她满心指望孩子会把问候重说一遍，照刚才教好的称呼她和她的朋友。可是孩子一个字也没有再说。
 
-院长随即转身朝马车走去，吩咐马修怎样安置马匹。然后大家走进宅子，不一会儿，一屋子人就在摆得满满当当的餐桌旁坐了下来。这顿安排得有滋有味的饭菜，给米娜小姐挣来了不少夸奖。下午，主人带着两位女士把宅子各处转了个遍，因为表姐急着把日后要照管的一切都熟悉个清楚。
+厂长随即转身朝马车走去，吩咐马修怎样安置马匹。然后大家走进宅子，不一会儿，一屋子人就在摆得满满当当的餐桌旁坐了下来。这顿安排得有滋有味的饭菜，给米娜小姐挣来了不少夸奖。下午，主人带着两位女士把宅子各处转了个遍，因为表姐急着把日后要照管的一切都熟悉个清楚。
 
 ===Original===
 “Oh, what an abundance of fruit!” Miss Grideelen exclaimed over and over again. “How many cherry trees and what enormous apple trees! Oh, what a row of pear trees! You must be able to fill your bins with fruit in the autumn, Mr. Hellmut! Where do you have room for it all?”
@@ -136,7 +136,7 @@ The Director looked imploringly at his cousin. He seemed anxious for her to agre
 
 “你这么想吗？”做父亲的立刻接口道，“你真是这么想吗？孩子当然不必像我，可我一直指望她像她的母亲。我总盼着这份相像会一年年多起来，盼着她长大后活脱是我太太的模样。你不觉得她那双眼睛是科内莉亚（Cornelia）的眼睛吗？我想，我孩子这头乱蓬蓬的鬃毛，早晚会长成我科内莉亚那样美丽的棕色头发；孩子的头发又浓又密，颜色也一模一样。”
 
-院长恳求似的望着表姐，像是急着盼她点头称是。
+厂长恳求似的望着表姐，像是急着盼她点头称是。
 
 ===Original===
 Shrugging her shoulders, she replied: “I certainly see no resemblance between the tousled looking small savage and Cornelia. The latter always was so lovely in her exquisite neatness. Her eyes always glowed with happiness and seemed to smile at one from under her beautiful, wavy brown hair. I am sorry to tell you that your child is not exactly engaging; she resembles a wild and furious little kitten with bristling hair. She seems to me to be always making a round back; she looks as if she wanted to jump at one and scratch.”
@@ -149,7 +149,7 @@ When they had returned from their walk they separated. Mr. Hellmut had still pl
 ===Chinese===
 她耸了耸肩，答道：“这么个头发蓬乱的小野人跟科内莉亚之间，我实在瞧不出一点儿相像的地方。科内莉亚那份雅致整洁，从来是那么可爱。她的眼睛总是闪着快活的光，仿佛在美丽的棕色鬈发底下朝人微笑。恕我直言，你的孩子可实在算不上讨人喜欢；她活像一只炸着毛、又野又凶的小猫。依我看，她老是弓着背，一副要扑上来抓人的架势。”
 
-“不，不，她不会那样的。”院长宽慰道，“这孩子一点儿也不坏心眼儿，至少我不这么看。不过你说她一点儿也不像她母亲，恐怕你说得没错。她的教养——我是说她教养上的欠缺——兴许跟这有点关系。所以你们二位肯到这儿来，我才这么感激。我相信有你们两位的影响，孩子会变样、会大有长进的，而且我想，科内莉学起来是不会费劲的。
+“不，不，她不会那样的。”厂长宽慰道，“这孩子一点儿也不坏心眼儿，至少我不这么看。不过你说她一点儿也不像她母亲，恐怕你说得没错。她的教养——我是说她教养上的欠缺——兴许跟这有点关系。所以你们二位肯到这儿来，我才这么感激。我相信有你们两位的影响，孩子会变样、会大有长进的，而且我想，科内莉学起来是不会费劲的。
 
 “表姐，如今我能轻装上路了，因为我知道孩子、宅子和仆人们都托付给了你。你不知道我有时候处境有多为难。我本该常常出门，却总是脱不开身，因为没有一个人替我照管这个家。仆人们得哄得他们舒舒心心，这个家还得有威有识地治理着。你们使我这一趟得以成行，我怎么谢你们也谢不够。”
 
@@ -215,9 +215,9 @@ There were many wonderful things to find in the fields and woods, and Cornelli n
 
 The teacher had just left the house. Owing to her father’s departure, there had been plenty of material for sentences in her grammar lesson. All the child’s answers to his questions had come so promptly today that the teacher had ended his lesson on the stroke of the hour. He also gave Cornelli special praise for the excellent work she had done. Then he heartily shook her hand.
 ===Chinese===
-第二天一大早，院长就动身走了。
+第二天一大早，厂长就动身走了。
 
-伊勒溪的村子——教堂和校舍都在那儿——离铁工厂相当远。科内莉不能天天去那儿上学，因为路实在太远了。于是她在家里念书，父亲挑选的教师每天早晨来，把该学的科目一门门都教给她。下午她就自由了，只除了要为第二天做的功课。那也费不了多少工夫，所以直到如今，这孩子过的实在是一种自由自在的日子。她总能腾出时间，每天去看一趟玛莎（Martha），跟老朋友长长地聊上一阵。她还可以在可爱的山毛榉林子里、沿着山坡随意游荡。她的时间从来没有人替她切割分派过。
+伊勒溪的村子——教堂和校舍都在那儿——离铸铁厂相当远。科内莉不能天天去那儿上学，因为路实在太远了。于是她在家里念书，父亲挑选的教师每天早晨来，把该学的科目一门门都教给她。下午她就自由了，只除了要为第二天做的功课。那也费不了多少工夫，所以直到如今，这孩子过的实在是一种自由自在的日子。她总能腾出时间，每天去看一趟玛莎（Martha），跟老朋友长长地聊上一阵。她还可以在可爱的山毛榉林子里、沿着山坡随意游荡。她的时间从来没有人替她切割分派过。
 
 田野和树林里有的是奇妙的好东西，只要太阳还照着，科内莉就怎么也看不厌。若是下雨落雪，拦住了她外出的脚步，她就把下午的时光消磨在玛莎那舒适的小屋里。在那儿她总是过得最舒坦，因为老太太的谈天和故事，对科内莉来说是一眼永不枯竭的快乐之泉。
 
@@ -260,7 +260,7 @@ Cornelli shouted with joy and patted the kid with new tenderness. She already pi
 
 科内莉欢喜得喊出声来，越发疼爱地抚摸小山羊崽。她已经在心里描画起他们俩将来一同坐车兜风的快活光景了。
 
-“听见铸造厂的铃声了吗？我看准是开饭的时辰了。如今你可得留点儿神，科内莉。记住，家里来了生客。”老马修有先见之明地说，“下午你再过来。”
+“听见铸铁厂的铃声了吗？我看准是开饭的时辰了。如今你可得留点儿神，科内莉。记住，家里来了生客。”老马修有先见之明地说，“下午你再过来。”
 
 ===Original===
 Cornelli had really heard nothing, for she had been absorbed in her new pet. She knew that she ought to appear punctually at her meals, so she left right away. She had also noticed that the ladies were not buried behind big newspapers, like her father. While running to the house, she passed a hydrant. There she remembered that she had to wash her hands, so she held them both under the pipe and rubbed them hard. Then dipping her face in, she rubbed it, too. She had nothing to dry herself with except a very small handkerchief.
@@ -320,7 +320,7 @@ Cornelli now came back and ate her soup. Her seat was beside her cousin and face
 ===Chinese===
 科内莉这时回来了，喝起她的汤。她的座位挨着表姐，正对着另一位女士。
 
-“你裙子上这儿挂着的是什么呀？”多尔纳小姐问，一脸厌恶地打量着那条小裙子。裙摆底下确实垂着什么东西。“这莫非是干草还是麦秸？瞧着实在不像个样子。我该不会是从马厩里直接过来的吧！”
+“你裙子上这儿挂着的是什么呀？”多尔纳小姐问，一脸厌恶地打量着那条小裙子。裙摆底下确实垂着什么东西。“这莫非是干草还是麦秸？瞧着实在不像个样子。你该不会是从马厩里直接过来的吧！”
 
 “就是从马厩来的。”科内莉答道。
 

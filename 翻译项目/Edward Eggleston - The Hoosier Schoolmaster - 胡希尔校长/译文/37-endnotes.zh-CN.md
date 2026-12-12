@@ -68,11 +68,11 @@
  Halliwell and Wright give “dogon” as a noun, and mark it Anglo-Norman, but they apparently know it only from Jamieson and the supplement to Jamieson, where “dogguin” is cited from Cotgrave as meaning “a filthie old curre,” and “doguin” from Roquefort, defined by “brutal, currish” [hargneux]. A word with the same orthography, “doguin,” is still used in French for puppy. It is of course a question whether the noun “dogon” and its French antecedents are connected with the American verb “dog-on.” It is easy to conceive that such an epithet as “dogon” might get itself mixed up with the word dog, and so become an imprecation. For instance, a servant in the family of a friend of mine in Indiana, wishing to resign her place before the return of some daughters of the house whom she had never seen, announced that she was going to leave “before them dog-on girls got home.” Here the word might have been the old epithet, or an abbreviated participle. “Dogged” is apparently a corruption of dog-on in the phrase “I’ll be dogged.” I prefer “dog-on” to “dogone,” because in the dialect the sense of setting a dog on is frequently present to the speaker, though far enough away from the primitive sense of the word, perhaps. ↩︎
 
 ===Chinese===
- 「Ay, there was Ruth when she was na wanted, but Ezra, dagont it looked as if Ezra had jumped clean out o' the Bible!」（是啊，不该来的露丝倒来了；可伊斯拉——天杀的，瞧那样子，伊斯拉简直是从《圣经》里整个儿跳出来的！）」
+ 「Ay, there was Ruth when she was na wanted, but Ezra, dagont it looked as if Ezra had jumped clean out o' the Bible!」（是啊，不该来的露丝倒来了；可伊斯拉——天杀的，瞧那样子，伊斯拉简直是从《圣经》里整个儿跳出来的！）
 
  说来奇怪，这个词作动词，在贾米森的苏格兰方言词典里竟寻不见，不过贾米森收了「dugon」作名词。在贾米森词典的补编里，它作「dogon」出现，仍是名词，还有个古复数「dogonis」，释作「一个蔑称」。贾米森引的例证出自霍格的《冬日故事集》卷一第 292 页，如下：
 
- 「What wad my father say if I were to marry a man that loot himsel' be thrashed by Tommy Potts, a great supple wi' a back nae stiffer than a willy brand? … When one comes to close quarters wi' him he's but a dugon.」（俺要是嫁了个任凭汤米·波茨揍、腰杆比柳条还软的大个子，俺爹会怎么说？……真跟他交起手来，他不过是个天杀货。）」
+ 「What wad my father say if I were to marry a man that loot himsel' be thrashed by Tommy Potts, a great supple wi' a back nae stiffer than a willy brand? … When one comes to close quarters wi' him he's but a dugon.」（俺要是嫁了个任凭汤米·波茨揍、腰杆比柳条还软的大个子，俺爹会怎么说？……真跟他交起手来，他不过是个天杀货。）
 
  哈利韦尔和赖特也收「dogon」作名词，标为盎格鲁-诺曼语源，不过他们显然只是从贾米森和贾米森补编里知道这个词——补编里从科特格雷夫引了「dogguin」，释为「a filthie old curre」（一条脏兮兮的老恶狗），又从罗克福尔引「doguin」，界说作「brutal, currish」〔凶横、狗性〕。同拼法的「doguin」，法文至今还当「小狗」用。名词「dogon」连同它的法文前身，同美语动词「dog-on」有没有渊源，当然是另一回事。不难设想：「dogon」这样一个骂名，满可以同 dog 这个词搅到一处，就此变成一句咒骂。譬如，印第安纳我一位朋友家里有个女仆，想在从未谋面的几位宅里小姐回来之前辞工，便宣称她要走，「before them dog-on girls got home」（趁那伙天杀的丫头还没回家）。这里的词，兴许还是那个老骂名，兴许是个缩略的分词。「Dogged」在「I'll be dogged」一语里，显然是 dog-on 的讹变。我取「dog-on」不取「dogone」，因为在这方言里，放狗咬人的那层意思，说话人心里常是有的——尽管离这个词的原始词义，或许已经很远了。 ↩︎
 
@@ -100,7 +100,7 @@
 
  She gimme a kick and sent me home.（她踹了俺一脚，打发俺回家。）」
 
- 战前弗吉尼亚的部分地区，「husk」或「hus'」指的却是玉米芯。「I smack you over wid a cawn-hus'」（俺拿玉米芯劈你）这样的恐吓，我常听一个黑人男孩对另一个喊。「Cob」是英国方言里「穗」的意思，我听说加拿大有人拿「a cob of corn」指一穗印第安玉米。就在写这条注的时候，「a cob of Indian corn」——意即一穗——还出现在皇家地理学会最近一次会议上一位名流演讲的报道里。有位女士告诉我，她在一本英国旅行家的书里读到过一句妙语：「美国人非常爱吃那种叫做 cob 的嫩谷物。」这些玉米词，都是经过一场混战才各得其位的。在弗吉尼亚最早的移民那里，to "shell" corn 是把玉米从苞壳里剥出来，那层壳，想必就叫 shell。类推的榜样，是剥豆。 ↩︎
+ 战前弗吉尼亚的部分地区，「husk」或「hus'」指的却是玉米芯。「I smack you over wid a cawn-hus'」（俺拿玉米芯劈你）这样的恐吓，我常听一个黑人男孩对另一个喊。「Cob」是英国方言里「穗」的意思，我听说加拿大有人拿「a cob of corn」指一穗印第安玉米。就在写这条注的时候，「a cob of Indian corn」——意即一穗——还出现在皇家地理学会最近一次会议上一位名流演讲的报道里。有位女士告诉我，她在一本英国旅行家的书里读到过一句妙语：「美国人非常爱吃那种叫做 cob 的嫩谷物。」这些玉米词，都是经过一场混战才各得其位的。在弗吉尼亚最早的移民那里，to 「shell」 corn 是把玉米从苞壳里剥出来，那层壳，想必就叫 shell。类推的榜样，是剥豆。 ↩︎
 
 ===Original===
 10. This word “plunder” is probably from Pennsylvania, as it is exactly equivalent to the German word *plunder*, in the sense of household effects, the original meaning of the word in German. Any kind of baggage may be called “plunder,” but the most accepted sense is household goods. It is quite seriously used. I have seen bills of lading on the Western waters certifying that A. B. had shipped “1 lot of plunder;” that is, household goods. It is here used figuratively for goods in general. ↩︎
@@ -136,7 +136,7 @@
 
  And fell in the fire（一头栽进火里）
 
- And kicked up a chunk.」（蹬起来一根柴头。）」
+ And kicked up a chunk.」（蹬起来一根柴头。）
 
  ↩︎
 
@@ -210,6 +210,6 @@
 28. Written in 1871. ↩︎
 
 ===Chinese===
-27. 「bagonet」这个形态不见于各种词汇表，但当年确是这么说的。《世纪词典》收了「bagnet」，哈利韦尔和赖特都收了「baginet」——*g* 看来是软音，不过两人在分辨古籍转录与方言拼音这一点上，都不很清楚。我倒觉得，这个「bagonet」作为「bayonet」（刺刀）的讹变是不可能的，它倒是提示：这个词 另有渊源，未必是从「巴约讷」（Bayonne）来的那个悬而未决的说法。 ↩︎
+27. 「bagonet」这个形态不见于各种词汇表，但当年确是这么说的。《世纪词典》收了「bagnet」，哈利韦尔和赖特都收了「baginet」——*g* 看来是软音，不过两人在分辨古籍转录与方言拼音这一点上，都不很清楚。我倒觉得，这个「bagonet」作为「bayonet」（刺刀）的讹变是不可能的，它倒是提示：这个词另有渊源，未必是从「巴约讷」（Bayonne）来的那个悬而未决的说法。 ↩︎
 
 28. 写于 1871 年。 ↩︎

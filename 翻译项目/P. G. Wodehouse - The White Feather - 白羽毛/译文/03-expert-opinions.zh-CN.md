@@ -72,11 +72,12 @@ For Wrykyn had fallen for the time being on evil days. It was experiencing the r
 Allardyce resumed his melancholy remarks. “But, as I was saying, it’s not only that the footer’s rotten. That you can’t help, I suppose. It’s the general beastliness of things that I bar. Rows with the town, for instance. We’ve been having them on and off ever since you left. And it’ll be worse now, because there’s an election coming off soon. Are you fellows stopping for the night in the town? If so, I should advise you to look out for yourselves.”
 “Thanks,” said Clowes. “I shouldn’t like to see Trevor sandbagged. Nor indeed, should I﻿—for choice﻿—care to be sandbagged myself. But, as it happens, the good Donaldson is putting us up, so we escape the perils of the town.
 ===Chinese===
+
 “那滋味一定够呛，”特雷弗同情地说，“幸亏我当队长没赶上荒年。”
 “怪就怪在人越臭，架子越大。你会看见一些家伙——搁在好年景连三队都进不去——穿着一队的运动外套、一队的围巾、一队的长袜满街晃，毛衣边上还滚着一队的校色。我就纳闷，他们怎么不干脆拿一队校色往脸上刺花。”
 “那倒能给其中几位增色。”克洛斯说。
 阿拉代斯继续发他的牢骚：“不过，正如我方才所说，问题不光是足球烂——这个嘛，也算没法子。我受不了的是样样都烂。比如说，跟镇上打架。自打你们走后，这种事就没断过。往后还会更糟，因为竞选马上就要开始了。你们两位今晚要在镇上过夜吗？要是在，我劝你们自己当心点。”
-“多谢，”克洛斯说，“我可不愿看见特雷弗吃闷棍。说实在的，要依我挑，我自己也不乐意吃闷棍。不过赶巧好心的唐纳森（Donaldson）先生留我们住，镇上的种种凶险便与我们无缘了。
+“多谢，”克洛斯说，“我可不愿看见特雷弗吃闷棍。说实在的，要依我挑，我自己也不乐意吃闷棍。不过赶巧好心的唐纳森（Donaldson）先生留我们住，镇上的种种凶险便与我们无缘了。”
 
 ===Original===
 “Everybody seems so beastly slack now,” continued Allardyce. “It’s considered the thing. You’re looked on as an awful blood if you say you haven’t done a stroke of work for a week. I shouldn’t mind that so much if they were some good at anything. But they can’t do a thing. The footer’s rotten, the gymnasium six is made up of kids an inch high﻿—we shall probably be about ninetieth at the Public Schools’ Competition﻿—and there isn’t anyone who can play racquets for nuts. The only thing that Wrykyn’ll do this year is to get the Lightweights at Aldershot. Drummond ought to manage that. He won the Feathers last time. He’s nearly a stone heavier now, and awfully good. But he’s the only man we shall send up, I expect. Now that O’Hara and Moriarty are both gone, he’s the only chap we have who’s up to Aldershot form. And nobody else’ll take the trouble to practice. They’re all too slack.”

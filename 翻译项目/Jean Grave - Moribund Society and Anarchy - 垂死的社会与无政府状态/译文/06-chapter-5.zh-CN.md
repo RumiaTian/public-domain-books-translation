@@ -66,9 +66,13 @@ Now, the workman, who is paid right along for his labor and consequently runs no
 ===Chinese===
 资产阶级社会（bourgeois society）既以资本为根基，而资本又以货币为代表，经济学家们为了掩盖资本在生产与交换的作业中所扮演的特殊角色，便把一切都化约为资本。男子使妻子受孕、生儿育女，是支出资本；但他也创造资本，因为孩子长大成人之后便是——资本！工人在生产中耗费的肌肉力量——资本！（顺便请注意，工人无论从事何种工作，除了双臂之外，所投入的智力往往还高于承包人；但倘若这样就得为工人算两份资本，而那会使经济学家们的计算陷入窘境，所以他们对此缄口不提。）然而，把人类活动尽数化约为资本，终究解释不了货币资本（money-capital）的来历，于是经济学家们又发现：“货币资本乃是勤勉而节俭之人未曾即刻消费、而留存下来以备将来之需的那一部分劳动。”恰在这里，这笔计算变得有趣起来。凡投入使用的资本，经济学家们斩钉截铁地断言：——
 
-- 它应当产出一笔与其自身价值相等的金额，以便彻底地自我重置；
+-
 
-- 这笔投入使用的资本既然冒着风险，就应当产出一笔剩余价值（surplus value），它代表着弥补上述风险的一笔保险费（insurance-premium）。
+它应当产出一笔与其自身价值相等的金额，以便彻底地自我重置；
+
+-
+
+这笔投入使用的资本既然冒着风险，就应当产出一笔剩余价值（surplus value），它代表着弥补上述风险的一笔保险费（insurance-premium）。
 
 至于工人，他既随时领取劳动报酬、因而不冒任何风险，便仅有权主张第一项要求：所得恰足以补偿他耗费的资本；也就是说，恰足以吃饭、穿衣、安身，并最终修复他耗损的气力。他抚养的孩子，也不该多于其工资盈余所允许的数目。
 
@@ -88,7 +92,7 @@ Would the gentlemen economists, who talk to us of the greater intelligence of th
 Now, let us suppose that the well-situated workman, instead of continuing to invest his savings in values of any kind, sets himself up in business on his own account after he has gathered together a certain amount. This is becoming more and more impossible, thanks to machinery, which requires the concentration of enormous capital and leaves no room for the isolated workman; but we will assume its possibility and suppose that this workman-employer works alone. If the postulate of political economy be true, that every faculty of man is employed capital, and that it produces a fortune for him who puts it into use, here is an individual who invests money-capital, force-capital, and intelligence-capital; having to divide with nobody it will not be long till he sees his money-capital increase tenfold in his hands, and becomes in his turn a millionaire.
 
 ===Chinese===
-经济学家先生们向我们侈谈资本家的智力何等高超，他们可敢断言：那些凭交易所里的一击、凭股票投机与垄断而卷走数百万的人，所耗费的智力也高出百万倍——且不说高于那个在本行堪称艺匠的工人，甚至高于最低贱行当里最卑微的工人？试取一名工人，姑且设他属于最受眷顾之列：与最不受眷顾者相比工资优厚，没有被迫赋闲的时期，也没有疾病。这名工人可过得上那种更宽广的生活——那种本应确保给生产者的生活，好让他在劳动的同时满足身体与智力的需要？废话！他的需要纵然再有限，他也满足不了其中的百分之一。他若想为晚年攒下几个铜板，还必须把需要压缩得更小。而无论他何等吝俭，他永远攒不够足以不再劳动而生活的钱财。他在生产年期里积攒的储蓄，几乎抵不上年老所带来的亏空，除非他继承一笔遗产，或碰上什么与劳动全不相干的意外之财。而每有这样一名受眷顾的工人，又有多少悲惨的人连充饥的东西都没有！机器的发展使剥削者得以裁减人手；失业者愈来愈多，压低了工资，也使被迫赋闲（enforced idleness）的时期成倍增加；疾病又使他们进一步减少，以致“境况宽裕的工资劳动者”（“the wage-earner in good circumstances”）越来越沦为神话；工人非但别指望摆脱苦难，倘若资本主义社会再延续得更久，他只能预期自己陷得更深。
+经济学家先生们向我们侈谈资本家的智力何等高超，他们可敢断言：那些凭交易所里的一击、凭股票投机与垄断而卷走数百万的人，所耗费的智力也高出百万倍——且不说高于那个在本行堪称艺匠的工人，甚至高于最低贱行当里最卑微的工人？试取一名工人，姑且设他属于最受眷顾之列：与最不受眷顾者相比工资优厚，没有被迫赋闲的时期，也没有疾病。这名工人可过得上那种更宽广的生活——那种本应确保给生产者的生活，好让他在劳动的同时满足身体与智力的需要？废话！他的需要纵然再有限，他也满足不了其中的百分之一。他若想为晚年攒下几个铜板，还必须把需要压缩得更小。而无论他何等吝俭，他永远攒不够足以不再劳动而生活的钱财。他在生产年期里积攒的储蓄，几乎抵不上年老所带来的亏空，除非他继承一笔遗产，或碰上什么与劳动全不相干的意外之财。而每有这样一名受眷顾的工人，又有多少悲惨的人连充饥的东西都没有！机器的发展使剥削者得以裁减人手；失业者愈来愈多，压低了工资，也使被迫赋闲（enforced idleness）的时期成倍增加；疾病又使工资进一步减少，以致“境况宽裕的工资劳动者”（“the wage-earner in good circumstances”）越来越沦为神话；工人非但别指望摆脱苦难，倘若资本主义社会再延续得更久，他只能预期自己陷得更深。
 
 现在，姑且假设这位处境优裕的工人不再把积蓄继续投于任何形式的资产，而是在攒起一定数额之后，独立开业，自任其主。由于机器要求巨额资本的集中、再不容孤立的工人立足，这种可能正变得愈来愈小；但我们姑且承认其可能，并假设这位工人兼雇主独自经营。倘若政治经济学的公设当真成立——人的每一种官能都是投入使用之资本，都会为运用它的人产出一笔财富——那么这里就有一个人，同时投入了货币资本、力量资本与智力资本；既然无需与任何人分肥，那么用不了多久，他就会眼见自己的货币资本在手里增至十倍，进而自己也成了百万富翁。
 

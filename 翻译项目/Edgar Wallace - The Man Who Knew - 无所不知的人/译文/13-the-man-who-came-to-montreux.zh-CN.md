@@ -24,7 +24,7 @@ The little investigator beaming in the background took Frank’s hand and shook 
 The girl threw off her fur wrap and unbuttoned her gloves as the waiter placed the big silver tray on the table before her.
 
 ===Chinese===
-“您这恭维话说得可真别扭，是不是？”她问。
+“你这恭维话说得可真别扭，是不是？”她问。
 她衣着精致入时，又有英国女人少有人及的那份从容气度。她深谙穿衣之道，从小帽轻盈的帽顶到一双小脚的足尖，最挑剔的评论家也挑不出半点不合意。世上有的是穿着讲究的女人，其实不过是些衣架子；也有的是十足的贵妇，怎么看都是贵妇，裙子却穿得骇人，标榜的品味更是糟不可言。
 梅·纳托尔是位贵妇，而且衣着华贵得体。
 “等你把我端详够了，弗兰克，”她说，“给我们讲讲你都做了些什么吧。不过先叫茶来。你认识曼先生吧？”

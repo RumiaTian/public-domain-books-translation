@@ -8,7 +8,8 @@ Travelling all that long summer day, first from the southwest of England to the 
 "We'd better discuss matters," answered Breton. "The place is in a narrow valley called Fossdale, some six or seven miles away across these fells, and as wild a walk as any lover of such things could wish for. It's half-past nine now, Spargo: I reckon it will take us a good two and a half hours, if not more, to do it. Now, the question is—Do we go straight there, or do we put up for the night? There's an inn here at this junction: there's the Moor Cock Inn a mile or so along the road which we must take before we turn off to the moorland and the fells. It's going to be a black night—look at those masses of black cloud gathering there!—and possibly a wet one, and we've no waterproofs. But it's for you to say—I'm game for whatever you like."
 
 ===Chinese===
-整个漫长的夏日，斯帕戈（Spargo）与布雷顿（Breton）一路奔波，先从英格兰西南部赶到中部地区，再从中部北上，深夜时分抵达约克郡（Yorkshire）与威斯特摩兰（Westmoreland）交界处的霍伊斯枢纽站（Hawes' Junction），在半明半暗的夜色里，望见四周耸起一片巍巍高山的巨影，隆起在那片荒凉寂寥的旷野之间。夜已如此之深，四下静得出奇，只有近旁某处瀑布的低吟划破沉寂；眼前这片景象摄人心魄，引人遐思。斯帕戈恍然觉得，伦敦已在百万英里之外，人世的匆忙喧嚣恍如另一个星球上的事物。山谷间随处可望见几点灯火，却寥寥无几；就在他眺望之际，已有几盏闪烁着熄灭了。显然，他和布雷顿马上就要独自与这一夜做伴了。
+
+整个漫长的夏日，斯帕戈与布雷顿一路奔波，先从英格兰西南部赶到中部地区，再从中部北上，深夜时分抵达约克郡与威斯特摩兰（Westmoreland）交界处的霍伊斯枢纽站（Hawes' Junction），在半明半暗的夜色里，望见四周耸起一片巍巍高山的巨影，隆起在那片荒凉寂寥的旷野之间。夜已如此之深，四下静得出奇，只有近旁某处瀑布的低吟划破沉寂；眼前这片景象摄人心魄，引人遐思。斯帕戈恍然觉得，伦敦已在百万英里之外，人世的匆忙喧嚣恍如另一个星球上的事物。山谷间随处可望见几点灯火，却寥寥无几；就在他眺望之际，已有几盏闪烁着熄灭了。显然，他和布雷顿马上就要独自与这一夜做伴了。
 
 “还有多远？”离开车站时，他问布雷顿。
 
@@ -106,7 +107,8 @@ Outside, in the almost tangible darkness, Breton clutched Spargo's arm. "Who's t
 "Go ahead!" said Spargo. "It's the first time in my life I ever did anything of this sort, but we're going on if it takes us all night. I couldn't sleep in any bed now that I've heard there's somebody ahead of us. Go first, old chap, and I'll follow."
 
 ===Chinese===
-“想不出来，”斯帕戈答道，“那家伙说话的当口，我一直在琢磨。可是——反正是个抢在咱们前头的人。决不是拉思伯里（Rathbury）——他可不是板着脸的人。天哪，布雷顿，这么黑的天，你究竟怎么认路？”
+
+“想不出来，”斯帕戈答道，“那家伙说话的当口，我一直在琢磨。可是——反正是个抢在咱们前头的人。决不是拉思伯里——他可不是板着脸的人。天哪，布雷顿，这么黑的天，你究竟怎么认路？”
 
 “待会儿你就明白了。先顺着大路走一小段，然后从那边山坡拐上去。到了顶上，要是夜色能稍亮一点，就该望得见大舒纳山（Great Shunnor Fell）和拉夫利锡特山（Lovely Seat）——两座都远超两千英尺，山势巍然耸立。咱们要朝着两山之间正对的那一点走。不过我提醒你，斯帕戈，这路够呛！”
 
@@ -120,9 +122,10 @@ Breton went steadily forward along the road. That was easy work, but when he tur
 "There is another way—down the valley, by Thwaite Bridge and Hardraw," answered Breton, "but it's miles and miles round. This is a straight cut across country, and in daylight it's a delightful walk. But at night—Gad!—here's the rain, Spargo!"
 
 ===Chinese===
+
 布雷顿沿着大路稳稳前行。这一段还算轻松，可等他拐下大路，顺着一条显然不过是羊肠小径的道往山坡上穿行时，斯帕戈的苦头就来了。他只觉得自己像在一场梦魇里走路，眼中所见的一切都被放大、拔高了：头顶越染越暗的夜空；群山高耸的朦胧轮廓；冷杉与松树嶙峋如鬼影；还有布雷顿那闷声不响、却稳稳当当在前面开路的身影。脚下的地时而松软如海绵，时而乱石嶙峋；不止一次，他的脚踝绊进铁丝般韧硬的石楠丛，踉跄跌倒，磕破了膝盖。到最后，他索性认了命，只盯着布雷顿映在天幕上的身影，一步一步死死跟上。
 
-沉默了好一阵之后，他开口问道：“除了这条就没别的路了吗？你是说，那两位——埃尔菲克（Elphick）和卡德尔斯顿（Cardlestone）——也会走这条路？”
+沉默了好一阵之后，他开口问道：“除了这条就没别的路了吗？你是说，那两位——埃尔菲克和卡德尔斯顿——也会走这条路？”
 
 “倒是有另一条路——顺着山谷往下，走斯韦特桥（Thwaite Bridge）和哈德罗（Hardraw），”布雷顿答道，“可要兜上好多好多英里的圈子。这一条是直插过去的近路，白天走起来痛快得很。可到了夜里——天哪！——雨来了，斯帕戈！”
 
@@ -138,9 +141,10 @@ The rain came down as it does in that part of the world, with a suddenness that 
 "Possible," replied Spargo. "One never knows. I only wish we'd been a few hours earlier. For I wanted to have the first word with those two."
 
 ===Chinese===
+
 雨泼了下来，就像那一带地方的雨惯常的下法，说来就来，又猛又急。灰蒙蒙的夜整个被吞没了；斯帕戈只意识到自己站在一片无边的空寂之中，正被渐渐浇成个落汤鸡。好在布雷顿眼力更尖，又更熟悉情形，一把将同伴拽进一堆岩石背后避雨。两人紧紧挤作一团时，他还低低笑了几声。
 
-“这可比在舰队街（Fleet Street）跑侦探新闻另是一码事了，斯帕戈，”他说，“可你偏要接着赶路，不是么？”
+“这可比在舰队街跑侦探新闻另是一码事了，斯帕戈，”他说，“可你偏要接着赶路，不是么？”
 
 “哪怕前面是急流洪水，我也要走下去，”斯帕戈答道，“要不是听说前头有那么个人，我本来兴许还能被劝得在‘松鸡客栈’过一夜。他若是冲着那两位去的，就是个知道内情的人。我想不明白的是——他究竟会是谁。”
 

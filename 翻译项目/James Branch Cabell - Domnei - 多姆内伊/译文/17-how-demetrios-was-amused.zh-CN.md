@@ -36,8 +36,6 @@ He seemed to get much joy of this mouth-filling periphrasis as sneeringly he spo
 
 他这样冷讥地提及他们共同的主人，似乎从这句满口堂皇的迂回尊号里得到了莫大的乐趣。
 
----
-
 ===Original===
 
 Now Melicent, in a loose robe of green Coan stuff shot through and through with a radiancy like that of copper, followed the thin, smiling Jew Ahasuerus. She came thus with bare feet into the Court of Stars, where the proconsul lay on the divan as though he had not ever moved from there. Tonight he was clothed in scarlet, and barbaric ornaments dangled from his pierced ears. These glittered now that his head moved a little as he silently dismissed Ahasuerus from the Court of Stars.

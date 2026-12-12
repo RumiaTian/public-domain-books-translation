@@ -6,7 +6,7 @@ The speaker nodded towards the wide-open French window of the high-ceilinged, ov
 The window gave access to a broad stone terrace. Beyond the terrace lay a wide lawn, bathed in bright moonlight, and across the lawn sauntered very slowly two figures, that of a tall man, and that of a slender woman dressed in a light-coloured frock. They were moving away from the beautiful old country-house where they were both staying as guests, making for an avenue of beeches.
 
 ===Chinese===
-“跟我讲讲莱克斯顿家的事吧，玛丽。你是在哪儿结识他们的？”弗洛拉·德斯蒙德小姐（Lady Flora Desmond）问她的女主人汉普顿太太。“方才席间我瞧着莱克斯顿太太，心想从没见过比这更好看的面孔。在我小时候，你这位小朋友准会被称作当年人们所谓的“职业美人”。”
+“跟我讲讲莱克斯顿家的事吧，玛丽。你是在哪儿结识他们的？”弗洛拉·德斯蒙德小姐（Lady Flora Desmond）问她的女主人汉普顿太太。“方才席间我瞧着莱克斯顿太太，心想从没见过比这更好看的面孔。在我小时候，你这位小朋友准会被称作当年人们所谓的‘职业美人’。”
 
 “她确实生得漂亮，而且是个招人疼的甜姐儿！瞧她这会儿，不正跟迈尔斯·拉什沃思（Miles Rushworth）在一块儿吗？”
 
@@ -27,7 +27,7 @@ She was a sharp-tongued, clever spinster who enjoyed putting her friends right, 
 
 她是个伶牙俐齿、聪明过人的老小姐，最喜欢纠正朋友的错处，把逆耳的实话直说给他们听。不过大家都能原谅罗德尼小姐，因为她嘴上虽然厉害，心地到底是善良的。
 
-“我那位百万富翁——随你怎么叫吧——是全英国最出色的业余台球手之一。我特意让杰克去把年轻一代里最棒的一位“职业球手”请了来。他只有今天晚上抽得出空，可如今呢，男的全体，外加两位女士，不是在台球室里打球就是围着看球，迈尔斯倒跑到花园里跟艾薇·莱克斯顿（Ivy Lexton）调情去了！”
+“我那位百万富翁——随你怎么叫吧——是全英国最出色的业余台球手之一。我特意让杰克去把年轻一代里最棒的一位‘职业球手’请了来。他只有今天晚上抽得出空，可如今呢，男的全体，外加两位女士，不是在台球室里打球就是围着看球，迈尔斯倒跑到花园里跟艾薇·莱克斯顿（Ivy Lexton）调情去了！”
 
 ===Original===
 “Not philandering, Mary,” observed Lady Flora, smiling. “Mr. Rushworth never philanders.”
@@ -102,7 +102,7 @@ She went on: “John Oram﻿—you know, Mary, the big solicitor﻿—once told 
 
 她接着说：“约翰·奥拉姆（John Oram）——就是那位大律师，玛丽，你知道的——有一回告诉我，在随便哪个年月里卖掉地产的十个人当中，到了十年期满，手里还留着些卖地价钱的，不过两个。”
 
-“杰维斯·莱克斯顿怕是挤不进那两个人里头，”他的女主人惋惜地说。
+“杰维斯·莱克斯顿怕是挤不进那两个人里头，”他的女主人惋惜地说，“艾薇今天跟我说，他们手头紧得可怕。”
 
 ===Original===
 “People often say that when it is laughably untrue! It’s the fashion to pretend one’s poor. Mrs. Lexton dresses beautifully. She must spend a great deal of money on her clothes,” interjected Joan Rodney.

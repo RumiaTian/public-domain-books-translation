@@ -24,9 +24,9 @@ It was early morning and the sun was shining, giving soft colours to our fields,
 ===Chinese===
 阿尔韦里克不知疲倦，因他正值年少；她亦不知疲倦，因她本无年岁。他们向前飞奔，他握住她的手；精灵国王扬起了胡须，正当他开始吟诵一道唯可诵念一次的符文——此符文一出，我们原野上的一切都无从招架——他们已穿过了暮色的边境；那符文震动了、搅扰了那些莉拉泽尔再不涉足的国土。
 
-当莉拉泽尔凝望我们所知的原野——那原野之于她，便如当初之于我们一般陌生——其间的美令她满心欢喜。她看见干草堆便笑出声来，爱极了它们那古拙的模样。一只云雀正在歌唱，莉拉泽尔对它说话，云雀却似听不懂；她便转向我们原野上别的可爱之物，因为这一切于她都是崭新的，便把那云雀忘了。说来也奇，此时已不是风铃草的花期，因毛地黄尽数盛放，山楂花已经谢了，野玫瑰却正开着。阿尔韦里克始终不明白这是怎么回事。
+当莉拉泽尔凝望我们所知的原野——那原野之于她，便如当初之于我们一般陌生——其间的美令她满心欢喜。她看见干草堆便笑出声来，爱极了它们那古拙的模样。一只云雀正在歌唱，莉拉泽尔对它说话，云雀却似听不懂；她便转向我们原野上别的可爱之物，因为这一切于她都是崭新的，便把那云雀忘了。说来也奇，此时已不是蓝风信花的花期，因毛地黄尽数盛放，山楂花已经谢了，野玫瑰却正开着。阿尔韦里克始终不明白这是怎么回事。
 
-正是清晨，阳光照耀，将柔柔的色彩铺在我们原野之上；莉拉泽尔在这些原野间欢欣不已，那些寻常之物之能令她快乐，实多于人们所能相信人间日常景象中所含的。她是那样欣喜，那样欢畅，一声声惊呼与欢笑，以至于自此以后，在阿尔韦里克看来，金凤花里竟有他从未梦见的美丽，而大车之上也有他从未想到的意趣。每一刻，她都带着一声快乐的惊呼，发现一样大地的珍宝——那是他从未晓得竟如此美好的。随后，他望着她将一种比野玫瑰所带来的还要纤柔的美带到我们原野之间，这才看见：她那顶冰之王冠，已悄然融化不见了。
+正是清晨，阳光照耀，将柔柔的色彩铺在我们原野之上；莉拉泽尔在这些原野间欢欣不已，那些寻常之物之能令她快乐，实多于人们所能相信人间日常景象中所含的。她是那样欣喜，那样欢畅，一声声惊呼与欢笑，以至于自此以后，在阿尔韦里克看来，毛茛里竟有他从未梦见的美丽，而大车之上也有他从未想到的意趣。每一刻，她都带着一声快乐的惊呼，发现一样大地的珍宝——那是他从未晓得竟如此美好的。随后，他望着她将一种比野玫瑰所带来的还要纤柔的美带到我们原野之间，这才看见：她那顶冰之王冠，已悄然融化不见了。
 
 ===Original===
 And thus she came from the palace that may only be told of in song, over the fields of which I need not tell, for they were the familiar fields of Earth, that the ages change but little and only for a while, and came at evening with Alveric to his home.
@@ -54,7 +54,7 @@ Thence Alveric and Lirazel went to the holy place of the Freer. And when they fo
 
 沿山谷上传来铁匠打铁的声音，回响得迟了些。这位铁匠，正是当年那群人前往那间深红长厅觐见厄尔领主时的代言人。这些人这时都还在世；因为岁月纵然流过厄尔之谷，一如流过我们所知的一切原野，却是缓缓流过，不像在我们那些城市里一般。
 
-阿尔韦里克和莉拉泽尔由此前往教士（the Freer）的圣所。寻见教士之后，阿尔韦里克请他以基督圣礼（Christom rites）为他们行婚礼。教士一见莉拉泽尔的美在他那小小的圣所中、于诸般寻常之物间熠熠闪耀——他原曾用偶或在集市上买来的种种小玩意装饰他小屋的墙壁——便立刻害怕她并非凡人之族。待他问她从何处来、她欣然答以「精灵国」时，这位好心人便双手交握，恳恳切切地告诉她，那片国土上的一切生灵都居于拯救之外。可她只是微笑，因为她在精灵国时向来是闲闲的快乐，而此刻她心中只挂着阿尔韦里克一人。教士于是转身去翻他的书，看看该如何是好。
+阿尔韦里克和莉拉泽尔由此前往教士的圣所。寻见教士之后，阿尔韦里克请他以基督圣礼为他们行婚礼。教士一见莉拉泽尔的美在他那小小的圣所中、于诸般寻常之物间熠熠闪耀——他原曾用偶或在集市上买来的种种小玩意装饰他小屋的墙壁——便立刻害怕她并非凡人之族。待他问她从何处来、她欣然答以「精灵国」时，这位好心人便双手交握，恳恳切切地告诉她，那片国土上的一切生灵都居于拯救之外。可她只是微笑，因为她在精灵国时向来是闲闲的快乐，而此刻她心中只挂着阿尔韦里克一人。教士于是转身去翻他的书，看看该如何是好。
 
 ===Original===
 For a long while he read in silence but for his breathing, while Alveric and Lirazel stood before him. And at last he found in his book a form of service for the wedding of a mermaid that had forsaken the sea, though the good book told not of Elfland. And this he said would suffice, for that the mermaids dwelt equally with the elf-folk beyond thought of salvation. So he sent for his bell and such tapers as are necessary. Then, turning to Lirazel, he bade her forsake and forswear and solemnly to renounce all things pertaining to Elfland, reading slowly out of a book the words to be used on this wholesome occasion.

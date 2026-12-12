@@ -244,13 +244,14 @@ Basil’s eyes were shining in the twilight like lamps.
 A severe servant in black and white opened the door to us: on receiving my friend’s name his manner passed in a flash from astonishment to respect. We were ushered into the house very quickly, but not so quickly but that our host, a white-haired man with a fiery face, came out quickly to meet us.
 
 ===Chinese===
+
 巴兹尔的眼睛在暮色里亮得像两盏灯。
 
 「我本以为，」他说，「我已经活过了虚荣的年纪。」
 
 「这会儿你又想要什么？」我喊道。
 
-「我想要，」他放声喊道，「一个姑娘穿上新裙子时想要的东西；我想要一个男孩报名要跟级长打一场山响的比赛时想要的东西——我想要找个人看看，我是个多了不起的家伙。我对那个人的判断，正同我对你就着一顶帽子一样确凿。你说没法检验。我说能检验。我带你去看我的老朋友博蒙特。此人识得，其乐无穷。」
+「我想要，」他放声喊道，「一个姑娘穿上新裙子时想要的东西；我想要一个男孩报名要跟级长打一场山响的比赛时想要的东西——我想要找个人看看，我是个多了不起的家伙。我对那个人的判断，正同我对你头上戴着一顶帽子一样确凿。你说没法检验。我说能检验。我带你去看我的老朋友博蒙特。此人识得，其乐无穷。」
 
 「你该不会当真——」我开口。
 
@@ -672,6 +673,7 @@ It was a large loose piece of white wrapping paper, which Mr. Jasper Drummond re
 “Not at all,” said Basil indulgently; “he ought to be in the Club of Queer Trades.”
 
 ===Chinese===
+
 「这是什么？」德拉蒙德把纸摔在地上，带着一种最后的狂怒喊道。
 
 「是什么？」格兰特答道，嗓音扬起，化作一段壮丽的吟诵。「是什么？这是一门伟大的新职业。一门伟大的新行当。我承认，略有不道德，但仍然伟大，像海盗这一行。」
@@ -682,7 +684,7 @@ It was a large loose piece of white wrapping paper, which Mr. Jasper Drummond re
 
 「可它到底是什么玩意儿？」德拉蒙德和我异口同声，近乎亵渎地喊道。
 
-「它就是，」格兰特平静地说，「机锋组织者（Organizer of Repartee）这门伟大的新行当。地上这位胖老绅士，想必给二位留下了又蠢又有钱的印象。容我来洗刷他的人品。他跟我们一样，又聪明，又穷。他也根本不胖；那一身全是垫的。他也不算怎么老，他的名字也不叫乔蒙德利。他是个骗子，而且是个妙不可言的全新品种的骗子。他受雇于晚宴，专门替别人铺垫妙语。按照事先商定的方案（就在那页纸上），他说出为自己安排好的蠢话，他的主顾说出为他安排好的聪明话。简而言之，他把自己出租给人抢白，一晚一基尼。」
+「它就是，」格兰特平静地说，「机锋组织者（Organizer of Repartee）这门伟大的新行当。地上这位胖老绅士，想必给二位留下了又蠢又有钱的印象。容我来洗刷他的人品。他跟我们一样，又聪明，又穷。他也根本不胖；那一身全是垫的。他也不算怎么老，他的名字也不叫乔蒙德利。他是个骗子，而且是个妙不可言的全新品种的骗子。他受雇于晚宴，专门替别人铺垫妙语。按照事先商定的方案（就在那页纸上），他说出为自己安排好的蠢话，他的主顾说出为他安排好的聪明话。简而言之，他把自己出租给人抢白，一晚一几尼。」
 
 「那么温波尔这个家伙——」德拉蒙德愤然开口。
 

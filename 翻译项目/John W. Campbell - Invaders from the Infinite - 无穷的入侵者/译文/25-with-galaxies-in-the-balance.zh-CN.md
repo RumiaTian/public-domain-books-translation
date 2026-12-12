@@ -222,11 +222,12 @@ He turned the two enormous forces simultaneously on the point where he knew the 
 Then he released them. Instantly there was a terrific gout of light on that wall of blackness. The ship trembled, and space turned gray about them. The black wall dissolved into grayness in one spot, as a flood of energy beyond comprehension exploded from it. The enormously strong cosmium wall dented as the pressure of the escaping radiation struck it, and turned X-ray hot under the minute percentage it absorbed. The triple-ray bent away, and faded to black as the cosmic force playing about it, actually twisted space beyond all power of its mechanism to overcome. Then, in the tiniest fraction of a second it was over, and again there was blackness and only the brilliant, blinding blue of the cosmium wall testified to its enormous temperature, cooling now far more slowly through green to red.
 
 ===Chinese===
+
 “挡住了！”阿科特喜道。“现在，该给他们点值得琢磨的东西了。磁体与热射线！”
 
 他把两股巨力同时指向他确知要塞所在的那个点——尽管隔着护住他的黑壁，那里什么也看不见。而从他这一侧望去，塞特全行星系正倾力灌注其中的那个点上的能量，同样无影无形。
 
-随后他放开了它们。刹那间，那面黑暗之壁上爆出一团骇人的光。船体震颤，四周的空间转为灰白。黑壁在一处溶解成灰，一股超乎理解的能量洪流自那里炸裂而出。坚固无比的科斯米姆壁在逸散辐射的压力下凹陷，又因所吸收的区区一小部分而灼热至放射X射线的地步。三重射线被拗得荡开，黯淡至黑——环绕它嬉游的宇宙之力，硬是把空间扭拧到它的机构万难克服的地步。然后，在极短的一瞬，一切结束，黑暗重临，唯有科斯米姆壁那明亮炫目的湛蓝，昭示着它那骇人的高温——如今冷却徐缓了许多，由蓝转绿，由绿转红。
+随后他放开了它们。刹那间，那面黑暗之壁上爆出一团骇人的光。船体震颤，四周的空间转为灰白。黑壁在一处溶解成灰，一股超乎理解的能量洪流自那里炸裂而出。坚固无比的科斯米姆壁在逸散辐射的压力下凹陷，又因所吸收的区区一小部分而灼热至放射 X 射线的地步。三重射线被拗得荡开，黯淡至黑——环绕它嬉游的宇宙之力，硬是把空间扭拧到它的机构万难克服的地步。然后，在极短的一瞬，一切结束，黑暗重临，唯有科斯米姆壁那明亮炫目的湛蓝，昭示着它那骇人的高温——如今冷却徐缓了许多，由蓝转绿，由绿转红。
 
 ===Original===
 “Lord—you’re right, Zezdon Afthen. I’m going to sleep,” called Arcot. And the ship was suddenly far, far away from Thett. Morey took over, and Arcot slept. First Morey straightened the uninjured wall and ironed out the dents.
@@ -252,6 +253,7 @@ Then he released them. Instantly there was a terrific gout of light on that wall
 “My friend, you, too, are tired. Sleep, sleep soundly, sleep till I call—sleep!” And Morey slept under Zezdon Afthen’s will, till Torlos carried him gently to his room. Then Afthen let the sleep relax to a natural one. Wade decided he might as well follow under his own power, for now he knew he was tired, and could not overcome Zezdon Afthen, who was not.
 
 ===Chinese===
+
 “阿科特累了，一时忘了。他把磁体与热射线对准了它。热射线与那固态物质相搏，用的正是创造它的同一种能量，且后备之储同样无穷。磁体则把它连同我们四周的空间一并拗弯。结果便是你们看见的那场可怖的能量宣泄，还有壁上那个洞。整个塞特星也休想在它上面留下一丝印痕。倒是自己人的一道射线，在它上面轰了个窟窿，”莫里笑着说完。因为他也爱这威灵赫赫的造物——爱他朋友头脑里那些几近活物的念头。
 
 “可它跟空间防御一样糟：双向皆然。我们的东西出不去，他们的也进不来。凡我们用以攻击他们的东西，都会攻击到这面壁本身，从而将它毁掉——而它是会反抗的。”
@@ -259,8 +261,6 @@ Then he released them. Instantly there was a terrific gout of light on that wall
 “我们的处境反倒比先前更糟了！”莫里怏怏道。
 
 “我的朋友，你也累了。睡吧，沉沉地睡，睡到我叫你为止——睡！”莫里便在泽兹登·阿夫森的意志下沉沉睡去，直到托洛斯轻轻把他抱回房间。随后阿夫森让这睡眠松缓为自然睡眠。韦德心想，自己索性也自主入睡的好——他如今自知已倦，而绝拗不过尚无倦意的泽兹登·阿夫森。
-
----
 
 ===Original===
 On Thett, the fort was undestroyed, and now floating on its power units in a sea of blazing lava. Within, men were working quickly to install a second set of the new tubes in the molecular motion ray screen, and other men were transmitting the orders of the Sthanto who had come here as the place of actually greatest safety.
@@ -316,7 +316,8 @@ Ranstud had come up behind them, and overheard the later part of this conversati
 “We have, Great Councilor. And I for one believe it, for he sucked the power from our generators. So might he suck the power from the inconceivably greater generators of the Suns. I believe that we should treat with them, for if they be like the peace-loving fools of Venone, we might win a respite in which to learn their secret.”
 
 ===Chinese===
-“科学智识评议员（Councilor of Science-wisdom），他们告诉我们：我们的功率在减损，我们的发电机所放出的功率寥寥无几；而当他的功率小得可怜之时，我们却仍保有甚多。”
+
+“科学智识评议员（Councilor of Science-wisdom），它们告诉我们：我们的功率在减损，我们的发电机所放出的功率寥寥无几；而当他的功率小得可怜之时，我们却仍保有甚多。”
 
 “他的功率来自何处，那个神话你可曾听说——说他从整个‘空间之岛’的群星汲取功率？”
 

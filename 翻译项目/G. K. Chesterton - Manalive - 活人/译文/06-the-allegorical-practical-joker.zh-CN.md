@@ -172,7 +172,7 @@ There was no noise for an instant and no motion except that the silent Michael M
 
 「他说了什么，我无从奉告，」皮姆很快地答道，「但我非常担心那不是真话。明摆着的事实是：此人沾遍了人类一切已知的罪名。我向您保证，全部文件都在我手里。我有他入室行窃的罪证，由一位极负盛名的英国副牧师签名。我还有——」
 
-「哦，可那儿有两位牧师呢。」玛丽喊道，带着某种温柔的急切，「所以那才好笑得多呀。」
+「哦，可那儿有两位副牧师呢。」玛丽喊道，带着某种温柔的急切，「所以那才好笑得多呀。」
 
 ===Original===
 The darkened glass doors of the house opened once more, and Inglewood appeared for an instant, making a sort of signal. The American doctor bowed, the English doctor did not, but they both set out stolidly towards the house. No one else moved, not even Michael hanging on the gate; but the back of his head and shoulders had still an indescribable indication that he was listening to every word.

@@ -140,13 +140,14 @@ The next morning, as they sat at the breakfast-table, Marie said:
 “Yes, I remember,” said Iola. “It all comes back to me like a dream. Oh, mamma! I have passed through a fiery ordeal of suffering since then. But it is useless,” and as she continued her face assumed a brighter look, “to brood over the past. Let us be happy in the present. Let me tell you something which will please you. Do you remember telling me about your mother and brother?”
 
 ===Chinese===
+
 “还有我，”哈里说，“也简直不敢相信，你就是我们自家的伊奥拉，就是我六年前认下的那位姐姐。”
 
 “我变了这么多吗？”伊奥拉问，唇边逸出一声轻叹。
 
 “哎呀，伊奥拉，”哈里说，“你从前可是我认得的最疯疯癫癫的姑娘，从早到晚又是笑、又是跳、又是唱。”
 
-“是啊，我记得，”伊奥拉说。“这一切像梦一样回到我眼前。哦，妈妈！打那以后，我经历了一场烈火般的磨难。可是，”她接着说下去，脸上透出明亮些的神色，“一味对过去愁眉不展是没有用的。让我们为眼前的日子欢喜吧。我告诉你们一件事，保管你们听了高兴。你还记得你从前跟我说起过你的母亲和弟弟吗？”
+“是啊，我记得，”伊奥拉说。“这一切像梦一样回到我眼前。哦，妈妈！打那以后，我经历了一场烈火般的磨难。可是，”她接着说下去，脸上透出明亮些的神色，“一味对过去愁眉不展是没有用的。让我们为眼前的日子欢喜吧。我告诉你们一件事，保管你们听了高兴。你还记得你从前跟我说起过你的母亲和哥哥吗？”
 
 ===Original===
 “Yes,” said Marie, in a questioning tone.
@@ -169,13 +170,14 @@ The next morning, as they sat at the breakfast-table, Marie said:
  You will find Him precious.”
 
 ===Chinese===
+
 “记得，”玛丽答道，语气里带着探询。
 
 “是这样，”伊奥拉接着说，眼里盛满欢喜，“我想，我已经找到他们了。”
 
 “这怎么可能！”玛丽惊呼道，满脸惊讶。“我们离散已经三十多年了。我怕是你弄错了。”
 
-“没有弄错，妈妈；我是凭着扎实的旁证下的结论。自从被人从你身边夺走以后，我经受了一场如围城般可怕的苦难，说给你听，只会撕痛你的心。如今回想起来，我还常常不寒而栗。最后把我攥在手心里的那个人，卑劣、粗暴，又残忍。联邦军开进 C—— 城的时候——我那时就住在那里——我还落在他手里。一批有色人种男子蜂拥投奔了联邦军的行列，领头的是位先生，我想那就是你的弟弟。他的一位朋友把我的事报告了驻地指挥官，指挥官当即下令放我自由。医院里给了我一个护士的职位。那位朋友临终的病榻，就是我看护的。可怜的人！在我颠沛流离的这些年月里，他是待我最好的朋友。我想是你弟弟的那位先生，似乎十分挂念他朋友的伤势，对他的死也哀恸不已。在战争末了那几场惨烈的大战之一——五叉口战役——中，他负了伤，被送进我做看护的病房。有一阵子他神志昏乱，昏乱中他有时把我当成他的母亲，有时又当成他的姐姐。我顺着他的痴想将就他，常在他躁动不宁时唱歌给他听，而我的嗓音几乎回回都能哄他入睡。有一天，我给他唱了那首我们从前在种植园常唱的老圣诗：
+“没有弄错，妈妈；我是凭着扎实的旁证下的结论。自从被人从你身边夺走以后，我经受了一场如围城般可怕的苦难，说给你听，只会撕痛你的心。如今回想起来，我还常常不寒而栗。最后把我攥在手心里的那个人，卑劣、粗暴，又残忍。联邦军开进 C—— 城的时候——我那时就住在那里——我还落在他手里。一批有色人种男子蜂拥投奔了联邦军的行列，领头的是位先生，我想那就是你的哥哥。他的一位朋友把我的事报告了驻地指挥官，指挥官当即下令放我自由。医院里给了我一个护士的职位。那位朋友临终的病榻，就是我看护的。可怜的人！在我颠沛流离的这些年月里，他是待我最好的朋友。我想是你弟弟的那位先生，似乎十分挂念他朋友的伤势，对他的死也哀恸不已。在战争末了那几场惨烈的大战之一——五叉口战役——中，他负了伤，被送进我做看护的病房。有一阵子他神志昏乱，昏乱中他有时把我当成他的母亲，有时又当成他的姐姐。我顺着他的痴想将就他，常在他躁动不宁时唱歌给他听，而我的嗓音几乎回回都能哄他入睡。有一天，我给他唱了那首我们从前在种植园常唱的老圣诗：
 
 > “忧伤低垂的灵魂啊，不要再悲叹，
  
@@ -194,6 +196,7 @@ The next morning, as they sat at the breakfast-table, Marie said:
 “After I had finished the hymn,” continued Iola, “he looked earnestly and inquiringly into my face, and asked, ‘Where did you learn that hymn? I have heard my mother sing it when I was a boy, but I have never heard it since.’ I think, mamma, the words, ‘I was lost but now I’m found; glory! glory! glory!’ had imprinted themselves on his memory, and that his mind was assuming a higher state of intellectuality. He asked me to sing it again, which I did, until he fell asleep. Then I noticed a marked resemblance between him and Harry, and I thought, ‘Suppose he should prove to be your long-lost brother?’ During his convalescence we found that we had a common ground of sympathy. We were anxious to be reunited to our severed relations. We had both been separated from our mothers. He told me of his little sister, with whom he used to play. She had a mole on her cheek which he called her beauty spot. He had the red spot on his forehead which you told me of.”
 
 ===Chinese===
+
 “我记得，”玛丽说着叹了一口气，往昔的记忆涌过了她的心头。
 
-“那首圣诗唱完之后，”伊奥拉接着说，“他恳切而探询地凝视着我的脸，问道：‘你从哪儿学来这首圣歌？我做孩子的时候，听我母亲唱过它，可打那以后，就再没有听人唱过。’妈妈，我想，那句‘我曾迷失，如今已被寻回；荣耀！荣耀！荣耀！’已经深印在他的记忆里，他的心智也正在向更高的境界升华。他请我再唱一遍，我便唱了又唱，直到他睡去。这时我才注意到，他和哈里长得明显相像，我心里想：‘万一他真是你那位失散多年的弟弟呢？’在他康复期间，我们发现彼此之间有了一片息息相通的同情之地。我们都渴望与离散的骨肉重新团聚。我们都是与母亲分开过的人。他跟我讲起他的姐姐，姐弟俩幼时常常一起玩耍。她脸颊上有一颗痣，他管它叫她的美人痣。他额头上那块红记，正是你从前对我说起过的那块。”
+“那首圣诗唱完之后，”伊奥拉接着说，“他恳切而探询地凝视着我的脸，问道：‘你从哪儿学来这首圣歌？我做孩子的时候，听我母亲唱过它，可打那以后，就再没有听人唱过。’妈妈，我想，那句‘我曾迷失，如今已被寻回；荣耀！荣耀！荣耀！’已经深印在他的记忆里，他的心智也正在向更高的境界升华。他请我再唱一遍，我便唱了又唱，直到他睡去。这时我才注意到，他和哈里长得明显相像，我心里想：‘万一他真是你那位失散多年的哥哥呢？’在他康复期间，我们发现彼此之间有了一片息息相通的同情之地。我们都渴望与离散的骨肉重新团聚。我们都是与母亲分开过的人。他跟我讲起他的小妹妹，兄妹俩幼时常常一起玩耍。她脸颊上有一颗痣，他管它叫她的美人痣。他额头上那块红记，正是你从前对我说起过的那块。”

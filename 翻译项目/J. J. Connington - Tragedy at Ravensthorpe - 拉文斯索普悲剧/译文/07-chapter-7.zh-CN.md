@@ -144,7 +144,7 @@ Sir Clinton smiled at the qualification.
 
 “麻烦您再念一遍，克林顿爵士。白纸黑字记下来，我看得更透。”
 
-郡警察局长把那首顺口溜重念了一遍，阿马代尔照着口述记了下来。
+郡警察局长把那首顺口溜重念了一遍，阿玛代尔照着口述记了下来。
 
 “这几问可真够犀利的，”他一面重读一面承认。
 
@@ -240,7 +240,7 @@ Sir Clinton refused to be drawn. He resorted to one of his indirect replies.
 
 “‘所犯何罪？’”他重复道。“这么着，我给你设一个案子，探长。假设你远远看见两个人，看得出其中一个在挣扎，另一个在拿东西砸他的脑袋。你会管这叫什么罪？殴打伤害罪？”
 
-“大概会吧，”阿马代尔承认。
+“大概会吧，”阿玛代尔承认。
 
 “再假设，等你赶到跟前，发现那受害的人已经伤重死了，那时你又管这罪叫什么？”
 
@@ -310,7 +310,7 @@ He watched Sir Clinton’s face narrowly as he brought out the name, but the Chi
 
 “福克斯顿·波尔盖特（Foxton Polegate），”探长断言。
 
-他说出这个名字时，紧紧盯着克林顿爵士的脸；可听着探长这个推测，郡警察局长脸上纹丝不动，跟戴了面具似的。阿马代尔仿佛自觉失了分寸，赶忙补上一句：
+他说出这个名字时，紧紧盯着克林顿爵士的脸；可听着探长这个推测，郡警察局长脸上纹丝不动，跟戴了面具似的。阿玛代尔仿佛自觉失了分寸，赶忙补上一句：
 
 “我说的是‘可能的贼’，长官。我还不敢说眼下就能把罪名坐实到他头上。”
 
@@ -338,7 +338,7 @@ The Inspector looked at him suspiciously, evidently feeling that he was being la
 ===Chinese===
 “好，咱们来看看第一行的后半段，”郡警察局长说着，对探长的案情陈述未置一词褒贬。“‘何时何地？’”
 
-“晚上11:45，地点在博物馆，”阿马代尔应声道。“这无可争辩。全部证据里，就数这一条最清楚。”
+“晚上11:45，地点在博物馆，”阿玛代尔应声道。“这无可争辩。全部证据里，就数这一条最清楚。”
 
 “我倒倾向于认为至迟是晚上11:44，兴许还是11:43呢，”克林顿爵士说，一副考究到挑剔的神气。
 
@@ -359,7 +359,7 @@ Armadale seemed slightly ruffled by his chief’s method of approaching the subj
 
 “唉，要是您抠这个点，那就随您的便吧，长官，”探长让步道。“就算是11:44或11:45；在我这边，横竖一个样。”
 
-上司探讨这桩事的路数，似乎让阿马代尔有点窝火。克林顿爵士转到了事情的另一面。
+上司探讨这桩事的路数，似乎让阿玛代尔有点窝火。克林顿爵士转到了事情的另一面。
 
 ===Original===
 “I suppose you say the crime has been committed in the museum?” he inquired.
@@ -407,7 +407,7 @@ But here Armadale evidently felt himself on sure ground.
 
 “当然，”他说。“接下来一问：‘动机何在？’这一条你站在哪儿，探长？”
 
-不过到了这一条，阿马代尔显然自觉脚下扎实。
+不过到了这一条，阿玛代尔显然自觉脚下扎实。
 
 “波尔盖特是个轻狂的年轻蠢货，长官。这就得靠本地情况了。这人毫无常识——一天到晚搞恶作剧。他父亲留给他的钱，叫他一分不落、稳稳当当地糟蹋得差不多了。他要不是手头拮据，我倒要奇怪。动机就在这儿。”
 
@@ -428,9 +428,9 @@ The Chief Constable turned away from the subject.
 
 “人人都有个价钱，”探长直截了当地回敬。“诱惑的螺丝只要拧得够紧，谁都得栽进去。”
 
-“这话未免太狠了点，探长；只怕也说得太绝。”克林顿爵士突然转过脸来逼视阿马代尔。“那么，倘若我求你把小波尔盖特这桩案子压下去，你自己的价钱是多少？开个数吧，嗯？”
+“这话未免太狠了点，探长；只怕也说得太绝。”克林顿爵士突然转过脸来逼视阿玛代尔。“那么，倘若我求你把小波尔盖特这桩案子压下去，你自己的价钱是多少？开个数吧，嗯？”
 
-这话惹得阿马代尔涨红了脸；随即他明白自己中了圈套，尴尬地笑了。
+这话惹得阿玛代尔涨红了脸；随即他明白自己中了圈套，尴尬地笑了。
 
 “自己的价钱是多少，不摆上桌面，连本人也不知道，克林顿爵士，”他回敬道，倒也不失机敏。
 
@@ -528,11 +528,11 @@ He rose as he spoke, and, followed by the Inspector, went down to the edge of th
 
 “不，”探长反驳。“假线索他必须接着演下去，不然就会冒出难堪的质问：他为什么不照原先排好的戏路走。我指的是开枪灭灯、编造白衣人的谎话等等。所以他咬定复制品不放，一口咬定案子里有外人搅和。多亏那场恶作剧，外人错过了真家伙；波尔盖特反倒成了抢救达·芬奇那套徽章的功臣。”
 
-克林顿爵士似乎在掂量阿马代尔这套说法。末了他才亮出自己的看法。
+克林顿爵士似乎在掂量阿玛代尔这套说法。末了他才亮出自己的看法。
 
 “这种证据，陪审团连看都不会看，”他指出。
 
-“我也料他们不会，”阿马代尔承认。“不过后头也许还有新的东西。”
+“我也料他们不会，”阿玛代尔承认。“不过后头也许还有新的东西。”
 
 “我也这么想，”克林顿爵士附和。
 
@@ -1000,7 +1000,7 @@ Armadale obviously took this as complimentary.
 
 “说说看，探长？”
 
-阿马代尔显然把这当成了夸奖。
+阿玛代尔显然把这当成了夸奖。
 
 ===Original===
 “This is how I figure it out, sir. Polegate had a white jacket and Pierrot trousers on over his Harlequin costume. At the end of the chase he bolted into the spinney and out on to the terrace above here. That gave him a breathing-space. It took Mr. Clifton a minute or two to organize his cordon; and during that time the thief was hidden from them by the trees.”

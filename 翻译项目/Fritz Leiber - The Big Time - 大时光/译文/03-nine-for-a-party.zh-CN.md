@@ -6,8 +6,6 @@
 ===Chinese===
 > 地狱才是我的去处。因为下地狱的，有好教士，有好骑士——比武场上死的，大战里死的——有勇武的士兵、豪侠的君子。我跟他们同去。那儿还去那些美丽高贵的夫人，除了自家夫君，还养着两三个情郎。那儿去金子，去银子，去黑貂和银貂。那儿去竖琴师、吟游诗人，去地上的君王。（译注：化用中古法国传奇《奥卡森与妮科莱特》。）
 
----
-
 ===Original===
 I exchanged my drink for a new one from another tray Beau was bringing around. The gray of the Void was beginning to look real pleasant, like warm thick mist with millions of tiny diamonds floating in it. Doc was sitting grandly at the bar with a steaming tumbler of tea—a chaser, I guess, since he was just putting down a shot glass. Sid was talking to Erich and laughing at the same time and I said to myself it begins to feel like a party, but something’s lacking.
 
@@ -36,8 +34,6 @@ Maud chuckled proudly and Erich shouted, “Welcome back from the Void, *Kamerad
 ===Chinese===
 莫德自豪地轻笑，埃里希高喊：「欢迎从虚空归来，*Kamerad*（伙计），」随即，因为他是德国人，认定一切派对都必须吵闹而煞有介事，他跳上一张躺椅，宣布道：「*Herren und Damen*（先生们女士们），请允许我介绍罗马人中最最高贵的一位：马库斯·维普萨伊乌斯·尼日尔（Marcus Vipsaius Niger），尼禄·克劳狄乌斯座下的使者（在前一条时间流里人称日耳曼尼库斯），于罗马纪年 763 年（说对了没，马克？换成公元就是 10 年，你们这帮榆木脑袋！）在亚历山大港战役中勇战帕提亚人与蛇方，壮烈殉国。*Hoch, hoch, hoch!*（万岁，万岁，万岁！）」
 
----
-
 ===Original===
 We all swung our glasses and cheered with him and Sid yelled at Erich, “Keep your feet off the furniture, you unschooled rogue,” and grinned and boomed at all three hussars, “Take your ease, Recuperees,” and Maud and Mark got their drinks, the Roman paining Beau by refusing Falernian wine in favor of scotch and soda, and right away everyone was talking a mile a minute.
 
@@ -65,8 +61,6 @@ The Gallery gets you, though. It’s a bunch of paintings and sculptures and esp
 
 ===Chinese===
 不过艺术品廊就是勾人。里面是一堆画、雕塑，尤其是些古里古怪的小玩意儿，全是在这儿疗养的士兵亲手做的，其中不少单凭用料就在讲变更战争的故事——黄铜弹壳、敲落的燧石片、粘成未来主义造型的碎古陶、被一个火星人重新捶打的捣碎的印加金子、月球人珠状细线绕出的涡纹、一幅蛋彩画画在布满细裂纹的厚石英圆片上——那圆片曾嵌在某艘星舰的舷窗里——还有一句苏美尔铭文，凿在一块出自原子炉的砖上。
-
----
 
 ===Original===
 There are a lot of things in the Gallery and I can always find some I haven’t ever seen before. It gets you, as I say, thinking about the guys that made them and their thoughts and the far times and places they came from, and sometimes, when I’m feeling low, I’ll come and look at them so I’ll feel still lower and get inspired to kick myself back into a good temper. It’s the only history of the Place there is and it doesn’t change a great deal, because the things in it and the feelings that went into them resist the Change Winds better than anything else.
@@ -108,13 +102,11 @@ Bruce looked up, all smiles from Lili, and said, “What was that, dear chap?”
 
 布鲁斯抬起头，那一脸笑是冲莉莉的，答道：「你说什么来着，亲爱的伙计？」
 
----
-
 ===Original===
 Erich’s forehead got dark as the Door and I was glad the hussars had parked their sabers along with their shakos, but before he could even get out a Jerry cussword, Doc breezed up in that plateau-state of drunkenness so like hypnotized sobriety, moving as if he were on a dolly, ghosted the bowl out of Erich’s hand, said, “A beautiful specimen of Middle Systemic Venusian. When Eightaitch finished it, he told me you couldn’t look at it and not feel the waves of the Northern Venusian Shallows rippling around your hoofs. But it might look better inverted. I wonder. Who are you, young officer? *Nichevo*,” and he carefully put the bowl back on its shelf and rolled on.
 
 ===Chinese===
-埃里希的额头黑得跟门似的，幸好骠骑兵们早把军刀连同筒帽一起卸下了，可他连一句德国粗口都还没骂出口，大夫就飘了过来，带着他那高原期的醉态——活像被催眠了的清醒——整个人像搁在滑轨车上来似的平移过来，幽灵一样把碗从埃里希手里抽走，说道：「中系统纪金星期的一件漂亮标本。八艾奇（Eightaitch）做完它的时候告诉我，你只要看上一眼，就不可能感觉不到金星北浅海的波浪在你蹄子周围荡漾。不过倒过来看没准更好。我在想。你是谁，年轻军官？*Nichevo*（没什么）。」说着他把碗仔仔细细放回架上，滚滚而去。
+埃里希的额头黑得跟门似的，幸好骠骑兵们早把军刀连同筒帽一起卸下了，可他连一句德国粗口都还没骂出口，大夫就飘了过来，带着他那高原期的醉态——活像被催眠了的清醒——整个人像搁在滑轨车上来似的平移过来，幽灵一样把碗从埃里希手里抽走，说道：「中系统期金星工艺的一件漂亮标本。八艾奇（Eightaitch）做完它的时候告诉我，你只要看上一眼，就不可能感觉不到金星北浅海的波浪在你蹄子周围荡漾。不过倒过来看没准更好。我在想。你是谁，年轻军官？*Nichevo*（没什么）。」说着他把碗仔仔细细放回架上，滚滚而去。
 
 ===Original===
 It’s a fact that Doc knows the Art Gallery better than any of us, really by heart, he being the oldest inhabitant, though he maybe picked a bad time to show off his knowledge. Erich was going to take out after him, but I said, “Nix, *Kamerad*, remember gloves and sugar,” and he contented himself with complaining, “That *nichevo*—it’s so gloomy and hopeless, *ungeheuerlich*. I tell you, *Liebchen*, they shouldn’t have Russians working for the Spiders, not even as Entertainers.”
@@ -141,8 +133,6 @@ But she couldn’t have had anything like the experience I’d had during my sho
 
 ===Chinese===
 可她绝不可能有我那种经历——我在蜘蛛方当护士的那段又短又苦的职业生涯里，挣来了我最恨的那场噩梦：眼看着一位医生啪嗒一拨开关，一个重伤但分明是人的生命，变成一长串亮晶晶的怪果子——呃，一想起来我就想把隔夜的饼干连同纽扣一起吐出去。想想吧，亲爱的老安东爹爹，当年还想让他家格蕾塔闺女去当医生呢。
-
----
 
 ===Original===
 Well, I could see this wasn’t getting me anywhere I wanted to go, and after all there was a party going on.

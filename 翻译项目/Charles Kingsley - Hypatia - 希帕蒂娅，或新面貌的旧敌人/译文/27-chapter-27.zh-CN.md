@@ -58,6 +58,7 @@ Hypatia trembled from head to foot at the unexpected apparition.… Well; at lea
 "As for Nicaeus and Philolaus, two noble youths, and kinsmen of my own, let it be the business of all who honour you, both private men and magistrates, to see that they return possessors of their just rights."5
 
 ===Chinese===
+
 「叙内西乌斯致哲学家：
 
 「纵使命运不能从我这里夺去一切，可她能夺去的，她必夺去。然而有两样东西，她至少休想从我这里抢走——一是择善而好之，二是扶助受屈之人。但愿上天不容她把我的判断力也连同我其余的一切一并压倒！因此我痛恨不义；这是我能做到的：我也立意要阻止它；可是阻止它的力量，却也在她所夺走的事物之中——而且是在她夺走我的孩子们之前，便已夺走了。……」
@@ -66,7 +67,7 @@ Hypatia trembled from head to foot at the unexpected apparition.… Well; at lea
 
 「也曾有一个时候，我尚是朋友们的安慰，你常说我是除我自己之外人人的福分，因为我在贵人面前所得的恩宠，都被我挥霍出去为他人谋益处了。……那双手，那时还是我的。……可如今我已被剥夺得一无所剩：除非你还有什么力量。因为你和美德，我都算作那些谁也不能从我夺走的善物。而你向来是有力量的，此刻也定然有——只要你仍像往日那样高洁地运用它。
 
-「至于尼开乌斯（Nicaeus）和斐洛劳斯（Philolaus），两位高贵的少年，我的亲戚，让凡敬重你的人——无论平民还是官长——都把这视作自己的本分：务必使他们回到祖产、复得他们应得之权。」⁵
+「至于尼开乌斯（Nicaeus）和斐洛劳斯（Philolaus），两位高贵的少年，我的亲戚，让凡敬重你的人——无论平民还是官长——都把这视作自己的本分：务必使他们回到祖产、复得他们应得之权。」
 
 ===Original===
 "Of all who honour me!" said she, with a bitter sigh: and then looked up quickly at Raphael, as if fearful of having betrayed herself. She turned deadly pale. In his eyes was a look of solemn pity, which told her that he knew—not all?—surely not all?
@@ -284,11 +285,12 @@ Hypatia was silent.
 "Which I did not tell you! And this, then, caused your air of reserve, and of sly superiority over the woman whom you mocked by calling her your pupil! I little suspected you of so truly Jewish a jealousy! Why, oh why, did you not tell me this?"
 
 ===Chinese===
+
 「我曾对你说，我像第欧根尼（Diogenes）那样出去寻找一个人。我不是答应过你，等我寻着了，你必是第一个听见他的人么？而我已寻着了一个人。」
 
 希帕蒂娅挥了挥她那双美丽的手。「我知道你要说的是谁……那位被钉十字架的。便算如此。我要的不是一个人，而是一位神。」
 
-「怎样的一位神，希帕蒂娅？一位由我们自己理智的种种概念——或者不如说，由对那些概念的种种否定——拼凑而成的神？由无限、永恒、不可见、无感情所拼凑——为何不再加上一条不能不死呢，希帕蒂娅？因为我记得我们向来一致认为，若把德性这种纯属人性的东西归给那位至高者，便是对他的肉欲化的亵渎。」
+「怎样的一位神，希帕蒂娅？一位由我们自己理智的种种概念——或者不如说，由对那些概念的种种否定——拼凑而成的神？由无限、永恒、不可见、无感情所拼凑——为何不再加上一条不死呢，希帕蒂娅？因为我记得我们向来一致认为，若把德性这种纯属人性的东西归给那位至高者，便是对他的肉欲化的亵渎。」
 
 希帕蒂娅沉默不语。
 
@@ -524,6 +526,7 @@ Hypatia looked at him with her eyes full of tears.
 And so they both were silent for a while. And Raphael thought solemn thoughts about Victoria, and about ancient signs of Isaiah's, which were to him none the less prophecies concerning The Man whom he had found, because he prayed and trusted that the same signs might be repeated to himself, and a child given to him also, as a token that, in spite of all his baseness, "God was with him."
 
 ===Chinese===
+
 「那又如何？」希帕蒂娅说，把她那双光辉的眼睛直直地盯在他脸上，痛苦地疑惑着，然而——如拉斐尔至死都坚称的那样——也怀着希望与喜乐。
 
 「那么，希帕蒂娅，儿子岂不必与其父同属一种？『雄鹰，』诗人说，『不会生出鸽子来。』除非儿子与父亲完全相像、分毫不差，否则『儿子』这个词岂不只是一个空洞而虚假的比喻？」
@@ -532,7 +535,7 @@ And so they both were silent for a while. And Raphael thought solemn thoughts ab
 
 「我们此刻说的不是现在这样的人——荷马的宙斯称他们为田间一切走兽中最可怜的；我们说的——是不是？——是一位完全而原型的儿子，和一位完全而原型的父亲，在一个完全而永恒的世界里，其中既无生长，也无衰败，亦无变迁；我们说的是一种完全而原型的生——这种生，唯一的定义只能是：同类生出其完全的同类？……你沉默了。希帕蒂娅，便沉默罢。……我们攀得太高，已深入那些深渊了。……」
 
-于是两人都沉默了一会儿。拉斐尔肃然想着维多利亚（Victoria），想着以赛亚（Isaiah）古时的预兆——这些预兆对他而言，丝毫不减其为关于他所寻见那『人』的预言，因为他正祈祷并信赖着：同样的预兆也许会再现于他自己，也赐他一个孩子，作为那「上帝与他同在」的凭据——尽管他如此卑劣。
+于是两人都沉默了一会儿。拉斐尔肃然想着维多利亚（Victoria），想着以赛亚（Isaiah）古时的预兆——这些预兆对他而言，丝毫不减其为关于他所寻见那「人」的预言，因为他正祈祷并信赖着：同样的预兆也许会再现于他自己，也赐他一个孩子，作为那「上帝与他同在」的凭据——尽管他如此卑劣。
 
 ===Original===
 But he was a Jew, and a man: Hypatia was a Greek, and a woman—and for that matter, so were the men of her school. To her, the relations and duties of common humanity shone with none of the awful and divine meaning which they did in the eyes of the converted Jew, awakened for the first time in his life to know the meaning of his own scriptures, and become an Israelite indeed. And Raphael's dialectic, too, though it might silence her, could not convince her. Her creed, like those of her fellow-philosophers, was one of the fancy and the religious sentiment, rather than of the reason and the moral sense. All the brilliant cloud-world in which she had revelled for years—cosmogonies, emanations, affinities, symbolisms, hierarchies, abysses, eternities, and the rest of it—though she could not rest in them, not even believe in, them—though they had vanished into thin air at her most utter need—yet—they were too pretty to be lost sight of forever; and, struggling against the growing conviction of her reason, she answered at last—
@@ -606,6 +609,7 @@ Hypatia once more shuddered at last night's recollections.
 Raphael stood looking sadly at her, as her whole face sank into utter prostration.
 
 ===Chinese===
+
 「且慢！」她一跃而起：「你要去哪里？」
 
 「趁我未死之前做一点善事，我已作了不少恶。去耕种、栽植、建造，用波斯人的话说，从阿赫里曼（Ahriman）的辖制之下，夺回奥尔穆兹德（Ormuzd）大地的一隅。去与奥苏里亚人（Ausurian）的强盗作战，养活色雷斯人（Thracian）的雇佣兵，从饥饿中救出几个寡妇，从奴役中救出几个孤儿。……也许还要留下一个大卫后裔的儿子，他将比他父亲做更好的犹太人——因为他做更好的基督徒。……奥古斯丁告诉我们，我们在肉体上是要受苦的。……可是，如我回答他的那样，我至今所受的苦实在少之又少，所以我那一份很可能是相当有用的教育，而非别的。再会！」
@@ -617,8 +621,6 @@ Raphael stood looking sadly at her, as her whole face sank into utter prostratio
 「啊！她也许本可以教我一些东西——教我，这位哲学家！你本不必怕我。……我如今已无心去劝人改宗了。……噢，拉斐尔·阿本-以斯拉，何必压伤那已折伤的芦苇呢？我的计划已随风飘散，我的学生不值一提，我的美名已经蒙尘，我的良心因想到自己的残忍而沉重不堪。……你若不全知，也很快便会知道得太清楚。……我最后的希望——叙内西乌斯——竟为他自己乞求那本是我要从他得着的希望。……更何况，这一切之外。……还有你！……*你也有份，布鲁图（Brute）！*我何不像从前的尤利乌斯（Julius）那样，把斗篷往脸上一蒙，死去算了！」
 
 拉斐尔悲伤地站在那里看着她，只见她整张脸沉入了彻底的颓丧。
-
----
 
 ===Original===
 

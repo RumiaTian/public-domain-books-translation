@@ -14,7 +14,7 @@ But all this﻿—the mysterious, far-reaching hairline trail, the absence of su
 
 那人回头朝来路扫了一眼。育空河横陈着，有一英里宽，藏在三英尺厚的冰下。冰上又覆着同样厚的雪。一片纯白，在封冻时冰坝拥起的地方泛着平缓的波浪。向南向北，极目所望，白色没有一丝间断，只有一道黑发丝般的细线，从南边云杉覆盖的小岛旁蜿蜒曲折地绕出来，又蜿蜒曲折地伸向北去，消失在另一座云杉覆盖的小岛后面。这道黑发丝般的细线就是那条道——主干道——向南五百英里，通往奇尔库特山口（Chilcoot Pass）、迪亚（Dyea）和咸水海滨；向北七十英里到道森（Dawson），再继续向北一千英里到努拉托（Nulato），最后通到白令海（Bering Sea）畔的圣迈克尔（St. Michael），整整一千英里，外加五百英里。
 
-然而这一切——那神秘而绵延千里的发丝般的道，天上没有太阳，彻骨的严寒，还有整个这一切的离奇和古怪——都没有在这人心里留下什么印象。这倒不是因为他早已处之泰然。他是这片土地上的新客，一个「切查阔」（*chechaquo*，行话里的「新手」），这是他过的头一个冬天。他的毛病在于没有想象力。对生活中的种种事务他敏锐而机警，但只限于事务本身，不及于事务的意义。零下五十度意味着冰点以下八十多度的严寒。这样的事实给他的印象无非是又冷又不舒服，仅此而已。它不会引他去冥想自己作为一种温度造物的脆弱，不会引他去冥想整个人类的脆弱——人只能在或冷或热的一定狭窄界限内生存；更不会由此再引到那个揣测的领域，去想不朽，想人在宇宙间的位置。零下五十度代表着一种咬人的冻痛，得靠连指手套、护耳、暖和的鹿皮鞋和厚袜子来提防。零下五十度，在他看来恰恰就是零下五十度。这里面还能有什么别的名堂，这种念头从来没进过他的脑袋。
+然而这一切——那神秘而绵延千里的发丝般的道，天上没有太阳，彻骨的严寒，还有整个这一切的离奇和古怪——都没有在这人心里留下什么印象。这倒不是因为他早已处之泰然。他是这片土地上的新客，一个“切查阔”（*chechaquo*，行话里的“新手”），这是他过的头一个冬天。他的毛病在于没有想象力。对生活中的种种事务他敏锐而机警，但只限于事务本身，不及于事务的意义。零下五十度意味着冰点以下八十多度的严寒。这样的事实给他的印象无非是又冷又不舒服，仅此而已。它不会引他去冥想自己作为一种温度造物的脆弱，不会引他去冥想整个人类的脆弱——人只能在或冷或热的一定狭窄界限内生存；更不会由此再引到那个揣测的领域，去想不朽，想人在宇宙间的位置。零下五十度代表着一种咬人的冻痛，得靠连指手套、护耳、暖和的鹿皮鞋和厚袜子来提防。零下五十度，在他看来恰恰就是零下五十度。这里面还能有什么别的名堂，这种念头从来没进过他的脑袋。
 
 ===Original===
 
@@ -30,7 +30,8 @@ At the man’s heels trotted a dog, a big native husky, the proper wolf-dog, gre
 
 他一头扎进高大的云杉林。小道依稀难辨。上一张雪橇过去之后又下了一英尺厚的雪，他庆幸自己没带雪橇，轻装赶路。其实，除了手帕里包着的午饭，他什么也没带。不过这寒冷还是出乎他的意料。这天真冷，够呛，他一边这么下断语，一边用戴连指手套的手搓着冻麻的鼻子和颧骨。他是个满脸浓须的汉子，可脸上的毛发护不住高高的颧骨，也护不住那只一个劲儿往冰冷空气里扎的热切的鼻子。
 
-那人脚跟后面小跑着一条狗，一条本地土生的大哈士奇（husky），地地道道的狼犬，一身灰毛，跟它的兄弟野狼比，外形上看不出差别，脾性上也看不出差别。这畜生让这骇人的严寒压得没了精神。它知道，这不是赶路的时候。它的本能讲给它听的故事，比那人的判断讲给那人听的更真实。实际上，天岂止冷过零下五十度；它冷过零下六十度，冷过零下七十度。是零下七十五度。冰点是零上三十二度，这就是说，眼下有着冰点以下一百零七度的严寒。狗对温度计一无所知。它脑子里也许并没有那人脑子里那种关于「很冷」的鲜明意识。可这畜生有它的本能。它体验到一种模糊而带着威胁的不安，这不安慑服了它，叫它贴着那人的脚跟悄悄地走，又叫它急切地追问那人每一个反常的举动，仿佛指望着他扎营，或者到什么地方寻个躲避，生一堆火。这狗识得火，它想要火，要不然就钻进雪里挖个洞，把自己焐出的暖和窝起来，躲开这寒气。
+那人脚跟后面小跑着一条狗，一条本地土生的大哈士奇（husky），地地道道的狼犬，一身灰毛，跟它的兄弟野狼比，外形上看不出差别，脾性上也看不出差别。这畜生让这骇人的严寒压得没了精神。它知道，这不是赶路的时候。它的本能讲给它听的故事，比那人的判断讲给那人听的更真实。实际上，天岂止冷过零下五十度；它冷过零下六十度，冷过零下七十度。是零下七十五度。冰点是零上三十二度，这就是说，眼下有着冰点以下一百零七度的严寒。狗对温度计一无所知。它脑子里也许并没有那人脑子里那种关于“很冷”的鲜明意识。可这畜生有它的本能。它体验到一种模糊而带着威胁的不安，这不安慑服了它，叫它贴着那人的脚跟悄悄地走，又叫它急切地追问那人每一个反常的举动，仿佛指望着他扎营，或者到什么地方寻个躲避，生一堆火。这狗识得火，它想要火，要不然就钻进雪里挖个洞，把自己焐出的暖和窝起来，躲开这寒气。
+
 ===Original===
 
 The frozen moisture of its breathing had settled on its fur in a fine powder of frost, and especially were its jowls, muzzle, and eyelashes whitened by its crystalled breath. The man’s red beard and moustache were likewise frosted, but more solidly, the deposit taking the form of ice and increasing with every warm, moist breath he exhaled. Also, the man was chewing tobacco, and the muzzle of ice held his lips so rigidly that he was unable to clear his chin when he expelled the juice. The result was that a crystal beard of the colour and solidity of amber was increasing its length on his chin. If he fell down it would shatter itself, like glass, into brittle fragments. But he did not mind the appendage. It was the penalty all tobacco-chewers paid in that country, and he had been out before in two cold snaps. They had not been so cold as this, he knew, but by the spirit thermometer at Sixty Mile he knew they had been registered at fifty below and at fifty-five.

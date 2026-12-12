@@ -209,7 +209,8 @@ It was his boast that he did not know there was such a thing as yesterday.
 “Did she ask you to give her any information about things you are interested in?”
 
 ===Chinese===
-“亲爱的伙计，”他说，“千万别提那位太太的名字。这是个痛处。别提她，亲爱的老伙计，千万别。”
+
+“亲爱的伙计，”他说，“千万别提那位女士的名字。这是个痛处。别提她，亲爱的老伙计，千万别。”
 
 “别傻了。”迈克尔和颜悦色地说，“你得给我数一数她问过你哪些问题。她都聊了些什么？”
 
@@ -333,7 +334,8 @@ He halted and debated with himself the question as to whether he should go back.
 Little time was given to him to regret this decision. He had taken three paces when he heard the unmistakable whirr of a lariat. He turned to face the danger, pistol in hand, but too late. The rope settled about his neck, he felt a sharp nerve-racking jar and fell heavily to the ground.
 
 ===Chinese===
-他小心起身，继续赶路，同时锐意提防着他知道必会布置在公路上的哨。他走的这条道是踩出来的熟路。没走多远他就意识到了，想往左往右另觅蹊径，却都没成功。
+
+他小心起身，继续赶路，同时高度提防着他知道必会布置在公路上的哨兵。他走的这条道是踩出来的熟路。没走多远他就意识到了，想往左往右另觅蹊径，却都没成功。
 
 他停下脚步，心里掂量要不要折返。单枪匹马去捉人无异于发疯。即便此刻，他也可能已被发觉；可真要是这样，等他回去搬来救兵，整伙人早跑了，金子多半也跟着跑了。两害相权，他决定冒前面那个险。
 

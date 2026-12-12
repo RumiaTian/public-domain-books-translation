@@ -50,6 +50,7 @@ Scurrying along the corridors she said to herself:
 “Heaven help me, does it make *me* look more attractive?”
 
 ===Chinese===
+
 「他出征之前，把他的小狗留给我替他照看，」女孩说。「这也太不像话了！」
 
 瓦伦丁直起身子，说：
@@ -61,8 +62,6 @@ Scurrying along the corridors she said to herself:
 她一路小跑着穿过走廊，心里自问：
 
 「老天爷帮帮忙，这一招能让*我*显得更好看吗？」
-
----
 
 ===Original===
 She caught the Head, as she had anticipated, just on the point of going to her home in Fulham, an unattractive suburb but near a bishop’s palace nevertheless. It seemed somehow appropriate. The lady was episcopally-minded but experienced in the vicissitudes of suburban children: very astonishing some of them unless you took them very much in the lump.
@@ -164,7 +163,8 @@ It was queer, Valentine thought: This woman had known all about her—at any rat
 “It was the last thing you would think of him as doing,” the Head answered with a pale gleam of youth. “He was such a thorough man of the world. So awake!”
 
 ===Chinese===
-「我们从前常听说，」万诺斯特拉奇小姐说，「他如何从你们兄妹俩出生那天起，就跟你们说拉丁文。……他从前被目为怪人，可他是多么*正确*啊！……霍尔小姐（Miss Hall）说，你是她连想象都不曾想象过的最了不起的拉丁文大家。」
+
+「我们从前常听说，」万诺斯特拉奇小姐说，「他如何从你们姐弟俩出生那天起，就跟你们说拉丁文。……他从前被目为怪人，可他是多么*正确*啊！……霍尔小姐（Miss Hall）说，你是她连想象都不曾想象过的最了不起的拉丁文大家。」
 
 「这不是真的，」瓦伦丁说，「我没法用拉丁文*思考*。做不到这一点，就算不上真正的拉丁文大家。他当然是做得到的。」
 
@@ -182,7 +182,8 @@ And immediately Valentine conjured up the little, adoring female clique of Miss 
 “You don’t read my mother’s novels, I suppose.… It was she who did all my father’s writing for him. He couldn’t write, he was too impatient!”
 
 ===Chinese===
-「我哥哥和我准是古怪的一路人，」瓦伦丁说。「有这样一个父亲……当然，还有母亲！」
+
+「我弟弟和我准是古怪的一路人，」瓦伦丁说。「有这样一个父亲……当然，还有母亲！」
 
 万诺斯特拉奇小姐说：
 
@@ -302,6 +303,7 @@ Valentine exclaimed:
 “It appears,” Miss Wanostrocht said, “to be rather a mess.” She added: “That appears to be the only expression to use.”
 
 ===Chinese===
+
 叫她难以置信的是，单凭想象那人的妻子离开了他这么一件事，竟会让她这样滔滔不绝地发起议论来——活脱脱像她父亲滔滔不绝地发表他某一套别出心裁的理论！……她也的确有过一两回真的想到：要把肉体和精神的双重生活一并经营下去，不可能不担些风险。过去四年军事上的体能发展，确确实实造成了对身体价值的一种夸大。她明白，在那所学堂里，过去四年间，她一直被视为医生和神父二职的补充——倘若不是替代的话。……可是由此便演化出一套完整理论，说佩蒂古尔的谎话是大脑充氧过度的产物，这就走得太远了。……
 
 话虽如此，她终究是被剥夺了参加举国欢庆的资格；十有八九是伊迪丝·埃塞尔在万诺斯特拉奇小姐面前编派了她的丑闻。她有权借一番夸张的慷慨陈词，把这口气出出来！
@@ -313,8 +315,6 @@ Valentine exclaimed:
 「哦，他。……那太可怕了！」
 
 「看来，」万诺斯特拉奇小姐说，「事情相当糟糕。」她补了一句：「看来，这是唯一可用的措辞。」
-
----
 
 ===Original===
 For Valentine, that piece of news threw a blinding light upon herself. She was overwhelmingly appalled because that woman was in a nursing home. Because in that case it would not be sporting to go and see the husband!
@@ -448,9 +448,10 @@ Miss Wanostrocht appeared to have been brought to a complete stop: she leaned fo
 She had to have a moment to herself to digest what had the air of being new evidence of the baseness of Edith Ethel; she felt herself to be infuriated in regions of her own being that she hardly knew. That seemed to her to be a littleness in herself. She had not thought that she had been as little as that. It ought not to matter what people said of you. She was perfectly accustomed to think of Edith Ethel as telling whole crowds of people very bad things about her, Valentine Wannop. But there was about this a recklessness that was hardly believable. To tell an unknown person, encountered by chance on the telephone, derogatory facts about a third party who might be expected to come to the telephone herself in a minute or two—and, not only that—who must in all probability hear what had been said very soon after, from the first listener.… That was surely a recklessness of evil-speaking that almost outpassed sanity.… Or else it betrayed a contempt for her, Valentine Wannop, and what she could do in the way of reprisals that was extremely hard to bear!
 
 ===Chinese===
+
 万诺斯特拉奇小姐像是被彻底堵住了：她在椅子上俯身向前，嘴巴微微张着。瓦伦丁心里说了声「谢天谢地！」
 
-她需要独自缓上一刻，好消化这桩看上去是伊迪丝·埃塞尔卑劣行径的新证据的事；她觉得自己心头有几分连她自己都几乎不识得的角落正在冒火。这在她看来，是自己身上的一种小气。她不曾想到自己竟小气到这个地步。人家说你什么，本不该放在心上。她早已惯于把伊迪丝·埃塞尔想象成在成群成群的人们面前，讲她瓦伦丁·万诺普的坏话。可这件事里有一种几乎令人难以置信的鲁莽轻率。对一个在电话里偶然碰上的陌生人，讲述一个第三者的种种丑事——而这第三本人说不定一两分钟后就会自己来接电话——还不止如此——她还十有八九很快就会从第一个听者嘴里听到这些话。……这造起谣来可真是鲁莽得几乎越出了神志的边界。……再不然，这就暴露出一种对她瓦伦丁·万诺普的轻蔑——轻蔑她在报复手段上能有什么作为——这实在叫人难以忍受！
+她需要独自缓上一刻，好消化这桩看上去是伊迪丝·埃塞尔卑劣行径的新证据的事；她觉得自己心头有几分连她自己都几乎不识得的角落正在冒火。这在她看来，是自己身上的一种小气。她不曾想到自己竟小气到这个地步。人家说你什么，本不该放在心上。她早已惯于把伊迪丝·埃塞尔想象成在成群成群的人们面前，讲她瓦伦丁·万诺普的坏话。可这件事里有一种几乎令人难以置信的鲁莽轻率。对一个在电话里偶然碰上的陌生人，讲述一个第三者的种种丑事——而这第三者本人说不定一两分钟后就会自己来接电话——还不止如此——她还十有八九很快就会从第一个听者嘴里听到这些话。……这造起谣来可真是鲁莽得几乎越出了神志的边界。……再不然，这就暴露出一种对她瓦伦丁·万诺普的轻蔑——轻蔑她在报复手段上能有什么作为——这实在叫人难以忍受！
 
 ===Original===
 She said suddenly to Miss Wanostrocht:
@@ -464,15 +465,16 @@ Miss Wanostrocht said with a certain coldness:
 “I’m speaking at present.… I’m allowing myself the liberty—as a much older woman—in the capacity of a friend of your father. I have been, in short, trying to recall to you all that you owe to yourself as being an example of his training!”
 
 ===Chinese===
+
 她突然对万诺斯特拉奇小姐说：
 
-「我说！您这是拿我当我父亲朋友的女儿说话呢，还是拿我当校长手下的体育教员说话？」
+「我说！您这是以家父朋友的身份同他女儿说话呢，还是以校长的身份同体育教员说话？」
 
 这位女士微红的脸上又泛起了一层血色。方才瓦伦丁让自己的嗓音跟她的嗓音齐鸣了那么久，她确实被惹恼了；因为虽说瓦伦丁对校长的好恶几乎一无所知，她却见过一两次：她在一句字斟句酌的句子中间被打断时，露出显著的不悦。
 
 万诺斯特拉奇小姐带着几分冷淡说：
 
-「此刻我是在说话。……我是在容许自己冒昧——以一个年长许多的女性的身份——以令尊故友的身份。简而言之，我一直想要提醒你的，是：身为他那套教育的一个典范，你对自己负有多少亏欠！」
+「此刻我是在说话。……我是在容许自己冒昧——以一个年长许多的女性的身份——以令尊故友的身份。简而言之，我一直想要提醒你的，是：身为他那套教育的一个典范，你对自己负有多重的本分！」
 
 ===Original===
 Involuntarily Valentine’s lips formed themselves for a low whistle of incredulity. She said to herself:

@@ -23,7 +23,7 @@ About the year 17﻿—, my uncle, a Catholic priest, became acquainted with the
 The family at that time consisted of but two members, a widow lady and her only son, a young man aged about eighteen. In our early days the progress from acquaintance to intimacy, and from intimacy to friendship is proverbially rapid; and young O’Connor and I became, in less than a month, close and confidential companions﻿—an intercourse which ripened gradually into an attachment ardent, deep, and devoted﻿—such as I believe young hearts only are capable of forming.
 
 ===Chinese===
-康纳城堡的奥康纳家族（the O'Connors），是爱尔兰一支古老的世家。这个姓氏在我们的史册中屡见不斑，每逢动荡或危难之秋，唤起这片土地的勇气与进取之处时，它往往赫然在列。威廉三世（William III）即位之后，那场横扫全国的没收风暴，在他们辽阔的领地上造成了可悲的破坏。然而他们毕竟还保留下了一些零星的产业，连同那座数百年来作为家族宅邸的古老建筑。
+康纳城堡的奥康纳家族（the O'Connors），是爱尔兰一支古老的世家。这个姓氏在我们的史册中屡见不鲜，每逢动荡或危难之秋，唤起这片土地的勇气与进取之处时，它往往赫然在列。威廉三世（William III）即位之后，那场横扫全国的没收风暴，在他们辽阔的领地上造成了可悲的破坏。然而他们毕竟还保留下了一些零星的产业，连同那座数百年来作为家族宅邸的古老建筑。
 
 大约在 17——年，我的叔父——一位天主教神父——与康纳城堡里的人家结识，过了一段时日，便引荐了我：那时我还是个十五岁上下的少年，意气风发，做梦也想不到他那般庄重的职业，有朝一日竟会成为我毕生的职业。
 
@@ -47,7 +47,7 @@ Oh! who could describe that embrace, or the enthusiasm with which it was witness
 
 转眼之间，小奥康纳便已跳到地上，喊着："多谢各位，伙计们——多谢各位，伙计们；"四面八方伸过来上千只手，只为能摸到他一根手指头。他在阵阵呼喊里向前——"上帝保佑老爷——愿您长长久久地当家做主！"还有"让开些，伙计们！给少爷清出条路来！"——他就这样走到了城堡的门槛前，他母亲正站在那里，喜极而泣。
 
-啊！那一个拥抱，还有众人目睹此情此景时所迸发的热忱，谁能写得出来呢？"上帝保佑他平安归来，夫人——恭喜您二位！"还有"哎呀，他可真是个俊俏的少爷啊，上帝保佑他！"四下里响成一片；帽子一排接一排地抛上半空，把月亮都遮暗了；待到他们终于在那一群簇拥而来的仆人宽宽的喜笑颜中——仆人们碍于体统，不敢再有更放肆的欢喜表示——走进客厅，那位孀居的母亲这才任由满腔的欢喜尽情倾泻，又吻他、又祝福他、又落泪，三者轮替不息。任何一个做父母的，若能认眼前这个英俊少年为子，都该引以为傲——他如今便是康纳城堡这一家族的代表；然而于她而言，他的俊美别有一番动人之处，因为他那张脸，与她丈夫——已故的末代奥康纳——极其相像。
+啊！那一个拥抱，还有众人目睹此情此景时所迸发的热忱，谁能写得出来呢？"上帝保佑他平安归来，夫人——恭喜您二位！"还有"哎呀，他可真是个俊俏的少爷啊，上帝保佑他！"四下里响成一片；帽子一排接一排地抛上半空，把月亮都遮暗了；待到他们终于在那一群簇拥而来的仆人宽宽的笑颜中——仆人们碍于体统，不敢再有更放肆的欢喜表示——走进客厅，那位孀居的母亲这才任由满腔的欢喜尽情倾泻，又吻他、又祝福他、又落泪，三者轮替不息。任何一个做父母的，若能认眼前这个英俊少年为子，都该引以为傲——他如今便是康纳城堡这一家族的代表；然而于她而言，他的俊美别有一番动人之处，因为他那张脸，与她丈夫——已故的末代奥康纳——极其相像。
 
 ===Original===
 I know not whether partiality blinded me, or that I did no more than justice to my friend in believing that I had never seen so handsome a young man. I am inclined to think the latter. He was rather tall, very slightly and elegantly made; his face was oval, and his features decidedly Spanish in cast and complexion, but with far more vivacity of expression than generally belongs to the beauty of that nation. The extreme delicacy of his features and the varied animation of his countenance made him appear even younger than his years﻿—an illusion which the total absence of everything studied in his manners seemed to confirm. Time had wrought no small change in me, alike in mind and spirits; but in the case of O’Connor it seemed to have lost its power to alter. His gaiety was undamped, his generosity unchilled; and though the space which had intervened between our parting and reunion was but brief, yet at the period of life at which we were, even a shorter interval than that of three years has frequently served to form or *de*form a character.
@@ -173,7 +173,7 @@ We found him at home; and chatted with him for a considerable time. To my surpri
 
 我们见他正在客栈里，便与他闲谈了颇有一阵。出乎我意料，他的举止完全是绅士派头，谈吐虽不见得怎样迷人，却着实有趣。他举止之有礼，讲故事、说掌故之时那份从容流利——那些掌故有不少颇为新奇，无一不多少带些趣味——在我心中顿时说明了他何以能那样轻易地与奥康纳熟络起来；当他殷勤留我们当晚与他共进夜宵时，我几乎已随奥康纳一同应允。然而我终于打定主意不去——我并不愿与菲茨杰拉德先生有什么熟稔的往来；我深知，按他所提议的那样同过一晚，其足以在我等之间催生亲近，胜过五十回晨间拜访。待我起身告辞时，对菲茨杰拉德的心情已近乎有好感；说实在的，我颇为不好意思向我这位同伴承认，与他那位朋友区区半个钟头的交谈，已使我观感为之大变。他的外表确实与他不利；然而在他的风度笼罩之下，人便会忽略其大半的笨拙，几乎全部的粗鄙；总而言之，我深信传闻委实冤屈了他，因为任何人，只要稍稍恪守社交的寻常礼数，便不难避免与一位如此处处讲礼的绅士发生正面冲突。临别之际，奥康纳请我次日去访他，因为他要试一对灵缇犬的脚力，有意买下；他又说，若能从菲茨杰拉德那场夜宴里抽身不太晚的话，次日上午十点过后他便要带着猎犬下田。到了约定时辰，也许略晚一些，我在康纳城堡前下了马；一进大厅，便见一位绅士从奥康纳的私室里走出来。他走近时，我认出那是麦克多诺先生（Mr. McDonough），我与他不过泛泛之交，正欲颔首而过，他却叫住了我。他神色之中有几分异样，颇为惹眼；他似乎颇有些慌乱，若非激动的话，匆匆说道：
 
-"这可真是一桩极荒唐的事，珀塞尔先生。你对我朋友奥康纳还有几分影响力；但愿你能劝他改采一条比我朋友所选更为持重的路。若蒙允许，我与你一道回去片刻，与奥康纳再把这事好生商量一番。"
+"这可真是一桩极荒唐的事，珀塞尔先生。你对我朋友奥康纳还有几分影响力；但愿你能劝他改采一条比他眼下决意采取的更为持重的路。若蒙允许，我与你一道回去片刻，与奥康纳再把这事好生商量一番。"
 
 ===Original===
 As McDonough uttered these words, I felt that sudden sinking of the heart which accompanies the immediate anticipation of something dreaded and dreadful. I was instantly convinced that O’Connor had quarrelled with Fitzgerald, and I knew that if such were the case, nothing short of a miracle could extricate him from the consequences. I signed to McDonough to lead the way, and we entered the little study together. O’Connor was standing with his back to the fire; on the table lay the breakfast-things in the disorder in which a hurried meal had left them; and on another smaller table, placed near the hearth, lay pen, ink, and paper. As soon as O’Connor saw me, he came forward and shook me cordially by the hand.
@@ -289,7 +289,7 @@ As it was now past noon, O’Connor made me promise to remain with him to dinner
 
 此时已过了正午，奥康纳要我答应留下与他共进正餐；于是我们三人入席，都因这一番焦虑的告终而兴致颇高。此地须得交代一句，为下文做个铺垫：奥康纳夫人——或者用一个更悦耳的称呼，康纳城堡的夫人——因身体不适，不能入席同餐，事实上她很少在四点之前离开自己的房间。饭后我们坐着呷红葡萄酒，谈着、笑着，十分快活，忽然一个仆人走进屋来，禀报主人说，有一位先生想与他说几句话。
 
-"请他代我致意，进来吧，"奥康纳说；不多时，一位先生走了进来。
+"代我向他致意，请他进来吧，"奥康纳说；不多时，一位先生走了进来。
 
 ===Original===
 His appearance was anything but prepossessing. He was a little above the middle size, spare, and rawboned; his face very red, his features sharp and bluish, and his age might be about sixty. His attire savoured a good deal of the **shabby-genteel**; his clothes, which had much of tarnished and faded pretension about them, did not fit him, and had not improbably fluttered in the stalls of Plunket Street. We had risen on his entrance, and O’Connor had twice requested of him to take a chair at the table, without his hearing, or at least noticing, the invitation; while with a slow pace, and with an air of mingled importance and effrontery, he advanced into the centre of the apartment, and regarding our small party with a supercilious air, he said:
@@ -751,7 +751,7 @@ It has often been my fate, since then, to visit the chambers of death and of suf
 This is a merciful dispensation; but the rule has its exceptions﻿—its terrible exceptions. When a man is brought in an instant, by some sudden accident, to the very verge of the fathomless pit of death, with all his recollections awake, and his perceptions keenly and vividly alive, without previous illness to subdue the tone of the mind as to dull its apprehensions﻿—then, and then only, the deathbed is truly terrible.
 
 ===Chinese===
-自那以后，探访死亡与苦难之所，便常是我的命数；我见过肉身与灵魂种种可怖的煎熬；临终之灵那不可解的颤栗，生者那肝肠寸断的凄凉；最亲密之情的生生割断，那徒劳之爱最为哀切的渴慕——凡此种种，我这圣职的悲苦本分，都叫我成了见证者。然而一般说来，在这种种场面之中，我总见到有几分东西，纵不能减轻死亡的悲愁，至少也能减轻死亡的恐惧；临终之人似乎很少真切的感到自身处境之实在；对将近的消亡的一种朦胧意识，对即将失去知觉、失去感受的一种隐约预感，已是他所能体会自身处境的最近的一步了；死亡的翳膜似乎已罩住了心灵之眼，万物失了它们的清晰，朦胧地在其前飘浮，而人们识得眼前必死的步步逼近时那种麻木与表面上的淡然，从那可怖的一刻夺去了大半的恐怖，也从临终之榻夺去了别种情形下所不可避免的煎熬。
+自那以后，探访死亡与苦难之所，便常是我的命数；我见过肉身与灵魂种种可怖的煎熬；临终之灵那不可解的颤栗，生者那肝肠寸断的凄凉；最亲密之情的生生割断，那徒劳之爱最为哀切的渴慕——凡此种种，我这圣职的悲苦本分，都叫我成了见证者。然而一般说来，在这种种场面之中，我总见到有几分东西，纵不能减轻死亡的悲愁，至少也能减轻死亡的恐惧；临终之人似乎很少真切地感到自身处境之实在；对将近的消亡的一种朦胧意识，对即将失去知觉、失去感受的一种隐约预感，已是他所能体会自身处境的最近的一步了；死亡的翳膜似乎已罩住了心灵之眼，万物失了它们的清晰，朦胧地在其前飘浮，而人们识得眼前必死的步步逼近时那种麻木与表面上的淡然，从那可怖的一刻夺去了大半的恐怖，也从临终之榻夺去了别种情形下所不可避免的煎熬。
 
 这是一种仁慈的安排；然而此例也有其例外——其骇人的例外。当一个人因某桩突如其来的灾祸，转瞬之间便被推到死亡那无底深渊的边上，全部的记忆都醒着，全部的知觉都敏锐而鲜活地醒着，又没有先期的疾病来挫抑心气、钝化其预感——这时，也唯独这时，临终之榻才是真正可怖的。
 
@@ -771,7 +771,7 @@ Oh, what a contrast did O’Connor afford as he lay in all the abject helplessne
 
 "当然，"医生答道，"只要您能尽力保持心神镇定；不然，我连一刻也不敢担保。"
 
-"好吧，医生，"那病人说，"我听从您；现在，珀塞尔，我最早、最亲爱的朋友，你可愿去把我那可怜的母亲——把她所见之事告知于她，然后与你叔父一同回来；我知道你愿意的。"
+"好吧，医生，"那病人说，"我听从您；现在，珀塞尔，我最早、最亲爱的朋友，你可愿去告知我那可怜的母亲——把你所见之事告知于她，然后与你叔父一同回来；我知道你愿意的。"
 
 ===Original===
 I took the dear fellow’s hand and kissed it, it was the only answer I could give, and left the room. I asked the first female servant I chanced to meet, if her mistress were yet up, and was answered in the affirmative. Without giving myself time to hesitate, I requested her to lead me to her lady’s room, which she accordingly did; she entered first, I supposed to announce my name, and I followed closely; the poor mother said something, and held out her hands to welcome me; I strove for words; I could not speak, but nature found expression; I threw myself at her feet and covered her hands with kisses and tears. My manner was enough; with a quickness almost preternatural she understood it all; she simply said the words: “O’Connor is killed;” she uttered no more.

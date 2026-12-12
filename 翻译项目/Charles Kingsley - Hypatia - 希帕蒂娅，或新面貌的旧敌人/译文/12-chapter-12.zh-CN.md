@@ -30,7 +30,8 @@ On the opposite brink of the basin, tended each by a dark-eyed Hebe, who filled 
 A few yards off lay old Wulf upon his back, his knees in the air, his hands crossed behind his head, keeping up, even in his sleep, a half-conscious comment of growls on the following intellectual conversation:﻿—
 
 ===Chinese===
-在水池对岸，各有一位黑眼睛的赫柏（Hebe）——青春的侍女——侍候着，为她们斟满酒杯，时不时还帮着把酒喝干——那里躺着阿玛尔的心腹挚友与并肩作战的伙伴：戈德里克·厄门里克之子（Goderic the son of Ermenric）与阿吉蒙德·克尼瓦之子（Agilmund the son of Cniva），此二人也和阿玛尔一样，自夸是神祇的苗裔；还有最后却绝非最不重要的一位——那位举足轻重、几乎可说是神圣的人物，斯密德·特罗尔之子，他因那超乎凡人的狡黠智慧而受人敬畏；因为此人不光能造能修一切物事，从浮桥到金镯子无一不通，能给马钉掌、给马治病，能用咒术把人与牲畜的百病统统驱走，能刻卢恩文字（runes），能解战争的凶吉之兆，能观天候，能呼风雨，末了还能在蜜酒角杯的拼酒大战里战败群雄——唯有沃尔夫·奥维达之子能胜过他；更有甚者，他在半开化的麦索哥特人（Maesogoths）中间盘桓过一段时日，居然还学得了一口尚算过得去的拉丁语和希腊语，以及粗浅的读书识字之能。
+
+在水池对岸，各有一位黑眼睛的赫柏（Hebe）——青春的侍女——侍候着，为他们斟满酒杯，时不时还帮着把酒喝干——那里躺着阿玛尔的心腹挚友与并肩作战的伙伴：戈德里克·厄门里克之子（Goderic the son of Ermenric）与阿吉蒙德·克尼瓦之子（Agilmund the son of Cniva），此二人也和阿玛尔一样，自夸是神祇的苗裔；还有最后却绝非最不重要的一位——那位举足轻重、几乎可说是神圣的人物，斯密德·特罗尔之子，他因那超乎凡人的狡黠智慧而受人敬畏；因为此人不光能造能修一切物事，从浮桥到金镯子无一不通，能给马钉掌、给马治病，能用咒术把人与牲畜的百病统统驱走，能刻卢恩文字（runes），能解战争的凶吉之兆，能观天候，能呼风雨，末了还能在蜜酒角杯的拼酒大战里战败群雄——唯有沃尔夫·奥维达之子能胜过他；更有甚者，他在半开化的麦索哥特人（Maesogoths）中间盘桓过一段时日，居然还学得了一口尚算过得去的拉丁语和希腊语，以及粗浅的读书识字之能。
 
 几步开外，老沃尔夫仰面躺着，双膝翘起，双手交叠在脑后，即便在睡梦中，也仍在断断续续地咕哝着，对下面这场「博学」的谈话，半睡半醒地发表着评点——
 
@@ -84,6 +85,7 @@ A few yards off lay old Wulf upon his back, his knees in the air, his hands cros
 “The what? I have not seen a man since I came here, except a dockworker or two﻿—priests and fine gentlemen they are all﻿—and you don’t call them men, surely?”
 
 ===Chinese===
+
 「人不必非闲着不可，除非自己愿意，」戈德里克说。「前几日早上，沃尔夫和我在那片沙丘上跑了一回猎，够得上国王的排场。此前我整整一周没有胃口，从那以后便饿得多瑙河里的狗鱼一般。」
 
 「跑猎？什么，用那种长腿、毛尾巴的畜生，活像踩着高跷的狐狸？那可是总督诓你们买下的。」
@@ -94,7 +96,7 @@ A few yards off lay old Wulf upon his back, his knees in the air, his hands cros
 
 「就是它——那群狗扑上去，便如隼扑一群鸭子。沃尔夫和我在那些该死的沙堆上驰了又驰，驰到马都陷住不动了；等马喘过气来，我们发现每对狗中间都按倒了一头鹿——若不能打仗，人还想奢求什么呢？你们也吃它们的肉，所以用不着撇嘴。」
 
-「哼，那么这条亚历山大城，唯一值得一提的产出，便只有狗了。」
+「哼，那么这座亚历山大城，唯一值得一提的产出，便只有狗了。」
 
 「除了美貌的女子！」一个姑娘插嘴道。
 
@@ -868,6 +870,7 @@ Royally laughed he then;
 					No need of me!”3
 
 ===Chinese===
+
 弗蕾雅甜美地笑了——
 
 					「你给了他们一个名字——
@@ -918,7 +921,7 @@ Royally laughed he then;
 
 					胜利属于她们；
 
-					无须我费心！」3
+					无须我费心！」
 
 ===Original===
 “There!” said Wulf, when the song was ended; “is that cool enough for you?”

@@ -262,7 +262,8 @@ I can give you no conception of the night that I spent. Most of it I hung across
 He might come over the roof; and eventually someone did; but now it was broad daylight, and I flung the door open in the milkman’s face, which whitened at the shock as though I had ducked him in his own pail.
 
 ===Chinese===
-我那一夜是如何熬的，实在无从向诸君描摹。大半夜我都伏在窗台上，用双耳撒开一张大网，远处的每一个足音、更远处的每一声马车铃，尽入网中，捞起来的却尽是些不相干的路人，连被赶上我们这条街的都少有。
+
+我那一夜是如何熬的，实在无从向诸君描摹。大半夜我都伏在窗台上，用双耳撒开一张大网，远处的每一个足音、更远处的每一声马车铃，尽入网中，捞起来的却尽是些不相干的路人，连被赶上我们这条街的都少有。随后我又去门边倾听。
 
 他说不定会从屋顶上过来；后来也果真有人过来了；只是那时已天光大亮，我一把拉开门，正对着送奶人的脸——那张脸唬得煞白，仿佛我把他按进了他自己的奶桶。
 
@@ -392,11 +393,12 @@ My companion lay back gasping in his corner. The small glass told me that my own
 I might have known by this time that he had not, still I went through the pantomime of writing with my finger on my cuff. But he shrugged and shook his head.
 
 ===Chinese===
+
 我的同伴瘫在角落里直喘。车前那面小玻璃镜告诉我，我自己的脸也红得可以。
 
 “好一台戏！”我叫道，“可你一个字也不能告诉我。你没给我捎张字条来吗？”
 
-事到如今我本该料到他没捎，我还是用手指在袖口上比划了一出写字的哑剧。
+事到如今我本该料到他没捎，我还是用手指在袖口上比划了一出写字的哑剧。但他耸了耸肩，摇了摇头。
 
 ===Original===
 “*Niente*,” said he. “*Una quistione di vita, di vita!*”
@@ -446,7 +448,8 @@ But in the streets of London how is one to know the time? In the Earl’s Court 
 What a very godsend is the perfect hansom to the man or woman in a hurry! It had been our great good fortune to jump into a perfect hansom; there was no choice, we had to take the first upon the rank, but it must have deserved its place with the rest nowhere. New tires, superb springs, a horse in a thousand, and a driver up to every trick of his trade! In and out we went like a fast halfback at the Rugby game, yet where the traffic was thinnest, there were we. And how he knew his way! At the Marble Arch he slipped out of the main stream, and so into Wigmore Street, then up and in and out and on until I saw the gold tips of the Museum palisade gleaming between the horse’s ears in the sun. *Plop, plop, plop; ting, ling, ling;* bell and horseshoes, horseshoes and bell, until the colossal figure of C. J. Fox in a grimy toga spelt Bloomsbury Square with my watch still wanting three minutes to the hour.
 
 ===Chinese===
-“赶到了给你十先令。”我隔着天窗喊道，心里对我们究竟要去干什么没有一丝一毫的概念。可那毕竟是“*una quistione di vita*（人命关天）”，而“*vostro amico*（你的朋友）”除了我那可怜的拉夫尔斯，不可能是、也只能是别人。
+
+“赶到了给你十先令。”我隔着天窗喊道，心里对我们究竟要去干什么没有一丝一毫的概念。可那毕竟是“*una quistione di vita*（人命关天）”，而“*vostro amico*（你的朋友）”必定、也只能是我那可怜的拉夫尔斯。
 
 对行色匆匆的男男女女而言，一辆十全十美的双轮马车是何等的天赐之物！我们的鸿运正是跳上了一辆十全十美的双轮马车；本来别无选择，只能坐候车点上的头一辆，可这辆车定是把其余同行统统甩得没了影，才配坐那个位置。崭新的轮胎，一流的弹簧，万里挑一的骏马，外加一位行中窍门无一不精的车夫！我们像拉格比（Rugby）赛场上的灵动前卫穿进穿出，而哪里车流最稀，我们便在哪里。何况他还认路！到了大理石拱门（Marble Arch），他一侧身滑出主流车流，拐进威格莫尔街（Wigmore Street），继而忽上忽下、忽入忽出、一路向前，直到我望见博物馆栅栏的镀金尖顶，在马耳之间、在日光之下熠熠生辉。*噗，噗，噗；叮，铃，铃；*铃铛与马蹄，马蹄与铃铛，直到身披垢污托加袍的 C. J. Fox 那尊巨像，连同我表上尚差三分到点的时针，一齐拼出“布鲁姆斯伯里广场”。
 

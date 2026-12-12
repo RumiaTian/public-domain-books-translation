@@ -68,7 +68,7 @@ John Quincy started the car and slipping away, they left Charlie Chan standing l
 ===Chinese===
 约翰·昆西握住他的手。「认识你真是件大乐事，查理。」他说。
 
-「您将再度前往大陆，」陈查理说。「怒海滚滚，横亘于你我之间。在下仍将把您友谊的记忆，如一朵花般揣在心头。」约翰·昆西跨进汽车。「况且这离别未必便是永诀，」陈查理欣然补上一句。「旅行之乐，兴许也终将落在下一份。在下期盼着那一天——登门造访贵宅，握一握您健旺的手。」
+「您将再度前往大陆，」陈查理说。「怒海滚滚，横亘于你我之间。在下仍将把您友谊的记忆，如一朵花般揣在心头。」约翰·昆西跨进汽车。「况且这离别未必便是永诀，」陈查理欣然补上一句。「旅行之乐，兴许也终将归于在下。在下期盼着那一天——登门造访贵宅，握一握您健旺的手。」
 
 约翰·昆西发动汽车，车子悄悄滑走，把陈查理留在路边，伫立如一尊大佛。
 
@@ -198,9 +198,9 @@ He was, he reflected as he hurried on toward the water, a bit fed up with the na
 For an instant he stood at the water’s edge. His bathing suit was in the dressing-room, but he never gave it a thought. He kicked off his shoes, tossed aside his coat, and plunged into the breakers. The blood of the wandering Winterslips was racing through his veins; hot blood that tropical waters had ever been powerless to cool.
 
 ===Chinese===
-他一阵风似的冲上沙滩。哈乌树下一群年轻人告诉他，卡洛塔·伊根在最远的那座浮台上。独自一人？呃，不是——还有那位海军中尉——
+他一阵风似的冲上沙滩。桐棉树下一群年轻人告诉他，卡洛塔·伊根在最远的那座浮台上。独自一人？呃，不是——还有那位海军中尉——
 
-他一面朝水边匆匆走去，一面暗想，自己这会儿对海军实在有点腻烦了。想想海军待他的种种好处，这实在不该是他该有的态度。可这是人之常情。而约翰·昆西，终于也成了个凡人。
+他一面朝水边匆匆走去，一面暗想，自己这会儿对海军实在有点腻烦了。想想海军待他的种种好处，这实在不该是他的态度。可这是人之常情。而约翰·昆西，终于也成了个凡人。
 
 有一瞬，他伫立在水边。游泳衣还在更衣室里，可他压根儿没想起来。他踢掉鞋子，甩开外衣，一头扎进碎浪之中。流浪的温特斯利普家族的血，在他血管里奔涌；那是热带海水从来不曾冷却得了的热血。
 
@@ -296,7 +296,7 @@ At the same instant John Quincy seized the girl’s hands. “Listen to me. I ca
 
 「呃，我——」
 
-「看在老天的份上，快一点。那条人形潜艇就在咱们脚底下转悠呢。你爱我，是不是？你肯嫁给我？」
+「看在老天的分上，快一点。那条人形潜艇就在咱们脚底下转悠呢。你爱我，是不是？你肯嫁给我？」
 
 「肯。」
 

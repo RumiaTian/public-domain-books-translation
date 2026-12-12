@@ -1,4 +1,4 @@
-## The Statement of Randolph Carter / 伦道夫·卡特的供述
+## The Statement of Randolph Carter / 伦道夫·卡特的陈述
 ===Original===
 
 I repeat to you, gentlemen, that your inquisition is fruitless. Detain me here forever if you will; confine or execute me if you must have a victim to propitiate the illusion you call justice; but I can say no more than I have said already. Everything that I can remember, I have told with perfect candour. Nothing has been distorted or concealed, and if anything remains vague, it is only because of the dark cloud which has come over my mind﻿—that cloud and the nebulous nature of the horrors which brought it upon me.
@@ -24,6 +24,8 @@ Once more I say that I have no clear idea of our object on that night. Certainly
 如我先前所说，哈利·沃伦那些怪异的研习，我是熟知的，某种程度上也参与其事。他那一大批关于禁忌课题的珍异藏书，凡用我通晓的文字写成的，我都读过；可同我不识的那种文字写成的相比，这些又寥寥无几。我相信大半是阿拉伯文；而那本招来结局的、恶魔授意的书——那本他揣在衣袋里带出人间的书——用的字母，我在别处从未见过。沃伦从不肯告诉我那书里到底是什么。至于我们研习的性质——难道还要我再说一遍，我已不能完全懂得了么？我觉得这倒是种慈悲，因为它们是可怕的研究，我追逐它们，与其说出于真正的爱好，不如说出于一种不情愿的着魔。沃伦总是支配我，有时我怕他。我记得，在那可怕的事发生的前一夜，他絮絮不休地讲他的理论——为什么有些尸体永不腐烂，在墓里结结实实、肥肥壮壮地躺上一千年——我记得他那副脸上的表情叫我怎样发抖。可如今我不怕他了，因为我疑心他领教过的恐怖超出了我的理解。如今我是替他怕。
 
 我再说一遍：那夜我们的目标是什么，我并没有清晰的概念。当然，它同沃伦随身带着的那本书里的一点什么大有干系——那本一个月前从印度到他手里的、用不可辨读的字母写成的古书——可我发誓，我们指望找到的究竟是什么，我不知道。你们的证人说，十一点半他在盖恩斯维尔大道上看见我们，正朝大柏树沼泽去。这多半是真的，可我对它没有清楚的记忆。烙进我灵魂的图画只有一幕，时候必定早已过了午夜；因为一弯下弦的残月，高悬在雾气弥漫的天上。
+
+---
 
 ===Original===
 
@@ -62,6 +64,8 @@ I constantly consulted my watch by the light of my electric lantern, and listene
 ===Chinese===
 
 那些冷静说出的话，至今还回响在我记忆里；我的争辩，我也还记得。我像发了疯似的急着要陪朋友下到那墓穴的深处，他却寸步不让。有一阵他甚至威胁说，我再坚持他就放弃这趟远征；这一威胁很见效，因为那“东西”的钥匙只在他一人手里。这一切我都还记得，虽然我们寻的是什么“东西”，我已不知道了。他得到我不情愿的默许后，拾起线轴，调好仪器。他一点头，我拿起其中一件，在离新开的洞口不远的一块年久变色的墓碑上坐下。随后他同我握了握手，扛起那卷线，消失在那座形容不出的藏骨堂里。有一阵，我还望得见他灯火的光，听得见他顺线放线时的窸窣；可那光很快蓦地没了，像是石梯转了弯，声音也几乎同样快地消逝。我独自一人，却仍被那些魔线拴在未知的深处——那线的绝缘外皮，在残月挣扎的光线下泛着绿。
+
+---
 
 在这座古老荒弃的死者之城的孤寂里，我的心想出了最阴森的幻想和错觉；那些怪模怪样的神龛和独石，仿佛都摄来一种狰狞的个性——一种半醒的知觉。无形的影子仿佛潜藏在蔓草塞途的洼地更暗的角落里，又仿佛在某种渎神的仪仗里飘过山坡上一座座朽墓的门洞——那是苍白的、窥视的残月投不出的影子。
 
@@ -121,7 +125,7 @@ A pause, more clicking, then the faint voice of Warren:
 
 “卡特！看在上帝份上，把石板盖回去，能走就走！快！——别的什么都丢下，往外面跑——这是你唯一的机会！照我说的做，别叫我解释！”
 
-我听见了，却只能重复我发疯的问题。我四周是坟墓、黑暗和影子；我的下面，是超出人类想象半径的某种危险。可我的朋友处境比我更险；恐惧之中，我竟隐约生出一点愤懣：他竟以为我这样的人，会在这种关头丢下他。又是咔嗒声，停顿之后，是沃伦一声凄惨的喊：
+我听见了，却只能重复我发疯的问题。我四周是坟墓、黑暗和影子；我的下面，是超出人类想象半径的某种危险。可我的朋友处境比我更险；恐惧之中，我竟隐约生出一点愤懑：他竟以为我这样的人，会在这种关头丢下他。又是咔嗒声，停顿之后，是沃伦一声凄惨的喊：
 
 “快跑！看在上帝份上，盖上石板快跑，卡特！”
 

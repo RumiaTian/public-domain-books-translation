@@ -8,7 +8,7 @@ I saw it first in the slanting light of a redly setting August sun; the little t
 My old *tillicum* lifted his paddle-blade to point towards it. “You know the story?” he asked. I shook my head (experience has taught me his love of silent replies, his moods of legend-telling). For a time we paddled slowly; the rock detached itself from its background of forest and shore, and it stood forth like a sentinel﻿—erect, enduring, eternal.
 
 ===Chinese===
-独一无二，与四周景物截然两样，与其说是自然的奇想，不如说更近乎人手的工艺——它在峡口（the Narrows）的入口处巍然耸立，是一根对称匀停的实心灰岩石柱。视野之内没有相似的地貌，事实上，沿岸上下多少天的桨程之内也没有。在环抱温哥华的种种奇观美景之中——山岳之奇，蹲踞的狮、沉思的河狸，豁开的峡谷，参天的冷杉与雪松——斯夸石（Siwash Rock）都卓然独立、个性分明，仿佛是从另一个天球上落下来的。
+独一无二，与四周景物截然两样，与其说是自然的奇想，不如说更近乎人手的工艺——它在海峡口（the Narrows）的入口处巍然耸立，是一根对称匀停的实心灰岩石柱。视野之内没有相似的地貌，事实上，沿岸上下多少天的桨程之内也没有。在环抱温哥华的种种奇观美景之中——山岳之奇，蹲踞的狮、沉思的河狸，豁开的峡谷，参天的冷杉与雪松——斯夸石（Siwash Rock）都卓然独立、个性分明，仿佛是从另一个天球上落下来的。
 
 我第一次见到它，是在八月一轮红日西斜的余光里；石顶上那一小簇绿灌木，衬着海天的猩红，黑成一团剪影；它那灰色巨石的底座，闪亮如燃烧的、磨光的花岗岩。
 
@@ -78,9 +78,9 @@ As he swam joyously to and fro, a canoe bearing four men headed up the Narrows. 
 “But you shall cease!” they commanded. “We are the men2 of the Sagalie Tyee,3 and we command you ashore out of our way!” (I find in all these Coast Indian legends that the Deity is represented by four men, usually paddling an immense canoe.)
 
 ===Chinese===
-于是那两个人跃入峡口的水中，这时灰色的黎明正爬上东方的天空，整座森林正苏醒进一个崭新欢快的日子。过了一会儿，他带她上了岸，她微笑着悄悄躲进巨树之下。“我必须独自待着，”她说，“但日出时到我这儿来：那时你看见的我，就不会是独自一人了。”他也笑了，返身跃入海中。在他的为父之时即将来临的这个时辰，他必须游，游，游。律法要求他必须洁净，一尘不染地洁净，这样，他的孩子睁开眼睛看这世界时，才有机会把自己的一生活得洁净。他若不一小时又一小时地游下去，他的孩子就要降生给一个不洁的父亲。他必须给孩子一个人生的机运；他绝不能让自己在孩子降生时的不洁拖累孩子。这是部族的律法——以己身代求洁净的律法。
+于是那两个人跃入海峡口的水中，这时灰色的黎明正爬上东方的天空，整座森林正苏醒进一个崭新欢快的日子。过了一会儿，他带她上了岸，她微笑着悄悄躲进巨树之下。“我必须独自待着，”她说，“但日出时到我这儿来：那时你看见的我，就不会是独自一人了。”他也笑了，返身跃入海中。在他的为父之时即将来临的这个时辰，他必须游，游，游。律法要求他必须洁净，一尘不染地洁净，这样，他的孩子睁开眼睛看这世界时，才有机会把自己的一生活得洁净。他若不一小时又一小时地游下去，他的孩子就要降生给一个不洁的父亲。他必须给孩子一个人生的机运；他绝不能让自己在孩子降生时的不洁拖累孩子。这是部族的律法——以己身代求洁净的律法。
 
-他正欢快地来回泅游，一只载着四个男人的独木舟朝峡口上游驶来。这几个人身量魁伟如巨人，他们的桨叶每一落，都搅起巨大的漩涡，翻腾如滚沸的潮水。
+他正欢快地来回泅游，一只载着四个男人的独木舟朝海峡口上游驶来。这几个人身量魁伟如巨人，他们的桨叶每一落，都搅起巨大的漩涡，翻腾如滚沸的潮水。
 
 “让开我们的水道！”他们看见他那棕铜色矫健的身躯随着漂亮的划势一起一伏，便喊道。他冲他们笑了——尽管他们是巨人——回答说，他们一声令下，也不能叫他停止泅游。
 
@@ -102,7 +102,7 @@ The four men were astounded. They consulted together, lighted their pipes, and s
 
 “为了我即将出生的孩子的洁净与纯洁，我什么都敢。我甚至敢面对萨加利·泰伊祂自己；但我的孩子，必须生进一个无瑕的生命。”
 
-四个男人惊愕了。他们彼此相商，点起烟斗，坐下来议事。他们这些萨加利·泰伊的人们，从不曾遭人违抗。如今，为了一个未出世的婴孩，他们被无视、被违抗、几乎被轻慢。那具矫健的棕铜色身体，仍在清凉的水中嬉游；迷信的说法是，他们的独木舟、甚至他们的桨叶，只要碰上一个人的身体，他们神奇的法力便会失掉。俊美的少年酋长径直泅在他们的水道上。他们不敢撞翻他；撞了，他们就会沦得和寻常人一样。他们还在计议，森林中飘出一缕微弱的、奇异的、令人无法抗拒的声音。他们侧耳去听，少年酋长也停桨聆听。那微弱的声音又一次漂过水面。那是一个小小的、小小的婴孩的啼哭。于是四人中掌舵的那一位——他们中间最强壮、最高大的——站起身来，挺直了身子，向初升的太阳张开双臂，吟唱起来；唱的不是对少年酋长抗命的诅咒，而是一个长生不死、永离死亡的许诺。
+四个男人惊愕了。他们彼此相商，点起烟斗，坐下来议事。他们这些萨加利·泰伊的人们，从不曾遭人违抗。如今，为了一个未出世的婴孩，他们被无视、被违抗、几乎被轻慢。那具矫健的棕铜色身体，仍在清凉的水中嬉游；迷信的说法是，他们的独木舟、甚至他们的桨叶，只要碰上一个人的身体，他们神奇的法力便会失掉。俊美的少年酋长径直泅在他们的水道上。他们不敢撞翻他；撞了，他们就会沦得和寻常人一样。他们还在计议，森林中飘出一缕微弱的、奇异的、令人无法抗拒的声音。他们侧耳去听，少年酋长也止住划水聆听。那微弱的声音又一次漂过水面。那是一个小小的、小小的婴孩的啼哭。于是四人中掌舵的那一位——他们中间最强壮、最高大的——站起身来，挺直了身子，向初升的太阳张开双臂，吟唱起来；唱的不是对少年酋长抗命的诅咒，而是一个长生不死、永离死亡的许诺。
 
 ===Original===
 “Because you have defied all things that come in your path we promise this to you,” he chanted; “you have defied what interferes with your child’s chance for a clean life, you have lived as you wish your son to live, you have defied us when we would have stopped your swimming and hampered your child’s future. You have placed that child’s future before all things, and for this the Sagalie Tyee commands us to make you forever a pattern for your tribe. You shall never die, but you shall stand through all the thousands of years to come, where all eyes can see you. You shall live, live, live as an indestructible monument to Clean Fatherhood.”
@@ -116,4 +116,4 @@ Then the four men said, “His wife and child must ever be near him; they shall 
 
 四个男人举起桨，俊美的少年酋长向岸边游去；当他的双足触到海陆相接的那条线时，他化成了石头。
 
-随后四个男人说：“他的妻子和孩子必须永远在他近旁；他们也不得死去，而要活着。”于是他们也被化成了石头。你若深入斯夸石附近林间的洼地，会找到一块大岩石，旁边偎着一块小的。那就是北方来的腼腆的小新娘，身边躺着她出生才一个时辰的婴儿。而从世界的尽头，船只日日轰鸣着、扬着帆驶上峡口。从遥远的跨太平洋诸港，从冰封的北方，从南十字（Southern Cross）照耀的诸陆，它们来来往往，驶过这块活着的岩石——早在它们的船壳成形之前，它就在那里了；当它们的名字都被遗忘，当它们的水手与船长走完自己漫长最后的航程，当它们的货物朽烂、它们的主人无人再记得，它仍将在那里。但那根高高的灰色石柱依旧会立着——一座丰碑，纪念一个人对尚未降生的世代的忠贞——并将长存，自永恒以至永恒。
+随后四个男人说：“他的妻子和孩子必须永远在他近旁；他们也不得死去，而要活着。”于是他们也被化成了石头。你若深入斯夸石附近林间的洼地，会找到一块大岩石，旁边偎着一块小的。那就是北方来的腼腆的小新娘，身边躺着她出生才一个时辰的婴儿。而从世界的尽头，船只日日轰鸣着、扬着帆驶上海峡口。从遥远的跨太平洋诸港，从冰封的北方，从南十字（Southern Cross）照耀的诸陆，它们来来往往，驶过这块活着的岩石——早在它们的船壳成形之前，它就在那里了；当它们的名字都被遗忘，当它们的水手与船长走完自己漫长最后的航程，当它们的货物朽烂、它们的主人无人再记得，它仍将在那里。但那根高高的灰色石柱依旧会立着——一座丰碑，纪念一个人对尚未降生的世代的忠贞——并将长存，自永恒以至永恒。

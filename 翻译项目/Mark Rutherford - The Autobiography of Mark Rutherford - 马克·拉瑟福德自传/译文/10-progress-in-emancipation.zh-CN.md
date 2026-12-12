@@ -8,7 +8,7 @@ One day I was walking along under the south side of a hill, which was a great pl
 He told me that he had come seven miles that morning to that spot because he knew that it was haunted by one particular species of butterfly which he wished to get; and as it was a still, bright day, he hoped to find a specimen. He had been unsuccessful for some years. Presupposing that I knew all about his science, he began to discourse upon it with great freedom, and he ended by saying that he would be happy to show me his collection, which was one of the finest in the country.
 
 ===Chinese===
-我在一位论派（Unitarian）的教会待了约莫一年。那段时日，除了与莱恩太太（Mrs. Lane）以及稍后将提到的另一位朋友的交往之外，我的生活一如既往地没有阳光、没有欢乐。试想我孤身一人过活，在田野间游荡，心思多半陷在那些无从解决的问题里——我在这些问题上从未有过寸进，它们反倒把我从本可以享受到的那一点点人生乐趣中越拖越远。
+我在一位论派的教会待了约莫一年。那段时日，除了与莱恩太太以及稍后将提到的另一位朋友的交往之外，我的生活一如既往地没有阳光、没有欢乐。试想我孤身一人过活，在田野间游荡，心思多半陷在那些无从解决的问题里——我在这些问题上从未有过寸进，它们反倒把我从本可以享受到的那一点点人生乐趣中越拖越远。
 
 有一天，我正沿着一座小山的南麓走——那是个出产蝴蝶的好地方——看见一个约莫五十岁的男人提着捕蝶网走来。他没有看见我，只顾四下找一块合适的草皮，随即坐下，取出一个三明治盒，从里面拿出午饭。他的营生并没有特别吸引我；但在那些日子里，只要遇到一个不令人反感的新面孔，我总是急切地想结识他，仿佛他兴许能为我解开一个我焦灼地渴望知道答案的秘密似的。我失望过太多次，发现谁也没有多少东西可告诉我，好奇心已稍稍减退；可即便如今，一听说任何有聪明之名的人到了我附近，我仍会坐立不安，非见不可。于是我向这位捕蝶人打了个招呼，他和善地回了礼，我们便交谈起来。
 
@@ -25,13 +25,13 @@ He told me that he had come seven miles that morning to that spot because he kne
 “No, not particularly. I cannot say I ever saw much pleasure in the mere classification of insects.”
 
 ===Chinese===
-「可我忘了，」他说，「逢到这种情形我总是忘——您也许对蝴蝶并无兴趣吧。」
+“可我忘了，”他说，“逢到这种情形我总是忘——您也许对蝴蝶并无兴趣吧。”
 
-「我很有兴趣。它们色彩的美丽，我极为叹赏。」
+“我很有兴趣。它们色彩的美丽，我极为叹赏。”
 
-「啊，是这样，可您不是从科学上关心它们，也不收藏它们。」
+“啊，是这样，可您不是从科学上关心它们，也不收藏它们。”
 
-「不算特别有兴趣。光是把昆虫分类，我从未觉得其中有多大乐趣。」
+“不算特别有兴趣。光是把昆虫分类，我从未觉得其中有多大乐趣。”
 
 ===Original===
 “Perhaps you are devoted to some other science?”
@@ -41,11 +41,11 @@ He told me that he had come seven miles that morning to that spot because he kne
 “Well, I daresay it looks absurd for a man at my years to be running after a moth. I used to think it was absurd, but I am wiser now. However, I cannot stop to talk; I shall lose the sunshine. The first time you are anywhere near me, come and have a look. You will alter your opinion.”
 
 ===Chinese===
-「那么您也许潜心于别的什么学问？」
+“那么您也许潜心于别的什么学问？”
 
-「不，没有。」
+“不，没有。”
 
-「好吧，一个我这把年纪的人还追着蛾子跑，想必显得可笑。我从前也觉得可笑，如今我可明白多了。不过，我不能停下来说话了；再耽搁就要错过阳光了。日后您几时到了我附近，请来亲眼看一看。您会改变看法的。」
+“好吧，一个我这把年纪的人还追着蛾子跑，想必显得可笑。我从前也觉得可笑，如今我可明白多了。不过，我不能停下来说话了；再耽搁就要错过阳光了。日后您几时到了我附近，请来亲眼看一看。您会改变看法的。”
 
 
 ===Original===
@@ -58,9 +58,9 @@ Some weeks afterwards I happened to be in the neighbourhood of the butterfly-cat
 ===Chinese===
 几个星期后，我恰巧到了捕蝶人住处附近，便登门拜访。他在家，热忱地欢迎我。他做的头一件事便是领我看他的小博物馆。那真是一场奇观：看着这些生灵一排排陈列着，注意到单一类型那令人惊叹的种种变化，我心中充满诧异。系统地观看排列成行的蝴蝶，与东一只西一只地偶见蝴蝶，完全是两回事，会催生出全然崭新的思想。我的朋友对他的题目从头到尾无一不知，我羡慕他这份精通。我常常渴求精通某一门领域，哪怕再小也好。我对许许多多的东西都懂一半或四分之一，却没有一样贯通，而且偏偏在最想有把握的时候没有把握。我们攀谈起来，他留我吃饭。我应允了，发现我这位朋友的家眷只有他孤身一人。饭后，彼此的话多了些，我便问他何时、又如何迷上了这门营生。
 
-「到下个圣诞节，就是二十六年前了，」他说，「我遭了一场大难。请原谅我提起它，因为我无从保证这看上去已经愈合的伤口不会重新溃裂。只消说一句：有十年之久，我的心思几乎全被死亡和我们死后的境况占据。这些题目对许多人有一种奇怪的魔力，因为它们容许人大做其梦，却几乎不容人思考：事实上，就这个词的正当意义而言，真正的思考在这些问题上是不可能的。从一步严谨地推进到另一步——这本是思考之所以配称思考的全部所在——在这里并不存在。谁都能就死亡和未来想入非非、说些云山雾罩的话，并且觉得自己至少在这里，同他所知道的那颗最能干的头脑平起平坐。
+“到下个圣诞节，就是二十六年前了，”他说，“我遭了一场大难。请原谅我提起它，因为我无从保证这看上去已经愈合的伤口不会重新溃裂。只消说一句：有十年之久，我的心思几乎全被死亡和我们死后的境况占据。这些题目对许多人有一种奇怪的魔力，因为它们容许人大做其梦，却几乎不容人思考：事实上，就这个词的正当意义而言，真正的思考在这些问题上是不可能的。从一步严谨地推进到另一步——这本是思考之所以配称思考的全部所在——在这里并不存在。谁都能就死亡和未来想入非非、说些云山雾罩的话，并且觉得自己至少在这里，同他所知道的那颗最能干的头脑平起平坐。
 
-「我一路阴郁地凝视着黑暗的空虚，直到整个生命对我成了虚无。我不想活了，因为并无来世存在的保证。经过最不可思议的过程，我荒废了人世，只因我在世上的时日如此短促。如今回想那些日子，回想我像活人一样躺在铅棺里的光景，我只感到十足的恐怖。一切激情、一切追求，都被那无时不在的死之感化作虚空。这样的心境持续了多年，我几乎被拖到尘土里去。
+“我一路阴郁地凝视着黑暗的空虚，直到整个生命对我成了虚无。我不想活了，因为并无来世存在的保证。经过最不可思议的过程，我荒废了人世，只因我在世上的时日如此短促。如今回想那些日子，回想我像活人一样躺在铅棺里的光景，我只感到十足的恐怖。一切激情、一切追求，都被那无时不在的死之感化作虚空。这样的心境持续了多年，我几乎被拖到尘土里去。
 
 ===Original===
 “At last, by the greatest piece of good fortune, I was obliged to go abroad. The change, and the obligation to occupy myself about many affairs, was an incalculable blessing to me. While travelling I was struck with the remarkable and tropical beauty of the insects, and especially of the butterflies. I captured a few, and brought them home. On showing them to a friend, learned in such matters, I discovered that they were rare, and I had a little cabinet made for them. I looked into the books, found what it was which I had got, and what I had not got.
@@ -70,11 +70,11 @@ Some weeks afterwards I happened to be in the neighbourhood of the butterfly-cat
 “However, I am not going to philosophise; I do not like it. All I can say is, that I shun all those metaphysical speculations of former years as I would a path which leads to madness. Other people may be able to occupy themselves with them and be happy; I cannot. I find quite enough in my butterflies to exercise my wonder, and yet, on the other hand, my study is not a mere vacant, profitless stare. When you saw me that morning, I was trying to obtain an example which I have long wanted to fill up a gap. I have looked for it for years, but have missed it. But I know it has been seen lately where we met, and I shall triumph at last.”
 
 ===Chinese===
-「最后，托了天大的好运，我不得不出国一趟。环境一换，又有诸务缠身，这于我是无可估量的恩惠。旅途中，那些昆虫——尤其是蝴蝶——的热带之美令我惊叹。我捕了几只，带回家来。拿给一位精于此道的朋友一看，才发现它们竟是珍稀之物；我便定做了一只小橱柜盛放它们。我翻检书籍，弄清了自己已经到手的是什么，还没有到手的又是什么。
+“最后，托了天大的好运，我不得不出国一趟。环境一换，又有诸务缠身，这于我是无可估量的恩惠。旅途中，那些昆虫——尤其是蝴蝶——的热带之美令我惊叹。我捕了几只，带回家来。拿给一位精于此道的朋友一看，才发现它们竟是珍稀之物；我便定做了一只小橱柜盛放它们。我翻检书籍，弄清了自己已经到手的是什么，还没有到手的又是什么。
 
-「第二年我又有公务出国，这一去竟带着几分近乎快乐的心情，因为我想给收藏添些新品。我着实添了不少，归国之时，我的收藏已如任何私人收藏者所能期望的那样可观。我这份满足，或许有一大半无从解释，也讲不出什么道理。可是，大自然用来拯救人脱离自我的任何法子——无论是钱币、古书、古玩、蝴蝶还是化石——人们都不必过分好奇地去剖析它、贬责它。话虽如此，我新染上的这份痴好也并非全然不可解。我拥有别人不曾拥有的东西，而且不久，在我自己这方有限的疆域之内，我便是至尊。再者，谁若把某一门科学钻研透彻，便不可能不超越它；以为治学者拘守一门便必然变得狭隘，那是大错特错。
+“第二年我又有公务出国，这一去竟带着几分近乎快乐的心情，因为我想给收藏添些新品。我着实添了不少，归国之时，我的收藏已如任何私人收藏者所能期望的那样可观。我这份满足，或许有一大半无从解释，也讲不出什么道理。可是，大自然用来拯救人脱离自我的任何法子——无论是钱币、古书、古玩、蝴蝶还是化石——人们都不必过分好奇地去剖析它、贬责它。话虽如此，我新染上的这份痴好也并非全然不可解。我拥有别人不曾拥有的东西，而且不久，在我自己这方有限的疆域之内，我便是至尊。再者，谁若把某一门科学钻研透彻，便不可能不超越它；以为治学者拘守一门便必然变得狭隘，那是大错特错。
 
-「不过，我不打算谈哲理；我不喜欢谈哲理。我只消说一句：我躲避早年那一切形而上学的玄思，如同躲避一条通往疯狂的路。别人也许能与此类东西为伴并且快活；我不能。我在蝴蝶中觅得的，尽够激发我的惊奇；而另一方面，我的研究又不是徒然的、无益的呆望。您那天早晨见到我时，我正想猎取一个我盼望已久的标本，好填补一个空缺。我寻它已有多年，却屡屡错过。但我知道，近来在我们相遇的地方有人见过它，我终将得胜。」
+“不过，我不打算谈哲理；我不喜欢谈哲理。我只消说一句：我躲避早年那一切形而上学的玄思，如同躲避一条通往疯狂的路。别人也许能与此类东西为伴并且快活；我不能。我在蝴蝶中觅得的，尽够激发我的惊奇；而另一方面，我的研究又不是徒然的、无益的呆望。您那天早晨见到我时，我正想猎取一个我盼望已久的标本，好填补一个空缺。我寻它已有多年，却屡屡错过。但我知道，近来在我们相遇的地方有人见过它，我终将得胜。”
 
 
 ===Original===
@@ -128,7 +128,7 @@ I ascended and found a little chamber, duly furnished with a chest of drawers, b
 Reflecting on what I suffered, then, I cannot find any solid ground for it, and yet there are not half-a-dozen days or nights of my life which remain with me like that one. I was beside myself with a kind of terror, which I cannot further explain. It is possible for another person to understand grief for the death of a friend, bodily suffering, or any emotion which has a distinct cause, but how shall he understand the worst of all calamities, the nameless dread, the efflux of all vitality, the ghostly, haunting horror which is so nearly akin to madness?
 
 ===Chinese===
-十点钟，来了一个男人，看样子像是管磨刀擦靴的杂役，说要领我去睡觉的地方。我们穿过教室，进到一个小院似的地方，那里靠着一扇活板门立着一架梯子。他告诉我，我的卧室就在上面；还说早晨起床后，梯子是留在下面，还是随手收上来，悉听尊便。
+十点钟，来了一个男人，看样子像是管磨刀擦靴的杂役，说要领我去睡觉的地方。我们穿过教室，进到一个小院似的地方，那里靠着一扇活板门立着一架梯子。他告诉我，我的卧室就在上面；还说我上去之后，梯子是留在下面，还是随手收上来，悉听尊便。
 
 我爬了上去，发现一间小屋，像样地备着五斗柜、床和洗脸架。屋里还算干净体面；可我当时的心情，谁能描摹！我走到窗前望出去。四下里散布着点点灯火，标出一条条道路；可它们互相交叉，又不时在建筑止步的地方戛然而止，给人的感觉是一片无从索解的迷乱。更远处，是伦敦那片巨大的光，像一场不自然的黎明，又像一场看不见火头的火灾映出的红光。我被一种最可怕的孤独之感压倒了。我想，这正是激情——取这个词的本义——的本质：理智对它讲不出任何缘由。
 

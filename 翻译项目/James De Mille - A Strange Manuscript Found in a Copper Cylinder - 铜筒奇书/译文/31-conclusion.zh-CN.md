@@ -12,7 +12,7 @@ The hag spoke first, addressing Almah, in accordance with the Kosekin custom, wh
 
 那老妪先行开口，向阿尔玛致辞——这是循着科塞金的习俗；他们的规矩，许多事情上都须女子占先。
 
-“这刀你收下，”她说，“哦，阿尔玛，阿塔莫尔之配、云与黑暗之共主。从今以后，你便是科塞金众女子的死亡之判官（Judge of Death）。”
+「这刀你收下，」她说，「哦，阿尔玛，阿塔莫尔之配、云与黑暗之共主。从今以后，你便是科塞金众女子的死亡之判官（Judge of Death）。」
 
 ===Original===
 She then handed Almah the sacrificial knife of the Chief Hag, which Almah took in silence.
@@ -28,7 +28,7 @@ I received the knife in silence, for I had nothing to say; but now Almah spoke, 
 
 随后，那赤贫者也把首席赤贫者的献祭刀呈给我，致辞如下：
 
-“这刀你收下，哦，阿塔莫尔，雷霆之父，云与黑暗之主。从今以后，你将是科塞金众男子的死亡之判官，并任全族的萨尔·塔巴金。”
+「这刀你收下，哦，阿塔莫尔，雷霆之父，云与黑暗之主。从今以后，你将是科塞金众男子的死亡之判官，并任全族的萨尔·塔巴金。」
 
 我默然接刀，因为我无话可说；但这时阿尔玛开口了——这也合乎她的身份，因为在科塞金人中间，女子凡事必须占先；此刻众人也正指望她代表我们两人作答。
 
@@ -44,9 +44,9 @@ At this the hags and paupers gave a horrible yell of applause.
 ===Chinese===
 于是阿尔玛手持献祭刀，仪态庄严地环视众人，开口说道：
 
-“这刀我们收下了，哦，科塞金人，我们也要赏赐你们全体。我们要以种种难忘的仁慈之举，开启对科塞金人的统治。今季的米斯塔·科塞克，有这两位大祭牲便尽够了。原定为这场献祭备下的祭牲，将不得不自行舍却死亡的福分，但他们必以别的方式受赏；而全国上下，从至高到至低，都将有缘由为我们的统治而欢欣。
+「这刀我们收下了，哦，科塞金人，我们也要赏赐你们全体。我们要以种种难忘的仁慈之举，开启对科塞金人的统治。今季的米斯塔·科塞克，有这两位大祭牲便尽够了。原定为这场献祭备下的祭牲，将不得不自行舍却死亡的福分，但他们必以别的方式受赏；而全国上下，从至高到至低，都将有缘由为我们的统治而欢欣。」
 
-“至于你们众老妪与众赤贫者，我们赐你们流放马戈内斯之恩——一份辉煌无两、旷古未有的福赐。在那边，你们尽可以领受心所能愿的一切苦难，还有那必至无疑的死亡。至于全国各阶级、各品级，我们应许将众人的财富削减四分之一。我等仁慈浩荡，甘愿亲自承担为此所需的一切供献的重负。举国之人，即可将全部财富的四分之一献纳于我们。”
+「至于你们众老妪与众赤贫者，我们赐你们流放马戈内斯之恩——一份辉煌无两、旷古未有的福赐。在那边，你们尽可以领受心所能愿的一切苦难，还有那必至无疑的死亡。至于全国各阶级、各品级，我们应许将众人的财富削减四分之一。我等仁慈浩荡，甘愿亲自承担为此所需的一切供献的重负。举国之人，即可将全部财富的四分之一献纳于我们。」
 
 此言一出，老妪们与赤贫者们迸出一声骇人的欢呼。
 
@@ -58,11 +58,11 @@ Another outburst of applause followed.
 “In three *joms*,” continued Almah, “all you hags and paupers shall be sent to exile and death on Magones. As for the rest of the Kosekin, hear our words. Tell them from us that the laborers shall all be elevated to the rank of paupers, the artisans shall be made laborers, the tradesmen artisans, the soldiers tradesmen, the Athons soldiers, the Kohens Athons, and the Meleks Kohens. There shall be no Meleks in all the land. We, in our love for the Kosekin, will henceforth be the only Meleks. Then all the misery of that low station will rest on us; and in our low estate as Meleks we shall govern this nation in love and self-denial. Tell them that we will forego the sacrifice and consent to live; that we will give up darkness and cavern gloom and live in light. Tell them to prepare for us the splendid palaces of the Meleks, for we will take the most sumptuous and magnificent of them all. Tell all the people to present their offerings. Tell them that we consent to have endless retinues of servants, soldiers, followers, and attendants. Tell them that with the advent of Almah and Atam-or a new era begins for the Kosekin, in which every man may be as poor as he likes, and riches shall be unknown in the land.”
 
 ===Chinese===
-“身为光明与黑暗的统治者，从今以后，我们要在光明中治理这国家，一如在黑暗中。为了公众的福祉，我们不惜自我牺牲到这般地步：要住在光明里，住在敞亮的宫殿中。我们甘愿领受光明与辉煌的痛楚，甘愿忍受奢华、壮丽与无涯财富的诸般祸害，只为科塞金民族的好处。我们甘愿放弃分离的权利，应允同居共处——纵然我们彼此相爱。尤其是，我们要谢绝死亡，甘愿活下去。天下的统治者，还能为子民的福祉做得比这更多么？”
+「身为光明与黑暗的统治者，从今以后，我们要在光明中治理这国家，一如在黑暗中。为了公众的福祉，我们不惜自我牺牲到这般地步：要住在光明里，住在敞亮的宫殿中。我们甘愿领受光明与辉煌的痛楚，甘愿忍受奢华、壮丽与无涯财富的诸般祸害，只为科塞金民族的好处。我们甘愿放弃分离的权利，应允同居共处——纵然我们彼此相爱。尤其是，我们要谢绝死亡，甘愿活下去。天下的统治者，还能为子民的福祉做得比这更多么？」
 
 接着又是一阵欢呼迸发。
 
-“三个约姆之后，”阿尔玛继续道，“你们众老妪与众赤贫者，都将被遣往马戈内斯，去就流放与死亡。至于其余的科塞金人，且听我们传谕。你们替我们告诉他们：劳作者将尽皆擢升为赤贫者；匠人为劳作者；店铺商人为匠人；兵卒为店铺商人；阿通为兵卒；科恩为阿通；美勒克为科恩。全国境内，将不复有美勒克。我们，出于对科塞金人的爱，从此将是唯一的美勒克。那卑下地位的万般凄惨，便都落在我们身上；我们既居美勒克的卑位，就要以爱与克己治理这个国家。告诉他们，我们愿舍却献祭、甘愿存活；我们要抛开黑暗与洞窟的幽冥，住在光明里。告诉他们，为我们备下美勒克的华丽宫殿，因为我们要拣最豪奢、最壮丽的一座。告诉全体民众，把他们的供献呈上来。告诉他们，我们甘愿拥有仆役、兵卒、侍从与随员的无尽扈从。告诉他们，随着阿尔玛与阿塔莫尔的降临，科塞金人的新纪元开始了——从此人人都可以随心所欲地贫穷，而财富将在这片土地上湮没无闻。”
+「三个约姆之后，」阿尔玛继续道，「你们众老妪与众赤贫者，都将被遣往马戈内斯，去就流放与死亡。至于其余的科塞金人，且听我们传谕。你们替我们告诉他们：劳作者将尽皆擢升为赤贫者；匠人为劳作者；店铺商人为匠人；兵卒为店铺商人；阿通为兵卒；科恩为阿通；美勒克为科恩。全国境内，将不复有美勒克。我们，出于对科塞金人的爱，从此将是唯一的美勒克。那卑下地位的万般凄惨，便都落在我们身上；我们既居美勒克的卑位，就要以爱与克己治理这个国家。告诉他们，我们愿舍却献祭、甘愿存活；我们要抛开黑暗与洞窟的幽冥，住在光明里。告诉他们，为我们备下美勒克的华丽宫殿，因为我们要拣最豪奢、最壮丽的一座。告诉全体民众，把他们的供献呈上来。告诉他们，我们甘愿拥有仆役、兵卒、侍从与随员的无尽扈从。告诉他们，随着阿尔玛与阿塔莫尔的降临，科塞金人的新纪元开始了——从此人人都可以随心所欲地贫穷，而财富将在这片土地上湮没无闻。」
 
 ===Original===
 These extraordinary words seemed to fill the paupers with rapture. Exclamations of joy burst from them; they prostrated themselves in an irrepressible impulse of grateful admiration, as though such promises could only come from superior beings. Then most of them hurried down to communicate to the people below the glorious intelligence. Soon it spread from mouth to mouth, and all the people were filled with the wildest excitement.
@@ -80,7 +80,7 @@ And now the sun, rolling along behind the icy mountain crest, rose higher and hi
 
 在这片声浪中，两具尸身被从金字塔上抬了下来，由一支绵长而肃穆的队伍送往米斯塔·科塞克，一路伴着粗野阴惨的诵唱。
 
-这时，太阳沿着冰封山脊的背后滚动，一刻高过一刻，漫长白昼的明亮光辉开始照亮这个世界。远处海面波光潋滟，像一堵水墙般远远高涌，地平线悬在天际高处；环形巨峰拔地而起，绵延开去，直到与地平线融为一体；阿米尔的层层梯台尽沐阳光，灼灼生辉——连同那数不清的屋舍、通向洞窟的门户、交拱成荫的树木与尖耸入云的金字塔。头顶是天穹，不再漆黑，不再缀满星辰，不再闪着南极光明灭不定的微芒，而是通体辉耀着灿烂的阳光，展露出无穷碧色的万千壮丽。一见这景象，一阵欢喜的震颤流遍我的全身。漫漫的长夜终于熬到了头；黑暗像一场狰狞的噩梦般消散了；白昼已至——那漫长的、不知阴影、不知衰减的白昼——整个世界都将被这环行不辍的太阳照亮——一个不跑完数月长程决不沉落的太阳。我的心中涨满狂喜，眼中噙满泪水。“哦，光明！”我呼喊道，“哦，闪烁的金色阳光！哦，天国的光明！——给人类带来生命与希望的光啊！”我几乎要跪倒在地，去膜拜那初升的太阳。
+这时，太阳沿着冰封山脊的背后滚动，一刻高过一刻，漫长白昼的明亮光辉开始照亮这个世界。远处海面波光潋滟，像一堵水墙般远远高涌，地平线悬在天际高处；环形巨峰拔地而起，绵延开去，直到与地平线融为一体；阿米尔的层层梯台尽沐阳光，灼灼生辉——连同那数不清的屋舍、通向洞窟的门户、交拱成荫的树木与尖耸入云的金字塔。头顶是天穹，不再漆黑，不再缀满星辰，不再闪着南极光明灭不定的微芒，而是通体辉耀着灿烂的阳光，展露出无穷碧色的万千壮丽。一见这景象，一阵欢喜的震颤流遍我的全身。漫漫的长夜终于熬到了头；黑暗像一场狰狞的噩梦般消散了；白昼已至——那漫长的、不知阴影、不知衰减的白昼——整个世界都将被这环行不辍的太阳照亮——一个不跑完数月长程决不沉落的太阳。我的心中涨满狂喜，眼中噙满泪水。「哦，光明！」我呼喊道，「哦，闪烁的金色阳光！哦，天国的光明！——给人类带来生命与希望的光啊！」我几乎要跪倒在地，去膜拜那初升的太阳。
 
 ===Original===
 But the light which was so glorious to us was painful and distressing to the Kosekin. On the top of the pyramid the paupers crouched, shading their eyes. The crowd below began to disperse in all directions, so as to betake themselves to their coverts and to the caverns, where they might live in the dark. Soon nearly all were gone except the paupers at the foot of the pyramid, who were awaiting our commands, and a crowd of Meleks and Athons at a distance. At a gesture from me the few paupers near us descended and joined those below.
@@ -98,7 +98,7 @@ I caught her in my arms in a rapture of joy. This revulsion from the lowest desp
 
 我在狂喜中把她拥进怀里。这从绝望渊底的大逆转——从黑暗与死亡，折回希望、光明与生命——几乎叫人承受不住。我们两人都落了泪，但那是幸福的泪水。
 
-“如今你完完全全是我的人了，”我说，“我们可以飞离这可憎的国度。我们可以结合——我们可以成婚——就在这儿，趁还没动身——你总不至于狠心拒绝。在我们飞离科塞金人之前，你肯做我的妻子，肯不肯？”
+「如今你完完全全是我的人了，」我说，「我们可以飞离这可憎的国度。我们可以结合——我们可以成婚——就在这儿，趁还没动身——你总不至于狠心拒绝。在我们飞离科塞金人之前，你肯做我的妻子，肯不肯？」
 
 ===Original===
 At this Almah’s face became suffused with smiles and blushes. Her arms were about me, and she did not draw away, but looked up in sweet confusion and said,
@@ -112,9 +112,9 @@ Her eyes dropped again, and she whispered:
 ===Chinese===
 听了这话，阿尔玛脸上漾满笑意与红晕。她的手臂环着我，并不抽回，只带着甜美的羞乱仰起脸来，说道：
 
-“哎呀，说到这个——我——我不能比现在更算是你的——你的妻子了。”
+「哎呀，说到这个——我——我不能比现在更算是你的——你的妻子了。」
 
-“你这是什么意思？”我惊呼道，“我的妻子！”
+「你这是什么意思？」我惊呼道，「我的妻子！」
 
 她的眼帘又垂了下去，低声道：
 
@@ -126,13 +126,11 @@ This was unintelligible, nor did I try to understand it. It was enough to hear t
 “As to flight,” continued Almah, who had quite adopted the Kosekin fashion, which makes women take the lead﻿—“as to flight, we need not hurry. We are all-powerful now, and there is no more danger. We must wait until we send embassies to my people, and when they are ready to receive us, we will go. But now let us leave this, for our servants are waiting for us, and the light is distressing to them. Let us go to the nearest of our palaces and obtain rest and food.”
 
 ===Chinese===
-“分离仪式，在科塞金人那里正是最神圣的婚姻形式。那是宗教的形式；另一种，不过是世俗的形式罢了。”
+「分离仪式，在科塞金人那里正是最神圣的婚姻形式。那是宗教的形式；另一种，不过是世俗的形式罢了。」
 
 这话无从索解，我也不想去弄明白。单是从她自己那甜蜜的唇间听到这一句，于我已是足够；但这感觉委实奇妙，而且我想，自亚当以来，结了婚而不自知的男人，怕是唯我一个。
 
-“至于出逃，”阿尔玛继续道——她已全然改从科塞金的风气，凡事由女子领头——“至于出逃，我们尽可从容。如今我们大权在握，再没有危险了。我们须先遣使团到我的族人那里去，等他们准备停当、迎候我们，我们就动身。不过眼下且撇开这个吧，我们的仆役还候着呢，这光亮也叫他们难受。我们且去最近的宫殿，歇息歇息，用些饮食。”
-
----
+「至于出逃，」阿尔玛继续道——她已全然改从科塞金的风气，凡事由女子领头——「至于出逃，我们尽可从容。如今我们大权在握，再没有危险了。我们须先遣使团到我的族人那里去，等他们准备停当、迎候我们，我们就动身。不过眼下且撇开这个吧，我们的仆役还候着呢，这光亮也叫他们难受。我们且去最近的宫殿，歇息歇息，用些饮食。」
 
 ===Original===
 Here Featherstone stopped, yawned, and laid down the manuscript.
@@ -142,4 +140,4 @@ Here Featherstone stopped, yawned, and laid down the manuscript.
 ===Chinese===
 读到这里，费瑟斯通停住了，打个哈欠，放下了手稿。
 
-“今天就读到这儿，”他说，“我累了，再也读不动了。该吃晚饭了。”
+「今天就读到这儿，」他说，「我累了，再也读不动了。该吃晚饭了。」

@@ -226,6 +226,8 @@ The coronation was an occasion of unexampled splendour. There was a banquet (of 
 There was an extra crown for Lucy, made of silver and pearls and pale silvery moonstones.
 
 ===Chinese===
+---
+
 三天后，诺亚先生乘象抵达。他与孩子们重逢的情形，正如人们常说的，与其描述，不如想象。何况如今剩下来描写任何东西的工夫也不多了。诺亚先生解释说，把波利斯托波利斯从女僭王和蛮族手里解放出来，算作第七项功绩，菲利普现已登上王位，而大树懒那一功，则为他赢得了菠萝王子的封号。他的感激与赞颂之情热烈至极，菲利普却觉得，自己接下来说的话未免有点忘恩负义——可他又忍不住要说：
 
 「如今功绩我都做完了，我可以回海伦身边去了吗？」
@@ -346,6 +348,8 @@ When the four people on the doorstep of the Grange had finished saying how glad 
 Mr. Peter Graham went to the stable-yard and came back followed by two long tan dachshunds, who rushed up to the children frisking and fawning in a way they well knew.
 
 ===Chinese===
+---
+
 你会好奇，露西走失的那阵子去了哪儿，她是怎么解释的。她从来没解释过。你知道，有些事情是解释不了的。奇怪的是，也从来没有人要求过解释。大人们一定以为自己全知道——这当然离真相十万八千里。
 
 格兰奇庄园门前的四个人把重逢的欢喜说完之后——那一天，菲利普和露西从波利斯托基亚回来，海伦和彼得·格雷厄姆先生从比利时回来——海伦说：
@@ -386,6 +390,10 @@ And Max and Brenda of course loved everyone. Their characters were quite unchang
 You want to know what became of the redheaded, steely-eyed nurse, the Pretenderette, who made so much mischief and trouble? Well, I suppose she is still living with the Halma folk, teaching the Great Sloth to like his work and learning to be fond of people﻿—which is the only way to be happy. At any rate no one that I know of has ever seen her again anywhere else.
 
 ===Chinese===
+---
+
 麦克斯和布伦达呢，当然见人就爱。它们的性子一点儿没改。只是孩子们已经忘了动物的语言，所以他们和两条狗的交谈从此再无可能。可麦克斯和布伦达听得懂你说的每一个字——谁都看得出来。
+
+---
 
 你想知道那个红头发、钢灰色眼睛的保姆，那个闯下这么多祸、惹下这么多乱子的女僭王，后来怎么样了？这个嘛，我想她多半还跟哈尔玛人住在一起，教大树懒喜欢上它的活计，自己也学着去喜欢人——那是得到幸福的唯一法子。反正，凡是我认识的人，再没在别的任何地方见过她。

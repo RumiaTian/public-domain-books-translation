@@ -20,9 +20,10 @@ A few, less dismayed, wished to appear more confident, and sounded now and then 
 But expectation and uncertainty are often more terrible than the catastrophe itself. A brutal blow knocks us down once for all, prostrating us more or less completely. We come to our senses, we make the best of it, we recover, and take up life again. But this was the unknown, the expectation of something inevitable but mysterious, terrible, coming from without the range of experience. One was to die, without doubt, but how? By the sudden shock of collision, crushed to death? By fire, the conflagration of a world? By suffocation, the poisoning of the atmosphere? What torture awaited humanity? Apprehension was perhaps more frightful than the reality itself. The mind cannot suffer beyond a certain limit. To suffer by inches, to ask every evening what the morning may bring, is to suffer a thousand deaths. Terror, that terror which congeals the blood in the veins, which annihilates the courage, haunted the shuddering soul like an invisible spectre.
 
 ===Chinese===
-此前那个星期日的傍晚，若从气球的吊篮里俯瞰，便会看见整个巴黎都涌上林荫大道和公共广场，缓缓地游荡，仿佛绝望已极，对什么都无心眷顾。轻快的飞艇不再裁开长空；飞行器和飞行家全都绝迹了。塔楼与大厦顶端的航空站空寂无人。人类生活的进程仿佛停止了，每张脸上都刻着焦虑。陌生人毫不犹豫地相互搭话；苍白颤抖的唇间只落下一个问题：“这是真的吗？”最致命的瘟疫带给人心的恐怖，也远比不上这挂在人人舌尖的天文预言；瘟疫夺走的性命还会少些——因为不知何故，死亡率早已开始攀升。每时每刻，人都感到一阵剧烈的恐惧，如电击般袭来。
 
-少数胆气稍壮的人想显得镇定些，不时奏出怀疑、甚至希望的音调，比如：“说不定是算错了”；或者：“它会从旁边擦身而过”；再比如：“到头来什么事儿也没有，我们不过虚惊一场”，以及诸如此类的宽心话。
+此前那个星期日的傍晚，若从气球的吊篮里俯瞰，便会看见整个巴黎都涌上林荫大道和公共广场，缓缓地游荡，仿佛绝望已极，对什么都无心眷顾。轻快的飞艇不再裁开长空；飞机和飞行家全都绝迹了。塔楼与大厦顶端的航空站空寂无人。人类生活的进程仿佛停止了，每张脸上都刻着焦虑。陌生人毫不犹豫地相互搭话；苍白颤抖的唇间只落下一个问题：「这是真的吗？」最致命的瘟疫带给人心的恐怖，也远比不上这挂在人人舌尖的天文预言；瘟疫夺走的性命还会少些——因为不知何故，死亡率早已开始攀升。每时每刻，人都感到一阵剧烈的恐惧，如电击般袭来。
+
+少数胆气稍壮的人想显得镇定些，不时奏出怀疑、甚至希望的音调，比如：「说不定是算错了」；或者：「它会从旁边擦身而过」；再比如：「到头来什么事儿也没有，我们不过虚惊一场」，以及诸如此类的宽心话。
 
 然而，等待与未知往往比灾变本身更可怕。粗暴的一击会将我们一劳永逸地击倒，令我们或多或少彻底瘫软；但我们终会清醒过来，逆来顺受，恢复元气，重新拾起生活。可这一次却是全然未知：是对某件必然又神秘、可怕、超出一切经验范围之事的等待。死是注定了的，可怎样个死法？是相撞的骤然一击，被碾为齑粉？是烈焰，一个世界的焚毁？是窒息，大气的中毒？怎样的酷刑在等待着人类？忧惧本身，或许比现实更骇人。心灵的受苦是有极限的。一寸一寸地受煎熬，每到黄昏便追问明晨会带来什么，无异于死上一千次。恐怖——那令血液在血管中凝固、令勇气化为乌有的恐怖——像无形的鬼影，缠着战栗的灵魂。
 
@@ -52,13 +53,14 @@ Scarcely had this orbit and ephemeris been published, when a Japanese scientist 
 It was at the observatory of Gaurisankar especially that the study of the comet’s elements was prosecuted. On this highest elevation of the globe, at an altitude of 8000 meters, among eternal snows which, by newly discovered processes of electrochemistry, were kept at a distance of several kilometers from the station, towering almost always many hundred meters above the highest clouds, in a pure and rarified atmosphere, the visual power of both the eye and the telescope was increased a hundred fold. The craters of the Moon, the satellites of Jupiter, and the phases of Venus could be readily distinguished by the naked eye. For nine or ten generations several families of astronomers had lived upon this Asiatic summit, and had gradually become accustomed to its rare atmosphere. The firstcomers had succumbed; but science and industry had succeeded in modifying the rigors of the temperature by the storage of solar heat, and acclimatization slowly took place; as in former times, at Quito and Bogota, where, in the eighteenth and nineteenth centuries, a contented population lived in plenty, and young women might be seen dancing all night long without fatigue; whereas on Mont Blanc in Europe, at the same elevation, a few steps only were attended with painful respiration. By degrees a small colony was installed upon the slopes of the Himalayas, and, through their researches and discoveries, the observatory had acquired the reputation of being the first in the world. Its principal instrument was the celebrated equatorial of one hundred meters focal length, by whose aid the hieroglyphic signals, addressed in vain for several thousand years by the inhabitants of the planet Mars to the Earth, had finally been deciphered.
 
 ===Chinese===
+
 在我们所说的那一天之前三个月，高里三卡山（Mount Gaurisankar）天文台台长向全球各大天文台——尤其是巴黎天文台——拍发了如下电话讯息：1
 
-“今夜发现一颗望远镜彗星，位置在赤经290°15′、南赤纬21°54′。周日运动甚微。呈淡绿色。”
+「今夜发现一颗望远镜彗星，位置在赤经290°15′、南赤纬21°54′。周日运动甚微。呈淡绿色。」
 
 自从无畏的天文学家们分别驻守在亚洲的高里三卡、达普桑（Dapsang）、干城章嘉（Kanchinjinga）诸高峰，南美洲的阿空加瓜（Aconcagua）、伊亚姆蓬（Illampon）、钦博拉索（Chimborazo），非洲的乞力马扎罗（Kilimanjaro），以及欧洲的厄尔布尔士（Elburz）和勃朗峰（Mont Blanc）以来，没有一个月不发现望远镜彗星并向各天文台通报的。因此，这份通告在天文学家中间激起的议论，并不比他们日常不断收到的同类消息更多。大批观测者已在指示的天区寻获这颗彗星，并细致地跟踪它的运动。他们的观测发表在《新天文通报》（Neuastronomischenachrichten）上，一位德国数学家据此算出了一条临时轨道和一份星历表。
 
-这条轨道和星历表刚一刊出，一位日本科学家便提出了一个颇为惊人的建议。依照这些计算，彗星正循着一个与黄道面仅微微倾斜的平面、从无穷空间接近太阳——这是极其罕见的事——而且将横越土星（Saturn）的轨道。他说：“若能成倍增加观测、复核轨道计算，以判定彗星是否会撞上土星的光环，那将极其有趣；因为彗星抵达之日，这颗行星恰好走到自己路径与彗星轨道相交的那一点上。”
+这条轨道和星历表刚一刊出，一位日本科学家便提出了一个颇为惊人的建议。依照这些计算，彗星正循着一个与黄道面仅微微倾斜的平面、从无穷空间接近太阳——这是极其罕见的事——而且将横越土星（Saturn）的轨道。他说：「若能成倍增加观测、复核轨道计算，以判定彗星是否会撞上土星的光环，那将极其有趣；因为彗星抵达之日，这颗行星恰好走到自己路径与彗星轨道相交的那一点上。」
 
 对这颗彗星轨道要素的研究，以高里三卡天文台最为着力。在这全地球最高的地方，海拔八千米之上，置身于终古的积雪之间——凭着新发现的电化学方法，积雪被阻隔在离站台数公里之外——这里几乎永远凌驾于最高云层之上数百米，在纯净稀薄的大气里，肉眼与望远镜的目力都增强了百倍。月球的环形山、木星的卫星、金星的相位，用肉眼便能轻易分辨。九代、十代人以来，好几族天文学家就生息在这座亚洲的峰顶上，渐渐习惯了那里的稀薄空气。先来者都丧了命；但科学和工业凭着蓄积的太阳热能，终于缓和了严寒的酷虐，风土的适应慢慢完成——就像从前基多（Quito）和波哥大（Bogota）的情形：十八、十九世纪时，那里知足的人们生活富足，年轻姑娘通宵达旦地跳舞也不觉疲倦；而在欧洲的勃朗峰上，同样的海拔，多走几步便喘息维艰。渐渐地，一小片聚落在这喜马拉雅山（Himalayas）的坡地上落成，凭着种种研究和发现，这座天文台赢得了天下第一的名声。它的主力仪器，是那台著名的焦距一百米的赤道仪（equatorial）——正是靠了它，火星（Mars）居民几千年来向地球徒然呼唤的象形文字信号，才终于得到破译。
 
@@ -74,13 +76,14 @@ Everything had become a pure matter of business. For science, art, literature, p
 Moreover, astronomers themselves had not, at first, evinced any anxiety about the collision, so far as it affected the fate of humanity, and the astronomical journals (which alone retained any semblance of authority) had as yet referred to the subject simply as a computation to be verified. Scientists had treated the problem as one of pure mathematics, regarding it only as an interesting case of celestial mechanics. In the interviews to which they had been subjected they had contented themselves with saying that a collision was possible, even probable, but of no interest to the public.
 
 ===Chinese===
-正当欧洲的天文学家们讨论着新彗星的轨道、核验那些预言它将逼近地球并将于太空中两体相撞的计算之时，喜马拉雅天文台又发出了一道新的留声讯息：
 
-> “彗星不久便可用肉眼看到。仍呈淡绿色。行程直指地球。”
+正当欧洲的天文学家们讨论着新彗星的轨道、核验那些预言它将逼近地球并将于太空中两体相撞的计算之时，喜马拉雅天文台又发出了一道新的声讯电文：
 
-欧洲的、美洲的、亚洲的天文资料彼此完全吻合，其精确性已不容再疑。日报们把这骇人的消息四处播撒，缀以不祥的评论和数不清的访谈，把最耸人听闻的断语都安到科学家头上。它们一心只想盖过已查明的事实，再用或多或少凭空想象的添饰夸大其意义。说实在的，世界各地的报业久已沦为纯粹的生意行当。每家报纸唯一的心事，就是每天卖掉尽可能多的份数。它们捏造假新闻，歪曲真相，污人名节，散布丑闻，无耻地说谎，讲解窃贼与杀人犯的作案手法，公布新近发明的炸药配方，坑害自家读者，出卖社会的每一个阶层——唯一的目的，是把公众的好奇心撩拨到极点，好“多卖几份”。
+> 「彗星不久便可用肉眼看到。仍呈淡绿色。行程直指地球。」
 
-一切都成了纯粹的买卖。科学、艺术、文学、哲学、学问与研究，报纸一概不管。一个杂技演员、一个赛跑健将或赛马骑师、一艘飞艇或一架水上自行车，一天里挣得的名声，就超过最卓越的科学家或最聪颖的发明家——因为这两类人不能给股东们带来任何回报。一切都给巧妙地装点起爱国主义的辞藻——这种情感当时对人心还有几分威权。总之，从无论哪一点看，出版物的金钱利益都压倒了一切公益与一般进步的考量。长期以来，公众一直是这一切的受骗者；但到我们此刻所说的时代，公众已向时势投降，以致严格说来报纸已不复存在，只剩下一张张商业性质的启事与广告。报界的第一道宣告——一颗彗星正以高速逼近，将在某个业已算定的日期与地球相撞——也好，第二道宣告——这颗流浪之星可能令大气无法呼吸、从而酿成一场普遍的浩劫——也好，都不曾激起丝毫波澜；心不在焉的读者纵然注意到这双重预言，也报以深深的怀疑，它所受的注意，并不比同天登出的那条消息更多——“在蒙马特高地（Montmartre）仙子宫（Palais des Fées）的地窖里发现了不老泉”（此宫建于圣心堂〔Sacré-Cœur〕大教堂的废墟之上）。
+欧洲的、美洲的、亚洲的天文资料彼此完全吻合，其精确性已不容再疑。日报们把这骇人的消息四处播撒，缀以不祥的评论和数不清的访谈，把最耸人听闻的断语都安到科学家头上。它们一心只想盖过已查明的事实，再用或多或少凭空想象的添饰夸大其意义。说实在的，世界各地的报业久已沦为纯粹的生意行当。每家报纸唯一的心事，就是每天卖掉尽可能多的份数。它们捏造假新闻，歪曲真相，污人名节，散布丑闻，无耻地说谎，讲解窃贼与杀人犯的作案手法，公布新近发明的炸药配方，坑害自家读者，出卖社会的每一个阶层——唯一的目的，是把公众的好奇心撩拨到极点，好「多卖几份」。
+
+一切都成了纯粹的买卖。科学、艺术、文学、哲学、学问与研究，报纸一概不管。一个杂技演员、一个赛跑健将或赛马骑师、一艘飞艇或一架水上自行车，一天里挣得的名声，就超过最卓越的科学家或最聪颖的发明家——因为这两类人不能给股东们带来任何回报。一切都给巧妙地装点起爱国主义的辞藻——这种情感当时对人心还有几分威权。总之，从无论哪一点看，出版物的金钱利益都压倒了一切公益与一般进步的考量。长期以来，公众一直是这一切的受骗者；但到我们此刻所说的时代，公众已向时势投降，以致严格说来报纸已不复存在，只剩下一张张商业性质的启事与广告。报界的第一道宣告——一颗彗星正以高速逼近，将在某个业已算定的日期与地球相撞——也好，第二道宣告——这颗流浪之星可能令大气无法呼吸、从而酿成一场普遍的浩劫——也好，都不曾激起丝毫波澜；心不在焉的读者纵然注意到这双重预言，也报以深深的怀疑，它所受的注意，并不比同天登出的那条消息更多——「在蒙马特高地（Montmartre）仙子宫（Palais des Fées）的地窖里发现了不老泉」（此宫建于圣心堂〔Sacré-Cœur〕大教堂的废墟之上）。
 
 何况，天文学家们自己起初也并未为这次相撞感到多少不安——就它牵涉人类命运而言——而天文学刊物（唯有它们还保留着几分权威的样子）也还只把这题目当作一项有待验证的计算来谈。科学家们把它当成一个纯数学问题，只看作天体力学中一个有趣的案例。在不得不接受的采访里，他们只满足于说：相撞是可能的，甚至是或然的，但与公众无关。
 
@@ -100,11 +103,12 @@ It was an asylum of peace, where perfect concord reigned, where astronomers disi
 He published a technical discussion, and he was listened to﻿—for a moment. For the question appeared to be no longer one of astronomy. No one denied or disputed the meeting of the comet with the Earth. That was a fact which mathematics had rendered certain. The absorbing question now was the chemical constitution of the comet. If the Earth, in its passage through it, was to lose the oxygen of its atmosphere, death by asphyxia was inevitable; if, on the other hand, the nitrogen was to combine with the cometary gases, death was still certain; but death preceded by an ungovernable exhilaration, a sort of universal intoxication, a wild delirium of the senses being the necessary result of the extraction of nitrogen from the respirable air and the proportionate increase of oxygen.
 
 ===Chinese===
+
 与此同时，又有一通电话讯息传来，这回发自加利福尼亚的汉密尔顿山（Mount Hamilton），在化学家和生理学家中间引起了轰动：
 
-> “光谱观测证实：彗星是一个密度可观的物体，由数种气体构成，其主要成分是一氧化碳（carbonic-oxide）。”
+> 「光谱观测证实：彗星是一个密度可观的物体，由数种气体构成，其主要成分是一氧化碳（carbonic-oxide）。」
 
-事情变得严重了。与地球相撞已是确定无疑。如果说天文学家们对此并不特别挂怀——多少世纪以来，他们已惯于把这类天体的会合看作无害之事；如果说他们中间最有名望的人物，到头来冷冷地下了逐客令，把那班纠缠不休、嘴上无毛的记者请出门去，声明这项预言与大众无关、纯属天文学问题、旁人毋庸置喙——那么医生们却已开始鼓动这个题目，彼此郑重其事地讨论窒息或中毒的种种可能。他们不像天文学家那样漠视舆论，非但不给记者们吃闭门羹，反而笑脸相迎；没过几天，这个题目便陡然进入了一个新阶段：它从天文学的领域，跨进了哲学的领域。每一位知名或声名显赫的医生，大名都用大号字体登上日报的头版；他们的肖像被画报翻印，“彗星访谈”的字样触目皆是。甚至已然如此：意见的纷纭分歧拉出了相互敌对的营垒，彼此抛掷最荒诞不经的辱骂，断言天下的医生尽是“沽名钓誉的江湖骗子”。
+事情变得严重了。与地球相撞已是确定无疑。如果说天文学家们对此并不特别挂怀——多少世纪以来，他们已惯于把这类天体的会合看作无害之事；如果说他们中间最有名望的人物，到头来冷冷地下了逐客令，把那班纠缠不休、嘴上无毛的记者请出门去，声明这项预言与大众无关、纯属天文学问题、旁人毋庸置喙——那么医生们却已开始鼓动这个题目，彼此郑重其事地讨论窒息或中毒的种种可能。他们不像天文学家那样漠视舆论，非但不给记者们吃闭门羹，反而笑脸相迎；没过几天，这个题目便陡然进入了一个新阶段：它从天文学的领域，跨进了哲学的领域。每一位知名或声名显赫的医生，大名都用大号字体登上日报的头版；他们的肖像被画报翻印，「彗星访谈」的字样触目皆是。甚至已然如此：意见的纷纭分歧拉出了相互敌对的营垒，彼此抛掷最荒诞不经的辱骂，断言天下的医生尽是「沽名钓誉的江湖骗子」。
 
 与此同时，巴黎天文台台长念及科学的利益，对这场喧嚣深感不安——舆论的鼓噪在从前的事情上已不止一次把天文事实歪曲得离奇古怪。他是一位可敬的老人，研究宇宙构造的种种大问题熬白了头发。他的言论人人敬重；于是他决定向报界发表一项声明，宣布凡在学会授权的技术讨论之前作出的一切猜测，都为时过早。
 
@@ -128,11 +132,12 @@ Then, too, during the three months whose history we have recapitulated, the come
 But before doing so, let us ourselves consider this famous comet which for the time being absorbed every thought.
 
 ===Chinese===
+
 分光镜尤其指明，彗星的化学构成中含有一氧化碳。科学期刊上争论的焦点是：这种毒气与大气混合，是否会毒杀全球的一切生灵，无论人类还是动物——医学科学院院长断言必然如此。
 
 一氧化碳！人们嘴里再没有别的话题。分光镜是不会错的。它的方法太可靠，它的工序太精密。谁都知道，这种气体哪怕只是极微量地混入我们呼吸的空气，也意味着速死。而这时，高里三卡天文台随后发来的一通电讯，比汉密尔顿山那通更进一步坐实了事态。电讯说：
 
-> “地球将整个没入彗星的彗核之中，彗核直径已达地球的三十倍，且仍在逐日增大。”
+> 「地球将整个没入彗星的彗核之中，彗核直径已达地球的三十倍，且仍在逐日增大。」
 
 地球直径的三十倍！即便彗星从地球与月球之间穿行，它也会同时触及两者，因为得用三十个地球首尾相接排成一座桥，才跨得过我们这个世界与月球之间的距离。
 
@@ -148,7 +153,8 @@ The stranger had emerged slowly from the depths of space. Instead of appearing s
 The comet had been observed by everybody, so to speak, from the instant it became visible to instruments of moderate power. As for the laboring classes, whose leisure moments were always provided for, the telescopes set up in the public squares had been surrounded by impatient crowds from the first moment of visibility, and every evening the receipts of these astronomers of the open air had been incredible and without precedent. Many workmen, too, had their own instruments, especially in the provinces, and justice, as well as truth, compels us to acknowledge that the first discoverer of the comet (outside of the professional observers) had not been a man of the world, a person of importance, or an academician, but a plain workman of the town of Soissons, who passed the greater portion of his nights under the stars, and who had succeeded in purchasing out of his laboriously accumulated savings an excellent little telescope with which he was in the habit of studying the wonders of the sky. And it is a notable fact that prior to the twenty-fourth century, nearly all the inhabitants of the Earth had lived without knowing where they were, without even feeling the curiosity to ask, like blind men, with no other preoccupation than the satisfaction of their appetites; but within a hundred years the human race had begun to observe and reason upon the universe about them.
 
 ===Chinese===
-这位不速之客是从太空深处缓缓现身的。它不像大彗星们曾不止一次被观测到的那样骤然出现——或因为恰在掠过近日点之后随即进入视野，或因为一连串的风暴天气或月明之夜使寻彗者们无从搜索天空——这团漂浮的星雾起初一直停留在只有望远镜才及得见的区域，唯有天文学家注视着它。被发现后的好几天里，只有各天文台威力最强大的赤道仪才能探测到它的踪迹。但消息灵通之士很快就亲自来考察它了。现代的住宅家家挤建着露台，一部分正是为了便于空中登乘；其中不少还装有旋转穹顶。殷实人家少有不备一架望远镜的，也没有哪一户人家缺得了藏书室，里面满架都是科学书籍。
+
+这位不速之客是从太空深处缓缓现身的。它不像大彗星们曾不止一次被观测到的那样骤然出现——或因为恰在掠过近日点之后随即进入视野，或因为一连串的风暴天气或月明之夜使寻彗者们无从搜索天空——这团漂浮的星雾起初一直停留在只有望远镜才及得见的区域，唯有天文学家注视着它。被发现后的好几天里，只有各天文台威力最强大的赤道仪才能探测到它的踪迹。但消息灵通之士很快就亲自来考察它了。现代的住宅家家都筑有露台，一部分正是为了便于空中登乘；其中不少还装有旋转穹顶。殷实人家少有不备一架望远镜的，也没有哪一户人家缺得了藏书室，里面满架都是科学书籍。
 
 可以说，从彗星刚一进入中等威力仪器的视野起，人人便都观测过它了。至于劳动阶层——他们的闲暇时光素来有人打理——公共广场上架起的望远镜，从看得见它的头一刻起就被急不可耐的人群团团围住，这些露天天文学家每晚的收入令人难以置信，空前绝后。许多工人也有自己的仪器，外省尤其如此；而且，无论公正还是求实，都不得不让我们承认：彗星的第一位发现者（职业观测者之外）既不是上流人物，不是达官显贵，也不是哪个学院的院士，而是苏瓦松（Soissons）城的一个普通工人。他把大半个夜晚都消磨在星空之下，靠辛辛苦苦攒下的积蓄购得一具精良的小望远镜，惯于用它研习天空的奇观。还有一件值得注意的事：直到二十四世纪之前，地球上的居民几乎全都浑然不知自己身在何处，甚至浑无好奇心去发问，如盲人一般，一心只想着口腹之欲的满足；可在百年之内，人类已开始观察并推究他们周围的宇宙了。
 
@@ -254,7 +260,8 @@ The most classical astronomical treatises had been consulted; chapters on comets
 Thus discussion, researches into the past, calculations, conjectures succeeded each other. But that which made the deepest impression on every mind was first that, as proved by observation, the present comet had a nucleus of considerable density, and second, that carbonic-oxide gas was unquestionably the chief chemical constituent. Fear and terror resumed their sway. Nothing else was thought of, or talked about, but the comet. Already inventive minds sought some way, more or less practicable, of evading the danger. Chemists pretended to be able to preserve a part of the oxygen of the atmosphere. Methods were devised for the isolation of this gas from the nitrogen and its storage in immense vessels of glass hermetically sealed. A clever pharmacist asserted that he had condensed it in pastilles, and in a fortnight expended eight millions in advertising. Thus commerce made capital out of everything, even universal death. All hope was not, however, abandoned. People disputed, trembled, grew anxious, shuddered, died even﻿—but hoped on.
 
 ===Chinese===
-人们翻检了最经典的天文学论著；牛顿（Newton）、哈雷（Halley）、莫佩尔蒂（Maupertuis）、拉朗德（Lalande）、拉普拉斯（Laplace）、阿拉戈（Arago）、法耶（Faye）、纽康（Newcomb）、霍尔登（Holden）、丹宁（Denning）、罗伯特·鲍尔（Robert Ball）及其后继者们撰写的论彗星各章，都被重新读过。拉普拉斯的意见给人的印象最深，他的话被逐字引用：“地轴与自转改变；海洋舍弃旧日的河床，涌向新的赤道；大多数人与动物或葬身于这场普遍的洪灾，或毁于猛烈的撞击；整个整个的物种被消灭；人类工业的每一座丰碑被掀翻；这便是与彗星相撞可能招致的种种灾难。”
+
+人们翻检了最经典的天文学论著；牛顿（Newton）、哈雷（Halley）、莫佩尔蒂（Maupertuis）、拉朗德（Lalande）、拉普拉斯（Laplace）、阿拉戈（Arago）、法耶（Faye）、纽康（Newcomb）、霍尔登（Holden）、丹宁（Denning）、罗伯特·鲍尔（Robert Ball）及其后继者们撰写的论彗星各章，都被重新读过。拉普拉斯的意见给人的印象最深，他的话被逐字引用：「地轴与自转改变；海洋舍弃旧日的河床，涌向新的赤道；大多数人与动物或葬身于这场普遍的洪灾，或毁于猛烈的撞击；整个整个的物种被消灭；人类工业的每一座丰碑被掀翻；这便是与彗星相撞可能招致的种种灾难。」
 
 于是，讨论、对往昔的追索、计算、猜测接连不断。但给每颗心留下最深印象的，其一是观测已证明眼前这颗彗星有一个密度可观的彗核，其二是一氧化碳气体毫无疑问是其主要的化学成分。恐惧与恐怖重新主宰了一切。人们所思所谈，除了彗星再无别的。点子多的人已经在寻找某种多少可行的办法来躲避危险。化学家们自称能够保住大气中的一部分氧：人们设计了把氧从氮中分离出来、密封贮存于巨大玻璃容器的方法。一个精明的药剂师宣称已把氧压缩成药片，两星期里在广告上花掉了八百万。商业就这样从一切东西上捞取资本，连普遍的死亡也不例外。然而希望并未全然放弃。人们争执，战栗，焦灼，发抖，甚至死去——但仍旧怀着希望。
 
@@ -296,9 +303,10 @@ The president opened the session as follows:2
 The astronomer immediately arose, holding a few notes in his hand. He had an easy address, an agreeable voice, and a pleasant countenance. His gestures were few and his expression pleasing. He had a broad forehead and a magnificent head of curling, white hair framed his face. He was a man of learning and of culture, as well as of science, and his whole personality inspired both sympathy and respect. His temperament was evidently optimistic, even under circumstances of great peril. Scarcely had he begun to speak when the mournful and anxious faces before him became suddenly calm and reassured.
 
 ===Chinese===
+
 主席宣布开会，致辞如下：2
 
-“诸位女士、诸位先生：我们为何事集会于此，你们全都知道。人类固然从未经历过这样的危机；这座二十世纪的历史性大厅，也确实从未容纳过这样的听众。世界末日这个大问题，两周来一直是学者们讨论与研究的唯一课题。他们讨论与研究的成果，现在即将公布。多余的铺垫就免了，我把讲坛让给天文台台长。”
+「诸位女士、诸位先生：我们为何事集会于此，你们全都知道。人类固然从未经历过这样的危机；这座二十世纪的历史性大厅，也确实从未容纳过这样的听众。世界末日这个大问题，两周来一直是学者们讨论与研究的唯一课题。他们讨论与研究的成果，现在即将公布。多余的铺垫就免了，我把讲坛让给天文台台长。」
 
 天文学家随即起身，手里拿着几页提纲。他谈吐从容，嗓音悦耳，面容和蔼。他手势不多，神情可亲。宽阔的额头之上，一头华美的白发卷发勾勒着脸庞。他是有学问、有教养的人，也是有科学的人，整个人的气度既令人亲近，又令人肃然起敬。他的性情显然是乐观的，即使身处大难之中。他刚一开口，面前那些忧戚焦虑的面容便忽然平静、宽慰下来。
 
@@ -308,15 +316,17 @@ The astronomer immediately arose, holding a few notes in his hand. He had an eas
 “Gentlemen, I see before me representatives of every social sphere, from the highest to the most humble. Before a danger so apparent, threatening the destruction of all life, it is not surprising that every business operation should be absolutely suspended. Nevertheless, as for myself, I confess that if the bourse was not closed, and if I had never had the misfortune to be interested in speculation, I should not hesitate today to purchase securities which have fallen so low.”
 
 ===Chinese===
-“女士们，”他开口道，“我先向你们说几句话：请你们不要这样在一个危险面前发抖——它很可能并不像看上去那样可怕。我希望稍后用我有幸向诸位摆出的论证，让你们信服这一点：这颗全人类都在等着它临近的彗星，不会造成地球的整体毁灭。无疑，我们可能、也应当预期某种灾变；但至于世界末日——真的，一切都让我们相信，它不会以这种方式到来。世界是老死的，不是横死的；何况女士们，你们比我知道得更清楚，这个世界还远远谈不上老。
 
-“先生们，我在你们面前看到的是各个社会阶层的代表，从最高贵直到最卑微。面对这样一场明摆着的、威胁一切生命毁灭的危险，一切商业活动都陷于绝对停顿，这不足为怪。不过就我个人而言，我承认：倘若交易所没有关门，倘若我从未不幸沾过投机的边，那么今天，我会毫不犹豫地买进跌得这样低的证券。”
+「女士们，」他开口道，「我先向你们说几句话：请你们不要这样在一个危险面前发抖——它很可能并不像看上去那样可怕。我希望稍后用我有幸向诸位摆出的论证，让你们信服这一点：这颗全人类都在等着它临近的彗星，不会造成地球的整体毁灭。无疑，我们可能、也应当预期某种灾变；但至于世界末日——真的，一切都让我们相信，它不会以这种方式到来。世界是老死的，不是横死的；何况女士们，你们比我知道得更清楚，这个世界还远远谈不上老。
+
+「先生们，我在你们面前看到的是各个社会阶层的代表，从最高贵直到最卑微。面对这样一场明摆着的、威胁一切生命毁灭的危险，一切商业活动都陷于绝对停顿，这不足为怪。不过就我个人而言，我承认：倘若交易所没有关门，倘若我从未不幸沾过投机的边，那么今天，我会毫不犹豫地买进跌得这样低的证券。」
 
 ===Original===
 This sentence was finished before a noted American Israelite﻿—a prince of finance﻿—director of the journal *The Twenty-Fifth Century*, occupying a seat on one of the upper steps of the amphitheater, forced his way, one hardly knows how, through the rows of benches, and rolled like a ball to the corridor leading to an exit, through which he disappeared.
 
 ===Chinese===
-这句话还没说完，一位著名的美国以色列人——一位金融王子，《二十五世纪》（The Twenty-Fifth Century）报的主持人——便从阶梯坐席上层的一个位子里，天知道怎么挤过一排排长凳，像个皮球似的滚进通往出口的走廊，一转眼没影了。
+
+这句话还没说完，一位著名的美国希伯来人——一位金融王子，《二十五世纪》（The Twenty-Fifth Century）报的主持人——便从阶梯坐席上层的一个位子里，天知道怎么挤过一排排长凳，像个皮球似的滚进通往出口的走廊，一转眼没影了。
 
 ===Original===
 After the momentary interruption caused by this unexpected sequel to a purely scientific remark, the orator resumed:
@@ -328,13 +338,14 @@ After the momentary interruption caused by this unexpected sequel to a purely sc
 “Unfortunately, I must admit that the calculations of the astronomers are in this case, as usual, entirely correct. Yes, the comet will strike the Earth, and, doubtless, with maximum force, since the impact will be direct. The velocity of the Earth is 29,400 meters per second; that of the comet is 41,660 meters, plus the acceleration due to the attraction of our planet. The initial velocity of contact, therefore, will be 72,000 meters per second. The collision, is inevitable, with all its consequences, if the impact of the comet is direct; but it will be slightly oblique. But do not for this reason, take matters so to heart. In itself the collision proves nothing. If it were announced, for example, that a railway train was to encounter a swarm of flies, this prediction would not greatly trouble the traveller. It may well be that the collision of our earth with this nebulous star will be of the same nature.
 
 ===Chinese===
+
 这句纯科学的话引出这样一段意外的插曲，片刻的骚动过后，演说家接着说：
 
-“我们的题目，”他说，“可以从三个方面来考察：一、彗星与地球的相撞是否确定？倘若这个问题得到肯定的回答，我们还须考察：二、彗星的本性；三、相撞的可能后果。面对这样聪明的听众，无须我提醒：今天满耳皆是的那句预言式的话‘世界末日’，指的仅仅是‘地球的末日’——而这一时刻，在一切时刻中，恰恰与我们关系最切。
+「我们的题目，」他说，「可以从三个方面来考察：一、彗星与地球的相撞是否确定？倘若这个问题得到肯定的回答，我们还须考察：二、彗星的本性；三、相撞的可能后果。面对这样聪明的听众，无须我提醒：今天满耳皆是的那句预言式的话『世界末日』，指的仅仅是『地球的末日』——而这一时刻，在一切时刻中，恰恰与我们关系最切。
 
-“倘若第一个问题我们能作否定的回答，其余两个便纯属多余，只配居于次要地位。
+「倘若第一个问题我们能作否定的回答，其余两个便纯属多余，只配居于次要地位。
 
-“不幸，我必须承认，天文学家的计算这一次也一如往常，完全正确。是的，彗星将撞击地球，而且毫无疑问是以最大的力量，因为撞击将是正面的。地球的速度是每秒29,400米；彗星的速度是每秒41,660米，还要加上我们这颗行星的引力所造成的加速。因此，接触的初速度将是每秒72,000米。如果彗星的撞击是正面的，相撞便不可避免，一切后果随之而来；不过它将稍稍偏斜。但也不要因此就把事情如此放在心上。碰撞本身说明不了什么。譬如，倘若宣布说一列火车将撞上一群苍蝇，这个预言不会让旅客多么不安。我们地球与这颗星云状星体的相撞，很可能正是同一种性质。
+「不幸，我必须承认，天文学家的计算这一次也一如往常，完全正确。是的，彗星将撞击地球，而且毫无疑问是以最大的力量，因为撞击将是正面的。地球的速度是每秒29,400米；彗星的速度是每秒41,660米，还要加上我们这颗行星的引力所造成的加速。因此，接触的初速度将是每秒72,000米。如果彗星的撞击是正面的，相撞便不可避免，一切后果随之而来；不过它将稍稍偏斜。但也不要因此就把事情如此放在心上。碰撞本身说明不了什么。譬如，倘若宣布说一列火车将撞上一群苍蝇，这个预言不会让旅客多么不安。我们地球与这颗星云状星体的相撞，很可能正是同一种性质。
 
 ===Original===
 “Permit me now to examine, calmly, the two remaining questions.
@@ -344,9 +355,10 @@ After the momentary interruption caused by this unexpected sequel to a purely sc
 This confession deepened anew the painful expression on the faces of most of the audience, and here a long sigh was drawn.
 
 ===Chinese===
-“现在请允许我从容地考察余下的两个问题。
 
-“第一，彗星的本性是什么？这人人皆知：它是一种气体，主要成分是一氧化碳。在通常条件下不可见的这种气体，在星际空间的温度（零下273度）下，处于蒸汽状态，甚至呈固体微粒。彗星里浸透了它们。在这件事上，我丝毫不打算争议科学的发现。”
+「现在请允许我从容地考察余下的两个问题。
+
+「第一，彗星的本性是什么？这人人皆知：它是一种气体，主要成分是一氧化碳。在通常条件下不可见的这种气体，在星际空间的温度（零下273度）下，处于蒸汽状态，甚至呈固体微粒。彗星里浸透了它们。在这件事上，我丝毫不打算争议科学的发现。」
 
 这一番自认，使大多数听众脸上的愁容又深了一层，大厅里响起一片长叹。
 
@@ -356,9 +368,10 @@ This confession deepened anew the painful expression on the faces of most of the
 “If, however, as the telescope and camera agree in indicating, the nucleus contains large mineral masses, probably of a metallic nature, uranolites, measuring several kilometers in diameter, and weighing some millions of tons, one cannot but admit that the localities where these masses will fall, with the velocity referred to a moment ago, would be utterly destroyed. Let us observe, however, that three-fourths of the globe is covered with water. Here again is a contingency, not so important doubtless as the first, but, nevertheless, in our favor; these masses may perhaps fall into the sea, forming possibly new islands of foreign origin, bringing in any case elements new to science, and, it may be, germs of unknown life; Geodesy would in this case be interested, and the form and rotary movement of the Earth might be modified. Let us note also that not a few deserts mark the Earth’s surface. Danger exists, assuredly, but it is not overwhelming.
 
 ===Chinese===
-“但是，先生们，”天文学家继续说，“除非我们生理学部或医学科学院的某位杰出同僚，肯屈尊向我们证明彗星的密度大到足以渗入我们的大气，否则我不相信它的出现会对人类生命施加致命的影响。我说‘不相信会’，是因为这一点无法断言，尽管或然性极大。大概可以拿一百万对一来打赌。无论如何，只有肺弱的人才会遭殃。那不过是一场普通的流感，可能让每日的死亡率增加三倍或五倍。
 
-“倘若相反，正如望远镜与照相机的一致指示，彗核含有巨大的矿质团块，很可能是金属质的——直径数公里、重达数百万吨的陨石（uranolites）——那就不能不承认：这些团块以上面刚提到的速度坠落之地，将被彻底摧毁。但我们也且注意，地球的四分之三覆盖着水。这里又是一个变数——无疑不像头一个那样要紧，但终究对我们有利：这些团块也许会落进海里，可能形成来历奇异的新岛屿，无论如何都会给科学带来崭新的要素，说不定还有未知生命的胚种；那样一来，大地测量学（Geodesy）也要关心了，地球的形状与自转运动也许会被改变。还要看到，地面上也不乏沙漠。危险固然存在，但不是压倒一切的。
+「但是，先生们，」天文学家继续说，「除非我们生理学部或医学科学院的某位杰出同僚，肯屈尊向我们证明彗星的密度大到足以渗入我们的大气，否则我不相信它的出现会对人类生命施加致命的影响。我说『不相信会』，是因为这一点无法断言，尽管或然性极大。大概可以拿一百万对一来打赌。无论如何，只有肺弱的人才会遭殃。那不过是一场普通的流感，可能让每日的死亡率增加三倍或五倍。
+
+「倘若相反，正如望远镜与照相机的一致指示，彗核含有巨大的矿质团块，很可能是金属质的——直径数公里、重达数百万吨的陨石（uranolites）——那就不能不承认：这些团块以上面刚提到的速度坠落之地，将被彻底摧毁。但我们也且注意，地球的四分之三覆盖着水。这里又是一个变数——无疑不像头一个那样要紧，但终究对我们有利：这些团块也许会落进海里，可能形成来历奇异的新岛屿，无论如何都会给科学带来崭新的要素，说不定还有未知生命的胚种；那样一来，大地测量学（Geodesy）也要关心了，地球的形状与自转运动也许会被改变。还要看到，地面上也不乏沙漠。危险固然存在，但不是压倒一切的。
 
 ===Original===
 “Besides these masses and these gases, perhaps also the bolides of which we were speaking, coming in clouds, will kindle conflagrations at various places on the continents; dynamite, nitroglycerine, panclastite and royalite would be playthings in comparison with what may overtake us, but this does not imply a universal cataclysm; a few cities in ashes cannot arrest the history of humanity.
@@ -366,9 +379,10 @@ This confession deepened anew the painful expression on the faces of most of the
 “You see, gentlemen, from this methodical examination of the three points before us, it follows that the danger, while it exists, and is even imminent, is not so great, so overwhelming, so certain, as is asserted. I will even say more: this curious astronomical event, which sets so many hearts beating and fills with anxiety so many minds, in the eyes of the philosopher scarcely changes the usual aspect of things. Each one of us must some day die, and this certainty does not prevent us from living tranquilly. Why should the apprehension of a somewhat more speedy death disturb the serenity of so many of us? Is the thought of our dying together so disagreeable? This should prove rather a consolation to our egotism. No, it is the thought that a stupendous catastrophe is to shorten our lives by a few days or years. Life is short, and each clings to the smallest fraction of it; it would even seem, from what one hears, that each would prefer to see the whole world perish, provided he himself survived, rather than die alone and know the world was saved. This is pure egoism. But, gentlemen, I am firm in the belief that this will be only a partial disaster, of the highest scientific importance, but leaving behind it historians to tell its story. There will be a collision, shock, and local ruin. It will be the history of an earthquake, of a volcanic eruption, of a cyclone.”
 
 ===Chinese===
-“除了这些团块与这些气体，也许还有我们方才谈到的火流星，会成群涌来，在大陆各处点燃大火；达纳炸药、硝化甘油、潘克拉斯特炸药（panclastite）与罗亚莱特炸药（royalite），同可能落到我们头上的东西相比都成了玩具；但这并不意味着一场普遍的浩劫：几座城市化为灰烬，阻挡不了人类的历史。
 
-“你们看，先生们，从对我们面前这三点的方法性考察中可以得出：危险虽然存在、甚至迫在眉睫，却并不像人们断言的那样巨大、那样压倒一切、那样确凿。我甚至还想多说一句：这一牵动这么多心跳、灌满这么多焦虑的天文奇事，在哲学家眼里，几乎改变不了事物的惯常面貌。我们每个人终有一死，而这个确定无疑并不妨碍我们安然地活着。为什么一场死期略略提前的忧虑，就要搅扰我们中这么多人的宁静呢？一想到我们将一同死去，就这么不快意吗？这倒更该安慰我们的自利心呢。不，令人难过的，是一个天崩地裂的灾变将把我们的寿命缩短几天或几年的念头。生命短促，人人都攥着它的最小零头不放；据人们私下流传的话来看，人人似乎都宁愿眼看全世界毁灭、只要自己活下来，也不愿独自死去而世界得救。这是纯粹的自私。但是，先生们，我坚信这一次只是一场局部的灾难，一场科学意义极高的灾难，但灾后总还留下讲述这段历史的史家。会有相撞，会有冲击，会有局部的毁灭。那将是一场地震、一次火山喷发、一场旋风的历史。”
+「除了这些团块与这些气体，也许还有我们方才谈到的火流星，会成群涌来，在大陆各处点燃大火；达纳炸药、硝化甘油、潘克拉斯特炸药（panclastite）与罗亚莱特炸药（royalite），同可能落到我们头上的东西相比都成了玩具；但这并不意味着一场普遍的浩劫：几座城市化为灰烬，阻挡不了人类的历史。
+
+「你们看，先生们，从对我们面前这三点的方法性考察中可以得出：危险虽然存在、甚至迫在眉睫，却并不像人们断言的那样巨大、那样压倒一切、那样确凿。我甚至还想多说一句：这一牵动这么多心跳、灌满这么多焦虑的天文奇事，在哲学家眼里，几乎改变不了事物的惯常面貌。我们每个人终有一死，而这个确定无疑并不妨碍我们安然地活着。为什么一场死期略略提前的忧虑，就要搅扰我们中这么多人的宁静呢？一想到我们将一同死去，就这么不快意吗？这倒更该安慰我们的自利心呢。不，令人难过的，是一个天崩地裂的灾变将把我们的寿命缩短几天或几年的念头。生命短促，人人都攥着它的最小零头不放；据人们私下流传的话来看，人人似乎都宁愿眼看全世界毁灭、只要自己活下来，也不愿独自死去而世界得救。这是纯粹的自私。但是，先生们，我坚信这一次只是一场局部的灾难，一场科学意义极高的灾难，但灾后总还留下讲述这段历史的史家。会有相撞，会有冲击，会有局部的毁灭。那将是一场地震、一次火山喷发、一场旋风的历史。」
 
 ===Original===
 Thus spoke the illustrious astronomer. The audience appeared satisfied, calmed, tranquillized﻿—in part, at least. It was no longer the question of the absolute end of all things, but of a catastrophe, from which, after all, one would probably escape. Whispered murmurs of conversation were to be heard; people confided to each other their impressions; merchants and politicians even seemed to have perfectly understood the arguments advanced, when, at the invitation of the presiding officer, the president of the academy of medicine was seen advancing slowly toward the tribune.
@@ -388,11 +402,12 @@ He was a tall man, spare, slender, erect, with a sallow face and ascetic appeara
 “Everybody knows that carbonic-oxide (known in chemistry as CO) is a permanent gas without odor, color or taste, and nearly insoluble in water. Its density in comparison with the air is 0.96. It burns in the air with a blue flame of slight illuminating power, like a funereal fire, the product of this combustion being carbonic anhydride.
 
 ===Chinese===
-“先生们，”他说，“我会像方才我们听到的那位杰出学者一样简短，尽管我熬过许多夜晚，把一氧化碳的性质分析到了最细的末节。我要对你们谈的正是这种气体，因为科学已经证明它是彗星的主要成分，而且与地球的相撞无可回避。
 
-“这些性质是可怕的；为什么不承认呢？这种气体只要有最微小的量混进我们呼吸的空气，就足以在三分钟内使肺的正常活动停止，摧毁生命。
+「先生们，」他说，「我会像方才我们听到的那位杰出学者一样简短，尽管我熬过许多夜晚，把一氧化碳的性质分析到了最细的末节。我要对你们谈的正是这种气体，因为科学已经证明它是彗星的主要成分，而且与地球的相撞无可回避。
 
-“谁都知道，一氧化碳（化学上写作CO）是一种无臭、无色、无味的永久性气体，几乎不溶于水。它对空气的相对密度是0.96。它在空气中燃烧，发出照明力微弱的蓝色火焰，像一团丧葬之火，燃烧的产物是碳酸酐。
+「这些性质是可怕的；为什么不承认呢？这种气体只要有最微小的量混进我们呼吸的空气，就足以在三分钟内使肺的正常活动停止，摧毁生命。
+
+「谁都知道，一氧化碳（化学上写作CO）是一种无臭、无色、无味的永久性气体，几乎不溶于水。它对空气的相对密度是0.96。它在空气中燃烧，发出照明力微弱的蓝色火焰，像一团丧葬之火，燃烧的产物是碳酸酐。
 
 ===Original===
 “Its most notable property is its tendency to absorb oxygen. (The orator dwelt upon these two words with great emphasis.) In the great iron furnaces, for example, carbon, in the presence of an insufficient quantity of air, becomes transformed into carbonic-oxide, and it is subsequently this oxide which reduces the iron to a metallic state, by depriving it of the oxygen with which it was combined.
@@ -402,11 +417,12 @@ He was a tall man, spare, slender, erect, with a sallow face and ascetic appeara
 “The fact which deserves our more serious attention, is that this gas is of the most poisonous character﻿—far more so than carbonic anhydride. Its effect upon the hemoglobin is to diminish the respiratory capacity of the blood, and even in very small doses, by its cumulative effect, hinders, to a degree altogether out of proportion to the apparent cause, the oxygenizing properties of the blood. For example: blood which absorbs from twenty-three to twenty-four cubic centimeters of oxygen per hundred volumes, absorbs only one-half as much in an atmosphere which contains less than one-thousandth part of carbonic-oxide. The one-ten-thousandth part even has a deleterious effect, sensibly diminishing the respiratory action of the blood. The result is not simple asphyxia, but an almost instantaneous blood-poisoning. Carbonic-oxide acts directly upon the blood corpuscles, combining with them and rendering them unfit to sustain life: hematosis, that is, the conversion of venous into arterial blood, is arrested. Three minutes are sufficient to produce death. The circulation of the blood ceases. The black venous blood fills the arteries as well as the veins. The latter, especially those of the brain, become surcharged, the substance of the brain becomes punctured, the base of the tongue, the larynx, the windpipe, the bronchial tubes become red with blood, and soon the entire body presents the characteristic purple appearance which results from the suspension of hematosis.
 
 ===Chinese===
-“它最显著的特性，是吸氧的倾向。（演说者在这两个词上用了极重的语气。）比如在高炉里，碳在空气量不足的情况下变成一氧化碳，随后正是这种氧化物夺走铁所化合的氧，把铁还原成金属态。
 
-“在阳光下，一氧化碳与氯化合，生成一种氧氯化物（COCl2）——一种气味难闻、令人窒息的气体。
+「它最显著的特性，是吸氧的倾向。（演说者在这两个词上用了极重的语气。）比如在高炉里，碳在空气量不足的情况下变成一氧化碳，随后正是这种氧化物夺走铁所化合的氧，把铁还原成金属态。
 
-“真正值得我们更严肃注意的事实是：这种气体毒性极强——远甚于碳酸酐。它作用于血红蛋白，削弱血液的呼吸能力；即便剂量极小，凭着累积效应，也会以与表面原因全然不成比例的程度，阻碍血液的供氧特性。例如：每百体积能吸收23至24立方厘米氧的血液，在含一氧化碳不足千分之一的大气里，吸收量只剩一半。甚至万分之一也有害，会明显削弱血液的呼吸作用。结果不是单纯的窒息，而是几乎是瞬间的血液中毒。一氧化碳直接作用于血球，与之结合，使其不能维持生命：血液的氧合（hematosis），即静脉血化为动脉血的过程，就此停止。三分钟足以致死。血液循环停止。黑色的静脉血灌满动脉和静脉。血管，尤其是脑部的血管，淤涨欲裂；脑髓布满出血点；舌根、喉头、气管、支气管被血液染红；很快，整个身体呈现出血液氧合停止所特有的那种紫色。
+「在阳光下，一氧化碳与氯化合，生成一种氧氯化物（COCl2）——一种气味难闻、令人窒息的气体。
+
+「真正值得我们更严肃注意的事实是：这种气体毒性极强——远甚于碳酸酐。它作用于血红蛋白，削弱血液的呼吸能力；即便剂量极小，凭着累积效应，也会以与表面原因全然不成比例的程度，阻碍血液的供氧特性。例如：每百体积能吸收23至24立方厘米氧的血液，在含一氧化碳不足千分之一的大气里，吸收量只剩一半。甚至万分之一也有害，会明显削弱血液的呼吸作用。结果不是单纯的窒息，而是几乎是瞬间的血液中毒。一氧化碳直接作用于血球，与之结合，使其不能维持生命：血液的氧合（hematosis），即静脉血化为动脉血的过程，就此停止。三分钟足以致死。血液循环停止。黑色的静脉血灌满动脉和静脉。血管，尤其是脑部的血管，淤涨欲裂；脑髓布满出血点；舌根、喉头、气管、支气管被血液染红；很快，整个身体呈现出血液氧合停止所特有的那种紫色。
 
 ===Original===
 “But, gentlemen, the injurious properties of carbonic-oxide are not the only ones to be feared; the mere tendency of this gas to absorb oxygen would bring about fatal results. To suppress, nay, even only to diminish oxygen, would suffice for the extinction of the human species. Everyone here present is familiar with that incident which, with so many others, marks the epoch of barbarism, when men assassinated each other legally in the name of glory and of patriotism; it is a simple episode of one of the English wars in India. Permit me to recall it to your memory:
@@ -416,17 +432,19 @@ He was a tall man, spare, slender, erect, with a sallow face and ascetic appeara
 “I might add a thousand other examples, but it would be useless, for doubt upon this point is impossible. I therefore affirm, gentlemen, that, on the one hand, the absorption by the carbonic-oxide of a portion of the atmospheric oxygen, or, on the other, the powerfully toxic properties of this gas upon the vital elements of the blood, alike seem to me to give to the meeting of our globe with the immense mass of the comet﻿—in the heart of which we shall be plunged for several hours﻿—I affirm, I repeat, that this meeting involves consequences absolutely fatal. For my part, I see no chance of escape.
 
 ===Chinese===
-“但是，先生们，一氧化碳的害人特性还不是唯一可怕的；单是这种气体吸氧的倾向，就足以酿成致命的结果。取消氧——不，甚至只要削减氧——就足以使人类物种灭绝。在座的每一位都熟悉那件与其他许多事故一道标志着蒙昧时代的事故——那时人们以荣耀与爱国的名义合法地互相残杀；那是英国人在印度进行的一场战争中的一个小插曲。请允许我唤起你们的记忆：
 
-“146名囚犯被关进一间屋子，唯一的出口是开向走廊的两扇小窗。这些不幸的俘虏最初的感觉是畅汗不止，接着是难忍的干渴，随即是严重的呼吸困难。他们千方百计想多争得一点空间和空气；他们脱光了衣服；他们用帽子扇风；最后只好每隔几秒钟一齐跪下、一齐站起；可每一次，总有体力不支的人倒下，被同伴踩在脚底。不到午夜，也就是被关押的第四个小时，所有还活着而没能在窗口抢到较新鲜空气的人，都已陷入昏沉的木僵，或可怕的谵妄。几个小时后牢门打开时，活着出来的只有23个人，个个处于可以想象的最凄惨的境地；每张脸上都印着他们刚刚逃过的那种死亡。
+「但是，先生们，一氧化碳的害人特性还不是唯一可怕的；单是这种气体吸氧的倾向，就足以酿成致命的结果。取消氧——不，甚至只要削减氧——就足以使人类物种灭绝。在座的每一位都熟悉那件与其他许多事故一道标志着蒙昧时代的事故——那时人们以荣耀与爱国的名义合法地互相残杀；那是英国人在印度进行的一场战争中的一个小插曲。请允许我唤起你们的记忆：
 
-“我还可以再举一千个例子，但毫无用处，因为在这个问题上怀疑是不可能的。因此我断言，先生们：一方面，一氧化碳对大气氧的一部分吸收也好；另一方面，这种气体对血液生命要素的剧烈毒性也好——在我看来，两者都足以使我们的地球与彗星巨大质量的这场相遇——我们将没入这颗彗星的中心好几个小时——我断言，我再说一遍，这次相遇包含着绝对致命的后果。就我而言，我看不到逃生的一线可能。
+「146名囚犯被关进一间屋子，唯一的出口是开向走廊的两扇小窗。这些不幸的俘虏最初的感觉是畅汗不止，接着是难忍的干渴，随即是严重的呼吸困难。他们千方百计想多争得一点空间和空气；他们脱光了衣服；他们用帽子扇风；最后只好每隔几秒钟一齐跪下、一齐站起；可每一次，总有体力不支的人倒下，被同伴踩在脚底。不到午夜，也就是被关押的第四个小时，所有还活着而没能在窗口抢到较新鲜空气的人，都已陷入昏沉的木僵，或可怕的谵妄。几个小时后牢门打开时，活着出来的只有23个人，个个处于可以想象的最凄惨的境地；每张脸上都印着他们刚刚逃过的那种死亡。
+
+「我还可以再举一千个例子，但毫无用处，因为在这个问题上怀疑是不可能的。因此我断言，先生们：一方面，一氧化碳对大气氧的一部分吸收也好；另一方面，这种气体对血液生命要素的剧烈毒性也好——在我看来，两者都足以使我们的地球与彗星巨大质量的这场相遇——我们将没入这颗彗星的中心好几个小时——我断言，我再说一遍，这次相遇包含着绝对致命的后果。就我而言，我看不到逃生的一线可能。
 
 ===Original===
 “I have not spoken of the transformation of mechanical motion into heat, or of the mechanical and chemical consequences of the collision. I leave this aspect of the question to the permanent secretary of the academy of sciences and to the learned president of the astronomical society of France, who have made it the subject of important investigations. As for me, I repeat, terrestrial life is in danger, and I see not one only, but two, three and four mortal perils confronting it. Escape will be a miracle, and for centuries no one has believed in miracles.”
 
 ===Chinese===
-“我还不曾谈到机械运动转化为热的问题，也不曾谈相撞在力学上、化学上的后果。我把问题的这一面留给科学院的常任秘书和法兰西天文协会那位博学的主席，他们已就此作出重要研究。至于我，我再说一遍：地球生命危在旦夕，而且我看到的不是一个、而是两个、三个、四个致命的危险。逃生将是奇迹——而几个世纪以来，再没有人相信奇迹了。”
+
+「我还不曾谈到机械运动转化为热的问题，也不曾谈相撞在力学上、化学上的后果。我把问题的这一面留给科学院的常任秘书和法兰西天文协会那位博学的主席，他们已就此作出重要研究。至于我，我再说一遍：地球生命危在旦夕，而且我看到的不是一个、而是两个、三个、四个致命的危险。逃生将是奇迹——而几个世纪以来，再没有人相信奇迹了。」
 
 ===Original===
 This speech, uttered with the tone of conviction, in a clear, calm and solemn voice, again plunged the entire audience into a state of mind from which the preceding address had, happily, released them. The certainty of the approaching disaster was painted upon every face; some had become yellow, almost green; others suddenly became scarlet and seemed on the verge of apoplexy. Some few among the audience appeared to have retained their self-possession, through scepticism or a philosophic effort to make the best of it. A vast murmur filled the room; everyone whispered his opinions to his neighbor, opinions generally more optimistic than sincere, for no one likes to appear afraid.
@@ -436,11 +454,12 @@ The president of the astronomical society of France rose in his turn and advance
 “Ladies and gentlemen: After the statements which we have just heard, no doubt can remain in any mind as to the certainty of the collision of the comet with the Earth, and the dangers attending this event. We must, therefore, expect on Saturday﻿—”
 
 ===Chinese===
+
 这篇演说，以确信的口吻、清亮、平静而庄严的声音说出，重新把全体听众抛回了先前那篇演说好不容易才把他们解脱出来的心境。迫近灾祸的确定无疑，画在每张脸上：有的变得蜡黄、几乎发绿；有的突然涨红，像要中风。听众中只有少数人似乎还保持着镇定——或出于怀疑主义，或出于听天由命的哲学努力。大厅里响起一片低沉的嘈杂；人人向邻座低语自己的见解，这些见解多半比真心话乐观，因为谁也不喜欢显得害怕。
 
 法兰西天文协会主席接着起身，走向讲坛。低语声顿时止息。下面我们给出他演说的要点，包括开场白与结束语：
 
-“诸位女士、诸位先生：听了方才的诸项陈述，任何人对彗星与地球相撞的确定性、对随之而来的种种危险，都不可能再存疑问。因此，我们必须在星期六等着——”
+「诸位女士、诸位先生：听了方才的诸项陈述，任何人对彗星与地球相撞的确定性、对随之而来的种种危险，都不可能再存疑问。因此，我们必须在星期六等着——」
 
 ===Original===
 “On Friday,” interrupted a voice from the desk of the Institute.
@@ -452,11 +471,12 @@ The president of the astronomical society of France rose in his turn and advance
 This statement produced a sensation of relief among the audience; it was like a slender ray of light in the middle of a somber night. A single day of respite is of enormous importance to one condemned to death. Already chimerical projects formed in every mind; the catastrophe was put off; it was a kind of reprieve. It was not remembered that this diversion was of a purely cosmographic nature, relating to the date and not to the fact of the collision. But the least things play an important role in public opinion. So it was not to be on Friday!
 
 ===Chinese===
-“是星期五。”学会主席团席上一个声音打断道。
 
-“我说星期六，”演说家不理会打断，继续说道，“一件非同寻常的事件将要来临，一件世界史上绝对空前的事。
+「是星期五。」学会主席团席上一个声音打断道。
 
-“我说星期六，尽管报纸宣布相撞将发生在星期五，因为它不可能发生在7月14日之前。我同我的博学同僚把收到的观测核对了整整一夜，我们发现传递中有一个错误。”
+「我说星期六，」演说家不理会打断，继续说道，「一件非同寻常的事件将要来临，一件世界史上绝对空前的事。
+
+「我说星期六，尽管报纸宣布相撞将发生在星期五，因为它不可能发生在7月14日之前。我同我的博学同僚把收到的观测核对了整整一夜，我们发现传递中有一个错误。」
 
 这句声明在听众中引起一阵宽慰；它像沉沉黑夜中的一线微光。对判了死刑的人来说，缓刑一天也是天大的事。虚幻的盘算已在每个人心里冒头；灾祸推迟了；这是一次缓刑。谁也不去想起，这一变动纯属天球测量学的性质——变的是相撞的日期，不是相撞的事实。但最小的事在舆论里也举足轻重。原来不是星期五！
 
@@ -470,13 +490,14 @@ Longitude of ascending node, 112° 54′ 40″.
 “The comet,” he resumed, “will cross the ecliptic in the direction of the descending node 28 minutes, 23 seconds after midnight of July 14th just as the Earth reaches the point of crossing. The attraction of the Earth will advance the moment of contact by only thirty seconds.
 
 ===Chinese===
-“这里，”他走到黑板前说，“是根据全部观测最终算出的轨道要素。”演说者在黑板上写下如下数字：
+
+「这里，」他走到黑板前说，「是根据全部观测最终算出的轨道要素。」演说者在黑板上写下如下数字：
 过近日点时刻：8月11日0时42分44秒。
 近日点黄经：52°43′25″。
 近日点距离：0.7607。
 倾角：103°18′35″。
 升交点黄经：112°54′40″。
-“彗星，”他继续说，“将在7月14日午夜之后28分23秒，沿降交点方向穿越黄道，而地球恰于此刻抵达穿越点。地球的引力只会把接触的时刻提前三十秒。
+「彗星，」他继续说，「将在7月14日午夜之后28分23秒，沿降交点方向穿越黄道，而地球恰于此刻抵达穿越点。地球的引力只会把接触的时刻提前三十秒。
 
 ===Original===
 “The event, doubtless, will be altogether exceptional, but I do not believe either, that it will be of so tragical a nature as has been depicted, or that it can really bring about blood poison or universal asphyxia. It will rather present the appearance of a brilliant display of celestial fireworks, for the arrival in the atmosphere of these solid and gaseous bodies cannot occur without the conversion into heat of the mechanical motion thus destroyed; a magnificent illumination of the sky will doubtless be the first phenomenon.
@@ -486,11 +507,12 @@ Longitude of ascending node, 112° 54′ 40″.
 “I do not here wish to enter into a mathematical discussion. But the audience before me is too well informed not to know the mechanical equivalent of heat. Every body whose motion is arrested produces a quantity of heat expressed in caloric units by mv2 divided by 8338, in which m is the mass of the body in kilograms and v its velocity in meters per second. For example, a body weighing 8338 kilograms, moving with a velocity of one meter per second, would produce, if suddenly stopped, exactly one heat unit; that is to say, the quantity of heat necessary to raise one kilogram of water one degree in temperature.
 
 ===Chinese===
-“这一事件无疑将是绝无仅有的；但我同样不相信它会像人们描绘的那样悲惨，也不相信它真能造成血液中毒或普遍窒息。它更像一场绚烂的天上烟火：这些固体与气体的天体进入大气，不可能不把被毁掉的机械运动转化为热；天空的一场壮丽照明，多半将是第一个现象。
 
-“放出的热必然非常可观。任何一颗流星，无论多小，以彗星般的速度闯入我们大气的上层，都会立刻热到起火、烧尽。诸位知道，先生们，地球的大气向太空延伸得很远，环抱着我们的行星；但并非如某些假说所宣称的那样没有止境，因为地球在自转，又绕太阳公转：数学上的极限，是这样一种高度——周日自转所产生的离心力在那里与重力相等；这个高度是地球赤道半径的6.64倍，赤道半径为6,378,310米。因此，大气的最大高度是35,973公里。
+「这一事件无疑将是绝无仅有的；但我同样不相信它会像人们描绘的那样悲惨，也不相信它真能造成血液中毒或普遍窒息。它更像一场绚烂的天上烟火：这些固体与气体的天体进入大气，不可能不把被毁掉的机械运动转化为热；天空的一场壮丽照明，多半将是第一个现象。
 
-“我不想在这里进行数学讨论。但我面前的听众太内行了，不会不知道热功当量。任何运动被制止的物体，都会产生一份热量，以热量单位计等于mv2除以8338，其中m为物体质量（千克），v为速度（米／秒）。例如，一个重8338千克的物体，以每秒1米的速度运动，若骤然停止，恰产生一个热量单位；也就是使1千克水升高1度所需的热量。
+「放出的热必然非常可观。任何一颗流星，无论多小，以彗星般的速度闯入我们大气的上层，都会立刻热到起火、烧尽。诸位知道，先生们，地球的大气向太空延伸得很远，环抱着我们的行星；但并非如某些假说所宣称的那样没有止境，因为地球在自转，又绕太阳公转：数学上的极限，是这样一种高度——周日自转所产生的离心力在那里与重力相等；这个高度是地球赤道半径的6.64倍，赤道半径为6,378,310米。因此，大气的最大高度是35,973公里。
+
+「我不想在这里进行数学讨论。但我面前的听众太内行了，不会不知道热功当量。任何运动被制止的物体，都会产生一份热量，以热量单位计等于mv2除以8338，其中m为物体质量（千克），v为速度（米／秒）。例如，一个重8338千克的物体，以每秒1米的速度运动，若骤然停止，恰产生一个热量单位；也就是使1千克水升高1度所需的热量。
 
 ===Original===
 “If the velocity of the body be 500 meters per second, it would produce 250,000 times as much heat, or enough to raise a quantity of water of equal mass from 0° to 30°.
@@ -502,13 +524,14 @@ Longitude of ascending node, 112° 54′ 40″.
 “This, indeed, is the maximum and, I should add, a number altogether inconceivable; but, gentlemen, let us take the minimum, if it be your pleasure, and let us admit that the impact is not direct, but more or less oblique, and that the mean velocity is not greater than 30,000 meters per second. Every kilogram of a bolide would develop in this case 107,946 heat units before its velocity would be destroyed by the resistance of the air; in other words, it would generate sufficient heat to raise the temperature of 1079 kilograms of water from 0° to 100°﻿—that is, from the freezing to the boiling point. A uranolite weighing 2000 kilograms would thus, before reaching the Earth, develop enough heat to raise the temperature of a column of air, whose cross-section is thirty square meters and whose height is equal to that of our atmosphere, 3000°, or, to raise from 0° to 30° a column whose cross-section is 3000 square meters.
 
 ===Chinese===
-“如果物体的速度是每秒500米，产生的热量就是25万倍，足以把等质量的水从0度加热到30度。
 
-“如果速度是每秒5000米，产生的热就是500万倍。
+「如果物体的速度是每秒500米，产生的热量就是25万倍，足以把等质量的水从0度加热到30度。
 
-“而诸位知道，先生们，彗星抵达地球时可能达到的速度是每秒72,000米。到了这个数，温度便高达五十亿度。
+「如果速度是每秒5000米，产生的热就是500万倍。
 
-“这确乎是最大值，而且我该补一句，是个全然无法想象的数；不过，先生们，若你们愿意，我们就取最小值：承认撞击不是正面而是多少偏斜的，平均速度不高于每秒30,000米。那么每一千克火流星，在空气阻力毁掉它的速度之前，将产生107,946个热量单位；换言之，它放出的热足以把1079千克水从0度加热到100度——即从冰点加热到沸点。一颗重2000千克的陨石，在落到地面之前，放出的热足以把一段截面三十平方米、高与大气相当的空气柱升高3000度；或者，把一段截面3000平方米的空气柱从0度加热到30度。
+「而诸位知道，先生们，彗星抵达地球时可能达到的速度是每秒72,000米。到了这个数，温度便高达五十亿度。
+
+「这确乎是最大值，而且我该补一句，是个全然无法想象的数；不过，先生们，若你们愿意，我们就取最小值：承认撞击不是正面而是多少偏斜的，平均速度不高于每秒30,000米。那么每一千克火流星，在空气阻力毁掉它的速度之前，将产生107,946个热量单位；换言之，它放出的热足以把1079千克水从0度加热到100度——即从冰点加热到沸点。一颗重2000千克的陨石，在落到地面之前，放出的热足以把一段截面三十平方米、高与大气相当的空气柱升高3000度；或者，把一段截面3000平方米的空气柱从0度加热到30度。
 
 ===Original===
 “These calculations, for the introduction of which I crave your pardon, are necessary to show that the immediate consequence of the collision will be the production of an enormous quantity of heat, and, therefore, a considerable rise in the temperature of the air. This is exactly what takes place on a small scale in the case of a single meteorite, which becomes melted and covered superficially by a thin layer of vitrified matter, resembling varnish. But its fall is so rapid that there is not sufficient time for it to become heated to the center; if broken, its interior is found to be absolutely cold. It is the surrounding air which has been heated.
@@ -518,11 +541,12 @@ Longitude of ascending node, 112° 54′ 40″.
 “If, therefore, there is any reason for alarm, it is not, in my opinion, because we are to apprehend the penetration of the gaseous mass of carbonic-oxide into our atmosphere, but a rise in temperature, which cannot fail to result from the transformation of mechanical motion into heat. If this be so, safety may be perhaps attained by taking refuge on the side of the globe opposed to that which is to experience the direct shock of the comet, for the air is a very bad conductor of heat.”
 
 ===Chinese===
-“请原谅我引入这些计算——它们是为了表明：相撞的直接后果，是产生巨量的热，因而气温显著升高。这正是单独一颗陨星以小规模经历的情形：它熔化了，表面覆上一层薄薄的玻璃化物质，像一层釉。但它坠落极快，来不及热到中心；若砸开来看，内部是完全冷的。被加热的，是它周围的空气。
 
-“我方才有幸摆出的这番分析，最奇特的结果之一是：那些据信已在彗核中被望远镜看见的固体团块，在穿越我们的大气时将遭遇如此大的阻力，以致除罕见的例外，它们不会完整抵达地面，而是化作小块碎片。火流星前方是压缩的空气，身后是真空，运动体表面发热、白炽，空气冲进真空发出吼声，雷声滚滚，爆炸声声，较致密的金属部分坠落，其余蒸发殆尽。一颗硫的、磷的、锡的或锌的火流星，远在我们大气的下层之前就会被烧光、驱散。至于流星，倘若如所料想确有一大片云，那效果不过是倒悬在头顶上的一场浩大的烟火。
+「请原谅我引入这些计算——它们是为了表明：相撞的直接后果，是产生巨量的热，因而气温显著升高。这正是单独一颗陨星以小规模经历的情形：它熔化了，表面覆上一层薄薄的玻璃化物质，像一层釉。但它坠落极快，来不及热到中心；若砸开来看，内部是完全冷的。被加热的，是它周围的空气。
 
-“因此，若有理由惊慌，在我看来，也不是因为我们担心一氧化碳的气体质量渗入我们的大气，而是因为机械运动转化为热所不可避免的升温。倘若如此，或许只要到地球背面去避难——避开彗星直接撞击的那一面——便可保全，因为空气是很糟的导热体。”
+「我方才有幸摆出的这番分析，最奇特的结果之一是：那些据信已在彗核中被望远镜看见的固体团块，在穿越我们的大气时将遭遇如此大的阻力，以致除罕见的例外，它们不会完整抵达地面，而是化作小块碎片。火流星前方是压缩的空气，身后是真空，运动体表面发热、白炽，空气冲进真空发出吼声，雷声滚滚，爆炸声声，较致密的金属部分坠落，其余蒸发殆尽。一颗硫的、磷的、锡的或锌的火流星，远在我们大气的下层之前就会被烧光、驱散。至于流星，倘若如所料想确有一大片云，那效果不过是倒悬在头顶上的一场浩大的烟火。
+
+「因此，若有理由惊慌，在我看来，也不是因为我们担心一氧化碳的气体质量渗入我们的大气，而是因为机械运动转化为热所不可避免的升温。倘若如此，或许只要到地球背面去避难——避开彗星直接撞击的那一面——便可保全，因为空气是很糟的导热体。」
 
 ===Original===
 The permanent secretary of the academy rose in his turn. A worthy successor to the Fontenelles and Aragos of the past, he was not only a man of profound knowledge, but also an elegant writer and a persuasive orator, rising sometimes even to the highest flights of eloquence.
@@ -530,9 +554,10 @@ The permanent secretary of the academy rose in his turn. A worthy successor to t
 “To the theory which we have just heard,” he said, “I have nothing to add; I can only apply it to the case of some comet already known. Let us suppose, for example, that a comet of the dimensions of that of 1811 should collide squarely with the Earth in its path about the Sun. The terrestrial ball would penetrate the nebula of the comet without experiencing any very sensible resistance. Admitting that this resistance is very slight, and that the density of the comet’s nucleus may be neglected, the passage of the Earth through the head of a comet of 1,800,000 kilometers in diameter, would require at least 25,000 seconds﻿—that is, 417 minutes, or six hours, fifty-seven minutes﻿—in round numbers, seven hours﻿—the velocity being 120 times greater than that of a cannonball; and the Earth continuing to rotate upon its axis, the collision would commence about six o’clock in the morning.
 
 ===Chinese===
+
 科学院的常任秘书接着起身。作为往昔那些丰特奈勒（Fontenelle）们与阿拉戈们的当之无愧的继承人，他不仅学识渊博，还是一位优雅的作家、有说服力的演说家，有时甚至能攀升到雄辩的最高峰。
 
-“对刚才听到的理论，”他说，“我无可补充；我只能把它应用到某颗已知的彗星上。譬如，我们假定一颗1811年那样大小的彗星，在地球绕日的轨道上与地球迎头相撞。地球这只球将穿入彗星的星云，感不到多大的阻力。即便假定这阻力很小、彗核的密度可以忽略，地球穿过直径1,800,000公里的彗头，至少也需要25,000秒——即417分，即六小时五十七分——取整为七小时——这时速度是炮弹的120倍；而地球继续自转，相撞将在早晨六点钟前后开始。
+「对刚才听到的理论，」他说，「我无可补充；我只能把它应用到某颗已知的彗星上。譬如，我们假定一颗1811年那样大小的彗星，在地球绕日的轨道上与地球迎头相撞。地球这只球将穿入彗星的星云，感不到多大的阻力。即便假定这阻力很小、彗核的密度可以忽略，地球穿过直径1,800,000公里的彗头，至少也需要25,000秒——即417分，即六小时五十七分——取整为七小时——这时速度是炮弹的120倍；而地球继续自转，相撞将在早晨六点钟前后开始。
 
 ===Original===
 “Such a plunge into the cometary ocean, however rarified it might be, could not take place without producing as a first and immediate consequence, by reason of the thermodynamic principles which have been just called to your attention, a rise in temperature such that probably our entire atmosphere would take fire! It seems to me that in this particular case the danger would be very serious.
@@ -544,13 +569,14 @@ The permanent secretary of the academy rose in his turn. A worthy successor to t
 “Thus the destruction of the world will result from the combustion of the atmosphere. For about seven hours﻿—probably a little longer, as the resistance to the comet cannot be neglected﻿—there will be a continuous transformation of motion into a heat. The hydrogen and the oxygen, combining with the carbon of the comet, will take fire. The temperature of the air will be raised several hundred degrees; woods, gardens, plants, forests, habitations, edifices, cities, villages, will all be rapidly consumed; the sea, the lakes and the rivers will begin to boil; men and animals, enveloped in the hot breath of the comet, will die asphyxiated before they are burned, their gasping lungs inhaling only flame. Every corpse will be almost immediately carbonized, reduced to ashes, and in this vast celestial furnace only the heartrending voice of the trumpet of the indestructible angel of the Apocalypse will be heard, proclaiming from the sky, like a funeral knell, the antique death-song: ‘*Solvet saeculum in favilla*.’ This is what may happen if a comet like that of 1811 collides with the Earth.”
 
 ===Chinese===
-“这样一头扎进彗星的海洋，无论它如何稀薄，都不可能不——凭着方才提请大家注意的那些热力学原理——首先立即产生升温，以至我们整个大气多半会燃烧起来！依我看，在这一特殊情形下，危险是非常严重的。
 
-“不过，对火星的居民来说，这将是一场壮观的景象；对金星的居民，还要更壮观。是的，那才真是一场瑰丽的大戏，同我们自己在天上见过的那些相仿，但对我们这两个近邻来说灿烂得多。
+「这样一头扎进彗星的海洋，无论它如何稀薄，都不可能不——凭着方才提请大家注意的那些热力学原理——首先立即产生升温，以至我们整个大气多半会燃烧起来！依我看，在这一特殊情形下，危险是非常严重的。
 
-“空气中的氧不足以维持这样的燃烧，但还有另一种气体，物理学家们不常想到，原因很简单：他们在分析中从未发现过它——氢。自史前以来这几百万年间，从土壤中游离出来的氢都到哪里去了？这种气体的密度是空气的十六分之一，必定上升，在我们大气之上形成一个极稀薄的氢的包层。按气体扩散定律，这些氢的大部分本会与大气混合，但上层空气必含有相当的一部分。在那里，多半在一百多公里的高处，流星起火，北极光点亮。还请注意：碰撞期间，空气中的氧将为彗星的碳提供充足的材料，喂养这场天火。
+「不过，对火星的居民来说，这将是一场壮观的景象；对金星的居民，还要更壮观。是的，那才真是一场瑰丽的大戏，同我们自己在天上见过的那些相仿，但对我们这两个近邻来说灿烂得多。
 
-“于是，世界的毁灭将起于大气的燃烧。大约七小时——恐怕还要略长一点，因为彗星受到的阻力不可忽略——运动将持续转化为热。氢和氧与彗星的碳化合，将燃烧起来。气温将升高好几百度；林木、园圃、花草、森林、居所、殿宇、城市、村庄，都将迅速化为灰烬；海、湖、河将开始沸腾；人和动物裹在彗星灼热的呼吸里，还没被烧死就先窒息而死，他们喘息的肺吸进的只是火焰。每一具尸体都几乎立刻碳化，化为灰烬；在这座浩大的天炉里，将只听得见《启示录》那位不可毁灭的天使那令人心碎的号角，从天上像丧钟一样宣告那句古老的死亡之歌：‘Solvet saeculum in favilla’（将这世界溶于灰烬）。这就是一颗像1811年那样的彗星与地球相撞时可能发生的事。”
+「空气中的氧不足以维持这样的燃烧，但还有另一种气体，物理学家们不常想到，原因很简单：他们在分析中从未发现过它——氢。自史前以来这几百万年间，从土壤中游离出来的氢都到哪里去了？这种气体的密度是空气的十六分之一，必定上升，在我们大气之上形成一个极稀薄的氢的包层。按气体扩散定律，这些氢的大部分本会与大气混合，但上层空气必含有相当的一部分。在那里，多半在一百多公里的高处，流星起火，北极光点亮。还请注意：碰撞期间，空气中的氧将为彗星的碳提供充足的材料，喂养这场天火。
+
+「于是，世界的毁灭将起于大气的燃烧。大约七小时——恐怕还要略长一点，因为彗星受到的阻力不可忽略——运动将持续转化为热。氢和氧与彗星的碳化合，将燃烧起来。气温将升高好几百度；林木、园圃、花草、森林、居所、殿宇、城市、村庄，都将迅速化为灰烬；海、湖、河将开始沸腾；人和动物裹在彗星灼热的呼吸里，还没被烧死就先窒息而死，他们喘息的肺吸进的只是火焰。每一具尸体都几乎立刻碳化，化为灰烬；在这座浩大的天炉里，将只听得见《启示录》那位不可毁灭的天使那令人心碎的号角，从天上像丧钟一样宣告那句古老的死亡之歌：『Solvet saeculum in favilla』（将这世界溶于灰烬）。这就是一颗像1811年那样的彗星与地球相撞时可能发生的事。」
 
 ===Original===
 At these words the cardinal-archbishop rose from his seat and begged to be heard. The astronomer, perceiving him, bowed with a courtly grace and seemed to await the reply of his eminence.
@@ -560,11 +586,12 @@ At these words the cardinal-archbishop rose from his seat and begged to be heard
 “Science,” replied the astronomer, “has more than once been in accord with the prophecies of our ancestors. Fire will first devour that portion of the globe struck by the huge mass of the comet, consuming it before the inhabitants of the other hemisphere realize the extent of the catastrophe; but the air is a bad conductor of heat, and the latter will not be immediately propagated to the opposite hemisphere.
 
 ===Chinese===
+
 话音方落，红衣大主教从座上起身，请求发言。天文学家看见他，风度翩翩地欠身致意，似乎静候主教大人赐复。
 
-“我无意打断可敬的演说人，”主教说，“但既然科学宣告，世界末日的戏剧将以诸天被火焚毁开场，我便不能不说：这也一向是教会的普世信仰。‘天必大有响声废去，有形质的都要被烈火销化，地和其上的物都要烧尽了’，圣彼得说。圣保罗也宣认世界将经火更新，我们在弥撒中每日重复他的话：‘Eum qui venturus est judicare vivos et mortuos et saeculum per ignem’（他将来审判生者死者，并以火审判这个世界）。
+「我无意打断可敬的演说人，」主教说，「但既然科学宣告，世界末日的戏剧将以诸天被火焚毁开场，我便不能不说：这也一向是教会的普世信仰。『天必大有响声废去，有形质的都要被烈火销化，地和其上的物都要烧尽了』，圣彼得说。圣保罗也宣认世界将经火更新，我们在弥撒中每日重复他的话：『Eum qui venturus est judicare vivos et mortuos et saeculum per ignem』（他将来审判生者死者，并以火审判这个世界）。
 
-“科学，”天文学家答道，“不止一次与先祖的预言相合。烈火将首先吞噬被彗星巨块击中的那部分地球，赶在另一半球的居民意识到灾变规模之前把它烧尽；但空气是热的不良导体，热不会立刻传到另一半球。
+「科学，」天文学家答道，「不止一次与先祖的预言相合。烈火将首先吞噬被彗星巨块击中的那部分地球，赶在另一半球的居民意识到灾变规模之前把它烧尽；但空气是热的不良导体，热不会立刻传到另一半球。
 
 ===Original===
 “If our latitude were to receive the first shock of the comet, reaching us, we will suppose, in summer, the tropic of Cancer, Morocco, Algeria, Tunis, Greece and Egypt would be found in the front of the celestial onset, while Australia, New Caledonia and Oceanica would be the most favored. But the rush of air into this European furnace would be such that a storm more violent than the most frightful hurricane and more formidable even than the air-current which moves continuously on the equator of Jupiter, with a velocity of 400,000 kilometers per hour, would rage from the Antipodes towards Europe, destroying everything in its path. The Earth, turning upon its axis, would bring successively into the line of collision, the regions lying to the west of the meridian first blasted. An hour after Austria and Germany it would be the turn of France, then of the Atlantic ocean, then of North America, which would enter somewhat obliquely the dangerous area about five or six hours after France﻿—that is, towards the end of the collision.
@@ -574,11 +601,12 @@ At these words the cardinal-archbishop rose from his seat and begged to be heard
 “The terrestrial globe being thus entirely surrounded by the cometary mass for nearly seven hours, and revolving in this incandescent gas, the air rushing violently toward the center of disturbance, the sea boiling and filling the atmosphere with new vapors, hot showers falling from the sky-cataracts, the storm raging everywhere with electric deflagrations and lightnings, the rolling of thunder heard above the scream of the tempest, the blessed light of former days having been succeeded by the mournful and sickly gleamings of the glowing atmosphere, the whole earth will speedily resound with the funeral knell of universal doom, although the fate of the dwellers in the Antipodes will probably differ from that of the rest of mankind. Instead of being immediately consumed, they will be stifled by the vapors, by the excess of nitrogen﻿—the oxygen having been rapidly abstracted﻿—or poisoned by carbonic-oxide; the fire will afterwards reduce their corpses to ashes, while the inhabitants of Europe and Africa will have been burned alive.
 
 ===Chinese===
-“倘若首先承受彗星冲击的是我们这个纬度——假定它，比如说，在夏天到达我们这里——北回归线、摩洛哥、阿尔及利亚、突尼斯、希腊和埃及将处在天军的前锋，而澳大利亚、新喀里多尼亚和大洋洲将最受优待。但空气涌入这座欧洲熔炉的势头，将掀起一场比最可怕的飓风更猛烈、甚至比木星赤道上空那股以每小时400,000公里的速度持续奔涌的气流更可怕的风暴，从对跖地直扑欧洲，沿途摧毁一切。地球自转着，将把最初被焚经线以西的地区相继带入相撞线。奥地利和德意志之后一小时，就轮到法兰西，然后是大西洋，然后是北美洲——它将在法兰西之后大约五六小时，稍稍偏斜地进入危险区域，也就是接近相撞的尾声。
 
-“尽管彗星与地球的速度闻所未闻，压力却不可能骇人，因为地球所穿越的物质稀薄到了极点；但这些含碳这么多的物质是可燃的，而在近日点，这些天体靠自身的光和反射的光发光，并非罕见：它们变得白炽。那么，与地球相撞，结果会怎样呢？陨星与火流星的燃烧、落到地面时仍在燃烧的陨石表面的熔融，这一切都让我们相信：最热的时刻便是接触的时刻——这显然不碍彗核里那些大块物质砸毁它们坠落的地方，说不定还要掀翻整整一块大陆。
+「倘若首先承受彗星冲击的是我们这个纬度——假定它，比如说，在夏天到达我们这里——北回归线、摩洛哥、阿尔及利亚、突尼斯、希腊和埃及将处在天军的前锋，而澳大利亚、新喀里多尼亚和大洋洲将最受优待。但空气涌入这座欧洲熔炉的势头，将掀起一场比最可怕的飓风更猛烈、甚至比木星赤道上空那股以每小时400,000公里的速度持续奔涌的气流更可怕的风暴，从对跖地直扑欧洲，沿途摧毁一切。地球自转着，将把最初被焚经线以西的地区相继带入相撞线。奥地利和德意志之后一小时，就轮到法兰西，然后是大西洋，然后是北美洲——它将在法兰西之后大约五六小时，稍稍偏斜地进入危险区域，也就是接近相撞的尾声。
 
-“地球这颗球就这样被彗星的质量整个裹住将近七小时，在这白炽的气体里旋转；空气向扰动中心狂暴地奔涌；海在沸腾，用新的蒸汽灌满大气；灼热的骤雨从天瀑里倾泻；风暴挟着电闪与雷暴四处肆虐；雷声滚滚，压过暴风的尖啸；往日蒙福的阳光已让位于发光大气的惨淡病态的微明——整个地球将很快响彻普遍末日的丧钟，尽管对跖地居民的命运多半与其余人类不同：他们不会被立刻烧死，而是被蒸汽窒息，被过量的氮——氧已被迅速抽走——窒息，或被一氧化碳毒死；火随后把他们的尸体烧成灰，而欧罗巴与阿非利加的居民则将被活活烧死。
+「尽管彗星与地球的速度闻所未闻，压力却不可能骇人，因为地球所穿越的物质稀薄到了极点；但这些含碳这么多的物质是可燃的，而在近日点，这些天体靠自身的光和反射的光发光，并非罕见：它们变得白炽。那么，与地球相撞，结果会怎样呢？陨星与火流星的燃烧、落到地面时仍在燃烧的陨石表面的熔融，这一切都让我们相信：最热的时刻便是接触的时刻——这显然不碍彗核里那些大块物质砸毁它们坠落的地方，说不定还要掀翻整整一块大陆。
+
+「地球这颗球就这样被彗星的质量整个裹住将近七小时，在这白炽的气体里旋转；空气向扰动中心狂暴地奔涌；海在沸腾，用新的蒸汽灌满大气；灼热的骤雨从天瀑里倾泻；风暴挟着电闪与雷暴四处肆虐；雷声滚滚，压过暴风的尖啸；往日蒙福的阳光已让位于发光大气的惨淡病态的微明——整个地球将很快响彻普遍末日的丧钟，尽管对跖地居民的命运多半与其余人类不同：他们不会被立刻烧死，而是被蒸汽窒息，被过量的氮——氧已被迅速抽走——窒息，或被一氧化碳毒死；火随后把他们的尸体烧成灰，而欧洲与非洲的居民则将被活活烧死。
 
 ===Original===
 “The well-known tendency of carbonic-oxide to absorb oxygen will doubtless prove a sentence of instant death for those farthest from the initial point of the catastrophe.
@@ -586,9 +614,10 @@ At these words the cardinal-archbishop rose from his seat and begged to be heard
 “I have taken as an example the comet of 1811; but I hasten to add that the present one appears to be far less dense.”
 
 ===Chinese===
-“一氧化碳吸氧的著名倾向，对离灾变起点最远的人而言，多半就是一纸立即执行的死刑判决。
 
-“我拿1811年的彗星作了例子；但我赶紧补一句：眼前这一颗，看起来远不如它稠密。”
+「一氧化碳吸氧的著名倾向，对离灾变起点最远的人而言，多半就是一纸立即执行的死刑判决。
+
+「我拿1811年的彗星作了例子；但我赶紧补一句：眼前这一颗，看起来远不如它稠密。」
 
 ===Original===
 “Is it absolutely sure?” cried a well-known voice (that of an illustrious member of the chemical society) from one of the boxes. “Is it absolutely sure the comet is composed chiefly of carbonic-oxide? Have not the nitrogen lines also been detected in its spectrum? If it should prove to be protoxide of nitrogen, the consequence of its mixture with our atmosphere might be anaesthesia. Everyone would be put to sleep﻿—perhaps forever, if the suspension of the vital functions were to last but a little longer than is the case in our surgical operations. It would be the same if the comet was composed of chloroform or ether. That would be an end calm indeed.
@@ -598,11 +627,12 @@ At these words the cardinal-archbishop rose from his seat and begged to be heard
 “The discussion remains open,” replied the secretary. “What I have said of the possible consequences of a collision applies to the direct impact of a comet like that of 1811; the one that threatens us is less colossal, and its impact will not be direct, but oblique. In common with the astronomers who have preceded me on this floor, I am inclined to believe, in this instance, in a mighty display of fireworks.”
 
 ===Chinese===
-“这是绝对确定的吗？”包厢里一个熟悉的声音喊道（那是化学会一位杰出成员的声音）。“彗星主要由一氧化碳构成，这是绝对确定的吗？它的光谱里不是也测出了氮的谱线吗？倘若它其实是氧化亚氮（protoxide of nitrogen，即笑气），它与大气混合的后果就可能是麻醉。人人都会入睡——或许永远不醒，只要生命机能的暂停，比我们外科手术时的情形略长那么一点。彗星若由氯仿或乙醚构成，也是一样。那倒真是一种安详的结局。
 
-“彗星吸收的若是氮而不是氧，就反倒不那么安详了，因为氮的这种部分或全部的吸收，将在几小时内给地球的全体居民——男人和女人、青年和老者——带来性情的改变：起初毫无不适——一种可人的微醺，继而欢快，接着是普天同庆的喜悦、狂热的亢奋，最后是谵妄与癫狂，十有八九以整个人类在一场纵欲狂欢、一场闻所未闻的感官癫狂的极乐中猝死告终。那样的死，算凄惨吗？”
+「这是绝对确定的吗？」包厢里一个熟悉的声音喊道（那是化学会一位杰出成员的声音）。「彗星主要由一氧化碳构成，这是绝对确定的吗？它的光谱里不是也测出了氮的谱线吗？倘若它其实是氧化亚氮（protoxide of nitrogen，即笑气），它与大气混合的后果就可能是麻醉。人人都会入睡——或许永远不醒，只要生命机能的暂停，比我们外科手术时的情形略长那么一点。彗星若由氯仿或乙醚构成，也是一样。那倒真是一种安详的结局。
 
-“讨论仍然敞开着，”秘书答道，“我方才所说的相撞的可能后果，针对的是像1811年彗星那样的正面撞击；威胁我们的这一颗没有那么庞大，而且它的撞击不是正面而是偏斜的。与在我之前登台的诸位天文学家一样，这一回，我倾向于相信：那将是一场盛大的烟火。”
+「彗星吸收的若是氮而不是氧，就反倒不那么安详了，因为氮的这种部分或全部的吸收，将在几小时内给地球的全体居民——男人和女人、青年和老者——带来性情的改变：起初毫无不适——一种可人的微醺，继而欢快，接着是普天同庆的喜悦、狂热的亢奋，最后是谵妄与癫狂，十有八九以整个人类在一场纵欲狂欢、一场闻所未闻的感官癫狂的极乐中猝死告终。那样的死，算凄惨吗？」
+
+「讨论仍然敞开着，」秘书答道，「我方才所说的相撞的可能后果，针对的是像1811年彗星那样的正面撞击；威胁我们的这一颗没有那么庞大，而且它的撞击不是正面而是偏斜的。与在我之前登台的诸位天文学家一样，这一回，我倾向于相信：那将是一场盛大的烟火。」
 
 ===Original===
 While the orator was still speaking, a young girl belonging to the central bureau of telephones, entered by a small door, conducted by a domesticated monkey, and, darting like a flash to the seat occupied by the president, put into his hands a large, square, international envelope. It was immediately opened, and proved to be a despatch from the observatory of Gaurisankar. It contained only the following words:
@@ -612,11 +642,12 @@ While the orator was still speaking, a young girl belonging to the central burea
 “Gentlemen,” said the president, “I see several in the audience consulting their watches, and I agree with them in thinking that it will be physically impossible for us to finish in a single session this important discussion, in which eminent representatives of geology, natural history and geonomy are yet to take part. Moreover, the despatch just read will doubtless introduce new problems. It is nearly six o’clock. I propose that we adjourn to nine o’clock this evening. It is probable that we shall have received, by that time, from Asia the translation of the message from Mars. I will also beg the director of the observatory to maintain constant communication, by telephone, with Gaurisankar. In case the message is not deciphered by nine o’clock, the president of the geological society of France will open the meeting with a statement of the investigations which he has just finished, on the natural end of the world. Everybody, at this moment, is absorbingly interested in whatever relates to the question of the end of our world, whether this is dependent upon the mysterious portent now suspended above us, or upon other causes, of whatsoever nature, subject to investigation.”
 
 ===Chinese===
+
 演说家话犹未了，一个隶属中央电话局的年轻姑娘由一只驯化的猴子引着，从一扇小门进来，一道闪电似的奔到主席的座位前，往他手里塞进一只方形的大号国际信封。信封当即拆开，原来是高里三卡天文台发来的一封电讯。里面只有如下几个字：
 
-> “火星的居民正在发送一道光声讯息（photophonic message）。几个小时内可望破译。”
+> 「火星的居民正在发送一道光声讯息（photophonic message）。几个小时内可望破译。」
 
-“先生们，”主席说，“我看见听众中有好几位在看表，我与他们有同感：这次重要的讨论——一场还要请地质学、博物学与地球学（geonomy）的杰出代表参加的讨论——想在一次会议里结束，体力上是不可能的。何况方才宣读的电讯多半会引出新的问题。快六点了。我提议休会，今晚九点继续。到那时，我们大概已经收到来自亚洲的火星讯息的译文了。我还要请天文台台长通过电话与高里三卡保持经常联络。倘若九点讯息尚未破译，就请法国地质学会主席以他刚完成的研究开题——关于世界自然终结的研究。此时此刻，凡与我们的世界如何终结有关的问题，无论它系于悬在我们头顶的这团神秘凶象，还是系于其他任何有待考察的原因，人人都兴味津津。”
+「先生们，」主席说，「我看见听众中有好几位在看表，我与他们有同感：这次重要的讨论——一场还要请地质学、博物学与地球学（geonomy）的杰出代表参加的讨论——想在一次会议里结束，体力上是不可能的。何况方才宣读的电讯多半会引出新的问题。快六点了。我提议休会，今晚九点继续。到那时，我们大概已经收到来自亚洲的火星讯息的译文了。我还要请天文台台长通过电话与高里三卡保持经常联络。倘若九点讯息尚未破译，就请法国地质学会主席以他刚完成的研究开题——关于世界自然终结的研究。此时此刻，凡与我们的世界如何终结有关的问题，无论它系于悬在我们头顶的这团神秘凶象，还是系于其他任何有待考察的原因，人人都兴味津津。」
 
 ### IV / IV
 
@@ -646,11 +677,12 @@ The former of these gentlemen was already at the desk. His remarks, stenographic
 “The immense crowd gathered within these walls, the emotion I see depicted upon every face, the impatience with which you await the discussions yet to take place, all, gentlemen, would lead me to refrain from laying before you the opinion which I have formed from my own study of the problem which now excites the interest of the entire world, and to yield the platform to those gifted with an imagination or an audacity greater than mine. For, in my judgment, the end of the world is not at hand, and humanity will have to wait for it several million years﻿—yes, gentlemen, I said *millions*, not thousands.
 
 ===Chinese===
-“诸位先生，”主席说道，“高里三卡山（Gaurisankar）天文台收到的那份火星电文，其译文尚未送达；但我们还是立即开会，以便听取先前预告的重要报告——地质学会会长与气象学院常任秘书有事要向我们宣布。”
+
+「诸位先生，」主席说道，「高里三卡山（Gaurisankar）天文台收到的那份火星电文，其译文尚未送达；但我们还是立即开会，以便听取先前预告的重要报告——地质学会会长与气象学院常任秘书有事要向我们宣布。」
 
 二人中的前一位已在讲席就座。他的讲话由一位新学派的年轻地质学家速记下来，照录如下：
 
-“聚集在这四壁之内的浩大人潮，我在每一张面孔上看到的激动神情，诸位等待即将展开的讨论时的急切心情——这一切，诸位先生，本会使我却步，不敢把我独自研究这个此刻牵动全世界的问题所得出的意见摆到诸位面前，而把讲坛让给那些想象力与胆识都胜过我的人。因为依我的判断，世界的末日并不迫在眉睫，人类还得再等上几百万年——是的，诸位先生，我说的是*数百万*年，不是数千年。
+「聚集在这四壁之内的浩大人潮，我在每一张面孔上看到的激动神情，诸位等待即将展开的讨论时的急切心情——这一切，诸位先生，本会使我却步，不敢把我独自研究这个此刻牵动全世界的问题所得出的意见摆到诸位面前，而把讲坛让给那些想象力与胆识都胜过我的人。因为依我的判断，世界的末日并不迫在眉睫，人类还得再等上几百万年——是的，诸位先生，我说的是*数百万*年，不是数千年。
 
 ===Original===
 “You see that I am at this moment perfectly calm, and that, too, without laying any claim to the sangfroid of Archimedes, who was slain by a Roman soldier at the siege of Syracuse while calmly tracing geometric figures upon the sand. Archimedes knew the danger and forgot it; I do not believe in any danger whatever.
@@ -660,11 +692,12 @@ The former of these gentlemen was already at the desk. His remarks, stenographic
 The orator paused for a moment. The president had risen: “My dear and honorable colleague,” he said, “we are all here to listen to you. Happily, the panic of the last few days is partially allayed, and it is to be hoped that the night of July 13﻿–﻿14 will pass like its predecessors. Nevertheless, we are more than ever interested in all which has any bearing upon this great problem and we shall listen to no one with greater pleasure than to the illustrious author of the classic *Treatise on Geology*.”
 
 ===Chinese===
-“诸位可以看到，我此刻十分平静，而且这并非自诩有阿基米德（Archimedes）那种冷静——罗马士兵围攻叙拉古（Syracuse）时，他正从容地在沙地上画着几何图形，遂遭杀害。阿基米德明知危险而忘了危险；我却根本不相信存在任何危险。
 
-“因此，倘若我不动声色地向诸位提出一种世界的自然终结理论——大陆被逐渐夷平，缓缓沉没于侵入的汪洋之下——诸位也不必惊讶；不过，把这套解释推迟一个星期再讲或许更好，因为我毫不怀疑：我们全体，或者说几乎全体，还能重聚于此，一同研讨世界自然史上的各个伟大纪元。”
+「诸位可以看到，我此刻十分平静，而且这并非自诩有阿基米德（Archimedes）那种冷静——罗马士兵围攻叙拉古（Syracuse）时，他正从容地在沙地上画着几何图形，遂遭杀害。阿基米德明知危险而忘了危险；我却根本不相信存在任何危险。
 
-演讲人略作停顿。主席起身说道：“我亲爱的、可敬的同僚，我们都在这里恭听。所幸这几天的恐慌已部分平息，但愿 7 月 13 日至 14 日的夜晚能像之前的夜晚一样平安度过。尽管如此，我们比以往任何时候都更关切与这个重大问题有关的一切，而再没有人比经典著作《地质学专论》（Treatise on Geology）的著名作者更让我们乐于倾听了。”
+「因此，倘若我不动声色地向诸位提出一种世界的自然终结理论——大陆被逐渐夷平，缓缓沉没于侵入的汪洋之下——诸位也不必惊讶；不过，把这套解释推迟一个星期再讲或许更好，因为我毫不怀疑：我们全体，或者说几乎全体，还能重聚于此，一同研讨世界自然史上的各个伟大纪元。」
+
+演讲人略作停顿。主席起身说道：「我亲爱的、可敬的同僚，我们都在这里恭听。所幸这几天的恐慌已部分平息，但愿 7 月 13 日至 14 日的夜晚能像之前的夜晚一样平安度过。尽管如此，我们比以往任何时候都更关切与这个重大问题有关的一切，而再没有人比经典著作《地质学专论》（Treatise on Geology）的著名作者更让我们乐于倾听了。」
 
 ===Original===
 “In that case, gentlemen,” resumed the president of the geological society of France, “I shall explain to you what, in my judgment, will be the natural end of the world, if, as is probable, nothing disturbs the present course of events; for accidents are rare in the cosmical order.
@@ -676,13 +709,14 @@ The orator paused for a moment. The president had risen: “My dear and honorabl
 “Such might be the reasoning of one who casts a superficial and indifferent glance upon the external world. But the conclusions of one accustomed to scrutinize closely the apparently insignificant changes taking place about him would be quite different. At every step, however little skilled in observation, he will discover the traces of a perpetual conflict between the external powers of nature and all which rises above the inflexible level of the ocean, in whose depths reign silence and repose. Here, the sea beats furiously against the shore, which recedes slowly from century to century. Elsewhere, mountain masses have fallen, engulfing in a few moments entire villages and desolating smiling valleys. Or, the tropical rains, assailing the volcanic cones, have furrowed them with deep ravines and undermined their walls, so that at last nothing but ruins of these giants remain.
 
 ===Chinese===
-“既然如此，诸位先生，”法国地质学会会长接着说道，“我便向诸位解释：依我的判断，如果像可能的那样，没有什么扰乱目前的事态进程，世界的自然终结将会是什么情形；因为在宇宙的秩序中，意外本属罕见。
 
-“自然的进程从不突然跃进，地质学家不相信这类革命或灾变；因为他们早已明白，自然界中的一切都服从于一种缓慢的演化。如今仍在起作用的地质营力，都是恒久不变的营力。
+「既然如此，诸位先生，」法国地质学会会长接着说道，「我便向诸位解释：依我的判断，如果像可能的那样，没有什么扰乱目前的事态进程，世界的自然终结将会是什么情形；因为在宇宙的秩序中，意外本属罕见。
 
-“地球毁于某场大灾难，这是一种戏剧性的构想；比起现今正在运作的各种力量的作用来，当然要戏剧性得多——尽管这些力量同样确定无疑地威胁着我们行星的毁灭。我们这片大陆的稳固难道不是显得万世永固吗？若没有某种新营力的介入，怎么可能怀疑这片土地的经久耐用——它在我们之前已支撑过多少世代，而那些年代最为久远的遗迹也证明：它们之所以残破地传到我们手中，并非因为大地拒绝承载它们，而是因为它们饱受时间的摧残，尤其是人手的破坏。最古老的历史传统给我们展示的河流，至今仍流在与当年相同的河床里；山脉仍隆起到同样的高度；至于少数淤塞的河口、四处零星发生的山体滑坡，比起大陆的辽阔幅员来实在微不足道，若要从中寻找最后大灾变的预兆，未免过于牵强。
+「自然的进程从不突然跃进，地质学家不相信这类革命或灾变；因为他们早已明白，自然界中的一切都服从于一种缓慢的演化。如今仍在起作用的地质营力，都是恒久不变的营力。
 
-“这或许是一个对外部世界只投以肤浅而冷漠一瞥的人所作的推理。但对一个惯于细察身边那些看似无足轻重的变化的人来说，结论将截然不同。每走一步，无论观察的功力多么平平，他都会发现自然的外部力量与一切高出海洋那不可逾越之水准面的东西之间永恒冲突的痕迹——海洋的深处统治着寂静与安宁。在这里，海浪狂暴地拍击海岸，海岸便一个世纪又一个世纪地缓缓后退；在那里，巨大的山体崩塌下来，顷刻间吞没整座整座的村庄，令秀美的山谷化为荒芜；又或者，热带的骤雨冲击着火山锥，在上面冲出一道道深沟，掏空了山壁，到头来这些巨人只剩下断壁残垣。
+「地球毁于某场大灾难，这是一种戏剧性的构想；比起现今正在运作的各种力量的作用来，当然要戏剧性得多——尽管这些力量同样确定无疑地威胁着我们行星的毁灭。我们这片大陆的稳固难道不是显得万世永固吗？若没有某种新营力的介入，怎么可能怀疑这片土地的经久耐用——它在我们之前已支撑过多少世代，而那些年代最为久远的遗迹也证明：它们之所以残破地传到我们手中，并非因为大地拒绝承载它们，而是因为它们饱受时间的摧残，尤其是人手的破坏。最古老的历史传统给我们展示的河流，至今仍流在与当年相同的河床里；山脉仍隆起到同样的高度；至于少数淤塞的河口、四处零星发生的山体滑坡，比起大陆的辽阔幅员来实在微不足道，若要从中寻找最后大灾变的预兆，未免过于牵强。
+
+「这或许是一个对外部世界只投以肤浅而冷漠一瞥的人所作的推理。但对一个惯于细察身边那些看似无足轻重的变化的人来说，结论将截然不同。每走一步，无论观察的功力多么平平，他都会发现自然的外部力量与一切高出海洋那不可逾越之水准面的东西之间永恒冲突的痕迹——海洋的深处统治着寂静与安宁。在这里，海浪狂暴地拍击海岸，海岸便一个世纪又一个世纪地缓缓后退；在那里，巨大的山体崩塌下来，顷刻间吞没整座整座的村庄，令秀美的山谷化为荒芜；又或者，热带的骤雨冲击着火山锥，在上面冲出一道道深沟，掏空了山壁，到头来这些巨人只剩下断壁残垣。
 
 ===Original===
 “More silent, but not less efficacious, has been the action of the great rivers, as the Ganges and the Mississippi, whose waters are so heavily laden with solid particles in suspension. Each of these small particles, which trouble the limpidity of their liquid carrier, is a fragment torn from the shores washed by these rivers. Slowly but surely their currents bear to the great reservoir of the sea every atom lost to the soil, and the bars which form their deltas are as nothing compared with what the sea receives and hides away in its abysses. How can any reflecting person, observing this action, and knowing that it has been going on for many centuries, escape the conclusion that the rivers, like the ocean, are indeed preparing the final ruin of the habitable world?
@@ -692,11 +726,12 @@ The orator paused for a moment. The president had risen: “My dear and honorabl
 “It is easy to predict what must necessarily be the final result of this action. Gravity, always acting, will not be satisfied until every particle subject to its law has attained the most stable position conceivable. Now, such will be the case only when matter is in the lowest position possible. Every surface, must therefore disappear, except the surface of the ocean, which is the goal of every agency of motion; and the material borne away from the crumbling continents must in the end be spread over the bottom of the sea. In brief, the final outcome will be the complete levelling of the land, or, more exactly, the disappearance of every prominence from the surface of the Earth.
 
 ===Chinese===
-“恒河、密西西比河这些大河的作用，虽更无声，却同样有效，它们的水中挟带着大量悬浮的固体颗粒。每一个搅浑了载运它的清流的微粒，都是从被这些河流冲刷的岸上剥落下来的碎片。它们的水流缓慢却坚定地把土壤失去的每一个原子运往大海这个巨大的蓄水池，而构成其三角洲的那些沙洲，与大海所接纳并藏进深渊里的东西相比，实在微不足道。任何善于思考的人，观察到这种作用，又知道它已持续了许多个世纪，怎能不得出这样的结论：河流正如海洋一样，确实在为这个宜居世界的最终毁灭做着准备？
 
-“地质学在每一个细节上都证实了这个结论。它向我们表明，在整个大陆的范围内，土壤的表面正不断被温度的变化、干旱与湿润的交替、冰冻与融化的更迭所改变，也被蚯蚓和植物无休止的作用所改变。于是便有了一个持续的分解过程，连最致密的岩石也会解体，碎成小块，最终屈服于重力的吸引，尤其是在流水的协助之下。它们就这样踏上旅途：先沿山坡滑下、顺着湍流的河床滚动，棱角渐渐磨去，一点一点变成砾石、沙粒和淤泥；然后进入河流——河流尤其在洪水期还能带走这些碎裂的物质，把它们运送得离河口越来越近。
+「恒河、密西西比河这些大河的作用，虽更无声，却同样有效，它们的水中挟带着大量悬浮的固体颗粒。每一个搅浑了载运它的清流的微粒，都是从被这些河流冲刷的岸上剥落下来的碎片。它们的水流缓慢却坚定地把土壤失去的每一个原子运往大海这个巨大的蓄水池，而构成其三角洲的那些沙洲，与大海所接纳并藏进深渊里的东西相比，实在微不足道。任何善于思考的人，观察到这种作用，又知道它已持续了许多个世纪，怎能不得出这样的结论：河流正如海洋一样，确实在为这个宜居世界的最终毁灭做着准备？
 
-“这种作用的最终结果不难预见。永远在起作用的重力，不把每一个服从其法则的粒子安置到可以想象的最稳定位置上，是绝不会善罢甘休的。而只有当物质处于尽可能低的位置时，才会如此。因此，除了海面——一切运动营力的归宿——之外，每一处表面都将消失，从崩解的大陆上冲走的物质，最终必将摊铺在海底。简而言之，最终的结局将是陆地的完全夷平，或者更确切地说，是地球表面一切凸起的消失。
+「地质学在每一个细节上都证实了这个结论。它向我们表明，在整个大陆的范围内，土壤的表面正不断被温度的变化、干旱与湿润的交替、冰冻与融化的更迭所改变，也被蚯蚓和植物无休止的作用所改变。于是便有了一个持续的分解过程，连最致密的岩石也会解体，碎成小块，最终屈服于重力的吸引，尤其是在流水的协助之下。它们就这样踏上旅途：先沿山坡滑下、顺着湍流的河床滚动，棱角渐渐磨去，一点一点变成砾石、沙粒和淤泥；然后进入河流——河流尤其在洪水期还能带走这些碎裂的物质，把它们运送得离河口越来越近。
+
+「这种作用的最终结果不难预见。永远在起作用的重力，不把每一个服从其法则的粒子安置到可以想象的最稳定位置上，是绝不会善罢甘休的。而只有当物质处于尽可能低的位置时，才会如此。因此，除了海面——一切运动营力的归宿——之外，每一处表面都将消失，从崩解的大陆上冲走的物质，最终必将摊铺在海底。简而言之，最终的结局将是陆地的完全夷平，或者更确切地说，是地球表面一切凸起的消失。
 
 ===Original===
 “In the first place, we readily see that near the river mouths *the final form of the dry land will be that of nearly horizontal plains*. The effect of the erosion produced by running water will be the formation on the watersheds of a series of sharp ridges, succeeded by almost absolutely horizontal plains, between which no final difference in height greater than fifty meters can exist.
@@ -706,11 +741,12 @@ The orator paused for a moment. The president had risen: “My dear and honorabl
 The coadjutor of the archbishop of Paris, who occupied a seat in the tribune reserved for distinguished functionaries, rose, and, as the orator ceased speaking, added: “Thus will be fulfilled, to the letter, the words of holy writ: ‘For the mountains shall depart and the hills be removed.’ ”
 
 ===Chinese===
-“首先，我们很容易看出，在河口附近，*旱地的最终形态将是近乎水平的平原*。流水侵蚀的效应，将在各分水岭上造就一连串尖峭的山脊，其后连接着几乎绝对水平的平原，彼此之间最终的高差不会超过 50 米。
 
-“但无论如何，这些在此假设下将分隔各个流域的尖峭山脊都不会长久存在；因为重力与风的作用、渗透与温度的变化，很快便会把它们抹平。因此我们有理由断定：大陆侵蚀的结局，将是*它们被削减到一个绝对的水平*，一个与河口水位相差无几的水平。”
+「首先，我们很容易看出，在河口附近，*旱地的最终形态将是近乎水平的平原*。流水侵蚀的效应，将在各分水岭上造就一连串尖峭的山脊，其后连接着几乎绝对水平的平原，彼此之间最终的高差不会超过 50 米。
 
-在专为显贵要员保留的看台上占有一个座位的巴黎大主教助理主教，此时站起身来，趁演讲人住口的当儿补充道：“这样，圣书上的话就将逐字应验：‘大山可以挪开，小山可以迁移。’”
+「但无论如何，这些在此假设下将分隔各个流域的尖峭山脊都不会长久存在；因为重力与风的作用、渗透与温度的变化，很快便会把它们抹平。因此我们有理由断定：大陆侵蚀的结局，将是*它们被削减到一个绝对的水平*，一个与河口水位相差无几的水平。」
+
+在专为显贵要员保留的看台上占有一个座位的巴黎大主教助理主教，此时站起身来，趁演讲人住口的当儿补充道：「这样，圣书上的话就将逐字应验：『大山可以挪开，小山可以迁移。』」
 
 ===Original===
 “If, then,” resumed the geologist, “nothing occurs to modify the reciprocal action of land and water, we cannot escape the conclusion that every continental elevation is inevitably destined to disappear.
@@ -724,15 +760,16 @@ The coadjutor of the archbishop of Paris, who occupied a seat in the tribune res
 “Here we have a definite figure, expressing the actual yearly continental erosion, showing that, if only this erosion were to operate, the entire mass of unsubmerged land would disappear in *less than 10,000,000 years*.
 
 ===Chinese===
-“如果，”地质学家接着说，“没有什么来改变陆地与水的相互作用，我们便无法逃避这个结论：每一处陆地的高起，都注定要消失。
 
-“这需要多少时间？
+「如果，」地质学家接着说，「没有什么来改变陆地与水的相互作用，我们便无法逃避这个结论：每一处陆地的高起，都注定要消失。
 
-“旱地若摊开成一层厚度均匀的地层，将构成一座海拔约 700 米的高原。假定其总面积为 145,000,000 平方公里，则其体积约为 101,500,000——取整为 100,000,000 立方公里。这便是那些破坏性外营力所必须对付的庞大而有限的量。
+「这需要多少时间？
 
-“把世界上的河流合起来计算，可以看作每年向海中注入 23,000 立方公里的水（换句话说，即 23 万亿立方米）。若按每 100,000 份水中含 38 份悬浮物的既定比例计算，这相当于每年带入海中的固体物质体积为 10.43 立方公里。这一数量与旱地总体积之比为 1 比 9,730,000。如果旱地是一片海拔 700 米的平坦高原，那么仅凭流水侵蚀，它每年便将失去厚约*百分之七毫米*的一层，即每 14 年 1 毫米——也可以说，*每百年 7 毫米*。
+「旱地若摊开成一层厚度均匀的地层，将构成一座海拔约 700 米的高原。假定其总面积为 145,000,000 平方公里，则其体积约为 101,500,000——取整为 100,000,000 立方公里。这便是那些破坏性外营力所必须对付的庞大而有限的量。
 
-“于是我们得到了一个确定的数字，表达当前每年大陆侵蚀的实况；它表明，假如只有这种侵蚀在起作用，全部未被淹没的陆地将在*不到 10,000,000 年*之内消失。
+「把世界上的河流合起来计算，可以看作每年向海中注入 23,000 立方公里的水（换句话说，即 23 万亿立方米）。若按每 100,000 份水中含 38 份悬浮物的既定比例计算，这相当于每年带入海中的固体物质体积为 10.43 立方公里。这一数量与旱地总体积之比为 1 比 9,730,000。如果旱地是一片海拔 700 米的平坦高原，那么仅凭流水侵蚀，它每年便将失去厚约*百分之七毫米*的一层，即每 14 年 1 毫米——也可以说，*每百年 7 毫米*。
+
+「于是我们得到了一个确定的数字，表达当前每年大陆侵蚀的实况；它表明，假如只有这种侵蚀在起作用，全部未被淹没的陆地将在*不到 10,000,000 年*之内消失。
 
 ===Original===
 “But rain and rivers are not the only agencies; there are other factors which contribute to the gradual destruction of the dry land:
@@ -742,11 +779,12 @@ The coadjutor of the archbishop of Paris, who occupied a seat in the tribune res
 “We may proceed in two ways: First, we may estimate the loss in volume for the entire coastline of the world, on the basis of three centimeters per year. To do this, we should have to know the length of the shoreline and the mean height of the coast. The former is about 200,000 kilometers. As to the present average height of the coasts above the sea, 100 meters would certainly be a liberal estimate. Hence, a recession of three centimeters corresponds to an annual loss of three cubic meters per running meter, or, for the 200,000 kilometers of coastline, 600,000,000 cubic meters, which is only six-tenths of a cubic kilometer. In other words, the erosion due to the sea would only amount to one-seventeenth that of the rivers.
 
 ===Chinese===
-“但雨水和河流并不是仅有的营力；还有其他因素在促成旱地的逐渐毁灭：
 
-“首先是海蚀。再没有比不列颠群岛更好的例子了；因为它们的地理位置正好暴露在大西洋的猛攻之下，西南盛行风驱赶着的巨浪一路畅行无阻。而今，英格兰海岸的平均后退速率肯定低于每百年 3 米。让我们把这个速率套用到世界各地的海岸上，看看会有什么结果。
+「但雨水和河流并不是仅有的营力；还有其他因素在促成旱地的逐渐毁灭：
 
-“我们可以用两种方法来推算：第一，按每年 3 厘米的标准，就全球整个海岸线估算其体积损失。为此，我们应当知道海岸线的长度和海岸的平均高度。前者约为 200,000 公里。至于海岸目前高出海面的平均高度，100 米肯定是个宽裕的估计。因此，3 厘米的后退相当于每延米海岸每年损失 3 立方米；也就是说，对 200,000 公里的海岸线而言是 600,000,000 立方米，仅合 0.6 立方公里。换句话说，海水侵蚀的总量仅及河流侵蚀的十七分之一。
+「首先是海蚀。再没有比不列颠群岛更好的例子了；因为它们的地理位置正好暴露在大西洋的猛攻之下，西南盛行风驱赶着的巨浪一路畅行无阻。而今，英格兰海岸的平均后退速率肯定低于每百年 3 米。让我们把这个速率套用到世界各地的海岸上，看看会有什么结果。
+
+「我们可以用两种方法来推算：第一，按每年 3 厘米的标准，就全球整个海岸线估算其体积损失。为此，我们应当知道海岸线的长度和海岸的平均高度。前者约为 200,000 公里。至于海岸目前高出海面的平均高度，100 米肯定是个宽裕的估计。因此，3 厘米的后退相当于每延米海岸每年损失 3 立方米；也就是说，对 200,000 公里的海岸线而言是 600,000,000 立方米，仅合 0.6 立方公里。换句话说，海水侵蚀的总量仅及河流侵蚀的十七分之一。
 
 ===Original===
 “It may perhaps be objected, that, as the altitude actually increases from the coastline toward the interior, the same rate of recession would, in time, involve a greater loss in volume. Is this objection well founded? No; for the tendency of the rain and watercourses being, as we have said, to lower the surface-level, this action would keep pace with that of the sea.
@@ -758,13 +796,14 @@ The coadjutor of the archbishop of Paris, who occupied a seat in the tribune res
 “But we are far from having exhausted our analysis of the phenomena in question. Water is not only a mechanical agent; it is also a powerful dissolvent, far more powerful than we might suppose, because of the large amount of carbonic acid which it absorbs either from the atmosphere or from the decomposed organic matter of the soil. All subterranean waters become charged with substances which it has thus chemically abstracted from the minerals of the rocks through which it percolates.
 
 ===Chinese===
-“也许有人会提出异议：既然高度实际上从海岸线向内陆逐渐增加，同样的后退速率，日久之后便会造成更大的体积损失。这一异议有根据吗？没有；因为雨水与水道的作用，如前所述，正在降低地表的高度，这一作用将与海的作用齐头并进。
 
-“再者，旱地的面积为 145,000,000 平方公里，与之等面积的圆，半径应为 6800 公里。但这个圆的周长只有 40,000 公里；这就是说，海对这个圆所能施加的侵蚀作用，仅及它对我们海岸那曲折轮廓实际作用的五分之一。因此我们不妨承认，海对旱地的侵蚀作用*比它对等面积圆形区域的作用大五倍*。这当然是个最大值；因为可以合乎逻辑地设想，当那些狭窄的半岛被大海蚕食殆尽之后，周长与面积之比将越来越小——也就是说，海的作用将不再那么有效。无论如何，按每年 3 厘米的速率，6800 公里的半径要经过 226,600,000 年才会消失；这一间隔的五分之一，即约 45,000,000 年，便是陆地毁于大海所需的最短时间；这相当于一种作用强度，勉强超过河流与雨水作用的*五分之一*。
+「也许有人会提出异议：既然高度实际上从海岸线向内陆逐渐增加，同样的后退速率，日久之后便会造成更大的体积损失。这一异议有根据吗？没有；因为雨水与水道的作用，如前所述，正在降低地表的高度，这一作用将与海的作用齐头并进。
 
-“把这些机械原因合在一起，每年便将造成 12 立方公里的体积损失；相对于 100,000,000 的总量，这意味着旱地将在略多于 *8,000,000 年*之后完全没入水中。
+「再者，旱地的面积为 145,000,000 平方公里，与之等面积的圆，半径应为 6800 公里。但这个圆的周长只有 40,000 公里；这就是说，海对这个圆所能施加的侵蚀作用，仅及它对我们海岸那曲折轮廓实际作用的五分之一。因此我们不妨承认，海对旱地的侵蚀作用*比它对等面积圆形区域的作用大五倍*。这当然是个最大值；因为可以合乎逻辑地设想，当那些狭窄的半岛被大海蚕食殆尽之后，周长与面积之比将越来越小——也就是说，海的作用将不再那么有效。无论如何，按每年 3 厘米的速率，6800 公里的半径要经过 226,600,000 年才会消失；这一间隔的五分之一，即约 45,000,000 年，便是陆地毁于大海所需的最短时间；这相当于一种作用强度，勉强超过河流与雨水作用的*五分之一*。
 
-“但我们还远远没有穷尽对有关现象的分析。水不仅是一种机械营力，还是一种强有力的溶剂，其力量远超我们的想象，因为它从大气中、从土壤里分解的有机物中吸收了大量的碳酸。所有地下水都饱含着它以化学方式从所穿透的岩石矿物中萃取出来的物质。
+「把这些机械原因合在一起，每年便将造成 12 立方公里的体积损失；相对于 100,000,000 的总量，这意味着旱地将在略多于 *8,000,000 年*之后完全没入水中。
+
+「但我们还远远没有穷尽对有关现象的分析。水不仅是一种机械营力，还是一种强有力的溶剂，其力量远超我们的想象，因为它从大气中、从土壤里分解的有机物中吸收了大量的碳酸。所有地下水都饱含着它以化学方式从所穿透的岩石矿物中萃取出来的物质。
 
 ===Original===
 “River water contains, per cubic kilometer, about 182 tons of matter in solution. The rivers of the world bring yearly to the sea, nearly *five cubic kilometers* of such matter. The annual loss to the dry land, therefore, from these various causes, is *seventeen* instead of twelve cubic kilometers; so that the total of 100,000,000 would disappear, not in eight, but in *a little less than six million years*.
@@ -776,13 +815,14 @@ The coadjutor of the archbishop of Paris, who occupied a seat in the tribune res
 “Having accounted for an annual loss of twenty-four cubic kilometers, are we now in a position to conclude what time will be necessary for the complete disappearance of the dry land, always supposing the indefinite continuance of present conditions?
 
 ===Chinese===
-“每立方公里的河水中约含 182 吨溶解物质。世界上的河流每年带入海中的这类物质将近*五立方公里*。因此，旱地由于上述种种原因造成的年损失不是 12 立方公里，而是 *17* 立方公里；于是那 100,000,000 的总量，不是在八百万年内，而是*在略少于六百万年内*消失。
 
-“这个数字还必须进一步修正。因为我们不能忘记，这样带入海中的沉积物会排开一定量的海水，从而导致海面升高，并恰如其分地加速大陆磨损所造成的夷平过程。
+「每立方公里的河水中约含 182 吨溶解物质。世界上的河流每年带入海中的这类物质将近*五立方公里*。因此，旱地由于上述种种原因造成的年损失不是 12 立方公里，而是 *17* 立方公里；于是那 100,000,000 的总量，不是在八百万年内，而是*在略少于六百万年内*消失。
 
-“估计这个新因素的影响并不难。事实上，对前面所假定的高原每失去一定厚度，海面便必须上升一个相当于海底沉积物体积的高度，而这一体积必须恰好等于冲下来的沉积物。计算表明，取整后，体积损失为 *24 立方公里*。
+「这个数字还必须进一步修正。因为我们不能忘记，这样带入海中的沉积物会排开一定量的海水，从而导致海面升高，并恰如其分地加速大陆磨损所造成的夷平过程。
 
-“既已算出每年 24 立方公里的损失，我们如今能否断定旱地完全消失所需的时间——当然，前提是目前的条件无限期地延续下去？
+「估计这个新因素的影响并不难。事实上，对前面所假定的高原每失去一定厚度，海面便必须上升一个相当于海底沉积物体积的高度，而这一体积必须恰好等于冲下来的沉积物。计算表明，取整后，体积损失为 *24 立方公里*。
+
+「既已算出每年 24 立方公里的损失，我们如今能否断定旱地完全消失所需的时间——当然，前提是目前的条件无限期地延续下去？
 
 ===Original===
 “Certainly, gentlemen; for, after examining the objection which might be made apropos of volcanic eruptions, we find that the latter aid rather than retard the disintegrating process.
@@ -790,9 +830,10 @@ The coadjutor of the archbishop of Paris, who occupied a seat in the tribune res
 “We believe, therefore, that we may fearlessly accept the above estimate of twenty-four cubic kilometers, as a basis of calculation; and as this figure is contained 4,166,666 times in 100,000,000, which represents the volume of the continents, we are authorized to infer that under the *sole action of forces now in operation*, provided no other movements of the soil occur, *the dry land will totally disappear within a period of about 4,000,000 years*.
 
 ===Chinese===
-“当然可以，诸位先生；因为在我们检视了可能针对火山爆发提出的异议之后，我们发现火山爆发非但不会延缓、反而会加速这一解体过程。
 
-“因此我们相信，可以放心地接受上述每年 24 立方公里的估算，作为计算的基础；由于 100,000,000（大陆的体积）中含有这个数字的 4,166,666 倍，我们有权推断：在*现今正在运作的各种力的单独作用*下，只要土壤不发生其他变动，*旱地将在大约 4,000,000 年的期限内完全消失*。
+「当然可以，诸位先生；因为在我们检视了可能针对火山爆发提出的异议之后，我们发现火山爆发非但不会延缓、反而会加速这一解体过程。
+
+「因此我们相信，可以放心地接受上述每年 24 立方公里的估算，作为计算的基础；由于 100,000,000（大陆的体积）中含有这个数字的 4,166,666 倍，我们有权推断：在*现今正在运作的各种力的单独作用*下，只要土壤不发生其他变动，*旱地将在大约 4,000,000 年的期限内完全消失*。
 
 ===Original===
 “But this disappearance, while interesting to a geologist or a thinker, is not an event which need cause the present generation any anxiety. Neither our children nor our grandchildren will be in a position to detect in any sensible degree its progress.
@@ -802,9 +843,10 @@ The coadjutor of the archbishop of Paris, who occupied a seat in the tribune res
 Such was the learnedly developed thesis of the president of the geological society of France. His calm and moderate statement of the secular action of natural forces, opening up a future of 4,000,000 years of life, had allayed the apprehension excited by the comet. The audience had become wonderfully tranquillized. No sooner had the orator left the platform and received the congratulations of his colleagues than an animated conversation began on every side. A sort of peace took possession of every mind. People talked of the end of the world as they would of the fall of a ministry, or the coming of the swallows﻿—dispassionately and disinterestedly. A fatality put off 40,000 centuries does not really affect us at all.
 
 ===Chinese===
-“但这种消失，尽管对地质学家或思想家来说饶有兴味，却不是一件需要让这一代人忧虑的事。无论我们的子女还是我们的孙辈，都无从以任何可感知的程度察觉它的进展。
 
-“因此，倘若允许我用一个略带幻想色彩的建议来结束这番讲话，那么我要补充一句：今天就建造一艘新的方舟，以便躲避这场即将到来的普遍洪水所带来的后果，那无疑是深谋远虑的极致。”
+「但这种消失，尽管对地质学家或思想家来说饶有兴味，却不是一件需要让这一代人忧虑的事。无论我们的子女还是我们的孙辈，都无从以任何可感知的程度察觉它的进展。
+
+「因此，倘若允许我用一个略带幻想色彩的建议来结束这番讲话，那么我要补充一句：今天就建造一艘新的方舟，以便躲避这场即将到来的普遍洪水所带来的后果，那无疑是深谋远虑的极致。」
 
 这便是法国地质学会会长那番博学铺陈的论旨。他从容而有分寸地陈述了自然营力的长期作用，展现出一幅还有 4,000,000 年生命的未来图景，平息了彗星激起的忧惧。听众变得出奇地平静。演讲人刚一下台、接受完同僚们的道贺，四面八方便展开了活跃的交谈。一种安宁之感占据了每一颗心。人们谈论世界的末日，就像谈论一届内阁的倒台、或是燕子的归来一样——不动声色，无切身之痛。一桩推迟了 40,000 个世纪的宿命，实在与我们毫不相干。
 
@@ -820,15 +862,16 @@ The orator, gifted with an excellent voice, had perceived the disappointment set
 “Oh,” he said, “opposed, not as regards the time which nature allots to the existence of humanity, but as to the manner in which the world will come to an end; for I also believe in a future of several million years.
 
 ===Chinese===
+
 但气象学院常任秘书此时已登上讲坛，人人立刻全神贯注地听他发言：
 
-“女士们，先生们：我将向诸位提出一个理论，与我这位学会杰出同僚的理论截然对立，尽管它所依据的事实同样确凿，推理的过程同样严密。
+「女士们，先生们：我将向诸位提出一个理论，与我这位学会杰出同僚的理论截然对立，尽管它所依据的事实同样确凿，推理的过程同样严密。
 
-“是的，诸位先生，截然对立——”
+「是的，诸位先生，截然对立——」
 
 这位天生一副好嗓子的演讲人，已经察觉到每一张面孔上浮现出的失望。
 
-“哦，”他说，“所谓对立，不是就自然分配给人类存在的期限而言，而是就世界走向终结的方式而言；因为我也相信还有几百万年的未来。
+「哦，」他说，「所谓对立，不是就自然分配给人类存在的期限而言，而是就世界走向终结的方式而言；因为我也相信还有几百万年的未来。
 
 ===Original===
 “Only, instead of seeing the subsidence and complete submergence of the land beneath the invading waters, I foresee, on the contrary, death by drought, and the gradual diminution of the present water supply of the Earth. Some day there will be no more ocean, no more clouds, no more rain, no more springs, no more moisture, and vegetable as well as animal life will perish, not by drowning, *but through lack of water*.
@@ -838,11 +881,12 @@ The orator, gifted with an excellent voice, had perceived the disappointment set
 “It is so in every country of the world, and the cause is easy to assign. A certain quantity of water, very small, it is true, in proportion to the whole, but not negligible, percolates through the soil, either below the sea bottoms by crevices, fissures and openings due to submarine eruptions, or on the dry land; for not all the rain water falls upon impermeable soil. In general, that which is not evaporated, returns to the sea by springs, rivulets, streams and rivers; but for this there must be a bed of clay, over which it may follow the slopes. Wherever this impermeable soil is lacking, it continues its descent by infiltration and saturates the rocks below. This is the water encountered in quarries.
 
 ===Chinese===
-“只是，我不认为会看到陆地沉陷、完全没入入侵的汪洋之下；恰恰相反，我预见的是死于干旱，是地球现有水量的逐渐减少。总有一天，将不再有海洋，不再有云，不再有雨，不再有泉，不再有湿气，植物生命与动物生命都将灭亡——不是溺毙，*而是死于缺水*。
 
-“的确，在地球的表面，海水、河水、云中之水与泉水都在减少。不必远求例证，诸位先生，我只需提醒诸位：从前，在第四纪开始的时候，今日巴黎及其 9,000,000 居民所占的这片土地——从圣日耳曼山直到维尔纳夫-圣乔治——当时几乎全部被水占据；只有帕西、蒙马特高地和拉雪兹神父一带的山丘，以及先贤祠和维勒瑞夫所在的蒙鲁日高原，露出这片浩瀚的水面。这些高原的高度并未增加，也没有发生过任何隆起；是水的体积减少了。
+「只是，我不认为会看到陆地沉陷、完全没入入侵的汪洋之下；恰恰相反，我预见的是死于干旱，是地球现有水量的逐渐减少。总有一天，将不再有海洋，不再有云，不再有雨，不再有泉，不再有湿气，植物生命与动物生命都将灭亡——不是溺毙，*而是死于缺水*。
 
-“世界各个国家莫不如此，而原因也不难指明。一定数量的水——就总量而言比例确实很小，却不可忽略——渗透过土壤：或在海底之下，经由海底喷发造成的裂隙、裂缝与孔洞；或在旱地上；因为并非所有的雨水都落在不透水的土壤上。一般说来，未被蒸发的那部分水会经由泉水、小溪、溪涧与河流回归大海；但要做到这一点，必须有一层黏土，水才能沿着坡面流淌。凡缺少这层不透水层的地方，水便继续下渗，浸饱和了下方的岩石。这便是在采石场里遇到的水。
+「的确，在地球的表面，海水、河水、云中之水与泉水都在减少。不必远求例证，诸位先生，我只需提醒诸位：从前，在第四纪开始的时候，今日巴黎及其 9,000,000 居民所占的这片土地——从圣日耳曼山直到维尔纳夫-圣乔治——当时几乎全部被水占据；只有帕西、蒙马特高地和拉雪兹神父一带的山丘，以及先贤祠和维勒瑞夫所在的蒙鲁日高原，露出这片浩瀚的水面。这些高原的高度并未增加，也没有发生过任何隆起；是水的体积减少了。
+
+「世界各个国家莫不如此，而原因也不难指明。一定数量的水——就总量而言比例确实很小，却不可忽略——渗透过土壤：或在海底之下，经由海底喷发造成的裂隙、裂缝与孔洞；或在旱地上；因为并非所有的雨水都落在不透水的土壤上。一般说来，未被蒸发的那部分水会经由泉水、小溪、溪涧与河流回归大海；但要做到这一点，必须有一层黏土，水才能沿着坡面流淌。凡缺少这层不透水层的地方，水便继续下渗，浸饱和了下方的岩石。这便是在采石场里遇到的水。
 
 ===Original===
 “This water is lost to general circulation. It enters into chemical combination and constitutes the hydrates. If it penetrates far enough, it attains a temperature sufficient for its transformation into steam, and such is generally the origin of volcanoes and earthquakes. But, within the soil, as in the open air, a sensible proportion of the water in circulation becomes changed into hydrates, and even into oxides; there is nothing like humidity for the rapid formation of rust. Thus recombined, the elements of water, hydrogen and oxygen, disappear as water. Thermal waters also constitute another interior system of circulation; they are derived from the surface, but they do not return there, nor to the sea. The surface water of the Earth, either by entering into new combinations, or by penetrating the lower rock-strata, is diminishing, and it will diminish more and more as the Earth’s heat is dissipated. The heat-wells which have been dug within a hundred years, in the neighborhood of the principal cities of the world, and which afford the heat necessary for domestic purposes, will become exhausted as the internal temperature diminishes. The day will come when the Earth will be cold to its center, and that day will be coincident with an almost total disappearance of water.
@@ -850,9 +894,10 @@ The orator, gifted with an excellent voice, had perceived the disappointment set
 “For that matter, gentlemen, this is likely to be the fate of several bodies in our solar system. Our neighbor the Moon, whose volume and mass are far inferior to those of the Earth, has grown cold more rapidly, and has traversed more quickly the phases of its astral life; its ancient ocean-beds, on which we, today, recognize the indubitable traces of water action, are entirely dry; there is no evidence of any kind of evaporation; no cloud has been discovered, and the spectroscope reveals no indication of the presence of the vapor of water. On the other hand, the planet Mars, also smaller than the Earth, has beyond a doubt reached a more advanced phase of development, and is known not to possess a single body of water worthy of the name of ocean, but only inland seas of medium extent and slight depth, united with each other by canals. That there is less water on Mars than on the Earth is a fact proved by observation; clouds are far less numerous, the atmosphere is much dryer, evaporation and condensation take place with greater rapidity, and the polar snows show variations, depending upon the season, much more extensive than those which take place upon the Earth. Again, the planet Venus, younger than the Earth, is surrounded by an immense atmosphere, constantly filled with clouds. As for the large planet Jupiter, we can only make out, as it were, an immense accumulation of vapors. Thus, the four worlds of which we know the most, confirm, each in its own way, the theory of a secular decrease in the amount of the Earth’s water.
 
 ===Chinese===
-“这种水已经脱离了总体循环。它进入化学组合，构成各种水合物。若渗透得足够深，它便达到足以化为蒸汽的温度，而火山与地震的成因一般正在于此。但是，在土壤之内，一如在露天之下，循环水中可感的一部分会变成水合物，甚至变成氧化物；再没有比湿气更能催生铁锈的了。水的两种元素——氢与氧——一经这样重新化合，便作为水消失了。温泉也构成另一套内部循环系统；它们源自地表，却既不返回地表，也不返回海洋。地球的表层水，或因进入新的化合，或因渗入下部的岩层，正在不断减少，而且随着地球热量的散失，还将减少得越来越多。百年来在世界各主要城市近旁开凿的热井——它们供给着家庭生活所需的温度——将随着内部温度的下降而枯竭。总有一天，地球将一直冷到它的中心，而那一天，将与水的近乎完全消失一同来临。
 
-“况且，诸位先生，这也很可能是我们太阳系中若干天体的命运。我们的近邻月球，其体积与质量都远逊于地球，冷却得更快，也更快地走完了它星体生命的各个阶段；它那些古老的洋底——今天我们还能在上面辨认出水的作用确凿无疑的痕迹——已完全干涸；看不到任何蒸发的迹象；没有发现过一朵云，分光镜也显示不出水汽存在的任何征兆。另一方面，行星火星也小于地球，无疑已达到更高级的发展阶段，据知它没有一个够格称作海洋的水体，只有一些中等范围、深度很浅的内陆海，由运河彼此沟通。火星上的水比地球上少，这是观测证实了的事实：云要少得多，大气干燥得多，蒸发与凝结进行得更快，极地积雪随季节而变的消长，也远比地球上剧烈。再者，行星金星比地球年轻，被一层始终充满云的浓密大气所包裹。至于大行星木星，我们只能勉强分辨出，那简直是一大片水汽的堆积。如此看来，我们所最了解的这四个世界，便各自以自己的方式，证实着地球水量长期减少的理论。
+「这种水已经脱离了总体循环。它进入化学组合，构成各种水合物。若渗透得足够深，它便达到足以化为蒸汽的温度，而火山与地震的成因一般正在于此。但是，在土壤之内，一如在露天之下，循环水中可感的一部分会变成水合物，甚至变成氧化物；再没有比湿气更能催生铁锈的了。水的两种元素——氢与氧——一经这样重新化合，便作为水消失了。温泉也构成另一套内部循环系统；它们源自地表，却既不返回地表，也不返回海洋。地球的表层水，或因进入新的化合，或因渗入下部的岩层，正在不断减少，而且随着地球热量的散失，还将减少得越来越多。百年来在世界各主要城市近旁开凿的热井——它们供给着家庭生活所需的温度——将随着内部温度的下降而枯竭。总有一天，地球将一直冷到它的中心，而那一天，将与水的近乎完全消失一同来临。
+
+「况且，诸位先生，这也很可能是我们太阳系中若干天体的命运。我们的近邻月球，其体积与质量都远逊于地球，冷却得更快，也更快地走完了它星体生命的各个阶段；它那些古老的洋底——今天我们还能在上面辨认出水的作用确凿无疑的痕迹——已完全干涸；看不到任何蒸发的迹象；没有发现过一朵云，分光镜也显示不出水汽存在的任何征兆。另一方面，行星火星也小于地球，无疑已达到更高级的发展阶段，据知它没有一个够格称作海洋的水体，只有一些中等范围、深度很浅的内陆海，由运河彼此沟通。火星上的水比地球上少，这是观测证实了的事实：云要少得多，大气干燥得多，蒸发与凝结进行得更快，极地积雪随季节而变的消长，也远比地球上剧烈。再者，行星金星比地球年轻，被一层始终充满云的浓密大气所包裹。至于大行星木星，我们只能勉强分辨出，那简直是一大片水汽的堆积。如此看来，我们所最了解的这四个世界，便各自以自己的方式，证实着地球水量长期减少的理论。
 
 ===Original===
 “I am very happy to say in this connection that the theory of a general levelling process, maintained by my learned colleague, is confirmed by the present condition of the planet Mars. That eminent geologist told us a few moments ago, that, owing to the continuous action of rivers, plains almost horizontal would constitute the final form of the Earth’s surface. That is what has already happened in the case of Mars. The beaches near the sea are so flat that they are easily and frequently inundated, as everyone knows. From season to season hundreds of thousands of square kilometers are alternately exposed or covered by a thin layer of water. This is notably the case on the western shores of the Kaiser sea. On the Moon this levelling process has not taken place. There was not time enough for it; before its consummation, the air, the wind and the water had vanished.
@@ -864,13 +909,14 @@ The orator, gifted with an excellent voice, had perceived the disappointment set
 “I conclude, therefore, gentlemen, that the end of the world will not be brought about by a new deluge, but by the loss of its water. Without water terrestrial life is impossible; water constitutes the chief constituent of every living thing. It is present in the human body in the enormous proportion of seventy percent. Without it, neither plants nor animals can exist. Either as a liquid, or in a state of vapor, it is the condition of life. Its suppression would be the death-warrant of humanity, and this death-warrant nature will serve upon us a dozen million years hence. I will add that this will take place before the completion of the erosion explained by the president of the geological society of France; for he, himself, was careful to note that the period of 4,000,000 years was dependent upon the hypothesis that the causes now in operation continued to act as they do today; and, furthermore, he, himself, admits that the manifestations of internal energy cannot immediately cease. Upheavals, at various points, will occur for a long period, and the growth of the land area from such causes as the formation of deltas, and volcanic and coral islands, will still go on for some time. The period which he indicated, therefore, represents only the minimum.”
 
 ===Chinese===
-“我很高兴在此指出，我那位博学同僚所主张的普遍夷平理论，正为火星的现状所证实。刚才那位杰出的地质学家告诉我们，由于河流的持续作用，近乎水平的平原将构成地球表面的最终形态。这在火星上已经成为事实。海滨的滩地平缓之至，众所周知，它们很容易被水淹没，而且频繁地被淹。随着季节的更替，成千上万平方公里的土地交替地裸露出来，或被一层薄水所覆盖。凯撒海（Kaiser sea）西岸的情形尤其显著。在月球上，这种夷平过程没有发生：时间不够；还没等它完成，空气、风和水便已消逝。
 
-“那么可以确定：地球在注定要经历我的杰出同僚如此清晰阐述的夷平过程的同时，也将逐渐失去它如今拥有的水。从种种迹象看，后一过程眼下进行得比前一过程更快。随着地球失去内部热量而变冷，无疑会像月球那样形成裂隙。地热的完全熄灭将导致收缩，导致地表之下空洞的形成；海水将流入这些空洞，并不化为蒸汽，而是被吸收，或以铁的水合物的形式与金属岩石化合。水量将这样无限度地减少，最终彻底消失。植物失去了它们的本质成分，将发生转变，但终必死亡。
+「我很高兴在此指出，我那位博学同僚所主张的普遍夷平理论，正为火星的现状所证实。刚才那位杰出的地质学家告诉我们，由于河流的持续作用，近乎水平的平原将构成地球表面的最终形态。这在火星上已经成为事实。海滨的滩地平缓之至，众所周知，它们很容易被水淹没，而且频繁地被淹。随着季节的更替，数十万平方公里的土地交替地裸露出来，或被一层薄水所覆盖。凯撒海（Kaiser sea）西岸的情形尤其显著。在月球上，这种夷平过程没有发生：时间不够；还没等它完成，空气、风和水便已消逝。
 
-“动物物种也将随之改变，但总会有食草动物和食肉动物，而前者的灭绝必然连带后者的灭绝；到最后，人类自身，尽管拥有适应环境的能力，也将又饥又渴地死在一个干涸世界的怀抱里。
+「那么可以确定：地球在注定要经历我的杰出同僚如此清晰阐述的夷平过程的同时，也将逐渐失去它如今拥有的水。从种种迹象看，后一过程眼下进行得比前一过程更快。随着地球失去内部热量而变冷，无疑会像月球那样形成裂隙。地热的完全熄灭将导致收缩，导致地表之下空洞的形成；海水将流入这些空洞，并不化为蒸汽，而是被吸收，或以铁的水合物的形式与金属岩石化合。水量将这样无限度地减少，最终彻底消失。植物失去了它们的本质成分，将发生转变，但终必死亡。
 
-“因此我断言，诸位先生：世界的终结不会由一场新的洪水带来，而将由失去水而带来。没有水，陆地生命便无从谈起；水是每一个生物的主要成分。它在人体中所占的比例高达百分之七十。没有它，植物与动物都不能生存。无论作为液体还是以蒸汽的状态存在，它都是生命的条件。它的消失将是人类的死刑判决书，而大自然将在一千二百万年之后，把这张判决书送达我们。我还要补充一句：这将发生在地质学会会长所解释的那场侵蚀完成之前；因为他本人已谨慎地指出，4,000,000 年这个期限依赖于一个假设，即目前起作用的种种原因将继续像今天这样起作用；况且，他自己也承认，内部能量的种种表现不会立即停止。各地的隆起还将持续很长一个时期，而由三角洲的形成、火山岛与珊瑚岛的增生等原因造成的陆地面积增长，也还将继续一段时间。因此，他所指出的那个期限，只代表最小值。
+「动物物种也将随之改变，但总会有食草动物和食肉动物，而前者的灭绝必然连带后者的灭绝；到最后，人类自身，尽管拥有适应环境的能力，也将又饥又渴地死在一个干涸世界的怀抱里。
+
+「因此我断言，诸位先生：世界的终结不会由一场新的洪水带来，而将由失去水而带来。没有水，陆地生命便无从谈起；水是每一个生物的主要成分。它在人体中所占的比例高达百分之七十。没有它，植物与动物都不能生存。无论作为液体还是以蒸汽的状态存在，它都是生命的条件。它的消失将是人类的死刑判决书，而大自然将在一千二百万年之后，把这张判决书送达我们。我还要补充一句：这将发生在地质学会会长所解释的那场侵蚀完成之前；因为他本人已谨慎地指出，4,000,000 年这个期限依赖于一个假设，即目前起作用的种种原因将继续像今天这样起作用；况且，他自己也承认，内部能量的种种表现不会立即停止。各地的隆起还将持续很长一个时期，而由三角洲的形成、火山岛与珊瑚岛的增生等原因造成的陆地面积增长，也还将继续一段时间。因此，他所指出的那个期限，只代表最小值。」
 
 ===Original===
 Such was the address of the permanent secretary of the academy of meteorology. The audience had listened with the deepest attention to both speakers, and it was evident, from its bearing, that it was fully reassured concerning the fate of the world; it seemed even to have altogether forgotten the existence of the comet.
@@ -880,9 +926,10 @@ Such was the address of the permanent secretary of the academy of meteorology. T
 At this invitation, a young woman, elegantly dressed in the most perfect taste, ascended the tribune.
 
 ===Chinese===
+
 这便是气象学院常任秘书的演说。听众以最深切的专注听完了两位演讲人的话，而且从神情上看，他们对世界的命运已完全放心；他们甚至似乎把彗星的存在忘了个一干二净。
 
-“下面请法国物理学会会长发言。”
+「下面请法国物理学会会长发言。」
 
 听到这一邀请，一位衣着优雅、品味无可挑剔的年轻女子登上了讲坛。
 
@@ -898,15 +945,16 @@ This new declaration, this announcement of a third hypothesis, produced in the a
 “I need inform no one here that the atmosphere we breathe is composed of seventy-nine percent of nitrogen and twenty percent of oxygen, and that of the remaining one percent about one-half is aqueous vapor and three ten-thousandths is carbonic acid, the remainder being ozone, or electrified oxygen, ammonia, hydrogen and a few other gases, in exceedingly small quantities. Nitrogen and oxygen, then, form ninety-nine percent of the atmosphere, and the vapor of water one-half the remainder.
 
 ===Chinese===
-“我的两位博学的同僚，”她开门见山地说，“说得都对；因为一方面，无可否认，气象营力在重力的协助下，正不知不觉地夷平着这个世界，而地壳在不断增厚、变硬；另一方面，我们行星表面的水量正在一个世纪又一个世纪地减少。这两个事实都可以视为科学上已经确立的事实。但是，诸位先生，在我看来，世界的终结既不会缘于大陆的沉没，也不会缘于植物和动物生命所需水分的不足。”
+
+「我的两位博学的同僚，」她开门见山地说，「说得都对；因为一方面，无可否认，气象营力在重力的协助下，正不知不觉地夷平着这个世界，而地壳在不断增厚、变硬；另一方面，我们行星表面的水量正在一个世纪又一个世纪地减少。这两个事实都可以视为科学上已经确立的事实。但是，诸位先生，在我看来，世界的终结既不会缘于大陆的沉没，也不会缘于植物和动物生命所需水分的不足。」
 
 这一新的宣言、这第三个假说的宣布，使听众陷入近乎呆若木鸡的惊愕。
 
-“我也不认为，”风度优雅的演讲人赶紧补充道，“最后的灾难可以归咎于彗星，因为我同意我那两位杰出前辈的看法：世界不死于意外，而死于老朽。
+「我也不认为，」风度优雅的演讲人赶紧补充道，「最后的灾难可以归咎于彗星，因为我同意我那两位杰出前辈的看法：世界不死于意外，而死于老朽。
 
-“是的，诸位先生，毫无疑问，”她接着说，“水会减少，或许最终会完全消失；然而，使万物终结的并不是缺水本身，而是它给气候带来的后果。大气中水汽的减少将导致温度的普遍下降，人类将*死于严寒*。
+「是的，诸位先生，毫无疑问，」她接着说，「水会减少，或许最终会完全消失；然而，使万物终结的并不是缺水本身，而是它给气候带来的后果。大气中水汽的减少将导致温度的普遍下降，人类将*死于严寒*。
 
-“这里无需向任何人说明：我们呼吸的大气由百分之七十九的氮和百分之二十的氧组成；而在余下的百分之一中，约有一半是水汽，万分之三是碳酸，其余则是臭氧（即带电的氧）、氨、氢和极其微量的其他几种气体。可见氮与氧构成了大气的百分之九十九，水汽占余下部分的一半。
+「这里无需向任何人说明：我们呼吸的大气由百分之七十九的氮和百分之二十的氧组成；而在余下的百分之一中，约有一半是水汽，万分之三是碳酸，其余则是臭氧（即带电的氧）、氨、氢和极其微量的其他几种气体。可见氮与氧构成了大气的百分之九十九，水汽占余下部分的一半。
 
 ===Original===
 “But, gentlemen, from the point of view of vegetable and animal life, this half of one percent of aqueous vapor is of supreme importance, and so far as temperature and climate are concerned, I do not hesitate to assert that it is more essential than all the rest of the atmosphere.
@@ -916,11 +964,12 @@ This new declaration, this announcement of a third hypothesis, produced in the a
 “To diminish by any great amount the number of these invisible molecules of the vapor of water, is to immediately render the Earth uninhabitable, notwithstanding its oxygen; even the equatorial and tropical regions will suddenly lose their heat and will be condemned to the cold of mountain summits covered with perpetual snow and frost: in place of luxurious plants, of flowers and fruits, of birds and nests, of the life which swarms in the sea and upon the land; instead of murmuring brooks and limpid rivers, of lakes and seas, we shall be surrounded only by ice in the midst of a vast desert﻿—and when I say *we*, gentlemen, you understand we shall not linger long as witnesses, for the very blood would freeze in our veins and arteries, and every human heart would soon cease to beat. Such would be the consequences of the suppression of this half hundredth part of aqueous vapor which, disseminated through the atmosphere, beneficently protects and preserves all terrestrial life as in a hothouse.
 
 ===Chinese===
-“但是，诸位先生，从植物和动物生命的观点来看，这百分之零点五的水汽具有至高无上的重要性；而就温度与气候而言，我毫不犹豫地断言：它比大气中其余的全部成分加在一起还要紧要。
 
-“从太阳来到地球的热波，温暖着土壤，再从土壤返回，散逸穿过大气进入太空；热波在穿过空气的途中，会遇上氧原子、氮原子和水汽分子。这些分子散布得极为稀薄（因为它们只占据其余分子所占空间的百分之一），人们或许会由此推断：热量的滞留与其说归功于水汽，不如说归功于氮和氧。的确，若只考虑原子，则一个水汽原子对应着两百个氧原子和氮原子。然而，这一个原子保存辐射热的能力、它的有效威力，却是那两百个原子的八十倍；因此，一个水汽分子在吸收和辐射热量方面的效力，是干燥空气分子的 16,000 倍——因为这两种性质是互成比例的。
+「但是，诸位先生，从植物和动物生命的观点来看，这百分之零点五的水汽具有至高无上的重要性；而就温度与气候而言，我毫不犹豫地断言：它比大气中其余的全部成分加在一起还要紧要。
 
-“大幅减少这些看不见的水汽分子的数目，就等于立即使地球变得不宜居住，纵然它还有氧气；连赤道和热带地区也将骤然失去热量，被判处高山之巅那种终年积雪封冻的严寒：代替繁茂的草木、花卉与果实、鸟雀与巢窠、海中和陆上熙攘不息的生命的，代替潺潺的溪涧与清澈的河流、湖泊与海洋的，将只有茫茫荒漠中的冰雪——而当我说*我们*的时候，诸位明白，我们是当不了多久见证人的，因为血液将冻僵在我们的静脉和动脉里，每一颗人的心脏很快就会停止跳动。这就是取消这百分之零点五的水汽的后果——它弥散在大气之中，像温室一样仁慈地庇护着、保存着一切陆地生命。
+「从太阳来到地球的热波，温暖着土壤，再从土壤返回，散逸穿过大气进入太空；热波在穿过空气的途中，会遇上氧原子、氮原子和水汽分子。这些分子散布得极为稀薄（因为它们只占据其余分子所占空间的百分之一），人们或许会由此推断：热量的滞留与其说归功于水汽，不如说归功于氮和氧。的确，若只考虑原子，则一个水汽原子对应着两百个氧原子和氮原子。然而，这一个原子保存辐射热的能力、它的有效威力，却是那两百个原子的八十倍；因此，一个水汽分子在吸收和辐射热量方面的效力，是干燥空气分子的 16,000 倍——因为这两种性质是互成比例的。
+
+「大幅减少这些看不见的水汽分子的数目，就等于立即使地球变得不宜居住，纵然它还有氧气；连赤道和热带地区也将骤然失去热量，被判处高山之巅那种终年积雪封冻的严寒：代替繁茂的草木、花卉与果实、鸟雀与巢窠、海中和陆上熙攘不息的生命的，代替潺潺的溪涧与清澈的河流、湖泊与海洋的，将只有茫茫荒漠中的冰雪——而当我说*我们*的时候，诸位明白，我们是当不了多久见证人的，因为血液将冻僵在我们的静脉和动脉里，每一颗人的心脏很快就会停止跳动。这就是取消这百分之零点五的水汽的后果——它弥散在大气之中，像温室一样仁慈地庇护着、保存着一切陆地生命。
 
 ===Original===
 “The principles of thermodynamics prove that the temperature of space is 273° below zero. And this, gentlemen, is the more than glacial cold in which our planet will sleep when it shall have lost this airy garment in whose sheltering warmth it is today enwrapped. Such is the fate with which the gradual loss of the Earth’s water threatens the world, and this death by cold will be inevitably ours, if our earthly sojourn is long enough.
@@ -928,9 +977,10 @@ This new declaration, this announcement of a third hypothesis, produced in the a
 “This end is all the more certain, because not only the aqueous vapor is diminishing, but also the oxygen and nitrogen, in brief, the entire atmosphere. Little by little the oxygen becomes fixed in the various oxides which are constantly forming on the Earth’s surface; this is the case also with the nitrogen, which disappears in the soil and vegetation, never wholly regaining a gaseous state; and the atmosphere penetrates by its weight into the land and sea, descending into subterranean depths. Little by little, from century to century, it grows less. Once, as for example in the early primary period, it was of vast extent; the Earth was almost wholly covered by water, only the first granite upheaval broke the surface of the universal ocean, and the atmosphere was saturated with a quantity of aqueous vapor immeasurably greater than that it now holds. This is the explanation of the high temperature of those bygone days, when the tropical plants of our time, the tree ferns, such as the calamites, the equisetaceae, the sigillaria and the lepidodendrons flourished as luxuriously at the poles as at the equator. Today, both the atmosphere and aqueous vapor have considerably diminished in amount. In the future they are destined to disappear. Jupiter, which is still in its primary period, possesses an immense atmosphere full of vapors. The Moon does not appear to have any at all, so that the temperature is always below the freezing point, even in the sunlight, and the atmosphere of Mars is sensibly rarer than ours.
 
 ===Chinese===
-“热力学的原理证明，太空的温度是零下 273 度。而这，诸位先生，便是我们的行星失去这件轻盈的外衣——它今日正裹在这件外衣的温暖庇护之中——之后，将沉睡于其间的、比冰川更甚的严寒。这就是地球逐渐失水给这个世界带来的威胁；而这场冷死的结局，只要我们在尘世的居留足够长久，便注定是我们的。
 
-“这个结局更是必定无疑的，因为不仅水汽在减少，氧和氮也在减少——简而言之，整个大气都在减少。氧一点一点地固定在不断生成于地表的各种氧化物里；氮也是如此，它消失在土壤和植被之中，再也不能完全恢复气态；大气又凭自身的重量渗入陆地和海洋，沉入地下的深处。一个世纪又一个世纪，它渐渐变得稀薄。从前，例如在古生代早期，它曾有过浩瀚的范围；那时地球几乎全部被水覆盖，只有最早的花岗岩隆起才冲破了普遍海洋的水面，而大气中饱含的水汽量，比它今天所容纳的不知要大多少倍。这便解释了远古岁月的高温：我们时代的热带植物、树蕨，如芦木、木贼、封印木和鳞木，当年在两极与在赤道一样繁茂滋长。今天，大气和水汽都已大为减少。将来它们注定要消失。木星仍处于它的原始时期，拥有一片充满水汽的浩瀚大气。月球则似乎根本没有任何大气，因此温度总在冰点以下，即使在阳光之中；而火星的大气也明显比我们的稀薄。
+「热力学的原理证明，太空的温度是零下 273 度。而这，诸位先生，便是我们的行星失去这件轻盈的外衣——它今日正裹在这件外衣的温暖庇护之中——之后，将沉睡于其间的、比冰川更甚的严寒。这就是地球逐渐失水给这个世界带来的威胁；而这场冷死的结局，只要我们在尘世的居留足够长久，便注定是我们的。
+
+「这个结局更是必定无疑的，因为不仅水汽在减少，氧和氮也在减少——简而言之，整个大气都在减少。氧一点一点地固定在不断生成于地表的各种氧化物里；氮也是如此，它消失在土壤和植被之中，再也不能完全恢复气态；大气又凭自身的重量渗入陆地和海洋，沉入地下的深处。一个世纪又一个世纪，它渐渐变得稀薄。从前，例如在古生代早期，它曾有过浩瀚的范围；那时地球几乎全部被水覆盖，只有最早的花岗岩隆起才冲破了普遍海洋的水面，而大气中饱含的水汽量，比它今天所容纳的不知要大多少倍。这便解释了远古岁月的高温：我们时代的热带植物、树蕨，如芦木、木贼、封印木和鳞木，当年在两极与在赤道一样繁茂滋长。今天，大气和水汽都已大为减少。将来它们注定要消失。木星仍处于它的原始时期，拥有一片充满水汽的浩瀚大气。月球则似乎根本没有任何大气，因此温度总在冰点以下，即使在阳光之中；而火星的大气也明显比我们的稀薄。
 
 ===Original===
 “As to the time which must elapse before this reign of cold caused by the diminution of the aqueous atmosphere which surrounds the globe, I also would adopt the period of 10,000,000 years, as estimated by the speaker who preceded me. Such, ladies, are the stages of world-life which nature seems to have marked out, at least for the planetary system to which we belong. I conclude, therefore, that the fate of the Earth will be the same as that of the Moon, and that when it loses the airy garment which now guarantees it against the loss of the heat received from the Sun, it will perish with cold.”
@@ -940,11 +990,12 @@ At this point the chancellor of the Columbian academy, who had come that very da
 “Gentlemen,” he said, on reaching the desk, “in these two sessions we have had an admirable resumé of the curious theories which modern science is in a position to offer us, upon the various ways in which our world may come to an end. The burning of the atmosphere, or suffocation caused by the shock of the rapidly approaching comet; the submergence of the continents in the far future beneath the sea; the drying up of the Earth as a result of the gradual loss of its water; and finally, the freezing of our unhappy planet, grown old as the decaying and frozen moon. Here, if I mistake not, are five distinct possible ends.
 
 ===Chinese===
-“至于环绕地球的水汽大气减少之后、这场严寒的统治到来之前，还须经过多少时间，我也采纳我前面那位演讲人所估计的 10,000,000 年。女士们，自然为世界生命所标出的这些阶段，至少就我们所属的行星系而言，似乎便是如此。因此我断言：地球的命运将与月球相同；当它失去这件如今保证它不致散失太阳所赐热量的轻盈外衣时，它将冷毙。”
 
-这时，哥伦比亚科学院院长请求发言——他当天刚刚乘电动飞艇从波哥大赶来参加这场讨论。人们知道，他正好在赤道之上、一个极高的海拔处，建起了一座俯瞰整个行星的天文台，从那里可以同时望见两个天极；他为纪念一位毕生致力于传播这门心爱的科学、确立其伟大哲学意义的法国天文学家，给它命了名。他怀着显著的同情与关注受到了接待。
+「至于环绕地球的水汽大气减少之后、这场严寒的统治到来之前，还须经过多少时间，我也采纳我前面那位演讲人所估计的 10,000,000 年。女士们，自然为世界生命所标出的这些阶段，至少就我们所属的行星系而言，似乎便是如此。因此我断言：地球的命运将与月球相同；当它失去这件如今保证它不致散失太阳所赐热量的轻盈外衣时，它将冷毙。」
 
-“诸位先生，”他走到讲席前说道，“在这两次会议里，我们已经听了一篇令人赞叹的概述，说的是现代科学就我们这个世界可能走向终结的各种途径，所能向我们提出的种种奇妙理论：迅速逼近的彗星撞击所引起的大气燃烧或窒息；遥远未来中大陆在海面之下的沉没；地球因逐渐失水而干涸；最后，是我们这颗不幸行星的冰封，像那衰朽冻结的月亮一样老去。如果我没有弄错，这里共有五种各不相同的可能结局。
+这时，哥伦比亚科学院院长请求发言——他当天刚刚乘电动飞艇从波哥大赶来参加这场讨论。人们知道，他正好在赤道之上、一个极高的海拔处，建起了一座俯瞰整个行星的天文台，从那里可以同时望见两个天极；他为纪念一位毕生致力于传播这门心爱的科学、确立其伟大哲学意义的法国天文学家，给它命了名。他受到了全场极为友善而专注的欢迎。
+
+「诸位先生，」他走到讲席前说道，「在这两次会议里，我们已经听了一篇令人赞叹的概述，说的是现代科学就我们这个世界可能走向终结的各种途径，所能向我们提出的种种奇妙理论：迅速逼近的彗星撞击所引起的大气燃烧或窒息；遥远未来中大陆在海面之下的沉没；地球因逐渐失水而干涸；最后，是我们这颗不幸行星的冰封，像那衰朽冻结的月亮一样老去。如果我没有弄错，这里共有五种各不相同的可能结局。
 
 ===Original===
 “The director of the observatory has announced that he does not believe in the first two, and that in his opinion a collision with the comet will have only insignificant results. I agree with him in every respect, and I now wish to add, after listening attentively to the learned addresses of my distinguished colleagues, that I do not believe in the other three either.
@@ -954,11 +1005,12 @@ At this point the chancellor of the Columbian academy, who had come that very da
 “The Sun! Yes, here is the key to the whole problem.
 
 ===Chinese===
-“天文台台长已经宣布，他不相信前两种结局，并且依他的看法，与彗星相撞只会有微不足道的结果。我在每一点上都同意他的看法；现在，在认真聆听了各位杰出同僚的高论之后，我要补充一句：另外那三种，我也不相信。
 
-“女士们，”这位哥伦比亚天文学家接着说，“你们和我们一样清楚，没有什么事物是永恒的。在自然的怀抱里，一切都是变化。春天的蓓蕾绽成花朵，花朵又结成果实，世代前后相继，生命完成它的使命。同样，我们所居住的这个世界将有它的终结，正如它曾有它的开端；但是，无论是彗星、是水、还是水的匮乏，都不会成为它垂死挣扎的原因。在我看来，整个问题都系于一个词，就藏在我们优雅的同僚——物理学会会长——刚刚发表的那篇非常出色的演说的结束语里。
+「天文台台长已经宣布，他不相信前两种结局，并且依他的看法，与彗星相撞只会有微不足道的结果。我在每一点上都同意他的看法；现在，在认真聆听了各位杰出同僚的高论之后，我要补充一句：另外那三种，我也不相信。
 
-“太阳！是的，这便是整个问题的钥匙。
+「女士们，」这位哥伦比亚天文学家接着说，「你们和我们一样清楚，没有什么事物是永恒的。在自然的怀抱里，一切都是变化。春天的蓓蕾绽成花朵，花朵又结成果实，世代前后相继，生命完成它的使命。同样，我们所居住的这个世界将有它的终结，正如它曾有它的开端；但是，无论是彗星、是水、还是水的匮乏，都不会成为它垂死挣扎的原因。在我看来，整个问题都系于一个词，就藏在我们优雅的同僚——物理学会会长——刚刚发表的那篇非常出色的演说的结束语里。
+
+「太阳！是的，这便是整个问题的钥匙。
 
 ===Original===
 “Terrestrial life depends upon its rays. I say depends upon them﻿—life is a form of solar energy. It is the Sun which maintains water in a liquid state, and the atmosphere in a gaseous one; without it all would be solid and lifeless; it is the Sun which draws water from the sea, the lakes, the rivers, the moist soil; which forms the clouds and sets the air in motion; which produces rain and controls the fruitful circulation of the water; thanks to the solar light and heat, the plants assimilate the carbon contained in the carbonic acid of the atmosphere, and in separating the oxygen from the carbon and appropriating the latter the plant performs a great work; to this conversion of solar into vital energy, as well as to the shade of the thick-leaved trees, is due the freshness of the forests; the wood which blazes on our hearthstones does but render up to us its store of solar heat, and when we consume gas or coal today, we are only setting free the rays imprisoned millions of years ago in the forests of the primary age. Electricity itself is but a form of energy whose original source is the Sun. It is, then, the Sun which murmurs in the brook, which whispers in the wind, which moans in the tempest, which blossoms in the rose, which trills in the throat of the nightingale, which gleams in the lightning, which thunders in the storm, which sings or wails in the vast symphony of nature.
@@ -968,11 +1020,12 @@ At this point the chancellor of the Columbian academy, who had come that very da
 “The probable cause of the heat of the Sun is the condensation of the nebula in which this central body of our system had its origin. This conversion of mechanical energy must have produced 28,000,000 degrees centigrade. You know gentlemen, that a kilogram of coal, falling from an infinite distance to the Sun, would produce, by its impact, six thousand times more heat than by its combustion. At the present rate of radiation, this supply of heat accounts for the emission of thermal energy for a period of 22,000,000 years, and it is probable that the Sun has been burning far longer, for there is nothing to prove that the elements of the nebula were absolutely cold; on the contrary they themselves were originally a source of heat. The temperature of this great daystar does not seem to have fallen any; for its condensation is still going on, and it may make good the loss by radiation. Nevertheless, everything has an end. If at some future stage of condensation the Sun’s density should equal that of the Earth, this condensation would yield a fresh amount of heat sufficient to maintain for 17,000,000 years the same temperature which now sustains terrestrial life, and this period may be prolonged if we admit a diminution in the rate of radiation, a fall of meteorites, or a further condensation resulting in a density greater than that of the Earth. But, however far we put off the end, it must come at last. The suns which are extinguished in the heavens, offer so many examples of the fate reserved for our own luminary; and in certain years such tokens of death are numerous.
 
 ===Chinese===
-“陆地生命依赖它的光线。我说依赖——生命本身就是太阳能的一种形式。是太阳使水保持液态、使大气保持气态；没有它，一切都将是固体，了无生机；是太阳从海洋、湖泊、河流和湿润的土壤中汲取水分，形成云朵，推动空气；是它降下雨来，支配着水的有益循环；多亏了太阳的光和热，植物才能同化大气碳酸中的碳，而在把氧从碳里分离出来、把碳据为己有的时候，植物完成了一项伟大的工程；森林的清新，正有赖于太阳能向生命能量的这种转化，也有赖于阔叶树木的荫蔽；在我们炉床上熊熊燃烧的木柴，不过是把它储存的太阳热归还给我们；今天我们燃烧煤气或煤炭时，我们不过是释放出千百万年前囚禁在古生代森林里的光线。就连电本身，也不过是一种能量形式，其最初的源泉就是太阳。是太阳在溪流中低语，在风中絮语，在风暴中呻吟，在玫瑰中绽放，在夜莺的喉头啭鸣，在闪电中闪耀，在雷暴中轰鸣，在自然的宏大交响中歌唱或悲叹。
 
-“就这样，太阳的热化作了气流与水流，化作了气体和蒸汽的膨胀力，化作了电，化作了树木、花朵、果实和肌肉的能量。只要这颗辉煌的恒星供给我们足够的热量，世界与生命的延续便有了保障。
+「陆地生命依赖它的光线。我说依赖——生命本身就是太阳能的一种形式。是太阳使水保持液态、使大气保持气态；没有它，一切都将是固体，了无生机；是太阳从海洋、湖泊、河流和湿润的土壤中汲取水分，形成云朵，推动空气；是它降下雨来，支配着水的有益循环；多亏了太阳的光和热，植物才能同化大气碳酸中的碳，而在把氧从碳里分离出来、把碳据为己有的时候，植物完成了一项伟大的工程；森林的清新，正有赖于太阳能向生命能量的这种转化，也有赖于阔叶树木的荫蔽；在我们炉床上熊熊燃烧的木柴，不过是把它储存的太阳热归还给我们；今天我们燃烧煤气或煤炭时，我们不过是释放出千百万年前囚禁在古生代森林里的光线。就连电本身，也不过是一种能量形式，其最初的源泉就是太阳。是太阳在溪流中低语，在风中絮语，在风暴中呻吟，在玫瑰中绽放，在夜莺的喉头啭鸣，在闪电中闪耀，在雷暴中轰鸣，在自然的宏大交响中歌唱或悲叹。
 
-“太阳热量的可能来源，是我们这个系统的中心天体由之生成的那团星云的凝聚。这一机械能的转化，必定产生过 28,000,000 摄氏度。诸位先生，你们都知道，一公斤煤从无穷远处落到太阳上，其撞击所产生的热，将是它燃烧放热的六千倍。按目前的辐射速率，这份热量足以维持 22,000,000 年的热能发射；而太阳很可能已经燃烧了远比这更长的时间，因为没有任何证据表明那星云的各个元素是绝对冰冷的；相反，它们本身就是最初的热源。这颗伟大昼星的温度似乎丝毫没有下降；因为它的凝聚仍在继续，尽可以弥补辐射造成的损耗。尽管如此，凡事都有尽头。倘若在凝聚的某个未来阶段，太阳的密度达到了与地球相等的程度，这次凝聚还将放出一批新的热量，足以把如今维持着陆地上生命的这个温度再保持 17,000,000 年；如果我们承认辐射速率有所降低、承认陨星的坠落、或承认导致密度超过地球的进一步凝聚，这个期限还可以延长。但是，无论我们把终点推到多远，它终究有一天要来。天上那些熄灭了的太阳，便是一个个例证，昭示着为我们自己这颗光体预备的命运；在某些年份，这样的死亡标记为数众多。
+「就这样，太阳的热化作了气流与水流，化作了气体和蒸汽的膨胀力，化作了电，化作了树木、花朵、果实和肌肉的能量。只要这颗辉煌的恒星供给我们足够的热量，世界与生命的延续便有了保障。
+
+「太阳热量的可能来源，是我们这个系统的中心天体由之生成的那团星云的凝聚。这一机械能的转化，必定产生过 28,000,000 摄氏度。诸位先生，你们都知道，一公斤煤从无穷远处落到太阳上，其撞击所产生的热，将是它燃烧放热的六千倍。按目前的辐射速率，这份热量足以维持 22,000,000 年的热能发射；而太阳很可能已经燃烧了远比这更长的时间，因为没有任何证据表明那星云的各个元素是绝对冰冷的；相反，它们本身就是最初的热源。这颗伟大昼星的温度似乎丝毫没有下降；因为它的凝聚仍在继续，尽可以弥补辐射造成的损耗。尽管如此，凡事都有尽头。倘若在凝聚的某个未来阶段，太阳的密度达到了与地球相等的程度，这次凝聚还将放出一批新的热量，足以把如今维持着陆地上生命的这个温度再保持 17,000,000 年；如果我们承认辐射速率有所降低、承认陨星的坠落、或承认导致密度超过地球的进一步凝聚，这个期限还可以延长。但是，无论我们把终点推到多远，它终究有一天要来。天上那些熄灭了的太阳，便是一个个例证，昭示着为我们自己这颗光体预备的命运；在某些年份，这样的死亡标记为数众多。
 
 ===Original===
 “But in that long period of seventeen or twenty million years, or more, who can say what the marvellous power of adaptation, which physiology and paleontology have revealed in every variety of animal and vegetable life, may not do for humanity, leading it, step by step, to a state of physical and intellectual perfection as far above ours, as ours is above that of the iguanodon, the stegosaurus and the compsognathus? Who can say that our fossil remains will not appear to our successors as monstrous as those of the dinosaurus? Perhaps the stability of temperature of that future time may make it seem doubtful whether any really intelligent race could have existed in an epoch subjected, as ours is, to such erratic variations of temperature, to the capricious changes of weather which characterize our seasons. And, who knows if before that time some immense cataclysm, some general change may not bury the past in new geological strata and inaugurate new periods, quinquennial, sexennial, differing totally from the preceding ones?
@@ -982,11 +1035,12 @@ At this point the chancellor of the Columbian academy, who had come that very da
 “If the oceans still exist they will be frozen ones, no evaporation will form clouds, no rain will fall, no stream will flow. Perhaps, as has been observed in the case of stars on the eve of extinction, some last flare of the expiring torch, some accidental development of heat, due to the falling in of the Sun’s crust, will give us back for a while the old-time sun, but this will only be the precursor of the end; and the Earth, a dark ball, a frozen tomb, will continue to revolve about the black sun, travelling through an endless night and hurrying away with all the solar system into the abyss of space. *It is to the extinction of the Sun that the Earth will owe its death, twenty, perhaps forty million years hence.*”
 
 ===Chinese===
-“但是，在这漫长的一千七百万年、两千万年乃至更久的岁月里，谁能说清，生理学和古生物学在动植物生命的一切变种中所揭示的那种惊人的适应能力，不会为人类建功——一步一步地引导它，达到一个在体魄和智慧上都远高于我们的完美境界，正如我们高于禽龙、剑龙和美颌龙那样？谁能说，我们的遗骸在我们的后继者眼中，不会显得像恐龙的遗骸在我们眼中那样怪异？也许，那个未来时代温度的恒定，反倒会使人起疑：在一个像我们这样受温度的剧烈波动、受四季特有的多变天气支配的时代，究竟能不能存在真正有智慧的种族。再者，谁知道在那之前，会不会有某场巨大的灾变、某种全面的变动，把过去埋进新的地质地层，开创出与先前的一切全然不同的新纪元——五年一周、六年一周的纪元呢？
 
-“有一件事是确定无疑的：太阳终将失去它的热；它正在凝聚、收缩，它的流动性正在降低。总有一天，如今供养着光球层、使中心质量成为辐射能蓄水池的那场循环，将受到阻碍而迟滞下来。热与光的辐射将随之减弱，植物与动物的生命将越来越局限于地球的赤道地带。当这场循环停止之时，辉煌的光球将被一层不透明的暗壳取代，一切发光的辐射都将被它阻断。太阳将变成一个暗红的球，随后变成黑球，黑夜将永无尽头。只靠反射发光的月亮，将不再照亮这孤独的夜。我们的行星将只能接受星光的照耀。太阳热既已消逝，大气将归于静止，一种绝对的平静将君临一切，没有任何一丝气息来打破它。
+「但是，在这漫长的一千七百万年、两千万年乃至更久的岁月里，谁能说清，生理学和古生物学在动植物生命的一切变种中所揭示的那种惊人的适应能力，不会为人类建功——一步一步地引导它，达到一个在体魄和智慧上都远高于我们的完美境界，正如我们高于禽龙、剑龙和美颌龙那样？谁能说，我们的遗骸在我们的后继者眼中，不会显得像恐龙的遗骸在我们眼中那样怪异？也许，那个未来时代温度的恒定，反倒会使人起疑：在一个像我们这样受温度的剧烈波动、受四季特有的多变天气支配的时代，究竟能不能存在真正有智慧的种族。再者，谁知道在那之前，会不会有某场巨大的灾变、某种全面的变动，把过去埋进新的地质地层，开创出与先前的一切全然不同的新纪元——五年一周、六年一周的纪元呢？
 
-“倘若海洋依然存在，它们也将是冻结的海洋；不会再有蒸发形成云，不会再有雨水落下，不会再有溪流奔流。也许，正如在濒临熄灭的恒星上观测到的那样，垂灭火炬的最后一点回光、太阳外壳塌陷所造成的某种意外的热，会让我们重见片刻昔日的太阳；但这只能是终结的先声；而地球，一颗黑暗的球、一座冰封的坟墓，将继续绕着那黑色的太阳旋转，穿行于无尽的长夜，携着整个太阳系匆匆遁入太空的深渊。*地球之死，将由太阳的熄灭而来——在两千万年、或许四千万年之后。*”
+「有一件事是确定无疑的：太阳终将失去它的热；它正在凝聚、收缩，它的流动性正在降低。总有一天，如今供养着光球层、使中心质量成为辐射能蓄水池的那场循环，将受到阻碍而迟滞下来。热与光的辐射将随之减弱，植物与动物的生命将越来越局限于地球的赤道地带。当这场循环停止之时，辉煌的光球将被一层不透明的暗壳取代，一切发光的辐射都将被它阻断。太阳将变成一个暗红的球，随后变成黑球，黑夜将永无尽头。只靠反射发光的月亮，将不再照亮这孤独的夜。我们的行星将只能接受星光的照耀。太阳热既已消逝，大气将归于静止，一种绝对的平静将君临一切，没有任何一丝气息来打破它。
+
+「倘若海洋依然存在，它们也将是冻结的海洋；不会再有蒸发形成云，不会再有雨水落下，不会再有溪流奔流。也许，正如在濒临熄灭的恒星上观测到的那样，垂灭火炬的最后一点回光、太阳外壳塌陷所造成的某种意外的热，会让我们重见片刻昔日的太阳；但这只能是终结的先声；而地球，一颗黑暗的球、一座冰封的坟墓，将继续绕着那黑色的太阳旋转，穿行于无尽的长夜，携着整个太阳系匆匆遁入太空的深渊。*地球之死，将由太阳的熄灭而来——在两千万年、或许四千万年之后。*」
 
 ===Original===
 The speaker ceased, and was about to leave the platform, when the director of the academy of fine arts begged to be heard:
@@ -998,13 +1052,14 @@ The speaker ceased, and was about to leave the platform, when the director of th
 “If the Sun did not evaporate the sea water there would be no clouds, and but for the Sun there would be no wind. For the formation of glaciers a sun is necessary, to vaporize the water and to transport it in clouds and then to condense it. Every kilogram of vapor formed represents a quantity of solar heat sufficient to raise five kilograms of cast-iron to its fusing point (110°). By lessening the intensity of the Sun’s action we exhaust the glacier supply.
 
 ===Chinese===
+
 演讲人停了下来，正要离开讲台，美术学院院长请求发言：
 
-“诸位先生，”他在自己的座位上说道，“如果我没有理解错，世界的终结无论如何都将由严寒而来，而且只在几百万年之后。那么，倘若一位画家想要描绘最后的日子，他就应当给地球裹上冰雪，覆满骸骨。”
+「诸位先生，」他在自己的座位上说道，「如果我没有理解错，世界的终结无论如何都将由严寒而来，而且只在几百万年之后。那么，倘若一位画家想要描绘最后的日子，他就应当给地球裹上冰雪，覆满骸骨。」
 
-“不完全是这样，”那位哥伦比亚院长回答说。“产生冰川的不是寒冷——而是*热*。
+「不完全是这样，」那位哥伦比亚院长回答说。「产生冰川的不是寒冷——而是*热*。
 
-“太阳若不蒸发海水，就不会有云；若没有太阳，就不会有风。冰川的生成需要一颗太阳，来把水汽化，以云的形式运送它，再使它凝结。每形成一公斤水汽，所代表的太阳热量，就足以把五公斤铸铁加热到熔点（110 度）。减弱太阳作用的强度，我们就耗尽了冰川的补给。
+「太阳若不蒸发海水，就不会有云；若没有太阳，就不会有风。冰川的生成需要一颗太阳，来把水汽化，以云的形式运送它，再使它凝结。每形成一公斤水汽，所代表的太阳热量，就足以把五公斤铸铁加热到熔点（110 度）。减弱太阳作用的强度，我们就耗尽了冰川的补给。
 
 ===Original===
 “So that it is not the snow, nor the glaciers which will cover the Earth, but the frozen remnant of the sea. For a long time previously streams and rivers will have ceased to exist and every atmospheric current will have disappeared, unless indeed, before giving up the ghost, the Sun shall have passed through one of those spasms to which we referred a moment ago, shall have released the ice from sleep and have produced new clouds and aerial currents, reawakened the springs, the brooks and the rivers, and after this momentary but deceitful awakening, shall have fallen back again into lethargy. That day will have no morrow.”
@@ -1016,13 +1071,14 @@ Another voice, that of a celebrated electrician, was heard from the center of th
 “Setting aside a possible sinking of the continents into the central fire, brought about by an earthquake on a large scale, or some widespread dislocation of the Earth’s crust, it seems to me that, without any collision, a superior will might arrest our planet midway in its course and transform its motion into heat.”
 
 ===Chinese===
-“所以，覆盖地球的将不是雪，也不是冰川，而是大海冻结的残余。在此之前的很久，溪流和河流就将不复存在，每一股大气的气流都将消失——除非太阳在咽气之前，还要像我们方才提到的那样经历一次痉挛，把冰雪从沉睡中唤醒，造出新的云和新的气流，唤醒泉水、溪涧与河流；而在这短暂而骗人的苏醒之后，再度陷入沉睡。那一天将没有明天。”
+
+「所以，覆盖地球的将不是雪，也不是冰川，而是大海冻结的残余。在此之前的很久，溪流和河流就将不复存在，每一股大气的气流都将消失——除非太阳在咽气之前，还要像我们方才提到的那样经历一次痉挛，把冰雪从沉睡中唤醒，造出新的云和新的气流，唤醒泉水、溪涧与河流；而在这短暂而骗人的苏醒之后，再度陷入沉睡。那一天将没有明天。」
 
 另一个声音——一位著名电学家的声音——从半圆议事厅的中央传来。
 
-“所有这些冷死的理论，”他说，“都言之成理。可是，世界会不会死于火呢？这一层，大家只在谈到彗星的时候提起过。它也可能以别的方式发生。
+「所有这些冷死的理论，」他说，「都言之成理。可是，世界会不会死于火呢？这一层，大家只在谈到彗星的时候提起过。它也可能以别的方式发生。
 
-“撇开大陆可能因一场大规模地震、或地壳的普遍解体断裂而沉入中心之火不谈，在我看来，无需任何碰撞，一种更高的意志便可以让我们的行星在半路上停住，把它的运动转化为热。”
+「撇开大陆可能因一场大规模地震、或地壳的普遍解体断裂而沉入中心之火不谈，在我看来，无需任何碰撞，一种更高的意志便可以让我们的行星在半路上停住，把它的运动转化为热。」
 
 ===Original===
 “A will?” interrupted another voice. “But positive science does not admit the possibility of miracles in nature.”
@@ -1034,13 +1090,14 @@ Another voice, that of a celebrated electrician, was heard from the center of th
 “Gentlemen,” said the director of the Mont Blanc observatory, from his chair, “the Earth might perish by fire in still another manner. We have lately seen in the sky a temporary star which, in a few weeks, passed from the sixteenth to the fourth magnitude. This distant sun had suddenly become 50,000 times hotter and more luminous. If such a fate should overtake our sun, nothing living would be left upon our planet. It is probable, from the study of the spectrum of the light emitted by this burning star, that the cause of this sudden conflagration was the entrance of this sun and its system into some kind of nebula. Our own sun is travelling with a frightful velocity in the direction of the constellation of Hercules, and may very well some day encounter an obstacle of this nature.”
 
 ===Chinese===
-“意志？”另一个声音打断了他。“可是实证科学并不承认自然中存在奇迹的可能性。”
 
-“我也不承认，”电学家回答说，“当我说‘意志’的时候，我指的是一种理想的、看不见的力。请容我解释。
+「意志？」另一个声音打断了他。「可是实证科学并不承认自然中存在奇迹的可能性。」
 
-“地球正以每小时 106,000 公里、即每秒 29,460 米的速度飞过太空。倘若某颗恒星——无论是活跃的还是熄灭的——从太空中现身，与太阳一起，同我们这颗绕轴自转的行星构成某种电动力偶，像刹车一样作用于它——总而言之，倘若由于任何原因，地球在它的轨道上突然被刹住，它的机械能就会转化为分子运动，它的温度将骤然升高到足以使它整个化为气态的地步。
+「我也不承认，」电学家回答说，「当我说『意志』的时候，我指的是一种理想的、看不见的力。请容我解释。
 
-“诸位先生，”勃朗峰天文台台长在自己的座位上说道，“地球还可能以另一种方式死于火。我们近来在天上看到一颗新星（temporary star），几个星期之内，它便从第十六等升到了第四等。这颗遥远的太阳骤然变热、变亮了 50,000 倍。倘若这样的命运落到我们的太阳头上，我们的行星上将不会有任何活物剩下。从对这颗燃烧的恒星所发光谱的研究看来，这场骤然大火的起因，很可能是这颗太阳连同它的系统进入了某种星云。我们自己的太阳，正以骇人的速度朝武仙座方向运行，很可能有一天撞上这类性质的障碍物。
+「地球正以每小时 106,000 公里、即每秒 29,460 米的速度飞过太空。倘若某颗恒星——无论是活跃的还是熄灭的——从太空中现身，与太阳一起，同我们这颗绕轴自转的行星构成某种电动力偶，像刹车一样作用于它——总而言之，倘若由于任何原因，地球在它的轨道上突然被刹住，它的机械能就会转化为分子运动，它的温度将骤然升高到足以使它整个化为气态的地步。
+
+「诸位先生，」勃朗峰天文台台长在自己的座位上说道，「地球还可能以另一种方式死于火。我们近来在天上看到一颗新星（temporary star），几个星期之内，它便从第十六等升到了第四等。这颗遥远的太阳骤然变热、变亮了 50,000 倍。倘若这样的命运落到我们的太阳头上，我们的行星上将不会有任何活物剩下。从对这颗燃烧的恒星所发光谱的研究看来，这场骤然大火的起因，很可能是这颗太阳连同它的系统进入了某种星云。我们自己的太阳，正以骇人的速度朝武仙座方向运行，很可能有一天撞上这类性质的障碍物。」
 
 ===Original===
 “To resume,” continued the director of the Paris observatory, “after all we have just now heard, we see that our planet will be at a loss to choose among so many modes of death. I have as little fear now as before of any danger from the present comet. But it must be confessed that, solely from the point of view of the astronomer, this poor, wandering earth is exposed to more than one peril. The child born into this world, and destined to reach the age of maturity, may be compared to a person stationed at the entrance to a narrow street, one of those picturesque streets of the sixteenth century, lined with houses at whose every window is a marksman armed with a good weapon of the latest model. This person must traverse the entire length of the street, without being stricken down by the weapons levelled upon him at close range. Every disease which lies in wait and threatens us, is on hand: dentition, convulsion, croup, meningitis, measles, smallpox, typhoid fever, pneumonia, enteritis, brain fever, heart disease, consumption, diabetes, apoplexy, cholera, influenza, etc., etc., for we omit many, and our hearers will have no difficulty in supplementing this offhand enumeration. Will our unhappy traveller reach the end of the street safe and sound? If he does, it will only be to die, just the same.
@@ -1048,9 +1105,10 @@ Another voice, that of a celebrated electrician, was heard from the center of th
 “Thus our planet pursues its way along its heavenly path, with a speed of more than 100,000 kilometers per hour, and, at the same time, the Sun hurries it on, with all the planets, toward the constellation of Hercules. Recapitulating what has just been said, and allowing for what may have been omitted: it may meet a comet ten or twenty times larger than itself, composed of deleterious gases which would render the atmosphere irrespirable; it may encounter a swarm of uranolites, which would have upon it the effect of a charge of shot upon a meadow lark; it may meet in its path an invisible sun, much larger than itself, whose shock would reduce it to vapor; it may encounter a sun which would consume it in the twinkling of an eye, as a furnace would consume an apple thrown into it; it may be caught in a system of electric forces, which would act like a brake upon its eleven motions, and which would either melt it, or set it afire, like a platinum wire in a strong current; it may lose the oxygen which supports life; it may be blown up like the crust over a crater; it may collapse in some great earthquake; its dry land may disappear, in a second deluge, more universal than the first; it may, on the contrary, lose all its water, an element essential to its organic life; under the attraction of some passing body, it may be detached from the Sun and carried away into the cold of stellar space; it may part, not only with the last vestige of its internal heat, which long since has ceased to have any influence upon its surface, but also with the protecting envelope which maintains the temperature necessary to life; one of these days, when the Sun has grown dark and cold, it may be neither lighted, nor warmed, nor fertilized; on the other hand, it may be suddenly scorched by an outburst of heat, analogous to what has been observed in temporary stars; not to speak of many other sources of accidents and mortal peril, whose easy enumeration we leave to the geologists, paleontologists, meteorologists, physicists, chemists, biologists, physicians, botanists, and even to the veterinary surgeons, inasmuch as the arrival of an army of invisible microbes, if they be but deadly enough, or a well-established epidemic, would suffice to destroy the human race and the principal animal and vegetable species, without working the least harm to the planet itself, from a strictly astronomical point of view.”
 
 ===Chinese===
-“概括起来，”巴黎天文台台长接着说，“听了方才这一切之后，我们看到，我们的行星在这许多种死法面前，倒要为难于挑选了。我此刻对这颗彗星的危险，与先前一样毫不担心。但必须承认，单从天文学家的观点看，这颗可怜的、四处流浪的地球，所暴露的危险远不止一种。一个生到这世上、注定要活到成年的人，可以比作一个站在窄街街口的人——那是十六世纪那种风情别致的小街，两侧排列着房屋，每扇窗口都站着一名射手，端着一支最新式的好武器。这个人必须走过整条街的长度，而不被近距离瞄准他的武器击倒。每一种埋伏着、威胁我们的疾病都在恭候：出牙、惊厥、哮吼、脑膜炎、麻疹、天花、伤寒、肺炎、肠炎、脑炎、心脏病、痨病、糖尿病、中风、霍乱、流感，等等，等等——我们还略去了许多，听讲的诸位不难自行补全这份信口开来的清单。我们这位不幸的旅人能否安然无恙地走到街尾？就算走到了，也照样要死。
 
-“我们的行星就这样沿着它的天路前行，速度超过每小时 100,000 公里；与此同时，太阳又带着全部行星，催促它奔向武仙座。把方才所说的话归纳一下，再把可能遗漏的也计算在内：它可能遇上一颗比它大十倍二十倍的彗星，由有毒的气体构成，会使大气变得无法呼吸；它可能闯入一群陨石（uranolites）之中，那对它的效果，犹如一发霰弹打在一只草地鹨身上；它可能在路上遇到一颗看不见的、比它大得多的太阳，相撞的冲击会把它化为蒸汽；它可能遇上一颗太阳，眨眼之间把它烧尽，像炉子烧掉一只扔进炉膛的苹果；它可能陷入一个电力系统之中，像刹车一样刹住它的十一种运动，或者把它熔化，或者把它点燃，像强电流中的铂丝；它可能失去维持生命的氧；它可能像火山口上结的壳一样被炸上天；它可能在某场大地震中坍塌；它的旱地可能在第二场比第一场更普遍的洪水中消失；相反，它也可能失去它的全部的水——有机生命必不可少的元素；在某个过路天体的吸引之下，它可能脱离太阳，被带进恒星空间的严寒；它可能失去的，不仅有内部热量的最后残余——那早已不再对其表面产生任何影响——还有那层维持生命所需温度的保护罩；说不定哪一天，当太阳变得又暗又冷时，它将既得不到照耀，也得不到温暖，更得不到滋养；另一方面，它也可能被一场骤然而至的热爆发烤焦，类似我们在新星上观测到的那种；更不必说其他种种事故与致命的危险了——那些容易的枚举，就留给地质学家、古生物学家、气象学家、物理学家、化学家、生物学家、医生、植物学家，甚至留给兽医们吧——因为只要来上一支够致命的看不见的微生物大军，或者一场根基稳固的流行病，就足以毁灭人类和主要的动植物物种，而对行星本身——严格从天文学的观点看——却毫发无伤。
+「概括起来，」巴黎天文台台长接着说，「听了方才这一切之后，我们看到，我们的行星在这许多种死法面前，倒要为难于挑选了。我此刻对这颗彗星的危险，与先前一样毫不担心。但必须承认，单从天文学家的观点看，这颗可怜的、四处流浪的地球，所暴露的危险远不止一种。一个生到这世上、注定要活到成年的人，可以比作一个站在窄街街口的人——那是十六世纪那种风情别致的小街，两侧排列着房屋，每扇窗口都站着一名射手，端着一支最新式的好武器。这个人必须走过整条街的长度，而不被近距离瞄准他的武器击倒。每一种埋伏着、威胁我们的疾病都在恭候：出牙、惊厥、哮吼、脑膜炎、麻疹、天花、伤寒、肺炎、肠炎、脑炎、心脏病、痨病、糖尿病、中风、霍乱、流感，等等，等等——我们还略去了许多，听讲的诸位不难自行补全这份信口开来的清单。我们这位不幸的旅人能否安然无恙地走到街尾？就算走到了，也照样要死。
+
+「我们的行星就这样沿着它的天路前行，速度超过每小时 100,000 公里；与此同时，太阳又带着全部行星，催促它奔向武仙座。把方才所说的话归纳一下，再把可能遗漏的也计算在内：它可能遇上一颗比它大十倍二十倍的彗星，由有毒的气体构成，会使大气变得无法呼吸；它可能闯入一群陨石（uranolites）之中，那对它的效果，犹如一发霰弹打在一只草地鹨身上；它可能在路上遇到一颗看不见的、比它大得多的太阳，相撞的冲击会把它化为蒸汽；它可能遇上一颗太阳，眨眼之间把它烧尽，像炉子烧掉一只扔进炉膛的苹果；它可能陷入一个电力系统之中，像刹车一样刹住它的十一种运动，或者把它熔化，或者把它点燃，像强电流中的铂丝；它可能失去维持生命的氧；它可能像火山口上结的壳一样被炸上天；它可能在某场大地震中坍塌；它的旱地可能在第二场比第一场更普遍的洪水中消失；相反，它也可能失去它的全部的水——有机生命必不可少的元素；在某个过路天体的吸引之下，它可能脱离太阳，被带进恒星空间的严寒；它可能失去的，不仅有内部热量的最后残余——那早已不再对其表面产生任何影响——还有那层维持生命所需温度的保护罩；说不定哪一天，当太阳变得又暗又冷时，它将既得不到照耀，也得不到温暖，更得不到滋养；另一方面，它也可能被一场骤然而至的热爆发烤焦，类似我们在新星上观测到的那种；更不必说其他种种事故与致命的危险了——那些容易的枚举，就留给地质学家、古生物学家、气象学家、物理学家、化学家、生物学家、医生、植物学家，甚至留给兽医们吧——因为只要来上一支够致命的看不见的微生物大军，或者一场根基稳固的流行病，就足以毁灭人类和主要的动植物物种，而对行星本身——严格从天文学的观点看——却毫发无伤。」
 
 ===Original===
 Just as the speaker was uttering these last words, a voice, which seemed to come from a distance, fell, as it were, from the ceiling overhead. But a few words of explanation may here perhaps be desirable.
@@ -1070,9 +1128,10 @@ The voice from above said:
 The voice ceased amid general silence and consternation. There were, however, a few sceptics left, one of whom, editor of *La Libre Critique*, raising his monocle to his right eye, had risen from the reporters desk and had exclaimed in a penetrating voice:
 
 ===Chinese===
+
 头顶上那个声音说道：
 
-“火星赤道城的天文学家们警告地球的居民：彗星正以近乎火星轨道速度两倍的速度，直扑地球而来。机械运动将转化为热，热将转化为电能。可怕的磁暴。远离意大利。”
+「火星赤道城的天文学家们警告地球的居民：彗星正以近乎火星轨道速度两倍的速度，直扑地球而来。机械运动将转化为热，热将转化为电能。可怕的磁暴。远离意大利。」
 
 声音在一片寂静与惊愕之中停住了。不过，怀疑的人终究还剩下几个，其中一个——《自由评论报》（La Libre Critique）的主编——把单片眼镜举到右眼前，从记者席上站起身来，尖声喊道：
 
@@ -1086,9 +1145,10 @@ As this picture could only be seen by holding the head in a very fatiguing posit
 The photophonic message from the Martians was much longer and far more complicated. The astronomers on Mt. Gaurisankar had previously received several such, and had discovered that they were sent from a very important, intellectual and scientific center situated in the equatorial zone not far from Meridian bay. The last message, whose general meaning is given above, was the most important. The remainder of it had not been transmitted, as it was obscure and it was not certain that its exact meaning had been made out.
 
 ===Chinese===
-“恐怕学会这些可敬的博士们，是一场天大玩笑的受害者吧。谁也别想让我相信，火星的居民——姑且承认他们存在，也姑且承认他们真的给我们发来了警告——居然知道意大利这个名字。我很怀疑他们中间有谁听说过《恺撒战记》或者《教皇史》，何况——”
 
-这位正要乘兴发表一通有趣狂想的演说家，说到这里，被骤然关掉的电灯镇住了。除了天花板上那块发光的方板，全场陷入一片黑暗；那个声音又补了六个字：“这是火星发来的电文；”随即，可视电话的屏幕上出现了如下符号：
+「恐怕学会这些可敬的博士们，是一场天大玩笑的受害者吧。谁也别想让我相信，火星的居民——姑且承认他们存在，也姑且承认他们真的给我们发来了警告——居然知道意大利这个名字。我很怀疑他们中间有谁听说过《恺撒战记》或者《教皇史》，何况——」
+
+这位正要乘兴发表一通有趣狂想的演说家，说到这里，被骤然关掉的电灯镇住了。除了天花板上那块发光的方板，全场陷入一片黑暗；那个声音又补了一句：「这是火星发来的电文；」随即，可视电话的屏幕上出现了如下符号：
 
 由于这幅图像只有把头抬到一个非常吃力的姿势才能看到，主席按了按铃，一名助手走上前来，借助一台投影器和一面镜子，把这些符号图形转投到讲席后方墙面的幕布上，让人人都能从容不迫地观看和分析。它们的解释很容易；的确，再没有比这更简单的了。代表彗星的那个图形无需任何说明。箭头标示着彗星朝一个天体的运动；这个天体从火星上看去呈现位相，像恒星一样闪闪发光；这自然指的是地球，是火星人按他们所见的模样画出来的——他们的眼睛在一种比我们的环境亮度较低的介质中发育，多少更敏锐一些，能分辨出地球的位相，何况他们的大气更稀薄、更透明，看起来也就更加容易。（对我们来说，金星的位相恰恰处在可见性的极限上。）那双重圆球代表正望着凯撒海的火星——那是火星地理最典型的特征——并表明彗星的速度是轨道速度的两倍或略低一些，因为那条线并没有完全画到边缘。火焰表示运动转化为热；随后的极光和闪电，表示向电力与磁力的转化。最后，我们认出了意大利那只靴子——从火星上望得见的——那黑点标记着，按照他们的计算，彗星头部最危险的碎片之一所威胁的地点；而朝着罗盘四个基点方向放射出去的四支箭，似乎是在劝告人们撤离受威胁的地点。
 
@@ -1102,11 +1162,12 @@ The president rang his bell for order. He was about to sum up what had been said
 “The last despatch from Gaurisankar may well impress you. It seems clear that the inhabitants of Mars are farther advanced in science than ourselves, and this is not surprising, for they are a far older race and have had centuries innumerable in which to achieve this progress. Moreover, they may be much more highly organized than we are, they may possess better eyes, instruments of greater perfection, and intellectual faculties of a higher order. We observe, too, that their calculations, while in accord with ours as to the collision, are more precise, for they designate the very point which is to receive the greatest shock. The advice to flee from Italy should therefore be followed, and I shall at once telephone the Pope, who at this very moment is assembling the prelates of entire Christendom.
 
 ===Chinese===
+
 主席摇铃要求安静。他准备在宣布散会之前，把大家的发言归纳一下。
 
-“诸位先生，”他开口说道，“虽然已经过了午夜，但在我们分手之前，把这两次庄严会议中听到的内容总结一下，想必不无意义。
+「诸位先生，」他开口说道，「虽然已经过了午夜，但在我们分手之前，把这两次庄严会议中听到的内容总结一下，想必不无意义。
 
-“高里三卡山发来的最后一份电文，或许会给诸位留下深刻的印象。火星的居民在科学上显然比我们先进，这并不奇怪，因为他们是一个古老得多的种族，拥有无数个世纪来完成这样的进步。况且，他们的机体组织也许比我们完善得多，也许拥有更好的眼睛、更精良的仪器、更高等级的智力官能。我们还注意到，他们的计算虽然在碰撞这一点上与我们的推算一致，却更为精确，因为他们指明了将遭受最大冲击的那一个点。因此，远离意大利的忠告应当听从；我这就打电话给教皇——此刻他正在召集整个基督教世界的高级教士。
+「高里三卡山发来的最后一份电文，或许会给诸位留下深刻的印象。火星的居民在科学上显然比我们先进，这并不奇怪，因为他们是一个古老得多的种族，拥有无数个世纪来完成这样的进步。况且，他们的机体组织也许比我们完善得多，也许拥有更好的眼睛、更精良的仪器、更高等级的智力官能。我们还注意到，他们的计算虽然在碰撞这一点上与我们的推算一致，却更为精确，因为他们指明了将遭受最大冲击的那一个点。因此，远离意大利的忠告应当听从；我这就打电话给教皇——此刻他正在召集整个基督教世界的高级教士。
 
 ===Original===
 “So the comet will collide with the Earth, and no one can yet foresee the consequences. But in all probability the disturbance will be local and the world will not be destroyed. The carbonic-oxide is not likely to penetrate the respirable portions of the atmosphere, but there will be an enormous development of heat.
@@ -1116,11 +1177,12 @@ The president rang his bell for order. He was about to sum up what had been said
 “Let us then await the night of July 13﻿–﻿14 without despair. I advise those who can to pass these fête days in Chicago, or better still in San Francisco, Honolulu or Noumea. The transatlantic electric airships are so numerous and well managed that millions of travellers may make the journey before Saturday night.”
 
 ===Chinese===
-“所以，彗星将与地球相撞，而后果如何，尚无人能够预见。但极有可能，扰动将是局部性的，世界不会被毁灭。一氧化碳大概不会渗入大气中可供呼吸的部分，但将出现一场巨大的热爆发。
 
-“至于世界真正的终结，在今天允许我们预见此事的所有假说之中，最可能的是最后一个——哥伦比亚科学院那位博学的院长向我们解释的那个：行星的生命依赖于太阳；只要太阳还在发光，人类就是安全的，除非大气与水汽的减少在那之前先引来严寒的统治。前一种情形，我们面前还有两千万年的生命；后一种情形，就只有一千万年了。
+「所以，彗星将与地球相撞，而后果如何，尚无人能够预见。但极有可能，扰动将是局部性的，世界不会被毁灭。一氧化碳大概不会渗入大气中可供呼吸的部分，但将出现一场巨大的热爆发。
 
-“那么，让我们不必怀着绝望去等待 7 月 13 日至 14 日的夜晚吧。我建议有条件的人到芝加哥去度过这几个节日，或者更好一些，去旧金山、檀香山或努美阿。跨大西洋的电动飞艇数量众多、管理完善，数以百万计的旅客可以在星期六夜里之前完成这趟旅程。”
+「至于世界真正的终结，在今天允许我们预见此事的所有假说之中，最可能的是最后一个——哥伦比亚科学院那位博学的院长向我们解释的那个：行星的生命依赖于太阳；只要太阳还在发光，人类就是安全的，除非大气与水汽的减少在那之前先引来严寒的统治。前一种情形，我们面前还有两千万年的生命；后一种情形，就只有一千万年了。
+
+「那么，让我们不必怀着绝望去等待 7 月 13 日至 14 日的夜晚吧。我建议有条件的人到芝加哥去度过这几个节日，或者更好一些，去旧金山、檀香山或努美阿。跨大西洋的电动飞艇数量众多、管理完善，数以百万计的旅客可以在星期六夜里之前完成这趟旅程。」
 
 ### V / V
 
@@ -1132,11 +1194,12 @@ The council had been divided into a certain number of sections or committees, an
 The patriarch of Jerusalem, a man of great piety and profound faith, was the first to speak in Latin. “Venerable fathers,” he began, “I cannot do better than to open before you the Holy Gospel. Permit me to quote literally.” He then read the words of the evangelists3 describing the last days of the Earth, and went on:
 
 ===Chinese===
+
 当上述科学讨论正在巴黎进行之时，伦敦、芝加哥、圣彼得堡、横滨、墨尔本、纽约以及世界上所有的主要城市，也在召开性质相似的会议，千方百计地阐明那个普遍占据着人类心神的大问题。在牛津，改革宗召开了一次神学会议，会上对宗教传统和释经问题作了极为冗长的讨论。要在这里复述、哪怕只是概述所有这些会议的经过，都将是一件没完没了的工作；但我们不能不提到梵蒂冈的那一次——正如巴黎的法兰西学会会议从科学观点看最为重要一样，它从宗教观点看最为重要。
 
 这次会议分为若干分组或委员会，而当时屡屡被人讨论的世界末日问题，被提交给了其中一个委员会。我们在这里的职责，是尽可能准确地再现专门讨论这一问题的全体大会的面貌。
 
-耶路撒冷牧首（patriarch of Jerusalem）——一位极为虔诚、信仰深厚的人——第一个用拉丁语发言。“可敬的教父们，”他开口说，“我最好的做法，莫过于当着你们的面翻开神圣的福音书。请允许我逐字引用。”随后他朗读了福音书作者[3]描述地球最后日子的那些话，接着说道：
+耶路撒冷牧首（patriarch of Jerusalem）——一位极为虔诚、信仰深厚的人——第一个用拉丁语发言。「可敬的教父们，」他开口说，「我最好的做法，莫过于当着你们的面翻开神圣的福音书。请允许我逐字引用。」随后他朗读了福音书作者[3]描述地球最后日子的那些话，接着说道：
 
 ===Original===
 “These words are taken verbatim from the Gospels, and you know that on this point the evangelists are in perfect accord.
@@ -1146,11 +1209,12 @@ The patriarch of Jerusalem, a man of great piety and profound faith, was the fir
 Such was the beginning of the address of the patriarch of Jerusalem. His remarks were divided under three heads: First, the teachings of Christ; second, the traditions of the Church; third, the dogma of the resurrection of the body, and of the last judgment. Taking first the form of an historical statement, the address soon became a sort of sermon, of vast range; and when the orator, passing from St. Paul to Clement of Alexandria, Tertulian and Origen, reached the council of Nice and the dogma of universal resurrection, he was carried away by his subject in such a flight of eloquence as to move the heart of every prelate before him. Several, who had renounced the apostolic faith of the earlier centuries, felt themselves again under its spell. It must be said that the surroundings lent themselves marvellously to the occasion. The assembly took place in the Sistine chapel. The immense and imposing painting of Michelangelo, like a new apocalyptic heaven, was before every eye. The awful mingling of bodies, arms and legs, so forcibly and strangely foreshortened; Christ, the judge of the world; the damned borne struggling away by hideous devils; the dead issuing from their tombs; the skeletons returning to life and reclothing themselves with flesh; the frightful terror of humanity trembling in the presence of the wrath of God﻿—all seemed to give a vividness, a reality, to the magnificent periods of the patriarch’s oratory, and at times, in certain effects of light, one might almost hear the advancing trumpet sounding from heaven the call of judgment, and see between earth and sky the moving hosts of the resurrection.
 
 ===Chinese===
-“这些话是一字不差地从四福音书里摘引的；你们知道，在这一点上，各位福音书作者完全一致。
 
-“你们也知道，最可敬的教父们，最后那个大日子，在圣约翰的《启示录》里是用更加触目的语言描绘的。但圣经的每一句话你们都烂熟于心；面对这样博学的听众，再从人人挂在嘴边的段落摘引下去，在我看来即使不是不合时宜，至少也是多余。”
+「这些话是一字不差地从四福音书里摘引的；你们知道，在这一点上，各位福音书作者完全一致。
 
-耶路撒冷牧首的讲话就是这样开的头。他的论述分为三个部分：第一，基督的教训；第二，教会的传统；第三，肉身复活与最后审判的信条。这段讲话起初采取历史陈述的形式，很快便变成了一场包罗宏富的布道；当演讲人从圣保罗讲到亚历山大的克莱门特、德尔图良和奥利金，再讲到尼西亚公会议和普遍复活的信条时，他被自己的题目带到了那样一种雄辩的高飞之中，震动了面前每一位主教的心。有几位早已背弃了前几个世纪的使徒信仰，此刻又感到自己重新受到它的魔力支配。必须说，周围的环境为这个场合提供了绝妙的助力。大会在西斯廷礼拜堂举行。米开朗琪罗那幅宏大而摄人的壁画，如同一片新的启示录天空，悬在每个人的眼前。肢体、手臂与大腿骇人地交织，透视短缩得那样有力而奇特；基督，世界的审判者；被狰狞的魔鬼拖拽着挣扎而去的不信者；从坟墓中走出的死人；重新获得生命、重新披上血肉的骸骨；在上帝的震怒面前战栗的人类的可怕恐怖——这一切，似乎都给牧首雄辩中华丽的句段增添了生动与真实；在某些光线的效果之下，人们几乎能听见审判的号角从天上遥遥推进，看见天地之间复活大军的移动。
+「你们也知道，最可敬的教父们，最后那个大日子，在圣约翰的《启示录》里是用更加触目的语言描绘的。但圣经的每一句话你们都烂熟于心；面对这样博学的听众，再从人人挂在嘴边的段落摘引下去，在我看来即使不是不合时宜，至少也是多余。」
+
+耶路撒冷牧首的讲话就是这样开的头。他的论述分为三个部分：第一，基督的教训；第二，教会的传统；第三，肉身复活与最后审判的信条。这段讲话起初采取历史陈述的形式，很快便变成了一场包罗宏富的布道；当演讲人从圣保罗讲到亚历山大的克莱门特、德尔图良和奥利金，再讲到尼西亚公会议和普遍复活的信条时，他被自己的题目带到了那样一种雄辩的高飞之中，震动了面前每一位主教的心。有几位早已背弃了前几个世纪的使徒信仰，此刻又感到自己重新受到它的魔力支配。必须说，周围的环境为这个场合提供了绝妙的助力。大会在西斯廷礼拜堂举行。米开朗琪罗那幅宏大而摄人的壁画，如同一片新的启示录天空，悬在每个人的眼前。肢体、手臂与大腿骇人地交织，透视短缩得那样有力而奇特；基督，世界的审判者；被狰狞的魔鬼拖拽着、苦苦挣扎的被打入地狱者；从坟墓中走出的死人；重新获得生命、重新披上血肉的骸骨；在上帝的震怒面前战栗的人类的可怕恐怖——这一切，似乎都给牧首雄辩中华丽的句段增添了生动与真实；在某些光线的效果之下，人们几乎能听见审判的号角从天上遥遥推进，看见天地之间复活大军的移动。
 
 ===Original===
 Scarcely had the patriarch of Jerusalem finished his speech, when an independent bishop, one of the most ardent dissenters of the council, the learned Mayerstross, rushed to the tribune, and began to insist that nothing in the Gospel, or the traditions of the Church, should be taken literally.
@@ -1160,11 +1224,12 @@ Scarcely had the patriarch of Jerusalem finished his speech, when an independent
 “The body cannot be reconstituted, even by a miracle, so long as its molecules return to nature and are appropriated, successively, by so many beings﻿—human, animal and vegetable. We are formed of the dust of the dead, and, in the future, the molecules of oxygen, hydrogen, nitrogen, carbon, phosphorus, sulphur, or iron, which make up our flesh and our bones, will be incorporated in other human organisms. This change is perpetual, even during life. One human being dies every second; that is more than 86,000 each day, more than 30,000,000 each year, more than three milliards each century. In a hundred centuries﻿—not a long period in the history of a planet, the number of the resurrected would be three hundred milliards. If the human race lived but a 100,000 years﻿—and no one here is ignorant of the fact that geological and astronomical periods are estimated by millions of years﻿—there would be gathered before the judgment throne something like three thousand milliards of men, women and children. My estimate is a modest one, because I take no account of the secular increase in population. You may reply to me, that only the saved will rise! What, then, will become of the others? Two weights and two measures! Death and life! Night and day, good and evil! Divine injustice and goodwill, reigning together over creation! But, no, you will not accept such a solution. The eternal law is the same for all. Well! What will you do with these thousands of milliards? Show me the valley of Jehoshaphat vast enough to contain them. Will you spread them over the surface of the globe, do away with the oceans and the icefields of the poles, and cover the world with a forest of human bodies? So be it! And afterwards? What will become of this immense host? No, most holy fathers, our beliefs must not, cannot, be taken literally. Would that there were here no theologians with closed eyes, that look only within, but astronomers with open eyes, that look without.”
 
 ===Chinese===
+
 耶路撒冷牧首的话音刚落，一位独立的会督——会议上最激烈的异见者之一、博学的迈耶斯特罗斯（Mayerstross）——便冲上讲坛，开始力主福音书或教会传统中的任何内容都不应按字面理解。
 
-“字句叫人死，”他喊道，“精神叫人活！一切都服从进步与变化的法则。世界在运动。开明的基督徒再也不能承认肉身的复活了。所有这些形象，”他补充说，“只适合地下墓穴的时代。很久以来就没有人相信它们了。这样的观念与科学对立；而最可敬的教父们，你们和我一样清楚：我们必须与科学保持一致——科学早已不再像伽利略时代那样，作神学谦卑的婢女：*theologiae humilis ancilla*。”
+「字句叫人死，」他喊道，「精神叫人活！一切都服从进步与变化的法则。世界在运动。开明的基督徒再也不能承认肉身的复活了。所有这些形象，」他补充说，「只适合地下墓穴的时代。很久以来就没有人相信它们了。这样的观念与科学对立；而最可敬的教父们，你们和我一样清楚：我们必须与科学保持一致——科学早已不再像伽利略时代那样，作神学谦卑的婢女：*theologiae humilis ancilla*。」
 
-“肉身无法重新组成，纵有奇迹也不行，因为它的分子一回归自然，便会陆续被那么多的存在——人的、动物的、植物的——取用。我们由死者的尘埃构成；将来，构成我们血肉与骨骼的氧、氢、氮、碳、磷、硫或铁的分子，将被纳入别的人体。这种变化永不停歇，即使在活着的时候也是如此。每秒钟死去一个人；也就是说，每天超过 86,000 人，每年超过 30,000,000 人，每世纪超过三十亿人。一百个世纪——这在行星的历史上不算一段漫长的时期——复活者的数目就将是三千亿。倘若人类只存在 100,000 年——而这里没有人不知道，地质纪元和天文纪元都是以百万年来估算的——那么聚在审判宝座前的，就会有大约三万亿的男人、女人和儿童。我这个估计还是保守的，因为我没有把人口的长期增长计算在内。你们或许会回答我：只有得救的人才会复活！那么，其余的人怎么办？双重标准！死与生！夜与昼，善与恶！神圣的不公与善意，一同君临造物！不，你们不会接受这样的解决方案。永恒的法则对所有人一视同仁。好啊！你们拿这几万亿人怎么办？给我指出一个宽敞得容得下他们的约沙法谷。你们要把他们摊满地球的表面、取消海洋和两极的冰原、让世界覆盖上一片人体的森林吗？就算这样吧！然后呢？这支浩浩荡荡的大军将来会怎样？不，最神圣的教父们，我们的信仰不该、也不能按字面理解。但愿在这里的不是些闭着眼睛、只向内看的神学家，而是些睁着眼睛、向外看的天文学家。”
+「肉身无法重新组成，纵有奇迹也不行，因为它的分子一回归自然，便会陆续被那么多的存在——人的、动物的、植物的——取用。我们由死者的尘埃构成；将来，构成我们血肉与骨骼的氧、氢、氮、碳、磷、硫或铁的分子，将被纳入别的人体。这种变化永不停歇，即使在活着的时候也是如此。每秒钟死去一个人；也就是说，每天超过 86,000 人，每年超过 30,000,000 人，每世纪超过三十亿人。一百个世纪——这在行星的历史上不算一段漫长的时期——复活者的数目就将是三千亿。倘若人类只存在 100,000 年——而这里没有人不知道，地质纪元和天文纪元都是以百万年来估算的——那么聚在审判宝座前的，就会有大约三万亿的男人、女人和儿童。我这个估计还是保守的，因为我没有把人口的长期增长计算在内。你们或许会回答我：只有得救的人才会复活！那么，其余的人怎么办？双重标准！死与生！夜与昼，善与恶！神圣的不公与善意，一同君临造物！不，你们不会接受这样的解决方案。永恒的法则对所有人一视同仁。好啊！你们拿这几万亿人怎么办？给我指出一个宽敞得容得下他们的约沙法谷。你们要把他们摊满地球的表面、取消海洋和两极的冰原、让世界覆盖上一片人体的森林吗？就算这样吧！然后呢？这支浩浩荡荡的大军将来会怎样？不，最神圣的教父们，我们的信仰不该、也不能按字面理解。但愿在这里的不是些闭着眼睛、只向内看的神学家，而是些睁着眼睛、向外看的天文学家。」
 
 ===Original===
 These words had been uttered in the midst of an indescribable tumult; several times they wished to silence the Croatian bishop, gesticulating violently and denouncing him as schismatic; but the rules did not permit this, for the greatest liberty was allowed in the discussion. An Irish cardinal called down upon him the thunders of the Church, and spoke of excommunication and anathema; then, a distinguished prelate of the Gallican church, no less a person than the archbishop of Paris himself, ascended the rostrum and declared that the dogma of the resurrection of the dead might be discussed without incurring any canonical blame, and that it might be interpreted in entire harmony with reason and faith. According to him one might admit the dogma, and at the same time recognize the rational impossibility of a resurrection of the body!
@@ -1174,11 +1239,12 @@ These words had been uttered in the midst of an indescribable tumult; several ti
 “What is the principle of identity in a living body? Assuredly it does not consist in the complete and persistent identity of its *matter*. For in this continual change and renewal, which is the very essence of physiological life, the elements, which have belonged successively from infancy to old age to the same human being, would form a colossal body. In this torrent of life the elements pass and change ceaselessly; but the organism remains the same, notwithstanding the modifications in its size, its form and its constitution. Does the growing stem of the oak, hidden between its two cotyledons, cease to be the same plant when it has become a mighty oak? Is the embryo of the caterpillar, while yet in the egg, no longer the same insect when it becomes a caterpillar, and then a chrysalis, and then a butterfly? Is individuality lost as the child passes through manhood to old age? Assuredly not. But in the case of the oak, the butterfly, and the man, is there a single remaining molecule of those which constituted the growing stem of the oak, the egg of the caterpillar or the human embryo? What then is the principle which persists through all these changes? This principle is a reality, not a fiction. It is not the soul, for the plants have life, and yet no souls, in the meaning of the word as we use it. Nevertheless, it must be an imponderable agent. Does it survive the body? It is possible. St. Gregory of Nyssus believed so. If it remains united to the soul, it may be invoked to furnish it with a new body identical with that which death has destroyed, even though this body should not possess *a single molecule* which it possessed at any period of its terrestrial life, and this would be as truly our body as that which we had when five, fifteen, or thirty, or sixty years of age.
 
 ===Chinese===
+
 这些话是在难以形容的骚乱中说出来的；有好几次，人们想让这位手舞足蹈、被斥为分裂派的克罗地亚主教闭嘴；但议事规则不允许这样做，因为辩论享有最大的自由。一位爱尔兰红衣主教把教会的雷霆降到了他的头上，大谈绝罚与咒诅；随后，高卢教会一位显赫的高级教士——不是别人，正是巴黎大主教本人——登上讲坛，宣称死者复活的信条可以在不招致任何教会法谴责的情况下加以讨论，而且可以对它作出与理性和信仰完全调和的解释。照他的说法，人们尽可以承认这条信条，同时又承认肉身复活在理性上的不可能！
 
-“天使博士，”他谈到圣托马斯时说道，“主张每一个人的身体都会在复活之前先被火完全消解。（《神学大全》，第三卷。）我乐于随同卡尔梅特（论死者复活）承认：对造物主的全能来说，把散落的分子重新聚拢，使复活的身体不含一个不曾在此人可朽生命的某个时刻属于过它的分子，并不是不可能的。但这样的奇迹并非必需。圣托马斯本人已经表明（出处同前），这种完全的物质同一性，对于确立复活之身与被死亡毁坏之身的完全同一，绝非不可缺少。因此我也认为，字句应当让位于精神。”
+「天使博士，」他谈到圣托马斯时说道，「主张每一个人的身体都会在复活之前先被火完全消解。（《神学大全》，第三卷。）我乐于随同卡尔梅特（论死者复活）承认：对造物主的全能来说，把散落的分子重新聚拢，使复活的身体不含一个不曾在此人可朽生命的某个时刻属于过它的分子，并不是不可能的。但这样的奇迹并非必需。圣托马斯本人已经表明（出处同前），这种完全的物质同一性，对于确立复活之身与被死亡毁坏之身的完全同一，绝非不可缺少。因此我也认为，字句应当让位于精神。」
 
-“一个活体的同一性原则是什么？可以肯定，它不在于其*物质*完全而持续的同一。因为在这种持续的变化与更新之中——这恰恰是生理生命的本质——那些从婴儿到老年陆续属于同一个人的元素，会组成一个庞大的躯体。在这股生命的激流中，元素不断流过、不断改变；而机体始终是同一个机体，尽管它的大小、形态和构造发生了种种改变。橡树那棵藏在两片子叶之间的生长的嫩茎，长成一株参天橡树之后，就不再是同一株植物了吗？毛虫的胚胎，还在卵中的时候，变成毛虫、再变成蛹、再变成蝴蝶，就不再是同一只昆虫了吗？人从童年经过壮年走向老年，个性就丢失了吗？肯定没有。但是，就橡树、蝴蝶和人而言，那些曾构成橡树嫩茎、毛虫之卵或人类胚胎的分子，还剩下哪怕一个吗？那么，贯穿这一切变化而持存的原则是什么？这个原则是一种实在，不是一种虚构。它不是灵魂，因为植物有生命，却在我们使用这个词的意义上没有灵魂。然而，它必定是一种不可称量的能动本原。它能在死后继续存在吗？这是可能的。尼撒的格列高利就是这样相信的。如果它始终与灵魂相结合，便可以请它为灵魂提供一个与被死亡毁坏的身体同一的新身体，纵使这个身体不曾拥有其尘世生命任何时期具有过的*哪怕一个分子*；而这个身体，将和我们 5 岁、15 岁、30 岁或 60 岁时的身体一样，真正是我们自己的身体。”
+「一个活体的同一性原则是什么？可以肯定，它不在于其*物质*完全而持续的同一。因为在这种持续的变化与更新之中——这恰恰是生理生命的本质——那些从婴儿到老年陆续属于同一个人的元素，会组成一个庞大的躯体。在这股生命的激流中，元素不断流过、不断改变；而机体始终是同一个机体，尽管它的大小、形态和构造发生了种种改变。橡树那棵藏在两片子叶之间的生长的嫩茎，长成一株参天橡树之后，就不再是同一株植物了吗？毛虫的胚胎，还在卵中的时候，变成毛虫、再变成蛹、再变成蝴蝶，就不再是同一只昆虫了吗？人从童年经过壮年走向老年，个性就丢失了吗？肯定没有。但是，就橡树、蝴蝶和人而言，那些曾构成橡树嫩茎、毛虫之卵或人类胚胎的分子，还剩下哪怕一个吗？那么，贯穿这一切变化而持存的原则是什么？这个原则是一种实在，不是一种虚构。它不是灵魂，因为植物有生命，却在我们使用这个词的意义上没有灵魂。然而，它必定是一种不可称量的能动本原。它能在死后继续存在吗？这是可能的。尼撒的格列高利就是这样相信的。如果它始终与灵魂相结合，便可以请它为灵魂提供一个与被死亡毁坏的身体同一的新身体，纵使这个身体不曾拥有其尘世生命任何时期具有过的*哪怕一个分子*；而这个身体，将和我们 5 岁、15 岁、30 岁或 60 岁时的身体一样，真正是我们自己的身体。」
 
 ===Original===
 “Such a conception agrees perfectly with the expressions of holy writ, according to which it is certain that after a period of separation the soul will again take on the body forever.
@@ -1188,11 +1254,12 @@ These words had been uttered in the midst of an indescribable tumult; several ti
 “This effort to conciliate reason and faith,” interrupted the Croatian bishop, “is worthy of praise, but it seems to me more ingenious than probable. Are these bodies, bodies like our own? If they are perfect, incorruptible, fitted to their new conditions, they must not possess any organ for which there is no use. Why a mouth, if they do not eat? Why legs, if they do not walk? Why arms, if they do not work? One of the fathers of the early church, Origen, whose personal sacrifice is not forgotten, thought these bodies must be perfect spheres. That would be logical but not very beautiful or interesting.”
 
 ===Chinese===
-“这样一个概念，与圣书的说法完全吻合；按照圣书，可以确定：经过一段分离的时期之后，灵魂将重新接取身体，直到永远。
 
-“除了尼撒的格列高利，请容许我，最可敬的教父们，再引一位哲学家莱布尼茨；他持有这样的见解：生命的生理本原不可称量，但并非无形无体；灵魂始终与这个本原相结合，尽管与那可称量的、可见的身体相分离。我并不自命要接受或拒绝这个假说。我只是指出：它可以为复活的信条服务——每一个基督徒都应当坚信这条信条。”
+「这样一个概念，与圣书的说法完全吻合；按照圣书，可以确定：经过一段分离的时期之后，灵魂将重新接取身体，直到永远。
 
-“这种调和理性与信仰的努力，”克罗地亚主教插话道，“值得称道；但在我看来，机巧有余，可靠不足。这些身体，是像我们这样的身体吗？倘若它们是完美的、不会朽坏的、适配于新的处境的，它们就不该拥有任何用不着的器官。既然不吃，何必有嘴？既然不走，何必有腿？既然不劳作，何必有手臂？早期教会的一位教父，奥利金——他自我牺牲的事迹并未被人遗忘——认为这些身体必定是完美的球体。那样固然合乎逻辑，却不怎么美观，也不怎么有趣。”
+「除了尼撒的格列高利，请容许我，最可敬的教父们，再引一位哲学家莱布尼茨；他持有这样的见解：生命的生理本原不可称量，但并非无形无体；灵魂始终与这个本原相结合，尽管与那可称量的、可见的身体相分离。我并不自命要接受或拒绝这个假说。我只是指出：它可以为复活的信条服务——每一个基督徒都应当坚信这条信条。」
+
+「这种调和理性与信仰的努力，」克罗地亚主教插话道，「值得称道；但在我看来，机巧有余，可靠不足。这些身体，是像我们这样的身体吗？倘若它们是完美的、不会朽坏的、适配于新的处境的，它们就不该拥有任何用不着的器官。既然不吃，何必有嘴？既然不走，何必有腿？既然不劳作，何必有手臂？早期教会的一位教父，奥利金——他自我牺牲的事迹并未被人遗忘——认为这些身体必定是完美的球体。那样固然合乎逻辑，却不怎么美观，也不怎么有趣。」
 
 ===Original===
 “It is better to admit with St. Gregory of Nyssus and St. Augustin,” replied the archbishop, “that the resurrected body will have the human form, a transparent veil of the beauty of the soul.”
@@ -1202,9 +1269,10 @@ Thus was the modern theory of the Church on the resurrection of the body summed 
 The council had been held on Tuesday evening, that is to say on the day following the two meetings of the Institute, of which an account has been given above. The Pope had made public the advice of the president of the Institute to leave Italy on the fatal day, but no attention had been paid to it, partly because death is a deliverance for every believer, and partly because most theologians denied the existence even of inhabitants upon Mars.
 
 ===Chinese===
-“还是承认——随同尼撒的格列高利和圣奥古斯丁，”大主教回答说，“复活之身将具有人的形貌，是灵魂之美的一层透明的面纱，这样更好。”
 
-法兰西红衣主教对教会关于肉身复活的现代理论所作的概括便是如此。至于针对复活的地点、复活的人数、地球表面的不足、选民与被打入地狱者的最终居所等等提出的异议，则不可能达成任何一致的意见，因为那些矛盾无法调和。然而，人们得到的印象是：这些事情也应当按寓意来理解；神学家的天堂和地狱并不代表任何确定的处所，而毋宁代表灵魂的状态——幸福的状态或悲惨的状态；而生命，无论采取什么形式，都将在人居于无限空间的无数世界上延续下去。于是事情显得：在开明人士中间，基督教思想已经逐渐发生了转变，追随着天文学和其他科学的进步。
+「还是承认——随同尼撒的格列高利和圣奥古斯丁，」大主教回答说，「复活之身将具有人的形貌，是灵魂之美的一层透明的面纱，这样更好。」
+
+法兰西红衣主教对教会关于肉身复活的现代理论所作的概括便是如此。至于针对复活的地点、复活的人数、地球表面的不足、选民与被打入地狱者的最终居所等等提出的异议，则不可能达成任何一致的意见，因为那些矛盾无法调和。然而，人们得到的印象是：这些事情也应当按寓意来理解；神学家的天堂和地狱并不代表任何确定的处所，而毋宁代表灵魂的状态——幸福的状态或悲惨的状态；而生命，无论采取什么形式，都将在遍布无限空间的无数世界上延续下去。于是事情显得：在开明人士中间，基督教思想已经逐渐发生了转变，追随着天文学和其他科学的进步。
 
 这次会议是在星期二晚上举行的，也就是上文所述法兰西学会那两次会议的次日。教皇已经把学会主席关于在那个致命之日离开意大利的忠告公之于众，但没有人把它放在心上：一半因为死亡对每一个信徒而言是一种解脱，一半因为大多数神学家连火星上有居民这件事都不肯承认。
 
@@ -1264,7 +1332,8 @@ This tradition was perpetuated from year to year and from century to century, no
 But, as generation after generation passed, it became necessary to define again the widespread tradition, and about this time the idea of a millennium took form in the minds of commentators. There were many sects which believed that Christ would reign with the saints a thousand years before the day of judgment. St. Irenus, St. Papias, and St. Sulpicius Severus shared this belief, which acquired an exaggerated and sensual form in the minds of many, who looked forward to a day of general rejoicing for the elect and a reign of pleasure. St. Jerome and St. Augustine did much to discredit these views, but did not attack the central doctrine of a resurrection. Commentators on the Apocalypse continued to flourish through the somber night of the middle ages, and in the tenth century especially the belief gained ground that the year 1000 was to usher in the great change.
 
 ===Chinese===
-图尔主教圣格列高利（573 年）——法兰克人的第一位历史学家——是这样开始他的历史的：“由于我即将讲述诸王与敌国作战的事迹，我必须申明我的信仰。人们对世界末日心怀恐惧，正是这种恐惧促使我把已经过去的岁月记录下来，好让人确切知道自世界肇始以来，已经流逝了多少年。”
+
+图尔主教圣格列高利（573 年）——法兰克人的第一位历史学家——是这样开始他的历史的：「由于我即将讲述诸王与敌国作战的事迹，我必须申明我的信仰。人们对世界末日心怀恐惧，正是这种恐惧促使我把已经过去的岁月记录下来，好让人确切知道自世界肇始以来，已经流逝了多少年。」
 
 这一传统年复一年、世纪复一世纪地延续着，尽管自然界并不肯给它作证。每一场灾祸、地震、时疫、饥荒和洪水，每一种现象、日食、彗星、风暴、骤然的昏暗和狂飙，都被视为最后大灾的前兆和通报。信徒们像疾风中的落叶一样战栗着等待将临的审判；布道者们则成功地撩拨着这种深深植根于每颗心灵的忧惧。
 
@@ -1276,10 +1345,10 @@ This conviction of an approaching end of the world, if not universal, was at lea
 > “And when the thousand years are expired, Satan shall be loosed out of his prison, and shall go out to deceive the nations which are in the four quarters of the Earth﻿ ﻿… and another book was opened, which is the Book of Life﻿ ﻿… and the sea gave up the dead which were in it: and death and hell gave up the dead which were in them: and they were judged every man according to his works﻿ ﻿… and I saw a new heaven and a new earth.”
 
 ===Chinese===
-这种世界临近终结的信念，即使不算普遍，至少也非常广泛。那个时期的好几份特许状都以这句话开头：*Termino mundi appropinquante*——“世界末日临近”。虽有一些例外，但似乎很难不赞同历史学家们——尤其是米什莱、亨利·马丁、基佐和迪吕伊——关于这一信仰遍及整个基督教世界的意见。毫无疑问，无论是那时身为教皇西尔维斯特二世的法国修士热尔贝，还是法兰西国王罗贝尔，都没有让自己的生活受制于这种迷信；但它毕竟已经渗入了怯懦者的良心，许多布道正是以《启示录》的这段经文为题：
 
-> “那一千年完了，撒但必从监牢里被释放，出来要迷惑地上四方的列国……另有一卷展开，就是生命册……于是海交出其中的死人，死亡和阴间也交出其中的死人，他们都照各人所行的受审判……我又看见一个新天新地。”
+这种世界临近终结的信念，即使不算普遍，至少也非常广泛。那个时期的好几份特许状都以这句话开头：*Termino mundi appropinquante*——「世界末日临近」。虽有一些例外，但似乎很难不赞同历史学家们——尤其是米什莱、亨利·马丁、基佐和迪吕伊——关于这一信仰遍及整个基督教世界的意见。毫无疑问，无论是那时身为教皇西尔维斯特二世的法国修士热尔贝，还是法兰西国王罗贝尔，都没有让自己的生活受制于这种迷信；但它毕竟已经渗入了怯懦者的良心，许多布道正是以《启示录》的这段经文为题：
 
+> 「那一千年完了，撒但必从监牢里被释放，出来要迷惑地上四方的列国……另有一卷展开，就是生命册……于是海交出其中的死人，死亡和阴间也交出其中的死人，他们都照各人所行的受审判……我又看见一个新天新地。」
 
 ===Original===
 Bernard, a hermit of Thuringia, had taken these very words of Revelation as the text of his preaching, and in about the year 960 he publicly announced that the end of the world was at hand. He even fixed the fatal day itself, as that on which “The Annunciation” and Holy Friday should fall on the same day, a coincidence which really occurred in 992.
@@ -1289,11 +1358,12 @@ Druthmar, a monk of Corbie, prophesied the end of the world for the 24th of Marc
 From this epoch date many gifts to the Church. Lands and goods were given to the monasteries. Indeed, an authentic and very curious document is preserved, written in the year 1000 by a certain monk, Raoul Glaber, on whose first pages we find: “Satan will soon be unloosed, as prophesied by St. John, *the thousand years having been accomplished*. It is of these years that we are to speak.”
 
 ===Chinese===
-图林根的隐修士贝尔纳正是拿《启示录》里这些话作他布道的经文；约在公元 960 年，他公开宣布世界末日近在眼前。他甚至定下了那个致命的日子本身：即“圣母领报节”与神圣星期五落在同一天的那一天——这种巧合确实在 992 年出现过。
+
+图林根的隐修士贝尔纳正是拿《启示录》里这些话作他布道的经文；约在公元 960 年，他公开宣布世界末日近在眼前。他甚至定下了那个致命的日子本身：即「圣母领报节」与神圣星期五落在同一天的那一天——这种巧合确实在 992 年出现过。
 
 科尔比的修士德鲁特马尔预言，世界末日将在公元 1000 年 3 月 24 日来临。那天，许多城市的民众恐惧至极，纷纷躲进教堂，直到午夜还伏在圣徒的圣髑前，在那里等待最后的号角，渴望死在十字架的脚下。
 
-教会从这个时期起收到了大量馈赠。土地和财物被捐给修道院。确实，有一份真实而十分奇特的文件保存了下来，写于公元 1000 年，出自一位名叫拉乌尔·格拉贝尔的修士之手；在开头几页上我们看到：“撒但即将被释放，正如圣约翰所预言的，*一千年已经满了*。我们要讲的正是这些年头。”
+教会从这个时期起收到了大量馈赠。土地和财物被捐给修道院。确实，有一份真实而十分奇特的文件保存了下来，写于公元 1000 年，出自一位名叫拉乌尔·格拉贝尔的修士之手；在开头几页上我们看到：「撒但即将被释放，正如圣约翰所预言的，*一千年已经满了*。我们要讲的正是这些年头。」
 
 ===Original===
 The end of the tenth century and the beginning of the eleventh century was a truly strange and fearful period. From 980 to 1040 it seemed as if the angel of death had spread his wings over the world. Famine and pestilence desolated the length and breadth of Europe. There was in the first place the “*mal des ardents*,” the flesh of its victims decaying and falling from the bones, was consumed as by fire, and the members themselves were destroyed and fell away. Wretches thus afflicted thronged the roads leading to the shrines and besieged the churches, filling them with terrible odors, and dying before the relics of the saints. The fearful pest made more than forty thousand victims in Acquitania, and devastated the southern portions of France.
@@ -1303,9 +1373,10 @@ Then came famine, ravaging a large part of Christendom. Of the seventy-three yea
 This testimony is that of one who lived at the time and in many cases was an eye witness to what he relates. On every side people were perishing of hunger, and did not scruple to eat reptiles, unclean animals, and even human flesh. In the depths of the forest of Mâcon, in the vicinity of a church dedicated to St. John, a wretch had built a hut in which he strangled pilgrims and wayfarers. One day a traveller entering the hut with his wife to seek rest, saw in a corner the heads of men, women and children. Attempting to fly, they were prevented by their host. They succeeded, however, in escaping, and on reaching Mâcon, related what they had seen. Soldiers were sent to the bloody spot, where they counted forty-eight human heads. The murderer was dragged to the town and burned alive. The hut and the ashes of the funeral pile were seen by Raoul Glaber. So numerous were the corpses that burial was impossible, and disease followed close upon famine. Hordes of wolves preyed upon the unburied. Never before had such misery been known.
 
 ===Chinese===
-十世纪末和十一世纪初是一个真正离奇而可怕的时期。从 980 年到 1040 年，死亡天使仿佛张开翅膀笼罩了世界。饥荒和瘟疫蹂躏了欧洲各地。首先是“*mal des ardents*”（圣火病），患者的皮肉溃烂脱骨，像被火烧灼一般地消耗，肢体本身也毁坏脱落。身染此病的可怜人挤满了通往圣殿的道路，围住教堂，使里面充满可怕的恶臭，在圣徒的圣髑前死去。这可怕的疫病在阿基坦夺去了四万多人的生命，蹂躏了法兰西南部。
 
-接着是饥荒，蹂躏了基督教世界的大片土地。在 987 年至 1060 年之间的七十三年里，有四十八年是饥荒和瘟疫之年。910 年至 945 年间匈奴人的入侵，复活了阿提拉的恐怖；领地与行省之间的战争使土地惨遭荒废，再也无人耕种。一连三年，雨下个不停；播种和收割都不可能了。土地变得贫瘠，被人抛弃。“一‘缪伊’小麦的价钱，”拉乌尔·格拉贝尔写道，“涨到六十金苏；富人变得消瘦苍白；穷人啃嚼树根，许多人窘迫到吃人肉的地步。强者在大道上扑向弱者，把他们撕碎烤了吃。孩子们被一个鸡蛋或一点水果诱到僻巷里，在那里被吞食。饥饿的狂乱到了这步田地：牲畜比人还安全。饿极的孩子杀死父母，母亲以自己的孩子为盛宴。有人在图尔尼的市场上公开摆卖人肉，仿佛那是家常的食品。他不否认此事，被处以火刑。另一个人夜里去偷先前埋掉的人肉，也被活活烧死。”
+十世纪末和十一世纪初是一个真正离奇而可怕的时期。从 980 年到 1040 年，死亡天使仿佛张开翅膀笼罩了世界。饥荒和瘟疫蹂躏了欧洲各地。首先是「*mal des ardents*」（圣火病），患者的皮肉溃烂脱骨，像被火烧灼一般地消耗，肢体本身也毁坏脱落。身染此病的可怜人挤满了通往圣殿的道路，围住教堂，使里面充满可怕的恶臭，在圣徒的圣髑前死去。这可怕的疫病在阿基坦夺去了四万多人的生命，蹂躏了法兰西南部。
+
+接着是饥荒，蹂躏了基督教世界的大片土地。在 987 年至 1060 年之间的七十三年里，有四十八年是饥荒和瘟疫之年。910 年至 945 年间匈奴人的入侵，复活了阿提拉的恐怖；领地与行省之间的战争使土地惨遭荒废，再也无人耕种。一连三年，雨下个不停；播种和收割都不可能了。土地变得贫瘠，被人抛弃。「一『缪伊』小麦的价钱，」拉乌尔·格拉贝尔写道，「涨到六十金苏；富人变得消瘦苍白；穷人啃嚼树根，许多人窘迫到吃人肉的地步。强者在大道上扑向弱者，把他们撕碎烤了吃。孩子们被一个鸡蛋或一点水果诱到僻巷里，在那里被吞食。饥饿的狂乱到了这步田地：牲畜比人还安全。饿极的孩子杀死父母，母亲以自己的孩子为盛宴。有人在图尔尼的市场上公开摆卖人肉，仿佛那是家常的食品。他不否认此事，被处以火刑。另一个人夜里去偷先前埋掉的人肉，也被活活烧死。」
 
 这份证词出自一位亲历者之口，在许多情况下，他就是自己所述事件的目击者。四面八方都有人饿死，人们毫不迟疑地吃爬虫、不洁的动物，甚至人肉。在马孔森林深处、一座供奉圣约翰的教堂附近，有一个恶人盖了间小屋，在里面扼死朝圣者和过路人。一天，一个旅客带着妻子进屋歇脚，看见角落里堆着男人、女人和孩子的头颅。他们想逃，却被主人拦住；不过他们终究脱了身，一到马孔便讲述了所见的一切。士兵被派往那个血腥的地点，数出了四十八颗人头。凶手被拖进城，活活烧死。那间小屋和火刑堆的灰烬，拉乌尔·格拉贝尔都亲眼见过。尸体多得无法掩埋，瘟疫紧跟着饥荒而来。狼群大肆吞食那些无人埋葬的尸体。如此悲惨的境况前所未有。
 
@@ -1317,11 +1388,12 @@ It is not strange that the end of so miserable a world was both the hope and the
 The year 1000, however, passed like its predecessors, and the world continued to exist. Were the prophets wrong again, or did the thousand years of Christendom point to the year 1033? The world waited and hoped. In that very year occurred a total eclipse of the Sun; “The great source of light became saffron colored; gazing into each other’s faces men saw that they were pale as death; every object presented a livid appearance; stupor seized upon every heart and a general catastrophe was expected.” But the end of the world was not yet.
 
 ===Chinese===
-战争和劫掠是普遍的通则，但这些来自上天的天罚多少使人清醒了一些。主教们聚在一起，商定每周休战四天，从星期三夜晚到星期一早晨。这便是人所共知的“上帝的休战”。
+
+战争和劫掠是普遍的通则，但这些来自上天的天罚多少使人清醒了一些。主教们聚在一起，商定每周休战四天，从星期三夜晚到星期一早晨。这便是人所共知的「上帝的休战」。
 
 这样悲惨的一个世界，它的终结既是这个凄凉年代的希望，也是它的恐怖，这不足为怪。
 
-然而，公元 1000 年像之前的年份一样过去了，世界继续存在。是预言家们又错了呢，还是基督教的一千年指的是 1033 年？世界等待着，盼望着。就在那一年发生了一次日全食；“那伟大的光源变成了番红花色；人们面面相觑，看见彼此的脸苍白如死；每样东西都呈现一种青灰的颜色；惊愕攫住了每一颗心，人人以为大祸临头。”但世界末日还没有来。
+然而，公元 1000 年像之前的年份一样过去了，世界继续存在。是预言家们又错了呢，还是基督教的一千年指的是 1033 年？世界等待着，盼望着。就在那一年发生了一次日全食；「那伟大的光源变成了番红花色；人们面面相觑，看见彼此的脸苍白如死；每样东西都呈现一种青灰的颜色；惊愕攫住了每一颗心，人人以为大祸临头。」但世界末日还没有来。
 
 ===Original===
 It was to this critical period that we owe the construction of the magnificent cathedrals which have survived the ravages of time and excited the wonder of centuries. Immense wealth had been lavished upon the clergy, and their riches increased by donations and inheritance. A new era seemed to be at hand. “After the year 1000,” continues Raoul Glaber, “the holy basilicas throughout the world were entirely renovated, especially in Italy and Gaul, although for the most part they were in no need of repair. Christian nations vied with each other in the erection of magnificent churches. It seemed as if the entire world, animated by a common impulse, shook off the rags of the past to put on a new garment; and the faithful were not content to rebuild nearly all the episcopal churches, but also embellished the monasteries dedicated to the various saints, and even the chapels in the smaller villages.”
@@ -1331,7 +1403,8 @@ The somber year 1000 had followed the vanished centuries into the past, but thro
 But the idea that the world was to end was not confined to the Church. In the twelfth century astrologers terrified Europe by the announcement of a conjunction of all the planets in the constellation of the scales. This conjunction indeed, occurred, for on September 15th all the planets were found between the 180th and 190th degrees of longitude. But the end of the world did not come.
 
 ===Chinese===
-我们今天之所以能见到那些宏伟的大教堂——它们经受了时间的摧残，激起千秋万代的惊叹——正是拜这个危急时期所赐。巨大的财富被慷慨地赐给教士，他们的财富又因捐赠和继承而增长。一个新的时代似乎即将来临。“公元 1000 年之后，”拉乌尔·格拉贝尔接着写道，“世界各地的圣殿都被彻底翻修一新，尤其是在意大利和高卢，尽管它们大部分根本无需修缮。基督教国家争相建造宏伟的教堂。整个世界仿佛被一股共同的冲动推动着，抖落昔日的破衣，换上新装；信徒们不满足于把几乎所有的主教座堂都重建一遍，还装饰了奉献给各位圣徒的修道院，甚至小村庄里的礼拜堂。”
+
+我们今天之所以能见到那些宏伟的大教堂——它们经受了时间的摧残，激起千秋万代的惊叹——正是拜这个危急时期所赐。巨大的财富被慷慨地赐给教士，他们的财富又因捐赠和继承而增长。一个新的时代似乎即将来临。「公元 1000 年之后，」拉乌尔·格拉贝尔接着写道，「世界各地的圣殿都被彻底翻修一新，尤其是在意大利和高卢，尽管它们大部分根本无需修缮。基督教国家争相建造宏伟的教堂。整个世界仿佛被一股共同的冲动推动着，抖落昔日的破衣，换上新装；信徒们不满足于把几乎所有的主教座堂都重建一遍，还装饰了奉献给各位圣徒的修道院，甚至小村庄里的礼拜堂。」
 
 阴沉的公元 1000 年随着消逝的诸世纪走进了过去，但教会经历了怎样动荡的时局啊！教皇们沦为相互争斗的萨克森皇帝和拉齐奥诸侯手中的傀儡。整个基督教世界刀兵四起。危机过去了，但世界末日的问题依然存在；对这一可怕事件的信仰——虽然模糊不定——却因那种对魔鬼和奇事的深信不疑而愈加深厚，这种深信还将在民众心里延续好几个世纪。最后审判的终场戏被雕在每座大教堂的门楣上；走进教堂的圣所，人们便从大天使的天平下面经过，天平的左边，魔鬼和被打入地狱者的躯体在扭曲挣扎，被交给地狱的永火。
 
@@ -1345,11 +1418,12 @@ There were few sceptics. The grand chancellor of Charles V sought the advice of 
 In 1588 there was another astrological prediction, couched in apocalyptic language, as follows: “The eighth year following the fifteen hundred and eightieth anniversary of the birth of Christ will be a year of prodigies and terror. If in this terrible year the globe be not dissolved in dust, and the land and the sea be not destroyed, every kingdom will be overthrown and humanity will travail in pain.”
 
 ===Chinese===
-著名的炼金术士阿尔诺·德·维伦纽夫又把末日预言在 1335 年。1406 年，查理六世治下，6 月 16 日发生的一次日食引起了普遍的恐慌，乌尔苏拉会的朱弗纳尔记载了这件事：“看到人们躲进教堂，仿佛世界就要毁灭，真是一幅凄惨的景象。”1491 年，圣樊尚·费里耶写了一篇题为《论世界末日与灵性科学》的论文。他给基督教世界定的寿数，与《诗篇》的节数一样多，即 2,537 年。后来，一位德国占星家施托夫勒预言：1524 年 2 月 20 日，行星的会合将引起一场普遍的洪水。人们普遍相信他，恐慌到了极点。坐落在山谷、河岸或海滨的产业，以近乎白送的价钱卖给了那些不那么轻信的人。图卢兹的一位医生奥里奥尔给自己、家人和朋友造了一艘方舟；博丹断言，采取这种预防措施的并非他一人。
 
-怀疑者寥寥无几。查理五世的大法官征询皮埃尔·马蒂尔的意见；马蒂尔告诉他，这件事不会像担心的那样致命，但行星的会合无疑会引起严重的灾难。那个致命的日子到来了……而那个二月，从来还没有那样干旱过！但这并不妨碍新的预言接着出现：勃兰登堡选帝侯的占星家让·卡里翁预言 1532 年，占星家齐普里安·莱奥维茨又预言 1584 年。说的还是行星会合引起的那场洪水。“民众的恐怖，”同时代人路易·吉永写道，“到了极点，教堂装不下涌去避难的人群；许多人立下遗嘱，却想不到如果世界真要毁灭，这几乎没有用处；另一些人把财产捐给教士，指望他们的祈祷能推迟审判之日。”
+著名的炼金术士阿尔诺·德·维伦纽夫又把末日预言在 1335 年。1406 年，查理六世治下，6 月 16 日发生的一次日食引起了普遍的恐慌，乌尔苏拉会的朱弗纳尔记载了这件事：「看到人们躲进教堂，仿佛世界就要毁灭，真是一幅凄惨的景象。」1491 年，圣樊尚·费里耶写了一篇题为《论世界末日与灵性科学》的论文。他给基督教世界定的寿数，与《诗篇》的节数一样多，即 2,537 年。后来，一位德国占星家施托夫勒预言：1524 年 2 月 20 日，行星的会合将引起一场普遍的洪水。人们普遍相信他，恐慌到了极点。坐落在山谷、河岸或海滨的产业，以近乎白送的价钱卖给了那些不那么轻信的人。图卢兹的一位医生奥里奥尔给自己、家人和朋友造了一艘方舟；博丹断言，采取这种预防措施的并非他一人。
 
-1588 年又出现了一个占星预言，用的是启示录式的语言：“基督诞生后一千五百八十年的第八年，将是奇事与恐怖之年。倘若在这可怕的一年里，地球不化为尘埃，陆地和海洋不遭毁灭，那么每一个王国都将倾覆，人类将在痛苦中呻吟。”
+怀疑者寥寥无几。查理五世的大法官征询皮埃尔·马蒂尔的意见；马蒂尔告诉他，这件事不会像担心的那样致命，但行星的会合无疑会引起严重的灾难。那个致命的日子到来了……而那个二月，从来还没有那样干旱过！但这并不妨碍新的预言接着出现：勃兰登堡选帝侯的占星家让·卡里翁预言 1532 年，占星家齐普里安·莱奥维茨又预言 1584 年。说的还是行星会合引起的那场洪水。「民众的恐怖，」同时代人路易·吉永写道，「到了极点，教堂装不下涌去避难的人群；许多人立下遗嘱，却想不到如果世界真要毁灭，这几乎没有用处；另一些人把财产捐给教士，指望他们的祈祷能推迟审判之日。」
+
+1588 年又出现了一个占星预言，用的是启示录式的语言：「基督诞生后一千五百八十年的第八年，将是奇事与恐怖之年。倘若在这可怕的一年里，地球不化为尘埃，陆地和海洋不遭毁灭，那么每一个王国都将倾覆，人类将在痛苦中呻吟。」
 
 ===Original===
 As might be expected, the celebrated soothsayer, Nostradamus, is found among these prophets of evil. In his book of rhymed prophecies, entitled *Centuries*, we find the following quatrain, which excited much speculation:
@@ -1397,11 +1471,12 @@ Planetary conjunctions, eclipses and comets were alike the basis for prophecies 
 The comets of 1577, 1607, 1652 and 1665 were the subjects of endless commentaries, forming a library by themselves. At the last of these Alphonso VI, king of Portugal, angrily discharged his pistol, with the most grotesque defiance. Pierre Petit, by order of Louis XIV, published a work designed to counteract the foolish, and political, apprehensions excited by comets. This illustrious king desired to be without a rival, the only Sun, “*Nec pluribus impar!*” and would not admit the supposition that the glory of France could be imperilled even by a celestial phenomenon.
 
 ===Chinese===
+
 它的意思是：当复活节落在 4 月 25 日（圣马可节）、神圣星期五落在 4 月 23 日（圣乔治节）、基督圣体节落在 6 月 24 日（圣约翰节）时，世界末日就会来临。这首诗不无恶意，因为在那个时代（诺查丹玛斯卒于 1556 年），历法尚未改革；那要等到 1582 年，而复活节根本不可能落在 4 月 25 日。在十六世纪，新历的 4 月 25 日相当于旧历的 15 日；1582 年 11 月 4 日的次日，就被叫作 15 日。采用格里高利历之后，复活节就可能落在 4 月 25 日这个最晚的可能日期上了，1666 年、1734 年、1886 年都是如此，1942 年、2038 年、2190 年等还会如此；不过，世界末日并不是这种巧合的必然结果。
 
-行星的会合、日食和彗星，同样都是凶兆预言的依据。在历史上记载的彗星当中，从这个观点看最值得一提的有：征服者威廉的彗星，出现于 1066 年，织在巴约的马蒂尔达王后挂毯上；1264 年的彗星，据说在教皇乌尔班四世去世的当天消失；1327 年的彗星，是有史以来最大最壮观的彗星之一，它“预兆”了西西里国王腓特烈之死；1399 年的彗星，被乌尔苏拉会的朱弗纳尔描述为“将至灾祸的先驱”；1402 年的彗星，人们把米兰公爵吉安·加莱亚佐·维斯孔蒂之死归因于它；1456 年的彗星，在教皇加里斯都三世治下、与土耳其人交战之际，令整个基督教世界充满恐怖，并与三钟经的历史联系在一起；还有 1472 年的彗星，它出现在路易十一之兄去世之前。此外还有一些，与前面那些一样，同灾祸和战争、尤其同人惧怕的种族最后时辰联系在一起。1527 年的彗星，被安布鲁瓦兹·帕雷和西蒙·古拉尔描绘成由断头、匕首和血云组成。1531 年的彗星被认为是弗朗索瓦一世之母、萨伏依的路易丝去世的先兆，而这位太后本人也分享着关于凶星的民间迷信：“看哪！”她从床上望见窗外那颗彗星时喊道，“看哪，这不是赐给卑贱者的征兆。上帝派它来警告我们。让我们准备迎接死亡吧。”三天之后，她死了。但查理五世那颗著名的彗星——出现于 1556 年——或许是所有彗星中最令人难忘的。它被认作 1264 年的那颗彗星，人们预告它将在 1848 年回归。可它没有再现。
+行星的会合、日食和彗星，同样都是凶兆预言的依据。在历史上记载的彗星当中，从这个观点看最值得一提的有：征服者威廉的彗星，出现于 1066 年，织在巴约的马蒂尔达王后挂毯上；1264 年的彗星，据说在教皇乌尔班四世去世的当天消失；1327 年的彗星，是有史以来最大最壮观的彗星之一，它「预兆」了西西里国王腓特烈之死；1399 年的彗星，被乌尔苏拉会的朱弗纳尔描述为「将至灾祸的先驱」；1402 年的彗星，人们把米兰公爵吉安·加莱亚佐·维斯孔蒂之死归因于它；1456 年的彗星，在教皇加里斯都三世治下、与土耳其人交战之际，令整个基督教世界充满恐怖，并与三钟经的历史联系在一起；还有 1472 年的彗星，它出现在路易十一之兄去世之前。此外还有一些，与前面那些一样，同灾祸和战争、尤其同人惧怕的种族最后时辰联系在一起。1527 年的彗星，被安布鲁瓦兹·帕雷和西蒙·古拉尔描绘成由断头、匕首和血云组成。1531 年的彗星被认为是弗朗索瓦一世之母、萨伏依的路易丝去世的先兆，而这位太后本人也分享着关于凶星的民间迷信：「看哪！」她从床上望见窗外那颗彗星时喊道，「看哪，这不是赐给卑贱者的征兆。上帝派它来警告我们。让我们准备迎接死亡吧。」三天之后，她死了。但查理五世那颗著名的彗星——出现于 1556 年——或许是所有彗星中最令人难忘的。它被认作 1264 年的那颗彗星，人们预告它将在 1848 年回归。可它没有再现。
 
-1577、1607、1652 和 1665 年的彗星，是无数评论的主题，单凭它们便可自成一个书库。对最后一颗，葡萄牙国王阿方索六世怒气冲冲地开了一枪，摆出最滑稽的挑衅姿态。皮埃尔·珀蒂奉路易十四之命，出版了一部著作，旨在消除彗星引起的愚蠢而带政治性的恐慌。这位显赫的君主不愿有任何对手，要做唯一的太阳——“*Nec pluribus impar!*”（纵与群日争辉亦不让）——他不肯承认，法兰西的荣耀竟会受到哪怕一种天象的威胁。
+1577、1607、1652 和 1665 年的彗星，是无数评论的主题，单凭它们便可自成一个书库。对最后一颗，葡萄牙国王阿方索六世怒气冲冲地开了一枪，摆出最滑稽的挑衅姿态。皮埃尔·珀蒂奉路易十四之命，出版了一部著作，旨在消除彗星引起的愚蠢而带政治性的恐慌。这位显赫的君主不愿有任何对手，要做唯一的太阳——「*Nec pluribus impar!*」（纵与群日争辉亦不让）——他不肯承认，法兰西的荣耀竟会受到哪怕一种天象的威胁。
 
 ===Original===
 One of the greatest comets which ever struck the imagination of men was assuredly the famous comet of 1680, to which Newton devoted so much attention. “It issued,” said Lemonnier, “with a frightful velocity from the depths of space and seemed falling directly into the Sun and was seen to vanish with an equal velocity. It was visible for four months. It approached quite near to the Earth, and Whiston ascribed the deluge to its former appearance.” Bayle wrote a treatise to prove the absurdity of beliefs founded on these portents. Madame de Sévigné writing to her cousin, Count de Bussy-Rabutin, says: “We have a comet of enormous size; its tail is the most beautiful object conceivable. Every person of note is alarmed and believes that heaven, interested in their fate, sends them a warning in this comet. They say that the courtiers of Cardinal Mazarin, who is despaired of by his physicians believe this prodigy is in honor of his passing away, and tell him of the terror with which it has inspired them. He had the sense to laugh at them, and to reply facetiously that the comet did him too much honor. In truth we ought all to agree with him, for human pride assumes too much when it believes that death is attended by such signs from heaven.”
@@ -1411,9 +1486,10 @@ We see that comets were gradually losing their prestige. Yet we read in a treati
 Fear of the end of the world was reawakened by the appearance of comets in 1773; a great panic spread throughout Europe, and Paris itself was alarmed. Here is an extract from the memoirs of Bachaumont, accessible to every reader:
 
 ===Chinese===
-曾深深打动人类想象的最大彗星之一，无疑要数 1680 年那颗著名的彗星，牛顿曾对它倾注大量心血。“它以骇人的速度从太空深处冲出，”勒莫尼耶说，“仿佛径直坠向太阳，随后又以同样的速度消失不见。它可见了四个月。它相当接近地球，而惠斯顿把大洪水归因于它上一次的出现。”培尔写了一篇论文，证明建立在这些凶兆之上的信仰何等荒谬。塞维涅夫人在写给堂兄比西-拉比丹伯爵的信里说：“我们有一颗大得惊人的彗星；它的尾巴是所能想象的最美的东西。每一位要人都惊惶不安，相信上天关切他们的命运，特派这颗彗星来示警。他们说，马扎然红衣主教——医生们已经对他不抱希望——的廷臣们相信，这一奇象是为了恭送他谢幕，还向他讲起它使他们感到的恐怖。他有这份见识，对之一笑，还风趣地回答说，这颗彗星太抬举他了。说真的，我们都该同意他的看法，因为人的骄傲未免太自以为是，竟以为死亡还会有上天这样的征象相伴。”
 
-我们看到，彗星正渐渐失去它们的威望。然而，在天文学家贝尔努利的一部论文里，我们读到这样一句奇语：“倘若彗星的头不是上帝愤怒的可见标志，*那么尾巴很可能是*。”
+曾深深打动人类想象的最大彗星之一，无疑要数 1680 年那颗著名的彗星，牛顿曾对它倾注大量心血。「它以骇人的速度从太空深处冲出，」勒莫尼耶说，「仿佛径直坠向太阳，随后又以同样的速度消失不见。它可见了四个月。它相当接近地球，而惠斯顿把大洪水归因于它上一次的出现。」培尔写了一篇论文，证明建立在这些凶兆之上的信仰何等荒谬。塞维涅夫人在写给堂兄比西-拉比丹伯爵的信里说：「我们有一颗大得惊人的彗星；它的尾巴是所能想象的最美的东西。每一位要人都惊惶不安，相信上天关切他们的命运，特派这颗彗星来示警。他们说，马扎然红衣主教——医生们已经对他不抱希望——的廷臣们相信，这一奇象是为了恭送他谢幕，还向他讲起它使他们感到的恐怖。他有这份见识，对之一笑，还风趣地回答说，这颗彗星太抬举他了。说真的，我们都该同意他的看法，因为人的骄傲未免太自以为是，竟以为死亡还会有上天这样的征象相伴。」
+
+我们看到，彗星正渐渐失去它们的威望。然而，在天文学家贝尔努利的一部论文里，我们读到这样一句奇语：「倘若彗星的头不是上帝愤怒的可见标志，*那么尾巴很可能是*。」
 
 1773 年彗星的出现，重新唤起了对世界末日的恐惧；一场大恐慌席卷欧洲，连巴黎也为之震动。这里从巴赫蒙的《回忆录》里摘引一段，每位读者都可以查到：
 
@@ -1425,11 +1501,12 @@ Fear of the end of the world was reawakened by the appearance of comets in 1773;
 “May 14th. The memoir of M. de Lalande has appeared. He says that it is his opinion that, of the sixty known comets, eight, by their near approach to the Earth, might produce a pressure such that the sea would leave its bed and cover a part of the world.”
 
 ===Chinese===
-“1773 年 5 月 6 日。在科学院最近一次公开会议上，德·拉朗德先生本要宣读所有论文中最引人入胜的一篇，却因时间不够而未能如愿。论文讨论的是那些因接近地球而可能引起剧变的彗星，尤其着重于预计十八年后回归的那一颗。虽然他申明它不属于会伤害地球的那一类彗星，而且他发现自己无法以任何精确性确定这类事件的次序，然而一种非常普遍的不安已经存在。
 
-“5 月 9 日。德·拉朗德先生的会客室里挤满了好奇的人，前来询问上述论文的情况；为了安抚那些被夸大传闻惊扰的人，他恐怕不得不把论文公之于众。骚动如此之大，一些无知的狂热者竟恳求大主教设立四十小时祈祷，以求躲避威胁我们的洪水；若不是科学院让他看清此举会招来的讥笑，这位高级教士本来是会批准这些祈祷的。
+「1773 年 5 月 6 日。在科学院最近一次公开会议上，德·拉朗德先生本要宣读所有论文中最引人入胜的一篇，却因时间不够而未能如愿。论文讨论的是那些因接近地球而可能引起剧变的彗星，尤其着重于预计十八年后回归的那一颗。虽然他申明它不属于会伤害地球的那一类彗星，而且他发现自己无法以任何精确性确定这类事件的次序，然而一种非常普遍的不安已经存在。
 
-“5 月 14 日。德·拉朗德先生的论文发表了。他说，依他的意见，在已知六十颗彗星中，有八颗因贴近地球，可能产生一种足以使海水离开海床、淹没世界一部分的压力。”
+「5 月 9 日。德·拉朗德先生的会客室里挤满了好奇的人，前来询问上述论文的情况；为了安抚那些被夸大传闻惊扰的人，他恐怕不得不把论文公之于众。骚动如此之大，一些无知的狂热者竟恳求大主教设立四十小时祈祷，以求躲避威胁我们的洪水；若不是科学院让他看清此举会招来的讥笑，这位高级教士本来是会批准这些祈祷的。
+
+「5 月 14 日。德·拉朗德先生的论文发表了。他说，依他的意见，在已知六十颗彗星中，有八颗因贴近地球，可能产生一种足以使海水离开海床、淹没世界一部分的压力。」
 
 ===Original===
 In time, the excitement died away. The fear of comets assumed a new form. They were no longer regarded as indications of the anger of God, but their collision with the Earth was discussed from a scientific point of view, and these collisions were not considered free of danger. At the close of the last century, Laplace stated his views on this question, in the forcible language which we have quoted in Chapter II.
@@ -1467,11 +1544,12 @@ Among uncivilized people these phenomena excite today the same terror which they
 It must be admitted that such phenomena are well calculated to overwhelm the imagination. The Sun, the god of day, the star upon whose light we are dependent, grows dim; and, just before it becomes extinguished, takes on a sickly and mournful hue. The light of the sky pales, the animal creation is stricken with terror, the beast of burden falters at his task, the dog flees to its master, the hen retreats with her brood to the coop, the birds cease their songs, and have been seen even to drop dead with fright. Arago relates that during the total eclipse of the Sun at Perpignan, on July 8, 1842, twenty thousand spectators were assembled, forming an impressive spectacle. “When the solar disc was nearly obscured, an irresistible anxiety took possession of everybody; each felt the need of sharing his impressions with his neighbor. A deep murmur arose, like that of the far away sea after a storm. This murmur deepened as the crescent of light grew less, and when it had disappeared and sudden darkness had supervened, the silence which ensued marked this phase of the eclipse as accurately as the pendulum of our astronomical clock. The magnificence of the spectacle triumphed over the petulance of youth, over the frivolity which some people mistake for a sign of superiority, over the indifference which the soldier frequently assumes. A profound silence reigned also in the sky: the birds had ceased their songs. After a solemn interval of about two minutes, joyous transports and frantic applause greeted with the same spontaneity the first reappearance of the solar rays, and the melancholy and indefinable sense of depression gave way to a deep and unfeigned exultation which no one sought to moderate or repress.”
 
 ===Chinese===
+
 在法国可见的最近几次日全食之时——即 1706 年 5 月 12 日、1724 年 5 月 22 日和 1842 年 7 月 8 日——以及 1847 年 10 月 9 日、1851 年 7 月 28 日、1858 年 3 月 15 日、1860 年 7 月 18 日和 1870 年 12 月 22 日这几次偏食之时，怯懦的人们或多或少都感到不安；至少我们从可靠的来源得知，在每一种情况下，这些自然现象都被欧洲的某一类人解释为神怒的可能征兆，而且在好几所教会学校里，当日食临近时，学生们被要求献上祈祷。对自然秩序的这种神秘解释，正在开化民族中慢慢消失；1900 年 5 月 28 日在法国南部可见的下一次日全食，大概不会在比利牛斯山的法国一侧引起恐惧；但对从山脉西班牙一侧观测它的人作同样的断言，恐怕就为时过早了。
 
 在未开化的民族中，这些现象今天仍会引起它们从前在我们中间引起过的那种恐怖。旅行者们经常证实这一点，在非洲尤其如此。1860 年 7 月 18 日日食期间，在阿尔及利亚，男男女女或祈祷，或惊逃回家。1878 年 7 月 29 日在美国发生的日全食期间，一个被恐怖突然逼疯的黑人，确信世界末日将至，割断了他妻子和孩子们的喉咙。
 
-必须承认，这类现象极足以压倒人的想象。太阳，白日之神，我们的光赖以为生的那颗恒星，黯淡了下去；而就在熄灭之前，它染上一种病态而悲凉的颜色。天光变得苍白，动物界陷入惊恐，役畜在活计前踉跄，狗逃向主人，母鸡带着一窝小鸡退回鸡舍，鸟儿停止了歌唱，甚至有人见过它们吓得坠地而死。阿拉戈讲述说，1842 年 7 月 8 日在佩皮尼昂观测日全食时，聚集了两万名观众，构成一幅动人的景象。“当日轮几乎被遮尽时，一种不可抗拒的焦灼攫住了每一个人；人人都感到需要与邻人分享自己的印象。一阵深沉的低语升起，像风暴过后遥远的海。随着光亮的月牙越来越小，这低语越来越深；当月牙消失、骤然的黑暗降临时，随之而来的寂静，像我们天文钟的钟摆一样准确地标示出日食的这一时刻。壮丽的景象战胜了年轻人的浮躁，战胜了被某些人误作优越感标志的轻浮，战胜了士兵惯常装出的漠然。天上也笼罩着一片深沉的寂静：鸟儿停止了歌唱。在约两分钟庄严的间歇之后，最初的太阳光芒重新露头，欢腾的狂喜和热烈的掌声以同样的自发性随之而起；那种忧郁而难以名状的压抑感，让位于一种深沉而真诚的欢庆，谁也不想加以节制或抑制。”
+必须承认，这类现象极足以压倒人的想象。太阳，白日之神，我们的光赖以为生的那颗恒星，黯淡了下去；而就在熄灭之前，它染上一种病态而悲凉的颜色。天光变得苍白，动物界陷入惊恐，役畜在活计前踉跄，狗逃向主人，母鸡带着一窝小鸡退回鸡舍，鸟儿停止了歌唱，甚至有人见过它们吓得坠地而死。阿拉戈讲述说，1842 年 7 月 8 日在佩皮尼昂观测日全食时，聚集了两万名观众，构成一幅动人的景象。「当日轮几乎被遮尽时，一种不可抗拒的焦灼攫住了每一个人；人人都感到需要与邻人分享自己的印象。一阵深沉的低语升起，像风暴过后遥远的海。随着光亮的月牙越来越小，这低语越来越深；当月牙消失、骤然的黑暗降临时，随之而来的寂静，像我们天文钟的钟摆一样准确地标示出日食的这一时刻。壮丽的景象战胜了年轻人的浮躁，战胜了被某些人误作优越感标志的轻浮，战胜了士兵惯常装出的漠然。天上也笼罩着一片深沉的寂静：鸟儿停止了歌唱。在约两分钟庄严的间歇之后，最初的太阳光芒重新露头，欢腾的狂喜和热烈的掌声以同样的自发性随之而起；那种忧郁而难以名状的压抑感，让位于一种深沉而真诚的欢庆，谁也不想加以节制或抑制。」
 
 ===Original===
 Everyone who witnessed this phenomenon, one of the most sublime which nature offers, was profoundly moved, and took away with him an impression never to be forgotten. The peasants especially were terrified by the darkness, as they believed that they were losing their sight. A poor child, tending his flock, completely ignorant of what was coming, saw the Sun slowly growing dim in a cloudless sky. When its light had entirely disappeared the poor child, completely carried away by terror, began to cry and call for help. His tears flowed again when the first ray of light reappeared. Reassured, he clasped his hands, crying, “O, beautiful sun!”
@@ -1481,7 +1559,8 @@ Is not the cry of this child the cry of humanity?
 So long as eclipses were not known to be the natural consequences of the motion of the Moon about the Earth, and before it was understood that their occurrence could be predicted with the utmost precision, it was natural that they should have produced a deep impression and been associated with the idea of the end of the world. The same is true of other celestial phenomena and notably of the sudden appearance of unknown suns, an event much rarer than an eclipse.
 
 ===Chinese===
-凡目睹过这一现象——自然所提供的最壮丽的现象之一——的人，无不深受震动，并带走一幅终生难忘的印象。农民们尤其被黑暗吓坏了，以为自己正在失明。一个放羊的穷孩子，对将要发生的事一无所知，看见太阳在无云的天空中渐渐黯淡。当它的光完全消失时，这可怜的孩子被恐怖整个吞没，哭喊起来，呼喊救命。当第一缕光重新出现时，他又流泪了。放下心来的他合起双手，喊道：“啊，美丽的太阳！”
+
+凡目睹过这一现象——自然所提供的最壮丽的现象之一——的人，无不深受震动，并带走一幅终生难忘的印象。农民们尤其被黑暗吓坏了，以为自己正在失明。一个放羊的穷孩子，对将要发生的事一无所知，看见太阳在无云的天空中渐渐黯淡。当它的光完全消失时，这可怜的孩子被恐怖整个吞没，哭喊起来，呼喊救命。当第一缕光重新出现时，他又流泪了。放下心来的他合起双手，喊道：「啊，美丽的太阳！」
 
 这孩子的呼喊，不正是人类的呼喊吗？
 
@@ -1571,7 +1650,8 @@ Catholic and Protestant churches, Jewish synagogues, Greek chapels, Mohammedan m
 Everywhere on the streets and on the boulevards the same silence reigned; not a sound disturbed the hush, nothing was sold, no paper was printed; aviators, aeroplanes, dirigible balloons were no more to be seen; the only vehicles passing were the hearses bearing to the crematories the first victims of the comet, already numerous. The days of July 13th and 14th had passed without incident, but with what anxiety the fateful night was awaited! Never, perhaps, had there been so magnificent a sunset, never a sky so pure! The orb of day seemed to go down in a sea of gold and purple; its red disc disappeared below the horizon, but the stars did not rise﻿—and night did not come! To the daylight succeeded a day of cometary and lunar splendor, illuminated by a dazzling light, recalling that of the aurora borealis, but more intense, emanating from an immense blazing focus, which had not been visible during the day because it had been below the horizon, but which would certainly have rivalled the Sun in brilliancy. Amid the universal plaint of nature, this luminous center rose in the west almost at the same time with the full moon, which climbed the sky with it like a sacrificial victim ascending the funeral pyre. The moon paled as it mounted higher, but the comet increased in brightness as the sun sank below the western horizon, and now, when the hour of night had come, it reigned supreme, a vaporous, scarlet sun, with flames of yellow and green, like immense extended wings. To the terrified spectator it seemed some enormous giant, taking sovereign possession of earth and sky.
 
 ===Chinese===
-街头和林荫大道上，到处都笼罩着同样的寂静；没有一丝声响搅扰这岑寂，没有东西出售，没有报纸付印；飞行家、飞行器、可驾驶气球一概绝迹；驶过的唯一车辆是灵车——它们把彗星的第一批牺牲者，已经为数众多的牺牲者，运往火葬场。7月13日和14日两天平安过去了，可人们是怀着怎样的焦灼等待那决定命运之夜啊！或许从未有过如此壮丽的日落，从未有过如此纯净的天空！白昼的巨轮仿佛沉入一片金紫之海；红色的圆盘消失在地平线下，星星却没有升起——黑夜没有降临！接替白昼的，是一天彗星的与月亮的辉光：被一片耀眼的光照亮，令人想起北极光，却更加强烈；那光发自一个巨大的燃烧焦点——白天它藏在地平线之下不曾露面，而论明亮，它本可与太阳一争高下。在大自然的普遍哀鸣中，这个光团在西方升起，几乎与满月同时；满月同它一起攀上天穹，像一名登上柴堆的祭品。月亮越升越高，越升越苍白；而太阳沉入西方地平线后，彗星却越来越亮。此刻夜之时刻已到，它君临一切：一轮朦胧的猩红的太阳，曳着黄绿相间的火焰，宛如两张铺开的巨翼。在惊恐的旁观者眼里，它像某个顶天立地的巨人，将大地与天空一并据为己有。
+
+街头和林荫大道上，到处都笼罩着同样的寂静；没有一丝声响搅扰这岑寂，没有东西出售，没有报纸付印；飞行家、飞机、可操纵气球一概绝迹；驶过的唯一车辆是灵车——它们把彗星的第一批牺牲者，已经为数众多的牺牲者，运往火葬场。7月13日和14日两天平安过去了，可人们是怀着怎样的焦灼等待那决定命运之夜啊！或许从未有过如此壮丽的日落，从未有过如此纯净的天空！白昼的巨轮仿佛沉入一片金紫之海；红色的圆盘消失在地平线下，星星却没有升起——黑夜没有降临！接替白昼的，是一天彗星的与月亮的辉光：被一片耀眼的光照亮，令人想起北极光，却更加强烈；那光发自一个巨大的燃烧焦点——白天它藏在地平线之下不曾露面，而论明亮，它本可与太阳一争高下。在大自然的普遍哀鸣中，这个光团在西方升起，几乎与满月同时；满月同它一起攀上天穹，像一名登上柴堆的祭品。月亮越升越高，越升越苍白；而太阳沉入西方地平线后，彗星却越来越亮。此刻夜之时刻已到，它君临一切：一轮朦胧的猩红的太阳，曳着黄绿相间的火焰，宛如两张铺开的巨翼。在惊恐的旁观者眼里，它像某个顶天立地的巨人，将大地与天空一并据为己有。
 
 ===Original===
 Already the cometary fringes had invaded the lunar orbit. At any moment they would reach the rarer limits of the Earth’s atmosphere, only two hundred kilometers away.
@@ -1605,9 +1685,10 @@ But the main body of the celestial army had passed, and a sort of rarefaction, o
 Scarcely a half hour had passed before people began to issue from their cellars, feeling again the joy of living, and recovering gradually from their apathy. Even before one had really begun to take any account of the fires which were still raging, notwithstanding the deluge or rain, the scream of the newsboy was heard in the hardly awakened streets. Everywhere, at Paris, Marseilles, Brussels, London, Vienna, Turin and Madrid, the same news was being shouted, and before caring for the fires which were spreading on every side, everyone bought the popular one-cent sheet, with its sixteen illustrated pages fresh from the press.
 
 ===Chinese===
+
 但这支天军的主力已经过去，大气中产生了一种稀薄、一种真空，也许是流星爆炸所致；因为突然之间，窗子纷纷震碎、向外炸开，房门自己敞开了。一阵狂风骤起，给大火更添凶焰。随后大雨倾盆而下——同时，也重新点燃了已然熄灭的生命希望，把人类从噩梦中唤醒。
 
-> “《二十五世纪》！教皇和全体主教死了！彗星落在罗马！来一份吧，先生？”
+> 「《二十五世纪》！教皇和全体主教死了！彗星落在罗马！来一份吧，先生？」
 
 不到半个钟头，人们就开始从地窖里走出来，重又感到生的欢喜，从麻木中渐渐复苏。甚至还没等人们真的清点仍在肆虐的火灾——尽管大雨滂沱——报童的尖嗓已在刚刚苏醒的街头响起。到处都是同一条新闻在高喊：巴黎、马赛、布鲁塞尔、伦敦、维也纳、都灵、马德里；人们在照看四周蔓延的火势之前，先买下了这份大众化的一分钱小报：十六版画页，油墨未干。
 
@@ -1619,7 +1700,8 @@ The newsboys drove a busy trade, for everyone was anxious to know the truth of t
 This is what had taken place. The American Hebrew, to whom we have already referred, and who, on the preceding Tuesday, had managed to make several millions by the reopening of the Paris and Chicago exchanges, had not for a moment yielded to despair, and, as in other days, the monasteries had accepted bequests made in view of the end of the world, so our indefatigable speculator had thought best to remain at his telephone, which he had caused to be taken down for the nonce into a vast subterranean gallery, hermetically closed. Controlling special wires uniting Paris with the principal cities of the world, he was in constant communication with them. The nucleus of the comet had contained within its mass of incandescent gas a certain number of solid uranolites, some of which measured several kilometers in diameter. One of these masses had struck the Earth not far from Rome, and the Roman correspondent had sent the following news by phonogram:
 
 ===Chinese===
-> “教皇和枢机们被砸死了！圣枢机团毁于彗星！号外！号外！”
+
+> 「教皇和枢机们被砸死了！圣枢机团毁于彗星！号外！号外！」
 
 报童们的生意红火极了，因为人人都急于知道这些消息的真相，争先恐后地买这份大众化的伟大社会党报纸。
 
@@ -1633,7 +1715,8 @@ The bolide had been seen in every city throughout Italy, through the showers of 
 Seated at his telephone, our speculator received his despatches and gave his orders, dictating sensational news to his journal, which was printed simultaneously in all the principal cities of the world. A quarter of an hour later these despatches appeared on the first page of the *Twenty-Fifth Century*, in New York, St. Petersburg and Melbourne, as also in the capitals nearer Paris; an hour after the first edition a second was announced.
 
 ===Chinese===
-> “圣彼得大教堂穹顶之下，枢机团全体枢机与教廷高级神职正举行隆重庆典。在基督世界这座最宏伟的圣殿里，庄严的午夜时分灯火辉煌，咏唱的修士团虔诚祝祷，祭坛上香雾氤氲，管风琴以雷鸣般的音浪灌满巨殿的每个角落；教皇端坐御座，眼看普天之下的信众匍匐足前；可就在他起身颁赐最后的祝福时，一团铁块——足有半座城那么大——挟着闪电之势从天而降，把聚集的人群砸进了深不可测的渊薮，一座名副其实的地狱之坑。整个意大利为之震动，雷声的轰鸣远闻于马赛。”
+
+> 「圣彼得大教堂穹顶之下，枢机团全体枢机与教廷高级神职正举行隆重庆典。在基督世界这座最宏伟的圣殿里，庄严的午夜时分灯火辉煌，咏唱的修士团虔诚祝祷，祭坛上香雾氤氲，管风琴以雷鸣般的音浪灌满巨殿的每个角落；教皇端坐御座，眼看普天之下的信众匍匐足前；可就在他起身颁赐最后的祝福时，一团铁块——足有半座城那么大——挟着闪电之势从天而降，把聚集的人群砸进了深不可测的渊薮，一座名副其实的地狱之坑。整个意大利为之震动，雷声的轰鸣远闻于马赛。」
 
 在意大利的每座城市，人们隔着流星雨和燃烧的大气，都看见了这颗火流星。它以明亮的红光照亮了大地，宛如一轮新的太阳；它的坠落紧跟着一声骇人的迸裂，仿佛天空当真被从头到脚劈开了。（这就是巴黎天文台那位年轻女计算员在露台上观测到的那颗火流星——尽管她满腔热忱，窒息的烟气还是把她从露台上赶了下来。）
 
@@ -1649,11 +1732,12 @@ And in this new edition there was a very closely written article, from the pen o
 The second had been followed by the fourth edition without any regard to a third. It told how a bolide, weighing ten thousand tons, or perhaps more, had fallen with the velocity above stated upon the solfatara of Pozzuoli, penetrating and breaking in the light and hollow crust of the ancient crater. The flames below had burst forth in a new volcano, which, with Vesuvius, illuminated the Elysian fields.
 
 ===Chinese===
-> “巴黎陷入火海！欧洲诸城尽毁！罗马化为灰烬！《二十五世纪》第二版，来一份！”
+
+> 「巴黎陷入火海！欧洲诸城尽毁！罗马化为灰烬！《二十五世纪》第二版，来一份！」
 
 在这一新版里，有一篇出自干练记者手笔、写得密密麻麻的文章，论述圣枢机团覆灭的种种后果。
 
-> “《二十五世纪》第四版！意大利出现新火山！那不勒斯革命！来一份吧，先生？”
+> 「《二十五世纪》第四版！意大利出现新火山！那不勒斯革命！来一份吧，先生？」
 
 第二版之后径直出了第四版，全然不管什么第三版。这一版报道说：一颗重达万吨甚至更重的火流星，以上述速度落在波佐利（Pozzuoli）的硫质喷气场上，穿透并击破了古火山口轻薄空心的外壳。地下的烈焰喷薄而出，化作一座新的火山，与维苏威（Vesuvius）一道，照亮了埃利西昂原野（Elysian fields）。
 
@@ -1665,7 +1749,8 @@ A fragment of the head of the comet had fallen into the Mediterranean to the wes
 Millions of copies of the journal of the famous speculator were distributed broadcast over the world during this night of July 14th, with accounts of the disaster, dictated by telephone from the office of its director, who had taken measures to monopolize every item of news. Everywhere these editions were eagerly read, even before the necessary precautions were taken to extinguish the conflagrations still raging. From the outset, the rain had afforded unexpected succor, yet the material losses were immense, notwithstanding the prevailing use of iron in building construction.
 
 ===Chinese===
-> “《二十五世纪》第六版！地中海出现新岛！英格兰的征服！”
+
+> 「《二十五世纪》第六版！地中海出现新岛！英格兰的征服！」
 
 彗星头部的一块碎片落进了罗马以西的地中海，形成一座不规则的海岛，长一千五百米，宽七百米，高约两百米。海水在它四周沸腾，巨浪扫荡着两岸。可巧附近有一位英国人，他的头一个念头，便是登上这座新形成的小岛的一处小湾，攀上一块岩石，把英国国旗插上岛的最高峰。
 
@@ -1679,7 +1764,8 @@ What miracle, it was easy enough to explain. In this latest edition, the *Twenty
 The crisis had passed. Little by little, men recovered their self-possession, rejoicing in the mere fact of living.
 
 ===Chinese===
-> “《二十五世纪》第十版！罗马的伟大奇迹！”
+
+> 「《二十五世纪》第十版！罗马的伟大奇迹！」
 
 什么奇迹？解释起来很容易。在这最新一版里，《二十五世纪》宣布：其驻罗马记者传播的那条谣言查无实据；火流星根本没有毁掉罗马，而是落在离城很远的地方。圣彼得大教堂与梵蒂冈奇迹般地安然无恙。但数亿份报纸在世界各国销售一空。这真是一记漂亮的生意经。
 
@@ -1731,7 +1817,8 @@ The population of Europe, from the year 1900 to the year 3000, had increased fro
 Language had become transformed. The never-ceasing progress of science and industry had created a large number of new words, generally of Greek derivation. At the same time, the English language had spread over the entire world. From the twenty-fifth to the thirtieth centuries, the spoken language of Europe was based upon a mixture of English, of French, and of Greek derivatives. Every effort to create artificially a new universal language had failed.
 
 ===Chinese===
-自1900年至3000年，欧洲人口从三亿七千五百万增至七亿；亚洲从八亿七千五百万增至十亿；美洲从一亿二千万增至十五亿；非洲从七千五百万增至二亿；澳洲从五百万增至六千万；就全球总人口而言，共增加了二十亿零一百万。而且这一增长虽有起伏，仍在继续。
+
+自1900年至3000年，欧洲人口从三亿七千五百万增至七亿；亚洲从八亿七千五百万增至十亿；美洲从一亿二千万增至十五亿；非洲从七千五百万增至二亿；澳洲从五百万增至六千万；就全球总人口而言，共增加了二十亿一千万。而且这一增长虽有起伏，仍在继续。
 
 语言已经发生了嬗变。科学与工业永不休止的进步创造出大量新词，多源于希腊语。与此同时，英语传遍了整个世界。从二十五世纪到三十世纪，欧洲的口语以英语、法语和希腊语派生词的混合为基础。一切人为创造新的世界通用语言的尝试都归于失败。
 
@@ -1821,7 +1908,8 @@ Astronomy had attained its end: the knowledge of the life of other worlds and th
 Marvellous instruments in optics and physics had been invented. A new substance took the place of glass, and had yielded the most unexpected results to science. New natural forces had been conquered.
 
 ===Chinese===
-即使理性的进步尚未废除国界，航空这一事实本身也早晚会把国界抹去。全球各地持续不断的交往带来了国际主义，带来了商品与思想的绝对自由交流。海关已被撤销。
+
+要不是理性的进步早已废除了国界，单凭航空这一事实本身也会将国界废除。全球各地持续不断的交往带来了国际主义，带来了商品与思想的绝对自由交流。海关已被撤销。
 
 可视电话（telephonoscope）当即传播最重要、最有趣的新闻。在芝加哥或巴黎上演的一出喜剧，可以在世界每一座城市里听到、看到。
 
@@ -1869,9 +1957,10 @@ About the one hundredth century of the Christian era all resemblance between the
 The nervous sensibility of man had become intensified to a marvellous degree. The sense of sight, of hearing, of smell, of touch, and of taste, had gradually acquired a delicacy far exceeding that of their earlier and grosser manifestations. Through the study of the electrical properties of living organisms, a seventh sense, the electric sense, was created outright, so to speak; and everyone possessed the power of attracting and repelling both living and inert matter, to a degree depending upon the temperament of the individual. But by far the most important of all the senses, the one which played the greatest role in men’s relation to each other, was the eighth, the psychic sense, by which communication at a distance became possible.
 
 ===Chinese===
+
 大约到基督教纪元的一百世纪，人猿之间的一切相似之处都已消失。
 
-人的神经感受力已强化到惊人的程度。视觉、听觉、嗅觉、触觉和味觉逐渐获得了一种远超其早先粗糙表现的精细。通过对生物体电特性的研究，第七感——电感，可以说被径直创造了出来；每个人都拥有吸引与排斥生命物质和惰性物质的能力，程度因个人气质而异。但在所有感官中最重要的、在人与人的关系中作用最大的，是第八感——心灵感（psychic sense），凭借它，远距离通信成为可能。
+人的神经感受力已强化到惊人的程度。视觉、听觉、嗅觉、触觉和味觉逐渐获得了一种远超其早先粗糙表现的精细。通过对生物体电特性的研究，第七感——电觉（electric sense），可以说被径直创造了出来；每个人都拥有吸引与排斥生命物质和惰性物质的能力，程度因个人气质而异。但在所有感官中最重要的、在人与人的关系中作用最大的，是第八感——心灵之觉（psychic sense），凭借它，远距离通信成为可能。
 
 ===Original===
 A glimpse has been had of two other senses also, but their development had been arrested from the very outset. The first had to do with the visibility of the ultra violet rays, so sensitive to chemical tests, but wholly invisible to the human eye. Experiments made in this direction has resulted in the acquisition of no new power, and had considerably impaired those previously enjoyed. The second was the sense of orientation; but every effort made to develop it had proved a failure, notwithstanding the attempt to make use of the results of researches in terrestrial magnetism.
@@ -1951,9 +2040,10 @@ In Spain, Italy and France, gradually abandoned by their inhabitants, solitude s
 Human types and languages had undergone such transformations that it would have been impossible for an ethnologist or a linguist to discover anything belonging to the past. For a long time neither Spanish, Portuguese, Italian, French, English nor German had been spoken. Europe had migrated beyond the Atlantic, and Asia had invaded Europe. The Chinese to the number of a thousand million had spread over western Europe. Mingling with the Anglo-Saxon race, they formed in some measure a new one. Their principal capital stretched like an endless street along each side of the canal from Bordeaux to Toulouse and Narbonne.
 
 ===Chinese===
+
 在西班牙、意大利和法兰西，居民渐渐迁离，荒寂缓缓漫过昔日城市的废墟。里斯本已消失，被大海吞毁；马德里、罗马、那不勒斯和佛罗伦萨沦为废墟。不久之后，巴黎、里昂和马赛也遭遇了同样的命运。
 
-人的类型和语言经历了如此巨变，以致民族学家或语言学家再也找不到任何属于过去的东西。西班牙语、葡萄牙语、意大利语、法语、英语、德语，早已无人再说。欧洲迁移到了大西洋之外，亚洲则侵入了欧洲。为数十亿的中国人散布到西欧各地，与盎格鲁-撒克逊种族混合，在某种程度上形成了一个新种族。他们的主要都城沿着从波尔多经图卢兹到纳博讷的运河两岸延伸，宛如一条没有尽头的长街。
+人的类型和语言经历了如此巨变，以致民族学家或语言学家再也找不到任何属于过去的东西。西班牙语、葡萄牙语、意大利语、法语、英语、德语，早已无人再说。欧洲迁移到了大西洋之外，亚洲则侵入了欧洲。人数达十亿的中国人散布到西欧各地，与盎格鲁-撒克逊种族混合，在某种程度上形成了一个新种族。他们的主要都城沿着从波尔多经图卢兹到纳博讷的运河两岸延伸，宛如一条没有尽头的长街。
 
 ===Original===
 The causes which led to the foundation of Lutetia on an island in the Seine, which had raised this city of the Parisians to the zenith of its power in the twenty-fifth century, were no longer operative, and Paris had disappeared simultaneously with the causes to which it owed its origin and splendor. Commerce had taken possession of the Mediterranean and the great oceanic highways, and the Iberian canal had become the emporium of the world.
@@ -1997,7 +2087,8 @@ And if we examine the ensemble of the history of the Earth, by periods of one hu
 If we advance into the future a period of one or two million years, we witness a vast flux and reflux of life and things. How many times in this period of ten or twenty thousand centuries, how many times have the waves of the sea covered the former dwelling-places of man! How many times the Earth has emerged anew, fresh and regenerated, from the abysses of the ocean! In primitive times, when the still warm and liquid planet was covered only by a thin shell, cooling on the surface of the burning ocean within, these changes took place brusquely, by sudden breaking down of natural barriers, earthquakes, volcanic eruptions, and the uprising of mountain ranges. Later, as this superficial crust grew thicker and became consolidated, these transformations were more gradual; the slow contraction of the Earth had led to the formation of hollow spaces within the solid envelope, to the falling in of portions of this envelope upon the liquid nucleus, and finally to oscillating movements which had changed the profile of the continents. Later still, insensible modifications had been produced by external agents; on the one hand the rivers, constantly carrying to their mouths the debris of the mountains, had filled up the depths of the sea and slowly increased the area of the dry land, making in time inland cities of ancient seaports; and on the other hand, the action of the waves and of storms, constantly eating away the shores, had increased the area of the ocean at the expense of the dry land. Ceaselessly the geographical configuration of the shore had changed. For the historian our planet had become another world. Everything had changed: continents, seas, shores, races, languages, customs, body and mind, sentiments, ideas—everything. France beneath the waves, the bottom of the Atlantic in the light of the Sun, a portion of the United States gone, a continent in the place of Oceanica, China submerged; death where was life, and life where was death; and everywhere sunk into eternal oblivion all which had once constituted the glory and greatness of nations. If today one of us should emigrate to Mars, he would find himself more at home than if, after the lapse of these future ages, he should return to the Earth.
 
 ===Chinese===
-如果我们向未来推进一两百万年，我们将目睹生命与万物的浩瀚消长。在这十个或二十个千年的时期里，海浪多少次淹没了人类昔日的居所！大地又多少次从大洋的深渊中崭新地、焕然一新地重新露出！在太古时代，当这颗仍然炽热熔融的行星只覆盖着一层薄壳、在这层壳下灼热海洋的表面冷却凝固时，这些变化发生得突兀猛烈：天然屏障骤然崩塌、地震、火山喷发、山脉隆起。后来，随着表壳增厚固化，这些变化趋于缓慢；地球的缓慢收缩使固体外壳内部形成空腔，使外壳的一部分坍陷到液体核心之上，最终造成改变大陆轮廓的振荡运动。再往后，外部营力造成了不知不觉的变动：一方面，河流不断把高山的碎屑携往河口，填平海底，缓缓扩大陆地的面积，日久天长使古代的海港变成内陆城市；另一方面，波浪与风暴的作用不断啃噬海岸，以陆地的一部分为代价扩大了海洋的面积。海岸的地理轮廓始终在变化。对历史学家而言，我们的星球已成了另一个世界。一切都变了：大陆、海洋、海岸、种族、语言、风俗、身体与心智、情感、思想——一切。法兰西没入波涛之下，大西洋的洋底沐浴在阳光里，合众国的一部分消失了，大洋洲的位置上升起一片大陆，中国被淹没；有生之处成死地，有死之处育生机；昔日构成各国荣光与伟大的种种，处处沉入永恒的遗忘。今天我们中若有人移居火星，他会觉得比在这些未来的岁月流逝之后再回到地球更自在。
+
+如果我们向未来推进一两百万年，我们将目睹生命与万物的浩瀚消长。在这上万乃至两万个世纪的时期里，海浪多少次淹没了人类昔日的居所！大地又多少次从大洋的深渊中崭新地、焕然一新地重新露出！在太古时代，当这颗仍然炽热熔融的行星只覆盖着一层薄壳、在这层壳下灼热海洋的表面冷却凝固时，这些变化发生得突兀猛烈：天然屏障骤然崩塌、地震、火山喷发、山脉隆起。后来，随着表壳增厚固化，这些变化趋于缓慢；地球的缓慢收缩使固体外壳内部形成空腔，使外壳的一部分坍陷到液体核心之上，最终造成改变大陆轮廓的振荡运动。再往后，外部营力造成了不知不觉的变动：一方面，河流不断把高山的碎屑携往河口，填平海底，缓缓扩大陆地的面积，日久天长使古代的海港变成内陆城市；另一方面，波浪与风暴的作用不断啃噬海岸，以陆地的一部分为代价扩大了海洋的面积。海岸的地理轮廓始终在变化。对历史学家而言，我们的星球已成了另一个世界。一切都变了：大陆、海洋、海岸、种族、语言、风俗、身体与心智、情感、思想——一切。法兰西没入波涛之下，大西洋的洋底沐浴在阳光里，合众国的一部分消失了，大洋洲的位置上升起一片大陆，中国被淹没；有生之处成死地，有死之处育生机；昔日构成各国荣光与伟大的种种，处处沉入永恒的遗忘。今天我们中若有人移居火星，他会觉得比在这些未来的岁月流逝之后再回到地球更自在。
 
 ### III / III
 
@@ -2019,7 +2110,8 @@ Woman had acquired a perfect beauty. Her form had lost the fullness of the Greek
 Thanks to the progress in physiology, hygiene, and antiseptic science, as well as to the general well-being and intelligence of the race the duration of human life had been greatly prolonged, and it was not unusual to see persons who had attained the age of 150 years. Death had not been conquered, but the secret of living without growing old had been found, and the characteristics of youth were retained beyond the age of one hundred.
 
 ===Chinese===
-几乎人人都有智慧。他们含笑忆起祖先那孩子气的抱负——祖先们渴望的是成为某个「人物」而非某件「东西」，为外在的排场狂热争斗。他们已经懂得：幸福寓于灵魂，满足唯在求索，爱是心中的太阳，生命短促，不该浮皮潦草地度过；于是人人都幸福地享有良心的自由，对那些生不带来死不带去的东西毫不挂怀。
+
+几乎人人都有智慧。他们含笑忆起祖先那孩子气的抱负——祖先们渴望的是成为某个「人物」而非某件「东西」，为外在的排场狂热争斗。他们已经懂得：幸福寓于灵魂，满足唯在学问，爱是心中的太阳，生命短促，不该浮皮潦草地度过；于是人人都幸福地享有良心的自由，对那些生不带来死不带去的东西毫不挂怀。
 
 女子获得了完美的美。她的形体失去了希腊模特儿的丰腴，变得更修长；她的皮肤是半透明的白皙；她的眼睛被梦想之光照亮；她那丝绸般的长发，深栗色中融汇着落日的全部红晕，如荡漾的波光倾泻而下；沉重的兽性下颚变得理想化了，嘴变小了；面对那甜美的微笑，看见柔软的玫瑰色双唇之间露出的夺目珍珠，人们简直无法理解，从前的恋人怎么能在昔日女子的唇上印下那样炽热的吻——那些女子牙齿的标本还保存在人种学博物馆里，形状与兽齿相似。这真仿佛诞生了一个新的种族，远远胜过亚里士多德、开普勒、维克多·雨果、弗里内（Phryne）或普瓦捷的狄安娜（Diana of Poictiers）所属的那个种族。
 
@@ -2197,9 +2289,10 @@ The last habitable regions of the globe were two wide valleys near the equator, 
 As the atmosphere contained no aqueous vapor, the sky was always cloudless, and there was neither rain nor snow. The sun, less dazzling and less hot than formerly, shone with the yellowish splendor of a topaz. The color of the sky was sea-green rather than blue. The volume of the atmosphere had diminished considerably. Its oxygen and nitrogen had become in part fixed in metallic combinations, as oxides and nitrides, and its carbonic acid had slowly increased, as vegetation, deprived of water, became more and more rare and absorbed an ever decreasing amount of this gas. But the mass of the Earth, owing to the constant fall of meteorites, bolides and uranolites, had increased with time; so that the atmosphere, though considerably less in volume, had retained its density and exerted nearly the same pressure.
 
 ===Chinese===
+
 全球最后可居住的地区是赤道附近的两条宽阔谷地——干涸海洋的盆地；谷地很浅，因为总地面几乎绝对平整。看不到山峰、沟壑或荒峡，没有一条林木葱茏的山谷、一处峭壁；世界是一片辽阔的平原，河流与海洋已从其上渐渐消失。但由于气象营力——降雨与溪流——的作用已随水的流失而减弱，海底最后的洼地没有被完全填平，留下了一些浅浅的谷地，作为往昔地球构造的遗迹。这些谷地里还残存着一点冰和湿气，但大气中的水循环已经停止，河水在地下河道里流淌，宛如看不见的脉络。
 
-由于大气中不含水汽，天空永远无云，既无雨也无雪。太阳不如从前那样灼目和炙热，闪耀着黄玉般的淡黄光辉。天空的颜色与其说是蓝，不如说是海绿。大气的体积已大为缩小。其中的氧和氮有一部分已固定为金属化合物——氧化物和氮化物——而碳酸却在缓慢增加，因为缺水的植被越来越稀少，吸收这种气体的量日益减少。但地球的质量，由于陨石、火流星和陨星的不断坠落，却随时间增加了；因此大气虽然体积大为缩小，却保持着密度，施加的压力几乎照旧。
+由于大气中不含水汽，天空永远无云，既无雨也无雪。太阳不如从前那样灼目和炙热，闪耀着黄玉般的淡黄光辉。天空的颜色与其说是蓝，不如说是海绿。大气的体积已大为缩小。其中的氧和氮有一部分已固定为金属化合物——氧化物和氮化物——而碳酸却在缓慢增加，因为缺水的植被越来越稀少，吸收这种气体的量日益减少。但地球的质量，由于陨星、火流星和陨石的不断坠落，却随时间增加了；因此大气虽然体积大为缩小，却保持着密度，施加的压力几乎照旧。
 
 ===Original===
 Strangely enough, the snow and ice had diminished as the Earth grew cold; the cause of this low temperature was the absence of water vapor from the atmosphere, which had decreased with the superficial area of the sea. As the water penetrated the interior of the Earth and the general level became more uniform, first the depth and then the area of seas had been reduced, the invisible envelope of aqueous vapor had lost its protecting power, and the day came when the return of the heat received from the sun was no longer prevented, it was radiated into space as rapidly as it was received, as if it fell upon a mirror incapable of absorbing its rays.
@@ -2231,9 +2324,10 @@ As for the other latitudes, they had been totally uninhabitable for thousands of
 Later still, toward the end, only two groups of a few hundred human beings were left, occupying the last surviving centers of industry. From all the rest of the globe the human race had slowly but inexorably disappeared—dried up, exhausted, degenerated, from century to century, through the lack of an assimilable atmosphere and sufficient food. Its last remnants seemed to have lapsed back into barbarism, vegetating like the Eskimo of the north. These two ancient centers of civilization, themselves yielding to decay, had survived only at the cost of a constant struggle between industrial genius and implacable nature.
 
 ===Chinese===
+
 至于其他纬度，早在几千年前就完全无法居住了，尽管人们做过一切在那里生存的努力。在巴黎、尼斯、罗马、那不勒斯、阿尔及尔和突尼斯的纬度上，大气的保护作用已完全停止，斜射的阳光不足以温暖冻结到极深处的土壤——那简直像一块实实在在的冰。世界人口从一百亿逐渐减少到九十亿、八十亿、再七十亿，那时地球表面尚有一半可以居住。随着可居住地带越来越收缩于赤道，人口进一步减少，人的平均寿命也同样缩短；终于到了只剩几亿人的时候，他们一群一群散居在赤道沿线，仅靠艰辛而科学的工业技艺维持生命。
 
-再往后，临近终点时，只剩下两群共几百人，占据着最后幸存的工业中心。在地球其余的一切地方，人类已经缓慢而无可挽回地消失了——由于缺乏可以同化的大气和充足的食物，一个世纪又一个世纪地干瘪、耗竭、退化。他们最后的残余似乎又堕回了野蛮状态，像北方的爱斯基摩人那样苟延残喘。这两处古老的文明中心，自身也在衰朽，全靠工业天才与无情自然之间的不断搏斗才得以存续。
+再往后，临近终点时，只剩下两群各几百人，占据着最后幸存的工业中心。在地球其余的一切地方，人类已经缓慢而无可挽回地消失了——由于缺乏可以同化的大气和充足的食物，一个世纪又一个世纪地干瘪、耗竭、退化。他们最后的残余似乎又堕回了野蛮状态，像北方的爱斯基摩人那样苟延残喘。这两处古老的文明中心，自身也在衰朽，全靠工业天才与无情自然之间的不断搏斗才得以存续。
 
 ===Original===
 Even here, between the tropics and the equator, the two remaining groups of human beings which still contrived to exist in face of a thousand hardships which yearly became more insupportable, did so only by subsisting, so to speak, on what their predecessors had left behind. These two ocean valleys, one of which was near the bottom of what is now the Pacific ocean, the other to the south of the present island of Ceylon, had formerly been the sites of two immense cities of glass—iron and glass having been, for a long time, the materials chiefly employed in building construction. They resembled vast winter-gardens, without upper stories, with transparent ceilings of immense height. Here were to be found the last plants, except those cultivated in the subterranean galleries leading to rivers flowing under ground.
@@ -2259,7 +2353,8 @@ The last servants, long before developed by education from the simian race, had 
 It was evident that the race was irrevocably doomed. Science had disappeared with scientists, art with artists, and the survivors lived only upon the past. The heart knew no more hope, the spirit no ambition. The light was in the past; the future was an eternal night. All was over. The glories of days gone by had forever vanished. If, in preceding centuries, some traveller, wandering in these solitudes, thought he had rediscovered the sites of Paris, Rome, or the brilliant capitals which had succeeded them, he was the victim of his own imagination; for these sites had not existed for millions of years, having been swept away by the waters of the sea. Vague traditions had floated down through the ages, thanks to the printing-press and the recorders of the great events of history; but even these traditions were uncertain and often false. For, as to Paris, the annals of history contained only some references to a maritime Paris; of its existence as the capital of France for thousands of years, there was no trace nor memory. The names which to us seem immortal, Confucius, Plato, Muhammad, Alexander, Caesar, Charlemagne, and Napoleon, had perished and were forgotten. Art had, indeed, preserved noble memories; but these memories did not extend as far back as the infancy of humanity, and reached only a few million years into the past. Omegar lingered in an ancient gallery of pictures, bequeathed by former centuries, and contemplated the great cities which had disappeared. Only one of these pictures related to what had once been Europe, and was a view of Paris, consisting of a promontory projecting into the sea, crowned by an astronomical temple and gay with helicopterons circling above the lofty towers of its terraces. Immense ships were plowing the sea. This classic Paris was the Paris of the one hundred and seventieth century of the Christian era, corresponding to the one hundred and fifty-seventh of the astronomical era—the Paris which existed immediately prior to the final submergence of the land. Even its name had changed; for words change like persons and things. Nearby, other pictures portrayed the great but less ancient cities which had risen in America, Australia, Asia, and afterwards upon the continents which had emerged from the ocean. And so this museum of the past recalled in succession the passing pomps of humanity down to the end.
 
 ===Chinese===
-种族的覆灭已无可挽回。科学随科学家一同消失，艺术随艺术家一同消失，幸存者只是靠过去活着。心里不再有希望，精神不再有抱负。光明在过去；未来是永恒的黑夜。一切都完了。往昔的荣光已永远消逝。倘若在前几个世纪里，有哪个旅行者徘徊于这些荒寂之中，以为重新找到了巴黎、罗马或那些继起的辉煌都城的故址，那他不过是自己想象的牺牲品；因为这些故址已有几百万年不复存在，早被海水扫荡一空。朦胧的传说得以流传千载，全靠印刷术和那些历史大事的记录者；但连这些传说也不确定，而且往往失实。至于巴黎，史册里只有几处关于一座滨海巴黎的记载；它作为法兰西都城存在了几千年这件事，没有任何痕迹，也没有任何记忆。在我们看来不朽的那些名字——孔子、柏拉图、穆罕默德、亚历山大、恺撒、查理曼和拿破仑——都已死去，都被遗忘。艺术确实保存了高贵的记忆；但这些记忆并不能上溯到人类的婴孩时代，只能追溯到几百万年前。欧米伽尔在一座古老的画廊里流连，那是前几个世纪遗赠下来的，他凝视着那些已经消失的伟大城市。其中只有一幅画的是昔日的欧罗巴，是一幅巴黎的景色：一道海岬伸入海中，顶上矗立着一座天文圣殿，直升机（helicopterons）在层层高塔的上空盘旋，给平台平添生趣。巨轮正在耕犁海面。这座古典的巴黎是基督教纪元一百七十世纪的巴黎，相当于天文学纪元一百五十七世纪——即陆地最终沉没之前不久的巴黎。连它的名字也变了；因为词语同人、同事物一样会变。近旁的其他画作，描绘的是崛起于美洲、澳大利亚、亚洲以及后来从大洋中升起的诸大陆上的伟大而较晚的城市。这座往昔的博物馆就这样依次唤起人类接连逝去的浮华，直到尽头。
+
+种族的覆灭已无可挽回。科学随科学家一同消失，艺术随艺术家一同消失，幸存者只是靠过去活着。心里不再有希望，精神不再有抱负。光明在过去；未来是永恒的黑夜。一切都完了。往昔的荣光已永远消逝。倘若在前几个世纪里，有哪个旅行者徘徊于这些荒寂之中，以为重新找到了巴黎、罗马或那些继起的辉煌都城的故址，那他不过是自己想象的牺牲品；因为这些故址已有几百万年不复存在，早被海水扫荡一空。朦胧的传说得以流传千载，全靠印刷术和那些历史大事的记录者；但连这些传说也不确定，而且往往失实。至于巴黎，史册里只有几处关于一座滨海巴黎的记载；它作为法兰西都城存在了几千年这件事，没有任何痕迹，也没有任何记忆。在我们看来不朽的那些名字——孔子、柏拉图、穆罕默德、亚历山大、恺撒、查理曼和拿破仑——都已死去，都被遗忘。艺术确实保存了高贵的记忆；但这些记忆并不能上溯到人类的婴孩时代，只能追溯到几百万年前。欧米伽尔在一座古老的画廊里流连，那是前几个世纪遗赠下来的，他凝视着那些已经消失的伟大城市。其中只有一幅画的是昔日的欧洲，是一幅巴黎的景色：一道海岬伸入海中，顶上矗立着一座天文圣殿，直升机（helicopterons）在层层高塔的上空盘旋，给平台平添生趣。巨轮正在耕犁海面。这座古典的巴黎是基督教纪元一百七十世纪的巴黎，相当于天文学纪元一百五十七世纪——即陆地最终沉没之前不久的巴黎。连它的名字也变了；因为词语同人、同事物一样会变。近旁的其他画作，描绘的是崛起于美洲、澳大利亚、亚洲以及后来从大洋中升起的诸大陆上的伟大而较晚的城市。这座往昔的博物馆就这样依次唤起人类接连逝去的浮华，直到尽头。
 
 ===Original===
 The end! The hour had struck on the timepiece of destiny. Omegar knew the life of the world henceforth was in the past, that no future existed for it, and that the present even was vanishing like the dream of a moment. The last heir of the human race felt the overwhelming sentiment of the vanity of things. Should he wait for some inconceivable miracle to save him from his fate? Should he bury his companions, and share their tomb with them? Should he endeavor to prolong for a few days, a few weeks, a few years even, a solitary, useless and despairing existence? All day long he wandered through the vast and silent galleries, and at night abandoned himself to the drowsiness which oppressed him. All about him was dark—the darkness of the sepulchre.
@@ -2309,7 +2404,8 @@ It was still in working order, like a clock which has been wound up. For thousan
 Eva returned to the body of her mother, and once more took the cold hands in her own. The psychic faculties of the race in these its latter days had acquired, as we have said, transcendent powers, and she thought for a moment to summon her mother from the tomb. It seemed to her as if she must have one more approving glance, one more counsel. A single idea took possession of her, so fascinating her that she even lost the desire to die. She saw afar the soul which should respond to her own. Every man belonging to that company of which she was the last survivor had died before her birth. Woman had outlived the sex once called strong. In the pictures upon the walls of the great library, in books, engravings and statues, she saw represented the great men of the city, but she had never seen a living man; and still dreaming, strange and disquieting forms passed before her. She was transported into an unknown and mysterious world, into a new life, and love did not seem to be yet wholly banished from earth. During the reign of cold, all electrical communication between the two last cities left upon the Earth had been interrupted. Their inhabitants could speak no more with each other, see each other no more, nor feel each other’s presence. Yet she was as well acquainted with the ocean city as if she had seen it, and when she fixed her eyes upon the great terrestrial globe suspended from the ceiling of the library, and then, closing them, concentrated all her will and psychic power upon the object of her thoughts, she acted at a distance as effectively, though in a different way, as in former days men had done when communicating with each other by electricity. She called, and felt that another heard and understood. The preceding night she had transported herself to the ancient city in which Omegar lived, and had appeared to him for an instant in a dream. That very morning she had witnessed his despairing act and by a supreme effort of the will had arrested his arm. And now, stretched in her chair beside the dead body of her mother, heavy with sleep, her solitary soul wandered in dreams above the ocean city, seeking the companionship of the only mate left upon the Earth. And far away, in that ocean city, Omegar heard her call. Slowly, as in a dream, he ascended the platform from which the airships used to take their flight. Yielding to a mysterious influence, he obeyed the distant summons. Speeding toward the west, the electric airship passed above the frozen regions of the tropics, once the site of the Pacific ocean, Polynesia, Malaisia and the Sunda islands, and stopped at the landing of the crystal palace. The young girl, startled from her dream by the traveller, who fell from the air at her feet, fled in terror to the farther end of the immense hall, lifting the heavy curtain of skin which separated it from the library. When the young man reached her side, he stopped, knelt, and took her hand in his, saying simply: “You called me. I have come.” And then he added: “I have known you for a long time. I knew that you existed, I have often seen you; you are the constant thought of my heart, but I did not dare to come.”
 
 ===Chinese===
-伊娃（Eva）回到母亲遗体旁，又一次把那双冰冷的手握在自己手里。如前所述，人类的心灵官能在末期已获得超凡的力量，她一时起了念头，想把母亲从坟墓中唤回。她觉得仿佛必须再看一眼赞许的目光，再听一句叮嘱。一个念头攫住了她，那样令她着迷，以致连死的欲望都消失了。她远远望见了那颗应当回应她自己的灵魂。属于她所承继的那群人的男子，都在她出生之前死去。女子比那个曾被称作强壮的性别活得更久。在大图书馆墙壁上的画里，在书籍、版画和雕像中，她见过这座城市伟人的形象，但她从未见过一个活着的男人；于是在冥想之中，奇异而不安的形影从她眼前掠过。她被带入一个未知而神秘的世界，带入一种新的生命，爱似乎还没有完全从地球上放逐。寒冷统治期间，地球上最后剩下的两座城市之间的一切电气通信都中断了。两城的居民再不能彼此交谈，再不能相见，再不能感知彼此的存在。然而她对那座海洋之城了如指掌，仿佛亲眼见过；当她凝视着悬挂在图书馆天花板上的大地球仪，然后闭上眼睛，把全部意志和心灵力集中于她所思的对象时，她便在远处发生作用，效力不减当年人们用电互通音讯，只是方式不同。她呼唤着，并感到有一个人听见并理解了。前一夜，她曾把自己移送到欧米伽尔居住的古城，在一瞬的梦里向他显现。就在那天早晨，她目睹了他绝望的举动，以极度的意志努力按住了他的手臂。此刻，她躺在母亲遗体旁的椅中，睡意沉重，她孤独的灵魂在梦中飞越海洋之城，寻求地球上仅剩的伴侣的陪伴。而在远方，在那座海洋之城里，欧米伽尔听见了她的呼唤。慢慢地，如在梦中，他登上飞艇从前起飞的平台。他屈服于一种神秘的影响，服从了遥远的召唤。电飞艇向西疾驰，越过热带冰封的地域——昔日的太平洋、波利尼西亚、马来群岛和巽他群岛的故址——停在水晶宫的落客台上。少女被这位从空中跌落在她脚边的旅人从梦中惊起，惊恐地逃到大厅尽头的远处，掀起把大厅与图书馆隔开的沉重的皮帘。当青年男子走到她身边时，他停下脚步，跪了下来，把她的手握在自己手里，简单地说：「是你呼唤我。我来了。」随后他又说：「我认识你很久了。我知道你的存在，我时常看见你；你是我心中不变的思念，但我不敢前来。」
+
+伊娃（Eva）回到母亲遗体旁，又一次把那双冰冷的手握在自己手里。如前所述，人类的心灵官能在末期已获得超凡的力量，她一时起了念头，想把母亲从坟墓中唤回。她觉得仿佛必须再看一眼赞许的目光，再听一句叮嘱。一个念头攫住了她，那样令她着迷，以致连死的欲望都消失了。她远远望见了那颗应当回应她自己的灵魂。属于她所承继的那群人的男子，都在她出生之前死去。女子比那个曾被称作强壮的性别活得更久。在大图书馆墙壁上的画里，在书籍、版画和雕像中，她见过这座城市伟人的形象，但她从未见过一个活着的男人；于是在冥想之中，奇异而不安的形影从她眼前掠过。她被带入一个未知而神秘的世界，带入一种新的生命，爱似乎还没有完全从地球上放逐。寒冷统治期间，地球上最后剩下的两座城市之间的一切电气通信都中断了。两城的居民再不能彼此交谈，再不能相见，再不能感知彼此的存在。然而她对那座海洋之城了如指掌，仿佛亲眼见过；当她凝视着悬挂在图书馆天花板上的大地球仪，然后闭上眼睛，把全部意志和心灵力集中于她所思的对象时，她便在远处发生作用，效力不减当年人们用电互通音讯，只是方式不同。她呼唤着，并感到有一个人听见并理解了。前一夜，她曾把自己移送到欧米伽尔居住的古城，在一瞬的梦里向他显现。就在那天早晨，她目睹了他绝望的举动，以极度的意志努力按住了他的手臂。此刻，她躺在母亲遗体旁的椅中，睡意沉重，她孤独的灵魂在梦中飞越海洋之城，寻求地球上仅剩的伴侣的陪伴。而在远方，在那座海洋之城里，欧米伽尔听见了她的呼唤。慢慢地，如在梦中，他登上飞艇从前起飞的平台。他屈服于一种神秘的影响，服从了遥远的召唤。电动飞艇向西疾驰，越过热带冰封的地域——昔日的太平洋、波利尼西亚、马来群岛和巽他群岛的故址——停在水晶宫的起落台上。少女被这位从空中跌落在她脚边的旅人从梦中惊起，惊恐地逃到大厅尽头的远处，掀起把大厅与图书馆隔开的沉重的皮帘。当青年男子走到她身边时，他停下脚步，跪了下来，把她的手握在自己手里，简单地说：「是你呼唤我。我来了。」随后他又说：「我认识你很久了。我知道你的存在，我时常看见你；你是我心中不变的思念，但我不敢前来。」
 
 ===Original===
 She bade him rise, saying: “My friend, I know that we are alone in the world, and that we are about to die. A will stronger than my own compelled me to call you. It seemed as if it were the supreme desire of my mother, supreme even in death. See, she sleeps thus since yesterday. How long the night is!”
@@ -2389,9 +2485,10 @@ This last human pair struggled against these insurmountable obstacles, and recog
 He thought that, perhaps, there still existed, somewhere upon the Earth, a spot which had retained a little of that life-giving water without which existence was impossible; and, although already they were both almost without strength, he formed the supreme resolution of setting out to seek for it. The electric aeronef was still in working order. Forsaking the city which was now only a tomb, the two last survivors of a vanished humanity abandoned these inhospitable regions and set out to seek some unknown oasis.
 
 ===Chinese===
+
 这最后的一对人与这些无法逾越的障碍搏斗，认识到再斗下去也是徒劳，但他们不肯向死亡低头。相识之前，他们曾无畏地等待死亡。如今，每个人都想保卫对方、保卫所爱的人，抵御无情的命运。一想到欧米伽尔没有生气地躺在自己身旁，伊娃便充满无法承受的痛楚。而他也徒然渴望把心爱的人从一个注定衰朽的世界带走，同她一起飞向那颗等待着他们的辉煌的木星，不肯让他所崇拜的躯体留给地球。
 
-他想，地球上或许还有什么地方，存留着一点那赋予生命的水——没有它，生存便不可能——于是，尽管两人都几乎没有了力气，他下定了最后的决心：出发去找。电飞行器还能运转。这两位消失了的人类最后的幸存者，抛下那座如今只是坟墓的城市，离开这些不宜居住的地区，启程去寻找某处未知的绿洲。
+他想，地球上或许还有什么地方，存留着一点那赋予生命的水——没有它，生存便不可能——于是，尽管两人都几乎没有了力气，他下定了最后的决心：出发去找。电动飞行器还能运转。这两位消失了的人类最后的幸存者，抛下那座如今只是坟墓的城市，离开这些不宜居住的地区，启程去寻找某处未知的绿洲。
 
 ===Original===
 The ancient kingdoms of the world passed under their feet. They saw the remains of great cities, made illustrious by the splendors of civilization, lying in ruins along the equator. The silence of death covered them all. Omegar recognized the ancient city which he had recently left, but he knew that there, also the supreme source of life was lacking, and they did not stop. They traversed thus, in their solitary airship, the regions which had witnessed the last stages of the life of humanity; but death, and silence, and the frozen desert was everywhere. No more fields, no more vegetation; the watercourses were visible as on a map, and it was evident that along their banks life had been prolonged; but they were now dried up forever. And when, at times, some motionless lake was distinguished in the lower level, it was like a lake of stone; for even at the equator the sun was powerless to melt the eternal ice. A kind of bear, with long fur, was still to be seen wandering over the frozen earth, seeking in the crevices of the rocks its scanty vegetable food. From time to time, also, they descried a kind of penguin and sea-cows walking upon the ice, and large, gray polar birds in awkward flight, or alighting mournfully.
@@ -2435,11 +2532,12 @@ At the same moment they heard behind them a slight noise, issuing from the ancie
 “I was Cheops, King of Egypt, and I reigned over this country in the early days of the world. As a slave, I have since expiated my crimes in many existences, and when at length my soul deserved immortality I lived upon Neptune, Ganymede, Rhea, Titan, Saturn, Mars, and other worlds as yet unknown to you. Jupiter is now my home. In the days of humanity’s greatness, Jupiter was not habitable for intelligent beings. It was passing through the necessary stages of preparation. Now this immense world is the heir to all human achievement. Worlds succeed each other in time as in space. All is eternal, and merges into the divine. Confide in me, and follow me.”
 
 ===Chinese===
+
 就在同一刻，他们听见身后传来一阵轻微的响动，出自基奥普斯（Cheops）的古墓，一种像风拂树叶的声响。他们战栗着，一同朝声音来处转过身去。一个白色的影子，仿佛自行发光——夜已黑，又没有月亮——与其说是走来，不如说是飘到他们跟前，停在他们惊讶的目光之前。
 
 「不要怕，」它说。「我来寻找你们。不，你们不会死。从来没有人死过。时间流入永恒；永恒长存。
 
-「我曾是在埃及王基奥普斯，在世界之初统治过这个国度。此后我做过奴隶，在多次轮回中赎了我的罪；当我的灵魂终于配得上不朽时，我先后生活在海王星、木卫三、土卫五、土卫六、土星、火星以及其他你们还不知道的世界上。如今木星是我的家园。在人类伟大的时代，木星还不宜于智慧生命居住。它正经历必不可少的准备阶段。如今这个浩大的世界是人类一切成就的继承者。诸世界在时间中相续，一如在空间中相续。一切皆永恒，并融入神性。信赖我，跟我来。」
+「我曾是埃及王基奥普斯，在世界之初统治过这个国度。此后我做过奴隶，在多次轮回中赎了我的罪；当我的灵魂终于配得上不朽时，我先后生活在海王星、木卫三、土卫五、土卫六、土星、火星以及其他你们还不知道的世界上。如今木星是我的家园。在人类伟大的时代，木星还不宜于智慧生命居住。它正经历必不可少的准备阶段。如今这个浩大的世界是人类一切成就的继承者。诸世界在时间中相续，一如在空间中相续。一切皆永恒，并融入神性。信赖我，跟我来。」
 
 ===Original===
 And as the old Pharaoh was still speaking, they felt a delicious fluid penetrate their souls, as sometimes the ear is filled with an exquisite melody. A sense of calm and transcendent happiness flowed in their veins. Never, in any dream, in any ecstasy, had they ever experienced such joy.
@@ -2517,9 +2615,10 @@ The entire history of terrestrial life is before our eyes. It has its commenceme
 For a long time after the Earth had ceased to be the abode of life, the colossal worlds of Jupiter and Saturn, passing more slowly from their solar to their planetary stage, reigned in their turn among the planets, with the splendor of a vitality incomparably superior to that of our Earth. But they, also, waxed old and descended into the night of the tomb.
 
 ===Chinese===
+
 考察地球的既往，我们可以回到这样一段时间：我们的行星在太空中闪耀，是一颗真正的太阳，外观一如现在的木星和土星，裹着饱含暖雾的稠密大气；我们可以追随它的种种变迁，直到人类的时代。我们已经看到，当它的热完全消散、水被吸收、大气中的水汽散尽、大气本身也被或多或少吸收之后，我们的行星想必呈现出的模样，正是望远镜里那些广袤的月球荒漠的样子（由于地球特有因素的作用，略有差异）：带着它最后的地理轮廓、干涸的海岸与水道，一具行星的尸体，一个死寂冰封的世界。然而它的怀抱里还存着一份未耗尽的能量——绕太阳公转的能量；这份能量若因运动的骤然毁灭而转化为热，足以把它熔化，并使它部分化为蒸气，从而开启一个新纪元；但这只能维持一瞬，因为公转一旦被摧毁，地球便会坠入太阳，它的独立存在便告终结。倘若突然被遏止，它将沿直线向太阳坠落，速度越来越快，六十五天抵达太阳；倘若它的运动被逐渐遏止，它将沿螺旋线运行，最终被中央的巨星吞没。
 
-地球生命的全部历史就在我们眼前。它有开端，有终结；它的绵延，无论由多少个世纪组成，前其后后都是永恒——其实不过是迷失在永恒中的一瞬。
+地球生命的全部历史就在我们眼前。它有开端，有终结；它的绵延，无论由多少个世纪组成，其前其后都是永恒——其实不过是迷失在永恒中的一瞬。
 
 在地球不再是生命居所之后的很长时间里，木星和土星这些巨大的世界，较慢地从太阳阶段过渡到行星阶段，轮到它们在诸行星中称雄，焕发着远胜地球的生命力的光辉。但它们也衰老了，坠入了坟墓之夜。
 
@@ -2541,7 +2640,8 @@ The heat emitted every second is equal to that which would result from the combu
 Well! to maintain this source of heat it is only necessary that the rate of condensation should be such that the Sun’s diameter should decrease seventy-seven meters a year, or one kilometer in thirteen years. This contraction is so gradual that it would be wholly imperceptible. Nine thousand five hundred years would be required to reduce the diameter by one single second of arc. Even if the Sun be actually in a gaseous state, its temperature, so far from growing less, or even remaining stationary, would increase by the very fact of contraction; for if on the one hand the temperature of a gaseous body falls when it condenses, on the other hand the heat generated by contraction is more than sufficient to prevent a fall in temperature, and the amount of heat increases until a liquid state is reached. The Sun seems to have reached this stage.
 
 ===Chinese===
-太阳每秒发出的热，等于一万一千六百万亿吨煤同时燃烧所产生的热！地球只截获辐射热的两亿分之一，而这两亿分之一就足以维持全部地球生命。太阳向空间辐射的每六千七百万道光与热线中，只有一道被行星接收和利用。
+
+太阳每秒发出的热，等于一万一千六百万亿吨煤同时燃烧所产生的热！地球只截获辐射热的五亿分之一，而这五亿分之一就足以维持全部地球生命。太阳向空间辐射的每六千七百万道光与热线中，只有一道被行星接收和利用。
 
 好！要维持这个热源，只需凝聚的速率恰好使太阳的直径每年缩短七十七米，即十三年缩短一公里。这种收缩极其缓慢，将完全无法察觉。要把直径缩小一角秒，需要九千五百年。即使太阳确实处于气态，它的温度非但不会降低、甚至不会保持不变，反而会因收缩而升高；因为气体凝聚时温度固然下降，但另一方面，凝聚所产生的热又足以阻止温度下降，热量不断增加，直到达到液态。太阳似乎已到了这一阶段。
 
@@ -2743,7 +2843,8 @@ The immense gaseous nebula, which absorbed all former worlds, thus transformed i
 So another universe began, whose genesis some future Moses and Laplace would tell, a new creation, extraterrestrial, superhuman, inexhaustible, resembling neither the Earth nor Mars, nor Saturn, nor the Sun.
 
 ===Chinese===
-于是，在空间的大夜里，这两个巨大天体的撞击骤然燃起一场惊人的大火，一片浩瀚的气体星云形成了，它像一道炽烈的火焰颤抖了片刻，随后驰入未知的疆域。它的温度高达数百万度。此地曾是土、水、空气、矿物、植物、原子的一切；曾构成人的一切——他的血肉、他搏动的心、他闪光的眼睛、他持械的手、他思考的脑、他令人心醉的美；征服者与被征服者、刽子手与受难者，还有那些仍戴着物质枷锁的低等灵魂——一切都化成了火。火星、金星、木星、土星和其他诸世界也是如此。这是可见自然的复活。而那些获得了不朽的高等灵魂，继续活在不朽的心灵宇宙的层级之中，永远。人类的意识存在已达到理想之境。人类经轮回穿越诸世界，与上帝同在、进入新的生命，摆脱了物质的重负，在永恒的光中携着无尽的进步翱翔。
+
+于是，在空间的大夜里，这两个巨大天体的撞击骤然燃起一场惊人的大火，一片浩瀚的气体星云形成了，它像一道炽烈的火焰颤抖了片刻，随后驰入未知的疆域。它的温度高达数百万度。此地曾是土、水、空气、矿物、植物、原子的一切；曾构成人的一切——他的血肉、他搏动的心、他闪光的眼睛、他持械的手、他思考的脑、他令人心醉的美；征服者与被征服者、刽子手与受难者，还有那些仍戴着物质枷锁的低等灵魂——一切都化成了火。火星、金星、木星、土星和其他诸世界也是如此。这是可见自然的复活。而那些获得了不朽的高等灵魂，继续永生于不可见的心灵宇宙的层级之中。人类的意识存在已达到理想之境。人类经轮回穿越诸世界，与上帝同在、进入新的生命，摆脱了物质的重负，在永恒的光中携着无尽的进步翱翔。
 
 这片吞没了此前一切世界的巨大气体星云——万物由此化作了蒸气——开始自转。在这片原始星雾的凝聚带里，新的世界诞生了，一如当年的地球。
 

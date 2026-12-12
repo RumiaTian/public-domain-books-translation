@@ -193,7 +193,7 @@ She slipped from the bed to the floor, buried her face in her hands and shook li
 
 她从床上滑到地板，双手埋住脸，抖得像一片叶子。
 
-「我面对不了，」她狂乱地说。「三天前我还承受得起，如今太迟了。两天前，我世界的面貌改变了。是我们一同改变的，约拿，你和我。可我们改变它的时候，也把一副轭套上了自己的脖颈。……拿五十万个世界来换，我也不肯回头——我们的轭是我的骄傲与荣光，是女人戴过的最可爱的珍宝。他们本来要给我刺青，约拿——要把你的名字刺在我背上。我巴不得上天让他们真刺了：可那也及不上我们两天前一同套上的这副轭。而如今我得驮着……我们的轭……独自一个。……两个人分担时，它轻若无物。它没有分量。我本会日夜戴着它，生活反倒因它在而更觉轻盈。可独自一个，约拿……*独自一个*。脖上架着磨盘，我怎能抬头？共轭的伴去了，我怎能抬起心来？」
+「我面对不了，」她狂乱地说。「三天前我还承受得起，如今太迟了。两天前，我世界的面貌改变了。是我们一同改变的，约拿，你和我。可我们改变它的时候，也把一副轭套上了自己的脖颈。……拿五千万个世界来换，我也不肯回头——我们的轭是我的骄傲与荣光，是女人戴过的最可爱的珍宝。他们本来要给我刺青，约拿——要把你的名字刺在我背上。我巴不得上天让他们真刺了：可那也及不上我们两天前一同套上的这副轭。而如今我得驮着……我们的轭……独自一个。……两个人分担时，它轻若无物。它没有分量。我本会日夜戴着它，生活反倒因它在而更觉轻盈。可独自一个，约拿……*独自一个*。脖上架着磨盘，我怎能抬头？共轭的伴去了，我怎能抬起心来？」
 
 ===Original===
 Great beads of sweat were standing on Mansel’s brow: but his voice, though low, was steady as it had ever been.
@@ -249,8 +249,6 @@ Then he took a case from his pocket and straightened his back.
 
 「我得打一针，」他说。「请去看看那间屋子可已备妥，再抬一扇窗板或随便什么能抬他的东西进来。」
 
----
-
 ===Original===
 “You see,” said George, “it was like this. I knew it was a chance in a million, but there was the car waiting, and the bookseller ready to help. I would have gone to Innsbruck, for I hadn’t much hope of Lass. ‘Can there any good thing come out of Nazareth?’ But my father’s a doctor, you know, and I knew we were up against time﻿—haemorrhage. You don’t die of the wound: you die of the loss of blood. I tell you, I had next to no hope.﻿ ﻿…
 “All the way I kept wondering how I could smother the rumours my action was going to start. Call in a doctor, and you always open the sluice. When I thought of the flood behind, my foot went out to the brake. It amounted to this﻿—I was putting all our shirts on the rankest outsider that ever was saddled up. Then I thought of the shock his death would be to Adèle and the awful look in your face as we carried him in.﻿ ﻿…
@@ -288,7 +286,7 @@ Then he took a case from his pocket and straightened his back.
 
 「随后拉赫尔发出一声像苏打虹吸壶放气似的动静，把他那份捡了起来。……
 
-「唉，他家附设着一间小诊所。动手术要用的东西一应俱全，唾手可得。没有布欣格，他本来就毫无指望——从 *A* 到 *Z* 忘了个干净。可布欣格是懂行的。他叫来纸笔，开出一张单子。写完又从头核对一遍：然后把它交给拉赫尔，吩咐他『把那些东西搬上车』。五分钟后，我们在隔两条街的一家药房门口接上了他。」
+「唉，他家附设着一间小诊所。动手术要用的东西一应俱全，唾手可得。没有布欣格，他本来就毫无指望——从头到尾忘了个干净。可布欣格是懂行的。他叫来纸笔，开出一张单子。写完又从头核对一遍：然后把它交给拉赫尔，吩咐他『把那些东西搬上车』。五分钟后，我们在隔两条街的一家药房门口接上了他。」
 
 ===Original===
 “You’ve saved his life,” said I.
@@ -338,11 +336,11 @@ Until these grim rites were over, I could not rest, for, if dead men can tell no
 When we left the thicket, we took with us Punter and Bunch and cast them into the kitchen which they had turned into a gaol. When they saw their quarters, the two looked ready to burst: but, if they disliked their fortune, they had only themselves to thank. I do not suppose that hospitality was ever shown so grudgingly or taken so ill, but, though we hated their presence, we thought it wise not to enlarge them until we should leave the castle for good and all.
 
 ===Chinese===
-他回病房之后，乔治也带着拉赫尔动身，开车送他去拉斯，我们便把凯斯梅特的尸体抬上第二辆车，贝尔、罗利和我一路开上林子。在那里，我们把这厮安放进一个杀人犯所配得的安宁：我指望他在我们有生之年都躺得安稳，因为尽管想尽办法，我们也没法起出我的刀，只得让死者背上还牢牢钉着这份『文件』下葬。
+他回病房之后，乔治也带着拉赫尔动身，开车送他去拉斯，我们便把凯斯梅特的尸体抬上第二辆车，贝尔、罗利和我一路开上林子。在那里，我们把这厮安放进一个杀人犯所配得的安宁：我指望他在我们有生之年都躺得安稳，因为尽管想尽办法，我们也没法起出我的刀，只得让死者背上还牢牢钉着这份「文件」下葬。
 
 这些阴惨的仪式不完，我安不下心来：死人固然不会讲故事，尸体自己却会说话，我打定主意不冒一丝风险。乔治很快就回来了，所见相同，我们四个人发疯似的苦干，直到事情办完。
 
-离开林子时，我们带上了庞特和邦奇，把他们扔进他们曾改作牢房的那间厨房。一见自己的住处，那两位气得快要炸开：可他们若嫌这命运不好，只能怪他们自己。我想待客从未有过这般不情不愿、做客从未有过这般恼恨交加的，可我们虽然厌恶他们在跟前，却认定，在彻底弃堡而去之前，不给他们扩充地盘才是上策。
+离开林子时，我们带上了庞特和邦奇，把他们扔进他们曾改作牢房的那间厨房。一见自己的住处，那两位气得快要炸开：可他们若嫌这命运不好，只能怪他们自己。我想待客从未有过这般不情不愿、做客从未有过这般恼恨交加的，可我们虽然厌恶他们在跟前，却认定，在彻底弃堡而去之前，不放他们自由才是上策。
 
 ===Original===
 We then set the caretakers free.
@@ -364,7 +362,7 @@ The debt we owe to that man can never be paid. He had a heart of gold. Most brav
 ===Chinese===
 那天下午乔治开车去拉斯接拉赫尔，顺路从旅店里取回我们留着等回程用的那几件行李，又放出话去，说曼塞尔砸伤了脚，躺在一间农舍里，大有失去一条腿之虞，替拉赫尔撒好了口径的种子。我们把他送到拉斯以下几英里的一处岔道口，约定次日十点在那里碰头。
 
-书商则斩钉截铁，拒绝让我们送他一程。他坚称，他仍照来时的样子回去，才合我们的利益——如此方能未雨绸缪，一口咬定外头纵有风浪，也绝不与加斯城堡相干。他的女管家是个出了名的长舌妇，知道他那天本打算去城堡走走：因此任何凶险的流言，必定会径直传到他耳边，而他只要能撇清自己与干系，便能将流言一举扑灭。他坐过一回我们汽车一事也不难解释：汉伯里在岔路口遇上了他，正自狼狈，他便提出带汉伯里去外科医生的家。
+书商则斩钉截铁，拒绝让我们送他一程。他坚称，他仍照来时的样子回去，才合我们的利益——如此方能未雨绸缪，一口咬定外头纵有风浪，也绝不与加斯城堡相干。他的女管家是个出了名的长舌妇，知道他那天本打算去城堡走走：因此任何凶险的流言，必定会径直传到他耳边，而他只要能撇清自己与这场风波的干系，便能将流言一举扑灭。他坐过一回我们汽车一事也不难解释：汉伯里在岔路口遇上了他，正自狼狈，他便提出带汉伯里去外科医生的家。
 
 我们欠此人的恩情，永远偿不清。他有一副金子般的心。极其勇敢、缜密、善解人意，他投身我们这桩险事，如同投身自己的事，而且我想，他甘愿被绑上火刑柱，也决不肯说半句让我们为难的话。两位外科医生的沉默是我们买下的，连同他们的医术：看管人是惧于刑责：唯独书商守口如瓶、倾其所有，只因为他喜欢我们，而且我敢肯定，不曾指望分文报答。
 
@@ -392,8 +390,6 @@ Then the mists parted, and they said he would live.
 
 而后云开雾散，他们说他会活下来了。
 
----
-
 ===Original===
 “I think,” said Buchinger, “that he will recover fast. If all goes well, he can leave his bed in a fortnight, and in another week you may drive him home. But not before that. Tomorrow morning I shall return to Innsbruck, but shall visit him twice in each week until he is well. No doubt you will kindly convey me in one of your cars. Dr. Rachel must still attend him twice in the day: but, when a week has gone by, once in the day will do. I have told Miss Adèle that now his servant may very well take the night watch, and, if you do not want another patient upon your hands, I recommend you to insist that this is done.”
 Here something touched his leg, and we both looked down to see Tester wagging his tail.
@@ -414,7 +410,7 @@ I never saw the dog so use any other stranger, and he would not look at Rachel, 
 I do not seek to magnify his instinct, but, well as we knew him, these things astonished us all, and, if speech was denied him, he had, I think, another and finer faculty.
 
 ===Chinese===
-我从未见过这狗如此对待任何别的生人，而拉赫尔任凭满腔热忱，它连看也不看他一眼。凭着这份毫不含糊的识辨，他的一举一动如出一辙。我们在『石头回廊』里给他安了一只箱子，自曼塞尔中弹那天起，他就像只老鼠似的守在那里，最远只到台地为止——通往台地的门为他也为我们敞开着。他从不试图闯进病房，可无论昼夜，只要那扇门一开，他总是起身细听，焦灼地审视进出诸人的脸色。那黑色的三天里，日日如此。之后他便出门走动、自在逍遥，只在我们就寝时才回箱中去。后来终于到了那一天，曼塞尔要见他；我走到门口要出去寻他，他却早站在门槛上，一只前爪抬着，眼睛里是在寻求确认——确认他信以为真的事。
+我从未见过这狗如此对待任何别的生人，而拉赫尔任凭满腔热忱，它连看也不看他一眼。凭着这份毫不含糊的识辨，他的一举一动如出一辙。我们在「石头回廊」里给他安了一只箱子，自曼塞尔中弹那天起，他就像只老鼠似的守在那里，最远只到台地为止——通往台地的门为他也为我们敞开着。他从不试图闯进病房，可无论昼夜，只要那扇门一开，他总是起身细听，焦灼地审视进出诸人的脸色。那黑色的三天里，日日如此。之后他便出门走动、自在逍遥，只在我们就寝时才回箱中去。后来终于到了那一天，曼塞尔要见他；我走到门口要出去寻他，他却早站在门槛上，一只前爪抬着，眼睛里是在寻求确认——确认他信以为真的事。
 
 我无意夸大他的本能，可尽管我们知他甚深，这些事仍令我们人人惊奇，而且我想，他虽然被剥夺了言语，却另有一种更精微的官能。
 
@@ -469,8 +465,6 @@ Still the days went by, and no one troubled us: the visits were paid, and the wo
 
 ===Chinese===
 日子就这样一天天过去，没有人来搅扰我们：那几趟探望一一完毕，世人似乎毫无察觉：我们这份古怪的共同遗产，成了一种愉快的习惯：在阿黛尔的爱里，曼塞尔日见好转。
-
----
 
 ===Original===
 I was sitting on the terrace one morning, on a cushion of one of the cars, looking at the exquisite prospect and finding much virtue in sloth, when a hand came to rest upon my shoulder, and there was Adèle.
@@ -607,8 +601,6 @@ Then she put her hand to my lips.
 
 随后她把手贴上我的唇。
 
----
-
 ===Original===
 On the last day we spent at the castle, the bookseller came, by arrangement, to bid us “goodbye.”
 We made much of him, as was natural, but, when we had talked for a while and he had broken his fast, he begged us to let him ramble from room to room, “for my great desire,” he said, “was to make my guide pages more full, and never again shall I have an occasion like this.”
@@ -659,7 +651,7 @@ When we had finished our inspection and found all well, I sent Carson down, with
 ===Chinese===
 处处看不出我们住过的痕迹。
 
-我们在前厅造成的损坏已修缮完毕，餐厅里的弹孔均已堵平，打破的窗玻璃也换上了新的。各屋都已打扫干净，地板亮得像玻璃，床铺都撤了被褥：用过的床单亚麻归了看管人，由那妇人洗净交回库房：零碎的垃圾杂物，前一夜已运走，沉进我们所知道的一条十里外的河里。
+我们在前厅造成的损坏已修缮完毕，餐厅里的弹孔均已堵平，打破的窗玻璃也换上了新的。各屋都已打扫干净，地板亮得像玻璃，床铺都撤了被褥：用过的床单亚麻归了看管人，由那妇人洗净交回库房：零碎的垃圾杂物，前一夜已运走，沉进我们所知道的一条十英里外的河里。
 
 我们查看完毕，见诸事妥帖，我便打发卡森带着特斯特下去，装完劳斯莱斯最后的行李，独自一人到屋顶上走了半个钟头。
 
@@ -714,7 +706,7 @@ Adèle’s arm left my shoulders and came to rest upon his.
 
 「我们的梦，」阿黛尔轻声道。「我们美丽、闪亮的梦。是你把它给了我们，亲爱的。留着那些信，你便把它给了我们。你的力量是它的荣光，你的温柔是它的生命。」
 
-「信是你写的，」曼塞尔说。「正因如此，我才那样爱它们。我从未想过有朝一日要烧掉它们。……可我也从未想过，你会拿另一样东西来换给它们——一样进不到言语里的东西，阿黛尔，万代都要羡慕我的东西，任何窃贼都偷不走的东西。」
+「信是你写的，」曼塞尔说。「正因如此，我才那样爱它们。我从未想过有朝一日要烧掉它们。……可我也从未想过，你会拿另一样东西来顶替它们——一样进不到言语里的东西，阿黛尔，万代都要羡慕我的东西，任何窃贼都偷不走的东西。」
 
 阿黛尔的手臂离开我的肩，落到他的肩上。
 
@@ -749,11 +741,9 @@ Five minutes later the Rolls stole up the spur and into the wood.
 
 随后她回到她的爱人身边，我把他们留给了流水的絮语、月光的清辉，和对面群山那纹丝不动的羽翎。……
 
-不多时他们上到『石头回廊』：我在他们身后关上门，一言不发地随他们下到庭院。
+不多时他们上到「石头回廊」：我在他们身后关上门，一言不发地随他们下到庭院。
 
 五分钟后，劳斯莱斯悄悄爬上山嘴，驶进林子。
-
----
 
 ===Original===
 On the following day George Hanbury and I would have returned to Villach, if not to Town: but this Mansel would not hear of, and, when he discovered our proposal, Adèle and his cousins rose up in pleasant indignation against our leaving their roof.
@@ -775,11 +765,9 @@ Adèle and Mansel took up the thread of life as though they had never let it fal
 I think this will show how very fine was their temper, how brave and notable their style. Handsome in all they did, in this supreme ordeal they gave full measure, and I like to think that with that same full measure it shall one day be measured to them again.
 
 ===Chinese===
-阿黛尔和曼塞尔把生命的线头重新接起，仿佛它从未脱过手。他们若曾有过佯装，我从未看出：我与两人中任何一个单独相处时，无论言语还是眼色，都不曾提到他们在加斯城堡之间有过的那一段。的确，他们那场炽烈的奇遇，大可以从未发生过。旧日那份从容的关系又坐回了原位：他们心满意足——在世人眼里，幸福得很：他们不回避任何地方，因为那些地方于他们是柔嫩的：旁人兴之所至，他们便随往何处，骑得那样端正，那样无所萦怀，以致跟在后面的我，也沾了几分他们的勇气，觉得那些森然的栏架全不足道。
+阿黛尔和曼塞尔把生命的线头重新接起，仿佛它从未脱过手。他们若曾有过佯装，我从未看出：我与两人中任何一个单独相处时，无论言语还是眼色，都不曾提到他们在加斯城堡之间有过的那一段。的确，他们那场炽烈的奇遇，大可以从未发生过。旧日那份从容的关系又坐回了原位：他们心满意足——在世人眼里，幸福得很：他们不曾因任何话题敏感便刻意回避：旁人兴之所至，他们便随往何处，骑得那样端正，那样无所萦怀，以致跟在后面的我，也沾了几分他们的勇气，觉得那些森然的栏架全不足道。
 
 我想这足以显出他们的心境何等精纯，风骨何等勇敢而出众。他们行事无一不漂亮，在这场至高的试炼里，他们付出了足量；我乐于相信，终有一日，人们也会以同样的足量，回馈到他们身上。
-
----
 
 ===Original===
 Not for some days did I remember that we had never replaced the stone slab which had sealed the entrance to the Closet from the archway below.

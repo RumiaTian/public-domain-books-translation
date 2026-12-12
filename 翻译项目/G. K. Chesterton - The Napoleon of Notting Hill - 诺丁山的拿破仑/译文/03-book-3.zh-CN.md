@@ -470,7 +470,7 @@ He stepped to the counter with a depression which he rapidly conquered as he add
 "I am glad to hear it," replied Wayne. "I confess that I feared for my military schemes the awful innocence of your profession. How, I thought to myself, will this man, used only to the wooden swords that give pleasure, think of the steel swords that give pain? But I am at least partly reassured. Your tone suggests to me that I have at least the entry of a gate of your fairyland—the gate through which the soldiers enter, for it cannot be denied—I ought, sir, no longer to deny, that it is of soldiers that I come to speak. Let your gentle employment make you merciful towards the troubles of the world. Let your own silvery experience tone down our sanguine sorrows. For there is war in Notting Hill."
 
 ===Chinese===
-"听你这么说，我就放心了，"韦恩答道，"我承认，我曾为我那些军事方案担心过，怕的就是你这一行那种骇人的天真。我暗自思忖：这个人，一向只习惯给人快乐的木剑，会怎样看待那给人痛苦的钢剑呢？可我如今至少略略宽心。你这话的口气告诉我，我至少摸到了你那仙乡的一道门——士兵们从那道门进来，因为无可否认——先生，我也不该再否认——我来正是要谈谈士兵的事。愿你这温柔的营生，使你对世上的苦难心怀怜悯。愿你那段银铃般的经历，冲淡我们这些血色斑斓的悲哀。因为诺丁山要打仗了。"
+"听你这么说，我就放心了，"韦恩答道，"我承认，我曾为我那些军事方案担心过，怕的就是你这一行那种骇人的天真。我暗自思忖：这个人，一向只习惯给人快乐的木剑，会怎样看待那给人痛苦的钢剑呢？可我如今至少略略宽心。你这话的口气告诉我，我至少摸到了你那仙乡的一道门——士兵们从那道门进来，因为无可否认——先生，我也不该再否认——我来正是要谈谈士兵的事。愿你这温柔的营生，使你对世上的苦难心怀怜悯。愿你那段鬓白如银的阅历，冲淡我们这些血色斑斓的悲哀。因为诺丁山要打仗了。"
 
 ===Original===
 The little toyshop keeper sprang up suddenly, slapping his fat hands like two fans on the counter.
@@ -629,8 +629,6 @@ Mr. Turnbull looked at the other for a moment, then hesitated, and then sat down
 
 ===Chinese===
 特恩布尔先生看了对方一会儿，犹豫了一下，然后在积木旁、在那陌生人身边坐下。他这一坐便是七个钟头没有起来——直到天亮。
-
----
 
 ===Original===
 The headquarters of Provost Adam Wayne and his Commander-in-Chief consisted of a small and somewhat unsuccessful milk-shop at the corner of Pump Street. The blank white morning had only just begun to break over the blank London buildings when Wayne and Turnbull were to be found seated in the cheerless and unswept shop. Wayne had something feminine in his character; he belonged to that class of persons who forget their meals when anything interesting is in hand. He had had nothing for sixteen hours but hurried glasses of milk, and, with a glass standing empty beside him, he was writing and sketching and dotting and crossing out with inconceivable rapidity with a pencil and a piece of paper. Turnbull was of that more masculine type in which a sense of responsibility increases the appetite, and with his sketch-map beside him he was dealing strenuously with a pile of sandwiches in a paper packet, and a tankard of ale from the tavern opposite, whose shutters had just been taken down. Neither of them spoke, and there was no sound in the living stillness except the scratching of Wayne's pencil and the squealing of an aimless-looking cat. At length Wayne broke the silence by saying—
@@ -1160,8 +1158,6 @@ And he went out of the room before anyone else could stir.
 
 他趁着别人还没来得及动弹，便走出了房间。
 
----
-
 ===Original===
 Forty workmen, a hundred Bayswater Halberdiers, two hundred from South, and three from North Kensington, assembled at the foot of Holland Walk and marched up it, under the general direction of Barker, who looked flushed and happy in full dress. At the end of the procession a small and sulky figure lingered like an urchin. It was the King.
 
@@ -1210,7 +1206,7 @@ The King watched the tail of the retreating regiment with a look of genuine depr
 It took about an hour to erect in Holland Lane the monarch's simple repast, during which time he walked up and down and whistled, but still with an unaffected air of gloom. He had really been done out of a pleasure he had promised himself, and had that empty and sickened feeling which a child has when disappointed of a pantomime. When he and the equerry had sat down, however, and consumed a fair amount of dry champagne, his spirits began mildly to revive.
 
 ===Chinese===
-在荷兰巷（Holland Lane）支起这位君主那顿简朴的便餐，前后花了大约一个钟头；这期间他来回踱着、吹着口哨，却仍带着一种不假掩饰的郁色。他确乎被夺去了一桩他指望着的乐事，心里头有一种空落落的、败兴的感觉，正如一个孩子因一场哑剧落空而失望时的那种感觉。然而，等他和副官坐了下来，灌下相当份量的纯香槟之后，他的兴致便微微地回升了。
+在荷兰巷（Holland Lane）支起这位君主那顿简朴的便餐，前后花了大约一个钟头；这期间他来回踱着、吹着口哨，却仍带着一种不假掩饰的郁色。他确乎被夺去了一桩他指望着的乐事，心里头有一种空落落的、败兴的感觉，正如一个孩子因一场哑剧落空而失望时的那种感觉。然而，等他和副官坐了下来，灌下相当份量的干香槟之后，他的兴致便微微地回升了。
 
 ===Original===
 "Things take too long in this world," he said. "I detest all this Barkerian business about evolution and the gradual modification of things. I wish the world had been made in six days, and knocked to pieces again in six more. And I wish I had done it. The joke's good enough in a broad way, sun and moon and the image of God, and all that, but they keep it up so damnably long. Did you ever long for a miracle, Bowler?"
@@ -1240,7 +1236,7 @@ The wind blew round them as they sat at their little table, with its white cloth
 "Yesterday I thought that something next door to a really entertaining miracle might happen to me before I went to amuse the worms. To see that red-haired maniac waving a great sword, and making speeches to his incomparable followers, would have been a glimpse of that Land of Youth from which the Fates shut us out. I had planned some quite delightful things. A Congress of Knightsbridge with a treaty, and myself in the chair, and perhaps a Roman triumph, with jolly old Barker led in chains. And now these wretched prigs have gone and stamped out the exquisite Mr. Wayne altogether, and I suppose they will put him in a private asylum somewhere in their damned humane way. Think of the treasures daily poured out to his unappreciative keeper! I wonder whether they would let me be his keeper. But life is a vale. Never forget at any moment of your existence to regard it in the light of a vale. This graceful habit, if not acquired in youth—"
 
 ===Chinese===
-"昨天我还以为，在我去给虫子逗乐之前，说不定会有一桩近乎真正有趣的神迹落到我头上。眼看那个红发疯子挥舞一柄大剑，向他那群举世无双的追随者发表演说——那该是青春之国的一瞥，而命运之神偏把我们关在青春之国之外。我盘算过一些相当赏心乐事。一场骑士桥的会议，外加一项条约，本人坐在主席位上，也许再来一场罗马式的凯旋式，快活的詹姆斯·巴克戴着锁链被牵进来。可如今这帮可恶的道学先生跑去把那位精致的韦恩先生整个儿踏灭了，我想他们会以他们那该死的人道方式，把他塞进某个私家疯人院去。想想那些每日倾注在他那不懂领情的看护面前的珍宝吧！不知他们肯不肯让我当他的看护。可人生是一道山谷。你此生任何一刻，都别忘记把它视作一道山谷。这一优雅的习惯若非在少年时养成——"
+"昨天我还以为，在我去给虫子逗乐之前，说不定会有一桩近乎真正有趣的神迹落到我头上。眼看那个红发疯子挥舞一柄大剑，向他那群举世无双的追随者发表演说——那该是青春之国的一瞥，而命运之神偏把我们关在青春之国之外。我盘算过一些相当赏心的乐事。一场骑士桥的会议，外加一项条约，本人坐在主席位上，也许再来一场罗马式的凯旋式，快活的詹姆斯·巴克戴着锁链被牵进来。可如今这帮可恶的道学先生跑去把那位精致的韦恩先生整个儿踏灭了，我想他们会以他们那该死的人道方式，把他塞进某个私家疯人院去。想想那些每日倾注在他那不懂领情的看护面前的珍宝吧！不知他们肯不肯让我当他的看护。可人生是一道山谷。你此生任何一刻，都别忘记把它视作一道山谷。这一优雅的习惯若非在少年时养成——"
 
 ===Original===
 The King stopped, with his cigar lifted, for there had slid into his eyes the startled look of a man listening. He did not move for a few moments; then he turned his head sharply towards the high, thin, and lath-like paling which fenced certain long gardens and similar spaces from the lane. From behind it there was coming a curious scrambling and scraping noise, as of a desperate thing imprisoned in this box of thin wood. The King threw away his cigar, and jumped on to the table. From this position he saw a pair of hands hanging with a hungry clutch on the top of the fence. Then the hands quivered with a convulsive effort, and a head shot up between them—the head of one of the Bayswater Town Council, his eyes and whiskers wild with fear. He swung himself over, and fell on the other side on his face, and groaned openly and without ceasing. The next moment the thin, taut wood of the fence was struck as by a bullet, so that it reverberated like a drum, and over it came tearing and cursing, with torn clothes and broken nails and bleeding faces, twenty men at one rush. The King sprang five feet clear off the table on to the ground. The moment after the table was flung over, sending bottles and glasses flying, and the debris was literally swept along the ground by that stream of men pouring past, and Bowler was borne along with them, as the King said in his famous newspaper article, "like a captured bride." The great fence swung and split under the load of climbers that still scaled and cleared it. Tremendous gaps were torn in it by this living artillery; and through them the King could see more and more frantic faces, as in a dream, and more and more men running. They were as miscellaneous as if someone had taken the lid off a human dustbin. Some were untouched, some were slashed and battered and bloody, some were splendidly dressed, some tattered and half naked, some were in the fantastic garb of the burlesque cities, some in the dullest modern dress. The King stared at all of them, but none of them looked at the King. Suddenly he stepped forward.
@@ -1250,7 +1246,7 @@ The King stopped, with his cigar lifted, for there had slid into his eyes the st
 "Beaten," said the politician—"beaten all to hell!" And he plunged past with nostrils shaking like a horse's, and more and more men plunged after him.
 
 ===Chinese===
-国王住了口，雪茄擎在半空——他眼里掠过一种倾听者受惊的神情。他僵了几息没动；接着猛地把头转向那道高高的、薄薄的、板条似的栅栏——那栅栏把一块块狭长的花园和类似的空地与巷子隔开。栅栏后头传来一阵古怪的攀爬抓挠之声，像是一件绝望的东西被关在这个薄板箱子里挣命。国王扔掉雪茄，跳上桌子。从这上面他看见一双手，饥饿地抠住栅栏的顶端。接着那双手一阵痉挛似的使力一颤，一颗脑袋从两手之间蹿了上来——那是贝斯沃特市议会一位议员的脑袋，他的眼睛和络腮胡因恐惧而散乱。他翻身而过，摔到另一侧，脸着地，毫不掩饰地、不住地呻吟。紧接着，栅栏那绷紧的薄板被像子弹似的一击，嗡嗡地震响如鼓，二十个人一涌而过，撕着衣裳、断着指甲、流着血脸，破口大骂地翻了过来。国王从桌上一跃五英尺，跳到地上。紧接着桌子被掀翻，酒瓶酒杯乱飞，那群人涌过，把残骸简直是从地面上一路扫走，鲍勒也被他们裹挟着带走了——正如国王在他那篇著名的报纸文章里所说，"像一个被掳的新娘"。那道大栅栏在还在攀越的攀登者的重压下摇晃、开裂。这一门门活的炮弹在它上面撕开一个个巨大的口子；透过口子，国王像在梦里一样，看见一张张愈发惊狂的脸，看见越来越多的人奔逃着。他们五花八门，活像有人掀开了一口人类的垃圾箱。有的毫发无损，有的被砍被砸、血肉模糊，有的盛装华服，有的衣衫褴褛、半身赤裸，有的穿着那些滑稽城邦的古怪装束，有的穿着最乏味不过的现代衣装。国王瞪着他们全体，却没有一个人看国王一眼。忽然他跨上一步。
+国王住了口，雪茄擎在半空——他眼里掠过一种倾听者受惊的神情。他僵了几息没动；接着猛地把头转向那道高高的、薄薄的、板条似的栅栏——那栅栏把一块块狭长的花园和类似的空地与巷子隔开。栅栏后头传来一阵古怪的攀爬抓挠之声，像是一件绝望的东西被关在这个薄板箱子里挣命。国王扔掉雪茄，跳上桌子。从这上面他看见一双手，饥饿地抠住栅栏的顶端。接着那双手一阵痉挛似的使力一颤，一颗脑袋从两手之间蹿了上来——那是贝斯沃特市议会一位议员的脑袋，他的眼睛和络腮胡因恐惧而散乱。他翻身而过，摔到另一侧，脸着地，毫不掩饰地、不住地呻吟。紧接着，栅栏那绷紧的薄板被像子弹似的一击，嗡嗡地震响如鼓，二十个人一涌而过，撕着衣裳、断着指甲、脸上流着血，破口大骂地翻了过来。国王从桌上一跃五英尺，跳到地上。紧接着桌子被掀翻，酒瓶酒杯乱飞，那群人涌过，把残骸简直是从地面上一路扫走，鲍勒也被他们裹挟着带走了——正如国王在他那篇著名的报纸文章里所说，"像一个被掳的新娘"。那道大栅栏在还在攀越的攀登者的重压下摇晃、开裂。这一门门活的炮弹在它上面撕开一个个巨大的口子；透过口子，国王像在梦里一样，看见一张张愈发惊狂的脸，看见越来越多的人奔逃着。他们五花八门，活像有人掀开了一口人类的垃圾箱。有的毫发无损，有的被砍被砸、血肉模糊，有的盛装华服，有的衣衫褴褛、半身赤裸，有的穿着那些滑稽城邦的古怪装束，有的穿着最乏味不过的现代衣装。国王瞪着他们全体，却没有一个人看国王一眼。忽然他跨上一步。
 
 "詹姆斯·巴克，"他说，"这都是怎么回事？"
 

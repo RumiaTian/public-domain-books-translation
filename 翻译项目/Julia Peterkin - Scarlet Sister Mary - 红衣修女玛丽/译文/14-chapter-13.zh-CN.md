@@ -1,4 +1,4 @@
-## XIII / 十三
+## XIII / 第十三章
 
 ===Original===
 Saturday passed, then Sunday. All the excursion people were back home except July and Cinder and nobody knew what had become of them or where they had gone. Mary was so miserable she scarcely knew what to do. She could not sleep all night for listening and hoping and praying to God for her July’s return. Maybe he got left and would get a boat from somebody and manage to row home up the river. Her eyes burned with gazing so hard and so long out of the window, scanning the road, the fields, the whole countryside, looking for him, for some message from him. But none came.

@@ -41,7 +41,7 @@ Here they saw a dozen or more men seated in tilted chairs; all wore their hats a
 ===Original===
 “And what,” demanded he, placing his hands upon the shining top of the counter and shoving his head forward inquiringly, “is all this that we do be hearing about your suffragette? Who is she? What is she? The newspapers are filled to the top with her, but sorra the sight of her did I ever see. If she has any existence outside of the comic supplement, gentlemen, I’d like to have ye show me where. Did ye ever hear a whisper of her till she began to send herself by registered mail and chain herself to lamp posts? Niver the one of ye! Is your wife a suffragette? She’s not. Is your mother? No. Your sister? Again it’s no. Then who is it that composes the great army of female ballot seekers? Is it the cook? The chambermaid? The woman that does the plain sewing? I’ll wager ’tis not. They have too much to do already; it’s not looking for additional burdens they are. Then where does this advanced woman flourish and have her being?” Here one hand went up and descended with a slap. “In the mansions of the rich,” he declaimed positively; “in the lap of luxury. Among the feminine descendants of successful gum shoe men!”
 ===Chinese===
-“那这是什么话，”他双手按在亮晃晃的柜台面上，探着脑袋追问，“我们听来听去，净是关于你们那位女参政论者（suffragette）的事——究竟都是怎么一回事？她是谁？她算什么人？报纸上把她登得满满登登，可她的面影，我却一眼也没瞧见过。诸位先生，她若除了滑稽画副刊之外还有个真身，就请你们指给我瞧瞧在哪儿。在她开始拿挂号邮件把自己寄来寄去、把自己拴到路灯柱子上以前，你们哪个听人念叨过她半个字？你们谁也没有！你们的太太是女参政论者吗？不是。你们的母亲呢？不是。你们的姐妹呢？还不是。那么，这支浩浩荡荡的女人拉票大军，究竟由什么人组成？是厨娘吗？是女侍吗？是做粗针线活的女人吗？我打赌绝不是。她们手头的活计已经干不过来了，可不是在寻摸额外的负担。那么，这号新潮女子究竟在哪儿兴旺发达、在哪儿存身立命呢？”说到这里，他一只手扬起，啪地一声拍下来。“在富人的深宅大院里，”他斩钉截铁地高声道，“在富贵温柔乡里。在发了财的密探（gum shoe men）们的千金中间！
+“那这是什么话，”他双手按在亮晃晃的柜台面上，探着脑袋追问，“我们听来听去，净是关于你们那位女参政论者（suffragette）的事——究竟都是怎么一回事？她是谁？她算什么人？报纸上把她登得满满登登，可她的面影，我却一眼也没瞧见过。诸位先生，她若除了滑稽画副刊之外还有个真身，就请你们指给我瞧瞧在哪儿。在她开始拿挂号邮件把自己寄来寄去、把自己拴到路灯柱子上以前，你们哪个听人念叨过她半个字？你们谁也没有！你们的太太是女参政论者吗？不是。你们的母亲呢？不是。你们的姐妹呢？还不是。那么，这支浩浩荡荡的女人拉票大军，究竟由什么人组成？是厨娘吗？是女侍吗？是做粗针线活的女人吗？我打赌绝不是。她们手头的活计已经干不过来了，可不是在寻摸额外的负担。那么，这号新潮女子究竟在哪儿兴旺发达、在哪儿存身立命呢？”说到这里，他一只手扬起，啪地一声拍下来。“在富人的深宅大院里，”他斩钉截铁地高声道，“在富贵温柔乡里。在发了财的密探（gum shoe men）们的千金中间！”
 
 ===Original===
 Here the man with the flushed face attempted to speak; but an eloquent sweep of both hands silenced him.
@@ -50,7 +50,7 @@ Here the man with the flushed face attempted to speak; but an eloquent sweep of 
 ===Chinese===
 这时那张涨红的脸想要开口，却被对方双手雄辩地一挥，给止住了。
 
-“她们闲来无事，”演说家说，“只剩下变着法子寻开心。猴子宴、钻石、汽车、大剧院的头等包厢，统统失去了吸引力；私家游艇和别人的丈夫也都玩腻了。她们要一件新玩具，而老天在上，除了国家的命运，再没有什么能讨得她们的欢心。她们的道理简单又直截。倘若一个在高炉边推废铁的汉子也有本领摆弄——
+“她们闲来无事，”演说家说，“只剩下变着法子寻开心。猴子宴、钻石、汽车、大剧院的头等包厢，统统失去了吸引力；私家游艇和别人的丈夫也都玩腻了。她们要一件新玩具，而老天在上，除了国家的命运，再没有什么能讨得她们的欢心。她们的道理简单又直截。倘若一个在高炉边推废铁的汉子也有本领摆弄——”
 
 ===Original===
 At this point the speaker was interrupted by Ashton-Kirk advancing to the counter.
@@ -71,7 +71,7 @@ A look of great dignity came upon the face of the other; and he drew himself up 
 
 “先生，您此刻正跟他讲话，”他答道。
 
-“我一猜就是，”阿什顿·柯克微笑道，“我的老朋友丹·奥康纳（Dan O'Connor）提起您提得太多，我有把握一见面就认出这股气派。
+“我一猜就是，”阿什顿·柯克微笑道，“我的老朋友丹·奥康纳（Dan O'Connor）提起您提得太多，我有把握一见面就认出这股气派。”
 
 ===Original===
 The dignity vanished from Mr. Tobin’s face, and the stiffness of demeanor fell from him instantly.
@@ -105,7 +105,7 @@ Tobin shook his white head sadly.
 
 托宾难过地摇了摇满头白发。
 
-“啧，啧，啧，”他说。“你竟跟我说这个！老天在上，他还是个年轻人呢——不过六十出头——哪有道理学起老年人的做派来？直到棺材俱乐部的最后一年，他还快得跟闪电似的。
+“啧，啧，啧，”他说。“你竟跟我说这个！老天在上，他还是个年轻人呢——不过六十出头——哪有道理学起老年人的做派来？直到棺材俱乐部的最后一年，他还快得跟闪电似的。”
 
 ===Original===
 “He frequently spoke of that club to me,” observed the other. “A queer place, I understand.”
@@ -118,7 +118,7 @@ Tobin nodded.
 
 托宾点点头。
 
-“古怪得很，”他答道，“而且那些会员在某些方面也同样古怪。他们非要在地底下消磨时光不可，坐在棺材形的桌子旁，用骷髅形的杯子喝酒。我在那儿当了好些年的管事，工钱不薄；可我从不赞成这套名堂。在我眼里，那始终是恶魔的把戏，就是这么回事。
+“古怪得很，”他答道，“而且那些会员在某些方面也同样古怪。他们非要在地底下消磨时光不可，坐在棺材形的桌子旁，用骷髅形的杯子喝酒。我在那儿当了好些年的管事，工钱不薄；可我从不赞成这套名堂。在我眼里，那始终是恶魔的把戏，就是这么回事。”
 
 ===Original===
 “Some very well known people frequented it, did they not?”
@@ -135,7 +135,7 @@ Tobin nodded.
 
 “这一点恐怕没人能否认得了，”侦探承认道。“有些非常杰出的人物，已经用惨痛的代价证明了它。”
 
-“你这话说得对，”托宾说。“我怎会不知道？我们那儿有过演员、作家、编辑——都是各自行当里的精华人物——一个个都可以说献身于酒神巴克斯（Bacchus）。真的，头脑越精明，只要沾酒，好酒对他们的诱惑就越大。俱乐部里最常来的贵客之一，是这么一个人：他的发明，”他夸张地一挥手，“把世界上的各种工业都革了一场命。等他喝得醺醺然的时候，乖乖，那议论起来可真是口若悬河！他姓莫里斯，”说话人补充道，“也就是眼下这桩搅得万众瞩目的休姆（Hume）案里、名字被牵连在内的那位年轻人的父亲。
+“你这话说得对，”托宾说。“我怎会不知道？我们那儿有过演员、作家、编辑——都是各自行当里的精华人物——一个个都可以说献身于酒神巴克斯（Bacchus）。真的，头脑越精明，只要沾酒，好酒对他们的诱惑就越大。俱乐部里最常来的贵客之一，是这么一个人：他的发明，”他夸张地一挥手，“把世界上的各种工业都革了一场命。等他喝得醺醺然的时候，乖乖，那议论起来可真是口若悬河！他姓莫里斯，”说话人补充道，“也就是眼下这桩搅得万众瞩目的休姆（Hume）案里、名字被牵连在内的那位年轻人的父亲。”
 
 ===Original===
 “Indeed.”
@@ -160,7 +160,7 @@ Tobin nodded.
 
 托宾点点头。
 
-“我从来没见过，”他说，“比理查德·莫里斯（Richard Morris）和刚被杀的那家伙更能说明这一点的了。再没有两个男人比他们更不相同；可像他俩之间那样的亲密交情，我从前真是一回也没见过。莫里斯灌下酒去便成了诗人。他的思想直冲星斗满天的高空；他乘着风的翅膀四处翱翔；真的，我相信他自认为连太阳也伸手可及。可休姆是个恶魔！上帝保佑，我竟说一个活人有这等话；可他身上确实藏着个小鬼，多少回我都瞧见那小鬼龇牙咧嘴，从他那两只眼睛里往外张望。
+“我从来没见过，”他说，“比理查德·莫里斯（Richard Morris）和刚被杀的那家伙更能说明这一点的了。再没有两个男人比他们更不相同；可像他俩之间那样的亲密交情，我从前真是一回也没见过。莫里斯灌下酒去便成了诗人。他的思想直冲星斗满天的高空；他乘着风的翅膀四处翱翔；真的，我相信他自认为连太阳也伸手可及。可休姆是个恶魔！上帝保佑，我竟说一个活人有这等话；可他身上确实藏着个小鬼，多少回我都瞧见那小鬼龇牙咧嘴，从他那两只眼睛里往外张望。”
 
 ===Original===
 “I’ve heard it said that he was an unpleasant sort of chap,” agreed the other.
@@ -173,7 +173,7 @@ Tobin nodded.
 
 “‘不讨人喜欢’，”托宾说，“这个字眼儿还够不上他的本事，虽然也算个不坏的词。我在那儿的五年里，进过棺材俱乐部的人当中，看上去与那地方严丝合缝的，只有休姆一个。别的人好比坏小子，全凭赌着一口气才敢犯浑；休姆却天造地设地对路。看他端起一只石头骷髅凑到唇边，再从杯沿上朝你咧嘴一笑，能叫你脊梁骨发凉。诸位先生，老天保佑，他又是讥诮、又是咆哮、又是大笑，全在同一个当口。多少回我听着可怜的莫里斯口出狂言，描画他来日要干的大事；而在棺材桌的另一边，休姆就给他煽风点火，像撒旦似的斜眼媚笑、咧嘴狞笑，把他耍弄个遍。真的，我不止一回看得倒胃口，好容易才忍住没揪住他的后脖颈，把他扔到街上去。”
 
-“几乎每个人的天性里都有一点善的火星，无论多么微弱，”阿什顿·柯克说。“休姆或许也有一星，虽然似乎从没有人发现过。
+“几乎每个人的天性里都有一点善的火星，无论多么微弱，”阿什顿·柯克说。“休姆或许也有一星，虽然似乎从没有人发现过。”
 
 ===Original===
 Tobin smiled and returned:
@@ -190,7 +190,7 @@ Tobin smiled and returned:
 
 “而作为一个地道的凯尔特人，你就把这个当作一项加分的美德了，”阿什顿·柯克笑道。
 
-“我是这么看的。而且说实话，他自己似乎也这样看，虽然他这人压根不在乎别人怎么想。不过他常常夸耀自己的出身门第。他说，他们祖上个个是彻头彻尾的斗士，是从来不知道服输二字怎么写的斗士，只要还有一条腿站着、一只眼睛看得见、一条胳膊抡得动，就要打下去。
+“我是这么看的。而且说实话，他自己似乎也这样看，虽然他这人压根不在乎别人怎么想。不过他常常夸耀自己的出身门第。他说，他们祖上个个是彻头彻尾的斗士，是从来不知道服输二字怎么写的斗士，只要还有一条腿站着、一只眼睛看得见、一条胳膊抡得动，就要打下去。”
 
 ===Original===
 Tobin here paused and stroked his smooth-shaven chin, reflectively.
@@ -207,7 +207,7 @@ Pendleton, listening with dwindling interest, saw Ashton-Kirk’s hand clench, a
 
 彭德尔顿听着听着，兴趣渐渐淡了，却看见阿什顿·柯克的手攥紧了，眼里射出一道亮光。接着，他看见他朝托宾俯过身去，两肘支在膝上，攥紧的双手抵着下巴。
 
-“哦，”侦探说，那声音平静得出奇，彭德尔顿记不起以前曾听他这样平静过，“他自称有一门好家谱，是吗？还是独立战争的一位军官。这类事情总是有意思的。可惜你想不起那位军人的名字了。
+“哦，”侦探说，那声音平静得出奇，彭德尔顿记不起以前曾听他这样平静过，“他自称有一门好家谱，是吗？还是独立战争的一位军官。这类事情总是有意思的。可惜你想不起那位军人的名字了。”
 
 ===Original===
 Tobin pondered.
@@ -224,7 +224,7 @@ Ashton-Kirk laughed suddenly, and leaned back in his chair. The gleam died out o
 
 阿什顿·柯克忽然笑出声来，向椅背一仰。眼中的亮光熄了，换上一星得意的闪动。
 
-“这个嘛，”他说，“听着有趣，倒像是真事。休姆先生的先祖至少算得上贯彻始终。不过，”他的口气一变，“我们不能耽误你办正事，托宾先生，这就来谈手头的正事吧。
+“这个嘛，”他说，“听着有趣，倒像是真事。休姆先生的先祖至少算得上贯彻始终。不过，”他的口气一变，“我们不能耽误你办正事，托宾先生，这就来谈手头的正事吧。”
 
 ===Original===
 “If it is not hurrying you,” agreed Tobin.
@@ -266,7 +266,7 @@ Ashton-Kirk laughed suddenly, and leaned back in his chair. The gleam died out o
 
 “没有，”对方回答得干脆利落，令人信服。
 
-“那么，你很快就会得到的。”阿什顿·柯克站起身来，立在那里端详老人的脸。“也许就在今晚；最迟也不过明晚。到那时候，你能对他表示交情的最好法子，就是劝他别犯傻。
+“那么，你很快就会得到的。”阿什顿·柯克站起身来，立在那里端详老人的脸。“也许就在今晚；最迟也不过明晚。到那时候，你能对他表示交情的最好法子，就是劝他别犯傻。”
 
 ===Original===
 “You mean,” said Tobin, shrewdly, “that I’m to advise him to give over hiding?”

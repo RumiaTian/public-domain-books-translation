@@ -66,7 +66,7 @@ Wyatt had managed it, and she was in the house.
 
 连他自己都暗自又惊又惑——他坠入了情网。
 
-他一眼便认出了这些症状，也不打算自欺欺人，而是拿出惯常的井井有条与彻底周全，着手用人类已知的仅有的两种法子之一，来根除这段扰人的情绪——要么幻灭，要么结婚。正因如此，当怀亚特·皮特里（Wyatt Petrie）恳请他到乡下叔父家参加一场周末聚会、并许诺玛格丽特·奥利芬特（Margaret Oliphant）也将出席时，他便被说动应承了下来。
+他一眼便认出了这些症状，也不打算自欺欺人，而是拿出惯常的井井有条与彻底周全，着手用人类已知的仅有的两种法子之一，来根除这段扰人的情绪——要么幻灭，要么结婚。正因如此，当怀亚特·皮特里（Wyatt Petrie）恳请他到乡下姑父家参加一场周末聚会、并许诺玛格丽特·奥利芬特（Margaret Oliphant）也将出席时，他便被说动应承了下来。
 
 怀亚特把这事办成了，她此刻就在宅中。
 
@@ -144,7 +144,7 @@ Abbershaw regarded him thoughtfully and, to a certain degree, affectionately. He
 ===Chinese===
 怀亚特·皮特里看上去正是他实际所是的那种人——一位新型学者。他的衣着带着一丝刻意为之的凌乱，棕色头发也不像宾客们的那样服帖光洁，但他显然是个有学养、极考究的人：他脸上的每一道阴影、衣服上的每一条褶痕，都以一种微妙而难以言传的方式昭示着这一点。
 
-阿伯肖若有所思地打量着他，并且在某种程度上怀着好感。他对怀亚特怀有的，正是一位一流学者对隔行同侪素有的那种钦佩。他懒懒地回顾起此人的履历：一所名牌公学的校长，牛津古典学一等荣誉，一位颇有公认地位的小诗人，而最重要的，是个好人。阿伯肖知道他很有钱，但他趣味简朴，乐善好施。他是个心里有股热望的人，一个把人生——连同它的种种难题与种种乐趣——都极其当回事的人。就阿伯肖所知，他从未流露过对女人有丝毫兴趣，既不泛泛留情，也无意于哪一位。一个月前，阿伯肖还会像钦佩他的其他品质一样为此钦佩他。而今天，有梅吉坐在身旁，他说不准自己是不是已经在可怜他了。
+阿伯肖若有所思地打量着他，并且在某种程度上怀着好感。他对怀亚特怀有的，正是一位一流学者对隔行同侪素有的那种钦佩。他懒懒地回顾起此人的履历：一所名牌公学的首席男生，牛津古典学一等荣誉，一位颇有公认地位的小诗人，而最重要的，是个好人。阿伯肖知道他很有钱，但他趣味简朴，乐善好施。他是个心里有股热望的人，一个把人生——连同它的种种难题与种种乐趣——都极其当回事的人。就阿伯肖所知，他从未流露过对女人有丝毫兴趣，既不泛泛留情，也无意于哪一位。一个月前，阿伯肖还会像钦佩他的其他品质一样为此钦佩他。而今天，有梅吉坐在身旁，他说不准自己是不是已经在可怜他了。
 
 ===Original===
 From the nephew, his glance passed slowly round to the uncle, Colonel Gordon Coombe, host of the weekend.
@@ -154,7 +154,7 @@ He sat at the head of the table, and Abbershaw glanced curiously at this old inv
 He was a little man who sat huddled in his high-backed chair as if his backbone was not strong enough to support his frame upright. His crop of faded yellow hair was now almost white, and stood up like a hedge above a narrow forehead. But by far the most striking thing about him was the flesh-coloured plate with which clever doctors had repaired a war-mutilated face which must otherwise have been a horror too terrible to think upon. From where he sat, perhaps some fourteen feet away, Abbershaw could only just detect it, so skilfully was it fashioned. It was shaped roughly like a one-sided half-mask and covered almost all the top right-hand side of his face, and through it the Colonel’s grey-green eyes peered out shrewd and interested at the tableful of chattering young people.
 
 ===Chinese===
-从侄子身上，他的目光缓缓移向叔父——本次周末聚会的主人戈登·库姆上校（Colonel Gordon Coombe）。
+从侄子身上，他的目光缓缓移向姑父——本次周末聚会的主人戈登·库姆上校（Colonel Gordon Coombe）。
 
 上校坐在餐桌主位，阿伯肖好奇地打量着这位老病翁：他如此喜爱与年轻人为伴，以至于每年至少六次要说服侄子带上一屋子青年下到这座阴郁的老宅来。
 
@@ -716,7 +716,7 @@ Made in the very beginning of the century, it belonged to the time when, as some
 ===Chinese===
 这想必就是宅子自用的车了，他一边朝它走去一边想。库姆上校的专车。走到近前，他又暗自感叹：这车与这座宅子竟般配得出奇，真是咄咄怪事。
 
-它造于本世纪初，属于那样一个年代——正如某位妙语如珠的美国人所说，那时的汽车是像大教堂一样，怀着祈祷之心造出来的。这是一辆布劳厄姆式轿车；车身出自马车作坊的手工打造，包着皮革，后厢至少坐得下六个人，前头却只给司机留了个小小的驾驶厢。阿伯肖对汽车素有兴趣，自觉时间宽裕，又没有更好的事可做，便掀开这件「博物馆藏品」那异常沉重的引擎盖，朝里头望去。
+它造于本世纪初，属于那样一个年代——正如某位妙语如珠的美国人所说，那时的汽车是像大教堂一样，怀着祈祷之心造出来的。这是一辆布劳厄姆式轿车；车身出自马车作坊的手工打造，包着皮革，后厢至少坐得下六个人，前头却只给司机留了个小小的驾驶厢。阿伯肖对汽车素有兴趣，自觉时间宽裕，又没有更好的事可做，便掀开这件“博物馆藏品”那异常沉重的引擎盖，朝里头望去。
 
 ===Original===
 For some moments he stood staring at the engine within, and then, drawing a torch from his pocket, he examined it more closely.
@@ -730,7 +730,7 @@ The absurd old body, which looked as if it belonged to a car which would be capa
 
 突然，他口中迸出一声压低的惊呼，随即弯下腰，把光打到车底下，扒着那厚重得可笑的踏板往里张望，又逐一检视轮轴与传动轴。末了他直起身来，放下引擎盖，那张娃娃脸上满是惊愕与好奇交织的神情。
 
-这副滑稽的老车身，看上去至多配得上一辆拼尽全力每小时也跑不过二十英里的老爷车，底下装的却是最新的「幻影」型劳斯莱斯的底盘和发动机。
+这副滑稽的老车身，看上去至多配得上一辆拼尽全力每小时也跑不过二十英里的老爷车，底下装的却是最新的“幻影”型劳斯莱斯的底盘和发动机。
 
 ===Original===
 He had no time to reflect upon the possible motives of the owner of the strange hybrid for this inexplicable piece of eccentricity, for at that moment he was disturbed by the sounds of footsteps coming up the flagged drive. Instinctively he moved over to his own car, and was bending over it when a figure appeared in the doorway.
@@ -748,11 +748,11 @@ The words, uttered in an inoffensively idiotic voice, made Abbershaw glance up t
 Mr. Campion looked a trifle embarrassed.
 
 ===Chinese===
-「哦——呃——哈啰！来随便捣鼓捣鼓车子——怎么样？」
+“哦——呃——哈啰！来随便捣鼓捣鼓车子——怎么样？”
 
 这句话是用一种不带半点攻击性的傻腔说出来的，阿伯肖抬眼一望，只见阿尔伯特·坎皮恩正一脸痴相地冲着他笑。
 
-「哈啰！」阿伯肖应了一声。自己的勾当被人一语道破，他心里微微有气。「仪式进行得怎么样了？」
+“哈啰！”阿伯肖应了一声。自己的勾当被人一语道破，他心里微微有气。“仪式进行得怎么样了？”
 
 坎皮恩先生显出几分尴尬。
 
@@ -764,9 +764,9 @@ Mr. Campion looked a trifle embarrassed.
 The young man appeared to break out into a sort of Charleston, apparently to hide further embarrassment.
 
 ===Chinese===
-「哦，还凑合着吧，我看。足足两个钟头干干净净的乐子，你懂的。」
+“哦，还凑合着吧，我看。足足两个钟头干干净净的乐子，你懂的。”
 
-「你自己的那份乐子，好像正缺着席呢。」阿伯肖话里带着刺。
+“你自己的那份乐子，好像正缺着席呢。”阿伯肖话里带着刺。
 
 这位年轻人竟当场手忙脚乱地比划起一种类似查尔斯顿舞的步子来，显然是想掩饰进一步的窘态。
 
@@ -778,11 +778,11 @@ For the first time Abbershaw began to feel a faint sympathy for him.
 “Your car here?” he remarked casually.
 
 ===Chinese===
-「这个——是啊，其实吧，我在里头待烦了，」他说，身子还在一蹦一蹦地上下晃着，那副样子让阿伯肖觉得格外恼人。「摸着黑拿着匕首跑来跑去，在我看来实在不怎么健康。你知道，我不喜欢刀——大伙儿一兴奋起来就没个准。我出来，就是想躲个清静。」
+“这个——是啊，其实吧，我在里头待烦了，”他说，身子还在一蹦一蹦地上下晃着，那副样子让阿伯肖觉得格外恼人。“摸着黑拿着匕首跑来跑去，在我看来实在不怎么健康。你知道，我不喜欢刀——大伙儿一兴奋起来就没个准。我出来，就是想躲个清静。”
 
 阿伯肖头一回对他生出了些许淡淡的同情。
 
-「你的车也停在这儿？」他随口问道。
+“你的车也停在这儿？”他随口问道。
 
 ===Original===
 This perfectly obvious question seemed to place Mr. Campion still less at ease.
@@ -794,7 +794,7 @@ Abbershaw stared at him. He considered that the man was either a lunatic or drun
 ===Chinese===
 这个再明白不过的问题，似乎反倒让坎皮恩先生愈发不自在了。
 
-「这个——呃——不在。其实吧，压根儿不在。确切地说，」他忽然一股脑儿地掏起心窝子来，「我压根儿就没有车。不过嘛，我一向挺喜欢车的，」他又急急地接下去，「好东西，实用。我一向这么想。想去哪儿就送你去哪儿，你知道。比马强。」
+“这个——呃——不在。其实吧，压根儿不在。确切地说，”他忽然一股脑儿地掏起心窝子来，“我压根儿就没有车。不过嘛，我一向挺喜欢车的，”他又急急地接下去，“好东西，实用。我一向这么想。想去哪儿就送你去哪儿，你知道。比马强。”
 
 阿伯肖直勾勾地盯着他。他认定此人不是个疯子就是个醉鬼，而这两样他一概不喜，便板起脸提议两人回宅子里去。年轻人对这一提议并无热情，无奈阿伯肖这人一旦较起真来是个雷厉风行的小个子，当下二话不说，拽着他便从原先那道侧门回到了屋里。
 
@@ -808,9 +808,9 @@ As soon as they entered the great grey corridor and the faintly dank musty breat
 ===Chinese===
 两人一走进那条宽大的灰色走廊，宅子那股微微发潮发霉的气息便扑面而来，与此同时，分明出了什么事。只听脚步声杂沓、人声回荡，走廊尽头一点灯火摇曳着一闪而过。
 
-「有人在为受罚的事大吵大闹呢，是吧！」阿尔伯特·坎皮恩那傻里傻气的嗓音就在耳边，听得阿伯肖莫名地心头发紧。
+“有人在为受罚的事大吵大闹呢，是吧！”阿尔伯特·坎皮恩那傻里傻气的嗓音就在耳边，听得阿伯肖莫名地心头发紧。
 
-「去看看。」他说，话音底下压着一缕怎么也掩不住的焦灼。
+“去看看。”他说，话音底下压着一缕怎么也掩不住的焦灼。
 
 ===Original===
 A light step sounded close at hand and there was a gleam of silk in the darkness ahead of them.
@@ -824,9 +824,9 @@ Mr. Albert Campion then did the first intelligent thing Abbershaw had observed i
 ===Chinese===
 近旁响起一阵轻快的脚步声，前方黑暗中有一片丝绸的微光一闪。
 
-「是谁？」一个声音问道，他听出那是梅吉。
+“是谁？”一个声音问道，他听出那是梅吉。
 
-「哦，谢天谢地，是你们！」他一开口，她便失声叫了出来。
+“哦，谢天谢地，是你们！”他一开口，她便失声叫了出来。
 
 紧接着，阿尔伯特·坎皮恩先生便做了阿伯肖在他身上见到的头一桩聪明事。他整个人悄然隐没，顺着走廊淡出了视线，把两个人留在了原地。
 
@@ -838,9 +838,9 @@ Mr. Albert Campion then did the first intelligent thing Abbershaw had observed i
 Abbershaw looked down at her; he wished he could see her face.
 
 ===Chinese===
-「出什么事了？」阿伯肖不安地问。她一把抓住他的手臂，他觉出那只手在颤。
+“出什么事了？”阿伯肖不安地问。她一把抓住他的手臂，他觉出那只手在颤。
 
-「你们上哪儿去了？」她气喘吁吁地说。「没听说吗？库姆上校在玩到一半的时候心脏病发作了。惠特比医生和吉迪恩先生已经把他抬回楼上房间去了。不过，当时那场面可真够他们受的。一点灯火都没有。他们敲了锣，仆人却一个也没来。看样子，从仆人住处通往宅子其他地方的大门只有一扇，而那扇门像是被锁上了。好在如今蜡烛总算点起来了，」她又补了一句。他注意到，她喘得反常地厉害。
+“你们上哪儿去了？”她气喘吁吁地说。“没听说吗？库姆上校在玩到一半的时候心脏病发作了。惠特比医生和吉迪恩先生已经把他抬回楼上房间去了。不过，当时那场面可真够他们受的。一点灯火都没有。他们敲了锣，仆人却一个也没来。看样子，从仆人住处通往宅子其他地方的大门只有一扇，而那扇门像是被锁上了。好在如今蜡烛总算点起来了，”她又补了一句。他注意到，她喘得反常地厉害。
 
 阿伯肖低头望着她；他真希望能看清她的脸。
 
@@ -852,9 +852,9 @@ The girl shook her head. “I don’t think so. They’re just standing about ta
 Abbershaw felt her trembling by his side, and once again the curious fear which had been lurking at the back of his mind all evening showed itself to him.
 
 ===Chinese===
-「这会儿里面怎么样了？」他说。「有什么我们帮得上忙的吗？」
+“这会儿里面怎么样了？”他说。“有什么我们帮得上忙的吗？”
 
-姑娘摇了摇头。「我看没有。大家只是站在那儿说话。我听见怀亚特说，楼上传下话来，说上校没有什么大碍，还请大家照常玩下去，只当什么都没发生过似的。看样子上校常犯这种病……」她迟疑着，全无挪步的意思。
+姑娘摇了摇头。“我看没有。大家只是站在那儿说话。我听见怀亚特说，楼上传下话来，说上校没有什么大碍，还请大家照常玩下去，只当什么都没发生过似的。看样子上校常犯这种病……”她迟疑着，全无挪步的意思。
 
 阿伯肖感到她在自己身旁微微发抖，那一整晚蛰伏在他心底的古怪恐惧，此刻又一次现出了形迹。
 
@@ -870,11 +870,11 @@ Something had happened, then.
 He drew her arm through his.
 
 ===Chinese===
-「告诉我，」他说，一股突如其来的直觉，让他的嗓音在黑暗中变得温柔而令人安心，「到底怎么了？」
+“告诉我，”他说，一股突如其来的直觉，让他的嗓音在黑暗中变得温柔而令人安心，“到底怎么了？”
 
 她浑身一颤，嗓音发尖，有些失控。
 
-「不——不在这儿说。我们到外面去好不好？我怕这座宅子。」这近乎告白的语气，叫他的心猛地一疼。
+“不——不在这儿说。我们到外面去好不好？我怕这座宅子。”这近乎告白的语气，叫他的心猛地一疼。
 
 这么说，是真的出事了。
 
@@ -890,11 +890,11 @@ He led her out on to the roughly cut turf that had once been smooth lawns, and t
 The girl looked up at him, and he could see her keen, clever face and narrow brown eyes in the faint light.
 
 ===Chinese===
-「哦，当然可以。」他说，「今晚星光正好；我们到草地上去。」
+“哦，当然可以。”他说，“今晚星光正好；我们到草地上去。”
 
 他领着她走出宅子的阴影，踏上那片昔日平整如毯、如今只经了粗粗修剪的草地，两人一路走去，进了一小片灌木丛，那里完全避开了宅子各扇窗口的视线。
 
-「好了，」他说，语气里不知不觉带上了一层护佑的意味，「到底怎么了？」
+“好了，”他说，语气里不知不觉带上了一层护佑的意味，“到底怎么了？”
 
 姑娘仰起脸望着他，微光里，他看得清她那张机敏伶俐的脸和一双狭长的棕色眼睛。
 
@@ -902,7 +902,7 @@ The girl looked up at him, and he could see her keen, clever face and narrow bro
 “It was horrible in there,” she whispered. “When Colonel Coombe had his attack, I mean. I think Dr. Whitby found him. He and Mr. Gideon carried him up while the other man—the man with no expression on his face—rang the gong. No one knew what had happened, and there were no lights. Then Mr. Gideon came down and said that the Colonel had had a heart attack…” She stopped and looked steadily at him, and he was horrified to see that she was livid with terror.
 
 ===Chinese===
-「里面可怕极了，」她低声说，「我是说库姆上校发病的时候。我想是惠特比医生先发现他的。他和吉迪恩先生把上校抬上楼去，另一个男人——就是那个脸上毫无表情的男人——敲了锣。谁都不知道出了什么事，又没有灯。后来吉迪恩先生下楼来说，上校是心脏病犯了……」她停住话头，定定地望着他。他惊恐地发现，她已吓得面无人色。
+“里面可怕极了，”她低声说，“我是说库姆上校发病的时候。我想是惠特比医生先发现他的。他和吉迪恩先生把上校抬上楼去，另一个男人——就是那个脸上毫无表情的男人——敲了锣。谁都不知道出了什么事，又没有灯。后来吉迪恩先生下楼来说，上校是心脏病犯了……”她停住话头，定定地望着他。他惊恐地发现，她已吓得面无人色。
 
 ===Original===
 “George,” she said suddenly, “if I told you something would you think I—I was mad?”
@@ -914,13 +914,13 @@ The girl swallowed hard. He saw she was striving to compose herself, and obeying
 “In the game,” she said, speaking clearly and steadily as if it were an effort, “about five minutes before the gong rang, someone gave me the dagger. I don’t know who it was—I think it was a woman, but I’m not sure. I was standing at the foot of the stone flight of stairs which leads down into the lower hall, when someone brushed past me in the dark and pushed the dagger into my hand. I suddenly felt frightened of it, and I ran down the corridor to find someone I could give it to.”
 
 ===Chinese===
-「乔治，」她忽然说，「要是我告诉你一件事，你会不会觉得我——觉得我疯了？」
+“乔治，”她忽然说，“要是我告诉你一件事，你会不会觉得我——觉得我疯了？”
 
-「不会，当然不会。」他沉稳地宽慰她。「后来又发生了什么？」
+“不会，当然不会。”他沉稳地宽慰她。“后来又发生了什么？”
 
 姑娘狠狠咽了一口唾沫。他看得出她在竭力定神，便听从一阵突起的冲动，伸手环住她的腰，让她整个人被这条手臂拢着、撑着。
 
-「在游戏里，」她说，吐字清晰而镇定，仿佛每说一句都得费好大的气力，「锣响前大约五分钟，有人把匕首传到了我手上。我不知道是谁——我想是个女人，可拿不准。我当时正站在那条通往楼下大厅的石阶脚下，黑暗里有个人从我身边擦过，把匕首塞进了我的手里。我突然对这东西怕得不行，便顺着走廊一路跑，想找个人把它传出去。」
+“在游戏里，”她说，吐字清晰而镇定，仿佛每说一句都得费好大的气力，“锣响前大约五分钟，有人把匕首传到了我手上。我不知道是谁——我想是个女人，可拿不准。我当时正站在那条通往楼下大厅的石阶脚下，黑暗里有个人从我身边擦过，把匕首塞进了我的手里。我突然对这东西怕得不行，便顺着走廊一路跑，想找个人把它传出去。”
 
 ===Original===
 She paused, and he felt her shudder in his arm.
@@ -934,11 +934,11 @@ She paused, and he felt her shudder in his arm.
 ===Chinese===
 她顿了顿，他感到她在自己臂弯里打了个寒噤。
 
-「走廊里有一扇窗，」她说，「我从窗下经过的时候，那点微光正落在匕首上，还有——别以为我疯了，或是做着梦，或是瞎想出了什么——我看见刀刃上蒙着一层黑乎乎的东西。我摸了摸，黏糊糊的。我一下子就明白了，那是血！」
+“走廊里有一扇窗，”她说，“我从窗下经过的时候，那点微光正落在匕首上，还有——别以为我疯了，或是做着梦，或是瞎想出了什么——我看见刀刃上蒙着一层黑乎乎的东西。我摸了摸，黏糊糊的。我一下子就明白了，那是血！”
 
-「血！」这几个字的全部分量在他心里缓缓显现，他直盯着她，一半被慑住，一半难以置信。
+“血！”这几个字的全部分量在他心里缓缓显现，他直盯着她，一半被慑住，一半难以置信。
 
-「是的。你必须相信我。」她的声音满是痛楚，他感觉到她的目光正牢牢盯着自己的脸。「我就站在那儿，死死盯着它，」她继续说，「起先我以为自己要晕过去了。我知道再过一刻便要尖叫出来，就在这时——冷不防地、悄无声息地——一只手从阴影里探出来，把刀拿走了。我吓得觉得自己都要疯了。后来，就在我觉得脑袋快要炸开的时候，锣响了。」
+“是的。你必须相信我。”她的声音满是痛楚，他感觉到她的目光正牢牢盯着自己的脸。“我就站在那儿，死死盯着它，”她继续说，“起先我以为自己要晕过去了。我知道再过一刻便要尖叫出来，就在这时——冷不防地、悄无声息地——一只手从阴影里探出来，把刀拿走了。我吓得觉得自己都要疯了。后来，就在我觉得脑袋快要炸开的时候，锣响了。”
 
 ===Original===
 Her voice died away in the silence, and she thrust something into his hand.
@@ -950,7 +950,7 @@ Abbershaw flashed his torch upon the little crumpled scrap in his hand. It was a
 ===Chinese===
 她的声音在寂静中渐渐低下去，随后她把一样东西塞进了他的手心。
 
-「看看吧，」她说，「要是你不信我的话。我用它擦过手。」
+“看看吧，”她说，“要是你不信我的话。我用它擦过手。”
 
 阿伯肖把手电照向掌心那一小团揉皱的物件。那是一方手帕，细纱与蕾丝织就的轻薄一缕，上面有一道暗红的痕迹，清晰无误——是干了的血。
 
@@ -978,7 +978,7 @@ Nobody thought of the dagger. It seemed to have vanished completely. Abbershaw h
 By common consent everyone went to bed early. A depression had settled over the spirits of the company, and it was well before midnight when once again the great candle-ring was let down from the ceiling and the hall left again in darkness.
 
 ===Chinese===
-怀亚特正竭力纾解宾客们心头的拘谨，再三向他们保证，他叔父这种心脏病发作本不是稀罕事，并请大家尽量把方才那桩意外忘掉。
+怀亚特正竭力纾解宾客们心头的拘谨，再三向他们保证，他姑父这种心脏病发作本不是稀罕事，并请大家尽量把方才那桩意外忘掉。
 
 谁也没再想起那把匕首。它似乎已经消失得无影无踪。阿伯肖犹豫了一下，拿不准该不该提上一句，但终究决定不提，便也加入了那场无精打采、时断时续的谈话。
 
@@ -1094,7 +1094,7 @@ The young doctor leant forward. “That’s not all by any means,” he said. �
 
 “还让聚会照常继续？”阿伯肖傻乎乎地重复了一遍。“荒唐！”
 
-年轻医生身子前倾。“这还远远不是全部，”他说，“我弄清他们的来意之后，自然指出您是资深前辈，理应先来请教您。这话似乎把他们两个都惹恼了。老惠特比——我看他紧张得很——端起好大的架子，扯了一通什么“‘执业’医学博士（Practising M.D.s）”的浑话；可真正把我逼进难堪境地的，还是那个外国人。他用他那副黏黏糊糊、令人作呕的嗓音指出，我在这宅子里是客，这样一点小小的请求几乎无从推拒。全是蛮不讲理的欺人之谈，又僵得叫人下不来台，但到头来我还是决定，指望您深明大义、肯替我撑腰，于是……”他顿住了。
+年轻医生身子前倾。“这还远远不是全部，”他说，“我弄清他们的来意之后，自然指出您是资深前辈，理应先来请教您。这话似乎把他们两个都惹恼了。老惠特比——我看他紧张得很——端起好大的架子，扯了一通什么‘执业’医学博士（Practising M.D.s）的浑话；可真正把我逼进难堪境地的，还是那个外国人。他用他那副黏黏糊糊、令人作呕的嗓音指出，我在这宅子里是客，这样一点小小的请求几乎无从推拒。全是蛮不讲理的欺人之谈，又僵得叫人下不来台，但到头来我还是决定，指望您深明大义、肯替我撑腰，于是……”他顿住了。
 
 ===Original===
 “Did you sign?” Abbershaw said quickly.
@@ -1446,7 +1446,7 @@ Wyatt shook his head.
 
 ===Chinese===
 
-“哦，可别这样。”怀亚特忽然执拗起来。“我知道，叔父生前非常希望聚会照常进行。”他说，“说实话，你们要是能待到星期一，再劝旁人也留下来，那真是帮了我大忙。毕竟，这宅子压根儿就算不得他的。它是我的，你知道。叔母去世后宅子便传到了我手里，可我叔父——她的丈夫——一心想继续住在这儿，我便把它租给了他。我希望你们留下。他若泉下有知也会高兴的，何况我一个人待在这乡下也没什么意思。他与我并无血亲关系，而且据我所知，他也没有什么亲属。”他顿了顿，见阿伯肖仍面有疑色，又补了一句：“葬礼和火化都在伦敦举行。吉迪恩已经安排好了；你知道，他本是叔父的律师，也是他极亲近的朋友。能留下就留下吧，好吗？晚安。谢谢你过来一趟。”
+“哦，可别这样。”怀亚特忽然执拗起来。“我知道，姑父生前非常希望聚会照常进行。”他说，“说实话，你们要是能待到星期一，再劝旁人也留下来，那真是帮了我大忙。毕竟，这宅子压根儿就算不得他的。它是我的，你知道。姑母去世后宅子便传到了我手里，可我姑父——她的丈夫——一心想继续住在这儿，我便把它租给了他。我希望你们留下。他若泉下有知也会高兴的，何况我一个人待在这乡下也没什么意思。他与我并无血亲关系，而且据我所知，他也没有什么亲属。”他顿了顿，见阿伯肖仍面有疑色，又补了一句：“葬礼和火化都在伦敦举行。吉迪恩已经安排好了；你知道，他本是姑父的律师，也是他极亲近的朋友。能留下就留下吧，好吗？晚安。谢谢你过来一趟。”
 
 ===Original===
 
@@ -2013,7 +2013,7 @@ Wyatt seemed very crestfallen, and a great deal of sympathy was felt for him; ev
 ===Chinese===
 那天早晨的早餐，眼看着就要成为一顿阴郁难挨的饭食。
 
-怀亚特已经婉转地宣布了叔父的死讯，这消息果然以不可避免的速度在宾客之间传了开来。
+怀亚特已经婉转地宣布了姑父的死讯，这消息果然以不可避免的速度在宾客之间传了开来。
 
 大家的共同看法是：得体地道个别、尽快启程离开，显然是这一天该走的程序。关于老人临终心愿的那番话，也没能让谁多大程度地改变主意，因为情势明摆着，这种境况下无论什么聚会都不可能尽兴，甚至连勉强熬下去都难。死者的心愿，看来是心意可感、于事无补。
 
@@ -2093,7 +2093,7 @@ Dawlish turned.
 ===Chinese===
 “在它归还给我之前，谁也不许离开这座宅子。”他说道，语气背后是同样沉实的一股力道。怀亚特碰的这个钉子，他似乎压根儿没有听见。一丝淡淡的红晕掠过年轻人苍白的脸，他转向其余众人——他们正毫不掩饰地惊愕地面面相觑。
 
-“我必须向大家道歉，”他说。“请各位原谅这番离奇的表演。看来是我叔父之死，把这个可怜人的脑子搅乱了。”
+“我必须向大家道歉，”他说。“请各位原谅这番离奇的表演。看来是我姑父之死，把这个可怜人的脑子搅乱了。”
 
 道利什转过身来。
 
@@ -2190,7 +2190,7 @@ The last words were uttered with such amazing ferocity that his hearers started 
 
 “你们笑，”他沉甸甸地说。“我不笑。还有她，那个小的，”他把手枪在手中抛了抛，那手法之轻盈，与他那副笨相相比简直不可思议，“*她也不笑*。”
 
-末了几个字出口时带着那般惊人的凶戾，听的人无不不由自主地一悚；刹那之间，那张此前仿佛纹丝不动的沉重面孔上，浮现出一种兽性般的暴戾，满桌竟无一人敢与他对视。
+末了几个字出口时带着那般惊人的凶戾，听的人全都不由自主地一悚；刹那之间，那张此前仿佛纹丝不动的沉重面孔上，浮现出一种兽性般的暴戾，满桌竟无一人敢与他对视。
 
 ===Original===
 A moment later his features had relapsed into their usual stolidity, and followed by Jesse Gideon he walked slowly from the room.
@@ -2358,7 +2358,7 @@ Abbershaw interposed hastily.
 
 “整件事都有点蹊跷，迈克尔。”他说，目光定定地盯住这小伙子。普伦德比会了意，不再作声，怀亚特却朝他转过身来。
 
-“如今道歉也无济于事了，”他说。“这整桩事全然超出了我的阅历。是我叔父要我邀一伙人来度这个周末的。他以前也常这么办。吉迪恩我从前在这宅子里见过，可同他统共没说上六句话。至于那个德国佬道利什，完完全全是个陌生人。”
+“如今道歉也无济于事了，”他说。“这整桩事全然超出了我的阅历。是我姑父要我邀一伙人来度这个周末的。他以前也常这么办。吉迪恩我从前在这宅子里见过，可同他统共没说上六句话。至于那个德国佬道利什，完完全全是个陌生人。”
 
 ===Original===
 Prenderby, to whom the words had sounded like a reproach, coloured, and what might have been an uncomfortable pause was covered by the sudden return of Chris Kennedy. He was in high good humour. His handsome young face was flushed with excitement, and the others could not banish the suspicion that he was enjoying the situation thoroughly.
@@ -3354,7 +3354,7 @@ Abbershaw frowned.
 
 “我看你最好解释解释。”他说。
 
-“解释？”坎皮恩先生说，“我亲爱的雏鸟们，这可没什么好解释的。我一看见本杰明大叔和他那伙朋友坐在桌边，打定的主意就是拿到包裹就开溜，管他礼数不礼数。于是仪式的典故一提出来，我心想‘好得很，正中下怀’，便提议玩那个游戏。随后，趁你们大伙儿拿着那柄祖传烤肉签玩‘钟楼里的蝙蝠’的当口，我摇摇摆摆踱到老头子跟前，在他耳边悄声念了句‘Inky-Pinky’（暗号），接过皮夹，便直奔车库而去。”
+“解释？”坎皮恩先生说，“我亲爱的雏鸟们，这可没什么好解释的。我一看见本杰明大叔和他那伙朋友坐在桌边，打定的主意就是拿到包裹就开溜，管他礼数不礼数。于是仪式的典故一提出来，我心想‘好得很，正中下怀’，便提议玩那个游戏。随后，趁你们大伙儿拿着那柄祖传烤肉签玩‘钟楼里的蝙蝠’的当口，我摇摇摆摆踱到老头子跟前，在他耳边悄声念了句‘印基-平基’（Inky-Pinky），接过皮夹，便直奔车库而去。”
 
 ===Original===
 He paused and sighed.
@@ -3894,7 +3894,7 @@ The German grunted.
 ===Chinese===
 德国人继续目不转睛地打量着阿伯肖。
 
-“他不是侦探，*ja*（对吧）？”
+“他不是侦探，*对吧*（ja）？”
 
 “不是。”吉迪恩说得斩钉截铁，“这一点显而易见。英国侦探自成一族，第一眼便能认出来。凡是稍稍了解英国警察体制的人，绝不可能怀疑阿伯肖医生在警队中担任过任何职务。”
 
@@ -5452,7 +5452,7 @@ He stepped up on the stone hob as he spoke, and then swung his leg over the bric
 Meggie suffered herself to be led down the dusty passage, Campion in front of her, and Abbershaw behind.
 
 ===Chinese===
-说话间，他已蹬上石砌的炉台，一条腿挥过炉膛后面的砖背墙——他们这才看清，那墙不过三英尺来高——随即没了踪影。梅吉跟着过去，阿伯肖也一跃而上。不出三分钟，他们已钻出杂物间，坎皮恩掀开了远处墙角那口大箱子的盖子。
+说话间，他已蹬上石砌的炉台，一条腿挥过炉膛后面的砖背墙——他们这才看清，那墙不过三英尺来高——随即没了踪影。梅吉跟着过去，阿伯肖也一跃而上。不出三分钟，他们已钻进了杂物间，坎皮恩掀开了远处墙角那口大箱子的盖子。
 
 梅吉由他引着，走下那条积尘的暗道，坎皮恩在前，阿伯肖殿后。
 
@@ -6486,7 +6486,7 @@ Martin hoisted the unconscious boy over his shoulder and Abbershaw and Wyatt sup
 
 “我把宅子梳了个遍。”他低声道，“一个人影也没有。德国佬老爹和他的伙计，不是我原先想的那种鸟。他们像是溜之大吉了——我恍惚听见有汽车响。准备好了吗？”
 
-“两个女人你接到了吗？”说话的是阿伯肖。坎皮恩点点头。“就在我身后，一个赛一个硬气。把普伦德比扛上肩，沃特。咱们全体抱成团走，女人居中，枪在外围；我看周围是没人了，不过小心无大错。这就向广阔天地进发！”
+“女眷们你都接到了吗？”说话的是阿伯肖。坎皮恩点点头。“就在我身后，一个赛一个硬气。把普伦德比扛上肩，沃特。咱们全体抱成团走，女人居中，枪在外围；我看周围是没人了，不过小心无大错。这就向广阔天地进发！”
 
 马丁把昏迷的小伙子扛上肩，阿伯肖和怀亚特一左一右架着肯尼迪——他这会儿正迅速缓过神来。姑娘们已在厨房里等着他们。让娜伏在梅吉肩头无声地啜泣，安妮·埃奇韦尔的圆脸蛋上血色全无，但她们都没有惊慌的迹象。坎皮恩把这支小小队伍排成行进队形：他自己打头，梅吉和让娜跟在身后，阿伯肖在一侧，马丁和安妮在另一侧，怀亚特和肯尼迪殿后。
 
@@ -6582,7 +6582,7 @@ The only light came from a hurricane lantern which one of the men had brought up
 
 屋里空空如也，房门是三层橡木所制，钉满铁钉。它无疑曾一度被用作私家礼拜堂，或许是在那个年代——彼时把某些宗教仪式关在门闩后面举行，才是最稳妥的。
 
-唯一的光亮来自一个歹徒随身带上来的风暴雨提灯。他此刻把它搁在地上，屋里顿时被怪诞的条条阴影割得七零八落。囚徒们被驱赶到屋子的尽头，两人持枪监视，寸步不离。
+唯一的光亮来自一个歹徒随身带上来的防风提灯。他此刻把它搁在地上，屋里顿时被怪诞的条条阴影割得七零八落。囚徒们被驱赶到屋子的尽头，两人持枪监视，寸步不离。
 
 ===Original===
 Martin Watt set Prenderby down in a corner, and Jeanne, still crying quietly, squatted down beside him and took his head in her lap.
@@ -6616,7 +6616,7 @@ The man who had spoken before did not answer, but he smiled, and there was somet
 ===Chinese===
 怀亚特倚着橡木护壁，双臂交叠，下巴抵在胸前。自麦芽坊那场变故以来，他就格外阴郁沉默。坎皮恩先生也异乎寻常地安静，脸上带着掩饰不住的忧色。梅吉和安妮站在一起，显然吓得不轻，却既不说话也不动弹。克里斯·肯尼迪满腔怒火却无处发泄，马丁·沃特则一副随时要抬杠的架势。
 
-“我不知道这该死的蠢游戏到底是个什么名堂，”他说，“但不管它是什么，也到该收场的时候了。你们那位混账“头儿”就算是大波巴（Pooh-Bah）本人我也懒得管，可他要是以为能把九个体面公民无限期地囚禁在萨福克的海边，还不给自己招来天大的麻烦，那他就是疯子，没什么好说的。等外面开始追查询问的时候，他打算怎么办？”
+“我不知道这该死的蠢游戏到底是个什么名堂，”他说，“但不管它是什么，也到该收场的时候了。你们那位混账‘头儿’就算是大波巴（Pooh-Bah）本人我也懒得管，可他要是以为能把九个体面公民无限期地囚禁在萨福克的海边，还不给自己招来天大的麻烦，那他就是疯子，没什么好说的。等外面开始追查询问的时候，他打算怎么办？”
 
 先前说话的那人没有答腔，只是微微一笑，而那笑容里有一种令人极不痛快、毛骨悚然的东西。
 
@@ -6874,7 +6874,7 @@ Mr. Campion regarded him owlishly through his enormous spectacles.
 
 坎皮恩先生从他那副硕大眼镜的后面，猫头鹰似的瞪眼瞧着他。
 
-“行当？”他愤愤然道。“这是我的天职。我自觉旁的什么都无才可用，干上这一行呢，倒还能称得上舒舒服服地贴补些微薄的家用。“当然啦，”他忽然瞥见梅吉的脸色，赶忙接着说，“你也知道，我并不真‘干黑活儿’——我跟这位大夫说过的。我的品味无可挑剔。我接的委托，与其说见不得人，不如说机密得很。我偶尔也替政府做点儿零星活计，当然啦，那可不如老老实实犯罪来钱多。眼下这桩小差事，本来简单至极：我只消混进这场宅邸聚会，从老先生那儿取走一包信件，再溜溜达达回萨伏伊饭店（the Savoy），委托人自会等着我。一百几尼（一几尼合二十一先令），桩桩件件干净爽利——一点脑子都不必费。”他冲他们咧嘴一笑。“当然，这一趟水深不浅，我早知道。”他接着说。“下到这儿没多久，我就大致心里有数了。不过我承认，这般光景确实没料到。恐怕我这‘快乐生涯’连同这一整套，全都要泡汤了。”
+“行当？”他愤愤然道。“这是我的天职。我自觉旁的什么都无才可用，干上这一行呢，倒还能称得上舒舒服服地贴补些微薄的家用。”“当然啦，”他忽然瞥见梅吉的脸色，赶忙接着说，“你也知道，我并不真‘干黑活儿’——我跟这位大夫说过的。我的品味无可挑剔。我接的委托，与其说见不得人，不如说机密得很。我偶尔也替政府做点儿零星活计，当然啦，那可不如老老实实犯罪来钱多。眼下这桩小差事，本来简单至极：我只消混进这场宅邸聚会，从老先生那儿取走一包信件，再溜溜达达回萨伏伊饭店（the Savoy），委托人自会等着我。一百几尼（一几尼合二十一先令），桩桩件件干净爽利——一点脑子都不必费。”他冲他们咧嘴一笑。“当然，这一趟水深不浅，我早知道。”他接着说。“下到这儿没多久，我就大致心里有数了。不过我承认，这般光景确实没料到。恐怕我这‘快乐生涯’连同这一整套，全都要泡汤了。”
 
 ===Original===
 He spoke lightly, but there was no callousness in his face, and it suddenly occurred to Abbershaw that he was doing his best to cheer them up, for after a moment or two of silence he remarked suddenly:
@@ -7660,7 +7660,7 @@ He found Wyatt alone in the great hall. He was standing with his back to the fir
 Abbershaw looked at him curiously.
 
 ===Chinese===
-“不了，多谢你的好意，老伙计，”他答阿伯肖的提议道，“你要是不介意，我宁愿独自留下来。无非是看守房子、上锁闭户这些烦心事儿要料理。还有我叔父的私人文件得一一过目，虽说道利什好像已经毁掉了不少。我宁愿一个人待着。你理解的，对不对？”
+“不了，多谢你的好意，老伙计，”他答阿伯肖的提议道，“你要是不介意，我宁愿独自留下来。无非是看守房子、上锁闭户这些烦心事儿要料理。还有我姑父的私人文件得一一过目，虽说道利什好像已经毁掉了不少。我宁愿一个人待着。你理解的，对不对？”
 
 “啊，那是自然，我亲爱的朋友……”阿伯肖赶忙说道，“等你回城，我们无疑会在伦敦再见。”
 
@@ -7682,7 +7682,7 @@ The little doctor’s courage seemed suddenly to fail him.
 Wyatt let the feeble explanation suffice, and presently Abbershaw, realizing that he wished to be alone, made his adieux and went off to find Campion and to prepare for the oncoming journey. His round cherubic face was graver than its wont, however, and there was a distinctly puzzled expression in his grey eyes.
 
 ===Chinese===
-“怀亚特，”他忽然说，“你对你叔父，了解得多吗？”
+“怀亚特，”他忽然说，“你对你姑父，了解得多吗？”
 
 对方霍然抬眼，锐利地瞥了他一下。
 
@@ -7748,7 +7748,7 @@ Abbershaw was silent. The other had voiced the argument that had occurred to him
 
 坎皮恩先生迟疑片刻，随即耸了耸肩。
 
-“恐怕你对我的看法是大错特错，”他说，“我告诉过你，我从不做有失品位的事，我说到做到。在一场家庭聚会的客厅游戏里把一位老先生捅了，依我看简直是失礼之尤。再者说，想想吧，我统共才拿一百基尼。倘若我的品位真恶劣到那步田地，我总不至于为一百基尼把脖子伸进绞索里去，对不对？”
+“恐怕你对我的看法是大错特错，”他说，“我告诉过你，我从不做有失品位的事，我说到做到。在一场家庭聚会的客厅游戏里把一位老先生捅了，依我看简直是失礼之尤。再者说，想想吧，我统共才拿一百几尼。倘若我的品位真恶劣到那步田地，我总不至于为一百几尼把脖子伸进绞索里去，对不对？”
 
 阿伯肖沉默了。对方说出的正是他自己也曾想到的那层道理，可它并未让谜团比先前清楚分毫。
 
@@ -8140,7 +8140,7 @@ Martin Watt regarded the newcomer coldly.
 “Well?” Prenderby looked pained and surprised. “Aren’t I helping you? Isn’t this a most helpful point?”
 
 ===Chinese===
-“抱歉我来迟了，”他说，“因为我遇上了一桩奇遇。就在利亚桥路（Lea Bridge Road）迎面撞上的。我停车让师傅给轮胎打个补丁，它就在那儿瞪着我瞧。我也瞪着它——起先我还当自己眼花了——直瞪得修车行那位老兄窘迫不堪。”
+“抱歉我来迟了，”他说，“因为我遇上了一桩奇遇。就在利亚桥路（Lea Bridge Road）迎面撞上的。我停车让师傅换个火花塞，它就在那儿瞪着我瞧。我也瞪着它——起先我还当自己眼花了——直瞪得修车行那位老兄窘迫不堪。”
 
 马丁·沃特冷冷地打量这位新来的人。
 
@@ -8164,7 +8164,7 @@ Prenderby stared at him.
 
 普伦德比瞪着他瞧。
 
-“嗨，当然是那辆汽车，”他说，“还能是别的什么？就是那辆车，”见他们一时间茫然地望着自己，他又往下说，“*那辆*车。就是那件令人难以置信的老古董，那位宝贝医生就是用它，把可怜老人家的遗体运走的。它就在那儿，端端正正地坐着瞅我，活像一位公爵遗孀。
+“嗨，当然是那辆汽车，”他说，“还能是别的什么？就是那辆车，”见他们一时间茫然地望着自己，他又往下说，“*那辆*车。就是那件令人难以置信的老古董，那位宝贝医生就是用它，把可怜老人家的遗体运走的。它就在那儿，端端正正地坐着瞅我，活像一位公爵遗孀。”
 
 ## XXVI “Cherchez la Femme” / 第二十六章 找出那个女人
 
@@ -8174,7 +8174,7 @@ Prenderby stared at him.
 “But are you sure?”
 
 ===Chinese===
-“你们要是肯安静一会儿，”迈克尔·普伦德比说。他把一把椅子往自己和精神头十足的马丁中间一挡——后者正扯着嗓门要听详情——“我就原原本本讲给你们听。那家车库在利桥路（Lea Bridge Road）中段，靠左手边，过了那条河还是运河什么的没多远。字号叫「丽兹」（The Ritz）——呃——因为里头附设着一个咖啡摊。地方不大，就是寻常那一类：一个大白灰棚子，铁皮屋顶——瓦片什么的一样没有。那伙计给我换火花塞的时候库门敞着，我就往里瞧了一眼，只见角落里停着一辆车，有点像「多拉」（Dora），又有点像位公爵夫人，可错不了，正是它本人——库姆上校原先那辆机械布劳厄姆式轿车。”
+“你们要是肯安静一会儿，”迈克尔·普伦德比说。他把一把椅子往自己和精神头十足的马丁中间一挡——后者正扯着嗓门要听详情——“我就原原本本讲给你们听。那家车库在利亚桥路中段，靠左手边，过了那条河还是运河什么的没多远。字号叫‘丽兹’（The Ritz）——呃——因为里头附设着一个咖啡摊。地方不大，就是寻常那一类：一个大白灰棚子，铁皮屋顶——瓦片什么的一样没有。那伙计给我换火花塞的时候库门敞着，我就往里瞧了一眼，只见角落里停着一辆车，有点像‘多拉’（Dora），又有点像位公爵夫人，可错不了，正是它本人——库姆上校原先那辆机械布劳厄姆式轿车。”
 
 “可你确定吗？”
 
@@ -8186,7 +8186,7 @@ Martin was dancing with excitement.
 ===Chinese===
 马丁兴奋得手舞足蹈。
 
-“千真万确。”普伦德比言之凿凿。“我走过去把那玩意儿端详了一遍。车库里的那个小伙子也觉得这事可乐得不行。他说他还没来得及细看，可他这辈子就没见过那样的东西。我一时不知道该怎么办。我寻思，要是不同你们通气就去堵那几个人，怕是不妥——因为我不知道你们正憋着什么招儿——于是我就跟车库的人说，我想把这辆车当「博物馆藏品」买下来。他告诉我，把车送来的人今儿晚上什么时候要回来取，他可以转告。我想咱们不如先赶过去，等他们进门时守个正着。当然了，这辆老车兴许已经转了手，可即便如此——”
+“千真万确。”普伦德比言之凿凿。“我走过去把那玩意儿端详了一遍。车库里的那个小伙子也觉得这事可乐得不行。他说他还没来得及细看，可他这辈子就没见过那样的东西。我一时不知道该怎么办。我寻思，要是不同你们通气就去堵那几个人，怕是不妥——因为我不知道你们正憋着什么招儿——于是我就跟车库的人说，我想把这辆车当‘博物馆藏品’买下来。他告诉我，把车送来的人今儿晚上什么时候要回来取，他可以转告。我想咱们不如先赶过去，等他们进门时守个正着。当然了，这辆老车兴许已经转了手，可即便如此——”
 
 ===Original===
 “Rather!” Martin was enthusiastic. “We’ll go down there right away, shall we? All of us?”
@@ -8262,7 +8262,7 @@ Abbershaw would have demurred, but at this moment all conversation was suspended
 
 “这帮家伙唯一听得懂的就是力气，”他劲头十足地说，“咱们要拿他们的母语跟他们交谈。”
 
-阿伯肖本想提出异议，可这时车已冷不防到了车库跟前，一切交谈就此打住。他们发现「丽兹」还开着张，虽说连咖啡摊的买卖都清淡得扎眼。
+阿伯肖本想提出异议，可这时车已冷不防到了车库跟前，一切交谈就此打住。他们发现“丽兹”还开着张，虽说连咖啡摊的买卖都清淡得扎眼。
 
 ===Original===
 As soon as the car came to a standstill, a loose-limbed, rawboned gentleman in overalls and a trilby hat came out to meet them.
@@ -8414,7 +8414,7 @@ Martin nodded and an explanation of these “Young Nob’s” interest in the af
 ===Chinese===
 “我的老天爷！”他说。“好家伙，竟是一辆如假包换的劳斯莱斯！”
 
-马丁点了点头，于是这帮「年轻阔少」为何对这桩事如此上心，车库主人心里立时有了答案：
+马丁点了点头，于是这帮“年轻阔少”为何对这桩事如此上心，车库主人心里立时有了答案：
 
 “偷来的，是吧？”他说。“哦！我这下明白了。可是我求各位老爷了，千万别在这儿吵吵动粗。那一类的麻烦我已经沾过一回——明白吗？”他一脸恳求地望着他们。
 
@@ -8430,7 +8430,7 @@ Martin turned to the others.
 
 “我看咱们不必在这儿动手，你们说呢？”他说，“要是海惠斯尔先生肯让我们在旁边场院里等着，大门敞着，惠特比一出来，咱们就能盯上他。怎么样？”
 
-“那敢情好，正合我意。”海惠斯尔先生说，一面忧心忡忡地望着他们。“这么着，我把底细说给你们听，”他接着说，如今自己心里没了准谱，显然巴不得尽力帮他们一把。“他是这么跟我说的：今天一大早，八点来钟，他开着这车进了棚。我那小子替他把车停进去的，所以我没听见发动机响。我进来的时候，他正撂下吩咐。我大体上听明白的是，他打算今儿夜里很晚在这儿会一位朋友，那朋友一露面，他们俩就坐这车一块儿走。然后呢，今天晚上八点来钟，这位先生，”——他朝普伦德比一指——“进来一眼认出了这车，提起了要买。当然了，他那点机灵劲儿是怎么回事，我这会儿全明白了，”他和和气气地朝他们笑着，补充道，“不过当时我瞧着不像有猫腻，所以约莫半个钟头前车主进来的时候，我就跟他说，有位先生看上了这辆老客车。他一听就炸了毛——炸得那叫一个漂亮。「告诉我，」他说，「他是不是长这个模样？」接着他就描述了一个红头发的小个子家伙——我这才明白，说的就是这位先生。”
+“那敢情好，正合我意。”海惠斯尔先生说，一面忧心忡忡地望着他们。“这么着，我把底细说给你们听，”他接着说，如今自己心里没了准谱，显然巴不得尽力帮他们一把。“他是这么跟我说的：今天一大早，八点来钟，他开着这车进了棚。我那小子替他把车停进去的，所以我没听见发动机响。我进来的时候，他正撂下吩咐。我大体上听明白的是，他打算今儿夜里很晚在这儿会一位朋友，那朋友一露面，他们俩就坐这车一块儿走。然后呢，今天晚上八点来钟，这位先生，”——他朝普伦德比一指——“进来一眼认出了这车，提起了要买。当然了，他那点机灵劲儿是怎么回事，我这会儿全明白了，”他和和气气地朝他们笑着，补充道，“不过当时我瞧着不像有猫腻，所以约莫半个钟头前车主进来的时候，我就跟他说，有位先生看上了这辆老客车。他一听就炸了毛——炸得那叫一个漂亮。‘告诉我，’他说，‘他是不是长这个模样？’接着他就描述了一个红头发的小个子家伙——我这才明白，说的就是这位先生。”
 
 ===Original===
 He nodded at Abbershaw. “Perhaps it’s your car, sir?” he suggested.
@@ -8472,7 +8472,7 @@ With his assistance they backed the Riley into the dark yard by the side of The 
 Since there was nothing better to do they took his advice and the three sat silent in the car, waiting.
 
 ===Chinese===
-在他的张罗下，他们把莱利车倒进「丽兹」旁边黑黢黢的场院，熄了车灯。
+在他的张罗下，他们把莱利车倒进“丽兹”旁边黑黢黢的场院，熄了车灯。
 
 “你们坐进车里干等着。等他们一上大路，你们就蹑上去——明白吗？”他说。
 
@@ -8502,7 +8502,7 @@ Mr. Haywhistle’s manner was perfect.
 “’Ere you are sir,” they heard him say cheerfully. “Your friend won’t be long. Said ’e’d be round just before twelve. I shouldn’t stand out there,” he went on tactfully, as the man showed a disposition to look about him. “I’m always ’aving cars swing in ’ere without looking where they’re going. I can’t stop ’em. It’s dangerous you know. That’s right. Come inside.”
 
 ===Chinese===
-“「管家」。”普伦德比激动地低声说。
+“‘管家’。”普伦德比激动地低声说。
 
 阿伯肖点了点头；他也认出了那人。
 
@@ -8660,7 +8660,7 @@ Prenderby’s share in the conversation came to an abrupt end. The Riley began t
 
 另外两人霍地朝前望去。那辆劳斯莱斯陡然提速，远非先前那副体面的安步当车可比。红色的尾灯已然消失在远处。
 
-普伦德比在谈话里的那份差事就此戛然而止。赖利（Riley）欢快地低吼起来，他们以愈来愈疾的速度向前飞窜，直到时速表指到六十英里。
+普伦德比在谈话里的那份差事就此戛然而止。莱利欢快地低吼起来，他们以愈来愈疾的速度向前飞窜，直到时速表指到六十英里。
 
 ===Original===
 “Steady!” said Martin. “Don’t pass them in your excitement. We don’t want them to spot us either.”
@@ -8694,11 +8694,11 @@ Prenderby swerved and brought the Riley almost to a full stop.
 “A potshot at our front tyre,” he said. “If he’d got us we’d have turned over. Martin, I believe you’re on the right tack. The cove is desperate.”
 
 ===Chinese===
-阿伯肖不再作声，赖利徐徐向前车逼近，直到整辆车正正落入对方的头灯光柱里。劳斯莱斯侧过身去让出道来，好请他们超过去，普伦德比却不受这份礼让。末了，那辆大车放慢了速度，普伦德比依旧无意超越。
+阿伯肖不再作声，莱利徐徐向前车逼近，直到前车正正落入自家头灯的光柱里。劳斯莱斯侧过身去让出道来，好请他们超过去，普伦德比却不受这份礼让。末了，那辆大车放慢了速度，普伦德比依旧无意超越。
 
 劳斯莱斯递出的下一个招呼，来得突兀又骇人。小小的后窗陡然打开，一颗子弹正打在他们前方的路面上。
 
-普伦德比猛打方向盘，把赖利几乎刹成了全停。
+普伦德比猛打方向盘，把莱利几乎刹成了全停。
 
 “冲咱们前胎打的一记冷枪，”他说，“真叫他打中了，咱们早翻车了。马丁，我看你押对宝了。这家伙是铤而走险了。”
 
@@ -8740,7 +8740,7 @@ The Riley sped on down the winding road through the town, Martin cursing vigorou
 
 那位心平气和的乡下警察趁机查验了一番他们的驾照，这才松口透露：一辆“式样早已过时、车灯极亮”的汽车刚刚穿城而过，取道斯普林菲尔德（Springfield）公路往凯尔维登（Kelvedon）和科尔切斯特（Colchester）方向去了，比他们早到大约三分钟。
 
-赖利沿着蜿蜒的道路飞驰穿城，马丁破口大骂，骂得酣畅淋漓。
+莱利沿着蜿蜒的道路飞驰穿城，马丁破口大骂，骂得酣畅淋漓。
 
 ===Original===
 “Now we’re sunk,” he said. “Missed them sure as Pancake-tide. They’ve only got to nip into a side road and shut off their lamps and we’re done. In fact,” he went on disconsolately, “I don’t know if there’s any point in going on at all now.”
@@ -8752,7 +8752,7 @@ The Riley sped on down the winding road through the town, Martin cursing vigorou
 “Ay, ay, sir,” said Prenderby cheerfully and trod on the accelerator.
 
 ===Chinese===
-“这下咱们栽了，”他说，“跟煎饼潮一样板上钉钉，人是丢了。他们只消一头扎进岔路，熄了车灯，咱们就全完了。”他垂头丧气地接着说，“说实话，我都不知道这会儿再往前赶还有什么意思。”
+“这下咱们栽了，”他说，“跟煎饼节一样板上钉钉，人是丢了。他们只消一头扎进岔路，熄了车灯，咱们就全完了。”他垂头丧气地接着说，“说实话，我都不知道这会儿再往前赶还有什么意思。”
 
 “只有一层道理，”阿伯肖不动声色地插进来，“倘若他们当真是奔某个确切的去处——我是说，倘若他们要赶在限定时间到达某个地点——那他们多半会一路直走，侥幸只当已经甩掉了咱们。”
 
@@ -8810,7 +8810,7 @@ It was Michael who spoke. The car ahead had taken a sudden turn to the right, fo
 
 “那更好了。”马丁热情高涨，“不管怎么说，这总算叫咱们摸到了他们的行踪。”
 
-“且慢，”迈克尔说着，调暗车灯，一打方向盘跟了上去，“那不是私家车道。我想起来了。那边什么地方立着一块路牌，写着‘通往伯奇（Birch）’——天知道‘伯奇’是个什么所在。天哪！这条路可开不得快车，孩子们，”他忽然又补了一句，一面驾着赖利拐过一道藏在暗处的直角急弯。
+“且慢，”迈克尔说着，调暗车灯，一打方向盘跟了上去，“那不是私家车道。我想起来了。那边什么地方立着一块路牌，写着‘通往伯奇（Birch）’——天知道‘伯奇’是个什么所在。天哪！这条路可开不得快车，孩子们，”他忽然又补了一句，一面驾着莱利拐过一道藏在暗处的直角急弯。
 
 ===Original===
 The headlights of the car they were following were still just visible several turns ahead. For the next few miles the journey developed into a nightmare. The turns were innumerable.
@@ -8890,7 +8890,7 @@ Michael brought the Riley up sharply.
 ===Chinese===
 那辆劳斯莱斯终于彻底停了下来，只是头灯的光柱仍漫过草皮倾泻而出。
 
-迈克尔麻利地把赖利刹停在近旁。
+迈克尔麻利地把莱利刹停在近旁。
 
 “接下来呢？”他说。
 
@@ -9106,7 +9106,7 @@ The three were silent, the stupendousness of the scheme suddenly brought home to
 “It’s not Colonel Coombe’s life, Doctor Whitby, which interests us so particularly,” cut in Martin suddenly. “It’s his death. You know as well as we do that he was murdered.”
 
 ===Chinese===
-“那不是我的秘密，”他说，“不过自然而然，我也免不了听到一星半点。据我所知，冯·法贝尔（von Faber）的目标，是那座存放偿还美国债务之金银的国库。
+“那不是我的秘密，”他说，“不过自然而然，我也免不了听到一星半点。据我所知，冯·法贝尔的目标，是那座存放偿还美国债务之金银的国库。”
 
 三个人都沉默了，这项计划的惊人体量猛然间压上了他们的心头。
 
@@ -9322,7 +9322,7 @@ He paused and beamed on them.
 
 在吞没他们的怒火与惊愕交叠的波涛中，惠特比那细谨工整的小嗓音清晰地传来。
 
-“我注意到机上载着一挺机关枪，”他说，“这就是我喜欢这些德国人的地方——办起事来真利落。鉴于我那位易激动的同事多半已经对飞行员说了些什么，我实在认为自己不宜再靠近了。诸位回去时，劳驾把车头灯关掉吧，它们的使命已经当完了。愿意的话，把那辆车也一并拿去好了。”
+“我注意到机上载着一挺机关枪，”他说，“这就是我喜欢这些德国人的地方——办起事来真利落。鉴于我那位易激动的同事多半已经对飞行员说了些什么，我实在认为诸位不宜再靠近了。诸位回去时，劳驾把车头灯关掉吧，它们的使命已经当完了。愿意的话，把那辆车也一并拿去好了。”
 
 他顿了顿，满面春风地朝他们微笑。
 
@@ -9348,7 +9348,7 @@ They stood there watching the machine with the gun trained upon them from its co
 
 马丁点了点头，说了一句对谁都谈不上光彩的话。
 
-他们站在那儿，望着那架飞机——机关枪从座舱里瞄着他们——直到它重新动了起来；随后他们转身向赖利车走去。
+他们站在那儿，望着那架飞机——机关枪从座舱里瞄着他们——直到它重新动了起来；随后他们转身向莱利车走去。
 
 ===Original===
 “Right up the garden,” said Martin bitterly. “Fooled, done brown, put it how you like. There goes Coombe’s murderer and here are we poor mutts who listened trustingly while he told us fairy stories to pass the time away until his pals turned up for him. I wish we’d risked that machine-gun.”
@@ -9490,7 +9490,7 @@ No expression appeared upon the still pale face of the man to whom he had spoken
 
 怀亚特朝椅背上一靠，阖上双眼，那盏甜酒杯轻轻擎在他修长优雅的指间。阿伯肖在椅中转过身子，正对着那沉默的身影。
 
-“怀亚特，”他缓缓地、不动声色地说，“你为什么要刺杀你的叔父？”
+“怀亚特，”他缓缓地、不动声色地说，“你为什么要刺杀你的姑父？”
 
 对方那张沉静的苍白脸孔上不见一丝波澜。有好一阵子，他像是根本没有听见。
 
@@ -9558,7 +9558,7 @@ He was silent, and Abbershaw, who felt himself drifting further and further out 
 ===Chinese===
 还是怀亚特替他解了围。
 
-“她的艺名叫『乔伊·拉芙』（Joy Love），”他缓缓说道，随后又是一阵沉默。
+“她的艺名叫‘乔伊·拉芙’（Joy Love），”他缓缓说道，随后又是一阵沉默。
 
 阿伯肖依旧一头雾水，张口正要问那个明摆着的问题，对方却打断了他，那语调的深沉与怨愤让医生暗暗吃惊。
 
@@ -9588,9 +9588,9 @@ Again he hesitated, and Abbershaw was able to see in his face something of what 
 
 他顿了顿，用那双细长的黑眼睛望着阿伯肖，眼里此刻闪动着一种反叛的、近乎狂热的光。
 
-“你们尽管搬出你们现代人那套『柏拉图式门当户对』的讲究，说这荒唐，”他说，“可我爱上一个女人，正如自有人类以来十个男人里有九个干过的那样，而且只要人种延续一天，他们还要一直这样干下去，直到那点原始兽性的影子被文明从我们身上涤荡干净、人类就此告终——我爱她的脸，爱她的仪态，爱她的身体。在我眼里，她满足了我对女性的一切理想。她成了我唯一的目标。我要她，我要娶她。”
+“你们尽管搬出你们现代人那套‘柏拉图式门当户对’的讲究，说这荒唐，”他说，“可我爱上一个女人，正如自有人类以来十个男人里有九个干过的那样，而且只要人种延续一天，他们还要一直这样干下去，直到那点原始兽性的影子被文明从我们身上涤荡干净、人类就此告终——我爱她的脸，爱她的仪态，爱她的身体。在我眼里，她满足了我对女性的一切理想。她成了我唯一的目标。我要她，我要娶她。”
 
-他迟疑了片刻，挑衅似的望着阿伯肖，见对方不作声，便又说了下去。“我查明，她平日里的营生，是在沙夫茨伯里大街后身一家夜总会里当所谓的『伴舞女郎』。我上那儿找她。从主管的经理口中我了解到：半克朗（两先令六便士）跳一支舞，此外再随我高兴添付多少，便可同她爱聊多久聊多久。”
+他迟疑了片刻，挑衅似的望着阿伯肖，见对方不作声，便又说了下去。“我查明，她平日里的营生，是在沙夫茨伯里大街后身一家夜总会里当所谓的‘伴舞女郎’。我上那儿找她。从主管的经理口中我了解到：半克朗（两先令六便士）跳一支舞，此外再随我高兴添付多少，便可同她爱聊多久聊多久。”
 
 他又迟疑起来，阿伯肖从他脸上多少看出了这场幻灭对他说来究竟意味着什么。
 
@@ -9610,7 +9610,7 @@ He leant forward as he spoke, his eyes fixed on the other man’s face. “Do yo
 
 “她引起了我的兴趣，”他说，“我想研究她。起初我以为她那异乎寻常的心智状态纯属偶然——出身和教养上某种不幸的意外——后来我发现我错了。正是这件事，把我变成了一个格外好斗的社会改革者。你明白我的意思吗，阿伯肖？”
 
-说话间他探身向前，双眼紧盯对方的脸。“你听懂我的话了吗？那姑娘的心智状态并非偶然形成——那是『蓄意』造就的。”
+说话间他探身向前，双眼紧盯对方的脸。“你听懂我的话了吗？那姑娘的心智状态并非偶然形成——那是‘蓄意’造就的。”
 
 ===Original===
 Abbershaw started.
@@ -9642,7 +9642,7 @@ The little red-haired doctor sat down immediately.
 “I found it all out,” Wyatt repeated. “I shook out the whole terrible story and discovered that the brains of this organization were bought, like everything else. That is to say, they had a special brain to plan the crime that other men would commit. That appalled me. There’s something revolting about mass-production anyway, but when applied to crime it’s ghastly. I felt I’d wasted my life fooling around with books and theories, while all around me, on my very doorstep, these appalling things were happening. I worked it all out up here. It seemed to me that the thing to be done was to get at those brains﻿—to destroy them. Lodging information with the police wouldn’t be enough. What’s the good of sending brains like that to prison for a year or two when at the end of the time they can come back and start afresh? It took me a year to trace those brains and I found them in my own family, though not, thank God, in my own kin﻿ ﻿… my aunt’s husband, Gordon Coombe. I saw that there was no point in simply going down there and blowing his brains out. *He* was only the beginning. There were others, men who could organize the thing, men who could conceive such an abominable idea as the one which turned Dolly Lord into Joy Love, a creature not quite human, not quite animal﻿—a machine, in fact. So I had to go warily. My uncle was in the habit of asking me to take house-parties down to Black Dudley, as you probably know, to cover his interviews with his confederates. I planned what I thought was a perfect killing, and the next time I was asked I chose my house-party carefully and went down there with every intention of putting my scheme into action.”
 
 ===Chinese===
-“我全都查明白了，”怀亚特重复道，“我把这整个可怕的故事抖搂了出来，发现这个组织的脑力也是买来的，一如其他一切那样。也就是说，他们专门供养着一副脑子，专门替旁人谋划那些由旁人动手去干的罪行。这让我胆寒。大规模生产这码事，本身就有点令人作呕，用到了犯罪上更是骇人听闻。我只觉得自己一辈子在书本和理论里瞎打转，全属虚掷，而在我四周，就在我自家门槛外，这些骇人的勾当正在生生不息。我就在这颗脑袋里把一切想了个透。依我看，该做的事就是揪出那些脑子——除掉他们。把情报递到警察手里是不够的。那样的脑子，送进大牢关上一两年，期满之后照样回来重起炉灶，这有什么用处？我花了一年工夫才追到那些脑子的下落，结果发现它们就在我自己家里——不过，感谢上帝，总算不在我的血亲之列……是我叔母的丈夫，戈登·库姆。我明白，单是跑到那儿去一枪崩了他的脑袋，毫无意义。『他』只不过是个开头。还有旁人，有本事组织这整盘营生的男人，想得出那等伤天害理主意的男人——正是那种主意，把多莉·洛德造成了乔伊·拉芙，一个不人不兽的东西——实际上，是一台机器。所以我必须步步谨慎。你们多半也知道，我叔父惯于央我带一拨拨客人下布莱克·达德利去，好遮掩他与同伙的会面。我谋划了一桩我自认天衣无缝的凶杀，待他下一次再开口相邀，我便细细挑定了我的宾客，抱着将计划付诸实行的十足决心下了乡。”
+“我全都查明白了，”怀亚特重复道，“我把这整个可怕的故事抖搂了出来，发现这个组织的脑力也是买来的，一如其他一切那样。也就是说，他们专门供养着一副脑子，专门替旁人谋划那些由旁人动手去干的罪行。这让我胆寒。大规模生产这码事，本身就有点令人作呕，用到了犯罪上更是骇人听闻。我只觉得自己一辈子在书本和理论里瞎打转，全属虚掷，而在我四周，就在我自家门槛外，这些骇人的勾当正在生生不息。我就在这颗脑袋里把一切想了个透。依我看，该做的事就是揪出那些脑子——除掉他们。把情报递到警察手里是不够的。那样的脑子，送进大牢关上一两年，期满之后照样回来重起炉灶，这有什么用处？我花了一年工夫才追到那些脑子的下落，结果发现它们就在我自己家里——不过，感谢上帝，总算不在我的血亲之列……是我姑母的丈夫，戈登·库姆。我明白，单是跑到那儿去一枪崩了他的脑袋，毫无意义。‘他’只不过是个开头。还有旁人，有本事组织这整盘营生的男人，想得出那等伤天害理主意的男人——正是那种主意，把多莉·洛德造成了乔伊·拉芙，一个不人不兽的东西——实际上，是一台机器。所以我必须步步谨慎。你们多半也知道，我姑父惯于央我带一拨拨客人下布莱克·达德利去，好遮掩他与同伙的会面。我谋划了一桩我自认天衣无缝的凶杀，待他下一次再开口相邀，我便细细挑定了我的宾客，抱着将计划付诸实行的十足决心下了乡。”
 
 ===Original===
 “You *chose* your house-party?”
@@ -9656,7 +9656,7 @@ Abbershaw looked at him curiously as he spoke.
 
 说这话时，阿伯肖好奇地打量着他。
 
-“当然，”怀亚特平静地说，“你们每一位都是我刻意挑定的。你们全都是名声清白无瑕的人。你们当中随便哪一位，都能十拿九稳地把自己洗刷干净。这样一来，嫌疑便必然落到我叔父自家客人中的一人头上——那批人个个都干过不说凶案、也与之不相上下的勾当。直到我们统统沦为阶下囚，我还当坎皮恩是他们一伙的。甚至在那时，直到普伦德比告诉我之前，我一直以为他是安妮·埃奇韦尔带来的。”
+“当然，”怀亚特平静地说，“你们每一位都是我刻意挑定的。你们全都是名声清白无瑕的人。你们当中随便哪一位，都能十拿九稳地把自己洗刷干净。这样一来，嫌疑便必然落到我姑父自家客人中的一人头上——那批人个个都干过不说凶案、也与之不相上下的勾当。直到我们统统沦为阶下囚，我还当坎皮恩是他们一伙的。甚至在那时，直到普伦德比告诉我之前，我一直以为他是安妮·埃奇韦尔带来的。”
 
 ===Original===
 “You ran an extraordinary risk,” said Abbershaw.
@@ -9674,7 +9674,7 @@ Wyatt shook his head.
 
 怀亚特摇了摇头。
 
-“何以见得？”他说，“我才是我叔父的恩主，而不是他施恩于我。他的死给不了我半点好处，而我本该和你们当中任何一个一样，干干净净不沾嫌疑。当然，”他接着说，“我压根没想到事情会闹到后来那步田地。他们用那般离奇的手段遮掩这桩命案时，谁也不可能比我更吃惊。待我明白他们丢了东西，我就懂了，于是急得要命，生怕他们寻回那件东西——我认定那是我叔父替那伙人下一票大买卖记下的札记。正因如此，我才请你留下来的。”
+“何以见得？”他说，“我才是我姑父的恩主，而不是他施恩于我。他的死给不了我半点好处，而我本该和你们当中任何一个一样，干干净净不沾嫌疑。当然，”他接着说，“我压根没想到事情会闹到后来那步田地。他们用那般离奇的手段遮掩这桩命案时，谁也不可能比我更吃惊。待我明白他们丢了东西，我就懂了，于是急得要命，生怕他们寻回那件东西——我认定那是我姑父替那伙人下一票大买卖记下的札记。正因如此，我才请你留下来的。”
 
 “当然啦，”阿伯肖缓缓地说，“你错了。”
 
@@ -9750,7 +9750,7 @@ Abbershaw nodded.
 ===Chinese===
 怀亚特继续在屋里踱来踱去。
 
-“我明白了，”他说，“我明白了。可除此之外，它是一桩完美无缺的谋杀。想想看吧——天知道匕首柄上留了多少枚指纹，人人都没动机——人人都可能犯下这桩罪，而照同样的道理，人人都也不可能。不过，它也有叫人心惊肉跳的时刻，”他说着，蓦地停住，“我在黑暗中撞见奥利芬特小姐的那一刻——你晓得，我必须跟着匕首一路传下去，好赶上第一声惊叫时在场。我看见她在窗下停住脚，盯着刀刃瞧，我想直到那时我才意识到上面有血。于是我从她手里接过了它。那是一时冲动的蠢行，而警报果真响起时，那东西正攥在我自己手里。起初我没看透他们意在何处，还生怕自己没能把他杀死干净——虽然下乡之前，我早对着医学图谱把那一击的力道演练周详了。我把匕首带上了我自己房里。顺便说一句，你差一点就撞见我拿着它了。”
+“我明白了，”他说，“我明白了。可除此之外，它是一桩完美无缺的谋杀。想想看吧——天知道匕首柄上留了多少枚指纹，人人都没动机——人人都可能犯下这桩罪，而照同样的道理，人人也都不可能。不过，它也有叫人心惊肉跳的时刻，”他说着，蓦地停住，“我在黑暗中撞见奥利芬特小姐的那一刻——你晓得，我必须跟着匕首一路传下去，好赶上第一声惊叫时在场。我看见她在窗下停住脚，盯着刀刃瞧，我想直到那时我才意识到上面有血。于是我从她手里接过了它。那是一时冲动的蠢行，而警报果真响起时，那东西正攥在我自己手里。起初我没看透他们意在何处，还生怕自己没能把他杀死干净——虽然下乡之前，我早对着医学图谱把那一击的力道演练周详了。我把匕首带上了我自己房里。顺便说一句，你差一点就撞见我拿着它了。”
 
 阿伯肖点了点头。
 
@@ -9812,6 +9812,7 @@ As the little doctor walked slowly down the staircase to the street his mind was
 And in his thoughts, too, were his own affairs: Meggie, and his love for her, and their marriage.
 
 ===Chinese===
+
 阿伯肖站起身，伸出手去。
 
 “想来你动身之前，我是见不着你了，”他说，“再见了。”
@@ -9821,8 +9822,6 @@ And in his thoughts, too, were his own affairs: Meggie, and his love for her, an
 小个子医生缓步走下楼梯，来到街上，心里一团乱麻。他意识到一股强烈的如释重负，尽管他最坏的忧惧已成事实。在他脑海深处，那个老问题——法律与秩序对峙是非与公道——又自行拧成了一个再也解不开的死结。怀亚特既是杀人犯，又是殉道者。依他看，普天之下没有谁能在这两者之间下一道裁决。
 
 他的思绪里，也装着他自己的事：梅吉，他对她的爱，还有他们的婚事。
-
----
 
 ===Original===
 As he stepped out into the street, a round moon face, red and hot with righteous indignation loomed down upon him out of the darkness.
@@ -9862,4 +9861,4 @@ He paused suspiciously. The slightly dazed expression upon the face of the littl
 
 他狐疑地顿住了。车里那个红头发的小个子男人脸上那副微微发怔的神情，突然换成了一副笑容。
 
-“好极了！”他说，语气里的热忱货真价实、不容错认，“真的，真的好极了，警官先生！您不知道这话听起来多么叫人安心。我热切祝愿您旗开得胜。”说罢他便驱车而去，撇下那警察望着他的背影，多少有点怅然地犯着嘀咕：自己记事簿里记下的那一条罪名，是不是当初就该写成『醉酒驾车』才对。
+“好极了！”他说，语气里的热忱货真价实、不容错认，“真的，真的好极了，警官先生！您不知道这话听起来多么叫人安心。我热切祝愿您旗开得胜。”说罢他便驱车而去，撇下那警察望着他的背影，多少有点怅然地犯着嘀咕：自己记事簿里记下的那一条罪名，是不是当初就该写成“醉酒驾车”才对。

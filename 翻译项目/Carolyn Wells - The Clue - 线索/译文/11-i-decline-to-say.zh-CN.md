@@ -1,4 +1,4 @@
-## XI “I Decline to Say” / 十一　「我拒绝回答」
+## XI “I Decline to Say” / 十一　“我拒绝回答”
 
 ===Original===
 Schuyler Carleton was questioned next When Mr. Benson asked him to tell his story, he hesitated and finally said that he would prefer to have the coroner ask direct questions, which he would answer.

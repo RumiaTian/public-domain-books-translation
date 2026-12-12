@@ -46,7 +46,8 @@ Vera smiled somewhat faintly. She had every respect for Sir James. He was kindly
 “Quite right,” Sir James agreed; “just the same with me. Why people box themselves up in London during the most beautiful months in the year I can’t imagine. They talk about England being a decadent country! A man wants a real stamina to struggle through the three months which we call the season. Some of these men are a perfect marvel to me. Take Ravenspur, for example. That man works as hard as any man in England. He is here, there, and everywhere, and yet he finds plenty of time for this sort of thing, too. If there is anybody I envy, it is Ravenspur.”
 
 ===Chinese===
-“一点儿不错，”詹姆斯爵士附和道，“我也完全是这样。人们为什么偏要在一年中最美的几个月里把自己关在伦敦城里，我实在想不明白。他们还说什么英格兰是个衰败的国家！要撑过我们称作『社交季』的这三个月，人得有真正过硬的底子。这班人物里有些简直叫我叹为观止。就拿拉文斯珀来说吧。那个人干起事来，跟英格兰随便哪一个人一样拼命。他无处不在，哪里都少不了他，可居然还匀得出大把工夫来应付这一类消遣。要说世上有什么人叫我羡慕，那就是拉文斯珀。”
+
+“一点儿不错，”詹姆斯爵士附和道，“我也完全是这样。人们为什么偏要在一年中最美的几个月里把自己关在伦敦城里，我实在想不明白。他们还说什么英格兰是个衰败的国家！要撑过我们称作‘社交季’的这三个月，人得有真正过硬的底子。这班人物里有些简直叫我叹为观止。就拿拉文斯珀来说吧。那个人干起事来，跟英格兰随便哪一个人一样拼命。他无处不在，哪里都少不了他，可居然还匀得出大把工夫来应付这一类消遣。要说世上有什么人叫我羡慕，那就是拉文斯珀。”
 
 ===Original===
 “I am sure you have no need to envy anybody,” Vera laughed. “Besides, in many ways you are very like him. Most people see a strong resemblance between you two.”
@@ -94,7 +95,8 @@ Sir James chuckled as if well pleased with the compliment.
 “It must have been,” Vera said thoughtfully. “But, my dear Sir James, I don’t quite understand what this adventure has to do with your likeness to Lord Ravenspur.”
 
 ===Chinese===
-“那必定很不好受，”薇拉若有所思地说，“可是，亲爱的詹姆斯爵士，我不大明白，这场历险同您相像拉文斯珀勋爵这件事有什么相干。”
+
+“那必定很不好受，”薇拉若有所思地说，“可是，亲爱的詹姆斯爵士，我不大明白，这场历险同拉文斯珀勋爵相像这件事有什么相干。”
 
 ===Original===
 “Oh, well, I had almost forgotten that. You see, when the fellow rushed at me, he addressed me as Ravenspur, just as the hero of the melodrama addresses the villain when he is caught in the last act. There is not the slightest doubt that I was mistaken for your guardian. Indeed, as soon as the man realised his mistake, he drew off at once. I am rather surprised they did not tell you.”

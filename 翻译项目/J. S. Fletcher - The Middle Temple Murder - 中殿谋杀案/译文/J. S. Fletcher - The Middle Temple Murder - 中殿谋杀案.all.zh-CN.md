@@ -324,9 +324,10 @@ The detective laughed, and pointed to a board on which names were printed.
 At that moment the unmistakable sounds of girlish laughter came down the staircase. Two girls seemed to be laughing﻿—presently masculine laughter mingled with the lighter feminine.
 
 ===Chinese===
+
 侦探笑了起来，指了指一块印着姓名的牌子。
 
-“眼下我们什么都还不知道，先生，”他说，“只知道布雷顿先生在四楼。由此我断定，他吃完饭还没多大工夫。”
+“眼下我们什么都还不知道，先生，”他说，“只知道布雷顿先生在四楼。由此我断定，他吃完出师宴取得执业资格也没多久。”
 
 “哦，他年轻——相当年轻，”斯帕戈说，“依我看他二十四岁上下。我跟他只是——”
 
@@ -1028,13 +1029,6 @@ But the chambermaid, produced, had not noticed anything of the sort; on the cont
 
 And with a careless nod, he walked off, apparently desirous of being alone.
 ===Chinese===
-“是了，”警探若有所思地说，“我注意到他戴过戒指，而且那戒指戴着有点紧。好——现在只剩一桩要问了。你们的女服务员留意过没有，他有没有留下撕碎的纸片——撕碎过信件，或是这类的事情？”
-
-可唤来一问，那女服务员却什么也没留意到；恰恰相反，20号那位先生把房间收拾得十分整齐。于是拉思伯里表示，他再没有别的要问，眼下也没有别的话说，便向盎格鲁-东方旅馆（Anglo-Orient Hotel）的老板和老板娘道了早安，径自离去，两个年轻人跟在后面。
-
-“接下来呢？”走上大街，斯帕戈问道。
-
-“接下来，”拉思伯里答道，“就是找到昨夜马伯里离开这家旅馆时同行的那个男人。”
 
 “那可怎么着手？”斯帕戈问。
 
@@ -1114,7 +1108,8 @@ Breton looked at his companion with interest.
 “But﻿—you don’t know what Rathbury’s line is,” he remarked.
 
 ===Chinese===
-“我想过去那边打听打听，”斯帕戈答道。“要是您肯劳驾——”
+
+“我想过去那边打听打听，”斯帕戈答道。“要是你肯劳驾——”
 
 “哦，我跟你一起去！”布雷顿爽快地应道。“这桩事我跟你一样上心，斯帕戈！我想知道这个马伯里是谁，他身上怎么会有我的姓名住址。话说回来，要是在我这行里我是个响当当的人物，你知道，那——”
 
@@ -1136,6 +1131,7 @@ Breton started.
 “By Jove!” he exclaimed. “I﻿—I never thought of that. You﻿—you really think he was coming to me when he was struck down?”
 
 ===Chinese===
+
 “我知道，”斯帕戈说。“拉思伯里已经去查昨晚马伯里离开盎格鲁-东方旅馆时，同他一道走的那个男人是什么人了。那就是他那条线。”
 
 “那你想——？”
@@ -1144,7 +1140,7 @@ Breton started.
 
 布雷顿猛地一怔。
 
-“天哪！”他叫道。“我——我从没往这上头想过。你——你真觉得，他被打倒的时候是冲着你来的？”
+“天哪！”他叫道。“我——我从没往这上头想过。你——你真觉得，他被打倒的时候是冲着我来的？”
 
 ===Original===
 “Certain. Hadn’t he got an address in the Temple? Wasn’t he in the Temple? Of course, he was trying to find you.”
@@ -1929,11 +1925,12 @@ He paused and looked at Spargo as if he was wondering what he ought or not to sa
 
 “Oh, well!” said Mr. Aylmore. “I don’t mind. The fact is, I knew next to nothing. Marbury was a man with whom I had some﻿—well, business relations, of a sort, a great many years ago. It must be twenty years﻿—perhaps more﻿—since I lost sight of him. When he came up to me in the lobby the other night, I had to make an effort of memory to recall him. He wished me, having once met me, to give him some advice, and as there was little doing in the House that night, and as he had once been﻿—almost a friend﻿—I walked to his hotel with him, chatting. He told me that he had only landed from Australia that morning, and what he wanted my advice about, principally, was﻿—diamonds. Australian diamonds.”
 ===Chinese===
+
 他顿了顿，望着斯帕戈，似乎在踌躇，该不该对报馆的人说这些。斯帕戈不作声，只管等着。片刻之后，艾尔莫尔先生又接着说了下去。
 
 “今天早上，我在《守望报》上读到了你写的报道。”他说。“方才你来拜访的时候，我还在盘算，是该找你接洽，还是该找警方。实情是——你要的是供报纸用的材料，对吧？”他突然收住话头，随即又这样说了下去。
 
-“凡是你不愿我见报的，我一概不登。”斯帕戈答道。“您若是愿意提供什么情况——”
+“凡是您不愿我见报的，我一概不登。”斯帕戈答道。“您若是愿意提供什么情况——”
 
 “哦，那也好！”艾尔莫尔先生说。“我无所谓。实情是，我几乎一无所知。马伯里这个人，许多年以前，我同他有过一些——呃，算是生意上的往来吧。算来总有二十年了——兴许还不止——我们断了音讯。前几天夜里他在下议院前厅里走到我跟前时，我还得费一番劲儿回想，才认出他来。他念在跟我有过一面之缘，希望我给他出出主意；那天晚上议院里没什么正经事，而他从前也算是——差不多是个朋友——我便一路陪他走回旅馆，边走边谈。他告诉我，他那天早上才从澳大利亚上岸；他想向我请教的，主要是一件东西——钻石。澳大利亚钻石。”
 
@@ -2103,13 +2100,14 @@ Rathbury leaned back in his chair in his apparently favourite attitude and stare
 “Don’t know,” he said. “It brings things up to a point, certainly. Aylmore and Marbury parted at Waterloo Bridge﻿—very late. Waterloo Bridge is pretty well next door to the Temple. But﻿—how did Marbury get into the Temple, unobserved? We’ve made every enquiry, and we can’t trace him in any way as regards that movement. There’s a clue for his going there in the scrap of paper bearing Breton’s address, but even a Colonial would know that no business was done in the Temple at midnight, eh?”
 
 ===Chinese===
+
 斯帕戈顿了顿，点上一支新的香烟。
 
 “我知道的就这些，”他说。“你从中看出什么门道？”
 
 拉思伯里往椅背上一靠——这显然是他最惯常的姿势——直勾勾地盯着头顶积尘的天花板。
 
-“说不上来，”他说。“不过，事情确实被推到了一个节点上。艾尔莫尔同马伯里在滑铁卢桥分的手——时候很晚了。滑铁卢桥离中殿律师学院简直近在咫尺。可是——马伯里是怎么做到神不知鬼不觉进了中殿的呢？我们方方面面部问到了，唯独他这一段行踪，怎么也查不出来。那张写着布雷顿地址的纸片，可以算作他去那儿的一条线索；可是，哪怕是殖民地来的人，也知道半夜三更的中殿里是不办什么事务的，呃？”
+“说不上来，”他说。“不过，事情确实被推到了一个节点上。艾尔莫尔同马伯里在滑铁卢桥分的手——时候很晚了。滑铁卢桥离中殿律师学院简直近在咫尺。可是——马伯里是怎么做到神不知鬼不觉进了中殿的呢？我们方方面面都问到了，唯独他这一段行踪，怎么也查不出来。那张写着布雷顿地址的纸片，可以算作他去那儿的一条线索；可是，哪怕是殖民地来的人，也知道半夜三更的中殿里是不办什么事务的，呃？”
 
 ===Original===
 “Well,” said Spargo, “I’ve thought of one or two things. He may have been one of those men who like to wander around at night. He may have seen﻿—he would see﻿—plenty of lights in the Temple at that hour; he may have slipped in unobserved﻿—it’s possible, it’s quite possible. I once had a moonlight saunter in the Temple myself after midnight, and had no difficulty about walking in and out, either. But﻿—if Marbury was murdered for the sake of what he had on him﻿—how did he meet with his murderer or murderers in there? Criminals don’t hang about Middle Temple Lane.”
@@ -2175,11 +2173,12 @@ Rathbury inclined his head and put his fingers together.
 “It has a very real bearing on the case, I should say,” replied Mr. Myerst. “Yes, I should decidedly say so. The fact is that on June 21st at about﻿—to be precise﻿—three o’clock in the afternoon, a stranger, who gave the name of John Marbury, and his present address as the Anglo-Orient Hotel, Waterloo, called at our establishment, and asked if he could rent a small safe. He explained to me that he desired to deposit in such a safe a small leather box﻿—which, by the by, was of remarkably ancient appearance﻿—that he had brought with him. I showed him a safe such as he wanted, informed him of the rent, and of the rules of the place, and he engaged the safe, paid the rent for one year in advance, and deposited his leather box﻿—an affair of about a foot square﻿—there and then. After that, having exchanged a remark or two about the altered conditions of London, which, I understood him to say, he had not seen for a great many years, he took his key and his departure. I think there can be no doubt about this being the Mr. Marbury who was found murdered.”
 
 ===Chinese===
+
 “本人的姓名，”来客答道，一边掏出一张名片搁在桌上，“是迈尔斯特（Myerst）——E. P. 迈尔斯特先生，伦敦万国保险寄存库（London and Universal Safe Deposit）秘书。我想，我可以放心直言吧？”迈尔斯特先生接着说，眼角斜瞟了斯帕戈一下。“我要讲的情况——是机密的。”
 
 拉思伯里颔首示意，十指指尖相抵。
 
-“您尽可能心直言，迈尔斯特先生，”他答道。“您要说的事倘若当真关系到马伯里案，日后恐怕免不了要当众再讲一遍，这您是明白的，先生。不过眼下，我们自当以私密待之。”
+“您尽可放心直言，迈尔斯特先生，”他答道。“您要说的事倘若当真关系到马伯里案，日后恐怕免不了要当众再讲一遍，这您是明白的，先生。不过眼下，我们自当以私密待之。”
 
 “要说同本案的关系，那可是实实在在的，”迈尔斯特先生答道。“是的，我断然可以这么说。事实是：6月21日大约——说得确切些——下午三点钟，一位陌生客人光临敝处，报的姓名是约翰·马伯里，现居地址是滑铁卢盎格鲁-东方旅馆，问能否租用一口小型保险箱。他向我说明，想存进保险箱的，是他随身带来的一只小皮盒——顺带一句，那盒子的模样古旧得出奇。我领他看了一口合乎他要求的保险箱，告知了租金和本处的各项规矩，他便租下了那口箱子，预付了一年租金，当场把那只皮盒——约莫一英尺见方的一件物事——存了进去。此后，双方就伦敦今昔之变寒暄了一两句——据我理解，他的意思是，伦敦他已有许多许多年没见着了——然后他取了钥匙，告辞而去。我想，此人就是那位后来遇害的马伯里先生，这一点毋庸置疑。”
 
@@ -2213,6 +2212,7 @@ Mr. Myerst gravely considered this question.
 “This,” replied the secretary. “ ‘That box,’ he said, ‘is safe now. But it’s been safer. It’s been buried﻿—and deep-down, too﻿—for many and many a year!’ ”
 
 ===Chinese===
+
 “啊！”拉思伯里说着，朝斯帕戈挤了挤眼。“那是自然，他准会如此。那么马伯里这个人本身呢，先生？他给您留下的是个什么印象？”
 
 迈尔斯特先生神色郑重地掂量了一下这个问题。
@@ -2221,7 +2221,7 @@ Mr. Myerst gravely considered this question.
 
 “他那只皮盒？”拉思伯里说。“他讲了些什么，先生？”
 
-“他讲的是这样一句话，”秘书答道。“‘那只盒子，’他说，‘如今算是安全了。可它有过更安全的时候。它被埋藏过——而且埋得很深——埋了许多许多年！’
+“他讲的是这样一句话，”秘书答道。“‘那只盒子，’他说，‘如今算是安全了。可它有过更安全的时候。它被埋藏过——而且埋得很深——埋了许多许多年！’”
 
 ## IX The Dealer in Rare Stamps / 第九章 珍稀邮票商
 
@@ -2843,7 +2843,7 @@ The court, the public, Spargo, everybody there, knew all this already. It had be
 
 那些指望艾尔莫尔先生的证词立刻爆出轰动内容的人失望了。艾尔莫尔宣誓之后，回答了验尸官的一两个问题，随即请求允许他以自己的方式讲述他对死者以及对这桩惨案所知的一切；获准之后，他便以平静淡然的口气，一五一十地复述了他对斯帕戈讲过的那些话。听上去是一个再平常不过的故事。他多年前就认识马伯里。后来与他断了联系——哦，足足有二十年。案发前一天的傍晚，他在下议院一处前厅与他偶然相遇。马伯里向他讨主意。他手头没有要紧事，又乐意为老相识帮个忙，便随马伯里回到盎格鲁-东方旅馆，在他房间里盘桓了一阵，看了看他的澳大利亚钻石，随后又同他一起外出。他把对方想要的建议给了他；两人漫步走过滑铁卢桥；不久便分手了。他所知道的就是这些。
 
-法庭、公众、斯帕戈，在场的每一个人，对此早已一清二楚。这些都登过报，顶着大字标题，印在《守望报》上。艾尔莫尔如今又讲了一遍；讲完之后，他似乎觉得下一步就该离开证人席和法庭了；验尸官和陪审团主席敷衍地问了一两个问题后，他便作势要走下席来。可是斯帕戈从审讯一开始就注意到，场中在座有一位代表财政部的显赫律师；此时他朝那位先生的方向瞇眼一望，果然不出所料，只见对方以他那种出了名的、貌似漫不经心的姿态站起身来，把单片眼镜扣进右眼，朝证人席里那个高大的身影瞥了一眼。
+法庭、公众、斯帕戈，在场的每一个人，对此早已一清二楚。这些都登过报，顶着大字标题，印在《守望报》上。艾尔莫尔如今又讲了一遍；讲完之后，他似乎觉得下一步就该离开证人席和法庭了；验尸官和陪审团团长敷衍地问了一两个问题后，他便作势要走下席来。可是斯帕戈从审讯一开始就注意到，场中在座有一位代表财政部的显赫律师；此时他朝那位先生的方向眯眼一望，果然不出所料，只见对方以他那种出了名的、貌似漫不经心的姿态站起身来，把单片眼镜扣进右眼，朝证人席里那个高大的身影瞥了一眼。
 
 ===Original===
 
@@ -4471,11 +4471,12 @@ He followed Starkey into a room which was so filled with smoke and sound that fo
 “There is Crowfoot,” said Spargo. “Shout him over here, Starkey, before anybody else collars him.”
 
 ===Chinese===
+
 “点单吧，老弟，”斯塔基发号施令，“尝尝本店奥克托努梅诺伊特制极品。来两杯，迪克。这是来求着入会了吧，斯帕戈？”
 
 “等你们装上通风扇，再给会员配一张从舰队街过来的路线图，我再考虑要不要加入这个冥府前厅。”斯帕戈接过酒杯答道，“嚯！——这叫什么空气！”
 
-“通风扇嘛，我们正在考虑，”斯塔基说，“我如今进了会所事务委员会，上回开会我提的正是这桩事。可《公告报》的坦普尔森（Templeson）——你认识坦普尔森吧——他说咱们要的是一台冰酒柜，就摆在那张餐具柜底下——还说没有冰酒柜就算不上正经俱乐部，又说 他认得一个家伙——做二手买卖的，你懂的——手里有件老谢菲尔德银板的漂亮货要出手。哎，斯帕戈老兄，你要是在我们事务委员会里，你是要冰酒柜还是要通风扇？你瞧——”
+“通风扇嘛，我们正在考虑，”斯塔基说，“我如今进了会所事务委员会，上回开会我提的正是这桩事。可《公告报》的坦普尔森（Templeson）——你认识坦普尔森吧——他说咱们要的是一台冰酒柜，就摆在那张餐具柜底下——还说没有冰酒柜就算不上正经俱乐部，又说他认得一个家伙——做二手买卖的，你懂的——手里有件老谢菲尔德银板的漂亮货要出手。哎，斯帕戈老兄，你要是在我们事务委员会里，你是要冰酒柜还是要通风扇？你瞧——”
 
 “克劳富特来了。”斯帕戈说，“斯塔基，快把他喊过来，别叫别人抢了先。”
 
@@ -4857,13 +4858,14 @@ If Spargo had upset the old gentlemen’s bowl of punch﻿—the second of the e
 “Know it! Recognize it!” exclaimed Mr. Quarterpage. “Yes, and so does every gentleman present. And it is just because I see you are a stranger to this town that I ask you where you got it. Not, I think, young gentleman, in this town.”
 
 ===Chinese===
+
 倘若斯帕戈打翻了老先生们的潘趣酒钵——今晚已是第二钵——或是往他们中间丢下一枚炸弹，只怕也造不出比他骤然亮出那枚银质票牌更惊人的效果。满屋的絮语顿时止息；有一位失手掉了烟斗；另一位把雪茄从嘴边拿开，仿佛猛然发现自己嘬着的竟是一根毒棍；人人抬起惊愕的脸，望着这位闯进来搅局的后生，目光从他身上移到他摊开的掌心里那件亮闪闪的物件上，又从那物件移回他脸上。末了，斯帕戈特意向他问话的那位夸特佩奇先生终于开了口，郑重其事地指着那枚票牌。
 
 “年轻绅士！”他说，那声调在斯帕戈听来微微发颤，“年轻绅士，您这东西是从哪儿弄来的？”
 
 “这么说，您认得它是什么？”斯帕戈问道，有心把这桩事稍吊一吊胃口，“您认得它？”
 
-“认得！认得！”夸特佩奇先生失声道，“何止认得，在座每一位绅士全认得。恰恰因为瞧出您是外乡人，我才要问您这东西从何而来。依我看，年轻绅士，它总不是在本镇到手的吧。
+“认得！认得！”夸特佩奇先生失声道，“何止认得，在座每一位绅士全认得。恰恰因为瞧出您是外乡人，我才要问您这东西从何而来。依我看，年轻绅士，它总不是在本镇到手的吧。”
 
 ===Original===
 “No,” replied Spargo. “Certainly not in this town. How should I get it in this town if I’m a stranger?”
@@ -5575,7 +5577,7 @@ At that moment the door of the library was opened, and a parlourmaid looked in a
 
 “哦，对了，正好让您瞧瞧我的记性有多好。”他说，“我给您讲件小事，就发生在梅特兰案发前几个月，就在对面那家‘龙旅店’（the ‘Dragon’）里。有天晚上我们几个人正在店里，难得一见的，梅特兰竟跟张伯莱恩一道进来了。张伯莱恩随口提到他第二天要上伦敦去——他那时总在两头来回跑——于是我们就聊起了伦敦。梅特兰在闲谈间说，他相信自己恐怕是全英格兰同龄人当中——当然，他指的是与他身份、财力相当的人里——唯一连伦敦都没见过的！而且我想，从那时起到他受审，他压根儿就没去过伦敦：确切地说，我敢肯定没去过，因为倘若去过，我不可能没听说。”
 
-“嗯，这可就怪了。”斯帕戈说，“怪得很。因为我确信梅特兰和马伯里就是同一个人。关于那只旧皮箱，我的推论是：梅特兰在被捕之前就把它小心埋藏妥当；从达特穆尔（Dartmoor）出来时又把它挖了出来；随后带着它去了澳大利亚；又带着它回到英国；而那枚银质票牌和那张照片，自然一直都在箱子里收着，这些年从未离身。那么——”
+“嗯，这可就怪了。”斯帕戈说，“怪得很。因为我确信梅特兰和马伯里就是同一个人。关于那只旧皮盒，我的推论是：梅特兰在被捕之前就把它小心埋藏妥当；从达特穆尔（Dartmoor）出来时又把它挖了出来；随后带着它去了澳大利亚；又带着它回到英国；而那枚银质票牌和那张照片，自然一直都在盒子里收着，这些年从未离身。那么——”
 
 正在这时，书房的门开了，一名客厅女仆探头望向她的主人。
 
@@ -5811,6 +5813,7 @@ Rathbury sat down at his desk, watching Spargo with rapt attention.
 
 “Ex-convict. He was sentenced, at Market Milcaster Quarter Sessions, in autumn, 1891, to ten years’ penal servitude, for embezzling the bank’s money, to the tune of over two hundred thousand pounds. Served his term at Dartmoor. Went to Australia as soon, or soon after, he came out. That’s who Marbury was﻿—Maitland. Dead﻿—certain!”
 ===Chinese===
+
 拉思伯里在书桌前坐下，目不转睛地注视着斯帕戈。
 
 “他是谁？”他问。
@@ -5819,7 +5822,7 @@ Rathbury sat down at his desk, watching Spargo with rapt attention.
 
 “服过刑的人！”
 
-“服过刑的人。1891年秋，他在马基特·米尔卡斯特季审法庭（Quarter Sessions）上被判处十年苦役，罪名是挪用银行款项，总数超过二十万镑。刑期在达特穆尔（Dartmoor）执行。他一出狱就去了澳大利亚，前后没隔多久。马伯里就是这么个人——就是梅特兰。死了——错不了！”
+“服过刑的人。1891年秋，他在马基特·米尔卡斯特季审法庭（Quarter Sessions）上被判处十年苦役，罪名是挪用银行款项，总数超过二十万镑。刑期在达特穆尔（Dartmoor）执行。他一出狱就去了澳大利亚，前后没隔多久。马伯里就是这么个人——就是梅特兰。铁板钉钉，绝错不了！”
 
 ===Original===
 Rathbury still stared at his caller.
@@ -6090,7 +6093,7 @@ At this moment Spargo’s door was opened and in walked Ronald Breton. He shook 
 
 “我应该说，正是这么回事，”伊夫琳答道。
 
-“正是如此，”斯帕戈说，“因此，正如前几天我对你姐姐说的那样，公众会认定令尊背后藏着什么见不得人的秘密，认定马伯里掌握了这个秘密，认定令尊为了叫他永远闭口才杀了他。这不是我的看法。我不仅相信令尊绝对清白，还相信对于马伯里被杀一事，他知道得不比一个尚未出世的胎儿多；而且我正在竭尽全力，查出那真凶究竟是谁。对了，反正明天一早的《守望报》上你们都会看到，我不妨现在就告诉你们：我已经查明了马伯里的真实身份。他——”
+“正是如此，”斯帕戈说，“因此，正如前几天我对你妹妹说的那样，公众会认定令尊背后藏着什么见不得人的秘密，认定马伯里掌握了这个秘密，认定令尊为了叫他永远闭口才杀了他。这不是我的看法。我不仅相信令尊绝对清白，还相信对于马伯里被杀一事，他知道得不比一个尚未出世的胎儿多；而且我正在竭尽全力，查出那真凶究竟是谁。对了，反正明天一早的《守望报》上你们都会看到，我不妨现在就告诉你们：我已经查明了马伯里的真实身份。他——”
 
 就在这时，斯帕戈的房门开了，罗纳德·布雷顿走了进来。一见这姐妹俩，他便摇了摇头。
 
@@ -8498,13 +8501,14 @@ That afternoon Spargo had another of his momentous interviews with his proprieto
 “Whoever comes here with any tale of a stick will have to prove to me how he or she got the stick and what was done with the stick,” said Spargo. “I haven’t the least doubt that that stick was stolen or taken away from Aylmore’s rooms in Fountain Court, and that it got into the hands of﻿—”
 
 ===Chinese===
+
 “你当真指望靠这则启事探到什么消息？”布雷顿问——那篇前景可观的启事见报当天中午时分，他走进了斯帕戈的房间。“你当真这么指望？”
 
 “不用等今天过完，”斯帕戈胸有成竹地说，“一千英镑悬赏里头的魔力，比你想象的要大，布雷顿。午夜之前，我就会拿到那根手杖的来历。”
 
 “可你怎么知道自己不会被人蒙混？”布雷顿提示道，“随便谁都可以自称偷了那根手杖。”
 
-“不管谁来这儿讲什么手杖的故事，都得向我证明他或她是怎么弄到手杖的、又拿它做了什么，”斯帕戈说，“我丝毫不怀疑，那根手杖是从艾尔莫尔在泉水庭院的房间里被人偷走或拿走的，而且它落进了——
+“不管谁来这儿讲什么手杖的故事，都得向我证明他或她是怎么弄到手杖的、又拿它做了什么，”斯帕戈说，“我丝毫不怀疑，那根手杖是从艾尔莫尔在泉水庭院的房间里被人偷走或拿走的，而且它落进了——”
 
 ===Original===
 “Yes, of whom?”
@@ -9014,7 +9018,8 @@ Travelling all that long summer day, first from the southwest of England to the 
 "We'd better discuss matters," answered Breton. "The place is in a narrow valley called Fossdale, some six or seven miles away across these fells, and as wild a walk as any lover of such things could wish for. It's half-past nine now, Spargo: I reckon it will take us a good two and a half hours, if not more, to do it. Now, the question is—Do we go straight there, or do we put up for the night? There's an inn here at this junction: there's the Moor Cock Inn a mile or so along the road which we must take before we turn off to the moorland and the fells. It's going to be a black night—look at those masses of black cloud gathering there!—and possibly a wet one, and we've no waterproofs. But it's for you to say—I'm game for whatever you like."
 
 ===Chinese===
-整个漫长的夏日，斯帕戈（Spargo）与布雷顿（Breton）一路奔波，先从英格兰西南部赶到中部地区，再从中部北上，深夜时分抵达约克郡（Yorkshire）与威斯特摩兰（Westmoreland）交界处的霍伊斯枢纽站（Hawes' Junction），在半明半暗的夜色里，望见四周耸起一片巍巍高山的巨影，隆起在那片荒凉寂寥的旷野之间。夜已如此之深，四下静得出奇，只有近旁某处瀑布的低吟划破沉寂；眼前这片景象摄人心魄，引人遐思。斯帕戈恍然觉得，伦敦已在百万英里之外，人世的匆忙喧嚣恍如另一个星球上的事物。山谷间随处可望见几点灯火，却寥寥无几；就在他眺望之际，已有几盏闪烁着熄灭了。显然，他和布雷顿马上就要独自与这一夜做伴了。
+
+整个漫长的夏日，斯帕戈与布雷顿一路奔波，先从英格兰西南部赶到中部地区，再从中部北上，深夜时分抵达约克郡与威斯特摩兰（Westmoreland）交界处的霍伊斯枢纽站（Hawes' Junction），在半明半暗的夜色里，望见四周耸起一片巍巍高山的巨影，隆起在那片荒凉寂寥的旷野之间。夜已如此之深，四下静得出奇，只有近旁某处瀑布的低吟划破沉寂；眼前这片景象摄人心魄，引人遐思。斯帕戈恍然觉得，伦敦已在百万英里之外，人世的匆忙喧嚣恍如另一个星球上的事物。山谷间随处可望见几点灯火，却寥寥无几；就在他眺望之际，已有几盏闪烁着熄灭了。显然，他和布雷顿马上就要独自与这一夜做伴了。
 
 “还有多远？”离开车站时，他问布雷顿。
 
@@ -9112,7 +9117,8 @@ Outside, in the almost tangible darkness, Breton clutched Spargo's arm. "Who's t
 "Go ahead!" said Spargo. "It's the first time in my life I ever did anything of this sort, but we're going on if it takes us all night. I couldn't sleep in any bed now that I've heard there's somebody ahead of us. Go first, old chap, and I'll follow."
 
 ===Chinese===
-“想不出来，”斯帕戈答道，“那家伙说话的当口，我一直在琢磨。可是——反正是个抢在咱们前头的人。决不是拉思伯里（Rathbury）——他可不是板着脸的人。天哪，布雷顿，这么黑的天，你究竟怎么认路？”
+
+“想不出来，”斯帕戈答道，“那家伙说话的当口，我一直在琢磨。可是——反正是个抢在咱们前头的人。决不是拉思伯里——他可不是板着脸的人。天哪，布雷顿，这么黑的天，你究竟怎么认路？”
 
 “待会儿你就明白了。先顺着大路走一小段，然后从那边山坡拐上去。到了顶上，要是夜色能稍亮一点，就该望得见大舒纳山（Great Shunnor Fell）和拉夫利锡特山（Lovely Seat）——两座都远超两千英尺，山势巍然耸立。咱们要朝着两山之间正对的那一点走。不过我提醒你，斯帕戈，这路够呛！”
 
@@ -9126,9 +9132,10 @@ Breton went steadily forward along the road. That was easy work, but when he tur
 "There is another way—down the valley, by Thwaite Bridge and Hardraw," answered Breton, "but it's miles and miles round. This is a straight cut across country, and in daylight it's a delightful walk. But at night—Gad!—here's the rain, Spargo!"
 
 ===Chinese===
+
 布雷顿沿着大路稳稳前行。这一段还算轻松，可等他拐下大路，顺着一条显然不过是羊肠小径的道往山坡上穿行时，斯帕戈的苦头就来了。他只觉得自己像在一场梦魇里走路，眼中所见的一切都被放大、拔高了：头顶越染越暗的夜空；群山高耸的朦胧轮廓；冷杉与松树嶙峋如鬼影；还有布雷顿那闷声不响、却稳稳当当在前面开路的身影。脚下的地时而松软如海绵，时而乱石嶙峋；不止一次，他的脚踝绊进铁丝般韧硬的石楠丛，踉跄跌倒，磕破了膝盖。到最后，他索性认了命，只盯着布雷顿映在天幕上的身影，一步一步死死跟上。
 
-沉默了好一阵之后，他开口问道：“除了这条就没别的路了吗？你是说，那两位——埃尔菲克（Elphick）和卡德尔斯顿（Cardlestone）——也会走这条路？”
+沉默了好一阵之后，他开口问道：“除了这条就没别的路了吗？你是说，那两位——埃尔菲克和卡德尔斯顿——也会走这条路？”
 
 “倒是有另一条路——顺着山谷往下，走斯韦特桥（Thwaite Bridge）和哈德罗（Hardraw），”布雷顿答道，“可要兜上好多好多英里的圈子。这一条是直插过去的近路，白天走起来痛快得很。可到了夜里——天哪！——雨来了，斯帕戈！”
 
@@ -9144,9 +9151,10 @@ The rain came down as it does in that part of the world, with a suddenness that 
 "Possible," replied Spargo. "One never knows. I only wish we'd been a few hours earlier. For I wanted to have the first word with those two."
 
 ===Chinese===
+
 雨泼了下来，就像那一带地方的雨惯常的下法，说来就来，又猛又急。灰蒙蒙的夜整个被吞没了；斯帕戈只意识到自己站在一片无边的空寂之中，正被渐渐浇成个落汤鸡。好在布雷顿眼力更尖，又更熟悉情形，一把将同伴拽进一堆岩石背后避雨。两人紧紧挤作一团时，他还低低笑了几声。
 
-“这可比在舰队街（Fleet Street）跑侦探新闻另是一码事了，斯帕戈，”他说，“可你偏要接着赶路，不是么？”
+“这可比在舰队街跑侦探新闻另是一码事了，斯帕戈，”他说，“可你偏要接着赶路，不是么？”
 
 “哪怕前面是急流洪水，我也要走下去，”斯帕戈答道，“要不是听说前头有那么个人，我本来兴许还能被劝得在‘松鸡客栈’过一夜。他若是冲着那两位去的，就是个知道内情的人。我想不明白的是——他究竟会是谁。”
 
@@ -9574,7 +9582,8 @@ Breton took up Myerst’s letter-case and examined its contents. And presently h
 “I certainly did. He was glad to pay me a nice sum every quarter to hold my tongue,” replied Myerst, “and I was glad to take it and, naturally, I gained a considerable knowledge of him. He had only one friend﻿—Mr. Elphick, in there. Now, I’ll tell you about him.”
 
 ===Chinese===
-“字字有据——信信有凭！至于马基特·米尔卡斯特那桩案子：布雷顿，你父亲说张伯莱恩独吞了从银行弄出来的全部钱款，他说得一点不错。钱确实都在他手里——他策划那场假死假葬，就是为了脱身遁走，而且如我方才所说，给我们这些帮忙的人的报酬也够慷慨。那件事办得再漂亮不过了。事成之后，侄子消失了；医生消失了；张伯莱恩也消失了。只有我时运不济——不瞒你们说，我因为一桩技术性的过错被从律师名册上除了名。于是我改了名字，成了迈尔斯特先生，一步步混成了如今这副模样。而直到三年前，我才找到张伯莱恩。我是这么找到他的：我当了保险寄存库公司的秘书之后，在中殿律师学院里租下一套寓所，就在卡德尔斯顿的楼上。我不久便查明了他的真实身份。这只老狐狸——虽说那时候他还算个年轻的！——根本没出国，而是刮掉了胡子，在中殿安顿下来，一头扎进他的两大癖好：收藏古玩和邮票。这些年他就安安静静住在那里，从来没有人认出他，也没有人起过疑心。说实在的，我看也没人能认出来；他过得那样清静避世，守着他的收藏、他的陈年波特酒，还有他那些小小的心血来潮和怪脾气。可是——我认得他！”
+
+“字字有据——一字不差！至于马基特·米尔卡斯特那桩案子：布雷顿，你父亲说张伯莱恩独吞了从银行弄出来的全部钱款，他说得一点不错。钱确实都在他手里——他策划那场假死假葬，就是为了脱身遁走，而且如我方才所说，给我们这些帮忙的人的报酬也够慷慨。那件事办得再漂亮不过了。事成之后，侄子消失了；医生消失了；张伯莱恩也消失了。只有我时运不济——不瞒你们说，我因为一桩技术性的过错被从律师名册上除了名。于是我改了名字，成了迈尔斯特先生，一步步混成了如今这副模样。而直到三年前，我才找到张伯莱恩。我是这么找到他的：我当了保险寄存库公司的秘书之后，在中殿律师学院里租下一套寓所，就在卡德尔斯顿的楼上。我不久便查明了他的真实身份。这只老狐狸——虽说那时候他还算个年轻的！——根本没出国，而是刮掉了胡子，在中殿安顿下来，一头扎进他的两大癖好：收藏古玩和邮票。这些年他就安安静静住在那里，从来没有人认出他，也没有人起过疑心。说实在的，我看也没人能认出来；他过得那样清静避世，守着他的收藏、他的陈年波特酒，还有他那些小小的心血来潮和怪脾气。可是——我认得他！”
 
 “而你认出他之后，想必也借此捞了不少好处。”布雷顿接口道。
 
@@ -9662,7 +9671,8 @@ In the silence that followed, Spargo, who had been making notes of what Myerst s
 “What?” asked Breton.
 
 ===Chinese===
-“正是。或者说——就我所知是如此。我把事情原原本本讲给你们听。我说过，我就住在卡德尔斯顿楼上。那天夜里我很晚才回家——早已过了一点钟。四下里一个人也没有——事实上，那栋楼里安家住下的，只有卡德尔斯顿和我两个。我发现入口处躺着一具男尸。我划了根火柴，立刻认出这正是下午到过我那儿的那位访客——约翰·马伯里。别看我回家那么晚，我清醒得很，而且我一向脑子转得快，那一刻更是加倍提速。我做的头一件事，就是把尸体上带着的东西剥了个精光——钱、文件，一样不剩。这些东西都锁得严严实实——从来没人追查到过。第二天，我利用保险寄存库公司秘书的职务之便，把那些东西锁进了那个寄存匣里。随后，我查明了死者究竟是谁。接着，我便处心积虑地着手行事，往警察和各家报纸的眼睛里，尤其是那边那位斯帕戈少爷的眼睛里撒沙子。我是有目的的。”
+
+“正是。或者说——就我所知是如此。我把事情原原本本讲给你们听。我说过，我就住在卡德尔斯顿楼上。那天夜里我很晚才回家——早已过了一点钟。四下里一个人也没有——事实上，那栋楼里安家住下的，只有卡德尔斯顿和我两个。我发现入口处躺着一具男尸。我划了根火柴，立刻认出这正是下午到过我那儿的那位访客——约翰·马伯里。别看我回家那么晚，我清醒得很，而且我一向脑子转得快，那一刻更是加倍提速。我做的头一件事，就是把尸体上带着的东西剥了个精光——钱、文件，一样不剩。这些东西都锁得严严实实——从来没人追查到过。第二天，我利用保险寄存库公司秘书的职务之便，又把那只寄存盒里的东西弄到了手。随后，我查明了死者究竟是谁。接着，我便处心积虑地着手行事，往警察和各家报纸的眼睛里，尤其是那边那位斯帕戈少爷的眼睛里撒沙子。我是有目的的。”
 
 “什么目的？”布雷顿问。
 
@@ -9688,7 +9698,8 @@ Spargo looked at Breton. They knew what Myerst did not know—that the stamps of
 “Just so, but that feeling’s a lot more to do with this mystery than you think, my young friend,” said Myerst. “What did they say, you ask? Why, they strenuously denied it, Cardlestone swore solemnly to me that he had no part or lot in the murder of Maitland. So did Elphick. But—they know something about the murder. If those two old men can’t tell you definitely who actually struck John Maitland down, I’m certain that they have a very clear idea in their minds as to who really did! They—”
 
 ===Chinese===
-“我指控过！我指控过他不下二十回——连埃尔菲克也一并算上，”迈尔斯特加重语气答道，“不过先说清楚，起初可不是这样——有一阵子，我从未让张伯莱恩瞧出我疑心过他。我自己还有一局棋要下。可到了后来——也就是没几天之前——我摊了牌。我把他们两个都告到了。我就是这样占尽了他们的上风。他们开始害怕了——到那时候，埃尔菲克已经把卡德尔斯顿身为张伯莱恩的那段往昔底细打听得一清二楚。还有一桩我跟你们说过的怪事：埃尔菲克疼卡德尔斯顿。说来古怪，可他偏偏就是疼他。他——想要护着他。”
+
+“我指控过！我指控过他不下二十回——连埃尔菲克也一并算上，”迈尔斯特加重语气答道，“不过先说清楚，起初可不是这样——有一阵子，我从未让张伯莱恩瞧出我疑心过他。我自己还有一局棋要下。可到了后来——也就是没几天之前——我摊了牌。我当面指控了他们两个。我就是这样占尽了他们的上风。他们开始害怕了——到那时候，埃尔菲克已经把卡德尔斯顿身为张伯莱恩的那段往昔底细打听得一清二楚。还有一桩我跟你们说过的怪事：埃尔菲克很看重卡德尔斯顿。说来古怪，可他偏偏就是待他极好。他——想要护着他。”
 
 “你指控他们的时候，他们怎么说？”布雷顿问，“咱们就守着这个问题——他们彼此之间的情分，不必去管。”
 

@@ -26,7 +26,7 @@ By the next morning’s mail Sam’s commission arrived, and with it orders to r
 “Oh, I don’t mean that. But your name might be more of an ad by that time.”
 
 ===Chinese===
-“帮你，就是帮国家。”克利里笑道，“我又给你弄来一份合同。你瞧，杂志这一路也值得下功夫。报纸把新闻嚼完，杂志接着用，两边互不碍事。于是我征得《里拉报》（The Lyre，谐音「说谎者」）的同意去接这路买卖，昨天见了《涂鸦匠杂志》（Scribblers’ Magazine）的主编，事情算定下来了——只要一切照我预想的发展。”
+“帮你，就是帮国家。”克利里笑道，“我又给你弄来一份合同。你瞧，杂志这一路也值得下功夫。报纸把新闻嚼完，杂志接着用，两边互不碍事。于是我征得《里拉报》（The Lyre，谐音“说谎者”）的同意去接这路买卖，昨天见了《涂鸦匠杂志》（Scribblers’ Magazine）的主编，事情算定下来了——只要一切照我预想的发展。”
 
 “你这话怎么讲？”萨姆问。
 
@@ -276,7 +276,7 @@ It was somewhat after the hour fixed that the three men came together. Foster br
 
 “嘿，他一路上百般掣肘，能搅多少搅多少，倒好像这地方不是咱们的一样。”
 
-“我料着就是这话。”克利里说，“国内那帮铜斑蛇（copperheads，主和派蔑称）说咱们拿他当盟友，那当然是胡说八道。”
+“我料着就是这话。”克利里说，“国内那帮铜头蛇（copperheads，主和派蔑称）说咱们拿他当盟友，那当然是胡说八道。”
 
 “当然，”福斯特说，“咱们何曾拿他当过盟友。咱们不过是把他运到这儿来加以利用，接济他一些枪械，让他替咱们看管一部分俘虏。群岛咱们是打算留在手里的，这话却不能对他明说，因为咱们正用得着他，一时半刻又离不开他。他是个无知无识的家伙，军官和绅士的行止规矩，他连个影子都没有。”
 
@@ -312,13 +312,13 @@ It was somewhat after the hour fixed that the three men came together. Foster br
 ===Chinese===
 “那咱们同他们是怎么开战的？”萨姆问。
 
-“这里头有点绕。那天晚上我正在戏园子里，戏演到一半，听得枪响，我们一拥而出，只见四下里全动了起来，局面越滚越大，竟成了一场正经的仗。我们逼他们后撤，不多时枪声就歇了。第二天我四处打听是怎么起的头。实情是：头一天，诺蒂斯（Notice，字面即「布告」）将军命令第六十八团（the 68th）向前推进约半英里，该团便照办了。古巴平人不依，非要跨过新立的警戒线不可。当天傍晚，他们的一名军官越线走过，哨兵一枪把他撂倒。这一下就开了端。”
+“这里头有点绕。那天晚上我正在戏园子里，戏演到一半，听得枪响，我们一拥而出，只见四下里全动了起来，局面越滚越大，竟成了一场正经的仗。我们逼他们后撤，不多时枪声就歇了。第二天我四处打听是怎么起的头。实情是：头一天，诺蒂斯（Notice，字面即“布告”）将军命令第六十八团（the 68th）向前推进约半英里，该团便照办了。古巴平人不依，非要跨过新立的警戒线不可。当天傍晚，他们的一名军官越线走过，哨兵一枪把他撂倒。这一下就开了端。”
 
 “那个团是不是越过了划在他们那侧中立区的界线？”克利里问。
 
 “哦，越了。可那有什么不对？这整个地方不都是咱们的么？再说那个团不过是奉命行事。”
 
-“我就纳闷，将军下这道命令做什么？”克利里边往外国烟，边出神地问。
+“我就纳闷，将军下这道命令做什么？”克利里边往外吐烟，边出神地问。
 
 ===Original===
 “They say it was because he had what he called ‘overmastering political reasons.’ That is, there was the army bill up in Congress and it had to go through, and he was given the tip that some fighting would help it, and he took the hint. It was good statesmanship and generalship, too. All subordinate things must bend to the great general interests of the country. It was a good move, for it settled the business. Gomaldo sent in the next day and tried to patch up a truce, but Notice wouldn’t see his messengers. He told them they must surrender unconditionally. It was fine, soldierly conduct. He’s a brick.”
@@ -414,7 +414,7 @@ Sam’s morning was occupied in familiarizing himself with the regimental routin
 
 “安慰还不止这一层呢，”福斯特说，“咱们正把这病像野火似的在土人里传开。到头来还是咱们占上风。”
 
-“我只盼他们别把那面‘老光荣’（Old Gory，Old Glory 的戏写，兼有「血淋淋」之意）挂在那所房子上。”萨姆说。
+“我只盼他们别把那面“老血旗”（Old Gory，Old Glory 的戏写，兼有“血淋淋”之意）挂在那所房子上。”萨姆说。
 
 ===Original===
 “There was some talk of taking it down, but you see it’s the policy of the Administration never to haul down the flag when it has once been raised. It presents rather a problem, you see.”
@@ -486,7 +486,7 @@ Sam examined the list, which was printed and framed and hanging on the wall, and
 
 “可咱们的准保更好。”萨姆回敬道。
 
-“如今新任局长下了狱，是比原先强些。”福斯特说，“据说他捞了七万五千美元（$75,000）。”
+“如今新任局长下了狱，是比原先强些。”福斯特说，“据说他捞了七万五千美元。”
 
 “这正好示范了咱们整治贪墨的手段！”萨姆叫道，“也该给这些古巴平人立个榜样。他会被解送回国受审。凡撞见盗窃邮件的，不论什么盗法，都该照此办理。”
 
@@ -638,7 +638,7 @@ To this Sam made no answer.
 On arriving at the barracks he succeeded in having a separate room assigned to him, and thenceforth he and Foster were strangers.
 
 ===Chinese===
-“这也正是我想知道的。”克利里应道，“两位上将里，有一位自己承认当时不在场；另一位呢，要是信海军里人的话，大半工夫都绕着大烟囱捉迷藏。不过我看他们对他未免苛刻了些，缘由我也想不出。听说沃平顿要设一座常设法庭，专司今后判定功劳属于谁。这主意不坏。我个人的见解是，那场仗是自己打赢自己的；大多数的仗若都如此，我也不会吃惊。打一场战争，不带海军上将也不带将军，瞧瞧结局如何，那才有趣呢。我不信会差到哪里去。反正照海军的说法——一位上将不在场，另一位在‘费城号’（Philadelphia，本义「兄弟之爱」）的前甲板上玩捉人游戏——事情瞧着就是这样。一艘战舰，起名叫‘兄弟之爱’，这名字真够古怪的，是不是？”
+“这也正是我想知道的。”克利里应道，“两位上将里，有一位自己承认当时不在场；另一位呢，要是信海军里人的话，大半工夫都绕着大烟囱捉迷藏。不过我看他们对他未免苛刻了些，缘由我也想不出。听说沃平顿要设一座常设法庭，专司今后判定功劳属于谁。这主意不坏。我个人的见解是，那场仗是自己打赢自己的；大多数的仗若都如此，我也不会吃惊。打一场战争，不带海军上将也不带将军，瞧瞧结局如何，那才有趣呢。我不信会差到哪里去。反正照海军的说法——一位上将不在场，另一位在‘费城号’（Philadelphia，本义“兄弟之爱”）的前甲板上玩捉人游戏——事情瞧着就是这样。一艘战舰，起名叫‘兄弟之爱’，这名字真够古怪的，是不是？”
 
 对此，萨姆没有作声。
 

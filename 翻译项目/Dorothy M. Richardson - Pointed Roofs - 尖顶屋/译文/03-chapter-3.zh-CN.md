@@ -41,21 +41,15 @@ It was unlike any contact she had known—more motherly than her mother’s. Nei
 头一天里，那个突如其来的小小拥抱的感觉，一再回到米丽亚姆心头。
 
 那与她所知道的任何接触都不一样——比她母亲的拥抱更多了几分母性。她的两个姐妹谁也不可能那样抱她。她从不知道一个人的身体能带来这样一种温暖贴近的感觉，从不知道人的轮廓也能这样倾诉衷肠——也从不知道有人能这样甜美地大胆。
-
----
-
 ===Original===
 That first evening at Waldstraße there had been a performance that had completed the transformation of Miriam’s English ideas of “music.” She had caught the word *Vorspielen* being bandied about the long tea table, and had gathered that there was to be an informal playing of “pieces” before Fräulein Pfaff. She welcomed the event. It relieved her from the burden of being in high focus—the relief had come as soon as she took her place at the gaslit table. No eye seemed to notice her. The English girls having sat out two mealtimes with her, had ceased the hard-eyed observation which had made the long silence of the earlier repasts only less embarrassing than Fräulein’s questions about England. The four Germans who had neither stared nor even appeared aware of her existence, talked cheerfully across the table in a general exchange that included tall Fräulein Pfaff smiling her horse smile—Miriam provisionally called it—behind the tea urn, as chairman. The six English-speaking girls, grouped as it were towards their chief, a dark-skinned, athletic looking Australian with hot, brown, slightly bloodshot eyes sitting as vice president opposite Fräulein, joined occasionally, in solo and chorus, and Miriam noted with relief a unanimous atrocity of accent in their enviable fluency. Rapid sotto voce commentary and half-suppressed wordless byplay located still more clearly the English quarter. Animation flowed and flowed. Miriam safely ignored, scarcely heeding, but warmed and almost happy, basked. She munched her black bread and butter, liberally smeared with the rich savoury paste of liver sausage, and drank her sweet weak tea and knew that she was very tired, sleepy and tired. She glanced, from her place next to Emma Bergmann and on Fräulein’s left hand, down the table to where Mademoiselle sat next the Martins in similar relation to the vice-president. Mademoiselle, preceding her up through the quiet house carrying the jugs of hot water, had been her first impression on her arrival the previous night. She had turned when they reached the candle-lit attic with its high uncurtained windows and red-covered box beds, and standing on the one strip of matting in her full-skirted grey wincey dress with its neat triple row of black ribbon velvet near the hem, had shown Miriam steel-blue eyes smiling from a little triangular spritelike face under a high-standing pouf of soft dark hair, and said, “Voilà!” Miriam had never imagined anything in the least like her. She had said, “Oh, thank you,” and taken the jug and had hurriedly and silently got to bed, weighed down by wonders. They had begun to talk in the dark. Miriam had reaped sweet comfort in learning that this seemingly unreal creature who was, she soon perceived, not educated—as she understood education—was the resident French governess, was seventeen years old and a Protestant. Such close quarters with a French girl was bewildering enough—had she been a Roman Catholic, Miriam felt she could not have endured her proximity. She was evidently a special kind of French girl—a Protestant from East France—Besançon—Besançon—Miriam had tried the pretty word over until unexpectedly she had fallen asleep.
 
 They had risen hurriedly in the cold March gloom and Miriam had not spoken to her since. There she sat, dainty and quiet and fresh. White frillings shone now at the neck and sleeves of her little grey dress. She looked a clean and clear miniature against the general dauby effect of the English girls—poor though, Miriam was sure; perhaps as poor as she. She felt glad as she watched her gentle spritelike wistfulness that she would be upstairs in that great bare attic again tonight. In repose her face looked pinched. There was something about the nose and mouth—Miriam mused … *frugal*—John Gilpin’s wife—how sleepy she was.
 
 ===Chinese===
-在瓦尔德街的头一个晚上，有一场演奏，把米丽亚姆英国式的“音乐”观念彻底改造完成了。她听见*试奏会*（*Vorspielen*）这个词在长长的茶桌上传来传去，明白了将有一场不拘形式的“曲子”演奏，就在普法夫小姐面前。她欢迎这件事。它把她从众目睽睽的重负之下解脱出来——这解脱，从她在煤气灯照亮的长桌旁落座的那一刻起就来了。似乎没有一只眼睛注意到她。英国姑娘们同她一起坐过了两顿饭的工夫，已经不再用生硬的眼光打量她——正是那种打量，使最初几餐漫长的沉默，只比弗劳莱恩关于英国的种种提问少些难堪。四位德国姑娘既不盯着她看、甚至显不出察觉她的存在，隔着桌子兴高采烈地交谈，普谈之中还有高大的普法夫小姐——她在茶炊后面露出马一般的笑，米丽亚姆暂且这样称呼它——像个主席。六位说英语的姑娘，仿佛簇拥着她们的首领坐成一伙——首领是个深色皮肤、运动员模样的澳大利亚姑娘，一双热辣辣的棕色眼睛微微带血丝，作为副主席坐在弗劳莱恩对面——偶尔以独唱和合唱的方式加入进来，米丽亚姆欣慰地注意到，她们那令人艳羡的流利里带着清一色的可怕口音。急促的耳语和半压着的、不出声的小动作，把英国人那一角标示得更加清楚。谈兴流了又流。米丽亚姆安然地被忽略着，几乎不去留意，只觉得温暖、几乎快活，晒着太阳似的。她大嚼她的黑面包抹黄油——厚厚涂满了肝肠浓香的酱——喝她那甜甜的淡茶，知道自己累极了，又困又乏。她从自己坐的地方——挨着爱玛·贝格曼、在弗劳莱恩左手边——朝桌子另一头望去，小姐正坐在马丁家姐妹旁边，与副主席处在同样的位置。小姐是她前夜抵达时的第一个印象——提着大壶热水，领她走上这幢安静的屋子。她们走到那间点着蜡烛的阁楼，高高的窗上没有窗帘，摆着红罩子的箱柜床，小姐转过身来，站在仅有的一条草席上，她那件灰色温茜呢宽裙的下摆附近齐齐缝着三道黑丝绒缎带，向米丽亚姆露出一张小小的三角形精灵脸，一双钢蓝色的笑眼在高高蓬起的柔软深色头发底下。“Voilà（到啦）！”米丽亚姆从未想象过世上有半点像她这样的人。她说过一声“哦，谢谢”，接过水壶，便默默匆忙地上了床，被种种奇观压得沉沉的。黑暗中她们说起话来。米丽亚姆甜蜜地得了安慰，得知这个看似不真实的小人儿——她很快看出来，她没有受过教育，按她对教育的理解——就是住校的法国女教师，十七岁，新教徒。同一个法国姑娘住得这样近，本来就够让人发懵——倘若她是罗马天主教徒，米丽亚姆觉得自己准受不了跟她同处一室。她显然是法国姑娘里特殊的一种——东法国——贝桑松（Besançon）来的新教徒——贝桑松——贝桑松——米丽亚姆把这个好听的词翻来覆去地念，念着念着，出其不意地就睡着了。
+在瓦尔德街的头一个晚上，有一场演奏，把米丽亚姆英国式的“音乐”观念彻底改造完成了。她听见*试奏会*（*Vorspielen*）这个词在长长的茶桌上传来传去，明白了将有一场不拘形式的“曲子”演奏，就在普法夫小姐面前。她欢迎这件事。它把她从众目睽睽的重负之下解脱出来——这解脱，从她在煤气灯照亮的长桌旁落座的那一刻起就来了。似乎没有一只眼睛注意到她。英国姑娘们同她一起坐过了两顿饭的工夫，已经不再用生硬的眼光打量她——正是那种打量，使最初几餐漫长的沉默，只比弗劳莱恩关于英国的种种提问少些难堪。四位德国姑娘既不盯着她看、甚至显不出察觉她的存在，隔着桌子兴高采烈地交谈，普谈之中还有高大的普法夫小姐——她在茶炊后面露出马一般的笑，米丽亚姆暂且这样称呼它——像个主席。六位说英语的姑娘，仿佛簇拥着她们的首领坐成一伙——首领是个深色皮肤、运动员模样的澳大利亚姑娘，一双热辣辣的棕色眼睛微微带血丝，作为副主席坐在弗劳莱恩对面——偶尔以独唱和合唱的方式加入进来，米丽亚姆欣慰地注意到，她们那令人艳羡的流利里带着清一色的可怕口音。急促的耳语和半压着的、不出声的小动作，把英国人那一角标示得更加清楚。谈兴流了又流。米丽亚姆安然地被忽略着，几乎不去留意，只觉得温暖、几乎快活，晒着太阳似的。她大嚼她的黑面包抹黄油——厚厚涂满了肝肠浓香的酱——喝她那甜甜的淡茶，知道自己累极了，又困又乏。她从自己坐的地方——挨着爱玛·贝格曼、在弗劳莱恩左手边——朝桌子另一头望去，小姐正坐在马丁家姐妹旁边，与副主席处在同样的位置。小姐是她前夜抵达时的第一个印象——提着大壶热水，领她走上这幢安静的屋子。她们走到那间点着蜡烛的阁楼，高高的窗上没有窗帘，摆着红罩子的箱柜床，小姐转过身来，站在仅有的一条草席上，她那件灰色温西呢宽裙的下摆附近齐齐缝着三道黑丝绒缎带，向米丽亚姆露出一张小小的三角形精灵脸，一双钢蓝色的笑眼在高高蓬起的柔软深色头发底下。“Voilà（到啦）！”米丽亚姆从未想象过世上有半点像她这样的人。她说过一声“哦，谢谢”，接过水壶，便默默匆忙地上了床，被种种奇观压得沉沉的。黑暗中她们说起话来。米丽亚姆甜蜜地得了安慰，得知这个看似不真实的小人儿——她很快看出来，她没有受过教育，按她对教育的理解——就是住校的法国女教师，十七岁，新教徒。同一个法国姑娘住得这样近，本来就够让人发懵——倘若她是罗马天主教徒，米丽亚姆觉得自己准受不了跟她同处一室。她显然是法国姑娘里特殊的一种——东法国——贝桑松（Besançon）来的新教徒——贝桑松——贝桑松——米丽亚姆把这个好听的词翻来覆去地念，念着念着，出其不意地就睡着了。
 
 她们在三月份寒冷的昏暗中匆匆起身，此后米丽亚姆还没同她说过话。她此刻坐在那里，秀气、安静、鲜亮。她那件小小的灰裙子的领口和袖口如今闪着白色的褶边。在英国姑娘们普遍涂抹般的效果衬托下，她像一幅干净明澈的袖珍画——不过穷，米丽亚姆敢肯定；也许同她自己一样穷。望着她那温柔精灵般的怅惘，米丽亚姆庆幸今晚又要同她一起上那间空荡荡的大阁楼去。安静下来时，她的脸显得清瘦。鼻子和嘴那儿有点什么——米丽亚姆寻思……节俭——约翰·吉尔平的妻子——她多困啊。
-
----
-
 ===Original===
 The conversation was growing boisterous. She took courage to raise her head towards the range of girls opposite to her. Those quite near to her she could not scrutinise. Some influence coming to her from these German girls prevented her risking with them any meeting of the eyes that was not brought about by direct speech. But she felt them. She felt Emma Bergmann’s warm plump presence close at her side and liked to take food handed by her. She was conscious of the pink bulb of Minna Blum’s nose shining just opposite to her, and of the way the light caught the blond sheen of her exquisitely coiled hair as she turned her always smiling face and responded to the louder remarks with, “Oh, thou *dear* God!” or “Is it possible!” “How charming, *charming*,” or “What in life dost thou say, rascal!”
 
@@ -102,7 +96,7 @@ Miriam heard it agreed in the end that someone named Hugo did not wear a moustac
 
 米丽亚姆断定，她可以忽略不计。
 
-朱迪旁边是马丁家的姐妹。她们英国得不能再英国了。米丽亚姆觉得，自己在早餐和正餐时一定不知不觉地留意过她们不少。她的眼睛朝那两身酒红色美利奴呢裙——配着硬挺的白领白袖——瞥过一眼，便像从一幅熟悉的画上那样收回到自己盘子里。她仍旧看得见她们笔直并排坐着的样子，前额的头发一绺绺紧绷绷地平掠向后，用棕色缎带恰好在头顶正中扎住，垂下几条“老鼠尾巴”汇入其余的头发，笔直平贴地垂到背心一半的地方。姐姐深色皮肤，肩膀厚实，五官凝重。她那双大而无神、色泽浓郁的棕眼睛慢慢地闪着，映着灯光。它们让米丽亚姆微微有点作呕。她觉得不用看也知道她们那双手是什么样子。妹妹瘦削苍白，两颊微微凹陷。她的眼睛颜色浅，冷冷的，像鱼，米丽亚姆想。她们俩都有深深的、中空嗓音。
+朱迪旁边是马丁家的姐妹。她们英国得不能再英国了。米丽亚姆觉得，自己在早餐和正餐时一定不知不觉地留意过她们不少。她的眼睛朝那两身酒红色美利奴呢裙——配着硬挺的白领白袖——瞥过一眼，便像从一幅熟悉的画上那样收回到自己盘子里。她仍旧看得见她们笔直并排坐着的样子，前额的头发一绺绺紧绷绷地平掠向后，用棕色缎带恰好在头顶正中扎住，垂下几条“老鼠尾巴”汇入其余的头发，笔直平贴地垂到背心一半的地方。姐姐深色皮肤，肩膀厚实，五官凝重。她那双大而无神、色泽浓郁的棕眼睛慢慢地闪着，映着灯光。它们让米丽亚姆微微有点作呕。她觉得不用看也知道她们那双手是什么样子。妹妹瘦削苍白，两颊微微凹陷。她的眼睛颜色浅，冷冷的，像鱼，米丽亚姆想。她们俩都有深深的、中空的嗓音。
 
 等她再看过去，她们正用四只古怪的眼睛盯着那位澳大利亚姑娘，笑着朝她抛出一串德国腔：“接着说呀，格特鲁德（Gertrude）！”“你*敢*肯定吗，格特鲁德？”“你怎么*知道*的，格特鲁德！”
 
@@ -126,28 +120,19 @@ Miriam heard it agreed in the end that someone named Hugo did not wear a moustac
 
 “Leise，Kinder，leise（轻些，孩子们，轻些），doucement，gentlay（法语‘轻点儿’混着英语‘斯文点儿’），”弗劳莱恩责备道，仍旧笑着。
 
-“Hermann，*是的*，”澳大利亚姑娘接着说，“aber Hugo（可是雨果）——*née*（不——德语口语的‘不’）！”
+“Hermann，*是的*，”澳大利亚姑娘接着说，“aber Hugo（可是雨果）——*né*（不——德语口语的‘不’）！”
 
 米丽亚姆听到最后大家一致同意：某个名叫雨果的人不蓄上唇髭，而某个名叫赫尔曼的蓄。她隐隐觉得又震惊又有趣。
-
----
-
 ===Original===
 After tea the great doors were thrown open and the girls filed into the *Saal*. It was a large high room furnished like a drawing-room—enough settees and easy chairs to accommodate more than all the girls. The polished floor was uncarpeted save for an archipelago of mats and rugs in the wide circle of light thrown by the four-armed chandelier. A grand piano was pushed against the wall in the far corner of the room, between the farthest of the three high French windows and the shining pillar of porcelain stove.
 
 ===Chinese===
 茶后，两扇大门敞开，姑娘们鱼贯走进*大厅*。那是一间高大的房间，布置得像一间客厅——长椅和安乐椅多得住得下所有姑娘还绰绰有余。打过蜡的地板上没铺地毯，只有四臂枝形吊灯投下的一大圈光里，群岛似的散着一方方小垫和地毯。一架大钢琴推靠在房间远端的墙边，在三扇高大的法式窗中最远的那扇和瓷炉闪亮的立柱之间。
-
----
-
 ===Original===
 The high room, the bright light, the plentiful mirrors, the long sweep of lace curtains, the many faces—the girls seemed so much more numerous scattered here than they had when collected in the schoolroom—brought Miriam the sense of the misery of social occasions. She wondered whether the girls were nervous. She was glad that music lessons were no part of her remuneration. She thought of dreadful experiences of playing before people. The very first time, at home, when she had played a duet with Eve—Eve playing a little running melody in the treble—her own part a page of minims. The minims had swollen until she could not see whether they were lines or spaces, and her fingers had been so weak after the first unexpectedly loud note that she could hardly make any sound. Eve had said “louder” and her fingers had suddenly stiffened and she had worked them from her elbows like sticks at the end of her trembling wrists and hands. Eve had noticed her dreadful movements and resented being elbowed. She had heard nothing then but her hard loud minims till the end, and then as she stood dizzily up someone had said she had a nice firm touch, and she had pushed her angry way from the piano across the hearthrug. She should always remember the clear red-hot mass of the fire and the bottle of green Chartreuse warming on the blue and cream tiles. There were probably only two or three guests, but the room had seemed full of people, stupid people who had made her play. How angry she had been with Eve for noticing her discomfiture and with the forgotten guest for her silly remark. She knew she had simply poked the piano. Then there had been the annual school concert, all the girls almost unrecognisable with fear. She had learnt her pieces by heart for those occasions and played them through with trembling limbs and burning eyes—alternately thumping with stiff fingers and feeling her whole hand faint from the wrist on to the notes which fumbled and slurred into each other almost soundlessly until the thumping began again. At the musical evenings, organised by Eve as a winter set-off to the tennis club, she had both played and sung, hoping each time afresh to be able to reproduce the effects which came so easily when she was alone or only with Eve. But she could not discover the secret of getting rid of her nervousness. Only twice had she succeeded—at the last school concert when she had been too miserable to be nervous and Mr. Strood had told her she did him credit and, once she had sung “Chanson de Florian” in a way that had astonished her own listening ear—the notes had laughed and thrilled out into the air and come back to her from the wall behind the piano. … The day before the tennis tournament.
 
 ===Chinese===
-这高大的房间、明亮的灯光、众多的镜子、蕾丝窗帘长长的垂幅、许多张脸——姑娘们这样散在各处，似乎比聚在教室里时多出了好些——给米丽亚姆带来了社交场合的那种愁苦。她不知道姑娘们紧不紧张。她庆幸音乐课不算在她的酬劳之内。她想起在人前演奏过的可怕经历。最最开始的那一次，在家里，她和伊芙弹二重奏——伊芙在高音部弹一支轻快流动的旋律——她自己的声部是一整页的二分音符。那些二分音符胀得越来越大，直到她看不清是线还是间；第一声出其不意的响音过后，她的手指软得几乎发不出任何声音。伊芙说“响一点”，她的手指猛然僵住，她只能从肘部把它们当作棍子来使唤，戳在颤抖的手腕和手掌的尽头。伊芙注意到了她那可怕的姿势，恼恨被她的胳膊肘顶到。她后来什么也没听见，只听见自己硬邦邦、响亮的二分音符，直到曲终；她晕乎乎站起来的时候，有人说她的触键又稳又好听，她便怒气冲冲地从钢琴前挤出来，穿过炉边地毯走开了。她会永远记得那团通红透亮的炉火，记得在蓝白花砖上温着的绿色查特酒（Chartreuse）。客人大概只有两三位，可那房间仿佛满满的全是人，尽是些蠢人，逼她弹琴的人。她多气伊芙觉察了她的狼狈，多气那位忘了姓名的客人说的那句蠢话。她知道自己简直就是戳钢琴。再有就是一年一度的校际音乐会，所有的姑娘怕得几乎变了模样。那些场合她都把曲子背得烂熟，四肢发抖、两眼烧灼地从头弹到尾——一会儿用僵硬的手指重捶，一会儿觉得整只手从手腕起在琴键上发晕，音符跌跌撞撞、黏作一团，几乎无声，直到捶击重新开始。在伊芙组织的那些音乐晚会上——给网球俱乐部添的冬季节目——她又弹又唱，每一次都重新指望能再现她独自一人、或只同伊芙在一起时来得那么容易的效果。可她找不到祛除紧张的秘诀。只有两次她成功了——最后一次校际音乐会上，她已悲惨得顾不上紧张，斯特鲁德先生（Mr. Strood）告诉她，她没有辜负他的教导；还有一次，她唱《弗洛里安之歌》（“Chanson de Florian”），唱得连她自己那聆听着耳朵都惊讶——音符笑着、颤着飞进空气里，又从钢琴后面的墙上回到她耳边。……网球锦标赛的前一天。
-
----
-
+这高大的房间、明亮的灯光、众多的镜子、蕾丝窗帘长长的垂幅、许多张脸——姑娘们这样散在各处，似乎比聚在教室里时多出了好些——给米丽亚姆带来了社交场合的那种愁苦。她不知道姑娘们紧不紧张。她庆幸音乐课不算在她的酬劳之内。她想起在人前演奏过的可怕经历。最最开始的那一次，在家里，她和伊芙弹二重奏——伊芙在高音部弹一支轻快流动的旋律——她自己的声部是一整页的二分音符。那些二分音符胀得越来越大，直到她看不清是线还是间；第一声出其不意的响音过后，她的手指软得几乎发不出任何声音。伊芙说“响一点”，她的手指猛然僵住，她只能从肘部把它们当作棍子来使唤，戳在颤抖的手腕和手掌的尽头。伊芙注意到了她那可怕的姿势，恼恨被她的胳膊肘顶到。她后来什么也没听见，只听见自己硬邦邦、响亮的二分音符，直到曲终；她晕乎乎站起来的时候，有人说她的触键又稳又好听，她便怒气冲冲地从钢琴前挤出来，穿过炉边地毯走开了。她会永远记得那团通红透亮的炉火，记得在蓝白花砖上温着的绿色查特酒（Chartreuse）。客人大概只有两三位，可那房间仿佛满满的全是人，尽是些蠢人，逼她弹琴的人。她多气伊芙觉察了她的狼狈，多气那位忘了姓名的客人说的那句蠢话。她知道自己简直就是戳钢琴。再有就是一年一度的校际音乐会，所有的姑娘怕得几乎变了模样。那些场合她都把曲子背得烂熟，四肢发抖、两眼烧灼地从头弹到尾——一会儿用僵硬的手指重捶，一会儿觉得整只手从手腕起在琴键上发晕，音符跌跌撞撞、黏作一团，几乎无声，直到捶击重新开始。在伊芙组织的那些音乐晚会上——给网球俱乐部添的冬季节目——她又弹又唱，每一次都重新指望能再现她独自一人、或只同伊芙在一起时来得那么容易的效果。可她找不到祛除紧张的秘诀。只有两次她成功了——最后一次校际音乐会上，她已悲惨得顾不上紧张，斯特鲁德先生（Mr. Strood）告诉她，她没有辜负他的教导；还有一次，她唱《弗洛里安之歌》（“Chanson de Florian”），唱得连她自己那聆听着的耳朵都惊讶——音符笑着、颤着飞进空气里，又从钢琴后面的墙上回到她耳边。……网球锦标赛的前一天。
 ===Original===
 The girls were all settling down to fancy work, the white-cuffed hands of the Martins were already jerking crochet needles, faces were bending over fine embroideries and Minna Blum had trundled a mounted lace pillow into the brighter light.
 
@@ -177,24 +162,16 @@ Gertrude Goldring, the Australian, was making noises with her hands like inflate
 它带着她疾疾向前，一直向着巨大的光明。……一切变得越来越亮、越来越亮。……
 
 澳大利亚姑娘格特鲁德·戈德林（Gertrude Goldring）正用双手弄出一阵阵响，像胀鼓鼓的纸袋被拍破。米丽亚姆攥住毛线针，穿上毛线。她把毛线穿过画布，一、三、五、三、一，一心盼着钢琴重新响起。
-
----
-
 ===Original===
 Clara Bergmann followed. Miriam watched her as she took her place at the piano—how square and stout she looked and old, careworn, like a woman of forty. She had high square shoulders and high square hips—her brow was low and her face thin broad and flat. Her eyes were like the eyes of a dog and her thin-lipped mouth long and straight until it went steadily down at the corners. She wore a large fringe like Harriett’s—and a thin coil of hair filled the nape of her neck. She played, without music, her face lifted boldly. The notes rang out in a prelude of unfinished phrases—the kind, Miriam noted, that had so annoyed her father in what he called newfangled music—she felt it was going to be a brilliant piece—fireworks—execution—style—and sat up self-consciously and fixed her eyes on Clara’s hands. “Can you see the hands?” she remembered having heard someone say at a concert. How easily they moved. Clara still sat back, her face raised to the light. The notes rang out like trumpet calls as her hands dropped with an easy fling and sprang back and dropped again. What loose wrists she must have, thought Miriam. The clarion notes ceased. There was a pause. Clara threw back her head, a faint smile flickered over her face, her hands fell gently and the music came again, pianissimo, swinging in an even rhythm. It flowed from those clever hands, a half-indicated theme with a gentle, steady, throbbing undertow. Miriam dropped her eyes—she seemed to have been listening long—that wonderful light was coming again—she had forgotten her sewing—when presently she saw, slowly circling, fading and clearing, first its edge, and then, for a moment the whole thing, dripping, dripping as it circled, a weed-grown mill wheel. … She recognised it instantly. She had seen it somewhere as a child—in Devonshire—and never thought of it since—and there it was. She heard the soft swish and drip of the water and the low humming of the wheel. How beautiful … it was fading. … She held it—it returned—clearer this time and she could feel the cool breeze it made, and sniff the fresh earthy scent of it, the scent of the moss and the weeds shining and dripping on its huge rim. Her heart filled. She felt a little tremor in her throat. All at once she knew that if she went on listening to that humming wheel and feeling the freshness of the air, she would cry. She pulled herself together, and for a while saw only a vague radiance in the room and the dim forms grouped about. She could not remember which was which. All seemed good and dear to her. The trumpet notes had come back, and in a few moments the music ceased. … Someone was closing the great doors from inside the schoolroom. As the side behind which she was sitting swung slowly to, she caught a glimpse, through the crack, of four boys with close-cropped heads, sitting at the long table. The gas was out and the room was dim, but a reading lamp in the centre of the table cast its light on their bowed heads.
 
 ===Chinese===
 接下来是克拉拉·贝格曼（Clara Bergmann）。米丽亚姆望着她在钢琴前落座——她看上去多么方正、多么壮实，多么苍老而饱经忧患，像个四十岁的妇人。她有着又高又方的肩膀和又高又方的胯部——额角低低的，脸瘦长扁平。她的眼睛像狗的眼睛，薄唇的嘴长而直直的，直到嘴角才坚定地垂下去。她留着哈丽特那样的浓密刘海——颈窝里填着一圈细细的发盘。她不看谱子弹奏，脸大胆地扬着。音符在一串未完成乐句的前奏中鸣响——米丽亚姆注意到，正是那种她父亲在他所谓的时髦新音乐里深恶痛绝的乐句——她感到这将是一支辉煌的曲子——烟火——技巧——风格——便不自然地坐直，眼睛盯住克拉拉的双手。“看得清那双手吗？”她记得曾在某场音乐会上听人这样说过。它们动得多么从容。克拉拉仍旧靠后坐着，脸迎着光。她的双手轻松地一甩落下、又弹回、再落下，音符如号角般鸣响。她的手腕该多么松弛啊，米丽亚姆想。嘹亮的音符停了。有一个停顿。克拉拉把头向后一仰，一丝浅笑掠过她的脸，她的手轻轻落下，音乐重新到来，极轻（pianissimo），摇在一个均匀的节奏里。它从那双灵巧的手里流出来，一个半露半藏的主题，底下是一股温柔、沉稳、搏动的潜流。米丽亚姆垂下眼睛——她似乎已经听了很久——那种奇妙的光又来了——她忘了针线——忽然她看见，慢慢地旋转着、暗下去又亮起来，先是一道边缘，然后，有一瞬是那整个东西，滴着、滴着水旋转着，一只长满杂草的磨坊水轮。……她立刻认出了它。她小时候在什么地方见过它——在德文郡（Devonshire）——此后再没想起过——可它就在这儿。她听见水轻柔的哗哗与滴沥，还有水轮低低的嗡鸣。多么美啊……它在暗下去。……她抓住它——它回来了——这一次更清楚，她能觉出它扇起的凉风，嗅到它那新鲜泥土的气息，苔藓和杂草的气味，那些在它巨大的轮缘上闪光滴水的苔藓与杂草。她的心涨满了。喉咙里有一阵轻微的颤动。她忽然明白，要是再听那嗡鸣的水轮、再感受那空气的清凉，她就要哭了。她让自己收拢回来，有一阵子只看见房间里一片朦胧的光辉和四周模糊的身影。她记不清哪个是哪个了。一切在她眼里都显得又好又亲。号角般的音符回来了，不多时，音乐结束了。……有人正从教室那一头关上大门。她背后那扇门缓缓转拢时，她从门缝里瞥见四个剃着平头的男孩，坐在长桌旁。煤气灯熄了，房间昏暗，只有桌子中央的一盏读书灯把光投在他们低伏的头上。
-
----
 ===Original===
 The playing of the two Martins brought back the familiar feeling of English self-consciousness. Solomon, the elder one, sat at her Beethoven sonata, an adagio movement, with a patch of dull crimson on the pallor of the cheek she presented to the room, but she played with a heavy fervour, preserving throughout the characteristic marching staccato of the bass, and gave unstinted value to the shading of each phrase. She made Miriam feel nervous at first and then—as she went triumphantly forward and let herself go so tremendously—traction engine, thought Miriam—in the heavy fortissimos—a little ashamed of such expression coming from English hands. The feeling of shame lingered as the younger sister followed with a spirited vivace. Her hollow-cheeked pallor remained unstained, but her thin lips were set and her hard eyes were harder. She played with determined nonchalance and an extraordinarily facile rapidity, and Miriam’s uneasiness changed insensibly to the conviction that these girls were learning in Germany not to be ashamed of “playing with expression.” All the things she had heard Mr. Strood—who had, as the school prospectus declared, been “educated in Leipzig”—preach and implore, “style,” “expression,” “phrasing,” “light and shade,” these girls were learning, picking up from these wonderful Germans. They did not do it quite like them though. They did not think only about the music, they thought about themselves too. Miriam believed she could do it as the Germans did. She wanted to get her own music and play it as she had always dimly known it ought to be played and hardly ever dared. Perhaps that was how it was with the English. They knew, but they did not dare. No. The two she had just heard playing were, she felt sure, imitating something—but hers would be no imitation. She would play as she wanted to one day in this German atmosphere. She wished now she were going to have lessons. She had in fact had a lesson. But she wanted to be alone and to play—or perhaps with someone in the next room listening. Perhaps she would not have even the chance of practising.
 
 ===Chinese===
 马丁家姐妹俩的演奏，带回了那种熟悉的英国式的自我意识。姐姐所罗门（Solomon）坐在贝多芬奏鸣曲前，一段柔板，朝着房间的那半边脸颊的苍白上洇着一摊暗红，可她弹得热烈而沉重，从头到尾保持着低音部那种富有特色的进行曲式断奏，对每个乐句的强弱变化都给足分量。她先让米丽亚姆觉得紧张，随后——当她凯旋般往前推进、在沉重的最强音里那样忘我地放开了的时候——蒸汽压路机，米丽亚姆想——这样的表现出自英国人的手，又让米丽亚姆有点害臊。当妹妹接着弹一支神采飞扬的急板时，那羞愧感仍未散去。她两颊凹陷的苍白依旧没染上颜色，可她的薄嘴唇抿紧了，坚硬的眼睛更硬了。她带着刻意的漫不经心和一种惊人圆熟的急速弹奏着，米丽亚姆的不安不知不觉变成了确信：这些姑娘正在德国学着不为“带着表情演奏”而害臊。她听斯特鲁德先生——那位如学校章程所宣称“受教于莱比锡”的先生——宣讲过、恳求过的一切：“风格”“表情”“分句”“明暗”，这些姑娘们正在学，正从这些出色的德国人身上一点点捡拾。不过她们做得不完全像德国人。她们不只想着音乐，还想着她们自己。米丽亚姆相信，她能做得同德国人一样。她想拿到自己的琴谱，照她一直模模糊糊知道、却几乎从不敢放手的方式去弹。也许英国人就是这个样子。他们知道，可他们不敢。不。她刚听过的这两个人，她确信，是在模仿什么东西——而她弹的决不会是模仿。在这德国的空气里，总有一天她要照自己的意愿弹。此刻她倒希望自己也能上课了。其实她已经上过一课了。可她想独自一人弹——或者旁边屋里有人听着也行。也许她连练琴的机会都不会有。
-
----
-
 ===Original===
 Minna rippled through a Chopin valse that made Miriam think of an apple orchard in bloom against a blue sky, and was followed by Jimmie who played the Spring Song with slightly swaying body and little hands that rose and fell one against the other, and reminded Miriam of the finger game of her childhood—“Fly away Jack, fly away Jill.” She played very sweetly and surely except that now and again it was as if the music caught its breath.
 
@@ -224,9 +201,6 @@ Then she lost everything in the story of the Sultan’s daughter and the young A
 *试奏会*由格特鲁德·戈德林的歌收了尾。克拉拉·贝格曼坐下为她伴奏，米丽亚姆振作起来，作双重的聆听。会有克拉拉的前奏、克拉拉的伴奏，还有一支了不得的歌。澳大利亚姑娘站得离钢琴远远的，双肩向后挺着，眼睛望着对面的墙。没有前奏。钢琴与歌声同时迸出——单音，嗓音接住它们、延展它们，带着一种表现力，远在米丽亚姆一切经验之外。没有一个音是准的。……那毫厘不爽的走调，同嗓音的音色一样骇人。巨大的、摇摇晃晃的吼叫，忽而滑到音的上方，忽而滑到音的下方，把米丽亚姆从一切羞怯里惊了出来。她坐直了，坦坦然然地瞪着——“她怎么敢？她一点耳朵都没有——多吓人”——吼声继续时，她的心思这样喊。拖得较长的那几个音很快让她想起了一样东西。像她听过的什么——在两段歌词的间隙里——当那声音还在心里回响时，她想起来了：伦敦一个清洁工把手拢在嘴边的吆喝。
 
 随后她整个沉入了苏丹的女儿和年轻的阿斯拉的故事里，当全晚最热烈的掌声要献给格特鲁德的歌时，她也毫不吝惜地鼓了自己的那一份。
-
----
-
 ===Original===
 Anna, the only servant Miriam had seen so far—an enormous woman whose face, apart from the small eyes, seemed all “bony structure,” Miriam noted in a phrase borrowed from some unremembered reading—brought in a tray filled with cups of milk, a basket of white rolls and a pile of little plates. Gertrude took the tray and handed it about the room. As Miriam took her cup, chose a roll, deposited it on a plate and succeeded in abstracting the plate from the pile neatly, without fumbling, she felt that for the moment Gertrude was prepared to tolerate her. She did not desire this in the least, but when the deep harsh voice fell against her from the bending Australian, she responded to the “Wie gefällt’s Ihnen?” with an upturned smile and a warm “sehr gut!” It gratified her to discover that she could, at the end of this one day, understand or at the worst gather the drift of, all she heard, both of German and French. Mademoiselle had exclaimed at her French—*les mots si bien choisis—un accent sans faute*—it must be ear. She must have a very good ear. And her English was all right—at least, if she chose. … Pater had always been worrying about slang and careless pronunciation. None of them ever said “cut in half” or “very unique” or “ho’sale” or “phodygraff.” She was awfully slangy herself—she and Harriett were, in their thoughts as well as their words—but she had no provincialisms, no Londonisms—she could be the purest Oxford English. There was something at any rate to give her German girls. … She could say, “There are no rules for English pronunciation, but what is usual at the University of Oxford is decisive for cultured people”—“decisive for cultured people.” She must remember that for the class.
 
@@ -264,9 +238,6 @@ Miriam who had as yet hardly spoken to her, did not know whether to stand or to 
 “会一点。”
 
 “那您在我们这儿期间一定要坚持练习——一定要给您留出练琴的时间。”
-
----
-
 ===Original===
 Fräulein Pfaff rose and moved away. The girls were arranging the chairs in two rows—plates and cups were collected and carried away. It dawned on Miriam that they were going to have prayers. What a wet blanket on her evening. Everything had been so bright and exciting so far. Obviously they had prayers every night. She felt exceedingly uncomfortable. She had never seen prayers in a sitting room. It had been nothing at school—all the girls standing in the drill room, rows of voices saying “adsum,” then a Collect and the Lord’s Prayer.
 
@@ -304,17 +275,11 @@ Fräulein’s calm voice came almost in a whisper, “Vater unser … der Du bis
 她将会有练琴的时间——还有那堂英语课——第一堂——牛津，对——有教养的人有决定性的。……
 
 弗劳莱恩平静的嗓音几乎像耳语一样传来：“Vater unser……der Du bist im Himmel（我们在天上的父）……”姑娘们低低的跟诵声随她而起。
-
----
-
 ===Original===
 Miriam went to bed content, wrapped in music. The theme of Clara’s solo recurred again and again; and every time it brought something of the wonderful light—the sense of going forward and forward through space. She fell asleep somewhere outside the world. No sooner was she asleep than a voice was saying, “Bonjour, Meece,” and her eyes opened on daylight and Mademoiselle’s little night-gowned form minuetting towards her down the single strip of matting. Her hair, hanging in short ringlets when released, fell forward round her neck as she bowed—the slightest dainty inclination, from side to side against the swaying of her dance. She was smiling her down-glancing, little sprite smile. Miriam loved her. …
 
 ===Chinese===
 米丽亚姆心满意足地上床去了，裹在音乐里。克拉拉独奏的主题一再一再地回响；每一次都带回一点那种奇妙的光——那种在空间里不断向前、向前的感觉。她在世界之外的某个地方睡着了。她刚一睡着，就有一个声音在说：“Bonjour，Meece（日安，米斯——）”，她睁开眼，天已大亮，小姐穿着小小的睡袍，正沿着那仅有的一条草席，向她跳着小步舞过来。她俯首时，散开成短短发卷的头发向前垂落在颈边——随着她舞蹈的摇摆，从这一侧到那一侧，轻轻巧巧的一点欠身。她微笑着她那垂着眼的、小精灵的微笑。米丽亚姆爱她。……
-
----
-
 ===Original===
 A great plaque of sunlight lay across the breakfast table. Miriam was too happy to trouble about her imminent trial. She reflected that it was quite possible today and tomorrow would be free. None of the visiting masters came, except, sometimes, Herr Bossenberger for music lessons—that much she had learned from Mademoiselle. And, after all, the class she had so dreaded had dwindled to just these four girls, little Emma and the three grown-up girls. They probably knew all the rules and beginnings. It would be just reading and so on. It would not be so terrible—four sensible girls; and besides they had accepted her. It did not seem anything extraordinary to them that she should teach them; and they did not dislike her. Of that she felt sure. She could not say this for even one of the English girls. But the German girls did not dislike her. She felt at ease sitting amongst them and was glad she was there and not at the English end of the table. Down here, hemmed in by the Bergmanns with Emma’s little form, her sounds, movements and warmth, her little quiet friendliness planted between herself and the English, with the apparently unobservant Minna and Elsa across the way she felt safe. She felt fairly sure those German eyes did not criticise her. Perhaps, she suggested to herself, they thought a good deal of English people in general; and then they were in the minority, only four of them; it was evidently a school for English girls as much as anything … strange—what an adventure for all those English girls—to be just boarders—Miriam wondered how she would feel sitting there as an English boarder among the Martins and Gertrude, Millie, Jimmie and Judy? It would mean being friendly with them. Finally she ensconced herself amongst her Germans, feeling additionally secure. … Fräulein had spent many years in England. Perhaps that explained the breakfast of oatmeal porridge—piled plates of thick stirabout thickly sprinkled with pale, very sweet powdery brown sugar—and the eggs to follow with rolls and butter.
 
@@ -328,9 +293,6 @@ She wondered whether Fräulein liked the English girls best. … She paid no att
 米丽亚姆不知道弗劳莱恩对英国姑娘们是什么感觉。
 
 她想知道弗劳莱恩是不是最喜欢英国姑娘。……她不去理会桌边的谈话一阵阵小小的迸发，桌子已经拆得七零八落。她在这里，安然在这里——一件多么惊人的事——“又怪又惊人”，她对自己说。阳光从普法夫小姐身后的大窗子泼洒下来，罩住她和她的同伴们。……
-
----
-
 ===Original===
 When breakfast was over and the girls were clearing the table, Fräulein went to one of the great windows and stood for a moment with her hands on the hasp of the innermost of the double frames. “Balde, balde,” Miriam heard her murmur, “werden wir öffnen können.” Soon, soon we may open. Obviously then they had had the windows shut all the winter. Miriam, standing in the corner near the companion window, wondering what she was supposed to do and watching the girls with an air—as nearly as she could manage—of indulgent condescension—saw, without turning, the figure at the window, gracefully tall, with a curious dignified pannierlike effect about the skirt that swept from the small tightly-fitting pointed bodice, reminding her of illustrations of heroines of serials in old numbers of the *Girls’ Own Paper*. The dress was of dark blue velvet—very much rubbed and faded. Miriam liked the effect, liked something about the clear profile, the sallow, hollow cheeks, the same heavy bonyness that Anna the servant had, but finer and redeemed by the wide eye that was so strange. She glanced fearfully, at its unconsciousness, and tried to find words for the quick youthfulness of those steady eyes.
 
@@ -364,9 +326,6 @@ It was Fräulein’s voice from within the little room. Minna was holding the do
 “Na——亨德森小姐？”
 
 是小房间里弗劳莱恩的声音。明娜正扶着门。
-
----
-
 ===Original===
 At the end of twenty minutes, dismissed by Fräulein with a smiling recommendation to go and practise in the *Saal*, Miriam had run upstairs for her music.
 
@@ -404,8 +363,6 @@ Miriam tested their reading. The class had begun. Nothing had happened. It was a
 克拉拉和埃尔莎不冷不热地表示喜欢。爱玛在米丽亚姆肘边做了一个小小的绝望手势，“I can’t English（我不会英语），”她轻轻地呻吟，“too deeficult（太、太难了）。”
 
 米丽亚姆测验了她们的朗读。课开始了。什么事也没有发生。一切都好。她们一个个恭恭敬敬、小心翼翼地各读了一小段。米丽亚姆喜滋滋地靠回椅背。难以置信。课正在上下去。窗外花园里的栗树满树芽苞，仿佛在点头赞许。她郑重地纠正她们的发音。姑娘们很恭敬。她们显得有兴趣。她们互相较着劲，要发准每一个音；不多时她们告诉米丽亚姆一件事，让她满心欢喜：她的英语比她前任的好懂得多。“So cleare，so cleare（这么清楚，这么清楚），”她们齐声说，“Voonderfoll（wonderful，妙极了）。”然后她们五个似乎全都在同时说话了。小房间里满是磕磕绊绊的英语，夹着米丽亚姆随时插入的纠正。课在进行——在成功。这是她的课。她希望弗劳莱恩正在门外听。多半是的。外国学校的校长们都这样。她想起《维莱特》（*Villette*）里的贝克夫人。可就算她不在，她也希望姑娘们会去告诉她，新来的英语教师讲得多好懂。“Oh，I am haypie（哦，我好haypie——快活），”爱玛正说着，崇拜的眼睛望着米丽亚姆，两条胳膊摊开在桌上。米丽亚姆缩了一下。这样不行——不能让她们全都同时说个没完。明娜的整张脸都在燃烧。她僵硬地坐直——扶正她的夹鼻眼镜——孤注一掷地命令重新开始朗读——从明娜开始。她们都安静下来，明娜那张依然喜气洋洋的脸上，发出她小心翼翼的沙哑嗓音。其他人靠后坐着，专心听着。米丽亚姆摆出法官的架势打量明娜，但愿自己看起来像个教师。她知道夹鼻眼镜遮掩了她，这些姑娘谁也不知道她只有十七岁半。“Sorrowg（sorrow——悲伤），”明娜读着，迟疑着。米丽亚姆没听清前一个词。“整个句子再来一遍。”她带着安静的郑重说，等明娜读到“thorough”这个词时她作了纠正，花了五分钟教她怎样攻克那个可怕的 *th*。她们全都试了、惊叹了。从没有人指点过她们，原来这不过是把舌头放到牙齿之间的问题。米丽亚姆自己也才刚刚发现这一点。她盘算着，要把这块出了名的绊脚石搬掉、再把她们交还给普法夫小姐，需要多长时间。这疗法机械般地简单，连她自己都吃惊。人们得多蠢，才会发现不了这些东西啊。明娜的声音继续着。她会让她读一页。她开始颇为茫然地琢磨，等大家都读完一页之后，这一小时拿什么来填满。她刚得出结论——必须做点什么样的书面练习——普法夫小姐就来了，仍然和蔼地微笑着，把姑娘们领去做缝补，打发米丽亚姆到*大厅*去。
-
----
 ===Original===
 As she flew upstairs for her music, saying, “I’m all right. I can do it all right,” she was half-conscious that her provisional success with her class had very little to do with her bounding joy. That success had not so much given her anything to be glad about—it had rather removed an obstacle of gladness which was waiting to break forth. She was going to stay on. That was the point. She would stay in this wonderful place. … She came singing down through the quiet house—the sunlight poured from bedroom windows through open doors. She reached the quiet *Saal*. Here stood the great piano, its keyboard open under the light of the French window opposite the door through which she came. Behind the great closed swing doors the girls were talking over their *raccommodage*. Miriam paid no attention to them. She would ignore them all. She did not even need to try to ignore them. She felt strong and independent. She would play, to herself. She would play something she knew perfectly, a Grieg lyric or a movement from a Beethoven sonata … on this gorgeous piano … and let herself go, and listen. That was music … not playing things, but listening to Beethoven. … It must be Beethoven … Grieg was different … acquired … like those strange green figs Pater had brought from Tarring … Beethoven had always been real.
 
@@ -420,16 +377,13 @@ At the end of the page she was sitting with her eyes full of tears, aware of Fr�
 ===Chinese===
 她飞跑上楼去取乐谱，嘴里说着“我没事了。我完全可以做到。”这时她半觉到，课上那暂时的成功，同她那雀跃的欢喜关系甚微。那成功与其说给了她什么可喜的东西——不如说搬开了一块横在路上的障碍，正等着迸发的欢喜的障碍。她要留下来了。这才是关键。她要留在这奇妙的地方了。……她一路唱着，穿过安静的屋子下来——阳光从一间间卧室敞开的门里泼洒出来。她走到安静的*大厅*。大钢琴立在这里，琴键敞开着，迎着她进来那扇门对面的法式窗的光。巨大的弹簧门后，姑娘们正一面做*缝补*一面闲谈。米丽亚姆不去理会她们。她要把她们全体置之度外。她甚至用不着费力去置之度外。她觉得强壮而独立。她要弹琴，弹给自己听。她要弹一样她熟得透透的东西，一首格里格（Grieg）的抒情小品，或是贝多芬奏鸣曲的一个乐章……用这架华贵的钢琴……让自己放开，去听。那才是音乐……不是弹什么东西，而是聆听贝多芬。……必须是贝多芬……格里格是另一回事……是习得的……像爸爸从塔灵（Tarring）带回来的那些奇怪的绿无花果……贝多芬从来都是真的。
 
-一切都变得越来越清楚、越来越清楚了。……她选了《悲怆奏鸣曲》（*Sonata Pathétique*）第一乐章的前一部分。那一段她知道自己能弹得毫无瑕疵。那是她学的最后一样东西，缓慢地弹过它一格格长长的和弦小节，她从不厌倦。她在最后一堂钢琴课上弹过它……亲爱的老斯图迪（Stroodie）在长长的操练房里踱来踱去。……“低音要稳”；“和弦要抓牢”；然后站到她身边，用他嗓音里又细又亮、带着讥诮的那部分说：“你能行……你长着一双伞骨似的手”……又做给她看，比他自己的指距再多撑开两个键，对她来说多么轻而易举。随后她弹的时候，他大步走开，站到房间远端的高窗下朝她喊：“放开手弹！放开手弹！”
+一切都变得越来越清楚、越来越清楚了。……她选了《悲怆奏鸣曲》（*Sonata Pathétique*）第一乐章的前一部分。那一段她知道自己能弹得毫无瑕疵。那是她学的最后一样东西，缓慢地弹过它一格格长长的和弦小节，她从不厌倦。她在最后一堂钢琴课上弹过它……亲爱的老斯特鲁迪（Stroodie）在长长的操练房里踱来踱去。……“低音要稳”；“和弦要抓牢”；然后站到她身边，用他嗓音里又细又亮、带着讥诮的那部分说：“你能行……你长着一双伞骨似的手”……又做给她看，比他自己的指距再多撑开两个键，对她来说多么轻而易举。随后她弹的时候，他大步走开，站到房间远端的高窗下朝她喊：“放开手弹！放开手弹！”
 
 她几乎忘掉了那个可怜的自己，几乎听见音乐了。……
 
 她摸到踏板，双手像克拉拉那样在钢琴上方提起一掌宽，随即落下来，准确而干净地落上开头的和弦。钢琴饱满丰润的音响满屋回荡；远处一件金属物件嗡嗡地应和着属音。她把和弦按足了时值。……还往下弹吗？……她已经袒露了自己……单是那个小三和弦……听见的人所能知道的，会永远多于她能告诉他们的……她等候乐句的结尾，来把已经说过的话再说一遍、说个分明，她的整个存在都在拍出那节奏。乐句到来了，她发觉自己正靠回椅背，放松着双臂和全身的肌肉，准备向前一荡，跃入她那一页里渐渐升腾的风暴。她不需要跟着看谱架上的谱子。她的手指认得它们。她庄重而幸福地坐着，目光茫无所视，聆听着——生平第一次。
 
 一页弹完，她眼里噙满泪水坐着，发觉弗劳莱恩正站在敞开的两扇弹簧门之间，格特鲁德的脸从她肩后探出来——弗劳莱恩平静重复的那句“Prachtvoll，prachtvoll（妙极了，妙极了）”穿过房间传来时，那张脸上的惊愕正变成一个大露牙齿的笑。米丽亚姆仓促笑了一下，随即把眼睛瞪到最开，好让眼泪别落下来。她瞪着面前的曲谱，翻着页。她庆幸厚重的遮阳帘给房间投下深深的暗影。她眨着眼。她想她们不会注意到的。只有一滴泪落了下来，还是从朝着墙的左眼里。“您是一位真正的音乐家，亨德森小姐。”弗劳莱恩说着，走上前来。
-
----
-
 ===Original===
 Every other day or so Miriam found she could get an hour on a bedroom piano; and always on a Saturday morning during *raccommodage*. She rediscovered all the pieces she had already learned. She went through them one by one, eagerly, slurring over difficulties, pressing on, getting their effect, listening and discovering. “It’s *technique* I want,” she told herself, when she had reached the end of her collection, beginning to attach a meaning to the familiar word. Then she set to work. She restricted herself to the *Pathétique*, always omitting the first page, which she knew so well and practised mechanically, slowly, meaninglessly, with neither pedalling nor expression, page by page until a movement was perfect. Then when the mood came, she played … and listened. She soon discovered she could not always “play”—even the things she knew perfectly—and she began to understand the fury that had seized her when her mother and a woman here and there had taken for granted one should “play when asked,” and coldly treated her refusal as showing lack of courtesy. “Ah!” she said aloud, as this realisation came, “Women.”
 
@@ -443,9 +397,6 @@ She sang once or twice, very quietly, in those early weeks. But she gave that up
 “当然啦，人只能‘能弹的时候才弹’，”她对自己说，“像鸟唱歌一样。”
 
 头几个星期里，她有一两次非常轻地唱了唱。后来便放弃了。她随身带了整整一沓歌。可自那次*试奏会*之后，它们仿佛都失去了意义。她把它们一支支翻检过去。她亲爱的威尼斯老歌，《美人之眼》（“Beauty’s Eyes”），《一座老花园》（“An Old Garden”）——这支她犹豫了，轻轻哼了一遍——《最好的一切》（“Best of All”），《在老马德里》（“In Old Madrid”）、《日本天皇》的声乐谱、她小小的《弗洛里安之歌》，还有一二十支别的。她为自己的收藏害臊。《弗洛里安之歌》或许还能在*试奏会*上撑一撑——由贝莎·马丁来唱——或许。……其余的歌，除了一小本装订的斯特代尔·贝内特（Sterndale Bennett），她统统收进了萨拉托加大衣箱的箱底。与此同时，波森贝格先生的学生们正学着一些歌，她如饥似渴地听；舒伯特、格里格、勃拉姆斯。那些早周里，她总是肯牺牲练琴，从教室里听某个学生在*大厅*里唱歌。
-
----
-
 ===Original===
 The morning of Ulrica Hesse’s arrival was one of the mornings when she could “play.” She was sitting, happy, in the large English bedroom, listening. It was late. She was beginning to wonder why the gonging did not come when the door opened. It was Millie in her dressing gown, with her hair loose and a towel over her arm.
 
@@ -550,7 +501,7 @@ It was cold and bleak upstairs. Her wet hair lay in a heavy mass against her bur
 
 地下室门厅黑洞洞的，只有厨房敞开的门口漏下的一方光。光里摆着一张矮桌和一把厨房椅。桌上——被肥皂抹得湿亮黏腻——立着一只巨大的盆。一绺长长的头发越过盆沿飞垂下来，米丽亚姆焦灼的眼睛发现了米莉，站在更远的暗处，拧着、绞着什么。
 
-别的一个人影也看不见。也许全完了。她来得太迟了。随后，第二只盆由一双粗糙的红手端着，出现在厨房门边，转眼间，一个大块头、粗手大脚的女人走了出来——蓝白大格棉布裙的袖子高高挽起，一大坨浅金莲花色的“茶壶柄”头发亮闪闪的——这是米丽亚姆见到的第三张“多骨”的德国脸——她把那盆冒着热气的水砰地墩在了桌上。
+别的一个人影也看不见。也许全完了。她来得太迟了。随后，第二只盆由一双粗糙的红手端着，出现在厨房门边，转眼间，一个大块头、粗手大脚的女人走了出来——蓝白大格棉布裙的袖子高高挽起，一大蓬浅金莲花色的、“茶壶”似的头发亮闪闪的——这是米丽亚姆见到的第三张“多骨”的德国脸——她把那盆冒着热气的水砰地墩在了桌上。
 
 肥皂？还有一只只可怕的大碗盆，盛着冒热气的水。米丽亚姆的头发，从前从来只用斑蝥酊和玫瑰水、拿一小块专用海绵来洗。
 
@@ -579,8 +530,6 @@ It was cold and bleak upstairs. Her wet hair lay in a heavy mass against her bur
 她能做的就只有这些了——除非动煤气灯和烫发钳。白天连蜡烛也要收走的。
 
 楼上又冷又荒凉。她湿漉漉的头发沉甸甸地贴在滚烫的头上。她饿得发慌。她下楼去了。
-
----
 ===Original===
 The snarling rattle of the coffee mill sounded out into the hall. Several voices were speaking together as she entered. Fräulein Pfaff was not there. Gertrude Goldring was grinding the coffee. The girls were sitting round the table in easy attitudes and had the effect of holding a council. Emma, her elbows on the table, her little face bunched with scorn, put out a motherly arm and set a chair for Miriam. Jimmie had flung some friendly remark as she came in. Miriam did not hear what she said, but smiled responsively. She wanted to get quietly to her place and look round. There was evidently something in the air. They all seemed preoccupied. Perhaps no one would notice how awful she looked. “You’re not the only one, my dear,” she said to herself in her mother’s voice. “No,” she replied in person, “but no one will be looking so perfectly frightful as me.”
 
@@ -653,7 +602,7 @@ The girls began to clear up.
 So that was it. It was the new girl. Lily, was Fräulein Pfaff. So the new girl wore her hair in a classic knot. How lovely. Without her hat she had “a charming little head,” Minna had said. And that face. Minna had seen how lovely she was and had not minded. Clara was jealous. Her head with a classic knot and no fringe, her worn-looking sallow face. … She would look like a “prisoner at the bar” in some newspaper. How they hated Fräulein Pfaff. The Germans at least. Fancy calling her Lily—Miriam did not like it, she had known at once. None of the teachers at school had been called by their Christian names—there had been old Quagmire, the Elfkin, and dear Donnikin, Stroodie, and good old Kingie and all of them—but no Christian names. Oh yes—Sally—so there had—Sally—but then Sally *was*—couldn’t have been anything else—never could have held a position of any sort. They ought not to call Fräulein Pfaff that. It was, somehow, nasty. Did the English girls do it? Ought she to have said anything? Mademoiselle did not seem at all shocked. Where was Fräulein Pfaff all this time? Perhaps somewhere hidden away, in her rooms, being “done” by Frau Krause. Fancy telling them all to alter the way they did their hair.
 
 ===Chinese===
-咖啡磨咬牙切齿的咔啦声传到了门厅里。她进去时，好几个声音正同时说着话。普法夫小姐不在。格特鲁德·戈德林在磨咖啡。姑娘们姿态闲散地围桌而坐，一副开枢密会议事的架势。爱玛双肘支在桌上，小脸因轻蔑而皱成一团，伸出一只母亲般的胳膊，为米丽亚姆摆好一把椅子。她进来时，吉米朝她抛了一句什么友好的话。米丽亚姆没听清她说了什么，只管报以微笑。她想悄悄走到自己的位子上，四下看看。空气里显然有什么事情。她们个个都心事重重。也许不会有人注意到她这副多难看的样子。“受罪的不止你一个，亲爱的。”她用母亲的声音对自己说。“是啊，”她本人回答，“可谁也不会像我这样，难看得这么彻头彻尾。”
+咖啡磨咬牙切齿的咔啦声传到了门厅里。她进去时，好几个声音正同时说着话。普法夫小姐不在。格特鲁德·戈德林在磨咖啡。姑娘们姿态闲散地围桌而坐，一副开会议事的架势。爱玛双肘支在桌上，小脸因轻蔑而皱成一团，伸出一只母亲般的胳膊，为米丽亚姆摆好一把椅子。她进来时，吉米朝她抛了一句什么友好的话。米丽亚姆没听清她说了什么，只管报以微笑。她想悄悄走到自己的位子上，四下看看。空气里显然有什么事情。她们个个都心事重重。也许不会有人注意到她这副多难看的样子。“受罪的不止你一个，亲爱的。”她用母亲的声音对自己说。“是啊，”她本人回答，“可谁也不会像我这样，难看得这么彻头彻尾。”
 
 “我说，她们知道你下来了吗？”格特鲁德殷勤地问，滚水正呼噜噜地冲上咖啡。
 
@@ -721,10 +670,7 @@ So that was it. It was the new girl. Lily, was Fräulein Pfaff. So the new girl 
 
 “*Leely，Leely*（莉莉、莉莉），Leely Pfaff（莉莉·普法夫）。”克拉拉一边帮忙一边咕哝，“so einfach und niedlich（那么简单又那么俏）。”她模仿着，“ach *was*（咳，什么呀）！Schwärmerei——das find’ ich abscheulich（盲目崇拜——我觉得这恶心透了）！I find it disgusting（我觉得恶心）！”
 
-原来如此。是为了新来的姑娘。莉莉，就是普法夫小姐。这么说，新来的姑娘梳的是希腊式发髻。多美啊。不戴帽子的时候她有“一颗讨人喜欢的小脑袋”，明娜这样说过。还有那张脸。明娜看出她多美，而且并不介意。克拉拉嫉妒了。她那颗盘着希腊髻、不蓄刘海的头，她那张憔悴蜡黄的脸。……她会活像报纸上“过堂受审的犯人”。她们多恨普法夫小姐啊。至少德国人是。想想吧，竟然叫她莉莉——米丽亚姆不喜欢这样，她一下子就知道了。学校里的教师们从来没有被叫过教名——有过老夸格迈尔、小精灵、亲爱的唐尼金、斯图迪、好老头金吉，全都有外号——可没有教名。哦对——萨莉——倒是有过一个——萨莉——不过萨莉她*就是*——不可能叫别的——什么职位也当不了的那种人。她们不该那样叫普法夫小姐。这总归，有点下作。英国姑娘们也这样叫吗？她该说点什么吗？小姐看上去一点也不震惊。普法夫小姐这一阵子到底在哪儿呢？也许躲在什么地方，在她自己的房间里，正被克劳泽太太“收拾”呢。想想吧，竟吩咐大家全都改变梳头发的方式。
-
----
-
+原来如此。是为了新来的姑娘。莉莉，就是普法夫小姐。这么说，新来的姑娘梳的是希腊式发髻。多美啊。不戴帽子的时候她有“一颗讨人喜欢的小脑袋”，明娜这样说过。还有那张脸。明娜看出她多美，而且并不介意。克拉拉嫉妒了。她那颗盘着希腊髻、不蓄刘海的头，她那张憔悴蜡黄的脸。……她会活像报纸上“过堂受审的犯人”。她们多恨普法夫小姐啊。至少德国人是。想想吧，竟然叫她莉莉——米丽亚姆不喜欢这样，她一下子就知道了。学校里的教师们从来没有被叫过教名——有过老夸格迈尔、小精灵、亲爱的唐尼金、斯特鲁迪、好老头金吉，全都有外号——可没有教名。哦对——萨莉——倒是有过一个——萨莉——不过萨莉她*就是*——不可能叫别的——什么职位也当不了的那种人。她们不该那样叫普法夫小姐。这总归，有点下作。英国姑娘们也这样叫吗？她该说点什么吗？小姐看上去一点也不震惊。普法夫小姐这一阵子到底在哪儿呢？也许躲在什么地方，在她自己的房间里，正被克劳泽太太“收拾”呢。想想吧，竟吩咐大家全都改变梳头发的方式。
 ===Original===
 Everyone was writing Saturday letters—Mademoiselle and the Germans with compressed lips and fine careful evenly moving pen points; the English scrawling and scraping and dashing, their pens at all angles and careless, eager faces. An almost unbroken silence seemed the order of the earlier part of a Saturday afternoon. Today the room was very still, save for the slight movements of the writers. At intervals nothing was to be heard but the little chorus of pens. Clara, still smouldering, sitting at the window end of the room looked now and again gloomily out into the garden. Miriam did not want to write letters. She sat, pen in hand, and notepaper in front of her, feeling that she loved the atmosphere of these Saturday afternoons. This was her second. She had been in the school a fortnight—the first Saturday she had spent writing to her mother—a long letter for everyone to read, full of first impressions and enclosing a slangy almost affectionate little note for Harriett. In her general letter she had said, “If you want to think of something jolly, think of me, here.” She had hesitated over that sentence when she considered mealtimes, especially the midday meal, but on the whole she had decided to let it stand—this afternoon she felt it was truer. She was beginning to belong to the house—she did not want to write letters—but just to sit revelling in the sense of this room full of quietly occupied girls—in the first hours of the weekly holiday. She thought of strange Ulrica somewhere upstairs and felt quite one of the old gang. “Ages” she had known all these girls. She was not afraid of them at all. She would not be afraid of them any more. Emma Bergmann across the table raised a careworn face from her two lines of large neat lettering and caught her eye. She put up her hands on either side of her mouth as if for shouting.
 
@@ -798,9 +744,6 @@ Wie grün der Wald den ich—durchtritt—（我穿行而过的树林——多�
 我穿行而过的树林多么碧绿。”
 
 她心头一痛，感到这是真的：夏天终结在枯叶里。
-
----
-
 ===Original===
 But she had no leaf, nothing to remind her of her summer days. They were all past and she had nothing—not the smallest thing. The two little bunches of flowers she had put away in her desk had all crumbled together, and she could not tell which was which. … There was nothing else—but the things she had told Eve—and perhaps Eve had forgotten … there was nothing. There were the names in her birthday book! She had forgotten them. She would look at them. She flushed. She would look at them tomorrow, sometime when Mademoiselle was not there. … The room was waking up from its letter-writing. People were moving about. She would not write today. It was not worthwhile beginning. She took a fresh sheet of notepaper and copied her verse, spacing it carefully with a wide margin all round so that it came exactly in the middle of the page. It would soon be teatime. “Wie grün der Wald.” She remembered one wood—the only one she could remember—there were no woods at Barnes or at the seaside—only that wood, at the very beginning, someone carrying Harriett—and green green, the brightest she had ever seen, and anemones everywhere, she could see them distinctly at this moment—she wanted to put her face down into the green among the anemones. She could not remember how she got there or the going home, but just standing there—the green and the flowers and something in her ear buzzing and frightening her and making her cry, and somebody poking a large finger into the buzzing ear and making it very hot and sore.
 

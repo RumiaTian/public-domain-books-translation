@@ -1,4 +1,4 @@
-## XVIII The Toyman’s Return / 玩具商回来了
+## XVIII The Toyman’s Return / 玩意商回来了
 ===Original===
 
 The Toyman returned, and presented the ladies with two muzzles of the best sort.﻿—“Ah! mercy!” cried Zelida. “What enormous muzzles are these! And who are the unhappy women, whom these will fit? This is an ell long. Indeed, friend, you must certainly have taken measure by the Sultan’s mare.”
@@ -22,7 +22,7 @@ Frenicol, who had often experienced that women are not to be converted on that a
 
 ===Chinese===
 
-玩具商回来了，呈给两位太太两枚头等口笼。——“啊！天哪！”泽莉达叫道。“这口笼也大得吓人！哪位苦命女人戴得上？足有一厄尔长。说真的，朋友，您准是照苏丹家的母马量的尺寸。”
+玩意商回来了，呈给两位太太两枚头等口笼。——“啊！天哪！”泽莉达叫道。“这口笼也大得吓人！哪位苦命女人戴得上？足有一厄尔长。说真的，朋友，您准是照苏丹家的母马量的尺寸。”
 
 “是呢，”索菲娅拿手指量了量，懒懒地说，“您说得对；这尺寸，除了苏丹家的母马，就数老莉莫莎了。”
 
@@ -40,9 +40,9 @@ Frenicol, who had often experienced that women are not to be converted on that a
 
 “怎么卖？”泽莉达说。
 
-“一枚才十杜卡多，夫人。”
+“一枚才十达克特，夫人。”
 
-“十杜卡多，你昏头了，弗雷尼科尔。”
+“十达克特，你昏头了，弗雷尼科尔。”
 
 “夫人，凭良心，这就是实价。”
 
@@ -50,13 +50,13 @@ Frenicol, who had often experienced that women are not to be converted on that a
 
 “我担保，太太们，这是一先令当两枚六便士使，只赚工钱。”
 
-“我认账，做工是精；可十杜卡多到底是一大笔钱。”
+“我认账，做工是精；可十达克特到底是一大笔钱。”
 
 “一个子儿不让。”
 
 “我们上厄奥利皮拉家去。”
 
-“随二位，太太们：不过工匠同工匠，口笼同口笼，可有高下。”弗雷尼科尔咬定不放，泽莉达松了口。她付了两枚口笼的钱；玩具商回去，满心笃定：这尺寸对她们一定太小，过不多久就得退回他手上，折四分之一价收。他猜错了。曼戈古尔碰巧没有转到能把戒指照上这两个女人的地方，她们的玩具没染上高声说话的瘾；这也算她们走运：因为泽莉达把口笼一试，发现小了一半。可她也没有退货，心想：换一枚同不用，横竖一样不方便。
+“随二位，太太们：不过工匠同工匠，口笼同口笼，可有高下。”弗雷尼科尔咬定不放，泽莉达松了口。她付了两枚口笼的钱；玩意商回去，满心笃定：这尺寸对她们一定太小，过不多久就得退回他手上，折四分之一价收。他猜错了。曼戈古尔碰巧没有转到能把指环照上这两个女人的地方，她们的玩意没染上高声说话的瘾；这也算她们走运：因为泽莉达把口笼一试，发现小了一半。可她也没有退货，心想：换一枚同不用，横竖一样不方便。
 
 ===Original===
 

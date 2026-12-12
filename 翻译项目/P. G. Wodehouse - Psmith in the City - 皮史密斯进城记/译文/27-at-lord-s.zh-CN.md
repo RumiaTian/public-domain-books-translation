@@ -262,11 +262,12 @@ Mike waited till the outcoming batsman had turned in at the professionals’ gat
 He was conscious of Joe leaving the crease to meet him on his way. He smiled feebly. “Buck up,” said Joe in that robust way of his which was so heartening. “Nothing in the bowling, and the wicket like a shirtfront. Play just as if you were at the nets. And for goodness’ sake don’t try to score all your runs in the first over. Stick in, and we’ve got them.”
 
 ===Chinese===
+
 “只要彼得斯能撑一阵——”迈克刚开口，就顿住了。彼得斯的外柱，正以四十五度的角度躺着。
 
 “喏，他没撑住。”雷吉冷酷地说。“蠢驴，那球他打什么？他只要陪着乔待在场上就完了。现在看你的了。千万想法子干出点样子，不然咱们一百分之内就得全军覆没。”
 
-迈克等到出场的那位击球手从职业球员门转了进去，才走下阶梯，来到露天里。他比当年头一回代表雷金对玛丽勒本板球俱乐部上场击球那天还要紧张——那是多么久远的一天啊。他发觉自己的思绪直往那场合飞。今天一如当年，周遭一切都显得遥远而不真切。看客们远在千里之外。他常以看客身份来洛兹，此刻这地方却陌生得很。他仿佛置身一片奇异的异邦。
+迈克等到出场的那位击球手从职业球员门转了进去，才走下阶梯，来到露天里。他比当年头一回代表瑞金对玛丽勒本板球俱乐部上场击球那天还要紧张——那是多么久远的一天啊。他发觉自己的思绪直往那场合飞。今天一如当年，周遭一切都显得遥远而不真切。看客们远在千里之外。他常以看客身份来洛兹，此刻这地方却陌生得很。他仿佛置身一片奇异的异邦。
 
 他觉察到乔离开击球道，迎着他走来。他虚弱地笑了笑。“稳住，”乔用他那促人振奋的粗豪腔调说。“投球没什么可怕，球场平得像衬衫前襟。就当在练习网里打。千万发发慈悲，别想在头一轮里把分全拿完。钉在场里，咱们就赢了他们。”
 

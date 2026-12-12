@@ -64,7 +64,7 @@ They had such cities. The *Ancient Mariner* had penetrated less than a hundred m
 
 “我要朝那里飞去，”他告诉其他人。“如果这些人正与另一个星球上我们极其敌对的朋友交战，他们很可能也会把城市建在山里。”
 
-他们确实有这样的城市。《古代水手号》（*Ancient Mariner*）沿着山脉的蜿蜒路线飞行了不到一百英里，就看到前方远处一座巨大的锥形城市。这座城市比另一个星球上的城市更高、更大，锥体从实际的城市建筑上方延伸得更高，为飞行器留下了更多空间。
+他们确实有这样的城市。“古代水手号”（*Ancient Mariner*）沿着山脉的蜿蜒路线飞行了不到一百英里，就看到前方远处一座巨大的锥形城市。这座城市比另一个星球上的城市更高、更大，锥体从实际的城市建筑上方延伸得更高，为飞行器留下了更多空间。
 
 ===Original===
 Arcot stopped and watched the city a long time through the telescope. It seemed similar to the others in all respects. The same type of needle-like ships floated in the air above it, and the same type of cone ray projectors nestled in the base of the city’s invisible protection.
@@ -84,7 +84,7 @@ Arcot kept the ship motionless. He knew that their only weapon was the magnetic 
 
 突然，没有任何明显的预警信号，所有空中交通都陷入混乱——然后消失了。每艘飞船似乎都躲进了某个看不见的避难所。
 
-几分钟内，一支战舰舰队正朝着无形屏障飞来。接着它出来了，形成一个巨大的半圆柱体，高四分之一英里，半径四分之一英里，他们向《古代水手号》逼近。
+几分钟内，一支战舰舰队正朝着无形屏障飞来。接着它出来了，形成一个巨大的半圆柱体，高四分之一英里，半径四分之一英里，他们向“古代水手号”逼近。
 
 阿科特保持飞船静止。他知道他们唯一的武器是磁力射线；否则他们早就赢得战争了。而且他知道自己能够应对磁力。
 
@@ -102,7 +102,7 @@ The pilot was a man much like Arcot; quite tall, and of tremendous girth, with a
 With equal curiosity, the man stared at Arcot, floating in the air without apparent means of support.
 
 ===Chinese===
-飞船缓慢前进。最终，它们在距离地球飞船四分之一英里的地方停了下来。一艘单独的飞船脱离舰队，向《古代水手号》靠近，距离不到几百英尺。
+飞船缓慢前进。最终，它们在距离地球飞船四分之一英里的地方停了下来。一艘单独的飞船脱离舰队，向“古代水手号”靠近，距离不到几百英尺。
 
 阿科特迅速站起身来。“莫里，你来操控。显然他们想谈判，而不是战斗。我要过去。”
 
@@ -232,7 +232,7 @@ A moment later, he was again back on the floor, rubbing his back. He shook his h
 
 阿科特将体重调至零，轻轻飘出舱口。他在舱口上方约六英尺处升起，然后示意托洛斯抓住他的双脚，一手一只。托洛斯用钢铁般的手握住他的脚踝，踏下了平台。
 
-他们立刻下坠，因为动力服没有调整以适应这个重量。阿科特痛苦地叫了一声，托洛斯因为没有飘起来而惊讶，不自觉地抓得更紧了。阿科特迅速开启更多动力，当感到重量迅速增加时，他倒吸一口气。他估计托洛斯的体重大约两百七十磅——实际上接近三百五十磅！不过很快，他就调整好了重量，他们轻松地飘向《古代水手号》。
+他们立刻下坠，因为动力服没有调整以适应这个重量。阿科特痛苦地叫了一声，托洛斯因为没有飘起来而惊讶，不自觉地抓得更紧了。阿科特迅速开启更多动力，当感到重量迅速增加时，他倒吸一口气。他估计托洛斯的体重大约两百七十磅——实际上接近三百五十磅！不过很快，他就调整好了重量，他们轻松地飘向“古代水手号”。
 
 他们飘进飞船的门，一进入内部，托洛斯就松开了手。阿科特立刻以三百五十磅的重量撞向了天花板！
 
@@ -375,7 +375,7 @@ In sudden anxiety and concern, Torlos stared into Arcot’s eyes. And in that lo
 
 “I understand,” Arcot thought. He turned to Morey and spoke in English, which Torlos could not understand. “Morey, we’re going to see the top man here. He rules the army, which runs everything. You and I will go, and leave Wade and Fuller behind as a rear guard. It may not be dangerous, but after being chased off one world, we ought to be as careful as possible.
 
-“我们将全副武装，并始终保持无线电联系。照看好自己；在了解他们是哪类人之前，我们甚至不能让他们碰这艘飞船。”
+“We’ll go fully armed, and we’ll stay in radio contact at all times. Watch yourselves; we don’t want them even to touch this ship until we know what kind of people they are.”
 
 ===Chinese===
 “我们首先访问了这个星系的第三个世界，”阿科特告诉外星人，“但他们拒绝了我们。我们试图表示友好，但他们立刻攻击了我们。为了避免受损，我们不得不摧毁他们一座城市防护光束建筑。”这最后一个想法很难传达；阿科特在脑海中描绘了一幅场景：光束建筑被从地面撕裂，抛向空中。
@@ -402,4 +402,4 @@ In sudden anxiety and concern, Torlos stared into Arcot’s eyes. And in that lo
 They had followed the Satorian ships toward the city. The giant magnetic ray barrier opened for them, and the *Ancient Mariner* followed. They were inside the alien city.
 
 ===Chinese===
-他们已经跟随萨托飞船朝城市飞去。巨大的磁力射线屏障为他们打开，《古代水手号》紧随其后。他们进入了这座外星城市。
+他们已经跟随萨托飞船朝城市飞去。巨大的磁力射线屏障为他们打开，“古代水手号”紧随其后。他们进入了这座外星城市。

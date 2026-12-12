@@ -61,10 +61,11 @@ Gunning lived in a bottom, in a squatter’s cottage, they said. With a thatch l
  Oh, by his cockled hat and staff and by his sandalled shoon!”
 
 ===Chinese===
-> “教我怎能认出你的真爱，不与旁人相混？
+
+> 「教我怎能认出你的真爱，不与旁人相混？
  
 
- 哦，凭他那扇贝帽、朝山杖，还有脚上那双麻鞋！”
+ 哦，凭他那扇贝帽、朝山杖，还有脚上那双麻鞋！」
 
 ===Original===
 An undoubted pilgrim had suggested irresistibly the lines to him!﻿ ﻿… It was naturally that bitch Sylvia. Wet eyes she had!﻿ ﻿… Then some psychological crisis was going on inside her. Good for her.
@@ -110,11 +111,12 @@ Against the rules of the Club.﻿ ﻿… For I consider it no grief to be goin
 But he did not have to anticipate that *mauvais quart d’heure*! Dad quite obviously did not commit suicide. He wasn’t the man to do so. So Valentine was not his daughter and there was no incest. It is all very well to say that you care little about incest. The Greeks made a hell of a tragic row about it.﻿ ﻿… Certainly it was a weight off the chest if you could think there had been none. He had always been able to look Christopher in the eyes﻿—but he would be able to do it better than ever now. Comfortably! It is uncomfortable to look a man in the eyes and think: You sleep between incestuous sheets.﻿ ﻿…
 
 ===Chinese===
+
 那么他马克便无须上天堂到父亲跟前去说：您好，长官。我获悉您同您至交之妻生过一个女儿，而她如今又怀着您儿子的孩子。……这样到令尊那威凛的亡灵跟前去自报家门，未免有点鬼气森森。……当然你自己也是个鬼。不过，有你那顶圆顶毡帽、那把雨伞和那副赛马望远镜在手，倒算不得威凛的鬼！……还要对令尊说：「我获悉您是自杀的！」
 
 这违反俱乐部章程。……因为我不认为，去往那许多伟人先行一步的地方，有什么可悲。索福克勒斯的话，是不是？那么，凭他的权威，那是个顶呱呱的俱乐部。……
 
-可他无须去预支那难堪的一刻钟（mauvais quart d'heure）了！老爸显然不是自杀。他不是那号人。所以瓦伦丁不是他的女儿，也就没有乱伦。嘴上说不在乎乱伦，自然轻巧。希腊人为它掀起过好一场惊天动地的悲剧。……若能认定不曾有其事，胸口确实卸下了一块石头。他一向能直视克里斯托弗的眼睛——如今更能胜过以往。安安稳稳地！直视一个人的眼睛，心里却想：你睡在乱伦的被褥之间——那是不自在的。……
+可他无须去预支那难堪的一刻钟（*mauvais quart d'heure*）了！老爸显然不是自杀。他不是那号人。所以瓦伦丁不是他的女儿，也就没有乱伦。嘴上说不在乎乱伦，自然轻巧。希腊人为它掀起过好一场惊天动地的悲剧。……若能认定不曾有其事，胸口确实卸下了一块石头。他一向能直视克里斯托弗的眼睛——如今更能胜过以往。安安稳稳地！直视一个人的眼睛，心里却想：你睡在乱伦的被褥之间——那是不自在的。……
 
 ===Original===
 That then was over. The worst of it rolled up together. No suicide. No incest. No by-blow at Groby.﻿ ﻿… A Papist there.﻿ ﻿… Though how you could be a Papist and a Marxian Communist passed his, Mark’s, comprehension.﻿ ﻿… A Papist at Groby and Groby Great Tree down.﻿ ﻿… The curse was perhaps off the family!
@@ -287,10 +289,11 @@ He whispered:
  And the mither beneath the mauld heard that.﻿ ﻿…’
 
 ===Chinese===
-> “‘夜半正三更，娃儿哭不停，
+
+> 「『夜半正三更，娃儿哭不停，
  
 
- 黄土底下的娘，声声都听清。……’”
+ 黄土底下的娘，声声都听清。……』」
 
 ===Original===
 An old song. My nurse sang it.﻿ ﻿… Never thou let thy child weep for thy sharp tongue to thy good man.﻿ ﻿… A good man! Groby Great Tree is down.﻿ ﻿…”
@@ -300,7 +303,8 @@ He said: “Hold my hand!”
 She inserted her hand beneath the sheet and his hand closed on hers. Then it relaxed.
 
 ===Chinese===
-一支老歌。我的奶妈唱过它。（约克郡古谣，大意：夜半时分孩子们啼哭，黄土下的母亲听见了。）……千万别容你的孩子，为你冲着好男人的尖嘴利舌啼哭。……一个好男人！格罗比大树倒了。……」
+
+「一支老歌。我的奶妈唱过它。（约克郡古谣，大意：夜半时分孩子们啼哭，黄土下的母亲听见了。）……千万别容你的孩子，为你冲着好男人的尖嘴利舌啼哭。……一个好男人！格罗比大树倒了。……」
 
 他说：「握住我的手！」
 

@@ -16,7 +16,7 @@ This coolness seemed to me all very well in its proper season, but not at presen
 
 「眼下只怕无事可做。」他说。
 
-这份冷静，在我看来合平时自有它的好处，只是不合当下。
+这份冷静，在我看来在平时自有它的好处，只是不合当下。
 
 ===Original===
 “Yes, there is,” I said urgently. “We might get out of this house and look for some other refuge!”
@@ -126,7 +126,7 @@ Nothing will ever efface the memory of the scene that met my eyes. Tiel, Eileen,
 
 我锁上门，又缩了回去，准备焚毁文件；可我在炉火边站了一分钟又一分钟，始终没有脚步声逼近。我轻轻推开门再听，人声依旧。就这样，我磨蹭迟疑了一个多钟头。到这时，进攻多半已经发动，那悬心我再也承受不住，便不管不顾地下楼，大步穿过通道，推开了客厅的门。
 
-没有任何东西能磨掉我眼前那一幕的记忆。蒂尔、艾琳和阿兴顿坐在那里，两个男人人手一杯威士忌苏打，三个人的兴头都高得异乎寻常。是阿兴顿的脸和嗓音，骤然撕去了蒙在我眼前的帷幕。坐在那里的不是我先前来见的那个阴郁乖戾的家伙，而是快活水手的化身。他正举杯到唇边，我进门时听见这样一句——
+没有任何东西能磨掉我眼前那一幕的记忆。蒂尔、艾琳和阿兴顿坐在那里，两个男人人手一杯威士忌苏打，三个人的兴头都高得异乎寻常。是阿兴顿的脸和嗓音，骤然撕去了蒙在我眼前的帷幕。坐在那里的不是我先前见过的那个阴郁乖戾的家伙，而是快活水手的化身。他正举杯到唇边，我进门时听见这样一句——
 
 ===Original===
 “Here’s to you again, Robin!”

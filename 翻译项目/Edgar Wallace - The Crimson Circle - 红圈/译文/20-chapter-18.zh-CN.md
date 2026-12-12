@@ -130,8 +130,6 @@ He added a pious wish that Providence would deal hardly with him if he departed 
 
 “就这些，长官。钱我压根儿没见着。”
 
----
-
 ===Original===
 At seven o’clock, with a warrant in his pocket, and accompanied by two detectives, Inspector Parr made a call at the block of flats where Brabazon had his residence.
 

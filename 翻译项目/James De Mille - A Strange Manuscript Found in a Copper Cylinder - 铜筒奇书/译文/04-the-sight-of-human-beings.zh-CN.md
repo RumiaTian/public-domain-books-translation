@@ -120,7 +120,7 @@ The repast being finished, we both felt greatly strengthened and refreshed. Agne
 “More, old fellow, these good people give me to understand that there is another place better than this, and want me to go with them. Will you go?”
 
 ===Chinese===
-终于，一股喷香的气味在洞里漫了开来，一顿饭食在我们面前铺开。那是几只大禽，样子像鹅，却比我平生见过的最大的火鸡还要大一倍。滋味像野鹅，只是有点鱼腥气。可是在我们吃来已算美味——连年生嚼海豹肉的伙食，早叫我们见了任何别的吃食都要眼馋；况且这种禽肉，不管它是什么鸟，对任何一个饿汉都不会不受欢迎。显然，这些人的食粮便是各式各样的禽鸟。我们四下里望见的鸟皮，都带着羽毛风干，用来做衣裳、铺垫和饰物。
+终于，一股喷香的气味在洞里漫了开来，一顿饭食在我们面前铺开。那是几只大禽，样子像鹅，却比我平生见过的最大的火鸡还要大一倍。滋味像野鹅，只是有点鱼腥气。可是在我们吃来已算美味——连日生嚼海豹肉的伙食，早叫我们见了任何别的吃食都要眼馋；况且这种禽肉，不管它是什么鸟，对任何一个饿汉都不会不受欢迎。显然，这些人的食粮便是各式各样的禽鸟。我们四下里望见的鸟皮，都带着羽毛风干，用来做衣裳、铺垫和饰物。
 
 一顿饭吃完，我们两人都觉得气力大增，精神一爽。阿格纽继续与他新交的朋友们周旋；见我缩在一边不出声，他便说：
 
@@ -184,7 +184,7 @@ I could not begin hostilities, for I had to wait for Agnew; so I stood and looke
 While standing there looking, listening, waiting for Agnew, I noticed many things. Far away the volcanoes blazed, and the northern sky was red with a lurid light. There, too, higher up, the moon was shining overhead, the sky was gleaming with stars; and all over the heavens there shone the lustre of the Aurora Australis, brighter than any I had ever seen﻿—surpassing the moon and illuminating all. It lighted up the haggard faces of the devils around me, and it again seemed to me as though I had died and gone to the land of woe﻿—an iron land, a land of despair, with lurid fires all aglow and faces of fear.
 
 ===Chinese===
-阿格纽不在，我的处境便格外为难。若不是为着他，我早一冲而出，逃到艇上去了；可他既然不在，我便觉得非等不可；我虽恨不得插翅飞走，却不能不为他的缘故留下来。小艇像是一处安宁的港湾。我渴望再回到她那怀抱里，随波漂去，哪怕是漂向死亡。在这里，天地自然竟不如人心可怕；与其在这般恐怖中间苟活，倒不如溺死在水里、葬身礁石漩涡来得干净。这些人不像人类。我平生见过的最早贱、最低下的野蛮人，也没有他们这样可憎。一群猴子还要比他们可亲，一窝豺狼还没有他们可怖。他们的形貌是人形的讽刺画；他们是人类的最低一等；他们的言语是对语言的嘲弄；他们的面孔狰狞如魔，他们的殷勤是奸诈的假面；而其中最丑恶的，莫过于那操办人肉筵席的梦魇老妪。
+阿格纽不在，我的处境便格外为难。若不是为着他，我早一冲而出，逃到艇上去了；可他既然不在，我便觉得非等不可；我虽恨不得插翅飞走，却不能不为他的缘故留下来。小艇像是一处安宁的港湾。我渴望再回到她那怀抱里，随波漂去，哪怕是漂向死亡。在这里，天地自然竟不如人心可怕；与其在这般恐怖中间苟活，倒不如溺死在水里、葬身礁石漩涡来得干净。这些人不像人类。我平生见过的最卑贱、最低下的野蛮人，也没有他们这样可憎。一群猴子还要比他们可亲，一窝豺狼还没有他们可怖。他们的形貌是人形的讽刺画；他们是人类的最低一等；他们的言语是对语言的嘲弄；他们的面孔狰狞如魔，他们的殷勤是奸诈的假面；而其中最丑恶的，莫过于那操办人肉筵席的梦魇老妪。
 
 我不能先动干戈，因为我得等阿格纽；于是我站着观望了一阵，又走开几步。他们紧紧跟着，急切地说着话、打着手势，虽然还没有人碰我，也没有人吓唬我。听那口气，倒更像是在劝诱。走了几步我便站住了，他们把我团团围在中间。那席可怕的筵席，已明明白白道出了等着我们的是什么。他们好意接待我们、饱饭款待我们，只为把我们送上最可憎的死路。阿格纽凭着那疯狂的自信，正一步步把自己往绝路上送。他这是把自己全然交到一群魔鬼手里——这伙魔鬼不懂怜悯，与人性素不相识。同这样的魔怪交朋友，是万万办不到的；我认定，我们唯一的办法就是以恐怖服人——擒住他们，杀退他们，征服他们。可我仍旧不得不等他，他不在跟前，我不敢轻启干戈；于是我等着，任野蛮人围拢过来。他们只管看守着我，既不碰我，也不吓唬我。而这一晌工夫，那老妪始终忙个不停，一心张罗着她那席可怕的筵席。
 
@@ -240,7 +240,7 @@ I paused for a moment. Even though Agnew was dead, I could not bear to leave him
 But before I fled I turned in fury to wreak vengeance upon them for their crimes. Full of rage and despair, I discharged my remaining rifle-barrel into the midst of the crowd. Then I fled toward the boat. On the way I had a frightful thought that she might have been sent adrift; but, on approaching the place, I found her there just as I had left her. The savages, with their usual fearlessness, still pursued. For a moment I stood on the shore, with the grapple in my hand and the boat close by, and as they came near I discharged my pistol into the midst of them. Then I sprang into the boat; the swift current bore me away, and in a few minutes the crowd of pursuing demons disappeared from view.
 
 ===Chinese===
-我的处境，如今已真相毕露，一清二楚。他们把阿格纽诱开；他们袭击了他。他搏斗过，然后被制伏了。他曾竭力向我示警。他最后的话是叫我逃——快逃：是的，因为他深知，我冲进怒涛激流里去送死，也远比落得他的下场强。对他来说，如今再没有希望了。他完了，这是明摆着的。他若还活着，必会呼唤我；可他的声音早已沉寂多时。一切都完了；那颗高贵的心——曾在风暴的严威之下、在我们亡命航程的恐怖之中那样勇敢而乐观地撑持过来的心——竟被最早劣的匪徒永远止息了。
+我的处境，如今已真相毕露，一清二楚。他们把阿格纽诱开；他们袭击了他。他搏斗过，然后被制伏了。他曾竭力向我示警。他最后的话是叫我逃——快逃：是的，因为他深知，我冲进怒涛激流里去送死，也远比落得他的下场强。对他来说，如今再没有希望了。他完了，这是明摆着的。他若还活着，必会呼唤我；可他的声音早已沉寂多时。一切都完了；那颗高贵的心——曾在风暴的严威之下、在我们亡命航程的恐怖之中那样勇敢而乐观地撑持过来的心——竟被最卑劣的匪徒永远止息了。
 
 我怔了一怔。阿格纽纵然死了，我也不忍舍他而去，只觉得理该同他共命。野蛮人逼近了。他们一到，我再不迟疑。那样的命运太可怕了：我必须逃。
 

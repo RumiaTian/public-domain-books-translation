@@ -78,7 +78,7 @@ A look like one of those flashes from storms too far for thunder lit for one mom
 
 “米兰多拉，”他说，“你终究有一天是要嫁人的，如今你早已过了十五岁。世上常有这样的事：能嫁的时候不肯嫁，转眼便到了无人肯娶的年纪，从此做一辈子老姑娘。依你看，咱们那位邻居古尔瓦雷斯如何？有人说他还是个美男子呢。”
 
-一道目光倏然照亮了米兰多拉的双眼，恰似远得听不见雷声的暴风雨里闪出的一线电光。随即她又莞尔一笑。
+一道目光倏然照亮了米兰多拉的双眼，恰似远得听不见雷声的暴风雨里闪出的一线电光。随即她又莞尔一笑。“古尔瓦雷斯？”她问父亲。
 
 ===Original===
 “Yes,” he said. “He tends a little perhaps toward avarice,” for he thought he had seen the look in his daughter’s eyes, “but there are many worse sins than that, many worse, if it be a sin at all, which is by no means clear, but I will ask Father Joseph about that for you, I will ask him at once. For myself I believe it to be no sin, but a fault. But we shall ask, we shall ask.”

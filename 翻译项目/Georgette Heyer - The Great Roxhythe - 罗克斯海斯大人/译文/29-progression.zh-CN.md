@@ -24,8 +24,6 @@ Christopher sampled a pasty.
 
 “你叫我以为你家主人不是玩弄阴谋的人。”
 
----
-
 ===Original===
 
 It was a bold attack, but it failed.
@@ -50,8 +48,6 @@ Harcourt laughed long and low.
 
 “谎话我倒听得多了。你说的是哪一句？”
 
----
-
 ===Original===
 
 “That the King made a treaty with France some time back﻿—secretly.”
@@ -71,8 +67,6 @@ Harcourt laughed long and low.
 “可我亲爱的孩子，人家都说，我们同荷兰开战就为的是这个！”他的眼睛紧紧盯住克里斯托弗。
 
 “人们什么都敢说，”达特答道。这一答学罗克斯海斯的腔调，学得惟妙惟肖。
-
----
 
 ===Original===
 
@@ -98,8 +92,6 @@ It was impossible to look into his clear, honest eyes and to disbelieve his word
 
 望着那双清澈、老实的眼睛，谁也无法不信他的话。哈考特心里犯了嘀咕。
 
----
-
 ===Original===
 
 “I have heard it said also that Roxhythe worked the intrigue. You remember how often he was in Paris?”
@@ -119,8 +111,6 @@ It was impossible to look into his clear, honest eyes and to disbelieve his word
 “哦！那你是不信国王背着我们同法兰西结了盟？”
 
 “当然不信。那是野鸭吗？”
-
----
 
 ===Original===
 
@@ -146,8 +136,6 @@ Harcourt pushed the dish towards him. Christopher had a fine, healthy appetite.
 
 “天晓得。政治我一概不掺和。这你顶好去问沙夫茨伯里本人。听说他如今同你家主人过从甚密。”
 
----
-
 ===Original===
 
 Harcourt frowned.
@@ -167,8 +155,6 @@ Harcourt frowned.
 “我同他谈不上认识，”克里斯托弗说。他起劲地对那只野鸭发动了进攻。
 
 “可他那一套政策！一味的向宫廷摇尾乞怜。”
-
----
 
 ===Original===
 
@@ -194,8 +180,6 @@ Harcourt frowned.
 
 “我已经同你说过，不懂的事我不掺和。我对陛下的分寸有十二分的信心——如此而已。哈考特夫人近来可好？”
 
----
-
 ===Original===
 
 Harcourt gave it up, and Christopher promptly forgot the conversation.
@@ -220,8 +204,6 @@ She greeted him gaily. With her was Lady Crewe, and Christopher saw that Millice
 
 “哪里的话！”弗朗西丝答道。“见到你高兴还来不及呢，是不是，米莉森特？”
 
----
-
 ===Original===
 
 Lady Crewe assented. Christopher kissed both their hands, and sat down. For a short space he entertained them with snatches of gossip. Lady Crewe was palpably ill-at-ease and anxious to be gone. Before very long she rose, murmuring excuses.
@@ -237,8 +219,6 @@ Lady Frances took her hand.
 弗朗西丝夫人拉住她的手。
 
 “非走不可？好吧，我知道你事多，便不强留你了。克里斯，等我一下！”她同米莉森特一道出去了。
-
----
 
 ===Original===
 
@@ -268,8 +248,6 @@ When she returned, Christopher looked at her, one eyebrow raised inquiringly.
 
 “克鲁夫人和罗克斯海斯之间，是不是全完了？”
 
----
-
 ===Original===
 
 Fanny sat down beside him.
@@ -294,8 +272,6 @@ Fanny sat down beside him.
 
 “我向来就是这么看的。克鲁夫人气色坏得很。”
 
----
-
 ===Original===
 
 Frances tapped her fan against the table.
@@ -311,8 +287,6 @@ Frances tapped her fan against the table.
 “谁叫她嫁了个傻瓜丈夫！凭名誉起誓，克里斯，这个人我实在受不了！噢，我把整件事原原本本讲给你听！我知道你嘴严。三月里我办过一场舞会，你记得吧？喏，他们两位都在场。罗克斯海斯把米莉森特带进我的小客厅，据我打听来的消息，两人在那里起了场小小的风波。他发觉自己对她已只剩父亲般的心肠，我猜他也看出她太认真了，这么下去难得安生。平心而论，我想他当时原是一片好意。两人互道了珍重——或是诸如此类的痴话——那孩子哭得很伤心。罗克斯海斯这人魅力太盛。偏赶在那当口，做丈夫的闯了进来！你想想那副画面！罗克斯海斯把米莉森特送到我跟前，自己回头去应付亨利爵士。据他说，亨利爵士一门心思要决斗，可他偏不接这个茬，撇下那可怜人独自懊丧去了。想必他是极无礼的。打那以后，他便避开米莉森特，不与她来往。*Tant mieux.*——这样再好不过。若不是克鲁那套英雄做派——罗克斯海斯就这么个叫法——事情本来到此也就顺当了。他不肯把事情处置得圆通些，先是冲那孩子大发雷霆，随后又给她一副冷肩膀。两人几乎不交一语；各走各的路，也各自不痛快——而且不痛快得恰到好处。
 
 “我对亨利爵士说，他是个傻瓜——是啊，我胆子大不大？——我叫他带米莉森特走，好好待她。噢，他本可以把她赢回来的！可他倒好，把她带下乡去，听凭她在那里把心思熬煎成灰。如今她只道自己恨透了克鲁。我同那个人磨破了嘴皮，一无用处。说真的，他索性打发我别多管闲事。于是两人就这么各过各的。米莉森特一心痴念着罗克斯海斯，因为她要的是爱，而亨利对她似乎一点也没有。他们夫妇出入的宅门，处处都碰得见大卫，这伤口便一直敞着不合。”
-
----
 
 ===Original===
 
@@ -333,8 +307,6 @@ Frances tapped her fan against the table.
 “这个我倒没想到。不错，她气色不好，兴致也淡了，可她连朝罗克斯海斯那边望都不大望一眼。”
 
 “噢，她有她的骄傲！”弗朗西丝说。她轻轻叹了口气，默然片刻，随即带着回想的笑意莞尔一笑。
-
----
 
 ===Original===
 
@@ -364,8 +336,6 @@ Christopher shook his head.
 
 “正是他老人家。你说滑稽不滑稽？我跟他素昧平生，如今忽然登门来看我！”
 
----
-
 ===Original===
 
 “Perhaps he has long been an admirer,” said Christopher, twinkling.
@@ -390,8 +360,6 @@ Her lightening smile flashed out.
 
 “就算我知道，想来也不会告诉你，我的好孩子。”
 
----
-
 ===Original===
 
 “As I am aware that you do know, I take that as a very decided snub!”
@@ -411,8 +379,6 @@ Her lightening smile flashed out.
 “聪明人。”
 
 “我也这样想。这个丹比我不喜欢。”
-
----
 
 ===Original===
 
@@ -438,8 +404,6 @@ Her lightening smile flashed out.
 
 “什么把英格兰卖给法兰西的流言蜚语。眼下流行什么荒唐谣言，哈考特一概囫囵吞下，深信不疑。他那路人都是这个做派。”
 
----
-
 ===Original===
 
 “I don’t think that, Chris. Harcourt usually has grounds for his suspicions.”
@@ -460,8 +424,6 @@ Her lightening smile flashed out.
 
 “谈不上。他是我父亲的朋友，待我素来很好。近来我避开他，因为他一见了我，必要为我敬慕罗克斯海斯这件事哀叹连连。”
 
----
-
 ===Original===
 
 “I see. That regard is as strong as ever?”
@@ -477,8 +439,6 @@ Lady Frances said nothing.
 “深上百倍不止！”克里斯托弗热切地说。
 
 弗朗西丝夫人没有作声。
-
----
 
 ===Original===
 
@@ -504,8 +464,6 @@ Montgomery flung himself into a chair. His face was overcast.
 
 “他了结得非常干脆。”
 
----
-
 ===Original===
 
 “Oh? What has happened?”
@@ -530,8 +488,6 @@ Montgomery shrugged despairingly.
 
 蒙哥马利无可奈何地耸耸肩。
 
----
-
 ===Original===
 
 “It passes all bounds. We were all in a turmoil over this question of privilege﻿—Shaftesbury’s doing, of course. Had it to do with the Test, or had it not? The Houses were at one another’s throats; the King could do naught to settle the dispute. So he prorogued us. I tell you, Fanny, he’ll o’er-reach himself ere long. First we had Danby foisted upon us. By sheer force we made peace with Holland. That was February of last year. Did Charles recall the troops? No! He gives us shuffling answers. ’Tis my belief he is in French pay. There was dissension. Then Danby employs a little bribery, and all is quiet. The House turns against Lauderdale, as well it might. There was talk of impeachment. More bribery. No more talk of impeachment. Next we have the No-Popery cry, Danby heading it, the King﻿—ostensibly﻿—seconding.
@@ -547,8 +503,6 @@ She nodded.
 “接着又向上院递了一项法案——任何人若不宣布一切反抗国王权力的行为均为犯罪，若不发誓永不试图改动教会或国家的体制，便不得在两院任何一院占有席位，亦不得担任任何官职。说得漂亮，是不是？好哇，反对派起而辩论。于是他们又添上一条永久性议事规则：任何誓词，凡拒绝者将因此丧失上议院议席或表决权的，一概不得强加于人。沙夫茨伯里分明盘算这法案准能通过，那他怎么办？偏生去拿特权问题跟上院寻衅大吵。于是我们又闹了个天翻地覆。查理便把议会休会了。这真是丑闻，芬妮！”
 
 她点点头。
-
----
 
 ===Original===
 
@@ -574,8 +528,6 @@ He pulled down the corners of his mouth.
 
 “不算。”他沉默下来，闷闷地望着她。
 
----
-
 ===Original===
 
 “What of Scotland?” asked Frances at length.
@@ -596,8 +548,6 @@ He pulled down the corners of his mouth.
 
 “我们已经见识过了。依我看，除了哈利法克斯勋爵（Halifax），谁也信不得。”
 
----
-
 ===Original===
 
 “Oh, Halifax!” she laughed. “He’ll do naught because he cares not enough one way or the other. He hath the wit, though.”
@@ -613,8 +563,6 @@ He pulled down the corners of his mouth.
 “我对他评价极高。……今天都有谁来过？”
 
 “没什么要紧人。米莉森特，后来是克里斯·达特。”
-
----
 
 ===Original===
 
@@ -640,8 +588,6 @@ He pulled down the corners of his mouth.
 
 “这么说，罗克斯海斯在那方面并没掺和什么阴谋？”
 
----
-
 ===Original===
 
 “I do not say that.”
@@ -665,8 +611,6 @@ Montgomery was worried, but still unconvinced.
 “罗克斯海斯办事向来独来独往。我相信，70 年夫人来英格兰那一回，本是为路易来同查理谈判的。我也相信，罗克斯海斯就是国王的密使。”
 
 蒙哥马利心里发愁，却仍不肯信服。
-
----
 
 ===Original===
 
@@ -692,8 +636,6 @@ A servant came into the room, holding the door wide.
 
 “说曹操，曹操到……！”蒙哥马利咕哝道。他站起身来。
 
----
-
 ===Original===
 
 Roxhythe entered. He was dressed in shades of mauve and silver.
@@ -717,8 +659,6 @@ Lady Frances laughed at him.
 “那我这身衣裳可就不合时宜了，”他俯身吻着她的手答道。“蒙哥马利，你瞧着好生严肃啊。”
 
 “是啊。”贾斯珀强作笑容。“你可听说了最新的消息？”
-
----
 
 ===Original===
 
@@ -748,8 +688,6 @@ Lady Frances laughed at him.
 
 “全然不合。”
 
----
-
 ===Original===
 
 Roxhythe handed Lady Fanny to a seat, and sat down beside her.
@@ -774,8 +712,6 @@ Lady Frances looked quickly from one to the other.
 
 弗朗西丝夫人的目光急忙从这张脸移到那张脸。
 
----
-
 ===Original===
 
 “Why should I?” asked my lord blandly.
@@ -799,8 +735,6 @@ Fanny saw the colour rise to her husband’s cheeks. She gave a little gurgle of
 芬妮看见丈夫的双颊涨红了，不由得低低咯咯笑出声来。
 
 “这话够你受的吧，贾斯珀！现在咱们换个话题谈谈，二位不反对的话。”
-
----
 
 ===Original===
 

@@ -35,8 +35,8 @@ Where formal description leaves off, the biographies of our principal architects
 ===Chinese===
 《亨利·霍布森·理查森》（Henry Hobson Richardson）。斯凯勒·范·伦塞勒（Schuyler Van Rensselaer）夫人，波士顿：1888。
 《查尔斯·福伦·麦金》（Charles Follen McKim）。A. H. 格兰杰（A. H. Granger），波士顿：1913。
-《丹尼尔·H. 伯纳姆》（Daniel H. Burnham）。查尔斯·穆尔（Charles Moore），纽约：1921。
-《一个观念的自传》（The Autobiography of an Idea）。路易斯·H. 沙利文（Louis H. Sullivan），纽约：1924。
+《丹尼尔·H·伯纳姆》（Daniel H. Burnham）。查尔斯·穆尔（Charles Moore），纽约：1921。
+《一个观念的自传》（The Autobiography of an Idea）。路易斯·H·沙利文（Louis H. Sullivan），纽约：1924。
 
 ## IV Contemporary Work / 四 当代作品
 
@@ -60,5 +60,5 @@ As for modern books on architecture and esthetics, let me recommend a handful. A
 For the civic and sociological background of this study, consult Professor Patrick Geddes’s *Cities in Evolution*, London: 1915, likewise his *Principles of Sociology in Relation to Economics*. The latter can be obtained through Le Play House, 65 Belgrave Road, London, S. W. 1. The chapter on Westminster, by Mr. Victor Branford, in *Our Social Inheritance*, London: 1919, is a unique introduction to the direct study of social institutions and their architectural forms. The other volumes in *The Making of the Future* series, edited by Messrs. Geddes and Branford, should also have an important place on the student’s shelf.
 Light on our more immediate problems will be found in the files of the *Journal of the American Institute of Architects*. Note particularly Mr. F. L. Ackermann’s article on “Craftsmen﻿—Machines﻿—Speed﻿—Credit,” June, 1923, and Mr. Benton Mackaye’s article on the proposed Appalachian Trail. See, also, the Power number of the *Survey Graphic*. The report of the Committee on Community Planning of the American Institute of Architects (1924) should be read in connection with the last chapter: it treats in detail the difficulties that the architect confronts under our present economic and social order. See, likewise, Mr. Ebenezer Howard’s classic *Garden Cities of Tomorrow*.
 ===Chinese===
-关于本研究的市政与社会学背景，可参看帕特里克·格迪斯（Patrick Geddes）教授的《进化中的城市》（Cities in Evolution），伦敦：1915，以及他的《与经济学相关联的社会学原理》（Principles of Sociology in Relation to Economics）。后一书可向勒普莱学社（Le Play House）购得，地址为伦敦贝尔格雷夫路 65 号（65 Belgrave Road, London, S. W. 1）。维克托·布兰福德（Victor Branford）先生在《我们的社会遗产》（Our Social Inheritance，伦敦：1919）中所写的论威斯敏斯特的一章，是对社会制度及其建筑形态作直接研究的独一无二的入门向导。由格迪斯与布兰福德两位先生主编的《未来的缔造》（The Making of the Future）丛书的其他各卷，也应在学生的书架上占有一个重要位置。
+关于本研究的市政与社会学背景，可参看帕特里克·格迪斯（Patrick Geddes）教授的《进化中的城市》（Cities in Evolution），伦敦：1915，以及他的《与经济学相关联的社会学原理》（Principles of Sociology in Relation to Economics）。后一书可向勒·普莱学社（Le Play House）购得，地址为伦敦贝尔格雷夫路 65 号（65 Belgrave Road, London, S. W. 1）。维克托·布兰福德（Victor Branford）先生在《我们的社会遗产》（Our Social Inheritance，伦敦：1919）中所写的论威斯敏斯特的一章，是对社会制度及其建筑形态作直接研究的独一无二的入门向导。由格迪斯与布兰福德两位先生主编的《未来的缔造》（The Making of the Future）丛书的其他各卷，也应在学生的书架上占有一个重要位置。
 至于我们更切近的问题，可在《美国建筑师学会会刊》（Journal of the American Institute of Architects）的存档中觅得光亮。要特别留意 F. L. 阿克曼（F. L. Ackermann）先生 1923 年 6 月论「工匠——机器——速度——信贷」的文章，以及本顿·麦凯（Benton Mackaye）先生论拟议中的阿巴拉契亚山道（Appalachian Trail）的文章。另可参看《调查画报》（Survey Graphic）的「动力」专号。美国建筑师学会社区规划委员会的报告（1924）应与最后一章对照阅读：它详细讨论了建筑师在我们当前经济与社会秩序之下所面临的种种困难。同样，还请参看埃比尼泽·霍华德（Ebenezer Howard）先生的经典《明日的田园城市》（Garden Cities of Tomorrow）。

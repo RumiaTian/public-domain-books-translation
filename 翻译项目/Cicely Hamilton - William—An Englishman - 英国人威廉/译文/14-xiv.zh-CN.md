@@ -8,7 +8,8 @@ He pressed the bell as he had been told to do when he woke; and with the coffee 
 Later, when he had returned to the hotel and changed into his new black suit, a wild fit of useless rage came over him—and alone in his third-floor bedroom he cursed the devils who had killed his wife, the devils who had made the war. Under his breath, lest he should be heard in the corridor, he called down the vengeance of God on their evil heads, breaking inevitably, as his own store of invective gave out into lyrical reminiscence of that Biblical lore with which his mother had imbued him through Sunday after Sunday of his childhood; believing in the God whose existence he had usually ignored (and often doubted) because of his need of an avenger and a present help in his trouble. In that moment the God whom he sought—and it may be found—was the Lord God of Hosts, the Mighty One of Israel, Who was wont to strike the wicked and spare not; and the desire of his shaken and rebellious soul was even as the desire of him who sang out his hatred by the alien waters of Babylon. The hotel chambermaid put an end to his whispered prayer and anathema by tapping on the door to inform him that lunch was waiting on the table.
 
 ===Chinese===
-伊迪丝·海恩斯在巴黎熟门熟路；出租汽车把她和她的同伴卸在一条僻静小街上的一家小旅馆——那是她在往事不那么纷繁紧张的年月里住过的，因此老板娘被请求收留两位一身尘土、邋遢到家的深夜来客时，怀着的是怜悯而非轻蔑。威廉在坐下吃饭之前，换下了身上的破衣裳，改穿旅馆一个不在家的儿子的套装——动员头一天那儿子就被征召走了；尽管哀痛的钝痛与昏沉仍压着他，当他在热水里洗净了身子，他还是尝到了几分身体舒坦的福分。自格丽泽尔达死前那一夜起，他就不曾真正睡过；此刻睡意像一片沉重的乌云压了下来，虽然饥饿同样难忍，晚饭吃到一半他就几乎睁不开眼了。第二天早晨醒来，已近正午——他足足睡过了一昼夜还多。
+
+伊迪丝·海恩斯在巴黎熟门熟路；出租汽车把她和她的同伴卸在一条僻静小街上的一家小旅馆——那是她在往事不那么纷繁紧张的年月里住过的，因此老板娘被请求收留两位一身尘土、邋遢到家的深夜来客时，怀着的是怜悯而非轻蔑。威廉在坐下吃饭之前，换下了身上的破衣裳，改穿旅馆一个不在家的儿子的套装——动员头一天那儿子就被征召走了；尽管哀痛的钝痛与昏沉仍压着他，当他在热水里洗净了身子，他还是尝到了几分身体舒坦的福分。自格丽泽尔达死前那一夜起，他就不曾真正睡过；此刻睡意像一片沉重的乌云压了下来，虽然饥饿同样难忍，晚饭吃到一半他就几乎睁不开眼了。第二天早晨醒来，已近正午——他足足睡了十二个钟头还多。
 
 他按吩咐在醒来时按了铃；应铃而来的咖啡和小圆面包之外，还有他那位保护人的一封铅笔短信。她出门寻她的亲戚去了，还要打听从巴黎去伦敦的旅程的时间和走法；信上说，她也许要好几个钟头才回旅馆，但装信的信封里还妥帖地附了一笔借款，供这位旅伴添置行头的急用。若不是这个提醒，他几乎想不起自己的行头需要更新；这些漫长的日子里，他太习惯于被人吩咐、指引、驱赶，已经失去了支配自己行动的习惯。此刻，他吃了早饭，重新穿上老板娘那位不在家的儿子的套装，又由老板娘亲自指点，到哪儿去理发刮脸、到哪家能说英语的服装店置办东西。他去了，机械地买了东西，拎着一包黑色的新套装回到旅馆。走在巴黎街上，买着付着、说着些无关紧要的话，他觉得失去她的感觉、对格丽泽尔达的渴念，竟比她死后最初几个钟头还要强烈。同文明、同常态的接触使这感觉愈发锋利；格丽泽尔达所属的那个日常世界的声与色，使它愈发锋利。在她死去的那个陌生的法国村子里，她是格格不入的；在拥挤棚车的苦难与龌龊里，她也是格格不入的；可在这里，生活处处看似如常，街道同英国的街道足够相像——在乡野的孤寂与流血的野蛮之后，竟生出一种亲爱故土的错觉：在这里，她本该挽着他的手臂同行。在这里，她本会谈笑，本会在橱窗前驻足流连、讨价还价……而没有她的岁月，以它致命的「再也不」迎面压来，他独自走着自己的路。
 
@@ -50,7 +51,8 @@ It was well past midnight when they slid into Folkestone Harbour where again the
 "It seems the only thing to do," he said. "You can't sit down and let it go on; when you've seen what I've seen, you've got to do what you can. And they want men—they're asking for them. The papers say they want all the men they can get … it's got to be stopped—that devilry—somehow or another … and there doesn't seem any other way …"
 
 ===Chinese===
-鲁昂（Rouen）让他们等了一两个钟头，在迪耶普港的渡船上又白白停了许久；因此他们滑出英吉利海峡、转向西北朝福克斯通驶去时，已近日落。这天风平浪静，透着盛夏的静谧，同一个月前的那一天一模一样——那一天，威廉和他的小新娘从多佛尔启航，两张躺椅并排放着，以为没人看见的时候就碰一碰手。想起一个月前那另一道白色峭壁在自己身后渐渐淡去，威廉的心向上帝发出了控诉。
+
+鲁昂（Rouen）让他们等了一两个钟头，在迪耶普港的渡船上又白白停了许久；因此他们滑入英吉利海峡、转向西北朝福克斯通驶去时，已近日落。这天风平浪静，透着盛夏的静谧，同一个月前的那一天一模一样——那一天，威廉和他的小新娘从多佛尔启航，两张躺椅并排放着，以为没人看见的时候就碰一碰手。想起一个月前那另一道白色峭壁在自己身后渐渐淡去，威廉的心向上帝发出了控诉。
 
 驶进福克斯通港时已过午夜，那里又是一番漫长的耽搁；耽搁得如此之久，火车驶离码头时，法国那边的天已经红了。正是在去查令十字（Charing Cross）这两个小时的旅程中，威廉第一次向朋友说出他要从军的打算；车厢里并非只有他们两人，但火车一离开福克斯通，其他乘客便都打起了盹，实际上他和伊迪丝·海恩斯等于单独相处。她听了这个宣布很吃惊，或许比她该有的吃惊更甚——倒不全是由于他先前的立场，而是因为他的相貌和做派全然不像军人。战前的英国士兵是一个类型，一个自成一类的人；威廉·塔利同这个类型和这一类人相去甚远，她简直无法把他这张本质上是平民的脸，安放进一个卡其布领子和一顶军帽之间。她的惊讶想必露在了神色里，因为他开始结结巴巴地解释起来。
 

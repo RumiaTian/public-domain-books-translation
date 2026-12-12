@@ -88,7 +88,7 @@ On the way French made him draw a sketch map of the position of Earlswood, and o
 Cheyne followed French as he hurried up to the door and gave a thundering knock. There was no answer, and walking round the house, the two men examined the windows. These being all fastened, French turned his attention to the back door, and after two or three minutes’ work with a bunch of skeleton keys the bolt shot back, and followed by Cheyne and two of his men, he entered the house.
 
 ===Chinese===
-弗伦奇抢步上前，把门敲得震天响，切恩跟在后面。无人应门，两人便绕宅一周，逐扇查看窗户。窗户全都闩得严严实实，弗伦奇便转而去对付后门；拿一串万能钥匙摆弄了两三分钟，门闩一弹，开了；他带着切恩和两名手下了宅子。
+弗伦奇抢步上前，把门敲得震天响，切恩跟在后面。无人应门，两人便绕宅一周，逐扇查看窗户。窗户全都闩得严严实实，弗伦奇便转而去对付后门；拿一串万能钥匙摆弄了两三分钟，门闩一弹，开了；他带着切恩和两名手下进了宅子。
 
 ===Original===
 A short search revealed the fact that the birds had flown, hurriedly, it seemed, as everything had been left exactly as during Cheyne’s visit. On the table in the sitting room stood the glasses from which they had drunk their whisky, the box of cigars lay open beside them and the chairs were still drawn up to the table. But there was no sign of Sime or Dangle, and a hurried look round revealed no clue to their whereabouts.
@@ -100,7 +100,7 @@ A short search revealed the fact that the birds had flown, hurriedly, it seemed,
 “I feared as much,” French commented, as he sent a constable to call in the men who were surrounding the house, “but we have still two strings to our bow.” He turned to the others, and rapidly gave his orders. “You, Hinckston and Tucker, remain here and arrest anyone who enters this house. Simmons, go to Locke Street, off Southampton Row, and find Speedwell, of Horton & Lavender’s Detective Agency. You know him, don’t you? Well, find him and tell him this affair has developed into attempted murder and abduction, and ask him can he give any information to the Yard. Tell him I’m in charge. The rest of you come with me to﻿—what did Speedwell give you as Sime’s address, Mr. Cheyne?﻿ ﻿… All right, I have it here﻿—to 12 Colton Street, Putney. We shall carry out the same plan there, surround the house, and then enter and search it. All got that? Come along, Mr. Cheyne.”
 
 ===Chinese===
-“不出我所料。”弗伦奇一面派一名警士去把围宅的手下召回来，一面评道，“不过我们弓上还有两根弦。”他转向其余众人，利落地发号施令。“你，辛克斯顿（Hinckston）和塔克（Tucker），留在这儿守着这座宅子，谁进来就逮捕谁。西蒙斯（Simmons），去南安普敦街（Southampton Row）旁的洛克街（Locke Street），找霍顿-拉文德私家侦探社的斯皮德韦尔。你认得他，对不对？好，找到他，告诉他这桩事已经演变成谋杀未遂加绑架，问问他能不能向苏格兰场提供些情况。告诉他此案由我主办。其余的跟我去——切恩先生，斯皮德韦尔报给你的赛姆的地址是什么来着？……好，我这儿记着呢——去帕特尼科尔顿街12号。到了那边照方抓药：先围宅，再进屋搜查。都记下了？走吧，切恩先生。”
+“不出我所料。”弗伦奇一面派一名警员去把围宅的手下召回来，一面评道，“不过我们弓上还有两根弦。”他转向其余众人，利落地发号施令。“你，辛克斯顿（Hinckston）和塔克（Tucker），留在这儿守着这座宅子，谁进来就逮捕谁。西蒙斯（Simmons），去南安普敦街（Southampton Row）旁的洛克街（Locke Street），找霍顿-拉文德私家侦探社的斯皮德韦尔。你认得他，对不对？好，找到他，告诉他这桩事已经演变成谋杀未遂加绑架，问问他能不能向苏格兰场提供些情况。告诉他此案由我主办。其余的跟我去——切恩先生，斯皮德韦尔报给你的赛姆的地址是什么来着？……好，我这儿记着呢——去帕特尼科尔顿街12号。到了那边照方抓药：先围宅，再进屋搜查。都记下了？走吧，切恩先生。”
 
 ===Original===
 They hurried back to the cars and were soon running﻿—somewhat over the legal speed﻿—back to town. French, though he had shown energy enough at Earlswood, was willing to chat now in a pleasant, leisurely way, though he continued to interlard his remarks with questions on the details of Cheyne’s story. Then he took over the tracing, and examined it curiously. “I’ll have a go at this later,” he said, as he put it in his pocket, “but I can scarcely believe they would have given you the genuine article.”

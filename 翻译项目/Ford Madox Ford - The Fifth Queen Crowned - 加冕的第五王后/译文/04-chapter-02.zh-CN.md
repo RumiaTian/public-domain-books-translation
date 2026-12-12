@@ -1,4 +1,4 @@
-### II
+### II / 第二章
 
 ===Original===
 It was almost within earshot of these two men in their dim cell that the Queen walked from the sunlight into shadow and out again. This great terrace looked to the north and west, and, from the little hillock, dominating miles of gently rising ground, she had a great view over rolling and very green country. The original builders of the Castle of Pontefract had meant this terrace to be flagged with stone: but the work had never been carried so far forward. There was only a path of stone along the bowshot and a half of stone balustrade; the rest had once been gravel, but the grass had grown over it; that had been scythed, and nearly the whole space was covered with many carpets of blue and red and other very bright colours. In the left corner when you faced inwards there was a great pavilion of black cloth, embroidered very closely with gold and held up by ropes of red and white. Though forty people could sit in it round the table, it appeared very small, the walls of the castle towered up so high. They towered up so high, so square, and so straight that from the terrace below you could hardly hear the flutter of the huge banner of St. George, all red and white against the blue sky, though sometimes in a gust it cracked like a huge whip, and its shadow, where it fell upon the terrace, was sufficient to cover four men.
@@ -22,13 +22,12 @@ They looked out, over the tops of the elm trees that grew right up against the t
 “Ah,” she said, “whilst his Grace rides north to meet the King’s Scots I will ride east and west and south each day.”
 
 ===Chinese===
+
 进驻城堡的四天里，国王与王后极爱坐在此处，自南国长途鞍马而来，正好在此歇息。因为亨利乐于让目光栖息于这片属于他的国土的壮阔景象之上，什么也不想；而凯瑟琳·霍华德乐于想的是：如今执掌这片土地的是她，而且不久她便要改换它的容颜。
 
 两人凭眺，视线越过紧贴露台墙根生长的榆树梢；然而这片土地本身太绿了，田野间屋舍太稀。一道道树篱之间除了羊便空无一人：纵目所及的广阔天地里，只有一座教堂尖塔；处处有树丛矗立，仿佛荫蔽着农庄宅院——而那些宅院几乎总已在枝叶之下倾颓。一道山脊上，望得见一座没了屋顶的修道院的长墙。然而任凭眼力再尖，也见不着人影，唯有偶尔一个牧人拄着曲柄杖。全然没有耕地。时有顶盔贯甲的队伍驰近城堡，或自城堡驰离。有一回，她望见堡楼内院的庭院里挤满了牛，哞哞地叫得不安。但她后来得知，这些牛是北境枢密院的人马从盗牛贼手里夺来的。它们注定要在她驻跸期间充作城堡的供应——横竖是充公之物，无论是苏格兰的还是英格兰的。
 
 「啊，」她说，「陛下北上去会苏格兰国王的日子，我便每日向东、向西、向南巡游。」
-
----
 
 ===Original===
 At that moment, whilst the King had left Cranmer and his spy and, to regain his composure, was walking up and down in her chamber, she was standing beside the Duke of Norfolk about midway between the end of the terrace and the little green pavilion.
@@ -122,6 +121,7 @@ And, because she was lonely, with only Lady Rochford, who was foolish, and this 
 Katharine imagined then that it was some new flame of the Magister Udal’s that was troubling the girl, and this troubled her too, for she did not like that her maids should be played with by men, and she loved Margot for her past loyalties, readiness, and companionship.
 
 ===Chinese===
+
 「是，」玛戈当时说，「您是王后：您想做什么便做什么。做王后是好事。可我们这些踩在脚下的泥土，连一件事也做不成。」
 
 而她终究孤寂，身边除了愚蠢的罗奇福德夫人，便只有这姑娘可以说话，于是眼见这姑娘变得这般滞钝阴沉，王后深感伤心。当时正梳着发，她只答了一句——
@@ -131,8 +131,6 @@ Katharine imagined then that it was some new flame of the Magister Udal’s that
 「哦，您那拉丁文，」玛戈当时说，「我但愿从没听过那声音，只守着干干净净的英文便好了。」
 
 凯瑟琳当时猜想，搅扰这姑娘的，是尤达尔先生的哪一段新欢；这教她也不安，因为她不愿自己的侍女被男人们玩弄，况且她爱玛戈——为她往日的忠心、爽利与相伴。
-
----
 
 ===Original===
 She came out of her thoughts to say to her uncle, remembering his speech about her hands—
@@ -216,7 +214,8 @@ She was not minded to listen to him.
 “Why, there has been no new wealth made in this realm,” she said; “it came from the Church. Consider what you have had of this Abbey of Risings that I speak of, because I knew it well as a child, and saw many times then, sparkling in that which held the blood of my Saviour, the jewel that is now in your cap.”
 
 ===Chinese===
-「我们霍华德家，以及一切同我们一样的人家，」她说，「侈谈要如何捍卫上帝的教会——终归不相宜——」
+
+「我们霍华德家，以及一切同我们一样的人家，」她说，「侈谈要如何捍卫天主的教会——终归不相宜——」
 
 「我不过是个使剑之人，」他说，「给我那个——」
 
@@ -240,13 +239,14 @@ Norfolk burst into a sudden speech—
 Norfolk looked at the square toes of his shoes for a long time.
 
 ===Chinese===
+
 巡察专员到过、修士被逐之后，里辛修道院便落到了诺福克公爵手里。他的人剥下屋顶的铅皮，起走窗上的玻璃，连地上的铺砖都掀了去。这座小小的修道院，不过是大小不一、尽归公爵的许多座中的一座；所以说，正是通过他，霍华德家才成了豪富之族，这话再真不过。
 
 诺福克突然迸出话来——
 
 「我持有这些，不过代为保管，」他说，「我随时可以归还。」
 
-「哦，那便很好，」凯瑟琳说，「我且盼着您不久便蒙受感召，向你的上帝交还这一切。」
+「哦，那便很好，」凯瑟琳说，「我且盼着您不久便蒙受感召，向你的天主交还这一切。」
 
 诺福克久久望着自己鞋子的方头。
 
@@ -276,11 +276,12 @@ She broke in again upon his slow meditations—
 “Sir,” she said, “this is a very pitiful thing! Privy Seal that is dead and done with worked with a very great cunning. Well he knew that for most men the heart resideth in the pocket. Therefore, though ye said all that he rode this land with a bridle of iron, he was very careful to stop all your mouths alike with pieces of gold. It was not only to his friends that he gave what had been taken from God, but he was very careful that much also should fall into the greedy mouths of those that cried out. If he had not done this, do you think that he would have remained so long above the earth that he made weary? No. But since he made all rich alike with this plunder, so there was no man, either Catholic or Lutheran, very anxious to have him away. And, now that he is dead he worketh still. For who among you lords that do call yourselves sons of the Church, but holdeth of the Church’s goods? Oh, bethink you! bethink you! The moment is at hand when ye may work restoration. See that ye do it willingly and with good hearts, smoothing and making plain the way by which the bruised feet of our Saviour shall come across this, His land.”
 
 ===Chinese===
+
 「是，」凯瑟琳答道，「会有许许多多人陷于困窘，成百上千的人大为恼恨。」
 
 她再度打断他迟缓的沉思——
 
-「爵爷，」她说，「这是顶可怜见的事！那位已死已了的御玺大臣，行事有绝大的狡黠。他深知，对大多数人而言，心是居于钱袋之中的。所以，尽管汝等众口一词，说他以铁缰驾驭这片国土，他却万分小心，用金块把你们众人的嘴一律堵住。从上帝那里夺来的东西，他不仅分给他的朋友，还格外留神，教大宗的财物也落进那些高声叫嚷者的贪婪之口。倘若没有这一手，你想他能在自己搅得困乏的人间存身这么久么？断乎不能。只因他用这掠获教人人一律致富，便无论旧教徒还是路德派，谁也不急于去他而后快。而如今他虽已死，其道犹行。因为你们这些自称教会之子的勋贵，又有哪一个不占着教会的产业？啊，深思吧！深思吧！时候就在眼前，汝等正可行归还之工。务要甘心情愿、怀着一副好心肠去做，将那道路铺平修直——好教我们救主带伤的双足，得以走过这属于祂的土地。」
+「爵爷，」她说，「这是顶可怜见的事！那位已死已了的御玺大臣，行事有绝大的狡黠。他深知，对大多数人而言，心是居于钱袋之中的。所以，尽管汝等众口一词，说他以铁缰驾驭这片国土，他却万分小心，用金块把你们众人的嘴一律堵住。从天主那里夺来的东西，他不仅分给他的朋友，还格外留神，教大宗的财物也落进那些高声叫嚷者的贪婪之口。倘若没有这一手，你想他能在自己搅得困乏的人间存身这么久么？断乎不能。只因他用这掠获教人人一律致富，便无论旧教徒还是路德派，谁也不急于去他而后快。而如今他虽已死，其道犹行。因为你们这些自称教会之子的勋贵，又有哪一个不占着教会的产业？啊，深思吧！深思吧！时候就在眼前，汝等正可行归还之工。务要甘心情愿、怀着一副好心肠去做，将那道路铺平修直——好教我们救主带伤的双足，得以走过这属于祂的土地。」
 
 ===Original===
 Norfolk kept his eyes upon the ground.
@@ -308,9 +309,10 @@ He did what he could to conceal his wincing, and her voice changed its tone.
 She stretched out towards him the hand that he had kissed. The tail of her coif fell almost to her feet; her body in the fresh sunlight was all cased in purple velvet, only the lawn of her undershirt showed, white and tremulous at her wrists and her neck; and, fair and contrasted with the gold of her hair, her face came out of its abstraction, to take on a pitiful and mournful earnestness.
 
 ===Chinese===
+
 他竭力掩饰面上的畏缩，而她的声调转了。
 
-「爵爷，」她说，语气恳切而近乎哀求，「有许多人向你问计，因为我确知，你与温彻斯特主教大人在引领着此国中信奉旧教的勋贵们。我也深知，你与温彻斯特主教大人、与这些旧教勋贵，是要我做你们的傀儡，照你们的意旨行事——把落入新教徒之手、或落入你们厌憎之人手中的产业归还教会。但这断然不行：我的进位既不缘于你，亦不缘于我自身的经营，而唯独出于上帝，故我所欠的忠忱，也唯独向上帝奉上。」
+「爵爷，」她说，语气恳切而近乎哀求，「有许多人向你问计，因为我确知，你与温彻斯特主教大人在引领着此国中信奉旧教的勋贵们。我也深知，你与温彻斯特主教大人、与这些旧教勋贵，是要我做你们的傀儡，照你们的意旨行事——把落入新教徒之手、或落入你们厌憎之人手中的产业归还教会。但这断然不行：我的进位既不缘于你，亦不缘于我自身的经营，而唯独出于天主，故我所欠的忠忱，也唯独向天主奉上。」
 
 她朝他伸出那只被他吻过的手。头巾的垂带几乎直落脚边；清新明澈的日光里，她的身躯通体裹在紫色天鹅绒中，只有内衫的细麻纱在腕间与颈际露出，白得微微颤动；衬着一头金发之明媚，那张脸从出神中回转，带上一种哀婉而悲戚的诚挚。
 
@@ -318,4 +320,5 @@ She stretched out towards him the hand that he had kissed. The tail of her coif 
 “Sir,” she said, “if you shall speak for God in the councils that you will hold, believe that your rewards shall be very great. I think that you have been a man of a very troubled mind, for you have thought only or mostly of the affairs of this world. But do now this one good stroke for God His piteous sake, and such a peace shall descend upon you as you have never yet known. You shall have no more griefs; you shall have no more fears. And that is better than the jewels of chalices, and than much lead from the roofs of abbeys. Speak you thus in these councils that you shall hold, give you such advice to them that come to you seeking it, and this I promise you—for it is too little a thing to promise you the love of a Queen and a King’s favour, though that too ye shall not lack—but this I promise you, that there shall descend upon your heart that most blessed miracle and precious wealth, the peace of God.”
 
 ===Chinese===
-「爵爷，」她说，「若你在将主持的会议上为上帝发言，请相信你的报偿必极其丰厚。我想你素来是个心绪烦乱的人，因为你所思所虑，只在此世、或多半在此世的事务上。但如今看在上帝悲悯的份上，为祂做成这一桩善举，便会有一种你从未识得的安宁降临于你。你将不再有忧伤；你将不再有恐惧。这比圣杯上的宝石、比修道院屋顶的大宗铅皮都要贵重。你在将主持的会议里这样陈说，向那些来向你求教的人这样进言——这个我应许你——因为应许你一位王后的爱恋与一位国王的恩眷，未免太微末了，虽然那些你也决不会缺少——但我应许你这个：必有一种至福的奇迹、极宝贵的财富，降临于你的心——那便是上帝的平安。」
+
+「爵爷，」她说，「若你在将主持的会议上为天主发言，请相信你的报偿必极其丰厚。我想你素来是个心绪烦乱的人，因为你所思所虑，只在此世、或多半在此世的事务上。但如今看在天主悲悯的份上，为祂做成这一桩善举，便会有一种你从未识得的安宁降临于你。你将不再有忧伤；你将不再有恐惧。这比圣杯上的宝石、比修道院屋顶的大宗铅皮都要贵重。你在将主持的会议里这样陈说，向那些来向你求教的人这样进言——这个我应许你——因为应许你一位王后的爱恋与一位国王的恩眷，未免太微末了，虽然那些你也决不会缺少——但我应许你这个：必有一种至福的奇迹、极宝贵的财富，降临于你的心——那便是天主的平安。」

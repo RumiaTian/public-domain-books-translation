@@ -28,7 +28,8 @@ The loftiest peak is about three thousand feet above the sea, but on account of 
 As a consequence of the recoil of the rollers from the shore we found that, as we got nearer in, the ocean swell under us increased in height, and rose and fell in an uneasy confused fashion. The breakers were dashing up the cliffs with an ominous roar, showing us that, in all probability, landing would be out of the question for the present.
 
 ===Chinese===
-由于浪涛拍岸后反卷回来，我们发现越往里驶，脚下的洋涌越高，起伏动荡，紊乱不宁。碎浪带着不祥的怒吼冲上峭壁，这情形告诉我们：眼下滑岸多半是想也别想。
+
+由于浪涛拍岸后反卷回来，我们发现越往里驶，脚下的洋涌越高，起伏动荡，紊乱不宁。碎浪带着不祥的怒吼冲上峭壁，这情形告诉我们：眼下登岸多半是想也别想。
 
 ===Original===
 We passed North Point and opened out Northwest Bay. At the farther end of the bay we saw before us the Monument, or Ninepin, as it is called on the charts—a stupendous pinnacle of basaltic rock 850 feet in height, which rises from the edge of the surf, and is detached from the main cliffs.
@@ -46,7 +47,8 @@ The scenery was indescribably savage and grand, and its effect was heightened by
 My companions had expected, from what I had told them, to find this islet a strange, uncanny place, barren, torn by volcanic action and generally forbidding, and now they gazed at the shore with amazement, and confessed that my description of its scenery was anything but exaggerated. It would be impossible to convey in words a just idea of the mystery of Trinidad. The very colouring seems unearthly—in places dismal black, and in others the fire-consumed crags are of strange metallic hues, vermilion red and copper yellow. When one lands on its shores this uncanny impression is enhanced. It bears all the appearance of being an accursed spot, whereupon no creatures can live, save the hideous land-crabs and foul and cruel seabirds.
 
 ===Chinese===
-同伴们听我讲过，早料到这小岛是个古怪阴森的去处：荒瘠贫瘠，被火山作用撕扯得支离破碎，总之一派拒人千里的模样。此刻他们望着海岸，个个惊叹不已，承认我对景色的描述丝毫没有夸张。特林达迪的神秘，任凭怎样的文字也难以传达得恰如其分。单是那着色便恍非人间——有的地方一片死黑，有的地方烈火噬过的峰岩泛着奇异的金属色泽，朱红与铜黄。一旦踏上它的海岸，这种阴森之感愈发强烈。这里处处显出一副遭天谴的模样，除了丑陋的陆蟹和污秽凶残的海鸟，什么生灵也活不成。
+
+同伴们听我讲过，早料到这小岛是个古怪阴森的去处：荒凉贫瘠，被火山作用撕扯得支离破碎，总之一派拒人千里的模样。此刻他们望着海岸，个个惊叹不已，承认我对景色的描述丝毫没有夸张。特林达迪的神秘，任凭怎样的文字也难以传达得恰如其分。单是那着色便恍非人间——有的地方一片死黑，有的地方烈火噬过的峰岩泛着奇异的金属色泽，朱红与铜黄。一旦踏上它的海岸，这种阴森之感愈发强烈。这里处处显出一副遭天谴的模样，除了丑陋的陆蟹和污秽凶残的海鸟，什么生灵也活不成。
 
 ===Original===
 We were now coasting under the lee of the island and our progress was but slow, for the high mountains intercepted the wind from us, and we were often becalmed on the oily swell under the hottest sun we had yet experienced. Occasionally a violent squall, but of short duration, would sweep down on us from some ravine and help us along. What wind there was between the squalls came from every point of the compass in turns, and we were constantly taken aback.
@@ -88,7 +90,8 @@ But I knew where the safe landing-place was, and soon recognised it again, thoug
 Looking from our anchorage we could see the coast as far as West Point on one side of us, with the head of the Ninepin just visible above the cape; and on the other side as far as the promontory of basaltic columns which forms the western extremity of West Bay, and which I named the Ness.
 
 ===Chinese===
-从锚位望去，一侧的海岸一直看到西角，「九柱石」的顶端刚刚露出海角之上；另一侧则看到那道玄武岩石柱构成的海岬为止——它是西湾的西端，我给它起名叫「内斯」（the Ness）。
+
+从锚位望去，一侧的海岸一直看到西角，「九柱石」的顶端刚刚露出海角之上；另一侧则看到那道玄武岩石柱构成的海岬为止——它是西湾的西端，我给它起名叫「内斯岬」（the Ness）。
 
 ===Original===
 As soon as the sails were stowed I went below with the doctor to talk over our immediate plans. It was now five in the evening, so it was too late to attempt a landing, even if the conditions were favourable, which they were not; for every now and again a sea would break over the pier, sending showers of spray high into the air.
@@ -208,4 +211,5 @@ The doctor volunteered to accompany me, and I decided to take him with me. It wa
 After I had made the above explanations to my companions assembled in the saloon, our sportsman, who had been listening attentively, remarked: "Skipper, you have given us plenty of reason for taking Cloete-Smith with you tomorrow and teaching him the roads; but you have omitted the most important reason of all. Let me inform you that you won't get us to do any work on shore on Sundays; so on every Sunday afternoon we will put on our best clothes and the doctor will have to take us over the pass to the pier, where we can do a sort of church-parade, and listen to the band. I suppose there will be a bar there, too, with Theodosius as barman presiding over the rum-barrel."
 
 ===Chinese===
-我向聚在舱厅里的同伴们作完上述解释之后，我们的渔猎好手一直在洗耳恭听，这时开言道：「船长，您讲了一大堆理由，说明明天为什么该带上克卢特-史密斯、教他认路；可您漏掉了最要紧的一条。让我告诉您吧：礼拜天您可别想叫我们在岸上干活；所以每个礼拜天下午，我们都要穿上最好的衣裳，让医生领我们过隘口去码头，在那里来一场教堂游行，再听听乐队演奏。我想那儿多半还该有个酒馆，由西奥多西乌斯（Theodosius）当掌柜，看管那桶朗姆酒。」
+
+我向聚在舱厅里的同伴们作完上述解释之后，我们的渔猎好手一直在洗耳恭听，这时开言道：「船长，您讲了一大堆理由，说明明天为什么该带上克卢特-史密斯、教他认路；可您漏掉了最要紧的一条。让我告诉您吧：礼拜天您可别想叫我们在岸上干活；所以每个礼拜天下午，我们都要穿上最好的衣裳，让医生领我们过隘口去码头，在那里来一场教堂游行，再听听乐队演奏。我想那儿多半还该有个酒馆，由西奥多修斯（Theodosius）当掌柜，看管那桶朗姆酒。」

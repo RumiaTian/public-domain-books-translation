@@ -18,13 +18,11 @@ There was a little break in her voice, and Miriam saw that she would have once m
 
 “我喜欢在这儿。”她哑着嗓子说，眼睛朝下，用两根发颤的手指撑在门厅桌上稳住自己。她正在抵挡一股绝望的啃噬——重新听见北伦敦电车叮叮当当、橐橐的声响时，那绝望曾让她疼得发呕。对珀恩小姐这股强烈的自豪感，正把它压下去。“我太高兴了，亲爱的。”珀恩小姐用发颤的、喜洋洋的假嗓应道。“喜欢的得不到，就得喜欢得到的。”米丽亚姆一遍又一遍对自己说，拖着沉重的脚步爬上四段楼梯。
 
----
-
 ===Original===
 A candle was already burning in the empty bedroom. “I’m back. I’m back. It’s all over,” she gasped as she shut the door. “And a jolly good thing too. This is my place. I can keep myself here and cost nothing and not interfere with anybody. It’s just as if I’d never been away. It’ll always be like that now. Short holidays, gone in a minute, and then the long term. Getting out of touch with everything, things happening, knowing nothing about them, going home like a visitor, and people talking to you about things that are only theirs, now and not wanting to hear about yours﻿ ﻿… not about the little real everyday things that give you an idea of anything but only the startling things that are not important. You have to think of them though to make people interested﻿—awful, awful, awful, really only putting people further away afterwards when you’ve told the thing and their interest dies down and you can’t think of anything else to say. ‘Miss Perne’s hair is *perfectly* black﻿—as black as coal, and she’s the eldest, just *fancy*.’ Then everybody looks up. ‘My room’s downstairs, the room where I teach, is in the basement. Directly breakfast is over﻿—’
 
 ===Chinese===
-空卧室里已经点起了一支蜡烛。“我回来了。我回来了。都结束了。”她关上门，喘着气说。“而且是大好事。这儿是我的地方。我在这儿养活自己，不花谁的钱，也不打扰谁。就好像我从来没离开过。往后永远都会这样了。短短的假期，一眨眼就完，然后是漫长的学期。同一切脱了节，事情在发生，你一概不知，回家像个客人，人们同你谈的又只是他们自己的事，如今还不想听你讲你的……不讲那些让你对任何东西有点概念的、真实的日常小事，只讲那些耸人听闻、其实无关紧要的事。可你还是得想出几件来，好让人家感兴趣——可怕，可怕，可怕，其实讲完之后只会把人推得更远，他们的兴头一冷，你又想不出别的可说了。“珀恩小姐的头发*乌黑*乌黑的——黑得像煤，她是大姐，你说*怪不怪*。”于是人人都抬起头来看。“我的房间在楼下，我教课的那间屋在地下室。早早饭一吃完——”
+空卧室里已经点起了一支蜡烛。“我回来了。我回来了。都结束了。”她关上门，喘着气说。“而且是大好事。这儿是我的地方。我在这儿养活自己，不花谁的钱，也不打扰谁。就好像我从来没离开过。往后永远都会这样了。短短的假期，一眨眼就完，然后是漫长的学期。同一切脱了节，事情在发生，你一概不知，回家像个客人，人们同你谈的又只是他们自己的事，如今还不想听你讲你的……不讲那些让你对任何东西有点概念的、真实的日常小事，只讲那些耸人听闻、其实无关紧要的事。可你还是得想出几件来，好让人家感兴趣——可怕，可怕，可怕，其实讲完之后只会把人推得更远，他们的兴头一冷，你又想不出别的可说了。‘珀恩小姐的头发*乌黑*乌黑的——黑得像煤，她是大姐，你说*怪不怪*。’于是人人都抬起头来看。‘我的房间在楼下，我教课的那间屋在地下室。早饭一吃完——
 
 ===Original===
 “ ‘Basement? What a pity! Basement rooms are awfully bad,’ and by the time you have stopped them exclaiming and are just going to begin, you see that they are fidgetting and thinking about something else.”﻿ ﻿… Eve had listened a little; because she wanted to tell everything about her own place and had agreed that nobody really wanted to hear the details.﻿ ﻿… The landscapes from the windows of the big country house, all like pictures by Leader, the stables and laundry, a “laundry-maid” who was sixty-five, the eldest pupil with seven muslin dresses in the summer and being scolded because she swelled out after two helpings of meat and two of pie and cream, and the youngest almost square in her little covert coat and with a square face and large blue eyes and the puppies who went out in a boat in Weston-super-Mare and were seasick.﻿ ﻿… Eve did not seem to mind the family being common. Eve was changing. “They are so jolly and strong. They enjoy life. They’re like other people.”﻿ ﻿… “D’you think that’s jolly? Would you like to be like that﻿—like other people?” “Rather. I mean to be.” “Do?” “Of course it can’t be done all at once. But it’s good for me to be there. It’s awfully jolly to be in a house with no worry about money and plenty of jolly food. Mrs. Green is so strong and clever. She can do anything. She’s good for me, she keeps me going.” “Would you like to be like her?” “Of course. They’re all so jolly﻿—even when they’re old. Her sister’s forty and she’s still pretty; not given up hope a bit.” “*Eve!*”
@@ -42,8 +40,6 @@ Two newly purchased lengths of spotted net veiling were lying at the top of her 
 
 两条新买的有小点子的网眼面纱，半裹在没起皱的薄棉纸里，放在她那只装得松松的箱子的最上面。她把那脆生生、带着染料气味的网纱极轻地捧进手里，独自坐在箱子旁的地板上，这才得到充分的满足——在铺子里时这满足曾经落了空：哈丽特对她突发的欲望一脸吃惊，那份吃惊漫过柜台，沾染了一篮篮廉价长袜和花哨滚边手帕的魅力，有几条手帕的边窄得、淡得，揉成一团时几乎都看不出来。“面纱料子，太太？有的，太太。”她要买面纱时，店员这么应着。“究*竟*要那个干啥呀？”……她没理哈丽特，买了两条。其实用不着买两条。一条可以放回箱子里存着。它们将是一个开头，慢慢置起一套“合适的行头”，“对你方便的东西”。她起身把一条面纱小心翼翼放进最上面的小抽屉；先在脸上比了比。昏暗的烛光里，它几乎把她的五官整个抹掉了。冬天散步时它将是天大的安慰，又暖和，又像一道壁垒。“您想象不到它多保暖。”要是有人说三道四，她就可以这么说。她把衣裳慢慢地、一丝不苟地归置进五斗橱属于她的那一半。“我的什物应该成为这房间里的感化力——我所有的东西不做到完全雅致，我就没法按该有的样子去感化姑娘们。必须从现在就开始。到学期末我就会更强壮。从力量到力量。”她真想立刻上床，独自躺在黑暗里为明天养神，任电车在外面上上下下地驶过——往后余生，它们夜夜都将这样驶过。
 
----
-
 ===Original===
 The nine o’clock post brought a letter from Harriett. Miriam carried it upstairs after supper. Placing it unopened on a chair by the head of her bed under the gas bracket she tried to put away the warm dizzy feeling it brought her in an elaborate toilet that included the placing in readiness of everything she would need for the morning. When all was complete she was filled with a peace that promised to remain indefinitely as long as everything she had to do should be carried out with unhurried exactitude. It could be made to become the atmosphere of her life. It would come nearer and nearer and she would live more and more richly into it until she had grown like those women who were called blessed.﻿ ﻿… She looked about her. The plain room gave her encouragement. It became the scene of adventure. She tiptoed about it in her nightgown. All the world would come to her there. Flora knew. Flora was the same, sweeping the floors and going to bed in an ugly room with two other servants; but she was in it alone sometimes and knew.﻿ ﻿…
 
@@ -60,17 +56,15 @@ The nine o’clock post brought a letter from Harriett. Miriam carried it upstai
 Miriam felt her heart writhe in her breast. “Get thee behind me, Harry,” she said, pushing the letter under the pillow and kneeling up to turn out the gas. When she lay down again her mind was rushing on by itself.﻿ ﻿…
 
 ===Chinese===
-“礼拜二（Toosday）早上——你还没走吧，老突啦乌啦（tooral-ooral），我提前写这封，因为我知道你今晚准发蔫，特此通知不许。因为，离复活节还*早*着呢，还因为，这儿有一条天大的新闻。内维尔订户舞会（Neville Subscription Dances）的最后一场就落在复活节假期，*你可得来*。听*见*没，莉扎（Liza）？杰拉尔德说了，你要是凑不出份子钱，他就给你出票钱，反正你横竖得来。你保管跟头一回一样痛快，多半还要更痛快，因为到场的多半还是同一拨人。那就晚安喽（Goodni'）。留神路灯杆。哈里。又及——满满的爱，老傻帽。你还是老样子。硬装不是也白搭。”
+“礼拜二（Toosday）早上——你还没走吧，老突啦乌啦（tooral-ooral），我提前写这封，因为我知道你今晚准发蔫，特此通知不许。因为，离复活节*转眼*就到了，还因为，这儿有一条天大的新闻。内维尔订户舞会（Neville Subscription Dances）的最后一场就落在复活节假期，*你可得来*。听*见*没，莉扎（Liza）？杰拉尔德说了，你要是凑不出份子钱，他就给你出票钱，反正你横竖得来。你保管跟头一回一样痛快，多半还要更痛快，因为到场的多半还是同一拨人。那就晚安喽（Goodni'）。留神路灯杆。哈里。又及——满满的爱，老傻帽。你还是老样子。硬装不是也白搭。”
 
 米丽亚姆觉得心在胸口里扭绞。“退到我后边去吧，哈里。”她说着，把信塞到枕头底下，跪起来关掉煤气灯。重新躺下时，她的思绪已经自己在往前奔了。……
-
----
 
 ===Original===
 Harry doesn’t realise a bit how short holidays are. Easter﻿—nothing. Just one dance and never seeing the people again. I was right just now. I was on the right track then. I must get back to that. It’s no good giving way right or left; I must make a beginning of my own life.﻿ ﻿… I wish I had been called “Patience” and had thin features.﻿ ﻿… Adam Street, Adelphi.﻿ ﻿… “Now do you want to be dancing out there with one of those young fellows, my dear girl﻿—No? That’s a very good thing for me. I’m an old buffer who can’t manage more than every other dance or so. But if you do me the honour of sitting here while those young barbarians romp their Lancers?﻿ ﻿… Ah, that is excellent﻿—I want you to talk to me. You needn’t mind me. Hey? What? I’ve known that young would-be brother-in-law of yours for many years and this evening I’ve been watching your face. Do you mind that, dear girl, that I’ve watched your face? In all homage. I’m a staunch worshipper of womanhood. I’ve seen rough life as well as suave. I’m an old gold-digger﻿—Ustralia took many years of my life; but it never robbed me of my homage for women.﻿ ﻿…
 
 ===Chinese===
-哈里一点儿也没意识到假期有多短。复活节——算什么。不过一场舞会，跳完那些人再也见不着。我刚才是对的。我当时走对了路子。我必须回到那上面去。左也让步右也让步没有用处；我必须开始一种我自己的生活。……真希望我就叫“忍耐”，长一张清瘦的脸。……亚当街（Adam Street），阿德尔菲（Adelphi）。……“我说，你不想出去同那些小伙子里的哪一位跳一支吗，亲爱的姑娘——不想？那对我可是件大好事。我是个上了年纪的老家伙，隔一支舞才跳得动一支。不过你可肯赏光坐在这儿，让那些年轻的野蛮人撒欢去跳他们的方阵舞？……啊，这就再好不过了——我要你同我说话。别拘束。嗯？什么？你那位一心想当姐夫的年轻人，我认识好些年了，今晚我一直看着你的脸。你在意吗，亲爱的姑娘，我看了你的脸？怀着全然的敬意。我是个坚定的女性崇拜者。粗野的日子我见过，文雅的日子我也见过。我是个老淘金客——“乌斯特拉利亚”（Ustralia，他把 Australia 头一个音吞了）占去了我多年的光阴；可它从没夺走过我对女性的敬意。……
+哈里一点儿也没意识到假期有多短。复活节——算什么。不过一场舞会，跳完那些人再也见不着。我刚才是对的。我当时走对了路子。我必须回到那上面去。左也让步右也让步没有用处；我必须开始一种我自己的生活。……真希望我就叫“忍耐”，长一张清瘦的脸。……亚当街（Adam Street），阿德尔菲（Adelphi）。……“我说，你不想出去同那些小伙子里的哪一位跳一支吗，亲爱的姑娘——不想？那对我可是件大好事。我是个上了年纪的老家伙，隔一支舞才跳得动一支。不过你可肯赏光坐在这儿，让那些年轻的野蛮人撒欢去跳他们的方阵舞？……啊，这就再好不过了——我要你同我说话。别拘束。嗯？什么？你那位一心想当妹夫的年轻人，我认识好些年了，今晚我一直看着你的脸。你在意吗，亲爱的姑娘，我看了你的脸？怀着全然的敬意。我是个坚定的女性崇拜者。粗野的日子我见过，文雅的日子我也见过。我是个老淘金客——‘乌斯特拉利亚’（Ustralia，他把 Australia 头一个音吞了）占去了我多年的光阴；可它从没夺走过我对女性的敬意。……
 
 ===Original===
 “That’s a mystery to me. How you’ve allowed your young sister to overhaul you. Perhaps you have a Corydon hidden away somewhere﻿—or don’t think favourably of the bonds of matrimony? Is that it?
@@ -99,8 +93,6 @@ Dear Mr. Greville, dear *Bob*. Do you know anything about a writer called Meredi
 他还会在的，那个老马屁精，带着他那双钢蓝色的眼睛，还有那个结结实实的小个子康纳利医生（Dr. Conelly）——康纳利攥住你像一把老虎钳，带你飞旋，还一次一次把你从怀里推远，好对着你说话。“你哪里知道，同一个说话有见地、又不*咯咯*傻笑的姑娘跳舞，是多么提神的事。……是的是的是的，女人在*体质上*就没法保守秘密。……梅瑞狄斯（Meredith），那才是人物。他懂女人，别的作家谁也比不上——”还有那个黑黑的小个子——德·维涅（De Vigne）——跳起舞来像条蛇。……累了？困得飘飘欲仙？我就喜欢这样。别说话。由着它去。小蜗牛——哈丽特这么叫他。还有那个大个子，康纳利的朋友，像一阵疾风似的带你满屋转，眼睛直直地定在极远处，一曲终了把你撂在陪护太太们中间。要是*他*突然说一声“由着它去”……他也会变成一只蜗牛的。上帝把生活造得真丑。
 
 亲爱的格雷维尔先生，亲爱的*鲍勃*。您可知道一位叫梅瑞狄斯的作家？要是您有他的书，我想读一读。不。亲爱的鲍勃，我简直糟透了。我想同您说话。
-
----
 
 ===Original===
 Footsteps sounded on the stairs﻿—the servants, coming upstairs to bed. No dancing for them. Work, caps and aprons. And those strange rooms upstairs to sleep in that nobody ever saw. Probably Miss Perne went up occasionally to look at them and see that they were all right; clean and tidy.﻿ ﻿… They had to go up every night, carrying little jugs of water and making no noise on the stairs, and come down every morning. They were the servants﻿—and there would never be any dancing. Nobody thought about them.﻿ ﻿… They could not get away from each other, and cook.﻿ ﻿…

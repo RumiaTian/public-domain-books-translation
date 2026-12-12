@@ -8,19 +8,17 @@ One reservation I must make, however. For reasons which will too soon become man
 Any person who happens to have preserved the files of the —﻿—﻿— Express may find, on the second page of the issue of Nov. 12th, the following local intelligence:﻿—
 
 ===Chinese===
+> 十一月九日，星期五。查利的围场。班伊普。灾祸。
 
-> 十一月九日，星期五。查利的围场。宾尼。灾祸。
-
+是什么定数催着我偏偏拣定九日，而不拣这月里其余任何一天？为什么不在许诺要把那一日期的记录重阅并加注之前，先把每一个九日的记载通览一遍？因为，尽管我朝圣岁月里的日子无可否认地又少又恶，八三年十一月九日却是我追忆起来最乏快意的日子之一。况且，这样袒露胸襟，我自己也担着几分风险——这对那个饥肠辘辘、寸步不离地尾随着我这个败名故事的背信读者来说，将很快显明。但有一桩事不妨用铁笔镌下：到了我这把年纪，没有谁会头一回就赖掉一个诺言，或头一回就扯一个谎；于是，谨举我们一族那支在纪元元年便定居意大利的支系——科隆纳家的家训：“悲哀，然而坚强”——听凭发落。
+然而，有一项保留我必须声明。由于缘由很快便会显明，把眼下即将披露的这桩不幸经历的确实地点隐去，才是上策；但我想，说明它在伊丘卡与奥尔伯里之间的某处，应当是稳妥的。
+凡凑巧保存了————《快报》合订本的人，可以在十一月十二日那一期的第二页找到下面这条本埠消息：——
 ===Original===
 
 > On the night of Friday last the inhabitants of —﻿—﻿— were thrown into a state of excitement which may better be imagened than described by the appearance of a lunatic *in puris naturalibus* whose mania was evidently homicidal. During the earlier portion of the night the unfortunate man was seen from time to time by quite a number of people in places many miles apart. Some of the pleasure-seekers returning from the picnic held by the Sunday School Teachers’ Reunion (noticed elsewhere in our columns) saw him scuttling along the three-chain road at a breakneck pace, others saw him dodging behind trees or endeavouring to conceal himself in scrub. At about 9 o’clock in the evening one of the picnic party, an athlete of some repute, made a plucky and determined attempt to capture the madman, and succeeded in overpowering him. This accomplished *secundem artem*, an impulse of humanity prompted Mr. K﻿—﻿— (for as some of our readers have already guessed, the gentleman referred to was Mr. K﻿—﻿—, of the firm of D﻿—﻿— and S﻿—﻿—, Drapers, —﻿—﻿—) to divest himself of part of his own clothing for the benefit of his prisoner. The latter, when Mr. K﻿—﻿— attempted to force the clothing upon him, rent the air with horrible shrieks heard by many others of the party, and by exertion of the unnatural strength which insanity confers, broke from his captor and escaped. Mr. K﻿—﻿— humorously comments on the difficulty of holding a nude antagonist. If we were inclined to be facetious on the subject we might suggest that *mens sana in corpore sano* is not an infallible rule. Late in the evening the maniac *horresco referrens* made a furious attack on the residence of Mr. G﻿—﻿— who was unfortunately absent at the time. Mrs. G﻿—﻿— with the splendid courage which distinguishes the farmer’s wife, kept him at bay till some wild impulse drove him to seek “fresh fields and pastures new.” The black trackers (who were brought on the scene on Saturday afternoon) have found his tracks in Mr. A﻿—﻿—’s flower garden close to the parlour window, and also around Mr. H﻿—﻿—’s homestead. The trackers aver that he is accompanied by a large kangaroo dog. It is a matter of congratulation that he has so far failed in effecting an entrance to any habitation.
 
 ===Chinese===
-
-是什么定数催着我偏偏拣定九日，而不拣这月里其余任何一天？为什么不在许诺要把那一日期的记录重阅并加注之前，先把每一个九日的记载通览一遍？因为，尽管我朝圣岁月里的日子无可否认地又少又恶，八三年十一月九日却是我追忆起来最乏快意的日子之一。况且，这样袒露胸襟，我自己也担着几分风险——这对那个饥肠辘辘、寸步不离地尾随着我这个败名故事的背信读者来说，将很快显明。但有一桩事不妨用铁笔镌下：到了我这把年纪，没有谁会头一回就赖掉一个诺言，或头一回就扯一个谎；于是，谨举我们一族那支在纪元元年便定居意大利的支系——科隆纳家的家训：“悲哀，然而坚强”——听凭发落。
-然而，有一项保留我必须声明。由于缘由很快便会显明，把眼下即将披露的这桩不幸经历的确实地点隐去，才是上策；但我想，说明它在伊丘卡与奥尔伯里之间的某处，应当是稳妥的。
-凡凑巧保存了————《快报》合订本的人，可以在十一月十二日那一期的第二页找到下面这条本埠消息：——
-
+> 上星期五夜间，————的居民陷入一种与其描述毋宁想象的激动，其起因是一个赤身露体的狂人（in puris naturalibus）的出现，其癫狂显然属于杀人狂一类。夜间较早时分，不少人在相隔许多英里的不同地点屡屡望见这个不幸者。一些从主日学教师联欢会野餐会（本栏另有报道）尽兴归来的宾客，见他沿着三链大道以亡命的速度疾走；另有人见他在树后闪躲，或竭力藏身于灌木。晚九时许，野餐会中一位颇有名望的运动家对捉拿狂人作了一次英勇而果断的尝试，成功将他制服。此举既已依法术（secundem artem）完成，一种人性的冲动促使K——先生（正如我们一部分读者已经猜到的，所提到的这位先生即————的D——与S——布匹商号的K——先生）解下自己的一部分衣物，供他的囚徒使用。当K——先生试图强行给他穿上衣物时，后者发出恐怖的尖叫，声震四野，野餐会多人亲耳听见，并以癫狂赋予的非人蛮力挣脱擒获者而遁去。K——先生以诙谐口吻评论道，要按住一个赤裸的对手实在是难。倘若我们想就此说句俏皮话，不妨提出：“健全的精神寓于健全的身体”并非万无一失的规则。入夜很晚的时候，狂人——说来令人毛骨悚然（horresco referens）——对G——先生的住宅发动了凶猛的攻击，幸而G——先生当时恰好不在。G——太太以农家主妇特有的卓越胆识，把他挡在门外，直到某种狂放的冲动驱使他去寻求“新的田野与新的牧场”。黑人追踪者（星期六下午被召到现场）已在客厅窗下A——先生的花圃里，以及H——先生的宅地四周发现他的足迹。追踪者断言，有一条大型猎袋鼠犬与他同行。值得庆幸的是，他至今未能闯入任何一户人家。
 ===Original===
 
 The police are scouring the neighbourhood and though the thunderstorm of Saturday night has unfortunately placed the trackers at fault, we trust soon to chronicle a clever capture, “a consummation devoutly to be wished.” Various surmises are afloat regarding the identity of the lunatic but to our mind the suggestion of Inspector Collins, of the NSW Civil Service appears most tenable: On Saturday afternoon when the excitement was at its height this gentleman called at our office, and in course of conversation on the all-absorbing topic pronounced his opinion that the lunatic is no other than the late escapee from Beechworth Asylum! Anent his mysterious disapearance at some time late on Friday night Mr. Collins supposes that he must have drowned himself in the river, and advances many ingenious and apparently conclusive arguments in support of both his hypotheses.
@@ -31,9 +29,11 @@ The second page of the newspaper just quoted will be also found to contain, in a
 > We regret to learn that on the morning of Saturday last Mr. Q﻿—﻿— lost a valuable stack of hay by fire. The conflagation was detected almost immediately on its breaking out but no steps could be taken to check the progress of the “devouring element.” It might be reasonably expected that Mr. Q﻿—﻿—’s well-deserved popularity would be a sufficient safeguard against such barbarous incendiarism, but of a truth there are people now at large who ought to be in “durance vile.” At the moment of our going to press we are happy to add that the police have a clue, and will soon no doubt unearth the cowardly perpetrator of this un-British outrage, and drag him forth to condign punishment.
 
 ===Chinese===
+警方正在四乡搜索；虽然星期六夜里的雷暴不幸使追踪者迷失了线索，我们相信不久便可报道一次漂亮的擒获——“一种虔诚祈盼的圆满”。关于狂人的身份，种种揣测不胫而走；但在我们看来，新南威尔士公务系统柯林斯探长提出的看法似乎最为可信：星期六下午，风潮正烈之时，这位先生到访本报馆，在谈论那个万众瞩目的话题时，发表了他的意见：狂人不是别人，正是比奇沃斯疯人院最近脱逃的那名患者！关于此人星期五深夜神秘失踪一事，柯林斯先生推测他必定已投河自尽，并为他的两个假设提出了许多精巧而貌似确凿的论据。
+尽管那些论据何等精巧而确凿，以十一月九日这一记录开篇的一连串定数，却把我不情愿的隐秘揭露出来：那个杀人狂便是我。
+上面所引报纸的第二页，另一栏里还可找到下面这条本埠消息：——
 
-> 上星期五夜间，————的居民陷入一种与其描述毋宁想象的激动，其起因是一个赤身露体的狂人（in puris naturalibus）的出现，其癫狂显然属于杀人狂一类。夜间较早时分，不少人在相隔许多英里的不同地点屡屡望见这个不幸者。一些从主日学教师联欢会野餐会（本栏另有报道）尽兴归来的宾客，见他沿着三链大道以亡命的速度疾走；另有人见他在树后闪躲，或竭力藏身于灌木。晚九时许，野餐会中一位颇有名望的运动家对捉拿狂人作了一次英勇而果断的尝试，成功将他制服。此举既已依法术（secundem artem）完成，一种人性的冲动促使K——先生（正如我们一部分读者已经猜到的，所提到的这位先生即———德雷珀斯商号D——与S——的K——先生）解下自己的一部分衣物，供他的囚徒使用。当K——先生试图强行给他穿上衣物时，后者发出恐怖的尖叫，声震四野，野餐会多人亲耳听见，并以癫狂赋予的非人蛮力挣脱擒获者而遁去。K——先生以诙谐口吻评论道，要按住一个赤裸的对手实在是难。倘若我们想就此说句俏皮话，不妨提出：“健全的精神寓于健全的身体”并非万无一失的规则。入夜很晚的时候，狂人——说来令人毛骨悚然（horresco referens）——对G——先生的住宅发动了凶猛的攻击，幸而G——先生当时恰好不在。G——太太以农家主妇特有的卓越胆识，把他挡在门外，直到某种狂放的冲动驱使他去寻求“新的田野与新的牧场”。黑人追踪者（星期六下午被召到现场）已在 parlour 窗下A——先生的花圃里，以及H——先生的宅地四周发现他的足迹。追踪者断言，有一条大型猎袋鼠犬与他同行。值得庆幸的是，他至今未能闯入任何一户人家。
-
+> 我们遗憾地获悉，上星期六早晨，Q——先生的一座价值可观的干草垛毁于火。火起之后几乎立即被察觉，但对“吞噬之元素”的蔓延却无法采取任何遏止步骤。人们本有理由期望，Q——先生众望所归的声望，足以庇他免遭这般野蛮的纵火；然而千真万确，如今确有本该受“卑劣监禁”的人逍遥法外。本报付印之时，我们欣然补记：警方已有线索，想必不久便能把这个犯下非不列颠暴行的懦夫查个水落石出，拖他去受应得的严惩。
 ===Original===
 
 However, the perpetrator in question, being even more cunning than cowardly, took special order that the police should not unearth him; and here he sits in his temporary sanctum, inviting them to come on with what is left of their clue﻿—though at the same time keeping, like Sir Andrew, o’ the windy side o’ the law, by putting initials and dashes in place of full names, and by leaving the exact locality unspecified. Drag me forth to condign punishment! My word! Drag a barrister.
@@ -41,13 +41,9 @@ Now for my narrative. Charley V﻿—﻿—, a boundary rider on B﻿—﻿— S
 Whatever may be the development of my own inner nature, Charley, at least, walks faithfully in the moral twilight which his early training vouchsafed to him. His fidelity to B﻿—﻿— Station is like that which ought to distinguish somebody’s wife﻿—I forget whose, but no matter. The mere ownership of the property is a matter of perfect indifference to Charley. When the place changes hands, he is valued and sold as part of the working plant, without his concern, and almost without his knowledge; owners may come, and owners may go, but he virtually goes on forever. His little hut, three or four miles north from the Murray, is the very headquarters of hospitality. He has some hundreds of pounds lent out (without interest or security) though his pay is only fifteen shillings a week﻿—with ten, ten, two, and a quarter﻿—and he is anything but a miser. Many people would like a leaf out of his book. It is my privilege to be able to furnish this, though in a sort of ambiguous way, having received the information in confidence.
 
 ===Chinese===
-
-警方正在四乡搜索；虽然星期六夜里的雷暴不幸使追踪者迷失了线索，我们相信不久便可报道一次漂亮的擒获——“一种虔诚祈盼的圆满”。关于狂人的身份，种种揣测不胫而走；但在我们看来，新南威尔士公务系统柯林斯探长提出的看法似乎最为可信：星期六下午，风潮正烈之时，这位先生到访本报馆，在谈论那个万众瞩目的话题时，发表了他的意见：狂人不是别人，正是比奇沃斯疯人院最近脱逃的那名患者！关于此人星期五深夜神秘失踪一事，柯林斯先生推测他必定已投河自尽，并为他的两个假设提出了许多精巧而貌似确凿的论据。
-尽管那些论据何等精巧而确凿，以十一月九日这一记录开篇的一连串定数，却把我不情愿的隐秘揭露出来：那个杀人狂便是我。
-上面所引报纸的第二页，另一栏里还可找到下面这条本埠消息：——
-
-> 我们遗憾地获悉，上星期六早晨，Q——先生的一座价值可观的干草垛毁于火。火起之后几乎立即被察觉，但对“吞噬之元素”的蔓延却无法采取任何遏止步骤。人们本有理由期望，Q——先生众望所归的声望，足以庇他免遭这般野蛮的纵火；然而千真万确，如今确有本该受“卑劣监禁”的人逍遥法外。本报付印之时，我们欣然补记：警方已有线索，想必不久便能把这个犯下非不列颠暴行的懦夫查个水落石出，拖他去受应得的严惩。
-
+然而，所说的这个肇事者，与其说怯懦，毋宁说狡狯得多；他特特安排好了，叫警方查不到他本人；此刻他便坐在他的临时圣所里，请他们带着残余的线索尽管来——与此同时，他像那位安德鲁爵士一样，站在法律的上风一侧：以姓名的首字母和破折号代替全名，并且不指明确切的地点。把我拖去受应得的严惩！好家伙！拖一个律师去。
+现在言归正传。查利·V——，新南威尔士B——站上的界桩骑手，是我极老极老的一位相识。远在拉特罗布执政官的任内，两位天使顶着长春花的花环，几乎同时把查利和我放在同一座牧站上：一个放在管畜人的棚屋里，一个放在小监工的棚屋里。随着季节流转，我们一同盼过剪毛、治腐蹄病和产羔季；我们一同守着泻湖，等过班伊普水怪。我们的芦秆小镖对准过同一个靶，我们的小飞镖旋越过同一棵大树，我们为从同一根滑溜溜的原木上过河挨过同样次数的笞打。
+无论我自己的内在天性将来如何发展，查利至少忠实地行走在他幼年教养所许给他的那片道德暮色里。他对B——站的忠心，恰如某人的妻子理应有的那种忠心——我忘了是谁的妻子，不过不要紧。产业的归属，对查利是完全无足轻重的事。地方换主时，他被当作生产工具的一部分估价出售，不必他操心，他甚至几乎毫不知情；主人来了又去，而他实际上永远继续下去。他的小棚屋，在墨累河以北三四英里，是好客的总司令部。他有几百镑放了出去（不计利息、不取保人），尽管他的工钱每周只有十五先令——外加“十、十、二、四分之一”的定额口粮；而他与守财奴相去不可以道里计。许多人愿意从他这本书上撕下一页。我则有幸能供应这一页，虽然是以某种含混的方式——消息是人家秘密告诉我的。
 ===Original===
 
 Here it is:
@@ -58,11 +54,12 @@ The refined leisure of the day had been devoted chiefly to the study of my curre
 Presently, sweeping the ground-line with the glass, I noticed, crossing an open place, about a mile away, the figure of a swagman approaching from the west﻿—that is, coming up the river. I kept the glass in his direction, and whenever he disappeared I was on the watch, and caught him again as he came in sight, tramping wearily along in the roasting sun.
 
 ===Chinese===
-
-然而，所说的这个肇事者，与其说怯懦，毋宁说狡狯得多；他特特安排好了，叫警方查不到他本人；此刻他便坐在他的临时圣所里，请他们带着残余的线索尽管来——与此同时，他像那位安德鲁爵士一样，站在法律的上风一侧：以姓名的首字母和破折号代替全名，并且不指明确切的地点。把我拖去受应得的严惩！好家伙！拖一个律师去。
-现在言归正传。查利·V——，新南威尔士B——站上的界桩骑手，是我极老极老的一位相识。远在拉特罗布执政官的任内，两位天使顶着长春花的花环，几乎同时把查利和我放在同一座牧站上：一个放在管畜人的棚屋里，一个放在小监工的棚屋里。随着季节流转，我们一同盼过剪毛、治腐蹄病和产羔季；我们一同守着泻湖，等过班伊普水怪。我们的芦秆小镖对准过同一个靶，我们的小飞镖旋越过同一棵大树，我们为从同一根滑溜溜的原木上过河挨过同样次数的笞打。
-无论我自己的内在天性将来如何发展，查利至少忠实地行走在他幼年教养所许给他的那片道德暮色里。他对B——站的忠心，恰如某人的妻子理应有的那种忠心——我忘了是谁的妻子，不过不要紧。产业的归属，对查利是完全无足轻重的事。地方换主时，他被当作生产工具的一部分估价出售，不必他操心，他甚至几乎毫不知情；主人来了又去，而他实际上永远继续下去。他的小棚屋，在墨累河以北三四英里，是好客的总司令部。他有几百镑放了出去（不计利息、不取保人）——十镑的、十镑的、两镑的，外加一笔四分之一镑——尽管他的工钱每周只有十五先令；而他与守财奴相去不可以道里计。许多人愿意从他这本书上撕下一页。我则有幸能供应这一页，虽然是以某种含混的方式——消息是人家秘密告诉我的。
-
+这页书在此：
+墨累河北岸一道河湾里，离查利的棚屋几英里，有一片百英亩上下的优质草地，被牛轭湖、苇塘、密灌和松沙的陡脊围困得与世隔绝。在我写到的那个时节，人没法骑马到那片翠绿的孤岛；也没有哪个白人能牵着一匹马穿过来路上那座迷宫。马一旦被安置在那地方，便绝不会再试图逃走。我觉得可以奉告的，尽于此矣。
+九日下午，我坐在河北岸一棵树的树荫里的一段木头上，离那处幽僻的伊甸约一英里，离查利的棚屋四五英里。头天黄昏我便扎了营；两匹马的鞍具和其他累赘什物四下摊着。一小炉烤饼正在那撮火底下成熟；一罐子茶正慢慢结起一层浮垢的皮——对我这种养育出来的人，那皮毫不见坏。小狗正伏在我的负鼠皮毯上；克莱奥帕特拉和班伊普则在伊甸里——多亏那位仁慈的恶棍，他凭发现之权执掌那份产业，而且不顾我几分推辞，已使我成了它的自由出入者。同我那两匹马在一起的，还有十来匹别的马，全是生面孔，正处在为领取赏格而成熟的各个阶段。
+由于地形支离破碎，新南威尔士的沿河大道从查利那份极其私人的产业以北三四英里处经过；但有一条近道——冬季不可通，任何时候轮车不可行——十英里能省三英里，从产业一英里之内穿过。我便扎营在这条小径旁。
+这一天高雅的安闲，主要用来研读我当前那本换读的书——《爱德华兹论救赎》；此刻，被那部著作费力的亵渎语半窒着，我正想借观察双筒镜里成群的白凤头鹦鹉、并虔诚地悬揣它们将派何用场，来赎那阅读之罪。
+不一会儿，用镜面沿地平线扫视时，我注意到约一英里外一片开阔地上，有个背着行囊的人的身形自西而来——即沿河而上。我把镜片一直对着他的方向；他一消失我便守望，他一入目我又把他逮住——他正顶着烤人的太阳，疲惫地跋涉。
 ===Original===
 
 That swagman had a history, highly important, at all events, to himself. He had been born; he lived; he would probably die﻿—and if any human being wants a higher record than that, he must work for it. This man’s personal value, judged by the standard which I, for one, dare not disown, was certainly as high as that of the average monarch or multimillionaire. But was I as much interested as I would have been had one of these personages been approaching my camp in state? And if not, why not?
@@ -70,14 +67,9 @@ I immediately filled and lit a mighty German meerschaum, an ally of established 
 Ah! (moralised the pipe) the man who spends his life in actual hardship seldom causes a trumpet to be blown before him. He is generally, by heredity or by the dispensation of Providence, an ornament to the lower walks of life; therefore his plea, genuine if ungrammatical, is heard only at secondhand, in a fragmentary and garbled form. Little wonder, then, that such a plea is received with felicitous self-gratulation, or passed with pharisaical disregard, by the silly old world that has still so many lessons to learn﻿—so many lessons which none but that unresisting butt of slender-witted jokers can fitly teach, and which he, the experienced one, is usually precluded from teaching by his inability to spell any word of two syllables. Yet he has thoughts that glow, and words that burn, albeit with such sulphurous fumes that, when uttered in a public place, they frequently render him liable to fourteen days without the option.
 
 ===Chinese===
-
-这页书在此：
-墨累河北岸一道河湾里，离查利的棚屋几英里，有一片百英亩上下的优质草地，被牛轭湖、苇塘、密灌和松沙的陡脊围困得与世隔绝。在我写到的那个时节，人没法骑马到那片翠绿的孤岛；也没有哪个白人能牵着一匹马穿过来路上那座迷宫。马一旦被安置在那地方，便绝不会再试图逃走。我觉得可以奉告的，尽于此矣。
-九日下午，我坐在河北岸一棵树的树荫里的一段木头上，离那处幽僻的伊甸约一英里，离查利的棚屋四五英里。头天黄昏我便扎了营；两匹马的鞍具和其他累赘什物四下摊着。一小炉烤饼正在那撮火底下成熟；一罐子茶正慢慢结起一层浮垢的皮——对我这种养育出来的人，那皮毫不见坏。小狗正伏在我的负鼠皮毯上；克娄巴特拉和班伊普则在伊甸里——多亏那位仁慈的恶棍，他凭发现之权执掌那份产业，而且不顾我几分推辞，已使我成了它的自由出入者。同我那两匹马在一起的，还有十来匹别的马，全是生面孔，正处在为领取赏格而成熟的各个阶段。
-由于地形支离破碎，新南威尔士的沿河大道从查利那份极其私人的产业以北三四英里处经过；但有一条近道——冬季不可通，任何时候轮车不可行——十英里能省三英里，从产业一英里之内穿过。我便扎营在这条小径旁。
-这一天高雅的安闲，主要用来研读我当前那本换读的书——《爱德华兹论救赎》；此刻，被那部著作费力的亵渎语半窒着，我正想借观察双筒镜里成群的白凤头鹦鹉、并虔诚地悬揣它们将派何用场，来赎那阅读之罪。
-不一会儿，用镜面沿地平线扫视时，我注意到约一英里外一片开阔地上，有个背着行囊的人的身形自西而来——即沿河而上。我把镜片一直对着他的方向；他一消失我便守望，他一入目我又把他逮住——他正顶着烤人的太阳，疲惫地跋涉。
-
+那个背着行囊的流浪汉也有一部历史，无论如何对他自己至关重要。他曾降生，他曾活着，他多半也会死去——倘若哪个人想要比这更高的记录，那他得自己去挣。这个人的个人价值，按我个人绝不敢否认的那把尺子来量，肯定不亚于寻常君王或亿万富翁。可是，我有没有像见到那些显贵人物摆开仪仗向我的营地走来时那样兴致勃勃呢？如果没有，又是为什么？
+我立刻装满并点着了一支硕大的德国海泡石烟斗——在眼下这类伦理紧急关头，它向来是久经考验的得力盟友。随后，打个比方，我把烟斗引到那流浪汉的踪迹上，试图以千里眼回溯他过往的生平，又试着预卜他未来的归宿，好弄清造物主大约给他定了怎样的身价。可这支烟斗既已掌控局势，便温存地诱引我的思绪走向更开阔的考量，只把那流浪汉当作一块趁手的跳板，好借势腾空，飞入“大道德”的疆域。这是它的癖好——多半是从某个德国光照派社团染上的；在那里，它成了一种蓄电池，或者说电容器，专蓄那些福音布道师不敢宣讲的真理。
+唉！（烟斗说教道）一个在真实困苦中耗尽一生的人，很少会让人在自己面前吹响号角。他通常凭着世袭，或是凭着天意的安排，成了社会下层的点缀；因此，他的申诉虽然真切，却因不合语法，只能经由二手、以残缺篡改的面目传进世人耳中。那么，这蠢笨的老世界还有那么多功课要学，却以洋洋自得的自喜来接纳这样的申诉，或以法利赛人式的漠然擦身而过，也就毫不奇怪了——这许多功课，除了那个任由浅薄玩笑家戏弄而不反抗的靶子之外，无人配得上教导；偏偏他这个过来人，又常因连两个音节的词都拼不出来，而被剥夺了教导的资格。然而，他自有炽热的思想与灼人的言辞，只是夹带着太浓的硫磺烟气，一旦在公共场合出口，往往就要招致十四天监禁，还不准以罚款折抵。
 ===Original===
 
 And even though he be not a poor rogue hereditary; even though he may once have tasted the comfort ambiguously scorned of devils; even though his descent into Avernus be, like that of Ulysses or Dante, temporary and incidental, you needn’t expect him, on reaching the upper air, to be the prophet, spokesman, and champion of the Order whose bitter johnnycake he has eaten. You mustn’t be surprised to find him reticent, not to say mendacious, respecting details which he may regard as humiliating. A sort of Irish pride will probably lead him to represent that he had abundant, though unavailable, resources during the period of his perdition. For one or the other of these reasons﻿—orthographical inability, or Irish pride﻿—the half is never told; therefore, as a rule, the reading public is acquainted only with sketchy and fallacious pictures of that continuous, indurating hardship which finally sends reluctant Hope after her cotenants of the box.
@@ -97,21 +89,17 @@ Heaven help him! that nameless flotsam of humanity! (mused the pipe). Few and fe
 This special study of hardship (resumed the pipe, after a pause) leads naturally to the generic study of poverty; for, as the greater includes the less, poverty includes hardship, along with disfranchisement, social outlawry, proud man’s contumely, and so forth; entirely without reference to the moral worth of the person most concerned. In a word, poverty is, in the eyes of the orthodox Christian, a hell in the hand, better worth avoiding than two hells in the book, which latter may be only figurative after all.
 
 ===Chinese===
-
 像罗瑟琳笔下那种典型的旅人，这条虫也有富的眼、贫的手——眼往往害着眼炎，手总是棕色的、皱的，多半还是脏的。生命太短，不容在数豆子上反复出错；而数豆子既是他的唯一弱点，那点淡酒便尽其职分了。于是，他既非作法利赛人的祷告，也非作税吏的祷告，而毋宁做法利赛人的骇人反例、税吏的做工蜂，在台上又干又骂地耗过他的一小时，然后谦逊地退场，到那“节俭者止其烦忧，无俭者得其余息”的地方去。那时他不大理会缺一座记功的瓮或活灵活现的胸像，也不大理会为他没有一个行吟诗人涨红嗓子；因为他的活灵活现的胸像早已成陈迹，而他身上也从来没有过“涨红”的份儿。
 上帝救救他吧！这个没有姓名的人类的浮渣！（烟斗沉吟道。）他在地上的朋友又少又弱；而那一位，像他一样为旅程疲倦，像他一样没有枕头之地，按祂自己的比喻，已到远方去了。背着行囊的人，我们常有同在——舒服的教会学在这里画上句号，亵渎地避开那句话的下半句；那下半句载着一个庄重的真理：世上的光，成人身的上帝，我们唯一可能认识的上帝，凭祂自己的权柄，永远由最穷苦的贫民来代表。然而，谁若不能在任何社会的弃儿的毁伤面容上，认出那位“被藐视、被人厌弃”者的形象；谁若对那形象被兄弟般的疏忽与压迫压得直到一颗人心只随着受迫害的动物那样仅求活命的冲动搏动而无更高企望的景象，不感到义愤——这样的人，我说，在营造师的工匠里没有他的位置；他已在万古的巴别合同上受雇了。
-
+对困苦作了这一专项研究（烟斗略停之后续道），自然引到对贫穷的类属研究；因为大者既包含小者，贫穷便把困苦连着褫夺公权、社会放逐、骄人的轻侮等等一并包含在内——而全不问当事人道德价值几何。一句话，在正统基督徒的眼里，贫穷是攥在手里的一层地狱，比书上那两层地狱更该避开——何况后者或许只是个比喻。
 ===Original===
 
 But the great institution of poverty (ruminated the pipe) is too often referred to in this large, loose way. There are two kinds﻿—or rather, the condition exhibits two opposite extremes of moral quality. There is a voluntary poverty, which is certainly the least base situation you can occupy whilst you crawl between heaven and earth, and which is not so rare as your sordid disposition might lead you to imagine. There is also a compulsory poverty, shading down from discontented to contented. And, paradoxical as it may appear, the contented sub-variety is the opposing pole to voluntary poverty. The discontented sub-variety is the perpetual troubler of the world, by reason of its aiming only at changing the incidence of hardship, and succeeding fairly well in its object. Touching the contented sub-variety﻿—well, possibly the Hindu language might do justice to its vileness; the English falls entirely short. Compulsory-contented poverty is utterly, irredeemably despicable, and, by necessity, ignorantly blasphemous﻿—not because its style of glorifying God is to place His conceded image exactly at the plough-horse level, but because it teaches its babies, from the cradle upward, that a capricious Mumbo-Jumbo has made pollard-bread for them, and something with a French name for its white-headed boy; moleskins, tied below the knee, for them, and a belltopper for the favourite of the family; the three R’s for them, and the classics, ancient and modern, for the vessel chosen to honour; illicit snakejuice for them, and golden top for the other fellow. The adherents of this cult vote Conservative, work scab, and are rightly termed the “deserving poor,” inasmuch as they richly deserve every degree of poverty, every ounce of indignity, and every inch of condescension they stagger under. But their children don’t deserve these things. And just mark the slimy little word-shuffle which, in order to keep the “deserving poor” up to their work, pronounces upon them the blessings obviously adherent only to that unquestionable guarantee of unselfish purpose, namely, voluntary poverty. A subtle confusion of issues; but the person who homilises on the blessings of compulsory poverty should be left talking to the undefileable atmosphere.
 Yet do I cling (continued the pipe) to Plato’s beautiful thought, that no soul misses truth willingly.
 
 ===Chinese===
-
-对困苦作了这一专项研究（烟斗略停之后续道），自然引到对贫穷的类属研究；因为大者既包含小者，贫穷便把困苦连着褫夺公权、社会放逐、骄人的轻侮等等一并包含在内——而全不问当事人道德价值几何。一句话，在正统基督徒的眼里，贫穷是攥在手里的一层地狱，比书上那两层地狱更该避开——何况后者或许只是个比喻。
 然而贫穷这个伟大的建制（烟斗反刍道），往往被这样大而化之地谈论。它有两种——毋宁说这状况呈现出道德质量的两个极端。有一种自愿的贫穷，那无疑是你在天地间爬行的期间所能占的最不卑贱的位置，而且它并不像你那贪鄙的心性所能想象的那样罕见。也有一种强制的贫穷，从不甘的渐次淡到甘心的。而看似悖论：甘心的亚种恰恰是自愿贫穷的对极。不甘的亚种才是世界永久的搅扰者，因为它一心只想调换困苦的归属，而且相当地成功了。至于甘心的亚种——嗯，或许印度语方能称其卑污之量；英语全然不足。强制—甘心的贫穷是彻底的、无可救赎的可鄙，而且必然带着无知的亵渎——不在于它荣耀上帝的方式是把祂授予的形象精确地摆在耕马的水平线上，而在于它从摇篮里起便教它的娃娃们：一个任性的蒙博·琼博为他们造了麸皮面包，又为它的白头宠儿造了带法国名号的什么；给他们膝盖下扎紧的斜纹布裤，给这家的宠儿一顶大礼帽；给他们读写算三样，把古今经典留给蒙拣选的荣器；给他们非法的蛇烧酒，给另外那位金顶好酒。这一膜拜的信徒投保守派的票，做工做工贼，人们恰当地称他们为“应得的穷人”，因为他们当真应得他们蹒跚背负的每一层贫穷、每一盎司屈辱、每一英寸俯就。可是他们的孩子们并不应得这些。还要注意那种黏滑的小小字词换位：为了叫“应得的穷人”安于本业，人们把分明只附着于那无私目的之无懈担保——即自愿贫穷——之上的福分，宣读在他们头上。这是论题的微妙混淆；但谁在强制贫穷的福分上讲道，就让他对着那不可玷污的大气自说自话去吧。
 然而我仍然坚持（烟斗续道）柏拉图那个优美的思想：没有灵魂甘愿错过真理。
-
 ===Original===
 
 In bare justice to brave, misguided Humanity; in daily touch with beings in so many respects little lower than the imagined angels; in dispassionate survey of history’s lurid record of distorted loyalty staining our old, sad earth with lifeblood of opposing loyalty, while each side fights for an idea; in view of the zeal which fires the martyr-spirit to endure all that equal zeal can inflict; in contemplation of the ever-raging enmity between the seed of the woman and the seed of the serpent, the Ormuzd and the Ahriman in man; in view even of that dismal experiment indifferently termed “making the best of both worlds,” and “serving God and Mammon”﻿—in view of all these things, I cannot think it is anything worse than a locally-seated and curable ignorance which makes men eager to subvert a human equality, self-evident as human variety, and impregnable as any mathematical axiom. And this special brand of ignorance is even more rampant amongst those educated asses who can read Kikero in the original than amongst uneducated asses who know not the law, and are cursed.
@@ -140,7 +128,7 @@ I wish you to face the truth frankly (continued the pipe), for, heaven knows, it
 ===Chinese===
 
 然而教会一面教你祷告“愿祢的旨意行在地上，如同行在天上”，一面默许境况的差距日渐扩大，又公开认可那桩可怕的弊害：它把穷人未出生的儿女注定交给贫穷千百种刑罚的尘世沉沦。上帝的旨意在天上是这样行的么？教会一面教你祷告“愿祢的国降临”，一面用雇工的毒液刺向那国的第一要义——公民权利的起码平等。宁可缄默，不可虚假；宁可全无宗教——倘若这种匮乏可能——也强过一种在坟墓之外承认平等权利、在坟墓这边否认它的宗教。
-我要你坦白地直面真理（烟斗续道），因为天晓得，它对你已够坦白了。教会基督教与往昔那衰竭的犹太教争着做头等的失败。撇开那些纯属地方与时代的东西不谈，那座注定倾覆的东方城市的长长罪状里，没有一条不能以令人作呕的精确、加上更重的语气，原样重申于今日地球上任何一个溃烂着的伪基督教社群。哥拉汛与伯赛大，在你们中间不乏对应之物。人又一次推翻了他的造物主的设计。芥菜种已长成大树，但污秽的雀鸟栖在它的枝上。最深的羞辱的符号，已成为宫廷最煊赫的纹章——蛾子与职业刺客，可它已不再是基督的十字架。十八个半世纪向上帝之国盲目的摸索，竟见一个被理想化的弥赛亚供奉在现代的万神殿里，而你们自己“是被拣选的族类”，带着高利贷之罪的癞斑；“是有君尊的祭司”，被雇工教士的滥调弄得瘫痪；“是圣洁的国度”，或因财富的奢华而烂透，或因贫穷的螫刺而苦毒；“是属上帝的子民”，被种姓的咒诅扭曲成路西弗自家的玩物；而在这个个人主义的群魔殿里，软弱的、怯懦的、多虑的、受苦的，都被推到一边，或被踏进泥里。
+我要你坦白地直面真理（烟斗续道），因为天晓得，它对你已够坦白了。教会基督教与往昔那衰竭的犹太教争着做头等的失败。撇开那些纯属地方与时代的东西不谈，那座注定倾覆的东方城市的长长罪状里，没有一条不能以令人作呕的精确、加上更重的语气，原样重申于今日地球上任何一个溃烂着的伪基督教社群。哥拉汛与伯赛大，在你们中间不乏对应之物。人又一次推翻了他的造物主的设计。芥菜种已长成大树，但污秽的雀鸟栖在它的枝上。最深的羞辱的符号，已成为宫廷飞蛾与职业刺客最引以为荣的勋章，可它已不再是基督的十字架。十八个半世纪向上帝之国盲目的摸索，竟见一个被理想化的弥赛亚供奉在现代的万神殿里，而你们自己“是被拣选的族类”，带着高利贷之罪的癞斑；“是有君尊的祭司”，被雇工教士的滥调弄得瘫痪；“是圣洁的国度”，或因财富的奢华而烂透，或因贫穷的螫刺而苦毒；“是属上帝的子民”，被种姓的咒诅扭曲成路西弗自家的玩物；而在这个个人主义的群魔殿里，软弱的、怯懦的、多虑的、受苦的，都被推到一边，或被踏进泥里。
 
 ===Original===
 
@@ -234,7 +222,7 @@ I jist merely ast for work﻿—not havin’ heard about the H﻿—﻿—﻿s t
 “H——家我认识，”我喊道。“他们要开锯木厂的话，你什么时候听说的？”
 “哦！就是今天上午。我得请你说话大点儿声。我时运不济，耳朵有点背。大多数人跟我处久了都看得出来，不过我想也许你没留意。那是六年前落下的，在邦加里野蛮人中间挖土豆，头上着了凉。”
 “我替你难过。”
-“事情是这样。今儿早上那家伙把我轰出他的地方之后，你猜我碰上谁——一个小伙子带着他的姑娘，坐着一辆白马拉的轻便车，去野餐。那是农家人里偶尔会碰上的那种客气、心好的年轻人。姓M——，叫阿奇。说不定你也认得；他是E——主日学的监督。说实在的，我跟着H——家的打谷机，在他老子的地里转过整整四年；所以他今天早上看见我，开口便是：‘喂，安迪！找活儿干哪？’下一句便是：‘唉，我们这儿没活给你，实在抱歉’——或者诸如此类的话——‘不过，’他说，‘H——家要在河对岸上游十五到二十英里的地方开一家锯木厂。他们不会比得上你，’他说，‘可你若跟他们处不来，’他说，‘就径直回我们家来，咱们再想法子，’他说。所以我就奔锯木厂去。”
+“事情是这样。今儿早上那家伙把我轰出他的地方之后，你猜我碰上谁——一个小伙子带着他的姑娘，坐着一辆白马拉的轻便车，去野餐。那是农家人里偶尔会碰上的那种客气、心好的年轻人。姓M——，叫阿奇。说不定你也认得；他是E——主日学的监督。说实在的，我跟着H——家的打谷机，在他老子的地里转过整整四年；所以他今天早上看见我，开口便是：‘喂，安迪！找活儿干哪？’下一句便是：‘唉，我们这儿没活给你，实在抱歉’——或者诸如此类的话——‘不过，’他说，‘H——家要在河对岸上游十五到二十英里的地方开一家锯木厂。他们不会袖手看你吃亏的，’他说，‘可你若跟他们处不来，’他说，‘就径直回我们家来，咱们再想法子，’他说。所以我就奔锯木厂去。”
 
 ===Original===
 
@@ -250,7 +238,7 @@ Now that man’s deafness was genuine, and I spoke in my ordinary tone, yet the 
 ===Chinese===
 
 “那好，伙计，我希望你在那儿顺利。”
-“说得是。事就成了一半。最糟的是，你跟一个伙计处上了，却守不住他。去年冬天我跟一个生瓜蛋子的新客搭档干活，在扬科河上开地。那人好得很——叫汤姆——可碰巧，我们分包给一个叫乔·柯林斯的家伙，我们打算攒钱，就只支口粮钱；可这个乔·柯林斯竟然偷偷把工钱领了个干净，跑路了。于是我们俩栽了。给做工的人做工，再小心也不为过。汤姆逮着他那天，我可不乐意站在乔·柯林斯的靴子里。汤姆是个苏格兰人。唉，遭了这样的难，我们去了拉克伦河，叫苍蝇蛆祸害得干干净净；汤姆承着另一个伙计去布朗山矿，顶了个界桩骑手的缺；我没活干，只好握手分手。我最后一个铜板也舍得给那家伙。”
+“说得是。事就成了一半。最糟的是，你跟一个伙计处上了，却守不住他。去年冬天我跟一个生瓜蛋子的新客搭档干活，在扬科河上开地。那人好得很——叫汤姆——可碰巧，我们分包给一个叫乔·柯林斯的家伙，我们打算攒钱，就只支口粮钱；可这个乔·柯林斯竟然偷偷把工钱领了个干净，跑路了。于是我们俩栽了。给做工的人做工，再小心也不为过。汤姆逮着他那天，我可不乐意站在乔·柯林斯的靴子里。汤姆是个苏格兰人。唉，遭了这样的难，我们去了拉克伦河，穷得一干二净；汤姆承着另一个伙计去布朗山矿，顶了个界桩骑手的缺；我没活干，只好握手分手。我最后一个铜板也舍得给那家伙。”
 “我相信你舍得。不过我正想着那个乔·柯林斯。对一名命名学的研究者，这是个极不吉利的组合。约瑟夫暗示暗地里的伪善，而柯林斯却是正直的担保。设想把宽箭徽与荣誉军团十字勋章织成一个花押！”
 “你那条狗可真是凶相毕露的一条。我从来没见过像它那样的。唉，我想我该上路了。这家锯木厂在哪儿，我只有个粗略的印象；河这边又没什么人可打听；我的眼睛也不大好使。跟你道别了。”
 “你抽烟么？”我问，一面给自己那只智慧的黄色海泡石烟斗添烟。“这烟你可以来一块试试。”
@@ -388,7 +376,7 @@ Pup had remained yelping and dancing on the bank for a few minutes after my emba
 
 那命定的时刻，便是我落笔写定决心的一刻；因为一台完全平衡的引擎误出直线的可能性，还不及我背弃诺言的可能性。
 另一个看似无足轻重的抉择，是在我的守护天使提议渡河时抽一斗烟、而我以赶路为辞谢绝的时候被接受的。你说，这是个乳臭未干的小抉择么？我告诉你，还没等它跑完自己的路，它就成了一把老骨头。装烟点烟原要占去三四分钟，我本该来得及看见一场迫近的危险，及时提防。可我扳错了道岔，除了一路走到头，别无他法。哪怕换成你自己的精明与手腕，能否把这趟注定的行程驶到一个不那么伤心的结局，你自己去评断吧。
-我两手交替拉着铁丝，把树皮舟摇晃到河心，忽然发现不到五十码处，一棵十二到十五吨排水量的枯树，正顺流驶往南澳大利亚。它约莫五分之四沉在水下，上侧又没有枝桠，本可以从铁丝底下过去的，只是它的前端立着一个树根的残桩，粗如你的身体，高出水面约莫五英尺。说那棵树是“带根之木”，我无非是想暗示那部分躯体的重大：与其把它看作一棵带着根的树，不如把它看作一条带着树的根。它在我心里至今保持的，仍是这副面貌。
+我两手交替拉着铁丝，把树皮舟摇晃到河心，忽然发现不到五十码处，一棵十二到十五吨排水量的枯树，正顺流驶往南澳大利亚。它约莫二十分之十九沉在水下，上侧又没有枝桠，本可以从铁丝底下过去的，只是它的前端立着一个树根的残桩，粗如你的身体，高出水面约莫五英尺。说那棵树是“带根之木”，我无非是想暗示那部分躯体的重大：与其把它看作一棵带着根的树，不如把它看作一条带着树的根。它在我心里至今保持的，仍是这副面貌。
 把树皮舟拉回岸边、把铁丝沉入水底，时间已不够一半；我便做了退而求其次的事。枯木逼近时，我小心地站起身，把铁丝举到足够越过根桩的高度。它越来越近；它会在树皮舟三四英尺外漂亮地擦过；再过几秒钟，那根桩便会从铁丝底下滑过去了——
 小狗在我上舟之后，还在岸上又跳又吠了好几分钟——猎袋鼠犬怀着烧炭人对洗澡的仇恨——但终于绝望，扑进了水里，正迅速接近，而我还在明智地估量那根桩的高度，脚下平衡着那只不稳的树皮舟。
 
@@ -404,7 +392,7 @@ After returning to the surface and coughing about a pint of water out of my nose
 ===Chinese===
 
 根桩离铁丝还有六英寸时，小狗的下巴和前爪已搭上船舷；再过三秒钟，我一只手死死抱住根桩，另一只手还机械地攥着绷紧的铁丝；小狗正朝枯木游去；而劈栅人的树皮舟，已进了戴维·琼斯的储藏室。又过了半分钟，铁丝断裂，小狗和我成了甲板乘客，坐着带根之木，往“食鸦者”的国度去了。
-我的慌乱，不亚于我此刻的平静。我打算就当什么事也没发生，照直去B——家，把早晨游过河的不便忍下来。其间，虽被溅得透湿，我口袋里的东西倒还都干着。我的树皮舟在“皇家乔治号”式地沉没时，我恰好离根桩那么近，我还特地为这份好运向自己道贺。我的树皮舟——嗯，严格说，那是劈栅人的树皮舟；可事故总是要出的；而且我确信，没有一个人看见我离开大路转向河边。
+我彼时一点也不慌乱，就跟此刻一样。我打算就当什么事也没发生，照直去B——家，把早晨游过河的不便忍下来。其间，虽被溅得透湿，我口袋里的东西倒还都干着。我的树皮舟在“皇家乔治号”式地沉没时，我恰好离根桩那么近，我还特地为这份好运向自己道贺。我的树皮舟——嗯，严格说，那是劈栅人的树皮舟；可事故总是要出的；而且我确信，没有一个人看见我离开大路转向河边。
 我的衣裳是最薄的那种。我把它们脱下来，用手帕包起。我在包袱上按出一个凹窝，套住我的头顶，用弹力腰带把它扎住，腰带咬在牙间。你一定常常注意到：顶着自己的衣裳游泳，主要的困难在于包袱随着每一下划水前后颠荡。可当我轻轻滑进水里、朝“菜园”那侧岸边划去时，我的安排再完备不过了。
 划出几码，我那忠实的同伴——如今独自留在枯木上——按他亚种的惯例，扬声悲号起来。
 “来呀，小狗！”我头也不回地喊道；下一刻，我觉得仿佛一只大猎袋鼠犬腾空弹跃过二十英尺的空间，稳稳落在我的包袱上。
@@ -420,7 +408,7 @@ And the mosquitos. Well, those who have been much in the open air, in Godiva cos
 ===Chinese===
 
 沿着河的曲湾，这里必在劈栅人渡口以下一英里半；时光也已流逝，因为落日正从林隙里喷射着光焰，它的倒影沿一段笔直的河身铺开半英里炫目的辉芒。
-喏，虽然墨累河是世上最弯曲的河，它的大势却是自东径直向西。因此，倘若你漂在一根枯木上，遥远，无友，忧郁，迟缓；站立着，像那尊杀蜥蜴的阿波罗，一只手搭着身旁的树桩，为加深你与那件精美古物的相似，衣着一味素净、别无他物——倘若你正悲切地省悟到你最好的衣裳连着口袋里的一切都已失落，其中还有一只相当可靠的手表——倘若除此之外，那个一无所有的背行囊者的忍耐面孔，正浮上你的心头，直逼你不由自主地咕哝“哦，尤利乌斯·凯撒！你还有神力呢！”——而你道德天性里那难堪的一半，还在提醒你：你原本可以拥有价值四镑上下的“天国债券”，只消把你不义的玛门存进天国的证券里，好在朝圣的尽头等候你；可你既没把玛门存进天国的证券，如今便被双重剥夺了把它留存在朝圣者的行囊里的权利，因为你既无证券，也无玛门——在这样的情形下，我说，你岂不是大有可能背对落日，朝北岸游去，而不肯做一道代数方程来查明河该往哪边流？我就是这么干的。我心里从没闪过维多利亚会位于新南威尔士之北这个念头。
+喏，虽然墨累河是世上最弯曲的河，它的大势却是自东径直向西。因此，倘若你漂在一根枯木上，遥远，无友，忧郁，迟缓；站立着，像那尊杀蜥蜴的阿波罗，一只手搭着身旁的树桩，为加深你与那件精美古物的相似，衣着一味素净、别无他物——倘若你正悲切地省悟到你最好的衣裳连着口袋里的一切都已失落，其中还有一只相当可靠的手表——倘若除此之外，那个一无所有的背行囊者的忍耐面孔，正浮上你的心头，直逼你不由自主地咕哝“哦，尤利乌斯·凯撒！你还有神力呢！”——而你道德天性里那难堪的一半，还在提醒你：你原本可以拥有价值四镑上下的“天国债券”，只消把你不义的玛门存进天国的证券里，好在朝圣的尽头等候你；可你既没把玛门存进天国的证券，如今便被双重剥夺了把它留存在朝圣者的行囊里的权利，因为你既无证券，也无玛门——在这样的情形下，我说，你岂不是大有可能把落日留在左手边，朝北岸游去，而不肯做一道代数方程来查明河该往哪边流？我就是这么干的。我心里从没闪过维多利亚会位于新南威尔士之北这个念头。
 喊哑了嗓子，用手指打着呼哨直到嘴唇麻木，我才让小狗在南岸——我以为是维多利亚的一侧——我上岸处的对岸现出形来。等我把他诱下水、游到我身边，短短的暮色已尽，夜幕垂落，黑暗，无星，炎热，充满电。
 还有蚊子。嗯，凡是常在露天——穿着戈黛娃装束——熬过十一月那些漆黑、汗湿的夜晚，在库珀湖畔、或高尔本河下游、或墨累河沿岸一带待过的人，无须多提醒；至于没有这等阅历的人，任何描摹也不能传达一个恰当的概念。
 
@@ -568,9 +556,9 @@ Like Enoch Arden (in my own little tinpot way) I turned silently and sadly from 
 
 那声响又重复了一次；随后马车动了，哈利的声音在远处渐渐微弱，成为一片模糊的咕哝——他正为两个姑娘这新的一幕不知羞耻而数落着她们。
 我正拿不定主意要不要再跟下去，忽见路对面有一点灯火。我朝它走去，先跨过一道原木加垫木的栅栏——围着一圈粗粗犁过的休耕围场——又跨过一道双横木的栅栏；一路纳闷：白日里经过时怎么从没留意过这处地方。终于，在离大路四分之一英里处，一座白房子隐然现于眼前，前窗里亮着灯。我开了花园的门，不多时便蹲伏在窗下，打量屋内的情形。
-一个中年妇人坐在桌旁补袜子；灯的另一侧坐着一个发育长成的姑娘，穿着节日的衣裳，两肘支在桌上，手指插在头发里，读着一份什么画报；一个小男孩蹲在姑娘的椅子背后，正往她的卷发器上系一条负鼠尾巴。
+一个中年妇人坐在桌旁补袜子；灯的另一侧坐着一个发育长成的姑娘，穿着节日的衣裳，两肘支在桌上，手指插在头发里，读着一份什么画报；一个小男孩蹲在姑娘的椅子背后，正往她的臀垫上系一条负鼠尾巴。
 像伊诺克·阿登（Enoch Arden）一样（以我自己的小家子气的方式），我默默而忧伤地从窗前转身走开，因为那一伙人并不需要我。我原想绕到后院去找一间伙计棚；可还没回到门口，就踩上了一株豪猪仙人掌，一时之间把什么都忘到了脑后。随后，当我躺在门外地上，抚着脚心，用这个念头宽慰自己——勇士与命运的暴风雨搏战，是值得诸神赞赏的景象——一条白狗已从后院飞也似的绕出来，像一件未临之事把影子投在前头似的，朝我直扑过来。
-“咬他，小狗！”我嘘声喝道。这就够了。小狗一身白色，在黑暗里看不见形影；它那猎鹿犬的血统，一旦当真办起差来，煞是可怕。逐客役这份差事，有它的权利，也有它的义务；不出半分钟，那条农家犬便发觉，这些义务里有一项，要求一种多面的本领，而造化偏偏忘了赋予他。他发觉，纠缠、僵咬、撕嚼那套老把式，对付同路数的打法虽还够用，可一撞上这路快咬快放的打法，就只成了书本上的空论。
+“咬他，小狗！”我嘘声喝道。这就够了。小狗一身石板灰的毛色，在黑暗里看不见形影；它那猎鹿犬的血统，一旦当真办起差来，煞是可怕。逐客役这份差事，有它的权利，也有它的义务；不出半分钟，那条农家犬便发觉，这些义务里有一项，要求一种多面的本领，而造化偏偏忘了赋予他。他发觉，纠缠、僵咬、撕嚼那套老把式，对付同路数的打法虽还够用，可一撞上这路快咬快放的打法，就只成了书本上的空论。
 
 ===Original===
 
@@ -611,9 +599,7 @@ Why, the district was fairly bristling with this class of people! I had never se
 There was more of it, but it fell unheeded on my ears. I paused, and thought vehemently. The white horse in the buggy, and Archie M﻿—﻿—, Superintendent of the E﻿—﻿— Sunday School, with his girl! No wonder I had met so many people, and all going in the same direction.
 
 ===Chinese===
-
-这一回，前方偏左一点的地方，传来了缓慢的马蹄声和一片低低的、不成言语的咕哝，给了我新的希望。有先前几番失手的教训，我想最好还是放弃我们这个物种的威严大半所仰仗的直立姿势。于是我四肢着地，像一只狼蛛般爬行，直到分辨出两匹马并辔缓行，紧紧挨在一处；两个骑者叠作一团的轮廓模糊难辨；那低低的、鸽子似的咕哝，正是从这一团结合体里发出来的。
-一种体贴入微的本能催我停步，好让那对暹罗连体双子安然过去；无奈我恰恰挡在正道上，就在我往旁边爬开的一刻，其中一匹马伸长了脖子，鼻息低而绵长地打了一声鼾，用他那粗绒似的鼻子碰了碰我的背。随即是两声急促的惊喷；两匹马同时向外闪身，夹在中间的两个灵魂只落得一记闷响，跌在地上，两颗心一齐扑腾作响。尽管我满心歉疚与同情，羞耻仍逼着我悄然无声地溜开，听凭那两个灵魂自己去解缠脱身、各显神通地捉他们的马。
+这一回，前方偏左一点的地方，传来了缓慢的马蹄声和一片低低的、不成言语的咕哝，给了我新的希望。有先前几番失手的教训，我想最好还是放弃我们这个物种的威严大半所仰仗的直立姿势。于是我四肢着地，像一只狼蛛般爬行，直到分辨出两匹马并辔缓行，紧紧挨在一处；两个骑者叠作一团的轮廓模糊难辨；那低低的、鸽子似的咕哝，正是从这一团结合体里发出来的。一种体贴入微的本能催我停步，好让那对暹罗连体双子安然过去；无奈我恰恰挡在正道上，就在我往旁边爬开的一刻，其中一匹马伸长了脖子，鼻息低而绵长地打了一声鼾，用他那粗绒似的鼻子碰了碰我的背。随即是两声急促的惊喷；两匹马同时向外闪身，夹在中间的两个灵魂只落得一记闷响，跌在地上，两颗心一齐扑腾作响。尽管我满心歉疚与同情，羞耻仍逼着我悄然无声地溜开，听凭那两个灵魂自己去解缠脱身、各显神通地捉他们的马。
 这时，马车的灯已近到五十码之内。我知道，车上的人看外面的黑暗该有多么浓重，便绕了个圈子，转到车后。那是一辆单座轻便马车，一匹白马，正缓步而行；灯光背后的黑暗里，隐约可辨两个人影。我跟了一段，想听听他们自报家门。他们是这样报的：——
 “喂，阿奇，我可要叫了。”
 “我的心肝宝贝儿——”
@@ -626,7 +612,6 @@ There was more of it, but it fell unheeded on my ears. I paused, and thought veh
 “好了好了，宝贝儿。现在吻我一下吧。”
 “好的，阿奇，我的宝贝心肝。”
 还有不少这类言语，但都从我耳边白白过去了。我停步，剧烈地思索起来。马车里那匹白马，还有阿奇·M——，E——主日学校的校长，携着他的姑娘！难怪我一路遇见了这么多人，而且全都朝着同一个方向去。
-
 ===Original===
 
 They were the sediment of the picnic party, returning from their orgy. Here was the lost chord. The whole truth flashed upon me. Now, the solid earth wheeled right-about face; east became west, and west, east. I recognised the Victorian river road, because I saw things as they were, not as I had imagined them﻿—though, to be sure, I still saw them as through a glass, darkly.
@@ -637,7 +622,7 @@ But if, after closing our eyes in death, we open them on an appreciable hereafte
 
 他们是野餐会上沉淀下来的渣滓，正从他们的狂欢里归来。这就是那根失落的和弦。全部真相倏然照亮了我。此刻，坚实的大地向后转了个正；东成了西，西成了东。我认出了那条维多利亚的沿河路，因为我看事物是就其本相看，不是照我想象看——虽然不错，我依旧是仿佛对着镜子观看，模糊不清。
 我那精于世故的朋友，让我们从中领受一个教训吧。你若从不曾在丛林里迷失过，你这份免疫绝非你聪明的明证，倒宁可说是你在荒野中阅历浅薄的证明。你若迷失过，你当记得，一旦撞见一处你认得的地方，谬误怎样倏然被真理的一闪所取代；这一替易不凭你判断的意志，全然出于事实呈现之力——那事实，是你个人的迷误无论何等真诚、何等执拗都不曾触动分毫的，也是你从此再无立场加以否认的。我素来怀有一个强烈的印象：这景象与死后随之而来的启示极其相似——也就是说，倘若个体的意识得以保存的话；此事绝说不上确定，而在我看来，也未必显然可欲。
-但倘若我们在死亡中阖眼之后，再睁开眼来，面对一段可以感知的来世——中间无论隔着一秒那不可察觉的几分之几，还是一百万个世纪——那么几乎可以断言：在我们多数人眼里，真正的东将证实是从前的西南，真正的西将从前的东北。到那时，多少所谓的德行将要消隐；多少惹厌的怪癖将要辉耀出上帝的荣光？有一点是确定的：一切超出最简朴糊口之外的私财，将显得像街沟里的捞获物；时髦将像叮满腐尸的镀金苍蝇；“运动”将显得是连白痴也要为之蒙羞的愚行；为王权、贵族或资本而列阵的武力将显得像——嗯，究竟像什么呢？
+但倘若我们在死亡中阖眼之后，再睁开眼来，面对一段可以感知的来世——中间无论隔着一秒那不可察觉的几分之几，还是一百万个世纪——那么几乎可以断言：在我们多数人眼里，真正的东将证实是从前的西南，真正的西将证实是从前的东北。到那时，多少所谓的德行将要消隐；多少惹厌的怪癖将要辉耀出上帝的荣光？有一点是确定的：一切超出最简朴糊口之外的私财，将显得像街沟里的捞获物；时髦将像叮满腐尸的镀金苍蝇；“运动”将显得是连白痴也要为之蒙羞的愚行；为王权、贵族或资本而列阵的武力将显得像——嗯，究竟像什么呢？
 
 ===Original===
 
@@ -741,7 +726,7 @@ I was pacing along at the double, when a lighted window, a couple of hundred yar
 
 ===Chinese===
 
-等这阵喧嚣纷扰过去，我还须请你赏我一个地址，以便——话到此处，我的对手突然开了声。
+等这阵喧嚣纷扰过去，我还须请你赏我一个地址，以便——”话到此处，我的对手突然开了声。
 在我多事的生涯里，我屡屡有机会观察到：女人一旦陷入窘境，第一个冲动便是放出野性的回声四散飞扬；而男人则或抗或顺，都默不作声，顶多从牙缝里磨出几个坏字眼。因此，当那双我正动手解开的————的合法主人，猛然用一声双管猎枪似的尖叫把天穹劈裂时，我心头一闪：他必是我们在小说里常读到的那些德莱西·埃文斯（De Lacy Evans）之流。两秒钟内我已跑出五十码，竭力想在这桩案子两种彼此抵触的反常之间择一而信。略一思量，概率的天平便强烈偏向另一方，不利于那种我在实际生活中从未遇过的伪装；但这时我已听见马蹄声从两侧急速迫近。一群随机的看客眼看要侵犯我的匿名，这使我的处境从神话学的观点看来愈发可赞叹，于是我立刻翻过栅栏，卧进一丛蒺藜草里。
 其后几分钟内，几个骑马的人来到方才那桩未遂暴行的现场。确数我自然说不出，只能凭声音判断，也许有六人上下。接着是一阵热烈的交谈——有几句，我以为，出自女人的嗓音——随后整队人马沿栅栏踏蹄而去，紧贴着我的埋伏，直到声息杳然。
 蚊子比先前更凶了。我拔了两把草棵，补上先前想把德·埃翁骑士（Chevalier d’Eon）的————哄骗到手时扔掉的那两根细枝。我的主意已定。我不再向这不可理喻的世代求告了。我要沿河路走上八到十英里，然后寻一处僻静地方，等天光的第一瞥。我开始责怪自己：阿奇无意间给了我经度的时候，我竟不曾一直朝前走。黑夜里要到家，当然全然无从谈起；我能做的，只是朝大致正确的方向瞄准而行。
@@ -763,7 +748,7 @@ Approaching the house, I judged by the style of window curtains that the light w
 
 ===Chinese===
 
-像弗兰肯斯坦（Frankenstein）那不幸的怪物，我彼时也渴望人的近旁；虽则，像它一样，我遇到的只有惊骇的拒斥。你会注意到，雪莱夫人以真正女性的细腻，避免用明白的语言说出：那位学者忘了给他的反常造物装备一双————。但我想，弗兰肯斯坦在这件事上的疏忽，尽足解释那种对人类家居的鬼祟围困、那种对人的近旁的哀婉迷恋——它们久久不肯接受回绝。有了————，人便如云石般完整，如磐石般立定，如包罩四合的天风般广阔周全。没有————，无从装备的人，不过是这样一个可怜、赤裸、两股叉开的畜生，正如你。————这道标准，是现代文明的拉布兰军旗（Labarum）。凭此记号，我们必将得胜。自墨累河畔那一夜以来，我总觉着，每一双我看见挂在布店门前的————，都俨然堂堂地在它最宽阔的部分镌着卷曲的纹章铭文：in hoc signo vinces（以此为号，必获全胜）！也是自那时起，我注意并谴责那种不值一提的讽刺：它让那位梦游症式的拉曼却骑士只穿着一件内衣去砍酒囊——“后面只遮到背的腰际，”我们的一种译本说，“前面还要短些；露出一双腿，很长，很瘦，毛很多，很脏。”奇哉！想想看：那在理性上高贵、在才能上无限、等等等等的人，他的威严竟全然系于一双————。可生活就是这样。
+像弗兰肯斯坦（Frankenstein）那不幸的怪物，我彼时也渴望人的近旁；虽则，像它一样，我遇到的只有惊骇的拒斥。你会注意到，雪莱夫人以真正女性的细腻，避免用明白的语言说出：那位学者忘了给他的反常造物装备一双————。但我想，弗兰肯斯坦在这件事上的疏忽，尽足解释那种对人类家居的鬼祟围困、那种对人的近旁的哀婉迷恋——它们久久不肯接受回绝。有了————，人便如云石般完整，如磐石般立定，如包罩四合的天风般广阔周全。没有————，无从装备的人，不过是这样一个可怜、赤裸、两股叉开的畜生，正如你。————这道标准，是现代文明的拉布兰军旗（Labarum）。凭此记号，我们必将得胜。自墨累河畔那一夜以来，我总觉着，每一双我看见挂在布店门前的————，都俨然堂堂地在它最宽阔的部分镌着卷曲的纹章铭文：以此为号，必获全胜（*in hoc signo vinces*）！也是自那时起，我注意并谴责那种不值一提的讽刺：它让那位梦游症式的拉曼却骑士只穿着一件内衣去砍酒囊——“后面只遮到背的腰际，”我们的一种译本说，“前面还要短些；露出一双腿，很长，很瘦，毛很多，很脏。”奇哉！想想看：那在理性上高贵、在才能上无限、等等等等的人，他的威严竟全然系于一双————。可生活就是这样。
 走近那所房子，我从窗帘的样式判断，灯光在一间卧室里。我走到前门，敲了敲门。
 “谁呀？”一个令人泄气的女高音问。
 “一个顶可怜的人，被命运的鞭挞打驯了，”我谦卑地答。“老板在家吗？”
@@ -817,7 +802,7 @@ It may surprise the inexperienced reader to know that I had often before found m
 与此同时，快乐的虫豸便是他：他的微光既驱散这普遍黑暗的一星半点，又照亮自己一面嗡嗡飞、一面作着哲学冥想、无所萦怀的路——
 就在这里，我踩上一样有你手腕那么粗的东西——圆而滑，我的重量一压上去，它便猛地一弹、扭动起来。我不知不觉地整整腾空三英尺，此后带着一种主观的不满继续我艰难的行程——这不满，我怕是无补于我的哲学的体面；说实话，我心里正盘算：人既然在比喻上是只莫波克鹰鸮，倘若在一切便宜都在这个方向的时候真能变成一只，那该多占便宜；甚至觉得，纵拿我的官方威严去赌一双————也在所不惜：朗费罗绝不会向那可欢迎的、三番祈求过的、最美好的、最受爱恋的夜致以呼告，倘若他尝过在赤身裸体——那乐园的状态——里挣着穿行漆黑炼狱的滋味，而这联想的不协调又压在他的心头。又是无知；可生活就是这样。
 从林缘到那堆火约四分之三英里；我想这一程花了我一个钟头。那堆火到底还是被弃下的，也几乎烧尽了；但我很快升起一柱好烟，从蚊子那里得了缓解。从大路过来的那一段已叫我一时探险够矣；于是我把火分成三堆，每堆上覆以树皮与碎屑，躺卧其间，好生歇息，把这件事从头到尾细想一番。
-没阅历的读者或许会吃惊：类似的赤身状态，我从前已屡屡陷于其中，而且是在远为显眼的场合。我曾一再发现自己正在“绕街区散步”，或正沿着挤满会众的教堂走道昂然下行，众人点头相顾之中；及至醒来，才发现那虚幻的盛典已消散净尽，我自己的显眼也换成了更可喜的湮没无闻。所以，在我今晚追忆的这些磨人事件里，醒来的指望从未完全离开过我的心头；此刻，我躺卧欲睡，小狗在旁，三码之内连一只蚊子也没有，我忽然想到：倘若我不靠醒来脱出这桩困境，也会靠别的什么脱出去。哲学低语道：一切尘生的忧患不但错误，而且无益。
+没阅历的读者或许会吃惊：类似的赤身状态，我从前已屡屡陷于其中，而且是在远为显眼的场合。我曾一再发现自己正在“绕街区散步”，或正沿着挤满会众的教堂走道昂然下行，身上光溜溜一丝不挂；及至醒来，才发现那虚幻的盛典已消散净尽，我自己的显眼也换成了更可喜的湮没无闻。所以，在我今晚追忆的这些磨人事件里，醒来的指望从未完全离开过我的心头；此刻，我躺卧欲睡，小狗在旁，三码之内连一只蚊子也没有，我忽然想到：倘若我不靠醒来脱出这桩困境，也会靠别的什么脱出去。哲学低语道：一切尘生的忧患不但错误，而且无益。
 
 ===Original===
 
@@ -877,7 +862,7 @@ It was some minutes before I became my own philosophic self again. Then I crept 
 
 ===Chinese===
 
-我借着鞭杆灌丛的丰饶掩蔽，下到水塘，悄没声息地游过，弓着身子沿排水沟疾进，直到借旧草垛遮断了宅子的视线，最后才在最远于宅子的那面草垛上一处便利的凹窝里就了位。果然，休耕地上有一条牲口道，排水沟上、紧挨我的藏处有一道涵洞。杰姆不久便会顺着那条道走向宅子。而既然我这不幸的境况，看起来同外邦人的天性似乎比同不列颠人的天性更相容，我便打算带一点外国腔调招呼他，说明我的难处，并以pour l’amour de Dieu（看在上帝的份上）求他给我拿一双他的————来。我的名字将是弗朗斯瓦·邦茹尔（Frongswaw Bongjoor）。
+我借着鞭杆灌丛的丰饶掩蔽，下到水塘，悄没声息地游过，弓着身子沿排水沟疾进，直到借旧草垛遮断了宅子的视线，最后才在最远于宅子的那面草垛上一处便利的凹窝里就了位。果然，休耕地上有一条牲口道，排水沟上、紧挨我的藏处有一道涵洞。杰姆不久便会顺着那条道走向宅子。而既然我这不幸的境况，看起来同外邦人的天性似乎比同不列颠人的天性更相容，我便打算带一点外国腔调招呼他，说明我的难处，并求他看在上帝的份上（*pour l’amour de Dieu*）给我拿一双他的————来。我的名字将是弗朗斯瓦·邦茹尔（Frongswaw Bongjoor）。
 我背靠草垛坐下，缓缓呼吸，因为杰姆已在望，纵着从容的驰步而来，两分钟内已进到五十码之内。就在那时，希望暂且向这世界告别，一股寒战顺着我的脊骨跑下。我惊骇欲绝，却不敢挪出我的壁龛，拼命从那悬出的檐缘揪下一把把爱尔兰羽毛似的草穗，权作一面屏障；因为“杰姆”竟是一位身量极好的年轻女人，不备鞍，像晒衣夹似地跨骑着马；她体形的优美轮廓以亚马孙女杰的胆气炫露着，那胆气仿佛使她同我自己一样可怕。我的额头淌着诚实的汗，一面从前面所说的那点可怜的掩蔽里，看她把马从涵洞旁荡开，直送向排水沟；并且，带着那种由危险生出的对琐细之物的着迷——在像我这样的处境里，你一定常常体验过——我注意到她柔韧的腰身随着马的腾跃，轻捷地一起一伏。于是，那辫成的头发像粗缆绳般在她背上翻拍起伏，她从这幕景象里消失了。她初现在我眼前时，是一道欢愉的幻影；但我所经的情感反冲，来得再快、再足也不过如此。
 过了几分钟，我才恢复成我那哲学的自己。随后我爬到草垛的角上，侦察那座宅院。
 
@@ -1017,7 +1002,7 @@ In a couple of hours I was at my camp. In another fifteen minutes I was arrayed 
 他说，过河的事他能替我办。他以打鱼打野鸭为生；只是这些时候告密的人太多，谁想用渔网或水船枪，就得睁大他的天眼。人们犯不着这么讲究，因为有个老Q———昨天又警告又吓唬他；今天一早，天光刚露头，两个小Q———就出来伐红桉的樑木，要盖一座大棚，老家伙本人骑着马沿河挑拣最好的幼树。老Q———是个治安法官（J.P.）。他的宅子就在平地对面，园子一直伸到水塘边。Q———本人是一条血腥狗的两头带一弯。
 早饭后，老头儿供给我抽烟的家什，把我撑过了河。渡河时，因为无话可说，我向他提起我看见安迪穿过平地，显然是从他的营地来。他解释说，头天那背包流浪汉正往一座新锯木厂去，半路遇上厂主之一，告诉他收割之后厂子才开工，同时答应在农场给他活干。于是安迪在归途的薄暮里望见了那亡命人的火；隔着河单方面地交谈几句之后，后者把他渡了过来，留他住了一夜。我提这一笔，只为表明那所谓“赶到即歇”的流浪汉寻活干时精力如何虚耗，尤其他若碰巧是任何身体残疾的受害者。
 到了北岸，我提醒老头儿，我过些时候要回来寻我迷路时丢下的一条狗；他答应我一喊，他就把他的小艇摇过来。
-两个钟头后我到了营地。再过一刻钟，我已披挂上我最好也是仅有的一套。不多会儿，我的马都装备好了；克娄巴特拉状态正佳，在我上马的那片沙床里凶猛地尥起蹶子。又过了一个半钟头，我已在一块好草地上卸鞍、绊住两匹马，那地方与弹簧车停处几乎正对。
+两个钟头后我到了营地。再过一刻钟，我已披挂上我最好也是仅有的一套。不多会儿，我的马都装备好了；克莱奥帕特拉状态正佳，在我上马的那片沙床里凶猛地尥起蹶子。又过了一个半钟头，我已在一块好草地上卸鞍、绊住两匹马，那地方与弹簧车停处几乎正对。
 
 ===Original===
 
@@ -1159,7 +1144,7 @@ I’d like to have a shot at you for a thousand!” I continued, eyeing him gree
 
 ===Chinese===
 
-“我真想为着一千镑跟你打上一赌！”我接着说，贪婪地打量着他。
+我真想告您一状，索赔一千镑！”我接着说，贪婪地打量着他。
 “像我这样的地位，障碍之一，便是你刚才暗示的那件东西，康纳兰先生，”那位地方督军（waywode）几乎毕恭毕敬地答道。“不过，为了公共的福祉，这案子也该追下去。草垛纵然值钱，我也不把它当一回事。”说着他打了个响指。
 “您也许在道义上确信那恶棍是谁，可您的证据必须在法律上攻不可破，”我接着说，专攻他刚才露出的破绽。“我认识一位很体面的人——一位约翰逊先生——在一起与此类似的案子里跌了一千出头。那恶棍是个深沉的角色；他反咬约翰逊非法拘禁。这些四处漂泊的角色，只要够精，总能编造出不在犯罪现场的证明。恕我干预这案子，Q———先生，可是您把我的兴致大大撩起来了。您有证据说这嫌疑纵火犯昨天在河下游某处被人见过——还是在河上游来着？——而您今早又在附近某处见过他。很好。这两处对衣着举止的描摹，会不会彼此严丝合缝，也同那个人——撇开那些证据您也知道他是为非者的那个人——的外貌对得上号？我是说营火边那个恶棍？想想那里给不在场证明留出的空子吧！您把动机留着备用——我记得您是这样说的？恕我冒昧——它够用么？”
 “对一个背上连件衬衫也没有的无赖，用不着多大的动机就够用了，”那位纳税人答道，猛然沸溢起来。
@@ -1258,7 +1243,7 @@ But my difficulties were over for the time being. My loco. had jolted its way ov
 “俺盼着，”她讷讷地说。
 “再见，杰姆，”我说，缓缓松开她的手。
 “再见。”这词听着像一缕晚来的风，亲吻着木麻黄的叶。
-于是那有着温顺褐色眼睛、上唇带着澳大利亚国籍可哀标志的姑娘，回到她简朴的活计里去了。而博德萨夫人的回忆，像一千块砖头砸在我身上。生活就是这样。
+于是那有着温顺褐色眼睛、上唇带着澳大利亚国籍可哀标志的姑娘，回到她简朴的活计里去了。而博德萨特夫人的回忆，像一千块砖头砸在我身上。生活就是这样。
 但我的困难暂时过去了。我的机车已颠簸着驶过那坎坷路段，撞开一处标着V.R.的障碍，抵达下一组道岔。我仍比我的公务领先两三天；而我扎营时抖开的那面备用军旗的口袋里，碰巧遗着一枚走失的二先令六便士银币。
 
 ===Original===

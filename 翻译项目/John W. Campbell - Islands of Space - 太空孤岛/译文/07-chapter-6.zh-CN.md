@@ -166,7 +166,7 @@ Arcot shook his head. "Without a knowledge of nuclear physics, the invention of 
 
 "那么，"富勒若有所思地说，"他们只能等到某位科学家发明了远程望远镜（telectroscope）。"
 
-阿科特摇了摇头。"没有核物理知识，远程望远镜的发明是不可能的。缺乏观测恒星的机会——那些本可以教会他们一些东西的恒星——会延缓他们对原子结构的认识。他们可能在化学和牛顿物理学方面学到很多，在数学上也能走得很远，但即便在那里也会受到制约。比如说，莫里永远不可能发展出自积分演算，更不用说二十年前才发展出来的张量和旋量演算了——若非太空问题催生了这种需求的话。恐怕这样的种族在科学上会远远落后于我们。"
+阿科特摇了摇头。"没有核物理知识，远程望远镜的发明是不可能的。缺乏观测恒星的机会——那些本可以教会他们一些东西的恒星——会延缓他们对原子结构的认识。他们可能在化学和牛顿物理学方面学到很多，在数学上也能走得很远，但即便在那里也会受到制约。比如说，莫里永远不可能发展出自积分演算，更不用说两百年前才发展出来的张量和旋量演算了——若非太空问题催生了这种需求的话。恐怕这样的种族在科学上会远远落后于我们。"
 
 ===Original===
 Suppose, on the other hand, we visit a race that's far ahead of us. We'd better not stay there long; think what they might do to us. They might decide our ship was too threatening and simply wipe us out. Or they might even be so far advanced that we would mean nothing to them at all—like ants or little squalling babies." Arcot laughed at the thought.

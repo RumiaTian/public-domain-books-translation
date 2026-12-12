@@ -133,15 +133,10 @@ Going to a safe in the corner of his parlour, the jeweller, after some searching
 > Draft £5,460 enclosed herein: kindly acknowledge in *London Times*.
 ===Chinese===
 > 本金
-
 > 3,900 镑
-
 > 8 年利息，按 5% 计
-
 > 1,560 镑
-
 > 5,460 镑
-
 > 兹随函附上 5,460 镑汇票一纸；请在*伦敦《泰晤士报》*上惠予见复。
 
 ===Original===
@@ -153,7 +148,7 @@ Going to a safe in the corner of his parlour, the jeweller, after some searching
 
 “Each of you feeling pretty certain that Mrs. Whittingham was not likely to show her face in Sellithwaite again, no doubt!” observed Hollis. “Very interesting, Mr. Malladale. But it strikes me that whether she ever comes to Sellithwaite again or not, Mrs. Whittingham, or whatever her name may be nowadays, is in England.”
 ===Chinese===
-“如笺上所云，随函附来一纸伦敦银行的汇票，票面即如所列之数，”马拉代尔先生接着说，“ 5,460 镑！你们不难相信，起初我简直摸不着头脑：我在纽约并不认得亏欠我钱的人。可是开头的几个数码—— 3,900 镑——点破了这一层——我蓦地想起惠廷厄姆太太和我那条失去的项链。随即我便看穿了内里——显然，惠廷厄姆太太境况兴旺，发了财，而且良心未泯，肯来补偿；本金在此，外加八年的利息。只是接下这笔钱，我心中不无踌躇——我拿不准，这样是否算私和重罪？两位先生自然体谅我这一点小小的难处吧？”
+“如笺上所云，随函附来一纸伦敦银行的汇票，票面即如所列之数，”马拉代尔先生接着说，“5,460 镑！你们不难相信，起初我简直摸不着头脑：我在纽约并不认得亏欠我钱的人。可是开头的几个数码——3,900 镑——点破了这一层——我蓦地想起惠廷厄姆太太和我那条失去的项链。随即我便看穿了内里——显然，惠廷厄姆太太境况兴旺，发了财，而且良心未泯，肯来补偿；本金在此，外加八年的利息。只是接下这笔钱，我心中不无踌躇——我拿不准，这样是否算私和重罪？两位先生自然体谅我这一点小小的难处吧？”
 
 “唔！”霍利斯不置可否地说，“更有趣的题目是——你怎么料理的？不过我想我们已经知道了，”他含笑补了一句。
 

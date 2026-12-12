@@ -56,6 +56,7 @@ Up jumped the little man with a yell, brandishing a knife in one hand and a leek
 “It is the monk! the young man I told you of, who saved me from the Jews the other night! What good angel sent him here that I might thank him?” cried the poor creature, while the tears ran down her black shining face.
 
 ===Chinese===
+
 「犹滴！犹滴！你磨蹭到哪儿去了？彭忒利科斯（Pentelicus）的大理石！暗酒色大海的浪花！马里奥蒂斯湖（Mareotic lake）的百合！你这该死的黑皮肤的安德洛墨达（Andromeda），要你这会儿不把早饭端来，我把你劈成两半！」
 
 里头的门开了，一个高挑柔软的黑女人哆哆嗦嗦地闯了进来，两手满满捧着菜碟；她打扮得是地道的黑人模样：雪白的棉布罩衫，猩红的棉布裙子，头上一条亮黄色的同色头巾，在这暗屋里亮得几乎一里开外都能当路标。她放下碟子，小门房庄重地挥手请菲拉蒙坐到一张小凳上；她则退到一旁，谦恭地站着侍候她的主子老爷——老爷并不屑于把他这整座后宫里唯一的黑美人介绍给客人。……其实这般客气也大可不必；因为可怜的菲拉蒙嘴里那第一口鱼还没来得及咽稳，这位黑女人便猛扑过来，一把捧住他的头，狂喜地在他脸上亲了又亲。
@@ -64,7 +65,7 @@ Up jumped the little man with a yell, brandishing a knife in one hand and a leek
 
 「这是什么？当着我的面！起来，你这无耻的贱货，不然就叫你死！」小门房把她拽得跪了起来。
 
-「这就是那个修士！就是那一夜我把你从犹太人手里救出来的那个年轻人！是什么好天使送他到这里来，好叫我向他道谢？」可怜的女人哭喊着，眼泪从她乌黑发亮的脸上直淌下来。
+「这就是那个修士！就是我跟你提过的、那一夜从犹太人手里救了我的那个年轻人！是什么好天使送他到这里来，好叫我向他道谢？」可怜的女人哭喊着，眼泪从她乌黑发亮的脸上直淌下来。
 
 ===Original===
 “I am that good angel,” said the porter, with a look of intense self-satisfaction. “Rise, daughter of Erebus; thou art pardoned, being but a female. What says the poet?—

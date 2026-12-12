@@ -14,7 +14,7 @@ As you descend, the road winds slightly, with the grey park-wall, built of loose
 
 我出发得晚，走了不过半程稍多，便已盘算着在前头方便之处稍作歇脚，让马歇一歇、喂一喂草料，也替它这位骑手备些慰藉。
 
-约莫四点钟光景，道路沿一道缓坡攀升，从左侧山脉陡然收束处与右侧突兀而起、黑黝黝的一座石山之间，寻出一条穿过岩隘的通路。在我脚下，一座小小茅舍村落依傍着一长排参天山毛榉掩映而卧，矮矮的烟囱从枝叶间透出，袅袅升起细细的泥炭青烟。我左手方向，一片莽苍的园林沿着前述山脉绵延数里而上，草坪蕨丛之间，嶙峋岩石破土而出，历经风霜、满布苔痕。园中星散着错落的林木，在我临近的那座小村落后方愈发浓密，几近成林，将山坡那不规则起伏的坡面，披上一层秀美的、间或斑驳的树荫。
+约莫四点钟光景，道路沿一道缓坡攀升，从左侧山脉陡然收束处与右侧突兀而起、黑黝黝的一座石山之间，寻出一条穿过岩隘的通路。在我脚下，一座小小茅舍村落依傍着一长排参天山毛榉掩映而卧，矮矮的烟囱从枝叶间透出，袅袅升起细细的泥炭青烟。我左手方向，一片莽苍的园林沿着前述山脉绵延数英里而上，草坪蕨丛之间，嶙峋岩石破土而出，历经风霜、满布苔痕。园中星散着错落的林木，在我临近的那座小村落后方愈发浓密，几近成林，将山坡那不规则起伏的坡面，披上一层秀美的、间或斑驳的树荫。
 
 顺坡而下，道路微微蜿蜒，左侧便是那道用乱石砌成、此一处彼一处披满常春藤的灰色园墙，路又涉过一处浅浅的渡口；待我走近村子，穿过林地的几处缺口，我瞥见一幢破败老宅长长的正面，掩映于林木之间，大约坐落在那如画的山腰的半坡上。
 
@@ -178,8 +178,6 @@ I had become interested in the adventure which had occurred in the very scenery 
 
 我对这桩恰发生在我如此着迷的景致之中的奇事，业已生出兴趣；我这位新相识的小驼子，也不费什么力气便被劝动，肯把这段故事讲给我听。待我们各自重新落座，他便这样讲了起来：
 
----
-
 ===Original===
 It was a fine estate when Sir Dominick came into it; and grand doings there was entirely, feasting and fiddling, free quarters for all the pipers in the counthry round, and a welcome for everyone that liked to come. There was wine, by the hogshead, for the quality; and potteen enough to set a town afire, and beer and cidher enough to float a navy, for the boys and girls, and the likes o’ me. It was kep’ up the best part of a month, till the weather broke, and the rain spoilt the sod for the moneen jigs, and the fair of Allybally Killudeen comin’ on they wor obliged to give over their divarsion, and attind to the pigs.
 
@@ -260,7 +258,7 @@ And with that he walks down this passage here, and turns the key in the side doo
 
 "再也回天无力了，"多米尼克爵士说。"最后一个几尼（guinea）也没了；这老宅子跟着也保不住。非卖不可了。我到这里来，自己也说不清为的什么，像个鬼魂似的，最后再四下看一眼，便又要在黑暗里消失。"
 
-说罢，他嘱咐康纳，万一听到他的死讯，务必把他房间里那间小 closet 里的橡木匣子，交给他在都柏林的表弟帕特·萨斯菲尔德（Pat Sarsfield），还有他祖父在奥格里姆（Aughrim）战役中所佩的刀和手枪，以及两三件这类的小玩意儿。
+说罢，他嘱咐康纳，万一听到他的死讯，务必把他房间里那间小壁橱里的橡木匣子，交给他在都柏林的表弟帕特·萨斯菲尔德（Pat Sarsfield），还有他祖父在奥格里姆（Aughrim）战役中所佩的刀和手枪，以及两三件这类的小玩意儿。
 
 他又说："康，人都说，若是魔鬼夜里给了你钱，到了早晨，袋子里便只剩些石子、木屑和果壳了。倘若他当真讲信用，我今夜倒有心跟他做一笔交易。"
 
@@ -456,7 +454,7 @@ Pat Donovan was comin’ up to the great house late that night and after he pass
 
 好吧，二月二十八日清晨到来之时，您猜他心里是何等滋味。
 
-神父依约前来，多米尼克爵士与他阁下就在您所见的那间屋子里，一同祈禱，直到钟敲十二点，又足足多守了一个钟头，并无半点骚乱之象，也无任何东西近得他们身来。神父那夜便宿在宅中，就住多米尼克爵士隔壁的屋子；一切平平安安地过了去，两人像得胜之后的两名战友，握手拥抱。
+神父依约前来，多米尼克爵士与他阁下就在您所见的那间屋子里，一同祈祷，直到钟敲十二点，又足足多守了一个钟头，并无半点骚乱之象，也无任何东西近得他们身来。神父那夜便宿在宅中，就住多米尼克爵士隔壁的屋子；一切平平安安地过了去，两人像得胜之后的两名战友，握手拥抱。
 
 于是多米尼克爵士心想：禁食祷告了这许久，今夜总该好好乐一乐了；他便差人去请邻近六七位绅士来赴晚宴，他阁下也留下一同入席。他们喝着一大碗热腾腾的潘趣酒，葡萄酒更是不计其数，又是咒骂，又是掷骰，打牌、几尼易手，还有那些不堪入耳的艳曲与秽语。神父见势头不对，便悄然溜走了。离十二点钟响已不远之时，多米尼克爵士坐在首席，朗声说道："这是我平生所度过的，最快活的一个三月一日。"
 
@@ -478,9 +476,7 @@ Pat Donovan was comin’ up to the great house late that night and after he pass
 
 绅士们纷纷奔下楼来。砰的一声，大厅门关上。有的举着灯往上跑，有的往下跑。多米尼克爵士已经完了。他们抬起那具尸体，让它肩膀靠着墙；可他身上再没有一丝气息。他已然冰冷，正在僵硬。
 
-那天夜里，帕特·多诺万（Pat Donovan）正往大宅走来；他过了那条小溪——通往大宅的车辙要涉过它——再往这边约莫五十步，他身旁那只狗猛地一个回旋，纵身跳过墙去，在墙里头狂吠起来，那一里地之外都能听见；就在那一刻，有两个人默不作声地从他身旁走过，从大宅那边下来；其中一个矮矮壮壮，另一个身形恰似多米尼克爵士；只是他所站之处，树下灯光稀微，那两人看上去不过是两道阴影罢了；他们走过时，他竟听不见他们的脚步声，吓得紧贴住墙根；待他赶到大宅，只见一片混乱，主人的尸首——脑袋已经砸得稀烂——便躺在那个地方。
-
----
+那天夜里，帕特·多诺万（Pat Donovan）正往大宅走来；他过了那条小溪——通往大宅的车辙要涉过它——再往这边约莫五十步，他身旁那只狗猛地一个回旋，纵身跳过墙去，在墙里头狂吠起来，那一英里之外都能听见；就在那一刻，有两个人默不作声地从他身旁走过，从大宅那边下来；其中一个矮矮壮壮，另一个身形恰似多米尼克爵士；只是他所站之处，树下灯光稀微，那两人看上去不过是两道阴影罢了；他们走过时，他竟听不见他们的脚步声，吓得紧贴住墙根；待他赶到大宅，只见一片混乱，主人的尸首——脑袋已经砸得稀烂——便躺在那个地方。
 
 ===Original===
 The narrator stood up and indicated with the point of his stick the exact site of the body, and, as I looked, the shadow deepened, the red stain of sunlight vanished from the wall, and the sun had gone down behind the distant hill of New Castle, leaving the haunted scene in the deep grey of darkening twilight.

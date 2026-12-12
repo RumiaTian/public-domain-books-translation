@@ -16,55 +16,55 @@ One night, when Brontu was away from home, Aunt Martina heard, or thought she he
 Tormented by the thought, she finally got up. The door was open, and she listened a moment. Yes, undoubtedly someone was talking in Giovanna’s room. Not wishing to strike a light, she attempted to cross the room that separated her own chamber from Giovanna’s, in the dark. She made a misstep, however, and, trying to recover herself, overthrew a chair. “Holy Mary!” she muttered, setting it right again. Then she groped her way to the door, felt for the handle, and tried to open it. It was locked.
 
 ===Chinese===
-这个念头折磨着她，她终于起了床。房门开着，她侧耳听了一阵。没错，乔凡娜房里确实有人在说话。她不想点灯，便摸黑想穿过隔在她卧室与乔凡娜卧室之间的那间屋子。不料一脚踏空，慌忙稳住身子时又碰翻了一把椅子。"圣母玛利亚！"她低声咕哝着，把椅子扶正。随后她摸索着走到门边，摸到门把，想推开门。门锁上了。
+这个念头折磨着她，她终于起了床。房门开着，她侧耳听了一阵。没错，乔凡娜房里确实有人在说话。她不想点灯，便摸黑想穿过隔在她卧室与乔凡娜卧室之间的那间屋子。不料一脚踏空，慌忙稳住身子时又碰翻了一把椅子。“圣母玛利亚！”她低声咕哝着，把椅子扶正。随后她摸索着走到门边，摸到门把，想推开门。门锁上了。
 
 ===Original===
 “What do you want?” demanded Giovanna’s voice instantly.
 
 ===Chinese===
-"你要干什么？"门里立刻传来乔凡娜的声音。
+“你要干什么？”门里立刻传来乔凡娜的声音。
 
 ===Original===
 “Has Brontu got back?”
 
 ===Chinese===
-"布龙图回来了吗？"
+“布龙图回来了吗？”
 
 ===Original===
 “No; why?”
 
 ===Chinese===
-"没有；怎么了？"
+“没有；怎么了？”
 
 ===Original===
 “I thought I heard some one talking. Why have you got the door locked?”
 
 ===Chinese===
-"我好像听见有人在说话。你怎么把门锁上了？"
+“我好像听见有人在说话。你怎么把门锁上了？”
 
 ===Original===
 “Is it locked? I must have done it without thinking,” said Giovanna innocently. “I’ll open it right away; just wait a moment. I was talking to the baby; she wouldn’t go to sleep.”
 
 ===Chinese===
-"锁上了吗？我一定是随手锁的，自己也没在意。"乔凡娜一脸无辜地说，"我这就来开门；稍等一下。我刚才在跟孩子说话，她不肯睡。"
+“锁上了吗？我一定是随手锁的，自己也没在意。”乔凡娜一脸无辜地说，“我这就来开门；稍等一下。我刚才在跟孩子说话，她不肯睡。”
 
 ===Original===
 “Mariedda!” called the grandmother. But there was no response.
 
 ===Chinese===
-"马里耶达（Mariedda）！"奶奶喊了一声。可是没有回应。
+“马里耶达（Mariedda）！”奶奶喊了一声。可是没有回应。
 
 ===Original===
 “Is she asleep now?”
 
 ===Chinese===
-"她这会儿睡着了吗？"
+“她这会儿睡着了吗？”
 
 ===Original===
 “She is just falling asleep.”
 
 ===Chinese===
-"正要睡着呢。"
+“正要睡着呢。”
 
 ===Original===
 In the pause that ensued a painful drama was enacted in the breasts of the two women.
@@ -76,45 +76,44 @@ In the pause that ensued a painful drama was enacted in the breasts of the two w
 “I will get up now and open the door,” said Giovanna presently in a strained voice. But the old woman made no reply. Motionless, a cold chill creeping through her, she *felt* the horrible truth flash into her mind like a sudden glare of blinding light. Giovanna must have a lover, and that lover could be none other than Costantino Ledda. In that moment of searching illumination a thousand little incidents to which she had paid no heed at the time, a thousand little unconsidered trifles, rose up to confront her, and she trembled from head to foot, in a paroxysm of grief and rage. Yet, when Giovanna repeated: “I will open the door right away,” she was able to control herself, and answer quietly:
 
 ===Chinese===
-"我这就起来开门。"乔凡娜随即说道，声音发紧。可老太太没有答话。她一动不动地站着，一股寒意渗遍全身，只觉那可怕的真相像一道刺目的强光，倏地照进她的脑海：乔凡娜一定有了情人，而这情人不是别人，只能是科斯坦蒂诺·莱达（Costantino Ledda）。在那照彻一切的一瞬，当初她全不曾放在心上的一千件小事、一千件细枝末节，全都在她面前浮起对质；她悲愤交加，从头到脚浑身发抖。然而，当乔凡娜再说一遍"我这就来开门"时，她却按捺住了自己，平静地答道：
+“我这就起来开门。”乔凡娜随即说道，声音发紧。可老太太没有答话。她一动不动地站着，一股寒意渗遍全身，只觉那可怕的真相像一道刺目的强光，倏地照进她的脑海：乔凡娜一定有了情人，而这情人不是别人，只能是科斯坦蒂诺·莱达（Costantino Ledda）。在那照彻一切的一瞬，当初她全不曾放在心上的一千件小事、一千件细枝末节，全都在她面前浮起对质；她悲愤交加，从头到脚浑身发抖。然而，当乔凡娜再说一遍“我这就来开门”时，她却按捺住了自己，平静地答道：
 
 ===Original===
 “It’s not worth while; stay where you are.”
 
 ===Chinese===
-"不必了；你待着吧。"
+“不必了；你待着吧。”
 
 ===Original===
 Then she turned, and, crossing the room again in the dark, said to herself with a sort of calm fury: “Now is the time to show them that old Martina is no fool!”
 
 ===Chinese===
-随后她转过身，又摸黑穿过那间屋子，带着一种平静的狂怒对自己说："现在是时候让他们瞧瞧，老马丁娜可不是好糊弄的！"
+随后她转过身，又摸黑穿过那间屋子，带着一种平静的狂怒对自己说：“现在是时候让他们瞧瞧，老马丁娜可不是好糊弄的！”
 
 ===Original===
 Her first impulse was to hurry downstairs and look out to see if anyone had climbed from Giovanna’s window to the roof below, which, in turn, gave on another and still lower roof. But she restrained herself, reflecting very sensibly that if Giovanna saw that she was suspected she would instantly be on her guard. “No, no; this is a time to dissemble, old Martina; to pretend, spy, listen, watch﻿—and then?” What was to happen afterwards? The *afterwards* suggested such a multitude of wretched possibilities that the old woman threw herself on her bed in a torment of agonised conjecture.
 
 ===Chinese===
-她的第一个冲动是赶紧下楼去看个究竟，看看有没有人从乔凡娜的窗口爬下去，登上下面一层屋顶，再由那屋顶通向更低的一层。但她忍住了，很在理地想道：倘若乔凡娜看出自己受了怀疑，立刻就会警觉起来。"不，不；这会儿要的是不动声色，老马丁娜；要装傻，要窥探，要偷听，要盯梢——然后再说？"至于"然后"会怎样？那"然后"引出的种种凄惨的可能多得数不清，老太太一下子扑倒在床上，被痛苦的猜测折磨得死去活来。
+她的第一个冲动是赶紧下楼去看个究竟，看看有没有人从乔凡娜的窗口爬下去，登上下面一层屋顶，再由那屋顶通向更低的一层。但她忍住了，很在理地想道：倘若乔凡娜看出自己受了怀疑，立刻就会警觉起来。“不，不；这会儿要的是不动声色，老马丁娜；要装傻，要窥探，要偷听，要盯梢——然后再说？”至于“然后”会怎样？那“然后”引出的种种凄惨的可能多得数不清，老太太一下子扑倒在床上，被痛苦的猜测折磨得死去活来。
 
 ===Original===
 What would Brontu do if he knew? Poor Brontu! With all his violent temper he was such a good fellow at bottom, and so tremendously in love with Giovanna! But there it was; he was so much in love with Giovanna that he would be perfectly capable of committing some crime should he suspect her constancy. Then, what would become of him? thought Aunt Martina. “Ah, it will be far better for him to know nothing of all this trouble. I will implore Giovanna to be loyal, and not to betray her poor husband. And then﻿—suppose, after all, I should be mistaken! Suppose she really was talking to the baby! Eh, no, no! Some one else was there, and it could have been no one but Costantino. Oh, wretched creature! accursed beggar! Is this your gratitude towards those who have fed and clothed and nourished you? But never mind, we will pay you back! We will drive you out of this house with a whip, naked as when you came into it!” And thus, torn by successive impulses of hatred, pity, fury, and despair. Aunt Martina dragged through the weary night.
 
 ===Chinese===
-要是布龙图知道了，他会怎么样？可怜的布龙图！他脾气尽管暴烈，骨子里却是个好人，而且那样发疯似的爱着乔凡娜！可是问题恰恰在这里：他爱乔凡娜爱得那么深，一旦疑心她不贞，就完全干得出一桩罪案来。到那时他自己会落得什么下场？马丁娜婶婶想。"唉，这些麻烦事，还是一点也别让他知道的好。我要恳求乔凡娜守得住本分，别背叛她可怜的丈夫。再说——万一，我到底还是弄错了呢！万一她真的是在跟孩子说话呢！呃，不，不！方才屋里另有其人，而那人不是科斯坦蒂诺又能是谁。噢，你这下贱东西！你这挨诅咒的叫花子！那些给你吃、给你穿、养活你的人，你就是这样报答他们的？不过不要紧，我们会跟你算账的！我们要用鞭子把你轰出这个家，让你像当初进这个家时一样，赤条条地滚出去！"就这样，仇恨、怜悯、狂怒与绝望轮番撕扯着她，马丁娜婶婶熬过了那漫漫的长夜。
+要是布龙图知道了，他会怎么样？可怜的布龙图！他脾气尽管暴烈，骨子里却是个好人，而且那样发疯似的爱着乔凡娜！可是问题恰恰在这里：他爱乔凡娜爱得那么深，一旦疑心她不贞，就完全干得出一桩罪案来。到那时他自己会落得什么下场？马丁娜婶婶想。“唉，这些麻烦事，还是一点也别让他知道的好。我要恳求乔凡娜守得住本分，别背叛她可怜的丈夫。再说——万一，我到底还是弄错了呢！万一她真的是在跟孩子说话呢！呃，不，不！方才屋里另有其人，而那人不是科斯坦蒂诺又能是谁。噢，你这下贱东西！你这挨诅咒的叫花子！那些给你吃、给你穿、养活你的人，你就是这样报答他们的？不过不要紧，我们会跟你算账的！我们要用鞭子把你轰出这个家，让你像当初进这个家时一样，赤条条地滚出去！”就这样，仇恨、怜悯、狂怒与绝望轮番撕扯着她，马丁娜婶婶熬过了那漫漫的长夜。
 
 ===Original===
 One significant circumstance she did recall﻿—that Costantino was said to be on good terms with Aunt Bachissia, Giovanna’s mother. Some time previously he had set to work in earnest; had rented a little shop, and was making a good deal of money by his trade of shoemaking. A repulsive thought came into the old woman’s head. What if Aunt Bachissia knew and encouraged her daughter’s intimacy with her first husband! “The old harpy detests us,” said Brontu’s mother to herself. “Perhaps Costantino makes her presents!”
 
 ===Chinese===
-有一件意味深长的事她倒是记起来了——据说科斯坦蒂诺同乔凡娜的母亲巴奇西娅婶婶（Aunt Bachissia）交情不错。先前有一阵子，他认认真真干起了营生，租下一间小铺子，靠做鞋的手艺挣下了不少钱。一个令人恶心的念头钻进老太太的脑袋：万一巴奇西娅婶婶知情，还在纵容女儿同前夫私通呢！"这老妖婆恨透了我们，"布龙图的母亲暗想，"说不定科斯坦蒂诺还给她送东西呢！"
+有一件意味深长的事她倒是记起来了——据说科斯坦蒂诺同乔凡娜的母亲巴奇西娅婶婶（Aunt Bachissia）交情不错。先前有一阵子，他认认真真干起了营生，租下一间小铺子，靠做鞋的手艺挣下了不少钱。一个令人恶心的念头钻进老太太的脑袋：万一巴奇西娅婶婶知情，还在纵容女儿同前夫私通呢！“这老妖婆恨透了我们，”布龙图的母亲暗想，“说不定科斯坦蒂诺还给她送东西呢！”
 
 ===Original===
 Daybreak found her still wide-eyed and sleepless. Getting up, she went out to examine the wall above which rose the roofs leading to Giovanna’s window. Not a trace was to be found of any one having been on it. The dawn was exquisitely tranquil and beautiful; the village was still asleep, and the fields lay bathed in soft grey haze beneath a silver sky. Aunt Martina drew a deep breath; she felt as though she had awakened from a horrible dream; the utter peace and serenity of the early morning seemed to communicate itself to her distracted spirit. Then, on a sudden, happening to raise her eyes to Giovanna’s window, she saw the young woman watching her. Instantly the conviction flashed across her that she too had lain awake the entire night; that she too was looking now to see if any tell-tale traces remained to betray the fact that she had had a visitor, and more than that, that she now was fully aware of Aunt Martina’s suspicions. Across the space that divided them, the two women exchanged a look of mutual fear and hatred. War was declared!
 
 ===Chinese===
-破晓时分，她仍旧大睁着两眼，一夜无眠。她起了床，出门去查看那堵高墙——墙头上正是层层通向乔凡娜窗口的屋顶。墙上看不出任何人攀爬过的痕迹。黎明静谧得出奇，也美得出奇；村子还在沉睡，田野浸在银灰色天空下柔软的灰霭里。马丁娜婶婶深深吸了一口气；她觉得自己仿佛刚从一场噩梦中醒来；清晨这彻头彻尾的安宁与静谧，似乎感染了她那纷乱的心绪。可是突然间，她无意中抬眼望向乔凡娜的窗口，看见那年轻女人正注视着她。刹那间她心里闪过一个确信：对方也彻夜未眠；对方此刻也在查看，有没有什么泄露真相的痕迹留下来坐实夜里来过人这件事；更有甚者，对方如今已完全明白，马丁娜婶婶起了疑心。隔着两人之间的空地，两个女人交换了一个彼此恐惧、彼此憎恨的眼色。战争宣告开始了！
 
----
+破晓时分，她仍旧大睁着两眼，一夜无眠。她起了床，出门去查看那堵高墙——墙头上正是层层通向乔凡娜窗口的屋顶。墙上看不出任何人攀爬过的痕迹。黎明静谧得出奇，也美得出奇；村子还在沉睡，田野浸在银灰色天空下柔软的灰霭里。马丁娜婶婶深深吸了一口气；她觉得自己仿佛刚从一场噩梦中醒来；清晨这彻头彻尾的安宁与静谧，似乎感染了她那纷乱的心绪。可是突然间，她无意中抬眼望向乔凡娜的窗口，看见那年轻女人正注视着她。刹那间她心里闪过一个确信：对方也彻夜未眠；对方此刻也在查看，有没有什么泄露真相的痕迹留下来坐实夜里来过人这件事；更有甚者，对方如今已完全明白，马丁娜婶婶起了疑心。隔着两人之间的空地，两个女人交换了一个彼此恐惧、彼此憎恨的眼色。战争宣告开始了！
 
 ===Original===
 The battle opened in ominous calm, each side marshalling its forces in silence and secrecy. Aunt Martina’s efforts were directed to allaying Giovanna’s suspicions in the hope that she might some day surprise her and her lover together. Giovanna, perfectly awake to her mother-in-law’s tactics, pretended not to notice anything, but at the same time proceeded with great caution in her relations with Costantino.
@@ -132,7 +131,7 @@ He had entirely altered his mode of life; he now worked regularly, and was doing
 “I am doing everything I can to provoke Brontu to break with me,” said Giovanna one day. “I want him to apply for a divorce, so as to be rid of me; then I will go back to you, beloved, and nothing shall ever part us again. I will be your servant, your slave﻿—and make you forget all your past sorrows.”
 
 ===Chinese===
-"我正在想尽办法惹布龙图跟我翻脸，"一天乔凡娜说，"我要让他提出离婚，好甩掉我；然后我就回到你身边，亲爱的，从此再没有什么能把我们分开。我甘愿做你的仆人、你的奴隶——让你忘掉过去所有的伤心事。"
+“我正在想尽办法惹布龙图跟我翻脸，”一天乔凡娜说，“我要让他提出离婚，好甩掉我；然后我就回到你身边，亲爱的，从此再没有什么能把我们分开。我甘愿做你的仆人、你的奴隶——让你忘掉过去所有的伤心事。”
 
 ===Original===
 But Costantino only smiled wearily. It was true that he still loved Giovanna, but it was a very different kind of love from that which she had formerly inspired in him. Now, there was more of passion, perhaps, but it did not go so deep, and he knew, though he could not tell her so, that even were she free to return to him as his wife, he could never be happy again as in the old days. She was not the woman to whom he had given his heart, but another and a very different person. One who, having been false to both husbands in succession, was now, perhaps, deceiving them simultaneously.
@@ -156,19 +155,20 @@ Uncle Isidoro was now constantly urging him to marry again, much as such an act 
 “I have one wife already,” Costantino would reply. “What could I do with another? Have her betray me too? All women are exactly alike.”
 
 ===Chinese===
-"我已经有一个老婆了，"科斯坦蒂诺总是这样回答，"再娶一个来做什么？好叫她也背叛我吗？天下的女人全是一路货。"
+“我已经有一个老婆了，”科斯坦蒂诺总是这样回答，“再娶一个来做什么？好叫她也背叛我吗？天下的女人全是一路货。”
 
 ===Original===
 Then Uncle Isidoro would sigh, and remain silent. He was in constant dread lest some new tragedy should befall. He was aware, partly from intuition and partly because Costantino himself allowed him to have an inkling of the truth, that the young man was holding secret intercourse with his former wife, and his daily fear was of some explosion. Thus, he argued to himself that if Costantino could only be induced to marry some gentle, affectionate young woman, who would bear him children, he would come in time to forget the other one, and find rest and peace. To these suggestions, however, Costantino only gave the same weary smile that had now become habitual.
 
 ===Chinese===
-于是伊西多罗大叔叹口气，不再作声。他时时刻刻提心吊胆，生怕又有什么新的惨祸落到头上。他有所察觉——一半出于直觉，一半因为科斯坦蒂诺自己让他窥见了几分真相——知道这年轻人正与前妻暗中往来，他天天担心的就是哪来一场爆发。于是他暗自盘算：只要能劝得科斯坦蒂诺娶上一个温柔多情的年轻姑娘，生下一儿半女，日子久了他自会忘掉那一个，寻得安宁与平静。然而对这些建议，科斯坦蒂诺只报以如今已成为习惯的那副疲惫的微笑。
+
+于是伊西多罗大叔叹口气，不再作声。他时时刻刻提心吊胆，生怕又有什么新的惨祸落到头上。他有所察觉——一半出于直觉，一半因为科斯坦蒂诺自己让他窥见了几分真相——知道这年轻人正与前妻暗中往来，他天天担心的就是哪天来一场爆发。于是他暗自盘算：只要能劝得科斯坦蒂诺娶上一个温柔多情的年轻姑娘，生下一儿半女，日子久了他自会忘掉那一个，寻得安宁与平静。然而对这些建议，科斯坦蒂诺只报以如今已成为习惯的那副疲惫的微笑。
 
 ===Original===
 “Are you afraid that I will murder some one?” he asked, divining the old man’s nervous terrors. “No, no; there is no need to feel alarmed now; matters are going too much to my taste just at present for me to do anything to disturb the current.”
 
 ===Chinese===
-"你是怕我会杀人吗？"他问，一眼看穿了老人的惶恐。"不，不；眼下用不着担惊受怕；事情正合我的心意，我才不会去搅了这股水流呢。"
+“你是怕我会杀人吗？”他问，一眼看穿了老人的惶恐。“不，不；眼下用不着担惊受怕；事情正合我的心意，我才不会去搅了这股水流呢。”
 
 ===Original===
 The current was, however, in a fair way to be disturbed after that night on which Aunt Martina made her discovery.
@@ -210,49 +210,49 @@ Night was falling, and Costantino, who had worked hard all day, was tired, sad, 
 “Do you know,” said Aunt Bachissia suddenly, “the old colt is going crazy?”
 
 ===Chinese===
-"你知道吗，"巴奇西娅婶婶突然开口，"那匹老马驹快要发疯了？"
+“你知道吗，”巴奇西娅婶婶突然开口，“那匹老马驹快要发疯了？”
 
 ===Original===
 “Who?” asked Costantino.
 
 ===Chinese===
-"谁？"科斯坦蒂诺问。
+“谁？”科斯坦蒂诺问。
 
 ===Original===
 “Who? Why, the old miser, Martina Dejas. She got up out of her bed last night, and went and banged on my Giovanna’s door. She said she heard some one talking to her. Upon my soul, fancy such a thing! She has gone entirely mad; she always was half so.”
 
 ===Chinese===
-"谁？还不是那个老吝啬鬼，马丁娜·德亚斯（Martina Dejas）。昨儿夜里她从床上爬起来，跑去砸我乔凡娜的门，说是听见有人在跟她说话。我拿性命起誓，你想想这种事！她整个儿疯了；她从前就半个疯子。"
+“谁？还不是那个老吝啬鬼，马丁娜·德亚斯（Martina Dejas）。昨儿夜里她从床上爬起来，跑去砸我乔凡娜的门，说是听见有人在跟她说话。我拿性命起誓，你想想这种事！她整个儿疯了；她从前就半个疯子。”
 
 ===Original===
 “Ah!” was all that Costantino said.
 
 ===Chinese===
-"啊！"科斯坦蒂诺只应了这么一声。
+“啊！”科斯坦蒂诺只应了这么一声。
 
 ===Original===
 “Listen, my soul,” said Aunt Bachissia, lowering her voice. “Giovanna tells me that the old colt suspects﻿—”
 
 ===Chinese===
-"听着，我的心肝，"巴奇西娅婶婶压低声音说，"乔凡娜告诉我，那匹老马驹起了疑心——"
+“听着，我的心肝，”巴奇西娅婶婶压低声音说，“乔凡娜告诉我，那匹老马驹起了疑心——”
 
 ===Original===
 “What?” asked Costantino, raising his head quickly.
 
 ===Chinese===
-"疑什么？"科斯坦蒂诺霍地抬头问。
+“疑什么？”科斯坦蒂诺霍地抬头问。
 
 ===Original===
 “Suspects that you and Giovanna﻿—you understand? She has not said a word, the old maniac, but Giovanna has guessed that she has some idea in her head, and on that account﻿—”
 
 ===Chinese===
-"疑心你跟乔凡娜——你明白吗？她一个字也没说，那老疯子，可乔凡娜猜到她脑子里有了想法，所以呢——"
+“疑心你跟乔凡娜——你明白吗？她一个字也没说，那老疯子，可乔凡娜猜到她脑子里有了想法，所以呢——”
 
 ===Original===
 “I understand,” said Costantino.
 
 ===Chinese===
-"我明白。"科斯坦蒂诺说。
+“我明白。”科斯坦蒂诺说。
 
 ===Original===
 He did understand. Evidently Giovanna had taken this method of warning him that they would have to be prudent.
@@ -264,7 +264,7 @@ He did understand. Evidently Giovanna had taken this method of warning him that 
 “And so, my soul,” Aunt Bachissia went on, “for the present it will be as well for you to stop coming here﻿—just so as not to arouse suspicions. I will go every once in a while to see you﻿—for a chat, you know. Ah!” she gave a weary sigh, “you﻿—yes, you are a man! Look at you, standing there now, as tall and handsome as a banner! When I think of that little freak of nature﻿—Brontu Dejas﻿—I declare, I wonder what on earth Giovanna could have been thinking of to﻿—forget you. Ah, if she had only listened to me!”
 
 ===Chinese===
-"所以呀，我的心肝，"巴奇西娅婶婶接着说，"眼下你还是别再上这儿来为好——免得惹人起疑。我会隔三差五去看看你——你知道，就是聊聊天。啊！"她疲惫地叹了口气，"你——是的，你才算个男人！瞧你现在站在那儿，像一杆大旗似的又高又俊！一想到那个小怪物——布龙图·德亚斯（Brontu Dejas）——我就说，我真不明白乔凡娜当时脑子里想的是什么，居然会——忘了你。唉，她要是当初听我的话就好了！"
+“所以呀，我的心肝，”巴奇西娅婶婶接着说，“眼下你还是别再上这儿来为好——免得惹人起疑。我会隔三差五去看看你——你知道，就是聊聊天。啊！”她疲惫地叹了口气，“你——是的，你才算个男人！瞧你现在站在那儿，像一杆大旗似的又高又俊！一想到那个小怪物——布龙图·德亚斯（Brontu Dejas）——我就说，我真不明白乔凡娜当时脑子里想的是什么，居然会——忘了你。唉，她要是当初听我的话就好了！”
 
 ===Original===
 Costantino, who had risen and was standing in the doorway, crimsoned with anger when he heard these outrageous lies being calmly offered for his acceptance.
@@ -276,7 +276,7 @@ Costantino, who had risen and was standing in the doorway, crimsoned with anger 
 “Hold your tongue,” he began in a hoarse voice. But Aunt Bachissia was not listening; she was looking intently up at the white house; presently she whispered: “Look, my soul, we are being watched now. Giovanna is right. Do you see the old harpy peering at us? Oh! I could tear out her eyes!”
 
 ===Chinese===
-"闭嘴。"他哑着嗓子开口道。可巴奇西娅婶婶没在听；她正目不转睛地望着那幢白房子；过了一会儿，她悄声道："瞧，我的心肝，这会儿有人盯着咱们呢。乔凡娜说得对。你看见那老妖婆在窥探咱们吗？噢！我真想抠出她的眼珠子！"
+“闭嘴。”他哑着嗓子开口道。可巴奇西娅婶婶没在听；她正目不转睛地望着那幢白房子；过了一会儿，她悄声道：“瞧，我的心肝，这会儿有人盯着咱们呢。乔凡娜说得对。你看见那老妖婆在窥探咱们吗？噢！我真想抠出她的眼珠子！”
 
 ===Original===
 Sure enough the figure of Aunt Martina could be seen lurking in the shadow of the portico. For the moment Costantino, who had never really borne any especial ill-will towards Brontu’s mother, felt all the anger, and sorrow, and rebelliousness in his nature concentrate into one bitter longing to do the old woman some bodily harm. He would dearly have liked to make a wild dash across the common, fall upon her without warning, and tear her eyes out, as Aunt Bachissia had said.
@@ -288,13 +288,13 @@ Sure enough the figure of Aunt Martina could be seen lurking in the shadow of th
 “Never mind, let her alone,” said the latter. “Giovanna has told me that she is doing everything she can to make them ill-use her and drive her out of the house. Then we will apply for another divorce﻿—you, my soul, all you have to do is to be careful and﻿—wait.”
 
 ===Chinese===
-"不要紧，别理她，"后者说，"乔凡娜告诉过我，她正想尽办法惹他们虐待她，把她赶出家门。到那时咱们再申请一次离婚——你呢，我的心肝，只消小心行事，然后——等着。"
+“不要紧，别理她，”后者说，“乔凡娜告诉过我，她正想尽办法惹他们虐待她，把她赶出家门。到那时咱们再申请一次离婚——你呢，我的心肝，只消小心行事，然后——等着。”
 
 ===Original===
 “What have I to wait for?” he asked roughly. “Nothing can happen now that *I* want.”
 
 ===Chinese===
-"我还有什么可等的？"他粗声粗气地问。"如今凡是‘我’想要的事，一样也不会发生。"
+“我还有什么可等的？”他粗声粗气地问。“如今凡是‘我’想要的事，一样也不会发生。”
 
 ===Original===
 She said something more, but he was not listening. Standing erect and motionless on the threshold of the door that had once been *his* door, he stared across at the portico of the Dejas house, feeling even more desolate and forlorn than usual. So, then, his one remaining consolation, that of holding intercourse with Giovanna, was about to be torn from him, and by the same people who had stolen from him everything else that made life pleasant; moreover they might deprive him even of life itself should he continue his relations with her who really was his own wife!
@@ -312,9 +312,8 @@ Ah, Dejas! accursed race! Yes, now the old mother as well was included in his ha
 After that evening Costantino visited her cottage no more.
 
 ===Chinese===
-那天晚上以后，科斯坦蒂诺再没有登过她的小屋。
 
----
+那天晚上以后，科斯坦蒂诺再没有登过她的小屋。
 
 ===Original===
 One day, towards the end of October, Uncle Isidoro Pane had an unexpected visitor. The old fisherman, seated before his fireplace, was getting supper ready for himself and Costantino, who still made his home with him. Outside, the air felt almost cold, the wind was rising, and long, violet-coloured clouds were flying across the clear, greenish, western sky. Uncle Isidoro was thinking sadly of that evening when, amid the chanting of the women, they had interred Giacobbe Dejas in the dungheap. The earthen pot bubbled on the fire, and from without came the melancholy rustling of the fig-tree and the bushes, shaken by the wind. All at once a low knock came on the door.
@@ -326,19 +325,19 @@ One day, towards the end of October, Uncle Isidoro Pane had an unexpected visito
 “Who is there?” asked Uncle Isidoro.
 
 ===Chinese===
-"谁啊？"伊西多罗大叔问。
+“谁啊？”伊西多罗大叔问。
 
 ===Original===
 “*Ave Maria!*” The salutation came from Aunt Martina Dejas, who now, after satisfying herself that the old man was entirely alone, entered and cautiously closed the door behind her.
 
 ===Chinese===
-"万福玛利亚！"这句问候出自马丁娜·德亚斯婶婶之口。她确信老人家里只有他一个人之后，走进屋来，随手小心地掩上了身后的门。
+“万福玛利亚！”这句问候出自马丁娜·德亚斯婶婶之口。她确信老人家里只有他一个人之后，走进屋来，随手小心地掩上了身后的门。
 
 ===Original===
 “Oh, Martina! *Grazia plena!*” responded the fisherman, astonished to see who his visitor was.
 
 ===Chinese===
-"哦，马丁娜！满被圣宠者！"渔人应道，看清来客是谁，不由得吃了一惊。
+“哦，马丁娜！满被圣宠者！”渔人应道，看清来客是谁，不由得吃了一惊。
 
 ===Original===
 Her head and shoulders were completely enveloped in a petticoat worn in lieu of a shawl; her features were paler and more gaunt even than ordinary, and to Isidoro she seemed to have aged greatly.
@@ -350,55 +349,55 @@ Her head and shoulders were completely enveloped in a petticoat worn in lieu of 
 “Sit down, Martina Dejas,” said he politely, offering her a stool. “What good wind blows you here?”
 
 ===Chinese===
-"请坐，马丁娜·德亚斯。"他客气地说，递过去一张凳子。"什么好风把您吹来了？"
+“请坐，马丁娜·德亚斯。”他客气地说，递过去一张凳子。“什么好风把您吹来了？”
 
 ===Original===
 “It’s an ill wind,” she replied. Then, looking all around her, she said: “I want to talk to you privately; can any one hear us? Where is *he*?”
 
 ===Chinese===
-"是恶风，"她答道。接着她环顾四周，说："我有话要私下同你讲；有人听得见吗？‘他’在哪儿？"
+“是恶风，”她答道。接着她环顾四周，说：“我有话要私下同你讲；有人听得见吗？‘他’在哪儿？”
 
 ===Original===
 “Still at the shop; he does not get back till later.”
 
 ===Chinese===
-"还在铺子里；他要晚些时候才回来。"
+“还在铺子里；他要晚些时候才回来。”
 
 ===Original===
 “Listen,” said the old woman, seating herself; “you can probably guess what it is that brings me here?”
 
 ===Chinese===
-"听着，"老太太坐下来，说，"你多半猜得到，是什么事把我逼到这儿来的吧？"
+“听着，”老太太坐下来，说，“你多半猜得到，是什么事把我逼到这儿来的吧？”
 
 ===Original===
 “No, I cannot guess, Martina Dejas,” declared the other, though all the time he knew very well. “But why didn’t you send for me? I would have gone to your house.”
 
 ===Chinese===
-"我猜不到，马丁娜·德亚斯。"对方一口咬定，其实他心里一清二楚。"可您为什么不捎个信叫我去？我本可以到您府上去的。"
+“我猜不到，马丁娜·德亚斯。”对方一口咬定，其实他心里一清二楚。“可您为什么不捎个信叫我去？我本可以到您府上去的。”
 
 ===Original===
 “At my house there is someone who has the ears of a hare; she can hear through a stone wall. Now, listen﻿—I don’t suppose I have to make you promise not to tell any one? You wouldn’t betray my confidence, would you?”
 
 ===Chinese===
-"我家里有个人，长着兔子一样的耳朵；隔着石墙也听得见动静。现在，听着——我想，不必叫你发誓不对旁人讲吧？你总不会辜负我对你的信任吧？"
+“我家里有个人，长着兔子一样的耳朵；隔着石墙也听得见动静。现在，听着——我想，不必叫你发誓不对旁人讲吧？你总不会辜负我对你的信任吧？”
 
 ===Original===
 “I will not betray you.”
 
 ===Chinese===
-"我不会辜负你。"
+“我不会辜负你。”
 
 ===Original===
 “You are a man of the Lord, Isidoro Pane; a very dreadful thing has happened; will you help me to set it right?”
 
 ===Chinese===
-"你是属于主的人，伊西多罗·帕内；一件非常可怕的事发生了；你肯帮我把它拨正过来吗？"
+“你是属于主的人，伊西多罗·帕内；一件非常可怕的事发生了；你肯帮我把它拨正过来吗？”
 
 ===Original===
 “If I can,” he said, spreading out his arms and hands. “Tell me about it!”
 
 ===Chinese===
-"只要力所能及，"他说着，摊开双臂双手。"讲给我听吧！"
+“只要力所能及，”他说着，摊开双臂双手。“讲给我听吧！”
 
 ===Original===
 The old woman sighed.
@@ -410,49 +409,49 @@ The old woman sighed.
 “Tell you about it! Yes,” she said, “that is what I am going to do, Isidoro; but what I have to say burns my lips, and you are the only human being I would breathe it to. A terrible misfortune has overtaken my house. Do you see how old I have grown? For months I have not been able to close my eyes. Giovanna, my daughter-in-law, has a lover﻿—Costantino Ledda. You don’t seem surprised!” she added quickly, seeing that the other remained unmoved. “You knew it already! Some one has known about it! Perhaps there are others too﻿—perhaps everyone knows the disgrace of my house!”
 
 ===Chinese===
-"讲给你听！是啊，"她说，"我正要这么做，伊西多罗；可我要说的话烫着我的嘴唇，而你是这世上唯一一个我肯对其吐露的人。一场大祸落到了我家头上。你瞧瞧我都老成什么样了？一连几个月，我合不上眼。乔凡娜，我的儿媳，有了情人——科斯坦蒂诺·莱达。你倒好像不惊讶！"见对方无动于衷，她急忙补了一句。"你早就知道了！有人已经知道这事了！说不定还有别的人——说不定人人都知道我家的丑事了！"
+“讲给你听！是啊，”她说，“我正要这么做，伊西多罗；可我要说的话烫着我的嘴唇，而你是这世上唯一一个我肯对其吐露的人。一场大祸落到了我家头上。你瞧瞧我都老成什么样了？一连几个月，我合不上眼。乔凡娜，我的儿媳，有了情人——科斯坦蒂诺·莱达。你倒好像不惊讶！”见对方无动于衷，她急忙补了一句。“你早就知道了！有人已经知道这事了！说不定还有别的人——说不定人人都知道我家的丑事了！”
 
 ===Original===
 “Easy, easy; don’t be frightened. I did not know it, and I don’t think any one else does. It may not be true, either, but if it were, and people knew about it﻿—no one would be surprised.”
 
 ===Chinese===
-"别急，别急；不要怕。我原先并不知道，我想旁人也不会知道。再说，这事也未必属实；可就算属实，就算人家知道了——也不会有谁觉得奇怪。"
+“别急，别急；不要怕。我原先并不知道，我想旁人也不会知道。再说，这事也未必属实；可就算属实，就算人家知道了——也不会有谁觉得奇怪。”
 
 ===Original===
 “No one would be surprised!”
 
 ===Chinese===
-"没有人会觉得奇怪！"
+“没有人会觉得奇怪！”
 
 ===Original===
 “Certainly not, Martina Dejas; no one at all. Every one knows perfectly well﻿—pardon me if I speak frankly﻿—that Giovanna married your son entirely from motives of self-interest. Now Costantino has come back; *they* were in love with one another *before*, and now they are in love with one another *after*; it is perfectly natural.”
 
 ===Chinese===
-"当然不会，马丁娜·德亚斯；根本不会。人人都心里明镜似的——恕我直言——乔凡娜嫁给你儿子，完完全全是为了利害。如今科斯坦蒂诺回来了；他们从前就彼此相爱，如今又彼此相爱上了；这再自然不过。"
+“当然不会，马丁娜·德亚斯；根本不会。人人都心里明镜似的——恕我直言——乔凡娜嫁给你儿子，完完全全是为了利害。如今科斯坦蒂诺回来了；他们从前就彼此相爱，如今又彼此相爱上了；这再自然不过。”
 
 ===Original===
 “It is perfectly natural! How can you say such things, Isidoro Pane? Is it perfectly natural for a woman to be unfaithful? For a beggar taken in out of the streets to betray her benefactors? Is it perfectly natural that my son, Brontu Dejas, who had the courage to do what not another soul would have dreamed of doing﻿—is it natural that he should be deceived?”
 
 ===Chinese===
-"这再自然不过！你怎么说得出这种话来，伊西多罗·帕内？做女人的不守本分，就再自然不过吗？一个从街上捡回家的叫花子，恩将仇报，就再自然不过吗？我儿子布龙图·德亚斯，他有胆量做一件旁人做梦也不敢做的事——他反倒受人欺瞒，这也自然吗？"
+“这再自然不过！你怎么说得出这种话来，伊西多罗·帕内？做女人的不守本分，就再自然不过吗？一个从街上捡回家的叫花子，恩将仇报，就再自然不过吗？我儿子布龙图·德亚斯，他有胆量做一件旁人做梦也不敢做的事——他反倒受人欺瞒，这也自然吗？”
 
 ===Original===
 “Yes, it is all natural.”
 
 ===Chinese===
-"是的，这一切都自然。"
+“是的，这一切都自然。”
 
 ===Original===
 “Ah,” exclaimed Aunt Martina, getting up, her eyes flashing with anger, “then it was quite useless for me to come here!”
 
 ===Chinese===
-"啊，"马丁娜婶婶喊起来，站起身，眼中怒火闪闪，"那么我上这儿来，完全是白跑一趟了！"
+“啊，”马丁娜婶婶喊起来，站起身，眼中怒火闪闪，“那么我上这儿来，完全是白跑一趟了！”
 
 ===Original===
 “Easy, easy!” said the old man again. “Just sit down, Martina, and tell me quietly what brought you. Let us put all these questions aside﻿—they are of no use now, anyhow﻿—and discuss the situation as it is. I think I can guess what it is you want me to do; you want me to use my influence with Costantino to get him to leave your family in peace﻿—?”
 
 ===Chinese===
-"别急，别急！"老人又说。"你先坐下，马丁娜，心平气和地告诉我，你到底为什么来。咱们把这些道理撇开——如今横竖也没用处——单就眼下的局面来商量。我想我猜得到你要我做什么：你要我凭自己的情面劝科斯坦蒂诺，让他放你一家安宁——是不是？"
+“别急，别急！”老人又说。“你先坐下，马丁娜，心平气和地告诉我，你到底为什么来。咱们把这些道理撇开——如今横竖也没用处——单就眼下的局面来商量。我想我猜得到你要我做什么：你要我凭自己的情面劝科斯坦蒂诺，让他放你一家安宁——是不是？”
 
 ===Original===
 The old woman sat down again, and opened her heart. Yes, that was what she wanted, that Isidoro should do all he could to induce Costantino to give Giovanna up.
@@ -464,7 +463,7 @@ The old woman sat down again, and opened her heart. Yes, that was what she wante
 “This misery will kill me,” she said in conclusion, her voice trembling; “but at least my Brontu will have been spared. Ah, if he should ever find out about it, he is lost! He is sure to kill some one, either Giovanna or Costantino. I am continually haunted by the most horrible presentiments; I keep seeing a smear of blood before my eyes. You will see, Isidoro; you will see! If we don’t find some way to stop this shameful thing, some horrible tragedy will occur﻿—!”
 
 ===Chinese===
-"这场罪要把我的命熬掉，"她末了说道，声音发颤，"可至少我的布龙图能保住。啊，他要是知道了这事，他就完了！他准会杀人，不是杀死乔凡娜，就是杀死科斯坦蒂诺。我时时刻刻被最可怕的预感纠缠着；我眼前总看见一摊血。你会看到的，伊西多罗；你会看到的！要是我们想不出法子止住这桩丑事，就会有骇人的惨祸发生——！"
+“这场罪要把我的命熬掉，”她末了说道，声音发颤，“可至少我的布龙图能保住。啊，他要是知道了这事，他就完了！他准会杀人，不是杀死乔凡娜，就是杀死科斯坦蒂诺。我时时刻刻被最可怕的预感纠缠着；我眼前总看见一摊血。你会看到的，伊西多罗；你会看到的！要是我们想不出法子止住这桩丑事，就会有骇人的惨祸发生——！”
 
 ===Original===
 As she talked, Aunt Martina had been growing steadily paler, until she was now quite livid; her lips trembled, and her eyes gleamed partly with anger, partly with unshed tears.
@@ -476,37 +475,37 @@ As she talked, Aunt Martina had been growing steadily paler, until she was now q
 “You alarm me, and you make me feel very sorry for you as well,” said Uncle Isidoro gravely. “But see here, whose fault is it all? I remember﻿—this visit of yours brings it all back to me﻿—another visit I once had; it was from Giacobbe Dejas, poor soul. Well, he sat there, just where you are sitting now, and he said almost the same words: ‘We must find some way to stop this thing; if we don’t, some terrible misfortune will surely happen!’ And so we did; we tried our best to stop that shameful thing, but without avail. You and your son, and all the rest of you, were determined to bring about your own ruin. You fell into mortal sin; you broke the laws of God, and now your punishment has come!”
 
 ===Chinese===
-"你叫我害怕，也叫我从心里可怜你，"伊西多罗大叔神情严肃地说。"可是你想想，这一切到底是谁的过错？我记得——你这趟来，让我全想起来了——从前我也接待过一位客人；是贾科贝·德亚斯，可怜的人。嗯，他就坐在那儿，正坐在你如今坐的地方，说的话几乎一字不差：‘我们得想个法子止住这件事；不然的话，注定躲不掉一场大祸！’我们果真去想了；我们尽了全力去止住那桩丑事，可是徒劳。你，你儿子，还有你们所有的人，一门心思要自取灭亡。你们陷进了死罪；你们违犯了上帝的律法，如今报应到了！"
+“你叫我害怕，也叫我从心里可怜你，”伊西多罗大叔神情严肃地说。“可是你想想，这一切到底是谁的过错？我记得——你这趟来，让我全想起来了——从前我也接待过一位客人；是贾科贝·德亚斯，可怜的人。嗯，他就坐在那儿，正坐在你如今坐的地方，说的话几乎一字不差：‘我们得想个法子止住这件事；不然的话，注定躲不掉一场大祸！’我们果真去想了；我们尽了全力去止住那桩丑事，可是徒劳。你，你儿子，还有你们所有的人，一门心思要自取灭亡。你们陷进了死罪；你们违犯了上帝的律法，如今报应到了！”
 
 ===Original===
 “We! only we!” exclaimed the old woman haughtily. “No; the fault belongs to them as well. To Bachissia Era, for her avarice and wickedness in throwing her daughter at Brontu; and to Giovanna, for abandoning her first husband when she loved him, and marrying another out of self-interest! The blame belongs equally to all, or, rather, it does not; it is *theirs* alone, for we did nothing but what was good. It is theirs, theirs, and I hate every one of them﻿—vile, low-born beggars﻿—traitors. And I can tell you, if Costantino does not give this thing up, he’ll bitterly regret it. Beg, implore, adjure him! Tell him not to bring ruin on a respectable house, and then﻿—if he will not listen﻿—”
 
 ===Chinese===
-"我们！只有我们！"老太太傲然叫道。"不；这罪也有他们的份。巴奇西娅·埃拉（Bachissia Era）有份，她贪财心黑，硬把女儿往布龙图怀里推；乔凡娜也有份，她明明爱着前夫，却抛弃了他，又为了利害另嫁！罪责人人有份——不，说错了，罪责是他们的，只是他们的；因为我们做的件件都是好事。是他们的，他们的，我恨他们每一个——下贱、出身卑贱的叫花子——叛徒。我还可以告诉你：科斯坦蒂诺要是不肯罢手，他会后悔莫及的。你去求他，去恳他，去央告他！告诉他别把一户体面人家拖进毁败，然后——要是他不听——"
+“我们！只有我们！”老太太傲然叫道。“不；这罪也有他们的份。巴奇西娅·埃拉（Bachissia Era）有份，她贪财心黑，硬把女儿往布龙图怀里推；乔凡娜也有份，她明明爱着前夫，却抛弃了他，又为了利害另嫁！罪责人人有份——不，说错了，罪责是他们的，只是他们的；因为我们做的件件都是好事。是他们的，他们的，我恨他们每一个——下贱、出身卑贱的叫花子——叛徒。我还可以告诉你：科斯坦蒂诺要是不肯罢手，他会后悔莫及的。你去求他，去恳他，去央告他！告诉他别把一户体面人家拖进毁败，然后——要是他不听——”
 
 ===Original===
 “Hush, Martina,” begged the fisherman, seeing that she was working herself into a fury. “Don’t talk foolishness. But tell me, are you really certain that Giovanna and Costantino are meeting each other?”
 
 ===Chinese===
-"嘘，马丁娜，"渔人恳求道，眼见她把自己激成了一团怒火。"别说傻话了。不过你告诉我，你当真拿得准，乔凡娜和科斯坦蒂诺在私下相会？"
+“嘘，马丁娜，”渔人恳求道，眼见她把自己激成了一团怒火。“别说傻话了。不过你告诉我，你当真拿得准，乔凡娜和科斯坦蒂诺在私下相会？”
 
 ===Original===
 “Absolutely certain. For three months now, as I told you, I have hardly closed my eyes. One night I heard some one talking to Giovanna. She saw right away that I had noticed something, and for a while she was on her guard. But now﻿—now she has thrown aside all prudence. The other day they met at Bachissia Era’s cottage; I saw them plainly; and not only that, I heard them; I listened at the door. Then, last night he was with her again; do you understand? actually in my house, beneath my roof! And I﻿—I was trembling so with rage I hardly knew what I was about; but I waited for him below; I was going to speak to him, and then I was going to stab him﻿—kill him, if I could﻿—I had a knife ready in my hand. But do you know, I could not stir a limb! I could not even open my lips when he crept down as stealthily as a thief, first on to the roof, and then the ground, and away! Ah, I am nothing but a poor old woman; I can’t do a thing. I was just frightened, and I hid. Giovanna knows that I care more for Brontu than for anything else in the world, and that I would sacrifice everything to spare him, even the honour of our name. And so the ungrateful creature is taking advantage of the tenderest feeling that I have. She is counting on my being afraid to tell him for fear that he will commit murder, and so be ruined forever, and that is why she dares to carry it on. But I﻿—I﻿—Isidoro, I will be capable of doing almost anything if Costantino does not break this off. Tell him so.”
 
 ===Chinese===
-"拿得死死的。我跟你说过了，三个月来我几乎没合过眼。一天夜里，我听见有人在跟乔凡娜说话。她马上看出我察觉了什么，有一阵子还提防着。可是如今——如今她把一切小心都抛到了九霄云外。前几天，他们在巴奇西娅·埃拉的小屋里相会；我看得一清二楚；不光看得见，我还听得见；我贴着门听的。后来，昨天夜里他又到她那儿去了；你明白吗？当真在我家里，在我的屋顶底下！而我——我气得浑身发抖，简直不知道自己在做什么；可我在下面等他；我本要跟他说话，然后我要捅他一刀——杀了他，只要我做得到——我手里已经攥好了刀子。可是你知道吗，我一步也动弹不得！他像贼一样蹑手蹑脚溜下去的时候，先上屋顶，再落地，跑了——我连嘴唇都张不开！唉，我不过是个可怜的老太婆；我什么事也做不成。我只是害怕，就躲了起来。乔凡娜知道，布龙图在我心里比世上什么都重；知道为了保全他，我牺牲一切都肯，连我们家的名声也在所不惜。于是那忘恩负义的东西，就专拿我最疼的这块心思来加以利用。她算准了我不敢告诉他，生怕他犯下杀人大罪、从此毁掉一生，所以她才敢这样干下去。可是我——我——伊西多罗，科斯坦蒂诺要是不肯一刀两断，我几乎什么事都做得出来。你去把这话告诉他。"
+“拿得死死的。我跟你说过了，三个月来我几乎没合过眼。一天夜里，我听见有人在跟乔凡娜说话。她马上看出我察觉了什么，有一阵子还提防着。可是如今——如今她把一切小心都抛到了九霄云外。前几天，他们在巴奇西娅·埃拉的小屋里相会；我看得一清二楚；不光看得见，我还听得见；我贴着门听的。后来，昨天夜里他又到她那儿去了；你明白吗？当真在我家里，在我的屋顶底下！而我——我气得浑身发抖，简直不知道自己在做什么；可我在下面等他；我本要跟他说话，然后我要捅他一刀——杀了他，只要我做得到——我手里已经攥好了刀子。可是你知道吗，我一步也动弹不得！他像贼一样蹑手蹑脚溜下去的时候，先上屋顶，再落地，跑了——我连嘴唇都张不开！唉，我不过是个可怜的老太婆；我什么事也做不成。我只是害怕，就躲了起来。乔凡娜知道，布龙图在我心里比世上什么都重；知道为了保全他，我牺牲一切都肯，连我们家的名声也在所不惜。于是那忘恩负义的东西，就专拿我最疼的这块心思来加以利用。她算准了我不敢告诉他，生怕他犯下杀人大罪、从此毁掉一生，所以她才敢这样干下去。可是我——我——伊西多罗，科斯坦蒂诺要是不肯一刀两断，我几乎什么事都做得出来。你去把这话告诉他。”
 
 ===Original===
 “But why don’t you speak to Giovanna?” asked the fisherman.
 
 ===Chinese===
-"那你为什么不跟乔凡娜去说？"渔人问。
+“那你为什么不跟乔凡娜去说？”渔人问。
 
 ===Original===
 “Because﻿—well, I’m afraid of her. She follows me about and watches me all the time like a tigress ready to spring. She hates me, just as I hate her at times; and at the very first word she would fly at me and choke me to death. I don’t dare to open my mouth. Oh, it is all so horrible! You don’t know what days I pass! Death would be far less bitter than the life I am leading.”
 
 ===Chinese===
-"因为——唉，我怕她。她成天跟着我，盯着我，像一只随时要扑上来的母老虎。她恨我，就像我有时候恨她一样；我只要一开口，她就会扑上来，把我活活掐死。我不敢张嘴。噢，这一切太可怕了！你不知道我过的是怎样的日子！死也比我现在过的这种日子少几分苦。"
+“因为——唉，我怕她。她成天跟着我，盯着我，像一只随时要扑上来的母老虎。她恨我，就像我有时候恨她一样；我只要一开口，她就会扑上来，把我活活掐死。我不敢张嘴。噢，这一切太可怕了！你不知道我过的是怎样的日子！死也比我现在过的这种日子少几分苦。”
 
 ===Original===
 As she spoke these words, Aunt Martina buried her face in her hands and began to sob.
@@ -524,13 +523,13 @@ A feeling of intense pity rose in the old fisherman’s heart. In the days of hi
 “I will do my very best,” he said. “Now go, and try not to worry. You had better get off at once, though; it is time for *him* to be coming back.” She got up, wrapped the petticoat carefully around her head and shoulders, and when Isidoro had looked out to make sure that no one was about who might recognise her, walked slowly away.
 
 ===Chinese===
-"我一定尽力去办，"他说，"现在你走吧，尽量别再忧心。不过你最好马上离开；‘他’快回来了。"她站起身，把衬裙仔仔细细裹好头和肩；伊西多罗出门张望了一回，确信附近没有能认出她的人，她才缓步走远了。
+“我一定尽力去办，”他说，“现在你走吧，尽量别再忧心。不过你最好马上离开；‘他’快回来了。”她站起身，把衬裙仔仔细细裹好头和肩；伊西多罗出门张望了一回，确信附近没有能认出她的人，她才缓步走远了。
 
 ===Original===
 The air was sharp; the wind was blowing in gusts, tearing the first dead leaves from the trees. Aunt Martina, struggling against it, felt more anxious and depressed even than when she came. It seemed as though that chill, autumn wind that shook and lashed and tore her, were tearing and lashing her spirit as well. The presentiments of evil that she had spoken of as haunting her, were stronger than ever. Passing a certain wretched little hovel, more forlorn and poverty-stricken than any of the others, she shot a keen glance at it, and then quickly lowered her eyes, as though in dread lest some invisible being should read the dark thought of her soul. The owner of this hovel, a poor peasant, had come to her some time before, and had asked her to lend him some money. “Lend it to you!” she had exclaimed derisively. “And how do you propose to repay it?” “If I can’t pay you back in money,” the man had replied, “there may be some other way of showing my gratitude. You could require any service at all of me.”
 
 ===Chinese===
-空气凛冽；风一阵一阵地刮，把最初的枯叶从树上撕扯下来。马丁娜婶婶顶着风挣扎着走，心里比来时更加焦灼，更加抑郁。那寒冷的秋风摇撼着她、抽打着她、撕扯着她，仿佛也在撕扯抽打着她的魂灵。她方才说起过的、纠缠着她的那些凶兆，如今比任何时候都更强烈。经过一处比别家更荒凉、更穷酸的破窝棚时，她朝它投去锐利的一瞥，随即飞快地垂下眼睛，仿佛生怕有什么看不见的东西，会读出她灵魂深处那个阴暗的念头。这窝棚的主人是个穷庄稼汉，先前曾来找过她，求她借给他几个钱。"借给你！"她当时讥笑道，"你拿什么还？""要是我还不上钱，"那人答道，"兴许还有别的法子报答您。您随便差遣我一件什么事都成。"
+空气凛冽；风一阵一阵地刮，把最初的枯叶从树上撕扯下来。马丁娜婶婶顶着风挣扎着走，心里比来时更加焦灼，更加抑郁。那寒冷的秋风摇撼着她、抽打着她、撕扯着她，仿佛也在撕扯抽打着她的魂灵。她方才说起过的、纠缠着她的那些凶兆，如今比任何时候都更强烈。经过一处比别家更荒凉、更穷酸的破窝棚时，她朝它投去锐利的一瞥，随即飞快地垂下眼睛，仿佛生怕有什么看不见的东西，会读出她灵魂深处那个阴暗的念头。这窝棚的主人是个穷庄稼汉，先前曾来找过她，求她借给他几个钱。“借给你！”她当时讥笑道，“你拿什么还？”“要是我还不上钱，”那人答道，“兴许还有别的法子报答您。您随便差遣我一件什么事都成。”
 
 ===Original===
 She understood what he meant. He was ready to undertake anything, even the commission of a crime, in order to get the money he needed. But she had not wanted anything, and so had sent him off. Now, passing the forlorn little house, rapidly falling into ruins, through the darkness and wind, and melancholy of the night, she saw again before her the gaunt, resolute figure of this man; his hollow, sunken eyes; his lips, white from hunger; his dark, bony hands, ready for any act by which he might hope to snatch a little ease and comfort out of life; and the horrible schemes of vengeance that were tearing at her selfish old heart began to take a fearful and well-defined shape.
@@ -542,9 +541,8 @@ She understood what he meant. He was ready to undertake anything, even the commi
 Thus she passed on. A dark, forbidding form, enveloped in her black tunic, swept by the wind past that wretched hovel like a shadowy portent of evil.
 
 ===Chinese===
-她就这样走了过去。一个黢黑森然的身影，裹在黑色罩衣里，被风卷着掠过那座破窝棚，宛如一道预示灾祸的暗影。
 
----
+她就这样走了过去。一个黢黑森然的身影，裹在黑色罩衣里，被风卷着掠过那座破窝棚，宛如一道预示灾祸的暗影。
 
 ===Original===
 That same evening Uncle Isidoro reasoned with Costantino at length, urging him by every argument at his command to avert what otherwise must inevitably result in a catastrophe for himself, for Giovanna, and for every one concerned.
@@ -556,13 +554,13 @@ That same evening Uncle Isidoro reasoned with Costantino at length, urging him b
 Costantino regarded the old man steadily with his usual melancholy smile. “What,” he demanded, “could happen? You admit yourself that the old harpy will never talk to her son. And﻿—isn’t she my wife, Giovanna? Haven’t I a perfect right to be with her whenever I choose?”
 
 ===Chinese===
-科斯坦蒂诺目光定定地望着老人，带着他惯常的忧郁微笑。"还能怎么样？"他质问道，"你自己也承认，那老妖婆绝不会对她儿子吐露半个字。何况——乔凡娜难道不是我的妻子？我想什么时候同她在一起，不都是天经地义的权利？"
+科斯坦蒂诺目光定定地望着老人，带着他惯常的忧郁微笑。“还能怎么样？”他质问道，“你自己也承认，那老妖婆绝不会对她儿子吐露半个字。何况——乔凡娜难道不是我的妻子？我想什么时候同她在一起，不都是天经地义的权利？”
 
 ===Original===
 “Ah, child of the Lord,” sighed Uncle Isidoro, clasping his hands and shaking his head, “you will be made to suffer for it in some way; you had better look out: Martina Dejas is capable of anything where her son is concerned.”
 
 ===Chinese===
-"唉，主的孩子，"伊西多罗大叔叹息着，绞起双手，摇着头，"你会为此吃苦头的，还是小心为是：为了她儿子，马丁娜·德亚斯什么都干得出来。"
+“唉，主的孩子，”伊西多罗大叔叹息着，绞起双手，摇着头，“你会为此吃苦头的，还是小心为是：为了她儿子，马丁娜·德亚斯什么都干得出来。”
 
 ===Original===
 A look of hatred came into Costantino’s eyes.
@@ -574,13 +572,13 @@ A look of hatred came into Costantino’s eyes.
 “Listen,” he said; “my heart is like a vessel full of deadly poison; a single drop more and it will overflow. Let them look out who have brought all this on themselves.” Then he got up and went out into the night. For hours he wandered aimlessly about, like one who had lost his way, in the wind-swept solitude. Then, about midnight, he found himself, almost without knowing how he got there, as on that first evening, beneath Giovanna’s window. He climbed on the shed and tapped.
 
 ===Chinese===
-"听着，"他说，"我的心像一只盛满毒药的罐子；再添一滴，就要溢出来了。让那些自招这一切的人自己当心吧。"说罢，他起身走进夜色。好几个钟头，他漫无目的地四处游荡，像个迷了路的人，在风声呼号的荒野里。后来，将近午夜，他发觉自己又站在了乔凡娜窗下，几乎不知道自己是怎么走到那里的，就像那第一个晚上一样。他爬上棚屋，轻轻叩了几下。
+“听着，”他说，“我的心像一只盛满毒药的罐子；再添一滴，就要溢出来了。让那些自招这一切的人自己当心吧。”说罢，他起身走进夜色。好几个钟头，他漫无目的地四处游荡，像个迷了路的人，在风声呼号的荒野里。后来，将近午夜，他发觉自己又站在了乔凡娜窗下，几乎不知道自己是怎么走到那里的，就像那第一个晚上一样。他爬上棚屋，轻轻叩了几下。
 
 ===Original===
 Aunt Martina, lying wakeful and alert, heard everything; heard Costantino approach, heard his knock, heard Giovanna open to him; and then she knew it was hopeless. Without doubt Isidoro had faithfully reported his conversation with her, and this was Costantino’s reply: he had come directly and defiantly to Giovanna. “No doubt,” thought the old woman bitterly, “he argues that since old Martina lacks the courage to make her son unhappy by telling him the truth, he may as well profit by her weakness. Yes; no doubt that is what he thinks. But, he has forgotten to take account of what the poor old mother may be stirred up to do in order to protect her boy! Now, Costantino Ledda, it is between us two!”
 
 ===Chinese===
-马丁娜婶婶一夜警醒，把一切都听在耳中：听见科斯坦蒂诺走近，听见他叩窗，听见乔凡娜放他进去；于是她明白，一切都完了。毫无疑问，伊西多罗把同她的谈话原原本本转告了他，而这便是科斯坦蒂诺的回答：他径直来了，明目张胆地来找乔凡娜。"不用怀疑，"老太太痛苦地想，"他打的是这样的算盘：反正老马丁娜没胆量把真相告诉儿子、让儿子伤心，那就不如趁着她这个弱点捞足好处。是的；他想的准是这个。可是他忘了算一算，这可怜的老母亲为了护住她的儿子，会被逼出什么事来！好了，科斯坦蒂诺·莱达，如今是我们两个的事了！"
+马丁娜婶婶一夜警醒，把一切都听在耳中：听见科斯坦蒂诺走近，听见他叩窗，听见乔凡娜放他进去；于是她明白，一切都完了。毫无疑问，伊西多罗把同她的谈话原原本本转告了他，而这便是科斯坦蒂诺的回答：他径直来了，明目张胆地来找乔凡娜。“不用怀疑，”老太太痛苦地想，“他打的是这样的算盘：反正老马丁娜没胆量把真相告诉儿子、让儿子伤心，那就不如趁着她这个弱点捞足好处。是的；他想的准是这个。可是他忘了算一算，这可怜的老母亲为了护住她的儿子，会被逼出什么事来！好了，科斯坦蒂诺·莱达，如今是我们两个的事了！”
 
 ===Original===
 One night as Costantino slid down from the shed beneath Giovanna’s window, he felt something cold and sharp enter his side; in the darkness he made out the figure of a man, his face covered with a black cloth. He threw himself upon him, and after a brief struggle, breathless, silent, determined, he succeeded in throwing him down and disarming him. Then he let him go without so much as attempting to identify him. What did it signify who the assassin was? Behind that black mask he knew only too well that Aunt Martina’s gaunt features looked out, and that it was her hand that had directed the murderous stroke.
@@ -616,7 +614,7 @@ His feeling for Giovanna could never be what it once had been; he had, indeed, r
 “They have stolen everything else of mine,” he thought, “and now they want to take my life as well. But they shan’t have it; I will kill one of them first.” He recalled a trial at which he had once been present, where the accused had proved that he had been attacked, and had struck back in order to defend himself; the jury had acquitted him. “Well, they will acquit me; I shall be striking in self-defence. And if they don’t acquit me﻿—!” There arose before him the faces of his fellow-convicts. The King of Spades smiled at him lugubriously, and behind him he could see the gloomy walls of the prison courtyard. At least, though, *they* had been friendly; they might have been murderers, but they had never tried to assassinate him.
 
 ===Chinese===
-"他们已经偷走了我的一切，"他想，"如今还想连我的命也拿去。可他们休想；我要先宰了他们一个。"他想起从前旁听过的一场审判：被告证明自己是先遭了袭击、为了自卫才还的手；陪审团宣告他无罪。"好，他们也会放了我；我那是自卫还击。要是他们不放——！"他眼前浮起狱友们的脸。黑桃K朝他惨兮兮地笑着；黑桃K身后，他看得见监狱院子里阴沉沉的围墙。不过，至少他们那伙人待他是友好的；他们兴许是杀人犯，可他们从不曾谋刺过他。
+“他们已经偷走了我的一切，”他想，“如今还想连我的命也拿去。可他们休想；我要先宰了他们一个。”他想起从前旁听过的一场审判：被告证明自己是先遭了袭击、为了自卫才还的手；陪审团宣告他无罪。“好，他们也会放了我；我那是自卫还击。要是他们不放——！”他眼前浮起狱友们的脸。黑桃K朝他惨兮兮地笑着；黑桃K身后，他看得见监狱院子里阴沉沉的围墙。不过，至少他们那伙人待他是友好的；他们兴许是杀人犯，可他们从不曾谋刺过他。
 
 ===Original===
 On the third day of his seclusion in Uncle Isidore’s hut a storm came up. Nothing could exceed the comfortless desolation of the poor little abode. The black clouds travelling overhead seemed to break directly against the small, bare window; presently some big drops fell from the roof; one leak in especial, directly over the black, cold fireplace was so persistent that at last, seeing that the water was forming into a thin stream, the young man reached out and shoved Uncle Isidoro’s earthenware saucepan beneath it. Drip, drip, drip, the sound was like the monotonous and melancholy ticking of a clock. Night descended, if anything colder and more dreary than before; the rain came down steadily, and the drops fell into the saucepan with the regularity of a machine. Costantino did not move; he had neither wood wherewith to build a fire, nor any more food, and it did not occur to him to get up, to bestir himself, to go out, to live. Perhaps Uncle Isidoro was stalled in some neighbouring village by the storm, and would not get back.
@@ -628,7 +626,7 @@ On the third day of his seclusion in Uncle Isidore’s hut a storm came up. Noth
 During the night fever set in, and Costantino was racked by hideous dreams, painful memories of the past, tempests of anger, mingled with physical suffering. How long he lay in this condition he could never remember, only he recollected hearing the steady drip, drip of the water as it fell into the saucepan, the beating of the rain on the roof, and the long sob of the wind as it swept about the deserted house. In the intervals of the fever, when he would arouse from the lethargy that weighed him down, he was conscious of sharp, shooting pains through all his limbs, similar to those he had felt in prison on awaking after a feverish night; and also of a savage, animal desire to do some harm, to fling himself on some one or some thing, and bite, and tear, and destroy. Another day and night went by. The rain was falling more heavily than ever, and that steady, inexorable drip, drip had at last filled and overflowed the saucepan. Between cold and starvation Costantino had almost come to the end of his forces. Once he was visited by a horrid illusion. He thought that a mad dog had thrown him down and bitten him in the stomach. He awoke shaking, and could not throw the idea off; perhaps he had been bitten by a mad dog, and this was hydrophobia! Towards evening the storm died down, though the rain did not cease entirely. Then, suddenly, he felt that he was dying; he had no sense of rebellion now; all that was over; he seemed to have lost even the power to care. To die, to die﻿—Why should he want to go on living? Everything both within him and about him was black and void. Through all his fever-ridden dreams one idea had remained persistently by him﻿—that he was about to commit a crime. Now it was Aunt Martina whom he was on the point of stabbing; then some one else; but in the intervals of consciousness he realised that should he live, should he once more find himself burdened with the dolorous gift of existence, while he would not even attempt to resist the secret force that was urging him on, it would matter little against whom his fury expended itself; it might be Aunt Martina, or Brontu, or some one else. But then﻿—then﻿—deep down in his soul he could never rid himself of a sense of terror of *what would happen afterwards*. Yes; he wanted to die, so as to suffer no more and to be saved from becoming a murderer.
 
 ===Chinese===
-夜里他发起烧来，科斯坦蒂诺被狰狞的梦境、往昔的惨痛回忆、一阵阵狂怒，连同肉体的苦楚，轮番折磨着。这样躺了多久，他后来怎么也记不清了；只记得听见漏下的水滴进陶锅时那不停的滴答、滴答，听见雨点敲打屋顶，听见风绕着无人的空屋长声呜咽。烧势稍歇的间隙，他从沉重的昏沉中挣扎着醒来，便觉四肢百骸到处是尖锐的刺痛，同狱中发热之夜醒来时的滋味相似；还觉出一种野兽般的、伤人的欲望——想扑到什么人、什么东西身上，去咬，去撕，去毁灭。又挨过了一天一夜。雨下得比先前更大，那执拗无情的滴答、滴答，终于灌满了陶锅，漫了出来。寒冷加上饥饿，科斯坦蒂诺的气力已到山穷水尽的地步。有一回，他忽然生出一种可怕的幻觉：他觉得一条疯狗把他扑倒，咬了他的肚子。他惊醒过来，浑身发抖，怎么也摆脱不掉这个念头；说不定他真被疯狗咬了，这就是恐水症了！傍晚时分，暴雨渐渐收势，雨却没有全停。这时，他突然觉得自己要死了；此刻他已没有半点反抗之意；都过去了；他仿佛连在乎的力气都失去了。死吧，死吧——他还为什么要活下去？他身内身外的一切都是漆黑与虚空。在他高烧缠身的种种迷梦之中，有一个念头始终盘踞不去——他就要去犯一桩罪了。这一忽儿，他眼看要捅的是马丁娜婶婶；那一忽儿，又是别的什么人；可是在神志清醒的间隙他明白：倘若他活下来，倘若他再一次发觉自己背负着生存这份沉重的馈赠，那么，哪怕那股暗地里驱策他的力量他连抵挡都不会去抵挡，他的狂怒发泄到谁的头上，也几乎无关紧要——也许是马丁娜婶婶，也许是布龙图，也许是别的什么人。可是然后——然后——在他灵魂深处，他始终摆脱不掉对"以后会怎样"的恐惧。是的；他想死，好不再受苦，也好免得自己沦为杀人凶手。
+夜里他发起烧来，科斯坦蒂诺被狰狞的梦境、往昔的惨痛回忆、一阵阵狂怒，连同肉体的苦楚，轮番折磨着。这样躺了多久，他后来怎么也记不清了；只记得听见漏下的水滴进陶锅时那不停的滴答、滴答，听见雨点敲打屋顶，听见风绕着无人的空屋长声呜咽。烧势稍歇的间隙，他从沉重的昏沉中挣扎着醒来，便觉四肢百骸到处是尖锐的刺痛，同狱中发热之夜醒来时的滋味相似；还觉出一种野兽般的、伤人的欲望——想扑到什么人、什么东西身上，去咬，去撕，去毁灭。又挨过了一天一夜。雨下得比先前更大，那执拗无情的滴答、滴答，终于灌满了陶锅，漫了出来。寒冷加上饥饿，科斯坦蒂诺的气力已到山穷水尽的地步。有一回，他忽然生出一种可怕的幻觉：他觉得一条疯狗把他扑倒，咬了他的肚子。他惊醒过来，浑身发抖，怎么也摆脱不掉这个念头；说不定他真被疯狗咬了，这就是恐水症了！傍晚时分，暴雨渐渐收势，雨却没有全停。这时，他突然觉得自己要死了；此刻他已没有半点反抗之意；都过去了；他仿佛连在乎的力气都失去了。死吧，死吧——他还为什么要活下去？他身内身外的一切都是漆黑与虚空。在他高烧缠身的种种迷梦之中，有一个念头始终盘踞不去——他就要去犯一桩罪了。这一忽儿，他眼看要捅的是马丁娜婶婶；那一忽儿，又是别的什么人；可是在神志清醒的间隙他明白：倘若他活下来，倘若他再一次发觉自己背负着生存这份沉重的馈赠，那么，哪怕那股暗地里驱策他的力量他连抵挡都不会去抵挡，他的狂怒发泄到谁的头上，也几乎无关紧要——也许是马丁娜婶婶，也许是布龙图，也许是别的什么人。可是然后——然后——在他灵魂深处，他始终摆脱不掉对“以后会怎样”的恐惧。是的；他想死，好不再受苦，也好免得自己沦为杀人凶手。
 
 ===Original===
 At last the rain was ceasing; it still fell steadily, but more, now, like a gentle shower, while the wind had died down completely. It was cold, though, and the damp, chill atmosphere hung over the cabin like a heavy wet cloth. So unutterably dreary were the weather and the surroundings that Costantino, recalling the periods of his most acute misery, could never remember being so utterly and hopelessly wretched as now. Not even on the day of the sentence, not even on the day when they had told him of the divorce, nor on that other day of his return: for on every one of those occasions, desperate as the outlook had been, there always remained the hope of better things in the life to come. Then his conscience had been pure; but now, should he go on living, he believed that he would surely forfeit all hope in the life to come. At times, goaded by this horror, he would cry aloud, imploring death to come and save him, as a terrified child cries for its mother.
@@ -664,7 +662,7 @@ Meanwhile the knocking continued still more vigorously, but after a little it ce
 “Costantino! Are you there? Where are you? Are you dead or alive? Why don’t you answer? Some one said you had not been seen for three days, and that Isidoro Pane was away. I came once before and knocked and knocked, but you wouldn’t answer. What’s the matter? are you sick?”
 
 ===Chinese===
-"科斯坦蒂诺！你在吗？你在哪儿？你是死是活？怎么不答话？有人说三天没见着你的人影了，还说伊西多罗·帕内出门去了。我先前来过一回，敲了又敲，你就是不应。到底怎么了？你病了吗？"
+“科斯坦蒂诺！你在吗？你在哪儿？你是死是活？怎么不答话？有人说三天没见着你的人影了，还说伊西多罗·帕内出门去了。我先前来过一回，敲了又敲，你就是不应。到底怎么了？你病了吗？”
 
 ===Original===
 Still he made no reply, burying his face like a sulky child.
@@ -676,7 +674,7 @@ Still he made no reply, burying his face like a sulky child.
 “My soul!” moaned the woman, “he must be ill as well.”
 
 ===Chinese===
-"我的心肝！"女人呜咽道，"他准是也病了。"
+“我的心肝！”女人呜咽道，“他准是也病了。”
 
 ===Original===
 *As well!* Then some one else was ill! Who, he wondered. Perhaps Giovanna. He listened intently, still keeping his face covered.
@@ -688,7 +686,7 @@ Still he made no reply, burying his face like a sulky child.
 “He has no fire and no light!” she muttered. “What does it all mean? Wait, I’ll strike a light. Where are my matches?”
 
 ===Chinese===
-"他没生火，也没点灯！"她咕哝道，"这都是怎么回事？等等，我来点个亮。我的火柴呢？"
+“他没生火，也没点灯！”她咕哝道，“这都是怎么回事？等等，我来点个亮。我的火柴呢？”
 
 ===Original===
 The pale, blue flame of a sulphur match shot up for a moment, and then suddenly died away.
@@ -700,7 +698,7 @@ The pale, blue flame of a sulphur match shot up for a moment, and then suddenly 
 Costantino could see nothing, but he heard Aunt Bachissia stumbling her way towards him, moaning: “Costantino, Costantino!”
 
 ===Chinese===
-科斯坦蒂诺什么也看不见，只听见巴奇西娅婶婶深一脚浅一脚朝他摸过来，一路呻吟着："科斯坦蒂诺，科斯坦蒂诺！"
+科斯坦蒂诺什么也看不见，只听见巴奇西娅婶婶深一脚浅一脚朝他摸过来，一路呻吟着：“科斯坦蒂诺，科斯坦蒂诺！”
 
 ===Original===
 A wave of anger swept over him; he tried to cry out, to rise and fling himself upon her, choke her﻿—but he was powerless. A cold sweat broke out all over him, and he knew that if he attempted so much as to speak, he would burst into tears. How hatefully weak he was!
@@ -724,43 +722,43 @@ For a moment Aunt Bachissia did not stir; she hardly seemed to breathe; then a l
 Of what had she been thinking in that moment of silence and darkness? Did that vision of Costantino lying apparently dead before her awaken a sudden, agonising sense of what she had done; of her iniquitous responsibility in the ruin that had been wrought in Giovanna’s and Costantino’s lives, and in the lives of every one concerned in the melancholy drama? Throwing herself on the floor beside the pallet, she passed her hands tremblingly over his body and face, sobbing in the darkness and silence: “Costantino, Costantino! are you alive? Answer me﻿—Yes,” she murmured presently, “he is alive, but ill, ill﻿—you are ill, aren’t you?” she went on coaxingly. “Is it a wound? Ah, God! If you only knew what terrible things have happened! Giovanna sent me; she was frightened, you know; she thought you might have been hurt, that some one might have been lying in wait for you; she’s more dead than alive herself﻿—Costantino﻿—!”
 
 ===Chinese===
-在那沉默与黑暗的一瞬里，她想的是什么？眼前这副科斯坦蒂诺好似已经死去的景象，可曾唤起她一阵剜心的省悟——省悟自己所做的事，省悟自己在乔凡娜与科斯坦蒂诺的生活里、在这出凄惨戏剧中每一个相关者的生活里，负下了怎样不义的罪责？她扑倒在草垫边的地上，颤抖着双手抚过他的身体和脸，在黑暗与寂静中呜咽："科斯坦蒂诺，科斯坦蒂诺！你还活着吗？答应我——对，"她随即低声说，"他活着，可是病了，病了——你是病了，对不对？"她哄劝着往下说。"是刀伤吗？啊，上帝！你要是知道出了多少可怕的事就好了！是乔凡娜叫我来的；你知道，她吓坏了；她想着你可能受了伤，想着也许有人正埋伏着害你；她自己也都半死不活了——科斯坦蒂诺——！"
+在那沉默与黑暗的一瞬里，她想的是什么？眼前这副科斯坦蒂诺好似已经死去的景象，可曾唤起她一阵剜心的省悟——省悟自己所做的事，省悟自己在乔凡娜与科斯坦蒂诺的生活里、在这出凄惨戏剧中每一个相关者的生活里，负下了怎样不义的罪责？她扑倒在草垫边的地上，颤抖着双手抚过他的身体和脸，在黑暗与寂静中呜咽：“科斯坦蒂诺，科斯坦蒂诺！你还活着吗？答应我——对，”她随即低声说，“他活着，可是病了，病了——你是病了，对不对？”她哄劝着往下说。“是刀伤吗？啊，上帝！你要是知道出了多少可怕的事就好了！是乔凡娜叫我来的；你知道，她吓坏了；她想着你可能受了伤，想着也许有人正埋伏着害你；她自己也都半死不活了——科斯坦蒂诺——！”
 
 ===Original===
 At last Costantino gave a moan; something hard in his breast seemed to melt; he was moved﻿—affected. Then he was not forgotten, after all; Giovanna had been anxious; she had sent to find out about him; she was frightened, unhappy. Then, in his changed mood, Aunt Bachissia’s words of a moment before came back to him with fresh meaning. “He is ill *as well*,” she had said. Who was this other person who was ill? Again he thought of Giovanna, and his heart sank.
 
 ===Chinese===
-科斯坦蒂诺终于呻吟了一声；他胸中某样坚硬的东西仿佛融化了；他被触动了——受了感化。这么说，他终究没有被忘记；乔凡娜惦记着他；她打发人来探问他的消息；她又害怕，又不快活。于是，在他这变了的心境里，巴奇西娅婶婶方才那句话又带着新的意味回到他耳边。她说他"也"病了。这另一个病着的人是谁？他又想到了乔凡娜，心往下一沉。
+科斯坦蒂诺终于呻吟了一声；他胸中某样坚硬的东西仿佛融化了；他被触动了——受了感化。这么说，他终究没有被忘记；乔凡娜惦记着他；她打发人来探问他的消息；她又害怕，又不快活。于是，在他这变了的心境里，巴奇西娅婶婶方才那句话又带着新的意味回到他耳边。她说他“也”病了。这另一个病着的人是谁？他又想到了乔凡娜，心往下一沉。
 
 ===Original===
 “Is it a wound?” she repeated.
 
 ===Chinese===
-"是刀伤吗？"她又问。
+“是刀伤吗？”她又问。
 
 ===Original===
 “Yes,” murmured Costantino.
 
 ===Chinese===
-"是。"科斯坦蒂诺喃喃道。
+“是。”科斯坦蒂诺喃喃道。
 
 ===Original===
 “Who did it?”
 
 ===Chinese===
-"谁干的？"
+“谁干的？”
 
 ===Original===
 “I don’t know; some one hired by Aunt Martina Dejas.”
 
 ===Chinese===
-"不知道；是马丁娜·德亚斯雇的人。"
+“不知道；是马丁娜·德亚斯雇的人。”
 
 ===Original===
 “Ah!” cried Aunt Bachissia, her voice thick with anger; then, in a changed tone, she said: “The saying goes that God does not pay on Saturday﻿—well﻿—Brontu Dejas is dying﻿—poor wretch!”
 
 ===Chinese===
-"啊！"巴奇西娅婶婶喊道，声音被怒气堵得发滞；随后她换了语气，说："俗话说，上帝还账，不挑星期六——这不——布龙图·德亚斯就要死了——可怜的人！"
+“啊！”巴奇西娅婶婶喊道，声音被怒气堵得发滞；随后她换了语气，说：“俗话说，上帝还账，不挑星期六——这不——布龙图·德亚斯就要死了——可怜的人！”
 
 ===Original===
 Costantino felt as though an electric shock had gone through him; he started to his feet, swayed, and fell back on his knees. In the darkness his hands encountered those of Aunt Bachissia, and she felt that they were scorching hot and trembling.
@@ -772,17 +770,15 @@ Costantino felt as though an electric shock had gone through him; he started to 
 “Costantino! my soul!” she cried, alarmed lest in his weak and exhausted condition the shock of her news had been too great for him. “Costantino, what is it? You are shaking all over like a little kid! Yes; Brontu is very ill. He came back yesterday; it was a holiday, you know, and he came home so drunk that he was like something crazy. It seems that he has been drinking all the time lately, even up at the sheepfolds. So then yesterday when he came in he was horribly drunk, and he began quarrelling with his mother and Giovanna, and tried to beat them; they were so frightened that they ran up and locked themselves in their rooms. Brontu stayed down in the kitchen, and he must have stretched himself out alongside the fire. After some time they heard him crying out, but they thought it was just some drunken foolishness, and did not go down to see what it was. After a while, though, when he had become quiet, Aunt Martina went and found him lying there unconscious and frightfully burned. He had evidently fallen asleep and had put his legs right over the fire,14 and then his clothing caught. There was an empty brandy-bottle lying beside him. He hasn’t come to since, and the doctor says he can’t live through the night. Poor Brontu; he wasn’t bad; he was weak, but not really bad﻿—Costantino! Costantino!﻿—what on earth is it? What are you doing?” For in the darkness Aunt Bachissia, who had told her story with moans and sighs of sympathy, partly for Costantino, partly for Brontu, heard what she at first took to be a burst of insane laughter. The young man’s hands became rigid, his limbs contracted, and for one wild moment she thought he had lost his reason. Then the truth broke upon her; he was crying, weeping bitterly, half from weakness and reaction, but half, too, from horror and sympathy at the awful ending of a man whom, but a short while before, he had thought that he hated so much that he was in danger of killing him.
 
 ===Chinese===
-"科斯坦蒂诺！我的心肝！"她喊道，生怕这消息的打击，对他虚弱衰竭的身体来说太过沉重。"科斯坦蒂诺，怎么了？你浑身上下抖得像只小羊羔！是的；布龙图病得很重。他昨天回来的；昨天是个节庆日，你知道，他醉醺醺地回到家，那副样子简直像发了疯。看样子，他近来一直灌酒，连在羊圈上头也喝。于是昨天他进了家门，已经烂醉如泥，就开始跟他母亲和乔凡娜吵闹，还要动手打她们；她们吓得跑上楼，把自己反锁在各自的房里。布龙图待在楼下厨房里，准是伸开手脚在火边睡下了。过了些时候，她们听见他叫喊，可只当是醉酒撒疯，就没有下楼去看是怎么回事。又过了一阵，等他没了动静，马丁娜婶婶过去一看，发现他躺在那儿，人事不省，烧得怕人。他分明是睡着了，把双腿直接搁在了火上，14 衣裳便烧了起来。他身边躺着一只空空的烧酒瓶。他一直昏迷到现在，医生说他熬不过今夜了。可怜的布龙图；他不坏；他是软弱，可并不真坏——科斯坦蒂诺！科斯坦蒂诺！——你到底怎么了？你在干什么？"原来，黑暗中，方才还一半为科斯坦蒂诺、一半为布龙图唉声叹气地讲完这段故事的巴奇西娅婶婶，听见了一阵她起初当作癫狂大笑的声音。年轻人的双手僵直，四肢抽紧，有一瞬间她真以为他失了心智。随后她猛然明白了真相：他在哭，哭得伤心至极——一半缘于虚弱和病情的反覆，可另一半，则缘于惊骇与怜悯，为着一个男人的可怕下场；而就在不久之前，他还以为自己恨那人恨到了快要动手杀他的地步。
 
----
+“科斯坦蒂诺！我的心肝！”她喊道，生怕这消息的打击，对他虚弱衰竭的身体来说太过沉重。“科斯坦蒂诺，怎么了？你浑身上下抖得像只小羊羔！是的；布龙图病得很重。他昨天回来的；昨天是个节庆日，你知道，他醉醺醺地回到家，那副样子简直像发了疯。看样子，他近来一直灌酒，连在羊圈上头也喝。于是昨天他进了家门，已经烂醉如泥，就开始跟他母亲和乔凡娜吵闹，还要动手打她们；她们吓得跑上楼，把自己反锁在各自的房里。布龙图待在楼下厨房里，准是伸开手脚在火边睡下了。过了些时候，她们听见他叫喊，可只当是醉酒撒疯，就没有下楼去看是怎么回事。又过了一阵，等他没了动静，马丁娜婶婶过去一看，发现他躺在那儿，人事不省，烧得怕人。他分明是睡着了，把双腿直接搁在了火上，14 衣裳便烧了起来。他身边躺着一只空空的白兰地酒瓶。他一直昏迷到现在，医生说他熬不过今夜了。可怜的布龙图；他不坏；他是软弱，可并不真坏——科斯坦蒂诺！科斯坦蒂诺！——你到底怎么了？你在干什么？”原来，黑暗中，方才还一半为科斯坦蒂诺、一半为布龙图唉声叹气地讲完这段故事的巴奇西娅婶婶，听见了一阵她起初当作癫狂大笑的声音。年轻人的双手僵直，四肢抽紧，有一瞬间她真以为他失了心智。随后她猛然明白了真相：他在哭，哭得伤心至极——一半缘于虚弱和情绪的反弹，可另一半，则缘于惊骇与怜悯，为着一个男人的可怕下场；而就在不久之前，他还以为自己恨那人恨到了快要动手杀他的地步。
 
 ===Original===
 That same night Brontu died, and some time later Giovanna and Costantino were reunited. Old Aunt Martina, absorbed in her grief and completely shattered by it, like an oak-tree that has been struck by lightning, offered no objection, but neither did she forgive the young people, and she demanded that the little Mariedda should be left under her care. Thus the two, the old woman and the child, lived on in the white house, while Giovanna and Costantino returned to the little grey cottage. There, after a time, another child was born to them﻿—Malthineddu.
 
 ===Chinese===
-就在那天夜里，布龙图死了。又过了一段时日，乔凡娜和科斯坦蒂诺重结连理。老马丁娜婶婶沉浸在悲痛里，被这场打击彻底压垮，像一株遭了雷劈的橡树，没有表示反对，可也并没有宽恕这对年轻人；她只要求把小马里耶达留在自己身边抚养。就这样，一老一小，继续住在那幢白房子里；乔凡娜和科斯坦蒂诺则回到了那座灰色的小屋。后来，在那里，他们又生下一个孩子——马尔蒂内杜。
 
----
+就在那天夜里，布龙图死了。又过了一段时日，乔凡娜和科斯坦蒂诺重结连理。老马丁娜婶婶沉浸在悲痛里，被这场打击彻底压垮，像一株遭了雷劈的橡树，没有表示反对，可也并没有宽恕这对年轻人；她只要求把小马里耶达留在自己身边抚养。就这样，一老一小，继续住在那幢白房子里；乔凡娜和科斯坦蒂诺则回到了那座灰色的小屋。后来，在那里，他们又生下一个孩子——马尔蒂内杜。
 
 ===Original===
 It is a soft spring day. Overhead the sky is a tender blue, and all around the village the fields of grain sway like the waves of a green, encircling sea. Aunt Martina sits on the portico, spinning, and praying silently; a white, tragic figure, spiritualised by sorrow.

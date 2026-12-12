@@ -15,9 +15,6 @@ In his position as secretary to Worth, Christopher was closely in touch with all
 欢庆声中独有一人半点也乐不起来。此人便是法国大使巴里永先生（M. Barillon）：关于这桩婚事，他已从自家君王处接过几回令人不安的音讯，且深知往后这类音讯只会更多。他这份料想果然不差——丹比勋爵（my Lord Danby）把与联省议和的试探性方案摆到路易（Louis）面前时，这位最虔诚的国王陛下便一口回绝，言辞颇不客气。他勃然大怒；丹比勋爵这边刚一露出硬顶法国的苗头，他立刻便把焦头烂额的巴里永先生召了回国。
 
 克里斯托弗（Christopher）身在沃思（Worth）秘书之任，与这桩桩件件声息相通。他对时局的关注与日俱增。惨痛的过往教会他不再信任国王，起初他只朝查理（Charles）那阵爱国的痉挛报以冷嗤。及至议会表决通过，拨给一支开赴荷兰对法作战的大军以军需，他心中的疑忌便消了几分；待到兵马果真开拔荷兰，疑忌几乎散尽。他重新燃起热忱，埋头任事，只觉得这一遭总算是在为唯一清廉不染的党派效力了。
-
----
-
 ===Original===
 
 Then came dissension, and he was puzzled. He was present at many turbulent discussions, and he listened in growing amazement to my Lords Russell and Roberts, who were of a sudden seized by a fear that the troops were being raised, not for war on France, but for the King’s private ends. Hot arguments ensued, some men denying the implication, others defending it, and a few holding themselves neutral. Chaos followed, and the nation, catching the panic which had spread from the Country Party to the Commons, cried aloud to have the army disbanded. It was then that Christopher discovered something that increased tenfold the load on his mind. These men whom he deemed so upright were, unwittingly or not, playing directly into the French King’s hands. Even Lord Russell, patriot that he was, was communicating through Barillon against the throne.
@@ -33,9 +30,6 @@ He handed his resignation to Worth; he could not be implicated in such negotiati
 以旁观者的立足之地，克里斯托弗把路易如何在乡村党中煽风点火、挑动众人对查理的猜忌，看得一清二楚。待到他醒悟路易与乡村党实际上已联为一气、共图英格兰，这一记闷击起初震得他立足不稳。乡村党人自己并未意识到这一点，这他完全承认；可他们竟自甘下流，同一个公然的敌国暗通款曲、对付自家的国王，这个事实只叫他满心憎厌，几欲作呕。又一尊理想就此粉碎，摔在他脚下的尘埃里；他再一次沿着自以为是的正路走下去，再一次走成了歧途。
 
 他向沃思递了辞呈；这样的交易，他不能沾身。
-
----
-
 ===Original===
 
 Again he stood by himself, filled with a great loneliness, and an overwhelming sense of his own puniness. Back came the old longings, the old struggle. If only he could return to Roxhythe! Roxhythe, who did not vacillate, who saw clearly, who worked calmly for one end. After all, was not his the better part? The Country Party were no more honest than was he, and they were dishonest not that they might the more successfully serve a definite object. They wavered and played false in their search for what Christopher was gradually coming to think a vague ideal. They were divided against themselves; they knew no set purpose; they were swayed this way and that. But Roxhythe knew no wavering; he was unflurried; he stood firm.
@@ -51,9 +45,6 @@ Two words thrummed in his brain: my lord. How many times had he repeated them, a
 眼下这般困顿与迷茫，使他比以往任何时候都更缺少不了那个人。他整个灵魂都在渴念着罗克斯海斯；唯有那点是非之心拦着他回头的路。跟着便是日日夜夜无休无止的挣扎，是无望的怆痛。克里斯托弗此前的生涯一向平静而井然，满盛着一场深爱。这一切霎时间被生生撕走了。罗克斯海斯本是他的锚；他倚仗之深，连自己也不自知。如今凭依骤失，他孤零零站着。他原想在与沃思共事、为国效力之中觅得安宁，这一层也付诸流水了。人生在他眼里成了一场浩大的龃龉，一团纷乱与怆痛的乱麻。人世间并无真与诚，只有对权势与金钱的贪欲。
 
 有两个字在他脑中铮铮作响：爵爷。多少回他反复念着它们，喉头哽痛，眼前蒙雾！全然无用。一切都已经到了尽头：那份欢愉，那份信托，那些相伴相随的幸福年月。唯余下爱，那任何东西都杀不死的爱；还有记忆，又苦又甜。除此之外，一无所余。……
-
----
-
 ===Original===
 
 At Court Charles was busy. Since Louis was angry, Louis must be placated. He sent Roxhythe to Paris with assurances of good faith. Roxhythe had a stormy interview with Louis. Louis plainly intimated that he would have no dealings with my lord. He had learnt that Roxhythe was without scruples; he had been informed that my lord had furthered the royal marriage, even taken part in the negotiations; he had trusted that my lord would exert all his influence to prevent it, and to promote France’s interests; he had understood that my lord was working for him in England; he now saw how empty were my lord’s fair words.
@@ -66,12 +57,9 @@ Roxhythe went back to England knowing that in France his day was done.
 
 宫廷里头，查理正忙。路易既动了怒，便须把路易抚慰妥帖。他派罗克斯海斯驰赴巴黎，代致信守不渝的诚意。爵爷与路易的一席会谈剑拔弩张。路易把话挑得明明白白：他再不与爵爷打交道。他早已听说罗克斯海斯是个百无禁忌的人；又有人禀报他，说爵爷非但促成了这桩王室婚事，甚且亲身参与了谈判；他原指望爵爷倾尽全力从中作梗，并为法兰西的利益张目；他原以为爵爷在英格兰是替他做事的；如今他算看清了，爵爷那些漂亮话是何等空洞。
 
-陛下怒不可遏，盛怒之中连步子都迈得愈发趾高气扬。罗克斯海斯依旧泰然自若，应对路易圆滑如故。这桩婚事势在必行；英格兰的忧惧总得抚平。路易回敬道，英格兰的忧惧原可以用别的方式平息，少几分对他陛下圣躬的冒犯。罗克斯海斯愈听愈觉乏味。陛下对英格兰百姓的脾性实在所知寥寥。陛下答道，有一桩脾性他懂得透之又透，那就是他表兄那副反复无常的性子。罗克斯海斯变得耐心起来。他向路易担保，查理国王对这位秘密盟友忠贞不渝。路易闻言，威严地打了个响榧子。他罗克斯海斯仍旧在为与法兰西缔结一纸有约束力的条约奔走；凭他那点微末能耐，原拦不住婚事的谈判。是陛下高估了他的影响。陛下反唇相讥，说高估的是他话语的分量。爵爷在英格兰没为法兰西的事业出过一分力。多年以前，他曾说过要在下议院就威廉与玛丽可能联姻一事煽起争端。争端又在哪里？诸事顺遂得不能再顺遂！罗克斯海斯温言带过，提起往日为路易煽起的诸多争端。路易劈面掷回一句：他存心诳他这位最虔诚的圣躬信他。他如今明白了，爵爷一门心思只在替查理国王那背信弃义之手效力。罗克斯海斯暗感刺痛。陛下把他的态度——连同他主上的态度——误解得无以复加。路易的气稍稍平了些，肯垂听查理国王的口信了。只是不作回音。
+陛下怒不可遏，盛怒之中连步子都迈得愈发趾高气扬。罗克斯海斯依旧泰然自若，应对路易圆滑如故。这桩婚事势在必行；英格兰的忧惧总得抚平。路易回敬道，英格兰的忧惧原可以用别的方式平息，少几分对他陛下圣躬的冒犯。罗克斯海斯愈听愈觉乏味。陛下对英格兰百姓的脾性实在所知寥寥。陛下答道，有一桩脾性他懂得透之又透，那就是他表兄那副反复无常的性子。罗克斯海斯变得耐心起来。他向路易担保，查理国王对这位秘密盟友忠贞不渝。路易闻言，威严地打了个响指。他罗克斯海斯仍旧在为与法兰西缔结一纸有约束力的条约奔走；凭他那点微末能耐，原拦不住婚事的谈判。是陛下高估了他的影响。陛下反唇相讥，说高估的是他话语的分量。爵爷在英格兰没为法兰西的事业出过一分力。多年以前，他曾说过要在下议院就威廉与玛丽可能联姻一事煽起争端。争端又在哪里？诸事顺遂得不能再顺遂！罗克斯海斯温言带过，提起往日为路易煽起的诸多争端。路易劈面掷回一句：他存心诳他这位最虔诚的圣躬信他。他如今明白了，爵爷一门心思只在替查理国王那背信弃义之手效力。罗克斯海斯暗感刺痛。陛下把他的态度——连同他主上的态度——误解得无以复加。路易的气稍稍平了些，肯垂听查理国王的口信了。只是不作回音。
 
 罗克斯海斯回到英格兰，心里明白：他在法兰西的日子已经到头。
-
----
-
 ===Original===
 
 Charles was momentarily cast down by the news that his favourite had not succeeded in his mission, but his cheery optimism soon came to the fore, and once again he set his brains to work. Through Danby he wrote to Louis, demanding a fresh pension in return for his good offices. Yet another secret bargain was sealed. Charles withdrew his troops from Holland on the understanding that Louis would make peace with that country. But no sooner had the English army left the Dutch shores than Louis culled a leaf from his faithless cousin’s book by taking back his peace-offers. Whereat the irrepressible Charles was much amused, and retired into the background to allow the foreign powers to fight out their quarrel alone. He was not at all perturbed by the turn affairs had taken, but rather pleased, as he was left with a large force at his disposal, never having declared war at all.
@@ -91,9 +79,6 @@ And so at length the Peace was signed, without English intervention. Mostly it w
 “这么说，小奥兰治倒是赢了！”查理说。“那小子！”
 
 “我早对陛下说过，他是个才具不俗的少年，”罗克斯海斯答得心平气和。
-
----
-
 ===Original===
 
 It was at this time that Christopher found a new master. My Lord Shaftesbury came to him, offering him a post as secretary to himself. He was but lately released from the Tower, and was burning with indignation and a fierce hatred for the King.
@@ -109,9 +94,6 @@ For a time all went smoothly. Christopher had much work to do, but in constant o
 克里斯托弗甘愿入其门下，几乎算得上欢欢喜喜。阿什利（Ashley）是他父亲的朋友；阿什利至少是诚实的。他安顿下来为其做事，心境平和了几分，自觉在这位爱国者身上，寻到的将不止一位东主，还有一位朋友。他对阿什利的旧怨已近于消散，因为阿什利当年攻讦罗克斯海斯的话，句句属实。如今两人绝口不提爵爷——只因有一回阿什利言辞间轻慢了他的名字，克里斯托弗登时便横眉相向。阿什利不愿再把这年轻人从自己身边推开，此后便避开这个话题不谈。
 
 有很长一段时间，诸事顺遂。克里斯托弗要做的事很多，然而终日有事可忙，心境倒得了纾解；压上他疲惫双肩的担子一日重似一日，他亦从无半句怨言。谁知平地一声焦雷，泰特斯·奥茨（Titus Oates）阴谋横空出世，英格兰重又陷入一片沸腾。天主教徒行将举事的传闻，众人如饥似渴地囫囵吞下，尽管国王对整桩阴谋报之以唾弃，对那班揭发者则峻颜呵斥。奥茨及其同伙端出来的证据，往顶好里说也是荒诞不经，且被证实处处失实。及至世人对此案的兴趣与疑窦渐见消退，奥茨又炮制出新的供状，比先前愈发骇人听闻、愈发不合情理，一时间又把火扇得烈焰腾腾。
-
----
-
 ===Original===
 
 To Christopher’s surprise, Shaftesbury credited the tale, and went into it thoroughly. Once Christopher expostulated with him, asking if it could be possible that Ashley believed Oates’ lies. Ashley shot him a sidelong glance and answered that it was indeed possible. Then he broke into an impassioned harangue against the Duke of York, who, he was convinced, was at the head of the plot. Christopher, knowing that his constant ill-health made Shaftesbury nervous and uncontrolled, thought little of this outburst. He was sorry that his master should be so led astray, but he trusted that in time he would return to his senses. But soon it was forcibly brought home to him that Shaftesbury was behind all the atrocities wreaked on the Catholics, and that it was Shaftesbury who encouraged the mob’s lust for blood. His last doubts were dispelled when he was set to work on a bill of Shaftesbury’s own making, excluding all Catholics from a seat in either House. Dimly he felt that this was but a stepping-stone to the exclusion of the Duke of York from the throne, and although he himself dreaded a Papist King he could not but feel aghast at Shaftesbury’s action in using such a means to procure the exclusion. He began, slowly, to realize that Shaftesbury believed in the truth of the plot no more than he did himself, but was merely feigning belief the better to attain his own ends. Day after day Catholic priests were infamously tried, and executed; every gaol was full of so-called suspects. And the King moved neither one way nor the other.
@@ -127,9 +109,6 @@ Charles was disdainful, but the Commons seized on the evidence eagerly. Every Ca
 沙夫茨伯里的法案两院俱获通过，然其主要目标却落了空，因为约克公爵不在约束之列。世人对阴谋的兴趣再度冷却，沙夫茨伯里再度把它撩拨起来，这一回是抬出奥茨的一名新同伙，替原本的故事添枝加叶，甚至指控王后于整个事件事先知情。
 
 查理报之以轻蔑，下议院却迫不及待地抓住这些证据不放。举国天主教徒一概奉令缉拿，约克公爵的代理人科尔曼神父（Father Coleman）亦被处死。
-
----
-
 ===Original===
 
 Once more Christopher handed in his resignation. He gave my Lord Shaftesbury very definite reasons. He realised that my lord was using the plot as a furtherance for his own ends. He could not and would not remain in the service of one who allowed, nay, encouraged the murder of innocent men. He left Shaftesbury in heat.
@@ -149,9 +128,6 @@ One Hill, employed at Somerset House, was tried, and in spite of all evidence in
 耶稣会众神父力陈无辜、声辩对阴谋一无所知，俱属徒劳。他们的申辩无人采信，只换来奚落嘲骂。
 
 有个在萨默塞特府（Somerset House）当差的希尔（Hill）受了审，尽管种种证据都于他有利，仍被判处死刑。克里斯托弗还在罗克斯海斯府上效力时，与此人过从甚多。希尔替他办过种种琐碎差事；一年冬天他病倒了，克里斯托弗还解囊周济过他。判刑的消息传到克里斯托弗耳中，他立刻动身去了贝文府（Bevan House）。
-
----
-
 ===Original===
 
 Roxhythe chanced to be in, and Christopher was shown into the library.
@@ -176,12 +152,9 @@ Christopher clasped them tightly.
 
 克里斯托弗把那双手紧紧攥住。
 
-“大人，我有十分紧急的事！”
+“爵爷，我有十分紧急的事！”
 
 “哦？”罗克斯海斯把他按进一张椅子。“什么事？”
-
----
-
 ===Original===
 
 “Sir, do you remember Hill?”
@@ -209,9 +182,6 @@ Christopher clasped them tightly.
 “您一定知道的，先生！”
 
 “我的好孩子，哪个小市民行事不检点，我总犯不上桩桩件件都去过问。”
-
----
-
 ===Original===
 
 “Yet I beg you will interest yourself in this! Perhaps you remember that silver filigree box that we procured with some difficulty?”
@@ -227,9 +197,6 @@ Christopher clasped them tightly.
 “记得，那只匣子我记得。做工精妙极了。我是替陛下求的它。”
 
 “我就知道您会记得。正是我经手寻到它的，靠的就是这个希尔。是哈考特（Harcourt）向我提起的他；匣子是他从那个近遭讯问的可怜虫普兰斯（Prance）手里弄来的。先生，如今要送命的，正是这个希尔。我敢指天赌咒他是清白的！他是个可怜巴巴、唯唯诺诺的人，决不是会去谋杀治安法官的那种人！那个混账普兰斯偏偏咬定这是他干的。您就不肯为他出面斡旋一回么？”
-
----
-
 ===Original===
 
 “My dear Chris!” expostulated Roxhythe. “Do you expect me to meddle in these low matters?”
@@ -250,12 +217,9 @@ Christopher clasped them tightly.
 
 “也许。可我是决计不去烦扰国王的。”
 
-“大人，大人！眼睁睁看着这么多无辜之人横遭毒手，您竟然一根指头也不肯抬么？”
+“爵爷，爵爷！眼睁睁看着这么多无辜之人横遭毒手，您竟然一根指头也不肯抬么？”
 
 “克里斯，克里斯，你疯了！怎么忽然关心起希尔来了？”
-
----
-
 ===Original===
 
 “It is not so much the individual as the cause! Enough innocent men have been murdered already! Why does the King allow it?”
@@ -278,10 +242,7 @@ Christopher clasped them tightly.
 
 “死上几个小市民，又有什么打紧？”
 
-“大人，别这样讲！这——这太可怕了！国王竟然这样行事！”
-
----
-
+“爵爷，别这样讲！这——这太可怕了！国王竟然这样行事！”
 ===Original===
 
 “My dear boy, the King dare not interfere. You must not think that he does not look on all this bloodshed with horror. But he can do naught.”
@@ -305,9 +266,6 @@ Christopher sprang up.
 克里斯托弗霍地站起身。
 
 “这些人清白无辜，您信不信？”
-
----
-
 ===Original===
 
 “I have hardly noticed them. I daresay.”
@@ -323,9 +281,6 @@ Christopher sprang up.
 “那您如今的行径，是我做梦也想不到会出在您身上的。怯懦！残忍！”
 
 “你是专程来跟我吵架的么？”罗克斯海斯问。“坐下，说点别的。”
-
----
-
 ===Original===
 
 “I came to implore you to help in the cause of right! I see I might as well talk to a stone!”
@@ -349,9 +304,6 @@ Christopher sprang up.
 “那是必需的。国王深以为憾，可百姓非如此不可。”
 
 “想必还是您从中力促的罢？”克里斯托弗辛酸地说。
-
----
-
 ===Original===
 
 “Certainly. I thought you knew that nothing counts with me save His Majesty’s safety and peace?”
@@ -362,14 +314,11 @@ Roxhythe stretched out his hand.
 
 ===Chinese===
 
-“自然。我一直当您知道：除了陛下的安全与安宁，万事在我这里概不占分量。”
+“自然。我一直当你知道：除了陛下的安全与安宁，万事在我这里概不占分量。”
 
 “我——我没法回答您，先生。哦——哦，上天，我多希望从来没有见过您！”
 
 罗克斯海斯伸出手去。
-
----
-
 ===Original===
 
 “Chris, dear boy, you are demented. Calm yourself.”
@@ -386,12 +335,9 @@ Roxhythe turned away. He said nothing.
 
 克里斯托弗没有理会那只手。
 
-“那么，把我逼成这样的正是您！您千方百计要叫我心碎——如今又向我现出这副真面目——冷漠，无情！这——疼得万分的厉害，大人。”
+“那么，把我逼成这样的正是您！您千方百计要叫我心碎——如今又向我现出这副真面目——冷漠，无情！这——疼得万分的厉害，爵爷。”
 
 罗克斯海斯转过身去。他一言不发。
-
----
-
 ===Original===
 
 “I﻿—I can’t rest! I﻿—oh, there’s no truth anywhere! no honour! I thought Russell and Worth were irreproachable; I thought Shaftesbury above suspicion! I was wrong, wrong, wrong! I’ve done with Englishmen! Each works for his own ends and cares not what means he employs to obtain them. Even you, my lord!”
@@ -406,7 +352,7 @@ Roxhythe laid a hand on his shoulder.
 
 ===Chinese===
 
-“我——我静不下来！我——哦，放眼哪儿都没有真！没有义！我当罗素和沃思无可指摘，当沙夫茨伯里白璧无瑕！我错了，错了，错了！英国人我算是看穿了！个个为己谋私，用什么手段全然不顾。连您也一样，大人！”
+“我——我静不下来！我——哦，放眼哪儿都没有真！没有义！我当罗素和沃思无可指摘，当沙夫茨伯里白璧无瑕！我错了，错了，错了！英国人我算是看穿了！个个为己谋私，用什么手段全然不顾。连您也一样，爵爷！”
 
 “照这么说，对这个‘连’字，我该领情才是，”罗克斯海斯有气无力地说。
 
@@ -415,9 +361,6 @@ Roxhythe laid a hand on his shoulder.
 “啊，不，先生！我——不是那个意思！我方寸已乱——我——绝没有想说那些话——对您。饶恕我！”
 
 罗克斯海斯把一只手搭上他的肩头。
-
----
-
 ===Original===
 
 “Chris, you are distraught because you are rudderless. Come back to me!”
@@ -437,9 +380,6 @@ Roxhythe laid a hand on his shoulder.
 “克里斯，你跟着我是快活的。回来吧！”
 
 “啊，是那样的快活！可是一切再不能照旧了。我必须走——远远地走，走到看不见您的地方去。”
-
----
-
 ===Original===
 
 “Even though I beg you to stay?”
@@ -456,16 +396,13 @@ Roxhythe laid a hand on his shoulder.
 
 “即便我求你留下，也是这样？”
 
-“是的——即便那时也是一样，大人。别想劝动我！眼前已经够难的了。”
+“是的——即便那时也是一样，爵爷。别想劝动我！眼前已经够难的了。”
 
 “这么说，你是要走？去哪儿？”
 
 “荷兰，先生。我想是去投奔我哥哥。”
 
 “奥兰治，”罗克斯海斯淡淡地说。“那就意味着尽头了，克里斯。”
-
----
-
 ===Original===
 
 “Yes, sir﻿—the﻿—end.”
@@ -481,9 +418,6 @@ Roxhythe laid a hand on his shoulder.
 “而这一去，寻的又是——什么？”
 
 “寻的是诚与真。为了爱一个人而牺牲我的名节，我不干。”
-
----
-
 ===Original===
 
 “So instead you’ll sacrifice your happiness for that vague thing called patriotism?”

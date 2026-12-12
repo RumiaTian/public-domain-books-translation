@@ -102,7 +102,7 @@ Within the castle all was quiet. Master Hubert had departed, wailing, and the ne
 
 他下令操练箭术，引来一片反感，一些被迫加入这桩营生的农夫大声嘀咕，说西蒙要把他们使唤得脱层皮。可等他亲自背着那张大弓来同他们一起射，众人便停了哀叹，转而叹服他的箭艺。待他宣布，谁的箭射得比他远，便赏谁一块封地，竞争顿时白热化；一天又一天，农奴们搭箭在弦，练得几乎能同正经弓箭手一较高下了。
 
-城堡之内一片安宁。休伯特老爷（Hubert）哀叹着离去，新总管悄然补位。活计充足，饭食丰盛，麦酒或葡萄酒各有一份像样的定量，闲暇时还有游艺消遣。不过短短时日，博瓦莱的人便在新规矩底下安顿下来，心满意足。
+城堡之内一片安宁。休伯特老爷（Hubert）哀叹着离去，新总管悄然补位。活计充足，饭食丰盛，麦酒或萨克酒各有一份像样的定量，闲暇时还有游艺消遣。不过短短时日，博瓦莱的人便在新规矩底下安顿下来，心满意足。
 
 ===Original===
 
@@ -484,8 +484,6 @@ Fulk grunted, but he knew Simon too well to argue any further.
 
 “等到那一天，我会告诉你。”西蒙许诺。
 
----
-
 ===Original===
 
 Alan remained at Beauvallet a week, and Simon was rather glad of his companionship. He organised a chase for Alan’s amusement, and hired mummers from a neighbouring town. But Alan was quite content to dispense with these forms of entertainment, and to please Simon he went with him to practise archery. When he came away from this tedious sport, he shot Simon a sidelong glance. Simon was aware of it, without seeing it.
@@ -546,8 +544,6 @@ Alan remained at Beauvallet a week, and Simon was rather glad of his companionsh
 
 “有饥饿。”西蒙说，就此结束了这场谈话。
 
----
-
 ===Original===
 
 When Alan had returned to Montlice, Simon set about reforming his men-at-arms, and archers, with so much success that within the space of six months he had a very fair army at his beck and call, composed of peasants’ sons, and some wandering soldiers. Walter of Santoy proved himself an admirable captain, so that Simon relaxed some of his vigilance, and turned his attention to the cultivation of his land. In Gountray he had full confidence, and Maurice would have worked himself to death to please his lord.
@@ -558,7 +554,7 @@ When word was brought of his coming, Simon went swiftly out to meet him, and kne
 
 ===Chinese===
 
-艾伦回到蒙利斯之后，西蒙着手整训他的甲士和弓箭手，成效卓著：不出六个月，一支颇为可观的军队已能随传随到，成员尽是农家子弟，外加一些漂泊四方的散兵。
+艾伦回到蒙利斯之后，西蒙着手整训他的甲士和弓箭手，成效卓著：不出六个月，一支颇为可观的军队已能随传随到，成员尽是农家子弟，外加一些漂泊四方的散兵。桑托伊的沃尔特证明自己是个极其出色的统领，西蒙便得以稍卸警惕，将精力转到封地农事的治理上。他对冈特雷深信不疑，而莫里斯为了让领主满意，纵使竭尽心力也心甘情愿。
 
 就这样，一年平静地流转过去，新年来临。此时西蒙已开始环顾四方，寻觅新的功业；一个阴湿的清晨，他的父亲马尔瓦莱的杰弗里（Geoffrey of Malvallet）前来拜访。
 
@@ -671,8 +667,6 @@ Simon seemed to consider. His eyes wandered to the window and stared out across 
 西蒙似在思量。他的目光游移到窗前，越过静谧的田野凝望出去，而后收回来望向他的父亲，微微一笑。
 
 “多半是要去的，大人。”他说。
-
----
 
 ===Original===
 

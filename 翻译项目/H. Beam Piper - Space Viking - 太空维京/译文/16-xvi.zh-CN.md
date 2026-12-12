@@ -32,8 +32,6 @@ The Tanith locals were studying, too. In the first year, Trask had gathered the 
 
 塔尼丝的本地人也在求学。头一年，特拉斯克从每个村落挑出十岁到十二岁中间较聪明的男孩，开始教导他们。过去这一年，他又把其中最出挑的送到格拉姆上学去了。再过五年，他们就会学成归来执教；在此期间，他从格拉姆延请教师来塔尼丝。贸易镇办起了一所学校，几个较大的村落里也各有学堂，里文顿还有一处几乎称得上学院的地方。再过十年上下，塔尼丝就有底气僭称文明之列了。
 
----
-
 ===Original===
 
 If only Andray Dunnan and his ships didn’t come too soon. They would be beaten off, he was confident of that; but the damage Tanith would take, in the defense, would set back his work for years. He knew all too well what Space Viking ships could do to a planet. He’d have to find Dunnan’s base, smash it, destroy his ships, kill the man himself, first. Not to avenge that murder six years ago on Gram; that was long ago and far away, and Elaine was vanished, and so was the Lucas Trask who had loved and lost her. What mattered now was planting and nurturing civilization on Tanith.
@@ -145,8 +143,6 @@ He wondered why His Majesty didn’t stop Lionel of Newhaven from sending the *B
 「至于对*「蓝彗星号」*的抱怨；只要这条船为新黑文伯爵所有、由他运营，而伯爵又是塔尼丝冒险计划的股东，她就有充分的权利来这里通商。」
 
 他不明白，陛下为什么不索性拦住新黑文的莱昂内尔，不许他把*「蓝彗星号」*开出格拉姆。等她下一次进港，他从她的船长嘴里弄清了缘由。
-
----
 
 ===Original===
 

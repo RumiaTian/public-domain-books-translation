@@ -100,7 +100,7 @@ Rand nodded in return. Being thoroughly conscious of the fact that he could only
 “You shouldn’t be, if you want your money in a hurry,” Rand told her. “He’d take at least five years to get everything sold. He wouldn’t dump the whole collection on the market at once, upset prices, and spoil his future business. You know, two thousand five hundred pistols of the sort Mr. Fleming had, coming on the market in a lot, could do just that. The old-arms market isn’t so large that it couldn’t be easily saturated.”
 
 ===Chinese===
-「您要是想尽快把现钱拿到手，就不该热乎不起来，」兰德对她说，「他至少得花上五年，才能把手里的货色出清。他决不会把整批收藏一古脑儿砸进市场，搅垮行情，砸了自己往后的生意。您想想，弗莱明先生藏的那种手枪，两千五百支一齐涌上市面，后果正是如此。古董兵器这个市场本就不大，很容易就撑饱了。」
+「您要是想尽快把现钱拿到手，确实不该热乎，」兰德对她说，「他至少得花上五年，才能把手里的货色出清。他决不会把整批收藏一古脑儿砸进市场，搅垮行情，砸了自己往后的生意。您想想，弗莱明先生藏的那种手枪，两千五百支一齐涌上市面，后果正是如此。古董兵器这个市场本就不大，很容易就撑饱了。」
 
 ===Original===
 “That’s what I’d been thinking.﻿ ﻿… And then, there are some private collectors, mostly friends of Lane’s﻿—Mr. Fleming’s﻿—who are talking about forming a pool to buy the collection for distribution among themselves,” she continued.

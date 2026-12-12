@@ -13,7 +13,8 @@ Skilfully extracted and pieced together, these details formed themselves into th
 The really important gangs of New York are four. There are other less important institutions, but these are little more than mere friendly gatherings of old boyhood chums for purposes of mutual companionship. In time they may grow, as did Bat Jarvis’s coterie, into formidable organisations, for the soil is undoubtedly propitious to such growth. But at present the amount of ice which good judges declare them to cut is but small. They “stick up” an occasional wayfarer for his “cush,” and they carry “canisters” and sometimes fire them off, but these things do not signify the cutting of ice. In matters political there are only four gangs which count, the East Side, the Groome Street, the Three Points, and the Table Hill. Greatest of these by virtue of their numbers are the East Side and the Groome Street, the latter presided over at the time of this story by Mr. Bat Jarvis. These two are colossal, and, though they may fight each other, are immune from attack at the hands of lesser gangs. But between the other gangs, and especially between the Table Hill and the Three Points, which are much of a size, warfare rages as briskly as among the republics of South America. There has always been bad blood between the Table Hill and the Three Points, and until they wipe each other out after the manner of the Kilkenny cats, it is probable that there always will be. Little events, trifling in themselves, have always occurred to shatter friendly relations just when there has seemed a chance of their being formed. Thus, just as the Table Hillites were beginning to forgive the Three Points for shooting the redoubtable Paul Horgan down at Coney Island, a Three Pointer injudiciously wiped out another of the rival gang near Canal Street. He pleaded self-defence, and in any case it was probably mere thoughtlessness, but nevertheless the Table Hillites were ruffled.
 
 ===Chinese===
-纽约真正有分量的黑帮有四个。另有几家门面较小的，但那些不过是儿时旧伴为着彼此作伴而搞的友好聚会罢了。假以时日，它们或许也会像巴特·贾维斯那一小圈子那样，长成威风凛凛的组织，因为这片土壤无疑宜于此类生长。不过就目前的行情，行家们断言，它们「能切开的那块冰」还小得很。它们偶尔「劫」个过路人的「财」，身上揣着「铁罐子」，有时还放上一响，可这些还算不上能切冰。在政治事务上，数得着的只有四大帮：下城东区帮、格鲁姆街帮、三点帮、桌山帮（Table Hill）。论人马之众，最大的当数下城东区帮和格鲁姆街帮，后者在本故事发生的年代正由巴特·贾维斯先生当家。这两家是庞然大物，虽然彼此也可能交手，小帮派却碰不得它们。而在其余各帮之间，尤其在那势均力敌的桌山帮与三点帮之间，战火之旺，堪比南美洲诸共和国。桌山帮与三点帮之间素有宿怨，除非有朝一日它们像基尔肯尼猫那样互相咬得同归于尽，这宿怨大约会永远存续。鸡毛蒜皮的小事，总在友好邦交眼看有一线苗头之际冒出来，把它砸个粉碎。譬如说，桌山帮刚要原谅三点帮在康尼岛击毙那位威名赫赫的保罗·霍根（Paul Horgan）之仇，一名三点帮分子又在运河街附近欠考虑地结果了对方帮里另一个人。他申辩说是自卫，况且多半只是无心之失，可桌山帮众还是咽不下这口气。
+
+纽约真正有分量的黑帮有四个。另有几家门面较小的，但那些不过是儿时旧伴为着彼此作伴而搞的友好聚会罢了。假以时日，它们或许也会像巴特·贾维斯那一小圈子那样，长成威风凛凛的组织，因为这片土壤无疑宜于此类生长。不过就目前的行情，行家们断言，它们『能成得了的气候』（行话所谓『切得开的冰』）还小得很。它们偶尔「劫」个过路人的「财」，身上揣着「铁罐子」，有时还放上一响，可这些还算不上成什么大气候。在政治事务上，数得着的只有四大帮：下城东区帮、格鲁姆街帮、三点帮、桌山帮（Table Hill）。论人马之众，最大的当数下城东区帮和格鲁姆街帮，后者在本故事发生的年代正由巴特·贾维斯先生当家。这两家是庞然大物，虽然彼此也可能交手，小帮派却碰不得它们。而在其余各帮之间，尤其在那势均力敌的桌山帮与三点帮之间，战火之旺，堪比南美洲诸共和国。桌山帮与三点帮之间素有宿怨，除非有朝一日它们像基尔肯尼猫那样互相咬得同归于尽，这宿怨大约会永远存续。鸡毛蒜皮的小事，总在友好邦交眼看有一线苗头之际冒出来，把它砸个粉碎。譬如说，桌山帮刚要原谅三点帮在康尼岛击毙那位威名赫赫的保罗·霍根（Paul Horgan）之仇，一名三点帮分子又在运河街附近欠考虑地结果了对方帮里另一个人。他申辩说是自卫，况且多半只是无心之失，可桌山帮众还是咽不下这口气。
 
 ===Original===
 That had been a month or so back. During that month things had been simmering down, and peace was just preparing to brood when there occurred the incident to which Pugsy had alluded, the regrettable falling out of Dude Dawson and Spider Reilly at Mr. Maginnis’s dancing saloon, Shamrock Hall, the same which Bat Jarvis had been called in to protect in the days before the Groome Street gang began to be.
@@ -23,11 +24,12 @@ Shamrock Hall, being under the eyes of the great Bat, was, of course, forbidden 
 As he sat smoking, sipping, and observing the revels, there settled at the next table Mr. Robert (“Nigger”) Coston, an eminent member of the Three Points.
 
 ===Chinese===
+
 那是一个月前的事了。这一个月里事态渐渐降温，和平正准备展翅孵卵，偏偏这时发生了普格西暗指的那桩事——纨绔子道森（Dude Dawson）与蜘蛛莱利（Spider Reilly）在马金尼斯先生的舞厅「三叶草」那场令人扼腕的失和；正是这同一家舞厅，当年格鲁姆街帮尚未成气候时，巴特·贾维斯曾被请去坐镇保护。
 
 「三叶草」舞厅既在伟大的巴特眼皮底下，自然是双方不得撒野的禁地；道森先生进来坐坐，也绝无搅了今晚和谐的意思。他到场纯属私人身份，一派和平。
 
-他正坐着边抽烟、边呷酒、边观赏狂欢，邻桌坐下了罗伯特·「黑鬼」科斯顿先生（Mr. Robert (“Nigger”) Coston），三点帮的一位显赫成员。
+他正坐着边抽烟、边呷酒、边观赏狂欢，邻桌坐下了罗伯特·「黑鬼」科斯顿先生（Mr. Robert (「Nigger」) Coston），三点帮的一位显赫成员。
 
 ===Original===
 There being temporary peace between the two gangs, the great men exchanged a not unfriendly nod and, after a short pause, a word or two. Mr. Coston, alluding to an Italian who had just pirouetted past, remarked that there sure was some class to the way that wop hit it up. Mr. Dawson said Yup, there sure was. You would have said that all Nature smiled.

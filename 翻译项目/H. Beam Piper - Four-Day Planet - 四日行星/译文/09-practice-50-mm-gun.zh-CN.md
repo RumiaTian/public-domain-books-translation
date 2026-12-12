@@ -76,8 +76,6 @@ Murell asked me if sea-spaghetti was something the monsters ate. His reading-up 
 
 「眼下还过得去。我们宰割完的时候，天差不多全黑了。那会儿正下着雨；再过五六十个小时，天气就该变得够呛了。」斯帕佐尼在地图上点了点。「乔，依我看，你们差不多该在这一带下功夫。」
 
----
-
 ===Original===
 I screened the *Times*, after Nip went back to his own ship. Dad said that Bish Ware had called in, with nothing to report but a vague suspicion that something nasty was cooking. Steve Ravick and Leo Belsher were taking things, even the announcement of the Argentine Exotic Organics price, too calmly.
 
@@ -240,7 +238,7 @@ Joe Kivelson grinned at me when I went up to the conning tower.
 ===Chinese===
 「来，我指给你看。」他从海图桌下面的柜子里取出一块有机玻璃，端面一英尺见方，长两英尺半。里头是一头小小的贾维斯海怪（Jarvis's sea-monster）模型：长长的躯干渐渐收成一柄三叶尾鳍，宽宽的水平鳍肢好似反重力时代以前老式飞机的双翼，长长的脖颈上顶个小脑袋，一张阔嘴里露着獠牙。
 
-「永远从正面打它，」他说。「就瞄这儿，胸口在脖颈根底下收成个V字的地方。50 毫米炮弹钻进它身子六到八英尺才炸，正好在心脏、肺脏这些要害中间开花。要是顺着它身体的走向打，还能把它整个豁开，宰割起来省事，毁掉的蜡也不多。我一向就打这儿。」
+「永远从正面打它，」他说。「就瞄这儿，胸口在脖颈根底下收成个 V 字的地方。50 毫米炮弹钻进它身子六到八英尺才炸，正好在心脏、肺脏这些要害中间开花。要是顺着它身体的走向打，还能把它整个豁开，宰割起来省事，毁掉的蜡也不多。我一向就打这儿。」
 
 ===Original===
 “Suppose I get a broadside shot?”

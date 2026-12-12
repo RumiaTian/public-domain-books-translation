@@ -36,7 +36,7 @@ We both endeavoured to reassure her. The room once more looked so cheerful in th
 
 初来安顿的种种忙碌恰如其分地占住了我们，待回到各自房中歇下，倒也令人心生舒畅。我因是病体，独自睡一张小床——把那张四柱大床让给了妻子。蜡烛已经吹熄，点着一盏夜灯。我正要上楼，她已就寝，刚刚打发走了贴身女仆，这时她房中忽然传出一声凄厉的尖叫，把我们两人都吓了一跳；我赶到时，见她惊恐万状、不能自已。她一口咬定，亲眼看见一个高得出奇的人影来到她床边，立在那里。灯光太暗，她无法看清这鬼影的任何细节，所能确证的只是：她分明看见了那样一个轮廓，由于光线不足，只见一团漆黑的形影，辨不出颜色。
 
-我和旁人都尽力宽慰她。烛光之下，屋子重又显得那样明亮，我们丝毫未被她的恐惧传染。楼下仆人们还在搬挪归置、料理善后，他们走动的脚步声、说话的声响，也叫我们益发不受影响；我们于是把这事全然归结为一场梦，或是床帷在昏暗中看走了眼的轮廓。然而待到只剩我们两人时，妻子仍惊魂未定，反复坚称：她当时清醒无比，绝无半点迷糊，所见正是她方才所述，分毫不差。这一信念，她始终不曾动摇。
+我们俩都尽力宽慰她。烛光之下，屋子重又显得那样明亮，我们丝毫未被她的恐惧传染。楼下仆人们还在搬挪归置、料理善后，他们走动的脚步声、说话的声响，也叫我们益发不受影响；我们于是把这事全然归结为一场梦，或是床帷在昏暗中看走了眼的轮廓。然而待到只剩我们两人时，妻子仍惊魂未定，反复坚称：她当时清醒无比，绝无半点迷糊，所见正是她方才所述，分毫不差。这一信念，她始终不曾动摇。
 
 ===Original===
 A day or two after this, it came out that our servants were under an apprehension that, somehow or other, thieves had established a secret mode of access to the lower part of the house. The butler, Smith, had seen an ill-looking woman in his room on the first night of our arrival; and he and other servants constantly saw, for many days subsequently, glimpses of a retreating figure, which corresponded with that so seen by him, passing through a passage which led to a back area in which were some coal-vaults.

@@ -98,7 +98,7 @@ Every summer we would gather the fruit of the yucca, grind and pulverize it and 
 After a council of the warriors had deliberated, and had prepared for the warpath, the dance would be started. In this dance there is the usual singing led by the warriors and accompanied with the beating of the *esadadene*, but the dancing is more violent, and yells and war whoops sometimes almost drown the music. Only warriors participated in this dance.
 
 ===Chinese===
-武士们的议事会商议停当、备好出征之后，舞蹈便开始了。这种舞照例由武士们领唱，伴着埃萨达德内鼓（*esadadene*）的敲击；但跳得更加狂烈，呐喊与战嚎有时几乎淹没了乐声。只有武士才参加这种舞。
+武士们的议事会商议停当、备好出征之后，舞蹈便开始了。这种舞照例由武士们领唱，伴着埃萨达代德内鼓（*esadadene*）的敲击；但跳得更加狂烈，呐喊与战嚎有时几乎淹没了乐声。只有武士才参加这种舞。
 
 ===Original===
 After a war party has returned, a modification of the war dance is held. The warriors who have brought scalps from the battles exhibit them to the tribe, and when the dance begins these scalps, elevated on poles or spears, are carried around the campfires while the dance is in progress. During this dance there is still some of the solemnity of the war dance. There are yells and war whoops, frequently accompanied by discharge of firearms, but there is always more levity than would be permitted at a war dance. After the scalp dance is over the scalps are thrown away. No Apache would keep them, for they are considered defiling.
@@ -110,7 +110,7 @@ After a war party has returned, a modification of the war dance is held. The war
 In the early part of September, 1905, I announced among the Apaches that my daughter, Eva, having attained womanhood, should now put away childish things and assume her station as a young lady. At a dance of the tribe she would make her début, and then, or thereafter, it would be proper for a warrior to seek her hand in marriage. Accordingly, invitations were issued to all Apaches, and many Comanches and Kiowas, to assemble for a grand dance on the green by the south bank of Medicine Creek, near the village of Naiche, former chief of the Chokonen Apaches, on the first night of full moon in September. The festivities were to continue for two days and nights. Nothing was omitted in the preparation that would contribute to the enjoyment of the guests or the perfection of the observance of the religious rite.
 
 ===Chinese===
-1905 年 9 月初，我在阿帕奇（Apache）人中宣布：我的女儿伊娃（Eva）已届成年，从此该收起孩童的玩意，取得少女的身份了。她将在全族的一场舞会上初次露面；从那时起，或在那之后，武士向她求婚便是合乎礼俗的了。于是，请帖发给了所有阿帕奇人，还有许多科曼奇人（Comanche）和基奥瓦人（Kiowa），请他们在 9 月第一个满月之夜，聚到梅迪辛河（Medicine Creek）南岸的草地上，举行一场盛大的舞会；那地方在乔科嫩阿帕奇人（Chokonen Apaches）故酋纳切（Naiche）的村子附近。欢庆要持续两天两夜。凡能使宾客尽兴、能使宗教仪节圆满的筹备，没有一样被疏漏。
+1905 年 9 月初，我在阿帕奇（Apache）人中宣布：我的女儿伊娃（Eva）已届成年，从此该收起孩童的玩意，取得少女的身份了。她将在全族的一场舞会上初次露面；从那时起，或在那之后，武士向她求婚便是合乎礼俗的了。于是，请帖发给了所有阿帕奇人，还有许多科曼奇人（Comanche）和基奥瓦人（Kiowa），请他们在 9 月第一个满月之夜，聚到梅迪辛河（Medicine Creek）南岸的草地上，举行一场盛大的舞会；那地方在乔科嫩阿帕奇人（Chokonen Apaches）前酋长纳切（Naiche）的村子附近。欢庆要持续两天两夜。凡能使宾客尽兴、能使宗教仪节圆满的筹备，没有一样被疏漏。
 
 ===Original===
 To make ready for the dancing the grass on a large circular space was closely mowed.

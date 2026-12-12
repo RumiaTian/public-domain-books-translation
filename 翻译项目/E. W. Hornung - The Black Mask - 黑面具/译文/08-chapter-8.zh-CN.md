@@ -324,11 +324,12 @@ Not a word from Raffles, and none, you may be sure, from me. Then suddenly Belli
 A trooper saluted him some yards further on, and looked evilly at us as we followed with our loot. It was Corporal Connal of ours, and the thought of him takes my mind off the certainly gallant captain who only that day had joined our division with the reinforcements. I could not stand the man myself. He added soda-water to our whiskey in his tent, and would only keep a couple of bottles when we came away. Softened by the spirit, to which disuse made us all a little sensitive, our officer was soon convinced of the honest part that we were playing for once, and for fifty minutes of the hour we spent with him he and Raffles talked cricket without a break. On parting they even shook hands; that was Long John in the captain’s head; but the snob never addressed a syllable to me.
 
 ===Chinese===
+
 “可你瞧瞧这些，”他说；他自己看着看着，那张火辣脸上的浅色眼睛竟融化了。“我帐篷里还备着斯帕克莱特汽水机（Sparklets），”他叹口气。“兑上一杯，你们顶多一分钟！”
 
 拉夫尔斯一言不发；我嘛，不用说你也能料到，同样一言不发。随后贝林厄姆忽然告诉我他的帐篷在哪儿，又补一句说，我们这案子值得认真考虑；他朝那方向大步走去，再没说一个字，直到阳光把我们隔开几步。
 
-他把头也不回，话甩过肩来：“这好东西你们可以带上，不过我劝你们还是搁回原处去。”
+他头也不回，把话甩过肩来：“这好东西你们可以带上，不过我劝你们还是搁回原处去。”
 
 再走几步，一名骑兵向他敬礼，在我们带着赃物跟上去时，恶狠狠地打量我们。那正是我们队的康纳尔下士。一想到他，我的心便从那位确乎英勇的上尉身上挪开了——那位上尉，就是当天随增援部队编入我们师的。我自己也受不了那家伙。他在帐篷里往我们的威士忌里兑苏打水，等我们告辞时，也只肯留下两瓶。酒精软化了这位军官——久违了杯中之物，我们都有些不胜酒力——他不久便信了：这一回，我们扮的可是诚实角色。同他相处的一个钟头里，有五十分钟，他和拉夫尔斯不间断地谈板球。临别他们竟还握了手——那是“朗约翰”在上尉脑袋里使的劲；可那位势利眼，自始至终没对我吐过一个音节。
 
@@ -538,11 +539,12 @@ I have avoided speaking of my wound before I need, and from the preceding pages 
 The bullet went clean through my thigh, drilling the bone, but happily missing the sciatic nerve; thus the mere pain was less than it might have been, but of course I went over in a light-brown heap. We were advancing on our stomachs to take the hill, and thus extend our position, and it was at this point that the fire became too heavy for us, so that for hours (in the event) we moved neither forward nor back. But it was not a minute before Raffles came to me through the whistling scud, and in another I was on my back behind a shallow rock, with him kneeling over me and unrolling my bandage in the teeth of that murderous fire. It was on the knees of the gods, he said, when I begged him to bend lower, but for the moment I thought his tone as changed as his face had been earlier in the morning. To oblige me, however, he took more care; and, when he had done all that one comrade could for another, he did avail himself of the cover he had found for me. So there we lay together on the veldt, under blinding sun and withering fire, and I suppose it is the veldt that I should describe, as it swims and flickers before wounded eyes. I shut mine to bring it back, but all that comes is the keen brown face of Raffles, still a shade paler than its wont; now bending to sight and fire; now peering to see results, brows raised, eyes widened; anon turning to me with the word to set my tight lips grinning. He was talking all the time, but for my sake, and I knew it. Can you wonder that I could not see an inch beyond him? He was the battle to me then; he is the whole war to me as I look back now.
 
 ===Chinese===
+
 太阳还没升到敌人据守的山头多高，康纳尔下士已为他的罪付出了代价。针对他的旁证确凿有余，此外还有拉夫尔斯和我两人的直接证词；那恶棍终于被枪决了，仪式简省，忏悔的余地更少。而这就是那一整天里唯一的好事——那一日天光破晓时，我们还藏在俯瞰干沟的灌木后；到了正午，就轮到我自己了。
 
 不到必要，我一路避着不谈我的伤；读过上文诸页，诸位不会想到，我从此落下了终身微跛。诸位很快就会明白，我为何不急于重提那桩事。从前我总以为，为祖国的服役受的伤，是一个人能赢得的最骄傲的战利品。可如今，一生里每个早晨，一见我这伤，心里就发沉；一则，它得怪我自己挑掩体的眼太慢——挑掩体这门功夫，我们那支坚韧的小部队偏偏个个是行家，这不更坐实了我的无能么。
 
-子弹干净地洞穿我的大腿，钻透了骨头，万幸避开了坐骨神经；因此单论疼痛，本该比实际轻些，可我自然还是一头栽倒，堆作一团浅褐色。我们正匍匐着推进，要拿下那座山、顺势扩展阵地，恰恰在此处，火力重得叫我们抬不起头，于是（结局便是）几个钟头里，我们进不得也退不得。可不出一分钟，拉夫尔斯便穿过呼啸的弹雨来到我跟前；再一转瞬，我已仰面躺在一块浅岩之后，他跪伏在我身上，迎着那杀气腾腾的火力，为我展开绷带。我求他伏得更低些，他说，这全悬在诸神的膝上；可这一瞬，我只觉得他的语气变了，一如那天早晨他的面容变过那样。不过为迁就我，他还是多加小心；待他把一个同伴能为另一个做的都做了，他这才用了他替我寻到的掩体。于是我们就这样并排躺在草原上，头顶是灼目的太阳，耳边是枯萎般的火网。我想，我该描写的正是那片草原，它在我受伤的眼前浮动、闪烁。我闭上眼睛想把草原唤回来，可回来的只有拉夫尔斯那张精悍的褐色面孔，比平日还要苍白一分；时而弯身瞄准、射击；时而探头察看战果，眉峰扬起，双眼睁大；忽而又转向我，说一句话，逗得我紧抿的嘴唇咧开。他一直在说话，全为了我，我知道。你还能怪我视野里除了他一寸也望不见别的么？那时，他就是整场战役；如今回望，他就是整场战争。
+子弹干净地洞穿我的大腿，钻透了骨头，万幸避开了坐骨神经；因此单论疼痛，本该比实际轻些，可我自然还是一头栽倒，堆作一团浅褐色。我们正匍匐着推进，要拿下那座山、顺势扩展阵地，恰恰在此处，火力重得叫我们抬不起头，于是（结局便是）几个钟头里，我们进不得也退不得。可不出一分钟，拉夫尔斯便穿过呼啸的弹雨来到我跟前；再一转瞬，我已仰面躺在一块浅岩之后，他跪伏在我身上，迎着那杀气腾腾的火力，为我展开绷带。我求他伏得更低些，他说，这全悬在诸神的膝上；可这一瞬，我只觉得他的语气变了，一如那天早晨他的面容变过那样。不过为迁就我，他还是多加小心；待他把一个同伴能为另一个做的都做了，他这才用了他替我寻到的掩体。于是我们就这样并排躺在草原上，头顶是灼目的太阳，耳边是猛烈的火网。我想，我该描写的正是那片草原，它在我受伤的眼前浮动、闪烁。我闭上眼睛想把草原唤回来，可回来的只有拉夫尔斯那张精悍的褐色面孔，比平日还要苍白一分；时而弯身瞄准、射击；时而探头察看战果，眉峰扬起，双眼睁大；忽而又转向我，说一句话，逗得我紧抿的嘴唇咧开。他一直在说话，全为了我，我知道。你还能怪我视野里除了他一寸也望不见别的么？那时，他就是整场战役；如今回望，他就是整场战争。
 
 ===Original===
 “Feel equal to a cigarette? It will buck you up, Bunny. No, that one in the silver paper, I’ve hoarded it for this. Here’s a light; and so Bunny takes the Sullivan! All honor to the sporting rabbit!”
@@ -638,9 +640,10 @@ Yes, his voice was sad; but that was all; the vibration must have been in me.
 “I know you have, old chap,” said I.
 
 ===Chinese===
+
 是他的声音颤了颤，还是我错觉？疼痛的波浪和失血正跟我的感官变戏法：忽而感官统统麻木，独独那条腿活着、突突地跳；忽而那条腿整个没了，其余每一部分却比平日的全部知觉加起来还要敏锐。而魔鬼的乐队一刻不停地在我四周演奏，各类魔器俱全——诸般乐声，你们在每一份报纸上都已被迫亲耳领教过了。可我听见的，只有拉夫尔斯说话。
 
-“我过的这场好日子，邦尼。”
+“我真过了一段好日子，邦尼。”
 
 不错，他的声音是悲的；但也仅此而已；那颤音必定在我自己身上。
 

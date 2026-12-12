@@ -258,7 +258,7 @@ After so many delays, Uncle Cornelius now plunged almost hurriedly into his narr
 "那么您那时是做了一件蠢事了，叔叔？"哈里一本正经地问。
 "做了，你往下听便知；因为我又恋爱了。"
 "我看不出这有什么特别蠢的地方。"
-"可我后来为此悔恨了。请别再打断我了。那么，一八二零年十月中旬的一个傍晚，我正穿过罗素广场（Russell Square）回家，我白天一整天都在大英博物馆（British Museum）读书来着。你看，我可有十足地讲求精确呢，珍妮特。"
+"可我后来为此悔恨了。请别再打断我了。那么，一八二零年十月中旬的一个傍晚，我正穿过罗素广场（Russell Square）回家，我白天一整天都在大英博物馆（British Museum）读书来着。你看，我可是存心要讲求精确呢，珍妮特。"
 
 ===Original===
 “I’m sure I don’t know why you make the remark to me, uncle,” said Janet, with an involuntary toss of her head. Her uncle only went on with his narrative.
@@ -438,7 +438,7 @@ After so many delays, Uncle Cornelius now plunged almost hurriedly into his narr
 “The next day, not being able to read with comfort, I went wandering about the place, and at length began to fit the outside and inside of the house together. It was a large and rambling edifice, parts of it very old, parts comparatively modern. I first found my own window, which looked out of the back. Below this window, on one side, there was a door. I wondered whither it led, but found it locked. At the moment James approached from the stables. ‘Where does this door lead?’ I asked him. ‘I will get the key,’ he answered. ‘It is rather a queer old place. We used to like it when we were children.’ ‘There’s a stair, you see,’ he said, as he threw the door open. ‘It leads up over the kitchen.’ I followed him up the stair. ‘There’s a door into your room,’ he said, ‘but it’s always locked now.—And here’s Grannie’s room, as they call it, though why, I have not the least idea,’ he added, as he pushed open the door of an old-fashioned parlour, smelling very musty. A few old books lay on a side table. A china bowl stood beside them, with some shrivelled, scentless rose-leaves in the bottom of it. The cloth that covered the table was riddled by moths, and the spider-legged chairs were covered with dust.
 
 ===Chinese===
-"次日，我既读不成书，便在这宅子四周漫无目的地游荡，末了开始把这房子的里外两面对照着想凑起来。这是一座占地甚广、布局散乱的建筑，有些部分很古老，有些则相对新些。我先找到了我自家那扇窗户，它是朝后开的。这窗下、偏一侧，有一扇门。我纳闷它通向何处，却发觉它锁着。正这时，詹姆斯从马厩那边走来。'这扇门通到哪儿？'我问他。'我去取钥匙，'他答，'这地方是个挺怪的旧宅子。我们小时候挺喜欢它的。''你看，这儿有一道楼梯，'他把门一推开便说，'它从厨房顶上通上去。'我跟在他身后上了楼。'这儿有一扇门通你那间屋子，'他说，'不过现在总锁着。——这儿便是大家所说的奶奶屋（Grannie's room）了，至于为何这样叫，我可毫无主意。'他一边说，一边推开一间老式小客厅的门，里头一股浓重的霉味。一张边几上摊着几本旧书。旁边摆着一只瓷碗，碗底盛着几片干瘪无香的玫瑰花瓣。罩着桌子的台布被蛀虫蛀得尽是洞眼，那几张蛛脚般的椅子则蒙了一层灰。
+"次日，我既读不成书，便在这宅子四周漫无目的地游荡，末了开始把这房子的里外两面对照着想凑起来。这是一座占地甚广、布局散乱的建筑，有些部分很古老，有些则相对新些。我先找到了我自家那扇窗户，它是朝后开的。这窗下、偏一侧，有一扇门。我纳闷它通向何处，却发觉它锁着。正这时，詹姆斯从马厩那边走来。'这扇门通到哪儿？'我问他。'我去取钥匙，'他答，'这地方是个挺怪的旧宅子。我们小时候挺喜欢它的。''你看，这儿有一道楼梯，'他把门一推开便说，'它从厨房顶上通上去。'我跟在他身后上了楼。'这儿有一扇门通你那间屋子，'他说，'不过现在总锁着。——这儿便是大家所说的奶奶屋（Grannie's room）了，至于为何这样叫，我可毫无头绪。'他一边说，一边推开一间老式小客厅的门，里头一股浓重的霉味。一张边几上摊着几本旧书。旁边摆着一只瓷碗，碗底盛着几片干瘪无香的玫瑰花瓣。罩着桌子的台布被蛀虫蛀得尽是洞眼，那几张蛛脚般的椅子则蒙了一层灰。
 
 ===Original===
 “A conviction seized me that the old bureau must have belonged to this room, and I soon found the place where I judged it must have stood. But the same moment I caught sight of a portrait on the wall above the spot I had fixed upon. ‘By Jove!’ I cried, involuntarily, ‘that’s the very old lady I met in Russell Square!’
@@ -471,7 +471,7 @@ After so many delays, Uncle Cornelius now plunged almost hurriedly into his narr
 "'好啦，'他笑着回我，'我那老保姆从前常说，她有点儿坐不住。不过那全是无稽之谈。'
 "'我屋里那张写字台，看起来和这屋的家具是同一个年头的。'我道。
 "'它从前就放在那儿。'他答，用手指着画下面那块空地。'我清楚地记得，我们当年是怀着何等敬畏之心望着它的；因为人家说，那位老夫人至今还在那儿记账呢。分格里那一捆捆发黄的纸，我们从来不敢碰一下。我记得有一回，莉蒂用她食指尖碰了其中一张，我便觉得她真是个了不起的女英雄。后来她竟胆大到把它搬进了自己的房里。'
-"'那么我占用的正是你妹妹的房间？'我说。
+"'那么我占用的正是你姐姐的房间？'我说。
 "'是啊。'
 "'占她的屋子，真叫人过意不去。'
 "'嗳！她将就着也行。'
@@ -528,7 +528,7 @@ Uncle Cornelius drew from the breast pocket of his coat a black-edged letter.
 "可说不定她悔改了呢，叔叔。"凯特说。
 "我看她没有，凯蒂。你瞧这个。"
 科尼利厄斯叔叔从外衣胸袋里抽出一封黑边的信来。
-"我和她哥哥一直维持着友谊，"他说，"关于这事，他所知道的，无非是我们是吵了一场，还是她拒绝了我——他也不清楚是哪一种。我得替莉蒂希娅说句话，她绝不多嘴多舌。好，这是我今早刚收到的詹姆斯的一封信。我念给你们听。
+"我和她弟弟一直维持着友谊，"他说，"关于这事，他所知道的，无非是我们是吵了一场，还是她拒绝了我——他也不清楚是哪一种。我得替莉蒂希娅说句话，她绝不多嘴多舌。好，这是我今早刚收到的詹姆斯的一封信。我念给你们听。
 
 ===Original===
 “‘My dear Mr. Heywood—We have had a terrible shock this morning. Letty did not come down to breakfast, and Lizzie went to see if she was ill. We heard her scream, and, rushing up, there was poor Letty, sitting at the old bureau, quite dead. She had fallen forward on the desk, and her housekeeping-book was crumpled up under her. She had been so all night long, we suppose, for she was not undressed, and was quite cold. The doctors say it was disease of the heart.’

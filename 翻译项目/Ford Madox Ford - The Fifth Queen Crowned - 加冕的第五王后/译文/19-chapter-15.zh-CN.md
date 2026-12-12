@@ -1,4 +1,4 @@
-### II
+### II / 第二章
 
 ===Original===
 The King thought fit to change his mood, so that it was with uplifted brows and a quizzing smile at the corners of his mouth that for a minute he greeted these frightened lords in the doorway. They stood there silent, the Archbishop very dejected, the Lord d’Espahn, with his grey beard, very erect and ruddy featured.

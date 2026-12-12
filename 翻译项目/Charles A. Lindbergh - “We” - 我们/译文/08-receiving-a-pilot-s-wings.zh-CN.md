@@ -10,13 +10,15 @@ In September, 1924, we were transferred to Kelly. The time we had looked forward
 We were old cadets and felt the importance of our experience. We were no longer treated as rookies but as potential officers. Before leaving Brooks we had conformed with cadet traditions and allowed groups of the new class to gather around us while we gravely spoke of examinations, check pilots, "Benzine Boards," and "washouts." We thoroughly enjoyed the awe inspired by our seventy-five hours of flying experience.
 
 ===Chinese===
-我们是老学员了，深感自身资历的分量。人们不再把我们当新兵蛋子看待，而是当作预备军官。离开布鲁克斯之前，我们遵照学员传统，任由新一期的学员围拢过来，听我们正襟危坐地大谈考试、考核飞行员、"汽油委员会"（Benzine Board）和"淘汰生"。七十五个小时的飞行资历所唤起的敬畏，让我们受用至深。
+
+我们是老学员了，深感自身资历的分量。人们不再把我们当新兵蛋子看待，而是当作预备军官。离开布鲁克斯之前，我们遵照学员传统，任由新一期的学员围拢过来，听我们正襟危坐地大谈考试、考核飞行员、“汽油委员会”（Benzine Board）和“淘汰生”。七十五个小时的飞行资历所唤起的敬畏，让我们受用至深。
 
 ===Original===
 At Kelly our difficulties set in with renewed vigor. The De Havilands did not maneuver like the training Jennies, and we were required to fly as we had never flown before. If a cadet was not able to handle his ship in a maneuver which was at least equal to the standard, he was usually heading towards home within a week.
 
 ===Chinese===
-到了凯利，困难又气势汹汹地找上门来。德·哈维兰操纵起来不像"珍妮"教练机那样听话，要求我们拿出前所未有的飞法。哪个学员操纵飞机的动作达不到起码的标准，通常不出一星期就得卷铺盖回家。
+
+到了凯利，困难又气势汹汹地找上门来。德·哈维兰操纵起来不像“珍妮”教练机那样听话，要求我们拿出前所未有的飞法。哪个学员操纵飞机的动作达不到起码的标准，通常不出一星期就得卷铺盖回家。
 
 ===Original===
 We were allowed a few days to become accustomed to flying the new type of plane, then an instructor would go up with us to see if our progress had been satisfactory. If so we were sent to the next stage; if not we went up with a check pilot.
@@ -28,7 +30,8 @@ We were allowed a few days to become accustomed to flying the new type of plane,
 From landings we went to the "eight" stage, where were assigned two landmarks such as a tree and a haystack several hundred feet apart, and required to do figure-eights around them. Then came the spot landing stage, when we throttled our engine at about a thousand feet and were required to land in a large white circle without using our motor. On this stage we were graded on our takeoff, climb, approach, landing, roll, and distance from mark, and method of handling the ship. In fact at Kelly we were constantly under observation and our only method of relaxation while flying was when the sky was cloudy and we could get above the clouds.
 
 ===Chinese===
-降落之后是"8字"阶段：指定两个地标，比如一棵树和一座干草垛，相隔几百英尺，要求绕着它们飞8字。接着是定点降落阶段：在约一千英尺高度收油门，不得使用发动机，降落到一个大白圈里。这一阶段要给起飞、爬升、进场、接地、滑跑、离标记点的距离以及操纵飞机的方法逐项打分。事实上，在凯利我们时时处于监视之下，飞行中唯一的放松时刻，就是天有云、能爬到云层之上的时候。
+
+降落之后是“8字”阶段：指定两个地标，比如一棵树和一座干草垛，相隔几百英尺，要求绕着它们飞8字。接着是定点降落阶段：在约一千英尺高度收油门，不得使用发动机，降落到一个大白圈里。这一阶段要给起飞、爬升、进场、接地、滑跑、离标记点的距离以及操纵飞机的方法逐项打分。事实上，在凯利我们时时处于监视之下，飞行中唯一的放松时刻，就是天有云、能爬到云层之上的时候。
 
 ===Original===
 On one occasion we were flying with a low ceiling and the visibility was not very good. In fact it was an ideal day to do the things we were not supposed to. I was hedgehopping along over the country when I saw another DH playing around on my right. I flew over, and after chasing each other around for a while we proceeded to do chandelles, vertical banks, wing-overs, and everything else we could think of; all within a few feet of the ground as the clouds themselves were only about three hundred feet high. At last I decided to go up close to the other plane for a little low formation flying, but as I approached I saw that there were two men in the ship and that I had been breaking every rule ever established about low flying with an instructor watching me from another ship. I left that locality with wide open motor and for several days expected to be called on the carpet before the commanding officer on a washout offense. That instructor must have been a good sport, however, because I never heard from him and never was able to find out who he was.
@@ -52,13 +55,15 @@ It came out of a clear sky. I knew of a number of offenses I had committed but n
 When school was over I returned to the operations hut and requested an account of the alleged offense. It appeared that the propeller on my S.E.5 was cracked, and the spreader board broken on the landing gear. The crew chief had reported this together with a statement that there were corn stalks hanging on the landing gear, and as there was no corn growing on Kelly Field, that was a sure sign that I had landed away from the airdrome without reporting the fact. A washout offense. We drove to the pursuit stage and found conditions exactly as stated, except that the corn stalks turned out to be weeds, and it was decided that the damage had been caused by a stake left standing in the corner of Kelly Field where I had been landing, although I had not felt the ship strike anything. The cadet who flew the plane earlier in the morning was using the same part of the field and said that he felt it strike a bump on one of his takeoffs but did not believe any damage had been done. Who was flying the ship made little difference, however, because as long as he had not landed away from the airdrome without authority, the slight damage was of no consequence. I had come very close to the "Benzine Board" for an offense of which I knew nothing, but it was probably only the open-mindedness and sense of fair play of the operations officer that kept me from being washed out as a result.
 
 ===Chinese===
-放学后我回到作战室，要求说明所指违规的来龙去脉。原来是我那架 S.E.5 的螺旋桨裂了，起落架上的撑板断了。机械长上报时还附了一句：起落架上挂着玉米秆，而凯利机场不长玉米，这便确凿证明我曾擅自降落在机场之外且未报告——够得上淘汰级的违规。我们驱车赶到驱逐机阶段场地，发现情况与报告分毫不差，只是"玉米秆"原来是杂草；最后认定损伤是我降落地段——凯利机场一角——残留的一根木桩所致，尽管我并没觉得飞机撞过什么。清晨飞过这架飞机的学员用的是同一片场地，他说有一次起飞感到磕了一下，但以为没造成损伤。不过飞机是谁飞的并不重要：只要他没有未经批准在机场外降落，这点轻微损伤就无关紧要。我就这样为一件自己一无所知的违规险些闹到"汽油委员会"跟前，而最终没被淘汰，多半亏了那位作战军官的明达与公道。
+
+放学后我回到作战室，要求说明所指违规的来龙去脉。原来是我那架 S.E.5 的螺旋桨裂了，起落架上的撑板断了。机械长上报时还附了一句：起落架上挂着玉米秆，而凯利机场不长玉米，这便确凿证明我曾擅自降落在机场之外且未报告——够得上淘汰级的违规。我们驱车赶到驱逐机阶段场地，发现情况与报告分毫不差，只是“玉米秆”原来是杂草；最后认定损伤是我降落地段——凯利机场一角——残留的一根木桩所致，尽管我并没觉得飞机撞过什么。清晨飞过这架飞机的学员用的是同一片场地，他说有一次起飞感到磕了一下，但以为没造成损伤。不过飞机是谁飞的并不重要：只要他没有未经批准在机场外降落，这点轻微损伤就无关紧要。我就这样为一件自己一无所知的违规险些闹到“汽油委员会”跟前，而最终没被淘汰，多半亏了那位作战军官的明达与公道。
 
 ===Original===
 One day during the beginning of our term at Kelly, someone decided that the cadets should stand reveille. How it came about or who caused the decision was never known by the detachment, but there was a strong rumor circulated to the effect that our beloved Cadet Sergeant had not forgotten the episode of the polecats. It was an unheard of thing for the cadets of Kelly to stand formations. We had graduated from that when we left Brooks, and the thought of continuing it in our advanced status was, we concluded, degenerating to the morale of the detachment.
 
 ===Chinese===
-我们到凯利开学后不久的某一天，不知是谁决定学员应当出早操应起床号。这事如何发生、由谁促成，全队始终无人知晓，但坊间流传着一种言之凿凿的说法：我们敬爱的学员军士并没有忘记臭鼬事件。凯利的学员还要列队，这是闻所未闻的事。离开布鲁克斯时我们就已经"毕业"于列队了；大家断定，在进阶身份下继续出操，有损全队的士气。
+
+我们到凯利开学后不久的某一天，不知是谁决定学员应当出早操应起床号。这事如何发生、由谁促成，全队始终无人知晓，但坊间流传着一种言之凿凿的说法：我们敬爱的学员军士并没有忘记臭鼬事件。凯利的学员还要列队，这是闻所未闻的事。离开布鲁克斯时我们就已经“毕业”于列队了；大家断定，在进阶身份下继续出操，有损全队的士气。
 
 ===Original===
 Consequently, when our first sergeant himself delighted us with verbal visions of being tumbled out of bed at first call if we were not up at the blast of his whistle, we decided that if it were in the combined power of the detachment, the first call should not sound the next morning. We could not disobey an order; army training banishes even the remotest thought of that; but we might prevent that order from being given. The Cadet Captain and first sergeant were assigned to a private room together. The rest of us were given cots in the barracks. While supper was in progress that night the hands on the sergeant's alarm clock were so manipulated that the alarm would sound exactly one hour after the time set. At two o'clock the next morning a padlock was placed on the hasp outside of his door, and when first call blew a few hours later the cadet detachment slept soundly on.
@@ -76,13 +81,15 @@ From spot landings we passed to hurdles. Hurdles require the ship to be brought 
 One of the traditions at Kelly was that anyone knocking down the hurdle must treat the rest to a case of refreshments. It often happened that a pilot was so intent on getting over the hurdle string that he did not notice that his plane was in a stall, and about the time he was over the hurdle the bottom would fall out from under him and his plane would pancake into the ground. Almost every class had one or two minor crack-ups as a result of stalling over the hurdle string.
 
 ===Chinese===
-凯利的一条传统是：撞倒跳栏者必须请全队喝一箱饮料消暑。常见的情况是，飞行员一心盯着过栏线，没留意飞机已经失速，等他刚过跳栏，脚下便"塌了底"，飞机平拍在地面上。几乎每期都有一两起因过栏失速造成的小事故。
+
+凯利的一条传统是：撞倒跳栏者必须请全队喝一箱饮料消暑。常见的情况是，飞行员一心盯着过栏线，没留意飞机已经失速，等他刚过跳栏，脚下便“塌了底”，飞机平拍在地面上。几乎每期都有一两起因过栏失速造成的小事故。
 
 ===Original===
 The De Havilands were not considered safe for hard stunting and as a result we were only allowed to do wing-overs and split air turns. Diving in excess of one hundred and fifty miles per hour was also forbidden. Consequently only air work allowing us to be thoroughly accustomed to the plane was included in the flying schedule before our formation training began.
 
 ===Chinese===
-德·哈维兰被认为经不起剧烈特技，因此我们只获准做跃升倒转和分解转弯（split air turn），时速超过一百五十英里的俯冲也在禁止之列。所以在编队训练开始之前，课表上只安排了让我们充分熟悉机性能的空中练习。
+
+德·哈维兰被认为经不起剧烈特技，因此我们只获准做跃升倒转和分解转弯（split air turn），时速超过一百五十英里的俯冲也在禁止之列。所以在编队训练开始之前，课表上只安排了让我们充分熟悉飞机性能的空中练习。
 
 ===Original===
 The strange field landing training was one of the most interesting parts of our schooling. An instructor would lead a number of planes and land in some field we had never seen before. Then each cadet was required to land and take off after the instructor. Some of the fields were small and full of obstructions. Yet we had comparatively few even minor crack-ups. Later each cadet was given an opportunity to lead the rest and pick out a field for them to land in while the instructor trailed.
@@ -166,7 +173,8 @@ The Lewis guns were used while flying parallel with the target and were very eff
 After returning from Ellington Field we were given a few hours in each of the various types of service airplanes. The MB-3 and the S.E.5 scouts; the Martin Bombers with their twin Liberty engines; the TW-5 two-place transition planes; and the little Sperry messengers. In this way we obtained experience in each branch: pursuit, attack, observation and bombardment. Later we were given our choice of which we desired to specialize in. If our wishes corresponded with the judgment of the instructors we were assigned to that branch.
 
 ===Chinese===
-从埃灵顿机场回来后，我们得以在各种现役机型上各飞几个小时：MB-3 与 S.E.5 侦察机，装双"自由"式发动机的马丁轰炸机，TW-5 双座过渡教练机，还有小巧的斯佩里"信使"式（Sperry messenger）。这样我们便获得了各个兵种——驱逐、攻击、观测与轰炸——的亲身体验。随后让我们自选专精方向，若所选与教官们的判断相符，便被分到那个兵种。
+
+从埃灵顿机场回来后，我们得以在各种现役机型上各飞几个小时：MB-3 与 S.E.5 侦察机，装双“自由”式发动机的马丁轰炸机，TW-5 双座过渡教练机，还有小巧的斯佩里“信使”式（Sperry messenger）。这样我们便获得了各个兵种——驱逐、攻击、观测与轰炸——的亲身体验。随后让我们自选专精方向，若所选与教官们的判断相符，便被分到那个兵种。
 
 ===Original===
 Together with three other cadets and four student officers, I was sent to the pursuit stage, where we spent the few remaining weeks of our course, piloting the S.E.5 and the MB-3 single seaters.
@@ -202,7 +210,8 @@ We learned the use of Lufberry circles, cross over turns, and other formation ta
 In pursuit flying we came to have great confidence in our parachutes. The planes we were flying were kept in excellent condition and none ever failed, notwithstanding the fact that we placed them under every conceivable strain imaginable. But the knowledge that we did not have to concern ourselves about whether they did fall apart or not was an invaluable factor in building up our morale. Our formations were tighter, the combats faster, and our flying better as a result.
 
 ===Chinese===
-在驱逐机飞行中，我们对降落伞渐渐产生了极大的信任。我们驾驶的飞机保养得极好，尽管我们把它折腾到无以复加的地步，却从未有一架散架。而"不必担心它是否会散架"这份底气，是砥砺士气无可估量的因素。正因如此，我们的队形更密，空战更快，飞行也更出色。
+
+在驱逐机飞行中，我们对降落伞渐渐产生了极大的信任。我们驾驶的飞机保养得极好，尽管我们把它折腾到无以复加的地步，却从未有一架散架。而“不必担心它是否会散架”这份底气，是砥砺士气无可估量的因素。正因如此，我们的队形更密，空战更快，飞行也更出色。
 
 ===Original===
 We had a number of close calls but considering the amount of flying we had done, and that all of it was military flying, which cannot be ever compared to commercial traffic as far as safety is concerned, our accidents were remarkably few and none resulted seriously.
@@ -250,31 +259,36 @@ After our return from Galveston while we were practicing formation attack on two
 "A nine-ship S.E.5 formation, commanded by Lieut. Blackburn, was attacking a DH-4B, flown by Lieut. Maughan at about a 5,000 foot altitude and several hundred feet above the clouds. I was flying on the left of the top unit, Lieut. McAllister on my right, and Cadet Love leading. When we nosed down on the DH, I attacked from the left and Lieut. McAllister from the right. After Cadet Love pulled up, I continued to dive on the DH for a short time before pulling up to the left. I saw no other ship nearby. I passed above the DH and a moment later felt a slight jolt followed by a crash. My head was thrown forward against the cowling and my plane seemed to turn around and hang nearly motionless for an instant. I closed the throttle and saw an S.E.5 with Lieut. McAllister in the cockpit, a few feet on my left. He was apparently unhurt and getting ready to jump.
 
 ===Chinese===
-"由布莱克本中尉（Lieut. Blackburn）指挥的九机 S.E.5 编队，正在攻击一架由莫恩中尉（Lieut. Maughan）驾驶的 DH-4B，高度约5000英尺，在云层之上几百英尺。我在上层分队左侧，麦卡利斯特中尉（Lieut. McAllister）在我右侧，洛夫学员（Cadet Love）担任长机。我们向那架 DH 俯冲时，我从左翼攻击，麦卡利斯特中尉从右翼攻击。洛夫学员拉起后，我又对着 DH 继续俯冲了片刻，才向左侧拉起。我没有看见附近有别的飞机。我从那架 DH 上方掠过，片刻之后感到轻微一震，紧接着一声巨响。我的头向前撞在整流罩上，飞机仿佛打了个转，有一瞬几乎悬停不动。我关掉油门，看见一架 S.E.5 在我左侧几英尺外，座舱里是麦卡利斯特中尉。他显然没有受伤，正准备跳伞。
+
+“由布莱克本中尉（Lieut. Blackburn）指挥的九机 S.E.5 编队，正在攻击一架由莫恩中尉（Lieut. Maughan）驾驶的 DH-4B，高度约5000英尺，在云层之上几百英尺。我在上层分队左侧，麦卡利斯特中尉（Lieut. McAllister）在我右侧，洛夫学员（Cadet Love）担任长机。我们向那架 DH 俯冲时，我从左翼攻击，麦卡利斯特中尉从右翼攻击。洛夫学员拉起后，我又对着 DH 继续俯冲了片刻，才向左侧拉起。我没有看见附近有别的飞机。我从那架 DH 上方掠过，片刻之后感到轻微一震，紧接着一声巨响。我的头向前撞在整流罩上，飞机仿佛打了个转，有一瞬几乎悬停不动。我关掉油门，看见一架 S.E.5 在我左侧几英尺外，座舱里是麦卡利斯特中尉。他显然没有受伤，正准备跳伞。
 
 ===Original===
 "Our ships were locked together with the fuselages approximately parallel. My right wing was damaged and had folded back slightly, covering the forward right-hand corner of the cockpit. Then the ships started to mill around and the wires began whistling. The right wing commenced vibrating and striking my head at the bottom of each oscillation. I removed the rubber band safetying the belt, unbuckled it, climbed out past the trailing edge of the damaged wing, and with my feet on the cowling on the right side of the cockpit, which was then in a nearly vertical position, I jumped backwards as far from the ship as possible. I had no difficulty in locating the pull ring and experienced no sensation of falling. The wreckage was falling nearly straight down and for some time I fell in line with its path and only slightly to one side. Fearing the wreckage might fall on me, I did not pull the rip cord until I dropped several hundred feet and into the clouds. During this time I had turned one-half revolution and was falling flat and face downward. The parachute functioned perfectly; almost as soon as I pulled the rip cord the riser jerked on my shoulders, the leg straps tightened, my head went down, and the chute fully opened.
 
 ===Chinese===
-"两架飞机绞锁在一起，机身大体平行。我的右翼已经损坏，微微向后折翻，盖住了座舱右前角。接着两机开始打着旋下坠，张线发出啸叫。右翼开始震颤，每摆到最低点就磕一下我的头。我扯掉固定安全带的橡皮圈，解开带扣，从受损机翼后缘爬出，双脚蹬在座舱右侧的整流罩上——此时它已近乎垂直——拼命向后跃离飞机。我毫不费力就摸到了开伞环，也没有坠落的感觉。残骸几乎笔直下坠，有一阵我正落在它的轨迹上，仅稍稍偏在一侧。我生怕残骸砸到自己，直到坠落了几百英尺、钻进云层才拉的开伞绳。这段时间里我转了半圈，呈水平姿态脸朝下坠落。降落伞工作得完美无缺；开伞绳几乎刚一拉，吊带就猛地拽住我的双肩，腿带绷紧，头沉了下去，伞完全张开了。
+
+“两架飞机绞锁在一起，机身大体平行。我的右翼已经损坏，微微向后折翻，盖住了座舱右前角。接着两机开始打着旋下坠，张线发出啸叫。右翼开始震颤，每摆到最低点就磕一下我的头。我扯掉固定安全带的橡皮圈，解开带扣，从受损机翼后缘爬出，双脚蹬在座舱右侧的整流罩上——此时它已近乎垂直——拼命向后跃离飞机。我毫不费力就摸到了开伞环，也没有坠落的感觉。残骸几乎笔直下坠，有一阵我正落在它的轨迹上，仅稍稍偏在一侧。我生怕残骸砸到自己，直到坠落了几百英尺、钻进云层才拉的开伞绳。这段时间里我转了半圈，呈水平姿态脸朝下坠落。降落伞工作得完美无缺；开伞绳几乎刚一拉，吊带就猛地拽住我的双肩，腿带绷紧，头沉了下去，伞完全张开了。
 
 ===Original===
 "I saw Lieut. McAllister floating above me and the wrecked ships pass about 100 yards to one side, continuing to spin to the right and leaving a trail of lighter fragments along their path. I watched them until, still locked together, they crashed in the mesquite about 2,000 feet below and burst into flames several seconds after impact.
 
 ===Chinese===
-"我看见麦卡利斯特中尉飘在我上方，而那两架缠在一起的残骸从侧旁约100码处坠过，仍不停向右旋转，沿途撒下一串轻质碎片。我一直目送着它们，直到它们依旧绞锁着砸进下方约2000英尺处的牧豆树丛，触地几秒后轰然起火。
+
+“我看见麦卡利斯特中尉飘在我上方，而那两架缠在一起的残骸从侧旁约100码处坠过，仍不停向右旋转，沿途撒下一串轻质碎片。我一直目送着它们，直到它们依旧绞锁着砸进下方约2000英尺处的牧豆树丛，触地几秒后轰然起火。
 
 ===Original===
 "Next I turned my attention to locating a landing place. I was over mesquite and drifting in the general direction of a plowed field which I reached by slipping the chute. Shortly before striking the ground, I was drifting backwards, but was able to swing around in the harness just as I landed on the side of a ditch less than 100 feet from the edge of the mesquite. Although the impact of landing was too great for me to remain standing, I was not injured in any way. The parachute was still held open by the wind and did not collapse until I pulled in one group of shroud fines.
 
 ===Chinese===
-"接着我把注意力转到寻找落点上。我正处在牧豆树丛上空，正泛泛漂向一片犁过的田地，便操纵降落伞侧滑过去。快要触地时我在向后漂，但在落进一条水沟旁的一瞬间，我靠背带里的转身正对了过来，落点离牧豆树丛边缘不足100英尺。尽管接地冲力大得让我站不住，我却毫发无损。降落伞仍被风兜着，直到我收拢一组伞绳它才瘪塌下来。
+
+“接着我把注意力转到寻找落点上。我正处在牧豆树丛上空，正大致漂向一片犁过的田地，便操纵降落伞侧滑过去。快要触地时我在向后漂，但在落进一条水沟旁的一瞬间，我靠背带里的转身正对了过来，落点离牧豆树丛边缘不足100英尺。尽管接地冲力大得让我站不住，我却毫发无损。降落伞仍被风兜着，直到我收拢一组伞绳它才瘪塌下来。
 
 ===Original===
 "During my descent I lost my goggles, a vest pocket camera which fitted tightly in my hip pocket, and the rip cord of the parachute."
 
 ===Chinese===
-"下降途中，我丢掉了风镜、一台紧揣在后裤袋里的背心口袋相机，还有降落伞的开伞绳。"
+
+“下降途中，我丢掉了风镜、一台紧揣在后裤袋里的背心口袋相机，还有降落伞的开伞绳。”
 
 ===Original===
 During the descent all the other planes broke formation and arched around us. Every ship within sight proceeded at full speed to the spot and before long the air was full of machines. Several of the De Havilands landed in the plowing and within half an hour two planes with extra parachutes were sent to take us back to Kelly. About an hour after the crash we had two new S.E.5's and were back in the air again.
@@ -334,25 +348,29 @@ Stories often come out in the newspapers about parachutes that fail to open. Wha
 Altogether, about 57 lives have been saved by parachutes in government service. In every instance the jump took place because of fog, engine failure while flying over unfavorable country, collision of planes or other very definite emergencies. They say in the service that any flyer who jumps to save his life becomes a member of the "Caterpillar Club." This is because the parachute is made entirely of silk, and silk comes from caterpillars. All the 57 members of this club feel that their lives have been saved by the silkworm caterpillar!
 
 ===Chinese===
-总计起来，政府服役中的降落伞已拯救了约57条生命。每一次跳伞都事出有因：或因大雾，或因在险恶地域上空发动机失灵，或因飞机相撞，或因其他十分明确的紧急状况。军中相传，凡为保命而跳伞的飞行员，都自动成为"毛虫俱乐部"（Caterpillar Club）的会员。这是因为降落伞全用丝绸制成，而丝出于蚕。这个俱乐部的全体57名成员都觉得，救他们一命的是蚕宝宝！
+
+总计起来，政府服役中的降落伞已拯救了约57条生命。每一次跳伞都事出有因：或因大雾，或因在险恶地域上空发动机失灵，或因飞机相撞，或因其他十分明确的紧急状况。军中相传，凡为保命而跳伞的飞行员，都自动成为“毛虫俱乐部”（Caterpillar Club）的会员。这是因为降落伞全用丝绸制成，而丝出于蚕。这个俱乐部的全体57名成员都觉得，救他们一命的是蚕宝宝！
 
 ===Original===
 There is a saying in the service about the parachute: "If you need it and haven't got it, you'll never need it again!" That just about sums up its value to aviation.
 
 ===Chinese===
-军中有一句关于降落伞的俗话："你需要它时若没有，往后再也用不着了！"它对航空的价值，尽在这句话里。
+
+军中有一句关于降落伞的俗话：“你需要它时若没有，往后再也用不着了！”它对航空的价值，尽在这句话里。
 
 ===Original===
 For two of the last days we were on tactical maneuvers with the other branches. Half of our number were assigned to defend the bombers and observation planes while the other half attacked them. When we met, a lively combat ensued and the air would be full of pursuit planes in every conceivable position, each trying to get on the tail of an enemy plane without being first shot down itself.
 
 ===Chinese===
-最后两天里，我们与其它兵种进行战术演习。半数人被派去护卫轰炸机和观测机，另一半则扮演攻击方。两队相遇，一场酣战随之而起，满天都是姿态百出的驱逐机，每一架都想咬住敌机尾部，又不想自己先被击落。
+
+最后两天里，我们与其他兵种进行战术演习。半数人被派去护卫轰炸机和观测机，另一半则扮演攻击方。两队相遇，一场酣战随之而起，满天都是姿态百出的驱逐机，每一架都想咬住敌机尾部，又不想自己先被击落。
 
 ===Original===
 At night in the barracks we would argue about which side won the war, but whenever one of us would demonstrate to the enemy that he had been shot down in battle, another would interpose the claim that he had put the attacking ship out of commission several minutes previous to the combat.
 
 ===Chinese===
-夜里回到营房，我们会为哪一方打赢了这场"战争"争个不休；可每当有人向"敌方"证明他早在空战中被击落时，总会有另一位插话，声称早在交火前几分钟，他就已经把那架攻击机打得退出了战斗。
+
+夜里回到营房，我们会为哪一方打赢了这场“战争”争个不休；可每当有人向“敌方”证明他早在空战中被击落时，总会有另一位插话，声称早在交火前几分钟，他就已经把那架攻击机打得退出了战斗。
 
 ===Original===
 When graduation day arrived eighteen of us remained of the hundred and four cadets who started the course at Brooks a year before. We were presented with our wings and commissioned second lieutenants in the Air Service Reserve Corps. That night we gave a farewell dinner in San Antonio and for the last time assembled together.

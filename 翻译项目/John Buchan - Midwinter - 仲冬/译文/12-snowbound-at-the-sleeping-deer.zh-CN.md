@@ -77,7 +77,7 @@ He rang the bell violently and, when the landlord was fetched, entered upon a le
 
 「那就白兰地吧。」
 
-「不，先生，」他肃然道。「白兰地之于非英雄之辈——我自认便是此辈——太快也太必然地生出醉意。醉态我是不爱的，因为我是惯于自省的人，我醉时心里明白，而那份明白是痛苦的。旁人醉了还是醒着，自己并不知道。我认得一个人，一位非常可敬的书商，他醉得那样恒常而均匀，连至交也看不出他何时光醒些、何时更醉些。再者，我们亲爱的小姐说不定要召我们去打几局牌，或是同她用茶。」
+「不，先生，」他肃然道。「白兰地之于非英雄之辈——我自认便是此辈——太快也太必然地生出醉意。醉态我是不爱的，因为我是惯于自省的人，我醉时心里明白，而那份明白是痛苦的。旁人醉了还是醒着，自己并不知道。我认得一个人，一位非常可敬的书商，他醉得那样恒常而均匀，连至交也看不出他何时清醒些、何时更醉些。再者，我们亲爱的小姐说不定要召我们去打几局牌，或是同她用茶。」
 
 ===Original===
 Eventually he ordered a bottle of port, one of old madeira and one of brown sherry, that he might try all three before deciding by which he should abide. Presently Edom was summoned, and on his heels came dinner. It proved to be an excellent meal to which Mr. Johnson applied himself with a serious resolution. There was thick hare soup, with all the woods and pastures in its fragrance, and a big dressed pike, caught that morning in the inn stew-pond. This the two Scots did not touch, but Mr. Johnson ate of it largely, using his fingers, because, as he said, he was shortsighted and afraid of bones. Then came roast hill mutton, which he highly commended. “Yesterday,” he declared, “we also dined upon mutton﻿—mutton ill-fed, ill-killed, ill-kept and ill-dressed. This is as nutty as venison.” But he reserved his highest commendations for a veal pie, made with plums, which he averred was his favourite delicacy. With the cheese and wheaten cakes which followed he sampled the three bottles and decided for the port. Alastair and Edom were by comparison spare eaters, and had watched with admiration the gallant trencher-work of their companion. For liquor they drank a light rum punch of Alastair’s compounding, while Mr. Johnson consumed, in addition to divers glasses of sherry and Madeira, two bottles of rich dark port, dropping a lump of sugar into each glass and stirring it with the butt of a fork.
@@ -351,8 +351,6 @@ It seemed that he had touched her. Her eyes were misty and with a child’s gest
 
 ===Chinese===
 「阿门，我亲爱的夫人。」约翰逊说。阿拉斯泰尔则凭一阵突来的冲动，捉起她的手，送到唇边。
-
----
 ===Original===
 The next morning dawned as silent as midnight. The wind had died, the snowfall had ceased, and the world lay choked, six-foot drifts in the road, twenty foot in the dells, and, with it all, patches of hilltop as bare as a man’s hand. The shepherds were out with the first light digging sheep from the wreaths, and the cows after milking never left the byres. No traveller appeared on the road, for a coach was a manifest impossibility, and a horse little better. Alastair and Johnson breakfasted at leisure, and presently the elder of the Weston servants brought word of the condition of the highway. This was borne by Mrs. Peckover to her mistress, who summoned Mr. Johnson to her to discuss the situation. The landlord was unhopeful. Unless he could put six horses to it the coach would not get to Brightwell, though a squad of men went ahead to clear the drifts. The extra four horses he could not provide since his wagons were all at Marlock and the two riding horses were useless for coach work. The best plan would be to send to Brightwell for the requisite horses, and this should be done later in the day, if no further snow fell. The lady pouted, but settled herself comfortably at cartes with her maid.
 
@@ -394,7 +392,7 @@ She was tall as a grenadier and beaked like a falcon, and to defend her against 
 
 他把狗赶开，心里倒有几分感激它们这番热闹的凶恶；这时出现了一个老人，一身黑衣，像是个管家。他生着一张瘦削乖戾的脸，眼睛斜视得厉害，教人猜不出他目光落向何方。他一言不发地收下信，消失了。过了好长一段工夫他才回来，引阿拉斯泰尔穿过迷宫般的走廊，直到一座高大的旧式镶板厅堂——菱格纹章窗透不进光亮，一小堆湿柴几乎烘不出暖气。他在那里第二次被单独留下，得空打量那巨大而积尘的拱顶，以及墙上黑得像沼泽橡木的鹿角与兽角。然后，蓦地，一个女人立在他面前。
 
-她高得像名掷弹兵，生着鹰隼似的钩喙；为抵御清晨的寒冷，她穿一件貌似军装的外衣，裹一顶头巾式帽。
+她高得像名掷弹兵，生着鹰隼似的钩喙；为抵御清晨的寒冷，她穿一件貌似军装的外衣，裹一顶头巾式帽。她的嗓音出奇地低沉而洪亮。
 
 「你是睡鹿客栈来的信差？诺里斯夫人被风雪困在那儿了——因为这场雪——要借马匹？那条路你自己走过。六匹马能把马车拉过来么？」
 

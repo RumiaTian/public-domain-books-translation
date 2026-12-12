@@ -6,8 +6,6 @@
 ===Chinese===
 > 对「无限宇宙束」和「开放式公理系统」熟不熟？——那种认为一切皆可能的观念——我说的可是一切——而且一切都已发生过。*一切*。
 
----
-
 ===Original===
 An hour later, I was nursing a weak highball and a black eye in the sleepy-time darkness on the couch farthest from the piano, half watching the highlighted party going on around it and the bar, while the Place waited for rendezvous with Egypt and the Battle of Alexandria.
 
@@ -38,11 +36,9 @@ The funniest thing (ha-ha!) was that I had ended up the least-trusted person. Si
 
 西德没提他自己那件脏衣裳，可他知道我们知道：他这个场所老板当得一败涂地，全靠临了那手空空妙计才扳回一城。
 
-想起西德那手戏法，我有一阵子又琢磨起真蜘蛛来。溜出手术区之前，我对他们必然的长相有过一幅活生生的图景，可现在再也要不回来了。想不起来，这叫我丧气——哦，八成我根本只是想象自己有过一幅图景，就像瘾君子嗑上了「宇宙终极奥秘」那一口。我还想查出蜘蛛的底细？——除了方才混战里那种神经质的念头？——笑活人！
+想起西德那手戏法，我有一阵子又琢磨起真蜘蛛来。溜出手术区之前，我对他们必然的长相有过一幅活生生的图景，可现在再也要不回来了。想不起来，这叫我丧气——哦，八成我根本只是想象自己有过一幅图景，就像瘾君子嗑上了「宇宙终极奥秘」那一口。我还想查出蜘蛛的底细？——除了方才混战里那种神经质的念头？——笑死人！
 
 顶好笑的事（哈哈！）是：到头来我成了最没人信的那个。西德不肯给我时间解释我怎么推出了维持器的下落，而等莉莉开口承认是她藏的，她那副爱答不理的做派，我看未必人人都信——虽说她确实漏了个写实的细节：手套那回她没使半逆置；她只是把它里外翻成一只右手，然后做了一次全逆置，把衬里翻了回去。
-
----
 
 ===Original===
 I tried to get Doc to confirm that he’d reasoned the thing out the same way I had, but he said he had been blacked out the whole time, except during the first part of the hunt, and he didn’t remember having any bright ideas at all. Right now, he was having Maud explain to him twice, in detail, everything that had happened. I decided that it was going to take a little more work before my reputation as a great detective was established.
@@ -76,8 +72,6 @@ I was glad to be out of the party. Who can compete with a highly experienced, ut
 
 我庆幸自己退出了派对。谁争得过一位经验老到、幻灭到底的十七岁姑娘——头一回真正地自抛自掷？
 
----
-
 ===Original===
 Something touched my hand. Illy had stretched a tentacle into a furry wire to return me the black glove, although he ought to have known I didn’t want it. I pushed it away, privately calling Illy a washed-out moronic tarantula, and right away I felt a little guilty. What right had I to be critical of Illy? Would my own character have shown to advantage if I’d been locked in with eleven octopoids a billion years away? For that matter, where did I get off being critical of anyone?
 
@@ -105,8 +99,6 @@ I had tried a while back. I had gone up behind him and said, “Hey, how’s my 
 埃里希有了他的*Kamerad*（战友），量身合体：有胆量拆掉他有胆量引爆的炸弹，还有那份聪明。不得不服埃里希敢把我们全体逼进「找不出维持器就下油锅」的绝地——至于还要再奉送他点什么，我想不出世上有什么够恶心的。
 
 前一阵我试过了。我从他背后凑上去，说：「嘿，我的邪恶小指挥官怎么样了？忘了你的*und so weiter*（等等等等）啦？」趁他转身，我一爪子挠下去，甩了他一脸颊。我的乌眼青就是这么来的。莫德要给我上电子水蛭，我只要了老式的冰水手帕。总之，埃里希脸上也有了抓痕，跟布鲁斯那道配成对：没那么深，但足足四道，我安慰自己，没准会感染——搜查之后我就没洗过手。倒不是说埃里希不爱疤。
-
----
 
 ===Original===
 Mark was the one who helped me up after Erich knocked me down.
@@ -162,8 +154,6 @@ Realizing this almost gave my mind stage fright, but I was too fagged to be hocu
 
 明白这一层，几乎叫我的脑子怯场，可我累过头了，没力气被这份自觉唬住。我只管往后一靠，任那些念头流进来。有人跟你说话总是好的，哪怕是一只体重不达标的章鱼，而且没了那股吱吱声，伊尔利听着不那么傻气了；他的措辞沉稳了许多。
 
----
-
 ===Original===
 “Feeling sad, Greta girl, because you’ll never understand what’s happening to us all,” Illy asked me, “because you’ll never be anything but a shadow fighting shadows—and trying to love shadows in between the battles? It’s time you understood we’re not really fighting a war at all, although it looks that way, but going through a kind of evolution, though not exactly the kind Erich had in mind.
 
@@ -202,8 +192,6 @@ The feather-talk faded out and Illy’s tendril tips merged into a soft pad on w
 
 羽语淡了下去，伊尔利的绒须尖并成一片软垫，我在上面敲：「谢了，长腿蛛爹爹。」
 
----
-
 ===Original===
 Chewing over in my mind what Illy had just told me, I looked back at the gang around the piano. The party seemed to be breaking up; at least some of them were chopping away at it. Sid had gone to the control divan and was getting set to tune in Egypt. Mark and Kaby were there with him, all bursting with eagerness and the vision of tanks on ranks of mounted Zombie bowmen going up in a mushroom cloud; I thought of what Illy had told me and I managed a smile—seems we’ve got to win and lose all the battles, every which way.
 
@@ -220,7 +208,7 @@ Erich and Bruce waved to Mark and smiled, as if to show him that whether he came
 
 马克刚套上他那身帕提亚行头，快活地哼哼：「又穿裤子！」顶着一顶毛皮衬里的冰淇淋筒似的帽子大步流星，塞了金属的坎迪斯宽袍（candys，帕提亚贵族的塞棉宽袖袍）袖子盖过手背扑扑飞。他朝布鲁斯和埃里希挥着一把心形护手的短剑，催他们快着点。
 
-卡比也将随队出征，穿的是原本备给本森-卡特的老妇装。一想到她得罩住那身胸甲、装驼背蹒跚，我闷闷地乐了半声。
+卡比也将随队出征，穿的是原本备给本森-卡特的老妇装。一想到她得把那胸脯遮得严严实实、装老迈蹒跚，我闷闷地乐了半声。
 
 布鲁斯和埃里希这会儿还没到听马克号令的地步。埃里希走到吧台边对布鲁斯说了句什么，布鲁斯下来，随他走到钢琴边，埃里希拍了拍博的肩，俯身对他说了句什么，博点点头，把《莱姆豪斯布鲁斯》（Limehouse Blues）利落地收了个快板尾，另起了一支曲子，慢的，怀旧的。
 
@@ -278,7 +266,7 @@ Erich and Bruce waved to Mark and smiled, as if to show him that whether he came
 > 变更突击队出来撒欢，
 > 受诅咒贯穿一切可能性，
 > 幽灵少女们，垂怜我们这般人，
-> 嘘——嘘——嘘！」（译注：仿罗伯特·W. 瑟维斯《迷途者军团》。）
+> 嘘——嘘——嘘！」（译注：仿吉卜林《绅士士兵》（Gentlemen-Rankers）。）
 
 ===Original===
 While they were singing, I looked down at my charcoal skirt and over at Maud and Lili and I thought, “Three gray hustlers for three black hussars, that’s our speed.” Well, I’d never thought of myself as a high-speed job, winning all the races—I wouldn’t feel comfortable that way. Come to think of it, we’ve got to lose and win all the races in the long run, the way the course is laid out.

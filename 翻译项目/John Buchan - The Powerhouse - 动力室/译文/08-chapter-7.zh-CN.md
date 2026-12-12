@@ -6,7 +6,7 @@
 My nervousness and indecision dropped from me at the news. I had won the first round, and I would win the last, for it suddenly became clear to me that I had now evidence which would blast Lumley. I believed that it would not be hard to prove his identity with Pavia and his receipt of the telegram from Saronov; Tuke was his creature, and Tuke’s murderous mission was his doing. No doubt I knew little and could prove nothing about the big thing, the Powerhouse, but conspiracy to murder is not the lightest of criminal charges. I was beginning to see my way to checkmating my friend, at least so far as Pitt-Heron was concerned. Provided﻿—and it was a pretty big proviso﻿—that he gave me the chance to use my knowledge.
 
 ===Chinese===
-听到这消息，我的紧张与犹豫一下子全消了。我已赢了第一回合，最后一回合我也要赢，因为我忽然看清了：我手里如今握着能把拉姆利打得粉碎的证据。我相信，要证明他与帕维亚（Pavia）是同一人、并曾收到萨罗诺夫（Saronov）发来的电报，并非难事；图克（Tuke）是他的爪牙，图克那桩杀人差事正是他一手促成。那桩大买卖——动力室——我固然所知甚少、什么也证明不了，但阴谋杀人这条罪名，在刑律之中也绝非等闲。我开始看清一条将死我这位「朋友」的路子，至少在皮特-赫伦这桩事上可以做到。前提是——而且这个前提相当要紧——他得给我施展这番见识的机会。
+听到这消息，我的紧张与犹豫一下子全消了。我已赢了第一回合，最后一回合我也要赢，因为我忽然看清了：我手里如今握着能把拉姆利打得粉碎的证据。我相信，要证明他与帕维亚（Pavia）是同一人、并曾收到萨罗诺夫（Saronov）发来的电报，并非难事；图克（Tuke）是他的爪牙，图克那桩杀人差事正是他一手促成。那桩大买卖——动力室——我固然所知甚少、什么也证明不了，但阴谋杀人这条罪名，在刑律之中也绝非等闲。我开始看清一条将死我这位“朋友”的路子，至少在皮特-赫伦这桩事上可以做到。前提是——而且这个前提相当要紧——他得给我施展这番见识的机会。
 
 ===Original===
 That I foresaw, was going to be the difficulty. What I knew now Lumley had known hours before. The reason of the affair at Antioch Street was now only too clear. If he believed that I had damning evidence against him﻿—and there was no doubt he suspected it﻿—then he would do his best to stop my mouth. I must get my statement lodged in the proper quarter at the earliest possible moment.
@@ -60,7 +60,7 @@ A young doctor spoke, and said that Mr. Chapman had asked him to tell me what h
 Then he added what drove the blood from my heart. “Mr. Chapman personally wished me to tell you,” he said, “that the letter has gone.” I stammered some reply asking his meaning. “He said he thinks,” I was told, “that, while he was being assisted to his feet, his pocket was picked and a letter taken. He said you would know what he meant.”
 
 ===Chinese===
-接着他加上一句，把我的血都抽凉了。「查普曼先生特意要我转告您，」他说，「信没了。」我结结巴巴地追问究竟。「他说他认为，」我被告知，「在他被人扶起来的时候，有人摸了他的口袋，拿走了一封信。他说您会明白他的意思。」
+接着他加上一句，把我的血都抽凉了。“查普曼先生特意要我转告您，”他说，“信没了。”我结结巴巴地追问究竟。“他说他认为，”我被告知，“在他被人扶起来的时候，有人摸了他的口袋，拿走了一封信。他说您会明白他的意思。”
 
 ===Original===
 I knew only too well what he meant. Lumley had got my statement, and realised precisely how much I knew and what was the weight of evidence against him. Before he had only suspected, now he knew. He must know, too, that there would be a copy somewhere which I would try to deliver. It was going to be harder than I had fancied to get my news to the proper ears, and I had to anticipate the extreme of violence on the part of my opponents.
@@ -146,17 +146,17 @@ He looked at me in some surprise. “Why, yes; there is the door into the lane w
 ===Chinese===
 他热络地招呼我，跟着我走进后铺。
 
-「莱维森（Levison）先生，」我说，「你这儿有后门吗？」
+“莱维森（Levison）先生，”我说，“你这儿有后门吗？”
 
-他略带惊讶地望着我。「哦，有啊；有一道门通向那条小巷，从埃奇利街（Edgeley Street）一直通到康诺特马厩巷（Connaught Mews）。」
+他略带惊讶地望着我。“哦，有啊；有一道门通向那条小巷，从埃奇利街（Edgeley Street）一直通到康诺特马厩巷（Connaught Mews）。”
 
-「能让我借用一下吗？外头有位朋友，我想躲他一躲。这种事，你懂的。」
+“能让我借用一下吗？外头有位朋友，我想躲他一躲。这种事，你懂的。”
 
 ===Original===
 He smiled comprehendingly. “Certainly, sir. Come this way,” and he led me through a dark passage hung with dingy Old Masters to a little yard filled with the debris of picture frames. There he unlocked a door in the wall and I found myself in a narrow alley. As I emerged I heard the bell of the shop-door ring. “If anyone inquires, you have not seen me here, remember,” I said, and Mr. Levison nodded. He was an artist in his small way and liked the scent of a mystery.
 
 ===Chinese===
-他会意地一笑。「当然可以，先生。这边走。」他领我穿过一条阴暗的过道，两侧挂着霉旧的古典名作，来到一个堆满画框残骸的小院子。他在墙边打开一道门，我便置身于一条窄巷之中。我刚一现身，就听见店门的铃响了。「要是有人来问，你就说没在这儿见过我，记住了，」我说，莱维森先生点了点头。他好歹也算个艺术家，爱嗅几分神秘的气味。
+他会意地一笑。“当然可以，先生。这边走。”他领我穿过一条阴暗的过道，两侧挂着霉旧的古典名作，来到一个堆满画框残骸的小院子。他在墙边打开一道门，我便置身于一条窄巷之中。我刚一现身，就听见店门的铃响了。“要是有人来问，你就说没在这儿见过我，记住了，”我说，莱维森先生点了点头。他好歹也算个艺术家，爱嗅几分神秘的气味。
 
 ===Original===
 I ran down the lane and by various cross streets made my way into Bayswater. I believed that I had thrown my trackers for the moment off the scent, but I had got to get to the Embassy, and that neighbourhood was sure to be closely watched. I came out on the Bayswater Road pretty far west, and resolved to strike southeast across the Park. My reason was that the neighbourhood of Hyde Park Corner was at that time of day certain to be pretty well crowded, and I felt more security in a throng than in the empty streets of Kensington. Now that I come to think of it, it was a rash thing to do, for since Lumley knew the full extent of my knowledge, he was likely to deal more violently with me than with Chapman, and the seclusion of the Park offered him too good a chance.
@@ -222,7 +222,7 @@ But even as I ran I had the sense to think out my movements, and to realise that
 I twisted into the mews behind the north side of the Square, and as I turned I saw two men run up from the Square as if to cut me off. A whistle was blown and more men appeared﻿—one entering from the far end of the mews, one darting from a public-house door, and one sliding down a ladder from a stable-loft. This last was nearest me and tried to trip me, but I rejoice to say that a left-hander on the chin sent him sprawling on the cobbles. I remembered that the Embassy was the fifth house from the end, and feverishly I tried to count the houses by their backs. It is not so easy as it sounds, for the modern London householder studs his back premises with excrescences which seem to melt into his neighbour’s. In the end I had to make a guess at the door, which to my joy was unlocked. I rushed in and banged it behind me. I found myself in a stone passage, with on one side a door opening on a garage. There was a wooden staircase leading to an upper floor, and a glass door in front which opened into a large disused room full of boxes. Beyond were two doors, one of which was locked. The other abutted on a steep iron stairway which obviously led to the lower regions of the house.
 
 ===Chinese===
-我一头拐进广场北侧后面的马厩巷，刚一转身，就看见两个人从广场那头跑上来，像是来截我的。一声哨响，又冒出好几个——一个从巷子远端进来，一个从酒馆门里窜出，还有一个顺着梯子从马厩阁楼滑下来。这最后一个离我最近，想绊倒我，可我很高兴地说，一记左拳砸在他下巴上，把他撂了个四仰八叉、趴在鹅卵石上。我记得大使馆是从巷尾数过来第五栋，便焦灼地凭着房子的背面去数门牌。这事不如听上去那么容易，因为伦敦现今的住户总爱在自家后屋东搭西建出一堆赘瘤般的突出物，看上去与邻居的混作一团。到末了我只好凭猜断定一道门，所幸那门没锁。我冲进去，把门砰地关上。我发现自己置身于一条石板过道，一侧有扇门通向一间车库。前方一扇玻璃门，开进一间堆满箱子的大弃屋。再往后是两道门，一道锁着，另一道接上一架陡峭的铁梯，显然通往宅子的下层。
+我一头拐进广场北侧后面的马厩巷，刚一转身，就看见两个人从广场那头跑上来，像是来截我的。一声哨响，又冒出好几个——一个从巷子远端进来，一个从酒馆门里窜出，还有一个顺着梯子从马厩阁楼滑下来。这最后一个离我最近，想绊倒我，可我很高兴地说，一记左拳砸在他下巴上，把他撂了个四仰八叉、趴在鹅卵石上。我记得大使馆是从巷尾数过来第五栋，便焦灼地凭着房子的背面去数门牌。这事不如听上去那么容易，因为伦敦现今的住户总爱在自家后屋东搭西建出一堆赘瘤般的突出物，看上去与邻居的混作一团。到末了我只好凭猜断定一道门，所幸那门没锁。我冲进去，把门砰地关上。我发现自己置身于一条石板过道，一侧有扇门通向一间车库，另有一道木楼梯通往楼上，前方一扇玻璃门，开进一间堆满箱子的大弃屋。再往后是两道门，一道锁着，另一道接上一架陡峭的铁梯，显然通往宅子的下层。
 
 ===Original===
 I ran down the stair﻿—it was no more than a ladder﻿—crossed a small courtyard, traversed a passage, and burst into the kitchen, where I confronted an astonished white-capped chef in the act of lifting a pot from the fire.
@@ -242,11 +242,11 @@ My abject apologies mollified him.
 “It is a grave offence, monsieur,” he said, “an unparalleled offence, to enter my kitchen at this hour. I fear you have irremediably spoiled the new casserole dish that I was endeavouring to compose.”
 
 ===Chinese===
-「先生，」我用法语结结巴巴地说，「冒昧闯入，恳请宽宥。实有不得已的情由，迫使我由这宅子的后门进来。我认识阁下——您的东家——又是费利克斯先生的旧友。万望先生开恩，指引我去费利克斯先生的房间，或者着人带我去见他。」
+“先生，”我用法语结结巴巴地说，“冒昧闯入，恳请宽宥。实有不得已的情由，迫使我由这宅子的后门进来。我认识阁下——您的东家——又是费利克斯先生的旧友。万望先生开恩，指引我去费利克斯先生的房间，或者着人带我去见他。”
 
 我这番低声下气的赔罪消了他的气。
 
-「这是桩大罪，先生，」他说，「在这个时辰闯进我的厨房，罪无可赦。只怕您已无可挽回地糟蹋了我正用心调理的那道新式砂锅。」
+“这是桩大罪，先生，”他说，“在这个时辰闯进我的厨房，罪无可赦。只怕您已无可挽回地糟蹋了我正用心调理的那道新式砂锅。”
 
 ===Original===
 I was ready to go on my knees to the offended artist.
@@ -258,7 +258,7 @@ He bowed to me and I bowed to him, and my pardon was assured.
 ===Chinese===
 我几乎要向这位受了冒犯的艺术家跪下了。
 
-「打扰了如此罕见的一门艺术，我实在痛心——这门艺术，我在阁下的餐桌上已屡屡领教。然而我身后有凶险，身前有急务。先生能宽恕我么？情势所迫，有时也只能压过最精微的体面了。」
+“打扰了如此罕见的一门艺术，我实在痛心——这门艺术，我在阁下的餐桌上已屡屡领教。然而我身后有凶险，身前有急务。先生能宽恕我么？情势所迫，有时也只能压过最精微的体面了。”
 
 他向我鞠了一躬，我也向他鞠了一躬，我的罪过便算赦免了。
 
@@ -272,9 +272,9 @@ Suddenly a door opened, another than that by which I had entered, and a man appe
 ===Chinese===
 忽然一扇门开了——不是我来时的那扇——走出来一个男人，我当他是个男仆。他正费力地往身上套仆役的号衣，一瞧见我便把它扔下了。我觉得这张脸很眼熟，正是从酒馆里窜出来要截我的那个人。
 
-「喂，阿尔丰斯（Alphonse）先生，」他嚷道，「帮我把这家伙摁住。警察正追他呢。」
+“喂，阿尔丰斯（Alphonse）先生，”他嚷道，“帮我把这家伙摁住。警察正追他呢。”
 
-「你忘了，我的朋友，」我说，「大使馆是享有治外特权的地方，警察进不来。我要被带到阁下面前。」
+“你忘了，我的朋友，”我说，“大使馆是享有治外特权的地方，警察进不来。我要被带到阁下面前。”
 
 ===Original===
 “So that’s yer game,” he shouted. “But two can play at that. ’Ere, give me an ’and, moosoo, and we’ll ’ave him in the street in a jiffy. There’s two ’undred of the best in our pockets if we ’ands ’im over to them as wants ’im.”
@@ -288,15 +288,15 @@ The cook looked puzzled and a little frightened.
 “Only what your patron will approve,” I replied in the same tongue. “*Messieurs les assassins* have a grudge against me.”
 
 ===Chinese===
-「原来你打的是这个算盘，」他吼道。「可这一手谁不会使。喂，搭把手，法国佬，咱俩把他弄到街上去，一眨眼的事。把他交给想要他的人，咱们口袋里就能落进两百枚上好的金镑。」
+“原来你打的是这个算盘，”他吼道。“可这一手谁不会使。喂，搭把手，法国佬，咱俩把他弄到街上去，一眨眼的事。把他交给想要他的人，咱们口袋里就能落进两百枚上好的金镑。”
 
 厨子面露困惑，又有些发慌。
 
-「你肯由着他们糟蹋你的厨房么——这还是大使馆的厨房——而未经你应允？」我说。
+“你肯由着他们糟蹋你的厨房么——这还是大使馆的厨房——而未经你应允？”我说。
 
-「您做了什么？」他用法语问。
+“您做了什么？”他用法语问。
 
-「无非是令东家会赞许的事罢了。」我用同样的话答他。「『*Messieurs les assassins*（诸位刺客先生）』跟我有过节。」
+“无非是令东家会赞许的事罢了。”我用同样的话答他。“‘*Messieurs les assassins*（诸位刺客先生）’跟我有过节。”
 
 ===Original===
 He still hesitated, while the young footman advanced on me. He was fingering something in his trousers pocket which I did not like.
@@ -316,11 +316,11 @@ What might have happened I do not know, had not the god appeared from the machin
 Hewins bowed, and on his imperturbable face there appeared no sign of surprise. “This way, sir,” was all he said.
 
 ===Chinese===
-后来究竟会怎样，我不得而知，幸而在这节骨眼上，「机械降神」般地现出了大使馆管家休因斯（Hewins）其人。
+后来究竟会怎样，我不得而知，幸而在这节骨眼上，“机械降神”般地现出了大使馆管家休因斯（Hewins）其人。
 
-「休因斯，」我说，「你认得我。我常来此赴宴，你也知道我是费利克斯先生的朋友。我有急事正要见他，因着种种缘故，不得不从阿尔丰斯先生的厨房进来。你这就带我去见费利克斯先生，可好？」
+“休因斯，”我说，“你认得我。我常来此赴宴，你也知道我是费利克斯先生的朋友。我有急事正要见他，因着种种缘故，不得不从阿尔丰斯先生的厨房进来。你这就带我去见费利克斯先生，可好？”
 
-休因斯鞠了一躬，那张波澜不惊的脸上没有半点惊讶之色。「这边走，先生，」他只说了这么一句。
+休因斯鞠了一躬，那张波澜不惊的脸上没有半点惊讶之色。“这边走，先生，”他只说了这么一句。
 
 ===Original===
 As I followed him I saw the footman plucking nervously at the something in his trousers-pocket. Lumley’s agents apparently had not always the courage to follow his instructions to the letter, for I made no doubt that the order had been to take me alive or dead.
@@ -330,7 +330,7 @@ I found Felix alone, and flung myself into an armchair. “My dear chap,” I sa
 ===Chinese===
 我跟着他走时，瞥见那男仆正紧张地扯弄着裤兜里那件东西。拉姆利的爪牙看来并非总有胆量把他的吩咐贯彻到底，因为我毫不怀疑，那道命令本是要将我死的活的都拿下。
 
-我见费利克斯独自一人，便一头瘫进一张扶手椅里。「老兄，」我说，「听我一句劝，劝阁下把那个红头发男仆辞了。」
+我见费利克斯独自一人，便一头瘫进一张扶手椅里。“老兄，”我说，“听我一句劝，劝阁下把那个红头发男仆辞了。”
 
 ===Original===
 From that moment I date that sense of mastery over a situation which drives out fear. I had been living for weeks under a dark pall and suddenly the skies had lightened. I had found sanctuary. Whatever happened to me now the worst was past, for I had done my job.
@@ -340,7 +340,7 @@ Felix was looking at me curiously, for, jaded, scarlet, dishevelled, I was an od
 ===Chinese===
 正是从那一刻起，我心里生出了那种驾驭全局之感——它能把恐惧驱散。数周以来我一直活在一重阴惨的黑幕之下，忽然间云开雾散。我寻得了避难所。此刻无论我自身再遭什么，最险的关头都已过去，因为我已把该做的做完了。
 
-费利克斯好奇地打量着我，因为以我这疲惫、涨红、蓬头垢面的模样，出现在伦敦的一个下午，实在是个怪人。「你这边的事，看来进展得飞快啊，」他说。
+费利克斯好奇地打量着我，因为以我这疲惫、涨红、蓬头垢面的模样，出现在伦敦的一个下午，实在是个怪人。“你这边的事，看来进展得飞快啊，”他说。
 
 ===Original===
 “They have, but I think the march is over. I want to ask several favours. First, here is a document which sets out certain facts. I shall ring up Macgillivray at Scotland Yard and ask him to come here at 9:30 this evening. When he comes I want you to give him this and ask him to read it at once. He will know how to act on it.”
@@ -354,24 +354,24 @@ Felix nodded. “And the next?”
 “Next and last, I want a room with a door which will lock, a hot bath, and something to eat about seven. I might be permitted to taste Monsieur Alphonse’s new casserole dish.”
 
 ===Chinese===
-「是飞快，可我以为这番行军已到头了。我有几件事相求。头一件，这儿有份文书，开列着若干事实。我要给苏格兰场的麦克吉利夫雷打电话，请他今晚九点半到这儿来。他来时，我要你把这交给他，并请他立刻过目。他自然知道该据之如何行事。」
+“是飞快，可我以为这番行军已到头了。我有几件事相求。头一件，这儿有份文书，开列着若干事实。我要给苏格兰场的麦克吉利夫雷打电话，请他今晚九点半到这儿来。他来时，我要你把这交给他，并请他立刻过目。他自然知道该据之如何行事。”
 
-费利克斯点了点头。「下一件呢？」
+费利克斯点了点头。“下一件呢？”
 
-「给我一张电报纸。我要立刻发一封电报，得托个靠得住的人去发。」他递给我一张表格，我便拟了一封发给拉姆利的电报，发往奥尔巴尼公寓（the Albany），说我拟于当晚八点整登门拜访，请他接见。
+“给我一张电报纸。我要立刻发一封电报，得托个靠得住的人去发。”他递给我一张表格，我便拟了一封发给拉姆利的电报，发往奥尔巴尼公寓（the Albany），说我拟于当晚八点整登门拜访，请他接见。
 
-「还有呢？」费利克斯问。
+“还有呢？”费利克斯问。
 
-「最后一桩，也是最后一件：我要一间门能上锁的屋子，一个热水澡，还有七点钟左右的一点吃的。也许可以容我尝一尝阿尔丰斯先生那道新式砂锅。」
+“最后一桩，也是最后一件：我要一间门能上锁的屋子，一个热水澡，还有七点钟左右的一点吃的。也许可以容我尝一尝阿尔丰斯先生那道新式砂锅。”
 
 ===Original===
 I rang up Macgillivray, reminded him of his promise, and told him what awaited him at 9:30. Then I had a wash, and afterwards at my leisure gave Felix a sketch of the day’s doings. I have never felt more completely at my ease, for whatever happened I was certain that I had spoiled Lumley’s game. He would know by now that I had reached the Embassy, and that any further attempts on my life and liberty were futile. My telegram would show him that I was prepared to offer terms, and I would certainly be permitted to reach the Albany unmolested. To the meeting with my adversary I looked forward without qualms, but with the most lively interest. I had my own theories about that distinguished criminal, and I hoped to bring them to the proof.
 
 ===Chinese===
-我给麦克吉利夫雷打了电话，重提他的承诺，告诉他九点半有什么在等着他。然后我洗了一把，接着从容不迫地向费利克斯大略讲了一天的经过。我从未感到如此彻底的从容自在，因为无论事态如何，我确信自己已搅黄了拉姆利的全盘打算。他此刻必已知道我到了大使馆，再要对我不利性命和自由，都是徒劳。我的电报会让他明白，我准备跟他谈条件，而我必能毫发无伤地走到奥尔巴尼公寓。对于与这位对手的会面，我毫无惴惴之心，反倒怀着最强烈的好奇。对于这位显赫的罪犯，我自有我的一套揣度，我希望能把它们拿来验证一番。
+我给麦克吉利夫雷打了电话，重提他的承诺，告诉他九点半有什么在等着他。然后我洗了一把，接着从容不迫地向费利克斯大略讲了一天的经过。我从未感到如此彻底的从容自在，因为无论事态如何，我确信自己已搅黄了拉姆利的全盘打算。他此刻必已知道我到了大使馆，再要危害我的性命和自由，都是徒劳。我的电报会让他明白，我准备跟他谈条件，而我必能毫发无伤地走到奥尔巴尼公寓。对于与这位对手的会面，我毫无惴惴之心，反倒怀着最强烈的好奇。对于这位显赫的罪犯，我自有我的一套揣度，我希望能把它们拿来验证一番。
 
 ===Original===
 Just before seven I had a reply to my wire. Mr. Lumley said he would be delighted to see me. The telegram was directed to me at the Embassy, though I had put no address on the one I sent. Lumley of course knew all my movements. I could picture him sitting in his chair, like some Chief of Staff, receiving every few minutes the reports of his agents. All the same Napoleon had fought his Waterloo.
 
 ===Chinese===
-将到七点时，我收到了电报的回音。拉姆利先生说他很乐意见我。回电是发到大使馆给我的，可我发出的那封上并未写地址。拉姆利自然对我的每一步行踪都了如指掌。我能想象他坐在自己的椅子里，活像某位总参谋长，每隔几分钟便接获一份爪牙的报告。话虽如此，拿破仑到底是打完他的滑铁卢了。
+将到七点时，我收到了电报的回音。拉姆利先生说他很乐意见我。回电是发到大使馆给我的，可我发出的那封上并未写地址。拉姆利自然对我的每一步行踪都了如指掌。我能想象他坐在自己的椅子里，活像某位总参谋长，每隔几分钟便接获一份爪牙的报告。话虽如此，拿破仑终究还是败在他的滑铁卢。

@@ -31,7 +31,7 @@ Nevertheless he had now definitely entered the cultural world, within which were
 ===Original===
 The living relationship of Intellect and Instinct has far too long been overlooked. For Intellect is recent, and neuter, and unstable in itself, while Instinct is primordial and procreant: It is a power so vast, so fathomless, so omnipresent, that we ignore it; for it is the vast power of all time that sleeps and dreams; it is that power within whose dream we dream—even as in our practical aspect, our hard headed, cold-blooded, shrewd, calculating suspicious caution we are most obviously dreamers of turbid dreams, for we have pinned our faith to Intellect; we gaze in lethal adoration upon a reed shaken by the wind.
 ===Chinese===
-理智与本能（Instinct）之间这活的关联，被忽视得太久了。因为理智晚出、中性、自身不定；而本能太初而有化育之力：它是一种如此浩大、如此不可测度、如此无处不在的力量，以致我们对它视而不见；因为它是那个睡着并且梦着的、历一切时间而常在的浩大力量；我们正是在它的梦里做我们的梦——正如在我们的实务面相里，在我们那头脑冷静、冷血、精明、工于算计而多疑审慎的模样里，我们分明是浑浊之梦的梦者，因为我们已把信仰针在理智上了；我们怀着致命的崇拜，凝望一根随风摇动的芦苇。
+理智与本能（Instinct）之间这活的关联，被忽视得太久了。因为理智晚出、中性、自身不定；而本能太初而有化育之力：它是一种如此浩大、如此不可测度、如此无处不在的力量，以致我们对它视而不见；因为它是那个睡着并且梦着的、历一切时间而常在的浩大力量；我们正是在它的梦里做我们的梦——正如在我们的实务面相里，在我们那头脑冷静、冷血、精明、工于算计而多疑审慎的模样里，我们分明是浑浊之梦的梦者，因为我们已把信仰钉在理智上了；我们怀着致命的崇拜，凝望一根随风摇动的芦苇。
 
 ===Original===
 About this time flamboyantly arose Patrick Gilmore with his band and his World Jubilee. Then Louis discovered there had been in existence music quite other than oratorio, hymn, sentimental songs of the hoi polloi and burnt-cork minstrels, or the classic grindings of the hurdy-gurdy.
@@ -47,14 +47,10 @@ This blossoming of music exotic to all he had known hitherto, made him glad, mad
 ===Chinese===
 这丛音乐之花，于他此前所知的一切都是异域的；它令他欢喜，令他轻快，松开了他的持重，焕新了他对人生的展望。它使他满怀着一种新的美的意识；那美仿佛自由而洒脱，像池中的天鹅，像屋上的雨，像花园墙头的玫瑰，还有小树林，还有绿松色的天空；像雄壮欢腾的骏马，喊着哈！哈！——又像林间溪畔那些隐秘温存的小兽，像近旁翻卷而来的浪花，像劲风里树木的欢腾摇掷。
 
----
-
 ===Original===
 More excitement: Came the great conflagration of 9 and 10 November, 1872. Louis saw this terror from its trifling beginning—a small flame curling from the wooden cornice of a building on the north side of Summer street. There were perhaps a half dozen persons present at the time. The street was night-still. It was early. No fire engine came. Horses were sick, “epizootic” was raging. Engines must be drawn by hand. All was quiet as the small flame grew into a whorl and sparks shot upward from a glow behind; the windows became lighted from within. A few more people gathered, but no engine came. Then began a gentle purring roar. The few became a crowd but no engine came. Glass crackled and crashed, flames burst forth madly from all windows, and the lambent dark flames behind them soared high, casting multitudes of sparks and embers abroad, as they cracked and wheezed. The roof fell, the floors collapsed. A hand-drawn engine came, but too late. The front wall tottered, swayed and crumbled to the pavement, exposing to view a roaring furnace. It was too late. The city seemed doomed. With this prelude began the great historic fire. Louis followed its ravages all night long.
 ===Chinese===
 更多的兴奋事：1872 年 11 月 9 日与 10 日的大火灾来了。路易斯从它微不足道的开端便目睹了这场恐怖——一星小火苗，从萨默街（Summer Street）北侧一座建筑的木檐口里蜷曲着探出。当时在场的约莫只有五六个人。街上静得像深夜。时候还早。没有消防车来。马匹病了，「马瘟」（epizootic）正肆虐。消防车须由人力拖曳。一切都静悄悄的，只见那小火苗长成一团旋涡，后头的火光里蹿出火星；窗子从里面亮了。又聚拢了几个人，消防车还是没有来。随后响起一阵低低的呼呼轰鸣。寥寥数人变成了一群人，消防车还是没有来。玻璃噼啪炸裂，火焰从所有的窗口疯狂喷出，它们背后幽幽的暗焰高高腾起，一面噼啪、一面喘息，把成群的火星与余烬抛洒四方。屋顶塌了，楼板陷了。一辆人力拖曳的消防车来了，但为时已迟。临街的前墙晃了晃、倾侧、崩碎在人行道上，露出一座轰鸣的熔炉。太迟了。全城似乎命定难逃。这场历史性的大火便以这一段前奏开了场。路易斯追踪着它的肆虐，彻夜不休。
-
----
 
 ===Original===
 It was a magnificent but terrible pageant of wrathful fire before whose onslaught row after row of regimented buildings melted away. As far as the eye could reach all was consuming fire, and dire devastation; an inferno, terrible and wonderful to look upon. Louis went here and there; retreating as the holocaust advanced ever northward. All the city seemed doomed, but it was not. All hope seemed lost, but it was not. The end came at last; courageous, weary and worn men triumphed, after agonies of hope and despair. What a terror, what a holocaust, what ruin of men, what downfall, what instant collapses of fortune, what a heavy load to meet and bear, what a trial and a test. Yet a proud spirit, the eternal spirit of man rose to the height of the call of calamity. The city was rebuilt. For Louis it was a terrifying experience; so sudden, so overwhelming, so fatalistic, so cruel.
@@ -69,8 +65,6 @@ When the ruins cooled Louis found it difficult to locate the streets. They seeme
 He had liked military drill; he had had two years of it at “High.” He liked the exercise, the sense of order and precision, the neat evolutions and the compact team work of the many cadets. But he considered it as discipline in play. He had no thought of war other than to loathe it, as the wild dream of madmen who stood safely behind the evil. For Louis long since had begun to sense and to discern what lay behind the veil of appearances. Social strata had become visible and clear, as also that hypocrisy of caste and cant and “eminence” against which his mother, time and time again, had spoken so clearly, so vehemently in anger and contempt. Her ideal she averred was a righteous man, sound of head, clean of heart, a truthful man too natural to lie or to evade. These outbursts of his mother sank deep into the being of her son; and in looking back adown the years, he has reason justly to appraise in reverence and love a nature so transparent, so pure, so vehement, so sound, so filled with a yearning for the joy of life, so innocent-ecstatic in contemplation of beauty anywhere, as was that of the one who bore him forth, truly in fidelity, to be and to remain life of her life. Thus the curtain of memory ever lifts and falls and lifts again, on one to whom this prayer is addressed. If Louis is not his mother’s spirit in the flesh, then words fail, and memory is vain.
 ===Chinese===
 他喜欢军训；在「英语中学」他操练过两年。他喜欢那运动，那秩序感与精确感，喜欢众学员利落的队形变换与紧凑的协同。但他把它看作游戏中的操练。对于战争，他除憎恶之外别无念头——憎恶它是狂人们的狂想，而那些狂人安然躲藏在邪恶的后面。因为路易斯早已开始感觉、开始辨察表象之幕后面的东西了。社会的层次已变得分明可见，同样分明可见的，还有种姓、伪善与「名位」的虚伪——对此，他的母亲曾一次又一次，怀着愤怒与轻蔑，说得那样清楚，那样激烈。她声称她的理想是一个正直的人：头脑健全，心地干净，一个真实得撒不来谎、躲闪不来的人。母亲的这些激愤之言深深沉入了她儿子的生命；在回望来路之时，他有理由怀着敬意与爱，公正地珍视这样一种天性——如此透明，如此纯净，如此激烈，如此健全，如此满怀着对生命之欢愉的渴望，在凝望无论何处的美时都那样天真而入迷——这正是那个生下他的人的天性；她以真正的忠贞，把他生出来，让他做、并且永远做她生命中的生命。记忆之幕就这样在一个被这篇祷告所祈念的人身上，揭起又落下，落下又揭起。倘若路易斯不是他母亲血肉中的精神，那么言语无能，记忆徒然。
-
----
 
 ===Original===
 Upon his entry into Tech Louis felt a marked change in atmosphere from that of “High.” It was now an atmosphere of laissez faire, of a new sort of freedom. Tuition paid, the rest he found was up to him. There was no special regularity of hours or of attendance. He might exert himself or not as he saw fit. He might learn as much or little as he chose. There was no discipline further than this: That one was expected to conduct himself with decorum and with a reasonable degree of application. It was broadly assumed that the student was there in his own interest and would apply himself accordingly.
@@ -137,7 +131,7 @@ He made up his mind that next day he would enter the employ of said Furness & H
 
 As the smoke blew away he said: “Of course you don’t know anything and are full of damnable conceit.”
 ===Chinese===
-他拿定主意：第二天就进上述富内斯与休伊特事务所做雇员，由不得他们置喙，因为他主意已定。于是第二天他便站到弗兰克·富内斯（Frank Furness）面前，告知对方：他已前来受雇。弗兰克·富内斯是个奇特的人物。他凡事仿效英国气派做派。他穿花哨的格呢衣裳，一脸怒容，面孔上垂下来一面扇子似的奇妙红胡子，色泽之美，每一根都从头到尾精致地打着卷儿。何况他的脸皱眉瞪眼、其貌不扬，活像一条英国斗牛犬。路易斯的目光痴痴地钉在那把胡子上，听着一长串好几码长的咒骂。因为似乎在他发布完开场白之后，富内斯半是茫然、半是震怒地看着他，像看一条不知怎么从门缝里溜进来的异种狗。富内斯的第一个问题问的是路易斯的经历，路易斯的回答足够谦逊：他刚从波士顿的麻省理工学院出来。这个回答便是引爆雷管的撞针，轰然炸开了地雷，把全国的学校炸得粉碎，把诸位教授炸得缺头少肢，四散炸飞到大地上和地狱的四面八方。他说，路易斯是个傻瓜。他说路易斯是个白痴，竟把光阴虚掷在一个把人塞满锯末、变成玩偶、又变成自命不凡的道学先生、势利眼和蠢驴的地方。
+他拿定主意：第二天就进上述富内斯与休伊特事务所做雇员，由不得他们置喙，因为他主意已定。于是第二天他便站到弗兰克·富内斯（Frank Furness）面前，告知对方：他已前来受雇。弗兰克·富内斯是个奇特的人物。他凡事仿效英国做派。他穿花哨的格呢衣裳，一脸怒容，面孔上垂下来一面扇子似的奇妙红胡子，色泽之美，每一根都从头到尾精致地打着卷儿。何况他的脸皱眉瞪眼、其貌不扬，活像一条英国斗牛犬。路易斯的目光痴痴地钉在那把胡子上，听着一长串好几码长的咒骂。因为似乎在他发布完开场白之后，富内斯半是茫然、半是震怒地看着他，像看一条不知怎么从门缝里溜进来的异种狗。富内斯的第一个问题问的是路易斯的经历，路易斯的回答足够谦逊：他刚从波士顿的麻省理工学院出来。这个回答便是引爆雷管的撞针，轰然炸开了地雷，把全国的学校炸得粉碎，把诸位教授炸得缺头少肢，四散炸飞到大地上和地狱的四面八方。他说，路易斯是个傻瓜。他说路易斯是个白痴，竟把光阴虚掷在一个把人塞满锯末、变成玩偶、又变成自命不凡的道学先生、势利眼和蠢驴的地方。
 
 硝烟散去后他说：「当然咯，你什么都不懂，还满肚子该死的自负。」
 
@@ -172,8 +166,6 @@ Louis worked very hard day and night. At first he had lived with his grandpa and
 在回顾那段岁月时，路易斯·沙利文心怀感谢：他的大运气，是走进实务世界的头一步，便跨进了这样一间标准高企的事务所——在那里，才干被如此显豁地视为理所当然，气氛则是一个真正作坊的自由自在，带着行会的风味，手工技艺至上，而且全然关乎个人。他又回到了摩西·伍尔森和他的训练的那些日子。我们可以确切地说：是摩西·伍尔森把他放到那里去的。因为若没有那种富有弹性的机敏与勇气，那种摩西·伍尔森灌输给他的冷峻，路易斯定然闯不过头一次面谈中那道轻蔑的壁垒。
 
 路易斯日夜苦干。起初他同外祖父和舅舅住在西费城（West Philadelphia）。但不久他便决定搬进城去，好离事务所近些，也好多几分自由读书到深夜。星期日的消遣，是费尔芒特公园（Fair-mount Park）和沿着维萨希肯谷（Wissahickon）的崎岖小路走上一程——那样一条狭窄而美丽的荒野溪谷，路易斯从未见过，也为之心醉神驰。他爱那片幽寂，维萨希肯溪一路淙淙流过其间。荒野的陪伴使他平静。那份孤寂给他安慰与止息。一个炎热的夏天就这样过去了。
-
----
 
 ===Original===
 The offices of Furness & Hewitt occupied the entire top floor of a new, brick, four-story building at the northeast corner of Third street and Chestnut.

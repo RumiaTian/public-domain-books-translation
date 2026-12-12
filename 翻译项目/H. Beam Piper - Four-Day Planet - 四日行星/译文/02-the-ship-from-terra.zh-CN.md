@@ -106,8 +106,6 @@ Now, before anybody starts asking just who’s crazy, let me point out that this
 
 好了，趁各位还没开始问这到底是谁疯了，容我指出：这里不是特拉，不是巴尔德星（Baldur），不是托尔星（Thor），不是奥丁星（Odin），不是弗蕾亚星，也不是任何一颗讲道理的行星。这里是芬尼斯（Fenris），而在芬尼斯，日落跟许多别的事情一样，都有些古怪。
 
----
-
 ===Original===
 Fenris is the second planet of a G4 star, six hundred and fifty light-years to the Galactic southwest of the Sol System. Everything else equal, it should have been pretty much Terra type; closer to a cooler primary and getting about the same amount of radiation. At least, that’s what the book says. I was born on Fenris, and have never been off it in the seventeen years since.
 

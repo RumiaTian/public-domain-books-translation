@@ -4,7 +4,7 @@
 
 ===Chinese===
 
-> “高贵温雅的心中，对贵妇的崇慕（domnei）不因死亡而消逝。”
+> 「高贵温雅的心中，对贵妇的崇慕（domnei）不因死亡而消逝。」
 
 ===Original===
 
@@ -466,8 +466,6 @@ Still the young prelate talked rather oddly. “But,” said he, “you have an 
 
 「唔，听说那地方的老掌柜，向来是按各人的应得来款待客人的。」主教耸了耸肩，回敬道。
 
----
-
 ===Original===
 
 And Perion thought how true this was when, at the evening’s end, he was alone in his own room. His life was tolerably secure. He trusted Ahasuerus the Jew to see to it that, about dawn, one of the ship’s boats would touch at Fomor Beach near Manneville, according to their old agreement. Aboard the *Tranchemer* the Free Companions awaited their captain; and the savage land they were bound for was a thought beyond the reach of a kingdom’s lamentable curiosity concerning the whereabouts of King Helmas’ treasure. The worthless life of Perion was safe.
@@ -782,13 +780,13 @@ Then in a little while she withdrew her lips from his lips.
 
 「无须再说，」他答道。「啊，难道上帝以为，我离了你还能独活么！」
 
-「我想，他们终究会把我许给泰奥多雷特王。那可怕的老翁已然定下：唯有我的身体，才买得动他罢手，不去蹂躏波伊捷斯；而他在战阵上又比埃默里克更强。埃默里克怕他，这里的艾亚特又需要王的友谊，好升作枢机主教。于是我的亲眷们只好拿我的眼睛、嘴唇和头发去做买卖。可是在此之前，我先嫁与你，佩里翁，就在此地，在上帝的眼前；我吩咐你回到我身边来——从今往后，无论等而下之的人们如何作为，我永远是你的妻，你的仆役。」
+「我想，他们终究会把我许给泰奥多雷特王。那可怕的老翁已然定下：唯有我的身体，才买得动他罢手，不去蹂躏波伊捷斯；而他在战阵上又比埃默里克更强。埃默里克怕他，这里的艾亚尔又需要王的友谊，好升作枢机主教。于是我的亲眷们只好拿我的眼睛、嘴唇和头发去做买卖。可是在此之前，我先嫁与你，佩里翁，就在此地，在上帝的眼前；我吩咐你回到我身边来——从今往后，无论等而下之的人们如何作为，我永远是你的妻，你的仆役。」
 
 「我会回来的。」他说。
 
 过了片刻，她把自己的唇从他唇上收了回来。
 
-「替我遮住脸，艾亚特。只怕我一会儿就要落泪了。男人们不可看见佩里翁的妻子流泪。遮住我的脸吧，因为他这就走了，我不忍看他离去。」
+「替我遮住脸，艾亚尔。只怕我一会儿就要落泪了。男人们不可看见佩里翁的妻子流泪。遮住我的脸吧，因为他这就走了，我不忍看他离去。」
 
 ## Part II Melicent / 第二部分 梅莉森特
 
@@ -901,13 +899,13 @@ Young Jocelin had begged an audience of this heathen lord and had obtained it﻿
 
 她用一方蓝色布巾收拢了那批足以赎出一位教皇的祖母绿。她剪短那头不可思议的秀发，浑身上下装扮成男子，趁着随后而来的夜色掩蔽，悄然溜出了城堡。在曼讷维尔（Manneville），她寻到一艘满载刀剑甲胄、即将启程归国的威尼斯船。
 
-她受雇于这条船的船长充当仆役，自称若斯林·盖尼亚尔（Jocelin Gaignars）。只要佩里翁尚在危难之中，她便寻不出一点工夫，去害怕，去为自己正在舍弃的身家哀伤。
+她受雇于这条船的船长充当仆役，自称乔斯林·盖尼亚尔（Jocelin Gaignars）。只要佩里翁尚在危难之中，她便寻不出一点工夫，去害怕，去为自己正在舍弃的身家哀伤。
 
-就这样，年轻的若斯兰虽不乏艰辛，途中又生出些与此处无干的奇遇旁枝，终究随着时序的流转，来到一片阳光灿然而罪恶盛行的土地，佩里翁便在那里。
+就这样，年轻的乔斯林虽不乏艰辛，途中又生出些与此处无干的奇遇旁枝，终究随着时序的流转，来到一片阳光灿然而罪恶盛行的土地，佩里翁便在那里。
 
-在那里，这少年探明了佩里翁过着怎样的日子，也换来了那份以重价购得的凄楚：远远望见他境况之凄惨——佩里翁锁链加身，扛着粗大的木柴穿过纳库梅拉（Nacumera）的外院，向厨房走去。其时若斯兰已进入山地；在那儿，德米特里奥斯的巢穴嵌在一道危岩高悬的山谷口，严严实实，恰似一颗石子堵住檐槽的水管。
+在那里，这少年探明了佩里翁过着怎样的日子，也换来了那份以重价购得的凄楚：远远望见他境况之凄惨——佩里翁锁链加身，扛着粗大的木柴穿过纳库梅拉（Nacumera）的外院，向厨房走去。其时乔斯林已进入山地；在那儿，德米特里奥斯的巢穴嵌在一道危岩高悬的山谷口，严严实实，恰似一颗石子堵住檐槽的水管。
 
-年轻的若斯兰求得觐见这位异教君侯，而且一求即得——其顺利，兆头凶险，只是若斯兰自己并不知情。
+年轻的乔斯林求得觐见这位异教君侯，而且一求即得——其顺利，兆头凶险，只是乔斯林自己并不知情。
 
 ## VII How Perion Was Freed / 七 佩里翁如何获释
 
@@ -1071,8 +1069,6 @@ And now no more of Perion.
 
 至于佩里翁，此处便不再多叙。
 
----
-
 ===Original===
 
 At the same hour young Melicent, wrapped all about with a flame-coloured veil and crowned with marjoram, was led by a spruce boy toward a threshold, over which Demetrios lifted her, while many people sang in a strange tongue. And then she paid her ransom.
@@ -1122,8 +1118,6 @@ He seemed to get much joy of this mouth-filling periphrasis as sneeringly he spo
 「我一向事事盘算。哦，当然，我必须像蜘蛛那样永不停手地织网……与此同时，时光流转。我如今同你一样，也做了德米特里奥斯的仆役。我现在是他设在卡洛纳克的代理人。我买进卖出，掂算盎司，挣我的工钱。谁禁止得了？」说到这里，犹太人耸了耸肩。「总而言之，世界的光耀要你前去觐见，夫人。」
 
 他这样冷讥地提及他们共同的主人，似乎从这句满口堂皇的迂回尊号里得到了莫大的乐趣。
-
----
 
 ===Original===
 
@@ -1211,8 +1205,6 @@ Meanwhile his other wives peered from screened alcoves at these two and duly hat
 他有他的理论、他的狡黠，以及首要的对她美貌的鉴赏力，充作他的帮凶。她有她的回忆和她洁白的心。两人便这样披挂上阵，彼此决斗。
 与此同时，他的其余妻妾从遮着帷屏的内室里窥望这两人，恰如其分地恨着梅莉森特。卡利斯提翁——总督的正妻、他长子的生母——谋害梅莉森特性命，前后不下三次；而三次德米特里奥斯都应梅莉森特之恳求，饶过了这个女人。因为梅莉森特（她既爱着佩里翁）能够懂得：逼得这个达契亚（Dacian）悍妇铤而走险的，是对德米特里奥斯的爱，而非对她的恨。
 
----
-
 ===Original===
 Then one day about noon Demetrios came unheralded into Melicent’s resplendent prison. Through an aisle of painted pillars he came to her, striding with unwonted quickness, glittering as he moved. His robe this day was scarlet, the colour he chiefly affected. Gold glowed upon his forehead, gold dangled from his ears, and about his throat was a broad collar of gold and rubies. At his side was a cross-handled sword, in a scabbard of blue leather, curiously ornamented.
 “Give thanks, my wife,” Demetrios said, “that you are beautiful. For beauty was ever the spur of valour.” Then quickly, joyously, he told her of how a fleet equipped by the King of Cyprus had been despatched against the province of Demetrios, and of how among the invaders were Perion of the Forest and his Free Companions. “Ey, yes, my porter has returned. I ride instantly for the coast to greet him with appropriate welcome. I pray heaven it is no sluggard or weakling that is come out against me.”
@@ -1246,8 +1238,6 @@ He snarled, rage choking him, flung the sword at her feet and quitted her withou
 梅莉森特素来极有耐心，可是对这一类话，看来却少得出奇。「我想你是在说蠢话，大人。况且，撇开其他不谈，事情明摆着：你自己已承认佩里翁是更高明的剑客，因为不先有妖法帮衬，你便不敢与他照面。」
 「好啊，好啊！」德米特里奥斯用一种磨着牙般的低语说道，「你以为我及不上这个长腿的家伙！他若在我手里，你立刻就会改了想法。等我赤手空拳结果了他，你就得改了想法。哦，很快，你就会改想法了。」
 他怒声咆哮，怒火噎住了喉咙，把剑摔在她脚边，不辞而去。他驰出纳库梅拉三英里，才放声笑起来。他看明白了：梅莉森特至少还敬畏妖法；她正是耍弄他这暴躁的虚荣心，才把弗朗贝尔热从他手中骗了出去。她的机敏倒叫他欢喜。
-
----
 
 ===Original===
 Demetrios did not laugh when he found the Christian fleet had been ingloriously repulsed at sea by the Emir of Arsuf, and had never effected a landing. Demetrios picked a quarrel with the victorious admiral and killed the marplot in a public duel, but that was inadequate comfort.
@@ -1398,8 +1388,6 @@ Demetrios sneered, his ardours cooled. He said, “I have already told you, my g
 「你我之间谈不上爱情，大人。你买下的是我的肉身。凭上帝的旨意，我的肉身任凭你处置。」
 
 德米特里奥斯冷笑一声，热望冷却下来。他说：「我早已告诉过你，我的姑娘，能花钱买到的东西，我不稀罕。」
-
----
 
 ===Original===
 
@@ -1555,7 +1543,7 @@ Demetrios was taken as a prisoner toward the domains of King Theodoret.
 
 就这样，战争醒了过来，在德米特里奥斯的行省四境肆虐，一如浪涛拍打这片土地的沿岸，永不知疲倦。
 
-其后，杀伐几番起落，1佩里翁奇袭了德米特里奥斯的座舰，其时这位总督正在自己的凯西通（Quesiton）港中泊锚酣睡。德米特里奥斯赤手空拳迎战披坚执锐的兵士，徒手格杀了其中两人，方才被心怀叹服的佩里翁按捺下来。
+其后，杀伐几番起落，〔1〕佩里翁奇袭了德米特里奥斯的座舰，其时这位总督正在自己的凯西通（Quesiton）港中泊锚酣睡。德米特里奥斯赤手空拳迎战披坚执锐的兵士，徒手格杀了其中两人，方才被心怀叹服的佩里翁按捺下来。
 
 奉佩里翁之命，德米特里奥斯得了一柄寻常的剑，而佩里翁自己卸去了全身护身的甲胄。两人相交，如两场风暴迎面相撞；到头来，德米特里奥斯负伤倒地，人事不省。
 
@@ -1807,8 +1795,6 @@ Demetrios laughed. He said:
 「我敢向枢机大人担保，必为您备下您最乐于消受的那等接待。」
 「我正巴不得如此呢，」枢机主教回道；他也笑了。平心而论，巴蒂斯塔的那个权宜之计，他并不知道。
 
----
-
 ===Original===
 
 The cardinal remained when they had gone. Seated in a king’s chair, Ayrart de Montors meditated rather wistfully upon that old time when he, also, had loved Melicent wholeheartedly. It seemed a great while ago, made him aware of his maturity.
@@ -1997,7 +1983,7 @@ With the advantage of a quiet advent, as was quickly proven, he found no check f
 
 事实很快便证明：靠着这悄然而来的一点便宜，他先前那桩声名狼藉的出走，竟没有受到任何盘查。
 
-## XVII How a Minstrel Came / 游吟诗人如何到来
+## XVII How a Minstrel Came / 十七 游吟诗人如何到来
 
 ===Original===
 
@@ -2011,7 +1997,7 @@ Demetrios had assumed an admirable air of simplicity.
 
 ===Chinese===
 
-德米特里奥斯来到梅加里斯，佩里翁正身负镣铐，被囚在圣亚历山德罗堡（San’ Alessandro）——那时还是一座新起的建筑。对佩里翁的审讯、定罪等等事宜，前后耗去了大半个钟头，只因一名裁判官喝醉了酒，唱起情歌来，恼人地阻延了这套程序；不过到头来，事情总算得到了于世道有益的处置：德·拉福雷伯爵应予四马分尸，行刑之期定在随后的圣理查德节（St. Richard’s Day）。
+德米特里奥斯来到梅加里斯，佩里翁正身负镣铐，被囚在圣亚历山德罗堡（San’ Alessandro）——那时还是一座新起的建筑。对佩里翁的审讯、定罪等等事宜，前后耗去了大半个钟头，只因一名裁判官喝醉了酒，唱起情歌来，恼人地阻延了这套程序；不过到头来，事情总算得到了于世道有益的处置：拉福雷伯爵应予四马分尸，行刑之期定在随后的圣理查德节（St. Richard’s Day）。
 
 德米特里奥斯在一家酒馆里打探得这一消息，便买了一柄结实的锉刀、一顶猩红帽和一张鲁特琴。据闲人们告诉德米特里奥斯，要塞的典狱长安布罗焦·布拉乔利尼（Ambrogio Bracciolini）年轻时做过游吟艺人（jongleur），而游吟诗人向来是圣亚历山德罗堡受欢迎的客人。
 
@@ -2033,15 +2019,15 @@ Bracciolini said:
 
 ===Chinese===
 
-“愿上帝赐你喜乐，*爵爷*（*messire*），”他嘻嘻笑着说；“我带来了一味珍贵的香膏，包治百病，肉身的烦恼与心神的烦恼一概能愈。试问，还有什么比有一位可意的同伴更好的事呢——他会唱歌，会讲快活的故事、曲子和诙谐的野史？”
+「愿上帝赐你喜乐，*爵爷*（*messire*），」他嘻嘻笑着说；「我带来了一味珍贵的香膏，包治百病，肉身的烦恼与心神的烦恼一概能愈。试问，还有什么比有一位可意的同伴更好的事呢——他会唱歌，会讲快活的故事、曲子和诙谐的野史？」
 
-“你瞧着有几分像个傻子，”布拉乔利尼斟酌道，“不过打呼噜的未必都在睡觉。来，说说你有什么本事。”
+「你瞧着有几分像个傻子，」布拉乔利尼斟酌道，「不过打呼噜的未必都在睡觉。来，说说你有什么本事。」
 
-“我会弹鲁特琴、小提琴、弗拉若莱笛（flageolet）、竖琴、排箫和雷加尔风琴（regals），”对方答道；“还会西班牙的佩诺拉琴（penola），那是用羽管击奏的；会奥加尼斯特鲁姆琴（organistrum），那是靠一只轮子转着奏响的；会那般悦耳的晚巡号（wait）、那般醉人的雷贝克琴（rebeck）、在高处啁啾的小吉格琴（gigue），还会轰鸣如雷的大号角。”
+「我会弹鲁特琴、小提琴、弗拉若莱笛（flageolet）、竖琴、排箫和雷加尔风琴（regals），」对方答道；「还会西班牙的佩诺拉琴（penola），那是用羽管击奏的；会奥加尼斯特鲁姆琴（organistrum），那是靠一只轮子转着奏响的；会那般悦耳的晚巡号（wait）、那般醉人的雷贝克琴（rebeck）、在高处啁啾的小吉格琴（gigue），还会轰鸣如雷的大号角。」
 
 布拉乔利尼说：
 
-“这算些本事。可你会不会把刀子抛到空中，再接住而不割破手指？会不会顶着椅子找平衡、拿绳子耍戏法？会不会学鸟儿啼叫？会不会翻筋斗、拿大顶走路？哈，我料着你就不会。‘欢乐的科学’（the Gay Science）正在衰亡，年轻一辈的从业艺人把这些精微之处都荒疏了。我年轻的时候可不是这样。罢了，你进来吧。”
+「这算些本事。可你会不会把刀子抛到空中，再接住而不割破手指？会不会顶着椅子找平衡、拿绳子耍戏法？会不会学鸟儿啼叫？会不会翻筋斗、拿大顶走路？哈，我料着你就不会。『欢乐的科学』（the Gay Science）正在衰亡，年轻一辈的从业艺人把这些精微之处都荒疏了。我年轻的时候可不是这样。罢了，你进来吧。」
 
 ===Original===
 
@@ -2061,15 +2047,15 @@ Bracciolini said, idly:
 
 于是，夜幕降临时，德米特里奥斯和布拉乔利尼舒舒服服地对坐，唱起爱情、欢乐与刀兵。炉火烧得明亮，地板上严严实实铺满了色彩鲜丽的地席。桌上备着红白两色的葡萄酒。
 
-不多时，两人转而唱起内容更欠庄重的坎佐歌（canzon）来。德米特里奥斯唱了杜齐（Douzi）与伊什塔尔（Ishtar）的情爱，那狱吏听了觉得非同小可。他这么说了，还画了个十字。“老兄，老兄，你必定是到地狱的正中央钓过鱼，才捞得起这等秽物。”
+不多时，两人转而唱起内容更欠庄重的坎佐歌（canzon）来。德米特里奥斯唱了杜齐（Douzi）与伊什塔尔（Ishtar）的情爱，那狱吏听了觉得非同小可。他这么说了，还画了个十字。「老兄，老兄，你必定是到地狱的正中央钓过鱼，才捞得起这等秽物。」
 
-“那支歌我是在纳库梅拉（Nacumera）学的，”德米特里奥斯说，“当年我和德·拉福雷爵爷一同被囚在那儿。那是他顶心爱的一支歌。”
+「那支歌我是在纳库梅拉（Nacumera）学的，」德米特里奥斯说，「当年我和德·拉福雷爵爷一同被囚在那儿。那是他顶心爱的一支歌。」
 
-“哦？”布拉乔利尼说。他死死地盯着德米特里奥斯，噘起嘴唇，仿佛要吹口哨。那狱吏远远嗅出了一桩贿赂的气味，可德米特里奥斯的脸上只是一派茫然的欢快。
+「哦？」布拉乔利尼说。他死死地盯着德米特里奥斯，噘起嘴唇，仿佛要吹口哨。那狱吏远远嗅出了一桩贿赂的气味，可德米特里奥斯的脸上只是一派茫然的欢快。
 
 布拉乔利尼懒洋洋地说：
 
-“这么说，你在他手底下当过差？我记得他是被异教徒掳去的。据说是一个女人把他赎了回来。”
+「这么说，你在他手底下当过差？我记得他是被异教徒掳去的。据说是一个女人把他赎了回来。」
 
 ===Original===
 
@@ -2089,11 +2075,11 @@ Bracciolini’s careful epilogue was that the proconsul had acted foolishly in n
 
 布拉乔利尼斟酌再三的结语是：总督（proconsul）当时不曾把那些祖母绿留在手里，实在是行事愚蠢。
 
-“他把一件武器递到了仇家手里，”布拉乔利尼说，便等着下文。
+「他把一件武器递到了仇家手里，」布拉乔利尼说，便等着下文。
 
-“哦，可那件武器从未用过。佩里翁爵爷随即就觅得了差事，在贝尔纳王（Bernart）麾下效命，这您总还记得。因此佩里翁爵爷把那些祖母绿藏了起来，以备不时之需——照他对我说的是，埋在萨纳扎罗（Sannazaro）的一棵橡树底下。我猜它们如今还躺在那儿呢。”
+「哦，可那件武器从未用过。佩里翁爵爷随即就觅得了差事，在贝尔纳王（Bernart）麾下效命，这您总还记得。因此佩里翁爵爷把那些祖母绿藏了起来，以备不时之需——照他对我说的是，埋在萨纳扎罗（Sannazaro）的一棵橡树底下。我猜它们如今还躺在那儿呢。」
 
-“哼！”布拉乔利尼应了一声。他沉默了片刻。德米特里奥斯坐在那里调着琴弦，眼睛不朝他看。
+「哼！」布拉乔利尼应了一声。他沉默了片刻。德米特里奥斯坐在那里调着琴弦，眼睛不朝他看。
 
 ===Original===
 
@@ -2111,17 +2097,17 @@ Presently Bracciolini returned in full armour, a naked sword in his hand.
 
 ===Chinese===
 
-布拉乔利尼说：“照你说，一共有十八颗？还都是上好的石头？”
+布拉乔利尼说：「照你说，一共有十八颗？还都是上好的石头？」
 
-“咦？——哦，您是说祖母绿？是啊，颗颗毫无瑕疵，*爵爷*（*messire*）。最小的一颗也比知更鸟的蛋还大。不过我倒想起我们在纳库梅拉学过的另一支歌——”
+「咦？——哦，您是说祖母绿？是啊，颗颗毫无瑕疵，*爵爷*（*messire*）。最小的一颗也比知更鸟的蛋还大。不过我倒想起我们在纳库梅拉学过的另一支歌——」
 
-德米特里奥斯唱起卢基乌斯（Lucius）与福提斯（Fotis）的情爱。布拉乔利尼心不在焉地咕哝了一声“好极了”，含混念叨了几句职守在身之类的话，便离开了房间。德米特里奥斯听见他在外面锁上了门，木然等着。
+德米特里奥斯唱起卢基乌斯（Lucius）与福提斯（Fotis）的情爱。布拉乔利尼心不在焉地咕哝了一声「好极了」，含混念叨了几句职守在身之类的话，便离开了房间。德米特里奥斯听见他在外面锁上了门，木然等着。
 
 不多时，布拉乔利尼全副甲胄地回来了，手里提着一柄出鞘的剑。
 
-“喂，我的伙计，”——他的嗓音像锉刀般刺耳——“我认为你是个无赖。我认为你在图谋让那个恶名昭彰的德·拉福雷伯爵越狱。我认为你正试图贿赂我，好让我对他的逃脱睁一只眼闭一只眼。这种事我一件也不会干，因为第一，那将是对我职守之誓的可憎践踏；第二，那会叫我落个被绞死的下场。”
+「喂，我的伙计，」——他的嗓音像锉刀般刺耳——「我认为你是个无赖。我认为你在图谋让那个恶名昭彰的拉福雷伯爵越狱。我认为你正试图贿赂我，好让我对他的逃脱睁一只眼闭一只眼。这种事我一件也不会干，因为第一，那将是对我职守之誓的可憎践踏；第二，那会叫我落个被绞死的下场。」
 
-“*爵爷*（*messire*），我向您起誓——！”德米特里奥斯喊道，那份惶乱装得惟妙惟肖。
+「*爵爷*（*messire*），我向您起誓——！」德米特里奥斯喊道，那份惶乱装得惟妙惟肖。
 
 ===Original===
 
@@ -2137,15 +2123,15 @@ Presently Bracciolini returned in full armour, a naked sword in his hand.
 
 ===Chinese===
 
-“此外，我还认为你从头到尾都在对我撒谎。我不信你曾见过这位德·拉福雷伯爵。我更断然不信你是这位德·拉福雷伯爵的朋友，因为倘真如此，你绝不会疯到亲口承认。单凭这一句话，就够把你绞死两回。总而言之，我唯一能确定的是：你脑子出了毛病。”
+「此外，我还认为你从头到尾都在对我撒谎。我不信你曾见过这位拉福雷伯爵。我更断然不信你是这位拉福雷伯爵的朋友，因为倘真如此，你绝不会疯到亲口承认。单凭这一句话，就够把你绞死两回。总而言之，我唯一能确定的是：你脑子出了毛病。」
 
-“人家说我叫月亮摄了魂，”德米特里奥斯答道；“不过我要告诉您一个秘密。月亮之外另有一种智慧，正因有它，星辰才这般欢欣、这般可敬。”
+「人家说我叫月亮摄了魂，」德米特里奥斯答道；「不过我要告诉您一个秘密。月亮之外另有一种智慧，正因有它，星辰才这般欢欣、这般可敬。」
 
-“依我看，这是胡言乱语，”狱吏评了一句；接着又说道：“现在我要带你去与德·拉福雷爵爷当面对质。倘若你的故事查明是假，那你可就要倒大霉了。”
+「依我看，这是胡言乱语，」狱吏评了一句；接着又说道：「现在我要带你去与德·拉福雷爵爷当面对质。倘若你的故事查明是假，那你可就要倒大霉了。」
 
-“这是个真实的故事。只是，明智的人总要关上门，不让那永远讲真话的人进来。”
+「这是个真实的故事。只是，明智的人总要关上门，不让那永远讲真话的人进来。」
 
-“这些感想文不对题，”布拉乔利尼表示，随即继续申说他的道理：“果真如此，德·拉福雷爵爷见你如此忠义——世上其余的人个个弃他而去，唯独你来寻他——无疑会深受感动。你可记得，也正是这份忠义深深打动了我，我才准你同旧主一见。德·拉福雷爵爷自然会想到：一个人一旦被撕成四块，祖母绿对他便再没有多大用处。我再说一遍，他会被感动的。激于情动也好，出于感激也好，哪怕单凭一点体面，他也会向你吐露那十八颗宝石——颗颗完美无瑕——藏在何处。倘若他这份合宜而可嘉的情感表露得不够充分，我坦白告诉你，那你可就要倒大霉了。好了，走吧！”
+「这些感想文不对题，」布拉乔利尼表示，随即继续申说他的道理：「果真如此，德·拉福雷爵爷见你如此忠义——世上其余的人个个弃他而去，唯独你来寻他——无疑会深受感动。你可记得，也正是这份忠义深深打动了我，我才准你同旧主一见。德·拉福雷爵爷自然会想到：一个人一旦被撕成四块，祖母绿对他便再没有多大用处。我再说一遍，他会被感动的。激于情动也好，出于感激也好，哪怕单凭一点体面，他也会向你吐露那十八颗宝石——颗颗完美无瑕——藏在何处。倘若他这份合宜而可嘉的情感表露得不够充分，我坦白告诉你，那你可就要倒大霉了。好了，走吧！」
 
 ===Original===
 
@@ -2514,8 +2500,6 @@ And Melicent turned away, hiding her eyes. She was obscurely conscious that a wa
 
 梅莉森特转过身去，掩住了双眼。她隐隐意识到一场恣意的屠戮正在进行，打击声与呻吟声恍如从极远处传来，而她向圣母祈求，求她救自己脱离这污秽之地。
 
----
-
 ===Original===
 
 Then a hand fell upon Melicent’s shoulder, rousing her. It was Demetrios. He breathed quickly, but his voice was gentle.
@@ -2672,7 +2656,7 @@ She spoke his name some three times, sobbing. It was in her mind even then how s
 
 她呜咽着，把他的名字唤了约莫三遍。即便在那时，她心里也想着：自己竟会为德米特里奥斯悲伤，这回事是何等奇怪。
 
-「哦，梅莉森特，」他粗声厉气地说，「让我们把谎话了结了吧！那位送我上死路的法兰克统帅，正是佩里翁·德·拉福雷（Perion de la Forêt）。自从你那点儿微末的绿宝石替他置办起第一副武备，他在你我之间的这场决斗里，从没有过一步踌躇。——哦，是的，我撒过谎。我一向指望这个人做出我在他的位置上会做的事。我指望了个空。许多漫长而血战的年头里，这个俊美的疯子攻打纳库梅拉（Nacumera），从不知疲倦。后来，那水妖之女——布兰布卢瓦（Brunbelois）那个奇特而任性的女子——又企图将他罗入网中。那也是枉然。她败了，我的探子来报——连梅吕西娜夫人（Dame Mélusine）也败了；干这等营生，她此前还从未失过手。」
+「哦，梅莉森特，」他粗声厉气地说，「让我们把谎话了结了吧！那位送我上死路的法兰克统帅，正是佩里翁·德·拉福雷（Perion de la Forêt）。自从你那点儿微末的祖母绿替他置办起第一副武备，他在你我之间的这场决斗里，从没有过一步踌躇。——哦，是的，我撒过谎。我一向指望这个人做出我在他的位置上会做的事。我指望了个空。许多漫长而血战的年头里，这个俊美的疯子攻打纳库梅拉（Nacumera），从不知疲倦。后来，那水妖之女——布兰布卢瓦（Brunbelois）那个奇特而任性的女子——又企图将他罗入网中。那也是枉然。她败了，我的探子来报——连梅吕西娜夫人（Dame Mélusine）也败了；干这等营生，她此前还从未失过手。」
 
 ===Original===
 
@@ -2757,8 +2741,6 @@ She gave him both﻿—she who was prodigal of charity. Orestes came, with Ahasu
 「梅莉森特，或许等我死了，等德米特里奥斯除了一座坟茔之外什么都不剩的时候，你会明白：即使在恨你的时候，我也爱着你身上那点神性。到那时，因为你是个女人，你会把你的爱人的脸捧在你的两手之间——你从未这样捧过我的脸，梅莉森特——你会欢欢喜喜地把我的愚行讲给他听；然而也因为你是个女人，你随后会叹一口气，不会不肯给我怜悯与宽赦。」
 
 两样她都给了他——她本就是个在慈悲上挥霍无度的人。俄瑞斯忒斯来了，亚哈随鲁跟在他脚跟后面；德米特里奥斯打发梅莉森特进女眷园（Women's Garden）去，好让父子二人说话。她在那园中依着总督的吩咐等了半个钟头——这是她最后一次服从他。想来真是奇怪。
-
----
 
 ===Original===
 
@@ -3425,8 +3407,6 @@ Below her men were fighting. To the farther end of the court Orestes sprawled up
 
 露台之下，人们在厮杀。庭院远端，俄瑞斯忒斯摊仰在红黄相间的石板上——此刻大半已是红色——他身上高高耸立着林中佩里翁。得胜者方才驻了足，正俯在那张长榻上拭净佩剑——当初梅莉森特初见总督时，德米特里奥斯坐的正是这一张；佩里翁转身纳剑入鞘的当口，望见了自己全部梦境中那位亲爱而熟稔的居客。一盏小小的灯，在她手里燃得十分平稳。
 
----
-
 ===Original===
 
 “O Melicent,” said Perion, with a great voice, “my task is done. Come now to me.”
@@ -3462,8 +3442,6 @@ Then Perion perceived that love may be a power so august as to bedwarf considera
 他找到的却是一个女人，依然怀有摄人心魄的美貌。哦，是的，毋庸置疑：可这个女人于他是一个陌生人——此刻他怀着一种奇异的病楚之感，才认清了这一点。于是，寻访梅莉森特的旅程，便这样到了尽头。他们的爱情曾嘲弄时间与命运。而在佩里翁看来，时间与命运报复这份狂妄的办法，是把这两个叛儿讥诮地各自变作了另一个人。因为这已不是他在遥远的红瓦波伊捷斯所爱的那个少女；这也不是十分钟前他还为之苦战的那个少女：而他——佩里翁生平第一次省悟到——也已经不是、且永远不再可能是那个少女曾嘱他回到她身边去的佩里翁了。正如要唤回那个爱上梅吕西娜的佩里翁，也是一般容易。……
 
 于是佩里翁省悟到：爱可以是一种如此威严的力量，以至于受它拨弄的男人和女人，都显得渺不足道。他看出这是合理的。我无法为这一知见申辩。我甚至说不出，佩里翁当时觉察到的，究竟是何等重大的一个秘密。许多人都见过日出，可这每日奇迹中的宁谧、敬畏与甘美，它所焕发的那股浩然的确信——确信观者既无能为力，又深蒙眷爱——却又不尽然关乎天光的色调。佩里翁的际遇也是如此。他知道了他无法解释的东西。他尝到了从未有人用言语道出的欢欣与惶恐。一道帷幕曾短暂掀起；佩里翁所熟识的这个世界，在那短促的一瞬里，竟显出原是绘在那帷幕上的一幅画。
-
----
 
 ===Original===
 
@@ -3600,8 +3578,6 @@ Nicolas de Caen, himself the servitor *par amours* of Isabella of Burgundy, has 
 ===Chinese===
 「不然，那愚行——随你怎么称呼它，随地狱永远怎么称呼它——既是宇宙的谜语，也是宇宙的主咒。」老王答道。……
 
----
-
 ===Original===
 And Nicolas wholeheartedly believed that this was true. We do not believe this, quite, but it may be that we are none the happier for our dubiety.
 Explicit
@@ -3628,7 +3604,7 @@ Explicit
 
 1. ***Les Amants de Melicent**（《梅莉森特的恋人们》）, Traduction moderne, annotée et procedée d’un notice historique sur Nicolas de Caen, par l’Abbé. * * * A Paris. Pour Iaques Keruer aux deux Cochetz, Rue S. Iaques, M.D. XLVI. Avec Privilège du Roy.* 1788 年那个略有删节的重印本，一度被认为是最早以法文印行的版本，直至 1917 年这册孤本被发现。
 
-2. **Armageddon**（《哈米吉多顿》）; or the Great Day of the Lord’s Judgement: a *Parcenesis* to Prince Henry﻿—**Melicent**; an heroicke poeme intended, drawne from French bookes, the First Booke, by Sir William Allonby. London. Printed for Nathaniel Butler, dwelling at the Pied Bull, at Saint Austen’s Gate. 1626.
+2. **Armageddon**; or the Great Day of the Lord’s Judgement: a *Parcenesis* to Prince Henry—**Melicent**; an heroicke poeme intended, drawne from French bookes, the First Booke（《哈米吉多顿，或主审判之大日：致亨利亲王劝诫诗——梅莉森特：采自法文古籍之拟作英雄诗第一卷》），威廉·阿隆比爵士（Sir William Allonby）著。伦敦，圣奥斯汀门花斑公牛店纳撒尼尔·巴特勒（Nathaniel Butler）印行，1626年。
 
 3. ***Perion und Melicent**（《佩里翁与梅莉森特》）, zum erstenmale aus dem Franzôsischen ins Deutsche ubersetzt, von J. H. G. Lowe. Stuttgart und Tübingen, 1823.*
 
@@ -3652,13 +3628,13 @@ Explicit
 
 6. ***Prindsesses Melicent**（《梅莉森特公主》）, oversat af **Le Roman de Lusignan**（《吕西尼昂罗曼史》）, og udgivna paa Dansk vid R. Knôs.* Copenhagen, 1840.
 
-7. **Antiquae Fabulae et Comediae**（《古代寓言与喜剧》）, edid. G. Rask. Göttingen, 1852. Vol. II, p. 61 et seq. “**De Fide Melicentis**（《论梅莉森特的忠贞》）”﻿——此篇为这部罗曼史的一个节本。
+7. **Antiquae Fabulae et Comediae**（《古代寓言与喜剧》）, edid. G. Rask. Göttingen, 1852. Vol. II, p. 61 et seq. 「**De Fide Melicentis**（《论梅莉森特的忠贞》）」﻿——此篇为这部罗曼史的一个节本。
 
 8. ***Perion en Melicent**（《佩里翁与梅莉森特》）, voor de Nederlandsche Jeugduiitgegeven door J. M. L. Wolters.* Groningen, 1862.
 
-9. ***Nouvelles Françoises en prose du XIVe et de XVe siècle**（《十四与十五世纪法语散文故事集》）, Les textes anciens, édités et annotés par MM. Armin et Moland.* Lyons, 1880. Vol. IV, p. 89 et seq., “**Le Roman de la Belle Melicent**（《美丽的梅莉森特罗曼史》）”﻿——此篇为该故事的一个大幅节缩本。
+9. ***Nouvelles Françoises en prose du XIVe et de XVe siècle**（《十四与十五世纪法语散文故事集》）, Les textes anciens, édités et annotés par MM. Armin et Moland.* Lyons, 1880. Vol. IV, p. 89 et seq., 「**Le Roman de la Belle Melicent**（《美丽的梅莉森特罗曼史》）」﻿——此篇为该故事的一个大幅节缩本。
 
-10. **The Soul of Melicent**（《梅莉森特之魂》）, by James Branch Cabell. 彩色插图由霍华德·派尔（Howard Pyle）绘制。 New York, 1913. 当然，这一译本作于 1546 年版本被发现之前，因而未能得益于那一版本中相较于 1788 年节本的种种有趣异文。
+10. **The Soul of Melicent**（《梅莉森特之魂》），詹姆斯·布兰奇·卡贝尔著。彩色插图由霍华德·派尔（Howard Pyle）绘制。纽约，1913年。 当然，这一译本作于 1546 年版本被发现之前，因而未能得益于那一版本中相较于 1788 年节本的种种有趣异文。
 
 ===Original===
 

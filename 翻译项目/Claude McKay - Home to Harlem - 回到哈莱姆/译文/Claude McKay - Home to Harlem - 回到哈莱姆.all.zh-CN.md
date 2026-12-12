@@ -37,11 +37,12 @@ But Jake smiled and shook his head in a noncommittal way. He knew that if he was
 “Nip me all you wanta, Mister Louse,” said Jake. “Roll on, Mister Ship, and stinks all the way as you rolls. Jest take me ’long to Harlem is all I pray. I’m crazy to see again the brown-skin chippies ’long Lenox Avenue. Oh boy!”
 
 ===Chinese===
-有个水手恭维杰克：“你跟我们这些哥们儿一个样。你可不像那些叽里咕噜的脏苦力。”
+
+有个水手恭维杰克：「你跟我们这些哥们儿一个样。你可不像那些叽里咕噜的脏苦力。」
 
 杰克只是笑笑，摇摇头，不置可否。他心里有数：要是他真跟白人水手一个样，上船签的活就该是甲板水手，轮不到当司炉。再说这条又脏又旧的破船，他压根没放在心上。它载着他回家——他图的就这一样。班他照样好好值着：烧四个钟头火，歇八个钟头。觉却睡不安生。司炉们的铺位生满了虱子，馊饭味混着厕所臊气，熏得人发昏。杰克试着把那地方收拾干净，可根本办不到。看样子，阿拉伯人认定睡觉的地方顺带当当垃圾桶，也未尝不可。
 
-“虱子先生，你爱咬就咬个够，”杰克说，“滚吧，轮船先生，一路滚一路臭，随你的便。我就求老天爷一件事：把我捎回哈莱姆。勒诺克斯大道上那些棕肤小妞，我想得快疯了。好家伙！”
+「虱子先生，你爱咬就咬个够，」杰克说，「滚吧，轮船先生，一路滚一路臭，随你的便。我就求老天爷一件事：把我捎回哈莱姆。勒诺克斯大道上那些棕肤小妞，我想得快疯了。好家伙！」
 
 ===Original===
 Jake was tall, brawny, and black. When America declared war upon Germany in 1917 he was a longshoreman. He was working on a Brooklyn pier, with a score of men under him. He was a little boss and a very good friend of his big boss, who was Irish. Jake thought he would like to have a crack at the Germans. … And he enlisted.
@@ -53,9 +54,10 @@ Jake was disappointed. He had enlisted to fight. For what else had he been stick
 Jake obtained leave. He put on civilian clothes and lit out for Havre. He liquored himself up and hung round a low-down café in Havre for a week.
 
 ===Chinese===
+
 杰克个头高大，筋骨结实，皮肤乌黑。1917 年美国对德宣战的时候，他是个码头装卸工，在布鲁克林的一座码头上干活，手底下管着二十来号人。他算个小工头，跟大老板——一个爱尔兰人——交情很铁。杰克寻思，跟德国人较量较量应该挺带劲。……于是他应征入伍了。
 
-入冬，他随一支乐呵呵的“巧克力”连队乘船开赴布雷斯特（Brest）。杰克有他自己的白日梦：跃出战壕，扑向敌阵。可他们连被扣在了布雷斯特。杰克扛木头——板材、厚板、柱子、椽子——供给成百上千座棚屋：那些棚屋环着布雷斯特城盖起来，又沿着布雷斯特到圣皮埃尔（Saint-Pierre）之间的海岸一路铺开，好安顿美国兵。
+入冬，他随一支乐呵呵的「巧克力」连队乘船开赴布雷斯特（Brest）。杰克有他自己的白日梦：跃出战壕，扑向敌阵。可他们连被扣在了布雷斯特。杰克扛木头——板材、厚板、柱子、椽子——供给成百上千座棚屋：那些棚屋环着布雷斯特城盖起来，又沿着布雷斯特到圣皮埃尔（Saint-Pierre）之间的海岸一路铺开，好安顿美国兵。
 
 杰克大失所望。他当兵是为了打仗。不然他干吗往草扎的假人肚子上捅刺刀，端着枪直奔靶心一枪枪地练？扛扛木板，再在巴尔·缪塞特舞场（Bal Musette）跟白人战友吵嘴动手，这算不上什么冒险。
 
@@ -69,11 +71,12 @@ Jake thought how strange it was to hear the Englishman say “darky” without b
 “Sure Ise having a good time, all right,” said Jake. He was making a cigarette and growling cusses at French tobacco. “But Ise got to get a move on ’fore very long.”
 
 ===Chinese===
-一天，一个从海峡单桅船上来的英国水手凑上来搭讪。“黑小子，”他说，“你在这儿过得挺滋润啊。”
 
-杰克心想，怪就怪在，听英国人喊“黑小子”，他竟没觉得冒犯。搁在家乡，他早就憋着一肚子火要干架了。在那边，他宁可听“黑鬼”，也不愿听“黑小子”，因为他知道，美国佬说“黑鬼”，指的是对黑人的仇恨；说“黑小子”，指的却是善意的轻蔑。他宁可受白人的仇恨，也不要他们善意的轻蔑。仇恨叫他变得强悍好斗；善意的轻蔑却叫他气得可笑，哪怕自己一百个不情愿，火气还是压不住地往上冒。
+一天，一个从海峡单桅船上来的英国水手凑上来搭讪。「黑小子，」他说，「你在这儿过得挺滋润啊。」
 
-“可不是嘛，滋润着呢，”杰克说。他正卷着烟卷，嘟嘟囔囔骂法国烟草不是玩意儿。“可要不了多久，我就得挪窝了。”
+杰克心想，怪就怪在，听英国人喊「黑小子」，他竟没觉得冒犯。搁在家乡，他早就憋着一肚子火要干架了。在那边，他宁可听「黑鬼」，也不愿听「黑小子」，因为他知道，美国佬说「黑鬼」，指的是对黑人的仇恨；说「黑小子」，指的却是善意的轻蔑。他宁可受白人的仇恨，也不要他们善意的轻蔑。仇恨叫他变得强悍好斗；善意的轻蔑却叫他气得可笑，哪怕自己一百个不情愿，火气还是压不住地往上冒。
+
+「可不是嘛，滋润着呢，」杰克说。他正卷着烟卷，嘟嘟囔囔骂法国烟草不是玩意儿。「可要不了多久，我就得挪窝了。」
 
 ===Original===
 “Where to?” his new companion asked.
@@ -89,17 +92,18 @@ Jake thought how strange it was to hear the Englishman say “darky” without b
 “Nope, Buddy,” said Jake. “France is the only country I’ve struck yet this side the water.”
 
 ===Chinese===
-“挪哪儿去？”新交的朋友问。
 
-“哪儿都成，兄弟。有新鲜事儿，我啥时候都来劲。”杰克放话说。
+「挪哪儿去？」新交的朋友问。
 
-“在勒阿弗尔待老久了？”
+「哪儿都成，兄弟。有新鲜事儿，我啥时候都来劲。」杰克放话说。
 
-“个把礼拜吧，”杰克说。“我在这边照管骡子。横渡这汪大洋走了整整二十天，真他妈倒霉。船一到地方，打个转就跑，把我一个人撂在后头。你说气人不气人，兄弟？”
+「在勒阿弗尔待老久了？」
 
-“运气是够呛，”对方答道。“到过伦敦没有？”
+「个把礼拜吧，」杰克说。「我在这边照管骡子。横渡这汪大洋走了整整二十天，真他妈倒霉。船一到地方，打个转就跑，把我一个人撂在后头。你说气人不气人，兄弟？」
 
-“没有，兄弟，”杰克说。“隔水这边的地界，我到过的就法兰西一个国家。”
+「运气是够呛，」对方答道。「到过伦敦没有？」
+
+「没有，兄弟，」杰克说。「隔水这边的地界，我到过的就法兰西一个国家。」
 
 ===Original===
 The Englishman told Jake that there was a sailor wanted on his tug.
@@ -113,11 +117,12 @@ The Armistice found him there. On New Year’s Eve, 1919, Jake went to a monster
 The Armistice had brought many more black men to the East End of London. Hundreds of them. Some of them found work. Some did not. Many were getting a little pension from the government. The price of sex went up in the East End, and the dignity of it also. And that summer Jake saw a big battle staged between the colored and white men of London’s East End. Fisticuffs, razor and knife and gun play. For three days his woman would not let him out-of-doors. And when it was all over he was seized with the awful fever of lonesomeness. He felt all alone in the world. He wanted to run away from the kindheartedness of his lady of the East End.
 
 ===Chinese===
+
 英国人告诉杰克，他那条拖船上正缺一名水手。
 
-“打从开战以来，我们的人手就没凑齐过。”他说。
+「打从开战以来，我们的人手就没凑齐过。」他说。
 
-杰克渡过海峡去了伦敦。他在那儿当码头工，活计多的是。他喜欢西印度码头（West India Docks），喜欢莱姆豪斯（Limehouse）。酒馆里，人们亲热地伸手跟他相握，喊他“黑小子”。他挺喜欢他们这么喊。他交了朋友，找到了女人，在东区（East End）过得挺快活。
+杰克渡过海峡去了伦敦。他在那儿当码头工，活计多的是。他喜欢西印度码头（West India Docks），喜欢莱姆豪斯（Limehouse）。酒馆里，人们亲热地伸手跟他相握，喊他「黑小子」。他挺喜欢他们这么喊。他交了朋友，找到了女人，在东区（East End）过得挺快活。
 
 停战的消息传来时，他还在那儿。1919 年除夕夜，杰克带着他的女人，约上码头工弟兄们和他们的女人，去迈尔恩德路（Mile End Road）参加一场盛大的舞会。
 
@@ -133,13 +138,14 @@ It was two years since he had left Harlem. Fifth Avenue, Lenox Avenue, and 135th
 “Oh, them legs!” Jake thought. “Them tantalizing brown legs! … Barron’s Cabaret! … Leroy’s Cabaret! … Oh, boy!”
 
 ===Chinese===
-“我当初干吗要当兵，跑到这儿来？”他问自己。“干吗要把自己搅和进白人的战争？这仗压根从来就不关黑人的事。黑鬼啊黑鬼，怎么总这么傻，老觉得自己跟白人的买卖沾得上边。”
+
+「我当初干吗要当兵，跑到这儿来？」他问自己。「干吗要把自己搅和进白人的战争？这仗压根从来就不关黑人的事。黑鬼啊黑鬼，怎么总这么傻，老觉得自己跟白人的买卖沾得上边。」
 
 如今杰克的女人怎么做也讨不了他的欢心。她拼命想钻进他的心思里去，跟他分担。可对杰克来说，这女人如今不过是另一个种族的生灵——另一个世界的生灵。他日夜闷着头想心事。
 
 他离开哈莱姆已经两年了。第五大道、勒诺克斯大道、第 135 街，连同街上那些巧克力色、胡桃木色的姑娘们，都在声声唤他。
 
-“唉，那些腿！”杰克想。“那些撩人的棕色大腿！……巴伦夜总会！……勒罗伊夜总会！……好家伙！”
+「唉，那些腿！」杰克想。「那些撩人的棕色大腿！……巴伦夜总会！……勒罗伊夜总会！……好家伙！」
 
 ===Original===
 Brown girls rouged and painted like dark pansies. Brown flesh draped in soft colorful clothes. Brown lips full and pouted for sweet kissing. Brown breasts throbbing with love.
@@ -149,11 +155,12 @@ Brown girls rouged and painted like dark pansies. Brown flesh draped in soft col
 “Take me home to Harlem, Mister Ship! Take me home to the brown gals waiting for the brown boys that done show their mettle over there. Take me home, Mister Ship. Put your beak right into that water and jest move along.” …
 
 ===Chinese===
+
 棕肤姑娘们搽红抹粉，活像一朵朵深色的三色堇。棕色的肌肤裹在柔软的彩衣里。棕色的嘴唇丰润微噘，专等甜蜜的亲吻。棕色的胸脯为爱情突突跳动。
 
-“哈莱姆才对我胃口！”杰克嚷道。“我真是疯了，还当在这边过得挺美。那阵子压根不是我。我就像个天天被毒品顶上头的人。就是这么档子事。好家伙！哈莱姆才对我胃口！
+「哈莱姆才对我胃口！」杰克嚷道。「我真是疯了，还当在这边过得挺美。那阵子压根不是我。我就像个天天被毒品顶上头的人。就是这么档子事。好家伙！哈莱姆才对我胃口！
 
-“载我回哈莱姆的家去吧，轮船先生！载我回到那些棕肤姑娘身边——她们正等着在那边露过身手的棕皮小子们呢。带我回家吧，轮船先生。把你的尖嘴一头扎进水里，只管一个劲儿往前拱。”……
+『载我回哈莱姆的家去吧，轮船先生！载我回到那些棕肤姑娘身边——她们正等着在那边露过身手的棕皮小子们呢。带我回家吧，轮船先生。把你的尖嘴一头扎进水里，只管一个劲儿往前拱。」……
 
 ## II Arrival / II 抵达
 
@@ -344,11 +351,13 @@ Jake went rolling along Fifth Avenue. He crossed over to Lenox Avenue and went i
 
 “Iszh you? Counta what?”
 ===Chinese===
-“老天爷放火球啦！你瞧瞧！看我这份运气！”杰克一脚刹住……又往前走……又站住……转身往回走……又收住了自己。“这会儿先别忙着回去。千万别叫女人觉得你为她疯得没了魂。可她实在是件顶甜的小货色。……今晚还要跟她再会。……一把好运气，直接从天上打下来的。哦，好小子！哈莱姆（Harlem）是我的了！”
 
-杰克一路悠悠荡荡走上第五大道（Fifth Avenue），又拐到勒诺克斯大道（Lenox Avenue），进了「老杜克」酒馆（Uncle Doc’s）——他的提包还寄放在那儿。他要了一杯苏格兰威士忌。“苏打水瓶递给我，杜克老板。纯喝我不来了。”
+「老天爷放火球啦！你瞧瞧！看我这份运气！」杰克一脚刹住……又往前走……又站住……转身往回走……又收住了自己。「这会儿先别忙着回去。千万别叫女人觉得你为她疯得没了魂。可她实在是件顶甜的小货色。……今晚还要跟她再会。……一把好运气，直接从天上打下来的。哦，好小子！哈莱姆（Harlem）是我的了！」
 
-“是嘛？图个啥呀？”
+杰克一路悠悠荡荡走上第五大道（Fifth Avenue），又拐到勒诺克斯大道（Lenox Avenue），进了「老杜克」酒馆（Uncle Doc』s）——他的提包还寄放在那儿。他要了一杯苏格兰威士忌。「苏打水瓶递给我，杜克老板。纯喝我不来了。」
+
+「是嘛？图个啥呀？」
+
 ===Original===
 “Hits the belly better this way. I l’arned it over the other side.”
 
@@ -356,11 +365,13 @@ A slap on the shoulder brought him sharply round. “Zeddy Plummer! What grave i
 
 “Buddy, you looks so good to me, I could kish you,” Zeddy said.
 ===Chinese===
-“这么兑着下肚更受用。还是大洋那边学来的。”
 
-有人一巴掌拍上肩膀，他猛地转过身来。“泽迪·普拉默（Zeddy Plummer）！你从哪座坟里爬出来啦？”他喊道。
+「这么兑着下肚更受用。还是大洋那边学来的。」
 
-“兄弟，你瞅着这么亲，我真想啃你一口，”泽迪说。
+有人一巴掌拍上肩膀，他猛地转过身来。「泽迪·普拉默（Zeddy Plummer）！你从哪座坟里爬出来啦？」他喊道。
+
+「兄弟，你瞅着这么亲，我真想啃你一口，」泽迪说。
+
 ===Original===
 “Where?”
 
@@ -374,17 +385,19 @@ A slap on the shoulder brought him sharply round. “Zeddy Plummer! What grave i
 
 Uncle Doc set another glass on the counter and poured out pure Bourbon. Zeddy reached a little above Jake’s shoulders. He was stocky, thick-shouldered, flat-footed, and walked like a bear. Some more customers came in and the buddies eased round to the short side of the bar.
 ===Chinese===
-“啃哪儿？”
 
-“哪儿都啃。……法式啃法。”
+「啃哪儿？」
 
-“一边脸上亲一个。”
+「哪儿都啃。……法式啃法。」
 
-“*萨维—乌？*”
+「一边脸上亲一个。」
 
-“*帕雷—乌？*”
+「*萨维—乌？*」
+
+「*帕雷—乌？*」
 
 老杜克往柜台上又摆了一只杯子，倒上纯波旁威士忌。泽迪的个头刚够到杰克肩膀再高一点儿的地方。他矮壮敦实，膀阔肩厚，一双扁平足，走起路来像头熊。又进来几位客人，哥俩顺势挪到吧台短边那头去了。
+
 ===Original===
 “What part of the earth done belch you out?” demanded Zeddy. “Nevah heared no God’s tidings a you sence we missed you from Brest.”
 
@@ -394,13 +407,15 @@ Uncle Doc set another glass on the counter and poured out pure Bourbon. Zeddy re
 
 Zeddy slapped Jake on his breast and looked him over again. “Tha’s some stuff you’re strutting in, boh. ’Tain’t ’Merican and it ain’t French.”…
 ===Chinese===
-“地球上哪块地方把你打个饱嗝吐出来了？”泽迪追问。“打从布雷斯特（Brest）少了你，就再没听到一点儿你的音信。”
 
-“那你自己呢？”杰克回敬道。“德国佬没逼得你翻出战壕连滚带爬？”
+「地球上哪块地方把你打个饱嗝吐出来了？」泽迪追问。「打从布雷斯特（Brest）少了你，就再没听到一点儿你的音信。」
 
-“压根儿没见着他们，兄弟。布雷斯特左近，没有一个德国佬走过正步。这杯算我请。……嘿，狗咬了我吧，不过——我说，杰克，咱们还有的是事由，值得再灌几杯呢。”
+「那你自己呢？」杰克回敬道。「德国佬没逼得你翻出战壕连滚带爬？」
 
-泽迪一巴掌拍在杰克胸口，又把他上下打量了一遍。“兄弟，你这一身行头摆出来真够气派。既不是美国货，也不是法国货。”……
+「压根儿没见着他们，兄弟。布雷斯特左近，没有一个德国佬走过正步。这杯算我请。……嘿，狗咬了我吧，不过——我说，杰克，咱们还有的是事由，值得再灌几杯呢。」
+
+泽迪一巴掌拍在杰克胸口，又把他上下打量了一遍。「兄弟，你这一身行头摆出来真够气派。既不是美国货，也不是法国货。」……
+
 ===Original===
 “English.” Jake showed his clean white teeth.
 
@@ -412,15 +427,17 @@ Zeddy slapped Jake on his breast and looked him over again. “Tha’s some stuf
 
 “No, when you make me think ovit, particular thing. And you?”
 ===Chinese===
-“英国货。”杰克咧开一口洁白的牙。
 
-“我的老天奶奶！你还去过那白佬的国家？”
+「英国货。」杰克咧开一口洁白的牙。
 
-“瞧我这样儿，不像去过吗？不然一个哥们儿上哪儿去弄这么又好又便宜的男人衣裳，把这身皮一裹？”
+「我的老天奶奶！你还去过那白佬的国家？」
 
-“兄弟，这倒是实话。你今天有啥营生？”
+「瞧我这样儿，不像去过吗？不然一个哥们儿上哪儿去弄这么又好又便宜的男人衣裳，把这身皮一裹？」
 
-“没，你这么一叫我细想，还真没个准谱儿。你呢？”
+「兄弟，这倒是实话。你今天有啥营生？」
+
+「没，你这么一叫我细想，还真没个准谱儿。你呢？」
+
 ===Original===
 “I’m alongshore but—I ain’t agwine to work thisaday.”
 
@@ -430,13 +447,15 @@ Uncle Doc reminded Jake that his suitcase was there.
 
 “I ain’t nevah fohgitting all mah worldly goods,” responded Jake.
 ===Chinese===
-“我在码头上干活，不过——今儿个我不打算上工。”
 
-“我估摸着要不了多久，我也得拖着身子回去干老本行。我还得先寻个住处，不过——”
+「我在码头上干活，不过——今儿个我不打算上工。」
+
+「我估摸着要不了多久，我也得拖着身子回去干老本行。我还得先寻个住处，不过——」
 
 老杜克提醒杰克，他的手提箱还在柜上。
 
-“我的全部家当，我啥时候也忘不了，”杰克应道。
+「我的全部家当，我啥时候也忘不了，」杰克应道。
+
 ===Original===
 Zeddy took Jake to a poolroom where they played. Jake was the better man. From the poolroom they went to Aunt Hattie’s chitterling joint in 132nd Street, where they fed. Fricassee chicken and rice. Green peas. Stewed corn.
 
@@ -444,11 +463,13 @@ Aunt Hattie’s was renowned among the lowly of Harlem’s Black Belt. It was a 
 
 Aunt Hattie admired her new customer from the kitchen door and he quite filled her sight. And when she went with the dish rag to wipe the oilcloth before setting down the coconut pie, she rubbed her breast against Jake’s shoulder and a sensual light gleamed in her aged smoke-red eyes.
 ===Chinese===
+
 泽迪带杰克去了一家弹子房，两人打了几局。杰克技高一着。从弹子房出来，他们又去了第 132 街哈蒂大婶（Aunt Hattie）的猪下水小馆，饱餐了一顿。烩鸡配米饭。青豌豆。炖玉米。
 
-哈蒂大婶的馆子在哈莱姆黑人区（Black Belt）的下层人中间名声响当当。那是一间小小的地下室馆子，一屋烟色。哈蒂大婶呢，饱经风霜，深棕色脸膛，满面喜气，两颗锈红色的门牙从她那扭曲外撇的嘴里并排龇着，扎眼得很。她烧的菜好吃——他们管这叫“家常菜”。第五大道那一段闲荡的弟兄们，想吃他们的“猪排”，做梦也不会想到去第二家。
+哈蒂大婶的馆子在哈莱姆黑人区（Black Belt）的下层人中间名声响当当。那是一间小小的地下室馆子，一屋烟色。哈蒂大婶呢，饱经风霜，深棕色脸膛，满面喜气，两颗锈红色的门牙从她那扭曲外撇的嘴里并排龇着，扎眼得很。她烧的菜好吃——他们管这叫「家常菜」。第五大道那一段闲荡的弟兄们，想吃他们的「猪排」，做梦也不会想到去第二家。
 
 哈蒂大婶从厨房门口端相她的新客人，看得满眼都是他。等她拿着抹布去擦油布、好摆上椰子馅饼的当儿，她把胸脯往杰克肩上一蹭，那双上了年纪的烟红色眼睛里闪过一道欲念的光。
+
 ===Original===
 The buddies talked about the days of Brest. Zeddy recalled the everlasting unloading and unloading of ships and the toting of lumber. The house of the Young Men’s Christian Association, overlooking the harbor, where colored soldiers were not wanted.… The central Rue de Siam and the point near the Prefecture of Marine, from which you could look down on the red lights of the Quartier Réservé. The fatal fights between black men and white in the *maisons closes*. The encounters between *apaches* and white Americans. The French sailors that couldn’t get the Yankee idea of amour and men. And the cemetery, just beyond the old medieval gate of the town, where he left his second-best buddy.
 
@@ -456,11 +477,13 @@ The buddies talked about the days of Brest. Zeddy recalled the everlasting unloa
 
 “Yet you stuck t’rough it toting lumber. Got back to Harlem all right, though.”
 ===Chinese===
-哥俩聊起布雷斯特的那些日子。泽迪回想那没完没了的卸船、卸船，还有扛木头的营生。俯瞰海港的基督教青年会大楼，有色人种士兵在那里不受欢迎。……中央的西亚姆街，还有海军府跟前那个街口，从那儿能俯望保留区里的一片红灯。黑人和白人在 *maisons closes*（封闭妓院）里那些送命的斗殴。*apaches*（巴黎街头恶少）同美国白人大兵的遭遇。那些怎么也弄不懂美国佬那套恋爱经和男人道的法国水手。还有城外中世纪老城门再过去一点的那座墓园——他那第二要好的哥们儿就撂在了那儿。
 
-“可怜的兄弟。他老苦歪歪地念叨，想翻出战壕干上一场。到死也没捞着，啥也没捞着。连医院的床都没沾过一回。壮得像头牛，却叫白佬那股子蛮不讲理的浑劲儿，黑灯瞎火里一下子给撂倒了。……那些日子算过的什么日子啊，兄弟。我们老处在守势，好像德国佬——法国佬管他们叫‘博什’——马上就要压到头顶上来。”
+哥俩聊起布雷斯特的那些日子。泽迪回想那没完没了的卸船、卸船，还有扛木头的营生。俯瞰海港的基督教青年会大楼，有色人种士兵在那里不受欢迎。……中央的西亚姆街，还有海军府跟前那个街口，从那儿能俯望保留区里的一片红灯。黑人和白人在 封闭妓院（*maisons closes*）里那些送命的斗殴。巴黎街头恶少（*apaches*）同美国白人大兵的遭遇。那些怎么也弄不懂美国佬那套恋爱经和男人道的法国水手。还有城外中世纪老城门再过去一点的那座墓园——他那第二要好的哥们儿就撂在了那儿。
 
-“可你还是扛着木头扛了下来。不过好歹囫囵着回到了哈莱姆。”
+「可怜的兄弟。他老苦歪歪地念叨，想翻出战壕干上一场。到死也没捞着，啥也没捞着。连医院的床都没沾过一回。壮得像头牛，却叫白佬那股子蛮不讲理的浑劲儿，黑灯瞎火里一下子给撂倒了。……那些日子算过的什么日子啊，兄弟。我们老处在守势，好像德国佬——法国佬管他们叫『博什』——马上就要压到头顶上来。」
+
+「可你还是扛着木头扛了下来。不过好歹囫囵着回到了哈莱姆。」
+
 ===Original===
 “You bet I did, boh. You kain trust Zeddy Plummer to look out for his own black hide.… But you, buddy. How come you just vanished thataway like a spook? How did you take your tail out ovit?”
 
@@ -470,13 +493,15 @@ Jake told Zeddy how he walked out of it straight to the station in Brest. Le Hav
 
 “I ain’t told no nigger but you, boh. Nor ofay, neither. Ahm in your confidence, chappie.”
 ===Chinese===
-“那还用说，兄弟。要论照看自己这身黑皮，泽迪·普拉默是顶靠得住的。……可你呢，兄弟。咋就像个鬼影儿似的说没就没了？你那条尾巴是咋从里头抽身拔出来的？”
+
+「那还用说，兄弟。要论照看自己这身黑皮，泽迪·普拉默是顶靠得住的。……可你呢，兄弟。咋就像个鬼影儿似的说没就没了？你那条尾巴是咋从里头抽身拔出来的？」
 
 杰克把自己怎么一走了之、径直奔到布雷斯特车站的经过讲给泽迪听。勒阿弗尔（Le Havre）。伦敦。西印度码头。然后回到老家哈莱姆。
 
-“可这事你得捂严实，兄弟，”泽迪提点他。“别张嘴就往外倒。政府还在四处烟熏火燎地掏逃兵和躲兵役的呢。”
+「可这事你得捂严实，兄弟，」泽迪提点他。「别张嘴就往外倒。政府还在四处烟熏火燎地掏逃兵和躲兵役的呢。」
 
-“黑鬼里头除了你，兄弟，我谁也没告诉。白佬更没有。老伙计，我这颗心交给你了。”
+「黑鬼里头除了你，兄弟，我谁也没告诉。白佬更没有。老伙计，我这颗心交给你了。」
+
 ===Original===
 “That’s all right, buddy.” Zeddy put his hand on Jake’s knee. “It’s better to keep your business close all the time. But I’ll tell you this for your perticular information. Niggers am awful closemouthed in some things. There is fellows here in Harlem that just telled the draft to mount upstairs. Pohlice and soldiers were hunting ev’where foh them. And they was right here in Harlem. Fifty dollars apiece foh them. All their friends knowed it and not a one gived them in. I tell you, niggers am amazing sometimes. Yet other times, without any natural reason, they will just go vomiting out their guts to the ofays about one another.”
 
@@ -486,13 +511,15 @@ Jake told Zeddy how he walked out of it straight to the station in Brest. Le Hav
 
 “Man, what you telling me?” cried Jake. “Don’t I knows it? What else you think made me leave over the other side? And dog mah doggone ef I didn’t find it just as I landed.”
 ===Chinese===
-“没事，兄弟。”泽迪把手搭上杰克的膝盖。“自己的事，时时刻刻捂紧点儿总归好。不过有句顶要紧的门道，我说给你听。黑人有些事上嘴严得吓人。哈莱姆就有那么几位，干脆叫征兵那套滚蛋上天去了。白佬警察和大兵满世界搜他们。他们就在哈莱姆，一步没挪窝。赏格一人五十块。他们的朋友个个知道，愣是没有一个去告发的。我跟你说，黑人有的时候真叫人惊服。可换个时候，又平白没由头，就会跑去把彼此的肺肠一股脑儿吐给白佬。”
 
-“老天爷，回到家可真美！”杰克说。
+「没事，兄弟。」泽迪把手搭上杰克的膝盖。「自己的事，时时刻刻捂紧点儿总归好。不过有句顶要紧的门道，我说给你听。黑人有些事上嘴严得吓人。哈莱姆就有那么几位，干脆叫征兵那套滚蛋上天去了。白佬警察和大兵满世界搜他们。他们就在哈莱姆，一步没挪窝。赏格一人五十块。他们的朋友个个知道，愣是没有一个去告发的。我跟你说，黑人有的时候真叫人惊服。可换个时候，又平白没由头，就会跑去把彼此的肺肠一股脑儿吐给白佬。」
 
-“我寻思你也馋一口棕色的小蜜糖吧。跟你说实话，兄弟。我在那边给自己淘换了一个，天塌下来也由它去。我教了她几句 *z’inglise*（洋泾浜英文），她教我的法国话可 *beaucoup plus*（多得多）。……地道的法国货呢，兄弟。可不管怎么说，回来的时候我还是欢喜得发狂。听我一句，兄弟，天底下没有哪种蜜，比得上咱们自家蜂巢里酿出来的。”
+「老天爷，回到家可真美！」杰克说。
 
-“老兄，你这是跟我说啥呢？”杰克嚷起来。“我还能不知道？不然你当我干吗从大洋那边开小差回来？我要不是船一落地就撞上了，叫我狗咬天雷劈。”
+「我寻思你也馋一口棕色的小蜜糖吧。跟你说实话，兄弟。我在那边给自己淘换了一个，天塌下来也由它去。我教了她几句 洋泾浜英文（*z』inglise*），她教我的法国话可 多得多（*beaucoup plus*）。……地道的法国货呢，兄弟。可不管怎么说，回来的时候我还是欢喜得发狂。听我一句，兄弟，天底下没有哪种蜜，比得上咱们自家蜂巢里酿出来的。」
+
+「老兄，你这是跟我说啥呢？」杰克嚷起来。「我还能不知道？不然你当我干吗从大洋那边开小差回来？我要不是船一落地就撞上了，叫我狗咬天雷劈。」
+
 ===Original===
 “*K‑hhhhhhh! K‑hhhhhhhh!*” Zeddy laughed. “Dog mah cats! You done tasted the real life a’ready?”
 
@@ -504,15 +531,17 @@ Zeddy also got up and put on his gray cap. They went back to the poolroom. Jake 
 
 ---
 ===Chinese===
-“*咳——嗬嗬嗬！咳——嗬嗬嗬！*”泽迪笑了。“狗撵我的猫！你这就尝过正经的甜头日子啦？”
 
-“昨儿晚上快活到了天尽头，兄弟，今晚我还要上那儿去，”杰克哼着调儿站起身，在馆子里踢踏着脚后跟转开了圈儿。
+「*咳——嗬嗬嗬！咳——嗬嗬嗬！*」泽迪笑了。「狗撵我的猫！你这就尝过正经的甜头日子啦？」
 
-泽迪也站起来，戴上他的灰帽子。他们回到弹子房。杰克又碰上两个相识的伙计，扎进了泽迪那帮弟兄的圈子里。……他们大都是码头装卸工。杰克这才知道，活计有的是。离开弹子房之前，他和泽迪约好明儿晚上在老杜克酒馆碰头。
+「昨儿晚上快活到了天尽头，兄弟，今晚我还要上那儿去，」杰克哼着调儿站起身，在馆子里踢踏着脚后跟转开了圈儿。
 
-“明儿得干活了，兄弟，”泽迪跟杰克说。
+泽迪也站起来，戴上他的灰帽子。他们回到弹子房。杰克又碰上两个相识的伙计，扎进了泽迪那帮弟兄的圈子里。……他们大都是码头装卸工。杰克这才知道，活计有的是。离开弹子房之前，他和泽迪约好明儿晚上在「老杜克」酒馆碰头。
+
+「明儿得干活了，兄弟，」泽迪跟杰克说。
 
 ---
+
 ===Original===
 “Good old New York! The same old wench of a city. Elevated racketing over you’ head. Subway bellowing under you’ feet. Me foh wrastling round them piers again. Scratching down to the bottom of them ships and scrambling out. All alongshore for me now. No more fooling with the sea. Same old New York. Everybody dashing round like crazy.… Same old New York. But the ofay faces am different from those ovah across the pond. Sure they is. Stiffer. Tighter. Yes, they is that.… But the sun does better here than over there. And the sky’s so high and dry and blue. And the air it—O Gawd it works in you’ flesh and blood like Scotch. O Lawdy, Lawdy! I wants to live to a hundred and finish mah days in New York.”
 
@@ -522,13 +551,15 @@ Jake threw himself up as if to catch the air pouring down from the blue sky.…
 
 ---
 ===Chinese===
-“好样的老纽约！还是那座老娘们儿似的城。高架火车在头顶上哐啷。地铁在脚底下吼叫。我又要去那些码头上摔打滚爬了。钻到船底下去抠，再手脚并用地爬出来。往后我就吃码头这碗饭。再也不跟大海瞎折腾了。还是老纽约。人人都疯了一样乱窜。……还是老纽约。不过白佬的脸跟大洋那边的两样了。没错，是两样。更僵。更板。就是那样。……可这儿的太阳比那边来劲儿。天又高又干又蓝。空气呢——哦，老天，它渗进你的血肉，就像苏格兰威士忌。哦，老天爷，老天爷！我要活到一百岁，在纽约了却我的日子。”
+
+「好样的老纽约！还是那座老娘们儿似的城。高架火车在头顶上哐啷。地铁在脚底下吼叫。我又要去那些码头上摔打滚爬了。钻到船底下去抠，再手脚并用地爬出来。往后我就吃码头这碗饭。再也不跟大海瞎折腾了。还是老纽约。人人都疯了一样乱窜。……还是老纽约。不过白佬的脸跟大洋那边的两样了。没错，是两样。更僵。更板。就是那样。……可这儿的太阳比那边来劲儿。天又高又干又蓝。空气呢——哦，老天，它渗进你的血肉，就像苏格兰威士忌。哦，老天爷，老天爷！我要活到一百岁，在纽约了却我的日子。」
 
 杰克猛地拔直了身子，像要接住从蓝天里泼泻下来的空气。……
 
-“哈莱姆！哈莱姆！稠了一点儿，黑了一点儿，吵了一点儿，也臊了一点儿，可还是哈莱姆。黑鬼们已经犁过了第 130 街，直奔第 125 街而去。黑炭们漫过了第八大道。涨啊，涨啊，哈莱姆一个劲儿地涨！往上蹿！打娘胎出来头一回见这么多讲究的黑老弟，坐着这么阔气的汽车。黑人铺子也多了起来。第七大道整个成了上等棕色的天下。哦，老天爷！哈莱姆更大了，哈莱姆更好了……也更甜了。”
+「哈莱姆！哈莱姆！稠了一点儿，黑了一点儿，吵了一点儿，也臊了一点儿，可还是哈莱姆。黑鬼们已经犁过了第 130 街，直奔第 125 街而去。黑炭们漫过了第八大道。涨啊，涨啊，哈莱姆一个劲儿地涨！往上蹿！打娘胎出来头一回见这么多讲究的黑老弟，坐着这么阔气的汽车。黑人铺子也多了起来。第七大道整个成了上等棕色的天下。哦，老天爷！哈莱姆更大了，哈莱姆更好了……也更甜了。」
 
 ---
+
 ===Original===
 “Street and streets! 132nd, 33rd, 34th. It wasn’t 135th and it wasn’t beyond theah.… O Lawd! how did I fohgit to remember the street and number. I reeled outa there like a drunken man. I been so happy.…”
 
@@ -536,11 +567,12 @@ Jake threw himself up as if to catch the air pouring down from the blue sky.…
 
 “I was a fool not to go back right then when I feeled like it. What did I want to tighten up mahself and crow and strut like a crazy cat for? A grand Ah-Ah I is. Feet in mah hands! Take me back to the Baltimore tonight. I ain’t gwine to know no peace till I lay these here hands on mah tantalizing brown again.”
 ===Chinese===
-“一条街又一条街！第 132 街，第 133 街，第 134 街。反正不是第 135 街，也不在那头过去。……哦，老天！我怎么就把街名门牌忘了个干净。我像醉汉一样晕晕乎乎从那儿飘出来的。我太快活了。……”
 
-“第 134 街，第 132 街，第 133 街。……名字上就差个数儿。条条街一模一样，家家房子像豌豆角似的一个模子。这家我可以碰碰，那家我也可以撞撞，可是——兔子脚灵个鬼！我连她叫啥都没问。哦，小杰克，杰克！你可真是个头号的大糊涂蛋！”
+「一条街又一条街！第 132 街，第 133 街，第 134 街。反正不是第 135 街，也不在那头过去。……哦，老天！我怎么就把街名门牌忘了个干净。我像醉汉一样晕晕乎乎从那儿飘出来的。我太快活了。……」
 
-“当时那股劲头一上来，我就该扭头回去，不回去真是傻子。我干吗要绷住自己，学个疯猫似的又打鸣又昂首阔步？我可是个头号大糊涂蛋。手脚都没处放了！今晚带我回「巴尔的摩」夜总会（the Baltimore）去吧。不把这对爪子重新搭上我那撩人的棕色宝贝，我就一天也不得安生。”
+「第 134 街，第 132 街，第 133 街。……名字上就差个数儿。条条街一模一样，家家房子像豌豆角似的一个模子。这家我可以碰碰，那家我也可以撞撞，可是——兔子脚灵个鬼！我连她叫啥都没问。哦，小杰克，杰克！你可真是个头号的大糊涂蛋！」
+
+「当时那股劲头一上来，我就该扭头回去，不回去真是傻子。我干吗要绷住自己，学个疯猫似的又打鸣又昂首阔步？我可是个头号大糊涂蛋。手脚都没处放了！今晚带我回「巴尔的摩」夜总会（the Baltimore）去吧。不把这对爪子重新搭上我那撩人的棕色宝贝，我就一天也不得安生。」
 
 ## IV Congo Rose / IV 刚果·罗丝
 
@@ -552,11 +584,12 @@ Barron’s was still Barron’s, depending on its downtown white trade. Leroy’
 Goldgraben’s on Lenox Avenue was leading all the Negro cabarets a cruel dance. The big-spirited Jew had brought his cabaret up from the basement and established it in a hall blazing with lights, overlooking Lenox Avenue. He made a popular Harlem Negro manager. There the joy-loving ladies and gentlemen of the Belt collected to show their striking clothes and beautiful skin. Oh, it was some wonderful sight to watch them from the pavement! No wonder the lights of Connor’s were dim. And Barron’s had plunged deeper for the ofay trade. Goldgraben was grabbing all the golden-browns that had any spendable dough.
 
 ===Chinese===
-老字号的夜总会还在照常开着。康纳（Connor’s）却在走下坡路。从前在天花板上莹莹发光的那一床红玫瑰，如今几乎黯淡了。老是穿一身红裙唱歌的那个漂亮大个黑姑娘，也不在了。1914 到 1916 那几年，康纳是多好的一个场子啊——那姑娘在那儿又唱又踢腿，亮出她鲜绿鲜绿的小裤衩！还有那个乌木雕似的小个子鼓手，全哈莱姆爱逛夜总会的人没有不宠他的，打起鼓来活脱一个着了魔的疯子。
 
-巴伦（Barron’s）还是那个巴伦，吃的是城里白人的买卖。勒罗伊（Leroy’s），人人进得去的大路聚会馆子。埃德蒙（Edmond’s）也还在撑着跑。布鲁克林新开的一家好场子，正冷冷清清地冻得半死。布鲁克林从来养不活任何玩意儿。
+老字号的夜总会还在照常开着。康纳（Connor』s）却在走下坡路。从前在天花板上莹莹发光的那一床红玫瑰，如今几乎黯淡了。老是穿一身红裙唱歌的那个漂亮大个黑姑娘，也不在了。1914 到 1916 那几年，康纳是多好的一个场子啊——那姑娘在那儿又唱又踢腿，亮出她鲜绿鲜绿的小裤衩！还有那个乌木雕似的小个子鼓手，全哈莱姆爱逛夜总会的人没有不宠他的，打起鼓来活脱一个着了魔的疯子。
 
-开在勒诺克斯大道上的戈尔德格拉本（Goldgraben），把所有黑人夜总会折腾得好苦。这位魄力大的犹太人把自家的场子从地窖里搬上来，安进一座灯火辉煌、俯临勒诺克斯大道的大厅。他做上了大受哈莱姆黑人欢迎的经理。黑人区那些爱寻开心的太太先生们都聚到那里，展览他们扎眼的行头和漂亮的皮肉。哦，打人行道上望进去，那才真叫一幅好景致！难怪康纳家的灯火黯淡了。巴伦呢，一头扎得更深，专做白佬的买卖去了。戈尔德格拉本把但凡有几个活钱的花金棕色人，一股脑全搂了去。
+巴伦（Barron』s）还是那个巴伦，吃的是城里白人的买卖。勒罗伊（Leroy』s），人人进得去的大路聚会馆子。埃德蒙（Edmond』s）也还在撑着跑。布鲁克林新开的一家好场子，正冷冷清清地冻得半死。布鲁克林从来养不活任何玩意儿。
+
+开在勒诺克斯大道上的戈尔德格拉本（Goldgraben），把所有黑人夜总会折腾得好苦。这位魄力大的犹太人把自家的场子从地窖里搬上来，安进一座灯火辉煌、俯临勒诺克斯大道的大厅。他任命了一位大受哈莱姆黑人欢迎的黑人当经理。黑人区那些爱寻开心的太太先生们都聚到那里，展览他们扎眼的行头和漂亮的皮肉。哦，打人行道上望进去，那才真叫一幅好景致！难怪康纳家的灯火黯淡了。巴伦呢，一头扎得更深，专做白佬的买卖去了。戈尔德格拉本把但凡有几个活钱的花金棕色人，一股脑全搂了去。
 
 ===Original===
 But the Congo remained in spite of formidable opposition and foreign exploitation. The Congo was a real throbbing little Africa in New York. It was an amusement place entirely for the unwashed of the Black Belt. Or, if they were washed, smells lingered telling the nature of their occupation. Pot-wrestlers, third cooks, W.C. attendants, scrub maids, dishwashers, stevedores.
@@ -718,13 +751,12 @@ The cabaret was closed for the rest of the night. Like dogs flicked apart by a w
 “Hard luck, buddy. Done lose out counta mah own indiligence. I fohgit the street and the house. Thought I’d find her heah but. …”
 
 ===Chinese===
+
 「有，兄弟，可我没掺和进去。有时候这帮娘们儿真叫老子倒胃口。法国一个样，英国一个样，哈莱姆还是一个样。白的对白的，黑的对白的，黄的对黑的、对棕的。咱们全是疯狗似的发疯。有娘们儿在，天底下没安生；可没了娘们儿，天底下又没了活头。」
 
 「可不是嘛，兄弟。这日子就是个叫人发痒的玩意儿。」——泽迪挠了挠自个儿的肋巴——「咱们全是它下的崽。……那你今晚跑这场子里转悠个啥劲？我还当你今晚正有奶喝、有蜜吃呢。」
 
 「倒了邪霉，兄弟。全怪老子自己不上心，把好事丢了。街名门牌忘了个精光。寻思着兴许能在这儿碰上她，可是……」
-
----
 
 ===Original===
 “What you thinking ’bout, boh?”
@@ -838,6 +870,7 @@ She shook her head. “I have befoh. I don’t like the taste. Gimme gin every t
 Zeddy, like a good understanding buddy, had slipped away. Another Scotch and Gordon Dry. The glasses kissed. Like a lean lazy leopard the mulattress reclined against Jake.
 
 ===Chinese===
+
 「好喝着呢。」杰克说。「你尝尝。」
 
 她摇头。「先前尝过。不喜欢那味儿。回回都给我来金酒，要不就来地道的肯塔基老红酒吧。」
@@ -847,8 +880,6 @@ Zeddy, like a good understanding buddy, had slipped away. Another Scotch and Gor
 「哦！你是个海外回来的宝贝儿！真是的！」她艳羡地抚弄他的西装。
 
 泽迪这个知情识趣的好兄弟，早悄悄溜了。又来一杯苏格兰，一杯戈登干金酒。两只杯子碰在一处，像亲了个嘴。那混血女人像一头精瘦的懒豹子，斜倚在杰克身上。
-
----
 
 ===Original===
 The milk cans were sounding on the pavements and a few pale stars were still visible in the sky when Rose left the Congo with both hands entwined in Jake’s arm.
@@ -907,11 +938,10 @@ She hugged him to her.
 “Honest to God. Lemme kiss you nice.”
 
 ===Chinese===
+
 「去去，这套话讲给鬼听吧。」他喘着粗气。
 
 「对天起誓，是真的。让我好好亲亲你。」
-
----
 
 ===Original===
 It was now eating-time in Harlem. They were hungry. They washed and dressed.
@@ -949,7 +979,8 @@ Jake was working longshore. Hooking barrels and boxes, wrestling with chains and
 He never took money from her. If he gambled away his own and was short, he borrowed from Nije Gridley, the longshoreman broker. Nije Gridley was a tall, thin, shiny black man. His long eyelashes gave his sharp eyes a sleepy appearance, but he was always wide awake. Before Jake was shipped to France, Nije had a rooming-house in Harlem’s Fifth Avenue, worked a little at long-shoring himself, and lent money on the checks of the hard-gambling boys. Now he had three rooming-houses, one of which, free of mortgage, he owned. His lean belly bore a heavy gold chain and he strutted Fifth and Lenox in a ministerial crow-black suit. With the war boom of wages, the boys had gambled heavily and borrowed recklessly.
 
 ===Chinese===
-杰克在码头扛活。挂钩吊桶吊箱，跟铁链和吊车较劲。这一回他没捞到小工头的差事。可这他并不犯愁。他这么条黑大个，对地位不地位的，怀着十成的轻蔑。有些日子，他就在罗丝、「老杜克」酒馆和「迪克西·雷德」（Dixie Red）的弹子房之间，把一天分作三份。
+
+杰克在码头扛活。挂钩吊桶吊箱，跟铁链和吊车较劲。这一回他没捞到小工头的差事。可这他并不犯愁。他这么条黑大个，对地位不地位的，怀着十成的轻蔑。有些日子，他就在罗丝、「老杜克」酒馆和「迪克西·雷德」弹子房（Dixie Red』s poolroom）之间，把一天分作三份。
 
 他从没拿过她的钱。自己的钱赌光了、手头短了，就去找码头工里的放债人尼杰·格里德利（Nije Gridley）借。尼杰·格里德利是个瘦高个的黑人，浑身油亮。长长的睫毛给他那双锐利的眼睛添了一副睡意惺忪的相貌，可他永远醒得十足。杰克被运去法国之前，尼杰在哈莱姆第五大道开着一幢寄宿屋，自己偶尔也下码头扛几天活，又专给那些赌红了眼的小子们凭工资单放债。如今他名下已有三幢寄宿屋，其中一幢还清了押款，完全归他自己。他那精瘦的肚皮上坠一条沉甸甸的金链，穿一身牧师气派的乌黑西装，在第五大道和勒诺克斯大道之间大摇大摆。趁着大战工资高涨的东风，小子们赌得凶，借得也狠。
 
@@ -1037,7 +1068,8 @@ At Dixie Red’s poolroom that evening there were some fellows with bandaged arm
 “They done jumped on me soon as I turned mah black moon on that li’l saloon tha’s catering to us niggers. Heabenly God! But if the stars them didn’t twinkle way down in mah eyes. But easy, easy, old man, I got out mah shaving steel and draws it down the goosey flesh o’ one o’ them, and, buddy, you shoulda heah him squeal.﻿ ﻿… The pohlice?” His massive mouth molded the words to its own form, “They tooks me, yes, but tunned me loose by’n’by. They’s with us this time, boh, but, Lawdy! if they hadn’t did entervention I woulda gutted gizzard and kidney outa that white tripe.”
 
 ===Chinese===
-那天晚上，「迪克西·雷德」的弹子房里有几个胳膊缠着绷带、脑袋裹着纱布的家伙。一个铁打般沉、蓝黑肤色的小伙子（背地里人家叫他「肝嘴唇」，因为他那两片嘴唇厚得像块板子）胳膊吊在三角巾里，跟杰克讲起自己怎么落到了这般田地。
+
+那天晚上，「迪克西·雷德」弹子房里有几个胳膊缠着绷带、脑袋裹着纱布的家伙。一个铁打般沉、蓝黑肤色的小伙子（背地里人家叫他「肝嘴唇」，因为他那两片嘴唇厚得像块板子）胳膊吊在三角巾里，跟杰克讲起自己怎么落到了这般田地。
 
 「我刚把我的黑月亮掉向那家伺候咱们黑鬼的小酒馆，他们就一齐扑上来揍我。老天爷在上！好家伙，那些星星可不就一路闪进了我的眼底。可是别慌，别慌，老哥，我掏出我的刮脸钢刀，顺他们一个的鸡皮疙瘩肉拉了下去，兄弟，你真该听听他嚎的那一声。……警察？」他那张大嘴把这些字音捏成了它自个儿的形状，「他们把我带走了，没错，可后来又把我放了。这一回他们向着咱们，兄弟。不过老天爷！要不是他们横插一手，我准把那坨白下水里的肫啊腰啊全掏出来。」
 
@@ -1269,13 +1301,14 @@ Apart from Susy’s repellent person, no youthful sweetman attempting to love he
 “She ain’t got ’em from creeps to crown and her trotters is B flat, but her gin is regal.”
 
 ===Chinese===
+
 「今晚去贪杯苏西那儿怎么样？」
 
 「行啊，走，去把那个疯老婆子端详端详。」
 
 「只要有好酒灌，叫我上哪儿都成。」
 
-「她是个丑黑妞没错，可她的哥顿干金酒（Gordon Dry）顶呱呱。」
+「她是个丑黑妞没错，可她的戈登干金酒（Gordon Dry）顶呱呱。」
 
 「她从脑门到脚底没一处囫囵，一双脚板还瘪得走了调，可她的金酒是御级的。」
 
@@ -1329,6 +1362,7 @@ But when Susy came home from work one evening and found that her latest “yalle
 “No, boh, eve’ything is F.O.C. ef the lady likes you.”
 
 ===Chinese===
+
 可是有一天傍晚，苏西下了工回家，发现她新近那个「黄皮」宝贝偷走了她的衣箱和最好的裙子，连煤气灶都拿去当了，她便立志再不养一个那号货色当「固定相好」。至少她对柯迪小姐是这样立志的。可酒会照旧开下去，照旧是那些人来把星期六的夜晚喝掉，末了撇下两个女人对着一堆空瓶空杯。有一回苏西倒也亮出过一个黑皮情人——她帮厨那家包饭公寓的杂役。可这安排没撑多久，因为苏西向这黑铁色索要的，比她从黄皮们那儿得到的何止多出一大截。
 
 「走，兄弟，今晚咱们上布鲁克林。」泽迪对杰克说。
@@ -1339,7 +1373,7 @@ But when Susy came home from work one evening and found that her latest “yalle
 
 「那咱们得掏钱不，兄弟？」
 
-「不用，兄弟。只要那位娘子看上你，样样都是 F.O.C.——白给。」
+「不用，兄弟。只要那位娘子看上你，样样都是白给（F.O.C.）。」
 
 ===Original===
 “Blimey!” A cockney phrase stole Jake’s tongue. “Don’t bull me.”
@@ -1353,9 +1387,10 @@ Zeddy also took along Strawberry Lips, a new pal, burnt-cork black, who was thus
 “Myrtle Avenue used to be a be-be itching of a place,” said Strawberry Lips, “when Doc Giles had his gambling house on there and Elijah Bowers was running his cabaret. H’m. But Bowers was some big guy. He knew swell white folks in politics, and had a grand automobile and a high-yaller wife that hadn’t no need of painting to pass. His cabaret was running neck and neck with Marshall’s in Fifty-third Street. Then one night he killed a man in his cabaret, and that finished him. The lawyers got him off. But they cleaned him out dry. Done broke him, that case did. And today he’s plumb down and out.”
 
 ===Chinese===
+
 「我的老天爷！」一句伦敦土腔溜出了杰克的舌头。「甭哄我。」
 
-「没哄你。货真价实的哥顿干金酒，还有别的——只要你够斤两，一概 F.O.C.，白给。」
+「没哄你。货真价实的戈登干金酒，还有别的——只要你够斤两，一概白给（F.O.C.）。」
 
 「嘿，真是开了眼了！」杰克嚷道。
 
@@ -1527,9 +1562,10 @@ Biff! Square on the mouth. The chocolate leaped up like a tiger-cat at his assai
 “I knows it, but I ain’t gwina stand foh no roughhouse in mah place. Ise got a dawg heah wif me all ready foh bawking.”
 
 ===Chinese===
+
 砰！正打在嘴上。那黑铁色像豹猫一样朝打他的人扑上去，连牌桌、那一小堆票子和半满的金酒杯一齐掀翻，哗啦一片。他像一头暴怒的公山羊，死死抱住那浅棕皮小子，照着脑门直挺挺顶了两下。挨顶的扑通瘫倒在地。苏西一扭一扭地凑到那倒下的小子跟前，把他往门口拖，身子在地上拖出一道水迹。她把他扔到走廊里，砰地摔上了门。
 
-「活该！谁叫他在我屋里撒野耍骰子。还有你，杰克·约翰逊先生，」她对那黑铁色小子说，「快给我走，别叫我再瞧见。」
+「活该！谁叫他在我屋里闹这种幺蛾子。还有你，杰克·约翰逊先生，」她对那黑铁色小子说，「快给我走，别叫我再瞧见。」
 
 「是他先动手打我的。」黑铁色说。
 
@@ -1614,6 +1650,7 @@ Zeddy was scarce in Harlem. And Strawberry Lips was also scarce. It was fully a 
 
 “Well, what’s it done git you, then?”
 ===Chinese===
+
 泽迪在哈莱姆难得露面了。「草莓唇」（Strawberry Lips）也难得露面了。默特尔大道（Myrtle Avenue）那场杜松子酒宴过去足足一个礼拜，杰克才又见着泽迪。两人在「老杜克」酒馆门前的人行道上碰了头。
 
 「哎，我说，拿哈莱姆黑鬼们甜甜的名号起誓，兄弟，这些天你把自个儿藏哪儿去啦？」
@@ -1622,9 +1659,10 @@ Zeddy was scarce in Harlem. And Strawberry Lips was also scarce. It was fully a 
 
 「想？我可是结结实实想过，准是尼杰·格里德利（Nije Gridley）把你给收拾了。」
 
-「兄弟，你咋会这么想？只要我脑袋顶上还挂得住这弯黑月亮，尼杰·格里德利那家伙论切牌还是摸牌，都占不去泽迪·普拉默半点儿便宜。」
+「兄弟，你咋会这么想？只要老子这屁股还坐得住，尼杰·格里德利那家伙论动刀还是拔家伙，都占不去泽迪·普拉默半点儿便宜。」
 
 「那它到底把你咋着啦？」
+
 ===Original===
 “Myrtle Avenue.”
 
@@ -1662,7 +1700,8 @@ Zeddy was scarce in Harlem. And Strawberry Lips was also scarce. It was fully a 
 
 “It’s all right, believe me, boh,” he informed Jake. “Susy ain’t nothing to look at like you’ fair-brown queen, but she’s tur’bly sweet loving. You know when a ma-ma ain’t the goods in looks and figure, she’s got to make up foh it some. And that Susy does. And she treats me right. Gimme all I wants to drink and brings home the goodest poke chops and fried chicken foh me to put away under mah shirt… Youse got to come and feed with us all one o’ these heah evenings.”
 ===Chinese===
-「一点儿不错；那家伙如今是我的人儿啦。就在你把我撂在那儿的那个早晨——灌饱了杜松子的早晨——过后那个宿醉得妙不可言的下午，我把心里话跟她挑明了。打那以后我就一直待在那儿。」
+
+「一点儿不错；那家伙如今是我的人儿啦。就在你把我撂在那儿的那个早晨——灌饱了杜松子的早晨——过后那个宿醉得妙不可言的下午，我像快件托运一样把自己整个人都搬了过去。打那以后我就一直待在那儿。」
 
 「那好，兄弟，我得祝你走运喽，虽说你捂得这么严实。」
 
@@ -1673,6 +1712,7 @@ Zeddy was scarce in Harlem. And Strawberry Lips was also scarce. It was fully a 
 「可里头的甜货色少不了。」泽迪淫邪地一笑，舌头把肥厚的嘴唇舔了一圈。
 
 「错不了，信我，兄弟，」他对杰克说。「苏西是不像你那位标致的棕皮女王那么经看，可她那份甜情蜜意，实在得很。你知道，一个娘儿们模样身段要是不顶事，总得想法子找补些回来。苏西就找补上了。她待我又好。我想喝什么就给我什么，还买了顶好的猪排、炸鸡回家，让我往衬衫底下塞个饱……这几个晚上里，你一定得来跟我们搭伙吃一顿。」
+
 ===Original===
 It was a party of five when Jake went again to Myrtle Avenue for the magnificent free-love feast that Susy had prepared. It was Susy’s free Sunday. Miss Curdy and Strawberry Lips were also celebrating. Susy had concocted a pitcherful of knockout gin cocktails. And such food! Susy could cook. Perhaps it was her splendid style that made her sink all her wages in gin and sweetmen. For she belonged to the ancient aristocracy of black cooks, and knew that she was always sure of a good place, so long as the palates of rich Southerners retained their discriminating taste.
 
@@ -1682,13 +1722,15 @@ She may be fat and ugly as a turkey, thought Jake, but her eats am sure beautifu
 
 “Heah! Pass me you’ plate,” Susy gave Jake a leg. Zeddy held out his plate again and got a wing. Strawberry Lips received a bit of breast.…
 ===Chinese===
-杰克再去默特尔大道，来赴苏西备下的那桌盛大的自由恋爱筵席时，一共是五个人。那天正是苏西礼拜天歇工的日子。柯迪小姐（Miss Curdy）和草莓唇也来同庆。苏西调制了一大壶上头杜松子鸡尾酒。还有那吃食！苏西真会做菜。也许正因为她这一身好手艺，才让她把工钱统统沉进杜松子酒和小白脸里去。因为她出身黑人厨娘的古老贵族世家，心里有数：只要南方阔佬们那条刁钻的舌头还在挑剔一天，好差事就总有她的份。
+
+杰克再去默特尔大道，来赴苏西备下的那桌盛大的自由恋爱筵席时，一共是五个人。那天正是苏西礼拜天歇工的日子。柯迪小姐（Miss Curdy）和「草莓唇」也来同庆。苏西调制了一大壶上头杜松子鸡尾酒。还有那吃食！苏西真会做菜。也许正因为她这一身好手艺，才让她把工钱统统沉进杜松子酒和小白脸里去。因为她出身黑人厨娘的古老贵族世家，心里有数：只要南方阔佬们那条刁钻的舌头还在挑剔一天，好差事就总有她的份。
 
 奶油番茄汤。鸡杂烩。南方炸鸡。蜜汁红薯。炖玉米。冰柜里还候着朗姆酒味的什锦水果沙拉。……苏西那张亮闪闪的脸上滚着星星点点，看她对自己这门手艺得意成什么样。
 
 她兴许胖得丑得像只火鸡，杰克心想，可她这吃食是真真儿的漂亮。
 
-「喏！把你盘子递过来，」苏西给了杰克一只鸡腿。泽迪又把盘子递上去，得了一只翅膀。草莓唇分到一小块鸡脯。……
+「喏！把你盘子递过来，」苏西给了杰克一只鸡腿。泽迪又把盘子递上去，得了一只翅膀。「草莓唇」分到一小块鸡脯。……
+
 ===Original===
 “No more chicken for me, Susy,” Miss Curdy mumbled, “but I *will* have another helping of that there stewed corn. I don’t know what ingredients yo-all puts in it, but, Lawdy! I never tasted anything near so good.”
 
@@ -1730,13 +1772,15 @@ Susy stood broad and aggressive against the window overlooking Myrtle Avenue.
 
 “Ise got to go scares them up to bring them heah,” said Zeddy.
 ===Chinese===
+
 苏西宽宽地堵在那扇俯望默特尔大道的窗户跟前，气势汹汹。
 
 「哈莱姆没什么不好，」泽迪说。「我又不打算去夜场、地下酒吧里瞎晃。我就是跟杰克过去瞧瞧几个哥儿们。」
 
-「少拿哥儿们那套搪塞！」苏西嚷道。「为了我这几个男人，我跟娘们儿们撕破脸的架吵得够够的了。我可不许什么哈莱姆的哥儿们把我的男人从我身边勾走。哥儿们那一套，对那些不懂事的婆娘们来说，倒真是顶体面的借口。我总听东家跟太太说：『亲爱的，我出去一小会儿，跟哥儿几个聚聚。』——凡是他想偷一晚上的闲，都拿这话搪塞。宝贝儿，我又不是昨天才生的。你要真想跟哥儿们小来一局扑克，就把他们带到我这儿来。我一丁点儿意见都没有，上好的戈登干杜松子酒（Gordon Dry）管够，人人有份。」
+「少拿哥儿们那套搪塞！」苏西嚷道。「为了我这几个男人，我跟娘们儿们撕破脸的架吵得够够的了。我可不许什么哈莱姆的哥儿们把我的男人从我身边勾走。哥儿们那一套，对那些不懂事的婆娘们来说，倒真是顶体面的借口。我总听东家跟太太说：『亲爱的，我出去一小会儿，跟哥儿几个聚聚。』——凡是他想偷一晚上的闲，都拿这话搪塞。宝贝儿，我又不是昨天才生的。你要真想跟哥儿们小来一局扑克，就把他们带到我这儿来。我一丁点儿意见都没有，上好的戈登干金酒（Gordon Dry）管够，人人有份。」
 
 「那我总得先去把他们惊动起来，才能带到你这儿呀，」泽迪说。
+
 ===Original===
 “But not tonight or no night,” declared Susy. “You kain do that in the daytime, foh you ain’t got nothing to do.”
 
@@ -1818,13 +1862,15 @@ So, in a few pointed phrases, Susy let Zeddy understand precisely what she would
 
 The Saturday-night gin parties went on as usual. The brown and high-brown boys came and swilled. Miss Curdy was a constant visitor, frequently toting Strawberry Lips along. About her general way of handling things Susy brooked no criticism from Zeddy. She had bargained with him in the interest of necessity and of rivalry and she paid and paid fully, but grimly. She was proud to have a man to boss about in an intimate, casual way.
 ===Chinese===
+
 「嚯，大姐，你这话说得可够冲。咋不等瞧见了真凭实据，再开牙嚼舌头？」
 
 「我这是赶早把实底儿交给你，好叫我看不住你的时候，你自己看住自个儿。我管吃管住养个黑男人，可不是放他去给别的黑鬼娘们儿当爹地的。」
 
 就这么几句带尖儿带刺的话，苏西叫泽迪明明白白知道了她的章程。泽迪被供养得妥妥帖帖，俨然他那一类里的王子。吃食……和床笫，他都挑不出半个字。苏西母系家长派头十足，朝他眼波一转，或是含情，或是嗔怪，全看当下的情势。
 
-礼拜六晚上的杜松子酒会照旧开场。棕皮的、上等棕皮的哥儿们来了就海灌。柯迪小姐是雷打不动的常客，动不动还捎上草莓唇。苏西当家理信用的大章程，泽迪说半个不字也不行。出于不得已，也出于争风头的需要，她跟泽迪做过交易；她付账，付得分文不短，却付得铁面无情。身边有个男人，可以亲亲热热、随随便便地由她使唤，这是她的骄傲。
+礼拜六晚上的杜松子酒会照旧开场。棕皮的、上等棕皮的哥儿们来了就海灌。柯迪小姐是雷打不动的常客，动不动还捎上「草莓唇」。苏西当家理信用的大章程，泽迪说半个不字也不行。出于不得已，也出于争风头的需要，她跟泽迪做过交易；她付账，付得分文不短，却付得铁面无情。身边有个男人，可以亲亲热热、随随便便地由她使唤，这是她的骄傲。
+
 ===Original===
 “Git out another bottle of gin, Zeddy.…”
 
@@ -1834,13 +1880,15 @@ The Saturday-night gin parties went on as usual. The brown and high-brown boys c
 
 To have an aggressive type like Zeddy at her beck and call considerably increased Susy’s prestige and clucking pride. She noticed, with carefully-concealed delight, that the interest of the yellow gin-swillers was piqued. She became flirtatious and coy by turns. And she was rewarded by fresh attentions. Even Miss Curdy was now meeting with new adventures, and she was prompted to expatiate upon men and love to Susy.
 ===Chinese===
+
 「再开一瓶杜松子酒来，泽迪。……」
 
 「把那包苏打饼干也捎来。……」
 
-「把那张《撩心布鲁斯》（Tickling Blues）放上去，咱们个个都爱疯了的。」
+「把那张《撩人布鲁斯》（Tickling Blues）放上去，咱们个个都爱疯了的。」
 
 有泽迪这样一尊凶神招之即来、挥之即去，苏西的威望和她那老母鸡咯咯式的得意劲儿，见风就长。她留心到，那些黄皮灌酒客的兴趣被勾起来了，心里乐开了花，面上却藏得严严实实。她一会儿卖弄风情，一会儿又扭捏作态。果然换来了新的殷勤。连柯迪小姐如今也遇上了新的艳遇，于是来了兴致，跟苏西大谈男人和爱情。
+
 ===Original===
 “Men’s got a whole lot of women in their nature, I tell you. Just as women never really see a man until he’s looking good to another woman and the hussies want to steal him, it’s the same thing with men, mah dear. So soon as a woman is all sugar and candy for another man, you find a lot of them heartbreakers all trying to get next to her. Like a set of strutting game cocks all priming themselves to crow over a li’l piece o’ nothing.”
 
@@ -1880,15 +1928,17 @@ He had had to fight a fellow in Dixie Red’s poolroom, for calling him a “ski
 
 He was even teased by Billy Biasse or Billy, the Wolf, as he was nicknamed. Billy boasted frankly that he had no time for women. Black women, or the whole diversified world of the sex were all the same to him.
 ===Chinese===
+
 ---
 
 泽迪发觉，在哈莱姆他自己那个圈子里，他已成了半桩笑料。他过甜日子，人尽皆知。可弟兄们背地里说，他家娘子给他勒上一副狠嚼子骑着走。
 
 「他让人养着，错不了，」他们说，「养在『贪杯苏西』的裙子底下。」
 
-在「迪克西·雷德」（Dixie Red）弹子房，他跟一个家伙动过一回手，就因为那人管他叫「裙下汉」。
+在「迪克西·雷德」弹子房，他跟一个家伙动过一回手，就因为那人管他叫「裙下汉」。
 
 就连比利·比亚斯——人称「狼」比利（Billy the Wolf）——也拿他打趣。比利直言不讳地夸口：他没工夫搭理女人。黑人女人也罢，整个五花八门的粉黛世界也罢，在他眼里统统一个样。
+
 ===Original===
 “So Harlem, after the sun done set, has no fun at all foh you, eh, boh?” Billy asked Zeddy.
 
@@ -1938,13 +1988,15 @@ They caught the subway train for Harlem. Arrived there they gravitated to the Co
 
 Before Susy left Myrtle Avenue, Zeddy was already at the Congo with a sweet, timid, satin-faced brown just from down home, that he had found at Aunt Hattie’s and induced to go with him to the cabaret. Jake sat at Zeddy’s table. Zeddy was determined to go the limit of independence, to show the boys that he was a cocky sweetman and no skirt-man. Plenty of money. He was treating. He wore an elegant nigger-brown sports suit and patent-leather shoes with cream-light spats such as all the sweet swells love to strut in. If Zeddy had only been taller, trimmer, and well-arched he would have been one of Harlem’s dandiest sports.
 ===Chinese===
-一个礼拜六晚上，苏西的杜松子酒会办得冷清凄惨。除了柯迪小姐带着草莓唇，再没旁人来。（泽迪下午就动身去哈莱姆了。）她们自己给自己斟酒，打孔坎牌（coon-can）。快到半夜，柯迪小姐临走时随口说了一句：「这会儿去哈莱姆哪家夜场开开眼，我倒不嫌弃。」苏西立马逮住了这个主意。
+
+一个礼拜六晚上，苏西的杜松子酒会办得冷清凄惨。除了柯迪小姐带着「草莓唇」，再没旁人来。（泽迪下午就动身去哈莱姆了。）她们自己给自己斟酒，打孔坎牌（coon-can）。快到半夜，柯迪小姐临走时随口说了一句：「这会儿去哈莱姆哪家夜场开开眼，我倒不嫌弃。」苏西立马逮住了这个主意。
 
 「可不是。咱们去哈莱姆换换口味。」
 
 她们赶上开往哈莱姆的地铁。一到那儿，脚下不由自主就吸向了「刚果」。
 
 苏西还没离开默特尔大道，泽迪已经坐在「刚果」了，身边带着一个刚打老家来的甜妞儿——腼腆怕生，一张缎子面儿的棕皮脸——是他在哈蒂大婶的馆子里相中的，好说歹说才哄得她跟他一块儿来夜场。杰克坐在泽迪这一桌。泽迪打定主意，要把独立这面旗打到极限，好叫弟兄们瞧瞧：他是神气活现的小白脸，不是什么裙下汉。钱管够。他请客。他一身讲究的黑鬼棕运动装，漆皮鞋配奶油白的鞋罩，正是甜日子里的阔少们最爱穿着四处显摆的行头。可惜泽迪个子要是再高些、身板再利落些、脚背再漂亮些，他本可以挤进哈莱姆顶体面的花花公子之列。
+
 ===Original===
 His newfound brown had a glass of Virginia Dare before her; he was drinking gin. Jake, Scotch-and-soda; and Rose, who sat with them when she was not entertaining, had ordered White Rock. The night before, or rather the early morning after her job was done, she had gone on a champagne party and now she was sobering up.
 
@@ -1952,11 +2004,13 @@ Billy Biasse was there at a neighboring table with a longshoreman and a straw-co
 
 “Who’s the doll baby at the Wolf’s table?” Zeddy asked.
 ===Chinese===
+
 新相中的棕皮妞儿面前摆着一杯弗吉尼亚·戴尔（Virginia Dare）葡萄酒；他喝杜松子酒。杰克喝苏打兑威士忌；罗丝——不登台陪客的时候就坐他们这一桌——要了白岩（White Rock）汽水。头天夜里，说得确切些，是她活儿干完之后的那个凌晨，她跟人闹了一场香槟酒会，这会儿才慢慢醒过酒来。
 
-比利·比亚斯就在邻桌，带着一个码头装卸工，还有一个草黄脸皮的哥儿——活脱脱是「安布罗辛美人宫」（Ambrozine Palace of Beauty）的一幅扎眼活广告。那哥儿扑了上等棕色的粉，眉毛拉得长长的、描得黑黑的，嘴唇抹了哈莱姆顶时兴的暗红胭脂，精心拉直的头发在沃克夫人（Madame Walker）苦艾酒色的发膏底下服服帖帖、油光水滑——那膏子号称「献给摩登的有色淑女」。
+比利·比亚斯就在邻桌，带着一个码头装卸工，还有一个草黄脸皮的哥儿——活脱脱是「安布罗津美发宫」（Ambrozine Palace of Beauty）的一幅扎眼活广告。那哥儿扑了上等棕色的粉，眉毛拉得长长的、描得黑黑的，嘴唇抹了哈莱姆顶时兴的暗红胭脂，精心拉直的头发在沃克夫人（Madame Walker）苦艾酒色的发膏底下服服帖帖、油光水滑——那膏子号称「献给摩登的有色淑女」。
 
 「『狼』那一桌上那个小宝贝儿是谁？」泽迪问。
+
 ===Original===
 “Tha’s mah dancing pardner,” Rose answered.
 
@@ -2058,13 +2112,15 @@ From his place, giving a good view of the staircase, Zeddy saw two apparently fa
 
 “Great balls of fire! Here’s you doom, buddy,” said Jake.
 ===Chinese===
+
 罗丝小口啜着她的白岩汽水。她的舞伴在比利那桌，正拿吸管嘬他那杯冰薄荷甜酒。欢快兴奋的高浪头退下去了，客人们随意地喝着、闲磕牙，好像一分钟之前他们并没有在一个纯粹欢愉的天地里翱翔过似的。
 
 泽迪坐的位子正望得见楼梯。他瞧见两条显然眼熟的长腿，一荡一荡下了台阶。错不了，那双厚底大红靴子他认得。
 
-「那双脚瞅着活像草莓唇自个儿的，」他对杰克说。杰克一望，先看见草莓唇进了夜场，苏西跟在后头，法国高跟儿上稳稳地端着架子，柯迪小姐押后。苏西一身华贵：一件名贵的油亮乌黑大氅，跟她那肤色一个色。敞开来，露出一件樱桃红的罩衫、一条黄紫相间的格纹裙。她那头拉得笔直的头发上，神气地晃着一顶绿帽子，缀着红鸵鸟翎毛的花饰。
+「那双脚瞅着活像『草莓唇』自个儿的，」他对杰克说。杰克一望，先看见「草莓唇」进了夜场，苏西跟在后头，法国高跟儿上稳稳地端着架子，柯迪小姐押后。苏西一身华贵：一件名贵的油亮乌黑大氅，跟她那肤色一个色。敞开来，露出一件樱桃红的罩衫、一条黄紫相间的格纹裙。她那头拉得笔直的头发上，神气地晃着一顶绿帽子，缀着红鸵鸟翎毛的花饰。
 
 「老天爷放火球啦！你的大限到啦，兄弟，」杰克说。
+
 ===Original===
 “Doom, mah granny,” retorted Zeddy. “Ef that theah black ole cow come fooling near me tonight, I’ll show her who’s wearing the pants.”
 
@@ -2096,15 +2152,17 @@ Strawberry Lips waved at Zeddy and Jake, but they were deliberately keeping thei
 
 “To chin wif—”
 ===Chinese===
-「那是谁呀？」草莓唇问。
+
+「那是谁呀？」「草莓唇」问。
 
 「你没瞧见你那几位顶好的朋友在那头吗？」柯迪小姐抢白道。
 
-草莓唇朝泽迪和杰克招手，可他俩存心把眼睛躲着苏西那桌。他起身要走过去。
+「草莓唇」朝泽迪和杰克招手，可他俩存心把眼睛躲着苏西那桌。他起身要走过去。
 
 「上哪儿去？」柯迪小姐问。
 
 「去跟——唠几句——」
+
 ===Original===
 A yell startled the cabaret. A girl had slapped another’s face and replied to her victim’s cry of pain with, “If you no like it you can lump it!”
 
@@ -2168,11 +2226,13 @@ Susy had already reached the pavement with Miss Curdy and Strawberry Lips. Susy 
 
 “I never did have any time for Harlem,” said Miss Curdy. “When I was high up in society all respectable colored people lived in Washington. There was no Harlem full a niggers then. I declare—”
 ===Chinese===
-苏西已经同柯迪小姐和草莓唇到了人行道上。苏西喘着粗气。
+
+苏西已经同柯迪小姐和「草莓唇」到了人行道上。苏西喘着粗气。
 
 「咱们快离这下作的罪恶窝子远远的，」她说。「那丑八怪黑鬼就撂在那儿吧，反正他这人我再没半点用处了。」
 
 「我从来就没瞧上过哈莱姆，」柯迪小姐说。「想当年我在上流社会高处的时候，有头有脸的有色人全住在华盛顿。那时候还没有这么个塞满黑鬼的哈莱姆。我说呀——」
+
 ===Original===
 “I should think the nigger heaven of a theater downtown is better than anything in this heah Harlem,” said Susy. “When we feels like going out, it’s better we enjoy ourse’f in the li’l corner the white folks ’low us, and then shuffle along back home. It’s good and quiet ovah in Brooklyn.”
 
@@ -2182,13 +2242,15 @@ Susy had already reached the pavement with Miss Curdy and Strawberry Lips. Susy 
 
 “There ain’t no compahrison atall,” stoutly maintained Susy. “This here Harlem is a stinking sink of iniquity. Nigger hell! That’s what it is. Looka that theah ugly black nigger loving up a scrimpy brown gal right bef oh mah eyes. Jest daring me to turn raw and loose lak them monkey-chasing womens thisanight. But that I wouldn’t do. I ain’t a woman abandoned to sich publicity stunts. Not even though mah craw was full to bursting. Lemme see’m tonight.… Yessam, this heah Harlem is sure nigger hell. Take me way away from it.”
 ===Chinese===
+
 「要我说，市里戏园子的黑鬼天堂（顶层楼座），也比这哈莱姆里的什么玩意儿都强，」苏西说。「咱们想出门散心的时候，还是在白佬赏给咱们的小角落里乐和乐和，然后一步三摇地挪回窝去。布鲁克林那边儿，妥妥的清净。」
 
 「再说，咱们要的乐子，关起门来也尽够啦，」柯迪小姐说。
 
-「布鲁克林不比哈莱姆强，」草莓唇说，字字在舌尖上打着滚儿溜出来。「王子街（Prince Street）上，开枪的、动刀的一样少不了，还有——」
+「布鲁克林不比哈莱姆强，」「草莓唇」说，字字在舌尖上打着滚儿溜出来。「王子街（Prince Street）上，开枪的、动刀的一样少不了，还有——」
 
 「根本没法儿比，」苏西斩钉截铁地咬定。「这哈莱姆就是个臭烘烘的罪恶大泥坑。黑鬼地狱！就是这玩意儿。瞧瞧那边那个丑黑鬼，当着我的眼皮子，就跟一个干瘦的棕皮小妞亲热上了。存心激我，好叫我今晚也学那帮追猴子的娘们儿撒泼放野。可那种事我才不干。我可不是个能干出这种当众把戏的女人。哪怕我这口气把嗉子撑得炸开也不干。让我今晚就瞧着吧。……是啦，太太，这哈莱姆千真万确就是黑鬼地狱。带我离这儿，越远越好。」
+
 ===Original===
 ---
 
@@ -2200,15 +2262,17 @@ At the door of Susy’s apartment he was met by his suitcase. He recoiled as fro
 
 Susy had put all Zeddy’s belongings into the suitcase, keeping back what she had given him: two fancy-colored silk shirts, silk handkerchiefs, a mauve dressing-gown, and a box of silk socks.
 ===Chinese===
+
 ---
 
 泽迪终于跟他新相中的棕皮妞儿道了晚安，径直奔了一家通宵营业的小酒馆，买了半品脱威士忌。他把酒一口气灌下肚，把酒瓶在人行道上砸了个粉碎。提一提裤腰，勒紧皮带，吼了一声：「这下我可以对付苏西了。」
 
 他赶上去布鲁克林的地铁。那会儿只剩慢车在跑，足足花了一个半钟头他才到家。他跌跌撞撞走下默特尔大道，杜松子酒兑威士忌的那股猛劲儿，把他烧得正旺。
 
-苏西公寓的门口，迎着他的竟是他的手提箱。他像脸上挨了一拳似的往后一仰。酒立时就醒了。他瞥见箱把上拴着一张小白牌。就着昏昏的煤气灯光细看，上面是苏西的手笔：「Kip owt that meen you.」——「待在外头，说的就是你。」
+苏西公寓的门口，迎着他的竟是他的手提箱。他像脸上挨了一拳似的往后一仰。酒立时就醒了。他瞥见箱把上拴着一张小白牌。就着昏昏的煤气灯光细看，上面是苏西的手笔：「待在外头，说的就是你。」（原文拼作 Kip owt that meen you.）
 
 苏西把泽迪的全部家当都装进了箱子，单单扣下她送他的东西：两件花梢的绸衬衫，绸手帕，一件淡紫色晨衣，一盒丝袜。
+
 ===Original===
 “What he’s got on that black back of his’n he can have,” she had said while throwing the things in the bag.
 
@@ -2243,11 +2307,13 @@ Yet nothing sensational had happened in the Baltimore. The police had not, on a 
 
 Jake, since he had given up hoping about his lost brown, had stopped haunting the Baltimore, yet he had happened to be very much in on the affair that cost the Baltimore its license. Jake’s living with Rose had, in spite of himself, projected him into a more elegant atmosphere of worldliness. Through Rose and her associates he had gained access to buffet flats and private rendezvous apartments that were called “nifty.”
 ===Chinese===
-「巴尔的摩」夜总会那耀眼的灯火熄灭了，大门口上了挂锁。第五大道和勒诺克斯大道上，人们别的不谈，光谈这一件事。兄弟碰上兄弟，小妞遇上小妞，开口就问：“听说了吗？”……“嗬，你说这事儿怪不怪？”
+
+「巴尔的摩」夜总会那耀眼的灯火熄灭了，大门口上了挂锁。第五大道和勒诺克斯大道上，人们别的不谈，光谈这一件事。兄弟碰上兄弟，小妞遇上小妞，开口就问：「听说了吗？」……「嗬，你说这事儿怪不怪？」
 
 可「巴尔的摩」里头压根没出什么耸人听闻的事。警察并没有在某个夜里因为伤风败俗的勾当冲进去把它封掉。不是的。那是一场间接的突袭。哦，这么一来，闲话越发有嚼头了！因为「巴尔的摩」可不是一家普普通通的卡巴莱（cabaret）酒馆。它在黑人区顶气派的那些地下酒吧里，押着契据、握着保单。而哈莱姆大众对「巴尔的摩」敬重非常，因为（流言这么传，大家也这么信）它有坦慕尼协会（Tammany Hall）撑腰。
 
-杰克自从对找回他那失落的棕肤姑娘断了念想，就不再泡「巴尔的摩」了，可偏偏，「巴尔的摩」丢掉执照的那桩事，他卷得很深。杰克跟罗丝（Rose）同居，身不由己地把他推进了一层更雅致的浮华天地。经罗丝和她那伙人引路，他进得了一批号称“顶呱呱”的私酒公寓和私人幽会寓所。
+杰克自从对找回他那失落的棕肤姑娘断了念想，就不再泡「巴尔的摩」了，可偏偏，「巴尔的摩」丢掉执照的那桩事，他卷得很深。杰克跟罗丝（Rose）同居，身不由己地把他推进了一层更雅致的浮华天地。经罗丝和她那伙人引路，他进得了一批号称「顶呱呱」的私酒公寓和私人幽会寓所。
+
 ===Original===
 And Jake was a high favorite wherever he went. There was something so naturally beautiful about his presence that everybody liked and desired him. Buddies, on the slightest provocation, were ready to fight for him, and the girls liked to make an argument around him.
 
@@ -2257,13 +2323,15 @@ Jake had gained admission to Madame Adeline Suarez’s buffet flat, which was in
 
 But Jake’s rough charm could conquer anything.
 ===Chinese===
+
 杰克走到哪儿都是顶招人待见的。他这个人天生带着一种说不出的好看，人人都喜欢他，人人也巴望他。弟兄们为他，芝麻大点儿的由头就肯拔拳相向；姑娘们也爱围着他争来吵去。
 
 杰克得以跨进阿德琳·苏亚雷斯夫人（Madame Adeline Suarez）的私酒公寓，实在是一桩了不起的功业。他是头一个踏上那匹华贵红地毯的码头工人——不管黑的白的。苏亚雷斯夫人只招待有头有脸的黑人玩主，外加下城来的某几路白人客——禁酒令以前的美好老日子里，这路人常来哈莱姆。
 
-“便宜没斤两的黑鬼，我可没工夫搭理，”苏亚雷斯夫人常说。“哪怕他们带着钱来花，我也是宁肯屋里空着，也不要他们这号人陪坐，”苏亚雷斯夫人是佛罗里达来的人家，自称父亲那头有古巴血统。凭这一身异邦血统的名头，她在黑人浪荡世界里那些“青筋隐现”的浅肤色贵族中间，走动得像个女王。
+「便宜没斤两的黑鬼，我可没工夫搭理，」苏亚雷斯夫人常说。「哪怕他们带着钱来花，我也是宁肯屋里空着，也不要他们这号人陪坐，」苏亚雷斯夫人是佛罗里达来的人家，自称父亲那头有古巴血统。凭这一身异邦血统的名头，她在黑人浪荡世界里那些「青筋隐现」的浅肤色贵族中间，走动得像个女王。
 
 可杰克那股粗野的迷人劲儿，什么都能征服。
+
 ===Original===
 “Ofay’s mixing in!” he exclaimed to himself the first night he penetrated into Madame Suarez’s. “But ofay or ofay not, this here is the real stuff,” he reflected. And so many nights he absented himself from the Congo (he had no interest in Rose’s art of flirting money out of hypnotized newcomers) to luxuriate with charmingly painted pansies among the colored cushions and under the soft, shaded lights of Madame Suarez’s speakeasy. It was a new world for Jake and he took it easily. That was his natural way, wherever he went, whatever new people he met. It had helped him over many a bad crossing at Brest at Havre and in London.… Take it easy… take life easy. Sometimes he was disgusted with life, but he was never frightened of it.
 
@@ -2271,11 +2339,13 @@ Jake had never seen colored women so carefully elegant as these rich-browns and 
 
 Here Jake brushed against big men of the colored sporting world and their white friends. That strange un-American world where colored meets and mingles freely and naturally with white in amusement basements, buffet flats, poker establishments. Sometimes there were two or three white women, who attracted attention because they were white and strange to Harlem, but they appeared like faded carnations among those burning orchids of a tropical race.
 ===Chinese===
-“白佬掺和进来了！”头一晚钻进苏亚雷斯夫人家的时候，他对自己惊叹了一句。“可管他白佬不白佬，这儿这才是真货色，”他寻思着。于是多少个夜晚，他撇下「刚果」（the Congo）不去（罗丝那套从被迷得晕头转向的生客手里勾钱的把戏，他毫无兴趣），跑到苏亚雷斯夫人这地下酒吧的彩色软垫中间、柔和的灯影底下，同那些妆点得娇媚动人的脂粉客一起受用。对杰克来说，这是个新世界，而他受得从容自在。他天生就是这份做派，走到哪儿，碰上什么生人，都是如此。多少回险恶的横渡——布雷斯特（Brest）、勒阿弗尔（Havre）、伦敦——都靠它撑了过去。……慢慢来……日子慢慢过。有时候他对生活腻烦透了，可他从来没有怕过它。
+
+「白佬掺和进来了！」头一晚钻进苏亚雷斯夫人家的时候，他对自己惊叹了一句。「可管他白佬不白佬，这儿这才是真货色，」他寻思着。于是多少个夜晚，他撇下「刚果」（the Congo）不去（罗丝那套从被迷得晕头转向的生客手里勾钱的把戏，他毫无兴趣），跑到苏亚雷斯夫人这地下酒吧的彩色软垫中间、柔和的灯影底下，同那些妆点得娇媚动人的脂粉客一起受用。对杰克来说，这是个新世界，而他受得从容自在。他天生就是这份做派，走到哪儿，碰上什么生人，都是如此。多少回险恶的横渡——布雷斯特（Brest）、勒阿弗尔（Havre）、伦敦——都靠它撑了过去。……慢慢来……日子慢慢过。有时候他对生活腻烦透了，可他从来没有怕过它。
 
 杰克从来没见过像苏亚雷斯夫人家这些深棕油亮、奶油黄嫩姑娘们这样精心雅致的黑人女子。她们裹着柔软鲜亮的绸缎，蹬着漂亮的浅口高跟鞋，喝酒喝得那样放浪又那样优雅，撩人心弦。杜松子酒和威士忌在这气氛里仿佛褪去了粗野的烈劲，染上了一层浪漫色彩。女人们的发式各各梳得醒目，手臂、脖颈和胸脯都敷了色，好把各自肤色那份独特的丰润衬托出来。有一个姑娘是苏亚雷斯夫人的心头肉，一群人里数她最黑，看上去就像一尊会呼吸的擦亮青铜雕像。她们那些引人注目的姿态和手势，那深亮亮的描过的眼睛，活像古埃及女子画像里那种美妙绝伦的形影。
 
 在这儿，杰克同黑人浪荡世界的大人物们及其白人朋友摩肩碰面。那是一个怪异的、不美国的世界：在游乐地下室里、私酒公寓里、扑克赌场里，有色人种同白人自由而自然地相遇相混。偶尔有两三个白种女人，因为她们是白人、在哈莱姆显得稀罕，很招人注目，可她们立在那些热带人种灼灼如火的兰花中间，就像蔫了的康乃馨。
+
 ===Original===
 One night Jake noticed three young white men, clean-shaven, flashily-dressed, who paid for champagne for everybody in the flat. They were introduced by a perfectly groomed dark-brown man, a close friend of the boss of the Baltimore. Money seemed worthless to them except as a means of getting fun out of it. Madame Suarez made special efforts to please them. Showed them all of the buffet flat, even her own bedroom. One of them, very freckled and red-haired, sat down to the piano and jazzed out popular songs. The trio radiated friendliness all around them. Danced with the colored beauties and made lively conversation with the men. They were gay and recklessly spendthrift.…
 
@@ -2392,13 +2462,14 @@ To the two white girls that were also taken in the raid the judge remarked that 
 The high point of the case was the indictment of the boss of the Baltimore as accessory to the speakeasy crime. The boss was not convicted, but the Baltimore was ordered to be padlocked. That decision was appealed. But the cabaret remained padlocked. A black member of Tammany had no chances against the Moral Arm of the city.
 The Belt’s cabaret sets licked their lips over the sensation for weeks. For a long time Negro proprietors would not admit white customers into their cabarets and near-white members of the black race, whose features were unfamiliar in Harlem, had a difficult time proving their identity.
 ===Chinese===
-制服警察奉召来了。苏亚雷斯夫人和她的客人们被勒令准备好，下楼去过夜间法庭（Night Court）。女人们请求准许蒙上面纱。整条街上好多扇窗户哗啦啦推起来，一颗颗脑袋探出张望，看囚犯们被塞进候在那儿的出租汽车。女人们怕极了。她们有些是名不副实的“活寡妇”，口称丈夫在什么地方做活。有些是教堂会众。说不定哪一位，在本地社会上还占着一个座次呢！
 
-他们一律罚了款。苏亚雷斯夫人除了罚款，还被发落到布莱克韦尔岛（Blackwell’s Island）去，关了六个月。
+制服警察奉召来了。苏亚雷斯夫人和她的客人们被勒令准备好，下楼去过夜间法庭（Night Court）。女人们请求准许蒙上面纱。整条街上好多扇窗户哗啦啦推起来，一颗颗脑袋探出张望，看囚犯们被塞进候在那儿的出租汽车。女人们怕极了。她们有些是名不副实的「活寡妇」，口称丈夫在什么地方做活。有些是教堂会众。说不定哪一位，在本地社会上还占着一个座次呢！
+
+他们一律罚了款。苏亚雷斯夫人除了罚款，还被发落到布莱克韦尔岛（Blackwell』s Island）去，关了六个月。
 
 对同样在这次查抄中被拿住的两个白种姑娘，法官发了话：可惜他无权下令抽她们鞭子。因为在他看来，那些同有色人种厮混、辱没了自家种族的白种女人，唯有鞭刑才算相称的惩罚。
 
-这案子的高潮，是「巴尔的摩」老板被控为地下酒吧罪的从犯。老板没有定罪，可「巴尔的摩」被下令挂锁查封。裁定提起了上诉。可那家卡巴莱依旧锁着。坦慕尼协会里一名黑人会员，对上这座城市的“道德臂膀”（Moral Arm），毫无胜算。
+这案子的高潮，是「巴尔的摩」老板被控为地下酒吧罪的从犯。老板没有定罪，可「巴尔的摩」被下令挂锁查封。裁定提起了上诉。可那家卡巴莱依旧锁着。坦慕尼协会里一名黑人会员，对上这座城市的「道德臂膀」（Moral Arm），毫无胜算。
 
 一连好几个星期，黑人区的卡巴莱圈子咂着嘴唇，把这桩耸动的新闻品了又品。好长一段日子，黑人老板不让白人顾客进自家的卡巴莱，而黑人里那些近白肤色、面孔在哈莱姆眼生的成员，得费好大的劲才能证明自己的身份。
 
@@ -2411,11 +2482,13 @@ Coming home from work one afternoon, Jake remarked a taxicab just driving away f
 
 “Yep. It was only Gertie Blake.”
 ===Chinese===
+
 一天下午，杰克下工回家，正瞅见一辆出租汽车从他住的那所房子跟前开走。他人还隔着足足一个街区，但他寻思那车停的正是他的门牌。他一走进罗丝（Rose）的房间，立刻嗅出一股生疏的气味。他生着一只对怪味儿灵得出奇的鼻子。罗丝当然向来有客来访。她那个圈子里的姑娘们，也有小伙子。可杰克总觉得，自己的鼻子嗅到了一缕哈莱姆地面上没有的味儿。屋里让烟熏得发闷；烟灰碟里堆满了梅拉克里诺（Melachrino）烟蒂，猩红罩面的长沙发旁拉着一张小桌，桌上搁着吃剩半盒的同样的香烟。桌上还有半瓶杰克自己的苏格兰威士忌，摆着两只杯子。罗丝正站在梳妆台前，拢着她的头发。
 
-“家里来过客人吧？”杰克满不在乎地问。
+「家里来过客人吧？」杰克满不在乎地问。
 
-“可不。就格蒂·布莱克（Gertie Blake）一个。”
+「可不。就格蒂·布莱克（Gertie Blake）一个。」
+
 ===Original===
 Jake knew that Rose was lying. Her visitor had not been Gertie Blake. It had been a man, a strange man, doubtless a white man. Yet he hadn’t the slightest feeling of jealousy or anger, whatever the visitor was. Rose had her friends of both sexes and was quite free in her ways. At the Congo she sat and drank and flirted with many fellows. That was a part of her business. She got more tips that way, and the extra personal bargains that gave her the means to maintain her style of living. All her lovers had always accepted her living entirely free. For that made it possible for her to keep them living carefree and sweet.
 
@@ -2425,13 +2498,15 @@ As Jake was not brutally domineering, she cooled off from him perceptibly. But s
 
 Jake did not care. He did not love her, had never felt any deep desire for her. He had gone to live with her simply because she had asked him when he was in a fever mood for a steady mate. There was nothing about Rose that touched and roused him as his vivid recollection of his charming little brown-skin of the Baltimore. Rose’s room to him was like any ordinary lodging in Harlem. While the room of his little lost brown lived in his mind a highly magnified affair: a bed of gold, fresh, white linen, a magic carpet, all bathed in the rarest perfume.﻿… Rose’s perfume made his nose itch. It was rank.
 ===Chinese===
+
 杰克心里明白，罗丝在扯谎。来的客不是格蒂·布莱克。来的是个男人，一个生人，十有八九是个白人。然而无论来的是谁，他心里竟没泛起一星半点的妒意或火气。罗丝男朋友女朋友都有，行事向来放得开。在「刚果」（the Congo）夜总会，她陪人坐着、喝着，跟许许多多小伙子打情骂俏。那是她营生的一部分。这样小费挣得多，还有额外的私人交易，供她维持那份生活的排场。她那些相好的，向来都认下她这份全然自在的活法。因为正是这样，她才养得起他们，叫他们过得无忧无虑、甜甜蜜蜜。
 
 罗丝对杰克是失望的。她本想叫他照老例那种甜蜜法子过活：凶一凶，时不时揍她一顿，把她的钱从她手里夺走。从前她有过一个粗野的汉子，一身皮革似的棕色，揍她揍得极有规律。有时揍得太狠，她只得一连几天闭门不出；可等上门来的姐妹们到了，她会满心得意地把青一块紫一块的伤痕和乌黑的眼圈亮给她们看。
 
-杰克偏不逞凶称霸，她对他的情分就看得见地凉了下去。可她没法叫他改样儿。她跟姐妹们交心说，他“亲热是好亲热，可”（她用了市井人家惯说的一种省略话）“到底还是个大糊涂蛋”。相好的对她的进项不上心，她觉得这桩营生就没有了滋味。
+杰克偏不逞凶称霸，她对他的情分就看得见地凉了下去。可她没法叫他改样儿。她跟姐妹们交心说，他「亲热是好亲热，可」（她用了市井人家惯说的一种省略话）「到底还是个大糊涂蛋」。相好的对她的进项不上心，她觉得这桩营生就没有了滋味。
 
-杰克满不在乎。他不爱她，对她也从没起过什么深切的欲念。当初搬来跟她住，不过是因为他正犯着渴求一个固定相好的热症，又赶巧是她开口相求。罗丝身上没有一样东西碰得到他、撩得起他，比不得他心头那个鲜灵灵的记忆——“巴尔的摩”夜总会那个迷人的小棕肤宝贝。罗丝的房间在他眼里，不过是哈莱姆一处置寻常的落脚处。而他那走失了的棕色小宝贝的房间，在他心里却是一桩放大了又放大的仙居：一张金床，浆洗一新的雪白亚麻布，一张魔毯，通身浸在最稀罕的香水里。……罗丝的香水呛得他鼻子发痒。那股味儿，太冲了。
+杰克满不在乎。他不爱她，对她也从没起过什么深切的欲念。当初搬来跟她住，不过是因为他正犯着渴求一个固定相好的热症，又赶巧是她开口相求。罗丝身上没有一样东西碰得到他、撩得起他，比不得他心头那个鲜灵灵的记忆——「巴尔的摩」夜总会那个迷人的小棕肤宝贝。罗丝的房间在他眼里，不过是哈莱姆一处寻常的落脚处。而他那走失了的棕色小宝贝的房间，在他心里却是一桩放大了又放大的仙居：一张金床，浆洗一新的雪白亚麻布，一张魔毯，通身浸在最稀罕的香水里。……罗丝的香水呛得他鼻子发痒。那股味儿，太冲了。
+
 ===Original===
 He came home another afternoon and found her with a bright batik kimono carelessly wrapped around her and stretched full-length on the couch. There were Melachrino stubs lying about and his bottle of Scotch was on the mantelpiece. Evidently the strange visitor of the week before had been there again.
 
@@ -2441,13 +2516,15 @@ He came home another afternoon and found her with a bright batik kimono careless
 
 The rebuff hurt Jake. “You slut!” he cried. He went over to the mantelpiece and added, “Youse just everybody’s teaser.”
 ===Chinese===
+
 又过几天，一个下午他回到家，只见她披一件鲜亮的蜡染和服，松松垮垮裹着身子，直挺挺躺在长沙发上。满地滚着梅拉克里诺烟蒂，他那瓶苏格兰威士忌搁在壁炉台上。不用说，上礼拜那个生客又来过了。
 
-“哈罗！”她打个哈欠，弹掉烟灰，接着抽她的烟。一层俏丽的外壳，罩着一副硬实、躁动、麻木不仁的身板儿。然而照样迷人。……就这一刻，就她眼下这副样子，她是撩人的，在他身上勾起了回应。他拖着步子蹭到沙发边，抚弄起她来。
+「哈罗！」她打个哈欠，弹掉烟灰，接着抽她的烟。一层俏丽的外壳，罩着一副硬实、躁动、麻木不仁的身板儿。然而照样迷人。……就这一刻，就她眼下这副样子，她是撩人的，在他身上勾起了回应。他拖着步子蹭到沙发边，抚弄起她来。
 
-“别缠我，人家乏了，”她恶声恶气地呛了一句。
+「别缠我，人家乏了，」她恶声恶气地呛了一句。
 
-这一鼻子灰扎疼了杰克。“你个骚货！”他嚷道。他走到壁炉台跟前，又补上一句：“你如今是谁都要逗一把的公共玩意儿。”
+这一鼻子灰扎疼了杰克。「你个骚货！」他嚷道。他走到壁炉台跟前，又补上一句：「你如今是谁都要逗一把的公共玩意儿。」
+
 ===Original===
 “You got a nearve talking to me that way,” said Rose. “Since when you staht riding the high horse?”
 
@@ -2462,18 +2539,20 @@ Jake gave her two savage slaps full in her face and she dropped moaning at his f
 Walking down the street, he looked at his palms. “Ahm shame o’ you, hands,” he murmured. “Mah mother useter tell me, ‘Nevah hit no woman,’ but that hussy jest made me do it﻿… jest *made* me.﻿… Well, I’d better pull outa that there mud-hole.﻿… It wasn’t what I come back to Gawd’s own country foh. No, sirree! You bet it wasn’t.﻿…”
 ---
 ===Chinese===
-“你倒有胆子这样跟我说话，”罗丝说。“打几时起，你也昂首挺胸骑上高头大马了？”
 
-“要说破你是个什么货色，我还用不着多大的胆子。实打实讲，这会儿我真是腻味透顶，再也没法儿跟你过下去了。”
+「你倒有胆子这样跟我说话，」罗丝说。「打几时起，你也昂首挺胸骑上高头大马了？」
 
-“你这可怜的黑木头疙瘩！”罗丝尖叫。她朝杰克扑将过去，一把抓挠他的脸。
+「要说破你是个什么货色，我还用不着多大的胆子。实打实讲，这会儿我真是腻味透顶，再也没法儿跟你过下去了。」
+
+「你这可怜的黑木头疙瘩！」罗丝尖叫。她朝杰克扑将过去，一把抓挠他的脸。
 
 杰克劈头盖脸给了她两记野蛮的耳光，她呻吟着瘫倒在他脚前。
 
-“瞧见没！这是你自个儿讨来的，”他说。他跨过她的身子，出门去了。
+「瞧见没！这是你自个儿讨来的，」他说。他跨过她的身子，出门去了。
 
-顺着街往前走，他盯住自己两只手掌看。“我替你们害臊，手啊，”他咕哝着。“我妈从前老念叨：‘打死也甭打女人’，可那骚婆娘愣是逼得我下了手……愣是*逼*的。……唉，我还是趁早从那个烂泥坑里拔脚吧。……我回到上帝自家的国度来，可不是图这个。才不是呢，千真万确！你只管放心，不是。……”
+顺着街往前走，他盯住自己两只手掌看。「我替你们害臊，手啊，」他咕哝着。「我妈从前老念叨：『打死也甭打女人』，可那骚婆娘愣是逼得我下了手……愣是*逼*的。……唉，我还是趁早从那个烂泥坑里拔脚吧。……我回到上帝自家的国度来，可不是图这个。才不是呢，千真万确！你只管放心，不是。……」
 ---
+
 ===Original===
 When he returned to the house he heard laughter in the room. Gertie Blake was there and Rose was telling a happy tale. He stood by the closed door and listened for a while.
 
@@ -2483,13 +2562,15 @@ When he returned to the house he heard laughter in the room. Gertie Blake was th
 
 “Didn’t hurt enough. Honey, it’s the first time I ever felt his real strength. A hefty-looking one like him, always acting so nice and proper. I almost thought he was getting sissy. But he’s a *ma‑an* all right.﻿…”
 ===Chinese===
+
 他回到那所房子，听见屋里笑声朗朗。格蒂·布莱克在那儿，罗丝正讲着一桩乐事。他站在掩关的门外，听了一会儿。
 
-“再来一杯，格蒂。跟我在一块儿，千万别来那份儿小家子气的斯文。……哎哟我的妈，亲爱的，他那一顿耳光，真把我打得灵魂出了窍。等我缓醒过来，恨不得去亲他的脚，可他早没影儿了。”
+「再来一杯，格蒂。跟我在一块儿，千万别来那份儿小家子气的斯文。……哎哟我的妈，亲爱的，他那一顿耳光，真把我打得灵魂出了窍。等我缓醒过来，恨不得去亲他的脚，可他早没影儿了。」
 
-“罗丝！你可真没治了。就难道不疼得钻心吗？”
+「罗丝！你可真没治了。就难道不疼得钻心吗？」
 
-“还不够疼呢。宝贝儿，这可是我头一回掂出他真力气的斤两。那么壮实的一条大汉，行事又向来那么和和气气、规规矩矩，我差点儿当他是要变成个娘娘腔了。谁知道他可是个地道的老*爷*们儿，错不了。……”
+「还不够疼呢。宝贝儿，这可是我头一回掂出他真力气的斤两。那么壮实的一条大汉，行事又向来那么和和气气、规规矩矩，我差点儿当他是要变成个娘娘腔了。谁知道他可是个地道的老*爷*们儿，错不了。……」
+
 ===Original===
 A nasty smile stole into Jake’s features. He could not face those women. He left the house again. He strolled down to Dixie Red’s poolroom and played awhile. From there he went with Zeddy to Uncle Doc’s saloon.
 
@@ -2499,13 +2580,15 @@ He went home again and found Rose stunning in a new cloth-of-gold frock shining 
 
 “Kain’t you see?” Jake replied.
 ===Chinese===
-一丝下流的笑意偷偷爬上杰克的嘴角。他没法儿跟那两个女人照面。他又出了门。他遛达到迪克西·雷德（Dixie Red）台球房，打了一会儿球。打那儿，他又跟泽迪一道去了「老杜克」酒馆。
+
+一丝下流的笑意偷偷爬上杰克的嘴角。他没法儿跟那两个女人照面。他又出了门。他遛达到「迪克西·雷德」弹子房，打了一会儿球。打那儿，他又跟泽迪一道去了「老杜克」酒馆。
 
 他又回了一趟家，只见罗丝一身新的金线织锦连衣裙，饰钻闪闪，美艳得晃眼。她正把一朵大大的假黄玫瑰重新别到钉珠的绿头巾侧面。杰克一声不吭，走到衣橱跟前取下提箱，动手把衬衫、内衣、硬领、领带一样样甩到长沙发上。
 
-“你这是撞着哪门子鬼了？”罗丝一个急转身，惊愕地瞪着他，两手死死扒住身后的梳妆台。
+「你这是撞着哪门子鬼了？」罗丝一个急转身，惊愕地瞪着他，两手死死扒住身后的梳妆台。
 
-“你没长眼睛？”杰克答道。
+「你没长眼睛？」杰克答道。
+
 ===Original===
 She moved down on him like a panther, swinging her hips in a wonderful, rhythmical motion. She sprang upon his neck and brought him down.
 
@@ -2520,18 +2603,20 @@ She moved down on him like a panther, swinging her hips in a wonderful, rhythmic
 “Hell with them! I love mah daddy moh’n anything. And mah daddy loves me, don’t he? Daddy!”
 ---
 ===Chinese===
+
 她像一头母豹似的朝他逼近，胯骨摆出妙不可言的节律。她一纵身攀上他的脖颈，把他扑倒在地。
 
-“哦，宝贝儿，你不是为今晚那点儿小别扭跟我怄气吧？”
+「哦，宝贝儿，你不是为今晚那点儿小别扭跟我怄气吧？」
 
-“我不稀罕动手打女人，”杰克喘着粗气的闷嗓子回答。
+「我不稀罕动手打女人，」杰克喘着粗气的闷嗓子回答。
 
-“爹地！就冲这个我更疼你了。”
+「爹地！就冲这个我更疼你了。」
 
-“你会糟蹋了你那身新衣裳，”杰克说，已是绝望的口气。
+「你会糟蹋了你那身新衣裳，」杰克说，已是绝望的口气。
 
-“衣裳叫它见鬼去！我疼我的爹地，疼过一切。我爹地也疼我，对不对？爹地！”
+「衣裳叫它见鬼去！我疼我的爹地，疼过一切。我爹地也疼我，对不对？爹地！」
 ---
+
 ===Original===
 Rose switched on the light and looked at her watch.
 
@@ -2539,11 +2624,13 @@ Rose switched on the light and looked at her watch.
 
 She jumped up and jig-stepped. “I should worry if the Congo﻿… I should worry mumbo-jumbo.”
 ===Chinese===
+
 罗丝啪的一声拧亮电灯，看了看手表。
 
-“我的老天，爹地！咱们这场甜梦做得可够久的！我迟到了两个钟头啦。”
+「我的老天，爹地！咱们这场甜梦做得可够久的！我迟到了两个钟头啦。」
 
-她一蹦而起，踢踏着舞步。“「刚果」嘛，我才不愁呢……愁什么呀，装神弄鬼。”
+她一蹦而起，踢踏着舞步。「「刚果」嘛，我才不愁呢……愁什么呀，装神弄鬼。」
+
 ===Original===
 She smoothed out her frock, arranged her hair, and put the turban on. “Come along to the Congo a little later,” she said to Jake. “Let’s celebrate on champagne.”
 
@@ -2551,11 +2638,12 @@ The door closed on him.﻿…
 
 “O Lawdy!” he yawned, stretched himself, and got up. He took the rest of his clothes out of the closet, picked up the crumpled things from the couch, packed, and walked out with his suitcase.
 ===Chinese===
-她抚平连衣裙，拢好头发，戴上头巾。“待会儿跟我一块儿上「刚果」去，”她对杰克说。“咱们喝香槟庆祝庆祝。”
+
+她抚平连衣裙，拢好头发，戴上头巾。「待会儿跟我一块儿上「刚果」去，」她对杰克说。「咱们喝香槟庆祝庆祝。」
 
 门合上了，把他关在了屋里。……
 
-“哦，老天爷！”他打个哈欠，伸个懒腰，爬起来。他把剩下的衣物从衣橱里取出来，捡起沙发上揉皱的东西，打点停当，拎着提箱走了出去。
+「哦，老天爷！」他打个哈欠，伸个懒腰，爬起来。他把剩下的衣物从衣橱里取出来，捡起沙发上揉皱的东西，打点停当，拎着提箱走了出去。
 
 ## Second Part / 第二部
 
@@ -2637,11 +2725,12 @@ The waiter smiled. He was very friendly. Jake half-sprawled over the table. “W
 “What’s it all about?” Jake demanded, flattening down the book on the table with his friendly paw. The waiter was reading the scene between Fanny and Jean when the lover discovers the letters of his mistress’s former woman friend and exclaims: “Ah *Oui… Sapho… toute la lyre.*…”
 
 ===Chinese===
+
 杰克收场时赢了五块钱。他还了侍者的钱，说：「你这家伙够义气。往后在那个洞口，俺总归照应你。」
 
 侍者微微一笑。他待人很亲热。杰克半个身子趴在桌上。「你念的这是啥玩意儿？俺瞅着就像希腊文。」他一个字母一个字母拼那书名：「*S*-*A*-*P*-*H*-*O*，《萨福》（*Sapho*）。」
 
-「这书讲的啥？」杰克追问，用他那只亲热的大手把书按平在桌上。侍者正读到法妮（Fanny）与让（Jean）之间的一场戏：那做情人的发现了情妇旧日女友的书信，失声惊叹：「Ah *oui… Sapho… toute la lyre*（啊，是的……萨福……整架里拉琴都为她鸣响）……」
+「这书讲的啥？」杰克追问，用他那只亲热的大手把书按平在桌上。侍者正读到法妮（Fanny）与让（Jean）之间的一场戏：那做情人的发现了情妇旧日女友的书信，失声惊叹：「啊，是的……萨福……整架里拉琴都为她鸣响（Ah *oui… Sapho… toute la lyre*）……」
 
 ===Original===
 “It’s a story,” he told Jake, “by a French writer named Alphonse Daudet. It’s about a sporting woman who was beautiful like a rose and had the soul of a wandering cat. Her lovers called her Sapho. I like the story, but I hate the use of Sapho for its title.”
@@ -2679,13 +2768,14 @@ And he told Jake the story of Sappho, of her poetry, of her loves and her passio
 “… Lovely word, eh?”
 
 ===Chinese===
+
 于是他给杰克讲起萨福的故事：讲她的诗，讲她的几段情爱和她对美貌少年法翁（Phaon）的痴恋；还讲她因为爱他，从琉卡狄亚的悬崖纵身跳进了大海。
 
 「她的故事给近代语言留下了两个可爱的词，」侍者说。
 
 「哪两个？」杰克问。
 
-「一个是 Sapphic（萨福体的），一个是 Lesbian（莱斯博斯的）……两个美好的词。」
+「一个是萨福体的（Sapphic），一个是莱斯博斯的（Lesbian）……两个美好的词。」
 
 「那个『莱斯比安』是个啥？」
 
@@ -2727,9 +2817,10 @@ Charmingly, like a child that does not know its letters, Jake turned the pages o
 “You know French?” the waiter asked.
 
 ===Chinese===
+
 「邦波（Bumbole）！这上头印的语言，跟他们嘴里说的差得可老远了。」
 
-「邦波」如今成了杰克爱用的骂语，顶替了从前那些「胡扯」「见鬼」之类的惊叹。自从在「刚果」的那一夜，他听见那个好斗的西印度群岛姑娘尖声叫嚷「俺抽你这个邦波」，他就一直用这个词。朋友们问他是什么意思，他咧嘴一笑：「去问和尚。」
+「邦波」如今成了杰克爱用的骂语，顶替了从前那些「胡扯」「见鬼」之类的惊叹。自从在「刚果」的那一夜，他听见那个好斗的西印度群岛姑娘尖声叫嚷「俺抽你这个邦波」，他就一直用这个词。朋友们问他是什么意思，他咧嘴一笑：「去问那帮追猴子的。」
 
 「你懂法语？」侍者问。
 
@@ -2745,15 +2836,16 @@ Charmingly, like a child that does not know its letters, Jake turned the pages o
 “Hm!” Jake made a face and scratched his head. “*Comprendre pas*, chappie. Tell me in straight United States.”
 
 ===Chinese===
-「*Parlee-vous? Mademoiselle, un baiser, s’il vous plait. Voilà!*（会讲法语么？小姐，赏个吻，劳驾。瞧好！）就会这么几句，还是跟那帮法国佬捡来的。」
+
+「会讲法语么？小姐，赏个吻，劳驾。瞧好！（*Parlee-vous? Mademoiselle, un baiser, s』il vous plait. Voilà!*）就会这么几句，还是跟那帮法国佬捡来的。」
 
 「这么说，你也在那边待过？」
 
-「*Au oui, camarade*（是喽，同志），」杰克满面红光。「俺老远老远跑过大洋那边，去追民主，去追那帮德国佬；到头来两样一样也寻不着，俺就把黑屁股一扭，开小差脱离了美国远征军（A.E.F.）……可你呢！你怎么能把这种玩意儿囫囵个儿啃得下去？那些印出来的字儿，俺从来一丝儿亮也瞅不见，老伙计。*Eh bien. Mais vous compris beaucoup*（呃，好家伙。你可真懂得多）。」
+「是喽，同志（*Au oui, camarade*），」杰克满面红光。「俺老远老远跑过大洋那边，去追民主，去追那帮德国佬；到头来两样一样也寻不着，俺就把黑屁股一扭，开小差脱离了美国远征军（A.E.F.）……可你呢！你怎么能把这种玩意儿囫囵个儿啃得下去？那些印出来的字儿，俺从来一丝儿亮也瞅不见，老伙计。呃，好家伙。你可真懂得多（*Eh bien. Mais vous compris beaucoup*）。」
 
-「*C’est ma langue maternelle*（这是我的母语）。」
+「这是我的母语（*C』est ma langue maternelle*）。」
 
-「嗯？」杰克做了个鬼脸，挠挠头皮。「*Comprendre pas*（俺听不懂），老伙计。跟俺说地道的美利坚话吧。」
+「嗯？」杰克做了个鬼脸，挠挠头皮。「俺听不懂（*Comprendre pas*），老伙计。跟俺说地道的美利坚话吧。」
 
 ===Original===
 “French is my native language. I—”
@@ -2785,9 +2877,10 @@ For the first time he heard the name Toussaint L’Ouverture, the black slave an
 “A black man! A black man! Oh, I wish I’d been a soldier under sich a man!” Jake said, simply.
 
 ===Chinese===
-杰克像个求知若渴的大孩子似的坐着，火车到匹兹堡以前，他学到了许多关于海地的事。他得知法国大革命那股普世的精神，曾远播到那座天涯孤岛，把那里的奴隶托举了起来；得知黑海地的独立，比合众国的独立更富戏剧性、更多姿多彩；得知那是人类「*Liberté, Egalité, Fraternité*（自由、平等、博爱）」的美好理念一次奇异的、几乎无从想象的迸发，撼动过那个浪漫时代的根基。
 
-他头一回听见杜桑·卢维杜尔（Toussaint L’Ouverture）这个名字——一个黑奴，海地奴隶众人的领袖。听见他如何奋战、降服了奴隶主，随后又保护了他们；如何为海地颁定的法令，比《拿破仑法典》含着更多的人间智慧与高贵；如何捍卫他襁褓中的革命，抵御西班牙和英国那两帮秃鹫；如何击溃拿破仑的惩戒远征军；又是如何悲惨地中了文明人的奸计被擒，被解往法国，由拿破仑发落，在一座阴冷的地牢里忧伤而死。
+杰克像个求知若渴的大孩子似的坐着，火车到匹兹堡以前，他学到了许多关于海地的事。他得知法国大革命那股普世的精神，曾远播到那座天涯孤岛，把那里的奴隶托举了起来；得知黑海地的独立，比合众国的独立更富戏剧性、更多姿多彩；得知那是人类「自由、平等、博爱（*Liberté, Egalité, Fraternité*）」的美好理念一次奇异的、几乎无从想象的迸发，撼动过那个浪漫时代的根基。
+
+他头一回听见杜桑·卢维杜尔（Toussaint L』Ouverture）这个名字——一个黑奴，海地奴隶众人的领袖。听见他如何奋战、降服了奴隶主，随后又保护了他们；如何为海地颁定的法令，比《拿破仑法典》含着更多的人间智慧与高贵；如何捍卫他襁褓中的革命，抵御西班牙和英国那两帮秃鹫；如何击溃拿破仑的惩戒远征军；又是如何悲惨地中了文明人的奸计被擒，被解往法国，由拿破仑发落，在一座阴冷的地牢里忧伤而死。
 
 「一个黑人！一个黑人！唉，俺要是当过这号人手底下的兵该有多好！」杰克朴实地说。
 
@@ -2911,13 +3004,14 @@ Jake listened, rapt, without a word of interruption.
 “Never going to stop. I study now all the same when I get a little time. Every free day I have in New York I spend at the library downtown. I read there and I write.”
 
 ===Chinese===
+
 「那你凭俺神圣的护身兔脚的名义说说，你跑来这白佬的哐哐车上干啥？这可不是学生娃待的地方。依俺看，你那边下头那地方，听着比这儿强老鼻子了。」
 
 「山姆大叔把我安在这儿的。」
 
 「你说的山姆大叔是个啥意思？」杰克嚷起来。「别拿这套屁话搪塞俺。」
 
-「我讲给你听吧，」侍者说。「也许你不知道，世界大战那阵子，山姆大叔一把攫住了海地。我父亲在那边做官员。他不愿山姆大叔待在海地，他说了，而且说得响亮。他们叫他闭嘴，他不肯，他们就把他关进了监牢。我哥哥也出了声，美国海军陆战队把他在大街上打死了。大学里再没有人替我付钱，我只好出来做工。Voilà（瞧，就是这样）！」
+「我讲给你听吧，」侍者说。「也许你不知道，世界大战那阵子，山姆大叔一把攫住了海地。我父亲在那边做官员。他不愿山姆大叔待在海地，他说了，而且说得响亮。他们叫他闭嘴，他不肯，他们就把他关进了监牢。我哥哥也出了声，美国海军陆战队把他在大街上打死了。大学里再没有人替我付钱，我只好出来做工。瞧，就是这样（Voilà）！」
 
 「那你就再不念书了？」
 
@@ -3335,12 +3429,12 @@ A moment’s respite.﻿ ﻿…
 ---
 
 ===Chinese===
+
 可他浑身的感官都烧得雪亮。思想并不是美丽而抚慰人心的天使，不是舒缓的音乐、轻盈的笑语，也不是闪着生命奇彩的带翅意象。不。它是苦难，真实得可怕。它从四面八方擒住他，撕咬他。把他推向想象的绝壁。真可怕。他害怕了。因为思想是一只可怖的虎，爪子扒住他那一小份灰质，掐他、撕他，用无情的凶残折磨他。哦，一千个人生的念头，在一个狂乱的嘲弄狂欢会上，齐朝他尖声怪叫！……
 
 他悬在一个悬垂于太空的世界的正中。一行熟悉的诗句像一蓬火苗，照亮了他幻境中那辽阔而拥挤的无垠。
 
-> Et l’âme du monde est dans l’air.
-> ——世界之魂，正在空气之中。
+> 世界之魂，正在空气之中。（*Et l』âme du monde est dans l』air.*）
 
 一瞬的喘息。……
 
@@ -3368,11 +3462,12 @@ A thousand pins were pricking Ray’s flesh and he was shouting for Jake, but hi
 It was high morning and time to go to the train. Jake had picked up the empty little folds of paper from the floor and restored them to his pocket. He knew what had happened to them, and guessed why. He went and called the first and fourth waiters.
 
 ===Chinese===
+
 而世界成了一座蓝色乐园。一切都浸在天堂般绚烂的蓝色里。林莽是蓝的，溪流是蓝的，男人女人和走兽也是蓝的，看着悦目，爱着悦心。他是飞翔的蓝鸟，是恋爱中的蓝蜥蜴。生活满是蓝色的幸福。禁忌、恐怖与刑罚统统化作新的异教欢愉，东方蓝色的狂欢纵欲，遍地奇花红果，有小天使、炽天使、物神、阳具神，和一切至高无上的神祇。……
 
 一千根针在扎雷的皮肉，他大喊着叫杰克，可声音微弱得连自己都听不见。杰克把他搂在怀里，想扶他站起身。他却瘫软下去，靠在铺架上。浑身的肌肉都松了，细胞凉了，生命的节律也被按住了。
 
-已是大天亮，该动身去年边了。杰克把地上的空纸褶拾起来，放回了自己的口袋。他知道那些纸包遭了什么事，也猜得到是为什么。他去叫了一号侍者和四号侍者。
+已是大天亮，该动身去车那边了。杰克把地上的空纸褶拾起来，放回了自己的口袋。他知道那些纸包遭了什么事，也猜得到是为什么。他去叫了一号侍者和四号侍者。
 
 ===Original===
 The chef bulked big in the room, dressed and ready to go to the railroad yards. He gave a contemptuous glance at Jake looking after Ray and said: “Better leave that theah nigger professor alone and come on ’long to the dining-car with us. That theah nigger is dopey from them books o’ hisn. I done told bef oh them books would git him yet.”
@@ -3548,7 +3643,8 @@ The sight of the chef grew more and more unbearable each day to the pantryman. H
 But the chef was hard to “get.” He had made and kept his place by being a perfect brutal machine, with that advantage that all mechanical creatures have over sensitive human beings. One day the pantryman thought he almost had his man. The chef had fed the steward, but kept the boys waiting for their luncheon. The waiters thought that he had one of his ornery spells on and was intentionally punishing them. They were all standing in the pantry, except Ray.
 
 ===Chinese===
-「杂种捞钢镚儿的」这句话，在配膳员心里长成了癌。它扎得深，就因为他是个货真价实的「私生子」，还因为他打心底痛恨他伺候的白人（他把他们一概叫做「白皮老粗」，crackers），痛恨他捞的那些小费。他知道他爹是某一个红脖子的白人，鄙夷他母亲的种族，没为他出过一文、尽过一分力。
+
+「杂种捞钢镚儿的」这句话，在配膳员心里长成了癌。它扎得深，就因为他是个货真价实的「私生子」，还因为他打心底痛恨他伺候的白人（他把他们一概叫做「白佬痞子」，crackers），痛恨他捞的那些小费。他知道他爹是某一个红脖子的白人，鄙夷他母亲的种族，没为他出过一文、尽过一分力。
 
 配膳员眼看厨师长，一天比一天难以忍受。他想过哪天夜里捅了他，或者一枪撂了他。他把怨气养到了发狂的地步，什么事都干得出来。可是黑地里结果了他，仇还不算报。配膳员要这尊活宝活着，好叫他想出一个法子，把他从高枝上羞辱地拽下来。
 
@@ -3750,11 +3846,12 @@ Luncheon was over, all the work was done, everything in order, and the entire cr
 ---
 
 ===Chinese===
+
 一天早晨在华盛顿，送冰的忘了给餐车供冰。班里有个人把一个小铜陀螺带上了餐车，侍者们玩一种叫做「放进拿出」（put-and-take）的简单新玩法，玩得正起劲。配膳员把自己的正事忘了个干净。厨师长到另一节餐车去，给厨房弄到了冰。配膳员再想起冰来，火车已经开出老远，在去纽约的路上了。他想起来，是因为冰激凌正在变软。他从洞口探进头去，向杰克要一块冰。厨师长说不行，冰只够厨房用的。
 
 厨师长带着一种叫人发怵的餍足神情，把恶毒的恨意盯进配膳员那张黄脸。配膳员回瞪着那张奸邪的黑脸，恨得一甩脑袋。冰激凌变得更软了。……
 
-午餐收了场，活计全完，事事齐整，火车到纽约时，全班人马都准备回家了。膳务员想直接回家，可他不得不等着，拿了钥匙去年场去，好让配膳员把冰补上。配膳员在华盛顿的疏忽，还挨了狠狠一顿申斥。……
+午餐收了场，活计全完，事事齐整，火车到纽约时，全班人马都准备回家了。膳务员想直接回家，可他不得不等着，拿了钥匙去车场去，好让配膳员把冰补上。配膳员在华盛顿的疏忽，还挨了狠狠一顿申斥。……
 
 ---
 
@@ -3776,11 +3873,12 @@ The chef and the pantryman returned together with the large baskets of provision
 A yellow girl passed by and waved a smile at the chef. He grinned, his teeth champing his cigar. The chef hated yellow men with “cracker” hatred, but he loved yellow women with “cracker” love. His other love was gin. But he never carried a liquor flask on the diner, because it was against regulations. And he never drank with any of the crew. He drank alone. And he did other things alone. In Philadelphia or Washington he never went to a buffet flat with any of the men.
 
 ===Chinese===
+
 一天早晨，二厨和四厨双双「撂了挑子」，都没来上工。膳务员向补给站监督订了两名厨子。杰克留在厨房里干活，厨师长和配膳员去仓库领全趟的货。……
 
 厨师长和配膳员提着全趟吃用的大筐子一块儿回来了。鸡蛋是厨师长亲手拎的，装在一只齐整的箱子里。他想起忘拿咖啡，就打发杰克回仓库去取。然后他开始归置厨房里的东西。配膳员归置配膳间里的。……
 
-一个黄皮姑娘打窗前走过，朝厨师长抛来一个笑。他咧嘴一乐，牙齿咬得雪茄咯咯响。厨师长怀着「白皮老粗」式的恨厌恶黄皮男人，却怀着「白皮老粗」式的热爱恋黄皮女人。他的另一宗爱是杜松子酒。可他从不在餐车上带酒瓶，因为违犯规章。他也从不跟班里人喝酒。他一个人喝。别的事他也一个人干。在费城或华盛顿，他从不跟班里的爷们儿一道上私酒公寓。
+一个黄皮姑娘打窗前走过，朝厨师长抛来一个笑。他咧嘴一乐，牙齿咬得雪茄咯咯响。厨师长怀着「白佬痞子」式的恨厌恶黄皮男人，却怀着「白佬痞子」式的热爱恋黄皮女人。他的另一宗爱是杜松子酒。可他从不在餐车上带酒瓶，因为违犯规章。他也从不跟班里人喝酒。他一个人喝。别的事他也一个人干。在费城或华盛顿，他从不跟班里的爷们儿一道上私酒公寓。
 
 ===Original===
 The girls working in the yards were always flirting with him. He fascinated them, perhaps because he was so Congo mask-like in aspect and so duty-strict. They could often wheedle something nice out of other chefs, but nothing out of *the* chef. He would rather give them his money than a piece of the company’s raw meat. The chef was generous in his way; Richmond Pete, who owned the saloon near the yards in Queensborough, could attest to that. He had often gossiped about the chef. How he “blowed them gals that he had a crush on in the family room and danced an elephant jig while the gals were pulling his leg.”
@@ -3792,7 +3890,8 @@ In that moment the pantryman made a lightning-bolt move; and shut down the littl
 ---
 
 ===Chinese===
-车场里做工的姑娘们总爱跟他打情骂俏。他迷得住她们，也许因为他那张脸活像刚果面具，人又铁面守职。她们常常能从别的厨师长那儿磨到点好东西，却从*这位*厨师长身上什么也磨不着。他宁可把自己的钱给她们，也不给公司一块生肉。厨师长自有他的大方；昆斯区车场附近开酒馆的里士满·皮特（Richmond Pete）可以作证。他常常讲起这位厨师长的闲话，说他怎样「在里屋里跟他迷上的那几个姑娘吹嘘，姑娘们一边拉扯着他的腿逗弄，他一边跳大象快步舞」。
+
+车场里做工的姑娘们总爱跟他打情骂俏。他迷得住她们，也许因为他那张脸活像刚果面具，人又铁面守职。她们常常能从别的厨师长那儿磨到点好东西，却从*这位*厨师长身上什么也磨不着。他宁可把自己的钱给她们，也不给公司一块生肉。厨师长自有他的大方；昆斯区车场附近开酒馆的里士满·皮特（Richmond Pete）可以作证。他常常讲起这位厨师长的闲话，说他怎样「在里屋里阔绰地请他迷上的那几个姑娘吃喝，姑娘们一边拿他开涮，他一边跳大象快步舞」。
 
 从窗口朝厨师长招手的那个黄皮姑娘长得俏。她那一下招手，把他那张脸变成了一件咧着大嘴傻笑的东西。他跨出厨房一步，去跟她腻歪几句。
 
@@ -3812,7 +3911,8 @@ The chef’s lower lip had flopped low down, dripping, and the cigar had fallen 
 “Hell!” The steward dashed out of the pantry to cut all the egg dishes off the bill. The passengers were getting clamorous. The waiters were asking those who had ordered eggs to change to something else. …
 
 ===Chinese===
-列车向西飞驰。晚餐的头一遍吆喝已经喊过，餐室里已经坐得满满当当。各式各样鸡蛋的吆喝喊出去六七遍还不止，厨师长才发现那一篮鸡蛋不见了。厨师长叫配膳员去请膳务员。配膳员心神古怪地恍惚着，连膳务员红得像根小萝卜把头探进来时，配膳间和厨房里正闹得天翻地覆这回事都忘了。
+
+列车向西飞驰。晚餐的头一遍吆喝已经喊过，餐室里已经坐得满满当当。各式各样鸡蛋的吆喝喊出去六七遍还不止，厨师长才发现那一篮鸡蛋不见了。厨师长叫配膳员去请膳务员。配膳员心神古怪地恍惚着，把这事忘了。等膳务员红得像根小萝卜把头探进来时，配膳间和厨房里早已乱作一团。
 
 厨师长的下嘴唇耷拉得低低的，往下滴着水，雪茄掉到什么地方去了。「把那些蛋从账上划掉吧，法雷尔先生。老天爷！」他呻吟道，「那些蛋千真万确是俺亲手拎上车的，眼下俺却不知道它们哪儿去了。」
 
@@ -3834,9 +3934,10 @@ Only Jake was keeping his head in the kitchen. He was acting second cook, for th
 “And he’ll break his black hide getting down,” the pantryman replied, bitterly.
 
 ===Chinese===
+
 膳务员提议搜一搜配膳间。配膳间翻了个底朝天。「它们不在那儿，除非长了脚自己走了。天上的老天爷哟！」厨师长呻吟道。「这事儿又深又邪，俺知道，因为俺就没出过这间厨房。」他同黄皮姑娘那一小段调笑，从他记忆里抹得干干净净。
 
-只有杰克在厨房里还保持着清醒。他在代理二厨，因为膳务员没能补上一个。他补来的那个四厨是新入这一行的，站在那里，眼见得精明，一张嘴却张得老大。
+只有杰克在厨房里还保持着清醒。他在代理二厨，因为膳务员没能补上一个。他补来的那个四厨是新入这一行的，站在那里，脑袋显眼地窄长，一张嘴张得老大。
 
 「你到底是见的哪门子鬼，就不干点活儿，黑鬼？」厨师长吼道，嘴角泛着白沫。
 
@@ -3960,10 +4061,11 @@ One night in Philadelphia Jake breezed into the waiters’ quarters in Market St
 “What for?”
 “A li’l fun. I knows a swell outfit I wanta show you.”
 ===Chinese===
+
 一天夜里，在费城，杰克一阵风似的闯进市场街（Market Street）的侍者宿舍，来找雷。时候已经不早了。雷睡下了。杰克把他拽了起来。
-“快从那上头起来，你这懒骨头。咱们上费城北区逛去。”
-“干什么去？”
-“找点小乐子呗。我知道一处顶呱呱的场子，正想带你去见识见识。”
+「快从那上头起来，你这懒骨头。咱们上费城北区逛去。」
+「干什么去？」
+「找点小乐子呗。我知道一处顶呱呱的场子，正想带你去见识见识。」
 
 ===Original===
 “Anything new?”
@@ -3972,11 +4074,12 @@ One night in Philadelphia Jake breezed into the waiters’ quarters in Market St
 “Come on. Don’t be so particular about you’ person. You gotta go with me.”
 “I have a girl in New York.”
 ===Chinese===
-“有什么新鲜玩意儿没有？”
-“*新鲜*不新鲜，老伙计，我说不好；可我知道，就在第十五街上，有一个*好*场子。”
-“嗬，那儿的花样我全知道。我不想去。”
-“走吧。别把你自个儿那身子看得那么金贵。你非得陪我走一趟不可。”
-“我在纽约有个姑娘。”
+
+「有什么新鲜玩意儿没有？」
+「*新鲜*不新鲜，老伙计，我说不好；可我知道，就在第十五街上，有一个*好*场子。」
+「嗬，那儿的花样我全知道。我不想去。」
+「走吧。别把你自个儿那身子看得那么金贵。你非得陪我走一趟不可。」
+「我在纽约有个姑娘。」
 
 ===Original===
 “Tha’s awright. This is Philly.”
@@ -3987,11 +4090,12 @@ One night in Philadelphia Jake breezed into the waiters’ quarters in Market St
 
 ---
 ===Chinese===
-“那不打紧。这儿可是费城。”
-“我跟你说，杰克，那路货色对我没有一点乐子。她们只会叫我腻烦，就跟巴尔的摩那一晚一样。”
-“嗐，我告诉你，这儿的这些小妞可不一样。走吧，咱们离开这倒霉窝棚，快活它一夜。明天咱们整天歇班待着呢。”
-“再说，她们有些人会说些烂污话。模样嘛，倒也够标致，这没说的，可她们嘴里装的是脏货色，我就受不了这个。”
-“那边的娘们儿不一样，老伙计。这话我敢亲着《圣经》赌咒。走吧，快点儿。我一个人去多没意思。”
+
+「那不打紧。这儿可是费城。」
+「我跟你说，杰克，那路货色对我没有一点乐子。她们只会叫我腻烦，就跟巴尔的摩那一晚一样。」
+「嗐，我告诉你，这儿的这些小妞可不一样。走吧，咱们离开这倒霉窝棚，快活它一夜。明天咱们整天歇班待着呢。」
+「再说，她们有些人会说些烂污话。模样嘛，倒也够标致，这没说的，可她们嘴里装的是脏货色，我就受不了这个。」
+「那边的娘们儿不一样，老伙计。这话我敢亲着《圣经》赌咒。走吧，快点儿。我一个人去多没意思。」
 
 ---
 
@@ -4003,11 +4107,12 @@ Jake grinned, prancing a little, as if he were going to do the old cakewalk.
 “Bring him over here and sit down,” Madame Laura commanded.
 She was a big-boned woman, but very agile. A long, irregular, rich-brown face, roving black eyes, deep-set, and shiny black hair heaped upon her head. She wore black velvet, a square-cut blouse low down on her breasts, and a string of large coral beads. The young girls of that house envied her finely-preserved form and her carriage and wondered if they would be anything like that when they reached her age.
 ===Chinese===
+
 他们去了第十五街上的一座宅子。刚进门，杰克就叫一个黑白混血的女人迎面招呼上了，她正当中年，精力饱满。
-“哎哟，*你*这偷心的贼！好些好些年没见着你啦。今儿晚上，你我非来一场痛闹不可。”
+「哎哟，*你*这偷心的贼！好些好些年没见着你啦。今儿晚上，你我非来一场痛闹不可。」
 杰克咧嘴一笑，昂首蹦跶了一下，像要来一段老步态舞（cakewalk）似的。
-“喂，劳拉，这是我朋友，”他随随便便把雷引见了一句。
-“带他上这儿来坐，”劳拉妈妈（Madame Laura）发话道。
+「喂，劳拉，这是我朋友，」他随随便便把雷引见了一句。
+「带他上这儿来坐，」劳拉妈妈（Madame Laura）发话道。
 她是个骨架粗大的女人，动作却十分敏捷。一张狭长的、线条不规整的深棕色脸膛，一双黑眼睛陷得很深，滴溜溜地转，乌亮的黑发在头顶堆成一座小山。她穿一身黑丝绒，方裁的宽罩衫开得很低，一直敞到乳房底下，脖颈上挂一串大颗的珊瑚珠子。宅子里那班年轻姑娘个个眼红她保养得极好的身段和那副仪态，心里嘀咕，不知自己到了她那个岁数，能有几分她那样的光景。
 
 ===Original===
@@ -4018,11 +4123,12 @@ The interior of this house gave Ray a shock. It looked so much like a comfortabl
 “I’ll show you just what I’m going to do with you for forgetting me so long.”
 She got up and went into an adjoining room. When she returned an attractively made-up brown girl followed her carrying a tray with glasses and a bottle of champagne.… The cork hit the ceiling, *bang*! And deftly the woman herself poured the foaming liquor without a wasted drop.
 ===Chinese===
-这座宅子的内里叫雷吃了一惊。它看上去多么像一处舒舒服服的包饭公寓，人人欢欢喜喜，一班娇俏风骚的姑娘穿着花红柳绿的连衫裙跑堂伺候。……屋里有几对打情骂俏的男女，两拨打牌的男人，姑娘们绕着他们打转。一个眉眼俊俏的黑人妇人端着三明治、杜松子酒和瓶装啤酒来回张罗。钢琴前头，一个瘦长的黄皮小伙子正弹着一支“布鲁斯”。……一场惬意的家庭酒会，同巴尔的摩、新奥尔良、查尔斯顿、里士满，甚至华盛顿特区那一阶层的有色人种家里的任何一场都不相上下。自然，跟纽约不同——纽约把各色人等都揉进它自家那股狂热的节奏里。可便是纽约，用它那座大都会的大磨盘碾过千千万万各色人等，也夺不走黑人与生俱来的色彩和笑声。
-“我这朋友不过陪我来做个伴儿，”杰克对那女人说。“他不是这里头的熟客——你明白我的意思吧？我要人家好好待他。”
-“在这儿他受的款待，比在教堂里还强。”她笑了，拿拖鞋尖碰了碰雷的小腿肚。
-“你打算跟我闹一场什么样的痛闹哇？”杰克追问。
-“你忘了我这么久，我正要让你瞧瞧，我会拿你怎么办。”
+
+这座宅子的内里叫雷吃了一惊。它看上去多么像一处舒舒服服的包饭公寓，人人欢欢喜喜，一班娇俏风骚的姑娘穿着花红柳绿的连衫裙跑堂伺候。……屋里有几对打情骂俏的男女，两拨打牌的男人，姑娘们绕着他们打转。一个眉眼俊俏的黑人妇人端着三明治、杜松子酒和瓶装啤酒来回张罗。钢琴前头，一个瘦长的黄皮小伙子正弹着一支「布鲁斯」。……一场惬意的家庭酒会，同巴尔的摩、新奥尔良、查尔斯顿、里士满，甚至华盛顿特区那一阶层的有色人种家里的任何一场都不相上下。自然，跟纽约不同——纽约把各色人等都揉进它自家那股狂热的节奏里。可便是纽约，用它那座大都会的大磨盘碾过千千万万各色人等，也夺不走黑人与生俱来的色彩和笑声。
+「我这朋友不过陪我来做个伴儿，」杰克对那女人说。「他不是这里头的熟客——你明白我的意思吧？我要人家好好待他。」
+「在这儿他受的款待，比在教堂里还强。」她笑了，拿拖鞋尖碰了碰雷的小腿肚。
+「你打算跟我闹一场什么样的痛闹哇？」杰克追问。
+「你忘了我这么久，我正要让你瞧瞧，我会拿你怎么办。」
 她立起身，走进隔壁一间屋子。回来的时候，一个妆扮得娇艳动人的棕肤姑娘跟在后头，托着一只盘子，搁着几只酒杯和一瓶香槟。……瓶塞砰的一声蹦上天花板！女主人亲自动手，手腕子麻利地把冒着泡沫的酒斟出来，一滴也没糟蹋。
 
 ===Original===
@@ -4033,12 +4139,13 @@ Affectionately she put her arm around him and poured out a small glass of champa
 “He’s my son,” responded Madame Laura. “Clever kid, too. He loves books.”
 “Ray will like him, then,” said Jake. “Books is his middle name.”
 ===Chinese===
-“瞧！这就是咱们的痛闹，”她说。“我、你，还有你这位朋友。就算他还是个雏儿，也不碍事。我知道你决不会带着个傻蛋到处晃。”
-“也给我来点儿，”一个暗金肤色的男孩凭空冒了出来，凑到劳拉妈妈身边，讨要酒喝。他约莫十一岁。
+
+「瞧！这就是咱们的痛闹，」她说。「我、你，还有你这位朋友。就算他还是个雏儿，也不碍事。我知道你决不会带着个傻蛋到处晃。」
+「也给我来点儿，」一个暗金肤色的男孩凭空冒了出来，凑到劳拉妈妈身边，讨要酒喝。他约莫十一岁。
 她慈爱地搂住他，给他斟了小半杯香槟。男孩单薄得叫人心酸；一双眼睛含着困倦的忧伤。他像一支在沼泽里渐渐枯萎的芦苇。
-“他是谁？”雷问。
-“是我儿子，”劳拉妈妈答道。“还是个机灵鬼呢。他爱书。”
-“那雷准喜欢他，”杰克说。“书就是他的命根子。”
+「他是谁？」雷问。
+「是我儿子，」劳拉妈妈答道。「还是个机灵鬼呢。他爱书。」
+「那雷准喜欢他，」杰克说。「书就是他的命根子。」
 
 ===Original===
 Ray suddenly felt a violent dislike for the atmosphere. At first he had liked the general friendliness and warmth and naturalness of it. All so different from what he had expected. But something about the presence of the little boy there and his being the woman’s son disgusted him. He could not analyse his aversion. It was just an instinctive, intolerant feeling that the boy did not belong to that environment and should not be there.
@@ -4066,6 +4173,7 @@ They were dancing. The little yellow girl, her legs kicked out at oblique angles
 
 In the middle of the floor, a young railroad porter had his hand flattened straight down the slim, cerise-chiffoned back of a brown girl. Her head was thrown back and her eyes held his gleaming eyes. Her lips were parted with pleasure and they stood and rocked in an ecstasy. Their feet were not moving. Only their bodies rocked, rocked to the “blues.”…
 ===Chinese===
+
 雷觉得自己孤单单的，有点自怜。人既然到了这儿，他倒愿意叫这气氛里的精灵碰上一碰，像杰克那样，自然而然地落进它的节奏里去。他也羡慕杰克。哪怕就这一夜，他也想变成他的样子。……
 他们在跳舞。那个小小的黄皮姑娘，两腿斜斜地踢出去，眼看着就要从那大块头黑汉子身上跌穿过去。
 
@@ -4074,7 +4182,7 @@ In the middle of the floor, a young railroad porter had his hand flattened strai
 
  咱们像多子的藤儿缠啊绕。
 
-舞场中央，一个年轻的铁路搬运夫把手掌平平地紧贴着一个棕肤姑娘那薄薄的、罩着樱桃红雪纺绸的脊背。她的头向后仰着，一双眼睛钩住他那双闪亮的眼睛。她的嘴唇乐得微微张开，两人立着摇荡，摇荡得出了神。他们的脚一动不动。只有身子在摇，和着那支“布鲁斯”摇啊摇。……
+舞场中央，一个年轻的铁路搬运夫把手掌平平地紧贴着一个棕肤姑娘那薄薄的、罩着樱桃红雪纺绸的脊背。她的头向后仰着，一双眼睛钩住他那双闪亮的眼睛。她的嘴唇乐得微微张开，两人立着摇荡，摇荡得出了神。他们的脚一动不动。只有身子在摇，和着那支「布鲁斯」摇啊摇。……
 
 ===Original===
 Ray remarked that Jake was not in the room, nor was Madame Laura in evidence. A girl came to him. “Why is you so all by you’self, baby? Don’t you wanta dance some? That there is some more temptation ‘blues.’”
@@ -4084,12 +4192,13 @@ Tickling, enticing syncopation. Ray felt that he ought to dance to it. But some 
 She beckoned to the happy-faced woman.
 “Virginia Dare.”
 ===Chinese===
-雷留意到杰克不在屋里，劳拉妈妈也不见了影儿。一个姑娘朝他走来。“宝贝儿，你怎么孤零零一个人杵着呀？不想再跳跳吗？那又是一支勾人的‘布鲁斯’。”
+
+雷留意到杰克不在屋里，劳拉妈妈也不见了影儿。一个姑娘朝他走来。「宝贝儿，你怎么孤零零一个人杵着呀？不想再跳跳吗？那又是一支勾人的『布鲁斯』。」
 撩人的、勾魂的切分音。雷觉得他本该和着它跳起来。可有什么怪东西拽着他，不让他把这姑娘搂进怀里。
-“那么喝点儿什么，好不好？”他给自己找了个台阶下。
-“好——吧，”她失望地拖长了调子。
+「那么喝点儿什么，好不好？」他给自己找了个台阶下。
+「好——吧，」她失望地拖长了调子。
 她朝满脸喜气的妇人打了个手势。
-“来弗吉尼亚·戴尔（Virginia Dare）。”
+「来弗吉尼亚·戴尔（Virginia Dare）。」
 
 ===Original===
 “I’ll have some, too,” Ray said.
@@ -4098,10 +4207,11 @@ Another brown girl joined them.
 “Why, certainly,” he answered.
 The woman brought two glasses of Virginia Dare and Ray ordered a third.
 ===Chinese===
-“我也来一点儿，”雷说。
+
+「我也来一点儿，」雷说。
 另一个棕肤姑娘也凑了过来。
-“也替我姐妹买一杯，行不？”头一个姑娘问。
-“哦，那还用说，”他答道。
+「也替我姐妹买一杯，行不？」头一个姑娘问。
+「哦，那还用说，」他答道。
 妇人端来两杯弗吉尼亚·戴尔，雷又要了第三杯。
 
 ===Original===
@@ -4121,12 +4231,13 @@ The policeman, twirling his baton, marched to a table and sat down with Madame L
 “You said it, honey-stick. There are no cops in Philly going to mess with this girl. Ain’t it the truth, Pat?” Madame Laura twisted the policeman’s ear and bridled.
 “I know it’s the Bible trute,” the happy-faced black lady chanted in a sugary voice, setting a bottle of champagne and glasses upon the table and seating herself familiarly beside the policeman.
 ===Chinese===
-“抄场子啦！”一声尖叫。后门口立着一个警察，白人，全副制服，笑眯眯地打量着满场的景象。一阵狂乱，帽子外衣乱抓一气。老资格们吃吃地笑，耸耸肩膀，坐在原处没动。劳拉妈妈把那警察一把推开。
-“都把裤腰带扎紧，你们大伙儿接着乐你们的。怎么啦？见了制服就发怵？帕特——她转向那警察——你干嘛要吓唬这一屋子人呀？过来，跟我上这儿来。”
+
+「抄场子啦！」一声尖叫。后门口立着一个警察，白人，全副制服，笑眯眯地打量着满场的景象。一阵狂乱，帽子外衣乱抓一气。老资格们吃吃地笑，耸耸肩膀，坐在原处没动。劳拉妈妈把那警察一把推开。
+「都把裤腰带扎紧，你们大伙儿接着乐你们的。怎么啦？见了制服就发怵？帕特，」——她转向那警察——「你干嘛要吓唬这一屋子人呀？过来，跟我上这儿来。」
 警察转着警棍，迈到一张桌前，挨着劳拉妈妈坐下了。
-“乖乖！”杰克也坐下了。“下回告诉他们，拉火警别拉得那么响。”
-“可不是嘛，蜜棍儿。费城没有哪个警察敢来招惹你家姑奶奶。是不是这个理儿，帕特？”劳拉妈妈拧住警察的耳朵，扬起脸端起娇态。
-“这就是《圣经》一样的真理，”满脸喜气的黑人太太用甜腻腻的嗓音念诵着，把一瓶香槟和几只杯子摆上桌，亲亲热热地在警察身边坐下来。
+「乖乖！」杰克也坐下了。「下回告诉他们，拉火警别拉得那么响。」
+「可不是嘛，蜜棍儿。费城没有哪个警察敢来招惹你家姑奶奶。是不是这个理儿，帕特？」劳拉妈妈拧住警察的耳朵，扬起脸端起娇态。
+「这就是《圣经》一样的真理，」满脸喜气的黑人太太用甜腻腻的嗓音念诵着，把一瓶香槟和几只杯子摆上桌，亲亲热热地在警察身边坐下来。
 
 ===Original===
 The champagne foamed in the four glasses.
@@ -4134,9 +4245,10 @@ The champagne foamed in the four glasses.
 “Gone, maybe. Don’t worry,” said Madame Laura. “Drink!”
 Four brown hands and one white. Chink!
 ===Chinese===
+
 香槟在四只杯子里冒着泡沫。
-“我那小老伙计呢？”杰克问。
-“走了吧，兴许。别操心，”劳拉妈妈说。“喝！”
+「我那小老伙计呢？」杰克问。
+「走了吧，兴许。别操心，」劳拉妈妈说。「喝！」
 四只棕色的手，一只白的。叮！
 
 ===Original===
@@ -4153,9 +4265,10 @@ Four brown hands and one white. Chink!
 
  Niggers and Irish will always be happy.”
 ===Chinese===
-“敬你，帕特，”劳拉妈妈喊道。“我父系那一头有爱尔兰血统呢。”她举杯念道：
 
-> “菲利克西，弗拉克西，弗利赛，
+「敬你，帕特，」劳拉妈妈喊道。「我父系那一头有爱尔兰血统呢。」她举杯念道：
+
+> 「菲利克西，弗拉克西，弗利赛，
  
 
  喝起来要痛快又自在，
@@ -4164,7 +4277,7 @@ Four brown hands and one white. Chink!
  菲利开头，弗拉克收梢要爽快，
  
 
- 黑鬼加爱尔兰，永远乐开怀。”
+ 黑鬼加爱尔兰，永远乐开怀。」
 
 ===Original===
 The policeman swallowed his champagne at a gulp and got up. “Gotta go now. Time for duty.”
@@ -4173,9 +4286,10 @@ The policeman swallowed his champagne at a gulp and got up. “Gotta go now. Tim
 
 ---
 ===Chinese===
-警察把香槟一口灌下肚，站起身来。“这会儿得走了。当值的时辰到了。”
-“你待他这么好。这是为了爱呢，还是为了他罩着你？”杰克问。
-“他爱的是*她*”——劳拉妈妈朝那位如今忸怩作态、帮她料理的太太努了努嘴——“可他保护的是*我*。好多年好多年了，除了巧克力色的皮肉，我对别的皮肉早没了爱的兴致。懂吗？”
+
+警察把香槟一口灌下肚，站起身来。「这会儿得走了。当值的时辰到了。」
+「你待他这么好。这是为了爱呢，还是为了他罩着你？」杰克问。
+「他爱的是*她*」——劳拉妈妈朝那位如今忸怩作态、帮她料理的太太努了努嘴——「可他保护的是*我*。好多年好多年了，除了巧克力色的皮肉，我对别的皮肉早没了爱的兴致。懂吗？」
 
 ---
 
@@ -4187,12 +4301,13 @@ When Jake returned to the quarters he found Ray sleeping quietly. He did not dis
 “No, I left before that, I guess. Didn’t even smell one walking all the way to the quarters in Market Street.”
 “Why’d you beat it? One o’ the li’l chippies had a crush on you. Oh, boy! and she was some piece to look at.”
 ===Chinese===
+
 杰克回到宿舍，见雷睡得安安静静。他没有搅扰他。第二天早上，两人一道朝车场走去。
-“昨儿夜里，那警察把你也给吓着了？”杰克问。
-“什么警察？”
-“哦，你没瞧见他？那儿有个警察，有人扯着嗓子喊‘抄场子啦！’把大伙儿都吓坏了。我还当你早就一溜烟儿从那儿抽了身呢。”
-“没有，我猜我走在那前头。一路走回市场街的宿舍，连一个警察味儿也没闻到。”
-“那你干嘛要溜？有个小妞叫你给迷上了。嚯，好家伙！那可是个瞧着就够味儿的尤物。”
+「昨儿夜里，那警察把你也给吓着了？」杰克问。
+「什么警察？」
+「哦，你没瞧见他？那儿有个警察，有人扯着嗓子喊『抄场子啦！』把大伙儿都吓坏了。我还当你早就一溜烟儿从那儿抽了身呢。」
+「没有，我猜我走在那前头。一路走回市场街的宿舍，连一个警察味儿也没闻到。」
+「那你干嘛要溜？有个小妞叫你给迷上了。嚯，好家伙！那可是个瞧着就够味儿的尤物。」
 
 ===Original===
 “I know it. She was kind of nice. But she had some nasty perfume on her that turned mah stomach.”
@@ -4202,12 +4317,13 @@ When Jake returned to the quarters he found Ray sleeping quietly. He did not dis
 “I mean if sometimes you don’t feel as I felt last night?”
 “Lawdy no. Young and pretty is all I feel.”
 ===Chinese===
-“我知道。她倒有几分好。可她身上那种香水忒冲，熏得我直犯恶心。”
-“老伙计，你这人真怪，”杰克品评了一句。
-“怎么，难道你就从来没有过那种感觉——一下子把你整个人往里一翻，叫你孤零零、没了依靠？”
-“你这话是什么意思？”
-“我是说，你有没有时候，也像昨儿晚上的我那样感觉？”
-“老天爷，没有。我就觉着年轻、标致，别的什么也没有。”
+
+「我知道。她倒有几分好。可她身上那种香水忒冲，熏得我直犯恶心。」
+「老伙计，你这人真怪，」杰克品评了一句。
+「怎么，难道你就从来没有过那种感觉——一下子把你整个人往里一翻，叫你孤零零、没了依靠？」
+「你这话是什么意思？」
+「我是说，你有没有时候，也像昨儿晚上的我那样感觉？」
+「老天爷，没有。我就觉着年轻、标致，别的什么也没有。」
 
 ===Original===
 They stopped in a saloon. Jake had a small whisky and Ray an eggnog.
@@ -4217,12 +4333,13 @@ They stopped in a saloon. Jake had a small whisky and Ray an eggnog.
 “She was certainly nice to you last night. And the girls were nice, too. It was just like a jolly parlor social.”
 “Oh, sure! Them gals not all in the straight business, you know. Some o’ them works and just go there for a good time, a li’l extra stuff.… It ain’t like that nonetall ovah in Europe, chappie. They wouldn’t ’a’ treated you so nice. Them places I sampled ovah there was all straight raw business and no camoflage.”
 ===Chinese===
+
 他们进了一家酒馆歇脚。杰克要了一小杯威士忌，雷要了一杯蛋酒。
-“可劳拉妈妈不年轻了呀，”雷接着说。
-“不年轻？”杰克龇出一口白牙。“叫她跟顶年轻的几个过过招，我押她赢。她是个奇女子，老伙计。她那血就像上好的酒一样带劲儿。她还送了我一件礼呢。瞧瞧这个。”杰克从口袋里掏出一条可爱的青灰色领带，洒满了红点点。雷捻了捻，货色真精致。
-“要是我有那当小白脸的心思，我就用不着干活了，老伙计，”杰克走着，神气地摇摆着身子。“可照我说，那是小不点儿逞风流的营生。我干不来。”
-“昨儿晚上她待你的确好。姑娘们也都和气。简直就是一场快快活活的客厅交谊会。”
-“哦，那可不！你要知道，那些姑娘不全是干那正经营生的。有的有自己的活儿干，上那儿不过是图个快活，找点外快添补。……欧洲那边可压根儿不是这么回事，老伙计。他们才不会把你招待得那么周到。我在那边尝过的那些地方，全是赤裸裸的现钱买卖，没有一点遮掩。”
+「可劳拉妈妈不年轻了呀，」雷接着说。
+「不年轻？」杰克龇出一口白牙。「叫她跟顶年轻的几个过过招，我押她赢。她是个奇女子，老伙计。她那血就像上好的酒一样带劲儿。她还送了我一件礼呢。瞧瞧这个。」杰克从口袋里掏出一条可爱的青灰色领带，洒满了红点点。雷捻了捻，货色真精致。
+「要是我有那当小白脸的心思，我就用不着干活了，老伙计，」杰克走着，神气地摇摆着身子。「可照我说，那是小不点儿逞风流的营生。我干不来。」
+「昨儿晚上她待你的确好。姑娘们也都和气。简直就是一场快快活活的客厅交谊会。」
+「哦，那可不！你要知道，那些姑娘不全是干那正经营生的。有的有自己的活儿干，上那儿不过是图个快活，找点外快添补。……欧洲那边可压根儿不是这么回事，老伙计。他们才不会把你招待得那么周到。我在那边尝过的那些地方，全是赤裸裸的现钱买卖，没有一点遮掩。」
 
 ===Original===
 “Did you prefer them?”
@@ -4232,12 +4349,13 @@ They stopped in a saloon. Jake had a small whisky and Ray an eggnog.
 They stopped on a boardwalk. The dining-car stood before them, resting on one of the hundred tracks of the great Philadelphia yards.
 “I got a free permit to a nifty apartmant in New York, chappie, and the next Saturday night we lay over together in the big city Ise gwine to show you some real queens. It’s like everything else in life. Depends on you’ luck.”
 ===Chinese===
-“那边那些地方，你倒更喜欢些？”
-“见鬼，不！黑人的路数我回回都更中意。他们干这个更高明。……”
-“真希望我也能像你这样觉出分别来，杰基。我把那些太太们一锅烩，不分种族。”
-“老伙计，你这是发疯。这上头你没有经验。那种营生里头，有各式各样的分别。有时候是人定的分别，有时候是地方定的分别。至于那些卖甜头的买卖人，她们彼此的差别，同你在任何别的阶层的人们里见到的差别一样大。有顶气派的私人公寓里的一路，有讲究人的私酒公寓里的一路；再有下三滥地下酒吧的主顾；卡巴莱的宝贝儿，走家眷入口的客人，还有街头飞的流莺。”
+
+「那边那些地方，你倒更喜欢些？」
+「见鬼，不！黑人的路数我回回都更中意。他们干这个更高明。……」
+「真希望我也能像你这样觉出分别来，杰基。我把那些太太们一锅烩，不分种族。」
+「老伙计，你这是发疯。这上头你没有经验。那种营生里头，有各式各样的分别。有时候是人定的分别，有时候是地方定的分别。至于那些卖甜头的买卖人，她们彼此的差别，同你在任何别的阶层的人们里见到的差别一样大。有顶气派的私人公寓里的一路，有讲究人的私酒公寓里的一路；再有下三滥地下酒吧的主顾；卡巴莱的宝贝儿，走家眷入口的客人，还有街头飞的流莺。」
 他们在一条板道上停住脚。餐车就卧在眼前，停在费城大车场那上百条股道中的一条上。
-“我在纽约弄到了一张顶呱呱公寓的自由出入证，老伙计。下回咱们赶上同一天夜里在大城市待班，我就带你去见识几位货真价实的女王。这跟人生里旁的玩意儿一样。全看你自个儿的运气。”
+「我在纽约弄到了一张顶呱呱公寓的自由出入证，老伙计。下回咱们赶上同一天夜里在大城市待班，我就带你去见识几位货真价实的女王。这跟人生里旁的玩意儿一样。全看你自个儿的运气。」
 
 ===Original===
 “And you are one lucky dog,” Ray laughed.
@@ -4245,9 +4363,10 @@ Jake grinned: “I’d tell you about a li’l piece o’ sweetness I picked up 
 “Next time, then,” said Ray.
 Jake swung himself up by the rear platform and entered the kitchen. Ray passed round by the other side into the dining-room.
 ===Chinese===
-“你可真是条走运的狗，”雷笑道。
-杰克咧嘴一笑：“本想跟你讲讲我打大洋那头回来头一天，在一家卡巴莱搭上的一小口甜头。可这会儿太晚了。咱们得开工了。”
-“那就留着下回，”雷说。
+
+「你可真是条走运的狗，」雷笑道。
+杰克咧嘴一笑：「本想跟你讲讲我打大洋那头回来头一天，在一家卡巴莱搭上的一小口甜头。可这会儿太晚了。咱们得开工了。」
+「那就留着下回，」雷说。
 杰克攀住车尾的通过台，一纵身上车，进了厨房。雷绕到另一边，走进了餐室。
 
 ## XIV Interlude / XIV 插曲
@@ -4284,13 +4403,14 @@ When Ray went to see him, Jake laughed at his serious mien.
 “Tha’s life, chappie. I goes way ovah yonder and wander and fools around and I hed no mind about nothing. Then I come back to mah own home town and, oh, you snakebite! When I was in the army, chappie, they useter give us all sorts o’ lechers about canshankerous nights and prophet-lactic days, but I nevah pay them no mind. Them things foh edjucated guys like you who lives in you’ head.”
 
 ===Chinese===
-“还有，病好之前千万不能喝酒。酒对你的病没好处。”医生告诫他。
 
-可杰克让房东太太每天给他拎两桶到四桶啤酒来。“总得喝点什么吧，”他有他的道理，“啤酒又伤不着我。它是淡的。”
+「还有，病好之前千万不能喝酒。酒对你的病没好处。」医生告诫他。
+
+可杰克让房东太太每天给他拎两桶到四桶啤酒来。「总得喝点什么吧，」他有他的道理，「啤酒又伤不着我。它是淡的。」
 
 雷来看他，杰克取笑他那一脸正经的模样。
 
-“日子就这么回事，老伙计。我跑到老远老远的地方去，四处浪荡，瞎胡混，什么都不往心里去。后来回到我自个儿的家乡，嘿，真像叫蛇咬了一口！当年在部队，老伙计，他们总给我们念叨各式各样的大道理，什么长疮害病的黑夜啦、防身保命的白昼啦，可我从来没往心里去。那些玩意儿是给你们这种读书人预备的——人整个儿住在脑袋瓜里。”
+「日子就这么回事，老伙计。我跑到老远老远的地方去，四处浪荡，瞎胡混，什么都不往心里去。后来回到我自个儿的家乡，嘿，真像叫蛇咬了一口！当年在部队，老伙计，他们总给我们念叨各式各样的大道理，什么长疮害病的黑夜啦、防身保命的白昼啦，可我从来没往心里去。那些玩意儿是给你们这种读书人预备的——人整个儿住在脑袋瓜里。」
 
 ===Original===
 “They are for you, too,” Ray said. “This is a new age with new methods of living. You can’t just go on like a crazy ram goat as if you were living in the Middle Ages.”
@@ -4304,15 +4424,16 @@ Ray laughed until tears trickled down his cheeks.… He visualized Jake being as
 “You didn’t this time, though, Jakie. Those devices that you despise are really for you rather than for me or people like me, who don’t live your kind of free life. If you, and the whole strong race of workingman who live freely like you, don’t pay some attention to them, then you’ll all wither away and rot like weeds.”
 
 ===Chinese===
-“那些道理对你也一样管用，”雷说。“这是个新时代，有新的活法。你不能像一头发了疯的公山羊那样横冲直撞，仿佛还活在中世纪似的。”
 
-“中世纪！我还没见过它们呢，也永远不想见。你讲的那些全是扫兴玩意儿，老伙计。说实话，它们叫我害臊。”
+「那些道理对你也一样管用，」雷说。「这是个新时代，有新的活法。你不能像一头发了疯的公山羊那样横冲直撞，仿佛还活在中世纪似的。」
+
+「中世纪！我还没见过它们呢，也永远不想见。你讲的那些全是扫兴玩意儿，老伙计。说实话，它们叫我害臊。」
 
 雷笑得眼泪都顺着腮帮子淌下来了。……他想象了一下杰克害臊的样子，又笑了一阵。
 
-“可不，”杰克说。“要是有个小妞，我就得臊——不对，老伙计，那些玩意儿是给你们啃书本的家伙预备的。我照样到处跑，可我就像个压根不识罗盘的水手，却总能撞进一个安稳的港口。”
+「可不，」杰克说。「要是有个小妞，我就得臊——不对，老伙计，那些玩意儿是给你们啃书本的家伙预备的。我照样到处跑，可我就像个压根不识罗盘的水手，却总能撞进一个安稳的港口。」
 
-“不过这一回你没能进港，小杰克。你瞧不上眼的那些防护法子，其实更是为你们预备的，而不是为我、也不是为我这类人——我们过的日子不像你那样自由。要是你，还有整个像你这样自由自在过活的劳工壮汉族群，不肯在这上头留点神，那你们统统会像野草一样枯掉烂掉。”
+「不过这一回你没能进港，小杰克。你瞧不上眼的那些防护法子，其实更是为你们预备的，而不是为我、也不是为我这类人——我们过的日子不像你那样自由。要是你，还有整个像你这样自由自在过活的劳工壮汉族群，不肯在这上头留点神，那你们统统会像野草一样枯掉烂掉。」
 
 ===Original===
 “Let us pray!” said Jake.
@@ -4324,11 +4445,12 @@ Ray laughed until tears trickled down his cheeks.… He visualized Jake being as
 ---
 
 ===Chinese===
-“那咱们来祷告吧！”杰克说。
 
-“那玩意儿，我可不信。”
+「那咱们来祷告吧！」杰克说。
 
-“那好，老伙计。”
+「那玩意儿，我可不信。」
+
+「那好，老伙计。」
 
 ---
 
@@ -4346,6 +4468,7 @@ Jake thought it was the landlady. He was thrown off his balance by the straight,
 “Oh, keep your seat, please,” she begged him. “I’ll sit there,” she indicated a brown chair by the cherrywood chiffonier.
 
 ===Chinese===
+
 下一趟出车，餐车被调离了既定班次，第二天深夜才回到纽约。第三天一早又接令出车。雷没法抽身去看杰克，便打电话给他那位姑娘阿加莎（Agatha），请她去一趟。
 
 阿加莎常听雷讲起他这位顶要好的朋友，却从来没有见过面。在火车上讨生活的人，有几分在轮船上讨生活的人的那股精神。在那逼仄的小天地里，他们不得不结成某种伙伴情谊。在沿途停留的城市里，他们成双成对、三五成群地闲逛。可餐车一回到纽约，这份情谊就在站台上散了伙。人人各走各的路，同伴之间谁也不认识谁。妻子、情人，或是这座大魔城里别的什么磁石，把每一个人各自吸走。
@@ -4356,7 +4479,7 @@ Jake thought it was the landlady. He was thrown off his balance by the straight,
 
 杰克还当是房东太太。进来的却是一位眉目端丽、模样标致的姑娘，随手轻轻把门带上，一下子搅得他乱了方寸。
 
-“哦，您请坐，请坐，”她央求道。“我坐那儿。”她指了指樱桃木五斗柜旁的一把棕色椅子。
+「哦，您请坐，请坐，」她央求道。「我坐那儿。」她指了指樱桃木五斗柜旁的一把棕色椅子。
 
 ===Original===
 “Ray asked me to come. He was doubled out this morning and couldn’t get around to see you. I brought these for you.”
@@ -4372,13 +4495,14 @@ Jake thanked her. He was diffident. She was so different a girl from the many he
 Jake loved women’s pretty clothes. The plain nigger-brown coat Agatha wore, unbuttoned, showed a fresh peach-colored frock. He asked after Ray.
 
 ===Chinese===
-“雷让我来的。他今天一早被派了连班出车，没能过来看你。这个是带给你的。”
 
-她把一纸袋橙子放在桌上。“这些搁哪儿好？”她给他看一小束讨人喜欢的紫罗兰。杰克的酒杯搁在地板上，半满，挨着那桶啤酒。
+「雷让我来的。他今天一早被派了连班出车，没能过来看你。这个是带给你的。」
 
-“行，搁这儿！”那缺了瓷、白漆泛着霉斑的盥洗架上还有一只玻璃杯，插着把牙刷。她把牙刷取出来，往杯里倒了些水，把紫罗兰插进去，摆到五斗柜上。
+她把一纸袋橙子放在桌上。「这些搁哪儿好？」她给他看一小束讨人喜欢的紫罗兰。杰克的酒杯搁在地板上，半满，挨着那桶啤酒。
 
-“好了！”她说。
+「行，搁这儿！」那缺了瓷、白漆泛着霉斑的盥洗架上还有一只玻璃杯，插着把牙刷。她把牙刷取出来，往杯里倒了些水，把紫罗兰插进去，摆到五斗柜上。
+
+「好了！」她说。
 
 杰克向她道谢。他有些局促。同他认识的许多女人相比，这姑娘全然是另一种人。柯迪小姐那种人要嗤笑的姑娘里头，她准算一个。她浑身透着朴素的自信和风韵。我老家彼得斯堡（Petersburg）的小妹妹，他想，要是当初有机会说说书上那样讲究的英语、穿穿上等体面的衣裳，兴许也能出落成这样。离家九年了。她如今想必也出息成个小女人了。
 
@@ -4398,17 +4522,18 @@ Jake praised Ray as his best pal.
 “Some’n to that, yes,” agreed Jake.… “But it ain’t all peaches, neither, when all them passengers rush you like a herd of hungry swine.”
 
 ===Chinese===
-“这一趟我自己没见着他，”她说。“他打电话跟我讲了你的事。”
+
+「这一趟我自己没见着他，」她说。「他打电话跟我讲了你的事。」
 
 杰克夸雷是他顶要好的伙伴。
 
-“他是个好孩子，”她附和道。她问起杰克铁路上的事：“那样从一个镇子跑到另一个镇子，一定很好玩吧。换成我准喜欢，因为我爱旅行。可雷恨透了。”
+「他是个好孩子，」她附和道。她问起杰克铁路上的事：「那样从一个镇子跑到另一个镇子，一定很好玩吧。换成我准喜欢，因为我爱旅行。可雷恨透了。」
 
-“自己得干活的时候，就没那么大意思喽，”杰克答道。
+「自己得干活的时候，就没那么大意思喽，」杰克答道。
 
-“我想你说得对。可跟人短短见上一面，伺候伺候他们，从此再不相见，这里头有种说不出的妙处。它很浪漫。你用不着受家里帮佣那种天天同主人贴身相处的罪。我要是个男人、非帮佣不可，那再没有比铁路更好的差事了。”
+「我想你说得对。可跟人短短见上一面，伺候伺候他们，从此再不相见，这里头有种说不出的妙处。它很浪漫。你用不着受家里帮佣那种天天同主人贴身相处的罪。我要是个男人、非帮佣不可，那再没有比铁路更好的差事了。」
 
-“有那么点道理，是的，”杰克附和。……“可这活儿也不全是甜桃儿——那帮乘客跟一群饿急了的猪似的朝你扑上来的时候，就不是了。”
+「有那么点道理，是的，」杰克附和。……「可这活儿也不全是甜桃儿——那帮乘客跟一群饿急了的猪似的朝你扑上来的时候，就不是了。」
 
 ===Original===
 Agatha stayed twenty minutes.
@@ -4424,15 +4549,16 @@ Jake drank a glass of beer and eased his back, full length on the little bed.
 His thoughts wandered away back to his mysterious little brown of the Baltimore. She was not elegant and educated, but she was nice. Maybe if he found her again—it would be better than just running wild around like that! Thinking honestly about it, after all, he was never satisfied, flopping here and sleeping there. It gave him a little cocky pleasure to brag of his conquests to the fellows around the bar. But after all the swilling and boasting, it would be a thousand times nicer to have a little brown woman of his own to whom he could go home and be his simple self with. Lay his curly head between her brown breasts and be fondled and be the spoiled child that every man loves sometimes to be when he is all alone with a woman. *That* he could never be with the Madame Lauras. They expected him always to be the prancing he-man. Maybe it was the lack of a steady girl that kept him running crazy around. Boozing and poking and rooting around, jolly enough all right, but not altogether contented.
 
 ===Chinese===
+
 阿加莎坐了二十分钟。
 
-“愿你早日好起来，”她向杰克道别时说。“认识你真高兴。雷这一趟回来，准会来看你的。”
+「愿你早日好起来，」她向杰克道别时说。「认识你真高兴。雷这一趟回来，准会来看你的。」
 
 杰克喝了杯啤酒，直挺挺地在小床上躺下，舒展了脊背。
 
-“她可真是一等一的棕肤美人，”他暗自琢磨。“这下我真明白了，雷为什么那么瞧不上那些随随便便的娘们。”他凝望着那扇灰门。那门仿佛成了一块金光闪闪的门板，一位光华照人的仙影刚打那里走过。
+「她可真是一等一的棕肤美人，」他暗自琢磨。「这下我真明白了，雷为什么那么瞧不上那些随随便便的娘们。」他凝望着那扇灰门。那门仿佛成了一块金光闪闪的门板，一位光华照人的仙影刚打那里走过。
 
-“她喜欢那个雷，喜欢得没边儿没沿儿。我提到他的时候，她那双妙不可言的眼睛里，分明闪着爱的光。我琢磨着，有个人那样爱你疼你，准是甜得要命。有个人真心疼你这个人本身，就像，就像——就像我娘从前疼我爹那样，什么都为他操持，直到他冷不丁地一声不吭说死就死了。……”
+「她喜欢那个雷，喜欢得没边儿没沿儿。我提到他的时候，她那双妙不可言的眼睛里，分明闪着爱的光。我琢磨着，有个人那样爱你疼你，准是甜得要命。有个人真心疼你这个人本身，就像，就像——就像我娘从前疼我爹那样，什么都为他操持，直到他冷不丁地一声不吭说死就死了。……」
 
 他的思绪悠悠飘回「巴尔的摩」那位神秘的棕肤小妞身上。她不算雅致，也没念过书，可她人好。也许，要是他能再找到她——总比这样野马似的满世界乱跑强！老老实实想一想，说到底，他从来没有满足过，东边倒一夜，西边睡一晚。在吧台边跟弟兄们吹嘘自己的艳福，倒也能捞到一点自鸣得意的小快活。可灌够了、吹够了之后，要是能有一个属于自己的棕肤小女人，可以回家去，在她跟前做回简简单单的自己，那可就好上千倍万倍了。把鬈发的脑袋枕在她的棕色乳房中间，让她爱抚，做一回撒娇的孩子——男人同一个女人独处的时候，总有那么一会儿喜欢当这样的孩子。跟劳拉妈妈那号女人，他永远当不成这个。她们指望他永远是那个昂首阔步的男子汉。也许正因为身边没有一个安稳的姑娘，才害得他疯疯癫癫四处乱跑。喝酒、嫖女人、四处打滚，倒也快活，可到底不完全称心。
 
@@ -4450,17 +4576,18 @@ Billy Biasse was drinking at the bar of Uncle Doc’s when Jake entered.
 “Which you figure? There is holes outside of Harlem too, boh,” Jake ordered a beer.
 
 ===Chinese===
+
 房东太太没有露面，杰克的晚饭没了影儿。
 
-“猜她是抱着杜松子酒在哪儿摇摇晃晃呢，”他想。“反正我这身子骨觉着够硬朗，能出门了。猜我该溜达进「老杜克」，美美吃一顿排骨。嗬！这几家哈莱姆厨房里飘出来的东西，简直能把人撂倒。香得叫人受不了。”
+「猜她是抱着杜松子酒在哪儿摇摇晃晃呢，」他想。「反正我这身子骨觉着够硬朗，能出门了。猜我该溜达进「老杜克」，美美吃一顿排骨。嗬！这几家哈莱姆厨房里飘出来的东西，简直能把人撂倒。香得叫人受不了。」
 
-他穿好衣裳出了门。“哦，勒诺克斯大道，你这会儿瞧着可真顺眼。老天爷！瞧那些棕皮肤的小宝贝儿，一个个扭得多么欢实！迈着欢天喜地的碎步！简直是一封跳希米舞的请帖。老天爷！药丸子、毒药水，你们可得赶紧把我放喽，快着点儿。”
+他穿好衣裳出了门。「哦，勒诺克斯大道，你这会儿瞧着可真顺眼。老天爷！瞧那些棕皮肤的小宝贝儿，一个个扭得多么欢实！迈着欢天喜地的碎步！简直是一封跳希米舞的请帖。老天爷！药丸子、毒药水，你们可得赶紧把我放喽，快着点儿。」
 
 杰克进门的时候，比利·比亚斯正在「老杜克」酒馆的吧台边喝酒。
 
-“来来来，你这家伙，喝一杯，”比利喊道。“这些日子你把自己埋在哈莱姆哪个窟窿里呢？”
+「来来来，你这家伙，喝一杯，」比利喊道。「这些日子你把自己埋在哈莱姆哪个窟窿里呢？」
 
-“你猜猜？哈莱姆外头也有窟窿呢，兄弟。”杰克要了杯啤酒。
+「你猜猜？哈莱姆外头也有窟窿呢，兄弟。」杰克要了杯啤酒。
 
 ===Original===
 “Beer!” exclaimed Billy. “Quit you fooling and take some real liquor, nigger. Ise paying foh it. Order that theah ovah-water liquor you useter be so dippy about. That theah Scotch.”
@@ -4476,17 +4603,18 @@ He asked for Zeddy.
 “Missing sence all the new moon done bless mah luck that you is, too. Last news I heard ’bout him, the gen’man was Yonkers anchored.”
 
 ===Chinese===
-“啤酒！”比利嚷起来。“别闹着玩了，喝点儿真家伙，黑鬼。我请客。就点那个你从前迷得要命的漂洋过海来的酒。就是那苏格兰威士忌。”
 
-“我身子骨还没全好，比利。酒得慢慢来。”
+「啤酒！」比利嚷起来。「别闹着玩了，喝点儿真家伙，黑鬼。我请客。就点那个你从前迷得要命的漂洋过海来的酒。就是那苏格兰威士忌。」
 
-“怎么话说的？……哦，看在老天爷份上！别叫那小美人儿把你的心搅碎了。拿杜松子酒把她打发掉。”
+「我身子骨还没全好，比利。酒得慢慢来。」
 
-“也行，回头再美美来一顿排骨，”杰克同意了。
+「怎么话说的？……哦，看在老天爷份上！别叫那小美人儿把你的心搅碎了。拿杜松子酒把她打发掉。」
+
+「也行，回头再美美来一顿排骨，」杰克同意了。
 
 他问起泽迪。
 
-“打新月挂上天就没影儿了。老天爷赏我这好运气——敢情如今连你也没影儿了。末了儿听人说起他，这位爷在扬克斯（Yonkers）抛锚落脚啦。”
+「打新月挂上天就没影儿了。老天爷赏我这好运气——敢情如今连你也没影儿了。末了儿听人说起他，这位爷在扬克斯（Yonkers）抛锚落脚啦。」
 
 ===Original===
 “And Strawberry Lips?”
@@ -4502,15 +4630,16 @@ He asked for Zeddy.
 Warmed up by meeting an old pal and hearing all the intimate news of the dives, Jake tossed off he knew not how many gins. He told Billy Biasse of the places he had nosed out in Baltimore and Philadelphia. The gossip was good. Jake changed to Scotch and asked for the siphon.
 
 ===Chinese===
-“那「草莓唇」呢？”
 
-“那黑鬼早回到他该待的哈莱姆老家了。那个又丑又黄皮的瘦婆娘，他早就蹬了。再说你吧，兄弟。自打你回绝了刚果·罗丝，如今是谁照应你的需要呢？”
+「那「草莓唇」呢？」
 
-“一直在宾州铁路（Pennsy）的围场里野跑呢。”
+「那黑鬼早回到他该待的哈莱姆老家了。那个又丑又黄皮的瘦婆娘，他早就蹬了。再说你吧，兄弟。自打你回绝了刚果·罗丝，如今是谁照应你的需要呢？」
 
-“唉，兄弟，你可真把刚果·罗丝那颗柔情蜜意的心给伤透了。有天夜里她刚要开口唱《你伤了我的心一走了之》，当着满场卡巴莱就放声哭起来，再也没法儿往下唱。她哭哭啼啼地抽身走了出去，一个多礼拜没上「刚果」露面。那只小呆头鹅小子只好自个儿撑场面摆谱去了。”
+「一直在宾州铁路（Pennsy）的围场里野跑呢。」
 
-“她可是个够劲的尤物，错不了。”杰克畅快地笑了。“可我不得不蹬了她，要不她非把我变成个不中用的窝囊废，要不就变成个撒野斗狠的黑鬼。”
+「唉，兄弟，你可真把刚果·罗丝那颗柔情蜜意的心给伤透了。有天夜里她刚要开口唱《你伤了我的心一走了之》，当着满场卡巴莱就放声哭起来，再也没法儿往下唱。她哭哭啼啼地抽身走了出去，一个多礼拜没上「刚果」露面。那只小呆头鹅小子只好自个儿撑场面摆谱去了。」
+
+「她可是个够劲的尤物，错不了。」杰克畅快地笑了。「可我不得不蹬了她，要不她非把我变成个不中用的窝囊废，要不就变成个撒野斗狠的黑鬼。」
 
 遇上老伙计，又听遍了下等乐子窟里的私房新闻，杰克浑身热乎起来，也不知灌下去多少杯杜松子酒。他把在巴尔的摩和费城嗅出来的那些去处，讲给比利·比亚斯听。这番闲话煞是有味儿。杰克换了苏格兰威士忌，又要了苏打水瓶。
 
@@ -4528,15 +4657,16 @@ Jake groaned: “I kain try.”
 The men took him home.…
 
 ===Chinese===
-头一杯威士忌刚喝完，正要再来一杯，一阵疼痛猛地绞住他的肚子，狠狠一拧，几乎把他断成两截。杰克呻吟着躬下腰，踉踉跄跄退到一个角落，缩成一团倒在地板上。汗珠子布满额头，顺着他僵直的、刀刻似的五官直往下淌。他听见“救护车”这个词反复响了几遍。他最先想起的是他娘。他的妹妹。彼得斯堡那栋小木板房。后院里晾衣绳上晒得发白的衣裳，那棵高大的丁香树，还有那一小块犄角地，春天里结红番茄、长青豌豆。
 
-“别送我去什么医院，”他喃喃道。“我的屋就在紧隔壁。送我上那儿去。”
+头一杯威士忌刚喝完，正要再来一杯，一阵疼痛猛地绞住他的肚子，狠狠一拧，几乎把他断成两截。杰克呻吟着躬下腰，踉踉跄跄退到一个角落，缩成一团倒在地板上。汗珠子布满额头，顺着他僵直的、刀刻似的五官直往下淌。他听见「救护车」这个词反复响了几遍。他最先想起的是他娘。他的妹妹。彼得斯堡那栋小木板房。后院里晾衣绳上晒得发白的衣裳，那棵高大的丁香树，还有那一小块犄角地，春天里结红番茄、长青豌豆。
+
+「别送我去什么医院，」他喃喃道。「我的屋就在紧隔壁。送我上那儿去。」
 
 老杜克叫他的吧台伙计帮着比利·比亚斯把杰克抬起来。
 
-“兄弟，你的腿还能动弹一点儿不？”比利问。
+「兄弟，你的腿还能动弹一点儿不？」比利问。
 
-杰克呻吟道：“我动弹不得。”
+杰克呻吟道：「我能试试看。」
 
 两个人把他抬回了家。……
 
@@ -4550,11 +4680,12 @@ At last Jake’s landlady remembered him and staggered home to prepare his beef 
 The bell rang and rang again and again in spite of the notice: Ring once. And when the landlady opened the door and saw Jake supported between two men, she knew that the broken white bowl was for him and that his time was come.
 
 ===Chinese===
+
 杰克的房东太太应邀到第五大道一位埃比尼泽教会的姊妹相好家的地下居室去吃炸鸡。那位姊妹相好租下了这栋老式房子的地下室，把宽大的后院占来晾晒她洗衣的活计。每逢星期一，她出门收取脏床单脏衣裳。顶阔气的主顾会派自家的汽车司机把要洗的衣物送来。白人司机把汽车停在她寒酸的地下室门前，这份体面叫洗衣妇得意非凡。她胸口得意地一起一伏，注意到本街区的太太们都伸长了脖子张望。她这行当非常赚钱。时不时请一位教会的姊妹来吃顿饭，也是她的乐事。……
 
 炸鸡配红薯，好极了。姊妹俩一面吃，一面嚼舌头、灌杜松子酒，把黑人教会里眼下那些丑闻数了个遍。……
 
-到头来，杰克的房东太太总算想起了他，摇摇晃晃地回家去给他炖牛肉汤。可她端着汤上楼的时候，发现杰克不在家。回到厨房，她绊了一跤，摔碎了那只白碗，用她的兔子脚护身符画了一道符，迷迷瞪瞪地咕哝道：“这屋子准是有场灾要临头。不知该应到谁头上呢？”
+到头来，杰克的房东太太总算想起了他，摇摇晃晃地回家去给他炖牛肉汤。可她端着汤上楼的时候，发现杰克不在家。回到厨房，她绊了一跤，摔碎了那只白碗，用她的兔子脚护身符画了一道符，迷迷瞪瞪地咕哝道：「这屋子准是有场灾要临头。不知该应到谁头上呢？」
 
 门铃响了，又一遍接一遍地响，全不顾门上贴着的条子：只按一次。房东太太开了门，看见杰克由两个男人架在中间，她心里明白了：那只摔碎的白碗应在他身上，他的时辰到了。
 
@@ -4584,13 +4715,14 @@ In the corridor she questioned Billy Biasse about Jake’s seizure.
 “You all ought to know, though, and think of God Almighty before the trumpet sound and it’s too late foh black sinners. I nevah seen so many trifling and ungodly niggers as there is in this heah Harlem.” She thought of the broken white bowl. “And I done had a warning from heaben.”
 
 ===Chinese===
+
 在走廊里，她向比利·比亚斯问起杰克这次发病的情形。
 
 「你们哈莱姆的年轻一代，没一个心里有上帝的，」她数落比利，控诉整个年轻哈莱姆。「你们心里就装着歌舞厅、电影，还有那帮小丫头们，穿着背带裙，成心把两条腿子露在外头招摇。」
 
 「那我可说不上来，」比利说。
 
-「可你们就该知道才是，趁号角还没吹响，趁黑罪人还来得及的时候，想想全能的上帝。俺活了这把年纪，还没见过哪个地界像这哈莱姆，净是些轻浮放肆、不敬上帝的黑鬼。」她想起了那只打碎的白瓷盆。「俺这不，天上已经给了俺一个警告啦。」
+「可你们就该知道才是，趁号角还没吹响，趁黑罪人还来得及的时候，想想全能的上帝。俺活了这把年纪，还没见过哪个地界像这哈莱姆，净是些轻浮放肆、不敬上帝的黑鬼。」她想起了那只打碎的白碗。「俺这不，天上已经给了俺一个警告啦。」
 
 ===Original===
 The doctor arrived. Ordered a hot-water bottle for Jake’s belly and a hot lemon drink. There was no other remedy to help him but what he had been taking.
@@ -4618,22 +4750,21 @@ Jake growled that he didn’t like wine.
 “It’s up to you to get well,” said the doctor. “You have been ill like that before. It’s a simple affair if you will be careful and quiet for a little while. But it’s very dangerous if you are foolish. I know you chaps take those things lightly. But you shouldn’t, for the consequences are very dangerous.”
 
 ===Chinese===
+
 「照你眼下这情形，啤酒是你能沾的酒里头最糟的一种，」医生说。「没有比这更糟的了。你宁可喝葡萄酒还好些。」
 
 杰克嘟哝说，葡萄酒他不爱喝。
 
 「能不能好起来，全看你自己，」医生说。「你这病以前也犯过。只要你仔细些、安生些，将养一小阵子，这本来是桩简单事。可你要是犯傻，那就非常危险。我知道你们这帮人把这类事不当回事。可不该这样，后果是非常凶险的。」
 
----
-
-===Original---
+===Original===
 Two days later Ray’s diner returned to New York. It was early afternoon and the crew went over to the yards to get the stock for the next trip. And after stocking up Ray went directly to see Jake.
 
 Jake was getting along all right again. But Ray was alarmed when he heard of his relapse. Indeed, Ray was too easily moved for the world he lived in. The delicate-fibered mechanism of his being responded to sensations that were entirely beyond Jake’s comprehension.
 
 “The doctor done hand me his. The landlady stahted warning me against sin with her mouth stinking with gin. And now mah chappie’s gwina join the gang.” Jake laughed heartily.
 
-===Chinese---
+===Chinese===
 两天以后，雷那趟餐车回到了纽约。才过晌午，班组的人就到车场去给下一趟跑备料。上齐了货，雷便径直去看杰克。
 
 杰克又见好了。可雷一听他旧病复发，心里着实吃惊。说实在的，在他混的这个世界里，雷这个人未免太容易动感情。他那副肌体里纤细的机簧，会对一些杰克全然无从领会的感受起反应。
@@ -4857,9 +4988,11 @@ Billy Biasse heard of it from the boy dancer of the Congo. When Billy went again
 Yaller Prince had always admired Jake, in the way a common-bred admires a thoroughbred, and hearing from Billy that he was ill, he had brought him fruit, cake, and ice cream and six packets of Camels. Yaller Prince was more intimate with Jake’s world than Billy, who swerved off at a different angle and was always absorbed in the games and winnings of men.
 Jake and Yaller had many loose threads to pick up again and follow for a while. Were the gin parties going on still at Susy’s? What had become of Miss Curdy? Yaller didn’t know. He had dropped Myrtle Avenue before Zeddy did.
 ===Chinese===
-这事传到比利·比亚斯耳朵里，是从「刚果」的一个舞男口中。比利再去看杰克的时候，他那个赌场的一位常客也跟了去。就是那个黄皮小伙子——头一个邀泽迪去贪杯苏西家的，正是此人。他是黑人区里一切日间乐子窟、夜间销金窝里的王子。迪克西·雷德（Dixie Red）台球房里所有的高手，都把输他一局引为体面；在「刚果」，堂倌们舞着步子团团转，抢着接他的点单。因为「黄皮王子」（Yaller Prince）——大伙儿都亲热地这样叫他——日子过得又安逸又甜美。据说有三个姑娘，专司把他供养得像王子一般——一个巧克力色透到骨头里，一个撩人的棕色，一个黄皮。他永远衣着体面，一身考究的黑棕色或瓶绿色西服，裤线熨得笔挺，脚上套着鞋罩。人也乐天随和，出手大方。只是他身上总有点儿黏滑的东西。
+
+这事传到比利·比亚斯耳朵里，是从「刚果」的一个舞男口中。比利再去看杰克的时候，他那个赌场的一位常客也跟了去。就是那个黄皮小伙子——头一个邀泽迪去贪杯苏西家的，正是此人。他是黑人区里一切日间乐子窟、夜间销金窝里的王子。「迪克西·雷德」弹子房里所有的高手，都把输他一局引为体面；在「刚果」，堂倌们舞着步子团团转，抢着接他的点单。因为「黄皮王子」（Yaller Prince）——大伙儿都亲热地这样叫他——日子过得又安逸又甜美。据说有三个姑娘，专司把他供养得像王子一般——一个巧克力色透到骨头里，一个撩人的棕色，一个黄皮。他永远衣着体面，一身考究的黑棕色或瓶绿色西服，裤线熨得笔挺，脚上套着鞋罩。人也乐天随和，出手大方。只是他身上总有点儿黏滑的东西。
 「黄皮王子」向来仰慕杰克，好比杂牌马仰慕纯种马；听比利说他病了，便送来水果、蛋糕、冰淇淋，还有六包骆驼牌香烟。「黄皮王子」比比利更贴近杰克那个世界；比利拐向了另一个方向，成天沉在男人们的赌局和输赢里。
 杰克和「黄皮」有许多松脱的线头要重新拾起，扯上一阵子。苏西家的杜松子酒聚会还办着么？柯迪小姐后来怎么样了？「黄皮」不知道。他撂下默特尔大道，比泽迪还早。
+
 ===Original===
 “Susy was free with the gin all right, but, gee whizzard! She was sure black and ugly, buddy,” remarked Yaller.
 “You said it, boh,” agreed Jake. “They was some pair all right, them two womens. Black and ugly is exactly Susy, and that there other Curdy creachur all streaky yaller and ugly. I couldn’t love them theah kind.”
@@ -4901,11 +5034,13 @@ Billy and Yaller Prince left.
 “What does he work at?” asked Ray.
 “Nothing menial. He’s a p.i.”…
 ===Chinese===
+
 比利和「黄皮王子」走了。
 「那个浑身阔气、走路带响的家伙是谁？」雷的朋友问。
 「嗯！……俺在哈莱姆认得他多年了，」杰克说。「人是好人。方才那些吃的抽的，全是他送来的。」
 「他干什么活儿？」雷问。
-「不下贱的活儿。他是个 p.i.。」……
+「不下贱的活儿。他是个拉皮条的（p.i.）。」……
+
 ===Original===
 “Low-down yaller swine,” said Ray’s friend, “Harlem is stinking with them.”
 “Oh, Yaller is all right, though,” said Jake. “A real good-hearted scout.”
@@ -4920,10 +5055,12 @@ Grant was slightly embarrassed. He was yellow-skinned and his voice was hard and
 “Not all, chappie, I know some with sweet voice.”
 “Mulattress, mon ami.” Ray lifted a finger. “That’s an exception. And now, James, let us forget Jake’s kind friend.”
 ===Chinese===
+
 「这可把我问住了！」雷淡淡一笑。「你还不如去问，为什么黑白混血儿个个嗓音都不中听。」
 格兰特微微一窘。他正是黄皮肤，嗓音又硬又糙。杰克呵呵地干笑起来。
 「那也不尽然，老伙计，俺就认得几个嗓子甜的。」
-「Mulattress（混血女郎），mon ami（我的朋友）。」雷竖起一根手指。「那是例外。好了，詹姆斯，咱们把杰克那位好心朋友撂开吧。」
+「混血女郎（Mulattress），我的朋友（mon ami）。」雷竖起一根手指。「那是例外。好了，詹姆斯，咱们把杰克那位好心朋友撂开吧。」
+
 ===Original===
 “Oh, I don’t mind him talking,” said Jake. “I don’t approve of Yaller’s trade mahself, but ef he can do it, well—It’s because you don’t know how many womens am running after the fellahs jest begging them to do that. They been after me moh time I can remember. There’s lots o’ folks living easy and living sweet, but…”
 “There are as many forms of parasitism as there are ways of earning a living,” said Ray.
@@ -4995,9 +5132,10 @@ Ma Lawton introduced me to them and said I was broke, and they were both awfully
 And as good luck sometimes comes pouring down like a shower, the next day Ma Lawton got me a job in the little free-lunch saloon right under her flat. It wasn’t a paying job as far as money goes in New York, but I was glad to have it. I had charge of the free-lunch counter. You know the little dry crackers that go so well with beer, and the cheese and fish and the potato salad. And I served, besides, spareribs and whole boiled potatoes and corned beef and cabbage for those customers who could afford to pay for a lunch. I got no wages at all, but I got my eats twice a day. And I made a few tips, also. For there were about six big black men with plenty of money who used to eat lunch with us, specially for our spareribs and sweet potatoes. Each one of them gave me a quarter. I made enough to pay Ma Lawton for my canvas cot.
 
 ===Chinese===
+
 那男人比女人黑。脸略长，右边腮帮子有点塌陷。是张有意思的脸：一张嘴巴又招人又带邪气，下唇微微外撅。他穿一身瓶绿色的萝卜裤套装，臀部空荡荡的。上衣松松垮垮地挂在肩上，比时兴的样式长出一大截。头上还扣一顶墨西哥帽，胸袋里揣着一块英格索尔表（Ingersoll），拴一条沉甸甸的金链子。他名叫杰里科·琼斯（Jericho Jones），简称杰科（Jerco）。她呢，是威彻小姐——罗莎琳德·威彻（Rosalind Whicher）。
 
-劳顿大妈把我引荐给他们，说我正穷得叮当响，两人待我都好得很。他们带我上第五大道（Fifth Avenue）的伯雷尔（Burrell’s），大吃了一顿咸牛肉煮卷心菜。开席先请我灌下一盅开胃的好杜松子酒。吃菜还就着啤酒；可不是平常那种，是正牌百威（Budweiser），刚打冰里起出来的。
+劳顿大妈把我引荐给他们，说我正穷得叮当响，两人待我都好得很。他们带我上第五大道（Fifth Avenue）的伯雷尔（Burrell』s），大吃了一顿咸牛肉煮卷心菜。开席先请我灌下一盅开胃的好杜松子酒。吃菜还就着啤酒；可不是平常那种，是正牌百威（Budweiser），刚打冰里起出来的。
 
 好运气有时候就像一阵骤雨，泼头浇下来。第二天，劳顿大妈就在她公寓正楼下的那家免费午餐小酒馆里，替我谋了份差事。按纽约的钱眼儿看，这活儿挣不来钱，可我已经求之不得。我管的是免费小吃柜台：就是那种就着啤酒最对味的干脆小饼干啦，奶酪啦，鱼啦，土豆沙拉啦。此外还给付得起饭钱的客人上猪肋排、整个儿的煮土豆、咸牛肉煮卷心菜。工钱是一个子儿也没有，可一天两顿饭有了着落，外带还能捞几个小费。有六七个手头阔绰的黑大汉，常来我们这儿吃午饭，专冲我们的猪肋排和红薯来。每位赏我两毛五。凑一凑，够付给劳顿大妈我那张行军床的钱了。
 
@@ -5039,13 +5177,14 @@ Ma Lawton said to me: “Have you heard anything phony outa the next room, dear?
 “Well, it’s the truth I do like that there Jerco an’ Rosaline,” said Ma Lawton. “They did seem quiet as lambs, although they was always havin’ company. But Ise got to speak to them, ’cause I doana wanta lose ma young mens. … But theyse a real nice-acting couple. Jerco him treats me like him was mah son. It’s true that they doan work like all poah niggers, but they pays that rent down good and prompt ehvery week.”
 
 ===Chinese===
+
 那两个小伙子已经给劳顿大妈打了退租的招呼。说是罗莎琳德屋里那档子事闹得他们俩睡不踏实。这二位是有色基督教青年会（Colored Y.M.C.A.）的会员，出奇地安分、虔诚。有一个还在念书预备当传道士。他们是那种把逛歌舞厅看作罪过、认为客厅社交会正把哈莱姆笔直引向地狱的人。他们只参加教会活动。他们在劳顿大妈这儿住了一年多，大妈管他们叫她的绅士房客。
 
 劳顿大妈对我说：「乖，隔壁屋里的动静，你听见什么不对味的没有？」
 
 「嗐，没有哇，大妈，」我说，「顶多是全哈莱姆哪儿都听得见的那点事儿。再说我收工晚，挨到床上已经累得半死，一觉睡得死沉。」
 
-「唉，说真的，那个杰科跟罗莎琳，俺是真心疼他们，」劳顿大妈说。「他们瞧着也真跟羊羔似的安生，虽说家里老是宾客不断。可俺不能不去跟他们说道说道，俺不能丢了俺这两个年轻房客。……不过他们两口子行事是真体面。杰科他待俺，就跟俺亲儿子似的。不错，他们是不像那些穷苦黑鬼似的卖力气干活，可人家房租给得又痛快又准，个礼拜都不落。」
+「唉，说真的，那个杰科跟罗莎琳，俺是真心疼他们，」劳顿大妈说。「他们瞧着也真跟羊羔似的安生，虽说家里老是宾客不断。可俺不能不去跟他们说道说道，俺不能丢了俺这两个年轻房客。……不过他们两口子行事是真体面。杰科他待俺，就跟俺亲儿子似的。不错，他们是不像那些穷苦黑鬼似的卖力气干活，可人家房租给得又痛快又准，每礼拜都不落。」
 
 ===Original===
 Jerco was always bringing in ice-cream and cake or something for Ma Lawton. He had a way about him, and everybody liked him. He was a sympathetic type. He helped Ma Lawton move beds and commodes and he fixed her clothes lines. I had heard somebody talking about Jerco in the saloon, however, saying that he could swing a mean fist when he got his dander up, and that he had been mixed up in more than one razor cut-up. He did have a nasty long razor scar on the back of his right hand.
@@ -5111,7 +5250,8 @@ Ma Lawton said Rosalind ought to have a doctor. “You’d better go an’ scare
 Jerco pawned his watch chain and his own overcoat, and called in a Jewish doctor from the upper Eighth Avenue fringe of the Belt. But Rosalind did not improve under medical treatment. She lay there with a sad, tired look, as if she didn’t really care what happened to her. Her lower limbs were apparently paralyzed. Jerco told the doctor that she had been sick unto death like that before. The doctor shot a lot of stuff into her system. But Rosalind lay there heavy and fading like a felled tree.
 
 ===Chinese===
-「我的大衣你可不能当，」罗莎琳德说。「格林鲍姆（Greenbaum）老头连看都不看，当场就会点给你两百块。」
+
+「你可以把我那件大衣当了，」罗莎琳德说。「格林鲍姆（Greenbaum）老头连看都不看，当场就会点给你两百块。」
 
 「你的一片手绢儿俺也不会送进当铺，」杰科说。「你好起来，这些行头样样都用得上。顶要紧是你那件大衣。没有它你哪儿也去不成。」
 
@@ -5277,9 +5417,10 @@ And Agatha was acting wistfully. He knew what would be the inevitable outcome of
 Oh, he was scared of that long red steel cage whose rumbling rollers were eternally heavy-lipped upon shining, continent-circling rods. If he forced himself to stay longer he would bang right off his head. Once upon a time he used to wonder at that great body of people who worked in nice cages: bank clerks in steel-wire cages, others in wooden cages, salespeople behind counters, neat, dutiful, respectful, all of them. God! how could they carry it on from day to day and remain quietly obliging and sane? If the railroad had not been cacophonous and riotous enough to balance the dynamo roaring within him, he would have jumped it long ago.
 
 ===Chinese===
+
 雷（Ray）和格兰特（Grant）在一条货轮上找到了活计。那条船要往南横渡太平洋去澳大利亚，再从那儿去欧洲。雷已经到了这一步：在铁路上再往前走一步都不可能了。费城和巴尔的摩，匹兹堡和华盛顿，他受够了，受够得想吐。铁路生活里那种从一间酒吧混到另一间酒吧的哥们儿情谊，他受得更是绰绰有余。
 
-而阿加莎（Agatha）呢，一颦一笑都透出怅惘的渴念。他明白，倘若顺着那缕幽微缠绵的渴念迎上半步，会有怎样的结局——那是注定的。用不了多久，他就会变成哈莱姆猪圈里一头心满意足的肥猪，养肥了预备下崽，生出一窝小黑猪来。倘若他看待事情能像杰克那样，他的一生该会多么不同！干脆短短暂地套上轭，从此什么都不必负责！可他和阿加莎都是文明传统的奴隶。……招摇过市的哈莱姆黑鬼……哈莱姆的黑鬼们！这样的话，他不知听过多少回，从工友们的嘴唇里喷出来，像一口口唾沫。它们追赶他，惊吓他，缠住他不放。他害怕有朝一日，肉身的冲动加上脑子对体面安逸那套模式的贪恋，会把他高远的梦从身体里撵出去，把他放瘪，放成那头心满意足的动物——招摇过市的哈莱姆黑鬼。「黑鬼欢腾的那套步态，我可不要，」每当对阿加莎的情欲像热病一样在他肉身里发作，他就这样咕哝。他从她那双大大的、含着梦一样哀愁的眼睛里，看见命运在暗中活动，把听天由命的柔顺一点一点注满那双眼睛，一心要把他圈住、套牢，套成哈莱姆一千个黑鬼里的平平常常的一个。于是他恨阿加莎，并且为了逃遁，把自己黑黢黢地裹进自恋里。
+而阿加莎（Agatha）呢，一颦一笑都透出怅惘的渴念。他明白，倘若顺着那缕幽微缠绵的渴念迎上半步，会有怎样的结局——那是注定的。用不了多久，他就会变成哈莱姆猪圈里一头心满意足的肥猪，养肥了预备下崽，生出一窝小黑猪来。倘若他看待事情能像杰克那样，他的一生该会多么不同！干脆短暂地套上轭，从此什么都不必负责！可他和阿加莎都是文明传统的奴隶。……招摇过市的哈莱姆黑鬼……哈莱姆的黑鬼们！这样的话，他不知听过多少回，从工友们的嘴唇里喷出来，像一口口唾沫。它们追赶他，惊吓他，缠住他不放。他害怕有朝一日，肉身的冲动加上脑子对体面安逸那套模式的贪恋，会把他高远的梦从身体里撵出去，把他放瘪，放成那头心满意足的动物——招摇过市的哈莱姆黑鬼。「黑鬼欢腾的那套步态，我可不要，」每当对阿加莎的情欲像热病一样在他肉身里发作，他就这样咕哝。他从她那双大大的、含着梦一样哀愁的眼睛里，看见命运在暗中活动，把听天由命的柔顺一点一点注满那双眼睛，一心要把他圈住、套牢，套成哈莱姆一千个黑鬼里的平平常常的一个。于是他恨阿加莎，并且为了逃遁，把自己黑黢黢地裹进自恋里。
 
 唉，他怕那个红色的长钢笼子，怕它那隆隆滚转的轮轴，永远厚着脸皮压在闪亮的、环贯大陆的钢杆上。他要再强迫自己多待些时候，脑袋非撞裂不可。从前他曾纳闷过那一大帮在漂亮笼子里讨生活的人：银行职员关在钢丝笼子里，另一些关在木头笼子里，柜台后面站着售货员，一个个衣着整洁，恪尽职守，恭恭敬敬。老天！他们怎么能日复一日地撑下来，还始终安安静静、有求必应、神志健全？倘若不是铁路上这般嘈杂喧腾，刚好抵得住他体内那台轰鸣的发电机，他早就跳出去不干了。
 
@@ -5572,7 +5713,8 @@ The girl had worked herself up to the highest pitch of obscene frenzy and was si
 
 “She was. But I heard she done beat up anether gal of hisn—a fair-brown that useta hand over moh change than her and Yaller turn' her loose foh it.”…
 ===Chinese===
-杰克和比利·比亚斯（Billy Biasse）一道出了迪克西·雷德（Dixie Red）弹子房，蹭进了第五大道和第 133 街街角上一大圈情绪激动的人堆里。圈子当中，三个凶横的角色正在上演一出粗野的戏——一个黄皮小伙子，一个巧克力色的小伙子，一个棕肤姑娘。
+
+杰克和比利·比亚斯（Billy Biasse）一道出了「迪克西·雷德」弹子房，蹭进了第五大道和第 133 街街角上一大圈情绪激动的人堆里。圈子当中，三个凶横的角色正在上演一出粗野的戏——一个黄皮小伙子，一个巧克力色的小伙子，一个棕肤姑娘。
 
 那姑娘已经把自己煽到了淫狂的顶点，正把她肚子里最腌臜的字眼一股脑儿倒出来，撺掇那招摇的黑小子去咬那黄皮的。两个小伙子蹦蹦跶跶地转着圈，用滑稽的手势互相威吓。
 
@@ -5582,7 +5724,7 @@ The girl had worked herself up to the highest pitch of obscene frenzy and was si
 
 「她是他名下替他生利的一份好货么？」
 
-「从前是。可俺听说，她把他还手底下另一个妞儿给揍了——一个浅棕的，从前交的钱比她多，黄皮王子就为这个把她撵了。」……
+「从前是。可俺听说，她把他手底下另一个妞儿给揍了——一个浅棕的，从前交的钱比她多，黄皮王子就为这个把她撵了。」……
 
 ===Original===
 “You lowest-down face-artist!” the girl shrieked at Yaller Prince. “I'll bawl it out so all a Harlem kain know what you is.” And ravished by the fact that she was humiliating her onetime lover, she gesticulated wildly.
@@ -5671,7 +5813,8 @@ In the late afternoon he lingered along Seventh Avenue in a new nigger-brown sui
 
 Except for that, Jake had learned to prefer the English cut of clothes. Such first-rate tweed stuff, and so cheap and durable compared with American clothes! Jake knew nothing of tariff laws and naively wondered why the English did not spread their fine cloth all over the American clothes market.… He worked up his shoulders in his nigger-brown coat. It didn't feel right, didn't hang so well. There was something a little too chic in American clothes. Not nearly as awful as French, though, Jake horse-laughed, vividly remembering the popular French styles. Broad-pleated, long-waisted, tight-bottomed pants and close-waisted coats whose breast pockets stick out their little comic signs of color.… Better color as a savage wears it, or none at all, instead of the Frenchman's peeking bit. The French must consider the average bantam male killing handsome, and so they make clothes to emphasize all the angular elevated rounded and pendulated parts of the anatomy.…
 ===Chinese===
-杰克独自回家，心境已经不同了——不再是蒲公英丛里烧得他浑身发热的那种诗一样的心绪。「黑鬼们磨着刀，要割彼此的喉咙。总在打架。是男人就得打。倒不是因为『黄皮王子』是个 p.i.……换成俺，换成随便哪个，都一样。咱们在哈莱姆挨得太近、挤得太稠。咱们中间，得来点儿新鲜空气。……冲一个安分守己、一个字也没说的受过教育的黑鬼下死手。……俺琢磨，比利成天揣着他那条不叫的狗，是有道理的。不过他开着赌场，不揣也不行。话虽这么说，俺自己也赌，黑鬼们哪阵子发疯发狂，你永远料不准。俺琢磨，就把比利那条小狗接过来吧，行。反正也不花俺一个钱。」……
+
+杰克独自回家，心境已经不同了——不再是蒲公英丛里烧得他浑身发热的那种诗一样的心绪。「黑鬼们磨着刀，要割彼此的喉咙。总在打架。是男人就得打。倒不是因为『黄皮王子』是个拉皮条的（p.i.）……换成俺，换成随便哪个，都一样。咱们在哈莱姆挨得太近、挤得太稠。咱们中间，得来点儿新鲜空气。……冲一个安分守己、一个字也没说的受过教育的黑鬼下死手。……俺琢磨，比利成天揣着他那条不叫的狗，是有道理的。不过他开着赌场，不揣也不行。话虽这么说，俺自己也赌，黑鬼们哪阵子发疯发狂，你永远料不准。俺琢磨，就把比利那条小狗接过来吧，行。反正也不花俺一个钱。」……
 
 傍晚时分，他一身崭新的黑棕色西服，在第七大道上流连。那套上好的灰色英国西服，已经不配再招摇过市了。美国西服上身却没那么合体。杰克看得出来，也感觉得出来。……美国西服唯一叫他更受用的一点，是那配皮带穿的裤子，还有那两只胯上的口袋。倘若你沾了美国的习惯，擦脸巾不掖在胸前口袋里像件滑稽的装饰品，而是掖在胯上；倘若你又像比利·比亚斯一样，惯于随身揣一件钢硬的家什，那还有比两只胯兜更便当的吗？
 
@@ -5879,6 +6022,7 @@ Rose had stepped up a little higher in her profession and had been engaged to to
 “All the same, I don't feel like the Congo tonight,” said Jake. “Le's go to Sheba Palace and jazz around a little.”
 ---
 ===Chinese===
+
 「想到『刚果』转一圈去么？」比利问。
 
 「啊，不去。」
@@ -5887,7 +6031,7 @@ Rose had stepped up a little higher in her profession and had been engaged to to
 
 罗丝（Rose）在行当里又高升了一步，受聘随一个黑人剧团去西部巡演了。
 
-「话虽这么说，今儿夜里俺也不想去『刚果』，」杰克说。「咱们出示巴宫去，爵士它一小会儿。」
+「话虽这么说，今儿夜里俺也不想去『刚果』，」杰克说。「咱们去示巴宫，爵士它一小会儿。」
 ---
 
 ===Original===
@@ -6123,9 +6267,10 @@ Jake felt foolish, remembering why. He said that shortly after leaving her he ha
 “Where is we gwine, daddy?”
 
 ===Chinese===
+
 「棕榈滩！去做啥？」
 
-「当然是干活啦。你当是啥？你一夜之间就把俺的心弄碎了——那么妙不可言的一夜——可你再也没有回来要。俺真是烦透了哈莱姆，腻味透了。俺就出门干活去了。俺一向是干活的。……俺知道你在嘀咕啥，亲爱的，可俺不是干那路皮肉正行的。因为俺是个怪丫头。要是不怎么喜欢一个男人，俺没法儿跟他相好。要是他没法儿叫俺喜欢得够数，俺就一分钱也不沾他的；要是他没法儿叫俺真心栽进去，那俺估摸着，俺就给他干活，跟个意大利苦力似的。」
+「当然是干活啦。你当是啥？你一夜之间就把俺的心弄碎了——那么妙不可言的一夜——可你再也没有回来要。俺真是烦透了哈莱姆，腻味透了。俺就出门干活去了。俺一向是干活的。……俺知道你在嘀咕啥，亲爱的，可俺不是干那路皮肉正行的。因为俺是个怪丫头。要是不怎么喜欢一个男人，俺没法儿跟他相好。要是他能叫俺喜欢得够数，俺就一分钱也不沾他的；要是他能叫俺真心栽进去，那俺估摸着，俺就给他干活，跟个意大利苦力似的。」
 
 「你就是俺一直眼巴巴等着的那个宝贝儿，」杰克说。「俺早知道你是真材实料的好货。」
 
@@ -6141,7 +6286,8 @@ Jake felt foolish, remembering why. He said that shortly after leaving her he ha
 “Oh, goody, goody, honey-stick!”
 
 ===Chinese===
-「俺有一间呱呱叫的房间，甜心，在第 40 街上，那帮讲究的黑老弟全住那一带。」
+
+「俺有一间呱呱叫的房间，甜心，在第 140 街上，那帮讲究的黑老弟全住那一带。」
 
 「那你能带俺上那儿去吗？」
 
@@ -6327,6 +6473,7 @@ This lucky charm was an old plaited necklace, leathery in appearance, with a lar
 They wove an atmosphere of dreams around them and were lost in it for a week. Felice asked the landlady to let her use the kitchen to cook their meals at home. They loitered over the wide field and lay in the sweet grass of Van Cortlandt Park. They went to the Negro Picture Theater and held each other’s hand, gazing in raptures at the crude pictures. It was odd that all these cinematic pictures about the blacks were a broad burlesque of their home and love life. These colored screen actors were all dressed up in expensive evening clothes, with automobiles, and menials, to imitate white society people. They laughed at themselves in such roles and the laughter was good on the screen. They pranced and grinned like good-nigger servants, who know that “mas’r” and “missus,” intent on being amused, are watching their antics from an upper window. It was quite a little funny and the audience enjoyed it. Maybe that was the stuff the Black Belt wanted.
 
 ===Chinese===
+
 这件幸运物是一条旧编结项链，看上去皮呱呱的，坠着一颗古色古香的大蓝珠，是菲莉斯的祖母——就是督着她来到人世的那一位——在那桩大事过后随即给她的。祖母把项链蘸过菲莉斯出生后第一次洗身的清水。整个童年，菲莉斯都虔诚地把这护身符戴在脖颈上。可是自从她长成标致的姑娘家，低领口的连衣裙正时兴，而她又偏偏爱得不行，就把这截不体面的项链从脖颈挪到了腿上。只是去示巴宫以前，她把那玩意儿摘了下来。就忘在那边的壁橱里，挂在洗脸盆旁的一颗小钉子上。
 
 「俺得回去取它，」她说。
@@ -6335,7 +6482,7 @@ They wove an atmosphere of dreams around them and were lost in it for a week. Fe
 
 「这话有点儿道理，爹地，」菲莉斯说，她的嘴唇贴上了他的嘴唇。
 
-他们在周身织起一团梦的氛围，在里面迷失了整整一个星期。菲莉斯求女房东让她用厨房，在家做饭吃。他们在范科特兰公园（Van Cortlandt Park）宽阔的野地里闲逛，躺在香甜的草地上。他们去黑人电影院，手握着手，如痴如醉地望着粗糙的银幕故事。怪就怪在，所有这些关于黑人的影片，统统是对黑人家庭生活和爱情生活的放肆滑稽的仿拟。这些有色人种影星个个穿着昂贵的晚礼服，配着汽车和仆役，模仿上流社会的白人。他们演这类角色时自嘲地笑，那笑声上了银幕倒也动听。他们腾跳雀跃、龇牙咧嘴，活像老好黑鬼仆役——这号仆役心里有数：存心找乐子的『老爷』『太太』，正打楼上的窗户里瞧着他们的滑稽相呢。这确乎有几分滑稽，观众看得也高兴。说不定，这正是黑人区想要的那一套呢。
+他们在周身织起一团梦的氛围，在里面迷失了整整一个星期。菲莉斯求女房东让她用厨房，在家做饭吃。他们在范科特兰公园（Van Cortlandt Park）宽阔的野地里闲逛，躺在香甜的草地上。他们去黑人电影院，手握着手，如痴如醉地望着粗糙的银幕故事。怪就怪在，所有这些关于黑人的影片，统统是对黑人家庭生活和爱情生活的放肆滑稽的仿拟。这些有色人种影星个个穿着昂贵的晚礼服，配着汽车和仆役，模仿上流社会的白人。他们演这类角色时自嘲地笑，那笑声上了银幕倒也动听。他们腾跳雀跃、龇牙咧嘴，活像老好黑鬼仆役——这号仆役心里有数：存心找乐子的「老爷」「太太」，正打楼上的窗户里瞧着他们的滑稽相呢。这确乎有几分滑稽，观众看得也高兴。说不定，这正是黑人区想要的那一套呢。
 
 ## XXI The Gift That Billy Gave / XXI 比利送的礼物
 
@@ -6515,15 +6662,14 @@ Felice caught Maunie Whitewing’s carnal stare at her man and said to the mulat
 And the dapper escort tried to be obviously unconcerned.
 
 ===Chinese===
-哥几个把姑娘们留给时装话题，小走了一开。比利·比亚斯打光棍打到老，巴不得地应了邀。他就爱说赤裸裸的男人话，那玩意儿生得连菲莉斯的耳朵都受不住。出门的时候，莫妮·怀特温（她是见过世面的女人，跟丈夫、不跟丈夫，出过好几回国）冲杰克大胆地盯了一眼，嫣然一笑，对马尔伯里夫人说：「Quel beau garçon ! J’aimerais beaucoup faire l’amour avec lui.」（多俊的小伙子！我真想跟他云雨一番。）
+
+哥几个把姑娘们留给时装话题，小走了一开。比利·比亚斯打光棍打到老，巴不得地应了邀。他就爱说赤裸裸的男人话，那玩意儿生得连菲莉斯的耳朵都受不住。出门的时候，莫妮·怀特温（她是见过世面的女人，跟丈夫、不跟丈夫，出过好几回国）冲杰克大胆地盯了一眼，嫣然一笑，对马尔伯里夫人说：「多俊的小伙子！我真想跟他云雨一番。（*Quel beau garçon! J』aimerais beaucoup faire l』amour avec lui.*）」
 
 「妙极了！」马尔伯里夫人应道，举起长柄眼镜品鉴着杰克。
 
 菲莉斯捉住了莫妮·怀特温投在她男人身上的那道肉欲的目光，对那黑白混血姑娘说：「瞧瞧那个高等骚货！」
 
 那位油头粉面的伴儿呢，极力装出一副满不在乎的样子。
-
----
 
 ===Original===
 At the bar the three pals had finished one round and the barman was in the act of pouring another when a loud scream tore through music and conversation. Jake knew that voice and dashed down the stairs. What he saw held him rooted at the foot of the stairs for a moment. Zeddy had Felice’s wrists in a hard grip and she was trying to wrench herself away.
@@ -6781,6 +6927,7 @@ Zeddy rose like an apparition out of the shadow. Automatically Jake’s hand wen
 “I guess youse right, sweetness. Come on, le’s get our stuff together.”
 
 ===Chinese===
+
 「回见，泽迪，老哥们儿。」泽迪狗熊似的摇摇摆摆走远了，对菲莉斯不置一词，也不看一眼，从此永远走出了杰克的生活。菲莉斯满心欢喜，可自然也有那么一丁点儿酸溜溜。他总该也跟我说声再见的呀，她想。哪怕是末一回，我也会亲他亲的。她拉住杰克的两只手，若有所思地来回摇着：「没事了，爹地，可是——」
 
 「可是什么？」
@@ -6792,8 +6939,6 @@ Zeddy rose like an apparition out of the shadow. Automatically Jake’s hand wen
 「怕，爹地，可只为你一个人怕。泽迪不会卖你，俺估摸不会。可消息这东西像个跑码头的掮客，甜心，一人嘴里进，一人嘴里出。俺不冒那个险。」
 
 「你说得在理，宝贝。走，咱们收拾东西去。」
-
----
 
 ===Original===
 The two leather cases were set together against the wall. Felice sat upon the bed dangling her feet and humming “Tell me, pa-pa, Ise you’ ma-ma.” Jake, in white shirtsleeves, was arranging in the mirror a pink-yellow-and-blue necktie.
@@ -6829,9 +6974,10 @@ The same jolly, compact manager was there, grinning a welcome to strange white v
 > Tell me, pa-pa, Ise you’ ma-ma.﻿…
 
 ===Chinese===
+
 她打床上蹦下来，扭着爵士步转了个圈儿。
 
-「哎哟，俺差点儿把这些宝贝白送给房东太太啦！」她打床上拢起一床粉红的床罩，边上镶着花边，还有同一花式的枕头套（都是她自家的针线），当初正是拿它们换下了公寓那种平平塌塌的账房白。她细细叠好，塞进杰克早给她撑开口的提包。他套上外套，摸了摸钱包，提起两只提包。
+「哎哟，俺差点儿把这些宝贝白送给房东太太啦！」她打床上拢起一床粉红的床罩，边上镶着花边，还有同一花式的枕头套（都是她自家的针线），当初正是拿它们换下了寄宿公寓那种平平塌塌的白床罩。她细细叠好，塞进杰克早给她撑开口的提包。他套上外套，摸了摸钱包，提起两只提包。
 
 「巴尔的摩」里塞满了眉开眼笑、扭个不停的舞客。好些因为杰克—泽迪那档子事撤出新卡巴莱的寻乐客，也都涌到了这儿。场子里比遭突袭前还亮堂。天花板和四壁用白色和丁香紫的刷墙粉新刷过，新吊灯的光焰更晃眼。
 

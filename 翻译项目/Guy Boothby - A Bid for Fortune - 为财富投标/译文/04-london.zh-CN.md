@@ -145,6 +145,7 @@ Having called a cab, I placed her in it and nervously asked the question that ha
 “When shall I see you again?”
 
 ===Chinese===
+
 “哦，迪克！你这个又淘气又乱花钱的坏小子！”
 
 “怎么啦，最亲爱的？送给我心爱的女人一件小小的爱情纪念物，怎么就算淘气、算乱花钱了？”说话间，我把戒指套上她那秀美的手指，又把那只手举到唇边一吻。
@@ -153,7 +154,7 @@ Having called a cab, I placed her in it and nervously asked the question that ha
 
 “我会记着的。”她郑重地说。我一看，她的眼里已经噙着泪水。她急忙把泪拭去，随后经过一段不宜在此细述的小插曲，我们重又下楼出了大门走到街上，一路上几乎谁也没有开口。
 
-叫来一辆马车，我扶她上了车，然后忐忑不安地问出了那个在心里盘桓已久的问题：——
+叫来一辆马车，我扶她上了车，然后忐忑不安地问出了那个在心里盘桓已久的问题：
 
 “我什么时候能再见到你？”
 
@@ -197,9 +198,10 @@ Of the chess-players, one was a big, burly fellow, with enormous arms, protrudin
 Leaving the chess-players, my eyes lighted on the stranger on the other side. He was more interesting in every way. Indeed, I was surprised to see a man of his stamp in the house at all. He was tall and slim, but exquisitely formed, and plainly the possessor of enormous strength. His head, if only from a phrenological point of view, was a magnificent one, crowned with a wealth of jet black hair. His eyes were dark as night, and glittered like those of a snake. His complexion was of a decidedly olive hue, though, as he sat in the shadow of the corner, it was difficult to tell this at first sight.
 
 ===Chinese===
+
 “这儿能开午饭吗？”我问。
 
-“Oui, monsieur!（是，先生！）Cer-tain-lee（当——然——行）。先生肯请上楼，我这就来听您点菜。”
+“是，先生！（Oui, monsieur!）当——然——行（Cer-tain-lee）。先生肯请上楼，我这就来听您点菜。”
 
 他朝店堂角落里一道楼梯的方向摆一摆手，又郑重其事地鞠了一躬，我便顺着他指的方向上了楼，走进楼上那间屋子。屋子长而高敞，两条大街的街景尽收眼底，屋里陈设着几幅蹩脚的图画、一块磨得斑驳的油地毡、六张带大理石面的小桌，椅子的数目则是桌子的四倍。
 
@@ -249,17 +251,18 @@ For a moment or two his extraordinary opponent sat playing with the chessmen. Th
 Not knowing what reply to make to this singular assertion, I wisely held my tongue. This brought about a change in his demeanour; he rose from his seat, and came across to where I sat. Seating himself in a chair directly opposite me, he folded his hands in his lap, after the manner of a demure old spinster, and, having looked at me earnestly, said with an almost indescribable sweetness of tone:﻿—
 
 ===Chinese===
+
 高个子把全副身心都扑进了这盘棋的营生里。他半坐半蹲地俯在棋盘上，那副模样首先叫我想到的，是一只盘旋在鸡场上空的鹞鹰，此外再难找出更贴切的比方。
 
 他的目光先是死死钉在面前的棋子上，继而又钉在对手脸上——修长的手指随着每一步棋抽动绞扭，仿佛一旦抓住什么便再不肯撒手。他自始至终一言不发，可他那份情态比任何言语都更有表现力。
 
 这一切对他那位同伴小个子的作用，却是排山倒海。他全然动弹不得，缩成一团窝在椅子里，仿佛被身边这个魔鬼附身似的伙伴吓破了胆。结局连小孩子也料得到：高个子赢了。小个子只庆幸自己总算囫囵着脱了身，一把抓起帽子，道歉的话说了一半，便一头窜出了屋子。
 
-有那么一两分钟，他那位异乎寻常的对手坐在原处摆弄着棋子。随后他隔桌望向我，毫不迟疑地开了口，说话时脸上带着一种我全然捉摸不透的古怪微笑：——
+有那么一两分钟，他那位异乎寻常的对手坐在原处摆弄着棋子。随后他隔桌望向我，毫不迟疑地开了口，说话时脸上带着一种我全然捉摸不透的古怪微笑：
 
 “我想您会同意我的看法：愚人的种种局限，正是智者与生俱来的禀赋！”
 
-对这句奇谈怪论，我不知该作何答对，便明智地缄口不言。这一来他的做派便变了；他从座位上站起，走到我坐的桌前来，在我正对面的一把椅子上坐下，像一位端庄的老小姐那样把双手交叠搁在膝上，恳切地端详了我一阵，然后用一种几乎难以言传的甜美声调说道：——
+对这句奇谈怪论，我不知该作何答对，便明智地缄口不言。这一来他的做派便变了；他从座位上站起，走到我坐的桌前来，在我正对面的一把椅子上坐下，像一位端庄的老小姐那样把双手交叠搁在膝上，恳切地端详了我一阵，然后用一种几乎难以言传的甜美声调说道：
 
 ===Original===
 “I think you will allow, Mr. Hatteras, that half the world is born for the other half to prey upon!”
@@ -371,10 +374,11 @@ Arriving at the hotel, I paid my cabman and entered the hall. A gorgeously capar
 “They’ve left sir. Started yesterday afternoon, quite suddenly, for Paris, on their way back to Australia!”
 
 ===Chinese===
+
 我赶回旅馆，正赶上晚饭，可那种大祸将临的感觉仍旧缠着我，摆脱不开。饭菜几乎原封不动地被打发了回去，我叫了一辆双轮马车，驶往最近的一家戏院；可是菲莉斯哭喊着徒劳地唤我的那幅景象，整场戏都陪着我，散了场把我送回家时，我比出门时更加愁苦。一整夜我都在梦里见到它，一遍又一遍地看见同一幅画面，听见同一声绝望的呼喊：“哦，迪克！迪克！快到我这里来！”
 
 第二天早晨，只有一件事可做。于是吃过早饭，我便动身去弄个明白，看看究竟出了事没有。一路上我试着同自己讲道理。我问自己，我，迪克·哈特拉斯，一个自以为把世事摸得透熟的人，怎么会被一点巫术邪法弄得这般神魂颠倒，竟甘愿在全天下我最不愿被他们看做傻瓜的那两个人面前丢丑露乖。有一阵我几乎下定决心掉头回去，可就在那念头还攥着我的时候，那幅画面又在我眼前升了起来，我便继续向前，要解开这个谜的决心比先前更坚定了。
 
-到了旅馆，我付了车钱，走进门厅。台阶上站着一名衣着鲜亮华丽的门房，我便向他打听，到哪里可以找到韦瑟雷尔小姐。请想想，他这样回答时我是何等惊讶：——
+到了旅馆，我付了车钱，走进门厅。台阶上站着一名衣着鲜亮华丽的门房，我便向他打听，到哪里可以找到韦瑟雷尔小姐。请想想，他这样回答时我是何等惊讶：
 
 “他们已经走了，先生。昨天下午动身的，走得非常突然，去巴黎，取道回澳大利亚！”

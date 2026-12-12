@@ -251,7 +251,7 @@ His own dread labors must decide the fight,
 
 地下暗无天日的土牢在如何呻吟！
 
-看那漆黑的监狱船（black38 Prison Ship）胀满的腹舱，
+看那漆黑的监狱船38胀满的腹舱，
 
 吞葬了千百名染病的活人与死尸。
 
@@ -1153,7 +1153,7 @@ Sinclair retires; and with his feeble train,
 
 是一位佩戴多重冠冕标志的勇士；
 
-没药与月桂赋予他平等的荣光39，
+桃金娘与月桂赋予他平等的荣光39，
 
 由兵刃斩获、由缪斯编织而成；
 
@@ -1561,7 +1561,7 @@ His savage hordes the murderous Johnson41 leads,
 
 易洛魁人助长了战吼的咆哮；
 
-与与此同时他所有的昔日精锐充实着行伍，
+与此同时他所有的昔日精锐充实着行伍，
 
 半个欧洲（Europe）的战旗招展于长空；
 
@@ -1593,7 +1593,7 @@ His savage hordes the murderous Johnson41 leads,
 
 施佩希特与布雷曼迅即挺身应战；
 
-嗜杀的约翰逊（Johnson41）统领着他野蛮的部族，
+嗜杀的约翰逊41统领着他野蛮的部族，
 
 ===Original===
 
@@ -2359,7 +2359,7 @@ Her huddling squadrons like a tempest pour’d,
 
 摩根率全数神射手包抄敌军侧翼，
 
-赫尔、布鲁克斯与特兰在先锋闪耀；
+赫尔、布鲁克斯与科特兰在先锋闪耀；
 
 英勇的迪尔伯恩在此统领轻装部队，
 
@@ -2821,7 +2821,7 @@ Again they fall, again they roll away;
 
 卡尔顿，这就是你的战利品吗！这便是
 
-你的双手拔出（unsheath’d42）赠予野蛮部族的利刃吗？
+你的双手拔出42并赠予野蛮部族的利刃吗？
 
 凭条约自远方招徕、你所夸耀的友人，
 

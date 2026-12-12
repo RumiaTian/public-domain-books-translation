@@ -7,7 +7,7 @@ Ross and Bernie found themselves sharing a communal cell. They had all of five m
 
 It wasn’t so bad as it sounded. Their shiftmates were a couple of dozen ragged-looking wrecks, half-heartedly assembling a sort of meccano-toy wall out of sheets of perforated steel and clip-spring bolts. All the parts seemed well worn; some of the bolts hardly closed. It took Ross the better part of his first detail, whispering when the guards were looking the other way, to find out why. Their half of the prisoners were Construction; the other half was Demolition. What Construction in the morning put up, Demolition in the evening tore down. Neither side was anxious to set any speed records, and the guards without exception were too bored to care.
 ===Chinese===
-警卫厌恶地啐了一口。「现在送来的可真是一批好货色的残废，」她抱怨。「不像从前了。那时候送到这儿来的都是真正的男人。」她虎视眈眈地瞪着罗斯和伯尼，手里松松捏着他们的收押文书。「还都是叛国罪！」她又补一句。「从前干反国家的罪行是要有点胆量的。」她摇了摇头，随即发出一声嫌弃的响动，在收押文书上草草签了姓名缩写。她把文书递还给送他们上来的那位飞行员，飞行员咧嘴一笑，挥挥手走了。「行了，」警卫说，「来什么收什么吧。只能把你们俩派去建造队；苦活你们是扛不住的。管好自己别惹事，就这一条。0500 起床；0510 前吃完早饭；劳役干到 1950；晚饭加娱乐到 2005；然后熄灯。误一次集合，扣一顿饭。误两次，进惩罚分队。没人误得了第三次。」
+警卫厌恶地啐了一口。「现在送来的可真是一批好货色的残废，」她抱怨。「不像从前了。那时候送到这儿来的都是真正的男人。」她虎视眈眈地瞪着罗斯和伯尼，手里松松捏着他们的收押文书。「还都是叛国罪！」她又补一句。「从前干反国家的罪行是要有点胆量的。」她摇了摇头，随即发出一声嫌弃的响动，在收押文书上草草签了姓名缩写。她把文书递还给从阿佐尔把他们送上来的那位飞行员，飞行员咧嘴一笑，挥挥手走了。「行了，」警卫说，「来什么收什么吧。只能把你们俩派去建造队；苦活你们是扛不住的。管好自己别惹事，就这一条。0500 起床；0510 前吃完早饭；劳役干到 1950；晚饭加娱乐到 2005；然后熄灯。误一次集合，扣一顿饭。误两次，进惩罚分队。没人误得了第三次。」
 
 罗斯和伯尼发现两人合住一间集体囚室。他们满打满算有五分钟时间四下张望、认清门路；然后就被拉出去干了头一班劳役。
 
@@ -243,7 +243,7 @@ Up the aisle somebody was saying in a low, argumentative tone, “I saw the drum
 
 “We’ll all have to watch our steps. I hope they don’t do anything worse than getting quietly drunk in their quarters. Those foot-kissing orderlies’ll get a workout, but who cares what happens to an orderly?”
 ===Chinese===
-过道那头有人低声争辩着说：「那桶我亲眼看见的。标签自然是『达尔欣乳霜』（Dulsheen Creme），可这儿的警卫从来不在乎自己的鼻子够不够灵、灵得能不能招停一艘货船，我不信她们忽然就改了性。那是酒，我告诉你。五十升。」
+过道那头有人低声争辩着说：「那桶我亲眼看见的。标签自然是『达尔欣乳霜』（Dulsheen Creme），可这儿的警卫从来不在乎自己的鼻子是哑光还是油亮得能给货船打信号，我不信她们忽然就改了性。那是酒，我告诉你。五十升。」
 
 「老天！明天的宿醉。」
 

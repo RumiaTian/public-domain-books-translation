@@ -233,7 +233,7 @@ That sobered her. “Oh, nothing, Sobig. I didn’t know I was laughing. I was j
 ===Original===
 “Nothing. Mother said it was nothing.”
 ===Chinese===
-「没什么。我母亲当年就说，这没什么。」
+「没什么。妈妈说了，没什么。」
 
 ===Original===
 “Wisht I’d brought my slingshot.” The yellowhammer was perched on the fence by the roadside not ten feet away.
@@ -348,7 +348,7 @@ A pretended start, notable for its bad acting. “Oh, is it you, Mrs. DeJong! S
 ===Original===
 Women’s eyes, hostile, cold, peering.
 ===Chinese===
-女人们的眼睛，怀着的，冷冷的，窥探着。
+女人们的眼睛，怀着敌意的，冷冷的，窥探着。
 
 ===Original===
 Five o’clock. Six. The boy climbed over the wheel, filled a tin pail with water at a farmhouse well. They ate and drank as they rode along, for there was no time to lose. Bread and meat and pickles and pie. There were vegetables in the wagon, ripe for eating. There were other varieties that Selina might have cooked at home in preparation for this meal﻿—German celery root boiled tender and soaked in vinegar; red beets, pickled; onions; coleslaw; beans. They would have regarded these with an apathetic eye all too familiar with the sight of them. Selina knew now why the Pools’ table, in her schoolteacher days, had been so lacking in the green stuff she had craved. The thought of cooking the spinach which she had planted, weeded, spaded, tended, picked, washed, bunched, filled her with a nausea of distaste such as she might have experienced at the contemplation of cannibalism.
@@ -423,7 +423,7 @@ She drove along in the dark, a dowdy farm woman in shapeless garments; just a bu
 ===Original===
 “My father was wrong. He said that life was a great adventure﻿—a fine show. He said the more things that happen to you the richer you are, even if they’re not pleasant things. That’s living, he said. No matter what happens to you, good or bad, it’s just so much﻿—what was that word he used?﻿—so much﻿—oh, yes﻿—‘velvet.’ Just so much velvet. Well, it isn’t true. He had brains, and charm, and knowledge and he died in a gambling house, shot while looking on at someone else who was to have been killed.﻿ ﻿… Now we’re on the cobblestones. Will Dirk wake up? My little So Big.﻿ ﻿… No, he’s asleep. Asleep on a pile of potato sacks because his mother thought that life was a grand adventure﻿—a fine show﻿—and that you took it as it came. A lie! I’ve taken it as it came and made the best of it. That isn’t the way. You take the best, and make the most of it﻿ ﻿… Thirty-fifth Street, that was. Another hour and a half to reach the Haymarket.﻿ ﻿… I’m not afraid. After all, you just sell your vegetables for what you can get.﻿ ﻿… Well, it’s going to be different with him. I mustn’t call him Sobig any more. He doesn’t like it. Dirk. That’s a fine name. Dirk DeJong.﻿ ﻿… No drifting along for him. I’ll see that he starts with a plan, and follows it. He’ll have every chance. Every chance. Too late for me, now, but he’ll be different.﻿ ﻿… Twenty-second Street﻿ ﻿… Twelfth﻿ ﻿… Look at all the people!﻿ ﻿… I’m enjoying this. No use denying it. I’m enjoying this. Just as I enjoyed driving along with Klaas Pool that evening, years and years ago. Scared, but enjoying it. Perhaps I oughtn’t to be﻿—but that’s hypocritical and sneaking. Why not, if I really do enjoy it! I’ll wake him.﻿ ﻿… Dirk! Dirk, we’re almost there. Look at all the people, and the lights. We’re almost there.”
 ===Chinese===
-我父亲错了。他说人生是一场盛大的奇遇——一出好戏。他说临到你头上的事越多，你就越富有，哪怕不是愉快的事。这才叫活着，他说。不管临到你头上的是什么，好的坏的，都不过是那么些——他用的那个词是什么来着？——那么些——哦，对了——『白饶的外快』。不过是那么些白饶的外快。哼，这不是真的。他有头脑，有魅力，有见识，却死在一家赌场里，在旁观看时挨了枪——原本要杀的是另一个人。……这会儿上鹅卵石路了。德克会不会醒？我的小「这—么大」。……不，他睡着呢。睡在一堆土豆袋上，就因为他母亲当年以为人生是一场盛大的奇遇——一出好戏——以为来什么便受什么。谎话！我就是来什么受什么，还事事都往好里撑。那不是路子。要挑最好的拿，再把它使到尽……刚过去的是三十五街。到海马克特还有一个半钟头。……我不怕。说到底，蔬菜嘛，能卖几个钱就卖几个钱。……哼，到他这儿，一切都要换个样。我不能再叫他『这么大』了。他不喜欢。德克。这名字好听。德克·德容。……他可不能再这样随波逐流地漂。我要让他带着一套章法起步，并且贯彻到底。他要得到每一个机会。每一个机会。如今我这边是迟了，可他会不一样。……二十二街……十二街……瞧这一街的人！……我这是在乐呢。赖也没用。我这是在乐呢。就像多少多少年前那个傍晚，我坐在克拉斯·普尔的车上，一路乐着一样。怕，可还是乐。兴许我不该乐——可那是假惺惺，是偷偷摸摸。真乐，为什么不能乐！我去叫醒他。……德克！德克，咱们快到了。瞧这一街的人，这一街的灯。咱们快到了。
+「我父亲错了。他说人生是一场盛大的奇遇——一出好戏。他说临到你头上的事越多，你就越富有，哪怕不是愉快的事。这才叫活着，他说。不管临到你头上的是什么，好的坏的，都不过是那么些——他用的那个词是什么来着？——那么些——哦，对了——『白饶的外快』。不过是那么些白饶的外快。哼，这不是真的。他有头脑，有魅力，有见识，却死在一家赌场里，在旁观看时挨了枪——原本要杀的是另一个人。……这会儿上鹅卵石路了。德克会不会醒？我的小『这—么大』。……不，他睡着呢。睡在一堆土豆袋上，就因为他母亲当年以为人生是一场盛大的奇遇——一出好戏——以为来什么便受什么。谎话！我就是来什么受什么，还事事都往好里撑。那不是路子。要挑最好的拿，再把它使到尽……刚过去的是三十五街。到海马克特还有一个半钟头。……我不怕。说到底，蔬菜嘛，能卖几个钱就卖几个钱。……哼，到他这儿，一切都要换个样。我不能再叫他『这么大』了。他不喜欢。德克。这名字好听。德克·德容。……他可不能再这样随波逐流地漂。我要让他带着一套章法起步，并且贯彻到底。他要得到每一个机会。每一个机会。如今我这边是迟了，可他会不一样。……二十二街……十二街……瞧这一街的人！……我这是在乐呢。赖也没用。我这是在乐呢。就像多少多少年前那个傍晚，我坐在克拉斯·普尔的车上，一路乐着一样。怕，可还是乐。兴许我不该乐——可那是假惺惺，是偷偷摸摸。真乐，为什么不能乐！我去叫醒他。……德克！德克，咱们快到了。瞧这一街的人，这一街的灯。咱们快到了。」
 
 ===Original===
 The boy awoke, raised himself from his bed of sacking, looked about, blinked, sank back again and curled into a ball. “Don’t want to see the lights﻿ ﻿… people﻿ ﻿…”
@@ -658,7 +658,7 @@ The boy lay down, wriggling, laughing. “Like gypsies. Ain’t it, Mom?”
 ===Original===
 “ ‘Isn’t it,’ Dirk﻿—not ‘ain’t it.’ ” The school teacher.
 ===Chinese===
-「要说 isn’t it，德克——不是 ain’t it。」女教师的口气又冒出来了。
+「要说『isn’t it』（是吧），德克——不是『ain’t it』（不是嘛）。」女教师的口气又冒出来了。
 
 ===Original===
 She lay down beside him. The boy seemed terribly wide awake. “I liked the Mabel one best, didn’t you? She was the nicest, h’m?”

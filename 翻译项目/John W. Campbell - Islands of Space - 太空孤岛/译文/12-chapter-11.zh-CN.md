@@ -110,7 +110,7 @@ Morey nodded. "Check. And that gives us a distance of two million miles apart."
 ===Chinese===
 "你打算怎么做？"韦德恼怒地问，"打败约书亚吗？他让太阳停止不动，但这是要把它们扔来扔去的活儿！"
 
-"是的，"阿科特平静地同意道，"我打算以某种方式抛出那颗恒星，让我们能从双场之间逃脱！我们可以在锤子和铁砧之间逃脱，当数百万吨的物质相互撞击时。"
+"是的，"阿科特平静地同意道，"我打算以某种方式抛出那颗恒星，让我们能从双场之间逃脱！我们可以在锤子和铁砧之间逃脱，当数百亿亿吨的物质相互撞击时。"
 
 "你打算实现这一点？"韦德敬畏地问，想到两颗恒星相互坠落的景象，"好吧，我可不想待在附近。"
 
@@ -176,7 +176,7 @@ The work of readjusting the projectors for greater power was completed in an hou
 
 在太空中，漂浮在飞船周围，他们仍然失重，因为他们也受到离心力的支撑。
 
-重新调整投射器以获得更大功率的工作在一个半小时内完成，这仍然留出了二十多个小时才能使用它们。在接下来的十小时里，他们将巨大的储能线圈充满电，让通往它们的电路保持断开状态，只由继电器控制。这将使线圈保持充电状态，随时准备启动。
+重新调整投射器以获得更大功率的工作在一小时一刻钟内完成，这仍然留出了二十多个小时才能使用它们。在接下来的十小时里，他们将巨大的储能线圈充满电，让通往它们的电路保持断开状态，只由继电器控制。这将使线圈保持充电状态，随时准备启动。
 
 ===Original===
 Finally, Wade dusted off his hands and said: "We're all ready to go mechanically, and I think it would be wise if we were ready physically, too. I know we're not very tired, but if we sit around in suspense we'll be as nervous as cats when the time comes. I suggest we take a couple of sleeping tablets and turn in. If we use a mild shock to awaken us, we won't oversleep."

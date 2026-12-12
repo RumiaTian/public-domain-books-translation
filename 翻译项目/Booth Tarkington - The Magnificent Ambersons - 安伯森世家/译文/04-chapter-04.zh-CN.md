@@ -8,7 +8,8 @@ Cards were out for a ball in his honour, and this pageant of the tenantry was he
 The orchestra and the caterer were brought from away, in the Amberson manner, though this was really a gesture—perhaps one more of habit than of ostentation—for servitors of gaiety as proficient as these importations were nowadays to be found in the town. Even flowers and plants and roped vines were brought from afar—not, however, until the stock of the local florists proved insufficient to obliterate the interior structure of the big house, in the Amberson way. It was the last of the great, long remembered dances that "everybody talked about"—there were getting to be so many people in town that no later than the next year there were too many for "everybody" to hear of even such a ball as the Ambersons'.
 
 ===Chinese===
-乔治·安伯森·米纳弗（George Amberson Minafer）先生大学二年级那年圣诞时节放假回家，内里大概并没有发生多大变化，外表却分明变了样。他浑身上下没有一处能让人指望他已吃到报应；恰恰相反，盼着这记公道落到他头上的诸位，只会越发盼得心里发痒：这位纨绔子弟的做派变得客气了，可他那种客气法，偏偏是讲平等的大众最难消受的一种。一句话，杜克老爷（M. le Duc）从京城的欢场回到旧日城堡，要在忠于城堡的忠顺庄稼人中间露一星期的脸；这班人古怪的习气和行头，也给他平添了一桩淡淡的乐子。
+
+乔治·安伯森·米纳弗（George Amberson Minafer）先生大学二年级那年圣诞时节放假回家，内里大概并没有发生多大变化，外表却分明变了样。他浑身上下没有一处能让人指望他已吃到报应；恰恰相反，盼着这记公道落到他头上的诸位，只会越发盼得心里发痒：这位纨绔子弟的做派变得客气了，可他那种客气法，偏偏是讲平等的大众最难消受的一种。一句话，公爵大人（M. le Duc）从京城的欢场回到旧日城堡，要在忠于城堡的忠顺庄稼人中间露一星期的脸；这班人古怪的习气和行头，也给他平添了一桩淡淡的乐子。
 
 为向他致敬的舞会已经发出请柬；这场佃户们的盛典，在他抵达后的第二天晚上，在安伯森公馆（the Amberson Mansion）的舞厅里举行。用亨利·富兰克林·福斯特太太（Mrs. Henry Franklin Foster）当年形容伊莎贝尔（Isabel）婚礼的话说，这是“一场十足安伯森派头的盛事”；只可惜那位智慧的福斯特太太，早已步了天下智者终须一走的后尘——从中部小城迈步出去，毫无疑问迈进了天堂。这一步迈得不可谓不远，倒也难不倒她。接她班的人有，接得下她衣钵的人却没有；城已经大得不肯承认自己的思想由一个人引领、文坛由一个人做主了；何况这班后继者里，有些压根没接到舞会请柬——如今城地面大得有了都会气派，思想领袖和文学权威们隐隐现身在偏远地带，安伯森家的人连那些地方都没听说过。不过，凡看得出是士绅的“老住户”都收到了请柬，他们那些会跳舞的后辈自然也在其列。
 
@@ -22,7 +23,8 @@ Isabel, standing between her father and her son, caused a vague amazement in the
 Youth cannot imagine romance apart from youth. That is why the roles of the heroes and heroines of plays are given by the managers to the most youthful actors they can find among the competent. Both middle-aged people and young people enjoy a play about young lovers; but only middle-aged people will tolerate a play about middle-aged lovers; young people will not come to see such a play, because, for them, middle-aged lovers are a joke—not a very funny one. Therefore, to bring both the middle-aged people and the young people into his house, the manager makes his romance as young as he can. Youth will indeed be served, and its profound instinct is to be not only scornfully amused but vaguely angered by middle-age romance. So, standing beside his mother, George was disturbed by a sudden impression, coming upon him out of nowhere, so far as he could detect, that her eyes were brilliant, that she was graceful and youthful—in a word, that she was romantically lovely.
 
 ===Chinese===
-乔治戴着白手套，扣眼上插着一朵栀子花，同母亲和少校（the Major）一起站在楼下那间红金两色的大客厅里，深藏在花木丛中“接见”来宾；三人这样并肩而立，俨然一幅如画的景象——三代人的好相貌绵延不绝。少校、他的女儿和他的外孙，一色的安伯森家模子：身材高挑，腰背挺直，眉目端正，黑眼睛，短鼻子，下巴生得漂亮；祖父脸上那副神气——仿佛居高临下，觉出几分好笑——同外孙一般无二。但两人之间毕竟有分别。外孙那张还没起皱纹的年轻面孔，除了这副屈尊俯就的神气，再拿不出别的；祖父的脸上却有别的文章可读。那是一张俊朗而练达的老年面孔，自知自己的分量，却长于服人而不流于倨傲，也不乏历尽风波的印记。少校短短的白发同外孙一样从中分开；通身上下，那副紧跟时尚的利落气派，也不输给漂亮的少年人乔治。
+
+乔治戴着白手套，扣眼上插着一朵栀子花，同母亲和少校（the Major）一起站在楼下那间红金两色的大客厅里，深藏在花木丛中“接见”来宾；三人这样并肩而立，俨然一幅如画的景象——三代人的好相貌绵延不绝。少校、他的女儿和他的外孙，一色的安伯森家模子：身材高挑，腰背挺直，眉目端正，黑眼睛，短鼻子，下巴生得漂亮；外祖父脸上那副神气——仿佛居高临下，觉出几分好笑——同外孙一般无二。但两人之间毕竟有分别。外孙那张还没起皱纹的年轻面孔，除了这副屈尊俯就的神气，再拿不出别的；外祖父的脸上却有别的文章可读。那是一张俊朗而练达的老年面孔，自知自己的分量，却长于服人而不流于倨傲，也不乏历尽风波的印记。少校短短的白发同外孙一样从中分开；通身上下，那副紧跟时尚的利落气派，也不输给漂亮的少年人乔治。
 
 伊莎贝尔站在父亲与儿子之间，却叫后者心里泛起一阵隐隐的诧异。她的年纪，差一点不到四十，在乔治想来，是同木星的卫星一样遥远的东西：他根本无法设想这样的年纪有朝一日会轮到自己；他时间观念的极限，就是五年。五年之前，他还是个不满十四岁的孩子；那五年是一道深渊。五年之后，他将近二十四岁，就要归入他认识的姑娘们嘴里的“上了年纪的男人”之列了。二十四岁的他，他还想象得出；再往前，想象力便踉跄不前，拒绝效劳。三十八岁和八十八岁，在他看来本质分别不大；母亲之于他，不是女人，完完全全只是母亲。在他的感知里，她不过是贴着他的一件附属物——他的母亲；他没法想象她以一个女人的身份去想什么、做什么——坠入情网啦，同朋友散步啦，读一本书啦——而不以他母亲的身份。那个女人，伊莎贝尔，对她的儿子来说形同陌路；陌路到仿佛他这辈子从未见过她、从未听过她的声音。而就在今晚，就在他同她并肩“接见”来宾的时候，他惊鸿一瞥，撞见了这位生客——平生头一回同她打了个照面，心里说不出的不安。
 

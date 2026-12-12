@@ -18,7 +18,7 @@ Miriam pondered, distressed. “You must tell me which it is if we see him.”
 Their party was taking possession of a long table near by. Returning to her voluble talk, Gertrude steered Miriam towards them.
 
 ===Chinese===
-第二天下午，她们全体乘坐一辆带遮阳篷的高大宽敞的游览马车（brake），到五英里外的乡下去，在一家林间客栈吃茶。客栈终于出现了，退在她们一路驶来的宽阔大路后面，奶白的墙，灰色的屋顶，长长的、低低的，屋檐深深出挑，紧紧依着森林。车停了下来，拉曼牧师（Pastor Lahmann）放下踏板，先下了车。坐在车门边的米丽亚姆觉得，这一路上两排人对面而坐，顶着下午硬邦邦的光，被车轮的碾轧声和打滑声、这辆大马车的磨轧和吱嘎颠得、摇得、撩弄得不可开交，大家全都成了仇人。她一路绷着，侧着身子，望着满眼的绿意，只觉得那凉爽流动的空气本可以是莫大的幸福；每个人影、每个嗓音她都意识着，意识到那一声声惊叹里的虚情假意，意识到勉强盖过行车嘈杂的叽叽喳喳，也半看见她对面的拉曼牧师，一个穿着阿尔帕卡（alpaca）西装、戴软毡帽、挂着几分假笑的小个子男人。她不用他搀扶，自己下了踏板。她该到谁那里去避一避呢？……米娜又不在。客栈前面的树下摆着一张张长桌和小圆桌。几个穿*工科大学*（*Polytechnik*）制服的学生正从楼上的一扇窗子里探出身来。
+第二天下午，她们全体乘坐一辆带遮阳篷的高大宽敞的游览马车（brake），到五英里外的乡下去，在一家林间客栈吃茶。客栈终于出现了，退在她们一路驶来的宽阔大路后面，奶白的墙，灰色的屋顶，长长的、低低的，屋檐深深出挑，紧紧依着森林。车停了下来，拉曼牧师（Pastor Lahmann）放下踏板，先下了车。坐在车门边的米丽亚姆觉得，这一路上两排人对面而坐，顶着下午硬邦邦的光，被车轮的碾轧声和打滑声、这辆大马车的磨轧和吱嘎颠得、摇得、撩弄得不可开交，大家全都成了仇人。她一路绷着，侧着身子，望着满眼的绿意，只觉得那凉爽流动的空气本可以是莫大的幸福；每个人影、每个嗓音她都意识着，意识到那一声声惊叹里的虚情假意，意识到勉强盖过行车嘈杂的叽叽喳喳，也半看见她对面的拉曼牧师，一个穿着阿尔帕卡（alpaca）西装、戴软毡帽、挂着几分假笑的小个子男人。她不用他搀扶，自己下了踏板。她该到谁那里去避一避呢？……明娜又不在。客栈前面的树下摆着一张张长桌和小圆桌。几个穿*工科大学*（*Polytechnik*）制服的学生正从楼上的一扇窗子里探出身来。
 
 店主出来了。大家都下了车，四下里站着。高个子的弗劳莱恩小姐迈着细碎轻软的步子朝客栈门口走去。一只强有力的手一把攥住米丽亚姆的胳膊，推着她飞快地朝更远的绿荫那边走去。格特鲁德正大声地打着趣同她说话，用德语提问，又自己用德语答上。米丽亚姆侧头看了一眼她的脸。那张脸通红，笑得直颤。那爽朗的大笑和她那棱角分明的五官，似乎把她皮肤那份特别的粗糙和头发的粗硬都遮住了。她们绕着一张长桌走了一圈。走到背面的那一侧时，格特鲁德说：“我看你今天会见到我的一个朋友，亨德森。”
 
@@ -62,7 +62,7 @@ When the music ceased Miriam hoped she had not been gazing at the window. It fri
 
 米丽亚姆觉得，那里面有遥远大海的涛声，有风，有远处树木的摇曳，还有远方月光的倾泻流淌。小伙子们的嗓音一个接一个轻轻地、悄悄地加入进来，于是大海、风、树木和倾泻的月光都近了。
 
-乐曲止息时，米丽亚姆只希望自己方才没有一直盯着那扇窗子。看到所有的姑娘好像都坐直了身子……一个个容光焕发……矫揉造作，她又惊又厌恶。她几乎不能相信。她羞得满脸通红。……轻浮，可怕……素不相识的陌生人……太糟了……把一切都毁了。那样坐直了身子挤眉弄眼。……格特鲁德不一样。格特鲁德该多快活啊。她正把胳膊肘支在桌上，隔着桌子为什么事情放声笑着。……米莉倒没有发狠。她看上去同平常一模一样，圆滚滚的、娃娃似的，又惊讶又带着几分愠怒……是她的眉毛。米丽亚姆开始打量起各人的眉毛来。
+乐曲止息时，米丽亚姆只希望自己方才没有一直盯着那扇窗子。看到所有的姑娘好像都坐直了身子……一个个容光焕发……矫揉造作，她又惊又厌恶。她几乎不能相信。她羞得满脸通红。……轻浮，可怕……素不相识的陌生人……太糟了……把一切都毁了。那样坐直了身子挤眉弄眼。……格特鲁德不一样。格特鲁德该多快活啊。她正把胳膊肘支在桌上，隔着桌子为什么事情放声笑着。……米莉倒没有那副讨厌相。她看上去同平常一模一样，圆滚滚的、娃娃似的，又惊讶又带着几分愠怒……是她的眉毛。米丽亚姆开始打量起各人的眉毛来。
 
 ===Original===
 There was a sudden silence all round the table. Standing at Fräulein’s side was a young student holding his peaked cap in his hand and bowing with downcast eyes. Above his pallid scarred face his hair stood upright. He bowed at the end of each phrase. Miriam’s heart bounded in anticipation. Would Fräulein let them dance after tea, on the grass?
@@ -73,9 +73,6 @@ But Fräulein with many smiles and kind words denied the young man’s formally 
 桌子四周突然静了下来。弗劳莱恩小姐身边站着一个年轻学生，手里拿着尖顶帽，垂着眼鞠躬。他那张苍白的、带疤的脸上一头发根根直立。每说完一句便鞠一个躬。米丽亚姆的心期待地猛跳起来。吃过茶后，弗劳莱恩小姐会准她们在草地上跳舞吗？
 
 可弗劳莱恩小姐满脸堆笑、好话说尽，拒绝了那年轻人一次次客客气气的恳求。她们是在一支葬礼进行曲的乐声中吃完这顿茶的。
-
----
-
 ===Original===
 They were driving swiftly along through the twilight. The warm scents of the woods stood across the roadway. They breathed them in. Sitting at the forward end of the brake, Miriam could turn and see the shining of the road and the edges of the high woods.
 

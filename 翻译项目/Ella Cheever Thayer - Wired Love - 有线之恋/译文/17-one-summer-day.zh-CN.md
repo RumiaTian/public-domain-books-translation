@@ -1,4 +1,4 @@
-## XV One Summer Day / 十五、一个夏日
+## XV One Summer Day / 第十五章 一个夏日
 
 ===Original===
 The week that decided Quimby’s fate so unexpectedly and brought him so much woe, to Cyn brought good tidings. Her success at the concert had been so decided that she was the recipient of many offers for the coming season, and was enabled to accept those that promised most advantageously. No one was more honestly glad than was Nattie in her congratulations; Nattie, who had fought and overcome that selfish pain and bitter wonder of hers, why Cyn should have everything and she nothing.
@@ -280,7 +280,8 @@ Quimby could only reply with a groan. The recollections awakened were too much.
 Again Quimby muttered something about “that tooth.”
 
 ===Chinese===
-「真遗憾，今天我们没有*夏洛特奶油蛋糕*，昆比。」克莱姆说道，一脸天真得透明的神情。
+
+「真遗憾，今天我们没有*夏洛特蛋糕*，昆比。」克莱姆说道，一脸天真得透明的神情。
 
 昆比只能以一声呻吟作答。唤起的回忆实在太多、太沉重。
 
@@ -312,11 +313,12 @@ Quimby looked up eagerly.
 “You jealous creature!” replied Celeste, archly. “You know, Ralfy, that no consideration could make me release you!”
 
 ===Chinese===
+
 「唉！」以娇柔自许的塞莱斯特叹道，「我从来吃不过喂饱一只老鼠的分量；订婚以后，」她假笑着，「我咽下的东西连吊命都快不够了！」
 
 昆比急切地抬起头来。
 
-「我——我冒昧一句，要是——要是这婚事压得你难受，我——我可是愿意放你自己由的，你知道吧！」他满怀希冀地喊道。
+「我——我冒昧一句，要是——要是这婚事压得你难受，我——我可是愿意放你自由的，你知道吧！」他满怀希冀地喊道。
 
 「你这个爱吃醋的小东西！」塞莱斯特俏皮地答道。「你知道的，拉尔菲，什么考量也不能叫我放了你！」
 
@@ -426,6 +428,9 @@ Meanwhile, Cyn, with Jo, were far in advance, and had turned into a bypath that 
 “Dear me! we have lost sight of everyone! Had we not better return?”
 
 ===Chinese===
+
+克莱姆听罢，冲动地朝她迈出一步，若不是就在这一刻气喘吁吁的西蒙森太太赶了上来，真不知他会说出什么话来。纳蒂倒并不惋惜。她本就想把方才那番话说给他听，免得他以为她近来态度的转变是出于厌恶，也好让他明白她祝愿他同辛修成正果。可她并不想把这场谈话拖长，于是乐得陪在气喘如牛的西蒙森太太身旁继续往前走。
+
 克莱姆却面有不悦，心事重重地跟在后面；那份心事重重，连西蒙森太太都察觉了，纳闷他何以这般出神。
 
 与此同时，辛和乔远远走在前头，拐上了一条通向一座小高地的幽径，信步游荡着，辛谈笑风生，乔却反常地沉默，直到她猛地站住，喊道：
@@ -582,11 +587,12 @@ And as he spoke, Jo’s face was so transfigured that it could no longer be call
 Into Cyn’s expressive eyes came some deeply-stirred emotion.
 
 ===Chinese===
+
 「那么你肯收下吗？肯让我试着赢得你的爱吗？」他急切地问，逼近她身前。「我会拼命努力，使自己配得上它，挣一个你嫁了不丢脸的名字。我把我自己、我的一生，都放在你脚边，辛。」
 
 「这竟是不解风情的乔！」辛脱口喊道。
 
-「这正是解风情的乔。」他万分谦卑地答道。「随你处置他吧；他整个儿是你的。」
+「这正是不解风情的乔。」他万分谦卑地答道。「随你处置他吧；他整个儿是你的。」
 
 辛那双会说话的眼睛里，涌起一阵深深激荡的情绪。
 

@@ -202,7 +202,7 @@ Then I got a modern map, and fixed the location on it. The place had been quite 
 I spent the rest of the afternoon making a very thorough examination of a not very interesting neighbourhood. What I wanted was a curiosity shop, and at first I thought I was going to fail. Apwith Lane was a kind of slum, with no shops but a disreputable foreign chemist’s and a small dirty confectioner’s, round the door of which dirty little children played. The inhabitants seemed to be chiefly foreigners. The mews at the back of Royston Square were of course useless; it was long since any dweller in that square had kept a carriage, and they seemed to be occupied chiefly with the motor vans of a steam laundry and the lorries of a coal merchant. Wellesley Street, at least the part of it in my area, was entirely occupied with the showrooms of various American automobile companies. Little Fardell Street was a curious place. It had one odd building which may have been there when the Fields of Eden flourished, and which now seemed to be a furniture repository of a sort, with most of the windows shuttered. The other houses were perhaps forty years old, most of them the offices of small wholesale businesses, such as you find in back streets in the City. There was one big French baker’s shop at the corner, a picture-framer’s, a watchmaker’s and a small and obviously decaying optician’s. I walked down the place twice, and my heart sank, for I could see nothing in the least resembling an antique-shop.
 
 ===Chinese===
-下午余下的时间，我用来把那一带乏味的街坊里外外查了个透。我要找的是一家古玩铺，起初我以为要空手而归了。阿普威思巷是条贫民窟似的巷子，除了一家名声不佳的外国药剂铺和一间小而龌龊的糖果铺，再无别的铺面，糖果铺门口还围着脏兮兮的小孩子玩耍。住户看上去以外国人为主。罗伊斯顿广场后身的马厩巷自然派不上用场；广场里早没有人家养马车了，巷里停的大半是一家蒸汽洗衣房的运货车，和一个煤商的卡车。韦尔斯利街——至少我那片区里的那一段——清一色是各家美国汽车公司的展销厅。小法德尔街是条古怪的街。街上有幢奇怪的老屋，或许还是伊甸田亩鼎盛时就立在原处的，如今像是充作家具寄存库之类，大部分窗户都钉了板。其余的房子约莫四十年光景，多半是小批发行的写字间，同你在伦敦城背街上见到的那些一样。街角上有一家大法国面包房，一家配画框铺，一家钟表铺，还有一间眼见着日薄西山的巴掌大的眼镜铺。这条街我来回走了两趟，心直往下沉，因为我看不出半点像古玩铺的影子。
+下午余下的时间，我用来把那一带乏味的街坊里里外外查了个透。我要找的是一家古玩铺，起初我以为要空手而归了。阿普威思巷是条贫民窟似的巷子，除了一家名声不佳的外国药剂铺和一间小而龌龊的糖果铺，再无别的铺面，糖果铺门口还围着脏兮兮的小孩子玩耍。住户看上去以外国人为主。罗伊斯顿广场后身的马厩巷自然派不上用场；广场里早没有人家养马车了，巷里停的大半是一家蒸汽洗衣房的运货车，和一个煤商的卡车。韦尔斯利街——至少我那片区里的那一段——清一色是各家美国汽车公司的展销厅。小法德尔街是条古怪的街。街上有幢奇怪的老屋，或许还是伊甸田亩鼎盛时就立在原处的，如今像是充作家具寄存库之类，大部分窗户都钉了板。其余的房子约莫四十年光景，多半是小批发行的写字间，同你在伦敦城背街上见到的那些一样。街角上有一家大法国面包房，一家配画框铺，一家钟表铺，还有一间眼见着日薄西山的巴掌大的眼镜铺。这条街我来回走了两趟，心直往下沉，因为我看不出半点像古玩铺的影子。
 
 ===Original===
 I patrolled the street once more, and then I observed that the old dwelling, which looked like a furniture depository, was also some kind of shop. Through a dirty lower window I caught a glimpse of what seemed to be Persian rugs and the bland face of a soapstone idol. The door had the air of never having been used, but I tried it and it opened, tinkling a bell far in the back premises. I found myself in a small dusty place, littered up like a lumber room with boxes and carpets and rugs and bric-a-brac. Most of the things were clearly antiques, though to my inexpert eye they didn’t look worth much. The Turcoman rugs, especially, were the kind of thing you can buy anywhere in the Levant by the dozen.
@@ -323,8 +323,6 @@ I said no. I thought I had better explore the place alone, but I wanted somebody
 
 ===Chinese===
 “只好碰碰运气了，”我说。这一点我倒不担心。那地方要么是空的，要么住的就是那种决不会请警察来帮忙的人。
-
----
 
 
 ===Original===

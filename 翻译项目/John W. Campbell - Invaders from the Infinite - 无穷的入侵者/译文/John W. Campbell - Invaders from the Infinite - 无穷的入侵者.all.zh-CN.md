@@ -824,9 +824,10 @@ Almost at once the relux covering of the Thessian ship shone with characteristic
 Arcot continued to bathe the ship in energy, keeping their “eyes” closed. As long as he could hold his barrage on them, they would not damage him.
 
 ===Chinese===
+
 阿科特自己也射出一道宇宙射线（cosmic ray），把塞特人的船从里到外扫了个透彻。就在他需要的那一瞬，敌舰致盲了。*老水手号*立即俯冲，自动射线瞄准装置再也咬不住他的船。一脱离那道致命的分子射线，他便关掉护盾，开动自己的全部分子射线。塞特人的船正开着自己的射线，无法升起护盾——正如方才阿科特被敌人的射线逼得只能撑盾自保、无法还击一样。
 
-几乎同时，塞特飞船的雷卢克斯外罩泛起特有的虹彩，迅速转化为卢克斯金属。那道分子射线倏然熄灭，一面射线护盾骤然张开，取而代之。塞特人在敛势自守了。他们的射线如今已无所作为。阿科特固然难望摧毁他们的射线护盾，可他们也再无法攻他的护盾：他们的射线已然失效，而且防护用的雷卢克斯已损耗过多，不至于莽撞到再冒一次射线对攻的险。
+几乎同时，塞特飞船的雷卢克斯外罩泛起特有的虹彩，迅速转化为卢克斯金属。那道分子射线倏然熄灭，一面射线屏障骤然张开，取而代之。塞特人在敛势自守了。他们的射线如今已无所作为。阿科特固然难望摧毁他们的射线护盾，可他们也再无法攻他的护盾：他们的射线已然失效，而且防护用的雷卢克斯已损耗过多，不至于莽撞到再冒一次射线对攻的险。
 
 阿科特继续让能量洪流倾泻在敌舰上，把他们的“眼睛”死死闭住。只要他这轮弹幕压制不断，他们就奈何不了他分毫。
 
@@ -836,9 +837,10 @@ Arcot continued to bathe the ship in energy, keeping their “eyes” closed. As
 Morey dived. Almost simultaneously the Thessians succeeded in the maneuver they had been attempting for some time. There were a dozen rays flaring wildly from the ship, searching blindly over the sky and ground, hoping to stumble on the enemy ship, while their own ship dived and twisted. Arcot was busily dodging the sweeping rays, but finally one hit his viewplates, and his own ship was blind. Instantly he threw the ray screen out, cutting off his own molecular ray. His own cosmics he set rotating in cones that covered the three dimensions—save below, where the city lay. Immediately the Thessian had retreated to this one segment where Arcot did not dare throw his own rays. The Thessian cosmics continued to make his relux screens necessary, and his ship remained blind.
 
 ===Chinese===
-“莫里——进功率室去，把自己绑在配电板上。把所有功率线圈组统统接上磁体。我兴许会把它们烧个精光，可我抱有指望——”阿科特早已让发电机全功率运转，为功率线圈充能。
 
-莫里应声俯游而去。几乎在同一时刻，塞特人终于做成了那个他们尝试已久的机动。十几道射线从敌舰上狂乱迸射，在天空与地面之间盲目扫掠，指望碰巧撞上敌船；他们自己的船则一边俯冲一边翻滚。阿科特忙于闪避扫来的射线，但终于有一道击中了他的观察屏，他的船也随之致盲。他立时张起射线护盾，切断了自己的分子射线。他的宇宙射线则被他调成旋转的锥面，罩住三维空间的各个方向——唯独下方除外，因为城市就在那里。塞特人立刻便退进了这唯一一段阿科特不敢放出己方射线的空域。塞特人的宇宙射线继续逼得他非撑着雷卢克斯护板不可，他的船依旧两眼一抹黑。
+“莫里——进动力室去，把自己绑在配电板上。把所有功率线圈组统统接上磁体。我兴许会把它们烧个精光，可我抱有指望——”阿科特早已让发电机全功率运转，为功率线圈充能。
+
+莫里应声俯游而去。几乎在同一时刻，塞特人终于做成了那个他们尝试已久的机动。十几道射线从敌舰上狂乱迸射，在天空与地面之间盲目扫掠，指望碰巧撞上敌船；他们自己的船则一边俯冲一边翻滚。阿科特忙于闪避扫来的射线，但终于有一道击中了他的观察屏，他的船也随之致盲。他立时张起射线屏障，切断了自己的分子射线。他的宇宙射线则被他调成旋转的锥面，罩住三维空间的各个方向——唯独下方除外，因为城市就在那里。塞特人立刻便退进了这唯一一段阿科特不敢放出己方射线的空域。塞特人的宇宙射线继续逼得他非撑着雷卢克斯护板不可，他的船依旧两眼一抹黑。
 
 ===Original===
 His ray screen was showing signs of weakening. The Thessians got a third ray into position for operation, and opened up. Almost at once the tubes heated terrifically. In an instant they would give way. Arcot threw his ship into space, and let the tubes cool under the water jacket. Morey reported the coils ready as soon as he came out of space.
@@ -848,9 +850,10 @@ Arcot cut in the new set of eyes, and put up his molecular ray screen again. The
 Half a mile below the enemy ship was vainly scurrying around an empty sky. Wade laughed at the strange resemblance to a puppy chasing its tail. The *Ancient Mariner* was utterly lost to them.
 
 ===Chinese===
-他的射线护盾已显出疲态。塞特人把第三道射线调到发射位置，开了火。几乎立刻，功率管便热得骇人，转眼就要顶不住了。阿科特把船抛进空间，让功率管在水套里冷却。等他一回到正常空间，莫里便报告线圈已经就绪。
 
-阿科特接入新的一组“眼睛”，重新张起分子射线护盾，然后把能量切回去，继续为线圈充能。
+他的射线屏障已显出疲态。塞特人把第三道射线调到发射位置，开了火。几乎立刻，功率管便热得骇人，转眼就要顶不住了。阿科特把船抛进空间，让功率管在水套里冷却。等他一回到正常空间，莫里便报告线圈已经就绪。
+
+阿科特接入新的一组“眼睛”，重新张起分子射线屏障，然后把能量切回去，继续为线圈充能。
 
 在下方半英里处，敌舰在一片空荡荡的天空里徒劳地乱窜。韦德见这情景活像一只追咬自己尾巴的小狗，不禁失笑。老水手号在他们眼里已无影无踪。
 
@@ -1008,9 +1011,10 @@ Wade was silent for a while, absorbing this. But he could not contain his curios
 “They learned to fly through space and nearly populated three worlds; two were fully populated, one was still under colonization when the great war broke out. An interplanetary war is not a long drawn out struggle. The science of any people so far advanced as to have interplanetary lines is too far developed to permit any long duration of war. Selto declared war, and made the first move. They attacked and destroyed the largest city of Ortol of that time. Ortolian ships drove them off, and in turn attacked Selto’s largest city. Twenty million intelligences, twenty million lives, each with its aims, its hopes, its loves and its strivings—gone in four days.
 
 ===Chinese===
+
 “远古先民（Ancient Ones），”泽兹登·阿夫森缓缓开了口，“原本是同你们一样的人。他们源自一种原始的杂食性哺乳动物，与你们的种族血缘极近。看来，只要条件相当，任何一颗行星上演化的趋向都大体相同。
 
-“在发展出任何值得一提的文化之前，这个种族作为一个独立的分支，已存在了约 1,500,000 个你们的年头；此后又绵延了共 1,525,000 年，方才灭绝。伴随着文化与学识，他们发明了种种奇妙无比的自相残杀之法，以致只用了两万五千年，便大功告成。一万年的野蛮文化——其中情状不必向你细述；然后是五千年的中世纪文化，再是五千年的科学昌明文化。
+“在发展出任何值得一提的文化之前，这个种族作为一个独立的分支，已存在了约 1,500,000 个你们的年头；随后前后总共只存在了 1,525,000 年，便告灭绝。伴随着文化与学识，他们发明了种种奇妙无比的自相残杀之法，以致只用了两万五千年，便大功告成。一万年的野蛮文化——其中情状不必向你细述；然后是五千年的中世纪文化，再是五千年的科学昌明文化。
 
 “他们学会了在太空中飞行，几乎住满了三个世界；大战爆发之时，两个已经人烟充盈，第三个还在开拓之中。行星际战争绝不是一场旷日持久的消耗。凡是进步到拥有行星际航线的人民，其科学都发达得容不下任何旷日持久之战。塞尔托（Selto）宣了战，先出了手。他们进攻并摧毁了当时奥托尔最大的城市。奥托尔人的战舰把他们逐退，转而攻打塞尔托最大的城市。两千万个智慧，两千万条性命，每一条都有自己的目标、希望、热爱与奋斗——四天之内，同归寂灭。
 
@@ -1214,6 +1218,7 @@ It was but a matter of minutes before the last had been chased down either by th
 Morey grinned as he got into his power suit, on Wade’s OK of the atmosphere. “They may mistake me for the cook out looking for dinner, and I wouldn’t risk my dignity that way. I’ll take the baseball bat and hold it wrong way instead.”
 
 ===Chinese===
+
 不过几分钟工夫，最后一个不是被射线就是被飞船撂倒就擒。随后，阿科特兜了个圈子回来，缓缓降落在敌舰旁边。
 
 莫里朝舱门走去时，阿科特厉声喝道：“等等。”
@@ -1222,7 +1227,7 @@ Morey grinned as he got into his power suit, on Wade’s OK of the atmosphere. �
 
 “他们来了——不管他们究竟是什么。肯定有智慧——还有什么比把刀这样的原始武器倒握在手更为通行易懂的和平信号呢？你和泽兹登·阿夫森一起去。试试倒握着切肉刀的刀刃吧。”
 
-韦德确认大气无碍后，莫里笑着钻进动力服（power suit）。“他们没准会把我当成出门找晚饭的厨子，我可爱不了那种丢脸。我还是拿根棒球棒，倒着握算了。”
+韦德确认大气无碍后，莫里笑着钻进动力服（power suit）。“他们没准会把我当成出门找晚饭的厨子，我可冒不起那种丢脸的风险。我还是拿根棒球棒，倒着握算了。”
 
 ===Original===
 Nevertheless, as he stepped from the ship, with Afthen close behind, he held the long knife by the blade, and Afthen, very awkwardly operating his still rather unfamiliar power suit, followed.
@@ -1612,7 +1617,7 @@ It was about three-quarters of an hour later when Arcot and his friends called t
 
 一行人回到船上。阿科特、莫里和韦德（Wade）在船上飞快地干了起来。
 
-约莫三刻钟之后，阿科特和朋友们才招呼众人到实验室来。功率台上摆着迷宫般的一堆装置，闪闪发亮的雷卢克斯（relux）导线，看样子已爬满全船。一根巨大的导棒径直通进动力舱，插进了功率线圈那套庞大的供电装置里。
+约莫三刻钟之后，阿科特和朋友们才招呼众人到实验室来。功率台上摆着迷宫般的一堆装置，闪闪发亮的雷卢克斯（relux）导线，看样子已爬满全船。一根巨大的导棒径直通进动力室，插进了功率线圈那套庞大的供电装置里。
 
 ===Original===
 
@@ -1757,7 +1762,7 @@ The artificial matter instantly exploded with terrific violence, slightly dentin
 
 “他们告诉我，偏极方向离此地很远的费尔谢（Fellsheh），八发防御射击已经用掉了四发。他们还在挨打。”那位塔尔索人神色凝重地解释道。
 “好，快上船。”阿科特一边喝令，一边奔回飞船。斯特尔·费尔索急忙跟上；老水手号（Ancient Mariner）冲天而起，朝着塔尔索人所指的方向，向极地疾驰而去。大地在身后飞退，速度快得让那位科学家紧紧攥住扶手，紧张之情显露无遗。
-还在途中，天空中一声惊天动地的爆震和一大团迸射的光，便告诉他们：已有几名塞特人（Thessian）提前毙命。但一支真正的舰队正围城集结。阿科特压低高度潜近，直到相当近了才被察觉。他的射线护盾（ray screen）已经升起，莫里也早已给那台人工物质（artificial matter）装置——尽管小得很——充能待发。就在一发分子射线击中老水手号的射线护盾之际，他在船外造出一团物质，直朝最近的塞特战舰掷去。
+还在途中，天空中一声惊天动地的爆震和一大团迸射的光，便告诉他们：已有几名塞特人（Thessian）提前毙命。但一支真正的舰队正围城集结。阿科特压低高度潜近，直到相当近了才被察觉。他的射线屏障（ray screen）已经升起，莫里也早已给那台人工物质（artificial matter）装置——尽管小得很——充能待发。就在一发分子射线击中老水手号的射线屏障之际，他在船外造出一团物质，直朝最近的塞特战舰掷去。
 人工物质顷刻间猛烈炸开，威力之大，把无比坚固的卢克斯（lux）金属壁都震得微微凹陷。光的压力如此之巨，连内层的雷卢克斯（relux）壁都被压得向内瘪去。下方的地面刹那间熔成一片。
 
 ===Original===
@@ -1769,10 +1774,10 @@ He quickly shut off the apparatus, and went to the huge magnet control. The powe
 
 ===Chinese===
 
-“天哪——很显然，人工物质是穿不过射线护盾的。”莫里从摔倒的地方爬起身，低声咕哝。
-“喂——当心点儿。你把射线护盾闪灭了，我们的雷卢克斯壁已经严重受损。”阿科特喊道，话音里带着一丝忧虑。
-“护盾升着，人工物质就用不上。我改用磁力装置。”莫里喊道。
-他迅速关掉那台装置，走向巨型磁铁的操纵台。动力舱里早已满满当当；既然战斗已真刀真枪地打响，三艘飞船同时发起攻击，就连飞船发电机那惊人的功率也难以为继，储能线圈（storage coils）已被投入运行。莫里端详了片刻仪表。所有读数都已顶到满负荷，唯有线圈那一路的电流表还没有示数。突然，它猛地一跳，另一台仪表随之落到零点。他们已身处人造空间（artificial space）。
+“天哪——很显然，人工物质是穿不过射线屏障的。”莫里从摔倒的地方爬起身，低声咕哝。
+“喂——当心点儿。你把射线屏障闪灭了，我们的雷卢克斯壁已经严重受损。”阿科特喊道，话音里带着一丝忧虑。
+“屏障升着，人工物质就用不上。我改用磁力装置。”莫里喊道。
+他迅速关掉那台装置，走向巨型磁铁的操纵台。动力室里早已满满当当；既然战斗已真刀真枪地打响，三艘飞船同时发起攻击，就连飞船发电机那惊人的功率也难以为继，储能线圈（storage coils）已被投入运行。莫里端详了片刻仪表。所有读数都已顶到满负荷，唯有线圈那一路的电流表还没有示数。突然，它猛地一跳，另一台仪表随之落到零点。他们已身处人造空间（artificial space）。
 
 ===Original===
 
@@ -1784,7 +1789,7 @@ With the telectroscope, he took views at various distances, thus quickly tracing
 ===Chinese===
 
 “到这儿来一下，行吗，莫里。”阿科特喊道。莫里旋即来到他那位忧心忡忡的朋友身旁。
-“人工物质这招穿不透射线护盾。塞特人在这一带从无须防备分子射线，所以压根没开护盾——这才遭了那样的破坏。我们的护盾不能撤；护盾开着，我们最致命的武器又用不上。要是有一套大装置，我们本可以给整艘船罩上一层护壳，径直杀进去。可我们没有。
+“人工物质这招穿不透射线屏障。塞特人在这一带从无须防备分子射线，所以压根没开屏障——这才遭了那样的破坏。我们的屏障不能撤；屏障开着，我们最致命的武器又用不上。要是有一套大装置，我们本可以给整艘船罩上一层护壳，径直杀进去。可我们没有。
 “凭我们这点家底，在那支舰队面前撑不过十秒。我要去找他们的老巢，让他们嗷嗷喊救命。”阿科特把一个小开关向前扳过一挡，只在一瞬之间，随即又扳了回来。他们已距行星数百万英里。“这样更快，”他解释道，“只要顺着那些飞船回老家的路走就是——把时间往回拨。”
 他用电视望远镜（telectroscope）在各个距离上取景，很快便回溯到了他们的基地——位于行星的极点。阿科特当即俯冲而下，凭着对空间装置的精细操控，不到一秒便抵达极地。
 
@@ -1796,8 +1801,8 @@ Arcot threw the ship into space, moved, and reappeared suddenly nearly three hun
 
 ===Chinese===
 
-一座抛光雷卢克斯铸成的巨型穹顶，拔起于岩石嶙峋的冰原之上。这东西几乎有半英里高，浑圆的巨顶覆盖着直径近四分之三英里的一片地面。巨大无比——唯有这个词能形容它。穹顶四周，荡漾着一层分子射线护盾特有的微光。
-莫里飞奔进动力舱，把他的装置开动起来。他在船外造出一团物质，立时朝要塞掷去。物质撞上射线护盾的壁障，随着一声惊天动地的爆震炸开。几乎同时，第二团跟着而至。爆震猛烈至极，四周的地面尽数熔化，射线护盾也洞开了一瞬。莫里一发接一发地把“炸弹”砸向护盾，阿科特则把全部分子射线倾泻在护盾上。能量由储能线圈供给，把底下的岩石都震裂了。每一次能量释放都会让射线护盾中断一瞬，分子射线束聚成一股狂澜，从洞开的护盾里灌进去，打在后面的雷卢克斯上。那里已有一块二十英尺宽的地方泛起乳白光晕。可雷卢克斯厚得惊人。莫里一连掷出三十枚炸弹，飞船则不费吹灰之力地稳住阵脚，把炸弹和射线不停泼向要塞。
+一座抛光雷卢克斯铸成的巨型穹顶，拔起于岩石嶙峋的冰原之上。这东西几乎有半英里高，浑圆的巨顶覆盖着直径近四分之三英里的一片地面。巨大无比——唯有这个词能形容它。穹顶四周，荡漾着一层分子射线屏障特有的微光。
+莫里飞奔进动力室，把他的装置开动起来。他在船外造出一团物质，立时朝要塞掷去。物质撞上射线屏障的壁障，随着一声惊天动地的爆震炸开。几乎同时，第二团跟着而至。爆震猛烈至极，四周的地面尽数熔化，射线屏障也洞开了一瞬。莫里一发接一发地把“炸弹”砸向屏障，阿科特则把全部分子射线倾泻在屏障上。能量由储能线圈供给，把底下的岩石都震裂了。每一次能量释放都会让射线屏障中断一瞬，分子射线束聚成一股狂澜，从洞开的屏障里灌进去，打在后面的雷卢克斯上。那里已有一块二十英尺宽的地方泛起乳白光晕。可雷卢克斯厚得惊人。莫里一连掷出三十枚炸弹，飞船则不费吹灰之力地稳住阵脚，把炸弹和射线不停泼向要塞。
 阿科特把飞船没入空间，挪移一程，又在将近三百码开外倏然现身。他目光一扫，只见舰队已朝这边逼近。他再度遁入空间，退了出去。谨慎总比逞勇强。而他的计划已然奏效。
 
 ===Original===
@@ -1809,7 +1814,7 @@ He waited half an hour, and returned. From a distance the telectroscope told him
 
 ===Chinese===
 
-他等了半个小时，又折返回来。电视望远镜从远处告诉他，要塞之外只有一艘孤船在巡逻。他朝那船挪近，从冰山背后悄悄爬行接近。他的磁场束（magnetic beam）探了出去。那艘船猛地一歪，坠了下去。磁场束继而探向要塞——要塞那边早已闪出一道分子射线，把他藏身的冰原撕了个稀烂。射线护盾挡下了这道射线；与此同时，莫里再度开动磁场束——这回对准的是要塞本身。可对方的射线始终没有中断！阿科特慌忙后撤。
+他等了半个小时，又折返回来。电视望远镜从远处告诉他，要塞之外只有一艘孤船在巡逻。他朝那船挪近，从冰山背后悄悄爬行接近。他的磁场束（magnetic beam）探了出去。那艘船猛地一歪，坠了下去。磁场束继而探向要塞——要塞那边早已闪出一道分子射线，把他藏身的冰原撕了个稀烂。射线屏障挡下了这道射线；与此同时，莫里再度开动磁场束——这回对准的是要塞本身。可对方的射线始终没有中断！阿科特慌忙后撤。
 “他们的秘诀算是找到了。没用了，莫里，快上来吧。”驾驶座上的阿科特喊道。“他们显然给那些装置加了磁屏蔽。这就是说，磁场束对我们再也派不上用场。他们必定会警告其余每一处基地，让它们装上同样的防护。”
 “第一次进攻时，你怎么不试试磁场束？”泽兹登·阿夫森（Zezdon Afthen）问。
 “要是那一招成了，他们的发报装置就会毁掉，就再没有讯息能叫围攻费尔谢的敌舰撤围了。逼他们自己把舰队召回去，我得到的效果，是直接攻打舰队所得不到的。”阿科特说。
@@ -1840,8 +1845,8 @@ Arcot senior greeted his son very warmly, but he was tremendously worried, as hi
 
 老阿科特热切地迎接儿子，可他忧心如焚，这一点儿子很快就看了出来。
 “出什么事了，爸——他们不相信你的陈述吗？”
-“我去月球出席行星际理事会（Interplanetary Council）的会议时，他们还将信将疑；可还没等他们多说，我的话就有了充足的证明，”老者答道。“消息传来：一支行星警卫队（Planetary Guard）的舰队，被一支来自外层空间的飞船舰队全数消灭。那些东西庞大得很——将近半英里长。五十艘警卫队战舰迎上去，试图打信号要求会商。那艘白色飞船顷刻间便被抹掉了——我们不知道是怎么做到的。警卫队的飞船没有射线护盾，可问题不在这儿。不论那是什么——太空中一道微微发光的射线——它径直把飞船的卢克斯金属和雷卢克斯中所含的能量释放了出来。那些舰体本就是单纯靠光子引力束缚在一起的光能，一旦松脱，便以可怖的能量倾泻而出。而且他们几乎能从远处瞬间做到这一点。其余的警卫队战舰立刻把所有分子射线和宇宙射线一齐倾泻过去。敌人把分子射线尽数引开，转瞬便把整支警卫队消灭殆尽。
-“护盾的原理我自然解释得了，可那种引爆射线我解释不了。从其他几起损失来看，我倾向于认为，那种毁灭虽然被报道成瞬时爆炸，实际却并非如此。还有别的飞船被毁：它们像是起了火，燃烧起来，但速度奇快，更像火药，而不像煤。那似乎是一种不断蔓延的分解，一艘船大约还能撑上十分钟。若是瞬间炸尽，这般巨量的能量骤然释放，其震波足以把整颗行星都震散。
+“我去月球出席行星际理事会（Interplanetary Council）的会议时，他们还将信将疑；可还没等他们多说，我的话就有了充足的证明，”老者答道。“消息传来：一支行星警卫队（Planetary Guard）的舰队，被一支来自外层空间的飞船舰队全数消灭。那些东西庞大得很——将近半英里长。五十艘警卫队战舰迎上去，试图打信号要求会商。那艘白色飞船顷刻间便被抹掉了——我们不知道是怎么做到的。警卫队的飞船没有射线屏障，可问题不在这儿。不论那是什么——太空中一道微微发光的射线——它径直把飞船的卢克斯金属和雷卢克斯中所含的能量释放了出来。那些舰体本就是单纯靠光子引力束缚在一起的光能，一旦松脱，便以可怖的能量倾泻而出。而且他们几乎能从远处瞬间做到这一点。其余的警卫队战舰立刻把所有分子射线和宇宙射线一齐倾泻过去。敌人把分子射线尽数引开，转瞬便把整支警卫队消灭殆尽。
+“屏障的原理我自然解释得了，可那种引爆射线我解释不了。从其他几起损失来看，我倾向于认为，那种毁灭虽然被报道成瞬时爆炸，实际却并非如此。还有别的飞船被毁：它们像是起了火，燃烧起来，但速度奇快，更像火药，而不像煤。那似乎是一种不断蔓延的分解，一艘船大约还能撑上十分钟。若是瞬间炸尽，这般巨量的能量骤然释放，其震波足以把整颗行星都震散。
 “不管怎样，那支大舰队分开了：十二艘奔地球北极，十二艘奔南极；金星的两极也照此各去了十二艘。随后其中一艘掉头，回它来的地方报信去了——就那么一转身，没了踪影。金星那边同样有一艘掉头消失。这样，四个极点各剩十二艘，因为我说过，来的是整整五十艘。
 
 ===Original===
@@ -1898,8 +1903,8 @@ But a barrage of heat rays which immediately followed had no apparent effect. Th
 
 ===Chinese===
 
-“开射线护盾！别放分子射线！”阿科特对着发报机厉声喊道。他并非他们的指挥官，可众人见识了他的高明，中队长便把这条建议当作命令传了下去。与此同时，又有一艘船栽了下去。穹顶护盾高悬，让外面成群隐蔽的火力点替它出战。
-“唔——这一招值得记住，往后地球人不得不退守要塞时用得着。这场战争打完之前，准有那一天。这样，主堡就无须为了开火而降下自己的射线护盾了。”阿科特评点道。他正凝神注视着：一艘小船从一台较大的机器旁荡开，一道功率惊人的分子射线开始啃咬要塞的射线护盾。那小船看上去不外乎一具长了翅膀的射线投射器——事实上也正是。
+“开射线屏障！别放分子射线！”阿科特对着发报机厉声喊道。他并非他们的指挥官，可众人见识了他的高明，中队长便把这条建议当作命令传了下去。与此同时，又有一艘船栽了下去。穹顶屏障高悬，让外面成群隐蔽的火力点替它出战。
+“唔——这一招值得记住，往后地球人不得不退守要塞时用得着。这场战争打完之前，准有那一天。这样，主堡就无须为了开火而降下自己的射线屏障了。”阿科特评点道。他正凝神注视着：一艘小船从一台较大的机器旁荡开，一道功率惊人的分子射线开始啃咬要塞的射线屏障。那小船看上去不外乎一具长了翅膀的射线投射器——事实上也正是。
 不出所望，那道致命的新射线从要塞侧面某处猛然刺出。发射源并不在要塞之内。
 “这说明，”莫里指出，“他们造不出扛得住那种射线的材料。投射器本身多半经不起打击。”
 可紧随其后的一阵热射线（heat ray）弹幕，却看不出什么效果。那台小小的无线电遥控分子射线投射器躺在熔冰之下的岩石上，雷卢克斯急速释放的能量把它烧得白炽耀眼。
@@ -1912,8 +1917,8 @@ And these men had iron bones, their very bones were attracted by the beam; they 
 
 ===Chinese===
 
-“现在，来试试我们此行真正要考的那道题吧。”莫里爬回动力舱，合上磁场束的操纵装置。船身对准方位，随后他扳下了最后一个开关。庞大的机器猛地一震，随即向前猛冲——磁场束吸住了地球的磁性核心。
-莫里看不见那边的情形，但几乎就在一瞬之间，要塞上分子护盾的微光熄灭了。致命射线从塞特人的投射器里蹿出——随即哑火。塞特人疯狂地一件接一件试用武器，却发现几乎每一件刚一开启就失了效——在这样骇人的磁场里，这是必然的结果。
+“现在，来试试我们此行真正要考的那道题吧。”莫里爬回动力室，合上磁场束的操纵装置。船身对准方位，随后他扳下了最后一个开关。庞大的机器猛地一震，随即向前猛冲——磁场束吸住了地球的磁性核心。
+莫里看不见那边的情形，但几乎就在一瞬之间，要塞上分子射线屏障的微光熄灭了。致命射线从塞特人的投射器里蹿出——随即哑火。塞特人疯狂地一件接一件试用武器，却发现几乎每一件刚一开启就失了效——在这样骇人的磁场里，这是必然的结果。
 而这些人长着铁骨头，连他们的骨骼也被磁场束吸引；磁场束一触到他们，他们便朝飞船的方向直冲上来。不过，他们本就习惯于巨大世界的强大引力加速度，大多数人并没有送命。
 
 ===Original===
@@ -2004,7 +2009,8 @@ Arcot, protected in space, was thinking swiftly. Moleculars—useless. They had 
 “Take the ship back into normal space, head for the hill over behind the Dome, and drop behind it. It’s solid rock, and even their rays will take a moment or so to move it. As soon as you get there, drop to the ground, and turn off the screen. No—here, I’ll do it. You just take it there, land on the ground, and shut off the screen. I promise the rest!” Arcot dived for the artificial matter room.
 
 ===Chinese===
-阿科特身在另一重空间之中，安然无恙，思绪飞转。分子射线——没用，他们不得不张着自己的护盾。人工物质（artificial matter）——会被他们自己的分子护盾挡住！而磁体对付穹顶里那些带防护的机械，也已经失了灵。飞船倒还没有防护，可穹顶有。
+
+阿科特身在另一重空间之中，安然无恙，思绪飞转。分子射线——没用，他们不得不张着自己的护盾。人工物质（artificial matter）——会被他们自己的分子射线屏障挡住！而磁体对付穹顶里那些带防护的机械，也已经失了灵。飞船倒还没有防护，可穹顶有。
 
 “我看咱们唯一保险的地方就是地底下——钻得深深的！”韦德干巴巴地插了一句。
 
@@ -2070,11 +2076,12 @@ But it fused most of Antarctica. It destroyed the last traces of the camp in Ant
 “No, we’ll go back to Vermont, and have the time-field stuff I ordered installed, then go to Sirius, and see what they have. They moved their planets from the gravitation field of Negra, their dead, black star, to the field of Sirius—and I’d like to know how they did it.2 Then—Intergalactia.” He started the ship toward Vermont, while Morey got into communication with the field, and gave them a brief report.
 
 ===Chinese===
+
 “是啊——可北极营地，连同南极营地，也一样全灭了。”韦德答道。
 
 “下一步呢，阿科特？咱们这就动身去星系际空间吗？”莫里从动力室上来，问道。
 
-“不，先回佛蒙特，把我订购的时间场装置装上，然后去天狼星，看看他们那边有什么。他们把自己的行星从涅格拉（Negra）——那颗死去的黑星——的引力场，挪进了天狼星的引力场。我很想知道他们是怎么办到的。2 然后——星系际空间。”他驾船朝佛蒙特飞去，莫里则与前线部队取得了联系，向他们简要通报了战况。
+“不，先回佛蒙特，把我订购的时间场装置装上，然后去天狼星，看看他们那边有什么。他们把自己的行星从涅格拉（Negra）——那颗死去的黑星——的引力场，挪进了天狼星的引力场。我很想知道他们是怎么办到的。² 然后——星系际空间。”他驾船朝佛蒙特飞去，莫里则与机场取得了联系，向他们简要通报了战况。
 
 ## XII / 天狼星
 
@@ -2094,7 +2101,8 @@ When Arcot and his friends awoke, the machines were ready.
 “Beyond that, I’ll see you in about two weeks,” Arcot turned, and entered the ship.
 
 ===Chinese===
-“好了，爸爸，我们已有的各种机器，图纸你们全都有了。我预计两星期内回来。这期间，你们不妨造一批飞船，装上极厚的雷卢克斯（relux）壁——经得起射线轰击一阵子的壁——给它们配上你们已有的那种初级人工物质（artificial matter）机，同时继续推进计算方面的工作。塞特星（Thett）还会把别的机器投放到这里——或者月球上。他们多半会试图用射线扫射整个地球。他们射线的集中度，不足以推动这颗行星，也不足以让它骤然降温。但生命就是另一回事了——生命极为敏感，哪怕相当温和的射线，也很容易让它涣散。我看，不妨设起几座功率极强的射线护盾站，再利用海维赛德层（Heavyside Layer）把振动传遍地球四面八方。这个想法不难领会。如果你认为值得——或者更好，如果你能说服行星际防御委员会（Interplanetary Defense Commission）那些榆木脑袋的政客，让他们也相信值得——
+
+“好了，爸爸，我们已有的各种机器，图纸你们全都有了。我预计两星期内回来。这期间，你们不妨造一批飞船，装上极厚的雷卢克斯（relux）壁——经得起射线轰击一阵子的壁——给它们配上你们已有的那种初级人工物质（artificial matter）机，同时继续推进计算方面的工作。塞特星（Thett）还会把别的机器投放到这里——或者月球上。他们多半会试图用射线扫射整个地球。他们射线的集中度，不足以推动这颗行星，也不足以让它骤然降温。但生命就是另一回事了——生命极为敏感，哪怕相当温和的射线，也很容易让它涣散。我看，不妨设起几座功率极强的射线屏障站，再利用海维赛德层（Heavyside Layer）把振动传遍地球四面八方。这个想法不难领会。如果你认为值得——或者更好，如果你能说服行星际防御委员会（Interplanetary Defense Commission）那些榆木脑袋的政客，让他们也相信值得——
 
 “除此之外，大约两星期后见。”阿科特说完转身，登上飞船。
 
@@ -2134,11 +2142,12 @@ In the artificial matter control room, Arcot set to work, and developed a very c
 At once they returned to normal space, and darted down toward the now distant planet. They landed again near another city, one which was situated close to a range of mountains ideally suited to their purposes. They settled, while Zezdon Afthen sent out the message of friendship. He finally succeeded in getting some reaction, a sensation of scepticism, of distrust—but of interest. They needed friends, and only hoped that these were friends. Arcot pushed a little signal button, and Morey began his share of the play. From behind a low hill a slim, pointed form emerged, a beautifully streamlined ship, the lines obviously those of a Thessian, the windows streaming light, while the visible ionization about the hull proclaimed its molecular ray screen. Instantly Zezdon Afthen, who had carefully refrained from learning the full nature of their plans, felt the intense emotion of the discovery, called out to the others, while his thoughts were flashed to the Sirians below.
 
 ===Chinese===
+
 在人工物质控制室里，阿科特动手干了起来，在操作板上推演出长长一串相当可观的形态式，其构形方程占用了全部可用的形态控制器。
 
 “好了，”阿科特终于开口，“莫里，你留在这儿。我一发信号，你就在最近那道山岭背后造出那个东西，把它升起来，朝我们这边送过来。”
 
-他们随即回到常态空间，朝那颗已远在一方的行星疾掠而下，在另一座城市附近再度降落。那座城紧挨着一带山岭，正合他们的需要。停稳之后，泽兹登·阿夫森（Zezdon Afthen）便发出友善的意念。他终于得到了些许回应——一种将信将疑、心怀戒备的感觉，但其中也有兴趣。他们需要朋友，唯愿来者果真为友。阿科特按下一枚小小的信号钮，莫里便开演他那出戏。一座低丘背后，一个细长尖锐的形体显露出来：一艘流线型漂亮之极的飞船，那线条分明是塞特人的路数，舷窗灯光四泻，艇身四周肉眼可见的电离层昭示着它的分子射线护盾。泽兹登·阿夫森先前一直刻意不去探知他们计划的全部底细，此刻当即“发现”敌船，一股强烈的情绪激荡而起，他高呼同伴，同时把念头闪向下方的天狼星人（Sirian）。
+他们随即回到常态空间，朝那颗已远在一方的行星疾掠而下，在另一座城市附近再度降落。那座城紧挨着一带山岭，正合他们的需要。停稳之后，泽兹登·阿夫森（Zezdon Afthen）便发出友善的意念。他终于得到了些许回应——一种将信将疑、心怀戒备的感觉，但其中也有兴趣。他们需要朋友，唯愿来者果真为友。阿科特按下一枚小小的信号钮，莫里便开演他那出戏。一座低丘背后，一个细长尖锐的形体显露出来：一艘流线型漂亮之极的飞船，那线条分明是塞特人的路数，舷窗灯光四泻，艇身四周肉眼可见的电离层昭示着它的分子射线屏障。泽兹登·阿夫森先前一直刻意不去探知他们计划的全部底细，此刻当即“发现”敌船，一股强烈的情绪激荡而起，他高呼同伴，同时把念头闪向下方的天狼星人（Sirian）。
 
 ===Original===
 From the attacking ship, a body shot with tremendous speed, it flashed by, barely missing the *Ancient Mariner*, and buried itself in the hillside beyond. With a terrific explosion it burst, throwing the soil about in a tremendous crater. The *Ancient Mariner* spun about, turned toward the other ship, and let loose a tremendous bombardment of molecular and cosmic rays. A great flame of ionized air was the only result. A new ray reached out from the other ship, a fan-like spreading ray. It struck the *Ancient Mariner*, and did not harm it, though the hillside behind was suddenly withered and blackened, then smoking as the temperature rose.
@@ -2362,11 +2371,12 @@ They must do their best to protect that city. Arcot turned the ship and called h
 Two of the ships darted toward him simultaneously, flashing out molecular rays. The rays glanced off of Arcot’s screen already in place, but the tubes were showing almost at once that this could not be sustained. It was evident that the swiftly approaching ships would soon break down the shields. Arcot turned the ship and drove to one side. His eyes went dead.
 
 ===Chinese===
+
 老水手号微微一震，轻盈地从那座城市旁停泊的位置上浮起。此刻，地平线之外已经望得见一支塞特人的舰队——七艘飞船，正以骇人的速度逼近。
 
 他们必须竭尽全力保护那座城市。阿科特调转船头，把这个决定告知了莫里。就在这时，一艘塞特飞船猛然剧烈偏转，直坠而下——引力射线已经发动。那艘船撞上海王星的岩石，一头扎了进去，半截埋进岩体，停住了。停住了——又倒退着挣了出来！无比强韧的雷卢克斯与卢克斯扛住了这一撞，那些奇异而非人般强悍的家伙也毫发无伤！
 
-两艘飞船同时朝他疾冲而来，射出分子射线。射线在阿科特早已张开的射线护盾上偏折滑开，但功率管几乎立刻就显示，这样的防御撑不下去了。显而易见，疾扑而来的飞船很快就会击穿护盾。阿科特调转船头，向一侧驶开。他的观测眼骤然熄灭。
+两艘飞船同时朝他疾冲而来，射出分子射线。射线在阿科特早已张开的射线屏障上偏折滑开，但功率管几乎立刻就显示，这样的防御撑不下去了。显而易见，疾扑而来的飞船很快就会击穿护盾。阿科特调转船头，向一侧驶开。他的观测眼骤然熄灭。
 
 ===Original===
 He cut into artificial space, waited ten seconds, then cut back. The scene before him changed. It seemed a different world. The light was very dim, so dim he could scarcely see the images on the view plate. They were so deep a red that they were very near to black. Even Sirius, the flaming blue-white star was red. The darting Thessian ships were moving quite slowly now, moving at a speed that was easy to follow. Their rays, before ionizing the air brilliantly red, were now dark. The instruments showed that the screen was no longer encountering serious loading, and, further, the load was coming in at a frequency harmlessly far down the radio spectrum!
@@ -2396,9 +2406,10 @@ The remaining Thessians seemed to get the idea simultaneously, and started for A
 There was a terrific shock that hurled the ship violently to one side, threw the men about inside the ship. Simultaneously the lights blinked out.
 
 ===Chinese===
+
 “时间，老兄，是时间！我们正处在一个超前的时间平面（advanced time plane）上，活得比他们快，燃料原子的耗损比他们快，我们的一秒钟也更短。在我们地球时间的一秒钟里，发电机做出的功与往常一样多，可换算到先前所处时间的一秒钟里，它们做出的功就要多出许许多多倍！我们此刻就在超前时间场（advanced time field）的作用之下。”
 
-韦德全明白了。那红光——本是无异样的光，只是透过一双一切感知都极度加速的眼睛，才成了这般模样。变化，昏暗——暗，是因为在他们的一秒钟里，抵达他们的能量少了。而后来那片蓝光，则是在他们探入天狼星的X射线频段时到来的——X射线被看成了寻常的光。大气对它的屏蔽极重，可观测眼巨大的放大倍率补足了这一点。
+韦德全明白了。那红光——本是无异样的光，只是透过一双一切感知都极度加速的眼睛，才成了这般模样。变化，昏暗——暗，是因为在他们的一秒钟里，抵达他们的能量少了。而后来那片蓝光，则是在他们探入天狼星的 X 射线频段时到来的——X射线被看成了寻常的光。大气对它的屏蔽极重，可观测眼巨大的放大倍率补足了这一点。
 
 其余的塞特人似乎同时悟出了其中道理，随即进入阿科特所处的时间场，朝他扑来。那艘塞特飞船看上去简直是在向他跃扑。蓦地，速度以难以想象的程度激增。与此同时，阿科特那早已伸向空间控制装置开关的手恰好到位，一推到底，将飞船抛进了人造空间。最后一线微光骤然熄灭——塞特飞船的船首已在老水手号身侧赫然逼近。
 
@@ -2568,9 +2579,10 @@ Space was suddenly black about them. Sirius was gone, all the jewels of the heav
 “Tried an experiment, and it was overly successful,” replied Arcot, a worried look on his face. “I tried combining the Thessian high speed *time* distortion with our high *speed* space distortion—both on low power. ‘There ain’t no sich animals,’ as the old agriculturist remarked of the giraffe. God knows what speed we hit, but it was plenty. We must be ten thousand light years beyond the galaxy.”
 
 ===Chinese===
+
 四周的空间骤然漆黑一片。天狼星不见了，满天珍宝般的星辰，尽数没入疾速飞驰的黑暗。十秒钟后，阿科特调低了空间控制装置（space-control）。身后，太空的黑夜中缀起点点光亮，那是无量数的星辰。而前方——空无一物。唯有星系与星系之间那片绝对空虚的空间。
 
-“Thlek Styrs！这是怎么回事？”莫里惊愕地问，情急之下，他那句挂在嘴边的金星式（Venerian）口头禅脱口而出。
+“斯莱克·斯泰尔斯（Thlek Styrs）！这是怎么回事？”莫里惊愕地问，情急之下，他那句挂在嘴边的金星式（Venerian）口头禅脱口而出。
 
 “做了个实验，结果成功得过了头。”阿科特答道，脸上一副忧色。“我试着把塞特人那种高速*时间*畸变，同我们自己的高*速*空间畸变合在一起——两边都只开了低功率。正如那位老农人看见长颈鹿时说的：‘压根儿没这种动物。’天知道我们冲到了什么速度，反正相当可观。我们此刻必定已在银河系之外一万光年了。”
 
@@ -3486,11 +3498,12 @@ Simultaneously with the cry the Thing puffed into nothingness of energy from whi
 “I think we had best start on the ship. I’ll go get some sleep now, and then we can go.”
 
 ===Chinese===
-「实在抱歉，阿科特。我当时并不明白——如今看来，我本来是能帮上忙的——只是对我而言，凭我对恐怖的观感，那正如你所说，不过是一场消遣。」托洛斯说。此刻他们正坐在小屋里阿科特的书房中：阿科特、他的父亲、莫里、韦德、托洛斯、三位奥托尔人，还有那位塔尔索人。
 
-「我明白，托洛斯。你知道，正如我所说，我错就错在忘了一点：像我那样做，把恐怖的景象描绘出来，它就会像滚动的雪球一样越变越大。恐怖的念头一旦开了头，我的心智便构想出一个恐怖之物，它又激起更大的恐怖，反过来再冲击我这台反应过于灵敏的装置。正如你所说，那些东西在你注视时不断变化，随着我的心智自行其是，又加上所有其他人凝聚的意念，不停地把自己塑成新的形态。那样做实在太蠢了——因为最后那个怪物，唉，记住，它可曾是真实的，它确实存在过；它所展现的那份仇恨与贪欲固然出自我的心智，可我的心智既然能构想出那样的情绪会驱使它做什么，它就会去做，因为我的心智构想出了这些！而且没有任何东西能抵挡它！」阿科特想起自己方才经历的险境，想起那场“消遣”可能招致的可怕后果，脸色又一次白了。
+“实在抱歉，阿科特。我当时并不明白——如今看来，我本来是能帮上忙的——只是对我而言，凭我对恐怖的观感，那正如你所说，不过是一场消遣。”托洛斯说。此刻他们正坐在小屋里阿科特的书房中：阿科特、他的父亲、莫里、韦德、托洛斯、三位奥托尔人，还有那位塔尔索人。
 
-「依我看，咱们最好这就准备上船。我现在去睡一觉，醒来咱们就出发。」
+“我明白，托洛斯。你知道，正如我所说，我错就错在忘了一点：像我那样做，把恐怖的景象描绘出来，它就会像滚动的雪球一样越变越大。恐怖的念头一旦开了头，我的心智便构想出一个恐怖之物，它又激起更大的恐怖，反过来再冲击我这台反应过于灵敏的装置。正如你所说，那些东西在你注视时不断变化，随着我的心智自行其是，又加上所有其他人凝聚的意念，不停地把自己塑成新的形态。那样做实在太蠢了——因为最后那个怪物，唉，记住，它可曾是真实的，它确实存在过；它所展现的那份仇恨与贪欲固然出自我的心智，可我的心智既然能构想出那样的情绪会驱使它做什么，它就会去做，因为我的心智构想出了这些！而且没有任何东西能抵挡它！”阿科特想起自己方才经历的险境，想起那场“消遣”可能招致的可怕后果，脸色又一次白了。
+
+“依我看，咱们最好这就准备上船。我现在去睡一觉，醒来咱们就出发。”
 
 ===Original===
 Arcot led the way to the ship, while Torlos, Morey and Wade and Stel Felso Theu accompanied him. The Ortolians were to work on Earth, aiding in the detection of attacks by means of their mental investigation of the enemy.
@@ -3502,13 +3515,14 @@ He entered the ship, and rose into space.
 “Where are you going, Arcot?” asked Morey.
 
 ===Chinese===
+
 阿科特领路走向飞船，托洛斯、莫里、韦德和斯特尔·费尔索·塞尤随行。奥托尔人则留在地球上，以他们对敌人的心灵探查，协助侦测敌方的来袭。
 
-「那么——再见了，爸爸。不知道什么时候才能回来。也许是从两万五千年以后回来，也许是回到两万五千年以前。但不管怎样，我们总会回来的。而且，我们一定会把塞特人清理干净！」
+“那么——再见了，爸爸。不知道什么时候才能回来。也许是从两万五千年以后回来，也许是回到两万五千年以前。但不管怎样，我们总会回来的。而且，我们一定会把塞特人清理干净！”
 
 他走进飞船，升入太空。
 
-「阿科特，你要去哪儿？」莫里问。
+“阿科特，你要去哪儿？”莫里问。
 
 ===Original===
 “Eros,” replied Arcot laconically.
@@ -3522,11 +3536,12 @@ They were in the atmosphere, screaming through it as their relux glowed instanta
 Scarcely a minute after they passed, the entire heavens blazed into light, the roar of tremendous thunders crashing above them, great lightning bolts rent the upper air for miles as enormous energies clashed.
 
 ===Chinese===
-「爱神星（Eros）。」阿科特简短地答道。
 
-「要是我心感不错，就不去那儿！」韦德突然喊道。其他人都绷紧了心弦，倾听着那无声的讯息。
+“爱神星（Eros）。”阿科特简短地答道。
 
-「我完全同意。」阿科特答道。飞船掉转方向，朝纽约俯冲而去——纽约如今已在十万英里之外——阿科特一切入时间，速度便数倍于光速。茫茫空际，泽兹登·芬特斯的呼叫传来：塞特人即将进犯纽约，纽约和芝加哥是接下来的目标。之所以是纽约，是因为敌方那两座要塞的轨道几分钟后就要在这座城市上空交汇！
+“要是我心感不错，就不去那儿！”韦德突然喊道。其他人都绷紧了心弦，倾听着那无声的讯息。
+
+“我完全同意。”阿科特答道。飞船掉转方向，朝纽约俯冲而去——纽约如今已在十万英里之外——阿科特一切入时间，速度便数倍于光速。茫茫空际，泽兹登·芬特斯的呼叫传来：塞特人即将进犯纽约，纽约和芝加哥是接下来的目标。之所以是纽约，是因为敌方那两座要塞的轨道几分钟后就要在这座城市上空交汇！
 
 他们已冲进大气层，呼啸着穿行其间，雷卢克斯船壳在海维赛德层中霎时灼灼发亮，却赶在损伤酿成之前穿透了那层屏障。屏障已经升起。
 
@@ -3540,9 +3555,10 @@ Scarcely a minute after they passed, the entire heavens blazed into light, the r
 Arcot turned the ship, and drove up again, now at a speed very low to them but as they had the time-field up, very great. They passed the screen, and a tremendous bolt struck the ship. Everything in it was shielded, but the static was still great enough to cause them some trouble as the time-field and electric field fought. But the time-field, because of its very nature, could work faster, and they won through undamaged, though the enormous current seemed flowing for many minutes as they drifted slowly past it. Slowly—at fifty miles a second.
 
 ===Chinese===
-「啊——他们正把全部火力朝那道屏障砸去，打得正猛。咱们有十座最大的功率管站在支撑它，还有更多正在赶来，总数将达到三十座；可他们有两座要塞，还有天知道多少艘战舰。
 
-「依我看呐，接下来该轮到他们头疼头疼了。」
+“啊——他们正把全部火力朝那道屏障砸去，打得正猛。咱们有十座最大的功率管站在支撑它，还有更多正在赶来，总数将达到三十座；可他们有两座要塞，还有天知道多少艘战舰。
+
+“依我看呐，接下来该轮到他们头疼头疼了。”
 
 阿科特调转船头，再度向上疾驰——以他们的体感，此刻速度极慢，但由于时间场已经开启，实际速度却极为惊人。他们穿过那道屏障，一道巨大的闪电劈中飞船。舱内一切都加了屏蔽，可静电之强仍给他们添了些麻烦——时间场与电场正相互抗衡。不过时间场因其本性使然，作用更快，他们终究安然无损地冲了过去，尽管那股巨大电流仿佛奔涌了好几分钟，他们才缓缓从其中漂过。缓慢——每秒五十英里的缓慢。
 
@@ -3574,13 +3590,14 @@ Then Thett’s emissaries located Arcot. The screen was up, and the Negrian attr
 “We worried them, then dug our hole and dragged it in after us, as usual, but damn it, we can’t hurt them!” said Arcot disgustedly. “All we can do is tease them, then go hide where it’s perfectly safe, in artificial—” Arcot stopped in amazement. The ship had been held under such space control that space was shut in about them, and they were motionless. The dials had reached a steady point, the current flow had become zero, and they hung there with only the very slow drain of the Sun’s gravitational field and that of the planet’s field pulling on the ship. Suddenly the current had leaped, and the dials giving the charge in the various coil banks had moved them down toward zero.
 
 ===Chinese===
+
 大约就在这时，阿科特赶到了。最近的那座要塞朝远处那座猛扑过去，加速度大得骇人，那些自家战舰还来不及挪动，就被它撞碎了不下十艘。
 
 等到通往另一座要塞的通路清开时——那座要塞已经挪了位置——发狂的要塞又转上新的航向，在自己一侧再收进六艘残骸。
 
-随后，塞特星的使者们锁定了阿科特。屏障已经升起，阿科特先前用过的那套涅格里安引力射线装置正透过屏障运转。屏障东闪西烁，在塞特舰队半数火力的全力齐射下轰然坍塌——正如阿科特预料的那样。但使屏障坍塌的那股力量，同时扳动了一枚继电器，接通了空间控制装置；塞特星的分子射线能量便一股脑儿泄散到外层太空去了。
+随后，塞特星的使者们锁定了阿科特。屏障已经升起，阿科特先前用过的那套内格里安引力射线装置正透过屏障运转。屏障东闪西烁，在塞特舰队半数火力的全力齐射下轰然坍塌——正如阿科特预料的那样。但使屏障坍塌的那股力量，同时扳动了一枚继电器，接通了空间控制装置；塞特星的分子射线能量便一股脑儿泄散到外层太空去了。
 
-「咱们先把他们惹火，然后照老规矩挖个洞、连洞一起拖进来藏好——可该死，咱们根本伤不了他们！」阿科特懊恼地说。「咱们能做的只有逗弄他们，然后躲到绝对安全的地方去，躲进人工——」阿科特蓦地收声，惊愕不已。飞船原本被空间控制装置牢牢定住，四周的空间整个闭合起来，他们纹丝不动。仪表读数已经稳定，电流归于零，他们悬在那里，只有太阳引力场和行星引力场对飞船那极其缓慢的牵引消耗。可就在刚才，电流陡然跃升，显示各线圈组电荷量的仪表读数一齐向零滑落。
+“咱们先把他们惹火，然后照老规矩挖个洞、连洞一起拖进来藏好——可该死，咱们根本伤不了他们！”阿科特懊恼地说。“咱们能做的只有逗弄他们，然后躲到绝对安全的地方去，躲进人工——”阿科特蓦地收声，惊愕不已。飞船原本被空间控制装置牢牢定住，四周的空间整个闭合起来，他们纹丝不动。仪表读数已经稳定，电流归于零，他们悬在那里，只有太阳引力场和行星引力场对飞船那极其缓慢的牵引消耗。可就在刚才，电流陡然跃升，显示各线圈组电荷量的仪表读数一齐向零滑落。
 
 ===Original===
 “Hey—they’ve got a wedge in here and are breaking out our hole. Turn on all the generators, Morey.” Arcot was all action now. Somehow, inconceivable though it was, the Thessians had spotted them, and got some means of attacking them, despite their invulnerable position in another space!
@@ -3592,13 +3609,14 @@ Arcot’s hand darted to the time field, and switched it on full. The dial jerke
 “By the Nine Planets, did they drink out our energy! The energy of six tons of lead just like that!”
 
 ===Chinese===
-「喂——他们往这儿塞了一个楔子，正把我们那个洞往外撬。莫里，开动全部发电机。」阿科特此刻全身心扑在了行动上。不可思议，但事实如此：尽管他们藏身于另一个空间、处于无法被攻击的位置，塞特人竟还是发现了他们，而且找到了攻击他们的手段！
+
+“喂——他们往这儿塞了一个楔子，正把我们那个洞往外撬。莫里，开动全部发电机。”阿科特此刻全身心扑在了行动上。不可思议，但事实如此：尽管他们藏身于另一个空间、处于无法被攻击的位置，塞特人竟还是发现了他们，而且找到了攻击他们的手段！
 
 发电机开动起来，把巨大的功率灌进线圈。仪表读数猛地一振，停滞，随即极缓慢地爬升。照常理，在这样危险的重负荷充电之下，读数本应猛然回跳。爬升了大约三十秒，读数竟又开始全速下跌！
 
 阿科特的手闪电般伸向时间场开关，将它开到最大。那只仪表猛地一颤，摆动，又摆回来，随即与其他仪表一同下跌，停住，转而攀升。所有读数都迅速爬升，增速越来越快。随着仿佛猛拽似的一荡，时间仪表飞快转过头去，又摆了回来——阿科特断开了开关。他们脱困了，空间控制线圈的仪表此刻也恢复了正常爬升。
 
-「九大行星在上，他们把我们的能量吸了个一干二净！六吨铅蓄的能量，就这么没了！」
+“九大行星在上，他们把我们的能量吸了个一干二净！六吨铅蓄的能量，就这么没了！”
 
 ===Original===
 “How’d they do it?” asked Wade.
@@ -3608,11 +3626,12 @@ Torlos kept silent, and helped Morey replace the coils of lead wire with others 
 “Same way we tickled them,” replied Arcot, carefully studying the control instruments, “with the gravity ray! We knew all along that gravitational fields drank out the energy—they simply pulled it out faster than we could pump it in, and used four different rays on us doing it. Which speaks well for a little ship! But they burned off the relux on one room here, and it’s a wreck. The molecs hit everything in it. Looks like something bad,” called Arcot. The room was Morey’s, but he’d find that out himself. “In the meantime, see if you can tell where we are. I got loose from their rays by going on both the high speed time-field and the space control at full, with all generators going full blast. Man, they had a stranglehold on us that time! But wait till we get that new ship turned out!”
 
 ===Chinese===
-「他们是怎么做到的？」韦德问。
+
+“他们是怎么做到的？”韦德问。
 
 托洛斯默不作声，帮着莫里从备件中取出新线圈，换下烧坏的铅丝线圈。
 
-「跟咱们刚才逗他们的法子一样，」阿科特一面仔细查看控制仪表，一面答道，「用的是引力射线！引力场会吸走能量，这一点我们早就知道——他们只是往外抽的速度比我们往里灌的速度快，而且还同时用四种不同的射线来抽我们。就冲这一点，一条小船能撑成这样也算难得了！不过他们把我们这里一个房间的雷卢克斯衬层烧穿了，那房间彻底报废，分子射线把里面的东西打了个遍。看来够呛。」阿科特扬声说。那是莫里的房间，不过这话留给他自己去发现吧。「眼下，你们先看看能不能弄清咱们到了哪儿。我是靠着高速时间场和空间控制装置全开、所有发电机全功率运转，才从他们的射线里挣脱出来的。好家伙，那一下子他们可把我们卡得死死的！不过等着瞧，等咱们那艘新船造出来！」
+“跟咱们刚才逗他们的法子一样，”阿科特一面仔细查看控制仪表，一面答道，“用的是引力射线！引力场会吸走能量，这一点我们早就知道——他们只是往外抽的速度比我们往里灌的速度快，而且还同时用四种不同的射线来抽我们。就冲这一点，一条小船能撑成这样也算难得了！不过他们把我们这里一个房间的雷卢克斯衬层烧穿了，那房间彻底报废，分子射线把里面的东西打了个遍。看来够呛。”阿科特扬声说。那是莫里的房间，不过这话留给他自己去发现吧。“眼下，你们先看看能不能弄清咱们到了哪儿。我是靠着高速时间场和空间控制装置全开、所有发电机全功率运转，才从他们的射线里挣脱出来的。好家伙，那一下子他们可把我们卡得死死的！不过等着瞧，等咱们那艘新船造出来！”
 
 ===Original===
 With the telectroscope they could see what was happening. The terrific bombardment of rays was continuing, and the fleets were locked now in a struggle, the combined fleets of Earth and Venus and of Nansal, far across the void. Many of the terrestrian, or better, Solarian ships, were equipped with space distortion apparatus, now, and had some measure of safety in that the attractive rays of the Thessians could not be so concentrated on them. In numbers was safety; Arcot had been endangered because he was practically alone at the time they attacked.
@@ -3624,11 +3643,12 @@ But it was obvious that the Solarian fleet was losing. They could not compete wi
 From out of the plane of the planetary orbits they were coming, across space from some other world, a fleet of dozens of them. They were visible as one after another leapt into normal time-rates.
 
 ===Chinese===
+
 通过电视望远镜，他们能看清外面的战况。猛烈的射线轰击仍在继续，此时双方舰队已陷入鏖战——地球、金星与远隔长空的南萨尔联合舰队。如今许多地球人的——或者更确切地说，太阳系军民（Solarian）的——战舰都装上了空间畸变装置，多少有了些安全保障，因为塞特人的引力射线再也无法那样集中地锁定它们。数量便是安全；阿科特之所以遇险，是因为遭袭之时他几乎孤身一舰。
 
 但显而易见，太阳系舰队正在败退。他们敌不过那些更重的巨舰，而此刻频频炸开的熊熊火光——那意味着又有战舰落入新式致命射线的魔掌——则昭示着另一种危险。
 
-「阿科特，要是你不能尽快驰援，我看地球就要完了，因为塞特人的其他战舰正在赶来。」斯特尔·费尔索·塞尤轻声说。
+“阿科特，要是你不能尽快驰援，我看地球就要完了，因为塞特人的其他战舰正在赶来。”斯特尔·费尔索·塞尤轻声说。
 
 它们正从行星轨道平面之外驶来——跨越太空，来自某个别的世界——足足几十艘组成的舰队。它们一艘接一艘跃入正常的时间速率，这才显出身形。
 
@@ -3642,13 +3662,14 @@ From out of the plane of the planetary orbits they were coming, across space fro
 “Take weeks at best. What chance?” asked Morey.
 
 ===Chinese===
-「他们为什么不在超前时间里作战？」莫里半是自言自语地问。
 
-「因为设计那套装置的天才压根没想到这一层。记住，莫里，那些船的时间装置和功率装置是联在一起的，功率必须源源不断地喂给时间装置。它们没有咱们这样的线圈。时间一旦超前，它们其他各个方面就全面削弱了。
+“他们为什么不在超前时间里作战？”莫里半是自言自语地问。
 
-「咱们需要那艘新船。来得及造出来吗？」阿科特追问。
+“因为设计那套装置的天才压根没想到这一层。记住，莫里，那些船的时间装置和功率装置是联在一起的，功率必须源源不断地喂给时间装置。它们没有咱们这样的线圈。时间一旦超前，它们其他各个方面就全面削弱了。
 
-「最快也得几个星期。那还顶什么用？」莫里问。
+“咱们需要那艘新船。来得及造出来吗？”阿科特追问。
+
+“最快也得几个星期。那还顶什么用？”莫里问。
 
 ===Original===
 “Plenty; watch.” As he spoke, Arcot pulled open the time controls, and spun the ship about. They headed off toward a tiny point of light far beyond. It rushed toward them, grew with the swiftness of an exploding bomb, and was suddenly a great, rough fragment of a planet hanging before them, miles in extent.
@@ -3660,9 +3681,10 @@ It was a desolate bit of rock. Bare, airless, waterless rock, of enormous extent
 Arcot dropped the ship to the barren surface, and anchored it with an attractive ray at low concentration. There was no gravity of consequence on this bit of rock.
 
 ===Chinese===
-「机会多得很；看着吧。」说话间，阿科特拉开时间控制器，将飞船猛地转了个向。他们朝远方一粒微小的光点飞驰而去。那光点迎面扑来，以炸弹炸裂般的速度急速胀大，倏忽之间，已是一大块嶙峋粗粝的行星残骸悬在眼前，方圆达数英里。
 
-「爱神星。」韦德向托洛斯简略地解释道，「一颗远古行星的一部分。那颗行星早在人类出现之前——早在地球有生命之前——就毁灭了。它的轨道一度不规则，行星离太阳太近，老太阳便把它扯成了碎片。这就是其中一块，其余的小行星都是另外的碎块。所有行星的表层都是由巨大的断块拼成的；它们并不是连成一体的，你知道吗。就像建筑物里的一块块混凝土，彼此之间能稍稍滑动，靠摩擦力维系着，直到某天猛地一错，便有了地震。这就是一块行星断块。从地球上看，爱神星时隐时现，因为这东西正面朝向我们时反射的光很多，侧棱对着我们时反射的光就少了。」
+“机会多得很；看着吧。”说话间，阿科特拉开时间控制器，将飞船猛地转了个向。他们朝远方一粒微小的光点飞驰而去。那光点迎面扑来，以炸弹炸裂般的速度急速胀大，倏忽之间，已是一大块嶙峋粗粝的行星残骸悬在眼前，方圆达数英里。
+
+“爱神星。”韦德向托洛斯简略地解释道，“一颗远古行星的一部分。那颗行星早在人类出现之前——早在地球有生命之前——就毁灭了。它的轨道一度不规则，行星离太阳太近，老太阳便把它扯成了碎片。这就是其中一块，其余的小行星都是另外的碎块。所有行星的表层都是由巨大的断块拼成的；它们并不是连成一体的，你知道吗。就像建筑物里的一块块混凝土，彼此之间能稍稍滑动，靠摩擦力维系着，直到某天猛地一错，便有了地震。这就是一块行星断块。从地球上看，爱神星时隐时现，因为这东西正面朝向我们时反射的光很多，侧棱对着我们时反射的光就少了。”
 
 那是一块荒凉的岩石。光秃、无空气、无水，广袤无垠。它扭曲盘结，却没有巨大的裂缝，因为它是一整块行星断块。
 
@@ -3676,11 +3698,12 @@ At last it was up for operation. The artificial matter apparatus was operated by
 A second smaller cylinder bored a plug from the rock, and worked on it. A huge mass of relux resulted. Now other artificial matter tools set to work at Arcot’s bidding, and cut pieces from his huge masses of raw materials, and literally, quick as thought, built a great framework of them, anchored in the solid rock of the planetoid.
 
 ===Chinese===
-「来，动手干活。穿上太空服，把所有装置统统搬出去。」阿科特厉声吩咐。他一跃而起，飞船动力此刻置于空挡，只有引力器还在运转。他们以最快的速度穿好太空服，装置一搬出，便在阿科特的指挥下争分夺秒地在岩石地面上架设起来。前后总共用了不到十五分钟，阿科特却还在不断催促。托洛斯那惊人的膂力即便在这个没有引力的世界里也大派用场——负着重物，他能比旁人加速得更快。
+
+“来，动手干活。穿上太空服，把所有装置统统搬出去。”阿科特厉声吩咐。他一跃而起，飞船动力此刻置于空挡，只有引力器还在运转。他们以最快的速度穿好太空服，装置一搬出，便在阿科特的指挥下争分夺秒地在岩石地面上架设起来。前后总共用了不到十五分钟，阿科特却还在不断催促。托洛斯那惊人的膂力即便在这个没有引力的世界里也大派用场——负着重物，他能比旁人加速得更快。
 
 装置终于架设完毕，开始运转。人工物质装置以宇宙之力驱动，既可随心以心智操控，也可按数学公式操控。阿科特随即动手。一根巨大的空心圆柱在远古行星断块那薄薄的弧形表层上钻出一个贯通的大洞，穿透十二英里厚的坚实岩石——那是唯有宇宙之力才造得出如此规模的人工物质圆柱。圆柱直径半英里，其中容纳着一大块柱塞状物质。随后人工物质急速收缩，将物质压缩，同时以改变其能量形态的强大场加以处理。短短几秒钟，它便成了一大块科斯米姆（cosmium）。
 
-第二根小些的圆柱从岩石中钻取出一段柱塞，加以处理，得到一大块雷卢克斯。此刻，其余的人工物质工具听候阿科特的号令纷纷开工，从他堆积如山的原料上切下料件，简直快如思想，转眼便搭起一座巨大的构架，牢牢锚定在小行星的坚实岩体之中。
+第二根小些的圆柱从岩石中钻取出一段柱塞，加以处理，得到一大块雷卢克斯。此刻，其余的人工物质工具听候阿科特的号令纷纷开工，从他堆积如山的原料上切下料件，简直快如思想，转眼便搭起一座巨大的构架，牢牢锚定在小行星的坚实岩体之中。随后，一片巨大的人工物质平面成形，利落地将这颗小行星一分为二；原本一整块岩石的地方，留下了两块巨大的平坦岩片——宽数英里，厚数英里——宛如行星碎屑。
 
 ===Original===
 On the great framework that had been constructed, four tall shafts of cosmium appeared, and each was a hollow tube, up the center of which ran a huge cable of relux. At the peak of each mile-high shaft was a great globe. Now in the framework below things were materializing as Arcot’s flying thoughts arranged them—great tubes of cosmium with relux element—huge coils of relux conductors, insulated with microscopic but impenetrable layers of cosmium.
@@ -3692,13 +3715,14 @@ Then, into it, Arcot turned the powers of the cosmos. The stars in the airless s
 At last Arcot spoke. Through the radio communicators, and through the thought-channels, his ideas came as he took off the headpiece. “It’s done now, and we can rest.” There was a tremendous crash from within the apparatus. The heavens reeled before them, and shifted, then were still, but the stars were changed. The sun shone weirdly, and the stars were altered.
 
 ===Chinese===
+
 在那座已然建成的巨大构架上，凭空立起四根高耸的科斯米姆柱，每根都是中空管，管心贯穿着一条粗大的雷卢克斯缆。每根一英里高的立柱顶端都托着一颗巨大的球体。此时，下方构架上的部件正随着阿科特飞驰的思绪逐一成形——嵌着雷卢克斯芯件的科斯米姆大管，一匝匝粗大的雷卢克斯导体线圈，彼此隔着微乎其微却无法穿透的科斯米姆绝缘层。
 
 然而，纵然他心思如电、意念精准，全部工程之中仍不得不纠正两处失误。将近一个小时之后，这台装置方告完工：长两百英尺，宽一百英尺，高五十英尺，四根高柱自承托它的更大构架的四角拔地而起。
 
 随后，阿科特将宇宙的伟力灌入其中。没有空气的太空中，群星摇曳跳动，仿佛隔着一层浓厚的大气。灼灼刺人的伟力涌入巨大的线圈，穿流其间。如此过了三十秒——天空便恢复如初。
 
-阿科特终于开口了。他摘下头环，意念经由无线电通讯器和思维通道传来：「成了，咱们可以歇一歇了。」装置内部响起一声巨响。眼前的天穹天旋地转，摇晃挪移，继而归于静止——但星辰已经变了。太阳的辉光透着诡异，群星也都换了模样。
+阿科特终于开口了。他摘下头环，意念经由无线电通讯器和思维通道传来：“成了，咱们可以歇一歇了。”装置内部响起一声巨响。眼前的天穹天旋地转，摇晃挪移，继而归于静止——但星辰已经变了。太阳的辉光透着诡异，群星也都换了模样。
 
 ===Original===
 “That is a time shifting apparatus on a slightly larger scale,” replied Arcot to Torlos’ question, “and is designed to give us a chance to work. Come on, let’s sleep. A week here should be a few minutes of Earthtime.”
@@ -3708,9 +3732,10 @@ At last Arcot spoke. Through the radio communicators, and through the thought-ch
 A plane of artificial matter formed, and a stretch of rock rose under its lift as it cleft the rock apart. A great cleared, level space resulted. Other artificial matter enclosed the rock, and the fragments cut free were treated under tremendous pressure. In a few moments a second enormous mass of cosmium was formed.
 
 ===Chinese===
-「这是一台时间搬移装置（time shifting apparatus），只不过规模稍大，」阿科特回答托洛斯的疑问，「造它就是为了给咱们争取干活的时间。来，睡觉吧。在这儿过一个星期，地球时间应该只过去几分钟。」
 
-「你睡吧，阿科特。材料我来替你备。」莫里主动提议。于是阿科特和韦德去睡觉，莫里、那位塔尔索人和托洛斯继续干活。莫里先把老水手号绑在时间装置的构架上，安然避开作为时间场发射器的四颗发光巨球，然后关掉引力射线，把自己固定在人工物质机的操作座上。
+“这是一台时间搬移装置（time shifting apparatus），只不过规模稍大，”阿科特回答托洛斯的疑问，“造它就是为了给咱们争取干活的时间。来，睡觉吧。在这儿过一个星期，地球时间应该只过去几分钟。”
+
+“你睡吧，阿科特。材料我来替你备。”莫里主动提议。于是阿科特和韦德去睡觉，莫里、那位塔尔索人和托洛斯继续干活。莫里先把老水手号绑在时间装置的构架上，安然避开作为时间场发射器的四颗发光巨球，然后关掉引力射线，把自己固定在人工物质机的操作座上。
 
 一张人工物质平面凭空成形，剖开岩石，一大片岩体在它的抬举下隆起剥离，腾出一大块平整的空地。另一些人工物质包裹住岩体，切下的碎块在强大的压力下接受处理。片刻之后，第二大块科斯米姆宣告成形。
 
@@ -3766,13 +3791,14 @@ It had been six weeks of continuous work for them, for the mind of each was aidi
 “Don’t know, I’m sure, but it is of the order of a billion tons. I know you are right. What are we going to do?”
 
 ===Chinese===
+
 最后，主装置——动力装置——安装完毕。那些巨大的线圈所处理的——或者更确切地说，是循着他们的意志驱使空间去处理的——伟力，足以在一瞬间炸毁整颗恒星；它们一一就位，一同就位的还有制造并导引各种射线的场发电机、必要时可张开的射线屏障，以及操控人工物质的装置。一切安装完毕，除了很小一块空处，全船已被占满。
 
 对他们而言，这已是连续不断的六个星期，因为每个人的心智都在直接或间接地为这项工程出力。如今，它已接近完成。
 
-「不过，阿科特，咱们还缺一样东西。这家伙可落在不了任何比木星小的行星上。它的质量有多大？」莫里提醒道。
+“不过，阿科特，咱们还缺一样东西。这家伙可落在不了任何比木星小的行星上。它的质量有多大？”莫里提醒道。
 
-「这我说不好，不过量级该在十亿吨上下。我知道你说得对。咱们怎么办？」
+“这我说不好，不过量级该在十亿吨上下。我知道你说得对。咱们怎么办？”
 
 ===Original===
 “Put on a tender.”
@@ -3784,13 +3810,14 @@ It had been six weeks of continuous work for them, for the mind of each was aidi
 “Good enough,” replied Arcot.
 
 ===Chinese===
-「给它配一艘交通艇。」
 
-「为什么不用老水手号？」韦德问。
+“给它配一艘交通艇。”
 
-「它不合适。再说它本来就是为个别用途设计的。」莫里答道，「我建议照这个样子造一艘缩小的。那活儿不多，只要把大船的每个细节按比例想小就行，控制舱的陈设除外。那么多层甲板、游泳池等等统统不要，只留一间大屋子。」
+“为什么不用老水手号？”韦德问。
 
-「就这么办。」阿科特答道。
+“它不合适。再说它本来就是为个别用途设计的。”莫里答道，“我建议照这个样子造一艘缩小的。那活儿不多，只要把大船的每个细节按比例想小就行，控制舱的陈设除外。那么多层甲板、游泳池等等统统不要，只留一间大屋子。”
+
+“就这么办。”阿科特答道。
 
 ===Original===
 As if by magic, a machine appeared, a “small” machine of two-hundred-foot length, modified slightly in some parts, its bottom flattened, and equipped with an attractor anchor. Then they were ready.
@@ -3802,9 +3829,10 @@ Into its open port he flew, the others behind him, their suits still on. The doo
 Now the hiss of air, and the quickening of heat crept through it. The water in the tanks thawed as the heat came, soaking through from the great heaters. In minutes the air and heat were normal throughout the great bulk. There was air in power compartments, though no one was expected to go there, for the control room alone need be occupied; vision-screens here viewed every part of the ship, and all about it.
 
 ===Chinese===
+
 仿佛变魔术一般，一台机器应念而生——一台“小小的”机器，长两百英尺，几处细节略作修改，底部压平，装上了引力锚。至此，他们万事俱备。
 
-「老水手号就留在这儿，日后再来取。这台装置再也用不着了，可不能落到敌人手里。咱们的试航，就打一仗吧！」阿科特一边喊，一边从座椅上纵身跃起。巨船那庞大的质量拽住了他，他缓缓向它飘落。
+“老水手号就留在这儿，日后再来取。这台装置再也用不着了，可不能落到敌人手里。咱们的试航，就打一仗吧！”阿科特一边喊，一边从座椅上纵身跃起。巨船那庞大的质量拽住了他，他缓缓向它飘落。
 
 他飞进敞开的舱口，其他人跟在后面，太空服还没有脱。阿科特在控制位上操纵横门，门在他们身后关上。此刻空气储备尚未释放，舱内还没有空气。
 
@@ -3820,13 +3848,14 @@ A tiny sphere of artificial matter formed, and shot toward the control board of 
 “Can’t fuse that, and we can’t crush it. It’s made of cosmium, and trying to crush it against the rock would just drive it into it. We’ll see what we can do though,” muttered Arcot. A plane of artificial matter formed just beneath it, and sheared it from its bed on the planetoid, cutting through the heavy cosmium anchors. The framework lifted, and the apparatus with it. A series of planes, a gigantic honeycomb formed, and the apparatus was cut across again and again, till only small fragments were left of it. Then these were rolled into a ball, and crushed by a sphere of artificial matter beyond all repair. The enemy would never learn their secret.
 
 ===Chinese===
+
 新船的观测眼嵌在极其坚固的科斯米姆舱壁的凹龛里，上面罩着一层无限之薄却又无限之强的人工物质护壁，恒久维持不灭。除了可见光那极窄的一段，从最长的赫兹电波到最短的宇宙射线，一切已知辐射都无法穿透它。这层防护能否挡住塞特人那种对卢克斯和雷卢克斯都致命的光束，当然无人知晓。但阿科特希望它能——倘若那光束是辐射能，或是实物粒子，它就挡得住。
 
-「咱们现在就毁掉在这里的工场，老水手号留在原处。当然，由于时间装置的作用，咱们已经远远偏离了这颗小行星原本的轨道，不过记下它的位置，需要时总能找到它。」阿科特说。此刻他已在大控制台前就座。如今再没有按钮，再没有任何可见的操控——一切都凭心智。
+“咱们现在就毁掉在这里的工场，老水手号留在原处。当然，由于时间装置的作用，咱们已经远远偏离了这颗小行星原本的轨道，不过记下它的位置，需要时总能找到它。”阿科特说。此刻他已在大控制台前就座。如今再没有按钮，再没有任何可见的操控——一切都凭心智。
 
 一颗小小的物质之球凭空凝成，疾射向外面那台时间装置的控制台，按下主开关。他们四周的空间一阵挪移、扭转，随即恢复如常。六个星期以来，时间装置头一回关闭了。
 
-「熔化不掉，也压不碎。它是科斯米姆造的，想借岩石来压它，只会把它压进岩石里去。不过总会有办法。」阿科特喃喃道。一张人工物质平面恰在装置下方成形，切断沉重的科斯米姆锚栓，把它从行星碎块上的基座里整个切了下来。构架连同装置一起被抬起。一张张平面组成巨大的蜂巢格栅，将装置横一刀竖一刀地切了个遍，最后只剩一些小块碎片。这些碎片又被滚作一团，由一颗人工物质之球碾了个粉碎，再也无法复原。敌人休想探知他们的秘密。
+“熔化不掉，也压不碎。它是科斯米姆造的，想借岩石来压它，只会把它压进岩石里去。不过总会有办法。”阿科特喃喃道。一张人工物质平面恰在装置下方成形，切断沉重的科斯米姆锚栓，把它从行星碎块上的基座里整个切了下来。构架连同装置一起被抬起。一张张平面组成巨大的蜂巢格栅，将装置横一刀竖一刀地切了个遍，最后只剩一些小块碎片。这些碎片又被滚作一团，由一颗人工物质之球碾了个粉碎，再也无法复原。敌人休想探知他们的秘密。
 
 ===Original===
 A huge cylinder of artificial matter cut a great gouge from the plane that was left where the apparatus had been, and a clamp of the same material picked up the *Ancient Mariner*, deposited it there, then covered it with rubble and broken rock. A cosmic flashed on the rock for an instant, and it was glowing, incandescent lava. The *Ancient Mariner* was buried under a hundred feet of rapidly solidifying rock, but rock which could be fused away from its infusible walls when the time came.
@@ -3838,13 +3867,14 @@ The gravity seemed normal here as they walked about, no accelerations affected t
 It seemed impossible to them that that battle could still be waging, but it was. The ships of Earth and Venus, battling now as a last, hopeless stand, over Chicago, were attempting to stop the press of a great Thessian fleet. Thin, long Negrian, or Sirian ships had joined them in the hour of Earth time that the men had been working. Still, despite the reinforcements, they were falling back.
 
 ===Chinese===
+
 一根巨大的人工物质圆柱，在装置原址留下的平面上剜出一道大坑；一只同材质的巨钳夹起老水手号，放进坑里，再用碎石乱岩掩埋。一道宇宙射线在岩石上一闪而过，岩石顿时化作炽热白亮的熔岩。老水手号被埋进一百英尺厚、正在迅速凝固的岩石之下——不过待到需要之时，这些岩石尽可以从它那不可熔蚀的船壳上熔开。
 
-「咱们准备好出发了——莫里，到了地球就马上用无线电忙起来。」
+“咱们准备好出发了——莫里，到了地球就马上用无线电忙起来。”
 
 他们在船内四处走动，只觉重力一如平常；飞船纵有那不可思议的巨大质量，却如离弦之箭般疾冲向前，不受任何加速度的影响，随即又在时间控制之下向前闪逝。太阳已远远退在身后，六个星期以来，他们一直载着那块爱神星残骸，在时间控制下兼程赶路。但凭着他们那强大的时间控制机组和空间控制装置，他们没过多久便抵达了太阳系。
 
-在他们想来，那场战斗竟还在进行，实在难以置信——但它确实还在打着。地球与金星的战舰正在芝加哥上空作最后的绝望阻击，试图挡住塞特庞大舰队的进逼。在他们劳作的这地球时间的一个钟头里，细长的涅格里安战舰——亦即天狼星人的战舰——也加入了他们的行列。然而纵有援兵，他们仍在节节败退。
+在他们想来，那场战斗竟还在进行，实在难以置信——但它确实还在打着。地球与金星的战舰正在芝加哥上空作最后的绝望阻击，试图挡住塞特庞大舰队的进逼。在他们劳作的这地球时间的一个钟头里，细长的内格里安战舰——亦即天狼星人的战舰——也加入了他们的行列。然而纵有援兵，他们仍在节节败退。
 
 ## XIX / 地球之战
 
@@ -4160,7 +4190,8 @@ He had acted as a medium between the minds of the Thessians, and Arcot. Taking t
 “Which,” said Arcot, after this had been done, and they were on their way to Talso, “shows the danger of a mad *Thought*!”
 
 ===Chinese===
-办妥此事，他们踏上前往塔尔索的旅途之后，阿科特说道：“这件事恰恰证明——疯狂的思想，是何等危险！”
+
+办妥此事，他们踏上前往塔尔索的旅途之后，阿科特说道：“这件事恰恰证明——疯狂的“思想”号，是何等危险！”
 
 ## XXI / 思想号之力
 
@@ -4422,9 +4453,10 @@ The world, seeming tiny, was dashed helpless against a wall that stopped it, but
 And from every planet of the system was pouring an assorted stream of ships, great and small, and they all set panic-stricken across the void in the same direction. They had seen the power of the *Thought*, and did not contest any longer its right to this system.
 
 ===Chinese===
+
 船依旧安静无声，依旧不见半点吃力的迹象，与它在虚空中嗡嗡巡航时无异。而那颗行星皱缩、翻滚，能量的浩海在它四周明灭闪动。
 
-那颗看起来小小的世界，被一头掷向止住它去路的墙上，无力还手；而墙则燃起等量而反向的能量，于是物质并未止于莫里估算的一万两千度，而是被烧到了将近两万四千度。前后不到半小时便告终结，一团破碎扭曲的蓝炽物体漂浮在太空中。它现在要坠向太阳了；而且由于它已静止不动、太阳却仍在运行，它将绕那颗太阳走出一条偏心的轨道。最终，它或许会扫灭那四颗内行星，又或许在进入那颗太阳的洛希极限（Roche limit）之内时被扯得粉碎。但无论如何，这颗行星如今已是一颗小太阳——而且个头还不算小。
+那颗看起来小小的世界，被一头掷向止住它去路的墙上，无力还手；而墙则燃起等量而反向的能量，于是物质并未止于莫里估算的一万两千度，而是被烧到了将近两万四千度。前后不到半小时便告终结，一团破碎扭曲的蓝炽物体漂浮在太空中。它现在要坠向太阳了；而且由于它已静止不动、太阳却仍在运行，它将绕那颗太阳走出一条偏心的轨道。最终，它或许会扫灭那四颗内行星，又或许在进入那颗太阳的洛希极限（Roches limit）之内时被扯得粉碎。但无论如何，这颗行星如今已是一颗小太阳——而且个头还不算小。
 
 星系里每一颗行星上都涌出形形色色的飞船，大的小的，全都惊慌失措地朝同一个方向没命横越虚空而去。它们已见识了思想号的威力，也不再否认思想号对这个星系的支配之权。
 
@@ -4460,7 +4492,7 @@ Straight it flew to where a gigantic city sprawled in the heaped, somber masonry
 
 而那艘疾驰的小船直朝巨行星冲去，尖啸着扎入大气一路下坠，直到外壳辐射的光波远远越入紫区。
 
-它笔直飞向一座巨城。暗色的石构堆叠蔓延，却自有章法：细看之下，巨城边缘显出环环相扣的圆形轮廓。射线护盾皆是圆形，而整座城市由数十座台站守护。
+它笔直飞向一座巨城。暗色的石构堆叠蔓延，却自有章法：细看之下，巨城边缘显出环环相扣的圆形轮廓。射线屏障皆是圆形，而整座城市由数十座台站守护。
 
 ===Original===
 
@@ -4532,7 +4564,7 @@ A giant of his race sat before a low table. The table ran half the length of the
 
 “塔尔特（Thalt）——我们还有什么手段？难道就没有法子胜过他们吗？”斯坦托向他的首席科学家厉声问道。
 
-“伟大的斯坦托，我们知道，只要能在 24–7649–321 号场的作用下对宇宙射线施以压力，便能造出那样的物质；可那个场建立不起来，因为没有足够的能量浓度可供调用。场在成形之时，能量释放的速度不够快，补不上耗散。他们既然握有那种材料，便表明他们掌握着一种无从想象的可怖能源。我原会说，天下没有比物质之能更大的能量；但我们了解这种材料的种种性质，也知道如今终于完善的三重射线（triple ray），只要您一声令下、调集所有能源，便可造出——它释放能量的速率，堪比双子射线（twin ray）中能量反射的速率，只是这种释放只发生在射线途经的路径之上。”
+“伟大的斯坦托，我们知道，只要能在 24–7649–321 号场的作用下对宇宙射线施以压力，便能造出那样的物质；可那个场建立不起来，因为没有足够的能量浓度可供调用。场在成形之时，能量释放的速度不够快，补不上耗散。他们既然握有那种材料，便表明他们掌握着一种无从想象的可怖能源。我原会说，天下没有比物质之能更大的能量；但我们了解这种材料的种种性质，也知道如今终于完善的三重射线（triple ray），只要您一声令下、调集所有能源，便可造出——它释放能量的速率，堪比双子射线（twin ray）中能量释放的速率，只是这种释放只发生在射线途经的路径之上。”
 
 ===Original===
 
@@ -4548,11 +4580,11 @@ A giant of his race sat before a low table. The table ran half the length of the
 
 “还有呢，侦察员？”斯坦托不动声色地问。
 
-“那艘船初次现身，是在我们大举进攻 3769–8482730–3 号星之时。那次进攻眼看就要得手，他们的护盾已然告急。他们设计出一个电离度极高的新型导电层，极难击破；又因他们的太阳也被同样屏蔽起来，我们无法把那种物质的大团质量掷到他们头上。
+“那艘船初次现身，是在我们大举进攻 3769–8482730–3 号星之时。那次进攻眼看就要得手，他们的屏障已然告急。他们设计出一个电离度极高的新型导电层，极难击破；又因他们的太阳也被同样屏蔽起来，我们无法把那种物质的大团质量掷到他们头上。
 
 “再过一个斯坦（sthan）的时间，我们就能毁掉他们的世界。就在这时，那艘船出现了。它装有分子射线、磁场束和宇宙射线，还有第四种我们一无所知的武器。我们怀疑它也装有分子射线屏障，只是一直没机会用上。
 
-“我们最厚重的分子射线屏障，在他们的分子射线之下也只闪得几闪；寻常护盾转瞬即溃，连一瞬的抵御都谈不上。那射线的功率无法估量。
+“我们最厚重的分子射线屏障，在他们的分子射线之下也只闪得几闪；寻常屏障转瞬即溃，连一瞬的抵御都谈不上。那射线的功率无法估量。
 
 ===Original===
 
@@ -4818,7 +4850,8 @@ Quickly Zezdon Afthen told Arcot what he had learned.
 The sun of Venone was close, now, and Arcot prepared to use as he intended the little space machine he had made. Morey took it, and went away from the *Thought* flying on its time field. The ship had been stocked with lead fuel for its matter-burning generators from the supply that had been brought on the *Thought* for emergencies, and the air had come from the *Thought*’s great tanks. Morey was going to Venone ahead of the *Thought* to scout—“to see many of the important men of Venone and find out from them what I can of the relationship between Venone and Thett.”
 
 ===Chinese===
-泽兹登·阿夫森率先出手。两艘船以难以想象的速度并肩疾驰，那两个维诺恩人则在意志之力中较起了劲。
+
+泽兹登·阿夫森率先出手。两艘船以难以想象的速度并肩疾驰，两人则在意志之力中较起了劲。
 
 泽兹登·阿夫森很快便把探得的结果告诉了阿科特。
 
@@ -5284,11 +5317,12 @@ He turned the two enormous forces simultaneously on the point where he knew the 
 Then he released them. Instantly there was a terrific gout of light on that wall of blackness. The ship trembled, and space turned gray about them. The black wall dissolved into grayness in one spot, as a flood of energy beyond comprehension exploded from it. The enormously strong cosmium wall dented as the pressure of the escaping radiation struck it, and turned X-ray hot under the minute percentage it absorbed. The triple-ray bent away, and faded to black as the cosmic force playing about it, actually twisted space beyond all power of its mechanism to overcome. Then, in the tiniest fraction of a second it was over, and again there was blackness and only the brilliant, blinding blue of the cosmium wall testified to its enormous temperature, cooling now far more slowly through green to red.
 
 ===Chinese===
+
 “挡住了！”阿科特喜道。“现在，该给他们点值得琢磨的东西了。磁体与热射线！”
 
 他把两股巨力同时指向他确知要塞所在的那个点——尽管隔着护住他的黑壁，那里什么也看不见。而从他这一侧望去，塞特全行星系正倾力灌注其中的那个点上的能量，同样无影无形。
 
-随后他放开了它们。刹那间，那面黑暗之壁上爆出一团骇人的光。船体震颤，四周的空间转为灰白。黑壁在一处溶解成灰，一股超乎理解的能量洪流自那里炸裂而出。坚固无比的科斯米姆壁在逸散辐射的压力下凹陷，又因所吸收的区区一小部分而灼热至放射X射线的地步。三重射线被拗得荡开，黯淡至黑——环绕它嬉游的宇宙之力，硬是把空间扭拧到它的机构万难克服的地步。然后，在极短的一瞬，一切结束，黑暗重临，唯有科斯米姆壁那明亮炫目的湛蓝，昭示着它那骇人的高温——如今冷却徐缓了许多，由蓝转绿，由绿转红。
+随后他放开了它们。刹那间，那面黑暗之壁上爆出一团骇人的光。船体震颤，四周的空间转为灰白。黑壁在一处溶解成灰，一股超乎理解的能量洪流自那里炸裂而出。坚固无比的科斯米姆壁在逸散辐射的压力下凹陷，又因所吸收的区区一小部分而灼热至放射 X 射线的地步。三重射线被拗得荡开，黯淡至黑——环绕它嬉游的宇宙之力，硬是把空间扭拧到它的机构万难克服的地步。然后，在极短的一瞬，一切结束，黑暗重临，唯有科斯米姆壁那明亮炫目的湛蓝，昭示着它那骇人的高温——如今冷却徐缓了许多，由蓝转绿，由绿转红。
 
 ===Original===
 “Lord—you’re right, Zezdon Afthen. I’m going to sleep,” called Arcot. And the ship was suddenly far, far away from Thett. Morey took over, and Arcot slept. First Morey straightened the uninjured wall and ironed out the dents.
@@ -5314,6 +5348,7 @@ Then he released them. Instantly there was a terrific gout of light on that wall
 “My friend, you, too, are tired. Sleep, sleep soundly, sleep till I call—sleep!” And Morey slept under Zezdon Afthen’s will, till Torlos carried him gently to his room. Then Afthen let the sleep relax to a natural one. Wade decided he might as well follow under his own power, for now he knew he was tired, and could not overcome Zezdon Afthen, who was not.
 
 ===Chinese===
+
 “阿科特累了，一时忘了。他把磁体与热射线对准了它。热射线与那固态物质相搏，用的正是创造它的同一种能量，且后备之储同样无穷。磁体则把它连同我们四周的空间一并拗弯。结果便是你们看见的那场可怖的能量宣泄，还有壁上那个洞。整个塞特星也休想在它上面留下一丝印痕。倒是自己人的一道射线，在它上面轰了个窟窿，”莫里笑着说完。因为他也爱这威灵赫赫的造物——爱他朋友头脑里那些几近活物的念头。
 
 “可它跟空间防御一样糟：双向皆然。我们的东西出不去，他们的也进不来。凡我们用以攻击他们的东西，都会攻击到这面壁本身，从而将它毁掉——而它是会反抗的。”
@@ -5321,8 +5356,6 @@ Then he released them. Instantly there was a terrific gout of light on that wall
 “我们的处境反倒比先前更糟了！”莫里怏怏道。
 
 “我的朋友，你也累了。睡吧，沉沉地睡，睡到我叫你为止——睡！”莫里便在泽兹登·阿夫森的意志下沉沉睡去，直到托洛斯轻轻把他抱回房间。随后阿夫森让这睡眠松缓为自然睡眠。韦德心想，自己索性也自主入睡的好——他如今自知已倦，而绝拗不过尚无倦意的泽兹登·阿夫森。
-
----
 
 ===Original===
 On Thett, the fort was undestroyed, and now floating on its power units in a sea of blazing lava. Within, men were working quickly to install a second set of the new tubes in the molecular motion ray screen, and other men were transmitting the orders of the Sthanto who had come here as the place of actually greatest safety.
@@ -5378,7 +5411,8 @@ Ranstud had come up behind them, and overheard the later part of this conversati
 “We have, Great Councilor. And I for one believe it, for he sucked the power from our generators. So might he suck the power from the inconceivably greater generators of the Suns. I believe that we should treat with them, for if they be like the peace-loving fools of Venone, we might win a respite in which to learn their secret.”
 
 ===Chinese===
-“科学智识评议员（Councilor of Science-wisdom），他们告诉我们：我们的功率在减损，我们的发电机所放出的功率寥寥无几；而当他的功率小得可怜之时，我们却仍保有甚多。”
+
+“科学智识评议员（Councilor of Science-wisdom），它们告诉我们：我们的功率在减损，我们的发电机所放出的功率寥寥无几；而当他的功率小得可怜之时，我们却仍保有甚多。”
 
 “他的功率来自何处，那个神话你可曾听说——说他从整个‘空间之岛’的群星汲取功率？”
 
@@ -5514,17 +5548,16 @@ Then it was over, and the skies were clear once more as Arcot lowered the proton
 "Let us go then," said Arcot.
 
 ===Chinese===
+
 “*没有了！*”托洛斯（Torlos）喘息道。他原是料到了的——然而，一个世界的消失——
 
 “我们不必再动手了。没有任何飞船来得及逃脱，而我们再去冒险，代价也太大，”莫里缓缓说道，“从那个世界逸出的能量，会把本星系其余的世界毁灭得同样彻底，多半还会叫那颗恒星本身炸开——或许就此炸出新的行星来，于是这个循环再度重演。只是维诺恩（Venone）如今看明白了，他们的罪犯也再不能去充实更多的世界。
 
 “我们也可以走了——回家。回到我们那些小小的尘埃微粒上去。”
 
-“可对地球人来说，那些尘埃微粒却是无比可亲的，而且是至关重要之物，”泽兹登·阿夫森（Zezdon Afthen）提醒道。
+“可对我们来说，那些尘埃微粒却是无比可亲、至关重要之物，地球人，”泽兹登·阿夫森（Zezdon Afthen）提醒道。
 
 “那么，走吧，”阿科特说。
-
----
 
 ===Original===
 It was dusk, and the rose tints of the recently-set sun still hung on the clouds that floated like white bits of cotton in the darkening blue sky. The dark waters of the little lake, and the shadowy tree-clad hills seemed very beautiful. And there was a little group of buildings down there, and a broad cleared field. On the field rested a shining, slim shape, seventy-five feet long, ten feet in diameter.

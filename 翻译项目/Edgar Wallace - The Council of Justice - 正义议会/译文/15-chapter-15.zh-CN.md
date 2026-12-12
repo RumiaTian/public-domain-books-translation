@@ -53,7 +53,8 @@ He sat thinking.
 “No, no, no,” said Manfred hastily, “there must be no interview﻿—at any rate here.”
 
 ===Chinese===
-「那位夫人？」曼弗雷德这回是真地愕然了。
+
+「那位夫人？」曼弗雷德这回是真的愕然了。
 
 「是啊，就是日日守在这监狱外头的那个女人；一身黑衣，我的看守长告诉我，她美得出奇。」
 
@@ -177,9 +178,8 @@ Manfred nodded, and as he stepped into the train he said:
 He woke with the chief warder’s hand on his arm and stepped out on to the platform as the day was breaking. His quick eye searched the advertisement boards on the station. He would have done this ordinarily, because they would tell him where he was, supposing for some reason the authorities had wished to keep his destination a secret from him. But he had a particular interest in advertising just then. The station was smothered with the bills of a travelling cheap jack﻿—an unusual class of advertisement for the austere notice boards of a railway station. Huge flaming posters that said “Everything is Right,” and in smaller type underneath “Up to-date.” Little bills that said, “Write to your cousin in London﻿ ﻿… and tell her that Gipsy Jack’s bargain,” etc. “Go by the book!” said another. Marching down the stairs he observed opposite the station yet further evidence of this extravagant cheap jack’s caprice, for there were big illuminated signs in evidence, all to the same effect. In the shuttered darkness of the cab, Manfred smiled broadly. There was really no limit to the ingenuity of Leon Gonsalez. Next morning when the governor of Chelmsford Gaol visited him, Manfred expressed his intention of writing a letter to his cousin﻿—in London.
 
 ===Chinese===
-天破晓时，看守长一双手搭上他的胳膊，把他唤醒，他走下车来，站上站台。他那双锐利的眼睛在车站的广告牌上逡巡。换了平常他也会这么做，因为万一当局出于某种缘故想对他保密目的地，广告牌自会告诉他身在何处。可这会儿他对广告自有一番特别的兴味。整个车站叫一个流动杂货郎的招贴糊了个满满当当——铁路车站那素来严肃的告示牌上，出现这类广告可不同寻常。巨大的火红招贴上写着「一切皆好」，底下小一号的字是「最新式样」。小招贴写着：「写信给您在伦敦的表妹……告诉她吉卜赛杰克的便宜货色」，云云。另一张写着「照书本行事！」走下台阶时，他看见车站正对面还有这位铺张的杂货郎任性而为的进一步证据：一排大号的电灯招牌，说的全是同一套话。马车的窗帘遮得严严实实，车厢里一片昏暗，曼弗雷德咧开嘴笑了。莱昂·冈萨雷斯的花样，当真没有穷尽。第二天早晨，切姆斯福德监狱的典狱长前来探视，曼弗雷德表示要写一封信——给他伦敦的一位表妹。
 
----
+天破晓时，看守长一双手搭上他的胳膊，把他唤醒，他走下车来，站上站台。他那双锐利的眼睛在车站的广告牌上逡巡。换了平常他也会这么做，因为万一当局出于某种缘故想对他保密目的地，广告牌自会告诉他身在何处。可这会儿他对广告自有一番特别的兴味。整个车站叫一个流动杂货郎的招贴糊了个满满当当——铁路车站那素来严肃的告示牌上，出现这类广告可不同寻常。巨大的火红招贴上写着「一切皆好」，底下小一号的字是「最新式样」。小招贴写着：「写信给您在伦敦的表妹……告诉她吉卜赛杰克的便宜货色」，云云。另一张写着「照书本行事！」走下台阶时，他看见车站正对面还有这位铺张的杂货郎任性而为的进一步证据：一排大号的电灯招牌，说的全是同一套话。马车的窗帘遮得严严实实，车厢里一片昏暗，曼弗雷德咧开嘴笑了。莱昂·冈萨雷斯的花样，当真没有穷尽。第二天早晨，切姆斯福德监狱的典狱长前来探视，曼弗雷德表示要写一封信——给他伦敦的一位表妹。
 
 ===Original===
 “Did you see him?” asked Poiccart.
@@ -261,6 +261,7 @@ The detached house facing the prison was fortunately for sale, and the agent who
 “ ‘Go to the devil!’ he says; they were his exact words, ‘Go to the devil.’ I was that upset that I walked straight away from the door﻿—he didn’t even ask me in﻿—an’ just as I got to the bottom of the front garden, he shouts, ‘What do you want him reprieved for﻿—hasn’t he left you a pot of money’?”
 
 ===Chinese===
+
 「那两家赫克福德，早晚得砸锅。」彼得·斯威尼先生在自家人中间发表见解。他住着科尔切斯特路上那栋装点花哨的别墅「信仰之家」。顺带说一句，在他孕育出「理性信仰会」这一伟业之前，这宅子原有个更气派的名号，叫「宫殿庐」。
 
 「他们半点做生意的本事没有，还有点贪恋杯中之物。」身为一个新教门的大祭司，彼得的谈吐既不纯洁也不雅驯。「而且连猪都懂的起码礼数都没有。」他没头没尾地补了一句。「今天我把请愿书送到那儿去，」彼得越说越有气，「开门的那个家伙！哎哟，瞧那副德行！一看就是熬了个通宵，眼睛通红，脸色煞白，抖得跟筛糠似的。」
@@ -271,7 +272,7 @@ The detached house facing the prison was fortunately for sale, and the agent who
 
 「『为那个可怜人请愿的书啊，他这会儿正躺在切姆斯福德，』我说，『判了死刑——这可是合法的谋杀，』我说。
 
-「『见鬼去吧！』他说；一字不差，就是『见鬼去吧』。我气得掉头就走——连门都没让我进——刚走到前花园尽头，他又喊：『你给他请什么缓刑——他不是给你留了一大票钱吗？』
+「『见鬼去吧！』他说；一字不差，就是『见鬼去吧』。我气得掉头就走——连门都没让我进——刚走到前花园尽头，他又喊：『你给他请什么缓刑——他不是给你留了一大票钱吗？』」
 
 ===Original===
 Mr. Peter Sweeney was very much agitated as he repeated this callous piece of cynicism.
@@ -401,13 +402,14 @@ Leon nodded.
 “That she would betray no more﻿—I believe that, and George asked us to be good to her, that is a command.”
 
 ===Chinese===
+
 冈萨雷斯驾着他那辆吵闹的汽车试车回来，有一桩令人不安的事要报告。
 
 「她来了。」他一边洗去手上的油污一边说。
 
 普瓦卡从手头的活计上抬起眼来——他正就着一台电炉在坩埚里加热什么东西。
 
-「格拉茨的那个女人？」他问。
+「格拉茨女人？」他问。
 
 莱昂点了点头。
 
@@ -433,9 +435,10 @@ Leon nodded.
 “I thought of that. I think George would wish it.”
 
 ===Chinese===
+
 （曼弗雷德写给他「伦敦表妹」的那封信里，藏在典狱长眼皮底下的名堂还多着呢。）
 
-「她是个不幸的女人，」冈萨雷斯正色道，「在旺兹沃思见她那样子着实可怜——她日复一日站在那儿，那双悲剧情的眼睛死死盯着监狱那扇丑陋的大门；到了这儿，自己一手酿成的结果就在眼前，她心里必定正受着地狱般的煎熬。」
+「她是个不幸的女人，」冈萨雷斯正色道，「在旺兹沃思见她那样子着实可怜——她日复一日站在那儿，那双悲怆的眼睛死死盯着监狱那扇丑陋的大门；到了这儿，自己一手酿成的结果就在眼前，她心里必定正受着地狱般的煎熬。」
 
 「那就告诉她，」普瓦卡说。
 
@@ -489,11 +492,12 @@ Poiccart hummed as he worked.
 “I am,” said the other, and looked at his watch.
 
 ===Chinese===
+
 「她吃不准我是谁——可我给她打了红色百人团的手势。大街上我没法同她说话。法尔茅斯的人十有八九日夜盯着她。你知道用戴手套的老法子约定会面时辰的：慢慢把手套戴上，停下欣赏一根、两根或三根手指合不合手……我就这样示意她三个钟头后同我碰头。」
 
 「在哪儿？」
 
-「在威文霍——这个也简单得很……想象一下我把身子探出车外，向那些热心肠的旁观者打听，到威文霍要多久——最后两个字喊得响响的——三个钟头到得了到不了？趁他们七嘴八舌给我出主意，我瞧见了她表示同意的暗号。」
+「在威文霍——这个也简单得很……想象一下我把身子探出车外，向那些热心肠的旁观者打听，到威文霍要多久——最后三个字喊得响响的——三个钟头到得了到不了？趁他们七嘴八舌给我出主意，我瞧见了她表示同意的暗号。」
 
 普瓦卡一边干一边哼着曲子。
 

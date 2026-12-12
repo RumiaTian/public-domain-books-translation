@@ -10,11 +10,11 @@ The children entered into the spirit of the thing with great zest. They were all
 On the morning of the day preceding the one of our departure I began to use military figures of speech.
 
 ===Chinese===
-这时我们全都巴望着动身，天气也遂了我们的心愿。一场暖雨挟着强劲的南风下了起来，河面上的冰转眼消融，像变戏法一般。我打听到，停靠梅兹维尔码头（Maizeville）的那班下午轮船，下周就要开始定期航行。
+这时我们全都巴望着动身，天气也遂了我们的心愿。一场暖雨挟着强劲的南风下了起来，河面上的冰转眼消融，像变戏法一般。我打听到，停靠梅兹维尔码头的那班下午轮船，下周就要开始定期航行。
 
-我把屋里还没处理掉的家具，连同约翰·琼斯（John Jones）给它们开的价钱，一五一十讲给妻子听。两口子一合计，发觉城里公寓里的好些笨重大件尽可以就地变卖，在搬运和货运上省下一笔可观的钱。我们就像弹药告罄的士兵，必须让每一块钱都花在刀刃上；但凡凭着一番盘算调度省下些许，夫妻俩总要念叨半天，把它当作一桩值得骄傲的胜仗来谈论。
+我把屋里还没处理掉的家具，连同约翰·琼斯给它们开的价钱，一五一十讲给妻子听。两口子一合计，发觉城里公寓里的好些笨重大件尽可以就地变卖，在搬运和货运上省下一笔可观的钱。我们就像弹药告罄的士兵，必须让每一块钱都花在刀刃上；但凡凭着一番盘算调度省下些许，夫妻俩总要念叨半天，把它当作一桩值得骄傲的胜仗来谈论。
 
-孩子们兴致勃勃，个个进入了角色，都打算做吃苦耐劳的拓荒先锋。一天晚上，我给他们讲「五月花号」（Mayflower）靠岸的故事，又讲了随后新英格兰的那些严冬，他们竟恨不得立刻顿顿改吃印第安玉米面，把它当作家常主食。说真的，到了后来，我们的伙食确实相当简单了——打包时一件一件收拾过去，终究收拾到了锅碗瓢盆头上。
+孩子们兴致勃勃，个个进入了角色，都打算做吃苦耐劳的拓荒先锋。一天晚上，我给他们讲“五月花号”（Mayflower）靠岸的故事，又讲了随后新英格兰的那些严冬，他们竟恨不得立刻顿顿改吃印第安玉米面，把它当作家常主食。说真的，到了后来，我们的伙食确实相当简单了——打包时一件一件收拾过去，终究收拾到了锅碗瓢盆头上。
 
 到了动身前一天的早晨，我说起话来开始满口军营比方。
 
@@ -32,9 +32,9 @@ Bobsey, however, at last overstepped the bounds of our patience and became unman
 
 这么一来，孩子们的想象点着了火，我们这桩平淡无味的搬迁，倒成了天大的热闹。他们板着小脸，一本正经地心满意足，看着一间间屋子被逐渐拆空；大车拉走我卖掉的那些笨重物件时，又如释重负地舒一口长气。
 
-温妮（Winnie）和鲍勃西（Bobsey）本想把邻家的孩子引为心腹，招来看热闹，我说这可万万使不得——士兵拔营的时候，顶要紧的一条，就是把一切做得越机密、越麻利越好。打这以后，我们的一举一动都笼罩着一层神秘的气氛。
+温妮和鲍勃西本想把邻家的孩子引为心腹，招来看热闹，我说这可万万使不得——士兵拔营的时候，顶要紧的一条，就是把一切做得越机密、越麻利越好。打这以后，我们的一举一动都笼罩着一层神秘的气氛。
 
-可是鲍勃西终究越过了我们忍耐的界限，闹得没法收拾。捣蛋的精灵仿佛整个儿钻进了他那兴奋过度的小脑袋。他解开捆好的包袱，专把东西挪到碍手碍脚的地方，缠着忙得团团转的妈妈问东问西，没完没了，逼得我想出一条断然措施来叫他安静。我给他讲，有一位大统帅，在一次要紧的战役里让人把自己绑在桅杆上，好纵观全局。说完我就把这个小家伙绑在了椅子上。起初他得意非常，像喜鹊一样叽叽喳喳说个不停；可过了一阵发现并没有人来放他，便嚎叫起来，讨要自由。我索性连人带椅子把他抱进一间后屋。不多时哭声停了，心肠最软的小耗子（Mousie）蹑手蹑脚跟去瞧他。回来时她低低一笑：“这会儿他能老实一阵子了；他睡得正香呢。”
+可是鲍勃西终究越过了我们忍耐的界限，闹得没法收拾。捣蛋的精灵仿佛整个儿钻进了他那兴奋过度的小脑袋。他解开捆好的包袱，专把东西挪到碍手碍脚的地方，缠着忙得团团转的妈妈问东问西，没完没了，逼得我想出一条断然措施来叫他安静。我给他讲，有一位大统帅，在一次要紧的战役里让人把自己绑在桅杆上，好纵观全局。说完我就把这个小家伙绑在了椅子上。起初他得意非常，像喜鹊一样叽叽喳喳说个不停；可过了一阵发现并没有人来放他，便嚎叫起来，讨要自由。我索性连人带椅子把他抱进一间后屋。不多时哭声停了，心肠最软的小耗子蹑手蹑脚跟去瞧他。回来时她低低一笑：“这会儿他能老实一阵子了；他睡得正香呢。”
 
 ===Original===
 And so passed the last day in our city rooms. Except as wife and children were there, they had never appeared very homelike to me, and now they looked bare and comfortless indeed. The children gloated over their appearance, for it meant novelty to them. “The old camp is about broken up,” Merton remarked, with the air of a veteran. But my wife sighed more than once.
@@ -46,13 +46,13 @@ And so passed the last day in our city rooms. Except as wife and children were t
 “Well, my dear, the prospects are that in our new home you will not have to watch over them in sickness very much. Better still, you will not have to be so constantly on your guard against contagions that harm the soul as well as the body. I was told that there are rattlesnakes on Schunemunk, but greater dangers for Winnie and Merton lurk in this street—yes, in this very house;” and I exulted over the thought that we were about to bid Melissa Daggett a final goodbye.
 
 ===Chinese===
-我们在城里寓所的最后一天，就这样过去了。这些屋子，若不是有妻子儿女住着，在我眼里从来就不怎么像个家；如今看上去，更是四壁空空、索然无着。孩子们对着这副光景反倒乐不可支，因为这在他们意味着新鲜。“老营盘眼看就要拔完啦，”默顿（Merton）一副老兵的派头说道。可我妻子不止叹了一回气。
+我们在城里寓所的最后一天，就这样过去了。这些屋子，若不是有妻子儿女住着，在我眼里从来就不怎么像个家；如今看上去，更是四壁空空、索然无着。孩子们对着这副光景反倒乐不可支，因为这在他们意味着新鲜。“老营盘眼看就要拔完啦，”默顿一副老兵的派头说道。可我妻子不止叹了一回气。
 
-“温妮弗蕾德（Winifred），什么事叫你心烦？”
+“温妮弗蕾德，什么事叫你心烦？”
 
-“罗伯特（Robert），孩子们是在这儿出生的，无论病中还是平日，我在这儿守着他们，过了多少个日日夜夜啊。”
+“罗伯特，孩子们是在这儿出生的，无论病中还是平日，我在这儿守着他们，过了多少个日日夜夜啊。”
 
-“好了，亲爱的，照眼下的情形看，到了新家，你就不必这样时常守着他们生病了。更好的是，你也不必再时时刻刻提防那些既害身体、又蚀灵魂的污浊侵染。人家告诉我，舒内芒克山（Schunemunk）上有响尾蛇；可对温妮和默顿来说，更凶险的祸患就潜伏在这条街上——对，就在这座房子里。”想到马上就要同梅莉茜·达格茨（Melissa Daggett）永远道别，我心里真有说不出的畅快。
+“好了，亲爱的，照眼下的情形看，到了新家，你就不必这样时常守着他们生病了。更好的是，你也不必再时时刻刻提防那些既害身体、又蚀灵魂的污浊侵染。人家告诉我，舒内芒克山上有响尾蛇；可对温妮和默顿来说，更凶险的祸患就潜伏在这条街上——对，就在这座房子里。”想到马上就要同梅莉茜·达格茨永远道别，我心里真有说不出的畅快。
 
 ===Original===
 “Oh, I know. I’m glad; but then—”

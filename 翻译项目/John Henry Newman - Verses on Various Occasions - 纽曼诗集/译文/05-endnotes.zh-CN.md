@@ -58,7 +58,7 @@
 10. See endnote for “The Good Samaritan.” ↩︎
 
 ===Chinese===
-10. 参见《好撒玛黎雅人》（“The Good Samaritan”）一篇的尾注。 ↩︎
+10. 参见《好撒玛黎雅人》（The Good Samaritan）一篇的尾注。 ↩︎
 
 ===Original===
 11. Vide the *Oedipus Coloneus* of Sophocles. ↩︎
@@ -82,7 +82,7 @@
 14. Vide the *Anglo-Norman History* of Sir Francis Palgrave (Vol. III p. 588), who did the author the honour of asking him for a translation of this hymn, as also of the “Christe Pastorum,” infra. ↩︎
 
 ===Chinese===
-14. 参见弗朗西斯·帕尔格雷夫爵士（Sir Francis Palgrave）的《盎格鲁-诺曼史》（*Anglo-Norman History*）（第三卷第 588 页）；承他抬爱，曾请作者移译这首圣歌，以及下文的《基督，众牧者》（“Christe Pastorum”）。 ↩︎
+14. 参见弗朗西斯·帕尔格雷夫爵士（Sir Francis Palgrave）的《盎格鲁-诺曼史》（*Anglo-Norman History*）（第三卷第 588 页）；承他抬爱，曾请作者移译这首圣歌，以及下文的《基督，众牧者》（*Christe Pastorum*）。 ↩︎
 
 ===Original===
 15. From the Parisian Breviary. ↩︎
@@ -114,7 +114,7 @@
 18. Gerontius dreams that he is dying. He has not strength to pray. He hears the persons near his bed praying for him, in the language prescribed by the Church, “The Litany for the Dying.” The three opening invocations are in Greek, “*Kyrie Eleïson*” (“Lord, have mercy”), “*Christe Eleïson*” (“Christ, have mercy”), “*Kyrie Eleïson*” (“Lord, have mercy”). The next invocation in the Litany is “*Sancta Maria, Ora pro eo*,” which Cardinal Newman translates into English. With the exception of the first three and the last two invocations, the Litany is in Latin. The Litany is too long for the purpose of the poem, and the author has translated into English some of the invocations that would naturally strike the “fainting soul.” “Be merciful” (“*Propitius esto*”), the assistants continue, still using parts of the Litany as versified by Cardinal Newman. ↩︎
 
 ===Chinese===
-18. 日耳曼纽斯梦见自己正在死去。他没有力气祈祷。他听见守在床边的人按照教会规定的经文为他祈祷，即《临终连祷文》（“The Litany for the Dying”）。开头的三句呼求是希腊文：「*Kyrie Eleïson*」（「主啊，求祢垂怜」）、「*Christe Eleïson*」（「基督，求祢垂怜」）、「*Kyrie Eleïson*」（「主啊，求祢垂怜」）。连祷文中接下来的一句呼求是「*Sancta Maria, Ora pro eo*」（「圣玛利亚，请为他代祷」），纽曼枢机把它译成了英文。除头三句与末两句外，连祷文均用拉丁文。这篇连祷文用于本诗嫌长，作者便把其中几句自然会打动「昏厥灵魂」的呼求译成了英文。「求祢垂怜」（“*Propitius esto*”），侍立者们继续唱道，仍用纽曼枢机所改写的连祷文词句。 ↩︎
+18. 日耳曼纽斯梦见自己正在死去。他没有力气祈祷。他听见守在床边的人按照教会规定的经文为他祈祷，即《临终连祷文》（The Litany for the Dying）。开头的三句呼求是希腊文：「*Kyrie Eleïson*」（「主啊，求祢垂怜」）、「*Christe Eleïson*」（「基督，求祢垂怜」）、「*Kyrie Eleïson*」（「主啊，求祢垂怜」）。连祷文中接下来的一句呼求是「*Sancta Maria, Ora pro eo*」（「圣玛利亚，请为他代祷」），纽曼枢机把它译成了英文。除头三句与末两句外，连祷文均用拉丁文。这篇连祷文用于本诗嫌长，作者便把其中几句自然会打动「昏厥灵魂」的呼求译成了英文。「求祢垂怜」（*Propitius esto*），侍立者们继续唱道，仍用纽曼枢机所改写的连祷文词句。 ↩︎
 
 ===Original===
 19. The poet has retained the sound-form used in the Prayer-books, and he shows his musical taste by not changing it. ↩︎
@@ -161,7 +161,11 @@
  ↩︎
 
 ===Chinese===
-22. 这是信、望、爱三德的出神狂喜。三端行为合为一体，迅疾而有力地表达出来。当他仍在肉身中叹息「我再也无力支撑；因为它又来侵袭，」时，忘我之境的精力与力量便衰竭了。请注意下述诗句的音乐效果：
+22. 这是信、望、爱三德的出神狂喜。三端行为合为一体，迅疾而有力地表达出来。当他仍在肉身中叹息时，忘我之境的精力与力量便衰竭了：
+
+ 「我再也无力支撑；因为它又来侵袭，」——
+
+ 请注意下述诗句的音乐效果：
 
  「而且，更加残忍的是，
  一种凶猛无休的惊惶开始充塞

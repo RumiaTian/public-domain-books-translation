@@ -124,6 +124,7 @@ Julius alighted, took hold of the bridle, and vainly essayed to make the mare mo
 “All right,” I rejoined; “it is cooler here than any place I have struck today. We’ll let her stand for a while, and see what she does.”
 
 ===Chinese===
+
 「没见过，先生，」老人答道，「俺也从没见过。这事俺也纳闷得很呐，先生。」
 
 「怎么才能叫它走？」
@@ -132,7 +133,7 @@ Julius alighted, took hold of the bridle, and vainly essayed to make the mare mo
 
 「可我们要它往这边走。」
 
-「要不这样，先生，俺琢磨咱们就搁这儿坐上个五分钟，它自个儿就会起步了。」
+「要不这样，先生，俺琢磨咱们就搁这儿坐上个四五分钟，它自个儿就会起步了。」
 
 「也好，」我应道，「这儿比今天走过的哪一处都凉快。就让它站一会儿，看它怎么样。」
 
@@ -212,7 +213,8 @@ I was willing to humor the old man’s fancy. He had not told us a story for som
 “ ‘We likes Hannibal de bes’, en we gwine ter keep him. Heah, Hannibal, you’ll wuk at de house fum now on. En ef you er a good nigger en min’s yo’ bizness, I’ll gib you Chloe fer a wife nex’ spring. You other nigger, you Jeff, you kin go back ter de qua’ters. We ain’ gwine ter need you.’
 
 ===Chinese===
-「这么说吧，有一回，杜加尔老爷想添个宅子里当差的小子，就打发人到黑奴住区传话，叫杰夫（Jeff）和汉尼拔（Hannibal）第二天一早上大宅来。老主人和老夫人把两个小子上下打量了一番，私下合计了一小会儿，然后杜加尔老爷开了口，他说：——
+
+「这么说吧，有一回，杜加尔老爷想添个宅子里当差的小子，就打发人到黑奴住区传话，叫杰夫（Jeff）和汉尼拔（Hannibal）第二天一早上大宅来。老主人和老夫人把两个小子上下打量了一番，私下合计了一小会儿，然后杜加尔老爷开了口，他说——
 
 「『我们相中的是汉尼拔，要把他留下。听着，汉尼拔，打今儿起你就在宅子里当差。你要是当个规规矩矩的黑鬼，安分守己，明年开春我就把克洛伊许给你做老婆。你，另一个黑鬼——杰夫，你回住区去吧。我们用不着你。』
 
@@ -228,7 +230,8 @@ I was willing to humor the old man’s fancy. He had not told us a story for som
 “ ‘Come heah en kiss me, honey. You gwine ter be mine in de spring. You doan ’pear ter be ez fon’ er me ez you oughter be.’
 
 ===Chinese===
-「新来的宅童上手快得不得了，没多大工夫，杜加尔老爷和老夫人就都夸开了，说汉尼拔是他们使唤过的最好的宅童。他精神、利索，快得像闪电，锋利得像剃刀。可克洛伊看不惯他那副做派。他拿准了开春就能把她弄到手，就仿佛犯不着再献什么殷勤；在宅子里撞见克洛伊，他就神气活现地凑到她跟前，说：——
+
+「新来的宅童上手快得不得了，没多大工夫，杜加尔老爷和老夫人就都夸开了，说汉尼拔是他们使唤过的最好的宅童。他精神、利索，快得像闪电，锋利得像剃刀。可克洛伊看不惯他那副做派。他拿准了开春就能把她弄到手，就仿佛犯不着再献什么殷勤；在宅子里撞见克洛伊，他就神气活现地凑到她跟前，说——
 
 「『过来亲亲俺，宝贝儿。开春你就是俺的人了。你瞧着，可不像你该有的那么稀罕俺呐。』
 
@@ -308,7 +311,8 @@ I was willing to humor the old man’s fancy. He had not told us a story for som
 “ ‘I ’lows dat’s none er yo’ bizness, nigger. I doan see w’at ’casion any common fiel’-han’ has got ter mix in wid de ’fairs er folks w’at libs in de big house. But ef it’ll do you any good ter know, I mought say dat me en Jeff is gittin’ ’long mighty well, en we gwine ter git married in de spring, en you ain’ gwine ter be ’vited ter de weddin’ nuther.’
 
 ===Chinese===
-「于是一个礼拜天，汉尼拔从住区溜出来，藏在大宅近旁的玉米地里，瞅见克洛伊顺着大路走过来，便上去拦住了她，说道：——
+
+「于是一个礼拜天，汉尼拔从住区溜出来，藏在大宅近旁的玉米地里，瞅见克洛伊顺着大路走过来，便上去拦住了她，说道——
 
 「『好啊，克洛伊？』
 
@@ -410,9 +414,10 @@ I was willing to humor the old man’s fancy. He had not told us a story for som
 “ ‘Wat do I mean? I means dat I got squared up wid you fer treatin’ me de way you done, en I got eben wid dat yaller nigger Jeff fer cuttin’ me out. Now, he’s gwine ter know w’at it is ter eat co’n bread en merlasses once mo’, en wuk fum daylight ter da’k, en ter hab a oberseah dribin’ ’im fum one day’s een’ ter de udder. I means dat I sont wo’d ter Jeff dat Sunday dat you wuz gwine ter be ober ter Mars’ Marrabo’s visitin’ dat ebenin’, en you want ’im ter meet you down by de crick on de way home en go de rest er de road wid you. En den I put on a frock en a sunbonnet, en fix’ myse’f up ter look lack a ’oman; en w’en Jeff seed me comin’, he run ter meet me, en you seed ’im﻿—fer I’d be’n watchin’ in de bushes befo’ en ’skivered you comin’ down de road. En now I reckon you en Jeff bofe knows w’at it means ter mess wid a nigger lack me.’
 
 ===Chinese===
+
 「克洛伊脸色煞白，心口一下子提到了嗓子眼。
 
-「『你这话什么意思，黑小子？』她说着，一把抓住路边的灌木，好稳住身子。『你把你做成的那个女人，究竟是什么意思？』
+「『你这话什么意思，黑小子？』她说着，一把抓住路边的灌木，好稳住身子。『你说你扮成的那副女人模样，究竟是什么意思？』
 
 「『什么意思？意思是：你那样作践俺，俺跟你两清了；那个黄皮小子杰夫横刀夺爱，俺也跟他算清了账。往后他就该知道玉米饼就糖蜜是什么滋味了，就要天亮干到天黑，让监工从一天撵到下一天了。意思是：那个礼拜天，俺给杰夫捎了话，就说你那天傍晚要上马拉博老爷家做客，叫他回家路上到小溪边上等你，陪你把剩下的路走完。然后俺呢，穿上长裙，戴上遮阳帽，把自己拾掇成一个女人的模样；杰夫一见俺走来，就跑上来迎俺——这一幕你亲眼瞧见了，因为俺先前就猫在树丛里，早瞅见你顺着大路下来了。这下俺寻思，你和杰夫两个该都知道了：跟俺这样的黑人过不去，是个什么下场。』
 
@@ -516,6 +521,7 @@ The carriage had gone only a short distance when my wife discovered that she had
 Julius got down and went back for the fan. He was an unconscionably long time finding it. After we got started again we had gone only a little way, when we saw Mabel and young Murchison coming toward us. They were walking arm in arm, and their faces were aglow with the light of love.
 
 ===Chinese===
+
 我跳进路边的灌木丛，不多时捧着一大束猩红的花回来了。
 
 「梅贝尔呢？」我发觉她不在，问道。
@@ -527,8 +533,6 @@ Julius got down and went back for the fan. He was an unconscionably long time fi
 「就落在方才停车的地方。朱利叶斯，你回去替我捡一捡好吗？」
 
 朱利叶斯下车回去找扇子，找了老半天，久得有点没道理。等我们重新上路，没走多远，就望见梅贝尔和年轻的默奇森朝我们走来。两人挽着胳膊，一张张脸上都焕发着爱的光彩。
-
----
 
 ===Original===
 I do not know whether or not Julius had a previous understanding with Malcolm Murchison by which he was to drive us round by the long road that day, nor do I know exactly what motive influenced the old man’s exertions in the matter. He was fond of Mabel, but I was old enough, and knew Julius well enough, to be skeptical of his motives. It is certain that a most excellent understanding existed between him and Murchison after the reconciliation, and that when the young people set up housekeeping over at the old Murchison place, Julius had an opportunity to enter their service. For some reason or other, however, he preferred to remain with us. The mare, I might add, was never known to balk again.

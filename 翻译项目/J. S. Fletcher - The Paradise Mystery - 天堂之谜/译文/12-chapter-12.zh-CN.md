@@ -4,7 +4,8 @@
 It was towards noon of the very next day that Bryce made a forward step in the matter of solving the problem of Richard Jenkins and his tomb in Paradise. Ever since his return from Barthorpe he had been making attempts to get at the true meaning of this mystery. He had paid so many visits to the Cathedral Library that Ambrose Campany had asked him jestingly if he was going in for archaeology; Bryce had replied that having nothing to do just then he saw no reason why he shouldn’t improve his knowledge of the antiquities of Wrychester. But he was scrupulously careful not to let the librarian know the real object of his prying and peeping into the old books and documents. Campany, as Bryce was very well aware, was a walking encyclopaedia of information about Wrychester Cathedral: he was, in fact, at that time, engaged in completing a history of it. And it was through that history that Bryce accidentally got his precious information. For on the day following the interview with Mary Bewery and Ransford, Bryce being in the library was treated by Campany to an inspection of certain drawings which the librarian had made for illustrating his work—drawings, most of them, of old brasses, coats of arms, and the like—And at the foot of one of these, a drawing of a shield on which was sculptured three crows, Bryce saw the name Richard Jenkins, armiger. It was all he could do to repress a start and to check his tongue. But Campany, knowing nothing, quickly gave him the information he wanted.
 
 ===Chinese===
-就在第二天将近正午时分，布赖斯在破解理查德·詹金斯及其「乐园」之墓这一谜题上，向前迈进了一步。自打从巴索普回来以后，他一直在多方设法探求这桩疑案的真相。他往大教堂图书馆跑得实在太勤，以至于安布罗斯·坎帕尼（Ambrose Campany）打趣地问他是不是打算钻研考古学了；布赖斯回答说，眼下他反正闲着没事，增进一下自己对赖彻斯特古迹的了解，原也没有什么不可以。可他极为小心，绝不让这位图书馆员察觉他翻检旧书旧档的真正用意。布赖斯心里十分清楚，坎帕尼就是一部活百科全书，凡是有关赖彻斯特大教堂的事，他无所不知——事实上，那时他正埋头完成一部大教堂的史书。而正是经由这部史书，布赖斯偶然得到了那条无比珍贵的信息。因为就在与玛丽·比尤里和兰斯福德谈话的第二天，布赖斯在图书馆里，坎帕尼兴冲冲地拿出一批他为这部著作所作的插图给他看——大多是些古老的铜牌纪念像、纹章之类的东西——在其中一幅画的下方——那画画的是一面刻着三只乌鸦的盾牌——布赖斯看见了「理查德·詹金斯，乡绅（armiger）」这个名号。他费了好大的劲儿，才压住心头那一震，把到了嘴边的话咽了回去。可坎帕尼对此一无所知，反倒很快便把他想知道的事和盘托了出来。
+
+就在第二天将近正午时分，布赖斯在破解理查德·詹金斯及其“乐园”之墓这一谜题上，向前迈进了一步。自打从巴索普回来以后，他一直在多方设法探求这桩疑案的真相。他往大教堂图书馆跑得实在太勤，以至于安布罗斯·坎帕尼打趣地问他是不是打算钻研考古学了；布赖斯回答说，眼下他反正闲着没事，增进一下自己对赖彻斯特古迹的了解，原也没有什么不可以。可他极为小心，绝不让这位图书馆员察觉他翻检旧书旧档的真正用意。布赖斯心里十分清楚，坎帕尼就是一部活百科全书，凡是有关赖彻斯特大教堂的事，他无所不知——事实上，那时他正埋头完成一部大教堂的史书。而正是经由这部史书，布赖斯偶然得到了那条无比珍贵的信息。因为就在与玛丽·比尤里和兰斯福德谈话的第二天，布赖斯在图书馆里，坎帕尼兴冲冲地拿出一批他为这部著作所作的插图给他看——大多是些古老的铜牌纪念像、纹章之类的东西——在其中一幅画的下方——那画画的是一面刻着三只乌鸦的盾牌——布赖斯看见了“理查德·詹金斯，乡绅（armiger）”这个名号。他费了好大的劲儿，才压住心头那一震，把到了嘴边的话咽了回去。可坎帕尼对此一无所知，反倒很快便把他想知道的事和盘托了出来。
 
 ===Original===
 “All these drawings,” he said, “are of old things in and about the Cathedral. Some of them, like that, for instance, that Jenkins shield, are of ornamentations on tombs which are so old that the inscriptions have completely disappeared—tombs in the Cloisters, and in Paradise. Some of those tombs can only be identified by these sculptures and ornaments.”
@@ -12,7 +13,8 @@ It was towards noon of the very next day that Bryce made a forward step in the m
 “How do you know, for instance, that any particular tomb or monument is, we’ll say, Jenkins’s?” asked Bryce, feeling that he was on safe ground. “Must be a matter of doubt if there’s no inscription left, isn’t it?”
 
 ===Chinese===
-“这些画，”他说，“画的都是大教堂内外各处的旧物。其中有一些，就像这一张——詹金斯那面盾牌——画的是坟上的装饰雕饰，那些坟年代太过久远，铭文已磨蚀殆尽——都在回廊（Cloisters）里，以及「乐园」里。有些坟就只能靠这些雕塑和纹饰来辨认了。”
+
+“这些画，”他说，“画的都是大教堂内外各处的旧物。其中有一些，就像这一张——詹金斯那面盾牌——画的是坟上的装饰雕饰，那些坟年代太过久远，铭文已磨蚀殆尽——都在回廊里，以及“乐园”里。有些坟就只能靠这些雕塑和纹饰来辨认了。”
 
 “那您又是凭什么断定某一座坟或纪念碑，比方说，就是詹金斯的呢？”布赖斯问道，自觉这下已是稳操胜券，“铭文要是一点不剩了，那岂不是难免有几分拿不准吗？”
 
@@ -20,7 +22,8 @@ It was towards noon of the very next day that Bryce made a forward step in the m
 “No!” replied Campany. “No doubt at all. In that particular case, there’s no doubt that a certain tomb out there in the corner of Paradise, near the east wall of the south porch, is that of one Richard Jenkins, because it bears his coat-of-arms, which, as you see, bore these birds—intended either as crows or ravens. The inscription’s clean gone from that tomb—which is why it isn’t particularized in that chart of burials in Paradise—the man who prepared that chart didn’t know how to trace things as we do nowadays. Richard Jenkins was, as you may guess, a Welshman, who settled here in Wrychester in the seventeenth century: he left some money to St. Hedwige’s Church, outside the walls, but he was buried here. There are more instances—look at this, now—this coat-of-arms—that’s the only means there is of identifying another tomb in Paradise—that of Gervase Tyrrwhit. You see his armorial bearings in this drawing? Now those—”
 
 ===Chinese===
-“不！”坎帕尼答道，“一点也不含糊。就拿这一座来说，「乐园」里南门廊东墙附近那个角落上的某一座坟，千真万确就是理查德·詹金斯的，因为那坟上刻着他的纹章——正如您所见，纹章上便是这种鸟——画的要么是乌鸦，要么是渡鸦。那坟上的铭文已经磨得一干二净——正因如此，那份「乐园」墓葬一览表上才没有逐一标明它——当年编那份表的人，可没有我们今天这样考证的本事。理查德·詹金斯，您也猜得到，是个威尔士人，十七世纪时定居于赖彻斯特：他把一笔钱捐给了城墙外的圣赫德维格教堂（St. Hedwige’s Church），但他自己却葬在这儿。这样的例子还多着呢——您瞧这幅——这面纹章——这是辨认「乐园」里另一座坟的唯一依据——那是杰维斯·蒂里特（Gervase Tyrrwhit）之墓。您在这幅画里看见他的纹章了吧？那么这些——”
+
+“不！”坎帕尼答道，“一点也不含糊。就拿这一座来说，“乐园”里南门廊东墙附近那个角落上的某一座坟，千真万确就是理查德·詹金斯的，因为那坟上刻着他的纹章——正如您所见，纹章上便是这种鸟——画的要么是乌鸦，要么是渡鸦。那坟上的铭文已经磨得一干二净——正因如此，那份“乐园”墓葬一览表上才没有逐一标明它——当年编那份表的人，可没有我们今天这样考证的本事。理查德·詹金斯，您也猜得到，是个威尔士人，十七世纪时定居于赖彻斯特：他把一笔钱捐给了城墙外的圣赫德维格教堂（St. Hedwige’s Church），但他自己却葬在这儿。这样的例子还多着呢——您瞧这幅——这面纹章——这是辨认“乐园”里另一座坟的唯一依据——那是杰维斯·蒂里特（Gervase Tyrrwhit）之墓。您在这幅画里看见他的纹章了吧？那么这些——”
 
 ===Original===
 Bryce let the librarian go on talking and explaining, and heard all he had to say as a man hears things in a dream—what was really active in his own mind was joy at this unexpected stroke of luck: he himself might have searched for many a year and never found the last resting-place of Richard Jenkins. And when, soon after the great clock of the Cathedral had struck the hour of noon, he left Campany and quitted the Library, he walked over to Paradise and plunged in amongst its yews and cypresses, intent on seeing the Jenkins tomb for himself. No one could suspect anything from merely seeing him there, and all he wanted was one glance at the ancient monument.
@@ -28,7 +31,8 @@ Bryce let the librarian go on talking and explaining, and heard all he had to sa
 But Bryce was not to give even one look at Richard Jenkins’s tomb that day, nor the next, nor for many days—death met him in another form before he had taken many steps in the quiet enclosure where so much of Wrychester mortality lay sleeping.
 
 ===Chinese===
-布赖斯任由这位图书馆员滔滔不绝地讲解下去，把他要讲的话一股脑儿听完，那神情如同梦中之人听着梦中之语——他脑中真正翻腾着的，是这桩天降好运所带来的狂喜：他自己只怕寻上许多年，也未必能寻到理查德·詹金斯最后的安息之所。待到大教堂的大钟敲响正午时分不久，他便辞别坎帕尼，出了图书馆，径直走到「乐园」，一头扎进那片紫杉与扁柏之间，一心要亲眼瞧一瞧那座詹金斯墓。光是瞧见他置身其间，谁也不会起什么疑心，而他所求的，不过是对那座古墓看上去一眼罢了。
+
+布赖斯任由这位图书馆员滔滔不绝地讲解下去，把他要讲的话一股脑儿听完，那神情如同梦中之人听着梦中之语——他脑中真正翻腾着的，是这桩天降好运所带来的狂喜：他自己只怕寻上许多年，也未必能寻到理查德·詹金斯最后的安息之所。待到大教堂的大钟敲响正午时分不久，他便辞别坎帕尼，出了图书馆，径直走到“乐园”，一头扎进那片紫杉与扁柏之间，一心要亲眼瞧一瞧那座詹金斯墓。光是瞧见他置身其间，谁也不会起什么疑心，而他所求的，不过是对那座古墓看上去一眼罢了。
 
 然而布赖斯那天竟连一眼也没看成理查德·詹金斯的墓——第二天没看成，此后许多天也没看成——在这片多少赖彻斯特亡魂长眠不醒的幽静围地里，他还没走上几步，死亡便换了一种模样迎面撞上了他。
 
@@ -36,7 +40,7 @@ But Bryce was not to give even one look at Richard Jenkins’s tomb that day, no
 From over the topmost branches of the old yew trees a great shaft of noontide sunlight fell full on a patch of the grey walls of the high-roofed nave. At the foot of it, his back comfortably planted against the angle of a projecting buttress, sat a man, evidently fast asleep in the warmth of those powerful rays. His head leaned down and forward over his chest, his hands were folded across his waist, his whole attitude was that of a man who, having eaten and drunken in the open air, has dropped off to sleep. That he had so dropped off while in the very act of smoking was evident from the presence of a short, well-blackened clay pipe which had fallen from his lips and lay in the grass beside him. Near the pipe, spread on a coloured handkerchief, were the remains of his dinner—Bryce’s quick eye noticed fragments of bread, cheese, onions. And close by stood one of those tin bottles in which labouring men carry their drink; its cork, tied to the neck by a piece of string, dangled against the side. A few yards away, a mass of fallen rubbish and a shovel and wheelbarrow showed at what the sleeper had been working when his dinner-hour and time for rest had arrived.
 
 ===Chinese===
-一道宽阔的正午阳光，越过古紫杉树最高处的枝桠倾泻下来，正正落在大屋顶高耸的中殿（nave）那一片灰墙之上。墙脚下，坐着一个人，背脊舒舒服服地抵在一根突出的扶壁的转角处，在那强烈的暖意里显然睡得正酣。他的头低低地、向前垂在胸前，双手交叠放在腰间，整个姿态，分明是一个在露天之下吃饱喝足之后困盹入睡之人的模样。他显然是在抽烟的当口睡过去的——这一点从一支短小、熏得乌黑的陶土烟斗便可看出：那烟斗从他嘴上滑落，此刻正掉在他身边的草丛里。烟斗旁边，摊开在一块花布手帕上的，是他那顿午饭的残局——布赖斯眼尖，一眼便瞥见几块面包、干酪、洋葱的碎块。紧挨着立着一只那种做工下力的汉子随身带酒水用的铁皮壶；壶塞用一根细绳拴在壶颈上，此刻正晃晃荡荡地吊在壶身一侧。几步开外，一堆刨下来的碎料、一把铁铲、一辆手推车，表明这位酣睡者午饭和歇晌的时辰一到，正在干着什么活计。
+一道宽阔的正午阳光，越过古紫杉树最高处的枝桠倾泻下来，正正落在大屋顶高耸的中殿那一片灰墙之上。墙脚下，坐着一个人，背脊舒舒服服地抵在一根突出的扶壁的转角处，在那强烈的暖意里显然睡得正酣。他的头低低地、向前垂在胸前，双手交叠放在腰间，整个姿态，分明是一个在露天之下吃饱喝足之后困盹入睡之人的模样。他显然是在抽烟的当口睡过去的——这一点从一支短小、熏得乌黑的陶土烟斗便可看出：那烟斗从他嘴上滑落，此刻正掉在他身边的草丛里。烟斗旁边，摊开在一块花布手帕上的，是他那顿午饭的残局——布赖斯眼尖，一眼便瞥见几块面包、干酪、洋葱的碎块。紧挨着立着一只那种做工下力的汉子随身带酒水用的铁皮壶；壶塞用一根细绳拴在壶颈上，此刻正晃晃荡荡地吊在壶身一侧。几步开外，一堆刨下来的碎料、一把铁铲、一辆手推车，表明这位酣睡者午饭和歇晌的时辰一到，正在干着什么活计。
 
 ===Original===
 Something unusual, something curiously noticeable—yet he could not exactly tell what—made Bryce go closer to the sleeping man. There was a strange stillness about him—a rigidity which seemed to suggest something more than sleep. And suddenly, with a stifled exclamation, he bent forward and lifted one of the folded hands. It dropped like a leaden weight when Bryce released it, and he pushed back the man’s face and looked searchingly into it. And in that instant he knew that for the second time within a fortnight he had found a dead man in Wrychester Paradise.
@@ -44,7 +48,8 @@ Something unusual, something curiously noticeable—yet he could not exactly tel
 There was no doubt whatever that the man was dead. His hands and body were warm enough—but there was not a flicker of breath; he was as dead as any of the folk who lay six feet beneath the old gravestones around him. And Bryce’s practised touch and eye knew that he was only just dead—and that he had died in his sleep. Everything there pointed unmistakably to what had happened. The man had eaten his frugal dinner, washed it down from his tin bottle, lighted his pipe, leaned back in the warm sunlight, dropped asleep—and died as quietly as a child taken from its play to its slumbers.
 
 ===Chinese===
-有一种异样，一种古怪得令人注目的异样——可他又说不准究竟异样在哪里——驱使布赖斯朝那个睡着的人走近了些。那人身上有一种奇怪的僵滞——一种似乎不只是酣睡的、说不出的死硬。突然，他憋住一声惊呼，俯下身去，托起那人交叠着的一只手。布赖斯一松手，那手便像铅坠一般直直落下；他扳过那人的脸，细细端详。就在这一瞬间他明白了：这是半月之内，他第二次在赖彻斯特的「乐园」里发现一个死人。
+
+有一种异样，一种古怪得令人注目的异样——可他又说不准究竟异样在哪里——驱使布赖斯朝那个睡着的人走近了些。那人身上有一种奇怪的僵滞——一种似乎不只是酣睡的、说不出的死硬。突然，他憋住一声惊呼，俯下身去，托起那人交叠着的一只手。布赖斯一松手，那手便像铅坠一般直直落下；他扳过那人的脸，细细端详。就在这一瞬间他明白了：这是半月之内，他第二次在赖彻斯特的“乐园”里发现一个死人。
 
 这人是断断没有活命的可能了。他的手和身体尚有余温——可一丝气息也无；他和周围那些旧墓碑底下埋着六尺深的人一样，已经死透了。布赖斯凭着那双久经训练的手和眼，断定他刚死不久——而且是睡梦中死去的。眼前的一切都清清楚楚地指向那桩已然发生的事：这人吃完了他那顿粗陋的午饭，就着铁皮壶里的水把饭冲下肚，点上烟斗，往温暖的阳光里一靠，便睡过去——然后悄无声息地死去，安安静静得如同一个被从嬉戏中抱去睡觉的孩子。
 
@@ -132,7 +137,7 @@ Mitchington glanced at the simple matters which Bryce indicated. And suddenly he
 
 “您该不是说——您怀疑他是被人毒死的吧？”他问，“老天爷，要是当真如此——”
 
-“我想，到头来这一点只怕没什么可怀疑的，”布赖斯答道，“不过这事很快便能见分晓。您最好立刻去通知验尸官（the Coroner），米钦顿，他会正式下一条命令，叫科茨医生做一次验尸。还有，”他意味深长地补了一句，“倘若结果不是我所说的那样——中毒！——那我倒要大大地吃惊了。”
+“我想，到头来这一点只怕没什么可怀疑的，”布赖斯答道，“不过这事很快便能见分晓。您最好立刻去通知验尸官，米钦顿，他会正式下一条命令，叫科茨医生做一次验尸。还有，”他意味深长地补了一句，“倘若结果不是我所说的那样——中毒！——那我倒要大大地吃惊了。”
 
 ===Original===
 “If that’s so,” observed Mitchington, with a grim shake of his head, “if that really is so, then I know what I shall think! This!” he went on, pointing to the dead man, “this is—a sort of sequel to the other affair. There’s been something in what the poor chap said—he did know something against somebody, and that somebody’s got to hear of it—and silenced him. But, Lord, doctor, how can it have been done?”
@@ -254,7 +259,7 @@ Mitchington spread out his hands.
 ===Chinese===
 “验尸的事办得怎么样了？”布赖斯问。
 
-“科茨医生和埃弗雷斯特医生（Dr. Everest）今天下午就做，”米钦顿答道，“我一告诉验尸官，他马上就去找他们了。”
+“科茨医生和埃弗里斯特医生（Dr. Everest）今天下午就做，”米钦顿答道，“我一告诉验尸官，他马上就去找他们了。”
 
 “他们多半还得从伦敦请一位专家来，”布赖斯说，“不过，结果没出来之前，您也定不了什么。这些话，您可别对任何人提起。晚些时候我再到您那儿去一趟，听听科茨有没有什么真正拿得准的话。”
 

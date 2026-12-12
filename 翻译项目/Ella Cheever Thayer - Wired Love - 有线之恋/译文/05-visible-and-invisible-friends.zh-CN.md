@@ -1,4 +1,4 @@
-## III Visible and Invisible Friends / 看得见与看不见的朋友
+## III Visible and Invisible Friends / 第三章 看得见与看不见的朋友
 
 ===Original===
 With perhaps one or two less frowns than usual at the destiny that compelled her to forego any morning naps, and be up and stirring at the early hour of six o’clock, Nattie arose next morning, aware of a more than accustomed willingness to go to the office.
@@ -12,9 +12,10 @@ Apparently C had his or her ears on the alert, for immediately came the response
 A form of expression rather familiar for so short an acquaintance, that is, supposing C to be a gentleman. “But then, people talk for the sake of talking, and never say what they mean on the wire,” thought Nattie. Besides, did not the distance in any case annul the familiarity? Therefore, without taking offense, even without comment, she asked:
 
 ===Chinese===
+
 第二天早晨，纳蒂起了床；对于那逼她舍弃一切晨间小睡、清早六点便须起身劳碌的命运，她皱的眉头也许比平日少了一两个，而且自觉怀着一份超出寻常的、想去电报局的情愿。一到局里，她便打开电键，也不呼叫，只为试试那位远方相识会不会留意——
 
-「G. M.（早上好），「C」！」
+「G. M.（早上好），『C』！」
 
 「C」显然竖着耳朵守着呢，因为回答立刻就到——
 
@@ -312,9 +313,10 @@ Nattie smiled and explained, and then turning to Quimby, asked,
 “He proved to be a gentleman.”
 
 ===Chinese===
+
 纳蒂笑着解释了一番，然后转向昆比问——
 
-「还记得我提过「C」，还琢磨过是位先生还是女士吗？」
+「还记得我提过『C』，还琢磨过是位先生还是女士吗？」
 
 「哦，记得！」昆比记得，在椅子上不安地扭动。
 
@@ -350,9 +352,10 @@ Nattie colored a little, and answered hastily:
 “*Pour passer le temps?*”
 
 ===Chinese===
-「我对我的「C」信心十足。」纳蒂笑道。
 
-「爱上一个脏兮兮的隐形人，那可就一点儿罗曼蒂克都没有了，是不是。」阿彻小姐说着，意味深长地耸了耸肩。
+「我对我的『C』信心十足。」纳蒂笑道。
+
+「爱上一个污了的隐形人，那可就一点儿罗曼蒂克都没有了，是不是？」阿彻小姐说着，意味深长地耸了耸肩。
 
 纳蒂微微红了脸，急忙答道——
 
@@ -380,13 +383,14 @@ Quimby twirled his hat uneasily.
 “But﻿—I beg pardon, but he may be a soiled invisible, you know!” he hinted, seemingly determined to keep this possibility uppermost.
 
 ===Chinese===
+
 「他们觉得你该像马车售票员那样，身上拴个打票机。」阿彻小姐大笑着说，又补上一句——
 
-「但愿我会电报，我要同你的「C」聊上一聊。我对他越来越感兴趣了！」
+「但愿我会电报，我要同你的『C』聊上一聊。我对他越来越感兴趣了！」
 
 昆比不安地转着帽子。
 
-「可是——恕我冒昧，他也许是个脏兮兮的隐形人，你知道的！」他暗示道，似乎是铁了心要把这种可能性顶在最前头。
+「可是——恕我冒昧，他也许是个污了的隐形人，你知道的！」他暗示道，似乎是铁了心要把这种可能性顶在最前头。
 
 ===Original===
 Before Nattie could again defend her C a woman, covered with cheap finery, thrust her head into the window.
@@ -598,13 +602,14 @@ As soon as she was at leisure, Miss Archer, with the remark that they had made a
 “Indeed I shall,” she answered, in the genial way peculiar to her. “You have a double attraction here, you know. Can I say goodbye to C?”
 
 ===Chinese===
+
 昆比闻言流露出的满足，似乎超出了场合所能解释的份，纳蒂看在眼里，有些诧异；可几位顾客一齐叫她，个个都急，她忙了好一阵子，无暇细想缘由。
 
 她一得空，阿彻小姐便说她们这次拜访长得不可原谅，起身告辞。
 
 「你们一定还要再来。」纳蒂诚恳地说，心里已把她当作老朋友了。
 
-「我一定来。」她以她特有的亲切答道，「你这儿有一重双重的吸引力呢，你知道的。我能同「C」道个别吗？」
+「我一定来。」她以她特有的亲切答道，「你这儿有一重双重的吸引力呢，你知道的。我能同『C』道个别吗？」
 
 ===Original===
 “I fear not, as the wire is busy,” replied Nattie. “But I will say it for you as soon as possible.”

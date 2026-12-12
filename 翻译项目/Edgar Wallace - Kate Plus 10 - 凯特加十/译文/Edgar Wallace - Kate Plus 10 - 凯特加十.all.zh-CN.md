@@ -8,11 +8,12 @@ Sibble did not reply, knowing by experience that, even as silence was insolence,
 Lord Flanborough was slightly over middle age, thin, bald and dyspeptic. His face was mean and insignificant and if you looked for any resemblance to the somewhat pleasant faces of the Feltons and Flanboroughs of past generations which stared mildly or fiercely, or (as in the case of the first Baron Felton and Flanborough, a poet and contemporary of Lovelace) with gentle melancholy from their massive frames in the long hall, you looked in vain. For George Percy Allington Felton, Earl of Flanborough, Baron Felton and Baron Sedgely of Waybrook, was only remotely related to the illustrious line of Feltons and had inherited the title and the heavily mortgaged estates of his great-uncle by sheer bad luck. This was the uncharitable view of truer Feltons who stood, however, more remotely in the line of succession.
 
 ===Chinese===
+
 弗兰伯勒伯爵按了按书房桌边的电铃，隔了恰好三秒钟，又按了一遍——其实男仆候班的门厅离书房少说也有五十码，而天生能三秒钟冲刺完这段路的侍者，还没有生出来过呢。
 然而那天早晨，勋爵大人威风所慑，男女仆役乃至府里的一切，无不畏服：一等男仆西布尔居然五秒钟就赶完了这段路。
 “喂，我按了铃，你怎么敢不来应？”伯爵厉声呵斥，瞪着那张红脸的仆人。
 西布尔不作声——经验告诉他：沉默固然无礼，开口更是放肆。
-弗兰伯勒勋爵年过半百还多一些，干瘦，秃顶，有胃病。他那张脸刻薄而无关紧要；长廊里那一辈辈费尔顿家与弗兰伯勒家先人的面容——或温和或威严地、或（如第一位费尔顿-弗兰伯勒男爵、诗人洛夫莱斯的同时代人那样）带着温柔的忧郁——从巨大的画框里望着你，你若想在他脸上寻出半点相似，那是白费工夫。因为这位乔治·珀西·阿灵顿·费尔顿——弗兰伯勒伯爵、费尔顿男爵兼韦布鲁克的塞奇利男爵——同显赫的费尔顿世系只有一点远亲关系，全凭十足的坏运气，继承了叔祖的爵位和负债累累的田产。这是血脉更正的费尔顿们刻薄的说法——不过论继承顺位，他们确实排得更远。
+弗兰伯勒勋爵年过半百还多一些，干瘦，秃顶，有胃病。他那张脸寒碜而不起眼；长廊里那一辈辈费尔顿家与弗兰伯勒家先人的面容——或温和或威严地、或（如第一位费尔顿-弗兰伯勒男爵、诗人洛夫莱斯的同时代人那样）带着温柔的忧郁——从巨大的画框里望着你，你若想在他脸上寻出半点相似，那是白费工夫。因为这位乔治·珀西·阿灵顿·费尔顿——弗兰伯勒伯爵、费尔顿男爵兼韦布鲁克的塞奇利男爵——同显赫的费尔顿世系只有一点远亲关系，全凭十足的坏运气，继承了叔祖的爵位和负债累累的田产。这是血脉更正的费尔顿们刻薄的说法——不过论继承顺位，他们确实排得更远。
 
 ===Original===
 Lord Flanborough had been Mr. George Felton of Felton, Heinrich and Somes, a firm which controlled extensive mining properties in various parts of the world, and the one bright spot in his succession to the peerage lay in the fact that he brought some two millions sterling to the task of freeing the estates of their encumbrances.
@@ -162,9 +163,10 @@ Moya laughed softly and saved what might have been a most embarrassing situation
 “Extraordinary,” murmured Lord Flanborough, and added humorously, “and an anarchist, too.”
 
 ===Chinese===
+
 老了一点，俊了一点，果断了一点——但终究是迈克尔，依旧那么风风火火，依旧那么没个正经。
 “他把我出场的好戏搅了，莫亚。”他大笑着说，快步向姑娘走来，“这些年不见，你可好——还是那么漂亮，真可恨。啊，弗兰伯勒勋爵，你保养得不错——上院那次航运法案的演说我拜读了——好演说；是你自己写的吗？”
-莫亚轻轻一笑，把一场极可能难堪的局面圆了过去——勋爵大人正组织一篇堂皇的抗议，抗议对方暗示那篇演出的著作权还有他一份。
+莫亚轻轻一笑，把一场极可能难堪的局面圆了过去——勋爵大人正组织一篇堂皇的抗议，抗议对方暗示那篇演说并非出自他一人手笔。
 “你倒是一点没变，迈克尔。”她说，毫不掩饰地欣赏着他，欣赏里却又隔着一层，“可你到底怎么进了警察队伍？”
 “真是奇了。”弗兰伯勒勋爵喃喃道，又打趣地补一句，“还是个无政府主义者呢。”
 
@@ -245,9 +247,10 @@ He lifted the cloak down very carefully and opened it to show the silk lining an
 Michael did not reply. He turned to the frightened waiting-woman with a kindly smile.
 
 ===Chinese===
+
 “不过，今冬时兴的这种皮斗篷，我要是还懂一点的话，”迈克尔老成地说，“我敢说，这件奢侈玩意儿同这桩失窃案大有干系。说实在的，亲爱的莫亚，”他说，“你这笔糊涂账，今年已经是第三起、第四起了。两起报了警，另一起的主人有本事，不用人帮就把失物找着了。”
 他小心翼翼地把斗篷取下来，翻开亮出绸里子——那串珠链正挂在一枚长长的扁平衣钩上，滴溜溜地晃。姑娘欢呼一声，把珠链从钩子上捋了下来。
-“神了吧？”迈克尔干巴巴地说，“打这种扁钩子问世以来，出这种事的没有三起也有半打了。你一赌气脱斗篷，钩子挂住链子，扯断了，你把斗篷往衣橱里一团——一桩大珠宝疑案就此开了场。”
+“神了吧？”迈克尔干巴巴地说，“打这种扁钩子问世以来，出这种事的何止三起，足有半打了。你一赌气脱斗篷，钩子挂住链子，扯断了，你把斗篷往衣橱里一团——一桩大珠宝疑案就此开了场。”
 “你不知道我多高兴。”姑娘说，“迈克尔，你真神了！”
 迈克尔没答话。他转向吓坏了的贴身女仆，和蔼地一笑。
 
@@ -273,7 +276,8 @@ He left the woman, overwhelmed, and returned with a very ruffled Lord Flanboroug
 “Beastly bad taste,” said Lord Flanborough, “and really, Pretherston, you came here as an officer of the law and not as an old acquaintance and I think that you exceed your duties, if you don’t mind my saying so.”
 
 ===Chinese===
-“所以你瞧，马丁太太，”迈克尔带着他那副温吞吞的神气说——那底下藏着的讥诮，勋爵大人一看就火——“你慷慨的东家为了你的舒坦，是不惜血本、无微不至的。等你到了西汉普顿，马丁太太（但愿你别把免费票的回程联弄丢了），你就可以同贵族老爷太太们平起平坐，在海滨大道上溜达，呼吸那平日专为你上等人制造的臭氧。你可以坐免费的长椅，看人生的游行从你面前走过，一面感念你上等人的慷慨，一面体味你这份好福气——它让你时时刻刻同英国的贵族为伍。礼拜天呢，马丁太太，你还可以上教堂，那儿的座位也有不少是免费的，没准还能同一位尊贵人物共用一本圣歌集——他的社会地位高出你十万八千里，往后是再不会认得你的。到那时，我信托你会以崭新的热忱祈祷，愿上院的各项审议蒙受神启。”
+
+“所以你瞧，马丁太太，”迈克尔带着他那副温吞吞的神气说——那底下藏着的讥诮，勋爵大人一看就火——“你慷慨的东家为了你的舒坦，是不惜血本、无微不至的。等你到了西汉普顿，马丁太太（但愿你别把免费票的回程联弄丢了），你就可以同贵族老爷太太们平起平坐，在海滨大道上溜达，呼吸那平日专为你上等人制造的臭氧。你可以坐免费的长椅，看人生的游行从你面前走过，一面感念你上等人的慷慨，一面体味你这份好福气——它让你时时刻刻同英国的贵族为伍。礼拜天呢，马丁太太，你还可以上教堂，那儿的座位也有不少是免费的，没准还能同一位尊贵人物共用一本圣歌集——他的社会地位高出你十万八千里，往后是再不会认得你的。到那时，我相信你会以崭新的热忱祈祷，愿上院的各项审议蒙受神启。”
 “哦，我一定，先生。”马丁太太说，几乎被他的口才震住了。
 他撇下那位晕头转向的妇人，同火冒三丈的弗兰伯勒勋爵和愤愤然的莫亚回到书房。
 “你这些鬼话，迈克尔。”姑娘怒道，“想挑拨我的仆人反对我，我看这可不厚道。”
@@ -492,7 +496,8 @@ She looked at him straight in the eyes. She had dropped her air of flippancy, he
 “You see, a woman is differently circumstanced to a man. She wants nice things and her attitude toward life, and indeed the whole of her conduct, depends entirely upon the degree of niceness she requires. Men don’t do things for women for nothing. They lend to their men friends all the money in the world and are grateful if they get it back. They expect nothing more than their money and are surprised when they get it. But if I were a typist in a city office and I borrowed £2 from the assistant manager or from the chief bookkeeper or a fiver from one of the partners, why, Mike, I should be booked for supper on Wednesday. Men want more from women than a quid pro quo; they want two quid pro quo. In return for the £2 I borrowed, I should pay interest well outside the range of the multiplication table. Suppose a man lent you £2 and asked you in exchange, not only to repay the money, but to renounce all your dearest principles for the sake of the loan; if he asked you to betray your friends, where you had been loyal to them, and lie, where you had been truthful; break your word where you had been faithful, be a thief where you had been honest? Would you surrender every reticence, every honourable instinct, every precious faith?”
 
 ===Chinese===
-“我要是知道才见鬼了。”他承认道，“当然，一听说那手飞快的打字和意大利歌儿，我就知道是你。听着：我并不打算对你进行规劝，为你好。……
+
+“我要是知道才见鬼了。”他承认道，“当然，一听说那手飞快的打字和意大利歌儿，我就知道是你。听着：我并不打算对你进行规劝，为你好……”
 “免了！”她言简意赅地说。
 “可我常常纳闷，一个受过良好教育的姑娘，一个——就我所知并无相反迹象——的好姑娘，怎么会宁可过骗子的日子，而不肯……”
 “不肯挣一星期两三英镑、从早忙到晚地去挣，”她替他说完，“不肯住在布鲁姆斯伯里顶楼的一间小屋里，每天早晨排队等着轮自己洗澡。不肯被副经理纠缠，为了半克朗的一顿晚饭和一瓶红酒出卖我不朽的灵魂！好笑吧！这种日子我出于职业需要体验过，一点儿也不喜欢，迈克。”
@@ -705,8 +710,9 @@ The owner of Number Seven was described as “Mr. Colling Jacques, Civil Engine
 Number Nine was pointed out to sightseers, with a certain amount of local pride by the guide, as the home of Millet the forger, who had received on one occasion a fifteen years’ sentence, but had been released after serving two years, an act of grace on the part of the authorities which earned for him a certain unpopularity with his peers and was held to be not unconnected with the subsequent arrest of a few of his former associates, the suggestion being that Mr. Millet had turned King’s evidence.
 
 ===Chinese===
+
 5 号的房客是位面目慈祥、乐善好施的先生。朋友和仇家都管他叫“主教”。他的真姓是布朗，卷入过的银行骗局比殖民地里任何人都多，只是定罪记录仅有一条，而且不过是九个月苦役，算是虼蚤咬一口的小意思。
-在当地的行名录上，7 号的业主写作“科林·雅克先生，土木工程师”。警方的官方“名人录”注明他是了不得的枪手，并加括号记录：因荷兰银行倒闭案被捕时，他身上没有搜出武器。还补了一句：他在英格兰虽无前科，却也进过法国监狱的铁窗。
+在当地的行名录上，7 号的业主写作“科林·雅克先生，土木工程师”。警方的官方“名人录”注明他是了不得的枪手，并加括号记录：因荷兰银行劫案被捕时，他身上没有搜出武器。还补了一句：他在英格兰虽无前科，却也进过法国监狱的铁窗。
 导游领着游客参观时，会带几分本地自豪地指给他们看 9 号——伪造犯米利特先生的府上。此人曾一次被判十五年，却只服了两年刑就获释。当局这项恩典，让他在同行里颇不得人心，而且人们认为，他几个老伙伴后来相继落网，与此事不无关系——言下之意是，米利特先生当了污点证人。
 
 ===Original===
@@ -780,11 +786,12 @@ Mr. Millet laughed softly.
 Other eyes had watched Michael, from behind blinds, through unsuspected peepholes, a dozen pairs of eyes had followed him as he took his slow promenade along Crime Street.
 
 ===Chinese===
+
 “我是爱说笑，”迈克尔冷冷地加重语气，“不过这个笑话要酝酿很久才能成型。斯托克马尔兄弟我近来也没见着。”
 “我跟他们素无往来，”米利特先生连忙声明，“我跟外国人少有共同语言。不管我身上有什么罪名，普雷瑟斯顿先生，我是个彻头彻尾的爱国者。我以自己是英国人为荣，外国先生们我看着就不亲热，以后也亲热不起来。”
 “你这颗爱国心给你增光，米利特，”侦探淡淡说着，准备动身，“你要是能爱国到给我透个风、说说眼下在玩哪一出就好了，”他压低嗓音，“这儿的一举一动你全知道，兴许也能给自己捞点好处。”
 “我要是真知道什么，”对方一脸恳切，“立时三刻就告诉您了，普雷瑟斯顿先生。可我如今，可以说是与世隔绝。谁也不来讨教我，我也乐得没人来。我只求别来打扰，让我忘掉过去——”
-“收起你那套小伊娃的煽情戏吧，汤姆大叔。”迈克尔毫不客气地说。
+“收起你那套小伊娃（Little Eva）的煽情戏吧，汤姆大叔（Uncle Tom）。”迈克尔毫不客气地说。
 另一些眼睛一直在注视着迈克尔——从百叶窗后头，从无人察觉的窥孔里，十几双眼睛跟随着他沿犯罪街缓缓踱步。
 
 ===Original===
@@ -796,8 +803,9 @@ He nibbled his white moustache, shook his head and turned away from the window a
 He descended the thickly carpeted stairs to the first floor, which was the living suite. The drawing-room in which he turned was a beautifully furnished apartment, and the girl who had been sitting at the piano, her nimble hands running over the keys, looked up as he entered.
 
 ===Chinese===
+
 韦斯特汉杰上校是个瘦高的灰发男人，站在自家三楼那间大屋子里，双手交叠背后，下巴抵着胸口，追踪着侦探的一举一动。格雷戈里先生英俊利落，立在他肘边，用手掌掩着香烟的火光。
-“我亲爱的上校，”他柔声说，“要是能有机会，在某条漆黑合宜的过道里会一会那位先生，要我付出什么代价都行——那过道还得在哈里森·安斯沃思笔下那种老宅子里，老天有眼，那些宅子偏偏都盖在河上。”
+“我亲爱的上校，”他柔声说，“要是能有机会，在某条漆黑合宜的过道里会一会那位先生，要我付出什么代价都行——那过道还得在哈里森·安斯沃思（Harrison Ainsworth）笔下那种老宅子里，老天有眼，那些宅子偏偏都盖在河上。”
 “迟早有一天会让你如愿。”上校粗声粗气地说，“我不喜欢那家伙。他不是警察里寻常的路数。寻常警察已经够难缠了，这家伙偏偏懂得太多。”
 他咬着白胡须，摇了摇头，在迈克尔与那位伪造犯道别时，从窗前转过身去。
 “到那头盯着他，”他说，“派个小子出去跟他的梢。”
@@ -1002,9 +1010,10 @@ She leant back in the chair with her hands clasped behind her head and looked at
 “You were once a gentleman, uncle,” she said in that direct way of hers and Colonel Westhanger flushed and frowned.
 
 ===Chinese===
+
 “‘让逝去的往事去埋葬死者吧。’”上校引了一句，“新计划进展如何？”
 
-“比你想的先进得多。还有一两条路要铺平，一两个前哨要强攻，几道铁丝网要剪开。”
+“进展得比你想的远得多。还有一两条路要铺平，一两个前哨要强攻，几道铁丝网要剪开。”
 
 “天哪！”上校赞叹道，“你本该去当兵的，凯特。”
 
@@ -1226,6 +1235,7 @@ He deftly unrolled and rolled a Spanish cigarette, licked its edges and fumbled 
 “There is no end to her energy,” he went on; “sometimes I think she is dangerous and then when I come to consider all things it is impossible to say that she can be. After all, hers is only the plan. The responsibility for the bungling is with us﻿—the plan is so perfect that you can hardly pick a hole in it. She works out to the last minute detail the chronology of a coup, she dresses it, rehearses it. She never fails. Yes, it was Rahboulla,” he agreed, “and I was wrong to kick. What was it she called me, a ‘centre forward’ and a ‘dago,’ ” he laughed softly.
 
 ===Chinese===
+
 西班牙人在姑娘空出来的座位上坐下。
 
 “我知道您在想什么。”他点点头，“几年前她还是个乖乖听话的孩子，吸收着我们的行规——今天她已经是说一不二的主宰了。”
@@ -1234,7 +1244,7 @@ He deftly unrolled and rolled a Spanish cigarette, licked its edges and fumbled 
 
 “咱们这位凯特，满脑袋都是头脑。”他赞叹道，“可她的心嘛——呸！”他喷出一口烟，给这个词加重分量。
 
-“她的精力没有个完。”他接着说，“有时我觉得她危险，可等我把方方面面一想，又没法说她能危险到哪儿去。说到底，计划只是她出的。办砸了，板子打在我们身上——那计划完美得你几乎挑不出一根刺。她把一桩大案的日程推演到分秒不差，给它装扮排练。她从不失手。是的，是拉布利亚的错，”他承认，“我发牢骚发得不对。她管我来着——‘中锋’，还有‘西班牙佬’。”他轻轻笑了。
+“她的精力没有个完。”他接着说，“有时我觉得她危险，可等我把方方面面一想，又没法说她能危险到哪儿去。说到底，计划只是她出的。办砸了，板子打在我们身上——那计划完美得你几乎挑不出一根刺。她把一桩大案的日程推演到分秒不差，给它装扮排练。她从不失手。是的，是拉布利亚的错，”他承认，“我发牢骚发得不对。她管我叫什么来着——‘中锋’，还有‘西班牙佬’。”他轻轻笑了。
 
 ===Original===
 “She is very young,” said the Colonel apologetically, “and a little impetuous of speech﻿—she talks too much, I think.”
@@ -1307,10 +1317,11 @@ Reggie Boltover’s face creased alarmingly﻿—he, too, was smiling.
 His conversational powers were not brilliant but his heart was pure. He was not really a wicked young man about town and his chief wickedness lay in his implicit belief that he was. He had met the girl one night by accident. A more daring friend of his, and nearer approaching Reggie’s own ideal of doggishness, had induced him (he protesting feebly) to call at a stage-door where he was meeting a charming friend to take her to supper. The charming friend in the generous large-hearted way of chorus girls had introduced *her* friend, Vera Flemming, a newcomer to the ranks of the chorus, and they had all supped together and Vera had been very charming to Mr. Reggie Boltover and he had asked her to go with him up the river and had serious thoughts, because of her evident refinement, of introducing her to his mother, which shows that Reggie had reached the most dangerous stage of infatuation. There was really nothing wrong about Reggie Boltover and nothing remarkably terrible about this strangely initiated friendship.
 
 ===Chinese===
+
 “原来这就是塞博。”她说，“这地方坏得吓人吧？”
 雷吉·博尔托弗的脸起了吓人的褶子——他自己也在笑。
 “亲爱的弗莱明小姐——亲爱的维拉，”他壮起胆子说，“您说，我会带您去不良场所吗？我问您呢；我会带您去不良场所吗，会吗？”
-他的谈吐说不上高明，心地却纯正。他其实并非当真是城里寻欢作乐的恶少；他最大的恶，在于笃信自己就是。他和这姑娘是一天晚上偶然相识的。他有个朋友胆子大得多，也更接近雷吉自己心摹神追的“浪荡”理想，撺掇着他（他还软塌塌地推让了几句）到一处舞台后门去——那位朋友要在那儿接一位可爱的朋友去吃夜宵。那位可爱的朋友本着歌舞女郎慷慨大方的心肠，介绍了自己的朋友维拉·弗莱明——歌队伍里的新丁——于是四人同吃了一顿夜宵；维拉对雷吉·博尔托弗先生非常亲切，他便约她同去河上游玩，还因为她显然知书达礼，认真考虑把她引见给自己的母亲——可见雷吉已到了痴迷最危险的阶段。雷吉·博尔托弗实在没有半点不轨，这段起因古怪的友谊也没有什么了不得的可怕之处。
+他的谈吐说不上高明，心地却纯正。他其实并非当真是城里寻欢作乐的恶少；他最大的恶，在于笃信自己就是。他和这姑娘是一天晚上偶然相识的。他有个朋友胆子大得多，也更接近雷吉自己心摹神追的“浪荡”理想，撺掇着他（他还软塌塌地推让了几句）到一处舞台后门去——那位朋友要在那儿接一位可爱的朋友去吃夜宵。那位可爱的朋友本着歌舞女郎慷慨大方的心肠，介绍了自己的朋友维拉·弗莱明——歌舞队里的新丁——于是四人同吃了一顿夜宵；维拉对雷吉·博尔托弗先生非常亲切，他便约她同去河上游玩，还因为她显然知书达礼，认真考虑把她引见给自己的母亲——可见雷吉已到了痴迷最危险的阶段。雷吉·博尔托弗实在没有半点不轨，这段起因古怪的友谊也没有什么了不得的可怕之处。
 
 ===Original===
 Chorus girls are merely shopgirls with a taste for caviar and peaches. They are no more sinful than their sisters in the same social strata and the only difference between them is that, whilst they are exposed to similar temptations, the chorus girl has a larger field to pick from and the candidates are much more presentable. A shopgirl accepts the hospitality of a teashop, the chorus-girl goes to the Ritz. Both have one consuming passion, a desire for good food, for which they do not have to pay.
@@ -1430,8 +1441,9 @@ She met the inspector’s eye and smiled, though the smile was forced, for even 
 Michael Pretherston ended off the report with his neat signature, folded it and inserted it into an official envelope which he addressed to his chief. By good fortune he met that brilliant man coming into Scotland House as Michael was going out.
 
 ===Chinese===
+
 > 本月 15 日晚 9 点 40 分，本人在塞博俱乐部。室内宾客满座，其中有雷金纳德·博尔托弗先生和一位自称维拉·弗莱明小姐的姑娘——她实为凯特·韦斯特汉杰。9 点 52 分，一名叫埃米尔·托尔米尼的意大利人，系塞博俱乐部侍者，企图行刺凯特·韦斯特汉杰，未遂被捕。在缴其凶器的搏斗中，他头部受了轻伤，经准许被带往厨房包扎。本人遗憾地陈述：他已逃脱。此人是假释中的罪犯（档案号 P.C.A./C.C.C. 85943），系犯罪街团伙的旧相识，显然是因某种或真或幻的宿怨，企图向该姑娘泄愤报复。
-> 本人未尝试就同伴的底细向博尔托弗先生提出警告。随后本人以了解这宗谋杀未遂案为由，到他在皮卡迪利的公寓拜访，得知他是在一家剧院结识该姑娘的，当时她正扮作歌舞队女孩。她显然为结识他布下了深远的计划，目的何在尚不清楚。他极为富有，日后也许有必要向他提出警告，但目前本人自行担起了暂不此举的责任。
+> 本人未尝试就同伴的底细向博尔托弗先生提出警告。随后本人以了解这宗谋杀未遂案为由，到他在皮卡迪利的公寓拜访，得知他是在一家剧院结识该姑娘的，当时她正扮作歌舞女郎。她显然为结识他布下了深远的计划，目的何在尚不清楚。他极为富有，日后也许有必要向他提出警告，但目前本人自行担起了暂不此举的责任。
 迈克尔·普雷瑟斯顿以他端正的签名结束报告，折好，装进一只公函信封，写上呈交长官的地址。也是凑巧，他出门时正碰见那位杰出人物走进苏格兰场。
 
 ===Original===
@@ -1442,11 +1454,12 @@ T. B. Smith pursed his lips.
 “Kate isn’t the chorus girl type,” said Michael, “if it is big enough for her to be in it, it is quite big enough for me.”
 
 ===Chinese===
+
 “我认为你做得对。”T. B. 听完事情经过后说，“我纳闷她葫芦里卖的什么药？我很想派个人把这案子整个接过去。”
 “让我来吧。”迈克尔急切地说。
 T. B. 史密斯抿起了嘴唇。
-“干这种差事，你这尊神未免太大了，迈克尔，”他说，“说不定到头来不过是歌舞队姑娘的一段寻常韵事。”
-“凯特不是歌舞队姑娘那路人，”迈克尔说，“这案子够她下场，就足够我接手。”
+“干这种差事，你这尊神未免太大了，迈克尔，”他说，“说不定到头来不过是歌舞女郎的一段寻常韵事。”
+“凯特不是歌舞女郎那路人，”迈克尔说，“这案子够她下场，就足够我接手。”
 
 ===Original===
 The chief thought for a moment.
@@ -1456,11 +1469,12 @@ He hesitated again.
 All Latin criminals came under this generic description with T. B.
 
 ===Chinese===
+
 长官想了一会儿。
 “那好吧，”他终于说，“这差事归你了。能单干就尽量单干，我抽不出人手。但要随时跟我联络。这帮人要是动真格的、盯上了你，吹哨子可救不了你。”
 他又迟疑了一下。
 “凯特这家伙真折腾人！”他说，“那个卖冰激凌的，通缉描述你已经发了通稿吧？”
-“在 T. B. 那里，凡是拉丁裔罪犯一概归在这个统称之下。”
+在 T. B. 那里，凡是拉丁裔罪犯一概归在这个统称之下。
 
 ===Original===
 Michael nodded.
@@ -1510,10 +1524,11 @@ Reggie’s theoretical interests were multifarious. He was the nominal head of a
 “Oh, dear no,” replied Mr. Boltover in alarm, as though the very thought that anybody should be discouraged from an interest in his affairs, caused him acute mental unhappiness; “oh, dear no. Certainly not. Not at all.”
 
 ===Chinese===
+
 “一定，”博尔托弗先生热诚地说，“我一定告诉她您问起了。”过了一会儿他又补一句，“等我再见到她的时候。”
 “恕我冒昧，她好像对什么都那么感兴趣。”迈克尔引逗着说。
 “您说得太对了，”雷吉急切地说，“说得千真万确。这话正好形容她。她对什么都感兴趣。”
-“遇到对自己的生意感兴趣的人，真是件乐事。”迈克尔一副天真相地继续说，“别人关心我的行当，我从不介意，您呢？”
+“遇到对自己的生意感兴趣的人，真是件乐事。”迈克尔一脸天真地继续说，“别人关心我的行当，我从不介意，您呢？”
 “哦，那哪里话，”博尔托弗先生惶恐地答道，仿佛光是想到有人被劝阻、不去关心他的事务，就令他痛心不已，“哦，哪里话。当然不。一点儿也不。”
 
 ===Original===
@@ -1537,7 +1552,8 @@ Michael might have said that he too was unaware of the fact, but he knew just th
 Michael had never heard the great joke about the lunatic. What he was anxious to hear were details of Kate’s projected purchase but in this he was foiled. There was precious little of the business man about Mr. Reggie Boltover but one lesson he had learnt, and learnt thoroughly, and that was the art of silence. His revered father was wont to say, “If you never open your mouth, Reggie, nobody will know what an ass you are,” and in business, at any rate, Reggie most religiously lived up to this injunction.
 
 ===Chinese===
-“那就太好了。”对方如释重负地答道，“我刚才说到哪儿了？哦，对她外祖父，对了。我想我也许该把那处产业卖给他。我舍不得出手产业——好几份像样的报价我们都回绝了——纯粹是出于感情，您知道吧？”
+
+“那就太好了。”对方如释重负地答道，“我刚才说到哪儿了？哦，说到她外祖父，对了。我想我也许该把那处产业卖给他。我舍不得出手产业——好几份像样的报价我们都回绝了——纯粹是出于感情，您知道吧？”
 “可这处产业也许并不赚钱。”
 “哦，不，根本不赚，”博尔托弗先生说，“无论如何都不赚。可我们还是不愿出手。当然，关于有人想买下整个厂子的话，我说过一大堆浑话，我还老讲那个疯子的绝妙笑话——哈，哈——其实那不是真的。不，不是真的，哦，不是。”
 那个关于疯子的绝妙笑话，迈克尔从未听过。他急于听到的是凯特那笔拟议中收购的详情，但这一手落了空。雷吉·博尔托弗先生身上商人的气派少得可怜，可有一课他学到了家，那就是沉默的艺术。他那可敬的父亲常说：“雷吉，只要你不开口，就没有人知道你是个蠢驴。”至少在生意场上，雷吉对这条训诫奉行得虔诚无比。
@@ -1824,9 +1840,10 @@ He shrugged his shoulders.
 “In fact you rob the people who have the money,” said Michael. “That isn’t clever.”
 
 ===Chinese===
+
 他耸耸肩。
 “那是我为你下的评语。我也许看错了。”
-“我永远不结婚，”她斩钉截铁地说，“我不是结婚那类人。我在某些方面恨男人。恨到这般地步，以至于把世上他们唯一真正心爱的东西拿走，能给我实实在在的快乐。你知道克劳德·杜瓦尔的传统吧——我是说传说里理想化了的克劳德·杜瓦尔，不是现实中那个顺手牵马的贴身男仆——劫富而不劫贫——嘿，我劫男人，从不劫女人。”
+“我永远不结婚，”她斩钉截铁地说，“我不是结婚那类人。我在某些方面恨男人。恨到这般地步，以至于把世上他们唯一真正心爱的东西拿走，能给我实实在在的快乐。你知道克劳德·杜瓦尔（Claude Duval）的传统吧——我是说传说里理想化了的克劳德·杜瓦尔，不是现实中那个顺手牵马的贴身男仆——劫富而不劫贫——嘿，我劫男人，从不劫女人。”
 “说穿了，你劫的是有钱的人，”迈克尔说，“这算不得聪明。”
 
 ===Original===
@@ -1848,7 +1865,8 @@ She clapped her hands like a child.
 He jumped up and flung out his hand.
 
 ===Chinese===
-“我告诉你，迈克尔·普雷瑟斯顿，”她伸出一根白皙的手指点着他说，“咱们公平较量。我要干一件大事。我要来一桩举世未见的绝妙大窃案。所以我结识别雷吉。所以我甘当殉道者，忍受了弗兰伯勒勋爵社交的乏味。”
+
+“我告诉你，迈克尔·普雷瑟斯顿，”她伸出一根白皙的手指点着他说，“咱们公平较量。我要干一件大事。我要来一桩举世未见的绝妙大窃案。所以我结识了雷吉。所以我甘当殉道者，忍受了弗兰伯勒勋爵社交的乏味。”
 她孩子似的拍起手来。
 “这是件大事，迈克尔，处处是曲折，妙不可言的全是谋略，而我，要借你的鼎力相助来把它办成。”
 他跳起来，猛地伸出手。
@@ -1929,10 +1947,11 @@ She shook herself free of the man and looked wrathfully up at the dim figure.
 For Kate Westhanger had blushed for the first time in her life.
 
 ===Chinese===
+
 “行了，警长。”他说。
 她挣脱那人，怒冲冲地抬头望着楼上模糊的身影。
 “我倒忘了，你的保姆随叫随到，迈克尔。”她讥笑道。
-“晚安，亲爱的。”阳台上的声音说。令她懊恼万分的是，她竟感到一阵全然陌生的异样滋味；她带着女人的机敏，一边气冲冲地沿街疾走，一边就把那滋味诊断了个正着。
+“晚安，亲爱的。”阳台上的声音说。令她懊恼万分的是，她竟感到一阵全然陌生的异样滋味；她带着女人的机敏，气冲冲地沿街疾走，边走边给这滋味下了诊断。
 因为凯特·韦斯特汉杰平生头一回，脸红了。
 
 ## VII The Princess Bacheffski﻿—Beautifully Dressed / 七 衣着华美的巴切夫斯基公主
@@ -1970,13 +1989,14 @@ The remainder of the guests were even less entertaining than Sir Ralph. There we
 (“Has the Duchess borrowed anything, Moya?” said Michael under his breath.
 
 ===Chinese===
+
 于是迈克尔又惊又觉好笑地收到了晚宴请帖，措辞客气至极，害他形成了一个全然错误的印象：以为是哪位客人放了莫亚的鸽子，请他来救场，好卸掉她凑足十三位入席的责任。
 
 结果这顿晚宴比莫亚想象的还要沉闷。
 
 拉尔夫·萨普森爵士自有他逗趣的路数，可他那路数不合莫亚的路数。他是个年方三十、体格壮实的俊俏人物，家财万贯，按她父亲的说法，才干也万贯。虽然没有任何明文约定，但人们——主要是弗兰伯勒勋爵——心里有数：拉尔夫爵士想要的，是比几个董事席位更亲密的、同弗兰伯勒家的关系。
 
-其余的客人比拉尔夫爵士更加乏味。另有三位贵族院成员：老卡特斯托克勋爵，一位政界勋爵，曾在哪届早被遗忘的政府里做过次官；切达侯爵，一位运动勋爵，对布鲁斯·洛育种法自有一套理论；还有邓伯顿勋爵，一位军界勋爵，人很穷，也很坏——除非谣言撒谎。再就是一拨董事，其中有雷金纳德·博尔托弗先生，他认出迈克尔时心虚地一激灵，饭吃得全无心绪，屏息等着迈克尔抖出他的亏心秘密。还有两三位夫人小姐，给迈克尔的印象是被力大无穷的女仆整个浸进了钻石缸；另有一位瘦削、衣著过时、生着鹰钩鼻的太太。
+其余的客人比拉尔夫爵士更加乏味。另有三位贵族院成员：老卡特斯托克勋爵，一位政界勋爵，曾在哪届早被遗忘的政府里做过次官；切达侯爵，一位运动勋爵，对布鲁斯·洛育种法自有一套理论；还有邓伯顿勋爵，一位军界勋爵，人很穷，也很坏——除非谣言撒谎。再就是一拨董事，其中有雷金纳德·博尔托弗先生，他认出迈克尔时心虚地一激灵，饭吃得全无心绪，屏息等着迈克尔抖出他的亏心秘密。还有两三位夫人小姐，给迈克尔的印象是被力大无穷的女仆整个浸进了钻石缸；另有一位瘦削、衣着过时、生着鹰钩鼻的太太。
 
 （“这位公爵夫人借走过什么东西吗，莫亚？”迈克尔压低声音说。
 
@@ -2120,6 +2140,7 @@ Lord Flanborough was the chairman of the Austral-African Steamship Company which
 The night was chilly, a full moon rode serenely in the skies; there was a touch of frost in the air and more than a suspicion of frost on the sidewalk. Sir Ralph Sapson’s car was waiting, but he ordered the chauffeur to drive home, saying that he would prefer to walk. Sir Ralph lived in Park Lane so that he had nearly a mile to cover, but he was in that mood which made light of so unusual an exercise. He reached the door of his imposing residence and his hand was on the bell when he heard his name called. He had noticed as he walked up to his door that a little distance along the road was a big motor car, its head lamps gleaming and a chauffeur busy tinkering with the engine.
 
 ===Chinese===
+
 “我懂人。”拉尔夫爵士承认，“这是我一生唯一倾心的学问，几乎算我的一项恶习。一个人走进我的办公室，他多半还没开口，我就能把他的品性、行当和能耐摸个八九不离十。”
 
 “这是了不起的天赋。”弗兰伯勒勋爵郑重地说。
@@ -2128,7 +2149,7 @@ The night was chilly, a full moon rode serenely in the skies; there was a touch 
 
 弗兰伯勒勋爵是澳非轮船公司的董事长，公司承运开普敦与普利茅斯之间的客货。拉尔夫爵士是伦敦-西汉普顿铁路的董事长，兼西汉普顿船坞改良公司的董事长与大股东。船坞改良的速度远远超过了足以证明其存在合理的航运生意，而这桩说到底只是联姻这桩浪漫大事之副产品的交易便是：澳非航线的轮船应当恬不知耻地抛弃普利茅斯和利物浦，把总部设在西汉普顿——这安排对双方都有好处，因为弗兰伯勒勋爵在西汉普顿船坞也并非没有股份。
 
-夜里寒气袭人，一轮满月安详地行在天上；空气里已见霜意，人行道上的霜更不止一丝了。拉尔夫·萨普森爵士的车正候着，他却吩咐司机自开车回去，说自己想走走。拉尔夫爵士住在公园巷，差不多要走上一英里，可他正处在把这点罕有的运动不放在心上的兴头上。他走到那座气派宅邸的门前，手刚搭上门铃，忽听有人叫他的名字。走向家门时他就留意到，马路那头不远处停着一辆大桥车，车头灯亮着，一个司机正埋头修发动机。
+夜里寒气袭人，一轮满月安详地行在天上；空气里已见霜意，人行道上的霜更不止一丝了。拉尔夫·萨普森爵士的车正候着，他却吩咐司机自开车回去，说自己想走走。拉尔夫爵士住在公园巷，差不多要走上一英里，可他正处在把这点罕有的运动不放在心上的兴头上。他走到那座气派宅邸的门前，手刚搭上门铃，忽听有人叫他的名字。走向家门时他就留意到，马路那头不远处停着一辆大轿车，车头灯亮着，一个司机正埋头修发动机。
 
 ===Original===
 “I am afraid you don’t know me,” said a sweet voice.
@@ -2289,8 +2310,9 @@ Moya had absorbed just as much of life as she thought was necessary to her comfo
 Practical as she was, she had a guilty secret, not only a very dear one, to be hugged tight to her heart, but one which evoked the unusual emotion of profound disapproval in the more ordered compartments of her mind. Moya was a dreamer, a cold-blooded romanticist who had wonderful adventures with wonderful people whenever she walked or rode abroad. In the privacy of her big limousine, she would be absorbed in events of her own creation, wholly monopolised by men and women who bore no likeness to and had no relation with any person in her somewhat extensive list of acquaintances. She would often find herself in situations so absurdly impossible that even the penny novelette reader would have rejected them with the scorn which their crudity deserved. She did not dream of living people, the mere mental suggestion﻿—for the roving mind has a trick of taking charge at times﻿—that any of her visionary heroes had his prototype in flesh and blood ensured the ejection of the offending dream-man and the substitution of another, more wildly improbable but at the same time more unlikely to challenge relationship with anybody in the material world.
 
 ===Chinese===
+
 从来没有一个男人懂得女人，道理很简单：女人这东西，连她的同性都看不懂。倘若不然，倘若她能被自己的姐妹解释明白，那你放心，她的姐妹们准会抢着把她的一切，一五一十地讲给她碰见的头一个男人听。
-莫亚·费尔顿小姐得天独厚，才貌与精明兼而有之。她衣着入时，谈吐得体，仪容出众。她是纽纳姆学院的出品——这所学府十有八九向社会输送这样一种生物：比女人少了点女人味，比巴布多了点书卷气。这种生物满腹经纶，多年来靠一本教科书同生活搏斗。有的能一路撑到底，非常自信，笃信自己从印刷品上采撷来的种种事实，打定主意绝不放弃她那些机械的事实和机器造出来的价值观。有的则被日常接触生活真相带来的人性化影响所感化，长成社会里一个有用而可爱的一员。
+莫亚·费尔顿小姐得天独厚，才貌与精明兼而有之。她衣着入时，谈吐得体，仪容出众。她是纽纳姆学院的出品——这所学府十有八九向社会输送这样一种生物：比女人少了点女人味，比巴布（babu）多了点书卷气。这种生物满腹经纶，多年来靠一本教科书同生活搏斗。有的能一路撑到底，非常自信，笃信自己从印刷品上采撷来的种种事实，打定主意绝不放弃她那些机械的事实和机器造出来的价值观。有的则被日常接触生活真相带来的人性化影响所感化，长成社会里一个有用而可爱的一员。
 莫亚吸收的生活知识，恰够她过舒坦日子。她没学到那门以愉快的牺牲为表现的最高课程，但她是个极讨人喜欢的人，从不空谈生物学意义上的公道，也从不把讲堂里贩来的蹩脚哲学冒充己见四处散播。因此，她还叫人受得了。再者——这一点上她的本能帮了她——她意识到纽纳姆把自己造就得只配做个按时做礼拜的女学究，于是她让自己的教养从言谈举止里自然透出，而不是挂在嘴上宣讲。
 她固然务实，却藏着一桩心虚的秘密——这秘密不仅珍贵，要紧紧搂在心口，而且在她头脑里那些井井有条的格子间里，激起一种罕见的心绪：深切的自我不以为然。莫亚是个梦想家，一个冷血的浪漫派；每逢出门散步或乘车兜风，她总要同些了不起的人物经历些了不起的奇遇。躲在她那辆大轿车的私密天地里，她会沉浸在自己编造的种种情事之中，被一群男女完全霸占——这些人与她那份颇不算小的熟人名单上的任何人都毫无相似、毫无瓜葛。她常常陷入荒唐得无以复加的境地，连读一便士廉价小说的读者都会嗤之以鼻——那份粗劣本该落得这个下场。她从不梦见活人——因为那颗东游西荡的脑子有时会擅自做主——只要心里稍稍起个念头，觉得哪位虚构的英雄在血肉之躯里有原型，那位犯事的梦中人立刻就被逐出去，换上另一个：更加异想天开，同时也更不可能同物质世界里的什么人攀上关系。
 
@@ -2553,10 +2575,11 @@ He turned the gilt-edged leaves until he came to two pages covered with his fine
 “You will get some idea of the work involved in the running of a special train,” he said; “here are the times. There is the driver’s name, the fireman’s name, the assistant fireman’s name, the names of the two guards.”
 
 ===Chinese===
+
 他从口袋里掏出一个笔记本。
 “我给您看看，公主殿下。”他郑重地说。
 他翻着烫金边的纸页，翻到写满娟秀小字的两页。
-“您由此可以看出，开一列专列车要费多少事。”他说，“这儿是时刻。这儿有司机姓名、司炉姓名、副司炉姓名，还有两个乘警的名字。”
+“您由此可以看出，开一趟专列要费多少事。”他说，“这儿是时刻。这儿有司机姓名、司炉姓名、副司炉姓名，还有两个乘警的名字。”
 
 ===Original===
 She looked at the book.
@@ -2837,7 +2860,8 @@ He produced the document.
 “Yes, sir,” said the man and led away the first of his victims which happened to be the docile Mr. Mulberry.
 
 ===Chinese===
-“我猜你带了拘捕令？”韦斯特汉杰上校质问。
+
+“我猜你带了搜查令？”韦斯特汉杰上校质问。
 
 “亲爱的上校！”迈克尔说，“您以为我会连这道小小的手续都免了就来？”
 
@@ -3082,9 +3106,10 @@ Sir Ralph Sapson had never before called at Scotland House or showed the slighte
 “She is neither,” said the other, “she is the wife of Prince Dimitri Bacheffski, who is a large landowner in Poland.”
 
 ===Chinese===
+
 “别犯傻。”迈克尔好心地说，“我待你并不周到，我也不是什么好人。丢了东西吗？”
 “我为两件事来找你。”拉尔夫爵士说——他有先绕开场白的习惯，“两件事全不相干，其中一件自然根本不是警察的事——我不过是讨个朋友的主意。你认识巴切夫斯基公主吗？”
-“我不认识什么‘王后殿下’‘公爵夫人殿下’，也不认识哪路‘女大王’——随便她是哪一位。”
+“我不认识什么‘公主殿下’‘郡主殿下’，也不认识哪路‘贵人大驾’——随便她是哪一位。”
 “她哪样都不是。”对方说，“她是季米特里·巴切夫斯基王子的夫人，王子在波兰是个大地主。”
 
 ===Original===
@@ -3376,7 +3401,8 @@ A few pressmen who had come down from London for the purpose, with certain direc
 “What will be the value of that?” asked one of the interested audience.
 
 ===Chinese===
-拉尔夫爵士和弗兰伯勒勋爵会见了当地要员。午宴上有演说，拉尔夫爵士大出风头，把澳非邮船即将到港比作尤利西斯返航和清教徒前辈登陆。船上发来无线电报，说预计要到晚上九点才能进港，这就解释了庆典为何提前。庆典之所以节制而收敛，则因为这天是星期天。往后澳非航线的班轮从开普敦启航的时间本该调整到星期六进港，只是《宪章女王》号早在弗兰伯勒勋爵和拉尔夫爵士定下新航线首航日期之前就已经起航，来不及改了。
+
+拉尔夫爵士和弗兰伯勒勋爵会见了当地要员。午宴上有演说，拉尔夫爵士大出风头，把澳非邮船即将到港比作尤利西斯返航和清教徒前辈登陆。船上发来无线电报，说预计要到晚上九点才能进港，这就解释了庆典为何提前。庆典之所以节制而收敛，则因为这天是星期天。往后澳非航线的班轮从开普敦启航的时间本该调整到星期六进港，只是“宪章女王”号早在弗兰伯勒勋爵和拉尔夫爵士定下新航线首航日期之前就已经起航，来不及改了。
 几位专程从伦敦赶来的记者，连同若干董事及其夫人，被领着参观了船坞；新列车备受称赞，尤其是那两辆崭新的货车——拉尔夫爵士向精心挑选的几位同僚董事展示了它们的特殊性能。说其中一辆是“装了轮子的保险柜”，是个绝妙的形容。底架特别加固，每辆车由两组转向架承托，专为载运惊人的重量而设计。
 “我相信弗兰伯勒勋爵不会介意我告诉诸位，”拉尔夫爵士对这一小群人说，“今晚这一辆要装二十吨金条。”
 “那得值多少钱？”听众里有人来了兴致。
@@ -3431,10 +3457,11 @@ It is agreed that the three hours between two and five on a Sunday afternoon are
 At three o’clock that afternoon Ralph burst unceremoniously into Lord Flanborough’s private sitting room where his lordship sat dozing.
 
 ===Chinese===
+
 “他们好像还没装完呢，”有位客人说，指着一个正在前脸板上忙着钻孔的工人。
 拉尔夫笑了。
 “他们漏装了一个灯架。是这样，黄金列车我要三盏绿灯排成一线——务必让人家一眼就能认出它、轻易给它信号，这一点非常要紧。不知怎么的，机车出厂时灯架只装好了两个。尤其气人的是，这一点我早就下过明确指示。不过我们总不至于少了盏灯就抓瞎。”他说得妙趣横生。
-世人公认，星期天下午两点到五点这三个钟头，是一个星期一百六十八个小时里最无聊的三段。客人们回伦敦去了，拉尔夫爵士和弗兰伯勒勋爵留在小站旅馆里——拉尔夫已经计划着盖一座更气派的旅馆，以应付增多的客流量——因为已安排好，他们要迎接进港的《宪章女王》号。
+世人公认，星期天下午两点到五点这三个钟头，是一个星期一百六十八个小时里最无聊的三段。客人们回伦敦去了，拉尔夫爵士和弗兰伯勒勋爵留在小站旅馆里——拉尔夫已经计划着盖一座更气派的旅馆，以应付增多的客流量——因为已安排好，他们要迎接进港的“宪章女王”号。
 当天下午三点，拉尔夫不客气地一头闯进弗兰伯勒勋爵的私人起居室，勋爵大人正在里头打盹。
 
 ===Original===
@@ -3669,7 +3696,8 @@ They had eaten a very bad luncheon in Maidstone without noticing the fact. They 
 If the clouds were banking up in the west and an occasional puff of cold wind came to remind them of May’s treachery they, for their part, saw no cloud in their sky, felt no chill winds in their rosy world.
 
 ===Chinese===
-在那个决定命运的星期日下午和傍晚，无论世人心头萦绕着怎样的愁苦，总有两个家伙快活得放肆、快活到了极点——虽然阿方索·布拉克斯顿开的那辆车又旧又颠，虽然每遇一道坡，这一对年轻的冒险家就紧张得大气不敢出，因为那车有个怪癖：眼看坡顶在望，它偏要停住，再不肯往前挪半步。
+
+在那个决定命运的星期日下午和傍晚，无论世人心头萦绕着怎样的愁苦，总有两个人快活得放肆、快活到了极点——虽然阿方索·布拉克斯顿开的那辆车又旧又颠，虽然每遇一道坡，这一对年轻的冒险家就紧张得大气不敢出，因为那车有个怪癖：眼看坡顶在望，它偏要停住，再不肯往前挪半步。
 自从她从他怀里挣脱的那一刻起，两人之间再没有吐露过一个爱字，可他们照样快活。他们的快活是那样圆满，就连汽缸出了毛病、汽化器堵了，都成了无关紧要的小事。
 他们在梅德斯通吃了一顿很糟的午饭，自己却毫无察觉。他们经历了数不清的险情（转向机构失灵，只好在没有工具箱的情况下临时修理），却依旧兴致勃勃。他们被颠过、摇过、震过，可他们得到了补偿。他们看见了肯特拉格岩渐渐隆起的山脊，青白相间，缀满星点野花；他们透过金色的雾霭眺望神秘的峡谷；他们听见了鸟儿的歌唱，尝到了只有热爱青春、热爱青春万物的人才能尝到的欢乐。
 即使乌云正在西边堆积，不时有一阵冷风来提醒他们五月的天说变就变，他们自己却望不见天空有一丝云影，在他们的玫瑰色世界里感不到半点寒风。
@@ -4137,6 +4165,7 @@ Sir Ralph consulted an official.
 “We’ve naphtha flares. Will they do?”
 
 ===Chinese===
+
 “这案子你最好全权接手，迈克，”他说，“拉尔夫爵士肯定会给你一切协助，这我拿得准。”
 
 “能给我调一列救援列车吗？”
@@ -4147,7 +4176,7 @@ Sir Ralph consulted an official.
 
 拉尔夫爵士问了问一名职员。
 
-“我们有石油气照明灯。管用吗？”
+“我们有矿油火炬。管用吗？”
 
 ===Original===
 “They will do,” said Michael; “put a truck in front of the engine and arrange the flares so that they light up the line.”
@@ -4163,7 +4192,8 @@ Michael was interested and with the man for a guide he followed the course of th
 “The wire cannot be cut if it is inside the iron casing,” said Michael.
 
 ===Chinese===
-“管用，”迈克尔说，“在机车前面加挂一节货车，把照明灯布置好，让灯光照亮线路。”
+
+“管用，”迈克尔说，“在机车前面加挂一节货车，把火炬布置好，让灯光照亮线路。”
 
 他在一节敞篷货车里过了整夜，沿线缓缓巡行，搜寻任何能解开谜团的线索。三条隧道他搜得格外仔细，却一无所获，待到破晓时分抵达西汉普顿，他仍旧没能找到半点有用的发现。
 
@@ -4287,9 +4317,10 @@ He found with the assistant commissioner Sir Ralph whose agitation was pathetic.
 “Nothing,” said Michael recovering his gravity. “It was almost worth everything to see your face!”
 
 ===Chinese===
+
 他随副总监见到了拉尔夫爵士，爵士那副心神不宁的样子着实可怜。
 
-“老兄，我这回可栽惨了，”从男爵说道，带着大人物在倒运时刻必然摆出的那副亲热劲儿，“二十四小时之内，我先丢了老婆，又丢了火车。你到底在笑什么？”
+“老兄，我这回可栽惨了，”从男爵说道，带着大人物在倒运时刻必然摆出的那副亲热劲儿，“二十四小时之内，我先丢了未婚妻，又丢了火车。你到底在笑什么？”
 
 “没什么，”迈克尔板起脸来，“可单为看你这副尊容，几乎什么都值了！”
 
@@ -4504,7 +4535,8 @@ It was his boast that he did not know there was such a thing as yesterday.
 “Did she ask you to give her any information about things you are interested in?”
 
 ===Chinese===
-“亲爱的伙计，”他说，“千万别提那位太太的名字。这是个痛处。别提她，亲爱的老伙计，千万别。”
+
+“亲爱的伙计，”他说，“千万别提那位女士的名字。这是个痛处。别提她，亲爱的老伙计，千万别。”
 
 “别傻了。”迈克尔和颜悦色地说，“你得给我数一数她问过你哪些问题。她都聊了些什么？”
 
@@ -4628,7 +4660,8 @@ He halted and debated with himself the question as to whether he should go back.
 Little time was given to him to regret this decision. He had taken three paces when he heard the unmistakable whirr of a lariat. He turned to face the danger, pistol in hand, but too late. The rope settled about his neck, he felt a sharp nerve-racking jar and fell heavily to the ground.
 
 ===Chinese===
-他小心起身，继续赶路，同时锐意提防着他知道必会布置在公路上的哨。他走的这条道是踩出来的熟路。没走多远他就意识到了，想往左往右另觅蹊径，却都没成功。
+
+他小心起身，继续赶路，同时高度提防着他知道必会布置在公路上的哨兵。他走的这条道是踩出来的熟路。没走多远他就意识到了，想往左往右另觅蹊径，却都没成功。
 
 他停下脚步，心里掂量要不要折返。单枪匹马去捉人无异于发疯。即便此刻，他也可能已被发觉；可真要是这样，等他回去搬来救兵，整伙人早跑了，金子多半也跟着跑了。两害相权，他决定冒前面那个险。
 
@@ -4643,7 +4676,8 @@ T. B. Smith walked into his outer office.
 “Any news of Barr?”
 
 ===Chinese===
-T·B·史密斯走进外间办公室。
+
+T. B. 史密斯走进外间办公室。
 “普雷瑟斯顿先生有消息吗？”他问。
 “没有，先生。”回答如此。
 “巴尔有消息吗？”
@@ -4655,8 +4689,9 @@ T. B. clicked his lips impatiently.
 “Detective-sergeant Grey, sir,” was the reply. “You know we traced him as far as Pinham Heights. After that he seems to have been lost sight of.”
 
 ===Chinese===
+
 “没有，先生。”
-T·B·不耐烦地咂了咂嘴。
+T. B. 不耐烦地咂了咂嘴。
 “谁在盯这件事？”
 “侦探警士格雷，先生。”对方答道，“您知道，我们追到平厄姆高地就断了线。打那以后，他似乎失踪了。”
 
@@ -4667,9 +4702,10 @@ T. B. bit his lips.
 “I can understand Mr. Pretherston going,” he said, “but what has happened to Barr?”
 
 ===Chinese===
-“汉普郡、苏塞克斯和萨里郡的警察局长都通知了吗？”T·B·问。
+
+“汉普郡、苏塞克斯和萨里郡的警察局长都通知了吗？”T. B. 问。
 “都通知了，先生。”警官说，“当地警队正在搜查。”
-T·B·咬住了嘴唇。
+T. B. 咬住了嘴唇。
 “普雷瑟斯顿先生出走，我能理解。”他说，“可巴尔出了什么事？”
 
 ===Original===
@@ -4679,9 +4715,10 @@ There were other anxious enquirers. Moya Felton had called that morning. Sir Ral
 “What do I want the gang for?” demanded Sir Ralph wrathfully. “Will the government give me £2,800,000 for them? The gang can go to the devil so far as I am concerned. I want the gold.”
 
 ===Chinese===
+
 他的下属非常识趣，一个解释也不给。
 着急打听的还大有人在。莫亚·费尔顿那天上午来过。拉尔夫爵士两度造访总部——不过他的焦虑是否真与迈克尔·普雷瑟斯顿的安危有关，大可存疑。
-“我想迈克尔会找到那伙人的。”T·B·说，“只是要追回黄金，恐怕就晚了。”
+“我想迈克尔会找到那伙人的。”T. B. 说，“只是要追回黄金，恐怕就晚了。”
 “我要那伙人干什么？”拉尔夫爵士怒气冲冲地质问，“政府会为那伙人赔我 2,800,000 镑吗？依我看，那伙人爱下地狱下地狱去。我要的是金子。”
 
 ===Original===
@@ -4691,9 +4728,10 @@ There were other anxious enquirers. Moya Felton had called that morning. Sir Ral
 “When shall I hear anything?” asked the truculent baronet.
 
 ===Chinese===
-“两样你也许都落空。”T·B·说，“不管怎样，拉尔夫爵士，迈克尔·普雷瑟斯顿正冒着性命危险替你追回财产，你总该觉得欣慰吧。”
+
+“两样你也许都落空。”T. B. 说，“不管怎样，拉尔夫爵士，迈克尔·普雷瑟斯顿正冒着性命危险替你追回财产，你总该觉得欣慰吧。”
 “他干这个不是拿了薪水吗？”拉尔夫爵士质问，“这不就是警察的差事吗？老天！总监，听上去倒像普雷瑟斯顿干了什么了不得的大事！我天天都在冒险。”
-“你要是看得见我的心思，”T·B·史密斯温和地说，“就会明白你正在冒今天最大的一次险。我劝你回家去，先把心气放平了。”
+“你要是看得见我的心思，”T. B. 史密斯温和地说，“就会明白你正在冒今天最大的一次险。我劝你回家去，先把心气放平了。”
 “我什么时候能听到信儿？”气势汹汹的从男爵问。
 
 ===Original===
@@ -4787,9 +4825,10 @@ At that moment help came in the shape of Moya. She nodded coolly to Sir Ralph an
 “If father is responsible he will bear his share,” said the girl, “but it is not by any means certain that he is responsible, is it, papa?”
 
 ===Chinese===
+
 “哪壶不开提哪壶。”那人呻吟道。
 “我不是故意刺你。谁都有难处，只是有人扛得勇敢些，有人差些罢了。就算这些钱全丢了，也毁不了你。你自己知道，你富得流油。”
-“我认损就没完。”拉尔夫爵士死咬着，“你父亲必须出他那一份。”
+“我绝不认这笔损失。”拉尔夫爵士死咬着，“你父亲必须出他那一份。”
 “父亲要是有责任，他会出他那一份。”姑娘说，“可他有没有责任，还远说不上呢，对吧，爸爸？”
 
 ===Original===
@@ -4931,7 +4970,8 @@ Ralph swung round.
 “I will.”
 
 ===Chinese===
-“我不止担一半。”勋爵大人说，“我出二十万镑，把责任全认下来。”
+
+“我不止担一半。”勋爵大人说，“只要你出二十万镑，我就把责任全认下来。”
 拉尔夫霍地转过身。
 “你肯？”他不敢相信。
 “我肯。”
@@ -5049,8 +5089,9 @@ He looked at the Colonel for support, but Colonel Westhanger found it convenient
 “Come, come, be sensible, Kate,” said the Colonel, patting her on the shoulder. “You have been a very good girl and we owe you almost everything we have. I am sure everyone agrees that you have been the brains of our﻿—er﻿—association. The only time when any of us have been caught is when we have gone out on a side line of our own. Now leave well alone.”
 
 ===Chinese===
+
 “我就是这个意思。”她又说了一遍，“衡量成败，不能看挣了多少钱。”
-“俺就是这么看的，”弗朗西斯·斯托克马尔瓮声瓮气地说，“多多少钱，就多多成功，不斯吗？”
+“我就是介么看的，”弗朗西斯·斯托克马尔瓮声瓮气地说，“多多少钱，就多多成功，不斯吗？”
 “坦白告诉你，”格雷戈里先生说，“我是为钱干这一行的，你叔叔也是。我们冒过许多险，有人栽过跟头，也有人，”他意味深长地说，“运气好。运气不坏的话，我还有三十年好活，所以我打算——”
 “安顿下来。”凯特讥诮地替他接上。
 “我打算金盆洗手。”
@@ -5283,9 +5324,10 @@ The girl swung round and looked at Michael. How would he take this offer? She kn
 “It is a lot of money,” repeated the Colonel significantly.
 
 ===Chinese===
+
 “我的私事与你无关。”迈克尔平静地说，“我也绝没打算同你讨论。”
 
-“这票买卖值二百五十万，我们十个人份。帮我们脱身，给你将近二十五万。”
+“这票买卖值二百五十万，我们十个人分。帮我们脱身，给你将近二十五万。”
 
 姑娘霍地转身看向迈克尔。他会怎么接这份厚礼？她深知金钱对男人的魔力，尤其是唾手可得的金钱。她屏息等着，紧张得几乎发痛。
 
@@ -5471,6 +5513,7 @@ She inclined her head.
 They had made her comfortable quarters in what had been once the foreman’s office. She passed through the great sheds slowly and stopped for a moment to look at the powerful engine which stood near the closed doors, a tiny feather of steam at its safety valve, then she went into her room.
 
 ===Chinese===
+
 “这事什么时候——”她找不到话把这句说完。
 
 “普雷瑟斯顿嘛，”格雷戈里说——“哦，眼下还动不了手。我想你也同意，上校。我们必须绝对弄清楚，没人盯他的梢，他手边也没藏着半个伦敦警察厅的人马。明天夜里之前，我什么都不会干。”
@@ -5479,7 +5522,7 @@ They had made her comfortable quarters in what had been once the foreman’s off
 
 “明白了。”她淡淡地说，接着又道，“我想回房去了。”
 
-他们把原先工头的那间办公室收拾成了她舒适的住处。她缓缓穿过大车间，停了片刻，看了看停在关闭的大门外的那台大功率机车——安全阀上飘着一缕细细的蒸汽——然后走进了自己的房间。
+他们把原先工头的那间办公室收拾成了她舒适的住处。她缓缓穿过大车间，停了片刻，看了看停在紧闭大门旁的那台大功率机车——安全阀上飘着一缕细细的蒸汽——然后走进了自己的房间。
 
 ## XVIII The Colonel Was a Gentleman at the Last / 十八 上校终究是个绅士
 ===Original===
@@ -5664,13 +5707,14 @@ This was a contingency which she had overlooked.
 The man chuckled, swung himself into the seat of the second car beside the driver and first one and then the other of the great lorries, moved slowly down the white road. She watched them until the last one had passed the crest of the hill, then she slowly descended the zigzag path.
 
 ===Chinese===
+
 “那就找莫亚·费尔顿小姐——是他的女儿，”她说，“不管怎样，你最好先见她。”
 
 “明白了，小姐。”那人有点肃然起敬，“我认得这位勋爵大人，常在西汉普顿见到他。”
 
 “我看你还是趁早走吧，”凯特说，“免得再接到什么新的吩咐。”
 
-那人呵呵一笑，翻身坐进第二辆车司机旁边的座位，两辆大卡车便一辆接着一辆，沿着白色的公路缓缓开动。她目送它们直到最后一辆翻过坡顶，才慢慢走下那条 Z 字形小径。
+那人呵呵一笑，翻身坐进第二辆车司机旁边的座位，那些大卡车便一辆接着一辆，沿着白色的公路缓缓开动。她目送它们直到最后一辆翻过坡顶，才慢慢走下那条 Z 字形小径。
 
 ===Original===
 She met Gregori in the doorway.
@@ -6112,8 +6156,9 @@ He recalled the uncanny sound which had then excited his curiosity.
 “But I haven’t a criminal mind,” she protested; “it is a game, a sort of highly complicated jigsaw puzzle. Do you ever read detective stories?”
 
 ===Chinese===
+
 “没错。”她点头。
-“火车只开进隧道，没有再往前，随后退到一条侧线上。格雷戈里先生的意大利工人早已候着，把摔落的缓冲器装了回去——其余的你都知道了。缓冲器后面的窟窿和那层绿色的浮垢——我猜是你的主意吧。”
+“火车只开进隧道，没有再往前，随后退到一条侧线上。格雷戈里先生的意大利工人早已候着，把先前撤下的车挡装了回去——其余的你都知道了。车挡后面的窟窿和那层绿色的浮垢——我猜是你的主意吧。”
 “够妙的吧？你看见我做的铁锈没有？”
 “幸好你年纪轻轻就要死了，凯特，”他说，“你天生一副犯罪头脑。”
 “我才没有犯罪头脑，”她抗议道，“这是游戏，一种复杂透顶的拼图。你读侦探小说吗？”
@@ -6140,11 +6185,12 @@ Her thoughts had gone back to the approaching end.
 “It was Gregori’s idea,” she said; “he had the hole filled in today and the buffer taken down. He thought it might be useful to let the engine run on to the main line and block it. That is, if we had word that they were sending a lot of police down to search this part of the country.”
 
 ===Chinese===
+
 她犹豫了。
 “我不知道那是什么，”她摇着头说，“是我在这个世界上遇见一个男人时生出的一种怪感觉。一种让我心头结冰、浑身发抖的感觉。就这么回事，迈克——你说他们会怎么下手？”
 她的思绪又转回了那步步逼近的结局。
 “天知道，”迈克尔说，“我没工夫想这个。我在想别的事。他们为什么让那台机车一直烧着汽？”他问。
-“那是格雷戈里先生的主意，”她说，“他今天叫人把窟窿填平了，把缓冲器也拆了下来。他想，要是得到风声，说他们要派大批警察下来搜这一带，就让机车冲上正线把铁路堵住，兴许派得上用场。”
+“那是格雷戈里先生的主意，”她说，“他今天叫人把窟窿填平了，把车挡也拆了下来。他想，要是得到风声，说他们要派大批警察下来搜这一带，就让机车冲上正线把铁路堵住，兴许派得上用场。”
 
 ===Original===
 “Here they are,” said Michael; “help me to sit up.”
@@ -6217,8 +6263,9 @@ The man slipped a weapon into his hand. They made their way softly back through 
 “Open, in the name of the law,” said Michael.
 
 ===Chinese===
+
 “你带左轮枪了吗？”上司问。
-那人把一支枪塞进他手里。两人轻手轻脚地折回机车仍在冒烟的机棚，穿过办公室的小铁门。屋里空荡荡的，只有桌子底下躺着一具蒙布的身形。屋里还有第二道门。迈克尔试了试，锁着。他听见人声，便敲了敲门。
+那人把一支枪塞进他手里。他们轻手轻脚地折回机车仍在冒烟的机棚，穿过办公室的小铁门。屋里空荡荡的，只有桌子底下躺着一具蒙布的身形。屋里还有第二道门。迈克尔试了试，锁着。他听见人声，便敲了敲门。
 “谁在那儿？”格雷戈里先生问。
 “开门。”迈克尔说。
 “谁在那儿？”格雷戈里先生又厉声喝问。
@@ -6233,11 +6280,12 @@ As his feet crossed the foothold a bullet struck the steel door and ricochetted 
 Michael flew the length of the shed and arrived at the outer gates in time to see the engine disappearing round the edge of the bluff. Barr was at his side and the two men stood helpless, as their enemies gradually receded into the grey dusk.
 
 ===Chinese===
+
 他听见一阵脚步拖沓声和一句咒骂，便端着手枪站在门口等，可门没有开。陡然间，一片死寂。
 “这儿还有别的出口吗？”
 “有一道门通到停机车的那间机棚。”姑娘说。她脸色煞白，浑身发抖……桌子底下那具蒙布的尸身，成了压垮她的最后一根稻草。
 迈克尔冲进机棚，但已经太迟了。
-他刚跨过立足处，一颗子弹就打在铁门上，弹上屋顶。借着油炬昏暗的光，他看见马尔伯里先生和斯托克马尔正把不省人事的加龙医生往机车驾驶室里拖。他连开两枪，坎宁安先生打了个趔趄，还是被拽进了驾驶室。紧接着，机车发出一声震彻整座厂房的巨大“嚓呼！”，朝紧闭的大门开动起来。它在仅有的十几码路上越跑越快，随即轰然撞上大门，门板碎裂，四散横飞。
+他刚跨过门槛，一颗子弹就打在铁门上，弹上屋顶。借着油炬昏暗的光，他看见马尔伯里先生和斯托克马尔正把不省人事的加龙医生往机车驾驶室里拖。他连开两枪，坎宁安先生打了个趔趄，还是被拽进了驾驶室。紧接着，机车发出一声震彻整座厂房的巨大“嚓呼！”，朝紧闭的大门开动起来。它在仅有的十几码路上越跑越快，随即轰然撞上大门，门板碎裂，四散横飞。
 迈克尔一路飞奔穿过机棚，赶到外头大门时，恰好看见机车绕着峭壁边缘消失不见。巴尔已到他身旁，两人束手无策地站着，眼睁睁看着敌人渐渐退入灰蒙蒙的暮色。
 
 ===Original===
@@ -6276,8 +6324,9 @@ He did not know till an hour later that running at full speed the Atlantic had d
 “Kate Westhanger is no more,” said Michael gravely, and he spoke the truth for Kate Pretherston was at that moment on her way to France, where her husband intended joining her just as soon as his resignation was accepted.
 
 ===Chinese===
+
 “机车出事了。”他说。
-直到一小时后他才知道：全速行驶的“大西洋”号一头撞上了一列下行货车，他望见的那片烈焰，是倾覆的“大西洋”号在垂死挣扎中撞破的油罐燃起的大火。
+直到一小时后他才知道：全速行驶的“大西洋”式机车一头撞上了一列下行货车，他望见的那片烈焰，是倾覆的“大西洋”式机车在垂死挣扎中撞破的油罐燃起的大火。
 ---
 “我们连一个人都没认出来，”T. B. 说，“你觉得凯特·韦斯特汉杰跟他们在一块儿吗？”
 “凯特·韦斯特汉杰已经不存在了。”迈克尔正色道。他说的是实话，因为凯特·普雷瑟斯顿此刻正在赴法途中，只等辞呈一获批准，她丈夫就去与她会合。

@@ -7,10 +7,10 @@ In those days Lanyard’s faith in himself was a beautiful thing. He could not h
 Against the peril inherent in this last, however, he was self-warned, esteeming it the most fatal chink in the armour of the lawbreaker, this disposition to underestimate the acumen of the police: far too many promising young adventurers like himself were annually laid by the heels in that snare of their own infatuate weaving. The mouse has every right, if he likes, to despise the cat for a heavy-handed and bloodthirsty beast, lacking wit and imagination, a creature of simple force-majeure; but that mouse will not advisedly swagger in cat-haunted territory; a blow of the paw is, when all’s said and done, a blow of the paw﻿—something to numb the wits of the wiliest mouse.
 
 ===Chinese===
-餐厅总管领着他把整个馆舍上上下下看了一遍（途中 en route 还天真得很，顺带把其余住客连同各人房号的完整名单全供了出来：这些备忘，一副过目不忘的好记性当即照单收录在案），兰亚德便挑了二楼紧挨着罗迪的那间卧室。
+餐厅总管领着他把整个馆舍上上下下看了一遍（途中（*en route*）还天真得很，顺带把其余住客连同各人房号的完整名单全供了出来：这些备忘，一副过目不忘的好记性当即照单收录在案），兰亚德便挑了二楼紧挨着罗迪的那间卧室。
 左右这一抉择的考虑嘛——自然是——占了这位置，他不但能盯住苏格兰场来客的动静，还能顺便查明罗迪是否有意反过来盯他的梢。
 想当年，兰亚德对自身的信心堪称一桩美事。他若非练出一副坚实的自信，外加对法律的密探及其全套伎俩怀有几分有分寸的轻蔑，也不可能顶着独狼的名号逍遥这么久还安然无恙。
-不过对这后一种轻蔑所伏的凶险，他倒有先见之明，深知那是犯法者甲胄上最致命的一处破绽——低估警方的精明：年年都有好些前程似锦的年轻冒险家，跟他一路货，栽进自己痴心织就的罗网里束手就擒。老鼠若有兴致，尽可以鄙夷猫，骂它是只手脚重、心肠狠的畜生，缺智少谋、没一点想头，一味靠 force-majeure（强力压人）吃饭；可这只老鼠断不会煞有介事地跑到猫群出没的地界上大摇大摆；说到底，猫爪子终归是猫爪子——再刁滑的耗子挨上一下，也要懵上半晌。
+不过对这后一种轻蔑所伏的凶险，他倒有先见之明，深知那是犯法者甲胄上最致命的一处破绽——低估警方的精明：年年都有好些前程似锦的年轻冒险家，跟他一路货，栽进自己痴心织就的罗网里束手就擒。老鼠若有兴致，尽可以鄙夷猫，骂它是只手脚重、心肠狠的畜生，缺智少谋、没一点想头，一味靠强力压人（*force-majeure*）吃饭；可这只老鼠断不会煞有介事地跑到猫群出没的地界上大摇大摆；说到底，猫爪子终归是猫爪子——再刁滑的耗子挨上一下，也要懵上半晌。
 
 ===Original===
 Considering Roddy, he believed it to be impossible to gauge the limitations of that essentially British intelligence﻿—something as self-contained as a London flat. One thing only was certain: Roddy didn’t always think in terms of beef and Bass; he was nobody’s facile fool; he could make a shrewd inference as well as strike a shrewd blow.
@@ -57,8 +57,8 @@ Groping his way in the direction of this last sound, Lanyard found the small sid
 No rain, in fact, had fallen within the hour; but still the sky was dense with a sullen rack, and still the sidewalks were inky wet.
 
 ===Chinese===
-「*Cordon*（看门的）！」他扯着嗓子喝道，「*Cordon, s'il vous plait*（劳驾，看门的）！」
-「*Eh*（嗯）？」门房小屋里传出一声惊惶的咕哝，勉强听得见。跟着，走道尽头的门闩咔哒一声大响。
+「开门！」（*Cordon!*）他扯着嗓子喝道，「劳驾，开门！」（*Cordon, s'il vous plaît!*）
+「嗯？」门房小屋里传出一声惊惶的咕哝，勉强听得见。跟着，走道尽头的门闩咔哒一声大响。
 兰亚德循着这最后一声响摸过去，发觉那扇小小的边门已开了条缝。他拉开门，踌躇片刻，抬眼望外，像是在掂量天气；与此同时，他灵巧的手指已用一片薄钢片把闩舌别了回去。
 这一个钟头里其实滴雨未落；天却仍旧堆着一层愠怒的乱云，人行道也仍旧湿得墨黑。
 
@@ -111,7 +111,7 @@ At a distance of some six paces he saw, not Roddy, but a woman, and not a woman 
 ===Chinese===
 兰亚德自己吓了一跳：那绝不是罗迪的声音！
 接着是一阵窒闷而杂乱的脚步声，仿佛有人慌里慌张地抢向房门，又吓得半途站住。
-随后是说话声，说得再匪夷所莫过于此了，那嗓音轻柔而发颤：
+随后是说话声，说得再匪夷所思莫过于此了，那嗓音轻柔而发颤：
 「看在老天的份上！你是谁？想要什么？」
 兰亚德如遭雷击，啪地开了灯。
 六步开外，他看见的不是罗迪，而是一个女人——而且岂止是女人，正是餐厅里遇见过的那位姑娘。

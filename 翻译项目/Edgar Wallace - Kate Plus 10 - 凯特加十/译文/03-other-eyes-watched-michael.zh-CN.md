@@ -52,8 +52,9 @@ The owner of Number Seven was described as “Mr. Colling Jacques, Civil Engine
 Number Nine was pointed out to sightseers, with a certain amount of local pride by the guide, as the home of Millet the forger, who had received on one occasion a fifteen years’ sentence, but had been released after serving two years, an act of grace on the part of the authorities which earned for him a certain unpopularity with his peers and was held to be not unconnected with the subsequent arrest of a few of his former associates, the suggestion being that Mr. Millet had turned King’s evidence.
 
 ===Chinese===
+
 5 号的房客是位面目慈祥、乐善好施的先生。朋友和仇家都管他叫“主教”。他的真姓是布朗，卷入过的银行骗局比殖民地里任何人都多，只是定罪记录仅有一条，而且不过是九个月苦役，算是虼蚤咬一口的小意思。
-在当地的行名录上，7 号的业主写作“科林·雅克先生，土木工程师”。警方的官方“名人录”注明他是了不得的枪手，并加括号记录：因荷兰银行倒闭案被捕时，他身上没有搜出武器。还补了一句：他在英格兰虽无前科，却也进过法国监狱的铁窗。
+在当地的行名录上，7 号的业主写作“科林·雅克先生，土木工程师”。警方的官方“名人录”注明他是了不得的枪手，并加括号记录：因荷兰银行劫案被捕时，他身上没有搜出武器。还补了一句：他在英格兰虽无前科，却也进过法国监狱的铁窗。
 导游领着游客参观时，会带几分本地自豪地指给他们看 9 号——伪造犯米利特先生的府上。此人曾一次被判十五年，却只服了两年刑就获释。当局这项恩典，让他在同行里颇不得人心，而且人们认为，他几个老伙伴后来相继落网，与此事不无关系——言下之意是，米利特先生当了污点证人。
 
 ===Original===
@@ -127,11 +128,12 @@ Mr. Millet laughed softly.
 Other eyes had watched Michael, from behind blinds, through unsuspected peepholes, a dozen pairs of eyes had followed him as he took his slow promenade along Crime Street.
 
 ===Chinese===
+
 “我是爱说笑，”迈克尔冷冷地加重语气，“不过这个笑话要酝酿很久才能成型。斯托克马尔兄弟我近来也没见着。”
 “我跟他们素无往来，”米利特先生连忙声明，“我跟外国人少有共同语言。不管我身上有什么罪名，普雷瑟斯顿先生，我是个彻头彻尾的爱国者。我以自己是英国人为荣，外国先生们我看着就不亲热，以后也亲热不起来。”
 “你这颗爱国心给你增光，米利特，”侦探淡淡说着，准备动身，“你要是能爱国到给我透个风、说说眼下在玩哪一出就好了，”他压低嗓音，“这儿的一举一动你全知道，兴许也能给自己捞点好处。”
 “我要是真知道什么，”对方一脸恳切，“立时三刻就告诉您了，普雷瑟斯顿先生。可我如今，可以说是与世隔绝。谁也不来讨教我，我也乐得没人来。我只求别来打扰，让我忘掉过去——”
-“收起你那套小伊娃的煽情戏吧，汤姆大叔。”迈克尔毫不客气地说。
+“收起你那套小伊娃（Little Eva）的煽情戏吧，汤姆大叔（Uncle Tom）。”迈克尔毫不客气地说。
 另一些眼睛一直在注视着迈克尔——从百叶窗后头，从无人察觉的窥孔里，十几双眼睛跟随着他沿犯罪街缓缓踱步。
 
 ===Original===
@@ -143,8 +145,9 @@ He nibbled his white moustache, shook his head and turned away from the window a
 He descended the thickly carpeted stairs to the first floor, which was the living suite. The drawing-room in which he turned was a beautifully furnished apartment, and the girl who had been sitting at the piano, her nimble hands running over the keys, looked up as he entered.
 
 ===Chinese===
+
 韦斯特汉杰上校是个瘦高的灰发男人，站在自家三楼那间大屋子里，双手交叠背后，下巴抵着胸口，追踪着侦探的一举一动。格雷戈里先生英俊利落，立在他肘边，用手掌掩着香烟的火光。
-“我亲爱的上校，”他柔声说，“要是能有机会，在某条漆黑合宜的过道里会一会那位先生，要我付出什么代价都行——那过道还得在哈里森·安斯沃思笔下那种老宅子里，老天有眼，那些宅子偏偏都盖在河上。”
+“我亲爱的上校，”他柔声说，“要是能有机会，在某条漆黑合宜的过道里会一会那位先生，要我付出什么代价都行——那过道还得在哈里森·安斯沃思（Harrison Ainsworth）笔下那种老宅子里，老天有眼，那些宅子偏偏都盖在河上。”
 “迟早有一天会让你如愿。”上校粗声粗气地说，“我不喜欢那家伙。他不是警察里寻常的路数。寻常警察已经够难缠了，这家伙偏偏懂得太多。”
 他咬着白胡须，摇了摇头，在迈克尔与那位伪造犯道别时，从窗前转过身去。
 “到那头盯着他，”他说，“派个小子出去跟他的梢。”

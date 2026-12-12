@@ -108,7 +108,7 @@ Prenderby’s share in the conversation came to an abrupt end. The Riley began t
 
 另外两人霍地朝前望去。那辆劳斯莱斯陡然提速，远非先前那副体面的安步当车可比。红色的尾灯已然消失在远处。
 
-普伦德比在谈话里的那份差事就此戛然而止。赖利（Riley）欢快地低吼起来，他们以愈来愈疾的速度向前飞窜，直到时速表指到六十英里。
+普伦德比在谈话里的那份差事就此戛然而止。莱利欢快地低吼起来，他们以愈来愈疾的速度向前飞窜，直到时速表指到六十英里。
 
 ===Original===
 “Steady!” said Martin. “Don’t pass them in your excitement. We don’t want them to spot us either.”
@@ -142,11 +142,11 @@ Prenderby swerved and brought the Riley almost to a full stop.
 “A potshot at our front tyre,” he said. “If he’d got us we’d have turned over. Martin, I believe you’re on the right tack. The cove is desperate.”
 
 ===Chinese===
-阿伯肖不再作声，赖利徐徐向前车逼近，直到整辆车正正落入对方的头灯光柱里。劳斯莱斯侧过身去让出道来，好请他们超过去，普伦德比却不受这份礼让。末了，那辆大车放慢了速度，普伦德比依旧无意超越。
+阿伯肖不再作声，莱利徐徐向前车逼近，直到前车正正落入自家头灯的光柱里。劳斯莱斯侧过身去让出道来，好请他们超过去，普伦德比却不受这份礼让。末了，那辆大车放慢了速度，普伦德比依旧无意超越。
 
 劳斯莱斯递出的下一个招呼，来得突兀又骇人。小小的后窗陡然打开，一颗子弹正打在他们前方的路面上。
 
-普伦德比猛打方向盘，把赖利几乎刹成了全停。
+普伦德比猛打方向盘，把莱利几乎刹成了全停。
 
 “冲咱们前胎打的一记冷枪，”他说，“真叫他打中了，咱们早翻车了。马丁，我看你押对宝了。这家伙是铤而走险了。”
 
@@ -188,7 +188,7 @@ The Riley sped on down the winding road through the town, Martin cursing vigorou
 
 那位心平气和的乡下警察趁机查验了一番他们的驾照，这才松口透露：一辆“式样早已过时、车灯极亮”的汽车刚刚穿城而过，取道斯普林菲尔德（Springfield）公路往凯尔维登（Kelvedon）和科尔切斯特（Colchester）方向去了，比他们早到大约三分钟。
 
-赖利沿着蜿蜒的道路飞驰穿城，马丁破口大骂，骂得酣畅淋漓。
+莱利沿着蜿蜒的道路飞驰穿城，马丁破口大骂，骂得酣畅淋漓。
 
 ===Original===
 “Now we’re sunk,” he said. “Missed them sure as Pancake-tide. They’ve only got to nip into a side road and shut off their lamps and we’re done. In fact,” he went on disconsolately, “I don’t know if there’s any point in going on at all now.”
@@ -200,7 +200,7 @@ The Riley sped on down the winding road through the town, Martin cursing vigorou
 “Ay, ay, sir,” said Prenderby cheerfully and trod on the accelerator.
 
 ===Chinese===
-“这下咱们栽了，”他说，“跟煎饼潮一样板上钉钉，人是丢了。他们只消一头扎进岔路，熄了车灯，咱们就全完了。”他垂头丧气地接着说，“说实话，我都不知道这会儿再往前赶还有什么意思。”
+“这下咱们栽了，”他说，“跟煎饼节一样板上钉钉，人是丢了。他们只消一头扎进岔路，熄了车灯，咱们就全完了。”他垂头丧气地接着说，“说实话，我都不知道这会儿再往前赶还有什么意思。”
 
 “只有一层道理，”阿伯肖不动声色地插进来，“倘若他们当真是奔某个确切的去处——我是说，倘若他们要赶在限定时间到达某个地点——那他们多半会一路直走，侥幸只当已经甩掉了咱们。”
 
@@ -258,7 +258,7 @@ It was Michael who spoke. The car ahead had taken a sudden turn to the right, fo
 
 “那更好了。”马丁热情高涨，“不管怎么说，这总算叫咱们摸到了他们的行踪。”
 
-“且慢，”迈克尔说着，调暗车灯，一打方向盘跟了上去，“那不是私家车道。我想起来了。那边什么地方立着一块路牌，写着‘通往伯奇（Birch）’——天知道‘伯奇’是个什么所在。天哪！这条路可开不得快车，孩子们，”他忽然又补了一句，一面驾着赖利拐过一道藏在暗处的直角急弯。
+“且慢，”迈克尔说着，调暗车灯，一打方向盘跟了上去，“那不是私家车道。我想起来了。那边什么地方立着一块路牌，写着‘通往伯奇（Birch）’——天知道‘伯奇’是个什么所在。天哪！这条路可开不得快车，孩子们，”他忽然又补了一句，一面驾着莱利拐过一道藏在暗处的直角急弯。
 
 ===Original===
 The headlights of the car they were following were still just visible several turns ahead. For the next few miles the journey developed into a nightmare. The turns were innumerable.
@@ -338,7 +338,7 @@ Michael brought the Riley up sharply.
 ===Chinese===
 那辆劳斯莱斯终于彻底停了下来，只是头灯的光柱仍漫过草皮倾泻而出。
 
-迈克尔麻利地把赖利刹停在近旁。
+迈克尔麻利地把莱利刹停在近旁。
 
 “接下来呢？”他说。
 

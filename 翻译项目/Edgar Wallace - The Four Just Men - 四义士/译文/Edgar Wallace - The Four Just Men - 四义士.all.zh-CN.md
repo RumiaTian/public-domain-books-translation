@@ -425,7 +425,7 @@ An approving murmur went round the table.
 The premier shrugged his shoulders.
 
 ===Chinese===
-「不，不！」外交大臣一拳砸在桌上，砰然作响。「它必须通过，我意已决。我们这是在对西班牙议会失信，对法国失信，对联盟里每一个国家失信。我许诺过要让这项措施通过——我们就必须办到底，哪怕有一千个『义士』，一千道威胁。」
+「不，不！」外交大臣一拳砸在桌上，砰然作响。「它必须通过，我意已决。我们这是在对西班牙议会（Cortes）失信，对法国失信，对联盟里每一个国家失信。我许诺过要让这项措施通过——我们就必须办到底，哪怕有一千个『义士』，一千道威胁。」
 
 首相耸了耸肩。
 
@@ -625,7 +625,6 @@ Yes, there was something, a square black something, and the crowd of legislators
 
 不错，那里有样东西，一个四四方方的黑色物事，一群立法者齐齐退缩。有那么一刻他们呆立当场——随即便是夺门而逃的疯狂奔涌。
 
----
 ===Original===
 “Was it a hoax?” asked the prime minister anxiously, but the hastily summoned expert from Scotland Yard shook his head.
 
@@ -714,7 +713,6 @@ On the terrace Aldgate East and the oratorical member divided honours.
 
 「唔，反正是一句极其中肯的话。」阿尔德盖特东区承认，「我读了——这个，诸位自然明白，可以说未能领会其要义。总之——」
 
----
 ===Original===
 The three stalls reserved at the Star Music Hall in Oxford Street were occupied one by one. At half-past seven prompt came Manfred, dressed quietly; at eight came Poiccart, a fairly prosperous middle-aged gentleman; at half-past eight came Gonsalez, asking in perfect English for a program. He seated himself between the two others.
 
@@ -789,21 +787,18 @@ Heavy, black-looking posters stared down from blank walls, and filled the breadt
 
 ===Chinese===
 > **鉴于** 8 月 18 日下午 4 时 30 分许，有来历不明之一人或数人，将一枚爆炸装置置入议员吸烟室；
-
-> **又鉴于** 有理由相信，与置放上述装置有关之一人或数人，隶属于自称「四义士」的有组织犯罪团伙；对彼等已在伦敦、巴黎、纽约、新奥尔良、萨特尔（美国）、巴塞罗那、托木斯克、贝尔格莱德、克里斯蒂安尼亚、开普敦及加拉加斯各地，以蓄意谋杀罪名签发逮捕令；
-
+> **又鉴于** 有理由相信，与置放上述装置有关之一人或数人，隶属于自称「四义士」的有组织犯罪团伙；对彼等已在伦敦、巴黎、纽约、新奥尔良、萨特尔（美国；原文 Sattle，疑为西雅图 Seattle 之误）、巴塞罗那、托木斯克、贝尔格莱德、克里斯蒂安尼亚、开普敦及加拉加斯各地，以蓄意谋杀罪名签发逮捕令；
 > **为此**，国王陛下政府愿将上述赏金，付与任何提供情报、致使自称「四义士」且与前述团伙为同一人等之一人或全体落网之人；
-
 > **此外**，该团伙任何成员提供此类情报者，亦获特赦并得赏金，惟其人须未曾犯下列任何谋杀罪行，亦未于案前案后为从犯。
-
 > （签名）里迪·蒙哥马利（Ryday Montgomery）
 
- 国王陛下内政大臣
+ 国王陛下
+
+ 内政大臣
 
  J. B. 卡尔福特（J. B. Calfort）
 
  警察总监
-
 > ［此处继列指控这四人十六宗罪案之清单。］
 > 上帝保佑吾王
 
@@ -919,7 +914,7 @@ But if there was sorrow at Scotland Yard, Fleet Street itself was all a-twitter 
 
 「就在今晚，我还在公园里跟一个人聊过——瞧那派头是个工匠师傅，想必不糊涂。『这四义士的事，您怎么看？』我问。『怪得很呐，』他说，『您说这里头有门道吗？』——」这位倒足胃口的警官下了结论，「公众的想法，尽在于此了。」
 
-苏格兰场若是愁云惨雾，舰队街可正是喜滋滋地闹翻了天。这真是了不起的大新闻：可以通栏双柱地预告、大标题地呐喊、招贴画地叫卖、配上插图、画成图解、再用统计数字照得雪亮的新调。
+苏格兰场若是愁云惨雾，舰队街可正是喜滋滋地闹翻了天。这真是了不起的大新闻：可以通栏双柱地预告、大标题地呐喊、招贴画地叫卖、配上插图、画成图解、再用统计数字照得雪亮的新闻。
 
 ===Original===
 “Is it the Mafia?” asked the *Comet* noisily, and went on to prove that it was.
@@ -1041,7 +1036,6 @@ At Notice time, with a house sparsely filled, Sir Philip rose in his place and g
 
 到了质询时刻，议院里人影稀疏，菲利普爵士起立发言，预告他将于下周星期二——确切说，十日之后——动议《外侨引渡（政治罪）法案》的二读。
 
----
 ===Original===
 That evening Manfred met Gonsalez in North Tower Gardens and remarked on the fairy-like splendour of the Crystal Palace grounds by night.
 
@@ -1177,7 +1171,7 @@ And five days before the second reading of the Aliens Extradition Act, the compa
 “Years ago, when I first came to London,” said Manfred, “I learned the easiest way to conceal one’s identity was to disguise oneself as a public company. There’s a wealth of respectability behind the word ‘limited,’ and the pomp and circumstance of a company directorship diverts suspicion, even as it attracts attention.”
 
 ===Chinese===
-《外侨引渡法案》二读前五天，这家公司已进驻新址，着手筹备开业。
+《外侨引渡（政治罪）法案》二读前五天，这家公司已进驻新址，着手筹备开业。
 
 「多年前我初到伦敦时，」曼弗雷德说，「就悟出遮掩身份最省事的法子，莫过于把自己扮成一家公众公司。『有限』二字背后有的是体面，公司董事的头衔与排场既能招人注目，也就引开了猜疑。」
 
@@ -1557,7 +1551,6 @@ Manfred closed the lid and replaced the box before he replied.
 
 「特里可知道，他自己就是第四义士？」他问；随即缓缓道——「我想他不知道——他不知道倒也好；一千英镑约合三万三千比塞塔，外带一纸特赦——还有赫雷斯的那姑娘。」他若有所思地补了一句。
 
----
 ===Original===
 A brilliant idea came to Smith, the reporter, and he carried it to the chief.
 
@@ -1619,7 +1612,9 @@ The editor laughed.
 “We shall see,” said the super-chief, and went home.
 
 ===Chinese===
-大总编想了一想，随即飞快地问：「*你*怎么看？」
+大总编想了一想，随即飞快地问：
+
+「*你*怎么看？」
 
 主编笑了。
 
@@ -1675,7 +1670,7 @@ Then it was that the editor discovered the letter﻿—the greenish-grey letter 
 > (Signed) The Four Just Men
 
 ===Chinese===
-> **敬启者**（信上写道）：今晚您开灯的一瞬，多半以为自己遭遇了您惯常挂在嘴边的那些「暴行」中的一次。若有搅扰，谨此致歉。您的灯泡被取下，换上一枚「插头」，接通了一小撮镁粉，这便是您方才狼狈的缘故。务请相信：换上一管硝化甘油，叫您亲手充当自己的行刑人，也一样的容易。我们布置这一切，是要向您证明：关于《外侨引渡法案》，我们兑现承诺的决心不可动摇。普天之下没有任何力量能救菲利普·拉蒙爵士免于毁灭。我们恳请您，作为一家大报的掌舵人，把您的分量压上正义的天平，吁请贵国政府撤回一项不义的法案——这保全的不只是贵国收留的众多无辜者的性命，还有一位王国大臣的性命；在我们眼中，他唯一的过错，不过是在一桩不义之业上过分热心。
+> **敬启者**（信上写道）：今晚您开灯的一瞬，多半以为自己遭遇了您惯常挂在嘴边的那些「暴行」中的一次。若有搅扰，谨此致歉。您的灯泡被取下，换上一枚「插头」，接通了一小撮镁粉，这便是您方才狼狈的缘故。务请相信：换上一管硝化甘油，叫您亲手充当自己的行刑人，也一样的容易。我们布置这一切，是要向您证明：关于《外侨引渡（政治罪）法案》，我们兑现承诺的决心不可动摇。普天之下没有任何力量能救菲利普·拉蒙爵士免于毁灭。我们恳请您，作为一家大报的掌舵人，把您的分量压上正义的天平，吁请贵国政府撤回一项不义的法案——这保全的不只是贵国收留的众多无辜者的性命，还有一位王国大臣的性命；在我们眼中，他唯一的过错，不过是在一桩不义之业上过分热心。
 
 > （签名）四义士
 
@@ -1909,7 +1904,6 @@ Welby took a step towards him and scrutinized him *closely*.
 
 「赫雷斯的米格尔·特里（Miguel Thery）。」那人答道。
 
----
 ===Original===
 It was half-past ten when, returning from a concert, the cab that bore Poiccart and Manfred westward passed through Hanover Square and turned off to Oxford Street.
 
@@ -2160,7 +2154,6 @@ The tone of Leon’s question suggested the answer.
 
 「你的汽车用得上了。」曼弗雷德说，三人离开了吧台。
 
----
 ===Original===
 In the editor’s room Thery faced the two journalists.
 
@@ -2414,7 +2407,7 @@ Blood-red placards, hoarse newsboys, overwhelming headlines, and column after co
 ===Chinese===
 次日，血红的招贴、喊哑嗓子的报童、遮天蔽日的大标题、一栏接一栏的铅字，向世人宣告四义士离落网曾有何等之近。火车上的男人们俯身向前，报纸摊在膝头，讲说着假如自己处在《传声筒报》主编的位置会如何处置。人们不再谈战争、饥荒、旱情、车祸、议会和寻常巷陌的凶杀，好把心思集中在眼下这个题目上：四义士会不会履行诺言，明日便取外交大臣性命？再没有别的可谈。这是一桩一个月前就预告了的谋杀，除非天有不测，明天就要付诸实行。无怪乎伦敦各报把大半版面用来议论特里的到来与他的再度落网。
 
-「……实在叫人难以理解，」《电讯报》（*Telegram*）说，「某些与一家耸人听闻的便士同行有关联的记者，既然恶徒已在掌中，何以竟放任其自由离去，任其向一位伟大政治家实施邪恶图谋，而此公之无出其右的……我们之所以说『如果』，是因为不幸，在这个新闻廉价的年代，凡出自好耸动的报纸之至圣所的每一个故事，都不能照它自命的账面价值全盘接受；所以，倘若果如其言，这伙亡命之徒昨夜当真造访了某同行报馆……」
+「……实在叫人难以理解，」《电讯报》（*Telegram*）说，「某些与一家耸人听闻的半便士同行有关联的记者，既然恶徒已在掌中，何以竟放任其自由离去，任其向一位伟大政治家实施邪恶图谋，而此公之无出其右的……我们之所以说『如果』，是因为不幸，在这个新闻廉价的年代，凡出自好耸动的报纸之至圣所的每一个故事，都不能照它自命的账面价值全盘接受；所以，倘若果如其言，这伙亡命之徒昨夜当真造访了某同行报馆……」
 
 ===Original===
 At noonday Scotland Yard circulated broadcast a hastily printed sheet:
@@ -2438,7 +2431,7 @@ From which may be gathered that, acting on the information furnished by the edit
 Sir Philip Ramon, sitting writing in his study at Portland Place, found a difficulty in keeping his mind upon the letter that lay before him. It was a letter addressed to his agent at Branfell, the huge estate over which he, in the years when he was out of office, played squire. Neither wife nor chick nor child had Sir Philip. “… if by any chance these men succeed in carrying out their purpose I have made ample provision not only for yourself but for all who have rendered me faithful service,” he wrote﻿—from which may be gathered the tenor of his letter.
 
 ===Chinese===
-由此可见，凭着主编及其助手凌晨两点提供的情报，直通西班牙的海底电缆忙了个不亦乐乎；马德里的要人们被从床上唤起，档案局格子间里的记录被重新拼合成特里的履历，供一位干劲十足的警察总监参详。
+由此可见，凭着主编及其助手凌晨两点提供的情报，直通西班牙的海底电缆忙了个不亦乐乎；马德里的要人们被从床上唤起，公共事务局格子间里的记录被重新拼合成特里的履历，供一位干劲十足的警察总监参详。
 
 菲利普·拉蒙爵士坐在波特兰街的书房里写信，却难以把心思收在眼前这封上。信是写给他在布兰费尔（Branfell）的地产经纪人的——他赋闲在野的那几年，就在那片广袤的庄园上做乡绅。菲利普爵士无妻无子，也无雏。「……倘若这些人万一得遂其愿，我已备下充裕的安排，不独为你，也为所有忠心侍奉过我的人。」他如此写道——信的基调，由此可知。
 
@@ -2518,7 +2511,7 @@ So the foreign secretary drove off to Downing Street in something remarkably lik
 
 「不想催您，先生，」他说，「可是——」
 
-外交大臣就这样驱车前往唐宁街，那架势分明是一肚皮脾气。他不惯被人催，被人管，被人呼来喝去。看见马车两侧如今已看熟了的自行车手，每隔几码就认出一个站在人行道上赏风景的分明是便衣警察，已经够叫他恼火；待到了唐宁街，发现除他自己的车外一切车辆不得通行，一大群猎奇看客聚着为他的进场欢呼，他生平常一遭尝到了那种滋味——屈辱。
+外交大臣就这样驱车前往唐宁街，那架势分明是一肚皮脾气。他不惯被人催，被人管，被人呼来喝去。看见马车两侧如今已看熟了的自行车手，每隔几码就认出一个站在人行道上赏风景的分明是便衣警察，已经够叫他恼火；待到了唐宁街，发现除他自己的车外一切车辆不得通行，一大群猎奇看客聚着为他的进场欢呼，他生平头一遭尝到了那种滋味——屈辱。
 
 ===Original===
 He found his secretary waiting in his private office with the rough draft of the speech that was to introduce the second reading of the Extradition Bill.
@@ -2576,7 +2569,6 @@ Sir Philip frowned. “They will keep their promise,” he said shortly, for the
 
 菲利普爵士皱眉。「他们会履行诺言的。」他简短地说——秘书这一声「不然呢」，往他心里送进一股寒意，他自己也说不清来路。
 
----
 ===Original===
 In the top room in the workshop at Carnaby Street, Thery, subdued, sullen, fearful, sat facing the three.
 
@@ -2751,7 +2743,6 @@ Thery shook his head.
 
 「但愿上帝保佑我们成功。」曼弗雷德又庄重地补了一句，特里直勾勾盯着这个怪人，全然呆了。
 
----
 ===Original===
 Superintendent Falmouth reported to the commissioner that afternoon that all arrangements were now complete for the protection of the threatened minister.
 
@@ -3137,7 +3128,7 @@ The detective’s face was evidence of his relief.
 ===Chinese===
 「哦！」
 
-「是，先生，总监收到美国来的一封长电。自从那两桩命案之后，平克顿（Pinkerton）手下的一名探员一直在收集材料。多年来他把弄到手的零星证据一点点拼起来，这就是他发来的电文。」侦探从口袋里抽出一张纸，摊在桌上，念道：
+「是，先生，总监收到美国来的一封长电。自从那两桩命案之后，平克顿侦探社（Pinkerton）手下的一名探员一直在收集材料。多年来他把弄到手的零星证据一点点拼起来，这就是他发来的电文。」侦探从口袋里抽出一张纸，摊在桌上，念道：
 
 ===Original===
 > Warn Ramon that the Four do not go outside their promise. If they have threatened to kill in a certain manner at a certain time they will be punctual. We have proof of this characteristic. After Anderson’s death small memorandum book was discovered outside window of room evidently dropped. Book was empty save for three pages, which were filled with neatly written memoranda headed “Six methods of execution.” It was initialed C. (third letter in alphabet). Warn Ramon against following: drinking coffee in any form, opening letters or parcels, using soap that has not been manufactured under eye of trustworthy agent, sitting in any room other than that occupied day and night by police officer. Examine his bedroom; see if there is any method by which heavy gases can be introduced. We are sending two men by *Lucania* to watch.
@@ -3554,7 +3545,7 @@ The final warning was brief and to the point:
 > (Signed) Four Just Men
 
 ===Chinese===
-> 关于《外侨引渡法案》，限你到明晚重新考虑你的立场。若下午六时各家晚报尚无你撤回此案的公告，我等别无他途，唯有践诺。你将于晚八时死去。兹附上警方为你明日安全所作秘密部署简表一份，供你参详。别矣。
+> 关于《外侨引渡（政治罪）法案》，限你到明晚重新考虑你的立场。若下午六时各家晚报尚无你撤回此案的公告，我等别无他途，唯有践诺。你将于晚八时死去。兹附上警方为你明日安全所作秘密部署简表一份，供你参详。别矣。
 
 > （签名）四义士
 
@@ -3596,7 +3587,6 @@ Falmouth shut his teeth.
 
 「要么您活着出来，要么，老天在上，他们得杀两个。」他说，眼里闪着一点光，替他的决心说话。
 
----
 ===Original===
 The news that yet another letter had reached the great statesman was on the streets at ten o’clock that night. It circulated through the clubs and theatres, and between the acts grave-faced men stood in the vestibules discussing Ramon’s danger. The House of Commons was seething with excitement. In the hope that the minister would come down, a strong House had gathered, but the members were disappointed, for it was evident soon after the dinner recess that Sir Philip had no intention of showing himself that night.
 
@@ -3973,7 +3963,7 @@ They turned the leaf. This was filled with figures.
 > “Will not leave D.S., except to Hs. Will drive to Hs in M.C. (4 dummy brghms first), 8:30. At 2 600 p arve traf divtd Embank, 80 spls inside D.S. One each rm, three each cor, six basemt, six rf. All drs wide opn allow each off see another, all spls will carry revr. Nobody except F. and H. to approach R. In Hse strange gal filled with pl, all press vouched for. 200 spl in cor. If nec battalion guards at disposal.”
 
 ===Chinese===
-> 「不离 D.S.，唯赴 Hs.。乘 M.C. 赴 Hs.（先发 4 辆伪 bhms），8:30。2 时 600 警抵，车辆分流河滨大道，D.S. 内 80 spls。每室一人，每角三人，地下室六人，屋顶六人。诸门大开，使各警互见；众警携左轮。除 F. 与 H. 外任何人不得近 R.。议院异廊满员，报人皆具保。走廊 200 警。必要时可调营卫。」
+> 「不离 D.S.，唯赴 Hs.。乘 M.C. 赴 Hs.（先发 4 辆伪马车），8:30。2 时 600 警抵，车辆分流河滨大道，D.S. 内 80 特警。每室一人，每角三人，地下室六人，屋顶六人。诸门大开，使各警互见；众警携左轮。除 F. 与 H. 外任何人不得近 R.。议院异廊满员，报人皆具保。走廊 200 警。必要时可调营卫。」
 
 ===Original===
 The policemen read this over slowly.
@@ -4326,6 +4316,8 @@ At last the pickpocket reached the point.
 
 「这是几点的事？」
 
+「十点半——兴许是十一点。」
+
 ===Original===
 “And you did not see their faces?”
 
@@ -4376,7 +4368,6 @@ Billy took the card.
 
 「随时要找我，这儿总有人知道我在哪儿。晚安。」比利上了街，脑子一团旋，坎肩口袋里揣着一张写在名片上的逮捕令。
 
----
 ===Original===
 The morning that was to witness great events broke bright and clear over London. Manfred, who, contrary to his usual custom, had spent the night at the workshop in Carnaby Street, watched the dawn from the flat roof of the building.
 
@@ -4519,7 +4510,7 @@ Then Poiccart spoke.
 
 「他客气极了；掏出一盒火柴，请我自取。
 
-「我抽出一根，划着，点雪茄，火柴举得恰好叫他看清我的脸。」」
+「我抽出一根，划着，点雪茄，火柴举得恰好叫他看清我的脸。」
 
 「这一手高明。」曼弗雷德正色道。
 
@@ -4571,7 +4562,7 @@ Poiccart stopped to laugh﻿—his laugh ended in a sleepy yawn.
 
 「好一个整天的活计。」曼弗雷德笑道。
 
-「正是。」波伊卡特正色应道，「可还有下文。我们分子手，我往西去，对我们的安全十分放心。我朝科文特加登市场走，因为那是伦敦少数几个地方，凌晨四点钟有人影也不惹疑。
+「正是。」波伊卡特正色应道，「可还有下文。我们分了手，我往西去，对我们的安全十分放心。我朝科文特加登市场走，因为那是伦敦少数几个地方，凌晨四点钟有人影也不惹疑。
 
 ===Original===
 “I had strolled through the market, idly watching the busy scene, when, for some cause that I cannot explain, I turned suddenly on my heel and came face to face with Marks! He grinned sheepishly, and recognized me with a nod of his head.
@@ -4659,7 +4650,6 @@ Leon saw the down-turned thumb, and left the room.
 
 莱昂看见那根朝下的拇指，便离了房间。
 
----
 ===Original===
 Billy Marks was in a quandary. By the most innocent device in the world his prey had managed to slip through his fingers. When Poiccart, stopping at the polished doors of the best hotel in London, whither they had strolled, casually remarked that he would not be a moment and disappeared into the hotel, Billy was nonplussed. This was a contingency for which he was not prepared. He had followed the suspect from Blackfriars; he was almost sure that this was the man he had robbed. He might, had he wished, have called upon the first constable he met to take the man into custody; but the suspicion of the thief, the fear that he might be asked to share the reward with the man who assisted him, restrained him. And besides, it might not be the man at all, argued Billy, and yet﻿—
 
@@ -4720,6 +4710,8 @@ The porter took the card and scrutinized it.
 
 门房接过名片，端详起来。
 
+「有何贵干？」他的口气文明了些。他本想添一声「先生」，不知怎么卡在了喉咙里。这人要真是个侦探，他心里辩道，那化装得可真到家。
+
 ===Original===
 “I want that gentleman that came in before me,” said Billy.
 
@@ -4732,13 +4724,15 @@ The porter scratched his head.
 “Half a dozen,” replied the porter.
 
 ===Chinese===
-「有何贵干？」他的口气文明了些。他本想添一声「先生」，不知怎么卡在了喉咙里。这人要真是个侦探，他心里辩道，那化装得可真到家。
-
 「我要找先进去的那位先生。」比利说。
 
 门房挠了挠头。
 
 「他住几号房？」他问。
+
+「几号房不关你的事。」比利语速飞快。「这饭店有没有后路——有没有人能溜出去的道？我是说，除了正门之外？」
+
+「半打不止。」门房答道。
 
 ===Original===
 Billy groaned.
@@ -4748,15 +4742,11 @@ Billy groaned.
 One of the tradesmen’s entrances was from a small back street; and here it was that a street scavenger gave the information that Marks had feared. Five minutes before a man answering to the description had walked out, turned towards the Strand and, picking up a cab in the sight of the street cleaner, had driven off.
 
 ===Chinese===
-「几号房不关你的事。」比利语速飞快。「这饭店有没有后路——有没有人能溜出去的道？我是说，除了正门之外？」
-
-「半打不止。」门房答道。
-
 比利呻吟了一声。
 
 「带我上其中一处，成不成？」他问。门房便头前带路。
 
-一道送货员工门开在小后街上；正是在这里，一个扫街的道出了马克斯最怕听的消息。五分钟前，有个与描述相符的人步行出去，拐向河滨街，当着扫街人的面拦了辆马车，坐车走了。
+一道送货员工门开在小后街上；正是在这里，一个扫街的道出了马克斯最怕听的消息。五分钟前，有个与描述相符的人步行出去，拐向斯特兰德（Strand），当着扫街人的面拦了辆马车，坐车走了。
 
 ===Original===
 Baffled, and with the added bitterness that had he played boldly he might have secured at any rate a share of a thousand pounds, Billy walked slowly to the Embankment, cursing the folly that had induced him to throw away the fortune that was in his hands. With hands thrust deep into his pockets, he tramped the weary length of the Embankment, going over again and again the incidents of the night and each time muttering a lurid condemnation of his error. It must have been an hour after he had lost Poiccart, that it occurred to him all was not lost. He had the man’s description, he had looked at his face, he knew him feature by feature. That was something, at any rate. Nay, it occurred to him that if the man was arrested through his description he would still be entitled to the reward﻿—or a part of it. He dared not see Falmouth and tell him that he had been in company with the man all night without effecting his arrest. Falmouth would never believe him, and, indeed, it was curious that he should have met him.
@@ -4792,6 +4782,8 @@ He turned from the contemplation of the unpleasant possibilities to meet a man w
 
 「见过法尔茅斯先生吗？」
 
+「昨儿夜里之后没见过。」马克斯愕然答道。
+
 ===Original===
 “Then you are to come at once to him.”
 
@@ -4804,8 +4796,6 @@ Billy’s heart sank.
 “Do I get any of the reward?” he demanded, “that is if I recognize ’im?”
 
 ===Chinese===
-「昨儿夜里之后没见过。」马克斯愕然答道。
-
 「那请你立刻去见他。」
 
 「他在哪儿？」
@@ -4813,6 +4803,8 @@ Billy’s heart sank.
 「肯辛顿警察局——抓了个人，他要你去认一认。」
 
 比利的心沉了下去。
+
+「赏金有我的份吗？」他追问，「我是说，要是我认出他来？」
 
 ===Original===
 The other nodded and Billy’s hopes rose.
@@ -4824,13 +4816,13 @@ He turned and crossed the road toward Charing Cross, and Billy followed at a dis
 He found the stranger pacing the platform and gave no sign of recognition. A train pulled into the station, and Marks followed his conductor through a crowd of workmen the train had discharged. He entered an empty first-class carriage, and Marks, obeying instructions, took possession of the adjoining compartment, and found himself the solitary occupant.
 
 ===Chinese===
-「赏金有我的份吗？」他追问，「我是说，要是我认出他来？」
-
 对方点头，比利的希望抬了头。
 
 「你得跟在我后面。」来人说；「法尔茅斯先生不愿让人看见我们同路。买一张去肯辛顿的头等票，坐我隔壁那节车厢——走吧。」
 
 他转身穿过马路朝查令十字去，比利隔着一段距离跟上。
+
+他见那陌生人正在月台上来回踱步，便装作素不相识。一列火车进站停稳，马克斯穿过车上下来的工人人群，跟在引路人身后。对方走进一节空着的头等车厢，马克斯依言进了隔壁包厢，里头只有他孤身一人。
 
 ===Original===
 Between Charing Cross and Westminster Marks had time to review his position. Between the last station and St. James’s Park, he invented his excuses to the detective; between the Park and Victoria he had completed his justification for a share of the reward. Then as the train moved into the tunnel for its five minutes’ run to Sloane Square, Billy noticed a draught, and turned his head to see the stranger standing on the footboard of the swaying carriage, holding the half-opened door.
@@ -5227,7 +5219,6 @@ Falmouth looked at his watch.
 
 「四十分钟。」他的话简短到吝啬。
 
----
 ===Original===
 In the dark stood the Four Men.
 
@@ -5302,7 +5293,6 @@ Manfred was at Thery’s side fumbling at his shirt.
 
 「且看，且看。」曼弗雷德说，手指仍搭在倒地之人的心口。
 
----
 ===Original===
 That forty minutes was the longest that Falmouth ever remembered spending. He had tried to pass it pleasantly by recounting some of the famous criminal cases in which he had played a leading role. But he found his tongue wandering after his mind. He grew incoherent, almost hysterical. The word had been passed round that there was to be no talking in tones above a whisper, and absolute silence reigned, save an occasional sibilant murmur as a necessary question was asked or answered.
 
@@ -5544,6 +5534,8 @@ That is a rose?﻿—Yes.
 
 侦探举起一枝枯萎的玫瑰花蕾，一阵寒栗掠过全庭。
 
+那是一枝玫瑰？——是的。
+
 ===Original===
 The coroner consulted the commissioner’s written report.
 
@@ -5558,8 +5550,6 @@ Do you know the result of that analysis?﻿—So far as I know, it has revealed 
 Did the analysis include leaves from the rose you have in your possession?﻿—Yes.
 
 ===Chinese===
-那是一枝玫瑰？——是的。
-
 验尸官翻看总监的书面报告。
 
 那只手您注意到异常了吗？——注意到了；花待过的地方，有一块圆形黑渍。（法庭哗然。）
@@ -5632,6 +5622,8 @@ Was a rose found in his hand also?﻿—No.
 
 一阵战栗传过满庭听众。
 
+他手里也发现玫瑰了吗？——没有。
+
 ===Original===
 By the foreman: Was there any indication as to how Thery came to be where he was found?﻿—None.
 
@@ -5642,13 +5634,13 @@ Sir Francis Katling was the next witness.
 He was sworn and was accorded permission to give his evidence from the solicitors’ table, on which he had spread the voluminous notes of his observations. For half an hour he devoted himself to a purely technical record of his examinations. There were three possible causes of death. It might have been natural: the man’s weak heart was sufficient to cause such; it might have been by asphyxiation; it might have been the result of a blow that by some extraordinary means left no contusion.
 
 ===Chinese===
-他手里也发现玫瑰了吗？——没有。
-
 团长问：特里何以出现在被发现的地方，有线索吗？——没有。
 
 证人补充说，此人身上未发现任何纸张或文件。
 
 下一位证人是弗朗西斯·卡特林爵士。
+
+他宣誓后，获准在律师席上作证——那里摊开了他厚厚一摞观察记录。足足半个钟头，他讲的纯粹是检验的技术性陈述。死因有三种可能：可能是自然死亡，死者衰弱的心脏足以致此；可能是窒息；也可能是一击毙命，而这一击以某种非凡的手段未留瘀伤。
 
 ===Original===
 There were no traces of poison?﻿—None.
@@ -5664,8 +5656,6 @@ Have you formed any theories regarding it?﻿—Yes; it seems to me as if it wer
 Carbolic acid, for instance?﻿—Yes; but there was no indication of any of the acids of commerce.
 
 ===Chinese===
-他宣誓后，获准在律师席上作证——那里摊开了他厚厚一摞观察记录。足足半个钟头，他讲的纯粹是检验的技术性陈述。死因有三种可能：可能是自然死亡，死者衰弱的心脏足以致此；可能是窒息；也可能是一击毙命，而这一击以某种非凡的手段未留瘀伤。
-
 没有中毒痕迹？——没有。
 
 前一位证人的证词您听了？——听了。
@@ -5898,7 +5888,6 @@ Was the stain found on Sir Philip’s hand, and on the hand of the man Thery, fo
 
 菲利普爵士手上、特里手上发现的那种渍痕，马克斯身上也有吗？——没有。
 
----
 ===Original===
 It was as the court was dispersing, and little groups of men stood discussing the most extraordinary verdict ever given by a coroner’s jury, “Death from some unknown cause, and wilful murder against some person or persons unknown,” that the coroner himself met on the threshold of the court a familiar face.
 
@@ -6094,6 +6083,8 @@ Falmouth thought. A number of Sir Philip’s private keys were deposited at Scot
 
 「宅子呢？」
 
+「空着——空得干干净净。」
+
 ===Original===
 “Was there any evidence on your return that any person had effected an entrance?”
 
@@ -6106,8 +6097,6 @@ The butler shook his head emphatically.
 “None; in the course of my daily duty I make a very careful inspection of the paintwork, and I should have noticed any marks of the kind.”
 
 ===Chinese===
-「空着——空得干干净净。」
-
 「你们回来时，可有什么人闯入过的迹象？」
 
 「没有，先生；要撬这宅子，几乎不可能。装有连通警察局的警铃线，窗子也都是自动上锁的。」
@@ -6115,6 +6104,8 @@ The butler shook his head emphatically.
 「门窗上没有一点痕迹，让你疑心有人试过闯入？」
 
 管家把头摇得极肯定。
+
+「没有；每日例行差事中，我对漆面都细细验看，这类痕迹若有，我断不会看漏。」
 
 ===Original===
 In half an hour the footman, accompanied by a detective, returned, and Falmouth took from the plain-clothed officer a small bunch of keys.
@@ -6126,13 +6117,13 @@ He indicated the study, a massive oaken door, fitted with a microscopic lock.
 Very carefully Falmouth made his selection of keys. Twice he tried unsuccessfully, but at the third attempt the lock turned with a click, and the door opened noiselessly.
 
 ===Chinese===
-「没有；每日例行差事中，我对漆面都细细验看，这类痕迹若有，我断不会看漏。」
-
 半小时后，男仆带着一名侦探回来了；法尔茅斯从便衣警官手里接过一小串钥匙。
 
 管家领路上二楼。
 
 他指了指书房：一扇厚实的橡木门，装着一把细如毫发的锁。
+
+法尔茅斯细细挑钥匙。头两回都不对，第三回，锁咔哒一转，门无声地开了。
 
 ===Original===
 He stood for a moment at the entrance, for the room was in darkness.
@@ -6144,13 +6135,13 @@ He stood for a moment at the entrance, for the room was in darkness.
 In a few minutes the room was flooded with light.
 
 ===Chinese===
-法尔茅斯细细挑钥匙。头两回都不对，第三回，锁咔哒一转，门无声地开了。
-
 他在门口站了片刻——屋里一片黑。
 
 「忘了说，」珀克斯道，「百叶窗都关着——要我打开吗？」
 
 「有劳。」侦探说。
+
+几分钟后，满屋大亮。
 
 ===Original===
 It was a plainly furnished apartment, rather similar in appearance to that in which the Foreign Secretary met his end. It smelt mustily of old leather, and the walls of the room were covered with bookshelves. In the centre stood a big mahogany writing-table, with bundles of papers neatly arranged.
@@ -6160,11 +6151,11 @@ Falmouth took a rapid and careful survey of this desk. It was thick with accumul
 “No bells,” said Falmouth.
 
 ===Chinese===
-几分钟后，满屋大亮。
-
 这是一间陈设朴素的屋子，模样与外交大臣殒命的那间颇为相像。屋里有旧皮革的霉味，四壁排满书架。正中立着一张大写字台，一捆捆文件码放齐整。
 
 法尔茅斯把这写字台飞快而仔细地打量了一遍。台面积尘厚厚的。一端，空椅伸手可及之处，立着一台寻常的桌式电话。
+
+「没有铃。」法尔茅斯说。
 
 ===Original===
 “No,” replied the butler. “Sir Philip disliked bells﻿—there is a ‘buzzer.’ ”
@@ -6174,11 +6165,11 @@ Falmouth remembered.
 “Of course,” he said quickly. “I remember﻿—hullo!”
 
 ===Chinese===
-「没有铃。」法尔茅斯说。
-
 「没有。」管家答。「菲利普爵士嫌铃吵——装的是一只蜂鸣器。」
 
 法尔茅斯想起来了。
+
+「对了。」他急声道。「我想起来了——咦！」
 
 ===Original===
 He bent forward eagerly.
@@ -6190,13 +6181,13 @@ He might well ask, for its steel was warped and twisted. Beneath where the vulca
 The table on which it stood was blistered as with some great heat.
 
 ===Chinese===
-「对了。」他急声道。「我想起来了——咦！」
-
 他急切地俯身向前。
 
 「哎呀，这电话是怎么回事？」
 
 他这一问不足为奇：电话的钢件翘曲扭拧。硬胶听筒原先立着的地方，积着一小撮黑灰；那根连通外部世界的皮线，只剩下一段烧得变了色的扭线。
+
+承放它的桌面起了燎泡，像经了高热。
 
 ===Original===
 The detective drew a long breath.
@@ -6206,8 +6197,6 @@ He turned to his subordinate.
 “Run across to Miller’s in Regent Street﻿—the electrician﻿—and ask Mr. Miller to come here at once.”
 
 ===Chinese===
-承放它的桌面起了燎泡，像经了高热。
-
 侦探深深吸了一口气。
 
 他转向手下。
@@ -6290,7 +6279,6 @@ The electrician, white and shaking, shook his head impatiently.
 ===Chinese===
 「『特里失手——也偿了代价。』」法尔茅斯缓缓地引道。「拉蒙挨了一记轻击——足以吓着一个人——他心脏本就衰弱——手上的灼痕，那两只死麻雀！天哪！明明白白，亮如白昼！」
 
----
 ===Original===
 Later, a strong force of police raided the house in Carnaby Street, but they found nothing﻿—nothing except a half-smoked cigarette bearing the name of a London tobacconist, and the counterfoil of a passage ticket to New York.
 

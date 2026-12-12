@@ -139,6 +139,8 @@ Falmouth thought. A number of Sir Philip’s private keys were deposited at Scot
 
 「宅子呢？」
 
+「空着——空得干干净净。」
+
 ===Original===
 “Was there any evidence on your return that any person had effected an entrance?”
 
@@ -151,8 +153,6 @@ The butler shook his head emphatically.
 “None; in the course of my daily duty I make a very careful inspection of the paintwork, and I should have noticed any marks of the kind.”
 
 ===Chinese===
-「空着——空得干干净净。」
-
 「你们回来时，可有什么人闯入过的迹象？」
 
 「没有，先生；要撬这宅子，几乎不可能。装有连通警察局的警铃线，窗子也都是自动上锁的。」
@@ -160,6 +160,8 @@ The butler shook his head emphatically.
 「门窗上没有一点痕迹，让你疑心有人试过闯入？」
 
 管家把头摇得极肯定。
+
+「没有；每日例行差事中，我对漆面都细细验看，这类痕迹若有，我断不会看漏。」
 
 ===Original===
 In half an hour the footman, accompanied by a detective, returned, and Falmouth took from the plain-clothed officer a small bunch of keys.
@@ -171,13 +173,13 @@ He indicated the study, a massive oaken door, fitted with a microscopic lock.
 Very carefully Falmouth made his selection of keys. Twice he tried unsuccessfully, but at the third attempt the lock turned with a click, and the door opened noiselessly.
 
 ===Chinese===
-「没有；每日例行差事中，我对漆面都细细验看，这类痕迹若有，我断不会看漏。」
-
 半小时后，男仆带着一名侦探回来了；法尔茅斯从便衣警官手里接过一小串钥匙。
 
 管家领路上二楼。
 
 他指了指书房：一扇厚实的橡木门，装着一把细如毫发的锁。
+
+法尔茅斯细细挑钥匙。头两回都不对，第三回，锁咔哒一转，门无声地开了。
 
 ===Original===
 He stood for a moment at the entrance, for the room was in darkness.
@@ -189,13 +191,13 @@ He stood for a moment at the entrance, for the room was in darkness.
 In a few minutes the room was flooded with light.
 
 ===Chinese===
-法尔茅斯细细挑钥匙。头两回都不对，第三回，锁咔哒一转，门无声地开了。
-
 他在门口站了片刻——屋里一片黑。
 
 「忘了说，」珀克斯道，「百叶窗都关着——要我打开吗？」
 
 「有劳。」侦探说。
+
+几分钟后，满屋大亮。
 
 ===Original===
 It was a plainly furnished apartment, rather similar in appearance to that in which the Foreign Secretary met his end. It smelt mustily of old leather, and the walls of the room were covered with bookshelves. In the centre stood a big mahogany writing-table, with bundles of papers neatly arranged.
@@ -205,11 +207,11 @@ Falmouth took a rapid and careful survey of this desk. It was thick with accumul
 “No bells,” said Falmouth.
 
 ===Chinese===
-几分钟后，满屋大亮。
-
 这是一间陈设朴素的屋子，模样与外交大臣殒命的那间颇为相像。屋里有旧皮革的霉味，四壁排满书架。正中立着一张大写字台，一捆捆文件码放齐整。
 
 法尔茅斯把这写字台飞快而仔细地打量了一遍。台面积尘厚厚的。一端，空椅伸手可及之处，立着一台寻常的桌式电话。
+
+「没有铃。」法尔茅斯说。
 
 ===Original===
 “No,” replied the butler. “Sir Philip disliked bells﻿—there is a ‘buzzer.’ ”
@@ -219,11 +221,11 @@ Falmouth remembered.
 “Of course,” he said quickly. “I remember﻿—hullo!”
 
 ===Chinese===
-「没有铃。」法尔茅斯说。
-
 「没有。」管家答。「菲利普爵士嫌铃吵——装的是一只蜂鸣器。」
 
 法尔茅斯想起来了。
+
+「对了。」他急声道。「我想起来了——咦！」
 
 ===Original===
 He bent forward eagerly.
@@ -235,13 +237,13 @@ He might well ask, for its steel was warped and twisted. Beneath where the vulca
 The table on which it stood was blistered as with some great heat.
 
 ===Chinese===
-「对了。」他急声道。「我想起来了——咦！」
-
 他急切地俯身向前。
 
 「哎呀，这电话是怎么回事？」
 
 他这一问不足为奇：电话的钢件翘曲扭拧。硬胶听筒原先立着的地方，积着一小撮黑灰；那根连通外部世界的皮线，只剩下一段烧得变了色的扭线。
+
+承放它的桌面起了燎泡，像经了高热。
 
 ===Original===
 The detective drew a long breath.
@@ -251,8 +253,6 @@ He turned to his subordinate.
 “Run across to Miller’s in Regent Street﻿—the electrician﻿—and ask Mr. Miller to come here at once.”
 
 ===Chinese===
-承放它的桌面起了燎泡，像经了高热。
-
 侦探深深吸了一口气。
 
 他转向手下。
@@ -335,7 +335,6 @@ The electrician, white and shaking, shook his head impatiently.
 ===Chinese===
 「『特里失手——也偿了代价。』」法尔茅斯缓缓地引道。「拉蒙挨了一记轻击——足以吓着一个人——他心脏本就衰弱——手上的灼痕，那两只死麻雀！天哪！明明白白，亮如白昼！」
 
----
 ===Original===
 Later, a strong force of police raided the house in Carnaby Street, but they found nothing﻿—nothing except a half-smoked cigarette bearing the name of a London tobacconist, and the counterfoil of a passage ticket to New York.
 

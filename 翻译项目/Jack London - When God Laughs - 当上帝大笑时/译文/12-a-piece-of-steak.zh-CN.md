@@ -43,7 +43,7 @@ He had got up in the morning with a longing for a piece of steak, and the longin
 His wife went across the hall to inquire, and came back.
 
 ===Chinese===
-汤姆·金哼了一声，没有答话。他心里正想着年轻时养的那条牛头梗犬，那时候他喂它的牛排就没有断过。伯克那阵子别说一块牛排，一千块牛排都肯赊给他。可时世不同了。汤姆·金刚上了年纪；上了年纪的人，在二流俱乐部打拳，别指望在铺家手里赊多大的账。
+汤姆·金哼了一声，没有答话。他心里正想着年轻时养的那条牛头梗犬，那时候他喂它的牛排就没有断过。伯克那阵子别说一块牛排，一千块牛排都肯赊给他。可时世不同了。汤姆·金已经上了年纪；上了年纪的人，在二流俱乐部打拳，别指望在铺家手里赊多大的账。
 他早晨一睁眼就惦记着一块牛排，这份惦记到这会儿也没消。这一场他没受过像样的训练。澳大利亚正逢大旱，年景艰难，连最不挑人的零工也难找。他没有陪练，吃的又不好，还常常不饱。零星的土方活儿，碰上了他做几天；清早绕着领地公园跑圈，把两条腿跑出个样子。可是，没有陪练，家里还有老婆和两张要喂的嘴，这样备一场拳，苦。同桑德尔定下比赛时，铺家手里的赊账几乎没松过口。盖伊蒂俱乐部的秘书预支给他三镑——败方的彩金份额——再多的一个子儿也不肯出。老朋友们那儿，他东挪西借凑过几先令，朋友们倒不是不肯多借，实在是大旱年，他们自己也紧巴巴。不成——这也不用瞒——他的备赛不像样子。他本该吃得好些，心也该闲些。再说，人到了四十，要出状态，比二十岁难多了。
 “几点了，莉齐？”他问。
 妻子穿过门厅去问了问，回来说：
@@ -142,7 +142,7 @@ Sandel was shaken. He rolled over and attempted to rise, but the sharp yells fro
 “筋肉僵了，”他听见前排一个人品评，“他快不起来了。两赌一押桑德尔，论镑。”
 锣响，两人从各自角落出动。桑德尔一口气抢进四分之三的地界，急着再开张；金只肯走较短的那段。这合他省俭的方针。他训练不到位，又吃不饱，每一步都要算数。何况他来赛场已经走了两英里。这一回合是头一回合的重演，桑德尔旋风般抢攻，看客气哼哼地质问金为什么不打。除了虚晃和几记慢吞吞、不见效的拳，他什么也不做，只管封堵、缠磨、扭抱。桑德尔要快节奏，金凭他的老成，偏不奉陪。他那张给拳台磨旧的脸咧出一个近乎凄婉的笑，继续以只有老年才有的那种吝惜，守着自己的力气。桑德尔是青春，他挥霍力气，有青春那种一掷千金的豪迈。属于金的是拳台上的统兵之才，是漫长苦战里熬出来的智慧。他头脑冷静、眼光冷静地看着，慢慢挪动，等桑德尔的泡沫自己撒尽。在多数看客眼里，金显然是没指望地矮了一截，他们把主意用赔率喊出来，三赌一押桑德尔。可有几个懂行的，旧日识得金的，把准赢的钱押了上去。
 第三回合照旧一面倒，桑德尔包了所有的进攻，包了所有的痛击。半分钟过去，桑德尔大意了，闪出一个空当。金的眼睛和右臂同一瞬发光。这是他第一记真拳——一记钩拳，手臂拧成拱形撑得铁硬，半个身子的拧转分量全压在后头。像一头看似打盹的狮子忽然闪电般递出一只爪。桑德尔正中下颌侧面，像头公牛一样栽倒。看客倒抽一口气，嗡嗡地叹出敬畏的喝彩。这人到底不是筋肉僵死，他一拳打得动汽锤。
-桑德尔懵了。他翻过身想起，助手们尖声喊他读秒数秒，把他按住了。他单膝跪着，蓄势待起，等着，裁判俯在他头上，冲他耳朵大声读秒。读到九，他起身摆开架势。汤姆·金迎面站着，暗暗遗憾那一拳没再往颌尖靠近一寸。那就成了一记击倒，他就能把那三十镑揣回家，交给老婆孩子了。
+桑德尔懵了。他翻过身想起，助手们尖声喊他接受读秒，这才把他按住了。他单膝跪着，蓄势待起，等着，裁判俯在他头上，冲他耳朵大声读秒。读到九，他起身摆开架势。汤姆·金迎面站着，暗暗遗憾那一拳没再往颌尖靠近一寸。那就成了一记击倒，他就能把那三十镑揣回家，交给老婆孩子了。
 
 ===Original===
 The round continued to the end of its three minutes, Sandel for the first time respectful of his opponent and King slow of movement and sleepy-eyed as ever. As the round neared its close, King, warned of the fact by sight of the seconds crouching outside ready for the spring in through the ropes, worked the fight around to his own corner. And when the gong struck, he sat down immediately on the waiting stool, while Sandel had to walk all the way across the diagonal of the square to his own corner. It was a little thing, but it was the sum of little things that counted. Sandel was compelled to walk that many more steps, to give up that much energy, and to lose a part of the precious minute of rest. At the beginning of every round King loafed slowly out from his corner, forcing his opponent to advance the greater distance. The end of every round found the fight manoeuvred by King into his own corner so that he could immediately sit down.
@@ -190,7 +190,7 @@ At the instant Sandel arose, King was at him, but the two blows he delivered wer
 桑德尔摇摇晃晃、踉踉跄跄，可汤姆·金的腿在抽筋，指节在造反。他仍旧咬着牙出狠拳，每一拳都给他受刑的两手带来一阵苦楚。这会儿他几乎挨不着打了，人却同对方一样快地垮。他的拳拳拳到肉，可后头没有分量了，每一拳都是意志狠逼出来的。两条腿灌了铅，在身子底下明明白白地拖；桑德尔的后台们受了鼓舞，开始给自己人叫劲。
 金被逼出一阵爆发。他连出两拳——一记左拳，略高了半寸，砸在心窝，一记右交叉拳，直奔下颌。拳不算重，可桑德尔又虚又晕，倒了下去，躺着直颤。裁判俯在他头上，冲他耳朵喊着那要命的秒数。十秒喊出之前起不来，这场就输了。全场静得屏息。金撑在两条打颤的腿上歇着。一阵致命的晕眩压下来，眼前那片人脸的海洋塌陷、摇晃，裁判的读秒声像从极远的地方灌进耳朵。可他心里把这场看成自己的了。挨了这么多重击的人，不可能站起来。
 只有青春起得来，而桑德尔起来了。第四秒上他翻身俯卧，两手乱抓围绳。到第七秒他把自己拖上单膝，伏着喘，脑袋在肩膀上醉汉似的晃。裁判喊出“九！”，桑德尔站直了，端端正正的拖延招架式，左臂裹着脸，右臂裹着胃。要害如此护定，他朝金踉跄抢进，指望扭抱上来，多赚一点时间。
-桑德尔起身的当口，金已经扑到，可他出的两拳都闷死在招架的臂上。下一瞬桑德尔扭抱上来，死死挂住，裁判使劲把两人往开里掰。金也帮着挣脱。他清楚青春缓劲有多快，也清楚只要不叫他缓过来，桑德尔就是他的了。一记硬拳的事。桑德尔是他的了，千真万确是他的。论调度他赢了他，论拳他赢了他，论点数他赢了他。桑德尔从扭抱里晃出来，平衡在败与不败的那根头发丝上。一记好拳就能把他掀翻、放倒、出局。而汤姆·金，一阵锥心的苦涩里，想起了那块牛排，恨不能这会儿就有它，垫在他必得打出的那记拳后头。他鼓足劲打出那一拳，可不够重，也不够快。桑德尔晃了晃，没倒，踉跄着退到围绳上挂住。金跟着踉跄追去，带着一阵如遭溶解的剧痛，又打出一拳。可他的躯体把他抛弃了。他剩下的，只剩一点还在打仗的智力，也已叫力竭熏得昏昏沉沉。瞄准下颌的那一拳，够到的不过是肩膀。他原想要它高些，可疲透的筋肉不奉命了。而那一拳的反震，倒教汤姆·金自己晃了回来，险些跌倒。他又挣了一回。这一回那拳整个儿落了空，他凭着纯粹的虚弱，倒在桑德尔身上扭住他，靠挂住他，才免得沉到地板上去。
+桑德尔起身的当口，金已经扑到，可他出的两拳都闷死在招架的臂上。下一瞬桑德尔扭抱上来，死死挂住，裁判使劲把两人往开里掰。金也帮着挣脱。他清楚青春缓劲有多快，也清楚只要不叫他缓过来，桑德尔就是他的了。一记硬拳的事。桑德尔是他的了，千真万确是他的。论调度他赢了他，论拳他赢了他，论点数他赢了他。桑德尔从扭抱里晃出来，平衡在败与不败的那根头发丝上。一记好拳就能把他掀翻、放倒、出局。而汤姆·金，一阵锥心的苦涩里，想起了那块牛排，恨不能这会儿就有它，垫在他必得打出的那记拳后头。他鼓足劲打出那一拳，可不够重，也不够快。桑德尔晃了晃，没倒，踉跄着退到围绳上挂住。金跟着踉跄追去，带着一阵如遭消解般的剧痛，又打出一拳。可他的躯体把他抛弃了。他剩下的，只剩一点还在打仗的智力，也已叫力竭熏得昏昏沉沉。瞄准下颌的那一拳，够到的不过是肩膀。他原想要它高些，可疲透的筋肉不奉命了。而那一拳的反震，倒教汤姆·金自己晃了回来，险些跌倒。他又挣了一回。这一回那拳整个儿落了空，他凭着纯粹的虚弱，倒在桑德尔身上扭住他，靠挂住他，才免得沉到地板上去。
 
 ===Original===
 King did not attempt to free himself. He had shot his bolt. He was gone. And Youth had been served. Even in the clinch he could feel Sandel growing stronger against him. When the referee thrust them apart, there, before his eyes, he saw Youth recuperate. From instant to instant Sandel grew stronger. His punches, weak and futile at first, became stiff and accurate. Tom King’s bleared eyes saw the gloved fist driving at his jaw, and he willed to guard it by interposing his arm. He saw the danger, willed the act; but the arm was too heavy. It seemed burdened with a hundredweight of lead. It would not lift itself, and he strove to lift it with his soul. Then the gloved fist landed home. He experienced a sharp snap that was like an electric spark, and, simultaneously, the veil of blackness enveloped him.

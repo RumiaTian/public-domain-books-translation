@@ -328,7 +328,7 @@ Incredulity struggled with curiosity in Mrs. Spenser-Smith, and curiosity with 
 All over Upper Radstowe, in late springtime, the pavements are strewn with flecks of colour, as though there had been a wedding in every house, for petals of pink and white, purple and yellow, lie there, dropped as a benison on the approach of summer. Before this, urged by the warm rain, the trees open their new leaves slowly, carefully unwrapping the yearly surprise which never grows stale, and the flowers which come afterwards are like happy laughter at its success. The dropping of the petals has a gracious resignation in it for, without them, the smaller flowering trees have lost their beauty for the year; their greenness is merged into the general greenness of the summer and they have no splendour to offer autumn. Miss Mole had missed the spring in Radstowe, she had missed the almond blossom﻿—a faint pink against a bright blue sky or rosy against a grey one﻿—she had missed the lilacs and laburnums and the double cherry, the tall tulips in the gardens and the consciousness that, across the river, primroses were growing on grassy banks; she had seen the summer and made the best of the only season she did not care for and here was autumn, prodigal of its gold and bronze, and there were moments when she renounced her allegiance to the spring or, rather, yoked with it a new allegiance to the autumn which was responsible for spring’s increase. In spring she knew that something both exciting and beautiful would happen with each day while her pleasure in the autumn was as much anticipatory as immediate. Like a man gloating over the wine bottles with which he means to stock his cellar, enjoying the variations in the shapes and sizes of the bottles and the colours of their contents, but looking forward to the day of the wine’s maturity, Hannah watched the big trees in this time of their brilliance, and with a contentment which was not of the eye alone, saw it lying in heaps at their feet. She was a farmer’s daughter; she had a feeling for the earth and liked to see it nourished and though she had been dowered with a constant desire for beauty, and found it sufficient in itself, there was an added satisfaction in knowing it was feeding what it came from, and so, when she wandered about Upper Radstowe that October, finding unexpected little streets, paved lanes and winding paths or flights of steps, leading from the Upper to the Lower Radstowe; when she strolled down the long Avenue where, on one side, well set back from the road, there were large houses screened by one row of the elms, and on the other, screened by the opposing row, a stretch of tree-laden grass ending in a cliff which bound the river; when she walked on the Downs dotted with well-grown hawthorn bushes which were almost insignificant in that expanse, where the sense of the river, out of sight, was always present and the voices of the ships came with challenge or complaint, she could feel that while her own affairs were in a sad condition, those of the earth were doing well and beautifully.
 
 ===Chinese===
-暮春时节，上拉德斯托（Upper Radstowe）各处的人行道上洒满斑斑点点的颜色，仿佛家家户户都办过喜事，因为粉的白的、紫的黄的花瓣铺了一地，像上天在夏天将临之际撒下的福泽。在此之前，暖雨相催，树木缓缓展开新叶，小心翼翼地拆开这份年年如约、却从不失了新鲜的惊喜，随后开放的花朵便像为惊喜圆满登场而发出的欢快笑声。花瓣飘坠自有一种雍容的听任，因为落尽之后，那些矮小的开花树便失去了一整年的美色；它们的绿汇入夏日浩浩荡荡的绿里，再没有可以献给秋天的华彩。莫尔小姐错过了拉德斯托（Radstowe）的春天，错过了杏花——湛蓝天色下一抹淡粉，或是灰蒙天色里一团绯红——错过了丁香与金链花、重瓣樱花，错过了园中高高的郁金香，也错过了那样一份心念：河对岸的草坡上，报春花正在生长；夏天她是见识过了，还尽力善待了自己唯一不中意的这个季节；如今秋天来了，毫不吝惜地挥洒着金黄与古铜，于是不时有些时刻，她简直要背弃对春天的忠诚，或者说得更确切些，在对春天的忠诚之外又套上一重新对秋天的忠诚——正是秋天造就了来春的滋长。在春天，她知道每一天都会有叫人心动而美好的事发生；而在秋天，她的快乐一半在当下，一半在期待。好比一个人对着自己打算藏进酒窖的成排酒瓶赏玩不已，咂摸瓶子的高矮胖瘦、瓶中酒液的浓淡深浅，心里却盼着酒熟的那一天；汉娜在群树华彩的时刻注视着它们，看着满地堆积的金叶，心中那份满足不止于悦目。她是农家女儿，对土地怀有一份深情，乐意看它受到滋养；虽说上天给她的一份额嫁妆是对美的恒久渴望，而且她觉得美本身便已自足，但知道美正在喂养它的来处，更添一重满足。所以那年十月，她在上拉德斯托随处游荡，撞见一条条意料之外的小街、石板小巷、蜿蜒小径，以及一级级自上拉德斯托通往下拉德斯托的石阶；她沿着那条长长的林荫路信步走去，路的一侧远离马路、深藏在排排榆树后头的是几幢大宅，另一侧隔着对面那排榆树，是一大片绿树覆盖的草地，尽头是一方束住河道的崖壁；她走上丘陵高地，那里点缀着长势茁壮的山楂丛，在这片旷远里几乎微不足道，河流虽在视线之外，那份存在却无时不在，轮船的声音传来，像挑战，也像诉苦——这当口她便觉得，自己这边的日子虽然一团糟，大地那边的日子却过得兴旺而美丽。
+暮春时节，上拉德斯托（Upper Radstowe）各处的人行道上洒满斑斑点点的颜色，仿佛家家户户都办过喜事，因为粉的白的、紫的黄的花瓣铺了一地，像上天在夏天将临之际撒下的福泽。在此之前，暖雨相催，树木缓缓展开新叶，小心翼翼地拆开这份年年如约、却从不失了新鲜的惊喜，随后开放的花朵便像为惊喜圆满登场而发出的欢快笑声。花瓣飘坠自有一种雍容的听任，因为落尽之后，那些矮小的开花树便失去了一整年的美色；它们的绿汇入夏日浩浩荡荡的绿里，再没有可以献给秋天的华彩。莫尔小姐错过了拉德斯托（Radstowe）的春天，错过了杏花——湛蓝天色下一抹淡粉，或是灰蒙天色里一团绯红——错过了丁香与金链花、重瓣樱花，错过了园中高高的郁金香，也错过了那样一份心念：河对岸的草坡上，樱草花正在生长；夏天她是见识过了，还尽力善待了自己唯一不中意的这个季节；如今秋天来了，毫不吝惜地挥洒着金黄与古铜，于是不时有些时刻，她简直要背弃对春天的忠诚，或者说得更确切些，在对春天的忠诚之外又套上一重新对秋天的忠诚——正是秋天造就了来春的滋长。在春天，她知道每一天都会有叫人心动而美好的事发生；而在秋天，她的快乐一半在当下，一半在期待。好比一个人对着自己打算藏进酒窖的成排酒瓶赏玩不已，咂摸瓶子的高矮胖瘦、瓶中酒液的浓淡深浅，心里却盼着酒熟的那一天；汉娜在群树华彩的时刻注视着它们，看着满地堆积的金叶，心中那份满足不止于悦目。她是农家女儿，对土地怀有一份深情，乐意看它受到滋养；虽说上天给她的一份额嫁妆是对美的恒久渴望，而且她觉得美本身便已自足，但知道美正在喂养它的来处，更添一重满足。所以那年十月，她在上拉德斯托随处游荡，撞见一条条意料之外的小街、石板小巷、蜿蜒小径，以及一级级自上拉德斯托通往下拉德斯托的石阶；她沿着那条长长的林荫大道信步走去，路的一侧远离马路、深藏在排排榆树后头的是几幢大宅，另一侧隔着对面那排榆树，是一大片绿树覆盖的草地，尽头是一方束住河道的崖壁；她走上丘陵草原，那里点缀着长势茁壮的山楂丛，在这片旷远里几乎微不足道，河流虽在视线之外，那份存在却无时不在，轮船的声音传来，像挑战，也像诉苦——这当口她便觉得，自己这边的日子虽然一团糟，大地那边的日子却过得兴旺而美丽。
 
 ===Original===
 Until she was fourteen years old, she had only seen Radstowe in snatches of a day, when her parents had business in the city and allowed her to accompany them, and there had been torture as well as pleasure in the expeditions, for her father would linger at the cattle market and her mother spend an unreasonable time in the shops. It was maddening to know that there were intricate miles of river and docks to be explored, ferry boats awaiting her at the cost of a halfpenny a journey, broad bridges spanning the water, narrow ones, without railings, across the locks, big ships with sacks of flour sliding into their holds, slow-moving cranes dangling their burdens with apparent unwillingness to let them go; it was maddening to see these things only in glimpses or in a desperate sally from which she was recalled by the anxiety of her mother or the anger of her father and by her own premature knowledge that these two were, in effect, younger than she was and must not be distressed. In a vague way, she was always sorry for them: there must have been a few years during which they represented authority and wisdom but, within her memory, they were a little pathetic in their slowness and in their silences which were only broken for the utterance of what they thought were facts, and physically they seemed very old﻿—they were both in middle life when Hannah was born﻿—while she could afford to postpone her explorations.
@@ -352,7 +352,7 @@ She roused herself from these visions which were passing across the discoloured 
 She had called there after meeting Lilla, and the little maid in her large cap, who still showed signs of her agitation earlier in the evening, had led her into Mrs. Gibson’s comfortable presence. Mrs. Gibson’s anxieties were incapable of disturbing a basic serenity compounded of mental sluggishness, good nature and physical well-being, and though she was still somewhat shaken, she was in no danger of collapse. She was glad to see Hannah again. Everything was going on as well as could be expected, but Mr. Blenkinsop was upset, and a chat was just what she needed.
 
 ===Chinese===
-她从这些幻影里惊醒——它们正一一掠过老学校褪了色的门脸。她是在去拜访莉拉的路上，至少得装出一副务实模样，得调出一剂真假相混的东西，对上那位太太的口味。茶室一晤至今已有一个星期，除了零星几个钟头，那个星期她都宿在吉布森太太家里——同塞缪尔·布伦金索普（Samuel Blenkinsop）先生共在一个屋顶底下。这总得有个交代，而汉娜既不情愿、也无意说实话。实话牵涉旁人的私事；况且哄一哄莉拉、撩一撩莉拉，从来是桩乐事。再说，实话到了她眼里，未必显得可信，她多半只会叫汉娜往后把故事编得更经心些。况且真话到底是个相对的善：它得像药一样，经过掺和调剂，才配得上各人各异的体质；王子路（Prince's Road）那幢房子，她头一回去和第二回去的情形，一概不讲。
+她从这些幻影里惊醒——它们正一一掠过老学校褪了色的门脸。她是在去拜访莉拉的路上，至少得装出一副务实模样，得调出一剂真假相混的东西，对上那位太太的口味。茶室一晤至今已有一个星期，除了零星几个钟头，那个星期她都宿在吉布森太太家里——同塞缪尔·布伦金索普（Samuel Blenkinsop）先生共在一个屋顶底下。这总得有个交代，而汉娜既不情愿、也无意说实话。实话牵涉旁人的私事；况且哄一哄莉拉、撩一撩莉拉，从来是桩乐事。再说，实话到了她眼里，未必显得可信，她多半只会叫汉娜往后把故事编得更经心些。况且真话到底是个相对的善：它得像药一样，经过掺和调剂，才配得上各人各异的体质；王子路（Prince’s Road）那幢房子，她头一回去和第二回去的情形，一概不讲。
 
 见过莉拉，她便上那儿去了。戴大号女仆帽的小丫头脸上还挂着傍晚早些时候那场惊吓的余波，把她领到吉布森太太舒适安逸的跟前。吉布森太太的种种忧惧，动摇不了她那份根本的安宁——那安宁由心智迟缓、天性厚道与身体安泰调和而成；她虽然还有点惊魂未定，却断无垮掉之虞。再见着汉娜，她高兴得很。事事照旧，比预想的还不坏，只是布伦金索普先生心绪不宁，她正需要有人拉拉呱。
 
@@ -606,7 +606,7 @@ Lilla assumed the expression with which she tried to counter Hannah's attacks. I
 “I'll remember the name,” Hannah said.
 
 ===Chinese===
-“露丝的长袜破了个大洞。看着太不像样了。埃塞尔指望不上，她总泡在布道会那边；我思量了一阵子，他们家里该有一位靠得住的女人坐镇。家里只有个瘦精精的小女仆，另外还住着一位年轻的男表亲——科德先生的儿子在牛津念书，汉娜，这话只在你我之间说，依我看那桩事不是没有可能——我觉得这情形不太妥当，可我原打算等荐得出人的时候再开口。礼拜堂里多的是巴不得抓住这个机会的女人，可我一向喜欢科德太太——”
+“露丝的长袜破了个大洞。看着太不像样了。埃塞尔指望不上，她总泡在布道会那边；我思量了一阵子，他们家里该有一位靠得住的女人坐镇。家里只有个瘦精精的小女仆，另外还住着一位年轻的男表亲——科德先生的儿子在牛津念书，汉娜，这话只在你我之间说，那还是靠我资助才成行的——我觉得这情形不太妥当，可我原打算等荐得出人的时候再开口。礼拜堂里多的是巴不得抓住这个机会的女人，可我一向喜欢科德太太——”
 
 “别再说了，亲爱的！”汉娜嚷道。“我全明白了！你要的是一条结实顶用的沙袋，好堵上那道缺口；你要的是一条看家狗，品种谈不上、模样谈不上，但保证会叫；你对那可怜女人遗绪的情分比他深，你决计不肯让他把她整个儿忘掉。好得很！”汉娜那张瘦削古怪的脸放起光来，她那双比平常更绿的眸子亮晶晶的。“这于我不是什么恭维，可它气派极了，我保管拼了老命地叫。人家还说女人对女人不忠呢！瞧，这会儿我自己已经同那位什么什么太太亲如姐妹啦！”
 
@@ -626,7 +626,7 @@ Hannah smiled with pleasant maliciousness and said nothing, but she gave the imp
 ===Chinese===
 “位子还没到手呢，”莉拉疾言厉色地说，“况且我也不信你真干得了。我这是破例通融，汉娜。你怕是拿不出一份能让科德先生看上第二眼的书面荐书；这些年你都在干些什么，只有天知道；你若真去了，我但愿你记住：我实际上是给你作了保的。还有，顺便说一句，我们的亲戚关系，我一个字都没提。我想那对你我二人都不公平。我要你凭自身的长处进那扇门。这话我跟欧内斯特说了，他很赞成。”
 
-汉娜带着惬意的恶意微微一笑，什么也没说，可那神情分明是蓄着满腹的话随时待发，莉拉慌忙接了下去：“有了消息我会告诉你。工作日晚间的礼拜上，我能见到他。”
+汉娜带着惬意的恶意微微一笑，什么也没说，可那神情分明是蓄着满腹的话随时待发，莉拉慌忙接了下去：“有了消息我会告诉你。周间晚礼拜上，我能见到他。”
 
 “可他难道不想见见我？”
 
@@ -864,7 +864,7 @@ She would have been very gloomy if she had not been enjoying her prejudices and 
 
 ===Chinese===
 
-贝雷斯福德路（Beresford Road）与王子路在阿尔伯特广场（Albert Square）略下方一点交汇；两条路都在修女院路（Nunnery Road）以西——电车打这条路上行去丘陵草原，下行进城——因此好歹有资格自居为上拉德斯托（Upper Radstowe）的地界；可除了“王子”一侧那排梯式老屋——“王子”是跑腿的小伙计们对王子路的叫法——这两条路放进随便哪个维多利亚时代中叶的市郊都毫无破绽。贝雷斯福德路上的房子，正从地下室时代里探出头来。厨房仍比客厅低上几级台阶，但好歹已从地窖里升了上来——想当年，有一族更皮实、或者更迟钝的仆人，甘愿一天里无数遍攀爬那道长长的楼梯。有的房子四周围着自己的花园；有的看着像一栋，其实是两栋，入口诡诈地设在侧面；这些房子呈现着、也一心要呈现这样一种气象：四堵墙之内绝不会出什么出格的、失体面的事；而贝雷斯福德路公理会教堂（Beresford Road Congregational Chapel）那红色的庞然躯体，则昭告世人：非国教（Nonconformity）已被拥入体面的怀抱。教堂的黄金岁月或许已成过去。当年建它，是为着那些正在发迹的家庭：他们的进项允许他们搬进拉德斯托（Radstowe）的这一带来住，宗教信念却没有随家运一同改换；在那个年月，领着一大群衣冠齐整的儿女，当着那些从未敢为自由冒半点风险的国教徒的面，昂然走向礼拜堂，那行进里多少还带着一丝隐约的挑衅；可如今教会已和颜悦色地承认非国教徒也是人、也是弟兄，非国教信仰里剩下的唯一滋味，便是一桩叫人不痛快的事实：信众依旧被看作社会上靠不住的一类。如今大家庭不时兴了：当年那些把礼拜天过成一半节庆、一半苦修的姑娘小伙——身穿最好的衣裳，里面是浆洗干净却扎人的内衣，倒也自得其乐；礼拜冗长乏味，全靠打量熟识的人来消磨——其中许多早已迁往所谓上拉德斯托更好的地段，养大两三个儿女，悄悄脱离了祖辈的信仰。胆子大些、还肯哪儿都去的人，就进了那位论派教堂（Unitarian Church）；然而上拉德斯托的土壤不宜非国教生长，它在修女院路另一侧反倒繁盛得多；十五年前把罗伯特·科德（Robert Corder）派到贝雷斯福德路礼拜堂来，便是想拿一剂名叫“强人个性”的化学药水，搅动这片沉滞的土壤。他的前任是位温厚的老先生，对着亮闪闪的空长椅耐着性子讲道，自然指望不上把年轻人诱来听他；罗伯特·科德却是个气宇轩昂、腰杆笔挺的人物，他的音容举止本身，就替他信仰的活力做了广告。人人都能看见他大步流星地穿街过巷，一跃跳上正在行驶的电车，又一跃跳下，奔走于一场场委员会会议之间，永远匆忙，却又永远肯放慢脚步同熟人寒暄几句；这几句话欢快、乐观、嗓门洪亮——除非场合需要一种压低嗓音的体恤。会里随便哪位平信徒都能叫他驻足；一位执事就能引他岔开原路；随后他会迈开更快的步子往前赶，把时间补回来——他还常乐呵呵地对这些半路拦截的人说，时间并没有丢，只是在他不知不觉之间已经溜走了。
+贝雷斯福德路（Beresford Road）与王子路在阿尔伯特广场（Albert Square）略下方一点交汇；两条路都在修女院路（Nunnery Road）以西——电车打这条路上行去丘陵草原，下行进城——因此好歹有资格自居为上拉德斯托（Upper Radstowe）的地界；可除了“王子”一侧那排梯式老屋——“王子”是跑腿的小伙计们对王子路的叫法——这两条路放进随便哪个维多利亚时代中叶的市郊都毫无破绽。贝雷斯福德路上的房子，正从地下室时代里探出头来。厨房仍比客厅低上几级台阶，但好歹已从地窖里升了上来——想当年，有一族更皮实、或者更迟钝的仆人，甘愿一天里无数遍攀爬那道长长的楼梯。有的房子四周围着自己的花园；有的看着像一栋，其实是两栋，入口诡诈地设在侧面；这些房子呈现着、也一心要呈现这样一种气象：四堵墙之内绝不会出什么出格的、失体面的事；而贝雷斯福德路公理会教堂（Beresford Road Congregational Chapel）那红色的庞然躯体，则昭告世人：非国教（Nonconformity）已被拥入体面的怀抱。教堂的黄金岁月或许已成过去。当年建它，是为着那些正在发迹的家庭：他们的进项允许他们搬进拉德斯托（Radstowe）的这一带来住，宗教信念却没有随家运一同改换；在那个年月，领着一大群衣冠齐整的儿女，当着那些从未敢为自由冒半点风险的国教徒的面，昂然走向礼拜堂，那行进里多少还带着一丝隐约的挑衅；可如今教会已和颜悦色地承认非国教徒也是人、也是弟兄，非国教信仰里剩下的唯一滋味，便是一桩叫人不痛快的事实：信众依旧被看作社会上靠不住的一类。如今大家庭不时兴了：当年那些把礼拜天过成一半节庆、一半苦修的姑娘小伙——身穿最好的衣裳，里面是浆洗干净却扎人的内衣，倒也自得其乐；礼拜冗长乏味，全靠打量熟识的人来消磨——其中许多早已迁往所谓上拉德斯托更好的地段，养大两三个儿女，悄悄脱离了祖辈的信仰。胆子大些、还肯哪儿都去的人，就进了那所一位论派教堂（Unitarian Church）；然而上拉德斯托的土壤不宜非国教生长，它在修女院路另一侧反倒繁盛得多；十五年前把罗伯特·科德（Robert Corder）派到贝雷斯福德路礼拜堂来，便是想拿一剂名叫“强人个性”的化学药水，搅动这片沉滞的土壤。他的前任是位温厚的老先生，对着亮闪闪的空长椅耐着性子讲道，自然指望不上把年轻人诱来听他；罗伯特·科德却是个气宇轩昂、腰杆笔挺的人物，他的音容举止本身，就替他信仰的活力做了广告。人人都能看见他大步流星地穿街过巷，一跃跳上正在行驶的电车，又一跃跳下，奔走于一场场委员会会议之间，永远匆忙，却又永远肯放慢脚步同熟人寒暄几句；这几句话欢快、乐观、嗓门洪亮——除非场合需要一种压低嗓音的体恤。会里随便哪位平信徒都能叫他驻足；一位执事就能引他岔开原路；随后他会迈开更快的步子往前赶，把时间补回来——他还常乐呵呵地对这些半路拦截的人说，时间并没有丢，只是在他不知不觉之间已经溜走了。
 
 这些习惯与营生，莫尔小姐（Miss Mole）眼下还无从知晓。从她那间卧室兼起居室的窗口，她望得见礼拜堂的屋顶，起先只把它当作众屋顶与树木之间的一抹暖红。她是看屋顶的行家；凭着上拉德斯托的许多高窗，各种形状、各种颜色的屋顶尽收眼底。它们顺着陡坡一路溜向下拉德斯托（Lower Radstowe），红的、灰的、蓝的、绿的，像一座花园铺满全城。旧红瓦紧挨着亮闪闪的石板瓦，生了青苔的绿屋顶挤在高房子的墙垣之间；高低错落之间，有树梢高过烟囱，也有烟囱把烟送进别人家的窗户——不过这些从汉娜（Hannah）的房间里是看不见的。她望出去的上拉德斯托新城那一带，本也是平平常常的景致，她便一直就着礼拜堂那片屋顶尽量赏玩，直到它忽然变作一个凶兆。她不再喜欢它了，看它的次数却更勤：她想象自己坐在那屋顶底下，成了漆光之间一个小小的灰暗斑点；在等到莉拉（Lilla）来信之前的那几天里，她不时跑到贝雷斯福德路上消磨时光，自觉像个密谋者，又像个私家侦探。她试过进礼拜堂，不出所料，门都锁着。“这种做派，”她对着门廊四周攀爬的常春藤说，“足够把谁都逼得改宗罗马，我都有几分当真想走这一步了。我猜这地方丑得见不得人，除非正赶上他们办游艺会，那也无非是彼此的帽子可瞧。倒不是说，”她补了一句，“他们的帽子能有多少看头。”
 
@@ -930,7 +930,7 @@ Yet she wished she could have had a little longer with Mrs. Gibson, for Mrs. R
 
 在吉布森太太（Mrs. Gibson）那里，随后几天浸在一种高贵的哀伤之中。她要失去莫尔小姐了，却又不能不舍——人家是去高就，给科德先生当女管家；莫尔小姐也知道，往后只要愿意进来喝杯茶，她随时都受欢迎。吉布森太太满眼钦慕地端详着这个不知从哪儿冒出来的女人：她救了里丁先生（Mr. Ridding）一命，把警察挡在了门外，还消弭了一场死因研讯；如今要同一位牧师同住，她竟不见半点忐忑——而据吉布森太太的识人之明，牧师的玩笑，恰似一泓深浅难测的水面上漂过的一层浮沫。
 
-汉娜自己的哀伤里则交织着冒险的兴味。各式各样的沉闷与烦扰，她都备下了；再被抛上那个不要她的世界、随波漂流，她也备下了；可她对将至之善的信念按捺不住：隔壁有那位先生，带着他的猫、他的鹦鹉、他的金丝雀，说不定，日后给她留下一笔遗产的正是此人呢；看莉拉暗暗提心吊胆、又小心翼翼摆出俯就的姿态，也是一桩乐趣；何况她如今身在心爱之地，只要自己行为检点，开春兴许还能在河那边寻着几朵报春花呢。
+汉娜自己的哀伤里则交织着冒险的兴味。各式各样的沉闷与烦扰，她都备下了；再被抛上那个不要她的世界、随波漂流，她也备下了；可她对将至之善的信念按捺不住：隔壁有那位先生，带着他的猫、他的鹦鹉、他的金丝雀，说不定，日后给她留下一笔遗产的正是此人呢；看莉拉暗暗提心吊胆、又小心翼翼摆出俯就的姿态，也是一桩乐趣；何况她如今身在心爱之地，只要自己行为检点，开春兴许还能在河那边寻着几朵樱草花呢。
 
 可她还是巴望能同吉布森太太多盘桓些时日，因为里丁太太（Mrs. Ridding）依旧不友善，布伦金索普先生（Mr. Blenkinsop）也仍旧是她抛在身后的一座设防要塞。里丁太太的防线是什么性质，她心里明白，也予以尊重；布伦金索普先生那里，她却手痒，想用几路佯攻去撩拨撩拨他。吉布森太太天天提防着又一道最后通牒，便把他当重病人一般伺候：在房门外楼梯平台上碰见汉娜就压低嗓音，给他做饭格外用心，还亲自把饭菜端上楼去，生怕那个笨手笨脚的小女佣搅扰了他——这既叫汉娜来气，也正给了她求之不得的机会。
 
@@ -1134,7 +1134,7 @@ Ethel’s eyes goggled nervously. “He had an engagement,” she said in haste,
 ===Chinese===
 “啊，是啊，当然了，这些游戏嘛！”科德先生好脾气地说。“那么，莫尔小姐自己寻得着去的路。大教堂么，就不大行了。大教堂我不大喜欢，可我们颇为自己的牧师会礼堂（Chapter House）得意。这一层也许会让您吃惊——”他忽然收住口。“对了，威尔弗里德（Wilfrid）这是怎么了？威尔弗里德是我外甥，本该在大学念医学的，”他对汉娜说。“你知道他在哪儿么，埃塞尔？”
 
-埃塞尔的眼睛慌得滴溜溜转。“他有约会，”她急急地说；汉娜疑心，露丝那一下笑是精心算计过的，为的就是撩得妹妹气冲冲嚷出声来：“这事千真万确，露丝！他昨天亲口告诉我的。”
+埃塞尔的眼睛慌得滴溜溜转。“他有约会，”她急急地说；汉娜疑心，露丝那一下笑是精心算计过的，为的就是撩得姐姐气冲冲嚷出声来：“这事千真万确，露丝！他昨天亲口告诉我的。”
 
 “我一礼拜前就料到他有约会，”露丝冷冷回敬。汉娜于是明白：这个无礼的小丫头是在暗示，她表哥特意避开了莫尔小姐进门的头一个晚上。
 
@@ -1330,7 +1330,7 @@ Ethel showed the whites of her eyes but, this time, she did not jump. “I think
 
 ===Chinese===
 
-“哦，不是！她是我那些女孩子里的一个。俱乐部里的一个女孩子。所以每逢星期三她都非出门不可，莫尔小姐。那天是俱乐部的社交晚会，又是礼拜堂的周中晚礼拜，父亲、多丽丝（Doris）和我全都不在家，那天晚上就只好吃一顿正正经经的傍晚茶了。”
+“哦，不是！她是我那些女孩子里的一个。俱乐部里的一个女孩子。所以每逢星期三她都非出门不可，莫尔小姐。那天是俱乐部的社交晚会，又是礼拜堂的周间晚礼拜，父亲、多丽丝（Doris）和我全都不在家，那天晚上就只好吃一顿正正经经的傍晚茶了。”
 
 “我猜，是沙丁鱼吧？”
 
@@ -1398,7 +1398,7 @@ She found that Ethel’s labours at the Mission were not so arduous as the state
 
 汉娜在克制自己当中得到一种忏悔式的快乐。要是脚跟还没站稳就伸张自己的个性，连莉拉的庇护也救不了她。她得先让罗伯特·科德相信她有用处，然后才容他疑心她的脑子比他的转得快；她行事谨慎，因为她有一份同科德太太订下的默契要守，有一身自己的本事要证明；而且——尽管这念头准会逗她发笑——她那层薄薄的愤世硬壳底下，还捂着一副改革家的热肠。她想喂胖露丝（Ruth），想在她脸上偶尔看见一点快活的神色；想抚平埃塞尔（Ethel）的躁郁，给这个家添上一点说得过去的美。丑家具她改不了——在那上头，科德太太是败得很惨的——可是友善、幽默与欢快不花一个钱；它们其实就揣在身无分文的汉娜的口袋里，等着这些难缠的人伸手来拿，汉娜便守候着，守它们的时机，也守她自己的时机。
 
-她发现，埃塞尔在布道会（the Mission）的劳作，并不像这所房子的乱糟糟所暗示的那么繁重。她有阵阵发热般忙乱的劲头，少女俱乐部（the Girls' Club）倒是风雨无阻回回必到，偶尔也帮父亲料理信件；然后，又会有一整天显得无事可做，她便像影子似的满屋子跟着汉娜转，仿佛害怕孤独，看她干活，又不肯搭把手；到了晚上，就翻翻书页，有一搭没一搭地搭几句，缝缝补补，或是在她那几件未免俗艳的衣裳上改来改去。她对颜色和饰物有一种走错了门的痴情，珠串的叮当声给她坐立不定的动作做着永不缺席的伴奏。露丝皱着眉头做功课，会求她安静些；一天晚上她问，为什么不能把客厅的炉火生起来，好让埃塞尔和莫尔小姐（Miss Mole）坐到那边去，还她一个清静。
+她发现，埃塞尔在布道会（the Mission）的劳作，并不像这所房子的乱糟糟所暗示的那么繁重。她有阵阵发热般忙乱的劲头，少女俱乐部（the Girls’ Club）倒是风雨无阻回回必到，偶尔也帮父亲料理信件；然后，又会有一整天显得无事可做，她便像影子似的满屋子跟着汉娜转，仿佛害怕孤独，看她干活，又不肯搭把手；到了晚上，就翻翻书页，有一搭没一搭地搭几句，缝缝补补，或是在她那几件未免俗艳的衣裳上改来改去。她对颜色和饰物有一种走错了门的痴情，珠串的叮当声给她坐立不定的动作做着永不缺席的伴奏。露丝皱着眉头做功课，会求她安静些；一天晚上她问，为什么不能把客厅的炉火生起来，好让埃塞尔和莫尔小姐（Miss Mole）坐到那边去，还她一个清静。
 
 ===Original===
 
@@ -1774,7 +1774,7 @@ Wilfrid, however, returned cheerfully. “It’s all right!” he said, “nothi
 
 ===Chinese===
 
-且说威尔弗里德回来了，一副喜滋滋的样子。“没事了！”他说，“顶多算游手好闲，谎都用不着撒。可是叔叔在那些委员会里全有份儿，实在别扭得要命。教长（the Dean）他也碰上了——还有布伦金索普先生。老布伦金索普干什么啦？你这话不圆滑，蒙娜丽莎（Mona Lisa），可是逗。”
+且说威尔弗里德回来了，一副喜滋滋的样子。“没事了！”他说，“顶多算游手好闲，谎都用不着撒。可是舅舅在那些委员会里全有份儿，实在别扭得要命。教长（the Dean）他也碰上了——还有布伦金索普先生。老布伦金索普干什么啦？你这话不圆滑，蒙娜丽莎（Mona Lisa），可是逗。”
 
 “逗吗？”汉娜说。“我看可笑的是布伦金索普先生——撬锁啊，卷着一袋袋钱逃跑啊——”
 
@@ -2276,7 +2276,7 @@ She fell asleep, thinking of Mr. Blenkinsop with the bags of gold under his arm
 
 满含希望的冒险，甚至就在罗伯特·科德的这座房子里！她感激命运女神：派她做仆人的时候，还记得把自由与快乐安放在她自己身上。她本可能温顺、本分，里外一样乏味；也可能愤懑不平、桀骜反抗。她是走运的，她想——她跪在那里，脸朝着那座说不定正在倾颓的小屋，背对着那间窄小的屋子，她其余的一切都在那里面——因为她知道，她头一份的家私，正是把那些灯火看作营火、把自己看作冒险家的眼力。她说自己孤单，这话是否当真，她自己也不敢确定。是啊，孤单，有时也累，一想到清贫孤寂的晚年便寒意侵人；可这些只是一时的心绪，过去就过去了，留下来与她做伴的，是她单薄身子里那许多性情。而那位富有的老绅士，正稳稳地一步步走近。
 
-想到他，她记起了桑普森先生——送露丝小猫的是他，而这件事，她一直瞒着罗伯特·科德，没有透露半字。隔着篱笆同人攀谈，在他似乎已成了习惯；她决意再给他一回这样的机会。她一心忙着给他编派种种故事，手脚麻利地宽了衣。他也许是个坏老头，但也可能是个阔老头；他肯为一个小女孩这样大方地送小猫——她拿那种叫莉拉皱眉的粗俗腔调对自己说——兴许也肯为一个年纪大些的姑娘，同样大方地掏钱。
+想到他，她记起了桑普森先生——曾要送露丝小猫、又不肯把内情透露给罗伯特·科德的那位老先生。隔着篱笆同人攀谈，在他似乎已成了习惯；她决意再给他一回这样的机会。她一心忙着给他编派种种故事，手脚麻利地宽了衣。他也许是个坏老头，但也可能是个阔老头；他肯为一个小女孩这样大方地送小猫——她拿那种叫莉拉皱眉的粗俗腔调对自己说——兴许也肯为一个年纪大些的姑娘，同样大方地掏钱。
 
 “说实话，”她高声自语，“我看谁开口求婚我都肯嫁——罗伯特·科德除外，”说着钻进被窝，咯咯直笑；想起自己身下躺的是威尔弗里德的床垫，又咯咯笑了一回。
 
@@ -2302,7 +2302,7 @@ It would have been simple in the old Vicarage; in Beresford Road it was impossib
 
 这些就是露丝想要的环境与条件，而它们并没有随母亲一同被带走。母亲在世的时候，露丝对它们的渴求几乎一样强烈；既然得不到那不可企及之物，她便在学校里摆出坚定的非国教徒（Nonconformist）和贵族蔑视者的姿态，俨然对自己寒微的清教先祖忠心耿耿。她班上有几个女生上贝雷斯福德路礼拜堂；父亲讲道的时候，露丝便用那些女生的耳朵听，心里编好回敬批评的答话，尽管她要应付的批评并不算多。那些女生同她们的父母一样乐于钦佩，露丝享着这份借来的光，可她不敢冒折损这份光的险，把钦慕者们引进家门。父亲在讲坛上有他的位置，露丝在学校有她的位置；在学校里，凭着她那股挑衅劲儿和家里人从未见过的诙谐，同学们都当她是个有趣而出格的人物。可要是父亲当着他们喊她小露丝、打趣她，为了叫年轻人不拘束、证明自己也做得成个乐呵呵的普通人，而说出些傻里傻气的笑话来，她在他们眼里又成什么样子？他们对她的看法会变；她自己也会变样，而那个在学校里于她最自然不过的自己，她再也做不回来了。
 
-这事在从前的牧师宅里原是简单的；在贝雷斯福德路却万难办到。她把两种生活分开来过，一边嫌自己势利、没有勇气，一边仍守着自己挣来的那方天地，在一半的时间里活得近乎自在。在学校，谁也不会疑心她夜里受恐惧的袭扰，也不会疑心她渴望内在与外表都有美。她读书肯下苦功；虽然这份用功和一种古怪的公道心使她不肯在班上惹人厌烦，但这些美德之所以得到宽宥，还是为了她那份随时看得出、学得来师长们怪癖的本事。同女伴们一路溜达着回家的露丝，或快活而放肆，或直截而冷嘲，全看她的心情和她想造成的印象，同后来晚饭桌旁闷闷出神的那一个判若两人；而有一天，一个露丝正卖弄得比平日格外顺手，一回头，看见莫尔小姐渐渐走近的身影，身上是一件老掉牙的阿尔斯特长大衣（ulster），顿时怕得要命。这衣裳买来的时候，说不定曾是件体面的行头，而且必定结实：它自有一种性格，是迫近的暮色与蒙蒙细雨都遮掩不住的：它给莫尔小姐安出一条腰身——如今世上的女装早没有腰身可言——又给她安出一副同瘦削骨架全不相称的宽肩膀；想不注意到它都不成，而在那阵急促逼近的脚步声里，露丝拼尽全力才把笑意撑住。
+这事在从前的牧师住宅里原是简单的；在贝雷斯福德路却万难办到。她把两种生活分开来过，一边嫌自己势利、没有勇气，一边仍守着自己挣来的那方天地，在一半的时间里活得近乎自在。在学校，谁也不会疑心她夜里受恐惧的袭扰，也不会疑心她渴望内在与外表都有美。她读书肯下苦功；虽然这份用功和一种古怪的公道心使她不肯在班上惹人厌烦，但这些美德之所以得到宽宥，还是为了她那份随时看得出、学得来师长们怪癖的本事。同女伴们一路溜达着回家的露丝，或快活而放肆，或直截而冷嘲，全看她的心情和她想造成的印象，同后来晚饭桌旁闷闷出神的那一个判若两人；而有一天，一个露丝正卖弄得比平日格外顺手，一回头，看见莫尔小姐渐渐走近的身影，身上是一件老掉牙的阿尔斯特长大衣（ulster），顿时怕得要命。这衣裳买来的时候，说不定曾是件体面的行头，而且必定结实：它自有一种性格，是迫近的暮色与蒙蒙细雨都遮掩不住的：它给莫尔小姐安出一条腰身——如今世上的女装早没有腰身可言——又给她安出一副同瘦削骨架全不相称的宽肩膀；想不注意到它都不成，而在那阵急促逼近的脚步声里，露丝拼尽全力才把笑意撑住。
 
 ===Original===
 
@@ -2314,7 +2314,7 @@ Going home was not quite as bad as it had been for the last two years, she was n
 
 ===Chinese===
 
-那身影过去了；露丝觉得左右两肋各挨了一记轻捅；有人吃吃地笑，露丝照旧喋喋不休；可等同女伴们分了手，她拔腿就跑，从可怜巴巴张开的嘴里倒抽着粗气。她像极了彼得（Peter）：她不认自己的朋友。那些女生倘若哪天再见到那件大衣、认出穿它的正是莫尔小姐，会把露丝看作什么人？她们又是捅她又是哂笑，她却一言未发。她本该唤住莫尔小姐、拦下她，可她怕人笑话。她不但干了不忠的事，还干了件可能败露的事；在那个苦涩的时刻她悟出来：隐秘的罪可以被人忘却，昭示于世的罪却要被记到永远。如今她唯一能做的，就是赶紧跑，把那污点揩去几分。
+那身影过去了；露丝觉得左右两肋各挨了一记轻捅；有人吃吃地笑，露丝照旧喋喋不休；可等同女伴们分了手，她拔腿就跑，从可怜巴巴张开的嘴里倒抽着粗气。她像极了彼得（Peter）：她不认自己的朋友。那些女生倘若哪天再见到那件阿尔斯特长大衣、认出穿它的正是莫尔小姐，会把露丝看作什么人？她们又是捅她又是哂笑，她却一言未发。她本该唤住莫尔小姐、拦下她，可她怕人笑话。她不但干了不忠的事，还干了件可能败露的事；在那个苦涩的时刻她悟出来：隐秘的罪可以被人忘却，昭示于世的罪却要被记到永远。如今她唯一能做的，就是赶紧跑，把那污点揩去几分。
 
 回家这件事，已不像过去两年那样难捱了；她不再那样一心想在街上磨蹭。跑过隔壁那家门前、一阵风似的冲进自家门，原是她的老习惯；莫尔小姐点着门厅的煤气灯，对露丝气咻咻的进门并不显出惊讶，只是利利落落地说：“别穿着外衣杵在这儿。袜子是要换的，对不对？”——虽然她那双锐利而慈和的眼睛，看见的恐怕不止露丝衣裳上的潮气。
 
@@ -2330,7 +2330,7 @@ Ruth’s smile was wan. Miss Mole, revealing herself as a person of humour and u
 
 ===Chinese===
 
-莫尔小姐拍了拍那件可憎的大衣。“水透不进它去。快去换吧，不然要着凉的；再说，又没有宴会可躲，白白糟蹋一场感冒，多可惜。”
+莫尔小姐拍了拍那件可憎的阿尔斯特长大衣。“水透不进它去。快去换吧，不然要着凉的；再说，又没有宴会可躲，白白糟蹋一场感冒，多可惜。”
 
 露丝的微笑惨白。莫尔小姐这样显露她的幽默与体贴，反倒叫她心里更难受。她朝楼梯那边走去，那边的阴影更浓。“您经过摄政广场（Regent Square）了吗？”
 
@@ -2350,7 +2350,7 @@ For a moment, Ruth was held from her purpose. She wished Miss Mole would go on t
 
 “莫尔小姐，”她说，“我好像看见您了。我是说——我看见您了。可您走过去那么快，我来不及了。您知道事情是怎么发生的。我本该立刻喊您才对，可您眼看就要望不见了，我才认出来，在别的女生看来要多滑稽有多滑稽，所以我没有——可我觉得自己太卑劣了。”
 
-“卑劣？”汉娜说，“我还要谢你呢。穿上这件大衣，我按理就该是隐形的。那滋味我懂。我压根儿不该穿它出来，可它厚实，又是位老朋友。你要是喊住了我，我羞也羞死了。谢天谢地你没有。往后我不再冒这个险了，天黑的时候不算。行了，劳驾去把那些衣裳换了好不好？你本该穿雨衣的。今儿晚上吃傍晚茶，我在山冈上忽然惦记起蘑菇来，回家路上就买了些。咱们拿它配炒蛋，你愿意就来帮帮忙。”
+“卑劣？”汉娜说，“我还要谢你呢。穿上这件阿尔斯特长大衣，我按理就该是隐形的。那滋味我懂。我压根儿不该穿它出来，可它厚实，又是位老朋友。你要是喊住了我，我羞也羞死了。谢天谢地你没有。往后我不再冒这个险了，天黑的时候不算。行了，劳驾去把那些衣裳换了好不好？你本该穿雨衣的。今儿晚上吃傍晚茶，我在山冈上忽然惦记起蘑菇来，回家路上就买了些。咱们拿它配炒蛋，你愿意就来帮帮忙。”
 
 ===Original===
 
@@ -2362,11 +2362,11 @@ Miss Mole was skinning the mushrooms, and when she had shown Ruth how to do it t
 
 ===Chinese===
 
-露丝有些地方孩子气，却不傻。她看得出，莫尔小姐的话既可能是实情，也可能是体贴。她没敢问莫尔小姐是不是看见了她、避开了她；若是，那是为了莫尔小姐自己，还是为了露丝。这场招认本就不完全，可莫尔小姐既然明明白白表示过对那件大衣的深恶痛绝，她怎么还提得出口？那等于拿莫尔小姐的感情作代价，来宽慰自己的良心；虽说不再提很省事，却也未必就是错。年纪越长，她越不信讨人厌的事就准是好事；她慢慢换着袜子，心甘情愿地归顺了那条直到今天她还不大肯信的道理：把省下没提的事托付给莫尔小姐，同把恐惧托付给她一样稳妥。她感觉到——与其说是想到——莫尔小姐的心思能一步跨过缺口，还明白缺口是怎么来的；等她下楼去厨房时，她浑身发僵、手脚都不知往哪儿放，因为她意识到自己终究做了投降，而她本是打定主意不投降的。
+露丝有些地方孩子气，却不傻。她看得出，莫尔小姐的话既可能是实情，也可能是体贴。她没敢问莫尔小姐是不是看见了她、避开了她；若是，那是为了莫尔小姐自己，还是为了露丝。这场招认本就不完全，可莫尔小姐既然明明白白表示过对那件阿尔斯特长大衣的深恶痛绝，她怎么还提得出口？那等于拿莫尔小姐的感情作代价，来宽慰自己的良心；虽说不再提很省事，却也未必就是错。年纪越长，她越不信讨人厌的事就准是好事；她慢慢换着袜子，心甘情愿地归顺了那条直到今天她还不大肯信的道理：把省下没提的事托付给莫尔小姐，同把恐惧托付给她一样稳妥。她感觉到——与其说是想到——莫尔小姐的心思能一步跨过缺口，还明白缺口是怎么来的；等她下楼去厨房时，她浑身发僵、手脚都不知往哪儿放，因为她意识到自己终究做了投降，而她本是打定主意不投降的。
 
 莫尔小姐正在削蘑菇；等她教会露丝怎么削，两人便一起坐在厨房桌边，忙忙碌碌地干起活来。
 
-“我一直在想衣裳的事，”汉娜说。露丝虽然红了脸，却断定趁早谈这个倒好，省得那件大衣的念头结成一堵厚墙，把这个话头挡死。“我一向喜欢衣裳，却从没得到过想要的。我上学那会儿，大家穿得还不都一样，我就是个稻草人——不过扎眼得多。唯一的法子，就是装出我在穿戴上有独到的品味，那些可怜东西可没有；打那以后我一直这么装，只有鞋和袜子除外。鞋袜上我大手大脚，别处就只好省着过。”她低头瞥了一眼自己方才来不及换的那双鞋。“全拉德斯托找不出更好的一双，不过这只鞋砸破过一扇窗户，”她满不在乎地说。
+“我一直在想衣裳的事，”汉娜说。露丝虽然红了脸，却断定趁早谈这个倒好，省得那件阿尔斯特长大衣的念头结成一堵厚墙，把这个话头挡死。“我一向喜欢衣裳，却从没得到过想要的。我上学那会儿，大家穿得还不都一样，我就是个稻草人——不过扎眼得多。唯一的法子，就是装出我在穿戴上有独到的品味，那些可怜东西可没有；打那以后我一直这么装，只有鞋和袜子除外。鞋袜上我大手大脚，别处就只好省着过。”她低头瞥了一眼自己方才来不及换的那双鞋。“全拉德斯托找不出更好的一双，不过这只鞋砸破过一扇窗户，”她满不在乎地说。
 
 ===Original===
 
@@ -2412,9 +2412,9 @@ Ruth looked up. “What did you do that for?”
 
 “哦，那就——！”露丝欢呼道。
 
-“再说吧。讲故事得有讲故事的心境。不过你可千万提醒我，问问埃塞尔，看她认不认得哪位老太太肯屈尊穿上那件大衣。”
+“再说吧。讲故事得有讲故事的心境。不过你可千万提醒我，问问埃塞尔，看她认不认得哪位老太太肯屈尊穿上那件阿尔斯特长大衣。”
 
-“哦，莫尔小姐，”露丝几乎是恳求了，“您要是喜欢它，我不会把它送掉的呢。”
+“哦，莫尔小姐，”露丝几乎是恳求了，“您要是喜欢它，换了我可舍不得送人呢。”
 
 ===Original===
 
@@ -3734,7 +3734,7 @@ Here was another annoyance for Robert Corder. “That is not the way to address 
 ===Chinese===
 这又给了罗伯特·科德一桩烦恼。“这不是称呼莫尔小姐的规矩，”他说。“莫尔小姐，我宁可你别容她这么叫。”
 
-“可我没容！我是说——话是自己溜出来的。莫尔小姐，多两个人，也不至于就是天大的难处，是不是？”
+“可她没容！我是说——话是自己溜出来的。莫尔小姐，多两个人，也不至于就是天大的难处，是不是？”
 
 “只要预先招呼一声，我能喂饱一团人，”汉娜口气阔大地说。
 
@@ -3792,7 +3792,7 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 
 他不喜欢吉姆舅舅，这是明摆着的——吉姆舅舅是科德太太（Mrs. Corder）的兄弟。布伦金索普先生（Mr. Blenkinsop）那桩事正在她心里酝酿发酵，她便顺势把心思挪到吉姆舅舅、他的妹妹和她丈夫这三口人身上，能搜罗一点消息是一点；其实没有这些消息，她也照样应付得了。
 
-她一路穿过丘陵草原，为着莉拉家的地毯，专拣小径走；一面心里想着：灰色的天比蓝色的可爱，光秃秃的树衬着它精致极了，叶子待在本该待的地上；一面编排着吉姆舅舅同罗伯特·科德旧日相见的种种小戏，还有布伦金索普先生同里丁太太（Mrs. Ridding）之间那些笨手笨脚的温存戏。
+她一路穿过丘陵草原，为着莉拉家的地毯，专拣小径走；一面心里想着：灰色的天比蓝色的可爱，光秃秃的树衬着它精致极了，叶子待在本该待的地上；一面编排着吉姆舅舅同罗伯特·科德旧日相见的种种小戏，还有布伦金索普先生同里丁太太（Mrs. Ridding）之间那些笨手笨脚的温存戏。这些戏，她并不费心去搭骨架：只见一幅幅画面，只听一句句框好的台词；她看见吉姆舅舅伸出一条护持的胳膊搂着妹妹的腰，听见布伦金索普先生一本正经地说，是啊，就打头一天晚上起——她把吉姆舅舅想成一个现代的海盗，古铜色脸膛，满脸胡须；她料定他耳朵上未必真戴得有环，可要是竟看不见那两只环，倒教人意外。忽然之间，她那些小戏里的角色，变成了吉姆舅舅和她自己。他那双炯炯的眼睛穿透她寻常的外表，认出了一颗同类的心；他要带她出海远走——说实在的，水手痴心妄想改行当农场主，本就是桩荒唐事；可他执意要试，她就在一旁帮他；他们还要收养露丝，从此过着幸福的日子。
 
 ===Original===
 “H’m,” Hannah said in self-derision. She had arrived at Lilla’s chains and posts, and the windows of the red and white house were looking at her with coldly-practical eyes. Her fancies could not live under that gaze. The bold buccaneer would choose a buxom wench for partner; Miss Mole must continue to trust in the rich old gentleman, and she was wondering whether Lilla knew anything about Mr. Samson, when the severe parlourmaid opened the door and, making no mistake this time, took Hannah to the drawing-room.
@@ -3802,11 +3802,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “And you’re looking more like a robin than ever, dear,” Hannah said, making the usual peck at her cousin’s cheek. “It’s nice to see you in your natural habitat, or whatever they call it. You have such an exalted expression in chapel that I hardly know you, though of course, I’m proud of our slight acquaintance.”
 
 ===Chinese===
-这些戏，她并不费心去搭骨架：只见一幅幅画面，只听一句句框好的台词；她看见吉姆舅舅伸出一条护持的胳膊搂着妹妹的腰，听见布伦金索普先生一本正经地说，是啊，就打头一天晚上起——她把吉姆舅舅想成一个现代的海盗，古铜色脸膛，满脸胡须；她料定他耳朵上未必真戴得有环，可要是竟看不见那两只环，倒教人意外。忽然之间，她那些小戏里的角色，变成了吉姆舅舅和她自己。他那双炯炯的眼睛穿透她寻常的外表，认出了一颗同类的心；他要带她出海远走——说实在的，水手痴心妄想改行当农场主，本就是桩荒唐事；可他执意要试，她就在一旁帮他；他们还要收养露丝，从此过着幸福的日子。
-
 “哼，”汉娜自嘲地哼了一声。她已经走到莉拉家门口的铁链和柱子跟前，那座红白两色的房子，窗口正用一双双冷冷的、只讲实际的眼睛看她。这样的注视之下，她的幻想活不成。那个大胆的海盗，准要挑个丰腴的姑娘来做搭档；莫尔小姐还是得继续指望那位阔气的老绅士。她正琢磨着莉拉晓不晓得桑普森先生（Mr. Samson）的底细，那位板着面孔的客厅女仆开了门，这一回没有认错，把汉娜领进了客厅。
 
 “你的气色好得很哪，汉娜，”莉拉说，把这份功劳记到了自己账上。
+
+“你呢，亲爱的，比哪一回都更像只知更鸟了，”汉娜说，照例在她表姐的脸颊上啄了一下。“看你待在自己的自然栖息地里——或者随他们怎么个叫法——真是高兴。你在礼拜堂里那副神情超凡入圣，我简直认不得你了；当然了，咱们这点浅浅的交情，我是引以为荣的。”
 
 ===Original===
 “Now, don’t begin your nonsense, but tell me how you’re getting on.”
@@ -3816,11 +3816,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “Very little. Naturally, as I recommended you, he wouldn’t like to make any complaints to me. And, perhaps, there are none to make,” she added generously. “How do you think you are managing yourself?”
 
 ===Chinese===
-“你呢，亲爱的，比哪一回都更像只知更鸟了，”汉娜说，照例在她表姐的脸颊上啄了一下。“看你待在自己的自然栖息地里——或者随他们怎么个叫法——真是高兴。你在礼拜堂里那副神情超凡入圣，我简直认不得你了；当然了，咱们这点浅浅的交情，我是引以为荣的。”
-
 “行了，别开你的玩笑，说说你过得怎么样吧。”
 
 “我可不敢自夸，”汉娜说，“得先听听科德先生跟你说过些什么。”
+
+“他说得少得很。自然喽，你是我荐去的，他不乐意向我诉什么苦。不过，说不定也没有苦可诉，”她宽宏大量地添了一句。“你自己觉得撑持得怎么样？”
 
 ===Original===
 “Splendidly! Almost too well, I’m sometimes afraid. I’m glad to have you to confide in, Lilla. I’m rather worried and I want your advice.”
@@ -3830,11 +3830,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “Thank God, I’ve never had the same need to!” Hannah exclaimed. “You’ll hardly believe me, Lilla﻿—”
 
 ===Chinese===
-“他说得少得很。自然喽，你是我荐去的，他不乐意向我诉什么苦。不过，说不定也没有苦可诉，”她宽宏大量地添了一句。“你自己觉得撑持得怎么样？”
-
 “好极了！有时我倒怕好得过了头。有你这个人可以交心，我真高兴，莉拉。我正愁着呢，想讨你个主意。”
 
 “那可是破天荒头一遭，你用得着别人的主意了，”莉拉干巴巴地说，一双亮眼睛疑心地上了冻。
+
+“谢天谢地，这样的事我还从来用不着求人！”汉娜扬声说。“莉拉，你怕是万万不肯信——”
 
 ===Original===
 “You may be sure of that, but, whatever it is, just talk about something else till the tea has come in.”
@@ -3844,11 +3844,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “I believe he’s a sailor of some sort. I think he calls himself a captain, but not, of course, in the Navy.”
 
 ===Chinese===
-“谢天谢地，这样的事我还从来用不着求人！”汉娜扬声说。“莉拉，你怕是万万不肯信——”
-
 “这你可以放一百二十个心。不过不管是什么事，茶端进来之前，先说点别的。”
 
 “瞧，”汉娜说，“正是这么一档子事。但愿你这茶备得像样，我们家近来茶饭上抠得很，攒着过圣诞呢。科德太太的兄弟要上我们家来住。你了解他吗？”
+
+“我记得他是个跑船的。好像自封了个船长——当然，绝不是海军的。”
 
 ===Original===
 “No, if he had been, I should have heard of it. I don’t much mind about his profession. It’s his character, his impressionability, his income, I’m after. And his age. That’s rather important, but he can hardly be a stripling.”
@@ -3858,11 +3858,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “Very pretty,” Hannah said, wondering which one she would get. Lilla’s presents to people like herself would be of the hashed-mutton variety, and Hannah was glad. A handsome present from Lilla would have been difficult to accept and, so far, she had not been put to that inconvenience.
 
 ===Chinese===
-“我记得他是个跑船的。好像自封了个船长——当然，绝不是海军的。”
-
 “可不是，他要真是海军的，我总该有所耳闻。他的行当我倒不大在意，我要打探的是他的品性、他的耳根子、他的进项。还有他的岁数。这一条顶要紧，不过他总不至于还是个毛头小子。”
 
 “瞧你，汉娜——来，看看我做的这些小袋袋，预备送圣诞礼物的，”女仆进来时，她喜洋洋地说。“好看吧？”
+
+“好看极了，”汉娜说，心里盘算着自己会分到哪一只。莉拉送给像她这等人的礼物，向来是碎烩羊肉一路的货色，汉娜为此高兴。莉拉要是送出一份厚礼，接也不是，不接也不是；好在这一层不便，至今还没有轮到她头上。
 
 ===Original===
 “I thought one of these would do very well for Ethel Corder.”
@@ -3872,11 +3872,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “I don’t think I need reminding of that,” Lilla said coldly. “First and last, I do a good deal for the Corders.”
 
 ===Chinese===
-“好看极了，”汉娜说，心里盘算着自己会分到哪一只。莉拉送给像她这等人的礼物，向来是碎烩羊肉一路的货色，汉娜为此高兴。莉拉要是送出一份厚礼，接也不是，不接也不是；好在这一层不便，至今还没有轮到她头上。
-
 “我看这里头挑一只送给埃塞尔·科德，正合适。”
 
 “她准喜欢。可要拣只花哨的给她，里头再搁一张小小不言的支票。”
+
+“这可不用你来提醒我，”莉拉冷冷地说。“里里外外，我为科德家办的还少吗？”
 
 ===Original===
 “And Ethel’s devoted to you. If I wasn’t devoted to you myself, I should get rather tired of hearing your name. And little does she suspect that you and I were practically fed at the same bosom. Figuratively speaking, Lilla, figuratively speaking! And I’ve heard Mr. Corder use that expression himself.”
@@ -3886,11 +3886,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “But between us girls!” Hannah protested mildly. “You must give me a little licence, and that reminds me of another thing I want to ask you. Do you know an old man called Samson, who lives next door to us in Beresford Road? Keeps a parrot and dozens of cats.”
 
 ===Chinese===
-“这可不用你来提醒我，”莉拉冷冷地说。“里里外外，我为科德家办的还少吗？”
-
 “埃塞尔又对你那样敬爱。我自己要不是也敬爱你，光听你的名字就该听腻了。她还万万想不到，你我两个，当年差不多是在同一个怀抱里吃奶长大的。打个比方说，莉拉，打个比方说！这话还是我亲耳听科德先生用过的呢。”
 
 “他可不是拿来说人的，”莉拉说，“我也不爱听这话。”
+
+“可咱们姐妹们私下说话嘛！”汉娜温温和和地抗议。“总得容我一点放肆。这么一说，我又想起一件事要请教。你认不认得一位姓桑普森的老先生，住在我们贝雷斯福德路（Beresford Road）隔壁？养着一只鹦鹉，还有几十只猫。”
 
 ===Original===
 “I’ve heard the parrot and a very objectionable noise it makes. Isn’t he a common old man with a red face?”
@@ -3900,11 +3900,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “Then, if that’s the truth, and I don’t suppose it is, I think you’re very unwise. Isn’t there anybody else to do it for him?”
 
 ===Chinese===
-“可咱们姐妹们私下说话嘛！”汉娜温温和和地抗议。“总得容我一点放肆。这么一说，我又想起一件事要请教。你认不认得一位姓桑普森的老先生，住在我们贝雷斯福德路（Beresford Road）隔壁？养着一只鹦鹉，还有几十只猫。”
-
 “鹦鹉我可是领教过的，那副嗓子要多讨厌有多讨厌。他不就是个红脸膛的俗气老头儿吗？”
 
 “是啊，俗气得堂堂正正，”汉娜说。“所以我就喜欢他。我自己也俗气。跟他说话，用不着先在心里掂量，这对我大有好处。我同他交上朋友了，莉拉，你听了准不吃惊。他近来害了支气管炎，跑腿买东西的事一直是我替他办的；找头里要是有几个铜板，他就赏我当辛苦钱，只有一样条件：星期天不许投进奉献盘里去。”
+
+“要是真有其事——我看未必——那你可就太不谨慎了。就没有旁人替他跑腿吗？”
 
 ===Original===
 “Not a soul, poor old dear. He looks after the house himself, and very neat and clean it is, in spite of the cats.”
@@ -3914,11 +3914,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “That the truest part of a perfectly true tale. Funny, isn’t it? It pleases him and I don’t mind a bit. It doesn’t often come to more than twopence halfpenny, because I do some juggling with sixpences and threepenny-bits.”
 
 ===Chinese===
-“要是真有其事——我看未必——那你可就太不谨慎了。就没有旁人替他跑腿吗？”
-
 “一个人也没有，可怜的老宝贝儿。家务是他自己张罗的，屋里收拾得干干净净，猫再多也不乱。”
 
 “那就更不谨慎了。当然了，你拿他的钱这话，我才不信呢。”
+
+“这桩千真万确的事里，偏偏数这一节最真。好笑吧？他高兴，我也一点儿不别扭。数目难得超过两个半便士，因为我会拿六便士和三便士的小银币变变戏法。”
 
 ===Original===
 “Well, you’d better be careful. You were not engaged to look after the neighbours and, from what I remember of the man, I don’t think Mr. Corder would approve of the acquaintance.”
@@ -3928,11 +3928,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “Oh, well,” Lilla sighed, “it’s no good talking to you. You’ll go your own way and you’ll come to grief and it will be most unpleasant for me.”
 
 ===Chinese===
-“这桩千真万确的事里，偏偏数这一节最真。好笑吧？他高兴，我也一点儿不别扭。数目难得超过两个半便士，因为我会拿六便士和三便士的小银币变变戏法。”
-
 “那你可得当心着点儿。雇你又不是叫你照应街坊。照我记忆里那人的样子，科德先生不会赞成你们这门来往。”
 
 “啊，”汉娜说，“这正是我得分的所在。我袖子里恰好藏着一张王牌，到了用得着的时候，它自然会出来。不瞒你说，我正盼着那一刻呢。”
+
+“唉，”莉拉叹了口气，“跟你说也是白说。你由着性子走你的路，早晚栽个大跟头，到时候难堪的是我。”
 
 ===Original===
 “We have to bear each other’s burdens, dear,” Hannah said quietly. “And I’ll have another crumpet, if I may. They’re so beautifully buttery.”
@@ -3942,11 +3942,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “And a crumpet that isn’t swimming in butter is about as much use as a ship in dry dock. I’ll try that little aphorism on Uncle Jim﻿—if it is an aphorism. I’ll look it up. If you want to give me a Christmas present, Lilla, give me a dictionary.”
 
 ===Chinese===
-“唉，”莉拉叹了口气，“跟你说也是白说。你由着性子走你的路，早晚栽个大跟头，到时候难堪的是我。”
-
 “咱们总得彼此担当重担呀，亲爱的，”汉娜轻轻地说。“劳驾，再给我一块烤饼。这黄油抹得真叫漂亮。”
 
 “只怕顶不消化。我可不敢碰。”
+
+“再说，一块不泡在黄油里的烤饼，就跟旱船坞里的船一样，派不上半点用场。这句小格言我要拿去在吉姆舅舅面前试试——要是它算得上格言的话。我要去查一查。莉拉，你要想送我圣诞礼物，就送我一册辞典吧。”
 
 ===Original===
 “Mr. Corder must have dozens of dictionaries.”
@@ -3956,11 +3956,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 Lilla pretended not to hear this remark. “I’m going to give you one of these little bags. And now,” Hannah was waiting for this, “what do you want my advice about?”
 
 ===Chinese===
-“再说，一块不泡在黄油里的烤饼，就跟旱船坞里的船一样，派不上半点用场。这句小格言我要拿去在吉姆舅舅面前试试——要是它算得上格言的话。我要去查一查。莉拉，你要想送我圣诞礼物，就送我一册辞典吧。”
-
 “科德先生家里的辞典，少说也有一打。”
 
 “可那些还不是我的——暂时还不是，”汉娜说。
+
+莉拉只当没听见这句话。“我打算送你一只这样的小袋袋。好了，”汉娜等的正是这一句，“你要我拿主意的是什么事？”
 
 ===Original===
 “No, no, I’m not going to worry you, but,” she leaned forward eagerly, “I must just ask you one question. Have you ever heard that Mr. Corder walks in his sleep? That’s my one hope, Lilla. Did Mrs. Corder ever complain of that, among other things?”
@@ -3970,11 +3970,11 @@ Lilla pretended not to hear this remark. “I’m going to give you one of these
 “There’s a skeleton in every cupboard. Now I wonder how that saying arose. We go on, using these expressions, part of our common heritage, Lilla﻿—”
 
 ===Chinese===
-莉拉只当没听见这句话。“我打算送你一只这样的小袋袋。好了，”汉娜等的正是这一句，“你要我拿主意的是什么事？”
-
 “不不，我不拿这个烦你了。不过，”她急切地探过身来，“我只求你答一个问题。你可曾听说，科德先生有梦游的毛病？莉拉，这是我唯一的指望。科德太太那一肚子的抱怨里，可曾有过这一条？”
 
 “科德太太从来什么也不抱怨。她有什么可抱怨的？”
+
+“哪一口壁橱里都藏着一具骷髅。我倒想琢磨琢磨，这句俗话是怎么兴起来的。我们至今还说这些话，都是咱们共有的家底，莉拉——”
 
 ===Original===
 “I wish you wouldn’t harp so much on being common, but just keep the fact to yourself.”
@@ -3984,11 +3984,11 @@ Hannah put down her cup with a shaking hand. “You shouldn’t make me laugh wh
 “I don’t see what you want with a dictionary, and I haven’t a skeleton in my cupboard and I don’t believe there’s one in Robert Corder’s. You’d better speak plainly, Hannah.”
 
 ===Chinese===
-“哪一口壁橱里都藏着一具骷髅。我倒想琢磨琢磨，这句俗话是怎么兴起来的。我们至今还说这些话，都是咱们共有的家底，莉拉——”
-
 “我希望你别老把俗字挂在嘴边，这一节，自己心里收着就好。”
 
 汉娜端着茶杯的手一抖，把杯子放下了。“你也不该趁我喝着茶逗我笑哇。哦，莉拉，你可真是个宝贝！好，我不挂了。可它终归是咱们家底的一部分，你我谁也说不清它的来路。对了，我想要的那种辞典，就是能把这些来历讲给你听的那种。只怕价钱不便宜呢。”
+
+“我不明白你要辞典做什么。我的壁橱里没有骷髅，我也不信罗伯特·科德的壁橱里有。汉娜，你有话还是直说吧。”
 
 ===Original===
 “I’ll speak as plainly as I can without being improper, though, really it wasn’t so very improper because I pretended to be asleep, as any nice woman would, but imagine my horror when Mr. Corder opened my bedroom door and came and had a look at me. It wasn’t a long look, and I don’t wonder, but a look it was! Now, how can you explain that?”
@@ -3998,11 +3998,11 @@ Hannah put down her cup with a shaking hand. “You shouldn’t make me laugh wh
 Hannah looked disappointed. “I thought it was very funny at the time. I must have told it badly. I haven’t been very successful with my stories lately. And it would have been funnier still if I’d just opened an eye and winked at him. I meant to put that in when I told you and I forgot. Well, I must go back and call on Mr. Samson. He would have seen the joke. The good jokes, Lilla, are the ones in which character and circumstances conflict humorously and Mr. Samson would appreciate this one.”
 
 ===Chinese===
-“我不明白你要辞典做什么。我的壁橱里没有骷髅，我也不信罗伯特·科德的壁橱里有。汉娜，你有话还是直说吧。”
-
 “只要不失体统，我能说多明白就说多明白。不过说真的，这事也谈不上怎么失体统，因为我一直装睡来着——凡是正经女人都会这么办——你倒想象想象我的惊骇吧：科德先生推开我的卧房门，走进来端详了我一眼。那一眼并不长，这也难怪，可总归是看了我一眼！你说，这可怎么解释？”
 
 “我解释不了，”莉拉慢慢地说，“可我敢保你解释得了。汉娜，跟我耍这些花招没有用；真有其事的话，你也决不会告诉我。我希望你别的谁也别耍。一来，这些把戏粗俗；二来，它们并不可笑。”
+
+汉娜一脸失望。“我当时觉得可笑极了。一定是我讲砸了。近来我讲笑话老不走运。再说，我当时要是睁开一只眼，冲他挤一挤，还要更好笑呢。本来打算讲给你的时候补上这一笔，偏偏忘了。唉，我该回去拜访桑普森先生了，换了他，准能领会这个笑话。顶好的笑话，莉拉，是性格同境况可笑地相冲突的那种，这一个，桑普森先生一定赏识。”
 
 ===Original===
 “For goodness sake, don’t tell him!” Lilla exclaimed. “If he thinks you’re that kind of woman﻿—”
@@ -4012,11 +4012,11 @@ Hannah looked disappointed. “I thought it was very funny at the time. I must h
 “But what’s the real explanation?” Lilla asked, almost wistfully.
 
 ===Chinese===
-汉娜一脸失望。“我当时觉得可笑极了。一定是我讲砸了。近来我讲笑话老不走运。再说，我当时要是睁开一只眼，冲他挤一挤，还要更好笑呢。本来打算讲给你的时候补上这一笔，偏偏忘了。唉，我该回去拜访桑普森先生了，换了他，准能领会这个笑话。顶好的笑话，莉拉，是性格同境况可笑地相冲突的那种，这一个，桑普森先生一定赏识。”
-
 “老天爷，千万别告诉他！”莉拉嚷了起来。“他要拿你当了那种女人——”
 
 “我一向是个什么样的女人，他一清二楚——这一点可比你强，亲爱的莉拉。”
+
+“可真正的解释究竟是什么呢？”莉拉几乎带着几分怅惘问道。
 
 ===Original===
 “Family secrets, family secrets!” Hannah said. “I’ve kept yours and I’m going to keep the Corders’.”
@@ -5036,7 +5036,7 @@ Doris turned aside with a giggle. She was embarrassed by the presence of the min
 
 “圣诞布丁该搅起来了，”有一回，汉娜对他说。“要不要现在就把您那一下搅了？”
 
-“您的那一下？”
+“我那一下？”
 
 “人人都得搅一下，图个吉利。”
 
@@ -5142,7 +5142,7 @@ Miss Mole was feeling rather gay and conceited after her tea with Mr. Blenkinso
 
 ===Chinese===
 
-汉娜对生活向来照它本来的样子全盘收下，不完美她也认了；但这并不妨碍她用自己的那套方式去琢磨人的存在。在小事里找乐趣、找刺激——因为没有别的东西可找；眼见身边的人也如法炮制，虽然在她看来，他们用的心思没她那么足——她仍旧免不了纳闷：世人对人类的要求，莫非还不止于此？又或者，只要弄到了糊口的食物、栖身的屋顶，再加上碰巧撞见的乐子，人就算把该办的事都办完了？罗伯特·科德可以把自己看作一个身负明确使命、与邪恶对垒的人；威尔弗里德呢，或许正有点不好意思地盼着减轻世人的皮肉之苦；而芸芸众生则同她一个样，只是没有她那几分独得的禀赋，从一件件小事凑成的一天，熬到下一天，躲过了灾殃便感激不尽，得了太平更是谢天谢地、谢得叫人心酸；可在一个见识过日月星辰列队行进、见识过春之奇迹与秋之华彩的世界上，这两足动物跑来跑去操持的种种营生，总显得不够分量。他们为一些明摆着无关宏旨的东西劳神，比如说褥子；为一点小小的消遣兴奋，比如说同布伦金索普先生吃茶；他们还把光阴——那光阴照说理应献给某种更崇高的目标——浪费在试做新式发型上，好造福一个根本不会留意他们的陌生水手。可这些更高的目标究竟是什么？除了思想者与创造者那一小撮，又有谁在追求它们？而对这些追求者来说，他们自己的心血，会不会有时候也显得同汉娜·莫尔眼里自己的功劳一样无足轻重？她羡慕艺术家，羡慕他们目标明确、自认非做不可的工作；不过羡慕是她从不容许自己久存的情感之一；待到她明白过来——她在自己的天地里也该是个艺术家，说实在的，她为当这个艺术家几乎已经竭尽全力；而她操劳的成果，只要还算好，就决不比一幅荷兰室内画更该受人小觑，谁叫它画的不是诸天神祇呢——那份羡慕便烟消云散了。
+汉娜对生活向来照它本来的样子全盘收下，不完美她也认了；但这并不妨碍她用自己的那套方式去琢磨人的存在。在小事里找乐趣、找刺激——因为没有别的东西可找；眼见身边的人也如法炮制，虽然在她看来，他们用的心思没她那么足——她仍旧免不了纳闷：世人对人类的要求，莫非还不止于此？又或者，只要弄到了糊口的食物、栖身的屋顶，再加上碰巧撞见的乐子，人就算把该办的事都办完了？罗伯特·科德可以把自己看作一个身负明确使命、与邪恶对垒的人；威尔弗里德呢，或许正有点不好意思地盼着减轻世人的皮肉之苦；而芸芸众生则同她一个样，只是没有她那几分独得的禀赋，从一件件小事凑成的一天，熬到下一天，躲过了灾殃便感激不尽，得了太平更是谢天谢地、谢得叫人心酸；可在一个见识过日月星辰列队行进、见识过春之奇迹与秋之华彩的世界上，这两足动物跑来跑去操持的种种营生，总显得不够分量。他们为一些明摆着无关宏旨的东西劳神，比如说床垫；为一点小小的消遣兴奋，比如说同布伦金索普先生吃茶；他们还把光阴——那光阴照说理应献给某种更崇高的目标——浪费在试做新式发型上，好造福一个根本不会留意他们的陌生水手。可这些更高的目标究竟是什么？除了思想者与创造者那一小撮，又有谁在追求它们？而对这些追求者来说，他们自己的心血，会不会有时候也显得同汉娜·莫尔眼里自己的功劳一样无足轻重？她羡慕艺术家，羡慕他们目标明确、自认非做不可的工作；不过羡慕是她从不容许自己久存的情感之一；待到她明白过来——她在自己的天地里也该是个艺术家，说实在的，她为当这个艺术家几乎已经竭尽全力；而她操劳的成果，只要还算好，就决不比一幅荷兰室内画更该受人小觑，谁叫它画的不是诸天神祇呢——那份羡慕便烟消云散了。
 
 拿定主意要当一个凭良心的艺术家，这主意叫人振奋，尤其因为它要求道出的，须是她自己对“非国教牧师的女管家该当何等样人”的见解，而不是罗伯特·科德的见解。想到迎合他的观念便是失忠，倒叫人心安；因为在她同罗伯特·科德的相处里，她有时自觉有罪。她素来夸口说无论谁都能喜欢，偏偏没有试着去喜欢他；然而威尔弗里德对她讲过，稍稍鼓一鼓他，于大家的福利非浅。可艺术家不问大家的福利。最好的作品从来不是那么做出来的；于是汉娜觉得自己尽可以照旧不喜欢罗伯特·科德，并且从这门功课里汲取一种特殊的快乐——她疑心，他正开始从对她的不喜欢里汲取同样的快乐。掩饰心绪，她比他高明；样样都比他高明，她相信；她的快乐会随着她藏得越深、他露得越多而成比例地增长。这份欢喜必须容她受用，她对自己说：再说，为了臆想中的来日之善而违逆天性，天下没有比这更危险的事；倘若来日之善非考虑不可，那么，叫一副独立的心智去撞一撞他的心智，对罗伯特·科德和他一家，还有什么比这更好的呢？
 
@@ -5516,7 +5516,7 @@ This was to write her little letter of thanks to Mrs. Spenser-Smith, as Robert 
 
 ===Chinese===
 
-差事便是：照罗伯特·科德的指示，用第一人称，给斯宾塞-史密斯太太写一封小小的道谢信，而且要写得感激不尽，感激得叫莉拉恼得脸上飞红、把信瞒着欧内斯特；她还打算添上一句威吓：莉拉倘若存心在霍华德的事上兴风作浪，她这位亲爱的表妹自会知道怎样替她也造出一浪来。可是这件事比她料想的难，写出来的稿子叫她撕了。莉拉兴许会亲自寻到贝雷斯福德路来，自信什么事都摆布得平，还要追问到底出了什么事。倒不如登门去见她：递给她一条说得过去的开罪缘由；撒下几处话头，任莉拉从里头拣一条自认为最不扎耳的；让她确凿无疑地明白，谁要朝她这般牵肠挂肚的一家人愤然一刺，汉娜必有还手的一击；再教莉拉对着这份忠心纳罕不止。莉拉宁可把天大的义愤都咽下去，也不肯让人知道她同可怜的莫尔小姐沾亲带故。她若打一开始就懊恼地声明白己不过是一门远亲，倒还聪明些；如今她可得顶着势利眼的罪名，还受着这罪名属实之苦；顶着行骗的罪名，还得百般开脱，开脱了也没人肯信。
+差事便是：照罗伯特·科德的指示，用第一人称，给斯宾塞-史密斯太太写一封小小的道谢信，而且要写得感激不尽，感激得叫莉拉恼得脸上飞红、把信瞒着欧内斯特；她还打算添上一句威吓：莉拉倘若存心在霍华德的事上兴风作浪，她这位亲爱的表妹自会知道怎样替她也造出一浪来。可是这件事比她料想的难，写出来的稿子叫她撕了。莉拉兴许会亲自寻到贝雷斯福德路来，自信什么事都摆布得平，还要追问到底出了什么事。倒不如登门去见她：递给她一条说得过去的开罪缘由；撒下几处话头，任莉拉从里头拣一条自认为最不扎耳的；让她确凿无疑地明白，谁要朝她这般牵肠挂肚的一家人愤然一刺，汉娜必有还手的一击；再教莉拉对着这份忠心纳罕不止。莉拉宁可把天大的义愤都咽下去，也不肯让人知道她同可怜的莫尔小姐沾亲带故。她若打一开始就懊恼地声明自己不过是一门远亲，倒还聪明些；如今她可得顶着势利眼的罪名，还受着这罪名属实之苦；顶着行骗的罪名，还得百般开脱，开脱了也没人肯信。
 
 ===Original===
 
@@ -5744,7 +5744,7 @@ At this signal, Hannah and Doris loaded the tray with turkey, greens, potatoes, 
 
 得了这声号令，汉娜和多丽丝把托盘装满：火鸡、青菜、土豆、肉汁、调味酱；吉姆舅舅不知打哪儿悄没声地出现了，一伸手把重担接了过去。内兄这般殷勤出力，罗伯特·科德瞧着并不全然痛快；这几乎可以解作一记责备，好在他就“巧手人”说了句小笑话岔了过去，吉姆舅舅咕哝道：托盘太沉，女人家端不动。
 
-“可这全凭窍门，全凭窍门，”罗伯特·科德叫他放一心。“受过训练的护士——那是多了不起的女人——能毫不费力地抱起一个大男人。”
+“可这全凭窍门，全凭窍门，”罗伯特·科德叫他放心。“受过训练的护士——那是多了不起的女人——能毫不费力地抱起一个大男人。”
 
 ===Original===
 
@@ -6073,7 +6073,7 @@ Ruth had her own troubles about the party. There was the usual trouble about Eth
 
 ===Chinese===
 
-关于宴会，露丝有她自己的一肚子心事。老一套的心事是埃塞尔：她咯咯地笑，神气甜得过头，零碎首饰挂得太多，回家之后多半还要闹一场性子；一桩难处是，得对自己硬说父亲从来是个乐乐呵呵的人，还得竭力不为他那身常礼服暗暗害臊；再一桩失望是，吉姆舅舅赴宴没有晚礼服可穿——更糟的是，他乐呵呵地就招认了，说晚礼服这东西，他已多年没有一件——而同这层忧虑结成一路的，还有莫尔小姐那条镶煤玉边的黑绸裙。埃塞尔的中国绸，是一位上礼拜堂的、热心帮忙的小裁缝匆匆赶制出来的；露丝那条，则由莫尔小姐收了尾；这是她们有生以来顶像样的两条裙子。霍华德穿的是晚宴便服；可贝雷斯福德路这一支人马的体面，全要叫吉姆舅舅那身蓝哔叽和莫尔小姐那身黑绸断送干净。父亲那身常礼服倒还不甚要紧：人们看惯了，况且他是位牧师；可是一位顶得宠的舅舅，一身蓝哔叽，袖子还偏短，再加上莫尔小姐——她原向露丝许过愿，说事后她们要就这场宴会编出百样笑话来，越是对它恨得深，到头捞着的乐子就越多——若是露出一身管家婆气，吉姆舅舅呢，浑身上下没一处对景，这两位就要把那两身漂亮的新裙子衬成笑柄；两身裙子也只好显出本相——本来就是两桩阴差阳错的偶然。什么事也不能十全，露丝凄凄惶惶地想。这是她一辈子想望的那条赴宴裙，她眼巴巴想穿上它，哪怕长辈们要给它摆的陪衬叫人难受；可莫尔小姐形容那条平绒裙，说它是留着穿另一种场合的——那条裙子嫌太艳的场合——这番话没能把她哄过。她知道莫尔小姐是背地里为斯宾塞-史密斯家的宴会做的这条裙，必定熬到深更半夜才赶完工。裙子也实在好看：深珊瑚的颜色，衬露丝苍白的双颊正相宜；还有一条相配的发带——莫尔小姐事事都记得——这份礼物，只怕花掉了她省不出来的钱。她觉得理应穿它；她可以向吉姆舅舅解释，再说他横竖不会留意。她把两条裙子并排摊在床上，先定下这条，又改定那条。可她不由自主地想：莫尔小姐若把这份工夫、这笔钱花在自己身上，此刻的露丝还要快活些——这念头可恶，更是负心；她正穿着衬裙站在那里，给这进退两难的别扭憋得几乎要哭，莫尔小姐上楼换衣裳，顺路进来瞧了一眼，悄悄拿起那条平绒裙，替她挂了起来。
+关于宴会，露丝有她自己的一肚子心事。老一套的心事是埃塞尔：她咯咯地笑，神气甜得过头，零碎首饰挂得太多，回家之后多半还要闹一场性子；一桩难处是，得对自己硬说父亲从来是个乐乐呵呵的人，还得竭力不为他那身常礼服暗暗害臊；再一桩失望是，吉姆舅舅赴宴没有晚礼服可穿——更糟的是，他乐呵呵地就招认了，说晚礼服这东西，他已多年没有一件——而同这层忧虑结成一路的，还有莫尔小姐那条镶煤玉边的黑绸裙。埃塞尔的中国绸，是一位上礼拜堂的、热心帮忙的小裁缝匆匆赶制出来的；露丝那条，则由莫尔小姐收了尾；这是她们有生以来顶像样的两条裙子。霍华德穿的是晚礼服；可贝雷斯福德路这一支人马的体面，全要叫吉姆舅舅那身蓝哔叽和莫尔小姐那身黑绸断送干净。父亲那身常礼服倒还不甚要紧：人们看惯了，况且他是位牧师；可是一位顶得宠的舅舅，一身蓝哔叽，袖子还偏短，再加上莫尔小姐——她原向露丝许过愿，说事后她们要就这场宴会编出百样笑话来，越是对它恨得深，到头捞着的乐子就越多——若是露出一身管家婆气，吉姆舅舅呢，浑身上下没一处对景，这两位就要把那两身漂亮的新裙子衬成笑柄；两身裙子也只好显出本相——本来就是两桩阴差阳错的偶然。什么事也不能十全，露丝凄凄惶惶地想。这是她一辈子想望的那条赴宴裙，她眼巴巴想穿上它，哪怕长辈们要给它摆的陪衬叫人难受；可莫尔小姐形容那条平绒裙，说它是留着穿另一种场合的——那条裙子嫌太艳的场合——这番话没能把她哄过。她知道莫尔小姐是背地里为斯宾塞-史密斯家的宴会做的这条裙，必定熬到深更半夜才赶完工。裙子也实在好看：深珊瑚的颜色，衬露丝苍白的双颊正相宜；还有一条相配的发带——莫尔小姐事事都记得——这份礼物，只怕花掉了她省不出来的钱。她觉得理应穿它；她可以向吉姆舅舅解释，再说他横竖不会留意。她把两条裙子并排摊在床上，先定下这条，又改定那条。可她不由自主地想：莫尔小姐若把这份工夫、这笔钱花在自己身上，此刻的露丝还要快活些——这念头可恶，更是负心；她正穿着衬裙站在那里，给这进退两难的别扭憋得几乎要哭，莫尔小姐上楼换衣裳，顺路进来瞧了一眼，悄悄拿起那条平绒裙，替她挂了起来。
 “可是莫莉——！”露丝嚷道。
 
 ===Original===
@@ -6090,7 +6090,7 @@ Ruth had her own troubles about the party. There was the usual trouble about Eth
 “可为另一条，你把指头也做断过的。”
 “那条嘛，下星期‘什么什么家’的宴会上穿。本不该拿它给你当圣诞礼的，可我手里又没有别的。我早该料到，你那副非国教良心，准要为它受煎熬。”
 “我才没有什么非国教良心呢！”
-“那就穿你舅舅的常礼服去，”汉娜说。
+“那就穿你舅舅送的那条裙子去，”汉娜说。
 
 ===Original===
 
@@ -6752,7 +6752,7 @@ Nevertheless, her future had to be thought of and when they alighted at the end 
 
 “太爱凭一句话口头说定就算数了。我敢说他必会给你好好出主意，而且看我面上，只收一个象征性的小数目。”
 
-“谢谢您，”汉娜说。怀亚特先生她是见过的，奉献捐盘正是他端着转的：会众里穷一些的人家，他从不肯悄悄滑过去——欧内斯特·斯宾塞-史密斯端盘子时，倒是当心绕开穷人的；此人口袋慷慨与否、见识开明与否，她一概存疑。她抬头瞥了一眼走在一旁的罗伯特·科德：大步流星，对自己和他那方寸小天地满有把握，跨过他看不见的冰隙，对迎面的乌云视而不见，和和气气地陪着一个女人——她的贞洁他是认定了的，因为凡是正派有用的女人，自然都贞洁——汉娜的长鼻子便扭出了它那讥诮的弯儿。罗伯特·科德前头还有好几场震动在等着；可她想，他最重的苦楚，将来自会来自这样一段记忆：他曾经对那个坏女人莫尔小姐，一步一步地心软下来。
+“谢谢您，”汉娜说。怀亚特先生她是见过的，奉献捐盘正是他端着转的：会众里穷一些的人家，他从不肯悄悄滑过去——欧内斯特·斯宾塞-史密斯端盘子时，倒是当心绕开穷人的；此人口袋慷慨与否、见识开明与否，她一概存疑。她抬头瞥了一眼走在一旁的罗伯特·科德：大步流星，对自己和他那方寸小天地满有把握，跨过他看不见的冰隙，对迎面的乌云视而不见，和和气气地陪着一个女人——她的贞洁他是认定了的，因为凡是正派有用的女人，自然都贞洁——汉娜的长鼻子便扭出了它那讥诮的弯儿。罗伯特·科德前头还有好几场震动在等着；可她想，他最重的苦楚，将来自这样一段记忆：他曾经对那个坏女人莫尔小姐，一步一步地心软下来。
 
 ## XXX / 第三十章
 
@@ -6920,7 +6920,7 @@ Robert Corder did not fail in his response. “There is no need for Ethel to dis
 “I should think it’s more than likely,” Hannah said. She glanced at the clock. “I must write a letter before I go to bed. I shall just have time to catch the post. Good night, Mr. Corder.” She hesitated and said, with the timidity he found very becoming in her, “I shall tell your daughters they must try to be as brave as you are,” but as she left the study, she was telling herself that one of his children was free and she must do what she could to secure liberty for the others.
 
 ===Chinese===
-罗伯特·科德果然不负所望地接了茬。“埃塞尔不必自寻苦恼，”他说，“这事交给我。明天我就去看斯宾塞-史密斯太太。我想，家家都有一本难念的经，往后她说不定也会推上几桩自己的。”
+罗伯特·科德果然不负所望地接了茬。“埃塞尔不必自寻苦恼，”他说，“这事交给我。明天我就去看斯宾塞-史密斯太太。我想，家家都有一本难念的经，往后她说不定也会摊上几桩自己的。”
 
 “依我看，多半免不了，”汉娜说。她瞥了一眼挂钟。“睡觉前我还得写一封信，赶邮班还来得及。晚安，科德先生。”她顿了顿，又带着那种他看她极顺眼的怯意说：“我会告诉您的两位小姐，叫她们也学一学您这样的勇敢。”可走出书房的时候，她心里正对自己念叨：他的孩子里，已经有一个得了自由，其余几个的自由，她必须尽力去成全。
 
@@ -7104,7 +7104,7 @@ Ruth made no reply to that; there was none to make and she did not refer to past
 
 ===Chinese===
 
-“你总可以给我一点暗示吧，你们干吗打碎那扇窗户？事情出在拉德斯托吗？”
+“你总可以给我一点暗示吧，你干吗打碎那扇窗户？事情出在拉德斯托吗？”
 
 “半个暗示也不给，”汉娜说。“你怎么不给自己编些故事？我就非编不可。”
 
@@ -7218,7 +7218,7 @@ She admitted to being tired and Mr. Samson growled his anxiety about her; he ha
 
 ===Chinese===
 
-吉姆舅舅（Uncle Jim）动身、威尔弗里德（Wilfrid）归来之间的那几天里，科德家浮着一层不寻常的甜意。霍华德（Howard）闯了祸，父亲却隐忍着不叫埃塞尔（Ethel）受苦，埃塞尔感激父亲，摇身变作了慈纵的父母跟前一个满面晴光的女儿；露丝（Ruth）却怀着那股既令汉娜（Hannah）欢喜又叫她心酸的冷峭，把眼下的好时光一一收进珍藏，因为她不信好日子能长久。罗伯特·科德（Robert Corder）却是选定了一种姿态，并且始终保持着。汉娜这个人，只要寻得出一个坏动机，就断不肯归他一个好动机；她把这份一如既往看作他自我保护本能的产物——那本能在警告他：这出戏既要演，就得一刻不停地演到底。不出几天，他已同角色融为一体，她不由纳闷：霍华德那样待他，他可曾真有过切肤之痛？那件事的言外之意，可曾真正进到他心里？他的性子古怪；纵然他人性的弱点一样不缺，她却不能相信他是个十足的真。她常对自己说，他是一只绝妙的木偶，像人像得骗得过大多数人；可等他一跨进家门，她又不得不承认，她分明感觉到他的人格。埃塞尔讨好他，讨得心花怒放；露丝警戒着，时时挑剔；汉娜自己也向他纳了一份贡——看他行事，猜他眼色的用意，预支他将要出口的话，看得又恼又乐——这决计不是对着一只木偶才有的反应。凡投合他口味的暗示，他吸纳起来如水着色一般容易；可他对旁人必定也有几分感召之力，不然人们不会寻上门去，去时还得了安慰。这是个要花一辈子才解得开的谜，而汉娜怕自己命里的沙已所剩无几——因为埃塞尔的好脾气，并不全是父亲宽纵之功——她眼看时光无声地溜走，一时恼，一时又觉得好笑：皮尔格林先生（Mr. Pilgrim）只消三言两语，就能把这家的朋友变作一个人人躲让的人物，而她的操持、她的节俭、她的厨艺、她的见识，凡此种种使她于这家人有用的东西，却不会因此挪动分毫。可她还有个表妹希尔达（Hilda），有她的一面之词，足与皮尔格林先生的一面之词相抗；挫败此人渐渐成了她赌一口气的事，她周身绷着一股紧张的警醒，除桑普森先生（Mr. Samson）外无人察觉。把一切原原本本说给他听，原该是桩宽心的事；他会听着，带着那种有益于人的不惊不诧；可他到底是太清明了，她没法把自己这点小小的秘密摊开在他眼下。说实在的，他是清醒得过了头，才领会不到：在他眼里不过是自然无害的口腹之欲的那点东西，对她原有过一种心灵的价值，她至今还在挣扎着保全它。
+吉姆舅舅（Uncle Jim）动身、威尔弗里德（Wilfrid）归来之间的那几天里，科德家浮着一层不寻常的甜意。霍华德（Howard）闯了祸，父亲却隐忍着不叫埃塞尔（Ethel）受苦，埃塞尔感激父亲，摇身变作了慈纵的父母跟前一个满面晴光的女儿；露丝（Ruth）却怀着那股既令汉娜（Hannah）欢喜又叫她心酸的冷峭，把眼下的好时光一一收进珍藏，因为她不信好日子能长久。罗伯特·科德（Robert Corder）却是选定了一种姿态，并且始终保持着。汉娜这个人，只要寻得出一个坏动机，就断不肯归他一个好动机；她把这份一如既往看作他自我保护本能的产物——那本能在警告他：这出戏既要演，就得一刻不停地演到底。不出几天，他已同角色融为一体，她不由纳闷：霍华德那样待他，他可曾真有过切肤之痛？那件事的言外之意，可曾真正进到他心里？他的性子古怪；纵然他人性的弱点一样不缺，她却不能相信他是个十足的真人。她常对自己说，他是一只绝妙的木偶，像人像得骗得过大多数人；可等他一跨进家门，她又不得不承认，她分明感觉到他的人格。埃塞尔讨好他，讨得心花怒放；露丝警戒着，时时挑剔；汉娜自己也向他纳了一份贡——看他行事，猜他眼色的用意，预支他将要出口的话，看得又恼又乐——这决计不是对着一只木偶才有的反应。凡投合他口味的暗示，他吸纳起来如水着色一般容易；可他对旁人必定也有几分感召之力，不然人们不会寻上门去，去时还得了安慰。这是个要花一辈子才解得开的谜，而汉娜怕自己命里的沙已所剩无几——因为埃塞尔的好脾气，并不全是父亲宽纵之功——她眼看时光无声地溜走，一时恼，一时又觉得好笑：皮尔格林先生（Mr. Pilgrim）只消三言两语，就能把这家的朋友变作一个人人躲让的人物，而她的操持、她的节俭、她的厨艺、她的见识，凡此种种使她于这家人有用的东西，却不会因此挪动分毫。可她还有个表妹希尔达（Hilda），有她的一面之词，足与皮尔格林先生的一面之词相抗；挫败此人渐渐成了她赌一口气的事，她周身绷着一股紧张的警醒，除桑普森先生（Mr. Samson）外无人察觉。把一切原原本本说给他听，原该是桩宽心的事；他会听着，带着那种有益于人的不惊不诧；可他到底是太清明了，她没法把自己这点小小的秘密摊开在他眼下。说实在的，他是清醒得过了头，才领会不到：在他眼里不过是自然无害的口腹之欲的那点东西，对她原有过一种心灵的价值，她至今还在挣扎着保全它。
 
 她自认乏了，桑普森先生便把这份牵挂咆哮了出来；他早对那个捶着《圣经》讲道的家伙说过，她这样的人值得好好照看；若不是有菲特小姐（Miss Fitt）和那个病恹恹的小丫头在场，他还有的是话要讲。他不想惹是非，惹出来是要落到那家人头上的。再说，科德先生凑的是什么热闹，鼻子伸进门来，把桑普森先生的午觉都搅了？他若不是当成了送猫食的，才不会去开门；倒好，那人站在台阶上，一脸的得意，竭力装出一副报喜天使的架势。
 
@@ -7760,7 +7760,7 @@ She had another proof of this in the information Ruth gave her, later, about Mr.
 
 “要是能带上你，我就更快活些。再过一两个月，也许咱们过河去，寻樱草花和紫罗兰去。”
 
-“复活节放假的时候？”
+“复活节假期里？”
 
 ===Original===
 “If we can,” Hannah said, wondering where she would be by that time.
@@ -7918,7 +7918,7 @@ Hannah raised her head. “Yes. Ethel. Trouble. Who made it?”
 It seemed to Hannah that all her work was undone. Here was Ruth, as nervous and unhappy as she had been three months ago, Ethel had bolted from her stable in search of Mr. Pilgrim, and Lilla’s spite, too great for her caution, had shaken Robert Corder’s growing trust of his housekeeper in some way yet to be discovered. And Mr. Blenkinsop had had a fruitless errand and never again would he come to Miss Mole for help, or give it to her in asking for it. She had seen him for the last time, perhaps. He had been good and kind, but he must have despised her and compared her unfavourably with Mrs. Ridding who was self-controlled. And how was he explaining her behaviour? He had asked no questions, but they must be knocking at his brain and he would have to answer them. She was indifferent about his answers, for who was he to criticise? It was a sense of loss that oppressed her when she went down the stairs to do what she could for Ruth. She had lost Mr. Blenkinsop, she had lost the remnants of her romance and some of her self-esteem, and she did not know what else she was going to lose when she encountered Mr. Corder. She had, too, a sense of shame from which she had been running all day and she must turn and face it when she was alone, stare it out of countenance, until it dwindled and then vanished. This she had not been able to do while Mr. Blenkinsop was near. His pained solemnity and mute desire to help had confused her mind, for he was connected with the shame, his presence had increased it, and she longed for the solitude of her bedroom, a hiding place for her wounds, towards which she had been making when the habit of thinking about Ruth had stopped her. And Ruth’s need had come at a fortunate moment: she realised that, in spite of her misery, and up sprang her resilient hopefulness. The disasters of this day might have their value﻿—all things had their value if they were properly used﻿—and who could handle them better than Hannah Mole? And whatever Robert Corder’s cause of complaint might be, she was ready to do battle with him.
 
 ===Chinese===
-“回家以后更糟。爸爸同埃塞尔吵了一架，她今晚去了皮尔格林先生的礼拜堂，还说她爱去几回就去几回，我也闹不清她回来了没有。我们这一天就是这么过的。你说，”露丝眼巴巴地问，“能不能把结尾给你收拾得好一点？霍华德那件事本来多叫人欢喜，可事情老是这样。讨厌的事说来就来，我们本来过得那么安生，是不是？”
+“回家以后更糟。爸爸同埃塞尔吵了一架，她今晚去了皮尔格林先生的礼拜堂，还说她爱去几回就去几回，我也闹不清她回来了没有。我们这一天就是这么过的。你说，”露丝眼巴巴地问，“能不能把结尾给收拾得好一点？霍华德那件事本来多叫人欢喜，可事情老是这样。讨厌的事说来就来，我们本来过得那么安生，是不是？”
 
 在汉娜看来，她苦心经营的一切全毁了。露丝还是三个月前那个神经紧张、愁眉不展的露丝；埃塞尔从她的厩里蹿了出去，寻皮尔格林先生去了；莉拉的恶意压过了她的谨慎，不知用哪种尚未显形的法子，动摇了罗伯特·科德对自家管家日渐增长的信任。布伦金索普先生呢，白白跑了一趟差事，往后再不会来找莫尔小姐帮忙，也不会借向她求助而帮她一把了。这也许是同他的最后一面。他一向厚道和善，可他必定看轻了她，拿她跟里丁太太相比——里丁太太是沉得住气的——比出了她的不如。他又会怎样替她的举动找解释呢？他一个问题也没问，可那些问题准在敲他的脑子，他非一一作答不可。他的答案如何，她毫不在意——他有哪门子资格挑剔？她下楼去为露丝尽一份力的时候，压着她的是一种失落感。布伦金索普先生失掉了，她那点风流余韵失掉了，几分自尊失掉了，等会儿撞上科德先生，还不知要再失掉什么。还有一层羞臊，她躲了它一整天，等独自一人时，必须回身迎上去，把它瞪到自惭形秽，直到它缩小，直到它消散。布伦金索普先生在跟前时，这件事她做不到。他那副痛楚的郑重，那无声的援手之意，搅得她心神不宁，因为他与那羞臊有牵连，他在场，羞臊便愈发见长；她只渴望卧房里那份独处，一个安放伤口的藏身之地——她本是一路朝它走去的，是惦念露丝的老习惯把她拦住了。而露丝的需要来得正是时候：她意识到这一点；尽管满心愁苦，那股韧性十足的希望倏地又蹿了起来。这一天的灾祸未必没有它们的用处——万物只要使得其法，都有其用处——又有谁比汉娜·莫尔更会使唤它们呢？无论罗伯特·科德抱怨的是什么，她都已备好与他一战。
 
@@ -8060,7 +8060,7 @@ Hannah controlled a smile and gave what was almost a sniff. “I don’t call Mr
 
 “我很失望，莫尔小姐。我本指望你帮腔，可看来随便哪个女人，见了没成家的男人，就没有不偏心向着他的。”
 
-汉娜忍住笑，鼻子里差点哼出声来。“皮尔格林先生算不算香饽饽，我自己也打问号，不过这不相干。跟她讲个条件：她不去他的礼拜堂，他要是想来，就让他上这儿来。她若会对腻他，这样腻得更快；若不会，又有什么法子？不，她决不能去他的礼拜堂。照着你们那几把宝座的，可是灼人的烈日光焰。”
+汉娜忍住笑，鼻子里差点哼出声来。“皮尔格林先生算不算香饽饽，我自己也打问号，不过这不相干。跟她讲个条件：她不去他的礼拜堂，他要是想来，就让他上这儿来。她若会腻烦他，这样腻得更快；若不会，又有什么法子？不，她决不能去他的礼拜堂。照着你们那几把宝座的，可是灼人的烈日光焰。”
 
 ===Original===
 “Could you﻿—” he hesitated, “would you speak to her yourself? She won’t listen to me. I used some strong expressions about Mr. Pilgrim.”
@@ -8118,7 +8118,7 @@ Ah, she thought, things were easy for people with an income they had not to earn
 
 听到这里，布伦金索普先生总算识趣，露出几分窘态。“我正在考虑，”他招认道。
 
-啊，她想，有进项而无需自己去挣的人，事情总归容易；他们尽可以冒险，不必怕露出马脚；可她自有她的补偿；譬如说，无论哪一天，在布伦金索普先生那里——他有母亲留下的遗产，假日又要多少有多少——都断不会有这一天在她身上的分量；而他，明明可能有自由，却永远处在仰人鼻息的状态里，任凭旁人的心血来潮与偏见摆布，也就尝不出这短暂可爱的小憩的全部滋味。这天地之宽，这田野——田浪轻轻漾向远方，颜色渐渐消融在山峦的淡蓝里，山影淡得几乎像云——给了汉娜一种心灵的自由，叫她身上的物质束缚显得无足轻重；她不羡慕布伦金索普先生；说实在的，她对他倒有几分怜悯。他物质上的锁链也许算不得什么，可他给自己锻造的精神锁链又是什么？她望着他，竭力不让这个问题在唇边成形；他朝她腼腆地一笑，仿佛知道她心里想的是什么，想要叫她安心。
+啊，她想，有进项而无需自己去挣的人，事情总归容易；他们尽可以冒险，不必怕露出马脚；可她自有她的补偿；譬如说，无论哪一天，在布伦金索普先生那里——他有母亲留下的遗产，假日又要多少有多少——都断不会有这一天在她身上的分量；而他，明明原本就可能享有自由，也就尝不出在长年累月仰人鼻息、受人喜怒偏见摆布的日子里，偷得这短暂可爱的一日小憩的全部滋味。这天地之宽，这田野——田浪轻轻漾向远方，颜色渐渐消融在山峦的淡蓝里，山影淡得几乎像云——给了汉娜一种心灵的自由，叫她身上的物质束缚显得无足轻重；她不羡慕布伦金索普先生；说实在的，她对他倒有几分怜悯。他物质上的锁链也许算不得什么，可他给自己锻造的精神锁链又是什么？她望着他，竭力不让这个问题在唇边成形；他朝她腼腆地一笑，仿佛知道她心里想的是什么，想要叫她安心。
 
 ===Original===
 
@@ -8480,7 +8480,7 @@ Ethel grew restive. “I know what you’re hinting at, and nobody wants to do y
 
 “可父亲不喜欢他。”
 
-“也许他会学着喜欢的，”汉娜满怀希望地说，“可你若把礼拜堂撇下了，他就不会了。说真的，这对皮尔格林先生实在不大公道，你知道。好了好了，别哭啊！你哭什么？”她问道；可一听埃塞尔回答，她立刻懊悔自己声音太尖了——那回答里满是对自己的不信任，又无可奈何地急于把这份不信任招认出来，听着叫人心酸。
+“也许他会学着喜欢的，”汉娜满怀希望地说，“可你若把礼拜堂撇下了，他就不会了。说真的，这对你父亲实在不大公道，你知道。好了好了，别哭啊！你哭什么？”她问道；可一听埃塞尔回答，她立刻懊悔自己声音太尖了——那回答里满是对自己的不信任，又无可奈何地急于把这份不信任招认出来，听着叫人心酸。
 
 ===Original===
 “Because Mr. Pilgrim may not come.”
@@ -8794,7 +8794,7 @@ If he had wanted Hannah to tell him everything, this was the way to do it. His c
 
 “或轻或重罢了，”他说，“就拿我来说，我愿意既往不咎。我按我所认识的你来评判你，莫尔小姐。我不问你一句话，我也什么都不想听你说。”
 
-他若是有心要汉娜把一切和盘托出，这正是顶灵的法子。他那屈尊俯就的架势，她几乎受不住了。她从前对他怀过的一切反感，全数卷土重来。她暗自揣度，自己那一小份产业，在他的宽大里占了几分分量；而他那句什么都不想听她说，恰恰成了叫她存心不让他遂愿的最强动机。看他招认之后狼狈不堪，那才值好大一笔钱呢；她此刻的心境，正渴求孤注一掷的痛快。她相信，只要能把自己做过的事对他直说，再向他担保一声：她连半个该死的都不在乎——她心里大半的伤痛便会痊愈。是啊，只要能把那个字眼说出口，保管她浑身通泰。可这之后呢？她无处可去，手头的钱又少得可怜，连吉布森太太家的门，如今也对她关闭了。她去不成那里；而无论走到哪儿，她都得把露丝撇下。
+他若是有心要汉娜把一切和盘托出，这正是顶灵的法子。他那屈尊俯就的架势，她几乎受不住了。她从前对他怀过的一切反感，全数卷土重来。她暗自揣度，自己那一小份产业，在他的宽大里占了几分分量；而他那句什么都不想听她说，恰恰成了叫她存心不让他遂愿的最强动机。看他听了她的招认之后狼狈不堪，那才值好大一笔钱呢；她此刻的心境，正渴求孤注一掷的痛快。她相信，只要能把自己做过的事对他直说，再向他担保一声：她连半个该死的都不在乎——她心里大半的伤痛便会痊愈。是啊，只要能把那个字眼说出口，保管她浑身通泰。可这之后呢？她无处可去，手头的钱又少得可怜，连吉布森太太家的门，如今也对她关闭了。她去不成那里；而无论走到哪儿，她都得把露丝撇下。
 
 ===Original===
 The tightness of her body slackened, her hands came together in front of her. “You are very generous,” she said, and some of her pleasure in offering that tribute was lost in her fear that it might be true, but her fear was not great: his generosity would cease when other people became aware of it. “One has one’s family pride, and after all, there wouldn’t be much sense in punishing me because of poor cousin Hilda. I’ve always been friends with her and I always shall be. I haven’t Mr. Pilgrim’s fear of contamination and I have none of his reforming spirit. And I’m very fond of her. There must be some reason why the naughty people are so much nicer than the others, and Hilda is one of the naughty, nice ones. But then, perhaps I’m prejudiced,” she added with a smile.

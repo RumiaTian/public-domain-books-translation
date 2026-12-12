@@ -1281,7 +1281,7 @@ Caught the same splendor and return’d the song;
 
 尼罗河自天界倾泻护佑的洪流，
 
-园圃种植（grow47）出草木之神。
+园圃种植47出草木之神。
 
 两股争衡的伟力激发着拜火教的信仰，
 
@@ -1507,7 +1507,7 @@ Palmyra brightens earth’s commercial zone
 
 狐狸自身亦逃离了镀金的巢穴，
 
-不重新持有从人类手中夺得的遗产；
+不再持有从人类手中夺得的遗产；
 
 田凫与爬虫避开受咒诅的居所，
 
@@ -2137,7 +2137,7 @@ Where, like her lark, gay Chaucer leads the lay,
 
 他们耕耘切实之物甚于浮华雅致，
 
-实乃为纠正昔日致命的过失（faults48），
+实乃为纠正昔日致命的过失48，
 
 当时受微薄金粉诱惑，竟遗忘了真金；
 
@@ -2553,7 +2553,7 @@ But bold and buoyant, with his sister Fame,
 
 璀璨的金星点缀银色的月牙光角。
 
-赫歇尔自身（himself49）驾驶冒险的战车升空，
+赫歇尔自身49驾驶冒险的战车升空，
 
 加入并侧护着你的行星阵列，
 

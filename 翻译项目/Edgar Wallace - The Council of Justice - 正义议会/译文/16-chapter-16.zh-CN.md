@@ -139,11 +139,12 @@ He spent much of his time chatting with the two warders. Strict sense of duty fo
 “When I am at liberty,” he said, “I will make you some recompense for your exemplary patience.”
 
 ===Chinese===
+
 行刑日前三天，典狱长通知曼弗雷德：请愿书虽已呈上，内政大臣却看不出有什么理由建议减刑。
 
 「我从没指望过缓刑。」他无动于衷地答道。
 
-他的许多时光都用来同两名看守闲谈。严格的职责感迫使他们只用单字作答，但他讲的那些天下奇域却听得他们津津有味。他们也在力所能及的范围内帮他消磨时光，他也很领受这份克刻的好意。
+他的许多时光都用来同两名看守闲谈。严格的职责感迫使他们只用单字作答，但他讲的那些天下奇域却听得他们津津有味。他们也在力所能及的范围内帮他消磨时光，他也很领受这份克制的好意。
 
 「你叫珀金斯。」一天他说。
 
@@ -377,6 +378,7 @@ He had a grim sense of humour, this fierce silent old man, and he turned on the 
 “I know,” said the minister simply, “and knowing, I am grateful.”
 
 ===Chinese===
+
 「回监狱去。」看守长厉声下令。管它雷不雷，他本想继续往前，可他看得出，这扇门几乎固若金汤。
 
 他回到亮处，浑身泥污，汗下如雨。
@@ -390,8 +392,6 @@ He had a grim sense of humour, this fierce silent old man, and he turned on the 
 「我想，您现在该明白他为什么不要礼拜了吧？」
 
 「我明白了。」教士简简单单地说，「明白了，我心存感激。」
-
----
 
 ===Original===
 Manfred felt himself caught in a net, deft hands loosened the straps at his wrists and lifted him to his feet. The place was filled with the pungent fumes of smoke.
@@ -509,6 +509,7 @@ As he sprang into his seat he turned to the dazed rustic.
 The car turned now in the direction of Walton, and after a short run, turned sharply toward the sea.
 
 ===Chinese===
+
 莱昂已经下了车，快步走向路当中那辆笨重的破车。
 
 他俯下身，飞快查看了一遍，把一样东西塞进那大车底下。他划着一根火柴，护住火苗，一面往后跑，一面拽住那个慢吞吞的乡巴佬，拖着他一起跑。
@@ -522,8 +523,6 @@ The car turned now in the direction of Walton, and after a short run, turned sha
 「告诉你的东家，我冒昧炸了他的车。」他说；随后，那人伸手像要抓他的胳膊，莱昂一把将他推了个趔趄，汽车碾着马车的残骸颠簸而过。
 
 汽车这时转向沃尔顿方向，跑了一小段，猛地一拐，朝大海而去。
-
----
 
 ===Original===
 Twenty minutes later two cars thundered along the same road, stopping here and there for the chief warder to ask the question of the chance-met pedestrian.

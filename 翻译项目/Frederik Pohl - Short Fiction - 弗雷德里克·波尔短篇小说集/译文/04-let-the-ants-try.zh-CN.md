@@ -53,9 +53,6 @@ Gordy crossed his hands like a lean Buddha.
 “你有一件可以当武器使的东西。战前你给华盛顿写过信，说——”
 
 “战争已经结束了，”萨尔瓦·戈迪（Salva Gordy）说。政府的人叹口气，又试了一回，终究还是走了。他再没来过。戈迪想，那人回去一汇报，这项东西毫无疑问就被当作疯子的胡话销了案；反正，它就是那种性质的发现。
-
----
-
 ===Original===
 It was May when John de Terry appeared. Gordy was spading his garden. “Give me something to eat,” said the voice behind Gordy’s back.
 
@@ -112,7 +109,7 @@ De Terry grimaced. “Mutation?”
 ===Chinese===
 那天下午，两人在春日的阳光里一起流汗，戈迪发现一个人干起来吃力的活，两个人干就快当多了。太阳挨到地平线之前，他们一直清到了地块的边上。约翰·德·特里停下来，拄着锹喘气。
 
-他朝戈迪地块外面那片疯长的草木一指。“咱们可以把园子扩大的，”他说，“把那辆车清出去，多种点粮食。咱们甚至可以——”他打住了。戈迪正在摇头。
+他朝戈迪地块外面那片疯长的草木一指。“咱们可以把园子扩大的，”他说，“把那片杂草清出去，多种点粮食。咱们甚至可以——”他打住了。戈迪正在摇头。
 
 “你清不掉的，”戈迪说，“那玩意儿凶得很，一种马唐草，根特别韧。我连砍都砍不动。这一带到处都是，还在蔓延。”
 
@@ -152,7 +149,7 @@ De Terry grinned. “Maybe the ants will do better. It’s their turn now.”
 
 “哪儿的话。这些蚂蚁不一样，戈迪博士。昆虫一直长不大，就因为呼吸系统太差。可这些是突变过的。我想——我想它们真有肺。它们能长大，戈迪博士。而蚂蚁要是长到人那么大……它们就会统治世界。”
 
-“长肺的蚂蚁！”戈迪眼睛发亮。“也许它们真会统治世界，约翰。也许等人类终于把自己一次性彻底炸上天之后。……
+“长肺的蚂蚁！”戈迪眼睛发亮。“也许它们真会统治世界，约翰。也许等人类终于把自己一次性彻底炸上天之后。……”
 
 ===Original===
 De Terry shook his head, and looked down again at his tattered, filthy clothes. “The next blowup is the last blowup,” he said. “The ants come too late, by millions and millions of years.”
@@ -201,9 +198,6 @@ For the first time in months, Salva Gordy smiled. “I can’t tell you in Engli
 “听不懂，”德·特里说，“它是干什么用的？”
 
 “是这样，战争部给它起过一个名字——从 H. G. 威尔斯（H. G. Wells）那儿借来的名字。他们叫它时间机器。”他平静地迎着德·特里震惊茫然的注视。“时间机器，”他重复道，“你瞧，约翰，只要你愿意，咱们终究还是能给蚂蚁一个机会。”
-
----
-
 ===Original===
 Fourteen hours later they stepped into the cage, its batteries charged again and its strange motor whining.…
 
@@ -415,9 +409,6 @@ Gordy saw it coming. “John!” he shrieked—and then it was all over, and de 
 戈迪摇头，找话回答。可那两只蚂蚁齐刷刷从时间机器前转过身，滑向德·特里，戈迪的话死在喉咙里。其中一只优雅地伸出一条前足，搭上德·特里的胸口。
 
 戈迪眼看它落下来。“约翰！”他尖叫——随后一切都完了，德·特里的惨叫在他耳边刺响，他把头扭开。眼角余光里，他依稀看见锯似的利爪起起落落，而特里身上已没有生命可以抗议。
-
----
-
 ===Original===
 Salva Gordy sat against a wall and looked at the ants who were looking at him. If it hadn’t been for that which was done to de Terry, he thought, there would really be nothing to complain about.
 
@@ -540,7 +531,7 @@ Death had been very close in the ant city; the reaction still left Gordy limp. A
 ===Chinese===
 他错了，他和德·特里都错了；再无半点疑问。而还有……也许「还有」一条补救的路。
 
-他望向石炭纪的森林。蕨树不是先前见过的那些蕨树；机器在空间里被挪动过。可时间，他知道分毫不差地相同；这一点信得过机器。他想：我就在这儿把世界交给了蚂蚁。我也能收回来。我可以找到我埋下的蚂蚁，一脚脚踩死……或者赶在埋它们之前拦住我自己。……
+他望向石炭纪森林。蕨树不是先前见过的那些蕨树；机器在空间里被挪动过。可时间，他知道分毫不差地相同；这一点信得过机器。他想：我就在这儿把世界交给了蚂蚁。我也能收回来。我可以找到我埋下的蚂蚁，一脚脚踩死……或者赶在埋它们之前拦住我自己。……
 
 他跨出机器，突然慌了神。他眯着眼四下急望，只觉得处处紧迫。
 
@@ -580,7 +571,7 @@ Gordy stumbled, and the first of the black things was upon him.
 As his panicky lungs filled with air for the last time, Gordy knew what animal had screamed in the depths of the Coal Measure forest.
 
 ===Chinese===
-当然了，戈迪绝望着转身逃跑时想——当然了，蚂蚁有的是无限的时间。足够照着他那台的样子再造一台——也足够想明白，为了保自己种族的平安，必须对他做掉什么。
+当然了，戈迪绝望着转身逃跑时想——当然了，蚂蚁有的是无限的时间。足够照着他那台的样子再造一台——也足够想明白，为了保自己种族的平安，必须对他做些什么。
 
 戈迪绊了一下，第一只黑色的东西扑到了他身上。
 

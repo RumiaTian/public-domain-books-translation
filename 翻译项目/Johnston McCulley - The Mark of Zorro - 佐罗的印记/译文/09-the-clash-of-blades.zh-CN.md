@@ -88,7 +88,7 @@ It was not the highwayman returned; it was Captain Ramón, comandante of the pre
 
 「感谢诸位圣徒！」唐·卡洛斯长出一口气。
 
-去而复返的并非那剪径贼，而是拉蒙上尉（Captain Ramón）——雷纳·德·洛斯安赫莱斯要塞（presidio）的指挥官（comandante）。
+去而复返的并非那剪径大盗，而是拉蒙上尉（Captain Ramón）——雷纳·德·洛斯安赫莱斯要塞（presidio）的指挥官（comandante）。
 
 ===Original===
 “Where are my men?” the captain cried.
@@ -106,7 +106,7 @@ It was not the highwayman returned; it was Captain Ramón, comandante of the pre
 ===Chinese===
 「我的人呢？」上尉嚷道。
 
-「走了，先生！追那头猪猡似的剪径贼去了！」唐·卡洛斯回禀道。
+「走了，先生！追那头猪猡似的剪径大盗去了！」唐·卡洛斯回禀道。
 
 「他逃了？」
 
@@ -196,7 +196,7 @@ The closet door was hurled open—and Señor Zorro stepped into the room.
 
 橱门砰地敞开——佐罗先生跨进了房间。
 
-「这番话，我可得跟先生讨个说法，因为通篇是谎言！」剪径贼朗声喝道。
+「这番话，我可得跟先生讨个说法，因为通篇是谎言！」剪径大盗朗声喝道。
 
 ===Original===
 Don Carlos whirled around and gasped his surprise. Doña Catalina felt suddenly weak in the knees and collapsed on a chair. Señorita Lolita felt some pride in the man’s statement, and a great deal of fear for him.
@@ -228,7 +228,7 @@ Don Carlos whirled around and gasped his surprise. Doña Catalina felt suddenly 
 
 「我还以为——你已经逃了！」唐·卡洛斯又喘出这么一句，似乎脑子里再想不出别的话来，一边照着佐罗先生的吩咐去做。
 
-「圈套！」剪径贼笑着又说了一遍，「我有一匹高贵的骏马。诸位方才兴许听见了从我口中发出的一声怪叫？我的坐骑便是调教得听见这声怪叫就行动。它撒开四蹄狂奔而去，闹出好大的动静，士兵们便追着它去了。跑出一段路，它便拐到一旁停下，等追兵过去，再回来听候我的号令。这会儿它多半就在庭院后面。等我惩戒了这位上尉，便翻身上马，扬长而去！」
+「圈套！」剪径大盗笑着又说了一遍，「我有一匹高贵的骏马。诸位方才兴许听见了从我口中发出的一声怪叫？我的坐骑便是调教得听见这声怪叫就行动。它撒开四蹄狂奔而去，闹出好大的动静，士兵们便追着它去了。跑出一段路，它便拐到一旁停下，等追兵过去，再回来听候我的号令。这会儿它多半就在庭院后面。等我惩戒了这位上尉，便翻身上马，扬长而去！」
 
 ===Original===
 “With a pistol in your hand!” Ramón cried.
@@ -252,7 +252,7 @@ And then Señor Zorro chuckled! For now he had solved the other’s manner of co
 “’Twere a shame to kill you,” he said. “You are an excellent officer, I have heard, and the army needs a few such. But you have spoken falsehood regarding me, and so must pay a price. Presently I shall run you through, but in such manner that your life will not emerge when I withdraw my blade.”
 
 ===Chinese===
-上尉步步进逼，把他压得连连后退，剑光闪动，恰似阴霾天上掣过的一道道闪电。这会儿佐罗先生几乎已被逼到厨房门边的墙上，上尉眼里，胜利的光焰已开始燃烧。他剑招疾如骤雨，不给剪径贼半刻喘息，自己稳稳站定桩步，把对手死死压在墙边。
+上尉步步进逼，把他压得连连后退，剑光闪动，恰似阴霾天上掣过的一道道闪电。这会儿佐罗先生几乎已被逼到厨房门边的墙上，上尉眼里，胜利的光焰已开始燃烧。他剑招疾如骤雨，不给剪径大盗半刻喘息，自己稳稳站定桩步，把对手死死压在墙边。
 
 而这时，佐罗先生嗤地轻笑出声！因为他已经摸透了对方的路数，知道稳操胜券了。守势一转而为攻势，攻得那上尉心头疑惑，不由得退让了半步。佐罗先生朗声轻笑起来。
 
@@ -270,7 +270,7 @@ And then Señor Zorro chuckled! For now he had solved the other’s manner of co
 ===Chinese===
 「夸口的狂徒！」上尉龇着牙骂道。
 
-「是夸口是实情，片刻便见分晓。哈！方才那一下，险些就叫着你，我的上尉。你比你们那位大个子中士机灵些，可机灵得连一半也不够。你情愿剑尖落在哪一边——左边，还是右边？」
+「是夸口是实情，片刻便见分晓。哈！方才那一下，险些就刺着你，我的上尉。你比你们那位大个子中士机灵些，可机灵得连一半也不够。你情愿剑尖落在哪一边——左边，还是右边？」
 
 「你既这么有把握，便刺穿我的右肩吧。」上尉说。
 
@@ -286,7 +286,7 @@ And so he ran him through the right shoulder, as the captain had said, and twist
 Señor Zorro stepped back and sheathed his blade.
 
 ===Chinese===
-上尉绕圈游走，想把烛光晃进剪径贼的眼中，可佐罗先生机敏过人，岂容他得逞。反倒引得上尉掉转方向，逼得他步步后退，直把他缠斗到墙角。
+上尉绕圈游走，想把烛光晃进剪径大盗的眼中，可佐罗先生机敏过人，岂容他得逞。反倒引得上尉掉转方向，逼得他步步后退，直把他缠斗到墙角。
 
 「就是此刻，我的上尉！」他喝道。
 

@@ -79,7 +79,7 @@ He turned with a startled jerk of his head and his face slowly reddened. But whe
 
 「嗯。」她怔了一怔。
 
-「黛博拉！」她轻轻地喚；过了一会儿：「真料不到。」
+「黛博拉！」她轻轻地叹；过了一会儿：「真料不到。」
 
 「什么意思？」父亲问，可劳拉把话岔开了。她又盘问了他几分钟，随后带着挑衅的笑转过脸来：
 

@@ -110,11 +110,12 @@ They set out, a funeral procession of three, which at other times would have dra
 The grave was shallow—but, shallow as it was, the body, being coffinless, was lowered with difficulty and the Englishwoman led William a little way aside that he might not watch while the priest and the peasant performed the last service Griselda would require of man; he understood what she meant and stood with his back to the group round the grave, staring at a granite tombstone bedizened with massive bead wreaths. When she touched him on the shoulder, as sign that he might turn, the priest was crossing himself at his prayers and the old man standing by the heap of new turned earth. He went to the edge of the grave, looked down at the crumpled sheet and then stupidly round at his neighbour. He said nothing, but she thought he was expecting something; so, as the priest still prayed with closed eyes in silence, she struggled with the racial shyness where things of the spirit are concerned and, swallowing her tears, spoke the funeral words for Griselda.
 
 ===Chinese===
+
 她之所以问——她解释道——是因为若不是天主教徒，神父便不能为她诵念正规的仪文。如今这样……她希望他明白，他们已尽了最大的努力做到——不失敬意。但有困难——这么多手艺人都正在逃难，或者已经走了。木匠等等。……他呆呆地听着，眼睛盯着那只颤动的蝴蝶，对这甚至要把他从遗体身边拽开的残忍，无声地抗着——直到她领着他穿过宅子走到前门，门前停着一辆大车，神父拉着马头站在那里，他才恍然明白她那些结结巴巴的暗示是什么意思。那是一辆农用大车，神父向邻居借的；车斗里，那个曾经是格丽泽尔达的人躺着，没有棺木，只用一条床单裹着。床单的褶皱上撒着玫瑰，老法国妇人等在门口，手里捧着一只她自己扎的、不成形状的小花环，塞进了威廉的手。
 
 他们出发了，一支三个人的送葬队伍——搁在平日，是要招来许多好奇目光的；神父牵着马走在前头，威廉和英国女子并肩走在大车后面。墓园在村外，离出发点约半英里；一路上他们遇见的行人不少，有的脱帽画十字，有的忙着自家的愁苦，连想也不想死者一眼。墓园的门窄，大车好不容易才从门柱间挪进去。寻常的丧事，灵车本该停在路上；可这不是寻常的丧事，也不是寻常的日子，一辆无人看管的车子摆在那里，还是别去引诱那些走烂了脚的难民为好。于是大车先挪进门去，然后神父、威廉和英国女子抬起格丽泽尔达的遗体，抬到角落里那座墓穴旁。驼背的老雇工已经坐在穴边那堆马上就要填回去的土上；见了他们，他拄着铁锹站起来，对着死者脱下了帽，露出满头灰发。
 
-墓穴很浅——但尽管浅，没有棺木的遗体还是放得艰难；英国女子把威廉引到稍远的一边，免得他看神父和农夫做格丽泽尔达将要人世为她做的最后一桩事；他明白她的意思，背对着墓旁那几个人站着，瞪视一块装饰着粗大玻璃珠花环的花岗岩墓碑。她碰了碰他的肩，示意他可以回头了，神父正在祷告后画十字，老人站在那堆新翻的土旁。他走到墓穴边，低头看看那皱作一团的床单，又傻傻地回头看看身边这个英国女子。他一言不发，可她觉得他在期待什么；于是，趁神父还闭着眼默默祷告，她同自己种族在心灵之事上的羞怯搏斗了一番，咽下眼泪，替格丽泽尔达诵起了葬礼的经文。
+墓穴很浅——但尽管浅，没有棺木的遗体还是放得艰难；英国女子把威廉引到稍远的一边，免得他看神父和农夫操办格丽泽尔达此生要世人替她做的最后一桩事；他明白她的意思，背对着墓旁那几个人站着，瞪视一块装饰着粗大玻璃珠花环的花岗岩墓碑。她碰了碰他的肩，示意他可以回头了，神父正在祷告后画十字，老人站在那堆新翻的土旁。他走到墓穴边，低头看看那皱作一团的床单，又傻傻地回头看看身边这个英国女子。他一言不发，可她觉得他在期待什么；于是，趁神父还闭着眼默默祷告，她同自己种族在心灵之事上的羞怯搏斗了一番，咽下眼泪，替格丽泽尔达诵起了葬礼的经文。
 
 ===Original===
 "I am the Resurrection and the Life, saith the Lord: he that believeth in Me, though he were dead, yet shall he live…"

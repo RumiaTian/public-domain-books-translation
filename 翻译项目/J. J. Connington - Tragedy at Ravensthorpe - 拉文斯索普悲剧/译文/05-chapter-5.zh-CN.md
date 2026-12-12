@@ -424,7 +424,7 @@ He scanned the broken glass again.
 
 “There’s a lot of jagged stuff round the edge of the hole but no blood, so far as I can see. The fellow must have worn a thick glove if he got his hand in there in the dark without cutting himself in the hurry.”
 ===Chinese===
-“你要能说得更准些就好了，”郡警察总长（Chief Constable）说道。“倘若真是五秒钟，那就分明是两桩事。一个人抡着胳膊连砸玻璃，两下之间不会歇上五秒钟。”
+“你要能说得更准些就好了，”郡警察局长（Chief Constable）说道。“倘若真是五秒钟，那就分明是两桩事。一个人抡着胳膊连砸玻璃，两下之间不会歇上五秒钟。”
 
 他又扫视了一遍碎玻璃。
 

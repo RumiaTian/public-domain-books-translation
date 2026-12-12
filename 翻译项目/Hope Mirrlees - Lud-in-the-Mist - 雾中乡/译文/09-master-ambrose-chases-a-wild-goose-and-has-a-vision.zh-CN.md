@@ -8,7 +8,7 @@ Master Ambrose was ruminating on the consignment he was daily expecting of flowe
 But he was suddenly roused from his pleasant reverie by the sound of loud excited voices proceeding from the house, and turning heavily in his chair, he saw his daughter, Moonlove, wild-eyed and dishevelled, rushing towards him across the lawn, followed by a crowd of servants with scared faces and all chattering at once.
 
 ===Chinese===
-安布罗斯·哈尼萨克老爷（Master Ambrose Honeysuckle）用罢午餐，正坐在自家草坪上抽着长柄烟斗——草坪上蒙着一层雏菊花粉，头顶是一株高大荫凉、叶色渐黄的椴树。他身旁坐着他那丰腴安逸的太太杰丝敏夫人（Dame Jessamine），正安安静静摇着扇子把自己扇入梦乡，膝上一只蘑菇色的哈巴狗吐着粉红的舌头，打着呼噜，不时噎气。
+安布罗斯·哈尼萨克老爷（Master Ambrose Honeysuckle）用罢午餐，正坐在自家草坪上抽着长柄烟斗——草坪上蒙着一层雏菊花粉，头顶是一株高大荫凉、叶色渐黄的椴树。他身旁坐着他那丰腴安逸的太太杰斯敏夫人（Dame Jessamine），正安安静静摇着扇子把自己扇入梦乡，膝上一只蘑菇色的哈巴狗吐着粉红的舌头，打着呼噜，不时噎气。
 
 安布罗斯老爷心里正盘算着一批日日盼望的到货——琥珀花（flowers-in-amber），一种东方来的金色美酒；这酒的进口，在多里梅尔（Dorimare）全境是他家商号的专利。
 
@@ -28,7 +28,7 @@ But before Master Ambrose could answer, Moonlove gave three bloodcurdling scream
 
 可她唯一的回答，是带着撕心裂肺的恐怖望了他一眼，随即呻吟出一句：「正午的恐怖！」
 
-杰丝敏夫人猛地坐直身子，揉着眼睛叫道：「哎呀，我方才怕是打了个盹。可是……穆恩拉夫！安布罗斯！出什么事了？」
+杰斯敏夫人猛地坐直身子，揉着眼睛叫道：「哎呀，我方才怕是打了个盹。可是……穆恩拉夫！安布罗斯！出什么事了？」
 
 还不等安布罗斯老爷答话，穆恩拉夫已经发出三声令人毛骨悚然的尖叫，声嘶力竭地喊道：「恐怖！恐怖！那支永远不停的调子！*砸*了那把提琴！*砸*了那把提琴！哦，爸爸，要轻，踮着脚走到他背后，割断琴弦。割断琴弦放我出去，我要黑暗。」
 
@@ -46,9 +46,9 @@ For a few seconds Master Ambrose stood bewildered, then, setting his jaw, he pou
 
 仆人们先前一直识趣地隔着一段距离，这时纷纷围拢上来，嘴里乱纷纷地嚷着这样的话：「可怜的小姐！」「准是中了暑——我叫菲什本斯（Fishbones），这还能有错！」「哎哟我的天，听她那么尖叫，我这心口到现在还扑通扑通跳呢！」
 
-那只哈巴狗也汪汪吠得那样起劲，险些把它那副蘑菇色的小肚皮撑破；杰丝敏夫人则开始歇斯底里起来。
+那只哈巴狗也汪汪吠得那样起劲，险些把它那副蘑菇色的小肚皮撑破；杰斯敏夫人则开始歇斯底里起来。
 
-安布罗斯老爷茫然呆立了几秒钟，随后咬紧牙关，迈开步子横穿草坪——近五十年养尊处优的日子给他剩下的那点脚力能有多快，他就跑多快——出了园门，下了小巷，直奔正街而去。
+安布罗斯老爷茫然呆立了几秒钟，随后咬紧牙关，迈开步子横穿草坪——近五十年养尊处优的日子给他剩下的那点脚力能有多快，他就跑多快——出了园门，下了小巷，直奔大街而去。
 
 ===Original===
 Here he joined the tail of a running crowd that, in obedience to the law that compels man to give chase to a fugitive, was trying hard to catch up with Moonlove.
@@ -60,9 +60,9 @@ But, underneath this surface irritation, a nameless anxiety was buzzing like a h
 On he pounded at the tail end of the hunt, blowing, puffing, panting, slipping on the cobbles, stumbling across the old bridge that spanned the Dapple. Vaguely, as in delirium, he knew that windows were flung open, heads stuck out, shrill voices enquiring what was the matter, and that from mouth to mouth were bandied the words, “It’s little Miss Honeysuckle running away from her papa.”
 
 ===Chinese===
-在正街上，他加入了一支奔跑人群的队尾——依照那条驱使世人见了逃跑者便必定追赶的法则，这群人正竭力想追上穆恩拉夫。
+在大街上，他加入了一支奔跑人群的队尾——依照那条驱使世人见了逃跑者便必定追赶的法则，这群人正竭力想追上穆恩拉夫。
 
-血液在安布罗斯老爷的太阳穴里狂猛地搏动，脑子仿佛都要充血了。他的心思浮在表层所能意识到的，只有对纳撒尼尔·尚特克利尔老爷（Master Nathaniel Chanticleer）的一肚子怨气——怨他不曾把正街的鹅卵石近期翻修一番——这路面滑得可恶透顶。
+血液在安布罗斯老爷的太阳穴里狂猛地搏动，脑子仿佛都要充血了。他的心思浮在表层所能意识到的，只有对纳撒尼尔·尚特克利尔老爷（Master Nathaniel Chanticleer）的一肚子怨气——怨他不曾把大街的鹅卵石近期翻修一番——这路面滑得可恶透顶。
 
 可是在这层表层的怨气底下，一种无名的忧虑正像一只胡蜂似的嗡嗡作响。
 
@@ -144,7 +144,7 @@ Master Ambrose, from his experience on the Bench, soon realized that this was a 
 ===Chinese===
 她神色慌乱，而且在安布罗斯老爷看来，还颇有几分失于放浪的憔悴——她的脸那样灰白，眼皮又红得那样厉害。
 
-「听着，克拉巴普小姐！」他雷鸣般地喝道，「凭亡魂的收成起誓，你们把我的女儿穆恩拉夫怎么了？她若是病了，为什么没人告诉我们一声，我倒要问问？我是来讨一个解释的，不讨到手不算完。」
+「听着，克拉巴普小姐！」他雷鸣般地喝道，「凭灵魂之秋起誓，你们把我的女儿穆恩拉夫怎么了？她若是病了，为什么没人告诉我们一声，我倒要问问？我是来讨一个解释的，不讨到手不算完。」
 
 普丽姆罗丝小姐又抹汗又做怪相，絮絮叨叨却语无伦次，把这怒气冲冲的老爷让进了客厅。可是他什么也没能问出来，只听到几句没头没尾的嘟囔——什么需要服些清凉药剂啦，什么这孩子性子未免倔强啦，什么也许叫太阳晒着了一点啦。看得出她是吓破了胆，而且，她还有什么事想遮掩。
 

@@ -264,11 +264,11 @@ And so, finally, they came to the edge of Reina de Los Angeles, and there they m
 At the edge of the plaza they were met by the mob. There were cruel jeers and jests, some of which no innocent señorita should have heard. Don Carlos’s face was red with wrath, and there were tears in Doña Catalina’s eyes, and Señorita Lolita’s lips were trembling, but they gave no other sign that they heard.
 
 ===Chinese===
-仆人们把一辆卡雷塔车（carreta）拉到门前，唐·卡洛斯同妻子、女儿上了车，这趟前往小镇（pueblo）的受辱之旅便开始了。
+仆人们把一辆大车（carreta）拉到门前，唐·卡洛斯同妻子、女儿上了车，这趟前往小镇（pueblo）的受辱之旅便开始了。
 
 他们的心纵然悲恸欲裂，却没有一个普利多家人显露分毫。他们把头昂得高高的，两眼直视前方，把兵丁们的低声奚落全当作充耳不闻。
 
-沿途又有旁人被骑兵们挤下路面，惊异地望着卡雷塔车里的人，却没有谁开口。有人怀着悲悯注目，有人对着他们的境遇咧嘴嬉笑——全看路过的是总督一党，还是憎恶不义的诚实百姓。
+沿途又有旁人被骑兵们挤下路面，惊异地望着大车里的人，却没有谁开口。有人怀着悲悯注目，有人对着他们的境遇咧嘴嬉笑——全看路过的是总督一党，还是憎恶不义的诚实百姓。
 
 就这样，他们终于到了雷纳·德·洛斯安赫莱斯的镇口，在那里又遭了一茬新的羞辱。原来总督大人早拿定主意，要把普利多一家踩进尘埃里去；他派了几个骑兵四下张扬此事的风声，又散钱给原住民和苦力们，只要他们肯在囚徒到来时加以嘲骂。总督要借这一课儆戒旁的名门望族，教他们再也不敢与他为敌，还要装出普利多一家为各阶层所共弃的模样。
 
@@ -308,7 +308,7 @@ The sergeant beat against it with the heavy hilt of his sword. An aperture was o
 “Three prisoners charged with treason,” the sergeant replied.
 
 ===Chinese===
-卡雷塔车终于停在了监牢门前，围观嘲骂的原住民和苦力把它围了个水泄不通。兵丁们装模作样地拦挡了一阵，中士翻身下马，逼着唐·卡洛斯同妻子女儿下了地。
+大车终于停在了监牢门前，围观嘲骂的原住民和苦力把它围了个水泄不通。兵丁们装模作样地拦挡了一阵，中士翻身下马，逼着唐·卡洛斯同妻子女儿下了地。
 
 他们走上台阶往门口去时，粗鄙的醉汉们推推搡搡地挤过来。又有烂泥掷来，几点溅污了唐娜·卡塔琳娜的裙裾。然而，暴众若是等着看这位老绅士发作一场，那便要失望了。唐·卡洛斯昂首而行，对那班存心折磨他的人视若无睹，就这样领着他的女眷走到了门前。
 

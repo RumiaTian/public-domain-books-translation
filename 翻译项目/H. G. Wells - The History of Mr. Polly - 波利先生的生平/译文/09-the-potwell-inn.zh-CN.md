@@ -730,7 +730,7 @@ She left the sentence unfinished.
 ===Chinese===
 「他们把他送教养院是为了什么？」
 
-「逃学，偷东西。偷是真偷了——偷了一个老太太的钱，开堂问审的时候，我能怎么办，只能知道什么说什么。他就那么像条毒蛇似的盯着我——比毒蛇还不像个人样孩子。他倚着吧台看我。『行啊，弗洛姨妈，』他说，就这一句，再没别的。我一场一场地梦见过这个，如今他真来了。『他们把我「改造」好了，』他说，『把我造成了魔鬼，那我对你就做定魔鬼了。掏出来吧，』他说。」
+「逃学，偷东西。偷是真偷了——偷了一个老太太的钱，开堂问审的时候，我能怎么办，只能知道什么说什么。他就那么像条毒蛇似的盯着我——与其说像个活人孩子，倒更像条毒蛇。他倚着被告栏看我。『行啊，弗洛姨妈，』他说，就这一句，再没别的。我一场一场地梦见过这个，如今他真来了。『他们把我「改造」好了，』他说，『把我造成了魔鬼，那我对你就做定魔鬼了。掏出来吧，』他说。」
 
 「上一回你给了他什么？」波利先生问。
 
@@ -1260,7 +1260,7 @@ But before that felling blow could be delivered Uncle Jim’s ear had caught a f
 
 吉姆舅舅慌了神。他爬起来又踢门又吼，吼出来的都是些不甚友好的提议与邀请，弄得一位战略家从酒座门里悄没声地摸出来，一找一个准，可以蹑到他背后，乘其不备，然后——！
 
-可那致倒命的一击还没落下，吉姆舅舅的耳朵先捕捉到了脚步声，他转过了身。波利先生一怯，扫帚放低了——致命的迟疑。
+可那记能把他放倒的一击还没落下，吉姆舅舅的耳朵先捕捉到了脚步声，他转过了身。波利先生一怯，扫帚放低了——致命的迟疑。
 
 「*这下*你可跑不了了！」吉姆舅舅喊道，跳着一种令人心慌的之字形步子上来。
 
@@ -1302,7 +1302,7 @@ It was stupendous! Mr. Polly had discovered the heel of Achilles. Uncle Jim had
 
 扑通！他仰面栽进一片翻腾的白沫里，波利先生照着他一篙一篙地捅。他在水下转了个身，再冒上来时已是朝着河心逃窜的架势。他脑袋刚一露头，波利先生的篙又到了他两肩之间，把他重新压下去，只见一串浓密的气泡。一只手抓了一把，不见了。
 
-妙极了！波利先生发现了阿喀琉斯之踵。吉姆舅舅天不怕地不怕，就怕冷水。扫帚漂走了，在涌浪上轻轻颠簸。波利先生胜得性起，又把吉姆舅舅按下去一回，随后拽着链子把平底船转了个方向——待到吉姆舅舅第四回冒出头来，他已在深水边上，身子被水托得够不着底，看样子几乎全无办法了——也是他们两个侥幸，这一下波利先生反倒够不着他了。吉姆舅舅做出在水中挣扎不稳的人那种笨拙的手势。「别上来，」波利先生说。吉姆舅舅奋力踩到了底，一点点冒出水面，先是胳肢窝出了水，马甲的扣子一颗颗露出来，直到只剩两颗，然后朝那块营地帆布挪去。
+妙极了！波利先生发现了阿喀琉斯之踵。吉姆舅舅天不怕地不怕，就怕冷水。扫帚漂走了，在涌浪上轻轻颠簸。波利先生胜得性起，又把吉姆舅舅按下去一回，随后拽着链子把平底船转了个方向——待到吉姆舅舅第四回冒出头来，他已在深水边上，身子被水托得够不着底，看样子几乎全无办法了——也是他们两个侥幸，这一下波利先生反倒够不着他了。吉姆舅舅做出在水中挣扎不稳的人那种笨拙的手势。「别上来，」波利先生说。吉姆舅舅奋力踩到了底，一点点冒出水面，先是胳肢窝出了水，马甲的扣子一颗颗露出来，直到只剩两颗，然后朝那排护岸木板挪去。
 
 ===Original===
 “Keep out!” cried Mr. Polly, and leapt off the punt and followed the movements of his victim along the shore.
@@ -1472,7 +1472,7 @@ Mr. Polly went about the place considering the militant possibilities of pacifi
 Towards two o’clock in the afternoon three young men arrived in a capacious boat from the direction of Lammam, and asked permission to camp in the paddock. It was given all the more readily by Mr. Polly because he perceived in their proximity a possible check upon the self-expression of Uncle Jim. But he did not foresee and no one could have foreseen that Uncle Jim, stealing unawares upon the Potwell Inn in the late afternoon, armed with a large rough-hewn stake, should have mistaken the bending form of one of those campers﻿—who was pulling a few onions by permission in the garden﻿—for Mr. Polly’s, and crept upon it swiftly and silently and smitten its wide invitation unforgettably and unforgiveably. It was an error impossible to explain; the resounding whack went up to heaven, the cry of amazement, and Mr. Polly emerged from the inn armed with the frying-pan he was cleaning, to take this reckless assailant in the rear. Uncle Jim, realising his error, fled blaspheming into the arms of the other two campers, who were returning from the village with butcher’s meat and groceries. They caught him, they smacked his face with steak and punched him with a bursting parcel of lump sugar, they held him though he bit them, and their idea of punishment was to duck him. They were hilarious, strong young stockbrokers’ clerks, *Territorials* and seasoned boating men; they ducked him as though it was romping, and all that Mr. Polly had to do was to pick up lumps of sugar for them and wipe them on his sleeve and put them on a plate, and explain that Uncle Jim was a notorious bad character and not quite right in his head.
 
 ===Chinese===
-下午两点来钟，三个年轻人乘一条宽敞的船从拉马姆方向来，请求允准在围场里扎营。波利先生一口应承得格外爽快，因为他看出他们待在近处，多少能钳制一下吉姆舅舅的自我发挥。可他没料到，谁也料不到——傍晚时分，吉姆舅舅提着一根粗凿的大木桩，蹑手蹑脚摸近波特韦尔客栈，竟把一个露营者弯着的背影错认成了波利先生——那人正蒙准许在园子里拔几棵葱头——于是蹿上去，迅疾无声，一桩抡在那副敞阔的、摆明了自邀人来打的背脊上，抡得叫人没齿难忘、不可原谅。这个误会没法解释；那一记山响直上云霄，接着一声惊叫，波利先生提着他正在擦的煎锅冲出客栈，去抄这莽撞刺客的后路。吉姆舅舅发觉打错了人，一路骂着天逃进了另外两个露营者怀里——那两位正带着肉铺的肉和杂货从村里回来。他们逮住了他，拿牛排抽他的脸，用一包绽裂的方糖杵他，他咬人也被他们死死按住，而他们心目中的惩罚就是把他按进水里。他们是三个兴高采烈、身强力壮的证券经纪人事务所青年职员、*地方自卫队*员、经验老到的划船手；他们把他往水里按，按得跟打闹嬉戏似的；波利先生要做的，只是替他们把一块块方糖捡起来，在袖子上擦一擦，码到盘子里，再解释说吉姆舅舅是个名声在外的不良分子，脑子还不太灵光。
+下午两点来钟，三个年轻人乘一条宽敞的船从拉马姆方向来，请求允准在围场里扎营。波利先生一口应承得格外爽快，因为他看出他们待在近处，多少能钳制一下吉姆舅舅的自我发挥。可他没料到，谁也料不到——傍晚时分，吉姆舅舅提着一根粗凿的大木桩，蹑手蹑脚摸近波特韦尔客栈，竟把一个露营者弯着的背影错认成了波利先生——那人正蒙准许在园子里拔几棵葱头——于是蹿上去，迅疾无声，一木桩抡在那副敞阔的、摆明了自邀人来打的背脊上，抡得叫人没齿难忘、不可原谅。这个误会没法解释；那一记山响直上云霄，接着一声惊叫，波利先生提着他正在擦的煎锅冲出客栈，去抄这莽撞刺客的后路。吉姆舅舅发觉打错了人，一路骂着天逃进了另外两个露营者怀里——那两位正带着肉铺的肉和杂货从村里回来。他们逮住了他，拿牛排抽他的脸，用一包绽裂的方糖杵他，他咬人也被他们死死按住，而他们心目中的惩罚就是把他按进水里。他们是三个兴高采烈、身强力壮的证券经纪人事务所青年职员、*地方自卫队*员、经验老到的划船手；他们把他往水里按，按得跟打闹嬉戏似的；波利先生要做的，只是替他们把一块块方糖捡起来，在袖子上擦一擦，码到盘子里，再解释说吉姆舅舅是个名声在外的不良分子，脑子还不太灵光。
 
 ===Original===
 “Got a regular obsession that the Missis is his Aunt,” said Mr. Polly, expanding it. “Perfect noosance he is.”
@@ -1508,7 +1508,7 @@ Mr. Polly took the ginger beer and went thoughtfully upstairs to the bar.
 ===Chinese===
 「那个泥脸杂种在哪儿？」吉姆舅舅喊。「叫他出来见我！那个拿船篙的倒霉柴禾棍在哪儿——我有句话赏给他。出来，你这个肚大腰圆的脏疙瘩！出来，*让*人把你那张丑脸擦一擦。我备了件东西给你。……*听*见没有？
 
-「他躲起来了，他这是躲呢，」吉姆舅舅的嗓音一时沉成悲腔，随即又涨起一大截怒火：「从我的窝里滚出来，你这闪闪发光的布谷鸟，不然我把你的蠢肚肠掏出来！滚出来——你这麻子脸老鼠！抢别人的家当！滚出来正眼看我，你这斜眼的臭鼬崽子！……」
+「他躲起来了，他这是躲呢，」吉姆舅舅的嗓音一时沉成悲腔，随即又涨起一大截怒火：「从我的窝里滚出来，你这该死的布谷鸟，不然我把你的蠢肚肠掏出来！滚出来——你这麻子脸老鼠！抢别人的家当！滚出来正眼看我，你这斜眼的臭鼬崽子！……」
 
 波利先生抱着姜汁汽水，心事重重地上楼到吧台去。
 
@@ -1786,7 +1786,7 @@ Mr. Warspite takes that exceptionally lively interest in his fellow-creatures w
 
 骑车人是一位文人，名叫沃斯派特（Warspite），害着失眠症；天快亮时他起了床，从拉马姆附近的家里出来，发现波利先生半藏半露在波特韦尔教堂墓地墙边的沟里。那是一条寻常的干沟，长满荨麻，野接骨木和野蔷薇盖了一层，怎么也联想不到军火库去。要找一支枪，那是天下最后一个去处。据他说，他下了车，想看看波利先生为何只把后半截身子露在外头（而且看样子还是无意露的），波利先生只抬起头，劝了他一句「留神！」又补上一句：「他已经朝我放过两枪了。」他好说歹说才被劝了出来，出来时还比划着极度小心的手势。他身上穿一件白棉布睡袍——就是如今已被睡衣套装大规模取代的那种——两腿两脚赤着，划得伤痕累累，糊满了泥。
 
-沃斯派特先生对同胞怀有那种格外活泼的兴趣——这种兴趣，正是普天下你们那位小说家独有而复杂的魅力之大宗——于是当即慷慨地把自己卷入了此案。两人由波利先生带头，穿过教堂墓地折回波特韦尔客栈，在水杉墙角、塞缪尔·哈彭爵士（Sir Samuel Harpon）的新纪念碑旁，撞见了那支炸裂损坏的打鸦步枪。
+沃斯派特先生对同胞怀有那种格外活泼的兴趣——这种兴趣，正是普天下你们那位小说家独有而复杂的魅力之大宗——于是当即慷慨地把自己卷入了此案。两人由波利先生带头，穿过教堂墓地折回波特韦尔客栈，在紫杉墙角、塞缪尔·哈彭爵士（Sir Samuel Harpon）的新纪念碑旁，撞见了那支炸裂损坏的打鸦步枪。
 
 「那准是他的第三枪，」波利先生说。「听上去有点怪腔。」
 
@@ -1804,7 +1804,7 @@ Blake turned his eye to the window. “Some of these tiles *’ave* just got bro
 ===Chinese===
 这景象大大提了他的气，他又进一步解释说，他逃进教堂墓地，是因为墓碑可以挡住霰弹的飞散。他对波特韦尔客栈老板娘和她孙女的安危表示了焦灼，然后脚底下更利索了，领着路沿小巷直奔那爿店而去。
 
-他们发现屋子门户大开，酒吧间里乱作一团——事后查明少了好几瓶威士忌——村警布莱克（Blake）正耐心地敲着那扇敞开的门。他随他们一同进了屋。酒吧间的玻璃伤得不轻，一面镜子挨了一记白镴壶，砸出了星形裂纹。钱箱被撬被翻，吧台后面小间里的写字柜也遭了撬翻。楼上一扇窗开了，传来老板娘打听起来的声音。他们出去跟她交涉。她说她带着小姑娘锁在楼上，非要人担保吉姆舅舅和波利先生的枪都不在店里，才肯下来。布莱克先生和沃斯派特先生着手就地核实前一条件，波利先生则回自己房里，找几件更配得上渐亮的天光的衣裳。他转眼就回来了，请布莱克先生和沃斯派特先生「过来看看」。他们看见那房间乱得非同小可：铺盖揉成一团堆在墙角，抽屉个个大开、翻得底朝天，椅子断了，门锁被撬坏，一块门板微微焦了、带着霰弹孔，窗户大敞。波利先生的衣服一件也看不见，地板上散着几件显然曾属于某位锅炉工上班行头的衣物、黄不拉几的两半件衬衫，和一双不牢靠的靴子。空气里还悬着一缕淡淡的火药味，波利先生新近弄来的两三本书，被人颇有力度地甩到了床底下。沃斯派特先生看看布莱克先生，然后两人一齐看向波利先生。「那是*他的*靴子，」波利先生说。
+他们发现屋子门户大开，酒吧间里乱作一团——事后查明少了好几瓶威士忌——村警布莱克（Blake）正耐心地敲着那扇敞开的门。他随他们一同进了屋。酒吧间的玻璃伤得不轻，一面镜子挨了一记白镴壶，砸出了星形裂纹。钱箱被撬被翻，吧台后面小间里的写字柜也遭了撬翻。楼上一扇窗开了，传来老板娘探问的声音。他们出去跟她交涉。她说她带着小姑娘锁在楼上，非要人担保吉姆舅舅和波利先生的枪都不在店里，才肯下来。布莱克先生和沃斯派特先生着手就地核实前一条件，波利先生则回自己房里，找几件更配得上渐亮的天光的衣裳。他转眼就回来了，请布莱克先生和沃斯派特先生「过来看看」。他们看见那房间乱得非同小可：铺盖揉成一团堆在墙角，抽屉个个大开、翻得底朝天，椅子断了，门锁被撬坏，一块门板微微焦了、带着霰弹孔，窗户大敞。波利先生的衣服一件也看不见，地板上散着几件显然曾属于某位锅炉工上班行头的衣物、黄不拉几的两半件衬衫，和一双不牢靠的靴子。空气里还悬着一缕淡淡的火药味，波利先生新近弄来的两三本书，被人颇有力度地甩到了床底下。沃斯派特先生看看布莱克先生，然后两人一齐看向波利先生。「那是*他的*靴子，」波利先生说。
 
 布莱克把眼睛转向窗户。「这几片瓦*偏偏*刚碎了，」他评点道。
 

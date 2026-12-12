@@ -45,9 +45,6 @@ I had found my wonderland of adventure!
 只过了一小会儿，其间我列了一张随身装备清单。随后嘶啦一响、噼啪一声，桌上的受话舱里落出一本书。我拉开书套的拉链，取出来，翻到随附阅读带上标出的页码。
 
 我找到了我的历险仙境！
-
----
-
 ===Original===
 Ah, hours and days of exciting preparation! What a round of packing and buying; what a filling out of forms and a stamping of visas; what an orgy of injections and inoculations and preventive therapy! Merely getting ready for the trip made my pulse race faster and my adrenalin balance rise to the very point of paranoia; it was like being given a true blue new chance to live.
 
@@ -131,9 +128,6 @@ I looked about me with lively interest, as you may well believe. *Kwel* dirt, *k
 “你们可以叫我有孔虫 9 号。”我指示道，因为按你们的说法，我希望隐姓埋名。于是我们沿「街」前行。五个年轻人个个表示愿效犬马之劳，当真提出要替我背行囊。我礼貌地谢绝了。
 
 我怀着活泼的兴趣环顾四周，这一点你们尽可相信。何等的脏，何等的暗，何等的冷！然而其中自有一种风致，我找不到任何办法用这种语言表达。当然，只给行为与事实。我不打算捕捉那构成风致的主观之物，只转录物理数据——没准还是数据组，谁知道呢？比如我的同伴们：他们神情紧张，四下不停张望；一见又一个男人出现——这人身着蓝衣、头戴带檐帽——他们便整个停下，把我拽进一扇「门」的遮蔽里。然而那一刻他们分明是忠于我的，因为他们撇下了自己的事务，为的是毫不耽搁地护送我去玛菲亚。
-
----
-
 ===Original===
 Mafia! Fortunate that I had found them to lead me to the Mafia! For it had been clear in the historical work I had consulted that it was not ultimately easy to gain access to the Mafia. Indeed, so secret were they that I had detected no trace of their existence in other histories of the period. Had I relied only on the conventional work, I might never have known of their great underground struggle against what you term society. It was only in the actual contemporary volume itself, the curiosity titled *U.S.A. Confidential* by one Lait and one Mortimer, that I had descried that, throughout the world, this great revolutionary organization flexed its tentacles, the plexus within a short distance of where I now stood, battling courageously. With me to help them, what heights might we not attain! *Kwel* dramatic delight!
 

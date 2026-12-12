@@ -80,9 +80,10 @@ Walkinshaw, it may be remarked at once, to prevent mistakes, was a well-meaning 
 On the afternoon following this conversation Payne, who was a member of Dacre’s House, came into his study and banged his books down on the table with much emphasis. This was a sign that he was feeling dissatisfied with the way in which affairs were conducted in the world. Bowden, who was asleep in an armchair—he had been staying in with a cold—woke with a start. Bowden shared Payne’s study. He played centre three-quarter for the Second Fifteen.
 
 ===Chinese===
+
 为防差错，宜在此即刻注明：沃金肖是个好心肠的白痴。他好心肠，这一点毋庸置疑；同样，他是白痴，这一点也毋庸置疑。他脑子里不住地有疯癫的念头钻进去，而且再钻不出来。佩恩这桩事，便是他惯用手法的上佳标本。圣奥斯汀仅有的那名货真价实的一流前锋，恰好被他一手拈出，随即提议逐出队外。然而自始至终，他好心得彻头彻尾。平心而论，他个人对佩恩颇有几分看不顺眼，但这一节在他那里丝毫不曾左右天平。换作他的知交密友，同样情形之下他也会照此办理。这是能替他提出的唯一开脱。诚然，佩恩把自己看作队色的十拿九稳人选——在这愁苦尘世，凡事但凡能称得上十拿九稳的，也就到这个地步了。但若指控他借此居奇，并且——套句俗话——摆起了架子，那可不公道到了无以复加的地步。
 
-这场谈话过后的下午，戴克家（Dacre's House）的成员佩恩走进书房，把书本砰砰地重摔在桌上，力道十足。这是一个标志，表明他对世间事务的操办方式心怀不满。鲍登（Bowden）原本正在扶手椅里酣睡——他因感冒一直窝在屋里——此时惊得跳了起来。鲍登与佩恩合用这间书房，在二队出任中路三四分卫（centre three-quarter）。
+这场谈话过后的下午，戴克家（Dacre's House）的成员佩恩走进书房，把书本砰砰地重摔在桌上，力道十足。这是一个标志，表明他对世间事务的操办方式心怀不满。鲍登（Bowden）原本正在扶手椅里酣睡——他因感冒一直窝在屋里——此时惊得跳了起来。鲍登与佩恩合用这间书房，在二队出任中路后锋（centre three-quarter）。
 
 ===Original===
 “Hullo!” he said.
@@ -156,7 +157,8 @@ Bowden groaned.
 He did. At the beginning of the game the ropes were lined by some thirty spectators, who had come to derive a languid enjoyment from seeing the First pile up a record score. By halftime their numbers had risen to an excited mob of something over three hundred, and the second half of the game was fought out to the accompaniment of a storm of yells and counter yells such as usually only belonged to school matches. The Second Fifteen, after a poor start, suddenly awoke to the fact that this was not going to be the conventional massacre by any means. The First had scored an unconverted try five minutes after the kickoff, and it was after this that the Second began to get together. The school back bungled the drop out badly, and had to find touch in his own twenty-five, and after that it was anyone’s game. The scrums were a treat to behold. Payne was a monument of strength. Time after time the Second had the ball out to their three-quarters, and just after halftime Bowden slipped through in the corner. The kick failed, and the two teams, with their scores equal now, settled down grimly to fight the thing out to a finish. But though they remained on their opponents’ line for most of the rest of the game, the Second did not add to their score, and the match ended in a draw of three points all.
 
 ===Chinese===
-他真振作了。开赛之时，围绳边排着三十来名看客，是来懒洋洋地消受一队刷新纪录比分的。到中场，人数已涨成三百出头、兴奋若狂的一大群，而下半场比赛，是在一阵通常唯有校际对抗才配享有的呐喊与反呐喊的暴风之中鏖战到底的。二队开局疲弱，随即猛然醒悟：这无论如何不会是那场照例的屠戮。开球五分钟后，一队得了一次附加射门未中的达阵；正是在此之后，二队开始拧成一股绳。校队那名后锋把落踢开球弄得一塌糊涂，只得在本方二十五码线内把球踢出边线，此后赛况便谁也说不准了。一场场争球（scrum）看去煞是过瘾。佩恩是一座力量的丰碑。二队一次又一次把球传出到三四分卫线上；中场刚过，鲍登便从边角的缝隙里钻了过去。附加射门未进，两队比分既已拉平，便都横下心来，决意鏖战到底。不过，尽管此后大半时间里二队都压在对方阵线跟前，却再未能添分，比赛终以三比三言和。
+
+他真振作了。开赛之时，围绳边排着三十来名看客，是来懒洋洋地消受一队刷新纪录比分的。到中场，人数已涨成三百出头、兴奋若狂的一大群，而下半场比赛，是在一阵通常唯有校际对抗才配享有的呐喊与反呐喊的暴风之中鏖战到底的。二队开局疲弱，随即猛然醒悟：这无论如何不会是那场照例的屠戮。开球五分钟后，一队得了一次附加射门未中的达阵；正是在此之后，二队开始拧成一股绳。校队那名后锋把落踢开球弄得一塌糊涂，只得在本方二十五码线内把球踢出边线，此后赛况便谁也说不准了。一场场争球（scrum）看去煞是过瘾。佩恩是一座力量的丰碑。二队一次又一次把球传出到后锋线上；中场刚过，鲍登便从边角的缝隙里钻了过去。附加射门未进，两队比分既已拉平，便都横下心来，决意鏖战到底。不过，尽管此后大半时间里二队都压在对方阵线跟前，却再未能添分，比赛终以三比三言和。
 
 ===Original===
 The first intimation Grey received of this came to him late in the evening. He had been reading a novel which, whatever its other merits may have been, was not interesting, and it had sent him to sleep. He awoke to hear a well-known voice observe with some unction: “Ah! M’yes. Leeches and hot fomentations.” This effectually banished sleep. If there were two things in the world that he loathed, they were leeches and hot fomentations, and the School doctor apparently regarded them as a panacea for every kind of bodily ailment, from a fractured skull to a cold in the head. It was this gentleman who had just spoken, but Grey’s alarm vanished as he perceived that the words had no personal application to himself. The object of the remark was a fellow-sufferer in the next bed but one. Now Grey was certain that when he had fallen asleep there had been nobody in that bed. When, therefore, the medical expert had departed on his fell errand, the quest of leeches and hot fomentations, he sat up and gave tongue.

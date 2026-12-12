@@ -12,7 +12,7 @@ As the little girl sat down by her, munching fast on this provender, she asked: 
 Elizabeth Ann thought for a moment, cuddling Eleanor up to her face. “I think it is the third from the front in the second row.” She wondered why Aunt Abigail cared. “Oh, I guess that’s your Uncle Henry’s desk. It’s the one his father had, too. Are there a couple of H. P.’s carved on it?”
 
 ===Chinese===
-贝西推开门，她的小猫就迎上来打招呼，跑到她跟前，呼噜呼噜地叫，弓起背等着人抚摩。
+贝西推开门，她的小猫就迎上来打招呼，跑到她跟前，呼噜呼噜地叫，弓起背等着人抚摸。
 
 “哎呀，”阿比盖尔姨妈从膝上那盆苹果上抬起眼睛，说，“我看你准是饿坏了，是不是？自己去拿块黄油面包吧，好不好？再来一个苹果。”
 
@@ -118,7 +118,7 @@ They entered a sweet-smelling, spicy little room, all white paint, and shelves w
 
 阿比盖尔姨妈笑起来。“老天爷，好多年好多年里，整条山谷就只有一座钟，还是村里有钱的沃登家的。家家都在自家窗台上刻日晷。我们家食品柜的窗台上这会儿就有一个。来，我带你去看。”她端着那盆苹果，身子沉甸甸地站起身，却迈着轻快的小碎步一路小跑过去，跑一步地板震一下，跑到炉子跟前。“不过先看着点儿我怎么把这些坐上去煮，你好知道怎么弄。”她把盆坐上炉子，从茶壶里往苹果上倒了些水，盖上盖子。“好了，这就跟我上食品柜去吧。”
 
-他们走进一间香喷喷、带着香料味儿的小屋子，四下刷着白漆，架子上堆满了盘碟、盒子、布口袋、一盆盆牛奶和一罐罐果酱。
+她们走进一间香喷喷、带着香料味儿的小屋子，四下刷着白漆，架子上堆满了盘碟、盒子、布口袋、一盆盆牛奶和一罐罐果酱。
 
 ===Original===
 “There!” said Aunt Abigail, opening the window. “That’s not so good as the one at school. This only tells when noon is.”
@@ -144,7 +144,7 @@ Elizabeth Ann had not had the slightest idea of helping anybody with any meal, b
 ===Chinese===
 贝西接过小甜饼，嘴上却还接着话头喊道：“没有火柴，*谁*能*对付*得过去呀？火柴是*非有不可*的呀。”
 
-阿比盖尔姨妈起先没有答话。这会儿他们已经回到了厨房。她又看起那座钟来。“听我说，”她说，“我该动手预备晚饭了。家里的活儿我们是分开包的。安管午饭，我管晚饭。早饭呢，各人管各人的。你愿意干哪一样，帮安做午饭，还是帮我做晚饭？”
+阿比盖尔姨妈起先没有答话。这会儿她们已经回到了厨房。她又看起那座钟来。“听我说，”她说，“我该动手预备晚饭了。家里的活儿我们是分开包的。安管午饭，我管晚饭。早饭呢，各人管各人的。你愿意干哪一样，帮安做午饭，还是帮我做晚饭？”
 
 帮谁做哪顿饭，这念头伊丽莎白·安可从来没有过一丝一毫，可冷不丁被人摆在这两条道中间让她挑，她一下子就打定了主意——她不想帮安表姨——于是大声宣布：“哦，帮*您*做晚饭！”那股干脆劲儿，倒让她听上去相当热心、十分情愿。“好极了。”阿比盖尔姨妈说，“那咱们现在就摆桌子吧。不过你最好先去瞧瞧那锅苹果酱。我听见它扑腾扑腾直响，像是开得太猛了。你最好把它往后推推，别让它熬得那么急。隔热垫就在那个钩子上。”
 
@@ -284,11 +284,11 @@ Nobody seemed to think this very remarkable, or even very interesting. Uncle Hen
 Aunt Abigail and Cousin Ann both laid down their sewing to laugh! “Yes, yes, Father, and play checkers with you too, like as not!” They explained to Betsy: “Your Uncle Henry is just daft on being read aloud to when he’s got something to do in the evening, and when he hasn’t he’s as fidgety as a broody hen if he can’t play checkers. Ann hates checkers and I haven’t got the time, often.”
 
 ===Chinese===
-“我说，亨利，”阿比盖尔姨妈说，“你那些老古董的事儿且讲一讲吧，先让贝西回话，回答回答你自己问她的那个问题。你还没给她机会说说她上学上得怎么样呢。”
+“我说，亨利，”阿比盖尔姨妈说，“你那些老古董的事儿且打住吧，先让贝西回话，回答回答你自己问她的那个问题。你还没给她机会说说她上学上得怎么样呢。”
 
 “唉，我都*彻底*搞糊涂了！”贝西抱怨说。“我都不知道自己算个什么了！我的算术是二年级，拼词是三年级，阅读是七年级，写字和作文是几年级我不知道。我们从前学校里没开过这两门。”
 
-看样子谁也不觉得这有什么了不得，甚至不觉得有什么意思。亨利姨父呢，注意到这事只为了说一句：“七年级的阅读！”他转向阿比盖尔姨妈。“哎，妈，你看让她晚上念书给咱们听，行不行？”
+看样子谁也不觉得这有什么了不得，甚至不觉得有什么意思。亨利姨父呢，注意到这事只为了说一句：“七年级的阅读！”他转向阿比盖尔姨妈。“哎，孩儿他妈，你看让她晚上念书给咱们听，行不行？”
 
 阿比盖尔姨妈和安表姨都放下针线活儿笑起来！“行啊，行啊，爹，十有八九还得陪你下跳棋呢！”她们对贝西解释说：“你亨利姨父晚上只要有事在手里做着，就迷得不得了要人念书给他听；要是没事做呢，下不了跳棋，他就跟抱窝的母鸡一样坐立不安。安讨厌下跳棋，我又常常腾不出工夫。”
 
@@ -324,7 +324,7 @@ Uncle Henry sat down again, looking as Shep did when Cousin Ann told him to get 
 At least that was the way it sounded to Betsy, but when she took the book and looked where Aunt Abigail pointed she read it correctly, though in a timid, uncertain voice. She was very proud to think she could please a grownup so much as she was evidently pleasing Uncle Henry, but the idea of reading aloud for people to hear, not for a teacher to correct, was unheard of.
 
 ===Chinese===
-“念什么好呢，妈？”亨利姨父急切地问。
+“念什么好呢，孩儿他妈？”亨利姨父急切地问。
 
 “哦，我可想不好。这个书柜里都有些什么来着？”阿比盖尔姨妈说。“这会儿进客厅开那一个柜子，可太冷了。”她探过身去，用胖胖的食指在那排翻旧了的老书脊上拂过去，抽出一本磨破了的蓝皮书。“司各特？”
 
@@ -515,6 +515,6 @@ But when the sun his beacon red.﻿ ﻿…
 
 伊丽莎白·安涨红了脸，把信在手心里攥成一团。她觉得羞愧，又不知道为什么。“弗朗西丝姨妈说……弗朗西丝姨妈说……”她迟疑着开了头。“她说哈丽特姨婆病得还是挺重。”她停了停，深深吸了一口气，接着说：“她还让我向您问好。”
 
-其实弗朗西丝姨妈压根儿没说过这样的话，所以这是一个十足的大瞎话。可伊丽莎白·安才不管它是不是呢。说了这话，她的羞愧就轻了些，虽然她也不知道为什么。她又吃了一把爆米花，抚摩着埃莉诺的背。亨利姨父站起身，伸了个懒腰。“该上床睡觉啦，各位。”他说。他给钟上弦的时候，贝西听见他低声念着：
+其实弗朗西丝姨妈压根儿没说过这样的话，所以这是一个十足的大瞎话。可伊丽莎白·安才不管它是不是呢。说了这话，她的羞愧就轻了些，虽然她也不知道为什么。她又吃了一把爆米花，抚摸着埃莉诺的背。亨利姨父站起身，伸了个懒腰。“该上床睡觉啦，各位。”他说。他给钟上弦的时候，贝西听见他低声念着：
 
 但是，等太阳把它那红色的信标……

@@ -12,10 +12,6 @@ To those who know anything of the history of Irish families, as they were less t
 
 凡略知不及百年前爱尔兰诸世家掌故的人，读到紧接着叙述的那桩桩事实，自能一眼猜出*主要当事人的名姓*；而对其他人，公布这些姓氏也毫无用处——对我等而言，则不无——甚且相当可能——招致祸患。因此，凡一旦写明便可能给吾辈惹来麻烦的姓名，我均已更改；至于这桩离奇故事中若干次要人物的名字，则一仍其旧，未加改动。
 
----
-
-My dear friend— / 亲爱的朋友——
-
 ===Original===
 You have asked me to furnish you with a detail of the strange events which marked my early history, and I have, without hesitation, applied myself to the task, knowing that, while I live, a kind consideration for my feelings will prevent your giving publicity to the statement; and conscious that, when I am no more, there will not survive one to whom the narrative can prove injurious, or even painful.
 
@@ -92,8 +88,6 @@ Nothing, however, like legal evidence appeared against him, and the consequence 
 
 然而并无半点堪作法律证据的物事指到他头上，于是裁定的结果，便是罪责归于一不知名之人或数不知名之人；此事就此搁置了一阵。约莫五个月之后，我父亲收到一封信，署名安德鲁·科利斯（Andrew Collis），自称是死者的表亲。信中说，阿瑟爵士除非能将这桩新近命案的若干情由解释清楚，否则不仅难免嫌疑，恐还有人身的祸患；随信还附了一份死者亲笔书信的抄件，所署之年月日、星期，正与那血案发生之夜相合。蒂斯德尔的便函全文如下：
 
----
-
 ===Original===
 > "Dear Collis,
 > "I have had sharp work with Sir Arthur; he tried some of his stale tricks, but soon found that *I* was Yorkshire too: it would not do—you understand me. We went to the work like good ones, head, heart and soul; and, in fact, since I came here, I have lost no time. I am rather fagged, but I am sure to be well paid for my hardship; I never want sleep so long as I can have the music of a dice-box, and wherewithal to pay the piper. As I told you, he tried some of his queer turns, but I foiled him like a man, and, in return, gave him more than he could relish of the genuine *dead knowledge*.
@@ -103,8 +97,6 @@ Nothing, however, like legal evidence appeared against him, and the consequence 
 > "亲爱的科利斯：
 > "我跟阿瑟爵士这一场厮杀，着实凶险；他使出了几招惯用的老把戏，可很快便发觉*我*也不是省油的灯：那一套行不通了——你懂我的意思。我俩如临大敌，一头扎进去，身、心、魂全豁了出去；说实在的，自打我到了这儿，分秒未曾虚掷。我颇为疲惫，可这点苦楚必定会有厚报；只要有骰盅叮当作响可供消遣，又有银钱付那奏乐之人的花销，我便不觉困倦。正如我曾告诉你的，他又试了几手怪招，却被我一一识破；我回敬他的，也尽是他消受不起的，货真价实的*夺命杀招*。
 > "一句话，我把这老准男爵宰得之狠，只怕空前绝后；连一管秃笔头都几乎没给他剩下；他亲笔写下的本票，落在我手里的，总计——说个整数罢——三万镑之巨，已稳稳当当收进我这随身保险箱，又名双搭扣皮夹子之中。我明日一早便要离开这个破败的老鼠窝，原因有二：其一，我不想跟阿瑟爵士赌得太深——深到他那点担保——也即他的现钱或值钱家当——所无法支撑的地步；其二，是因为我离阿瑟爵士一百英里之远，比与他同处一室要安全得多。听好，老兄，这话只在你我之间讲讲——也许我看走了眼，可我对天起誓，就如我此刻活生生站在这儿一般确凿，昨夜阿爵士是要下毒害我的；两边的老交情，原来不过如此。
-
----
 
 ===Original===
 > "When I won the last stake, a heavy one enough, my friend leant his forehead upon his hands, and you'll laugh when I tell you that his head literally smoked like a hot dumpling. I do not know whether his agitation was produced by the plan which he had against me, or by his having lost so heavily—though it must be allowed that he had reason to be a little funked, whichever way his thoughts went; but he pulled the bell, and ordered two bottles of champagne. While the fellow was bringing them he drew out a promissory note to the full amount, which he signed, and, as the man came in with the bottles and glasses, he desired him to be off; he filled out a glass for me, and, while he thought my eyes were off, for I was putting up his note at the time, he dropped something slyly into it, no doubt to sweeten it; but I saw it all, and, when he handed it to me, I said, with an emphasis which he might or might not understand:
@@ -136,7 +128,7 @@ My father at once urged Sir Arthur to proceed against the paper in an action of 
 No step, however, was taken to clear my uncle's character in the judgment of the public; and as he immediately sold a small property, the application of the proceeds of which was known to none, he was said to have disposed of it to enable himself to buy off the threatened information. However the truth might have been, it is certain that no charges respecting the mysterious murder were afterwards publicly made against my uncle, and, as far as external disturbances were concerned, he enjoyed henceforward perfect security and quiet.
 
 ===Chinese===
-父亲当即力劝阿瑟爵士以诽谤之名起诉那张报纸；可他断然不听，也不许父亲在这件事上采取任何法律步骤。父亲 nonetheless 以威胁的口吻致函福克纳，要他交出那篇恶毒文章的作者。这封信的回函，至今仍存于我手；信里措辞歉然，声称那篇文稿是有人送来、付了钱、当作广告登出去的，并未加以详查，亦不知其所指何人。
+父亲当即力劝阿瑟爵士以诽谤之名起诉那张报纸；可他断然不听，也不许父亲在这件事上采取任何法律步骤。父亲仍然以威胁的口吻致函福克纳，要他交出那篇恶毒文章的作者。这封信的回函，至今仍存于我手；信里措辞歉然，声称那篇文稿是有人送来、付了钱、当作广告登出去的，并未加以详查，亦不知其所指何人。
 
 然而叔父始终未采取任何步骤，以在众人的口碑之中为自己洗刷清白；而他随即又变卖了一处小小的产业，所得之款作何用途，无人知晓，于是便有风言风语，说他之所以脱手这处产业，是为了出钱堵住那即将曝光的口风。无论真相如何，有一点是确凿的：此后再未有人公开就那桩神秘命案对叔父提出任何指控；就外间的纷扰而言，他此后倒享着太平清静，安然无恙。
 
@@ -306,7 +298,7 @@ Here the odious wretch wound his arm round my waist. The action at once restored
 I paused, almost out of breath from the rapidity with which I had spoken; and without giving him time to renew the conversation, I hastily quitted the room, leaving him in a paroxysm of rage and mortification. As I ascended the stairs, I heard him open the parlour-door with violence, and take two or three rapid strides in the direction in which I was moving. I was now much frightened, and ran the whole way until I reached my room; and having locked the door, I listened breathlessly, but heard no sound. This relieved me for the present; but so much had I been overcome by the agitation and annoyance attendant upon the scene which I had just gone through, that when my cousin Emily knocked at my door, I was weeping in strong hysterics.
 
 ===Chinese===
-"好，好，"他说着，越讲越自在，"三言两语也就说清了。你总该如何道，像我这么个随性爽快的年轻人，与你这么个标致姑娘，朝夕相见的，哪能像咱俩这般一日不见如隔三日，却毫不动情——总有一头会生出几分情意来；一句话，我想我早把我的心意明明白白地递到你跟前了——明白得就跟我说出口一般无二——我从头一回见你，便几乎爱上了你。"
+"好，好，"他说着，越讲越自在，"三言两语也就说清了。你总该知道，像我这么个随性爽快的年轻人，与你这么个标致姑娘，朝夕相见的，哪能像咱俩这般一日不见如隔三日，却毫不动情——总有一头会生出几分情意来；一句话，我想我早把我的心意明明白白地递到你跟前了——明白得就跟我说出口一般无二——我从头一回见你，便几乎爱上了你。"
 
 他停住话头；可我早已吓得说不出话来。他却将我的沉默作了有利的解读。
 
@@ -314,7 +306,7 @@ I paused, almost out of breath from the rapidity with which I had spoken; and wi
 
 话未说完，这可憎的恶棍便一臂揽住了我的腰。这一搂，倒把我激得开了口；我以最愤慨的激烈挣脱了他的手，同时说道：
 
-"先生，你那叫人厌恶的种种献殷勤，我并非毫无察觉——这一向以来，它们着实叫我烦恼不堪；你也该如何明白，对于这一切，我已经尽我所能、绝不亚于言语地、最直白不过地表示过我的不悦——我的厌恶了，再露骨一分便要有失体统了。"
+"先生，你那叫人厌恶的种种献殷勤，我并非毫无察觉——这一向以来，它们着实叫我烦恼不堪；你也该明白，对于这一切，我已经尽我所能、绝不亚于言语地、最直白不过地表示过我的不悦——我的厌恶了，再露骨一分便要有失体统了。"
 
 我说得急，几乎喘不过气来，便顿了一顿；未容他再张口，我匆匆出了屋，把他一个人撂在那儿，任他发作一阵狂怒与难堪。我上楼梯的时候，听见他砰地撞开客厅门，朝我这边追了两三步。我登时大惧，一路飞奔，直奔到自己屋里；落了锁，屏息一听，却无半点声响。这一来，眼下总算松了口气；然而刚才那一场面所带来的惊惶与烦扰，叫我元气大伤；待到表姐埃米莉来敲门时，我正歇斯底里地大哭不止。
 
@@ -356,13 +348,13 @@ I stammered forth with a good deal of trepidation:
 ===Chinese===
 次日一早，我便被唤去叔父的私室——那间屋子位于古宅的角楼之中；我依言而去，一路揣测这一破例之举究竟为何。进得屋来，他并不像往常那样客客气气地起身相迎，只是朝他对面那张椅子指了指。此兆不妙。然而我还是默然坐下，静候他先开口。
 
-"玛格丽特小姐，"他终于说道，口气之严厉，出乎我对他的预料，"我此前是把你当作朋友来与之说话的；但我并未忘记，我同时还是你的监护人，这一身份所赋予我的权威，使我有权管束你的行事。我要问你一句话，我盼着、也非要你一个清清楚楚、直截了开的答复不可。我所听闻的，可是属实——你已轻蔑地回绝了我儿子爱德华的求婚？"
+"玛格丽特小姐，"他终于说道，口气之严厉，出乎我对他的预料，"我此前是把你当作朋友来与之说话的；但我并未忘记，我同时还是你的监护人，这一身份所赋予我的权威，使我有权管束你的行事。我要问你一句话，我盼着、也非要你一个清清楚楚、直截了当的答复不可。我所听闻的，可是属实——你已轻蔑地回绝了我儿子爱德华的求婚？"
 
 我结结巴巴、战战兢兢地答道：
 
 "我想——也就是说，先生，我确是回绝了表兄的求婚；我待他的冷淡与疏远，本该叫他明白我早已拿定了主意。"
 
-"夫人，"他答道，压抑着、却——在我看来——极为激烈的怒火，"我活到这把年纪，岂不知*冷淡*与疏远之类的话，原是一个没出息的卖弄风情之辈惯用的陈词。你我心中都明白，*冷淡与疏远*这副做派，是完全可以装得恰到好处，叫它的对象以为自己在装腔之人眼中既不讨嫌、也不无足轻重的。你也比谁都清楚，假意的不假辞色，只要拿捏得当，便是工于心计的美色所能驾驭的最厉害的利器之一。我告诉你，夫人，既未吐露半句见拒之言，便听任我儿子赤裸裸地献殷勤一年有余，事到临头，你却没有资格只丢下一句'我向来待他冷淡'便把他打发走；你那一份家财也好，你那*夫人*的头衔也罢"（这"夫人"二字之上那一抹讥讽的重音，便是贾尔斯·欧弗瑞奇爵士（Sir Giles Overreach）亲自道来也不过如此）"都无权叫你如此蔑视一颗诚实之心的挚爱。"
+"夫人，"他答道，压抑着、却——在我看来——极为激烈的怒火，"我活到这把年纪，岂不知*冷淡*与疏远之类的话，原是一个没出息的卖弄风情之辈惯用的陈词。你我心中都明白，*冷淡与疏远*这副做派，是完全可以装得恰到好处，叫它的对象以为自己在装腔之人眼中既不讨嫌、也不无足轻重的。你也比谁都清楚，假意的不假辞色，只要拿捏得当，便是工于心计的美色所能驾驭的最厉害的利器之一。我告诉你，夫人，既未吐露半句见拒之言，便听任我儿子赤裸裸地献殷勤一年有余，事到临头，你却没有资格只丢下一句'我向来待他冷淡'便把他打发走；你那一份家财也好，你那*夫人*的头衔也罢"（这"夫人"二字之上那一抹讥讽的重音，便是与贾尔斯·欧弗瑞奇爵士（Sir Giles Overreach）本人也相称）"都无权叫你如此蔑视一颗诚实之心的挚爱。"
 
 ===Original===
 I was too much shocked at this undisguised attempt to bully me into an acquiescence in the interested and unprincipled plan for their own aggrandisement, which I now perceived my uncle and his son to have deliberately entered into, at once to find strength or collectedness to frame an answer to what he had said. At length I replied, with some firmness:
@@ -384,7 +376,7 @@ I stood staring at him for many minutes after he had ceased to speak, fascinated
 He then rose, and I left the room, much agitated and exhausted.
 
 ===Chinese===
-我叔侄二人如今竟是如此明目张胆地、精心谋划着这么一桩为己谋私、不顾廉耻的勾当，而叔父此刻又这般毫不掩饰地要以威吓迫我屈从——这一层我看得分明，一时之间，惊骇之下，竟无从振作精神、定下心神来作答。过了好一阵，我才鼓起几分勇气，答道：
+叔父与表兄父子二人如今竟是如此明目张胆地、精心谋划着这么一桩为己谋私、不顾廉耻的勾当，而叔父此刻又这般毫不掩饰地要以威吓迫我屈从——这一层我看得分明，一时之间，惊骇之下，竟无从振作精神、定下心神来作答。过了好一阵，我才鼓起几分勇气，答道：
 
 "先生，你适才所言，对我的行事与心意，均大有曲解。你所听来的那些，但凡关乎我待表兄之处，必是错得离谱；我待他的那副模样，所能传达的，无非厌恶二字；而倘若我对他由来已久的深恶痛绝，尚能再添一分的话，那便是他此刻竟想如此哄骗、恐吓我，逼我成婚——他明知这门亲事叫我反感至极，他之所以求之，无非是想借此将我名下的一切家产据为己有。"
 
@@ -394,7 +386,7 @@ He then rose, and I left the room, much agitated and exhausted.
 
 我答以晓得；他便接着说道：
 
-"那么你该如何明白，我儿子爱德华——但愿上天不容——当真成了你所假称的那种无行妄为之人——"（说到此处，他一字一顿，仿佛有意叫吐出的每一个字都牢牢刻进我的记忆里去；与此同时，他的面色也一点一点地、可怖地变了样，那一双盯住我的眼睛，变得幽深而灼灼，叫我几乎看不见旁的一切）——"当真成了你所描绘的那般人物，姑娘，你以为他除了婚约之外，便再找不出更简捷的法子来遂其愿么？只消扼住你这纤细的脖颈，直到断气——田哪、湖啊，一应俱全，便都是他的了。"
+"那么你该明白，我儿子爱德华——但愿上天不容——当真成了你所假称的那种无行妄为之人——"（说到此处，他一字一顿，仿佛有意叫吐出的每一个字都牢牢刻进我的记忆里去；与此同时，他的面色也一点一点地、可怖地变了样，那一双盯住我的眼睛，变得幽深而灼灼，叫我几乎看不见旁的一切）——"当真成了你所描绘的那般人物，姑娘，你以为他除了婚约之外，便再找不出更简捷的法子来遂其愿么？只消扼住你这纤细的脖颈，直到断气——田哪、湖啊，一应俱全，便都是他的了。"
 
 他话已住口，我仍直瞪瞪地盯着他，被那一道毒蛇般可怖的目光摄住了魂魄，良久才见他面色一转——这一转，倒叫人松了口气——又开口道：
 
@@ -411,8 +403,6 @@ In a few days after the interview, the particulars of which I have just related,
 这一场会面，以及其间种种情景，尤其是叔父谈及谋杀之时——纵是假言假设——脸上那副骇人的神情，几者相加，将我心中对他最坏的猜疑尽数勾了起来。我害怕看见那张脸——那张脸，方才分明披着罪恶与狠毒那一身可怖的外衣。我望着它，又惧又厌，一如人望着噩梦中折磨过自己的那件物事。
 
 那次会面之后数日——其间的始末我已如实陈明——我在梳妆台上发现一张便笺，拆开一看，上书：
-
----
 
 ===Original===
 > "My dear Lady Margaret,
@@ -434,7 +424,7 @@ Days and weeks passed away without any, even a momentary doubt upon my part, as 
 I had not seen my cousin Edward since the occurrence of the grand eclaircissment; he must have studiously avoided me—I suppose from policy, it could not have been from delicacy. I was prepared for a terrific burst of fury from my uncle, as soon as I should make known my determination; and I not unreasonably feared that some act of violence or of intimidation would next be resorted to.
 
 ===Chinese===
-一打听，我那"忠诚"的侍女果然已经走了，且早已走在去往戈尔韦镇的路上；取代她的，是一个身量高大、骨瘦如柴、面目可憎的上了年纪的法国女人；她那阴沉而僭越的做派，俨然从未当过什么贴身侍女。我不由得当她是叔父的人马，因而心存忌惮——纵使她旁的方面并无半点可疑之处，单是这一层，便已足够。
+一打听，我那忠诚的侍女果然已经走了，且早已走在去往戈尔韦镇的路上；取代她的，是一个身量高大、骨瘦如柴、面目可憎的上了年纪的法国女人；她那阴沉而僭越的做派，俨然从未当过什么贴身侍女。我不由得当她是叔父的人马，因而心存忌惮——纵使她旁的方面并无半点可疑之处，单是这一层，便已足够。
 
 数日、数周，一一流转而过；至于我该走哪条路，我心中从未有过半点迟疑，哪怕一瞬也没有。约定的期限终于届满；我该向叔父回话的那一日到了。虽说我的心意从未动摇过分毫，可一想到即将到来的会面，那一份恐惧却怎么也挥之不去；待听得那预料之中的传唤，我的心直沉了下去。
 
@@ -542,7 +532,7 @@ I did not wait, however, to ask or to receive explanations, but hastily left the
 
 我跑上楼梯的当儿，正撞见那身量高大、面目可憎的法国女人，她分明是一副颇为慌张的模样。
 
-"*Que veut*，夫人？"她问道——她刻意做出的那一副客气相，是我从未在她身上见过的。
+"*Que veut*（您有何吩咐），夫人？"她问道——她刻意做出的那一副客气相，是我从未在她身上见过的。
 
 "不，不——没事，"我说着，匆匆从她身旁掠过，朝我屋里去。
 
@@ -858,7 +848,7 @@ The sounds were now close behind me. I felt my knees bending under me, with the 
 
 我正以全速穿过这片开阔的草地，约莫行到一半，忽然一阵急促的马蹄声传入我耳中。我的心在胸腔里猛地一胀，几乎要将我憋死。疾驰的马蹄声越来越近——我被追赶了——它们此刻已踏上了我所奔行的那片草地——四下里没有一丛灌木、没有一根荆棘可以藏身——更要命的是，原本一直被云遮住的月亮，此刻偏偏破云而出，洒下一片明朗清辉，将万物照得纤毫毕现。
 
-那声响此刻已紧贴我身后。我只觉双膝一软——那种梦境中折磨人的感觉——我踉跄——我绊倒——我摔了下去——与此同时，那惊吓我的祸首，却以全速从我身旁疾驰而过。原来是园中散养的一匹小母马，它这一番嬉闹，几乎把我吓得半死。我挣扎着爬起来，拖着虚弱却急促的步子，继续向前奔去；我那位贪玩的同伴，仍在我身边绕着圈子奔腾，又蹦又跳，乐此不疲；直到我终于——半死不活地——摸到园门，越过那道 stile——跨栏——我几乎不知道自己是怎么过来的。
+那声响此刻已紧贴我身后。我只觉双膝一软——那种梦境中折磨人的感觉——我踉跄——我绊倒——我摔了下去——与此同时，那惊吓我的祸首，却以全速从我身旁疾驰而过。原来是园中散养的一匹小母马，它这一番嬉闹，几乎把我吓得半死。我挣扎着爬起来，拖着虚弱却急促的步子，继续向前奔去；我那位贪玩的同伴，仍在我身边绕着圈子奔腾，又蹦又跳，乐此不疲；直到我终于——半死不活地——摸到园门，越过那道栅栏踏阶，我几乎不知道自己是怎么过来的。
 
 ===Original===
 I ran through the village, in which all was silent as the grave, until my progress was arrested by the hoarse voice of a sentinel, who cried: "Who goes there?" I felt that I was now safe. I turned in the direction of the voice, and fell fainting at the soldier's feet. When I came to myself; I was sitting in a miserable hovel, surrounded by strange faces, all bespeaking curiosity and compassion.
@@ -876,7 +866,7 @@ The only being that had ever really loved me, my nearest and dearest friend, eve
 ===Chinese===
 我穿过那个村子——村里静悄悄的，犹如坟场——直跑到一声哨兵嘶哑的喝问，将我止住："什么人？"我这才感到，我安全了。我循着那声音的方向一转身，便晕倒在那士兵脚下。待我苏醒过来，我正坐在一间破败的小屋里，四围是一张张陌生的面孔，俱是好奇与怜悯之色。
 
-屋里也有许多士兵：原来——这一点是我后来才晓得的——这一队当晚驻扎在镇上的军队，把这间屋子充作 Guardroom——卫兵室。三言两语之间，我把所发生的一切告知了他们的长官，又描绘了参与谋杀那几个人的形貌；那长官毫不迟延，当即点了一队人马，直奔卡里克利宅邸而去。然而那几个恶徒已发觉自己失手，赶在官兵抵达之前，便已逃之夭夭。
+屋里也有许多士兵：原来——这一点是我后来才晓得的——这一队当晚驻扎在镇上的军队，把这间屋子充作卫兵室。三言两语之间，我把所发生的一切告知了他们的长官，又描绘了参与谋杀那几个人的形貌；那长官毫不迟延，当即点了一队人马，直奔卡里克利宅邸而去。然而那几个恶徒已发觉自己失手，赶在官兵抵达之前，便已逃之夭夭。
 
 不过那法国女人，次日便在邻近之地被擒获了。下一季巡回法庭开审之时，她被判了罪；行刑之前，她招认说，"*在为休·蒂斯德尔铺床那件事上，她也插了一手*"。当年她是府中的女管家，也是叔父的一位所谓的 *chere amie*——红粉知己。她其实操一口地道的英语，却偏偏只说法语，我猜，无非是为了便于掩护身份罢了。她活着的时候是怎样一个死不悔改的恶人，死时也便是怎样一个恶人；她之所以招认罪行，据她自己说，只是为了借此把阿瑟·T——n 爵士——她罪孽与苦难的罪魁祸首，也是她此刻恨之入骨之人——一道拖下水。
 

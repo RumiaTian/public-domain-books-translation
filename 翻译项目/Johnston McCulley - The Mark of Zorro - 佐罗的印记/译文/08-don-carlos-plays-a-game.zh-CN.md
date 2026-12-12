@@ -54,7 +54,7 @@ Now one hand came from beneath the cloak, and it held a pistol. Doña Catalina s
 ===Chinese===
 「我来讨一份款待，先生。说白了，便是要吃要喝。我是个绅士（caballero），提出这份要求，理直气壮。」
 
-「你血管里纵曾流过高贵的血，也叫你的行径玷污干净了！」唐·卡洛斯道，「偷儿和剪径的强盗，休想从我这座庄园（hacienda）讨得款待。」
+「你血管里纵曾流过高贵的血，也叫你的行径玷污干净了！」唐·卡洛斯道，「偷儿和剪径大盗，休想从我这座庄园（hacienda）讨得款待。」
 
 「依我看，你是怕款待了我，风声会传到总督耳朵里去。」佐罗先生应道，「你大可说是被逼无奈就是了——那也正是实情！」
 
@@ -142,11 +142,11 @@ His object now was to delay this Señor Zorro as much as possible. For he knew t
 “A few,” the highwayman admitted.
 
 ===Chinese===
-他眼下的目标，便是尽力拖住这位佐罗先生。他知道士兵们定会赶来，这强盗不是丧命便是被擒，总督大人想必也会承认：唐·卡洛斯立下这般功劳，理当蒙受几分眷顾。
+他眼下的目标，便是尽力拖住这位佐罗先生。他知道士兵们定会赶来，这剪径大盗不是丧命便是被擒，总督大人想必也会承认：唐·卡洛斯立下这般功劳，理当蒙受几分眷顾。
 
 「先生想必历过些惊心动魄的奇遇。」唐·卡洛斯回到桌边时说。
 
-「有过几桩。」强盗坦然承认。
+「有过几桩。」剪径大盗坦然承认。
 
 ===Original===
 “There was that affair at Santa Barbara, for instance. I never did hear the straight of that.”
@@ -162,7 +162,7 @@ His object now was to delay this Señor Zorro as much as possible. For he knew t
 
 「我自己那点勾当，不乐意挂在嘴上，先生。」
 
-「求你讲了。」洛丽塔小姐央道；于是佐罗先生暂且撇开了顾虑。
+「求你讲吧。」洛丽塔小姐央道；于是佐罗先生暂且撇开了顾虑。
 
 「其实不值一提。」他说，「日落时分，我到了圣巴巴拉左近。那里有个开铺子的家伙，一贯殴打原住民，还偷修士们（frailes）的东西。他惯常硬要修士们把传教区的货物卖给他，随后又告说分量不足，总督的手下人便逼修士们再赔补一份。我便决意惩一惩此人。」
 
@@ -192,11 +192,11 @@ His object now was to delay this Señor Zorro as much as possible. For he knew t
 ===Chinese===
 「随后我纵身上马，一溜烟跑了。在一座原住民的棚屋里，我写下一张告示，声明我是受压迫者的朋友。那一晚我胆气格外豪壮，竟一路疾驰，直奔要塞（presidio）门前，把哨兵拨到一旁——那人只当我是送公文的信使——用刀子把告示钉在了要塞的大门上。恰好这时，士兵们蜂拥而出。我朝他们头顶放了一枪，趁他们发懵，便打马往山里去了。」
 
-「居然叫他逃脱了！」唐·卡洛斯惊叹。
+「居然逃脱了！」唐·卡洛斯惊叹。
 
 「我此刻就坐在你面前——这便是回答。」
 
-「可总督为何单单恨你入骨呢，先生？」唐·卡洛斯问道，「旁的强盗多着呢，他可是想都不想。」
+「可总督为何单单恨你入骨呢，先生？」唐·卡洛斯问道，「旁的剪径大盗多着呢，他可是想都不想。」
 
 ===Original===
 “Ha! I had a personal clash with his excellency. He was driving from San Francisco de Asis to Santa Barbara on official business, with an escort of soldiers about him. They stopped at a brook to refresh themselves, and the soldiers scattered while the governor spoke with his friends. I was hiding in the forest, and suddenly dashed out and at them.
@@ -212,7 +212,7 @@ His object now was to delay this Señor Zorro as much as possible. For he knew t
 
 「转眼间我已到那扇敞开的车门旁。手枪抵住他的脑袋，喝令他交出那只鼓胀的钱袋——他乖乖交了。随即我一踢马腹，从他的士兵中间硬冲过去，顺带撞翻了好几个——
 
-「又叫他逃脱了！」唐·卡洛斯喊道。
+「又逃脱了！」唐·卡洛斯喊道。
 
 「我这不是在这里么！」佐罗先生欣然应道。
 
@@ -224,7 +224,7 @@ The servant brought a tray of food and placed it before the highwayman, retreati
 Don Carlos and his daughter sat where they had been directed, and the bandit ate with evident relish. Now and then he stopped to talk to them, and once he had Don Carlos send out for more wine, declaring it to be the best he had tasted for a year.
 
 ===Chinese===
-仆人端来一盘食物，摆在这强盗面前，随即赶紧退了下去。他双眼瞪得老大，满心恐惧，两手簌簌发抖——外间传着许多关于这位佐罗先生及其凶残手段的离奇故事，其实没有一件是真的。
+仆人端来一盘食物，摆在这剪径大盗面前，随即赶紧退了下去。他双眼瞪得老大，满心恐惧，两手簌簌发抖——外间传着许多关于这位佐罗先生及其凶残手段的离奇故事，其实没有一件是真的。
 
 「我请两位坐到屋子那一头去，」佐罗先生说，「想必你们能宽宥。我每咬一口，都得掀起面罩的下缘，我可不想让人认出真面目。手枪就摆在我面前的桌上——喏，就这么放着——好教谁也不敢背地里使坏。好了，唐·卡洛斯·普利多（Don Carlos Pulido），你备下的这顿饭，我可要不客气地领受了。」
 
@@ -330,7 +330,7 @@ Then a terrified servant who knew little concerning the events of the evening ru
 ===Chinese===
 「只怕，」佐罗先生说，「士兵们已经近在咫尺了，唐·卡洛斯。」
 
-老爷登时面无人色——那强盗正拾起手枪，唐·卡洛斯只怕自己这番包藏祸心的款待，转眼就要教他偿付代价。佐罗先生却毫无开枪的动静。
+老爷登时面无人色——那剪径大盗正拾起手枪，唐·卡洛斯只怕自己这番包藏祸心的款待，转眼就要教他偿付代价。佐罗先生却毫无开枪的动静。
 
 「唐·卡洛斯，你这不义的待客之道，我原谅你，因为我是法外之人，项上人头本就悬了赏格。」他说，「况且，我并不因此对你怀恨。晚安，小姐（Buenas noches, señorita）！先生，就此别过（á Dios）！」
 

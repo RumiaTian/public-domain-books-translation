@@ -5,11 +5,9 @@
 
 ===Chinese===
 
-一
-
 #### I / 一
 
-#### I / 
+#### I / 一
 ===Original===
 
 “You’ll need,” said Jane’s mother reflectively, “at least four new evening dresses. The blue can be made over in the house.” She was standing in the doorway of Jane’s closet, regarding Jane’s depleted wardrobe with an appraising eye.
@@ -350,7 +348,7 @@ In the hall they met Minnie, coming up all smiles to play nursemaid. Isabel ling
 
 简猛地转身面对她们。她眼睛里冒着怒火。
 
-「我一点儿也不觉得蠢，」她唐突地说。要是真的，我认为是悲剧。我*喜欢*弗洛拉的母亲。她一向待我很好。她也一向美极了。现在还是。要是——要是伯特·兰开斯特曾经——曾经爱过她，又——又熬过去了，我认为蠢的是他。追着穆里尔·莱斯特跑，人家年轻得能当他女儿！我看人把爱熬过去了才可怕——」
+「我一点儿也不觉得蠢，」她唐突地说，「要是真的，我认为是悲剧。我*喜欢*弗洛拉的母亲。她一向待我很好。她也一向美极了。现在还是。要是——要是伯特·兰开斯特曾经——曾经爱过她，又——又熬过去了，我认为蠢的是他。追着穆里尔·莱斯特跑，人家年轻得能当他女儿！我看人把爱熬过去了才可怕——」
 
 「你想到过没有，」简的母亲冷冷地说，「弗洛拉的母亲是有夫之妇？」
 
@@ -368,7 +366,7 @@ In the hall they met Minnie, coming up all smiles to play nursemaid. Isabel ling
 
 #### II / 二
 
-#### II / 
+#### II / 二
 ===Original===
 
 The November air felt very cool and bracing as they stood on the front steps. It was very luxurious, Jane thought, to be driving over to Muriel’s in a cab when it was only four blocks away. Everything at home seemed luxurious, after Bryn Mawr. It really wasn’t nearly as bad as she had thought it was going to be. It was fun to be with her father again. He had given her a new desk and a bookcase to hold all her Bryn Mawr books. Her mother had had her room repapered. It was very exciting to buy all the new clothes and to feel herself, for once, the central figure on the little family stage. Even Isabel seemed to think that nothing was too good for her. Hats and frocks and shoes and stockings were arriving every day, regardless of expense. Jane was a little appalled at the outlay, but everyone else seemed to take it completely for granted. Jane was a débutante. She had to have things. Her mother had even ordered her some new calling cards, though the old ones were not half used up. “Miss Ward,” they said, with the “Jane” left off. Jane couldn’t quite think of herself as “Miss Ward.” She was, of course, now Isabel was married.
@@ -391,11 +389,11 @@ So that was that.
 
 ===Chinese===
 
-站在门前台阶上，十一月的空气清凉提神。坐着马车去穆里尔家，其实只隔着四个街区，简想，真够奢侈的。从布林摩尔回来，家里的一切都显得奢侈。日子实在远没有她料想的那么难熬。同父亲又在一起很有意思。他给了她一张新书桌和一个书架，专门放布林莫尔的书。母亲把她的房间重新糊了墙纸。置办全套新衣裳也很叫人兴奋，让她头一回觉得自己是小家庭舞台上的中心人物。连伊莎贝尔也好像觉得给她什么都不嫌好。帽子、裙子、鞋、袜子天天送到，全不计较花销。简有点被这开销吓住，可别人全都视作理所当然。简是初入社交的新人。该有的就得有。母亲甚至给她订了新名片，虽然旧的连一半都没用完。名片上是「沃德小姐」，把「简」字去掉了。简还不大能把「沃德小姐」同自己画上等号。如今伊莎贝尔嫁了，她当然就是沃德小姐。
+站在门前台阶上，十一月的空气清凉提神。坐着马车去穆里尔家，其实只隔着四个街区，简想，真够奢侈的。从布林莫尔回来，家里的一切都显得奢侈。日子实在远没有她料想的那么难熬。同父亲又在一起很有意思。他给了她一张新书桌和一个书架，专门放布林莫尔的书。母亲把她的房间重新糊了墙纸。置办全套新衣裳也很叫人兴奋，让她头一回觉得自己是小家庭舞台上的中心人物。连伊莎贝尔也好像觉得给她什么都不嫌好。帽子、裙子、鞋、袜子天天送到，全不计较花销。简有点被这开销吓住，可别人全都视作理所当然。简是初入社交的新人。该有的就得有。母亲甚至给她订了新名片，虽然旧的连一半都没用完。名片上是「沃德小姐」，把「简」字去掉了。简还不大能把「沃德小姐」同自己画上等号。如今伊莎贝尔嫁了，她当然就是沃德小姐。
 
-马车拐过那个街角——每次拐过它，她都会想起安德烈的最后一笑。她仍看得见他瘦高的身影沿着松树街狂走，快得像飞。不过如今她已习惯了想念安德烈。初秋那些总让她觉得该开学了的日子，曾处处把他带进心里。她本来打算等杜罗伊太太从法国避暑回来一坐实，就去看她。杜罗伊太太会把他的事统统讲给她听。
+马车拐过那个街角——每次拐过它，她都会想起安德烈的最后一笑。她仍看得见他瘦高的身影沿着松树街狂走，快得像飞。不过如今她已习惯了想念安德烈。初秋那些总让她觉得该开学了的日子，曾处处把他带进心里。她本来打算等杜罗瓦太太从法国避暑回来一坐实，就去看她。杜罗瓦太太会把他的事统统讲给她听。
 
-她把那趟设想的拜访怯生生同父亲提过。自行车野餐那晚以后，她再没见过杜罗伊太太。两年多以前了。父亲很和气地望着她。
+她把那趟设想的拜访怯生生同父亲提过。自行车野餐那晚以后，她再没见过杜罗瓦太太。两年多以前了。父亲很和气地望着她。
 
 「他们走了，简，」他轻轻说。
 
@@ -479,7 +477,7 @@ The room was very hot, and very, very noisy. Jane had to scream to be heard. It 
 
 ===Chinese===
 
-有人要茶。简默默斟了。更多的人进屋来。简一个也不认识。好多人都要茶。简忙个不停。她听得见弗洛拉在她那一头滔滔不绝。弗洛拉认识的人多极了。进来几个月人。都不年轻了。他们围到弗洛拉身边。她好像有的是话讲。一位灰胡子的先生有点耳背。他正问弗洛拉一个问题。
+有人要茶。简默默斟了。更多的人进屋来。简一个也不认识。好多人都要茶。简忙个不停。她听得见弗洛拉在她那一头滔滔不绝。弗洛拉认识的人多极了。进来几个男人。都不年轻了。他们围到弗洛拉身边。她好像有的是话讲。一位灰胡子的先生有点耳背。他正问弗洛拉一个问题。
 
 「简·沃德，」她听见弗洛拉说。「简·沃德。约翰·沃德太太的女儿。」
 
@@ -535,7 +533,7 @@ Mr. Lancaster took her arm very gently, just above the elbow. He steered her th
 
 兰开斯特先生轻轻挽住她的手臂，就在肘弯之上。他领着她穿过剩下的人群，走到屋尽头的凸窗前。他把窗扇推开一条缝。穆里尔倚着红丝绒窗帘站着，拿香豌豆给自己扇风。兰开斯特先生俯身向着她，眼睛望着她的脸。
 
-「我可以要杯茶吗，简？」有人轻声说。简一惊，抬起头。是弗洛拉的母亲。她戴一顶小小的黑软帽，缀一朵粉玫瑰，帽子后头俏皮地立着一个小小的黑丝绒蝴蝶结。她的脸衬在小披肩的黑蕾丝绲边里。在那片黑的映衬下脸显得很白，她撩起面纱时，简觉得她的嘴唇没有血色。可是转眼间她已经同一位年轻人笑起来。她的笑声低而清亮，眼睛非常亮。黑点子面纱俏皮地掠在她的小鼻子上面。那年轻人好像立刻被降伏了。弗洛拉的母亲抬眼望着他的眼睛，又笑了。年轻人受宠若惊。简仰头盯着他们瞧，同方才盯着伯特·兰开斯特先生和穆里尔一样。
+「我可以要杯茶吗，简？」有人轻声说。简一惊，抬起头。是弗洛拉的母亲。她戴一顶小小的黑软帽，缀一朵粉玫瑰，帽子后头俏皮地立着一个小小的黑丝绒蝴蝶结。她的脸衬在小披肩的黑蕾丝绲边里。在那片黑的映衬下脸显得很白，她撩起面纱时，简觉得她的嘴唇没有血色。可是转眼间她已经同一位年轻人笑起来。她的笑声低而清亮，眼睛非常亮。黑点子面纱俏皮地撩在她的小鼻子上面。那年轻人好像立刻被降伏了。弗洛拉的母亲抬眼望着他的眼睛，又笑了。年轻人受宠若惊。简仰头盯着他们瞧，同方才盯着伯特·兰开斯特先生和穆里尔一样。
 
 ===Original===
 
@@ -571,7 +569,7 @@ Jane heard an excited whisper in her ear.
 
 #### III / 三
 
-#### III / 
+#### III / 三
 ===Original===
 
 Jane stood in Flora’s bedroom, smoothing her hair before the long mirror, while Flora’s maid sewed up the torn net flounces of her pink dancing-frock. Lots of other girls were there, too, repairing the ravages of the evening. Muriel, at her elbow, was busy changing her flowers. She had carried a big bunch of gardenias all the first part of the party and, now that they were bruised and brown, she was replacing them with a second corsage of white violets. Jane knew that Bert Lancaster sent white violets, sometimes. Muriel looked very pretty. She had on a dress of bright blue satin that exactly matched her eyes and she had a snood of blue velvet ribbon in her hair.
@@ -600,7 +598,7 @@ Jane paused to pat Flora’s mother’s pug. He was a very old dog, now, and he 
 
 简站在弗洛拉的卧室里，对着长镜抿头发，弗洛拉的女佣在缝她粉红舞裙上撕破的纱褶。好多别的姑娘也在，各自修补这一晚的残破。穆里尔在她手肘边忙着换花。晚会前半场她抱了一大捧栀子花，如今揉搓得发了褐，她正换上第二束白紫罗兰的胸花。简知道伯特·兰开斯特有时送白紫罗兰。穆里尔很好看。她穿一条宝蓝缎裙，正衬她的眼睛，头发上束着蓝丝绒发带。
 
-这是一个美丽的夜晚。弗洛拉的舞会大获成功。她们刚从晚饭席上下来，花式舞马上就要开始。楼上班舞厅里隐隐传来乐队的声音。正奏一支圆舞曲。穆里尔轻轻哼起那调子：
+这是一个美丽的夜晚。弗洛拉的舞会大获成功。她们刚从晚饭席上下来，花式舞马上就要开始。楼上舞厅里隐隐传来乐队的声音。正奏一支圆舞曲。穆里尔轻轻哼起那调子：
 
 「凯西搂着草莓金发的姑娘旋转，
 
@@ -744,7 +742,7 @@ Everyone knew Miss Miller. Lots of young men boarded with her.
 
 ===Chinese===
 
-弗洛拉一分钟也不下场。她的母亲不住地旋过。简瞥见兰开斯特先生同穆里尔共舞。穆里尔戴着一顶红纸遮阳帽。散开的头发围着她通红的脸，她仰着身子，边转边仰望兰开斯特先生。她戴手套的手伸在他手里，牵着旋转的蓝裙裾。兰开斯特先生好像把哨子忘得一干二净。斯蒂芬·卡弗吹响了他的，一对对只好稍稍迟疑地散开。兰开斯特先生这才想起。他放纵地领了一个大交叉换位，恰恰收在队能接上穆里尔的队尾。两人欢天喜地跑着跳起二步舞。
+弗洛拉一分钟也不下场。她的母亲不住地旋过。简瞥见兰开斯特先生同穆里尔共舞。穆里尔戴着一顶红纸遮阳帽。散开的头发围着她通红的脸，她仰着身子，边转边仰望兰开斯特先生。她戴手套的手伸在他手里，牵着旋转的蓝裙裾。兰开斯特先生好像把哨子忘得一干二净。斯蒂芬·卡弗吹响了他的，一对对只好稍稍迟疑地散开。兰开斯特先生这才想起。他放纵地领了一个大交叉换位，恰恰收在能接上穆里尔的队尾。两人欢天喜地跑着跳起二步舞。
 
 弗内斯太太开始显得有点倦了。眼下和颊边隐隐显出影子来。她如今同太太们坐在一起，摇着亮片扇子微笑，等执拗的年轻人涌到桌前，又一跃而起，献上大捧大捧的彩头。
 
@@ -828,7 +826,7 @@ Mr. Lancaster was running down the room toward Flora’s scat. Muriel was sitti
 
 「对，」简说。她的潘趣喝完了。音乐听着很诱人。简想起被她撇下的舞伴。「咱们还是回去吧，」她说。
 
-斯蒂芬有点不情愿地起身。她们回去时，满屋人都起来了，在盘一只复杂的花篮里转。
+斯蒂芬有点不情愿地起身。她们回去时，满屋人都起来了，盘成一只复杂的花篮转圈。
 
 「这是倒数第二个花样，」斯蒂芬说。「只剩弗洛拉的一个了。」
 

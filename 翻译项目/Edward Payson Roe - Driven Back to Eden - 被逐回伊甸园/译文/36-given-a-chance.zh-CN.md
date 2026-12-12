@@ -10,7 +10,7 @@
 The man and the children followed me wonderingly. I sat down and looked the man steadily in the eye for a moment.
 
 ===Chinese===
-“进来吧，巴格利先生（Mr. Bagley），”我说，“把孩子们都带上。我要跟你们大家谈一谈。默顿（Merton），你跟小琼斯（Junior）回家去。”
+“进来吧，巴格利先生，”我说，“把孩子们都带上。我要跟你们大家谈一谈。默顿，你跟小琼斯回家去。”
 
 “可是，爸爸——”他提出异议。
 
@@ -30,7 +30,7 @@ The man and the children followed me wonderingly. I sat down and looked the man 
 
 “您有那么硬的后援撑着，想来不会怕。”他回答，语气有些发虚。
 
-“昨儿晚上到家以后，我就对琼斯先生（Mr. Jones）说过，要是没人肯站在我一边，我就一个人把这件事斗到底。可你也看见了，街坊们已经忍到了头。巴格利先生，我留下来不是为了吓唬你。那一套已经够多了，放话的还是些顶坚决、顶动怒的人。我想给你和你一家一个机会。你如今走到了岔路口，两条路，你必须拣一条走。这由不得你。你和你的孩子们，再不许偷摸，再不许四处游荡。这是定了的。你要是搬到别处，重开这号可怜巴巴的日子，很快还会落到同一个下场：你和你儿子会被关进监狱，押去服苦役。你何不打定主意，像个体面人那样，靠自己的力气养活自己和家人？你瞧瞧这几个孩子。你把他们往什么道上带呢？——往右边这条道走。拿出全部力气来，我会帮你。过去的账我一概不算，还要帮你变成一个受人敬重的公民。”
+“昨儿晚上到家以后，我就对琼斯先生说过，要是没人肯站在我一边，我就一个人把这件事斗到底。可你也看见了，街坊们已经忍到了头。巴格利先生，我留下来不是为了吓唬你。那一套已经够多了，放话的还是些顶坚决、顶动怒的人。我想给你和你一家一个机会。你如今走到了岔路口，两条路，你必须拣一条走。这由不得你。你和你的孩子们，再不许偷摸，再不许四处游荡。这是定了的。你要是搬到别处，重开这号可怜巴巴的日子，很快还会落到同一个下场：你和你儿子会被关进监狱，押去服苦役。你何不打定主意，像个体面人那样，靠自己的力气养活自己和家人？你瞧瞧这几个孩子。你把他们往什么道上带呢？——往右边这条道走。拿出全部力气来，我会帮你。过去的账我一概不算，还要帮你变成一个受人敬重的公民。”
 
 ===Original===
 "Oh, Hank, do be a man, now that Mr. Durham gives you a chance," sobbed his wife; "you know we've been living badly."
@@ -40,7 +40,7 @@ The man and the children followed me wonderingly. I sat down and looked the man 
 The man showed his emotion by a slight tremor only, and after a moment's thoughtful hesitation he took my hand and said, in a hoarse, choking voice: "You've got a claim on me now which all the rest couldn't git, even if they put a rope around my neck. I s'pose I have lived like a brute, but I've been treated like one, too."
 
 ===Chinese===
-“哦，汉克（Hank），如今达勒姆先生（Mr. Durham）给了你一个机会，你可千万要做个男子汉啊，”他的妻子呜咽道，“你也知道，咱们这日子过得不像话。”
+“哦，汉克（Hank），如今达勒姆先生给了你一个机会，你可千万要做个男子汉啊，”他的妻子呜咽道，“你也知道，咱们这日子过得不像话。”
 
 “正是这话，巴格利。这些问题必须由你自己拿主意。只要你肯试着做一个男子汉，我就把手伸给你，扶你一把。我那点信仰虽说浅薄，却要求我：只要力所能及，就不能眼看着一个人往邪路上滑。你若肯拣右边这条路，拿出全部力气来——我的手就在这儿。”
 
@@ -82,9 +82,9 @@ My wife, Merton, and tenderhearted Mousie were at the head of the lane watching 
 
 几分钟以后，好些街坊大为惊讶，看见巴格利和我并肩沿大路走去。
 
-我妻子、默顿，还有心肠软的小耗子（Mousie），正在车道口上守望着我。见我们走近，他们放了心，又满腹狐疑地回到屋里，在门口迎住我们。
+我妻子、默顿，还有心肠软的小耗子，正在车道口上守望着我。见我们走近，他们放了心，又满腹狐疑地回到屋里，在门口迎住我们。
 
-“这位是达勒姆太太（Mrs. Durham），”我说，“亲爱的，请给巴格利先生十磅面粉，再给一块腌猪肉。巴格利先生，等你吃过午饭，我就等着你过来，咱们已经讲定了。还有，你要是把那条狗拴起来，或者，更好一点，一斧子结果了它，达勒姆太太就肯下去一趟，跟你太太商量怎么把你那些孩子拾掇利落。”
+“这位是达勒姆太太，”我说，“亲爱的，请给巴格利先生十磅面粉，再给一块腌猪肉。巴格利先生，等你吃过午饭，我就等着你过来，咱们已经讲定了。还有，你要是把那条狗拴起来，或者，更好一点，一斧子结果了它，达勒姆太太就肯下去一趟，跟你太太商量怎么把你那些孩子拾掇利落。”
 
 ===Original===
 Winifred gave me a pleased, intelligent look, and said, "Come in, Mr. Bagley;" while Merton and I hastened away to catch up with neglected work.
@@ -96,7 +96,7 @@ Winifred gave me a pleased, intelligent look, and said, "Come in, Mr. Bagley;" w
 "Will you come and see my wife?" he asked.
 
 ===Chinese===
-温妮弗蕾德（Winifred）给了我一个欣喜而又心领神会的眼色，说了声“巴格利先生，请进”；默顿和我便赶紧走开，去补做耽误下的活计。
+温妮弗蕾德给了我一个欣喜而又心领神会的眼色，说了声“巴格利先生，请进”；默顿和我便赶紧走开，去补做耽误下的活计。
 
 “你男人待我真好。”那男人没头没脑地说。
 
@@ -150,7 +150,7 @@ My wife beamed and nodded at me. "I'm not going to say anything to set you up to
 "It isn't solved yet," I replied. "We have only started Bagley and his people on the right road. It will require much patience and good management to keep them there. I rather think you'll have the hardest part of the problem yet on your hands. I have little time for problems now, however, except that of making the most of this season of rapid growth and harvest. I declare I'm almost bewildered when I see how much there is to be done on every side. Children, we must all act like soldiers in the middle of a fight. Every stroke must tell. Now, we'll hold a council of war, so as to make the most of the afternoon's work. Merton, how are the raspberries?"
 
 ===Chinese===
-“这活我包下了，达勒姆先生。您把手伸给了我，我要让您瞧瞧，这个比整个梅兹维尔（Maizeville）连吓带吼的狠话都顶用。”巴格利有些动情地说。
+“这活我包下了，达勒姆先生。您把手伸给了我，我要让您瞧瞧，这个比整个梅兹维尔连吓带吼的狠话都顶用。”巴格利有些动情地说。
 
 “那你就是让大家看看，你也能像我们大家一样做个男子汉。”我说着，赶回去吃那顿开得早的午饭。
 
@@ -170,7 +170,7 @@ My wife beamed and nodded at me. "I'm not going to say anything to set you up to
 ===Chinese===
 “熟了的比我预想的多，爸爸。”
 
-“那么，温妮（Winnie），今天下午你跟鲍勃西（Bobsey）放下菜园里锄草的活儿，去帮默顿摘浆果。”
+“那么，温妮，今天下午你跟鲍勃西放下菜园里锄草的活儿，去帮默顿摘浆果。”
 
 “等天再凉快些，”妻子说，“我和小耗子也去摘。”
 
@@ -262,7 +262,7 @@ I thought a moment, and then said, promptly: "I'll agree to this if Rollins will
 
 到六点钟，谷仓里已经收进三车干草，默顿也装好了四箱浆果，只等上市。这时的鲍勃西又满地乱跑了，欢蹦得像只蟋蟀；温妮带着孩子的那股弹跳劲儿，也差不离地撒起欢来。巴格利把那半个钟头的工夫补足以后，扛着搂草耙顺着车道走上来了，跟前一个傍晚不一样，没有跟着他那条丑狗。过了一会儿，他帮我把箱子抬上赶集马车；然后，有些笨拙地踌躇了一阵，开了口：
 
-“我说，达勒姆先生，您就不能自个儿给老弟派个活儿？我跟您交个实底，我是真心想撑起来的；可我知道，去了罗林斯（Rollins）那儿会是什么光景。他会凶得跟剁肉的斧子似的，他的伙计们还要百般奚落我。您自个儿雇我吧，我从工钱里省出钱来赔他的鸡，要么您就先扣下够数的一截，替我赔上。”
+“我说，达勒姆先生，您就不能自个儿给老弟派个活儿？我跟您交个实底，我是真心想撑起来的；可我知道，去了罗林斯那儿会是什么光景。他会凶得跟剁肉的斧子似的，他的伙计们还要百般奚落我。您自个儿雇我吧，我从工钱里省出钱来赔他的鸡，要么您就先扣下够数的一截，替我赔上。”
 
 我思量了片刻，随即爽快地说：“只要罗林斯肯答应，我就照这个办。今晚我去见他。”
 

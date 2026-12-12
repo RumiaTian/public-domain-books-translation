@@ -6,7 +6,7 @@ He cared little for the stage, yet to gratify Maida he engaged boxes for the sea
 But with the first tingle that accompanies the falling leaves, the open-air restaurants and concerts closed their doors. There was a succession of new plays which Vitu always praised and Sarcey always damned. The verdict of the latter gentleman, however, did not affect Maida in the least. She went bravely to the Odéon and liked it, to the Cluny where she saw a shocking play that made her laugh till she cried. She went to the Nations and saw Lacressonière and shuddered before the art of that wonderful actor. At the Gymnase she saw the *Maître des Forges* and when she went home her eyes were wet; she saw *Nitouche* and would have willingly gone back the next night to see it again; even Mr. Incoul smiled; nothing more irresistibly amusing than Baron could be imagined; she saw, too, Bartet and Delaunay, and for the first time heard French well spoken. But of all entertainments the Opéra pleasured her most. Already, under Mapleson’s reign, she had wearied of mere sweetness in music; she felt that she would enjoy Wagner and even planned a pilgrimage to Bayreuth, but meanwhile Meyerbeer had the power to intoxicate her very soul. The septette in the second act of *L’Africaine* affected her as had never anything before; it vibrated from her fingertips to the back of her neck; the entire score, from the opening notes of the overture to the farewell of Zuleika’s that fuses with the murmur of the sea, thrilled her with abrupt surprises, with series and excesses of delight.
 
 ===Chinese===
-其间，因库尔先生对太太的态度分毫未改。在一个旁观者眼里，不，就在玛伊达自己眼里，他也还是同最初一样：沉默、有条不紊、克己忘我。不错，他曾让她给巴利斯特（Ballister）家送去一封婉辞的回帖，却不曾给出半点该辞的理由；但除此之外，他表现得十分宽纵。
+其间，因库尔先生对太太的态度分毫未改。在一个旁观者眼里，不，就在玛伊达自己眼里，他也还是同最初一样：沉默、有条不紊、克己忘我。不错，他曾让她给巴拉斯特（Ballister）送去一封婉辞的回帖，却不曾给出半点该辞的理由；但除此之外，他表现得十分宽纵。
 他本不大在意戏园子，但为讨玛伊达欢心，他在法兰西剧院（the Français）和歌剧院（the Opéra）订下了整季的包厢。初秋时节，夏意还浮在空气里，他时不时带她去布洛涅森林（the Bois）进晚餐，上马德里（Madrid）或阿默农维尔（Armenonville）；晚间凉下来，再同她驱车回家，或许还在爱丽舍田园大街（Champs-Élysées）两旁一家家音乐会跟前略停片刻。有时他陪她去凡尔赛，有时去万塞讷（Vincennes），某个星期天还去了布日瓦勒（Bougival）。可布日瓦勒那地方，玛伊达说什么也不肯再去了；那里挤满了她平生未见过的一路人等：女人的嗓音尖利而不懂抑扬，男人穿着古怪的外套，直勾勾盯着她，一旦接上她的目光，便咧嘴一笑。
 可等落叶时节那最初的一阵砭肤凉意袭来，露天餐馆和音乐会便都关了门。新戏一出接一出，维图（Vitu）回回捧，萨尔塞（Sarcey）回回骂。不过后一位先生的判词，于玛伊达毫无影响。她大着胆子去奥德翁剧院（Odéon），一看便喜欢上了；去克吕尼剧院（Cluny），在那里看了出骇人的戏，笑得眼泪都出来了。她去各国剧院（the Nations），看了拉克雷索尼埃（Lacressonière），在那位奇才的艺术面前浑身一颤。在吉姆纳斯剧院（Gymnase）她看了《铁厂主》（*Maître des Forges*），到家时眼睛是湿的；看了《尼图什》（*Nitouche*），巴不得第二天晚上再回去重看一遍；连因库尔先生都笑了；再没有比巴龙（Baron）更逗人绝倒的了；她还看了巴尔泰（Bartet）和德洛奈（Delaunay），头一回听到说得那样好的法语。可在一切消遣里，最叫她愉悦的还是歌剧院。早在马普尔森（Mapleson）当政的年月，她已听腻了音乐里一味的甜；她觉得自己会喜欢瓦格纳，甚至筹划过到拜罗伊特去朝一趟圣；可眼下，能把她的灵魂整个灌醉的，是梅耶贝尔（Meyerbeer）。《非洲女郎》（*L’Africaine*）第二幕的七重唱打动了她，从前没有任何东西这样打动过她；那震颤从她的指尖一路传到后颈；整部总谱，从序曲开头的几个音符，到祖莱卡（Zuleika）那与海的低语融成一片的诀别，都以猝不及防的惊奇、以一串串一阵阵过了量的欢愉，让她战栗。
 
@@ -41,9 +41,9 @@ To this solution Maida inclined. It was indeed the only one at which she could a
 
 ===Chinese===
 叫她纳闷的正是这份沉默。他分明在思量一件事，可思量的是什么呢？总不会是考古学，他似乎早已撂下了；他又不是形而上学家——容我说一句，那是唯一一种无论何时沉默都情有可原的思想家。
-起初她怕他那桩心事同比亚里茨的几段过节有几分牵连，可这层怕意渐渐消了。因库尔先生被接纳为嘉布遣会俱乐部（Cercle des Capucines）的会员，时不时去那儿露一面，名义上是翻翻报纸，或凑一手惠斯特牌（whist）。有一天他随口说道：「在俱乐部看见你的朋友利了。你不妨请他来吃顿饭。」请帖发了出去，伦诺克斯却婉辞了。经此一节，她再没法设想，丈夫的心事同那年轻人与她之间旧日的那段亲昵还有什么相干。
+起初她怕他那桩心事同比亚里茨的几段过节有几分牵连，可这层怕意渐渐消了。因库尔先生被接纳为嘉布遣会俱乐部（Cercle des Capucines）的会员，时不时去那儿露一面，名义上是翻翻报纸，或凑一手惠斯特牌（whist）。有一天他随口说道：“在俱乐部看见你的朋友利了。你不妨请他来吃顿饭。”请帖发了出去，伦诺克斯却婉辞了。经此一节，她再没法设想，丈夫的心事同那年轻人与她之间旧日的那段亲昵还有什么相干。
 这样看来，她手里似乎只剩下一个立得住的猜想。她丈夫一直是宽纵的化身。他殷勤、雅致、处处有先见，十足一位绅士；倘若他沉默，这沉默会不会正出于一种自我克制的体贴，出于一种感觉——生怕一开口便成了恳求，而恳求，或许又要惹她生厌？
-玛伊达偏向于这个解答。这也确乎是她所能得出的唯一一个；何况其中还带着那一小束奉承的芬芳——多少远不如她年轻、远不如她女儿气的人，都曾领受得满心熨帖。于是，一天晚上，为进一步参透这个谜，又想着或许只消她一句话，便能让丈夫吐露一点他的心事——那心事她既渴望听到，又生怕听到——那天晚上他显得格外出神，她便俯身向前，说道：「哈蒙，你在想什么？」
+玛伊达偏向于这个解答。这也确乎是她所能得出的唯一一个；何况其中还带着那一小束奉承的芬芳——多少远不如她年轻、远不如她女儿气的人，都曾领受得满心熨帖。于是，一天晚上，为进一步参透这个谜，又想着或许只消她一句话，便能让丈夫吐露一点他的心事——那心事她既渴望听到，又生怕听到——那天晚上他显得格外出神，她便俯身向前，说道：“哈蒙，你在想什么？”
 
 
 ===Original===
@@ -53,5 +53,5 @@ But Maida’s heart sank. She saw that his eyes were not in hers, that they look
 
 ===Chinese===
 她从没叫过他的教名。他一惊，侧过半个身子。
-「想的是你。」他答。
+“想的是你。”他答。
 可玛伊达的心沉了下去。她看见他的眼睛并没有落在她眼里，而是越过她、望到她身后去，仿佛追随着一场正在遁走的梦的边影。

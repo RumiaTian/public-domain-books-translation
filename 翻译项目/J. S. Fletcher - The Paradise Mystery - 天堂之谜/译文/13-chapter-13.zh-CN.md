@@ -12,11 +12,11 @@ Mitchington stepped aside into a private room, motioning Bryce to follow him. He
 ===Chinese===
 米钦顿侧身走进一间私室，示意布赖斯跟上来。他小心翼翼地带上门，意味深长地看了同伴一眼，摇着头，把方才最后那句话又重复了一遍。
 
-“中了毒！——这是毫无疑义的，”他压低声音说，“氢氰酸（hydrocyanic acid）——据我所知，也就是俗称的普鲁士酸（prussic acid）。他们说，查出这一点来简直毫不费力！就是这么回事。”
+“中了毒！——这是毫无疑义的，”他压低声音说，“氢氰酸——据我所知，也就是俗称的普鲁士酸（prussic acid）。他们说，查出这一点来简直毫不费力！就是这么回事。”
 
-“这当然是科茨（Coates）告诉您的了？”布赖斯问，“尸检之后？”
+“这当然是科茨告诉您的了？”布赖斯问，“尸检之后？”
 
-“两个人都跟我说了——科茨，还有帮他忙的埃弗里斯特（Everest），”米钦顿答道，“他们说，从一开始就一目了然。而且——我说！”
+“两个人都跟我说了——科茨，还有帮他忙的埃弗里斯特，”米钦顿答道，“他们说，从一开始就一目了然。而且——我说！”
 
 ===Original===
 “Well?” said Bryce.
@@ -32,13 +32,13 @@ Mitchington stepped aside into a private room, motioning Bryce to follow him. He
 ===Chinese===
 “怎么样？”布赖斯说。
 
-“反正不在那只铁皮瓶子里，”米钦顿说道，他显然被这一团迷雾压得心事重重。
+“反正不在那只铁皮壶里，”米钦顿说道，他显然被这一团迷雾压得心事重重。
 
 “自然不在！”布赖斯断言道，“老天爷，伙计——这我还不知道！”
 
 “您怎么知道的？”米钦顿问。
 
-“因为我头一回发现科利肖的时候，就往手心里倒了几滴尝了尝，”布赖斯不假思索地答道，“凉茶！糖还搁多了。那里面根本没有什么氢氰酸；再说，这东西无论藏在哪儿，总有一股或浓或淡的苦杏仁味儿。那瓶子周围一点也没有。”
+“因为我头一回发现科利肖的时候，就往手心里倒了几滴尝了尝，”布赖斯不假思索地答道，“凉茶！糖还搁多了。那里面根本没有什么氢氰酸；再说，这东西无论藏在哪儿，总有一股或浓或淡的苦杏仁味儿。那壶周围一点也没有。”
 
 ===Original===
 “Yet you were very anxious that we should take care of the bottle?” observed Mitchington.
@@ -50,7 +50,7 @@ Mitchington stepped aside into a private room, motioning Bryce to follow him. He
 “Who did it?” interrupted Bryce. “Precisely! Well—I’ll say this much at once, Mitchington. Whoever did it was either a big bungler—or damned clever! That’s what I say!”
 
 ===Chinese===
-“可您方才还那么要紧地嘱咐我们务必收好那瓶子？”米钦顿说道。
+“可您方才还那么要紧地嘱咐我们务必收好那只壶？”米钦顿说道。
 
 “那当然！——因为我疑心用的是某种比那稀罕得多的毒药，”布赖斯反驳道，“呸！——拿这东西去毒人，未免太拙劣了！——虽说见效快。”
 
@@ -360,9 +360,10 @@ Ransford, who was still marching about the room, came to a halt, and leaning his
 Bryce had gone away to continue his game—or another line of it. The Collishaw matter had not made him forget the Richard Jenkins tomb, and now, after leaving Ransford’s house, he crossed the Close to Paradise with the object of doing a little more investigation. But at the archway of the ancient enclosure he met old Simpson Harker, pottering about in his usual apparently aimless fashion. Harker smiled at sight of Bryce.
 
 ===Chinese===
+
 “我才不至于为了彭伯顿·布赖斯的缘故跟自己过不去，”兰斯福德说，“随他去玩他的把戏吧——他确有一个把戏，这一点我深信不疑。”
 
-布赖斯已经走开，去继续下他那盘棋了——或者换一条路子接着下。科利肖的事并没有叫他忘了理查德·詹金斯的那座坟；这会儿离开了兰斯福德家，他便穿过教堂区，朝「乐园」走去，打算再多查探一番。可就在那片古老围地的拱门处，他迎面遇见了辛普森·哈克老先生——正照他平素那副似乎毫无目的的样子，慢悠悠地在那里东转西晃。哈克一瞧见布赖斯，便笑了。
+布赖斯已经走开，去继续下他那盘棋了——或者换一条路子接着下。科利肖的事并没有叫他忘了理查德·詹金斯的那座坟；这会儿离开了兰斯福德家，他便穿过教堂区，朝“乐园”走去，打算再多查探一番。可就在那片古老围地的拱门处，他迎面遇见了辛普森·哈克老先生——正照他平素那副似乎毫无目的的样子，慢悠悠地在那里东转西晃。哈克一瞧见布赖斯，便笑了。
 
 ===Original===
 “Ah, I was wanting to have a word with you, doctor!” he said. “Something important. Have you got a minute or two to spare, sir? Come round to my little place, then—we shall be quiet there.”

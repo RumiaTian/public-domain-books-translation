@@ -130,7 +130,7 @@ He nodded his head with extreme gravity; then reached for a cup of sack that Bar
 “Faith!” answered Sir John, finishing the sack and grinning in a somewhat ghastly fashion; “unless the Providence that watches over the fall of a sparrow hath an eye to the career of Sir John Falstaff, Knight, and so comes to my aid shortly, I must needs convert my last doublet into a mask, and turn highwayman in my shirt. I can take purses yet, ye Uzzite comforters, as gaily as I did at Gadshill, where that scurvy Poins, and he that is now King, and some twoscore other knaves did afterward assault me in the dark; yet I peppered some of them, I warrant you!”
 
 ===Chinese===
-「说真的！」约翰爵士答道，把酒干了，咧嘴一笑，那笑相颇为吓人；「除非那看顾麻雀坠地的天意，也肯照拂约翰·福斯塔夫骑士大人的前程，赶快来搭把手，我就只得把最后一件紧身衣改成面罩，单穿着衬衣去做剪径的买卖。我如今还能劫钱包呢，你们这些乌斯地来的「安慰者」，还能像当年在盖兹山那样痛快——就在那儿，那个下作的波因斯，还有如今做了国王的那一位，还有二十来个别的恶棍，事后在黑地里围攻我；可我也给几个人尝了辣味，我担保！」
+「说真的！」约翰爵士答道，把酒干了，咧嘴一笑，那笑相颇为吓人；「除非那看顾麻雀坠地的天意，也肯照拂约翰·福斯塔夫骑士大人的前程，赶快来搭把手，我就只得把最后一件紧身衣改成面罩，单穿着衬衣去做剪径的买卖。我如今还能劫钱包呢，你们这些乌斯地来的『安慰者』，还能像当年在盖兹山那样痛快——就在那儿，那个下作的波因斯，还有如今做了国王的那一位，还有二十来个别的恶棍，事后在黑地里围攻我；可我也给几个人尝了辣味，我担保！」
 
 ===Original===
 “You must be rid of me, then, master,” Bardolph interpolated. “I for one have no need of a hempen collar.”
@@ -160,7 +160,7 @@ The old knight drained this second cup, and unctuously sucked at and licked his 
 “Indeed, sir,” said Mistress Quickly, in perfect earnest, “your worship is as welcome to my pantry as the mice—a pox on ’em!—think themselves; you are heartily welcome. Ah, well, old Puss is dead; I had her of Goodman Quickly these ten years since;—but I had thought you looked for the lady who was here but now;—she was a roaring lion among the mice.”
 
 ===Chinese===
-「说真的，老爷，」快嘴桂嫂十分当真地说，「您光临我的食品柜，就跟那些老鼠——让瘟病缠了它们！——自个儿心里想的那么受欢迎；您是打心眼里受欢迎的。啊，对了，老「猫咪」死了；它是打桂掌柜手里跟了我十年的；——我方才还当您是在等先前在这儿的那位太太呢；——她在这群老鼠中间，可是一头吼叫的狮子。」
+「说真的，老爷，」快嘴桂嫂十分当真地说，「您光临我的食品柜，就跟那些老鼠——让瘟病缠了它们！——自个儿心里想的那么受欢迎；您是打心眼里受欢迎的。啊，对了，老『猫咪』死了；它是打桂掌柜手里跟了我十年的；——我方才还当您是在等先前在这儿的那位太太呢；——她在这群老鼠中间，可是一头吼叫的狮子。」
 
 ===Original===
 “What lady?” cried Sir John, with great animation. “Was it Flint the mercer’s wife, think you? Ah, she hath a liberal disposition, and will, without the aid of Prince Houssain’s carpet or the horse of Cambuscan, transfer the golden shining pieces from her husband’s coffers to mine.”
@@ -184,7 +184,7 @@ The old knight drained this second cup, and unctuously sucked at and licked his 
 But Mistress Quickly, who had been looking out of the window, said, “Come, but your worship must begin with unwashed hands, for old Madam Wish-for’t and her two country louts are even now at the door.”
 
 ===Chinese===
-可快嘴桂嫂一直望着窗外，这时说道：「喂，老爷这回怕是只好连手都不洗就开工了，「巴不得」老太太和她的两个乡下粗汉这会儿已经到了门口。」
+可快嘴桂嫂一直望着窗外，这时说道：「喂，老爷这回怕是只好连手都不洗就开工了，『巴不得』老太太和她的两个乡下粗汉这会儿已经到了门口。」
 
 ===Original===
 “Avaunt, minions!” cried the knight. “Avaunt! Conduct the lady hither, hostess; Bardolph, another cup of sack. We will ruffle it, lad, and go to France all gold, like Midas! Are mine eyes too red? I must look sad, you know, and sigh very pitifully. Ah, we will ruffle it! Another cup of sack, Bardolph;—I am a rogue if I have drunk today. And avaunt! vanish! for the lady comes.”
@@ -550,7 +550,7 @@ Sir John drew close to her and took her hands in his. He looked into her eyes fo
 “I know,” she murmured. Sylvia Vernon gazed up into his bloated old face with a proud tenderness that was half-regretful. A quavering came into her gentle voice. “And I thank you for your gift, my lover—O brave true lover, whose love I was not ever ashamed to own! Farewell, my dear; yet a little while, and I go to seek the boy and girl we know of.”
 
 ===Chinese===
-「我知道，」她低声道。西尔维娅·弗农仰望着他那虚肿的老脸，目光里是一种带着一半怅憾的高傲温柔。她那温和的嗓音起了颤。「我谢谢你的馈赠，我的爱人——啊，勇敢真挚的爱人，你的爱，我从不忘却承认它而羞愧！别了，亲爱的；再过些时日，我就要去寻我们都知道的那对少年和姑娘了。」
+「我知道，」她低声道。西尔维娅·弗农仰望着他那虚肿的老脸，目光里是一种带着一半怅憾的高傲温柔。她那温和的嗓音起了颤。「我谢谢你的馈赠，我的爱人——啊，勇敢真挚的爱人，你的爱，我从未以承认它为羞愧！别了，亲爱的；再过些时日，我就要去寻我们都知道的那对少年和姑娘了。」
 
 ===Original===
 “I shall not be long, madam,” said Sir John. “Speak a kind word for me in Heaven; for I shall have sore need of it.”
@@ -692,13 +692,15 @@ Among the folk that bear thee company.”
 
 「你忍看他的
 
-苦难，而笑着看一位女神之子——他辖土辽阔，论韬略
+苦难，而笑着看一位女神之子——
+
+他辖土辽阔，论韬略
 
 比朱庇特更强，比所罗门更智，
 
 却无力抵挡你的严酷么？
 
-西尔维娅啊，垂怜吧！也让爱神算得一个
+西尔维娅啊，垂怜吧！也让爱神成为
 
 陪在你身畔的人们中间的一个。」
 
@@ -718,7 +720,7 @@ Among the folk that bear thee company.”
 “Yet, by my honor,” he insisted to the fire; then added, apologetically—“if I had any, which, to speak plain, I have not—I am glad; it is a brave jest; and I did love her once.”
 
 ===Chinese===
-「然而，凭我的名誉，」他向炉火坚称；随即又道歉似的添了一句——「如果我还有名誉的话，说句老实话，我是没有了——我很高兴；这是个妙的玩笑；而我当年确实爱过她。」
+「然而，凭我的名誉，」他向炉火坚称；随即又道歉似的添了一句——「如果我还有名誉的话，说句老实话，我是没有了——我很高兴；这是个绝妙的玩笑；而我当年确实爱过她。」
 
 ===Original===
 Then the time-battered, bloat rogue picked out another paper, and read:

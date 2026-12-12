@@ -32,9 +32,10 @@ Weary with labour, and still wearier with thought, he returned that evening, lon
 The archbishop's lodgings, when he entered them, were in a state of ferment even greater than usual. Groups of monks, priests, parabolani, and citizens rich and poor, were banging about the courtyard, talking earnestly and angrily. A large party of monks fresh from Nitria, with ragged hair and beards, and the peculiar expression of countenance which fanatics of all creeds acquire, fierce and yet abject, self-conscious and yet ungoverned, silly and yet sly, with features coarsened and degraded by continual fasting and self-torture, prudishly shrouded from head to heel in their long ragged gowns, were gesticulating wildly and loudly, and calling on their more peaceable companions, in no measured terms, to revenge some insult offered to the Church.
 
 ===Chinese===
+
 他那天傍晚回来时，身因劳作而倦，心因思虑而更倦，既盼望、又害怕获准与希帕蒂娅一谈。他时而甚至巴望区利罗会嫌他太过软弱、不堪此任；可下一刻，他全部的骄傲与胆气——更不用说他的信心与盼望——又策马般催他向前。但愿他能直面那可怕的妖姬，当面斥责她！可她又显得那样美、那样高贵！他对她说话，岂能不用温柔的告诫、怜悯、劝导与恳求的口吻？他难道不能归化她——拯救她？光荣的念头啊！竟能赢得这样一颗灵魂归入真理的事业！竟能拿出异教世界的头号护法，作为他使命的初熟果子！单为这一桩，便值得活这一场；既做成了，便死也甘心。
 
-他踏进大主教的寓所时，那里正处于比平日更加鼎沸的骚动之中。一群群的修士、神父、抚慰弟兄会（parabolani）的成员，以及贫富各色的市民，在院子里挤来挤去，谈得又恳切又激愤。一大群刚从尼特拉下来的修士，须发蓬乱，带着一切教派的狂热者所共有的那种独特的面相——既凶狠又卑微，既自知又失控，既愚昧又狡黠——因长年禁食与自虐而粗糙、堕落了的五官，拘谨地从头顶到脚跟裹在他们长长的破袍子里，正狂乱地、大声地比划着、叫嚷着，用极不客气的言辞，呼喊他们较为平和的同伴去为教会所受的某桩侮辱复仇。
+他踏进宗主教的寓所时，那里正处于比平日更加鼎沸的骚动之中。一群群的修士、神父、抚慰弟兄会（parabolani）的成员，以及贫富各色的市民，在院子里挤来挤去，谈得又恳切又激愤。一大群刚从尼特拉下来的修士，须发蓬乱，带着一切教派的狂热者所共有的那种独特的面相——既凶狠又卑微，既自知又失控，既愚昧又狡黠——因长年禁食与自虐而粗糙、堕落了的五官，拘谨地从头顶到脚跟裹在他们长长的破袍子里，正狂乱地、大声地比划着、叫嚷着，用极不客气的言辞，呼喊他们较为平和的同伴去为教会所受的某桩侮辱复仇。
 
 ===Original===
 "What is the matter?" asked Philammon of a quiet portly citizen, who stood looking up, with a most perplexed visage, at the windows of the patriarch's apartments.
@@ -114,9 +115,10 @@ A groan of pious horror rose. Philammon set his back against the wall.
 His blood was thoroughly up. The respectable part of the crowd, as usual in such cases, prudently retreated, and left him to the mercy of the monks, with an eye to their own reputation for orthodoxy, not to mention their personal safety; and he had to help himself as he could. He looked round for a weapon. There was none. The ring of monks were baying at him like hounds round a bear: and though he might have been a match for any one of them singly, yet their sinewy limbs and determined faces warned him that against such odds the struggle would be desperate.
 
 ===Chinese===
+
 彼得爬起来时，已有十来只精瘦棕黑的手扼住了菲拉蒙的喉咙。「抓住他！按住他！」他半哭半嚷。「叛徒！异端！他跟异教徒有来往！」
 
-「揍他！」「把他扔出去！押到大主教那里去！」菲拉蒙奋力挣脱，彼得又再扑上前来。
+「揍他！」「把他扔出去！押到宗主教那里去！」菲拉蒙奋力挣脱，彼得又再扑上前来。
 
 「我请一切善良的公教信徒作证！他竟在主殿的院子里殴打了一位教职人员——耶路撒冷啊，就在你当中！而且他今早还在希帕蒂娅的讲学堂里！」
 

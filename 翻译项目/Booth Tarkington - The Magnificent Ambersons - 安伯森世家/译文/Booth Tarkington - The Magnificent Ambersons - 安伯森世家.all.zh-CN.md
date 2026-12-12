@@ -92,11 +92,12 @@ Against so homespun a background the magnificence of the Ambersons was as conspi
 This house was the pride of the town. Faced with stone as far back as the dining-room windows, it was a house of arches and turrets and girdling stone porches: it had the first porte-cochère seen in that town. There was a central "front hall" with a great black walnut stairway, and open to a green glass skylight called the "dome," three stories above the ground floor. A ballroom occupied most of the third story; and at one end of it was a carved walnut gallery for the musicians. Citizens told strangers that the cost of all this black walnut and woodcarving was sixty thousand dollars. "Sixty thousand dollars for the woodwork alone! Yes, sir, and hardwood floors all over the house! Turkish rugs and no carpets at all, except a Brussels carpet in the front parlour—I hear they call it the 'reception-room.' Hot and cold water upstairs and down, and stationary washstands in every last bedroom in the place! Their sideboard's built right into the house and goes all the way across one end of the dining room. It isn't walnut, it's solid mahogany! Not veneering—solid mahogany! Well, sir, I presume the President of the United States would be tickled to swap the White House for the new Amberson Mansion, if the Major'd give him the chance—but by the Almighty Dollar, you bet your sweet life the Major wouldn't!"
 
 ===Chinese===
+
 他们节俭，因为他们是“早期移民”的儿子或孙子——那些人开发荒野，从东部和南方赶着大车、带着斧子和枪来到此地，却身无分文。拓荒者不节俭就活不成：他们必须为冬天囤下粮食，或是囤下能换粮食的货物，还常常唯恐囤得不够——这份恐惧，在他们儿子和孙子身上留下了印迹。说实在的，对这多数人而言，节俭近乎宗教：攒钱，哪怕只为攒钱而攒钱，是他们最早领受的功课与训诫。无论家业多么兴旺，他们花钱买“艺术”，或是买纯粹的奢侈品和娱乐，都免不了心生罪感。
 
 在这样一派土布底色的背景上，安伯森家的显赫便像葬礼上的一支铜管乐队那样扎眼。安伯森少校在国民大道尽头买下两百英亩土地；在这片地界上，他修出宽阔的街道和横街，用雪松木块铺路面，用石料砌路缘。街口相交之处，他东一处西一处立起喷泉，又以对称的间隔安放铸铁雕像，漆成白色，底座上把名号凿得清清楚楚：密涅瓦、墨丘利、赫拉克勒斯、维纳斯、角斗士、奥古斯都皇帝、渔童、猎鹿犬、獒犬、灵缇、幼鹿、羚羊、受伤的母鹿、受伤的狮子。林地上的树木大半还留着一味繁茂；隔着一段距离看，或是月色之下，这地方的确美；可那位热心的市民一心要看自己的城市长大，既不要距离，也不要月光。凡尔赛他是没见过的，不过站在安伯森新城区（Amberson Addition）的尼普顿喷泉前，时值晌午，日头大亮，他引述本地报纸最爱用的那句比较，宣布凡尔赛已被盖过。这整宗艺术从开张头一天起就见盈利，因为地皮卖得红火，新区里几乎掀起了一场建房热潮。新区的干道，斜斜地接续国民大道，名为安伯森大道（Amberson Boulevard）；就在新大道与旧大道交汇处，安伯森少校给自己留下四英亩地，盖起了他的新宅——当然，安伯森公馆。
 
-这座房子是全城的骄傲。正面直到餐厅窗户一线皆以石料镶面，整座宅子满是拱券、角楼和环宅的石廊：镇上见着的第一座带顶车马门廊（porte-cochère）便出在这里。中央的“前厅”里立着黑胡桃木大楼梯，厅身直上三层楼高，敞通一扇人称“穹顶”的绿玻璃天窗。三楼大半是个舞厅，厅堂一头有雕花胡桃木廊台，供乐师用。市民们对外乡人说，光是这些黑胡桃木和木雕活儿，就花了六万美元。“光木工就六万美元！没错，先生，满屋都是硬木地板！土耳其地毯，别的地毯一概没有，只有前客厅铺一块布鲁塞尔地毯——听说他们管那儿叫'接待室'。楼上楼下冷热水俱全，每间卧室都装固定式洗脸台，一间不落！他家餐具柜是跟房子连着盖的，横贯餐厅一头。那不是胡桃木，是整料桃花心木！不是贴面——是整料桃花心木！哼，先生，依我看，只要少校肯给机会，合众国总统乐意拿白宫换这座新的安伯森公馆都说不定——不过拿万能的美元起誓，我敢拿性命打包票，少校绝不肯换！”
+这座房子是全城的骄傲。正面直到餐厅窗户一线皆以石料镶面，整座宅子满是拱券、角楼和环宅的石廊：镇上见着的第一座带顶车马门廊（porte-cochère）便出在这里。中央的“前厅”里立着黑胡桃木大楼梯，厅身直上三层楼高，敞通一扇人称“穹顶”的绿玻璃天窗。三楼大半是个舞厅，厅堂一头有雕花胡桃木廊台，供乐师用。市民们对外乡人说，光是这些黑胡桃木和木雕活儿，就花了六万美元。“光木工就六万美元！没错，先生，满屋都是硬木地板！土耳其地毯，别的地毯一概没有，只有前客厅铺一块布鲁塞尔地毯——听说他们管那儿叫‘接待室’。楼上楼下冷热水俱全，每间卧室都装固定式洗脸台，一间不落！他家餐具柜是跟房子连着盖的，横贯餐厅一头。那不是胡桃木，是整料桃花心木！不是贴面——是整料桃花心木！哼，先生，依我看，只要少校肯给机会，合众国总统乐意拿白宫换这座新的安伯森公馆都说不定——不过拿万能的美元起誓，我敢拿性命打包票，少校绝不肯换！”
 
 ===Original===
 The visitor to the town was certain to receive further enlightenment, for there was one form of entertainment never omitted: he was always patriotically taken for "a little drive around our city," even if his host had to hire a hack, and the climax of the display was the Amberson Mansion. "Look at that greenhouse they've put up there in the side yard," the escort would continue. "And look at that brick stable! Most folks would think that stable plenty big enough and good enough to live in; it's got running water and four rooms upstairs for two hired men and one of 'em's family to live in. They keep one hired man loafin' in the house, and they got a married hired man out in the stable, and his wife does the washing. They got box-stalls for four horses, and they keep a coupay, and some new kinds of fancy rigs you never saw the beat of! 'Carts' they call two of 'em—way up in the air they are—too high for me! I guess they got every new kind of fancy rig in there that's been invented. And harness—well, everybody in town can tell when Ambersons are out driving after dark, by the jingle. This town never did see so much style as Ambersons are putting on, these days; and I guess it's going to be expensive, because a lot of other folks'll try to keep up with 'em. The Major's wife and the daughter's been to Europe, and my wife tells me since they got back they make tea there every afternoon about five o'clock, and drink it. Seems to me it would go against a person's stomach, just before supper like that, and anyway tea isn't fit for much—not unless you're sick or something. My wife says Ambersons don't make lettuce salad the way other people do; they don't chop it up with sugar and vinegar at all. They pour olive oil on it with their vinegar, and they have it separate—not along with the rest of the meal. And they *eat* these olives, too: green things they are, something like a hard plum, but a friend of mine told me they tasted a good deal like a bad hickory-nut. My wife says she's going to buy some; you got to eat nine and then you get to like 'em, she says. Well, I wouldn't eat nine bad hickory-nuts to get to like *them*, and I'm going to let these olives alone. Kind of a woman's dish, anyway, I suspect, but most everybody'll be makin' a stagger to worm through nine of 'em, now Ambersons brought 'em to town. Yes, sir, the rest'll eat 'em, whether they get sick or not! Looks to me like some people in this city'd be willing to go crazy if they thought that would help 'em to be as high-toned as Ambersons. Old Aleck Minafer—he's about the closest old codger we got—he come in my office the other day, and he pretty near had a stroke tellin' me about his daughter Fanny. Seems Miss Isabel Amberson's got some kind of a dog—they call it a Saint Bernard—and Fanny was bound to have one, too. Well, old Aleck told her he didn't like dogs except rat-terriers, because a rat-terrier cleans up the mice, but she kept on at him, and finally he said all right she could have one. Then, by George! she says Ambersons *bought* their dog, and you can't get one without paying for it: they cost from fifty to a hundred dollars up! Old Aleck wanted to know if I ever heard of anybody buyin' a dog before, because, of course, even a Newfoundland or a setter you can usually get somebody to give you one. He says he saw some sense in payin' a nigger a dime, or even a quarter, to *drown* a dog for you, but to pay out fifty dollars and maybe more—well, sir, he like to choked himself to death, right there in my office! Of course everybody realizes that Major Amberson is a fine business man, but what with throwin' money around for dogs, and every which and what, some think all this style's bound to break him up, if his family don't quit!"
@@ -108,7 +109,8 @@ One citizen, having thus discoursed to a visitor, came to a thoughtful pause, an
 "Well, sir," said the citizen, "she's not more than just about eighteen or maybe nineteen years old, and I don't know as I know just how to put it—but she's kind of a *delightful* lookin' young lady!"
 
 ===Chinese===
-来访的外乡人必定得到进一步的教益，因为有一样节目是断不会省去的：主人总要出于爱国心，带他去“围着咱们市兜一小圈风”，哪怕得临时雇一辆出租马车；而这场展览的压轴戏，便是安伯森公馆。“瞧见侧院里新起的暖房没有，”带路的东道主接着说，“再瞧那座砖砌马厩！多数人会当这马厩又大又好，住人都绰绰有余：有自来水，楼上有四间屋，够两个雇工外加一家的老小住。家里另养着一个雇工白吃饭，马厩里还有一个带家眷的，他老婆管洗衣服。四个单间马栏，养四匹马；还有一辆双座小马车，外加几种你没见过比这更神气的新式时髦车驾！其中两样他们管它叫'高车'——高高在上，离地老远——我可坐不惯！依我看，凡发明出来的新式车驾，他们家里一样不缺。再说挽具——嘿，天黑以后安伯森家出门兜风，满城只听铃声就知道。这座城还从来没见过安伯森家眼下这样的排场；我料定这排场费钱，因为好些人家都要想法子跟上他们。少校夫人和小姐去过欧洲，我家那口子告诉我，打她们回来，每天下午五点来钟就烧茶、喝茶。依我说，临上晚饭前灌那一肚子茶，多伤人的胃；再说茶这东西本来就没多大用——除非你害病什么的。我家那口子说，安伯森家拌莴苣凉菜不跟别人一个路数：人家根本不拿糖和醋剁在一起，是把橄榄油连醋浇上去，而且单摆浮搁着吃——不跟一桌饭一道。橄榄他们也*吃*：青乎乎的东西，有点像没熟的李子，可我一个朋友说，味道倒很有些像坏山核桃。我家那口子说她要去买些来；她说吃上九个，你就吃出味儿来了。哼，要吃九个坏山核桃才吃得出味儿的东西，我不干，橄榄这玩意儿我就敬谢不敏了。再说多半是娘儿们的小碟，可如今安伯森家把橄榄带进了城，差不多人人都要硬着头皮，费劲巴拉地咽满九个。没错，先生，别家照吃，吃出病来也吃！照我看，这城里有些人，只要发疯能帮他们够上安伯森家那么高格调，他们愿意疯一疯。老亚历克·米纳弗（Aleck Minafer）——他是我们这儿顶抠门的老家伙——前几天上我办公室来，说起他女儿范妮（Fanny），险些当场中风。敢情安伯森家的伊莎贝尔小姐（Miss Isabel Amberson）养了条什么狗——他们管它叫圣伯纳——范妮非要也有一条不可。老亚历克跟她说，狗里头他只瞧得上捕鼠梗，因为捕鼠梗能收拾耗子；可她缠个没完，末了他松了口，说她可以养一条。后来，好家伙！她说安伯森家的狗是*买*来的，不掏钱弄不来：价钱从五十块到一百块往上！老亚历克问我，从前可曾听说过谁买狗——因为，当然了，就算是纽芬兰犬或塞特猎犬，通常总能寻摸个白送的。他说，花一毛钱、哪怕两毛五，雇个黑鬼替你把狗*淹死*，他还能想出点道理来；可要掏五十块甚至更多——嗐，先生，他当场在我办公室里，险些没把自己憋死！当然了，人人都承认安伯森少校是位生意好手；可又为狗乱撒钱，又这样那样，有人觉得，这家人要再不收着点儿，这份排场迟早把他拖垮！”
+
+来访的外乡人必定得到进一步的教益，因为有一样节目是断不会省去的：主人总要出于爱国心，带他去“围着咱们市兜一小圈风”，哪怕得临时雇一辆出租马车；而这场展览的压轴戏，便是安伯森公馆。“瞧见侧院里新起的暖房没有，”带路的东道主接着说，“再瞧那座砖砌马厩！多数人会当这马厩又大又好，住人都绰绰有余：有自来水，楼上有四间屋，够两个雇工外加一家的老小住。家里另养着一个雇工白吃饭，马厩里还有一个带家眷的，他老婆管洗衣服。四个单间马栏，养四匹马；还有一辆双座小马车，外加几种你没见过比这更神气的新式时髦车驾！其中两样他们管它叫‘高车’——高高在上，离地老远——我可坐不惯！依我看，凡发明出来的新式车驾，他们家里一样不缺。再说挽具——嘿，天黑以后安伯森家出门兜风，满城只听铃声就知道。这座城还从来没见过安伯森家眼下这样的排场；我料定这排场费钱，因为好些人家都要想法子跟上他们。少校夫人和小姐去过欧洲，我家那口子告诉我，打她们回来，每天下午五点来钟就烧茶、喝茶。依我说，临上晚饭前灌那一肚子茶，多伤人的胃；再说茶这东西本来就没多大用——除非你害病什么的。我家那口子说，安伯森家拌莴苣凉菜不跟别人一个路数：人家根本不拿糖和醋剁在一起，是把橄榄油连醋浇上去，而且单摆浮搁着吃——不跟一桌饭一道。橄榄他们也*吃*：青乎乎的东西，有点像没熟的李子，可我一个朋友说，味道倒很有些像坏山核桃。我家那口子说她要去买些来；她说吃上九个，你就吃出味儿来了。哼，要吃九个坏山核桃才吃得出味儿的东西，我不干，橄榄这玩意儿我就敬谢不敏了。再说多半是娘儿们的小碟，可如今安伯森家把橄榄带进了城，差不多人人都要硬着头皮，费劲巴拉地咽满九个。没错，先生，别家照吃，吃出病来也吃！照我看，这城里有些人，只要发疯能帮他们够上安伯森家那么高格调，他们愿意疯一疯。老亚历克·米纳弗（Aleck Minafer）——他是我们这儿顶抠门的老家伙——前几天上我办公室来，说起他女儿范妮（Fanny），险些当场中风。敢情安伯森家的伊莎贝尔小姐（Miss Isabel Amberson）养了条什么狗——他们管它叫圣伯纳——范妮非要也有一条不可。老亚历克跟她说，狗里头他只瞧得上捕鼠梗，因为捕鼠梗能收拾耗子；可她缠个没完，末了他松了口，说她可以养一条。后来，好家伙！她说安伯森家的狗是*买*来的，不掏钱弄不来：价钱从五十块到一百块往上！老亚历克问我，从前可曾听说过谁买狗——因为，当然了，就算是纽芬兰犬或塞特猎犬，通常总能寻摸个白送的。他说，花一毛钱、哪怕两毛五，雇个黑鬼替你把狗*淹死*，他还能想出点道理来；可要掏五十块甚至更多——嗐，先生，他当场在我办公室里，险些没把自己憋死！当然了，人人都承认安伯森少校是位生意好手；可又为狗乱撒钱，又这样那样，有人觉得，这家人要再不收着点儿，这份排场迟早把他拖垮！”
 
 有一位市民，对外乡人发了这通议论，沉思着顿了顿，又找补一句：“瞧着是挺像挥霍，可你要是见过那条狗陪着伊莎贝尔小姐遛弯儿的模样，就觉得这钱花得值了。”
 
@@ -182,11 +184,12 @@ A few people, who always foresaw everything, claimed that they were not surprise
 The prophetess proved to be mistaken in a single detail merely: except for that, her foresight was accurate. The wedding was of Ambersonian magnificence, even to the floating oysters; and the Major's colossal present was a set of architect's designs for a house almost as elaborate and impressive as the Mansion, the house to be built in Amberson Addition by the Major. The orchestra was certainly not that local one which had suffered the loss of a bass viol; the musicians came, according to the prophecy and next morning's paper, from afar; and at midnight the bride was still being toasted in champagne, though she had departed upon her wedding journey at ten. Four days later the pair had returned to town, which promptness seemed fairly to demonstrate that Wilbur had indeed taken Isabel upon the carefulest little trip he could manage. According to every report, she was from the start "a good wife to him," but here in a final detail the prophecy proved inaccurate. Wilbur and Isabel did not have children; they had only one.
 
 ===Chinese===
+
 “福斯特太太，您‘那’个结论究竟是怎么推出来的？”
 
 “她总不见得爱威尔伯，对吧？”福斯特太太逼问了一句。没有人应战。“那就得了：她那份心，往后全会倾到儿女身上，她非把他们惯坏了不可！”
 
-这位女先知的预言，只在一个细节上走了空；除此之外，料事如神。婚礼极尽安伯森家的奢华，连浮着的生蚝都应了验；少校的天大厚礼，是一套建筑师绘制的宅邸图纸——那房子几乎同安伯森大宅一样精致气派，将由少校造在安伯森新城区（Amberson Addition）里。乐队当然不是本地那支折了低音提琴的班子；正如预言和第二天早晨的报纸所说，乐师们远道而来；到了半夜，新娘还在领受香槟祝酒，尽管她十点钟就已经动身，踏上了新婚的旅途。四天之后，小两口便回了城——这份利落似乎足以证明，威尔伯果真带着伊莎贝尔，度了一个他安排得出来的最最当心的小蜜月。人人都说她从一开始就是“他的贤妻”；只是在最后这个细节上，预言失了准头：威尔伯和伊莎贝尔不是儿女成群——他们只有一个。
+这位女先知的预言，只在一个细节上走了空；除此之外，料事如神。婚礼极尽安伯森家的奢华，连浮着的生蚝都应了验；少校的天大厚礼，是一套建筑师绘制的宅邸图纸——那房子几乎同安伯森公馆一样精致气派，将由少校造在安伯森新城区（Amberson Addition）里。乐队当然不是本地那支折了低音提琴的班子；正如预言和第二天早晨的报纸所说，乐师们远道而来；到了半夜，新娘还在领受香槟祝酒，尽管她十点钟就已经动身，踏上了新婚的旅途。四天之后，小两口便回了城——这份利落似乎足以证明，威尔伯果真带着伊莎贝尔，度了一个他安排得出来的最最当心的小蜜月。人人都说她从一开始就是“他的贤妻”；只是在最后这个细节上，预言失了准头：威尔伯和伊莎贝尔不是儿女成群——他们只有一个。
 
 ===Original===
 "Only one," Mrs. Henry Franklin Foster admitted. "But I'd like to know if he isn't spoiled enough for a whole carload!"
@@ -250,6 +253,7 @@ But these were luckless challenges, for Georgie immediately vaulted the fence—
 "Shut up about my mother bein' ashamed of herself!"
 
 ===Chinese===
+
 “呸！有本事你走到半道上。有本事你——”
 
 可这些叫阵偏偏不吉利：小乔治立刻翻过了栅栏——四分钟后，马洛奇·史密斯太太听见院子里怪声连天，从窗口一张望，随即尖叫一声，直奔牧师的书房而去。马洛奇·史密斯先生——蓄着一脸凛然络腮胡的卫理公会牧师——来到前院，只见他前来做客的小外甥，正被米纳弗少爷紧锣密鼓地“操办”着，要在一场大屠杀的活报剧里出演要角。史密斯先生费了好大的气力，才总算给外甥争出一个逃进屋去的机会，因为小乔治出手又狠又快，而且在这样的事情上格外来劲；牧师经过一场狼狈不堪的扭打，总算把两个孩子拉开了，随即把他摇撼了几下。
@@ -258,7 +262,7 @@ But these were luckless challenges, for Georgie immediately vaulted the fence—
 
 “我当然知道！”史密斯先生动了怒，回敬道。“我知道你是谁；你是叫你母亲丢脸的东西！你母亲容你这样，她自己就该害臊——”
 
-“不许再说害臊不害臊我妈的事！”
+“不许再说我妈该不该害臊的事！”
 
 ===Original===
 Mr. Smith, exasperated, was unable to close the dialogue with dignity. "She ought to be ashamed," he repeated. "A woman that lets a bad boy like you—"
@@ -444,11 +448,12 @@ The yearners were still yearning when Georgie, at sixteen, was sent away to a gr
 But he had not got his comeuppance, and those who counted upon it were embittered by his appearance upon the downtown streets driving a dogcart at criminal speed, making pedestrians retreat from the crossings, and behaving generally as if he “owned the earth.” A disgusted hardware dealer of middle age, one of those who hungered for Georgie’s downfall, was thus driven back upon the sidewalk to avoid being run over, and so far forgot himself as to make use of the pet street insult of the year: “Got ’ny *sense*! See here, bub, does your mother know you’re out?”
 
 ===Chinese===
-到十二岁为止，乔吉（Georgie）的教育一直在家里进行；家庭教师登门授课。城里那些一心巴望看他碰壁的市民常说：“就等着瞧吧，等他非去上公立学校不可的那天，*那*他就有苦头吃了！”可到了十二岁，乔吉被送进了城里的一所私立学校，而这所规模既小、又仰人鼻息的学校，却不曾传出任何消息，连谣言都没有，说他吃了众人认定他该吃的苦头；于是这份巴望依然延续着，只是靠吞食自身过活，日渐瘦瘪。因为，尽管乔吉在那所小学校里的装腔作势和放肆无礼常常叫人几乎忍无可忍，老师们却个个被他迷住了。他们并不喜欢他——他傲慢得让人喜欢不起来——但他叫他们始终处在一种情绪激荡的状态里，惦记他的心思比惦记其余十名学生加起来还多。他让他们处的这种情绪，通常源于自尊心受了伤，有时却是令人目眩的倾慕。在这些兢兢业业的观察者看来，他的功课“念”得相当节制；但有时在课堂上，他会倏地闪出一句令人击节的答案，透出一种在他们所教的学生中不常见到的领悟力；而且考试他都轻松通过。总之，他不露一丝辛苦，便在这所学校里学到了一些自由教育的入门功课，至于认识他自己，却一星半点也没学到。
 
-巴望的人们仍在巴望。乔吉十六岁那年，被送去了一所了不起的“预科学校”（Prep School）。“这下好了，”他们眉飞色舞地说，“他可有苦头吃啦！他会发觉自己落到一群在家乡跟他同样了不起的男孩中间，等他冲人家摆起架子，人家就要敲掉他那份神气！哦呀，那*才*值得一看呢！”看样子他们想错了：几个月后乔吉回来时，那份神气似乎原封未动。他是让校方“递解”回来的，罪名列作“倨傲无礼、口出秽言”；实际上，他给校长下的那番指示，与当年马洛克·史密斯牧师（Reverend Malloch Smith）所不能容忍的那番几乎如出一辙。
+到十二岁为止，小乔治（Georgie）的教育一直在家里进行；家庭教师登门授课。城里那些一心巴望看他碰壁的市民常说：“就等着瞧吧，等他非去上公立学校不可的那天，*那*他就有苦头吃了！”可到了十二岁，小乔治被送进了城里的一所私立学校，而这所规模既小、又仰人鼻息的学校，却不曾传出任何消息，连谣言都没有，说他吃了众人认定他该吃的苦头；于是这份巴望依然延续着，只是靠吞食自身过活，日渐瘦瘪。因为，尽管小乔治在那所小学校里的装腔作势和放肆无礼常常叫人几乎忍无可忍，老师们却个个被他迷住了。他们并不喜欢他——他傲慢得让人喜欢不起来——但他叫他们始终处在一种情绪激荡的状态里，惦记他的心思比惦记其余十名学生加起来还多。他让他们处的这种情绪，通常源于自尊心受了伤，有时却是令人目眩的倾慕。在这些兢兢业业的观察者看来，他的功课“念”得相当节制；但有时在课堂上，他会倏地闪出一句令人击节的答案，透出一种在他们所教的学生中不常见到的领悟力；而且考试他都轻松通过。总之，他不露一丝辛苦，便在这所学校里学到了一些自由教育的入门功课，至于认识他自己，却一星半点也没学到。
 
-可他到底没挨着他那份报应，指望他挨报应的人倒叫他气苦了：他驾着一辆轻便双轮马车在闹市街口出现，车速快得近于犯罪，逼得行人纷纷从路口退避，一举一动俨然地球是他家的产业。一位满心厌恶的中年五金商人——他正是巴望乔吉栽跟头的人之一——为了免遭碾压，被逼退到人行道上，一时忘乎所以，骂出了本年度街头最时兴的那句损话：“有没有*脑子*！喂，小家伙，你妈知道你跑出来了吗？”
+巴望的人们仍在巴望。小乔治十六岁那年，被送去了一所了不起的“预科学校”（Prep School）。“这下好了，”他们眉飞色舞地说，“他可有苦头吃啦！他会发觉自己落到一群在家乡跟他同样了不起的男孩中间，等他冲人家摆起架子，人家就要敲掉他那份神气！哦呀，那*才*值得一看呢！”看样子他们想错了：几个月后小乔治回来时，那份神气似乎原封未动。他是让校方“递解”回来的，罪名列作“倨傲无礼、口出秽言”；实际上，他给校长下的那番指示，与当年马洛奇·史密斯牧师（Reverend Malloch Smith）所不能容忍的那番几乎如出一辙。
+
+可他到底没挨着他那份报应，指望他挨报应的人倒叫他气苦了：他驾着一辆轻便双轮马车在闹市街口出现，车速快得近于犯罪，逼得行人纷纷从路口退避，一举一动俨然地球是他家的产业。一位满心厌恶的中年五金商人——他正是巴望小乔治栽跟头的人之一——为了免遭碾压，被逼退到人行道上，一时忘乎所以，骂出了本年度街头最时兴的那句损话：“有没有*脑子*！喂，小家伙，你妈知道你跑出来了吗？”
 
 ===Original===
 Georgie, without even seeming to look at him, flicked the long lash of his whip dexterously, and a little spurt of dust came from the hardware man’s trousers, not far below the waist. He was not made of hardware: he raved, looking for a missile; then, finding none, commanded himself sufficiently to shout after the rapid dogcart: “Turn down your pants, you would-be dude! Raining in dear ole Lunnon! Git off the earth!”
@@ -458,11 +463,12 @@ Georgie gave him no encouragement to think that he was heard. The dogcart turned
 Three raps, similar to Georgie’s, sounded from within the room. Georgie then rapped four times; the rapper within the room rapped twice, and Georgie rapped seven times. This ended precautionary measures; and a well-dressed boy of sixteen opened the door; whereupon Georgie entered quickly, and the door was closed behind him. Seven boys of congenial age were seated in a semicircular row of damaged office chairs, facing a platform whereon stood a solemn, red-haired young personage with a table before him. At one end of the room there was a battered sideboard, and upon it were some empty beer bottles, a tobacco can about two-thirds full, with a web of mold over the surface of the tobacco, a dusty cabinet photograph (not inscribed) of Miss Lillian Russell, several withered old pickles, a caseknife, and a half-petrified section of icing-cake on a sooty plate. At the other end of the room were two rickety card-tables and a stand of bookshelves where were displayed under dust four or five small volumes of M. Guy de Maupassant’s stories, *Robinson Crusoe*, Sappho, *Mr. Barnes of New York*, a work by Giovanni Boccaccio, a Bible, *The Arabian Nights’ Entertainment*, *Studies of the Human Form Divine*, *The Little Minister*, and a clutter of monthly magazines and illustrated weeklies of about that crispness one finds in such articles upon a doctor’s anteroom table. Upon the wall, above the sideboard, was an old framed lithograph of Miss Della Fox in *Wang*; over the bookshelves there was another lithograph purporting to represent Mr. John L. Sullivan in a boxing costume, and beside it a halftone reproduction of *A Reading from Homer*. The final decoration consisted of damaged papiermache—a round shield with two battle-axes and two cross-hilted swords, upon the wall over the little platform where stood the red-haired presiding officer. He addressed Georgie in a serious voice:
 
 ===Chinese===
-乔吉连看都像没有看他，只灵巧地一抖长长的鞭梢，五金商人的裤子上，腰部下方不远的地方，便腾起一小股尘土。此人可不是五金铸成的：他暴跳如雷，四下寻找可以投掷的东西；一无所获，这才强自镇定下来，朝着疾驰而去的马车背影喊道：“把裤腿放下来吧，你这自命不凡的纨绔哥儿！亲爱的老伦敦下雨啦！滚出地球去吧！”
 
-乔吉没有给他半点自己听见了的表示。双轮马车拐过下一个街角，同样在当地激起一腔公愤，又向前跑了一程，停在“安伯森大楼”（Amberson Block）门前——一幢老式的四层砖造蜂窝，里面挤满律师事务所、保险行和地产行，底层由一家“布匹杂货店”占着。乔吉把那匹汗沫淋漓的马拴在一根电线杆上，站着对这座楼挑剔地端详了片刻：它显得寒碜；他想他外祖父理应把它拆掉，换成一幢十四层的摩天大楼，或者更高，就像他最近在纽约见到的那种——那是他从那所痛失爱生的学校回家的路上，顺道在纽约停留几天、消遣休憩时看见的。楼梯入口四周挂着各式铁皮招牌，标明楼上房客的行当和所在；乔吉暗自决定，哪天他要是上大学去，动身时就捎上几块留作纪念。不过这一回他没有驻足收取，而是登上磨损的楼梯——没有电梯——到了四楼，沿一条昏暗的走廊走到头，在一扇门上敲了三下。那是一扇神秘的门：上半截是磨砂玻璃，没有任何标明屋内人营生或职业的牌子；只是门楣上方，用紫墨水混着软铅笔，歪歪扭扭涂抹着四个字母：“F.O.T.A.”；门楣上方的灰泥墙上，还画着一幅男少年们最心爱的图画：一副骷髅底下交叉着两根骨头。
+小乔治连看都像没有看他，只灵巧地一抖长长的鞭梢，五金商人的裤子上，腰部下方不远的地方，便腾起一小股尘土。此人可不是五金铸成的：他暴跳如雷，四下寻找可以投掷的东西；一无所获，这才强自镇定下来，朝着疾驰而去的马车背影喊道：“把裤腿放下来吧，你这自命不凡的纨绔哥儿！亲爱的老伦敦下雨啦！滚出地球去吧！”
 
-屋里传出三下敲门声，跟乔吉敲的一样。乔吉便敲四下；屋里那位回敲两下，乔吉再敲七下。预防措施至此为止；一个衣着讲究的十六岁男孩开了门，乔吉迅速闪身进去，门在身后关上。七个年纪相仿的男孩坐成一排半圆形的破旧办公椅，面对一座小讲台，台上站着一位神色庄重的红发少年要人，面前摆着一张桌子。房间一头立着一只遍体鳞伤的餐具柜，柜上摆着几个空啤酒瓶、一只约莫还剩三分之二烟丝的铁皮烟罐——烟丝表面结着一层霉网——一张蒙尘的柜式大照片（无题字），相中人是莉莲·拉塞尔（Lillian Russell）小姐，另有几条干瘪的老酸黄瓜、一把餐刀，还有烟熏火燎的盘子里半石化的一角糖霜蛋糕。房间另一头是两张摇摇晃晃的牌桌和一个书架，架上蒙尘陈列着四五册居伊·德·莫泊桑（Guy de Maupassant）先生的故事集、《鲁滨逊漂流记》、《萨福》、《纽约的巴恩斯先生》、乔万尼·薄伽丘（Giovanni Boccaccio）的一部著作、一部《圣经》、《一千零一夜》、《神圣人体习作》、《小牧师》，外加一堆月刊和画刊周报，脆得跟大夫候诊室桌上那些旧刊物一个成色。餐具柜上方墙上，挂着一幅装了框的旧石版画，画的是黛拉·福克斯（Della Fox）小姐在《王》（Wang）里的模样；书架上方另一幅石版画，据说画的是身着拳击服的约翰·L·沙利文（John L. Sullivan）先生，旁边是一幅《朗诵荷马》（A Reading from Homer）的网目版复制品。最后的装饰是几件破损的纸浆道具——一面圆盾、两柄战斧、两柄十字柄剑——钉在红发主持官所站小讲台上方的墙上。他用郑重其事的声音向乔吉致辞：
+小乔治没有给他半点自己听见了的表示。双轮马车拐过下一个街角，同样在当地激起一腔公愤，又向前跑了一程，停在“安伯森大楼”（Amberson Block）门前——一幢老式的四层砖造蜂窝，里面挤满律师事务所、保险行和地产行，底层由一家“布匹杂货店”占着。小乔治把那匹汗沫淋漓的马拴在一根电线杆上，站着对这座楼挑剔地端详了片刻：它显得寒碜；他想他外祖父理应把它拆掉，换成一幢十四层的摩天大楼，或者更高，就像他最近在纽约见到的那种——那是他从那所痛失爱生的学校回家的路上，顺道在纽约停留几天、消遣休憩时看见的。楼梯入口四周挂着各式铁皮招牌，标明楼上房客的行当和所在；小乔治暗自决定，哪天他要是上大学去，动身时就捎上几块留作纪念。不过这一回他没有驻足收取，而是登上磨损的楼梯——没有电梯——到了四楼，沿一条昏暗的走廊走到头，在一扇门上敲了三下。那是一扇神秘的门：上半截是磨砂玻璃，没有任何标明屋内人营生或职业的牌子；只是门楣上方，用紫墨水混着软铅笔，歪歪扭扭涂抹着四个字母：“F.O.T.A.”；门楣上方的灰泥墙上，还画着一幅男少年们最心爱的图画：一副骷髅底下交叉着两根骨头。
+
+屋里传出三下敲门声，跟小乔治敲的一样。小乔治便敲四下；屋里那位回敲两下，小乔治再敲七下。预防措施至此为止；一个衣着讲究的十六岁男孩开了门，小乔治迅速闪身进去，门在身后关上。七个年纪相仿的男孩坐成一排半圆形的破旧办公椅，面对一座小讲台，台上站着一位神色庄重的红发少年要人，面前摆着一张桌子。房间一头立着一只遍体鳞伤的餐具柜，柜上摆着几个空啤酒瓶、一只约莫还剩三分之二烟丝的铁皮烟罐——烟丝表面结着一层霉网——一张蒙尘的柜式大照片（无题字），相中人是莉莲·拉塞尔（Lillian Russell）小姐，另有几条干瘪的老酸黄瓜、一把餐刀，还有烟熏火燎的盘子里半石化的一角糖霜蛋糕。房间另一头是两张摇摇晃晃的牌桌和一个书架，架上蒙尘陈列着四五册居伊·德·莫泊桑（Guy de Maupassant）先生的故事集、《鲁滨逊漂流记》、《萨福》、《纽约的巴恩斯先生》、乔万尼·薄伽丘（Giovanni Boccaccio）的一部著作、一部《圣经》、《一千零一夜》、《神圣人体习作》、《小牧师》，外加一堆月刊和画刊周报，脆得跟大夫候诊室桌上那些旧刊物一个成色。餐具柜上方墙上，挂着一幅装了框的旧石版画，画的是黛拉·福克斯（Della Fox）小姐在《王》（Wang）里的模样；书架上方另一幅石版画，据说画的是身着拳击服的约翰·L·沙利文（John L. Sullivan）先生，旁边是一幅《朗诵荷马》（A Reading from Homer）的网目版复制品。最后的装饰是几件破损的纸浆道具——一面圆盾、两柄战斧、两柄十字柄剑——钉在红发主持官所站小讲台上方的墙上。他用郑重其事的声音向小乔治致辞：
 
 ===Original===
 “Welcome, Friend of the Ace.”
@@ -476,13 +482,14 @@ But Georgie was disposed to be informal. He interrupted, turning to the boy who 
 “Well—” said Charlie Johnson uneasily. “Listen! I didn’t have much to do with it. Some of the other members thought that long as you weren’t in town or anything, and Fred gave the sideboard, why—”
 
 ===Chinese===
+
 “欢迎，爱司之友（Friend of the Ace）。”
 
-“欢迎，爱司之友。”乔吉应道，其余男孩一齐复诵：“欢迎，爱司之友。”
+“欢迎，爱司之友。”小乔治应道，其余男孩一齐复诵：“欢迎，爱司之友。”
 
 “请在秘密半圆席上就座，”主持官说，“我们现在开始进行——”
 
-可乔吉有意不拘礼数。他打断话头，转向替他开门的男孩：“我说，查理·约翰逊（Charlie Johnson），弗雷德·金尼（Fred Kinney）怎么坐上主席的椅子了？那位置不是我的吗？你们这帮人在这儿到底搞了什么名堂？不是大伙儿都答应好了吗——就算我去外地上学，主席照样归我当？”
+可小乔治有意不拘礼数。他打断话头，转向替他开门的男孩：“我说，查理·约翰逊（Charlie Johnson），弗雷德·金尼（Fred Kinney）怎么坐上主席的椅子了？那位置不是我的吗？你们这帮人在这儿到底搞了什么名堂？不是大伙儿都答应好了吗——就算我去外地上学，主席照样归我当？”
 
 “呃——”查理·约翰逊不安地说，“你听我说！这事我可没出多少力。别的几个会员认为，反正你不在城里待着嘛，餐具柜又是弗雷德捐的，所以——”
 
@@ -520,13 +527,14 @@ The president de facto hammered the table. “This meeting will now proceed to�
 “We will not!” Fred Kinney shouted. “We’ll have our reg’lar meeting, and then we’ll play euchre a nickel a corner, what we’re here for. This meeting will now come to ord—”
 
 ===Chinese===
+
 “本会议现在肃静！”金尼先生声色俱厉地喝令。
 
 “你把那把槌放下，”乔治说，“我倒想问问，它是谁的？那是我外祖父的东西，你再这么敲下去，敲坏了它，我可就得敲掉你的脑袋了。”
 
 “本会议现在肃静！我是经合法程序选出来的，谁也别想吓唬我！”
 
-“好啊，”乔吉说，“你是主席。那我们现在再举行一回选举。”
+“好啊，”小乔治说，“你是主席。那我们现在再举行一回选举。”
 
 “不举行！”弗雷德·金尼吼道，“咱们要开完例会，然后打尤克牌，每角押五分钱——咱们来就为的这个。本会议现在肃——”
 
@@ -540,7 +548,8 @@ And he opened the door, apparently intending to withdraw.
 “Aye” was said by everyone present except Mr. Kinney, who began a hot protest, but it was immediately smothered.
 
 ===Chinese===
-乔吉面向全体会员讲话。“我很想知道，当初把这张罗起来的是谁，”他说，“劳驾，爱司之友会的创始人是谁？是谁弄到这间屋子不要房租的？是谁说动门房把这里大部分家具借给我们的？要是我跟我外祖父说，我不再拿这儿当文学社了，你们以为这间俱乐部活动室你们还能占上一分钟？会员们这阵子的做派，我也想说一句！我走的时候说过，我不在乎你们在我离开期间设个*副*主席什么的，可我前脚刚转身，你们后脚就非得选弗雷德·金尼当主席！好哇，既然你们要这个，那就拿去吧。我本来打算最近哪天晚上在这儿办个小庆祝会，带点波尔图葡萄酒来，像我们在学校里那伙人喝的那样；我*本来*还打算让我外祖父把大厅对面的另一个房间也给俱乐部，很可能还能让我乔治舅舅把他那张旧台球桌送给我们——反正他已经有张新的了——俱乐部可以把它摆到那间屋里去。好啊，如今你们有新主席啦！”说到这里，乔吉朝门口走去，语调变得哀怨，尽管悲愤底下分明压着一层轻蔑。“我想我顶好是——辞职！”
+
+小乔治面向全体会员讲话。“我很想知道，当初把这张罗起来的是谁，”他说，“劳驾，爱司之友会的创始人是谁？是谁弄到这间屋子不要房租的？是谁说动门房把这里大部分家具借给我们的？要是我跟我外祖父说，我不再拿这儿当文学社了，你们以为这间俱乐部活动室你们还能占上一分钟？会员们这阵子的做派，我也想说一句！我走的时候说过，我不在乎你们在我离开期间设个*副*主席什么的，可我前脚刚转身，你们后脚就非得选弗雷德·金尼当主席！好哇，既然你们要这个，那就拿去吧。我本来打算最近哪天晚上在这儿办个小庆祝会，带点波尔图葡萄酒来，像我们在学校里那伙人喝的那样；我*本来*还打算让我外祖父把大厅对面的另一个房间也给俱乐部，很可能还能让我乔治舅舅把他那张旧台球桌送给我们——反正他已经有张新的了——俱乐部可以把它摆到那间屋里去。好啊，如今你们有新主席啦！”说到这里，小乔治朝门口走去，语调变得哀怨，尽管悲愤底下分明压着一层轻蔑。“我想我顶好是——辞职！”
 
 说着他拉开房门，看那意思显然是要退会而去。
 
@@ -558,11 +567,12 @@ Hot-eyed, he found his hat and departed, jeers echoing after him as he plunged d
 “Ole redhead Fred’ll be around next week,” said the new chairman. “He’ll be around boot-lickin’ to get us to take him back in again, but I guess we don’t want him: that fellow always was a troublemaker. We will now proceed with our meeting. Well, fellows, I suppose you want to hear from your president. I don’t know that I have much to say, as I have already seen most of you a few times since I got back. I had a good time at the old school, back East, but had a little trouble with the faculty and came on home. My family stood by me as well as I could ask, and I expect to stay right here in the old town until whenever I decide to enter college. Now, I don’t suppose there’s any more business before the meeting. I guess we might as well play cards. Anybody that’s game for a little quarter-limit poker or any limit they say, why I’d like to have ’em sit at the president’s card-table.”
 
 ===Chinese===
-“赞成由我顶替弗雷德·金尼出任主席的，”乔吉高喊，“说‘赞成’。‘赞成’票占多数，通过！”
+
+“赞成由我顶替弗雷德·金尼出任主席的，”小乔治高喊，“说‘赞成’。‘赞成’票占多数，通过！”
 
 “我辞职，”红发男孩说着，喉头哽咽地走下讲台。“我退出本会！”
 
-他两眼冒火，找到帽子便走，一头扎下走廊，讥笑声在他身后回响不绝。乔吉登上讲台，拿起了那件职位的标志物。
+他两眼冒火，找到帽子便走，一头扎下走廊，讥笑声在他身后回响不绝。小乔治登上讲台，拿起了那件职位的标志物。
 
 “红毛弗雷德下个礼拜就会转悠回来，”新任主席说，“他会舔着靴子求咱们重新收留他，不过我看咱们不要他：那家伙从来就是个搅局精。现在我们继续开会。好了，伙计们，想必大家都想听听主席讲话。我说不出有什么可多讲的，因为回来之后，你们大多数人我已经见过几面了。在东部那所老学校我过得挺痛快，就是跟教职员闹了点小别扭，便回家了。家里人待我，不拘怎么要求都不曾让我失望，我打算就待在这座老城里，直到哪天我决定进大学为止。好了，我看会里再没有别的议程了。咱们不如打牌吧。哪位有胆量来一局两毛五限注的小扑克——或者注码随他们开——就请到主席的牌桌上来坐。”
 
@@ -576,7 +586,8 @@ When the diversions of the Friends of the Ace were concluded for that afternoon,
 “How’d you get in with ’em?”
 
 ===Chinese===
-那天下午，爱司之友们的余兴散场之后，乔吉邀了他那位头号拥戴者查理·约翰逊先生同乘马车回家吃晚饭；当双轮马车叮叮当当地驶上国民大道（National Avenue）时，查理问道：
+
+那天下午，爱司之友们的余兴散场之后，小乔治邀了他那位头号拥戴者查理·约翰逊先生同乘马车回家吃晚饭；当双轮马车叮叮当当地驶上国民大道（National Avenue）时，查理问道：
 
 “你在那所学校碰上的都是些什么样的人，乔治？”
 
@@ -592,7 +603,8 @@ Georgie laughed. “I let them get in with *me*, Charlie,” he said in a tone o
 “Oh, different things,” George answered lightly. “Of course, any of ’em that came from anywhere out in this part the country knew about the family and all that, and so I suppose it was a good deal on account of—oh, on account of the family and the way I do things, most likely.”
 
 ===Chinese===
-乔吉笑了。“我是让他们来跟*我*结交的，查理，”他用一种温言软语、解释般的口气说，“换别的做法就俗气了。我跟你说没说他们给我起的绰号——‘王’？在那所学校里他们都这么叫我，‘米纳弗王’。”
+
+小乔治笑了。“我是让他们来跟*我*结交的，查理，”他用一种温言软语、解释般的口气说，“换别的做法就俗气了。我跟你说没说他们给我起的绰号——‘王’？在那所学校里他们都这么叫我，‘米纳弗王’。”
 
 “他们怎么会起这么个叫法呢？”他的朋友天真地问。
 
@@ -608,7 +620,8 @@ Cards were out for a ball in his honour, and this pageant of the tenantry was he
 The orchestra and the caterer were brought from away, in the Amberson manner, though this was really a gesture—perhaps one more of habit than of ostentation—for servitors of gaiety as proficient as these importations were nowadays to be found in the town. Even flowers and plants and roped vines were brought from afar—not, however, until the stock of the local florists proved insufficient to obliterate the interior structure of the big house, in the Amberson way. It was the last of the great, long remembered dances that "everybody talked about"—there were getting to be so many people in town that no later than the next year there were too many for "everybody" to hear of even such a ball as the Ambersons'.
 
 ===Chinese===
-乔治·安伯森·米纳弗（George Amberson Minafer）先生大学二年级那年圣诞时节放假回家，内里大概并没有发生多大变化，外表却分明变了样。他浑身上下没有一处能让人指望他已吃到报应；恰恰相反，盼着这记公道落到他头上的诸位，只会越发盼得心里发痒：这位纨绔子弟的做派变得客气了，可他那种客气法，偏偏是讲平等的大众最难消受的一种。一句话，杜克老爷（M. le Duc）从京城的欢场回到旧日城堡，要在忠于城堡的忠顺庄稼人中间露一星期的脸；这班人古怪的习气和行头，也给他平添了一桩淡淡的乐子。
+
+乔治·安伯森·米纳弗（George Amberson Minafer）先生大学二年级那年圣诞时节放假回家，内里大概并没有发生多大变化，外表却分明变了样。他浑身上下没有一处能让人指望他已吃到报应；恰恰相反，盼着这记公道落到他头上的诸位，只会越发盼得心里发痒：这位纨绔子弟的做派变得客气了，可他那种客气法，偏偏是讲平等的大众最难消受的一种。一句话，公爵大人（M. le Duc）从京城的欢场回到旧日城堡，要在忠于城堡的忠顺庄稼人中间露一星期的脸；这班人古怪的习气和行头，也给他平添了一桩淡淡的乐子。
 
 为向他致敬的舞会已经发出请柬；这场佃户们的盛典，在他抵达后的第二天晚上，在安伯森公馆（the Amberson Mansion）的舞厅里举行。用亨利·富兰克林·福斯特太太（Mrs. Henry Franklin Foster）当年形容伊莎贝尔（Isabel）婚礼的话说，这是“一场十足安伯森派头的盛事”；只可惜那位智慧的福斯特太太，早已步了天下智者终须一走的后尘——从中部小城迈步出去，毫无疑问迈进了天堂。这一步迈得不可谓不远，倒也难不倒她。接她班的人有，接得下她衣钵的人却没有；城已经大得不肯承认自己的思想由一个人引领、文坛由一个人做主了；何况这班后继者里，有些压根没接到舞会请柬——如今城地面大得有了都会气派，思想领袖和文学权威们隐隐现身在偏远地带，安伯森家的人连那些地方都没听说过。不过，凡看得出是士绅的“老住户”都收到了请柬，他们那些会跳舞的后辈自然也在其列。
 
@@ -622,7 +635,8 @@ Isabel, standing between her father and her son, caused a vague amazement in the
 Youth cannot imagine romance apart from youth. That is why the roles of the heroes and heroines of plays are given by the managers to the most youthful actors they can find among the competent. Both middle-aged people and young people enjoy a play about young lovers; but only middle-aged people will tolerate a play about middle-aged lovers; young people will not come to see such a play, because, for them, middle-aged lovers are a joke—not a very funny one. Therefore, to bring both the middle-aged people and the young people into his house, the manager makes his romance as young as he can. Youth will indeed be served, and its profound instinct is to be not only scornfully amused but vaguely angered by middle-age romance. So, standing beside his mother, George was disturbed by a sudden impression, coming upon him out of nowhere, so far as he could detect, that her eyes were brilliant, that she was graceful and youthful—in a word, that she was romantically lovely.
 
 ===Chinese===
-乔治戴着白手套，扣眼上插着一朵栀子花，同母亲和少校（the Major）一起站在楼下那间红金两色的大客厅里，深藏在花木丛中“接见”来宾；三人这样并肩而立，俨然一幅如画的景象——三代人的好相貌绵延不绝。少校、他的女儿和他的外孙，一色的安伯森家模子：身材高挑，腰背挺直，眉目端正，黑眼睛，短鼻子，下巴生得漂亮；祖父脸上那副神气——仿佛居高临下，觉出几分好笑——同外孙一般无二。但两人之间毕竟有分别。外孙那张还没起皱纹的年轻面孔，除了这副屈尊俯就的神气，再拿不出别的；祖父的脸上却有别的文章可读。那是一张俊朗而练达的老年面孔，自知自己的分量，却长于服人而不流于倨傲，也不乏历尽风波的印记。少校短短的白发同外孙一样从中分开；通身上下，那副紧跟时尚的利落气派，也不输给漂亮的少年人乔治。
+
+乔治戴着白手套，扣眼上插着一朵栀子花，同母亲和少校（the Major）一起站在楼下那间红金两色的大客厅里，深藏在花木丛中“接见”来宾；三人这样并肩而立，俨然一幅如画的景象——三代人的好相貌绵延不绝。少校、他的女儿和他的外孙，一色的安伯森家模子：身材高挑，腰背挺直，眉目端正，黑眼睛，短鼻子，下巴生得漂亮；外祖父脸上那副神气——仿佛居高临下，觉出几分好笑——同外孙一般无二。但两人之间毕竟有分别。外孙那张还没起皱纹的年轻面孔，除了这副屈尊俯就的神气，再拿不出别的；外祖父的脸上却有别的文章可读。那是一张俊朗而练达的老年面孔，自知自己的分量，却长于服人而不流于倨傲，也不乏历尽风波的印记。少校短短的白发同外孙一样从中分开；通身上下，那副紧跟时尚的利落气派，也不输给漂亮的少年人乔治。
 
 伊莎贝尔站在父亲与儿子之间，却叫后者心里泛起一阵隐隐的诧异。她的年纪，差一点不到四十，在乔治想来，是同木星的卫星一样遥远的东西：他根本无法设想这样的年纪有朝一日会轮到自己；他时间观念的极限，就是五年。五年之前，他还是个不满十四岁的孩子；那五年是一道深渊。五年之后，他将近二十四岁，就要归入他认识的姑娘们嘴里的“上了年纪的男人”之列了。二十四岁的他，他还想象得出；再往前，想象力便踉跄不前，拒绝效劳。三十八岁和八十八岁，在他看来本质分别不大；母亲之于他，不是女人，完完全全只是母亲。在他的感知里，她不过是贴着他的一件附属物——他的母亲；他没法想象她以一个女人的身份去想什么、做什么——坠入情网啦，同朋友散步啦，读一本书啦——而不以他母亲的身份。那个女人，伊莎贝尔，对她的儿子来说形同陌路；陌路到仿佛他这辈子从未见过她、从未听过她的声音。而就在今晚，就在他同她并肩“接见”来宾的时候，他惊鸿一瞥，撞见了这位生客——平生头一回同她打了个照面，心里说不出的不安。
 
@@ -894,13 +908,14 @@ George gazed stonily at this manifestation, responding neither by word nor sign.
 She pressed her bouquet to her face again, and laughed into it, not displeased. She made no other comment, and for another period neither spoke. Meanwhile the music stopped; loud applause insisted upon its renewal; an encore was danced; there was an interlude of voices; and the changing of partners began.
 
 ===Chinese===
+
 “什么放肆？”摩根小姐问。
 
 “那只模样古怪的鸭子，冲我那么扬手。要不是他是莎伦家姐妹的舅舅，我跟他是谁都不认得。”
 
 “那倒不必认得，”她说。“他扬手又不是冲你：他那是跟我打招呼。”
 
-“哦，是跟我打招呼？”这番解释并没有消他的气。“看样子人人都冲着你！你到这儿的一个礼拜，敢情真是忙得不亦乐乎啊！”
+“哦，是冲你打招呼？”这番解释并没有消他的气。“看样子人人都冲着你！你到这儿的一个礼拜，敢情真是忙得不亦乐乎啊！”
 
 她又把花束贴到脸上，对着花束笑，倒不气恼。此外没有一句评语，又一程子两人都没作声。这当口，乐声停了；响亮的掌声非再来一遍不可；于是加跳了一曲；接着是一阵人语的穿插；然后便换起舞伴来。
 
@@ -1130,7 +1145,8 @@ Isabel was dancing with the queer-looking duck; and it was to be noted that the 
 "I think she is," he agreed gently.
 
 ===Chinese===
-乔治一言以蔽之地剖明了自己的抱负——要干一番高于法庭、商场和投票站的事业——此刻他的呼吸比平日深沉。他把脸从刚刚引为心腹的可爱伴侣那边转开，望出场中的舞客，神情里既有凛然之色，又有对眼前那班无缘游艇的米德兰镇人卑琐生涯的一腔鄙夷。
+
+乔治一言以蔽之地剖明了自己的抱负——要干一番高于法庭、商场和投票站的事业——此刻他的呼吸比平日深沉。他把脸从刚刚引为心腹的可爱伴侣那边转开，望出场中的舞客，神情里既有凛然之色，又有对眼前那班无缘游艇的米德兰镇人卑琐生涯的一腔鄙夷。然而，他在人群中看到了母亲；那副阴沉的高贵气派一时间松弛下来，眼里泛起一层更和悦的光。
 
 伊莎贝尔（Isabel）正同那位模样古怪的鸭子（the queer-looking duck）跳舞；值得注意的是，这位活泼绅士的舞步，比起方才同范妮·米纳弗小姐（Miss Fanny Minafer）共舞时，收敛了几分，灵巧与气派却分毫不减。他同伊莎贝尔谈笑的兴致，不减先前同范妮小姐那一场，只是笑声稀了些；伊莎贝尔听得热切，答得也热切：她双颊绯红，眼里漾着欢喜。她望见楼梯上的乔治（George）和美丽的露西（Lucy），朝两人点了点头。乔治含混地挥了挥手：先前在楼下搅得他心烦的那股莫名的不安与怨气，这会儿又短暂地回了一次头。
 
@@ -1400,13 +1416,14 @@ Amberson laughed. "He's a man with a pretty daughter, Georgie. Meseemed you've b
 "I guess the 'young' didn't know much about politeness in your day," George interrupted. "I understand that Mr. Eugene Morgan used to be a great friend of the family."
 
 ===Chinese===
+
 安伯森大笑。“他是一位有个漂亮女儿的先生，小乔治（Georgie）。依我看来，你这一晚上都在留心那一类事情——莫非我瞧错了？”
 
 “你别管！他是个什么样的人？”
 
 “那我们只好替他下一个考语了，小乔治。他是位老朋友；从前在这儿挂牌做律师——欠下的账兴许比接的案子还多，可他离城之前，账目全数还清了。依我看，你这问话纯粹是打的钱算盘：你是想先摸清他的真实身价，再同他女儿继续往下处。这我可奉告不了；不过我从她那身合体的衣裳上，看得出日子过得相当宽裕。可话又说回来，这年头谁说得准呢——如今是个一切牺牲都为年轻人而设的时代；再说你那可怜的母亲，靠父亲给她的零用钱，是怎么置办起你胸前那几颗货真价实的珍珠饰扣的，我可实在——”
 
-“哦，得了得了！”侄子说。“这位摩根我了解——”
+“哦，得了得了！”外甥说。“这位摩根我了解——”
 
 “尤金·摩根先生（Eugene Morgan），”舅舅提了一句。“讲礼貌起见，年轻人应当——”
 
@@ -1570,9 +1587,10 @@ Kinney laughed aloud. "Well, if she sees an angel when she looks at Georgie Mina
 "Perhaps she is," said Morgan. "But that's what she sees."
 
 ===Chinese===
+
 “那我就不明白，她怎么偏偏看不透这孩子的真面目。他自以为是尊带轮子的小锡神——说实在的，有些人单是一想到他，就浑身发软、直犯恶心！可伊莎贝尔·安伯森那样一个心气高傲、明慧过人的女人，竟当真端坐在那儿崇拜他！她同他说话，或是说起他来，那声音里就听得出来；她看他的时候，那眼睛里就看得分明。我的老天！她看他的时候，*究竟*看见了什么？”
 
-摩根脸上那副古怪的神气——一团和悦里藏着几分疑惧——这会儿又促狭地加深了，虽说其中其实并无半点疑惧可言；只要他一笑，那神情便从脸上消散净尽；他一笑，就出奇地动人、叫人信服。这会儿，隔了片刻，他朝着老朋友这个笑了笑。“她看见了我们没有看见的东西，”他说。
+摩根脸上那副古怪的神气——一团和悦里藏着几分疑惧——这会儿又促狭地加深了，虽说其中其实并无半点疑惧可言；只要他一笑，那神情便从脸上消散净尽；他一笑，就出奇地动人、叫人信服。这会儿，隔了片刻，他朝着老朋友这个问题笑了笑。“她看见了我们没有看见的东西，”他说。
 
 “她看见了什么？”
 
@@ -1948,11 +1966,12 @@ Lucy looked puzzled. “What makes you have so much feeling about it? Have I off
 She demonstrated the completeness of her amiability by laughing. “I’ll know something about the North Pole before long,” she said, “if we keep going much farther in this direction!”
 
 ===Chinese===
+
 “是这样，”乔治说。“是这么回事。这个嘛，比方说，那房子——呃，它当时是照着城里街面上的房子盖的。”他用过去时态说它，因为他们此刻已经把它远远甩在身后了——人类一种意味深长的古怪习惯。“它是那种打算盖在城里街道旁的房子。稍有眼光的人，跑到这乡下地方盖那么个房子，像什么话？”
 
 “可是爸爸说，它就是存心那么盖的。这个方向上还正在盖好多别的房子呢，爸爸说城市正朝这边长过来；再过一两年，那房子就正当正地在城里了。”
 
-“不管怎么说，那是个蹩脚房子，”乔治没好气地说。“盖房子的人我连认都不认得。听说如今每年都有好些下三烂涌进城里来，另外还有一些下三烂从来就住在这儿，捞了几个钱，便俨然以地主自居。悉尼叔叔（Uncle Sydney）昨天还说起这个：他说他跟几个朋友正筹组一个乡村俱乐部，已经有下三烂往里钻了——他压根儿没听说过的人！反正，我看再明白不过，你对建筑懂不了多少。”
+“不管怎么说，那是个蹩脚房子，”乔治没好气地说。“盖房子的人我连认都不认得。听说如今每年都有好些下三烂涌进城里来，另外还有一些下三烂从来就住在这儿，捞了几个钱，便俨然以地主自居。悉尼舅舅（Uncle Sydney）昨天还说起这个：他说他跟几个朋友正筹组一个乡村俱乐部，已经有下三烂往里钻了——他压根儿没听说过的人！反正，我看再明白不过，你对建筑懂不了多少。”
 
 她以一笑表明自己的好脾气到家了。“再照这个方向跑下去，”她说，“我很快对北极也要有几分见识了！”
 
@@ -1966,9 +1985,10 @@ Having turned about, he kept his horse to a walk, and at this gait the sleighbel
 Lucy looked at this distant thickening reflection. “When we get this far out we can see there must be quite a little smoke hanging over the town,” she said. “I suppose that’s because it’s growing. As it grows bigger it seems to get ashamed of itself, so it makes this cloud and hides in it. Papa says it used to be a bit nicer when he lived here: he always speaks of it differently—he always has a gentle look, a particular tone of voice, I’ve noticed. He must have been very fond of it. It must have been a lovely place: everybody must have been so jolly. From the way he talks, you’d think life here then was just one long midsummer serenade. He declares it was always sunshine, that the air wasn’t like the air anywhere else—that, as he remembers it, there always seemed to be gold-dust in the air. I doubt it! I think it doesn’t seem to be duller air to him now just on account of having a little soot in it sometimes, but probably because he was twenty years younger then. It seems to me the gold-dust he thinks was here is just his being young that he remembers. I think it was just youth. It is pretty pleasant to be young, isn’t it?” She laughed absently, then appeared to become wistful. “I wonder if we really do enjoy it as much as we’ll look back and think we did! I don’t suppose so. Anyhow, for my part I feel as if I must be missing something about it, somehow, because I don’t ever seem to be thinking about what’s happening at the present moment; I’m always looking forward to something—thinking about things that will happen when I’m older.”
 
 ===Chinese===
+
 听了这个，他懊悔起来。“好吧，咱们掉头，朝南跑一阵，等你身上重新暖和过来。我想咱们顶着风也跑得够久了。真的，我很抱歉！”
 
-他这一句“真的，我很抱歉”，说得温柔妥帖；她想，他说这话的时候，模样英俊得耀眼。毫无疑问，天上为一个悔改的罪人所起的欢喜，胜过为所有始终圣洁的圣徒所起的欢喜；而傲慢的人偶发的一阵温柔，其效力也远非温厚的人绵延不断的温柔可比。傲软化开来，能把人心都融化；露西侧过脸，向同伴阳光似的轻轻点了点头，权作嘉许。她眼波流转的灼亮把乔治照得眼花缭乱，他一时竟找不出话来。
+他这一句“真的，我很抱歉”，说得温柔妥帖；她想，他说这话的时候，模样英俊得耀眼。毫无疑问，天上为一个悔改的罪人所起的欢喜，胜过为所有始终圣洁的圣徒所起的欢喜；而傲慢的人偶发的一阵温柔，其效力也远非温厚的人绵延不断的温柔可比。傲慢软化开来，能把人心都融化；露西侧过脸，向同伴阳光似的轻轻点了点头，权作嘉许。她眼波流转的灼亮把乔治照得眼花缭乱，他一时竟找不出话来。
 
 掉头之后，他把马收成步子；这样的慢步之下，雪橇铃只是零零落落地叮当。快步马的身上和两胁不断升腾起灰白的水汽，雪橇铃在雾气里幽幽泛光，像小小的雾钟，成了这隆冬一片大寂静里仅有的声响。白色的道路在冷清的木栅栏之间伸展；栅栏那边冻硬的场院里，时而见一张弃置生锈的耙，铁座里积了半座冻硬的雪，时而见一辆报废的旧轻马车，车轮仿佛永远嵌死在深深车辙的坚冰里。鸡群啄刨着铁硬的泥土，一副抗议的神气；一匹无主的瘦小马驹猛然被经过的温和铃声惊得抬起头来，朝雪橇喷出大团大团的怒气白雾。雪已经停了，前方远处，卧在地面上一片灰云之中的，就是那座城。
 
@@ -2148,11 +2168,12 @@ Amberson joined him lustily, and sang on when Morgan stopped. The twilight sky c
 His nephew, behind, was gloomy. He had overheard his mother’s conversation with the inventor: it seemed curious to him that this Morgan, of whom he had never heard until last night, should be using the name “Isabel” so easily; and George felt that it was not just the thing for his mother to call Morgan “Eugene;” the resentment of the previous night came upon George again. Meanwhile, his mother and Morgan continued their talk; but he could no longer hear what they said; the noise of the car and his uncle’s songful mood prevented. He marked how animated Isabel seemed; it was not strange to see his mother so gay, but it was strange that a man not of the family should be the cause of her gaiety. And George sat frowning.
 
 ===Chinese===
+
 “事故？”摩根在轰鸣里扯着嗓子喊。“不！它呼吸了，它动了；沿着龙骨，它仿佛感到一阵生命的震颤！”说罢便唱起《星条旗》来。
 
 安伯森起劲地跟着唱；摩根停了，他还唱个不住。暮空放晴，露出一轮早已升起的圆月；这位酷爱音乐的国会议员，便用《多瑙河》的全篇歌词和曲调，向这位皎皎的贵客致意。
 
-坐在后排的侄子，满腹阴郁。他偷听到了母亲同那位发明家的谈话：这个摩根，昨晚以前他听都没听说过，竟然就这么随随便便地叫起了“伊莎贝尔”；小乔治觉得，母亲开口摩根、闭口“尤金”，也不成个体统；前一夜的怨气，重又涌上小乔治心头。这当口，母亲和摩根还在谈着，可他已经听不见他们说什么了——车辆的轰响和舅舅的歌兴，一齐作梗。他留意到伊莎贝尔的神情多么鲜活；母亲这样欢天喜地，原不足怪；可怪就怪在，一个外人，一个非亲非故的男人，竟是她欢畅的来由。于是小乔治皱着眉头坐在那里。
+坐在后排的外甥，满腹阴郁。他偷听到了母亲同那位发明家的谈话：这个摩根，昨晚以前他听都没听说过，竟然就这么随随便便地叫起了“伊莎贝尔”；小乔治觉得，母亲开口摩根、闭口“尤金”，也不成个体统；前一夜的怨气，重又涌上小乔治心头。这当口，母亲和摩根还在谈着，可他已经听不见他们说什么了——车辆的轰响和舅舅的歌兴，一齐作梗。他留意到伊莎贝尔的神情多么鲜活；母亲这样欢天喜地，原不足怪；可怪就怪在，一个外人，一个非亲非故的男人，竟是她欢畅的来由。于是小乔治皱着眉头坐在那里。
 
 ===Original===
 Fanny Minafer had begun to talk to Lucy. “Your father wanted to prove that his horseless carriage would run, even in the snow,” she said. “It really does, too.”
@@ -2526,7 +2547,8 @@ Georgie had carried out his rehearsed projects with precision, he had given Miss
 An unbearable soreness accumulated in his chest: his dislike of the girl and her conduct increased until he thought of leaving this sickening Assembly and going home to bed. *That* would show her! But just then he heard her laughing, and decided that it wouldn't show her. So he remained.
 
 ===Chinese===
-乔治·安伯森阁下（Honourable George Amberson）是位国会议员，兼做科蒂永舞（cotillion）的领舞——安伯森家的人当议员，当的自然就是这么一种议员。今晚他跳得漫不经心，手上却灵巧得万无一失，还不时幽默地瞟一眼旁观的人们——那些都是与他同辈的人。他们坐在厅堂一头的热带树丛里；科蒂永舞一开场，他们便退到了那里，把整场舞拱手让给二十来岁和十七八岁的年轻人。同那对雍容的夫妇——悉尼和阿米莉亚·安伯森（Sydney and Amelia Amberson）——聚坐在此处的，还有伊莎贝尔（Isabel）和范妮（Fanny）；而尤金·摩根（Eugene Morgan）呢，仿佛把一份和善的殷勤不偏不倚地平分给了这三位妯娌。范妮热切地盯着他的脸，他说什么她都笑；阿米莉亚温和地微笑，与其说出于兴致，不如说出于礼貌；伊莎贝尔呢，一面望着场中的舞客，手里一柄蓝色鸵鸟羽的大扇子按着节拍摇动，一面若有所思地听着尤金说话，那双明亮的眼睛却自始至终停在小乔治身上。
+
+乔治·安伯森阁下（Honourable George Amberson）是位国会议员，兼做科蒂永舞（cotillion）的领舞——安伯森家的人当议员，当的自然就是这么一种议员。今晚他跳得漫不经心，手上却灵巧得万无一失，还不时幽默地瞟一眼旁观的人们——那些都是与他同辈的人。他们坐在厅堂一头的热带树丛里；科蒂永舞一开场，他们便退到了那里，把整场舞拱手让给二十来岁和十七八岁的年轻人。同那对雍容的夫妇——悉尼和阿米莉亚·安伯森（Sydney and Amelia Amberson）——聚坐在此处的，还有伊莎贝尔（Isabel）和范妮（Fanny）；而尤金·摩根（Eugene Morgan）呢，仿佛把一份和善的殷勤不偏不倚地平分给了这三位姑嫂。范妮热切地盯着他的脸，他说什么她都笑；阿米莉亚温和地微笑，与其说出于兴致，不如说出于礼貌；伊莎贝尔呢，一面望着场中的舞客，手里一柄蓝色鸵鸟羽的大扇子按着节拍摇动，一面若有所思地听着尤金说话，那双明亮的眼睛却自始至终停在小乔治身上。
 
 小乔治一丝不苟地执行了演练好的方略：赴晚宴前对着妆镜琢磨了老半天的那个点头，被他送给了摩根小姐，火候拿捏得恰到好处。这点头仿佛在说：“哦，不错，我好像还真记起来有这么个古怪的小外人！”此后，对她的知觉便统统蒸发干净了：那个古怪的小外人，不配有进一步存在的价值——犯不上为她费神。然而，她闪进他眼角余光的次数还是太多了。他觉察到她跳舞时端凝娴静，觉察到她那可恶的卖弄风情的老习气：从不上眼看舞伴，只把目光藏在一副垂下的睫毛底下；两支舞之间的空当，他更是对她敏感到过分——尽管这种时候，就算他肯朝她那个方向放胆直视，也望不见她：她隐没在一片年轻男人的燕尾服的密林里。那片黑色密林随她挪动，她的方位可恨地一清二楚，哪怕他没有听见她的笑声从密林里传出来。恼人的是，她的嗓音虽从不喧哗，却紧追着他不放。四周旁人的声音再喧腾，他也好像总管不住自己，时时认出她的那一个。那嗓音里带一点儿颤，不似哀婉——倒近乎滑稽多过哀婉——正是这股子劲儿把他恼得几乎动怒，因为它实在太难躲开。她看起来过得“快活极了”！
 
@@ -2574,7 +2596,8 @@ The figure proceeded to its conclusion, and George was given other sleighbells, 
 "But you ought—" She stopped and laughed, waving her fan to direct his attention behind him. "Look! Over your shoulder!"
 
 ===Chinese===
-那一舞段继续进行，直到收场；小乔治又得了几只雪橇铃，这一回他倒满不在乎地答应别在翻领上了。可下一舞段一起头，他便摆出一副百无聊赖的模样，踱到长辈们坐的热带树丛，挨着悉尼叔叔（Uncle Sydney）坐下。他的母亲隔着范妮小姐俯过身来，拔高嗓门压过乐声，同他说话。
+
+那一舞段继续进行，直到收场；小乔治又得了几只雪橇铃，这一回他倒满不在乎地答应别在翻领上了。可下一舞段一起头，他便摆出一副百无聊赖的模样，踱到长辈们坐的热带树丛，挨着悉尼舅舅（Uncle Sydney）坐下。他的母亲隔着范妮小姐俯过身来，拔高嗓门压过乐声，同他说话。
 
 “小乔治，你坐在这儿谁也瞧不见你。没人会给你彩头的。你该坐在能上场跳舞的地方。”
 
@@ -2594,13 +2617,14 @@ George was startled. "Well—" he said.
 "No," he said, rising. "It would be better to dance." His tone was solemn, and solemnly he departed with her from the grove. Solemnly he danced with her.
 
 ===Chinese===
+
 他一转身，正撞见露西·摩根（Lucy Morgan）小姐递过来一只紫色玩具气球。
 
 “我找着你了！”她笑道。
 
 小乔治吃了一惊。“这个——”他说。
 
-“还是说，你宁可'坐着不跳'？”见他没动弹，露西赶忙问。“你不跳的话，我也不想跳了——”
+“还是说，你宁可‘坐着不跳’？”见他没动弹，露西赶忙问。“你不跳的话，我也不想跳了——”
 
 “不，”他说着站起身。“还是跳舞的好。”他语气郑重，也郑重其事地随她走出了树丛。郑重其事地同她跳起舞来。
 
@@ -2668,6 +2692,7 @@ He followed her.
 He put his arm about her almost tremulously, and they began to waltz. It was a happy dance for both of them.
 
 ===Chinese===
+
 “来呀！”她喊道。“咱们跳舞！”
 
 他跟了上去。
@@ -2677,8 +2702,6 @@ He put his arm about her almost tremulously, and they began to waltz. It was a h
 “不，不！”她笑道。“咱们跳舞！”
 
 他几乎有些颤抖地伸出胳膊搂住她，两人跳起了华尔兹。这一支，对两个人都是快活的舞。
-
----
 
 ===Original===
 Christmas day is the children's, but the holidays are youth's dancing-time. The holidays belong to the early twenties and the teens, home from school and college. These years possess the holidays for a little while, then possess them only in smiling, wistful memories of holly and twinkling lights and dance-music, and charming faces all aglow. It is the liveliest time in life, the happiest of the irresponsible times in life. Mothers echo its happiness—nothing is like a mother who has a son home from college, except another mother with a son home from college. Bloom does actually come upon these mothers; it is a visible thing; and they run like girls, walk like athletes, laugh like sycophants. Yet they give up their sons to the daughters of other mothers, and find it proud rapture enough to be allowed to sit and watch.
@@ -2720,9 +2743,10 @@ Miss Fanny echoed her sister-in-law's laugh, but it was a rueful echo, and not s
 But here Eugene came for her to dance, and she left the sentence uncompleted. Holiday dances can be happy for youth renewed as well as for youth in bud—and yet it was not with the air of a rival that Miss Fanny watched her brother's wife dancing with the widower. Miss Fanny's eyes narrowed a little, but only as if her mind engaged in a hopeful calculation. She looked pleased.
 
 ===Chinese===
+
 “哦，小乔治的事，我不跟你争！”范妮小姐说。“况且我也够喜欢他的。他*的确*能讨人喜欢，*模样*又实在俊得出众，只要——”
 
-“'只要'那一茬就免了吧，亲爱的，”伊莎贝尔和和气气地提议。“咱们谈谈你提议我该办的那顿饭——”
+“‘只要’那一茬就免了吧，亲爱的，”伊莎贝尔和和气气地提议。“咱们谈谈你提议我该办的那顿饭——”
 
 “我？”范妮小姐赶忙截住话头。“难道那顿饭不是你自己要请的？”
 
@@ -2788,11 +2812,12 @@ George read one sentence in this letter several times. Then he dropped the missi
 > I will be glad my friend *will* be waiting for me. I am not capable of friendship except for the very few, and, looking back over my life, I remember there were times when I doubted if I could feel a great friendship for anybody—especially girls. I do not take a great interest in many people, as you know, for I find most of them shallow. Here in the old place I do not believe in being hail-fellow-well-met with every Tom, Dick, and Harry just because he happens to be a classmate, any more than I do at home, where I have always been careful who I was seen with, largely on account of the family, but also because my disposition ever since my boyhood has been to encourage real intimacy from but the few.
 
 ===Chinese===
+
 信里有一句话，乔治翻来覆去读了好几遍。随后，他把这封信丢进废纸篓，同那张剪报作伴，又踱达着下了宿舍的走廊，去借一部《第十二夜》。书到手之后，他回到书桌前，把那出戏重温了一遍——却丝毫没有获得启迪，仍旧捉摸不透露西那句怪话。不过，他发现自己有一股提笔作书的冲动，于是不多时便写成了一封信——并不是回给他姑妈的。
 
 > 亲爱的露西：
 
-> 这么快又接到我的信，你无疑要吃惊的；何况回到这老地方以后，你的一封来信，我如今已是第二回作复了。我听说你在戏院里对我说长道短，说有位演员的举止做派比我还民主，这话我可弄不明白。我的人生哲学你是知道的，因为咱们头一回一道驱车出游，我就向你阐释过；当时我告诉过你，我心里感触到的种种，我不肯逢人便谈，像同你谈我的人生哲学那样。我相信，凡有力能的人都应当有一套真实的人生哲学，而我的哲学，很久很久以前便已成形。
+> 这么快又接到我的信，你无疑要吃惊的；何况回到这老地方以后，你的一封来信，我如今已是第二回作复了。我听说你在戏院里对我说长道短，说有位演员的举止做派比我还民主，这话我可弄不明白。我的人生哲学你是知道的，因为咱们头一回一道驱车出游，我就向你阐释过；当时我告诉过你，我心里感触到的种种，我不肯逢人便谈，像同你谈我的人生哲学那样。我相信，凡有能力的人都应当有一套真实的人生哲学，而我的哲学，很久很久以前便已成形。
 
 > 好了，此刻我坐在这里，抽着我那忠实的石楠木烟斗，沉醉在我那*板烟*（tabac）的芬芳里，从多格玻璃窗里眺望校园；如今我的心境，同远在一年级那阵子大不相同了。如今我看清了，那时候自己在多少方面还满身孩子气。我相信，要说有什么改变了我的话，最要紧的便是那次回家、遇见了你。于是我便守着忠实的石楠木烟斗坐在这里，仿佛把旧梦重新做了一遍——梦见我们一道跳过的那些华尔兹，梦见我们分别前的那最后一夜：你告诉我那个好消息，说你要住到那边去了，来年夏天我回家，*我的朋友将等着我。*
 
@@ -2810,7 +2835,8 @@ George read one sentence in this letter several times. Then he dropped the missi
 > G. A. M.
 
 ===Chinese===
-> 你如今在读什么书？《亨利·艾斯蒙德》（Henry Esmond）和《弗吉尼亚人》（The Virginians）我都读完了。我喜欢萨克雷（Thackeray），因为他不沾低级趣味，而且他笔下写的多半是正派人。我的文学理论是：作者不该沉溺于低级趣味——要写那种你请进自己家门也无妨的人物。这一点我同悉尼叔叔看法一致，因为我听他说过：一本书、一出戏，写的若是他自家饭桌上不愿会见的人物，他就不乐意读、不乐意看。我相信我们为人处世应当遵循一定的标准与理想，这一点，从我向你讲过我的人生哲学，你是知道的。
+
+> 你如今在读什么书？《亨利·艾斯蒙德》（Henry Esmond）和《弗吉尼亚人》（The Virginians）我都读完了。我喜欢萨克雷（Thackeray），因为他不沾低级趣味，而且他笔下写的多半是正派人。我的文学理论是：作者不该沉溺于低级趣味——要写那种你请进自己家门也无妨的人物。这一点我同悉尼舅舅看法一致，因为我听他说过：一本书、一出戏，写的若是他自家饭桌上不愿会见的人物，他就不乐意读、不乐意看。我相信我们为人处世应当遵循一定的标准与理想，这一点，从我向你讲过我的人生哲学，你是知道的。
 
 > 好了，信不是深谈的场合，这个题目我就不展开了。从我母亲的几封信和范妮姑妈的一封信里，我得知自我离开之后，你同我们家里人往来颇多。我希望，有时候你也会想起那位不在场的成员。我在纽约为你的相片配了一只银相框，就摆在我的书桌上。这是我平生头一遭、也是唯一一次不怕麻烦为一位姑娘的相片配框；不过，正如我坦率向你讲过的，别的姑娘的相片我原本也存过不少，可那些统统只是过眼云烟；往年的我常常怀疑，自己是否有能力对女性怀有多深的友谊——我一向觉得女性大多浅薄，直到我们这份友谊开始。每当我看着你的相片，我便对自己说：“终于，终于有一个人，不会是浅薄的了。”
 
@@ -2998,9 +3024,10 @@ Isabel did blush, but she laughed. "Who wouldn't blush!" she cried, and her sist
 "The important thing," said Fanny jovially, "is that Wilbur did get her, and not only got her, but kept her!"
 
 ===Chinese===
+
 少校星期天晚宴上向来要喝三杯香槟，这会儿第三杯正喝到底。“依*你*说呢，伊莎贝尔？我的老天！”他擂着桌子嚷道，“她脸红啦！”
 
-伊莎贝尔果真红了脸，却笑了。“换了谁不脸红呢！”她喊道，她的妯娌赶忙过来给她解围。
+伊莎贝尔果真红了脸，却笑了。“换了谁不脸红呢！”她喊道，她的小姑子赶忙过来给她解围。
 
 “顶要紧的是，”范妮乐呵呵地说，“威尔伯到底娶到了她，而且不单娶到了，还一直把她留在身边呢！”
 
@@ -3036,9 +3063,10 @@ George was not one of those who joined in this applause. He considered his grand
 "You'd make an amiable stepmother-in-law!" he called after her. "I'll be careful about proposing to Lucy!"
 
 ===Chinese===
-“你给我收起对你亲戚们的那些数落，”有一天她火冒三丈地喝道，“倒想一想你自己的行径吧！你说人家会'嚼舌头'，嚼我——嚼我不过对一位老朋友和气些！他们爱怎么嚼，与我有何相干？我看这家里若有人被议论，被议论的也是那个放肆的小毛孩子：什么都不放在眼里，连照应照应自己的事都不会！”
 
-“'小毛孩子'，范妮姑妈！”乔治放声大笑，“好文雅！还有那声'*小*毛孩子'——我都长过五英尺十一英寸啦！”
+“你给我收起对你亲戚们的那些数落，”有一天她火冒三丈地喝道，“倒想一想你自己的行径吧！你说人家会‘嚼舌头’，嚼我——嚼我不过对一位老朋友和气些！他们爱怎么嚼，与我有何相干？我看这家里若有人被议论，被议论的也是那个放肆的小毛孩子：什么都不放在眼里，连照应照应自己的事都不会！”
+
+“‘小毛孩子’，范妮姑妈！”乔治放声大笑，“好文雅！还有那声‘*小*毛孩子’——我都长过五英尺十一英寸啦！”
 
 “话我就这么说了！”她边走边呛道，“真不明白露西怎么受得了你！”
 
@@ -3072,7 +3100,8 @@ George was puzzled. "What do you mean: time being like the sky and smoke?"
 "and then, in such a little while, it's not there at all; nothing is left but the sky, and the sky keeps on being just the same forever."
 
 ===Chinese===
-“是不怎么像，”她说，“而且我猜，打心眼里说，我自己觉着还跟你一样年轻；可用不了几年，我就不得不开始*显*老了。这一天是真的会来的！”她叹了口气，仍在微笑。“我总觉得，这个夏天对你准是个快活的夏天——一个地道的'玫瑰与美酒之夏'——只是兴许少了酒。'采撷玫瑰须趁早'——还是采撷樱草来着？光阴当真飞逝，或者，倒不如说更像天——和烟——”
+
+“是不怎么像，”她说，“而且我猜，打心眼里说，我自己觉着还跟你一样年轻；可用不了几年，我就不得不开始*显*老了。这一天是真的会来的！”她叹了口气，仍在微笑。“我总觉得，这个夏天对你准是个快活的夏天——一个地道的‘玫瑰与美酒之夏’——只是兴许少了酒。‘采撷玫瑰须趁早’——还是采撷樱草来着？光阴当真飞逝，或者，倒不如说更像天——和烟——”
 
 小乔治给弄糊涂了。“你说时间像天和烟，这是什么意思？”
 
@@ -3126,13 +3155,14 @@ She cheered up, and smiled again, but shook her head. "I never can bear to see y
 "No," Isabel smiled. "The 'automobile concern' is all Eugene's, and it's so small I understand it's taken hardly anything. No; your father has always prided himself on making only the most absolutely safe investments, but two or three years ago he and your Uncle George both put a great deal—pretty much everything they could get together, I think—into the stock of rolling-mills some friends of theirs owned, and I'm afraid the mills haven't been doing well."
 
 ===Chinese===
+
 “胡说八道！”乔治大笑，“他一整个夏天都是那副样子。依我看，跟他这一辈子的模样比，并没有多大两样。他到底有什么毛病？”
 
 “他的生意，他向来不很多跟我谈，不过我想，他一直在为去年做下的几笔投资发愁。我担心这份愁苦伤了他的身子。”
 
 “什么投资？”乔治追问，“他总没有掺和摩根先生的汽车生意吧？”
 
-“没有，”伊莎贝尔笑道，“'汽车生意'是尤金一个人的，而且小得很，据我知道，几乎没占用什么本钱。不是的；你父亲向来以只做万无一失的投资自许，可两三年前，他跟你的乔治舅舅（Uncle George）都往里投了一大笔钱——我想，差不多把凑得出的家当全填了进去——买的是几位朋友开办的轧钢厂的股票，我怕那些厂子近来不大景气。”
+“没有，”伊莎贝尔笑道，“‘汽车生意’是尤金一个人的，而且小得很，据我知道，几乎没占用什么本钱。不是的；你父亲向来以只做万无一失的投资自许，可两三年前，他跟你的乔治舅舅（Uncle George）都往里投了一大笔钱——我想，差不多把凑得出的家当全填了进去——买的是几位朋友开办的轧钢厂的股票，我怕那些厂子近来不大景气。”
 
 ===Original===
 "What of that? Father needn't worry. You and I could take care of him the rest of his life on what grandfather—"
@@ -3234,11 +3264,12 @@ Isabel’s uneasiness about her husband’s health—sometimes reflected in her 
 At this his mother laughed, not astonished. “It was only my feeble joke about ‘tomorrow,’ Georgie! I was pretty sure you couldn’t wait that long. Did Lucy write you about the factory?”
 
 ===Chinese===
+
 “是吗？”伊莎贝尔诧异地问。“反正他们的房子招人喜欢。在安伯森大道尽头再往外老远的地方；离一年上下以前有人在那一带盖起的那座灰绿色屋顶的大白房子很近。那一头正有数不清的房子往上起；如今电车线已经通到隔壁那条街，离他们不出一个街区，电车公司的人还在再往外铺三英里多的轨道。想必你明天会驾车出城去看露西吧。”
 
 “我想——”乔治迟疑了一下。“我想也许今天晚饭以后就去。”
 
-听了这话，他母亲笑了，并不惊讶。“『明天』云云，不过是我不高明的玩笑罢了，小乔治（Georgie）！我早拿得准，你等不到那么久。露西写信同你提过工厂没有？”
+听了这话，他母亲笑了，并不惊讶。“‘明天’云云，不过是我不高明的玩笑罢了，小乔治（Georgie）！我早拿得准，你等不到那么久。露西写信同你提过工厂没有？”
 
 ===Original===
 “No. What factory?”
@@ -3248,11 +3279,12 @@ At this his mother laughed, not astonished. “It was only my feeble joke about 
 “What do his old sewing-machines look like? Like that first one he had when they came here?”
 
 ===Chinese===
+
 “没有。什么工厂？”
 
 “汽车厂的厂房。开头恐怕相当艰难，尤金·摩根（Eugene Morgan）有几回试验也砸了，可今年春天他们造成了八辆汽车，全部售出，还有十二辆也快造好了，而且早就卖定了！尤金乐得跟什么似的！”
 
-“他那老『缝纫机』如今都什么模样？还像他们头一回来这儿时他开的那辆？”
+“他那老‘缝纫机’如今都什么模样？还像他们头一回来这儿时他开的那辆？”
 
 ===Original===
 “No, indeed! These have rubber tires blown up with air—pneumatic! And they aren’t so high; they’re very easy to get into, and the engine’s in front—Eugene thinks that’s a great improvement. They’re very interesting to look at; behind the driver’s seat there’s a sort of box where four people can sit, with a step and a little door in the rear, and—”
@@ -3344,7 +3376,8 @@ Undeniably, this bit of mischief was entirely successful, for there was a clatte
 Miss Fanny looked up innocently. “About the report of Lucy Morgan’s engagement to Fred Kinney.”
 
 ===Chinese===
-范妮垂下眼皮，火星掩住了，下唇却一动，透出几分组不成笑的笑意，她答道：“近来闲话不多，只有一条，说露西·摩根和弗雷德·金尼（Fred Kinney）订了婚——这话到这会儿早成旧闻了。”
+
+范妮垂下眼皮，火星掩住了，下唇却一动，透出几分忍俊不禁的笑意，她答道：“近来闲话不多，只有一条，说露西·摩根和弗雷德·金尼（Fred Kinney）订了婚——这话到这会儿早成旧闻了。”
 
 无可否认，这一记促狭大获全胜，只听当啷一声，刀叉磕上了乔治的盘子。“什么——你说、你说的是什么话？”他倒抽一口气。
 
@@ -3378,11 +3411,12 @@ George turned pale.
 “When? When did you hear it!”
 
 ===Chinese===
+
 “换了我就不会叫它倒了胃口，”他父亲干巴巴地插了一句。“世界上的姑娘有的是！”
 
 乔治脸色刷地白了。
 
-“把饭吃完，小乔治，”姑妈甜甜地说。“吃了对你有好处。我没说我这传闻当真，我只说我听人说起过。”
+“把饭吃完，小乔治，”姑妈甜甜地说。“吃了对你有好处。我没说我知道这传闻当真，我只说我听人说起过。”
 
 “什么时候？你什么时候听说的！”
 
@@ -3396,11 +3430,12 @@ George breathed tumultuously. “I don’t care anything about ‘ages’! What�
 “What do you want?” his father asked crossly. “Why don’t you say it? Don’t make such a fuss.”
 
 ===Chinese===
+
 “嗐，好几个月以前啦！”范妮再要把笑推迟下去，是万万办不到了。
 
 “范妮，你这个人真狠心，”伊莎贝尔温声说。“你*实在*狠心。别理她，乔治。弗雷德·金尼不过是他叔叔五金行里的一个小店员：他多少年也娶不上亲——就算有人肯要他！”
 
-乔治呼吸乱作一团。“『多少年』我才不管！这跟事情有什么相干？”他说，思路像是有些接不上气。“『多少年』两个字什么意思也没有！我只想知道——我想知道——我想——”他停住了。
+乔治呼吸乱作一团。“‘多少年’我才不管！这跟事情有什么相干？”他说，思路像是有些接不上气。“‘多少年’两个字什么意思也没有！我只想知道——我想知道——我想——”他停住了。
 
 “你想要怎么样？”他父亲没好气地问。“有话为什么不直说？别这么大惊小怪。”
 
@@ -3476,11 +3511,12 @@ Eugene’s perplexity was little decreased, and a tinkle of the doorbell afforde
 “What do you mean: ‘What’s wrong’?”
 
 ===Chinese===
+
 尤金的疑团没消掉多少，门铃丁零一响，他分明松了口气。“是我的工头，”他看着表说。“我领他到院子里去谈。这屋子可不是工头待的地方。”说着便走了出去，把“起居室”留给露西和乔治。那是一间雅致的屋子，白色的护壁板，蓝色的窗帘——的确不是工头待的地方，诚如尤金所言。屋里有一架三角钢琴；露西后背靠着琴身站着，目不转睛地望着乔治，手指却在身后漫不经心地拨出一两个和弦。她的衣裳也正配这间屋子，同样是蓝白两色；她双颊上那两团高涨的红晕，同满屋的和谐非但毫不相妨——乔治懊丧地看出，她比从前更漂亮了；而他自然也就无从领受那份宽慰——倘使他猜得到，露西那一头，也正觉得他比从前更俊俏，他原可以宽慰些的。因为，乔治的骄傲尽管气派罕有，其中却不包括对容貌的虚荣；他从来不曾想过自己长什么样。
 
 “你怎么了，乔治？”她轻声问。
 
-“你说『怎么了』，这是什么意思？”
+“你说‘怎么了’，这是什么意思？”
 
 ===Original===
 “You’re awfully upset about something. Didn’t you get though your examination all right?”
@@ -3492,13 +3528,14 @@ Eugene’s perplexity was little decreased, and a tinkle of the doorbell afforde
 “ ‘Confused’! I said I didn’t care to smoke. What in the world is confused about that?”
 
 ===Chinese===
+
 “你准是为什么事心烦意乱。考试不是都顺顺当当过来了吗？”
 
-“我当然过来了。你凭什么觉得我『怎么了』？”
+“我当然过来了。你凭什么觉得我‘怎么了’？”
 
 “你的气色是真苍白，爸爸也这么说；而且我觉得你说话的腔调听着——嗯，有点语无伦次。”
 
-“『语无伦次』！我说了我不想抽烟。这算哪门子语无伦次？”
+“‘语无伦次’！我说了我不想抽烟。这算哪门子语无伦次？”
 
 ===Original===
 “Nothing. But—”
@@ -3564,13 +3601,14 @@ Lucy shook her head despairingly. “You are the queerest person! You say you’
 “ ‘Excited’!” he stormed. “Do you dare to stand there and call me ‘excited’? I tell you, I never have been more calm or calmer in my life! I don’t know that a person needs to be called ‘excited’ because he demands explanations that are his simple due!”
 
 ===Chinese===
+
 “什么解释？”
 
 “他是不是叫人当玩意儿耍了！”乔治几乎嚷起来。“我*就*想知道这个！”
 
 露西无可奈何地摇头。“你可真是天下头一号怪人！你说你如今是男人了，说起话来却比孩子还孩子。你*到底*为什么这么激动？”
 
-“『激动』！”他勃然大怒。“你敢站在那儿说我『激动』？我告诉你，我平生从没有比这更冷静的时候，再冷静也没有了！一个人讨还本就归他的解释，难道就该落个『激动』的名声吗？”
+“‘激动’！”他勃然大怒。“你敢站在那儿说我‘激动’？我告诉你，我平生从没有比这更冷静的时候，再冷静也没有了！一个人讨还本就归他的解释，难道就该落个‘激动’的名声吗？”
 
 ===Original===
 “What in the world do you want me to explain?”
@@ -3694,9 +3732,10 @@ At that he caught one of her hands, and she turned to him: there were tears in h
 But George had become altogether jubilant, and he laughed triumphantly. “Good gracious, *that* isn’t solemn!”
 
 ===Chinese===
+
 “不，不！”她说着推开他，抽回了手。“乔治，咱们别谈庄严的事。”
 
-“『庄严的事』！比如什么？”
+“‘庄严的事’！比如什么？”
 
 “比如——订婚。”
 
@@ -3712,13 +3751,14 @@ But George had become altogether jubilant, and he laughed triumphantly. “Good 
 “I will if you’ll call me ‘dear’ again.”
 
 ===Chinese===
+
 “就庄严！”她抹着眼睛说。“对咱们俩，它庄严得过了头。”
 
 “不，一点儿也不！我——”
 
 “咱们坐下来，说点明白话吧，亲爱的，”她说。“你坐那边——”
 
-“你肯再叫我一声『亲爱的』，我就坐。”
+“你肯再叫我一声‘亲爱的’，我就坐。”
 
 ===Original===
 “No,” she said. “I’ll only call you that once again this summer—the night before you go away.”
@@ -3730,13 +3770,14 @@ But George had become altogether jubilant, and he laughed triumphantly. “Good 
 “I won’t promise that,” said the happy George. “I’ll only promise not to speak of it till the next time you call me ‘dear’; and you’ve promised to call me that the night before I leave for my senior year.”
 
 ===Chinese===
+
 “不行，”她说。“今年夏天我只再叫你一回——你动身的前一晚。”
 
 “那也只好将就，”他笑道，“只要我知道咱们订了婚就行。”
 
 “可咱们没有！”她抗声说。“你要不答应再不提这件事，直到——直到我让你提为止，咱们就永远不会订婚！”
 
-“这个我不答应，”喜气洋洋的乔治说。“我只答应，到你下回叫我『亲爱的』之前不提它；而你已经答应过，我动身去念四年级的前一晚叫我一回。”
+“这个我不答应，”喜气洋洋的乔治说。“我只答应，到你下回叫我‘亲爱的’之前不提它；而你已经答应过，我动身去念四年级的前一晚叫我一回。”
 
 ===Original===
 “Oh, but I didn’t!” she said earnestly, then hesitated. “Did I?”
@@ -3872,9 +3913,10 @@ Isabel looked serious; however, it was her husband who suggested gloomily, "I su
 "Of course that's understood, Georgie. Father explained his will to us long ago; a third to them, and a third to brother George, and a third to us."
 
 ===Chinese===
-“这对我们大家都不大愉快，乔吉，”伊莎贝尔开口道，“是这样的，你悉尼叔叔想谋一个外交职位，他觉得乔治哥哥在国会做事，准能安排妥当。乔治果然替他谋到一处南美公使的职位，可悉尼要的是驻欧洲大使，于是大为光火，怪可怜的乔治竟以为他肯屈就，还认定乔治没有替他出全力。乔治自然是尽了力的，何况他如今已经退出国会，也不再竞选了——悉尼那番大外交职位的如意算盘，就此彻底落空。这不，悉尼和你阿米莉亚姑妈失望透顶，说这地方他们盘算了多年，实在住不得了——‘照绅士的标准，’悉尼说——城又大又脏，越来越不成样子。他们卖了房子，决定索性移居国外；佛罗伦萨近郊有一座别墅，他们念叨了多年，一直想买了下来。他们要父亲现在就把遗产里他们那一份交割给他们，不必等他日后立遗嘱留给他们。”
+
+“这对我们大家都不大愉快，小乔治，”伊莎贝尔开口道，“是这样的，你悉尼舅舅想谋一个外交职位，他觉得乔治哥哥在国会做事，准能安排妥当。乔治果然替他谋到一处南美公使的职位，可悉尼要的是驻欧洲大使，于是大为光火，怪可怜的乔治竟以为他肯屈就，还认定乔治没有替他出全力。乔治自然是尽了力的，何况他如今已经退出国会，也不再竞选了——悉尼那番大外交职位的如意算盘，就此彻底落空。这不，悉尼和你阿米莉亚舅妈失望透顶，说这地方他们盘算了多年，实在住不得了——‘照绅士的标准，’悉尼说——城又大又脏，越来越不成样子。他们卖了房子，决定索性移居国外；佛罗伦萨近郊有一座别墅，他们念叨了多年，一直想买了下来。他们要父亲现在就把遗产里他们那一份交割给他们，不必等他日后立遗嘱留给他们。”
 “唔，我看这也算公道，”乔治说，“只要他本来就在遗嘱里打算给他们一定的份额。”
-“那是一定之规，乔吉。父亲老早把遗嘱跟我们交代过：三分之一给他们，三分之一给乔治哥哥，三分之一给我们。”
+“那是一定之规，小乔治。父亲老早把遗嘱跟我们交代过：三分之一给他们，三分之一给乔治哥哥，三分之一给我们。”
 
 ===Original===
 Her son made a simple calculation in his mind. Uncle George was a bachelor, and probably would never marry; Sydney and Amelia were childless. The Major's only grandchild appeared to remain the eventual heir of the entire property, no matter if the Major did turn over to Sydney a third of it now. And George had a fragmentary vision of himself, in mourning, arriving to take possession of a historic Florentine villa—he saw himself walking up a cypress-bordered path, with ancient carven stone balustrades in the distance, and servants in mourning livery greeting the new signore. "Well, I suppose it's grandfather's own affair. He can do it or not, just as he likes. I don't see why he'd mind much."
@@ -3883,9 +3925,10 @@ George became thoughtful. If Sydney and Amelia were behaving like pigs, things m
 He became more and more thoughtful, forgetting entirely a plan he had formed for the continued teasing of his Aunt Fanny; and, an hour after lunch, he strolled over to his grandfather's, intending to apply for further information, as a party rightfully interested.
 
 ===Chinese===
+
 她儿子在心里打了一回简单的算盘。乔治舅舅是单身汉，多半永远不娶；悉尼和阿米莉亚膝下又无子女。那么，纵使少校眼下就把三分之一划给悉尼，少校这唯一的孙儿，看上去仍旧是全部家产最终的继承人。乔治的眼前还浮起几幅残片似的幻象：自己一身孝服，前去接收一座有历史的佛罗伦萨别墅——他看见自己沿着一条两旁栽满柏树的小径走去，远处立着古老的雕花石栏，仆役们穿着丧事号衣，迎候新老爷驾到。“唔，我想这是外祖父自己的事。他愿意办就办，不愿意就算。我不明白他有什么大可为难的。”
 “他为此显得心乱如麻，又很痛苦，”伊莎贝尔说，“我想他们不该逼他。乔治说，这份家当抽不出悉尼要的那三分之一，还说悉尼和阿米莉亚的行径活像两头猪。”她笑着往下说，“他们究竟像不像，*我*自然无从判断：生意上的事，我自己懂的也不比一头小猪多！可不管乔治有理没理，我都站在他一边；打小时候起我就这样；悉尼和阿米莉亚为这个生我的气呢，我怕。他们已经干脆不跟乔治讲话了。可怜的爸爸！这把年纪还要受家里人吵闹。”
-乔治沉思起来。倘若悉尼和阿米莉亚的行径当真像猪，事情也许并不像乍看之下那么简单。悉尼叔叔和阿米莉亚姑妈没准儿还要活*老大*一阵子，他想；再说，家产也未必总是留给亲戚。没准儿悉尼先走一步，把一切留给遗孀，佛罗伦萨那地方，哪个卷头发的意大利冒险家把她笼络了去；她也许蠢得会再嫁人——甚至领养一个什么人！
+乔治沉思起来。倘若悉尼和阿米莉亚的行径当真像猪，事情也许并不像乍看之下那么简单。悉尼舅舅和阿米莉亚舅妈没准儿还要活*老大*一阵子，他想；再说，家产也未必总是留给亲戚。没准儿悉尼先走一步，把一切留给遗孀，佛罗伦萨那地方，哪个卷头发的意大利冒险家把她笼络了去；她也许蠢得会再嫁人——甚至领养一个什么人！
 他越想越深，把继续捉弄范妮姑妈的既定计划忘了个干净；饭后一个钟头，他便踱到外祖父家去，打算以利害当事人的身份，进一步打听打听。
 
 ===Original===
@@ -3895,10 +3938,11 @@ He did not carry out this intention, however. Going into the big house by a side
 George went to the foot of the great stairway. He could hear angry voices overhead—those of his two uncles—and a plaintive murmur, as if the Major tried to keep the peace. Such sounds were far from encouraging to callers, and George decided not to go upstairs until this interview was over. His decision was the result of no timidity, nor of a too sensitive delicacy. What he felt was, that if he interrupted the scene in his grandfather's room, just at this time, one of the three gentlemen engaging in it might speak to him in a peremptory manner (in the heat of the moment) and George saw no reason for exposing his dignity to such mischances. Therefore he turned from the stairway, and going quietly into the library, picked up a magazine—but he did not open it, for his attention was instantly arrested by his Aunt Amelia's voice, speaking in the next room. The door was open and George heard her distinctly.
 
 ===Chinese===
+
 可这个打算他并没有实行。他从侧门走进大宅，人家告诉他，少校在楼上卧房里，两个儿子悉尼和乔治都在他跟前，正吵得不可开交。“您就站在这大楼梯正当中，”报信的是年迈的黑人老山姆（Old Sam），“不用再往上走一步，想听多少都能听见。悉尼老爷跟乔治老爷那个嗓门，这宅子里还没见谁闹腾到那份儿上过！吵架哪，宝贝儿，大吵特吵！”
 “行了，”乔治斩钉截铁地说，“回你那边屋里去，什么话也不许往外说。听见没有？”
 “是，老爷，是，老爷，”山姆蹭着脚步走开，咯咯直乐，“吵架的人多着呢，用不着山姆凑数！是，老爷！”
-乔治走到大楼梯脚下。头顶上传来怒气冲冲的话音——是他的两位舅舅——其间夹着一缕哀恳的低语，像是少校在排难解纷。这样的声响，对来客绝无鼓舞之力，乔治便决意等这场谈话收了场再上楼。他这个决定，既非出于胆怯，也非出于过分纤巧的体面心。他的想法是：这个节骨眼上，倘若他闯进去搅了外祖父房里那一幕，三位中无论哪一位，都可能盛怒之下对他疾言厉色，而乔治看不出有什么理由，要让自己的人格尊严去冒这种不测。于是他离开楼梯，悄然踱进图书室，顺手拿起一本杂志——却并没有翻开，因为隔壁房间里传出的阿米莉亚姑妈的话音，霎时攫住了他的注意。门开着，乔治听得一清二楚。
+乔治走到大楼梯脚下。头顶上传来怒气冲冲的话音——是他的两位舅舅——其间夹着一缕哀恳的低语，像是少校在排难解纷。这样的声响，对来客绝无鼓舞之力，乔治便决意等这场谈话收了场再上楼。他这个决定，既非出于胆怯，也非出于过分纤巧的体面心。他的想法是：这个节骨眼上，倘若他闯进去搅了外祖父房里那一幕，三位中无论哪一位，都可能盛怒之下对他疾言厉色，而乔治看不出有什么理由，要让自己的人格尊严去冒这种不测。于是他离开楼梯，悄然踱进图书室，顺手拿起一本杂志——却并没有翻开，因为隔壁房间里传出的阿米莉亚舅妈的话音，霎时攫住了他的注意。门开着，乔治听得一清二楚。
 
 ===Original===
 "Isabel does? *Isabel!*" she exclaimed, her tone high and shrewish. "You needn't tell me anything about Isabel Minafer, I guess, my dear old Frank Bronson! I know her a little better than you do, don't you think?"
@@ -3908,10 +3952,11 @@ George heard the voice of Mr. Bronson replying—a voice familiar to him as that
 "I don't even know what you're talking about."
 
 ===Chinese===
+
 “伊莎贝尔会？*伊莎贝尔！*”她嚷道，调门又高又泼辣。“伊莎贝尔·米纳弗的为人，不用你来告诉我，我想，我亲爱的老弗兰克·布朗森（Frank Bronson）！我总比你多识得她几分，你说是不是？”
 乔治听见布朗森先生应答的话音——这声音他熟得很：那是外祖父的首席律师、也是外祖父的头号知己的声音。他是少校的同辈人，年过七十，当年同少校在一个团里打了三年南北战争。此刻阿米莉亚叫他“我亲爱的老弗兰克·布朗森”，语含讥刺；可安伯森家的人平素提起他，用的也正是这个称呼（去掉讥刺）：“亲爱的老弗兰克·布朗森”。他是个清瘦硬朗的老人，身高六英尺三英寸，腰板不见半点佝偻。
 “伊莎贝尔，只怕你并不识得，”他冷冷地说，“你这样编排她，无非因为她帮她哥哥乔治说话，而不站在你们和悉尼一边。”
-“呸！”阿米莉亚姑妈分明动了肝火。“那边闹的什么名堂，你知道得一清二楚，弗兰克·布朗森！”
+“呸！”阿米莉亚舅妈分明动了肝火。“那边闹的什么名堂，你知道得一清二楚，弗兰克·布朗森！”
 “我连你在说些什么都不明白。”
 
 ===Original===
@@ -3922,10 +3967,11 @@ Amelia stopped, and stared at the doorway in a panic, for her nephew stood there
 She kept her eyes upon his white face for a few strained moments, then, regaining her nerve, looked away and shrugged her shoulders.
 
 ===Chinese===
+
 “哦，你不明白？你不知道伊莎贝尔帮着乔治，就因为他是尤金·摩根的莫逆之交？”
 “依我看，你说的全是十足的浑话，”布朗森厉声道，“但愿不是不干净的浑话！”
 阿米莉亚的声音尖了起来。“我还当你是个见过世面的人：别说你眼睛瞎了！差不多两年了，伊莎贝尔一直假装给范妮·米纳弗跟尤金当女伴，实际呢，她一路拖着范妮那个可怜的傻瓜，替*她*跟尤金当女伴！这种情形之下，她心里明镜似的：人们迟早要看出，范妮这个女伴当得多么形同虚设；伊莎贝尔要讨好乔治，就因为她想，只要把自己的亲兄弟拴在身边装个认可的样子，闲话就能少些。‘闲话’！她可当心着点儿！用不了多久，全镇都要嚼舌头了！她——”
-阿米莉亚猛地收了声，慌慌张张地瞪着门口——她的侄子正站在那里。
+阿米莉亚猛地收了声，慌慌张张地瞪着门口——她的外甥正站在那里。
 她盯着他煞白的脸，僵了好一阵，随后定下神来，把目光挪开，耸了耸肩。
 
 ===Original===
@@ -3937,12 +3983,13 @@ Amelia tried to give the impression of an unconcerned person laughing with compl
 Old Bronson had risen from his chair in great distress. "Your aunt was talking nonsense because she's piqued over a business matter, George," he said. "She doesn't mean what she said, and neither she nor anyone else gives the slightest credit to such foolishness—no one in the world!"
 
 ===Chinese===
+
 “我那些话，原不是要你听见的，乔治，”她平静地说，“你既然像是听见了——”
 “不错，我是听见了。”
 “好啊！”她又耸了耸肩。“说到底，长远看来，这样倒也未必不是好事。”
 他走到她坐的地方。“你——你——”他声音发闷地说，“我看——我看你实在——实在够下作的！”
 阿米莉亚竭力摆出一副满不在乎的架势，仿佛在全然无动于衷地大笑，可发出来的声音七零八落，透着发虚。她摇着扇子，眼睛望着近旁敞开的窗外。“当然了，乔治，你要是存心拿偷听给这个家再添乱——添得比眼下还乱——你尽可以去学舌搬弄——”
-老布朗森已经在椅子上站起来，一脸愁苦。“你姑妈是为一桩生意上的事赌气，才说昏话的，乔治，”他说，“她说的并非真心话，她自己也罢，旁人也罢，没有谁真信这种胡说八道——天下没有一个人信！”
+老布朗森已经在椅子上站起来，一脸愁苦。“你舅妈是为一桩生意上的事赌气，才说昏话的，乔治，”他说，“她说的并非真心话，她自己也罢，旁人也罢，没有谁真信这种胡说八道——天下没有一个人信！”
 
 ===Original===
 George gulped, and wet lines shone suddenly along his lower eyelids. "They—they'd better not!" he said, then stalked out of the room, and out of the house. He stamped fiercely across the stone slabs of the front porch, descended the steps, and halted abruptly, blinking in the strong sunshine.
@@ -3952,10 +3999,11 @@ But George shuddered, pretending not to see them, and stooped as if searching fo
 "Yes, you have. You'd better!"
 
 ===Chinese===
+
 乔治喉咙里咕哝了一声，下眼睑边上蓦地闪出两道湿痕。“他们——他们最好是别信！”他说完便大步走出房间，走出宅子。他重重地踏过前廊的石板，下了台阶，却猛地站住，在强烈的日光里直眨眼睛。
 少校家宽阔的草坪那头，自家大门前，他母亲正要登上一辆维多利亚式四轮马车（victoria），车里已经坐着他姑妈范妮和露西·摩根。好一幅夏日时装画：三位女士衣着动人，纤巧的阳伞高高擎起；维多利亚马车的线条优雅如一把小提琴；两匹齐整的栗色马挽具闪亮，缀着银饰；还有那个神情庄重的黑人车夫——伊莎贝尔是安伯森家的女儿，敢在那座城里给他穿上黑号衣、长靴、白色马裤，帽子上还缀着帽花。马车铃儿清脆地驶远了；见乔治站在少校家草坪上，露西朝他挥了挥手，伊莎贝尔朝他抛了一个吻。
-可乔治打了个寒噤，装作没有看见她们，弯下腰去，仿佛在草里寻找什么丢失的东西，一直维持着这个姿势，直到那辆维多利亚马车走得听不见了。十分钟后，乔治·安伯森——那副模样，多少像个怒气冲冲的人物，正从公馆里冲将出来——发现一个面色苍白的侄子候在那里，等着同他搭话。
-“我没工夫说话，乔吉。”
+可乔治打了个寒噤，装作没有看见她们，弯下腰去，仿佛在草里寻找什么丢失的东西，一直维持着这个姿势，直到那辆维多利亚马车走得听不见了。十分钟后，乔治·安伯森——那副模样，多少像个怒气冲冲的人物，正从公馆里冲将出来——发现一个面色苍白的外甥候在那里，等着同他搭话。
+“我没工夫说话，小乔治。”
 “您有工夫。您顶好还是听听！”
 
 ===Original===
@@ -3967,9 +4015,10 @@ His namesake drew him away from the vicinity of the house. "I want to tell you s
 "She said—" George paused to swallow. "She said—" He faltered.
 
 ===Chinese===
+
 “那到底出了什么事？”
-同名的那位把他从宅子跟前拉了开去。“我想告诉您一件事，是我方才在那屋里听见阿米莉亚姑妈说的。”
-“我不想听，”乔治舅舅说，“近来光是什么‘阿米莉亚姑妈说’，我已经听得太多了。”
+同名的那位把他从宅子跟前拉了开去。“我想告诉您一件事，是我方才在那屋里听见阿米莉亚舅妈说的。”
+“我不想听，”乔治舅舅说，“近来光是什么‘阿米莉亚舅妈说’，我已经听得太多了。”
 “她说分家产这件事，我母亲站在您一边，就因为您是尤金·摩根的莫逆之交。”
 “老天在上，这跟你母亲站在我一边有什么相干？”
 “她说——”乔治顿住，咽了口唾沫。“她说——”他支吾起来。
@@ -3999,11 +4048,12 @@ George looked at him haggardly. "You're sure they're not?"
 "How do you mean?"
 
 ===Chinese===
+
 “天下竟有这样的混账话！”舅舅嚷道。
 乔治形容憔悴地望着他。“您能肯定人们没有议论？”
 “鬼话！分家产这件事你母亲站我这边，因为她知道悉尼是头猪，从来就是头猪，他那位恶毒的太太也是。我不想让他们占你母亲的便宜，也不想让他们占我的便宜，你以为如何？这不，他们火冒三丈，因为只要没有你母亲拦着，悉尼向来是想把父亲捏成什么样就捏成什么样；他们心里有数，是我请伊莎贝尔去求父亲别依了他们。他们不肯罢休，正憋着一肚子火——而阿米莉亚这种女人，脑子里蹦出什么混账话，嘴里就出什么混账话！事情就这么点名堂。”
 “可她说了，”乔治执拗地说，一副苦相，“她说外头有*闲话*。她说——”
-“哎，小伙子！”乔治舅舅和和气气地笑了。“闲话多半是有的，无害的闲话——说你范妮姑妈怎么穷追可怜的尤金；我自己敢保也助过几阵兴。这种事情，人们由不得要不乐。二十来年以前，尤金还没离开此地，范妮就老对他一副含情脉脉的样子了。唉，这可怜人儿要是重新燃起了指望，我们怪不着她；她如今这样借用你母亲，我自己也说不上要怪她。”
+“哎，小伙子！”乔治舅舅和和气气地笑了。“闲话多半是有的，无害的闲话——说你范妮姑妈怎么穷追可怜的尤金；我自己敢保也助过几阵兴。这种事情，人们由不得要发笑。二十来年以前，尤金还没离开此地，范妮就老对他一副含情脉脉的样子了。唉，这可怜人儿要是重新燃起了指望，我们怪不着她；她如今这样借用你母亲，我自己也说不上要怪她。”
 “您这话什么意思？”
 
 ===Original===
@@ -4013,9 +4063,10 @@ Amberson put his hand on George's shoulder. "You like to tease Fanny," he said, 
 "I don't see anything confidential about that," George complained. "I thought—"
 
 ===Chinese===
-乔治舅舅把手搭上乔治的肩头。“你喜欢捉弄范妮，”他说，“可我要是你，这件事就不会拿来捉弄她。范妮这一辈子，到手的本来就不多。你想想，乔吉，单当一个姑妈，未必真是件多大的事业，虽然它有时在你眼里兴许显得不小！说实在的，范妮*所有*的东西里，我看得出的也就一样——她对尤金那份情意。她从来没有丢开过——在我们看着好笑的事，到了她那里，我疑心差不多就是生死大事。好了，我不否认，尤金·摩根对你母亲是有好感的。他有；这也是又一桩‘从来如此’；可我了解他这个人，他是位骑士，乔治——也许是位疯骑士，你要是读过《堂吉诃德》就明白。我还觉得，你母亲喜欢他，胜过喜欢她自己家门里以外的任何男人；她对他感兴趣，也胜过对任何旁的人——而且‘从来如此’。事情就这么点儿，除了——”
+
+乔治舅舅把手搭上乔治的肩头。“你喜欢捉弄范妮，”他说，“可我要是你，这件事就不会拿来捉弄她。范妮这一辈子，到手的本来就不多。你想想，小乔治，单当一个姑妈，未必真是件多大的事业，虽然它有时在你眼里兴许显得不小！说实在的，范妮*所有*的东西里，我看得出的也就一样——她对尤金那份情意。她从来没有丢开过——在我们看着好笑的事，到了她那里，我疑心差不多就是生死大事。好了，我不否认，尤金·摩根对你母亲是有好感的。他有；这也是又一桩‘从来如此’；可我了解他这个人，他是位骑士，乔治——也许是位疯骑士，你要是读过《堂吉诃德》就明白。我还觉得，你母亲喜欢他，胜过喜欢她自己家门里以外的任何男人；她对他感兴趣，也胜过对任何旁的人——而且‘从来如此’。事情就这么点儿，除了——”
 “除了什么？”他一顿，乔治连忙追问。
-“除了我疑心——”乔治舅舅吃吃一笑，又从头说起：“这话我只私下对你讲。依我看，就这么位天真烂漫的老姑娘来说，范妮实在是个相当狡猾的角色！她倒没有真歹意，却是个了不起的外交家——蕾丝袖筒里藏着满把的牌呢，乔吉！对了，你留意过没有，她多为自己那两条胳膊得意？老在可怜的尤金眼前晃！”说到这里，他又停下来笑了一阵。
+“除了我疑心——”乔治舅舅吃吃一笑，又从头说起：“这话我只私下对你讲。依我看，就这么位天真烂漫的老姑娘来说，范妮实在是个相当狡猾的角色！她倒没有真歹意，却是个了不起的外交家——蕾丝袖筒里藏着满把的牌呢，小乔治！对了，你留意过没有，她多为自己那两条胳膊得意？老在可怜的尤金眼前晃！”说到这里，他又停下来笑了一阵。
 “这话我可看不出有什么需要保密的，”乔治嘟囔道，“我还当——”
 
 ===Original===
@@ -4025,7 +4076,8 @@ Amberson put his hand on George's shoulder. "You like to tease Fanny," he said, 
 … George was partially reassured, but still troubled: a word haunted him like the recollection of a nightmare. "*Talk!*"
 
 ===Chinese===
-“等一等！我的想法是——别忘了这是机密，可我对它笃定得很，小乔吉！——是这样：范妮拿你母亲当一只诱饵鸭。她千方百计，只求你母亲跟尤金那份交情不断线，因为她觉得，可以这么说吧，正是这份交情，才把尤金拴在这一带。你瞧，范妮总跟你母亲泡在一处；他只要见着伊莎贝尔，就必定见着范妮。范妮指望他把‘范妮老在眼前’这件事习惯成自然，哪一天，她的机会也许就来了！你要明白，她多半是害怕——可怜的人，她说不定心里有数！——倘不是伊莎贝尔跟尤金交情那么深，她能见着尤金的时候就没有几回。就是这样！你明白了吗？”
+
+“等一等！我的想法是——别忘了这是机密，可我对它笃定得很，小乔治！——是这样：范妮拿你母亲当一只诱饵鸭。她千方百计，只求你母亲跟尤金那份交情不断线，因为她觉得，可以这么说吧，正是这份交情，才把尤金拴在这一带。你瞧，范妮总跟你母亲泡在一处；他只要见着伊莎贝尔，就必定见着范妮。范妮指望他把‘范妮老在眼前’这件事习惯成自然，哪一天，她的机会也许就来了！你要明白，她多半是害怕——可怜的人，她说不定心里有数！——倘不是伊莎贝尔跟尤金交情那么深，她能见着尤金的时候就没有几回。就是这样！你明白了吗？”
 “唔——大概明白吧。”可乔治的眉头依然阴着。“只要您敢肯定，外头有什么闲话，闲话说的是范妮姑妈。要是这样——”
 “别犯蠢，”舅舅一面走开，一面轻描淡写地劝他，“我要出门钓鱼一个礼拜，把里头那个女人、还有她那猪一样的丈夫忘个干净。”（他朝公馆那边一摆头，指的是悉尼·安伯森夫妇。）“你要是蠢得会把这种鬼话当真，我也劝你照方抓药！再会！”
 ……乔治算被宽了一半的心，却仍旧不安：一个词阴魂不散地缠着他，像一场噩梦的回忆。“*闲话！*”
@@ -4049,10 +4101,11 @@ But, going into the house with her, he detained her when she would have hastened
 "What on earth—"
 
 ===Chinese===
+
 “母亲呢？”乔治迎上去，劈头就问。
 “在露西家。我回来取点绣活，因为日头太毒，不宜兜风。我赶时间。”
 可他跟她一道进了屋；她正要匆匆上楼，却被他拦住了。
-“这会儿我没工夫说话，乔吉；我马上就得回去。我答应过你母亲——”
+“这会儿我没工夫说话，小乔治；我马上就得回去。我答应过你母亲——”
 “你听着！”乔治说。
 “你到底——”
 
@@ -4064,8 +4117,9 @@ Fanny stamped her foot. "You little fool!" she cried. "You *awful* little fool!"
 "Decline, my hat! Your father's a sick man, and you—"
 
 ===Chinese===
+
 他把阿米莉亚的话学说了一遍。可这一次，他说得冷冰冰的，没有对舅舅复述时的那份激动：这一场谈话里失态的是范妮——她涨得满脸通红，眼睛睁得老大。“你到底把这种脏东西端到*我*跟前来，是什么意思？”她质问道，呼吸急促。
-“我只想知道两件事：头一件，阿米莉亚姑妈那番话，是该您去对父亲讲，还是该我去讲——”
+“我只想知道两件事：头一件，阿米莉亚舅妈那番话，是该您去对父亲讲，还是该我去讲——”
 范妮跺了跺脚。“你这个小傻瓜！”她喊道，“你这个*要命的*小傻瓜！”
 “我拒绝——”
 “拒绝，见你的鬼！你父亲是个病人，你倒好——”
@@ -4103,7 +4157,8 @@ She choked and sought for her handkerchief; suddenly she began to cry.
 "You do! You *do!* You want to—you want to destroy the only thing—that I—that I ever—" And, unable to continue, she became inaudible in her handkerchief.
 
 ===Chinese===
-“你听着，”她打断他，“这番鬼话现在就掰扯清楚。比方说，尤金·摩根上这屋里来，是来看*我*的，难道他前脚进门，你母亲后脚就得起身走人？你要她怎样：去羞辱他？还是说你更乐意她去羞辱露西？那也一样办得到。你到底安的什么心？你当真那么疼阿米莉亚姑妈，疼到要讨她的好？还是当真那么恨你*范妮*姑妈，恨到你要——恨到你要——”
+
+“你听着，”她打断他，“这番鬼话现在就掰扯清楚。比方说，尤金·摩根上这屋里来，是来看*我*的，难道他前脚进门，你母亲后脚就得起身走人？你要她怎样：去羞辱他？还是说你更乐意她去羞辱露西？那也一样办得到。你到底安的什么心？你当真那么疼阿米莉亚舅妈，疼到要讨她的好？还是当真那么恨你*范妮*姑妈，恨到你要——恨到你要——”
 她哽住了，伸手去摸手帕；蓦地哭了起来。
 “哎呀，瞧你，”乔治说，“我不恨您，范妮姑妈。那多傻呀。我不——”
 “你恨！你*就是恨*！你要毁掉——你要毁掉我这辈子仅有的一样——我——我从来——”往下她再说不出，声音埋进了手帕里。
@@ -4114,8 +4169,9 @@ He patted the unhappy lady awkwardly upon her shoulder. "There, there!" he said.
 Fanny cheered up; and presently the customarily hostile aunt and nephew were driving out Amberson Boulevard amiably together in the hot sunshine.
 
 ===Chinese===
-乔治悔意上涌，他自己的烦难倒随之减轻：霎时间他全明白了，自己原是空操心一场。他看清，姑妈阿米莉亚确乎是个老长舌妇，她那些污人清白的疯话，再多想一分都是愚不可及。眼前这份凄惶，他绝非无动于衷；范妮那番几乎说破的自白，令人哀怜，他不乏怜悯之心；而且仿佛得了天启似的，他领悟到，他母亲怜惜范妮，还远比他深得不知多少倍。这一来，仿佛一切都解释通了。
-他笨手笨脚地拍了拍这位伤心女士的肩。“好了，好了！”他说，“我什么意思也没有。对阿米莉亚姑妈，自然只有一法：甭理她。没事了，范妮姑妈。别哭啦。我自己这会儿也舒坦多了。走吧，我陪您坐车回去。全都过去了，什么事儿也没有。您还不能打起精神来吗？”
+
+乔治悔意上涌，他自己的烦难倒随之减轻：霎时间他全明白了，自己原是空操心一场。他看清，舅妈阿米莉亚确乎是个老长舌妇，她那些污人清白的疯话，再多想一分都是愚不可及。眼前这份凄惶，他绝非无动于衷；范妮那番几乎说破的自白，令人哀怜，他不乏怜悯之心；而且仿佛得了天启似的，他领悟到，他母亲怜惜范妮，还远比他深得不知多少倍。这一来，仿佛一切都解释通了。
+他笨手笨脚地拍了拍这位伤心女士的肩。“好了，好了！”他说，“我什么意思也没有。对阿米莉亚舅妈，自然只有一法：甭理她。没事了，范妮姑妈。别哭啦。我自己这会儿也舒坦多了。走吧，我陪您坐车回去。全都过去了，什么事儿也没有。您还不能打起精神来吗？”
 范妮打起了精神；不多时，这对素来针锋相对的姑妈和侄儿，已经和和美美地同乘一车，在火辣辣的日头底下，驰出了安伯森大道。
 
 ## XIV / 十四
@@ -4148,11 +4204,12 @@ George immediately seized pen and paper, plaintively but vigorously requesting L
 > Isabel.
 
 ===Chinese===
+
 乔治立刻抓起了纸笔，又委屈又起劲地恳求露西，千万别去设想他留胡子——无论是仪表堂堂的胡子还是别的什么样，哪怕到了风烛残年也断乎没有。把这场关于想象之胡的抗议书写完毕之后，他的信在末尾软了下来，透出一股温柔劲儿；跟着便去读母亲的来信——那封信恰与露西的信同时送到。伊莎贝尔写自阿什维尔（Asheville），她刚陪着丈夫抵达那里。
 
 > 我看你父亲的气色已经好些了，亲爱的，虽然我们到这儿才不过几个钟头。说不定我们恰好找着了给他调养身子的理想地方。医生们说，他们巴不得正是如此；果真如此，那我们同他打的那场长久攻坚战——好劝得他服软前来——也就值了。可怜的好人儿，他闷闷不乐，倒不是为了自己的病，而是为了要撇下他那间事务所里的一摊子烦难，把它们暂且丢开一阵——他真能丢得开就好啦！好一家人加上他顶要好的那几位朋友一齐施压，才把他劝了来——父亲、我哥哥乔治、范妮，还有尤金·摩根，轮番地缠个不停，他实在只好让步。我怕只怕，我一心急着要他依了医生的心愿，在这上头急昏了头，我哥哥乔治同悉尼和阿米莉亚的那场为难，我没能像本该的那样帮他一把。我实在过意不去！哥哥乔治这回恼火得很，我从没见他恼成这样——他们如愿以偿了，听说不久就要坐船去佛罗伦萨（Florence）定居。父亲说，他受够了没完没了的劝说——我恐怕他用的字眼是“唠叨”。我不明白人怎么能这样行事。哥哥乔治说，他们就算是安伯森家的人，也俗气！我恐怕差不多同意他这话。至少，我看他们不体谅人。可我真不明白，干吗要把这一肚子统统倒给你，可怜的小宝贝！等你放假回家，这事早就忘得干干净净了；反正它跟你也该没多大相干，或者压根儿不相干。忘掉我犯的这个傻吧！
 
-> 你父亲正等着我陪他散步呢——这是个顶好的兆头，因为近来做在家里，他总觉得走不动多少路。我可不能让他久等。落雨天千万记着穿雨衣、套胶鞋；天一开始转凉，就穿上阿尔斯特大衣。你要是能瞧瞧你父亲现在的模样就好了。气色好多了！要是这地方对他相宜，我们打算住上六个星期。眼下看着，真的已经相宜了！他刚在门口喊了一声，说他在等着呢。别抽太多烟，亲爱的孩子。
+> 你父亲正等着我陪他散步呢——这是个顶好的兆头，因为近来待在家里，他总觉得走不动多少路。我可不能让他久等。落雨天千万记着穿雨衣、套胶鞋；天一开始转凉，就穿上阿尔斯特大衣。你要是能瞧瞧你父亲现在的模样就好了。气色好多了！要是这地方对他相宜，我们打算住上六个星期。眼下看着，真的已经相宜了！他刚在门口喊了一声，说他在等着呢。别抽太多烟，亲爱的孩子。
 
 > 挚爱你的母亲
 
@@ -4200,6 +4257,7 @@ When George left the room, his arm was about his black-robed mother, his shoulde
 Isabel did look pretty pale, but not ghastly pale, as Fanny did. Fanny’s grief was overwhelming; she stayed in her room, and George did not see her until the next day, a few minutes before the funeral, when her haggard face appalled him. But by this time he was quite himself again, and during the short service in the cemetery his thoughts even wandered so far as to permit him a feeling of regret not directly connected with his father. Beyond the open flower-walled grave was a mound where new grass grew; and here lay his great-uncle, old John Minafer, who had died the previous autumn; and beyond this were the graves of George’s grandfather and grandmother Minafer, and of his grandfather Minafer’s second wife, and her three sons, George’s half-uncles, who had been drowned together in a canoe accident when George was a child—Fanny was the last of the family. Next beyond was the Amberson family lot, where lay the Major’s wife and their sons Henry and Milton, uncles whom George dimly remembered; and beside them lay Isabel’s older sister, his Aunt Estelle, who had died, in her girlhood, long before George was born. The Minafer monument was a granite block, with the name chiseled upon its one polished side, and the Amberson monument was a white marble shaft taller than any other in that neighbourhood. But farther on there was a newer section of the cemetery, an addition which had been thrown open to occupancy only a few years before, after dexterous modern treatment by a landscape specialist. There were some large new mausoleums here, and shafts taller than the Ambersons’, as well as a number of monuments of some sculptural pretentiousness; and altogether the new section appeared to be a more fashionable and important quarter than that older one which contained the Amberson and Minafer lots. This was what caused George’s regret, during the moment or two when his mind strayed from his father and the reading of the service.
 
 ===Chinese===
+
 ……他到站的时候，接他的是乔治舅舅和安伯森少校——少校有生以来头一回来接他这位外孙。老人家坐在他那辆闭式马车里（那车身上还欠着一层漆），停在车站门口；可外孙一露面，他便下了车，颤巍巍地迎上前来，一把抓住乔治的手。“可怜的孩子！”他说着，一遍又一遍拍他的肩膀。“可怜的孩子！可怜的小乔治！”
 
 乔治对自己的损失还没有全然醒悟过来：这会儿他只是晕头晕脑；少校拍个不停，嘴里翻来覆去念叨着“可怜的孩子”，乔治险些被一股难以抗拒的冲动攫住，想告诉他外祖父：他又不是一条卷毛狗。可他还是低低应了声“谢谢”，上了马车，两位亲人怀着毕恭毕敬的同情跟着上了车。他发觉，马车驶上大街以后，少校的颤抖并不见消退，人也似乎比夏天时衰弱了许多。不过，乔治主要的关切还在自己的情感上——说得更确切些，是在自己情感的缺席上；外祖父和舅舅这份惶急的体恤，反倒叫他觉得自己虚伪。他并没有痛断肝肠；可他觉得理当痛断肝肠，于是怀着一层暗地的羞惭，把自己的木然掩饰在一副庄严做作的神态底下。
@@ -4208,9 +4266,7 @@ Isabel did look pretty pale, but not ghastly pale, as Fanny did. Fanny’s grief
 
 乔治走出房间的时候，胳膊挽着一身黑衣的母亲，肩膀还随着抽噎一阵阵地颤。他倚在母亲身上；她轻轻地抚慰他；不多时，他定下神来，随即又自觉起来，暗自疑心方才是不是把自己弄得不够男子汉气概。“我没事了，妈妈，”他别别扭扭地说。“别为我操心：您顶好去躺一躺，或者怎么着；您的脸色挺白。”
 
-伊莎贝尔的脸色确实相当苍白，却还不像范妮那样白得怕人。范妮的悲恸排山倒海；她关在自己房里，乔治直到第二天、葬礼前几分钟才见着她——她那张憔悴的脸叫他心头一寒。不过到这时，他已经全然恢复如常了，甚至在墓地上那场简短的仪式里，他的心思竟还游荡得够远，容他生出一层与父亲并无直接干系的憾意。敞开的、四壁鲜花环绕的墓穴之外，有一座生着新草的土丘；他的叔祖父老约翰·米纳弗就长眠在那里——他是去年秋天故去的；再过去，是乔治的外祖父米纳弗和外祖母的坟墓，还有外祖父米纳弗的续弦和她的三个儿子的坟茔——那三位是乔治的异母伯叔，乔治还是小孩子的时候，他们同乘一条独木舟，一齐淹死了——范妮是这一房最后的一位了。再往前是安伯森家的墓区：少校夫人和他们的儿子亨利（Henry）与米尔顿（Milton）葬在那里，这两位伯叔乔治只有依稀的记忆；他们身旁躺着伊莎贝尔的姐姐、乔治的埃丝特尔（Estelle）姑妈——她还在姑娘家的年纪上便亡故了，远在乔治出生之前。米纳弗家的纪念碑是一方花岗石，仅有的一个磨光面上凿着姓氏；安伯森家的纪念碑是一根白色大理石柱，比那一带任何一座都高。可再往远处，还有一片较新的墓区——几年前经一位园林专家妙手整治之后，方才开放落葬的新增地界。这里有几座硕大的新陵寝，有比安伯森家还高的石柱，还有若干座在雕刻上颇为自负的碑碣；总而言之，这片新区看上去，比安伯森家与米纳弗家墓穴所在的那片旧区，时派得多，也显要得多。乔治走神的那一两分钟里所生的憾意，便是由此而来——那些时刻，他本该追念父亲，谛听祭文。
-
----
+伊莎贝尔的脸色确实相当苍白，却还不像范妮那样白得怕人。范妮的悲恸排山倒海；她关在自己房里，乔治直到第二天、葬礼前几分钟才见着她——她那张憔悴的脸叫他心头一寒。不过到这时，他已经全然恢复如常了，甚至在墓地上那场简短的仪式里，他的心思竟还游荡得够远，容他生出一层与父亲并无直接干系的憾意。敞开的、四壁鲜花环绕的墓穴之外，有一座生着新草的土丘；他的叔祖父老约翰·米纳弗就长眠在那里——他是去年秋天故去的；再过去，是乔治的祖父米纳弗和祖母的坟墓，还有祖父米纳弗的续弦和她的三个儿子的坟茔——那三位是乔治的异母伯叔，乔治还是小孩子的时候，他们同乘一条独木舟，一齐淹死了——范妮是这一房最后的一位了。再往前是安伯森家的墓区：少校夫人和他们的儿子亨利（Henry）与米尔顿（Milton）葬在那里，这两位舅舅乔治只有依稀的记忆；他们身旁躺着伊莎贝尔的姐姐、乔治的埃丝特尔（Estelle）姨妈——她还在姑娘家的年纪上便亡故了，远在乔治出生之前。米纳弗家的纪念碑是一方花岗石，仅有的一个磨光面上凿着姓氏；安伯森家的纪念碑是一根白色大理石柱，比那一带任何一座都高。可再往远处，还有一片较新的墓区——几年前经一位园林专家妙手整治之后，方才开放落葬的新增地界。这里有几座硕大的新陵寝，有比安伯森家还高的石柱，还有若干座在雕刻上颇为自负的碑碣；总而言之，这片新区看上去，比安伯森家与米纳弗家墓穴所在的那片旧区，时派得多，也显要得多。乔治走神的那一两分钟里所生的憾意，便是由此而来——那些时刻，他本该追念父亲，谛听祭文。
 
 ===Original===
 On the train, going back to college, ten days later, this regret (though it was as much an annoyance as a regret) recurred to his mind, and a feeling developed within him that the new quarter of the cemetery was in bad taste—not architecturally or sculpturally perhaps, but in presumption: it seemed to flaunt a kind of parvenu ignorance, as if it were actually pleased to be unaware that all the aristocratic and really important families were buried in the old section.
@@ -4240,13 +4296,12 @@ He spoke philosophically, having his “prospects” from his father to fall bac
 She looked at him wanly, murmured a desolate response—she had “sewing to do”—and left the room; while Amberson shook his head ruefully at his sister. “I’ve often thought that humor was not my forte,” he sighed. “Lord! She doesn’t ‘cheer up’ much!”
 
 ===Chinese===
+
 伊莎贝尔（Isabel）为范妮（Fanny）做的，不止是嘴上劝她振作。范妮从她父亲老亚历克·米纳弗（old Aleck Minafer）那里继承来的一切，全都投在了威尔伯（Wilbur）的买卖上；而威尔伯的买卖，在害了一场同威尔伯本人病期前后相应的病之后，恰在威尔伯断气之前先一步死了。照安伯森的说法，乔治·安伯森（George Amberson）和范妮两人都“被抹了个精光，精确得近乎奇迹”。他们“一个子儿不名，一个子儿不欠”，他接着解释自己的措辞。“就跟溺毙前的一瞬差不多：你既没沉到水面底下，也还没脱出水面。你只晓得一件事——自己还没有死。”
 
 他说得达观，因为他有打父亲那里得来的“前程”可以仰仗；范妮却既没有“前程”，也没有达观。不过，对威尔伯的遗产作法律清理时查明了一桩事实：他的人寿保险竟没有卷进那场沉船。伊莎贝尔征得儿子欣然同意，当即把这笔劫余转到了她小姑名下。这笔钱投放出去，一年能生九百美元出头的利，于是她尽可放心：自己既不会沦为乞丐，也不会沦为由人养活；用安伯森的话说——他也来出力帮着给范妮打气——她“毕竟还是位女继承人，轧钢厂和魔鬼都挡不住”。她笑不出来，他便继续他这份与人为善的逗乐。“你瞧瞧，九百美元一年是多可心的进项，范妮：一个单身汉要想同你归入同一等级，每年非得不多不少，恰好四万九千一百美元不可。这样一来你明白了吧，要凑足一年五万，你只需在你们那一等级里的哪位单身汉开始借他的行头示意——要你把他往哪儿想——的时候，稍稍给他一点鼓励，就成了！”
 
 她有气无力地望了他一眼，喃喃应了一句凄惶话——她说她“有针线活要做”——便离开了屋子；安伯森却对着妹妹苦笑着直摇头。“我常想，诙谐实在不是我的长项，”他叹了口气，“天老爷！她这‘振作’，振作得可不见多大效验！”
-
----
 
 ===Original===
 The collegian did not return to his home for the holidays. Instead, Isabel joined him, and they went South for the two weeks. She was proud of her stalwart, good-looking son at the hotel where they stayed, and it was meat and drink to her when she saw how people stared at him in the lobby and on the big verandas—indeed, her vanity in him was so dominant that she was unaware of their staring at her with more interest and an admiration friendlier than George evoked. Happy to have him to herself for this fortnight, she loved to walk with him, leaning upon his arm, to read with him, to watch the sea with him—perhaps most of all she liked to enter the big dining room with him.
@@ -4472,9 +4527,10 @@ When they went down to the dining room, he pronounced acceptable the salmon sala
 “Wha’d you say, Aunt Fanny?”
 
 ===Chinese===
+
 “那依我看，时间可得加紧点儿才行，”乔治说着，回自己房间去了。
 
-两人下楼来到餐室；范妮没惊动仆人，亲手备下鲑鱼凉菜、冷牛肉、奶酪和蛋糕，乔治宣判：尚可入口。旅途乏了伊莎贝尔，她什么也没吃，只坐在那儿，带着倦意的欢喜看儿子大快朵颐，一面向妯娌把毕业典礼上的诸般情事简要讲了一遍。过了一会儿，她吻过两人道晚安——特意只轻轻吻了吻乔治头的一侧，免得搅扰他吃东西——便撇下姑妈和侄子，自去了。
+两人下楼来到餐室；范妮没惊动仆人，亲手备下鲑鱼凉菜、冷牛肉、奶酪和蛋糕，乔治宣判：尚可入口。旅途乏了伊莎贝尔，她什么也没吃，只坐在那儿，带着倦意的欢喜看儿子大快朵颐，一面向小姑子把毕业典礼上的诸般情事简要讲了一遍。过了一会儿，她吻过两人道晚安——特意只轻轻吻了吻乔治头的一侧，免得搅扰他吃东西——便撇下姑妈和侄子，自去了。
 
 伊莎贝尔走后过了一会儿，范妮出神地说：“脸色苍白，从来不合她的样子。”
 
@@ -5132,7 +5188,7 @@ And as she turned a face of exaggerated color to him, “By the Lord, but you’
 
 ===Chinese===
 
-她一本正经地开了口：“我知道，你叫它慢步，为的是好把全副心思都用来到——用到再向我求婚上头！”
+她一本正经地开了口：“我知道，你叫它慢步，为的是好把全副心思都用到——用到再向我求婚上头！”
 
 她回过脸来，脸上红得夸张。“老天在上，你真是个小妖精！”乔治喊道。
 
@@ -5152,7 +5208,7 @@ Pendennis paid no attention; she meant nothing to him, and George laughed at her
 
 她朝马咂嘴吆喝。“起来，彭登尼斯！小跑！走啊！开始！”
 
-彭登尼斯全不理会；她的话在它身上不算数，乔治爱怜地看着她笑。“你是这世上顶好看的东西，露西！”他大声说。“冬天见你穿一身毛皮，两颊绯红，我以为那就是你顶好看的时候；夏天再见你，草帽一顶，衬衫式女装，帆布长裙，白手套，银扣小拖鞋，还有那把玫瑰红的阳伞，两颊不红了，却泛着一层粉晕——我就知道自己看错了冬天！你什么时候才肯把‘差不多’两个字去掉，承认咱们真订了婚？”
+彭登尼斯全不理会；她的话在它身上不算数，乔治爱怜地看着她笑。“你是这世上顶好看的东西，露西！”他大声说。“冬天见你穿一身毛皮，两颊绯红，我以为那就是你顶好看的时候；夏天再见你，草帽一顶，衬衫式女装，帆布长裙，白手套，银扣小便鞋，还有那把玫瑰红的阳伞，两颊不红了，却泛着一层粉晕——我就知道自己看错了冬天！你什么时候才肯把‘差不多’两个字去掉，承认咱们真订了婚？”
 
 ===Original===
 
@@ -5360,7 +5416,7 @@ Lucy frowned slightly. “Why, I suppose almost everything I think or say must b
 
 “很好。我只想问一句：你是不是受了他的影响，才觉得我该‘做’点什么？”
 
-露西微微皱了皱眉。“这个嘛，我想我所想所说的，差不多样样都脱不开他的影响。这么多年，咱们爷儿俩只有彼此相依，想事情总想到一处，所以自然——”
+露西微微皱了皱眉。“这个嘛，我想我所想所说的，差不多样样都脱不开他的影响。这么多年，咱们父女俩只有彼此相依，想事情总想到一处，所以自然——”
 
 ===Original===
 
@@ -5492,11 +5548,12 @@ Its oppression seemed congenial to George; he sat upon the copestone of the ston
 “It’s so nice of you always to dress in the evening, Georgie,” his mother said, her glance resting upon this surface. “Your Uncle George always used to, and so did father, for years; but they both stopped quite a long time ago. Unless there’s some special occasion, it seems to me we don’t see it done any more, except on the stage and in the magazines.”
 
 ===Chinese===
+
 那天傍晚，晚饭过后，乔治同母亲和姑妈范妮一道坐在阳台上。往年夏天，他们傍晚到户外坐，惯常是用房子侧面那方露天的平台，朝着少校家的方向；可那处更清静的退步之地，如今正对着新起的房子里最近的一幢，望过去空空荡荡、突兀逼人；于是谁也没商量，他们便弃了它，挪到前头那座罗马风式的石头凉台上——一个沉闷压人的地方。
 
 这份沉闷倒像是同乔治投缘；他坐在石栏杆的压顶石上，背靠着根石壁柱；那姿势并不舒服，只是僵直；他的沉默也不舒服，只是沉重。不过，在他母亲和姑妈眼里——两位坐在稍远处的藤椅上——他几乎无从辨认，唯有那身晚礼服的前襟，挺得像一方僵硬的白盾。
 
-“小乔治，你天天晚上都换上礼服，真是难得，”他母亲说，目光正落在这方白盾上。“你乔治舅舅从前一向如此，你父亲也是，好些年都是；可他们俩都歇下好久了。若没有什么特别的场合，我看如今已经见不到谁这么做了——戏台上和画报里除外。”
+“小乔治，你天天晚上都换上礼服，真是难得，”他母亲说，目光正落在这方白盾上。“你乔治舅舅从前一向如此，我父亲也是，好些年都是；可他们俩都歇下好久了。若没有什么特别的场合，我看如今已经见不到谁这么做了——戏台上和画报里除外。”
 
 ===Original===
 He made no response, and Isabel, after waiting a little while, as if she expected one, appeared to acquiesce in his mood for silence, and turned her head to gaze thoughtfully out at the street.
@@ -5522,11 +5579,12 @@ There, in the highway, the evening life of the Midland city had begun. A rising 
 “I am, though!”
 
 ===Chinese===
+
 “为什么？”伊莎贝尔问。
 
 “因为我渐渐开始同意乔治的话了：汽车这东西，与其说是别的，不如说是一阵时髦，而眼下必定正是这时髦的顶点。你知道溜冰是怎样风行起来的——普天之下的人仿佛都往溜冰场里挤——如今只剩几个孩子踩着轮子鞋上学去了。再说，人们也不会容许汽车横行。真的，我看他们会立法治它们。你瞧它们把骑车和驾马兜风糟蹋成什么样；人人看样子都恨透了它们！大家绝不会容忍——断乎不会容忍！当然，这样的祸事若落到尤金头上，我心里也不好受；可要是真见一道法令颁下来，禁止销售汽车，就像禁售暗藏凶器那样，我也不会当真吃惊。”
 
-“范妮！”她的妯娌失声叫道，“你不是当真吧？”
+“范妮！”她的嫂子失声叫道，“你不是当真吧？”
 
 “我可是当真的！”
 
@@ -6136,13 +6194,12 @@ But Fanny laughed good-naturedly, and was not offended. "It's more as if I expec
 And George indignantly supposed that she referred to the ordeal of Lucy's continued absence. During this period he successfully avoided contact with Lucy's father, though Eugene came frequently to the house, and spent several evenings with Isabel and Fanny; and sometimes persuaded them and the Major to go for an afternoon's motoring. He did not, however, come again to the Major's Sunday evening dinner, even when George Amberson returned. Sunday evening was the time, he explained, for going over the week's work with his factory managers.
 
 ===Chinese===
+
 “行，我不问了。可看老天爷份上，换个别人盯一阵子吧。拿女仆练练去！”
 
 “好啦，好啦，”范妮宽容地说，随后却存心叫自己的意思比哪一回都更加扑朔迷离：临走丢下最后一句时，她换上一副深深体恤的腔调——“难怪你这些天心神不宁，可怜的孩子！”
 
 乔治却满腔愤然，只当她说的是露西久出不归这场煎熬。这段日子，他成功地避开了跟露西父亲打照面，虽然尤金常来家里，跟伊莎贝尔和范妮一道度过了好几个晚上；有时还撺掇她们陪着少校，出去兜一下午汽车。不过，他再没来赴过少校星期天的晚宴，连乔治舅舅回来了也一样。星期天晚上，他解释说，是他跟厂里各位经理过一遍一星期工作的日子。
-
----
 
 ===Original===
 When Lucy came home the autumn was far enough advanced to smell of burning leaves, and for the annual editorials, in the papers, on the purple haze, the golden branches, the ruddy fruit, and the pleasure of long tramps in the brown forest. George had not heard of her arrival, and he met her, on the afternoon following that event, at the Sharons', where he had gone in the secret hope that he might hear something about her. Janie Sharon had just begun to tell him that she heard Lucy was expected home soon, after having "a perfectly gorgeous time"—information which George received with no responsive enthusiasm—when Lucy came demurely in, a proper little autumn figure in green and brown.
@@ -6386,7 +6443,7 @@ Fanny lifted her hands, clenched them, and struck them upon her knees. “Yes; i
 
 范妮从那方如今按在哭红的鼻子上的手帕上头，凄凄然仰望他。“上天知道我心疼你，乔治，”她喃喃道。“我正想这么说呢；可谁叫我是老范妮，那她无论说什么——哪怕是心疼——也活该挨数落！锤她吧！”她抽噎着。“锤她吧！谁叫她是可怜的老范妮，孤零零的老范妮！”
 
-“你给我听着！”乔治厉声说。“我听见阿米莉亚姑妈说我母亲的那番浑话之后，去跟乔治舅舅谈过；他说，真要有什么闲话，闲话还是*你*的！他说人们或许在笑话你追着摩根跑，可仅此而已。”
+“你给我听着！”乔治厉声说。“我听见阿米莉亚舅妈说我母亲的那番浑话之后，去跟乔治舅舅谈过；他说，真要有什么闲话，闲话还是*你*的！他说人们或许在笑话你追着摩根跑，可仅此而已。”
 
 范妮抬起双手，攥成拳，砸在自己膝头上。“是；什么事都推到范妮头上！”她呜咽道。“可笑的老范妮——从来如此，从来如此！”
 
@@ -6402,9 +6459,9 @@ Fanny lifted her hands, clenched them, and struck them upon her knees. “Yes; i
 
 ===Chinese===
 
-“你听着！”乔治说。“跟乔治舅舅谈过之后，我见到了*你*；你还说我心眼儿又窄又坏，竟当阿米莉亚姑妈说的那些闲话有几分是真的。你不认账。而且那还不是仅有的一回；在那之前你就攻击过我，因为我暗示摩根兴许来得太勤了。你叫我相信，母亲让他来，完全是为了你；可*如今*你说——”
+“你听着！”乔治说。“跟乔治舅舅谈过之后，我见到了*你*；你还说我心眼儿又窄又坏，竟当阿米莉亚舅妈说的那些闲话有几分是真的。你不认账。而且那还不是仅有的一回；在那之前你就攻击过我，因为我暗示摩根兴许来得太勤了。你叫我相信，母亲让他来，完全是为了你；可*如今*你说——”
 
-“我也这么看，”范妮凄凄惨惨地打断她。“我看他来的用意，看我至少不比看别的什么少——有那么*一阵*，看着也真像那么回事。反正他喜欢跟我跳舞。他跟我跳的，不比跟她跳的少；一举一动，都仿佛他冲我来的意思，至少不比冲她少。他*确实*好些举动都装得挺像——要不是威尔伯死了——”
+“我也这么看，”范妮凄凄惨惨地打断他。“我看他来的用意，看我至少不比看别的什么少——有那么*一阵*，看着也真像那么回事。反正他喜欢跟我跳舞。他跟我跳的，不比跟她跳的少；一举一动，都仿佛他冲我来的意思，至少不比冲她少。他*确实*好些举动都装得挺像——要不是威尔伯死了——”
 
 “你告诉过我，*根本*没有什么闲话。”
 
@@ -6424,7 +6481,7 @@ Fanny lifted her hands, clenched them, and struck them upon her knees. “Yes; i
 
 “什么！”
 
-“你也知道，这种事没人会跑去告诉人家家里人。你总不至于当真有人会跑去对乔治·安伯森舅舅说，他妹妹正招人闲话吧？或是当真会有谁来跟*我*说许多？”
+“你也知道，这种事没人会跑去告诉人家家里人。你总不至于当真有人会跑去对乔治·安伯森说，他妹妹正招人闲话吧？或是当真会有谁来跟*我*说许多？”
 
 “你告诉过我，”乔治狠狠地说，“母亲除了给你当女伴，从没单独见过他。”
 
@@ -6656,9 +6713,10 @@ His eyes rested a second or two longer upon the Fountain of Neptune, not an enli
 He decided that he needed no hat for the sort of call he intended to make, and went forward hurriedly. Mrs. Johnson was at home, the Irish girl who came to the door informed him, and he was left to await the lady, in a room like an elegant well—the Johnsons' "reception room": floor space, nothing to mention; walls, blue calcimined; ceiling, twelve feet from the floor; inside shutters and gray lace curtains; five gilt chairs, a brocaded sofa, soiled, and an inlaid walnut table, supporting two tall alabaster vases; a palm, with two leaves, dying in a corner.
 
 ===Chinese===
-乔治脱下晨衣，戴上硬领、系起领带，手指抖得厉害，领带结得不像他往常那样成功；随后他抓起外衣和背心，人还在穿戴的过程里就出了房门，一面奔下前楼梯朝大门去，一面扣着扣子。直到走到街心，他才发觉忘了帽子；他犹疑不定地停了片刻，目光无缘无故地荡到了尼普顿喷泉（Fountain of Neptune）上。这尊雕工过于繁复的雕像的铸铁仿制品，就立在下一个街角，是多年前规划新城区时少校安放在那里的。街角依着那座大八角形水池的轮廓削出，这对马拉车马算不上多大不便，对飞驰的汽车却是桩祸事；就在乔治望着的时候，一辆汽车来得太急，绕过喷泉时一个危险的侧滑，才算保住了自己。这一滑正合乔治的心意，不过他更乐意看见那车整个儿翻掉，因为就在这会儿，他正咒遍天底下的汽车，巴望它们统统遭殃完蛋。
 
-他的目光又在尼普顿喷泉上多停了一两秒——纵有秋暮薄霭遮掩，那也不是什么提神的景致。一年多来，喷泉里没有流过一滴水：水管接头断了，少校对修复一事支吾推脱，哪怕外孙提醒他，干喷泉就跟干鱼一样快活不起来，也无济于事。烟痕道道、麻点上千，至少让尼普顿得了个名目——麻风；陪侍他的那几尊美人鱼，倒也始终如一，把这病个个染上了；他的三叉戟更是伤情至深，连齿尖都掉了个精光。总而言之，这件笨重艺术造就的笨重作品，熏得焦黑，疮痂遍布，裂纹纵横，簌簌剥落，落在乔治·安伯森·米纳弗（George Amberson Minafer）烦乱的眼里，好不凄惨；它眼下这副疯相，说不定还给他自己的疯添了微末的一分。不过他自己的疯本就够用，无须添补；他站在那里，望着约翰逊家的房子和它两侧的那些房子——那一排下三烂的住处，他曾认定可憎至极；那天他站在外祖父的院子里瞪着它们，正是在听了阿米莉亚姑妈说起有关他母亲的“闲话”之后。
+乔治脱下晨衣，戴上硬领、系起领带，手指抖得厉害，领带结得不像他往常那样成功；随后他抓起外衣和背心，人还在穿戴的过程里就出了房门，一面奔下前楼梯朝大门去，一面扣着扣子。直到走到街心，他才发觉忘了帽子；他犹疑不定地停了片刻，目光无缘无故地荡到了尼普顿喷泉（Fountain of Neptune）上。这尊雕工过于繁复的雕像的铸铁仿制品，就立在下一个街角，是多年前规划新城区时少校安放在那里的。街角依着那座大八角形水池的轮廓削出，这对马拉车辆算不上多大不便，对飞驰的汽车却是桩祸事；就在乔治望着的时候，一辆汽车来得太急，绕过喷泉时一个危险的侧滑，才算保住了自己。这一滑正合乔治的心意，不过他更乐意看见那车整个儿翻掉，因为就在这会儿，他正咒遍天底下的汽车，巴望它们统统遭殃完蛋。
+
+他的目光又在尼普顿喷泉上多停了一两秒——纵有秋暮薄霭遮掩，那也不是什么提神的景致。一年多来，喷泉里没有流过一滴水：水管接头断了，少校对修复一事支吾推脱，哪怕外孙提醒他，干喷泉就跟干鱼一样快活不起来，也无济于事。烟痕道道、麻点上千，至少让尼普顿得了个名目——麻风；陪侍他的那几尊美人鱼，倒也始终如一，把这病个个染上了；他的三叉戟更是伤情至深，连齿尖都掉了个精光。总而言之，这件笨重艺术造就的笨重作品，熏得焦黑，疮痂遍布，裂纹纵横，簌簌剥落，落在乔治·安伯森·米纳弗（George Amberson Minafer）烦乱的眼里，好不凄惨；它眼下这副疯相，说不定还给他自己的疯添了微末的一分。不过他自己的疯本就够用，无须添补；他站在那里，望着约翰逊家的房子和它两侧的那些房子——那一排下三烂的住处，他曾认定可憎至极；那天他站在外祖父的院子里瞪着它们，正是在听了阿米莉亚舅妈说起有关他母亲的“闲话”之后。
 
 他断定，就他打算行的这种拜访而言，无须帽子，便匆匆往前走去。约翰逊太太（Mrs. Johnson）在家——应门的爱尔兰姑娘告诉他一声，便把他撂下，让他在一间好似雅致深井的屋子里恭候这位太太：这就是约翰逊家的“接待室”——地面面积，不值一提；墙壁，蓝色水浆涂料；顶棚，离地十二英尺；内层百叶板，灰色蕾丝窗帘；五把镀金椅，一张织锦面沙发，已见污渍，还有一张细木镶嵌的胡桃木小桌，托着两只高高的雪花石膏瓶；一株棕榈，两片叶子，正在角落里枯死。
 
@@ -6762,9 +6820,10 @@ Again he interrupted. "My aunt has told me what the conversation virtually was, 
 "I beg your pardon."
 
 ===Chinese===
+
 “这个我很快就会照办，可首先我要知道——”
 
-“只要您记得安安静静地问，您想知道什么，我都乐意奉告。我还要斗胆提醒您：同您姑妈谈论这个题目，我有充分的权力。别人可未必这样体贴，未必像我一样，把议论限于只向一位家庭成员道出的宽厚之见。别人——”
+“只要您记得安安静静地问，您想知道什么，我都乐意奉告。我还要斗胆提醒您：同您姑妈谈论这个题目，我有充分的权利。别人可未必这样体贴，未必像我一样，把议论限于只向一位家庭成员道出的宽厚之见。别人——”
 
 “别人！”不幸的乔治恶狠狠地重复道。“我要打听的就是这个——这些别人！”
 
@@ -6836,7 +6895,8 @@ Three minutes later, disheveled and perspiring, but cold all over, he burst into
 "I've just come from Mrs. Johnson's—across the street," George panted.
 
 ===Chinese===
-三分钟后，他鬓发蓬乱、汗透衣衫，却又遍体冰凉，看也不看有没有人就闯进了少校家乔治舅舅的房间。乔治舅舅正在穿衣。
+
+三分钟后，他鬓发蓬乱、汗透衣衫，却又遍体冰凉，敲也不敲门就闯进了少校家乔治舅舅的房间。乔治舅舅正在穿衣。
 
 “老天爷，小乔治！”他叫道。“出什么事了？”
 
@@ -7080,13 +7140,12 @@ Another silence seemed blanker than those which had preceded it, and finally her
 “Good night.”
 
 ===Chinese===
+
 “我这就去睡了，”他说，“晚安。”
 
 又是一阵沉默，比先前哪一阵都显得更空茫；末了她终于出声——声音也是空茫的。
 
 “晚安。”
-
----
 
 ===Original===
 After he was in bed his thoughts became more tumultuous than ever; while among all the inchoate and fragmentary sketches of this dreadful day, now rising before him, the clearest was of his uncle collapsed in a big chair with a white tie dangling from his hand; and one conviction, following upon that picture, became definite in George’s mind: that his Uncle George Amberson was a hopeless dreamer from whom no help need be expected, an amiable imbecile lacking in normal impulses, and wholly useless in a struggle which required honour to be defended by a man of action.
@@ -7118,9 +7177,10 @@ He wrapped the picture in a sheet of newspaper, put it under his arm, and, leavi
 The house was quiet, though once or twice he heard his mother and Fanny moving about upstairs, and a ripple of song in the voice of Isabel—a fragment from the romantic ballad of Lord Bateman.
 
 ===Chinese===
+
 早餐照例送到他房里来；可他并没有像往常那样，对着那托盘精致的吃食来一场健康人的扫荡：吃食原封未动，他全靠咖啡支撑——一连四杯，把那只亮闪闪的小渗滤壶里有点价值的东西吸了个精光。这当口，他听见有人唤母亲去门厅里接电话，那地方离他的房门不远；随后是她应答的声音：“是我？哦，是你呀！我自然要去！……当然。……那么我等你三点左右来……好，到时候见。”几分钟以后，他听见她在自己窗下同什么人说话；朝外一望，见她正指挥人把一方小花坛里的花木挪到少校的温室里去过冬。她身上自有一股爽利劲儿；转身进屋时，她同少校的花匠说着句把话，快活地笑出声来——她这份浑不在意的快活，落在她儿子眼里，可怖已极。
 
-他走到书桌前，在抽屉里那堆乱糟糟的东西中翻寻，取出一张没有装框的父亲大照片，久久地、可怜巴巴地凝望着，末了，热泪涌上了眼眶。说来奇怪，在这场迟来的父子相会里，威尔伯那张没个正经的面孔竟显得意味深长起来，竟染上一种含着责备的高贵气——然而，就眼下情势而论，天底下再没有比这更自然的事了：乔治生前对父亲原不过略略在意，如今父亲死了，他便开始把他奉作神明。“可怜的爸爸！可怜的爸爸！”儿子泣不成声地低语，“可怜的人，幸亏你不知道！”
+他走到书桌前，在抽屉里那堆乱糟糟的东西中翻寻，取出一张没有装框的父亲大照片，久久地、可怜巴巴地凝望着，末了，热泪涌上了眼眶。说来奇怪，在这场迟来的父子相会里，威尔伯那张平平无奇的面孔竟显得意味深长起来，竟染上一种含着责备的高贵气——然而，就眼下情势而论，天底下再没有比这更自然的事了：乔治生前对父亲原不过略略在意，如今父亲死了，他便开始把他奉作神明。“可怜的爸爸！可怜的爸爸！”儿子泣不成声地低语，“可怜的人，幸亏你不知道！”
 
 他把照片用一张报纸裹起，夹在腋下，慌急而蹑足地出了家门，进城到一家银器匠的铺子里，花六十美元给照片配了一只垂花饰辉煌夺目的银框。午饭又是拿咖啡打发的；两点钟，他抱着装了框的照片回到家里，把它安放在图书室的中央桌上——那是伊莎贝尔、范妮和他自己待得最多的屋子。随后他走到那间长长的“接待室”的一扇前窗边，隔着网眼帘子坐着，朝外望。
 
@@ -7368,6 +7428,7 @@ But she clung to him savagely. “No, you don’t, Georgie Minafer! You’ll kee
 “I won’t! You come back here! You’ll come upstairs and let them alone; that’s what you’ll do!” And with such passionate determination did she clutch and tug, never losing a grip of him somewhere, though George tried as much as he could, without hurting her, to wrench away—with such utter forgetfulness of her maiden dignity did she assault him, that she forced him, stumbling upward, to the landing.
 
 ===Chinese===
+
 乔治扭过头，越过肩膀狠狠瞪了她一眼。“你回你自己屋里去！”他说着便开始下楼；可范妮猜到了他的用意，抢先冲下楼梯，一把抓住他的胳膊，拦住他。
 
 “你不是要进*那屋*去吧？”她哑着嗓子悄声说。“你可不敢——”
@@ -7378,7 +7439,7 @@ But she clung to him savagely. “No, you don’t, Georgie Minafer! You’ll kee
 
 “你放开——”
 
-“偏不放！你回到这儿来！你得上楼去，别去搅和他们；你就得这么办！”她那样拼死拼活地又抓又拽，任凭乔治在不弄疼她的限度内怎样挣脱，身上总有一样被他攥在她手里不放；她全然忘了闺秀的体统，就这样朝他扑打过去，直逼得他跌跌撞撞地倒退上了平台。
+“偏不放！你回到这儿来！你得上楼去，别去搅和他们；你就得这么办！”她那样拼死拼活地又抓又拽，任凭乔治在不弄疼她的限度内怎样挣脱，身上总有一样被她攥在手里不放；她全然忘了闺秀的体统，就这样朝他扑打过去，直逼得他跌跌撞撞地倒退上了平台。
 
 ===Original===
 “Of all the ridiculous—” he began furiously; but she spared one hand from its grasp of his sleeve and clapped it over his mouth.
@@ -7410,7 +7471,8 @@ But Fanny went on, always taking care to keep her voice from getting too loud, i
 Fanny wrung her hands. “I did a terrible thing!” she lamented. “Now that it’s done and too late I know what it *was*! I didn’t have sense enough just to let things go on. I didn’t have any business to interfere, and I didn’t *mean* to interfere—I only wanted to talk, and let out a little! I did think you already knew everything I told you. I did! And I’d rather have cut my hand off than stir you up to doing what you *have* done! I was just suffering so that I wanted to let out a little—I didn’t mean any real harm. But now I *see* what’s happened—oh, I was a fool! I hadn’t any business interfering. Eugene never would have looked at me, anyhow, and, oh, why couldn’t I have seen that before! He never came here a single time in his life except on her account, never! and I might have let them alone, because he wouldn’t have looked at me even if he’d never seen Isabel. And they haven’t done any harm: she made Wilbur happy, and she was a true wife to him as long as he lived. It wasn’t a crime for her to care for Eugene all the time; she certainly never *told* him she did—and she gave me every chance in the world! She left us alone together every time she could—even since Wilbur died—but what was the use? And here I go, not doing myself a bit of good by it, and just”—Fanny wrung her hands again—“just ruining them!”
 
 ===Chinese===
-可范妮只顾说下去，尽管悲愤已极，却始终留意不让嗓门高得过了头。“你当我想到过，你会跑到约翰逊太太家去那样当众出丑？嗐，今天早上我见着她了！她不肯跟我说话，可我回来的路上碰见了乔治·安伯森舅舅，他把你在那边干的事统统告诉我了！还有，你当我想到过，你今天下午会在这儿对尤金做出那种事？嗐，那个我也知道了！我从前卧室临街的窗口往外看，看见他坐车来了，待了一会儿又走了，我就知道你到门口去过。他当然要为这事去找乔治·安伯森舅舅，所以乔治舅舅才来了。如今他只好把整件事原原本本告诉伊莎贝尔，你倒还要闯进去搅和——天知道要搅出什么来！你待在这儿，让她哥哥去告诉她；他总还知道体贴她！”
+
+可范妮只顾说下去，尽管悲愤已极，却始终留意不让嗓门高得过了头。“你当我想到过，你会跑到约翰逊太太家去那样当众出丑？嗐，今天早上我见着她了！她不肯跟我说话，可我回来的路上碰见了乔治·安伯森，他把你在那边干的事统统告诉我了！还有，你当我想到过，你今天下午会在这儿对尤金做出那种事？嗐，那个我也知道了！我从前卧室临街的窗口往外看，看见他坐车来了，待了一会儿又走了，我就知道你到门口去过。他当然要为这事去找乔治·安伯森，所以乔治才来了。如今他只好把整件事原原本本告诉伊莎贝尔，你倒还要闯进去搅和——天知道要搅出什么来！你待在这儿，让她哥哥去告诉她；他总还知道体贴她！”
 
 “我猜你觉得我不体贴！”乔治说，摆出挑战的架势；听了这话，范妮讥诮地冷笑一声。
 
@@ -7940,7 +8002,7 @@ Her manner persisted in being inconsequent. “Why, no,” she said. “I just t
 
 “哼，在你听来，兴许算得上好笑，”他辛酸地说，“单拿开头来说吧：你走的时候，连个信儿都不给我；一个字也没有——一行字也没有——”
 
-她那没个正经的神气依旧不改。“咦，是没有哇，”她说，“我不过一溜烟儿跑开，串门子去了。”
+她那漫不经心的神气依旧不改。“咦，是没有哇，”她说，“我不过一溜烟儿跑开，串门子去了。”
 
 ===Original===
 
@@ -8122,7 +8184,7 @@ But Lucy remained where she was until he was out of sight. Then she went slowly 
 
 他脚步沉重地转身走了，过了一会儿，又回过头去望了一眼。她并没有继续赶路，只是站在原地看着他；那副漫不经心而又亲切的笑容，一直挂到最后一步；这会儿，见他回头，她又欢欢喜喜地朝他挥着那只小手，越发显出友好的浑不在意——只是兴许带着一丝极淡的心不在焉，仿佛她已开始惦记那桩把她引到城里来的差事了。
 
-在他心里，乔治早已把她解释了个明白——解释得自己好不酸楚：八成是哪个金发的纨绔小子，她是在那阵‘快活到了顶’的日子里结识的！于是他怒冲冲地大步向前，不再回头。
+在他心里，乔治早已把她解释了个明白——解释得自己好不酸楚：八成是哪个金发的纨绔小子，她是在那阵“快活到了顶”的日子里结识的！于是他怒冲冲地大步向前，不再回头。
 
 可露西待在原地没动，直到他的身影望不见了。然后，她慢慢走进那家药房——在乔治想来，那原是他自己兴许能讨到一服提神药的地方。
 
@@ -8186,9 +8248,10 @@ She shook the picture out of her eyes indignantly, then came and sat before her 
 She played no *marche funèbre* upon her piano, even though Chopin’s romantic lamentation was then at the top of nine-tenths of the music-racks in the country, American youth having recently discovered the distinguished congeniality between itself and this deathless bit of deathly gloom. She did not even play “Robin Adair”; she played “Bedelia” and all the new cakewalks, for she was her father’s housekeeper, and rightly looked upon the office as being the same as that of his heart-keeper. Therefore it was her affair to keep both house and heart in what state of cheerfulness might be contrived. She made him “go out” more than ever; made him take her to all the gaieties of that winter, declining to go herself unless he took her, and, though Eugene danced no more, and quoted Shakespeare to prove all lightfoot caperings beneath the dignity of his age, she broke his resolution for him at the New Year’s Eve “Assembly” and half coaxed, half dragged him forth upon the floor, and made him dance the New Year in with her.
 
 ===Chinese===
+
 然而第二天，六点钟——范妮告诉过她，这是乔治同他母亲动身远行的时辰——壁炉架上那只小钟敲响的时候，露西伸手碰了碰炉架上那块燎痕。做过这古怪的、无意识的一抚之后，她走到窗前，立在两层帘幕之间，望向外头十一月的寒暮；尽管她胸中有一切推理的、明理的力量，一阵孤寂之痛还是戳穿了她的心。窗下那条黯淡的街，对过那些黑魆魆的房子，连那片迷蒙的空气本身——看上去都空空落落，又冷，又（顶要紧的）索然无味。有一种比十一月暮色更阴沉的东西，把它们原有的颜色收了去，给它们添上那副被撇下的神情。
 
-身后炉火摇曳一亮，忽然照出窗外一小群飞舞的细雪正扑向窗玻璃；刹那间，她感到自己正被拖着一驾断坏的轻便雪橇从雪堆里穿过，一个男孩的手臂环抱着她——那男孩骄纵、英俊、征服欲太盛，却拼命想叫伤都落在自己身上，好教她一丝一毫的凶险也沾不着。
+身后炉火摇曳一亮，忽然照出窗外一小群飞舞的细雪正扑向窗玻璃；刹那间，她感到自己正压在断坏的轻便雪橇底下，被拖着穿过雪堆，一个男孩的手臂环抱着她——那男孩骄纵、英俊、征服欲太盛，却拼命想叫伤都落在自己身上，好教她一丝一毫的凶险也沾不着。
 
 她愤然把这幅图景从眼前甩掉，过来在炉火前坐下，久久久久地望着那烧黑的壁炉架。她没有叫人把壁炉架重新漆过——既然没有漆，倒不如把他那些照片留着好了。人忘得了手上那道疤是怎么来的，忘不了墙上那道疤是怎么来的。
 
@@ -8238,7 +8301,8 @@ Amberson laughed ruefully, and Fanny Minafer asked how the Major could have mana
 “I said it was a ‘*painful* satisfaction,’ Fanny,” he explained. “The property has gone down in value, and they assessed it lower than they did fifteen years ago.”
 
 ===Chinese===
-五座新房子，密密匝匝地盖在从前安伯森公馆那片雅致草坪上，看上去却不新。落成才一年，就已经旧到了头，再旧也旧不到哪里去；其中两座空着，从没租出去过——少校（the Major）在公寓楼这件事上看走了眼，这一错铸得凄惨。“他猜错了，”乔治·安伯森（George Amberson）说。“他猜错，偏偏又错在节骨眼上！住独门独院比住公寓费事；煤烟灰尘浓得像新城区这地方，女人家受不住。人们迷公寓迷得发疯——只可惜他没能及时看出来。可怜的人！他差不多夜夜守着那盏老式煤气吊灯，啃他的账簿——你们知道，他至今还不肯让人把公馆凿墙布线。不过今年春天，他有一样痛苦的满足：他把税额压下来了！”
+
+五座新房子，密密匝匝地盖在从前安伯森公馆那片雅致草坪上，看上去却不新。落成才一年，就已经旧到了头，再旧也旧不到哪里去；其中两座空着，从没租出去过——少校（the Major）在公寓楼这件事上看走了眼，这一错铸得凄惨。“他猜错了，”乔治·安伯森（George Amberson）说。“他猜错，偏偏又错在节骨眼上！住独门独院比住公寓费事；煤烟灰尘浓得像新城区这地方，女人家受不住。人们迷公寓迷得发疯——只可惜他没能及时看出来。可怜的人！他差不多夜夜守着那盏老式煤气吊灯，啃他的账簿——你知道，他至今还不肯让人把公馆凿墙布线。不过今年春天，他有一样痛苦的满足：他把税额压下来了！”
 
 安伯森苦笑了一声；范妮·米纳弗问少校是怎样弄成这么一桩省俭的。那是他们那位侄儿同他母亲离家在外的第三个夏天，一个傍晚，两人坐在伊莎贝尔家的阳台上；话头正转到安伯森家的财务上。
 
@@ -8272,9 +8336,10 @@ He sighed; and both were silent, looking out at the long flares of the constantl
 “I wish you would,” said Fanny. “He probably knows exactly how much profit there would be in this.”
 
 ===Chinese===
+
 “哦，是啊，连亲爱的老弗兰克也染上热病了，”安伯森笑道。“他疯起来不比哪个差。他也跟我讲过他插手的那项发明。‘几百万的赚头！’一种全新的电头灯，比迄今什么都强——‘全美国的汽车*非*装它不可’，诸如此类。他要把攒下的家当一半砸进去；说实在的，他差点说动我去求父亲‘给我垫本’，好让我也下海。可怜的父亲！他从前垫过！我想只要我狠得下心开口，他还会再垫；这东西看着也确实是桩好买卖，虽然老弗兰克多半是*乐观*得过了头。不管怎样，我一直在盘算这事。”
 
-“我也在盘算，”范妮承认了。“他好像一口咬定，头一年就能生利两成半，往后更是大赚特赚；我那点小本钱，如今才生四厘。凡跟汽车沾边的东西，人们*确乎*都在从中发着大财，倒真叫人觉得仿佛——”她顿住了。“反正，我告诉他我要好好想一想的。”
+“我也在盘算，”范妮承认了。“他好像一口咬定，头一年就能生利百分之二十五，往后更是大赚特赚；我那点小本钱，如今才生百分之四。凡跟汽车沾边的东西，人们*确乎*都在从中发着大财，倒真叫人觉得仿佛——”她顿住了。“反正，我告诉他我要好好想一想的。”
 
 “那咱们俩没准儿就成了合伙人，还成了百万富翁，”安伯森笑道。“我想去问问尤金的意见。”
 
@@ -8306,13 +8371,12 @@ Amberson, in his wearier way, shared her excitement, and in the winter, when the
 “When they come home!” she echoed sorrowfully—and it was a phrase which found an evasive echo in Isabel’s letters. In these letters Isabel was always planning pleasant things that she and Fanny and the Major and George and “brother George” would do—when she and her son came home. “They’ll find things pretty changed, I’m afraid,” Fanny said. “If they ever do come home!”
 
 ===Chinese===
+
 安伯森带着他那副更倦怠的做派，也一样兴奋；入冬，开发公司组成了，他把给范妮印得煞有介事的股票送上门去，又拾起了当初两人头一回说起这盏新灯时许下的种种预言。
 
 “咱们俩这就算合伙人当定了，”他笑道。“来，加把劲，赶在伊莎贝尔和小乔治回家之前，先当上百万富翁。”
 
 “等他们回家的时候！”她怏怏地应了一声——而这句话，在伊莎贝尔的信里也能觅着一个躲闪的回声。那些信里，伊莎贝尔总在盘算，等她母子回来，她同范妮、同少校、同乔治、同“乔治哥哥”要做的种种乐事。“只怕他们回来，会觉着样样都变了，”范妮说。“要是他们当真回得来的话！”
-
----
 
 ===Original===
 Amberson went over, the next summer, and joined his sister and nephew in Paris, where they were living. “Isabel does want to come home,” he told Fanny gravely, on the day of his return, in October. “She’s wanted to for a long while—and she ought to come while she can stand the journey—” And he amplified this statement, leaving Fanny looking startled and solemn when Lucy came by to drive him out to dinner at the new house Eugene had just completed.
@@ -8608,7 +8672,7 @@ Amberson made no answer.
 
 ===Chinese===
 
-钟点一个一个过去，床上那位老人有时会轻轻打起鼾来，忽而又猛地停住，挣动着像要起身，乔治·安伯森便伸手按住他的肩膀，低声安慰一句半句。时不时地，叔侄两个总有一个踮着脚尖走进走廊，朝伊莎贝尔的房间望一眼，再踮着脚尖回来，另一个便形容枯槁地望着他。
+钟点一个一个过去，床上那位老人有时会轻轻打起鼾来，忽而又猛地停住，挣动着像要起身，乔治·安伯森便伸手按住他的肩膀，低声安慰一句半句。时不时地，舅甥两个总有一个踮着脚尖走进走廊，朝伊莎贝尔的房间望一眼，再踮着脚尖回来，另一个便形容枯槁地望着他。
 
 有一回，乔治喘着气，嘴硬道：“纽约那位医生说过，她*兴许*会好起来的！你不知道他这么说过？你不知道他说她兴许会好？”
 
@@ -8716,7 +8780,8 @@ Miss Fanny looked away. “It died down before long, I think,” she said nervou
 “I don’t know,” said Fanny, still averting her troubled eyes. “Things are so changed here, George. The other people you speak of—one hardly knows what’s become of them. Of course not a great many were doing the talking, and they—well, some of them are dead, and some might as well be—you never see them any more—and the rest, whoever they were, are probably so mixed in with the crowds of new people that seem never even to have heard of *us*—and I’m sure we certainly never heard of *them*—and people seem to forget things so soon—they seem to forget anything. You can’t imagine how things have changed here!”
 
 ===Chinese===
-“不，”范妮打断她。“她死了。你走后约莫六个星期，有一天她中风，一下子就死了。我信里没提这件事，因为我不想——我以为——”
+
+“不，”范妮打断他。“她死了。你走后约莫六个星期，有一天她中风，一下子就死了。我信里没提这件事，因为我不想——我以为——”
 
 “那么，*旁的*人还会接着来。*他们*会——”
 
@@ -8834,13 +8899,14 @@ Miss Fanny grew pink. “But it *must* go right!” she protested. “We saw wit
 The pink of Fanny’s cheeks became deeper. “But isn’t that man going to *do* anything to remedy it? Can’t he try to—”
 
 ===Chinese===
+
 “可你想想我们那次在路上试验，那时我们——”
 
 “那次试验是妙极了，”他承认。“那位发明家一席宏论，说得我们心花怒放，你、我，还有弗兰克·布朗森，一路旋风似的连夜疾驰，那份速度真叫人心惊肉跳。那是一种叫人陶醉的感觉：我们让灯光灌醉了——灯光，还有音乐。那次兜风我们万万不可忘记：凉风吻着我们的脸，道路朝前照亮好几英里。万万不可忘记，我们也永远不会忘记。它的代价——”
 
 “可总得想个办法呀。”
 
-“正是，非想不可！*我*的‘那件事’嘛，看来就是把表落在我叔父家了。幸好，你——”
+“正是，非想不可！*我*的‘那件事’嘛，看来就是把表押进当铺了。幸好，你——”
 
 范妮脸上的红晕更深了。“可那个人就不打算*做*点什么补救补救吗？他不能想法子——”
 
@@ -8974,11 +9040,12 @@ Amberson himself, however, had not even a “tiny bit”; though he got his cons
 Amberson declined. “One thing I’ll say for you, young George; you haven’t a stingy bone in your body. That’s the Amberson stock in you—and I like it!”
 
 ===Chinese===
+
 小乔治的那“一丁点儿”，是六百美元，出自变卖他母亲家具的进项；那份“一丁点儿大的薪水”，则是每周八美元，由老弗兰克·布朗森（Frank Bronson）付给他，聘他做文书兼习法学生。老弗兰克原想给少校的外孙多出些；可自从那位顶好的主顾故去，又加上他自己吃汽车车灯的那场惊吓，他不敢确定自己还能多付工钱，同时又清了自己食宿那几笔小账。乔治傲气十足地受了聘，倒也从此卸下了他舅舅心上的一副担子。
 
 不过，乔治·安伯森自己，可是连“一丁点儿”也没有；虽说他到底得了那纸领事任命；要动身赴任，他却发觉不得不向外甥那六百美元里，借去两百。“这让我难受极了，乔治，”他说。“可我总得先到那边，把薪水领起来才行。当然，尤金（Eugene）说什么都肯帮，说实话他也正想帮，只是我觉得——唉——在这种光景之下——”
 
-“万万不能！”乔治涨红了脸嚷道。“我不能想象我们家的人——”他顿住了，觉得犯不上解释：‘我们家’不该把人拒之门外，回头倒又去领人家的情。“我倒希望你多拿些去。”
+“万万不能！”乔治涨红了脸嚷道。“我不能想象我们家的人——”他顿住了，觉得犯不上解释：“我们家”不该把人拒之门外，回头倒又去领人家的情。“我倒希望你多拿些去。”
 
 乔治·安伯森不肯多要。“有你一样，我得说说你，小乔治；你这副身骨里，找不出一根吝啬的骨头。这是你身上安伯森家的血气——我喜欢！”
 
@@ -9064,11 +9131,12 @@ He began to realize it now, as he wandered about the dismantled house; he was fa
 But at “dinner” he decided to put off telling Fanny of his plan until later: she was so nervous, and so distressed about the failure of her efforts with sweetbreads and macaroni; and she was so eager in her talk of how comfortable they would be “by this time tomorrow night.” She fluttered on, her nervousness increasing, saying how “nice” it would be for him, when he came from work in the evenings, to be among “nice people—people who know who we *are*,” and to have a pleasant game of bridge with “people who are really old friends of the family.”
 
 ===Chinese===
-空虚也在那里等着；门一关上，响声在四壁空空的屋子里回荡。楼下的家具，只剩饭厅里一张厨房用的桌子——范妮留着它“吃正餐”，她这么说；可这顿饭要她自己下厨、自己端上，乔治对她给它起的这个名目，未免存疑。楼上，她留下了自己那套家具；乔治呢，自己的东西全送去拍卖了，一直住在母亲的房里。伊莎贝尔的房间还照原样，只是那套家具，明早要连同范妮的一起，搬往新的住处。范妮不但替自己作了安排，也替外甥作了安排：她在一家公寓楼里寻着一处三室的“小厨房公寓”（kitchenette apartment），她几位老朋友就在那里安了家——都是些一度“知名”的市民留下的年迈遗孀，和别的退休闲人。各家的小厨房，自做早饭午饭；楼下一层备着一顿包饭的晚餐；饭后打桥牌，一打一晚上——这一条，对范妮自有莫大的魔力。她“全安排妥了”，她这样禀报，又惴惴地讨一句嘉许，问她这些事上算不算显出了“很会当家”。乔治心不在焉地应着，没去想她说了什么，也没想到这一应，把自己应进了什么。
+
+空虚也在那里等着；门一关上，响声在四壁空空的屋子里回荡。楼下的家具，只剩饭厅里一张厨房用的桌子——范妮留着它“吃正餐”，她这么说；可这顿饭要她自己下厨、自己端上，乔治对她给它起的这个名目，未免存疑。楼上，她留下了自己那套家具；乔治呢，自己的东西全送去拍卖了，一直住在母亲的房里。伊莎贝尔的房间还照原样，只是那套家具，明早要连同范妮的一起，搬往新的住处。范妮不但替自己作了安排，也替侄子作了安排：她在一家公寓楼里寻着一处三室的“小厨房公寓”（kitchenette apartment），她几位老朋友就在那里安了家——都是些一度“知名”的市民留下的年迈遗孀，和别的退休闲人。各家的小厨房，自做早饭午饭；楼下一层备着一顿包饭的晚餐；饭后打桥牌，一打一晚上——这一条，对范妮自有莫大的魔力。她“全安排妥了”，她这样禀报，又惴惴地讨一句嘉许，问她这些事上算不算显出了“很会当家”。乔治心不在焉地应着，没去想她说了什么，也没想到这一应，把自己应进了什么。
 
 这会儿，他在拆空了的宅子里踱来踱去，才开始回过味来。同范妮住进一处“三室的公寓”，早饭午饭跟她一道吃（由她本人在“小厨房”里做），晚饭吃包饭——在“那么雅致的一间殖民地式饭厅”（范妮的说法）里，占一张小圆桌，一张单归他们俩的小圆桌，四周环着十几张小圆桌，各归各的那些破落人家的遗老遗少，也是单占的——这一层他肯不肯，他自己远没有把握。变化迫在眉睫，乔治这才头一回，把自己要过的是什么日子，一幅一幅在心里描画出来；这一描画，把他吓着了。他断定这样的日子简直没法忍受，到底世上还剩下几样东西，是他万万受不住的。于是他打定主意，“正餐”桌上跟姑妈提，说他宁可求布朗森行个方便，容他把一张沙发床、一口箱子和一只折叠的橡皮浴盆，安置在事务所后面那间黑屋子里，隔一道屏风。乔治觉得，那要舒坦得多；饭可以上馆子吃，何况如今他想要的，差不多也就是一杯咖啡了。
 
-可到了“正餐”桌上，他改了主意，打算把这套办法往后放一放再说：她那么心神不宁，又为小牛胰和通心粉都做了砸了而那么伤心；谈起“明儿这个时辰”他们会过得多舒服，她又谈得那么起劲。她絮絮地扑腾着，神经越发绷得紧，说晚上他下了班回去，身边围着“上等人——知道我们*是谁*的人”，那该有多“好”；又能同“真正是家里的老朋友”的人们，痛痛快快打几局桥牌。
+可到了“正餐”桌上，他改了主意，打算把这套办法往后放一放再说：她那么心神不宁，又为小牛胰和通心粉都做砸了而那么伤心；谈起“明儿这个时辰”他们会过得多舒服，她又谈得那么起劲。她絮絮地扑腾着，神经越发绷得紧，说晚上他下了班回去，身边围着“上等人——知道我们*是谁*的人”，那该有多“好”；又能同“真正是家里的老朋友”的人们，痛痛快快打几局桥牌。
 
 ===Original===
 When they stopped probing among the scorched fragments she had set forth, George lingered downstairs, waiting for a better opportunity to introduce his own subject, but when he heard dismaying sounds from the kitchen he gave up. There was a crash, then a shower of crashes; falling tin clamoured to be heard above the shattering of porcelain; and over all rose Fanny’s wail of lamentation for the treasures saved from the sale, but now lost forever to the “kitchenette.” Fanny was nervous indeed; so nervous that she could not trust her hands.
@@ -9158,9 +9226,10 @@ He interrupted quietly, though at her phrase, “the little new home,” his pun
 He stopped in amazement: no chair had been left in the kitchen, but Fanny gave a despairing glance around her, in search of one, then sank abruptly, and sat flat upon the floor.
 
 ===Chinese===
+
 “呃——呃——”她嗫嚅着；可她知道他要说什么，这也正是她近来愈来愈心神不定的缘故。“要不——兴许——兴许咱们顶好先把那些——那些东西搬到小小的新家去，乔治。咱们先——”
 
-他静静地截住了她的话头；只是听到她那句‘小小的新家’，一阵剧烈的冲动攫住了他，只想放声喊上一嗓子，撒腿就跑。“我要说的，正是这个新住处。我来来回回想过了，主意已定。母亲房里的那些东西，我要你全数拿去用，替我收存着；那套小公寓，我信一定正合你的心意；多出来的那间卧室，兴许你还能邀一位女朋友来同住，跟你合摊开销。至于我自己，我另有了安排，不跟你去了。我想你未必怎么在意，我也看不出你*凭什么*要在意——我是说，特别在意。眼下这几天，不论哪一天，我都算不得什么叫人快活的伴儿。我想不出你，或是随便哪个旁人，会对我怀有多深的情分，所以——”
+他静静地截住了她的话头；只是听到她那句“小小的新家”，一阵剧烈的冲动攫住了他，只想放声喊上一嗓子，撒腿就跑。“我要说的，正是这个新住处。我来来回回想过了，主意已定。母亲房里的那些东西，我要你全数拿去用，替我收存着；那套小公寓，我信一定正合你的心意；多出来的那间卧室，兴许你还能邀一位女朋友来同住，跟你合摊开销。至于我自己，我另有了安排，不跟你去了。我想你未必怎么在意，我也看不出你*凭什么*要在意——我是说，特别在意。眼下这几天，不论哪一天，我都算不得什么叫人快活的伴儿。我想不出你，或是随便哪个旁人，会对我怀有多深的情分，所以——”
 
 他愕然收住了话：厨房里一把椅子也没剩下，范妮却绝望地朝四下里扫了一眼，像在寻一把椅子，随即猛地往下一沉，一屁股坐平在了地板上。
 
@@ -9186,7 +9255,8 @@ She stared at him with such a forlorn blankness as he had never seen. “I’d b
 “Certainly you would. You’d be using more of your money than—”
 
 ===Chinese===
-“哪儿能呢，范妮姑妈！”他分辩道。“起头儿那些日子，我多少要算你的一副担子。我每周挣八块钱，一个月三十二块上下。房租每月三十六块；包桌客饭一人一餐就要二十多块；这么一来，我那半份房租——十八块——一扣，薪水剩下的连个零头都不够，早饭午饭种种杂货我该摊的那一份，更没了着落。你瞧，这么着，你不但家务、厨下一肩全挑，掏的钱还得比我的多。”
+
+“哪儿能呢，范妮姑妈！”他分辩道。“起头儿那些日子，我多少要算你的一副担子。我每周挣八块钱，一个月三十二块上下。房租每月三十六块；包桌客饭每人每月就要超过二十二块；这么一来，我那半份房租——十八块——一扣，薪水剩下的连个零头都不够，早饭午饭种种杂货我该摊的那一份，更没了着落。你瞧，这么着，你不但家务、厨下一肩全挑，掏的钱还得比我的多。”
 
 她直瞪瞪地望着他，那副凄惶茫然的呆相，他生平未见。“我要掏——”她有气无力地说。“我要掏——”
 
@@ -9228,11 +9298,12 @@ She shook her head. “No, I haven’t told you anything.”
 “I *couldn’t* tell till I had to,” she said piteously. “I couldn’t till George Amberson went away. He couldn’t do anything to help, anyhow, and I just didn’t want him to talk to me about it—he’s been at me so much about not putting more in than I could afford to lose, and said he considered he had my—my word I *wasn’t* putting more than that in it. So I thought: What was the use? What was the use of going over it all with him and having him reproach me, and probably reproach himself? It wouldn’t do any good—not any good on earth.” She got out her lace handkerchief and began to cry. “Nothing does any good, I guess, in this old world. Oh, how tired of this old world I am! I didn’t know *what* to do. I just tried to go ahead and be as practical as I could, and arrange *some* way for us to live. Oh, I knew you didn’t want me, George! You always teased me and berated me whenever you had a chance from the time you were a little boy—you did *so*! Later, you’ve tried to be kinder to me, but you don’t want me around—oh, I can see *that* much! You don’t suppose I want to thrust myself on you, do you? It isn’t very pleasant to be thrusting yourself on a person you know doesn’t want you—but I knew you oughtn’t to be left all alone in the world; it isn’t good. I knew your mother’d want me to watch over you and try to have *something* like a home for you—I know she’d want me to do what I tried to do!” Fanny’s tears were bitter now, and her voice, hoarse and wet, was tragically sincere. “I tried—I tried to be practical—to look after your interests—to make things as nice for you as I could—I walked my heels down looking for a place for us to live—I walked and walked over this town—I didn’t ride one block on a streetcar—I wouldn’t use five cents no matter how tired I—Oh!” She sobbed uncontrollably. “Oh! and now—you don’t want—you want—you want to leave me in the lurch! You—”
 
 ===Chinese===
+
 “我知道，”她虚弱地说。“我对他也是这么说的。威尔伯的保险金一共有多少，他不知道，要不就是忘了；而我——哦，那看着实在是一条十拿九稳的路子，能把小钱滚成真正的家当——我还想着，乔治，万一哪天*你*用得着，我也好为你派上用场——眼前一片光明，我就索性想，索性全放进去吧。我真放了——除去末一回的利息，一个子儿不留——如今全蚀光了。”
 
 “我的老天爷！”乔治在光秃秃的地板上，踩着磨旧的木板来回踱起步来。“这样的事，你干吗偏挨到今天才说？”
 
-“不挨到非说不可的时候，我*开不了口*，”她凄凄惶惶地说。“乔治·安伯森舅舅没走，我开不了口。反正他也帮不上什么忙，我就是不愿听他为这件事来同我讲——为着‘放进去的钱别超过赔得起的数’，他念叨过我多少回，还说照他看，他手里有我的——我的许诺：我*并没*放进超过那个数的钱。于是我就想：有什么用呢？同他从头到尾翻腾一遍，惹他责备我，兴许还惹他责备他自己，有什么用呢？一点用处也没有——天底下一点用处也没有。”她掏出花边手帕，哭了起来。“我猜，在这个老世界上，做什么都不顶用。哦，这个老世界，我真是腻味透了！我不知道*怎么办*才好。我只顾硬着头皮往前走，能多实际就多实际，给咱们俩安排出*一条*过日子的路。哦，我知道你不要我，乔治！打你还是个小不点儿起，一得着机会你就打趣我、数落我——你*就是*这样！后来，你想法子待我温和些了，可你不愿意我在眼前——哦，单是这一点我*看得*出来！你总不至于当我乐意上赶着你吧？明知道人家不要你，偏要上赶着，那滋味可不怎么好受——可我知道，不该让你孤零零一个人撂在世上；那样不好。我知道你母亲会要我照看你，给你张罗个*多少像样*的家——我知道，我尽力想做的，正是她要我做的！”这时范妮的眼泪已是苦的了，嗓音又哑又湿，字字都是悲切切的真话。“我尽力了——我尽力做到实际——照应你的利益——凡事给你张罗到我能张罗到的最好——为给咱们寻个住处，我把鞋后跟都走塌了——我在这座城里走了一遍又一遍——一个街区的电车也没坐过——再累我也不肯使那五分钱——哦！”她抽抽噎噎，再也按捺不住。“哦！可如今——你不要——你要——你要撇下我不管！你——”
+“不挨到非说不可的时候，我*开不了口*，”她凄凄惶惶地说。“乔治·安伯森没走，我开不了口。反正他也帮不上什么忙，我就是不愿听他为这件事来同我讲——为着‘放进去的钱别超过赔得起的数’，他念叨过我多少回，还说照他看，他手里有我的——我的许诺：我*并没*放进超过那个数的钱。于是我就想：有什么用呢？同他从头到尾翻腾一遍，惹他责备我，兴许还惹他责备他自己，有什么用呢？一点用处也没有——天底下一点用处也没有。”她掏出花边手帕，哭了起来。“我猜，在这个老世界上，做什么都不顶用。哦，这个老世界，我真是腻味透了！我不知道*怎么办*才好。我只顾硬着头皮往前走，能多实际就多实际，给咱们俩安排出*一条*过日子的路。哦，我知道你不要我，乔治！打你还是个小不点儿起，一得着机会你就打趣我、数落我——你*就是*这样！后来，你想法子待我温和些了，可你不愿意我在眼前——哦，单是这一点我*看得*出来！你总不至于当我乐意上赶着你吧？明知道人家不要你，偏要上赶着，那滋味可不怎么好受——可我知道，不该让你孤零零一个人撂在世上；那样不好。我知道你母亲会要我照看你，给你张罗个*多少像样*的家——我知道，我尽力想做的，正是她要我做的！”这时范妮的眼泪已是苦的了，嗓音又哑又湿，字字都是悲切切的真话。“我尽力了——我尽力做到实际——照应你的利益——凡事给你张罗到我能张罗到的最好——为给咱们寻个住处，我把鞋后跟都走塌了——我在这座城里走了一遍又一遍——一个街区的电车也没坐过——再累我也不肯使那五分钱——哦！”她抽抽噎噎，再也按捺不住。“哦！可如今——你不要——你要——你要撇下我不管！你——”
 
 ===Original===
 George stopped walking. “In God’s name, Aunt Fanny,” he said, “quit spreading out your handkerchief and drying it and then getting it all wet again! I mean stop crying! Do! And for heaven’s sake, get up. Don’t sit there with your back against the boiler and—”
@@ -9256,9 +9327,10 @@ He got her to her feet; she leaned upon him, already somewhat comforted, and, wi
 Fanny continued to brighten. “I’m sure it’s the most practical plan we could possibly have worked out, George—and it *is* a comfort to be among nice people. I think we’ll both enjoy it, because the truth is we’ve been keeping too much to ourselves for a long while. It isn’t good for people.”
 
 ===Chinese===
+
 他扶她站起身来；她倚着他，已经多少得了安慰；他伸臂搂着她进了饭厅，让她在摆在粗陋餐桌旁的两把厨房椅里坐下了。“好了！”他说，“缓过来吧！”随后他端来咖啡壶，还有盛在铁皮盘里的几块方糖；一瞧咖啡杯全碎了，便把玻璃水杯摆上桌，倒了些灰白的咖啡进去。这工夫，范妮的兴致已经明显回转：她抬起头，一脸哀恳的急切。“我*是*早就把秋天的衣裳置齐了，乔治，”她说；“欠人的账单也都付清了。衣裳上头，一个子儿也不欠了，乔治。”
 
-“那敢情好，”他蔫蔫地说。跟着一阵头晕目眩袭来，叫他赶紧坐了下来。恍惚一瞬，他觉得自己仿佛不是范妮的侄子，倒像跟她成了亲。他抬起苍白的手，抹了抹更加苍白的前额。“好，咱们算算眼下是个什么光景，”他有气无力地说。“算算你选中的这地方，咱们住得住住不起。”
+“那敢情好，”他蔫蔫地说。跟着一阵头晕目眩袭来，叫他赶紧坐了下来。恍惚一瞬，他觉得自己仿佛不是范妮的侄子，倒像跟她成了亲。他抬起苍白的手，抹了抹更加苍白的前额。“好，咱们算算眼下是个什么光景，”他有气无力地说。“算算你选中的这地方，咱们住得起住不起。”
 
 范妮的兴头有增无减。“我敢说，这是咱们能筹划出来的顶实际的章程了，乔治——况且同体面人住在一处，*确实*是桩宽心的事。我想咱们俩都会过得快活，因为说实话，咱们闷守自家也闷得太久了。人这么闷着没有好处。”
 
@@ -9270,11 +9342,12 @@ Fanny continued to brighten. “I’m sure it’s the most practical plan we cou
 “That’s good,” he said grimly. “But the rent is thirty-six dollars a month; the dinner is twenty-two and a half for each of us, and we’ve got to have some provision for other food. We won’t need any clothes for a year, perhaps—”
 
 ===Chinese===
+
 “我说的是钱，范妮姑妈。你瞧——”
 
 “我担保咱们张罗得开，”她急忙截住。“城里真就再找不出一处更便宜的、咱们还能真住得下去又——”说到这里，她自己把话头截住了。“哦！有一桩*顶大*的省钱处，我忘了告诉你，这一桩尤其是为你的荷包省的，因为这种事你手总是太松：那儿一概不许给小费。还贴着告示，明令禁止。”
 
-“那可不坏，”他冷冷地说。“可房租每月三十六块；客饭一人一顿二十二块五，别的吃食也得预备出一笔。衣服嘛，一年之内咱们兴许不必添——”
+“那可不坏，”他冷冷地说。“可房租每月三十六块；客饭每人每月二十二块五，别的吃食也得预备出一笔。衣服嘛，一年之内咱们兴许不必添——”
 
 ===Original===
 “Oh, longer!” she exclaimed. “So you see—”
@@ -9354,9 +9427,10 @@ George rose. “See here, Aunt Fanny,” he said decisively. “You stay here an
 George had stood before him in great and increasing embarrassment; and he was unable to allow the address to proceed to its conclusion.
 
 ===Chinese===
+
 “我想说的是——”乔治开了个头，却被他的恩主截住。
 
-“稍候片刻，我的孩子。我预备了一小篇欢迎辞，哪怕你足足提前了五个钟头，我也非要讲完不可。首先，你外祖父是我的战时老战友，又是我顶好的主顾；这些年我全凭同他业务上的往来兴旺发达，他的外孙进我事务所的门，欢迎之至，为他奔走，我也必尽我最大的力气。不过我得向你招认，小乔治：你早年少不更事的时候，我兴许对你存过一点小小的——怎么说呢，成见，不见得全向着你；可无论那点成见多么小，它从好些年以前那个下午就开始消散了——那天，在少校的图书室里，你就那样顶撞了你的阿米莉亚·安伯森姑妈，像男子汉、像绅士该有的那样同她讲话。那时我就看出你这块料子是块好料——只是始终想提上一句。那以后我的成见若还没有消尽，那么最后一点残余，也在过去这一年临到你头上的艰难时日里消磨干净了——你所显露的情意何等深挚，你又何等不动声色地体恤你的外祖父和身边的每一个人，我都亲眼看着。我只想再添一句：我想你会发现，如今在勤勉与俭朴之中，你自会尝到一种正当的乐趣，这乐趣，换一条轻浮些的营生之路是到不了你身上的。法律是一位善妒的情妇，一位严厉的情妇，可——”
+“稍候片刻，我的孩子。我预备了一小篇欢迎辞，哪怕你足足提前了五个钟头，我也非要讲完不可。首先，你外祖父是我的战时老战友，又是我顶好的主顾；这些年我全凭同他业务上的往来兴旺发达，他的外孙进我事务所的门，欢迎之至，为他奔走，我也必尽我最大的力气。不过我得向你招认，小乔治：你早年少不更事的时候，我兴许对你存过一点小小的——怎么说呢，成见，不见得全向着你；可无论那点成见多么小，它从好些年以前那个下午就开始消散了——那天，在少校的图书室里，你就那样顶撞了你的阿米莉亚·安伯森舅妈，像男子汉、像绅士该有的那样同她讲话。那时我就看出你这块料子是块好料——只是始终想提上一句。那以后我的成见若还没有消尽，那么最后一点残余，也在过去这一年临到你头上的艰难时日里消磨干净了——你所显露的情意何等深挚，你又何等不动声色地体恤你的外祖父和身边的每一个人，我都亲眼看着。我只想再添一句：我想你会发现，如今在勤勉与俭朴之中，你自会尝到一种正当的乐趣，这乐趣，换一条轻浮些的营生之路是到不了你身上的。法律是一位善妒的情妇，一位严厉的情妇，可——”
 
 乔治一直站在他跟前，窘迫之色有增无已，实在由不得这篇颂词讲到结尾。
 
@@ -9770,7 +9844,8 @@ Kinney rose to go. “Well, it’s a pretty funny thing—pretty odd, I mean—a
 “I thought you’d probably heard about it—thought most likely Fred’s wife might have said something to your daughter, especially as they’re cousins.”
 
 ===Chinese===
-金尼起身要走。“咳，这事真逗——我是说真怪——他要是炸上了天，我看大家就得摘帽子凑份子，养活老范妮·米纳弗了。弗雷德跟我说，他们娘儿俩住在什么公寓楼里，是小乔治养活她。他本要去念法律，可干那一行挣的钱不够养范妮，只好作罢。这些全是弗雷德的老婆讲给他听的。说范妮如今除了打桥牌什么都不干。有一阵子牌打得太大，输的钱多得不好跟小乔治交代，就从老弗兰克·布朗森（Frank Bronson）那里借了一点。倒也还了。不知道弗雷德的老婆是从哪儿听来的。女人的耳朵，什么邪乎事都打听得到！”
+
+金尼起身要走。“咳，这事真逗——我是说真怪——他要是炸上了天，我看大家就得摘帽子凑份子，养活老范妮·米纳弗了。弗雷德跟我说，他们姑侄俩住在什么公寓楼里，是小乔治养活她。他本要去念法律，可干那一行挣的钱不够养范妮，只好作罢。这些全是弗雷德的老婆讲给他听的。说范妮如今除了打桥牌什么都不干。有一阵子牌打得太大，输的钱多得不好跟小乔治交代，就从老弗兰克·布朗森（Frank Bronson）那里借了一点。倒也还了。不知道弗雷德的老婆是从哪儿听来的。女人的耳朵，什么邪乎事都打听得到！”
 “是啊，”尤金附和道。
 “我还当你早听说了呢——还寻思弗雷德的老婆多半跟你家小姐提过，何况她们还是表姐妹。”
 
@@ -9884,13 +9959,12 @@ He had begun to murmur, and the man on duty as night nurse for the ward came and
 “There’s nothing in this family business,” George told him confidentially. “Even George Washington is only something in a book.”
 
 ===Chinese===
+
 他开始喃喃出声，病房里值夜班的男护士走了过来，俯下身。
 
 “你要什么吗？”
 
-“这一家子的事业，里头什么名堂也没有，”乔治推心置腹地告诉他。“连乔治·华盛顿，也不过是书上的一点东西。”
-
----
+“家世门第这一套，里头什么名堂也没有，”乔治推心置腹地告诉他。“连乔治·华盛顿，也不过是书上的一点东西。”
 
 ===Original===
 … Eugene read a report of the accident in the next morning’s paper. He was on the train, having just left for New York, on business, and with less leisure would probably have overlooked the obscure item:
@@ -10104,7 +10178,8 @@ Eugene looked grave. “Does she mean her name is Belle?”
 “Perhaps,” he suggested, “she means that she was a belle.”
 
 ===Chinese===
-尤神色郑重起来。“她是说，她的名字叫贝尔（Belle）？”
+
+尤金神色郑重起来。“她是说，她的名字叫贝尔（Belle）？”
 
 “还差一点。她的名字长些。”
 
@@ -10176,11 +10251,12 @@ Mrs. Horner spoke languidly in her own voice: “Did you get anything satisfacto
 He paid her, went to his hotel, and thence to his train for home. Never did he so seem to move through a world of dream-stuff: for he knew that he was not more credulous than other men, and, if he could believe what he had believed, though he had believed it for no longer than a moment or two, what hold had he or any other human being on reality?
 
 ===Chinese===
+
 霍纳太太用她自己那副嗓子，有气无力地说：“你可得到了什么称心的东西？”她问。“我可实在巴望这回不像上一回那样——那回你生气了，就因为他们没能给你弄出点什么来。”
 
 “不，不，”他连忙说。“这一回不一样。有意思得很。”
 
-他付了钱，回到旅馆，又从那里上了回家的火车。他还从来没有像这样，仿佛在一团团梦的材料里穿行：因为他知道自己并不比别人更轻信，而既然他能够相信自己方才相信的事——哪怕信了不过一分一钟——那么，他，或者随便哪个人，对实在又能有什么把抓呢？
+他付了钱，回到旅馆，又从那里上了回家的火车。他还从来没有像这样，仿佛在一团团梦的材料里穿行：因为他知道自己并不比别人更轻信，而既然他能够相信自己方才相信的事——哪怕信了不过一两分钟——那么，他，或者随便哪个人，对实在又能有什么把抓呢？
 
 ===Original===
 His credulity vanished (or so he thought) with his recollection that it was he, and not the alleged “Lopa,” who had suggested the word “amber.” Going over the mortifying, plain facts of his experience, he found that Mrs. Horner, or the subdivision of Mrs. Horner known as “Lopa,” had told him to think of a bell and of a colour, and that being furnished with these scientific data, he had leaped to the conclusion that he spoke with Isabel Amberson!
@@ -10190,11 +10266,12 @@ For a moment he had believed that Isabel was *there*, believed that she was clos
 And as the train roared through the darkened evening he looked out beyond his window, and saw her as he had seen her on his journey, a few days ago—an ethereal figure flying beside the train, but now it seemed to him that she kept her face toward his window with an infinite wistfulness.
 
 ===Chinese===
+
 他的轻信消散了（他自己以为消散了），因为他想起来：说出“琥珀”这个词的，是他，而不是那位所谓的“洛帕”。把他这段经历的种种难堪而明白的事实盘了一遍，他发现：是霍纳太太，或者是霍纳太太那个名叫“洛帕”的分支，叫他去想一只铃铛和一种颜色；而这些科学资料一经供给，他就一跃跳到了那个结论——他是在同伊莎贝尔·安伯森说话！
 
 有那么一刻，他相信伊莎贝尔*就在那儿*，相信她就在他身边，哀恳着他——哀恳他“要和善”。可随着这份回想，一阵说不出的激动攫住了他。说到底，*她*岂不是当真同他说了话么？倘若他自己的、不为自己所知的意识，把怎样描出那位棕发棕眼的漂亮太太的图样，教给了那位“通灵人”不为自己所知的意识，这幅图样岂不仍是一幅真图样？而真正的伊莎贝尔——哦，她那真正的灵魂！——岂不正是从他自己的、对她的真切记忆里，向他呼唤的么？
 
-火车轰隆隆驶过暗下来的暮色，他望向窗外之外，又看见了她，如同几天前旅途上看见的那样——一个缥缈的身影，飞在火车近旁；只是这一回，在他看来，她的脸一直朝着他的车窗，带着无限的怅惘。
+火车轰隆隆驶过暗下来的暮色，他望向车窗之外，又看见了她，如同几天前旅途上看见的那样——一个缥缈的身影，飞在火车近旁；只是这一回，在他看来，她的脸一直朝着他的车窗，带着无限的怅惘。
 
 ===Original===
 … “To be kind!” If it had been Isabel, was that what she would have said? If she were anywhere, and could come to him through the invisible wall, what would be the first thing she would say to him?
@@ -10204,13 +10281,12 @@ Ah, well enough, and perhaps bitterly enough, he knew the answer to that questio
 … A redcap at the station, when he arrived, leaped for his bag, abandoning another which the Pullman porter had handed him. “Yessuh, Mist’ Morgan. Yessuh. You’ car waitin’ front the station fer you, Mist’ Morgan, suh!”
 
 ===Chinese===
+
 ……“要和善！”倘若那真是伊莎贝尔，她要说的会就是这个么？倘若她在什么地方，能穿过那道看不见的墙来到他跟前，她头一句话会对他说什么？
 
-啊，这个问题的答案，他知道得再透不过——或许也苦涩得再透不过！“要和善”——对乔吉和善！
+啊，这个问题的答案，他知道得再透不过——或许也苦涩得再透不过！“要和善”——对小乔治和善！
 
 ……他到站的时候，站台上一个红帽子蹿上来抢他的提包，把卧车侍者刚递给他的一只撇下了。“是的，老爷，摩根先生。是的，老爷。您的小车在车站前头候着您呢，摩根先生，老爷！”
-
----
 
 ===Original===
 And people in the crowd about the gates turned to stare, as he passed through, whispering, “*That’s Morgan.*”
@@ -10246,6 +10322,7 @@ Fanny met him in the upper corridor, and took him to an open door.
 He stopped on the threshold, startled; for, from the waxen face on the pillow, almost it seemed the eyes of Isabel herself were looking at him: never before had the resemblance between mother and son been so strong—and Eugene knew that now he had once seen it thus startlingly, he need divest himself of no bitterness “to be kind” to Georgie.
 
 ===Chinese===
+
 “是的，先生。”
 
 尤金一怔。“想来米纳弗先生的伤必定很重，”他说。
@@ -10254,7 +10331,7 @@ He stopped on the threshold, startled; for, from the waxen face on the pillow, a
 
 范妮在楼上的走廊里迎着他，把他领到一扇敞开的房门口。
 
-他在门槛上停住了，吃了一惊；枕上那张蜡白的脸抬起来，那双眼睛几乎就像伊莎贝尔本人的眼睛，正望着他：母子之间的相像，从来没有这样强烈过——尤金明白，如今既然这样惊心动魄地看在眼里，他已无须卸下分毫苦涩，就发得出那点“和善”来待乔吉了。
+他在门槛上停住了，吃了一惊；枕上那张蜡白的脸抬起来，那双眼睛几乎就像伊莎贝尔本人的眼睛，正望着他：母子之间的相像，从来没有这样强烈过——尤金明白，如今既然这样惊心动魄地看在眼里，他已无须卸下分毫苦涩，就发得出那点“和善”来待小乔治了。
 
 ===Original===
 George was startled, too. He lifted a white hand in a queer gesture, half forbidding, half imploring, and then let his arm fall back upon the coverlet. “You must have thought my mother wanted you to come,” he said, “so that I could ask you to—to forgive me.”

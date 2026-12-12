@@ -16,11 +16,8 @@ It remains for the chronicler to gather up the loose ends of his tale. There was
 The tinklers of the Garplefoot took themselves off, and where they may now be pursuing their devious courses is unknown to the chronicler. Dobson, too, disappeared, for he was not among the dead from the boats. He knew the neighbourhood and probably made his way to some port from which he took passage to one or other of those foreign lands which had formerly been honoured by his patronage. Nor did all the Russians perish. Three were found skulking next morning in the woods, starving and ignorant of any tongue but their own, and five more came ashore much battered but alive. Alexis took charge of the eight survivors, and arranged to pay their passage to one of the British Dominions and to give them a start in a new life. They were broken creatures, with the dazed look of lost animals, and four of them had been peasants on Saskia’s estates. Alexis spoke to them in their own language. “In my grandfather’s time,” he said, “you were serfs. Then there came a change, and for some time you were free men. Now you have slipped back into being slaves again﻿—the worst of slaveries, for you have been the serfs of fools and scoundrels and the black passion of your own hearts. I give you a chance of becoming free men once more. You have the task before you of working out your own salvation. Go, and God be with you.”
 
 ===Chinese===
+
 加普尔河下游的补锅佬们自行散去了，如今在哪些弯弯绕绕的路上续他们的营生，写史的人不得而知。多布森也不见了，船上死人堆里并没有他。他熟悉这一带地面，多半是摸到了哪个港口，从那儿搭船，去了某一处外国地界——那些地方从前就有幸领受过他的光顾。俄国人也没有死绝。第二天早晨，树林里搜出三个躲躲闪闪的，饿得半死，除本国话外一窍不通；后来又上岸五个，摔打得不成样子，好在活了下来。亚历克西斯收管了这八名幸存者，出钱给他们付船资，送他们去英属自治领中的一处，助他们在新生活里起个步。他们都是垮了的人，一副走失牲口般发怔的眼神，其中四个，原是萨斯基亚田庄上的庄稼汉。亚历克西斯用他们自己的语言对他们说：“在我祖父的时代，你们是农奴。后来起了一场变化，有一阵子，你们做了自由人。如今你们又滑回了奴隶——是奴隶里最坏的一种，因为你们伺候的是蠢人和恶棍，是你们自己心头的黑情欲。我给你们一个重新做自由人的机会。自行成就你们的救恩，这门功课就摆在你们面前。去吧，愿上帝与你们同在。”
-
----
-
-			
 
 ===Original===
 Before we take leave of these companions of a single week I would present them to you again as they appeared on a certain sunny afternoon when the episode of Huntingtower was on the eve of closing. First we see Saskia and Alexis walking on the thymy sward of the cliff-top, looking out to the fretted blue of the sea. It is a fitting place for lovers, above all for lovers who have turned the page on a dark preface, and have before them still the long bright volume of life. The girl has her arm linked with the man’s, but as they walk she breaks often away from him, to dart into copses, to gather flowers, or to peer over the brink where the gulls wheel and oystercatchers pipe among the shingle. She is no more the tragic muse of the past week, but a laughing child again, full of snatches of song, her eyes bright with expectation. They talk of the new world which lies before them, and her voice is happy. Then her brows contract, and, as she flings herself down on a patch of young heather, her air is thoughtful.
@@ -38,11 +35,8 @@ Before we take leave of these companions of a single week I would present them t
 “No,” is the answer. “You will not find him in Russia. He is what we call the middle-class, which we who were foolish used to laugh at. But he is the stuff which above all others makes a great people. He will endure when aristocracies crack and proletariats crumble. In our own land we have never known him, but till we create him our land will not be a nation.”
 
 ===Chinese===
+
 “对，是寻不着的，”回答是这么一句。“在俄国你找不到他。他是我们所说的中产阶级——我们这些糊涂人从前还嘲笑过它。可正是这种料子，比什么都更能造就一个伟大的民族。贵族四分五裂之日，无产者土崩瓦解之时，他还将屹立不倒。在我们自己的国土上，我们从来不曾有过他；可造不出他来，我们的国土就算不得一个国家。”
-
----
-
-			
 
 ===Original===
 Half a mile away on the edge of the Laver glen Dickson and Heritage are together, Dickson placidly smoking on a tree-stump and Heritage walking excitedly about and cutting with his stick at the bracken. Sundry bandages and strips of sticking plaster still adorn the Poet, but his clothes have been tidied up by Mrs. Morran, and he has recovered something of his old precision of garb. The eyes of both are fixed on the two figures on the cliff-top. Dickson feels acutely uneasy. It is the first time that he has been alone with Heritage since the arrival of Alexis shivered the Poet’s dream. He looks to see a tragic grief; to his amazement he beholds something very like exultation.
@@ -78,7 +72,8 @@ The Poet flings back his head. “I am reconciled,” he says. “After all ‘�
 He points to the figures now silhouetted against the further sea. “How does it go, Dogson?” he cries. “ ‘And on her lover’s arm she leant’﻿—what next? You know the thing.”
 
 ===Chinese===
-他指向那两个人影，这会儿她们正衬在远处海天前成了剪影。“下文是怎么说的，狗逊？”他叫道。“‘她倚在爱人的臂弯’——再往下呢？那首诗你是熟的。”
+
+他指向那两个人影，这会儿他们正衬在远处海天前成了剪影。“下文是怎么说的，狗逊？”他叫道。“‘她倚在爱人的臂弯’——再往下呢？那首诗你是熟的。”
 
 ===Original===
 Dickson assists and Heritage declaims:
@@ -145,11 +140,8 @@ Dickson assists and Heritage declaims:
 He repeats the last two lines twice and draws a deep breath. “How right!” he cries. “How absolutely right! Lord! It’s astonishing how that old bird Tennyson got the goods!”
 
 ===Chinese===
+
 他把末两行念了两遍，深深吸一口气。“多么对！”他喊道。“对到分毫不差！天哪，丁尼生那老小子真能拿出真家伙，真叫人惊叹！”
-
----
-
-			
 
 ===Original===
 After that Dickson leaves him and wanders among the thickets on the edge of the Huntingtower policies above the Laver glen. He feels childishly happy, wonderfully young, and at the same time supernaturally wise. Sometimes he thinks the past week has been a dream, till he touches the sticking-plaster on his brow, and finds that his left thigh is still a mass of bruises and that his right leg is woefully stiff. With that the past becomes very real again, and he sees the Garple Dean in that stormy afternoon, he wrestles again at midnight in the dark House, he stands with quaking heart by the boats to cut off the retreat. He sees it all, but without terror in the recollection, rather with gusto and a modest pride. “I’ve surely had a remarkable time,” he tells himself, and then Romance, the goddess whom he has worshipped so long, marries that furious week with the idyllic. He is supremely content, for he knows that in his humble way he has not been found wanting. Once more for him the Chavender or Chub, and long dreams among summer hills. His mind flies to the days ahead of him, when he will go wandering with his pack in many green places. Happy days they will be, the prospect with which he has always charmed his mind. Yes, but they will be different from what he had fancied, for he is another man than the complacent little fellow who set out a week ago on his travels. He has now assurance of himself, assurance of his faith. Romance, he sees, is one and indivisible.﻿ ﻿…
@@ -197,11 +189,8 @@ Dougal listens gravely and again salutes.
 “I accept,” Dickson replies. “Proudly and gratefully I accept.”
 
 ===Chinese===
+
 “俺应下，”迪克森答道。“俺又光荣、又感激地应下。”
-
----
-
-			
 
 ===Original===
 The last scene is some days later, in a certain southern suburb of Glasgow. Ulysses has come back to Ithaca, and is sitting by his fireside, waiting on the return of Penelope from the Neuk Hydropathic. There is a chill in the air, so a fire is burning in the grate, but the laden tea-table is bright with the first blooms of lilac. Dickson, in a new suit with a flower in his buttonhole, looks none the worse for his travels, save that there is still sticking-plaster on his deeply sunburnt brow. He waits impatiently with his eye on the black marble timepiece, and he fingers something in his pocket.

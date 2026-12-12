@@ -226,13 +226,14 @@ Ernest looked helplessly round the room for a moment.
 “After dinner, I thought I’d go down and have a look at the Maze,” Ernest continued. “I hadn’t been there, you know, since the affair happened; and I thought I might as well go down and look round the place. I wish I’d never had the idea. Such a time I’ve had.”
 
 ===Chinese===
+
 欧内斯特束手无策地朝屋里四下望了片刻。
 
 “我简直不敢相信自己脱了险。”他解释道，“我遭了多大一场罪啊，多大一场。可怕极了！”
 
 “是吗，讲给我们听听。”
 
-“晚饭之后，我想下楼去迷宫看看。”欧内斯特接着说，“你知道，出事之后我就没再去过那儿；我想不如下去到那地方转一转。真希望我从没起过这个念头。我遭了多大一场罪啊。”
+“饭后，我想下去到迷宫看看。”欧内斯特接着说，“你知道，出事之后我就没再去过那儿；我想不如下去到那地方转一转。真希望我从没起过这个念头。我遭了多大一场罪啊。”
 
 ===Original===
 His eyeglasses slipped askew on his nose and he laboriously set them right before continuing.
@@ -244,13 +245,14 @@ His eyeglasses slipped askew on his nose and he laboriously set them right befor
 “After lunch I thought I’d go down to the Maze; but it seemed a lot of trouble, going all that distance; and I very nearly gave up the idea. I wish I had. But then I thought of the push-bike I keep in the garage. It would be easy enough to pedal down on it. So I got it out and went off by the road that leads to the East Gate.”
 
 ===Chinese===
+
 他的夹鼻眼镜在鼻子上滑歪了，他费劲地把它扶正，才接着往下说。
 
 “这玩意儿真该死！我必须换一副新的。它们老是往下掉。”
 
 “是吗？”克林顿爵士耐心地重复道。温多弗注意到，一旦办起正事，他那一身轻浮之气都消失净尽了。
 
-“午饭之后，我想下楼去迷宫；可是要走那么远一段路，似乎太费事；我差一点儿就打消了这个念头。真希望我当时打消了。可这时候，我想起了我搁在车库里的那辆自行车。骑着它蹬下去，容易得很。于是我把它推出来，顺着通往东门的那条路去了。”
+“午饭之后，我想下去到迷宫；可是要走那么远一段路，似乎太费事；我差一点儿就打消了这个念头。真希望我当时打消了。可这时候，我想起了我搁在车库里的那辆自行车。骑着它蹬下去，容易得很。于是我把它推出来，顺着通往东门的那条路去了。”
 
 ===Original===
 He put out his hand tentatively towards the tumbler, but drew it back again at the sight of Sir Clinton’s frown. He looked like an overgrown baby caught in the act of mischief.
@@ -372,11 +374,12 @@ He indicated a track almost grazing his cheek.
 “Then I ran through the Maze as hard as I could. Such a time! Fancy having the fellow after me with those darts!”
 
 ===Chinese===
+
 “我跳了起来。我没等着再听下文。下正确的决断，我的速度不输大多数人，我向你保证，克林顿爵士。我拼了命朝入口跑，就在那时候，我听见那家伙在给枪装弹！可怕极了！我的血倒没有凝固，也没那一类的事，可我受了大罪——大罪呀！”
 
 “正是如此。”克林顿爵士抚慰道，“你是吓破了胆。我们十分理解。形势确实吓人。那之后又怎样了？”
 
-“我跑出了迷宫。幸亏我看出了那家伙待的地方。他就在他杀罗杰时所用的那同一个暗孔那里。哦，我当时脑筋齐全得很；考虑到当时的局面，我实在是非常镇定的。”
+“我跑出来冲进了迷宫。幸亏我看出了那家伙待的地方。他就在他杀罗杰时所用的那同一个暗孔那里。哦，我当时脑筋齐全得很；考虑到当时的局面，我实在是非常镇定的。”
 
 “然后呢？”
 
@@ -572,7 +575,8 @@ Ernest’s starting eyes showed that he had no liking for such plain discourse.
 He applied himself again to the decanter.
 
 ===Chinese===
-“这一层我可想没想到。”欧内斯特感激地说，“这真是叫人松了口气，我跟你说。太让人宽心了！那么你认为，不会再有人袭击我了？”
+
+“这一层我可真没想到。”欧内斯特感激地说，“这真是叫人松了口气，我跟你说。太让人宽心了！那么你认为，不会再有人袭击我了？”
 
 “这种事，几乎什么赔率我都肯押它不会发生。”克林顿爵士宽慰他道。
 

@@ -1024,7 +1024,7 @@ The sergeant stared.
 ===Chinese===
 「可是这还能有疑问吗，先生——恕我冒昧——他是溺死的，这还能有疑问吗？」
 
-「我缺的正是这个——一重疑问，仅此而已。一次尸检便可使之尘埃落定。」
+「有的偏偏就是疑问——但也仅止于疑问。一次尸检便可使之尘埃落定。」
 
 ===Original===
 The sergeant hesitated.
@@ -1082,7 +1082,7 @@ The sergeant’s manner changed.
 “I have my work to attend to; I’m going home. You’ll find me there any time during the evening. And look here, sergeant. I’d rather you said nothing about this. There may be nothing at all in it.”
 
 ===Chinese===
-「我马上去，先生，给总警长挂电话，他若点头，再挂给苏格兰场。您会在哪儿，先生？
+「我马上去，先生，给总警长挂电话，他若点头，再挂给苏格兰场。您会在哪儿，先生？」
 
 「我有本分的事要料理；我要回家了。晚间无论何时，你都能在我家里找到我。还有，警佐，这件事我宁可你只字不提。也许到头来根本就是无事。」
 
@@ -1674,7 +1674,7 @@ Tanner bowed without speaking.
 “ ‘Yes sir, Mrs. Franklyn told me so.’
 
 ===Chinese===
-「那座修道院，我得说明一下，是一处古老的废墟，比弗兰克林太太家还要远一点——离镇约两英里。从伦敦干道岔下一条狭窄而少有人走的小径可达，小径长约半英里，也许还不到。据当地的传说，那里闹鬼，鬼隔三差五就要出来行走。这迷信的确切底细我不清楚，但那地方本身有趣，一路走去也够惬意，于是「寻鬼」便常被当作笑谈的借口，好趁晚间去那旧地逛上一趟。」
+「那座修道院，我得说明一下，是一处古老的废墟，比弗兰克林太太家还要远一点——离镇约两英里。从伦敦干道岔下一条狭窄而少有人走的小径可达，小径长约半英里，也许还不到。据当地的传说，那里闹鬼，鬼隔三差五就要出来行走。这迷信的确切底细我不清楚，但那地方本身有趣，一路走去也够惬意，于是『寻鬼』便常被当作笑谈的借口，好趁晚间去那旧地逛上一趟。」
 
 「『我回来之前，你替我看着船，好吗？』我对那女仆说，她答道：
 
@@ -2448,7 +2448,7 @@ The two children were very different in disposition. While Enid, sweet-tempered 
 “Cosgrove is the only child of Sir William’s brother John, consequently he and Austin are first cousins. Cosgrove is the least estimable member of the family. He was, I am afraid, a bit of a waster from the first. He did badly at school, and was all but sent down from college. His father kept some kind of control over him during his life, but on his death he inherited a large sum of money, and I fear it had the usual result. He now lives in bachelor quarters in Knightsbridge, and is reported to be in a rather fast set. I happen to know he has run through most of his money, and is now considerably pinched. But he always got on well with Sir William. The old man liked him, and passed over his follies as mere youthful indiscretions. I think his disappointment in Austin rather drove him to make a friend of Cosgrove, but of that of course I can’t be sure. He left Cosgrove a good slice of his fortune at all events.”
 
 ===Chinese===
-「科斯格罗夫是威廉爵士兄弟约翰的独子，因此他同奥斯汀是嫡亲的表兄弟。科斯格罗夫是庞森家最不足称道的一个。恐怕他从一开头就有点儿浪荡子的做派。他念书不成，上大学也险些被开除。他父亲在世时还能管束他几分；父亲一死，他继承了一大笔钱，我怕后果也就是老一套。他如今住在骑士桥的单身寓所里，据说混在相当放荡的一伙人里。我恰好知道，他的钱已挥霍掉大半，眼下相当拮据。不过他同威廉爵士一向处得很好。老头子喜欢他，把他的荒唐都当作年轻人的失检，轻轻放过。我想，对奥斯汀的失望，倒使得老头子把科斯格罗夫当成了朋友，不过这层我当然不敢断言。无论如何，他分给了科斯格罗夫一份可观的家产。」
+「科斯格罗夫是威廉爵士兄弟约翰的独子，因此他同奥斯汀是嫡亲的堂兄弟。科斯格罗夫是庞森家最不足称道的一个。恐怕他从一开头就有点儿浪荡子的做派。他念书不成，上大学也险些被开除。他父亲在世时还能管束他几分；父亲一死，他继承了一大笔钱，我怕后果也就是老一套。他如今住在骑士桥的单身寓所里，据说混在相当放荡的一伙人里。我恰好知道，他的钱已挥霍掉大半，眼下相当拮据。不过他同威廉爵士一向处得很好。老头子喜欢他，把他的荒唐都当作年轻人的失检，轻轻放过。我想，对奥斯汀的失望，倒使得老头子把科斯格罗夫当成了朋友，不过这层我当然不敢断言。无论如何，他分给了科斯格罗夫一份可观的家产。」
 
 ===Original===
 “That was the next thing, Mr. Arbuthnot, I wished to ask you﻿—about the financial position of the various members of the family.”
@@ -3821,7 +3821,7 @@ It was obvious to him that, if true, Cosgrove’s story made a complete alibi. I
 
 
 ===Chinese===
-他看得很明白：如果属实，科斯格罗夫这套说法便构成一份完整的不在场证明。倘若他 7:30 在国王十字，9:30 在『福利斯』剧院，又坐 10:30 的快车从国王十字去了蒙特罗斯，那他绝无可能分身到过卢斯庄园。坦纳对奥斯汀·庞森不在场证明的牢靠固然已然信服，而科斯格罗夫这份更加令人信服；更妙的是，查证起来也更容易。虽说他不相信科斯格罗夫会抛出一套经不起盘查试金石的陈述，但他心里明白，下一步显然就是把方才所闻逐一核实，核实到再无半点可疑之处，把科斯格罗夫的清白坐实。
+他看得很明白：如果属实，科斯格罗夫这套说法便构成一份完整的不在场证明。倘若他 7:30 在国王十字，9:30 在「福利斯」剧院，又坐 10:30 的快车从国王十字去了蒙特罗斯，那他绝无可能分身到过卢斯庄园。坦纳对奥斯汀·庞森不在场证明的牢靠固然已然信服，而科斯格罗夫这份更加令人信服；更妙的是，查证起来也更容易。虽说他不相信科斯格罗夫会抛出一套经不起盘查试金石的陈述，但他心里明白，下一步显然就是把方才所闻逐一核实，核实到再无半点可疑之处，把科斯格罗夫的清白坐实。
 
 ## VII · Cosgrove’s Trip North / VII · 科斯格罗夫北上之行
 
@@ -4651,7 +4651,7 @@ Tanner had been unobtrusively watching his companion while he spoke, and her dem
 “What Mr. Ponson has told you is quite true, or at least almost. He was at my room at the Follies for about half an hour that evening, but not quite at the hour you have mentioned. He came about half-past nine, and left at ten. I know the time because it is the only period in that play during which I am off the stage.”
 
 ===Chinese===
-「庞森先生对您说的完全属实，至少差不多属实。那天晚上他确实到我在『福利斯』的房间里来了约莫半个钟头，只是不在您所说的那个钟点。他是九点半来的，十点走的。我所以记得时间，是因为那是全剧中我唯一不下台的空当。」
+「庞森先生对您说的完全属实，至少差不多属实。那天晚上他确实到我在『福利斯』的房间里来了约莫半个钟头，只是不在您所说的那个钟点。他是九点半来的，十点走的。我所以记得时间，是因为那是全剧中我唯一不在台上的空当。」
 
 ===Original===
 She had avoided his trap anyway, and her answer confirmed Cosgrove’s story. But Tanner recognised he was dealing with a very clever woman, and he was by no means so convinced of the truth of her statement as he was of that of the butler. He went on:
@@ -5304,31 +5304,57 @@ Austin had denied having been in the neighbourhood at the time.
 Austin had invented and carried out an elaborate plant with the object of proving an alibi. This alibi was a deliberate falsehood from beginning to end, and was prearranged.
 
 ===Chinese===
-- 奥斯汀同威廉爵士素来不睦。
+-
 
-- 威廉爵士虽每年给他 1,000 英镑，但比起他同样轻而易举便能拿出的数目，这点钱实在微薄。
+奥斯汀同威廉爵士素来不睦。
 
-- 奥斯汀自己一年至多挣得二三百镑，总收入难以超过 1,200 英镑。
+-
 
-- 而他的用度已贴着、或几乎贴着这个数目。
+威廉爵士虽每年给他 1,000 英镑，但比起他同样轻而易举便能拿出的数目，这点钱实在微薄。
 
-- 奥斯汀已同一位姑娘订婚；有充分理由相信，威廉爵士反对她进门做儿媳。这位姑娘没有嫁资。
+-
 
-- 除非增加津贴，婚后奥斯汀的日子将十分拮据。
+奥斯汀自己一年至多挣得二三百镑，总收入难以超过 1,200 英镑。
 
-- 威廉爵士曾放话：这桩婚事若成，他非但不加津贴，还可能改立遗嘱，于奥斯汀不利。
+-
 
-- 于是奥斯汀面临两途：父亲活着，前程尽毁；父亲死了，坐收 150,000 英镑。押上赌桌的不但他本人的地位与安逸，还有他所爱的姑娘的——可怕的诱惑。
+而他的用度已贴着、或几乎贴着这个数目。
 
-- 案发前的星期日夜间，奥斯汀曾与威廉爵士会面，二人为一位女子起了争执——想必就是德鲁小姐。
+-
 
-- 对卢斯庄园和威廉爵士的起居习性，奥斯汀具备作案所需的了解。
+奥斯汀已同一位姑娘订婚；有充分理由相信，威廉爵士反对她进门做儿媳。这位姑娘没有嫁资。
 
-- 案发那个星期三夜里，奥斯汀确曾摇船下河，在卢斯庄园的船屋同威廉爵士碰了面。
+-
 
-- 奥斯汀否认案发时曾在左近一带。
+除非增加津贴，婚后奥斯汀的日子将十分拮据。
 
-- 奥斯汀为证明不在场，设计并实施了一套周密的栽赃布局。这份不在场证明自始至终是有意的谎言，且出于预谋。
+-
+
+威廉爵士曾放话：这桩婚事若成，他非但不加津贴，还可能改立遗嘱，于奥斯汀不利。
+
+-
+
+于是奥斯汀面临两途：父亲活着，前程尽毁；父亲死了，坐收 150,000 英镑。押上赌桌的不但他本人的地位与安逸，还有他所爱的姑娘的——可怕的诱惑。
+
+-
+
+案发前的星期日夜间，奥斯汀曾与威廉爵士会面，二人为一位女子起了争执——想必就是德鲁小姐。
+
+-
+
+对卢斯庄园和威廉爵士的起居习性，奥斯汀具备作案所需的了解。
+
+-
+
+案发那个星期三夜里，奥斯汀确曾摇船下河，在卢斯庄园的船屋同威廉爵士碰了面。
+
+-
+
+奥斯汀否认案发时曾在左近一带。
+
+-
+
+奥斯汀为证明不在场，设计并实施了一套周密的栽赃布局。这份不在场证明自始至终是有意的谎言，且出于预谋。
 
 ===Original===
 As Tanner read over his document he felt that seldom had he investigated a clearer case, or got together more utterly damning evidence.
@@ -6605,7 +6631,7 @@ This was a new idea to Daunt, and he had to admit its possibility.
 “I’ve thought of that, too, and there seems to be one way we might get at it. Mr. Cosgrove said he took three drives during that time﻿—first, from King’s Cross to Knightsbridge; second, from Knightsbridge to the Empire; and third, from the Follies’, to King’s Cross. Could we not find the cabmen, or at least one of them?”
 
 ===Chinese===
-「这一层我也想到了，倒似乎有一条路走得通。科斯格罗夫先生说，那段时间他坐了三趟车——头一趟，从国王十字到骑士桥；第二趟，从骑士桥到帝国剧院；第三趟，从「福利斯」回国王十字。我们何不去找找那些车夫，哪怕只找到其中一个也好？」
+「这一层我也想到了，倒似乎有一条路走得通。科斯格罗夫先生说，那段时间他坐了三趟车——头一趟，从国王十字到骑士桥；第二趟，从骑士桥到帝国剧院；第三趟，从『福利斯』回国王十字。我们何不去找找那些车夫，哪怕只找到其中一个也好？」
 
 ===Original===
 “By Jove, Lois, you should have been a detective,” Daunt said with half-unwilling admiration. “I believe it’s a good notion.”
@@ -7037,7 +7063,7 @@ They reached the town in about quarter of an hour. There they paid off their tax
 At the first and second garages they drew blank, but at the third they had success. It appeared that late on the Monday evening before the murder, a man, whom the proprietor instantly identified from the photograph as Cosgrove, called and asked for a car to be sent to the same crossroads near Luce Manor. It was to be there on the following Wednesday evening at 10:15, and was to wait for him and run him into Hitchin. He gave no explanation of his movements, but he turned up at the place a few minutes after the hour named, and was duly brought to Hitchin and set down near the George Hotel. Daunt had the driver sent for, and he stated he had seen his fare’s face in the light of a street lamp when he was being paid, and he also unhesitatingly selected Cosgrove’s photograph as that of the man.
 
 ===Chinese===
-头两家车行都扑了空，第三家却有了收获。据称，案发前的那个星期一晚上，夜深时分，有位客人来访——车行老板一眼就从相片里认出是科斯格罗夫——要一辆车开到卢斯庄园近旁同一个十字路口去，在次日即星期三晚上 10:15 到达那里，候着他，再把他载回希钦。他对自己的行踪未作任何解释，不过在约定的钟点过后几分钟，他果然在约定地点现身，被如约载回希钦，在「乔治」旅馆附近下了车。多恩特叫人把那位司机找来，司机说付钱时他曾借路灯看清了乘客的脸，也毫不迟疑地选中了科斯格罗夫的相片，认定就是此人。
+头两家车行都扑了空，第三家却有了收获。据称，案发前的那个星期一晚上，夜深时分，有位客人来访——车行老板一眼就从相片里认出是科斯格罗夫——要一辆车开到卢斯庄园近旁同一个十字路口去，在随后的星期三晚上 10:15 到达那里，候着他，再把他载回希钦。他对自己的行踪未作任何解释，不过在约定的钟点过后几分钟，他果然在约定地点现身，被如约载回希钦，在「乔治」旅馆附近下了车。多恩特叫人把那位司机找来，司机说付钱时他曾借路灯看清了乘客的脸，也毫不迟疑地选中了科斯格罗夫的相片，认定就是此人。
 
 ===Original===
 “How far is it from the George Hotel to the station?” asked Daunt.
@@ -7303,13 +7329,13 @@ As he listened to the manager’s reply, the Inspector got a sudden idea. He too
 Inspector Tanner was greatly surprised at the news. What, he wondered, could have been the business between these three, which was so secret that it could only be discussed in a private room of a somewhat shady foreign restaurant in Soho? Something dark and sinister, he feared. It was evident that all three had desired to keep the meeting a secret. Sir William had taken steps to cover his traces on the journey, and so probably had the other two. At least if they had not, they had practically denied being there. Both Austin and Cosgrove had stated explicitly that they had not seen Sir William on the day in question. Further, it must have been complicated business. Austin had been alone with his father for at least two hours on the previous evening﻿—Tanner recollected that after dinner at Luce Manor on the Sunday the men had not joined the ladies in the drawing-room﻿—and here, the very next day, an interview of three hours had been necessary. Or say two hours, excluding lunch. A lot of business could be put through in two hours. Tanner began to fear the whole affair was deeper and more complicated than he had at first supposed.
 
 ===Chinese===
-坦纳探长听到这个消息，大为吃惊。这三个人之间究竟有什么勾当，竟机密到只能躲进索霍区一家不大干净的外国馆子的包间里去商量？只怕是阴晦见不得人的事。显而易见，三方面都想瞒住这次会面。威廉爵士在路上已着意掩去行踪，那两位多半也一样。退一步说，就算没有，他们也实际上等于否认到过那里——奥斯汀和科斯格罗夫都曾明确声明，案发当天没有见过威廉爵士。再者，这桩勾当想必还不简单。头一天晚上，奥斯汀已同他父亲单独相处了至少两个钟头——坦纳记得，那个星期日在卢斯庄园吃过晚饭后，男客们没有到客厅去陪女眷——可第二天，竟还须密谈三个钟头。就算除去午饭，只算两个钟头吧。两个钟头能办成多少事啊。坦纳开始担心，这整桩案子比他起初设想的更深、更缠杂。
+坦纳探长听到这个消息，大为吃惊。这三个人之间究竟有什么勾当，竟机密到只能躲进索霍区一家不大干净的外国馆子的包间里去商量？只怕是阴晦见不得人的事。显而易见，三方面都想瞒住这次会面。威廉爵士在路上已着意掩去行踪，那两位多半也一样。退一步说，就算没有，他们也实际上等于否认到过那里——奥斯汀和科斯格罗夫都曾明确声明，那一天没有见过威廉爵士。再者，这桩勾当想必还不简单。头一天晚上，奥斯汀已同他父亲单独相处了至少两个钟头——坦纳记得，那个星期日在卢斯庄园吃过晚饭后，男客们没有到客厅去陪女眷——可第二天，竟还须密谈三个钟头。就算除去午饭，只算两个钟头吧。两个钟头能办成多少事啊。坦纳开始担心，这整桩案子比他起初设想的更深、更缠杂。
 
 ===Original===
 He questioned all of the staff who had come in contact with the three men, without result, until he came to the restaurant porter who had called the taxi. Here he had more luck than is usual in such inquiries. The taxi had been taken from a neighbouring rank, and the porter recollected the driver, whom he had called several times previously. He was an elderly, wizened man, clean-shaven and with white hair.
 
 ===Chinese===
-他把同那三位有过接触的店员挨个问了一遍，一无所获，直到问起替那趟车叫车的餐馆门房，才交了好运——这样的查访里算是难得的运气。车是从近旁一个候客点叫的，门房还记得那位司机，先前已叫他过好几回车。那是位上了年纪的干瘦汉子，脸刮得精光，头发全白了。
+他把同那三位有过接触的店员挨个问了一遍，一无所获，直到问起替那趟车叫车的餐馆门房，才交了好运——这样的查访里算是难得的运气。车是从近旁一个候客点叫的，门房还记得那位司机，先前已叫过他好几回车。那是位上了年纪的干瘦汉子，脸刮得精光，头发全白了。
 
 ===Original===
 After slipping a coin into the porter’s eager hand, Tanner walked to the rank. The driver of the third car answered the description. Tanner accosted him civilly, explaining who he was.
@@ -7959,7 +7985,7 @@ He learned that a train left for Plymouth in a few minutes, and travelling by it
 “I think we’ll hear something before long. If you haven’t had a meal, I should get it while you have the chance. The Dartmoor Arms, a few doors away, is quite good, and I’ll send for you if there is news.”
 
 ===Chinese===
-「我想用不了多久就会有信儿。您要是还没用饭，趁这机会赶紧去吃。「达特穆尔纹章」（Dartmoor Arms）就在几步开外，挺不错，一有消息我立刻派人去请您。」
+「我想用不了多久就会有信儿。您要是还没用饭，趁这机会赶紧去吃。『达特穆尔纹章』（Dartmoor Arms）就在几步开外，挺不错，一有消息我立刻派人去请您。」
 
 ===Original===
 As this seemed sound advice, Tanner followed it. But he had not finished his hastily served dinner when he was sent for. News had come in.
@@ -8547,7 +8573,7 @@ The sergeant shook his head.
 “He’s not there, sir. He’s gone. I’ve just learnt that he left by the *Vaal River*. She sailed at four o’clock.”
 
 ===Chinese===
-「他不在船上，先生。人已经走了。我刚获悉，他是坐「瓦尔河」（Vaal River）号走的。船四点钟就开了。」
+「他不在船上，先生。人已经走了。我刚获悉，他是坐『瓦尔河』（Vaal River）号走的。船四点钟就开了。」
 
 ===Original===
 “Damnation!” cried Tanner angrily. “What were you thinking about, sergeant? How in hell did you let him slip through your fingers?”
@@ -8571,7 +8597,7 @@ The sergeant shook his head.
 “I posted the men, sir, first, then I went round them myself. I got to the *Vaal River*’s berth as she was sheering out. I made inquiries at the office. There is no doubt the man booked.”
 
 ===Chinese===
-「我先把弟兄们布出去，先生，然后自己挨处查巡。赶到「瓦尔河」号的泊位时，那条船正拐头驶出。我到营业处查问过了，那人确实买了票，没有疑问。」
+「我先把弟兄们布出去，先生，然后自己挨处查巡。赶到『瓦尔河』号的泊位时，那条船正拐头驶出。我到营业处查问过了，那人确实买了票，没有疑问。」
 
 ===Original===
 “Where to?”
@@ -8679,7 +8705,7 @@ The clerk produced a *Continental Bradshaw*.
 “Here you are,” he said, turning to the “Through Routes” on page 6. “You see there are two trains a day from Paris to Lisbon. One, the ordinary, leaves Paris at 10:22 at night. It gets to Lisbon at 12:33 two nights later﻿—that is, about a fifty hours’ run. That’s out of the question, and you’ll see the other is too. It’s a special fast train, the Sud Express, and it leaves Paris at 12:17 midday, and reaches Lisbon at 10:50 the following evening﻿—that is thirty-four hours and a half. Now if you could catch that train today you’d be all right. But you couldn’t. Even if you could catch the 8:00 a.m. from Victoria, which you couldn’t. That would only bring you into Paris at 5:29﻿—five hours late.”
 
 ===Chinese===
-「喏，」他说着翻到第 6 页的「直达路线」。「您看，每天有两班车从巴黎去里斯本。一班是普通车，夜里 10:22 离巴黎，隔两夜 12:33 才到里斯本——也就是路上要走大约五十个钟头。这班免谈；另一班您看，也一样。那是趟特别快车，「南方快车」（Sud Express），中午 12:17 离巴黎，次日晚 10:50 到里斯本——三十四个半钟头。您今天要是能赶上那班车就成了。可惜赶不上。哪怕能赶上维多利亚（Victoria）站 8:00 的早班车——事实上也赶不上——到巴黎也是 5:29，晚了五个钟头。」
+「喏，」他说着翻到第 6 页的「直达路线」。「您看，每天有两班车从巴黎去里斯本。一班是普通车，夜里 10:22 离巴黎，隔两夜 12:33 才到里斯本——也就是路上要走大约五十个钟头。这班免谈；另一班您看，也一样。那是趟特别快车，『南方快车』（Sud Express），中午 12:17 离巴黎，次日晚 10:50 到里斯本——三十四个半钟头。您今天要是能赶上那班车就成了。可惜赶不上。哪怕能赶上维多利亚（Victoria）站 8:00 的早班车——事实上也赶不上——到巴黎也是 5:29，晚了五个钟头。」
 
 ===Original===
 “How long does your boat lie at Lisbon?”
@@ -8721,7 +8747,7 @@ Absently thanking the clerk, he walked with the sergeant back to his car and dro
 “Yes, I’m Tanner,” he said, when the connection was made. “The Ponson Case. That man Douglas I’m after got away on the *Vaal River*. Sailed from Southampton at four this morning. First call Lisbon. I must be there to meet him. It can only be done if I leave Paris at 12:17 today. None of the ordinary services would get me over in time. Can you arrange with the Air people to give me a plane?”
 
 ===Chinese===
-「对，我是坦纳，」接通后他说。「庞森案。我追的那个道格拉斯坐「瓦尔河」号跑了。今晨四点从南安普敦起航，第一停靠港里斯本。我必须赶到那儿截他。只有今天 12:17 离开巴黎才办得到。寻常的班轮都来不及把我送过海。能不能同航空方面说妥，给我一架飞机？」
+「对，我是坦纳，」接通后他说。「庞森案。我追的那个道格拉斯坐『瓦尔河』号跑了。今晨四点从南安普敦起航，第一停靠港里斯本。我必须赶到那儿截他。只有今天 12:17 离开巴黎才办得到。寻常的班轮都来不及把我送过海。能不能同航空方面说妥，给我一架飞机？」
 
 ===Original===
 He was told to wait, and at six o’clock the reply came.
@@ -8937,7 +8963,7 @@ The captain pointed to a single-funnelled steamer of about 4,000 tons lying not 
 “That’s the *Chrysostom*, a Booth liner, due out in about an hour. If you take my advice you’ll get aboard and don’t favour the shore with your presence. I’ll run you over in the launch.”
 
 ===Chinese===
-「那是「克里索斯托」（Chrysostom）号，布思轮船公司（Booth）的船，个把钟头后启航。听我一句劝，您干脆上那条船待着，别劳大驾再在岸上露面。我这就用摩托艇送您过去。」
+「那是『克里索斯托』（Chrysostom）号，布思轮船公司（Booth）的船，个把钟头后启航。听我一句劝，您干脆上那条船待着，别劳大驾再在岸上露面。我这就用摩托艇送您过去。」
 
 ===Original===
 Tanner thanked the man warmly.
@@ -9245,7 +9271,7 @@ Another point had been worrying him. He recalled his surprise at the manner in w
 At the time Daunt had put this down to cousinly affection, but in the light of Tanner’s theories it seemed to take on a more sinister interpretation. What if Tanner were right, and both cousins were involved in the murder? Would not that make a horribly complete explanation of Austin’s attitude? Might the latter not fear that the bringing in of Cosgrove might be a step towards the elucidation of the whole affair? It was therefore with foreboding that Daunt set out next morning to see his client.
 
 ===Chinese===
-当时多恩特把这一切归之于表兄弟的情分，可如今照坦纳的理论看来，这里面似乎另有一层凶险的解释。万一坦纳说对了呢？万一这对堂兄弟双双卷进了谋杀呢？那样一来，奥斯汀的态度岂不是得到了一个可怕而圆满的解释？他会不会正是害怕把科斯格罗夫扯进来，会成为揭开整个案情的第一个台阶？因此第二天上午动身去见委托人时，多恩特心头怀着不祥的预感。
+当时多恩特把这一切归之于堂兄弟的情分，可如今照坦纳的理论看来，这里面似乎另有一层凶险的解释。万一坦纳说对了呢？万一这对堂兄弟双双卷进了谋杀呢？那样一来，奥斯汀的态度岂不是得到了一个可怕而圆满的解释？他会不会正是害怕把科斯格罗夫扯进来，会成为揭开整个案情的第一个台阶？因此第二天上午动身去见委托人时，多恩特心头怀着不祥的预感。
 
 ===Original===
 He had determined to try a little test. He conversed at first as on previous visits, and then when the other’s mind was occupied and he was off his guard, he said suddenly, but as carelessly as he could, “By the way, William Douglas has been arrested.”
@@ -9323,7 +9349,7 @@ Daunt leant forward and spoke impressively.
 Again Austin started. Daunt was sure that the shot had told. But the other only said:
 
 ===Chinese===
-奥斯汀又是一惊。多恩格确信这一箭射中了要害。但对方只说：
+奥斯汀又是一惊。多恩特确信这一箭射中了要害。但对方只说：
 
 ===Original===
 “It seems to me you have mistaken the side you’re on. Are you taking prosecuting counsel’s place?”
@@ -9643,8 +9669,6 @@ They continued discussing the affair for some time. Jimmy could see that in spit
 ===Chinese===
 两人又把这件事商量了一阵。吉米看得出，洛伊丝尽管强作镇定，心里却忧惧交加、意气消沉。他从来没有这样敬佩过她。他惊叹她对奥斯汀的信念，惊叹她笃信他吉米已竭尽所能，惊叹她对坦纳的公道，更惊叹她把自己忘得干干净净、全然不计。送她上火车时，他只觉决心愈发坚定：为促成她所盼望的结果，时间金钱，在所不惜。
 
----
-
 ===Original===
 When Tanner left Daunt’s office on the previous day, he returned at once to the Yard. First he arranged for Cosgrove to be shadowed, in case that gentleman, learning of Douglas’s arrest, might consider discretion the better part of valour and disappear. Then he busied himself in reexamining the witnesses of Cosgrove’s movements on the night of the murder, which the efforts of Lois and Daunt had unearthed. When he had heard their statements he had to admit himself convinced of the cousin’s duplicity.
 
@@ -9667,7 +9691,7 @@ A detailed search of the flat revealed one or two things which Tanner had not al
 But this was not all. The motive had been stronger than any merely financial embarrassment could have made it. In the same desk was a bundle of letters from the actress at the Follies, Miss Betty Belcher. These showed that Cosgrove’s relations with her had been extremely intimate. For a considerable time he had evidently been pressing her to marry him, and in one letter, dated about three weeks before Sir William’s death, she had openly admitted she loved him and would marry him if only he were rich. “You know, Cos.,” the rather cynical letter went on, “it would be absurd for me to think of marrying a poor man. I have been too long accustomed to all that money gives to contemplate any other kind of life. If you had a fortune﻿—well, I might consider it, but as things are you must see it would be out of the question.”
 
 ===Chinese===
-然而还不止于此。这桩罪行的动机，比单凭财务窘迫所能形成的要强烈得多。同一张写字台里，还有一捆「福利斯」剧院那位女演员——贝蒂·贝尔彻小姐——的来信。这些信表明，科斯格罗夫同她的关系已亲密到了极点。显然，相当长一段时间以来，他一直在催她嫁给他；其中一封写于威廉爵士死前约三个星期，她坦白承认自己爱他，只要他有钱就嫁。「你是知道的，科斯，」这封颇见凉薄的信接着写道，「叫我去想嫁给一个穷光蛋，未免太荒唐了。钱财给得起的日子，我过得太久啦，别样的生活我想都不愿去想。你要是有笔家私——嗯，我倒可以考虑考虑；可照眼下的光景，你总该如何，这是根本办不到的吧。」
+然而还不止于此。这桩罪行的动机，比单凭财务窘迫所能形成的要强烈得多。同一张写字台里，还有一捆「福利斯」剧院那位女演员——贝蒂·贝尔彻小姐——的来信。这些信表明，科斯格罗夫同她的关系已亲密到了极点。显然，相当长一段时间以来，他一直在催她嫁给他；其中一封写于威廉爵士死前约三个星期，她坦白承认自己爱他，只要他有钱就嫁。「你是知道的，科斯，」这封颇见凉薄的信接着写道，「叫我去想嫁给一个穷光蛋，未免太荒唐了。钱财给得起的日子，我过得太久啦，别样的生活我想都不愿去想。你要是有笔家私——嗯，我倒可以考虑考虑；可照眼下的光景，你总该明白，这是根本办不到的吧。」
 
 ===Original===
 “He must have been far gone to want to marry her after that,” mused Tanner, “but he evidently did, for here a week later is another letter in the same strain.”
@@ -10623,7 +10647,7 @@ Jimmy Daunt, who sat beside her, seemed the more nervous of the two. He was extr
 Mr. Clayton, who sat next to Daunt, was anxious too. He devoutly hoped that after all the fuss and trouble of his visit to London, he should be able to give a decided opinion﻿—to say definitely whether the man he was to see was or was not Dale.
 
 ===Chinese===
-坐在多恩特身旁的克莱顿先生，心里也不塌实。他虔诚地盼望，这趟劳师动众的伦敦之行，到头来自己能给出一个明确的意见——断然说出将见到的那人究竟是不是戴尔。
+坐在多恩特身旁的克莱顿先生，心里也不踏实。他虔诚地盼望，这趟劳师动众的伦敦之行，到头来自己能给出一个明确的意见——断然说出将见到的那人究竟是不是戴尔。
 
 ===Original===
 On the other side of Tanner sat Chief Inspector Edgar. On Tanner reporting what he proposed to do, the latter had expressed a desire to be present. He it was who had suggested having the meeting at the Yard, in order to avoid the necessity of Miss Drew’s visiting the prison. But he took no part in the proceedings, Tanner conducting all the business.
@@ -10647,7 +10671,7 @@ When the visitors had been introduced to each other, Tanner rose, and bowing to 
 A roll top desk was placed at right angles to the wall beside the large double window, and Mr. Clayton crossed over and sat down on the swing chair, bending forward as if to write. Anyone entering would see only his stooped shoulders, and the back of his head, but when he swung round his features would be fully lighted from the window. The others placed themselves with their backs to the light, and in view of the door. When he was satisfied as to the position of each, Tanner pressed a bell and a sergeant of the police entered.
 
 ===Chinese===
-一张卷盖式书桌安放在大楼窗旁、与墙壁成直角的地方。克莱顿先生走过去，在转椅上坐下，俯身向前，作势欲写。进门的人只能看见他佝偻的双肩和后脑勺，而他一转身，窗光便会把他的面容照个通亮。其余诸人背光而坐，正对房门。坦纳见各人位置妥帖，便按了铃，一名警佐走了进来。
+一张卷盖式书桌安放在大双扇窗旁、与墙壁成直角的地方。克莱顿先生走过去，在转椅上坐下，俯身向前，作势欲写。进门的人只能看见他佝偻的双肩和后脑勺，而他一转身，窗光便会把他的面容照个通亮。其余诸人背光而坐，正对房门。坦纳见各人位置妥帖，便按了铃，一名警佐走了进来。
 
 ===Original===
 “You may bring him in now.”
@@ -11093,7 +11117,7 @@ For some minutes silence reigned in the gloomy cell. To Daunt it had seemed as i
 “This news you have brought makes a tremendous difference to me,” he said. “From my point of view there is no longer any reason why the events of that tragic night should not be known. I have remained silent for two reasons. First, because of my mother. The thought of her learning that she was still the wife of that drunken scoundrel was more than I could bear. You’ll understand my feelings﻿—the whole thing is so painful I hate to speak of it. Then there was another reason. I made the unforgivable blunder of being afraid to tell Miss Drew. I have paid for that already, and every bit of that payment I deserve ten times over. I distrusted her. I thought if the circumstances of my birth came out she might have nothing more to do with me. And I just couldn’t risk that. You see, it was not as if there had been any deliberate evil on my parents’ part. Both were utterly innocent, and even ignorant that anything was wrong. Therefore I could not see that I was called upon to chance the wrecking of my happiness on what was after all a mere technical matter only. God forgive me, I did not intend to tell that angel. I feared the stigma would remain. Well, I have suffered for it. As I ought to have known, she was above a petty feeling of that sort. I should have told her the moment I knew of the matter myself. I should have told Tanner everything at the start. Much trouble would have been saved. And now it may be too late. I may not be believed.”
 
 ===Chinese===
-「您带来的这个消息，对我事关重大，」他说，「依我看，如今再没有理由不让那个悲惨之夜的经过为人所知。我之所以缄口，原因有二。第一，是为了我母亲。一想到她将知道自己仍然是那个醉鬼无赖的妻子，我就承受不住。您会理解我的心情——这整件事太叫人痛心，我连讲都不愿讲。此外还有一层原因。我犯了一个不可原谅的错误：我不敢把实情告诉德鲁小姐。这个错我已经付了代价，而且我受的每一点苦都还轻了，实打实该受上十倍。我当时不信任她。我心想，倘若我出身的情形传扬出去，她也许就再不跟我来往了。这个险我实在冒不起。您想，这又不是我父母存心作恶。他们两位全然无辜，甚至根本不知道事情有什么不妥。所以我想不明白，凭什么要我为了一桩说到底只算手续问题的区区小事，拿自己一生的幸福去撞运气。上帝饶恕我，我原是打算把这件事瞒着那位天使的。我怕污名洗不掉。唉，我到底为此吃了苦头。其实我早该如何道，她岂是那种小心眼的人。我自己一得知这件事，就该立刻告诉她；一开始就该把一切原原本本告诉坦纳。那样能省去多少麻烦。可如今也许太迟了。人家也许不肯相信我。」
+「您带来的这个消息，对我事关重大，」他说，「依我看，如今再没有理由不让那个悲惨之夜的经过为人所知。我之所以缄口，原因有二。第一，是为了我母亲。一想到她将知道自己仍然是那个醉鬼无赖的妻子，我就承受不住。您会理解我的心情——这整件事太叫人痛心，我连讲都不愿讲。此外还有一层原因。我犯了一个不可原谅的错误：我不敢把实情告诉德鲁小姐。这个错我已经付了代价，而且我受的每一点苦都还轻了，实打实该受上十倍。我当时不信任她。我心想，倘若我出身的情形传扬出去，她也许就再不跟我来往了。这个险我实在冒不起。您想，这又不是我父母存心作恶。他们两位全然无辜，甚至根本不知道事情有什么不妥。所以我想不明白，凭什么要我为了一桩说到底只算手续问题的区区小事，拿自己一生的幸福去撞运气。上帝饶恕我，我原是打算把这件事瞒着那位天使的。我怕污名洗不掉。唉，我到底为此吃了苦头。其实我早该知道，她岂是那种小心眼的人。我自己一得知这件事，就该立刻告诉她；一开始就该把一切原原本本告诉坦纳。那样能省去多少麻烦。可如今也许太迟了。人家也许不肯相信我。」
 
 ===Original===
 “I don’t know, of course, what you propose to tell,” said Daunt as the other paused, “but as your legal adviser I should warn you to be very careful of what you say to anyone. If you care to tell your story to me, I shall be pleased to advise you as to what, if any of it, should be made public.”
@@ -11219,7 +11243,7 @@ He paused, settled himself more comfortably in his chair, and went on:
 “The only thing I should like to ask is whether my cousin, Cosgrove, has been told that I am going to make this statement?”
 
 ===Chinese===
-「我唯一想问的是：我表哥科斯格罗夫可已得知我要作这份陈述？」
+「我唯一想问的是：我堂哥科斯格罗夫可已得知我要作这份陈述？」
 
 ===Original===
 “He has been told,” Tanner answered.
@@ -11411,7 +11435,7 @@ Austin considered.
 “He continued that he felt that as Cosgrove and I were also interested in the affair, the time had now come to take us into his confidence, in order to see if some joint action could not be taken to bring the matter to an end. He had not yet spoken to Cosgrove, but he suggested that on the following day, Monday, we should both go to town and have an interview with my cousin, after which he could go on and see Dale. We decided to travel separately, to meet at a little French restaurant in Soho, and to keep the matter perfectly private.”
 
 ===Chinese===
-「他继续说，他觉得既然科斯格罗夫和我也利益攸关，如今该让我们知情了，看看能否同心协力，把这件事做个了断。他还没有跟科斯格罗夫开过口，但他提议，第二天、也就是星期一，我们父子一起进城，先同我表哥谈，之后他再接着去见戴尔。我们决定分头前往，在索霍区一家小法国餐馆碰头，事情绝对保密。」
+「他继续说，他觉得既然科斯格罗夫和我也利益攸关，如今该让我们知情了，看看能否同心协力，把这件事做个了断。他还没有跟科斯格罗夫开过口，但他提议，第二天、也就是星期一，我们父子一起进城，先同我堂哥谈，之后他再接着去见戴尔。我们决定分头前往，在索霍区一家小法国餐馆碰头，事情绝对保密。」
 
 ===Original===
 Austin once again paused and glanced round the little group. He was speaking quietly, but there was a ring of truth in his voice. Tanner, who sat checking his every statement in the light of what he had himself learnt, and watching like a lynx for discrepancies, had to admit to himself that the story they were hearing was consistent with the facts. If Austin could explain away all the damaging points in an equally convincing manner, the Inspector felt that the case against him might easily collapse.
@@ -11501,13 +11525,13 @@ Austin once again paused and glanced round the little group. He was speaking qui
 “ ‘Why not?’ my father queried, and set himself to overcome our scruples. He argued that if our objection was to making the man sign a false statement, we must remember it was only a bluff, and said that for the sake of my mother and sister we must be willing to do what we might otherwise reasonably object to. If, on the other hand, we were considering Dale’s feelings, we should not forget we were suggesting no harm to him﻿—on the contrary we were about to offer him a large sum of money. The intention was not to injure him, but to prevent him injuring us.
 
 ===Chinese===
-「『为什么不能？』父亲问，随即着手化解我们的顾忌。他辩说：倘若我们反对的是叫那人签一份假供状，那就得记住，这不过是唬人；为了母亲和妹妹，平日里理应反对的事，我们也须肯做。倘若我们顾念的是戴尔的感受，那也不该忘记：我们并不想伤害他——恰恰相反，我们要奉他一大笔钱。用意不在害他，而在拦住他害我们。』」
+「『为什么不能？』父亲问，随即着手化解我们的顾忌。他辩说：倘若我们反对的是叫那人签一份假供状，那就得记住，这不过是唬人；为了母亲和妹妹，平日里理应反对的事，我们也须肯做。倘若我们顾念的是戴尔的感受，那也不该忘记：我们并不想伤害他——恰恰相反，我们要奉他一大笔钱。用意不在害他，而在拦住他害我们。
 
 ===Original===
 “ ‘It’s not that,’ said Cosgrove. ‘I don’t give a fig for the false statement, nor the man’s feelings either. As you say, he more than deserves far worse treatment than what you suggest. Nor do I care if the thing brings us within reach of the law﻿—I would risk that for my aunt, and so would we all. But I don’t like your plan because it will not work.’
 
 ===Chinese===
-「『不是那回事，』科斯格罗夫说，『假供状我才不在乎，那人的感受我也不在乎。正像你说的，他受多重的报应都不过分。这事就算把咱们捎进法律的边儿，我也不在乎——为姑妈我肯冒这个险，咱们谁都肯。我不喜欢你的计划，是因为它行不通。』」
+「『不是那回事，』科斯格罗夫说，『假供状我才不在乎，那人的感受我也不在乎。正像你说的，他受多重的报应都不过分。这事就算把咱们捎进法律的边儿，我也不在乎——为伯母我肯冒这个险，咱们谁都肯。我不喜欢你的计划，是因为它行不通。』」
 
 ===Original===
 “ ‘Why not?’ asked my father.
@@ -11827,7 +11851,7 @@ Against Dale the matter was not so clear, a charge of manslaughter being conside
 All the cases thus collapsing, the Yard authorities did not consider it necessary to make known the illegality of Sir William’s marriage, and the secret was therefore preserved.
 
 ===Chinese===
-坦纳探长起初对奥斯汀供述的真实性怀有的疑虑，并未持续多久。经过对案情的细致推敲，当局就种种细枝末节对奥斯汀进行了一场极其严苛的盘问——这类要点数量繁多，任凭三个合谋者也决计预见不到、防备不全。作了与奥斯汀相仿供述的科斯格罗夫，也就这些要点接受了考查，他的回答令当局确信：真相终于大白。应他的请求，那纸签署「爱德华·戴尔」之名的假勒索供词，已由受托保管的贝尔彻小姐交还销毁。而真正将最后一丝疑云从有关人员心头抹去的，是戴尔本人的陈述。他的证词不仅在大处小节上都与其他两人吻合，还说得比他们更彻底。他完全供认了自己的举动正是这场惨祸的起因，并且——这是另外两人都未曾说过的——承认确实是他把威廉爵士推了回去。他斩钉截铁地起誓：自己丝毫没有伤害那位制造商的念头，既没留意到那根绳子，也没想过对方会绊倒。
+坦纳探长起初对奥斯汀供述的真实性怀有的疑虑，并未持续多久。经过对案情的细致推敲，当局就种种细枝末节对奥斯汀进行了一场极其严苛的盘问——这类要点数量繁多，任凭三个合谋者也决计预见不到、防备不全。作了与奥斯汀相仿供述的科斯格罗夫，也就这些要点接受了考查，他的回答令当局确信：真相终于大白。应他的请求，那纸签署「爱德华·戴尔」之名的假勒索供词，已由受托保管的贝尔彻小姐交出。而真正将最后一丝疑云从有关人员心头抹去的，是戴尔本人的陈述。他的证词不仅在大处小节上都与其他两人吻合，还说得比他们更彻底。他完全供认了自己的举动正是这场惨祸的起因，并且——这是另外两人都未曾说过的——承认确实是他把威廉爵士推了回去。他斩钉截铁地起誓：自己丝毫没有伤害那位制造商的念头，既没留意到那根绳子，也没想过对方会绊倒。
 
 当局看得很清楚：随便哪一个寻常陪审团，辩方都稳操胜券。事实上，坦纳本人、他的上峰和检察官也都相信三名被告所作的解释。于是对奥斯汀与科斯格罗夫的指控被无条件撤回，两人当堂开释。
 
@@ -11847,8 +11871,8 @@ Below it was another announcement:
 ===Chinese===
 几周之后，时尚报刊上并排登出了两则启事。第一则是：
 
-「**庞森﻿—德鲁。** 1920 年 12 月 29 日，于汉诺威广场圣乔治教堂，由新娘的堂亲悉尼·斯莫尔伍德牧师主持，哈尔福德卢斯庄园已故威廉·庞森爵士之子奥斯汀·赫伯特，与哈尔福德 Elm Cottage 阿瑟·德鲁长女洛伊丝·伊夫琳成婚。」
+「**庞森﻿—德鲁。** 1920 年 12 月 29 日，于汉诺威广场圣乔治教堂，由新娘的堂亲悉尼·斯莫尔伍德牧师主持，哈尔福德卢斯庄园已故威廉·庞森爵士之子奥斯汀·赫伯特，与哈尔福德榆树小屋阿瑟·德鲁长女洛伊丝·伊夫琳成婚。」
 
 其下另一则启事写道：
 
-「**庞森﻿—贝尔彻。** 1920 年 12 月 29 日，于汉诺威广场圣乔治教堂，由悉尼·斯莫尔伍德牧师主持，盖茨黑德奥克兰兹已故约翰·庞森之子科斯格罗夫·西顿，与诺丁汉圣艾登牧师住宅区已故斯坦福·贝尔彻牧师幼女伊丽莎白·克莱尔（贝蒂）成婚。」
+「**庞森﻿—贝尔彻。** 1920 年 12 月 29 日，于汉诺威广场圣乔治教堂，由悉尼·斯莫尔伍德牧师主持，盖茨黑德奥克兰兹已故约翰·庞森之子科斯格罗夫·西顿，与诺丁汉圣艾登教区公馆已故斯坦福·贝尔彻牧师幼女伊丽莎白·克莱尔（贝蒂）成婚。」

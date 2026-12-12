@@ -1,4 +1,4 @@
-### IV
+### IV / 第四章
 
 ===Original===
 On that third night the Queen was with the Lady Mary, once more in her chamber, having come down as before, from the chapel in the roof, to pray her submit to her father’s will. Mary had withstood her with a more good-humoured irony; and, whilst she was in the midst of her pleadings, a letter marked most pressing was brought to her. The Queen opened it, and raised her eyebrows; she looked down at the subscription and frowned. Then she cast it upon the table.
@@ -324,6 +324,7 @@ She added—
 “For the rest, what you will I will do: submission to the King and such cozening as he will ask of me. God keep you, for you stand in need of it.”
 
 ===Chinese===
+
 「不，这该由我的主上来做，」王后低声道。在那之前，她已一跃而起；脸上泛起欢喜的红晕；双眼闪着她那澄澈的信仰。她把一绺头发掠回额后；双手交叠胸前，抬眼向上，去寻全能的天主与众圣徒在荣耀阵列中的居所。
 
 「这该由我的主上来做！」她又说了一遍。
@@ -352,7 +353,6 @@ She added—
 
 「至于其余，你愿的我都会做：顺从国王，以及他要我做的一切哄瞒。愿天主看顾你，因为你正需要看顾。」
 
----
 ===Original===
 At supper that night there sat all such knights and lordlings as ate at the King’s expense in the great hall that was in the midmost of the castle, looking on to the courtyard. There were not such a many of them, maybe forty; from the keeper of the Queen’s records, the Lord d’Espahn, who sat at the table head, down to the lowest of all, the young Poins, who sat far below the saltcellar. The greater lords of the Queen’s household, like the Lord Dacre of the North, did not eat at this common table, or only when the Queen herself there ate, which she did at midday when there was a feast.
 

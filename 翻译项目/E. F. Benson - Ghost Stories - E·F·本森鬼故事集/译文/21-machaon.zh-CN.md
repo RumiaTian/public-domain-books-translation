@@ -10,7 +10,7 @@ I was returning at the close of the short winter day from my visit to St. James'
 "I can see that he is a nervous fellow," he said, "and to lie in bed thinking of what he has got to face will probably undo all the good that lying in bed will bring to him. You don't get used to the idea of being cut open; the more you think about it, the more intolerable it becomes. If that sort of adventure faced me, I should infinitely prefer not to be told about it until they came to give me the anaesthetic. Naturally, he will have to consent to the operation, but I shouldn't tell him anything about it till the day before. He's not married, I think, is he?"
 
 ===Chinese===
-「我看得出他是个容易紧张的人，」他说，「让他躺在床上，老想着自己将面临什么，多半会把他卧床将养的好处抵消个干净。人是不会习惯被剖开这种想法的；越想越受不了。换了我要面对这样的事，我宁可一无所知，直等到他们来给我上麻药的那一刻。自然，手术他是非同意不可的，但我不会拖到前一天才把情形告诉他。他没有成家，我想是吧？」
+「我看得出他是个容易紧张的人，」他说，「让他躺在床上，老想着自己将面临什么，多半会把他卧床将养的好处抵消个干净。人是不会习惯被剖开这种想法的；越想越受不了。换了我要面对这样的事，我宁可一无所知，直等到他们来给我上麻药的那一刻。自然，手术他是非同意不可的，但直到前一天之前，我不会把任何情形告诉他。他没有成家，我想是吧？」
 
 ===Original===
 "No: he's alone in the world," said I. "He's been with me twenty years."
@@ -78,7 +78,7 @@ Last week only when in trance, and apparently under the direction of this new co
 Now all this, though it was a perfectly accurate description of a place that, as far as could be ascertained, Mrs. Forrest had never seen, might conceivably have been derived from Charles Hope's mind, since he knew the room well, having often stayed with me. But the medium added a detail which could not conceivably have been thus derived, for Charles believed it to be incorrect. She said that there was a big piano near the bow-window, while he was sure that there was not. But oddly enough I had hired a piano only a week or so ago, and it stood in the place that she mentioned. The control then repeated that there was work for him to do in that house. There was some situation or complication there in which he could help, and he could "get through" better (that is, make a clearer communication) if the medium could hold a séance there. Charles Hope then told the control that he believed he knew the house that he had been speaking of, and promised to do his best. Shortly afterwards Mrs. Forrest came out of trance, and, as usual, had no recollection of what had passed.
 
 ===Chinese===
-虽说这一切——尽管它对一个就所能查知、福雷斯特太太从未到过的地方描述得毫厘不差——未尝不可以视作取自查尔斯·霍普心中，因为他常来我家小住，对那间屋子知之甚详。然而灵媒又添了一个细节，这细节断无从如此取来，因为查尔斯相信它是不对的。她说弓形窗旁摆着一架大钢琴，而他确信那里并没有。可奇就奇在，大约一周前我才租来一架钢琴，正摆在她所说的位置上。那控制灵便重复道，在那宅子里有事等他去做。那里头有某种处境或纠葛，他能从中相助，而且倘若灵媒能在那里举办一场降神会，他便能「更清楚地传达」（即是说，做出更明白的沟通）。查尔斯·霍普于是告诉那控制灵，他想他认得它所说的那宅子，并答应尽力而为。不久福雷斯特太太便出了神，一如往常，对刚才所发生的一切毫无记忆。
+虽说这一切——尽管它对一个就所能查知、福雷斯特太太从未到过的地方描述得毫厘不差——未尝不可以视作取自查尔斯·霍普心中，因为他常来我家小住，对那间屋子知之甚详。然而灵媒又添了一个细节，这细节断无从如此取来，因为查尔斯相信它是不对的。她说弓形窗旁摆着一架大钢琴，而他确信那里并没有。可奇就奇在，大约一周前我才租来一架钢琴，正摆在她所说的位置上。那控制灵便重复道，在那宅子里有事等他去做。那里头有某种处境或纠葛，他能从中相助，而且倘若灵媒能在那里举办一场降神会，他便能「更清楚地传达」（即是说，做出更明白的沟通）。查尔斯·霍普于是告诉那控制灵，他想他认得它所说的那宅子，并答应尽力而为。不久福雷斯特太太便从出神中醒转，一如往常，对刚才所发生的一切毫无记忆。
 
 ===Original===
 So Charles came to me with the story exactly as I have given it here, and though I could not think of any situation or complication in which an unknown control of a medium I had never seen could be of assistance, the whole thing (and in especial that detail about the piano) was so odd that I asked him to bring the medium down for a sitting or a series of sittings. The day of their arrival was arranged, but when three days ago Parkes had to go into hospital, I was inclined to put them off. But a neighbour away for a week obligingly lent me a parlourmaid, and I let the engagement stand. With regard to the situation in which the control would be of assistance, I can but assure the reader that as far as I thought about it at all, I only wondered whether it was concerned with a book on which I was engaged, which dealt (if I could ever succeed in writing it) with psychical affairs. But at present I could not get on with it at all. I had made half a dozen beginnings which had all gone into the wastepaper basket.
@@ -104,7 +104,7 @@ My guests proved not to have come by the same train as I, but arrived shortly be
 
 「那么你想，她认得出这宅子吗？」我问。
 
-「毫无迹象。我跟你说过，她一出神，对所说过、所写过的东西似乎便再无半点记忆。今晚晚餐之后，我希望我们能办一场降神会。」
+「毫无迹象。我跟你说过，她一从出神中醒转，对所说过、所写过的东西似乎便再无半点记忆。今晚晚餐之后，我希望我们能办一场降神会。」
 
 「自然，倘若她愿意。」我说，「我想我们最好在花房里办，因为被描述得那样细致的，正是那个地方。那里头挺暖和，有暖气，也有火炉，离宅子不过六码之遥。我已叫人把台阶上的雪扫了。」
 
@@ -154,7 +154,7 @@ This confirmed her statement that she had no idea after she had come out of tran
 As the procedure in such sittings is possibly unfamiliar to the reader, I will describe quite shortly what our arrangements were. We had no idea what form these manifestations—if there were any—might take, and therefore we, Charles and I, were prepared to record them on the spot. We three sat round a small table about a couple of yards from the fire, which was burning brightly; Mrs. Forrest seated herself in a big armchair. Exactly in front of her on the table were a pencil and a block of paper in case, as often happened, the manifestation took the form of automatic script—writing, that is, while in a state of trance. Charles and I sat on each side of her, also provided with pencil and paper in order to take down what she said if and when (as lawyers say) the control took possession of her. In case materialised spirits appeared, a phenomenon not as yet seen at her séances, our idea was to jot down as quickly as possible whatever we saw or thought we saw. Should there be rappings or movements of furniture, we were to make similar notes of our impressions. The lamp was then turned down, so that just a ring of flame encircled the wick, but the firelight was of sufficient brightness, as we tested before the séance began, to enable us to write and to see what we had written. The red glow of it illuminated the room, and it was settled that Charles should note by his watch the time at which anything occurred. Occasionally, throughout the séance a bubble of coal-gas caught fire, and then the whole room started into strong light. I had given orders that my servants should not interrupt the sitting at all, unless somebody rang the bell from the garden-room. In that case it was to be answered. Finally, before the séance began, we bolted all the windows on the inside and locked the door. We took no other precautions against trickery, though, as a matter of fact, Mrs. Forrest suggested that she should be tied into her chair. But in the firelight any movement of hers would be so visible that we did not adopt this precaution. Charles and I had settled to read to each other the notes we made during the sitting, and cut out anything that both of us had not recorded. The accounts, therefore, of this sitting and of that which followed next day are founded on our joint evidence. The sitting began.
 
 ===Chinese===
-这倒印证了她所说的：出了神之后，对自己所言便一无所知——否则，一提到花房，她必会认出那正是她自己描述过的地方；而饭后不久我们移步到那里时，看得分明，除非她在演一出无从解释的戏，否则那地方的景象并未拨动她记忆的任何一根弦。在那里，我们按她所习以为常的，做了些再简单不过的安排。
+这倒印证了她所说的：从出神中醒转之后，对自己所言便一无所知——否则，一提到花房，她必会认出那正是她自己描述过的地方；而饭后不久我们移步到那里时，看得分明，除非她在演一出无从解释的戏，否则那地方的景象并未拨动她记忆的任何一根弦。在那里，我们按她所习以为常的，做了些再简单不过的安排。
 
 降神会的程序，读者也许并不熟悉，我便简要地描述一下我们的布置。我们并不知道这些显灵——倘若当真有的话——会取何种形式，因而查尔斯和我都做好了当场记录的准备。我们三人围一张小桌而坐，离熊熊燃烧的炉火约有两码远；福雷斯特太太坐在一张大扶手椅里。桌上正对着她的，是一支铅笔和一沓拍纸簿，以防显灵取了自动书写的形式——即在出神之中提笔写字，这也是常有的事。查尔斯和我分坐她两侧，也各备纸笔，以便在控制灵（借用法律行话来说）倘若、一旦占据她时，把她口中所说逐字记下。倘若有物质化灵体显现——这是她的降神会上还从未见过的现象——我们的打算是，尽快把所见或自以为所见的一切潦草记下。若是有叩击声或家具的挪动，我们也照样把印象记下。随后把灯捻小，只余灯芯上一圈火焰，但炉火的光已足够明亮——这一点我们在降神会开始之前先试过了——能让我们写得下字、也看得清所写。炉火的红光把屋子照得通红，又议定但凡有什么事发生，查尔斯便按表记下时辰。整场降神会中，偶尔有一团煤气气泡燃着了，于是整间屋子陡然亮起一阵强光。我已吩咐下人，除非有人从花房按铃，否则绝不可前来打搅；若按了铃，则须应门。最后，降神会开始之前，我们把所有窗户从里头插上，把门锁好。其余防伪的措施一概未取，虽说福雷斯特太太其实提议过把她绑在椅子上。但在炉火的映照下，她一举一动都无所遁形，我们便不采这一项预防。查尔斯和我议定，会后将各自所记的笔记互相对读，凡两人都未记下的内容便剔除。因此，本篇对这场降神会、以及次日那一场的记述，皆以我们两人共同的证词为据。降神会开始了。
 
@@ -252,7 +252,7 @@ I remembered enough Greek mythology to supply elementary facts, while I hunted f
 "What can he do for you then?" asked Charles. "You're fairly fit, aren't you?"
 
 ===Chinese===
-降神会到此便告终了，前后不过一小时光景。那究竟是怎样一股力量，借福雷斯特太太的口说出男声，又那样迂回曲折地、经由「燕、燕尾、马卡翁」的法子来确立自己的身份——它如今开始衰竭了。福雷斯特太太的铅笔潦草地涂了几下，看不分明，她又低声说了几句听不清的话，不多时便伸个懒腰、叹一口气，出了神。我们告诉她控制灵的名字已经定了下来，可「马卡翁」对她显然毫无意义。她疲惫得很，不久我便送她回宅子里就寝，又回头来与查尔斯会合。
+降神会到此便告终了，前后不过一小时光景。那究竟是怎样一股力量，借福雷斯特太太的口说出男声，又那样迂回曲折地、经由「燕、燕尾、马卡翁」的法子来确立自己的身份——它如今开始衰竭了。福雷斯特太太的铅笔潦草地涂了几下，看不分明，她又低声说了几句听不清的话，不多时便伸个懒腰、叹一口气，从出神中醒转过来。我们告诉她控制灵的名字已经定了下来，可「马卡翁」对她显然毫无意义。她疲惫得很，不久我便送她回宅子里就寝，又回头来与查尔斯会合。
 
 「马卡翁到底是谁呢？」他问，「听着像是古典人物：是你的本行，不是我的。」
 
@@ -296,7 +296,7 @@ I shut the book.
 It was therefore with no further knowledge than this on the subject of Machaon that we proposed to hold another séance the next day. All morning the bitter air had been laden with snow, and now the street in front of my house, a byway at the best in the slender traffic of the town, lay white and untrodden, save on the pavement where a few passengers had gone by. Mrs. Forrest had not appeared at breakfast, and from then till lunchtime I sat in the bow-window of the garden-room, for the warmth of the central heating, of which a stack of pipes was there installed, and for securing the utmost benefit of light that penetrated this cowl of snow-laden sky, busy with belated letters. The drowsiness that accompanies snowfall weighed heavily on my faculties, but as far as I can assert anything, I can assert that I did not sleep. From one letter I went on to another, and then for the sixth or seventh time I tried to open my story. It promised better now than before, and searching for a word that would not come to my pen, I happened to look up along the street which lay in front of me. I expected nothing: I was thinking of nothing but my work; probably I had looked up like that a dozen times before, and had seen the empty street, with snow lying thickly on the roadway.
 
 ===Chinese===
-于是，对于马卡翁的事，我们所知不过如此，便打算次日再办一场降神会。整整一上午，凛冽的空气里都饱含着雪意，此刻我家门前的那条街——即使在小镇本就稀疏的车马里，也不过是一条僻径——白皑皑地、杳无人迹地铺展开去，只有人行道上留下几位行人走过的脚印。福雷斯特太太没有下楼用早饭，从那时直到午饭时分，我便坐在花房那扇弓形窗下——为的是集中暖气，那一带正装着一排暖气片，也为多沾一些穿透这重重雪天的一些天光——手忙脚乱地料理积压的信件。伴雪而生的那种困倦沉沉地压在我的神思上，但凡是能由我断言的，我都可以断言我并未睡着。一封信接一封信，写完之后，我又第六次、抑或第七次地试着给我的故事开个头。它这回的情形倒比方才顺利些了，正为一个笔下不来的词犯难，我无意间抬起头，朝面前的街道望了望。我并不期待什么：我所想的不过是手头的活计；大约先前我也这样抬过十来回头，所见的不过是一条空街，路面上厚厚地铺着雪。
+于是，对于马卡翁的事，我们所知不过如此，便打算次日再办一场降神会。整整一上午，凛冽的空气里都饱含着雪意，此刻我家门前的那条街——即使在小镇本就稀疏的车马里，也不过是一条僻径——白皑皑地、杳无人迹地铺展开去，只有人行道上留下几位行人走过的脚印。福雷斯特太太没有下楼用早饭，从那时直到午饭时分，我便坐在花房那扇弓形窗下——为的是集中暖气，那一带正装着一排暖气片，也为多沾一些穿透这重重雪天的天光——手忙脚乱地料理积压的信件。伴雪而生的那种困倦沉沉地压在我的神思上，但凡是能由我断言的，我都可以断言我并未睡着。一封信接一封信，写完之后，我又第六次、抑或第七次地试着给我的故事开个头。它这回的情形倒比方才顺利些了，正为一个笔下不来的词犯难，我无意间抬起头，朝面前的街道望了望。我并不期待什么：我所想的不过是手头的活计；大约先前我也这样抬过十来回头，所见的不过是一条空街，路面上厚厚地铺着雪。
 
 ===Original===
 But now the roadway was not untenanted. Someone was walking down the middle of it, and his aspect, incredible though it seemed, was not startling. Why I was not startled I have no idea: I can only say that the vision appeared perfectly natural. The figure was that of a young man, whose hair, black and curly, lay crisply over his forehead. A large white cloak reaching down to his knees enveloped him, and he had thrown the end of it over his shoulder. Below his knees his legs and feet were bare, so too was the arm up to the elbow, with which he pressed his cloak to him, and there he was walking briskly down the snowy street. As he came directly below the window where I sat, he raised his head and looked at me directly, and smiled. And now I saw his face: there was the low brow, the straight nose, the curved and sunny mouth, the short chin, and I thought to myself that this was none other than the Hermes of Praxiteles, he whose statue at Olympia makes all those who look on it grow young again. There, anyhow, was a boyish Greek god, stepping blithely and with gay, incomparable grace along the street, and raising his face to smile at this stolid, middle-aged man who blankly regarded him. Then with the certainty of one returning home, he mounted the steps outside the front door, and seemed to pass into and through it. Certainly he was no longer in the street, and, so real and solid-seeming had he been to my vision, that I jumped up, ran across the few steps of garden, and went into the house, and I should not have been amazed if I had found him standing in the hall. But there was no one there, and I opened the front door: the snow lay smooth and untrodden down the centre of the road where he had walked and on my doorstep. And at that moment the memory of the séance the evening before, about which up till now I had somehow felt distrustful and suspicious, passed into the realm of sober fact, for had not Machaon just now entered my house, with a smile as of recognition on some friendly mission?
@@ -330,7 +330,7 @@ Then suddenly the possible significance of *φέγγος ξ* flashed on me, and 
 
 「你是为帕克斯的事来助我的吗？」我问，「你能告诉我，什么能治好他？」
 
-铅笔又开始动起来，描出一串希腊文。它写的是 *φέγγος ξ*，又重复了一遍。我一时没有猜出它的意思，便请它解释。没有回答，不多时灵媒动了动，伸个懒腰，叹一口气，出了神。她拿起自己写过的那张纸。
+铅笔又开始动起来，描出一串希腊文。它写的是 *φέγγος ξ*，又重复了一遍。我一时没有猜出它的意思，便请它解释。没有回答，不多时灵媒动了动，伸个懒腰，叹一口气，从出神中醒转过来。她拿起自己写过的那张纸。
 
 「这是通出来的吗？」她问，「这是什么意思？我连这些字母都不认得……」
 
@@ -353,7 +353,7 @@ Our sittings continued, but after this day we had no further evidence of this se
 > "P.S.—If it was some beastly voice from the grave, you might tell me in confidence who the medium was. I want to be fair.…"
 
 ===Chinese===
-> 「你不必专程上来把即将动手术一事告诉帕克斯了。应你的请求，我对施用了X射线，而我对它的成功没有一丁点信心——我也曾向你担保那是无用的。今天坦白说，我不知道该怎么想，因为那肿物的大小和硬度都在持续减小，再明显不过，它正在被吸收、正在消失。
+> 「你不必专程上来把即将动手术一事告诉帕克斯了。应你的请求，我对他施用了X射线，而我对它的成功没有一丁点信心——我也曾向你担保那是无用的。今天坦白说，我不知道该怎么想，因为那肿物的大小和硬度都在持续减小，再明显不过，它正在被吸收、正在消失。
 > 「我让帕克斯接受的那种疗法，是————。在这家医院里，我们也曾给一些病人用过，对他们没带来一丝一毫的好处。往往在这些可怜的受骗者身上，这种疗法被一直用下去，直到肿物的蔓延使任何也许还有望成功的手术都不再可能。然而从第一剂X射线起，帕克斯便开始好转，肿物先是被止住了，继而缩小。
 > 「我尽力把整件事尽量公允地摆在你面前。所以，从另一面说，你得记住，帕克斯的病从来不是一例确证的癌症。我曾告诉你，在施行探查性手术之前，这一点是不能证实的。所有症状都指向癌症——你看，我也在替自己留面子——但我的诊断，虽经————证实，也许仍是错的。倘若他患的不过是那种我们称之为良性的肿瘤，这病例便不算如何离奇；良性肿瘤因吸收之类的原因而消失的例子，已不在少数。不寻常，却也绝非前所未闻。比方说……
 > 「可帕克斯这一例截然不同。我确乎相信他患的是癌性肿物，并以为要救他的命，手术在所难免。即便在那时，我所抱的最大期望，也不过是病程进展中的疼痛得以减轻，再多活至多一两年。然而我换上另一种疗法——是依你的提议——而倘若他照这样继续下去，再过一两周，那肿物便只剩一个硬结，我料想它会彻底消失。把一切综合起来看，你若问我这X射线疗法是不是治好他的原因，我不得不说『是』。我不信这样的疗法，可我相信它正在治好他。我想，这提议大约出自一个装神弄鬼的灵媒，在佯装出神之中，受什么埃斯枯拉庇乌斯或某个早被唾弃的异教神祇的启发而来——因为我记得你说过你要下乡去办一桩灵学的事……

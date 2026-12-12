@@ -380,7 +380,7 @@ It had happened at two o’clock in the afternoon. June was sitting on the porch
 ===Chinese===
 可是，从一个男人的臂膀和嘴唇生出的念头，从前可从来没有搅扰过她。她的头脑从前仿佛同她的身子不相干似的，如今一个念头、一记眼风，就能让一阵快乐的轻颤窜遍全身——这又古怪，又奇妙。
 
-琼坠入情网的那一天，格蕾丝妈妈正住在医院里。琼刚收到亨雷迪先生的信，说她有了一个小弟弟，他希望她听了高兴。她是高兴的，只是不是他料想的那种高兴。绷紧的弦松了；家里有一桩话题再不用避着了；格蕾丝妈妈再不用一双惶惶的眼睛看人了，如今又能穿上些像样的衣裳，不必再穿那些宽松得没听说过的家伙。她夜里也不会再像一无声息、黑黢黢的幽灵似的，在屋子里走来走去了。
+琼坠入情网的那一天，格蕾丝妈妈正住在医院里。琼刚收到亨雷迪先生的信，说她有了一个小弟弟，他希望她听了高兴。她是高兴的，只是不是他料想的那种高兴。绷紧的弦松了；家里有一桩话题再不用避着了；格蕾丝妈妈再不用一双惶惶的眼睛看人了，如今又能穿上些像样的衣裳，不必再穿那些宽松得没听说过的家伙。她夜里也不会再像一个无声息、黑黢黢的幽灵似的，在屋子里走来走去了。
 
 那个婴儿——琼还认识不到。她还没见过他呢，她也有别的事要想。有件事刚刚在她身上发生，她还拿不准是什么。凭她读过的一切小说，她疑心自己是恋爱了。甚至还是一见钟情。这是桩了不得的事，桩欢喜的事，而且用一种古怪的方式，她是快活的。她快活，可她想哭。而且她拿得准，她想哭不是因为这份新感情，而是因为街那头的手摇风琴正奏着《怜悯经》（Miserere）。每逢听见它，她总想哭。
 
@@ -496,7 +496,7 @@ Adele and June made up their minds that while Mother was in the hospital and Mr.
 
 “要是男孩们说出去呢？”她悄悄问。
 
-“我知道他们不敢。”琼对此满有把握。“他们俩的把柄都在我手里，量他们不敢。你原先不知道，也千万别说出去：丹（Dan）打破了下一个街区的窗户，为这个被抓过一回。他逼我发誓不说，可他要是敢告我们的状，我就说出去。还有大卫（Dave）在打拳——真刀真枪的职业拳——在埃默里街（Emery Street）酒馆的后屋里打。这件事母亲也不知道。有一天他还打断了一根拇指。我答应过她不说出去，所以他们也不敢讲我们干的任何事。”
+“我知道他们不敢。”琼对此满有把握。“他们俩的把柄都在我手里，量他们不敢。你原先不知道，也千万别说出去：丹（Dan）打破了下一个街区的窗户，为这个被抓过一回。他逼我发誓不说，可他要是敢告我们的状，我就说出去。还有大卫（Dave）在打拳——真刀真枪的职业拳——在埃默里街（Emery Street）酒馆的后屋里打。这件事母亲也不知道。有一天他还打断了一根拇指。我答应过他不告诉母亲，所以他们也不敢讲我们干的任何事。”
 
 ===Original===
 It had showered that afternoon, and all the park was cool and moist. People were hurrying to the concert to get seats. A slight breeze stirred the women’s clothes and wafted faint perfumes to June as the children passed them. Every now and then a little toad hopped across the path.
@@ -1212,7 +1212,7 @@ The thing which impressed her most in the course in American literature was the 
 
 同她来往的男生里，有一个读过她在英语课上写的几篇短篇小说后，对她说过一句：“亲爱的，你缺的是透视（perspective）。”日后琼回顾那两年，用的也正是她自认为的那种“透视”。
 
-功课她记得的很少。生物学那门她挂了科，因为大半的课都逃了，等到试卷摆到面前，她脑子里唯一记得的，只有“sport”（突变）这个词的定义。
+功课她记得的很少。生物学那门她挂了科，因为大半的课都逃了，等到试卷摆到面前，她脑子里唯一记得的，只有“突变”（sport）这个词的定义。
 
 她还选了一门观鸟的课——也就是人人嘴上那种轻松好混的“水课”（bird course）——因为这门课每周有两次远足，穿过小镇四周的田野与树林，还因为她喜欢的一个男生同她一起选了它。
 
@@ -1366,7 +1366,7 @@ She hated to have June leave her to prepare supper.
 
 “我们的老师说，美国人这个种族照例对性事讳莫如深，所以对法国文学的坦白又看得过重。这不但适用于读的人，也适用于写的人。他们一坦白起来，就走极端。”琼说。
 
-威特尔博士的书房（他是心理学教授）琼还没读够量，关于「压抑」还摆不出自己的见解。可威特尔太太对大道理不感兴趣。她爱争的是强暴到底可不可能；引报纸上的案子、朋友们的议论；讲她做姑娘时镇上出过的事，讲她听说别镇上出过的事。
+威特尔博士的书房（他是心理学教授）琼还没读够量，关于“压抑”还摆不出自己的见解。可威特尔太太对大道理不感兴趣。她爱争的是强暴到底可不可能；引报纸上的案子、朋友们的议论；讲她做姑娘时镇上出过的事，讲她听说别镇上出过的事。
 
 她最舍不得琼离开她去预备晚饭。
 
@@ -1438,7 +1438,7 @@ There were a few other young men and women in the same group—all instructors a
 It was rumored about the campus that at a picnic given by this group, some students came upon them engaged in theatricals. Mr. Lord was said to have been clothed only in his B.V.D.’s and a tiger skin (Miss Hubbard had one on her library floor) and was declaiming George Bernard Shaw while his blond shock of hair waved over his face. This report served only to turn the students of English to Shaw.
 
 ===Chinese===
-于是事情就此论定：她果然同什么人同居着——说真的，谈不上「不道德」（immoral），只是「非道德」（unmoral）。文人里这样的多的是，何况大家还都知道她在写一本书。
+于是事情就此论定：她果然同什么人同居着——说真的，谈不上“不道德”（immoral），只是“非道德”（unmoral）。文人里这样的多的是，何况大家还都知道她在写一本书。
 
 于是在学生们眼里，她那棱角分明的身段与眉目便平添了一种颓废的风致；而洛德先生那透不过气来的一头金发、芬顿先生那洪亮的平庸，倒没人计较了——他们作为情热的可能点燃者，激起的敬畏压倒了一切。
 
@@ -1777,8 +1777,6 @@ Socialism as a creed did not appeal to Regina. Perhaps it was because on the onl
 “这是甩脱责任的一个法子罢了。”瑞吉娜抗议，她还在斯托克斯夫人的影响之下。
 
 “我还是守着我的尼采。”琼一以贯之地拿定了主意。“干吗去为一群又蠢又脏的人打抱不平，赔上几年好玩的时光和学业，还惹得可敬的亨雷迪先生（Mr. Henreddy）动怒。他们连抬起嗓子抱怨一声的志气都没有。我要为我自个儿、为我要的东西去拼，我看这就够我忙的了。眼下我还远没有生孩子的危险，操哪门子心？我还要一块三明治！”
-
----
 ===Original===
 There were three poets who visited the university that year, and caused much discussion—John Masefield, Edgar Lee Masters and Vachel Lindsay.
 
@@ -1895,7 +1893,7 @@ Mother Grace’s pride was not that of a mother whose egotism is satisfied that 
 
 “不，你把我当作一个独立的人看待，”女儿指出——这样的高谈阔论，格蕾丝妈妈已经听熟了。“大多数母亲都不肯承认孩子是有自己的头脑和志向的独立个人。母性的本能往往不过是延续自己或延续丈夫的欲望。至少女人的行事是这样。孩子一生下来，她们就说，‘这是我的’，或者‘这是我丈夫的孩子’，根本不承认孩子有什么权利。
 
-“妈，你生下我这件事，我只当它一个偶然。你不生，也会有别人来生。所以咱们别让母女关系横在咱们的友谊中间。当然，血缘的纽带终究在，我会一辈子依恋你，就像我依恋阿黛尔（Adele）一样。我不指望她对我使什么权威，也不指望你。你当然可以给我忠告，因为你比我年长、比你明白事理的地方多。可你别指望我照办，也别为我不照办而生气。我要是不听忠告犯了错，吃苦头只能是我自己。”
+“妈，你生下我这件事，我只当它一个偶然。你不生，也会有别人来生。所以咱们别让母女关系横在咱们的友谊中间。当然，血缘的纽带终究在，我会一辈子依恋你，就像我依恋阿黛尔（Adele）一样。我不指望她对我使什么权威，也不指望你。你当然可以给我忠告，因为你比我年长、比我明白事理得多。可你别指望我照办，也别为我不照办而生气。我要是不听忠告犯了错，吃苦头只能是我自己。”
 
 ===Original===
 “And so shall I,” added Mother Grace mentally, for after all she knew what it was to be a mother.
@@ -2027,7 +2025,7 @@ At dinner time several days later she burst into the house after an afternoon in
 ===Chinese===
 “那家办公室看着挺体面，”琼让她放心。“跟别家报馆一个样，就是小点儿，而且据我看，在那儿干活的个个都是美国人。
 
-“他们好像没有听差——只有一个送稿的 boy，我去的时候他正往楼下印务室冲，根本没理会我。隔着柜台就能望见编辑室。几个人在打字机前干活，三个人围着一张桌子看稿。一个面相和善的金发小个子男人走过来，问我要什么，我说找编辑。
+“他们好像没有听差——只有一个送稿小工，我去的时候他正往楼下印务室冲，根本没理会我。隔着柜台就能望见编辑室。几个人在打字机前干活，三个人围着一张桌子看稿。一个面相和善的金发小个子男人走过来，问我要什么，我说找编辑。
 
 “‘我就是，’他说，推开转门放我进去。他把我领进边上一间标着‘编辑主任’的单独办公室，我心里发怵——编辑主任似乎比本市新闻编辑神气得多。
 
@@ -3363,7 +3361,7 @@ He chuckled as he jumped out of his chair and went out into the business office.
 “All decided. We’ve dismissed the office force, in other words the stenographer and bookkeeper, and we four will go on a picnic over in New Jersey. I’ve got a little old shack there which I retire to in moments of stress.” Brace was radiant.
 
 ===Chinese===
-“戈德曼（Goldman）和尤兰（Ulan）方才来过，正要动身沿哈得孙河（Hudson）远足去。你也可以把情绪走掉嘛。”
+“戈德曼（Goldman）和尤兰（Ulan）方才来过，正要动身沿哈德逊河（Hudson）远足去。你也可以把情绪走掉嘛。”
 
 他哈哈一笑，从椅子里跳起来，进了营业间。回来时，营业经理和广告经理都被他拉来了。这是桩稀罕事——三个人竟同时凑在了编辑部。
 
@@ -3427,7 +3425,7 @@ At the time when June was in the university town Daniel had been driving an ambu
 
 广告经理丹尼尔·斯隆（Daniel Sloane）是个高个子、性情沉静的荷兰人，青年时代大半在得克萨斯（Texas）度过。他是哈佛（Harvard）出身，每当他有意留神说话，你就能从他的吐字里听出一点所谓的“哈佛口音”。他话里西南部的腔调更浓——攒够上哈佛的学费之前，他在西部一座小镇做过工——而听他嗓音里那一丝外国腔，你就知道他在家里同家人讲荷兰语。
 
-琼在那座大学城里的时节，丹尼尔正在法国开救护车。在前线服役六个月，落下了弹震症。到这时，他神经受创的痕迹仍看得出来，但他一刻不停地努力着恢复。他对《火焰》毫无同情，可他做人行事颇有几分耶稣会士的味道——为活下去而工作。美国既已宣战，他便锲而不舍地设法入伍，什么形式的现役都行。
+琼在那座大学城里的时节，丹尼尔正在法国开救护车。在前线服役六个月，落下了弹震症。到这时，他神经受创的痕迹仍看得出来，但他一刻不停地设法重返前线。他对《火焰》毫无同情，可他做人行事颇有几分耶稣会士的味道——为活下去而工作。美国既已宣战，他便锲而不舍地设法入伍，什么形式的现役都行。
 
 ===Original===
 Before the war he had had the same dogged enthusiasm for writing plays with the same dogged determination to have them produced. Although he no longer wrote—war did not admit of voluntarily pursuing one’s personal ambition—he never lost faith in what he had written and the greatest mark of friendship that he could have possibly shown, he showed to June. He gave her two of his plays to read. They were good plays to read, she knew that, but she knew too little about the production of them to criticize from more than a literary standpoint. She criticized them diffidently, for although she could imagine writing a book or a short story, she could not imagine herself writing a play. And when someone else did what was impossible to her, she respected them accordingly.
@@ -3453,7 +3451,7 @@ Hugh was an ardent feminist. June was much more in sympathy with what he had to 
 ===Chinese===
 休是个热忱的女权主义者。比起大学里那一小撮人漫无边际的空谈——谈自由恋爱，谈单一性道德标准——琼对他的议论投契得多。他谈起女人必须有爱情生活、不必论婚嫁，琼觉得他比她读过的那些谈这题目的女作家明白得多。于是便有了长篇大论的争辩：为什么年轻姑娘在初尝欲望的震颤之后，不该再守着童身。
 
-“要是我顺着你的推理走，”琼愤愤地对休说，“我十二岁上就该把贞操丢了。那时候（还有几年之后又一阵）我对性的意识，比此后任何时候都强烈得多。那是因为我对它一无所知。在体面社会里，那是提也不提的事。激进分子们谈论起来毫无遮拦，我听的实在太多，懂得越多，它就越失分量。沉溺欲望，再也算不得什么诱惑了。它不是禁区。你们说起它来，好像那是天底下顶顶正当的事——找个情人，爱找几个找几个。它是正当，可它不英勇。我要是养起情人来，决不会觉得自己勇敢啊、挣脱束缚啊这一套。就因为它不是禁区。我们没法把社会、把社会的谴责放在心上，因为我们根本不生活在那个社会里。瞧瞧我认识的人，瞧瞧我在《号角报》上打过交道的人，瞧瞧我在《火焰》周围遇见的人。只要你还把性关系叫作恋爱，那么连绝对的乱交之外的一切，都没人当回事。
+“要是我顺着你的推理走，”琼愤愤地对休说，“我十二岁上就该把贞操丢了。那时候（还有几年之后又一阵）我对性的意识，比此后任何时候都强烈得多。那是因为我对它一无所知。在体面社会里，那是提也不提的事。激进分子们谈论起来毫无遮拦，我听的实在太多，懂得越多，它就越失分量。沉溺欲望，再也算不得什么诱惑了。它不是禁区。你们说起它来，好像那是天底下顶顶正当的事——找个情人，爱找几个找几个。它是正当，可它不英勇。我要是养起情人来，决不会觉得自己勇敢啊、挣脱束缚啊这一套。就因为它不是禁区。我们没法把社会、把社会的谴责放在心上，因为我们根本不生活在那个社会里。瞧瞧我认识的人，瞧瞧我在《号角报》上打过交道的人，瞧瞧我在《火焰》周围遇见的人。只要你还把性关系叫作恋爱，那么只要没到彻底乱交的地步，什么都没人当回事。
 
 “她们传闲话的时候，你听她们说：‘听说了吗，最新的？碧翠丝把查理甩了——还是查理甩了她？这会儿她又同伯特兰同居了。不知道能撑多久。——哦，她不就是同吉姆·奥尔布赖特同居过三年的那一个吗？’
 
@@ -3505,7 +3503,7 @@ That summer, similar conversations took place just as often in public with Danie
 
 “你这可就是撒谎了，”她立刻抓住他。“就算我没被压抑的性欲煮得翻滚，各种接近的路数我还是认得出的。诗歌式的，原始式的，心灵式的，智识式的，还有你这一套诸般合成的，我只配称之为逻辑式的。不过我得说，简单些的路数我更喜欢。它们至少还容得下一点幻想。”
 
-那个夏天，这样的谈话，当着丹尼尔和肯尼思·格雷夫斯（Kenneth Graves）——营业经理——这些听众公开进行的次数，同关起门来私下里的一样多。琼新近得了一套弗洛伊德（Freud）的理论，正乐得有机会指给他看：他谈情说爱，颇有些露癖的意味。或者，照某个争风吃醋的对头气头上的话说，休的情场遭遇，实在该搬到希波德罗姆剧场（Hippodrome）的舞台上、当着满座的看客去上演。
+那个夏天，这样的谈话，当着丹尼尔和肯尼思·格雷夫斯（Kenneth Graves）——营业经理——这些听众公开进行的次数，同关起门来私下里的一样多。琼新近得了一套弗洛伊德（Freud）的理论，正乐得有机会指给他看：他谈情说爱，颇有些暴露癖的意味。或者，照某个争风吃醋的对头气头上的话说，休的情场遭遇，实在该搬到希波德罗姆剧场（Hippodrome）的舞台上、当着满座的看客去上演。
 
 ===Original===
 During these discussions, Kenneth would sit curled up on a sofa, drawing consolation from the stem of a wet briar, making noises which were at first irritating to June, and which afterwards she associated with a singing teakettle or a purring cat. Although he was inarticulate, he managed to convey his appreciation of what was being said by a few rumbled words which nobody understood or paid any attention to. Somehow, in his person he reflected New England and was a thoroughly good young man. Without in any way modifying his own ideas or his life to conform to the ideas of those around him, he was tolerant and appreciative of his friends.
@@ -3753,7 +3751,7 @@ And then Billy Burton came along with her experience. She sauntered into the bas
 
 “你不过是想把这事编成个好故事，”伊凡讥诮道。“你要去，才不为这个。你是真要投身妇女参政运动了？”
 
-“千真万确。”比利亚口咬定，喝完薄荷朱丽普，又要了一杯鸡尾酒。“不过你知道吗，同那些妇女参政论者一道蹲了一个月牢，我如今是真心热起来了。她们在华盛顿闹出的动静这么大，我敢保她们会如愿以偿。真给我选票我也懒得去投，可她们打得这么漂亮，不妨碍我入伙。我赞成暴力——未必赞成英国人那种不体面的搞法。可一群女人因为在白宫门前站岗示威而被捕、被投进监狱，这本身就是暴力。何况她们这一年来就没歇过手！那股百折不挠的劲儿，你不能不服。”
+“千真万确。”比利一口咬定，喝完薄荷朱丽普，又要了一杯鸡尾酒。“不过你知道吗，同那些妇女参政论者一道蹲了一个月牢，我如今是真心热起来了。她们在华盛顿闹出的动静这么大，我敢保她们会如愿以偿。真给我选票我也懒得去投，可她们打得这么漂亮，不妨碍我入伙。我赞成暴力——未必赞成英国人那种不体面的搞法。可一群女人因为在白宫门前站岗示威而被捕、被投进监狱，这本身就是暴力。何况她们这一年来就没歇过手！那股百折不挠的劲儿，你不能不服。”
 
 ===Original===
 She beamed earnestly at them as she finished her cocktail and ordered a highball.
@@ -3763,7 +3761,7 @@ She beamed earnestly at them as she finished her cocktail and ordered a highball
 “Lea’ me alone,” Billy mumbled with a straw between her lips. “I’ve dreamt of these drinks for the last thirty days and I must take the train and go back to Washington again tonight. They’re going to have another demonstration tomorrow and I can’t get a check for those drawings until after they’re published.”
 
 ===Chinese===
-她喝干鸡尾酒，又点了杯高杯酒，一面诚恳地朝他们两个放出光彩来。
+她喝干鸡尾酒，又点了杯海波酒，一面诚恳地朝他们两个放出光彩来。
 
 “看在老天的份上，”伊凡嚷道，“别这么几种酒掺着灌了。你想病倒出丑吗？你知道，这种事上没分寸的女人，我是不伺候的。你想舒舒服服微醺一场，就再来一杯鸡尾酒，还喝方才那种。”
 
@@ -3779,9 +3777,9 @@ But Ivan preferred to hear Billy’s story of her experiences and refused to lea
 “All you need is a change of clothing while you’re waiting to get into jail and some books to read when you get there,” Billy said, so there was no packing to do. “And don’t take anything valuable because it will only be stolen or spoiled before you get out. They’re getting more and more exasperated with the prisoners and they’re liable to try some rough stuff.”
 
 ===Chinese===
-伊凡和琼都提出身边有多少、借比利多少。“不，谢了，”她甜甜地说，“你知道，我不过就是想去罢了。”她转向琼。“《火焰》一停办，你正好闲着。何不把工夫用在点有用的事情上。各路激进分子你都伺候过了，何不也当一回妇女参政论者？”
+伊凡和琼都提出身边有多少、借比利多少。“不，谢了，”她甜甜地说，“你知道，我不过就是想去罢了。你何不同我一块儿去？”她转向琼，“《火焰》一停办，你正好闲着。何不把工夫用在点有用的事情上。各路激进分子你都伺候过了，何不也当一回妇女参政论者？”
 
-琼郑重其事地掂量起这个主意。“我看不出我为什么不去。闲着不做事我难受，眼下又看不出有什么可做的。差事没有一点影儿，丹尼尔好容易进了军队，就要出国；肯尼思在给资本主义报刊做事；休又忙着他的书。……为什么不去？”伊凡应了一声：“今晚你要是光会唱反调，不如去把我把你拽出来的那局牌接回去，我和比利正好清清静静谈谈坐牢。”
+琼郑重其事地掂量起这个主意。“我看不出我为什么不去。闲着不做事我难受，眼下又看不出有什么可做的。差事没有一点影儿，丹尼尔好容易进了军队，就要出国；肯尼思在给资本主义报刊做事；休又忙着他的书。……为什么不去？”听伊凡插了一句，她又道：“今晚你要是光会唱反调，不如回到被我拽出来的那局牌去，我和比利正好清清静静谈谈坐牢。”
 
 不过伊凡更想听比利讲她的经历，不肯放她们走，这一晚最后是他把她们两个送上宾夕法尼亚车站（Pennsylvania Station）的火车。
 
@@ -3898,8 +3896,6 @@ What followed took more courage. In the midst of the reception when all the gues
 
 ===Chinese===
 接下去的一步，更须胆量。招待会正酣、宾客到齐之际，德拉蒙德小姐悄悄走到劳合·乔治跟前，她的同伴则在那位部长身后一步站定。她开口讲那篇小小的演说——一路上在马车里她还在疯狂地默诵——那强壮的年轻人便从背后攥住劳合·乔治的双臂，把他牢牢定住。部长挣不脱那铁钳般的手劲，扭动挣扎又有失体统。于是他站着，听德拉蒙德小姐把话说完。她的话短促、迅疾、句句见血，谁也来不及干预，只来得及目瞪口呆地立着，这一小场戏便已收场。而后，神了，两个人竟脱了身；故事的结尾是：回妇女参政总部的马车上，她坐着哭了一路。
-
----
 
 ===Original===
 This was the woman who was to head the line of picketers and join Miss Worth in jail. Not that the headquarters were to be left without control during the thirty days or six months that the women were in prison. Many were there to carry out the directions and work of the militant party.
@@ -4297,8 +4293,6 @@ And the next day the strike was broken by the announcement that in a few days th
 
 第二天，绝食被一纸通告瓦解了：几日之内，她们将被转送进那座一开头就该收下她们的监狱。衣服发还了，圆脸盘的女看守和一身白衣的实习医生张罗着给她们人人找书找杂志。
 
----
-
 ===Original===
 The remaining days were marked by delicious but hardly satisfying meals of milk, toast and finally a chicken dinner. Then the thirty-five prisoners were piled into touring cars and driven to Washington through the invigorating air with a smell of snow in it. It was the first week in November and the woods still glowed in spots and the sun was warm.
 
@@ -4340,8 +4334,6 @@ And that night the dances of the colored girls were wilder than usual and they q
 因为礼拜天是一整个礼拜里，她们唯一能瞥见男人的日子。白天有两场礼拜，两场礼堂两侧的楼厢都坐得满满的。几百人齐声唱着忧伤的圣歌。男女之间只隔着一座小礼堂的宽度，可在两个钟头的礼拜里，他们坐在那里，彼此投去饥渴的眼光。琼看见了性，在它最粗粝的形态里感到了它，被它搅动，却又为这份激动居然能感染自己，隐隐地生厌。
 
 那一夜，有色人种姑娘们的舞跳得比往常更疯，架吵得比往常更凶，直到那三层牢房终于静了下来。
-
----
 
 ===Original===
 The days passed, each one like the other. Billy drew pictures of the colored girls dancing in their shifts, and June as she appeared when descending from her upper bunk in the morning. June read *Fortitude* by Walpole and somehow regained the personal consciousness which she had lost at the workhouse. Life ceased to seem so futile and all endeavor regained a semblance of nobility.
@@ -4461,8 +4453,6 @@ And then June came with a letter to show her mother, applying for admittance to 
 
 “反正，训练学校的章程规定要置办六套粉色制服（见习护士穿的就是它，我穿粉色难看死了），还有一打围裙。您肯垫钱给我买吗？我一个子儿也没有了。”
 
----
-
 ===Original===
 “By the way, Mother Grace,” said Adele, not long afterward. “Do you realize that I’m eighteen?”
 
@@ -4488,8 +4478,6 @@ It was decided that the two should begin training after Christmas and many after
 小女儿意识到自己的十八岁，这是格蕾丝妈妈早料到的。两姐妹要进的医院离家坐车不过二十分钟，所以交出她最后一个长大成人的孩子，竟比她原先想象的容易。
 
 事情定下来：两人在圣诞后开始受训。许多个下午，都花在做粉色裙服和肥大的白围裙上。
-
----
 
 ===Original===
 “I did not dream bed-making could be so hard,” Adele sighed at the end of the first day and stretched her lame body luxuriously. “If it weren’t for you being here, I’d want to cry and go straight home. How many times did you have to put the bottom sheet on your bed? I didn’t get mine right until the tenth time.”
@@ -4706,10 +4694,10 @@ June’s first task was to pour out the medicine for a hundred patients, a task 
 
 ===Chinese===
 琼的头一项差事，是给一百个病人倒药——一桩要全神贯注、手不能抖的差事。刚上手那阵子，她夜夜在梦里接着倒药，直到能把每个病人同他吃的药一一对上号。比如，一看见沙利文（Sullivan），她脑子里立刻闪出：
-- Arom. Spt. Am. Dr. 1
-- Donov. Sol. M. 10
-- Pot. Iod. Gr. 15
-- Stokes M. Dr. 1
+- 芳香氨醑 1 打兰（Arom. Spt. Am. Dr. 1）
+- 多诺万氏溶液 10 米宁（Donov. Sol. M. 10）
+- 碘化钾 15 格令（Pot. Iod. Gr. 15）
+- 斯托克斯咳剂 1 打兰（Stokes M. Dr. 1）
 
 ===Original===
 There were almost as many medicines for each patient, and the entire dose was handed out in one glass regardless of chemical combinations. The convalescent patients greeted June hilariously as she came bringing them what they called their cocktails and bracers.
@@ -4729,8 +4717,6 @@ There was another patient, a laundryman, with a red haggard face and burning eye
 
 还有一个病人，是个洗衣工，红彤彤的憔悴脸，眼睛烧得通红，他把床上用品一件一件扒下来，喂进一台熨烫机。连睡衣都在他那妄想的紧急关头牺牲了；琼一遍又一遍、疲乏不堪地给他重新穿好，用约束单把他绑在床上——不出十五分钟，又被他那不安分的、强壮的、病着的手指挣松了。
 
----
-
 ===Original===
 Adele sat and sniffed into a handkerchief at the open window while June, crouched on the bed in the corner where she couldn’t see how tantalizing the spring evening was, was trying vainly to memorize the symptoms of atropine poisoning.
 
@@ -4739,7 +4725,7 @@ Adele sat and sniffed into a handkerchief at the open window while June, crouche
 ===Chinese===
 阿黛尔坐在敞开的窗前，对着手帕抽鼻子；琼缩在墙角的床上——从那儿看不见春夜有多撩人——正徒劳地背阿托品中毒的症状。
 
-“依我看，所有的心脏药，中毒症状都是一个样，”她抱怨道。“水银就好记。你的病人要是流口水了，你就知道第一条症状来了。接着牙龈肿起来、发紫，再接着牙就掉了。我刚上七十二号病房那会儿，恰好学完这些症状，就挨个儿去看那些正用着这样那样水银制剂的病人的嘴。你信不信，个个都抱怨成天想吐唾沫！那些实习医生早把开过水银的事忘了个干净，药单上却还留着，我前头那个病房里的蠢货护士照旧一味地发药。我找护士长闹了一场——不，是恭恭敬敬地把这事报了上去，她是个老魔鬼——她叫我接着发，发到医生再上班房来为止。‘医嘱必须服从。’那位医生兴许一个礼拜都不来呢！”
+“依我看，所有的心脏药，中毒症状都是一个样，”她抱怨道。“水银就好记。你的病人要是流口水了，你就知道第一条症状来了。接着牙龈肿起来、发紫，再接着牙就掉了。我刚上七十二号病房那会儿，恰好学完这些症状，就挨个儿去看那些正用着这样那样水银制剂的病人的嘴。你信不信，个个都抱怨成天想吐唾沫！那些实习医生早把开过水银的事忘了个干净，药单上却还留着，我前头那个病房里的蠢货护士照旧一味地发药。我找护士长闹了一场——不，是恭恭敬敬地把这事报了上去，她是个老魔鬼——她叫我接着发，发到医生再上病房来为止。‘医嘱必须服从。’那位医生兴许一个礼拜都不来呢！”
 
 ===Original===
 The ward was like a ship, she concluded, where the doctor was captain, the superintendent first mate, the head nurse, second mate and the nurses just ordinary seamen. They had to obey orders, nothing else. And if they used their brains, and deduced that a patient was about to die of strychnine poisoning unless the dose was stopped, they had to go on giving the dose until word came from higher-up to stop it. Discipline was a great thing. For any woman holding an executive position who was about to have a nervous prostration, a course of training in a hospital would surely cure her. If it didn’t kill her. June felt that she would like to scream every now and then and throw medicine bottles at the head nurses. But she felt too the relief of being told what to do and knowing that she had to do it.
@@ -4931,7 +4917,7 @@ The man with rheumatism in his ankles had been a sailor all his life, used to sc
 Dr. Weiss came to the old sailor and the head nurse drew the immaculate bed linen from his feet. The movement was delicate. You could almost see the little finger of her hand upturned. She handled the sheets as Miss Daly had handled the bones in the anatomy class. The whiteness of the sheets and the smallness of her hands accentuated the grotesqueness of the huge widespread toes which were exposed.
 
 ===Chinese===
-有过一桩脏脚事件，倒不像听上去那么不雅。韦斯医生（Dr. Weiss）——琼背地里管他叫“趐鼻子老轻骨头”——正给一个脚踝风湿的病人做检查。他是那种医生：查房非要护士长随行不可，普通蓝白条制服的护士一概不行。而且他不光要一位白大褂护士，还得有个护工替他推换药车。少一样都不行。那才显得出他的身份。
+有过一桩脏脚事件，倒不像听上去那么不雅。韦斯医生（Dr. Weiss）——琼背地里管他叫“翘鼻子老轻骨头”——正给一个脚踝风湿的病人做检查。他是那种医生：查房非要护士长随行不可，普通蓝白条制服的护士一概不行。而且他不光要一位白大褂护士，还得有个护工替他推换药车。少一样都不行。那才显得出他的身份。
 
 那脚踝风湿的病人当了一辈子水手，惯于光着脚板在码头上拖沓来去。那双脚一色的棕褐，脚底又厚又硬满是老茧，脚趾甲豁豁茬茬，白净程度同他的大腿毫不相称。上头还沾着柏油。可正如琼抗议的：她若要停下来，把进七十二号病房的水手们脚上的柏油一一刮净，那就不但顾不上发药，连蛋奶酒也顾不上发了。
 
@@ -4968,8 +4954,6 @@ There was danger in it of course. Not two days before, one of the patients had t
 “这一场我来指挥，”迪克雷厉风行地说。病人们喜欢琼，凡帮得上忙无不帮，这会儿也都来搭手。转眼间，病房尽头那两口大浴盆盛满了温水和液态绿皂，凡是走得动的、搀得动的病人，都摇摇晃晃挪到病房尽头，围着浴盆边坐成一大圈。这桩活儿干得欢天喜地，一个钟头便收了工。
 
 这里面当然有危险。就在前两天，有个病人趁护士不在，想下床去厕所，一头栽倒就死了。流感病房里，心脏衰弱是常事。可迪克断言，病人们喜欢琼喜欢到了甘冒猝死也要替她省事的地步，况且他们心境快活，那样的灾祸断然落不下来。
-
----
 
 ===Original===
 Mr. Liscinderella was another hard customer. He was brought in on a busy morning, raving fiercely and demanding liquor. June and Dick wrestled with him, strapping him into bed but their combined strength was hardly enough. He broke away from them again and again. Dick snarled at him viciously and June used the conciliatory tones proper to a nurse. Perhaps the two treatments neutralized each other. At any rate, it was a full hour before he was properly restrained. Several times June approached him with a hypodermic full of morphine which the doctor had ordered. But each time he leaped under the touch of her hand and either broke the needle or separated it from its glass cylinder.
@@ -5091,7 +5075,7 @@ But they weren’t thinking much in terms of poetry those early days. June was t
 “You ungrateful little wretch, you. After the wonderful breakfasts I’ve given you on the ward﻿—and which I’ve seen you eat.”
 
 ===Chinese===
-“除了你我谁也不想要，”琼执拗地抗议。“女人真正恋爱的时候，是不想要娃娃的。只有对眼前的男人不满足了、觉得还缺点什么的时候，她们才想要。再不然就是吃醋的时候。那时候，我想，她们会觉得自己是把恋人的另一个版本生到了世上——一个不至于夜夜晚归、不至于冷落她们的版本。”
+“除了你我谁也不想要，”琼执拗地抗议。“女人真正恋爱的时候，是不想要娃娃的。只有对眼前的男人不满足了、觉得还缺点什么的时候，她们才想要。再不然就是吃醋的时候。那时候，我想，她们会觉得自己是把恋人的另一个版本生到了世上——一个不至于夜夜晚归、不至于冷落她们的版本。
 
 “可我是永远不会拿替身将就的。我能从你身上得到什么就要什么；倘若从你这儿要不够，我想我也只有为这个心碎。我是不肯妥协的。……
 
@@ -5110,8 +5094,6 @@ But they weren’t thinking much in terms of poetry those early days. June was t
 “昨夜我梦见码头——不是东区（East Side）那边的码头，那些我熟得很。是在布鲁克林（Brooklyn），四下里的一切我都眼生。准是你同我讲过的弗曼街那一带。我同你并肩坐在一座栈桥的边沿上。我们互相掷着匕首，相隔不过几步远，掷出去刀刀命中。我们不慌不忙地玩着，像玩一场游戏。那是一场丑恶的游戏。我一直在竭力忍着不惊跳，免得露出中刀的样子。”
 
 “我可怜的宝贝，”话说得戏谑，搂着她的双臂却温柔，他的唇落在她脸上、颈上，那触碰里有激情。
-
----
 
 ===Original===
 “I am becoming a common little slut,” June maintained. “I slink out at night without telling anyone where I am going and meet you on deserted streets, and we have so little time together that I catch myself scheming. Scheming to get you into back rooms of saloons﻿—desolate, out of the way saloons, where the bartenders are always sleepy and there are never any customers so that I can look at you and you make love to me. Can’t coordinate when you put you arm around me on the street﻿—my knees wobble and I step on your feet.”
@@ -5158,8 +5140,6 @@ June read it, but she was unconvinced. She insisted that it was only another of 
 
 “执迷不悟的女人，”他这样称呼她，还装出受用的样子。
 
----
-
 ===Original===
 “I have never had a virgin,” he ruminated cruelly another time and looked at her out of the corner of his eye.
 She did not flinch. “Nothing you can say will hurt me. Nothing will persuade me to give you up. You’re mine, I know it.”
@@ -5189,8 +5169,6 @@ June felt as though they were talking in circles.
 “这我不疑心，”迪克告诉她。“可这又给你添了一分颓废的风味——那可是你顶要紧的魅力之一。”
 
 琼只觉得，他们像是在兜着圈子说话。
-
----
 
 ===Original===
 When she arrived on the ward one morning she found Dick flitting up and down between the beds of patients holding a sheet high above his head which waved out behind him as he sang blithely, “Goodbye, boys, I’m through.” He stopped his carolling as he saw her enter the door and tying the sheet around his waist and taking up a towel, came toward her in mock servility and asked her what she would have for breakfast.
@@ -5311,7 +5289,7 @@ June tried to keep talking﻿—tried to fill up the gaps which Mother Grace lef
 
 “同一个人一块儿住！你这是什么意思？”
 
-“当然是同一个男人。我恋爱了——爱得要命，可他不想娶我——他迷我，还不及我迷他的一半，所以我索性去同他一起住。您不必替我操心。我一点儿也不担心。我自己照管得了自己。您知道的，我一向跟您说，结婚没那么要紧。……
+“当然是同一个男人。我恋爱了——爱得要命，可他不想娶我——他迷我，还不及我迷他的一半，所以我索性去同他一起住。您不必替我操心。我一点儿也不担心。我自己照管得了自己。您知道的，我一向跟您说，结婚没那么要紧。……”
 
 琼只管往下说——只管去填补格蕾丝妈妈在一席本该是对话的谈话里留下的空缺。母亲一句话不答、一点儿不理会，她还能说什么呢。“您不介意吧？我真没有法子。这两个月我可苦透了，明知道这件事早晚得告诉您。”
 
@@ -5426,8 +5404,6 @@ He shook her so suddenly that she cried out, startled, and then noticed that it 
 
 他猛地一晃她，惊得她叫出声来，这才察觉四下里已是一片岑寂。他把灯拧暗，剩下的只有她自己那颗心痛苦的怦怦跳动。
 
----
-
 ===Original===
 Later in the evening, June sat cross-legged on the bed in a pair of pajamas which were far too big for her and ate with a great deal of enjoyment an anchovy toast sandwich and stuffed olives. She felt very young and childlike. The pain of the last week was far past and curiously unreal.
 
@@ -5514,8 +5490,6 @@ The bathroom still had a warm smell of shaving soap and talcum powder. An intima
 
 浴室里还留着一股温热的剃须皂和爽身粉的气味。一种亲昵的、男人的气味。
 
----
-
 ===Original===
 June would have preferred to have worked so that the long day would come to an end sooner. But it was sweet to be his woman too. She liked to have him use the phrase. It was more possessive than the phrase “his wife.” “You’re my woman and you have to wait on me hand and foot. I don’t want you independent. I like to think of you sitting at home and thinking of me all day. While you’re mine, you’ve got to be all mine so you needn’t have any interest outside of me.”
 
@@ -5535,8 +5509,6 @@ For the most part, though, she was content to curl up in the morris chair and dr
 无论如何，她可以在扶手椅里消磨一天，间或做做针线，读他推荐的书——《基督山伯爵》（The Count of Monte Cristo）、《三个火枪手》（The Three Musketeers）和记述他们后续历险的三卷，还有海涅（Heine）的散文——他的诗不值一顾——以及任何斯堪的纳维亚文学，因为斯堪的纳维亚文学统统伟大。
 
 不过十之八九，她只满足于蜷在那张莫里斯躺椅里做梦。
-
----
 
 ===Original===
 You could dream over sewing if you had any material to sew on. June became a collector of remnants. Every week when she had paid the milk and butter bill and enough groceries had been purchased to last for the coming week, there were usually several dollars left over. Although they talked of everything else in the world, the subject of money was never touched on. Every week Dick brought in forty dollars (his salary was fifty, but the temptation of drawing ahead on it was one of those meant to be succumbed to as he himself would put it.) Fifteen of this had to go to pay the rent. The egg and milk bill was around four dollars and the groceries never were more than five. June washed her own clothes in order to keep down the laundry bill which was always more than two dollars. Thirty dollars covered all these bills.
@@ -5576,8 +5548,6 @@ June gave up the idea of colored lampshades and startling nighties and proceeded
 
 琼打消了彩色灯罩和惊世骇俗睡裙的念头，径直去了棉布柜台。她在那儿找到了正合心意的东西——一段极淡黄的轻薄棉质乔其纱，足够做一件睡袍；又买了些缝它用的黑丝线，这一礼拜的采购便告完成。
 
----
-
 ===Original===
 She seldom had to go out. It was better to sit curled up in the big chair. There was no hurry about the sewing. She had a week in which to finish the new article of underwear and it would be a week before she could get new material to begin another. While June had been working she had observed the slogan, “a book a week.” Now it was, “an article of clothing once a week.” Her wardrobe became extensive. Little short white undershirts were cheap and not as repulsively sensible as the union suits for which you had to pay ninety cents. You could get the former in the ten cent store. You could get enough silk to make the most frivolous of chemises for one dollar and thirty-nine cents. Stockings were a dollar and a half and you could get along with one pair a month.
 
@@ -5588,9 +5558,7 @@ She seldom had to go out. It was better to sit curled up in the big chair. There
 Silk and jersey for smocks was reasonably cheap and that year one embroidered them in wool. They were very gay. By December she had two, one woolen one and one of black silk. There was nothing she could do for the shabby lining of her coat. It just had to stay shabby. If she took it out, she reflected, the inner lining would have to come out too. She could make it look decent by facing the seams with silk and passing it off for a summer coat. But she needed something heavier those cold months. It was humiliating to expose her poverty in a restaurant when a waiter started to assist her in taking off her jacket. And still more uncomfortable to leave it on and bake. In order to divert her mind June ran out to the closet to look at the new velvet hat which her mother had given her.
 
 ===Chinese===
-做罩衫的丝绸和针织料也相当便宜，那年流行用毛线在上面绣花。绣出来鲜艳得很。到十二月她有了两件，一件毛线的，一件黑丝的。大衣那寒酸的衬里，她无计可施，只好由它寒酸下去。她寻思，若把外层拆了，内层也得跟着拆出来。用丝绸给接缝滚个边，冒充一件夏大衣，倒能体面些。可那几个寒冷的月份，她需要更厚的。在馆子里，侍者上前要帮她脱外套、亮出这份寒酸，是难堪的；穿着不脱、捂在里头烤着，更不好受。为了岔开心思，琼跑去壁橱那儿，看她母亲送她的那顶新天鹅绒帽子。
-
----
+做罩衫的丝绸和针织料也相当便宜，那年流行用毛线在上面绣花。绣出来鲜艳得很。到十二月她有了两件，一件毛线的，一件黑丝的。大衣那寒酸的衬里，她无计可施，只好由它寒酸下去。她寻思，若把衬里拆了，内衬也得跟着拆出来。用丝绸给接缝滚个边，冒充一件夏大衣，倒能体面些。可那几个寒冷的月份，她需要更厚的。在馆子里，侍者上前要帮她脱外套、亮出这份寒酸，是难堪的；穿着不脱、捂在里头烤着，更不好受。为了岔开心思，琼跑去壁橱那儿，看她母亲送她的那顶新天鹅绒帽子。
 
 ===Original===
 June had called up a few weeks after she had joined Dick, just as she had done when she had been away from home working, and asked Mother Grace if she could come home for supper. Dick would not be home until twelve now that the snow had commenced.
@@ -5638,8 +5606,6 @@ It was in casual references such as these that Mother Grace learned of the new m
 
 “迪克见过比利、伊凡、休·布雷斯、埃伦·温特，还有切斯特。他们那些人他好像都还喜欢，也乐意大家一伙儿一起玩——要么看完戏去，要么他歇夜班的时候——可他不许我在他不在场时去见他们中的任何一个。我看他是嫉妒。”
 
----
-
 ===Original===
 June was convinced that he was jealous a few months later. Billy and some friends of hers and Dick and June were having a late supper one night after the show, and June with her usual freedom of gesture, put her hand on the shoulder of the man next to her when she leaned over to talk to Billy.
 
@@ -5680,7 +5646,7 @@ Billy moved to the vacant seat by her side and squeezed her limp hand. She felt 
 “They’re brutes, all of them,” Billy whispered and then went on chirping to the others at the table. She could afford to be sympathetic. She was in love with one of them and basked in his presence whenever he would sit at the table with her. Why was it that women idolized men that scorned them? His name was Bryant and he was a thin, black-haired fellow who limped. He painted feverishly most of the time and only stopped now and then to drink.
 
 ===Chinese===
-人们忽然显得丑陋。右边那位先生在说话——一句同情的话——她说的是什么她听不清。她粗鲁地把他顶了回去。他转过身，继续同他的朋友们谈去。索罗亚（Sorolla）也好，他们谈的无论是谁也好，与她什么相干？
+人们忽然显得丑陋。右边那位先生在说话——一句同情的话——他说的是什么她听不清。她粗鲁地把他顶了回去。他转过身，继续同他的朋友们谈去。索罗亚（Sorolla）也好，他们谈的无论是谁也好，与她什么相干？
 
 比利挪到她身旁的空座上，握了握她那只绵软的手。她浑身都绵软。仿佛生命从她身上走掉了。等一等！这话迪克说过。什么时候？她去找他的那一夜，他告诉她他恨她，因为她正在把他的生命从他那儿拿走。
 
@@ -5742,8 +5708,6 @@ June didn’t think emotion and whiskey would mix very well. “I feel sickish n
 
 琼觉得感情和威士忌掺不到一块儿去。“我现在直想吐。可我不气了。从前我拥有世上的一切，如今——如今我看不出活着还有什么用。”
 
----
-
 ===Original===
 The three doors went on opening and shutting but Dick did not return. Every now and then the telephone bell rang and sent its jangle through her heart, but neither of the two waiters who knew her came to say, “Miss Henreddy, somebody wants you on the phone.”
 
@@ -5762,7 +5726,7 @@ Soon it was closing time and Billy was ready to go home.
 Billy had a telephone and June decided she would stay awake listening for it to ring. But she didn’t. The combination of emotion and highballs made her fall asleep as soon as she lay down and she awoke brightly to find the sun streaming across the dusty studio. Billy on the other side of the room, lifted a face still expressionless with sleep surrounded by matted short hair, and called, “Moral support!”
 
 ===Chinese===
-比利屋里有一部电话，琼打定主意醒着不睡，守着听它响。可她没能守住。伤心加高杯酒，一躺下便睡着了，醒来时神清气爽，阳光正泻过那间积灰的画室。屋子那头的比利抬起一张还带着睡意、毫无表情的脸，四周乱蓬蓬的短发，喊道：“精神支柱！”
+比利屋里有一部电话，琼打定主意醒着不睡，守着听它响。可她没能守住。伤心加海波酒，一躺下便睡着了，醒来时神清气爽，阳光正泻过那间积灰的画室。屋子那头的比利抬起一张还带着睡意、毫无表情的脸，四周乱蓬蓬的短发，喊道：“精神支柱！”
 
 ===Original===
 “What’ll it be? Sherry or coffee this morning?” June asked. With the recognition of her surroundings came the return of the emotions of the night before.
@@ -5774,7 +5738,7 @@ June looked at her watch and found that it was almost eleven. “But I’ve got 
 ===Chinese===
 “今儿早上要哪样？雪利酒还是咖啡？”琼问。认出身处何地的同时，前一晚的情绪也跟着回来了。
 
-“当然是咖啡。每回喝高了，上床时我都打定主意，第二天一早立刻接着来，好把那美妙的感觉续上。可第二天一早到了，全楼的人都串通好了跟我作对。他们全在煮咖啡。闻见没有？香喷喷的老咖啡。琼，起来，给我当精神支柱。”
+“当然是咖啡。每回喝高了，上床时我都打定主意，第二天一早立刻接着来，好把那美妙的感觉续上。可第二天一早到了，全楼的人都串通好了跟我作对。他们全在煮咖啡。闻见没有？香喷喷的老咖啡。琼，起来，给我煮我的精神支柱。”
 
 琼看了看表，发觉已经快十一点了。“可我得跑去看迪克。”她从浴室出来时抗议道。
 
@@ -5940,7 +5904,7 @@ June probably could have written about herself and her lover, day after day and 
 The trouble was, she did not take her love affair and Dick as something she could incorporate into her life. He was not hers and this love was not hers. She had just come upon it by chance and snatched it to her. She knew she would not have it very long. Dick’s rather mocking attitude of casualness constantly reminded her of that. None of his plans for the future included her. At present he was working in the publicity department of a moving picture company, but he planned to act in the same capacity in the fall for a circus which had offered him the work when it made its southern tour.
 
 ===Chinese===
-麻烦在于，她没有把这段恋情和迪克，当作可以织进自己生活里的东西。他不是她的，这场爱也不是她的。她只是撞上了它，一把将它抢到了怀里。她知道这东西她拥有不了多久。迪克那副满不在乎里带几分讥诮的神气，时时刻刻提醒着她这一点。他对未来的种种打算里，没有一样包括她。眼下他在一家电影公司的宣传部做事，可他打算秋天再照样干一行——一家马戏团南下巡演时，曾把这份差事许给他。
+麻烦在于，她没有把这段恋情和迪克，当作可以织进自己生活里的东西。他不是她的，这场爱也不是她的。她只是撞上了它，一把将它抢到了怀里。她知道这东西她拥有不了多久。迪克那副满不在乎里带几分讥诮的神气，时时刻刻提醒着她这一点。他对未来的种种打算里，没有一样包括她。眼下他在一家电影公司的宣传部做事，可他打算秋天去干同样的差事——一家马戏团南下巡演时，曾把这份工作许给他。
 
 ===Original===
 “I love you, June, I love you more than anything else in the world, today. But I can’t say how I’ll feel tomorrow. It was my very good fortune to have been chucked out of that Furman Street saloon and into the hospital where you were. I have never loved anyone before and I never shall again probably. It’s just as well. It’s a very wearing emotion. Won’t you be glad to be free of it?”
@@ -6112,7 +6076,7 @@ The thought of Mrs. Wittle flashed into her mind with her breakfast talk of oper
 “June, you are a fool, in every way. First because you’re so damn virtuous; then because when you do lose your virtue you pick out such a man. The last man in the world to fall for so seriously. Men like that are made for light affairs. I’m surprised that it’s lasted as long as it has.
 
 ===Chinese===
-“我说，你到底为什么不生下来，琼？”比利正说着的这个话头。琼有了难处，能说上话的，也只有比利一个。
+“我说，你到底为什么不生下来，琼？”比利正说着。琼有了难处，能说上话的，也只有比利一个。
 
 “因为一生下来，我就会失去迪克；就算不失去他，我们也养不起。（可我知道，横竖我是会失去他的。）还因为迪克和我没有结婚。他连提都没提过一回。唉，缘由多着呢。算了，咱们不说这个了。我只想知道，你能不能借我点钱，还有，你认不认得哪个医生的名字，是我可以去找的？”
 
@@ -6196,7 +6160,7 @@ Eight o’clock came and she was dressed and ready for Dick. Dr. Pringle had gon
 
 她不再想那个孩子了。事情完了，过去了。虽然她虚弱得吓人，心里却出奇地清爽、松快。往后不管出什么事，她都能独自站着，迎上去了。
 
-八点钟到了，她穿戴停当，专等迪克来。普林格尔医生带着儿子看电影去了，公寓里只留下琼一个。前屋里有一张躺椅，她躺在上面——穿衣裳这一番折腾叫她乏透了——心口怀着盼望怦怦地跳。楼梯上那也许是他脚步声吧！可那脚步经过门口，飞快又上了一层楼，楼上她听见一扇门开了，又关上。
+八点钟到了，她穿戴停当，专等迪克来。普林格尔医生带着儿子看电影去了，公寓里只留下琼一个。前屋里有一张躺椅，她躺在上面——穿衣裳这一番折腾叫她乏透了——心口怀着盼望怦怦地跳。楼梯上那也许是他的脚步声吧！可那脚步经过门口，飞快又上了一层楼，楼上她听见一扇门开了，又关上。
 
 ===Original===
 Every now and then a taxi slowed up in front of the house, and June rushed to the window to watch for Dick to step out. But strange people descended and entered the apartment house or one of the neighboring flat buildings; or other strange people came out of the house and entered the taxi.
@@ -6215,8 +6179,6 @@ When the clock struck ten, she gave up hope, and putting on the scarf and hat, s
 电话铃响之前，总先咔哒嗡上一声。躺在小过道卧室里的那些天，她同这声响混熟了。此刻她竖起耳朵听着。有两回铃响，一股希望涌上来，险些把她憋死，可打来的不过是找普林格尔医生的病人。
 
 钟敲十点，她死了心，围上围巾，戴上帽子，出了门，在街角等一辆出租汽车。她宁可独自回家，也不愿叫普林格尔医生发现迪克没有来接她。只要有谁可怜她，她就很容易开始自怜自伤。只要不自怜，她就能撑着不垮。
-
----
 
 ===Original===
 “I suppose I should pin this on the pincushion,” the note which she found read, “but unfortunately you haven’t any pincushion. Why didn’t you have a pincushion for me? I go away with a grievance against you.

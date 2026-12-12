@@ -218,6 +218,7 @@ It was M. Menshikoff, who had come in with the commissioner, who answered.
 “Antonio Selleni, an anarchist of Milan,” he reported.
 
 ===Chinese===
+
 侦探倒抽一口气。
 
 「那看在老天爷份上，这一位又是谁？」
@@ -225,8 +226,6 @@ It was M. Menshikoff, who had come in with the commissioner, who answered.
 答话的是随总监一同进来的缅希科夫先生。
 
 「安东尼奥·塞莱尼，米兰的无政府主义者，」他报告道。
-
----
 
 ===Original===
 Carlos Ferdinand Bourbon, Prince of the Escorial, Duke of Buda-Gratz, and heir to three thrones, was married, and his many august cousins scattered throughout Europe had a sense of heartfelt relief.
@@ -268,7 +267,8 @@ The chancellor had heard—indeed, he had heard three or four times—but he was
 “Three, so far as I can gather,” corrected the imperial storyteller. “Well, it would appear that this leader, in quite a logical calm, matter-of-fact way, suggested that the prince should leave quietly; that his motorcar was at the stage door, that a saloon had been reserved at Charing Cross, a cabin at Dover, and a special train at Calais.”
 
 ===Chinese===
-「……照殿下自己的说法，他正安安静静坐在包厢里，那意大利人走了进来。他看见对方手里的刀，半站起来要同闯入者搏斗。忽然间，不知从哪儿具体冒出来三个人，转眼便把刺客按倒在地，捆住堵嘴。你以为咱们这位卡洛斯·费迪南德会大喊大叫吧？才不呢！他坐得纹丝不动，一份心思分作三处：看戏，看那个被按倒的人，再看这支神秘救援队领头的那位。」
+
+「……照殿下自己的说法，他正安安静静坐在包厢里，那意大利人走了进来。他看见对方手里的刀，半站起来要同闯入者搏斗。忽然间，不知从哪儿凭空冒出来三个人，转眼便把刺客按倒在地，捆住堵嘴。你以为咱们这位卡洛斯·费迪南德会大喊大叫吧？才不呢！他坐得纹丝不动，一份心思分作三处：看戏，看那个被按倒的人，再看这支神秘救援队领头的那位。」
 
 「四义人！」宰相插话道。
 

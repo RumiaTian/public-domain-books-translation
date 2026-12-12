@@ -1,764 +1,4 @@
-## Endnotes / 尾注
-
-===Original===
-
-- 
-
-From our experience of over a quarter of a century, writing rhymes on local subjects, we find they are preserved more carefully, and are more impressed on people’s minds than prose articles on the same subjects. This has induced us to compile this little volume. Please accept this apology. —﻿The Author ↩︎
-
-===Chinese===
-
-- 
-
-根据我们二十多年来撰写关于本地题材韵文的经验，我们发现这些韵文比同类题材的散文文章保存得更为仔细，也更深入人心。这促使我们汇编了这本小书。请接受我们的歉意。——作者 ↩︎
-
-===Original===
-
-- 
-
-The oration on the above interesting occasion was delivered by the late Hon. William H. Merritt, projector of the Welland Canal. He served at the battle when a young man. We witnessed the interesting ceremony and shall never forget it. —﻿The Author ↩︎
-
-===Chinese===
-
-- 
-
-上述有趣场合的演讲由已故尊敬的威廉·H·梅里特先生发表，他是威兰运河的发起人。他在年轻时参加过那场战役。我们见证了那场感人的仪式，永远不会忘记。——作者 ↩︎
-
-===Original===
-
-- 
-
-The nurls and birds’ eyes and curls were highly prized in furniture thirty years ago, when we used the smooth plain. ↩︎
-
-===Chinese===
-
-- 
-
-三十年前，当人们使用光滑的素面时，旋钮、鸟眼纹和卷纹在家具中备受珍视。 ↩︎
-
-===Original===
-
-- 
-
-James Noxon, Mayor. ↩︎
-
-===Chinese===
-
-- 
-
-詹姆斯·诺克森，市长。 ↩︎
-
-===Original===
-
-- 
-
-Tom Moore paddled his own canoe along the Canadian shore of Lake Erie and was enraptured with the view. He landed and remained over night at a farm house. His “Canadian Boat Song” is immortal. ↩︎
-
-===Chinese===
-
-- 
-
-汤姆·摩尔划着自己的独木舟沿着伊利湖的加拿大海岸航行，被那里的景色迷住了。他上岸并在一间农舍过夜。他的《加拿大船歌》是不朽的。 ↩︎
-
-===Original===
-
-- 
-
-The valley of the Thames we presume includes Stratford on the north and Woodstock and Ingersoll on the south. The Avon, on whose banks Stratford is located, joins the Thames near St. Mary’s. The middle branch flows throngh Embro and Thamesford, the south and middle branches unite and flow through Dorchester and Westminster and blend with the northern branch at London, where it deviates to Elgin in the south. ↩︎
-
-===Chinese===
-
-- 
-
-我们推测泰晤士河谷包括北部的斯特拉特福以及南部的伍德斯托克和英格索尔。斯特拉特福所在的埃文河在圣玛丽附近汇入泰晤士河。中间支流流经恩布罗和泰姆斯福德，南部和中部支流汇合，流经多切斯特和威斯敏斯特，并在伦敦与北部支流汇合，随后向南转向埃尔金。 ↩︎
-
-===Original===
-
-- 
-
-Some imagine the Thames is too insignificant a stream to be sung in verse. “Distance lends enchantment to the view,” and they fancy the old Scottish rivers are more worthy of song; but many of them are polluted of late years with vile odors from factories; and, as the county of Oxford is agreeably diversified with hills and dales, the clear, sparkling stream, flowing over a pebbly bottom, is indeed “a thing of beauty and a joy forever.” ↩︎
-
-===Chinese===
-
-- 
-
-有些人认为泰晤士河是一条太微不足道的小溪，不值得在诗中歌颂。‘距离给景色增添了魅力’，他们幻想古老的苏格兰河流更值得歌颂；但近年来，其中许多河流都被工厂排出的恶臭污染了；而牛津郡的山峦和幽谷错落有致，景色宜人，这条清澈、波光粼粼的溪流流经布满卵石的河底，确实是‘美的事物，也是永恒的喜悦’。 ↩︎
-
-===Original===
-
-- 
-
-Among the earliest champions of the Factory System of making cheese were Messrs. Chadwick, Casswell and Ballantyne. The North Oxford Company were awarded the highest honor at the Centennial Exhibition. Messrs. J. L. Grant & Co. have a fine large cold storage warehouse on the G.T.R., and the C.P.R. have erected one on their line, which is leased by Mr. Riley. Ingersoll being the great dairy centre of Ontario it was deemed requisite to have those facilities for preserving the cheese in the hot season. The following is a list of the most prominent cheese factories in this district and the salesmen thereof: ↩︎
-
-===Chinese===
-
-- 
-
-查德威克、卡斯韦尔和巴兰坦先生是奶酪工厂制度最早的倡导者。北牛津公司在百年博览会上获得了最高荣誉。J. L. 格兰特公司在大干线铁路沿线拥有一座大型冷藏仓库，加拿大太平洋铁路公司也在其线路上建立了一座，由赖利先生租赁。英格索尔作为安大略省重要的乳制品中心，拥有这些设施对于在炎热季节保存奶酪是必要的。以下是该地区最著名的奶酪工厂及其销售员名单： ↩︎
-
-===Original===
-
-- 
-
-Dereham and West Oxford﻿—W. Nancekivell. ↩︎
-
-===Chinese===
-
-- 
-
-迪勒姆和西牛津——W. 南斯基维尔。 ↩︎
-
-===Original===
-
-- 
-
-Harris Street﻿—T. R. Mayberry. ↩︎
-
-===Chinese===
-
-- 
-
-哈里斯街——T. R. 梅伯里。 ↩︎
-
-===Original===
-
-- 
-
-W. Oxford﻿—G. Galloway. ↩︎
-
-===Chinese===
-
-- 
-
-西牛津——G. 盖洛韦。 ↩︎
-
-===Original===
-
-- 
-
-N. Oxford﻿—D. J. Dundass. ↩︎
-
-===Chinese===
-
-- 
-
-北牛津——D. J. 邓达斯。 ↩︎
-
-===Original===
-
-- 
-
-Maple Leaf﻿—Thomas Caddy. ↩︎
-
-===Chinese===
-
-- 
-
-枫叶——托马斯·卡迪。 ↩︎
-
-===Original===
-
-- 
-
-W. Zorra﻿—John Blair. ↩︎
-
-===Chinese===
-
-- 
-
-西佐拉——约翰·布莱尔。 ↩︎
-
-===Original===
-
-- 
-
-Burnside﻿—H. George. ↩︎
-
-===Chinese===
-
-- 
-
-伯恩赛德——H. 乔治。 ↩︎
-
-===Original===
-
-- 
-
-Gore﻿—H. C. Hopkins. ↩︎
-
-===Chinese===
-
-- 
-
-戈尔——H. C. 霍普金斯。 ↩︎
-
-===Original===
-
-- 
-
-Salford﻿—Foster & Gregg. ↩︎
-
-===Chinese===
-
-- 
-
-索尔福德——福斯特与格雷格。 ↩︎
-
-===Original===
-
-- 
-
-Mt. Elgin﻿—W. Tripp. ↩︎
-
-===Chinese===
-
-- 
-
-埃尔金山——W. 特里普。 ↩︎
-
-===Original===
-
-- 
-
-Brownsville﻿—Hopkins & Fulton. ↩︎
-
-===Chinese===
-
-- 
-
-布朗斯维尔——霍普金斯与富尔顿。 ↩︎
-
-===Original===
-
-- 
-
-Prouse’s﻿—T. Prouse. ↩︎
-
-===Chinese===
-
-- 
-
-普劳斯——T. 普劳斯。 ↩︎
-
-===Original===
-
-- 
-
-Kintore﻿—G. Alderson. ↩︎
-
-===Chinese===
-
-- 
-
-金托尔——G. 奥尔德森。 ↩︎
-
-===Original===
-
-- 
-
-Harrietsville﻿—R. Facey. ↩︎
-
-===Chinese===
-
-- 
-
-哈里茨维尔——R. 费西。 ↩︎
-
-===Original===
-
-- 
-
-East Nissouri﻿—W. J. Walker. ↩︎
-
-===Chinese===
-
-- 
-
-东尼索里——W. J. 沃克。 ↩︎
-
-===Original===
-
-- 
-
-Cold Springs﻿—H. Matheson. ↩︎
-
-===Chinese===
-
-- 
-
-寒泉——H. 马西森。 ↩︎
-
-===Original===
-
-- 
-
-Dorchester﻿—L. D. Monk. ↩︎
-
-===Chinese===
-
-- 
-
-多切斯特——L. D. 蒙克。 ↩︎
-
-===Original===
-
-- 
-
-Lawson﻿—N. Wilford. ↩︎
-
-===Chinese===
-
-- 
-
-劳森——N. 威尔福德。 ↩︎
-
-===Original===
-
-- 
-
-Wilkinson﻿—J. H. Wilkinson. ↩︎
-
-===Chinese===
-
-- 
-
-威尔金森——J. H. 威尔金森。 ↩︎
-
-===Original===
-
-- 
-
-Dereham and Norwich Union﻿—W. Fewster. ↩︎
-
-===Chinese===
-
-- 
-
-迪勒姆与诺里奇联合——W. 尤斯特。 ↩︎
-
-===Original===
-
-- 
-
-Verschoyle﻿—James Hunter. ↩︎
-
-===Chinese===
-
-- 
-
-弗舒尔——詹姆斯·亨特。 ↩︎
-
-===Original===
-
-- 
-
-Avon and Firby﻿—W. Kirkly. ↩︎
-
-===Chinese===
-
-- 
-
-埃文与弗比——W. 柯克利。 ↩︎
-
-===Original===
-
-- 
-
-Thamesford﻿—F. Patterson. ↩︎
-
-===Chinese===
-
-- 
-
-泰姆斯福德——F. 帕特森。 ↩︎
-
-===Original===
-
-- 
-
-Lyons﻿—James Mitchell. ↩︎
-
-===Chinese===
-
-- 
-
-莱昂斯——詹姆斯·米切尔。 ↩︎
-
-===Original===
-
-- 
-
-Lakeside﻿—T. Marshall. ↩︎
-
-===Chinese===
-
-- 
-
-湖滨——T. 马歇尔。 ↩︎
-
-===Original===
-
-- 
-
-Belmont﻿—John Evans. ↩︎
-
-===Chinese===
-
-- 
-
-贝尔蒙特——约翰·埃文斯。 ↩︎
-
-===Original===
-
-- 
-
-Cherry Hill﻿—H. Webster. ↩︎
-
-===Chinese===
-
-- 
-
-切里山——H. 韦伯斯特。 ↩︎
-
-===Original===
-
-- 
-
-Grand Master Brigade Col. Moffat, of London. ↩︎
-
-===Chinese===
-
-- 
-
-伦敦旅长莫法特上校。 ↩︎
-
-===Original===
-
-- 
-
-Mrs. Traill lives near Peterboro. Mrs. Moody died in Toronto. I sent her a copy of my poems in 1885, and she thanked me for the same through a friend as she was in feeble health at the time. ↩︎
-
-===Chinese===
-
-- 
-
-特雷尔夫人住在彼得伯勒附近。穆迪夫人在多伦多去世。1885年，我寄给她一本我的诗集，她当时身体虚弱，通过一位朋友向我表示感谢。 ↩︎
-
-===Original===
-
-- 
-
-Niagara, once the capital and business centre of Upper Canada, and also an important fortress. It is located at the mouth of the Niagara River. ↩︎
-
-===Chinese===
-
-- 
-
-尼亚加拉，曾是上加拿大的首府和商业中心，也是一座重要的要塞。它位于尼亚加拉河口。 ↩︎
-
-===Original===
-
-- 
-
-A flock of geese, by there loud cackle in the midst of a dark night, saved the city of Rome from being captured by the Barbarians. ↩︎
-
-===Chinese===
-
-- 
-
-一群鹅在黑暗的夜晚发出响亮的鸣叫声，使罗马城免于被野蛮人占领。 ↩︎
-
-===Original===
-
-- 
-
-Mrs. Mary McKay McLeod, the author of some fine poems on Scottish and Canadian subjects. ↩︎
-
-===Chinese===
-
-- 
-
-玛丽·麦凯·麦克劳德夫人，创作了一些关于苏格兰和加拿大题材的优秀诗歌。 ↩︎
-
-===Original===
-
-- 
-
-John Sandfield McDonald. ↩︎
-
-===Chinese===
-
-- 
-
-约翰·桑德菲尔德·麦克唐纳。 ↩︎
-
-===Original===
-
-- 
-
-Sir John A. McDonald, Canada’s most celebrated statesman. ↩︎
-
-===Chinese===
-
-- 
-
-约翰·A·麦克唐纳爵士，加拿大最著名的政治家。 ↩︎
-
-===Original===
-
-- 
-
-We have been congratulated by many on the truthfullness of the “Canadian Romance.” They declare it is not a romance but a true picture of rise and progress of worthy industrious people in Canada. ↩︎
-
-===Chinese===
-
-- 
-
-许多人称赞《加拿大传奇》的真实性。他们宣称这不是传奇，而是对加拿大值得尊敬的勤劳人民兴起与进步的真实写照。 ↩︎
-
-===Original===
-
-- 
-
-Mathew Arnold saw fit to say that Longfellow was not the National Poet of America, but we presume few believed him; one of Longfellow’s grandest pieces, the scene is laid in Canada. ↩︎
-
-===Chinese===
-
-- 
-
-Translation not found ↩︎
-
-===Original===
-
-- 
-
-Alas, the reapers and mowers have displaced the Bonnie Lasses in the fields, 1884. ↩︎
-
-===Chinese===
-
-- 
-
-唉，收割者和割草者已经取代了田野里的漂亮姑娘们，1884年。 ↩︎
-
-===Original===
-
-- 
-
-The Royal Stuarts are owners of large estates on the banks of the Findhorn and their great rivals were near by the Royal Comyns. The Lion Hunter Gordon Comyn was of this stock. Professor J. S. Blockie has written a fine poem on the wars of the rival houses. “Mere where the dark water’d stream rushes free child of the mountain.” ↩︎
-
-===Chinese===
-
-- 
-
-皇家斯图亚特家族在芬德河畔拥有大片地产，而他们伟大的对手皇家科明家族就在附近。‘猎狮人’戈登·科明就是这个家族的成员。J. S. 布洛克教授为这两大家族的战争创作了一首优美的诗。
-“唯有在那里，深色的水流如大山的自由之子般奔腾。” ↩︎
-
-===Original===
-
-- 
-
-Lord Rae, chief of the clan McKay. The family formerly owned large estates in Sutherland, which they lost. The present Lord Rae was born in Holland, and he married a rich lady with an estate near Edinbursh. He is one of the foremost scientific men in Britain at the present time, and he frequently presides at assemblies both in London and Edinburgh for the advancement of education and science. ↩︎
-
-===Chinese===
-
-- 
-
-雷勋爵，麦凯家族的首领。该家族以前在萨瑟兰拥有大片地产，后来失去了。现任雷勋爵出生于荷兰，他娶了一位在爱丁堡附近拥有地产的富有的女士。他是目前英国最杰出的科学家之一，并经常在伦敦和爱丁堡主持旨在促进教育和科学发展的集会。 ↩︎
-
-===Original===
-
-- 
-
-Mr. T. D. Millar has just secured, Sept., 1884, the first prize for cheese at the great cheese fair at Amsterdam, Holland. They weighed over 600 pounds each, and were manufactured by the burnside Factory of Dorchester. The Galloway Factory is manufacturing several cheese weighing one ton each. The mammoth cheese, alluded to in cheese ode, was manufactured by Mr. Tames Harris, Ingersoll Factory. The Dunn Cheese Factory, North Oxford, secured first prize at the great Centennial Exhibition, but where all factories produce such excellent cheese perhaps it would be making invidious distinctions to specify the honours won by any particular factory. The West Oxford Company have recently built a fine factory on the Culloden Road. ↩︎
-
-===Chinese===
-
-- 
-
-T. D. 米勒先生于1884年9月在荷兰阿姆斯特丹举行的大型奶酪博览会上刚刚获得奶酪一等奖。这些奶酪每块重达600多磅，由多切斯特的伯恩赛德工厂制造。盖洛韦工厂正在制造几块重达一吨的奶酪。歌词颂歌中提到的巨大奶酪是由英格索尔工厂的詹姆斯·哈里斯先生制造的。北牛津的邓恩奶酪工厂在百年博览会上获得了一等奖，但由于所有工厂都生产如此优质的奶酪，指明任何特定工厂所获得的荣誉也许是不公平的区别对待。西牛津公司最近在卡洛登路建造了一座精美的工厂。 ↩︎
-
-===Original===
-
-- 
-
-Entwining of the thistle around the maple tree, Scotia’s sons have indented their names deep in Canadian history. The names of McDonald, McKenzie, Cameron and Mowat stand conspicuous, and Brown second to none. For wealth, enterprise and benevolence those Montreal Scotsmen stand high, Sir Donald A. Smith, Sir George Stephens and Duncan McIntyre. ↩︎
-
-===Chinese===
-
-- 
-
-蓟花环绕枫树，苏格兰的儿子们将他们的名字深深地刻在加拿大的历史中。麦克唐纳、麦肯齐、卡梅伦和莫瓦特的名字格外醒目，而布朗也不遑多让。在财富、进取心和仁慈方面，这些蒙特利尔苏格兰人地位崇高，如唐纳德·A·史密斯爵士、乔治·斯蒂芬斯爵士和邓肯·麦金泰尔。 ↩︎
-
-===Original===
-
-- 
-
-The most celebrated lady traveller in Britain is Miss Cumming, a niece of the Lion Hunter. She has written several volumes of her travels in distant lands. ↩︎
-
-===Chinese===
-
-- 
-
-英国最著名的女性旅行家是卡明小姐，她是‘猎狮人’的侄女。她写了好几卷关于她在远方土地旅行的书。 ↩︎
-
-===Original===
-
-- 
-
-Battle of the Thames won by American Cavalry. ↩︎
-
-===Chinese===
-
-- 
-
-泰晤士河战役由美国骑兵赢得。 ↩︎
-
-===Original===
-
-- 
-
-Woodstock hath now breadth as well as length. ↩︎
-
-===Chinese===
-
-- 
-
-伍德斯托克现在既有广度也有长度。 ↩︎
-
-===Original===
-
-- 
-
-Dick was both a geologist and botanist and was of great service to Hugh Millar. ↩︎
-
-===Chinese===
-
-- 
-
-迪克既是一位地质学家也是一位植物学家，他对休·米勒帮助很大。 ↩︎
-
-===Original===
-
-- 
-
-Edward is a shoemaker by trade, remarkable for his knowledge of the lower grades of animated nature. ↩︎
-
-===Chinese===
-
-- 
-
-爱德华是一名鞋匠，以对低级生物界的了解而闻名。 ↩︎
-
-===Original===
-
-- 
-
-Mr. Stanley Simpson. ↩︎
-
-===Chinese===
-
-- 
-
-斯坦利·辛普森先生。 ↩︎
-
-===Original===
-
-- 
-
-Mr. James Sinclair of this town has written a fine piece remonstrating against the removal of the sword of Wallace from its old place of safety, Dunbarton Castle. ↩︎
-
-===Chinese===
-
-- 
-
-本镇的詹姆斯·辛克莱先生写了一篇优秀的文章，反对将华莱士之剑从其古老的安身之所——丹巴顿城堡移走。 ↩︎
-
-===Original===
-
-- 
-
-According to E. A. Poe the Albatross sleeps in air. ↩︎
-
-===Chinese===
-
-- 
-
-根据爱伦·坡的说法，信天翁在空中睡眠。 ↩︎
-
-===Original===
-
-- 
-
-See Coleridge’s Ancient Mariner for the calamity befell a crew for wantonly killing this bird. ↩︎
-
-===Chinese===
-
-- 
-
-参见柯勒律治的《古舟子咏》，讲述了一群船员因肆意杀害这只鸟而遭遇的灾难。 ↩︎
-
-===Original===
-
-- 
-
-Though we have described the above cheese as mighty, yet it did not contain a single mite. The late Daniel Pheisan took a deep interest in the great cheese, and in promoting cheese factories, he became wealthy and died in Woodstock. Mr. Robert Facy was the cheesemaker at Mr. Harris, Factory the time when the big cheese was made. ↩︎
-
-===Chinese===
-
-- 
-
-虽然我们将上述奶酪描述为巨大，但它并没有包含一只小虫（mite，双关语，既指‘微小’也指‘小虫’）。已故的丹尼尔·费桑对这种巨大的奶酪以及推广奶酪工厂深感兴趣，他变得富有并在伍德斯托克去世。罗伯特·费西先生是哈里斯先生工厂的奶酪制造者，当时正是制造巨型奶酪的时候。 ↩︎
-
-===Original===
-
-- 
-
-The above factory is now the North Oxford Company’s. ↩︎
-
-===Chinese===
-
-- 
-
-上述工厂现在属于北牛津公司。 ↩︎
-
-===Original===
-
-- 
-
-That enterprising Scotsman, Duncan McIntyre, of Montreal, was the first enthusiastic promoter of the above mine, and in conjunction with Sir D. A. Snuth and Sir George, now Lord, Mount Steven, built the C.P. Railway. ↩︎
-
-===Chinese===
-
-- 
-
-那位富有进取心的苏格兰人，蒙特利尔的邓肯·麦金泰尔，是上述矿山第一位热心的推动者，他与D. A. 史密斯爵士和乔治爵士（现为史蒂文勋爵）共同修建了加拿大太平洋铁路。 ↩︎
-
-===Original===
-
-- 
-
-James Sutherland, M.P., re-elected at Buffalo, June, 1891. ↩︎
-
-===Chinese===
-
-- 
-
-詹姆斯·萨瑟兰，议员，于1891年6月在布法罗再次当选。 ↩︎
-
-===Original===
-
-- 
-
-The executioner was Radcliff. ↩︎
-
-===Chinese===
-
-- 
-
-刽子手是拉德克利夫。 ↩︎
-
-
-## Prologue to South Ontario Sketches / 南安大略速写·序曲
+## Prologue to South Ontario Sketches1 / 南安大略速写·序曲
 
 ===Original===
 The district lying South of Georgian Bay and Lake Simcoe, including Toronto.
@@ -773,7 +13,6 @@ And maple boughs by rude axe hewn,
 Where one may find a rustic staff;
 To help him o'er the rugged lines
 If he to weariness inclines.
-
 ===Chinese===
 乔治亚湾与锡姆科湖以南地区，含多伦多。
 
@@ -814,7 +53,6 @@ Each one doth know it is not wise,
 Though our songs may not be vocal,
 Chants of our home for to despise,
 But prize them 'cause they are local.
-
 ===Chinese===
 有人视近旁无美景，
 只将目光投远方，
@@ -851,7 +89,6 @@ A wail went o'er broad Canada,
 When it was known a vile outlaw
 Had at midnight's awful hour,
 With ruffian hand blown up the tower.
-
 ===Chinese===
 昆斯顿高地布罗克（Brock）纪念碑奠基，及1812年10月13日昆斯顿战役中牺牲将军的最终安葬。其副官麦克唐纳（Col. McDonald）上校遗骸同葬于新塔之下。
 
@@ -870,7 +107,6 @@ For from Queenston's woody height
 You may behold a pleasing sight,
 The grim old veterans of the war,
 Militiamen with many a scar.
-
 ===Chinese===
 英勇的布罗克长眠其下，
 他勇敢地倒在昆斯顿的岩崖上，
@@ -892,7 +128,6 @@ Old heroes now again do rally,
 Feebly they move along the valley,
 Not as they rushed in days of yore
 When torrent like they onward bore.
-
 ===Chinese===
 各部落的印第安勇士们，
 聚在一起致以最后的敬礼，
@@ -914,7 +149,6 @@ Now with triumphant funeral car,
 Adorned with implements of war,
 The sad procession slow ascends,
 As round the hill its way it wends.
-
 ===Chinese===
 他们横扫敌军的阵营，
 越过尼亚加拉崎岖的河岸，
@@ -936,15 +170,14 @@ And now may peace be never broken
 More glorious than horrid war,"
 England doth Longfellow revere,
 And America loves Shakespeare.
-
 ===Chinese===
 在哀伤庄严的乐声中行进，
 古老的旗帜在四周飘扬，
 愿和平永不被打破，
 在说撒克逊语的土地上。
 
-"和平之胜利远远胜过，
-那可怕的战争所带来的辉煌，"
+“和平之胜利远远胜过，
+那可怕的战争所带来的辉煌，”
 英格兰敬仰朗费罗（Longfellow），
 美洲热爱莎士比亚（Shakespeare）。
 
@@ -959,14 +192,14 @@ Hail Britannia's noblest daughter,
 Who is surrounded by the water
 Of many a lake and broad sea,
 Land of beaver and of maple tree.
-
 ===Chinese===
 1867年7月1日。
 
 作于下省份代表来访商讨联邦之际。
 
 欢呼吧，不列颠最高贵的女儿，
-她被众多湖泊与辽阔大海环绕，
+她被浩渺水域环绕，
+众湖与辽阔大海相拥，
 海狸与枫树的故乡。
 
 ===Original===
@@ -979,7 +212,6 @@ With Canada great northern queen,
 And now throughout the land is seen,
 High festival and stately dance,
 Triumphant nuptials to advance.
-
 ===Chinese===
 她高贵的额头环绕着微笑，
 因为从遥远的大西洋诸岛，
@@ -996,10 +228,10 @@ And soon shall Red River valley
 And distant Vancouver rally,
 To form this Empire gigantic
 From Pacific to Atlantic.
-
 ===Chinese===
-很快红河谷与远方的温哥华也将响应，
-铸就这庞大的帝国，
+很快红河谷也将响应，
+远方的温哥华亦来汇合，
+共同铸就这庞大的帝国，
 从太平洋到大西洋。
 
 ## Welcome to the Prince of Wales / 欢迎威尔士亲王
@@ -1011,7 +243,6 @@ In his long voyage o'er the sea,
 To where doth grow the maple tree,
 May he be blest with pleasant gales,
 The coming man, the Prince of Wales.
-
 ===Chinese===
 1860年5月，威尔士亲王（Prince of Wales）即将启航前往加拿大时作。
 
@@ -1030,7 +261,6 @@ In the woods the axe is ringing
 And the yeoman merry singing,
 The song resounds o'er hills and dales,
 Our future king the Prince of Wales.
-
 ===Chinese===
 枫树只生长在肥沃的土地上，
 大自然在那里酬报辛劳——
@@ -1052,7 +282,6 @@ When in this land the Prince arrives,
 May he have many pleasant drives,
 And on our lakes have merry sails,
 Great king of princes, Prince of Wales.
-
 ===Chinese===
 在我们未来领袖的额头上，
 我们将编织一顶枫叶花环，
@@ -1086,11 +315,10 @@ It was the genius of the tree
 Who in sad guise appeared to me,
 And then she sadly did give vent
 Unto this awful grave lament:
-
 ===Chinese===
 一个幻象
 
-"我们做了一个梦，却不全是梦。"
+“我们做了一个梦，却不全是梦。”
 ——拜伦（Byron）
 
 六月的一天我躺下歇息，
@@ -1135,9 +363,8 @@ When vain rash youth asks her to wed,
 Then do these foolish ones descry
 In me fresh beauty and they sigh,
 And then renew their songs of praise.
-
 ===Chinese===
-"六月里我虽容光焕发，
+六月里我虽容光焕发，
 满身翠绿，然而很快，
 唉，我的美丽将凋零，
 我的风韵将全然褪去，
@@ -1150,7 +377,8 @@ And then renew their songs of praise.
 新自治领的象征——
 我责备他们的原因在于，
 有些人从未在我树荫下沉眠，
-却擅自放歌咏叹枫树，
+却竟如此擅自放歌，
+高声咏叹起枫树，
 他们胆敢为我的叶子赋诗，
 这便是我所有悲伤的根源，
 我觉得他们的赞美何其粗鲁，
@@ -1187,7 +415,6 @@ But you know all about my wood
 You know that it is strong and good,
 And I have full many a curl
 And pleasing eye and charming nurl,
-
 ===Chinese===
 但他们的歌谣于我何其悲伤，
 因为我知道我的时日无多，
@@ -1198,7 +425,7 @@ And pleasing eye and charming nurl,
 很快都将与泥土混为一体。
 无人想到要去赞美，
 那凶残的毁灭者杀戮之时，
-无人为苍白的面颊欢欣，
+无人为病态潮红的面颊欢欣，
 当可怜的姑娘病弱体衰。
 也许他们会说——这确实不假——
 春天我的荣光将重焕，
@@ -1241,7 +468,6 @@ Then all nature will rejoice
 Triumphing with glorious voice,
 And birds will in my branches sing
 Hosannas to the lovely spring.
-
 ===Chinese===
 有人爱我天生的纹理本色，
 有人偏爱我染色后的美丽，
@@ -1284,7 +510,6 @@ Yet still they seemed so cozy and nice
 Enshrined in the crystal ice,
 While all else were drooping dead
 Gaily they held up their head.
-
 ===Chinese===
 有一次，我们在雪下挖掘，
 正值加拿大严冬，看哪！
@@ -1310,7 +535,6 @@ Resolute in their opinion,
 None shall conquer our Dominion;
 For every man with dauntless mien
 Will rally round our flag and Queen.
-
 ===Chinese===
 作于尼亚加拉边境最近一次骚动之际。
 
@@ -1338,7 +562,6 @@ But scarcely deigns to turn his head
 For it inspires him with no dread,
 He knows the wolf is treacherous foe
 But feels he soon could lay him low,
-
 ===Chinese===
 一篇散文故事中野牛展现的勇气令我们深受感动，遂将那段描写转为诗歌。
 
@@ -1362,7 +585,6 @@ Their numbers soon do multiply
 But the whole pack he doth defy,
 He could bound quickly o'er the plain
 And his own herd could soon regain;
-
 ===Chinese===
 片刻之间又多了一对，
 以凶残的目光瞪着他，
@@ -1388,7 +610,6 @@ They circle closer him around,
 He roars and springs with mighty bound,
 And of his powers gives ample proof,
 Felling them with horn and hoof,
-
 ===Chinese===
 他的敌人现在足有二十只，
 吐着舌头渴望他的血肉，
@@ -1416,7 +637,6 @@ He rushes on them in despair
 And tosses them full high in air,
 But others rush on him and pull
 Down to the earth that glorious bull;
-
 ===Chinese===
 虽然有些倒在了平原上，
 但它们的攻击并非徒劳，
@@ -1436,7 +656,6 @@ Full worthy of a better fate
 Far from his herd and his dear mate,
 Who now do look for him in vain
 His bones do whiten now the plain.
-
 ===Chinese===
 在这头高贵野兽的血肉上，
 它们血腥的嘴巴开始饱餐，
@@ -1456,7 +675,6 @@ While all on board was bright and gay,
 But soon 'neath the cold waters lay,
 Naught but forms of lifeless clay,
 Which made, alas! sad month of May.
-
 ===Chinese===
 在伦敦，泰晤士河是一条宽阔的河流，
 那里上演了一场悲惨的事件，
@@ -1476,7 +694,6 @@ Two youths, employed at the fur fort,
 Resolved to have half-day of sport;
 From Jasper House, in the far north,
 For game, they joyous issued forth.
-
 ===Chinese===
 以下故事曾以相当长的散文形式刊登在《真理报》（Truth）上。我们将其精华浓缩成下面的几节诗句。这是一个加拿大西北地区的故事，发生在哈德逊湾公司（Hudson Bay Company）统治时期。
 
@@ -1507,7 +724,6 @@ So they resolved to have a treat
 Of the delicious buffalo meat;
 But he did on his haunches rear—
 To their surprise it was a bear.
-
 ===Chinese===
 哈德逊湾的驻地官，
 给了他们几小时的消遣，
@@ -1546,7 +762,6 @@ But the bold Scottish lad, McBeath,
 Alas! he nearly met his death,
 When he so boldly did press near
 To probe him with the sharp fish spear,
-
 ===Chinese===
 湖面平滑，两个青年滑起了冰，
 决心了结这头熊的性命；
@@ -1578,7 +793,6 @@ Returning he had fled to wood,
 But they tracked him with his blood,
 For they did not yet despair
 But that they would capture bear.
-
 ===Chinese===
 因为布鲁因的利爪猛扑而下，
 几乎将他毁灭；
@@ -1610,7 +824,6 @@ And now these hunters do take pride
 In skin as large as buffalo hide,
 For Indian stripped the skin of bear
 And left the carcass in his lair.
-
 ===Chinese===
 他们看到接骨木丛摇曳，
 它正强行穿过灌木丛，
@@ -1644,7 +857,6 @@ For he doth win e'en though he miss,
 If from sweet lass he gets a kiss,
 But in its place doth justly prize
 His tea and cakes and pumpkin pies.
-
 ===Chinese===
 彭斯（Burns）歌唱万圣节的欢乐，
 但在加拿大常可见到，
@@ -1676,7 +888,6 @@ Such joys they soon do love evolve,
 And they on union do resolve,
 He is happy with his chosen,
 For warm love gets never frozen.
-
 ===Chinese===
 冬天来临不带忧郁，
 却让新的欢乐涌现绽放，
@@ -1707,7 +918,6 @@ And curlers all do proudly claim
 Their's is a manly healthy game,
 And in Canadians you trace
 A generous, hardy and brave race.
-
 ===Chinese===
 年轻人常以此为豪——
 他们滑下山坡何其迅猛，
@@ -1737,7 +947,6 @@ And tradition doth for it claim
 That 'tis an ancient Indian game,
 And if a foe invade we can,
 Drive them back with clubs Canadian.
-
 ===Chinese===
 如仙宫般辉煌灿烂，
 那是冰上狂欢的场景，
@@ -1767,7 +976,6 @@ In friendship now they do unite,
 And Satan only they do fight,
 And they'll plant churches in North West,
 Where they can serve the Lord the best.
-
 ===Chinese===
 1883年9月，该教派所有教会合并为一个整体。
 
@@ -1781,7 +989,7 @@ Where they can serve the Lord the best.
 它们将在西北地区建立教堂，
 在那里最好地侍奉主。
 
-## Niagara's Charms and Death of Capt. Webb / 尼亚加拉的魅力与韦布船长之死
+## Niagara’s Charms and Death of Capt. Webb / 尼亚加拉的魅力与韦布船长之死
 
 ===Original===
 Gazing on rapids mighty sea,
@@ -1792,7 +1000,6 @@ O'er those perpendicular walls,
 Hurled 'mong mighty rocks it falls,
 Causing the earth to throb and shake
 Like to the tremor of earthquake.
-
 ===Chinese===
 凝望那急流的汪洋大海，
 奋力挣扎着要获得自由，
@@ -1814,7 +1021,6 @@ Along these banks none ever trod
 But did feel grateful to his God,
 For lavishing with bounteous hand
 Glories majestic and so grand.
-
 ===Chinese===
 世界最伟大的奇观就这样，
 如雷鸣般轰然回响，
@@ -1838,7 +1044,6 @@ This is the favorite abode
 Of Neptune, mightiest sea God,
 He hath decreed none shall survive
 Who will into this vortex dive.
-
 ===Chinese===
 泡沫翻涌的波浪很快呈现，
 变幻为美丽的碧绿，
@@ -1864,7 +1069,6 @@ Rejoicing on its way it smiles,
 Kissing the shores of Thousand Isles,
 Mingling with St. Lawrence motion,
 It soon is blended with the ocean.
-
 ===Chinese===
 韦布（Webb）曾勇渡英吉利海峡，
 如海鸟般喜爱在，
@@ -1879,7 +1083,7 @@ It soon is blended with the ocean.
 汇入圣劳伦斯河（St. Lawrence）的水流，
 不久便融入了大海。
 
-## St. Catharines / 圣凯瑟琳斯
+## St. Catharines / 圣凯瑟琳斯
 
 ===Original===
 Lines read at the Welland House, St. Catharines, at a banquet given to the members in attendance at the Odd Fellows' Grand Lodge.
@@ -1893,7 +1097,6 @@ St. Catharines your greatness you inherit
 From the genius of a Merritt,
 You still would be a village dreary
 But for this canal from lake Erie.
-
 ===Chinese===
 在圣凯瑟琳斯的韦兰酒店，独立共济会（Odd Fellows）大会成员宴会上朗诵。
 
@@ -1917,7 +1120,6 @@ Among its many great rewards
 It gives you dry docks and ship yards,
 To drive your mills great water power
 It doth give you as a dower.
-
 ===Chinese===
 因为它的胸怀上漂浮着，
 众多的船舶和汽船，
@@ -1934,7 +1136,6 @@ Since we above lines did compose,
 Through new canal vast stream it flows,
 The lock gates at the hill at Thorold
 Can not be equaled in the world.
-
 ===Chinese===
 自从我们写下上面的诗句，
 通过新运河巨流奔涌，
@@ -1956,7 +1157,6 @@ We resolved for to afford
 A day with Council and School Board,
 For to view the rural charms
 Of hills and dales and fertile farms,
-
 ===Chinese===
 克雷迪特河谷铁路公司（Credit Valley Railway Company）提供了一节车厢供议会使用，我们盛情获邀在铁路开通后不久随同前往多伦多。
 
@@ -1982,7 +1182,6 @@ While some enjoyed the genial smile
 Of Hanlon on his lake girt isle,
 Returning home each one exclaims
 "Happiest spot is banks of Thames."
-
 ===Chinese===
 我们欣喜地看到阳光闪烁，
 照在大河（Grand River）美丽的水面上，
@@ -1993,7 +1192,7 @@ Returning home each one exclaims
 有些人则享受着，
 汉隆（Hanlon）在湖中小岛上的和蔼微笑，
 回家的路上每个人都感叹：
-"最幸福的地方是泰晤士河畔。"
+“最幸福的地方是泰晤士河畔。”
 
 ## Lines on Canadian Hunter / 加拿大猎人吟
 
@@ -2012,9 +1211,9 @@ In youth he was both tall and strong,
 And supple as a willow thong,
 He never fled from savage bear,
 Though bruin on hind legs would rear.
-
 ===Chinese===
-肯塔基伟大的猎人丹尼尔·布恩（Daniel Boone）的故事常被讲述，
+关于肯塔基那位勇敢的伟大猎人，
+老丹尼尔·布恩（Daniel Boone）的故事常被传颂，
 他对野兽无所畏惧，
 热爱危险的那位先驱者。
 
@@ -2038,7 +1237,6 @@ But through his life his highest aim
 Was to kill the savage game,
 To track the wild cat to its laire
 And see its eyes so fiercely glare.
-
 ===Chinese===
 猎水貂、狐狸或浣熊时，
 他便是第二个丹尼尔·布恩，
@@ -2060,7 +1258,6 @@ Now in the winter Dan he rides
 Warm 'mong his bear and coon skin hides,
 He lets the younger men now snare
 The beaver, muskrat and otter.
-
 ===Chinese===
 但他常渴望一块切好的火腿，
 像在普特南（Putnam）附近猎到的熊肉那样鲜美，
@@ -2072,7 +1269,7 @@ The beaver, muskrat and otter.
 他让年轻的小伙子们去设陷阱，
 猎海狸、麝鼠和水獭。
 
-## Hope for Ingersoll / 英杰赛尔的希望
+## Hope for Ingersoll / 英格索尔的希望
 
 ===Original===
 Of Ingersoll we're justly proud,
@@ -2087,9 +1284,8 @@ Our railroad bonds are good as gold.
 
 The people now need not despair,
 But thank our Council and our Mayor.
-
 ===Chinese===
-我们有充分的理由为英杰赛尔（Ingersoll）自豪，
+我们有充分的理由为英格索尔（Ingersoll）自豪，
 尽管曾有阴云笼罩于其上；
 它厚重、黑暗、深沉，
 重逾一万英镑。
@@ -2117,9 +1313,8 @@ Embracing lakes like burnished gold,
 With joy a Shakespeare might behold,
 For either Poet Burns or Moore
 Such scenery they would adore.
-
 ===Chinese===
-我们这里有与多恩河（Doon）或艾尔河畔（Airs）一样美丽的景色，
+我们这里有与多恩河（Doon）或艾尔河畔（Ayr）一样美丽的景色，
 如谦逊的美德缓缓蜿蜒，
 宁静的水流温柔地流淌，
 玫瑰、蓟草、三叶草，
@@ -2145,7 +1340,6 @@ And where they burned heaps of slain
 Their sons now reap the golden grain,
 But in the region of Northwest
 With prairie farms they are blest.
-
 ===Chinese===
 关于早期定居者奋斗的诗句。
 
@@ -2167,12 +1361,11 @@ For one who hath his forest trees
 He builds his house and barn with ease,
 And how quick he gets from thence
 Timber for bridge and for his fence.
-
 ===Chinese===
 虽然草原对他们似乎更好，
 但森林也带来许多恩赐，
 它为你遮挡猛烈的风暴，
-在冬天为你保暖保暖，
+在冬天为你保暖，
 对于拥有森林树木的人，
 他能轻松建造房屋和谷仓，
 他能多快从中获取木材，
@@ -2193,7 +1386,6 @@ For several years they naught can grow
 While from the first we plow and sow,
 And while we plow we don't get thumps
 By running it against the stumps,
-
 ===Chinese===
 1884年。
 
@@ -2221,7 +1413,6 @@ But this one fact we won't deny
 Ontario she can supply,
 For so skilfully she doth invent
 Each agricultural implement.
-
 ===Chinese===
 野牛现在觅食的地方，
 很快他们就会播下种子，
@@ -2248,7 +1439,6 @@ You sicken us with sly agitation.
 
 If any more our patience you do tax
 We'll let you go to Halifax.
-
 ===Chinese===
 作于新斯科舍（Nova Scotia）威胁退出联邦之际。
 
@@ -2271,14 +1461,15 @@ But here in summer time this port
 It is a fashionable resort,
 For then it is always cheery
 For to gaze upon Lake Erie.
-
 ===Chinese===
 1883年斯坦利港（Port Stanley）远足时所作。
 
-冬日里眺望暴风雨中的伊利湖（Lake Erie），
-令人悲伤而忧郁，
-但夏天这里是时尚的度假胜地，
-眺望伊利湖总是令人愉快。
+冬日里一片凄凉阴郁，
+眺望暴风雨中的伊利湖（Lake Erie），
+但到了夏天这座港口，
+便是时尚的度假胜地，
+那时总是令人心旷神怡，
+眺望美丽的伊利湖。
 
 ===Original===
 Or on the steamer you can sail
@@ -2294,7 +1485,6 @@ With quadrille parties at Stanley
 And games and sports all so manly,
 Or bathe in waves with friends near thee,
 You fear no storms of Lake Erie.
-
 ===Chinese===
 或乘汽船航行，
 完全不受大风的影响，
@@ -2303,7 +1493,8 @@ You fear no storms of Lake Erie.
 与他的爱人在伊利湖，
 宽阔的胸膛上享受甜蜜。
 
-在伊利湖畔没有人会厌倦，
+这里没有人会感到厌倦，
+在美丽的伊利湖畔，
 斯坦利有方阵舞会，
 和各种阳刚的运动游戏，
 或与朋友在浪花中嬉水，
@@ -2322,7 +1513,6 @@ In a snug little cot
 Content with his lot
 He never knew sorrow
 With his wife and wee Flora.
-
 ===Chinese===
 一个苏格兰-加拿大的故事。
 
@@ -2344,7 +1534,6 @@ With grief he then did toss
 Every night Donald Ross,
 And sad seemed the morrow
 For his wife and sma' Flora.
-
 ===Chinese===
 但一道命令传遍，
 北方的土地，
@@ -2373,14 +1562,14 @@ With their few goats and sheep
 Which feed on hills so steep,
 O it was a sad story
 For bonnie little Flory.
-
 ===Chinese===
 噢，这是多么残忍的行为，
-但贵族们不顾穷人的苦难，
+但贵族们毫不顾惜，
+穷苦人家的悲伤与苦难，
 将他们驱赶到贫瘠的荒原，
 在那里他编织了一个花环，
 用盛开的石楠花，
-为了给小弗洛里的额头，
+为了给小弗洛拉的额头，
 戴上荣耀的花冠。
 
 然后他告别了，
@@ -2401,7 +1590,6 @@ His horses and his cows,
 Cultivators and plows,
 And now his daughter Flora
 She is the flower of Zorra.
-
 ===Chinese===
 他远渡重洋，
 在加拿大买了土地，
@@ -2425,7 +1613,6 @@ But when you wish to trot your horse
 You make Lake Erie your race course,
 And we believe at every heat
 All other horses you do beat.
-
 ===Chinese===
 大约四分之一个世纪前，伯韦尔港（Port Burwell）还是一个繁忙繁荣的地方，几位朋友陪我前往该港参加音乐会，我们都受到了特别邀请。那是在冬天，冰上举行了一场赛跑，伯韦尔港的马匹夺了头名。我们表演了一首较长的地方作品，但如今只保留了几行。音乐会的观众对这首作品非常满意。
 
@@ -2467,9 +1654,8 @@ Our hopes were in vain,
 Alas he is slain,
 By a crankish hand
 The flower of the land.
-
 ===Chinese===
-大约二十年前，已故的杰里迈亚·奥尼尔（Jeremiah O'Neill）先生以机械学院成员的身份盛情邀请我，与几位镇上居民一起会见麦吉先生。麦吉先生起身离席时，那把新椅子粘住了他，又恰逢大选临近，他极为机智地说："我希望蒙特利尔的人民能像这里的人们一样，渴望留住他的席位。"我们当时写下了以下诗句，最后一节是后来补加的。
+大约二十年前，已故的杰里迈亚·奥尼尔（Jeremiah O'Neill）先生以机械学院成员的身份盛情邀请我，与几位镇上居民一起会见麦吉先生。麦吉先生起身离席时，那把新椅子粘住了他，又恰逢大选临近，他极为机智地说：“我希望蒙特利尔的人民能像这里的人们一样，渴望留住他的席位。”我们当时写下了以下诗句，最后一节是后来补加的。
 
 德阿西·麦吉（DeArcy McGee），
 人人都赞美你，
@@ -2477,11 +1663,14 @@ The flower of the land.
 寄托于你精彩的演讲。
 
 虽然那是你的特长，
-哦，请给我们一小时的闲聊，
-让我们欢笑、开怀，
+哦，请赐予我们欢趣，
+伴我们闲聊一小时，
+让我们开怀大笑、心宽体胖。
+
 因为唯有卑劣之徒，
 才会在你身边停止微笑，
-你如此才华横溢、自由洒脱。
+当你近在身旁，
+如此才华横溢、自由洒脱。
 
 绿色艾琳岛（Erin）的幼苗，
 在加拿大土壤中扎根已久，
@@ -2506,7 +1695,6 @@ At London where two branches join
 It seem'd two furies did combine,
 For to spread far both death and woe,
 With their wild, raging overflow;
-
 ===Chinese===
 1883年7月11日伦敦洪水所留废墟的素描。
 
@@ -2530,7 +1718,6 @@ A mother climbed in tree to save
 Her infant from a watery grave,
 But on the house you saw its blood
 Where it was crushed 'gainst tree by flood;
-
 ===Chinese===
 房屋在水面上漂浮，
 仿佛每座都是为船而建，
@@ -2554,7 +1741,6 @@ Two funerals we at once did see
 Of one family who lost three;
 No longer river's deep and wide
 But gently flows to distant tide.
-
 ===Chinese===
 花园中的小屋所在之处，
 如今覆满了丑陋的浮木，
@@ -2581,9 +1767,8 @@ Do cause the floods and the ice jams.
 Since country it was stript of woods,
 Acid river it doth broader spread
 With numerous tile drains quicker fed.
-
 ===Chinese===
-泰晤士河在英杰赛尔的绿色牧场间蜿蜒流淌，是一幅赏心悦目的画面，但西伦敦的景象则截然不同，令人感叹——那里的河流是恐惧和可怕的对象，既不赏心也不悦目。由于我们在过去四分之一个世纪里一直住在泰晤士河一条支流的岸边，曾因多座水坝溃决而遭受过毁灭性的灾难，我们能感同身受。如今水坝修建得坚固而结实，池塘既是小镇的装饰，也是财富的来源。英杰赛尔的喀里多尼亚协会（Caledonian Society）向洪水受害者捐赠了五十美元。
+泰晤士河在英格索尔的绿色牧场间蜿蜒流淌，是一幅赏心悦目的画面，但西伦敦的景象则截然不同，令人感叹——那里的河流是恐惧和可怕的对象，既不赏心悦目，也气味刺鼻。由于我们在过去四分之一个世纪里一直住在泰晤士河一条支流的岸边，曾因多座水坝溃决而遭受过毁灭性的灾难，我们能感同身受。如今水坝修建得坚固而结实，池塘既是小镇的装饰，也是财富的来源。英格索尔的喀里多尼亚协会（Caledonian Society）向洪水受害者捐赠了五十加元。
 
 西伦敦的市民们，
 他们的耐心常受考验，
@@ -2606,7 +1791,6 @@ River with dams it will not wed,
 It wants no strangers in its bed,
 And 'gainst them it will rage and fret
 For 'tis no gentle rivulet.
-
 ===Chinese===
 若他们修建高高的堤坝，
 或许能抵御汹涌的洪水。
@@ -2619,7 +1803,7 @@ For 'tis no gentle rivulet.
 它将对它们暴怒咆哮，
 因为它不是温柔的小溪。
 
-## Lines on Stratford / 斯特拉特福吟
+## Lines on Stratford6 / 斯特拉特福吟
 
 ===Original===
 Our Canadian county Perth,
@@ -2636,7 +1820,6 @@ And it is a railway centre,
 Many a train doth here enter,
 And railroad shops do men employ,
 And gives them work and wealth and joy.
-
 ===Chinese===
 我们的加拿大珀斯郡（Perth），
 纪念着尘世的伟大诗人，
@@ -2653,7 +1836,7 @@ And gives them work and wealth and joy.
 铁路工厂雇用了工人，
 给予他们工作、财富和欢乐。
 
-## English Names on Canadian Thames / 加拿大泰晤士河上的英格兰地名
+## English Names on Canadian Thames7 / 加拿大泰晤士河上的英格兰地名
 
 ===Original===
 England has given us the names
@@ -2672,10 +1855,9 @@ And they did industrious toil,
 And now many own the soil,
 Stratford now shall be our theme,
 On Avon tributary stream,
-
 ===Chinese===
 英格兰赐予了我们这些名字，
-装饰加拿大的泰晤牛河，
+装饰加拿大的泰晤士河，
 并赋予它们迷人的魅力——
 牛津（Oxford）、米德尔塞克斯（Middlesex）与肯特（Kent），
 她用唇吻了埃塞克斯（Essex），
@@ -2705,7 +1887,6 @@ The sunbeam on the waters glance,
 Skipping about in silvery dance,
 From morn till eve the cattle feed
 'Neath lofty elms along the mead.
-
 ===Chinese===
 它清澈的水流奔涌而出，
 汇入泰晤士河北支流，
@@ -2736,7 +1917,6 @@ Rejoicing on its way it smiles,
 Kissing the shores of Thousand Isles,
 Mingling with St. Lawrence motion,
 It soon is blended with the ocean.
-
 ===Chinese===
 在它的两岸，怀着战士的骄傲，
 英勇的特库姆塞（Tecumseh）战斗并牺牲，
@@ -2770,7 +1950,6 @@ Your glory never shall be gone
 While you have quarries of this stone,
 In influence you yet will wax
 With mills for flour and also flax.
-
 ===Chinese===
 比奇维尔（Beachville），平原上的村庄，
 我们现在将唱一首短歌，
@@ -2787,7 +1966,7 @@ With mills for flour and also flax.
 你的影响力还会增长，
 有面粉厂和亚麻厂。
 
-## Lines on Ingersoll / 英杰赛尔吟
+## Lines on Ingersoll / 英格索尔吟
 
 ===Original===
 Ex-Mayor Thomas Brown may be considered the father of the town, he projected the first roads and bridges.
@@ -2808,7 +1987,6 @@ And brighter days for it yet dawns
 With its grand mansions and fine lawns,
 And it has now the title grand
 The capital of dairyland.
-
 ===Chinese===
 前市长托马斯·布朗（Thomas Brown）可被视为本镇之父，他规划了第一批道路和桥梁。
 
@@ -2824,7 +2002,7 @@ The capital of dairyland.
 
 小镇以精美的钢琴闻名，
 宣称拥有最高等级，
-更光明的日子尚未到来——
+更光明的日子正在破晓——
 有了宏伟的宅邸和美丽的草坪，
 它如今拥有一个响亮的称号——
 乳品之乡的首府。
@@ -2842,7 +2020,6 @@ Our Woodstock pleasing county town,
 This brings it both wealth and renown,
 To your strong castle some are sent
 To give them leisure to repent.
-
 ===Chinese===
 我们想象古老城镇的光辉映照在新城上。英格兰的伍德斯托克曾是王室居所。
 
@@ -2871,7 +2048,6 @@ And farm implement work shops,
 So farmers easy reap their crops;
 The old court house is a disgrace,
 Grand structure soon will take its place.
-
 ===Chinese===
 你看到迷人的景色，
 凝望每条街道和大道，
@@ -2908,7 +2084,6 @@ And it the hill tops now doth crown
 Like its grand namesake Edina Town,
 And good flour mills you here do find
 And oats also they here do grind.
-
 ===Chinese===
 在北方各郡之上，
 当残酷的命令传下，
@@ -2923,8 +2098,7 @@ And oats also they here do grind.
 在泰晤士河中支流经之处，
 他们建造了恩布罗（Embro）村，
 它如今冠冕般矗立在山顶，
-如同它的伟大同名者——
-爱丁堡（Edina Town）城，
+如同它伟大的同名者爱丁堡（Edina Town）城，
 这里有优质的面粉厂，
 他们也在这里研磨燕麦。
 
@@ -2957,7 +2131,6 @@ This beauteous colour nature decks,
 While it insures you large milk cheques,
 And certes you've much cause to praise,
 For hogs and cattle that you raise.
-
 ===Chinese===
 1883年在兰尼（Ranney）曾繁荣过的村庄，牧师住宅落成典礼上朗诵。
 
@@ -3005,7 +2178,6 @@ Our mind it doth with pleasure fill,
 To see fine brick church on each hill,
 And that substantial one of stone
 Owned by congregation of St. John.
-
 ===Chinese===
 在泰姆斯福德（Thamesford）共济会音乐会上朗诵——莫法特（Moffat）上校总会长主持。
 
@@ -3024,7 +2196,7 @@ Owned by congregation of St. John.
 还有那座坚固的石头教堂，
 属于圣约翰（St. John）教会会众。
 
-## Farrington, 1866, Factory System / 法林顿，1866年，工厂体制
+## Farrington, 1866, Factory System8 / 法林顿，1866年，工厂体制
 
 ===Original===
 The farmers they now all make rich
@@ -3037,7 +2209,6 @@ Norwich village moved but slow,
 Till railways made it quickly grow,
 And industries here now take root,
 The township's famous for its fruit.
-
 ===Chinese===
 自从法林顿（Farrington）去了诺威奇（Norwich），
 农民们如今都富裕起来，
@@ -3072,7 +2243,6 @@ Elsewhere, the firemen slave like Turks,
 But you have got good water works;
 And some do many a mile go
 For to see your famous silo.
-
 ===Chinese===
 以拥有磨坊的蒂尔森（Tilson）之名，
 这个地方被命名为蒂尔森堡；
@@ -3084,9 +2254,8 @@ For to see your famous silo.
 它将为小镇倾洒财富，
 这惊人的水力。
 
-没有其他地方像这里一样，
-对年轻人有如此吸引力——
-可爱的小湖泊环绕四周，
+在年轻人眼中别处无可比拟，
+四周环绕着可爱的小湖泊，
 很少有小镇有如此精美的大道，
 如你的百老汇般排列着砖砌街区。
 
@@ -3095,7 +2264,7 @@ For to see your famous silo.
 有些人远行数英里，
 只为看你著名的筒仓。
 
-## Lines on Mt. Elgin / 埃尔金山吟
+## Lines on Mt. Elgin / 埃尔金山吟
 
 ===Original===
 Delivered at opening of Odd Fellows' Lodge.
@@ -3114,7 +2283,6 @@ Will soon learn friendship, love and truth.
 
 We hope your influence will be good,
 A blessing to the neighborhood.
-
 ===Chinese===
 在独立共济会（Odd Fellows）分会开幕式上朗诵。
 
@@ -3146,7 +2314,6 @@ You then resolved there should arise
 Church worthy of your enterprise,
 You've laid foundation broad and deep,
 And showers of blessings may you reap.
-
 ===Chinese===
 以下诗句在卡洛登路（Culloden road）上一座教堂的奠基典礼后朗诵，莫法特（Moffat）上校总会长以共济会荣誉安放了基石。
 
@@ -3168,7 +2335,6 @@ With silver trowel all so fair
 He laid foundation on the square,
 May you be blessed with Christian love,
 And we all meet in Lodge above.
-
 ===Chinese===
 希兰王（King Hiram）与圣约翰（Saint John）的会众，
 前来安放奠基石，
@@ -3190,11 +2356,10 @@ This being our town's civic holiday;
 Yet we remember twenty-fourth of May,
 For then at our Caledonian games
 He did loud proclaim the victors' names.
-
 ===Chinese===
-1882年8月，乘大干线铁路（Grand Trunk）公民假日之旅至多伦多。致英杰赛尔喀里多尼亚运动会的霍奇（Hodge）先生。
+1882年8月，乘大干线铁路（Grand Trunk）公民假日之旅至多伦多。致英格索尔喀里多尼亚运动会的霍奇（Hodge）先生。
 
-从加拿大泰晤士河畔的英杰赛尔出发，
+从加拿大泰晤士河畔的英格索尔出发，
 我们前来问候圣詹姆斯（St. James）的主人，
 今天是我们镇的公民假日；
 然而我们记得五月二十四日，
@@ -3211,7 +2376,6 @@ Some did remain at Burlington Bay,
 While we to Toronto did wend our way,
 And came to see this presentation
 To stalwart son of Scottish nation.
-
 ===Chinese===
 我们来此部分是为了，
 给我们镇的机械学院捐款，
@@ -3234,7 +2398,6 @@ He was a relic of the past,
 In his dotage sinking fast;
 Yet he was erect and tall
 Like noble ruined castle wall.
-
 ===Chinese===
 罗伯特·弗莱明·古尔利（Robert Fleming Gourley）是苏格兰圣安德鲁斯大学（St. Andrews' University）的毕业生。被驱逐出境后，他在渡过尼亚加拉河时，要了一把刷子把加拿大尘土从脚上刷掉。也许有人会喜欢关于他的小传，因为他是一位公众人物，并以同时受到加拿大政府和英国政府的判决为荣。被加拿大驱逐后，他成为英格兰民众权利的捍卫者。布鲁厄姆勋爵（Lord Brougham）反对他的计划，他在下议院大厅中鞭打了勋爵，因此因违反议院特权被议院判刑。他将那根鞭子作为珍贵的遗物保存在埃尔金山（Mt. Elgin）的家中。
 
@@ -3252,7 +2415,6 @@ Now Oxford he wished to represent
 In Canadian parliament,
 But him the riding did not honor,
 But elected Doctor Connor.
-
 ===Chinese===
 早年他们弹劾他，
 因为他要求言论自由，
@@ -3280,7 +2442,6 @@ And though it only is a shoot
 We hope that it will take deep root,
 And soon be vigorous Maple tree
 In Canada so broad and free.
-
 ===Chinese===
 1883年枫叶营地（Maple Leaf Encampment）在伍德斯托克开幕时即兴朗诵，与当地的独立共济会分会相连。橄榄枝（Olive Branch）是其下属分会。
 
@@ -3311,7 +2472,6 @@ Poor travellers in the wilderness
 They oft do suffer great distress,
 But may no pilgrim get rude shock
 Sojourning here in Woodstock.
-
 ===Chinese===
 愿它的功用永不衰竭，
 从和平的橄榄枝萌发，
@@ -3338,9 +2498,8 @@ But ever since Father Adams' fall
 We are dependent creatures all,
 Though man is weak yet he may join
 With others strength for to combine.
-
 ===Chinese===
-1883年12月在英杰赛尔市政厅独立共济会音乐会上朗诵。
+1883年12月在英格索尔市政厅独立共济会音乐会上朗诵。
 
 我们徒然寻找我们过去的总会长，
 如今散落在许多土地上，
@@ -3361,7 +2520,6 @@ Each one is weak, but a firm fist,
 You can scarcely break or twist,
 'Tis same with members of a lodge,
 United them you cannot budge.
-
 ===Chinese===
 这个比喻何其伟大，
 五个独立共济会成员如同一只手上的五指，
@@ -3383,7 +2541,6 @@ Both Oxford and Samaritan
 To aid distressed brother man,
 Extending influence for good,
 And universal brotherhood.
-
 ===Chinese===
 让我们用愉悦的链条相连，
 维护友谊、爱与真理，
@@ -3408,7 +2565,6 @@ Sent from some higher sphere
 To bliss and comfort us while here?
 May you be spared from earthly woes
 And each blossom like the rose.
-
 ===Chinese===
 我们有幸听过并见过伦敦市几位聪慧的孩童。以下诗句纪念他们。
 
@@ -3436,7 +2592,6 @@ From London, danced the Highland fling;
 The whole mass did their praises sing;
 And at the concert did applaud
 The little charmers Blanch and Maud.
-
 ===Chinese===
 1884年5月喀里多尼亚运动会诗歌。
 
@@ -3465,7 +2620,6 @@ In future years it will be famed
 The day whereon the park was named,
 With its boundry great extended
 And nature's charms sweetly blended.
-
 ===Chinese===
 1881年女王诞辰日维多利亚公园（Victoria Park）命名仪式上的诗歌。仪式由镇长托马斯·布朗（Thomas Brown）先生主持。
 
@@ -3499,7 +2653,6 @@ Young men and maids, and fine old dames
 Will gather on the banks of Thames,
 And though we have a tug-of-war
 'Twill leave no wound or deadly scar.
-
 ===Chinese===
 山丘与谷地、森林与溪流，
 闪耀的尖塔与繁忙的城镇，
@@ -3521,7 +2674,7 @@ And though we have a tug-of-war
 虽然我们有拔河比赛，
 却不会留下伤口或致命的伤疤。
 
-## The Great Fire of Ingersoll / 英杰赛尔大火
+## The Great Fire of Ingersoll / 英格索尔大火
 
 ===Original===
 May, 1872.
@@ -3537,7 +2690,6 @@ An ancient barn near hotel stood,
 The joining buildings all were wood;
 This barn a relic of the past,
 There farmers' horses were made fast.
-
 ===Chinese===
 1872年5月。
 
@@ -3563,12 +2715,11 @@ For water far town need not seek,
 As there is river and the creek
 Just find the means it to apply
 And then all fires must quickly die.
-
 ===Chinese===
 我们曾经美丽的小镇如今陷入悲痛，
 我们也经历了我们的芝加哥之劫；
 但一座更宏伟的城镇将很快崛起，
-因为英杰赛尔充满了进取精神。
+因为英格索尔充满了进取精神。
 
 小镇不必远距离取水，
 因为有河流和小溪，
@@ -3589,7 +2740,6 @@ And always willing for to ralley
 At the trumpet sound of Walley,
 To the fire they rush at once,
 Led on by gallant Captain Vance.
-
 ===Chinese===
 手工泵时代消防员晚会上朗诵。
 
@@ -3608,14 +2758,13 @@ The firemen, now, their only strife,
 It seems to be a race for life,
 Which engine first shall reach the fire
 And cause the wild flames to expire.
-
 ===Chinese===
 消防员们如今唯一的竞争，
 似乎是一场生命赛跑，
 看哪台泵车先到达火场，
 扑灭狂暴的火焰。
 
-## St. Thomas / 圣托马斯
+## St. Thomas / 圣托马斯
 
 ===Original===
 At time of Odd Fellows Grand Lodge meeting, 1884.
@@ -3634,7 +2783,6 @@ No more need to stay at home as
 There's lots of railroads to St. Thomas,
 You pluckily did boldly venture,
 Now you are great railroad centre.
-
 ===Chinese===
 1884年独立共济会大会期间。
 
@@ -3663,7 +2811,6 @@ When young man wants a wedded mate
 He seeks Alma girl graduate,
 And he loves her Alma mater
 For the sake of her charming daughter.
-
 ===Chinese===
 你的城市如今满怀希望，
 来自它伟大的铁路工厂，
@@ -3691,11 +2838,10 @@ But great as King upon a throne
 Is the good, kind, true St. John,
 Cathedrals did craftsmen raise,
 Fills all our minds now with amaze.
-
 ===Chinese===
 1884年。
 
-与共济会相关的重要名字是所罗门王（Solomon）、希兰王（Hiram）和圣约翰（Saint John），母会是英杰赛尔的希兰王会，圣约翰会是其分支。1884年的两位会长都是法律界人士。
+与共济会相关的重要名字是所罗门王（Solomon）、希兰王（Hiram）和圣约翰（Saint John），母会是英格索尔的希兰王会，圣约翰会是其分支。1884年的两位会长都是法律界人士。
 
 希兰王与圣约翰的会众，
 他们在石头上进行象征性的劳作，
@@ -3717,7 +2863,6 @@ And this injunction never spare,
 To have the work both plumb and square,
 And it must have no crack nor flaw,
 So masters will lay down the law.
-
 ===Chinese===
 现代的凿子没有力量，
 刻出这样的叶片、花蕾和花朵，
@@ -3739,7 +2884,6 @@ The greatest honor has been won
 By that great builder Solomon,
 And craftsmen o'er the world do sing
 The praises of that mighty King.
-
 ===Chinese===
 在我们所有工作中这是首要的，
 给予贫困者救济，
@@ -3762,9 +2906,8 @@ They ne'er imagined it could flow
 In this cold land of ice and snow,
 Where everything did solid freeze,
 They ne'er hoped or looked for cheese.
-
 ===Chinese===
-由于加拿大的奶酪制作最初始于本郡，且它已成为几个郡的主要产业之一，这并非无关紧要的主题。卡斯韦尔（Casswell）先生今天早上刚从埃尔金山（Mount Elgin）的米勒（Millar）先生那里收到三万二千块奶酪的秤板；每块奶酪将重约65磅或更多；总共约三百万磅。——1884年6月14日。
+由于加拿大的奶酪制作最初始于本郡，且它已成为几个郡的主要产业之一，这并非无关紧要的主题。卡斯韦尔（Casswell）先生今天早上刚从埃尔金山（Mount Elgin）的米勒（Millar）先生那里收到三万二千块奶酪的防粘薄木板（scale boards）；每块奶酪将重约65磅或更多；总共约三百万磅。——1884年6月14日。
 
 古代的诗人从未梦想过，
 加拿大是乳脂之国，
@@ -3787,7 +2930,6 @@ The land enriched by goodly cows
 Yields plenty now to fill their mows,
 Both wheat and barley, oats and peas,
 But still their greatest boast is cheese.
-
 ===Chinese===
 几年前我们的牛津农场，
 几乎失去了所有的魅力，
@@ -3817,7 +2959,6 @@ And in the winter keep them warm,
 Protect them safe all time from harm,
 For cows do dearly love their ease,
 Which doth insure best grade of cheese.
-
 ===Chinese===
 奶牛，你必须待她如女王，
 草干时给她割新鲜的青草；
@@ -3847,7 +2988,6 @@ Had it been hung in air at noon
 Folks would have thought it was the moon,
 It sailed with triumph o'er the seas,
 'Twas hailed with welcome, queen of cheese.
-
 ===Chinese===
 对我们而言这是一个光荣的主题，
 歌唱牛奶、凝乳和乳脂，
@@ -3878,7 +3018,6 @@ And when he has quenched his thirst at the cooling spring,
 With many grateful songs he makes the air to ring;
 For many nights he dreams of this scene of bliss,
 And when he thinks of Heaven it is of such as this.
-
 ===Chinese===
 我们爱从泉中流出的清凉泉水，
 大自然独自在山中酿造；
@@ -3907,7 +3046,6 @@ When you resolve to call her wife,
 And to enjoy the rest of life,
 All furniture you may require
 You can get cheap from McIntyre.
-
 ===Chinese===
 以下邀请词出现在音乐会的节目单上。
 
@@ -3919,19 +3057,24 @@ You can get cheap from McIntyre.
 当你决定娶她为妻，
 与她共度余生，
 所有你需要的家具，
-你都能从麦金泰尔（McIntyre）那里便宜买到。
+你都能从麦金太尔（McIntyre）那里便宜买到。
 
 ## Thomas Campbell / 托马斯·坎贝尔
 
-===Original===
-### Preface
+### Preface / 序言
 
+===Original===
 As musings on Banks of Canadian Thames doth not necessarily consist of meditations in verse, but the monotony of the cogitations may be relieved by a soliloquy in prose, and as Campbell manifested a deep interest in American subjects, we will give the following anecdote related by that genial American Author Washington Irvine, to Sir Walter Scott.
 
 Campbell wrote thus of America in the beginning of the century, and by comparing the facts as he describes them it shows the wonderous strides which the United States, especially, have taken on the Banks of Lake Erie, as Lake Ontario seems to be favorite location for Canadian cities.
+===Chinese===
+由于对加拿大泰晤士河畔的沉思不一定以诗歌形式呈现，散文的独白可以缓解沉思的单调，而坎贝尔（Campbell）对美洲主题表现出浓厚的兴趣，因此我们将讲述和蔼的美国作家华盛顿·欧文（Washington Irving）向沃尔特·司各特爵士（Sir Walter Scott）讲述的以下轶事。
 
-### Thomas Campbell
+坎贝尔在世纪之初如此描写美洲，通过比较他所描述的事实，可以看出美国，特别是伊利湖沿岸取得的惊人进步，而安大略湖似乎更受加拿大城市青睐。
 
+### Thomas Campbell / 托马斯·坎贝尔
+
+===Original===
 Their industry is not in vain,
 For they have bounteous crops of grain,
 And you behold on every field
@@ -3941,16 +3084,7 @@ Is the snug home upon the farm.
 
 And stone walls now keep cattle warm,
 The cold blast now doth them no harm.
-
 ===Chinese===
-### 序言
-
-由于对加拿大泰晤士河畔的沉思不一定以诗歌形式呈现，散文的独白可以缓解沉思的单调，而坎贝尔（Campbell）对美洲主题表现出浓厚的兴趣，因此我们将讲述和蔼的美国作家华盛顿·欧文（Washington Irving）向沃尔特·司各特爵士（Sir Walter Scott）讲述的以下轶事。
-
-坎贝尔在世纪之初如此描写美洲，通过比较他所描述的事实，可以看出美国，特别是伊利湖沿岸取得的惊人进步，而安大略湖似乎更受加拿大城市青睐。
-
-### 托马斯·坎贝尔
-
 他们的勤劳不会白费，
 因为他们拥有丰盛的谷物收成，
 你看到每块田地上，
@@ -3974,7 +3108,6 @@ Or, when the bird doth graceful fly,
 Seeming to float upon the sky,
 For poetry is the pure cream,
 And essence of the common theme.
-
 ===Chinese===
 诗歌赐予我们，
 如繁星装点天空，
@@ -4000,7 +3133,6 @@ And humming of busy bees,
 A soothing of the jars and strife,
 For poets feel 'tis a duty
 To sing of both worth and beauty.
-
 ===Chinese===
 诗意的思想充满心灵，
 在广阔的平原上远眺山丘，
@@ -4015,7 +3147,7 @@ To sing of both worth and beauty.
 因为诗人觉得这是一种责任，
 歌唱价值与美。
 
-## Lines on Col. Wonham / 旺纳姆上校吟
+## Lines on Col. Wonham / 咏沃纳姆上校
 
 ===Original===
 Formerly of Ingersoll, now of the North West.
@@ -4029,9 +3161,8 @@ They first marched to Woodstock,
 To prepare for war's shock,
 And soon camped at Windsor,
 Facing American shore.
-
 ===Chinese===
-原为英杰赛尔人，现居西北地区。
+原为英格索尔人，现居西北地区。
 
 当旺纳姆（Wonham）接到命令，
 向边境进发，
@@ -4059,11 +3190,10 @@ Friends, with pleasure we do meet you,
 And with hearty welcome greet you;
 With many we have met before,
 So pleasantly in days of yore.
-
 ===Chinese===
 在独立共济会音乐会上朗诵。
 
-有些人对我们的奥秘形成了奇怪的观念。他们相信，在我们黑暗洞穴深处神秘的环境中，我们锁链锁着"戈耳工、九头蛇和可怕的喀迈拉"，在我们的迷宫和曲折通道中，
+有些人对我们的奥秘形成了奇怪的观念。他们相信，在我们黑暗洞穴深处神秘的环境中，我们锁链锁着“戈耳工、九头蛇和可怕的喀迈拉”，在我们的迷宫和曲折通道中，
 
 我们骑着一头可怕的山羊，
 它有长长的角和蓬乱的皮毛，
@@ -4089,7 +3219,6 @@ In friendly deeds they lead the van,
 Both Oxford and Samaritan,
 To relieve brothers in distress,
 And bounteously the widows bless.
-
 ===Chinese===
 但我们发现了一些新面孔，
 希望他们能宽容地评判我们；
@@ -4122,21 +3251,21 @@ But, in another moment more
 Part was wrecked upon the shore
 Of a Nova Scotian bay;
 The other half was borne away.
-
 ===Chinese===
-"真相是奇特的，比虚构更奇特。"
+“真相是奇特的，比虚构更奇特。”
 
-以下冒险经历发生在一位英杰赛尔人的身上。
+以下冒险经历发生在一位英格索尔人的身上。
 
 一个人乘筏顺流而下，
 他将永远铭记这段时光，
-他大喊："撑篙，把筏靠岸，
-否则我们将触礁搁浅。"
+他大喊：“撑篙，把筏靠岸，
+否则我们将触礁搁浅。”
 但船长给了他一个回答，
 说他不惧怕任何危险；
 但转瞬之间，
-一部分已在新斯科舍湾的岸边撞毁，
-另一半则被冲走。
+半截木筏在岸边撞毁，
+那是新斯科舍的一处海湾；
+另一半则被冲向远方。
 
 ===Original===
 Enough to make a person shiver,
@@ -4147,7 +3276,6 @@ Right out on the open sea,
 Where the storm did blow so free.
 No shelter from the wind or wave,
 He thought the gulf would be his grave.
-
 ===Chinese===
 足以让人不寒而栗，
 那人被冲出了河道，
@@ -4169,16 +3297,15 @@ Some poor man, and I fear he's dead,
 Drifting to my humble shed."
 The body acted like a sail,
 And wafted raft before the gale;
-
 ===Chinese===
 他没有食物维持生命，
 他躺下等待命运。
 后来发生了什么他已不知，
 但在爱德华王子岛的岸边，
 一位老人用他的望远镜眺望，
-"我看到了什么？"他喊道，"唉！
+“我看到了什么？”他喊道，“唉！
 一个可怜的人，我恐怕他已经死了，
-漂向我简陋的小屋。"
+漂向我简陋的小屋。”
 那身体如同船帆，
 在大风中推着竹筏前行。
 
@@ -4197,7 +3324,6 @@ To think he was again restored
 Unto his friends, whom he adored;
 But worse misfortunes him befell,
 Yet he bears up 'neath troubles well.
-
 ===Chinese===
 他叫人去备一条船，
 船员们很快让它下水，
@@ -4223,16 +3349,15 @@ The following response to "Canada, Our Home," was given at a banquet of the Cale
 
 Full oft we did enraptured hark
 To heavenly song of the skylark.
-
 ===Chinese===
 1883年。
 
-以下是对"加拿大，我们的家园"的回应，在英杰赛尔喀里多尼亚协会的宴会上朗诵：
+以下是对“加拿大，我们的家园”的回应，在英格索尔喀里多尼亚协会的宴会上朗诵：
 
 我们常常欣喜地倾听，
 云雀天堂般的歌声。
 
-## Mrs. Moody / 穆迪夫人
+## Mrs. Moody / 穆迪夫人
 
 ===Original===
 As we have given glances at various Canadian authors in this work, perhaps there is none more worthy than Mrs. Moody, whose vigorous pen was ever active in favor of Canada. She is a sister of the celebrated Agnes Strickland, author of "The Queens of England." Mrs. Moody is enjoying reasonably fair health in Toronto. She was born in the beginning of the century.
@@ -4246,7 +3371,6 @@ For there alone she did dwell
 At time McKenzie did rebel,
 Outbreak her husband strove to quell,
 Her own grand struggles she doth tell.
-
 ===Chinese===
 由于我们在本作品中提及了多位加拿大作家，也许没有人比穆迪夫人（Mrs. Moody）更值得称道，她充满活力的笔始终为加拿大的利益而活跃。她是著名的安妮·斯特里克兰德（Agnes Strickland）——《英格兰女王》（The Queens of England）作者的妹妹。穆迪夫人在多伦多享受着相当不错的健康。她出生于本世纪初。
 
@@ -4270,7 +3394,6 @@ Her other sister Mrs. Traill
 Though eighty-seven she doth not fail,
 She now is writing of wild flowers
 Grown in Canada's woody bowers.
-
 ===Chinese===
 她为丛林生活增添了荣耀，
 在传说中声名显赫的先驱者，
@@ -4295,7 +3418,6 @@ Pray, tell me why my dearest wingle,
 With the fair you do not mingle,
 Better with love 'neath cot of shingle,
 Than all your yellow gold to jingle.
-
 ===Chinese===
 致乔纳森·温格尔（Jonathan Wingle）先生。
 
@@ -4317,7 +3439,6 @@ And fill their little hearts with joy,
 For their amusements never cloy,
 Business cares do men annoy,
 Child's happiness knows no alloy.
-
 ===Chinese===
 你会享受婚姻生活，
 很快有一儿一女，
@@ -4342,7 +3463,6 @@ Campbell he sang a dismal tale
 Of horrors of Wyoming's vale,
 The tale one's mind doth ever haunt,
 The cruelties of monster Brant.
-
 ===Chinese===
 在这些南安大略城镇的速写中，我们并不自负地以为，因为我们为它们写了一些诗句就认为这些韵文是诗歌。如果我们偶尔提供了一丝诗意的光芒，如阳光下闪烁的露珠，那就是我们所敢期望的一切。
 
@@ -4371,7 +3491,6 @@ We sing of two great Indian names,
 Tecumseh on the banks of Thames,
 And the Grand River it doth vaunt
 O'er the historic name of Brant.
-
 ===Chinese===
 但酋长的儿子去了英格兰，
 坎贝尔向他表达了哀悼，
@@ -4393,7 +3512,6 @@ The city's pride it doth find vent
 In building him a monument,
 And Indians will proudly stalk
 Past memorial of great Mohawk.
-
 ===Chinese===
 这座城市的骄傲找到了表达，
 为他建造一座纪念碑，
@@ -4412,7 +3530,6 @@ Instead of hay and oats, we thrust
 In his mouth chips and saw dust;
 Which heats the blood in his veins,
 Then how he saws and bores and plains.
-
 ===Chinese===
 我们现在歌唱一个新主题，
 它是蒸汽的巨大威力；
@@ -4434,7 +3551,6 @@ Work for him is only sport,
 He feels so good he oft does snort,
 As he trotts along his course,
 Our little frolicksome steam horse.
-
 ===Chinese===
 它从不患马蝇蛆病，
 但总是欢快地小跑，
@@ -4460,7 +3576,6 @@ Poetic thoughts it doth awake
 To view Ontario's broad lake,
 And husbandmen have their reward in
 Fruits of this Provincial garden.
-
 ===Chinese===
 伟大的爱尔兰悲剧演员麦克里迪（McCready）说，从索罗德（Thorold）看到的景色是美洲最美的。
 
@@ -4489,7 +3604,6 @@ And you can see on a clear day
 All along Toronto Bay,
 And you clearly see the haze
 Where Niagara doth amaze.
-
 ===Chinese===
 从山丘上你看到下方，
 生长着精选水果的果园，
@@ -4516,7 +3630,6 @@ You see Niagara's ancient town
 Though it has lost us old renown,
 And you have a splendid view
 Of boats on old canal and new.
-
 ===Chinese===
 眺望格里姆斯比（Grimsby）的花园出产，
 或欣赏宾姆斯维尔（Beamsville）丰饶的田野，
@@ -4541,18 +3654,17 @@ Of its lakes and rivers and its mountains grand,
 Of its fertile plains and great prairie land,
 A fit theme for song this empire gigantic,
 Whose arms stretch from Pacific to Atlantic."
-
 ===Chinese===
-家畜将安静地吃草，就在如今野牛漫游的地方；如今覆盖着印第安棚屋、白人从未踏足的地方，将矗立着繁忙贸易的城市，数百万人将从东部涌来，占据这片伟大的西北地区。那时温尼伯（W Winnipeg）或许将成为自治领的首都。在预言的那一天，当这确实成为"大不列颠"，安大略的城镇将成为这片广袤草原的工坊。
+家畜将安静地吃草，就在如今野牛漫游的地方；如今覆盖着印第安棚屋、白人从未踏足的地方，将矗立着繁忙贸易的城市，数百万人将从东部涌来，占据这片伟大的西北地区。那时温尼伯（Winnipeg）或许将成为自治领的首都。在预言的那一天，当这确实成为“大不列颠”，安大略的城镇将成为这片广袤草原的工坊。
 
-"那时诗人将崛起，他们的诗篇将高飞，
+“那时诗人将崛起，他们的诗篇将高飞，
 配得上彭斯或穆尔的缪斯，
 一位莎士比亚和一位弥尔顿，伟大而智慧，
 将歌唱我们北方天空的壮丽，
 歌唱它的湖泊、河流和巍峨的山脉，
 歌唱它肥沃的平原和广袤的草原，
 这庞大的帝国是歌唱的绝佳主题，
-它的臂膀从太平洋延伸到大西洋。"
+它的臂膀从太平洋延伸到大西洋。”
 
 ## Crimean War / 克里米亚战争
 
@@ -4567,7 +3679,6 @@ Or like some huge ungainly crocodile
 Upon the marshy banks of sluggish Nile,
 Who could move gaily on the deep
 But on dry land could scarcely creep,
-
 ===Chinese===
 当英国宣布参战时，匈牙利爱国者科苏特（Kossuth）在英格兰的演讲中宣称，英国狮是海狗，但在陆地上无能为力。
 
@@ -4587,7 +3698,6 @@ Which begged so hard for mercy his life he did it spare,
 And closely now it is confined within its native laire,
 For its strong fortress of Sebastpol
 Was forced to submit to Great Britain's rule.
-
 ===Chinese===
 但他如灵缇追兔般冲上阿尔马（Alma）高地，
 瞬间扼住了俄国熊的喉咙，
@@ -4608,7 +3718,6 @@ The children all they have good cause
 To feel grateful to old Santa Claus,
 And to each teacher, and each friend,
 Who did these handsome presents send.
-
 ===Chinese===
 今晚孩子们欢聚一堂，
 观看圣诞树上的礼物，
@@ -4627,7 +3736,6 @@ You've well conducted public school
 Where master doth judicious rule;
 The union it doth give its strength,
 Gives section breadth, as well as length.
-
 ===Chinese===
 对我们来说这是一场愉快的款待，
 在这里与这么多朋友相聚，
@@ -4646,7 +3754,6 @@ This village keeps up with the age,
 For it hath a good daily stage
 And in its efforts never fails
 To carry passengers and mails.
-
 ===Chinese===
 尼苏里（Nissouri）应该在这里建一座大厅，
 用于秋季展览；
@@ -4658,7 +3765,7 @@ To carry passengers and mails.
 在运送旅客和邮件方面，
 从不懈怠。
 
-## Dr. Springer / 斯普林格医生
+## Dr. Springer / 斯普林格医生
 
 ===Original===
 Lines on presenting Dr. Springer with a diamond ring, when he was bidding farewell to Ingersoll, and was about journeying to California.
@@ -4682,9 +3789,8 @@ Though we regret to say farewell,
 May blessings rest where 'ere you dwell,
 And on the partner of your joy
 Happiness without alloy.
-
 ===Chinese===
-在斯普林格（Springer）医生告别英杰赛尔、即将前往加利福尼亚之际，向他赠送钻戒的诗句。
+在斯普林格（Springer）医生告别英格索尔、即将前往加利福尼亚之际，向他赠送钻戒的诗句。
 
 虽然我们知道我们不是歌手，
 但我们仍将吟唱送别斯普林格，
@@ -4699,60 +3805,17 @@ Happiness without alloy.
 关于美好的老撒玛利亚会，
 友谊让我们合而为一；
 从名册上划去你的名字何其艰难，
-你在英杰赛尔与我们相伴如此之久。
+你在英格索尔与我们相伴如此之久。
 
 虽然我们遗憾地道别，
 愿祝福降临你所住的每一处，
 也降临你的伴侣——
 愿你们幸福无缺。
 
-===Original===
-Of good old Lodge, Samaritan,
-
-Where friendship makes us all as one;
-
-’Tis hard to strike your name from roll
-
-With us so long in Ingersoll.
-
-Though we regret to say farewell,
-
-May blessings rest where ’ere you dwell,
-
-And on the partner of your joy
-
-Happiness without alloy.
-
-===Chinese===
-古朴仁爱的会所，
-
-友谊使我们亲如一家；
-
-难以将你从名册上抹去，
-
-你与我们同在英格索尔如此久长。
-
-尽管我们不舍地道别，
-
-愿祝福降临你所居之地，
-
-也降临你欢乐伴侣的身旁，
-
-幸福美满毫无缺憾。
-
-===Original===
-And when you gaze on this ring
-
-May it pleasant memories bring.
-
-===Chinese===
-当你凝视这枚戒指，
-
-愿它唤起美好回忆。
+## Lines on A. B. / 致A·B诗
 
 ===Original===
 Who was expected to attend a Banquet given by the Odd fellows in London nearly thirty years ago. Several of the London Brethern were asking for Brother Abel.
-
 ===Chinese===
 此人本应出席近三十年前独立共济会（Odd Fellows）在伦敦举办的一次宴会。好几位伦敦会友都在寻找亚伯兄弟。
 
@@ -4768,7 +3831,6 @@ He fiercely asked of me "where is your Brother Abel?"
 To which I did reply "I'm not my brother's keeper,
 
 But at home you'll find him, in his bed asleep, sir."
-
 ===Chinese===
 当我们来到伦敦赴宴之时，
 
@@ -4776,11 +3838,13 @@ But at home you'll find him, in his bed asleep, sir."
 
 他如雷鸣般的声音响起，我坐在桌旁，
 
-他厉声质问我"你的兄弟亚伯（Abel）在何处？"
+他厉声质问我“你的兄弟亚伯（Abel）在何处？”
 
-我答道"我非我兄弟的看守人，
+我答道“我非我兄弟的看守人，
 
-不过先生，你可以在他家中找到他，他正在床上酣睡。"
+不过先生，你可以在他家中找到他，他正在床上酣睡。”
+
+## Burns and Scott in Edinburgh / 彭斯与司各特在爱丁堡
 
 ===Original===
 When Burns did make triumphant entry
@@ -4802,7 +3866,6 @@ And how o'er it the blood did flow,
 For it had then been swept by war
 
 Where armies met in deadly jar.
-
 ===Chinese===
 当彭斯（Burns）凯旋般地进入
 
@@ -4840,7 +3903,6 @@ Youth ever more that look did prize,
 The happiest moment in his lot
 
 Ever revered by Walter Scott.
-
 ===Chinese===
 但在哲人之间有个少年，
 
@@ -4862,15 +3924,15 @@ Ever revered by Walter Scott.
 Thus Scotlands greatest poets met,
 
 And they did part with sad regret.
-
 ===Chinese===
 就这样，苏格兰最伟大的两位诗人相遇了，
 
 他们分别时满怀不舍的遗憾。
 
+## Galt and Dunlop / 高尔特与邓洛普
+
 ===Original===
 John Galt was the manager of the Canada Company's lands, and he was a Scottish Novelist. Dunlop was at one time an eminent British Journalist, but he finally settled near Goderich. The town of Galt is named after John Galt.
-
 ===Chinese===
 约翰·高尔特（John Galt）是加拿大公司地产的经理，同时他也是一位苏格兰小说家。邓洛普（Dunlop）曾是一位杰出的英国记者，但最终定居在戈德里奇附近。高尔特镇即以约翰·高尔特命名。
 
@@ -4890,7 +3952,6 @@ And they projected on this same plan
 The towns of Stratford and Goderich,
 
 The last it stands near broad Huron's beach,
-
 ===Chinese===
 约翰·高尔特和邓洛普博士才智过人，
 
@@ -4916,7 +3977,6 @@ Conspicuous on a bluff so grand,
 Of glorious view you may partake,
 
 Gazing on Huron's mighty lake.
-
 ===Chinese===
 耸立在雄伟的峭壁之上，
 
@@ -4925,6 +3985,8 @@ Gazing on Huron's mighty lake.
 你可以尽享壮丽的景色，
 
 眺望休伦湖浩渺的湖面。
+
+## Agricultural Implements and Machinery / 农具与农机
 
 ===Original===
 Poor laborers they did sad bewail,
@@ -4942,7 +4004,6 @@ When the scythe took place of sickle,
 Labor still it did sink lower,
 
 By introduction of mower.
-
 ===Chinese===
 可怜的劳工们悲伤地叹息，
 
@@ -4976,7 +4037,6 @@ Both the barley and the hay,
 And the farmers do get richer
 
 With the loader and the pitcher.
-
 ===Chinese===
 工作变得更为廉价，
 
@@ -5010,7 +4070,6 @@ Cut men down in the fierce war riot,
 Round farmers' chariot fall the slain,
 
 But 'tis the sheaves of golden grain.
-
 ===Chinese===
 如今极少有人手工播种，
 
@@ -5024,9 +4083,11 @@ But 'tis the sheaves of golden grain.
 
 在激烈的战争中砍杀敌人，
 
-围绕农民的"战车"倒下的不是敌军，
+围绕农民的“战车”倒下的不是敌军，
 
 而是成捆的金色谷物。
+
+## Snake and Potato Bug / 蛇与马铃薯甲虫
 
 ===Original===
 A True Tale
@@ -5034,19 +4095,17 @@ A True Tale
 "Can such things be and overcome us like a summer cloud, without our special wonder."
 
 > Shakespeare
-
 ===Chinese===
 真实的故事
 
-"这样的事情竟能发生，并如夏日浮云般笼罩我们，而我们竟不觉得惊奇。"
+“这样的事情竟能发生，并如夏日浮云般笼罩我们，而我们竟不觉得惊奇。”
 
 ——莎士比亚
 
 ===Original===
 In a grocery store in Ingersoll our attention was called to a copper-headed snake wriggling in a glass jar. We noticed a peculiarity about its head, but soon found out it was a potato bug, which was afraid of being drowned; and the only above water being the snake's head and neck, it was fondly clinging thereto. There being "no jutty-frieze buttress or coigne of vantage, where it could make its pendant bed, elsewhere."
-
 ===Chinese===
-在英格索尔（Ingersoll）一家杂货店里，我们的注意力被一条在玻璃罐中扭动的铜头蛇吸引。我们注意到它头部有个异样之处，但很快发现那是一只马铃薯甲虫，它害怕被淹死；而露出水面的只有蛇的头和脖子，它便紧紧地攀附其上，因为"没有飞檐壁柱，也没有可以悬挂的角落。"
+在英格索尔（Ingersoll）一家杂货店里，我们的注意力被一条在玻璃罐中扭动的铜头蛇吸引。我们注意到它头部有个异样之处，但很快发现那是一只马铃薯甲虫，它害怕被淹死；而露出水面的只有蛇的头和脖子，它便紧紧地攀附其上，因为“没有飞檐壁柱，也没有可以悬挂的角落。”
 
 ===Original===
 Some poets they abroad do roam,
@@ -5064,7 +4123,6 @@ And on its head there was live hopper,
 For we saw that funny sight
 
 In a store, it was last night.
-
 ===Chinese===
 有些诗人四处游荡远行，
 
@@ -5090,7 +4148,6 @@ And a bug so wide awake;
 He was afraid that he would drown
 
 So he clomb up on the snake's crown.
-
 ===Chinese===
 水中有一条蛇，
 
@@ -5116,7 +4173,6 @@ It doth its preserver hug,
 For the bug when on the water
 
 It is only but a squatter.
-
 ===Chinese===
 这条蛇将近一尺来长，
 
@@ -5142,7 +4198,6 @@ On the top of the snake's head,
 And on the waters it doth float
 
 Safe and happy on this boat.
-
 ===Chinese===
 它已在蛇的头顶上
 
@@ -5152,9 +4207,10 @@ Safe and happy on this boat.
 
 在这艘小船上安全而快活。
 
+## A Rabbit Story / 兔子轶事
+
 ===Original===
 At a social society gathering, a quarter of a century ago, a member from a distance was called on by the gentlemen present to tell his Rabbit story. We got up in a few minutes afterward and gave it in verse as follows:﻿—
-
 ===Chinese===
 大约二十五年前，在一次社交聚会上，一位远道而来的会员被在场的绅士们邀请讲述他的兔子故事。几分钟后我们站起来，以诗歌的形式将其吟诵如下：
 
@@ -5190,7 +4246,6 @@ He long time did survive,
 'Till owner, wanting fat pot,
 
 He this great beast then shot.
-
 ===Chinese===
 我们的朋友罗姆利先生（Mr. Romley），
 
@@ -5236,9 +4291,8 @@ But his wrath did as‑uage
 When he got a quarter
 
 Of the last martyr.
-
 ===Chinese===
-当警犬听见枪声，
+当警察听见枪声，
 
 他飞奔而来，
 
@@ -5250,21 +4304,23 @@ Of the last martyr.
 
 最后一位殉难者的肉。
 
+## Let Her Go / 放她去吧
+
 ===Original===
 Will you please to let me go, Ma,
 
 To McIntyre's, to buy a Sofa.
-
 ===Chinese===
 妈妈，请你让我去吧，
 
-去麦金泰尔（McIntyre）家，买一张沙发。
+去麦金太尔（McIntyre）家，买一张沙发。
+
+## An Autograph / 题签
 
 ===Original===
 Lines written at the request of a young lady and inserted in a mental Album. We looked over the book, it was in form of questions and answers. One of the questions was "who is your favorite poet?" We were quite amused to find a number of different persons had written in answer, "McIntyre." We believe that the most of them were joking, but we hope to inspire them with a loftier idea of our poetic power in the future.
-
 ===Chinese===
-应一位年轻女士之请而写的诗行，被收录于一本心灵纪念册中。我们翻阅了那本书，它以问答形式编排。其中一个问题是你最喜欢的诗人是谁？我们颇为有趣地发现许多不同的人写道："麦金泰尔。"我们相信他们大多是在开玩笑，但我们希望将来能以更高远的诗歌境界来激励他们。
+应一位年轻女士之请而写的诗行，被收录于一本心灵纪念册中。我们翻阅了那本书，它以问答形式编排。其中一个问题是你最喜欢的诗人是谁？我们颇为有趣地发现许多不同的人写道：“麦金太尔。”我们相信他们大多是在开玩笑，但我们希望将来能以更高远的诗歌境界来激励他们。
 
 ===Original===
 In this Album you may trace﻿—
@@ -5282,7 +4338,6 @@ Some do lecture, some do pun;
 Here the maiden and the youth,
 
 Each proclaim some precious truth.
-
 ===Chinese===
 在这本纪念册中，你或许能寻觅到——
 
@@ -5316,7 +4371,6 @@ Be aroused 'gainst McIntyre,
 Who doth reside in Ingersoll﻿—
 
 Perhaps you'll think that he is droll.
-
 ===Chinese===
 还有一些精彩的篇章——
 
@@ -5328,15 +4382,16 @@ Perhaps you'll think that he is droll.
 
 但我们必须搁笔了，以免
 
-您对麦金泰尔（McIntyre）心生不满，
+您对麦金太尔（McIntyre）心生不满，
 
 他居住在英格索尔（Ingersoll）——
 
 或许您会觉得他颇为滑稽。
 
+## Lines on a Typewriter / 咏打字机
+
 ===Original===
 Having received a letter from a gentleman done with a typewriter, and glorying in its superiority to the pen, we replied as follows:﻿—
-
 ===Chinese===
 收到一位绅士用打字机写来的信，他因打字机比手写笔更优越而自豪，我们回复如下：
 
@@ -5356,7 +4411,6 @@ But never never do abuse
 The ancient and glorious quill
 
 From the wing of a fine old goose.12
-
 ===Chinese===
 你以打字机为荣，
 
@@ -5374,9 +4428,10 @@ From the wing of a fine old goose.12
 
 来自一只上好的老鹅翅膀。[注12]
 
+## Impromptu / 即兴诗
+
 ===Original===
 On a young girl showing me a scar on her cheek where a stick of wood struck her.
-
 ===Chinese===
 一位年轻女孩向我展示她脸颊上的伤疤，那是被一根木棍打的。
 
@@ -5388,17 +4443,19 @@ Always to have plenty of wood;
 But, striking fair maid, that is rude,
 
 And puts me in an angry mood.
-
 ===Chinese===
-在适当的地方，木材充足固然好；
+在恰当的地方它本是好物，
+
+常备充足的木柴固然不错；
 
 但打在漂亮姑娘身上，那就无礼了，
 
 让我不禁怒火中烧。
 
+## Little Lake / 小湖
+
 ===Original===
 Sonnet on an incident which occurred on a small Lake in Northern Ontario.
-
 ===Chinese===
 十四行诗，记述安大略北部一个小湖上发生的一段往事。
 
@@ -5416,7 +4473,6 @@ I wished to cross to other shore,
 And deftly she did ply the oar,
 
 And o'er the Lake me swiftly bore.
-
 ===Chinese===
 它唤起愉悦的回忆，
 
@@ -5444,7 +4500,6 @@ And I felt like shipwrecked on the strand;
 Until fair vision hove in sight
 
 Graceful as a fairy sprite.
-
 ===Chinese===
 在遇见这位迷人的姑娘之前，
 
@@ -5462,15 +4517,15 @@ Graceful as a fairy sprite.
 May she be blest, is the desire
 
 Of her true friend James McIntyre.
-
 ===Chinese===
 愿她得到祝福，这便是
 
-她真诚的朋友詹姆斯·麦金泰尔（James McIntyre）的心愿。
+她真诚的朋友詹姆斯·麦金太尔（James McIntyre）的心愿。
+
+## Advice to a Little Girl / 赠小女孩箴言
 
 ===Original===
 The following lines were written at the request of a little girl, who said she would recite them at a Sunday School entertainment. Prof. J. S. Blackie of Edinburgh, in a letter acknowledging the receipt of my book, said he considered this piece worthy of being committed to memory in the public schools. Sir Daniel Wilson of Toronto University also approves of them as containing good sentiments and should be impressed on the minds of the young.
-
 ===Chinese===
 以下诗行应一位小女孩之请而作，她说要在主日学（Sunday School）的联欢会上朗诵。爱丁堡的J.S.布莱基教授（Prof. J. S. Blackie）在来信确认收到我的书时，认为这首诗值得在公立学校背诵。多伦多大学的丹尼尔·威尔逊爵士（Sir Daniel Wilson）也赞同这些诗句蕴含良好的情感，应当铭刻在年轻人的心中。
 
@@ -5484,7 +4539,6 @@ But do what is right, let that be the test,
 Then proudly hold up your head with the best.
 
 For people will talk.
-
 ===Chinese===
 穿着时髦会被人说虚荣，
 
@@ -5506,7 +4560,6 @@ And if you're a child going to school,
 Or full grown up take this for your rule.
 
 For people will talk.
-
 ===Chinese===
 做对的事你永远不会错，
 
@@ -5528,7 +4581,6 @@ For no one will ever think you are rude
 If you are determined for to be good.
 
 For people will talk.
-
 ===Chinese===
 最好的办法是任由他们喧哗，
 
@@ -5550,7 +4602,6 @@ But if they see she is not afraid
 They soon will respect the brave little maid.
 
 For people will talk.
-
 ===Chinese===
 小女孩走在去主日学的路上，
 
@@ -5572,7 +4623,6 @@ Their hose they can knit and make their own dress,
 And pathway of life for others they bless.
 
 For people will talk.
-
 ===Chinese===
 小女孩应该学会编织和缝纫，
 
@@ -5594,7 +4644,6 @@ This line for ourselves out we will chalk
 And we are determined in it to walk.
 
 For people will talk.
-
 ===Chinese===
 她们应当把家收拾得整洁有序，
 
@@ -5606,9 +4655,10 @@ For people will talk.
 
 因为人们总会议论。
 
+## A Crooked Looking Glass / 歪斜的镜子
+
 ===Original===
 Dangerous effects of seeing onesself in a crooked glass.
-
 ===Chinese===
 照哈哈镜的危险效果。
 
@@ -5622,21 +4672,21 @@ Unless you bring me
 That true glass
 
 I bought of McIntyre."
-
 ===Chinese===
-一位少女惊呼，"唉呀！
+一位少女惊呼，“唉呀！
 
 我要被吓死了，
 
 除非你把我买自
 
-麦金泰尔（McIntyre）
+麦金太尔（McIntyre）
 
-的那面真镜子拿来。"
+的那面真镜子拿来。”
+
+## A Providential Escape / 天佑脱险
 
 ===Original===
 Providential escape of Ruby and Neil McLeod, children of Angus McLeod of this town. Little Neil McKay McLeod, a child of three years of age, was carried under a covered raceway, upwards of one hundred yards, the whole distance being either covered o'er with roadway, buildings or ice.
-
 ===Chinese===
 鲁比（Ruby）和尼尔·麦克劳德（Neil McLeod）的天意般的脱险，他们是本镇安格斯·麦克劳德（Angus McLeod）的孩子。年仅三岁的小尼尔·麦凯·麦克劳德（Neil McKay McLeod）被冲入一条有盖的水道，被冲出一百多码远，整段距离上方都被路面、建筑物或冰层覆盖着。
 
@@ -5656,11 +4706,10 @@ These precious pearls of great price,
 The elder Ruby, the daughter,
 
 Was rescued from the ice cold water.
-
 ===Chinese===
 我们讲述一个奇妙的故事，
 
-关于落入水中赛道的孩子们，
+关于落入磨坊引水道的孩子们，
 
 最年幼的小宝贝，
 
@@ -5682,7 +4731,6 @@ Had sure befallen little Neil,
 Consternation all did fill,
 
 And they cried shut down the mill.
-
 ===Chinese===
 但他们都感觉死亡如此可怖，
 
@@ -5700,7 +4748,6 @@ What had the poor child befell,
 The covered race, so long and dark,
 
 Of hopes there scarcely seemed a spark.
-
 ===Chinese===
 但仍然无人能说清
 
@@ -5718,7 +4765,6 @@ Wedged 'mong the timbers and the ice,
 Or was there for him ample room
 
 For to float down the narrow flume.
-
 ===Chinese===
 他是被紧紧夹住了，如同被老虎钳夹住，
 
@@ -5736,7 +4782,6 @@ Or borne along on crest of wave,
 Think of the mother's agony wild,
 
 Gazing through dark tunnel for her child.
-
 ===Chinese===
 他是否在那里沉入了水底，
 
@@ -5754,7 +4799,6 @@ Through crowd there ran a joyous thrill,
 When he was quickly borne along,
 
 The little hero of our song.
-
 ===Chinese===
 但当帕特洛（Partlo）启动磨坊时，
 
@@ -5772,7 +4816,6 @@ And he is black all over face,
 Though he then seemed as if in death,
 
 Yet quickly they restored his breath.
-
 ===Chinese===
 唉！毫无生命的迹象，
 
@@ -5790,7 +4833,6 @@ Her sweet dear child to her restored,
 And her boundless gratitude
 
 Unto the author of all good.
-
 ===Chinese===
 想想那位母亲[注13]多么珍爱
 
@@ -5808,7 +4850,6 @@ Saved only by the hand of God,
 No wonder Father now feels proud
 
 Of little Niel McKay McLeod.
-
 ===Chinese===
 穿越道路下方的黑暗通道被冲刷而出，
 
@@ -5818,9 +4859,10 @@ Of little Niel McKay McLeod.
 
 为他的小尼尔·麦凯·麦克劳德。
 
+## The Cheese Pioneer / 奶酪先驱
+
 ===Original===
 Lines on Rannie, the cheese pioneer, written a quarter century ago.
-
 ===Chinese===
 关于奶酪先驱兰尼（Rannie）的诗，写于二十五年前。
 
@@ -5836,7 +4878,6 @@ Numerous as flock of birds;
 May he long live, our hearts to cheer,
 
 This great and useful Pioneer.
-
 ===Chinese===
 兰尼（Rannie）起步时仅有两头母牛，
 
@@ -5850,6 +4891,8 @@ This great and useful Pioneer.
 
 这位伟大而实用的先驱。
 
+## A Bird’s Nest / 鸟巢
+
 ===Original===
 An old man who had charge of field,
 
@@ -5858,7 +4901,6 @@ With pride he saw two birds did build,
 A broad capacious warm nest,
 
 So full of young with speckled breast,
-
 ===Chinese===
 一位老人看管着田野，
 
@@ -5876,7 +4918,6 @@ They soon ran merry 'mong the grass,
 But of the youth they were so shy,
 
 They made strong efforts for to fly.
-
 ===Chinese===
 当老人经过那里时，
 
@@ -5894,7 +4935,6 @@ To let them blaze away at quail,
 But though they longed for a fat pot,
 
 At them they never got a shot.
-
 ===Chinese===
 年轻人们试图说服老人，
 
@@ -5912,7 +4952,6 @@ For they have flown to broader field,
 Long may they spread their wings and tail,
 
 And may no foe them 'ere assail.
-
 ===Chinese===
 老人不再庇护它们，
 
@@ -5922,6 +4961,8 @@ And may no foe them 'ere assail.
 
 愿没有敌人侵袭它们。
 
+## Lines on Removal / 迁居感怀
+
 ===Original===
 Come, listen, while we sound the lyre,
 
@@ -5930,11 +4971,10 @@ To announce the fact, that McIntyre
 Is back again to his old block,
 
 And he has got a splendid stock.
-
 ===Chinese===
 来吧，听我们弹响诗琴，
 
-宣布一个事实，麦金泰尔（McIntyre）
+宣布一个事实，麦金太尔（McIntyre）
 
 已回到他原来的老店面，
 
@@ -5948,7 +4988,6 @@ To see old friends, and new acquire;
 His Furniture is cheap and good,
 
 In every style and kind of wood.
-
 ===Chinese===
 他还热切地渴望
 
@@ -5966,7 +5005,6 @@ If they buy from him an easy chair.
 When you his Warehouse then do seek,
 
 'Tis where the brick bridge spans the creek.
-
 ===Chinese===
 只要身体健康，无人需要绝望，
 
@@ -5976,9 +5014,10 @@ When you his Warehouse then do seek,
 
 它就在砖桥横跨小溪之处。
 
+## Departed Statesmen / 逝去的政治家
+
 ===Original===
 With a glance at Sir John A. Macdonald and Blake, the two living leaders, 1884.
-
 ===Chinese===
 兼及约翰·A·麦克唐纳爵士（Sir John A. Macdonald）和布莱克（Blake）两位在世领袖，1884年。
 
@@ -5990,7 +5029,6 @@ Thou wert a man with lofty brow;
 D'Arcy McGee, so brilliant and free,
 
 From green isle you came o'er the sea.
-
 ===Chinese===
 约瑟夫·豪（Joseph Howe），无人比你更高贵，
 
@@ -6008,7 +5046,6 @@ So high you stood without a peer;
 John Sandfield14 for long you did build
 
 Power under economy's shield.
-
 ===Chinese===
 乔治·卡蒂埃（George Cartier），永远受法兰西人爱戴，
 
@@ -6026,7 +5063,6 @@ Confederation you did crown;
 You now are all free from the strife
 
 The wrangle and jangle of political life.
-
 ===Chinese===
 乔治·布朗（George Brown），你声名远扬的人，
 
@@ -6044,7 +5080,6 @@ You will there see John A. and Blake,
 But Sir John the greatest power doth wield,
 
 Our Canadian Beaconsfield.15
-
 ===Chinese===
 但如果你将目光投向此世，
 
@@ -6054,11 +5089,14 @@ Our Canadian Beaconsfield.15
 
 我们的加拿大贝肯斯菲尔德。[注15]
 
+## A Concert﻿—Impromptu / 音乐会即兴诗
+
 ===Original===
 The following impromptu was delivered in the Methodist Church Concert, March, 1883. It was expected that several announced in bills world take part, but from various causes they were not present. We were unexpectedly requested to fill one of the vacencies. Doctor Gardiner delivered an address, showing how he had triumphed o'er the great snow drifts during the remarkably severe winter then passing away, that we thought his courage and perseverance was worthy of being commemorated in verse; and the music of the White Brothers though simple, is natural, touching and sweet, and reaches the heart more easily than some of the highly artistic styles now in vogue, on arising, we first gave some recitations from the Poets and concluded with the following Impromptu. It was of course impossible for me to have anticipated any of the above occurrences, as the Doctors speech took the turn it did from the remarks of a previous speaker.
-
 ===Chinese===
 以下即兴诗于1883年3月在卫理公会教堂音乐会（Methodist Church Concert）上发表。原本预期海报上宣布的几位参与者会出席，但由于各种原因他们未能到场。我们意外地被邀请填补其中一个空缺。加德纳博士（Doctor Gardiner）发表了演说，讲述了他如何在那个异常严寒的冬天战胜巨大的雪堆，我们认为他的勇气和毅力值得以诗歌纪念；而怀特兄弟（White Brothers）的音乐虽然朴实，却自然、感人、甜美，比当下流行的一些高度艺术化的风格更容易打动人心。起身后，我们先朗诵了几首诗人的作品，最后以这首即兴诗作结。我当然无法预见到上述所有事件，因为加德纳博士的演讲之所以转向这个话题，是因为前面一位演讲者的话。
+
+### On White Brothers / 题怀特兄弟
 
 ===Original===
 To us it is a pleasing sight,
@@ -6070,7 +5108,6 @@ All listening with so much delight
 Unto those worthy men of might
 
 The charming songsters, Brothers White.
-
 ===Chinese===
 对我们来说，这是令人愉悦的景象，
 
@@ -6081,6 +5118,8 @@ The charming songsters, Brothers White.
 那些威武可敬之人——
 
 迷人的歌者，怀特兄弟。
+
+### On Doctor Gardner / 题加德纳医生
 
 ===Original===
 Gardner told a sad tale of woe,
@@ -6102,7 +5141,6 @@ So happy, driving his good horse,
 And merrily along the way
 
 The bells did ring around his sleigh.
-
 ===Chinese===
 加德纳（Gardner）讲述了一个悲惨的故事，
 
@@ -6124,11 +5162,12 @@ The bells did ring around his sleigh.
 
 雪橇周围的铃铛叮当作响。
 
+## In Memoriam / 悼亡
+
 ===Original===
 Lines on the death of my son, Alexander Murray McIntyre, who died on the anniversary of his mother's death, after being injured in my Furniture Factory. He died, after several days of great suffering, in July 5th, 1876.
-
 ===Chinese===
-悼念我的儿子亚历山大·默里·麦金泰尔（Alexander Murray McIntyre），他在母亲忌日这一天去世，此前在我的家具工厂受伤。经过数日的极度痛苦，他于1876年7月5日离世。
+悼念我的儿子亚历山大·默里·麦金太尔（Alexander Murray McIntyre），他在母亲忌日这一天去世，此前在我的家具工厂受伤。经过数日的极度痛苦，他于1876年7月5日离世。
 
 ===Original===
 His mother from celestial bower,
@@ -6144,7 +5183,6 @@ And saw her gentle, loving boy,
 Once source of fond maternal joy,
 
 In anguish on a couch of pain.
-
 ===Chinese===
 他的母亲从天堂的花园，
 
@@ -6166,7 +5204,6 @@ She knew that earthly hopes were vain,
 And beckoned him to realms above
 
 To share with her the heavenly love.
-
 ===Chinese===
 她知道尘世的希望已经渺茫，
 
@@ -6174,11 +5211,12 @@ To share with her the heavenly love.
 
 与她共享天国的爱。
 
+## Brodie Castle / 布罗迪城堡
+
 ===Original===
 The following sonnet on Brodie Castle Nairnshire, Scotland, was written by my venerable Uncle, Thomas McIntyre, of St. Catherines, and father of John B. McIntyre, Ex-Grand Master of the Independant Order of Odd Fellows, and now, and for many years, an Alderman of the city of St. Catherines. It was written by him as an acrostic on the words Brodie Castle. I have taken the liberty of transfusing it into common verse. The lines prove the old gentlemen to be kind hearted and as having a great affection for his native land. He has been in. St. Catherines for half a century, engaged in the same business I have been employed for about one-third of a century, in Ingersoll.
-
 ===Chinese===
-以下这首关于苏格兰内恩郡（Nairnshire）布罗迪堡（Brodie Castle）的十四行诗，出自我的伯父托马斯·麦金泰尔（Thomas McIntyre），他是圣凯瑟琳斯（St. Catherines）人，也是约翰·B·麦金泰尔（John B. McIntyre）的父亲。约翰曾任独立共济会（Independant Order of Odd Fellows）大导师，如今担任圣凯瑟琳斯市议员已多年。这首诗原是他以"布罗迪堡"（Brodie Castle）各字母开头的藏头诗。我擅自将其改写为普通诗体。这些诗句证明这位老先生心地善良，对故土怀有深厚的感情。他在圣凯瑟琳斯已住了半个世纪，从事着我在英格索尔（Ingersoll）做了大约三分之一世纪的同一行当。
+以下这首关于苏格兰内恩郡（Nairnshire）布罗迪堡（Brodie Castle）的十四行诗，出自我的伯父托马斯·麦金太尔（Thomas McIntyre），他是圣凯瑟琳斯（St. Catherines）人，也是约翰·B·麦金太尔（John B. McIntyre）的父亲。约翰曾任独立共济会（Independant Order of Odd Fellows）大导师，如今担任圣凯瑟琳斯市议员已多年。这首诗原是他以“布罗迪堡”（Brodie Castle）各字母开头的藏头诗。我擅自将其改写为普通诗体。这些诗句证明这位老先生心地善良，对故土怀有深厚的感情。他在圣凯瑟琳斯已住了半个世纪，从事着我在英格索尔（Ingersoll）做了大约三分之一世纪的同一行当。
 
 ===Original===
 Scotland has produced three great shepherds
@@ -6188,7 +5226,6 @@ Talford, the inventor of Suspension Bridges,
 Ferguson, the Astronomer, and Hogg the
 
 Ettrick shepherd, the great song writer.
-
 ===Chinese===
 苏格兰孕育了三位伟大的牧羊人——
 
@@ -6206,7 +5243,6 @@ For there I first played my humble part.
 When only thirteen, I there had employ.
 
 In the position of a shepherd boy;
-
 ===Chinese===
 布罗迪堡（Brodie Castle），永远铭刻在我心间，
 
@@ -6224,7 +5260,6 @@ Famed for its trees, so lofty and great,
 And its magnificent avenue grand,
 
 Which hath been famed over the land.
-
 ===Chinese===
 因为我出生在那座美好的庄园，
 
@@ -6242,7 +5277,6 @@ And in Western world a home I have made,
 Yet, when I look back, my heart it still cheers,
 
 Though it is now more than threescore years.
-
 ===Chinese===
 虽然我离开去学习手艺，
 
@@ -6260,7 +5294,6 @@ Thoughts of the time fill my heart yet with joy,
 Though, that I ne'er shall see Castle more,
 
 Fond memory reverts to the days of yore.
-
 ===Chinese===
 自从我初次以牧羊少年的身份前往那里，
 
@@ -6270,17 +5303,17 @@ Fond memory reverts to the days of yore.
 
 深情的记忆仍会回到往昔的岁月。
 
+## George Menzies’ Poems / 乔治·孟席斯诗集
+
 ===Original===
 1883.
-
 ===Chinese===
 1883年。
 
 ===Original===
 About one-third of a century ago, there flourished in Canada three Scottish Editors, all of whom were Poets, McQueen of the "Huron Signal," Goderich, who wrote a grand song on "Our Broad Lake," McGeorge, of the Streetsville Review, who returned to Scotland nearly a quarter of a century ago; he became a clergymen in connection with the Episcopal Church, of Oban, Argyleshire, and was dean thereof; he enjoyed the friendship of Dr. Norman McLeod, and many of the Scottish celebrities; he died this spring highly honored by all who knew him. George Menzie, Editor of a Woodstock paper, wrote, also, some fine poems. All of the gentlemen named have gone to "the land of the Leal," the following lines were suggested by finding a volume by George Menzie.
-
 ===Chinese===
-大约三分之一世纪之前，加拿大有三位苏格兰编辑活跃一时，他们都是诗人。有戈德里奇（Goderich）《休伦信号报》（Huron Signal）的麦克奎恩（McQueen），他写了一首歌颂"我们辽阔湖泊"的壮丽诗歌；有《斯特里茨维尔评论》（Streetsville Review）的麦克乔治（McGeorge），他近四分之一个世纪前回到了苏格兰，成为一名圣公会牧师，担任奥本（Oban）、阿盖尔郡（Argyleshire）的教长；他与诺曼·麦克劳德博士（Dr. Norman McLeod）以及许多苏格兰名流交好；今年春天他去世了，深受所有认识他的人尊敬。伍德斯托克一家报纸的编辑乔治·门齐斯（George Menzie）也写过一些好诗。上述各位先生都已前往"忠信者之国"（the land of the Leal），以下诗行因发现乔治·门齐斯的一卷诗集而触发。
+大约三分之一世纪之前，加拿大有三位苏格兰编辑活跃一时，他们都是诗人。有戈德里奇（Goderich）《休伦信号报》（Huron Signal）的麦克奎恩（McQueen），他写了一首歌颂“我们辽阔湖泊”的壮丽诗歌；有《斯特里茨维尔评论》（Streetsville Review）的麦克乔治（McGeorge），他近四分之一个世纪前回到了苏格兰，成为一名圣公会牧师，担任奥本（Oban）、阿盖尔郡（Argyleshire）的教长；他与诺曼·麦克劳德博士（Dr. Norman McLeod）以及许多苏格兰名流交好；今年春天他去世了，深受所有认识他的人尊敬。伍德斯托克一家报纸的编辑乔治·门齐斯（George Menzie）也写过一些好诗。上述各位先生都已前往“忠信者之国”（the land of the Leal），以下诗行因发现乔治·门齐斯的一卷诗集而触发。
 
 ===Original===
 One day while passing 'long the road
@@ -6290,7 +5323,6 @@ On a small book we almost trod,
 Its leaves were scattered o'er the ground,
 
 We picked them up and when we found
-
 ===Chinese===
 一天，我们走在路上，
 
@@ -6308,7 +5340,6 @@ Us with a very strong desire
 To read the little volume through,
 
 For most of it to us was new.
-
 ===Chinese===
 作者的名字时，它激起了
 
@@ -6326,7 +5357,6 @@ And Canadian scenes together,
 He did adore Niagara's roar
 
 Where mighty flood o'er fall doth pour.
-
 ===Chinese===
 他歌唱石楠花的国度
 
@@ -6344,7 +5374,6 @@ And he had his full share of grief,
 Which to his life did gloom impart,
 
 But he bore up with his brave heart.
-
 ===Chinese===
 但诗人的人生往往短暂，
 
@@ -6354,19 +5383,19 @@ But he bore up with his brave heart.
 
 但他以坚强的心承受了一切。
 
+## Female Revenge / 女人的复仇
+
 ===Original===
 "Revenge is sweet, especially to women."
 
 > Byron
-
 ===Chinese===
-"复仇是甜蜜的，尤其对女人而言。"
+“复仇是甜蜜的，尤其对女人而言。”
 
 ——拜伦
 
 ===Original===
 Remarkable strong vengeance on the part of a young lady who had always previously been considered of an amiable turn of mind; but, how sadly, alas! for the young man, her whole being, as it were, seemed to be transformed into vengeance dire, against the poor unfortunate youth who had vainly and rashly boasted of a glorious prize he intended to capture from the fair one's sweet lips.
-
 ===Chinese===
 一位年轻女士爆发出了惊人的强烈报复，而她此前一直被认为性情温和；但，多么可悲啊！对那个年轻人而言，她的全部身心仿佛都化为了可怕的复仇之火，针对那个不幸的可怜青年，他曾徒劳而鲁莽地夸口说要从美人甜美的嘴唇上夺取一个辉煌的战利品。
 
@@ -6382,7 +5411,6 @@ But just as sure as you're alive,
 He does intend to have the bliss
 
 Of stealing from your lips a kiss.
-
 ===Chinese===
 我听比尔（Bill）今天说，玛丽（Mary），
 
@@ -6408,7 +5436,6 @@ And anger flashed from her eye,
 The monster's wiles I will defeat,
 
 Peck of strong onions I will eat.
-
 ===Chinese===
 我现在就让他送我，简（Jane），
 
@@ -6421,6 +5448,8 @@ Peck of strong onions I will eat.
 我要挫败那个恶棍的诡计，
 
 我要吃一大捧浓烈的洋葱。
+
+## A Canadian Romance16 / 加拿大罗曼史
 
 ===Original===
 An English youth to Canada came,
@@ -6446,7 +5475,6 @@ Forever in the old country,
 His forefathers had tilled the ground
 
 And never one had saved a pound.
-
 ===Chinese===
 一位英国青年来到加拿大，
 
@@ -6492,7 +5520,6 @@ He hoped some day to own a farm,
 So he hired with Reuben Tripp
 
 The wealthiest man in the township.
-
 ===Chinese===
 他们从未睡过羽绒床，
 
@@ -6526,7 +5553,6 @@ So John he served year after year,
 Till rich enough to buy bush farm
 
 For to chop down with his strong arm.
-
 ===Chinese===
 特里普（Tripp）的独生女简（Jane），
 
@@ -6556,7 +5582,6 @@ Where each may rear his own roof tree,
 And the chief glory of old days
 
 Broad fire place where big logs did blaze,
-
 ===Chinese===
 最真正的贵族
 
@@ -6590,7 +5615,6 @@ He did bring sweet blooming bride,
 Such happiness is seldom seen,
 
 Happier far than king or queen;
-
 ===Chinese===
 四个壮汉才能搬动的大木头；
 
@@ -6620,7 +5644,6 @@ Of her own weaving of good cloth,
 And she was a good tailoress,
 
 Did make his coat and her own dress;
-
 ===Chinese===
 她帮他收割田里的庄稼，
 
@@ -6646,7 +5669,6 @@ Where'er she was, that spot was blessed,
 And though they did not have stove then,
 
 Neither did they own an oven;
-
 ===Chinese===
 她做的金色黄油
 
@@ -6672,7 +5694,6 @@ Did quickly hew them down with ease,
 For he to work had a desire
 
 And the skill did soon acquire,
-
 ===Chinese===
 她在大锅里装满揉好的面团，
 
@@ -6694,7 +5715,6 @@ Then storms would soon them prostrate bring,
 For many a time the furious breeze
 
 Would quick o'erthrow the girdled trees,
-
 ===Chinese===
 但他在大树周围砍出一圈环形，
 
@@ -6712,7 +5732,6 @@ When they did feed on grass or browse,
 But after reckoning damage all
 
 A benefit was each windfall;
-
 ===Chinese===
 有时它们还会砸死牛，
 
@@ -6734,7 +5753,6 @@ All were slain, both oak and cherry,
 And to this day he doth incline
 
 To mourn o'er slaughter of the pine,
-
 ===Chinese===
 虽然他现在发现
 
@@ -6756,7 +5774,6 @@ Many a maple, beech and elm;
 And each summer day did toil
 
 With his steers drawing logs in pile;
-
 ===Chinese===
 回想他曾经摧垮了
 
@@ -6778,7 +5795,6 @@ They did the rugged stumps adorn,
 And Jane did help him with the hoe,
 
 And well she did keep her row:
-
 ===Chinese===
 这些森林的巨人死去后，
 
@@ -6804,7 +5820,6 @@ To draw from them the luscious sap,
 He gathered it in big log trough,
 
 Then boiled it down and sugared off,
-
 ===Chinese===
 他们那时没有风琴弹奏，
 
@@ -6826,7 +5841,6 @@ With all its sweets for the whole year,
 And no such thing those times were seen
 
 As the swift raising stump machine,
-
 ===Chinese===
 足够让全家人开心了，
 
@@ -6848,13 +5862,14 @@ While it was naught but corduroy,
 Each year added earth and gravel,
 
 Now smoothly o'er they can travel,
-
 ===Chinese===
 在大路低洼潮湿的地方，
 
 他用原木在沼泽上铺路，
 
-但木排路无法让人享受平稳的骑行，
+但平稳的行车实在难以享受，
+
+只要路面还只是原木铺就的木排路，
 
 年复一年添加泥土和碎石，
 
@@ -6868,7 +5883,6 @@ For John and Jane to go abroad,
 And it is now a great highway
 
 Where hundreds travel every day.
-
 ===Chinese===
 因为它成了一条极好的路，
 
@@ -6890,7 +5904,6 @@ They never could return same day;
 Log school house served as church for all,
 
 Of various creeds, and for town hall.
-
 ===Chinese===
 早期没有道路，
 
@@ -6916,7 +5929,6 @@ Cows quickly speed o'er the railroad,
 And every way both up and down
 
 There has sprung up a thriving town.
-
 ===Chinese===
 这些场景如今对年轻人来说似乎陌生，
 
@@ -6946,7 +5958,6 @@ With all its chinks filled in with clay,
 And in its place fine house of stone
 
 With lawn where choice shrubs are grown.
-
 ===Chinese===
 他不再与森林搏斗，
 
@@ -6984,7 +5995,6 @@ And build their fences of barbed wire
 They would not be forever gone
 
 As they could talk by telephone.
-
 ===Chinese===
 他们有儿女的福分，
 
@@ -7006,6 +6016,8 @@ As they could talk by telephone.
 
 因为他们可以通过电话交谈。
 
+## O for a Lodge / 啊，但愿有一座茅舍
+
 ===Original===
 "O for a lodge in some vast wilderness"
 
@@ -7018,9 +6030,8 @@ And weary of this worldly strife,
 And longed for to be far away
 
 From the continuous daily fray.
-
 ===Chinese===
-"啊，在广袤的荒野中有一间小屋"
+“啊，在广袤的荒野中有一间小屋”
 
 一个人在他痛苦中如此呼喊，
 
@@ -7052,7 +6063,6 @@ And still another lodge you seek,
 For your whole time they soon will steal,
 
 You won't get home even to a meal,
-
 ===Chinese===
 但他亲爱的伴侣，
 
@@ -7078,15 +6088,15 @@ You won't get home even to a meal,
 Continuous abroad you'll roam,
 
 And never enter your own home.
-
 ===Chinese===
 你将永远在外漂泊，
 
 再也不会踏入自己的家门。
 
+## Potato Bug Exterminators / 马铃薯甲虫克星
+
 ===Original===
 During the summer of 1883 we were walking along past a large field of potatoes in North Oxford, where we beheld the strange spectacle of a pair of bipeds drilling their offspring to march up one potato row and down the other, so as to annihilate the enemy, who had assembled in vast armies, dressed in yellow garments, and who were committing fearful depredations on the fruits of the husbandmen, until the valuable auxilliary forces rushed to the rescue of the farmer, o'erwhelming the enemy and with one fell swoop, bringing on them consternation and ruin dire. It appears that the foe, or their progenitors, had been citizens of Colorado in the far West. And that, having conquered all before them, they sought another World to conquer here.
-
 ===Chinese===
 1883年夏天，我们走过北牛津（North Oxford）一大片土豆田时，看到一幅奇异的景象：一对两足动物正在训练它们的后代，在一排土豆中向上走，再在另一排中向下走，以便消灭那些集结成庞大军队、身着黄色盔甲的敌人，它们正对农夫的收成造成可怕的破坏，直到这支宝贵的援军冲来拯救农民，将敌人一举击溃，给他们带来恐惧和毁灭性的灾难。看来，这些敌人或它们的祖先，原本是远西部科罗拉多（Colorado）的居民。在征服了面前的一切之后，它们又来此寻找新的世界去征服。
 
@@ -7106,7 +6116,6 @@ If to truth one doth but listen;
 But people often turn deaf ear
 
 And what is useful will not hear.
-
 ===Chinese===
 当我们探索自然法则，
 
@@ -7140,7 +6149,6 @@ You there will find the peafowl goes,
 Up one row and down the other
 
 Like loving sister with brother.
-
 ===Chinese===
 现在花一分钟，竖起耳朵，
 
@@ -7174,7 +6182,6 @@ For to them 'tis gay sport and play;
 No more you need their voice bewail,
 
 But admire beauties of the tail.
-
 ===Chinese===
 你会发现它们的喙下，
 
@@ -7192,11 +6199,12 @@ But admire beauties of the tail.
 
 只需欣赏它们尾巴的美丽。
 
+## Dried Apples / 苹果干
+
 ===Original===
 Lines suggested by examining the fruit evaporator at Mt. Elgin.
-
 ===Chinese===
-视察厄尔金山（Mt. Elgin）的水果蒸发器后有感而作。
+视察埃尔金山（Mt. Elgin）的水果蒸发器后有感而作。
 
 ===Original===
 We fear to say, and yet we must,
@@ -7212,7 +6220,6 @@ And the hole where string did go through
 Was nest for animalcule,
 
 And collected the kitchen steam.
-
 ===Chinese===
 我们虽不愿说，但不得不说，
 
@@ -7234,7 +6241,6 @@ But process now is sweet and clean,
 Viewed with pleasure by spectator,
 
 Work of the evaporator.
-
 ===Chinese===
 但如今的工艺洁净而清爽，
 
@@ -7242,11 +6248,12 @@ Work of the evaporator.
 
 这就是蒸发器的功效。
 
+## Wars in Queen Victoria’s Reign / 维多利亚女王治下的战争
+
 ===Original===
 We will now sing in thoughtful strain
 
 Of wars in Queen Victoria's reign.
-
 ===Chinese===
 我们现在以深沉的旋律
 
@@ -7264,7 +6271,6 @@ That they should conquer Constantine,
 But like a greyhound after hare
 
 The Lion did drive back the Bear,
-
 ===Chinese===
 俄国熊潜伏了无数岁月，
 
@@ -7282,7 +6288,6 @@ The Lion did drive back the Bear,
 And made it feel the British rule
 
 At gates of strong Sebastopol.
-
 ===Chinese===
 让它在塞瓦斯托波尔（Sebastopol）的城门前
 
@@ -7300,7 +6305,6 @@ He was attacked by the Chinese,
 And for this outrage all so wanton
 
 He then resolved to seize on Canton.
-
 ===Chinese===
 接着波斯（Persia）傲慢无礼，
 
@@ -7326,7 +6330,6 @@ Did tremble at the Lion's roar,
 But Britain got a serious shock
 
 By losing of brave Havelock,
-
 ===Chinese===
 但很快从德里（Delhi）传来
 
@@ -7334,7 +6337,7 @@ By losing of brave Havelock,
 
 孟加拉虎（Bengal Tiger）因血腥而战栗，
 
-在雄狮的咆嗦面前颤抖，
+在雄狮的咆哮面前颤抖，
 
 但英国遭受了严重的打击，
 
@@ -7352,7 +6355,6 @@ Lay captives of Great Britain's isle,
 But soon the tyrant Theodore
 
 Lay sadly weltering in his gore.
-
 ===Chinese===
 但坎贝尔（Campbell）在众多敌人之中
 
@@ -7378,7 +6380,6 @@ Many did find their deadly scars;
 In the land of the Pharaohs
 
 The Christians suffered cruel woes,
-
 ===Chinese===
 阿散蒂（Ashantee）的野蛮部落
 
@@ -7404,7 +6405,6 @@ While their steel sides from harm did shield,
 And British army on the land
 
 Marched bravely o'er the burning sand,
-
 ===Chinese===
 直到在亚历山大湾（Alexandria Bay），
 
@@ -7430,7 +6430,6 @@ In their breasts cold British steel,
 Their great power was soon laid low
 
 And Wolseley entered Grand Cairo.
-
 ===Chinese===
 阿拉比（Arabi）发现一切都是徒劳，
 
@@ -7448,7 +6447,6 @@ And Wolseley entered Grand Cairo.
 Egyptians now no more revile
 
 The Christians on the banks of Nile.
-
 ===Chinese===
 埃及人如今不再诋毁
 
@@ -7474,7 +6472,6 @@ Respect alike on sea and land,
 But now may wars forever cease
 
 And mankind ever live in peace.
-
 ===Chinese===
 我们歌咏了三位英雄的名字。
 
@@ -7496,11 +6493,14 @@ And mankind ever live in peace.
 
 人类永享太平。
 
+## English Poets / 英格兰诗人
+
 ===Original===
 We had the honour of delivering in 1864 the principal address at the tercentennial anniversary of Shakespeare in the Town Hall, Ingersoll, before a large audience, and we read the following ode on the occasion:
-
 ===Chinese===
 1864年，我们有幸在英格索尔（Ingersoll）市政厅的莎士比亚三百周年纪念会上，在众多听众面前发表了主题演讲，并在此场合朗诵了以下颂歌：
+
+### Tercentenary Ode on Shakespeare / 莎士比亚三百周年颂
 
 ===Original===
 "Shakespeare requires no marble monument,
@@ -7508,11 +6508,10 @@ We had the honour of delivering in 1864 the principal address at the tercentenni
 He lives forever in our wonder and astonishment."
 
 > Ben Jonson
-
 ===Chinese===
-"莎士比亚不需要大理石纪念碑，
+“莎士比亚不需要大理石纪念碑，
 
-他永远活在我们的惊叹与景仰之中。"
+他永远活在我们的惊叹与景仰之中。”
 
 ——本·琼森（Ben Jonson）
 
@@ -7532,7 +6531,6 @@ Does not leave on history's page,
 A name so bright he stands like Saul,
 
 A head and shoulders over all.
-
 ===Chinese===
 三个世纪已经逝去，
 
@@ -7558,7 +6556,6 @@ Who shows the workings of the mind,
 And in review in nature's glass,
 
 Portrays the thoughts of every class.
-
 ===Chinese===
 人类的描绘者，
 
@@ -7576,11 +6573,14 @@ At the drolleries of Falstaff,
 And few that could not shed a tear
 
 At sorrows of poor old King Lear.
-
 ===Chinese===
-不为福斯塔夫（Falstaff）的滑稽发笑的人是愚钝的，
+那不肯发笑的人定是愚钝之辈，
 
-面对可怜的老李尔王（King Lear）的悲苦而不落泪的人少之又少。
+面对福斯塔夫（Falstaff）的滑稽逗趣，
+
+而很少有人能忍住不落泪，
+
+面对可怜的老李尔王（King Lear）的悲苦。
 
 ===Original===
 Or lament o'er King Duncan's death
@@ -7590,9 +6590,10 @@ Stabbed by the dagger of McBeth,
 Or gentle Desdemona pure,
 
 Slain by the misled jealous Moor.
-
 ===Chinese===
-或为邓肯王（King Duncan）被麦克白（McBeth）的匕首刺杀而哀悼，
+或为邓肯王（King Duncan）之死而哀悼，
+
+他惨遭麦克白（McBeth）的匕首刺杀，
 
 或为纯洁温柔的苔丝狄蒙娜（Desdemona），
 
@@ -7606,7 +6607,6 @@ Who o'ercame his country's foemen,
 His high deeds are all in vain,
 
 For by his countrymen he's slain.
-
 ===Chinese===
 或伟大的凯撒（Caesar），强大的罗马人，
 
@@ -7624,7 +6624,6 @@ Is that of Harry, Prince of Wales,
 Who in combat fought so fiercely
 
 With the brave and gallant Percy.
-
 ===Chinese===
 最伟大的英雄传说
 
@@ -7642,7 +6641,6 @@ The tempest or midsummer's dream,
 And Hamlet's philosophic blaze
 
 Of shattered reason's flickering rays.
-
 ===Chinese===
 想象力最宏大的主题
 
@@ -7660,13 +6658,12 @@ They commemorate Shakespeare's birth,
 And there is met on Avon's banks
 
 Men of all nations and all ranks.
-
 ===Chinese===
 如今世界各地的人们
 
 都在纪念莎士比亚的诞辰，
 
-艾冯河（Avon）畔齐聚一堂，
+埃文河（Avon）畔齐聚一堂，
 
 各国各阶层的人们。
 
@@ -7678,7 +6675,6 @@ The gentle maids and comely dames
 Do meet and each does bring her scroll
 
 Of laurel leaves from Ingersoll.
-
 ===Chinese===
 而在这里的加拿大泰晤士河畔，
 
@@ -7687,6 +6683,8 @@ Of laurel leaves from Ingersoll.
 欢聚一堂，每人带来一卷
 
 英格索尔（Ingersoll）的月桂叶。
+
+### Milton / 弥尔顿
 
 ===Original===
 Like mightiest organ in full tone,
@@ -7704,7 +6702,6 @@ And how he ruined this our world,
 So full of guile he did deceive
 
 Our simple hearted parent Eve.
-
 ===Chinese===
 如同最雄伟的管风琴奏响全音，
 
@@ -7726,11 +6723,12 @@ Our simple hearted parent Eve.
 He shows how pardon is obtained
 
 And paradise may be regained.
-
 ===Chinese===
 他展示了宽恕如何获得，
 
 天堂如何能够重新寻回。
+
+### Coleridge, Southey and Wordsworth / 柯勒律治、骚塞与华兹华斯
 
 ===Original===
 England had triplets at a birth,
@@ -7748,7 +6746,6 @@ With joy they did pursue their themes,
 From there with gladness they could view
 
 The distant Scottish mountains blue.
-
 ===Chinese===
 英格兰一胎生了三兄弟，
 
@@ -7756,7 +6753,7 @@ The distant Scottish mountains blue.
 
 这三位声名远播，
 
-被称为"湖畔诗人"。
+被称为“湖畔诗人”。
 
 他们满怀喜悦地追寻各自的题材，
 
@@ -7766,6 +6763,8 @@ The distant Scottish mountains blue.
 
 远方苏格兰蓝色的山脉。
 
+### Shelly / 雪莱
+
 ===Original===
 We have scarcely time to tell thee
 
@@ -7774,7 +6773,6 @@ Of the strange and gifted Shelly,
 Kind hearted man but ill-fated,
 
 So youthful, drowned and cremated.
-
 ===Chinese===
 我们几乎无暇向你讲述
 
@@ -7783,6 +6781,8 @@ So youthful, drowned and cremated.
 心地善良却命运多舛，
 
 如此年轻，溺水而亡，身后火化。
+
+### Byron / 拜伦
 
 ===Original===
 Poets they do pursue each theme,
@@ -7804,7 +6804,6 @@ From Turkish yoke the isles of Greece,
 Its glories oft by him were sung,
 
 This wondrous bard, alas, died young.
-
 ===Chinese===
 诗人们各追求自己的主题，
 
@@ -7826,6 +6825,8 @@ This wondrous bard, alas, died young.
 
 这位奇妙的诗人，唉，英年早逝。
 
+### Tennyson / 丁尼生
+
 ===Original===
 Of our Laureate we now do sing,
 
@@ -7846,7 +6847,6 @@ Glorious charge of light brigade,
 And he hath the people's benison,
 
 Greatest of living poets Tennyson.
-
 ===Chinese===
 我们歌颂我们的桂冠诗人，
 
@@ -7868,6 +6868,8 @@ Greatest of living poets Tennyson.
 
 在世最伟大的诗人丁尼生（Tennyson）。
 
+### Dryden and Pope / 德莱顿与蒲柏
+
 ===Original===
 Genius of Dryden and of Pope,
 
@@ -7880,7 +6882,6 @@ The second showed us Troys fate.
 On English themes they oft did sing
 
 And high their muses flight did wing.
-
 ===Chinese===
 德莱顿（Dryden）和蒲柏（Pope）的天才，
 
@@ -7893,6 +6894,10 @@ And high their muses flight did wing.
 他们常以英国题材吟唱，
 
 缪斯展翅高飞。
+
+## Irish Poets / 爱尔兰诗人
+
+### Tim Moore / 蒂姆·穆尔
 
 ===Original===
 Moore found the ballads of Green Isle
@@ -7910,7 +6915,6 @@ And enshrined jewels in casket,
 Where all may view each charming gem
 
 In Ireland's grand old diadem.
-
 ===Chinese===
 穆尔（Moore）发现绿岛的民谣
 
@@ -7944,7 +6948,6 @@ The beauty of his magic lyre,
 Glowing like pearls of great price
 
 Those distant gleams of paradise.
-
 ===Chinese===
 在东方大陆他的名声远播，
 
@@ -7978,7 +6981,6 @@ And Ireland's greatest king was crowned,
 All wars and tumults then did cease,
 
 Ireland did prosper great in peace.
-
 ===Chinese===
 他歌唱布赖恩·博鲁（Bryan Borohm）的荣光，
 
@@ -8012,7 +7014,6 @@ While she doth sing his great boat song,
 And his own countrymen adore
 
 The genial, witty, bright Tom Moore.
-
 ===Chinese===
 他歌唱河流的交汇
 
@@ -8030,9 +7031,10 @@ The genial, witty, bright Tom Moore.
 
 和蔼、机智、才华横溢的汤姆·穆尔（Tom Moore）。
 
+### T. D. McKee / T·D·麦基
+
 ===Original===
 While referring to past glories of Ireland, perhaps we might refer to that great Irish Historian, the late Honourable T. D. McKee, of whom we have written a poem in the earlier portion of this work, and we will give you an anecdote of him while here, showing his ready wit while he was rising from the supper table around which was a number of guests assembled, all eyes being naturally turned on him as the great centre of attraction, but the chair, being new, stuck to him; he instantly exclaimed, I wish the Montreal people were as anxious to retain me in my seat as you are in Ingersoll. He being a member for Montreal, wrote a fine poem on the St. Lawrence, where in Cartier describes to the King, on his return to Europe, the great river.
-
 ===Chinese===
 在提及爱尔兰昔日荣光之际，我们或许应该提一下那位伟大的爱尔兰历史学家，已故尊敬的T.D.麦基（T.D. McKee），我们在本书前部已为他写过一首诗，在此讲一则关于他的轶事，展现他敏捷的才智——当他从晚宴桌旁起立时，周围聚集了许多客人，众人的目光自然聚焦在他这位伟大的中心人物身上，但椅子是新的，粘住了他；他立刻脱口而出：我希望蒙特利尔人像你们英格索尔人这样急切地想留住我坐在这里。他作为蒙特利尔的议员，写了一首关于圣劳伦斯河的好诗，其中卡蒂埃（Cartier）回到欧洲后向国王描述了那条大河。
 
@@ -8040,11 +7042,12 @@ While referring to past glories of Ireland, perhaps we might refer to that great
 "He told them of a river whose mighty torrent gave
 
 A freshness for a hundred leagues to ocean's briney wave."
-
 ===Chinese===
-"他告诉他们有一条河，其汹涌的激流为
+“他告诉他们有一条河，其汹涌的激流为
 
-咸涩的海洋之波注入了百里之遥的清新。"
+咸涩的海洋之波注入了百里之遥的清新。”
+
+### Oliver Goldsmith / 奥利弗·戈德史密斯
 
 ===Original===
 Goldsmith wrote of deserted village,
@@ -8066,7 +7069,6 @@ While hundreds struggle in the ditch,
 His honest vicar of Wakefield,
 
 Forever he will pleasure yield.
-
 ===Chinese===
 哥尔斯密（Goldsmith）写过荒村的故事，
 
@@ -8078,15 +7080,19 @@ Forever he will pleasure yield.
 
 那里只有一个人发财，
 
-"我哀叹这片土地沦为许多灾祸的牺牲品，
+“我哀叹这片土地沦为许多灾祸的牺牲品，
 
-财富在那里积累，人却在那里衰亡。"
+财富在那里积累，人却在那里衰亡。”
 
 当数百人在沟壑中挣扎，
 
 他那诚实的《威克菲尔德牧师》（Vicar of Wakefield），
 
 将永远给予人快乐。
+
+## American Poets / 美国诗人
+
+### Longfellow / 朗费罗
 
 ===Original===
 Like fruit that's large and ripe and mellow,
@@ -8104,7 +7110,6 @@ The folly of our selfish strife,
 With Hiawatha we bewail
 
 His suffering in great Indian tale.
-
 ===Chinese===
 如同硕大、成熟、甘美的果实，
 
@@ -8112,7 +7117,7 @@ His suffering in great Indian tale.
 
 他常倾泻优美的歌声，
 
-他的《人生礼赞》（Excelsior）高亢激昂。
+他的《更高》（Excelsior）高亢激昂。
 
 他在《生命颂》（Psalm of Life）中揭示
 
@@ -8130,7 +7135,6 @@ Till great spirit planted corn;
 His story of Evangeline
 
 It is a tale of love divine.
-
 ===Chinese===
 印第安民族曾孤苦无依，
 
@@ -8139,6 +7143,8 @@ It is a tale of love divine.
 他的《伊万杰琳》（Evangeline）的故事，
 
 是一个神圣爱情的传说。
+
+### Poe / 爱伦·坡
 
 ===Original===
 A great enchanter too is Poe,
@@ -8152,7 +7158,6 @@ On our minds is 'ere engraven,
 His weird, wonderful romances
 
 Imagination oft entrances.
-
 ===Chinese===
 另一位伟大的魔法师是爱伦·坡（Poe），
 
@@ -8166,35 +7171,40 @@ Imagination oft entrances.
 
 常常令想象力沉醉其中。
 
+### Lowell / 洛厄尔
+
 ===Original===
 With pleasure we would love to dwell
 
 On the charming themes of Lowell.
-
 ===Chinese===
 我们满怀欣喜地流连于
 
 洛威尔（Lowell）迷人的主题。
 
+### Bryant / 布莱恩特
+
 ===Original===
 Some in front rank will defiant,
 
 Boldly place the poet Bryant.
-
 ===Chinese===
 有人会在最前列勇敢地
 
 将诗人布赖恩特（Bryant）安放。
 
+### Whittier / 惠蒂尔
+
 ===Original===
 Others seek for music in the twitter
 
 Of the sweet, charming notes of Whittier.
-
 ===Chinese===
 另一些人在惠蒂尔（Whittier）
 
 甜美的鸣啭中寻觅音乐。
+
+### Saxe / 萨克斯
 
 ===Original===
 The mind that's sad it doth relax
@@ -8204,7 +7214,6 @@ The humor of the witty Saxe,
 He puts us in a cheerful mood,
 
 Mirthful as our own Tom Hood.
-
 ===Chinese===
 忧伤的心灵会在诙谐的萨克斯（Saxe）
 
@@ -8214,6 +7223,8 @@ Mirthful as our own Tom Hood.
 
 如同我们自己的汤姆·胡德（Tom Hood）般欢乐。
 
+### Will Carleton / 威尔·卡尔顿
+
 ===Original===
 In homely apparel one
 
@@ -8222,7 +7233,6 @@ Clothes farming songs Will Carleton,
 But they have a manly ring
 
 And we his praises hearty sing.
-
 ===Chinese===
 朴素的外衣之下，
 
@@ -8231,6 +7241,8 @@ And we his praises hearty sing.
 但它们有一种阳刚之气，
 
 我们由衷地唱出对他的赞美。
+
+### Millar / 米勒
 
 ===Original===
 And Millar poet of Sierras,
@@ -8244,7 +7256,6 @@ Honored in California's state,
 To poet 'tis position grand,
 
 Commissioner of Forest land.
-
 ===Chinese===
 还有米勒（Millar），内华达山脉的诗人，
 
@@ -8258,15 +7269,18 @@ Commissioner of Forest land.
 
 林地专员。
 
+### Holmes / 霍姆斯
+
 ===Original===
 O'er flowery fields full oft he roams,
 
 The learned and pleasing genial Holmes.
-
 ===Chinese===
 他常常漫步在鲜花盛开的田野上，
 
 博学而令人愉悦的和蔼霍姆斯（Holmes）。
+
+### Walt Whitman / 沃尔特·惠特曼
 
 ===Original===
 For erratic style he leads van,
@@ -8280,7 +7294,6 @@ For he did dress many a scar,
 And kindly wet the hot parched mouth
 
 Of Northern soldiers wounded South.
-
 ===Chinese===
 在不羁的风格上他一马当先，
 
@@ -8294,9 +7307,12 @@ Of Northern soldiers wounded South.
 
 南方负伤的北方士兵干裂的嘴唇。
 
+## Scottish Poets / 苏格兰诗人
+
+### Robert Burns / 罗伯特·彭斯
+
 ===Original===
 The following ode was read by the author at the Centennial Anniversary of Burns in the year 1859.
-
 ===Chinese===
 以下颂歌由作者在1859年彭斯百年纪念会上朗诵。
 
@@ -8316,7 +7332,6 @@ And raised her name in classic story
 A deathless fame he did bequeath,
 
 His country's pride, his country's glory.
-
 ===Chinese===
 这一夜将永远不会被忘记，
 
@@ -8342,7 +7357,6 @@ Of Bonnie Doon and Banks of Ayr,
 Of death and Hornbook and such tales
 
 As Tam O'Shanter and his mare.
-
 ===Chinese===
 他歌唱她的山丘，歌唱她的谷地，
 
@@ -8360,7 +7374,6 @@ More precious is than finest gold,
 He reckoned not on noble birth,
 
 But noble deeds alone extolled.
-
 ===Chinese===
 他勇敢地教导人们男子的品格
 
@@ -8378,7 +7391,6 @@ Or in the harvest field at toil
 Another youth, sweet bard, like thou,
 
 Could draw the tear or raise the smile.
-
 ===Chinese===
 我们到哪里才能再找到一个
 
@@ -8396,7 +7408,6 @@ For there were no teetotalers then,
 That Willie brewed a peck of malt
 
 And Robin preed like other men.
-
 ===Chinese===
 我们并不认为这是彭斯的过错，
 
@@ -8414,7 +7425,6 @@ But who for this would loudly blame,
 For Scotia's maids his heart did cheer
 
 And love is a true heavenly flame.
-
 ===Chinese===
 确实他热爱可爱的姑娘们，
 
@@ -8432,7 +7442,6 @@ Poor honest Robin to extol,
 Though oft we differ let us stand
 
 United now in Ingersoll.
-
 ===Chinese===
 所以我们在这遥远的地方相聚
 
@@ -8441,6 +7450,8 @@ United now in Ingersoll.
 虽然我们常有分歧，但让我们站在一起，
 
 如今在英格索尔（Ingersoll）团结一心。
+
+## Reply to the Toast of Scottish Poets / 答敬苏格兰诗人祝酒辞
 
 ===Original===
 Burns sang so sweet behind the plow,
@@ -8458,7 +7469,6 @@ Of chivalry of ancient times;
 For tender feeling none can cope
 
 With Campbell the sweet Bard of hope.
-
 ===Chinese===
 彭斯（Burns）在犁后歌唱得如此甜美，
 
@@ -8484,7 +7494,6 @@ Will shed it for Exile of Erin,
 And Tannahill while at his loom
 
 Wove flowers of song will ever bloom.
-
 ===Chinese===
 含着同情泪水的双眼
 
@@ -8502,15 +7511,16 @@ By singing when the Kie comes hame,
 With good time coming Bard McKay
 
 Still merrily doth cheer the way.
-
 ===Chinese===
 霍格（Hogg），埃特里克牧羊人（Ettrick Shepherd），因歌咏
 
-《当基回家时》（When the Kie comes hame）而赢得声名，
+《当牛群归家时》（When the Kie comes hame）而赢得声名，
 
 怀着好时光即将到来的吟游诗人麦凯（McKay）
 
 仍然欢快地鼓舞着人们的道路。
+
+## Lines on South of Scotland / 咏苏格兰南部
 
 ===Original===
 The South of Scotland did produce
@@ -8524,7 +7534,6 @@ The record of her Burns and Scott,
 And Tanahill renowned bard,
 
 And that sweet songster Ettrick Shepherd.
-
 ===Chinese===
 苏格兰南部孕育了
 
@@ -8538,6 +7547,8 @@ And that sweet songster Ettrick Shepherd.
 
 以及那位甜美的歌者，埃特里克牧羊人。
 
+## The Shires on the Moray Frith / 马里湾畔诸郡
+
 ===Original===
 Worthy of either song or story
 
@@ -8550,7 +7561,6 @@ Famed for its music, lively, gay,
 Elgin cathedral's 'prentice aisle
 
 Is glory of that ruined pile.
-
 ===Chinese===
 莫雷湾（Frith of Moray）周围诸郡
 
@@ -8580,7 +7590,6 @@ Long prior to historic times,
 For a thousand years its been forgot
 
 Who was victor Dane or Scot,
-
 ===Chinese===
 如今哪把刻刀能描绘
 
@@ -8606,7 +7615,6 @@ Where good King Duncan met his death,
 And barren heath that place of fear
 
 Stood witches cauldron of Shakespeare,
-
 ===Chinese===
 这里是麦克白（McBeth）的领地，
 
@@ -8628,7 +7636,6 @@ Queen of the moors, the lochs and glens,
 Full proudly stands in vale of bliss
 
 Chief Highland town of Inverness,
-
 ===Chinese===
 内恩（Nairn）的考德（Cawdor）城堡坚固地屹立，
 
@@ -8650,13 +7657,12 @@ Where Burns and others tuned their lyres,
 And the fatal field of dark Culloden
 
 Where doughty clans were once down trodden,
-
 ===Chinese===
 附近便是著名的福耶尔斯瀑布（Falls of Foyers），
 
 彭斯（Burns）和其他人在那里弹奏诗琴，
 
-还有致命的暗色库洛登战场（Culloden），
+还有致命的暗色卡洛登战场（Culloden），
 
 英勇的氏族曾在那里被踩在脚下，
 
@@ -8672,7 +7678,6 @@ The eye beholds Sutherland and Ross,
 Where Duke has harnessed mighty team,
 
 Plows hills and rocks and moors by steam,
-
 ===Chinese===
 这里的人们仍然穿着格纹披肩，
 
@@ -8704,7 +7709,6 @@ Ben Wyvis towers like monarch crowned,
 Conspicuous o'er the hills around,
 
 With crest 'ere white with driven snow,
-
 ===Chinese===
 这或许可以部分赎偿
 
@@ -8726,19 +7730,18 @@ With crest 'ere white with driven snow,
 
 ===Original===
 Strathpeffer's water cure below.
-
 ===Chinese===
 下方是斯特拉斯佩弗（Strathpeffer）的水疗之地。
 
+## Lines Read at St. Andrew’s Anniversary / 圣安德鲁纪念日朗诵诗
+
 ===Original===
 1868.
-
 ===Chinese===
 1868年。
 
 ===Original===
 The following is a clipping from an old Ingenoll paper on St. Andrew's Anniversary, 30th November, 1868:
-
 ===Chinese===
 以下摘自1868年11月30日圣安德鲁（St. Andrew）纪念日的一份英格索尔（Ingersoll）旧报：
 
@@ -8750,7 +7753,6 @@ With kindly feelings we do greet thee,
 In honor of the land of heather,
 
 Around this board to-night we gather.
-
 ===Chinese===
 苏格兰的儿子们，今夜我们迎接你，
 
@@ -8768,13 +7770,12 @@ Have garlands of blooming hedges,
 Land of the whin and of the broom
 
 And where the bonnie blue bells bloom.
-
 ===Chinese===
 在这片田野的边界上，
 
 环绕着盛开的篱笆花环，
 
-金雀花和金雀花的国度，
+荆豆与金雀花的国度，
 
 美丽的蓝铃花在那里盛开。
 
@@ -8786,7 +7787,6 @@ To heavenly song of the skylark,
 Which soars triumphant in the skies
 
 Above the gaze of human eyes.
-
 ===Chinese===
 在这片你可以陶醉地聆听
 
@@ -8804,7 +7804,6 @@ Where they tell oft their fairy tales,
 Land where the folks do love the kirk
 
 And on the Sabbath cease from work.
-
 ===Chinese===
 荒凉山丘和肥沃谷地的国度，
 
@@ -8822,7 +7821,6 @@ Of blue bonnets and of tartan hose,
 The land where all good wives do bake
 
 The thrifty, wholesome, oaten cake.
-
 ===Chinese===
 粥和麦片汤的国度，
 
@@ -8840,7 +7838,6 @@ Of our own dear native land,
 And see the lasses shear the corn18
 
 Near the banks of the Findhorn.
-
 ===Chinese===
 我们希望有朝一日踏上
 
@@ -8858,19 +7855,19 @@ Excel in making glorious baggies,
 And o'er the sea we'll some day sail
 
 To get a bowl of good green kail.
-
 ===Chinese===
 在那里简们（Jeans）和玛吉们（Maggies）
 
-擅长制作美味的布袋（baggies），
+擅长制作美味的羊杂布丁（baggies），
 
 总有一天我们将漂洋过海，
 
 去喝一碗上好的绿甘蓝汤。
 
+## Lines on the North of Scotland / 咏苏格兰北部
+
 ===Original===
 Lines on the North of Scotland, delivered in Embro nearly a quarter of a century ago:
-
 ===Chinese===
 关于苏格兰北部的诗，大约四分之一个世纪前在恩布罗（Embro）朗诵：
 
@@ -8882,7 +7879,6 @@ From Moray Frith to Frith of Clyde;
 McDonald, from his sea girt isle,
 
 And Campbell from his broad Argyle﻿–﻿
-
 ===Chinese===
 苏格兰人已四散远游，
 
@@ -8900,7 +7896,6 @@ From those countries of the north;
 Some oft have trod Dunrobins's Halls,
 
 And gazed upon its stately walls.
-
 ===Chinese===
 但你们主要来自
 
@@ -8918,7 +7913,6 @@ Is Murray, McKenzie and McKay;
 And there doth around us stand
 
 The Munroe, Ross and Sutherland.
-
 ===Chinese===
 今夜在这人群之中
 
@@ -8936,7 +7930,6 @@ In all of the professions learned;
 Your Bonnie Lasses sung in song,
 
 And youths are famed for muscle strong.
-
 ===Chinese===
 你们的年轻人赢得了崇高的荣誉；
 
@@ -8946,17 +7939,17 @@ And youths are famed for muscle strong.
 
 年轻人以强壮的肌肉闻名。
 
+## Prince Charlie’s Grandsons / 查理王子的孙辈
+
 ===Original===
 Oft' times these handsome gentlemen appeared in the garb of old Gaul.
-
 ===Chinese===
 这些英俊的绅士时常身着古高卢的装束出现。
 
 ===Original===
 In the year 1843 we were, though but a boy, at a fair at Cawdor Castle. Readers of Shakespeare's Macbeth will have often found Cawdor mentioned therein; the village of Cawdor is but a few miles from Culloden Moor. While we were there the old Highland people, in their broken English, were declaring that the Stuarts19 were collecting arms, and that the Clans were going to join them; those gentlemen wore the Highland garb, and were highly respected. They had lived in Cawdor for some years; one ox them built a Hermitage of wicker-work on high bank of river, which remains entire and in good repair to the present day.
-
 ===Chinese===
-1843年，虽然还是个男孩，我们就在考德堡（Cawdor Castle）参加了一个集市。莎士比亚《麦克白》（Macbeth）的读者会经常看到考德（Cawdor）这个名字；考德村离库洛登荒原（Culloden Moor）仅几英里远。当时我们在那里，高地的老人们用破碎的英语宣称斯图亚特家族[注19]正在收集武器，各氏族将加入他们；那些绅士们穿着高地服装，备受尊敬。他们在考德住了多年；其中一位在河岸高处用柳条编了一个隐士小屋，至今完好无损地保存着。
+1843年，虽然还是个男孩，我们就在考德堡（Cawdor Castle）参加了一个集市。莎士比亚《麦克白》（Macbeth）的读者会经常看到考德（Cawdor）这个名字；考德村离卡洛登荒原（Culloden Moor）仅几英里远。当时我们在那里，高地的老人们用破碎的英语宣称斯图亚特家族[注19]正在收集武器，各氏族将加入他们；那些绅士们穿着高地服装，备受尊敬。他们在考德住了多年；其中一位在河岸高处用柳条编了一个隐士小屋，至今完好无损地保存着。
 
 ===Original===
 Long 'ere Her Majesty the Queen
@@ -8976,7 +7969,6 @@ Here oft' was seen in celtic dress
 Two Stewarts brave in Inverness,
 
 Well worthy of the poet's lyre.
-
 ===Chinese===
 远在女王陛下
 
@@ -9006,7 +7998,6 @@ Stuart with Royal Polish line,
 Their names Sobieskie, Stuart,
 
 They won many a Highland heart,
-
 ===Chinese===
 他们声称查理王子（Prince Charlie）是他们的祖父，
 
@@ -9026,7 +8017,6 @@ To build Balmoral Castle North,
 Then wondrous change was quickly seen,
 
 All hearts were captured by the Queen.
-
 ===Chinese===
 但王室下令
 
@@ -9036,6 +8026,8 @@ All hearts were captured by the Queen.
 
 所有人的心都被女王俘获。
 
+## Scottish Names in Oxford County / 牛津郡的苏格兰姓氏
+
 ===Original===
 We have the Murray and McKay
 
@@ -9044,7 +8036,6 @@ From the country of Lord Rae;20
 McKenzie too from many a loch,
 
 From Dingwall, Fain, and old Dornoch.
-
 ===Chinese===
 我们有默里（Murray）和麦凯（McKay），
 
@@ -9054,9 +8045,10 @@ From Dingwall, Fain, and old Dornoch.
 
 来自丁沃尔（Dingwall）、费恩（Fain）和古老的多诺赫（Dornoch）。
 
+## Facts About Cheese / 奶酪轶闻
+
 ===Original===
 When the price of cheese was so low a few years ago that the dairymen seriously thought of giving up the manufacture of cheese and of selling their cows, we published the following lines and distributed them by the thousands:
-
 ===Chinese===
 几年前奶酪价格如此低廉，以至于乳农们认真考虑放弃奶酪制造并卖掉他们的牛，我们发表了以下诗句并印刷分发了数千份：
 
@@ -9068,7 +8060,6 @@ And brooks of milk will onward flow;
 Were it collected in one stream
 
 There would be floods of milk and cream.21
-
 ===Chinese===
 价格很快会上涨，虽然现在很低，
 
@@ -9078,9 +8069,10 @@ There would be floods of milk and cream.21
 
 那将是牛奶和奶油的洪流。[注21]
 
+## Fairy Tale / 童话
+
 ===Original===
 Babies carried off and changed by fairies. In mid winter of last winter of 1884, in Burghed, in the North of Scotland, around great fires, incantations were pronounced to drive away the evil spirits. The custom has come down from the time of the Druids.
-
 ===Chinese===
 婴儿被精灵带走并替换的故事。1884年隆冬时节，在苏格兰北部的布尔赫德（Burghed），人们围着篝火念咒驱赶邪灵。这一习俗从德鲁伊（Druids）时代流传至今。
 
@@ -9092,7 +8084,6 @@ There, under superstitions yoke,
 For a strong faith 'mong them prevails.
 
 Of truth of witch and fairy tales.
-
 ===Chinese===
 无论你在哪里发现渔民，
 
@@ -9114,7 +8105,6 @@ They can give good or bring bad luck;
 Fish women do their children teach
 
 To bait the lines down on the beach;
-
 ===Chinese===
 他们认为女巫能发射利箭
 
@@ -9136,7 +8126,6 @@ So husband's feet will not get wet,
 For the women are barefooted,
 
 And the men are heavy booted.
-
 ===Chinese===
 她们自己赤脚下海收网
 
@@ -9162,9 +8151,8 @@ Each one did find good cause to mourn,
 For each babe was left in cradle,
 
 Had been changed, 'tis no fable;
-
 ===Chinese===
-在费舍尔（Fisher），克罗马蒂镇（Cromarty），
+在克罗马蒂的渔民镇（Fisher Town of Cromarty），
 
 有一次一群喧闹的人聚会，
 
@@ -9200,7 +8188,6 @@ They glorious did enjoy the fray,
 For while the mothers were at beach
 
 They changed all babes within their reach.
-
 ===Chinese===
 他们说是精灵替换了他们，
 
@@ -9222,9 +8209,10 @@ They changed all babes within their reach.
 
 他们替换了一切够得着的婴儿。
 
+## St. Andrew / 圣安德鲁
+
 ===Original===
 Read at Anniversary.
-
 ===Chinese===
 在纪念日上朗诵。
 
@@ -9244,7 +8232,6 @@ But humbly following his Lord;
 And Scotia she justly claims
 
 Her soil contains his last remains,
-
 ===Chinese===
 我们延续古老的习俗，
 
@@ -9278,7 +8265,6 @@ When rallying at the call of chief,
 And time will come when we'll be one,
 
 And proud of name Canadian,
-
 ===Chinese===
 早年间朝圣者们纷纷前往
 
@@ -9308,7 +8294,6 @@ A man may own where he doth toil,
 For here each may enjoy the charm
 
 Of owning fine prairie farm.
-
 ===Chinese===
 但苏格兰不应被遗忘，
 
@@ -9322,6 +8307,8 @@ Of owning fine prairie farm.
 
 拥有美好大草原农场的魅力。
 
+## Halloween / 万圣夜
+
 ===Original===
 A tale we'll tell of what hath been
 
@@ -9334,7 +8321,6 @@ What happened in the days of yore,
 When fairies danced upon the green
 
 So merrily on Halloween,
-
 ===Chinese===
 我们讲述一个关于往事的故事，
 
@@ -9360,7 +8346,6 @@ Near to the one their hearts desire,
 For to burn nuts for to discover
 
 The truthfulness of their lover.
-
 ===Chinese===
 女巫们在她们的老朋友尼克（Nick）帮助下
 
@@ -9386,7 +8371,6 @@ She knew her husband, he his bride,
 But if one up the chimney flew,
 
 One knew the other was not true.
-
 ===Chinese===
 他们先给每颗坚果取了名字，
 
@@ -9412,7 +8396,6 @@ With heavy roots of earth and sand,
 For the very weight of mould
 
 Does denote weight of lovers gold.
-
 ===Chinese===
 还有一个万无一失的测试从未失灵，
 
@@ -9438,7 +8421,6 @@ Which soon will cease for evermore;
 At Balmoral Castle Britain's Queen
 
 Oft' celebrated Halloween,
-
 ===Chinese===
 孩子们喜欢在水盆里溅水嬉戏，
 
@@ -9460,7 +8442,6 @@ Land of men to make room for deer,
 But here upon Canadian soil
 
 A man may own where he doth toil.
-
 ===Chinese===
 但高地地主们如今正在驱逐
 
@@ -9470,9 +8451,10 @@ A man may own where he doth toil.
 
 一个人可以拥有他耕作的地方。
 
+## Lorne and Louise / 洛恩与路易丝
+
 ===Original===
 Lines written on the arrival of Governor Lorne and the Princess Louise in Canada.
-
 ===Chinese===
 洛恩总督（Governor Lorne）和路易丝公主（Princess Louise）抵达加拿大时所作。
 
@@ -9496,7 +8478,6 @@ Campbell with Royal Stewart line;
 Lorne will be Duke of broad Argyle,
 
 And the Lord of many an Isle.
-
 ===Chinese===
 这个消息令所有人的心都欣喜，
 
@@ -9538,7 +8519,6 @@ Presented was to Governor Lorne,
 From Forest 'ere it was reclaimed,
 
 Our fine town after him was named.
-
 ===Chinese===
 当他继承广袤的领地时，
 
@@ -9560,9 +8540,10 @@ Our fine town after him was named.
 
 我们美丽的城镇以他命名。
 
+## Elf Shot / 精灵之箭
+
 ===Original===
 The following appeared as a prose tale in a Scottish paper published in New York. We have endeavoured to add to the dramatic effect thereof in our rendering it into verse:
-
 ===Chinese===
 以下故事以散文形式发表在纽约出版的一份苏格兰报纸上。我们努力将其改写为诗歌以增强戏剧效果：
 
@@ -9578,7 +8559,6 @@ And of witches and of warlocks bold,
 And he himself would often pour
 
 For hours reading wizard lore.
-
 ===Chinese===
 一个在高地峡谷中长大的少年，
 
@@ -9612,7 +8592,6 @@ It did great increase his flurry,
 He felt that fiends with fiercest hate
 
 Would surely there seal fast his fate.
-
 ===Chinese===
 一天晚上，他的母亲急匆匆地
 
@@ -9658,7 +8637,6 @@ Though loss of blood his frame did rack,
 But in spite of his alarms
 
 He resolved to die in mother's arms,
-
 ===Chinese===
 但他到达了镇上，将包裹
 
@@ -9696,7 +8674,6 @@ His father opened up his vest,
 And he did sadly fear the worst
 
 But found yeast bottle had but burst.
-
 ===Chinese===
 当他到了自己家门口，
 
@@ -9710,9 +8687,10 @@ But found yeast bottle had but burst.
 
 却发现不过是酵母瓶炸了。
 
+## Gordon Cumming﻿—The Lion Hunter / 猎狮人戈登·卡明
+
 ===Original===
 Some thirty years ago, in conversation with an old sea captain who had visited or voyaged to all quarters of the globe, he was denouncing fiercely the degeneracy of these costermonger times. He said there was a book in our town library which was a tissue of falsehood from beginning to end, and that there never existed such a man as Gordon Cumming, the Lion Hunter. I told the old gentleman that I had seen the Lion Hunter hundreds of times and conversed with him in the woods of Aylter, and that be was a descendant of the Royal Comyn, one of whom was killed by King Robert the Bruce, and that I had seen the magnificent person of Gordon Cumming in the garb of old Gaul, successfully punish a huge prize fighter who kept grossly insulting him during the excitement of a general election﻿—when Cumming's uncle, Major Cumming Bruce, was running for member, this Major being father-in-law to Lord Elgin, formerly Governor of Canada. I also told him that Hugh Millar was a warm friend of the Lion Hunter's mother, as she was distinguished both as a geologist and a botanist, and that Livingstone, the great traveller, was a great admirer and intimate friend of the Hunter. After his return to Britain he exhibited himself and his magnificent trophies throughout all the cities and towns of Britain and Ireland. His own noble figure in full Highland costume was perhaps no insignificant part of the exhibition. Barnum afterwards secured the noble specimens of hides and horns and monstrous tusks for his New York museum.23
-
 ===Chinese===
 大约三十年前，与一位环游世界的老船长交谈时，他激烈地抨击这个堕落的市侩时代。他说我们镇图书馆里有一本书从头到尾都是谎言，从来没有戈登·卡明（Gordon Cumming）这样的猎狮者。我告诉这位老先生，我见过猎狮者数百次，在艾尔特（Aylter）的树林里和他交谈过，他是皇家科明（Royal Comyn）家族的后裔，其中一位被罗伯特·布鲁斯国王（King Robert the Bruce）所杀。我还见过戈登·卡明穿着古高卢服装的英武身躯，他成功地惩罚了一个在他竞选大选期间不断粗暴侮辱他的大块头职业拳击手——当时卡明的叔叔卡明·布鲁斯少校（Major Cumming Bruce）正在竞选议员，这位少校是加拿大前总督埃尔金勋爵（Lord Elgin）的岳父。我还告诉他，休·米勒（Hugh Millar）是猎狮者母亲的挚友，她既是一位杰出的地质学家又是一位植物学家，伟大的旅行家利文斯通（Livingstone）也是猎狮者的崇拜者和亲密朋友。回到英国后，他在英国和爱尔兰所有城镇展示了自己和他辉煌的战利品。他自己身着全套高地服装的高贵身姿或许也是展览中不可忽视的一部分。巴纳姆（Barnum）后来将那些珍贵的皮毛、鹿角和巨大的象牙标本收入了他纽约的博物馆。[注23]
 
@@ -9728,7 +8706,6 @@ With Africa tribes successful trade;
 First in those wilds to fire a gun,
 
 While he the mighty trophies won.
-
 ===Chinese===
 如今富饶的莫雷（Moray）的年轻人
 
@@ -9742,15 +8719,15 @@ While he the mighty trophies won.
 
 同时他赢得了巨大的战利品。
 
+## Book Agent Story / 售书商轶事
+
 ===Original===
 An American Yarn ground into rhyme in our Poetical Mill.
-
 ===Chinese===
 一个美国故事，在我们的诗歌磨坊中被磨成韵文。
 
 ===Original===
 As we have given several humorous Scottish stories in verse we will venture to trespass on your good nature by giving an American specimen. The scene is laid in the suburbs of New York. It was a prose tale, and we fancy we have not diminished the height, breadth or depth of the humour by grinding it in our poetical mill and having it flow out in rhyme.
-
 ===Chinese===
 既然我们已经用诗歌讲了几个幽默的苏格兰故事，我们将冒昧地用一个美国故事来打扰大家的好性子。故事发生在纽约郊区。这原本是个散文故事，我们相信在诗歌磨坊中将它磨成韵文流出，并没有减损它的高度、广度或深度的幽默。
 
@@ -9762,7 +8739,6 @@ He lives in a suburban town
 And has an office in the city,
 
 His misfortunes you will pity.
-
 ===Chinese===
 有一个人，他名叫布朗（Brown），
 
@@ -9780,7 +8756,6 @@ He cared not for things new or strange;
 But agent managed him to hook
 
 And sold to him a costly book.
-
 ===Chinese===
 他满脑子都是股票和交易，
 
@@ -9798,7 +8773,6 @@ Died for religion in the flames;
 Now he felt agent was a Tartar
 
 For selling him a book of martyr.
-
 ===Chinese===
 布朗不在乎那些辉煌的名字——
 
@@ -9816,7 +8790,6 @@ But sold another to his wife;
 She did not know that Brown had bought,
 
 And agent on her easy wrought.
-
 ===Chinese===
 书商知道这会引发矛盾，
 
@@ -9842,7 +8815,6 @@ With spark of celestial fire,
 With feelings like the first martyr
 
 Who had died for Christian charter.
-
 ===Chinese===
 他带着迷人的微笑走近她
 
@@ -9884,7 +8856,6 @@ Those dark clouds they will dispel;
 She said, my dear, I bought martyr,
 
 He looked as if he her could quarter.
-
 ===Chinese===
 当布朗晚上回到家时，
 
@@ -9934,7 +8905,6 @@ But agent-nothing daunted him;
 Said he: He only wants to barter
 
 With me for my book of Martyr.
-
 ===Chinese===
 他说那个恶棍卖给了我书！
 
@@ -9984,7 +8954,6 @@ And fierce rage in his bosom burned;
 He was not fit for Knight of Garter
 
 When he brought in the third martyr.
-
 ===Chinese===
 如果仅此而已，史密斯干脆地说，
 
@@ -10014,15 +8983,15 @@ When he brought in the third martyr.
 From roots of prose of various climes,
 
 Each tale thus grows all clad in rhymes.
-
 ===Chinese===
 从各地散文的根苗中，
 
 每个故事就这样披上了韵文的华裳。
 
+## Harvest Home Festivals / 丰收节庆
+
 ===Original===
 Sept., 1884.
-
 ===Chinese===
 1884年9月。
 
@@ -10034,7 +9003,6 @@ To seek the shade of the green wood,
 For it doth banish all our care
 
 When we gaze on scene so fair.
-
 ===Chinese===
 在夏天，去寻找绿林的荫凉
 
@@ -10052,7 +9020,6 @@ So merrily in early spring,
 And lovingly they here do pair
 
 Their mutual joys together share.
-
 ===Chinese===
 鸟儿在枝头欢快地歌唱，
 
@@ -10070,7 +9037,6 @@ Inspiring all with happy mood,
 Tables had choice fruits of season,
 
 And we too had feast of reason.
-
 ===Chinese===
 这里大自然迷人而不粗犷，
 
@@ -10080,6 +9046,8 @@ And we too had feast of reason.
 
 我们也有思想的盛宴。
 
+### Episcopal Harvest Home / 圣公会丰收节
+
 ===Original===
 To dinner table all did march
 
@@ -10088,7 +9056,6 @@ Through evergreen triumphal arch,
 On top the Union Jack it floats,
 
 On each side sheaves of wheat and oats.
-
 ===Chinese===
 所有人列队走向餐桌
 
@@ -10106,7 +9073,6 @@ They do this rural arch adorn,
 We are reminded now 'tis fall,
 
 And boys enjoy game of baseball.
-
 ===Chinese===
 大南瓜和大穗玉米，
 
@@ -10124,7 +9090,6 @@ At the mighty bonfire's blaze,
 The tree leaves shone like silver bright,
 
 The lanterns too were pleasing sight.
-
 ===Chinese===
 夜晚每个人都欣喜地凝视
 
@@ -10134,9 +9099,10 @@ The lanterns too were pleasing sight.
 
 灯笼也是一道赏心悦目的风景。
 
+## Father Ranney, the Cheese Pioneer / 奶酪先驱兰尼老爹
+
 ===Original===
 This is our earliest cheese ode. The Ingersoll factory has been removed to Thamesford.
-
 ===Chinese===
 这是我们最早的奶酪颂歌。英格索尔（Ingersoll）的工厂已迁至泰姆斯福德（Thamesford）。
 
@@ -10156,7 +9122,6 @@ His cows' milk into good cheese,
 And at each Provincial show
 
 His famed cheese was all the go.
-
 ===Chinese===
 当兰尼老爹（Father Ranney）离开美国，
 
@@ -10180,7 +9145,6 @@ Chorus
 Then long life to Father Ranney
 
 May he wealth and honour gain aye.
-
 ===Chinese===
 副歌
 
@@ -10204,7 +9168,6 @@ From the proceeds of the milk,
 But those who buy their butter,
 
 How dear it is, they mutter.
-
 ===Chinese===
 他总是获得头奖，
 
@@ -10228,7 +9191,6 @@ Chorus
 Then long life to Father Ranney,
 
 May he his health retain aye.
-
 ===Chinese===
 副歌
 
@@ -10252,7 +9214,6 @@ With provender for their cows,
 And they thus enrich the soil
 
 With much profit for their toil.
-
 ===Chinese===
 农民们无人能比，
 
@@ -10276,7 +9237,6 @@ Chorus
 We will sing this refrain aye,
 
 Long life to Father Ranney.
-
 ===Chinese===
 副歌
 
@@ -10300,9 +9260,8 @@ There is one kept by Harris,
 The factory of Ingersoll,
 
 Just out at the first toll.
-
 ===Chinese===
-"团结就是力量"的格言
+“团结就是力量”的格言
 
 得到了充分的实践，
 
@@ -10324,7 +9283,6 @@ Chorus
 May he never suffer pain aye,
 
 The Father of cheesemen Ranney.
-
 ===Chinese===
 副歌
 
@@ -10348,7 +9306,6 @@ By Harvey Farrington,
 The same path is trodden
 
 By folks about Culloden.
-
 ===Chinese===
 或者你可以走远一点
 
@@ -10362,7 +9319,7 @@ By folks about Culloden.
 
 哈维·法林顿（Harvey Farrington）赢得，
 
-在库洛登（Culloden）附近的人们
+在卡洛登（Culloden）附近的人们
 
 走着同样的道路。
 
@@ -10372,7 +9329,6 @@ Chorus
 May his strength never wane aye,
 
 The great dairyman Ranney.
-
 ===Chinese===
 副歌
 
@@ -10396,13 +9352,12 @@ They make some scores a day,
 From Jarvis and Elliott
 
 Some good cheese are bought.
-
 ===Chinese===
 最近我们看到了一些
 
 劳森（Lawson）出产的上好奶酪，
 
-在厄尔金山（Mt. Elgin）周围
+在埃尔金山（Mt. Elgin）周围
 
 乳农们做得很好，
 
@@ -10420,7 +9375,6 @@ Chorus
 And we will all remain aye,
 
 Indebted to Father Ranney.
-
 ===Chinese===
 副歌
 
@@ -10444,7 +9398,6 @@ In Ingersoll great mart for cheese,
 Here buyers all do congregate
 
 And pay for cheese the highest rate.
-
 ===Chinese===
 现在我们结束这个辉煌的主题，
 
@@ -10468,13 +9421,14 @@ Chorus
 So we call on you again aye,
 
 To honor Father Ranney.
-
 ===Chinese===
 副歌
 
 所以我们再次呼唤你，
 
 向兰尼老爹致敬。
+
+## Hints to Cheese Makers / 致奶酪匠人的忠告
 
 ===Original===
 All those who quality do prize
@@ -10488,7 +9442,6 @@ And all things round their factories neat,
 For dairymen insist that these
 
 Are all important points in cheese.
-
 ===Chinese===
 所有珍视品质的人
 
@@ -10514,7 +9467,6 @@ To fatten pigs upon the whey,
 For there is money raising grease
 
 As well as in the making cheese.
-
 ===Chinese===
 格兰特（Grant）在这里有一部著名的作品
 
@@ -10528,9 +9480,10 @@ As well as in the making cheese.
 
 一样能赚钱。
 
+## Ode on the Mammoth Cheese / 巨型奶酪颂
+
 ===Original===
 Weighing over 7,000 pounds.
-
 ===Chinese===
 重量超过七千磅。
 
@@ -10542,7 +9495,6 @@ Lying quietly at your ease,
 Gently fanned by evening breeze,
 
 Thy fair form no flies dare seize.
-
 ===Chinese===
 我们见过你，奶酪女王，
 
@@ -10560,7 +9512,6 @@ To the great Provincial show,
 To be admired by many a beau
 
 In the city of Toronto.
-
 ===Chinese===
 你很快将盛装出发
 
@@ -10578,7 +9529,6 @@ Or as the leaves upon the trees,
 It did require to make thee please,
 
 And stand unrivalled, queen of cheese.
-
 ===Chinese===
 如蜂群般众多的奶牛，
 
@@ -10596,7 +9546,6 @@ We have heard that Mr. Harris
 Intends to send you off as far as
 
 The great world's show at Paris.
-
 ===Chinese===
 愿你不受到任何伤痕，因为我们听说
 
@@ -10614,7 +9563,6 @@ For some of them might rudely squeeze
 And bite your cheek, then songs or glees
 
 We could not sing, oh! queen of cheese.
-
 ===Chinese===
 要提防那些年轻人，
 
@@ -10632,7 +9580,6 @@ You'd cast a shade even at noon,
 Folks would think it was the moon
 
 About to fall and crush them soon.
-
 ===Chinese===
 如果你悬挂在气球上，
 
@@ -10642,25 +9589,27 @@ About to fall and crush them soon.
 
 即将坠落将他们砸碎。
 
+## McIntyre Has a Few Rows / 麦金太尔的几行田垄
+
 ===Original===
 McIntyre has a few rows
 
 Of the latest styles of Bureaus.
-
 ===Chinese===
-麦金泰尔（McIntyre）有几排
+麦金太尔（McIntyre）有几排
 
 最新款式的五斗柜。
+
+## Canadian Thames / 加拿大泰晤士河
 
 ===Original===
 Old Version
 
 The allusion to Woodstock in the following was a good description of the Town about the year 1860. It was then a long narrow Town with a great deal more length than breadth, but it is now one of the finest Towns of the Province, and to its many fine structures soon will be added a magnificent Court House, worthy of the County of Oxford. The eyes of the whole world were directed towards the Town where Birchall was confined, tried and executed in the year 1890, for the murder of young Benwell, to which event we refer further on.
-
 ===Chinese===
 旧版本
 
-以下对伍德斯托克（Woodstock）的描写约是1860年前后对该镇的生动描绘。那时它是一个狭长的城镇，长度远超宽度，但它如今已是该省最美丽的城镇之一，在其众多精美建筑之外，很快将增添一座宏伟的法院大楼，配得上牛津郡（Oxford County）。全世界的目光都曾聚焦在这个小镇上，1890年伯查尔（Burchall）在这里被拘押、审判并处决，罪名是谋杀年轻的本韦尔（Benwell），我们将在后文中提及此事件。
+以下对伍德斯托克（Woodstock）的描写约是1860年前后对该镇的生动描绘。那时它是一个狭长的城镇，长度远超宽度，但它如今已是该省最美丽的城镇之一，在其众多精美建筑之外，很快将增添一座宏伟的法院大楼，配得上牛津郡（Oxford County）。全世界的目光都曾聚焦在这个小镇上，1890年伯查尔（Birchall）在这里被拘押、审判并处决，罪名是谋杀年轻的本韦尔（Benwell），我们将在后文中提及此事件。
 
 ===Original===
 We love to sing of classic names﻿—
@@ -10670,7 +9619,6 @@ Even if we choose a borrowed plume﻿—
 Our theme, the Valley of the Thames,
 
 Where man may yet find ample room.
-
 ===Chinese===
 我们热爱歌咏古典之名——
 
@@ -10688,7 +9636,6 @@ Covered o'er with many a mast;
 But where Cabot did discover
 
 The land of lakes and forests vast.
-
 ===Chinese===
 这并非古老的英格兰之河，
 
@@ -10706,7 +9653,6 @@ Yet them we now do lay aside;
 We pass the battle of the Thames,24
 
 Where foreign foe did fiercely ride.
-
 ===Chinese===
 虽然我们有历史的渊源，
 
@@ -10724,7 +9670,6 @@ No more than the fierce battle's shock;
 We merely trace old English names,
 
 Beginning first with the Woodstock.
-
 ===Chinese===
 我们不歌咏优雅的淑女，
 
@@ -10742,7 +9687,6 @@ None was raised up grander, stronger;
 Canadian Woodstock without malice,
 
 We may say your streets by far the longer.25
-
 ===Chinese===
 英格兰的伍德斯托克曾有一座宫殿，
 
@@ -10760,7 +9704,6 @@ And can boast a fine new college,
 Which with old age may some day frown,
 
 Like Old England's seat of knowledge
-
 ===Chinese===
 但你是牛津郡的首府，
 
@@ -10778,7 +9721,6 @@ Is Westminster and Middlesex,
 With London for it capitol﻿—
 
 These names a Cockney do perplex.
-
 ===Chinese===
 我们接着排列的是
 
@@ -10796,7 +9738,6 @@ Its bridges, markets, and its halls;
 All things in the Forest City
 
 Bears English names, even to St. Pauls'.
-
 ===Chinese===
 每个熟悉的名字都向你致敬！
 
@@ -10814,7 +9755,6 @@ Is Chatham﻿—once a famed resort﻿—
 For there the bloodhound dared not chase,
 
 Nor tear good colored men from sport.
-
 ===Chinese===
 我们接着追溯的是
 
@@ -10832,7 +9772,6 @@ Because beyond the County Kent
 The Thames by name no longer flows,
 
 But in the lake it finds a vent.
-
 ===Chinese===
 现在我们的诗即将结束，
 
@@ -10842,19 +9781,21 @@ But in the lake it finds a vent.
 
 它在湖中找到了归宿。
 
+## The People All Say and Declare It Is True / 众口一词称其属实
+
 ===Original===
 The people all say and declare it is true,
 
 The best furniture is made of McIntyre's glue.
-
 ===Chinese===
 人们都说这是真的，
 
-最好的家具是用麦金泰尔（McIntyre）的胶水做的。
+最好的家具是用麦金太尔（McIntyre）的胶水做的。
+
+## Lines on Gunn / 致冈恩诗
 
 ===Original===
 Lines on receiving an announcement by card that Mr. Gunn had assumed the control of the Courier.
-
 ===Chinese===
 收到冈恩先生（Mr. Gunn）接管《信使报》（Courier）的名片通知后所作。
 
@@ -10866,7 +9807,6 @@ May you prize won,
 But to us hark
 
 When you shoot mark,
-
 ===Chinese===
 我亲爱的朋友冈恩（Gunn），
 
@@ -10884,7 +9824,6 @@ And at right game,
 And truth employ
 
 Wrong to destroy.
-
 ===Chinese===
 你必须瞄准高处
 
@@ -10902,13 +9841,16 @@ Hopes your reward
 Will be furriore
 
 For Courier.
-
 ===Chinese===
 你的朋友诗人
 
 希望你的奖赏
 
-将因《信使报》（Courier）而更加丰厚。
+将会更加丰厚
+
+只因这份《信使报》（Courier）。
+
+## Indian Mutiny / 印度兵变
 
 ===Original===
 British infants who were nobly born
@@ -10918,7 +9860,6 @@ Were from their bleeding mother's bosom torn,
 And with the bayonet dashed upon the street
 
 There left to lie for native dogs to eat.
-
 ===Chinese===
 出身高贵的英国婴儿
 
@@ -10936,7 +9877,6 @@ Both the high and the low Hindu,
 Now they respect the Christian laws
 
 For fear of British Lion's paws.
-
 ===Chinese===
 但英国雄狮迅速击溃了
 
@@ -10946,11 +9886,12 @@ For fear of British Lion's paws.
 
 因为害怕英国雄狮的利爪。
 
+## A Modern Wonder / 现代奇观
+
 ===Original===
 Campbell's Block
 
 Owing to the peculiar slant in our front glass the strange optical illusion described below was witnessed until the window was curtained:
-
 ===Chinese===
 坎贝尔大楼（Campbell's Block）
 
@@ -10964,7 +9905,6 @@ For stores with such immense pane;
 All other shops they do surpass
 
 With their enormous lights of glass.
-
 ===Chinese===
 你可以看但徒劳无功
 
@@ -10982,7 +9922,6 @@ But we did quickly stand amazed;
 Three moons they did beauteous glow,
 
 And gleams so lovely they did throw.
-
 ===Chinese===
 一天晚上我们偶然透过它们眺望，
 
@@ -11000,7 +9939,6 @@ Mid day showed three suns in glory;
 At the sight we scarce could gaze,
 
 So full of brilliancy the rays.
-
 ===Chinese===
 但更奇妙的故事还在后面：
 
@@ -11018,7 +9956,6 @@ If you don't believe this wond'rous story
 Ask Editor of the Tribune
 
 About this tale of sun and moon.
-
 ===Chinese===
 我们不得不拉上窗帘遮挡这份辉煌；
 
@@ -11036,9 +9973,8 @@ Gazing on mighty orbs of fire;
 Eclipsing the electric light
 
 So brilliant in their glorious might.
-
 ===Chinese===
-它令麦金泰尔（McIntyre）困惑不已，
+它令麦金太尔（McIntyre）困惑不已，
 
 凝视着巨大的火球；
 
@@ -11054,7 +9990,6 @@ Excluded now by window shade;
 Pray think that this is no intrusion,
 
 This tale of optical illusion.
-
 ===Chinese===
 天体不再侵入，
 
@@ -11064,9 +9999,10 @@ This tale of optical illusion.
 
 这个光学幻象的故事。
 
+## Electric Light / 电光
+
 ===Original===
 Suggested by the brilliant display at Toronto, September, 1884.
-
 ===Chinese===
 1884年9月多伦多的壮丽展示有感。
 
@@ -11078,7 +10014,6 @@ The history of the coming race
 His hero to us he hath unfurled
 
 The glories of his new found world.
-
 ===Chinese===
 当伟大的布尔沃（Bulwer）之笔描绘
 
@@ -11096,7 +10031,6 @@ Far below our world's centre;
 He entered through an ancient mine
 
 And to us doth new world define.
-
 ===Chinese===
 这位勇敢的旅行者冒险深入
 
@@ -11114,13 +10048,12 @@ Continuous engaged in wars
 Till they discovered great vrill power,
 
 Then wars did cease from that same hour.
-
 ===Chinese===
 曾经一切充满了不和谐和剧烈的冲突，
 
 不断卷入战争
 
-直到他们发现了巨大的"弗里尔"（vrill）力量，
+直到他们发现了巨大的“弗里尔”（vrill）力量，
 
 战争便从那一刻起停止了。
 
@@ -11132,7 +10065,6 @@ Would soon have laid waste the world;
 So for world's preservation
 
 At once they stopped desolation.
-
 ===Chinese===
 巨大的能量从其中发射；
 
@@ -11150,7 +10082,6 @@ Unfit for nation civilized;
 Their peaceful glories they do sing
 
 And fly on artificial wing.
-
 ===Chinese===
 他们如今鄙视一切战争，
 
@@ -11168,7 +10099,6 @@ It ever burns both day and night,
 For they have neither sun nor moon,
 
 But radiant, always 'tis high noon.
-
 ===Chinese===
 巨大而耀眼的人造光芒
 
@@ -11186,7 +10116,6 @@ High in the air did shine so bright;
 It seemed that it could banish night,
 
 Great refulgent electric light.
-
 ===Chinese===
 当我们目睹这壮丽的景象，
 
@@ -11204,7 +10133,6 @@ Compared with the great orb of day,
 Or when the moon it doth shine bright,
 
 And stars do beautify the night.
-
 ===Chinese===
 但归根结底，与伟大的日轮相比，
 
@@ -11221,47 +10149,33 @@ At Forres is a large round stone,
 A relic of the days by gone;
 For here there were two witches burned,
 Underneath their ashes urned.
-===
 ===Chinese===
 福里斯镇有块大圆石，
 乃是往昔岁月的遗物；
 此处曾将两名女巫焚烧，
 灰烬之下化为尘土。
+
 ===Original===
 A man with veneration small
 Broke stone and built it in his wall,
 But the authorities of town
 Made him full quickly pull them down.
-===
 ===Chinese===
 有个不敬之人不敬畏，
 拆石砌入自家墙壁，
 但镇上当权者不容此为，
 命他速速将其拆除复归。
+
 ===Original===
 Replace each piece, and it environ
 With large bars of good Scottish iron;
 May fine old town thrive and adorn
 The beauteous banks of the Findhorn.
-===
 ===Chinese===
 将每块石头归位还原，
 以优质苏格兰铁条围护；
 愿这座美好的古镇繁盛兴旺，
 装点芬德霍恩河美丽河岸。
-===Original===
-Great refulgent electric light.
-But after all, 'tis children's play,
-Compared with the great orb of day,
-Or when the moon it doth shine bright,
-And stars do beautify the night.
-===
-===Chinese===
-灿烂夺目的电灯光芒。
-但说到底不过是儿戏一场，
-比起那伟大的日之圆轮，
-抑或皓月当空明亮时，
-繁星点缀夜色之美时。
 
 ## Dick and Edward / 迪克与爱德华
 
@@ -11270,18 +10184,17 @@ The Thurso baker Robert Dick
 Armed with his hammer and his pick,
 Dame nature's secrets did reveal,
 Which she for ages did conceal.
-===
 ===Chinese===
 瑟索面包师罗伯特·迪克（Robert Dick），
 手持铁锤与尖镐为武装，
 揭示了自然女神的秘密，
 她将这些隐匿了无数漫长时光。
+
 ===Original===
 In Banff has genius found regard
 In the person of an Edward,
 Who now does rank among the first
 In the world as naturalist.
-===
 ===Chinese===
 在班夫，天才受到敬仰，
 此人便是爱德华（Edward），
@@ -11295,65 +10208,63 @@ Are you a mason? No; I prefer
 To work at the trade of carpenter.
 Are you then an Oddfellow?
 No; I married Annabella.
-===
 ===Chinese===
 你是共济会成员吗？不；我更愿
 做木匠的手艺行当。
 那你是共济会员吗？
 不；我娶了安娜贝拉（Annabella）。
+
 ===Original===
 Are you a Son of Temperance?
 No; I am son of Joseph Vance.
 Are you then a Forrester?
 No; town life I prefer.
-===
 ===Chinese===
 你是戒酒之子吗？
 不；我是约瑟夫·万斯（Joseph Vance）之子。
 那你是护林员吗？
 不；我更偏爱城镇生活。
 
-## Lines Read at a Ladies' Aid / 妇女援助会上朗诵的诗
+## Lines Read at a Ladies’ Aid / 妇女援助会上朗诵的诗
 
 ===Original===
 After chatting with each friend,
 We our way to the table wend,
 On it we all do make a raid,
 And this we call a ladies' aid.
-===
 ===Chinese===
 与每位朋友畅叙之后，
 我们便向餐桌前行，
-大家一齐向桌上发起"进攻"，
+大家一齐向桌上发起“进攻”，
 我们将此称作妇女援助会。
+
 ===Original===
 'Tis pleasant way of taking tea,
 Improvement on the old soirée,
 On such a time as this I find
 Food for body and for mind.
-===
 ===Chinese===
 这是品茶的愉快方式，
 胜过昔日的旧式晚会，
 在这样的时刻我寻得
 身体与心灵的食粮。
+
 ===Original===
 Gladly all obey the call,
 To attend this pleasant social,
 And we hope none will lament
 The time and money they have spent.
-===
 ===Chinese===
 众人欣然响应召唤，
 前来参加这愉快的聚会，
 我们但愿无人会懊悔
 所花费的时间与金钱。
+
 ===Original===
 The matron and the comely maid
 And youths attend the Ladies' Aid;
 But now we close our short refrain,
 And hope to meet you all again.
-===
 ===Chinese===
 妇人、秀丽的少女
 与青年们共赴妇女援助会；
@@ -11362,7 +10273,9 @@ And hope to meet you all again.
 
 ## Salford Parsonage / 索尔福德牧师住宅
 
+===Original===
 Lines delivered at housewarming of Salford Parsonage.
+===Chinese===
 索尔福德牧师住宅乔迁宴上朗诵之诗。
 
 ===Original===
@@ -11370,84 +10283,83 @@ Your pastor's fame first got abroad
 By his success on Culloden Road;
 He filled the church so that the fold
 No longer it the flock would hold.
-===
 ===Chinese===
 你们牧师的名声初扬四方，
-源于他在科洛登路上的成功；
+源于他在卡洛登路上的成功；
 他把教堂挤得满满当当，
 羊圈已容不下那成群的信众。
+
 ===Original===
 But soon a larger church did rise,
 With fine neat tower points to the skies;
 When you o'erwhelmed with ruin dire
 Did lose your parsonage by fire.
-===
 ===Chinese===
 但不久一座更大的教堂拔地而起，
 精美的塔楼直指苍穹；
 当你们遭遇可怕的毁灭，
 因大火失去了牧师住宅。
+
 ===Original===
 To his call with generous bounty
 You built best parsonage in county,
 But some good people in the town
 At this idea they might frown.
-===
 ===Chinese===
 响应他的号召，慷慨解囊，
 你们建成了全县最好的牧师住宅，
 但镇上一些善良的人们
 对这想法或许会皱眉不满。
+
 ===Original===
 Unless we made this correction:
 The best in a rural section;
 Your pastor he doth vigorous push,
 He's not afraid to enter bush.
-===
 ===Chinese===
 除非我们做此更正：
 是乡间地区最好的住宅；
 你们的牧师干劲十足，
 他不惧深入荒野丛林。
+
 ===Original===
 And 'tis a fact there's very few
 With him can stick of timber hew;
 Ready for to superintend,
 Or a helping hand to lend.
-===
 ===Chinese===
 事实是很少有人
 能像他那样伐木砍柴；
 他既可亲自监督，
 也乐于伸出援手。
+
 ===Original===
 When bold man's wanted at the front,
 You've but to call on Reverend Hunt;
 In pulpit he conviction darts,
 And points the way to troubled hearts.
-===
 ===Chinese===
 当需要勇者冲锋在前，
 你们只需召唤亨特牧师（Reverend Hunt）；
 他在讲坛上掷地有声，
 为忧愁的心灵指明方向。
+
 ===Original===
 But solemn thoughts we won't employ,
 As this is all a scene of joy;
 Maids and matrons all charming
 Do grace this pleasant housewarming.
-===
 ===Chinese===
 但我们不谈庄重之事，
 因为此刻尽是欢乐的场面；
 迷人的少女与妇人们
 为这愉快的乔迁宴增光添彩。
+
 ===Original===
 Here people come from near and far
 To purchase goods at this bazar;
 And all is happiness and glee
 At festival of this soirée.
-===
 ===Chinese===
 人们从四面八方赶来，
 在这义卖会上购买商品；
@@ -11456,7 +10368,9 @@ At festival of this soirée.
 
 ## Transformation Scene / 蜕变
 
+===Original===
 A plain building was removed to a pleasant grove, and in a few weeks it was transformed into the neatest frame building in town.
+===Chinese===
 一座朴素的建筑被移至宜人的小树林，数周之内便蜕变为镇上最精致的木构建筑。
 
 ===Original===
@@ -11466,7 +10380,6 @@ An old church now owned by Peter;
 In town there is no house looks neater,
 For those bay windows do look sweeter
 Than anything in prose or meter.
-===
 ===Chinese===
 我们最近向西漫步时，
 在枫树林中望见
@@ -11477,7 +10390,9 @@ Than anything in prose or meter.
 
 ## Lines on London / 伦敦吟
 
+===Original===
 Uniformed Encampment victorious at St. Thomas and at the great Forester's demonstration in London, August, 1884.
+===Chinese===
 统一着装的露营队在圣托马斯及1884年8月伦敦大型护林员集会上大获全胜。
 
 ===Original===
@@ -11487,7 +10402,6 @@ A savage goat or unicorn,
 But now parade in uniform;
 As gay as ancient Knight or Lord,
 With their grand plumes, and belt and swords.
-===
 ===Chinese===
 他们曾在荒野中骑行，
 骑着长角披毛的野兽——
@@ -11495,6 +10409,7 @@ With their grand plumes, and belt and swords.
 但如今身着制服列队游行；
 如古代骑士或贵族般华丽，
 佩戴华丽的羽饰、腰带与佩剑。
+
 ===Original===
 Their graceful movements at their drill
 Doth all with admiration fill,
@@ -11502,7 +10417,6 @@ And the chief glory it was won
 By the encampment of London;
 For they at every tournament
 For drill are the chief ornament.
-===
 ===Chinese===
 他们操练时优雅的动作，
 令所有人满怀敬佩，
@@ -11510,6 +10424,7 @@ For drill are the chief ornament.
 由伦敦露营队赢得；
 因为每次比赛中，
 他们的队列操练都是最耀眼的点缀。
+
 ===Original===
 So skillfully they sword do wield,
 Victorious on every field;
@@ -11517,7 +10432,6 @@ For victory's graven on their shield
 Doth make their rivals for to yield;
 Drill companies they out manoeuvre
 From Newfoundland to Vancouver.
-===
 ===Chinese===
 他们舞剑如此娴熟，
 在每片战场上都凯旋而归；
@@ -11536,14 +10450,12 @@ Something of a local name
 Oh the pleasant banks of Thame,
 Because in simple strains we sung
 The glories of this country young.
-===
 ===Chinese===
 如今若还奢望
-或追寻远方的名声，
-实属愚蠢，
+或追寻远方的名声实属愚蠢，
 但若能获得些许地方声望，
-便该心满意足——
-哦，泰姆河（Thame）宜人的两岸，
+便该心满意足，
+哦，泰晤士河（Thame）宜人的两岸，
 因为我们以质朴的曲调
 歌唱了这个年轻国度的荣光。
 
@@ -11554,277 +10466,274 @@ Canadian provinces they lay
 Divided by river and by bay,
 Many a separate division,
 Among them there was no cohesion.
-===
 ===Chinese===
 加拿大的各省割据一方，
 被河流与海湾所分割，
 各自为政互不相属，
 彼此之间毫无凝聚力。
+
 ===Original===
 But statesmen saw that a great nation
 Could be formed by federation,
 And soon they led public opinion
 To favor forming this Dominion.
-===
 ===Chinese===
 但政治家们看到一个伟大的国家
 可以通过联邦而诞生，
 于是很快他们引导舆论，
 支持建立这个自治领。
+
 ===Original===
 Northwest with its streams and fountains,
 With sources in the Rocky Mountains,
 It was all a great mystery,
 Hunting for furs its history.
-===
 ===Chinese===
 西北地区有溪流与泉源，
 源头在落基山脉之中，
 那里曾是一片巨大的谜，
 猎取毛皮便是它的历史。
+
 ===Original===
 Though Northwest is filling slow
 Yet soon there will be mighty flow,
 Millions to Northwest will hurry
 In last decade of century.
-===
 ===Chinese===
 虽然西北人口增长缓慢，
 但很快将会有大潮涌来，
 数百万人将涌向西北，
 在本世纪最后的十年间。
+
 ===Original===
 For therein is an opening grand
 In great fertile prairie land,
 For there the choicest wheat it grows
 Near where the Saskatchewan flows.
-===
 ===Chinese===
 因为那里有广阔的天地，
 在肥沃的大草原上，
 最上等的小麦在那里生长，
 就在萨斯喀彻温河（Saskatchewan）流淌之处。
+
 ===Original===
 And on many a river's branch
 There is found great grazing ranch,
 Favoured districts therein abound
 Where cattle graze all the year round.
-===
 ===Chinese===
 在许多河流的支流旁，
 有广袤的牧场，
 其间遍布富饶的地区，
 牛群四季在此放牧。
+
 ===Original===
 Protected from the stormy blast
 By the Rocky Mountains vast,
 Through canon blows no storm terrific,
 But balmy breezes from Pacific.
-===
 ===Chinese===
 有广袤的落基山脉
 为其挡住狂暴的风暴，
 峡谷中不闻恐怖的暴风，
 唯有太平洋吹来的和煦微风。
 
-## Canada's Future / 加拿大的未来
+## Canada’s Future / 加拿大的未来
 
 ===Original===
 Canada is a young giant,
 Has not yet acquired its strength,
 On the arts of peace reliant,
 Throughout its vast breadth and length.
-===
 ===Chinese===
 加拿大是一个年轻的巨人，
 尚未完全获得它的力量，
 它依靠和平的技艺，
 贯穿其辽阔的广度与长度。
+
 ===Original===
 Though 'tis not famed for orange bowers
 Nor for the products of its vines,
 Though other lands have fairer flowers,
 Yet it to nobler gifts inclines.
-===
 ===Chinese===
 虽然它不以橙树林闻名，
 也不以葡萄藤的果实著称，
 虽然其他土地有更美的花朵，
 然而它倾向更高贵的天赋。
+
 ===Original===
 It doth produce the golden grain
 And few lands can with it compete,
 They often try but all in vain
 To produce such splendid wheat.
-===
 ===Chinese===
 它出产金色的谷物，
 少有土地能与之匹敌，
 他们屡屡尝试却徒劳无功，
 无法产出如此出色的小麦。
+
 ===Original===
 Our geologists divine,
 That ere long we will behold
 Many a rich glittering mine
 Of copper, silver and of gold.
-===
 ===Chinese===
 我们的地质学家预言，
 不久我们将看到
 许多富饶闪闪发光的矿藏，
 蕴藏着铜、银与黄金。
+
 ===Original===
 But we sing more glorious theme,
 It is our verdant pasture land,
 Where cows produce a flood of cream,
 Doth make cheese of the finest brand.
-===
 ===Chinese===
 但我们歌唱更辉煌的主题，
 那是我们翠绿的牧场，
 奶牛产出充沛的奶油，
 制成顶级品牌的奶酪。
+
 ===Original===
 And great thoughts oftentimes awakes
 When we reflect on this wondrous land,
 With vast rivers and mighty lakes,
 All nature here's on scale so grand.
-===
 ===Chinese===
 当我们反思这片奇妙的土地，
 常会唤醒伟大的思想，
 这里有浩瀚的河流与壮阔的湖泊，
 万物自然的规模如此恢宏。
+
 ===Original===
 Young Dominion so gigantic,
 Where rail cars run at speed terrific,
 Thousands of miles from the Atlantic,
 Till in the West you reach Pacific.
-===
 ===Chinese===
 年轻的自治领如此巨大，
 火车以惊人的速度奔驰，
 从大西洋沿岸绵延数千英里，
 直到西方抵达太平洋。
+
 ===Original===
 From balmy breezes of lake Erie
 To the far north frozen ocean,
 Where it now seems lone and dreary,
 All will yet be life and motion.
-===
 ===Chinese===
 从伊利湖（Lake Erie）温暖的微风，
 到遥远北方冰封的海洋，
 那里如今看似寂寞荒凉，
 终将充满生机与活力。
+
 ===Original===
 Though nation's young its powerful fleet
 Doth sail on many a distant sea,
 For world's commerce to compete
 Her sails in all climes flowing free.
-===
 ===Chinese===
 虽然国家年轻，她的强大舰队
 已在许多遥远的海洋上航行，
 为争夺世界贸易，
 她的帆船在各气候带自由飘扬。
 
-## Canada's Resources / 加拿大的资源
+## Canada’s Resources / 加拿大的资源
 
 ===Original===
 Small Scotland nobly held its own
 Against the might of England's throne,
 And shall this land with its vast bounds
 Shrink with fear ere the trumpet sounds.
-===
 ===Chinese===
 小小的苏格兰曾英勇自立，
 抗衡英格兰王权的力量，
 难道这片广袤的土地
 会在号角吹响之前恐惧退缩？
+
 ===Original===
 While British blood doth course each vein,
 Proudly this heritage maintain,
 With fertile acres by the billions,
 Future homes for two hundred millions.
-===
 ===Chinese===
 只要英国血脉流淌在每条血管，
 便当骄傲地守护这份遗产，
 有数十亿英亩的肥沃土地，
 可供两亿人未来的家园。
+
 ===Original===
 Each son could have a fertile farm,
 Brave men who ne'er will feel alarm,
 And they have both the nerve and skill
 To work land with a right good will.
-===
 ===Chinese===
 每个儿子都能拥有一片沃土，
 勇敢的人们从不惊慌，
 他们既有胆识又有技能，
 满怀热忱耕耘土地。
+
 ===Original===
 And she has got within her shores
 Renowned mines of many ores,
 While her furnaces and forges
 Iron in useful shape disgorges.
-===
 ===Chinese===
 她的疆域之内拥有
 多种矿石的著名矿藏，
 她的熔炉与锻造厂
 将铁铸成实用的形状。
+
 ===Original===
 Her mighty forests they do yield
 Lumber, her cities for to build,
 But her wealth is not in these alone,
 She has great quarries too of stone.
-===
 ===Chinese===
 她浩瀚的森林产出
 木材，用以建造城市，
 但她的财富不止于此，
 她还有巨大的石材采石场。
+
 ===Original===
 Industry it here doth bloom,
 And skilful webs come from each loom,
 One of great nations under sun,
 A mightier race it yet will run.
-===
 ===Chinese===
 工业在此蓬勃绽放，
 精巧的织品从每台织机上产出，
 她是阳光下伟大的国家之一，
 未来将奔向更强盛的征途。
+
 ===Original===
 For with the Anglo-Saxon race
 No other people can keep pace,
 Here they have room for to expand
 Into a nation mighty grand.
-===
 ===Chinese===
 因为与盎格鲁-撒克逊（Anglo-Saxon）种族相比，
 没有其他民族能与之并驾齐驱，
 他们在此有广阔的空间去扩展，
 成为一个伟大辉煌的国家。
+
 ===Original===
 With great railroads and canals,
 And care in legislative halls,
 A mighty future she will gain,
 And highest rank she will obtain.
-===
 ===Chinese===
 有伟大的铁路与运河，
 议政厅中勤勉治理，
 她将赢得辉煌的未来，
 获得至高的地位与荣耀。
+
 ===Original===
 Canada hopes it will be told,
 That she hath patriots brave and bold,
 To guide her helm shall be extolled,
 As loving country more than gold.
-===
 ===Chinese===
 加拿大希望人们传颂，
 她拥有勇敢无畏的爱国者，
@@ -11833,146 +10742,148 @@ As loving country more than gold.
 
 ## Northwest Rebellion / 西北叛乱
 
+===Original===
 1885.
+===Chinese===
+1885年。
 
 ===Original===
 Hail Canada our young fair land,
 The world's respect it doth command;
 How quick her sons at war's alarms
 Sprang to her rescue with their arms.
-===
 ===Chinese===
 加拿大，我们年轻美丽的国土，向你致敬，
 你赢得了全世界的尊重；
 当战争的警报响起，
 她的儿女们多么迅速地拿起武器前来救援。
+
 ===Original===
 In Canada the English rose,
 The shamrock and the thistle grows,
 United garland they combine
 Around the maple tree to twine.
-===
 ===Chinese===
 在加拿大，英格兰的玫瑰、
 三叶草与蓟草共同生长，
 它们编成统一的花环，
 环绕枫树缠绕交织。
+
 ===Original===
 They did march a brave gallant host
 From the far East Atlantic coast,
 Our Canada so proud and free,
 Four thousand miles from sea to sea.
-===
 ===Chinese===
 他们组成英勇无畏的大军，
 从遥远东方大西洋海岸进发，
 我们骄傲而自由的加拿大，
 从海到海绵延四千英里。
+
 ===Original===
 Though skilful rebels did entrench,
 But their deadly fires our boys did quench,
 And victory it soon was won
 By our General Middleton.
-===
 ===Chinese===
 尽管狡猾的叛军构筑了工事，
 但我们的小伙子们浇灭了他们的炮火，
 胜利很快便被
 我们的米德尔顿将军（General Middleton）所赢得。
+
 ===Original===
 And Colonel Williams left a name
 For Canada's temple of fame,
 A kind and a brave hearted man
 In hour of danger led the van.
-===
 ===Chinese===
 威廉姆斯上校（Colonel Williams）留下了一个名字，
 铭刻在加拿大的英名殿中，
 一位善良而勇敢的人，
 在危急时刻身先士卒。
+
 ===Original===
 The ninetieth regiment it fought well,
 And Winnipeg doth its glories tell,
 London boasts of her volunteers,
 For she prides in her Fusiliers.
-===
 ===Chinese===
 第九十团英勇作战，
 温尼伯传颂着它的荣光，
 伦敦为她的志愿军自豪，
 她以她的燧发枪团（Fusiliers）为骄傲。
+
 ===Original===
 Toronto troops have gained renown,
 And triumph their quick march did crown,
 For the relief of Battleford,
 And scattering of the Indian horde.
-===
 ===Chinese===
 多伦多的部队赢得了声誉，
 急行军的胜利为他们加冕，
 他们解了巴特尔福德（Battleford）之围，
 驱散了印第安部落的军队。
+
 ===Original===
 Our volunteers took up their arms,
 Each left his home and all its charms;
 Though many they were tender reared,
 No frost nor snow nor foe they feared.
-===
 ===Chinese===
 我们的志愿军拿起了武器，
 每人离别了家园和一切温馨；
 虽然许多人自幼娇生惯养，
 他们不惧霜雪，不惧敌人。
+
 ===Original===
 Alas that youth so true and brave,
 So many now do fill a grave,
 And others they are maimed for life,
 While engaged in glorious strife.
-===
 ===Chinese===
 唉，那些如此忠勇的青年，
 许多人如今已长眠地下，
 另一些人则终身伤残，
 在光荣的战斗中负伤。
+
 ===Original===
 We have sprung from a good brave stock,
 Rose, thistle and the shamrock,
 Who all in unity agree,
 'Neath the shade of the maple tree.
-===
 ===Chinese===
 我们出自勇敢优秀的血脉，
 玫瑰、蓟草和三叶草，
 它们在团结中和谐共生，
 在枫树的荫庇之下。
+
 ===Original===
 The Indians soon came to grief,
 Under their great Poundmaker chief,
 And Toronto troops gained fame
 And Otter glory to his name.
-===
 ===Chinese===
 印第安人很快遭遇了失败，
 在他们伟大的庞德梅克（Poundmaker）酋长之下，
 多伦多部队赢得了名声，
 奥特（Otter）也为他的名字增添了荣耀。
+
 ===Original===
 We all felt proud of our gunboat
 And the brave crew of the Northcote,
 And of our scouts who captured Riel,
 Who in vain for mercy did appeal.
-===
 ===Chinese===
 我们都为我们的炮艇感到骄傲，
-还有"诺斯科特号"（Northcote）的英勇船员，
+还有“诺斯科特号”（Northcote）的英勇船员，
 以及我们的侦察兵俘获了里尔（Riel），
 他求饶却徒劳无功。
+
 ===Original===
 And may all quickly come to grief
 Who do not love the maple leaf,
 For they spring from a noble tree,
 Shades this land of the brave and free.
-===
 ===Chinese===
 愿所有不热爱枫叶之人
 早日遭到报应，
@@ -11981,7 +10892,9 @@ Shades this land of the brave and free.
 
 ## Big Bear the Indian Chief / 印第安酋长大熊
 
+===Original===
 The following impromptu was given at a banquet to one of the captives of Fort Pit after he had related his experience.
+===Chinese===
 以下即兴诗作献给皮特堡（Fort Pit）一位被俘者的宴席上，在他讲述亲身经历之后。
 
 ===Original===
@@ -11989,73 +10902,72 @@ Sad memories it doth awake,
 The death of those fell at Frog Lake,
 And trials of captives of Fort Pit
 When savages did capture it.
-===
 ===Chinese===
 它唤醒了悲伤的记忆，
 那些在蛙湖（Frog Lake）罹难者之死，
 以及皮特堡被俘者的磨难，
 当野蛮人攻陷了那座堡垒。
+
 ===Original===
 But soon Generals Strange and Steel
 Made savage hordes their power to feel,
 And they rescued women fair
 From the paws of the Big Bear.
-===
 ===Chinese===
 但很快斯特兰奇将军（General Strange）和斯蒂尔将军（General Steel）
 让野蛮部落尝到了他们的厉害，
 他们将美丽的妇人们
 从大熊（Big Bear）的爪牙下解救出来。
+
 ===Original===
 Captives for days had naught to eat
 But steaks of tough and lean dog meat,
 In daily danger of their lives
 From bullets and from scalping knives.
-===
 ===Chinese===
 被俘者连日来无物可食，
 只有坚韧精瘦的狗肉排，
 每日都在子弹与剥头皮刀下
 冒着生命危险。
+
 ===Original===
 When building big lodge for war dance,
 The cry is heard, the troops advance,
 To the white captives sounds so sweet,
 But savages they quick retreat.
-===
 ===Chinese===
 当他们在建造大型战舞棚屋时，
 喊杀声传来，军队在推进，
 白人俘虏们听来如此悦耳，
 而野蛮人则迅速溃退。
+
 ===Original===
 A thrilling tale our guest did tell,
 That close to him fell bursting shell,
 This shot it was not fired in vain,
 For several savages were slain.
-===
 ===Chinese===
 我们的客人讲述了一个惊心动魄的故事，
 炮弹在他身旁炸响，
 这一炮并非白费，
 几个野蛮人被击毙。
+
 ===Original===
 Our bold troops great danger braved,
 So that white captives might be saved,
 Who suffered hunger, cold and damp,
 'Mong savage hordes in bush and swamp.
-===
 ===Chinese===
 我们勇敢的军队冒着重大的危险，
 为了解救白人俘虏，
 他们饱受饥寒与潮湿之苦，
 在野蛮部落出没的丛林与沼泽间。
+
 ===Original===
 Big Bear now they have pared his claws,
 He must atone for broken laws,
 Far away from his native lair,
 In prison strong they put Big Bear.
-===
 ===Chinese===
 如今他们拔去了大熊的利爪，
 他必须为违反法律而赎罪，
@@ -12069,216 +10981,215 @@ In the land of woods and lakes,
 Pure happiness each one partakes,
 Who is sound in body and in mind,
 And to industry is inclined.
-===
 ===Chinese===
 在这片林木与湖泊的土地上，
 每个人都分享着纯粹的幸福，
 只要身心健全，
 且乐于勤勉劳作。
+
 ===Original===
 Here in great lakes we do take pride,
 And them with Uncle Sam divide,
 Other lakes seem inferior
 In size to great Superior.
-===
 ===Chinese===
 我们为这里的五大湖而骄傲，
 与山姆大叔（Uncle Sam）共享它们，
 其他湖泊相比之下似乎逊色，
 论大小不及伟大的苏必利尔湖（Superior）。
+
 ===Original===
 And Canadians do take pride,
 In Huron's wide expanded tide,
 But it onward flows forever,
 Through St. Clair lake and river.
-===
 ===Chinese===
 加拿大人也引以为豪的，
 是休伦湖（Huron）辽阔的水面，
 它永不停歇地向前流淌，
 穿过圣克莱尔湖（St. Clair）与圣克莱尔河。
+
 ===Original===
 But soon again it doth expand,
 Into Erie's lake so grand,
 Then behold its wondrous charms,
 When embraced in Niagara's arms.
-===
 ===Chinese===
 但不久它再度扩展开来，
 涌入宏伟的伊利湖（Erie），
 然后当你看到它的奇妙魅力，
 当它被拥入尼亚加拉（Niagara）的怀抱。
+
 ===Original===
 Then it more blessings doth bestow,
 On pure bosom of Ontario,
 Round it our towns and cities cluster,
 O'er it Toronto sheds her lustre.
-===
 ===Chinese===
 然后它将更多的恩赐
 倾洒在安大略湖（Ontario）纯洁的胸膛上，
 我们的城镇环绕它聚簇，
 多伦多（Toronto）在其上投射她的光辉。
+
 ===Original===
 And Ontario doth awake,
 The thought that 'tis our favorite lake;
 Several states approach Lake Erie,
 Each one claiming it for dearie.
-===
 ===Chinese===
 安大略湖令人想起，
 它是我们最钟爱的湖泊；
 若干州毗邻伊利湖，
 每个都声称它是自己的珍宝。
+
 ===Original===
 But our fires of love do glow,
 Alone for Lake Ontario,
 Our love for it is so unbounded,
 We have almost it surrounded.
-===
 ===Chinese===
 但我们爱的火焰在燃烧，
 只为安大略湖而燃烧，
 我们对它的爱如此无边，
 我们几乎将它环绕。
+
 ===Original===
 And the lands around its beaches,
 They are famed for grapes and peaches,
 'Mong choicest fruits you ramble on
 From Niagara to Hamilton.
-===
 ===Chinese===
 而环绕湖岸的土地，
 以葡萄和蜜桃而闻名，
 在最上等的果园间漫步，
 从尼亚加拉到汉密尔顿（Hamilton）。
+
 ===Original===
 Ontario North is land of pines,
 A land of lakes and rocks and mines,
 And beneath dark pine tree shade,
 How happy is the youth and maid.
-===
 ===Chinese===
 安大略北部是松树之乡，
 是湖泊、岩石与矿藏的国度，
 在幽暗松林的荫蔽下，
 少年与少女多么快乐。
+
 ===Original===
 For here in summer you keep cool,
 And fish for trout in sparkling pool,
 For pike or salmon you can spear,
 And in the season hunt the deer.
-===
 ===Chinese===
 因为这里夏日凉爽宜人，
 在清澈的水潭中垂钓鳟鱼，
 你可以叉到梭子鱼或鲑鱼，
 在猎季还可以猎鹿。
+
 ===Original===
 In great northern hunting ground,
 Where both fish and game abound,
 And verdant pastures here are seen,
 Where cattle graze 'mong sweetest green.
-===
 ===Chinese===
 在广袤的北方猎场，
 鱼类与猎物都很丰富，
 这里可见翠绿的牧场，
 牛群在最鲜嫩的青草间放牧。
+
 ===Original===
 In the far north a land of pines,
 And in the south we have the vines,
 Where each year adds into the charms,
 Surrounds the homesteads on the farms.
-===
 ===Chinese===
 远北是一片松林之地，
 南方则有我们的葡萄藤，
 每年它都增添更多魅力，
 环绕着农场上的家园。
+
 ===Original===
 Nature our province doth endow,
 With hardy sons to guide the plow,
 In south we have the fruitful soil,
 Where nature's bounties on us smile.
-===
 ===Chinese===
 大自然赐予我们的省份
 坚韧的儿女来驾驭犁铧，
 南方有肥沃的土壤，
 大自然的恩惠对我们微笑。
+
 ===Original===
 We have got rich plains and highlands,
 Ontario hath thousand islands,
 And there is a great array
 Of charming isles on Georgian Bay.
-===
 ===Chinese===
 我们拥有富饶的平原与高地，
 安大略有千岛群岛，
 在乔治亚湾（Georgian Bay）上
 有一大片迷人的岛屿。
+
 ===Original===
 And travellers all they do adore,
 The lovely isles near Huron's shore,
 Superior makes a grand display,
 All round her shores to Thunder Bay.
-===
 ===Chinese===
 所有旅行者都对它们赞不绝口，
 休伦湖岸边那些可爱的岛屿，
 苏必利尔湖展现壮丽的景观，
 环绕她沿岸直到桑德贝（Thunder Bay）。
+
 ===Original===
 Muskoka's famed for woods and brakes,
 For rocks and meadows and clear lakes,
 And sportsmen for it proudly claim
 That 'tis a land for fish and game.
-===
 ===Chinese===
 马斯科卡（Muskoka）以森林与密林闻名，
 以岩石、草甸和清澈的湖泊著称，
 运动爱好者们自豪地宣称
 那里是鱼和猎物的天堂。
+
 ===Original===
 There doth arise a sweet aroma
 From great spruce forests of Algoma,
 And from the poplar, birch and pine,
 There too is wealth in many a mine.
-===
 ===Chinese===
 甜蜜的芳香飘来，
 来自阿尔戈马（Algoma）广袤的云杉林，
 还有白杨、桦树与松树，
 那里也有许多矿藏的财富。
+
 ===Original===
 It may be that of mines the best,
 Will be found in Ontario West,
 Stretching towards the interior,
 Three hundred miles west of Superior.
-===
 ===Chinese===
 也许最优质的矿藏，
 将被发现于安大略西部，
 向内陆延伸，
 在苏必利尔湖以西三百英里。
+
 ===Original===
 Essex is our sunny south,
 At the Detroit river's mouth,
 There the sun doth cheerful smile
 On the grape vineyards of Pelee Isle.
-===
 ===Chinese===
 埃塞克斯（Essex）是我们阳光明媚的南方，
 在底特律河的入海口，
 阳光在那里欢快地照耀
 佩利岛（Pelee Isle）的葡萄园。
+
 ===Original===
 Pioneer's axe it now doth ring,
 On the shores of Nipissing,
 And some do locate claims away
 To distant north around James' Bay.
-===
 ===Chinese===
 拓荒者的斧头如今叮当作响，
 在尼皮辛湖（Nipissing）的岸边，
@@ -12292,95 +11203,3227 @@ It happened once in early spring,
 While there did float great thick ice cakes,
 That then a gale did quickly bring
 Them all down from the upper lakes.
-===
 ===Chinese===
 有一年早春时节，
 巨大的厚冰块在漂浮，
 一阵狂风迅速将它们
 从上游的湖泊吹送而下。
+
 ===Original===
 And from Buffalo to Lake Erie,
 Across the entrance to river,
 It was a scene of icebergs dreary,
 Those who saw will remember ever.
-===
 ===Chinese===
 从布法罗（Buffalo）到伊利湖，
 横跨河流的入口，
 是一片凄凉的冰山景象，
 目睹者将永生难忘。
+
 ===Original===
 Then gale blew up lake and river,
 And left Niagara almost dry,
 This a lady did discover
 As above the Falls she cast her eye.
-===
 ===Chinese===
 狂风横扫湖面与河流，
 使尼亚加拉几乎干涸，
 一位女士发现了这一奇景，
 当她将目光投向瀑布上方时。
+
 ===Original===
 Such scene it had been witnessed never,
 Since Israelites crossed the Red Sea,
 When they had resolved forever
 From Pharaoh's bondage to flee.
-===
 ===Chinese===
 这样的景象从未有人见过，
 自以色列人穿越红海以来，
 当时他们决心永远
 逃离法老的奴役。
+
 ===Original===
 Lady she resolved to venture,
 Proudly carrying British flag,
 Erecting it in river's centre
 In crevice of a rocky crag.
-===
 ===Chinese===
 这位女士决心冒险前行，
 骄傲地举着英国国旗，
 将它插在河流的中央，
 立在岩石峭壁的缝隙里。
+
 ===Original===
 It seems like a romance by Bulwer,
 How she captured Niagara,
 But it was seen by Bishop Fuller,
 Who did at sight of flag hurrah.
-===
 ===Chinese===
 这好似布尔沃（Bulwer）笔下的传奇，
-她如何"征服"了尼亚加拉，
+她如何“征服”了尼亚加拉，
 但富勒主教（Bishop Fuller）亲眼目睹，
 见到旗帜便欢呼雀跃。
+
 ===Original===
 Ten thousand years may die away
 Before another dry can tread,
 In bottom of Niagara,
 For she doth jealous guard her bed.
-===
 ===Chinese===
 也许万年之后才会消逝，
 在此之前再无人能踏足
 尼亚加拉的河床，
 因为她严加守护着她的领地。
+
 ===Original===
 But ice her entrance did blockade,
 And wind it kept the waters back,
 So that a child could almost wade
 Across the brink of cataract.
-===
 ===Chinese===
 但冰封锁了她的入口，
 风将水流阻挡回去，
 以至于一个孩子几乎可以涉水
 走过瀑布的边缘。
 
+## United by Steel Rails / 钢轨联结
+
+===Original===
+When Indian tribes in the Northwest
+Rebelled against the Eastern laws,
+Canadian courage it did test,
+All were united in the cause.
+===Chinese===
+当西北地区的印第安部落
+反叛东方的法律时，
+加拿大的勇气受到了考验，
+所有人在这一事业中团结一致。
+
+===Original===
+But how shall volunteers proceed
+Such distance, several thousand miles,
+Will they in their dark hour of need
+Ask Uncle Sam with pleasant smiles
+===Chinese===
+但志愿军该如何行进？
+路途如此遥远，长达数千英里，
+他们难道会在危急时刻
+面带微笑去恳求山姆大叔吗？
+
+===Original===
+For to allow our volunteers
+To pass o'er their north railroad,
+Perhaps subject to doubts and fears,
+Where British soldiers never trod.
+===Chinese===
+允许我们的志愿军
+借道他们北方的铁路，
+或许要忍受猜疑与恐惧，
+那里从未有英国士兵踏足。
+
+===Original===
+But there went up a glad hurrah
+When it was found that in our land,
+Almost finished was railway,
+And trains do wait for word command,
+===Chinese===
+但当发现我们的国土上
+铁路已近完工，
+火车正等待一声令下，
+便响起了一片欢快的欢呼；
+
+===Original===
+To bear away our volunteers
+To those far North distant lands,
+But dispelled were all their fears
+When they rode over those steel bands,
+===Chinese===
+将载着我们的志愿军
+前往遥远的北方，
+但当他们驶过那些钢轨时，
+一切恐惧都被驱散。
+
+===Original===
+Which bound young nation all in one,
+Before detached and all apart,
+Shoulder to shoulder now each one
+Feels patriot feelings in his heart,
+===Chinese===
+这些钢轨将年轻的国家合为一体，
+此前它四分五裂各自为政，
+如今每个人肩并着肩，
+心中激荡着爱国之情。
+
+===Original===
+First time we truly realize
+The value of this great railway,
+Its benefits each now doth prize,
+Highway to Japan and Australia.
+===Chinese===
+我们第一次真正认识到
+这条伟大铁路的价值，
+如今每个人都珍视它的益处，
+它是通往日本与澳大利亚的通途。
+
+===Original===
+The policy it has proved wise,
+Which did build this great railway,
+The vast Northwest to colonize,
+And bear its products far away.
+===Chinese===
+修建这条伟大铁路的政策
+已被证明是明智之举，
+在广袤的西北地区殖民，
+并将它的产品运往远方。
+
+===Original===
+Canadian flags are now unfurled
+In the ports of the Chinese,
+Short route to Oriental world
+Gives Canada her cheap fine teas.
+===Chinese===
+加拿大旗帜如今在
+中国港口迎风飘扬，
+通往东方世界的捷径
+为加拿大带来了廉价上等的茶叶。
+
+## The Old Snake Fence / 旧蛇形栅栏
+
+===Original===
+In early times the pioneer
+When a few acres he did clear,
+He found an ample recompense
+For splitting rails and making fence.
+===Chinese===
+早年间拓荒者
+开垦几英亩土地时，
+他发现劈木条做栅栏
+便能得到丰厚的回报。
+
+===Original===
+Though it was crooked as a snake,
+And zigzag style did not awake,
+He thought it was a thing of beauty,
+Yet in its day it did its duty.
+===Chinese===
+虽然它弯弯曲曲如蛇形，
+之字形的风格并不精致，
+他却认为它是一件美的事物，
+在它的时代它尽了职责。
+
+===Original===
+And though the old snake fence must fall,
+'Twas easy made, axe, wedge and maul,
+Were all the tools the pioneer
+Bequired the old rail fence to rear.
+===Chinese===
+虽然旧蛇形栅栏终将倒下，
+它却容易制作——斧头、楔子和木槌，
+便是拓荒者搭建旧木条栅栏
+所需的全部工具。
+
+===Original===
+And the old pioneer could boast
+Of fence that did not need a post,
+To build it now is waste of timber,
+And fertile lands it doth cumber.
+===Chinese===
+老拓荒者可以夸耀
+他的栅栏无需立柱支撑，
+如今再建它便是浪费木材，
+还会妨碍肥沃的土地。
+
+===Original===
+And pine stump fence with its sharp roots
+Will long endure and ward off brutes,
+For the crops they ample shield
+And do protect each separate field.
+===Chinese===
+松树桩栅栏带着锋利的根须
+将长久屹立并抵御野兽，
+它们为庄稼提供充足的保护，
+守护着每一块独立的田地。
+
+===Original===
+But old style fence doth waste much land,
+Where weeds do grow and bush expand,
+And thistle down doth blow from thence,
+So folks build wire and the board fence.
+===Chinese===
+但旧式栅栏浪费许多土地，
+那里杂草丛生、灌木蔓延，
+蓟草的绒毛随风从那里飘散，
+所以人们改用铁丝和木板栅栏。
+
+## Canadian Voyageurs on the Nile / 尼罗河上的加拿大船夫
+
+===Original===
+The British soldiers on the Nile
+With gratitude did kindly smile,
+On the Canadian voyageurs
+Who skilfully did ply their oars.
+===Chinese===
+尼罗河上的英国士兵
+满怀感激地微笑，
+望着那些加拿大船夫
+熟练地划动着船桨。
+
+===Original===
+And they invoked their benison
+On boatsmen led by Denison,
+Neither the rapids nor the falls
+Along the Nile these braves appals.
+===Chinese===
+他们为丹尼森（Denison）率领的船夫们
+送上祝福，
+尼罗河上的急流与瀑布
+都无法吓倒这些勇士。
+
+===Original===
+For in such toils they did partake,
+On each native stream and lake,
+Thoughts of their homes in visions throng,
+While singing Canadian boat song.
+===Chinese===
+因为他们在家乡的每条溪流与湖泊上
+也曾经历这般辛劳，
+家园的景象在脑海中涌现，
+同时吟唱着加拿大船歌。
+
+===Original===
+And they all hoped again to see
+The glorious land of maple tree,
+From their memories they never
+Forgot the land of lake and river.
+===Chinese===
+他们都期望再次看到
+枫树之国的壮丽土地，
+他们永远不会忘记
+那片湖泊与河流的国度。
+
+===Original===
+While up the Nile they do advance
+They dream about their own St. Lawrence,
+And Manitoba's streams and lakes,
+Pleasant reflections oft awakes.
+===Chinese===
+当他们沿尼罗河溯流而上，
+他们梦见自己的圣劳伦斯河（St. Lawrence），
+还有马尼托巴（Manitoba）的溪流与湖泊，
+常常唤醒愉悦的遐想。
+
+===Original===
+And thus each day they cheerful toil,
+Ascending of old Father Nile,
+Whose waters fertilize the soil,
+And is the home of crocodile.
+===Chinese===
+就这样他们每天愉快地劳作，
+溯着古老的尼罗老父而上，
+它的水流肥沃了土壤，
+也是鳄鱼的家园。
+
+===Original===
+Wolseley he had exhibition
+In Red River expedition,
+How these voyageurs could steer,
+Or with the axe a roadway clear.
+===Chinese===
+沃尔斯利（Wolseley）曾在
+红河远征中展示了
+这些船夫如何掌舵，
+或用斧头开辟道路。
+
+===Original===
+Those who speak the tongue of France,
+From the banks of the St. Lawrence,
+At call to arms quick advance,
+With rifle, bayonet and lance.
+===Chinese===
+那些说法语的人们，
+来自圣劳伦斯河两岸，
+一听到战斗号令便迅速前进，
+手持步枪、刺刀与长矛。
+
+## Land Clearing / 开荒
+
+===Original===
+The first winter which I did spend
+In Canada was with a friend,
+And when the snow had passed away
+Quite early in the month of May.
+===Chinese===
+我在加拿大度过的第一个冬天
+是和一位朋友一起，
+当积雪消散而去，
+已是五月早春时节。
+
+===Original===
+Friend started off for a barn raising,
+And told me to get stumps ablazing,
+Around each stump I heaped a pile
+Of roots and junks of wood so vile.
+===Chinese===
+朋友去帮忙盖谷仓了，
+让我点燃烧掉树桩，
+我在每个树桩周围堆起
+一堆树根和朽木残块。
+
+===Original===
+For he wished the field to clear
+So it a crop of wheat would rear,
+And there was one high withered pine
+Which was full of turpentine.
+===Chinese===
+因为他想清理这块地，
+以便种上一茬小麦，
+有一棵高大的枯松树，
+里面满是松节油。
+
+===Original===
+As soon as I applied the torch,
+Blaze quick did start and it did scorch
+The fences, and the woods were nigh,
+For the old tree it blazed on high.
+===Chinese===
+我一点燃火把，
+火焰迅速腾起，灼烧着
+栅栏，而树林就在近旁，
+那棵老树熊熊燃烧直冲云天。
+
+===Original===
+I was the only man or boy
+Near there that day and found employ
+In saving of the house and barn,
+Thus early fire fiend did me warn.
+===Chinese===
+那天我是附近唯一的男人或男孩，
+在那里找到了差事，
+奋力抢救房屋和谷仓，
+火魔就这样早早地向我发出了警告。
+
+===Original===
+Fire started and with it a breeze
+Carried the sparks 'mong leaves of trees,
+I did work hard but for recompense
+All was saved but a few rails of fence.
+===Chinese===
+火起了，一阵微风将火星
+吹入树丛的叶间，
+我奋力扑救，所幸除了
+几根栅栏木条外一切保全。
+
+===Original===
+Man in spring logging oft awakes
+From winter slumbers nests of snakes,
+And listens to the music grand
+Of bull frogs, our Canadian band.
+===Chinese===
+春日伐木的人常常从冬眠中
+惊醒蛇窝中的群蛇，
+聆听着雄壮的音乐——
+牛蛙的合奏，我们加拿大的乐队。
+
+## Lines Read at a Maple Sugar Social / 枫糖社交会上朗诵的诗
+
+===Original===
+April, 1888.
+===Chinese===
+1888年4月。
+
+===Original===
+Our first Canadian job when boy,
+In the big woods we did enjoy,
+Large maple bush we then did tap
+And to camp carried maple sap.
+===Chinese===
+少年时我们在加拿大的第一份活计，
+是在大树林中享受乐趣，
+我们在大片枫林上钻孔取汁，
+将枫树汁液运回营地。
+
+===Original===
+We stored it in great wooden trough,
+Then in big kettles sugared off,
+Though often it did try our mettle
+To keep up fire beneath each kettle.
+===Chinese===
+我们把它储存在大木槽里，
+然后在大锅中熬制成糖，
+虽然常常考验我们的意志，
+要维持每口锅底的火焰不熄。
+
+===Original===
+For it was a serious toil
+To cut the wood to kettles boil,
+To-night it is a pleasant joke,
+No trouble from the fire and smoke.
+===Chinese===
+因为砍柴烧锅煮汁
+是件辛苦的劳作，
+而今晚它只是一个愉快的笑话，
+不必为烟火所扰。
+
+===Original===
+Of old we thought our neck was broke
+By having on it a neckyoke,
+And on each side a heavy pail
+Suspended from the yoke by bail.
+===Chinese===
+从前我们觉得脖子要断了，
+因为肩上扛着一副牛轭，
+每边挂着一只沉重的桶，
+用提手悬挂在轭上。
+
+===Original===
+We waded through the snow and slush
+And stumbled o'er the logs in bush,
+But no doubt the maple's sweeter
+Than any other thing in meter.
+===Chinese===
+我们跋涉过雪水泥泞，
+在灌木丛中的原木上绊倒，
+但毫无疑问，枫糖比
+任何韵律中的事物都要甜美。
+
+===Original===
+Unless it is the lips of lass,
+Which maple sugar doth surpass,
+And may it be each young man's fate
+For to secure a charming mate.
+===Chinese===
+除非是少女的双唇，
+那比枫糖还要甘甜，
+愿每个年轻人都有这样的命运，
+觅得一位迷人的伴侣。
+
+===Original===
+For birds will soon begin to sing
+And seek their mates in early spring,
+When found each pair do feel they're blest,
+When they have finished their warm nest.
+===Chinese===
+因为鸟儿很快就会开始歌唱，
+在早春寻找它们的伴侣，
+当每对找到彼此便觉得自己是幸福的，
+当它们筑好了温暖的巢。
+
+===Original===
+Let none at sugar making scoff,
+Webster was rocked in a sap trough;
+When boiling sap it is quite handy
+To pour some in snow to make candy.
+===Chinese===
+莫要嘲笑制糖的营生，
+韦伯斯特（Webster）曾在枫汁槽中摇篮长大；
+煮枫汁时很方便
+浇一些到雪上做成糖果。
+
+## Canadian Charms / 加拿大的魅力
+
+===Original===
+Here industry is not in vain,
+For we have bounteous crops of grain,
+And you behold on every field
+Of grass and roots abundant yield,
+But after all the greatest charm
+Is the snug home upon the farm,
+And stone walls now keep cattle warm.
+===Chinese===
+勤劳在这里不会白费，
+因为我们有丰盛的谷物收成，
+你可见每块田地上
+牧草与根茎的丰饶产量，
+但归根结底最大的魅力
+是农场上温馨的家园，
+而石墙如今为牲畜御寒。
+
+## Patriot Fighting for His Home / 为家园而战的爱国者
+
+===Original===
+On the shores of the northern lakes
+An infant giant now awakes,
+He has long time been in a dream,
+But now is roused by engine's scream.
+===Chinese===
+在北方湖泊的岸旁，
+一个婴孩般的巨人正在苏醒，
+他长久以来沉睡在梦中，
+如今被火车引擎的轰鸣唤醒。
+
+===Original===
+For mighty spirits are abroad
+Traversing of each great railroad,
+For it is a glorious theme
+The peaceful conquest made by steam.
+===Chinese===
+因为强大的精神正在漫游，
+穿越每一条伟大的铁路，
+这是一个辉煌的主题——
+蒸汽所取得的和平征服。
+
+===Original===
+But should the foot of invader vile
+Ever desecrate his soil,
+He firm will meet him bold and brave
+And give him soil Canadian grave.
+===Chinese===
+但若卑鄙的侵略者之足
+竟敢亵渎他的土地，
+他将坚定地迎击，勇敢而无畏，
+赐予他加拿大土地上的坟墓。
+
+## Fighting for Conquest / 为征服而战
+
+===Original===
+'Tis noble for to fight for home,
+But some nations fight to plunder,
+For conquest o'er the world to roam,
+To tear peaceful lands asunder.
+===Chinese===
+为家园而战是崇高的，
+但有些国家为掠夺而战，
+为了征服而驰骋世界，
+将和平的土地撕裂。
+
+===Original===
+For to give wealth and a great name
+To some aspiring commander,
+Who wishes to acquire great fame
+As a modern Alexander.
+===Chinese===
+为某个野心勃勃的指挥官
+赋予财富与盛名，
+他渴望获得伟大的声名，
+做一位当代的亚历山大。
+
+===Original===
+Statesmen and kings a war will wage,
+And many thousands strew the plain,
+Covered with gore in the carnage,
+Where brave and noble men are slain.
+===Chinese===
+政客与国王们发动战争，
+成千上万的人横尸荒野，
+浸透在大屠杀的血泊中，
+勇敢高贵的人们在此殒命。
+
+===Original===
+Leaving their families to mourn,
+Now who can soothe the ills of life,
+To them they never shall return,
+No one can now cheer the poor wife.
+===Chinese===
+留下他们的家人哀悼，
+谁又能抚慰人生的苦痛？
+他们再也不会回来了，
+再无人能安慰可怜的妻子。
+
+===Original===
+Or the sweet little orphans dear
+Think of father and of mother,
+Of sweetheart, sister and of brother,
+Who oft will shed the fruitless tear.
+===Chinese===
+还有那可爱的小孤儿们
+思念着父亲与母亲，
+思念着心上人、姐妹与兄弟，
+他们常常徒然落泪。
+
+===Original===
+Thomas Conant of Oshawa, a Writer of Canadian Sketches
+===Chinese===
+奥沙瓦的托马斯·康南特（Thomas Conant），加拿大随笔作家
+
+## Lines Sent to Thomas Conant of Oshawa, a Writer of Canadian Sketches / 赠奥沙瓦加拿大随笔作家托马斯·康南特
+
+===Original===
+We do greet thee Thomas Conant,
+You truthful paint Canadian charms,
+And you are the great exponent
+Of beauties of her woods and farms.
+===Chinese===
+我们向你致敬，托马斯·康南特，
+你真实地描绘加拿大的魅力，
+你是加拿大森林与农场
+之美最伟大的诠释者。
+
+===Original===
+You give fine sketch of bird and fowl,
+Of the blue jay and the plover,
+And of great white Canadian owl,
+All proves of nature you're a lover.
+===Chinese===
+你精妙地勾勒鸟类与飞禽，
+蓝鸦和千鸟，
+还有加拿大大白猫头鹰，
+一切都证明你是自然的热爱者。
+
+===Original===
+with a Copy of My Poems, Amaranth Station
+===Chinese===
+附赠我的诗集一册，阿马兰斯站
+
+## Lines Sent to Alexander McLaughlan, Amaranth Station, with a Copy of My Poems / 附拙作赠阿马兰斯站亚历山大·麦克劳克兰
+
+===Original===
+We send to you these rugged rhymes
+In memory of the olden times,
+Great chief of our poetic clan,
+Admired by all, McLaughlan.
+===Chinese===
+我们将这些粗犷的诗句寄予你，
+以纪念往昔的岁月，
+我们诗社的伟大领袖，
+人人仰慕的麦克劳克兰（McLaughlan）。
+
+## Holland River and Its Tributaries / 荷兰河及其支流
+
+===Original===
+Meanderings of a stream rises twenty miles north of Toronto and sweeps around the whole of Southern Ontario.
+===Chinese===
+一条溪流蜿蜒流淌，发源于多伦多以北二十英里处，环绕整个安大略南部。
+
+===Original===
+We love to sing of tiny stream,
+Through the lowland meadows running,
+To us it is a pleasing theme,
+Tracing it from first beginning.
+===Chinese===
+我们喜欢歌唱这条小溪，
+它在低地草甸间流淌，
+对我们来说它是一个宜人的主题，
+追溯它最初的源头。
+
+===Original===
+'Tis strange how far a brook will roam,
+Moving onwards in its motion,
+And not content till it reaches home,
+Two thousand miles to distant ocean.
+===Chinese===
+一条溪流能流多远何其奇妙，
+不断向前奔涌不息，
+直到抵达它的归宿——
+两千英里之外遥远的海洋，才心满意足。
+
+===Original===
+In county York springs a small brook,
+A few miles north of Ontario,
+But it doth take a wondrous crook,
+It northward many miles doth flow.
+===Chinese===
+在约克郡（York）涌出一条小溪，
+在安大略湖以北几英里，
+但它拐了一个奇妙的弯，
+向北流淌许多英里。
+
+===Original===
+Brook's progress south is stopped by ridge,
+Doth debar its southern course,
+So a long journey it don't grudge,
+But slowly on its way doth force.
+===Chinese===
+溪流向南的进程被山脊阻挡，
+阻断了它的南流之路，
+所以它不吝惜漫长的旅程，
+而是缓慢地向前推进。
+
+===Original===
+And it discharges at its mouth
+Into the pure clear lake Simcoe,
+It still flows north for to get south,
+As onward still its course doth go.
+===Chinese===
+它在河口注入
+清澈纯净的锡姆科湖（Simcoe），
+它仍然向北流以到达南方，
+因为它的旅程仍在继续。
+
+===Original===
+Rejoicing along its way,
+Hundreds of miles it doth flow west,
+Blended in the Georgian Bay,
+For a moment it doth not rest.
+===Chinese===
+它欢欣地沿路前行，
+向西流淌数百英里，
+汇入乔治亚湾（Georgian Bay），
+一刻也不停歇。
+
+===Original===
+Mingling with Huron and St. Clair,
+Erie and Niagara river,
+Even at the Falls it don't despair,
+But it cheerful flows forever.
+===Chinese===
+与休伦湖和圣克莱尔湖交融，
+与伊利湖和尼亚加拉河汇合，
+即使在瀑布处也不绝望，
+而是永远欢快地流淌。
+
+===Original===
+One thousand miles round an ox bow,
+It hath flowed back near its first start,
+To waters of Ontario,
+Where ridge at first kept it apart.
+===Chinese===
+绕了一个一千英里的牛轭弯，
+它流回到接近起点之处，
+流入安大略湖的水域，
+正是那道山脊最初将它分隔。
+
+===Original===
+From south of ridge two rivers flow,
+Both the Don and the Humber,
+Embracing city of Toronto,
+Hath attractions without number.
+===Chinese===
+从山脊南侧流过两条河，
+唐河（Don）与汉伯河（Humber），
+环绕着多伦多城，
+有数不尽的魅力。
+
+===Original===
+The fame will spread far and wide,
+First of Don and then of Humber,
+Improved rivers like to the Clyde,
+With wharves for coal, wood, iron and lumber.
+===Chinese===
+名声将远播四方，
+先传唐河再传汉伯河，
+经改善的河流堪比克莱德河（Clyde），
+设有煤炭、木材、铁器和木料的码头。
+
+## The Vale of Thames / 泰晤士河谷
+
+===Original===
+In vale of Thames oft' times are seen
+The cattle graze 'mong sweetest green,
+Or there contented with their fate
+The gentle cows do ruminate.
+===Chinese===
+在泰晤士河谷常可见到
+牛群在最鲜嫩的青草间放牧，
+或满足于命运的安排
+温和的母牛在反刍。
+
+===Original===
+And enjoy a double pleasure
+In re-chewing hidden treasure,
+The cow is a kindly creature,
+Kind and pleasant in each feature.
+===Chinese===
+享受着双倍的快乐，
+在重新咀嚼隐藏的珍馐，
+母牛是善良的生灵，
+每一处都温和而可亲。
+
+===Original===
+About her is a homely charm,
+And her the dog should not alarm,
+But let all safe guard her from harm,
+The gentlest creature on the farm.
+===Chinese===
+她身上有一种质朴的魅力，
+狗不该惊吓到她，
+而应保护她免受伤害，
+她是农场上最温顺的生灵。
+
+## Ranney, 1856, Dairy System / 兰尼，1856年，乳业体系
+
+===Original===
+Ranney began with just two cows,
+Which he in winter fed on browse,
+And now he hath got mighty herds
+Numerous as flock of birds,
+May he long live our hearts to cheer
+This great and useful pioneer.
+===Chinese===
+兰尼（Ranney）起初只有两头奶牛，
+冬天喂它们干草枝叶，
+如今他拥有了庞大的畜群，
+多如飞鸟成群，
+愿他长寿，永远鼓舞我们的心灵——
+这位伟大而有用的先驱。
+
+## Lines Read at a Dairymen’s Supper / 乳业者晚宴上朗诵的诗
+
+===Original===
+It almost now seems all in vain
+For to expect high price for grain,
+Wheat is grown on Egyptian soil
+On the banks of mighty Nile.
+===Chinese===
+如今指望谷物卖高价
+似乎几乎徒劳，
+小麦生长在埃及的土地上，
+在伟大的尼罗河两岸。
+
+===Original===
+And where the Ganges it doth flow,
+In India fine wheat doth grow,
+And price of labor is so cheap
+That it they can successful reap.
+===Chinese===
+在恒河流经之处，
+印度出产优质小麦，
+劳动力的价格如此低廉，
+他们能成功地收割。
+
+===Original===
+Then let the farmers justly prize
+The cows for land they fertilize,
+And let us all with songs and glees
+Invoke success into the cheese.
+===Chinese===
+那么让农民们正确地珍视
+奶牛，因为它们肥沃了土地，
+让我们所有人用歌声与欢笑
+为奶酪祈求成功。
+
+## Ensilage / 青贮饲料
+
+===Original===
+The farmers now should all adorn
+A few fields with sweet southern corn,
+It is luscious, thick and tall,
+The beauty of the fields in fall.
+===Chinese===
+农民们如今应该在
+几块田地上种满甜美的南方玉米，
+它甘美、茂密而高大，
+是秋日田野的美景。
+
+===Original===
+For it doth make best ensilage,
+For those in dairying engage,
+It makes the milk in streams to flow,
+Where dairymen have a good silo.
+===Chinese===
+因为它能制成最好的青贮饲料，
+对从事乳业的人而言，
+它使牛奶如溪流般源源不断，
+只要乳农有好的青贮窖。
+
+===Original===
+The cow is a happy rover
+O'er the fields of blooming clover,
+Of it she is a fond lover,
+And it makes milk pails run over.
+===Chinese===
+母牛是快乐的漫游者，
+穿行在盛开的三叶草田间，
+它是她深深的喜爱之物，
+它让牛奶桶满溢而出。
+
+## Fertile Lands and Mammoth Cheese / 肥沃的土地与巨型奶酪
+
+===Original===
+In barren district you may meet
+Small fertile spot doth grow fine wheat,
+There you may find the choicest fruits,
+And great, round, smooth and solid roots.
+===Chinese===
+在贫瘠的地区你可能遇到
+一小块肥沃的土地长着优质小麦，
+那里你能找到最好的水果，
+还有又大又圆又光滑又结实的根茎。
+
+===Original===
+But in conditions such as these
+You cannot make a mammoth cheese,
+Which will weigh eight thousand pounds,
+But where large fertile farms abounds.
+===Chinese===
+但在这样的条件下
+你无法制作巨型奶酪，
+那种重达八千磅的巨物，
+只有在大型肥沃农场遍布之处才行。
+
+===Original===
+Big cheese is synonymous name,
+With fertile district of the Thame,
+Here dairy system's understood,
+And they are made both large and good.
+===Chinese===
+大奶酪是同义的名字，
+与泰晤士河（Thame）肥沃的地区紧密相连，
+这里的人们懂得乳业体系，
+他们制作的奶酪又大又好。
+
+## Lines Read at a Dairymaids’ Social / 乳女社交会上朗诵的诗
+
+===Original===
+1887.
+===Chinese===
+1887年。
+
+===Original===
+Where the young lady waiters were dressed as dairymaids.
+===Chinese===
+年轻的女侍者们扮作乳女。
+
+===Original===
+Throughout the world they do extol
+The fame of our town Ingersoll,
+The capital of dairyland,
+To-night it seems like fairy land,
+The youth and beauty here arrayed,
+So sweet and neat each dairymaid.
+===Chinese===
+全世界都在颂扬
+我们英格索尔（Ingersoll）小镇的名声，
+乳业之都，
+今夜这里如仙境一般，
+青春与美丽汇聚于此，
+每位乳女都如此甜美而整洁。
+
+===Original===
+And worthy of a poet's theme,
+Sweet and smooth flows milk and cream,
+For song or glee what is fitter
+In this land of cheese and butter,
+But no young man should be afraid
+To court a pretty dairymaid.
+===Chinese===
+值得成为诗人的主题，
+牛奶与奶油甜蜜顺滑地流淌，
+在这奶酪与黄油的土地上，
+有什么比歌唱或欢歌更合适？
+但年轻男子不该害怕
+去追求一位漂亮的乳女。
+
+===Original===
+And far abroad he should not roam
+But find a charmer here at home,
+Find some one now your heart to cheer,
+Thus celebrate the jubilee year,
+Remember long this ladies' aid
+And each bewitching dairymaid.
+===Chinese===
+他不该远游他乡，
+而应在家乡觅得一位佳人，
+找个能温暖你心的人，
+以此庆祝这禧年，
+长久铭记这次妇女援助会
+和每位迷人的乳女。
+
+## Windmills and Stone Stables / 风车与石砌畜舍
+
+===Original===
+Cows suffered in the days of old
+For want of water and from cold,
+Now of good water they have fill
+For it is pumped by the windmill.
+===Chinese===
+母牛在旧时受苦受难，
+缺水又受寒，
+如今它们有了充足的清水，
+因为风车为它们抽水。
+
+===Original===
+No matter how well cows were fed
+They suffered cold in their board shed,
+But good stone walls now them enfold,
+And they are warm and safe from cold.
+===Chinese===
+无论母牛喂得多好，
+它们在木板棚里都受寒冷之苦，
+但如今厚实的石墙将它们环抱，
+它们温暖安全免受寒冷。
+
+===Original===
+Now they do enjoy their fodder,
+And repay with their full udder,
+If bran slops you on cow bestow
+Of milk it will increase the flow.
+===Chinese===
+如今它们享受着饲料，
+以满满的乳房回报主人，
+如果你给母牛喂麸皮泔水，
+牛奶的产量将会增加。
+
+===Original===
+And in your efforts do not halt
+But let them daily lick the salt,
+And never let the dogs them chase,
+But let them walk at their quiet pace.
+===Chinese===
+在你的努力中不要停歇，
+让它们每天舔食盐巴，
+永远不要让狗追赶它们，
+让它们安静地走自己的步伐。
+
+## Dairy Ode / 乳业颂
+
+===Original===
+The sweet milkmaid of early days
+Her own household she ably sways,
+And her daughters now milk the cows,
+And her sons they now guide the plows.
+===Chinese===
+早年间那位甜美的挤奶女工
+将自家事务打理得井井有条，
+她的女儿们如今在挤牛奶，
+她的儿子们在驾驭犁铧。
+
+===Original===
+These pleasing changes on a farm
+Doth give to rural life a charm,
+Let occupation none upbraid,
+But honor plowman and milkmaid.
+===Chinese===
+农场上这些可喜的变化
+赋予了乡村生活一种魅力，
+莫要鄙薄任何职业，
+而应尊重农夫与挤奶女工。
+
+===Original===
+For Burns with glory did endow
+And wove a garland round the plow,
+The source from which all wealth doth spring
+And happiness to all doth bring.
+===Chinese===
+因为彭斯（Burns）曾赋予犁以荣耀，
+在犁周围编织了花冠，
+它是所有财富的源泉，
+为所有人带来幸福。
+
+===Original===
+Our muse it doth refuse to sing
+Of cheese made early in the spring,
+When cows give milk from spring fodder
+You cannot make a good cheddar.
+===Chinese===
+我们的缪斯拒绝歌唱
+早春时节制作的奶酪，
+当母牛吃着春季饲料产奶时，
+你做不出好的切达奶酪（cheddar）。
+
+===Original===
+The quality is often vile
+Of cheese that is made in April,
+Therefore we think for that reason
+You should make later in the season.
+===Chinese===
+四月份制作的奶酪
+品质往往低劣，
+因此我们认为出于这原因，
+你应该推迟到季节晚些时候再制作。
+
+===Original===
+Cheese making now you should delay
+Until about the first of May.
+Then cows do feed on grassy field
+And rich milk they abundant yield.
+===Chinese===
+你该将奶酪制作推迟
+直到大约五月初。
+那时母牛在草地上吃草，
+丰盛的牛奶便大量产出。
+
+===Original===
+Ontario cannot compete
+With the Northwest in raising wheat,
+For cheaper there they it can grow
+So price in future may be low.
+===Chinese===
+安大略在种植小麦方面
+无法与西北地区竞争，
+因为那里种麦成本更低，
+所以未来价格可能走低。
+
+===Original===
+Though this a hardship it may seem,
+Rejoice that you have got the cream,
+In this land of milk and honey,
+Where dairy farmers do make money.
+===Chinese===
+虽然这看似艰难，
+但应庆幸你们拥有奶油，
+在这片牛奶与蜂蜜的土地上，
+乳业农场主们赚着钱。
+
+===Original===
+Utensils must be clean and sweet,
+So cheese with first class can compete,
+And daily polish up milk pans,
+Take pains with vats and with milk cans.
+===Chinese===
+器具必须干净无味，
+这样奶酪才能与一流产品竞争，
+每天要擦拭牛奶锅，
+细心打理奶槽和奶罐。
+
+===Original===
+And it is important matter
+To allow no stagnant water,
+But water from pure well or stream
+The cow must drink to give pure cream.
+===Chinese===
+有一件重要的事，
+不可让水停滞变质，
+奶牛必须饮用纯净井水或溪水，
+才能产出纯净的奶油。
+
+===Original===
+Canadian breeds 'tis best to pair
+With breeds from the shire of Ayr,
+They thrive on our Canadian feed
+And are for milking splendid breed.
+===Chinese===
+加拿大品种最好
+与艾尔郡（Ayr）的品种配种，
+它们在加拿大饲料上茁壮成长，
+是极好的产奶品种。
+
+===Original===
+Though 'gainst spring cheese some do mutter,
+Yet spring milk also makes bad butter,
+Then there doth arise the query
+How utilize it in the dairy:
+===Chinese===
+虽然有人对春季奶酪啧有烦言，
+但春季牛奶也做不出好黄油，
+于是便产生了疑问——
+如何在乳业中利用它？
+
+===Original===
+The milk it floats in great spring flood
+Though it is not so rich and good,
+Let us be thankful for this stream
+Of milk and also curds and cream.
+===Chinese===
+牛奶如春潮般涌流，
+虽然不如平时浓郁美好，
+让我们感恩这股溪流——
+牛奶、凝乳和奶油的溪流。
+
+===Original===
+All dairymen their highest aims
+Should be to make the vale of Thames,
+Where milk doth so abundant flow,
+Dairyland of Ontario.
+===Chinese===
+所有乳业者最高的目标
+应是让泰晤士河谷，
+牛奶如此丰沛流淌之地，
+成为安大略的乳业之乡。
+
+## Cheese Curd for Bait / 凝乳做鱼饵
+
+===Original===
+The following adventure was participated in by Mr. J. Podmore and Mr. W. D. Grant at Matheson's Cold Spring Cheese Factory in Zorra, 1888.
+===Chinese===
+以下冒险故事的主角是J. 波德莫尔先生（Mr. J. Podmore）和W. D. 格兰特先生（Mr. W. D. Grant），发生在1888年佐拉（Zorra）马西森冷泉奶酪工厂。
+
+===Original===
+Cheese buyers in hours of leisure
+Combine business with pleasure,
+And when they wish to go abroad
+They take their gun and fishing rod.
+===Chinese===
+奶酪买家在闲暇时光
+将买卖与消遣结合，
+当他们想外出游玩时，
+便带上猎枪和钓竿。
+
+===Original===
+This tale is true we pledge our word,
+They baited hook with a piece of curd,
+And let the rod hang from the boat,
+While curd and hook on pond did float.
+===Chinese===
+这个故事是真实的，我们以名誉担保，
+他们用一块凝乳做鱼饵挂钩，
+然后让钓竿悬垂在船边，
+凝乳和鱼钩在池塘上漂浮。
+
+===Original===
+And then they start for sport and fun,
+To try their luck with the shot gun,
+And quick they raised from their cover,
+Then brought low eight brace of plover.
+===Chinese===
+然后他们出发去猎取乐趣，
+用猎枪试试运气，
+他们迅速从隐蔽处起身，
+打落了八对千鸟。
+
+===Original===
+Now to the pond they do return,
+But loss of rod they have to mourn,
+They see it rushing through the water,
+And wonder what can be the matter.
+===Chinese===
+如今他们回到池塘边，
+却不得不为丢失钓竿而哀伤，
+他们看到它在水中飞速穿行，
+不知发生了什么事。
+
+===Original===
+But the courage of young Grant,
+It did not for a moment daunt,
+Though rod it now is far beyond,
+He plunged into deep, cold spring pond.
+===Chinese===
+但年轻的格兰特的勇气，
+没有一刻为之胆怯，
+尽管钓竿已经远在前方，
+他纵身跳入冰冷的深泉池塘。
+
+===Original===
+And seized his rod and then drew out
+A beauteous seven pound trout,
+Which had grown from the seed
+From spawn of California breed.
+===Chinese===
+他抓住钓竿，拉出一条
+美丽的七磅重鳟鱼，
+它从加利福尼亚品种的鱼卵
+生长而来。
+
+===Original===
+And Californian in its greed,
+On the sweet curd wished to feed;
+But, alas, for it's sad fate,
+It swallowed hook along with bait.
+===Chinese===
+那条加利福尼亚鳟鱼出于贪婪，
+想吃那甜蜜的凝乳；
+但唉，它可悲的命运，
+它连鱼钩带鱼饵一起吞了下去。
+
+## Thanksgiving Ode / 感恩颂
+
+===Original===
+November 15th, 1888.
+===Chinese===
+1888年11月15日。
+
+===Original===
+September came and with it frost
+The season's pasture it seemed lost,
+And the wondrous yield of corn
+Of its green beauty it was shorn.
+===Chinese===
+九月来临，霜冻随之而至，
+当季的牧场似乎已消亡，
+玉米的惊人产量
+也被剥去了翠绿的盛装。
+
+===Original===
+Frost it came like early robber,
+But gentle rains came in October,
+Which were absorbed by grateful soil;
+With green once more the pastures smile.
+===Chinese===
+霜冻来得像个提前的强盗，
+但十月里温柔的雨水降临，
+被感恩的土壤所吸收；
+牧场再次以翠绿微笑。
+
+===Original===
+And cows again are happy seen
+Enjoying of the pastures green,
+And flow of milk again they yield
+From the sweet feed of grassy field.
+===Chinese===
+母牛们又开始快乐地出现，
+享受着绿色的牧场，
+它们再次产出涓涓奶流，
+来自草场上甘美的饲料。
+
+===Original===
+And we have now a fine November,
+Warmer far than in September;
+The apple, which is queen of fruits,
+Was a good crop and so is roots.
+===Chinese===
+而我们如今迎来了美好的十一月，
+远比九月温暖；
+苹果——水果之王，
+收成不错，根茎也是如此。
+
+===Original===
+The rains they did replenish springs,
+And it gratitude to each heart brings,
+When we reflect on bounteous season,
+For grateful feelings all have reason.
+===Chinese===
+雨水补满了泉源，
+它为每颗心带来感恩之情，
+当我们反思这丰饶的季节，
+感恩之情人人都有理由。
+
+## When to Sell Grain and Farm Produce / 何时出售谷物与农产品
+
+===Original===
+Grain it should be sold in the fall
+Even if the price it should be small,
+For if you keep it till the spring
+Sometimes a less price it doth bring.
+===Chinese===
+谷物应在秋季出售，
+即便价格可能偏低，
+因为如果你留到春天，
+有时反而卖得更贱。
+
+===Original===
+For grain with whole world doth compete,
+You cannot raise the price of wheat,
+Then at once you should embark it
+On its way to world's market.
+===Chinese===
+因为谷物与全世界竞争，
+你无法抬高小麦的价格，
+那么你应该立刻将它装船，
+送往世界市场。
+
+===Original===
+We hope our views you don't despise,
+For grain doth shrink in weight and size,
+If you sell wheat you can get gold,
+Retain it, damp may make it mould.
+===Chinese===
+希望你不鄙视我们的观点，
+因为谷物会缩水减重，
+卖掉小麦你能得到黄金，
+若保留着，受潮可能发霉。
+
+===Original===
+Remember too that of your wheat
+The rats of it will fondly eat,
+Sell it and money then invest,
+And you can get good interest.
+===Chinese===
+还要记住，你的小麦
+老鼠会津津有味地吃掉，
+卖掉它然后投资，
+你就能获得不错的利息。
+
+===Original===
+The same remarks apply to cheese,
+It shrinks and frosts make it to freeze,
+Then careful man you have to hire
+At great expense to keep up fire.
+===Chinese===
+同样的道理适用于奶酪，
+它会缩水，霜冻会使它冻硬，
+然后你需要雇个细心的人，
+花费大量费用来维持炉火。
+
+===Original===
+If you your produce quick do move,
+The business soon it will improve,
+And then mankind will you bless
+For alleviating their distress.
+===Chinese===
+如果你快速销售你的产品，
+生意很快就会好转，
+人类将为你祝福，
+因为你减轻了他们的困苦。
+
+===Original===
+And it pays best to sell each pig,
+Plump and young, not old, fat and big,
+Young and tender now's the vogue
+Either in cattle or in hog.
+===Chinese===
+出售每头猪最划算的方式是，
+膘肥体壮且年轻的，不是年老肥大的，
+年轻娇嫩如今是时尚，
+无论是牛还是猪。
+
+## Four Acre Farm / 四英亩农场
+
+===Original===
+This is a tale, but it is truth,
+Of maiden lady named Ruth,
+She owned a small four acre farm,
+Which possessed some rural charm.
+===Chinese===
+这是一个故事，但却是真实的，
+关于一位名叫露丝（Ruth）的未婚女士，
+她拥有一座小小的四英亩农场，
+颇具几分乡村风情。
+
+===Original===
+This maiden she was past her youth,
+But none e're fell in love with Ruth,
+Though you must not infer from thence
+That she possessed not grace nor sense.
+===Chinese===
+这位姑娘已过了青春年华，
+但从未有人爱上露丝，
+虽然你不能因此推断
+她缺乏风度或见识。
+
+===Original===
+She was handsome in her day,
+But beauty quickly fades away,
+Good vegetables and fine roots
+She growed and choicest kind of fruits.
+===Chinese===
+她年轻时容貌美丽，
+但美貌很快就消逝了，
+她种植优质的蔬菜和上等的根茎，
+以及最好的各类水果。
+
+===Original===
+And a first-class good milch cow
+She kept, and a fine breeding sow,
+Her butter high price did command,
+Cow fed on best of pasture land.
+===Chinese===
+她养了一头一流的奶牛，
+还有一头优良的繁殖母猪，
+她的黄油卖得高价，
+奶牛吃的是最好的牧场草。
+
+===Original===
+On it was pond where swam her geese,
+From small flock of sheep she sheared fleece,
+And thus she passed year after year,
+Her cares they kept her in good cheer.
+===Chinese===
+塘里有她养的鹅在游泳，
+她从一小群羊身上剪取羊毛，
+就这样一年又一年过去，
+操劳使她保持了良好的精神。
+
+===Original===
+Each year she raised large chicken brood,
+And for them she grew lots of food,
+In winter time it was her rule
+To knit and spin up her own wool.
+===Chinese===
+每年她都孵化一大群小鸡，
+并为它们种植大量饲料，
+冬天她的惯例是
+编织和纺自己的羊毛。
+
+===Original===
+And thus her uneventful life
+Doth pass without jar or strife,
+'Tis seldom she e're feels alarm,
+But quietly tills her little farm.
+===Chinese===
+就这样她平淡无奇的一生
+在无风无浪中度过，
+她很少感到惊惶，
+只是安静地耕种她的小农场。
+
+===Original===
+To plow her little fields of course
+She does require to drive her horse,
+This little pony looks quite smart
+Drawing old maid in little cart.
+===Chinese===
+要耕她的小田地当然
+她需要驱策她的马，
+这匹小马看起来很精神，
+拉着老处女在小车上。
+
+## Eagle and Salmon / 鹰与鲑鱼
+
+===Original===
+Wilmot of fish culture fame,
+To this tale he lends his name,
+A pair of eagles built their nest
+On a lofty pine tree's crest.
+===Chinese===
+以养鱼闻名的威尔莫特（Wilmot），
+为这个故事贡献了他的名字，
+一对鹰在高耸的松树顶端
+筑了巢。
+
+===Original===
+And therein they regular rear
+A brood of young year after year,
+One day he saw one leave its nest,
+When for food it was in quest.
+===Chinese===
+它们在里面年复一年地
+养育着一群幼雏，
+有一天他看到一只离开巢穴，
+飞出去四处觅食。
+
+===Original===
+It did wing its flight on high,
+And then on water cast its eye,
+When it quickly did discover
+A great salmon in the river.
+===Chinese===
+它展翅高飞，
+然后将目光投向水面，
+很快它便发现
+河中有一条大鲑鱼。
+
+===Original===
+Like lightning flash down it doth sweep
+And its talons it buries deep,
+In salmon of enormous size
+He trys to rise in air with prize.
+===Chinese===
+它如闪电般俯冲而下，
+利爪深深扎入，
+它试图带着巨大的鲑鱼
+飞上天空。
+
+===Original===
+But all in vain he quickly found
+He could not carry thirty pound,
+And had bit more than he could chew
+For in the air no more he flew.
+===Chinese===
+但很快他发现一切都是徒劳，
+他无法携带三十磅的重量，
+他贪多嚼不烂，
+因为在空中再也飞不起来了。
+
+===Original===
+Wilmot he did gaze with wonder
+At the spot where he went under,
+Resolved to know what was the matter
+He poled his boat o'er the water.
+===Chinese===
+威尔莫特惊讶地凝视着
+它沉没的那个地方，
+决心弄清楚怎么回事，
+他撑着船划过水面。
+
+===Original===
+And he looked down and there he found
+That the eagle it was drowned,
+And its wings in part outspread,
+But alas it was quite dead.
+===Chinese===
+他向下望去，发现
+那只鹰已经溺水身亡，
+翅膀半展着，
+但唉，它已经完全死了。
+
+===Original===
+With grappling hook he drew him out,
+But attached to him was monster trout,
+Eagle could not extract his claws,
+And this the death of both did cause.
+===Chinese===
+他用抓钩把它拖出来，
+但一条巨大的鳟鱼还挂在他身上，
+鹰无法拔出利爪，
+这导致了两者的死亡。
+
+## Captain’s Adventure / 船长的冒险
+
+===Original===
+Three years ago my vessel lay
+In a port of Hudson Bay,
+I started off for the trading post,
+But on the way back I then got lost.
+===Chinese===
+三年前我的船停泊在
+哈德逊湾（Hudson Bay）的一个港口，
+我动身前往贸易站，
+但在返程途中迷了路。
+
+===Original===
+And the thought soon gave me the blues,
+Trudging along on my snow shoes,
+Over the wastes of drifting snow,
+While the wind it did fiercely blow.
+===Chinese===
+这个念头很快让我沮丧不已，
+穿着雪鞋蹒跚前行，
+越过茫茫的飘雪荒原，
+狂风在猛烈地呼啸。
+
+===Original===
+I feared that I would be froze hard,
+For it was a fearful blizzard,
+I was growing faint and weary,
+Not the slightest hopes to cheer me.
+===Chinese===
+我担心自己会冻僵，
+因为这是一场可怕的暴风雪，
+我变得虚弱疲惫，
+没有丝毫希望来鼓舞我。
+
+===Original===
+Without compass to bearing,
+My yells were beyond crews' hearing,
+But at last to my loud halloo
+There came a mournful ho, ho.
+===Chinese===
+没有罗盘来辨别方向，
+我的呼喊船员们听不见，
+但最后回应我响亮呼喊的，
+是一声悲伤的“呵，呵”。
+
+===Original===
+From creature white I thought 'twas ghost,
+And that I was forever lost,
+I heard horrid creature flutter,
+As it those strange sounds did utter.
+===Chinese===
+那白色的东西我以为是幽灵，
+以为我永远迷失了，
+我听到那可怕的生物扑扇翅膀，
+发出那些奇异的声响。
+
+===Original===
+At last I found that all this howl
+Was from a noble large white owl,
+And a happy apparition,
+So runs the Indian tradition.
+===Chinese===
+最后我发现这一切嚎叫
+来自一只高贵的大白猫头鹰，
+一个吉祥的征兆——
+印第安人的传说便是如此。
+
+===Original===
+It guides the lost one in distress
+And leads him out of wilderness,
+This strange bird I soon follow,
+And it still kept up its halloo.
+===Chinese===
+它引导迷途者脱离困境，
+将他带出荒野，
+我很快跟随这只奇异的鸟，
+它仍然不停地鸣叫。
+
+===Original===
+It seem'd that it cried to cheer me,
+I thought the ship was now near me,
+As I walked o'er the banks of snow
+I kept up a feeble halloo.
+===Chinese===
+它似乎在为我鼓劲加油，
+我以为船就在附近了，
+当我走过雪岸时，
+我发出微弱的呼喊。
+
+===Original===
+And but a little ways beyond
+From my own crew I got respond,
+With joy I was received by crew,
+So happy all at my rescue.
+===Chinese===
+就在不远处，
+我得到了自己船员的回应，
+船员们欣喜地迎接我，
+大家都为我的获救而高兴。
+
+===Original===
+It must be that some gentle soul
+Did then inhabit that strange fowl,
+But O to me 'twas wondrous fair,
+For it thus saved me from despair.
+===Chinese===
+一定是什么温柔的灵魂
+栖居在那只奇异的鸟中，
+但哦，它对我来说无比美妙，
+因为它就这样将我从绝望中拯救。
+
+===Original===
+The man's my foe who now doth growl
+At the strange sounds made by the owl,
+The sailors all they took delight
+To feed this bird so pure and white.
+===Chinese===
+那个如今咆哮抱怨的人是我的敌人，
+只因猫头鹰发出奇异的叫声，
+而水手们全都乐于
+喂养这只纯洁洁白的鸟。
+
+===Original===
+But soon the poor bird was o'erfed,
+Early one morn we found it dead,
+And my breast it heaved with sighs,
+And the tears poured from mine eyes.
+===Chinese===
+但很快这只可怜的鸟被喂撑了，
+一天清晨我们发现它死了，
+我的胸膛因叹息而起伏，
+泪水从我眼中涌出。
+
+===Original===
+But precious relic in glass case
+I oft gaze on its kindly face,
+And grateful memories it brings,
+When I behold its glorious wings.
+===Chinese===
+但这珍贵的遗骸装在玻璃柜中，
+我常常凝望它和善的面容，
+它带来感恩的记忆，
+当我凝视它辉煌的翅膀。
+
+===Original===
+To stuff such birds I knew the art
+On it I worked with my whole heart,
+To preserve each grace and feature
+Full of charms to me is creature.
+===Chinese===
+我懂得制作这类鸟标本的技艺，
+我全心全意地制作，
+为了保存每一份优雅与特征——
+这生灵对我满是魅力。
+
+## Indian Romance / 印第安传奇
+
+===Original===
+We know a hill is smooth and round,
+Where Indian relics may be found,
+This hill it hath a history,
+Though enveloped in mystery.
+===Chinese===
+我们知道一座圆润光滑的山丘，
+那里可以找到印第安人的遗迹，
+这座山丘有一段历史，
+虽然笼罩在神秘之中。
+
+===Original===
+All the youth do fondly glory
+For to read an Indian story,
+This hill was ancient camping ground,
+In creek near by did trout abound.
+===Chinese===
+所有年轻人都热衷于
+阅读印第安人的故事，
+这座山丘曾是古老的营地，
+附近小溪中鳟鱼成群。
+
+===Original===
+And from hill top they caught a gleam
+Of the river's broader stream,
+They came in their birch bark canoes
+Into this place of rendezvous.
+===Chinese===
+从山顶他们瞥见
+宽阔河流的粼粼波光，
+他们乘着桦皮独木舟
+来到这聚会之所。
+
+===Original===
+When States did Canada invade,
+Great Indian host was here arrayed,
+Here they rallied from near and far,
+In eighteen hundred and twelve war.
+===Chinese===
+当美国入侵加拿大时，
+大批印第安军队在此列阵，
+他们从远近各处集结于此，
+在1812年的战争中。
+
+===Original===
+Chief big Wolfe led them on to war,
+And bade farewell to morning star,
+He wedded her one year before,
+And her he fondly did adore.
+===Chinese===
+大沃尔夫酋长（Chief big Wolfe）率领他们奔赴战场，
+向晨星（morning star）告别，
+一年前他与她结为夫妻，
+他深情地爱慕着她。
+
+===Original===
+To him she never seemed so sweet,
+Her dress had beads worked o'er so neat,
+And her toilet to complete,
+Grand moccasins upon her feet.
+===Chinese===
+她在他眼中从未如此甜美，
+她的衣裙上珠饰精美地排列，
+为了完成她的装扮，
+脚上穿着华丽的鹿皮鞋。
+
+===Original===
+Tribe marches and they boldly fight,
+Longside of Brock on Queenstown height,
+With glory they do return crowned,
+Into the hill so smooth and round.
+===Chinese===
+部落行军并英勇作战，
+与布罗克将军（Brock）并肩在昆斯顿高地（Queenstown height），
+他们凯旋而归，头戴荣光，
+回到那座圆润光滑的山丘。
+
+===Original===
+Here big Wolfe drank much fire water,
+And it led to his own slaughter,
+His death alas did blast and mar,
+And dimmed the light of morning star.
+===Chinese===
+大沃尔夫在这里痛饮烈酒，
+这导致了他的杀身之祸，
+他的死唉，摧毁并毁损了一切，
+也黯淡了晨星的光芒。
+
+## Origin of the Toboggan / 雪橇的起源
+
+===Original===
+I am a hunter by profession,
+And when I make this confession,
+Of what I saw with mine own eyes,
+It may cause you some surprise.
+===Chinese===
+我是一名职业猎人，
+当我坦白
+亲眼所见之事时，
+或许会让你有些惊讶。
+
+===Original===
+But we at once now you do warn,
+That this is not a made up yarn,
+It happened in the interior,
+Far north of Lake Superior.
+===Chinese===
+但我们立即提醒你，
+这不是编造的故事，
+它发生在内陆，
+苏必利尔湖以北很远的地方。
+
+===Original===
+When up the hill setting my traps,
+I heard on trees peculiar raps,
+It made me then attentive hark,
+And then I heard pulling off the bark.
+===Chinese===
+当我在山上安放陷阱时，
+听到树上有奇怪的敲击声，
+这使我专注地倾听，
+然后我听到了剥树皮的声音。
+
+===Original===
+It was a bright and pleasant day,
+The distance was three miles away,
+And it caused me but slight alarm,
+When they around bark placed each arm.
+===Chinese===
+那是一个明亮宜人的日子，
+距离有三英里远，
+当他们将双臂环抱树皮时，
+只是让我微微吃惊。
+
+===Original===
+And threw the bark o'er their shoulder,
+I being a distant beholder
+Knew not what end they had in view,
+But I must own my wonder grew.
+===Chinese===
+然后将树皮搭在肩上，
+我作为远处的旁观者，
+不知他们意欲何为，
+但我承认我的好奇与日俱增。
+
+===Original===
+When I saw those men were warm dressed
+With good fur robe each one was blessed,
+In single file they marched up hill
+With strangest thoughts my mind did fill.
+===Chinese===
+当我看到那些人穿得暖暖和和，
+每人都有一件好的皮袍，
+他们排成单列走上山坡，
+最奇怪的念头充斥我的脑海。
+
+===Original===
+When each man in his robe began
+With tough bark to make toboggan,
+And quick as lightning down they slide,
+It seemed to me a dangerous ride.
+===Chinese===
+当每个人都裹着皮袍，
+用坚韧的树皮制作雪橇，
+然后闪电般地滑下去，
+在我看来这骑行颇为危险。
+
+===Original===
+The spot was covered o'er with hairs,
+And it seem'd mixed with blood of bears,
+And my two dogs Bull and Daisy,
+At sight and scent of it went crazy.
+===Chinese===
+那地方覆盖着毛发，
+似乎还混着熊血，
+我的两条狗布尔（Bull）和黛西（Daisy），
+看到闻到便发了狂。
+
+===Original===
+Could none of these been a true man,
+Or was I gross deceived by bruin,
+It was a long and glassy slide,
+Reached far up the mountain side.
+===Chinese===
+难道他们都不是真正的人？
+还是我被熊彻底骗了？
+那是一条长长的光滑滑道，
+延伸到山坡高处。
+
+===Original===
+They had been first enjoying the fun
+Of sliding down on their bare skin,
+Until their hide was getting worn,
+And their flesh was somewhat torn.
+===Chinese===
+他们最初享受着乐趣，
+光着身子往下滑，
+直到他们的皮肤被磨破，
+他们的肉也有点撕裂了。
+
+===Original===
+So Bear invented Toboggan,
+Which is a blessing to young man,
+And the fair maiden by his side,
+For both enjoy the pleasant ride.
+===Chinese===
+于是熊发明了雪橇，
+这对年轻人是一种恩赐，
+还有身旁美丽的少女，
+因为两人都享受这愉快的滑行。
+
+## Bear and Falls / 熊与瀑布
+
+===Original===
+Strange incidents do happen ever
+On the famed Niagara river,
+This thought to mind it now recalls
+Event three miles above the falls.
+===Chinese===
+奇特的事件总是在
+著名的尼亚加拉河上发生，
+这个念头如今唤起我的记忆——
+瀑布上方三英里处发生的事。
+
+===Original===
+Thrilling ventures there abound,
+A bear which weighed eight hundred pounds,
+Hunters they do him discover
+As he was swimming down the river.
+===Chinese===
+那里充满惊险的奇遇，
+一头重达八百磅的熊，
+猎人们发现它时，
+它正顺流游去。
+
+===Original===
+They felt he would be glorious prize
+This grand fat bear of mighty size,
+Three men they jump'd into canoe,
+A skilful and determined crew.
+===Chinese===
+他们觉得这头巨大的肥熊
+将是极好的猎物，
+三人跳上独木舟，
+一群技艺精湛、意志坚定的汉子。
+
+===Original===
+Soon alongside of him they row,
+But kindly feelings he doth show,
+Quick he scrambled o'er the boat side
+For to enjoy a good boat ride.
+===Chinese===
+很快他们划到它身旁，
+但它却表现出友善的样子，
+它迅速翻过船舷
+想要享受一番船上旅行。
+
+===Original===
+And as o'er the side he straddles
+They hit him on head with paddles,
+But all in vain, so two of crew
+A short time bade the bear adieu.
+===Chinese===
+当它跨在船舷上时，
+他们用桨击打它的头，
+但一切都是徒劳，两名船员
+不久便与熊“告别”了。
+
+===Original===
+And soon they swiftly swam to shore,
+But current down the river bore
+Man, bear and boat, the sound appals
+Of roaring mighty water falls.
+===Chinese===
+他们很快迅速游向岸边，
+但河水将人、熊和船
+向下游冲去，那震耳欲聋的
+巨瀑轰鸣声令人胆寒。
+
+===Original===
+But vigorous now he plys the oar,
+In hopes to safely reach the shore,
+But this made bear to grin and growl
+And wear on brow a horrid scowl.
+===Chinese===
+但他奋力划桨，
+希望能安全抵达岸边，
+但这让熊龇牙咧嘴咆哮，
+额头上露出可怕的怒容。
+
+===Original===
+So poor man sore against his will
+Finds that in boat he must keep still,
+Or else be hugged to death by bear,
+While sound of falls becomes more near.
+===Chinese===
+可怜的人违心地发现
+他在船上必须保持不动，
+否则就会被熊拥抱至死，
+而瀑布的声音越来越近。
+
+===Original===
+But his two friends so brave and true
+Row quick 'longside in a canoe,
+And fire in bruin leaden balls,
+Thus saving friend from bear and falls.
+===Chinese===
+但他那两位勇敢忠诚的朋友
+迅速划着独木舟靠过来，
+向熊发射了铅弹，
+就这样将朋友从熊与瀑布中解救出来。
+
+## Broken Raft Adventure / 破筏奇遇
+
+===Original===
+A man on Nova Scotian Bay
+On broken raft was borne away,
+Right out on the open sea
+Where the storm did blow so free,
+No shelter from the wind or wave
+He thought the gulf would be his grave,
+He had no food life to sustain,
+He laid him down there to remain,
+What happened he did know no more,
+===Chinese===
+一个在新斯科舍湾（Nova Scotian Bay）的人，
+乘着破损的筏子被冲走，
+径直漂向了大海，
+狂风在海面上肆虐，
+无处躲避风浪，
+他以为这片海湾将是他的坟墓，
+没有食物维系生命，
+他躺下准备就此了却余生，
+后来发生了什么他一无所知。
+
+===Original===
+But old man on Prince Edward's shore
+Saw raft drifting near his shed
+And thought the poor man was quite dead,
+He called for help and soon they bore
+His lifeless body to the shore,
+===Chinese===
+但一位老人在爱德华王子岛（Prince Edward）岸边，
+看到筏子漂近他的棚屋，
+以为那可怜人已经死了，
+他呼救，人们很快将
+他毫无生气的身体抬上岸。
+
+===Original===
+But old man he did them desire
+To place the body near the fire,
+And wrap it up in blankets warm,
+Which did act like to a charm,
+And soon the breath it did return,
+With gratitude his heart did burn,
+To think he was again restored
+Unto his friends whom he adored.
+===Chinese===
+但老人让他们
+把身体放在火堆旁，
+用温暖的毯子包裹起来，
+这如同施展了魔法，
+很快呼吸恢复了，
+他心中燃起感激之情，
+想到自己又回到了
+他所挚爱的朋友们身边。
+
+## Bear Hunt / 猎熊
+
+===Original===
+Two youths came over from York state,
+Bill Brown and Tom Dawes his mate,
+For many months they were wishing
+The sport of hunting and of fishing.
+===Chinese===
+两个青年从纽约州（York state）过来，
+比尔·布朗（Bill Brown）和汤姆·道斯（Tom Dawes）是他的伙伴，
+许多月来他们一直渴望
+打猎和钓鱼的运动。
+
+===Original===
+They rowed along the lake in punt,
+When tired of fishing they would hunt,
+At river's mouth they caught fine trout,
+In woods close by they saw bear's snout.
+===Chinese===
+他们划着小船沿湖而行，
+钓鱼倦了便去打猎，
+在河口他们捉到了好鳟鱼，
+近旁的树林里他们看到了熊鼻。
+
+===Original===
+In front of her play little chubs,
+Fat and slick her darling cubs,
+Kind thoughts in their breasts they smother
+And cruelly they shoot the mother.
+===Chinese===
+在她前面嬉戏的是小崽子们，
+她心爱的幼崽又肥又滑，
+他们将心中的善意扼杀，
+残忍地射杀了母熊。
+
+===Original===
+And bullet fearful tore her jaws,
+A bloody wound, but with her paws,
+Erect in air an awful sight,
+She was prepared for her young to fight.
+===Chinese===
+子弹可怕地撕裂了她的颚，
+一个血淋淋的伤口，但她举起双爪，
+直立在空中，一副骇人的景象，
+她准备好为她的孩子而战。
+
+===Original===
+But this did not daunt bold Bill Brown,
+With club he tried to knock her down,
+But she gave him an awful hug,
+With paws she at him fierce did tug.
+===Chinese===
+但这并没有吓倒勇猛的比尔·布朗，
+他用棍棒试图将她打倒，
+但她给了他一个可怕的拥抱，
+用爪子凶狠地撕扯他。
+
+===Original===
+He would been smothered but for Dawes,
+Who rescued him from her great paws,
+With club he knocked her on the crown
+And thus he saved the life of Brown.
+===Chinese===
+若不是道斯，他就会被闷死，
+道斯将他从她的巨爪下救出，
+用棍棒击中了她的头顶，
+就这样他救了布朗的命。
+
+===Original===
+She rose again with savage frown
+And quickly broke two ribs for Brown,
+His clothes were all torn with her claws,
+She smeared with blood both Brown and Dawes.
+===Chinese===
+她又站起来，凶狠地皱着眉，
+迅速打断了布朗的两根肋骨，
+他的衣服全被她的利爪撕破，
+她把布朗和道斯都涂满了鲜血。
+
+===Original===
+But Dawes now quick doth end the strife
+By stabbing her with hunting knife,
+And now around this hunter bold
+His bear skin coat keeps out the cold.
+===Chinese===
+但道斯迅速用猎刀刺杀了她，
+结束了这场搏斗，
+如今这位勇猛的猎人身上
+熊皮大衣为他抵御寒冷。
+
+## Coon Hunting / 猎浣熊
+
+===Original===
+Canadians oft by light of moon
+Love to go a hunting coon,
+But this our tale it is no yarn,
+While chopping down tree Henry Karn
+Found therein a hollow chamber
+Full of coons who there did clamber,
+===Chinese===
+加拿大人常在月光下
+喜欢去猎浣熊，
+但我们的故事并非虚构，
+亨利·卡恩（Henry Karn）在砍树时，
+发现树干里有个空洞，
+里面挤满了爬来爬去的浣熊。
+
+===Original===
+It made them a home superior,
+Warm and snug in the interior.
+And he did count therein eleven
+Who long had found it a safe haven,
+===Chinese===
+这里成了它们上等的家，
+内部温暖而舒适。
+他数出里面共有十一只，
+它们早已将此处当作安全的避风港。
+
+===Original===
+But it is sad to read their fate,
+For out of them he slaughtered eight.
+But trouble to him now occurs
+What shall he do with those fine furs,
+===Chinese===
+但读到它们的命运令人悲伤，
+因为十一只中他宰杀了八只。
+但麻烦现在降临到他身上——
+那些好毛皮该怎么处理？
+
+===Original===
+Shall he grand overcoat display
+Or make them into robe for sleigh.
+===Chinese===
+是做成气派的大衣炫耀，
+还是做成雪橇用的皮毯。
+
+## Sailor’s Yarn / 水手的故事
+
+===Original===
+While voyaging on northern seas
+For days we could not catch a breeze,
+But were held fast as if in vice
+Surrounded by the bergs of ice,
+===Chinese===
+当在北方的海上航行时，
+连续数日我们抓不到一丝风，
+被牢牢困住如同在虎钳中，
+周围全是冰山环绕。
+
+===Original===
+We could not move the ship or boat
+But on low, flat iceberg we did float;
+Of provisions we took good store
+With big oars we rowed the berg to shore,
+===Chinese===
+我们无法移动船只，
+只能浮在低平的冰山上漂行；
+我们储备了充足的给养，
+用大桨将冰山划向岸边。
+
+===Original===
+And pride and joy each one feels
+When we had caught ten thousand seals,
+And our brave boys each one they dare
+To boldly capture great white bear;
+===Chinese===
+当捕到一万只海豹时，
+每个人都感到骄傲与喜悦，
+我们勇敢的小伙子们个个敢于
+大胆捕捉巨大的白熊；
+
+===Original===
+On floating berg we built with boards
+A storehouse for to hold our hordes,
+We had a stove and stock of coal,
+So we enjoyed this voyage droll,
+===Chinese===
+在漂浮的冰山上我们用木板
+建造了仓库来存放战利品，
+我们有炉子和煤炭储备，
+所以这次滑稽的航行我们乐在其中。
+
+===Original===
+In centre of berg we dug a hole
+And erected a strong pole,
+The frost and ice soon held it fast
+And well it served us for a mast,
+===Chinese===
+在冰山的中心我们挖了个洞，
+竖起一根坚固的柱子，
+冰霜很快将它牢牢冻住，
+它很好地充当了我们的桅杆，
+
+===Original===
+On which we stretched out our sails
+And scud along before the gales,
+Until we came to an island
+And on its sides it seemed highland,
+===Chinese===
+我们在上面张开船帆，
+乘着疾风快速航行，
+直到我们来到一座岛屿，
+它两侧看起来像高地。
+
+===Original===
+And Britain being queen of seas,
+For her this island we did seize,
+To give her new coaling station
+For to benefit the nation,
+===Chinese===
+不列颠是海上女王，
+我们为她夺取了这座岛屿，
+给她一座新的加煤站，
+为国家谋取利益。
+
+===Original===
+So when we had sailed landward
+We erected British standard
+On the highest mountain top,
+Which graceful down to sea did slope,
+===Chinese===
+所以当我们向陆地航行时，
+我们在最高的山顶上
+竖起了英国国旗，
+山坡优美地向大海倾斜。
+
+===Original===
+We cast our anchor in its side
+So to explore it far and wide,
+But what was our astonishment
+Without the least admonishment,
+===Chinese===
+我们在它侧面抛下锚
+以便广泛探索它，
+但我们的惊讶无以言表，
+没有丝毫预兆，
+
+===Original===
+Our island soon away did float
+As if it was a mighty boat.
+Can you believe this wondrous tale?
+===Chinese===
+我们的岛屿很快漂走了，
+仿佛它是一艘巨大的船。
+你能相信这个奇妙的故事吗？
+
+===Original===
+It proved to be a monster whale,
+And o'er the ocean quick it flew
+With our great iceberg and our crew,
+Until it came to Newfoundland,
+Where all did safe on the ground land;
+===Chinese===
+它原来是一头巨大的鲸鱼，
+它载着我们的大冰山和船员
+迅速飞过大海，
+直到它来到纽芬兰（Newfoundland），
+所有人都安全上岸；
+
+===Original===
+Poor whale was stranded on the beach
+And his sea home no more could reach,
+Our crew in great wealth each on shares,
+By selling whale and seals and bears,
+===Chinese===
+可怜的鲸鱼搁浅在海滩上，
+再也回不到它的海洋家园，
+我们的船员每人分得一大笔财富，
+靠出售鲸鱼、海豹和熊。
+
+===Original===
+We hired steam tug to reach our ship,
+Now free from ice we had quick trip,
+And she being loaded down with seal,
+And we all shared in common weal,
+===Chinese===
+我们雇了蒸汽拖船回到我们的船，
+如今无冰阻航，旅途迅速，
+船上满载着海豹，
+我们共同分享利益。
+
+===Original===
+For joy each of us had reason,
+Making two trips in one season.
+===Chinese===
+我们每个人都有理由欢喜，
+在一个季节中完成了两次航行。
+
+## Hunters and Trappers / 猎人与捕兽者
+
+===Original===
+Two hunters near to Hudson Bay,
+Their names John Grant and Tom McKay,
+Their skill and courage naught could daunt,
+The boldest one perhaps was Grant.
+===Chinese===
+哈德逊湾附近的两位猎人，
+他们的名字是约翰·格兰特（John Grant）和汤姆·麦凯（Tom McKay），
+他们的技艺与勇气无所畏惧，
+最勇敢的也许是格兰特。
+
+===Original===
+The winter was their busy time,
+When all was snow and frost and rime,
+It paid best then to pull trigger,
+For then furs were better thicker.
+===Chinese===
+冬天是他们忙碌的时节，
+当万物被雪、霜和冰凌覆盖，
+那时扣动扳机最为划算，
+因为那时的毛皮更厚更好。
+
+===Original===
+While setting trap Grant cut through boot
+And quick the blood gushed from his foot,
+The horrid scene, now who can paint,
+For loss of blood soon makes him faint.
+===Chinese===
+格兰特在安放陷阱时割穿了靴子，
+鲜血迅速从他的脚涌出，
+这可怕的场景谁又能描绘？
+失血很快使他昏厥。
+
+===Original===
+But his kind partner Tom McKay
+The rush of blood he tried to stay,
+And when its flow did somewhat slack
+He carried him upon his back.
+===Chinese===
+但他善良的搭档汤姆·麦凯
+试图止住奔涌的血液，
+当血流稍微减缓时，
+他将他背在背上。
+
+===Original===
+As homeward he doth slowly go,
+A track of blood is o'er the snow,
+But long and weary is the way
+And soon exhausted is McKay.
+===Chinese===
+当他缓慢地向家走去，
+雪地上留下一条血迹，
+但路途漫长而疲惫，
+麦凯很快就筋疲力尽。
+
+===Original===
+He feels assistance he doth want,
+For to rescue his dear friend Grant,
+He stood him up against a tree
+While the blood yet flowed quite free.
+===Chinese===
+他觉得需要援助，
+为了营救他亲爱的朋友格兰特，
+他将他靠在一棵树上，
+此时血仍然流得很猛。
+
+===Original===
+Now wolves had visited the trap
+And blood from snow they eager lap,
+Then tracked poor Grant, for on the snow
+The blood in heavy drops did flow.
+===Chinese===
+这时狼群造访了陷阱之处，
+急切地舔食雪上的血迹，
+然后追踪可怜的格兰特，
+因为雪地上大滴的血在流淌。
+
+===Original===
+He soon got help, then John McKay
+Doth hurry back without delay,
+And what a sight then met their gaze
+Filled them with horror and amaze.
+===Chinese===
+他很快找来了帮手，约翰·麦克雷
+立刻赶了回去，
+映入眼帘的景象
+让他们惊恐万分。
+
+===Original===
+The sight their minds will ever haunt,
+Mangled by wolves was their friend Grant,
+But round him several wolves were slain
+With bullet holes right through their brain.
+===Chinese===
+那景象将永远萦绕在他们心头，
+他们的朋友格兰特被狼群撕碎，
+但他身边躺着几只被打死的狼，
+脑部有子弹贯穿的孔洞。
+
+===Original===
+For he had fought hard for his life,
+And some he slew with hunting knife,
+And he is still quite surrounded,
+While fierce brutes are badly wounded.
+===Chinese===
+因为他为生命而拼命搏斗，
+用猎刀杀死了几只狼，
+他仍然被团团围住，
+那些凶猛的野兽也伤势严重。
+
+===Original===
+Now clubs doth soon dash out their brains
+And then they gather Grant's remains,
+They cut two saplings both same size,
+With twigs they lace them acrosswise.
+===Chinese===
+现在棍棒很快敲碎了狼的脑壳，
+然后他们收集了格兰特的遗骸，
+他们砍了两根同样粗细的幼树，
+用细枝将它们交叉编织。
+
+===Original===
+So it then made for the poor dead
+A good soft and pliable bed,
+Now to his home remains they bear,
+Where his poor wife is in despair.
+===Chinese===
+这样便为死去的可怜人
+做了一张柔软而有弹性的床，
+如今他们将遗骸运回家中，
+他可怜的妻子在那里悲痛欲绝。
+
+## Wild Goose Shot at Midnight / 午夜射雁
+
+===Original===
+Nov., 1888.
+===Chinese===
+1888年11月。
+
+===Original===
+From the regions of the north
+Where the waters now are frozen,
+Towards the south they issue forth
+A flock of wild geese of four dozen.
+===Chinese===
+从北方的区域
+那里水域已经结冰，
+它们向南方飞去，
+一群四打大雁。
+
+===Original===
+But when they flew o'er the river Thames
+They swooped down to take a dive,
+But sport with shot gun at them aims
+And one at least did not survive.
+===Chinese===
+但当它们飞越泰晤士河（Thames）时，
+它们俯冲下来觅食，
+但一个猎人举猎枪瞄准了它们，
+至少有一只未能幸免。
+
+===Original===
+And he now says it tasted fine,
+And that it was both fat and big,
+A hungry man did on it dine,
+Satisfied with just one leg.
+===Chinese===
+他如今说味道不错，
+又肥又大，
+一个饥饿的人饱餐了一顿，
+仅一条腿就心满意足。
+
+===Original===
+He was sorry fowl to kill,
+But they awoke him from his slumber,
+The air with cackle they did fill,
+And thus they lost one of their number.
+===Chinese===
+他很遗憾杀了一只禽鸟，
+但它们将他从睡梦中吵醒，
+空气中充满了嘎嘎的叫声，
+就这样它们失去了一员。
+
+## Adventures with Bears / 与熊的冒险
+
+===Original===
+I bought of land two miles square,
+I knew not it contained a bear,
+I never thought there would be any,
+But alas, I found many;
+===Chinese===
+我买了两平方英里的土地，
+我不知道上面有熊出没，
+我从未想过会有任何熊，
+但唉，我发现了很多；
+
+===Original===
+The bush was thick and mat and tangle,
+It made it a perfect jungle,
+But one mile square of good dry land
+Was enough for me to take in hand;
+===Chinese===
+灌木丛又密又纠缠，
+简直成了完美的丛林，
+但一平方英里的干燥好地
+足够我着手经营；
+
+===Original===
+Swamp I could reach but when frozen,
+Then I saw bears by the dozen,
+Thick as monkies in Africa,
+And many a strange trick I saw,
+===Chinese===
+沼泽地只有在结冰时才能到达，
+那时我看到成打的熊，
+多得像非洲的猴子，
+我还看到了许多奇怪的把戏。
+
+===Original===
+Gamboling with the greatest ease,
+High up the trunks of the big trees,
+While some were swinging from branches
+And hanging on them with their haunches;
+===Chinese===
+它们轻松自在地嬉戏，
+爬上大树的高高树干，
+有些从树枝上荡来荡去，
+用后腿悬挂在上面；
+
+===Original===
+But quietly I then tilled my farm,
+The bears at first done me no harm,
+Till one night I was roused by dogs,
+And found a bear was at my hogs,
+===Chinese===
+但我安静地耕种着我的农场，
+熊起初没有伤害我，
+直到一天夜里我被狗叫声惊醒，
+发现一头熊在偷我的猪，
+
+===Original===
+He threw a pig across each shoulder
+And there I was a sad beholder,
+But to the house I quickly run
+For to procure my loaded gun,
+===Chinese===
+它将一头猪搭在每只肩上，
+我站在一旁悲伤地看着，
+但我迅速跑回屋子
+取来我的上了膛的枪。
+
+===Original===
+And as he could not run but slow,
+So heavy laden through the snow,
+I him full soon did overtake,
+And his courage quick I did shake,
+===Chinese===
+因为它只能缓慢地奔跑，
+负重艰难地穿行在雪地里，
+我很快便追上了它，
+立刻动摇了它的勇气，
+
+===Original===
+For by the leg my good bold dog
+He bravely caught the thievish rogue,
+And this move made him soon fork o'er
+To me at once the largest porker,
+===Chinese===
+因为我那勇敢的好狗
+咬住了那偷贼的腿，
+这一招迫使它立刻
+将最大的那头猪放下了。
+
+===Original===
+For moment squeeze it did pig stun,
+But up he rose and quick he run,
+The bear now scared his only hope,
+To let at once the other pig drop,
+===Chinese===
+那一瞬间的挤压让猪昏了过去，
+但它很快站起来跑开了，
+熊现在害怕了，唯一的希望
+就是立刻放下另一头猪。
+
+===Original===
+I shot the bear right through the eyes
+And secured a valued prize,
+There's nothing I love so to eat
+In winter time as the bear's meat,
+===Chinese===
+我一枪射中了熊的眼睛，
+获得了一份珍贵的猎物，
+冬天里没有什么比熊肉
+更让我喜欢吃了，
+
+===Original===
+So a victory I soon won
+And sold for high price grease and skin;
+The bears on honey love to thrive,
+One morn was wrecked my best beehive,
+===Chinese===
+所以我很快赢得了胜利，
+高价卖出了熊脂和熊皮；
+熊喜欢以蜂蜜为生，
+一天早晨我最好的蜂箱被毁了，
+
+===Original===
+That day I was to sell the honey
+For to raise some ready money,
+But bear my views he did despise
+And proudly carried off the prize;
+===Chinese===
+那天我正要卖掉蜂蜜
+换取一些现钱，
+但熊蔑视了我的打算，
+傲慢地带走了战利品；
+
+===Original===
+That night I set a good spring gun,
+With rails I built for him a run,
+Open all way to hive of bees,
+He tried again a hive to seize,
+===Chinese===
+那天晚上我架好了一支弹簧枪，
+用木条为它搭建了一条通道，
+直通蜜蜂的蜂箱，
+它又想偷一箱蜜蜂，
+
+===Original===
+But all his efforts were in vain,
+He sprung the gun and he was slain,
+O'er the fact I felt quite funny
+It well repaid me for my honey;
+===Chinese===
+但它的一切努力都是徒劳，
+它触发了枪，被击毙了，
+这件事让我觉得很有趣，
+足以补偿我失去的蜂蜜；
+
+===Original===
+One bear was playing on me joke,
+Carrying off all my young stock,
+I set my trap, built round it fence,
+Resolved he ne'er would get from thence,
+===Chinese===
+有一头熊在跟我开玩笑，
+叼走了我所有的小猪崽，
+我设下陷阱，周围建起围栏，
+决心不让它再逃出来，
+
+===Original===
+But at the first he did me hoax,
+For he was cunning as a fox,
+He dug under and stole my bait,
+But I next sunk trap and sealed his fate,
+===Chinese===
+但第一次它就骗了我，
+因为它狡猾如狐，
+它从下面挖洞偷走了诱饵，
+但下次我把陷阱下沉封住了它的命运。
+
+===Original===
+My good iron trap again it caught
+A great bear but it came to naught,
+Breakfast he had at my expense
+And he then showed wondrous sense,
+===Chinese===
+我那好用的铁夹又夹住了一头大熊，
+但一切都白费了，
+它在我这里白吃了一顿早餐，
+然后展现出惊人的智慧。
+
+===Original===
+Trap he picked up with greatest ease
+And dashed it to pieces on the trees,
+But blacksmith soon did it repair
+For I was bound to have that bear,
+===Chinese===
+它轻松地拔起了陷阱，
+在树上把它摔成碎片，
+但铁匠很快将它修好，
+因为我一定要抓住那头熊。
+
+===Original===
+I attached to trap a heavy clog,
+It was like lifting a small log,
+I drove in it some sharp iron spikes
+Which would cut deep each time he strikes,
+===Chinese===
+我在陷阱上拴了一块沉重的木疙瘩，
+它重得像一根小圆木，
+我在上面钉了些锋利的铁钉，
+每次它挣扎都会深深扎入。
+
+===Original===
+He tried again to steal my bait
+And break my trap at the old rate,
+But he soon dashed out his own brains,
+His carcass it brought me great gains;
+===Chinese===
+它又试图偷我的诱饵，
+按老办法破坏我的陷阱，
+但它很快砸破了自己的脑袋，
+它的尸体为我带来了丰厚的收益；
+
+===Original===
+A neighbour man who would not work
+I thought that he did steal my pork,
+But at last I found long black hairs,
+Then I knew it was the bears,
+===Chinese===
+有个懒惰的邻居
+我以为他偷了我的猪肉，
+但最后我发现了长长的黑毛，
+我才知道是熊干的。
+
+===Original===
+I put through barrels rods of iron
+So they a bear neck would environ,
+And rods together they would snap,
+I found him choked quite dead in trap,
+===Chinese===
+我在桶里穿了铁棒，
+它们会卡住熊的脖子，
+铁棒合拢就会夹紧，
+我发现它在陷阱中窒息而死。
+
+===Original===
+Since then my strife with bears did cease,
+Now many years I've lived in peace.
+===Chinese===
+从那以后我与熊的争斗结束了，
+如今我已平静地生活了许多年。
+
+## Queen’s Jubilee Ode / 女王禧年颂
+
+===Original===
+1887.
+===Chinese===
+1887年。
+
+===Original===
+Canada proves her devotion
+To her who rules o'er land and sea,
+For loyal thoughts do hearts inspire,
+To make more glorious empire.
+===Chinese===
+加拿大证明了她的忠诚，
+献给统治陆地与海洋的她，
+因为忠诚的思想激励着人心，
+使帝国更加辉煌。
+
+===Original===
+'Tis fifty years since Queen was crowned,
+Her brow with golden circlet bound,
+She was a girl, graceful, fair,
+And has felt joy and anxious care.
+===Chinese===
+女王加冕已五十年，
+金色冠冕束在额头，
+当年她是一位优雅美丽的少女，
+经历了欢乐与忧心。
+
+===Original===
+Happy years of married life
+She enjoyed as Albert's wife,
+But Albert died, the wise and good,
+And she was left in widowhood.
+===Chinese===
+她作为阿尔伯特（Albert）的妻子
+享受了幸福的婚姻岁月，
+但阿尔伯特——那位睿智善良的人去世了，
+她从此守寡。
+
+===Original===
+In her reign the power of steam
+On land and sea became supreme,
+And all now have strong reliance
+In fresh victories of science.
+===Chinese===
+在她的统治下蒸汽的力量
+在陆地与海洋上称霸，
+如今所有人都对
+科学的新胜利充满信心。
+
+===Original===
+For man doth lightning now employ
+And uses it for message boy,
+And when he wants a brilliant light,
+Electric orbs do shine most bright.
+===Chinese===
+因为人类如今驱使闪电
+将它当作信使，
+当他需要明亮的光芒时，
+电灯球体闪耀着最耀眼的光。
+
+===Original===
+Britain's empire is extending,
+Truth and justice ever blending,
+May strife and discord ever cease,
+And jubilee inaugurate peace.
+===Chinese===
+不列颠帝国在不断扩展，
+真理与正义始终交融，
+愿纷争与不和永远消弭，
+禧年开启和平的时代。
+
+## Bear and Whale / 熊与鲸
+
+===Original===
+A fable of the British and Russian dispute of 1885.
+===Chinese===
+一则关于1885年英俄争端的寓言。
+
+===Original===
+Russians suffer sad distress
+For lack of freedom of the press,
+But oft' times they are full able
+To enlighten with a fable.
+===Chinese===
+俄罗斯人饱受可悲的困苦，
+因为缺乏新闻自由，
+但他们常常完全能够
+用一则寓言来启迪人心。
+
+===Original===
+And they enjoy a humorous tale
+Of a bear and monster whale,
+The bear he went to the sea shore
+The mighty ocean to explore.
+===Chinese===
+他们喜欢一个幽默的故事，
+关于一头熊和一头巨鲸，
+那头熊去了海边，
+要探索浩瀚的海洋。
+
+===Original===
+And this it quick enraged the whale
+Who beat the ocean with his tail,
+With foaming words he told the bear
+That he would strip his hide and hair.
+===Chinese===
+这很快激怒了那头鲸鱼，
+它用尾巴拍打大海，
+口吐白沫地对熊说
+要剥掉它的皮毛。
+
+===Original===
+If he ever found him more
+Encroaching on his sea shore,
+The bear replied I will not quail
+At frothing words of any whale.
+===Chinese===
+如果它再发现熊
+侵犯它的海岸线，
+熊回答说：我不会在任何鲸鱼
+口吐狂言时退缩。
+
+===Original===
+For you are a lump of blubber,
+Whale rejoined you are land lubber,
+Thus bandying epithets so vile,
+Of bear grease and of whale oil.
+===Chinese===
+因为你只是一团脂膏，
+鲸鱼回敬道：你是旱鸭子，
+就这样互掷粗鄙的绰号，
+熊脂与鲸油。
+
+===Original===
+Sharks and fishes of the ocean
+Were thrown into great commotion,
+The hawks and eagles of the air,
+Lions and tigers gathered there.
+===Chinese===
+海中的鲨鱼与鱼类
+陷入了巨大的骚动，
+空中的鹰与隼，
+陆上的狮与虎都聚集过来。
+
+===Original===
+Bear he wished the whale to slaughter,
+But he was afraid of water,
+The great whale feared that he might strand
+If he ventured on the dry land.
+===Chinese===
+熊想要屠杀鲸鱼，
+但它害怕水，
+巨大的鲸鱼担心如果它
+冒险上岸就会搁浅。
+
+===Original===
+So at last great Russia Bear
+Went back again to his own lair,
+And British whale content to be
+Greatest monarch of the sea.
+===Chinese===
+最终伟大的俄罗斯熊
+回到了自己的巢穴，
+而不列颠鲸鱼满足于做
+海洋最伟大的君王。
+
+## Gordon and Burnaby / 戈登与伯纳比
+
+===Original===
+1885.
+===Chinese===
+1885年。
+
+===Original===
+When the Chinese did rebel,
+Gordon alone he could them quell,
+With justice they his name revere,
+The man who bullets did not fear.
+===Chinese===
+当中国人起义时，
+戈登（Gordon）独自一人便能平定他们，
+他们公正地尊崇他的名字，
+那个不惧子弹的人。
+
+===Original===
+It seemed as if his life had charm
+That spear or lance could never harm,
+He went alone this wondrous man
+To fight false prophet of Sudan.
+===Chinese===
+仿佛他的生命有护符庇佑，
+长矛或枪矛都无法伤害他，
+这位奇人独自前往
+对抗苏丹的伪先知。
+
+===Original===
+Assistance it arrives too late,
+And traitors they have oped the gate,
+To meet the foe he doth advance,
+But fatal wound receives from lance.
+===Chinese===
+援助来得太迟了，
+叛徒们已打开了城门，
+他迎敌前进，
+但被长矛刺中致命一击。
+
+===Original===
+And Britons all they do take pride
+In Burnaby's Asiatic ride,
+Russian mysteries to discover,
+He crossed many a plain and river.
+===Chinese===
+不列颠人都以
+伯纳比（Burnaby）的亚洲之行为荣，
+为了揭开俄罗斯的奥秘，
+他穿越了无数平原与河流。
+
+===Original===
+And his brave spirit led the van
+To relieve Gordon in Sudan,
+With his strong arm every blow
+Laid at his feet some Arab foe.
+===Chinese===
+他英勇的精神冲锋在前，
+去解救苏丹的戈登，
+他强有力的臂膀每一击
+都将阿拉伯敌人打倒在地。
+
+===Original===
+But strong brave man who knew no fear,
+He was transfixed by Arab spear,
+And thus brave men their lives have lost,
+Of war let nations never boast.
+===Chinese===
+但这个强壮勇敢、无所畏惧的人，
+被阿拉伯人的长矛刺穿，
+就这样勇者献出了生命，
+各国永远不应以战争夸耀。
+
+===Original===
+Unless it is in self defence,
+Then they have glorious recompense,
+But arts of peace they should be prized
+By nations truly Christianized.
+===Chinese===
+除非是在自卫中，
+那时他们才有光荣的回报，
+和平的技艺应当被
+真正基督教化的国家所珍视。
+
+## Poets and Philosophers / 诗人与哲学家
+
+===Original===
+Bacon, Hogg, Lamb and Shakespeare
+===Chinese===
+培根、霍格、兰姆与莎士比亚
+
+===Original===
+Bacon, philosopher profound,
+With mighty thoughts his works abound,
+Reflections did his mind engage
+Were in advance of his own age.
+===Chinese===
+培根（Bacon），深邃的哲学家，
+他的作品充满了伟大的思想，
+他的头脑所进行的思考
+超越了他自己的时代。
+
+===Original===
+And Hogg the Ettrick shepherd bard,
+High honors all do him award,
+Great fame and glory he did reap
+While tending to his flock of sheep.
+===Chinese===
+而霍格（Hogg），埃特里克的牧羊诗人，
+所有人都授予他崇高的荣誉，
+他在牧羊的同时
+收获了伟大的名声与荣耀。
+
+===Original===
+And Lamb, the gentle and the good,
+His works all show a happy mood;
+About these names there is no waste,
+Pleasing to fancy and to taste.
+===Chinese===
+而兰姆（Lamb），温和善良之人，
+他的作品都流露出愉悦的情怀；
+这些名字毫无虚饰，
+令想象力与品味都感到愉悦。
+
+===Original===
+Some critics think they do make clear
+The fact that Bacon wrote Shakespeare,
+But a gent lives in New York
+Asks what effect will it have on pork.
+===Chinese===
+有些批评家认为他们已经证实
+培根写了莎士比亚的作品，
+但纽约的一位绅士问道
+这对猪肉会有什么影响。
+
+===Original===
+Of course it would quick awaken
+A higher estimate of Bacon,
+But it is folly for to rear
+His fame on ruins of Shakespeare.
+===Chinese===
+当然这会迅速唤起
+人们对培根更高的评价，
+但将他的声名建立在
+莎士比亚的废墟上是愚蠢的。
+
+===Original===
+Though Will was not college bred,
+With Greek they did not cram his head,
+But he well knew by translations
+The history of the ancient nations.
+===Chinese===
+虽然威尔（Will）并非学院出身，
+没有用希腊语塞满他的脑袋，
+但他通过译本很好地了解了
+古代民族的历史。
+
+===Original===
+And mingled daily in the strife
+With people in all walks of life,
+His plays they are to nature true
+Because he wrote of what he knew.
+===Chinese===
+他每天与各行各业的人
+打成一片，
+他的戏剧忠于自然，
+因为他写的是他所了解的。
+
+===Original===
+"Alas that I have wandered here and there"
+He does cry out in his despair,
+While he did lead a wandering life
+And left alone his loving wife.
+===Chinese===
+“唉，我已四处漂泊流浪”
+他在绝望中如此哭喊，
+他过着漂泊的生活，
+留下了他深爱的妻子独自一人。
+
+## James Hogg / 詹姆斯·霍格
+
+===Original===
+The wondrous shepherd James Hogg
+Was happy with his good sheep dog,
+===Chinese===
+神奇的牧羊人詹姆斯·霍格（James Hogg）
+与他的好牧羊犬相伴快乐。
+
 ===Original===
 Meditating o'er his sweet lays
 
 While his fleecy flocks did graze.
-
 ===Chinese===
 沉思吟咏他甜美的诗章，
 
@@ -12394,7 +14437,6 @@ After he reached to man's estate,
 While his flocks were busy feeding
 
 His favourite authors he was reading.
-
 ===Chinese===
 他的学问来得迟缓，
 
@@ -12412,7 +14454,6 @@ Of witches both in prose and verse,
 And he in fairy tales did glory
 
 Traditions of each shepherd's story.
-
 ===Chinese===
 奇异故事他常常讲述，
 
@@ -12430,7 +14471,6 @@ Of the deeds of bold Prince Charley,
 And how the charming bonnie Flora
 
 Soothed the Prince when in his sorrow.
-
 ===Chinese===
 这位牧人日夜吟唱，
 
@@ -12448,11 +14488,10 @@ As his gathering of McGregor,
 The lover's heart is all aflame
 
 To meet lassie when the kye comes hame.
-
 ===Chinese===
 很少有歌曲如此激昂，
 
-像他的《麦格雷戈集结》，
+像他的《麦格雷戈的集结》，
 
 恋人心中燃烧着火焰，
 
@@ -12466,7 +14505,6 @@ And sang them unto countless throngs,
 Great Kennedy has passed away
 
 Now mournful is our Scottish lay.
-
 ===Chinese===
 但有一位热爱牧人歌曲，
 
@@ -12476,9 +14514,9 @@ Now mournful is our Scottish lay.
 
 我们的苏格兰歌谣如今充满哀伤。
 
-===Original===
 ## Highland Sketches / 高地素描
 
+===Original===
 The Romans, Saxons and the Danes
 
 Did oft o'er run the Scottish plains.
@@ -12486,7 +14524,6 @@ Did oft o'er run the Scottish plains.
 So daring were those mauraders
 
 And skilful too were invaders.
-
 ===Chinese===
 罗马人、撒克逊人与丹麦人，
 
@@ -12504,7 +14541,6 @@ But oft he was in great alarm,
 When Highlanders o'er plain would sweep
 
 And drive to hills his steers and sheep.
-
 ===Chinese===
 低地农人安享他的农场，
 
@@ -12522,7 +14558,6 @@ The lowlands to them did belong,
 Each highland chief he ruled like king
 
 And Bards they did his praises sing.
-
 ===Chinese===
 因为高地人在歌谣中被教导，
 
@@ -12540,7 +14575,6 @@ Marching to battle with his clan,
 And when the foe attacked their chief
 
 The clansmen rushed to his relief.
-
 ===Chinese===
 战时酋长冲锋在前，
 
@@ -12558,7 +14592,6 @@ In Killicrankie's famous pass,
 The highlanders with joy and glee
 
 Rushed on them led by bold Dundee.
-
 ===Chinese===
 当他们在基利克兰基（Killicrankie）著名的隘口，
 
@@ -12576,7 +14609,6 @@ But they strove to ford the Garry,
 Soon many on the field lay dead,
 
 In river floated many a head.
-
 ===Chinese===
 低地军队不肯迟疑，
 
@@ -12594,7 +14626,6 @@ Of battlefield they soon were Lord,
 And historians will rank the
 
 Chief highland victory of Killicrankie.
-
 ===Chinese===
 氏族成员手持精良阔剑，
 
@@ -12612,7 +14643,6 @@ Victorious at Preston Pans,
 Under Prince Charlie full of hope,
 
 They drove the troops were led by Cope.
-
 ===Chinese===
 高地氏族再度横扫，
 
@@ -12630,7 +14660,6 @@ While Highland blood the heather dyes,
 For months he wandered 'mong the hills
 
 Young Flora strove to soothe his ills.
-
 ===Chinese===
 但查理从卡洛登（Culloden）仓皇逃走，
 
@@ -12648,7 +14677,6 @@ For sake of thirty thousand pounds,
 But Highlanders the gold despise,
 
 And honor only each doth prize.
-
 ===Chinese===
 当他被猎犬追缉，
 
@@ -12666,7 +14694,6 @@ From France a vessel hove in sight,
 And safely bore the gallant Prince
 
 To the sunny shores of France.
-
 ===Chinese===
 终于令查理欣喜若狂，
 
@@ -12684,7 +14711,6 @@ Be filled with hardy Highland men,
 Who love bagpipes and bonnets blue
 
 And give to Britain soldiers true.
-
 ===Chinese===
 愿每一座山丘与峡谷，
 
@@ -12694,10 +14720,9 @@ And give to Britain soldiers true.
 
 为不列颠输送真正的战士。
 
-
-===Original===
 ## Castle Gordon / 戈登堡
 
+===Original===
 In youth we spent a pleasant day
 
 Round Castle Gordon on the Spey,
@@ -12709,7 +14734,6 @@ Can compare with the Clan Gordon,
 In India, China and Sudan,
 
 They manfully have led the van.
-
 ===Chinese===
 少年时我们度过愉快的一天，
 
@@ -12723,9 +14747,9 @@ They manfully have led the van.
 
 他们英勇地冲锋在前。
 
-===Original===
 ## River Clyde / 克莱德河
 
+===Original===
 The Glasgow people do take pride
 
 In their river both deep and wide,
@@ -12733,7 +14757,6 @@ In their river both deep and wide,
 In early times the youth and maid
 
 Did o'er its shallow waters wade.
-
 ===Chinese===
 格拉斯哥人为他们
 
@@ -12751,7 +14774,6 @@ And dug it deep with the steam dredge,
 And now proudly on its bosom floats
 
 The mighty ships and great steamboats.
-
 ===Chinese===
 但城市不惜出资，
 
@@ -12769,7 +14791,6 @@ For they themselves have made the Clyde,
 Great and navigable river,
 
 Where huge fleets will float forever.
-
 ===Chinese===
 难怪市民们引以为豪，
 
@@ -12787,7 +14808,6 @@ Which oft' has stood the battle's shock,
 The river it doth boldly guard,
 
 So industry may reap reward.
-
 ===Chinese===
 邓巴顿（Dunbarton）高耸的城堡岩，
 
@@ -12805,11 +14825,12 @@ Is yet required so down the stream
 Strong batteries are erected,
 
 So commerce may be safe protected.
-
 ===Chinese===
 但他们认为仍需更多防护，
 
-于是在下游建起强大的炮台，
+因此沿着河流下游
+
+建起了坚固的炮台，
 
 使商贸得到安全的保障。
 
@@ -12821,7 +14842,6 @@ To see upon his bosom ride
 The commerce of his youngest bride,
 
 The fair and lovely charming Clyde.
-
 ===Chinese===
 老海洋如今也引以为豪，
 
@@ -12831,9 +14851,9 @@ The fair and lovely charming Clyde.
 
 那美丽迷人的克莱德河。
 
-===Original===
 ## Lofty Actors Withdraw / 巨人退场
 
+===Original===
 As one by one the lofty actors of the age
 
 Withdraw from clianging play on history's page,
@@ -12841,7 +14861,6 @@ Withdraw from clianging play on history's page,
 The act of war and peace of old and new contending
 
 For it is long ere there's harmonious blending.
-
 ===Chinese===
 当时代的巨人一个接一个，
 
@@ -12859,7 +14878,6 @@ Hath perished in the fight between the new and old,
 The victor and the vanquished Lincoln and Lee,
 
 The former he four million slaves set free.
-
 ===Chinese===
 许多高贵而勇敢的演员
 
@@ -12877,7 +14895,6 @@ The first he on the Lord placed strong reliance,
 And in the justice of his cause he bade the North
 
 As grand emancipators they should issue forth.
-
 ===Chinese===
 后者以英勇和智谋作战，
 
@@ -12895,7 +14912,6 @@ His mighty deeds of valour they 'ere more will chant,
 And now doth pass from stage this last named actor,
 
 In crushing Southern slavery potent factor.
-
 ===Chinese===
 在伟大的北方之上，格兰特（Grant）的名字凯旋传扬，
 
@@ -12905,10 +14921,9 @@ In crushing Southern slavery potent factor.
 
 他是粉碎南方奴隶制的重要力量。
 
-
-===Original===
 ## United States / 美利坚合众国
 
+===Original===
 The United States is wondrous land,
 
 Within its mighty borders grand,
@@ -12916,7 +14931,6 @@ Within its mighty borders grand,
 They are a world unto themselves,
 
 In South the Negro plows and delves.
-
 ===Chinese===
 美利坚是一片神奇的土地，
 
@@ -12934,7 +14948,6 @@ Grapes and rice too may be gotten,
 The west for corn, cattle and swine,
 
 On which millions o'er the world dine.
-
 ===Chinese===
 种植烟草、甘蔗、棉花，
 
@@ -12952,7 +14965,6 @@ Equaled only by Nevada,
 And o'er the world you can't behold
 
 Aught like California's mines of gold.
-
 ===Chinese===
 科罗拉多（Colorado）的银山，
 
@@ -12970,7 +14982,6 @@ Of grapes and oranges and peaches,
 And Florida the land of flowers
 
 Is famous for its orange bowers.
-
 ===Chinese===
 她的出口远达四方，
 
@@ -12988,7 +14999,6 @@ Wondrous mines of coal and iron,
 Great marvel of these modern days,
 
 All you require yourselves could raise.
-
 ===Chinese===
 宾夕法尼亚（Pennsylvania）群山环绕，
 
@@ -13006,7 +15016,6 @@ With their own half of continent,
 Though Uncle Sam is most wealthy,
 
 Canada's content and healthy.
-
 ===Chinese===
 但加拿大人依然满足于
 
@@ -13024,7 +15033,6 @@ Sprung alike from British nation,
 May peaceful odes alone be sung
 
 'Tween people of one race and tongue.
-
 ===Chinese===
 山姆与她是血脉至亲，
 
@@ -13042,7 +15050,6 @@ Then none will dare to do her wrong,
 Either as a youthful nation
 
 Or in Imperial Federation.
-
 ===Chinese===
 当加拿大人口达到千万之众，
 
@@ -13052,9 +15059,9 @@ Or in Imperial Federation.
 
 还是在帝国联邦之中。
 
-===Original===
 ## Caledonia Springs, New York / 纽约卡里多尼亚泉
 
+===Original===
 The water spouts up from the ground
 
 And there doth form a pond around,
@@ -13062,7 +15069,6 @@ And there doth form a pond around,
 'Tis fed from no apparent rills,
 
 And it near by drives several mills.
-
 ===Chinese===
 泉水从地面喷涌而出，
 
@@ -13080,7 +15086,6 @@ Where fish are propagate by Green,
 Fish hatcheries here had their birth,
 
 And now they're spread o'er all the earth.
-
 ===Chinese===
 这里可以看见若干小池塘，
 
@@ -13098,7 +15103,6 @@ Rush around their circular route,
 Of various breeds, age and size,
 
 Speckled o'er with various dyes.
-
 ===Chinese===
 每个池塘里成千上万的鳟鱼，
 
@@ -13116,7 +15120,6 @@ On specimens all petrified,
 Here church is built of those rare stone,
 
 Fish, reptiles, birds, in days bygone.
-
 ===Chinese===
 地质学家骄傲地凝视着，
 
@@ -13134,7 +15137,6 @@ As it is far from sea and lake,
 Even the hill tops do abound
 
 With proofs here flowed the sea profound.
-
 ===Chinese===
 它在心中唤起奇妙的思绪，
 
@@ -13152,7 +15154,6 @@ On an ancient burial ground,
 Those who once did tread the heather
 
 Now rest quietly here together.
-
 ===Chinese===
 我们怀着崇敬环顾四周，
 
@@ -13162,10 +15163,9 @@ Now rest quietly here together.
 
 如今在这里静静安息在一起。
 
-
-===Original===
 ## Local Sketches / 乡土素描
 
+===Original===
 On grassy amphitheatre,
 
 Spectators sit to view the war,
@@ -13173,7 +15173,6 @@ Spectators sit to view the war,
 'Mong bold contestants on the plain
 
 Where each doth strive the prize to gain.
-
 ===Chinese===
 在绿草如茵的圆形剧场，
 
@@ -13191,13 +15190,12 @@ And see great hammer thrown afar,
 See running, jumping, highland fling,
 
 At concert hear the skylark sing.
-
 ===Chinese===
 来看壮观的拔河比赛，
 
 看大铁锤被远远抛出，
 
-看赛跑、跳远、高地掷木棒，
+看赛跑、跳远和高地舞，
 
 在音乐会上听云雀歌唱。
 
@@ -13209,7 +15207,6 @@ Like echoes from the distant hills,
 And the bold sound of the pibroch,
 
 Which does resound o'er highland loch.
-
 ===Chinese===
 风笛送来阵阵颤栗，
 
@@ -13227,7 +15224,6 @@ Will gather on the banks of Thames,
 And though we have a tug of war
 
 'Twill leave no wound or deadly scar.
-
 ===Chinese===
 年轻人、少女和优雅的老太太们，
 
@@ -13237,9 +15233,9 @@ And though we have a tug of war
 
 却不会留下伤口或致命的疤痕。
 
-===Original===
 ## Brain Engravings / 大脑的铭文
 
+===Original===
 Great wonder is the human brain,
 
 How it impressions doth retain,
@@ -13247,7 +15243,6 @@ How it impressions doth retain,
 Inscribed on it are autographs,
 
 And there is also photographs.
-
 ===Chinese===
 人脑是多么伟大的奇迹，
 
@@ -13265,7 +15260,6 @@ It is deep graven in this book,
 A great variety here belongs,
 
 Snatches of sermons and of songs.
-
 ===Chinese===
 每一座山丘、平原和角落，
 
@@ -13283,7 +15277,6 @@ Both mighty thoughts and foolish dreams,
 Here love and hope so bright and fair,
 
 There hate and doubt and dark despair.
-
 ===Chinese===
 你会发现无数的主题，
 
@@ -13301,7 +15294,6 @@ Where youthful lovers first did kiss,
 Here are memories of childhood
 
 And of old ages thoughtful mood.
-
 ===Chinese===
 这里还有幸福的凉亭，
 
@@ -13319,7 +15311,6 @@ Both of suffering and delight,
 You see the parting with old friend,
 
 And where new hearts with yours do blend.
-
 ===Chinese===
 仔细审视这全部，真是奇异的景象，
 
@@ -13337,7 +15328,6 @@ For our comfort it is given,
 Indented deep in mind of wise
 
 Are glories of the heavenly prize.
-
 ===Chinese===
 最伟大的祝福，天堂的希望，
 
@@ -13347,9 +15337,9 @@ Are glories of the heavenly prize.
 
 是那天国奖赏的荣耀。
 
-===Original===
 ## Survival of the Fittest / 适者生存
 
+===Original===
 Now let the hero of our song,
 
 Be he who gentle treats the throng,
@@ -13357,7 +15347,6 @@ Be he who gentle treats the throng,
 And would not cruel treat another,
 
 But to each be as to a brother.
-
 ===Chinese===
 现在让我们歌中的英雄，
 
@@ -13375,7 +15364,6 @@ And be possessed of strength and grit,
 Then strong as proof of holy writ,
 
 For to survive he is most fit.
-
 ===Chinese===
 他必须兼具理智与机智，
 
@@ -13393,7 +15381,6 @@ The fittest only is the best,
 These have a right for to survive,
 
 And well they do deserve to thrive.
-
 ===Chinese===
 按照我们的标准，
 
@@ -13411,7 +15398,6 @@ It will bring no revolution,
 But revolve in Christian sphere,
 
 Where scripture truths are prized and dear.
-
 ===Chinese===
 这种类型的进化，
 
@@ -13429,7 +15415,6 @@ And presses on in his career,
 Undaunted struggling for the right,
 
 Though all mankind 'gainst him unite.
-
 ===Chinese===
 给我们那个百折不挠的人，
 
@@ -13447,7 +15432,6 @@ Where he has found true honour's fount,
 Yet those below he don't despise,
 
 But strives to aid them for to rise.
-
 ===Chinese===
 虽然他已站在最高峰顶，
 
@@ -13457,22 +15441,20 @@ But strives to aid them for to rise.
 
 而是努力帮助他们向上攀登。
 
-
-===Original===
 ## Motto / 座右铭
 
+===Original===
 Politeness, perseverance and pluck,
 
 To their possessor will bring good luck.
-
 ===Chinese===
 礼貌、毅力与勇气，
 
 将为它们的拥有者带来好运。
 
-===Original===
 ## Things Should Be Judged by Merit / 事物当以价值论
 
+===Original===
 A picture hung in a public hall,
 
 And it was much admired by all,
@@ -13480,7 +15462,6 @@ And it was much admired by all,
 Painted by a true artist's hand,
 
 The subject it was truly grand.
-
 ===Chinese===
 一幅画悬挂在公共大厅，
 
@@ -13498,7 +15479,6 @@ Valued at ten thousand pounds,
 Beauteous lady none 'ere passed her,
 
 She was the work of an old master.
-
 ===Chinese===
 它的名声传遍全世界，
 
@@ -13516,7 +15496,6 @@ And saw 'twas work of modern days,
 Then quick it was pronounced a daub,
 
 And artist but a money grab.
-
 ===Chinese===
 最后一位敏锐的批评家凝视审视，
 
@@ -13534,7 +15513,6 @@ Will lend to struggling helping hand,
 Then let no man of dues be shorn,
 
 If he a subject doth adorn.
-
 ===Chinese===
 真正的、高贵的、伟大的事物，
 
@@ -13544,9 +15522,9 @@ If he a subject doth adorn.
 
 只要他装点了题材。
 
-===Original===
 ## The Gates Ajar / 半掩的门
 
+===Original===
 A good kind man who knew no malice,
 
 Happy with wife and daughter Alice,
@@ -13554,7 +15532,6 @@ Happy with wife and daughter Alice,
 More precious far to him than gold,
 
 His little darling six years old.
-
 ===Chinese===
 一位善良的好人，从无恶意，
 
@@ -13572,7 +15549,6 @@ His career too soon it ends,
 The casket friends enshrined with flowers,
 
 While soul had fled to heavenly bowers.
-
 ===Chinese===
 一位真正的贵族，朋友众多，
 
@@ -13590,7 +15566,6 @@ Admired by all was gates ajar,
 The widow led her little girl
 
 To where death his dart did hurl.
-
 ===Chinese===
 花圈很美，但那颗星——
 
@@ -13608,7 +15583,6 @@ But child exclaimed he's won the crown,
 And he will watch for me afar,
 
 And keep for me the gates ajar.
-
 ===Chinese===
 它击倒了她可怜的父亲，
 
@@ -13626,7 +15600,6 @@ He will point out the heavenly mount,
 Here neither sun nor moon doth shine,
 
 Lighted with radiance all divine.
-
 ===Chinese===
 当我们跨过水晶的泉源，
 
@@ -13644,7 +15617,6 @@ Anxious at the pearly gate,
 For I would fear to view alone
 
 The glories of the heavenly throne.
-
 ===Chinese===
 因为我知道他会为我等待，
 
@@ -13662,7 +15634,6 @@ Safe into the heavenly palace,
 And glories to me will unfold
 
 As we tread the streets of gold.
-
 ===Chinese===
 爸爸会迎接他的小爱丽丝，
 
@@ -13672,10 +15643,9 @@ As we tread the streets of gold.
 
 当我们踏上黄金铺就的街道。
 
-
-===Original===
 ## Child Made Happy / 获得快乐的孩子
 
+===Original===
 In a great city hospital
 
 There lay poor Mary Crosby small,
@@ -13683,7 +15653,6 @@ There lay poor Mary Crosby small,
 She had no friends her heart to cheer,
 
 So time with her passed sad and drear.
-
 ===Chinese===
 在一家大城市的医院里，
 
@@ -13701,7 +15670,6 @@ Month after month she passed in pain,
 She had no relative nor friend
 
 Who aid or comfort could her lend.
-
 ===Chinese===
 她寻求安适却徒然无果，
 
@@ -13719,7 +15687,6 @@ And deplored the poor child's fate,
 She tried to make doll of her finger,
 
 And sang to it poor little singer.
-
 ===Chinese===
 一位外科医生看到她凄惨的状况，
 
@@ -13737,7 +15704,6 @@ The weary days she spent in cot,
 For the poor child she could not walk,
 
 And it soon exhausted her to talk.
-
 ===Chinese===
 她的命运确实可怖，
 
@@ -13755,7 +15721,6 @@ And with it she all day did play,
 The giver often she did bless,
 
 And thought sometimes she was princess.
-
 ===Chinese===
 但外科医生给她买了鲜艳的丝带，
 
@@ -13773,7 +15738,6 @@ She fancied she was beauteous bride,
 And was possessed of great riches,
 
 Or thought herself a wealthy Duchess.
-
 ===Chinese===
 她对此如此引以为豪，
 
@@ -13791,7 +15755,6 @@ Imagining that she was fair.
 But poor child feels that she must die,
 
 She asks the surgeon to come nigh.
-
 ===Chinese===
 她把丝带系在发间，
 
@@ -13809,7 +15772,6 @@ She asked him for to take her hand,
 Thanked him for ribbon green and blue,
 
 Then evermore bade him adieu.
-
 ===Chinese===
 他慈祥地站在她身旁，
 
@@ -13819,9 +15781,9 @@ Then evermore bade him adieu.
 
 然后永远地与他告别。
 
-===Original===
 ## Power of Love / 爱的力量
 
+===Original===
 Love it is the precious loom,
 
 Whose shuttle weaves each tangled thread,
@@ -13829,7 +15791,6 @@ Whose shuttle weaves each tangled thread,
 And works flowers of exquisite bloom,
 
 Shedding their perfume where we tread.
-
 ===Chinese===
 爱是那珍贵的织机，
 
@@ -13839,9 +15800,9 @@ Shedding their perfume where we tread.
 
 在我们行走之处洒落芬芳。
 
-===Original===
-## Her Lover's Step / 恋人的脚步
+## Her Lover’s Step / 恋人的脚步
 
+===Original===
 Step, step, step, 'tis her lover's walk,
 
 She knows his step as well's his talk;
@@ -13849,7 +15810,6 @@ She knows his step as well's his talk;
 He is the favorite of her choice,
 
 So his step's familiar as his voice.
-
 ===Chinese===
 脚步、脚步、脚步，那是恋人的步履，
 
@@ -13867,7 +15827,6 @@ And it is now her husband's tread;
 His homeward step it cheers her life,
 
 For she is a kind faithful wife.
-
 ===Chinese===
 脚步、脚步、脚步，她如今已婚，
 
@@ -13885,7 +15844,6 @@ His steps at last do cease forever;
 And she doth soon hear the tread
 
 Of men who do bear out the dead.
-
 ===Chinese===
 但他既是丈夫也是恋人，
 
@@ -13903,7 +15861,6 @@ Though she knows sorrow is but vain;
 For him she never can recall,
 
 And no more hear his footsteps fall.
-
 ===Chinese===
 她的心因痛苦而阵阵悸动，
 
@@ -13921,7 +15878,6 @@ And visit her in their old home;
 But time approaches, she must die,
 
 Her husband's footsteps she hears nigh.
-
 ===Chinese===
 但她仍然希望他会回来，
 
@@ -13939,7 +15895,6 @@ I hear the echo in my heart;
 Now happiness dispels the gloom,
 
 Radiant with joy my face doth bloom.
-
 ===Chinese===
 脚步、脚步、脚步，我们永不分离，
 
@@ -13957,7 +15912,6 @@ She joyous cried he's come at last;
 And soon she breathes out her last breath,
 
 He guides her through the vale of death.
-
 ===Chinese===
 痛苦与磨难都已过去，
 
@@ -13967,10 +15921,9 @@ He guides her through the vale of death.
 
 他引领她走过死亡的幽谷。
 
-
-===Original===
 ## The Useful Weed / 有用的杂草
 
+===Original===
 Do not despise the humble weed,
 
 For the Lord He first sowed the seed,
@@ -13978,7 +15931,6 @@ For the Lord He first sowed the seed,
 Perhaps it bears most precious fruit,
 
 And useful leaves and potent root.
-
 ===Chinese===
 不要鄙视卑微的杂草，
 
@@ -13996,7 +15948,6 @@ Countless millions it yet may feed,
 Or future ages it may prize,
 
 Finding in it beauteous dyes.
-
 ===Chinese===
 虽然它现在看似无用的杂草，
 
@@ -14014,7 +15965,6 @@ Will make the heated pulse beat calm,
 And the future men of science,
 
 May place on it strong reliance.
-
 ===Chinese===
 或是一种珍贵的疗愈药膏，
 
@@ -14032,7 +15982,6 @@ In advancing skill and art,
 And no person now doth know
 
 How useful are the weeds that grow.
-
 ===Chinese===
 它可能在推动技艺和艺术方面，
 
@@ -14050,7 +15999,6 @@ They may yet be used for clothing,
 Producing silken glossy coat,
 
 Or paper fine for the bank note.
-
 ===Chinese===
 我们如今厌恶地看待杂草，
 
@@ -14068,7 +16016,6 @@ And do not grow the cumbrous weed,
 Either in garden or in field,
 
 Where plants with profit now do yield.
-
 ===Chinese===
 但你现在必须留心，
 
@@ -14078,9 +16025,9 @@ Where plants with profit now do yield.
 
 那里如今长着有益的作物。
 
-===Original===
 ## Golden Egg / 金蛋
 
+===Original===
 In ancient times we have been told
 
 A goose did lay an egg of gold,
@@ -14088,7 +16035,6 @@ A goose did lay an egg of gold,
 She did produce one every day,
 
 So regular this goose did lay.
-
 ===Chinese===
 古人告诉我们，
 
@@ -14106,7 +16052,6 @@ Wanted her to lay them faster,
 And he at last the goose did kill,
 
 Gold grist no more came to his mill.
-
 ===Chinese===
 但她愚蠢的主人，
 
@@ -14124,7 +16069,6 @@ In California's mines of gold,
 There they keep both hens and chickens,
 
 'Mong the gravel scratching pickings.
-
 ===Chinese===
 但我们现在讲一个奇闻，
 
@@ -14142,7 +16086,6 @@ Is too heavy for their dinner,
 For it they cannot well digest,
 
 As it lies solid in their breast.
-
 ===Chinese===
 但母鸡们发现那闪亮的金粒，
 
@@ -14160,7 +16103,6 @@ In their craw the shining gold,
 Made up of particles so fine,
 
 The purest gold in all the mine.
-
 ===Chinese===
 于是它们被宰杀，你会看到
 
@@ -14178,7 +16120,6 @@ When he has sweet fowl for dinner,
 And he doth find within its craw,
 
 A little golden bonanza.
-
 ===Chinese===
 矿工是多么快乐啊，
 
@@ -14196,7 +16137,6 @@ Is worthy of the poet's pen,
 For she doth well deserve the praise
 
 Bestowed on her for her fine lays.
-
 ===Chinese===
 而在安大略，母鸡
 
@@ -14206,10 +16146,9 @@ Bestowed on her for her fine lays.
 
 因她优秀的产蛋而给予的赞美。
 
-
-===Original===
 ## Little Dora / 小朵拉
 
+===Original===
 I tell you what my little Dora,
 
 You do cause my heart to sorrow,
@@ -14217,7 +16156,6 @@ You do cause my heart to sorrow,
 Tell me now you little misses
 
 What you do with all your kisses.
-
 ===Chinese===
 我告诉你啊小朵拉，
 
@@ -14235,7 +16173,6 @@ From each aunt and little cousin,
 Said she I do intend dear pa
 
 To give them all to you and ma.
-
 ===Chinese===
 我看你从每个阿姨和小表亲那里，
 
@@ -14253,7 +16190,6 @@ But I will give you back each kiss,
 And both of you will feel you're blest
 
 When I pay you interest.
-
 ===Chinese===
 一个吻我也不会少，
 
@@ -14271,7 +16207,6 @@ And put my principle to test,
 And you can dividend partake,
 
 For my bank will never break.
-
 ===Chinese===
 你们最好在我的银行投资，
 
@@ -14281,9 +16216,9 @@ For my bank will never break.
 
 因为我的银行永远不会倒闭。
 
-===Original===
-## Lines on the Death of a Farmer's Wife / 悼农夫之妻
+## Lines on the Death of a Farmer’s Wife / 悼农夫之妻
 
+===Original===
 This good woman when in this life,
 
 She was kind mother and good wife,
@@ -14291,7 +16226,6 @@ She was kind mother and good wife,
 And managed her household with care,
 
 She and her husband happy pair.
-
 ===Chinese===
 这位善良的女人在世时，
 
@@ -14309,7 +16243,6 @@ By the large family she has raised,
 She laid up treasures in the skies,
 
 And now enjoys the Heavenly prize.
-
 ===Chinese===
 她的名字将长久被赞美，
 
@@ -14327,7 +16260,6 @@ And ardent all the day did toil,
 For work it to her had a charm,
 
 And busy was each hand and arm.
-
 ===Chinese===
 她每天清晨带着愉快的微笑起身，
 
@@ -14337,9 +16269,9 @@ And busy was each hand and arm.
 
 双手和双臂总是忙碌不停。
 
-===Original===
 ## Fighting for Home / 为家而战
 
+===Original===
 A hawk while soaring on the wing,
 
 O'er a tiny sparkling spring,
@@ -14347,7 +16279,6 @@ O'er a tiny sparkling spring,
 Beheld a sleek and beauteous mink,
 
 Was enjoying a bath and drink.
-
 ===Chinese===
 一只鹰在空中翱翔，
 
@@ -14365,7 +16296,6 @@ The mink was more at home on water,
 And it is strange this curious quarrel
 
 All occurred in a sunk barrel.
-
 ===Chinese===
 虽然鹰一心要杀戮，
 
@@ -14383,7 +16313,6 @@ There the hawk it came to sorrow,
 But it strove often for to sink,
 
 In vain it strove to drown the mink,
-
 ===Chinese===
 在尼索里（Nissouri）镇，
 
@@ -14401,7 +16330,6 @@ All the attacks were made by hawk,
 The bird was drenched, it could not fly,
 
 And ne'er again it soared on high.
-
 ===Chinese===
 但水貂成功地挫败了
 
@@ -14411,9 +16339,9 @@ And ne'er again it soared on high.
 
 再也不能高高翱翔。
 
-===Original===
 ## Every Rose Hath Its Thorn / 每朵玫瑰都有刺
 
+===Original===
 There was a maiden all forlorn,
 
 She loved a youth, his name was Thorn,
@@ -14421,7 +16349,6 @@ She loved a youth, his name was Thorn,
 But he was shy for to disclose
 
 How he loved dear the sweet May Rose.
-
 ===Chinese===
 有一位姑娘孤苦伶仃，
 
@@ -14439,9 +16366,10 @@ If this fair flower would it adorn,
 Said he all other names above
 
 Your charming name alone I love.
-
 ===Chinese===
-如果这朵美丽的花能为索恩增光，
+这必将为索恩增添甜美的光彩，
+
+若这朵美丽的花能点缀其间，
 
 他说超越所有其他名字，
 
@@ -14455,7 +16383,6 @@ Unless that it is joined to Thorn,
 It very soon doth droop and die,
 
 And she heaved a gentle sigh.
-
 ===Chinese===
 她说美丽很快就会凋零，
 
@@ -14473,7 +16400,6 @@ No more from me you shall be torn,
 For you will banish all my woes,
 
 And near my heart I'll wear the rose.
-
 ===Chinese===
 他说我们明天早上就结婚，
 
@@ -14491,7 +16417,6 @@ All clinging to the parent Thorn,
 In grace and beauty each one grows,
 
 Full worthy of the sweet May Rose.
-
 ===Chinese===
 如今小玫瑰花蕾诞生了，
 
@@ -14509,7 +16434,6 @@ In the sweet month of leafy June,
 But May doth bloom each month in year
 
 A fragrant Rose forever dear.
-
 ===Chinese===
 有些花只在
 
@@ -14519,10 +16443,9 @@ A fragrant Rose forever dear.
 
 一朵芬芳的玫瑰永远珍贵。
 
-
-===Original===
 ## Danger of Fire Arms / 火器之险
 
+===Original===
 For to save life one great solver
 
 Would be to prohibit the revolver,
@@ -14530,7 +16453,6 @@ Would be to prohibit the revolver,
 Weapon of coward and of bully,
 
 Who slaughter friends in their folly.
-
 ===Chinese===
 要挽救生命，一个绝佳的解决办法
 
@@ -14548,7 +16470,6 @@ With loaded arms ever toy,
 Showing off their manly vigor,
 
 Pointing to friend and pulling trigger.
-
 ===Chinese===
 从今以后不要任何人或男孩，
 
@@ -14566,7 +16487,6 @@ And then exclaim in mournful strain,
 When friends with grief they are goaded,
 
 I did not know that it was loaded.
-
 ===Chinese===
 子弹穿过他们的大脑，
 
@@ -14584,7 +16504,6 @@ And they kill more friends than foes,
 Hunting now o'er fertile fields,
 
 'Tis seldom that it profit yields.
-
 ===Chinese===
 火器常常带来灾祸，
 
@@ -14594,9 +16513,9 @@ Hunting now o'er fertile fields,
 
 很少能带来什么收益。
 
-===Original===
 ## Bird Sent by Providence / 天意遣来的鸟
 
+===Original===
 A poor man stood beside his door,
 
 His sad fate for to deplore,
@@ -14604,7 +16523,6 @@ His sad fate for to deplore,
 For landlord's heart would not relent,
 
 And seized his furniture for rent.
-
 ===Chinese===
 一个穷人站在自家门前，
 
@@ -14622,7 +16540,6 @@ And soon he sees a canary,
 Into his cage it did alight
 
 And poured forth notes sweet and bright.
-
 ===Chinese===
 他听到甜美的歌声宛如仙境，
 
@@ -14640,7 +16557,6 @@ And sadly longed for its return,
 Without it she found no delight,
 
 So she did landlord's bill requite.
-
 ===Chinese===
 但鸟的主人悲伤哀叹，
 
@@ -14658,7 +16574,6 @@ By the Lord to pay up his rent,
 And he now stout maintains from thence
 
 That there is a kind Providence.
-
 ===Chinese===
 穷人认为这只鸟是
 
@@ -14668,9 +16583,9 @@ That there is a kind Providence.
 
 有一个仁慈的天意存在。
 
-===Original===
 ## Help in Need / 困境中的帮助
 
+===Original===
 A poor man's horse it ran away,
 
 Soon man upon the roadside lay,
@@ -14678,7 +16593,6 @@ Soon man upon the roadside lay,
 With his leg all badly broken,
 
 Of sympathy some gave token.
-
 ===Chinese===
 一个穷人的马跑了，
 
@@ -14696,7 +16610,6 @@ But with his money would not part,
 Another said, while heaving sighs,
 
 It brings the tears into mine eyes.
-
 ===Chinese===
 一个说你的痛苦让我心碎，
 
@@ -14714,7 +16627,6 @@ His heart with kindness it o'er ran,
 The poorest man among the three,
 
 A pound he did contribute free.
-
 ===Chinese===
 但一个善良真诚的人，
 
@@ -14732,20 +16644,19 @@ But this poor man he did bring healing,
 The giver only Lord doth prize,
 
 Who helps afflicted for to rise.
-
 ===Chinese===
 其他人只是空洞地表达同情，
 
 但这个穷人却带来了真正的治愈，
 
-主只珍视那些帮助受苦者崛起的施予者。
+主只珍视那样的施予者，
 
+他们帮助受苦者重新振作。
+
+## Lines on the Finding of a Young Man’s Body in Toronto Bay / 多伦多湾发现年轻男子遗体有感
 
 ===Original===
-## Lines on the Finding of a Young Man's Body in Toronto Bay / 多伦多湾发现年轻男子遗体有感
-
 His identity was discovered by finding the maker's name on the suit he wore and by sending a strip of the cloth to the maker in Montreal.
-
 ===Chinese===
 通过在他所穿衣服上找到制造商的名字，并将一块布料寄给蒙特利尔的制造商，确认了他的身份。
 
@@ -14757,7 +16668,6 @@ In bottom of Toronto Bay,
 But at last the waters bore,
 
 And raised him up near to the shore.
-
 ===Chinese===
 一具年轻人的遗体长久地躺在
 
@@ -14775,7 +16685,6 @@ No one knew his home or nation,
 But his form and dress were genteel,
 
 And sorrow many they did feel.
-
 ===Chinese===
 但无人知道他的身份地位，
 
@@ -14793,7 +16702,6 @@ And was well rewarded for his pains,
 So skilful he did him embalm,
 
 Restored the features sweet and calm.
-
 ===Chinese===
 一位善心人负责处理遗体，
 
@@ -14811,7 +16719,6 @@ The man who did restore the face,
 And saved for him his son's remains,
 
 And thus he fame and honor gains.
-
 ===Chinese===
 父亲前来祝福了
 
@@ -14821,11 +16728,10 @@ And thus he fame and honor gains.
 
 此人因此赢得了名誉和荣誉。
 
-===Original===
 ## Lines on a Lawn Party / 草地派对有感
 
+===Original===
 Where it was announced ten days previous that the cereus would bloom, August, 1888.
-
 ===Chinese===
 十天前已宣布昙花将于1888年8月开放。
 
@@ -14841,7 +16747,6 @@ It came in bloom at the time appointed,
 And gorgeous too their oleander,
 
 None 'ere saw shrub blossom grander.
-
 ===Chinese===
 我们承认心中有几分好奇，
 
@@ -14855,9 +16760,9 @@ None 'ere saw shrub blossom grander.
 
 从未有人见过更壮观的灌木花朵。
 
-===Original===
 ## All Men Are Brothers / 人人皆兄弟
 
+===Original===
 We are in ancient stories told,
 
 All were brothers in days of old,
@@ -14865,7 +16770,6 @@ All were brothers in days of old,
 But these with facts they do not chime
 
 For all mankind do love the dime,
-
 ===Chinese===
 古代的故事告诉我们，
 
@@ -14883,7 +16787,6 @@ And admire the golden collar,
 The rich man's washed with whitest lime,
 
 The poor man's cover'd o'er with slime,
-
 ===Chinese===
 崇拜那强大的美元，
 
@@ -14897,15 +16800,14 @@ The poor man's cover'd o'er with slime,
 But we should try to love each other
 
 And treat each man as our brother.
-
 ===Chinese===
 但我们应该努力彼此相爱，
 
 把每个人都当作兄弟对待。
 
-===Original===
 ## The Good Man / 好人
 
+===Original===
 Cheerful and happy was his mood,
 
 He to the poor was kind and good,
@@ -14913,7 +16815,6 @@ He to the poor was kind and good,
 And he oft' times did find them food,
 
 Also supplies of coal and wood,
-
 ===Chinese===
 他总是心情开朗愉快，
 
@@ -14931,7 +16832,6 @@ And cheer'd those did o'er sorrows brood,
 He passed away not understood,
 
 Because no poet in his lays
-
 ===Chinese===
 他从未说过一句粗鲁的话，
 
@@ -14945,16 +16845,14 @@ Because no poet in his lays
 Had penned a sonnet in his praise,
 
 'Tis sad, but such is world's ways.
-
 ===Chinese===
 为他写下一首赞美的十四行诗，
 
 这很可悲，但世界就是这样。
 
-
-===Original===
 ## Lay of the Spring / 春之歌
 
+===Original===
 Let others sing their favourite lay,
 
 From early morn till close of day,
@@ -14962,7 +16860,6 @@ From early morn till close of day,
 More useful themes engage our pen,
 
 We sing the lay of our good hen.
-
 ===Chinese===
 让别人唱他们心爱的歌吧，
 
@@ -14980,7 +16877,6 @@ And it is full and large and big,
 Abroad she doth never travel,
 
 Happy she when scratching gravel.
-
 ===Chinese===
 因为她每天早晨下一个蛋，
 
@@ -14998,7 +16894,6 @@ Every morn when e'er she lays,
 Proud she is when she finds pickings
 
 For to feed her brood of chickens.
-
 ===Chinese===
 每天早晨她下蛋时，
 
@@ -15016,7 +16911,6 @@ When she found white nest egg of clay,
 She knew some one did trick play her,
 
 For she was no brick layer.
-
 ===Chinese===
 一天她大惑不解，
 
@@ -15034,7 +16928,6 @@ Leading his hens along the walks,
 Proudly each feather in his tail
 
 Makes rival roosters for to quail.
-
 ===Chinese===
 自负而威严的公鸡昂首阔步，
 
@@ -15052,7 +16945,6 @@ And cheerful it doth hail the spring,
 Bringing the sunshine and showers,
 
 Green grass and buds and leafy bowers.
-
 ===Chinese===
 我们的缪斯展翅高飞，
 
@@ -15070,7 +16962,6 @@ When bushes shoot out blooming spray,
 'Ere spring we're tired of winter's white,
 
 Spring's varied colours do delight.
-
 ===Chinese===
 五月是多么美好，
 
@@ -15080,9 +16971,9 @@ Spring's varied colours do delight.
 
 春天缤纷的色彩令人欣喜。
 
-===Original===
 ## High in Masonry / 共济会高处
 
+===Original===
 Give me a board so I can trace on
 
 How high I have gone as a mason,
@@ -15090,7 +16981,6 @@ How high I have gone as a mason,
 Said worker on true square cut stone
 
 Unto some knights of good St. John.
-
 ===Chinese===
 给我一块板子好让我画出，
 
@@ -15108,7 +16998,6 @@ The highest Masonic degrees,
 Tell us how high then you have gone
 
 They said to worker on cut stone.
-
 ===Chinese===
 他们每个人都能轻松画出，
 
@@ -15126,7 +17015,6 @@ To top of Washington monument,
 I solemnly to you declare
 
 And will swear to fact upon the square.
-
 ===Chinese===
 他令他们大为惊讶地说，
 
@@ -15144,7 +17032,6 @@ While the mercury did freeze,
 And none of you will have desire
 
 In masonry for to go higher.
-
 ===Chinese===
 我在那里站了三十三度，
 
@@ -15154,10 +17041,9 @@ In masonry for to go higher.
 
 在共济会中爬得更高了。
 
-
-===Original===
 ## Tramp and Fish / 流浪汉与鱼
 
+===Original===
 A hungry tramp did long for dish,
 
 And he stole a big bunch of fish,
@@ -15165,7 +17051,6 @@ And he stole a big bunch of fish,
 But he full soon did come to grief,
 
 He was quick captured as a thief.
-
 ===Chinese===
 一个饥饿的流浪汉渴望一顿饭，
 
@@ -15183,7 +17068,6 @@ So judge he would pronounce his fate,
 Judge asked him how he came by fish,
 
 The thief said for them he did wish,
-
 ===Chinese===
 被带到治安法官面前，
 
@@ -15201,7 +17085,6 @@ I own, my Lord, I did them hook,
 Said constable, he speaks what's true,
 
 And you must give the devil his due.
-
 ===Chinese===
 最好的鱼来自溪流，
 
@@ -15219,7 +17102,6 @@ He owns fish if he did them hook,
 He has not broken any clause
 
 I know of in our fishery laws.
-
 ===Chinese===
 然后法官斥责了警官，
 
@@ -15237,7 +17119,6 @@ He has hooked them out of season,
 Your duty you have thus mistook,
 
 For man had right the fish to hook.
-
 ===Chinese===
 除非你能证明这个理由，
 
@@ -15255,7 +17136,6 @@ Him you had no right to seize on,
 And when the poor man did fish hook,
 
 He had a right the same to cook.
-
 ===Chinese===
 在这里钓鱼不是叛国罪，
 
@@ -15265,9 +17145,9 @@ He had a right the same to cook.
 
 他有权将鱼煮了吃。
 
-===Original===
 ## Seal Fishing and Hunting / 海豹捕猎
 
+===Original===
 Where frosts doth northern bays congeal,
 
 There you will find the finest seal,
@@ -15275,7 +17155,6 @@ There you will find the finest seal,
 They do pursue them o'er each bay
 
 From early dawn till close of day.
-
 ===Chinese===
 在冰霜冻结北方海湾之处，
 
@@ -15293,7 +17172,6 @@ Engaged in hunting of the seal,
 And ladies love for to display
 
 Their seal furs from this famous bay.
-
 ===Chinese===
 印第安人展现出极大的热情，
 
@@ -15311,7 +17189,6 @@ Their flesh is good as finest veal,
 And the seal it is a squatter,
 
 Lives on either land or water.
-
 ===Chinese===
 海豹皮是所有毛皮中最珍贵的，
 
@@ -15329,7 +17206,6 @@ When they capture the young seal,
 They do seem so happy ever,
 
 Sailing o'er each bay and river.
-
 ===Chinese===
 印第安男孩们快乐极了，
 
@@ -15347,7 +17223,6 @@ And o'er the waters merry go,
 Full quick to right or left they wheel,
 
 Guided by reins the docile seal.
-
 ===Chinese===
 他们训练海豹拖拽独木舟，
 
@@ -15365,7 +17240,6 @@ These youths use no oar nor paddle,
 But swift o'er water rushes keel,
 
 For 'tis propelled by the fast seal.
-
 ===Chinese===
 像骑着无鞍小马的少年，
 
@@ -15383,7 +17257,6 @@ How can you own the whole sea's seal,
 And at the same time claim our cod,
 
 If from the shore a mile abroad.
-
 ===Chinese===
 我们向山姆大叔提出疑问，
 
@@ -15393,10 +17266,9 @@ If from the shore a mile abroad.
 
 只要离岸一英里便是你的。
 
-
-===Original===
 ## Snake and Its Young / 蛇与幼蛇
 
+===Original===
 There is a peculiar snake,
 
 You might almost call it squatter,
@@ -15404,7 +17276,6 @@ You might almost call it squatter,
 It loves to dive in pond or lake,
 
 At home on either land or water.
-
 ===Chinese===
 有一种奇特的蛇，
 
@@ -15422,13 +17293,14 @@ To see small snakes bask in the sun,
 Enjoying themselves on a big log,
 
 Near into where the water run.
-
 ===Chinese===
-但这激起了我的好狗的好奇，
+但这激起了我的好狗的兴致，
 
 它看到小蛇在阳光下晒太阳，
 
-在一根靠近水流的大木头上享受时光。
+在一根大木头上悠然自得，
+
+就在水流潺潺的岸边。
 
 ===Original===
 But their mother she was watching
@@ -15438,7 +17310,6 @@ Her numerous brood on the log,
 She thought to them was danger hatching,
 
 When she beheld myself and dog.
-
 ===Chinese===
 但它们的母亲正在守护着
 
@@ -15456,7 +17327,6 @@ All her offspring to awake,
 She ope'd her mouth and at a bound,
 
 Down her throat did rush each snake.
-
 ===Chinese===
 于是她发出嘶嘶声，
 
@@ -15474,7 +17344,6 @@ To see those small snakes disappear,
 I really thought that she would burst,
 
 For the sake of her offspring dear.
-
 ===Chinese===
 我几乎不敢相信自己的眼睛，
 
@@ -15492,7 +17361,6 @@ To view the young ones leave their prison,
 Will you believe this tale of snakes,
 
 If I did count right just four dozen.
-
 ===Chinese===
 但我很快藏在蕨丛中，
 
@@ -15502,9 +17370,9 @@ If I did count right just four dozen.
 
 如果我没数错，刚好四打。
 
-===Original===
 ## Whale and Its Foes / 鲸鱼与它的敌人
 
+===Original===
 Six hundred miles north of Cape Flattery,
 
 On sea there seemed a floating battery,
@@ -15512,7 +17380,6 @@ On sea there seemed a floating battery,
 And stream of blood did dye the water,
 
 Sailors wondered what was the matter.
-
 ===Chinese===
 在弗拉特里角（Cape Flattery）以北六百英里，
 
@@ -15530,7 +17397,6 @@ With its bayonet make a quick rush,
 Into which proved to be large whale,
 
 And thrasher too did it assail.
-
 ===Chinese===
 但他们很快看到一条巨大的剑鱼，
 
@@ -15548,7 +17414,6 @@ But thrasher eager for the strife,
 Knew whale must rise for to get breath,
 
 Then it would thrash the whale to death.
-
 ===Chinese===
 鲸鱼深潜以求自保，
 
@@ -15566,7 +17431,6 @@ And in distress it spouts and blows,
 In anger sweeps its mighty tail,
 
 Defensive weapon of the whale.
-
 ===Chinese===
 最终巨鲸浮出水面，
 
@@ -15584,7 +17448,6 @@ And fell on monster of the deep,
 The sword fish then it did advance,
 
 And assaulted it with its lance.
-
 ===Chinese===
 但长尾鲨高高跃向空中，
 
@@ -15602,7 +17465,6 @@ And quick there floated a dead whale,
 The thrasher now victorious winner,
 
 From off the whale expected dinner.
-
 ===Chinese===
 就这样联合的敌人很快占了上风，
 
@@ -15620,20 +17482,18 @@ Whale bone and blubber monster size,
 Others fought but they only reap,
 
 The spoils of mammoth of the deep.
-
 ===Chinese===
-但船员们抢走了战利品，
+但船员们夺得了战利品，
 
-鲸骨和鲸脂巨如怪物，
+鲸骨和鲸脂庞大无比，
 
-其他参战者只能收获，
+别人拼死搏斗，唯独他们坐收
 
-这深海巨兽的残余。
+这深海巨兽的丰厚战利品。
 
-
-===Original===
 ## Tiger and Elephant / 老虎与大象
 
+===Original===
 On Ganges banks roams the tiger,
 
 And lion rules by the Niger,
@@ -15641,7 +17501,6 @@ And lion rules by the Niger,
 Hunter heard shrill cry of peacocks,
 
 In Indian jungles go in flocks.
-
 ===Chinese===
 老虎在恒河岸边游荡，
 
@@ -15659,7 +17518,6 @@ To crush a bird with beauteous wing,
 But the tiger missed his aim,
 
 And he hung his head with shame.
-
 ===Chinese===
 他看到老虎伏身猛扑，
 
@@ -15677,7 +17535,6 @@ Of elephants rush through the bush,
 The tiger cat-like crouched on ground,
 
 And elephants rushed in with bound.
-
 ===Chinese===
 接着传来一阵巨大的轰响，
 
@@ -15695,7 +17552,6 @@ To crush its bones did tiger want,
 But mother saw fierce forest ranger,
 
 And she gave a cry of danger.
-
 ===Chinese===
 前面是一头小象，
 
@@ -15713,7 +17569,6 @@ Resolved the tiger should be crushed,
 But tiger strove to run away,
 
 Willing to relinquish prey.
-
 ===Chinese===
 象群的首领疯狂地冲上前去，
 
@@ -15731,7 +17586,6 @@ On elephant's back he strove to light,
 But elephant struck him with his foot,
 
 And then with tusks he did him root.
-
 ===Chinese===
 但当他发现必须一战时，
 
@@ -15749,7 +17603,6 @@ To beasts who nobly fight for young,
 And grateful feelings were now stirred,
 
 Towards the leader of the herd.
-
 ===Chinese===
 现在要再次唱起赞歌，
 
@@ -15759,9 +17612,9 @@ Towards the leader of the herd.
 
 向着象群的首领致敬。
 
-===Original===
 ## Strange Life Preserver / 奇特的救生员
 
+===Original===
 A sailor he was swept from deck,
 
 In minute he seem'd as a speck,
@@ -15769,7 +17622,6 @@ In minute he seem'd as a speck,
 Tossing on each briny wave,
 
 They feared the sea would be his grave.
-
 ===Chinese===
 一个水手被从甲板上卷入海中，
 
@@ -15787,7 +17639,6 @@ They could not see where he did float,
 He now was a long ways astern,
 
 His whereabouts they could not learn.
-
 ===Chinese===
 虽然他们很快放下了小船，
 
@@ -15805,7 +17656,6 @@ He was seized by great Albatross,
 Who had been looking round in quest
 
 Of something whereon it could rest.
-
 ===Chinese===
 但当他在波浪中颠簸时，
 
@@ -15823,7 +17673,6 @@ And its great webb feet on him clings,
 And it tore him with its sharp beak,
 
 For it was longing for some steak.
-
 ===Chinese===
 它用翅膀在他上方盘旋，
 
@@ -15841,7 +17690,6 @@ And found with ease he then could float,
 So sailor's life was saved by loss
 
 Of the life of the Albatross.
-
 ===Chinese===
 但水手抓住了它的喉咙，
 
@@ -15859,7 +17707,6 @@ For he had fallen into a swoon,
 Him they would not have come across
 
 Had they not seen the Albatross.
-
 ===Chinese===
 船员们找到他时还算及时，
 
@@ -15877,7 +17724,6 @@ For fierce rage of bird he braved,
 Though in a faint he still did cling,
 
 One arm round neck and one round wing.
-
 ===Chinese===
 就这样可怜的杰克活了下来，
 
@@ -15895,7 +17741,6 @@ That fine large bird the Albatross,
 Sailors row comrade back to ship,
 
 Where he relates his wondrous trip.
-
 ===Chinese===
 他像拥抱朋友一样紧紧抱住
 
@@ -15913,7 +17758,6 @@ Will fall on crew kill Albatross,
 This was slain in self defence,
 
 And so no harm it came from thence.
-
 ===Chinese===
 水手们担心许多灾祸
 
@@ -15925,14 +17769,12 @@ And so no harm it came from thence.
 
 ===Original===
 "The lone Albatross incumbent on the air."
-
 ===Chinese===
-"孤独的信天翁倚靠在天空中。"
+“孤独的信天翁凌空翱翔。”
 
-
-===Original===
 ## Virtues of a Diamond Ring / 钻戒的神奇
 
+===Original===
 Of the strange virtues of a ring,
 
 In simple strains we now will sing,
@@ -15940,7 +17782,6 @@ In simple strains we now will sing,
 Brave warrior of ancient France,
 
 Where danger was he did advance.
-
 ===Chinese===
 关于一枚戒指的奇妙力量，
 
@@ -15958,7 +17799,6 @@ And on the battle field did fall,
 They dug for him a shallow grave
 
 And slightly cover'd warrior brave.
-
 ===Chinese===
 但他最终被子弹击中，
 
@@ -15976,7 +17816,6 @@ Loathed with his master thus to part,
 So he moved soil from where he lay
 
 And found a lump of lifeless clay.
-
 ===Chinese===
 但他忠实的仆人有着一颗热心，
 
@@ -15994,7 +17833,6 @@ That could not be his master fair,
 That famed brave youth of noble birth,
 
 Now all stained o'er with blood and earth.
-
 ===Chinese===
 他悲伤绝望地转过身去，
 
@@ -16012,7 +17850,6 @@ The moon reflects on brilliant ray,
 From diamond ring on dead man's finger
 
 The servant now doth fondly linger.
-
 ===Chinese===
 正当他转身离去时，
 
@@ -16030,7 +17867,6 @@ And hopes to life he may him bring,
 In finger he discovers heat
 
 And hopes his heart it still may beat.
-
 ===Chinese===
 因为他认出那是主人的戒指，
 
@@ -16048,7 +17884,6 @@ For long he bathes his breast and head,
 And slowly master did restore
 
 To fight more brave than he had before.
-
 ===Chinese===
 虽然外科医生已经宣布他死亡，
 
@@ -16066,7 +17901,6 @@ Of warrior saved by a ring,
 Full oft again to fight for king,
 
 His praise his countrymen they sing.
-
 ===Chinese===
 现在这个故事讲完了，
 
@@ -16076,9 +17910,9 @@ His praise his countrymen they sing.
 
 他的同胞传唱着他的颂歌。
 
-===Original===
 ## Child Saved by Dog / 狗救孩子
 
+===Original===
 Johnston he is an engineer,
 
 He always looks if track is clear,
@@ -16086,9 +17920,8 @@ He always looks if track is clear,
 For he hath a keen eagle eye,
 
 Danger afar he doth espy.
-
 ===Chinese===
-约翰斯顿（Johnston）是一位工程师，
+约翰斯顿（Johnston）是一位火车司机，
 
 他总要查看轨道是否通畅，
 
@@ -16104,7 +17937,6 @@ Of others woes he shares a part;
 One day he gazed far down the line,
 
 And a large dog he could define.
-
 ===Chinese===
 他还有一颗温暖真诚的心，
 
@@ -16122,7 +17954,6 @@ In mouth it seemed to lift a pack,
 But it oftentimes did fail
 
 For to raise it o'er the rail.
-
 ===Chinese===
 它在轨道上急切而忙碌，
 
@@ -16140,9 +17971,8 @@ And he loud made his whistle scream,
 So that the dog would take alarm
 
 And thus preserve his life from harm.
-
 ===Chinese===
-工程师加大了蒸汽动力，
+火车司机加大了蒸汽动力，
 
 拉响了响亮的汽笛，
 
@@ -16158,7 +17988,6 @@ Fear to him it was a stranger,
 His mistress child he wished to save,
 
 And all the danger he would brave.
-
 ===Chinese===
 这只高贵的狗不惧危险，
 
@@ -16176,7 +18005,6 @@ He raised it safe beyond the rail,
 Into a snug and hollow spot,
 
 A place seem'd formed for a child's cot.
-
 ===Chinese===
 它最后的巨大努力奏效了，
 
@@ -16194,7 +18022,6 @@ For his own safety took no heed,
 But at approaching train did bark,
 
 To make them to his troubles hark.
-
 ===Chinese===
 这只高贵的獒犬品种的狗，
 
@@ -16212,9 +18039,8 @@ To see the dog still on the rail,
 A moment more the beast is slain,
 
 Cut in two by the cruel train.
-
 ===Chinese===
-工程师悲伤地哀叹，
+火车司机悲伤地哀叹，
 
 看到狗还在铁轨上，
 
@@ -16230,9 +18056,8 @@ For to investigate the theme,
 That caused the dog to die at post,
 
 Finds to save child its life it lost.
-
 ===Chinese===
-工程师现在关闭了蒸汽，
+火车司机现在关闭了蒸汽，
 
 去调查原因，
 
@@ -16248,7 +18073,6 @@ Saving life of little beauty,
 A little darling three year old,
 
 More precious than her weight in gold.
-
 ===Chinese===
 在职责的召唤下忠诚无比，
 
@@ -16266,7 +18090,6 @@ But soon she in quiet slumber lay,
 And all the efforts of old Towser,
 
 Were not able to arouse her.
-
 ===Chinese===
 她跑到铁轨上玩耍，
 
@@ -16284,11 +18107,10 @@ Rushed down to train to find her child,
 There she found it sweetly sleeping,
 
 While some for faithful dog were weeping.
-
 ===Chinese===
 母亲此时心如刀绞，
 
-冲下火车去找她的孩子，
+冲到火车旁去找她的孩子，
 
 在那里发现孩子甜甜地睡着，
 
@@ -16302,9 +18124,8 @@ For he himself knew not of fear,
 But his heart was filled with pain,
 
 Because the noble dog was slain.
-
 ===Chinese===
-工程师是个勇敢的人，
+火车司机是个勇敢的人，
 
 他自己从不知恐惧，
 
@@ -16312,10 +18133,9 @@ Because the noble dog was slain.
 
 因为那只高贵的狗被杀死了。
 
+## Leach the Engineer / 火车司机利奇
 
 ===Original===
-## Leach the Engineer / 工程师利奇
-
 The engineer who drives the train,
 
 From scalds he oft doth suffer pain,
@@ -16323,9 +18143,8 @@ From scalds he oft doth suffer pain,
 And they are more noble scars,
 
 Than hirelings gain in foreign wars.
-
 ===Chinese===
-驾驶火车的工程师，
+驾驶火车的火车司机，
 
 常常因烫伤而忍受痛苦，
 
@@ -16341,7 +18160,6 @@ Train wrecked in Columbia River,
 And fatal scalded was Frank Leach,
 
 In mid the river far from beach.
-
 ===Chinese===
 我们英雄的名字应永垂不朽，
 
@@ -16359,7 +18177,6 @@ Though his flesh in ribbons hung,
 He saw a man who could not swim,
 
 And he resolved to rescue him.
-
 ===Chinese===
 英雄的壮举应当被传唱，
 
@@ -16377,7 +18194,6 @@ He saved the man from being drowned,
 For him upon his back he bore,
 
 And boldly swam with him to shore.
-
 ===Chinese===
 他的努力获得了成功，
 
@@ -16395,7 +18211,6 @@ And grave it deep on fame's scroll,
 For this great truth we wish to teach,
 
 High 'mong our heroes ranks Frank Leach.
-
 ===Chinese===
 我们如今将这英雄事迹记录，
 
@@ -16413,7 +18228,6 @@ His strength and skill he both did give,
 His poor fellow man to save,
 
 From laying in a watery grave.
-
 ===Chinese===
 当他余下的时间不多时，
 
@@ -16431,7 +18245,6 @@ Were those who hired to fight for gold,
 But the true heroes we revere
 
 Doth fight for home and country dear.
-
 ===Chinese===
 古代的英雄，
 
@@ -16441,9 +18254,9 @@ Doth fight for home and country dear.
 
 是为家园和亲爱的祖国而战的人。
 
-===Original===
 ## Jackal and Child / 豺与孩子
 
+===Original===
 In the great Province of Bengal,
 
 The scavenger is the Jackal,
@@ -16451,7 +18264,6 @@ The scavenger is the Jackal,
 For it doth love each night to feast,
 
 On the carrion of some beast.
-
 ===Chinese===
 在辽阔的孟加拉（Bengal）省，
 
@@ -16469,7 +18281,6 @@ But to this beast 'tis sweet and fair,
 Carcass to it is source of wealth,
 
 Jackals promote the public health.
-
 ===Chinese===
 腐肉的恶臭污染空气，
 
@@ -16487,9 +18298,8 @@ A strange adventure child befell,
 An English Colonel and his wife,
 
 They thought still distant was the strife.
-
 ===Chinese===
-当"西波伊"（Seapoys）叛变时，
+当“西波伊”（Seapoys）叛变时，
 
 一个孩子遭遇了奇异的经历，
 
@@ -16505,7 +18315,6 @@ While they to distant village roam;
 And thus saved their lives from slaughter,
 
 But rebels carried off their daughter.
-
 ===Chinese===
 把小女儿留在家中，
 
@@ -16523,7 +18332,6 @@ They knew her to be kind and true,
 It almost drove her crazy wild,
 
 To see them dragging off the child.
-
 ===Chinese===
 他们的仆人是一位印度教徒（Hindu），
 
@@ -16541,7 +18349,6 @@ And in his breast fierce rage doth burn,
 He knows the child is doomed to die,
 
 But he the rebels will defy.
-
 ===Chinese===
 上校很快返回，
 
@@ -16559,7 +18366,6 @@ And asks for blessings from the Lord,
 He puts his pistols in their case,
 
 And carries with him trusty brace.
-
 ===Chinese===
 他迅速佩上宝剑，
 
@@ -16577,7 +18383,6 @@ Left child to drown in rising tide,
 But Jackal went there for water,
 
 And spied the Colonel's daughter.
-
 ===Chinese===
 西波伊在河边，
 
@@ -16595,11 +18400,10 @@ So quick he carried off the prize,
 Though love for child he does not feel,
 
 He only wants her for a meal.
-
 ===Chinese===
 他知道河水很快会涨，
 
-于是迅速叼走了这个"战利品"，
+于是迅速叼走了这个“战利品”，
 
 虽然它对孩子并无感情，
 
@@ -16613,7 +18417,6 @@ Carrying her in his broad mouth,
 The Colonel had a strong desire
 
 On this savage beast for to fire.
-
 ===Chinese===
 它叼着她朝南方跑去，
 
@@ -16631,7 +18434,6 @@ The ball might strike his little dear,
 He saw that brute was now weary
 
 Running with his little dearie.
-
 ===Chinese===
 但他忍住了，怕子弹
 
@@ -16649,7 +18451,6 @@ And full soon then he gained the race,
 The coward beast then dropped the child
 
 And fled away in terror wild.
-
 ===Chinese===
 于是他迅速追赶，
 
@@ -16667,7 +18468,6 @@ When he finds babe is still asleep,
 And on it neither scar nor trace
 
 Can disfigure its fair face.
-
 ===Chinese===
 上校喜悦地流下眼泪，
 
@@ -16685,7 +18485,6 @@ With joy and pride surveys its charms,
 We fear that kisses did it smother
 
 When he handed it to mother.
-
 ===Chinese===
 他现在把她抱在怀里，
 
@@ -16695,10 +18494,9 @@ When he handed it to mother.
 
 太多的亲吻差点让她窒息。
 
-
-===Original===
 ## Little Hero / 小英雄
 
+===Original===
 'Mong silver hills of Nevada
 
 There is many a wild bravado,
@@ -16706,7 +18504,6 @@ There is many a wild bravado,
 Who oft indulge in lawless vice,
 
 And there are pearls of great price.
-
 ===Chinese===
 在内华达（Nevada）的银山之中，
 
@@ -16724,7 +18521,6 @@ There is the genuine silver ore,
 But it needs skill of the refiner
 
 To find pure gems in the miner.
-
 ===Chinese===
 粗犷的心灵，但内核真实，
 
@@ -16742,7 +18538,6 @@ Among the mountains far away,
 The eldest of these travellers bold,
 
 Jack Smith he was but six years old.
-
 ===Chinese===
 两个孩子远离家园迷了路，
 
@@ -16760,7 +18555,6 @@ That both at last they lost their road,
 But their good dog the trusty Rover,
 
 By scent and search doth them discover.
-
 ===Chinese===
 可怜的孩子们走得太远，
 
@@ -16778,7 +18572,6 @@ Dark night comes on and heavy rain;
 And savage wolves around them howl,
 
 But they fear Rover's bark and growl.
-
 ===Chinese===
 他们的朋友们徒劳地寻找他们，
 
@@ -16796,7 +18589,6 @@ For sounds and they hear Rover's bark,
 Joyous that boys were alive,
 
 And that though feeble they survive.
-
 ===Chinese===
 第三天搜索者倾听声响，
 
@@ -16814,7 +18606,6 @@ And for more precious pearls explore,
 And when the children they discover,
 
 'Tis unbounded then their pleasure.
-
 ===Chinese===
 矿工们放下他们的银矿石，
 
@@ -16832,7 +18623,6 @@ Had stripped his coat to keep the cold
 From little brother three years old,
 
 A worthy deed should be extolled.
-
 ===Chinese===
 大一点的小英雄，
 
@@ -16850,7 +18640,6 @@ And weak with hunger and fatigue,
 Each clung upon a miner's back,
 
 On their way home down mountain track.
-
 ===Chinese===
 他们离家许多里路，
 
@@ -16860,9 +18649,9 @@ On their way home down mountain track.
 
 沿着山路回家。
 
-===Original===
 ## Gray Hairs / 白发
 
+===Original===
 Once on a time a lady quarrelled
 
 With the witty Douglass Jerrold,
@@ -16870,13 +18659,14 @@ With the witty Douglass Jerrold,
 Because that he had been so bold,
 
 To hint that she was growing old.
-
 ===Chinese===
-从前有一位女士与
+从前有一位女士
 
-机智的道格拉斯·杰罗尔德（Douglass Jerrold）争吵，
+与机智的道格拉斯·杰罗尔德（Douglass Jerrold）争吵，
 
-因为他竟敢暗示她日渐老去。
+因为他竟如此大胆，
+
+暗示她正在日渐老去。
 
 ===Original===
 She said her hair was dark 'till one day
@@ -16886,7 +18676,6 @@ She used an essence turned it gray,
 O, yes, said he, tincture of time
 
 Affects the hair in this our clime.
-
 ===Chinese===
 她说她的头发本来是黑的，直到有一天
 
@@ -16896,9 +18685,9 @@ Affects the hair in this our clime.
 
 在我们的气候里影响着头发。
 
-===Original===
 ## Good Shot / 精准射击
 
+===Original===
 At great reunion of the South,
 
 Of those had faced the cannon's mouth,
@@ -16906,7 +18695,6 @@ Of those had faced the cannon's mouth,
 Where each could show a glorious scar
 
 He had received in the war.
-
 ===Chinese===
 在南方盛大的聚会上，
 
@@ -16924,7 +18712,6 @@ Said he, I am free to wager
 I fired the best shot in the war,
 
 And fame of it was heard afar.
-
 ===Chinese===
 其中有一位炮兵少校，
 
@@ -16942,7 +18729,6 @@ And near our battery it fell,
 It gave us momentary alarm,
 
 But it caused us little harm.
-
 ===Chinese===
 联邦军向我们发射了一枚炮弹，
 
@@ -16960,7 +18746,6 @@ And I resolved shell to return
 To the same spot from whence it came,
 
 I put in fuse was sure to flame.
-
 ===Chinese===
 因为引信停止了燃烧，
 
@@ -16978,7 +18763,6 @@ Seeking for vengeance on the North,
 And this swift messenger from South
 
 It entered their great cannon's mouth.
-
 ===Chinese===
 它从迫击炮口飞出，
 
@@ -16996,7 +18780,6 @@ Which left desolate many homes,
 But North had justice on her side.
 
 In truth and virtue was her pride.
-
 ===Chinese===
 把那门大炮炸成了碎片，
 
@@ -17014,9 +18797,8 @@ That the poor slave he should be freed,
 And even the South doth prosper more
 
 With freedom than she did before.
-
 ===Chinese===
-至高的上天早已 decreed，
+至高的上天早已裁定，
 
 可怜的奴隶应当获得自由，
 
@@ -17024,10 +18806,9 @@ With freedom than she did before.
 
 在自由中更加繁荣。
 
-
-===Original===
 ## Lost Son Found / 失散之子归来
 
+===Original===
 An English ship when homeward bound,
 
 Near to its port was shipwrecked found,
@@ -17035,7 +18816,6 @@ Near to its port was shipwrecked found,
 For it had struck a sunken rock,
 
 And was slowly sinking from the shock.
-
 ===Chinese===
 一艘英国船在归航途中，
 
@@ -17053,7 +18833,6 @@ Which o'er tempestuous sea did float,
 They rescued all the crew, save one,
 
 And were content with what they done.
-
 ===Chinese===
 在港口他们迅速派出救生艇，
 
@@ -17071,15 +18850,14 @@ Who on the shore was forced to tarry,
 And knew not of the disaster,
 
 So crew had worked without a master.
-
 ===Chinese===
-但他们没有救出船长哈里（Harry），
+但当时他们的船长哈里（Harry）并不在船上，
 
 他被迫在岸上停留，
 
 不知道这场灾难，
 
-所以船员们是在没有船长的情况下工作的。
+所以船员们是在没有船长的情况下应对的。
 
 ===Original===
 But when he heard of the shipwreck,
@@ -17089,7 +18867,6 @@ And that a man was left on deck,
 He quickly hurried the boat's crew
 
 For to again attempt his rescue.
-
 ===Chinese===
 但当他听说了海难，
 
@@ -17107,7 +18884,6 @@ Reminded him of his lost brother,
 Perhaps drowned in foreign sea,
 
 She cried, son, stay and comfort me.
-
 ===Chinese===
 但他年迈的母亲恳切地提醒他，
 
@@ -17125,7 +18901,6 @@ And thrill of joy o'er city ran,
 When it was found 'twas Harry's brother,
 
 Had returned to comfort mother.
-
 ===Chinese===
 但他们到达失事处救起了那人，
 
@@ -17143,7 +18918,6 @@ Who strive their fellow men to save,
 The mother's griefs it did assuage,
 
 And happy now is her old age.
-
 ===Chinese===
 就这样天意奖赏了勇敢的人，
 
@@ -17153,9 +18927,9 @@ And happy now is her old age.
 
 如今她的晚年幸福安康。
 
-===Original===
 ## Shoe Black / 擦鞋童
 
+===Original===
 Gent on sidewalk held out his foot
 
 While boy in gutter brushed his boot,
@@ -17163,7 +18937,6 @@ While boy in gutter brushed his boot,
 But at this time, how sad, alas,
 
 An unruly horse did o'er him pass.
-
 ===Chinese===
 绅士在人行道上伸出脚，
 
@@ -17181,7 +18954,6 @@ They said he was but a shoeblack,
 Kind hearted man the poor child bore,
 
 To a soft cot in back of store.
-
 ===Chinese===
 这孩子可悲地缺少朋友，
 
@@ -17199,7 +18971,6 @@ A skilful nurse the lad to guard,
 She often listened for his breath,
 
 As he was passing the vale of death.
-
 ===Chinese===
 从医院请来一位
 
@@ -17217,7 +18988,6 @@ And he looked round in great surprise,
 Feebly he asked, heaving a sigh,
 
 Where in the world now am I.
-
 ===Chinese===
 但可怜的孩子一度睁开了眼睛，
 
@@ -17235,7 +19005,6 @@ And said, dear boy, you're in good place,
 She asked his name, he said it was Tom,
 
 And that for long he had no home.
-
 ===Chinese===
 温柔的护士俯身看着他的脸，
 
@@ -17253,7 +19022,6 @@ He had not once reposed in bed,
 And while suffering child did rack,
 
 He eagerly asked will mother come back.
-
 ===Chinese===
 自从母亲去世后，
 
@@ -17271,7 +19039,6 @@ But, to your dear mother you can go,
 In his last sleep he had a dream,
 
 Shining up boots it was his theme.
-
 ===Chinese===
 护士温柔地回答说不会，
 
@@ -17289,7 +19056,6 @@ I see you and little brother,
 Christ, I know, has me forgiven,
 
 For they are beckoning me to Heaven.
-
 ===Chinese===
 他很快醒来喊道，妈妈，
 
@@ -17299,10 +19065,9 @@ For they are beckoning me to Heaven.
 
 因为他们在召唤我去天堂。
 
-
-===Original===
 ## Duck and Oyster / 鸭与牡蛎
 
+===Original===
 Once on a time there lived a duck,
 
 And by its fishing it did thrive;
@@ -17310,7 +19075,6 @@ And by its fishing it did thrive;
 So one day it longed to suck
 
 An oyster and for one did dive.
-
 ===Chinese===
 从前有一只鸭子，
 
@@ -17328,7 +19092,6 @@ The duck, its gizzard for to fill,
 Resolved that he would pop in
 
 Between the shells his sharp bill.
-
 ===Chinese===
 牡蛎在岸边敞开着，
 
@@ -17346,7 +19109,6 @@ But oyster closed on it its shell,
 And duck it got no oyster meat,
 
 But worse than that the duck befell.
-
 ===Chinese===
 那样它就能大饱口福，
 
@@ -17364,7 +19126,6 @@ It held the duck's head under water,
 And towed small oysters like a barge,
 
 Each one clung to it like squatter.
-
 ===Chinese===
 这只牡蛎非常大，
 
@@ -17382,7 +19143,6 @@ And it floated towards the beach,
 And to its bill clung big oyster,
 
 Sticking to it like a horse leach.
-
 ===Chinese===
 鸭子因过多的水分而死，
 
@@ -17400,7 +19160,6 @@ Watching fat duck floating to him,
 And the wondrous big oyster,
 
 How fine it would be to stew them.
-
 ===Chinese===
 岸上站着一个狡猾的家伙，
 
@@ -17418,7 +19177,6 @@ And at the same time lost its life,
 But on it dined a hungry sinner,
 
 Who did reap all the spoils of strife.
-
 ===Chinese===
 唉鸭子失去了它的晚餐，
 
@@ -17436,7 +19194,6 @@ It towed small oysters not a few,
 For it sailed like to a boat,
 
 With fat duck pie and oyster stew.
-
 ===Chinese===
 当鸭子漂到岸上时，
 
@@ -17454,7 +19211,6 @@ For it reckoned without its host,
 It strove for conquest and did fail,
 
 Fighting for spoil it battle lost.
-
 ===Chinese===
 没人能为可怜鸭子的命运哀叹，
 
@@ -17472,7 +19228,6 @@ When it attacked the big oyster,
 It had to fight a numerous foe,
 
 Of these shell fish a whole cluster.
-
 ===Chinese===
 你看这只野鸭不知道，
 
@@ -17490,7 +19245,6 @@ They were full of springy down,
 And they made a glorious pillow,
 
 Where fellow he could rest his crown.
-
 ===Chinese===
 在咸涩的波涛上漂浮的羽毛，
 
@@ -17508,7 +19262,6 @@ But from sea and land he did reap
 The wealth that others caused to grow,
 
 And thus he treasures up did heap.
-
 ===Chinese===
 这个家伙不耕也不种，
 
@@ -17518,10 +19271,9 @@ And thus he treasures up did heap.
 
 就这样积聚起了他的宝藏。
 
-
-===Original===
 ## Baby Darling / 宝贝心肝
 
+===Original===
 A miner in California mine,
 
 For his distant home he did repine,
@@ -17529,7 +19281,6 @@ For his distant home he did repine,
 In a far off Eastern state,
 
 Where did live his own dear mate.
-
 ===Chinese===
 一个在加利福尼亚矿上的矿工，
 
@@ -17547,7 +19298,6 @@ His little darling baby boy,
 One night to drive his cares away
 
 To concert hall his footsteps stray.
-
 ===Chinese===
 他所有欢乐的一大源泉，
 
@@ -17565,7 +19315,6 @@ He heard a little boy squall,
 The sweetest music he e'er heard,
 
 Sweeter far than singing bird.
-
 ===Chinese===
 响亮的声音回荡在大厅，
 
@@ -17583,7 +19332,6 @@ To his distant eastern home,
 Near to the mine there were no trace
 
 Of baby dear or woman's face.
-
 ===Chinese===
 因为这让他思绪飘飞，
 
@@ -17601,7 +19349,6 @@ Did make exquisite music flow,
 The miner he did loudly bawl
 
 Stop fiddle and let baby squall.
-
 ===Chinese===
 当小提琴手运弓
 
@@ -17619,7 +19366,6 @@ Reminding me of my own dear,
 For sooner I would him behold,
 
 Than if I found a mine of gold.
-
 ===Chinese===
 他悲伤的心因那哭声而振作，
 
@@ -17637,7 +19383,6 @@ So far away from child and wife,
 But few more months I will stay here
 
 Then join my wife and baby dear.
-
 ===Chinese===
 远离妻儿，
 
@@ -17647,9 +19392,9 @@ Then join my wife and baby dear.
 
 去和我的妻子和宝贝团聚。
 
-===Original===
 ## Riding an Avalanche / 骑雪崩
 
+===Original===
 With our Canadian snow shoes,
 
 O'er snow you walk where'er you choose,
@@ -17657,7 +19402,6 @@ O'er snow you walk where'er you choose,
 But on long shoes Norwegian
 
 They are like narrow toboggan.
-
 ===Chinese===
 穿着我们的加拿大雪鞋，
 
@@ -17675,7 +19419,6 @@ By the aid of a stout long pole,
 With it you balance or propel
 
 But we show now what once befell.
-
 ===Chinese===
 你所有的动作都靠
 
@@ -17693,7 +19436,6 @@ Wished to locate a mining claim,
 On a high steep mountain crest
 
 In Colorado of the West.
-
 ===Chinese===
 两位充满胆识的矿工，
 
@@ -17711,7 +19453,6 @@ Their good mine for to pre-empt,
 So up the mountain they do climb,
 
 Covered o'er with snow and rime.
-
 ===Chinese===
 尽管积雪很深他们仍要尝试
 
@@ -17729,7 +19470,6 @@ High and higher still they go,
 One was two hundred yards ahead,
 
 Till snow gives way where he doth tread.
-
 ===Chinese===
 挪威雪鞋在雪上滑行，
 
@@ -17747,7 +19487,6 @@ He seizes on a stout tree branch,
 But all in vain he rushes fast,
 
 His snow shoes in the avalanche.
-
 ===Chinese===
 迅速引发了一场雪崩，
 
@@ -17765,7 +19504,6 @@ Like lightning down the hill he ran,
 Or rather o'er the ice did glide
 
 Down the long steep and glassy slide.
-
 ===Chinese===
 他的朋友穿着挪威雪鞋，
 
@@ -17783,7 +19521,6 @@ Tearing up trees both root and branch,
 The man on Avalanche doth yell
 
 To his friend you are doing well.
-
 ===Chinese===
 雪崩在他身后追赶，
 
@@ -17801,7 +19538,6 @@ Swifter than a toboggan,
 Go on, go on, you'll win the race,
 
 For we are slack'ning in our pace.
-
 ===Chinese===
 穿着你的挪威雪鞋，
 
@@ -17819,7 +19555,6 @@ The Avalanche doth touch his heels,
 Shall he be buried in the mass,
 
 Or will the vast pile o'er him pass.
-
 ===Chinese===
 但，唉！可怜的奔跑者感觉
 
@@ -17837,7 +19572,6 @@ It passed o'er him with mighty shock,
 Though it did cause him great alarm,
 
 Yet still he was all safe from harm.
-
 ===Chinese===
 他在一块岩石下突然停下，
 
@@ -17855,7 +19589,6 @@ And his friend on it he rides,
 Until it safely him doth launch
 
 On outer edge of his own ranch.
-
 ===Chinese===
 雪崩仍然向下滑去，
 
@@ -17873,7 +19606,6 @@ They both might have been crushed to mulch,
 The one he seemed to run a race,
 
 While one on Avalanche did chase.
-
 ===Chinese===
 沿着峡谷下滑三英里后，
 
@@ -17891,7 +19623,6 @@ One rode, one run in Colorado,
 For it was desperate the strife
 
 Each had for to secure his life.
-
 ===Chinese===
 但这不是逞英雄，
 
@@ -17909,7 +19640,6 @@ Is not for the collegian,
 But for such youths as do take pride
 
 In reading of a wondrous slide.
-
 ===Chinese===
 这个关于挪威雪鞋的故事，
 
@@ -17919,22 +19649,20 @@ In reading of a wondrous slide.
 
 奇妙滑行为荣的年轻人看的。
 
-
-===Original===
 ## Final Address to Our Patrons / 致赞助者的最后致辞
 
+===Original===
 Now to our friends who proved so true,
 
 We bid you for short time adieu.
-
 ===Chinese===
 现在对我们这些真诚的朋友们，
 
 我们暂时向你们道别。
 
-===Original===
 ## Card of Thanks to the Press / 感谢新闻界
 
+===Original===
 It is folly now to aim
 
 Or to seek for distant fame,
@@ -17942,7 +19670,6 @@ Or to seek for distant fame,
 But rest content if we can claim
 
 Something of a local name.
-
 ===Chinese===
 如今再去追求或寻觅
 
@@ -17958,7 +19685,6 @@ On the pleasant banks of Thame,
 Because in simple strains we sung
 
 The glories of this country young.
-
 ===Chinese===
 在泰晤士河（Thame）宜人的岸边，
 
@@ -17976,7 +19702,6 @@ Of horses plowing land with ease,
 Of hogs and sheep and hens and bees,
 
 Themes worthy of our songs and glees.
-
 ===Chinese===
 关于牛、牛奶、奶油和奶酪，
 
@@ -17988,9 +19713,9 @@ Themes worthy of our songs and glees.
 
 这些都是值得我们歌唱的主题。
 
-===Original===
 ## Lines on Canada / 加拿大颂
 
+===Original===
 A land o'er flowing with milk and honey
 
 Where the industrious may gather money,
@@ -17998,7 +19723,6 @@ Where the industrious may gather money,
 Here men do not rank for wealth they inherit,
 
 The stamp of nobility is one of merit.
-
 ===Chinese===
 一片流淌着奶与蜜的土地，
 
@@ -18016,7 +19740,6 @@ We truly can boast of mines of pure gold,
 And the discoveries at Fraser River
 
 Hudson Bay monopoly to pieces will shiver.
-
 ===Chinese===
 虽然我们不能夸耀古老的遗迹，
 
@@ -18034,7 +19757,6 @@ To present to Canada Hudson Bay and Vancouver,
 Then she would be a yoang giant empire
 
 As great as a Briton could well desire.
-
 ===Chinese===
 目前英国不太愿意
 
@@ -18052,7 +19774,6 @@ United by railroad as well as by law,
 Proudly we might with banners unfurled
 
 Proclaim her the great highway of the world.
-
 ===Chinese===
 那么整个英属美洲，
 
@@ -18062,9 +19783,9 @@ Proclaim her the great highway of the world.
 
 宣告她是世界伟大的通途。
 
-===Original===
 ## The Glorious Land of Maple Leaf / 光荣的枫叶之邦
 
+===Original===
 Come let us join the tuneful throng
 
 And sing a new Canadian song,
@@ -18072,7 +19793,6 @@ And sing a new Canadian song,
 As this great lands of woods and lakes
 
 Sweet melody in us awakes,
-
 ===Chinese===
 来吧让我们加入这和谐的合唱，
 
@@ -18086,7 +19806,6 @@ Sweet melody in us awakes,
 For of all land this is the chief
 
 This glorious land of maple leaf.
-
 ===Chinese===
 因为万邦之中她为首，
 
@@ -18100,7 +19819,6 @@ And the land of toiling beavers,
 More noble emblems we rely on
 
 Than preying eagle, bear or lion,
-
 ===Chinese===
 这是溪流与河流之邦，
 
@@ -18114,7 +19832,6 @@ Than preying eagle, bear or lion,
 True, worthy honours are not brief,
 
 But flourish shall the maple leaf.
-
 ===Chinese===
 真正值得尊敬的荣誉不会短暂，
 
@@ -18128,7 +19845,6 @@ And labour ranks high in our song
 So let us glory in our soil
 
 Where nature doth reward for toil,
-
 ===Chinese===
 因为雄伟的枫木坚强，
 
@@ -18142,7 +19858,6 @@ Where nature doth reward for toil,
 And ever banish all our grief
 
 Rejoicing in our maple leaf.
-
 ===Chinese===
 永远驱散我们所有的悲伤，
 
@@ -18156,7 +19871,6 @@ For we have a young empire vast,
 Awaiting only for the plough
 
 When all with wealth it will endow,
-
 ===Chinese===
 我们不应被阴霾笼罩，
 
@@ -18170,20 +19884,1135 @@ When all with wealth it will endow,
 Then of all lands 'twill be the chief
 
 This glorious land of maple leaf.
-
 ===Chinese===
 届时万邦之中她为首，
 
 这光荣的枫叶之邦。
 
+## Canadian Cheese Trade / 加拿大奶酪贸易
 
 ===Original===
+When Ranney left his native state
+
+With his industrious, skilful mate,
+
+They settled down in Dereham
+
+Then, no dairymen lived near them.
+===Chinese===
+当兰尼（Ranney）离开他的故乡，
+
+带着他勤劳能干的伴侣，
+
+他们定居在德勒姆（Dereham），
+
+那时附近没有奶农。
+
+===Original===
+---
+
+It sailed with triumph o'er the seas,
+
+'Twas hailed with welcome queen of cheese.
+===Chinese===
+---
+
+它凯旋般地扬帆过海，
+
+人们欢呼迎接奶酪女王。
+
+===Original===
+---
+
+Early and bright in bygone years
+
+One of a noble form appears,
+
+Resolved the milk flood shall go forth
+
+Flowing o'er his county to the north,
+===Chinese===
+---
+
+在过去的岁月里早早地，
+
+一位高贵形象的人物出现了，
+
+决心让牛奶的洪流北上，
+
+流遍他的县城，
+
+===Original===
+Now Perth has cheese crop large and fine
+
+Thanks to cheese champion Ballantyne.
+===Chinese===
+如今珀斯（Perth）的奶酪产量大而精良，
+
+多亏了奶酪冠军巴兰坦（Ballantyne）。
+
+## Peculiarities of Oxford County / 牛津郡风物特色
+
+===Original===
+Its Numerous Windmills
+
+It would be amusing to many, if Don Quixote flourished at the present time and rode through this county bestride his fiery charger, couching his lance and clapping spurs to his steof the giants of his imagination, the windmills, for there is not a county in Canada that contains as many of those useful water pumpers. We could point out some spots near the cross roads where eight mills can be seen at a glance round.
+===Chinese===
+它众多的风车
+
+如果堂吉诃德（Don Quixote）活在当今时代，骑着他那匹火红的战马穿越此郡，架起长矛、踢马刺直刺他想象中的巨人——风车，这对许多人来说将是有趣的景象，因为加拿大的任何一个郡都不像这里拥有这么多实用的抽水风车。我们可以在十字路口附近指出一些地方，一眼就能看到八座风车。
+
+===Original===
+'Tis charming for to view windmill,
+
+Picturesque in vale or hill,
+
+Forcing up a sparkling rill,
+
+And cows enjoy with right good will
+
+Clear water brewed in nature's still,
+
+And of it they do drink their fill.
+===Chinese===
+欣赏风车真是迷人，
+
+在山谷或山丘上如诗如画，
+
+它将闪闪发光的溪水抽上来，
+
+奶牛们心满意足地享受着
+
+大自然蒸馏厂酿造的清水，
+
+尽情畅饮。
+
+===Original===
+No wonder they can make with ease
+
+In Oxford world renowned cheese,
+
+For cows enjoy the clear pure stream
+
+With rich, sweet grass makes best of cream.
+===Chinese===
+难怪他们能轻松制作出
+
+牛津郡世界闻名的奶酪，
+
+因为奶牛们享用清澈纯净的溪水，
+
+配上丰美甜嫩的牧草，产出最好的奶油。
+
+===Original===
+Cow, you must treat her as a queen,
+
+When grass is dry cut her feed green,
+
+Its benefits will quick be seen
+
+For she is a grand milk machine;
+===Chinese===
+奶牛，你必须把她当女王对待，
+
+草干时给她割青草喂食，
+
+好处会很快显现，
+
+因为她是一台了不起的产奶机器。
+
+===Original===
+The system it is called soiling,
+
+But it repays for extra toiling.
+===Chinese===
+这种做法叫做割青舍饲法，
+
+但它能回报额外的辛劳。
+
+## Prophecy of a Ten Ton Cheese / 十吨奶酪的预言
+
+===Original===
+In presenting this delicate, dainty morsel to the imagination of the people, I believed that it could be realized. I viewed the machine that turned and raised the mamoth cheese, and saw the powerful machine invented by James Ireland at the West Oxford companies factory to turn the great and fine cheese he was making there. This company with but little assistance could produce a ten ton cheese.
+===Chinese===
+将这精美绝伦的珍馐呈现给人们的想象时，我相信这是可以实现的。我看到了那台翻转和吊起巨型奶酪的机器，也看到了詹姆斯·爱尔兰（James Ireland）在西牛津公司工厂发明的强大机器，用以翻转他在那里制作的上等好奶酪。这家公司在稍加协助下就能生产出十吨重的奶酪。
+
+===Original===
+Who hath prophetic vision sees
+
+In future times a ten ton cheese,
+
+Several companies could join
+
+To furnish curd for great combine
+===Chinese===
+有先见之明的人能看到，
+
+未来将有一块十吨重的奶酪，
+
+几家公司可以联合起来，
+
+为伟大的联合体提供凝乳。
+
+===Original===
+More honor far than making gun
+
+Of mighty size and many a ton.
+===Chinese===
+这比制造巨型枪炮
+
+重达数吨要光荣得多。
+
+===Original===
+Machine it could be made with ease
+
+That could turn this monster cheese,
+
+The greatest honour to our land
+
+Would be this orb of finest brand,
+===Chinese===
+可以轻松制造一台机器
+
+来翻转这块巨型奶酪，
+
+对我们国家最大的荣耀
+
+将是这顶级品质的圆球。
+
+===Original===
+Three hundred curd they would need squeeze
+
+For to make this mammoth cheese.
+===Chinese===
+他们需要挤压三百份凝乳
+
+来制作这巨型奶酪。
+
+===Original===
+So British lands could confederate
+
+Three hundred provinces in one state,
+
+When all in harmony agrees
+
+To be pressed in one like this cheese,
+===Chinese===
+正如不列颠的土地可以联合
+
+三百个省成为一个国家，
+
+当所有部分和谐一致，
+
+像这块奶酪一样被压为一体。
+
+===Original===
+Then one skillful hand could acquire
+
+Power to move British empire.
+===Chinese===
+那么一双巧手就能获得
+
+撼动不列颠帝国的力量。
+
+===Original===
+But various curds must be combined
+
+And each factory their curd must grind,
+
+To blend harmonious in one
+
+This great cheese of mighty span,
+===Chinese===
+但各种凝乳必须融合，
+
+每个工厂必须研磨他们的凝乳，
+
+和谐地混合在一起，
+
+制成这宏大的奶酪。
+
+===Original===
+And uniform in quality
+
+A glorious reality.
+===Chinese===
+品质均匀一致，
+
+成为光辉的现实。
+
+===Original===
+But it will need a powerful press
+
+This cheese queen to caress,
+
+And a large extent of charms
+
+Hoop will encircle in its arms,
+===Chinese===
+但需要一台强力的压机
+
+来抚慰这位奶酪女王，
+
+一个宽大的环形箍
+
+将把它环抱其中。
+
+===Original===
+And we do not now despair,
+
+But we shall see it at world's fair.
+===Chinese===
+我们现在并不绝望，
+
+我们会在世界博览会上看到它。
+
+===Original===
+And view the people all agog, so
+
+Excited o'er it in Chicago,
+
+To seek fresh conquests queen of cheese
+
+She may sail across the seas,
+===Chinese===
+看到人们兴奋不已，
+
+在芝加哥为它激动万分，
+
+为了寻求新的征服，
+
+奶酪女王将扬帆过海。
+
+===Original===
+Where she would meet reception grand
+
+From the warm hearts in old England.
+===Chinese===
+在那里她将受到隆重的接待，
+
+来自古老英格兰的热心人们。
+
+## Low Price of Cheese / 奶酪贱价
+
+===Original===
+When the price of cheese was so low that the farmers threatened to kill or sell off their cows, we circulated the following lines freely among them:
+===Chinese===
+当奶酪价格低到农民们威胁要宰杀或卖掉他们的牛时，我们在他们中间广泛传阅了以下诗句：
+
+===Original===
+Price soon will rise though now 'tis low
+
+And brooks of milk will onward flow,
+
+Were they collected in one stream
+
+There would be floods of milk and cream.
+===Chinese===
+价格很快会上涨，虽然现在很低，
+
+牛奶的小溪将不断流淌，
+
+如果它们汇成一条河流，
+
+将会是牛奶和奶油的洪流。
+
+## An Average Rule to Judge of Cheese / 品评奶酪的常法
+
+===Original===
+An average rule it will be found
+
+Ten pounds of milk will nmke one pound
+
+Of cheese, will sell in numbers round
+
+Wholesale at ten cents a pound.
+===Chinese===
+一般规律是，
+
+十磅牛奶可以制成一磅
+
+奶酪，可以整数价格出售，
+
+批发价每磅十分。
+
+===Original===
+In season, factory can with ease
+
+Make quarter million pounds of cheese,
+
+Which doth sum up the figures grand
+
+In dollars, twenty-five thousand.
+===Chinese===
+在旺季，工厂可以轻松
+
+生产二十五万磅奶酪，
+
+折算成金额是一个巨大的数字——
+
+两万五千加元。
+
+===Original===
+Judge of the stream of milk doth flow
+
+To factories in Ontario,
+
+Where they number one thousand
+
+Scattered o'er this fair, fertile land.
+===Chinese===
+可以想象牛奶的洪流
+
+流向安大略的工厂，
+
+那里有一千家工厂
+
+散布在这片美丽肥沃的土地上。
+
+===Original===
+One company hath branches near
+
+Makes o'er one million pounds a year;
+
+They fill an order in a trice
+
+And thus obtain a higher price.
+===Chinese===
+一家公司在附近设有分厂，
+
+一年生产超过一百万磅；
+
+他们能迅速完成订单，
+
+因此获得更高的价格。
+
+===Original===
+So quickly they can make car load
+
+To fill an order from abroad;
+
+Advantage cheese has over grain
+
+In shipping it across the main.
+===Chinese===
+他们能迅速装满一车皮
+
+来完成海外订单；
+
+奶酪在跨洋运输中
+
+比谷物更有优势。
+
+===Original===
+It is great saving in the freight,
+
+Its value is six times as great
+
+Each pound, as barley, wheat or peas,
+
+So it pays best to ship the cheese.
+===Chinese===
+运费节省十分巨大，
+
+每磅的价值高达六倍
+
+比起大麦、小麦或豌豆，
+
+所以运输奶酪最为划算。
+
+## Address to the Dairymen’s Association / 致乳业协会辞
+
+===Original===
+Feb., 1891.
+===Chinese===
+1891年2月。
+
+===Original===
+Dairymen's association
+
+Leading feeders of our nation,
+
+When they promote this grand combine
+
+To raise good cows and fatten swine.
+===Chinese===
+奶农协会，
+
+我们国家主要的养殖者，
+
+当他们推动这个伟大的联合体，
+
+来培育良种牛和育肥猪。
+
+===Original===
+The cow doth now enjoy her hay,
+
+But longs for snow to pass away,
+
+So she o'er pasture lands can stray,
+
+She dearly loves the month of May.
+===Chinese===
+奶牛现在享用着干草，
+
+但渴望雪快快融化，
+
+好让她能在牧场上漫步，
+
+她深爱着五月的时光。
+
+===Original===
+Great source of wealth the cows do yield
+
+While they do roam o'er grassy field,
+
+Along the banks of crystal stream,
+
+Which makes our cheese so rich with cream.
+===Chinese===
+奶牛是财富的巨大源泉，
+
+当它们漫游在草地上，
+
+沿着清澈溪流的岸边，
+
+使我们的奶酪奶油丰富。
+
+===Original===
+And the pigs, they may enjoy their whey
+
+Which makes them grow without delay,
+
+In the sections they make cheese
+
+For it with the hog agrees.
+===Chinese===
+猪可以享用乳清，
+
+让它们迅速生长，
+
+在产奶酪的地方也养猪，
+
+因为猪和奶酪相得益彰。
+
+===Original===
+It doth expand them every way,
+
+Peas and coarse grain makes fat to stay,
+
+And to bran slops they won't say nay,
+
+'Mong grass they love to root away.
+===Chinese===
+它全方位地催肥它们，
+
+豌豆和粗粮让脂肪留存，
+
+对麸皮泔水它们来者不拒，
+
+它们喜欢在草丛中拱食。
+
+===Original===
+But the pigs, they should all be sold
+
+Before that they are nine months' old,
+
+For then they make delicious meat,
+
+So young, and tender and so sweet.
+===Chinese===
+但猪群应当全部售出，
+
+趁它们还未满九个月大，
+
+因为那时它们的肉最为美味，
+
+又嫩又鲜又甜美。
+
+===Original===
+At the great pork factory of Grant
+
+Big fat hogs no more they want,
+
+But all the young pigs you can rear,
+
+Two hundred thousand every year.
+===Chinese===
+在格兰特（Grant）的大型猪肉加工厂，
+
+他们不再需要又大又肥的猪，
+
+但你能饲养的所有小猪，
+
+每年二十万头都不够。
+
+## The Mammoth Cheese and Cheese Factories / 巨型奶酪与奶酪工厂
+
+===Original===
+Among the first who took stock in
+
+The mammoth cheese, were Bros. Noxon;
+
+They made the great hoop and the screw,
+
+And the strong truck which the mighty drew.
+===Chinese===
+最早投资巨型奶酪的人当中，
+
+有诺克森兄弟（Bros. Noxon）；
+
+他们制作了巨大的箍环和螺旋装置，
+
+以及拉动巨物的坚固推车。
+
+===Original===
+---
+
+In dairy progress we do trace the
+
+Mammoth curd to Robert Facey;
+
+His perseverence all do honor,
+
+The Harrietsville Factory owner.
+===Chinese===
+---
+
+在乳业的进步中我们追溯到
+
+巨型凝乳归功于罗伯特·费西（Robert Facey）；
+
+他的毅力受到所有人的尊敬，
+
+哈里茨维尔（Harrietsville）工厂的主人。
+
+### The Centennial Prize Winner / 百年博览会获奖者
+
+===Original===
+Reflecting back our thoughts do run
+
+To him Centennial prize did won;
+
+Highest honor it was gained by Dunn,
+
+The owner of the Factory's son.
+===Chinese===
+回想起来我们的思绪飘向
+
+那位获得百年庆典大奖的人；
+
+最高荣誉由邓恩（Dunn）获得，
+
+工厂主人的儿子。
+
+===Original===
+* Though we have described the above cheese as miglity, yet it did not contain a single mite.
+===Chinese===
+* 虽然我们形容上面的奶酪为“巨型的”，但它并没有含有一只螨虫（mite，双关语：mite既有“微小之物”之意，也是货币单位）。
+
+===Original===
+The late Daniel Pheisan took a deep interest in the great cheese, and in promoting cheese factories, he became wealthy and died in Woodstock. Mr. Robert Facy was the cheesemaker at Mr. Harris, Factory the time when the big cheese was made.
+===Chinese===
+已故的丹尼尔·费森（Daniel Pheisan）对巨型奶酪和推动奶酪工厂深感兴趣，他变得富有并在伍德斯托克（Woodstock）去世。罗伯特·费西先生是哈里斯工厂的奶酪制作师，正是在巨型奶酪制作期间。
+
+===Original===
+* The above factory is now the North Oxford Company's.
+===Chinese===
+* 上述工厂现属北牛津公司。
+
+===Original===
+* The Western Cheese District has the following centres: Ingersoll London, Stratford, Listowol and Woodstock.
+===Chinese===
+* 西部奶酪产区有以下中心：英格索尔（Ingersoll）、伦敦（London）、斯特拉特福（Stratford）、利斯托尔（Listowel）和伍德斯托克（Woodstock）。
+
+===Original===
+Brockville and Belleville are in Eastern District.
+===Chinese===
+布罗克维尔（Brockville）和贝尔维尔（Belleville）属于东部产区。
+
+## Lines on a Hog / 咏巨猪
+
+===Original===
+Weighing one thousand pounds, and measuring seven feet nine inches in length.
+===Chinese===
+重一千磅，长七英尺九英寸。
+
+===Original===
+Pig had to do some routine work,
+
+To make one thousand pounds of pork;
+
+Our stomach it doth not incline,
+
+To eat a hog seven feet nine.
+===Chinese===
+这头猪做了不少常规工作，
+
+才长到一千磅猪肉；
+
+我们的胃可不太情愿，
+
+吃一头七英尺九的猪。
+
+===Original===
+On smaller pig we love to dine,
+
+And it we do enjoy so fine,
+
+For big fat hog we don't repine,
+
+Let others eat enormous swine.
+===Chinese===
+我们喜欢享用较小的猪，
+
+它对我们来说如此美妙，
+
+对大肥猪我们不感兴趣，
+
+让别人去吃巨大的猪吧。
+
+## Lines on a Big Ox / 咏大公牛
+
+===Original===
+Said to be 18 feet long. On exhibition at the Western Fair, Sept. '85.
+===Chinese===
+据说有十八英尺长。1885年9月在西部博览会（Western Fair）上展出。
+
+===Original===
+The Statememt doth me surprise, Sir,
+
+Which I read in *Advertiser*;
+
+Can it be true or but an hoax,
+
+This tale of eighteen feet long ox?
+===Chinese===
+这则声明让我大吃一惊，先生，
+
+我是在《广告报》上读到的；
+
+这是真的还是一个骗局，
+
+关于这头十八英尺长的牛的故事？
+
+===Original===
+It almost doth exceed belief,
+
+This great living, mammoth beef;
+
+I fear the measurement will fail,
+
+Unless extended is its tail.
+===Chinese===
+这几乎令人难以置信，
+
+这头活生生的巨型肉牛；
+
+我担心测量数据有误，
+
+除非把它的尾巴也算在内。
+
+## Lines Written to Alderman Frankland / 致市议员富兰克兰
+
+===Original===
+1890.
+===Chinese===
+1890年。
+
+===Original===
+I sent a copy of my poems to the pioneer of the cattle trade in Canada, and the exporter of fine bullocks received my present with a good deal of appreciative feeling, as my book recalled the older early times to his memory, and his kind reply induced me to pen the following; as the export of live cattle trade will soon reach the annual value of ten millions of dollars, and it is second only to the cheese export trade.
+===Chinese===
+我将一本诗集寄给了加拿大牛贸易的先驱，这位优质阉牛的出口商满怀感激之情地接受了这份礼物，因为我的书让他回忆起了早年的时光，他友善的回信促使我写下以下诗篇；因为活牛出口贸易很快将达到每年一千万加元的价值，仅次于奶酪出口贸易。
+
+### Lines on the Pioneer Exporter of Canadian Bullocks to Britain / 咏加拿大肉牛输英先驱
+
+===Original===
+Baron of butcher's burly brave,
+
+Who ships live bullocks o'er the wave,
+
+And elevates the beef standard,
+
+Boldly he led on the vanguard.
+===Chinese===
+屠夫界的勇猛男爵，
+
+将活阉牛运过波涛，
+
+提升了牛肉的标准，
+
+他勇敢地引领着先锋。
+
+===Original===
+Now export cattle trade ranks grand,
+
+Thanks to enterprise of Frankland;
+
+Forever more this trade will grow,
+
+And blessings on this land bestow.
+===Chinese===
+如今活牛出口贸易地位显赫，
+
+多亏了富兰克兰的进取心；
+
+这项贸易将永远增长，
+
+为这片土地带来祝福。
+
+## The Patriotic Canadian Hen / 爱国的加拿大母鸡
+
+===Original===
+She will lay big double-yolk eggs and evade the duty.
+===Chinese===
+她会下大的双黄蛋并规避关税。
+
+===Original===
+A hen observed unto her mate,
+
+Who was strutting round in state,
+
+As roosters do who think they're great,
+
+About egg tariff do not fret.
+===Chinese===
+一只母鸡对她的伴侣说，
+
+它正神气活现地到处走，
+
+像那些自以为了不起的公鸡一样，
+
+关于鸡蛋关税别烦恼。
+
+===Original===
+Cheap eggs I'll give the Yankee folk,
+
+For I will lay big double yolk,
+
+And very large shell I will fill,
+
+And peck a flaw in McKinley Bill.
+===Chinese===
+我会给美国佬便宜的鸡蛋，
+
+因为我会下大的双黄蛋，
+
+填满一个非常大的蛋壳，
+
+在麦金利法案（McKinley Bill）上啄出一个漏洞。
+
+===Original===
+I heard the farmer's wife one day,
+
+These words unto her husband say,
+
+There's nothing on the farm doth pay
+
+So well as these our hens do lay.
+===Chinese===
+一天我听到农夫的妻子，
+
+对她丈夫说了这些话，
+
+农场上没有什么比我们的母鸡
+
+下蛋更赚钱了。
+
+===Original===
+My love for you, my rooster, grows,
+
+There's none can match your morning crow,
+
+You crow the hour Chronometer,
+
+You weather crow Barometer.
+===Chinese===
+我对你的爱，我的公鸡，与日俱增，
+
+没有谁能比得上你的晨啼，
+
+你报时如钟表精准，
+
+你报天气如气压计准确。
+
+===Original===
+But the poor duck it hath sad lack,
+
+All it can do it is to quack;
+
+Of course the poor thing must regret,
+
+It don't belong into our set.
+===Chinese===
+但可怜的鸭子实在可悲，
+
+它只会嘎嘎叫；
+
+当然这可怜的东西一定遗憾，
+
+它不属于我们的圈子。
+
+===Original===
+I pity the web-footed things,
+
+Who in water love to flap their wings;
+
+The reason is of course because
+
+They're not genteel like us with claws.
+===Chinese===
+我同情那些蹼足的家伙，
+
+它们喜欢在水里拍打翅膀；
+
+原因当然是因为
+
+它们不像我们有爪子那样优雅。
+
+===Original===
+It doth not lay one half the time,
+
+We do, but wallows in the slime,
+
+On land it is but a squatter,
+
+Broad bills, more at home on water.
+===Chinese===
+它下蛋的时间不到我们的一半，
+
+却在污泥中打滚，
+
+在陆地上不过是个寄居者，
+
+宽嘴巴，在水中才更自在。
+
+## The Canadian Horse / 加拿大骏马
+
+===Original===
+The fame of the Canadian Horse,
+
+It is heard on many a course,
+
+For it has won oft in the race,
+
+And renowned for graceful pace.
+===Chinese===
+加拿大马的声名，
+
+在许多赛道上都能听到，
+
+因为它经常赢得比赛，
+
+以优雅的步伐而闻名。
+
+===Original===
+Great change from the Indian pony,
+
+Who in old times was the only
+
+Horse that you could drive or ride,
+
+Now you have the powerful Clyde.
+===Chinese===
+与印第安小马相比变化巨大，
+
+在旧时那是你唯一能
+
+驾驭或骑乘的马，
+
+现在你有了强壮的克莱德马（Clyde）。
+
+===Original===
+'Tis true that he is rather slow,
+
+But deep he plows so you may sow,
+
+And over any kind of road
+
+He will pull a mighty load.
+===Chinese===
+他确实有点慢，
+
+但他犁地很深便于播种，
+
+而且无论什么路面，
+
+他都能拉动巨大的重物。
+
+===Original===
+Of brutes the horse doth lead the van,
+
+And he is the best friend of man;
+
+Well trained, so gentle and so kind,
+
+And next he ranks to man in mind.
+===Chinese===
+在牲畜中马名列前茅，
+
+是人类最好的朋友；
+
+训练有素，温顺又善良，
+
+在智慧上仅次于人类。
+
+## The Apiary / 养蜂场
+
+===Original===
+The Apiary is a bee village,
+
+From thence they fly bent on pillage,
+
+Extracting honey from the flowers;
+
+They care not who doth own the bowers.
+===Chinese===
+蜂场是一个蜜蜂的村庄，
+
+它们从那里飞出一心掠夺，
+
+从花朵中提取蜂蜜；
+
+它们不在乎花丛归谁所有。
+
+===Original===
+They seize on garden or on field,
+
+Wherever blossoms sweets do yield;
+
+'Mong garden flowers or fields of clover
+
+They do roam about all over.
+===Chinese===
+它们占据花园或田野，
+
+凡是开花吐蜜的地方；
+
+在花园花卉或三叶草田间，
+
+它们到处漫游。
+
+===Original===
+For their own use they make the honey,
+
+Though owners sell it oft for money.
+
+The bees so skilful do design
+
+Their honey comes and they love sunshine.
+===Chinese===
+它们为自己酿蜜，
+
+虽然主人常常把蜜卖掉换钱。
+
+蜜蜂如此精巧地筑造
+
+它们的蜂巢，且深爱着阳光。
+
+===Original===
+From flower to flower they fly on wing,
+
+And each one armed with a sharp sting,
+
+Determined all the sweets to sieze,
+
+Those marauding honey bees.
+===Chinese===
+它们从花飞到花，
+
+每只都配备锐利的刺，
+
+决心夺取所有的花蜜，
+
+那些掠夺性的蜜蜂。
+
+===Original===
+They live in a great commonwealth,
+
+And they punish fraud or stealth;
+
+They busy toil from morn 'till 'een,
+
+And they are loyal to their Queen.
+===Chinese===
+它们生活在一个伟大的共和国里，
+
+惩罚欺诈和偷窃；
+
+从清晨到黄昏忙碌劳作，
+
+忠于它们的蜂后。
+
+===Original===
+But bees, like men, they sometimes thrive
+
+By robbing of their neighbors hive;
+
+The weaker from their homes they drive,
+
+While stronger flourish and survive.
+===Chinese===
+但蜜蜂像人一样，有时通过
+
+抢劫邻居的蜂巢来壮大；
+
+把弱者赶出家园，
+
+而强者繁荣存活。
+
+## Sheep / 绵羊
+
+===Original===
+This advantage hath the sheep,
+
+Two crops each yoar from them you reap;
+
+You get big price for tender lamb,
+
+And crop of wool from shearing dam.
+===Chinese===
+绵羊有这样的优势，
+
+一年可以收获两茬；
+
+嫩羔羊能卖高价，
+
+剪母羊的毛又是一茬收成。
+
+===Original===
+Industrious wife can spin the yarn,
+
+And knit the socks, or old ones darn;
+
+Or weave it up in her own loom,
+
+And thrift to wealth it soon will bloom.
+===Chinese===
+勤劳的妻子可以纺纱，
+
+织袜子或修补旧袜；
+
+或在她自己的织布机上织布，
+
+节俭很快就能积累财富。
+
+===Original===
+Or if to weaving she is loath,
+
+She can sell wool and buy her cloth,
+
+Or buy her hose knit by machine,
 
 And life enjoy like to a queen.
-
 ===Chinese===
+如果她不愿意织布，
 
-过得如同王后一般惬意。
+她可以卖了羊毛买布，
+
+或买机器编织的长袜，
+
+像女王一样享受生活。
 
 ===Original===
 But very oft the farmer’s wife
@@ -18193,7 +21022,6 @@ Has to work hard through all her life;
 If husband has to drive the ploughs,
 
 The wife perhaps must milk the cows.
-
 ===Chinese===
 然而农夫之妻往往
 
@@ -18211,7 +21039,6 @@ And no grumble she doth utter;
 Though she doth work as hard as slave,
 
 All trials she doth nobly brave.
-
 ===Chinese===
 她还得搅制黄油，
 
@@ -18229,7 +21056,6 @@ Her virtues they have cause to praise;
 A guardian angel o’er her young,
 
 When they were feeble round her clung.
-
 ===Chinese===
 她常常养育一大家子，
 
@@ -18239,9 +21065,9 @@ When they were feeble round her clung.
 
 当他们孱弱时依偎在她身旁。
 
-===Original===
-## Tile Drains / 瓷砖排水管
+## Tile Drains / 陶管排水
 
+===Original===
 'Tis sad to see the richest land,
 
 Barren where water it doth stand;
@@ -18249,9 +21075,10 @@ Barren where water it doth stand;
 You seek for crop but all in vain,
 
 For land requires the under drain.
-
 ===Chinese===
-看到最肥沃的土地因积水而荒芜，令人悲伤；
+看到最肥沃的土地令人悲伤，
+
+因积水滞留而一片荒芜；
 
 你寻觅庄稼却徒劳无功，
 
@@ -18265,11 +21092,10 @@ When ventilated by the tile;
 Before, she felt sour and old,
 
 Drains warm her heart and expel cold.
-
 ===Chinese===
 但你让大地母亲展露笑颜，
 
-当她经由瓷砖管道通风透气；
+当她经由陶土排水管通风透气；
 
 从前，她感觉酸涩而苍老，
 
@@ -18283,7 +21109,6 @@ From filtration of the drains,
 And each tiny sparkling rill,
 
 Sends through her heart a pleasing thrill.
-
 ===Chinese===
 如今她所有的脉络都变得多孔，
 
@@ -18301,7 +21126,6 @@ And it was both sour and musty;
 But now it doth beat high with hopes,
 
 Rejoicing in her mighty crops.
-
 ===Chinese===
 从前，它冰冷而板结，
 
@@ -18319,9 +21143,8 @@ But of course with a slight bevel;
 Sloping towards ditch or creek,
 
 Where way to ocean it doth seek.
-
 ===Chinese===
-瓷砖管道须铺设得笔直而水平，
+陶土排水管须铺设得笔直而水平，
 
 但当然要有轻微的倾斜；
 
@@ -18337,7 +21160,6 @@ Since country it was stripp'd of woods,
 And rivers they do broader spread,
 
 With numerous tile drains quicker fed.
-
 ===Chinese===
 确实洪水比以往更加凶猛，
 
@@ -18347,9 +21169,9 @@ With numerous tile drains quicker fed.
 
 无数的排水管使洪水更快地汇入。
 
-===Original===
 ## Nickel Mines / 镍矿
 
+===Original===
 Prospectors from all nations hurry
 
 To locate mines in Sudbury;
@@ -18357,7 +21179,6 @@ To locate mines in Sudbury;
 To them the highest worldly fame
 
 Is to secure good mining claim.
-
 ===Chinese===
 来自各国的探矿者匆匆赶往
 
@@ -18375,7 +21196,6 @@ A good mining claim for to pre-empt;
 And the old miners here from Wales,
 
 Of these mines tell glowing tales.
-
 ===Chinese===
 没有什么艰难险阻能阻止他们
 
@@ -18393,7 +21213,6 @@ But 'tis not so with mines of nickel;
 And Uncle Sam thinks he would feel
 
 His navy safe 'neath nickel steel.
-
 ===Chinese===
 采矿的财运往往变幻无常，
 
@@ -18411,7 +21230,6 @@ In opening mines at Sudbury Junction;
 There if the rocks you do but tickle,
 
 They smile and you behold the nickel.
-
 ===Chinese===
 铁路在开发萨德伯里交汇处的矿山中
 
@@ -18429,7 +21247,6 @@ Covered o'er with forest green;
 The fire has left charred stumps of pine,
 
 And there too is the glittering mine.34
-
 ===Chinese===
 而那片曾经覆盖着
 
@@ -18439,9 +21256,9 @@ And there too is the glittering mine.34
 
 在那里也有闪闪发光的矿藏。34
 
-===Original===
 ## Mild Christmas / 温和的圣诞
 
+===Original===
 On Christmas Day of eighty-nine,
 
 The sun all day did pleasant shine;
@@ -18449,7 +21266,6 @@ The sun all day did pleasant shine;
 The cows they would not eat their hay,
 
 But o'er the pasture lands did stray.
-
 ===Chinese===
 在八九年圣诞那天，
 
@@ -18467,7 +21283,6 @@ Instead of white the fields were green;
 Colts and young cattle they did play,
 
 Happy as in the month of May.
-
 ===Chinese===
 这样的冬日实属罕见，
 
@@ -18485,7 +21300,6 @@ To see the landscape robed in white;
 To them the sweetest music dwells
 
 In merry tinkle of sleigh bells.
-
 ===Chinese===
 但加拿大人乐于看到
 
@@ -18503,7 +21317,6 @@ When the snow mantle covers field;
 And farmer quick can load his sleigh,
 
 And cheerful drive o'er icy way.
-
 ===Chinese===
 当白雪覆盖大地，
 
@@ -18521,7 +21334,6 @@ And like to hear old Boreas blow;
 For with just pride they all do boast,
 
 They love the winter's cold and frost.
-
 ===Chinese===
 因为真正的加拿大人热爱冰雪，
 
@@ -18531,9 +21343,9 @@ They love the winter's cold and frost.
 
 他们爱冬天的寒冷与霜冻。
 
-===Original===
 ## The Steamboat / 蒸汽船
 
+===Original===
 In early times the swift steamboat
 
 O'er the broad ocean did not float,
@@ -18541,7 +21353,6 @@ O'er the broad ocean did not float,
 But ships were wafted o'er the seas,
 
 With sails inflated by the breeze.
-
 ===Chinese===
 在早年间，快捷的蒸汽船
 
@@ -18559,9 +21370,10 @@ If 'gainst ship's haad did blow the gale;
 And oft times for many a day
 
 Becalmed on ocean's breast they lay.
-
 ===Chinese===
-若逆风航行，它们便寸步难行；
+它们便无法继续前行，
+
+若船头遭遇顶风劲吹；
 
 常常一连许多日子，
 
@@ -18575,7 +21387,6 @@ O'er land and sea doth rule supreme;
 Steamship proudly ploughs the ocean,
 
 Independent of wind's motion.
-
 ===Chinese===
 但如今，强大的君王——蒸汽，
 
@@ -18593,7 +21404,6 @@ I cried out in my childish joy;
 The thought which filled my heart with glee,
 
 America, I plainly see.
-
 ===Chinese===
 当我还是苏格兰山丘上的男孩，
 
@@ -18611,7 +21421,6 @@ That it was far beyond my gaze;
 The chart to me was then unfurled,
 
 To prove I could not see whole world.
-
 ===Chinese===
 然后我惊异地被告知，
 
@@ -18629,7 +21438,6 @@ That world was greater than horizon;
 Our views through life they thus expand,
 
 Beholding God's creation grand.
-
 ===Chinese===
 那真相曾令我大为惊讶，
 
@@ -18639,9 +21447,9 @@ Beholding God's creation grand.
 
 目睹上帝宏伟的造化。
 
-===Original===
 ## Duties of Life / 生活的责任
 
+===Original===
 Life is greatly what we make it,
 
 Through good and ill we must take it;
@@ -18649,7 +21457,6 @@ Through good and ill we must take it;
 And we should not troubles borrow,
 
 But strive to banish all our sorrow.
-
 ===Chinese===
 生活很大程度上取决于我们如何度过，
 
@@ -18667,7 +21474,6 @@ And true love should cultivate;
 For women unto us are given,
 
 To transform the earth to Heaven.
-
 ===Chinese===
 每个人都应为人生选择一位伴侣，
 
@@ -18685,7 +21491,6 @@ But make a Paradise of home;
 Domestic bliss is truest joy,
 
 With wife and little girl and boy.
-
 ===Chinese===
 男人绝不应浪迹天涯，
 
@@ -18703,7 +21508,6 @@ And to put their trust in Heaven;
 The truest joys are above,
 
 Obtained alone but through Christ's Love.
-
 ===Chinese===
 但所有人都需要被宽恕，
 
@@ -18721,7 +21525,6 @@ You must not for a moment quail;
 But at once banish all your fear,
 
 Press nobly on in your career.
-
 ===Chinese===
 当你行善似乎遭遇失败时，
 
@@ -18739,7 +21542,6 @@ Because you strove right to obtain;
 And as you have been dutiful,
 
 You've won good, true and beautiful.
-
 ===Chinese===
 你将赢得更多的荣耀，
 
@@ -18749,9 +21551,9 @@ You've won good, true and beautiful.
 
 你便赢得了真善美。
 
-===Original===
 ## Great Fire in Michigan / 密歇根大火
 
+===Original===
 Farmer's Loss
 
 Many a homestead it was burned,
@@ -18761,7 +21563,6 @@ And many a family sadly mourned,
 The death of those were near and dear,
 
 But fire the tangled bush did clear.
-
 ===Chinese===
 农夫的损失
 
@@ -18781,7 +21582,6 @@ Now already 'tis more healthy;
 'Twas cheap way matted brush to clear,
 
 But for the loss of friends so near.
-
 ===Chinese===
 很快我们的家乡变得更加富裕，
 
@@ -18799,7 +21599,6 @@ But for long we did not mourn;
 For there came quick to our relief,
 
 The nation's aid to soothe our grief.
-
 ===Chinese===
 我们失去了房屋、谷仓和谷物，
 
@@ -18817,7 +21616,6 @@ How our lives were saved in a broad stream;
 Our cattle and horse there we drove,
 
 And bears and wolves were there, by jove.
-
 ===Chinese===
 如今回想仿佛一场梦，
 
@@ -18835,7 +21633,6 @@ Each wild beast was as quiet as lamb;
 And there we were for three whole days,
 
 Surrounded by the furious blaze.
-
 ===Chinese===
 尽管所有人挤作一团，
 
@@ -18853,7 +21650,6 @@ To death by hundreds it did choke;
 Many thought it was judgment day,
 
 When Heaven and earth would pass away.
-
 ===Chinese===
 比大火更可怕的是那可怖的浓烟，
 
@@ -18863,9 +21659,9 @@ When Heaven and earth would pass away.
 
 天地即将毁灭。
 
-===Original===
-## Horace Greely and Mrs. Staunton / 霍勒斯·格里利与斯汤顿夫人
+## Horace Greely and Mrs. Staunton / 霍勒斯·格里利与斯汤顿夫人
 
+===Original===
 During the late great civil war,
 
 Which did the Grand Republic jar
@@ -18873,7 +21669,6 @@ Which did the Grand Republic jar
 From its circumference to its centre,
 
 The grand old mnn he did venture.
-
 ===Chinese===
 在那场伟大的内战期间，
 
@@ -18891,13 +21686,12 @@ I demand, said Horace Greely,
 And do not think my question wanton,
 
 But answer me, Mrs. Staunton,
-
 ===Chinese===
 当与一位女士自由交谈时，
 
-"我请问，"霍勒斯·格里利（Horace Greely）说道，
+“我请问，”霍勒斯·格里利（Horace Greely）说道，
 
-"请别以为我的问题轻佻，
+“请别以为我的问题轻佻，
 
 请回答我，斯汤顿（Staunton）夫人，
 
@@ -18909,7 +21703,6 @@ Those bold men who do rebel;
 If you got woman's suffrage,
 
 Would you in deadly war engage.
-
 ===Chinese===
 你愿意南下去战斗平息，
 
@@ -18917,7 +21710,7 @@ Would you in deadly war engage.
 
 如果你获得了女性参政权，
 
-你愿意投身于致命的战争吗？"
+你愿意投身于致命的战争吗？“
 
 ===Original===
 Our country now wants every man,
@@ -18927,7 +21720,6 @@ And of women too all we can;
 Each to shoulder trusty rifle,
 
 So South with us no more may trifle.
-
 ===Chinese===
 我们国家现在需要每一个男人，
 
@@ -18945,13 +21737,12 @@ And should take part like men in flights;
 Said she, I never could delight,
 
 To slay a man in bloody fight.
-
 ===Chinese===
-"你是女性权利的拥护者，
+“你是女性权利的拥护者，
 
-应当像男人一样参战；"
+应当像男人一样参战；”
 
-她说："我绝不会乐意
+她说：“我绝不会乐意
 
 在血腥的战斗中杀死一个人。
 
@@ -18963,7 +21754,6 @@ But I will stay at home like you,
 And urge the others on to war,
 
 And keep from battle field afar.
-
 ===Chinese===
 所以我不会用我洁白的双手
 
@@ -18971,7 +21761,7 @@ And keep from battle field afar.
 
 催促别人上战场，
 
-远离战场。
+自己却远离战场。”
 
 ===Original===
 But Mistress Staunton she was really
@@ -18981,7 +21771,6 @@ More robust than Horace Greely;
 And she possessed a noble form,
 
 And even now would face the storm.
-
 ===Chinese===
 但斯汤顿夫人实际上
 
@@ -18991,9 +21780,9 @@ And even now would face the storm.
 
 即使现在也能直面风暴。
 
-===Original===
-## Reflections After Reading "The Coming Race" and "Looking Backward" / 读《未来种族》与《回顾》有感
+## Reflections After Reading “The Coming Race” and “Looking Backward” / 读《未来种族》与《回顾》有感
 
+===Original===
 When the great Bulwer's pen did trace
 
 The history of the coming race,
@@ -19001,7 +21790,6 @@ The history of the coming race,
 His hero to us hath unfurled
 
 The glories of his new-found world.
-
 ===Chinese===
 当伟大的布尔沃（Bulwer）执笔
 
@@ -19019,7 +21807,6 @@ Far below our world's centre;
 He entered through an ancient mine,
 
 And to us doth new world define.
-
 ===Chinese===
 这位勇敢的旅人冒险深入
 
@@ -19037,7 +21824,6 @@ Continuous engaged in jars,
 Till they discovered great Vril power,
 
 Then wars did cease from the same hour.
-
 ===Chinese===
 曾经到处是纷争与激烈的战争，
 
@@ -19055,7 +21841,6 @@ Would soon have laid waste the world;
 So for world's preservation,
 
 At once they stopped desolation.
-
 ===Chinese===
 强大的雷电从其中发射，
 
@@ -19073,7 +21858,6 @@ Unfit for nations civilized;
 And peaceful glories they do sing,
 
 And are not slaves to warlike king.
-
 ===Chinese===
 所有的战争如今被他们所鄙弃，
 
@@ -19091,7 +21875,6 @@ Where in cold swamp it feebly grows;
 Transplanted to the heat and light,
 
 Bush blossoms are a charming sight.
-
 ===Chinese===
 贝拉米（Bellamy）描述了一朵可怜的玫瑰，
 
@@ -19101,9 +21884,9 @@ Bush blossoms are a charming sight.
 
 灌丛花开是一道迷人的风景。
 
-===Original===
 ## Raise High the Banner / 高举旗帜
 
+===Original===
 July 1st, 1891.
 
 The school children were trained by Messrs. McDiarmid and Underwood, the former being Principal of the Public School.
@@ -19115,7 +21898,6 @@ O'er both school-house and manor,
 For this glorious standard
 
 Doth lead on in the vanguard.
-
 ===Chinese===
 1891年7月1日。
 
@@ -19137,7 +21919,6 @@ This grand old famous banner;
 Triumphant in many a field,
 
 Our freedom it doth ever shield.
-
 ===Chinese===
 教导我们的孩子尊崇
 
@@ -19155,7 +21936,6 @@ At the raising of the banner;
 They followed leader all so good,
 
 For they were led by Underwood.
-
 ===Chinese===
 孩子们快乐地歌唱
 
@@ -19173,7 +21953,6 @@ This pure, unspotted banner;
 Where the Maple Leaf entwines
 
 And with Union Jack combines.
-
 ===Chinese===
 我们勇敢的青年将守护它，
 
@@ -19183,9 +21962,9 @@ And with Union Jack combines.
 
 与联合杰克旗合而为一。
 
-===Original===
 ## A Pleasing Illusion / 愉悦的幻觉
 
+===Original===
 I saw a pleasing sight this spring,
 
 Seem'd like a hundred ducks on wing;
@@ -19193,7 +21972,6 @@ Seem'd like a hundred ducks on wing;
 Fluttering o'er the crystal water,
 
 I felt like rippling o'er with laughter.
-
 ===Chinese===
 今春我看到一幅悦目的景象，
 
@@ -19211,7 +21989,6 @@ In silver ducks I was mistaken;
 It was the sunbeam's merry dancing,
 
 That on the water I saw glancing.
-
 ===Chinese===
 当真相苏醒时，
 
@@ -19229,7 +22006,6 @@ They were free these pearls of price;
 Though banks were bound with fringe of snow,
 
 Which gave more lustre to the glow.
-
 ===Chinese===
 它们为从冰封的束缚中获得自由
 
@@ -19247,7 +22023,6 @@ About the glories of the spring;
 Each day fresh beauties will be seen,
 
 When fields are cover'd o'er with green.
-
 ===Chinese===
 所以我们歌唱春的辉煌
 
@@ -19265,7 +22040,6 @@ For we do long for bud and leaf;
 Which are brought out by sunny showers,
 
 And covers landscape with the flowers.
-
 ===Chinese===
 与冬天告别并不悲伤，
 
@@ -19283,7 +22057,6 @@ Refulgent is each sparkling ray;
 The moon she is the Queen of Night,
 
 Enthroned among the stars so bright.
-
 ===Chinese===
 太阳是光辉灿烂的天体，
 
@@ -19293,9 +22066,9 @@ Enthroned among the stars so bright.
 
 端坐在璀璨的群星之中。
 
-===Original===
 ## A Ghost Story / 一个鬼故事
 
+===Original===
 There was a bonnie Scottish lass,
 
 She had two lovers green as grass;
@@ -19303,7 +22076,6 @@ She had two lovers green as grass;
 This fair maiden's name was Mary,
 
 And she was playful as a fairy.
-
 ===Chinese===
 有一位美丽的苏格兰姑娘，
 
@@ -19321,7 +22093,6 @@ She could not make thera stay away;
 Two then sought favor in her eyes,
 
 But both alike she did despise.
-
 ===Chinese===
 追求者们日夜缠着她，
 
@@ -19339,7 +22110,6 @@ If ho would go to the church yard,
 Which was close by, the first dark night
 
 So that the other he would fright.
-
 ===Chinese===
 她许诺给每人一个奖赏，
 
@@ -19357,7 +22127,6 @@ To Mary's, save by burial ground;
 She knew that each was coward loon,
 
 When nights were dark without a moon.
-
 ===Chinese===
 去玛丽家没有别的路可走，
 
@@ -19375,7 +22144,6 @@ He in the grave yard then did hide,
 Each thinking 'twas a glorious lark
 
 To frighten other in the dark.
-
 ===Chinese===
 当每个人都想赢得新娘时，
 
@@ -19393,7 +22161,6 @@ Each trembled alongside of grave
 Expecting to see ghost arise,
 
 Strange sights they float before their eyes.
-
 ===Chinese===
 但两人都是懦夫——远非勇士，
 
@@ -19411,7 +22178,6 @@ Each wished the other for to fright,
 While rival on the road did pass,
 
 They both quick rose, but sad, alas.
-
 ===Chinese===
 两人都披着洁白的床单，
 
@@ -19429,7 +22195,6 @@ The other's horror who can paint;
 He there severelyy bruised his bones,
 
 Madly rushing o'er grave stones.
-
 ===Chinese===
 每个人都看到了一个鬼魂；一个晕倒了，
 
@@ -19447,7 +22212,6 @@ Jumping o'er the churchyard wall;
 They both fell sick and lost their pride,
 
 And neither went to claim his bride.
-
 ===Chinese===
 他在翻越教堂墓地的围墙时
 
@@ -19465,7 +22229,6 @@ They heard the news that Mary wed
 A brave and handsome farmer's son,
 
 Who never from a ghost had run.
-
 ===Chinese===
 当他们从病床上起来时，
 
@@ -19475,29 +22238,27 @@ Who never from a ghost had run.
 
 他从不因鬼魂而逃跑。
 
-===Original===
 ## Sir Walter Scott / 沃尔特·司各特爵士
 
+===Original===
 After long and mature reflection, I have no hesitation in saying that I think Sir Walter Scott is entitled to the second place in British Literature, immediately next to Shakespeare. After poring over the ballads and tales of James Mogg, which from their nature resemble Scott's, I made the mistake of attributing this couplet by Scott to James Hogg:
-
 ===Chinese===
-经过长期而成熟的思考，我毫不犹豫地说，我认为沃尔特·司各特（Sir Walter Scott）爵士在英国文学中应位居第二，仅次于莎士比亚。在仔细研读了詹姆斯·莫格（James Mogg）的民谣和故事后——它们在性质上与司各特的相似——我犯了一个错误，将司各特的这副对句归于了詹姆斯·霍格（James Hogg）：
+经过长期而成熟的思考，我毫不犹豫地说，我认为沃尔特·司各特（Sir Walter Scott）爵士在英国文学中应位居第二，仅次于莎士比亚。在仔细研读了詹姆斯·霍格（原文作 James Mogg）的民谣和故事后——它们在性质上与司各特的相似——我犯了一个错误，将司各特的这副对句归于了詹姆斯·霍格（James Hogg）：
+
+### MacGregor’s Gathering / 麦格雷戈的集结
 
 ===Original===
-### MacGregor's Gathering / 麦格雷戈的集结
-
 While there's leaves on the forest or foam on the river,
 
 MacGregor despite them, shall flourish forever.
-
 ===Chinese===
 只要森林里还有树叶或河上还有泡沫，
 
 麦格雷戈（MacGregor）便藐视一切，永世繁荣。
 
-===Original===
 ## Big Stag / 大牡鹿
 
+===Original===
 Each Highland forester doth brag
 
 That he hath seen a mighty stag,
@@ -19505,7 +22266,6 @@ That he hath seen a mighty stag,
 But sportsmen they do think it strange,
 
 He never comes within their range.
-
 ===Chinese===
 每个高地护林员都吹嘘
 
@@ -19523,7 +22283,6 @@ Says he saw it just the other day,
 And though gents can't it, dihcover,
 
 It is there the same, whatever.
-
 ===Chinese===
 但护林员唐纳德·麦凯（Donald McKay）说，
 
@@ -19541,7 +22300,6 @@ He was grazing near yon crag,
 In company with hia dear doe,
 
 They seemed to love each other so.
-
 ===Chinese===
 我最后一次看到那只奇妙的牡鹿，
 
@@ -19559,7 +22317,6 @@ And playful sporting on the lawn,
 I loved to see the creatures play,
 
 From them I scarce could turn away.
-
 ===Chinese===
 它们在草地上嬉戏玩耍，
 
@@ -19577,7 +22334,6 @@ So long I could not shoot the stag,
 And forest still he yet adorns,
 
 With magnificent head of horns.
-
 ===Chinese===
 我的心变得柔软，我犹豫了太久，
 
@@ -19595,7 +22351,6 @@ That some pot-hunter will him slay,
 Who would be heedless of the woe
 
 And sorrows of the fawn and doe.
-
 ===Chinese===
 但我担心终有一天，
 
@@ -19605,9 +22360,9 @@ And sorrows of the fawn and doe.
 
 的悲伤与哀愁。
 
-===Original===
 ## Eagle and Stag / 鹰与牡鹿
 
+===Original===
 In lonely distant Highland glen,
 
 Far away from abode of men,
@@ -19615,7 +22370,6 @@ Far away from abode of men,
 A herd of deer they quietly graze,
 
 No foe appears where e'er they gaze.
-
 ===Chinese===
 在偏远孤寂的高地幽谷中，
 
@@ -19633,7 +22387,6 @@ Was glaring on them from the skies,
 Dooming the one whose antlered horns,
 
 The monarch of the glen adorns.
-
 ===Chinese===
 但有一双闪烁的眼睛
 
@@ -19651,7 +22404,6 @@ Resolves that he will boldly dare
 To attack this fine, noble beast.
 
 And from its heart's blood have a feast.
-
 ===Chinese===
 鸟中之王在高空盘旋，
 
@@ -19669,7 +22421,6 @@ Floats calm, takes aim, then with his might,
 Like bullet strikes the mighty deer,
 
 Whose frame doth tremble all with fear.
-
 ===Chinese===
 他盘旋着向下俯冲，
 
@@ -19687,7 +22438,6 @@ For eagle's buried deep his claws
 In the neck of this noble buck,
 
 And with sharp beak its blood doth suck.
-
 ===Chinese===
 它并非无端恐惧，
 
@@ -19705,7 +22455,6 @@ Lashes the deer with each big wing;
 And with strong eflibrts too it trys
 
 For to pick out Voth of its eyes.
-
 ===Chinese===
 凶猛的鸟用有力的翅膀
 
@@ -19723,7 +22472,6 @@ And with its antlers strikes it blow;
 Makes it sprawl among the heather,
 
 And doth ruffle up each feather.
-
 ===Chinese===
 但此刻鹿已认出了敌人，
 
@@ -19741,7 +22489,6 @@ And descends with power and might
 Further back on the deer's haunches,
 
 Out of reach of antler branches.
-
 ===Chinese===
 但鸟迅速升入空中，
 
@@ -19759,7 +22506,6 @@ He down the hill with eagle rolled;
 But bird he closer to it clung,
 
 And from deer's side the blood it wrung.
-
 ===Chinese===
 但鹿既聪明又勇敢，
 
@@ -19777,7 +22523,6 @@ Yet not o'erwhelm'd with alarm;
 He threw himself heels over head,
 
 Until at last the eagle fled.
-
 ===Chinese===
 牡鹿虽然遭受了残酷的伤害，
 
@@ -19795,7 +22540,6 @@ Once more the contest to renew,
 But deer made his escape full good
 
 In the shade of a neighboring wood.
-
 ===Chinese===
 鹰再次高飞入空，
 
@@ -19813,7 +22557,6 @@ Finds it hath swiftly fled away;
 Eagle then like a hungry sinner
 
 Had to seek elsewhere for its dinner.
-
 ===Chinese===
 鹰俯冲下来寻找猎物，
 
@@ -19831,17 +22574,14 @@ Its golden plumes in a sad plight,
 To a high rock where its throbbing breast
 
 May there find rest in its own nest.
-
 ===Chinese===
 现在它振翅归巢，
 
 金色的羽毛凌乱不堪，
 
-飞向一块高耸的岩石，
+飞向一块高耸的岩石，悸动的胸脯
 
-在那里它悸动的胸脯
-
-可以在自己的巢中安息。
+得以在自己的巢中安息。
 
 ===Original===
 And soon around the antler'd deer,
@@ -19851,7 +22591,6 @@ The does do crowd his heart to cheer,
 Rejoicing he was so brave
 
 As to drive off the winged knave.
-
 ===Chinese===
 很快，围绕着这头有角的牡鹿，
 
@@ -19861,9 +22600,9 @@ As to drive off the winged knave.
 
 赶走了那个长翅膀的无赖。
 
-===Original===
 ## Fairy Tale / 童话
 
+===Original===
 Among the hills lives John McCrae,
 
 An honest man so all do say;
@@ -19871,9 +22610,8 @@ An honest man so all do say;
 John and his wife live together
 
 'Mong the hills and blooming heather.
-
 ===Chinese===
-在群山之间住着约翰·麦凯（John McCrae），
+在群山之间住着约翰·麦克雷（John McCrae），
 
 一个公认的老实人；
 
@@ -19889,7 +22627,6 @@ A cow and a few goats and sheep;
 They own a little Highland horse,
 
 Which ploughs and draws the peats from moss.
-
 ===Chinese===
 在他们的小农场里他们养着
 
@@ -19907,7 +22644,6 @@ And peats give heat all they require;
 Peat fire makes best Highland whisky,
 
 Which doth make a man so frisky.
-
 ===Chinese===
 因为他们从未见过煤火，
 
@@ -19925,7 +22661,6 @@ May better days on him draw nigh;
 Yet John he did not inherit
 
 Any discontented spirit.
-
 ===Chinese===
 约翰是斯凯岛上的一名佃农，
 
@@ -19943,7 +22678,6 @@ His little croft and poor turf cot;
 He always to the Lord gives praise,
 
 Though but a poor crop he doth raise.
-
 ===Chinese===
 但他安于卑微的命运，
 
@@ -19961,7 +22695,6 @@ And worships still his father's God;
 From modern thoughts he is quite free,
 
 And newspapers doth seldom see.
-
 ===Chinese===
 他从未远行，
 
@@ -19979,7 +22712,6 @@ To him long since in days of old,
 And his wife, kind-hearted Mary,
 
 Believes in both witch and fairy.
-
 ===Chinese===
 他相信很久以前他奶奶
 
@@ -19997,7 +22729,6 @@ For fairies in bright fire delight;
 And they love to see all things neat,
 
 Those pretty little creatures sweet.
-
 ===Chinese===
 她每晚把壁炉打扫得干干净净，
 
@@ -20015,11 +22746,10 @@ They every night do wend their way
 For to view the peat fire burn,
 
 And to help his wife to churn.
-
 ===Chinese===
 所以她们每晚都前往
 
-约翰·麦凯的小屋，
+约翰·麦克雷的小屋，
 
 去看泥炭火燃烧，
 
@@ -20033,11 +22763,10 @@ They can't make butter like McCrae,
 For the fairies have the power
 
 Of making all the milk turn sour.
-
 ===Chinese===
 邻居们极为嫉妒，
 
-他们做不出像麦凯家那样好的黄油，
+他们做不出像麦克雷家那样好的黄油，
 
 因为仙子有力量
 
@@ -20051,9 +22780,8 @@ He in the glen saw fairies play;
 The prettiest sight he ever seen,
 
 While they did dance upon the green.
-
 ===Chinese===
-一个月光皎洁的夜晚，老约翰·麦凯，
+一个月光皎洁的夜晚，老约翰·麦克雷，
 
 他在山谷中看到仙子们嬉戏；
 
@@ -20069,7 +22797,6 @@ They were as small as humming bird;
 When he these charmers did behold,
 
 They were clad in green and gold.
-
 ===Chinese===
 约翰庄严地保证
 
@@ -20087,7 +22814,6 @@ She was just crowned the fairy queen,
 She told John she loved his wife
 
 Because her home it knew no strife.
-
 ===Chinese===
 草地上最迷人的那一位，
 
@@ -20105,7 +22831,6 @@ She said Mary's bannocks were too hard,
 And that the faries loved to eat
 
 Little nibs of softer meat.
-
 ===Chinese===
 但她要求约翰给她一个奖赏，
 
@@ -20123,7 +22848,6 @@ Of the strange request of fairy,
 So now each day she doth bake
 
 A little tiny griddle cake,
-
 ===Chinese===
 于是约翰把仙子的
 
@@ -20141,7 +22865,6 @@ And the little cake too is gone;
 But wicked people full of vice
 
 Say that the cake is eat by mice.
-
 ===Chinese===
 到了早晨仙子们已经飞走，
 
@@ -20159,7 +22882,6 @@ That people should themselves deceive;
 It hath been so since Adam's fall,
 
 Some believe much, some not at all.
-
 ===Chinese===
 但这件事让约翰的心悲伤，
 
@@ -20177,9 +22899,8 @@ May we meet him some other day,
 For to our heart it is relief
 
 To find a man with old belief.
-
 ===Chinese===
-现在向约翰·麦凯道别吧，
+现在向约翰·麦克雷道别吧，
 
 愿我们改日再与他相见，
 
@@ -20195,7 +22916,6 @@ So full of selfishness the mind;
 And others happy to catch gleam
 
 Of the green field or hill or stream.
-
 ===Chinese===
 有些人对美视而不见，
 
@@ -20205,9 +22925,9 @@ Of the green field or hill or stream.
 
 绿地、山丘或溪流的光芒而欣喜。
 
-===Original===
 ## Address to the Scottish Clans at Woodstock / 在伍德斯托克对苏格兰氏族的致辞
 
+===Original===
 June 19th, 1890.
 
 Scotia's Sons! We love to meet thee,
@@ -20217,7 +22937,6 @@ And with hearty feelings greet thee;
 You have come in a right good flock
 
 To this progressive town, Woodstock.
-
 ===Chinese===
 1890年6月19日。
 
@@ -20237,7 +22956,6 @@ Here they meet from o'er the border;
 From greatest of Republics, south,
 
 That vast land of wondrous growth.
-
 ===Chinese===
 苏格兰氏族，高贵的秩序，
 
@@ -20255,7 +22973,6 @@ For they are our own blood relation,
 And this gathering all so grand
 
 Is welcomed by Clan Sutherland.
-
 ===Chinese===
 我们不会称他们为异邦人，
 
@@ -20273,7 +22990,6 @@ Tn our old age increased our joys,
 Making us an honorary member,
 
 Their kindness we will e'er remember.
-
 ===Chinese===
 伊利诺伊的高地人，
 
@@ -20291,7 +23007,6 @@ From land of whin and broom and heather;
 Wallace, and Bruce, and Burns, and Scott,
 
 Are names should never be forgot.
-
 ===Chinese===
 愿你们常常相聚，
 
@@ -20309,7 +23024,6 @@ Victorious in each tug of war;
 All loved the little boys and girls
 
 In Highland dress and waving curls.
-
 ===Chinese===
 佐拉（Zorra）的美名远扬，
 
@@ -20327,7 +23041,6 @@ For the chief of your Royal Clan,
 And you will find that Sutherland,
 
 Is one who ably will command.35
-
 ===Chinese===
 你们选择了一位加拿大人
 
@@ -20337,11 +23050,10 @@ Is one who ably will command.35
 
 是一位能干的指挥官。35
 
-===Original===
 ## Lines on Colonel Wonham / 咏沃纳姆上校
 
+===Original===
 Formerly of Ingersoll. He spent the last years of his life in Winnipeg. These lines were published at the time of the Fenian Raid:
-
 ===Chinese===
 原英格索尔人。他在温尼伯度过了人生的最后岁月。这些诗句发表于芬尼亚突袭时期：
 
@@ -20353,7 +23065,6 @@ To march to the borders,
 His boys they were ready,
 
 And fell in quite steady.
-
 ===Chinese===
 当沃纳姆（Wonham）接到命令
 
@@ -20371,7 +23082,6 @@ To prepare for war's shock,
 And soon camped at Windsor,
 
 Facing American shore.
-
 ===Chinese===
 他们首先进军伍德斯托克
 
@@ -20381,17 +23091,16 @@ Facing American shore.
 
 面向美国海岸。
 
-===Original===
 ## Murder of a Young Englishman / 谋杀年轻英国人
 
+===Original===
 By one of his own countrymen, a few miles east of Woodstock, February, 1890.
 
 Death of Benwell and execution of Birchall.36 Mr. Perry was Sheriff at that time; now Mr. Brady holds this position, and a son of the late sheriff is Deputy.
-
 ===Chinese===
 1890年2月，在伍德斯托克以东几英里处，被其同胞所杀害。
 
-本韦尔之死和伯查尔之死。36 佩里先生当时是警长；现在由布雷迪先生担任此职，已故警长的儿子是副手。
+本韦尔之死与伯查尔被处决。36 佩里先生当时是警长；现在由布雷迪先生担任此职，已故警长的儿子是副手。
 
 ===Original===
 Now a sad tale we hiive to tell:
@@ -20401,7 +23110,6 @@ A few miles east, in Blenheim swamp,
 So cruel slain was young Benwell,
 
 Whose body lay 'mong snow and damp.
-
 ===Chinese===
 现在我们要讲述一个悲伤的故事：
 
@@ -20419,7 +23127,6 @@ Hoping to own Canadian farm,
 But his countryman devoid of truth,
 
 He did plot his deadly harm.
-
 ===Chinese===
 他是一个有教养的英国青年，
 
@@ -20437,7 +23144,6 @@ That he by bullet thus should die;
 Fired by protended friend, Birchall,
 
 Who swung for it on gallows high.
-
 ===Chinese===
 悲惨的命运令世人震惊，
 
@@ -20447,9 +23153,9 @@ Who swung for it on gallows high.
 
 他为此被绞死在高高的绞刑架上。
 
-===Original===
 ## Fair Day at Embro / 恩布罗集市日
 
+===Original===
 On the Middle Branch of the Thames.
 
 Of Scottish names a great array
@@ -20461,7 +23167,6 @@ McDonald, McKenzie and McKay,
 And Murray, Ross and Sutherland,
 
 And Munroes round you stand.
-
 ===Chinese===
 在泰晤士河的中支流上。
 
@@ -20485,7 +23190,6 @@ For they can pull both hard and long;
 And their fame is heard afar.
 
 Victorious in each tug of war.
-
 ===Chinese===
 你们的姑娘们值得我们歌唱，
 
@@ -20507,7 +23211,6 @@ And no tears to eyes of Flora;
 They are not deadly tugs of war,
 
 And they leave no wounds nor scar.
-
 ===Chinese===
 但这些较量不会给
 
@@ -20519,11 +23222,10 @@ And they leave no wounds nor scar.
 
 不会留下伤口或伤疤。
 
-===Original===
 ## Decoration Day / 阵亡将士纪念日
 
+===Original===
 The following lines were delivered by me at ihe first Decoration of Graves in Ingersoll. I took part in a ceremony of the same kind in Woodstock in 1890, and such was the superabundance of flowers there that I reserved a boquet for the grave of young McKenzie, who fell nobly fighting for his country at the Battle of Ridgeway. The County of Oxford has erected a fine monument, with a substantial iron railing around the hero's grave, on the banks of the Thames.
-
 ===Chinese===
 以下诗行由我在英格索尔首次扫墓仪式上朗诵。1890年我参加了伍德斯托克同样性质的仪式，那里的鲜花如此充裕，我特意留了一束献给年轻的麦肯齐之墓——他在里奇韦战役中为国英勇捐躯。牛津郡在泰晤士河畔为这位英雄的墓竖立了一座精美的纪念碑，并围上了坚固的铁栏杆。
 
@@ -20539,7 +23241,6 @@ To shed the bloom and perfume sweet;
 For they will have a noble aim
 
 In meeting on the banks of Thame.
-
 ===Chinese===
 这是年度装饰日的
 
@@ -20565,7 +23266,6 @@ We decorate where brothers rest,
 Though some are unknown to fame
 
 They peaceful rest on banks of Thame.
-
 ===Chinese===
 在美国，他们为每一位
 
@@ -20591,7 +23291,6 @@ For flowers each year will o'er it wave;
 In sweet remembrance each name
 
 Will live beside the silver Thame.
-
 ===Chinese===
 他们的墓地不再是阴郁之所，
 
@@ -20617,7 +23316,6 @@ And their names shall never perish,
 While doth flow the pleasant stream
 
 O'er pebbly bed, the crystal Thame.
-
 ===Chinese===
 鲜花将在这里散发浓郁的芬芳，
 
@@ -20631,13 +23329,12 @@ O'er pebbly bed, the crystal Thame.
 
 在卵石河床上流淌。
 
-===Original===
 ## Strange Water Wheels at Beachville / 比奇维尔的奇异水车
 
+===Original===
 Invented by John Cross, a laborer, while working there.
 
 It is the cause of a good deal of curiosity on the part of travellers passing along, and observing wheels revolving in the river, evidently driving some machinery which they cannot discover conveniently, as they are driving pumps low down in the quarry beds. Good building stone as well as stone for the perpetual kilns are obtained convenient to two lines of railway depots and sidings.
-
 ===Chinese===
 由工人约翰·克罗斯（John Cross）在那里工作时发明。
 
@@ -20651,7 +23348,6 @@ Wheels revolve to keep quarries dry;
 Elsewhere such pumps are drove by steam,
 
 But here by current of the stream.
-
 ===Chinese===
 在这里的河中你可以看到
 
@@ -20669,7 +23365,6 @@ And leaves dry the beds of quarries;
 Continuous at perpetual kiln,
 
 You withdraw lime and with stone fill.
-
 ===Chinese===
 它轻松地将水排走，
 
@@ -20679,9 +23374,9 @@ You withdraw lime and with stone fill.
 
 你取出石灰并装满石料。
 
-===Original===
 ## Fight in a Cave / 洞穴搏斗
 
+===Original===
 This is a tale of a hunter brave,
 
 He sought for refuge in a cave
@@ -20689,7 +23384,6 @@ He sought for refuge in a cave
 To escape a furious storm,
 
 And he built fire to keep him warm.
-
 ===Chinese===
 这是一个勇敢猎人的故事，
 
@@ -20707,7 +23401,6 @@ Which wild beasts' fury did provoke;
 By its growl he knew 'twas bear,
 
 But bruin's fury he would dare.
-
 ===Chinese===
 干树叶和树枝生出火和烟，
 
@@ -20725,7 +23418,6 @@ And he gave it a shot from gun,
 But this the bear it did enrage,
 
 Resolved in war for to engage.
-
 ===Chinese===
 因为他决心不逃跑，
 
@@ -20743,7 +23435,6 @@ To have revenge for suflering wrong;
 Hunter with the butt of rifle
 
 Struck and stunned him a trifle.
-
 ===Chinese===
 它蹒跚地走过来，
 
@@ -20761,7 +23452,6 @@ And he was left with broken stock;
 Now the bear it doth hunter seize,
 
 And gives him many a hug and squeeze.
-
 ===Chinese===
 他再次瞄准，子弹弹到岩石上，
 
@@ -20779,7 +23469,6 @@ The hunter cannot use his knife;
 But the nimble hunter bold
 
 Soon made the bear relax his hold.
-
 ===Chinese===
 生死搏斗如此激烈，
 
@@ -20797,7 +23486,6 @@ With his nose in burning coals;
 His nostrils full of fire and smoke,
 
 Poor Brvin it doth almost choke.
-
 ===Chinese===
 他猛一用力将熊翻倒，
 
@@ -20815,7 +23503,6 @@ Stabs bear in heart and ends the strife;
 So hunter he did victory win,
 
 And spoils of battle in grand skin.
-
 ===Chinese===
 猎人现在拔出了刀，
 
@@ -20825,9 +23512,9 @@ And spoils of battle in grand skin.
 
 战利品是一张漂亮的大熊皮。
 
-===Original===
 ## The Present Time / 当代
 
+===Original===
 1890.
 
 This is no age for mystery,
@@ -20837,7 +23524,6 @@ But full of eventful history;
 Not a time for stupid dreaming,
 
 When the lightning it is gleaming.
-
 ===Chinese===
 1890年。
 
@@ -20857,7 +23543,6 @@ And throws in shade once favored gas;
 Now it is not an idle dream,
 
 Predicting greater power than steam.
-
 ===Chinese===
 更明亮的光芒如今已经超越，
 
@@ -20875,7 +23560,6 @@ For us to philosophise,
 As we might get in water deep,
 
 Or find a hill for us too steep.
-
 ===Chinese===
 但也许对我们来说
 
@@ -20893,7 +23577,6 @@ To write a simple kind of rhyme
 That every one can understand;
 
 They love a style is lofty, grand.
-
 ===Chinese===
 有些人认为写一首
 
@@ -20911,7 +23594,6 @@ Without beginning or an end,
 And if it only is obscure,
 
 To them it is a proof full sure.
-
 ===Chinese===
 没有人能够理解的那种；
 
@@ -20929,7 +23611,6 @@ And to philosophy inclined;
 They adore the metaphysical,
 
 And humble thoughts do them appal.
-
 ===Chinese===
 这些作者有着强大的头脑，
 
@@ -20947,7 +23628,6 @@ We love for to be understood;
 And though we have no skill nor art,
 
 We hope to reach some honest heart.
-
 ===Chinese===
 但尽管我们的风格可能显得粗糙，
 
@@ -20965,7 +23645,6 @@ In place of wood wo will have stone;
 And water works from lofty tower
 
 Blessings on the town will shower.
-
 ===Chinese===
 我们老旧的木板人行道很快将消失，
 
@@ -20975,9 +23654,9 @@ Blessings on the town will shower.
 
 将给城镇洒下祝福。
 
-===Original===
 ## The Rescue / 营救
 
+===Original===
 In a deep cleft among the hills
 
 There flows one of those mountain rills;
@@ -20985,7 +23664,6 @@ There flows one of those mountain rills;
 In fine weather a scene of charms,
 
 But in a storm 'tis all alarms.
-
 ===Chinese===
 在群山深处的一道裂谷中，
 
@@ -21003,7 +23681,6 @@ And strive to cross its rustic bridge;
 The roadway it becomes deep rut,
 
 And spot is named the babies' cut.
-
 ===Chinese===
 那些试图跋涉前行、
 
@@ -21011,7 +23688,7 @@ And spot is named the babies' cut.
 
 道路变得深陷泥泞，
 
-那个地方被称为"婴儿峡"。
+那个地方被称为“婴儿峡”。
 
 ===Original===
 Minister's only child had died,
@@ -21021,7 +23698,6 @@ And the poor father mourned and sighed,
 And found no rest when child was buried,
 
 Grave robbers then mourners worried.
-
 ===Chinese===
 牧师的独子去世了，
 
@@ -21039,7 +23715,6 @@ The preacher woke in a great fright,
 For there raged a furious storm,
 
 And he thought he saw the form
-
 ===Chinese===
 在第一个夜晚的午夜时分，
 
@@ -21057,7 +23732,6 @@ Shall he the rain aod lightning brave
 Or humble submit and kiss the rod,
 
 Obedient to the will of God?
-
 ===Chinese===
 是他亲爱的孩子在坟墓中活着。
 
@@ -21075,7 +23749,6 @@ With resignation to God's will,
 Forget the precepts he has taught,
 
 And at once set them all at naught?
-
 ===Chinese===
 他这个努力劝导他人
 
@@ -21093,7 +23766,6 @@ And to his wonder there he found
 Men with a light who quick as dart,
 
 Did throw a bundle in their cart.
-
 ===Chinese===
 但他冲向墓地，
 
@@ -21111,7 +23783,6 @@ But clergyman impelled by love
 For his dear child, did quickly follow,
 
 And o'ertook them in the hollow,
-
 ===Chinese===
 他们疯狂地驾车飞奔，
 
@@ -21129,7 +23800,6 @@ And the stream with fury poured;
 Here the preacher shouted wild,
 
 "Give me back my darling child."
-
 ===Chinese===
 在那里闪电划过，雷声轰鸣，
 
@@ -21137,7 +23807,7 @@ Here the preacher shouted wild,
 
 牧师疯狂地喊叫：
 
-"把我亲爱的孩子还给我。"
+“把我亲爱的孩子还给我。”
 
 ===Original===
 The horse affrighted plunged in river,
@@ -21147,7 +23817,6 @@ And the men were lost forever;
 The minister he heard the crash
 
 As 'gainst the broken bridge they dash.
-
 ===Chinese===
 受惊的马冲入河中，
 
@@ -21165,7 +23834,6 @@ Yet he heard a sad human wail,
 Sound coming from the bridge's rack,
 
 He climbed o'er timber and found sack.
-
 ===Chinese===
 尽管暴风雨肆虐，
 
@@ -21183,7 +23851,6 @@ Sack proved to hold his darling child;
 The parents' joy who can tell,
 
 To find their child alive and well.
-
 ===Chinese===
 他的心终于安定了，
 
@@ -21201,7 +23868,6 @@ Next danger was that it might drown;
 But Providence on parents smiled,
 
 And they were blessed with their child.
-
 ===Chinese===
 孩子被埋时只是昏厥了，
 
@@ -21211,9 +23877,9 @@ And they were blessed with their child.
 
 他们得到了上天赐予的孩子。
 
-===Original===
 ## Lady Ann / 安妮夫人
 
+===Original===
 A Highland clan were in despair
 
 Because their chief he had no heir,
@@ -21221,7 +23887,6 @@ Because their chief he had no heir,
 And even the women of the clan,
 
 Enchantments tried 'gainst Lady Ann.
-
 ===Chinese===
 一个高地氏族陷入了绝望，
 
@@ -21239,7 +23904,6 @@ And they at last did quell their fears;
 If the clan would pilgrimage pay
 
 To Saint Botham's Shrine on Christmas Day.
-
 ===Chinese===
 他们请教了先知和预言者，
 
@@ -21257,7 +23921,6 @@ Then would a miracle divine
 Make Chief and Lady happy pair,
 
 And they would be bless'd with an heir.
-
 ===Chinese===
 如果他们只是造访这座圣殿，
 
@@ -21275,7 +23938,6 @@ For river was a mighty flood,
 And through the storm they must trudge,
 
 Then cross o'er a dangerous bridge.
-
 ===Chinese===
 那一天到来时，它让他们血液凝固，
 
@@ -21293,7 +23955,6 @@ They reached the shrine, devotions paid;
 And homeward now they wend their way
 
 To cross again the flooded Spey.
-
 ===Chinese===
 尽管洪水造成了巨大破坏，
 
@@ -21311,7 +23972,6 @@ Which halfway reached from bank to bank;
 But while crossing this flooded stream
 
 Lady Ann gave a sudden scream.
-
 ===Chinese===
 桥是由粗糙的长木板搭建的，
 
@@ -21329,7 +23989,6 @@ And she was borne away forever;
 So at least old ruffian thought,
 
 Though wicked schemes oft come to naught.
-
 ===Chinese===
 因为卡洛克（Carlock）将她推入河中，
 
@@ -21347,7 +24006,6 @@ He believed in witch and warlock,
 And that oft times departed spirit
 
 Would its home again inherit.
-
 ===Chinese===
 老卡洛克迷信巫术；
 
@@ -21365,7 +24023,6 @@ It was Lady Ann dress'd in white;
 To ruffian a deadly shock,
 
 He flung himself from castle rock.
-
 ===Chinese===
 一天晚上他看到一个恐怖的景象，
 
@@ -21383,7 +24040,6 @@ Then to his heart press'd Lady dear,
 Whom he had nivnn up for lost,
 
 And thought at first she was a ghost.
-
 ===Chinese===
 首领起初被恐惧征服，
 
@@ -21401,7 +24057,6 @@ With the great flood had lost his dam;
 Himself, and son, and wife and daughter,
 
 All were working near the water.
-
 ===Chinese===
 但克拉克·克拉姆（Clack Clam）的善良磨坊主，
 
@@ -21419,7 +24074,6 @@ Ran to the house to get his gun;
 He saw what he methought was swan,
 
 Which prov'd to be the Lady Ann.
-
 ===Chinese===
 突然间，磨坊主的儿子
 
@@ -21437,7 +24091,6 @@ And carried her to a warm bed;
 There full soon she did recover,
 
 And was happier than ever.
-
 ===Chinese===
 起初他们以为她已经死了，
 
@@ -21455,7 +24108,6 @@ She gave birth to sons and daughters,
 And ne'er had cause for to repine
 
 Her pilgrimage into the shrine.
-
 ===Chinese===
 在她漂浮在水上之后，
 
@@ -21465,9 +24117,9 @@ Her pilgrimage into the shrine.
 
 她的朝圣之旅。
 
-===Original===
 ## Tom Norton / 汤姆·诺顿
 
+===Original===
 A Tale of Shipwreck
 
 That staunch good ship, *The Albatross*,
@@ -21477,11 +24129,10 @@ Dismantled in a storm did toss,
 For the wind it blew terrific,
 
 In the Southern Pacific.
-
 ===Chinese===
 一个海难的故事
 
-那艘坚固的好船"信天翁号"，
+那艘坚固的好船“信天翁号”，
 
 在风暴中被拆散颠簸，
 
@@ -21497,7 +24148,6 @@ Those that were saved of them were few;
 In various ways they strove to float
 
 On chicken coop and spar and boat.
-
 ===Chinese===
 船沉没了，船员中
 
@@ -21515,7 +24165,6 @@ Met with a romantic fate;
 Most of his poor comrades sank,
 
 But safe he floated on his plank.
-
 ===Chinese===
 汤姆·诺顿（Tom Norton），二副，
 
@@ -21533,7 +24182,6 @@ Tossed about by day and night,
 For he had little food or drink.
 
 Yet brave Tom's courage did not sink.
-
 ===Chinese===
 尽管他处境悲惨，
 
@@ -21551,7 +24199,6 @@ An island cover'd with palm trees,
 And as the sea was now quite calm,
 
 He floated slow to isle of palm.
-
 ===Chinese===
 第七天他欣喜地看到
 
@@ -21569,7 +24216,6 @@ On this dear little lonely isle;
 The natives soon do him espy,
 
 And cast on him a longing eye.
-
 ===Chinese===
 大自然在这座可爱的小孤岛上
 
@@ -21587,7 +24233,6 @@ The first white man they ever saw;
 His skin to them seem'd sweet and clean,
 
 But they found he was far too lean.
-
 ===Chinese===
 他们想尝尝他的生肉，
 
@@ -21605,7 +24250,6 @@ They resolved to make him fatter,
 And they put him in a bamboo cage,
 
 And the king's daughter did engage
-
 ===Chinese===
 经过一番商议，
 
@@ -21623,7 +24267,6 @@ To feed captive in the cage of bamboo;
 She fed her captive all so well,
 
 That soon in love with him she fell.
-
 ===Chinese===
 美丽的少女万博（Wambo）
 
@@ -21641,7 +24284,6 @@ Too good by far for to be eaten,
 So she resolved him to save,
 
 And her father's wrath to brave.
-
 ===Chinese===
 因为他每天都似乎变得更可爱，
 
@@ -21659,7 +24301,6 @@ And slaughter poor Tom like a beast;
 For to the nation King did boast,
 
 Tom would make a glorious roast.
-
 ===Chinese===
 邦巴国王（King Bomba）想要举办盛大宴会，
 
@@ -21677,7 +24318,6 @@ They would get a chance to crunch their jaw,
 On some pieces of long Tom pork
 
 They could set their teeth to work.
-
 ===Chinese===
 但那些想尝生肉片的人，
 
@@ -21695,7 +24335,6 @@ To grace the feast on King's birthday;
 But the daughter of King Bomba
 
 Resolved they should not use Tom so.
-
 ===Chinese===
 他们所有人都决定杀死可怜的汤姆，
 
@@ -21713,7 +24352,6 @@ And her footsteps were so light;
 She knew the guards she could slip by
 
 Before they her could e'er espy.
-
 ===Chinese===
 于是她选了一个漆黑的夜晚，
 
@@ -21731,7 +24369,6 @@ By hiding him in a small cave
 That she discovered o'er the lake,
 
 Well hid among the rocks and brake.
-
 ===Chinese===
 她下定决心要救他，
 
@@ -21749,7 +24386,6 @@ Sleeping guards, they were so drowsy;
 She whispered in the ear of Tom
 
 That she would find him better home.
-
 ===Chinese===
 她的脚步如此轻盈，没有惊醒
 
@@ -21767,7 +24403,6 @@ When they would find an empty cage;
 But innocence she could slam so,
 
 They would not suspect Miss Wambo.
-
 ===Chinese===
 她知道食人族会暴怒，
 
@@ -21785,7 +24420,6 @@ The mouth of this hidden cave;
 In her canoe Bomba's daughter
 
 Quickly rowed him o'er the water.
-
 ===Chinese===
 这个湖的水拍打着
 
@@ -21803,7 +24437,6 @@ Save her none else had ever seen
 This cosy, safe and snug retreat,
 
 Where her dear lover she could meet.
-
 ===Chinese===
 这个小山洞被灌丛遮蔽，
 
@@ -21821,7 +24454,6 @@ He was so far away from home;
 To him a helping hand she'd lend,
 
 And she would be his warmest friend.
-
 ===Chinese===
 因为她如此深爱着可怜的汤姆，
 
@@ -21839,7 +24471,6 @@ And coconuts and banyan fruits;
 She was so skilful with the oar,
 
 Each night she would replace the store.
-
 ===Chinese===
 她答应给汤姆带来树根，
 
@@ -21857,7 +24488,6 @@ When savages lost their fat prize
 For King's birthday it now was near,
 
 And Tom's flesh they prized so dear.
-
 ===Chinese===
 但当野蛮人丢失了他们
 
@@ -21875,7 +24505,6 @@ And it was a romantic sight
 To see these naked barbarous men
 
 Search each hill and nook and glen.
-
 ===Chinese===
 他们日夜搜索他，
 
@@ -21893,7 +24522,6 @@ They search'd, led on by King Bomba;
 But Tom his trials he stood so brave,
 
 He felt secure in hidden cave.
-
 ===Chinese===
 在漆黑的夜晚，他们举着燃烧的火把
 
@@ -21911,7 +24539,6 @@ She brought him turtle and clam so
 Large and fat and delicious,
 
 And he fend they were nutritious.
-
 ===Chinese===
 但每个夜晚他都渴望万博，
 
@@ -21929,7 +24556,6 @@ Of little Red Riding Hood,
 And how the wolf poor child deceives,
 
 This cruel tale her sadly grieves.
-
 ===Chinese===
 他给他心爱的人讲了那个故事，
 
@@ -21947,7 +24573,6 @@ It added greatly to Tom's glory;
 The wolf so treacherous she did hate,
 
 And pitied poor Riding Hood's fate.
-
 ===Chinese===
 这是她第一次听故事，
 
@@ -21965,7 +24590,6 @@ It saved Tom's life this little story;
 Tom would been found soon or late,
 
 And would have met a horrid fate.
-
 ===Chinese===
 这个如此残酷血腥的悲伤故事，
 
@@ -21983,7 +24607,6 @@ So Tom could tell tale to the King;
 The King and daughter both they cried,
 
 Because little Riding Hood died.
-
 ===Chinese===
 她将父亲带到洞穴，
 
@@ -22001,7 +24624,6 @@ And soon other tales he taught her;
 With wonder they oft times would fill her;
 
 "Jack in Bean Stalk" and "Giant Killer."
-
 ===Chinese===
 邦巴把女儿嫁给了汤姆，
 
@@ -22019,7 +24641,6 @@ To the top of a tall bean stalk;
 It was high as lofty steeple,
 
 There Jack looked down upon the people.
-
 ===Chinese===
 第一个故事中他能迅速攀爬到
 
@@ -22037,7 +24658,6 @@ To the world so long defiant;
 Carrying off oxen on his back,
 
 'Till he was slain by little Jack.
-
 ===Chinese===
 还有关于巨人的更奇妙的故事，
 
@@ -22055,7 +24675,6 @@ He told her tale of "Hop, O' My Thumb";
 Natives wou'd come from far and near,
 
 These wondrous stories for to hear.
-
 ===Chinese===
 每当她满心忧郁时，
 
@@ -22073,7 +24692,6 @@ And the bread from the fruit tree;
 On fat turtles he could feast,
 
 When he told of "Beauty and the Beast."
-
 ===Chinese===
 他们自由地给他带来椰子，
 
@@ -22091,7 +24709,6 @@ To change tales of prose into rhyme,
 As we do here in hopes that tingle
 
 To the ear will be sweet jingle.
-
 ===Chinese===
 汤姆认为将散文故事
 
@@ -22109,7 +24726,6 @@ Listen to anything but "Crusoe,"
 How weary time he did beguile,
 
 Living so long on lonely isle.
-
 ===Chinese===
 但最终他们拒绝听
 
@@ -22127,7 +24743,6 @@ Heard about his black man Friday,
 Until they got stories off by heart,
 
 Then with their goods they would not part.
-
 ===Chinese===
 最后他们最为自豪地
 
@@ -22135,7 +24750,7 @@ Then with their goods they would not part.
 
 直到他们把故事都背熟了，
 
-然后他们就不愿与汤姆分开了。
+便不再肯拿出财物来换听故事了。
 
 ===Original===
 For they were teaching one another.
@@ -22145,7 +24760,6 @@ The King to stop all this bother;
 Gave son-in-law a copyright,
 
 He only should the folks delight.
-
 ===Chinese===
 因为他们彼此相互传授。
 
@@ -22163,7 +24777,6 @@ An English ship anchored on isle,
 For they required interpreter
 
 To bring to them supply of water.
-
 ===Chinese===
 但命运如今向汤姆微笑，
 
@@ -22181,7 +24794,6 @@ There was a stench from water pail,
 But Tom he quickly did procure
 
 Water from the spring so pure.
-
 ===Chinese===
 船上的水陈旧变质，
 
@@ -22199,7 +24811,6 @@ And take him off from savage isle,
 But Tom eujoyed this kind of life,
 
 And loved his children and his wife.
-
 ===Chinese===
 船长试图引诱汤姆离开，
 
@@ -22217,7 +24828,6 @@ And in "Arabian Nights" soon glories.
 Then each savage he delights,
 
 Listening to tales about those Nights.
-
 ===Chinese===
 汤姆从船上得到了一本故事书，
 
@@ -22235,7 +24845,6 @@ He reads to them those charming tales;
 While with awe on him they look,
 
 As he reads stories from the book.
-
 ===Chinese===
 汤姆的影响力不再减弱，
 
@@ -22253,7 +24862,6 @@ He fame and fortune will soon won,
 For he can tell them many a whopper
 
 Of "Cinderella and Glass Slipper."
-
 ===Chinese===
 邦巴·通巴（Bomba Tomba），他的长子，
 
@@ -22271,7 +24879,6 @@ So natives generous will him feed;
 Thus he will retain their hearts,
 
 When his father this life departs.
-
 ===Chinese===
 他现在正在学习阅读，
 
@@ -22289,7 +24896,6 @@ That pen is mightier than the sword;
 In warriors no more they glory,
 
 But in the man who tells the story.
-
 ===Chinese===
 这个故事提供了一个证明，
 
@@ -22307,7 +24913,6 @@ Flourishing the warlike club;
 Spears no more are used for stabbing,
 
 Nor their javelins for jabbing.
-
 ===Chinese===
 他们不再互相殴打，
 
@@ -22325,7 +24930,6 @@ On the Hesh of some fat beast,
 They reserve their bows and arrows,
 
 To shoot the pigeons and sparrows.
-
 ===Chinese===
 除非他们想要享用
 
@@ -22343,7 +24947,6 @@ And reverence the man with book;
 Peaceful arts they all now prize,
 
 For Christian truths hath made them wise.
-
 ===Chinese===
 他们已经放弃了所有好战的技艺，
 
@@ -22361,7 +24964,6 @@ And they all hope for Heaven above;
 Bomba Tomba is now crowned King,
 
 Of him will future poets sing.
-
 ===Chinese===
 因为汤姆用基督的爱感动了他们，
 
@@ -22371,9 +24973,9 @@ Of him will future poets sing.
 
 未来的诗人们将为他歌唱。
 
-===Original===
 ## Fox Hunt Yarn / 猎狐趣谈
 
+===Original===
 This my adventure is no hoax;
 
 I mounted horse to hunt a fox,
@@ -22381,7 +24983,6 @@ I mounted horse to hunt a fox,
 The cunning beast got into cover,
 
 Hunting him we rode all over.
-
 ===Chinese===
 我的这次冒险绝非虚构；
 
@@ -22399,7 +25000,6 @@ Down to the bottom of the well,
 And thus the noble beast was slain.
 
 My comrades scattered o'er the plain,
-
 ===Chinese===
 但我那匹好马失足跌落
 
@@ -22417,7 +25017,6 @@ I was in deep hole underground;
 While o'er broad fields they proudly course,
 
 I was laying on my dead horse.
-
 ===Chinese===
 不知道我在深邃的地底
 
@@ -22435,7 +25034,6 @@ But no one came near to that well;
 The carcass soon it did ferment,
 
 And from it there went a strong scent,
-
 ===Chinese===
 我不时从那里呼喊，
 
@@ -22453,7 +25051,6 @@ And down they came to fill their gizzards;
 Around four of them I did cling,
 
 And made them fly aloft on wing.
-
 ===Chinese===
 吸引了一群秃鹫，
 
@@ -22471,7 +25068,6 @@ Though T was still quite undaunted;
 I first let one buzzard slip,
 
 Then another on downward trip,
-
 ===Chinese===
 但它们飞得比我想要的还高，
 
@@ -22489,7 +25085,6 @@ Without a scratch on solid ground,
 But now no man can ever coax
 
 Me to go hunting of a fox.
-
 ===Chinese===
 直到我安然无恙地到达坚实的大地上，
 
@@ -22499,9 +25094,9 @@ Me to go hunting of a fox.
 
 去猎狐了。
 
-===Original===
 ## The King and Peasant / 国王与农夫
 
+===Original===
 A pleasant tale we now will sing
 
 Of an old peasant and the King;
@@ -22509,7 +25104,6 @@ Of an old peasant and the King;
 The kind Italian King, Humbert,
 
 With the gun is a great expert.
-
 ===Chinese===
 我们现在要唱一个愉快的故事，
 
@@ -22527,7 +25121,6 @@ Bring down the partridges on wing;
 The peasant he doth sportsman praise,
 
 Each shot it filled him with amaze.
-
 ===Chinese===
 农夫惊奇地看到国王
 
@@ -22545,7 +25138,6 @@ In plain garb without his suite;
 He casts aside his Kingly fetters,
 
 All his escort are two setters.
-
 ===Chinese===
 国王酷爱射击，
 
@@ -22563,7 +25155,6 @@ About the partridge and the pheasant;
 He tells the King his chicken flocks
 
 Are oft invaded by the fox.
-
 ===Chinese===
 他愉快地与农夫闲聊
 
@@ -22581,7 +25172,6 @@ For to give the King two francs,
 If he the enemy will slay,
 
 He cheerfully the sum will pay.
-
 ===Chinese===
 他提出了一个建议，
 
@@ -22599,7 +25189,6 @@ For then the fowls from coop are torn;
 The King he came and shot reynard,
 
 And peasant then gave him reward.
-
 ===Chinese===
 但他必须在清晨来，
 
@@ -22617,7 +25206,6 @@ His majesty enjoyed repast,
 And kindly chatted to the dame,
 
 Forgetting all his rank and fame.
-
 ===Chinese===
 他请国王吃早餐，
 
@@ -22635,7 +25223,6 @@ With gilt it was all covered o'er;
 And liveried servant brought present,
 
 Both for the wife and the peasant.
-
 ===Chinese===
 第二天一辆马车驶到门口，
 
@@ -22653,7 +25240,6 @@ Around their kind-hearted King,
 Who won their hearts while in disguise:
 
 The fox he slew they greatly prize.
-
 ===Chinese===
 现在他们的思绪深情地萦绕
 
@@ -22671,7 +25257,6 @@ But glory in the fox fine tail;
 They love to view him in glass case,
 
 So they may cunning features trace.
-
 ===Chinese===
 他们不再为丢失的家禽悲伤，
 
@@ -22689,7 +25274,6 @@ As it reminds them of their King,
 Who did one morn at break of day.
 
 Enemy of their chickens slay.
-
 ===Chinese===
 它给他们带来欢乐，
 
@@ -22699,9 +25283,9 @@ Enemy of their chickens slay.
 
 杀死了他们鸡群的敌人。
 
-===Original===
 ## Spanish Donkey / 西班牙驴
 
+===Original===
 In Spain full oft the little donkey
 
 Is misehievous as a monkey,
@@ -22709,7 +25293,6 @@ Is misehievous as a monkey,
 But Spanish peasant owned a prize,
 
 A donkey was both strong and wise.
-
 ===Chinese===
 在西班牙，小毛驴常常
 
@@ -22727,7 +25310,6 @@ And sold his milk both up and down;
 And where his customers did dwell,
 
 The peasant he did ring door bell.
-
 ===Chinese===
 农夫每天赶它进城，
 
@@ -22745,7 +25327,6 @@ And he was a strong believer
 That the donkey milk could sell,
 
 And at each house would pull the bell.
-
 ===Chinese===
 但他染上了重病，
 
@@ -22763,7 +25344,6 @@ House without bell for them he'd bray;
 And allowed the Spanishers
 
 To unload his panniers.
-
 ===Chinese===
 事情果然如此发展，
 
@@ -22781,7 +25361,6 @@ He said no one must beast abuse;
 And each measure out milk honest,
 
 And truly they all acted just.
-
 ===Chinese===
 当镇长听到这个消息时，
 
@@ -22799,7 +25378,6 @@ Until the peasant he got well,
 And we are happy for to say,
 
 Each for his milk did honest pay.
-
 ===Chinese===
 就这样驴子的牛奶一直卖着，
 
@@ -22809,9 +25387,9 @@ Each for his milk did honest pay.
 
 每个人都为牛奶付了诚实的钱。
 
-===Original===
 ## Child and Horse / 孩子与马
 
+===Original===
 A mother driving out with child,
 
 When the storm it blew so wild;
@@ -22819,7 +25397,6 @@ When the storm it blew so wild;
 So keen the cold the mother felt,
 
 She went to house to get a quilt.
-
 ===Chinese===
 一位母亲带着孩子驾车外出，
 
@@ -22837,7 +25414,6 @@ In the bottom of the buggy,
 But as the horse it was not tied,
 
 At a dog it got terrified.
-
 ===Chinese===
 她的小女儿舒适地躺在
 
@@ -22855,7 +25431,6 @@ Leaving mother in anguish wild;
 She tried to follow up the horse,
 
 But soon she got on the wrong course.
-
 ===Chinese===
 它载着孩子跑了出去，
 
@@ -22873,7 +25448,6 @@ She searched all day, but found no trace,
 And as the day draws to a close,
 
 She fears her child it will be froze,
-
 ===Chinese===
 她找了一天，但毫无踪迹，
 
@@ -22891,7 +25465,6 @@ By the runaway, so vicious:
 A horrid night the mother spent,
 
 And many a prayer to Heaven sent,
-
 ===Chinese===
 如果不被那匹失控的马
 
@@ -22909,7 +25482,6 @@ From her numerous dangers wild;
 It plainly shows the Lord did hear,
 
 And spared the life of infant dear.
-
 ===Chinese===
 祈求上帝拯救她亲爱的孩子
 
@@ -22927,7 +25499,6 @@ Some boys who in the woods did play,
 In place well sheltered by the trees
 
 Where but slightly it did freeze,
-
 ===Chinese===
 因为碰巧第二天
 
@@ -22945,7 +25516,6 @@ And horse it there beside it lay
 With the child beside its breast,
 
 It seemed as if it child caressed.
-
 ===Chinese===
 这些少年在那里发现了马车，
 
@@ -22963,7 +25533,6 @@ As if protecting it from harm.
 The mother came and thanked the Lord
 
 That her lost child was now restored.
-
 ===Chinese===
 如此深情地将孩子拥在怀中，
 
@@ -22981,7 +25550,6 @@ From his race was none the worse;
 The beast the family highly prize
 
 For its care of child so wise.
-
 ===Chinese===
 甚至那匹失控的马，
 
@@ -22999,7 +25567,6 @@ Of the buggy had grown weary;
 And when the horse lay down to rest
 
 She went and lay upon its breast.
-
 ===Chinese===
 好像小宝贝
 
@@ -23017,7 +25584,6 @@ Her child was sleeping snug and warm;
 The lesson we must learn from thence,
 
 Is for to trust in Providence.
-
 ===Chinese===
 当母亲惊慌失措时，
 
@@ -23027,9 +25593,9 @@ Is for to trust in Providence.
 
 是信赖天意。
 
-===Original===
 ## Mule and Bear Fight / 骡与熊的搏斗
 
+===Original===
 We have a favorite old mule,
 
 A big load he can easy pull;
@@ -23037,7 +25603,6 @@ A big load he can easy pull;
 He is a quiet and gentle beast,
 
 No trouble with him in the least.
-
 ===Chinese===
 我们有一匹心爱的老骡子，
 
@@ -23055,7 +25620,6 @@ And he got into surly mood,
 For a big bear did round him fool
 
 'Till kicked by hind feet of our mule.
-
 ===Chinese===
 有一次我们把它留在树林里，
 
@@ -23073,7 +25637,6 @@ Enough the joint of it to break;
 The bear was quite stunned with the blow,
 
 And soon lay helpless in the snow.
-
 ===Chinese===
 一蹄子踢中了熊的脖子，
 
@@ -23091,7 +25654,6 @@ So as to give the beast fair play;
 I knew the bear would soon come round,
 
 And that our mule would stand his ground.
-
 ===Chinese===
 我把骡子从雪橇上解下来，
 
@@ -23109,7 +25671,6 @@ But mule a blow at him he launches;
 With both hind feet to lay him low,
 
 But the bear he dodged the blow.
-
 ===Chinese===
 熊现在用后腿站立起来，
 
@@ -23127,7 +25688,6 @@ And he strove him down to pull,
 But all in vain, the bear with feet,
 
 He could not with the mule compete.
-
 ===Chinese===
 熊然后用双臂抱住骡子，
 
@@ -23145,7 +25705,6 @@ But with his hoofs he broke his jaws,
 And the great bear he soon laid low,
 
 His blood all scatter'd o'er the snow.
-
 ===Chinese===
 因为它不给熊喘息的时间，
 
@@ -23163,7 +25722,6 @@ Each winter o'er the large bear's hide;
 He looks at it often in the sleigh,
 
 Then merry he doth trot away.
-
 ===Chinese===
 我真心觉得骡子引以为豪，
 
@@ -23173,9 +25731,9 @@ Then merry he doth trot away.
 
 然后欢快地小跑而去。
 
-===Original===
-## Bear and Buzzsaw / 熊与电锯
+## Bear and Buzzsaw / 熊与圆锯
 
+===Original===
 A Saw Mill Yarn
 
 I owned sawmill in Michigan,
@@ -23185,7 +25743,6 @@ Which by water power ran;
 Buzzsaw possessed mighty power,
 
 Thousands of feet it cut each hour.
-
 ===Chinese===
 锯木厂的故事
 
@@ -23193,7 +25750,7 @@ Thousands of feet it cut each hour.
 
 由水力驱动；
 
-电锯拥有强大的力量，
+圆锯拥有强大的力量，
 
 每小时能锯数千英尺的木材。
 
@@ -23205,7 +25762,6 @@ It cut plank that were four feet through;
 Most of the mills were drove by steam,
 
 But mine was drove by a big stream.
-
 ===Chinese===
 能与之竞争的锯木厂寥寥无几，
 
@@ -23223,7 +25779,6 @@ With wonder soon my mind doth fill,
 For I was there then all alone,
 
 With fear I was forced to groan,
-
 ===Chinese===
 一天早上当我启动磨坊时，
 
@@ -23241,11 +25796,10 @@ Against the swift running buzzsaw;
 Its foot in moment it did tear,
 
 And this it did enrage the bear.
-
 ===Chinese===
 当我看到大熊将它的爪子
 
-触碰到飞速运转的电锯上；
+触碰到飞速运转的圆锯上；
 
 它的脚瞬间就被撕裂了，
 
@@ -23259,13 +25813,12 @@ It would be both judge and jury;
 Rushing on it with open jaws,
 
 And for to crush it with its paws.
-
 ===Chinese===
 熊现在被激怒到狂暴，
 
 它要充当法官和陪审团；
 
-张开大嘴冲向电锯，
+张开大嘴冲向圆锯，
 
 要用爪子把它碾碎。
 
@@ -23277,11 +25830,10 @@ It cut through centre of its jaw;
 Saw's speed for moment did not fail,
 
 Cutting through its back bone and tail.
-
 ===Chinese===
 这是我见过的最奇异的景象，
 
-电锯切穿了它的下颚中央；
+圆锯切穿了它的下颚中央；
 
 锯的速度一瞬间都没有减弱，
 
@@ -23295,7 +25847,6 @@ One half did lay upon each side;
 Carcass we froze and fresh bear steak
 
 We enjoyed many a week.
-
 ===Chinese===
 熊被一分为二，
 
@@ -23313,11 +25864,10 @@ Where the saw did skin divide;
 In winter warmly now I ride,
 
 'Neath bear skin famous far and wide.
-
 ===Chinese===
 我们将熊皮缝合在一起，
 
-在电锯割开皮的地方；
+在圆锯割开皮的地方；
 
 冬天我现在温暖地骑行，
 
@@ -23331,7 +25881,6 @@ When lubricated with bear's grease;
 I never shall forget strange freak,
 
 Brought nie bear's skin and grease and steak.
-
 ===Chinese===
 磨坊的齿轮和轴在熊油的润滑下
 
@@ -23341,9 +25890,9 @@ Brought nie bear's skin and grease and steak.
 
 带来了熊皮、熊油和熊肉排。
 
-===Original===
 ## Wooden Leg / 木腿
 
+===Original===
 Misfortune sometimes is a prize,
 
 And is a blessing in disguise;
@@ -23351,7 +25900,6 @@ And is a blessing in disguise;
 A man with a stout wooden leg,
 
 Through town and country he can beg.
-
 ===Chinese===
 不幸有时也是一种奖赏，
 
@@ -23369,9 +25917,10 @@ On poor man they do take pity;
 He points them to his timber leg
 
 And tells them of his poor wife, Meg.
-
 ===Chinese===
-城里的人们对穷人心生怜悯；
+而城里的人们，
+
+对这穷人心生怜悯；
 
 他指着自己的木腿，
 
@@ -23385,7 +25934,6 @@ With his stiff leg he doth him smite,
 Or sometimes he will let him dig
 
 His teeth into the wooden leg.
-
 ===Chinese===
 如果有狗试图咬他，
 
@@ -23403,7 +25951,6 @@ This poor cripple man for to bite;
 Rheumatic pains they never twig,
 
 Nor corns annoy foot of leg.
-
 ===Chinese===
 那狗再也不会高兴地咬
 
@@ -23421,7 +25968,6 @@ Finds for ills some recompense;
 And though he cannot dance a jig,
 
 He merry moves on wooden leg.
-
 ===Chinese===
 所以如果跛子是个聪明人，
 
@@ -23439,7 +25985,6 @@ He needs to brush only one boot;
 Through world he does jolly peg,
 
 So cheerful with his wooden leg.
-
 ===Chinese===
 当他只有一只脚时，
 
@@ -23457,7 +26002,6 @@ With his foot on the firm dry land,
 For wet he doth not care a fig,
 
 It never hurts his wooden leg.
-
 ===Chinese===
 他可以在泥泞或水中站立，
 
@@ -23475,7 +26019,6 @@ Of one foot, and but one gets froze;
 He has many a jolly rig,
 
 And oft enjoys his wooden leg.
-
 ===Chinese===
 他只有一只脚的脚趾会痛，
 
@@ -23485,9 +26028,9 @@ And oft enjoys his wooden leg.
 
 经常享受他的木腿带来的乐趣。
 
-===Original===
 ## Alligator Rider / 鳄鱼骑手
 
+===Original===
 I was born in State of Florida,
 
 On the banks of a mighty river,
@@ -23495,7 +26038,6 @@ On the banks of a mighty river,
 Where each big alligator's jaw
 
 Makes the northern folks to shiver.
-
 ===Chinese===
 我出生在佛罗里达州，
 
@@ -23513,7 +26055,6 @@ And some droll antics I would play,
 While in the river I did swim,
 
 And rode alligators in the bay.
-
 ===Chinese===
 我确实精力充沛，
 
@@ -23531,7 +26072,6 @@ Who came down south to gain their health,
 To see me ride those alligators;
 
 My sports to hotel brought great wealth.
-
 ===Chinese===
 它常常让南方来疗养的
 
@@ -23549,7 +26089,6 @@ To tend the guests, enjoyed my rides;
 They loved to see the alligators
 
 When with my spurs I pierced their hides.
-
 ===Chinese===
 酒店里有许多服务员
 
@@ -23567,7 +26106,6 @@ I put no bit into their mouth,
 But put my fingers in their eyes,
 
 And thus amused the folks down south.
-
 ===Chinese===
 我的缰绳让他们大为惊讶，
 
@@ -23585,7 +26123,6 @@ Living 'mong earth's sons and daughters,
 For I was a wondrous diver,
 
 And could boldly swim the waters.
-
 ===Chinese===
 奇怪的是我至今仍然活着，
 
@@ -23603,7 +26140,6 @@ Do o'er north frozen waters glide,
 I could stride my alligators,
 
 And o'er the waters proudly ride.
-
 ===Chinese===
 比任何滑冰者都快得多，
 
@@ -23613,9 +26149,9 @@ And o'er the waters proudly ride.
 
 骄傲地在水面上驰骋。
 
-===Original===
 ## Young Swell and Tramp / 纨绔青年与流浪汉
 
+===Original===
 One day a youth full of conceit,
 
 With witty tramp he chanced to meet,
@@ -23623,7 +26159,6 @@ With witty tramp he chanced to meet,
 As he was taking walk abroad
 
 So leisurely along the road.
-
 ===Chinese===
 一天，一个自负的青年，
 
@@ -23641,7 +26176,6 @@ Wouid have hard work to raise a cent,
 But a sad tale the tramp did tell
 
 Of sorrows that had him befell.
-
 ===Chinese===
 流浪汉很清楚这位时髦的绅士
 
@@ -23659,7 +26193,6 @@ And humbly held his hat in hand;
 Great eloquence he did employ,
 
 He said he was poor orphan boy.
-
 ===Chinese===
 他站在路上，
 
@@ -23677,7 +26210,6 @@ But would be happy to get work,
 For his family the bread winner,
 
 But none of them had their dinner.
-
 ===Chinese===
 他从不逃避劳动，
 
@@ -23695,7 +26227,6 @@ Wherein they never broke their fast,
 So pray now give me some relief
 
 And help for to assuage my grief.
-
 ===Chinese===
 有些日子整天过去
 
@@ -23713,9 +26244,8 @@ Of money with me when abroad,
 For to dispense to tramps on street,
 
 When I by chance with them do meet.
-
 ===Chinese===
-纨绔青年说："我出门时从不
+纨绔青年说：“我出门时从不
 
 带一大笔钱在身上，
 
@@ -23731,19 +26261,18 @@ The ardor of the witty tramp;
 Said he, "Give me your card to call,
 
 And visit your manorial hall."
-
 ===Chinese===
 这番话一时没有挫伤
 
 机智流浪汉的热情；
 
-他说："给我一张名片让我登门拜访，
+他说：“给我一张名片让我登门拜访，
 
-去参观你的庄园大厅。"
+去参观你的庄园大厅。”
 
-===Original===
 ## Lightning Rod Agent / 避雷针推销员
 
+===Original===
 An agent with both smiles and nods,
 
 Asked Jones to buy his lightning rods;
@@ -23751,13 +26280,12 @@ Asked Jones to buy his lightning rods;
 Said Jones, "You have made a blunder,
 
 I fear not lightning but the thunder.
-
 ===Chinese===
 一个满面笑容、连连点头的推销员，
 
 请琼斯（Jones）买他的避雷针；
 
-琼斯说："你弄错了，
+琼斯说：“你弄错了，
 
 我不怕闪电，怕的是雷声。
 
@@ -23769,15 +26297,14 @@ I tremble not at the lightning;
 Those that are scared at them, I wonder,
 
 But I own I dread the thunder."
-
 ===Chinese===
-"别人你可以去吓唬，
+“别人你可以去吓唬，
 
 我不怕闪电；
 
 那些被闪电吓到的人，我奇怪，
 
-但我承认我怕雷声。"
+但我承认我怕雷声。”
 
 ===Original===
 "I know," said agent. "It is true,
@@ -23787,15 +26314,14 @@ Thunder's most dangerous of the two";
 Said Jones, "Set me up thunder rods,
 
 And from my mind it will take loads."
-
 ===Chinese===
-"我知道，"推销员说。"确实如此，
+“我知道，”推销员说。“确实如此，
 
-雷声是两者中更危险的"；
+雷声是两者中更危险的”；
 
-琼斯说："给我装上防雷杆，
+琼斯说：“给我装上防雷杆，
 
-它会减轻我心里的负担。"
+它会减轻我心里的负担。”
 
 ===Original===
 Said agent, "Lightning easy glides,
@@ -23805,9 +26331,8 @@ O'er these brass tips it smoothly slides,
 But when the thunder loudly rolls,
 
 These nickel tips it soon controls.
-
 ===Chinese===
-推销员说："闪电容易滑过，
+推销员说：“闪电容易滑过，
 
 在这铜尖上平滑地滑过，
 
@@ -23823,15 +26348,14 @@ You see thunder rods are more expense";
 Said Jones, "I care not for the cost,
 
 Safety is what I prize the most."
-
 ===Chinese===
 但是琼斯，你是个明白人，
 
-你知道防雷杆更贵"；
+你知道防雷杆更贵“；
 
-琼斯说："我不在乎费用，
+琼斯说：”我不在乎费用，
 
-安全才是我最看重的。"
+安全才是我最看重的。“
 
 ===Original===
 Said agent, "Biggest bolt of thunder
@@ -23841,19 +26365,18 @@ Will be harmless as coal cinder;
 You then can smile while each explodes,
 
 When we get up your thunder rods."
-
 ===Chinese===
-推销员说："最大的雷击
+推销员说：“最大的雷击
 
 会像煤渣一样无害；
 
 到那时你就可以在每一次雷鸣中微笑，
 
-等我们给你装好防雷杆。"
+等我们给你装好防雷杆。”
 
-===Original===
 ## Conquered by a Child / 被孩子征服
 
+===Original===
 A gent and lady take a trip
 
 Along Pacific coast in ship,
@@ -23861,13 +26384,14 @@ Along Pacific coast in ship,
 And with them is little daughter,
 
 For she doth enjoy the water.
-
 ===Chinese===
-一对绅士和女士带着小女儿
+一位绅士和一位女士出行，
 
-乘船沿太平洋海岸旅行，
+乘船沿太平洋海岸航行，
 
-因为她喜欢大海。
+同行的还有他们的小女儿，
+
+因为她十分喜爱大海。
 
 ===Original===
 The little maiden is adored
@@ -23877,7 +26401,6 @@ By all the sailors are aboard;
 The wheelsman often child did coax
 
 To go up with him to his box.
-
 ===Chinese===
 这位小姑娘受到
 
@@ -23895,7 +26418,6 @@ Among the whole of the deck crew;
 On lower deck was strange cargo,
 
 Three men chained on way to Fargo.
-
 ===Chinese===
 她在全体甲板船员中
 
@@ -23913,7 +26435,6 @@ And law and order both they hate,
 But conquered by this little child,
 
 Who talked to them and on them smiled.
-
 ===Chinese===
 他们是亡命之徒，
 
@@ -23931,7 +26452,6 @@ They soon forgot their rage and pains,
 And felt she was an angel, sent
 
 For to request them to repent.
-
 ===Chinese===
 这些人虽然被铁链锁着，
 
@@ -23949,7 +26469,6 @@ O'er those men lie held command;
 But vessel struck 'gainst sunken rock
 
 And child went o'everboard with the shock.
-
 ===Chinese===
 警长手持手枪，
 
@@ -23967,15 +26486,14 @@ Cried, "Sheriff please now do not shoot,
 And little darling I will save
 
 From sinking in a watery grave."
-
 ===Chinese===
 比尔·琼斯（Bill Jones），虽然手脚被锁，
 
-喊道："警长请不要开枪，
+喊道：“警长请不要开枪，
 
 我要把小宝贝从
 
-水底坟墓中救出来。"
+水底坟墓中救出来。”
 
 ===Original===
 His hands and feet they both were tied,
@@ -23985,7 +26503,6 @@ Yet danger all he bold defied;
 It seems the Lord doth efforts bless,
 
 With teeth he seized the child by dress,
-
 ===Chinese===
 他的手脚都被绑着，
 
@@ -24003,7 +26520,6 @@ And held her head above the wave
 All on board were glad to see
 
 The sheriff set brave Bill Jones free.
-
 ===Chinese===
 把她的头保持在水面之上，
 
@@ -24013,9 +26529,9 @@ The sheriff set brave Bill Jones free.
 
 警长释放了勇敢的比尔·琼斯。
 
-===Original===
 ## Joined His Church / 加入教会
 
+===Original===
 They tell us, May, that love is blind,
 
 But dear, there's something on my mind;
@@ -24023,7 +26539,6 @@ But dear, there's something on my mind;
 And since we now are engaged,
 
 I hope you will not be enraged.
-
 ===Chinese===
 人们告诉我们，梅（May），爱情是盲目的，
 
@@ -24041,7 +26556,6 @@ From the poor husband vou would choose;
 I fear to tell you, but I must,
 
 That I am a somnambulist.
-
 ===Chinese===
 亲爱的梅，你能承受这个消息吗？
 
@@ -24059,9 +26573,8 @@ But stick to you if that's your church;
 Though I own, as a tender maid
 
 Of your belief I was afraid.
-
 ===Chinese===
-她说："亲爱的迪克（Dick），我不会退缩，
+她说：“亲爱的迪克（Dick），我不会退缩，
 
 如果那是你的教会，我会追随你；
 
@@ -24077,19 +26590,18 @@ And will adopt it as my creed;
 Though, alas, she soon is weeping
 
 To see her husband walking sleeping.
-
 ===Chinese===
 但现在我不在意这个名字，
 
-并会将它作为我的信条；
+并会将它作为我的信条；”
 
 虽然，唉，她很快就哭泣起来，
 
-看着她丈夫梦游走路。"
+看着她丈夫梦游走路。
 
-===Original===
 ## Soldier and Gander / 士兵与公鹅
 
+===Original===
 When Sherman marched through Georgia,
 
 Hanger in soldiers oft did knaw;
@@ -24097,7 +26609,6 @@ Hanger in soldiers oft did knaw;
 A soldier longing for to dine
 
 He soon procured a hook and line,
-
 ===Chinese===
 当谢尔曼（Sherman）行军穿过佐治亚时，
 
@@ -24115,7 +26626,6 @@ And old wife stood beside her gate,
 And round her a flock of geese;
 
 The soldier he resolved to fleece
-
 ===Chinese===
 在钩上放了诱饵。
 
@@ -24133,7 +26643,6 @@ And make it from flock to wander;
 Quick as the soldier threw the bait
 
 The gander then it left each mate.
-
 ===Chinese===
 从老太太那里弄走她的公鹅，
 
@@ -24151,7 +26660,6 @@ As if the gander chased the soldier;
 Old lady told soldier not to run,
 
 For gander only was in fun,
-
 ===Chinese===
 在旁观者看来，
 
@@ -24169,7 +26677,6 @@ The gander was kind-hearted bird;
 She never knew him yet to fight,
 
 For in good deeds he took delight.
-
 ===Chinese===
 她向他保证，
 
@@ -24187,11 +26694,10 @@ But from fierce fowl will run away";
 Old woman she could not divine,
 
 Gander was pulled by hook and line.
-
 ===Chinese===
-士兵喊道："我不会留下，
+士兵喊道：“我不会留下，
 
-要从这只凶猛的鹅身边跑开"；
+要从这只凶猛的鹅身边跑开”；
 
 老太太不明白，
 
@@ -24205,7 +26711,6 @@ He took the hook from out its bill,
 Twisted its neck, and goose did roast,
 
 Oft of that meal he yet doth boast.
-
 ===Chinese===
 当士兵翻过山丘，
 
@@ -24215,9 +26720,9 @@ Oft of that meal he yet doth boast.
 
 他至今仍常夸耀那顿饭。
 
-===Original===
 ## Indian Wars / 印第安战争
 
+===Original===
 We started to march o'er the plain,
 
 And looked for shelter long in vain,
@@ -24225,7 +26730,6 @@ And looked for shelter long in vain,
 At last a scout brought in the news,
 
 He found a house to rendezvous.
-
 ===Chinese===
 我们开始在平原上行军，
 
@@ -24243,7 +26747,6 @@ Where the company could rally;
 And soon they start a cheerful fire
 
 With all the comfort they desire.
-
 ===Chinese===
 山谷中有一座大型木屋，
 
@@ -24261,7 +26764,6 @@ It bore along an infant's cry;
 Men rushed out on the prairie
 
 For to find the little fairy.
-
 ===Chinese===
 但当风呼啸而过时，
 
@@ -24279,7 +26781,6 @@ And met its father and its brother,
 And a young sister who was quite small,
 
 With kitten wrapped up in a shawl.
-
 ===Chinese===
 他们发现孩子在母亲的怀抱里，
 
@@ -24297,7 +26798,6 @@ And of such storm they did not dream;
 O'er wagon canvas erection,
 
 It gave them but slight protection.
-
 ===Chinese===
 这些人是用牛车拉来的，
 
@@ -24315,7 +26815,6 @@ The soldiers gave them warm room,
 Where they slept till dawn of day,
 
 Then emigrants went on their way.
-
 ===Chinese===
 但尽管这家人陷入困境，
 
@@ -24333,7 +26832,6 @@ Which to us seem'd to bring us harm;
 He thought, or was it but a dream,
 
 That he heard the baby scream.
-
 ===Chinese===
 但很快一个士兵发出了警报，
 
@@ -24351,7 +26849,6 @@ When soldier said 'twas wrapped in shawl;
 We knew not how it should be fed,
 
 And feared that soon it would be dead.
-
 ===Chinese===
 当士兵说婴儿是裹在披肩里的，
 
@@ -24369,7 +26866,6 @@ For to feed it milk and paregoric;
 Just then we heard Indians yell,
 
 And thick 'mong us their arrows fell.
-
 ===Chinese===
 我们调配的混合饲料成了传奇，
 
@@ -24387,7 +26883,6 @@ With us, when each seized his rifle;
 But so quick they us surrounded,
 
 Several of our men were wounded.
-
 ===Chinese===
 但他们发现他们无法
 
@@ -24405,7 +26900,6 @@ Then infant once more was the theme,
 Though no more the babe doth squall,
 
 For arrows have transfixed the shawl,
-
 ===Chinese===
 但很快安静占据了上风，
 
@@ -24423,7 +26917,6 @@ For blood it trickled to the floor;
 So much witl, grief they were smitten,
 
 They opened shawl and found dead kitten.
-
 ===Chinese===
 每个士兵的心都悲伤不已，
 
@@ -24433,9 +26926,9 @@ They opened shawl and found dead kitten.
 
 他们打开披肩，发现是一只死小猫。
 
-===Original===
 ## Love in a Snowdrift / 雪堆中的爱情
 
+===Original===
 One winter day in snow-bound train,
 
 In drift we stuck in State of Maine;
@@ -24443,7 +26936,6 @@ In drift we stuck in State of Maine;
 It happened near a village small,
 
 And near the track was public hall.
-
 ===Chinese===
 一个冬日，一列被大雪困住的火车，
 
@@ -24461,7 +26953,6 @@ Of these fierce blizzards blow in Maine;
 With snow plough they had striven all day,
 
 But found they could not make headway.
-
 ===Chinese===
 乘客们都在抱怨
 
@@ -24479,7 +26970,6 @@ To many on that trip in Maine;
 On me the passengers they call
 
 To lecture to them in the hall.
-
 ===Chinese===
 疲惫的时光给缅因州
 
@@ -24497,7 +26987,6 @@ When a young man, belonged to Maine,
 Warmly thanked me for my lecture,
 
 "Well pleased with it," was my conjecture.
-
 ===Chinese===
 第二天早上我感到虚荣满足，
 
@@ -24505,7 +26994,7 @@ Warmly thanked me for my lecture,
 
 热情地感谢我的讲座，
 
-"他很满意"，我猜想。
+“他很满意”，我猜想。
 
 ===Original===
 He said it gave him chance to gain
@@ -24515,7 +27004,6 @@ The heart of finest girl in Maine;
 When to the hall you all resorted,
 
 The sweet girl in car I courted.
-
 ===Chinese===
 他说这给了他赢得
 
@@ -24533,7 +27021,6 @@ But when the young man there in Maine
 Asked me to wed him to his Jane,
 
 I felt the snow drift was a gain.
-
 ===Chinese===
 我的虚荣心一开始被打击了。
 
@@ -24543,9 +27030,9 @@ I felt the snow drift was a gain.
 
 我觉得这场雪堆倒是一件好事。
 
-===Original===
 ## Blanket Shield / 毯子盾牌
 
+===Original===
 When blanket round us we do fold,
 
 It doth keep out the wind and cold;
@@ -24553,7 +27040,6 @@ It doth keep out the wind and cold;
 And when house is near to great fire,
 
 Wet blankets save from ruin dire.
-
 ===Chinese===
 当我们裹上毯子时，
 
@@ -24571,7 +27057,6 @@ Advanced against Indian foe,
 But Indians did hold the field,
 
 Protected by wet blanket shield.
-
 ===Chinese===
 墨西哥的一位将军
 
@@ -24589,7 +27074,6 @@ Each pierced by an Indian ball;
 Wet blanket it must hang quite loose,
 
 Or for protection 'tis no use.
-
 ===Chinese===
 墨西哥人成百上千地倒下，
 
@@ -24607,7 +27091,6 @@ And caused the Mexicans to yield;
 The savages they were more wise
 
 Than Christian foe did them despise.
-
 ===Chinese===
 就这样印第安人冲过战场，
 
@@ -24625,7 +27108,6 @@ So light you cannot outflank it;
 The bullets glance off from the blanket,
 
 For its uses we must thank it.
-
 ===Chinese===
 作为盾牌我们必须高度评价它，
 
@@ -24635,9 +27117,9 @@ For its uses we must thank it.
 
 我们必须感谢它的用途。
 
-===Original===
 ## Dime Story / 一角钱的故事
 
+===Original===
 We tell a tale, 'tis all in rhyme,
 
 To show how boy earned a dime:
@@ -24645,7 +27127,6 @@ To show how boy earned a dime:
 A parson who his flock did feed,
 
 On written sermons he did read.
-
 ===Chinese===
 我们讲一个故事，全是韵文，
 
@@ -24663,7 +27144,6 @@ He was thrown into despair,
 For he had forgot his paper,
 
 And his thoughts were but as vapor.
-
 ===Chinese===
 一天在讲坛台阶顶端，
 
@@ -24681,7 +27161,6 @@ Who often soothed his ills in life.
 She found sermon on the table,
 
 And found a boy who was able
-
 ===Chinese===
 但幸运的是他亲爱的妻子，
 
@@ -24699,7 +27178,6 @@ By promising to give him dime.
 The boy to church did quickly run,
 
 And he the dime then fairly won.
-
 ===Chinese===
 按时送到的男孩，
 
@@ -24717,7 +27195,6 @@ And demanded then his wage;
 The wife she asked the little vermin
 
 If he had delivered sermon.
-
 ===Chinese===
 于是他回到牧师住宅，
 
@@ -24735,19 +27212,18 @@ I gave it to parson to deliver,
 And he delivers it with feeling.
 
 And the poor folks' hearts he's healing."
-
 ===Chinese===
-他说："我履行了我的合同，
+他说：“我履行了我的合同，
 
 我把它交给牧师去宣读，
 
 他深情地宣讲着。
 
-他在治愈穷苦人的心灵。"
+他在治愈穷苦人的心灵。”
 
-===Original===
 ## Alligator and Boy / 鳄鱼与男孩
 
+===Original===
 This is a true tale and no yarn,
 
 Our boys bathed in Hoxa Tarn;
@@ -24755,7 +27231,6 @@ Our boys bathed in Hoxa Tarn;
 But for long they had spectator,
 
 Eager, watching alligator.
-
 ===Chinese===
 这是一个真实的故事而非编造，
 
@@ -24773,7 +27248,6 @@ With fattest boy for a sample,
 So that the lads no more would fool,
 
 'Nor play around his favorite pool.
-
 ===Chinese===
 它想杀鸡儆猴，
 
@@ -24791,7 +27265,6 @@ But they resolved to hold the Tarn,
 As they expertly all could swim;
 
 For time, they out-manoeuvred him.
-
 ===Chinese===
 它的凶猛袭击警告了男孩们，
 
@@ -24809,7 +27282,6 @@ They would be caught by alligator;
 So strategy they did employ,
 
 And they rigged up a seeming boy.
-
 ===Chinese===
 但他们知道迟早
 
@@ -24827,15 +27299,14 @@ No boy shall trespass in my pool;
 So now I will enforce my laws,
 
 And crunch him quick between my jaws."
-
 ===Chinese===
-它想："我在这里拥有至高无上的统治权，
+它想：“我在这里拥有至高无上的统治权，
 
 没有男孩可以在我的水塘里擅入；
 
 所以现在我要执行我的法律，
 
-迅速将他咬碎在我的大嘴之间。"
+迅速将他咬碎在我的大嘴之间。”
 
 ===Original===
 He ope'd his mouth, the earth did shake,
@@ -24845,7 +27316,6 @@ Was it thunder bolt or earthquake?
 For there was scattered far and wide
 
 Grease and alligator's hide.
-
 ===Chinese===
 它张开大嘴，大地为之震动，
 
@@ -24855,11 +27325,10 @@ Grease and alligator's hide.
 
 散落得四处都是。
 
-===Original===
 ## Lines / 赋诗
 
+===Original===
 On Oxford County rosolving to have a Refuge for the honest poor. June, 1891.
-
 ===Chinese===
 关于牛津郡决定为诚实的穷人设立庇护所。1891年6月。
 
@@ -24875,7 +27344,6 @@ When they are old, sick and footsore;
 They will have retuge on the farm,
 
 Where cold and hunger will not harm.
-
 ===Chinese===
 我们不再为这样的耻辱哀叹，
 
@@ -24889,11 +27357,10 @@ Where cold and hunger will not harm.
 
 寒冷和饥饿不会伤害他们。
 
-===Original===
 ## Lines / 赋诗
 
+===Original===
 On Dr. McKay being appointed whip of the Ontario Legislature.
-
 ===Chinese===
 关于麦凯博士被任命为安大略省立法机关党鞭。
 
@@ -24901,15 +27368,14 @@ On Dr. McKay being appointed whip of the Ontario Legislature.
 McKay he is a clever chap,
 
 Will make good whip for he has snap.
-
 ===Chinese===
 麦凯（McKay）是个聪明的家伙，
 
 会做个好党鞭，因为他有冲劲。
 
-===Original===
 ## Political / 政治
 
+===Original===
 Canada was found by Cabot,
 
 And now the Premier is Abbot.
@@ -24921,7 +27387,6 @@ Folks love it in their tea and spoon,
 Cartwright thinks lie could build state coach,
 
 Laurier could drive without reproach.
-
 ===Chinese===
 加拿大由卡伯特（Cabot）发现，
 
@@ -24935,9 +27400,9 @@ Laurier could drive without reproach.
 
 洛里埃（Laurier）能毫无瑕疵地驾驭。
 
-===Original===
 ## The Flood on the Creek / 小溪洪水
 
+===Original===
 April 1891.
 
 Almost broken was the lyre
@@ -24947,11 +27412,10 @@ In the hands of bard McIntyre,
 Who long had mused beside the stream,
 
 Till rudely wakened from his dream.
-
 ===Chinese===
 1891年4月。
 
-诗人麦金泰尔（McIntyre）手中的
+诗人麦金太尔（McIntyre）手中的
 
 竖琴几乎断裂，
 
@@ -24967,7 +27431,6 @@ Rushed furious when they found vent;
 Through the flood gates opened wide
 
 Madly raged the foaming tide.
-
 ===Chinese===
 高高蓄积在每个水坝中的水，
 
@@ -24985,7 +27448,6 @@ And he heard his warehouse crash,
 And saw the waves in wild commotion
 
 Bearing his stock to the ocean.
-
 ===Chinese===
 他听到水可怕的撞击声，
 
@@ -25003,13 +27465,12 @@ Who a helping hand did lend;
 With gratitude they did inspire
 
 The heart-felt thanks of McIntyre.
-
 ===Chinese===
 现在他感谢每一位
 
 伸出援手的朋友；
 
-他们激发了麦金泰尔
+他们激发了麦金太尔
 
 发自内心的感激之情。
 
@@ -25021,7 +27482,6 @@ On the west side of Thames street,
 Where he has a foundation sure,
 
 And a good stock of furniture.
-
 ===Chinese===
 他将乐于在泰晤士街的西边
 
@@ -25031,9 +27491,9 @@ And a good stock of furniture.
 
 和一批上好的家具。
 
-===Original===
 ## Big Crops of 1891 / 1891年大丰收
 
+===Original===
 Eighteen hundred and ninety-one
 
 For good crops it leads the van;
@@ -25041,7 +27501,6 @@ For good crops it leads the van;
 As land had blessed showers of rain,
 
 Which brought abundant crops of grain.
-
 ===Chinese===
 一千八百九十一年
 
@@ -25059,7 +27518,6 @@ And the ears were large and full;
 Forty bushel to the acre
 
 Makes flour that delights the baker.
-
 ===Chinese===
 没有被炎热烤焦，空气凉爽，
 
@@ -25077,7 +27535,6 @@ So great the yield of oats and peas;
 Fifty bushels to the acre
 
 Makes us grateful to our maker.
-
 ===Chinese===
 没有人见过这样的庄稼，
 
@@ -25087,15 +27544,14 @@ Makes us grateful to our maker.
 
 让我们对造物主心怀感激。
 
-===Original===
 ## Death of Parnell / 帕内尔之死
 
+===Original===
 Oct., 1891.
 
 Ireland's great champion, Parnell,
 
 To worldly strife has bade farewell.
-
 ===Chinese===
 1891年10月。
 
@@ -25103,9 +27559,9 @@ To worldly strife has bade farewell.
 
 已向尘世的纷争告别。
 
-===Original===
 ## Short Route to the Orient / 通往东方的捷径
 
+===Original===
 Having predicted the building of the Canadian Pacific Railroad, in a poem I published in August, 1858, I felt proud to see the wonderful quick passage of the mails from Japan to Liverpool, via this road.
 
 Jules Verne, that brilliant son of France,
@@ -25115,7 +27571,6 @@ Astonished all with wild romance;
 Around the world in eighty days,
 
 This tale it doth no more amaze.
-
 ===Chinese===
 我曾在1858年8月发表的一首诗中预言了加拿大太平洋铁路的修建，看到邮件通过这条铁路从日本快速运抵利物浦，我感到自豪。
 
@@ -25135,7 +27590,6 @@ Runs her cars at speed terrific;
 Her steamers swiftly plow the seas,
 
 Which gives to us our cheap, fine teas.
-
 ===Chinese===
 因为加拿大太平洋铁路
 
@@ -25153,7 +27607,6 @@ With her short, quick route to Japan;
 And proudly she may glory vent
 
 In highway to the Orient.
-
 ===Chinese===
 因为她注定要引领潮流，
 
@@ -25167,7 +27620,6 @@ In highway to the Orient.
 From a small sprout these leaves they grew,
 
 And bard now bids you kind adieu.
-
 ===Chinese===
 这些诗页从小小的嫩芽长成，
 
@@ -25209,7 +27661,7 @@ The nurls and birds’ eyes and curls were highly prized in furniture thirty yea
 
 - 
 
-三十年前，当人们使用光滑的素面时，旋钮、鸟眼纹和卷纹在家具中备受珍视。 ↩︎
+三十年前，当人们使用光刨时，树瘤纹、鸟眼纹和卷纹在家具中备受珍视。 ↩︎
 
 ===Original===
 
@@ -25257,7 +27709,7 @@ Some imagine the Thames is too insignificant a stream to be sung in verse. “Di
 
 - 
 
-有些人认为泰晤士河是一条太微不足道的小溪，不值得在诗中歌颂。‘距离给景色增添了魅力’，他们幻想古老的苏格兰河流更值得歌颂；但近年来，其中许多河流都被工厂排出的恶臭污染了；而牛津郡的山峦和幽谷错落有致，景色宜人，这条清澈、波光粼粼的溪流流经布满卵石的河底，确实是‘美的事物，也是永恒的喜悦’。 ↩︎
+有些人认为泰晤士河是一条太微不足道的小溪，不值得在诗中歌颂。“距离给景色增添了魅力”，他们幻想古老的苏格兰河流更值得歌颂；但近年来，其中许多河流都被工厂排出的恶臭污染了；而牛津郡的山峦和幽谷错落有致，景色宜人，这条清澈、波光粼粼的溪流流经布满卵石的河底，确实是“美的事物，也是永恒的喜悦”。 ↩︎
 
 ===Original===
 
@@ -25281,7 +27733,7 @@ Dereham and West Oxford﻿—W. Nancekivell. ↩︎
 
 - 
 
-迪勒姆和西牛津——W. 南斯基维尔。 ↩︎
+德勒姆和西牛津——W. 南斯基维尔。 ↩︎
 
 ===Original===
 
@@ -25461,7 +27913,7 @@ Cold Springs﻿—H. Matheson. ↩︎
 
 - 
 
-寒泉——H. 马西森。 ↩︎
+冷泉——H. 马西森。 ↩︎
 
 ===Original===
 
@@ -25509,7 +27961,7 @@ Dereham and Norwich Union﻿—W. Fewster. ↩︎
 
 - 
 
-迪勒姆与诺里奇联合——W. 尤斯特。 ↩︎
+德勒姆与诺里奇联合——W. 尤斯特。 ↩︎
 
 ===Original===
 
@@ -25701,7 +28153,7 @@ Mathew Arnold saw fit to say that Longfellow was not the National Poet of Americ
 
 - 
 
-Translation not found ↩︎
+马修·阿诺德曾称朗费罗并非美国的民族诗人，但我们想信他的人寥寥无几；朗费罗最宏伟的诗篇之一，其背景便设在加拿大。 ↩︎
 
 ===Original===
 
@@ -25713,7 +28165,7 @@ Alas, the reapers and mowers have displaced the Bonnie Lasses in the fields, 188
 
 - 
 
-唉，收割者和割草者已经取代了田野里的漂亮姑娘们，1884年。 ↩︎
+唉，收割机和割草机已经取代了田野里的漂亮姑娘们，1884年。 ↩︎
 
 ===Original===
 
@@ -25725,8 +28177,7 @@ The Royal Stuarts are owners of large estates on the banks of the Findhorn and t
 
 - 
 
-皇家斯图亚特家族在芬德河畔拥有大片地产，而他们伟大的对手皇家科明家族就在附近。‘猎狮人’戈登·科明就是这个家族的成员。J. S. 布洛克教授为这两大家族的战争创作了一首优美的诗。
-“唯有在那里，深色的水流如大山的自由之子般奔腾。” ↩︎
+皇家斯图亚特家族在芬德霍恩河（Findhorn）畔拥有大片地产，而他们伟大的对手皇家科明家族就在附近。“猎狮人”戈登·科明就是这个家族的成员。J. S. 布莱基（原文作 Blockie）教授为这两大家族的战争创作了一首优美的诗：“唯有在那里，深色的水流如大山的自由之子般奔腾。” ↩︎
 
 ===Original===
 
@@ -25750,7 +28201,7 @@ Mr. T. D. Millar has just secured, Sept., 1884, the first prize for cheese at th
 
 - 
 
-T. D. 米勒先生于1884年9月在荷兰阿姆斯特丹举行的大型奶酪博览会上刚刚获得奶酪一等奖。这些奶酪每块重达600多磅，由多切斯特的伯恩赛德工厂制造。盖洛韦工厂正在制造几块重达一吨的奶酪。歌词颂歌中提到的巨大奶酪是由英格索尔工厂的詹姆斯·哈里斯先生制造的。北牛津的邓恩奶酪工厂在百年博览会上获得了一等奖，但由于所有工厂都生产如此优质的奶酪，指明任何特定工厂所获得的荣誉也许是不公平的区别对待。西牛津公司最近在卡洛登路建造了一座精美的工厂。 ↩︎
+T. D. 米勒先生于1884年9月在荷兰阿姆斯特丹举行的大型奶酪博览会上刚刚获得奶酪一等奖。这些奶酪每块重达600多磅，由多切斯特的伯恩赛德工厂制造。盖洛韦工厂正在制造几块重达一吨的奶酪。《奶酪颂歌》中提到的巨型奶酪是由英格索尔工厂的詹姆斯·哈里斯先生制造的。北牛津的邓恩奶酪工厂在百年博览会上获得了一等奖，但由于所有工厂都生产如此优质的奶酪，指明任何特定工厂所获得的荣誉也许是不公平的区别对待。西牛津公司最近在卡洛登路建造了一座精美的工厂。 ↩︎
 
 ===Original===
 
@@ -25762,7 +28213,7 @@ Entwining of the thistle around the maple tree, Scotia’s sons have indented th
 
 - 
 
-蓟花环绕枫树，苏格兰的儿子们将他们的名字深深地刻在加拿大的历史中。麦克唐纳、麦肯齐、卡梅伦和莫瓦特的名字格外醒目，而布朗也不遑多让。在财富、进取心和仁慈方面，这些蒙特利尔苏格兰人地位崇高，如唐纳德·A·史密斯爵士、乔治·斯蒂芬斯爵士和邓肯·麦金泰尔。 ↩︎
+蓟花环绕枫树，苏格兰的儿子们将他们的名字深深地刻在加拿大的历史中。麦克唐纳、麦肯齐、卡梅伦和莫瓦特的名字格外醒目，而布朗也不遑多让。在财富、进取心和仁慈方面，这些蒙特利尔苏格兰人地位崇高，如唐纳德·A·史密斯爵士、乔治·斯蒂芬斯爵士和邓肯·麦金太尔。 ↩︎
 
 ===Original===
 
@@ -25774,7 +28225,7 @@ The most celebrated lady traveller in Britain is Miss Cumming, a niece of the Li
 
 - 
 
-英国最著名的女性旅行家是卡明小姐，她是‘猎狮人’的侄女。她写了好几卷关于她在远方土地旅行的书。 ↩︎
+英国最著名的女性旅行家是卡明小姐，她是“猎狮人”的侄女。她写了好几卷关于她在远方土地旅行的书。 ↩︎
 
 ===Original===
 
@@ -25846,7 +28297,7 @@ Mr. James Sinclair of this town has written a fine piece remonstrating against t
 
 - 
 
-本镇的詹姆斯·辛克莱先生写了一篇优秀的文章，反对将华莱士之剑从其古老的安身之所——丹巴顿城堡移走。 ↩︎
+本镇的詹姆斯·辛克莱先生写了一篇优秀的文章，反对将华莱士之剑从其古老的安身之所——邓巴顿城堡移走。 ↩︎
 
 ===Original===
 
@@ -25882,7 +28333,7 @@ Though we have described the above cheese as mighty, yet it did not contain a si
 
 - 
 
-虽然我们将上述奶酪描述为巨大，但它并没有包含一只小虫（mite，双关语，既指‘微小’也指‘小虫’）。已故的丹尼尔·费桑对这种巨大的奶酪以及推广奶酪工厂深感兴趣，他变得富有并在伍德斯托克去世。罗伯特·费西先生是哈里斯先生工厂的奶酪制造者，当时正是制造巨型奶酪的时候。 ↩︎
+虽然我们将上述奶酪描述为巨大，但它并没有包含一只小虫（mite，双关语，既指“微小”也指“小虫”）。已故的丹尼尔·费森对这种巨大的奶酪以及推广奶酪工厂深感兴趣，他变得富有并在伍德斯托克去世。罗伯特·费西先生是哈里斯先生工厂的奶酪制造者，当时正是制造巨型奶酪的时候。 ↩︎
 
 ===Original===
 
@@ -25906,7 +28357,7 @@ That enterprising Scotsman, Duncan McIntyre, of Montreal, was the first enthusia
 
 - 
 
-那位富有进取心的苏格兰人，蒙特利尔的邓肯·麦金泰尔，是上述矿山第一位热心的推动者，他与D. A. 史密斯爵士和乔治爵士（现为史蒂文勋爵）共同修建了加拿大太平洋铁路。 ↩︎
+那位富有进取心的苏格兰人，蒙特利尔的邓肯·麦金太尔，是上述矿山第一位热心的推动者，他与D. A. 史密斯爵士和乔治爵士（现为史蒂文勋爵）共同修建了加拿大太平洋铁路。 ↩︎
 
 ===Original===
 

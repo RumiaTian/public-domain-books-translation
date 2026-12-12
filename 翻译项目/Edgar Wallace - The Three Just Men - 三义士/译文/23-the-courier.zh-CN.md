@@ -22,7 +22,7 @@ Mr. Washington very frankly admitted that he couldn’t account for it at all, 
 ===Chinese===
 华盛顿先生坦率得很，承认自己全然解释不了；莱昂嘿然一笑。
 
-「我解释得了。」他说。「不但如此，那手法是怎么弄的，我摸得一清二楚。
+「我解释得了。」他说。「不但如此，那手法是怎么弄的，我摸得一清二楚。」
 
 ===Original===
 “Great snakes!” gasped Washington in amazement. “Then why don’t you tell the police?”
@@ -219,7 +219,7 @@ The American thought.
 
 Mr. Washington obeyed, and with a small pair of scissors Manfred cut a slit in the lining and slipped the letter in. Then, to the American’s astonishment, Leon produced a rolled housewife, threaded a needle with extraordinary dexterity, and for the next five minutes the snake-hunter watched the deft fingers stitching through paper and lining. So skilfully was the slit sewed that Elijah Washington had to look twice to make sure where the lining had been cut.
 ===Chinese===
-曼弗雷德打开墙内保险柜，取出一只长信封。信封上写着「**葡萄牙殖民地大臣阿尔瓦兹·曼努埃尔·伊·辛特拉先生（Senhor Alvaz Manuel y Cintra, Minister of Colonies）**」，封得严严实实。
+曼弗雷德打开墙内保险柜，取出一只长信封。信封上写着「葡萄牙殖民地大臣阿尔瓦兹·曼努埃尔·伊·辛特拉先生（Senhor Alvaz Manuel y Cintra, Minister of Colonies）」，封得严严实实。
 
 「我要你把这只信封亲手放到辛特拉先生手里。那一头你不会为难，因为自有人恭候。」他说。「你打算就穿这套衣裳上路？」
 

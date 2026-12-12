@@ -20,8 +20,6 @@ Yet it was a territory which tempted exploration with alluring vistas. Kennaston
 
 然而这地界却以诱人的远景引人探胜。肯纳斯顿向来是「很爱读书的」——只要有空的话——他太太惯于用一种半是屈尊、半是抱歉的口吻如此宣称。凯思琳·肯纳斯顿在从前穷困的岁月里，高声背诵过太多东挪西借来的文学格言，对文学这档子事早已不存好感。
 
-你或许还记得：她前夫去世后的那几年，凯思琳·埃普斯·索马雷兹（Kathleen Eppes Saumarez）曾在各妇女俱乐部之间当讲师，挣一点朝不保夕的面包黄油，又多少算投身过新闻业，主要是当当代文学的评论者。对一切书籍，她由此养成了经久不消的厌恶。尤其是，我想，她痛恨那两卷「林间故事」——那是她在窘迫岁月里，从自己为《利奇菲尔德信使先驱报》（*Lichfield Courier-Herald*）主持的妇女版上辑成的，专为那见异思迁的大众读者而辑；那时的读者，曾以一种无可估量的万众一心，追读棕熊巴祖（Bazoo the Bear）、貂穆什瓦（Mooshwa the Mink）及其他「荒野公民们」的生平——那种举世一致的齐整，今天也许专留给乐观孤儿的传记，明天又转向心灵高尚、揣着金子般心的名妓们的私密内史（*vies intimes*）了。……总而言之，出于种种缘故，肯纳斯顿太太对于书籍这种艺术的表现，坦白说，比一般还算诚实的、不把书当财源的女人，还要更不放在心上。
-
 ===Original===
 
 As possibly you may recall, for some years after the death of her first husband, Kathleen Eppes Saumarez had earned precarious bread and butter as a lecturer before women’s clubs, and was more or less engaged in journalism, chiefly as a reviewer of current literature. For all books she had thus acquired an abiding dislike. In particular, I think, she loathed the two volumes of “woodland tales” collected in those necessitous years, from her Woman’s Page in the *Lichfield Courier-Herald*, for the fickle general reading-public, which then used to follow the life-histories of Bazoo the Bear and Mooshwa the Mink, and other “citizens of the wild,” with that incalculable unanimity which today may be reserved for the biographies of optimistic orphans, and tomorrow veers to *vies intimes* of high-minded courtesans with hearts of gold.﻿ ﻿… In fine, through a variety of reasons, Mrs. Kennaston quite frankly cared even less for books, as manifestations of art, than does the average tolerably honest woman to whom books do not represent a source of income.
@@ -36,11 +34,12 @@ And you may or may not remember, likewise, what Kennaston wrote, about this time
 
 ===Chinese===
 
+你或许还记得：她前夫去世后的那几年，凯思琳·埃普斯·索马雷兹（Kathleen Eppes Saumarez）曾在各妇女俱乐部之间当讲师，挣一点朝不保夕的面包黄油，又多少算投身过新闻业，主要是当当代文学的评论者。对一切书籍，她由此养成了经久不消的厌恶。尤其是，我想，她痛恨那两卷「林间故事」——那是她在窘迫岁月里，从自己为《利奇菲尔德信使先驱报》（*Lichfield Courier-Herald*）主持的妇女版上辑成的，专为那见异思迁的大众读者而辑；那时的读者，曾以一种无可估量的万众一心，追读棕熊巴祖（Bazoo the Bear）、貂穆什瓦（Mooshwa the Mink）及其他「荒野公民们」的生平——那种举世一致的齐整，今天也许专留给乐观孤儿的传记，明天又转向心灵高尚、揣着金子般心的名妓们的私密内史（*vies intimes*）了。……总而言之，出于种种缘故，肯纳斯顿太太对于书籍这种艺术的表现，坦白说，比一般还算诚实的、不把书当财源的女人，还要更不放在心上。
 你或许记得、也或许不记得，肯纳斯顿大约就在这时候，在《爱慕艾莉森的男人们》（*Men Who Loved Alison*）的卷尾跋语里写下的那些话。如今我对作者的了解加深了，那里面的有些句子，至少在我读来，有了更重的分量：
 
 「我以为，谁也消受不起没有书的日子，除非他十分确信，他自己的时代和他自己的人格，便是可以想见的最好；而对于这一类人，最迫切的需要当然不是幽居图书馆，而是幽居疗养院。」
 
-「相反，正是为了那广大的多数——他们既嗜好旅行，又厌恶离家——书才被天大的凑巧发明了出来，好驳倒地理与历书的种种限制。于是，从托勒密诸王到卡佩诸王，从西西里春晓的微明，到蒙福孔绞架更丑陋的阴影，中间只隔一页书的翻动，一次在忒奥克里托斯（Theocritus）与维庸（Villon）之间的取舍。从希罗多图（Herodotus）笔下的雅典到圣西门（St.-Simon）笔下的凡尔赛，从内沙布尔（Naishapur）到《克兰福德》（*Cranford*），旅行得一样快。的确，凡曾沐过日光的一切时代与一切国土，都托古腾堡（Gutenberg）的恩典，向探胜者同样敞开；移身希腊或罗马或波斯或芝加哥，同样都只是一转眼的事。再说，阿瓦隆、俄古癸亚（Ogygia）与泰莱姆（Theleme）诸岛也永远可通，魔法窗扉随手便开，正开向海滨波希米亚的浪涛。因为唯有扶手椅上的旅行者，独自享有纪年与地理的解放——那纪年与地理，从未因实际存在过而遭磨损。……
+「相反，正是为了那广大的多数——他们既嗜好旅行，又厌恶离家——书才被天大的凑巧发明了出来，好驳倒地理与历书的种种限制。于是，从托勒密诸王到卡佩诸王，从西西里春晓的微明，到蒙福孔绞架更丑陋的阴影，中间只隔一页书的翻动，一次在忒奥克里托斯（Theocritus）与维庸（Villon）之间的取舍。从希罗多图（Herodotus）笔下的雅典到圣西门（St.-Simon）笔下的凡尔赛，从内沙布尔（Naishapur）到《克兰福德》（*Cranford*），旅行得一样快。的确，凡曾沐过日光的一切时代与一切国土，都托古腾堡（Gutenberg）的恩典，向探胜者同样敞开；移身希腊或罗马或波斯或芝加哥，同样都只是一转眼的事。再说，阿瓦隆、俄古癸亚（Ogygia）与泰莱姆（Theleme）诸岛也永远可通，魔法窗扉随手便开，正开向海滨波希米亚的浪涛。因为唯有扶手椅上的旅行者，独自享有纪年与地理的解放——那纪年与地理，从未因实际存在过而遭磨损。
 
 「漫游黄金的国度，还有一样全然无可估量的好处：在那边，一个人的人格是违禁品。但丁（Dante）放我们自由出入地狱与天堂，是附有定规的条件的：我们须对形形色色的文艺复兴时代的意大利人付出真实的爱憎——这些人的血肉功业，如今已需脚注三言两语的考释了；同样，雪莱（Shelley）引我们登临的那些高级欢乐，其门票便是把一种临时的重要性记在云朵与云雀的账上——让我们清醒地承认——若不带偏心，我们是决不会给它们这份重要性的。旅行者在这半个钟头里，已把自己的人格换成了向导的人格：文学大路上的规矩便是如此，一条极必要的交通条例；况且，只要我们中间的许多人，总的说来，确实不及但丁或雪莱——或索福克勒斯（Sophocles），或萨克雷（Thackeray），甚至莎士比亚（Shakespeare）——这番掉换也未必全然是亏本的买卖。……」
 

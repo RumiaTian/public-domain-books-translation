@@ -6,8 +6,6 @@
 ===Chinese===
 > 大约经过 0.1 毫秒（一秒的万分之一）后，火球半径约为 45 英尺，温度在 300,000 摄氏度上下。此刻，在 100,000 码（5.7 英里）外观测，其亮度约为地表所见太阳的 100 倍……爆炸后不到一秒，火球便急速膨胀至 450 英尺的最大半径。（译注：出自 1950 年《原子武器的效应》。）
 
----
-
 ===Original===
 Brother, that was all we needed to make everybody but Kaby and the two E.T.s start yelping at once, me included. It may seem strange that Change People, able to whiz through time and space and roust around outside the cosmos and knowing at least by hearsay of weapons a billion years in the future, like the Mindbomb, should panic at being shut in with a little primitive mid-20th Century gadget. Well, they feel the same as atomic scientists would feel if a Bengal tiger were brought into their laboratory, neither more nor less scared.
 
@@ -39,8 +37,6 @@ I’d never talked with anyone from a Place that had been Introverted.
 我的心智抽了一下，因为内闭一个场所，比钻狐狸洞还糟上好几级。按说法，它不光要把门关得死紧，还要落锁——连变更之风都透不进来——把场所从宇宙上整个砍断。
 
 我从没跟哪个内闭过的场所里出来的人说过话。
-
----
 
 ===Original===
 Mark dumped Phryne off his lap and ran after Maud. The Greek Ghostgirl, quite solid now, looked around with sleepy fear and fumbled her apple-green chiton together at the throat. She wrenched my attention away from everyone else for a moment, and I couldn’t help wondering whether the person or Zombie back in the cosmos, from whose lifeline the Ghost has been taken, doesn’t at least have strange dreams or thoughts when something like this happens.
@@ -83,8 +79,6 @@ Then my fat friend from Lynn Regis looked real distraught at the Void and bluste
 
 ===Chinese===
 随后，我这位来自雷吉斯林恩（即金斯林）的胖朋友望着虚空，一脸真正的心乱如麻，冲着不特定的谁大放厥词：「皇天啊，你们以为我会背叛主上、开蜘蛛方的小差，像只跑乏了的狐狸钻进洞去，还把洞口拖塌在身后吗？这等怯懦，瘟死它！是谁出的这主意？内闭可不是走投无路才使的招。没有命令、监督和钦准，它就意味着完蛋。想想看，要是卡比呼救之前我就内闭了，嘿？」
-
----
 
 ===Original===
 His warrior maid nodded with harsh approval and he noticed it and shook his free hand at her and scolded her, “Not that I say yea to your mad plan for that Devil’s casket, you half-clad lackwit. And yet to jettison. … Oh, ye gods, ye gods—” he wiped his hand across his face—“grant me a minute in which I may think!”
@@ -130,8 +124,6 @@ He stabbed a finger at Kaby. She nodded.
 
 「第二个问题。屋里有锁匠吗？」
 
----
-
 ===Original===
 For all Bruce’s easiness, he was watching us like a golden eagle and he caught Beau’s and Maud’s affirmatives before they had a chance to explain or hedge them and said, “That’s very good. Under certain circumstances, you two’d be the ones to go to work on the chest. But before we consider that, there’s Question Three: Is anyone here an atomics technician?”
 
@@ -140,7 +132,7 @@ That one took a little conversation to straighten out, Illy having to explain th
 ===Chinese===
 别看布鲁斯一派松弛，他拿眼睛扫我们扫得像只金雕，博和莫德的应声还没来得及解释或找补，就被他捉住了，他说：「很好。在某些情况下，动手开箱的就该是你们二位。可在考虑这个之前，还有第三个问题：在座有谁是原子技师吗？」
 
-这个问题费了点口舌才理清：伊尔利不得不解释，没错，早期月球人是有原子能的——他们不就是拿它把星球上的生命炸了个精光、炸出那许多狰狞的环形山吗？——可是不，他不算技师，他是个「事物师」（thinger）（起先我还当是他的吱吱匣漏了风）；什么是事物师？——呃，事物师就是用一种实在没法描述的方式操持事物的人；可是不，你没法「事物」原子能；这想法荒唐透顶，所以他当不成原子事物师；这字眼比自相矛盾还糟，真是的！——与此同时，七观凭着比月球人晚了两千个千年的优势哼了几声，大意是：他们那个文化压根不正经用什么能，就是扭着时空搬半人羊什么的，「实在不成，就想着挪。可在虚空里想不动，倒霉催的。得有——俺也说不清啥。反正没有。」
+这个问题费了点口舌才理清：伊尔利不得不解释，没错，早期月球人是有原子能的——他们不就是拿它把星球上的生命炸了个精光、炸出那许多狰狞的环形山吗？——可是不，他不算技师，他是个「事物师」（thinger）（起先我还当是他的吱吱匣漏了风）；什么是事物师？——呃，事物师就是用一种实在没法描述的方式操持事物的人；可是不，你没法「事物」原子能；这想法荒唐透顶，所以他当不成原子事物师；这字眼比自相矛盾还糟，真是的！——与此同时，七观凭着比月球人晚了两千个千年（译注：原文作 two-thousand-millennia，字面为两百万年，疑为作者笔误，据第 4 章双方实相隔二十亿年）的优势哼了几声，大意是：他们那个文化压根不正经用什么能，就是扭着时空搬半人羊什么的，「实在不成，就想着挪。可在虚空里想不动，倒霉催的。得有——俺也说不清啥。反正没有。」
 
 ===Original===
 “So we don’t have an A-tech,” Bruce summed up, “which makes it worse than useless, downright dangerous, to tamper with the chest. We wouldn’t know what to do if we did get inside safely. One more question.” He directed it toward Sid. “How long before we can jettison anything?”
@@ -165,8 +157,6 @@ His smile blinked out like a light and he took a couple of steps up and down the
 他的笑像灯一样啪地灭了，他在吧台上来回踱了两趟，像在丈量自己名下的地盘。两三只鸡尾酒杯飞出去摔得脆响，他却似乎没觉察，我们也几乎没觉察。他挨个盯视我们每一个人的那副样子，瘆得慌。我们不得不仰起头。他那张脸的背后，笔直的金发在脸侧撩动，再往后，就只有虚空。
 
 「好，那么，」他忽而又重复一遍。「我们是十二个蜘蛛方的人，加两位幽灵，有的是时间聊上一聊，我们又全在同一条血淋淋的船上，打着同一场血淋淋的仗，所以谈的是什么，人人心里有数。这话题我前一阵提过一回，可那时我为一只手套上了火，闹成了一个大笑话。好啊！可现在，手套摘下来了！」（译注：英语 the gloves are off，习语「动真格了」，此处与布鲁斯那对手套正相映成趣。）
-
----
 
 ===Original===
 Bruce ripped them out of his belt where they’d been tucked and slammed them down on the bar, to be kicked off the next time he paced back and forth, and it wasn’t funny.
@@ -198,8 +188,6 @@ He threw out his arms against the Void. “And knowing all that, it’s doubly s
 
 「哦，这日子是甜的，没错，可我要问你们——」说到这里，他的眼睛又飞快地把我们挨个扎了一遍——「我问的是，它把我们做成了什么。我说了，我一直在得到一幅全新的图景：我的生活曾经是什么样；倘若有过连我们魔鬼都做不出的那种改动，它本可以是什么样；以及它现在是什么样。我一直看着我们大家方才对种种事件的反应——对圣彼得堡的消息，对这位克里特军官讲得那样美的故事——只是她要讲的并不美——尤其对那口血淋淋的炸弹箱。而我只想问你们每一个人：你被做成什么样了？」
 
----
-
 ===Original===
 He stopped his pacing and stuck his thumbs in his belt and seemed to be listening to the wheels turning in at least eleven other heads—only I stopped mine pretty quick, with Dave and Father and the Rape of Chicago coming up out of the dark on the turn and Mother and the Indiana Dunes and Jazz Limited just behind them, followed by the unthinkable thing the Spider doctor had flicked into existence when I flopped as a nurse, because I can’t stand that to be done to my mind by anybody but myself.
 
@@ -209,8 +197,6 @@ I stopped them by using the old infallible Entertainers’ gimmick, a fast surve
 他停下踱步，两个拇指别进腰带，像在侧耳听至少另外十一颗脑袋里齿轮的转动——只是我那颗很快就刹了闸，因为戴夫、父亲，还有芝加哥浩劫，正从黑暗里随转盘转上来，母亲、印第安纳沙丘和「爵士特快」紧随其后，最后压轴的，是那位蜘蛛医生在我护士生涯砸锅时啪嗒一声变出来的那件不可想象之物——因为我没法容忍任何人这样摆弄我的脑子，除了我自己。
 
 我用招待员那套百试百灵的老把戏刹住了它们：飞快检阅一遍天底下最有意思的话题——别人的麻烦。
-
----
 
 ===Original===
 Offhand, Beau looked as if he had most troubles, shamed by his boss and his girl given her heart to a Soldier; he was hugging them to himself very quiet.

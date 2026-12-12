@@ -60,8 +60,6 @@ Having assured himself that all was well, Steve made up a similar nest for himse
 
 确认一切妥当之后，史蒂夫照式照样给自己也铺了一个窝，脱掉上衣和鞋，钻进毯子底下。五分钟后，一阵有节奏的鼾声宣告：大自然战胜了康涅狄格做工最糟糕的床铺之一的全部不适。
 
----
-
 ===Original===
 
 The sun was high when Steve woke. He rose stiffly and went into the other room. William Bannister still slept.

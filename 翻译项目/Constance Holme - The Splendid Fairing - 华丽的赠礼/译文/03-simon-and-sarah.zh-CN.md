@@ -1,4 +1,4 @@
-## Part / 部分
+## Part / 部
 
 ===Original===
 I Simon and Sarah

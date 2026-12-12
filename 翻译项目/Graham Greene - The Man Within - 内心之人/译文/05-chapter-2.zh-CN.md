@@ -212,7 +212,8 @@ He came close to her and put his hands upon her arms and pulled her close to him
 A splash of water from an overfull pail interrupted her. Footsteps sounded almost at the threshold of the door. “You must invent things,” she said. “What more is there? I must have forgotten﻿—”
 
 ===Chinese===
-他凑近她，两手抓住她的胳膊，把她往自己跟前带。“听我说，”他说，“我有危险。我宁可杀了那个老太婆——管她是谁——也不愿在肖勒姆让人嚼舌头。我是个懦夫，你明白吗，杀了她，总比杀那个追来的人容易。这一回，你肯让我藏起来了吧？”他一松手，她便挣开身子。“总还有别的法子，”她说。忽然她飞快地讲起来：“你是我哥哥，明白吗？上礼拜你听说他快不行了，不放心我一个人，便赶了来。”说完她微微做了个怪相，像被什么怪口味到似的。
+
+他凑近她，两手抓住她的胳膊，把她往自己跟前带。“听我说，”他说，“我有危险。我宁可杀了那个老太婆——管她是谁——也不愿在肖勒姆让人嚼舌头。我是个懦夫，你明白吗，杀了她，总比杀那个追来的人容易。这一回，你肯让我藏起来了吧？”他一松手，她便挣开身子。“总还有别的法子，”她说。忽然她飞快地讲起来：“你是我哥哥，明白吗？上礼拜你听说他快不行了，不放心我一个人，便赶了来。”说完她微微做了个怪相，像尝到了什么坏味道似的。
 
 一只漫出桶沿的水桶泼出一串水声，打断了她。脚步声几乎已经响在门槛上。“你得跟着编，”她说，“还有什么？我准是漏了什么——”
 
@@ -314,9 +315,10 @@ Mrs. Butler had left the door open and through it he could see clearly in sunli
 “They’ll be fetching him,” she said, “at eleven,” and her simple sentence cleared away the last illusion of isolation. Time was here in the cottage. Clocks ticked and hands went round as everywhere else in the world. He had a sense of time rushing past him, rushing like a Gadarene swine to destruction. Time squeaked at him as it passed at an increasing pace down a steep slope. Poets had told him over and over again that life was short. Now for the first time he knew it as a vital fact. He longed for peace and beauty, and the minutes were flying by, and he was still a fugitive, with mind muddled, obscured by fear of death.
 
 ===Chinese===
+
 “这葬礼几点办？”安德鲁斯问道，突兀而近乎粗鲁地转过身去，把后背留给巴特勒夫人。他清清楚楚地觉出，背后的她惊讶地抬起头来，正用精明的眼光把他掂量。他发现姑娘已经走到门口，便跟了过去，心里一松——巴特勒夫人的好奇心也好，她那又甜美又发潮的嗓音也好，能撇下一会儿是一会儿。“这葬礼几点办？”他又问了一遍。
 
-“他们来接他，”她说，“十一点钟。”她这句简简单单的话，扫除了与世隔绝的最后一点幻象。时间就在这小屋里。钟在嘀嗒，针在盘上转，同世上任何地方没有两样。他觉出时间正从身边飞驰而过，像格拉森的猪群（典出《圣经》，附魔的猪群冲崖投海）争先恐后地冲向毁灭。时间顺着陡坡越溜越快，一路尖啸着从他身旁擦过。诗人们翻来覆去地告诉他，人生苦短；直到此刻他才头一遭把它当成一条性命攸关的事实。他渴望安宁与美，分钟却在飞逝，而他依旧是个亡命者，脑子里一团糨糊，被对死亡的恐惧蒙蔽着。
+“他们来接他，”她说，“十一点钟。”她这句简简单单的话，扫除了与世隔绝的最后一点幻象。时间就在这小屋里。钟在嘀嗒，针在盘上转，同世上任何地方没有两样。他觉出时间正从身边飞驰而过，像格拉森的猪群（Gadarene swine）争先恐后地冲向毁灭。时间顺着陡坡越溜越快，一路尖啸着从他身旁擦过。诗人们翻来覆去地告诉他，人生苦短；直到此刻他才头一遭把它当成一条性命攸关的事实。他渴望安宁与美，分钟却在飞逝，而他依旧是个亡命者，脑子里一团糨糊，被对死亡的恐惧蒙蔽着。
 
 ===Original===
 “Shall we be alone?” he asked, his voice a mixture of longing and apprehension.

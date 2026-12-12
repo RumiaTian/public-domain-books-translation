@@ -26,9 +26,10 @@
 “Undoubtedly; and it is in the servants’ hall that your services will be required. The thieves, whoever they were, were perfectly cognizant of the ways of the house. Lady Cathrow’s jewellery was kept in a safe in her dressing-room, and as the dressing-room was over the dining-room, Sir George was in the habit of saying that it was the ‘safest’ room in the house. (Note the pun, please; Sir George is rather proud of it.) By his orders the window of the dining-room immediately under the dressing-room window was always left unshuttered and without blind during dinner, and as a full stream of light thus fell through it on to the outside terrace, it would have been impossible for anyone to have placed a ladder there unseen.”
 
 ===Chinese===
+
 “那么，您的疑心是落在仆人们身上了？”
 
-“毫无疑问；而要借重的，正是您在仆人饭厅里头的那番本事。无论窃贼是谁，他们对这宅子的情形都了如指掌。卡斯罗夫人的珠宝，平日收在她更衣室内的一只保险箱里；由于更衣室正位于餐厅楼上，乔治·卡斯罗爵士惯常说，那是全宅“最保险（safest）”的一间屋子。（请注意这个双关，爵士对它颇为得意。）按他的吩咐，就在更衣室窗子正下方的那扇餐厅窗户，每逢用餐时总不落百叶、不拉窗帘，于是一整束灯光便由此倾泻到外面的露台上，谁也不可能在那里架起梯子而不被发觉。”
+“毫无疑问；而要借重的，正是您在仆人饭厅里头的那番本事。无论窃贼是谁，他们对这宅子的情形都了如指掌。卡斯罗夫人的珠宝，平日收在她更衣室内的一只保险箱里；由于更衣室正位于餐厅楼上，乔治·卡斯罗爵士惯常说，那是全宅‘最保险（safest）’的一间屋子。（请注意这个双关，爵士对它颇为得意。）按他的吩咐，就在更衣室窗子正下方的那扇餐厅窗户，每逢用餐时总不落百叶、不拉窗帘，于是一整束灯光便由此倾泻到外面的露台上，谁也不可能在那里架起梯子而不被发觉。”
 
 ===Original===
 “I see from the newspapers that it was Sir George’s invariable custom to fill his house and give a large dinner on Christmas Eve.”
@@ -90,11 +91,12 @@ Ebenezer Dyer was not, as a rule, given to enthusiasm; but he would at times wax
 “Too much of a lady, do you say?” he would say to anyone who chanced to call in question those qualifications. “I don’t care twopence-halfpenny whether she is or is not a lady. I only know she is the most sensible and practical woman I ever met. In the first place, she has the faculty﻿—so rare among women﻿—of carrying out orders to the very letter: in the second place, she has a clear, shrewd brain, unhampered by any hard-and-fast theories; thirdly, and most important item of all, she has so much common sense that it amounts to genius﻿—positively to genius, sir.”
 
 ===Chinese===
+
 大约五六年前，命运之轮猛地一转，洛芙迪被抛到了世上，身无分文，几乎举目无亲。她发觉自己没有任何可拿来谋生的才艺，索性不顾世俗成规，为自己择了一门职业，这门职业把她与从前的交游、与她原有的社会地位，一刀两断。五六年间，她在自己这一行的底层耐着性子苦苦熬着；后来，机缘——说得更确切些，是一桩错综复杂的刑事案件——使她得以接近林奇大院那家蒸蒸日上的侦探事务所那位经验丰富的所长。他很快就看出了她是块什么材料，于是把更高一等的差事派到她手里——那些差事，既给他也给洛芙迪，同样带来了报酬与声名的双丰收。
 
 埃比尼泽·戴尔照例不是个容易激动的人；可一谈起布鲁克小姐对她所选这门行当的资质，他有时也会滔滔不绝、赞不绝口。
 
-“您说她太像个上流女士了？”遇到有人碰巧质疑起这些资质，他便会对那人说道，“她是不是女士，我半个两便士都不在乎。我只知道，她是我所见过的最明白事理、最讲求实际的女人。其一，她有一种在女人中间殊为罕见的天赋——能够一字不差地照命令办事；其二，她头脑清醒、精明，不受任何僵化成见的束缚；其三，也是最重要的一点，她的常识丰富到了近乎天才的地步——货真价实的天才，先生。”
+“您说她太像个上流女士了？”遇到有人碰巧质疑起这些资质，他便会对那人说道，“她是不是女士，我连两便士半都不在乎。我只知道，她是我所见过的最明白事理、最讲求实际的女人。其一，她有一种在女人中间殊为罕见的天赋——能够一字不差地照命令办事；其二，她头脑清醒、精明，不受任何僵化成见的束缚；其三，也是最重要的一点，她的常识丰富到了近乎天才的地步——货真价实的天才，先生。”
 
 ===Original===
 But although Loveday and her chief as a rule, worked together upon an easy and friendly footing, there were occasions on which they were wont, so to speak, to snarl at each other.
@@ -586,9 +588,10 @@ Loveday was stirring early the next morning, and the eight o’clock train for W
 “Cracker fired. Am just starting for Wreford. Will wire to you from there. L. B.”
 
 ===Chinese===
+
 那一夜，全宅上下熬到很晚，却从四面八方都未得到斯特凡妮的半点消息。贝茨先生已向乔治爵士力陈，为这姑娘大张旗鼓地四处搜捕未免失策，搜捕之声万一传到她耳中，反倒会把她吓住，不敢去同他乐于一口认定的那个“同伙”会合。
 
-“我们要悄悄地跟住她，乔治爵士，像影子跟住人那样悄无声息，”他曾慷慨激昂地说，“这样我们便能撞见这两人，我深信还能撞见他们那批赃物。”乔治爵士这边，也把贝茨先生的这番意思转告给了全宅上下；若不是洛芙迪一早黄昏时分派人给小霍尔特送了口信，宅子外面怕是没有一个人会知道斯特凡妮失踪的事。
+“我们要悄悄地跟住她，乔治爵士，像影子跟住人那样悄无声息，”他曾慷慨激昂地说，“这样我们便能撞见这两人，我深信还能撞见他们那批赃物。”乔治爵士这边，也把贝茨先生的这番意思转告给了全宅上下；若不是洛芙迪傍晚时分便派人给小霍尔特送了口信，宅子外面怕是没有一个人会知道斯特凡妮失踪的事。
 
 第二天清早，洛芙迪便起身了，八点钟开往雷福德的那班火车上，便有了她这个乘客。动身之前，她给林奇大院的所长发了一封电报。电文读起来颇为古怪，如下：——
 
@@ -948,11 +951,12 @@ Loveday expressed her satisfaction with the programme that Mr. Griffiths had ske
 “The footing on which he and Sandy stood towards each other, and the terrible scene that occurred between them only the day before the murder,” answered Griffiths, promptly. “Nothing of this, however, was elicited at the inquest, where a very fair face was put on Sandy’s relations with the whole of the Craven family. I have subsequently unearthed a good deal respecting the private life of Mr. Harry Craven, and, among other things, I have found out that on the night of the murder he left the house shortly after ten o’clock, and no one, so far as I have been able to ascertain, knows at what hour he returned. Now I must draw your attention, Miss Brooke, to the fact that at the inquest the medical evidence went to prove that the murder had been committed between ten and eleven at night.”
 
 ===Chinese===
+
 洛芙迪对格里菲思先生替她筹划的这番安排表示满意，随后她也有几个问题要问。
 
 “告诉我，”她说，“当初是什么让你头一个疑心到小克雷文头上的？”
 
-“他和桑迪之间彼此相处的 footing，以及就在凶案前一天两人之间那场大闹，”格里菲思干脆利落地答道，“不过这些在死因研讯上半点都没有问出来——在那儿，桑迪和克雷文一家上下的关系，被粉饰得相当体面。我后来又挖出不少关于哈里·克雷文（Harry Craven）私生活的底细，其中有一条：凶案当晚他十点刚过便出了宅子，而据我所能查证的，没有一个人知道他几时回来的。布鲁克小姐，现在我得提醒你注意一个事实：研讯上的医学证词表明，凶案发生在夜里十点至十一点之间。”
+“他和桑迪之间彼此相处的那种关系，以及就在凶案前一天两人之间那场大闹，”格里菲思干脆利落地答道，“不过这些在死因研讯上半点都没有问出来——在那儿，桑迪和克雷文一家上下的关系，被粉饰得相当体面。我后来又挖出不少关于哈里·克雷文（Harry Craven）私生活的底细，其中有一条：凶案当晚他十点刚过便出了宅子，而据我所能查证的，没有一个人知道他几时回来的。布鲁克小姐，现在我得提醒你注意一个事实：研讯上的医学证词表明，凶案发生在夜里十点至十一点之间。”
 
 ===Original===
 “Do you surmise, then, that the murder was a planned thing on the part of this young man?”
@@ -982,11 +986,14 @@ Loveday expressed her satisfaction with the programme that Mr. Griffiths had ske
 “Undoubtedly. And, as if to give colour to the gravity of the case, Mrs. Craven sent a message down to the servants, that if any of them were afraid of the infection they could at once go to their homes. Several of the maids, I believe, took advantage of her permission, and packed their boxes. Miss Craven, who is a delicate girl, was sent away with her maid to stay with friends at Newcastle, and Mrs. Craven isolated herself with her patient in one of the disused wings of the house.”
 
 ===Chinese===
+
 “替他看病的大夫是谁？”
 
-“一个叫沃特斯（Waters）的；据传医术平平，无疑他也觉得能被请到特罗伊特山是莫大的荣幸。克雷文家似乎并没有家庭医生。克雷文夫人凭她那点传教的阅历，自己就半个是大夫了，除非遇到万分危急的关头，否则从不请医。那证明书，想必是合乎规矩的吧？
+“一个叫沃特斯（Waters）的；据传医术平平，无疑他也觉得能被请到特罗伊特山是莫大的荣幸。克雷文家似乎并没有家庭医生。克雷文夫人凭她那点传教的阅历，自己就半个是大夫了，除非遇到万分危急的关头，否则从不请医。”
 
-那是自然。而且，像是为了给这病的凶险添几分可信的颜色，克雷文夫人还传话下去给仆人们，说她们谁要是怕染上病，大可立刻回家去。我相信好几个女仆都借了她这个恩准，收拾箱笼走了。克雷文小姐本是个娇弱的姑娘，带着她的贴身女仆被送去纽卡斯尔（Newcastle）的朋友家借住，而克雷文夫人则与她的病人一同隔绝在宅子一处闲置不用的侧厢里。”
+“那证明书，想必是合乎规矩的吧？”
+
+“那是自然。而且，像是为了给这病的凶险添几分可信的颜色，克雷文夫人还传话下去给仆人们，说她们谁要是怕染上病，大可立刻回家去。我相信好几个女仆都借了她这个恩准，收拾箱笼走了。克雷文小姐本是个娇弱的姑娘，带着她的贴身女仆被送去纽卡斯尔（Newcastle）的朋友家借住，而克雷文夫人则与她的病人一同隔绝在宅子一处闲置不用的侧厢里。”
 
 ===Original===
 “Has anyone ascertained whether Miss Craven arrived at her destination at Newcastle?”
@@ -1074,9 +1081,10 @@ It was about three o’clock in the afternoon when Loveday drove in through the 
 The park and pleasure-grounds of Troyte’s Hill were extensive, and the house itself was a somewhat imposing red brick structure, built, possibly, at the time when Dutch William’s taste had grown popular in the country. Its frontage presented a somewhat forlorn appearance, its centre windows—a square of eight—alone seeming to show signs of occupation. With the exception of two windows at the extreme end of the bedroom floor of the north wing, where, possibly, the invalid and his mother were located, and two windows at the extreme end of the ground floor of the south wing, which Loveday ascertained subsequently were those of Mr. Craven’s study, not a single window in either wing owned blind or curtain. The wings were extensive, and it was easy to understand that at the extreme end of the one the fever patient would be isolated from the rest of the household, and that at the extreme end of the other Mr. Craven could secure the quiet and freedom from interruption which, no doubt, were essential to the due prosecution of his philological studies.
 
 ===Chinese===
+
 下午三点钟光景，洛芙迪乘车从特罗伊特山的园门驶入，经过老桑迪丢了性命的那间门房。那是一栋小巧玲珑的村舍，爬满了五叶地锦和野生的忍冬，外表看不出丝毫曾在其中上演过的惨剧的痕迹。
 
-特罗伊特山的园林和游乐场地极为开阔，宅子本身是一座颇为气派的红砖建筑，大约是荷兰裔的威廉王那种格调在本国风行时所建。它的正面看上去颇为凄凉，唯有正中的窗户——一排八扇——似乎透出些有人居住的迹象。北厢卧室层最顶端有两扇窗子，病人和他的母亲可能就安置在那里；南厢底层最顶端也有两扇窗子，洛芙迪后来才弄清那是克雷文先生书房的窗子——除此之外，两厢竟没有一扇窗子挂着帘子或帷幔。两边的厢房都很长，不难想见，在这一头的尽头，那个发热病人得以与家中其余人隔绝开来；而在另一头的尽头，克雷文先生则可获得那份清静和不受打扰——这无疑是他安心治学、推进语文学研究所必不可少的。
+特罗伊特山的园林和游乐场地极为开阔，宅子本身是一座颇为气派的红砖建筑，大约是荷兰裔的威廉王那种格调在本国风行时所建。它的正面看上去颇为凄凉，唯有正中的窗户——八扇成一方阵——似乎透出些有人居住的迹象。北厢卧室层最顶端有两扇窗子，病人和他的母亲可能就安置在那里；南厢底层最顶端也有两扇窗子，洛芙迪后来才弄清那是克雷文先生书房的窗子——除此之外，两厢竟没有一扇窗子挂着帘子或帷幔。两边的厢房都很长，不难想见，在这一头的尽头，那个发热病人得以与家中其余人隔绝开来；而在另一头的尽头，克雷文先生则可获得那份清静和不受打扰——这无疑是他安心治学、推进语文学研究所必不可少的。
 
 ===Original===
 Alike on the house and ill-kept grounds were present the stamp of the smallness of the income of the master and owner of the place. The terrace, which ran the length of the house in front, and on to which every window on the ground floor opened, was miserably out of repair: not a lintel or doorpost, window-ledge or balcony but what seemed to cry aloud for the touch of the painter. “Pity me! I have seen better days,” Loveday could fancy written as a legend across the redbrick porch that gave entrance to the old house.
@@ -1362,11 +1370,12 @@ To this missive Loveday received, in reply, the following somewhat lengthy dispa
 “S. G.”
 
 ===Chinese===
-“我从沃特斯家出来、问出这等重要情报之后，便被一个人拦住了话头——此人在本地开着一家下等客栈，名叫麦克奎恩（McQueen）。他说有要事相告。长话短说吧，这麦克奎恩交代说，六号那天夜里，十一点刚过，哈里·克雷文便上了他的门，随身带着一件贵重的银器——一座气派的餐桌装饰架——求他据此借一百镑钱，因为他口袋里一个子儿也没有。麦克奎恩只借了他十个索维林（sovereign），如今却在一阵神经质的恐惧中跑来找我，自首说自己收了赃物，要充一回老实人！他说他留意到那位小少爷开口借钱时神色极为焦躁，还恳求他莫向任何人提起这趟造访。现在倒叫我很想知道，哈里少爷打算如何自圆其说：在最可能行凶的那个时辰，他恰恰经过了那间门房；他又打算如何摆脱这个进退两难的窘境——他在回宅子的路上再次经过门房时，竟没注意到那扇大敞的窗户，一轮满月正照在上面？
+
+“我从沃特斯家出来、问出这等重要情报之后，便被一个人拦住了话头——此人在本地开着一家下等客栈，名叫麦克奎恩（McQueen）。他说有要事相告。长话短说吧，这麦克奎恩交代说，六号那天夜里，十一点刚过，哈里·克雷文便上了他的门，随身带着一件贵重的银器——一座气派的银质花果架——求他据此借一百镑钱，因为他口袋里一个子儿也没有。麦克奎恩只借了他十个索维林（sovereign），如今却在一阵神经质的恐惧中跑来找我，自首说自己收了赃物，要充一回老实人！他说他留意到那位小少爷开口借钱时神色极为焦躁，还恳求他莫向任何人提起这趟造访。现在倒叫我很想知道，哈里少爷打算如何自圆其说：在最可能行凶的那个时辰，他恰恰经过了那间门房；他又打算如何摆脱这个进退两难的窘境——他在回宅子的路上再次经过门房时，竟没注意到那扇大敞的窗户，一轮满月正照在上面？
 
 “再附上一句！下午两三点之间我到宅子里送达逮捕令时，你务必要躲开。我不愿叫人嗅出你的职业身份，因为往后在宅子里，你说不定还能派上大用场。
 
-塞·格（S. G.）”
+“塞·格（S. G.）”
 
 ===Original===
 Loveday read this note, seated at Mr. Craven’s writing-table, with the old gentleman himself reclining motionless beside her in his easy-chair. A little smile played about the corners of her mouth as she read over again the words—“for you will most likely yet be of some use to us in the house.”
@@ -1546,7 +1555,8 @@ Loveday let him alone for a minute or so; then she had another question to ask.
 “What, old Sandy—the brute? he fell back—Ah, I remember, you said you would like to see the hammer that stopped his babbling old tongue—now didn’t you?”
 
 ===Chinese===
-“嗨，他发出了一声又长又响、凄厉可怖的吠叫，就跟一条杂种狗没两样。我倒不如不费这番事了；这一来反倒惹得那个畜生推开窗户、探出头来窥伺我，用他破锣似的嗓音说：‘老爷，这么晚了您在外头做什么？’”
+
+“嗨，它发出了一声又长又响、凄厉可怖的吠叫，就跟一条杂种狗没两样。我倒不如不费这番事了；这一来反倒惹得那个畜生推开窗户、探出头来窥伺我，用他破锣似的嗓音说：‘老爷，这么晚了您在外头做什么？’”
 
 他又瘫回椅子里，半阖着眼，语无伦次地嘟囔着。
 
@@ -1696,17 +1706,18 @@ It was a dreary November morning; every gas jet in the Lynch Court office was al
 "Nevertheless, I suppose one can't afford to leave it uninvestigated at this season of the year, with country-house robberies beginning in so many quarters," said Miss Brooke.
 
 ===Chinese===
-"眼下雷德希尔（Redhill）那边需要你去，"戴尔先生说着，从一个文件格里取出一叠卷宗。"在男人们看来，纯粹是嫌疑性质的案子，派女侦探去反倒比派男侦探更妥当，因为女侦探更不容易惹人注意。而据我所知，雷德希尔这桩案子，到目前为止还仅止于嫌疑。"
+“眼下雷德希尔（Redhill）那边需要你去，”戴尔先生说着，从一个文件格里取出一叠卷宗。“在男人们看来，纯粹是嫌疑性质的案子，派女侦探去反倒比派男侦探更妥当，因为女侦探更不容易惹人注意。而据我所知，雷德希尔这桩案子，到目前为止还仅止于嫌疑。”
 
 那是十一月一个阴沉的早晨，林奇大院（Lynch Court）事务所里每一盏煤气灯都亮着，窗外浓雾像一幅黄色帷幕，遮住了狭窄的窗子。
 
-"话虽如此，眼下四乡八镇庄园失窃的案子才刚冒头，这桩我想也不能就这么搁着不查，"布鲁克小姐说。
+“话虽如此，眼下四乡八镇庄园失窃的案子才刚冒头，这桩我想也不能就这么搁着不查，”布鲁克小姐说。
 
 ===Original===
 "No; and the circumstances in this case certainly seem to point in the direction of the country-house burglar. Two days ago a somewhat curious application was made privately, by a man giving the name of John Murray, to Inspector Gunning, of the Reigate police—Redhill, I must tell you is in the Reigate police district. Murray stated that he had been a greengrocer somewhere in South London, had sold his business there, and had, with the proceeds of the sale, bought two small houses in Redhill, intending to let the one and live in the other. These houses are situated in a blind alley, known as Paved Court, a narrow turning leading off the London and Brighton coach road. Paved Court has been known to the sanitary authorities for the past ten years as a regular fever nest, and as the houses which Murray bought—numbers 7 and 8—stand at the very end of the blind alley, with no chance of thorough ventilation, I dare say the man got them for next to nothing. He told the Inspector that he had had great difficulty in procuring a tenant for the house he wished to let, number 8, and that consequently when, about three weeks back, a lady, dressed as a nun, made him an offer for it, he immediately closed with her. The lady gave her name simply as 'Sister Monica,' and stated that she was a member of an undenominational Sisterhood that had recently been founded by a wealthy lady, who wished her name kept a secret. Sister Monica gave no references, but, instead, paid a quarter's rent in advance, saying that she wished to take possession of the house immediately, and open it as a home for crippled orphans."
 
 ===Chinese===
-"不错；而且这案子的情形，确实像是冲着庄园窃贼去的。两天前，有个自称约翰·默里（John Murray）的人，私下找上了雷盖特（Reigate）警察局的冈宁巡官（Inspector Gunning）——我得先跟您说，雷德希尔归雷盖特警区管辖。默里说，他从前在伦敦南部某处开一家蔬菜水果铺，后来把铺子盘了出去，用那笔钱在雷德希尔买下两幢小房子，打算一幢出租，一幢自住。这两幢房子坐落在一个死胡同里，名叫铺石巷（Paved Court），是从伦敦至布莱顿驿道上拐进去的一条窄巷。十年来，铺石巷在卫生当局那儿一直是有名的瘟病窝子；默里买下的七号、八号两幢房子，又正卡在这条死胡同的尽头，通风全无指望，所以我敢说，他差不多是白捡来的。他告诉巡官，他想出租的那幢——八号——一直很难寻到租客，因此大约三个星期前，有一位一身修女打扮的女士来跟他接洽租房子，他当场便应承了下来。那位女士只报了'莫妮卡嬷嬷（Sister Monica）'这个名字，自称属于一个不久前由某位阔太太创立的超宗派修女会，那位太太不愿透露姓名。莫妮卡嬷嬷没有提供任何担保人，而是预付了一个季度的房租，说她想立刻接管房子，把它办成一个收容残疾孤儿的孤儿之家。"
+
+“不错；而且这案子的情形，确实像是冲着庄园窃贼去的。两天前，有个自称约翰·默里（John Murray）的人，私下找上了雷盖特（Reigate）警察局的冈宁巡官（Inspector Gunning）——我得先跟您说，雷德希尔归雷盖特警区管辖。默里说，他从前在伦敦南部某处开一家蔬菜水果铺，后来把铺子盘了出去，用那笔钱在雷德希尔买下两幢小房子，打算一幢出租，一幢自住。这两幢房子坐落在一个死胡同里，名叫铺石巷（Paved Court），是从伦敦至布赖顿驿道上拐进去的一条窄巷。十年来，铺石巷在卫生当局那儿一直是有名的瘟病窝子；默里买下的七号、八号两幢房子，又正卡在这条死胡同的尽头，通风全无指望，所以我敢说，他差不多是白捡来的。他告诉巡官，他想出租的那幢——八号——一直很难寻到租客，因此大约三个星期前，有一位一身修女打扮的女士来跟他接洽租房子，他当场便应承了下来。那位女士只报了‘莫妮卡嬷嬷（Sister Monica）’这个名字，自称属于一个不久前由某位阔太太创立的超宗派修女会，那位太太不愿透露姓名。莫妮卡嬷嬷没有提供任何担保人，而是预付了一个季度的房租，说她想立刻接管房子，把它办成一个收容残疾孤儿的孤儿之家。”
 
 ===Original===
 "Gave no references—home for cripples," murmured Loveday, scribbling hard and fast in her notebook.
@@ -1714,9 +1725,9 @@ It was a dreary November morning; every gas jet in the Lynch Court office was al
 "Murray made no objection to this," continued Mr. Dyer, "and, accordingly, the next day, Sister Monica, accompanied by three other Sisters and some sickly children, took possession of the house, which they furnished with the barest possible necessaries from cheap shops in the neighbourhood. For a time, Murray said, he thought he had secured most desirable tenants, but during the last ten days suspicions as to their real character have entered his mind, and these suspicions he thought it his duty to communicate to the police. Among their possessions, it seems, these Sisters number an old donkey and a tiny cart, and this they start daily on a sort of begging tour through the adjoining villages, bringing back every evening a perfect hoard of broken victuals and bundles of old garments. Now comes the extraordinary fact on which Murray bases his suspicions. He says, and Gunning verifies his statement, that in whatever direction those Sisters turn the wheels of their donkey-cart, burglaries, or attempts at burglaries, are sure to follow. A week ago they went along towards Horley, where, at an outlying house, they received much kindness from a wealthy gentleman. That very night an attempt was made to break into that gentleman's house—an attempt, however, that was happily frustrated by the barking of the house-dog. And so on in other instances that I need not go into. Murray suggests that it might be as well to have the daily movements of these sisters closely watched, and that extra vigilance should be exercised by the police in the districts that have had the honour of a morning call from them. Gunning coincides with this idea, and so has sent to me to secure your services."
 
 ===Chinese===
-"没给担保人——收容残疾孤儿，"洛芙迪喃喃道，手中的笔在笔记本上飞快地沙沙写着。
+“没给担保人——收容残疾孤儿，”洛芙迪喃喃道，手中的笔在笔记本上飞快地沙沙写着。
 
-"默里对此并无异议，"戴尔先生接着说，"于是第二天，莫妮卡嬷嬷带着另外三位修女和几个病恹恹的孩子，接管了房子，她们从附近那些廉价铺子里置办了最起码的日用之物，把屋子草草布置了一番。默里说，起初他还以为自己寻着了一等一的好租客，可这十来天里，他心里渐渐对这些人的真实来头起了疑，觉得有责任把疑情报告警方。原来，这些修女的家当里，还有一头老驴和一辆小板车，她们每天赶着这辆驴车，到邻近各村庄去沿门化缘，每到傍晚便满载而归——一车的残羹剩饭和成捆的旧衣裳。接下来便是默里起疑的关键所在，一桩蹊跷得出奇的事。他说——冈宁也证实了他的说法——这些修女把驴车的轮子转向哪个方向，哪一带准会紧跟着发生盗窃，或者盗窃未遂。一个星期前，她们朝霍利（Horley）那个方向去，在城郊一户人家那里，领受了那位阔绅士许多善心善意的周济。就在当天夜里，便有人试图闯进那位绅士的宅子——所幸被看门狗一阵狂吠搅黄了。诸如此类的例子还有几桩，我就不一一细说了。默里建议，最好派人严密监视这些修女每日的行踪，同时警方应对那些有幸蒙她们上午造访过的地段格外加强戒备。冈宁也赞成这个主意，于是找上我，请我派出您来协办。"
+“默里对此并无异议，”戴尔先生接着说，“于是第二天，莫妮卡嬷嬷带着另外三位修女和几个病恹恹的孩子，接管了房子，她们从附近那些廉价铺子里置办了最起码的日用之物，把屋子草草布置了一番。默里说，起初他还以为自己寻着了一等一的好租客，可这十来天里，他心里渐渐对这些人的真实来头起了疑，觉得有责任把疑情报告警方。原来，这些修女的家当里，还有一头老驴和一辆小板车，她们每天赶着这辆驴车，到邻近各村庄去沿门化缘，每到傍晚便满载而归——一车的残羹剩饭和成捆的旧衣裳。接下来便是默里起疑的关键所在，一桩蹊跷得出奇的事。他说——冈宁也证实了他的说法——这些修女把驴车的轮子转向哪个方向，哪一带准会紧跟着发生盗窃，或者盗窃未遂。一个星期前，她们朝霍利（Horley）那个方向去，在城郊一户人家那里，领受了那位阔绅士许多善心善意的周济。就在当天夜里，便有人试图闯进那位绅士的宅子——所幸被看门狗一阵狂吠搅黄了。诸如此类的例子还有几桩，我就不一一细说了。默里建议，最好派人严密监视这些修女每日的行踪，同时警方应对那些有幸蒙她们上午造访过的地段格外加强戒备。冈宁也赞成这个主意，于是找上我，请我派出您来协办。”
 
 ===Original===
 Loveday closed her notebook. "I suppose Gunning will meet me somewhere and tell me where I'm to take up my quarters?" she said.
@@ -1726,9 +1737,9 @@ Loveday closed her notebook. "I suppose Gunning will meet me somewhere and tell 
 This was about the sum total of the instructions that Mr. Dyer had to give.
 
 ===Chinese===
-洛芙迪合上笔记本。"我想冈宁巡官会在什么地方同我碰头，告诉我该在何处落脚吧？"她说。
+洛芙迪合上笔记本。“我想冈宁巡官会在什么地方同我碰头，告诉我该在何处落脚吧？”她说。
 
-"是的；他会在默斯塔姆（Merstham）——也就是雷德希尔的前一站——上您的车厢，条件是您把手伸出窗外，手里拿着晨报。顺便说一句，他想当然地认为您会搭十一点零五分从维多利亚（Victoria）开出的火车。看来默里倒大方，把他那幢小房子交给了警方支配，可冈宁觉得在那儿盯梢，远不如在别处来得方便。一条那样的巷子里，忽然多出个陌生人，必定惹人注意。所以他替您在一间布店里租了个房间，那布店正对着巷口。这店有一扇侧门，钥匙归您掌管，您尽可随意进出。对外您就装作是一个正四处找差事的幼儿家庭教师，冈宁会源源不断地给您寄来信件，好叫这由头看着像那么回事。他建议您白天只在那间屋子里待着，到了夜里，镇子口那家雷克旅馆（Laker's Hotel）的住处要舒服得多。"
+“是的；他会在默斯塔姆（Merstham）——也就是雷德希尔的前一站——上您的车厢，条件是您把手伸出窗外，手里拿着晨报。顺便说一句，他想当然地认为您会搭十一点零五分从维多利亚（Victoria）开出的火车。看来默里倒大方，把他那幢小房子交给了警方支配，可冈宁觉得在那儿盯梢，远不如在别处来得方便。一条那样的巷子里，忽然多出个陌生人，必定惹人注意。所以他替您在一间布店里租了个房间，那布店正对着巷口。这店有一扇侧门，钥匙归您掌管，您尽可随意进出。对外您就装作是一个正四处找差事的幼儿家庭教师，冈宁会源源不断地给您寄来信件，好叫这由头看着像那么回事。他建议您白天只在那间屋子里待着，到了夜里，镇子口那家雷克旅馆（Laker's Hotel）的住处要舒服得多。”
 
 这便是戴尔先生所能吩咐的全部了。
 
@@ -1746,9 +1757,9 @@ The 11:05 train from Victoria, that carried Loveday to her work among the Surrey
 All she had seen in the brief glimpse that the train had allowed, was a tall, powerfully-built man walking along a siding of the line. His cap was drawn low over his eyes, and in his hand he carried a workman's basket.
 
 ===Chinese===
-"您跟我不能让人瞧见在一块儿，"他说；"这一带方圆几里，谁不认得我，凡是有人跟我作伴出现的，立刻就会被认作是我的帮手，跟着被人盯上。我特意从雷德希尔一路步行到默斯塔姆，为的就是不在雷德希尔站台上叫人认出来，谁知走到半路，叫我恼火得很，竟发觉身后跟着一个男人，一身工匠打扮，提着一篮子工具。不过我兜了个圈子，抄一条近路钻进一条小道，把他甩掉了——那条小道，他若当真住在本地，本该跟我一样门儿清。好家伙！"他猛地一惊，补了一句，"那家伙就在那儿，我说什么来着；他到底还是盯上我了，这会儿趁火车蜗牛似的爬着，没准儿把咱俩都瞧了个清清楚楚。真不凑巧，布鲁克小姐，方才您的脸正朝着那扇窗子。"
+“您跟我不能让人瞧见在一块儿，”他说；“这一带方圆几里，谁不认得我，凡是有人跟我作伴出现的，立刻就会被认作是我的帮手，跟着被人盯上。我特意从雷德希尔一路步行到默斯塔姆，为的就是不在雷德希尔站台上叫人认出来，谁知走到半路，叫我恼火得很，竟发觉身后跟着一个男人，一身工匠打扮，提着一篮子工具。不过我兜了个圈子，抄一条近路钻进一条小道，把他甩掉了——那条小道，他若当真住在本地，本该跟我一样门儿清。好家伙！”他猛地一惊，补了一句，“那家伙就在那儿，我说什么来着；他到底还是盯上我了，这会儿趁火车蜗牛似的爬着，没准儿把咱俩都瞧了个清清楚楚。真不凑巧，布鲁克小姐，方才您的脸正朝着那扇窗子。”
 
-"我的面纱多少能遮一遮，等他再有瞧见我的机会，我已换上另一件斗篷了，"洛芙迪说。
+“我的面纱多少能遮一遮，等他再有瞧见我的机会，我已换上另一件斗篷了，”洛芙迪说。
 
 方才火车一晃而过的当儿，她所能瞥见的，不过是一个身材高大、体格健壮的男人，沿着铁路的一道岔线走着。他把帽子压得低低的，遮住了眼睛，手里提着一只工匠用的篮子。
 
@@ -1758,7 +1769,7 @@ Gunning seemed much annoyed at the circumstance. "Instead of landing at Redhill,
 Then they went back to their discussion of the Redhill Sisterhood.
 
 ===Chinese===
-这一桩事似乎让冈宁十分恼火。"咱们别在雷德希尔下车了，"他说，"干脆坐到三桥（Three Bridges）去，在那儿等一班开往布赖顿的火车再折回来，这样您就能赶在天色将黑未黑之间到您的屋里去；我可不想让您还没开张干活，就先被人盯上了。"
+这一桩事似乎让冈宁十分恼火。“咱们别在雷德希尔下车了，”他说，“干脆坐到三桥（Three Bridges）去，在那儿等一班开往布赖顿的火车再折回来，这样您就能赶在天色将黑未黑之间到您的屋里去；我可不想让您还没开张干活，就先被人盯上了。”
 
 说完，他们便又回到了关于雷德希尔修女会的话题上。
 
@@ -1768,7 +1779,7 @@ Then they went back to their discussion of the Redhill Sisterhood.
 After the Sisters, they passed in review the chief families resident in the neighbourhood.
 
 ===Chinese===
-"她们自称是'超宗派'的，也不知是个什么讲究，"冈宁说；"她们说自己不隶属于任何教派，做礼拜有时去这一处，有时去那一处，有时干脆哪儿也不去。她们不肯说出创立她们修女会的那位是谁，说实话，旁人也没有任何权利追着人家要——因为您想必也看得明白，眼下来说，这案子纯粹止于嫌疑，盗窃未遂老是跟着她们的脚后跟，也许不过是凑巧罢了。顺便说一句，我从前只听说一个男人的脸能叫人把他送上绞架，可直到见了莫妮卡嬷嬷那张脸，我才头一回见到一个女人的脸也能替她效这同样的劳。我生平所见过的各种最低劣的罪犯脸相里头，她那张大约要算最下作、最叫人恶心的了。"
+“她们自称是‘超宗派’的，也不知是个什么讲究，”冈宁说；“她们说自己不隶属于任何教派，做礼拜有时去这一处，有时去那一处，有时干脆哪儿也不去。她们不肯说出创立她们修女会的那位是谁，说实话，旁人也没有任何权利追着人家要——因为您想必也看得明白，眼下来说，这案子纯粹止于嫌疑，盗窃未遂老是跟着她们的脚后跟，也许不过是凑巧罢了。顺便说一句，我从前只听说一个男人的脸能叫人把他送上绞架，可直到见了莫妮卡嬷嬷那张脸，我才头一回见到一个女人的脸也能替她效这同样的劳。我生平所见过的各种最低劣的罪犯脸相里头，她那张大约要算最下作、最叫人恶心的了。”
 
 谈过了修女，他们又把邻近一带居住的主要人家逐一过了一遍。
 
@@ -1778,7 +1789,8 @@ After the Sisters, they passed in review the chief families resident in the neig
 Loveday studied the map for a minute or so, then turned her attention to the index.
 
 ===Chinese===
-"这个，"冈宁说着，展开一张纸，"是我特意替您绘制的地图——方圆十里之内、以雷德希尔为中心的地段都在上面，每一处要紧的乡间宅第一律用红墨水标了出来。另外，这儿还有一份这些宅子的索引，每一处我都附上了自己作的备注。"
+
+“这个，”冈宁说着，展开一张纸，“是我特意替您绘制的地图——方圆十英里之内、以雷德希尔为中心的地段都在上面，每一处要紧的乡间宅第一律用红墨水标了出来。另外，这儿还有一份这些宅子的索引，每一处我都附上了自己作的备注。”
 
 洛芙迪把地图细细看了一分钟上下，便转而翻起那份索引来。
 
@@ -1790,11 +1802,11 @@ Loveday studied the map for a minute or so, then turned her attention to the ind
 "Yes, if he doesn't rely exclusively upon it; it might be a nasty trap under certain circumstances. I see this gentleman also has magnificent presentation and other plate."
 
 ===Chinese===
-"您标出来的这四处，我看得出来，是已经被人动过手的。这几处我想就不去一一翻看了，只给它们标个'存疑'；您要知道，这一伙人——自然是一伙了——没准儿会循着咱们的思路琢磨这事儿，反倒把那几处宅子看作咱们的软肋。这一处呢，我就把它划掉，'冬季宅子空置'——那就意味着银餐具和首饰都送进了银行。哦！这一处也可以一并勾掉，'父子五人全是运动健将、猎户人家'——那意味着火器唾手可得——我想窃贼多半不会去招惹他们。啊！这回可来了个有意思的！这一处在窃贼的名册上，是非标上'诱人'二字不可的。'伍顿庄（Wootton Hall），新近易主重建，回廊甬道纵横交错。上好的家传银器日常使用，悉数交由管家一人照看。'我不免纳闷，这宅子的主人，莫不是指望他那'纵横交错的回廊'替他守着银器？一个被辞退的心术不正的仆人，半个索维林（sovereign）便肯替你画出十几张这宅子的图来。索引里下一处'北角（North Cape）'旁边，这两个缩写'E.L.'是什么意思？"
+“您标出来的这四处，我看得出来，是已经被人动过手的。这几处我想就不去一一翻看了，只给它们标个‘存疑’；您要知道，这一伙人——自然是一伙了——没准儿会循着咱们的思路琢磨这事儿，反倒把那几处宅子看作咱们的软肋。这一处呢，我就把它划掉，‘冬季宅子空置’——那就意味着银餐具和首饰都送进了银行。哦！这一处也可以一并勾掉，‘父子五人全是运动健将、猎户人家’——那意味着火器唾手可得——我想窃贼多半不会去招惹他们。啊！这回可来了个有意思的！这一处在窃贼的名册上，是非标上‘诱人’二字不可的。‘伍顿庄（Wootton Hall），新近易主重建，回廊甬道纵横交错。上好的家传银器日常使用，悉数交由管家一人照看。’我不免纳闷，这宅子的主人，莫不是指望他那‘纵横交错的回廊’替他守着银器？一个被辞退的心术不正的仆人，半个索维林（sovereign）便肯替你画出十几张这宅子的图来。索引里下一处‘北角（North Cape）’旁边，这两个缩写‘E.L.’是什么意思？”
 
-"用电照明的。我看这一处您大可也一并勾掉了。依我看，电灯照明是主人替自家宅子所能添置的、防贼最得力的保障之一了。"
+“用电照明的。我看这一处您大可也一并勾掉了。依我看，电灯照明是主人替自家宅子所能添置的、防贼最得力的保障之一了。”
 
-"是不错，只要他不是光指望这一样；在某些情形下，这玩意儿没准儿倒是个要命的陷阱。我还瞧见这位先生的银器——那些用来摆排场的和别的——也着实可观。"
+“是不错，只要他不是光指望这一样；在某些情形下，这玩意儿没准儿倒是个要命的陷阱。我还瞧见这位先生的银器——那些用来摆排场的和别的——也着实可观。”
 
 ===Original===
 "Yes. Mr. Jameson is a wealthy man and very popular in the neighbourhood; his cups and epergnes are worth looking at."
@@ -1806,13 +1818,13 @@ Loveday studied the map for a minute or so, then turned her attention to the ind
 "The burglars would find some way of meeting such a condition of things, depend upon it; they have reached a very high development in these days. They no longer stalk about as they did fifty years ago with blunderbuss and bludgeon; they plot, plan, contrive and bring imagination and artistic resource to their aid. By-the-way, it often occurs to me that the popular detective stories, for which there seems to large a demand at the present day, must be, at times, uncommonly useful to the criminal classes."
 
 ===Chinese===
-"是的。詹姆森先生（Mr. Jameson）是个阔人，在这一带极得人缘；他那些奖杯和银质花果架，很值得一看。"
+“是的。詹姆森先生（Mr. Jameson）是个阔人，在这一带极得人缘；他那些奖杯和银质花果架，很值得一看。”
 
-"这一带就只有这一处宅子是用电照明的吗？"
+“这一带就只有这一处宅子是用电照明的吗？”
 
-"是的；恕我直言，布鲁克小姐，我倒巴不得不是如此呢。倘若电灯照明能普遍推广开来，这些黑咕隆咚的冬夜里，警方不知要省去多少麻烦。"
+“是的；恕我直言，布鲁克小姐，我倒巴不得不是如此呢。倘若电灯照明能普遍推广开来，这些黑咕隆咚的冬夜里，警方不知要省去多少麻烦。”
 
-"窃贼自会想出法子来对付这种局面，您放心好了；如今的窃贼，本事已修炼得十分到家。他们再不像五十年前那样，提着大口径短铳、抡着棍棒到处乱闯了；他们密谋、策划、筹算，把想象力和种种机巧手段都拿来为己所用。顺便说一句，我常常想，如今那些似乎大为走俏的侦探小说，时不时地，怕是对犯罪之徒大有裨益吧。"
+“窃贼自会想出法子来对付这种局面，您放心好了；如今的窃贼，本事已修炼得十分到家。他们再不像五十年前那样，提着大口径短铳、抡着棍棒到处乱闯了；他们密谋、策划、筹算，把想象力和种种机巧手段都拿来为己所用。顺便说一句，我常常想，如今那些似乎大为走俏的侦探小说，时不时地，怕是对犯罪之徒大有裨益吧。”
 
 ===Original===
 At Three Bridges they had to wait so long for a return train that it was nearly dark when Loveday got back to Redhill. Mr. Gunning did not accompany her thither, having alighted at a previous station. Loveday had directed her portmanteau to be sent direct to Laker's Hotel, where she had engaged a room by telegram from Victoria Station. So, unburdened by luggage, she slipped quietly out of the Redhill Station and made her way straight for the draper's shop in the London Road. She had no difficulty in finding it, thanks to the minute directions given her by the Inspector.
@@ -1834,7 +1846,7 @@ As they passed under the gas lamp at the corner of the court, Loveday caught a g
 ===Chinese===
 她正这样打量着这伙可疑修女的住处，修女们本人——至少是其中的两位——倒已经露了面，连同她们的驴车和残疾的孩子，一齐出现在了大路上。这是一支古怪的小小行列。一位修女，一身深蓝色哔叽修女袍，牵着驴子的缰绳走在前头；另一位修女，装束相同，走在那辆矮矮的板车旁边，车里坐着两个病歪歪的孩子。她们显然是刚从一趟漫长的乡间巡回回来，除非是迷了路耽搁了——瞧那些病恹恹的小残疾孩子这会儿还在外头奔波，时候确实是不早了。
 
-她们从巷口的煤气灯下经过时，洛芙迪瞥见了那两位修女的脸。有冈宁巡官方才那番描述印在脑子里，她毫不费力地便认出那位年纪大些、个子高些的就是莫妮卡嬷嬷，而且她暗自承认，比这副更粗鄙、更叫人倒胃口的脸，她还真不曾见过。与这张拒人千里的面孔形成鲜明对照的，是那位年轻修女的脸。洛芙迪只能匆匆一瞥，可就这一瞥，便足以把它深深印在记忆里——那是一张美得出奇、又哀伤出奇的脸。驴车在巷口停下时，洛芙迪听见其中一个残疾孩子管这位面带愁容的年轻女子叫"安娜嬷嬷（Sister Anna）"，那孩子可怜巴巴地问，什么时候才给他们弄点吃的。
+她们从巷口的煤气灯下经过时，洛芙迪瞥见了那两位修女的脸。有冈宁巡官方才那番描述印在脑子里，她毫不费力地便认出那位年纪大些、个子高些的就是莫妮卡嬷嬷，而且她暗自承认，比这副更粗鄙、更叫人倒胃口的脸，她还真不曾见过。与这张拒人千里的面孔形成鲜明对照的，是那位年轻修女的脸。洛芙迪只能匆匆一瞥，可就这一瞥，便足以把它深深印在记忆里——那是一张美得出奇、又哀伤出奇的脸。驴车在巷口停下时，洛芙迪听见其中一个残疾孩子管这位面带愁容的年轻女子叫“安娜嬷嬷（Sister Anna）”，那孩子可怜巴巴地问，什么时候才给他们弄点吃的。
 
 ===Original===
 "Now, at once," said Sister Anna, lifting the little one, as it seemed to Loveday, tenderly out of the cart, and carrying him on her shoulder down the court to the door of number 8, which opened to them at their approach. The other Sister did the same with the other child; then both Sisters returned, unloaded the cart of sundry bundles and baskets, and, this done, led off the old donkey and trap down the road, possibly to a neighbouring costermonger's stables.
@@ -1844,7 +1856,7 @@ A man, coming along on a bicycle, exchanged a word of greeting with the Sisters 
 Loveday took it for granted that this man must be the John Murray of whom she had heard. She had closely scrutinized him as he had passed her, and had seen that he was a dark, well-featured man of about fifty years of age.
 
 ===Chinese===
-"这就给，马上，"安娜嬷嬷说着，在洛芙迪看来十分温柔地把那小家伙从车里抱了出来，把他扛在肩头，顺着巷子走到八号门前，门在他们走近时便开了。另一位修女也照样抱起另一个孩子；随后两位修女折回来，把板车上大大小小的包袱篮子一一卸下，完事之后，便牵着老驴和板车沿大路走了，大概是去了附近哪个水果菜贩子的马房。
+“这就给，马上，”安娜嬷嬷说着，在洛芙迪看来十分温柔地把那小家伙从车里抱了出来，把他扛在肩头，顺着巷子走到八号门前，门在他们走近时便开了。另一位修女也照样抱起另一个孩子；随后两位修女折回来，把板车上大大小小的包袱篮子一一卸下，完事之后，便牵着老驴和板车沿大路走了，大概是去了附近哪个水果菜贩子的马房。
 
 一个骑着自行车的男人从她们身边经过，同她们打了个招呼，随即在巷口翻身下车，推着车子沿铺石路走到七号门前。他用钥匙开了门，然后推着车子进了屋。
 
@@ -1860,7 +1872,7 @@ Loveday's work seemed to bristle with difficulties now. Here was she, as it were
 ===Chinese===
 她暗自庆幸，运气着实不错，短短一会儿工夫便看到了这么多。于是她从藏身的角落里出来，转身朝马路对面那家布店走去。
 
-那店很好找。"戈莱特利（Golightly）"是这个异乎寻常的店名，挂在店面上方，橱窗里陈列着各色杂货，一看便知是冲着仆人和穷苦人家的一般需要备的。一个身材高大、体格健壮的男人正似乎在朝这橱窗里张望。洛芙迪的一只脚已踏上了布店侧门的门阶，一只手已搭上了门环，就在这时，那人忽然一转身，叫她确信了他正是方才扰乱了冈宁先生心绪的那个冒充工匠的家伙。不错，他这会儿戴的是一顶圆顶毡帽，不再是工匠的便帽，手里也不再有工具篮了，可任何像洛芙迪这样善于辨识身形轮廓的人，都不可能认不出那头颈和双肩的姿态——那正是她方才瞧见沿着铁路岔线走动的那人的姿态。他没给她细细端详的工夫，迅速一转身，便消失在一条横街里。
+那店很好找。“戈莱特利（Golightly）”是这个异乎寻常的店名，挂在店面上方，橱窗里陈列着各色杂货，一看便知是冲着仆人和穷苦人家的一般需要备的。一个身材高大、体格健壮的男人正似乎在朝这橱窗里张望。洛芙迪的一只脚已踏上了布店侧门的门阶，一只手已搭上了门环，就在这时，那人忽然一转身，叫她确信了他正是方才扰乱了冈宁先生心绪的那个冒充工匠的家伙。不错，他这会儿戴的是一顶圆顶毡帽，不再是工匠的便帽，手里也不再有工具篮了，可任何像洛芙迪这样善于辨识身形轮廓的人，都不可能认不出那头颈和双肩的姿态——那正是她方才瞧见沿着铁路岔线走动的那人的姿态。他没给她细细端详的工夫，迅速一转身，便消失在一条横街里。
 
 眼下洛芙迪的差事似乎处处碰壁了。她，可以说，是在自家埋伏的窝里被人揪了出来；因为几乎无可怀疑的是，她站在那儿监视那几个修女的全部时间里，那个男人，正从一个安全的制高点，监视着她。
 
@@ -1870,7 +1882,7 @@ She found Mrs. Golightly a civil and obliging person. She showed Loveday to her 
 While the obliging landlady busied herself about the room, Loveday had a few questions to ask about the Sisterhood who lived down the court opposite. On this head, however, Mrs. Golightly could tell her no more than she already knew, beyond the fact that they started every morning on their rounds at eleven o'clock punctually, and that before that hour they were never to be seen outside their door.
 
 ===Chinese===
-戈莱特利太太是个彬彬有礼、十分随和的人。她把洛芙迪领到店铺楼上的房间，把冈宁巡官白天仔细地替她寄到的信件交给了她。然后又给她拿来笔墨，又应洛芙迪之请，送上一杯浓浓的咖啡，还半开玩笑地说，这咖啡"能叫一只睡鼠整整一冬都不眨一下眼"。
+戈莱特利太太是个彬彬有礼、十分随和的人。她把洛芙迪领到店铺楼上的房间，把冈宁巡官白天仔细地替她寄到的信件交给了她。然后又给她拿来笔墨，又应洛芙迪之请，送上一杯浓浓的咖啡，还半开玩笑地说，这咖啡“能叫一只睡鼠整整一冬都不眨一下眼”。
 
 趁这位热心的房东太太在屋里忙前忙后，洛芙迪问了几句关于巷子对面那伙修女的事。可这一层，戈莱特利太太除了她已知道的那些之外，再也告诉她不多什么了，无非是她们每天上午十一点整准时出发去巡回化缘，而在这个钟点之前，她们从不曾在门外露过面。
 
@@ -1890,7 +1902,7 @@ Why it was this face should so haunt her, she found it hard to say.
 
 为什么偏偏是这张脸如此缠住她，她一时也说不大明白。
 
-"那上面写着一个凄凉的过去、一个凄凉的将来，合起来是一片无望，"她暗自说道。"那是一张安德洛墨达（Andromeda）的脸！它仿佛在说，'我在这里，被拴在木桩上，无助而无望。'"
+“那上面写着一个凄凉的过去、一个凄凉的将来，合起来是一片无望，”她暗自说道。“那是一张安德洛墨达（Andromeda）的脸！它仿佛在说，‘我在这里，被拴在木桩上，无助而无望。’”
 
 ===Original===
 The church clocks were sounding the midnight hour as Loveday made her way through the dark streets to her hotel outside the town. As she passed under the railway arch that ended in the open country road, the echo of not very distant footsteps caught her ear. When she stopped they stopped, when she went on they went on, and she knew that once more she was being followed and watched, although the darkness of the arch prevented her seeing even the shadow of the man who was thus dogging her steps.
@@ -1916,7 +1928,7 @@ The young man who thus accosted her had not the appearance of a gentleman. He wa
 He led his machine to the side of the footpath.
 
 ===Chinese===
-"早上好，布鲁克小姐，"她走到他跟前时，他举了举帽子说。"我能跟您谈五分钟吗？"
+“早上好，布鲁克小姐，”她走到他跟前时，他举了举帽子说。“我能跟您谈五分钟吗？”
 
 这样跟她搭话的年轻人，看上去并不像个有教养的绅士。他生得俊朗，一张脸朝气蓬勃，二十二三岁模样，一身寻常自行车骑手的装束；帽子推到脑后，露出一头浓密的淡黄色鬈发。洛芙迪看着他，不由得压下心头一个念头：他若统领一队骑兵、下令向敌阵冲锋，那该是何等英姿飒爽。
 
@@ -1930,11 +1942,11 @@ He led his machine to the side of the footpath.
 "And your name is—?"
 
 ===Chinese===
-"您可占了我的先了，"洛芙迪说；"我压根儿不知道您是谁。"
+“您可占了我的先了，”洛芙迪说；“我压根儿不知道您是谁。”
 
-"是啊，"他说；"虽说我认得您，您却断不可能认得我。我是北方人，大约一个月前，特罗伊特山（Troyte's Hill）的老克雷文先生受审时我在场——其实，我是替当地一家报纸做采访记者的。您作证时，我把您的脸瞧得那么仔细，如今随便在哪儿，千人万人之中，我也能一下子认出来。"
+“是啊，”他说；“虽说我认得您，您却断不可能认得我。我是北方人，大约一个月前，特罗伊特山（Troyte's Hill）的老克雷文先生受审时我在场——其实，我是替当地一家报纸做采访记者的。您作证时，我把您的脸瞧得那么仔细，如今随便在哪儿，千人万人之中，我也能一下子认出来。”
 
-"那么您尊姓大名——？"
+“那么您尊姓大名——？”
 
 ===Original===
 "George White, of Grenfell. My father is part proprietor of one of the Newcastle papers. I am a bit of a literary man myself, and sometimes figure as a reporter, sometimes as leader-writer, to that paper." Here he gave a glance towards his side pocket, from which protruded a small volume of Tennyson's poems.
@@ -1946,13 +1958,13 @@ The facts he had stated did not seem to invite comment, and Loveday ejaculated m
 The young man went back to the subject that was evidently filling his thoughts. "I have special reasons for being glad to have met you this morning, Miss Brooke," he want on, making his footsteps keep pace with hers. "I am in great trouble, and I believe you are the only person in the whole world who can help me out of that trouble."
 
 ===Chinese===
-"格伦费尔（Grenfell）的乔治·怀特（George White）。我父亲是纽卡斯尔（Newcastle）一家报纸的股东之一。我自己也算半个文人，有时给那家报纸跑跑新闻，有时写写社论。"说到这里，他朝自己的侧兜瞟了一眼，兜里露出一小卷丁尼生（Tennyson）诗集。
+“格伦费尔（Grenfell）的乔治·怀特（George White）。我父亲是纽卡斯尔（Newcastle）一家报纸的股东之一。我自己也算半个文人，有时给那家报纸跑跑新闻，有时写写社论。”说到这里，他朝自己的侧兜瞟了一眼，兜里露出一小卷丁尼生（Tennyson）诗集。
 
 他方才说的那些，似乎并不值得评论，洛芙迪只感叹了一声：
 
-"原来如此！"
+“原来如此！”
 
-年轻人又回到了那个显然占满他心思的话题上。"今早能遇见您，我有特别的理由感到高兴，布鲁克小姐，"他接着说，脚下努力与她并步而行。"我遇到了大麻烦，我相信，全世界能帮我从这麻烦里脱身的人，只有您一个。"
+年轻人又回到了那个显然占满他心思的话题上。“今早能遇见您，我有特别的理由感到高兴，布鲁克小姐，”他接着说，脚下努力与她并步而行。“我遇到了大麻烦，我相信，全世界能帮我从这麻烦里脱身的人，只有您一个。”
 
 ===Original===
 "I am rather doubtful as to my power of helping anyone out of trouble," said Loveday; "so far as my experience goes, our troubles are as much a part of ourselves as our skins are of our bodies."
@@ -1964,13 +1976,13 @@ The young man went back to the subject that was evidently filling his thoughts. 
 "Certainly; Wootton Hall, the place is called, and Annie Lee is my sweetheart's name. I don't care who knows it!" He threw his head back as he said this, as if he would be delighted to announce the fact to the whole world. "Annie's mother," he went on, "died when she was a baby, and we both thought her father was dead also, when suddenly, about a fortnight ago, it came to her knowledge that instead of being dead, he was serving his time at Portland for some offence committed years ago."
 
 ===Chinese===
-"我可不大敢说自己有本事帮谁从麻烦里脱身，"洛芙迪说；"就我的经验而言，人的麻烦就像皮肤之于身体一样，原是我们自身的一部分。"
+“我可不大敢说自己有本事帮谁从麻烦里脱身，”洛芙迪说；“就我的经验而言，人的麻烦就像皮肤之于身体一样，原是我们自身的一部分。”
 
-"啊，可我的麻烦不一样，"怀特急切地说。他顿了片刻，接着便一古脑儿地把那麻烦倾吐出来。这一年来，他已与一个年轻姑娘订了婚，那姑娘直到不久以前，一直在雷德希尔附近一处大宅里做幼儿家庭教师。
+“啊，可我的麻烦不一样，”怀特急切地说。他顿了片刻，接着便一古脑儿地把那麻烦倾吐出来。这一年来，他已与一个年轻姑娘订了婚，那姑娘直到不久以前，一直在雷德希尔附近一处大宅里做幼儿家庭教师。
 
-"能告诉我那宅子叫什么吗？"洛芙迪打断他。
+“能告诉我那宅子叫什么吗？”洛芙迪打断他。
 
-"当然；那地方叫伍顿庄，我的心上人名叫安妮·李（Annie Lee）。这事谁知道了我不在乎！"他说着把头一昂，仿佛巴不得向全世界宣布这桩事似的。"安妮的母亲在她还是个婴儿时就去世了，我们俩都以为她父亲也早已不在人世，谁知大约两个星期前，她忽然得知，她父亲非但没有死，反倒正因为多年前犯下的一桩罪，正在波特兰（Portland）服刑。"
+“当然；那地方叫伍顿庄，我的心上人名叫安妮·李（Annie Lee）。这事谁知道了我不在乎！”他说着把头一昂，仿佛巴不得向全世界宣布这桩事似的。“安妮的母亲在她还是个婴儿时就去世了，我们俩都以为她父亲也早已不在人世，谁知大约两个星期前，她忽然得知，她父亲非但没有死，反倒正因为多年前犯下的一桩罪，正在波特兰（Portland）服刑。”
 
 ===Original===
 "Do you know how this came to Annie's knowledge?"
@@ -1984,15 +1996,15 @@ The young man went back to the subject that was evidently filling his thoughts. 
 "I can't quite lay claim to such wonderful powers as that. As it happens, however, in the present instance, no particular skill is needed to find out what you wish to know, for I fancy I have already come upon the traces of Miss Annie Lee."
 
 ===Chinese===
-"您知道这事是怎么传到安妮耳朵里的吗？"
+“您知道这事是怎么传到安妮耳朵里的吗？”
 
-"一点也不知道；我只知道我突然收到她一封信，告诉了我这件事，同时便要跟我解除婚约。我把信撕成了碎片，回信说我不同意解除婚约，她若愿意，我明天就跟她结婚。这封信她没有回复；来的倒是伍顿庄那位科波兰太太（Mrs. Copeland）的几行短笺，说安妮已经辞了差事，加入了一个什么修女会，而她科波兰太太已向安妮起过誓，绝不向任何人透露那个修女会的名称和所在。"
+“一点也不知道；我只知道我突然收到她一封信，告诉了我这件事，同时便要跟我解除婚约。我把信撕成了碎片，回信说我不同意解除婚约，她若愿意，我明天就跟她结婚。这封信她没有回复；来的倒是伍顿庄那位科波兰太太（Mrs. Copeland）的几行短笺，说安妮已经辞了差事，加入了一个什么修女会，而她科波兰太太已向安妮起过誓，绝不向任何人透露那个修女会的名称和所在。”
 
-"那么我猜想，您以为我能做到科波兰太太受了誓言约束而不能做的事？"
+“那么我猜想，您以为我能做到科波兰太太受了誓言约束而不能做的事？”
 
-"正是这样，布鲁克小姐！"年轻人热切地叫道，"您做的事情简直出神入化，这谁人不知。好像凡是有需要查明的事，您只要走进一个地方，四下一打量，转眼之间，一切便明朗得如同青天白日。"
+“正是这样，布鲁克小姐！”年轻人热切地叫道，“您做的事情简直出神入化，这谁人不知。好像凡是有需要查明的事，您只要走进一个地方，四下一打量，转眼之间，一切便明朗得如同青天白日。”
 
-"我可不敢妄称自己有那样了不得的本事。不过，巧得很，眼下这一桩，要查明您想知道的事，倒也用不着什么特别的本事，因为我想我已经摸到了安妮·李小姐的踪迹。"
+“我可不敢妄称自己有那样了不得的本事。不过，巧得很，眼下这一桩，要查明您想知道的事，倒也用不着什么特别的本事，因为我想我已经摸到了安妮·李小姐的踪迹。”
 
 ===Original===
 "Miss Brooke!"
@@ -2008,17 +2020,17 @@ The young man went back to the subject that was evidently filling his thoughts. 
 "Precisely. I want you to go to the room in Redhill that I have hired, take your place at the window—screened, of course, from observation—at which I ought to be seated—watch as closely as possible the movements of these Sisters and report them to me at the hotel, where I shall remain shut in from morning till night—it is the only way in which I can throw my persistent spies off the scent. Now, in doing this for me, you will be also doing yourself a good turn, for I have little doubt but what under the blue serge hood of one of the sisters you will discover the pretty face of Miss Annie Lee."
 
 ===Chinese===
-"布鲁克小姐！"
+“布鲁克小姐！”
 
-"当然，我还不能打包票，不过这件事您大可自己去核实——而且，这核实还能顺便帮我一个大忙。"
+“当然，我还不能打包票，不过这件事您大可自己去核实——而且，这核实还能顺便帮我一个大忙。”
 
-"只要能替您效一点——哪怕是些许微劳，我都求之不得！"怀特跟方才一样热切地叫道。
+“只要能替您效一点——哪怕是些许微劳，我都求之不得！”怀特跟方才一样热切地叫道。
 
-"谢谢您。容我解释。我这次专程下来，是为监视一个修女会的行踪，她们不知怎的引起了警方的怀疑。可我发觉，非但没法盯她们的梢，我自己反倒被人盯得死死的——八成是这些修女的同党——除非我能找人替我干活，不然我还不如干脆回城里去。"
+“谢谢您。容我解释。我这次专程下来，是为监视一个修女会的行踪，她们不知怎的引起了警方的怀疑。可我发觉，非但没法盯她们的梢，我自己反倒被人盯得死死的——八成是这些修女的同党——除非我能找人替我干活，不然我还不如干脆回城里去。”
 
-"啊！我明白了——您要我来当这个替身。"
+“啊！我明白了——您要我来当这个替身。”
 
-"一点不错。我要您到雷德希尔我租下的那间屋子里去，坐到窗前——自然要遮掩好不叫人瞧见——那个位子本该是我坐的——尽可能密切地监视这些修女的一举一动，然后到旅馆来向我汇报，我会从早到晚把自己关在里头不出门——这是甩掉我那帮甩不掉的尾巴的唯一法子。您替我做这件事的同时，也是在帮您自己的忙，因为我毫不怀疑，这些修女中有一位，在那顶蓝哔叽兜帽底下，您会发现正是安妮·李小姐那张漂亮的脸蛋。"
+“一点不错。我要您到雷德希尔我租下的那间屋子里去，坐到窗前——自然要遮掩好不叫人瞧见——那个位子本该是我坐的——尽可能密切地监视这些修女的一举一动，然后到旅馆来向我汇报，我会从早到晚把自己关在里头不出门——这是甩掉我那帮甩不掉的尾巴的唯一法子。您替我做这件事的同时，也是在帮您自己的忙，因为我毫不怀疑，这些修女中有一位，在那顶蓝哔叽兜帽底下，您会发现正是安妮·李小姐那张漂亮的脸蛋。”
 
 ===Original===
 As they had talked they had walked, and now stood on the top of the hill at the head of the one little street that constituted the whole of the village of Northfield.
@@ -2028,7 +2040,7 @@ On their left hand stood the village schools and the master's house; nearly faci
 ===Chinese===
 他们边谈边走，此刻已站在山顶上，脚下那条唯一的小街，便是诺思菲尔德村子的全部所在。
 
-左手边是村里的学校和校长的住宅；与学校几乎正对的、马路那一头的一丛榆树底下，立着村里的牲畜围栏。过了这围栏，路两旁各是一排小屋，门前各有一小块方寸花园，而这些小屋正中，一盏灯下面一块晃荡的招牌，昭示着此处是一处"邮政电报局"。
+左手边是村里的学校和校长的住宅；与学校几乎正对的、马路那一头的一丛榆树底下，立着村里的牲畜围栏。过了这围栏，路两旁各是一排小屋，门前各有一小块方寸花园，而这些小屋正中，一盏灯下面一块晃荡的招牌，昭示着此处是一处“邮政电报局”。
 
 ===Original===
 "Now that we have come into the land of habitations again," said Loveday, "it will be best for us to part. It will not do for you and me to be seen together, or my spies will be transferring their attentions from me to you, and I shall have to find another deputy. You had better start on your bicycle for Redhill at once, and I will walk back at leisurely speed. Come to me at my hotel without fail at one o'clock and report proceedings. I do not say anything definite about remuneration, but I assure you, if you carry out my instructions to the letter, your services will be amply rewarded by me and by my employers."
@@ -2038,11 +2050,11 @@ There were yet a few more details to arrange. White had been, he said, only a da
 "Show her the key of the side door—here it is," said Loveday; "it will be your credentials, and tell her you did not like to make use of it without acquainting her with the fact."
 
 ===Chinese===
-"既然咱们又回到了有人烟的地界，"洛芙迪说，"最好还是分头走。您跟我不能让人瞧见在一块儿，否则我那些尾巴就会把注意力从我身上转到您身上，我就只好另找个替身了。您最好马上骑车回雷德希尔去，我自会不紧不慢地走回去。一点钟务必到旅馆来见我，汇报情况。报酬的事，我先不作任何许诺，但我向您保证，您若一丝不苟地照我的吩咐办了，您的效劳必由我及我的雇主重金相酬。"
+“既然咱们又回到了有人烟的地界，”洛芙迪说，“最好还是分头走。您跟我不能让人瞧见在一块儿，否则我那些尾巴就会把注意力从我身上转到您身上，我就只好另找个替身了。您最好马上骑车回雷德希尔去，我自会不紧不慢地走回去。一点钟务必到旅馆来见我，汇报情况。报酬的事，我先不作任何许诺，但我向您保证，您若一丝不苟地照我的吩咐办了，您的效劳必由我及我的雇主重金相酬。”
 
 还有几样细节要交代。怀特说，他到这一带才一天一夜，因此得给他把地形仔细指点一番。洛芙迪劝他别走布店那扇侧门，免得惹人注意，而要像个主顾似的从店堂正门进去，再向柜台后面那位想必在当班的戈莱特利太太说明原委；就说他就是那位租了她屋子的史密斯小姐的哥哥，并请求允许他穿过店堂到那间屋子去，因为妹妹委托他拆看和回复可能寄到那里的信件。
 
-"把这侧门的钥匙拿给她瞧——喏，在这儿，"洛芙迪说，"这便是您的凭证，并告诉她，您觉得不先知会她一声便擅自使用它，不大妥当。"
+“把这侧门的钥匙拿给她瞧——喏，在这儿，”洛芙迪说，“这便是您的凭证，并告诉她，您觉得不先知会她一声便擅自使用它，不大妥当。”
 
 ===Original===
 The young man took the key, endeavoured to put it in his waistcoat pocket, found the space there occupied and so transferred it to the keeping of a side pocket in his tunic.
@@ -2060,11 +2072,11 @@ Loveday watched him out of sight down the slope of the hill, then, instead of fo
 
 洛芙迪自始至终都站在一旁打量着他。
 
-"您这辆车可是辆好车，"年轻人重新跨上自行车时，她说，"我希望您能骑着它在四乡追踪这些修女的行踪时物尽其用。我深信，您一点钟来送第一份报告时，一定有确凿的情形可以告诉我。"
+“您这辆车可是辆好车，”年轻人重新跨上自行车时，她说，“我希望您能骑着它在四乡追踪这些修女的行踪时物尽其用。我深信，您一点钟来送第一份报告时，一定有确凿的情形可以告诉我。”
 
 怀特又是一番千恩万谢，然后向这位女士举了举帽子，便以相当不错的速度蹬着车走了。
 
-洛芙迪目送他消失在山坡那边，随后，并没有像她所说的那样"不紧不慢地"原路返回，而是转身沿着村街朝相反的方向走去。
+洛芙迪目送他消失在山坡那边，随后，并没有像她所说的那样“不紧不慢地”原路返回，而是转身沿着村街朝相反的方向走去。
 
 ===Original===
 It was an altogether ideal country village. Neatly-dressed chubby-faced children, now on their way to the schools, dropped quaint little curtsies, or tugged at curly locks as Loveday passed; every cottage looked the picture of cleanliness and trimness, and although so late in the year, the gardens were full of late flowering chrysanthemums and early flowering Christmas roses.
@@ -2092,13 +2104,13 @@ The man's face lighted up as if it were a subject on which he liked to be questi
 The man was delighted to go into details on the matter. He had helped to lay those wires, he said: they were two in number, one for supply and one for return, and were laid three feet below ground, in boxes filled with pitch. These wires were switched on to jars in the engine-house, where the electricity was stored, and, after passing underground, entered the family mansion under its flooring at its western end.
 
 ===Chinese===
-"这宅子叫北角吗？"她问一个恰巧扛着镐头和铁锹打这儿经过的人。
+“这宅子叫北角吗？”她问一个恰巧扛着镐头和铁锹打这儿经过的人。
 
 那人作了肯定的回答，洛芙迪便又问：他能不能告诉她，那座紧挨着宅子的小棚子是做什么用的——瞧着倒像一间体面过头的牛棚——它究竟能派什么用场？
 
 那人脸上顿时放出光来，仿佛这是一个他巴不得有人来问的话题。他解释说，那座小棚子是引擎房，北角所用的电，就是在那里制造、储存的。接着他便津津乐道地夸耀起来，仿佛此事与他切身相关似的：北角是远近内外唯一一户用电照明的宅子。
 
-"那么电线是从地下通到宅子里去的喽？"洛芙迪说，四下里却怎么也瞧不见电线的踪影。
+“那么电线是从地下通到宅子里去的喽？”洛芙迪说，四下里却怎么也瞧不见电线的踪影。
 
 那人很乐意就此细细说来。他说，那些电线是他亲手参与铺设的：一共两根，一根进电、一根回电，埋在地下三英尺深的地方，装在灌满沥青的线盒里。这些电线接在引擎房里储电的电池瓶上，从地下穿过之后，从宅子西头的地板底下进屋。
 
@@ -2112,11 +2124,11 @@ It was one to send the Inspector to his cipher-book. It ran as follows:
 After this, she quickened her pace, and in something over three-quarters of an hour was back again at her hotel.
 
 ===Chinese===
-洛芙迪留神听完这些细节，随即又把那宅子及其四周环境从容而细致地巡视了一番。巡视已毕，她折返穿过村子，不过在"邮政电报局"门前停了一停，给冈宁巡官拍了一封电报。
+洛芙迪留神听完这些细节，随即又把那宅子及其四周环境从容而细致地巡视了一番。巡视已毕，她折返穿过村子，不过在“邮政电报局”门前停了一停，给冈宁巡官拍了一封电报。
 
 这封电报，足以叫巡官翻出他的密码本。电文如下：
 
-"全天唯赖药剂师与煤炭商。——L. B."
+“全天唯赖药剂师与煤炭商。——L. B.”
 
 此后她便加快了脚步，三刻钟多一点，便又回到了旅馆。
 
@@ -2124,7 +2136,7 @@ After this, she quickened her pace, and in something over three-quarters of an h
 There she found more of life stirring than when she had quitted it in the early morning. There was to be a meeting of the "Surrey Stags," about a couple of miles off, and a good many hunting men were hanging about the entrance to the house, discussing the chances of sport after last night's frost. Loveday made her way through the throng in leisurely fashion, and not a man but what had keen scrutiny from her sharp eyes. No, there was no cause for suspicion there: they were evidently one and all just what they seemed to be—loud-voiced, hard-riding men, bent on a day's sport; but—and here Loveday's eyes traveled beyond the hotel courtyard to the other side of the road—who was that man with a billhook hacking at the hedge there—a thin-featured, round-shouldered old fellow, with a bent-about hat? It might be as well not to take it too rashly for granted that her spies had withdrawn, and had left her free to do her work in her own fashion.
 
 ===Chinese===
-旅馆里，比起她清早离去时，热闹多了。两英里外有一场"萨里雄鹿（Surrey Stags）"的集会，不少猎手三三两两聚在门口，议论着昨夜的霜降之后，今日出猎的胜算几何。洛芙迪不紧不慢地从人群中穿过，每一个男人都没逃过她那双利眼的细细审视。不，这一伙人没什么可怀疑的：他们显然个个都是表里如一的人物——嗓门粗大、纵马狂奔的汉子，一心只想着这一天的出猎；只是——说到这里，洛芙迪的目光越过旅馆的院子，落到马路对面——那个拿着一把柴刀、正在那儿对着篱笆乱砍的男人，又是谁呢？一个瘦脸、驼背的老家伙，戴一顶歪歪扭扭的帽子。看来，未可轻率地以为她那些尾巴已经撤了、已由着她自行其是地干活了。
+旅馆里，比起她清早离去时，热闹多了。两英里外有一场“萨里雄鹿（Surrey Stags）”的集会，不少猎手三三两两聚在门口，议论着昨夜的霜降之后，今日出猎的胜算几何。洛芙迪不紧不慢地从人群中穿过，每一个男人都没逃过她那双利眼的细细审视。不，这一伙人没什么可怀疑的：他们显然个个都是表里如一的人物——嗓门粗大、纵马狂奔的汉子，一心只想着这一天的出猎；只是——说到这里，洛芙迪的目光越过旅馆的院子，落到马路对面——那个拿着一把柴刀、正在那儿对着篱笆乱砍的男人，又是谁呢？一个瘦脸、驼背的老家伙，戴一顶歪歪扭扭的帽子。看来，未可轻率地以为她那些尾巴已经撤了、已由着她自行其是地干活了。
 
 ===Original===
 She went upstairs to her room. It was situated on the first floor in the front of the house, and consequently commanded a good view of the high road. She stood well back from the window, and at an angle whence she could see and not be seen, took a long, steady survey of the hedger. And the longer she looked the more convinced she was that the man's real work was something other than the billhook seemed to imply. He worked, so to speak, with his head over his shoulder, and when Loveday supplemented her eyesight with a strong field-glass, she could see more than one stealthy glance shot from beneath his bent-about hat in the direction of her window.
@@ -2148,7 +2160,7 @@ About an hour and a half afterwards, White, coming in, according to his promise,
 
 大约一个半小时之后，怀特依约前来汇报情形，发现她仍坐在窗前，不过面前摆着的已不是文具，而是针线——她正在缝补自己的手套。
 
-"我明天搭头班火车回城，"他一进门她便说，"我发觉这些倒霉玩意儿到处都是破洞，缝也缝不完。好了，说说你的汇报吧。"
+“我明天搭头班火车回城，”他一进门她便说，“我发觉这些倒霉玩意儿到处都是破洞，缝也缝不完。好了，说说你的汇报吧。”
 
 ===Original===
 White appeared to be in an elated frame of mind. "I've seen her!" he cried, "my Annie—they've got her, those confounded Sisters; but they shan't keep her—no, not if I have to pull the house down about their ears to get her out."
@@ -2168,21 +2180,21 @@ White appeared to be in an elated frame of mind. "I've seen her!" he cried, "my 
 "Ah, just as I expected."
 
 ===Chinese===
-怀特显得兴高采烈。"我见到她了！"他叫道，"我的安妮——是那些该死的修女把她弄去了；可她们留不住她——不，就算我得把那宅子掀个底朝天才能把她救出来，我也在所不惜。"
+怀特显得兴高采烈。“我见到她了！”他叫道，“我的安妮——是那些该死的修女把她弄去了；可她们留不住她——不，就算我得把那宅子掀个底朝天才能把她救出来，我也在所不惜。”
 
-"好了，你既然知道她在哪儿了，救她出来这事就不必操之过急，"洛芙迪说。"不过，我希望你没有失信于我，没有沉不住气去跟她搭话，从而暴露了自己；若真是那样，我只得另找替身了。"
+“好了，你既然知道她在哪儿了，救她出来这事就不必操之过急，”洛芙迪说。“不过，我希望你没有失信于我，没有沉不住气去跟她搭话，从而暴露了自己；若真是那样，我只得另找替身了。”
 
-"信誉，布鲁克小姐！"怀特愤愤不平地答道，"我坚守了职责，虽说眼睁睁看着她在那些孩子身边忙前忙后、把他们一一抱进车里，却不能跟她说一句话、连招一招手都不成，这滋味可真不好受。"
+“信誉，布鲁克小姐！”怀特愤愤不平地答道，“我坚守了职责，虽说眼睁睁看着她在那些孩子身边忙前忙后、把他们一一抱进车里，却不能跟她说一句话、连招一招手都不成，这滋味可真不好受。”
 
-"她今天跟驴车一块儿出去了吗？"
+“她今天跟驴车一块儿出去了吗？”
 
-"没有，她只是拿毯子把孩子们裹好抱进车里，然后就回屋去了。两个老修女，丑得跟鬼似的，跟车出去了。我从窗子里瞧着她们，颠呀颠呀颠，拐过弯不见了，我赶紧一溜烟冲下楼梯，跳上车，三两下就追了上去，足足盯了她们一个半钟头还多。"
+“没有，她只是拿毯子把孩子们裹好抱进车里，然后就回屋去了。两个老修女，丑得跟鬼似的，跟车出去了。我从窗子里瞧着她们，颠呀颠呀颠，拐过弯不见了，我赶紧一溜烟冲下楼梯，跳上车，三两下就追了上去，足足盯了她们一个半钟头还多。”
 
-"她们今天的目的地是？"
+“她们今天的目的地是？”
 
-"伍顿庄。"
+“伍顿庄。”
 
-"啊，正如我所料。"
+“啊，正如我所料。”
 
 ===Original===
 "Just as you expected?" echoed White.
@@ -2202,21 +2214,21 @@ White continued staring at her. "Miss Brooke," he said presently, in an altered 
 "Ah! I've no doubt they brought away with them something else beside old garments and broken victuals."
 
 ===Chinese===
-"正如您所料？"怀特跟着重复。
+“正如您所料？”怀特跟着重复。
 
-"我忘了。你还不知道警方对这个修女会究竟抱有怎样的疑情，也不知道我有何理由认为，一年中到了这个时节，伍顿庄对她们也许有特别的吸引力。"
+“我忘了。你还不知道警方对这个修女会究竟抱有怎样的疑情，也不知道我有何理由认为，一年中到了这个时节，伍顿庄对她们也许有特别的吸引力。”
 
-怀特仍旧目不转睛地盯着她。"布鲁克小姐，"过了一会儿他换了一种口气说，"不管这修女会叫人起怎样的疑心，我拿性命打赌，我的安妮与任何一种罪恶勾当都绝无干系。"
+怀特仍旧目不转睛地盯着她。“布鲁克小姐，”过了一会儿他换了一种口气说，“不管这修女会叫人起怎样的疑心，我拿性命打赌，我的安妮与任何一种罪恶勾当都绝无干系。”
 
-"哦，那是自然；十之八九，你的安妮是在某种情形下被诱骗入了这修女会——说得更确切些，是被她们攫住了，正如她们攫住了那些小残疾孤儿一样。"
+“哦，那是自然；十之八九，你的安妮是在某种情形下被诱骗入了这修女会——说得更确切些，是被她们攫住了，正如她们攫住了那些小残疾孤儿一样。”
 
-"正是如此！"他激动地叫道；"您在山上跟我谈起她们时，我心里冒出的就是这个念头，要不然您放心——"
+“正是如此！”他激动地叫道；“您在山上跟我谈起她们时，我心里冒出的就是这个念头，要不然您放心——”
 
-"她们在那大宅里得到什么周济了吗？"洛芙迪打断他。
+“她们在那大宅里得到什么周济了吗？”洛芙迪打断他。
 
-"得到了；两个丑老太婆里头的一个，带着驴车停在庄园门房的大门外头，另一位美人儿独自上了宅子。她在里头，我估摸，待了一刻钟上下，等她回来时，后面跟着一个仆人，捧着一包东西和一只篮子。"
+“得到了；两个丑老太婆里头的一个，带着驴车停在庄园门房的大门外头，另一位美人儿独自上了宅子。她在里头，我估摸，待了一刻钟上下，等她回来时，后面跟着一个仆人，捧着一包东西和一只篮子。”
 
-"啊！我毫不怀疑，她们带走的，除了一包旧衣裳和一篮残羹剩饭之外，还有别的东西。"
+“啊！我毫不怀疑，她们带走的，除了一包旧衣裳和一篮残羹剩饭之外，还有别的东西。”
 
 ===Original===
 White stood in front of her, fixing a hard, steady gaze upon her.
@@ -2238,19 +2250,19 @@ Loveday looked him full in the face. "Communicate with the police immediately," 
 ===Chinese===
 怀特站到她面前，目光灼灼、一动不动地盯着她。
 
-"布鲁克小姐，"过了一会儿他说，话音与脸上的神情一样冷峻，"依您看，这些女人今早去伍顿庄，真正的目的是什么？"
+“布鲁克小姐，”过了一会儿他说，话音与脸上的神情一样冷峻，“依您看，这些女人今早去伍顿庄，真正的目的是什么？”
 
-"怀特先生，倘若我存心帮一伙窃贼今夜闯进伍顿庄，您不觉得我会极有兴致从她们口中打听出：宅子的主人不在家；屋里睡夜的男仆有两个新近被辞退了、空缺尚无人顶替；还有，那些狗夜里从不解链，而它们的狗窝在宅子的一侧，管家配膳室却不在那一头吗？这些情形，我坐在这把椅子上、寸步未离地便打听清楚了，而且我确信它们多半属实。话虽如此，倘若我是个职业窃贼，我可不会满足于'多半属实'的情报，而是要设法弄到'万无一失'的情报，于是便会派同党直捣源头去打探。这回您明白了吗？"
+“怀特先生，倘若我存心帮一伙窃贼今夜闯进伍顿庄，您不觉得我会极有兴致从她们口中打听出：宅子的主人不在家；屋里睡夜的男仆有两个新近被辞退了、空缺尚无人顶替；还有，那些狗夜里从不解链，而它们的狗窝在宅子的一侧，管家配膳室却不在那一头吗？这些情形，我坐在这把椅子上、寸步未离地便打听清楚了，而且我确信它们多半属实。话虽如此，倘若我是个职业窃贼，我可不会满足于‘多半属实’的情报，而是要设法弄到‘万无一失’的情报，于是便会派同党直捣源头去打探。这回您明白了吗？”
 
 怀特抱起双臂，低头俯视着她。
 
-"您打算怎么办？"他问，语气短促而生硬。
+“您打算怎么办？”他问，语气短促而生硬。
 
-洛芙迪直视着他的脸。"立刻通知警方，"她答道，"而且我想劳驾你现在就替我捎一张条子，送到雷盖特给冈宁巡官。"
+洛芙迪直视着他的脸。“立刻通知警方，”她答道，“而且我想劳驾你现在就替我捎一张条子，送到雷盖特给冈宁巡官。”
 
-"那安妮怎么办？"
+“那安妮怎么办？”
 
-"这一点我想你不必担心。我毫不怀疑，等到她入会的情形一经查明，便会证明她与那个愚蠢地把房子租给这些女人的约翰·默里一样，是受了欺骗、遭了利用的。别忘了，安妮还有科波兰太太替她的人格作保呢。"
+“这一点我想你不必担心。我毫不怀疑，等到她入会的情形一经查明，便会证明她与那个愚蠢地把房子租给这些女人的约翰·默里一样，是受了欺骗、遭了利用的。别忘了，安妮还有科波兰太太替她的人格作保呢。”
 
 ===Original===
 White stood silent for awhile.
@@ -2270,19 +2282,20 @@ White read the words as she wrote them with a curious expression passing over hi
 He took the note, which she sealed and handed to him, and strode out of the room.
 
 ===Chinese===
+
 怀特默默站了一会儿。
 
-"您要我这便送去给巡官的，是张什么样的条子？"过了一会儿他问。
+“您要我这便送去给巡官的，是张什么样的条子？”过了一会儿他问。
 
-"你愿意的话，我一边写你一边看，"洛芙迪答道。她从皮夹里取出一张通信卡片，用一支不褪色铅笔，写下如下字句——
+“你愿意的话，我一边写你一边看，”洛芙迪答道。她从皮夹里取出一张通信卡片，用一支不褪色铅笔，写下如下字句——
 
-"今夜伍顿庄将遭不测——把注意力集中到那里去。
+“今夜伍顿庄将遭不测——把注意力集中到那里去。
 
-L. B."
+“L. B.”
 
 怀特一边看着她写下这些字，俊朗的脸上掠过一种古怪的神情。
 
-"是，"他说，语气仍跟方才一样生硬。"这封我送去，我向您保证，可我不会给您带回任何回音。我再也不替您盯梢了——这营生不合我的脾性。办正事有正正派派的法子，我就走那条法子——旁的什么法子都不走——非把我的安妮从那个贼窝里弄出来不可。"
+“是，”他说，语气仍跟方才一样生硬。“这封我送去，我向您保证，可我不会给您带回任何回音。我再也不替您盯梢了——这营生不合我的脾性。办正事有正正派派的法子，我就走那条法子——旁的什么法子都不走——非把我的安妮从那个贼窝里弄出来不可。”
 
 他接过她封好递给他的条子，大步走出了房间。
 
@@ -2294,9 +2307,10 @@ Loveday seemed determined to make that hedger's work easy for him. The short win
 About half-an-hour afterwards, as she threw a casual glance across the road, she saw that the hedger had disappeared, but that two ill-looking tramps sat munching bread and cheese under the hedge to which his billhook had done so little service. Evidently the intention was, one way or another, not to lose sight of her so long as she remained in Redhill.
 
 ===Chinese===
+
 洛芙迪从窗子里看着他跨上自行车。究竟是她多心呢，还是他骑车驶出院子的当儿，与马路对面那个砍篱笆的家伙之间，确乎飞快地交换了一个心照不宣的眼色？
 
-洛芙迪似乎打定了主意，要叫那砍篱笆的家伙省些气力。冬日的白昼本就短，这会儿天色更是一天天向晚，从外头看，她的屋子必定正越来越暗。她点亮了天花板上吊着的那盏煤气枝形灯，依然不拉百叶窗、不掩窗帘，坐回窗前的老位子，摊开文具，开始撰写一份给林奇大院上司的长篇详尽报告。
+洛芙迪似乎打定了主意，要叫那砍篱笆的家伙省些气力。冬日的白昼本就短，这会儿天色正迅速暗下来，从外头看，她的屋子必定正越来越暗。她点亮了天花板上吊着的那盏煤气枝形灯，依然不拉百叶窗、不掩窗帘，坐回窗前的老位子，摊开文具，开始撰写一份给林奇大院上司的长篇详尽报告。
 
 大约半个钟头之后，她随意朝马路对面瞟了一眼，瞧见那个砍篱笆的已经不见了，取而代之的，是篱笆底下坐着两个面目不善的流浪汉，正在那儿啃面包吃奶酪。可见对方的用意是，不管想什么法子，只要她还在雷德希尔一天，就休想叫她脱离他们的视线。
 
@@ -2318,13 +2332,13 @@ Thus it ran:
 
 冈宁不动声色地读完条子。然后他穿过房间走到壁炉前，把那张卡片尽量挨近炉栏地举着，留意着不去烤焦它。
 
-"今早我收到她一封电报，"他向自己的心腹手下解释道，"叫我白天全凭化学药剂和煤炭，这当然意味着她会用隐形墨水给我写信。毫无疑问，这条关于伍顿庄的消息什么也不是——"
+“今早我收到她一封电报，”他向自己的心腹手下解释道，“叫我白天全凭化学药剂和煤炭，这当然意味着她会用隐形墨水给我写信。毫无疑问，这条关于伍顿庄的消息什么也不是——”
 
-他陡然收住话头，失声叫道："咦！这是什么！"原来，他把卡片从火边收回之后，洛芙迪真正的信息，赫然在那条假信息的字里行间，以粗重清晰的笔迹显现了出来。
+他陡然收住话头，失声叫道：“咦！这是什么！”原来，他把卡片从火边收回之后，洛芙迪真正的信息，赫然在那条假信息的字里行间，以粗重清晰的笔迹显现了出来。
 
 它是这样写的：
 
-"今夜北角将遭袭击——一伙亡命之徒——务必做好一场恶战的准备。尤其要守住那间电力引擎房。无论如何不得设法与我联络；我被盯得如此之紧，任何试图与我联络的举动，都可能坏了你们诱捕这帮恶棍的好事。L. B."
+“今夜北角将遭袭击——一伙亡命之徒——务必做好一场恶战的准备。尤其要守住那间电力引擎房。无论如何不得设法与我联络；我被盯得如此之紧，任何试图与我联络的举动，都可能坏了你们诱捕这帮恶棍的好事。L. B.”
 
 ===Original===
 That night when the moon went down behind Reigate Hill an exciting scene was enacted at "North Cape." The Surrey Gazette, in its issue the following day, gave the subjoined account of it under the heading, "Desperate encounter with burglars."
@@ -2332,15 +2346,15 @@ That night when the moon went down behind Reigate Hill an exciting scene was ena
 "Last night, 'North Cape,' the residence of Mr. Jameson, was the scene of an affray between the police and a desperate gang of burglars. 'North Cape' is lighted throughout with electricity, and the burglars, four in number, divided in half—two being told off to enter and rob the house, and two to remain at the engine-shed, where the electricity is stored, so that, at a given signal, should need arise, the wires might be unswitched, the inmates of the house thrown into sudden darkness and confusion, and the escape of the marauders thereby facilitated. Mr. Jameson, however, had received timely warning from the police of the intended attack, and he, with his two sons, all well armed, sat in darkness in the inner hall awaiting the coming of the thieves. The police were stationed, some in the stables, some in outbuildings nearer to the house, and others in more distant parts of the grounds. The burglars effected their entrance by means of a ladder placed to a window of the servants' staircase which leads straight down to the butler's pantry and to the safe where the silver is kept. The fellows, however, had no sooner got into the house than the police issuing from their hiding-place outside, mounted the ladder after them and thus cut off their retreat. Mr. Jameson and his two sons, at the same moment, attacked them in front, and thus overwhelmed by numbers, the scoundrels were easily secured. It was at the engine-house outside that the sharpest struggle took place. The thieves had forced open the door of this engine-shed with their jimmies immediately on their arrival, under the very eyes of the police, who lay in ambush in the stables, and when one of the men, captured in the house, contrived to sound an alarm on his whistle, these outside watchers made a rush for the electrical jars, in order to unswitch the wires. Upon this the police closed upon them, and a hand-to-hand struggle followed, and if it had not been for the timely assistance of Mr. Jameson and his sons, who had fortunately conjectured that their presence here might be useful, it is more than likely that one of the burglars, a powerfully-built man, would have escaped.
 
 ===Chinese===
-那天夜里，当月亮落到雷盖特山背后时，"北角"上演了一幕惊心动魄的好戏。次日出版的《萨里公报》（Surrey Gazette），在"与窃贼殊死搏斗"的标题下，登载了如下报道：
+那天夜里，当月亮落到雷盖特山背后时，“北角”上演了一幕惊心动魄的好戏。次日出版的《萨里公报》（Surrey Gazette），在“与窃贼殊死搏斗”的标题下，登载了如下报道：
 
-"昨夜，詹姆森先生的宅邸'北角'，成为警方与一伙亡命窃贼之间一场混战的现场。'北角'全宅用电照明，窃贼共四人，分为两拨——两人被派定入室行窃，两人留守在储电的引擎棚，以便在约定信号之下，一旦情形所需，便可切断电线，叫屋里的人骤然陷入一片漆黑和混乱，从而便于这伙贼人脱身。然而詹姆森先生已从警方及时得到预警，便与他的两个儿子，全副武装，在内厅里摸黑坐等窃贼上门。警方则分头埋伏，一部在马厩里，一部在离宅子更近的外屋，其余的分布在园子更远的各处。窃贼们架起一道梯子，从仆人楼梯间的一扇窗户翻了进去——那楼梯间直通管家配膳室和存放银器的保险柜。然而这伙家伙刚一进屋，埋伏在外头的警察便从藏身处一拥而出，顺着梯子跟了上去，就此截断了他们的退路。与此同时，詹姆森先生和他的两个儿子从正面发起攻击，这伙恶棍寡不敌众，登时束手就擒。交锋最激烈之处，是在外头的引擎房。那几个贼一到现场，便在埋伏于马厩中的警方眼皮底下，用撬棍硬生生撬开了引擎棚的门。待到屋中被擒的一人瞅空吹响哨子发出警报，外头望风的这几个便朝电池瓶扑将过去，要切断电线。见此情景，警方一拥而上将其围住，一场短兵相接的肉搏随之展开，若不是詹姆森先生父子三人恰巧料到此处用得着他们、及时赶到施以援手，那四个窃贼里有一个体格健壮的家伙，十之八九就要逃脱了。
+“昨夜，詹姆森先生的宅邸‘北角’，成为警方与一伙亡命窃贼之间一场混战的现场。‘北角’全宅用电照明，窃贼共四人，分为两拨——两人被派定入室行窃，两人留守在储电的引擎棚，以便在约定信号之下，一旦情形所需，便可切断电线，叫屋里的人骤然陷入一片漆黑和混乱，从而便于这伙贼人脱身。然而詹姆森先生已从警方及时得到预警，便与他的两个儿子，全副武装，在内厅里摸黑坐等窃贼上门。警方则分头埋伏，一部在马厩里，一部在离宅子更近的外屋，其余的分布在园子更远的各处。窃贼们架起一道梯子，从仆人楼梯间的一扇窗户翻了进去——那楼梯间直通管家配膳室和存放银器的保险柜。然而这伙家伙刚一进屋，埋伏在外头的警察便从藏身处一拥而出，顺着梯子跟了上去，就此截断了他们的退路。与此同时，詹姆森先生和他的两个儿子从正面发起攻击，这伙恶棍寡不敌众，登时束手就擒。交锋最激烈之处，是在外头的引擎房。那几个贼一到现场，便在埋伏于马厩中的警方眼皮底下，用撬棍硬生生撬开了引擎棚的门。待到屋中被擒的一人瞅空吹响哨子发出警报，外头望风的这几个便朝电池瓶扑将过去，要切断电线。见此情景，警方一拥而上将其围住，一场短兵相接的肉搏随之展开，若不是詹姆森先生父子三人恰巧料到此处用得着他们、及时赶到施以援手，那四个窃贼里有一个体格健壮的家伙，十之八九就要逃脱了。
 
 ===Original===
 "The names of the captured men are John Murray, Arthur and George Lee (father and son), and a man with so many aliases that it is difficult to know which is his real name. The whole thing had been most cunningly and carefully planned. The elder Lee, lately released from penal servitude for a similar offence, appears to have been prime mover in the affair. This man had, it seems, a son and a daughter, who, through the kindness of friends, had been fairly well placed in life: the son at an electrical engineers' in London, the daughter as nursery governess at Wootton Hall. Directly this man was released from Portland, he seems to have found out his children and done his best to ruin them both. He was constantly at Wootton Hall endeavouring to induce his daughter to act as an accomplice to a robbery of the house. This so worried the girl that she threw up her situation and joined a Sisterhood that had recently been established in the neighbourhood. Upon this, Lee's thoughts turned in another direction. He induced his son, who had saved a little money, to throw up his work in London, and join him in his disreputable career. The boy is a handsome young fellow, but appears to have in him the makings of a first-class criminal. In his work as an electrical engineer he had made the acquaintance of the man John Murray, who, it is said, has been rapidly going downhill of late. Murray was the owner of the house rented by the Sisterhood that Miss Lee had joined, and the idea evidently struck the brains of these three scoundrels that this Sisterhood, whose antecedents were a little mysterious, might be utilized to draw off the attention of the police from themselves and from the especial house in the neighbourhood that they had planned to attack. With this end in view, Murray made an application to the police to have the Sisters watched, and still further to give colour to the suspicions he had endeavoured to set afloat concerning them, he and his confederates made feeble attempts at burglary upon the houses at which the Sisters had called, begging for scraps. It is a matter for congratulation that the plot, from beginning to end, has been thus successfully unearthed, and it is felt on all sides that great credit is due to Inspector Gunning and his skilled coadjutors for the vigilance and promptitude they have displayed throughout the affair."
 
 ===Chinese===
-"被擒各人的姓名是：约翰·默里，阿瑟·李与乔治·李（父子二人），以及一个化名多得无从知道究竟哪个才是真名的男人。整桩事情策划得极为周密、极为狡诈。年长的李不久前才因同类罪行服完苦役获释，看来是此案的主谋。据说此人有子有女，靠了朋友们的善意，两个孩子在世上都安置得还算妥当：儿子在伦敦一家电气工程行做事，女儿在伍顿庄做幼儿家庭教师。此人一出波特兰的狱，似乎就找上了他的两个孩子，千方百计要把他俩都毁了。他三天两头往伍顿庄跑，软硬兼施要女儿给盗劫那所宅子做内应。姑娘被他缠得苦不堪言，索性辞了差事，加入了近来在那一带新设立的一个修女会。于是李便转了个念头。他撺掇攒了一点小钱的儿子辞了伦敦的差事，入伙与他一同为非作歹。这小伙子生得一表人才，骨子里却似乎大有成为一个一流罪犯的苗头。他在电气工程行当差时，结识了约翰·默里其人——据说此人近来正急速地走下坡路。默里正是那位小姐所入的修女会租用房屋的房东，于是这三个恶棍脑子里显然冒出了一个念头：这个来路有些神秘的修女会，正可拿来作幌子，把警方的注意力从他们自己、以及他们图谋下手的那处宅子引开。本着这一目的，默里便主动向警方提出，要他们监视那些修女；为了更进一步地坐实他竭力散布的、关于修女们的疑情，他和他的同伙还在那些修女上门化缘、讨要剩饭的几处宅子，煞有介事地做了几番并不卖力的盗窃尝试。这一阴谋从头到尾被如此顺利地揭穿，实属可喜可贺；各方一致认为，冈宁巡官及其得力的助手们，在整个案件中表现出的警觉与果断，值得大加赞许。"
+“被擒各人的姓名是：约翰·默里，阿瑟·李与乔治·李（父子二人），以及一个化名多得无从知道究竟哪个才是真名的男人。整桩事情策划得极为周密、极为狡诈。年长的李不久前才因同类罪行服完苦役获释，看来是此案的主谋。据说此人有子有女，靠了朋友们的善意，两个孩子在世上都安置得还算妥当：儿子在伦敦一家电气工程行做事，女儿在伍顿庄做幼儿家庭教师。此人一出波特兰的狱，似乎就找上了他的两个孩子，千方百计要把他俩都毁了。他三天两头往伍顿庄跑，软硬兼施要女儿给盗劫那所宅子做内应。姑娘被他缠得苦不堪言，索性辞了差事，加入了近来在那一带新设立的一个修女会。于是李便转了个念头。他撺掇攒了一点小钱的儿子辞了伦敦的差事，入伙与他一同为非作歹。这小伙子生得一表人才，骨子里却似乎大有成为一个一流罪犯的苗头。他在电气工程行当差时，结识了约翰·默里其人——据说此人近来正急速地走下坡路。默里正是那位小姐所入的修女会租用房屋的房东，于是这三个恶棍脑子里显然冒出了一个念头：这个来路有些神秘的修女会，正可拿来作幌子，把警方的注意力从他们自己、以及他们图谋下手的那处宅子引开。本着这一目的，默里便主动向警方提出，要他们监视那些修女；为了更进一步地坐实他竭力散布的、关于修女们的疑情，他和他的同伙还在那些修女上门化缘、讨要剩饭的几处宅子，煞有介事地做了几番并不卖力的盗窃尝试。这一阴谋从头到尾被如此顺利地揭穿，实属可喜可贺；各方一致认为，冈宁巡官及其得力的助手们，在整个案件中表现出的警觉与果断，值得大加赞许。”
 
 ===Original===
 Loveday read aloud this report, with her feet on the fender of the Lynch Court office.
@@ -2354,11 +2368,11 @@ Loveday read aloud this report, with her feet on the fender of the Lynch Court o
 ===Chinese===
 洛芙迪把脚搁在林奇大院事务所的炉栏上，大声朗读着这篇报道。
 
-"就其所及的范围而言，倒也准确，"她放下报纸说。
+“就其所及的范围而言，倒也准确，”她放下报纸说。
 
-"可我们还想知道得更多一点，"戴尔先生说。"首先，我想知道，是什么把你的怀疑从那些不幸的修女身上引开了？"
+“可我们还想知道得更多一点，”戴尔先生说。“首先，我想知道，是什么把你的怀疑从那些不幸的修女身上引开了？”
 
-"是她们对待孩子的那副样子，"洛芙迪不假思索地答道。"我见过各色各样的女罪犯摆弄孩子，我注意到，她们虽然偶尔——这已属罕见——也会对孩子流露出某种粗鲁的善意，可温情她们是断断拿不出来的。诚然，莫妮卡嬷嬷的那张脸不好看，这我必须承认；可她把那个小残疾孩子从车里抱出来、把他的小瘦手揽到自己脖子上、把他抱进屋里的那副样子，却有一种说不出的动人。顺便说一句，我倒很想请教某位快手快脚的相面先生，他将如何解释莫妮卡嬷嬷面貌之粗鄙，与年轻的李那不容置疑的好相貌之间的反差——在这桩案子里，遗传可丝毫也说明不了问题。"
+“是她们对待孩子的那副样子，”洛芙迪不假思索地答道。“我见过各色各样的女罪犯摆弄孩子，我注意到，她们虽然偶尔——这已属罕见——也会对孩子流露出某种粗鲁的善意，可温情她们是断断拿不出来的。诚然，莫妮卡嬷嬷的那张脸不好看，这我必须承认；可她把那个小残疾孩子从车里抱出来、把他的小瘦手揽到自己脖子上、把他抱进屋里的那副样子，却有一种说不出的动人。顺便说一句，我倒很想请教某位快手快脚的相面先生，他将如何解释莫妮卡嬷嬷面貌之粗鄙，与年轻的李那不容置疑的好相貌之间的反差——在这桩案子里，遗传可丝毫也说明不了问题。”
 
 ===Original===
 "Another question," said Mr. Dyer, not paying much heed to Loveday's digression: "how was it you transferred your suspicions to John Murray?"
@@ -2368,11 +2382,11 @@ Loveday read aloud this report, with her feet on the fender of the Lynch Court o
 "Ah, that sounded an important keynote, and led you to connect Murray and the younger Lee immediately."
 
 ===Chinese===
-"还有一个问题，"戴尔先生说，没怎么理会洛芙迪这番跑题的话，"你是怎样把怀疑转移到约翰·默里身上去的？"
+“还有一个问题，”戴尔先生说，没怎么理会洛芙迪这番跑题的话，“你是怎样把怀疑转移到约翰·默里身上去的？”
 
-"起先我并没有立刻就转过去，虽说打一开头我便觉得蹊跷：他怎会那样热心地替警方包办差事。关于默里，在我头一回、也是唯一一回见到他的场合所留意的最主要的一点，是他在自行车上出过一桩事故——他那盏车灯玻璃的右下角有一处细小的星状裂纹，灯壳本身在同一侧也凹了一块，挂钩也不知去向，是用一截电线保险丝绑在车上的。第二天早晨，我正往山上诺思菲尔德方向走去，一个骑着那同一辆自行车的年轻人上来跟我搭话——错不了——玻璃上的星状裂纹、凹痕、保险丝，三样俱全。"
+“起先我并没有立刻就转过去，虽说打一开头我便觉得蹊跷：他怎会那样热心地替警方包办差事。关于默里，在我头一回、也是唯一一回见到他的场合所留意的最主要的一点，是他在自行车上出过一桩事故——他那盏车灯玻璃的右下角有一处细小的星状裂纹，灯壳本身在同一侧也凹了一块，挂钩也不知去向，是用一截电线保险丝绑在车上的。第二天早晨，我正往山上诺思菲尔德方向走去，一个骑着那同一辆自行车的年轻人上来跟我搭话——错不了——玻璃上的星状裂纹、凹痕、保险丝，三样俱全。”
 
-"啊，这一下便敲下了一记要紧的定音锤，叫你当即把默里和年轻的李联系到了一处。"
+“啊，这一下便敲下了一记要紧的定音锤，叫你当即把默里和年轻的李联系到了一处。”
 
 ===Original===
 "It did, and, of course, also at once gave the lie to his statement that he was a stranger in the place, and confirmed my opinion that there was nothing of the north-countryman in his accent. Other details in his manner and appearance gave rise to other suspicions. For instance, he called himself a press reporter by profession, and his hands were coarse and grimy as only a mechanic's could be. He said he was a bit of a literary man, but the Tennyson that showed so obtrusively from his pocket was new, and in parts uncut, and totally unlike the well-thumbed volume of the literary student. Finally, when he tried and failed to put my latchkey into his waistcoat pocket, I saw the reason lay in the fact that the pocket was already occupied by a soft coil of electric fuse, the end of which protruded. Now, an electric fuse is what an electrical engineer might almost unconsciously carry about with him, it is so essential a part of his working tools, but it is a thing that a literary man or a press reporter could have no possible use for."
@@ -2380,9 +2394,9 @@ Loveday read aloud this report, with her feet on the fender of the Lynch Court o
 "Exactly, exactly. And it was no doubt, that bit of electric fuse that turned your thoughts to the one house in the neighbourhood lighted by electricity, and suggested to your mind the possibility of electrical engineers turning their talents to account in that direction. Now, will you tell me, what, at that stage of your day's work, induced you to wire to Gunning that you would bring your invisible-ink bottle into use?"
 
 ===Chinese===
-"正是，而这一来，自然也立刻拆穿了他自称是本地生客的谎话，并且印证了我的判断：他的口音里头没有半点北方人的味道。他在举止和外表上的别样细节，又引起了别样怀疑。比方说，他自称职业是新闻记者，可他那一双手粗糙乌黑，只有机械工的手才会是那个样子。他说自己算半个文人，可那本从他兜里招摇地探出一截的丁尼生诗集，却崭新得很，有些书页连边都没裁开，与一个文学习读者那本翻得卷了边、磨了毛的诗集，截然不同。最后，当他试着要把我的门钥匙塞进马甲口袋却没塞成时，我看出了原委：那只口袋早已被一圈软软的电线保险丝占据，保险丝的头还露在外面。要知道，电线保险丝，是一个电气工程师几乎会下意识地随身带着的东西，它是他干活的家什里再要紧不过的一部分；可一个文人或者一个新闻记者，要这玩意儿有什么用呢？"
+“正是，而这一来，自然也立刻拆穿了他自称是本地生客的谎话，并且印证了我的判断：他的口音里头没有半点北方人的味道。他在举止和外表上的别样细节，又引起了别样怀疑。比方说，他自称职业是新闻记者，可他那一双手粗糙乌黑，只有机械工的手才会是那个样子。他说自己算半个文人，可那本从他兜里招摇地探出一截的丁尼生诗集，却崭新得很，有些书页连边都没裁开，与一个文学习读者那本翻得卷了边、磨了毛的诗集，截然不同。最后，当他试着要把我的门钥匙塞进马甲口袋却没塞成时，我看出了原委：那只口袋早已被一圈软软的电线保险丝占据，保险丝的头还露在外面。要知道，电线保险丝，是一个电气工程师几乎会下意识地随身带着的东西，它是他干活的家什里再要紧不过的一部分；可一个文人或者一个新闻记者，要这玩意儿有什么用呢？”
 
-"正是，正是。想必正是那一截电线保险丝，把你的心思引到了邻近唯一一户用电照明的宅子上，并向你提示了电气工程师们在那上面施展手段的可能。那么，请你告诉我，在你那一天的工作进行到那个阶段时，是什么促使你给冈宁拍电报，说你要动用你的隐形墨水瓶了？"
+“正是，正是。想必正是那一截电线保险丝，把你的心思引到了邻近唯一一户用电照明的宅子上，并向你提示了电气工程师们在那上面施展手段的可能。那么，请你告诉我，在你那一天的工作进行到那个阶段时，是什么促使你给冈宁拍电报，说你要动用你的隐形墨水瓶了？”
 
 ===Original===
 "That was simply a matter or precaution; it did not compel me to the use of invisible ink, if I saw other safe methods of communication. I felt myself being hemmed in on all sides with spies, and I could not tell what emergency might arise. I don't think I have ever had a more difficult game to play. As I walked and talked with the young fellow up the hill, it became clear to me that if I wished to do my work I must lull the suspicions of the gang, and seem to walk into their trap. I saw by the persistent way in which Wootton Hall was forced on my notice that it was wished to fix my suspicions there. I accordingly, to all appearance, did so, and allowed the fellows to think they were making a fool of me."
@@ -2392,11 +2406,12 @@ Loveday read aloud this report, with her feet on the fender of the Lynch Court o
 "The only person one is at all sorry for in this affair is poor little Sister Anna," said Loveday pityingly; "and yet, perhaps, all things considered, after her sorry experience of life, she may not be so badly placed in a Sisterhood where practical Christianity—not religious hysterics—is the one and only rule of the order."
 
 ===Chinese===
-"那不过是防患于未然；它并不等于非逼着我使用隐形墨水不可，倘若我另有安全的联络法子。我感到自己正被四面八方的密探围拢来，又说不准会出什么变故。我还从来不曾打过这么艰难的一局牌。我跟那年轻人一边走一边谈着上山时，我心里便越来越明白：我若想办成我的事，就必须先稳住这伙人的疑心，佯装中了他们的圈套。我瞧他们那样一而再、再而三地把伍顿庄往我眼前塞，便明白他们是巴望我把疑心钉在那上面。于是我顺水推舟，装出果然如此的样子，由着那帮家伙以为他们正把我当猴耍。"
 
-"哈！哈！妙极了——害人者反害己，报应不爽！让那小无赖亲自去送那封把他们一伙送进大牢的信，这个主意真是再妙不过。而他这一路上还自以为得计，在袖子里偷着乐，想着他把我骗成了什么样的大傻瓜呢！哈，哈，哈！"戴尔先生笑得事务所里又是一片回响。
+“那不过是防患于未然；它并不等于非逼着我使用隐形墨水不可，倘若我另有安全的联络法子。我感到自己正被四面八方的密探围拢来，又说不准会出什么变故。我还从来不曾打过这么艰难的一局牌。我跟那年轻人一边走一边谈着上山时，我心里便越来越明白：我若想办成我的事，就必须先稳住这伙人的疑心，佯装中了他们的圈套。我瞧他们那样一而再、再而三地把伍顿庄往我眼前塞，便明白他们是巴望我把疑心钉在那上面。于是我顺水推舟，装出果然如此的样子，由着那帮家伙以为他们正把我当猴耍。”
 
-"这整桩事里，唯一叫人多少有些惋惜的，只有可怜的小安娜嬷嬷，"洛芙迪怜惜地说；"然而，也许，通盘算来，在经历了他那一番凄凉的人世遭际之后，她待在一个以躬行基督教的善功——而非宗教性的歇斯底里——为唯一信条的修女会里，倒也不算太坏的去处。"
+“哈！哈！妙极了——害人者反害己，报应不爽！让那小无赖亲自去送那封把他们一伙送进大牢的信，这个主意真是再妙不过。而他这一路上还自以为得计，在袖子里偷着乐，想着他把你骗成了什么样的大傻瓜呢！哈，哈，哈！”戴尔先生笑得事务所里又是一片回响。
+
+“这整桩事里，唯一叫人多少有些惋惜的，只有可怜的小安娜嬷嬷，”洛芙迪怜惜地说；“然而，也许，通盘算来，在经历了她那一番凄凉的人世遭际之后，她待在一个以躬行基督教的善功——而非宗教性的歇斯底里——为唯一信条的修女会里，倒也不算太坏的去处。”
 
 ## A Princess’s Vengeance / 公主的复仇
 
@@ -2524,11 +2539,12 @@ Mr. Dyer introduced Miss Brooke, and she expressed her sympathy with him on the 
 “It is very good of you, I’m sure,” he replied, in a slow, soft drawl, not unpleasant to listen to. “My mother receives this afternoon from half past four to half past six, and I shall be very glad if you will allow me to introduce you to the inside of our house, and to the very ill-looking set that we have somehow managed to gather about us.”
 
 ===Chinese===
+
 他是个高挑英俊的年轻人，二十七八岁模样，从头到脚“收拾得体体面面”：八字胡上了蜡，钮孔里插一朵兰花，戴着浅色小羊皮手套，脚蹬漆皮靴。论外表，实在看不出丝毫足以印证他向戴尔先生所说的话——他“整夜不曾合眼，事实上，再这样煎熬二十四小时，就要了他的命了”。
 
 戴尔先生介绍了布鲁克小姐，她便就那桩占满他心思的痛心事，向他表达了同情。
 
-“您真是太好了，”他答道，语调慢悠悠、软绵绵的，拖着长腔，倒也不难听。“家母今天下午四点半到六点会客，若蒙您允许，我很乐意把您引进我们家屋里瞧瞧，也瞧瞧我们不知怎的竟招惹到身边的这帮模样不善的家伙。”
+“您真是太好了，”他答道，语调慢悠悠、软绵绵的，拖着长腔，倒也不难听。“家母今天下午四点半到六点半会客，若蒙您允许，我很乐意把您引进我们家屋里瞧瞧，也瞧瞧我们不知怎的竟招惹到身边的这帮模样不善的家伙。”
 
 ===Original===
 “The ill-looking set?”
@@ -3106,9 +3122,10 @@ The Major drew on his gloves; his colour had come back to him; he had resumed hi
 “I don’t think,” he said slowly, “I’ll trouble my mother or the Princess; and I shall be glad, if you have the opportunity, if you will make people understand that I only moved in the matter at all out of—of mere kindness to a young and friendless foreigner.”
 
 ===Chinese===
+
 “屈南！”
 
-“是的，这才是那姑娘的真姓；看来是格温夫人给她改叫屈尼耶的，因为她说‘屈南’按英语的读法听着刺耳——人们总爱在n后面硬加个g。她以‘屈尼耶’之名把姑娘介绍给德鲁斯太太，也许是忘了姑娘的真姓，要不就是觉得这事无关紧要。这一桩，无疑大大减轻了勒布伦领结婚证、把证书转交瑞士牧师时怕被察觉的顾虑。或许您有点奇怪，方才我们一开头谈话时，我怎么知道那些情形。那是今早从勒布伦嘴里问出来的。八点半我下楼到教堂，发现他已在那儿等着新娘了。他一看见我，激动得不得了，以为我要把您领来对付他，在最后一刻搅黄他的婚事。我向他担保绝无其事，他说的那番情形，我便转述给您了。不过，这故事里若还有什么细节您觉得欠缺，我想德鲁斯太太或公主定会补全——眼下既已无须再守什么秘密了。”
+“是的，这才是那姑娘的真姓；看来是格温夫人给她改叫屈尼耶的，因为她说‘屈南’按英语的读法听着刺耳——人们总爱在n后面硬加个g。她以‘屈尼耶’之名把姑娘介绍给德鲁斯太太，也许是忘了姑娘的真姓，要不就是觉得这事无关紧要。这一桩，无疑大大减轻了勒布伦领结婚证、把证书转交瑞士牧师时怕被察觉的顾虑。或许您有点奇怪，方才我们一开头谈话时，我怎么知道那些情形。那是今早从勒布伦嘴里问出来的。八点半我去了教堂，发现他已在那儿等着新娘了。他一看见我，激动得不得了，以为我要把您领来对付他，在最后一刻搅黄他的婚事。我向他担保绝无其事，他说的那番情形，我便转述给您了。不过，这故事里若还有什么细节您觉得欠缺，我想德鲁斯太太或公主定会补全——眼下既已无须再守什么秘密了。”
 
 少校戴上手套；他的脸色已恢复如常；那副从容圆滑的仪态也回来了。
 
@@ -3124,11 +3141,11 @@ The Major drew on his gloves; his colour had come back to him; he had resumed hi
 Off and on these two had been, so to speak, "jangling" a good deal that morning. Perhaps the fact was in part to be attributed to the biting east wind which had set Loveday's eyes watering with the gritty dust, as she had made her way to Lynch Court, and which was, at the present moment, sending the smoke, in aggravating gusts, down the chimney into Mr. Dyer's face. Thus it was, however. On the various topics that had chanced to come up for discussion that morning between Mr. Dyer and his colleague, they had each taken up, as if by design, diametrically opposite points of view.
 
 ===Chinese===
-"我承认，那桩匕首的事于我多少是个谜；可丢失项链一事——唔，我原以为连小孩子都看得明白。"戴尔先生恼怒地说，"一位年轻小姐弄丢了一件值钱的首饰，又想把事情压下去，其中的原委再明显不过了。"
+“我承认，那桩匕首的事于我多少是个谜；可丢失项链一事——唔，我原以为连小孩子都看得明白。”戴尔先生恼怒地说，“一位年轻小姐弄丢了一件值钱的首饰，又想把事情压下去，其中的原委再明显不过了。”
 
-"有时候，"布鲁克小姐平静地答道，"那再明显不过的原委，恰恰是该被推翻、而非接受的。"
+“有时候，”布鲁克小姐平静地答道，“那再明显不过的原委，恰恰是该被推翻、而非接受的。”
 
-那天上午，这两个人可以说是"拌嘴"拌了好一阵子。或许，这在一定程度上要归咎于那刺骨的东风：洛芙迪一路走到林奇大院时，挟着粗砺尘沙的风吹得她双眼流泪；而此刻，这风又一阵紧似一阵地把烟囱里的烟倒灌下来，直扑戴尔先生的脸。然而情形就是这样：那天上午戴尔先生与其同僚之间凡偶然提起的话题，两人都像是约好了一般，各执一端，针锋相对。
+那天上午，这两个人可以说是“拌嘴”拌了好一阵子。或许，这在一定程度上要归咎于那刺骨的东风：洛芙迪一路走到林奇大院时，挟着粗砺尘沙的风吹得她双眼流泪；而此刻，这风又一阵紧似一阵地把烟囱里的烟倒灌下来，直扑戴尔先生的脸。然而情形就是这样：那天上午戴尔先生与其同僚之间凡偶然提起的话题，两人都像是约好了一般，各执一端，针锋相对。
 
 ===Original===
 His temper altogether gave way now.
@@ -3138,7 +3155,7 @@ His temper altogether gave way now.
 ===Chinese===
 这一下，他的脾气彻底发作了。
 
-"倘若，"他说着，把手用力地拍在写字台上，"你立下一条原则，说那显而易见之事都该弃之不顾、改去追捧那玄奥难解之理，那你很快就会陷入一种窘境：非得去证明两个苹果再加两个苹果并不等于四个不可。不过算了，你若不愿照我的看法看事情，那也不该为此动气呀！"
+“倘若，”他说着，把手用力地拍在写字台上，“你立下一条原则，说那显而易见之事都该弃之不顾、改去追捧那玄奥难解之理，那你很快就会陷入一种窘境：非得去证明两个苹果再加两个苹果并不等于四个不可。不过算了，你若不愿照我的看法看事情，那也不该为此动气呀！”
 
 ===Original===
 "Mr. Hawke wishes to see you, sir," said a clerk, at that moment entering the room.
@@ -3148,7 +3165,7 @@ It was a fortunate diversion. Whatever might be the differences of opinion in wh
 Mr. Dyer's irritability vanished in a moment.
 
 ===Chinese===
-"霍克先生求见，先生。"一名办事员这时走进屋来说。
+“霍克先生求见，先生。”一名办事员这时走进屋来说。
 
 这来得正巧，是个得体的解围。无论这两人在私下里纵容自己有多少分歧，他们都十分小心，从不在主顾面前显露这些分歧。
 
@@ -3160,7 +3177,7 @@ Mr. Dyer's irritability vanished in a moment.
 The last sentence was added in a low and hurried tone, for Mr. Hawke was at that moment entering the room.
 
 ===Chinese===
-"请那位先生进来。"他对办事员说，随即转向洛芙迪，"这位是安东尼·霍克牧师（Rev. Anthony Hawke），就是我跟你提过的，门罗小姐暂住在他府上的那位先生。他是英国国教的牧师，约二十年前娶了一位富家小姐，便辞去了圣职。门罗小姐由她父亲乔治·门罗爵士从北京送到他这里照管，为的是让她躲开一个麻烦又不宜交往的求婚者。"
+“请那位先生进来。”他对办事员说，随即转向洛芙迪，“这位是安东尼·霍克牧师（Rev. Anthony Hawke），就是我跟你提过的，门罗小姐暂住在他府上的那位先生。他是英国国教的牧师，约二十年前娶了一位富家小姐，便辞去了圣职。门罗小姐由她父亲乔治·门罗爵士从北京送到他这里照管，为的是让她躲开一个麻烦又不宜交往的求婚者。”
 
 最后这一句是压低了声音、匆匆说出口的，因为霍克先生此刻正走进屋来。
 
@@ -3182,7 +3199,7 @@ As he spoke he took from his pocket a big, square envelope, from which he drew a
 On this sheet of paper were roughly drawn, in ink, two daggers, about six inches in length, with remarkably pointed blades.
 
 ===Chinese===
-"既然如此，我拿这个给您看看，想必也无妨了。"霍克先生说，"这是今早邮寄来的。您瞧，我的仇家还在紧追着我不放呢。"
+“既然如此，我拿这个给您看看，想必也无妨了。”霍克先生说，“这是今早邮寄来的。您瞧，我的仇家还在紧追着我不放呢。”
 
 他说着，从口袋里掏出一只方方正正的大信封，从中抽出一张大幅的信纸。
 
@@ -3198,7 +3215,7 @@ He placed both envelopes and their enclosures side by side, and in silence compa
 ===Chinese===
 戴尔先生颇有兴味地端详着这幅画。
 
-"我们把这幅画和它的信封，与您先前收到的那几封比一比。"他说着，打开写字台的一个抽屉，从中取出一只一模一样的信封。只不过这只信封里装的那张纸上，只画了一把匕首。
+“我们把这幅画和它的信封，与您先前收到的那几封比一比。”他说着，打开写字台的一个抽屉，从中取出一只一模一样的信封。只不过这只信封里装的那张纸上，只画了一把匕首。
 
 他把两只信封连同内里所装的纸张并排放好，默默加以比对。然后，他一言不发地把它们递给布鲁克小姐；她从口袋里取出一面放大镜，同样仔细入微地审视了一番。
 
@@ -3224,9 +3241,9 @@ Loveday laid down her glass.
 Mr. Hawke seemed much disturbed.
 
 ===Chinese===
-"这两只信封，"她说，"毫无疑问是同一个人写的地址；可最近这两把匕首，却不是出自画头一把匕首的那只手。头一把匕首，显然出自一只胆怯、犹疑、毫无艺术功底的手——您看这些线条多么飘忽，还有这里那里修补涂抹的痕迹。而画另两把匕首的人，我敢说，功底要好得多；轮廓虽粗犷，却遒劲自如。我想把这些图样带回去，闲暇时再细细比对一番。"
+“这两只信封，”她说，“毫无疑问是同一个人写的地址；可最近这两把匕首，却不是出自画头一把匕首的那只手。头一把匕首，显然出自一只胆怯、犹疑、毫无艺术功底的手——您看这些线条多么飘忽，还有这里那里修补涂抹的痕迹。而画另两把匕首的人，我敢说，功底要好得多；轮廓虽粗犷，却遒劲自如。我想把这些图样带回去，闲暇时再细细比对一番。”
 
-"哈，我就猜到你会这么看！"戴尔先生得意洋洋地说。
+“哈，我就猜到你会这么看！”戴尔先生得意洋洋地说。
 
 霍克先生似乎大为不安。
 
@@ -3236,9 +3253,9 @@ Mr. Hawke seemed much disturbed.
 Mr. Dyer shook his head. "Members of secret societies generally make pretty sure of their ground before they send out missives of this kind," he said. "I have never heard of such an error being made. I think, too, we mustn't build any theories on the Irish postmark; the letters may have been posted in Cork for the whole and sole purpose of drawing off attention from some other quarter."
 
 ===Chinese===
-"老天爷！"他失声惊呼，"您莫不是说，我有两个仇家这般纠缠我！这是怎么回事？会不会——您看有没有可能——这些东西是爱尔兰某个秘密结社的成员寄给我的——自然是弄错了——把我错认成旁人了？它们不可能是冲着我来的；我这一辈子，从不曾卷入任何形式的政治风波。"
+“老天爷！”他失声惊呼，“您莫不是说，我有两个仇家这般纠缠我！这是怎么回事？会不会——您看有没有可能——这些东西是爱尔兰某个秘密结社的成员寄给我的——自然是弄错了——把我错认成旁人了？它们不可能是冲着我来的；我这一辈子，从不曾卷入任何形式的政治风波。”
 
-戴尔先生摇摇头。"秘密结社的人发出这类信函之前，通常都把底细摸得清清楚楚，"他说，"我可从没听说过有这样的差池。还有，我想我们也不可单凭那爱尔兰的邮戳来立论；这些信说不定正是专程在科克投寄的，目的无非是把注意力从别处引开。"
+戴尔先生摇摇头。“秘密结社的人发出这类信函之前，通常都把底细摸得清清楚楚，”他说，“我可从没听说过有这样的差池。还有，我想我们也不可单凭那爱尔兰的邮戳来立论；这些信说不定正是专程在科克投寄的，目的无非是把注意力从别处引开。”
 
 ===Original===
 "Will you mind telling me a little about the loss of the necklace?" here said Loveday, bringing the conversation suddenly round from the daggers to the diamonds.
@@ -3246,9 +3263,9 @@ Mr. Dyer shook his head. "Members of secret societies generally make pretty sure
 "I think," interposed Mr. Dyer, turning towards her, "that the episode of the drawn daggers—drawn in a double sense—should be treated entirely on its own merits, considered as a thing apart from the loss of the necklace. I am inclined to believe that when we have gone a little further into the matter we shall find that each circumstance belongs to a different group of facts. After all, it is possible that these daggers may have been sent by way of a joke—a rather foolish one, I admit—by some harum-scarum fellow bent on causing a sensation."
 
 ===Chinese===
-"可否请您把丢失项链一事略说一说？"洛芙迪这时开口道，把话题从匕首骤然转到了钻石上。
+“可否请您把丢失项链一事略说一说？”洛芙迪这时开口道，把话题从匕首骤然转到了钻石上。
 
-"依我看，"戴尔先生转向她插话道，"这'画出来的匕首'一事——'画出来'在此是双关——应当完全就事论事地看待，当作与项链失窃不相干的一桩事来处理。我倾向于认为，待我们把事情再往深处查一查，便会发觉这两件事分属两组互不相干的事实。毕竟，也有可能这些匕首只是个恶作剧——我得承认，是个相当愚蠢的恶作剧——出自某个轻浮莽撞、存心要闹出点动静的家伙之手。"
+“依我看，”戴尔先生转向她插话道，“这‘画出来的匕首’一事——‘画出来’在此是双关——应当完全就事论事地看待，当作与项链失窃不相干的一桩事来处理。我倾向于认为，待我们把事情再往深处查一查，便会发觉这两件事分属两组互不相干的事实。毕竟，也有可能这些匕首只是个恶作剧——我得承认，是个相当愚蠢的恶作剧——出自某个轻浮莽撞、存心要闹出点动静的家伙之手。”
 
 ===Original===
 Mr. Hawke's face brightened.
@@ -3260,9 +3277,9 @@ Mr. Hawke's face brightened.
 ===Chinese===
 霍克先生的面色豁然开朗。
 
-"啊！您当真这么以为——当真这么以为？"他脱口而出，"您若能把这事这样归到某个恶作剧的人头上，我心里那块大石头可就落了地。世上到处都有这号人在外头游荡。说起来，我想起来了，我那侄子杰克（Jack），近来常常在我们家住着，这孩子又不如我所愿的那般稳重，他的熟人里头，准保有不少这种不三不四的家伙。"
+“啊！您当真这么以为——当真这么以为？”他脱口而出，“您若能把这事这样归到某个恶作剧的人头上，我心里那块大石头可就落了地。世上到处都有这号人在外头游荡。说起来，我想起来了，我那侄子杰克（Jack），近来常常在我们家住着，这孩子又不如我所愿的那般稳重，他的熟人里头，准保有不少这种不三不四的家伙。”
 
-"他的熟人里头准保有不少这种不三不四的家伙，"洛芙迪附和道，"这话无疑给戴尔先生的揣测增添了些分量。可与此同时，我想我们也理应看看案子的另一面，承认这样一种可能：这些匕首正是由与盗窃案有关的人一本正经、郑重其事地寄来的，意在恐吓您、阻挠此案的彻查。倘若果真如此，那我们顺着哪条线头去追都不要紧。我们若查到寄匕首的人，就笃定能揪出窃贼；或者，我们若一路追查、逮住了窃贼，那寄匕首的人也必在不远之处。"
+“他的熟人里头准保有不少这种不三不四的家伙，”洛芙迪附和道，“这话无疑给戴尔先生的揣测增添了些分量。可与此同时，我想我们也理应看看案子的另一面，承认这样一种可能：这些匕首正是由与盗窃案有关的人一本正经、郑重其事地寄来的，意在恐吓您、阻挠此案的彻查。倘若果真如此，那我们顺着哪条线头去追都不要紧。我们若查到寄匕首的人，就笃定能揪出窃贼；或者，我们若一路追查、逮住了窃贼，那寄匕首的人也必在不远之处。”
 
 ===Original===
 Mr. Hawke's face fell once more.
@@ -3274,9 +3291,9 @@ Mr. Hawke's face fell once more.
 ===Chinese===
 霍克先生的脸色又黯淡下来。
 
-"这处境可真不好受，"他缓缓说道，"我猜，不管他们是谁，总会按着规矩办事，下一回便会寄来一组三把匕首，果真那样，我大概就可以算作一个在劫难逃之人了。这一点我先前未曾想到，可如今我记起来了：我是在当着仆人的面，向霍克太太（Mrs. Hawke）力陈我要请警方介入之后，才收到头一把匕首的。我对她说，念在对乔治爵士的信义，我非这么做不可，因为项链是在我家失窃的。"
+“这处境可真不好受，”他缓缓说道，“我猜，不管他们是谁，总会按着规矩办事，下一回便会寄来一组三把匕首，果真那样，我大概就可以算作一个在劫难逃之人了。这一点我先前未曾想到，可如今我记起来了：我是在当着仆人的面，向霍克太太（Mrs. Hawke）力陈我要请警方介入之后，才收到头一把匕首的。我对她说，念在对乔治爵士的信义，我非这么做不可，因为项链是在我家失窃的。”
 
-"霍克太太反对您请警方介入吗？"洛芙迪问。
+“霍克太太反对您请警方介入吗？”洛芙迪问。
 
 ===Original===
 "Yes, most strongly. She entirely supported Miss Monroe in her wish to take no steps in the matter. Indeed, I should not have come round as I did last night to Mr. Dyer, if my wife had not been suddenly summoned from home by the serious illness of her sister. At least," he corrected himself with a little attempt at self-assertion, "my coming to him might have been a little delayed. I hope you understand, Mr. Dyer; I do not mean to imply that I am not master in my own house."
@@ -3284,9 +3301,10 @@ Mr. Hawke's face fell once more.
 "Oh, quite so, quite so," responded Mr. Dyer. "Did Mrs. Hawke or Miss Monroe give any reasons for not wishing you to move in the matter?"
 
 ===Chinese===
-"反对，极力反对。门罗小姐不愿对此事采取任何行动，霍克太太完全站在她那一边。说实话，要不是我妻子因其胞姐病重而被骤然唤离了家，我昨晚也不会回心转意来找戴尔先生了。至少，"他略带几分自重的口吻更正道，"我上他这儿来，或许会稍稍迟些。希望您明白我的意思，戴尔先生；我并非暗示我在自家做不了主。"
 
-"哦，自然，自然。"戴尔先生答道，"霍克太太或门罗小姐可曾给出不愿您插手的理由？"
+“反对，极力反对。门罗小姐不愿对此事采取任何行动，霍克太太完全站在她那一边。说实话，要不是我妻子因其胞姐病重而被骤然唤离了家，我昨晚也不会那样跑来找戴尔先生了。至少，”他略带几分自重的口吻更正道，“我上他这儿来，或许会稍稍迟些。希望您明白我的意思，戴尔先生；我并非暗示我在自家做不了主。”
+
+“哦，自然，自然。”戴尔先生答道，“霍克太太或门罗小姐可曾给出不愿您插手的理由？”
 
 ===Original===
 "All told, I should think they gave about a hundred reasons—I can't remember them all. For one thing, Miss Monroe said it might necessitate her appearing in the police courts, a thing she would not consent to do; and she certainly did not consider the necklace was worth the fuss I was making over it. And that necklace, sir, has been valued at over nine hundred pounds, and has come down to the young lady from her mother."
@@ -3294,9 +3312,9 @@ Mr. Hawke's face fell once more.
 "And Mrs. Hawke?"
 
 ===Chinese===
-"算起来，我想她们大约给了一百来条理由——我也记不全了。其一，门罗小姐说，这或许免不了要她上治安法庭，那是她万不肯做的事；她还说，那串项链实在犯不着我为它这样大动干戈。可是先生，那串项链估值在九百英镑以上，而且是由那位小姐的母亲传给她的。"
+“算起来，我想她们大约给了一百来条理由——我也记不全了。其一，门罗小姐说，这或许免不了要她上治安法庭，那是她万不肯做的事；她还说，那串项链实在犯不着我为它这样大动干戈。可是先生，那串项链估值在九百英镑以上，而且是由那位小姐的母亲传给她的。”
 
-"那霍克太太呢？"
+“那霍克太太呢？”
 
 ===Original===
 "Mrs. Hawke supported Miss Monroe in her views in her presence. But privately to me afterwards, she gave other reasons for not wishing the police called in. Girls, she said, were always careless with their jewellery, she might have lost the necklace in Peking, and never have brought it to England at all."
@@ -3304,9 +3322,9 @@ Mr. Hawke's face fell once more.
 "Quite so," said Mr. Dyer. "I think I understood you to say that no one had seen the necklace since Miss Monroe's arrival in England. Also, I believe it was she who first discovered it to be missing?"
 
 ===Chinese===
-"当着门罗小姐的面，霍克太太是支持她的看法的。可过后私下里对我说，她又给出了旁的理由，不愿请警方插手。她说，女孩子家对待首饰向来大意，那串项链说不定早就在北京丢了，压根儿就没带进英国。"
+“当着门罗小姐的面，霍克太太是支持她的看法的。可过后私下里对我说，她又给出了旁的理由，不愿请警方插手。她说，女孩子家对待首饰向来大意，那串项链说不定早就在北京丢了，压根儿就没带进英国。”
 
-"原来如此。"戴尔先生说，"我记得您好像说过，自门罗小姐抵英之后，再无人见过那串项链。还有，最先发现项链不见的，也是她本人吧？"
+“原来如此。”戴尔先生说，“我记得您好像说过，自门罗小姐抵英之后，再无人见过那串项链。还有，最先发现项链不见的，也是她本人吧？”
 
 ===Original===
 "Yes. Sir George, when he wrote apprising me of his daughter's visit, added a postscript to his letter, saying that his daughter was bringing her necklace with her and that he would feel greatly obliged if I would have it deposited with as little delay as possible at my bankers', where it could be easily got at if required. I spoke to Miss Monroe about doing this two or three times, but she did not seem at all inclined to comply with her father's wishes. Then my wife took the matter in hand—Mrs. Hawke, I must tell you, has a very firm, resolute manner—she told Miss Monroe plainly that she would not have the responsibility of those diamonds in the house, and insisted that there and then they should be sent off to the bankers. Upon this Miss Monroe went up to her room, and presently returned, saying that her necklace had disappeared. She herself, she said, had placed it in her jewel-case and the jewel-case in her wardrobe, when her boxes were unpacked. The jewel-case was in the wardrobe right enough, and no other article of jewellery appeared to have been disturbed, but the little padded niche in which the necklace had been deposited was empty. My wife and her maid went upstairs immediately, and searched every corner of the room, but, I'm sorry to say, without any result."
@@ -3314,9 +3332,9 @@ Mr. Hawke's face fell once more.
 "Miss Monroe, I suppose, has her own maid?"
 
 ===Chinese===
-"是的。乔治爵士写信告知我他女儿要来时，在信末加了一则附笔，说他女儿会把她的项链随身带来，恳请我尽快将其存入我的银行，以便需要时随时取用。这事我跟门罗小姐提过两三次，可她似乎全无意遵从父亲的意愿。后来我妻子接手了此事——我须告诉各位，霍克太太为人极有决断、行事果决——她直截了当地告诉门罗小姐，她不愿担着这串钻石存放在家中的责任，坚持当场就要把项链送去银行。于是门罗小姐上楼回了自己房间，不多时便回来说，她的项链不见了。她说，开箱时是她亲手把项链放进首饰盒，又把首饰盒放进衣橱里的。首饰盒确在衣橱中不假，其余首饰似乎也无翻动之痕，唯独原来安放项链的那个软衬小格空了。我妻子和她的贴身女仆立时上楼，把房间每个角落都搜了一遍，可惜——一无所获。"
+“是的。乔治爵士写信告知我他女儿要来时，在信末加了一则附笔，说他女儿会把她的项链随身带来，恳请我尽快将其存入我的银行，以便需要时随时取用。这事我跟门罗小姐提过两三次，可她似乎全无意遵从父亲的意愿。后来我妻子接手了此事——我须告诉各位，霍克太太为人极有决断、行事果决——她直截了当地告诉门罗小姐，她不愿担着这串钻石存放在家中的责任，坚持当场就要把项链送去银行。于是门罗小姐上楼回了自己房间，不多时便回来说，她的项链不见了。她说，开箱时是她亲手把项链放进首饰盒，又把首饰盒放进衣橱里的。首饰盒确在衣橱中不假，其余首饰似乎也无翻动之痕，唯独原来安放项链的那个软衬小格空了。我妻子和她的贴身女仆立时上楼，把房间每个角落都搜了一遍，可惜——一无所获。”
 
-"门罗小姐自己有贴身女仆吧？"
+“门罗小姐自己有贴身女仆吧？”
 
 ===Original===
 "No, she has not. The maid—an elderly native woman—who left Peking with her, suffered so terribly from seasickness that, when they reached Malta, Miss Monroe allowed her to land and remain there in charge of an agent of the P. and O. Company till an outward bound packet could take her back to China. It seems the poor woman thought she was going to die, and was in a terrible state of mind because she hadn't brought her coffin with her. I dare say you know the terror these Chinese have of being buried in foreign soil. After her departure, Miss Monroe engaged one of the steerage passengers to act as her maid for the remainder of the voyage."
@@ -3324,9 +3342,9 @@ Mr. Hawke's face fell once more.
 "Did Miss Monroe make the long journey from Peking accompanied only by this native woman?"
 
 ===Chinese===
-"她没有。从北京随她启程的那名女仆——一位上了年纪的本地妇人——晕船晕得死去活来，所以她们一到马耳他（Malta），门罗小姐便准她登岸，将她托付给半岛东方轮船公司（P. and O. Company）的一名代理人照管，等有返程班轮再送她回中国。据说那可怜的妇人自以为命将休矣，又因没把自己的棺材一并带来而惶恐万分。各位想必知道，中国人对葬身异乡有着怎样的恐惧。她走后，门罗小姐便雇了统舱里的一名乘客，在剩余的航程中充当她的女仆。"
+“她没有。从北京随她启程的那名女仆——一位上了年纪的本地妇人——晕船晕得死去活来，所以她们一到马耳他（Malta），门罗小姐便准她登岸，将她托付给半岛东方轮船公司（P. and O. Company）的一名代理人照管，等有返程班轮再送她回中国。据说那可怜的妇人自以为命将休矣，又因没把自己的棺材一并带来而惶恐万分。各位想必知道，中国人对葬身异乡有着怎样的恐惧。她走后，门罗小姐便雇了统舱里的一名乘客，在剩余的航程中充当她的女仆。”
 
-"门罗小姐从北京一路远行，就只由这位本地妇人陪着吗？"
+“门罗小姐从北京一路远行，就只由这位本地妇人陪着吗？”
 
 ===Original===
 "No; friends escorted her to Hong King—by far the roughest part of the journey. From Hong Kong she came on in the *Colombo*, accompanied only by her maid. I wrote and told her father I would meet her at the docks in London; the young lady, however, preferred landing at Plymouth, and telegraphed to me from there that she was coming on by rail to Waterloo, where, if I liked, I might meet her."
@@ -3334,9 +3352,9 @@ Mr. Hawke's face fell once more.
 "She seems to be a young lady of independent habits. Was she brought up and educated in China?"
 
 ===Chinese===
-"并非如此；有朋友一路护送她到香港（Hong Kong）——那是最为颠簸艰险的一段路。从香港起，她便乘'科伦坡号'（Colombo）轮船前来，身边只带着那名女仆。我去信告诉她父亲，说我会在伦敦码头接她；可这位小姐却宁愿在普利茅斯（Plymouth）登岸，从那儿给我发来电报，说她将乘火车到滑铁卢（Waterloo）车站，我若愿意，可在那儿与她相见。"
+“并非如此；有朋友一路护送她到香港（Hong Kong）——那是最为颠簸艰险的一段路。从香港起，她便乘‘科伦坡号’（Colombo）轮船前来，身边只带着那名女仆。我去信告诉她父亲，说我会在伦敦码头接她；可这位小姐却宁愿在普利茅斯（Plymouth）登岸，从那儿给我发来电报，说她将乘火车到滑铁卢（Waterloo）车站，我若愿意，可在那儿与她相见。”
 
-"看来她是位惯于自行其是的年轻小姐。她是在中国抚养长大、受的教育么？"
+“看来她是位惯于自行其是的年轻小姐。她是在中国抚养长大、受的教育么？”
 
 ===Original===
 "Yes; by a succession of French and American governesses. After her mother's death, when she was little more than a baby, Sir George could not make up his mind to part with her, as she was his only child."
@@ -3344,9 +3362,9 @@ Mr. Hawke's face fell once more.
 "I suppose you and Sir George Monroe are old friends?"
 
 ===Chinese===
-"是的；先后由一连串法国和美国籍的家庭教师教养。她母亲去世时她还不过是个襁褓婴孩，而她是乔治爵士的独女，爵士舍不得与她分离。"
+“是的；先后由一连串法国和美国籍的家庭教师教养。她母亲去世时她还不过是个襁褓婴孩，而她是乔治爵士的独女，爵士舍不得与她分离。”
 
-"我猜您与乔治·门罗爵士是老交情了？"
+“我猜您与乔治·门罗爵士是老交情了？”
 
 ===Original===
 "Yes; he and I were great chums before he went out to China—now about twenty years ago—and it was only natural, when he wished to get his daughter out of the way of young Danvers's impertinent attentions, that he should ask me to take charge of her till he could claim his retiring pension and set up his tent in England."
@@ -3354,9 +3372,9 @@ Mr. Hawke's face fell once more.
 "What was the chief objection to Mr. Danvers's attentions?"
 
 ===Chinese===
-"是的；他动身去中国之前——大约二十年前——我们是要好的挚友；所以当他想把女儿从小丹弗斯（Danvers）放肆纠缠中解脱出来，自然而然地就请我代为照管，直到他领了退休金、回英国安家为止。"
+“是的；他动身去中国之前——大约二十年前——我们是要好的挚友；所以当他想把女儿从小丹弗斯（Danvers）放肆纠缠中解脱出来，自然而然地就请我代为照管，直到他领了退休金、回英国安家为止。”
 
-"对丹弗斯先生的纠缠，主要的不满是什么？"
+“对丹弗斯先生的纠缠，主要的不满是什么？”
 
 ===Original===
 "Well, he is only a boy of one-and-twenty, and has no money into the bargain. He has been sent out to Peking by his father to study the language, in order to qualify for a billet in the customs, and it may be a dozen years before he is in a position to keep a wife. Now, Miss Monroe is an heiress—will come into her mother's large fortune when she is of age—and Sir George, naturally, would like her to make a good match."
@@ -3364,9 +3382,10 @@ Mr. Hawke's face fell once more.
 "I suppose Miss Monroe came to England very reluctantly?"
 
 ===Chinese===
-"唉，他不过是个二十一岁的毛小子，又没有半文钱。他父亲把他打发到北京来学语言，好谋一个海关的差事，只怕要过上一十二年，他才有能力养家。可门罗小姐是位继承人——一到成年便可继承她母亲的一大笔财产——乔治爵士自然盼她结一门好亲事。"
 
-"我猜门罗小姐是很不情愿才来英国的吧？"
+“唉，他不过是个二十一岁的毛小子，又没有半文钱。他父亲把他打发到北京来学语言，好谋一个海关的差事，只怕要过上十二年，他才有能力养家。可门罗小姐是位继承人——一到成年便可继承她母亲的一大笔财产——乔治爵士自然盼她结一门好亲事。”
+
+“我猜门罗小姐是很不情愿才来英国的吧？”
 
 ===Original===
 "I imagine so. No doubt it was a great wrench for her to leave her home and friends in that sudden fashion and come to us, who are, one and all, utter strangers to her. She is very quiet, very shy and reserved. She goes nowhere, sees no one. When some old China friends of her father's called to see her the other day, she immediately found she had a headache, and went to bed. I think, on the whole, she gets on better with my nephew than with anyone else."
@@ -3374,9 +3393,9 @@ Mr. Hawke's face fell once more.
 "Will you kindly tell me of how many persons your household consists at the present moment?"
 
 ===Chinese===
-"我想是的。这般仓促地撇下故园亲友，来到我们这些与她素昧平生的人当中，对她无疑是一大难堪。她极为沉静，极其腼腆寡言。她哪儿也不去，谁也不见。前几日她父亲几位旧日中国友人来访，她立刻就觉得头疼，回房歇着了。总的来说，我看她与我那侄子相处，比与谁都自在些。"
+“我想是的。这般仓促地撇下故园亲友，来到我们这些与她素昧平生的人当中，对她无疑是一大难堪。她极为沉静，极其腼腆寡言。她哪儿也不去，谁也不见。前几日她父亲几位旧日中国友人来访，她立刻就觉得头疼，回房歇着了。总的来说，我看她与我那侄子相处，比与谁都自在些。”
 
-"可否劳烦告诉我，您府上眼下共有几口人？"
+“可否劳烦告诉我，您府上眼下共有几口人？”
 
 ===Original===
 "At the present moment we are one more than usual, for my nephew, Jack, is home with his regiment from India, and is staying with us. As a rule, my household consists of my wife and myself, butler, cook, housemaid and my wife's maid, who just now is doing double duty as Miss Monroe's maid also."
@@ -3386,11 +3405,11 @@ Mr. Dyer looked at his watch.
 "I have an important engagement in ten minutes' time," he said, "so I must leave you and Miss Brooke to arrange details as to how and when she is to begin her work inside your house, for, of course, in a case of this sort we must, in the first instance at any rate, concentrate attention within your four walls."
 
 ===Chinese===
-"眼下我们比平日多一口人，因为我那侄子杰克随团从印度回来，正住在我们这里。寻常时候，我家中便是内人与我，加上男管家、厨子、一名女佣和内人的贴身女仆——这位贴身女仆此刻身兼两职，同时照应着门罗小姐。"
+“眼下我们比平日多一口人，因为我那侄子杰克随团从印度回来，正住在我们这里。寻常时候，我家中便是内人与我，加上男管家、厨子、一名女佣和内人的贴身女仆——这位贴身女仆此刻身兼两职，同时照应着门罗小姐。”
 
 戴尔先生看了看表。
 
-"十分钟后我有一桩重要的约会，"他说，"所以只得把您与布鲁克小姐如何安排、何时开始进府查案的细节，留给您二位商定了。当然，办这类案子，我们无论如何都得先把注意力集中在您府上四壁之内。"
+“十分钟后我有一桩重要的约会，”他说，“所以只得把您与布鲁克小姐如何安排、何时开始进府查案的细节，留给您二位商定了。当然，办这类案子，我们无论如何都得先把注意力集中在您府上四壁之内。”
 
 ===Original===
 "The less delay the better," said Loveday. "I should like to attack the mystery at once—this afternoon."
@@ -3402,13 +3421,13 @@ Mr. Hawke thought for a moment.
 "Oh, quite so," interrupted Loveday. "I don't see at present that there will be any necessity for me to sleep in the house at all. How would it be for me to assume the part of a lady house decorator in the employment of a West-end firm, and sent by them to survey your house and advise upon its re-decoration? All I should have to do, would be to walk about your rooms with my head on one side, and a pencil and notebook in my hand. I should interfere with no one, your family life would go on as usual, and I could make my work as short or as long as necessity might dictate."
 
 ===Chinese===
-"宜早不宜迟。"洛芙迪说，"我愿即刻着手揭开这桩谜团——就在今天下午。"
+“宜早不宜迟。”洛芙迪说，“我愿即刻着手揭开这桩谜团——就在今天下午。”
 
 霍克先生沉吟片刻。
 
-"按眼下的安排，"他略带迟疑地说，"霍克太太下周五回来，也就是后天，所以我只能请您在府上盘桓到那天早上。您一定明白，这当中或许会有些——会有些小小的不便，于——"
+“按眼下的安排，”他略带迟疑地说，“霍克太太下周五回来，也就是后天，所以我只能请您在府上盘桓到那天早上。您一定明白，这当中或许会有些——会有些小小的不便，于——”
 
-"哦，那自然。"洛芙迪打断道，"我看眼下并无必要让我留宿府上。不如这样：我乔装成西区一家商号雇用的女房舍装饰师，由他们派来勘察您的府第、就重新装饰一事提出建议，您看如何？我所要做的，不过是在各间屋里踱来踱去，歪着头，手执一支铅笔一本记事簿罢了。我不会打扰任何人，您家的日子照旧，而我的活儿可长可短，全凭需要而定。"
+“哦，那自然。”洛芙迪打断道，“我看眼下并无必要让我留宿府上。不如这样：我乔装成西区一家商号雇用的女房舍装饰师，由他们派来勘察您的府第、就重新装饰一事提出建议，您看如何？我所要做的，不过是在各间屋里踱来踱去，歪着头，手执一支铅笔一本记事簿罢了。我不会打扰任何人，您家的日子照旧，而我的活儿可长可短，全凭需要而定。”
 
 ===Original===
 Mr. Hawke had no objection to offer to this. He had, however, a request to make as he rose to depart, and he made it a little nervously.
@@ -3422,7 +3441,7 @@ Four o'clock was striking from a neighbouring church clock as Loveday lifted the
 ===Chinese===
 霍克先生对此并无异议。可他站起身告辞时，却又提出一个请求，说得颇为忐忑。
 
-"要是，"他说，"万一霍克太太来了电报，说她要搭更早一班火车回来，我想——我是说，希望，您能想个什么借口，可——可别让我下不来台，我的意思是。"
+“要是，”他说，“万一霍克太太来了电报，说她要搭更早一班火车回来，我想——我是说，希望，您能想个什么借口，可——可别让我下不来台，我的意思是。”
 
 对此，洛芙迪略带闪烁地答道：但愿不会有这样一封电报，可无论发生什么，他尽可信赖她的分寸。
 
@@ -3436,11 +3455,11 @@ A yellow damask curtain, half-festooned, divided the back drawing-room from the 
 "Cut the cards again, please," said the man's voice. "Thank you. There you are again—the queen of hearts, surrounded with diamonds, and turning her back on a knave. Miss Monroe, you can't do better than make that fortune come true. Turn your back on the man who let you go without a word and—"
 
 ===Chinese===
-"青春的生气在这里显然是多余之物，并非这家的组成部分；若是把一群女儿扔进这间屋子，情形很快就会大不一样。"洛芙迪暗想，一边打量着那褪色的白底金花墙纸、绣着十字针百合与玫瑰的椅套，以及散落在桌案与壁炉架上那一辈人留下的种种零碎小摆设。
+“青春的生气在这里显然是多余之物，并非这家的组成部分；若是把一群女儿扔进这间屋子，情形很快就会大不一样。”洛芙迪暗想，一边打量着那褪色的白底金花墙纸、绣着十字针百合与玫瑰的椅套，以及散落在桌案与壁炉架上那一辈人留下的种种零碎小摆设。
 
 一道半卷起的黄色锦缎帷幔，将后面那间客厅与她就坐的前厅隔开。帷幔那头传来人声——一男一女。
 
-"请再切一次牌。"那男声说，"谢谢。您瞧，又是这张——红心王后，被钻石环围着，背对着一个杰克。门罗小姐，您不如就让这桩预言应验了吧。转过身去，背对那个一声不吭放您走的男人，然后——"
+“请再切一次牌。”那男声说，“谢谢。您瞧，又是这张——红心王后，被钻石环围着，背对着一个杰克。门罗小姐，您不如就让这桩预言应验了吧。转过身去，背对那个一声不吭放您走的男人，然后——”
 
 ===Original===
 "Hush!" interrupted the girl with a little laugh: "I heard the next room door open—I'm sure someone came in."
@@ -3452,7 +3471,7 @@ At this moment Mr. Hawke entered the room, and almost simultaneously the two you
 Loveday took a survey of them as they passed.
 
 ===Chinese===
-"嘘！"那姑娘轻笑着打断道，"我听见隔壁屋开门了——准是有人进来了。"
+“嘘！”那姑娘轻笑着打断道，“我听见隔壁屋开门了——准是有人进来了。”
 
 在洛芙迪听来，这姑娘的笑声里丝毫不带那般情境下本该有的、隐隐的愁绪。
 
@@ -3468,11 +3487,11 @@ The young man—evidently "my nephew, Jack"—was a good-looking young fellow, w
 "Jack," said the old gentleman, "what would you say if I told you I was going to have the house redecorated from top to bottom, and that this lady had come to advise on the matter."
 
 ===Chinese===
-那青年——显然便是"我那侄子杰克"——生得一表人才，眉眼头发都是深色的。那姑娘身材娇小纤弱，肤色白皙。她在杰克叔叔面前显然不如在杰克面前那般自在，因为一与他对面，她的神态便变了，变得拘谨而矜持。
+那青年——显然便是“我那侄子杰克”——生得一表人才，眉眼头发都是深色的。那姑娘身材娇小纤弱，肤色白皙。她在杰克叔叔面前显然不如在杰克面前那般自在，因为一与他对面，她的神态便变了，变得拘谨而矜持。
 
-"我们下楼去打一盘台球。"杰克对霍克先生说，同时好奇地瞟了洛芙迪一眼。
+“我们下楼去打一盘台球。”杰克对霍克先生说，同时好奇地瞟了洛芙迪一眼。
 
-"杰克，"老绅士说，"要是我告诉你，我打算把这宅子从头到尾重新装饰一番，而这位女士正是为此而来出主意，你怎么说？"
+“杰克，”老绅士说，“要是我告诉你，我打算把这宅子从头到尾重新装饰一番，而这位女士正是为此而来出主意，你怎么说？”
 
 ===Original===
 This was the nearest (and most Anglicé) approach to a fabrication that Mr. Hawke would allow to pass his lips.
@@ -3486,7 +3505,7 @@ Loveday went straight to her work.
 ===Chinese===
 这便是霍克先生所能容许自己说出口的、最（也是最合绅士体统的）近于撒谎的话了。
 
-"嗯，"杰克立刻答道，"我就说：'早该如此了。'这一句话能管不少事儿呢。"
+“嗯，”杰克立刻答道，“我就说：‘早该如此了。’这一句话能管不少事儿呢。”
 
 说罢两个年轻人便结伴出去了。
 
@@ -3500,7 +3519,7 @@ The maid who responded to Mr. Hawke's summons was in perfect harmony with the ge
 In dignified silence she showed Loveday over the topmost story, where the servants' bedrooms were situated, and with a somewhat supercilious expression of countenance, watched her making various entries in her notebook.
 
 ===Chinese===
-"请允许我即刻从宅子顶层开始我的勘察。"她说，"劳烦您吩咐哪位女仆带我过一遍各间卧房？如有可能，就请那位伺候门罗小姐和霍克太太的女仆来吧。"
+“请允许我即刻从宅子顶层开始我的勘察。”她说，“劳烦您吩咐哪位女仆带我过一遍各间卧房？如有可能，就请那位伺候门罗小姐和霍克太太的女仆来吧。”
 
 应霍克先生之唤而来的那位女仆，与这宅子的整体气派可谓相得益彰。只是她除了上了年纪、容颜憔悴之外，还板着一副格外酸楚难看的脸，走起路来的神气，仿佛觉得霍克先生这般差遣她，是大大地僭越了。
 
@@ -3518,11 +3537,11 @@ The room that Loveday entered was, like the rest of the house, furnished in the 
 ===Chinese===
 她依旧端着那副矜持的沉默，引路下到二楼——宅子的主卧便都在那一层。
 
-"这是门罗小姐的房间。"她推开其中一间的门说道，随即把嘴唇一抿，仿佛再不肯张开似的。
+“这是门罗小姐的房间。”她推开其中一间的门说道，随即把嘴唇一抿，仿佛再不肯张开似的。
 
 洛芙迪走进的那间房，与宅中其余各处一样，都是维多利亚早期盛行的陈设风格。床架繁复地张着粉红衬里的帷幔；梳妆台缀满了细麻纱与塔拉坦纱的褶边，瞧着再不像一张台子。然而，最惹洛芙迪注意的一点，是整间屋子那极端的整洁——只是这种整洁处处着眼于舒适与方便，分明透出一位一流女仆的手笔。屋里样样东西，可以说都规整得丝毫不差；而女士梳妆所需的一切，又都触手可及。搭在椅背上的晨衣旁，备有脚凳与拖鞋。梳妆台前放着一把椅子，椅子右侧的小日式几上，摆着发夹盒、梳子、发刷和手镜。
 
-"这间屋子要花上一笔钱才成，"洛芙迪说着，目光挑剔地四下逡巡，"只有摩尔式的木雕才能消去那些拐角生硬的棱角。不过门罗小姐的那位女仆，可真是了得。我从未见过哪间屋子能这般井井有条，同时又这般舒适。"
+“这间屋子要花上一笔钱才成，”洛芙迪说着，目光挑剔地四下逡巡，“只有摩尔式的木雕才能消去那些拐角生硬的棱角。不过门罗小姐的那位女仆，可真是了得。我从未见过哪间屋子能这般井井有条，同时又这般舒适。”
 
 ===Original===
 This was so direct an appeal to conversation that the sour-visaged maid felt compelled to open her lips.
@@ -3536,11 +3555,11 @@ This was so direct an appeal to conversation that the sour-visaged maid felt com
 ===Chinese===
 这话直截了当地引她说话，那副酸脸的女仆也只好把嘴张开了。
 
-"眼下是我在伺候门罗小姐，"她没好气地说，"可说实话，她几乎用不着女仆。我这辈子还从未伺候过这样一位小姐。"
+“眼下是我在伺候门罗小姐，”她没好气地说，“可说实话，她几乎用不着女仆。我这辈子还从未伺候过这样一位小姐。”
 
-"您是说，凡事她都亲力亲为——不大肯让人帮忙。"
+“您是说，凡事她都亲力亲为——不大肯让人帮忙。”
 
-"她跟我打交道过的任何人都不同。"（这话比方才还没好气。）"她不但穿衣不要人帮忙，每天出门前还把自己房间收拾停当，连梳妆镜前那把椅子都要摆到指定位置。"
+“她跟我打交道过的任何人都不同。”（这话比方才还没好气。）“她不但穿衣不要人帮忙，每天出门前还把自己房间收拾停当，连梳妆镜前那把椅子都要摆到指定位置。”
 
 ===Original===
 "And to opening the lid of the hairpin box, so that she may have the pins ready to her hand," added Loveday, for a moment bending over the Japanese table, with its toilet accessories.
@@ -3550,7 +3569,7 @@ Another five minutes were all that Loveday accorded to the inspection of this ro
 Mr. Hawke, looking much disturbed and with a telegram in his hand, quickly made his appearance.
 
 ===Chinese===
-"还掀开发夹盒的盖子，好让发夹随手可取。"洛芙迪补了一句，一时俯身在那摆满梳妆用具的日式小几上。
+“还掀开发夹盒的盖子，好让发夹随手可取。”洛芙迪补了一句，一时俯身在那摆满梳妆用具的日式小几上。
 
 洛芙迪只再给了这间屋子五分钟的查看工夫。随后，令那位端架子的女仆略感意外的是，她宣布改日再来把卧房看完，便在客厅门口把她打发了，让她去转告霍克先生：临行前她想见他一面。
 
@@ -3564,11 +3583,11 @@ Mr. Hawke, looking much disturbed and with a telegram in his hand, quickly made 
 "Done all you wished to do!" echoed Mr. Hawke in amazement; "why, you've not been an hour in the house, and do you mean to tell me you've found out anything about the necklace or the daggers?"
 
 ===Chinese===
-"内人打来的，说她今夜便回。大约半个钟头后她就到滑铁卢了。"他举着那只棕色信封说，"如今怎么办呢，布鲁克小姐？我早跟您说过，霍克太太多么反对查这事，而她一旦开了口，便十分——嗯——十分坚决，而且——而且——"
+“内人打来的，说她今夜便回。大约半个钟头后她就到滑铁卢了。”他举着那只棕色信封说，“如今怎么办呢，布鲁克小姐？我早跟您说过，霍克太太多么反对查这事，而她一旦开了口，便十分——嗯——十分坚决，而且——而且——”
 
-"您把心放回肚里吧。"洛芙迪打断道，"我想在府上办的事都已办妥，余下的查访，在林奇大院或我自己的私寓里办也尽可一样。"
+“您把心放回肚里吧。”洛芙迪打断道，“我想在府上办的事都已办妥，余下的查访，在林奇大院或我自己的私寓里办也尽可一样。”
 
-"想办的事都办妥了！"霍克先生惊诧地重复道，"怎么，您在屋里前后不到一个钟头，莫非您是说，关于那项链或那匕首，您已经查出了什么端倪？"
+“想办的事都办妥了！”霍克先生惊诧地重复道，“怎么，您在屋里前后不到一个钟头，莫非您是说，关于那项链或那匕首，您已经查出了什么端倪？”
 
 ===Original===
 "Don't ask me any questions just yet; I want you to answer one or two instead. Now, can you tell me anything about any letters Miss Monroe may have written or received since she has been in your house?"
@@ -3578,11 +3597,11 @@ Mr. Hawke, looking much disturbed and with a telegram in his hand, quickly made 
 "I should imagine not! I suppose Miss Monroe has been present at the breakfast table each time that you have received your daggers through the post—you told me, I think, that they had come by the first post in the morning?"
 
 ===Chinese===
-"暂且别问我什么，我倒想请您先回答一两桩。那么，关于门罗小姐住在府上期间所写或所收的信件，您可有什么可说的？"
+“暂且别问我什么，我倒想请您先回答一两桩。那么，关于门罗小姐住在府上期间所写或所收的信件，您可有什么可说的？”
 
-"有，当然有。乔治爵士在信上极其郑重地嘱咐过她通信一事，求我严加留意，好把任何企图与丹弗斯通信的苗头掐灭在萌芽里。然而至今，她似乎并未有过这种企图。在通信一事上她坦荡得很。每一封寄给她的信，她都拿给我或我妻子看过，而且无一例外，都是她父亲旧友写来的，盼着既已到了英国，便与她结识。至于写信，我很遗憾地说，她对之有着一种明显而极其特别的嫌恶。据内人说，她收到的每一封信，至今都仍未回复。自打进了这个家门，谁也没见她手里拿过笔。她若要私下写信，我也不知她怎能寄出——她从不独自出门，除了霍克太太的女仆，她也没有机会把信交给任何仆人去寄，而那位女仆在这种事上毫无可疑之处。她受过严严的告诫，再说，她也不是会帮着一位小姐暗通款曲的那类人。"
+“有，当然有。乔治爵士在信上极其郑重地嘱咐过她通信一事，求我严加留意，好把任何企图与丹弗斯通信的苗头掐灭在萌芽里。然而至今，她似乎并未有过这种企图。在通信一事上她坦荡得很。每一封寄给她的信，她都拿给我或我妻子看过，而且无一例外，都是她父亲旧友写来的，盼着既已到了英国，便与她结识。至于写信，我很遗憾地说，她对之有着一种明显而极其特别的嫌恶。据内人说，她收到的每一封信，至今都仍未回复。自打进了这个家门，谁也没见她手里拿过笔。她若要私下写信，我也不知她怎能寄出——她从不独自出门，除了霍克太太的女仆，她也没有机会把信交给任何仆人去寄，而那位女仆在这种事上毫无可疑之处。她受过严严的告诫，再说，她也不是会帮着一位小姐暗通款曲的那类人。”
 
-"我想也不是！我猜您每次经由邮递收到那些匕首时，门罗小姐都在早餐桌前——我记得您好像说过，它们都是头一班早邮送来的吧？"
+“我想也不是！我猜您每次经由邮递收到那些匕首时，门罗小姐都在早餐桌前——我记得您好像说过，它们都是头一班早邮送来的吧？”
 
 ===Original===
 "Yes; Miss Monroe is very punctual at meals, and has been present each time. Naturally, when I received such unpleasant missives, I made some sort of exclamation and then handed the thing round the table for inspection, and Miss Monroe was very much concerned to know who my secret enemy could be."
@@ -3592,11 +3611,11 @@ Mr. Hawke, looking much disturbed and with a telegram in his hand, quickly made 
 "You may rely upon my doing so to the very letter."
 
 ===Chinese===
-"是的；门罗小姐用餐极准时，每次都在场。自然，我收到这种令人不快的信件时，免不了要惊呼一声，然后把它在桌上传递给人传观，而门罗小姐也对我那暗中仇家是谁，颇为关切。"
+“是的；门罗小姐用餐极准时，每次都在场。自然，我收到这种令人不快的信件时，免不了要惊呼一声，然后把它在桌上传递给人传观，而门罗小姐也对我那暗中仇家是谁，颇为关切。”
 
-"那自不待言。听着，霍克先生，我有一桩极其特别的请求要向您提，盼您务必一丝不苟地照办。"
+“那自不待言。听着，霍克先生，我有一桩极其特别的请求要向您提，盼您务必一丝不苟地照办。”
 
-"您尽可信赖我，定当字字照办。"
+“您尽可信赖我，定当字字照办。”
 
 ===Original===
 "Thank you. If, then, you should receive by post tomorrow morning one of those big envelopes you already know the look of, and find that it contains a sketch of three, not two, drawn daggers—"
@@ -3606,9 +3625,9 @@ Mr. Hawke, looking much disturbed and with a telegram in his hand, quickly made 
 He began to pace the room in a state of great excitement.
 
 ===Chinese===
-"多谢。那么，要是您明早经由邮递，收到一只您已熟识的那种大信封，发现里面画着三把——不是两把——出鞘的匕首——"
+“多谢。那么，要是您明早经由邮递，收到一只您已熟识的那种大信封，发现里面画着三把——不是两把——出鞘的匕首——”
 
-"老天爷！您怎么以为这等事会发生？"霍克先生大为不安地嚷道，"我为何要受这般折磨？难道我就要认定自己是个在劫难逃之人了吗？"
+“老天爷！您怎么以为这等事会发生？”霍克先生大为不安地嚷道，“我为何要受这般折磨？难道我就要认定自己是个在劫难逃之人了吗？”
 
 他激动不已，开始在屋里来回踱步。
 
@@ -3618,9 +3637,9 @@ He began to pace the room in a state of great excitement.
 "Oh, certainly; I should most likely have done so without any promising. But—but—I'm sure you'll understand that I feel myself to be in a peculiarly uncomfortable position, and I shall feel so very much obliged to you if you'll tell me—that is if you'll enter a little more fully into an explanation."
 
 ===Chinese===
-"换作是我，我可不会这样想。"洛芙迪平静地答道，"请容我把话说完。我要您像拆开其余几封那样，拆开明早可能由邮递送达的那只大信封——在早餐桌上，当着您全家的面——并把里面可能装的那幅画传给您太太、您侄子和门罗小姐过目。您肯向我应承这一桩么？"
+“换作是我，我可不会这样想。”洛芙迪平静地答道，“请容我把话说完。我要您像拆开其余几封那样，拆开明早可能由邮递送达的那只大信封——在早餐桌上，当着您全家的面——并把里面可能装的那幅画传给您太太、您侄子和门罗小姐过目。您肯向我应承这一桩么？”
 
-"哦，当然肯；就算不应承，我也多半会这么做的。只是——只是——我深信您能体谅，我自觉处境格外难堪，您若肯告诉我——也就是说，肯稍稍详尽地把底里说明一番，我感激不尽。"
+“哦，当然肯；就算不应承，我也多半会这么做的。只是——只是——我深信您能体谅，我自觉处境格外难堪，您若肯告诉我——也就是说，肯稍稍详尽地把底里说明一番，我感激不尽。”
 
 ===Original===
 Loveday looked at her watch. "I should think Mrs. Hawke would be just at this moment arriving at Waterloo; I'm sure you'll be glad to see the last of me. Please come to me at my rooms in Gower Street tomorrow at twelve—here is my card. I shall then be able to enter into fuller explanations I hope. Goodbye."
@@ -3630,9 +3649,9 @@ The old gentleman showed her politely downstairs, and, as he shook hands with he
 Those last words at parting were to be the first with which he greeted her on the following morning when he presented himself at her rooms in Gower Street. They were, however, repeated in considerably more agitated a manner.
 
 ===Chinese===
-洛芙迪看了看表。"我想霍克太太此刻正巧抵达滑铁卢；我敢说，您巴不得赶紧摆脱我呢。明日十二点，请到高尔街（Gower Street）我的寓所来找我——这是我的名片。届时我希望能向您作更详尽的说明。再见。"
+洛芙迪看了看表。“我想霍克太太此刻正巧抵达滑铁卢；我敢说，您巴不得赶紧摆脱我呢。明日十二点，请到高尔街（Gower Street）我的寓所来找我——这是我的名片。届时我希望能向您作更详尽的说明。再见。”
 
-老绅士客气地送她下楼，在前门与她握手道别时，又以一种极其着重的方式问她：她是否也认为他身处一种"格外难堪的境地"。
+老绅士客气地送她下楼，在前门与她握手道别时，又以一种极其着重的方式问她：她是否也认为他身处一种“格外难堪的境地”。
 
 临别时这最后一句话，竟成了翌日清晨他登门造访她高尔街寓所时，对她开口的头一句。只是这回说出来时，激动得多了不知多少。
 
@@ -3644,11 +3663,11 @@ Those last words at parting were to be the first with which he greeted her on th
 "Eh! What! Private room! Real name O'Grady! I'm all bewildered!"
 
 ===Chinese===
-"天底下可曾有过处境更悲惨的男人！"他在洛芙迪示意的那把椅子上落座，嚷道，"我不仅收到了您预先提醒我的那三把匕首，还凭空添了一桩烦心事，那是全然出乎我意料的。今早一吃过早饭，门罗小姐就独自走出了宅子，谁也不知她去了哪里。而这姑娘从前从不独自出门。据仆人们说，她们是看见她出去的，却觉得不必告诉我或霍克太太，以为我们一定知情。"
+“天底下可曾有过处境更悲惨的男人！”他在洛芙迪示意的那把椅子上落座，嚷道，“我不仅收到了您预先提醒我的那三把匕首，还凭空添了一桩烦心事，那是全然出乎我意料的。今早一吃过早饭，门罗小姐就独自走出了宅子，谁也不知她去了哪里。而这姑娘从前从不独自出门。据仆人们说，她们是看见她出去的，却觉得不必告诉我或霍克太太，以为我们一定知情。”
 
-"这么说，霍克太太已经回来了。"洛芙迪说，"那么，我若告诉您，那位如此唐突地离开您府上的小姐，此刻就在查令十字饭店，而且用她的真名——玛丽·奥格雷迪小姐（Miss Mary O'Grady）——订了一间雅间，您怕是要大吃一惊吧。"
+“这么说，霍克太太已经回来了。”洛芙迪说，“那么，我若告诉您，那位如此唐突地离开您府上的小姐，此刻就在查令十字饭店，而且用她的真名——玛丽·奥格雷迪小姐（Miss Mary O'Grady）——订了一间雅间，您怕是要大吃一惊吧。”
 
-"啊！什么！雅间！真名奥格雷迪！我全糊涂了！"
+“啊！什么！雅间！真名奥格雷迪！我全糊涂了！”
 
 ===Original===
 "It is a little bewildering; let me explain. The young lady whom you received into your house as the daughter of your old friend, was in reality the person engaged by Miss Monroe to fulfill the duties of her maid on board ship, after her native attendant had been landed at Malta. Her real name, as I have told you, is Mary O'Grady, and she has proved herself a valuable coadjutor to Miss Monroe in assisting her to carry out a programme, which she must have arranged with her lover, Mr. Danvers, before she left Peking."
@@ -3658,11 +3677,11 @@ Those last words at parting were to be the first with which he greeted her on th
 "I will tell you the whole story first, and then explain to you how I came to know it. From what has followed, it seems to me that Miss Monroe must have arranged with Mr. Danvers that he was to leave Peking within ten days of her so doing, travel by the route by which she came, and land at Plymouth, where he was to receive a note from her, apprising him of her whereabouts. So soon as she was on board ship, Miss Monroe appears to have set her wits to work with great energy; every obstacle to the carrying-out of her programme she appears to have met and conquered. Step number one was to get rid of her native maid, who, perhaps, might have been faithful to her master's interests and have proved troublesome. I have no doubt the poor woman suffered terribly from seasickness, as it was her first voyage, and I have equally no doubt that Miss Monroe worked on her fears, and persuaded her to land at Malta, and return to China by the next packet. Step number two was to find a suitable person, who for a consideration, would be willing to play the part of the Peking heiress among the heiress's friends in England, while the young lady herself arranged her private affairs to her own liking. That person was quickly found among the steerage passengers of the *Colombo* in Miss Mary O'Grady, who had come on board with her mother at Ceylon, and who, from the glimpse I had of her, must, I should conjecture, have been absent many years from the land of her birth. You know how cleverly this young lady has played her part in your house—how, without attracting attention to the matter, she has shunned the society of her father's old Chinese friends, who might be likely to involve her in embarrassing conversations; how she has avoided the use of pen and ink lest—"
 
 ===Chinese===
-"是有点儿让人糊涂；容我说明。您接进家门、当作老友之女的那位小姐，其实是门罗小姐在本地女仆于马耳他登岸之后、在船上雇来履行女仆之职的那个人。她的真名，方才已说过，叫玛丽·奥格雷迪，事实证明，她是门罗小姐一个得力的帮手，协助她实行一项计划——这计划，必是她离京之前就与她的情人丹弗斯先生商定好的。"
+“是有点儿让人糊涂；容我说明。您接进家门、当作老友之女的那位小姐，其实是门罗小姐在本地女仆于马耳他登岸之后、在船上雇来履行女仆之职的那个人。她的真名，方才已说过，叫玛丽·奥格雷迪，事实证明，她是门罗小姐一个得力的帮手，协助她实行一项计划——这计划，必是她离京之前就与她的情人丹弗斯先生商定好的。”
 
-"啊！什么！"霍克先生又失声叫道，"这些您是怎么知道的？把事情原原本本讲给我听。"
+“啊！什么！”霍克先生又失声叫道，“这些您是怎么知道的？把事情原原本本讲给我听。”
 
-"我先原原本本讲给您听，再说明我是如何知道的。从其后发生的事来看，我想门罗小姐必是和丹弗斯先生约定：他要在她离京之后十日之内也离开北京，沿她来时的路线旅行，在普利茅斯登岸，在那里收到她的一封短笺，告知他她的下落。门罗小姐一上了船，似乎便使出浑身解数、动足了脑筋；推行计划路上的每一道障碍，她似乎都一一迎刃而解。第一步，是打发掉那位本地女仆——此人也许会对主人忠心耿耿、徒生枝节。那可怜的妇人是头一回远航，晕船晕得死去活来，这一点我毫不怀疑；我也同样毫不怀疑，门罗小姐趁势撩拨她的恐惧，劝她在马耳他登岸，搭下一班班轮返回中国。第二步，是物色一个合适的人，看在钱的份上，肯在英国扮演这位北京继承人，周旋于继承人的友人之间，而那位小姐本人则好从从容容地安排自己的私事。此人在'科伦坡号'的统舱乘客中很快便找到了，便是玛丽·奥格雷迪小姐——她是与母亲一道在锡兰（Ceylon）上船的，而据我所见她那一面来推测，她离开故土想必已有许多年了。您是知道的，这位小姐在您府上把戏演得何等巧妙——她如何在不引人注目的情形下，躲避着她父亲那些旧日中国友人的来往，以免被卷入尴尬的盘问；她又如何避用笔墨，唯恐——"
+“我先原原本本讲给您听，再说明我是如何知道的。从其后发生的事来看，我想门罗小姐必是和丹弗斯先生约定：他要在她离京之后十日之内也离开北京，沿她来时的路线旅行，在普利茅斯登岸，在那里收到她的一封短笺，告知他她的下落。门罗小姐一上了船，似乎便使出浑身解数、动足了脑筋；推行计划路上的每一道障碍，她似乎都一一迎刃而解。第一步，是打发掉那位本地女仆——此人也许会对主人忠心耿耿、徒生枝节。那可怜的妇人是头一回远航，晕船晕得死去活来，这一点我毫不怀疑；我也同样毫不怀疑，门罗小姐趁势撩拨她的恐惧，劝她在马耳他登岸，搭下一班班轮返回中国。第二步，是物色一个合适的人，看在钱的份上，肯在英国扮演这位北京继承人，周旋于继承人的友人之间，而那位小姐本人则好从从容容地安排自己的私事。此人在‘科伦坡号’的统舱乘客中很快便找到了，便是玛丽·奥格雷迪小姐——她是与母亲一道在锡兰（Ceylon）上船的，而据我所见她那一面来推测，她离开故土想必已有许多年了。您是知道的，这位小姐在您府上把戏演得何等巧妙——她如何在不引人注目的情形下，躲避着她父亲那些旧日中国友人的来往，以免被卷入尴尬的盘问；她又如何避用笔墨，唯恐——”
 
 ===Original===
 "Yes, yes," interrupted Mr. Hawke; "but, my dear Miss Brooke, wouldn't it be as well for you and me to go at once to the Charing Cross Hotel, and get all the information we can out of her respecting Miss Monroe and her movements—she may be bolting, you know?"
@@ -3672,11 +3691,11 @@ Those last words at parting were to be the first with which he greeted her on th
 "Dear me! dear me! How is it possible for you to know all this."
 
 ===Chinese===
-"是，是，"霍克先生打断道，"可是，亲爱的布鲁克小姐，您和我何不马上同去查令十字饭店，把她所知关于门罗小姐及其行踪的一切尽量套出来——您要知道，她没准儿正在溜之大吉呢？"
+“是，是，”霍克先生打断道，“可是，亲爱的布鲁克小姐，您和我何不马上同去查令十字饭店，把她所知关于门罗小姐及其行踪的一切尽量套出来——您要知道，她没准儿正在溜之大吉呢？”
 
-"我想她不会的。她此刻正在那儿耐心等着回电——两个多钟头前，她给在科克沃本坊（Woburn Place）十四号的母亲奥格雷迪太太（Mrs. O'Grady）发了一封电报。"
+“我想她不会的。她此刻正在那儿耐心等着回电——两个多钟头前，她给在科克沃本坊（Woburn Place）十四号的母亲奥格雷迪太太（Mrs. O'Grady）发了一封电报。”
 
-"天哪！天哪！您怎么可能知道这一切。"
+“天哪！天哪！您怎么可能知道这一切。”
 
 ===Original===
 "Oh, that last little fact was simply a matter of astuteness on the part of the man whom I have deputed to watch the young lady's movements today. Other details, I assure you, in this somewhat intricate case, have been infinitely more difficult to get at. I think I have to thank those 'drawn daggers,' that caused you so much consternation, for having, in the first instance, put me on the right track."
@@ -3686,23 +3705,24 @@ Those last words at parting were to be the first with which he greeted her on th
 "I hope so. Would it surprise you very much to be told that it was I who sent to you those three daggers this morning?"
 
 ===Chinese===
-"哦，最后这一桩小事实，无非是我今天派去监视那位小姐行踪的人机灵罢了。我向您保证，这桩颇为曲折的案子里，其余的细节查起来，可要难上千百倍。我想，倒要多谢那些害您大惊失色的'出鞘的匕首'，是最先把它们引上了正路。"
 
-"啊——"霍克先生长长地舒了一口气，"这回总算说到匕首了！我深信您这就要让我在这方面放下心来了。"
+“哦，最后这一桩小事实，无非是我今天派去监视那位小姐行踪的人机灵罢了。我向您保证，这桩颇为曲折的案子里，其余的细节查起来，可要难上千百倍。我想，倒要多谢那些害您大惊失色的‘出鞘的匕首’，是最先把我引上了正路。”
 
-"但愿如此。我若告诉您，今早那三把匕首是我寄给您的，您会非常吃惊吗？"
+“啊——”霍克先生长长地舒了一口气，“这回总算说到匕首了！我深信您这就要让我在这方面放下心来了。”
+
+“但愿如此。我若告诉您，今早那三把匕首是我寄给您的，您会非常吃惊吗？”
 
 ===Original===
 "You! Is it possible?"
 
 ===Chinese===
-"您！这可能吗？"
+“您！这可能吗？”
 
 ===Original===
 "Yes, they were sent by me, and for a reason that I will presently explain to you. But let me begin at the beginning. Those roughly-drawn sketches, that to you suggested terrifying ideas of blood-shedding and violence, to my mind were open to a more peaceful and commonplace explanation. They appeared to me to suggest the herald's office rather than the armoury; the cross fitchée of the knight's shield rather than the poniard with which the members of secret societies are supposed to render their recalcitrant brethren familiar. Now, if you will look at these sketches again, you will see what I mean." Here Loveday produced from her writing-table the missives which had so greatly disturbed Mr. Hawke's peace of mind. "To begin with, the blade of the dagger of common life is, as a rule, at least two-thirds of the weapon in length; in this sketch, what you would call the blade, does not exceed the hilt in length. Secondly, please note the absence of guard for the hand. Thirdly, let me draw your attention to the squareness of what you considered the hilt of the weapon, and what, to my mind, suggested the upper portion of a crusader's cross. No hand could grip such a hilt as the one outlined here. After your departure yesterday, I drove to the British Museum, and there consulted a certain valuable work on heraldry, which has more than once done me good service. There I found my surmise substantiated in a surprising manner. Among the illustrations of the various crosses borne on armorial shields, I found one that had been taken by Henri d'Anvers from his own armorial bearings, for his crest when he joined the Crusaders under Edward I, and which has since been handed down as the crest of the Danvers family. This was an important item of information to me. Here was someone in Cork sending to your house, on two several occasions, the crest of the Danvers family; with what object it would be difficult to say, unless it were in some sort a communication to someone in your house. With my mind full of this idea, I left the Museum and drove next to the office of the P. and O. Company, and requested to have given me the list of the passengers who arrived by the *Colombo*. I found this list to be a remarkably small one; I suppose people, if possible, avoid crossing the Bay of Biscay during the Equinoxes. The only passengers who landed at Plymouth besides Miss Monroe, I found, were a certain Mrs. and Miss O'Grady, steerage passengers who had gone on board at Ceylon on their way home from Australia. Their name, together with their landing at Plymouth, suggested the possibility that Cork might be their destination. After this I asked to see the list of the passengers who arrived by the packet following the *Colombo*, telling the clerk who attended to me that I was on the lookout for the arrival of a friend. In that second list of arrivals I quickly found my friend—William Wentworth Danvers by name."
 
 ===Chinese===
-"是的，是我寄的，至于缘由，我待会儿便向您说明。请容我从头说起。那些粗粗画就的图样，在您看来意味着流血与暴行的可怖联想，在我看来却容许一个更为平和、更为寻常的解释。它们似乎在暗示纹章院，而非兵器库；暗示骑士盾牌上的尖头十字，而非秘密结社成员据称用以让桀骜同伙领教的那种匕首。喏，您若把这些图样再看一遍，便会明白我的意思。"说到这里，洛芙迪从写字台上取出那些曾大大搅扰霍克先生心境的信件。"其一，寻常生活中的匕首，其刀身一般至少占全器的三分之二；而在这幅画里，您称之为刀身的部分，并不比刀柄长。其二，请注意图中没有护手。其三，请您留意您所以为的刀柄那种方正的形状——在我看来，那分明是十字军十字架的上半截。世上没有哪只手能握得住这里描出来的这样一把刀柄。昨日您离去之后，我驱车前往大英博物馆（British Museum），在那里查阅了一部关于纹章学的珍贵典籍，它不止一次为我效过劳。在那里，我的揣测以一种令人惊叹的方式得到了印证。在饰于盾徽之上的种种十字插图中，我找到了一种，乃是由亨利·丹弗斯（Henri d'Anvers）取自自家的盾徽、作为他加入爱德华一世（Edward I）麾下十字军时的顶饰，自此便作为丹弗斯家族（Danvers family）的家徽世代相传。这对我来说是一条重要的情报。原来是科克有人两度将丹弗斯家族的家徽寄到您府上；所为何来，殊难断言，除非这算作是与您府上某人之间的一种通信。我脑子里装满这一念头，离开了博物馆，接着驱车前往半岛东方轮船公司办事处，请他们把'科伦坡号'抵达旅客的名单拿给我看。我发现这份名单小得出奇；我想人们若有可能，总会避免在春秋分时节横渡比斯开湾（Bay of Biscay）。在普利茅斯登岸的旅客，除门罗小姐之外，只有某位奥格雷迪太太和奥格雷迪小姐——两名统舱乘客，她们是在锡兰上船、从澳大利亚取道返英的。她们这个姓氏，再加上又是在普利茅斯登岸，便令人想到科克说不定正是她们的目的地。这之后，我又请他们把'科伦坡号'之后那班班轮的抵达旅客名单拿给我看，对那位招待我的办事员说，我在留心一位朋友的到来。在那第二份抵达名单里，我很快就找到了我的'朋友'——名叫威廉·温特沃斯·丹弗斯（William Wentworth Danvers）。"
+“是的，是我寄的，至于缘由，我待会儿便向您说明。请容我从头说起。那些粗粗画就的图样，在您看来意味着流血与暴行的可怖联想，在我看来却容许一个更为平和、更为寻常的解释。它们似乎在暗示纹章院，而非兵器库；暗示骑士盾牌上的尖头十字，而非秘密结社成员据称用以让桀骜同伙领教的那种匕首。喏，您若把这些图样再看一遍，便会明白我的意思。”说到这里，洛芙迪从写字台上取出那些曾大大搅扰霍克先生心境的信件。“其一，寻常生活中的匕首，其刀身一般至少占全器的三分之二；而在这幅画里，您称之为刀身的部分，并不比刀柄长。其二，请注意图中没有护手。其三，请您留意您所以为的刀柄那种方正的形状——在我看来，那分明是十字军十字架的上半截。世上没有哪只手能握得住这里描出来的这样一把刀柄。昨日您离去之后，我驱车前往大英博物馆（British Museum），在那里查阅了一部关于纹章学的珍贵典籍，它不止一次为我效过劳。在那里，我的揣测以一种令人惊叹的方式得到了印证。在饰于盾徽之上的种种十字插图中，我找到了一种，乃是由亨利·丹弗斯（Henri d'Anvers）取自自家的盾徽、作为他加入爱德华一世（Edward I）麾下十字军时的顶饰，自此便作为丹弗斯家族（Danvers family）的家徽世代相传。这对我来说是一条重要的情报。原来是科克有人两度将丹弗斯家族的家徽寄到您府上；所为何来，殊难断言，除非这算作是与您府上某人之间的一种通信。我脑子里装满这一念头，离开了博物馆，接着驱车前往半岛东方轮船公司办事处，请他们把‘科伦坡号’抵达旅客的名单拿给我看。我发现这份名单小得出奇；我想人们若有可能，总会避免在春秋分时节横渡比斯开湾（Bay of Biscay）。在普利茅斯登岸的旅客，除门罗小姐之外，只有某位奥格雷迪太太和奥格雷迪小姐——两名统舱乘客，她们是在锡兰上船、从澳大利亚取道返英的。她们这个姓氏，再加上又是在普利茅斯登岸，便令人想到科克说不定正是她们的目的地。这之后，我又请他们把‘科伦坡号’之后那班班轮的抵达旅客名单拿给我看，对那位招待我的办事员说，我在留心一位朋友的到来。在那第二份抵达名单里，我很快就找到了我的‘朋友’——名叫威廉·温特沃斯·丹弗斯（William Wentworth Danvers）。”
 
 ===Original===
 "No! The effrontery! How dared he! In his own name, too!"
@@ -3710,9 +3730,9 @@ Those last words at parting were to be the first with which he greeted her on th
 "Well, you see, a plausible pretext for leaving Peking could easily be invented by him—the death of a relative, the illness of a father or mother. And Sir George, though he might dislike the idea of the young man going to England so soon after his daughter's departure, and may, perhaps, write to you by the next mail on the matter, was utterly powerless to prevent his so doing. This young man, like Miss Monroe and the O'Gradys, also landed at Plymouth. I had only arrived so far in my investigation when I went to your house yesterday afternoon. By chance, as I waited a few minutes in your drawing-room, another important item of information was acquired. A fragment of conversation between your nephew and the supposed Miss Monroe fell upon my ear, and one word spoken by the young lady convinced me of her nationality. That one word was the monosyllable 'Hush.'"
 
 ===Chinese===
-"不！竟有这般厚颜无耻！他怎敢！还是用自己的真名！"
+“不！竟有这般厚颜无耻！他怎敢！还是用自己的真名！”
 
-"您想，离京的一个像样借口，他大可轻而易举地编造出来——什么亲戚去世啦，父母抱恙啦。而乔治爵士纵然不喜欢这年轻人在自己女儿动身之后这么快就跑去英国，也许还会趁下一班邮船写信给您过问此事，可要阻止他成行，爵士却是全然无能为力。这个年轻人，和门罗小姐、奥格雷迪母女一样，也是在普利茅斯登岸的。我昨天下午登门造访时，查访才推进到这一步。我恰巧在您客厅里候了那么几分钟，便又得到了一条重要情报。您侄子与那位假冒的门罗小姐之间的一段话，飘进了我的耳朵，而那小姐口中的一个词，便叫我看清了她的国别。那个词，便是单音节的'Hush'（嘘）。"
+“您想，离京的一个像样借口，他大可轻而易举地编造出来——什么亲戚去世啦，父母抱恙啦。而乔治爵士纵然不喜欢这年轻人在自己女儿动身之后这么快就跑去英国，也许还会趁下一班邮船写信给您过问此事，可要阻止他成行，爵士却是全然无能为力。这个年轻人，和门罗小姐、奥格雷迪母女一样，也是在普利茅斯登岸的。我昨天下午登门造访时，查访才推进到这一步。我恰巧在您客厅里候了那么几分钟，便又得到了一条重要情报。您侄子与那位假冒的门罗小姐之间的一段话，飘进了我的耳朵，而那小姐口中的一个词，便叫我看清了她的国别。那个词，便是单音节的‘Hush’（嘘）。”
 
 ===Original===
 "No! You surprise me!"
@@ -3722,17 +3742,18 @@ Those last words at parting were to be the first with which he greeted her on th
 "And from that you concluded that Mary O'Grady was playing the part of Miss Monroe in my house?"
 
 ===Chinese===
-"不会吧！这可叫我吃惊！"
+“不会吧！这可叫我吃惊！”
 
-"您难道从未留意过英国人的'hush'与爱尔兰人的'hush'之间有何分别么？前者发'hush'时，起首是一个清晰的送气音；后者起首则是一个同样清晰的 W 音。那个 W，正是他身上永不会磨灭的民族印记。那彻头彻尾的'whist'，一旦移植到异乡的土壤，或许会渐次演作'whish'，那'whish'日久天长，又会变成'whush'，可他无论如何也达不到英国人'hush'那种清晰的送气音。而奥格雷迪小姐那一句，乃是爱尔兰人（Hibernian）的双唇所能发出的最为地道的'whush'了。"
+“您难道从未留意过英国人的‘hush’与爱尔兰人的‘hush’之间有何分别么？前者发‘hush’时，起首是一个清晰的送气音；后者起首则是一个同样清晰的 W 音。那个 W，正是他身上永不会磨灭的民族印记。那彻头彻尾的‘whist’，一旦移植到异乡的土壤，或许会渐次演作‘whish’，那‘whish’日久天长，又会变成‘whush’，可他无论如何也达不到英国人‘hush’那种清晰的送气音。而奥格雷迪小姐那一句，乃是爱尔兰人（Hibernian）的双唇所能发出的最为地道的‘whush’了。”
 
-"单凭这一点，您便断定玛丽·奥格雷迪在我府上扮演的是门罗小姐了？"
+“单凭这一点，您便断定玛丽·奥格雷迪在我府上扮演的是门罗小姐了？”
 
 ===Original===
 "Not immediately. My suspicions were excited, certainly; and when I went up to her room, in company with Mrs. Hawke's maid, those suspicions were confirmed. The orderliness of that room was something remarkable. Now, there is the orderliness of a lady in the arrangement of her room, and the orderliness of a maid, and the two things, believe me, are widely different. A lady, who has no maid, and who has the gift of orderliness, will put things away when done with, and so leave her room a picture of neatness. I don't think, however, it would for a moment occur to her to pull things so as to be conveniently ready for her to use the next time she dresses in that room. This would be what a maid, accustomed to arrange a room for her mistress's use, would do mechanically. Miss Monroe's room was the neatness of a maid—not of a lady, and I was assured by Mrs. Hawke's maid that it was a neatness accomplished by her own hands. As I stood there, looking at that room, the whole conspiracy—if I may so call it—little by little pieced itself together, and became plain to me. Possibilities quickly grew into probabilities, and these probabilities once admitted, brought other suppositions in their train. Now, supposing that Miss Monroe and Mary O'Grady had agreed to change places, the Peking heiress, for the time being, occupying Mary O'Grady's place in the humble home at Cork and vice versa, what means of communicating with each other had they arranged? How was Mary O'Grady to know when she might lay aside her assumed role and go back to her mother's house. There was no denying the necessity for such communication; the difficulties in its way must have been equally obvious to the two girls. Now, I think we must admit that we must credit these young women with having hit upon a very clever way of meeting those difficulties. An anonymous and startling missive sent to you would be bound to be mentioned in the house, and in this way a code of signals might be set up between them that could not direct suspicion to them. In this connection, the Danvers crest, which it is possible that they mistook for a dagger, suggested itself naturally, for no doubt Miss Monroe had many impressions of it on her lover's letters. As I thought over these things, it occurred to me that possibly dagger (or cross) number one was sent to notify the safe arrival of Miss Monroe and Mrs. O'Grady at Cork. The two daggers or crosses you subsequently received were sent on the day of Mr. Danvers's arrival at Plymouth, and were, I should say, sketched by his hand. Now, was it not within the bounds of likelihood that Miss Monroe's marriage to this young man, and the consequent release of Mary O'Grady from the onerous part she was playing, might be notified to her by the sending of three such crosses or daggers to you. The idea no sooner occurred to me than I determined to act upon it, forestall the sending of this latest communication, and watch the result. Accordingly, after I left your house yesterday, I had a sketch made of three daggers of crosses exactly similar to those you had already received, and had it posted to you so that you would get it by the first post. I told off one of our staff at Lynch Court to watch your house, and gave him special directions to follow and report on Miss O'Grady's movements throughout the day. The results I anticipated quickly came to pass. About half-past nine this morning the man sent a telegram to me from your house to the Charing Cross Hotel, and furthermore had ascertained that she had since despatched a telegram, which (possibly by following the hotel servant who carried it to the telegraph office), he had overheard was addressed to Mrs. O'Grady, at Woburn Place, Cork. Since I received this information an altogether remarkable cross-firing of telegrams has been going backwards and forwards along the wires to Cork."
 
 ===Chinese===
-"并非立刻断定。我的疑心固然被撩起了；而当我由霍克太太的女仆陪着上楼进了她的房间，那些疑虑便得到了证实。那间屋子的整洁程度，着实不寻常。须知，一位女士整理房间的整洁，与一名女仆的整洁，两码事，请相信我，二者截然不同。一位没有女仆、又天生爱整洁的女士，会把用过的东西随手收好，使房间呈现出一派整洁的图景。然而，我可不信她会动心思把物件一一挪到方便她下次在这间屋梳妆时随手取用的位置。这种事，才会是一名惯于为女主人收拾房间的女仆下意识做出的举动。门罗小姐那间屋子，是女仆式的整洁——而非女士式的，而霍克太太的女仆也向我保证，那份整洁正是出自她本人之手。我站在那里，望着那间屋子，整桩阴谋——姑且这么叫它吧——便一点一点在我眼前自行拼合起来，水落石出。种种可能性迅即化作种种或然性，这些或然性一旦成立，便又牵出了旁的推测。那么，假定门罗小姐与玛丽·奥格雷迪约定互易身份：那位北京的继承人暂且占了玛丽·奥格雷迪在科克那寒舍里的位置，反之亦然——她们之间又安排了怎样的联络之法呢？玛丽·奥格雷迪又怎会得知，何时可以卸下这乔装的角色、回母亲家去？这种联络的必要不容否认；而其中的难处，对两个姑娘而言想必也 equally 显而易见。说到这里，我想我们必须承认，得归功于这两位年轻女子想出了一个非常巧妙的法子来应对这些难处。一封匿名而骇人的信函寄给您，注定会在家中被人提起，如此一来，她们之间便可以此建立一套暗号，而又不会招来对她们的怀疑。想到这里，丹弗斯家的家徽便自然而然浮上心头——她们说不定把它错认成匕首了——因为她情人信上无数枚火漆印记，门罗小姐自然见过不少。我顺着这些念头想下去，便觉得头一把匕首（或曰十字）也许正是为了通报门罗小姐与奥格雷迪太太平安抵达科克。您其后收到的那两把匕首或十字，则是在丹弗斯先生抵达普利茅斯那天寄出的，我敢说，是出自他的手笔。那么，门罗小姐与此青年成婚、玛丽·奥格雷迪由此得以卸下她所扮演的繁重角色一事，再给您寄上三枚这样的十字或匕首以为通报，难道不在情理之中么？这念头刚一冒头，我便决意依计而行，抢先一步把这一封最新的通信寄出去，再看结果。于是，昨日离开您府上之后，我便让人画了三把匕首或十字，与您已收到的那些一模一样，并赶在头班早邮之前寄给了您。我又从林奇大院的同人里拨出一人监视您府上，特意嘱咐他跟踪并报告奥格雷迪小姐全天的动向。我所预料的那些结果，很快便应验了。今早九点半左右，那人从您府上拍了一封电报到查令十字饭店给我，而且进一步查明，她随后又拍发了一封电报，他（大概是跟踪了把电报送去电报局的那名旅馆侍者）偷听出那是寄给科克沃本坊奥格雷迪太太的。自从我接到这一情报，电报局通往科克的电线上，便展开了一场堪称奇观的电报交叉对射。"
+
+“并非立刻断定。我的疑心固然被撩起了；而当我由霍克太太的女仆陪着上楼进了她的房间，那些疑虑便得到了证实。那间屋子的整洁程度，着实不寻常。须知，一位女士整理房间的整洁，与一名女仆的整洁，两码事，请相信我，二者截然不同。一位没有女仆、又天生爱整洁的女士，会把用过的东西随手收好，使房间呈现出一派整洁的图景。然而，我可不信她会动心思把物件一一挪到方便她下次在这间屋梳妆时随手取用的位置。这种事，才会是一名惯于为女主人收拾房间的女仆下意识做出的举动。门罗小姐那间屋子，是女仆式的整洁——而非女士式的，而霍克太太的女仆也向我保证，那份整洁正是出自她本人之手。我站在那里，望着那间屋子，整桩阴谋——姑且这么叫它吧——便一点一点在我眼前自行拼合起来，水落石出。种种可能性迅即化作种种或然性，这些或然性一旦成立，便又牵出了旁的推测。那么，假定门罗小姐与玛丽·奥格雷迪约定互易身份：那位北京的继承人暂且占了玛丽·奥格雷迪在科克那寒舍里的位置，反之亦然——她们之间又安排了怎样的联络之法呢？玛丽·奥格雷迪又怎会得知，何时可以卸下这乔装的角色、回母亲家去？这种联络的必要不容否认；而其中的难处，对两个姑娘而言想必也同样显而易见。说到这里，我想我们必须承认，得归功于这两位年轻女子想出了一个非常巧妙的法子来应对这些难处。一封匿名而骇人的信函寄给您，注定会在家中被人提起，如此一来，她们之间便可以此建立一套暗号，而又不会招来对她们的怀疑。想到这里，丹弗斯家的家徽便自然而然浮上心头——她们说不定把它错认成匕首了——因为她情人信上无数枚火漆印记，门罗小姐自然见过不少。我顺着这些念头想下去，便觉得头一把匕首（或曰十字）也许正是为了通报门罗小姐与奥格雷迪太太平安抵达科克。您其后收到的那两把匕首或十字，则是在丹弗斯先生抵达普利茅斯那天寄出的，我敢说，是出自他的手笔。那么，门罗小姐与此青年成婚、玛丽·奥格雷迪由此得以卸下她所扮演的繁重角色一事，再给您寄上三枚这样的十字或匕首以为通报，难道不在情理之中么？这念头刚一冒头，我便决意依计而行，抢先一步把这一封最新的通信寄出去，再看结果。于是，昨日离开您府上之后，我便让人画了三把匕首或十字，与您已收到的那些一模一样，并赶在头班早邮之前寄给了您。我又从林奇大院的同人里拨出一人监视您府上，特意嘱咐他跟踪并报告奥格雷迪小姐全天的动向。我所预料的那些结果，很快便应验了。今早九点半左右，那人从您府上拍了一封电报到查令十字饭店给我，而且进一步查明，她随后又拍发了一封电报，他（大概是跟踪了把电报送去电报局的那名旅馆侍者）偷听出那是寄给科克沃本坊奥格雷迪太太的。自从我接到这一情报，电报局通往科克的电线上，便展开了一场堪称奇观的电报交叉对射。”
 
 ===Original===
 "A cross-firing of telegrams! I do not understand."
@@ -3742,9 +3763,9 @@ Those last words at parting were to be the first with which he greeted her on th
 Here Loveday handed a telegram—one of several that lay on her writing-table—to Mr. Hawke.
 
 ===Chinese===
-"电报交叉对射！我不明白。"
+“电报交叉对射！我不明白。”
 
-"是这样的。我一得知奥格雷迪太太的地址，便以她女儿的名义给她拍了一封电报，请她把回电发到高尔街 1154 号，而非查令十字饭店。约莫三刻钟之后，我收到了这封回电，我相信您读了一定会有兴趣。"
+“是这样的。我一得知奥格雷迪太太的地址，便以她女儿的名义给她拍了一封电报，请她把回电发到高尔街 1154 号，而非查令十字饭店。约莫三刻钟之后，我收到了这封回电，我相信您读了一定会有兴趣。”
 
 说着，洛芙迪把一封电报——写字台上那几封里的其中一封——递给了霍克先生。
 
@@ -3758,9 +3779,9 @@ He opened it and read aloud as follows:
 ===Chinese===
 他拆开封，朗声念道：
 
-"困惑。何必如此匆忙？婚礼已于今晨举行。明日你将收到约定的信号。今夜最好回塔维斯托克广场过夜。"
+“困惑。何必如此匆忙？婚礼已于今晨举行。明日你将收到约定的信号。今夜最好回塔维斯托克广场过夜。”
 
-"婚礼已于今晨举行，"霍克先生茫然地重复道，"我可怜的老友！这会叫他心碎的。"
+“婚礼已于今晨举行，”霍克先生茫然地重复道，“我可怜的老友！这会叫他心碎的。”
 
 ===Original===
 "Now that the thing is done past recall we must hope he will make the best of it," said Loveday. "In reply to this telegram," she went on, "I sent another, asking as to the movements of the bride and bridegroom, and got in reply this:"
@@ -3770,11 +3791,11 @@ Here she read aloud as follows:
 "They will be at Plymouth tomorrow night; at Charing Cross Hotel the next day, as agreed."
 
 ===Chinese===
-"事已至此，无可挽回，我们只能盼他能往好处想了。"洛芙迪说，"作为对这封电报的回复，"她接着说，"我又发了一封，打听新婚夫妇的行踪，得到了这封回电："
+“事已至此，无可挽回，我们只能盼他能往好处想了。”洛芙迪说，“作为对这封电报的回复，”她接着说，“我又发了一封，打听新婚夫妇的行踪，得到了这封回电：”
 
 说着她朗声念道：
 
-"明日夜间在普利茅斯；次日按约定在查令十字饭店。"
+“明日夜间在普利茅斯；次日按约定在查令十字饭店。”
 
 ===Original===
 "So, Mr. Hawke," she added, "if you wish to see your old friend's daughter and tell her what you think of the part she has played, all you will have to do will be to watch the arrival of the Plymouth trains."
@@ -3786,13 +3807,13 @@ Here she read aloud as follows:
 "Ah, yes, I telegraphed to her, just before you came in, to come here to meet a lady and gentlemen, and she, no doubt thinking that she would find here the newly-married pair, has, you see, lost no time in complying with my request. Show the lady in."
 
 ===Chinese===
-"所以，霍克先生，"她接着说，"您若想见一见老友的女儿，把她演的这出戏数落一番，您只需去盯着从普利茅斯开来的火车到站便是。"
+“所以，霍克先生，”她接着说，“您若想见一见老友的女儿，把她演的这出戏数落一番，您只需去盯着从普利茅斯开来的火车到站便是。”
 
-"奥格雷迪小姐来访，要见一位先生和一位女士。"这时一名女仆走进来说。
+“奥格雷迪小姐来访，要见一位先生和一位女士。”这时一名女仆走进来说。
 
-"奥格雷迪小姐！"霍克先生诧异地重复道。
+“奥格雷迪小姐！”霍克先生诧异地重复道。
 
-"啊，是的，就在您进来之前，我拍电报叫她到这儿来见一位先生和一位女士，而她——无疑以为在此能见到那对新婚夫妇——您瞧，一刻也没耽搁就来赴我的约了。请那位小姐进来。"
+“啊，是的，就在您进来之前，我拍电报叫她到这儿来见一位先生和一位女士，而她——无疑以为在此能见到那对新婚夫妇——您瞧，一刻也没耽搁就来赴我的约了。请那位小姐进来。”
 
 ===Original===
 "It's all so intricate—so bewildering," said Mr. Hawke, as he lay back in his chair. "I can scarcely get it all into my head."
@@ -3802,7 +3823,7 @@ His bewilderment, however, was nothing compared with that of Miss O'Grady, when 
 She stood silent in the middle of the room, looking the picture of astonishment and distress.
 
 ===Chinese===
-"这桩桩件件实在太曲折——太叫人糊涂了。"霍克先生仰靠在椅子上说，"我简直没法把它都装进脑子里。"
+“这桩桩件件实在太曲折——太叫人糊涂了。”霍克先生仰靠在椅子上说，“我简直没法把它都装进脑子里。”
 
 然而他的糊涂，比起奥格雷迪小姐进门后、发觉与自己面对面的竟是旧日的监护人，而非她原以为会见到的那容光焕发的一对新人时所感到的糊涂来，便算不得什么了。
 
@@ -3818,9 +3839,9 @@ The girl burst into tears. "It was all Miss Monroe's fault from beginning to end
 ===Chinese===
 霍克先生似乎也有点不知如何开口，于是洛芙迪先开了腔。
 
-"请坐。"她说着，为姑娘摆好一把椅子，"霍克先生和我请您来，是为了问您几桩事。不过问之前，我得先告诉您：您与门罗小姐整桩的密谋都已败露，您若想自己所干的这份得到从宽发落，最好是尽可能详尽、如实地回答我们的问题。"
+“请坐。”她说着，为姑娘摆好一把椅子，“霍克先生和我请您来，是为了问您几桩事。不过问之前，我得先告诉您：您与门罗小姐整桩的密谋都已败露，您若想自己所干的这份得到从宽发落，最好是尽可能详尽、如实地回答我们的问题。”
 
-那姑娘泪如泉涌。"这事从头到尾都是门罗小姐的错。"她抽抽搭搭地说，"妈本不愿干的——我也不愿——不愿进一位绅士的家门，装成我不是的那个人。而且我们也不稀罕她那一百英镑——"
+那姑娘泪如泉涌。“这事从头到尾都是门罗小姐的错。”她抽抽搭搭地说，“妈本不愿干的——我也不愿——不愿进一位绅士的家门，装成我不是的那个人。而且我们也不稀罕她那一百英镑——”
 
 ===Original===
 Here sobs checked her speech.
@@ -3832,9 +3853,9 @@ Here sobs checked her speech.
 ===Chinese===
 说到这里，呜咽哽住了她的话。
 
-"哦，"洛芙迪轻蔑地说，"这么说，你们在这场骗局里的那份，是要得一百英镑的了？"
+“哦，”洛芙迪轻蔑地说，“这么说，你们在这场骗局里的那份，是要得一百英镑的了？”
 
-"我们本不愿拿的，"姑娘在歇斯底里的哭泣间歇里说道，"可门罗小姐说，我们要是不帮她，自有旁人肯帮，于是我便答应——"
+“我们本不愿拿的，”姑娘在歇斯底里的哭泣间歇里说道，“可门罗小姐说，我们要是不帮她，自有旁人肯帮，于是我便答应——”
 
 ===Original===
 "I think," interrupted Loveday, "that you can tell us very little that we do not already know about what you agreed to do. What we want you to tell us is what has been done with Miss Monroe's diamond necklace—who has possession of it now?"
@@ -3842,9 +3863,9 @@ Here sobs checked her speech.
 The girl's sobs and tears redoubled. "I've had nothing to do with the necklace—it has never been in my possession," she sobbed. "Miss Monroe gave it to Mr. Danvers two or three months before she left Peking, and he sent it on to some people he knew in Hong Kong, diamond merchants, who lent him money on it. Decastro, Miss Monroe said, was the name of these people."
 
 ===Chinese===
-"我想，"洛芙迪打断道，"关于您答应做的事，您能告诉我们的，已经没多少是我们尚不知情的了。我们要您告诉我们的是：门罗小姐那串钻石项链如今下落如何——眼下在谁手里？"
+“我想，”洛芙迪打断道，“关于您答应做的事，您能告诉我们的，已经没多少是我们尚不知情的了。我们要您告诉我们的是：门罗小姐那串钻石项链如今下落如何——眼下在谁手里？”
 
-姑娘的哭啼越发厉害了。"那项链与我不相干——它从未到过我手里。"她抽噎道，"门罗小姐在离京前两三个月就把它给了丹弗斯先生，他把它转寄给他在香港认识的几个人——做钻石生意的——他们以此借了一笔钱给他。门罗小姐说，那些人姓德卡斯特罗（Decastro）。"
+姑娘的哭啼越发厉害了。“那项链与我不相干——它从未到过我手里。”她抽噎道，“门罗小姐在离京前两三个月就把它给了丹弗斯先生，他把它转寄给他在香港认识的几个人——做钻石生意的——他们以此借了一笔钱给他。门罗小姐说，那些人姓德卡斯特罗（Decastro）。”
 
 ===Original===
 "Decastro, diamond merchant, Hong Kong. I should think that would be sufficient address," said Loveday, entering it in a ledger; "and I suppose Mr. Danvers retained part of that money for his own use and travelling expenses, and handed the remainder to Miss Monroe to enable her to bribe such creatures as you and your mother, to practice a fraud that ought to land both of you in jail."
@@ -3854,9 +3875,9 @@ The girl grew deadly white. "Oh, don't do that—don't send us to prison!" she i
 Loveday looked at Mr. Hawke.
 
 ===Chinese===
-"德卡斯特罗，钻石商，香港。我想这个地址便足够了。"洛芙迪说着，把它记入账册，"我猜，丹弗斯先生留下其中一部分钱作己用和盘缠，把余下的交给门罗小姐，好让她去收买您和您母亲这等人，来演一出本该把你们俩都送进大牢的骗局。"
+“德卡斯特罗，钻石商，香港。我想这个地址便足够了。”洛芙迪说着，把它记入账册，“我猜，丹弗斯先生留下其中一部分钱作己用和盘缠，把余下的交给门罗小姐，好让她去收买您和您母亲这等人，来演一出本该把你们俩都送进大牢的骗局。”
 
-姑娘霎时面如死灰。"哦，别这样——别把我们送进牢里！"她合掌哀求道，"门罗小姐的钱我们一文都还没碰，我们也不愿碰一文，只要您肯放我们一马！哦，求求您，求求您，求求您大发慈悲！"
+姑娘霎时面如死灰。“哦，别这样——别把我们送进牢里！”她合掌哀求道，“门罗小姐的钱我们一文都还没碰，我们也不愿碰一文，只要您肯放我们一马！哦，求求您，求求您，求求您大发慈悲！”
 
 洛芙迪看了看霍克先生。
 
@@ -3868,11 +3889,11 @@ As the girl, with incoherent expressions of gratitude, left the room, he turned 
 "I should like to have consulted Mrs. Hawke before arranging matters in this way," he said a little hesitatingly; "but still, I don't see that I could have done otherwise."
 
 ===Chinese===
-他从椅子上站起。"我想，您最好还是尽快回科克您母亲那儿去，"他说，"并劝她今后再别玩这种铤而走险的把戏。您钱包里有钱吗？没有——喏，这些给您，赶快动身回家吧。最好是让门罗小姐——我是说丹弗斯太太——上我府上去认领她自己的财物。无论如何，在彼之前，东西暂存我这里。"
+他从椅子上站起。“我想，您最好还是尽快回科克您母亲那儿去，”他说，“并劝她今后再别玩这种铤而走险的把戏。您钱包里有钱吗？没有——喏，这些给您，赶快动身回家吧。最好是让门罗小姐——我是说丹弗斯太太——上我府上去认领她自己的财物。无论如何，在彼之前，东西暂存我这里。”
 
 姑娘语无伦次地道着谢，出了屋子；他随即转向洛芙迪。
 
-"我本想先与霍克太太商量一下，再如此了结此事，"他略带迟疑地说，"不过，我看我也实在没有别的法子。"
+“我本想先与霍克太太商量一下，再如此了结此事，”他略带迟疑地说，“不过，我看我也实在没有别的法子。”
 
 ===Original===
 "I feel sure Mrs. Hawke will approve what you have done when she hears all the circumstance of the case," said Loveday.
@@ -3880,9 +3901,9 @@ As the girl, with incoherent expressions of gratitude, left the room, he turned 
 "And," continued the old clergyman, "when I write to Sir George, as, of course, I must immediately, I shall advise him to make the best of a bad bargain, now that the thing is done. 'Past cure should be past care;' eh, Miss Brooke? And, think! what a narrow escape my nephew, Jack, has had!"
 
 ===Chinese===
-"我深信，霍克太太一旦听悉此案的全部情由，定会赞同您这般处置的。"洛芙迪说。
+“我深信，霍克太太一旦听悉此案的全部情由，定会赞同您这般处置的。”洛芙迪说。
 
-"再者，"老牧师接着说，"待我写信给乔治爵士——此事我自当立刻去办——我会劝他既已成事，便将就着往好处想吧。'病入膏肓便无须再忧'；是吧，布鲁克小姐？您再想想，我那侄子杰克，险些儿栽得多惨呐！"
+“再者，”老牧师接着说，“待我写信给乔治爵士——此事我自当立刻去办——我会劝他既已成事，便将就着往好处想吧。‘病入膏肓便无须再忧’；是吧，布鲁克小姐？您再想想，我那侄子杰克，险些儿栽得多惨呐！”
 
 ## The Ghost of Fountain Lane / 喷泉巷的幽灵
 
@@ -3894,9 +3915,9 @@ As the girl, with incoherent expressions of gratitude, left the room, he turned 
 She gave a little sigh.
 
 ===Chinese===
-"劳驾，您能不能告诉我，您是怎么弄到我的地址的？"布鲁克小姐略带不悦地说。"我留过严令，不许把它告诉任何人。"
+“劳驾，您能不能告诉我，您是怎么弄到我的地址的？”布鲁克小姐略带不悦地说。“我留过严令，不许把它告诉任何人。”
 
-"我是费了好大劲才从戴尔先生那儿问到的；其实，我连发了三回电报才问到手，"被如此称呼的那位先生——克兰普先生（Mr. Clampe）答道。"我当然万分抱歉，这样来搅扰您的假期，可是——可是请恕我直言，这假期似乎徒有其名。"说到这里，他意味深长地瞟了一眼洛芙迪面前那张堆满报纸、备忘录和各种参考书的桌子。
+“我是费了好大劲才从戴尔先生那儿问到的；其实，我连发了三回电报才问到手，”被如此称呼的那位先生——克兰普先生（Mr. Clampe）答道。“我当然万分抱歉，这样来搅扰您的假期，可是——可是请恕我直言，这假期似乎徒有其名。”说到这里，他意味深长地瞟了一眼洛芙迪面前那张堆满报纸、备忘录和各种参考书的桌子。
 
 她轻轻叹了口气。
 
@@ -3906,9 +3927,9 @@ She gave a little sigh.
 That "magnificent sea-and-sky picture" was one framed by the windows of a room on the fifth floor of the Métropole, at Brighton, whither Loveday, overtaxed in mind and body, had fled for a brief respite from hard work. Here Inspector Clampe, of the Local District Constabulary, had found her out, in order to press the claims of what seemed to him an important case upon her. He was a neat, dapper-looking man, of about fifty, with a manner less brusque and businesslike than that of most men in his profession.
 
 ===Chinese===
-"我想您说得对，"她答道，"这假期确实徒有其名。我当真觉得，我们这些辛苦劳作的人，干久了，便丧失了休假的能力。我原以为自己巴望的就是痛痛快快地懒上一周、吹吹海风，于是锁上书桌，逃了出来。谁知刚一置身于那幅海天一色的壮丽画卷跟前，我便闭眼不看它，反倒把眼珠子钉在日报上，开动脑筋，热心地（*con amore*）去琢磨一桩荒唐案子——一桩压根儿不大会落到我手里的案子。"
+“我想您说得对，”她答道，“这假期确实徒有其名。我当真觉得，我们这些辛苦劳作的人，干久了，便丧失了休假的能力。我原以为自己巴望的就是痛痛快快地懒上一周、吹吹海风，于是锁上书桌，逃了出来。谁知刚一置身于那幅海天一色的壮丽画卷跟前，我便闭眼不看它，反倒把眼珠子钉在日报上，开动脑筋，热心地（*con amore*）去琢磨一桩荒唐案子——一桩压根儿不大会落到我手里的案子。”
 
-那幅"海天一色的壮丽画卷"，是布赖顿（Brighton）大都会饭店（Métropole）五楼一间屋子窗户所框出的景致。洛芙迪身心俱疲，跑到这儿来，是为的从繁重的工作中喘口气。正是在这里，地方警区的克兰普巡官寻到了她，为的是把一桩在他看来颇为要紧的案子推给她。他是个整洁利落、精明干练的男子，约莫五十岁，举止比他那一行里大多数人都来得和缓，不那么生硬、不那么公事公办。
+那幅“海天一色的壮丽画卷”，是布赖顿（Brighton）大都会饭店（Métropole）五楼一间屋子窗户所框出的景致。洛芙迪身心俱疲，跑到这儿来，是为的从繁重的工作中喘口气。正是在这里，地方警区的克兰普巡官寻到了她，为的是把一桩在他看来颇为要紧的案子推给她。他是个整洁利落、精明干练的男子，约莫五十岁，举止比他那一行里大多数人都来得和缓，不那么生硬、不那么公事公办。
 
 ===Original===
 "Oh pray drop the ridiculous case," he said earnestly, "and set to work, '*con amore*,' upon another far from ridiculous, and most interesting."
@@ -3918,17 +3939,18 @@ That "magnificent sea-and-sky picture" was one framed by the windows of a room o
 "Don't be sure till you've heard the particulars. Listen to this." Here the inspector took a newspaper-cutting from his pocketbook and read aloud as follows:
 
 ===Chinese===
-"哎呀，求您把那桩荒唐案子丢开吧，"他恳切地说，"改而热心地去钻研另一桩——一桩一点也不荒唐、而且有趣至极的案子。"
+“哎呀，求您把那桩荒唐案子丢开吧，”他恳切地说，“改而热心地去钻研另一桩——一桩一点也不荒唐、而且有趣至极的案子。”
 
-"我拿不准它有没有那桩荒唐案子四分之一那么有趣。"
+“我拿不准它有没有那桩荒唐案子四分之一那么有趣。”
 
-"您先别急着下定论，等听完了详情再说。您听听这段。"巡官说着，从皮夹子里掏出一则剪报，大声念道：
+“您先别急着下定论，等听完了详情再说。您听听这段。”巡官说着，从皮夹子里掏出一则剪报，大声念道：
 
 ===Original===
 "'A cheque, the property of the Rev. Charles Turner, Vicar of East Downes, has been stolen under somewhat peculiar circumstances. It appears that the Rev. gentleman was suddenly called from home by the death of a relative, and thinking he might possibly be away some little time, he left with his wife four blank cheques, signed, for her to fill in as required. They were made payable to self or bearer, and were drawn on the West Sussex Bank. Mrs. Turner, when first questioned on the matter, stated that as soon as her husband had departed, she locked up these cheques in her writing desk. She subsequently, however, corrected this statement, and admitted having left them on the table while she went into the garden to cut some flowers. In all, she was absent, she says, about ten minutes. When she came in from cutting her flowers, she immediately put the cheques away. She had not counted them on receiving them from her husband, and when, as she put them into her Davenport, she saw there were only three, she concluded that that was the number he had left with her. The loss of the cheque was not discovered until her husband's return, about a week later on. As soon as he was aware of the fact, he telegraphed to the West Sussex Bank to stop payment, only, however, to make the unpleasant discovery that the cheque, filled in to the amount of six hundred pounds, had been presented and cashed (in gold) two days previously. The clerk who cashed it took no particular notice of the person presenting it, except that he was of gentlemanly appearance, and declares himself to be quite incapable of identifying him. The largeness of the amount raised no suspicion in the mind of the clerk, as Mr. Turner is a man of good means, and since his marriage, about six months back, has been refurnishing the Vicarage, and paying away large sums for old oak furniture and for pictures.'"
 
 ===Chinese===
-"'查尔斯·特纳牧师（Rev. Charles Turner），东唐斯（East Downes）本堂牧师的一张支票，在颇为离奇的情形下失窃。据悉，这位牧师先生因一位亲戚去世，突然被召离家，他想着自己或许要出门一段时日，便留给妻子四张已签名的空白支票，由她按需填写。支票抬头为凭来人或持票人取款，开户行为西萨塞克斯银行（West Sussex Bank）。特纳太太初次被问及此事时称，丈夫一走，她便将这些支票锁进了自己的书桌。然而她随后更正了这一说法，承认当时是把支票留在桌上，自己进花园去剪了些花。她说，她前后总共离开了约莫十分钟。剪完花回屋，她立刻把支票收了起来。她从丈夫手中接过支票时并未点数，待到放进斜面写字台时，发现只有三张，便以为丈夫留给她的本就是这个数目。支票遗失一事，直到大约一周后她丈夫归来才被发现。他一得知此事，便致电西萨塞克斯银行止付，不料却有一个令人不快的发现：该支票已被填上六百英镑金额，并于两天前被人持往兑现（取的是金币）。兑现的职员对持票人未特别留意，只记得此人仪表不俗，并声称自己完全无法指认其人。金额之大并未引起那职员的疑心，因为特纳先生家资殷实，自大约半年前成婚以来，一直在重新布置牧师宅，为旧橡木家具和画作付出了大笔款项。'"
+
+“‘查尔斯·特纳牧师（Rev. Charles Turner），东唐斯（East Downes）本堂牧师的一张支票，在颇为离奇的情形下失窃。据悉，这位牧师先生因一位亲戚去世，突然被召离家，他想着自己或许要出门一段时日，便留给妻子四张已签名的空白支票，由她按需填写。支票抬头为凭来人或持票人取款，开户行为西萨塞克斯银行（West Sussex Bank）。特纳太太初次被问及此事时称，丈夫一走，她便将这些支票锁进了自己的书桌。然而她随后更正了这一说法，承认当时是把支票留在桌上，自己进花园去剪了些花。她说，她前后总共离开了约莫十分钟。剪完花回屋，她立刻把支票收了起来。她从丈夫手中接过支票时并未点数，待到放进达文波特小写字台时，发现只有三张，便以为丈夫留给她的本就是这个数目。支票遗失一事，直到大约一周后她丈夫归来才被发现。他一得知此事，便致电西萨塞克斯银行止付，不料却有一个令人不快的发现：该支票已被填上六百英镑金额，并于两天前被人持往兑现（取的是金币）。兑现的职员对持票人未特别留意，只记得此人仪表不俗，并声称自己完全无法指认其人。金额之大并未引起那职员的疑心，因为特纳先生家资殷实，自大约半年前成婚以来，一直在重新布置牧师宅，为旧橡木家具和画作付出了大笔款项。’”
 
 ===Original===
 "There, Miss Brooke," said the inspector as he finished reading, "if, in addition to these particulars, I tell you that one or two circumstances that have arisen seem to point suspicion in the direction of the young wife, I feel sure you will admit that a more interesting case, and one more worthy of your talents, is not to be found."
@@ -3936,15 +3958,15 @@ That "magnificent sea-and-sky picture" was one framed by the windows of a room o
 Loveday's answer was to take up a newspaper that lay beside her on the table. "So much for your interesting case," she said; "now listen to my ridiculous one." Then she read aloud as follows:—
 
 ===Chinese===
-"您瞧，布鲁克小姐，"巡官念完说道，"如果除了这些详情，我再告诉您，眼下新冒出来的一两桩情形，似乎把嫌疑指向了那位年轻的太太，我相信您一定得承认，再找不出一桩比这更有趣、更配得上您才干的案子了。"
+“您瞧，布鲁克小姐，”巡官念完说道，“如果除了这些详情，我再告诉您，眼下新冒出来的一两桩情形，似乎把嫌疑指向了那位年轻的太太，我相信您一定得承认，再找不出一桩比这更有趣、更配得上您才干的案子了。”
 
-洛芙迪的回答，是拿起桌上搁在她手边的一份报纸。"您那桩有趣的案子就说到这儿吧，"她说，"现在听听我这桩荒唐的。"于是她大声念道——
+洛芙迪的回答，是拿起桌上搁在她手边的一份报纸。“您那桩有趣的案子就说到这儿吧，”她说，“现在听听我这桩荒唐的。”于是她大声念道——
 
 ===Original===
 "'Authentic Ghost Story.—The inhabitants of Fountain Lane, a small turning leading off Ship Street, have been greatly disturbed by the sudden appearance of a ghost in their midst. Last Tuesday night, between ten and eleven o'clock, a little girl named Martha Watts, who lives as a help to a shoemaker and his wife at No. 5 in the lane, ran out into the streets in her nightclothes in a great state of terror, saying that a ghost had come to her bedside. The child refused to return to the house to sleep, and was accordingly taken in by some neighbours. The shoemaker and his wife, Freer by name, when questioned by the neighbours on the matter, admitted, with great reluctance, that they, too, had seen the apparition, which they described as being a soldier-like individual, with a broad, white forehead and having his arms folded on his breast. This description is, in all respects confirmed by the child, Martha Watts, who asserts that the ghost she saw reminded her of pictures she had seen of the great Napoleon. The Freers state that it first appeared in the course of a prayer-meeting held at their house on the previous night, when it was distinctly seen by Mr. Freer. Subsequently, the wife, awakening suddenly in the middle of the night, saw the apparition standing at the foot of the bed. They are quite at a loss for an explanation of the matter. The affair has caused quite a sensation in the district, and at the time of going to press, the lane is so thronged and crowded by would-be ghost-seers that the inhabitants have great difficulty in going to and from their houses.'"
 
 ===Chinese===
-"'真实可信的鬼故事。——喷泉巷（Fountain Lane）——船街（Ship Street）岔出来的一条小巷——的居民，近日被巷中突然冒出的鬼魂搅得大为不安。上周二夜里，十点到十一点之间，一个名叫玛莎·沃茨（Martha Watts）的小女孩，穿着睡衣惊恐万状地冲到街上，说是有一个鬼来到她床前。这孩子家住五号，在那巷里一个鞋匠夫妇家帮佣。她不肯回那屋子睡觉，便被几位邻居收留了。那鞋匠夫妇姓弗里尔（Freer），邻居们就此事盘问他们时，他们极不情愿地承认，自己也见了那鬼魂，并形容那是个军士模样的人，额头宽阔而白净，双臂交叠抱在胸前。这一描述与那孩子玛莎·沃茨所说的完全吻合——她一口咬定，她见的那个鬼，叫她想起见过的拿破仑画像。弗里尔夫妇说，那鬼最先是在头天晚上他们家举行的祷告会上现身的，弗里尔先生看得清清楚楚。后来，弗里尔太太半夜里猛然惊醒，看见那鬼魂站在床脚。他们对此完全无法解释。这事在那一带引起了轰动，至本报付印时，巷子里已被一心想看鬼的人挤得水泄不通，住户们进出自家门户都大费周章。'"
+“‘真实可信的鬼故事。——喷泉巷（Fountain Lane）——船街（Ship Street）岔出来的一条小巷——的居民，近日被巷中突然冒出的鬼魂搅得大为不安。上周二夜里，十点到十一点之间，一个名叫玛莎·沃茨（Martha Watts）的小女孩，穿着睡衣惊恐万状地冲到街上，说是有一个鬼来到她床前。这孩子家住五号，在那巷里一个鞋匠夫妇家帮佣。她不肯回那屋子睡觉，便被几位邻居收留了。那鞋匠夫妇姓弗里尔（Freer），邻居们就此事盘问他们时，他们极不情愿地承认，自己也见了那鬼魂，并形容那是个军士模样的人，额头宽阔而白净，双臂交叠抱在胸前。这一描述与那孩子玛莎·沃茨所说的完全吻合——她一口咬定，她见的那个鬼，叫她想起见过的拿破仑画像。弗里尔夫妇说，那鬼最先是在头天晚上他们家举行的祷告会上现身的，弗里尔先生看得清清楚楚。后来，弗里尔太太半夜里猛然惊醒，看见那鬼魂站在床脚。他们对此完全无法解释。这事在那一带引起了轰动，至本报付印时，巷子里已被一心想看鬼的人挤得水泄不通，住户们进出自家门户都大费周章。’”
 
 ===Original===
 "A scare—a vulgar scare, nothing more," said the inspector as Loveday laid aside the paper. "Now, Miss Brooke, I ask you seriously, supposing you get to the bottom of such a stupid, commonplace fraud as that, will you in any way add to your reputation?"
@@ -3956,13 +3978,13 @@ Loveday's answer was to take up a newspaper that lay beside her on the table. "S
 "Think of the misery of the landlord of the Fountain Lane houses if all his tenants decamp in a body, as they no doubt will, unless the ghost mystery is solved."
 
 ===Chinese===
-"虚惊一场——不过是俗不可耐的虚惊一场罢了，"洛芙迪放下报纸，巡官说道。"那么，布鲁克小姐，我正正经经地问您：就算您揭穿了那样一桩愚蠢庸俗的骗局，这对您的名声可有任何增添？"
+“虚惊一场——不过是俗不可耐的虚惊一场罢了，”洛芙迪放下报纸，巡官说道。“那么，布鲁克小姐，我正正经经地问您：就算您揭穿了那样一桩愚蠢庸俗的骗局，这对您的名声可有任何增添？”
 
-"那我要请问，就算我揭穿了偷支票这样一桩愚蠢庸俗的骗局，对我的名声又能增添多少呢？"
+“那我要请问，就算我揭穿了偷支票这样一桩愚蠢庸俗的骗局，对我的名声又能增添多少呢？”
 
-"好吧，换个由头来说，容许基督教的仁爱之心也有些分量吧。您想想那位先生家里的苦处，除非能把嫌疑从那位年轻的太太身上移开，引到该去的那一头。"
+“好吧，换个由头来说，容许基督教的仁爱之心也有些分量吧。您想想那位先生家里的苦处，除非能把嫌疑从那位年轻的太太身上移开，引到该去的那一头。”
 
-"那您也想想喷泉巷那些房子的房东的苦处吧——要是不把这桩鬼魂之谜解开，他所有的房客准会一齐跑光，他们八成会这么干的。"
+“那您也想想喷泉巷那些房子的房东的苦处吧——要是不把这桩鬼魂之谜解开，他所有的房客准会一齐跑光，他们八成会这么干的。”
 
 ===Original===
 The inspector sighed. "Well, I suppose I must take it for granted that you will have nothing to do with the case," he said. "I brought the cheque with me, thinking you might like to see it."
@@ -3978,13 +4000,13 @@ Her whole manner had suddenly changed from apathy to that of keenest interest.
 Mr. Clampe, delighted, rose and spread the cheque before her on the table.
 
 ===Chinese===
-巡官叹了口气。"好吧，我想我只好认定，您是不打算管这桩案子了，"他说。"我把那张支票也带来了，想着您也许愿意瞧一瞧。"
+巡官叹了口气。“好吧，我想我只好认定，您是不打算管这桩案子了，”他说。“我把那张支票也带来了，想着您也许愿意瞧一瞧。”
 
-"我想它跟别的支票也差不多吧？"洛芙迪漫不经心地说，一边翻着她的备忘录，像是又要回到她的鬼故事上去了。
+“我想它跟别的支票也差不多吧？”洛芙迪漫不经心地说，一边翻着她的备忘录，像是又要回到她的鬼故事上去了。
 
-"是——啊，"克兰普先生说着，从皮夹里掏出支票，低头扫了一眼。"我想这支票跟别的支票也差不多。背面用铅笔潦草涂了一串数字——144,000——这也算不得什么特别的记号。"
+“是——啊，”克兰普先生说着，从皮夹里掏出支票，低头扫了一眼。“我想这支票跟别的支票也差不多。背面用铅笔潦草涂了一串数字——144,000——这也算不得什么特别的记号。”
 
-"您说什么，克兰普先生？"洛芙迪问，把备忘录推到一边。"您说 144,000？"
+“您说什么，克兰普先生？”洛芙迪问，把备忘录推到一边。“您说 144,000？”
 
 她整个人的神气，一下子从懒洋洋的冷淡，变成了最殷切的关注。
 
@@ -3998,11 +4020,11 @@ Loveday made no reply. She had turned the cheque, and was now closely scrutinizi
 "Of course," continued the inspector, "those figures were not written by the person who wrote the figures on the face of the cheque. That, however, matters but little. I really do not think they are of the slightest importance in the case. They might have been scribbled by someone making a calculation as to the number of pennies in six hundred pounds—there are, as no doubt you know, exactly 144,000."
 
 ===Chinese===
-"'六百英镑'这几个字，"他说，"写得跟特纳先生的签名像极了，这位先生亲口对我说，要不是他明知自己在那个日子没有开出过这么一笔金额的支票，他准会以为那是自己的笔迹。您瞧，那是种圆圆的、小学生式的笔迹，极好模仿，我练上半个钟头也能写得出来；没有什么花体，毫无特色可言。"
+“‘六百英镑’这几个字，”他说，“写得跟特纳先生的签名像极了，这位先生亲口对我说，要不是他明知自己在那个日子没有开出过这么一笔金额的支票，他准会以为那是自己的笔迹。您瞧，那是种圆圆的、小学生式的笔迹，极好模仿，我练上半个钟头也能写得出来；没有什么花体，毫无特色可言。”
 
 洛芙迪没有答话。她把支票翻了过来，正凑近细看背面的铅笔数字。
 
-"当然，"巡官接着说，"那几个数字不是在支票正面填金额的人写的。不过，这关系不大。我真觉得它们在这案子里毫无要紧。没准是哪个人算六百英镑里有多少个便士时随手涂的——六百英镑里，正如您想必知道的，不多不少正好是 144,000 个便士。"
+“当然，”巡官接着说，“那几个数字不是在支票正面填金额的人写的。不过，这关系不大。我真觉得它们在这案子里毫无要紧。没准是哪个人算六百英镑里有多少个便士时随手涂的——六百英镑里，正如您想必知道的，不多不少正好是 144,000 个便士。”
 
 ===Original===
 "Who has engaged your services in this case, the Bank or Mr. Turner?"
@@ -4010,9 +4032,10 @@ Loveday made no reply. She had turned the cheque, and was now closely scrutinizi
 "Mr. Turner. When the loss of the cheque was first discovered, he was very excited and irate, and when he came to me the day before yesterday, I had much difficulty in persuading him that there was no need to telegraph to London for half-a-dozen detectives, as we could do the work quite as well as the London men. When, however, I went over to East Downes yesterday to look round and ask a few questions; I found things had altogether changed. He was exceedingly reluctant to answer any questions, lost his temper when I pressed them, and as good as told me that he wished he had not moved in the matter at all. It was this sudden change of demeanour that turned my thoughts in the direction of Mrs. Turner. A man must have a very strong reason for wishing to sit idle under a loss of six hundred pounds, for, of course, under the circumstances, the Bank will not bear the brunt of it."
 
 ===Chinese===
-"这案子是谁请您来查的，银行还是特纳先生？"
 
-"特纳先生。支票遗失刚被发现那阵子，他又激动又恼怒，前天来找我时，我好费了一番口舌才劝住他——用不着打电报到伦敦去请半打侦探，我们这边的人干的活儿，一点也不比伦敦的人差。可是，等我昨天过海到东唐斯去四处瞧瞧、问几个问题时，却发现情形全变了。他极不情愿回答任何问题，我一追问便发脾气，几乎等于明白告诉我：他巴不得自己压根儿没插手过这件事。正是他这态度上突如其来的一百八十度大转变，把我的思路引到了特纳太太身上。一个人白白损失六百英镑却甘愿袖手不管，必定有极充分的理由——因为，在这种情形下，银行是不会替他承担这笔损失的。"
+“这案子是谁请您来查的，银行还是特纳先生？”
+
+“特纳先生。支票遗失刚被发现那阵子，他又激动又恼怒，前天来找我时，我好费了一番口舌才劝住他——用不着打电报到伦敦去请半打侦探，我们这边的人干的活儿，一点也不比伦敦的人差。可是，等我昨天到东唐斯去四处瞧瞧、问几个问题时，却发现情形全变了。他极不情愿回答任何问题，我一追问便发脾气，几乎等于明白告诉我：他巴不得自己压根儿没插手过这件事。正是他这态度上突如其来的一百八十度大转变，把我的思路引到了特纳太太身上。一个人白白损失六百英镑却甘愿袖手不管，必定有极充分的理由——因为，在这种情形下，银行是不会替他承担这笔损失的。”
 
 ===Original===
 "Some other motives may be at work in his mind, consideration for old servants, the wish to avoid a scandal in the house."
@@ -4024,13 +4047,13 @@ Loveday made no reply. She had turned the cheque, and was now closely scrutinizi
 "Quite so. Three parts cunning to one of simplicity is precisely what lady criminals are composed of. And it is, as a rule, that one part of simplicity that betrays them and leads to their detection."
 
 ===Chinese===
-"也许他心里另有别的心思在起作用——比方顾念旧仆，又比方不愿意家里闹出丑闻来。"
+“也许他心里另有别的心思在起作用——比方顾念旧仆，又比方不愿意家里闹出丑闻来。”
 
-"一点不错。单看这一桩，固然构不成什么嫌疑，可要是跟另一桩我后来查明的情形搁在一起看，可就不大好看了：丈夫离家期间，特纳太太偿还了她婚前在布赖顿欠下的若干债务，金额将近 500 英镑。而且，还的都是金币。我想我跟您提过，拿那失窃支票去银行兑现的那位先生，也是要的金币。"
+“一点不错。单看这一桩，固然构不成什么嫌疑，可要是跟另一桩我后来查明的情形搁在一起看，可就不大好看了：丈夫离家期间，特纳太太偿还了她婚前在布赖顿欠下的若干债务，金额将近 500 英镑。而且，还的都是金币。我想我跟您提过，拿那失窃支票去银行兑现的那位先生，也是要的金币。”
 
-"您这不仅是在假设那位太太有个同谋，还在假设她既有极深的心计，又有极大的轻率。"
+“您这不仅是在假设那位太太有个同谋，还在假设她既有极深的心计，又有极大的轻率。”
 
-"一点不错。三份心计配一份轻率，正是女罪犯的成分构成。而通常，恰恰是那一份轻率，出卖了她们，让她们露了马脚。"
+“一点不错。三份心计配一份轻率，正是女罪犯的成分构成。而通常，恰恰是那一份轻率，出卖了她们，让她们露了马脚。”
 
 ===Original===
 "What sort of woman is Mrs. Turner in other respects?"
@@ -4042,13 +4065,13 @@ Loveday made no reply. She had turned the cheque, and was now closely scrutinizi
 "There was nothing on the surface to excite suspicion against any one of them. But it is precisely in that quarter than your services would be invaluable. It will, however, be impossible to get you inside the vicarage walls. Mr. Turner, I am confident, would never open his doors to you."
 
 ===Chinese===
-"特纳太太在其他方面是怎样一个人？"
+“特纳太太在其他方面是怎样一个人？”
 
-"她年轻、漂亮、出身好，可要说在乡间教区做个牧师太太，实在不大相宜。她在社交场上混得多了，又爱热闹，何况她还是个天主教徒——据说她完全不把丈夫的教堂放在眼里，每个礼拜天都驱车去布赖顿望弥撒。"
+“她年轻、漂亮、出身好，可要说在乡间教区做个牧师太太，实在不大相宜。她在社交场上混得多了，又爱热闹，何况她还是个天主教徒——据说她完全不把丈夫的教堂放在眼里，每个礼拜天都驱车去布赖顿望弥撒。”
 
-"宅子里的仆人呢？看上去是不是踏实本分、规规矩矩的？"
+“宅子里的仆人呢？看上去是不是踏实本分、规规矩矩的？”
 
-"表面上瞧不出什么，对哪个也起不了疑心。可恰恰正是在这一头，您的本事才派得上大用场。不过，要把您弄进牧师宅的院墙里头去，怕是办不到。特纳先生，我有把握，决不会给您开门。"
+“表面上瞧不出什么，对哪个也起不了疑心。可恰恰正是在这一头，您的本事才派得上大用场。不过，要把您弄进牧师宅的院墙里头去，怕是办不到。特纳先生，我有把握，决不会给您开门。”
 
 ===Original===
 "What do you suggest?"
@@ -4058,11 +4081,11 @@ Loveday made no reply. She had turned the cheque, and was now closely scrutinizi
 "I should have preferred being at the vicarage, but if it cannot be, I must make the most of my stay at Mrs. Brown's. How do we get there?"
 
 ===Chinese===
-"您有什么主意？"
+“您有什么主意？”
 
-"我想到的最好的法子，是住到村里那位女教师家去——更确切地说，是住到她母亲布朗太太（Mrs. Brown）家去。那儿离牧师宅不过一箭之遥；事实上，那屋子的窗户正俯瞰着牧师宅的园子。那是幢四间的村舍，布朗太太是个极正派的人，夏天靠接待几位想呼吸乡间空气的女房客，也挣几个小钱。把您安顿进去一点也不难；她那间备用的卧室这会儿正空着。"
+“我想到的最好的法子，是住到村里那位女教师家去——更确切地说，是住到她母亲布朗太太（Mrs. Brown）家去。那儿离牧师宅不过一箭之遥；事实上，那屋子的窗户正俯瞰着牧师宅的园子。那是幢四间的村舍，布朗太太是个极正派的人，夏天靠接待几位想呼吸乡间空气的女房客，也挣几个小钱。把您安顿进去一点也不难；她那间备用的卧室这会儿正空着。”
 
-"我本想住进牧师宅里去，可要是办不到，那也只好在布朗太太家尽量将就着住。我们怎么过去？"
+“我本想住进牧师宅里去，可要是办不到，那也只好在布朗太太家尽量将就着住。我们怎么过去？”
 
 ===Original===
 "I drove from East Downes here in a trap I hired at the village inn where I put up last night, and where I shall stay tonight. I will drive you, if you will allow me; it is only seven miles off. It's a lovely day for a drive; breezy and not too much dust. Could you be ready in about half an hour's time, say?"
@@ -4072,7 +4095,7 @@ But this, Loveday said, would be an impossibility. She had a special engagement 
 Although Mr. Clampe looked unutterable astonishment at the claims of a religious service being set before those of professional duty, he made no demur to the arrangement, and accordingly half-past three saw Loveday and the inspector in a high-wheeled dogcart rattling along the Marina in the direction of East Downes.
 
 ===Chinese===
-"我是昨天从东唐斯驾一辆马车过来的，车是在我投宿的那家村里客栈雇的，今夜我还住那儿。您要是允许，我就驾车送您过去；不过七英里的路。今儿正是个赶车的好天；有风，灰也不大。您看，半个钟头后能动身吗？"
+“我是昨天从东唐斯驾一辆马车过来的，车是在我投宿的那家村里客栈雇的，今夜我还住那儿。您要是允许，我就驾车送您过去；不过七英里的路。今儿正是个赶车的好天；有风，灰也不大。您看，半个钟头后能动身吗？”
 
 可洛芙迪说，这断断不行。她那天下午有一桩特别的约会；镇上有场宗教礼拜，她特别想去参加。那得三点钟才散，所以，最快也要到三点半，她才能动身驱车去东唐斯。
 
@@ -4088,9 +4111,9 @@ Loveday made no further allusion to her ghost story, so Mr. Clampe, out of polit
 ===Chinese===
 洛芙迪没有再提她的鬼故事，于是克兰普先生出于礼貌，觉得自己不能不提一提。
 
-"我昨天动身来东唐斯之前，就已把喷泉巷那鬼的事打听清楚了，"他说，"恕我冒犯，布鲁克小姐，依我看，那不过是桩稀松平常的事，一顿丰盛的晚餐，或者多喝了一杯啤酒，就能解释过去了。"
+“我昨天动身来东唐斯之前，就已把喷泉巷那鬼的事打听清楚了，”他说，“恕我冒犯，布鲁克小姐，依我看，那不过是桩稀松平常的事，一顿丰盛的晚餐，或者多喝了一杯啤酒，就能解释过去了。”
 
-"这桩鬼故事里，有几处细节，把它跟寻常的鬼故事区别了开来，"洛芙迪答道。"比方说，像弗里尔夫妇这样——我后来才知道他们正是这样——感情充沛的虔诚信徒，您本会以为他们见到的该是天使显灵，至少也该是一位孤零零的圣徒。可他们见到的，却是个军人！而且，还是以一个为一切虔信之心所切齿诅咒的人——伟大的拿破仑——的形象出现的。"
+“这桩鬼故事里，有几处细节，把它跟寻常的鬼故事区别了开来，”洛芙迪答道。“比方说，像弗里尔夫妇这样——我后来才知道他们正是这样——感情充沛的虔诚信徒，您本会以为他们见到的该是天使显灵，至少也该是一位孤零零的圣徒。可他们见到的，却是个军人！而且，还是以一个为一切虔信之心所切齿诅咒的人——伟大的拿破仑——的形象出现的。”
 
 ===Original===
 "To what denomination do the Freers belong?"
@@ -4100,11 +4123,11 @@ Loveday made no further allusion to her ghost story, so Mr. Clampe, out of polit
 "Ha, ha! Capital," laughed Mr. Clampe; "tell that to the Church Defence Society in Wales. Isn't this a first-rate little horse? In another ten minutes we shall be in sight of East Downes."
 
 ===Chinese===
-"弗里尔夫妇信的是哪一教派？"
+“弗里尔夫妇信的是哪一教派？”
 
-"卫斯理宗（Wesleyan）。他们父母辈便信卫斯理宗；他们的亲戚朋友，据他们说，也无一不是卫斯理宗信徒；更要紧的一条是，那男人的主顾，全都是卫斯理宗的牧师。他告诉我，这对一个小鞋匠来说，是最赚钱的主顾了。六位卫斯理宗牧师，比三倍数目的国教牧师还来得划算，因为卫斯理宗的牧师总是在教民中间四处奔波，而国教的牧师在乡间一般总想办法养一匹马，要么就做学问，把自己关在书房里。"
+“卫斯理宗（Wesleyan）。他们父母辈便信卫斯理宗；他们的亲戚朋友，据他们说，也无一不是卫斯理宗信徒；更要紧的一条是，那男人的主顾，全都是卫斯理宗的牧师。他告诉我，这对一个小鞋匠来说，是最赚钱的主顾了。六位卫斯理宗牧师，比三倍数目的国教牧师还来得划算，因为卫斯理宗的牧师总是在教民中间四处奔波，而国教的牧师在乡间一般总想办法养一匹马，要么就做学问，把自己关在书房里。”
 
-"哈哈！妙极了！"克兰普先生笑道，"把这话说给威尔士的国教保卫会听听吧。这匹小马不是顶呱呱的吗？再过十分钟，咱们就能瞧见东唐斯了。"
+“哈哈！妙极了！”克兰普先生笑道，“把这话说给威尔士的国教保卫会听听吧。这匹小马不是顶呱呱的吗？再过十分钟，咱们就能瞧见东唐斯了。”
 
 ===Original===
 The long, dusty road down which they had driven, was ending now in a narrow, sloping lane, hedged in on either side with hawthorns and wild plum trees. Through these, the August sunshine was beginning to slant now, and from a distant wood there came a faint sound of fluting and piping, as if the blackbirds were thinking of tuning up for their evening carols.
@@ -4126,7 +4149,7 @@ Outside this cottage Mr. Clampe drew rein.
 While Loveday waited outside in the cart, an open carriage drove past and then in through the vicarage gates. In the carriage were seated a gentleman and lady whom, from the respectful greetings they received from the village children, she conjectured to be the Rev. Charles and Mrs. Turner. Mr. Turner was sanguine-complexioned, red-haired, and wore a distinctly troubled expression of countenance. With Mrs. Turner's appearance Loveday was not favourably impressed. Although a decidedly handsome woman, she was hard-featured and had a scornful curl to her upper lip. She was dressed in the extreme of London fashion.
 
 ===Chinese===
-"您容我五分钟，"他说，"我进去跟那位好主妇说一声，我给她带来了一位房客——我的一位朋友，急着躲开布赖顿的喧嚣和光鲜，出来清静一阵。当然啦，失窃支票的事这会儿已经传遍了，不过我想，眼下还没人把我跟这桩事联系起来。在外人看来，我是布赖顿来的一位先生，一心想买牧师先生要卖的一匹马，只是价钱还谈不拢。"
+“您容我五分钟，”他说，“我进去跟那位好主妇说一声，我给她带来了一位房客——我的一位朋友，急着躲开布赖顿的喧嚣和光鲜，出来清静一阵。当然啦，失窃支票的事这会儿已经传遍了，不过我想，眼下还没人把我跟这桩事联系起来。在外人看来，我是布赖顿来的一位先生，一心想买牧师先生要卖的一匹马，只是价钱还谈不拢。”
 
 洛芙迪在外面车里等着时，一辆敞篷马车驶了过去，随即拐进了牧师宅的大门。车里坐着一男一女，从村里孩子们向他们恭敬行礼的样子，她揣测那便是查尔斯·特纳牧师夫妇。特纳先生面色红润、头发发红，脸上带着一种显而易见的忧烦之色。至于特纳太太的相貌，洛芙迪对之并无好感。她虽确实是个标致女人，五官却嫌生硬，上唇还带着一丝轻蔑的卷曲。她的衣着是伦敦最时髦的式样。
 
@@ -4146,7 +4169,7 @@ It was:
 
 他说的是：
 
-"别问她任何问题，一问她就会像一根通条似的挺得笔直，说她从不听任何闲话。可只要由着她去，她就会像一条磨坊的水渠似的滔滔不绝，您想知道的每个人的每件事，她都会告诉您。她跟村里的女邮政所长是好朋友，她两个合力，差不多能把村里每户人家家里发生的事摸个一清二楚。"
+“别问她任何问题，一问她就会像一根通条似的挺得笔直，说她从不听任何闲话。可只要由着她去，她就会像一条磨坊的水渠似的滔滔不绝，您想知道的每个人的每件事，她都会告诉您。她跟村里的女邮政所长是好朋友，她两个合力，差不多能把村里每户人家家里发生的事摸个一清二楚。”
 
 ===Original===
 Mrs. Brown was a stout, rosy-cheeked woman of about fifty, neatly dressed in a dark stuff gown with a big white cap and apron. She welcomed Loveday respectfully, and introduced, evidently with a little pride, her daughter, the village schoolmistress, a well-spoken young woman of about eight-and-twenty.
@@ -4186,13 +4209,14 @@ Loveday opened the ball by remarking on the fact that no Dissenting chapel was t
 "Do you belong to chapel, ma'am?" was Mrs. Brown's reply. "Old Mrs. Turner, the Vicar's mother, who died over a year ago, was so 'low' she was almost chapel, and used often to drive over to Brighton to attend the Countess of Huntingdon's church. People used to say that was bad enough in the Vicar's mother; but what was it compared with what goes on now—the Vicar's wife driving regularly every Sunday into Brighton to a Catholic Church to say her prayers to candles and images? I'm glad you like the room, ma'am. Feather bolster, feather pillows, do you see, ma'am? I've nothing in the way of flock or wool on either of my beds to make people's head ache." Here Mrs. Brown, by way of emphasis, patted and pinched the fat pillows and bolster showing above the spotless white counterpane.
 
 ===Chinese===
+
 喝茶的时候，话头多少有些低落；布朗小姐在场，显然对她母亲起了抑制作用，直到茶喝完了，布朗太太领洛芙迪去看她的房间，才找到了接着聊的机会。
 
 洛芙迪先开了口，说起这村里竟找不到一座非国教的礼拜堂。
 
-"一般来说，凡是有一小片农舍的地方，总是一头有座教堂，另一头有座礼拜堂，"她说，"可在这儿，不管愿不愿意，都只能上教堂。"
+“一般来说，凡是有一小片农舍的地方，总是一头有座教堂，另一头有座礼拜堂，”她说，“可在这儿，不管愿不愿意，都只能上教堂。”
 
-"太太，您是信礼拜堂的吗？"布朗太太这样回道。"老特纳太太，就是牧师先生的母亲，一年多前去世的那位，她'低派'得几乎就跟信礼拜堂的一样了，从前还常常驾车去布赖顿，参加亨廷登伯爵夫人（Countess of Huntingdon）的教会呢。人们从前就说，这放在牧师先生的母亲身上已经够糟的了；可那跟眼下的事比起来又算什么——牧师太太每个礼拜天都雷打不动地驾车去布赖顿，进天主教堂，对着蜡烛和神像做祷告？太太，我很高兴您喜欢这间屋子。羽绒褥子、羽绒枕头，您瞧，太太？我那两张床上，一点碎绒毛也没有、一点羊毛也没有，不会叫人头疼的。"说到这里，布朗太太为了加重语气，又是拍又是捏那鼓鼓囊囊的、露在洁白无瑕的床单外面的枕头和褥子。
+“太太，您是信礼拜堂的吗？”布朗太太这样回道。“老特纳太太，就是牧师先生的母亲，一年多前去世的那位，她‘低派’得几乎就跟信礼拜堂的一样了，从前还常常驾车去布赖顿，参加亨廷登伯爵夫人（Countess of Huntingdon）的教会呢。人们从前就说，这放在牧师先生的母亲身上已经够糟的了；可那跟眼下的事比起来又算什么——牧师太太每个礼拜天都雷打不动地驾车去布赖顿，进天主教堂，对着蜡烛和神像做祷告？太太，我很高兴您喜欢这间屋子。羽绒长枕、羽绒枕头，您瞧，太太？我那两张床上，一点碎绒毛也没有、一点羊毛也没有，不会叫人头疼的。”说到这里，布朗太太为了加重语气，又是拍又是捏那鼓鼓囊囊的、露在洁白无瑕的床单外面的枕头和长枕。
 
 ===Original===
 Loveday stood at the cottage window drinking in the sweetness of the country air, laden now with the heavy evening scents of carnation and essamine. Across the road, from the vicarage, came the loud clanging of a dinner-gong, and almost simultaneously the church clock chimed the hour—seven o'clock.
@@ -4204,9 +4228,9 @@ Loveday stood at the cottage window drinking in the sweetness of the country air
 ===Chinese===
 洛芙迪站在村舍窗前，饱吸着乡间空气的甜美——此刻空气里满是康乃馨与茉莉傍晚浓重的芬芳。马路对面，从牧师宅那边传来开饭铜锣响亮的当当声，几乎与此同时，教堂的钟敲响了时辰——七点钟。
 
-"巷子里上来的那个人是谁？"洛芙迪问，她的注意力忽然被一个高瘦的身影吸引了——那人一身寒酸的黑衣，戴着一顶又大又土气的软帽，手里提着个篮子，像是办完什么事正往回走。布朗太太从洛芙迪肩后探出头来瞧。
+“巷子里上来的那个人是谁？”洛芙迪问，她的注意力忽然被一个高瘦的身影吸引了——那人一身寒酸的黑衣，戴着一顶又大又土气的软帽，手里提着个篮子，像是办完什么事正往回走。布朗太太从洛芙迪肩后探出头来瞧。
 
-"啊，这位就是我方才跟您提起的那个古怪的年轻女人，太太——玛丽亚·莱斯尔（Maria Lisle），从前是老特纳太太的贴身女仆。其实她如今也说不上年轻了；她要是有三十五岁，就一天也不少。老太太去世后，牧师先生把她留下来给太太做贴身女仆，可年轻的特纳太太不肯要她，嫌她不够体面；于是特纳先生就白养着她，一年给她 30 英镑，什么活儿也不用干。玛丽亚拿了这么多钱都怎么花了，可真叫人说不上来。她肯定没花在穿戴上，这倒是真的；她又没有亲戚朋友，连一个可以给一个便士的亲人都没有。"
+“啊，这位就是我方才跟您提起的那个古怪的年轻女人，太太——玛丽亚·莱斯尔（Maria Lisle），从前是老特纳太太的贴身女仆。其实她如今也说不上年轻了；她要是有三十五岁，就一天也不少。老太太去世后，牧师先生把她留下来给太太做贴身女仆，可年轻的特纳太太不肯要她，嫌她不够体面；于是特纳先生就白养着她，一年给她 30 英镑，什么活儿也不用干。玛丽亚拿了这么多钱都怎么花了，可真叫人说不上来。她肯定没花在穿戴上，这倒是真的；她又没有亲戚朋友，连一个可以给一个便士的亲人都没有。”
 
 ===Original===
 "Perhaps she gives it to charities in Brighton. There are plenty of outlets for money there."
@@ -4216,9 +4240,9 @@ Loveday stood at the cottage window drinking in the sweetness of the country air
 Maria passed in through the lodge gates of the vicarage. She walked with her head bent, her eyes cast down to the ground.
 
 ===Chinese===
-"说不定她把钱捐给布赖顿的慈善事业了。那儿的钱有的是去处。"
+“说不定她把钱捐给布赖顿的慈善事业了。那儿的钱有的是去处。”
 
-"也许吧，"布朗太太半信半疑地说，"她只要一有机会就往布赖顿跑。老特纳太太在世的时候，她信的是卫斯理宗，方圆几里内的奋兴会，她一场不落地去参加；她现在信的是什么，可就难说了。她在布赖顿上哪个教堂做礼拜，谁也不知道。她每个礼拜天都跟着特纳太太一块儿去，可谁都知道，说什么她也不肯靠近那些蜡烛和神像。托马斯——就是那个车夫——说他把她放在布赖顿当中一条又脏又小的街的街角上，等他去教堂接了特纳太太出来，再到那儿把她接上车。唉，她行事里头透着古怪。"
+“也许吧，”布朗太太半信半疑地说，“她只要一有机会就往布赖顿跑。老特纳太太在世的时候，她信的是卫斯理宗，方圆几里内的奋兴会，她一场不落地去参加；她现在信的是什么，可就难说了。她在布赖顿上哪个教堂做礼拜，谁也不知道。她每个礼拜天都跟着特纳太太一块儿去，可谁都知道，说什么她也不肯靠近那些蜡烛和神像。托马斯——就是那个车夫——说他把她放在布赖顿当中一条又脏又小的街的街角上，等他去教堂接了特纳太太出来，再到那儿把她接上车。唉，她行事里头透着古怪。”
 
 玛丽亚从牧师宅的门房大门走了进去。她低着头走路，眼睛望着地上。
 
@@ -4230,11 +4254,11 @@ Maria passed in through the lodge gates of the vicarage. She walked with her hea
 "Studies! My daughter showed her some new books that had come down for the fifth standard the other day, and Maria turned upon her and said quite sharply that there was only one book in the whole world that people ought to study, and that book was the Bible."
 
 ===Chinese===
-"行事里头透着古怪，"布朗太太重复道，"她从不主动跟任何人说话，除非人家先开口；而且一有机会就躲到一边去。您瞧见牧师宅园子里那座旧凉亭了吗——就立在果园和菜园之间——嗯，每天傍晚太阳落山的时候，玛丽亚就出来了，一头钻进那凉亭里，一待就是一个多钟头。她在里头干什么，只有老天爷知道！"
+“行事里头透着古怪，”布朗太太重复道，“她从不主动跟任何人说话，除非人家先开口；而且一有机会就躲到一边去。您瞧见牧师宅园子里那座旧凉亭了吗——就立在果园和菜园之间——嗯，每天傍晚太阳落山的时候，玛丽亚就出来了，一头钻进那凉亭里，一待就是一个多钟头。她在里头干什么，只有老天爷知道！”
 
-"说不定她在里头放了书，读书呢。"
+“说不定她在里头放了书，读书呢。”
 
-"读书！我女儿前两天拿了几本刚给五年级送来的新书给她看，玛丽亚竟冲着她发起火来，话说得还挺冲，说什么全世界只有一本书是人应当读的，那就是《圣经》。"
+“读书！我女儿前两天拿了几本刚给五年级送来的新书给她看，玛丽亚竟冲着她发起火来，话说得还挺冲，说什么全世界只有一本书是人应当读的，那就是《圣经》。”
 
 ===Original===
 "How pretty those vicarage gardens are," said Loveday, a little abruptly. "Does the Vicar ever allow people to see them?"
@@ -4246,13 +4270,13 @@ Maria passed in through the lodge gates of the vicarage. She walked with her hea
 "We shall frighten Maria to death if she sees us so near her haunt," said Mrs. Brown as she led the way downstairs. "This way, if you please, ma'am, the kitchen-garden leads straight into the orchard."
 
 ===Chinese===
-"牧师宅那些园子可真漂亮，"洛芙迪有些突兀地说。"牧师先生可曾允许人进去看看吗？"
+“牧师宅那些园子可真漂亮，”洛芙迪有些突兀地说。“牧师先生可曾允许人进去看看吗？”
 
-"哦，有的，小姐；他一点也不介意人家进去散散步。就在昨天他还跟我说：'布朗太太，你要是觉得自己受了局限'——对，'受了局限'就是他用的词——'只管出了你家的园门，进我家的门，在我那些果树底下随便逛逛。'我倒不是想占他的好意、太放肆了；可太太，您要是乐意去园子里走走，我很乐意陪您去。池塘边上有一棵了不起的老雪松，老远的人都赶来看呢。"
+“哦，有的，小姐；他一点也不介意人家进去散散步。就在昨天他还跟我说：‘布朗太太，你要是觉得自己受了局限’——对，‘受了局限’就是他用的词——‘只管出了你家的园门，进我家的门，在我那些果树底下随便逛逛。’我倒不是想占他的好意、太放肆了；可太太，您要是乐意去园子里走走，我很乐意陪您去。池塘边上有一棵了不起的老雪松，老远的人都赶来看呢。”
 
-"倒是我，被那座旧凉亭和那一小片果园迷住了，"洛芙迪说着，戴上了帽子。
+“倒是我，被那座旧凉亭和那一小片果园迷住了，”洛芙迪说着，戴上了帽子。
 
-"要是玛丽亚瞧见我们离她待的地方这么近，非吓坏不可，"布朗太太一边领路下楼一边说，"这边请，太太，菜园子直通果园。"
+“要是玛丽亚瞧见我们离她待的地方这么近，非吓坏不可，”布朗太太一边领路下楼一边说，“这边请，太太，菜园子直通果园。”
 
 ===Original===
 Twilight was deepening rapidly into night now. Bird notes had ceased, the whirr of insects, the croaking of a distant frog were the only sounds that broke the evening stillness.
@@ -4266,7 +4290,7 @@ As Mrs. Brown swung back the gate that divided the kitchen-garden from the orcha
 
 布朗太太推开菜园和果园之间那道门时，只见玛丽亚·莱斯尔那瘦长的、黑魆魆的身影正从相反的方向走来。
 
-"哎，真是的，我看不出她凭什么指望每天傍晚独占这果园，"布朗太太说着，把头微微一甩。"太太，当心那些醋栗树丛，它们可真会钩衣服。哎呀！牧师先生今年的果子可结得真好！我还没见过梨树结得这么满的呢！"
+“哎，真是的，我看不出她凭什么指望每天傍晚独占这果园，”布朗太太说着，把头微微一甩。“太太，当心那些醋栗树丛，它们可真会钩衣服。哎呀！牧师先生今年的果子可结得真好！我还没见过梨树结得这么满的呢！”
 
 ===Original===
 They were now in the "bit of orchard" to be seen from the cottage windows. As they rounded the corner of the path in which the old summerhouse stood, Maria Lisle turned its corner at the farther end, and suddenly found herself almost face to face with them. If her eyes had not been so persistently fastened on the ground, she would have noted the approach of the intruders as quickly as they had noted hers. Now, as she saw them for the first time, she gave a sudden start, paused for a moment irresolutely, and then turned sharply and walked rapidly away in an opposite direction.
@@ -4280,9 +4304,9 @@ Loveday stood at the entrance of the old summerhouse. It was considerably out of
 Loveday braved them all and took her seat on the bench that ran round the little place in a semicircle.
 
 ===Chinese===
-他们这时已走进了从村舍窗口望得见的那"一小片果园"里了。正当他们绕过那条立着旧凉亭的小径的拐角时，玛丽亚·莱斯尔也从另一头绕过拐角，突然发现自己几乎和她们打了个照面。要不是她的眼睛一直那么执拗地钉在地上，她本该像她们注意到她那样，同样迅速地注意到这几个不速之客的到来。此刻，她头一回瞧见她们，猛地一惊，犹疑地顿了片刻，随即猛一转身，飞快地朝相反方向走开了。
+他们这时已走进了从村舍窗口望得见的那“一小片果园”里了。正当他们绕过那条立着旧凉亭的小径的拐角时，玛丽亚·莱斯尔也从另一头绕过拐角，突然发现自己几乎和她们打了个照面。要不是她的眼睛一直那么执拗地钉在地上，她本该像她们注意到她那样，同样迅速地注意到这几个不速之客的到来。此刻，她头一回瞧见她们，猛地一惊，犹疑地顿了片刻，随即猛一转身，飞快地朝相反方向走开了。
 
-"玛丽亚，玛丽亚！"布朗太太喊道，"别跑啊；我们不过待上一分钟就走。"
+“玛丽亚，玛丽亚！”布朗太太喊道，“别跑啊；我们不过待上一分钟就走。”
 
 她的话没有得到任何回应。那女人连头也没回一下。
 
@@ -4302,13 +4326,13 @@ One by one she took them in her hand and closely scrutinized them. The first was
 In these books seemed to lie the explanation of Maria Lisle's love of evening solitude and the lonely old summerhouse.
 
 ===Chinese===
-"麻烦您去追上那姑娘，告诉她我们一会儿就走，"她对布朗太太说，"我就在这儿等着。把人家那样吓跑了，我真过意不去。"
+“麻烦您去追上那姑娘，告诉她我们一会儿就走，”她对布朗太太说，“我就在这儿等着。把人家那样吓跑了，我真过意不去。”
 
-布朗太太嘟嘟囔囔地不大情愿，又抱怨了几句"那些连正眼也不敢看人的人"有多可笑，便动身去追玛丽亚了。
+布朗太太嘟嘟囔囔地不大情愿，又抱怨了几句“那些连正眼也不敢看人的人”有多可笑，便动身去追玛丽亚了。
 
 这时凉亭里头渐渐暗了下来。不过光线还够，洛芙迪得以发现她坐的长凳一角，搁着一小包书。
 
-她一本一本地拿在手里细细端详。头一本是一本翻得卷了边、铅笔做了许多记号的《圣经》；其余的分别是一本"会众赞美诗集"，一本封皮上印着一幅火辣辣的画——一个红黄相间的天使，正从一个黑色的大瓶子里倒出血和火来——书名叫作《时代的终结》（*The End of the Age*）；还有一本小一些的，也是纸面封皮，上面画着一匹巨大的黑马，朝赭色的云层里喷吐着烈火与硫磺。这本书叫作《圣徒年鉴》（*The Year Book of the Saints*），其实不过是一本印了格子的日记簿，每一天都配了一句耸人听闻的格言。日记有些地方已被人用又大又潦草的字迹填满了。
+她一本一本地拿在手里细细端详。头一本是一本翻得卷了边、铅笔做了许多记号的《圣经》；其余的分别是一本“会众赞美诗集”，一本封皮上印着一幅火辣辣的画——一个红黄相间的天使，正从一个黑色的大瓶子里倒出血和火来——书名叫作《时代的终结》（*The End of the Age*）；还有一本小一些的，也是纸面封皮，上面画着一匹巨大的黑马，朝赭色的云层里喷吐着烈火与硫磺。这本书叫作《圣徒年鉴》（*The Year Book of the Saints*），其实不过是一本印了格子的日记簿，每一天都配了一句耸人听闻的格言。日记有些地方已被人用又大又潦草的字迹填满了。
 
 玛丽亚·莱斯尔之所以偏爱傍晚的独处和这座孤零零的旧凉亭，其缘由似乎就藏在这些书里。
 
@@ -4328,7 +4352,7 @@ But here Loveday, a little sharply, cut short her meanderings.
 
 可洛芙迪在这里有些生硬地打断了她那一通絮叨。
 
-"布朗太太，"她说——在布朗太太看来，她的声音和做派，与半个钟头前那位和蔼健谈的太太已判若两人——"很抱歉，我在您这舒服的家里一晚也住不成了。我刚想起一桩要紧的事，今夜必须在布赖顿办妥。我的皮箱还没打开，所以麻烦您让人把它搬到您家园门口，我们赶车经过时我来取——我现在就走，马上就去客栈，看看克兰普先生今晚能不能驾车送我回布赖顿。"
+“布朗太太，”她说——在布朗太太看来，她的声音和做派，与半个钟头前那位和蔼健谈的太太已判若两人——“很抱歉，我在您这舒服的家里一晚也住不成了。我刚想起一桩要紧的事，今夜必须在布赖顿办妥。我的皮箱还没打开，所以麻烦您让人把它搬到您家园门口，我们赶车经过时我来取——我现在就走，马上就去客栈，看看克兰普先生今晚能不能驾车送我回布赖顿。”
 
 ===Original===
 Mrs. Brown had no words ready wherewith to express her astonishment, and Loveday assuredly gave her no time to hunt for them. Ten minutes later saw her rousing Mr. Clampe from a comfortable supper, to which he had just settled himself, with the surprising announcement that she must get back to Brighton with as little delay as possible; now, would he be good enough to drive her there?
@@ -4342,7 +4366,7 @@ Maria Lisle's diary in the old summerhouse had given her the last of the links i
 ===Chinese===
 布朗太太一时找不出话来表达她的惊愕，而洛芙迪也确实没给她时间去找。十分钟后，她已把克兰普先生从一顿舒舒服服的晚餐前叫了起来——他刚刚坐定——带来了一个惊人的消息：她必须尽快赶回布赖顿去；那么，劳他驾驾车送她回去好吗？
 
-"要是雇得到，就套两匹马吧，"她又说，"路好走；再过一刻钟就月明了；我们赶回去，应当用不了来时一半的时间。"
+“要是雇得到，就套两匹马吧，”她又说，“路好走；再过一刻钟就月明了；我们赶回去，应当用不了来时一半的时间。”
 
 趁着套一辆双马轻便四轮马车的工夫，洛芙迪有时间解释几句。
 
@@ -4360,15 +4384,15 @@ And again, a little later, when a smooth bit of road admitted of low-voiced talk
 "We can't wait for the warrant for Steele; they must follow us with it to 15, Draycott Street."
 
 ===Chinese===
-"最好直接赶到警察局去，"她说，"得开三张逮捕令，一张给玛丽亚·莱斯尔，另外两张分别给理查德·斯蒂尔（Richard Steele）——布赖顿戈登街（Gordon Street）一所礼拜堂的前任卫斯理宗牧师——和约翰·罗杰斯（John Rogers），原是那所礼拜堂的长老。还有我告诉您，"她带点笑意地补了一句，"要不是喷泉巷那个荒唐的鬼，这三位大人物十之八九还会逍遥法外，继续他们那一行勾当好一阵子呢。"
+“最好直接赶到警察局去，”她说，“得开三张逮捕令，一张给玛丽亚·莱斯尔，另外两张分别给理查德·斯蒂尔（Richard Steele）——布赖顿戈登街（Gordon Street）一所礼拜堂的前任卫斯理宗牧师——和约翰·罗杰斯（John Rogers），原是那所礼拜堂的长老。还有我告诉您，”她带点笑意地补了一句，“要不是喷泉巷那个荒唐的鬼，这三位大人物十之八九还会逍遥法外，继续他们那一行勾当好一阵子呢。”
 
 再多的话也来不及说了。几分钟后，两人已辚辚地行驶在去布赖顿的路上，可他们不得不带上一个赶车的人好把马牵回东唐斯去，这人在场，使他们对这番简短的解释，再也无法添加什么，除了最零碎、最片段的几句。
 
-"我深怕约翰·罗杰斯已经跑了，"洛芙迪有一次压低嗓子悄悄说。
+“我深怕约翰·罗杰斯已经跑了，”洛芙迪有一次压低嗓子悄悄说。
 
 后来，过了一阵，遇到一段平坦好走的路，可以低声说话了，她又说：
 
-"等斯蒂尔的逮捕令来不及了；让他们拿了随后追到德雷科特街十五号（15, Draycott Street）来。"
+“等斯蒂尔的逮捕令来不及了；让他们拿了随后追到德雷科特街十五号（15, Draycott Street）来。”
 
 ===Original===
 "But I want to know about the ghost," said Mr. Clampe; "I am deeply interested in that 'ridiculous ghost.'"
@@ -4380,9 +4404,10 @@ Church clocks were chiming a quarter to nine as they drove through Kemp Town at 
 Loveday did not alight at the police station, and five minutes' talk with the inspector in charge there was all that Mr. Clampe required to put things *en train* for the arrest of the three criminals.
 
 ===Chinese===
-"可我想知道那鬼的事，"克兰普先生说，"我对那个'荒唐的鬼'深感兴趣。"
 
-"等到了德雷科特街 15 号再说吧，"洛芙迪答道，"到了那儿，我相信您就什么都明白了。"
+“可我想知道那鬼的事，”克兰普先生说，“我对那个‘荒唐的鬼’深感兴趣。”
+
+“等到了德雷科特街十五号再说吧，”洛芙迪答道，“到了那儿，我相信您就什么都明白了。”
 
 他们驱车穿过肯普镇（Kemp Town）时，教堂的钟正敲着差一刻九点，车速快得让路人以为他们一定是去办什么生死攸关的要事。
 
@@ -4398,13 +4423,13 @@ So they dismissed their trap, and Loveday, acting as cicerone still, led the way
 Draycott Street was not difficult to find. It consisted of two rows of newly-built houses of the eight-roomed, lodging-letting order. A dim light shone from the first-floor windows of number fifteen, but the lower window was dark and uncurtained, and a board hanging from its balcony rails proclaimed that it was "to let unfurnished." The door of the house stood slightly ajar, and pushing it open, Loveday led the way up a flight of stairs—lighted halfway up with a paraffin lamp—to the first floor.
 
 ===Chinese===
-那天布赖顿显然是个"游人如织的日子"。通往火车站的几条街挤得水泄不通，他们沿后街走，也被大路上漫出来的车马人流挡住了去路。
+那天布赖顿显然是个“游人如织的日子”。通往火车站的几条街挤得水泄不通，他们沿后街走，也被大路上漫出来的车马人流挡住了去路。
 
-"我们走着去反倒快些；德雷科特街离这儿不过一箭之遥，"洛芙迪说，"西路（Western Road）北边有个拐弯，穿过去就直通那条街了。"
+“我们走着去反倒快些；德雷科特街离这儿不过一箭之遥，”洛芙迪说，“西路（Western Road）北边有个拐弯，穿过去就直通那条街了。”
 
 于是他们把马车打发了，洛芙迪仍旧做向导，领着路穿过一条条狭窄的拐弯抹角，走进了一片半城半乡的地段——那地段挨着通往戴克（the Dyke）的大路。
 
-德雷科特街不难找。它由两排新建的房子组成，每幢八间，是做出租公寓的那种。十五号二楼窗户透出一线昏黄的灯光，底楼的窗子却黑洞洞的，没挂窗帘，阳台上挂着一块牌子，写着"吉屋招租，不带家具"。那幢房子的门虚掩着，洛芙迪推开它，领着路登上一段楼梯——楼梯半腰点着一盏煤油灯——上了二楼。
+德雷科特街不难找。它由两排新建的房子组成，每幢八间，是做出租公寓的那种。十五号二楼窗户透出一线昏黄的灯光，底楼的窗子却黑洞洞的，没挂窗帘，阳台上挂着一块牌子，写着“吉屋招租，不带家具”。那幢房子的门虚掩着，洛芙迪推开它，领着路登上一段楼梯——楼梯半腰点着一盏煤油灯——上了二楼。
 
 ===Original===
 "I know the way. I was here this afternoon," she whispered to her companion. "This is the last lecture he will give before he starts for Judaea; or, in other words, bolts with the money he has managed to conjure from other people's purses into his own."
@@ -4416,7 +4441,7 @@ As Loveday and her companion mounted the last of the flight of stairs, the voice
 He was a tall, dignified-looking man, of about five-and-forty, with a close crop of white hair, black eyebrows and remarkably luminous and expressive eyes. Altogether his appearance matched his voice: it was emphatically that of a man born to sway, lead, govern the multitude.
 
 ===Chinese===
-"我认得路。今天下午我来过这儿，"她悄声对同伴说。"这是他动身去犹地亚（Judaea）之前的最后一场讲道；或者说得直白些，是他带着从别人钱包里变到自己口袋里的钱跑路之前的最后一场。"
+“我认得路。今天下午我来过这儿，”她悄声对同伴说。“这是他动身去犹地亚（Judaea）之前的最后一场讲道；或者说得直白些，是他带着从别人钱包里变到自己口袋里的钱跑路之前的最后一场。”
 
 他们要去的那个在二楼的房间，房门敞开着，也许是天热的缘故。门一开，便看得见里头两排长凳，上面坐着八到十个人，姿态全是一副全神贯注的听众模样。他们的脸仰着，像是定定地望着房间那一头的一位讲道者，脸上带着那种出神的、近乎痛苦的专注神情——这种神情，有时会出现在奋兴会会众的脸上，出现在那闷烧的狂热骤然化作烈焰之前。
 
@@ -4436,11 +4461,11 @@ The lecture was evidently drawing to a close now, and Loveday and Mr. Clampe, as
 ===Chinese===
 一个男孩从隔壁房间走出来，恭恭敬敬地问洛芙迪要不要进去听讲。她摇了摇头。
 
-"我怕热，受不了，"她说，"麻烦给我们搬两把椅子到这儿来。"
+“我怕热，受不了，”她说，“麻烦给我们搬两把椅子到这儿来。”
 
 讲道显然已接近尾声了。洛芙迪和克兰普先生坐在外头听着，也不时忍不住涌起一阵钦佩——那讲道者极其巧妙地把听众从一个修辞意象引向另一个，直到达到演说的高潮。
 
-"那个人是天生的演说家，"洛芙迪悄声说，"除了嗓音的力量之外，还有目光的力量。那些听众被他完全催眠了，就跟把自己交给了职业的催眠术士一样。"
+“那个人是天生的演说家，”洛芙迪悄声说，“除了嗓音的力量之外，还有目光的力量。那些听众被他完全催眠了，就跟把自己交给了职业的催眠术士一样。”
 
 ===Original===
 To judge from the portion of the discourse that fell upon their ear, the preacher was a member of one of the many sects known under the generic name, "Millenarian." His topic was Apollyon and the great battle of Armageddon. This he described as vividly as if it were being fought out under his very eye, and it would scarcely be an exaggeration to say that he made the cannon roar in the ears of his listeners and the tortured cries of the wounded wail in them. He drew an appalling picture of the carnage of that battlefield, of the blood flowing like a river across the plain, of the mangled men and horses, with the birds of prey swooping down from all quarters, and the stealthy tigers and leopards creeping out from their mountain lairs. "And all this time," he said, suddenly raising his voice from a whisper to a full, thrilling tone, "gazing calmly down upon the field of slaughter, with bent brows and folded arms, stands the imperial Apollyon. Apollyon did I say? No, I will give him his right name, the name in which he will stand revealed in that dread day, Napoleon! A Napoleon it will be who, in that day, will stand as the embodiment of Satanic majesty. Out of the mists suddenly he will walk, a tall, dark figure, with frowning brows and firm-set lips. A man to rule, a man to drive, a man to kill! Apollyon the mighty, Napoleon the imperial, they are one and the same—"
@@ -4450,11 +4475,11 @@ Here a sob and a choking cry from one of the women in the front seats interrupte
 "That sermon has been preached before," said Loveday. "Now can you not understand the origin of the ghost in Fountain Lane?"
 
 ===Chinese===
-从飘进他们耳朵里的那部分讲道来判断，这位讲道者是许多被统称为"千禧年派"（Millenarian）的教派之一的成员。他的题目是亚玻伦（Apollyon）和哈米吉多顿（Armageddon）的大决战。他把这场战役描绘得栩栩如生，仿佛就在他眼皮底下正打得如火如荼；说他让炮声在听众耳畔轰鸣、让伤兵的惨叫在其中回荡，也几乎不算夸张。他画了一幅令人胆寒的战场屠戮图：血流成河般漫过平原，人和马的尸骸狼藉，猛禽从四面八方扑下来，鬼鬼祟祟的老虎和豹子从山中的巢穴里爬出来。"而就在这整段时间里，"他说着，嗓音猛地从耳语拔高到浑厚而颤栗的调子，"傲然俯视着这片屠场、眉头紧锁、双臂交抱的，正是那位帝王般的亚玻伦。亚玻伦——我是说亚玻伦吗？不，我要说出他真正的名字，在那可怕的日子里他将以此名现身——拿破仑！到那一天，将以拿破仑之身，作为撒旦威严的化身矗立。他会从迷雾中走出来，一个高大黝黑的身影，眉头紧锁，双唇紧抿。一个要统治的人，一个要驱使的人，一个要杀戮的人！大能的亚玻伦，帝王般的拿破仑，他们本是同一个——"
+从飘进他们耳朵里的那部分讲道来判断，这位讲道者是许多被统称为“千禧年派”（Millenarian）的教派之一的成员。他的题目是亚玻伦（Apollyon）和哈米吉多顿（Armageddon）的大决战。他把这场战役描绘得栩栩如生，仿佛就在他眼皮底下正打得如火如荼；说他让炮声在听众耳畔轰鸣、让伤兵的惨叫在其中回荡，也几乎不算夸张。他画了一幅令人胆寒的战场屠戮图：血流成河般漫过平原，人和马的尸骸狼藉，猛禽从四面八方扑下来，鬼鬼祟祟的老虎和豹子从山中的巢穴里爬出来。“而就在这整段时间里，”他说着，嗓音猛地从耳语拔高到浑厚而颤栗的调子，“傲然俯视着这片屠场、眉头紧锁、双臂交抱的，正是那位帝王般的亚玻伦。亚玻伦——我是说亚玻伦吗？不，我要说出他真正的名字，在那可怕的日子里他将以此名现身——拿破仑！到那一天，将以拿破仑之身，作为撒旦威严的化身矗立。他会从迷雾中走出来，一个高大黝黑的身影，眉头紧锁，双唇紧抿。一个要统治的人，一个要驱使的人，一个要杀戮的人！大能的亚玻伦，帝王般的拿破仑，他们本是同一个——”
 
 这时，前排一位女人的一声抽噎和哽咽的哭喊打断了讲道，那个充当司事的小男孩赶紧端了一杯水跑进屋里去。
 
-"这篇讲道从前也讲过，"洛芙迪说，"这会儿，您还不明白喷泉巷那个鬼的来历了吗？"
+“这篇讲道从前也讲过，”洛芙迪说，“这会儿，您还不明白喷泉巷那个鬼的来历了吗？”
 
 ===Original===
 "Hysterics are catching, there's another woman off now," said Mr. Clampe; "it's high time this sort of thing was put a stop to. Pearson ought to be here in another minute."
@@ -4464,13 +4489,12 @@ The words had scarcely passed his lips before heavy steps mounting the stairs an
 "I don't think I can be of any further use," said Loveday, rising to depart. "If you like to come to me tomorrow morning at my hotel at ten o'clock I will tell you, step by step, how I came to connect a stolen cheque with a 'ridiculous ghost.'"
 
 ===Chinese===
-"歇斯底里是会传染的，又有一个女人犯病了，"克兰普先生说，"这种事早该制止了。皮尔逊（Pearson）再过一分钟也该到了。"
+
+“歇斯底里是会传染的，又有一个女人犯病了，”克兰普先生说，“这种事早该制止了。皮尔逊（Pearson）再过一分钟也该到了。”
 
 话音未落，一阵沉重的脚步声上了楼梯，宣告皮尔逊和他的逮捕令已经到了。
 
-"我想我在这儿帮不上更多忙了，"洛芙迪说着起身要走。"您要是愿意，明天早晨十点钟到我住的饭店来，我会一步一步地告诉您，我是怎么把一桩失窃的支票和一个'荒唐的鬼'联系到一块儿的。"
-
----
+“我想我在这儿帮不上更多忙了，”洛芙迪说着起身要走。“您要是愿意，明天早晨十点钟到我住的饭店来，我会一步一步地告诉您，我是怎么把一桩失窃的支票和一个‘荒唐的鬼’联系到一块儿的。”
 
 ===Original===
 "We had a tussle—he showed fight at first," said Mr. Clampe, when, precisely at ten o'clock the next morning, he called upon Miss Brooke at the Métropole. "If he had had time to get his wits together and had called some of the men in that room to the rescue, I verily believe we should have been roughly handled and he might have slipped through our fingers after all. It's wonderful what power these 'born orators,' as you call them, have over minds of a certain order."
@@ -4478,9 +4502,9 @@ The words had scarcely passed his lips before heavy steps mounting the stairs an
 "Ah, yes," answered Loveday thoughtfully; "we talk glibly enough about 'magnetic influence,' but scarcely realize how literally true the phrase is. It is my firm opinion that the 'leaders of men,' as they are called, have as absolute and genuine hypnotic power as any modern French expert, although perhaps it may be less consciously exercised. Now tell me about Rogers and Maria Lisle."
 
 ===Chinese===
-"我们搏斗了一番——他起先还反抗，"第二天早晨十点整，克兰普先生到大都会饭店来拜访布鲁克小姐时说道。"要是他来得及定下神来，把屋里那些人叫来帮忙，我相信我们非挨一顿揍不可，他到末了说不定还是溜掉了。您所谓的那种'天生的演说家'，对某一种头脑竟有这般威力，真是了不得。"
+“我们搏斗了一番——他起先还反抗，”第二天早晨十点整，克兰普先生到大都会饭店来拜访布鲁克小姐时说道。“要是他来得及定下神来，把屋里那些人叫来帮忙，我相信我们非挨一顿揍不可，他到末了说不定还是溜掉了。您所谓的那种‘天生的演说家’，对某一种头脑竟有这般威力，真是了不得。”
 
-"是啊，"洛芙迪若有所思地答道，"'磁力般的影响'这说法，我们说得头头是道，却几乎没意识到这话字字属实。我深信，那些所谓的'领袖人物'，其催眠的力量之真切、之绝对，不亚于任何一位现代的法国专家，只不过也许他们行使这种力量时，不像人家那么自觉罢了。现在跟我说说罗杰斯和玛丽亚·莱斯尔的事吧。"
+“是啊，”洛芙迪若有所思地答道，“‘磁力般的影响’这说法，我们说得头头是道，却几乎没意识到这话字字属实。我深信，那些所谓的‘领袖人物’，其催眠的力量之真切、之绝对，不亚于任何一位现代的法国专家，只不过也许他们行使这种力量时，不像人家那么自觉罢了。现在跟我说说罗杰斯和玛丽亚·莱斯尔的事吧。”
 
 ===Original===
 "Rogers had bolted, as you expected he would have done, with the six hundred pounds he had been good enough to cash for his reverend colleague. Ostensibly he had started for Judea to collect the elect, as he phrased it, under one banner. In reality, he has sailed for New York, where, thanks to the cable, he will be arrested on his arrival and sent back by return packet. Maria Lisle was arrested this morning on a charge of having stolen the cheque from Mrs. Turner. By the way, Miss Brooke, I think it is almost a pity you didn't take possession of her diary when you had the chance. It would have been invaluable evidence against her and her rascally colleagues."
@@ -4488,9 +4512,10 @@ The words had scarcely passed his lips before heavy steps mounting the stairs an
 "I did not see the slightest necessity for so doing. Remember, she is not one of the criminal classes, but a religious enthusiast, and when put upon her defence will at once confess and plead religious conviction as an extenuating circumstance—at least, if she is well advised she will do so. I never read anything that laid bare more frankly than did this diary the mischief that the sensational teaching of these millenarians is doing at the present moment. But I must not take up your time with moralizing. I know you are anxious to learn what, in the first instance, led me to identify a millenarian preacher with a receiver of stolen property."
 
 ===Chinese===
-"罗杰斯果然跑了，正如您所料，他带着六百英镑——他那位牧师同事好心替他兑现的那笔钱——跑了。名义上，他动身去了犹地亚，要把——按他的说法——选民们聚集到一面旗帜之下。实际上，他已经坐船去了纽约，多亏了海底电报，他一到那儿就会被捕，由下一班邮轮押送回来。玛丽亚·莱斯尔今天早晨以从特纳太太处偷窃支票的罪名被捕了。顺便说一句，布鲁克小姐，您当初有机会的时候没把她的日记拿走，我觉得怪可惜的。那本日记本来可以作为对付她和她那帮无赖同伙的无可替代的铁证。"
 
-"我看不出有一丁点这样做的必要。别忘了，她不是犯罪阶层的人，而是一个宗教狂热者，等到要她为自己辩护时，她马上就会供认不讳，并以宗教信念作为从轻发落的理由——至少，她要是听了劝，就会这么做。我从未读到过任何东西，能像这本日记那样坦白地暴露出，眼下这些千禧年派耸人听闻的说教正在造成怎样的祸害。可我不能拿说教来占用您的时间。我知道您急着想知道，最一开始是什么让我把一位千禧年派的讲道者和一个窝赃者联系到一起的。"
+“罗杰斯果然跑了，正如您所料，他带着六百英镑——他好心替他那位牧师同事兑现的那笔钱——跑了。名义上，他动身去了犹地亚，要把——按他的说法——选民们聚集到一面旗帜之下。实际上，他已经坐船去了纽约，多亏了海底电报，他一到那儿就会被捕，由下一班邮轮押送回来。玛丽亚·莱斯尔今天早晨以从特纳太太处偷窃支票的罪名被捕了。顺便说一句，布鲁克小姐，您当初有机会的时候没把她的日记拿走，我觉得怪可惜的。那本日记本来可以作为对付她和她那帮无赖同伙的无可替代的铁证。”
+
+“我看不出有一丁点这样做的必要。别忘了，她不是犯罪阶层的人，而是一个宗教狂热者，等到要她为自己辩护时，她马上就会供认不讳，并以宗教信念作为从轻发落的理由——至少，她要是听了劝，就会这么做。我从未读到过任何东西，能像这本日记那样坦白地暴露出，眼下这些千禧年派耸人听闻的说教正在造成怎样的祸害。可我不能拿说教来占用您的时间。我知道您急着想知道，最一开始是什么让我把一位千禧年派的讲道者和一个窝赃者联系到一起的。”
 
 ===Original===
 "Yes, that's it; I want to know about the ghost; that's the point that interests me."
@@ -4498,9 +4523,10 @@ The words had scarcely passed his lips before heavy steps mounting the stairs an
 "Very well. As I told you yesterday afternoon, the first thing that struck me as remarkable in this ghost story was the soldierly character of the ghost. One expects emotionally religious people like Freer and his wife to see visions, but one also expects those visions to partake of the nature of those emotions, and to be somewhat shadowy and ecstatic. It seemed to me certain that this Napoleonic ghost must have some sort of religious significance to these people. This conviction it was that set my thoughts running in the direction of the millenarians, who have attached a religious significance (although not a polite one) to the name of Napoleon by embodying the evil Apollyon in the person of a descendant of the great Emperor, and endowing him with all the qualities of his illustrious ancestor. I called upon the Freers, ordered a pair of boots, and while the man was taking my measure, I asked him a few very pointed questions on these millenarian notions. The man prevaricated a good deal at first, but at length was driven to admit that he and his wife were millenarians at heart, that, in fact, the prayer meeting at which the Napoleonic ghost had made its first appearance was a millenarian one, held by a man who had at one time been a Wesleyan preacher in the chapel in Gordon Street, but who had been dismissed from his charge there because his teaching had been held to be unsound. Freer further stated that this man had been so much liked that many members of the congregation seized every opportunity that presented itself of attending his ministrations, some openly, others, like himself and his wife, secretly, lest they might give offence to the elders and ministers of their chapel."
 
 ===Chinese===
-"对，就是这个；我想知道那鬼的事；那才是我感兴趣的点。"
 
-"很好。我昨天下午就跟您说过，这桩鬼故事里头一件让我觉得不寻常的，是那鬼身上军人般的气质。像弗里尔夫妇那样感情充沛的虔诚信徒，大家当然会以为他们看见异象，可大家也会以为，那些异象应当与那种感情的性情相合，多少该是些缥缈虚幻、令人迷醉的东西。而在我看来，可以断定，这个拿破仑式的鬼，对这些人必定有着某种宗教上的含义。正是这一判断，把我的思路引向了千禧年派——他们给"拿破仑"这个名字赋予了宗教上的含义（虽说不是什么体面的含义），把邪恶的亚玻伦附身在那位伟大的皇帝的一位后裔身上，并赋予他那显赫先祖的一切品质。我去拜访了弗里尔夫妇，订了一双靴子，趁那男人给我量脚的工夫，我就这些千禧年派的念头，问了他几个十分尖锐的问题。那人起先支支吾吾搪塞了好一阵，最后到底被逼得承认，他和妻子骨子里就是千禧年派信徒；事实上，那个拿破仑式的鬼头一回现身时的那场祷告会，就是一场千禧年派的聚会，主持者从前曾是戈登街那所礼拜堂的卫斯理宗传道人，后来因他的说教被认为不纯正而被撤了职。弗里尔进一步说，这人极得人心，许多会众一有机会就去听他讲道，有的是公开去，有的像他和妻子一样是偷偷去，生怕得罪了他们礼拜堂的长老和牧师们。"
+“对，就是这个；我想知道那鬼的事；那才是我感兴趣的点。”
+
+“很好。我昨天下午就跟您说过，这桩鬼故事里头一件让我觉得不寻常的，是那鬼身上军人般的气质。像弗里尔夫妇那样感情充沛的虔诚信徒，大家当然会以为他们看见异象，可大家也会以为，那些异象应当与那种感情的性情相合，多少该是些缥缈虚幻、令人迷醉的东西。而在我看来，可以断定，这个拿破仑式的鬼，对这些人必定有着某种宗教上的含义。正是这一判断，把我的思路引向了千禧年派——他们给‘拿破仑’这个名字赋予了宗教上的含义（虽说不是什么体面的含义），把邪恶的亚玻伦附身在那位伟大的皇帝的一位后裔身上，并赋予他那显赫先祖的一切品质。我去拜访了弗里尔夫妇，订了一双靴子，趁那男人给我量脚的工夫，我就这些千禧年派的念头，问了他几个十分尖锐的问题。那人起先支支吾吾搪塞了好一阵，最后到底被逼得承认，他和妻子骨子里就是千禧年派信徒；事实上，那个拿破仑式的鬼头一回现身时的那场祷告会，就是一场千禧年派的聚会，主持者从前曾是戈登街那所礼拜堂的卫斯理宗传道人，后来因他的说教被认为不纯正而被撤了职。弗里尔进一步说，这人极得人心，许多会众一有机会就去听他讲道，有的是公开去，有的像他和妻子一样是偷偷去，生怕得罪了他们礼拜堂的长老和牧师们。”
 
 ===Original===
 "And the bootmaking connection suffer proportionately," laughed Mr. Clampe.
@@ -4508,9 +4534,10 @@ The words had scarcely passed his lips before heavy steps mounting the stairs an
 "Precisely. A visit to the Wesleyan chapel in Gordon Street and a talk with the chapel attendant enabled me to complete the history of this inhibited preacher, the Rev. Richard Steele. From this attendant I ascertained that a certain elder of their chapel, John Rogers by name, had seceded from their communion, thrown in his lot with Richard Steele, and that the two together were now going about the country preaching that the world would come to an end on Thursday, April 11th, 1901, and that five years before this event, viz., on the 5th of March, 1896 one hundred and forty-four thousand living saints would be caught up to heaven. They furthermore announced that this translation would take place in the land of Judaea, that, shortly, saints from all parts of the world would be hastening thither, and that in view of this event a society had been formed to provide homes—a series, I suppose—for the multitudes who would otherwise be homeless. Also (a very vital point this), that subscriptions for this society would be gladly received by either gentleman. I had arrived so far in my ghost enquiry when you came to me, bringing the stolen cheque with its pencilled figures, 144,000."
 
 ===Chinese===
-"做鞋的主顾也因此相应地受了损失吧，"克兰普先生笑道。
 
-"一点不错。我又去了一趟戈登街的卫斯理宗教拜堂，跟那礼拜堂的管堂人聊了聊，这才得以补全了这位被撤职的讲道者——理查德·斯蒂尔牧师——的来历。从这位管堂人那里我得知，他们礼拜堂有一位名叫约翰·罗杰斯的长老，已经退出了他们的团体，与理查德·斯蒂尔搅到了一起；这两个人如今正结伴在乡间四处游历，宣讲世界将在一九零一年四月十一日星期四走到尽头，而在此事发生之前五年，即一八九六年三月五日，将有十四万四千名活着的圣徒被接升天。他们还宣布，这场升天将在犹地亚之地发生，不久之后，世界各地的圣徒都将蜂拥赶往那里；为应对此事，已经成立了一个团体，专为那些将无家可归的大批人提供住所——我想，该是一连串的住所吧。还有（这一点非常要紧），这个团体乐意接受捐款，两位先生中无论哪一位，都欢迎慷慨解囊。我关于鬼的调查查到这一步时，您就带着那张背面用铅笔写着 144,000 的失窃支票来找我了。"
+“做鞋的主顾也因此相应地受了损失吧，”克兰普先生笑道。
+
+“一点不错。我又去了一趟戈登街的卫斯理宗礼拜堂，跟那礼拜堂的管堂人聊了聊，这才得以补全了这位被撤职的讲道者——理查德·斯蒂尔牧师——的来历。从这位管堂人那里我得知，他们礼拜堂有一位名叫约翰·罗杰斯的长老，已经退出了他们的团体，与理查德·斯蒂尔搅到了一起；这两个人如今正结伴在乡间四处游历，宣讲世界将在一九零一年四月十一日星期四走到尽头，而在此事发生之前五年，即一八九六年三月五日，将有十四万四千名活着的圣徒被接升天。他们还宣布，这场升天将在犹地亚之地发生，不久之后，世界各地的圣徒都将蜂拥赶往那里；为应对此事，已经成立了一个团体，专为那些将无家可归的大批人提供住所——我想，该是一连串的住所吧。还有（这一点非常要紧），这个团体乐意接受捐款，两位先生中无论哪一位，都欢迎慷慨解囊。我关于鬼的调查查到这一步时，您就带着那张背面用铅笔写着 144,000 的失窃支票来找我了。”
 
 ===Original===
 "Ah, I begin to see!" murmured Mr. Clampe.
@@ -4520,11 +4547,11 @@ The words had scarcely passed his lips before heavy steps mounting the stairs an
 "Ah, good Mrs. Brown's gossip made your work easy to you there."
 
 ===Chinese===
-"啊，我有点明白了！"克兰普先生喃喃道。
+“啊，我有点明白了！”克兰普先生喃喃道。
 
-"我立刻就想到：一个人若能随心所欲地让别人看见他思想的化身，那么要影响其他同样容易接受暗示的头脑去触犯十诫，也几乎不在话下。依我看，这世上多的是这样的人——他们不过是一张张白纸，一只强有力的手爱在上面写什么就写什么——医生会管他们叫歇斯底里症患者；有人说他们是催眠术的对象；其实，歇斯底里状态和催眠状态之间的界线，模糊得很。所以，当我瞧见您那张失窃的支票时，我便对自己说：'那座乡间牧师宅里，某个角落一定有一张白纸，要紧的是把它找出来。'"
+“我立刻就想到：一个人若能随心所欲地让别人看见他思想的化身，那么要影响其他同样容易接受暗示的头脑去触犯十诫，也几乎不在话下。依我看，这世上多的是这样的人——他们不过是一张张白纸，一只强有力的手爱在上面写什么就写什么——医生会管他们叫歇斯底里症患者；有人说他们是催眠术的对象；其实，歇斯底里状态和催眠状态之间的界线，模糊得很。所以，当我瞧见您那张失窃的支票时，我便对自己说：‘那座乡间牧师宅里，某个角落一定有一张白纸，要紧的是把它找出来。’”
 
-"啊，多亏了好心的布朗太太那一肚子闲话，您在那上头可省事了。"
+“啊，多亏了好心的布朗太太那一肚子闲话，您在那上头可省事了。”
 
 ===Original===
 "It did. She not only gave me a complete summary of the history of the people within the vicarage walls, but she put so many graphic touches to that history that they lived and moved before me. For instance, she told me that Maria Lisle was in the habit of speaking of Mrs. Turner as a 'Child of the Scarlet Woman,' a 'Daughter of Babylon,' and gave me various other minute particulars, which enabled me, so to speak, to see Maria Lisle going about her daily duties, rendering her mistress reluctant service, hating her in her heart as a member of a corrupt faith, and thinking she was doing God service by despoiling her of some of her wealth, in order to devote it to what seemed to her a holy cause. I would like here to read to you two entries which I copied from her diary under dates respectively, August 3rd (the day the cheque was lost), and August 7th (the following Sunday), when Maria no doubt found opportunity to meet Steele at some prayer-meeting in Brighton."
@@ -4532,7 +4559,7 @@ The words had scarcely passed his lips before heavy steps mounting the stairs an
 Here Loveday produced her notebook and read from it as follows:
 
 ===Chinese===
-"确实如此。她不仅把牧师宅院墙之内那些人的来历给了我一个完整的概述，还添上了许多绘声绘色的细节，使那些人仿佛活生生地在我眼前走动。比方说，她告诉我，玛丽亚·莱斯尔惯于把特纳太太称作'大红淫妇之子'、'巴比伦之女'，还给了我许多别的细枝末节，使我不妨说，我仿佛亲眼看见了玛丽亚·莱斯尔在日常当差时的模样：怎样勉勉强强地伺候她的女主人，心里又怎样恨她，视她为一个腐败信仰的信徒；又怎样觉得自己是在为上帝效劳，从她那里夺走一些钱财，好奉献到她看来是神圣的事业中去。这里我想给您念两段我从她日记里抄下来的话，日期分别是八月三日（支票丢失那天）和八月七日（接下来的那个礼拜天），在后一天，玛丽亚无疑在布赖顿的某个祷告会上找到了与斯蒂尔碰头的机会。"
+“确实如此。她不仅把牧师宅院墙之内那些人的来历给了我一个完整的概述，还添上了许多绘声绘色的细节，使那些人仿佛活生生地在我眼前走动。比方说，她告诉我，玛丽亚·莱斯尔惯于把特纳太太称作‘大红淫妇之子’、‘巴比伦之女’，还给了我许多别的细枝末节，使我不妨说，我仿佛亲眼看见了玛丽亚·莱斯尔在日常当差时的模样：怎样勉勉强强地伺候她的女主人，心里又怎样恨她，视她为一个腐败信仰的信徒；又怎样觉得自己是在为上帝效劳，从她那里夺走一些钱财，好奉献到她看来是神圣的事业中去。这里我想给您念两段我从她日记里抄下来的话，日期分别是八月三日（支票丢失那天）和八月七日（接下来的那个礼拜天），在后一天，玛丽亚无疑在布赖顿的某个祷告会上找到了与斯蒂尔碰头的机会。”
 
 说到这里，洛芙迪拿出她的笔记本，念道：
 
@@ -4546,13 +4573,13 @@ Here Loveday produced her notebook and read from it as follows:
 "A wonderful farrago, that diary of distorted Scriptural phraseology—wild eulogies on the beloved pastor, and morbid ecstatics, such as one would think could be the outcome only of a diseased brain. It seems to me that Portland or Broadmoor, and the ministrations of a sober-minded chaplain, may be about the happiest thing that could befall Maria Lisle at this period of her career. I think I ought to mention in this connection that when at the religious service yesterday afternoon (to attend which I slightly postponed my drive to East Downes), I heard Steele pronounce a fervid eulogy on those who had strengthened his hands for the fight which he knew it would shortly fall to his lot to wage against Apollyon, I did not wonder at weak-minded persons like Maria Lisle, swayed by such eloquence, setting up new standards of right and wrong for themselves."
 
 ===Chinese===
-"'今日我掠夺了埃及人！从巴比伦之女手中取走了那将助长那兽之权势的东西！'"
+“‘今日我掠夺了埃及人！从巴比伦之女手中取走了那将助长那兽之权势的东西！’”
 
-"还有，在八月七日的条目下，她写道：
+“还有，在八月七日的条目下，她写道：
 
-"'今日我已将我从巴比伦之女处掠夺之物，交给了我敬爱的牧师。那原是空白的，但他告诉我，他会把它填上，使 144,000 名选民每人各多得一个便士。何等蒙福的念头啊！这乃是我这最不配之手所做的工。'"
+“‘今日我已将我从巴比伦之女处掠夺之物，交给了我敬爱的牧师。那原是空白的，但他告诉我，他会把它填上，使 144,000 名选民每人各多得一个便士。何等蒙福的念头啊！这乃是我这最不配之手所做的工。’”
 
-"那本日记真是一堆了不起的大杂烩——全是扭曲的《圣经》用语，对敬爱的牧师的狂热颂扬，以及病态的迷狂，换了谁，都会以为这只能是一个病态头脑的产物。依我看，对处于人生这一阶段的玛丽亚·莱斯尔来说，进波特兰（Portland）或布罗德莫尔（Broadmoor），由一位头脑清醒的牧师来开导，也许是最幸运的结局了。我想在此顺带提一句，昨天下午在那场宗教礼拜上（为了参加它，我稍稍推迟了去东唐斯的行程），我听见斯蒂尔慷慨激昂地颂扬那些为他即将与亚玻伦交战而壮其臂助的人——要知道这场交战不久便会落到他头上——我当时便不觉得奇怪了：像玛丽亚·莱斯尔这样意志薄弱的人，受了这般雄辩的感召，竟会为自己另立一套是非善恶的标准。"
+“那本日记真是一堆了不起的大杂烩——全是扭曲的《圣经》用语，对敬爱的牧师的狂热颂扬，以及病态的迷狂，换了谁，都会以为这只能是一个病态头脑的产物。依我看，对处于人生这一阶段的玛丽亚·莱斯尔来说，进波特兰（Portland）或布罗德莫尔（Broadmoor），由一位头脑清醒的牧师来开导，也许是最幸运的结局了。我想在此顺带提一句，昨天下午在那场宗教礼拜上（为了参加它，我稍稍推迟了去东唐斯的行程），我听见斯蒂尔慷慨激昂地颂扬那些为他即将与亚玻伦交战而壮其臂助的人——要知道这场交战不久便会落到他头上——我当时便不觉得奇怪了：像玛丽亚·莱斯尔这样意志薄弱的人，受了这般雄辩的感召，竟会为自己另立一套是非善恶的标准。”
 
 ===Original===
 "Miss Brooke, another question or two. Can you in any way account for the sudden payment of Mrs. Turner's debts—a circumstance that led me a little astray in the first instance?"
@@ -4560,9 +4587,9 @@ Here Loveday produced her notebook and read from it as follows:
 "Mrs. Brown explained the matter easily enough. She said that a day or two back, when she was walking on the other side of the vicarage hedge, and the husband and wife in the garden were squabbling as usual over money-matters, she heard Mr. Turner say indignantly, 'only a week or two ago I gave you nearly £500 to pay your debts in Brighton, and now there comes another bill.'"
 
 ===Chinese===
-"布鲁克小姐，再问一两个问题。您能否解释一下，特纳太太的债务何以会突然清偿了——头一阵子，正是这一情形把我引偏了一点。"
+“布鲁克小姐，再问一两个问题。您能否解释一下，特纳太太的债务何以会突然清偿了——头一阵子，正是这一情形把我引偏了一点。”
 
-"布朗太太把这事解释得清清楚楚。她说，一两天前，她正在牧师宅篱笆另一边走着，那对夫妻正在园子里照旧为钱财的事拌嘴，她听见特纳先生愤愤地说：'一两个礼拜前我才给了你将近 500 英镑，让你还清在布赖顿欠的债，眼下又来了一张账单。'"
+“布朗太太把这事解释得清清楚楚。她说，一两天前，她正在牧师宅篱笆另一边走着，那对夫妻正在园子里照旧为钱财的事拌嘴，她听见特纳先生愤愤地说：‘一两个礼拜前我才给了你将近 500 英镑，让你还清在布赖顿欠的债，眼下又来了一张账单。’”
 
 ===Original===
 "Ah, that makes it plain enough. One more question and I have done. I have no doubt there's something in your theory of the hypnotic power (unconsciously exercised) of such men as Richard Steele, although, at the same time, it seems to me a trifle far-fetched and fanciful. But even admitting it, I don't see how you account for the girl, Martha Watts, seeing the ghost. She was not present at the prayer-meeting which called the ghost into being, nor does she appear in any way to have come into contact with the Rev. Richard Steele."
@@ -4570,9 +4597,9 @@ Here Loveday produced her notebook and read from it as follows:
 "Don't you think that ghost-seeing is quite as catching as scarlet-fever or measles?" answered Loveday, with a little smile. "Let one member of a family see a much individualized and easily described ghost, such as the one these good people saw, and ten to one others in the same house will see it before the week is over. We are all in the habit of asserting that 'seeing is believing.' Don't you think the converse of the saying is true also, and that 'believing is seeing?'"
 
 ===Chinese===
-"啊，这就清楚明白了。再问最后一个问题就完了。您那套理查德·斯蒂尔这类人具有（不自觉地行使的）催眠力量的理论，我并不怀疑其中确有道理，尽管同时我也觉得它多少有些牵强、有些异想天开。可就算承认了这一点，我也不明白您怎么解释那个叫玛莎·沃茨的小姑娘也见了鬼。那场把鬼招来的祷告会她并没有参加，她似乎也从未以任何方式接触过理查德·斯蒂尔牧师。"
+“啊，这就清楚明白了。再问最后一个问题就完了。您那套理查德·斯蒂尔这类人具有（不自觉地行使的）催眠力量的理论，我并不怀疑其中确有道理，尽管同时我也觉得它多少有些牵强、有些异想天开。可就算承认了这一点，我也不明白您怎么解释那个叫玛莎·沃茨的小姑娘也见了鬼。那场把鬼招来的祷告会她并没有参加，她似乎也从未以任何方式接触过理查德·斯蒂尔牧师。”
 
-"您不觉得见鬼这件事，跟猩红热、麻疹一样会传染吗？"洛芙迪带着一丝微笑答道。"只要一家子里有一个人见到了一个特征鲜明、容易描述的鬼——就像这些好人见到的那种——十有八九，同一个屋顶下其他人不出一个礼拜也会见到的。我们向来爱说'眼见为实'。您不觉得这话反过来说也对吗——'信了便能看见'？"
+“您不觉得见鬼这件事，跟猩红热、麻疹一样会传染吗？”洛芙迪带着一丝微笑答道。“只要一家子里有一个人见到了一个特征鲜明、容易描述的鬼——就像这些好人见到的那种——十有八九，同一个屋顶下其他人不出一个礼拜也会见到的。我们向来爱说‘眼见为实’。您不觉得这话反过来说也对吗——‘信了便能看见’？”
 
 ## Missing! / 失踪！
 
@@ -4582,9 +4609,9 @@ Here Loveday produced her notebook and read from it as follows:
 "Five hundred pounds reward.—Missing, since Monday, September 20th, Irené, only daughter of Richard Golding, of Langford Hall, Langford Cross, Leicestershire. Age 18, height five feet seven; dark hair and eyes, olive complexion, small features; was dressed when she left home in dark blue serge walking costume, with white straw sailor hat trimmed with cream ribbon. Jewellery worn: plain gold brooch, leather strap bracelet holding small watch, and on the third finger of left hand a marquise ring consisting of one large diamond, surrounded with twelve rubies. Was last seen about ten o'clock on the morning of the 20th leaving Langford Hall Park for the high road leading to Langford Cross. The above reward will be paid to anyone giving such information as will lead to the young lady's restoration to her home; or portions of the reward, according to the value of the information received. All communications to be addressed to the Chief Inspector, Police Station, Langford Cross."
 
 ===Chinese===
-"好了，布鲁克小姐，要是这桩案子还激不起您的热忱，那我就不知道还有什么能了，"戴尔先生说道。说着，他拿起书桌上放着的一张告示，朗声念道：
+“好了，布鲁克小姐，要是这桩案子还激不起您的热忱，那我就不知道还有什么能了，”戴尔先生说道。说着，他拿起书桌上放着的一张告示，朗声念道：
 
-"悬赏五百英镑。——自九月二十日，星期一起失踪：伊雷娜（Irené），理查德·戈尔丁（Richard Golding）之独女，家住莱斯特郡（Leicestershire）朗福德克罗斯（Langford Cross）朗福德庄（Langford Hall）。年十八，身高五英尺七英寸；深色头发、深色眼眸，肤色微现橄榄，五官纤巧；离家时所穿为深蓝色哔叽外出裙服，头戴缀奶白色缎带的白草编水手帽。所佩饰物：素金胸针一枚、系有小块手表的皮带手镯一只，左手无名指上戴一枚椭圆戒（marquise ring），中央一颗大钻石，四周环镶十二颗红宝石。最后被人见到，是在二十日上午十时前后，正离开朗福德庄园，走向通往朗福德克罗斯的大路。凡提供线索、使该年轻女士得以归家者，将获上述全额赏金；亦可按所提供线索之价值，支取部分赏金。一切来函请寄：朗福德克罗斯警察局，警长收。"
+“悬赏五百英镑。——自九月二十日，星期一起失踪：伊雷娜（Irené），理查德·戈尔丁（Richard Golding）之独女，家住莱斯特郡（Leicestershire）朗福德克罗斯（Langford Cross）朗福德庄（Langford Hall）。年十八，身高五英尺七英寸；深色头发、深色眼眸，肤色微现橄榄，五官纤巧；离家时所穿为深蓝色哔叽外出裙服，头戴缀奶白色缎带的白草编水手帽。所佩饰物：素金胸针一枚、系有小块手表的皮带手镯一只，左手无名指上戴一枚椭圆戒（marquise ring），中央一颗大钻石，四周环镶十二颗红宝石。最后被人见到，是在二十日上午十时前后，正离开朗福德庄园，走向通往朗福德克罗斯的大路。凡提供线索、使该年轻女士得以归家者，将获上述全额赏金；亦可按所提供线索之价值，支取部分赏金。一切来函请寄：朗福德克罗斯警察局，警长收。”
 
 ===Original===
 "Was last seen on the 20th of September!" exclaimed Loveday, as Mr. Dyer finished reading. "Why, that is ten days ago! Do you mean to tell me that the reward has not stimulated the energies of the local police and long ago put them on the traces of the missing girl?"
@@ -4592,9 +4619,9 @@ Here Loveday produced her notebook and read from it as follows:
 "It has stimulated their energies, not a doubt, for the local papers teem with accounts of the way in which the whole country about Langford has been turned upside down generally. Every river, far and near has been dragged; every wood scoured; every railway official at every station for miles round has been driven nearly mad with persistent cross-questioning. But all to no purpose. The affair remains as great a mystery as ever. The girl, as the handbill says, was seen leaving the Park for the high road by some children who chanced to be passing, but after that she seems to have disappeared as completely as if the earth had opened to receive her."
 
 ===Chinese===
-"最后一次见到她，竟还是九月二十号那天！"戴尔先生一念完，洛芙迪便失声叫道。"哎呀，那已经是十天前了！莫非您要告诉我，这笔赏金竟没能激起当地警方的干劲，让他们早早循着线索把失踪的姑娘找回来？"
+“最后一次见到她，竟还是九月二十号那天！”戴尔先生一念完，洛芙迪便失声叫道。“哎呀，那已经是十天前了！莫非您要告诉我，这笔赏金竟没能激起当地警方的干劲，让他们早早循着线索把失踪的姑娘找回来？”
 
-"干劲倒确是激起出来了，这毋庸怀疑，因为本地报纸上满是种种报道，说朗福德一带整个乡野如何被翻了个人仰马翻。远近每一条河都被捞过，每一片树林都被梳过，方圆几英里内每一个车站上的铁路人员，都被没完没了的反复盘问逼得快要发疯。可全然无济于事。这桩案子至今仍是个天大的谜。正如告示所言，有几个孩子碰巧路过，看见姑娘离开庄园走向大路，可自那以后，她便消失得彻彻底底，仿佛大地裂开一道口子把她吞了下去。"
+“干劲倒确是激起出来了，这毋庸怀疑，因为本地报纸上满是种种报道，说朗福德一带整个乡野如何被翻了个人仰马翻。远近每一条河都被捞过，每一片树林都被梳过，方圆几英里内每一个车站上的铁路人员，都被没完没了的反复盘问逼得快要发疯。可全然无济于事。这桩案子至今仍是个天大的谜。正如告示所言，有几个孩子碰巧路过，看见姑娘离开庄园走向大路，可自那以后，她便消失得彻彻底底，仿佛大地裂开一道口子把她吞了下去。”
 
 ===Original===
 "Cannot her own people suggest any possible motive for her thus suddenly leaving home?"
@@ -4602,9 +4629,9 @@ Here Loveday produced her notebook and read from it as follows:
 "It appears not; they seem absolutely incapable of assigning any reason whatever for her extraordinary conduct. This morning I received a letter from Inspector Ramsay, asking me to get you to take up the case. Mr. Golding will not have the slightest objection to your staying at the Hall and thoroughly investigating the matter. Ramsay says it is just possible that they have concentrated too much attention on the search outside the house, and that a promising field for investigation may lie within."
 
 ===Chinese===
-"她自家人就一点都猜不出她这般突然离家的缘由吗？"
+“她自家人就一点都猜不出她这般突然离家的缘由吗？”
 
-"看来猜不出；对她这般异乎寻常的举动，他们似乎完全说不出半点理由。今早我收到拉姆齐巡官（Inspector Ramsay）的一封信，求我请你接手此案。戈尔丁先生对于你住进庄园、彻底调查此事，绝不会有一丝一毫的异议。拉姆齐说，他们也许把注意力过多地集中在了宅子外面的搜寻上，而大有可为的调查方向，说不定正藏在宅子里面。"
+“看来猜不出；对她这般异乎寻常的举动，他们似乎完全说不出半点理由。今早我收到拉姆齐巡官（Inspector Ramsay）的一封信，求我请你接手此案。戈尔丁先生对于你住进庄园、彻底调查此事，绝不会有一丝一毫的异议。拉姆齐说，他们也许把注意力过多地集中在了宅子外面的搜寻上，而大有可为的调查方向，说不定正藏在宅子里面。”
 
 ===Original===
 "They should have thought of that before," said Loveday sharply. "I hope you declined the case. Here's the country inspector to the backbone! He'll keep a case in his own hands so long as there's a chance of success; then, when it becomes practically hopeless, hand it over to you just to keep his own failure in countenance by yours."
@@ -4614,11 +4641,12 @@ Here Loveday produced her notebook and read from it as follows:
 "After ten days!" interrupted Miss Brooke, "when the house has settled down into routine, and everyone has his story cut and dried, and all sorts of small details have been falsified or smudged over! Criminal cases are like fevers; they should be taken in hand within twenty-four hours."
 
 ===Chinese===
-"他们早该想到这一层了，"洛芙迪语气尖利地说。"我盼着你回绝了这案子。这可真是地道的乡村巡官做派！只要还有一线成功的指望，他就把案子死死攥在自己手里；等到实在毫无希望了，才转手交给你，无非是想拿你的成功来给自己的失败遮遮脸罢了。"
 
-"是——啊，"戴尔先生慢吞吞地说，"我想就是这么回事。不过话又说回来，近来生意清淡——开销又大——要是你觉得还有一线哪怕是蛛丝马迹的希望——"
+“他们早该想到这一层了，”洛芙迪语气尖利地说。“我盼着你回绝了这案子。这可真是地道的乡村巡官做派！只要还有一线成功的指望，他就把案子死死攥在自己手里；等到实在毫无希望了，才转手交给你，无非是想拿你的失败来给自己的失败作个伴儿罢了。”
 
-"都过去十天了！"布鲁克小姐打断他，"宅子里早已安于日常，人人都把说辞编得滴水不漏，种种细枝末节不是被篡改就是被糊弄过去了！刑案这东西就跟发烧一样，必须在二十四小时之内着手才好。"
+“是——啊，”戴尔先生慢吞吞地说，“我想就是这么回事。不过话又说回来，近来生意清淡——开销又大——要是你觉得还有一线哪怕是蛛丝马迹的希望——”
+
+“都过去十天了！”布鲁克小姐打断他，“宅子里早已安于日常，人人都把说辞编得滴水不漏，种种细枝末节不是被篡改就是被糊弄过去了！刑案这东西就跟发烧一样，必须在二十四小时之内着手才好。”
 
 ===Original===
 "Yes, I know," said Mr. Dyer irritably, "but still, as I said before, business is slack—"
@@ -4630,13 +4658,13 @@ Mr. Dyer's temper grew serene again.
 "He is a very wealthy man," he answered, "an Australian merchant; came over to England about a dozen years ago, and settled down at Langford Hall. He had, however, been living in Italy for some six or seven years previously. On his way home from Australia he did Italy, as so many Australians do, fell in love with a pretty girl, whom he met at Naples, and married her, and by her had this one child, Irené, who is causing such a sensation at the present moment."
 
 ===Chinese===
-"是，我知道，"戴尔先生有些不耐烦地说，"可是，就像我方才说的，生意清淡——"
+“是，我知道，”戴尔先生有些不耐烦地说，“可是，就像我方才说的，生意清淡——”
 
-"罢了，既然非去不可，那就去，没什么好说的了，"洛芙迪认命似的说。"我不过是说，为了事务所的体面，你当初要是回绝了这么一桩毫无希望的案子就好了。跟我讲讲这位理查德·戈尔丁先生吧，他是什么人、做什么的。"
+“罢了，既然非去不可，那就去，没什么好说的了，”洛芙迪认命似的说。“我不过是说，为了事务所的体面，你当初要是回绝了这么一桩毫无希望的案子就好了。跟我讲讲这位理查德·戈尔丁先生吧，他是什么人、做什么的。”
 
 戴尔先生的脾气又和缓下来。
 
-"他是个极有钱的人，"他答道，"做澳大利亚买卖的商人；大约十二年前来到英国，在朗福德庄安顿下来。不过在那之前，他先是在意大利住了六七年。他从澳大利亚回程时，像许多澳大利亚人那样顺道游历了意大利，在那不勒斯（Naples）结识了一位漂亮姑娘，爱上了她，娶她为妻，与她生下了这一个孩子——伊雷娜，正是眼下闹出这么大动静的这位。"
+“他是个极有钱的人，”他答道，“做澳大利亚买卖的商人；大约十二年前来到英国，在朗福德庄安顿下来。不过在那之前，他先是在意大利住了六七年。他从澳大利亚回程时，像许多澳大利亚人那样顺道游历了意大利，在那不勒斯（Naples）结识了一位漂亮姑娘，爱上了她，娶她为妻，与她生下了这一个孩子——伊雷娜，正是眼下闹出这么大动静的这位。”
 
 ===Original===
 "Is this Italian wife living?"
@@ -4648,13 +4676,13 @@ Mr. Dyer's temper grew serene again.
 "Such is the fact. From all accounts she and her future stepmother did not get on at all well together. Miss Irené has a very hasty, imperious temper, and Mrs. Greenhow seems to have been quite incapable of holding her own with her. She was to have left the hall this month to make her preparations for the approaching wedding; the young lady's disappearance, however, has naturally brought matters to a standstill."
 
 ===Chinese===
-"这位意大利太太还在世吗？"
+“这位意大利太太还在世吗？”
 
-"不在了，她就在戈尔丁先生来英国之前去世了。他至今尚未续弦，不过听说正打算这么做。他有意使之成为第二任戈尔丁夫人的，是位格林豪太太（Mrs. Greenhow），一位寡妇，过去一年里一直替他照管女儿、做他宅子里的管家。"
+“不在了，她就在戈尔丁先生来英国之前去世了。他至今尚未续弦，不过听说正打算这么做。他有意使之成为第二任戈尔丁夫人的，是位格林豪太太（Mrs. Greenhow），一位寡妇，过去一年里一直替他照管女儿、做他宅子里的管家。”
 
-"伊雷娜小姐对于要有一位继母这事，怕是不会太乐意吧。"
+“伊雷娜小姐对于要有一位继母这事，怕是不会太乐意吧。”
 
-"事实正是如此。据种种说法，她与未来的继母相处得极不融洽。伊雷娜小姐脾气急躁、专横任性，而格林豪太太似乎完全拿她没办法。这位太太本月本就要离开庄园，去为即将到来的婚礼做种种准备；然而这位年轻小姐的失踪，自然让一切都没法进行了。"
+“事实正是如此。据种种说法，她与未来的继母相处得极不融洽。伊雷娜小姐脾气急躁、专横任性，而格林豪太太似乎完全拿她没办法。这位太太本月本就要离开庄园，去为即将到来的婚礼做种种准备；然而这位年轻小姐的失踪，自然让一切都没法进行了。”
 
 ===Original===
 "Did Miss Golding take any money away with her, do you know?"
@@ -4666,13 +4694,13 @@ Mr. Dyer's temper grew serene again.
 "Yes; in spite of her quick temper she seems to have been a lovable and most attractive young woman, with her half-Australian half-Italian parentage, and to have turned the heads of all the men in the neighbourhood. Only two, however, appear to have found the slightest favour in her eyes—a certain Lord Guilleroy, who owns nearly all the land for miles round Langford, and a young fellow called Gordon Cleeve, the only son of Sir Gordon Cleeve, a wealthy baronet. The girl seems to have coquetted pretty equally with these two; then suddenly, for some reason or other, she gives Mr. Cleeve to understand that his attentions are distasteful to her, and gives unequivocal encouragement to Lord Guilleroy. Gordon Cleeve does not sit down quietly under this treatment. He threatens to shoot first his rival, then himself, then Miss Golding; finally, does none of these three things, but starts off on a three years' journey round the world."
 
 ===Chinese===
-"你可知戈尔丁小姐离家时有没有带走钱？"
+“你可知戈尔丁小姐离家时有没有带走钱？”
 
-"唉，这一点似乎谁也说不准。戈尔丁先生给她一笔宽裕的零用钱，也从不要她报账。有时一个季度过完，她钱袋还鼓鼓囊囊的，有时季度的支票兑现还不到一星期，钱袋就空了。这一条最要紧的关节，我怕你只能在没有确切消息的情况下将就了。"
+“唉，这一点似乎谁也说不准。戈尔丁先生给她一笔宽裕的零用钱，也从不要她报账。有时一个季度过完，她钱袋还鼓鼓囊囊的，有时季度的支票兑现还不到一星期，钱袋就空了。这一条最要紧的关节，我怕你只能在没有确切消息的情况下将就了。”
 
-"她当然有追求者吧？"
+“她当然有追求者吧？”
 
-"有；别看她脾气急，她似乎是个招人喜爱、极有魅力的年轻女子，凭着她那一半澳洲、一半意大利的血统，把附近一带的男人都搅得神魂颠倒。只不过，似乎只有两位在她眼里稍稍入了眼——一位是吉勒罗伊勋爵（Lord Guilleroy），朗福德方圆几英里内几乎所有的土地都归他所有；另一位是个名叫戈登·克利夫（Gordon Cleeve）的年轻人，是富有的戈登·克利夫爵士（Sir Gordon Cleeve）独子。这姑娘似乎对这两位一视同仁地卖弄风情；后来忽然不知为了什么，她叫克利夫先生明白他的殷勤令她厌烦，却毫不含糊地给吉勒罗伊勋爵以鼓励。戈登·克利夫可不肯善罢甘休。他扬言要先毙了他的情敌，再毙了他自己，最后毙了戈尔丁小姐；到头来，这三件事他一件也没做，倒是动身去作为期三年的环球旅行了。"
+“有；别看她脾气急，她似乎是个招人喜爱、极有魅力的年轻女子，凭着她那一半澳洲、一半意大利的血统，把附近一带的男人都搅得神魂颠倒。只不过，似乎只有两位在她眼里稍稍入了眼——一位是吉勒罗伊勋爵（Lord Guilleroy），朗福德方圆几英里内几乎所有的土地都归他所有；另一位是个名叫戈登·克利夫（Gordon Cleeve）的年轻人，是富有的戈登·克利夫爵士（Sir Gordon Cleeve）独子。这姑娘似乎对这两位一视同仁地卖弄风情；后来忽然不知为了什么，她叫克利夫先生明白他的殷勤令她厌烦，却毫不含糊地给吉勒罗伊勋爵以鼓励。戈登·克利夫可不肯善罢甘休。他扬言要先毙了他的情敌，再毙了他自己，最后毙了戈尔丁小姐；到头来，这三件事他一件也没做，倒是动身去作为期三年的环球旅行了。”
 
 ===Original===
 "Threatens to shoot her; starts off on a journey round the world," summed up Loveday. "Do you know the date of the day on which he left Langford?"
@@ -4684,11 +4712,11 @@ Mr. Dyer's temper grew serene again.
 She did not feel in the best of tempers, and was a little disposed to resent having a case, so to speak, forced upon her under such disadvantageous conditions.
 
 ===Chinese===
-"扬言要毙了她，却又动身去环游世界，"洛芙迪概括道，"你可知他离开朗福德那天是几号？"
+“扬言要毙了她，却又动身去环游世界，”洛芙迪概括道，“你可知他离开朗福德那天是几号？”
 
-"知道，是十九号，也就是戈尔丁小姐失踪的前一天。不过拉姆齐已经一路追查他到了布林迪西（Brindisi），查实他登上了开往亚历山大（Alexandria）的'白金汉号'（*Buckingham*），由此彻底排除了他与本案有任何瓜葛的可能。所以我不劝你朝那个方向去找线索。"
+“知道，是十九号，也就是戈尔丁小姐失踪的前一天。不过拉姆齐已经一路追查他到了布林迪西（Brindisi），查实他登上了开往亚历山大（Alexandria）的‘白金汉号’（*Buckingham*），由此彻底排除了他与本案有任何瓜葛的可能。所以我不劝你朝那个方向去找线索。”
 
-"不论哪个方向，我对找到线索都不抱什么指望，"洛芙迪说着，起身告辞。
+“不论哪个方向，我对找到线索都不抱什么指望，”洛芙迪说着，起身告辞。
 
 她这会儿心情不大好，多少有些不痛快，因为这么一桩案子，可以说是在如此不利的情形下硬塞给她的。
 
@@ -4704,11 +4732,11 @@ His use of the plural number made Loveday turn in the direction of a tall, good-
 ===Chinese===
 她临走时对戴尔先生说的最后那番话，几乎就是将近黄昏时分、她在朗福德克罗斯车站见到拉姆齐巡官时对他说的开场白。拉姆齐是个瘦长干瘪的苏格兰人，沙色头发，说话慢吞吞的。
 
-"我们的希望全寄托在您身上了；盼望您别让我们失望，"他以此作为招呼。
+“我们的希望全寄托在您身上了；盼望您别让我们失望，”他以此作为招呼。
 
-他用的是"我们"这个复数，惹得洛芙迪朝一个高个子、相貌堂堂的男人转过脸去——此人神情格外坦率，正站在巡官肘边。
+他用的是“我们”这个复数，惹得洛芙迪朝一个高个子、相貌堂堂的男人转过脸去——此人神情格外坦率，正站在巡官肘边。
 
-"我是吉勒罗伊勋爵，"这位先生说着上前一步。"可否容我驾车送您去朗福德庄？我的马车就在外头等着。"
+“我是吉勒罗伊勋爵，”这位先生说着上前一步。“可否容我驾车送您去朗福德庄？我的马车就在外头等着。”
 
 ===Original===
 "Thank you; one moment," answered Loveday, again turning to Ramsay. "Now, do you wish," she said, addressing him, "to tell me anything beyond the facts you have already communicated to Mr. Dyer?"
@@ -4716,9 +4744,9 @@ His use of the plural number made Loveday turn in the direction of a tall, good-
 "No-o," answered the inspector, slowly and sententiously. "I would rather not bias your mind in any direction by any theory of mine." ("It would be rather a waste of time to attempt such a thing," thought Loveday.) "The only additional fact I have to mention is one you would see for yourself so soon as you arrived at the Hall, namely, that Mr. Golding is keeping up with great difficulty—in fact, is on the verge of a breakdown. He has not had half an hour's sleep since his daughter left home—a serious thing that for a man at his age."
 
 ===Chinese===
-"多谢；稍等片刻，"洛芙迪答道，又转向拉姆齐。"那么，您可愿，"她对着他说，"在您已经告知戴尔先生的那些情形之外，再跟我说点什么？"
+“多谢；稍等片刻，”洛芙迪答道，又转向拉姆齐。“那么，您可愿，”她对着他说，“在您已经告知戴尔先生的那些情形之外，再跟我说点什么？”
 
-"不——不，"巡官慢条斯理、一本正经地答道。"我可不愿用我自己的什么推断，把您的思路往任何一个方向上带。"（"想办到这种事，倒还真是在浪费时间呢，"洛芙迪心想。）"我唯一要补充的一点，是您一到庄园便自会看出来的——那就是，戈尔丁先生正十分艰难地强撑着，事实上已濒临崩溃。自打女儿离家，他连半个钟头的觉都没睡过——对他这把年纪的人来说，这可不是小事。"
+“不——不，”巡官慢条斯理、一本正经地答道。“我可不愿用我自己的什么推断，把您的思路往任何一个方向上带。”（“想办到这种事，倒还真是在浪费时间呢，”洛芙迪心想。）“我唯一要补充的一点，是您一到庄园便自会看出来的——那就是，戈尔丁先生正十分艰难地强撑着，事实上已濒临崩溃。自打女儿离家，他连半个钟头的觉都没睡过——对他这把年纪的人来说，这可不是小事。”
 
 ===Original===
 Loveday was favourably impressed with Lord Guilleroy. He gave her the idea of being a man of strong commonsense and great energy. His conversation was marked by a certain reserve. Although, however, he evidently declined to wear his heart upon his sleeve, it was easy to see, from a few words that escaped him, that if the search for Miss Golding proved fruitless his whole life would be wrecked.
@@ -4732,7 +4760,7 @@ He did not share Inspector Ramsay's wish not to bias Loveday's mind by any theor
 
 他可不像拉姆齐巡官那样，不愿用自己的推断去影响洛芙迪的判断。
 
-"我要是有什么推断，准保立马就告诉您，"他说着，策马扬鞭，沿着乡间大路疾驰起来；"可我得承认，眼下我对这事脑子里是一片空白。我先后有过不下十来种推断，却不得不一个一个地全都放弃。我挨个儿怀疑过每一个人——克利夫、她亲生父亲（上帝宽恕我！）、她那位准继母，乃至宅子里的仆人们——可情形似乎又一个一个地把他们全都洗脱了。真叫人发懵——真叫人发疯！而最叫人发疯的，是不得不闲着两手坐在这儿，而我本愿意把大地从头到尾搜个遍去找她！"
+“我要是有什么推断，准保立马就告诉您，”他说着，策马扬鞭，沿着乡间大路疾驰起来；“可我得承认，眼下我对这事脑子里是一片空白。我先后有过不下十来种推断，却不得不一个一个地全都放弃。我挨个儿怀疑过每一个人——克利夫、她亲生父亲（上帝宽恕我！）、她那位准继母，乃至宅子里的仆人们——可情形似乎又一个一个地把他们全都洗脱了。真叫人发懵——真叫人发疯！而最叫人发疯的，是不得不闲着两手坐在这儿，而我本愿意把大地从头到尾搜个遍去找她！”
 
 ===Original===
 The country around Langford Hall, like most of the hunting districts in Leicestershire, was as flat as if a gigantic stream-roller had passed over it. The Hall itself was a somewhat imposing Gothic structure, of rough grey stone. Very grey and drear it showed in the autumn landscape as Loveday drove in through the park gates and caught her first glimpse of it between the all but leafless elms that flanked the drive. The equinoctial gales had set in early this year, and heavy rains had helped forward their work of wreckage and destruction. The green sward of the park was near akin to a swamp; and the trout stream that flowed across it at an angle showed swollen to its very banks. The sky was leaden with gathering masses of clouds; a flight of rooks, wheeling low and flapping their black wings, with their mournful cawing, completed the dreariness of the scene.
@@ -4742,7 +4770,7 @@ The country around Langford Hall, like most of the hunting districts in Leiceste
 ===Chinese===
 朗福德庄四周的乡野，正如莱斯特郡大部分猎狐乡一样，平坦得仿佛一台硕大无朋的蒸汽压路机从上面碾过似的。庄园本身是一座颇为气派的哥特式建筑，用粗粝的灰石砌成。在秋日的景色里，它显得那样灰暗、那样萧索——洛芙迪驾车穿过庄园大门，从车道两侧几乎落尽了叶子的榆树间隙里，头一眼瞥见它时便是这般光景。今年的秋分风暴来得格外早，大雨又助长了它们摧折破坏的势头。庄园里碧绿的草坪已近于一片沼泽；斜穿而过的那条鳟鱼溪，涨得与两岸齐平。天空阴沉沉的，堆积着大团大团的云；一群白嘴鸦低低地盘旋着，扑扇着黑色的翅膀，发出凄凉的聒噪，把这景象的萧瑟推到了极致。
 
-"这幅画面，倒正与宅子里的凄凉相映成趣，"洛芙迪心想，"独女的生死尚且不明——甚至无从揣测——那宅子里头，必是一片愁云惨雾吧。"
+“这幅画面，倒正与宅子里的凄凉相映成趣，”洛芙迪心想，“独女的生死尚且不明——甚至无从揣测——那宅子里头，必是一片愁云惨雾吧。”
 
 ===Original===
 As she alighted at the hall door, a magnificent Newfoundland dog came bounding forth. Lord Guilleroy caressed it heartily.
@@ -4756,11 +4784,11 @@ He excused himself from entering the house with Loveday.
 ===Chinese===
 她在门廊前下车时，一条漂亮健壮的纽芬兰犬（Newfoundland dog）蹦跳着迎了出来。吉勒罗伊勋爵热切地抚摸着它。
 
-"这是她的狗，"他解释道。"我们试着让它去追踪女主人，可白费力气——这种狗没有猎犬的鼻子。"
+“这是她的狗，”他解释道。“我们试着让它去追踪女主人，可白费力气——这种狗没有猎犬的鼻子。”
 
 他借故不陪洛芙迪进屋。
 
-"里头活像个墓穴——像座地下墓室；我受不了，"他说。"不，我把马牵回去；"这话是对站在一旁等候的马夫说的。"告诉戈尔丁先生，明早我准过来一趟。"
+“里头活像个墓穴——像座地下墓室；我受不了，”他说。“不，我把马牵回去；”这话是对站在一旁等候的马夫说的。“告诉戈尔丁先生，明早我准过来一趟。”
 
 ===Original===
 Loveday was shown into the library, where Mr. Golding was waiting to receive her. In the circumstances no disguise as to her name and profession had been deemed necessary, and she was announced simply as Miss Brooke from Lynch Court.
@@ -4774,7 +4802,7 @@ Mr. Golding greeted her warmly. One glance at him convinced her that Inspector R
 
 戈尔丁先生热情地向她问好。只消看他一眼，洛芙迪便相信拉姆齐巡官对这位痛失爱女的父亲并无半点夸大。他面容憔悴枯槁，头垂得低低的，嗓音听上去又紧又弱。除了那件填满他心头的唯一一桩事，他似乎什么都说不了。
 
-"我们把全部指望都寄托在您身上了，布鲁克小姐，"他说，"您是我们最后的希望。这下，请告诉我，您并不绝望于能以这样或那样的方式了结这可怕的煎熬。再多一两天，我就要给送进棺材里去了！"
+“我们把全部指望都寄托在您身上了，布鲁克小姐，”他说，“您是我们最后的希望。这下，请告诉我，您并不绝望于能以这样或那样的方式了结这可怕的煎熬。再多一两天，我就要给送进棺材里去了！”
 
 ===Original===
 "Miss Brooke will perhaps like to have some tea, and to rest a little, after her long journey before she begins to talk?" said a lady, at that moment entering the room and advancing towards her. Loveday could only conjecture that this was Mrs. Greenhow, for Mr. Golding was too preoccupied to make any attempt to an introduction.
@@ -4784,11 +4812,11 @@ Mrs. Greenhow was a small, slight woman, with fluffy hair and green-grey eyes. H
 "Cat-tribe!" thought Loveday; "the velvet paw and the hidden claw—the exact antithesis, I should say, to one of Miss Golding's temperament."
 
 ===Chinese===
-"布鲁克小姐远道而来，开谈之前，想必愿意先用点茶、稍事歇息吧？"这时一位女士说着，走进屋来，朝她迎上前去。洛芙迪只能揣测这便是格林豪太太了，因为戈尔丁先生心不在焉，压根儿没顾得上替她们引见。
+“布鲁克小姐远道而来，开谈之前，想必愿意先用点茶、稍事歇息吧？”这时一位女士说着，走进屋来，朝她迎上前去。洛芙迪只能揣测这便是格林豪太太了，因为戈尔丁先生心不在焉，压根儿没顾得上替她们引见。
 
 格林豪太太是个娇小纤细的女人，一头蓬松的软发，一双灰绿色的眼睛。她的嗓音听着像猫在打呼噜，她的眼神却像猫在挠人。
 
-"猫族！"洛芙迪心想，"丝绒般的肉掌，藏着不露的利爪——若叫我猜，这恰恰是与戈尔丁小姐那种性情截然相反的一类人。"
+“猫族！”洛芙迪心想，“丝绒般的肉掌，藏着不露的利爪——若叫我猜，这恰恰是与戈尔丁小姐那种性情截然相反的一类人。”
 
 ===Original===
 Mr. Golding went back to the one subject he had at heart.
@@ -4800,9 +4828,9 @@ Mrs. Greenhow again interposed. "I think, if you don't mind my saying so," she s
 ===Chinese===
 戈尔丁先生又回到他唯一挂心的那桩事上。
 
-"我女儿的相片想必已经给您看过了，"他说，"可我觉得这一幅要像得多。"说着，他指向书桌上方挂着的一幅粉彩画像。画的是个十八岁的大眼睛漂亮姑娘，嘴角带着一种格外甜美的神情。
+“我女儿的相片想必已经给您看过了，”他说，“可我觉得这一幅要像得多。”说着，他指向书桌上方挂着的一幅粉彩画像。画的是个十八岁的大眼睛漂亮姑娘，嘴角带着一种格外甜美的神情。
 
-格林豪太太又插了进来。"我想，要是我这么说您不介意的话，"她道，"您若是让布鲁克小姐以为那就是亲爱的蕾妮（René）毫厘不差的画像，多少会把她引入歧途。我虽疼爱这好姑娘，"她转向洛芙迪，"却不得不承认，人们难得——简直从不——见她脸上露出这般甜美的神情。"
+格林豪太太又插了进来。“我想，要是我这么说您不介意的话，”她道，“您若是让布鲁克小姐以为那就是亲爱的蕾妮（René）毫厘不差的画像，多少会把她引入歧途。我虽疼爱这好姑娘，”她转向洛芙迪，“却不得不承认，人们难得——简直从不——见她脸上露出这般甜美的神情。”
 
 ===Original===
 Mr. Golding frowned, and sharply changed the subject.
@@ -4818,13 +4846,13 @@ Loveday parried the question.
 ===Chinese===
 戈尔丁先生皱起眉头，生硬地岔开了话头。
 
-"告诉我，布鲁克小姐，"他说，"案情呈交到您面前时，您的头一个印象是什么？我听人说，您的头一个印象向来是万无一失的。"
+“告诉我，布鲁克小姐，”他说，“案情呈交到您面前时，您的头一个印象是什么？我听人说，您的头一个印象向来是万无一失的。”
 
 洛芙迪避开了这个问题。
 
-"我眼下还不敢说已经掌握了全部情形，"她答道。"有一两个问题我特别想问——您若觉得它们与手头这案子扯不上什么关系，还请多多见谅。头一件，我想知道，令爱与戈登·克利夫先生之间，可曾有过什么正式的道别？"
+“我眼下还不敢说已经掌握了全部情形，”她答道。“有一两个问题我特别想问——您若觉得它们与手头这案子扯不上什么关系，还请多多见谅。头一件，我想知道，令爱与戈登·克利夫先生之间，可曾有过什么正式的道别？”
 
-"我想没有。他俩之间突然冷淡下来，那年轻人走的时候，连跟我握个手都没有。"
+“我想没有。他俩之间突然冷淡下来，那年轻人走的时候，连跟我握个手都没有。”
 
 ===Original===
 "I fear an irreparable breach has occurred between the Cleeves and yourself on account of dear René's extraordinary treatment of Gordon," said Mrs. Greenhow sweetly.
@@ -4836,13 +4864,13 @@ Loveday parried the question.
 "Which she tossed unopened into the fire," finished Mr. Golding.
 
 ===Chinese===
-"亲爱的蕾妮那样怠慢戈登，怕是叫克利夫一家和您之间生出了一段无可挽回的嫌隙吧，"格林豪太太甜甜地说。
+“亲爱的蕾妮那样怠慢戈登，怕是叫克利夫一家和您之间生出了一段无可挽回的嫌隙吧，”格林豪太太甜甜地说。
 
-"根本没有什么怠慢，"戈尔丁先生说，这会儿几乎要动怒了。"我女儿和克利夫先生一直是好朋友——仅止于此，我向您保证——直到有一天，蕾妮瞧见他残忍地鞭打他的一条塞特犬，自那以后她就不理他了——说什么也不肯再跟他往来。"
+“根本没有什么怠慢，”戈尔丁先生说，这会儿几乎要动怒了。“我女儿和克利夫先生一直是好朋友——仅止于此，我向您保证——直到有一天，蕾妮瞧见他残忍地鞭打他的一条塞特犬，自那以后她就不理他了——说什么也不肯再跟他往来。”
 
-"马达莱娜（Maddalena）告诉过拉姆齐巡官，"格林豪太太依旧甜甜地说，"戈登·克利夫离开朗福德的前一天傍晚，亲爱的蕾妮收到了他写的一张便条——"
+“马达莱娜（Maddalena）告诉过拉姆齐巡官，”格林豪太太依旧甜甜地说，“戈登·克利夫离开朗福德的前一天傍晚，亲爱的蕾妮收到了他写的一张便条——”
 
-"她连拆都没拆，就扔进了火里，"戈尔丁先生接过去把话补完。
+“她连拆都没拆，就扔进了火里，”戈尔丁先生接过去把话补完。
 
 ===Original===
 "Who is Maddalena?" interrupted Loveday.
@@ -4856,15 +4884,15 @@ Loveday parried the question.
 "Maddalena is not generally either one or the other," said Mr. Golding deprecatingly; "but just now she is a little unlike herself. The truth is, all the servants have been a little too rigorously cross-examined by the police on matters of which they could have absolutely no knowledge, and Ramsay made such a dead set at Lena that the girl felt herself insulted, grew sullen, and refused to open her lips."
 
 ===Chinese===
-"马达莱娜是谁？"洛芙迪插嘴问。
+“马达莱娜是谁？”洛芙迪插嘴问。
 
-"我女儿的女仆。十二年前我把她从那不勒斯带过来做奶娘，蕾妮渐渐长大，她自然而然也就接着做了蕾妮的女仆。她是个好心肠、忠心耿耿的人；她姨妈当初就是蕾妮母亲的奶娘。"
+“我女儿的女仆。十二年前我把她从那不勒斯带过来做奶娘，蕾妮渐渐长大，她自然而然也就接着做了蕾妮的女仆。她是个好心肠、忠心耿耿的人；她姨妈当初就是蕾妮母亲的奶娘。”
 
-"在我住在此处期间，可否让马达莱娜拨过来伺候我？"洛芙迪转向格林豪太太问道。
+“在我住在此处期间，可否让马达莱娜拨过来伺候我？”洛芙迪转向格林豪太太问道。
 
-"当然可以，只要您愿意。不过我提醒您，她这会儿心情可不大好，十有八九会沉着脸、不情不愿的，"那位太太答道。
+“当然可以，只要您愿意。不过我提醒您，她这会儿心情可不大好，十有八九会沉着脸、不情不愿的，”那位太太答道。
 
-"马达莱娜平日里既不沉脸也不别扭，"戈尔丁先生不以为然地说，"只是眼下她有点不像平常的自己。实情是，所有的仆人都被警方盘问得太狠了些，问的又都是他们绝不可能知道的事，而拉姆齐偏偏死盯着莉娜（Lena）不放，弄得那姑娘觉得自己受了辱，便沉下脸来，闭口不说话了。"
+“马达莱娜平日里既不沉脸也不别扭，”戈尔丁先生不以为然地说，“只是眼下她有点不像平常的自己。实情是，所有的仆人都被警方盘问得太狠了些，问的又都是他们绝不可能知道的事，而拉姆齐偏偏死盯着莉娜（Lena）不放，弄得那姑娘觉得自己受了辱，便沉下脸来，闭口不说话了。”
 
 ===Original===
 "She must be handled judiciously. I suppose she was brokenhearted when Miss Golding did not return from her morning's walk?"
@@ -4878,13 +4906,13 @@ Mr. Golding tore it open, and, in a trembling voice, read aloud as follows:
 The telegram was dated from Paris, and was from M. Dulau, of the Paris police. Mr. Golding's agitation was pitiable.
 
 ===Chinese===
-"对她可得拿捏好分寸。戈尔丁小姐早晨出去散步一直没回来，她想必伤心欲绝吧？"
+“对她可得拿捏好分寸。戈尔丁小姐早晨出去散步一直没回来，她想必伤心欲绝吧？”
 
 话没答上来，因为一个仆人手里拿着电报走了进来。
 
 戈尔丁先生一把撕开，用发抖的声音朗声念道：
 
-"昨日有人于香榭丽舍（Champs Élysées）见一女子，形貌与令爱相符，然未及扣留便已不见踪影。请留意福克斯通（Folkestone）与多佛（Dover）之抵埠人员。"
+“昨日有人于香榭丽舍（Champs Élysées）见一女子，形貌与令爱相符，然未及扣留便已不见踪影。请留意福克斯通（Folkestone）与多佛（Dover）之抵埠人员。”
 
 电报发自巴黎（Paris），拍发者是巴黎警方的迪洛先生（M. Dulau）。戈尔丁先生的激动之状，实在令人怜悯。
 
@@ -4898,13 +4926,13 @@ Mr. Golding sank back in his chair, trembling from head to foot.
 "I think you are right," he said faintly. "I might break down and lose a possible chance."
 
 ===Chinese===
-"老天爷！竟有这可能？"他叫道，一手按住额头，仿佛遭了重击。"我这就动身去多佛——不，我想是去巴黎，马上就走。"他摇摇晃晃地站起身，神情迷乱茫然地四下张望。他这副样子，大可以说要去启程奔向月亮或是北极星了。
+“老天爷！竟有这可能？”他叫道，一手按住额头，仿佛遭了重击。“我这就动身去多佛——不，我想是去巴黎，马上就走。”他摇摇晃晃地站起身，神情迷乱茫然地四下张望。他这副样子，大可以说要去启程奔向月亮或是北极星了。
 
-"恕我直言，"洛芙迪说，"这封电报交由拉姆齐巡官去办才妥当。该立刻给他送去。"
+“恕我直言，”洛芙迪说，“这封电报交由拉姆齐巡官去办才妥当。该立刻给他送去。”
 
 戈尔丁先生颓然坐回椅中，从头到脚都在发抖。
 
-"我想您说得对，"他有气无力地说，"我若去了，只怕要撑不住，反倒错失一个可能的机会。"
+“我想您说得对，”他有气无力地说，“我若去了，只怕要撑不住，反倒错失一个可能的机会。”
 
 ===Original===
 Then he turned once more to the man, who stood waiting for orders, and desired him to take the fastest horse to the stables and ride at once with the telegram to the Inspector.
@@ -4916,9 +4944,9 @@ Then he turned once more to the man, who stood waiting for orders, and desired h
 ===Chinese===
 于是他又转向那个站着等候吩咐的仆人，命他去马厩牵上最快的一匹马，立刻带着电报骑去见巡官。
 
-"还有，"他补上一句，"回来路上顺道去一趟城堡，见着吉勒罗伊勋爵，把这消息告诉他。"他转过一张恳求的脸朝向洛芙迪。"这是好消息——您也觉得这是好消息，是不是？"他可怜巴巴地问。
+“还有，”他补上一句，“回来路上顺道去一趟城堡，见着吉勒罗伊勋爵，把这消息告诉他。”他转过一张恳求的脸朝向洛芙迪。“这是好消息——您也觉得这是好消息，是不是？”他可怜巴巴地问。
 
-"可不能太把它当真，是不是？"格林豪太太说，"您也瞧见了，空欢喜已经有过那么许多回了——要是我能用这个词的话。"——这话是对洛芙迪说的。——"上礼拜就有三次，从国内各处拍来电报，说瞧见了亲爱的蕾妮——一会儿在这儿，一会儿在那儿，我想这世上想必有不少跟她相像的姑娘在外头四处游荡吧。"
+“可不能太把它当真，是不是？”格林豪太太说，“您也瞧见了，空欢喜已经有过那么许多回了——要是我能用这个词的话。”——这话是对洛芙迪说的。——“上礼拜就有三次，从国内各处拍来电报，说瞧见了亲爱的蕾妮——一会儿在这儿，一会儿在那儿，我想这世上想必有不少跟她相像的姑娘在外头四处游荡吧。”
 
 ===Original===
 "The dress has something to do with it, no doubt," answered Loveday; "it is not a very distinctive one. Still, we must hope for the best. It is possible, of course, that at this very moment the young lady may be on her way home with a full explanation of what has seemed extraordinary conduct on her part. Now, if you will allow me, I will go to my room. And will you please give the order that Maddalena shall follow me there as quickly as possible?"
@@ -4928,11 +4956,11 @@ Loveday's thoughts were very busy when, in the quietude of her own room, she san
 "That man would be one to depend on in an emergency," she said to herself, allowing her thoughts to dwell a little longer upon Lord Guilleroy than upon the others. "He has, I should say, a good head on his shoulders and—"
 
 ===Chinese===
-"这里头跟衣着不无关系，那是肯定的，"洛芙迪答道，"她那身打扮并不怎么显眼。不过，我们总得往好处想。当然，也许此时此刻，这位年轻小姐正走在回家的路上，随身带着对那番看似离奇的举动的完满解释呢。那么，要是您允许，我这就回房去了。还烦您吩咐一声，让马达莱娜尽快到我房里来？"
+“这里头跟衣着不无关系，那是肯定的，”洛芙迪答道，“她那身打扮并不怎么显眼。不过，我们总得往好处想。当然，也许此时此刻，这位年轻小姐正走在回家的路上，随身带着对那番看似离奇的举动的完满解释呢。那么，要是您允许，我这就回房去了。还烦您吩咐一声，让马达莱娜尽快到我房里来？”
 
 洛芙迪在自家房中的静谧里，坐进壁炉旁的一张安乐椅时，心思转得飞快。她当初极不情愿地接手的这桩案子，此刻开始显出几分别有意趣的曲折来了。她把这一出小戏里的各色人物在脑中一一过了一遍——她只能盼望它莫要以悲剧收场。那心碎的父亲；那带着猫一般习性的准继母；那忠心的女仆；那性情暴戾的情人；那相貌坦荡、精力充沛的一位——每一个人依次领受了她的一番端详。
 
-"那样一个男人，遇着紧要关头是大可倚仗的，"她自言自语，让心思在吉勒罗伊勋爵身上比旁人多停留了一会儿。"他这人，依我看，肩膀上头顶着一个管用的好脑袋，而且——"
+“那样一个男人，遇着紧要关头是大可倚仗的，”她自言自语，让心思在吉勒罗伊勋爵身上比旁人多停留了一会儿。“他这人，依我看，肩膀上头顶着一个管用的好脑袋，而且——”
 
 ===Original===
 But here a tap-tap at the door brought her thinking to a standstill, and in response to her "come in" the door opened and the maid Lena entered.
@@ -4946,15 +4974,16 @@ Loveday felt that she must be taken in hand at once.
 "Yes, madame." This in a slow, sullen one.
 
 ===Chinese===
-可就在这时，门上一阵笃笃的轻敲打断了她的思绪，她应了一声"进来"，门开了，女仆莉娜走了进来。
 
-她是个高挑的黑眼睛、深肤色女人，约莫三十岁，穿一身素净的黑料子衣裙。十二年的英国家居生活已大大磨去了她身上那一国人外在的痕迹；一支别住一大绺盘发的金色匕首形发簪，加上右手中指上一枚厚重的罗马式浮雕戒指，几乎是她与寻常英国太太家贴身女仆仅有的不同之处。平日里她或许总带着一副和悦含笑的神情。可这会儿，她脸上却罩着一层阴沉的怒色，明明白白地像言语一般宣告着："我是万分不情愿地到这儿来的，而且打算把这份差事办得最最不情愿。"
+可就在这时，门上一阵笃笃的轻敲打断了她的思绪，她应了一声“进来”，门开了，女仆莉娜走了进来。
+
+她是个高挑的黑眼睛、深肤色女人，约莫三十岁，穿一身素净的黑料子衣裙。十二年的英国家居生活已大大磨去了她身上那一国人外在的痕迹；一支别住一大绺盘发的金色匕首形发簪，加上右手无名指上一枚厚重的罗马式浮雕戒指，几乎是她与寻常英国太太家贴身女仆仅有的不同之处。平日里她或许总带着一副和悦含笑的神情。可这会儿，她脸上却罩着一层阴沉的怒色，明明白白地像言语一般宣告着：“我是万分不情愿地到这儿来的，而且打算把这份差事办得最最不情愿。”
 
 洛芙迪觉得，此人非得立刻下手拿捏不可。
 
-"你是戈尔丁小姐的女仆吧？"她用一种短促、尖利的口气说。
+“你是戈尔丁小姐的女仆吧？”她用一种短促、尖利的口气说。
 
-"是的，夫人。"这一声答得又慢又沉。
+“是的，夫人。”这一声答得又慢又沉。
 
 ===Original===
 "Very well. Kindly unstrap that portmanteau and open my dressing-bag. I am glad you are to wait upon me while I am here. I don't suppose you ever before in your life acted maid to a lady detective?"
@@ -4968,15 +4997,16 @@ Lena, on her knees unstrapping the portmanteau, started and looked up.
 "How does madame know that?" she asked, Loveday pointed to the cameo ring on her third finger. "I only guessed at such a possibility," she answered. "Well, now, Lena, I am going to make you an offer. I will give you fifty pounds—fifty, remember, in English gold—if you will procure for me certain information that I require in the prosecution of my work here."
 
 ===Chinese===
-"很好。劳驾解开那只旅行箱的皮带，把我的梳妆袋打开。你能在我住这儿的时候伺候我，我很高兴。我猜，你这辈子怕是还没给一位女侦探做过贴身女仆吧？"
 
-"没有过，夫人。"这一声比先前还要沉郁。
+“很好。劳驾解开那只旅行箱的皮带，把我的梳妆袋打开。你能在我住这儿的时候伺候我，我很高兴。我猜，你这辈子怕是还没给一位女侦探做过贴身女仆吧？”
 
-"啊，这对你将是桩新鲜经历，我也盼着它能成为一桩有赚头的经历。告诉我，你可是攒着钱准备成家？"
+“没有过，夫人。”这一声比先前还要沉郁。
+
+“啊，这对你将是桩新鲜经历，我也盼着它能成为一桩有赚头的经历。告诉我，你可是攒着钱准备成家？”
 
 莉娜正跪着解旅行箱的皮带，闻言一惊，抬起头来。
 
-"夫人怎么知道的？"她问。洛芙迪指了指她中指上那枚浮雕戒指。"我不过是猜着有这种可能罢了，"她答道，"好啦，莉娜，眼下我要跟你做一桩交易。我给你五十英镑——记住，五十，实打实的英国金币——只要你肯替我弄到某些我在此处办事所需要的情况。"
+“夫人怎么知道的？”她问。洛芙迪指了指她无名指上那枚浮雕戒指。“我不过是猜着有这种可能罢了，”她答道，“好啦，莉娜，眼下我要跟你做一桩交易。我给你五十英镑——记住，五十，实打实的英国金币——只要你肯替我弄到某些我在此处办事所需要的情况。”
 
 ===Original===
 The sullen look on Lena's face deepened.
@@ -4992,13 +5022,13 @@ The sullen look on Lena's face gave place to one of intense, unutterable relief.
 ===Chinese===
 莉娜脸上的阴沉之色更深了。
 
-"我是这宅子里的仆人，"她答道，把身子伏得更低，凑近旅行箱；"即便为了英国金币，我也不出卖这宅子的秘密。"
+“我是这宅子里的仆人，”她答道，把身子伏得更低，凑近旅行箱；“即便为了英国金币，我也不出卖这宅子的秘密。”
 
-"可我要买的，并非你东家宅子里的秘密——不，也不是任何旁人的秘密；我只不过要你替我弄到某些情况罢了，那些情况，要是我到得早一些，本可以轻而易举地自己弄到手。而我要的情况，与宅子里的任何人都无干，倒是与宅子外头的一个人有关——戈登·克利夫先生。"
+“可我要买的，并非你东家宅子里的秘密——不，也不是任何旁人的秘密；我只不过要你替我弄到某些情况罢了，那些情况，要是我到得早一些，本可以轻而易举地自己弄到手。而我要的情况，与宅子里的任何人都无干，倒是与宅子外头的一个人有关——戈登·克利夫先生。”
 
 莉娜脸上那层阴沉，顿时化作了一种浓烈得无法言说的释然。
 
-"戈登·克利夫先生！"她重复道，"噢——为了五十英镑，我保准能给夫人弄来不少关于他的消息；戈登爵士府上几个仆人我认得的。克利夫先生的贴身男仆陪着他动身去环游世界了，那男仆的母亲，我也认识。"
+“戈登·克利夫先生！”她重复道，“噢——为了五十英镑，我保准能给夫人弄来不少关于他的消息；戈登爵士府上几个仆人我认得的。克利夫先生的贴身男仆陪着他动身去环游世界了，那男仆的母亲，我也认识。”
 
 ===Original===
 "Good. So, then, it is a bargain. Now, Lena, tell me truly, is this Mr. Cleeve a great favourite with you?"
@@ -5010,13 +5040,13 @@ The sullen look on Lena's face gave place to one of intense, unutterable relief.
 "I will do my best, madame."
 
 ===Chinese===
-"好。那么，这就说定了。现在，莉娜，你老老实实告诉我，这位克利夫先生可是你十分中意的人？"
+“好。那么，这就说定了。现在，莉娜，你老老实实告诉我，这位克利夫先生可是你十分中意的人？”
 
-"我中意他！啊，老天不容，夫人！我从来就不喜欢他；从前我替蕾妮小姐送他那许多花和便条过去时，总跟她说：'别理他，这人残忍——心地坏。'"
+“我中意他！啊，老天不容，夫人！我从来就不喜欢他；从前我替蕾妮小姐送他那许多花和便条过去时，总跟她说：‘别理他，这人残忍——心地坏。’”
 
-"啊，是这样；我一提他的名字，你脸上就把这些全写出来了。眼下我要你头一件替我办的事，是查清楚这个年轻人待在朗福德的最后一天是怎么过的。我要你把他在本月十八号那天的所作所为给我带一份禀报来——越详尽越好。"
+“啊，是这样；我一提他的名字，你脸上就把这些全写出来了。眼下我要你头一件替我办的事，是查清楚这个年轻人待在朗福德的最后一天是怎么过的。我要你把他在本月十八号那天的所作所为给我带一份禀报来——越详尽越好。”
 
-"我尽力而为，夫人。"
+“我尽力而为，夫人。”
 
 ===Original===
 "Very good. Now, there is something else. Would you be greatly surprised if I told you that the young man did not sail in the *Buckingham* from Brindisi as is generally supposed?"
@@ -5032,17 +5062,17 @@ A flush of pleasure passed over Lena's face.
 "I will undertake to do so." She pondered a moment, then added a little tentatively, and closely watching Lena's face as she asked the question, "I suppose Miss Golding resembled her mother in appearance—I do not see any likeness between her portrait and her father."
 
 ===Chinese===
-"很好。还有一件事。要是我告诉你，这位年轻人并非如众人所设想的那样，从布林迪西乘'白金汉号'启航的，你会不会大吃一惊？"
+“很好。还有一件事。要是我告诉你，这位年轻人并非如众人所设想的那样，从布林迪西乘‘白金汉号’启航的，你会不会大吃一惊？”
 
-"夫人！拉姆齐巡官可说，他已经查得确凿无疑，克利夫先生是在布林迪西登上的'白金汉号'！"
+“夫人！拉姆齐巡官可说，他已经查得确凿无疑，克利夫先生是在布林迪西登上的‘白金汉号’！”
 
-"啊，登船是一回事；启航可又是另一回事！这下你仔细听着，莉娜，把我接下来说的话听得一字不漏。我每日都盼着收到一些关于这位先生行踪的极要紧的消息，到时候我也许需要一个人说走就走，一接到通知就动身去巴黎，也许是佛罗伦萨，也许是那不勒斯，去核实那些消息：你肯替我跑这一趟吗？——自然，盘缠和一路上详尽的情形，都由我给你备齐。"
+“啊，登船是一回事；启航可又是另一回事！这下你仔细听着，莉娜，把我接下来说的话听得一字不漏。我每日都盼着收到一些关于这位先生行踪的极要紧的消息，到时候我也许需要一个人说走就走，一接到通知就动身去巴黎，也许是佛罗伦萨，也许是那不勒斯，去核实那些消息：你肯替我跑这一趟吗？——自然，盘缠和一路上详尽的情形，都由我给你备齐。”
 
 一抹喜色掠过莉娜的脸。
 
-"肯的，夫人，"她答道，"只要您能替我向东家告下假来。"
+“肯的，夫人，”她答道，“只要您能替我向东家告下假来。”
 
-"这件事我包下了。"她沉吟片刻，又带着几分试探地补了一句，一边紧盯着莉娜的脸色发问，"我想，戈尔丁小姐在长相上像她母亲吧——我从她的画像和她父亲之间，瞧不出半点相像。"
+“这件事我包下了。”她沉吟片刻，又带着几分试探地补了一句，一边紧盯着莉娜的脸色发问，“我想，戈尔丁小姐在长相上像她母亲吧——我从她的画像和她父亲之间，瞧不出半点相像。”
 
 ===Original===
 Lena's sullenness and stateliness had vanished together now, and once upon the topic of her nursling she was the warmhearted, enthusiastic Italian woman once more. She became voluble in her description of her dear Miss René, her beauty, her fascinating ways, which she traced entirely to the Italian blood that flowed in her veins; and anecdote after anecdote she related of the happy time when they lived among the lakes and mountains of her native land.
@@ -5056,7 +5086,7 @@ The room grew dark and darker, while she gossiped apace, and presently the dress
 
 她絮絮地说着，屋里越来越暗，不一会儿，更衣的钟声响遍了整座宅子。
 
-"这会儿把蜡烛点上吧，"洛芙迪从壁炉旁的座上起身说道，"把窗帘放下来，把那萧瑟的秋景挡在外头，瞧得我直打哆嗦！"
+“这会儿把蜡烛点上吧，”洛芙迪从壁炉旁的座上起身说道，“把窗帘放下来，把那萧瑟的秋景挡在外头，瞧得我直打哆嗦！”
 
 ===Original===
 It might well do so. The black clouds had fulfilled their threat, and rain was now dashing in torrents against the panes. A tall sycamore, immediately outside the window, creaked and groaned dismally in response to the wind that came whistling round the corner of the house, and between the swaying and all but leafless elms Loveday could catch a glimpse of the grey, winding trout stream, swollen now to its limits and threatening to overflow its banks.
@@ -5070,7 +5100,7 @@ Dinner that night was in keeping with the gloom that overhung the house within a
 
 那天晚上的晚餐，正与里里外外笼罩着这宅子的阴郁相称；虽说巴黎来的电报似乎透进了一线希望，戈尔丁先生却显然不敢怎样相信它。
 
-"正如格林豪太太所说，'我们已经有过那么多回的失望了，'"他入座时忧伤地说，"那么多假线索——那么多假气味给人放了出去。拉姆齐已经立刻跟布洛涅（Boulogne）和加来（Calais）的警方接上了头，多佛和福克斯通那边也一样。我们只能祷告，但愿能查出点什么名堂来！"
+“正如格林豪太太所说，‘我们已经有过那么多回的失望了，’”他入座时忧伤地说，“那么多假线索——那么多假气味给人放了出去。拉姆齐已经立刻跟布洛涅（Boulogne）和加来（Calais）的警方接上了头，多佛和福克斯通那边也一样。我们只能祷告，但愿能查出点什么名堂来！”
 
 ===Original===
 "And dear Lord Guilleroy," chimed in Mrs. Greenhow, in her soft, purring voice, "has started for Paris immediately. The young man has such a vast amount of energy, and thinks he can do the work of the police better than they can do it for themselves."
@@ -5080,9 +5110,9 @@ Dinner that night was in keeping with the gloom that overhung the house within a
 He had broken off to address these words to the Newfoundland, who, until that moment, had been comfortably stretched on the hearthrug before the fire, but who now had suddenly started to his feet with ears erect, and given a prolonged growl, that ended in something akin to a whine.
 
 ===Chinese===
-"还有亲爱的吉勒罗伊勋爵，"格林豪太太用她那软绵绵、如猫打呼般的嗓音附和道，"已经立刻动身去巴黎了。这年轻人精力可真叫旺盛，觉得警方的活儿他干起来比警方自己还强。"
+“还有亲爱的吉勒罗伊勋爵，”格林豪太太用她那软绵绵、如猫打呼般的嗓音附和道，“已经立刻动身去巴黎了。这年轻人精力可真叫旺盛，觉得警方的活儿他干起来比警方自己还强。”
 
-"这说法可不怎么公道，克莱尔（Clare），"戈尔丁先生不耐烦地打断她，"他是跟警方一条心、拧成一股绳地干，他觉得理当有一个代表我的人在巴黎，以防有什么急事；再者他也想亲自向迪洛查问查问，我女儿怎会在巴黎街头忽然现身又忽然不见。吉勒罗伊，"他转向洛芙迪，"对我女儿一片痴心，而且——咦，德里亚德（Dryad），你怎么了，老伙计？趴下，趴下！别那么可怜巴巴地又吼又叫。"
+“这说法可不怎么公道，克莱尔（Clare），”戈尔丁先生不耐烦地打断她，“他是跟警方一条心、拧成一股绳地干，他觉得理当有一个代表我的人在巴黎，以防有什么急事；再者他也想亲自向迪洛查问查问，我女儿怎会在巴黎街头忽然现身又忽然不见。吉勒罗伊，”他转向洛芙迪，“对我女儿一片痴心，而且——咦，德里亚德（Dryad），你怎么了，老伙计？趴下，趴下！别那么可怜巴巴地又吼又叫。”
 
 他这番话是冲那条纽芬兰犬说的——直到方才，它还舒舒服服地摊在炉火前的地毯上，这会儿却忽然竖着耳朵一跃而起，发出一声拖长的低吼，末了又变成近乎呜咽的声息。
 
@@ -5094,9 +5124,9 @@ He had broken off to address these words to the Newfoundland, who, until that mo
 Dinner was a short meal that night. It was easy to see that it was only by a strong effort of will that Mr. Golding kept his place at table, and made even a pretence of eating.
 
 ===Chinese===
-"许是有一只狐狸打窗前溜过去，"格林豪太太说着，用她的蕾丝手帕朝狗甩了一下。可德里亚德不是这么容易安抚下去的。这会儿它把鼻子贴着地，在那半掩着这间屋子一长排落地窗的厚重帷幔四下里不安地嗅来嗅去。
+“许是有一只狐狸打窗前溜过去，”格林豪太太说着，用她的蕾丝手帕朝狗甩了一下。可德里亚德不是这么容易安抚下去的。这会儿它把鼻子贴着地，在那半掩着这间屋子一长排落地窗的厚重帷幔四下里不安地嗅来嗅去。
 
-"准是什么东西惊着它了。何不放它到花园里去？"洛芙迪说。于是戈尔丁先生喊一声"嘿，德里亚德，去找！"便开了窗，把狗放进了风声呼啸的黑夜里。
+“准是什么东西惊着它了。何不放它到花园里去？”洛芙迪说。于是戈尔丁先生喊一声“嘿，德里亚德，去找！”便开了窗，把狗放进了风声呼啸的黑夜里。
 
 那天晚上的晚餐吃得很快。不难看出，戈尔丁先生全凭着强硬的意志力才坐得住，连做个吃东西的样子都勉强。
 
@@ -5108,9 +5138,10 @@ At the close of the meal Loveday asked for a quiet corner, in which to write som
 Loveday soon became absorbed in her business letters. Time flew swiftly, and it was not until a clock on the mantelpiece chimed the hour—ten o'clock—that she gave a thought as to what might be the hour for retiring at the Hall.
 
 ===Chinese===
+
 饭毕，洛芙迪要了一个清静的角落来写几封公事信，戈尔丁先生便把她领进了书房。
 
-"您要用的一切，这儿想必都齐备了，"他替她在一张女士用的达文波特小写字台（davenport）前摆好椅子，略带一声叹息地说，"这是蕾妮最爱待的角落，这几是她最后一次亲手摘来的花——都枯了，全枯了，可我不许人动它们！"他骤然住口，放下手里端着的那瓶枯萎的紫菀，转身出了屋子，把蕾妮的笔、墨、纸张和吸墨纸板都留给洛芙迪使唤。
+“您要用的一切，这儿想必都齐备了，”他替她在一张女士用的达文波特小写字台（davenport）前摆好椅子，略带一声叹息地说，“这是蕾妮最爱待的角落，这些是她最后一次亲手摘来的花——都枯了，全枯了，可我不许人动它们！”他骤然住口，放下手里端着的那瓶枯萎的紫菀，转身出了屋子，把蕾妮的笔、墨、纸张和吸墨纸板都留给洛芙迪使唤。
 
 洛芙迪很快就专心写起她的公事信来。时光飞逝，直到壁炉架上的钟报了时——十点——她才头一回想起，这宅子里几时就该就寝。
 
@@ -5128,9 +5159,9 @@ So soon as the window was opened Dryad rushed into the room, plastered with mud,
 
 窗子一开，德里亚德便一头冲进屋里，浑身的毛都糊满了泥，每一根都在往下滴水。
 
-"它准是下到溪里去了，"男仆说着，想去揪住狗的颈圈，把它牵出屋去。
+“它准是下到溪里去了，”男仆说着，想去揪住狗的颈圈，把它牵出屋去。
 
-"慢着！等一下！"洛芙迪叫道，因为她的眼角瞥见了狗嘴里衔着几缕挂下来的碎条。她俯下身，一面拍它、抚它、安抚它，一面把那些碎条解了下来；凑近一看，原来是几小片撕得破破烂烂的深蓝色哔叽料子。
+“慢着！等一下！”洛芙迪叫道，因为她的眼角瞥见了狗嘴里衔着几缕挂下来的碎条。她俯下身，一面拍它、抚它、安抚它，一面把那些碎条解了下来；凑近一看，原来是几小片撕得破破烂烂的深蓝色哔叽料子。
 
 ===Original===
 "Is your letter-writing nearly ended, Miss Brooke?" asked Mr. Golding, at that moment entering the room.
@@ -5142,19 +5173,19 @@ For reply, Loveday held up the shreds of blue serge. His face grew ashen white; 
 A terrible energy took possession of him. "Find, Dryad, find!" he shouted to the dog, and then, hatless and thin-shoed as he was, he rushed out into the darkness with Dryad at his heels.
 
 ===Chinese===
-"您的信写得差不多了吧，布鲁克小姐？"这当口戈尔丁先生走进屋来问道。
+“您的信写得差不多了吧，布鲁克小姐？”这当口戈尔丁先生走进屋来问道。
 
 洛芙迪没有答话，只把那几缕蓝色哔叽的碎条举了起来。他脸色霎时变得惨白；他用不着任何人解释；那几缕碎条和那条滴着水的狗，似乎本身就在诉说它们的故事。
 
-"老天爷！"他喊道，"我方才怎么没跟着狗出去！得马上派人去找。去叫人，提灯、绳子、梯子——这条狗也派得上用场。"
+“老天爷！”他喊道，“我方才怎么没跟着狗出去！得马上派人去找。去叫人，提灯、绳子、梯子——这条狗也派得上用场。”
 
-一股可怕的劲头攫住了他。"去找，德里亚德，去找！"他朝狗喊道，随即顾不得自己没戴帽子、脚上只穿着薄底鞋，便冲进了黑夜里，德里亚德紧紧跟在他脚后。
+一股可怕的劲头攫住了他。“去找，德里亚德，去找！”他朝狗喊道，随即顾不得自己没戴帽子、脚上只穿着薄底鞋，便冲进了黑夜里，德里亚德紧紧跟在他脚后。
 
 ===Original===
 In less than five minutes afterwards the whole of the menservants of the house, with lanterns, ropes, and a ladder long enough to span the stream, had followed him. The wind had fallen, the rain had ceased now, and a watery half-moon was struggling through the thin, flying clouds. Loveday and Mrs. Greenhow, standing beneath the verandah, watched the men disappear in the direction of the trout stream, whither Dryad had led the way. From time to time shouts came to them, through the night stillness, of "This way!" "No, here!" together with Dryad's sharp bark and the occasional distant flash of a bull's-eye lantern. It was not until nearly half an hour afterwards that one of the men came running back to the house with a solemn white face and a pitiful tale. He wanted something that would serve for a stretcher, he said in a subdued tone—the twofold oak screen in the hall would do—and please, into which room was "it" to be brought?—
 
 ===Chinese===
-不出五分钟，宅子里所有的男仆便提着灯、带着绳子，和一架长得足以跨过小溪的梯子，都跟了上去。风已歇，雨也住了，一弯水汽濛濛的半月正费力地穿过疾飞的薄云。洛芙迪和格林豪太太站在游廊底下，望着那些人朝着鳟鱼溪的方向——德里亚德领着路往那边去了——消失不见。夜里一片寂静中，不时传来"这边！""不，这边！"的喊声，夹杂着德里亚德短促的吠叫，以及偶尔一闪的、远远的牛眼信号灯的光。直到将近半个钟头之后，才有一个男仆跑回宅子来，脸色煞白，神情凝重，带着一个令人心碎的消息。他压低嗓门说，他想找一样能充当担架的东西——门厅里那架两面橡木屏风倒可以将就——还有，请问"那个"要抬进哪一间屋子？——
+不出五分钟，宅子里所有的男仆便提着灯、带着绳子，和一架长得足以跨过小溪的梯子，都跟了上去。风已歇，雨也住了，一弯水汽濛濛的半月正费力地穿过疾飞的薄云。洛芙迪和格林豪太太站在游廊底下，望着那些人朝着鳟鱼溪的方向——德里亚德领着路往那边去了——消失不见。夜里一片寂静中，不时传来“这边！”“不，这边！”的喊声，夹杂着德里亚德短促的吠叫，以及偶尔一闪的、远远的牛眼信号灯的光。直到将近半个钟头之后，才有一个男仆跑回宅子来，脸色煞白，神情凝重，带着一个令人心碎的消息。他压低嗓门说，他想找一样能充当担架的东西——门厅里那架两面橡木屏风倒可以将就——还有，请问“那个”要抬进哪一间屋子？——
 
 ===Original===
 On the following evening Mr. Dyer received a lengthy dispatch from Miss Brooke, which ran as follows:—
@@ -5166,9 +5197,9 @@ On the following evening Mr. Dyer received a lengthy dispatch from Miss Brooke, 
 ===Chinese===
 第二天傍晚，戴尔先生收到布鲁克小姐一封长长的急件，内容如下：——
 
-"朗福德庄。
+“朗福德庄。
 
-"此信为我一个钟头前那封电报的补充——那封电报告诉您，戈尔丁小姐的遗体已在流经她父亲园子的小溪里寻获。戈尔丁先生已亲自认了尸，此刻已彻底崩溃。眼下看来，他明天出席验尸庭审时是否能处于适宜作证的状态，颇成疑问。戈尔丁小姐身上的穿戴，似乎与她离家时一般无二，只有一处显眼的例外——左手无名指上的那枚椭圆戒不见了，取而代之的，是一枚素金的结婚戒指。这是一桩异乎寻常的情形，在我心里敲出了一个古怪的调子。我匆匆落笔，只能把这桩极不寻常的案子中最要紧的几点奉告。女仆莉娜是个沉稳内敛、不轻易动声色的女人，可当小姐的遗体被抬进来、安放在她自家床上时，她却悲恸欲绝。然而她不顾悲伤，坚持要亲手为亡者尽最后那些凄凉的礼数；所幸她如今已平静下来，能跟我稍稍安安静静地谈上几句了。我让她时刻待在我身边伺候，因为我这会儿正急着要把她放在眼皮底下盯着。我已给吉勒罗伊勋爵拍了电报，求他尽管那可怕的消息迟早会传到他耳中，仍劳他大驾暂留巴黎，等候我的吩咐——这些吩咐也许要他一接到通知便立即照办。稍晚些时候，我希望能再有消息奉告。"
+“此信为我一个钟头前那封电报的补充——那封电报告诉您，戈尔丁小姐的遗体已在流经她父亲园子的小溪里寻获。戈尔丁先生已亲自认了尸，此刻已彻底崩溃。眼下看来，他明天出席验尸庭审时是否能处于适宜作证的状态，颇成疑问。戈尔丁小姐身上的穿戴，似乎与她离家时一般无二，只有一处显眼的例外——左手无名指上的那枚椭圆戒不见了，取而代之的，是一枚素金的结婚戒指。这是一桩异乎寻常的情形，在我心里敲出了一个古怪的调子。我匆匆落笔，只能把这桩极不寻常的案子中最要紧的几点奉告。女仆莉娜是个沉稳内敛、不轻易动声色的女人，可当小姐的遗体被抬进来、安放在她自家床上时，她却悲恸欲绝。然而她不顾悲伤，坚持要亲手为亡者尽最后那些凄凉的礼数；所幸她如今已平静下来，能跟我稍稍安安静静地谈上几句了。我让她时刻待在我身边伺候，因为我这会儿正急着要把她放在眼皮底下盯着。我已给吉勒罗伊勋爵拍了电报，求他尽管那可怕的消息迟早会传到他耳中，仍劳他大驾暂留巴黎，等候我的吩咐——这些吩咐也许要他一接到通知便立即照办。稍晚些时候，我希望能再有消息奉告。”
 
 ===Original===
 Mr. Dyer laid aside the letter with a grunt of dissatisfaction.
@@ -5180,13 +5211,14 @@ Mr. Dyer laid aside the letter with a grunt of dissatisfaction.
 "If she had been tied down to secrecy by promise of reward, she would naturally, now that all such promises are rendered futile, reveal all she knows on the matter—she has nothing to gain by keeping the secrets of the dead."
 
 ===Chinese===
+
 戴尔先生把信搁到一边，不满地哼了一声。
 
-"哼，"他自言自语，"我猜她是指望我能从字里行间读出弦外之音，可我要是真见鬼了才摸得着头尾。依我看，她这会儿是有点儿偏到岔路上去了；不妨给她提个醒。"于是他潦草地写了几行简短的回信，如下：——
+“哼，”他自言自语，“我猜她是指望我能从字里行间读出弦外之音，可我要是能摸出个头尾来才怪。依我看，她这会儿是有点儿偏到岔路上去了；不妨给她提个醒。”于是他潦草地写了几行简短的回信，如下：——
 
-"我猜你眼下正集中精力，要查出戈尔丁小姐离家期间都去了些什么地方。依我看，这事在巴黎办比在朗福德庄办来得合适。她手指上那枚戒指，必然意味着她在某处行过婚礼，而既然一两天前有人在巴黎瞧见过她，那么这仪式十有八九就是在那边举行的。巴黎警方在二十四小时之内，就能给你个'是'或'否'的确切答复。至于女仆莉娜，我看你把她可能知晓女主人行踪这一点，看得过重了。
+“我猜你眼下正集中精力，要查出戈尔丁小姐离家期间都去了些什么地方。依我看，这事在巴黎办比在朗福德庄办来得合适。她手指上那枚戒指，必然意味着她在某处行过婚礼，而既然一两天前有人在巴黎瞧见过她，那么这仪式十有八九就是在那边举行的。巴黎警方在二十四小时之内，就能给你个‘是’或‘否’的确切答复。至于女仆莉娜，我看你把她可能知晓女主人行踪这一点，看得过重了。
 
-"她若是从前受人许下赏金的承诺、被拴住了舌头不许说，那么如今这类承诺既已统统落空，她自然会把她所知的和盘托出——替死者守秘密，于她再无半点好处。"
+“她若是从前受人许下赏金的承诺、被拴住了舌头不许说，那么如今这类承诺既已统统落空，她自然会把她所知的和盘托出——替死者守秘密，于她再无半点好处。”
 
 ===Original===
 This letter crossed on its road a telegram from Loveday running thus:—
@@ -5198,13 +5230,14 @@ On the day following Mr. Dyer received a second letter from Loveday. Thus it ran
 "The funeral is over; Mr. Golding is much worse. I have dispatched Lena to Paris, telling her I require her services there to follow up a clue I hold respecting Mr. Gordon Cleeve, and promising her rewards commensurate with the manner in which she carries out my orders. I have also written to Lord Guilleroy, telling him the sort of assistance I require from him. If he is the man I take him for he will be more useful to me than all the Paris police put together. I will answer your letter in detail in a day or two. The neighbourhood is still in a state of great excitement, and all sorts of wild reports are flying about. Ramsay and Dulau have traced a lady, dressed in dark blue serge, and answering in other respects to Miss Golding's description, from the Gare du Midi, Paris, step by step to her arrival at Langford Cross, whence, poor thing, she must have walked through the pouring rain to the Hall. I do not see, however, that this information helps us forward one step towards the solution of the mystery of the girl's disappearance. Ramsay is a little inclined to criticize what he calls my 'leisurely handling' of the case. Mrs. Greenhow, who is a terribly empty-headed, but at the same time essentially hard-natured little woman, appears disposed to follow suit, and has more than once thrown out hints that my stay in the house is being unnecessarily prolonged. As there is practically no further necessity for my remaining at the Hall, I have told her that I shall today take up my quarters at the Roebuck Inn (by courtesy hotel), at Langford Cross. I believe she is unfeignedly glad at what she considers the ending of the affair. The imperious yet fascinating young lady no doubt ruled her and the household generally with a rod of iron, and the little woman, I feel sure, if she had dared, would have ordered bonfires and a general rejoicing on the day of the funeral. Well, I have not much sympathy with her, and am preparing for her a shock to her not too-sensitive nerves which she little suspects. My chief anxiety at the present moment is Mr. Golding, who still remains unconscious. I have requested the doctors to send me two bulletins daily of his condition, which I fear is a most serious one."
 
 ===Chinese===
+
 这封信在路上，与洛芙迪拍来的一封电报迎头错过去了。电报上写道：——
 
-"验尸庭审已毕。裁决：'溺毙，然死者如何入水，并无证据可资表明。'葬礼明日举行；戈尔丁先生因脑炎高烧，神志昏迷。"
+“验尸庭审已毕。裁决：‘溺毙，然死者如何入水，并无证据可资表明。’葬礼明日举行；戈尔丁先生因脑炎高烧，神志昏迷。”
 
 又过了一天，戴尔先生收到洛芙迪的第二封信。信里这样写道：——
 
-"葬礼已毕；戈尔丁先生的病情更重了。我已把莉娜打发去巴黎，告诉她我在那边需要她效力，好顺着我手头所掌握的关于戈登·克利夫先生的一条线索追查下去，并许她以与她办事的卖力程度相称的赏金。我也已写信给吉勒罗伊勋爵，把我要他帮衬的那一类事告诉了他。他若真是我看走不了眼的那种人，那么全巴黎的警察加在一块儿，也抵不上他一个对我有用。一两天内，我会详细回您的信。左近一带依旧群情激奋，种种荒诞不经的传言四处乱飞。拉姆齐和迪洛已经追查出，有一位身穿深蓝色哔叽裙服、其余形貌也与戈尔丁小姐相符的女士，从巴黎的南方车站（Gare du Midi）起，一站一站、一步一步，直到她抵达朗福德克罗斯——可怜的人，从那儿她必定是冒着瓢泼大雨一路走到庄园的。然而我看不出，这一番情形在解开姑娘失踪之谜上，能助我们向前推进一步。拉姆齐略微有些非议我所称之为对这案子'不紧不慢的拿捏'。格林豪太太这个头脑空空如也、骨子里却生性凉薄的小女人，似乎也有意跟着说嘴，不止一次放出话来，说我在宅子里住得未免太久了，大可不必。既然我留在庄子里已无多少实际的必要，我便告诉她，我今日就要搬到朗福德克罗斯那家'雄鹿旅馆'（Roebuck Inn，姑且算是家客栈）去住。我相信，对于她所认定的这桩事的收场，她是打心眼里高兴的。那位专横却又迷人得紧的年轻小姐，从前无疑是拿铁腕管着她、管着这一整宅子的人家的；我敢说，这小女人若是胆子够大，出殡那天就要下令点起篝火、举宅欢庆了。哼，我对她没多少同情，正预备给她那一向不大敏感的神经来一下她万万料想不到的惊吓。眼下我最挂心的，是一直昏迷不醒的戈尔丁先生。我已请医生们每日给我送两回病情简报，我怕他的情形实在凶险得很。"
+“葬礼已毕；戈尔丁先生的病情更重了。我已把莉娜打发去巴黎，告诉她我在那边需要她效力，好顺着我手头所掌握的关于戈登·克利夫先生的一条线索追查下去，并许她以与她办事的卖力程度相称的赏金。我也已写信给吉勒罗伊勋爵，把我要他帮衬的那一类事告诉了他。他若真是我看走不了眼的那种人，那么全巴黎的警察加在一块儿，也抵不上他一个对我有用。一两天内，我会详细回您的信。左近一带依旧群情激奋，种种荒诞不经的传言四处乱飞。拉姆齐和迪洛已经追查出，有一位身穿深蓝色哔叽裙服、其余形貌也与戈尔丁小姐相符的女士，从巴黎的南方车站（Gare du Midi）起，一站一站、一步一步，直到她抵达朗福德克罗斯——可怜的人，从那儿她必定是冒着瓢泼大雨一路走到庄园的。然而我看不出，这一番情形在解开姑娘失踪之谜上，能助我们向前推进一步。拉姆齐略微有些非议他所称之为我对这案子‘不紧不慢的拿捏’。格林豪太太这个头脑空空如也、骨子里却生性凉薄的小女人，似乎也有意跟着说嘴，不止一次放出话来，说我在宅子里住得未免太久了，大可不必。既然我留在庄子里已无多少实际的必要，我便告诉她，我今日就要搬到朗福德克罗斯那家‘雄鹿旅馆’（Roebuck Inn，姑且算是家客栈）去住。我相信，对于她所认定的这桩事的收场，她是打心眼里高兴的。那位专横却又迷人得紧的年轻小姐，从前无疑是拿铁腕管着她、管着这一整宅子的人家的；我敢说，这小女人若是胆子够大，出殡那天就要下令点起篝火、举宅欢庆了。哼，我对她没多少同情，正预备给她那一向不大敏感的神经来一下她万万料想不到的惊吓。眼下我最挂心的，是一直昏迷不醒的戈尔丁先生。我已请医生们每日给我送两回病情简报，我怕他的情形实在凶险得很。”
 
 ===Original===
 There could be little doubt on this head. The doctors' verdict on the day that Loveday left Langford Hall for "The Roebuck" was: "Absolutely no hope." The bulletin brought to her on the following morning was "Condition remains unchanged." On the third day, however, the report was "Slight improvement." Then followed the welcome bulletins of "Improvement maintained," and "Out of danger," to be followed by the most welcome report of all: "Is making steady progress towards recovery."
@@ -5212,9 +5245,9 @@ There could be little doubt on this head. The doctors' verdict on the day that L
 "It is Mr. Golding's illness that has kept me here so long," said Loveday to Inspector Ramsay, as if by way of apology for her continued presence on the scene. "I think, however, I can see my way to departure now. Going to Paris? Oh, dear me, no. I have telegraphed to Mr. Dyer to expect me back the day after tomorrow; if you will like to come to me here, or will meet me at Langford Cross Station, I will give you a full report of all I have done since I took the case in hand. Now I am going to the Hall to ascertain at what hour tomorrow it will be convenient for me to say goodbye to Mr. Golding."
 
 ===Chinese===
-这一点几乎无可置疑。洛芙迪离开朗福德庄搬去"雄鹿旅馆"那天，医生们的判断是："绝无指望。"次日早晨送到她手里的简报是"病情依旧"。可到了第三天，消息却是"略有起色"。随后便是那几条令人宽慰的简报："起色持续"，"脱离危险"，再接下去便是所有简报里最叫人宽慰的一条："正稳步走向痊愈。"
+这一点几乎无可置疑。洛芙迪离开朗福德庄搬去“雄鹿旅馆”那天，医生们的判断是：“绝无指望。”次日早晨送到她手里的简报是“病情依旧”。可到了第三天，消息却是“略有起色”。随后便是那几条令人宽慰的简报：“起色持续”，“脱离危险”，再接下去便是所有简报里最叫人宽慰的一条：“正稳步走向痊愈。”
 
-"正是戈尔丁先生的病，把我留在这儿这么久，"洛芙迪对拉姆齐巡官说，像是为她还逗留在场上而略致歉意。"不过我想，眼下我已看得出脱身的路子了。去巴黎？哎哟，才不呢。我已经给戴尔先生拍了电报，让他后天等我回去；你若是愿意上我这里来，或是到朗福德克罗斯车站来会我，我会把我自接手此案以来所做的一切，给你一份详尽的禀报。这会儿我要去一趟庄园，问问明白明天几时方便我去向戈尔丁先生告辞。"
+“正是戈尔丁先生的病，把我留在这儿这么久，”洛芙迪对拉姆齐巡官说，像是为她还逗留在场上而略致歉意。“不过我想，眼下我已看得出脱身的路子了。去巴黎？哎哟，才不呢。我已经给戴尔先生拍了电报，让他后天等我回去；你若是愿意上我这里来，或是到朗福德克罗斯车站来会我，我会把我自接手此案以来所做的一切，给你一份详尽的禀报。这会儿我要去一趟庄园，问问明白明天几时方便我去向戈尔丁先生告辞。”
 
 ===Original===
 More than this Ramsay was unable to extract from Miss Brooke. His open strictures upon what he called her "leisurely handling of the case" had put her upon her mettle, and she had decided that Ramsay and his colleagues should be taught that Lynch Court had a special way of doing things, and could hold its own with the best.
@@ -5222,9 +5255,10 @@ More than this Ramsay was unable to extract from Miss Brooke. His open stricture
 On her way to the Hall Loveday called at the post-office, and there had a letter with a London postmark handed to her. This she at once opened and read, and then dispatched a reply to it by telegram. The reply was an enigmatic one to the village postmaster, for Loveday, after a few casual questions as to his knowledge of Continental languages, chose German as her medium of communication. The address, however, "to Lord Guilleroy, at Charing Cross Hotel," was plain reading enough.
 
 ===Chinese===
-再多的话，拉姆齐也没法从布鲁克小姐嘴里套出来了。他公然非议她那所谓"不紧不慢的拿捏"，反倒激起了她的好胜之心，她已拿定主意，要让拉姆齐和他那班同僚领教领教：林奇大院办事自有其一套特别的门道，比起最高明的同行也毫不逊色。
 
-洛芙迪去庄园的路上，顺道进了邮局，在那儿接到一封盖着伦敦邮戳的信递到了她手里。她立刻拆开读完，随即拍了一封电报作复。这封回电对村里那位邮局局长来说，未免像个谜——因为洛芙迪在随口问了他几句通不通晓欧陆语言之后，便选中德语作为她通信的工具。不过那收件地址——"查令十字饭店（Charing Cross Hotel），吉勒罗伊勋爵收"——倒是清清楚楚，一目了然。
+再多的话，拉姆齐也没法从布鲁克小姐嘴里套出来了。他公然非议他口中所谓她对这案子“不紧不慢的拿捏”，反倒激起了她的好胜之心，她已拿定主意，要让拉姆齐和他那班同僚领教领教：林奇大院办事自有其一套特别的门道，比起最高明的同行也毫不逊色。
+
+洛芙迪去庄园的路上，顺道进了邮局，在那儿接到一封盖着伦敦邮戳的信递到了她手里。她立刻拆开读完，随即拍了一封电报作复。这封回电对村里那位邮局局长来说，未免像个谜——因为洛芙迪在随口问了他几句通不通晓欧陆语言之后，便选中德语作为她通信的工具。不过那收件地址——“查令十字饭店（Charing Cross Hotel），吉勒罗伊勋爵收”——倒是清清楚楚，一目了然。
 
 ===Original===
 At the Hall Loveday found Mrs. Greenhow in an active state of mind. Mr. Golding, she informed her with a sweet effusiveness, would come downstairs for a short time on the following day, and she was doing all that lay in her power to put out of sight anything that might awaken painful recollections. "I have had dear René's harp removed to a lumber room, her portrait taken down from the library wall," she said, in her usual purring tones; "and her davenport is being wheeled into my own sitting-room. Poor dear René! If only she could have been taught to govern her willful temper a happier fate might have befallen her. What that fate was I suppose we shall never know now."
@@ -5232,7 +5266,8 @@ At the Hall Loveday found Mrs. Greenhow in an active state of mind. Mr. Golding,
 Loveday's only reply to this was to ask for an exact report of the doctor's opinion of Mr. Golding's condition. Mrs. Greenhow put her handkerchief to her eyes as she answered that Doctor Godwin's opinion was that, so far as bodily strength was concerned, he was considerably better, but that his mental condition was a serious one. His brain appeared to be in a state of semi-stupefaction, which it was possible might be indicative of the softening of its tissues.
 
 ===Chinese===
-到了庄园，洛芙迪见格林豪太太正忙得不亦乐乎。她以一股甜甜的热络劲儿告诉洛芙迪，戈尔丁先生明天要下楼来坐一小会儿，她正竭尽全力，把一切可能勾起痛苦回忆的东西都收拾到看不见的地方去。"我已经把亲爱的蕾妮那架竖琴搬到杂物房去了，把她的画像从书房墙上摘下来了，"她用平日那种打呼噜似的腔调说，"她那张小写字台，也正给推到我自家的起居室里去。可怜的亲爱的蕾妮！要是当初能教她管住自己那任性的性子，落在她头上的命运也许就会好些。至于那命运到底是什么，我想我们如今是永远无从知晓了。"
+
+到了庄园，洛芙迪见格林豪太太正忙得不亦乐乎。她以一股甜甜的热络劲儿告诉洛芙迪，戈尔丁先生明天要下楼来坐一小会儿，她正竭尽全力，把一切可能勾起痛苦回忆的东西都收拾到看不见的地方去。“我已经把亲爱的蕾妮那架竖琴搬到杂物房去了，把她的画像从书房墙上摘下来了，”她用平日那种打呼噜似的腔调说，“她那张达文波特小写字台，也正给推到我自家的起居室里去。可怜的亲爱的蕾妮！要是当初能教她管住自己那任性的性子，落在她头上的命运也许就会好些。至于那命运到底是什么，我想我们如今是永远无从知晓了。”
 
 洛芙迪对这番话唯一的回应，是索要一份医生对戈尔丁先生病情的确切意见。格林豪太太把手帕按到眼上，答道，戈德温医生（Doctor Godwin）的意见是：就体力而论，他已大有起色，只是他的精神状态堪忧。他的脑子似乎处在一种半昏迷的状态之中，这有可能正是脑组织软化的征兆。
 
@@ -5258,11 +5293,11 @@ The stormy autumnal weather had given place now to a brief spell of late summer 
 And as Loveday answered with decision "Alone," the little woman had no choice but to withdraw, wondering once more over the vagaries of lady detectives.
 
 ===Chinese===
-风暴似的秋天气象，如今已让位给一段短暂的、夏日尾声般的晴好时光。在洛芙迪造访朗福德的最后一天，她眼里所见的庄园及其四围，比她初到那天要明朗得多。那条鳟鱼溪已退回到它原本的模样，在落尽了叶子的榆树枝桠间明灭嬉戏的灿烂日光下，它看着像一道熔化的银液——再不是灰蒙蒙、浑浊浊的一片洪流了。就连宅子上空盘旋的那些老白嘴鸦，"呱、呱"的叫声里似乎也带着一丝轻快的底调；而德里亚德呢，它又一次蹦跳着迎出来见她，在她听来，连它那聒噪的吠声里，似乎也没了先前那种凄惶的调子。
+风暴似的秋天气象，如今已让位给一段短暂的、夏日尾声般的晴好时光。在洛芙迪造访朗福德的最后一天，她眼里所见的庄园及其四围，比她初到那天要明朗得多。那条鳟鱼溪已退回到它原本的模样，在落尽了叶子的榆树枝桠间明灭嬉戏的灿烂日光下，它看着像一道熔化的银液——再不是灰蒙蒙、浑浊浊的一片洪流了。就连宅子上空盘旋的那些老白嘴鸦，“呱、呱”的叫声里似乎也带着一丝轻快的底调；而德里亚德呢，它又一次蹦跳着迎出来见她，在她听来，连它那聒噪的吠声里，似乎也没了先前那种凄惶的调子。
 
-"这条狗真是个大麻烦——简直给宠坏了。我非得把它拴起来不可，"格林豪太太说着，把路引进一间屋子，戈德温医生正坐在里头等着洛芙迪。她替双方引见了。"我留着呢，还是你们要单独谈？"她问。
+“这条狗真是个大麻烦——简直给宠坏了。我非得把它拴起来不可，”格林豪太太说着，把路引进一间屋子，戈德温医生正坐在里头等着洛芙迪。她替双方引见了。“我留着呢，还是你们要单独谈？”她问。
 
-洛芙迪斩钉截铁地答了声"单独"，这小女人便无可奈何，只得退了出去，心里又一次纳罕起女侦探这种人的种种怪脾气来。
+洛芙迪斩钉截铁地答了声“单独”，这小女人便无可奈何，只得退了出去，心里又一次纳罕起女侦探这种人的种种怪脾气来。
 
 ===Original===
 Half an hour afterwards the doctor, a clever-looking, active little man, led the way into the library where Mr. Golding was seated.
@@ -5276,7 +5311,7 @@ Loveday was greatly shocked at the change which a few days' illness had wrought 
 
 几天的病把戈尔丁先生折磨成的这副模样，叫洛芙迪大吃一惊。他的椅子拉得离窗口很近，满屋的秋日阳光把他那消瘦的身形、苍白的脸照得分外惹人怜悯——那张脸如今像是凭空老了十来岁。他双眼紧闭，头低低地垂在胸前，门开了，他也没有抬一抬。
 
-"你不必留着了，"戈德温医生对那个见他们进来便站起身去的护士说；于是洛芙迪和医生便单独和病人留在了屋里。
+“你不必留着了，”戈德温医生对那个见他们进来便站起身去的护士说；于是洛芙迪和医生便单独和病人留在了屋里。
 
 ===Original===
 Loveday drew near softly. "I am going back to town this evening, and have come to say goodbye," she said, extending her hand.
@@ -5290,13 +5325,13 @@ Mr. Golding opened his eyes, staring vaguely at the extended hand. "To say goodb
 The doctor had his hand on his patient's pulse now.
 
 ===Chinese===
-洛芙迪轻轻地走近。"我今晚就回城去了，特来告辞，"她说着，伸出手去。
+洛芙迪轻轻地走近。“我今晚就回城去了，特来告辞，”她说着，伸出手去。
 
-戈尔丁先生睁开眼，茫然地盯着那只伸过来的手。"来告辞！"他重复道，声音像在梦里，飘飘忽忽的。
+戈尔丁先生睁开眼，茫然地盯着那只伸过来的手。“来告辞！”他重复道，声音像在梦里，飘飘忽忽的。
 
-"我是布鲁克小姐，"洛芙迪解释道，"我从伦敦下来，是为了查清与令爱失踪有关的那些离奇情形。"
+“我是布鲁克小姐，”洛芙迪解释道，“我从伦敦下来，是为了查清与令爱失踪有关的那些离奇情形。”
 
-"我女儿的失踪！"他一惊，猛地剧烈地颤抖起来。
+“我女儿的失踪！”他一惊，猛地剧烈地颤抖起来。
 
 这会儿医生已把手搭在了病人的脉搏上。
 
@@ -5312,11 +5347,11 @@ Here she drew back the curtain that half draped the open window.
 This window commanded a good view of the drive, with its overarching elms, that led from the lodge gates to the house. Along that drive two persons were advancing at that moment in leisurely fashion; one of those two was undoubtedly Lord Guilleroy, the other was a tall, graceful girl, dressed in deep mourning.
 
 ===Chinese===
-"我在一些颇为不利的情形下展开了我的调查，"洛芙迪平静地接着说，"有一阵子，几乎没什么结果。不过几天前，我从吉勒罗伊勋爵那里收到了要紧的消息，今天我又见着了他，和他通了话。其实，今天下午正是他的马车把我送到您府上的。"
+“我在一些颇为不利的情形下展开了我的调查，”洛芙迪平静地接着说，“有一阵子，几乎没什么结果。不过几天前，我从吉勒罗伊勋爵那里收到了要紧的消息，今天我又见着了他，和他通了话。其实，今天下午正是他的马车把我送到您府上的。”
 
-"吉勒罗伊勋爵！"戈尔丁先生慢慢地重复道。他的嗓音里多了几分自然的声息；回忆——虽说也许是痛苦的回忆——似乎在其中回响起来。
+“吉勒罗伊勋爵！”戈尔丁先生慢慢地重复道。他的嗓音里多了几分自然的声息；回忆——虽说也许是痛苦的回忆——似乎在其中回响起来。
 
-"是的。他说他要在我见过您、为您做好准备之前，先在园子里散散步。啊！他这不正顺着车道走过来了。"
+“是的。他说他要在我见过您、为您做好准备之前，先在园子里散散步。啊！他这不正顺着车道走过来了。”
 
 说着，她拉开了那半掩着敞开窗户的帷幔。
 
@@ -5336,13 +5371,13 @@ He tried to rise to his feet, but his limbs failed him. The doctor poured out a 
 ===Chinese===
 戈尔丁先生的眼起初跟着洛芙迪的视线望去，茫然地、毫无表情地瞪着。渐渐地，那凝视化作了心领神会与辨认的神色。他脸色先是变得惨白，随即一阵红潮又掠过他的脸。
 
-"吉勒罗伊勋爵，是的，"他喘着气，艰难地挣着气说，"可——可跟他一道走着的那是谁？告诉我，快告诉我，看在老天的份上！"
+“吉勒罗伊勋爵，是的，”他喘着气，艰难地挣着气说，“可——可跟他一道走着的那是谁？告诉我，快告诉我，看在老天的份上！”
 
 他挣扎着想站起来，可两条腿不听使唤。医生斟了一杯提神的药酒，送到他唇边。
 
-"请把这个喝了，"他说，"这会儿快告诉他，"他低声对洛芙迪说。
+“请把这个喝了，”他说，“这会儿快告诉他，”他低声对洛芙迪说。
 
-"那位年轻小姐，"她沉着地接下去说，"就是令爱蕾妮。是她和我、还有吉勒罗伊勋爵，一同从朗福德克罗斯乘车过来的。可要我叫她进来见您？她只等戈德温医生一点头就进来了。"
+“那位年轻小姐，”她沉着地接下去说，“就是令爱蕾妮。是她和我、还有吉勒罗伊勋爵，一同从朗福德克罗斯乘车过来的。可要我叫她进来见您？她只等戈德温医生一点头就进来了。”
 
 ===Original===
 Time to grant or refuse that permission, however, was not accorded to Dr. Godwin. René—a sadder, sweeter-faced René than the one who had so impetuously discarded home and father—now stood outside in the "half-sun, half-shade" of the verandah, and had caught the sound of Loveday's last words.
@@ -5354,11 +5389,11 @@ She swept impetuously past her into the room.
 ---
 
 ===Chinese===
-然而，准与不准这点工夫，戈德温医生也没得到。蕾妮——一个比那个如此性急地抛弃了家和父亲的蕾妮，更添了几分忧愁、面容也更温柔了些的蕾妮——此刻正站在外头游廊那"半阴半阳"的光影里，把洛芙迪最后那几句话听了进去。
+然而，准与不准这点工夫，戈德温医生也没得到。蕾妮——一个比那个如此性急地抛弃了家和父亲的蕾妮，更添了几分忧愁、面容也更温柔了些的蕾妮——此刻正站在外头游廊那“半阴半阳”的光影里，把洛芙迪最后那几句话听了进去。
 
 她一阵风似的从她身边掠过，冲进了屋里。
 
-"父亲，父亲！"她跪倒在他椅子旁，说道，"我终于回来了！您见到我，难道不高兴吗？"
+“父亲，父亲！”她跪倒在他椅子旁，说道，“我终于回来了！您见到我，难道不高兴吗？”
 
 ---
 
@@ -5368,15 +5403,15 @@ She swept impetuously past her into the room.
 "I'm sure I'm very sorry," here broke in Ramsay in a deprecating tone.
 
 ===Chinese===
-"我敢说，这一切在你看来都十分蹊跷，"洛芙迪对拉姆齐巡官说——此时两人正在朗福德克罗斯车站的月台上一道踱着步，等候开来的那班伦敦火车——"可我向你保证，这一切都极容易、极简单地就能解释明白——你说，验尸庭审究竟是冲着谁来的？大约一个礼拜前入土为安的，又是谁？噢，那是戈尔丁先生的妻子，伊雷娜——意大利南部阿尔圭达（Alguida）的马斯卡尼伯爵（Count Mascagni）之女伊雷娜·马斯卡尼（Irené Mascagni）——一个人人都以为早已死了的人。正是她的来历，握着打头到尾整桩案的钥匙。我从头讲起，把她的事尽量照人家讲给我听的那样，原原本本讲给你听。坦白跟你说，要不是你非议我办事的法子、把我给得罪了，我早就把你引为知己，一步一步地把事情怎样水落石出讲给你听了。"
+“我敢说，这一切在你看来都十分蹊跷，”洛芙迪对拉姆齐巡官说——此时两人正在朗福德克罗斯车站的月台上一道踱着步，等候开来的那班伦敦火车——“可我向你保证，这一切都极容易、极简单地就能解释明白——你说，验尸庭审究竟是冲着谁来的？大约一个礼拜前入土为安的，又是谁？噢，那是戈尔丁先生的妻子，伊雷娜——意大利南部阿尔圭达（Alguida）的马斯卡尼伯爵（Count Mascagni）之女伊雷娜·马斯卡尼（Irené Mascagni）——一个人人都以为早已死了的人。正是她的来历，握着打头到尾整桩案的钥匙。我从头讲起，把她的事尽量照人家讲给我听的那样，原原本本讲给你听。坦白跟你说，要不是你非议我办事的法子、把我给得罪了，我早就把你引为知己，一步一步地把事情怎样水落石出讲给你听了。”
 
-"那可真是对不住得很，"拉姆齐这时用一种告罪的口气插嘴道。
+“那可真是对不住得很，”拉姆齐这时用一种告罪的口气插嘴道。
 
 ===Original===
 "Oh, pray don't mention it. Let me see, where was I? Ah, I must go back some nineteen or twenty years in Mr. Golding's life in order to make things clear to you. The particulars which I had from Mr. Dyer, and which I fancy you supplied him with, respecting Mr. Golding's early life were so meager that directly I arrived at the Hall I set to work to supplement them; this I contrived to do in a before-dinner chat with Lena, Miss Golding's maid. I found out through her that Irené Mascagni was a typical Italian woman of the half-educated, passionate, beautiful, animal kind, and that Mr. Golding's early married life was anything but a happy one. Irené was motherless, and had been so spoilt from babyhood upwards by her old nurse, Lena's aunt, that she could not brook the slightest opposition to her whims and wishes. She was a great coquette also; lovers were an absolute necessity to her. Remonstrance on Mr. Golding's part was useless; Irené met it by appeals to her father for protection against what she considered her husband's brutality; in consequence, a serious quarrel ensued between the Count and Mr. Golding, and when the latter announced his intention of breaking up his Italian home and buying an estate in England, Irené, accompanied by her nurse, Antonia, left her husband and little daughter and went back to her father's house, vowing that nothing would induce her to leave her beloved Italy. At this crisis in his affairs, Mr. Golding was suddenly compelled to undertake a journey to Australia to adjust certain complicated matters of business. He took with him on this voyage his little girl, René, and her nurse—now her maid, Lena. The visit to Australia in all occupied about six months. During that time no communication of any sort passed between him and his wife or her father. He resolved, however, to make one more effort to induce Irené to return to her home and her duty; and, with this object, he went to Naples on his return to Europe and wrote to his wife from there, asking her to appoint a day for a meeting. In reply to this letter he received a visit from Antonia, who, with a great show of sorrow, informed him that Irené had caught a fever during his absence, and had died, and now lay buried in the family vault at Alguida. Mr. Golding's grief at the tidings was no doubt mitigated by the recollection of the unfortunate married life he had led. He made no attempt to communicate with Count Mascagni, started at once for England, and set up his establishment at Langford Hall. All this, with the exception of the name of Irené's father and that of his estate, was told me by Lena, who, I may mention in passing, laid great stress upon the wonderful likeness that existed between Miss Golding and her mother. She was, she said, the exact counterpart of what her mother had been at her age."
 
 ===Chinese===
-"哎，千万别放在心上。让我想想，我说到哪儿了？啊，为了给你说个明白，我得倒回到戈尔丁先生一生里大约十九二十年前去。我从戴尔先生那里得来的——我想是你供给他的吧——关于戈尔丁先生早年生活的种种，实在太简略了，所以我一到庄园，便着手加以补充；这事我是在饭前与戈尔丁小姐的女仆莉娜闲谈时办成的。通过她我才知道，伊雷娜·马斯卡尼是个典型的意大利女人，属于那种半受教育、热情如火、美貌而近于兽性的一类，而戈尔丁先生早年的婚姻生活也一点都不幸福。伊雷娜自幼丧母，从小就被她的老奶娘——也就是莉娜的姨妈——娇纵惯了，以至于她丝毫不能忍受别人对她那许多兴致和心愿有半点违拗。她又是个极爱卖弄风情的人；追求者于她简直是必不可少的东西。戈尔丁先生那方面的规劝毫无用处；伊雷娜便向父亲求告，请父亲保护她、庇护她免受她所谓丈夫的粗暴对待；结果是，伯爵与戈尔丁先生之间爆发了一场严重的争吵，待到后者宣布要解散他那个意大利的家、到英国去买一份田产时，伊雷娜便由她的奶娘安东妮娅（Antonia）陪伴着，抛下丈夫和年幼的女儿，回到了父亲家中，发誓说什么也不能叫她离开她心爱的意大利。就在他这一摊子事的当口，戈尔丁先生忽然不得不为理清几桩繁杂的生意上的事，前往澳大利亚一趟。这趟远行他带上了小女儿蕾妮，和她的奶娘——如今的女仆莉娜。这趟澳大利亚之行前后约莫半年。这半年里，他与妻子、与岳父之间，没有通过任何音讯。然而他决心再尽最后一次力，劝伊雷娜回到她的家和她的本分上来；为此，他在返回欧洲时特意去了那不勒斯，从那里写信给妻子，请她定个日子见上一面。这封信的回音，是安东妮娅亲自登门造访；她装出一副悲痛欲绝的模样，告诉他伊雷娜在他外出期间染了一场热病，已经死了，如今就葬在阿尔圭达的家族墓穴里。戈尔丁先生闻讯后的悲伤，无疑因他回想自己那段不幸的婚后生活而有所冲淡。他没有再去与马斯卡尼伯爵联系，当即动身去了英国，在朗福德庄安下了家。这一切——除了伊雷娜父亲的名字和他那份田产的名字之外——都是莉娜讲给我听的；顺便提一句，莉娜还格外着重地强调，戈尔丁小姐与她的母亲长得惊人地相像。她说，她简直就是她母亲在她那个年纪时一模一样的翻版。"
+“哎，千万别放在心上。让我想想，我说到哪儿了？啊，为了给你说个明白，我得倒回到戈尔丁先生一生里大约十九二十年前去。我从戴尔先生那里得来的——我想是你供给他的吧——关于戈尔丁先生早年生活的种种，实在太简略了，所以我一到庄园，便着手加以补充；这事我是在饭前与戈尔丁小姐的女仆莉娜闲谈时办成的。通过她我才知道，伊雷娜·马斯卡尼是个典型的意大利女人，属于那种半受教育、热情如火、美貌而近于兽性的一类，而戈尔丁先生早年的婚姻生活也一点都不幸福。伊雷娜自幼丧母，从小就被她的老奶娘——也就是莉娜的姨妈——娇纵惯了，以至于她丝毫不能忍受别人对她那许多兴致和心愿有半点违拗。她又是个极爱卖弄风情的人；追求者于她简直是必不可少的东西。戈尔丁先生那方面的规劝毫无用处；伊雷娜便向父亲求告，请父亲保护她、庇护她免受她所谓丈夫的粗暴对待；结果是，伯爵与戈尔丁先生之间爆发了一场严重的争吵，待到后者宣布要解散他那个意大利的家、到英国去买一份田产时，伊雷娜便由她的奶娘安东妮娅（Antonia）陪伴着，抛下丈夫和年幼的女儿，回到了父亲家中，发誓说什么也不能叫她离开她心爱的意大利。就在他这一摊子事的当口，戈尔丁先生忽然不得不为理清几桩繁杂的生意上的事，前往澳大利亚一趟。这趟远行他带上了小女儿蕾妮，和她的奶娘——如今的女仆莉娜。这趟澳大利亚之行前后约莫半年。这半年里，他与妻子、与岳父之间，没有通过任何音讯。然而他决心再尽最后一次力，劝伊雷娜回到她的家和她的本分上来；为此，他在返回欧洲时特意去了那不勒斯，从那里写信给妻子，请她定个日子见上一面。这封信的回音，是安东妮娅亲自登门造访；她装出一副悲痛欲绝的模样，告诉他伊雷娜在他外出期间染了一场热病，已经死了，如今就葬在阿尔圭达的家族墓穴里。戈尔丁先生闻讯后的悲伤，无疑因他回想自己那段不幸的婚后生活而有所冲淡。他没有再去与马斯卡尼伯爵联系，当即动身去了英国，在朗福德庄安下了家。这一切——除了伊雷娜父亲的名字和他那份田产的名字之外——都是莉娜讲给我听的；顺便提一句，莉娜还格外着重地强调，戈尔丁小姐与她的母亲长得惊人地相像。她说，她简直就是她母亲在她那个年纪时一模一样的翻版。”
 
 ===Original===
 "It is marvelous to me how you contrived to get anything out of that woman Lena," said Ramsay; "she was most obstinately taciturn with me."
@@ -5384,9 +5419,9 @@ She swept impetuously past her into the room.
 "Pardon me if I say that was because she had been most injudiciously handled. In the circumstances it would never have occurred to me to put a single direct question to her, although I, like you, felt convinced that she was the one and only person likely to be in her young mistress's confidence. So fully imbued was I with this idea that I felt certain that, if she could be sent out of the house on any pretext, by closely following her movements we should, sooner or later, come upon the traces of Miss Golding. To attain this end, I feigned suspicion of Mr. Gordon Cleeve, and promised her rewards if she would bring me tidings of his doings. This was to pave the way to dismissing her on a journey to Italy. It also had the most welcome effect of calming her mind and convincing her of my belief in her innocence. With her fears thus allayed, I found her no longer sullen but communicative to a degree."
 
 ===Chinese===
-"你竟能从莉娜那个女人嘴里套出话来，我真觉得不可思议，"拉姆齐说，"她对我可是固执得不吱一声。"
+“你竟能从莉娜那个女人嘴里套出话来，我真觉得不可思议，”拉姆齐说，“她对我可是固执得不吱一声。”
 
-"恕我直言，那是因为对付她的法子太不得当了。在那种情形下，我绝不会向她直统统地问上一句半句，虽说我和你一样，也认定她是唯一可能被她那位年轻女主引为心腹的人。我既如此深信这一点，便认定：只要能找个借口把她打发出门，紧紧盯着她的行踪，我们迟早会撞见戈尔丁小姐的踪迹。为达此目的，我佯装怀疑戈登·克利夫先生，许她赏金，要她把他的动静报给我。这一着既为日后把她打发去意大利铺了路，又起了最叫我如愿以偿的效果——安了她的心，让她相信我相信她是清白的。她既去掉了那层戒惧，我发现她便不再沉着脸，反倒话多得不得了。"
+“恕我直言，那是因为对付她的法子太不得当了。在那种情形下，我绝不会向她直统统地问上一句半句，虽说我和你一样，也认定她是唯一可能被她那位年轻女主引为心腹的人。我既如此深信这一点，便认定：只要能找个借口把她打发出门，紧紧盯着她的行踪，我们迟早会撞见戈尔丁小姐的踪迹。为达此目的，我佯装怀疑戈登·克利夫先生，许她赏金，要她把他的动静报给我。这一着既为日后把她打发去意大利铺了路，又起了最叫我如愿以偿的效果——安了她的心，让她相信我相信她是清白的。她既去掉了那层戒惧，我发现她便不再沉着脸，反倒话多得不得了。”
 
 ===Original===
 "Pardon my interrupting you at this point, but will you kindly tell me what, in the first instance, aroused your suspicious as to the identity of the person 'found drowned' by the coroner's jury?"
@@ -5394,9 +5429,10 @@ She swept impetuously past her into the room.
 "Lena's conduct when the body was brought into the house. I should, however, tell you that a keynote of suspicion as to the possibility of Mrs. Golding being still alive had been struck when, as I sat writing at Miss Golding's davenport, I found the words 'Mia Madre' scribbled here and there on her blotting-pad. Now what, I said to myself, could, after all these years, have turned her thoughts to her mother and her early Italian home? The wedding-ring on the lady's finger, coupled with Lena's statement as to Miss Golding's marvelous likeness to her mother, together with an exclamation of Mr. Golding's, after identifying the body, that his daughter had 'aged by a dozen years,' made these suspicions grow stronger. It was, however, Lena's own conduct that resolved them into positive certainty. I watched her narrowly after the body had been brought into the house. At first her grief was passionate and intense, and in it she let fall—in Italian—the extraordinary exclamation that a woman should break her heart for her lover, not for her mother. Then she, too, went into the room where the body lay—went in weeping, came out dry-eyed, and in the most methodical manner set to work to perform the last sad offices for the dead."
 
 ===Chinese===
-"请原谅我在这儿打断你一下，可你能不能告诉我，起初究竟是什么，叫你起了疑心，怀疑验尸陪审团所裁定'溺毙'的那个人，身份有诈？"
 
-"是遗体被抬进宅子之后，莉娜的举动。不过我该告诉你，早先还有一个叫我疑心戈尔丁夫人也许还活着的调子，已然敲响了——那时我坐在戈尔丁小姐的小写字台前写信，发现她的吸墨纸板上，东一处西一处地涂着'Mia Madre'（我的母亲）几个字。我心里便说，隔了这么多年，究竟是什么，又能叫她想起她母亲、想起她早年的那个意大利的家呢？那位女士手指上的结婚戒指，加上莉娜所说戈尔丁小姐与母亲惊人相像的那一番话，再配上戈尔丁先生认尸之后那一句脱口而出的话——说他女儿'老了十来岁'——这一切都叫我的疑心越发重了。然而，把疑心化作确凿把握的，到底还是莉娜本人的举动。遗体抬进宅子之后，我紧紧盯着她。起初她的悲痛炽烈而猛烈，悲痛之中，她脱口而出——是用意大利语——一句非同寻常的话：一个女人，原该为她的情人而心碎，不该为她的母亲。随后，她也走进了停放遗体的那间屋——她是流着泪进去的，出来时却已双目干涸，随即有条不紊地着手为亡者尽那最后凄凉的种种礼数。"
+“请原谅我在这儿打断你一下，可你能不能告诉我，起初究竟是什么，叫你起了疑心，怀疑验尸陪审团所裁定‘溺毙’的那个人，身份有诈？”
+
+“是遗体被抬进宅子之后，莉娜的举动。不过我该告诉你，早先还有一个叫我疑心戈尔丁夫人也许还活着的调子，已然敲响了——那时我坐在戈尔丁小姐的达文波特小写字台前写信，发现她的吸墨纸板上，东一处西一处地涂着‘Mia Madre’（我的母亲）几个字。我心里便说，隔了这么多年，究竟是什么，又能叫她想起她母亲、想起她早年的那个意大利的家呢？那位女士手指上的结婚戒指，加上莉娜所说戈尔丁小姐与母亲惊人相像的那一番话，再配上戈尔丁先生认尸之后那一句脱口而出的话——说他女儿‘老了十来岁’——这一切都叫我的疑心越发重了。然而，把疑心化作确凿把握的，到底还是莉娜本人的举动。遗体抬进宅子之后，我紧紧盯着她。起初她的悲痛炽烈而猛烈，悲痛之中，她脱口而出——是用意大利语——一句非同寻常的话：一个女人，原该为她的情人而心碎，不该为她的母亲。随后，她也走进了停放遗体的那间屋——她是流着泪进去的，出来时却已双目干涸，随即有条不紊地着手为亡者尽那最后凄凉的种种礼数。”
 
 ===Original===
 "Ah, yes, I see. Pray go on."
@@ -5404,9 +5440,9 @@ She swept impetuously past her into the room.
 "It was on the day of the funeral, if you remember, that I dispatched Lena to Paris. I had previously written to Lord Guilleroy, hinting my suspicions, and begging him, in spite of everything, to remain at Paris, and to carry out any directions I might send him to the very letter. On dispatching Lena, I again wrote to him, telling him when she would arrive, where she would put up, and bidding him keep his eye on her, and follow her movements step by step. From Paris, I sent Lena on to Naples, bidding her await further orders there, and, all unknown to her, the train that carried her thither, carried also Lord Guilleroy. Naples had been the only place she had mentioned to me by name in her gossip about her life in Italy, but I felt confident, from some casual remarks she had let fall, that Irené Mascagni's early home, as well, also, as the home of her own lover, was within easy reach of the city. It was only natural to conjecture that if I kept her waiting there for orders she would utilize the opportunity for paying a visit to her friends and relatives, and also to her young mistress, if she were, as I supposed, in that neighbourhood. The result proved my conjecture correct."
 
 ===Chinese===
-"啊，是了，我明白了。请接着往下说。"
+“啊，是了，我明白了。请接着往下说。”
 
-"你该记得，正是在出殡那天，我把莉娜打发去了巴黎。在那之前，我已写信给吉勒罗伊勋爵，向他暗示了我的疑心，求他无论如何留在巴黎，把我可能发给他的任何吩咐，一字不差地照办。打发莉娜走的时候，我又给他写了一封信，告诉他莉娜几时到、住哪家客栈，吩咐他盯着她，一步一步地跟着她的行踪。从巴黎，我又把莉娜打发去那不勒斯，让她在那儿等候进一步的吩咐；而她浑然不觉的是，载她去那儿的那班火车上，也载着吉勒罗伊勋爵。那不勒斯是她在闲聊意大利生活时唯一向我提过名字的地方，但从她不经意间漏出的片言只语里，我有把握断定，伊雷娜·马斯卡尼早年的家，连带莉娜她自己那个情人的家，都在离那座城不远的地方。由此很自然便可推测：我若把她晾在那儿等吩咐，她必定会借这机会去探望亲友，也去探望她那位年轻的女主——倘若正如我所料，女主就在那一带的话。后来的结果证明，我猜对了。"
+“你该记得，正是在出殡那天，我把莉娜打发去了巴黎。在那之前，我已写信给吉勒罗伊勋爵，向他暗示了我的疑心，求他无论如何留在巴黎，把我可能发给他的任何吩咐，一字不差地照办。打发莉娜走的时候，我又给他写了一封信，告诉他莉娜几时到、住哪家客栈，吩咐他盯着她，一步一步地跟着她的行踪。从巴黎，我又把莉娜打发去那不勒斯，让她在那儿等候进一步的吩咐；而她浑然不觉的是，载她去那儿的那班火车上，也载着吉勒罗伊勋爵。那不勒斯是她在闲聊意大利生活时唯一向我提过名字的地方，但从她不经意间漏出的片言只语里，我有把握断定，伊雷娜·马斯卡尼早年的家，连带莉娜她自己那个情人的家，都在离那座城不远的地方。由此很自然便可推测：我若把她晾在那儿等吩咐，她必定会借这机会去探望亲友，也去探望她那位年轻的女主——倘若正如我所料，女主就在那一带的话。后来的结果证明，我猜对了。”
 
 ===Original===
 "And Lord Guilleroy, thus following her movements, step by step, came upon her and Miss Golding in company?"
@@ -5414,9 +5450,9 @@ She swept impetuously past her into the room.
 "He did. I think Lord Guilleroy deserves high encomium for the way in which he performed his share in this somewhat intricate case. No trained detective could have done better. He tracked Lena home to Alguida, a small hamlet within fifteen miles of Naples, and came upon her talking to Miss Golding, who stood at the gate of her grandfather's château dressed in her mother's Neapolitan dress. Miss Golding was unfeignedly glad to be taken possession of, so to speak, by one of her father's English friends, for she was becoming nervous and distressed at the position in which she found herself. Her mother was dead; her grandfather, a man of a violent temper, refused to allow her to leave his château, as he alleged he required, in his old age, the attendance of one who was his own kith and kin. Also there was in her mind a natural shrinking from the story she would have to tell her father, and the fear lest he might not be willing to forgive her for the part she had played. Nothing could have been more opportune than Lord Guilleroy's arrival. Miss Golding accorded to him her full confidence, and from this point the story ceases to be mine and becomes Lord Guilleroy's as communicated to him by Miss Golding."
 
 ===Chinese===
-"那么吉勒罗伊勋爵这样一步步跟着她的行踪，就撞见她跟戈尔丁小姐待在一块儿了？"
+“那么吉勒罗伊勋爵这样一步步跟着她的行踪，就撞见她跟戈尔丁小姐待在一块儿了？”
 
-"正是。我以为，吉勒罗伊勋爵在这桩颇为曲折的案子里，把他那一摊事办得十分漂亮，值得大加称道。再训练有素的侦探也不能办得比他更好了。他一路追踪莉娜，追到了阿尔圭达——那不勒斯十五英里外的一个小村子——正撞见她在跟戈尔丁小姐说话，小姐就站在她外祖父城堡的大门口，身上穿着她母亲那身那不勒斯式的衣裙。戈尔丁小姐见有她父亲的一位英国朋友，可以说是把她接管了过去，那是打心眼里高兴的，因为她身处的那般境地，正叫她越来越不安、越来越苦恼。她的母亲已经死了；她的外祖父是个脾气暴烈的人，不肯放她离开城堡，说是一把年纪了，身边离不得一个与他血脉相亲的人伺候。再者，她心里也自然而然地畏缩着，怕把她不得不对父亲讲的那番话讲出口，又怕他不肯宽恕她所扮下的那个角色。吉勒罗伊勋爵的到来，真是再及时也没有了。戈尔丁小姐对他推心置腹；从这一处起，这故事就不再是我的，而成了吉勒罗伊勋爵的——是戈尔丁小姐讲给他听的。"
+“正是。我以为，吉勒罗伊勋爵在这桩颇为曲折的案子里，把他那一摊事办得十分漂亮，值得大加称道。再训练有素的侦探也不能办得比他更好了。他一路追踪莉娜，追到了阿尔圭达——那不勒斯十五英里外的一个小村子——正撞见她在跟戈尔丁小姐说话，小姐就站在她外祖父城堡的大门口，身上穿着她母亲那身那不勒斯式的衣裙。戈尔丁小姐见有她父亲的一位英国朋友，可以说是把她接管了过去，那是打心眼里高兴的，因为她身处的那般境地，正叫她越来越不安、越来越苦恼。她的母亲已经死了；她的外祖父是个脾气暴烈的人，不肯放她离开城堡，说是一把年纪了，身边离不得一个与他血脉相亲的人伺候。再者，她心里也自然而然地畏缩着，怕把她不得不对父亲讲的那番话讲出口，又怕他不肯宽恕她所扮下的那个角色。吉勒罗伊勋爵的到来，真是再及时也没有了。戈尔丁小姐对他推心置腹；从这一处起，这故事就不再是我的，而成了吉勒罗伊勋爵的——是戈尔丁小姐讲给他听的。”
 
 ===Original===
 "It is, in fact, the other half of the story that was told you by Lena?"
@@ -5424,9 +5460,9 @@ She swept impetuously past her into the room.
 "It is; it starts from the period, twelve years back, when Mrs. Golding was supposed by her husband and child to be dead. Instead of dying, however, she had, after a month's stay at her father's lonely country house, joined a company of actors, then passing through Alguida. Her great personal beauty ensured her ready admission to the corps; and in her new life, no doubt, her vanity and innate love of coquetry found ample gratification. The faithful old nurse had followed her in her new career; the dramatic corps was actually in Naples when Mr. Golding arrived there, and the two women, neither of whom was disposed to enter upon the dull routine of English domestic life, had fabricated the lie in order the more effectually to retain their liberty. It is most probable that Count Mascagni knew nothing whatever of his daughter's movements at this period of her career. It is possible that, after a time, he may have believed her to be dead, for eleven years passed without his receiving any communication from her."
 
 ===Chinese===
-"这么着，这其实是你从莉娜那里听来的那故事的另一半？"
+“这么着，这其实是你从莉娜那里听来的那故事的另一半？”
 
-"正是；它从十二年前那段日子讲起——那时戈尔丁夫人在丈夫和女儿心目中已经死了。然而她并没有死，她在父亲那座偏僻的乡间宅子里住了一个月之后，便加入了一个正路过阿尔圭达的戏班子。她那惊人的美貌，使她轻而易举地被班子收了进去；而在这种新生活里，她的虚荣心和她天性里对卖弄风情的爱好，无疑得到了充分的满足。那忠心的老奶娘也跟着她踏上了这条新路；戈尔丁先生到那不勒斯时，那个戏班子恰巧就在那不勒斯，这两个女人——哪一个都不情愿去过英国人家那种沉闷刻板的日子——便编出了那个谎，好把自己的自由抓得更牢。马斯卡尼伯爵对他女儿这一段的行踪，多半是一无所知。过了一些时日，他也许就信了她已死，因为整整十一年过去，他没有收到过她半个字的音讯。"
+“正是；它从十二年前那段日子讲起——那时戈尔丁夫人在丈夫和女儿心目中已经死了。然而她并没有死，她在父亲那座偏僻的乡间宅子里住了一个月之后，便加入了一个正路过阿尔圭达的戏班子。她那惊人的美貌，使她轻而易举地被班子收了进去；而在这种新生活里，她的虚荣心和她天性里对卖弄风情的爱好，无疑得到了充分的满足。那忠心的老奶娘也跟着她踏上了这条新路；戈尔丁先生到那不勒斯时，那个戏班子恰巧就在那不勒斯，这两个女人——哪一个都不情愿去过英国人家那种沉闷刻板的日子——便编出了那个谎，好把自己的自由抓得更牢。马斯卡尼伯爵对他女儿这一段的行踪，多半是一无所知。过了一些时日，他也许就信了她已死，因为整整十一年过去，他没有收到过她半个字的音讯。”
 
 ===Original===
 "Eleven years! Was she on the stage the whole of that time?"
@@ -5434,9 +5470,9 @@ She swept impetuously past her into the room.
 "I have not been able to ascertain—in fact, I have not been very keen in making inquiries on this point, for it really is of little or no importance to the case. So far as we are concerned, her career is of importance only after her return to her father's house, now about a year ago. She came back one day, attended by Antonia, evidently out of health and in great poverty. Her father received her back conditionally; she had disgraced him and his ancient name, he said; dead she was supposed to be by her friends, dead she must remain—she must go nowhere, she must see no one."
 
 ===Chinese===
-"十一年！这十一年她都在唱戏吗？"
+“十一年！这十一年她都在唱戏吗？”
 
-"这一点我没能查实——其实，我也没怎么热心去打听这一点，因为它对本案实在无足轻重。就我们而言，她那一段经历要紧的，只是她回到父亲家中以后的事——那大约是一年前。有一天她回来了，由安东妮娅陪着，瞧着身子骨很差，穷困得很。她父亲是有条件地重新收留她的；据他说，她辱没了他和他那古老的姓氏；亲友们既当她已经死了，她就得继续当死人——哪儿也不许去，谁也不许见。"
+“这一点我没能查实——其实，我也没怎么热心去打听这一点，因为它对本案实在无足轻重。就我们而言，她那一段经历要紧的，只是她回到父亲家中以后的事——那大约是一年前。有一天她回来了，由安东妮娅陪着，瞧着身子骨很差，穷困得很。她父亲是有条件地重新收留她的；据他说，她辱没了他和他那古老的姓氏；亲友们既当她已经死了，她就得继续当死人——哪儿也不许去，谁也不许见。”
 
 ===Original===
 "Ah, a sad story! And I suppose after a time the poor woman's thoughts flew to her husband and little daughter?"
@@ -5444,9 +5480,9 @@ She swept impetuously past her into the room.
 "Yes. Antonia wrote to Lena that the mother was dying for the sight of her child, and implored her to tell René that her mother lived—a mother who had been cruelly treated alike by husband and father—and beg her, at all hazards, to come to her, that she might clasp her in her arms before the shadows of death closed in around her. This part of the story I had from René herself as we drove together to the Hall. The girl told me that when she read that letter all her blood was stirred within her. She was seized with a burning desire there and then to kiss that mother and to right her wrongs. For the moment she hated her father, felt that she must at once confront him and denounce him for his cruelty. Second thoughts suggested another course. Her father might forbid her all intercourse with her mother; she had plenty of money, why not start for Italy at once, and from her mother's lips dictate to her father the terms on which she would return to her English home? So the journey was planned, and Lena was promised by the young lady a pair of her handsome diamond earrings if she kept her secret till she herself gave her permission to speak. Not so much as a handbag was packed, for fear of exciting attention in the house; the undistinctive blue serge and sailor hat—supplemented subsequently by a thick veil—were selected as a travelling dress. Market-day at Langford, with a crowded railway station, was chosen for the day of departure, and the young lady walked the two miles that lay between it and her father's house in easy, leisurely fashion, as if she contemplated nothing more serious than a morning walk."
 
 ===Chinese===
-"唉，一个伤心的故事！我想，过了一些时候，那可怜女人的心思，就飞到了她丈夫和小女儿身上吧？"
+“唉，一个伤心的故事！我想，过了一些时候，那可怜女人的心思，就飞到了她丈夫和小女儿身上吧？”
 
-"是的。安东妮娅写信给莉娜，说那位母亲为了能看上孩子一眼，都快要死了，求她告诉蕾妮，她的母亲还活着——一个做母亲的，受尽了丈夫和父亲两方面的苛待——求她不顾一切地到她身边来，好赶在死亡的阴影合拢之前，把她抱在怀里。这一段故事，是我和蕾妮一同坐车去庄园时，她亲口讲给我听的。这姑娘告诉我，她读到那封信时，浑身的热血都翻腾起来了。她一下子被一股火一般的渴望攫住，恨不得立刻就亲吻那位母亲，替她申冤。那一时片刻，她恨透了她父亲，觉得非得立刻去当面质问他、声讨他的残忍不可。再一想，又另指了一条路子。她父亲说不定会禁止她与母亲有任何往来；她手头有的是钱，何不立时动身去意大利，从母亲口中，把她肯回英国那个家的条件，开给父亲听？于是这趟远行就这么定下了；年轻小姐许给莉娜，只要她替自己守住秘密、直到自己准她开口为止，便赏她一对自己那副漂亮钻石耳环。为了怕在宅子里惹人注意，连一只手提包都没收拾；那身毫不显眼的蓝色哔叽裙服和水手帽——后来又加了一层厚面纱——便被选作出门的行头。离家动身的日子，挑的是朗福德的集市日，那一天车站上人头攒动；这位年轻小姐把从车站到她父亲家这两英里的路，走得轻轻松松、不慌不忙，仿佛她盘算的不过是散一回早步罢了。"
+“是的。安东妮娅写信给莉娜，说那位母亲为了能看上孩子一眼，都快要死了，求她告诉蕾妮，她的母亲还活着——一个做母亲的，受尽了丈夫和父亲两方面的苛待——求她不顾一切地到她身边来，好赶在死亡的阴影合拢之前，把她抱在怀里。这一段故事，是我和蕾妮一同坐车去庄园时，她亲口讲给我听的。这姑娘告诉我，她读到那封信时，浑身的热血都翻腾起来了。她一下子被一股火一般的渴望攫住，恨不得立刻就亲吻那位母亲，替她申冤。那一时片刻，她恨透了她父亲，觉得非得立刻去当面质问他、声讨他的残忍不可。再一想，又另指了一条路子。她父亲说不定会禁止她与母亲有任何往来；她手头有的是钱，何不立时动身去意大利，从母亲口中，把她肯回英国那个家的条件，开给父亲听？于是这趟远行就这么定下了；年轻小姐许给莉娜，只要她替自己守住秘密、直到自己准她开口为止，便赏她一对自己那副漂亮钻石耳环。为了怕在宅子里惹人注意，连一只手提包都没收拾；那身毫不显眼的蓝色哔叽裙服和水手帽——后来又加了一层厚面纱——便被选作出门的行头。离家动身的日子，挑的是朗福德的集市日，那一天车站上人头攒动；这位年轻小姐把从车站到她父亲家这两英里的路，走得轻轻松松、不慌不忙，仿佛她盘算的不过是散一回早步罢了。”
 
 ===Original===
 "Of course, so soon as she reached London all was plain sailing to her?"
@@ -5454,9 +5490,9 @@ She swept impetuously past her into the room.
 "Yes. Lena, no doubt, supplied her with all necessary details respecting her journey. When she arrived at the Château Mascagni, she appears to have at once thoroughly succumbed to her mother's influence. Out of health although that mother was, René described her to me as the most fascinating woman she had ever met. I suppose the likeness between the two must have been something remarkable, for René said, after she had been a few days in the house and the mother had rallied a little in strength, the servants declared it was only by their dress that they could distinguish one from the other. On the fourth day after Miss Golding's arrival at the Château, her mother met her with a plan which, for fear of the effect that a refusal might have upon her health, she at once fell in with. It was to the effect that, instead of attempting negotiations with Mr. Golding through lawyers or by letter, she should herself go to him at his country house, throw herself upon his generosity, plead for forgiveness, and beg to be taken back to his heart once more."
 
 ===Chinese===
-"当然啦，她一到伦敦，往后便一路顺风了吧？"
+“当然啦，她一到伦敦，往后便一路顺风了吧？”
 
-"是的。毫无疑问，是莉娜把一路上要用的种种细节都供给她的。她到了马斯卡尼城堡（Château Mascagni）之后，似乎一下子就完完全全地落在了她母亲的影响之下。那位母亲虽说身子骨不好，蕾妮却向我形容她，说是自己见过的最迷人的女人。我想，母女俩相像的程度，必定是非同小可的，因为蕾妮说，她在那屋里住了几天、母亲稍稍恢复了些气力之后，仆人们都说，只有凭着她们穿的衣裳，才能把两人分得清。戈尔丁小姐到城堡后的第四天，她母亲便拿着一个主意来见她，她生怕一口回绝会伤了母亲的身体，便一口应承下来。那主意的大意是：与其隔着律师或写信去跟戈尔丁先生交涉，倒不如她亲自到他的乡间宅子里去，把一切托付给他的宽宏大量，恳求他的宽恕，求他重新把她接回心坎里去。"
+“是的。毫无疑问，是莉娜把一路上要用的种种细节都供给她的。她到了马斯卡尼城堡（Château Mascagni）之后，似乎一下子就完完全全地落在了她母亲的影响之下。那位母亲虽说身子骨不好，蕾妮却向我形容她，说是自己见过的最迷人的女人。我想，母女俩相像的程度，必定是非同小可的，因为蕾妮说，她在那屋里住了几天、母亲稍稍恢复了些气力之后，仆人们都说，只有凭着她们穿的衣裳，才能把两人分得清。戈尔丁小姐到城堡后的第四天，她母亲便拿着一个主意来见她，她生怕一口回绝会伤了母亲的身体，便一口应承下来。那主意的大意是：与其隔着律师或写信去跟戈尔丁先生交涉，倒不如她亲自到他的乡间宅子里去，把一切托付给他的宽宏大量，恳求他的宽恕，求他重新把她接回心坎里去。”
 
 ===Original===
 "But why did not Miss René accompany her mother on this journey?"
@@ -5466,17 +5502,17 @@ She swept impetuously past her into the room.
 "Well, anyhow, so far as I can make out, Miss René's own mother hadn't much to boast of—in the way of common sense, at any rate. In fact, the two together appear to me to have acted more like a couple of schoolgirls than anything else. What made Mrs. Golding dress up in her daughter's clothes?"
 
 ===Chinese===
-"可蕾妮小姐为什么不陪她母亲走这一趟呢？"
+“可蕾妮小姐为什么不陪她母亲走这一趟呢？”
 
-"蕾妮是要留着当一张底牌的。若是她父亲回绝了她母亲的请求，那么轮到她，就拒绝回家，而要跟着母亲和外祖父在阿尔圭达住下去。那姑娘在这一节骨眼上，似乎对她父亲怀着满腔怨愤——这种怨愤，也许是因想到他打算塞给她的那种继母，而越发强烈的。"
+“蕾妮是要留着当一张底牌的。若是她父亲回绝了她母亲的请求，那么轮到她，就拒绝回家，而要跟着母亲和外祖父在阿尔圭达住下去。那姑娘在这一节骨眼上，似乎对她父亲怀着满腔怨愤——这种怨愤，也许是因想到他打算塞给她的那种继母，而越发强烈的。”
 
-"哼，无论如何，据我看来，蕾妮小姐她这位亲妈，也实在没什么可夸的——至少在常识这一条上没有。说实在的，这娘儿俩凑在一块儿，干出的事倒更像一对女学生。戈尔丁夫人干嘛要换上她女儿的衣裳呢？"
+“哼，无论如何，据我看来，蕾妮小姐她这位亲妈，也实在没什么可夸的——至少在常识这一条上没有。说实在的，这娘儿俩凑在一块儿，干出的事倒更像一对女学生。戈尔丁夫人干嘛要换上她女儿的衣裳呢？”
 
 ===Original===
 "That, I believe, was a matter of convenience merely. Mrs. Golding had no money, and her father was not overburdened with riches, and what little he had he held tightly. She had, for some reason or other, returned home with next to no wardrobe; René's dress was suitable for travelling, and not likely to attract attention. They neither of them seem to have given a thought to the possibility of rewards being offered for tidings of René; and thus, no doubt, while waiting for her train in Paris, Mrs. Golding did not hesitate to show herself in Paris streets. I need not go into the details of her journey to Langford; they are already known to you. The poor woman, not seeing any conveyance at the country station, must have walked in the drenching rain to the Hall. At the hall door, possibly, her courage suddenly failed her, and, instead of ringing for admission, she creeps to a window to get a glimpse of the home-life within. That glimpse is fatal. She sees her husband and the woman he intends to marry seated together at table. She takes in at a glance the refinement of the home, together with the rigid conventionality of English domestic life. A wave of memory, perhaps, brings before her episodes in her past career altogether out of tune with this home picture. She feels the impracticability of the mission on which she is bent; a fit of her old impetuosity seizes her; she rushes away in the darkness, takes a wrong turning, perhaps—who knows—?"
 
 ===Chinese===
-"那一点，我想，纯粹是为了图个方便。戈尔丁夫人身无分文，她父亲也并不阔绰，仅有的一点还攥得死紧。不知为了什么缘故，她回家时几乎是两手空空、没带什么衣裳；蕾妮那身衣裳便于赶路，又不易惹人注目。这娘儿俩似乎谁也没往一处想：日后竟会有人为蕾妮的下落悬赏；正因如此，毫无疑问，戈尔丁夫人在巴黎等火车时，便毫不避讳地在巴黎街头露了面。她前往朗福德那一程的种种细情，我就不必细说了；那些你都已经知道。这可怜的女人，在那乡下小车站见不着任何车马，必定是冒着瓢泼大雨一路走到了庄园。到了门廊前，也许是她的勇气忽然垮了，于是她非但没有摇铃求见，反倒悄悄摸到一扇窗前，想瞧一眼里头的家居生活。这一眼，便要了她的命。她看见她丈夫和他打算迎娶的那个女人，并肩坐在桌前。她一眼便看尽了那份家居的雅致，连同英国家庭生活那刻板的体面。也许一阵回忆涌上来，把她过去经历中种种与此番温馨家居格格不入的片段，推到了她眼前。她感到自己执意要办的这趟差事，实在行不通；她那一向的急性子忽然发作；她在黑暗里夺路而逃，也许拐错了一个弯——谁知道呢？——"
+“那一点，我想，纯粹是为了图个方便。戈尔丁夫人身无分文，她父亲也并不阔绰，仅有的一点还攥得死紧。不知为了什么缘故，她回家时几乎是两手空空、没带什么衣裳；蕾妮那身衣裳便于赶路，又不易惹人注目。这娘儿俩似乎谁也没往一处想：日后竟会有人为蕾妮的下落悬赏；正因如此，毫无疑问，戈尔丁夫人在巴黎等火车时，便毫不避讳地在巴黎街头露了面。她前往朗福德那一程的种种细情，我就不必细说了；那些你都已经知道。这可怜的女人，在那乡下小车站见不着任何车马，必定是冒着瓢泼大雨一路走到了庄园。到了门廊前，也许是她的勇气忽然垮了，于是她非但没有摇铃求见，反倒悄悄摸到一扇窗前，想瞧一眼里头的家居生活。这一眼，便要了她的命。她看见她丈夫和他打算迎娶的那个女人，并肩坐在桌前。她一眼便看尽了那份家居的雅致，连同英国家庭生活那刻板的体面。也许一阵回忆涌上来，把她过去经历中种种与此番温馨家居格格不入的片段，推到了她眼前。她感到自己执意要办的这趟差事，实在行不通；她那一向的急性子忽然发作；她在黑暗里夺路而逃，也许拐错了一个弯——谁知道呢？——”
 
 ===Original===
 "Ah, yes; and the stream was there waiting for her, and she thought she would end it all. Poor soul!"
@@ -5488,10 +5524,11 @@ She swept impetuously past her into the room.
 "No," said Loveday, as she steeled herself comfortably in a corner; "Mrs. Greenhow has shown herself in her true colours at this time of distress, and, from what I hear, will stand but little chance of becoming the second Mrs. Golding. Lord Guilleroy and the runaway René are the only two who will have to be congratulated as bride and bridegroom."
 
 ===Chinese===
-"啊，是了；那条小溪就在那儿等着她，她便想着一了百了吧。可怜的人！"
 
-"又或者，"洛芙迪满含怜悯地说，"她穿过黑暗一路走去时，孩提时听过的某个圣徒与殉道者的甜美故事，隐隐约约地浮上了她的脑际，于是她想，她要竭力向那个被她深深伤害过的人作出补偿——办法便是，不再挡在他日后幸福的路上。我的火车来了！唉，是啊；这是个悲伤、悲伤的故事！"
+“啊，是了；那条小溪就在那儿等着她，她便想着一了百了吧。可怜的人！”
 
-"是啊；眼下这一阵子，庄园里那一家的境况是有点黯淡，这我承认，"拉姆齐一面替洛芙迪关上车门，一面说，"可不出多久，他们就会翻过这一页的。我敢打赌，年内那宅子里准得办上两桩婚事。"
+“又或者，”洛芙迪满含怜悯地说，“她穿过黑暗一路走去时，孩提时听过的某个圣徒与殉道者的甜美故事，隐隐约约地浮上了她的脑际，于是她想，她要竭力向那个被她深深伤害过的人作出补偿——办法便是，不再挡在他日后幸福的路上。我的火车来了！唉，是啊；这是个悲伤、悲伤的故事！”
 
-"不，"洛芙迪说着，把自己舒舒服服地安顿在一个角落里；"格林豪太太在这般患难之时，已露出了她的真面目，据我所闻，她想做成第二任戈尔丁夫人，希望怕是微乎其微了。吉勒罗伊勋爵和那位私奔出走的蕾妮，才是仅有的两位将以新郎新娘的身份受人道贺的。"
+“是啊；眼下这一阵子，庄园里那一家的境况是有点黯淡，这我承认，”拉姆齐一面替洛芙迪关上车门，一面说，“可不出多久，他们就会翻过这一页的。我敢打赌，年内那宅子里准得办上两桩婚事。”
+
+“不，”洛芙迪说着，把自己舒舒服服地安顿在一个角落里；“格林豪太太在这般患难之时，已露出了她的真面目，据我所闻，她想做成第二任戈尔丁夫人，希望怕是微乎其微了。吉勒罗伊勋爵和那位离家出走的蕾妮，才是仅有的两位将以新郎新娘的身份受人道贺的。”

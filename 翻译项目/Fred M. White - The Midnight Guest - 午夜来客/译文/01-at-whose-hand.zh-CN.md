@@ -52,13 +52,15 @@ The well-trained servant forgot his manners for the moment.
 The footman collected his scattered wits, and stammered out some kind of apology. There were other newsboys racing down the Lane now. It seemed as if London was ringing with the name of Louis Delahay. Then the great double doors of the big house closed sullenly and shut out the horrid sound. At any other time the veiled woman might have been free to admire the luxury and extravagant good taste of her surroundings. There were many people who regarded Lord Ravenspur as the most fortunate and talented man in London. Not only had he been born to the possession of a fine old title, but he had almost unlimited wealth as well. As if this were not sufficient, Nature had endowed him with a handsome presence and an intellect far beyond the common. Apparently there was nothing that Ravenspur could not do. He was a fine sportsman, and a large number of his forty odd years had been spent big game shooting abroad. What time he passed in England was devoted almost exclusively to artistic pursuits. As a portrait painter Ravenspur stood on a level with the great masters of his time. More than one striking example of sculpture had come from his chisel. He had as much honour in the Salons of Vienna and Paris as he had within the walls of Burlington House. In fine, Ravenspur was a great personage, a popular figure in society, and well known everywhere. His lavish hospitality was always in the best of good taste, and the entrée to 799, Park Lane was accounted a rare privilege by all his friends.
 
 ===Chinese===
-男仆定下散乱的方寸，结结巴巴地道了个歉。这时又有别的报童沿着帕克巷一路叫喊着跑来。整个伦敦，仿佛都被路易斯·德拉海的名字震响了。随后，那幢大宅厚重的双扇大门沉沉合拢，把那可憎的声音关在了门外。若在平日，这位蒙纱的妇人尽可以从容玩赏四周的奢华陈设，和那不惜工本却分毫不失雅致的趣味。多少人把拉文斯珀勋爵看作伦敦最幸运、最有才华的人物。他不但生来承袭了显赫的古老爵位，还坐拥几乎取之不尽的财富。仿佛这犹有未足，造物主义另赐他一表人材，和一副远迈常人的头脑。看样子，世上就没有拉文斯珀不会的事。他是出色的运动家，四十开外的年岁里，许多个年头都是在国外猎狩猛兽中度过的。而他在英国逗留的日子，则几乎尽数奉献给了艺术。作为肖像画家，拉文斯珀与他那个时代的大师们并驾齐驱；出自他凿下的雕塑杰作，也不止一件。他在维也纳和巴黎的沙龙（Salon）里享有的声誉，同在伯灵顿宫（Burlington House）高墙之内的一般无二。总而言之，拉文斯珀是个了不得的大人物，是社交界人人乐见的名流，走到哪里都无人不晓。他丰盛好客的款待向来格调最为高雅，因此，能自由出入帕克巷 799 号，在他的朋友们看来，向来被视为一份难得的殊荣。
+
+男仆定下散乱的方寸，结结巴巴地道了个歉。这时又有别的报童沿着帕克巷一路叫喊着跑来。整个伦敦，仿佛都被路易斯·德拉海的名字震响了。随后，那幢大宅厚重的双扇大门沉沉合拢，把那可憎的声音关在了门外。若在平日，这位蒙纱的妇人尽可以从容玩赏四周的奢华陈设，和那不惜工本却分毫不失雅致的趣味。多少人把拉文斯珀勋爵看作伦敦最幸运、最有才华的人物。他不但生来承袭了显赫的古老爵位，还坐拥几乎取之不尽的财富。仿佛这犹有未足，造物主亦另赐他一表人材，和一副远迈常人的头脑。看样子，世上就没有拉文斯珀不会的事。他是出色的运动家，四十开外的年岁里，许多个年头都是在国外猎狩猛兽中度过的。而他在英国逗留的日子，则几乎尽数奉献给了艺术。作为肖像画家，拉文斯珀与他那个时代的大师们并驾齐驱；出自他凿下的雕塑杰作，也不止一件。他在维也纳和巴黎的沙龙（Salon）里享有的声誉，同在伯灵顿宫（Burlington House）高墙之内的一般无二。总而言之，拉文斯珀是个了不得的大人物，是社交界人人乐见的名流，走到哪里都无人不晓。他丰盛好客的款待向来格调最为高雅，因此，能自由出入帕克巷 799 号，在他的朋友们看来，向来被视为一份难得的殊荣。
 
 ===Original===
 But the woman in black was thinking nothing of this, as she followed the footman along marble corridors to a sunny morning-room at the back of the house. The footman indicated a chair, but the visitor waved him aside with a gesture of impatience.
 
 ===Chinese===
-可是这位黑衣妇人对此全无所觉，只是跟着男仆沿大理石走廊走去，来到宅子后部一间洒满晨光的起居室。男仆指了指一张椅子，来客却不耐烦地一挥手，把他挥开了。
+
+可是这位黑衣妇人对此全无所觉，只是跟着男仆沿大理石走廊走去，来到宅子后部一间洒满阳光的晨室。男仆指了指一张椅子，来客却不耐烦地一挥手，把他挥开了。
 
 ===Original===
 “Go and fetch your master at once,” she said.

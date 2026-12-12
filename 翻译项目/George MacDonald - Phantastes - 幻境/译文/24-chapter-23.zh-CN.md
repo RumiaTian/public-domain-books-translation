@@ -280,9 +280,10 @@ Here the knight checked himself, and said no more. Neither did I urge the conver
 Thus we journeyed for several days, resting at night in such shelter as we could get; and when no better was to be had, lying in the forest under some tree, on a couch of old leaves.
 
 ===Chinese===
-「『她后来怎么样了？』我问。」
 
-「『我把她带回家，带回我的城堡，她把她的故事原原本本讲给我听；可我一直觉得，仿佛在听一个孩子说梦话。她的故事在我心里怎么也理不出头绪，虽然它自己倒像有一定的次序。我的妻子——』」
+「她后来怎么样了？」我问。
+
+「我把她带回家，带回我的城堡，她把她的故事原原本本讲给我听；可我一直觉得，仿佛在听一个孩子说梦话。她的故事在我心里怎么也理不出头绪，虽然它自己倒像有一定的次序。我的妻子——」
 
 说到这里，骑士忽然收住，不再往下说了。我也没有把话头再往前引。
 

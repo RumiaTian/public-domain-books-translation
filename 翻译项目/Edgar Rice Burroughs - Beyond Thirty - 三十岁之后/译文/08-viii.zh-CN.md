@@ -82,7 +82,7 @@ A couple of soldiers snapped the first ring around the neck of a powerful white 
 
 第二天早晨，他们开拔了。当他们被带到校场上集合时，我们这些俘虏也被从监房里押出来，在他们面前列成一排。有人抬来几条长链，链环上每隔几尺便垂着一只铁环。起初我猜不出这些链子的用途，但很快就见分晓了。
 
-两名士兵把第一只铁环咔嗒一声扣在一个健壮的白人奴隶颈上，其余的人被一个个赶到位子上，把我们脖子挨着脖子锁在一起的活计开始了。
+两名士兵把第一只铁环咔嗒一声扣在一个健壮的白奴颈上，其余的人被一个个赶到位子上，把我们脖子挨着脖子锁在一起的活计开始了。
 
 ===Original===
 The colonel stood watching the procedure. Presently his eyes fell upon me, and he spoke to a young officer at his side. The latter stepped toward me and motioned me to follow him. I did so, and was led back to the colonel.
@@ -94,7 +94,7 @@ About three hundred prisoners who had been housed in six prisons at the post mar
 ===Chinese===
 上校站在一旁看着这套程序。不多时，他的目光落在我身上，对身旁一名年轻军官说了句话。那军官朝我走来，示意我跟他走。我跟上去，被带回上校面前。
 
-这时我已能听懂他们那种古怪语言的几个词。上校问我，是否宁愿留在哨所做他的贴身仆人，我尽可能斩钉截铁地表示愿意，因为普通士兵虐待白人奴隶的凶残我见得够多了——我可不想脖子上拴着锁链，踏上一程不知多远的行军，被二十来个士兵挥着长鞭驱赶着加快脚步。
+这时我已能听懂他们那种古怪语言的几个词。上校问我，是否宁愿留在哨所做他的贴身仆人，我尽可能斩钉截铁地表示愿意，因为普通士兵虐待白奴的凶残我见得够多了——我可不想脖子上拴着锁链，踏上一程不知多远的行军，被二十来个士兵挥着长鞭驱赶着加快脚步。
 
 那天早晨，关押在哨所六座监房里的三百名上下的俘虏走出了大门，奔向怎样的命运与前途，我无从猜测。这些可怜虫自己也一样，除了知道要去别处继续为奴——自被黑人征服者俘获以来，他们过的便是这种日子——除此之外，对未来便只有最模糊的概念：那是一种将一直延续、直到死亡才得解脱的奴役。
 
@@ -156,7 +156,7 @@ He has a standing army of ten million men, and his people possess slaves﻿—wh
 
 梅内利克十四世是整个非洲大陆无可争议的主宰，统治着古欧洲全境——不列颠群岛、斯堪的纳维亚和俄罗斯东部除外——还在昔日的阿拉伯和亚洲的土耳其故地拥有大片领地和兴旺的殖民地。
 
-他拥有一千万人的常备军，他的人民蓄有奴隶——白人奴隶——多达一千万到一千五百万。
+他拥有一千万人的常备军，他的人民蓄有奴隶——白奴——多达一千万到一千五百万。
 
 ===Original===
 Colonel Belik was much surprised, however, upon his part, to learn of the great nation which lay across the ocean, and when he found that I was a naval officer, he was inclined to accord me even greater consideration than formerly. It was difficult for him to believe my assertion that there were but few blacks in my country, and that these occupied a lower social plane than the whites.
@@ -228,7 +228,7 @@ The day after we arrived, the town was gaily decorated with flags, streamers, go
 Colonel Belik had accorded me the greatest liberty, permitting me to go where I pleased, after my few duties had been performed. As a result of his kindness, I spent much time wandering about New Gondar, talking with the inhabitants, and exploring the city of black men.
 
 ===Chinese===
-这座城镇的名字，从阿比西尼亚语译过来，叫做新贡达尔（New Gondar）。我确信，它就矗立在古柏林（Berlin）——旧德意志帝国昔日的都城——的废墟之上，但除了新城用上那些旧建筑材料，故城已不留一丝痕迹。
+这座城镇的名字，从阿比西尼亚语译过来，叫做新贡达尔（New Gondar）。我确信，它就矗立在古柏林——旧德意志帝国昔日的都城——的废墟之上，但除了新城用上那些旧建筑材料，故城已不留一丝痕迹。
 
 我们抵达的第二天，全城便张挂起旗帜、彩带、华丽的毯子和旌旗，装点得一片喜庆，因为谣传得到证实——皇帝驾临。
 
@@ -370,7 +370,7 @@ My blood boiled. To stand there, inactive, while a negro struck down that brave 
 ===Chinese===
 “跪下！跪下！”司仪官厉声呵斥，朝她跨出一步，半拔出佩剑。
 
-我的血沸腾了。难道要站在那里袖手旁观，任凭一个黑人扑倒我自己族中这位勇敢的姑娘！我本能地跨前一步，想挡住那人的去路。但就在同一瞬，梅内利克抬手做了个手势，止住了那军官。皇帝似乎来了兴致，对姑娘的态度并无半点愠怒。
+我的血沸腾了。难道要站在那里袖手旁观，任凭一个黑人击倒我自己族中这位勇敢的姑娘！我本能地跨前一步，想挡住那人的去路。但就在同一瞬，梅内利克抬手做了个手势，止住了那军官。皇帝似乎来了兴致，对姑娘的态度并无半点愠怒。
 
 “且让我们问问，”他用圆滑悦耳的嗓音说，“这位年轻女子为何不肯向她的君主致敬。”说着，他亲自径直向她发问。
 

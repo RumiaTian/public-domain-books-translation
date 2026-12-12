@@ -22,13 +22,15 @@ A small, black scout-ship, commanded jointly by Master Pilot John K. Kinnison an
 “Huh? Beauties? Plural? Next time I see a party whose pictures are cluttering up this whole ship I’ll tell her about your polygamous ideas. I’ll ignore that crack about my mustache, though, since you can’t raise one of your own. I’m ignoring you, too﻿—like this, see?” Ostentatiously turning his back upon the lounging Kinnison, Northrop stepped carefully over three or four breadboard hookups and stared into the plate over the watch officer’s shoulder. He then studied the chart. “*Was ist los*, Stu? I don’t see a thing.”
 
 ===Chinese===
-「啊？美？还复数？下回我见到那位照片贴满全舰的姑娘，我要把你这套一夫多妻的念头讲给她听。不过你损我小胡子那一句，我就不计较了，反正你自己连一根都蓄不起来。我也不理你了——就这样，瞧见没？」诺斯罗普大张旗鼓地把背转向懒洋洋躺坐着的金尼森，小心翼翼迈过三四组试验电路板，从值班军官的肩头上方盯进显像板里。接着他又研究起星图来。「*Was ist los*（出什么事了），斯图（Stu）？我什么也没瞧见。」
+
+「啊？美人？还复数？下回我见到那位照片贴满全舰的姑娘，我要把你这套一夫多妻的念头讲给她听。不过你损我小胡子那一句，我就不计较了，反正你自己连一根都蓄不起来。我也不理你了——就这样，瞧见没？」诺斯罗普大张旗鼓地把背转向懒洋洋躺坐着的金尼森，小心翼翼迈过三四组试验电路板，从值班军官的肩头上方盯进显像板里。接着他又研究起星图来。「*Was ist los*（出什么事了），斯图（Stu）？我什么也没瞧见。」
 
 ===Original===
 “More Jack’s line than yours, Mase. This system we’re headed for is a triple, and the chart says it’s a double. Natural enough, of course. This whole region is unexplored, so the charts are astronomicals, not surveys. But that makes us Prime Discoverers, and our Commanding Officer﻿—and the book says ‘Officer,’ not ‘Officers’﻿—has got to.﻿ ﻿…”
 
 ===Chinese===
-「这更该是杰克的差事，不是你的，梅斯。我们正驶向的这个星系是三合星，星图上却标着双星。这当然不足为怪。整个这一带都未经勘察，所以星图是天测图，不是测绘图。但这样一来我们就是首席发现者（Prime Discoverers）了，而我们的指挥官——条令上写的是单数『Officer』，不是复数『Officers』——就必须……」
+
+「这更该是杰克的差事，不是你的，梅斯。我们正驶向的这个星系是三合星，星图上却标着双星。这当然不足为怪。整个这一带都未经勘察，所以星图是天测图，不是测绘图。但这样一来我们就是首席发现者（Prime Discoverers）了，而我们的指挥官——条令上写的是单数『军官』（Officer），不是复数『军官们』（Officers）——就必须……」
 
 ===Original===
 “That’s me, now,” Jack announced, striding grandly toward the plate. “Amscray, oobsbay. *I* will name the baby. *I* will report. *I* will go down in history.﻿ ﻿…”
@@ -358,7 +360,8 @@ It struck the barrier and stopped. That is, its forward motion stopped, but its 
 The creature, now in the shadow of the ’Troncist’s helmet, slowed down abruptly﻿—went limp﻿—collapsed.
 
 ===Chinese===
-那小东西这时处在『小诺电子师』头盔的阴影里，骤然慢了下来——瘫软——瘫倒。
+
+那小东西这时处在「小诺电子师」头盔的阴影里，骤然慢了下来——瘫软——瘫倒。
 
 ===Original===
 “Get out of his light!” Jack snapped, and pushed his friend violently away; and as the vicious sunlight struck it, the native revived and began to revolve as vigorously as before. “I’ve got a hunch. Sounds screwy﻿—never heard of such a thing﻿—but it acts like an energy-converter. Eats energy, raw and straight. No storage capacity﻿—on this world he wouldn’t need it﻿—a few more seconds in the shade would probably have killed him, but there’s no shade here. Therefore, he can’t be dangerous.”
@@ -484,7 +487,8 @@ Jack liberated his captive and aimed it to pass within a few feet of one of the 
 Samms explained rapidly, concluding: “So I would like to have you throw a globe of scouts around this whole Zabriskan system. One detet1 out and one detet apart, so as to be able to slap a tracer onto any ship laying a beam to this planet, from any direction whatever. It would not take too many scouts, would it?”
 
 ===Chinese===
-萨姆斯迅速说明，末了道：「所以我想请你围着这整个扎布里斯卡星系撒一圈侦察舰。在外一 detet1 处、彼此相隔一 detet，这样无论哪个方向，只要有飞船朝这颗行星架设波束，都能给它贴上一具示踪器。这用不了太多侦察舰，对吧？」
+
+萨姆斯迅速说明，末了道：「所以我想请你围着这整个扎布里斯卡星系撒一圈侦察舰。在外一 detet（自造距离单位，指一艘飞船能探测到另一艘的距离，详见尾注）处、彼此相隔一 detet，这样无论哪个方向，只要有飞船朝这颗行星架设波束，都能给它贴上一具示踪器。这用不了太多侦察舰，对吧？」
 
 ===Original===
 “No; but it wouldn’t be worth while.”
@@ -574,7 +578,8 @@ Then Jill. “I can’t prove it, any more than I could before, but I’m pretty
 “The fact seems to be that Morgan has always had all the left-wingers of the Nationalists under his thumb. Now he and his man Friday, Representative Flierce, are wooing all the radicals and so-called liberals on our side of both Senate and House﻿—a new technique for him﻿—and they’re offering plenty of the right kind of bait. He has the commentators guessing, but there’s no doubt whatever in my mind that he is aiming at next Election Day and our Galactic Council.”
 
 ===Chinese===
-「事实似乎是，摩根向来把国家派的整个左翼攥在手心里。如今他带着他的贴身跟班、众议员弗利尔斯（Representative Flierce），正向我们这一边参众两院的激进派和所谓自由派大献殷勤——这对他是个新招数——而且他们抛出的诱饵相当对路。评论员们被他弄得满腹狐疑，但我心里毫无疑问：他瞄准的是下一个大选日和我们的银河委员会。」
+
+「事实似乎是，摩根向来把国家派的整个左翼攥在手心里。如今他带着他的贴身跟班、弗利尔斯众议员（Representative Flierce），正向我们这一边参众两院的激进派和所谓自由派大献殷勤——这对他是个新招数——而且他们抛出的诱饵相当对路。评论员们被他弄得满腹狐疑，但我心里毫无疑问：他瞄准的是下一个大选日和我们的银河委员会。」
 
 ===Original===
 “And you and Dronvire are sitting idly by, doing nothing, of course?”

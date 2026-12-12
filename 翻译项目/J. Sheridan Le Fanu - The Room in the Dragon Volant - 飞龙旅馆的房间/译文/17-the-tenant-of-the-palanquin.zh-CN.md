@@ -74,9 +74,10 @@ Paris had lost its charm for me. I hurried through the little business I had to 
 I was delayed some time by my stockbroker. I had a very large sum, as I told you, at my banker’s, uninvested. I cared very little for a few days’ interest﻿—very little for the entire sum, compared with the image that occupied my thoughts, and beckoned me with a white arm, through the dark, toward the spreading lime-trees and chestnuts of the Château de la Carque. But I had fixed this day to meet him, and was relieved when he told me that I had better let it lie in my banker’s hands for a few days longer, as the funds would certainly fall immediately. This accident, too, was not without its immediate bearing on my subsequent adventures.
 
 ===Chinese===
+
 一路上，伯爵仰在车厢里，黑绸围巾一直掩到鼻子，帽子遮着眼睛，缩在角落里打盹；我回来时，他还是这副模样。
 
-巴黎于我已失了魅力。我匆匆办完手头那几件小事，一心只盼回到飞龙旅馆那间安静的屋子，回到拉卡尔克城堡愁惨的树林，回到我那桩狂热而不光彩的罗曼司的对象近旁——那份近在咫尺的、骚动而令人战栗的魔力。
+巴黎于我已失了魅力。我匆匆办完手头那几件小事，一心只盼回到飞龙旅馆那间安静的屋子，回到拉卡尔克城堡愁惨的树林，回到我那桩狂热而不光彩的罗曼史的对象近旁——那份近在咫尺的、骚动而令人战栗的魔力。
 
 证券经纪人又耽搁了我一阵。如我告诉过你的，我在银行里存着一大笔款子，尚未投资。几天的利息，我全不放在心上——同占据我心头的那幅影像相比，整笔款子又算得了什么；那影像正伸出雪白的手臂，穿过黑暗，朝着拉卡尔克城堡舒展的菩提树和栗树向我招手。可我约的正是今天同他见面；他对我说，款项不妨再在银行里搁上几天，因为公债行情眼看要跌——这话叫我松了口气。这桩小小的意外，日后同我的奇遇也正有着直接的干系。
 

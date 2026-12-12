@@ -89,7 +89,7 @@ Mr. Holland sat reading, his feet resting on a chair.
 
 这是个漂亮的大字眼，念在嘴里，多少能给这个心绪不宁的澳大利亚人一点安慰。他洗净了脸和手，走进小厨房去给主人预备晚饭。
 
-霍兰先生的房子妙不可言。凡是人类巧思想得出的省力气力的家什，屋里一应俱全。家具虽说豪华，数量却不多。每个房间都装着真空吸尘管，接上软管喷嘴，按一下开关，几分钟就能把一间屋子掸扫干净。从屋后的厨房到餐室，装着两条电控的循环传送带，不多时便把他那位司机兼厨子做好的极简单的饭食送上了桌。
+霍兰先生的房子妙不可言。凡是人类巧思想得出的省力的家什，屋里一应俱全。家具虽说豪华，数量却不多。每个房间都装着真空吸尘管，接上软管喷嘴，按一下开关，几分钟就能把一间屋子掸扫干净。从屋后的厨房到餐室，装着两条电控的循环传送带，不多时便把他那位司机兼厨子做好的极简单的饭食送上了桌。
 
 残羹撤了下去，司机也被打发回自己的住处——一座同小屋隔开的单间小房——随后扳动开关，给餐具柜上那台自动咖啡渗滤壶通了电。
 
@@ -306,7 +306,7 @@ She gasped.
 
 “什么时候？”她吃了一惊，问。
 
-“就现在，下星期；反正越快越好。”他微微一笑，走到她跟前，一握住她的手。
+“就现在，下星期；反正越快越好。”他微微一笑，走到她跟前，握住她的手。
 
 ===Original===
 “May, dear, you know I love you. You know there is nothing in the world I would not do for you, no sacrifice that I would not make.”
@@ -666,7 +666,7 @@ His speculation proved to be correct, for on the third day after the crime three
 
 John Minute, apprised by telegram of the fact, said nothing; for the money had been paid in by his confidential secretary, Jasper Cole, and there was excellent reason why he did not desire to emphasize the fact.
 ===Chinese===
-“理论上说，只要抄下了钞票的编号，钱就追得回来，”他说，“可实际上几乎不可能。就算一张 500 英镑的大票，出手也毫不费事。要不了两三个星期，您多半就会看见它们在市面上流通了。”
+“理论上说，只要抄下了钞票的编号，钱就追得回来，”他说，“可实际上几乎不可能。就算一张 500 英镑的大票，出手也毫不费事。要不了一两个星期，您多半就会看见它们在市面上流通了。”
 
 他的推测果然应验：案发后第三天，三张失窃的钞票以古怪的方式露了面。
 

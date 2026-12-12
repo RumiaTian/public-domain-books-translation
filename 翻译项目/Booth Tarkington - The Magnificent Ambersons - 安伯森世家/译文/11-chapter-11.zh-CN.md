@@ -22,9 +22,10 @@ Isabel did blush, but she laughed. "Who wouldn't blush!" she cried, and her sist
 "The important thing," said Fanny jovially, "is that Wilbur did get her, and not only got her, but kept her!"
 
 ===Chinese===
+
 少校星期天晚宴上向来要喝三杯香槟，这会儿第三杯正喝到底。“依*你*说呢，伊莎贝尔？我的老天！”他擂着桌子嚷道，“她脸红啦！”
 
-伊莎贝尔果真红了脸，却笑了。“换了谁不脸红呢！”她喊道，她的妯娌赶忙过来给她解围。
+伊莎贝尔果真红了脸，却笑了。“换了谁不脸红呢！”她喊道，她的小姑子赶忙过来给她解围。
 
 “顶要紧的是，”范妮乐呵呵地说，“威尔伯到底娶到了她，而且不单娶到了，还一直把她留在身边呢！”
 
@@ -60,9 +61,10 @@ George was not one of those who joined in this applause. He considered his grand
 "You'd make an amiable stepmother-in-law!" he called after her. "I'll be careful about proposing to Lucy!"
 
 ===Chinese===
-“你给我收起对你亲戚们的那些数落，”有一天她火冒三丈地喝道，“倒想一想你自己的行径吧！你说人家会'嚼舌头'，嚼我——嚼我不过对一位老朋友和气些！他们爱怎么嚼，与我有何相干？我看这家里若有人被议论，被议论的也是那个放肆的小毛孩子：什么都不放在眼里，连照应照应自己的事都不会！”
 
-“'小毛孩子'，范妮姑妈！”乔治放声大笑，“好文雅！还有那声'*小*毛孩子'——我都长过五英尺十一英寸啦！”
+“你给我收起对你亲戚们的那些数落，”有一天她火冒三丈地喝道，“倒想一想你自己的行径吧！你说人家会‘嚼舌头’，嚼我——嚼我不过对一位老朋友和气些！他们爱怎么嚼，与我有何相干？我看这家里若有人被议论，被议论的也是那个放肆的小毛孩子：什么都不放在眼里，连照应照应自己的事都不会！”
+
+“‘小毛孩子’，范妮姑妈！”乔治放声大笑，“好文雅！还有那声‘*小*毛孩子’——我都长过五英尺十一英寸啦！”
 
 “话我就这么说了！”她边走边呛道，“真不明白露西怎么受得了你！”
 
@@ -96,7 +98,8 @@ George was puzzled. "What do you mean: time being like the sky and smoke?"
 "and then, in such a little while, it's not there at all; nothing is left but the sky, and the sky keeps on being just the same forever."
 
 ===Chinese===
-“是不怎么像，”她说，“而且我猜，打心眼里说，我自己觉着还跟你一样年轻；可用不了几年，我就不得不开始*显*老了。这一天是真的会来的！”她叹了口气，仍在微笑。“我总觉得，这个夏天对你准是个快活的夏天——一个地道的'玫瑰与美酒之夏'——只是兴许少了酒。'采撷玫瑰须趁早'——还是采撷樱草来着？光阴当真飞逝，或者，倒不如说更像天——和烟——”
+
+“是不怎么像，”她说，“而且我猜，打心眼里说，我自己觉着还跟你一样年轻；可用不了几年，我就不得不开始*显*老了。这一天是真的会来的！”她叹了口气，仍在微笑。“我总觉得，这个夏天对你准是个快活的夏天——一个地道的‘玫瑰与美酒之夏’——只是兴许少了酒。‘采撷玫瑰须趁早’——还是采撷樱草来着？光阴当真飞逝，或者，倒不如说更像天——和烟——”
 
 小乔治给弄糊涂了。“你说时间像天和烟，这是什么意思？”
 
@@ -150,13 +153,14 @@ She cheered up, and smiled again, but shook her head. "I never can bear to see y
 "No," Isabel smiled. "The 'automobile concern' is all Eugene's, and it's so small I understand it's taken hardly anything. No; your father has always prided himself on making only the most absolutely safe investments, but two or three years ago he and your Uncle George both put a great deal—pretty much everything they could get together, I think—into the stock of rolling-mills some friends of theirs owned, and I'm afraid the mills haven't been doing well."
 
 ===Chinese===
+
 “胡说八道！”乔治大笑，“他一整个夏天都是那副样子。依我看，跟他这一辈子的模样比，并没有多大两样。他到底有什么毛病？”
 
 “他的生意，他向来不很多跟我谈，不过我想，他一直在为去年做下的几笔投资发愁。我担心这份愁苦伤了他的身子。”
 
 “什么投资？”乔治追问，“他总没有掺和摩根先生的汽车生意吧？”
 
-“没有，”伊莎贝尔笑道，“'汽车生意'是尤金一个人的，而且小得很，据我知道，几乎没占用什么本钱。不是的；你父亲向来以只做万无一失的投资自许，可两三年前，他跟你的乔治舅舅（Uncle George）都往里投了一大笔钱——我想，差不多把凑得出的家当全填了进去——买的是几位朋友开办的轧钢厂的股票，我怕那些厂子近来不大景气。”
+“没有，”伊莎贝尔笑道，“‘汽车生意’是尤金一个人的，而且小得很，据我知道，几乎没占用什么本钱。不是的；你父亲向来以只做万无一失的投资自许，可两三年前，他跟你的乔治舅舅（Uncle George）都往里投了一大笔钱——我想，差不多把凑得出的家当全填了进去——买的是几位朋友开办的轧钢厂的股票，我怕那些厂子近来不大景气。”
 
 ===Original===
 "What of that? Father needn't worry. You and I could take care of him the rest of his life on what grandfather—"

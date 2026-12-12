@@ -34,7 +34,7 @@ The lieutenant remarked that there was no hope of a calm for the next twenty-fou
 
 “不出一个钟头，我们就能拿住他。”文森特舰长说着，做出一副像是要搓手的样子，却忽然把肘一撑，靠在了栏杆上。“说到底，”他接着道，“说白了，这是阿米莉亚号跟夜色之间的一场赛跑。”
 
-“今儿天黑得早。”大副说着，甩动着挂在绳带上的传话筒，“要不要把桁桁从后支索上挪开，长官？”
+“今儿天黑得早。”大副说着，甩动着挂在绳带上的传话筒，“要不要把帆桁从后支索上挪开，长官？”
 
 “不。”文森特舰长说，“那条塔尔塔纳上有个厉害的行家。这会儿他是顺风跑，可随时都会再抢风向上。我们不能跟得太紧，否则眼下这点优势反倒要丢。那人铁了心要逃出去。”
 
@@ -82,7 +82,7 @@ Alone on the afterdeck Peyrol turned his head to look at the *Amelia*. That ship
 “If you stay where you are, I assure you that you will﻿ ﻿…” he glanced rapidly over his shoulder at the *Amelia*﻿ ﻿… “not die by drowning.” He jerked his head sideways. “I know that man’s mind.”
 
 ===Chinese===
-独自留在艉甲板上的佩罗尔转过头去，望了望阿米莉亚号。那条船因为抱着风不放，此刻正斜斜地横穿塔尔塔纳的尾迹。与此同时，她已缩短了两船间的距离。尽管如此，佩罗尔估量着，倘若自己当真一心要逃，胜算乃是八对十——几乎等于稳操胜券。他久久地凝望着那在天空渐褪的红霞映衬下高高耸起的一座帆布金字塔，忽然一声凄惨的呻吟引得他回过头来。是塞沃拉。这公民已然改用了四脚着地的行进方式，就在佩罗尔望着他的当口，他滚向下风，颇为机灵地没让自己翻下船去，死死抓着一个系索栓，用一种空洞的嗓音嚷了起来，另一只手往前一指，仿佛有了什么惊天动地的发现：“*La terre! La terre!*（陆地！陆地！）”
+独自留在艉甲板上的佩罗尔转过头去，望了望阿米莉亚号。那条船因为抱着风不放，此刻正斜斜地横穿塔尔塔纳的尾迹。与此同时，她已缩短了两船间的距离。尽管如此，佩罗尔估量着，倘若自己当真一心要逃，胜算有八成——几乎等于稳操胜券。他久久地凝望着那在天空渐褪的红霞映衬下高高耸起的一座帆布金字塔，忽然一声凄惨的呻吟引得他回过头来。是塞沃拉。这公民已然改用了四脚着地的行进方式，就在佩罗尔望着他的当口，他滚向下风，颇为机灵地没让自己翻下船去，死死抓着一个系索栓，用一种空洞的嗓音嚷了起来，另一只手往前一指，仿佛有了什么惊天动地的发现：“*La terre! La terre!*（陆地！陆地！）”
 
 “那是自然。”佩罗尔说着，把舵掌得精细到了极处，“那又怎样？”
 
@@ -176,7 +176,7 @@ The *Amelia*, whose way had carried her past the tartane for a quarter of a mile
 Peyrol, sinking back on the deck, in another heavy lurch of his craft, saw for an instant the whole of the English corvette swing up into the clouds as if she meant to fling herself upon his very breast. A blown seatop flicked his face noisily, followed by a smooth interval, a silence of the waters. He beheld in a flash the days of his manhood, of strength and adventure. Suddenly an enormous voice like the roar of an angry sea-lion seemed to fill the whole of the empty sky in a mighty and commanding shout: “Steady!”﻿ ﻿… And with the sound of that familiar English word ringing in his ears Peyrol smiled to his visions and died.
 
 ===Chinese===
-阿米莉亚号凭着余冲，已掠过塔尔塔纳四分之一英里之远，这才得以收帆、把桁桁转到另一舷的抢风向上，如今又折了回来，要来接收她的猎物。在愈来愈深的暮色里，在一片白沫翻腾的海面之间，要辨清那条小船可实在不易。就在这艘军舰的航海长从艏楼焦灼地向外张望、正以为她怕是已经灌水沉没的那一刻，他忽然瞥见她在波谷里打滚，而且近得就像是悬在阿米莉亚号艏斜桅的尽头似的。他的心一下子提到了嗓子眼。“右满舵！”他厉声大喊，这道号令沿着甲板一路传了下去。
+阿米莉亚号凭着余冲，已掠过塔尔塔纳四分之一英里之远，这才得以收帆、把帆桁转到另一舷的抢风向上，如今又折了回来，要来接收她的猎物。在愈来愈深的暮色里，在一片白沫翻腾的海面之间，要辨清那条小船可实在不易。就在这艘军舰的航海长从艏楼焦灼地向外张望、正以为她怕是已经灌水沉没的那一刻，他忽然瞥见她在波谷里打滚，而且近得就像是悬在阿米莉亚号艏斜桅的尽头似的。他的心一下子提到了嗓子眼。“右满舵！”他厉声大喊，这道号令沿着甲板一路传了下去。
 
 佩罗尔在又一次沉重的倾侧中颓然倒回甲板上，一瞥之间，只见那艘英国轻巡洋舰整个儿荡上了云端，仿佛要朝他的胸口直压下来。一蓬飞溅的浪花啪地甩上了他的脸，接着是一段平顺的间歇，一片海水的沉寂。他在电光石火间望见了自己壮年的岁月，那些气力与冒险的岁月。忽然，一个巨大的嗓音，宛如一头愤怒海狮的咆哮，似乎充塞了整个空旷的天空，发出一声威严而洪亮的断喝：“Steady!（稳住！）”——伴随着那个他所熟悉的英文词在耳畔回响，佩罗尔朝他的种种幻象微微一笑，死去了。
 
@@ -244,7 +244,7 @@ Instead of the usual answer, there was a short pause, and another voice spoke bo
 
 “黑灯瞎火的，认不出来呀，基茨（Keats）。你好吗？我急着要见总司令说话。”
 
-“舰队正停船待命。”那嗓音传来，此刻一字一句刻意咬得清清楚楚，隔着那条把两舰隔开、夹着呢喃、低语和水花飞溅的黑色水道——“总司令在 S.S.E. 方位。你要是照这样直驶到天亮，在另一舷抢风一转，正好赶上胜利号（*Victory*）上的早饭。出什么事了么？”
+“舰队正停船待命。”那嗓音传来，此刻一字一句刻意咬得清清楚楚，隔着那条把两舰隔开、夹着呢喃、低语和水花飞溅的黑色水道——“总司令在南东南（S.S.E.）方位。你要是照这样直驶到天亮，在另一舷抢风一转，正好赶上胜利号（*Victory*）上的早饭。出什么事了么？”
 
 ===Original===
 At every slight roll the sails of the *Amelia*, becalmed by the bulk of the seventy-four, flapped gently against the masts.
@@ -296,11 +296,11 @@ While the secretary was ripping open with a penknife the cover of the dispatches
 “How did it all begin?” asked the Admiral, continuing to look at the *Amelia*.
 
 ===Chinese===
-趁秘书用削笔刀拆开急件的封套，纳尔逊勋爵把文森特舰长带到了艉部的廊台上去。这个宁静、阳光明媚的早晨，又添了一阵凉爽微风的迷人意趣；胜利号张着三面中桅帆和下支索帆，正在那支稀疏分布、多半张着与旗舰相同帆装的舰队之中，缓缓向南驶去。唯有远处两三条船满张着帆，可以看出正努力向旗舰靠拢。文森特舰长满意地注意到，阿米莉亚号的大副为了不致冲过总司令的艉部，不得不把后桅的桁桁转了向。
+趁秘书用削笔刀拆开急件的封套，纳尔逊勋爵把文森特舰长带到了艉部的廊台上去。这个宁静、阳光明媚的早晨，又添了一阵凉爽微风的迷人意趣；胜利号张着三面中桅帆和下支索帆，正在那支稀疏分布、多半张着与旗舰相同帆装的舰队之中，缓缓向南驶去。唯有远处两三条船满张着帆，可以看出正努力向旗舰靠拢。文森特舰长满意地注意到，阿米莉亚号的大副为了不致冲过总司令的艉部，不得不把后桅的帆桁转了向。
 
 “咦！”纳尔逊勋爵打量了那条单桅快速帆船片刻，忽然嚷道，“你把那条塔尔塔纳拖着走哪！”
 
-“我想，勋爵阁下也许愿意看看一条四十吨的三角帆船——它领着陛下麾下恐怕要数最快的一条单桅快速帆船，打了这么一场好追击。”
+“我想，勋爵阁下也许愿意看看一条 40 吨的三角帆船——它领着陛下麾下恐怕要数最快的一条单桅快速帆船，打了这么一场好追击。”
 
 “这到底是怎么起的头？”总司令问道，目光仍不离阿米莉亚号。
 
@@ -376,7 +376,7 @@ The Admiral, however, soon remembered his presence, and at the end of another te
 ===Chinese===
 不过，总司令很快便想起了他还在；又过了十分钟，文森特舰长离开了胜利号。和所有接近过纳尔逊勋爵的军官一样，他觉得自己仿佛是和一位私交挚友谈过了话；他对那位寓于国王陛下地中海舰队总司令这羸弱躯壳之中的伟大海军军官的灵魂，也再度生出一片忠心。正当他用小艇被划回自己船上时，胜利号升起了一道通用信号，命舰队视情况方便，在总司令的前后列成战列；紧接着又对阿米莉亚号发出一道信号，命其离队。文森特据此下令扬帆，又指示航海长设定驶向西西耶角（Cape Cicié）的航向，便下到了自己的舱里。过去三个夜晚他几乎整夜未眠，只想稍微睡一睡。然而他这一觉睡得既短又不稳。午后没多久，他便完全清醒过来，在脑中一遍遍回放着前一天种种。那道把三个勇敢之人冷血击毙的命令，当时便叫他万般不忍，此刻更沉沉地压在他心头。也许是佩罗尔那头白发打动了他，是他那般要摆脱自己的执拗，是那份直撑到最后一刻的决心；也许是整件事里有某种东西，透着一股超乎寻常的尽职之心和一种大胆抗命的气概。凭着健壮的体魄、质朴的好性情，再加上略带几分讥诮的乐观性情，文森特舰长是个胸怀慷慨、易于动怜悯之人。
 
-“可是，”他暗想，“他们也是自找的。那件事只能有那一种结局。可事实终究是：他们手无寸铁、毫无防备，瞧着尤其人畜无害，同时又和任何人一样勇敢。就说那老头儿罢。……”他纳闷西蒙斯（Symons）所讲的那一番历险，究竟有几分是干真万确的实情。他得出的结论是：那些事实想必不假，可西蒙斯对它们的解读，却叫人格外难以看透这一切底下究竟藏着什么。那条船，确乎是适合偷越封锁的。纳尔逊勋爵已然龙颜大悦。文森特舰长走上甲板，对一切人——无论活人死人——都怀着最善意的情肠。
+“可是，”他暗想，“他们也是自找的。那件事只能有那一种结局。可事实终究是：他们手无寸铁、毫无防备，瞧着尤其人畜无害，同时又和任何人一样勇敢。就说那老头儿罢。……”他纳闷西蒙斯（Symons）所讲的那一番历险，究竟有几分是千真万确的实情。他得出的结论是：那些事实想必不假，可西蒙斯对它们的解读，却叫人格外难以看透这一切底下究竟藏着什么。那条船，确乎是适合偷越封锁的。纳尔逊勋爵颇为满意。文森特舰长走上甲板，对一切人——无论活人死人——都怀着最善意的情肠。
 
 ===Original===
 The afternoon had turned out very fine. The British fleet was just out of sight with the exception of one or two stragglers, under a press of canvas. A light breeze, in which only the *Amelia* could travel at five knots, hardly ruffled the profundity of the blue waters basking in the warm tenderness of the cloudless sky. To south and west the horizon was empty except for two specks very far apart, of which one shone white like a bit of silver and the other appeared black like a drop of ink. Captain Vincent, with his purpose firm in his mind, felt at peace with himself. As he was easily accessible to his officers, his first lieutenant ventured a question to which Captain Vincent replied:
@@ -384,7 +384,7 @@ The afternoon had turned out very fine. The British fleet was just out of sight 
 “He looks very thin and worn out, but I don’t think he is as ill as he thinks he is. I am sure you all would like to know that his Lordship is pleased with our yesterday’s work﻿—those papers were of some importance you know﻿—and generally with the *Amelia*. It was a queer chase, wasn’t it?” he went on. “That tartane was clearly and unmistakably running away from us. But she never had a chance against the *Amelia*.”
 
 ===Chinese===
-这一日下午的天气好得很。英国舰队除了两三条满张着帆掉在后面的落伍船之外，都已驶出视野之外。微风轻拂，只有阿米莉亚号能在其中走到五节航速，几乎吹不皱那在无云长空温暖的柔情里懒洋洋舒展着的深蓝海水。南面和西面的地平线上一片空旷，只有相隔极远的两个小点，其中一个白得像一小片银子，另一个则黑得像一滴墨。文森特舰长心头既已抱定了主意，便觉得自己与自己和解了。他平日里对军官们向来平易近人，于是大壮起胆子问了他一句，文森特舰长答道：
+这一日下午的天气好得很。英国舰队除了两三条满张着帆掉在后面的落伍船之外，都已驶出视野之外。微风轻拂，只有阿米莉亚号能在其中走到五节航速，几乎吹不皱那在无云长空温暖的柔情里懒洋洋舒展着的深蓝海水。南面和西面的地平线上一片空旷，只有相隔极远的两个小点，其中一个白得像一小片银子，另一个则黑得像一滴墨。文森特舰长心头既已抱定了主意，便觉得自己与自己和解了。他平日里对军官们向来平易近人，于是大副壮起胆子问了他一句，文森特舰长答道：
 
 “他瞧着又瘦又憔悴，不过我看他并不像他自己以为的那样病得厉害。我敢说你们大伙儿都愿意知道，勋爵对我们昨天那趟活儿是满意的——那些文件是有些分量的，你们知道——而且总的说来，对阿米莉亚号也是满意的。那是一场古怪的追击，不是么？”他接着说，“那条塔尔塔纳，明明白白、毫无疑问是在躲着我们逃跑。可它对上阿米莉亚号，从来就没有过半点机会。”
 
@@ -422,7 +422,7 @@ The lieutenant, making no reply, waited for some more positive order. Every eye 
 
 大副没有作答，等着更明确的号令。船上每一双眼睛都转向了舰长。可文森特舰长什么也没说，似乎既不能、也不肯这就下令。他隐约觉得，自己这满腔好意里，似乎还缺了点什么。
 
-“啊！博尔特先生。”他一眼瞥见舯部那位准尉，便道，“那条船上原本有旗么？”
+“啊！博尔特先生。”他一眼瞥见舯部那位大副候补，便道，“那条船上原本有旗么？”
 
 “追击刚起头的时候，我想是有一小块军旗的，长官，可八成是被风吹跑了。这会儿她主桁的桁端上并没有。”他往舷外一望，“不过升降索还穿着呢。”他补了一句。
 
@@ -430,7 +430,7 @@ The lieutenant, making no reply, waited for some more positive order. Every eye 
 
 “当然有，长官。”正听着的那位航海长插话道。
 
-“那么，博尔特先生，”文森特舰长说，“这一摊事你插手最多。带几个人去，把那面法国军旗系到升降索上，把那条船的主桁升到桅顶上去。”他对着所有转向他的脸微微一笑。“说到底，他们不曾投降过；皇天在上，诸位，我们要让他们降着自家的旗子，沉下海去。”
+“那么，博尔特先生，”文森特舰长说，“这一摊事你插手最多。带几个人去，把那面法国军旗系到升降索上，把那条船的主桁升到桅顶上去。”他对着所有转向他的脸微微一笑。“说到底，他们不曾投降过；皇天在上，诸位，我们要让他们高悬着自家的旗帜，沉下海去。”
 
 ===Original===
 A profound but not disapproving silence reigned over the decks of the ship while Mr. Bolt with three or four hands was busy executing the order. Then suddenly above the topgallant rail of the *Amelia* appeared the upper curve of a lateen yard with the tricolour drooping from the point. A subdued murmur from all hands greeted this apparition. At the same time Captain Vincent ordered the line holding the tartane alongside to be cast off and the mainyard of the *Amelia* to be swung round. The sloop, shooting ahead of her prize, left her stationary on the sea, then putting the helm up, ran back abreast of her on the other side. The port bow-gun was ordered to fire a round, aiming well forward. That shot, however, went just over, taking the foremast out of the tartane. The next was more successful, striking the little hull between wind and water, and going out well under water on the other side. A third was fired, as the men said, just for luck, and that too took effect, a splintered hole appearing at the bow. After that the guns were secured and the *Amelia*, with no brace being touched, was brought to her course towards Cape Cicié. All hands on board of her with their backs to the sunset sky, clear like a pale topaz above the hard blue gem of the sea, watched the tartane give a sudden dip, followed by a slow, unchecked dive. At last the tricolour flag alone remained visible for a tense and interminable moment, pathetic and lonely, in the centre of a brimful horizon. All at once it vanished, like a flame blown upon, bringing to the beholders the sense of having been left face to face with an immense, suddenly created solitude. On the decks of the *Amelia* a low murmur died out.
@@ -446,7 +446,7 @@ A profound but not disapproving silence reigned over the decks of the ship while
 When Lieutenant Réal sailed away with the Toulon fleet on the great strategical cruise which was to end in the Battle of Trafalgar, Madame Réal returned with her aunt to her hereditary house at Escampobar. She had only spent a few weeks in town, where she was not much seen in public. The lieutenant and his wife lived in a little house near the western gate, and the lieutenant’s official position, though he was employed on the staff to the last, was not sufficiently prominent to make her absence from official ceremonies at all remarkable. But this marriage was an object of mild interest in naval circles. Those﻿—mostly men﻿—who had seen Madame Réal at home, told stories of her dazzling complexion, of her magnificent black eyes, of her personal and attractive strangeness, and of the Arlesian costume she insisted on wearing, even after her marriage to an officer of the navy, being herself sprung from farmer stock. It was also said that her father and mother had fallen victims in the massacres of Toulon after the evacuation of the town; but all those stories varied in detail and were on the whole very vague. Whenever she went abroad Mrs. Réal was attended by her aunt, who aroused almost as much curiosity as herself: a magnificent old woman with upright carriage and an austere, brown, wrinkled face showing signs of past beauty. Catherine was also seen alone in the streets, where, as a matter of fact, people turned round to look after the thin and dignified figure, remarkable amongst the passersby, whom she herself did not seem to see. About her escape from the massacres most wonderful tales were told, and she acquired the reputation of a heroine. Arlette’s aunt was known to frequent the churches, which were all open to the faithful now, carrying even into the house of God her sibylline aspect of a prophetess and her austere manner. It was not at the services that she was seen most. People would see her oftener in an empty nave, standing slim and as straight as an arrow in the shade of a mighty pillar as if making a call on the Creator of all things, with whom she had made her peace generously, and now would petition only for pardon and reconciliation with her niece Arlette. For Catherine for a long time remained uncertain of the future. She did not get rid of her involuntary awe of her niece as a selected object of God’s wrath until towards the end of her life. There was also another soul for which she was concerned. The pursuit of the tartane by the *Amelia* had been observed from various points of the islands that close the roadstead of Hyères, and the English ship had been seen from the Fort de la Vigie opening fire on her chase. The result, though the two vessels soon ran out of sight, could not be a matter of doubt. There was also the story told by a coaster, that got into Fréjus, of a tartane being fired on by a square-rigged man-of-war; but that apparently was the next day. All these rumours pointed one way and were the foundation of the report made by Lieutenant Réal to the Toulon Admiralty. That Peyrol went out to sea in his tartane and was never seen again was, of course, an incontrovertible fact.
 
 ===Chinese===
-雷亚尔中尉（Lieutenant Réal）随土伦舰队扬帆出海，踏上了那一场最终将终结于特拉法加海战（Battle of Trafalgar）的伟大战略巡航之时，雷亚尔夫人便携同姑母，回到了她在埃斯坎波巴（Escampobar）那座祖传的宅子里。她在城里不过住了几个星期，其间极少公开露面。中尉夫妇住在西门附近的一所小宅子里，中尉的公务差使虽然到末了仍是在参谋任上，却并不显赫，足以让她在官方仪典上的缺席显得如何惹眼。但这一桩婚事，在海军圈子里仍是个引人淡淡好奇的话题。那些——大多是男人——曾在家里见过雷亚尔夫人的，讲起她那亮得炫目的肤色，讲起她那一双华美的黑眼睛，讲起她身上那种既动人又古怪的异样气质，还讲起她执意要穿的那一身阿尔式装束（Arlesian costume），哪怕嫁给了海军军官也不肯改——她自己本是农家出身。也有人传说，她的父母是在弃城之后那场土伦大屠杀中罹难的；不过这些说法细节各异，总的说来都十分含糊。雷亚尔夫人每次出门，总有她那位姑母相陪；这位姑母所引起的猎奇之心，几乎不亚于她本人：一个气度不凡的老妇人，腰背笔挺，一张严峻、棕色、满是皱纹的脸上，还看得出当年美貌的痕迹。凯瑟琳（Catherine）也被人瞧见独自在街上走；事实上，行人见了她那瘦削而端庄的身影，无不回过头去追着看，在来来往往的人群中她是那样显眼，而她自己却似乎对谁都视而不见。关于她怎样逃出那场屠杀，流传着种种最离奇的传说，她也因此得了个女英雄的名声。阿尔莱特（Arlette）的这位姑母，是出了名的常进教堂——如今教堂已一律向信众敞开——她把那一副女先知般谜也似的神情和那严峻的做派，甚至带进了上帝的殿堂。人们最常看见她的，倒不是在做礼拜的时候。人们往往是在空无一人的正厅里瞧见她，纤细、笔直得像一支箭似的，立在一根巨柱的阴影里，仿佛是在登门造访那万物的造物主——她已慷慨地与他重修旧好，如今所求的，唯有宽恕，以及与她的外甥女阿尔莱特和解。因为凯瑟琳在很长一段时日里，对未来始终悬着心。直到她生命的暮年，她才终于摆脱了那一种身不由己的敬畏——把外甥女看作是被上帝选作震怒对象的畏惧。此外，也还有一个灵魂是她所挂念的。阿米莉亚号对塔尔塔纳的那场追逐，从合拢耶尔锚地的群岛上多处地点都被看见了；从维吉瞭望台（Fort de la Vigie）上也看见那条英国船朝着她所追的猎物开了火。结局虽然两船很快便驶出了视野，却是不容置疑的。此外，还有一条沿海小船带进弗雷瑞斯的一个说法，说一条横帆的军舰朝一条塔尔塔纳开了火；不过那显然是第二天的事了。所有这些风声都指向同一个方向，也成为雷亚尔中尉向土伦海军部所呈报告的依据。至于佩罗尔驾着他那条塔尔塔纳出海去、从此再没被人看见过，当然，乃是一个不容置辩的事实。
+雷亚尔中尉（Lieutenant Réal）随土伦舰队扬帆出海，踏上了那一场最终将终结于特拉法加海战（Battle of Trafalgar）的伟大战略巡航之时，雷亚尔夫人便携同姑母，回到了她在埃斯坎波巴（Escampobar）那座祖传的宅子里。她在城里不过住了几个星期，其间极少公开露面。中尉夫妇住在西门附近的一所小宅子里，中尉的公务差使虽然到末了仍是在参谋任上，却并不算显赫，因此她在官方仪典上的缺席也丝毫不引人注目。但这一桩婚事，在海军圈子里仍是个引人淡淡好奇的话题。那些——大多是男人——曾在家里见过雷亚尔夫人的，讲起她那亮得炫目的肤色，讲起她那一双华美的黑眼睛，讲起她身上那种既动人又古怪的异样气质，还讲起她执意要穿的那一身阿尔勒式装束（Arlesian costume），哪怕嫁给了海军军官也不肯改——她自己本是农家出身。也有人传说，她的父母是在弃城之后那场土伦大屠杀中罹难的；不过这些说法细节各异，总的说来都十分含糊。雷亚尔夫人每次出门，总有她那位姑母相陪；这位姑母所引起的猎奇之心，几乎不亚于她本人：一个气度不凡的老妇人，腰背笔挺，一张严峻、棕色、满是皱纹的脸上，还看得出当年美貌的痕迹。凯瑟琳（Catherine）也被人瞧见独自在街上走；事实上，行人见了她那瘦削而端庄的身影，无不回过头去追着看，在来来往往的人群中她是那样显眼，而她自己却似乎对谁都视而不见。关于她怎样逃出那场屠杀，流传着种种最离奇的传说，她也因此得了个女英雄的名声。阿尔莱特（Arlette）的这位姑母，是出了名的常进教堂——如今教堂已一律向信众敞开——她把那一副女先知般谜也似的神情和那严峻的做派，甚至带进了上帝的殿堂。人们最常看见她的，倒不是在做礼拜的时候。人们往往是在空无一人的正厅里瞧见她，纤细、笔直得像一支箭似的，立在一根巨柱的阴影里，仿佛是在登门造访那万物的造物主——她已慷慨地与他重修旧好，如今所求的，唯有宽恕，以及与她的侄女阿尔莱特和解。因为凯瑟琳在很长一段时日里，对未来始终悬着心。直到她生命的暮年，她才终于摆脱了那一种身不由己的敬畏——把侄女看作是被上帝选作震怒对象的畏惧。此外，也还有一个灵魂是她所挂念的。阿米莉亚号对塔尔塔纳的那场追逐，从合拢耶尔锚地的群岛上多处地点都被看见了；从维吉瞭望台（Fort de la Vigie）上也看见那条英国船朝着她所追的猎物开了火。结局虽然两船很快便驶出了视野，却是不容置疑的。此外，还有一条沿海小船带进弗雷瑞斯的一个说法，说一条横帆的军舰朝一条塔尔塔纳开了火；不过那显然是第二天的事了。所有这些风声都指向同一个方向，也成为雷亚尔中尉向土伦海军部所呈报告的依据。至于佩罗尔驾着他那条塔尔塔纳出海去、从此再没被人看见过，当然，乃是一个不容置辩的事实。
 
 ===Original===
 The day before the two women were to go back to Escampobar Catherine approached a priest in the church of Ste Marie Majeure, a little unshaven fat man with a watery eye, in order to arrange for some masses to be said for the dead.
@@ -472,7 +472,7 @@ Lieutenant Réal, wounded at Trafalgar, but escaping capture, retired with the r
 One of the earliest excitements breaking the monotony of the Escampobar life was the discovery at the bottom of the well, one dry year when the water got very low, of some considerable obstruction. After a lot of trouble in getting it up, this obstruction turned out to be a garment made of sailcloth, which had armholes and three horn buttons in front, and looked like a waistcoat; but it was lined, positively quilted, with a surprising quantity of gold pieces of various ages, coinages and nationalities. Nobody but Peyrol could have put it there. Catherine was able to give the exact date; because she remembered seeing him doing something at the well on the very morning before he went out to sea with Michel, carrying off Scevola. Captain Réal could guess easily the origin of that treasure, and he decided with his wife’s approval to give it up to the Government as the hoard of a man who had died intestate with no discoverable relations, and whose very name had been a matter of uncertainty, even to himself. After that event the uncertain name of Peyrol found itself oftener and oftener on Monsieur and Madame Réal’s lips, on which before it was but seldom heard; though the recollection of his white-headed, quiet, irresistible personality haunted every corner of the Escampobar fields. From that time they talked of him openly, as though he had come back to live again amongst them.
 
 ===Chinese===
-打破埃斯坎波巴日子之单调的，最早的一桩风波，是在某一个大旱之年、井水落得很低之时，于井底发现了一桩相当大的梗阻之物。费了好大劲把它捞上来一看，这梗阻之物竟是一件帆布做的衣裳，有两条袖洞，前面钉着三颗牛角扣，看着像件马甲；可它的夹层里——确切地说是絮着——满满地缝进了数量惊人的一堆金币，年号、铸地、国别各不相同。这事除了佩罗尔，再没第二个人干得出来。凯瑟琳能说出确切的日子；因为她记得清清楚楚，就在他带着米歇尔、押着塞沃拉出海之前的那个早上，亲眼瞧见他正在井边做着什么。雷亚尔上尉不难猜出这批财宝的来路，经妻子赞同，他决定把它上交政府，当作一个未立遗嘱、无可查考亲族、连姓名都未能确定——于他自己亦然——之人的遗赃。自那一桩事之后，佩罗尔这个悬而未决的名字，便越来越频繁地挂在雷亚尔先生和雷亚尔夫人的嘴边了，而从前它在这里是极少听人提起的；尽管他那白头发、沉静、不可抗拒的形象，仍像幽灵似的徘徊在埃斯坎波巴田野的每一个角落。从那时起，他们便不再避讳地谈论起他来，仿佛他已经回来，重新活在他们中间了。
+打破埃斯坎波巴日子之单调的，最早的一桩风波，是在某一个大旱之年、井水落得很低之时，于井底发现了一桩相当大的梗阻之物。费了好大劲把它捞上来一看，这梗阻之物竟是一件帆布做的衣裳，有两条袖洞，前面钉着三颗牛角扣，看着像件马甲；可它的夹层里——确切地说是絮着——满满地缝进了数量惊人的一堆金币，年号、铸地、国别各不相同。这事除了佩罗尔，再没第二个人干得出来。凯瑟琳能说出确切的日子；因为她记得清清楚楚，就在他带着米歇尔、押着塞沃拉出海之前的那个早上，亲眼瞧见他正在井边做着什么。雷亚尔上校不难猜出这批财宝的来路，经妻子赞同，他决定把它上交政府，当作一个未立遗嘱、无可查考亲族、连姓名都未能确定——于他自己亦然——之人的遗赃。自那一桩事之后，佩罗尔这个悬而未决的名字，便越来越频繁地挂在雷亚尔先生和雷亚尔夫人的嘴边了，而从前它在这里是极少听人提起的；尽管他那白头发、沉静、不可抗拒的形象，仍像幽灵似的徘徊在埃斯坎波巴田野的每一个角落。从那时起，他们便不再避讳地谈论起他来，仿佛他已经回来，重新活在他们中间了。
 
 ===Original===
 Many years afterwards, one fine evening Monsieur and Madame Réal, sitting on the bench outside the *salle* (the house had not been altered at all outside except that it was now kept whitewashed), began to talk of that episode and of the man who, coming from the seas, had crossed their lives to disappear at sea again.
@@ -504,11 +504,11 @@ And they went on, reminding each other in short phrases separated by long silenc
 ===Chinese===
 他们就这样你一句我一句地继续着，在长长的沉默之间，用短短的话语彼此提醒着他的人和举止上的种种古怪之处；就在这时，在通向马德拉格（Madrague）的那道下坡的坡顶上方，先是冒出了两只尖尖的耳朵，紧接着便是一头淡灰色、四蹄和口鼻深色的、个头极小的毛驴的全身。两根形状古怪的木棍，从它身体两侧一直伸到与它的头齐平之处，像极了两根极长的车辕。可这毛驴身后并没有拖着什么车。它背上一副小小的驮鞍上，驮着一个男人的上半截身子——这男人似乎根本没有腿。这头被梳理得漂漂亮亮的小牲口，一副聪明相里还带着几分无赖气，在雷亚尔先生和夫人面前停了下来。那人凭着干瘪的双腿在身前盘着，机灵地在驮鞍上稳住了身子，一滑便下了地，麻利地从毛驴两侧抽出他的拐杖，往腋下一撑，又张开巴掌，照着那牲口就是一记响亮的巴掌，打得它小跑着进了院子。这位马德拉格的残疾汉（the cripple of the Madrague），凭着他是佩罗尔之友这一重身份（因为漫游者曾屡次对那几位妇人、也对雷亚尔中尉带着极大的称许谈起过他——“*C’est un homme ça*（那才算条汉子）”），已然成了埃斯坎波巴这个共同体的一员。他的差使是到乡间各处跑腿办事，照理说，对一个没有腿的人再不合适不过。可这一应行走之劳都是毛驴代劳，残疾汉所贡献的，是那副尖利的脑子和过目不忘的好记性。这可怜人摘下帽子，一手把它贴在右边的拐杖旁，走上前来，用简简单单的几句话回报他这一天的经过：“一切都照您吩咐的办妥了，夫人。”随后便迟迟不走，作为一个享有特权的仆役，熟稔而有礼，凭着他那双柔和的眼睛、那张长长的脸和他那带着痛楚的微笑，叫人看着只觉得可亲。
 
-“我们正谈着佩罗尔呢。”雷亚尔上尉说道。
+“我们正谈着佩罗尔呢。”雷亚尔上校说道。
 
 “唉，谈起他，可有的谈呢，能谈上好久。”残疾汉说，“他有一回跟我说，要是我是个全乎人——我猜他指的是像我之外人人都有两条腿——那我准能做个好伙计，陪他到那些遥远的海外去。他有一颗了不起的心。”
 
-“是啊。”雷亚尔夫人沉思着喃喃道。接着，她转向丈夫，问道：“他到底是个什么样的人呢，欧仁？”雷亚尔上尉没有作声。“你自己可曾问过自己这个问题？”她追问道。
+“是啊。”雷亚尔夫人沉思着喃喃道。接着，她转向丈夫，问道：“他到底是个什么样的人呢，欧仁？”雷亚尔上校没有作声。“你自己可曾问过自己这个问题？”她追问道。
 
 “问过。”雷亚尔说，“可我们唯一能拿得准地说出口的，只有这一句：他不是个坏法国人。”
 

@@ -12,7 +12,7 @@ She was well, even richly, dressed, but she did not at first give this impressio
 He pulled forward a chair to the side of his desk.
 
 ===Chinese===
-法林顿的尸体被打捞上来的次日早晨，T. B. 史密斯坐在他那间俯瞰布雷克利广场的大书房里。他已用过分俭的早餐，托盘撤走了，正在桌前忙着，男仆进来通报康斯坦丝·德克斯夫人到访。T. B. 面无表情地看着那张名片。
+法林顿的尸体被打捞上来的次日早晨，T. B. 史密斯坐在他那间俯瞰布雷克利广场的大书房里。他已用过清简的早餐，托盘撤走了，正在桌前忙着，男仆进来通报康斯坦丝·德克斯夫人到访。T. B. 面无表情地看着那张名片。
 
 “请夫人上来，乔治。”他说着起身迎客，那夫人已经仪态万方地翩然进门。
 
@@ -74,7 +74,7 @@ T. B. nodded.
 
 T. B. 点点头。
 
-“它是在法林顿先生宅子的地下前窗区找到的，”他说，“就在那两个人毙命布雷克利广场的当天夜里。”
+“它是在法林顿先生宅子的地下天井找到的，”他说，“就在那两个人毙命布雷克利广场的当天夜里。”
 
 “您想说明什么？”她问。
 
@@ -112,7 +112,7 @@ He saw her lips press tighter together, and went on carelessly:
 
 “恐怕您还特意跑到大布拉德利打听了一圈，”她讥讽他，“那里人人都知道我开车，凡是肯费心去查的人都会打听到，我的车正是您说的这一种。”
 
-“可我并没有费这个心，”T. B. 微笑着说，“我倒好奇，康斯坦丝夫人，那个时辰您在宅子里做什么。我一刻也不曾怀疑是您开的枪；事实上，我有充分的证据表明，子弹是从地下前窗区以外的地方射出的。”
+“可我并没有费这个心，”T. B. 微笑着说，“我倒好奇，康斯坦丝夫人，那个时辰您在宅子里做什么。我一刻也不曾怀疑是您开的枪；事实上，我有充分的证据表明，子弹是从地下天井以外的地方射出的。”
 
 “假如我说，”她反诘，“那天夜里我在家里开宴会，根本没有出门呢？”
 
@@ -156,7 +156,7 @@ She faced him suddenly resolute, defiant.
 
 “那位探险家。”T. B. 点头道。
 
-“他出国去了，”她继续说，“突然其来，毫无征兆，无缘无故地解除了我们的婚约——我怎么也查不出缘由。他在非洲期间，我写去的所有信件、所有电报，我为联系他做的一切努力，全都石沉大海。整整四年，我没有他一点音讯，没有得到对他反常行径的任何解释，随后我突然收到了他的死讯。起初人们以为他死于热病，可来看我的戈德沃西医生让我确信：乔治·道顿是被人毒死的，下毒的人巴不得他死。”
+“他出国去了，”她继续说，“突如其来，毫无征兆，无缘无故地解除了我们的婚约——我怎么也查不出缘由。他在非洲期间，我写去的所有信件、所有电报，我为联系他做的一切努力，全都石沉大海。整整四年，我没有他一点音讯，没有得到对他反常行径的任何解释，随后我突然收到了他的死讯。起初人们以为他死于热病，可来看我的戈德沃西医生让我确信：乔治·道顿是被人毒死的，下毒的人巴不得他死。”
 
 ===Original===
 Her voice trembled, but with an effort she recovered herself.
@@ -222,7 +222,7 @@ Three miles away, out of sight of the rectory in a fold of the hill was this gre
 
 车轮碾过砾石甬道的声响引来仆人开门，她一言不发地擦过仆役身边，跑上楼进了自己的房间，先关门上锁，然后才拧亮电灯。电灯在这样的小镇上还是稀罕物，可她家能通上电，全靠她与那非凡人物的交情——秘密之家的主人。
 
-三英里外，山坳里有一座疮痍嶙峋的大宅，从牧师宅邸望不见它。据街谈巷议，宅子是一个失恋之人盖的，此人想从此隐居避世——大布拉德利那些迷信的镇民倒也尊重他这个心愿。秘密之家坐落在当地人称“凶手谷”（Murderers’ Valley）的洼地里，那是一道秀美的小山谷，多年前曾是一桩骇人罪案的现场。这座宅子非但没有减损山谷的凶名，反倒添了几分；没有人见过秘密之家的主人；他的秘书和他的两名意大利仆人常来大布拉德利采买；他那辆遮得严严实实的汽车时不时嗖地一声穿过街市。大布拉德利揣度着主人的身份，所能做的无非是巴望哪天那辆密闭汽车的轮子飞脱一只，逼得车主露一露真容。
+三英里外，山坳里有一座高大森然的大宅，从牧师宅邸望不见它。据街谈巷议，宅子是一个失恋之人盖的，此人想从此隐居避世——大布拉德利那些迷信的镇民倒也尊重他这个心愿。秘密之家坐落在当地人称“凶手谷”（Murderers’ Valley）的洼地里，那是一道秀美的小山谷，多年前曾是一桩骇人罪案的现场。这座宅子非但没有减损山谷的凶名，反倒添了几分；没有人见过秘密之家的主人；他的秘书和他的两名意大利仆人常来大布拉德利采买；他那辆遮得严严实实的汽车时不时嗖地一声穿过街市。大布拉德利揣度着主人的身份，所能做的无非是巴望哪天那辆密闭汽车的轮子飞脱一只，逼得车主露一露真容。
 
 ===Original===
 But in the main the town was content to allow the eccentric owner of the Secret House all the privacy he desired. He might do things which were unheard of, as indeed he did, and Great Bradley, standing aloof, was content to thank God that it was not cast in the same bizarre mould as this wealthy unknown, and took comfort from the reflection.
@@ -234,7 +234,7 @@ There were honest British working men in Great Bradley who spoke bitterly of the
 Lady Constance Dex had been fortunate in that she had secured one of the few favours which the Secret House had shown to the town. An underground cable had been laid to her house, and she alone of all human beings in the world was privileged to enter the home of this mysterious stranger without challenge.
 
 ===Chinese===
-不过大体上，镇子也乐得让秘密之家这位古怪的主人享尽他想要的清静。他尽可以做些闻所未闻的事——他也确实做了——大布拉德利敬而远之，只庆幸感谢上帝没有把自己铸成这位阔绰无名氏那副怪模子，并从这想法里获得安慰。
+不过大体上，镇子也乐得让秘密之家这位古怪的主人享尽他想要的清静。他尽可以做些闻所未闻的事——他也确实做了——大布拉德利敬而远之，只顾感谢上帝没有把自己铸成这位阔绰无名氏那副怪模子，并从这想法里获得安慰。
 
 因为他干的古怪事着实不少。他自有一座发电房；你能望见沃德利小林（Wadleigh Copse）上方露出的烟囱，房里的大功率发电机产出大宅照明取暖所需的一切。
 

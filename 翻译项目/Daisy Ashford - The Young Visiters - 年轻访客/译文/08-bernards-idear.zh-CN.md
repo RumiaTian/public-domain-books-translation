@@ -70,7 +70,8 @@ Come along Ethel cried Bernard this sounds alright eh.
 Oh quite said Ethel with a beaming smile.
 
 ===Chinese===
-一位金发碧眼、系着蕾丝围裙的漂亮太太翻了翻簿子，赶紧答道，有的先生，一楼有两间极好的，9 号和 10 号。
+
+一位金发碧眼、系着蕾丝围裙的漂亮太太翻了翻簿子，赶紧答道，有的先生，二楼有两间极好的，9 号和 10 号。
 
 谢谢，伯纳德说，要是您不反对，我们这就上去。
 

@@ -6,7 +6,7 @@ He looked at me over his spectacles. "I've seen another that was refused at four
 
 ===Chinese===
 "说起鸟的价钱，"那位动物标本师（the Taxidermist）回想起自己年轻时四处游历的岁月，说道，"我见过一只鸵鸟卖了三百镑。三百镑哪！"
-他从眼镜框上头瞅着我。"我还见过另一只，四百镑都没人肯要。"
+他从眼镜框上头瞅着我。"我还见过另一只，出到四百镑都没肯卖。"
 
 ===Original===
 "No," he said, "it wasn't any fancy points. They was just plain ostriches. A little off colour, too﻿—owing to dietary. And there wasn't any particular restriction of the demand either. You'd have thought five ostriches would have ruled cheap on an East Indiaman. But the point was, one of 'em had swallowed a diamond.
@@ -54,16 +54,16 @@ He looked at me over his spectacles. "I've seen another that was refused at four
 "Prices ruled high next day all the same. The fact that now there were four chances instead of five of course caused a rise. The blessed birds averaged £227, and, oddly enough, this Padishah didn’t secure one of ’em﻿—not one. He made too much shindy, and when he ought to have been bidding he was talking about liens, and, besides, Potter was a bit down on him. One fell to a quiet little officer chap, another to the little Jew, and the third was syndicated by the engineers. And then Potter seemed suddenly sorry for having sold them, and said he’d flung away a clear thousand pounds, and that very likely he’d draw a blank and that he always had been a fool, but when I went and had a bit of a talk to him, with the idea of getting him to hedge on his last chance, I found he’d already sold the bird he’d reserved to a political chap that was on board, a chap who’d been studying Indian morals and social questions in his vacation. That last was the three hundred pounds bird. Well, they landed three of the blessed creatures at Brindisi﻿—though the old gentleman said it was a breach of the Customs regulations﻿—and Potter and Padishah landed too. The Hindu seemed half mad as he saw his blessed diamond going this way and that, so to speak. He kept on saying he’d get an injunction﻿—he had injunction on the brain﻿—and giving his name and address to the chaps who’d bought the birds, so that they’d know where to send the diamond. None of them wanted his name and address, and none of them would give their own. It was a fine row I can tell you﻿—on the platform. They all went off by different trains. I came on to Southampton, and there I saw the last of the birds, as I came ashore; it was the one the engineers bought, and it was standing up near the bridge, in a kind of crate, and looking as leggy and silly a setting for a valuable diamond as ever you saw﻿—if it was a setting for a valuable diamond.
 
 ===Chinese===
-"尽管如此，第二天价钱仍旧高得很。眼下机会从五分之五变成了五分之四，行市当然会看涨。那些该死的鸵鸟平均每只卖到£227；说来也怪，这位帕迪沙竟一只也没拿下——一只也没有。他闹腾得太凶，该喊价的时候倒去扯什么留置权，何况波特也有点跟他过不去。一只落到了一位文静的小军官手里，一只被那矮小的犹太人买去，第三只则由几个工程师凑份子合买。随后波特似乎又忽然为卖掉它们而懊悔起来，说他白白扔掉了£1000整，说他很可能抽到一张空签，又说自己一向是个傻瓜；可等我过去想跟他聊聊、劝他为自己那最后的机会留个退路时，却发现他早已把那只自留的鸟卖给了船上一位搞政治的先生——那人在假期里专门研究印度的道德与社会问题。这最后一只，便是£300的那只鸟。他们在布林迪西（Brindisi）把三只该死的活物弄上了岸——虽说那位老先生说这违反了海关章程——波特和帕迪沙也一道上了岸。那印度人瞧着他那该死的钻石就这样东一家西一家地四散开去，简直像疯了半截。他嘴里不住地说要申请禁制令——他满脑子都是禁制令——又把自己的姓名住址一个个塞给买了鸟的人，好让他们知道该把钻石寄到哪儿。谁也不想要他的姓名住址，谁也不肯把自己的姓名住址给他。那场面可真够瞧的，我告诉您——就在站台上。他们各自搭不同的火车散去。我继续前往南安普顿（Southampton），在那儿我下了船上岸，也最后一次看见了那些鸵鸟中的一只——就是工程师们合买的那一只——它站在舰桥附近的一只板条箱里，作为一颗贵重钻石的安身之所，那副长腿伶仃、呆头呆脑的模样，您是再没见过比它更滑稽的了——假如那也算得上一颗贵重钻石的安身之所的话。
+"尽管如此，第二天价钱仍旧高得很。眼下机会从五只里撞一只变成了四只里撞一只，行市当然会看涨。那些该死的鸵鸟平均每只卖到£227；说来也怪，这位帕迪沙竟一只也没拿下——一只也没有。他闹腾得太凶，该喊价的时候倒去扯什么留置权，何况波特也有点跟他过不去。一只落到了一位文静的小军官手里，一只被那矮小的犹太人买去，第三只则由几个工程师凑份子合买。随后波特似乎又忽然为卖掉它们而懊悔起来，说他白白扔掉了£1000整，说他很可能抽到一张空签，又说自己一向是个傻瓜；可等我过去想跟他聊聊、劝他为自己那最后的机会留个退路时，却发现他早已把那只自留的鸟卖给了船上一位搞政治的先生——那人在假期里专门研究印度的道德与社会问题。这最后一只，便是£300的那只鸟。他们在布林迪西（Brindisi）把三只该死的活物弄上了岸——虽说那位老先生说这违反了海关章程——波特和帕迪沙也一道上了岸。那印度人瞧着他那该死的钻石就这样东一家西一家地四散开去，简直像疯了半截。他嘴里不住地说要申请禁制令——他满脑子都是禁制令——又把自己的姓名住址一个个塞给买了鸟的人，好让他们知道该把钻石寄到哪儿。谁也不想要他的姓名住址，谁也不肯把自己的姓名住址给他。那场面可真够瞧的，我告诉您——就在站台上。他们各自搭不同的火车散去。我继续前往南安普顿（Southampton），在那儿我下了船上岸，也最后一次看见了那些鸵鸟中的一只——就是工程师们合买的那一只——它站在舰桥附近的一只板条箱里，作为一颗贵重钻石的安身之所，那副长腿伶仃、呆头呆脑的模样，您是再没见过比它更滑稽的了——假如那也算得上一颗贵重钻石的安身之所的话。
 
 ===Original===
 "How did it end? Oh! like that. Well﻿—perhaps. Yes, there’s one more thing that may throw light on it. A week or so after landing I was down Regent-street doing a bit of shopping, and who should I see arm-in-arm and having a purple time of it but Padishah and Potter. If you come to think of it—
 
 ===Chinese===
-""结果怎么样？"哦！就那样呗。嗯——也许吧。对了，还有一桩事，也许能让这事真相大白。上岸约莫一个礼拜之后，我上摄政街（Regent Street）去买点东西，您猜我瞧见谁手挽着手、正逍遥快活地逛着？不是别人，正是帕迪沙和波特。您要细细琢磨一下——"
+"结果怎么样？哦！就那样呗。嗯——也许吧。对了，还有一桩事，也许能让这事真相大白。上岸约莫一个礼拜之后，我上摄政街（Regent Street）去买点东西，您猜我瞧见谁手挽着手、正逍遥快活地逛着？不是别人，正是帕迪沙和波特。您要细细琢磨一下——"
 
 ===Original===
 "Yes. I’ve thought that. Only, you see, there’s no doubt the diamond was real. And Padishah was an eminent Hindu. I’ve seen his name in the papers﻿—often. But whether the bird swallowed the diamond certainly is another matter, as you say."
 
 ===Chinese===
-""是啊。我也这么想过。只是您要知道，那颗钻石是真的，这一点毫无疑问。帕迪沙是一位显赫的印度人。我在报纸上常看见他的名字——常常。不过那只鸟到底吞没吞那颗钻石，那自然是另一回事了，正如您所言。"
+"是啊。我也这么想过。只是您要知道，那颗钻石是真的，这一点毫无疑问。帕迪沙是一位显赫的印度人。我在报纸上常看见他的名字——常常。不过那只鸟到底吞没吞那颗钻石，那自然是另一回事了，正如您所言。"

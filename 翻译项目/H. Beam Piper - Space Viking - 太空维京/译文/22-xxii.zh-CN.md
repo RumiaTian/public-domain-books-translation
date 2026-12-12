@@ -162,13 +162,14 @@ That afternoon, one of the gentlemen-attendants caught up with him; Baron Cragda
 “Well, we know a bit about you and your planet beforehand. There’s a large Gilgamesher colony here. You have a few on Tanith, haven’t you? Well, anything one Gilgamesher knows, they all find out, and ours are cooperative with Naval intelligence.”
 
 ===Chinese===
+
 当天下午，一名扈从侍臣赶上了他：倘若特拉斯克亲王能拨冗私下与克雷格代尔男爵一叙，男爵将不胜欣悦。然而，两人还没谈上几分钟，克雷格代尔男爵忽然摇身一变，成了埃德瓦德王储。
 
 「特拉斯克亲王，谢夫特上将告诉我，您和他正在非正式地商谈合作，对付我们双方共同的敌人邓南。这很好；我对此是赞成的，首相凡达尔凡特亲王也赞成，此外我还可以补上一句，掌柜米基尔也赞成。不过我认为，这件事还应当再往前推进一步。塔尼丝与马杜克之间缔结一项正式条约，对双方都大有好处。」
 
 「我也是这么想的，埃德瓦德王储。不过，相识未久便急着提亲，是不是快了点？*「复仇女神号」*驶入这里入轨，至今才不过五十个小时。」
 
-「这个嘛，关于您和您的星球，我们事先已经略知一二。这里有一大片吉尔伽美什人聚居地。塔尼丝那边也有几个，对吧？喏，一个吉尔伽美什人知道的事，他们所有人就都会知道，而我们这里的这批，同海军情报部门是合作的。」
+「这个嘛，关于您和您的星球，我们事先已经略知一二。这里有一大片吉尔伽美什人聚居地。塔尼丝那边也有几个，对吧？喏，一个吉尔伽美什人知道的事，他们所有人就都会知道，而我们这里的这批，同海军情报处是合作的。」
 
 ===Original===
 That would be why Andray Dunnan was having no dealings with Gilgameshers. It would also be what Zaspar Makann meant when he ranted about the Gilgamesh Interstellar Conspiracy.

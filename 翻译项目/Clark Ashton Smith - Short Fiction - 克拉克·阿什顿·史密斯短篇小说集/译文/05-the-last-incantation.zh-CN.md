@@ -38,6 +38,7 @@ The viper seemed to hesitate. Then, in a more slow and measured hiss: “It is m
 “In other words, you will not advise me?” the query was as much a statement as a question, and the viper vouchsafed no further utterance.
 
 ===Chinese===
+
 “是，主人。”蝰蛇答道，发出一声低沉却格外钻心的嘶鸣，“您是马利格里斯，一切巫术与死灵法术的权能皆归您所有，一切咒语、法术与五芒星您无所不知。若您欲如此，确有可能将少女妮莉莎从她死者之中的居所召来，再度瞻见她的容颜——一如她的美貌尚未遭受那贪婪蠕虫之吻时的模样。”
 
 “蝰蛇啊，我这样召她前来，妥当吗？合宜吗？……难道不会有所失、有所憾吗？”
@@ -45,8 +46,6 @@ The viper seemed to hesitate. Then, in a more slow and measured hiss: “It is m
 那蝰蛇似是迟疑了一下。随后，以更为缓慢而审慎的嘶声道：“马利格里斯欲行何事，皆是合宜。除马利格里斯之外，谁人能裁断一事之为善为恶？”
 
 “换句话说，你不肯给我忠告了？”这声询问与其说是疑问，不如说是断言，而那蝰蛇也不肯再赐以一言半语。
-
----
 
 ===Original===
 Malygris brooded for awhile, with his chin on his knotted hands. Then he arose, with a long-unwonted celerity and sureness of movement that belied his wrinkles, and gathered together, from different coigns of the chamber, from ebony shelves, from caskets with locks of gold or brass or electrum, the sundry appurtenances that were needful for his magic. He drew on the floor the requisite circles, and standing within the centermost he lit the thuribles that contained the prescribed incense, and read aloud from a long narrow scroll of gray vellum the purple and vermilion runes of the ritual that summons the departed. The fumes of the censers, blue and white and violet, arose in thick clouds and speedily filled the room with ever-writhing interchanging columns, among which the sunlight disappeared and was succeeded by a wan unearthly glow, pale as the light of moons that ascend from Lethe. With preternatural slowness, with unhuman solemnity, the voice of the necromancer went on in a priest-like chant till the scroll was ended and the last echoes lessened and died out in hollow sepulchral vibrations. Then the colored vapors cleared away, as if the folds of a curtain had been drawn back. But the pale unearthly glow still filled the chamber, and between Malygris and the door where hung the unicorn’s head there stood the apparition of Nylissa, even as she had stood in the perished years, bending a little like a windblown flower, and smiling with the unmindful poignancy of youth. Fragile, pallid, and simply gowned, with anemone blossoms in her black hair, with eyes that held the newborn azure of vernal heavens, she was all that Malygris had remembered, and his sluggish heart was quickened with an old delightful fever as he looked upon her.
@@ -76,11 +75,12 @@ In accents that were thin and quavering, like the ghost of his former voice, he 
 “It was indeed Nylissa whom you summoned and saw,” replied the viper. “Your necromancy was potent up to this point; but no necromantic spell could recall for you your own lost youth or the fervent and guileless heart that loved Nylissa, or the ardent eyes that beheld her then. This, my master, was the thing that you had to learn.”
 
 ===Chinese===
+
 他以细弱而颤抖的声调，如他昔日嗓音的幽魂一般，诵出了那用以遣退所召幽影的咒语。妮莉莎的身形如烟一般消融于空中，环绕着她的那缕月辉，被夕阳最后的余光所取代。马利格里斯转向那蝰蛇，以凄然的责备之色开口道：
 
 “你为何不曾警告我？”
 
-“那警告又有何用？”对方反问道，“一切知识原都是你的，马利格里斯，唯独这一桩除外；除此法之外，你再无别法可以知晓它。”
+“那警告又有何用？”对方反问道，“一切知识原都是您的，马利格里斯，唯独这一桩除外；除此法之外，您再无别法可以知晓它。”
 
 “哪一桩？”巫师诘问，“我什么也未学到，只学到了智慧的虚妄、法术的无力、爱情的落空、记忆的欺瞒……告诉我，我为何不能将我所识的、或自以为识的那个妮莉莎，原样唤回人间？”
 

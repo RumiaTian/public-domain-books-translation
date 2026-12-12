@@ -12,7 +12,8 @@ Jimmy Silver, having satisfied his passion for the dramatic by the abruptness wi
 This was noble of Jimmy, for of all the duties of life he loathed packing most.
 
 ===Chinese===
-「什么？！」肯尼迪（Kennedy）大叫。
+
+「什么！」肯尼迪（Kennedy）大叫。
 
 他霍地跳了起来，像是遭了电击。
 

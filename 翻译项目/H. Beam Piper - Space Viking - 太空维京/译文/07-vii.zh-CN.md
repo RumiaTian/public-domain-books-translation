@@ -140,8 +140,6 @@ Vann Larch was looking at the moon in the six hundred power screen.
 
 「我没瞧见有什么可打的。五百英里的个头；一枚碎星弹（planetbuster），或者四五枚热核弹就够了，」他说。
 
----
-
 ===Original===
 
 It wasn’t right, Trask thought indignantly. Minutes ago, Tanith had been six and a half billion miles away. Seconds ago, fifty-odd million. And now, a quarter of a million, and looking close enough to touch in the screen, it would take them eight hours to reach it. Why, on hyperdrive you could go forty-eight trillion miles in that time.
@@ -229,8 +227,6 @@ Karffard began talking rapidly into a hand-phone; Harkaman unhooked one beside h
 卡法德开始对着一部手持电话飞快地说着；哈卡曼摘下手边的一部，听着。
 
 「信号来自一个确定的点，大约在北纬二十五度，」他插话道。「可能是贴着行星藏起来的一条船。卫星上什么也没有。」
-
----
 
 ===Original===
 

@@ -96,7 +96,7 @@ She went up to him and dropped him a little curtesy. It is thus she always addre
 
 无人作答。
 
-「就让我教教你们吧。「您」不肯试试吗，圣人先生（Herr Sage）？」
+「就让我教教你们吧。*您*不肯试试吗，圣人先生（Herr Sage）？」
 
 她走到他跟前，对他行了个小小的屈膝礼。她一向这样称呼他，全然没有察觉——旁人却个个看得明明白白——他对此心怀芥蒂。
 
@@ -304,7 +304,7 @@ Minora sighed.
 Irais blushed. Although I don’t approve of such conduct, it is very convenient in more ways than one; I get through my housekeeping undisturbed, and whenever she is disposed to lecture me, I begin about this habit of hers. Her conscience must be terribly stricken on the point, for she is by no means as a rule given to meekness.
 
 ===Chinese===
-「我爱听你们一起谈论妇女的地位，」他接着说，一面纳闷你们几时才会明白，她们占据的恰恰是与她们相称的地位。一旦她们配得上更好的，世上再没有力量拦得住。不过且让我提醒你们：照眼下的情形，只有意志刚强的女人才愿意看到你们与男人平等，而意志刚强的女人一概其貌不扬。漂亮的女人们宁愿男人做她们的奴隶，也不愿他们做平辈。」
+「我爱听你们一起谈论妇女的地位，」他接着说，「我纳闷你们几时才会明白，她们占据的恰恰是与她们相称的地位。一旦她们配得上更好的，世上再没有力量拦得住。不过且让我提醒你们：照眼下的情形，只有意志刚强的女人才愿意看到你们与男人平等，而意志刚强的女人一概其貌不扬。漂亮的女人们宁愿男人做她们的奴隶，也不愿他们做平辈。」
 
 「你知道，」伊蕾斯皱着眉说，「我自认为是意志刚强的。」
 
@@ -346,7 +346,7 @@ Irais blushed. Although I don’t approve of such conduct, it is very convenient
 “And we are much too frightened of being put in prison,” said Irais.
 
 ===Chinese===
-「还不止「那」一个致命弱点，」他继续说，「坦白讲，你们跟儿童又有什么两样？你们年长些，却不更聪明——实在说还不如小时候聪明，因为随着年岁增长，你们把做小姑娘时那点常识丢掉了。你们可曾听过一群女人通情达理地交谈？」
+「还不止*那*一个致命弱点，」他继续说，「坦白讲，你们跟儿童又有什么两样？你们年长些，却不更聪明——实在说还不如小时候聪明，因为随着年岁增长，你们把做小姑娘时那点常识丢掉了。你们可曾听过一群女人通情达理地交谈？」
 
 「听过——我们现在就在这样谈！」我和伊蕾斯异口同声地喊。
 

@@ -143,11 +143,11 @@ Upon which, the house-steward approached me.
 “Even so, Kolita, I go abroad, and of that very matter I desired to speak with thee. For I go the way now, that men call the way of the noblest birds of passage. From this way, however, Kolita, there is, for one who perseveres in it, no return﻿—no return to this world after death, how much less to this house during life. But the house I give into thy care, for thou hast been faithful unto death. Administer house and fortune until my son attains to manhood. Give my love to my father and my wives, and﻿—farewell!”
 
 ===Chinese===
-「鸯掘魔罗和他的强盗们这会儿是不会再来了，大师，是么？」
+「鸯掘魔罗和他的强盗们这会儿是不会再来了，主人，是么？」
 
 「不会了，柯利塔，他们这会儿不会来了。」
 
-「可是怎么说，大师——您这就出远门了？」
+「可是怎么说，主人——您这就出远门了？」
 
 「正是，柯利塔，我要出远门了，而且我正要就这件事同你交代几句。因为我如今走的这条路，就是人们所说的最高贵的候鸟所走的那条路。不过柯利塔，这条路，凡在上面坚持走到头的人，是没有回程的——死后尚且不回这个世界，何况生前，更别提回这座宅子了。但这宅子，我交托给你照管，因为你忠心至死。请你掌管着这份家宅家产，直到我儿子长大成人。替我把爱带给我的父亲和我的妻子们，还有——别了！」
 

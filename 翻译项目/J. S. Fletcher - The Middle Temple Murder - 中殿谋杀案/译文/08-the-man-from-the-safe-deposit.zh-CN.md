@@ -104,13 +104,14 @@ Rathbury leaned back in his chair in his apparently favourite attitude and stare
 “Don’t know,” he said. “It brings things up to a point, certainly. Aylmore and Marbury parted at Waterloo Bridge﻿—very late. Waterloo Bridge is pretty well next door to the Temple. But﻿—how did Marbury get into the Temple, unobserved? We’ve made every enquiry, and we can’t trace him in any way as regards that movement. There’s a clue for his going there in the scrap of paper bearing Breton’s address, but even a Colonial would know that no business was done in the Temple at midnight, eh?”
 
 ===Chinese===
+
 斯帕戈顿了顿，点上一支新的香烟。
 
 “我知道的就这些，”他说。“你从中看出什么门道？”
 
 拉思伯里往椅背上一靠——这显然是他最惯常的姿势——直勾勾地盯着头顶积尘的天花板。
 
-“说不上来，”他说。“不过，事情确实被推到了一个节点上。艾尔莫尔同马伯里在滑铁卢桥分的手——时候很晚了。滑铁卢桥离中殿律师学院简直近在咫尺。可是——马伯里是怎么做到神不知鬼不觉进了中殿的呢？我们方方面面部问到了，唯独他这一段行踪，怎么也查不出来。那张写着布雷顿地址的纸片，可以算作他去那儿的一条线索；可是，哪怕是殖民地来的人，也知道半夜三更的中殿里是不办什么事务的，呃？”
+“说不上来，”他说。“不过，事情确实被推到了一个节点上。艾尔莫尔同马伯里在滑铁卢桥分的手——时候很晚了。滑铁卢桥离中殿律师学院简直近在咫尺。可是——马伯里是怎么做到神不知鬼不觉进了中殿的呢？我们方方面面都问到了，唯独他这一段行踪，怎么也查不出来。那张写着布雷顿地址的纸片，可以算作他去那儿的一条线索；可是，哪怕是殖民地来的人，也知道半夜三更的中殿里是不办什么事务的，呃？”
 
 ===Original===
 “Well,” said Spargo, “I’ve thought of one or two things. He may have been one of those men who like to wander around at night. He may have seen﻿—he would see﻿—plenty of lights in the Temple at that hour; he may have slipped in unobserved﻿—it’s possible, it’s quite possible. I once had a moonlight saunter in the Temple myself after midnight, and had no difficulty about walking in and out, either. But﻿—if Marbury was murdered for the sake of what he had on him﻿—how did he meet with his murderer or murderers in there? Criminals don’t hang about Middle Temple Lane.”
@@ -176,11 +177,12 @@ Rathbury inclined his head and put his fingers together.
 “It has a very real bearing on the case, I should say,” replied Mr. Myerst. “Yes, I should decidedly say so. The fact is that on June 21st at about﻿—to be precise﻿—three o’clock in the afternoon, a stranger, who gave the name of John Marbury, and his present address as the Anglo-Orient Hotel, Waterloo, called at our establishment, and asked if he could rent a small safe. He explained to me that he desired to deposit in such a safe a small leather box﻿—which, by the by, was of remarkably ancient appearance﻿—that he had brought with him. I showed him a safe such as he wanted, informed him of the rent, and of the rules of the place, and he engaged the safe, paid the rent for one year in advance, and deposited his leather box﻿—an affair of about a foot square﻿—there and then. After that, having exchanged a remark or two about the altered conditions of London, which, I understood him to say, he had not seen for a great many years, he took his key and his departure. I think there can be no doubt about this being the Mr. Marbury who was found murdered.”
 
 ===Chinese===
+
 “本人的姓名，”来客答道，一边掏出一张名片搁在桌上，“是迈尔斯特（Myerst）——E. P. 迈尔斯特先生，伦敦万国保险寄存库（London and Universal Safe Deposit）秘书。我想，我可以放心直言吧？”迈尔斯特先生接着说，眼角斜瞟了斯帕戈一下。“我要讲的情况——是机密的。”
 
 拉思伯里颔首示意，十指指尖相抵。
 
-“您尽可能心直言，迈尔斯特先生，”他答道。“您要说的事倘若当真关系到马伯里案，日后恐怕免不了要当众再讲一遍，这您是明白的，先生。不过眼下，我们自当以私密待之。”
+“您尽可放心直言，迈尔斯特先生，”他答道。“您要说的事倘若当真关系到马伯里案，日后恐怕免不了要当众再讲一遍，这您是明白的，先生。不过眼下，我们自当以私密待之。”
 
 “要说同本案的关系，那可是实实在在的，”迈尔斯特先生答道。“是的，我断然可以这么说。事实是：6月21日大约——说得确切些——下午三点钟，一位陌生客人光临敝处，报的姓名是约翰·马伯里，现居地址是滑铁卢盎格鲁-东方旅馆，问能否租用一口小型保险箱。他向我说明，想存进保险箱的，是他随身带来的一只小皮盒——顺带一句，那盒子的模样古旧得出奇。我领他看了一口合乎他要求的保险箱，告知了租金和本处的各项规矩，他便租下了那口箱子，预付了一年租金，当场把那只皮盒——约莫一英尺见方的一件物事——存了进去。此后，双方就伦敦今昔之变寒暄了一两句——据我理解，他的意思是，伦敦他已有许多许多年没见着了——然后他取了钥匙，告辞而去。我想，此人就是那位后来遇害的马伯里先生，这一点毋庸置疑。”
 
@@ -214,6 +216,7 @@ Mr. Myerst gravely considered this question.
 “This,” replied the secretary. “ ‘That box,’ he said, ‘is safe now. But it’s been safer. It’s been buried﻿—and deep-down, too﻿—for many and many a year!’ ”
 
 ===Chinese===
+
 “啊！”拉思伯里说着，朝斯帕戈挤了挤眼。“那是自然，他准会如此。那么马伯里这个人本身呢，先生？他给您留下的是个什么印象？”
 
 迈尔斯特先生神色郑重地掂量了一下这个问题。
@@ -222,4 +225,4 @@ Mr. Myerst gravely considered this question.
 
 “他那只皮盒？”拉思伯里说。“他讲了些什么，先生？”
 
-“他讲的是这样一句话，”秘书答道。“‘那只盒子，’他说，‘如今算是安全了。可它有过更安全的时候。它被埋藏过——而且埋得很深——埋了许多许多年！’
+“他讲的是这样一句话，”秘书答道。“‘那只盒子，’他说，‘如今算是安全了。可它有过更安全的时候。它被埋藏过——而且埋得很深——埋了许多许多年！’”

@@ -30,13 +30,11 @@ The lanky Portuguese who strode free at the head of the file turned aside and st
 
 “西尔瓦（Silva）！”他喊道。
 
-那个大步流星走在队伍最前头、身上不带锁链的瘦高葡萄牙人侧身出列，站到根德面前。“*Patrao*？（葡语「老板」）”他恭恭敬敬地问，一笑之间，牙齿在核桃色的脸上闪闪发亮。
+那个大步流星走在队伍最前头、身上不带锁链的瘦高葡萄牙人侧身出列，站到根德面前。“*Patrao*？（葡语“老板”）”他恭恭敬敬地问，一笑之间，牙齿在核桃色的脸上闪闪发亮。
 
 “那些人在唱什么？”根德质问，“我倒没想到，他们还有什么可唱的。”
 
 “一支奴隶歌，*Patrao*。”西尔瓦抬起那双修长的手——腕上戴着银镯——做了个轻盈的、不以为意的手势。“没什么要紧的。不过是土人赶路时自己编了唱唱的东西。”
-
----
 
 ===Original===
 Gender struck his boot with his coiled whip of hippopotamus hide. The afternoon sun, sliding down toward the shaggy jungle-tops, kindled harsh pale lights in his narrow blue eyes. “How does the song go?” he persisted.
@@ -121,8 +119,6 @@ But when they made camp that night, Gender slept only in troubled snatches, and 
 “一派胡言！”根德炸了。
 
 可是当晚扎营之后，根德只断断续续睡了几觉，觉觉不安稳；梦里总有那支歌，越唱越深沉，越压越沉重，末了竟化作一团又黑又密的乌云，把他整个人吞没了。
-
----
 
 ===Original===
 The ship that Gender had engaged for the expedition lay in a swampy estuary, far from any coastal town, and the dawn by which he loaded his goods aboard was strangely fiery and forbidding. Dunlapp, the old slaver-captain that commanded for him, met him in the cabin.
@@ -262,8 +258,6 @@ Gender faced him almost threateningly.
 
 “不这样又怎么办，嗯？你自己说的，英国人不会饶咱们。”
 
----
-
 ===Original===
 The night passed by, and by the first gray light the British ship was revealed almost upon them. A megaphoned voice hailed them; then a shot hurtled across their bows. At Gender’s smug nod, Dunlapp ordered his men to lay to. A boat put out from the pursuer, and shortly a British officer and four marines swung themselves aboard.
 
@@ -308,8 +302,6 @@ The Englishman turned pale. He was a lean, sharp-featured man with strong, white
 
 “让人下棉花地干活是一回事，把他们从家园里生生扯走、戴着锁链塞上一条臭气熏天的船、为了逃脱罪有应得的惩办再把他们淹死，那是另一回事。”军官朝甲板上啐了一口。“再见，屠夫。听好了，整个查尔斯顿都会听说你的事。”
 
----
-
 ===Original===
 Gender’s plantation occupied a great, bluff-rimmed island at the mouth of a river, looking out toward the Atlantic. Ordinarily that island would be called beautiful, even by those most exacting followers of Chateaubriand and Rousseau; but, on his first night at home again. Gender hated the fields, the house, the environs of fresh and salt water.
 
@@ -340,7 +332,7 @@ What was the matter with everybody? savagely demanded Gender of himself; these m
 ===Chinese===
 “布鲁图斯（Brutus），”他唤那个收拾桌子的奴隶，“你信不信，仇恨能成个形儿？”
 
-“恨，玛萨（Marsa，黑人口语里的「老爷」）？”那张乌黑的脸上是端端正正的恭顺。
+“恨，玛萨（Marsa，黑人口语里的“老爷”）？”那张乌黑的脸上是端端正正的恭顺。
 
 “对。恨，许许多多人凑在一处、拧成一股的恨。”根德知道对奴隶不可交心太多，字句拣着说。“比方说，好多人恨同一样东西，兴许还编一支歌唱唱它——”
 
@@ -396,7 +388,7 @@ Gender’s eyes took on the pale tint of rage. One more result of the Britisher�
 > “我已命她与你断绝一切往来；我已把话讲得足够透彻，让她看清你是何等不配她的敬重与眷顾。我因何形成此等判断，缘由大可不必尽数告知于你；我只再补一句：任你说什么、做什么，都改动不了它分毫。
 > “你恭顺的仆人，
 
-**“福雷斯特·斯特林法官（Judge Forrester Stirling）。”**
+“福雷斯特·斯特林法官（Judge Forrester Stirling）。”
 
 ===Original===
 Gender hastily swigged a portion of his drink, and crushed the paper in his hand. So that was the judge’s interfering way—it sounded as though he had copied it from a complete letter-writer for heavy fathers. He, Gender, began to form a reply in his mind:
@@ -448,7 +440,7 @@ He sprang to his feet, paper and glass falling from his hands. His thin lips dre
 > 他们在深渊里莹莹发亮；
 > 他们从豁开的大浪里呼喊……
 
-可那声呼喊的是什么，根德仿佛不是读到，而是听见了。
+可那一声呼喊是什么，根德仿佛不是读到，而是听见了。
 
 他霍地跳起来，报纸和酒杯从手里跌落。薄嘴唇张开了，耳朵紧张地捕捉着。那声音很轻，却错不了——许多人的嗓音在歌唱。
 
@@ -483,8 +475,6 @@ On that instant the song stopped, and Gender could see only the seaward slope of
 根德快步绕过桌子，直奔窗口。他猛地推起窗扇，那股狠劲险些震碎玻璃，整个人凶巴巴地探身出去。
 
 就在这一瞬，歌声停了。根德只望得见自家地面朝海的那道缓坡，一直斜到俯临水面的断崖唇边。再往外，是一片开阔的波浪，在一轮大得出奇的鹿皮色月亮底下斑斑驳驳地闪着光；那月亮此刻还搅动着崖脚低语的潮水。这里没有树，连一丛灌木都没有，藏不住捣乱的人。此刻噤了声的歌者，想必是躲进了断崖遮护底下的一条小船。
-
----
 
 ===Original===
 Gender strode from the room, fairly tore open a door, and made heavy haste toward the sea. He paused, on the lip of the bluff. Nothing was to be seen, beneath him or farther out. The mockers, if they had been here, had already fled. He growled, glared, and tramped back to his house. He entered the parlor once more, drew down the sash, and sought his chair again. Choosing another glass, he began once more to mix whisky and water. But he stopped in the middle of his pouring.
@@ -563,8 +553,6 @@ The face had not fallen. It stared at him, a scant yard away. Between the dull, 
 根德已经站起身，抢步向前，把空枪丢在桌上，将上好弹的那支一甩换进右手。两个箭步，他几乎扑到窗前——随即踉跄着倒退回来。
 
 那张脸没有倒下。它盯着他，相距不足一码。那双迟钝的、活着的眼睛之间，露出一个圆圆的黑洞——子弹打进的地方。可那东西岿然不动，甚至有几分安详。它的两只湿手缓缓地、有条不紊地动起来，把玻璃碴的残茬一片片拔掉。
-
----
 
 ===Original===
 Gender rocked where he stood, unable for the moment to command his body to retreat. The shoulders beneath the face heightened. They were bare and wet and deadly dusky, and they clinked the collar-shackle beneath the lax chin. Two hands stole into the room, their fish-colored palms opening toward Gender.

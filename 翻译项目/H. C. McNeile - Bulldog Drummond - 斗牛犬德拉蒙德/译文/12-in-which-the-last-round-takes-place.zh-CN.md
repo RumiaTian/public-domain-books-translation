@@ -106,7 +106,8 @@ Every page contained an entry﻿—sometimes half a dozen﻿—of the same type,
 “One can only hope to Heaven that we’re in time,” returned Hugh. “Damn it, man,” he exploded, “surely the police must know of this!”
 
 ===Chinese===
-「只能求老天保佑咱们还来得及。」休答道。「见鬼，老兄，」他突然发作，「警察总该如何道这档子事了吧！」
+
+「只能求老天保佑咱们还来得及。」休答道。「见鬼，老兄，」他突然发作，「警察总该知道这档子事了吧！」
 
 ===Original===
 The American closed his eyes still more.
@@ -160,7 +161,8 @@ In silence they continued their study of the book. The whole of England and Scot
 “No more is Peterson,” grinned the American; “at least not on that book. See here, Captain, it’s pretty clear what’s happening. In any country today you’ve got all sorts and conditions of people with more wind than brain. They just can’t stop talking, and as yet it’s not a criminal offence. Some of ’em believe what they say, like Spindle-shanks upstairs; some of ’em don’t. And if they don’t, it makes ’em worse: they start writing as well. You’ve got clever men, intellectual men﻿—look at some of those guys in the first-class general lecturers﻿—and they’re the worst of the lot. Then you’ve got another class﻿—the men with the business brain, who think they’re getting the sticky end of it, and use the talkers to pull the chestnuts out of the fire for them. And the chestnuts, who are the poor blamed decent workingmen, are promptly dropped in the ash-pit to keep ’em quiet. They all want something for nothing, and I guess it can’t be done. They all think they’re fooling one another, and what’s really going at the moment is that Peterson is fooling the whole bunch. He wants all the strings in his hands, and it looks to me as if he’d got ’em there. He’s got the money﻿—and we know where he got it from; he’s got the organisation﻿—all either red-hot revolutionaries, or intellectual windstorms, or calculating knaves. He’s amalgamated ’em, Captain; and the whole blamed lot, whatever they may think, are really working for him.”
 
 ===Chinese===
-「彼得森也不是，」美国人咧嘴一笑，「至少凭这本账算不上。您瞧，上尉，眼下这是怎么回事，一清二楚。如今随便哪个国家，都有那么一群形形色色的人物，肚里的风比脑浆多。他们就是管不住嘴，而这至今还算不上刑事罪。他们当中有人信自己说的那一套，比如楼上那位细腿杆先生；有人不信。要是不信，那就更糟：他们还会动起笔杆子。这里有聪明人、知识分子——瞧瞧一等巡回讲演员里那几位爷——他们又是里头最坏的一路。然后还有另一路人——那帮生意脑子的人物，自觉吃了亏，就使唤耍嘴皮子的替他们火中取栗。而栗子——那些可怜的、替人挨骂的老实工人——转眼就被扔进灰坑，好叫他们消停。人人都想不劳而获，我瞅着这事办不成。人人都当自己在骗别人，而眼下真正干着的事，是彼得森把这一窝端全骗了。他要把所有的线都攥在自己手心里，依我看，他已经攥上了。他有钱——钱打哪儿来的，咱们知道；他有组织——清一色要么是烧得通红的革命家，要么是嘴上刮风的文人，要么是精打细算的无赖。他把这些人都捏合到一块儿了，上尉；而这一整套人马，不论自己怎么盘算，实际上都是在给他当差。
+
+「彼得森也不是，」美国人咧嘴一笑，「至少凭这本账算不上。您瞧，上尉，眼下这是怎么回事，一清二楚。如今随便哪个国家，都有那么一群形形色色的人物，肚里的风比脑浆多。他们就是管不住嘴，而这至今还算不上刑事罪。他们当中有人信自己说的那一套，比如楼上那位细腿杆先生；有人不信。要是不信，那就更糟：他们还会动起笔杆子。这里有聪明人、知识分子——瞧瞧一等巡回讲演员里那几位爷——他们又是里头最坏的一路。然后还有另一路人——那帮生意脑子的人物，自觉吃了亏，就使唤耍嘴皮子的替他们火中取栗。而栗子——那些可怜的、替人挨骂的老实工人——转眼就被扔进灰坑，好叫他们消停。人人都想不劳而获，我瞅着这事办不成。人人都当自己在骗别人，而眼下真正干着的事，是彼得森把这一窝端全骗了。他要把所有的线都攥在自己手心里，依我看，他已经攥上了。他有钱——钱打哪儿来的，咱们知道；他有组织——清一色要么是烧得通红的革命家，要么是嘴上刮风的文人，要么是精打细算的无赖。他把这些人都捏合到一块儿了，上尉；而这一整套人马，不论自己怎么盘算，实际上都是在给他当差。」
 
 ===Original===
 Drummond, thoughtfully, lit a cigarette.
@@ -840,13 +842,15 @@ But Vallance Nestor was far too frightened to resent the insult; he could only s
 “I shall not detain you long, gentlemen,” began Hugh suavely. “Your general appearance and the warmth of the weather have combined to produce in me a desire for sleep. But before I hand you over to the care of the sportsmen who stand so patiently behind you, there are one or two remarks I wish to make. Let me say at once that on the subject of Capital and Labour I am supremely ignorant. You will therefore be spared any dissertation on the subject. But from an exhaustive study of the ledger which now lies upon the table, and a fairly intimate knowledge of its author’s movements, I and my friends have been put to the inconvenience of treading on you.
 
 ===Chinese===
-「诸位，我不会耽搁你们太久。」休温文尔雅地开了腔。「诸位的整体仪容，加上天气之暖热，在我身上共同催生出了一种睡意。不过，在把诸位移交给耐心侍立于各位身后的那班运动健将之前，我还有一两句话要说。我先声明：在资本与劳工这个问题上，本人无知至极。因此，诸位可免于听我就此发表任何宏论。但是，通过对桌上这本总账的穷尽研究，再加上对其编纂人行踪的相当贴身的了解，我和我的朋友们，不胜其烦地踩到了诸位。
+
+「诸位，我不会耽搁你们太久。」休温文尔雅地开了腔。「诸位的整体仪容，加上天气之暖热，在我身上共同催生出了一种睡意。不过，在把诸位移交给耐心侍立于各位身后的那班运动健将之前，我还有一两句话要说。我先声明：在资本与劳工这个问题上，本人无知至极。因此，诸位可免于听我就此发表任何宏论。但是，通过对桌上这本总账的穷尽研究，再加上对其编纂人行踪的相当贴身的了解，我和我的朋友们，不胜其烦地踩到了诸位。」
 
 ===Original===
 “There are many things, we know, which are wrong in this jolly old country of ours; but given time and the right methods I am sufficiently optimistic to believe that they could be put right. That, however, would not suit your book. You dislike the right method, because it leaves all of you much where you were before. Every single one of you﻿—with the sole possible exception of you, Mr. Terrance, and you’re mad﻿—is playing with revolution for his own ends: to make money out of it﻿—to gain power.﻿ ﻿…
 
 ===Chinese===
-「我们知道，咱们这个可爱的老国家有许多毛病；但只要假以时日、方法得当，我尚且乐观地相信，它们都能得到矫正。然而，那不合你们的算盘。你们不喜欢正当的方法，因为它会把你们全体都留在原地不动。你们每一个人——唯一的例外兴许是您，特兰斯先生，可惜您是个疯子——都在拿革命谋一己的私利：从中捞钱——攫取权力。……
+
+「我们知道，咱们这个可爱的老国家有许多毛病；但只要假以时日、方法得当，我尚且乐观地相信，它们都能得到矫正。然而，那不合你们的算盘。你们不喜欢正当的方法，因为它会把你们全体都留在原地不动。你们每一个人——唯一的例外兴许是您，特兰斯先生，可惜您是个疯子——都在拿革命谋一己的私利：从中捞钱——攫取权力。……」
 
 ===Original===
 “Let us start with Peterson﻿—your leader. How much did you say he demanded, Mr. Potts, as the price of revolution?”
@@ -882,13 +886,15 @@ With a cry of horror the others sitting at the table looked at the mangled flesh
 “So one million pounds was the stake this benefactor of humanity was playing for,” sneered Drummond. “One million pounds, as the mere price of a nation’s lifeblood.﻿ ﻿… But at any rate he had the merit of playing big, whereas the rest of you scum, and the other beauties so ably catalogued in that book, messed about at his beck and call for packets of bull’s-eyes. Perhaps you laboured under the delusion that you were fooling him, but the whole lot of you are so damned crooked that you probably thought of nothing but your own filthy skins.
 
 ===Chinese===
-「这么说，一百万英镑，就是这位人类恩主所下的赌注。」德拉蒙德讥诮道。「一百万英镑，买一个国家的命脉，区区此价。……不过无论如何，他还有大手笔的气派；而你们这帮渣滓，还有那本账里被妙笔立传的其余诸位『好汉』，只配听他呼来喝去，为一包包圆球糖忙前忙后。也许你们一直活在错觉里，自以为在耍他；可你们这伙人全都歪得没了边，脑子里装的，恐怕除了自己那身肮脏皮囊，再无别物。
+
+「这么说，一百万英镑，就是这位人类恩主所下的赌注。」德拉蒙德讥诮道。「一百万英镑，买一个国家的命脉，区区此价。……不过无论如何，他还有大手笔的气派；而你们这帮渣滓，还有那本账里被妙笔立传的其余诸位『好汉』，只配听他呼来喝去，为一包包圆球糖忙前忙后。也许你们一直活在错觉里，自以为在耍他；可你们这伙人全都歪得没了边，脑子里装的，恐怕除了自己那身肮脏皮囊，再无别物。」
 
 ===Original===
 “Listen to me.” Hugh Drummond’s voice took on a deep, commanding ring, and against their will the four men looked at the broad, powerful soldier, whose sincerity shone clear in his face. “Not by revolutions and direct action will you make this island of ours right﻿—though I am fully aware that that is the last thing you would wish to see happen. But with your brains, and for your own unscrupulous ends, you gull the workingman into believing it. And he, because you can talk with your tongues in your cheeks, is led away. He believes you will give him Utopia; whereas, in reality, you are leading him to hell. And you know it. Evolution is our only chance﻿—not revolution; but you, and others like you, stand to gain more by the latter.﻿ ﻿…”
 
 ===Chinese===
-「都听着。」休·德拉蒙德的声音带上了一种深沉、令人不得不从的铿锵；那四个人身不由己地望向这位魁梧强健的军人，他的赤诚在脸上灼灼可见。「靠革命和直接行动，你们治不好咱们这座岛——虽然我完全清楚，那是你们最不愿看到发生的事。可你们凭着自己的脑子，为着各自无耻的目的，哄骗工人去相信那一套。而他，因为你们能把瞎话说得一本正经，就被带偏了。他相信你们会给他乌托邦；而实际上，你们是在把他引向地狱。这一点，你们心里有数。进化是我们唯一的生机——不是革命；而你们，和你们这路人，从后者捞到的好处更大。……
+
+「都听着。」休·德拉蒙德的声音带上了一种深沉、令人不得不从的铿锵；那四个人身不由己地望向这位魁梧强健的军人，他的赤诚在脸上灼灼可见。「靠革命和直接行动，你们治不好咱们这座岛——虽然我完全清楚，那是你们最不愿看到发生的事。可你们凭着自己的脑子，为着各自无耻的目的，哄骗工人去相信那一套。而他，因为你们能把瞎话说得一本正经，就被带偏了。他相信你们会给他乌托邦；而实际上，你们是在把他引向地狱。这一点，你们心里有数。进化是我们唯一的生机——不是革命；而你们，和你们这路人，从后者捞到的好处更大。……」
 
 ===Original===
 His hand dropped to his side, and he grinned.
@@ -900,7 +906,8 @@ His hand dropped to his side, and he grinned.
 “Quite a break for me,” he remarked. “I’m getting hoarse. I’m now going to hand you four over to the boys. There’s an admirable, but somewhat muddy pond outside, and I’m sure you’d like to look for newts. If any of you want to summon me for assault and battery, my name is Drummond﻿—Captain Drummond, of Half Moon Street. But I warn you that that book will be handed into Scotland Yard tonight. Out with ’em, boys, and give ’em hell.﻿ ﻿…
 
 ===Chinese===
-「这一番话可真够我歇口气的。」他说。「嗓子都哑了。现在，我要把你们四位交给小伙子们了。外面有一口顶好的池塘，只是泥多了些，我确信诸位乐意进去找蝾螈。你们哪位若要告我殴打伤人，我名叫德拉蒙德——德拉蒙德上尉，住半月街。不过我提醒诸位，那本账今夜就会送进苏格兰场。把他们带出去，小伙子们，好好招呼他们。……
+
+「这一番话可真够我歇口气的。」他说。「嗓子都哑了。现在，我要把你们四位交给小伙子们了。外面有一口顶好的池塘，只是泥多了些，我确信诸位乐意进去找蝾螈。你们哪位若要告我殴打伤人，我名叫德拉蒙德——德拉蒙德上尉，住半月街。不过我提醒诸位，那本账今夜就会送进苏格兰场。把他们带出去，小伙子们，好好招呼他们。……」
 
 ===Original===
 “And now, Carl Peterson,” he remarked, as the door closed behind the last of the struggling prophets of a new world, “it’s time that you and I settled our little account, isn’t it?”
@@ -1002,7 +1009,8 @@ Fearfully the girl faced Drummond; then she turned again to Peterson.
 “Yes,” remarked Drummond, “I can. Henry has had an accident. After I drove him back from the Duchess’s last night”﻿—the girl gave a cry, and Peterson steadied her with his arm﻿—“we had words﻿—dreadful words. And for a long time, Carl, I thought it would be better if you and I had similar words. In fact, I’m not sure even now that it wouldn’t be safer in the long run.﻿ ﻿…”
 
 ===Chinese===
-「是的，」德拉蒙德说，「我能。亨利出了点意外。昨夜我把他从公爵夫人府上送回来之后」——姑娘惊叫一声，彼得森伸臂扶稳了她——「我们之间讲了几句话——很吓人的话。卡尔，有很长一段时间我都觉得，你我之间也照此讲上几句更好。说实话，直到现在我也拿不准：从长远看，那样是不是更保险。……
+
+「是的，」德拉蒙德说，「我能。亨利出了点意外。昨夜我把他从公爵夫人府上送回来之后」——姑娘惊叫一声，彼得森伸臂扶稳了她——「我们之间讲了几句话——很吓人的话。卡尔，有很长一段时间我都觉得，你我之间也照此讲上几句更好。说实话，直到现在我也拿不准：从长远看，那样是不是更保险。……」
 
 ===Original===
 “But where is he?” said the girl, through dry lips.

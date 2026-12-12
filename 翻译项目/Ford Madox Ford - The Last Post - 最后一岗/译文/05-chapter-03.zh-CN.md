@@ -110,13 +110,12 @@ The great sow was obstinately preceding the squat figure of Young Hogben, who hi
 “ ’Is Lordship could no more sell Tietjens’s ’thout Common rights ’n’ you could milk without drinking rights. Ast Lawyer Sturgis!” Gunning maintained. Put arsenic in among ’is roots, Young Hogben maintained that he would. Spend seven years up to Lewes Jail if ’e did, Gunning maintained. They continued for long the endless quarrel that obtains between tenant-farmer who ’is not Quality but used to brutalizing his hinds and gentlemen’s henchman who ’is used to popularity amongst his class and the peasantry. The only thing upon which they agreed was that you wouldn’t think there adn’t been no war. The war ought to have given tenant-farmers the complete powers of local tyrants; it should have done the same for gentlemen’s bailiffs. The sow grunted round Gunning’s boots, looking up for grains of maize that Gunning usually dropped. In that way sows come to heel when you call them however far away they may be on the Common.
 
 ===Chinese===
+
 「挨着公地住的人家，只该往外拦，不该往里圈，」冈宁威吓道。两人在软草皮上脚尖抵着脚尖地站着，拿下巴颏相互威吓。
 
 「老爵爷把蒂金斯家那块地卖给了上尉，公地使用权压根儿没搭上，」庄稼人说。「不信问富勒（Fuller）先生去。」
 
 「老爵爷要能不带公地权把蒂金斯家卖了，你就能不喝水权挤奶了。问问斯特吉斯（Sturgis）大律师去！」冈宁咬定这话。往他家的根茎地里撒砒霜，小霍格本咬定他真干得出来。真干了就上刘易斯（Lewes）监狱蹲七年，冈宁咬定。这场没完没了的口角，是佃户——算不上上等人，却惯会苛虐自家雇工——同绅爷家的老班底——在本阶级和庄稼人里惯受爱戴——之间素来就有的那种争吵，两人吵了老半天。唯一说到一块儿的一点是：真看不出这场仗竟然像没打过一样。这场仗本该把佃户们抬成说一不二的土皇上；也本该同样抬一抬绅爷家的管事们。母猪围着冈宁的靴子哼哼唧唧，抬头找冈宁往常撒下的玉米粒儿。就这么着，母猪哪怕跑得再远、散在公地那头儿，你一唤它也会跟着你脚跟回来。
-
----
 
 ===Original===
 From the hard road up the hill﻿—Tietjens’s went up the slope to the hedge there﻿—descended the elderly lady who was singularly attired in the eyes of the country people. She considered that she was descended, not by blood, but by moral affinity from Madame de Maintenon, therefore she wore a long grey riding skirt with panniers, and a three-cornered, grey felt hat, and carried a riding switch of green shagreen. Her thin grey face was tired but authoritative, her hair which she wore in a knot beneath her hat was luminously grey, her pince-nez rimless.

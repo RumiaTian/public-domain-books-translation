@@ -14,7 +14,7 @@ The Lady Margaret tramped blithely along the high road, a knapsack slung over he
 
 玛格丽特夫人（the Lady Margaret）兴冲冲地在大路上大步赶路，肩上挎着行囊，手里拄着一根手杖。让娜小姐（Mademoiselle Jeanne）在旁边步履沉重，又累又慌。她头上包着方巾，遮住鬈发，身上裹着斗篷。她也拄着一根手杖，只是玛格丽特夫人挥杖阔步、走得虎虎有劲，让娜的小脚却时时绊在石头上，整个身子都压在手杖上。
 
-“妹妹，”玛格丽特夫人说，“你猜咱们走了多少里格了？”
+“姐姐，”玛格丽特夫人说，“你猜咱们走了多少里格了？”
 
 “一百里格。”让娜深有感触地答道。
 
@@ -244,7 +244,7 @@ Presently the door was opened, and the landlord faced them, clad in a soiled lea
 
 不多时门开了，店主人出现在她们面前，一身污渍斑斑的皮紧身衣。
 
-“好先生，”玛格丽特把嗓音压得尽量低沉，开了口，“我和舍妹前往若兰索（Joulinceaulx）赶节庆。今晚可有空房？”
+“好先生，”玛格丽特把嗓音压得尽量低沉，开了口，“我和家姐前往若兰索（Joulinceaulx）赶节庆。今晚可有空房？”
 
 ===Original===
 “No,” said the landlord uncompromisingly, and would have shut the door, but that Margaret set her foot within.
@@ -292,7 +292,7 @@ As unobtrusively as possible the two girls slipped into their places in the tabl
 
 “那小娘们吃东西挑三拣四。”纠缠她的人开口道。“真是个娇小姐！”
 
-“我妹妹身子弱。”玛格丽特赶忙说。“她没什么胃口。”
+“我姐姐身子弱。”玛格丽特赶忙说。“她没什么胃口。”
 
 “这饭食够好的了。”店家低声咆哮。“你要是不对胃口——”
 
@@ -314,11 +314,11 @@ There was a guffaw of laughter.
 ===Chinese===
 “是，莱昂（Léon）。很好吃。”让娜细声细气地答道。
 
-“莫非你妹妹吃惯了精细烹调的肉食？”店主人冷笑道，总疑心这两位客人是在小看他的手艺。
+“莫非你姐姐吃惯了精细烹调的肉食？”店主人冷笑道，总疑心这两位客人是在小看他的手艺。
 
 玛格丽特点点头。
 
-“我妹妹是贝雷米的玛格丽特夫人的贴身侍女。”她大着胆子说，听得身旁的让娜倒抽一口气。
+“我姐姐是贝雷米的玛格丽特夫人的贴身侍女。”她大着胆子说，听得身旁的让娜倒抽一口气。
 
 桌边爆出一阵哄笑。
 
@@ -452,7 +452,7 @@ Certainly she looked it in her boy’s gear, though in reality she numbered twen
 
 “我——哦，我——十七岁。”她结结巴巴地说。
 
-“你那位俊俏的妹妹呢？”让娜对面的汉子问，隔着桌子探过身来，好色地凑近她的脸。
+“你那位俊俏的姐姐呢？”让娜对面的汉子问，隔着桌子探过身来，好色地凑近她的脸。
 
 ===Original===
 Jeanne shrank back, gripping her fingers together.
@@ -470,9 +470,9 @@ Jeanne gave a tiny cry, but Margaret was on her feet in a trice, dagger in hand.
 ===Chinese===
 让娜往后一缩，手指绞在一起。
 
-“十八岁。”玛格丽特答道。“先生，劳驾靠后坐。你碍着我妹妹了。”
+“十八岁。”玛格丽特答道。“先生，劳驾靠后坐。你碍着我姐姐了。”
 
-“你这放肆的小无赖！敢情你妹妹就金贵成这样，正经男人碰不得——”
+“你这放肆的小无赖！敢情你姐姐就金贵成这样，正经男人碰不得——”
 
 “算了，算了！”玛格丽特身旁的壮汉低吼。“姑娘累了。”
 
@@ -520,7 +520,7 @@ The landlord drew back muttering, for Ranaud was too formidable for his taste. T
 “I have no room. Hast eaten. Go now.”
 
 ===Chinese===
-“我这儿不许斗殴！”店主人嚷道。“出去吧，小少爷，带上你妹妹！瞧你那忸怩作态的做派，还有那拿腔拿调的舌头！”
+“我这儿不许斗殴！”店主人嚷道。“出去吧，小少爷，带上你姐姐！瞧你那忸怩作态的做派，还有那拿腔拿调的舌头！”
 
 拉诺的大拳砸在桌上，震得盘子直跳。
 
@@ -598,7 +598,7 @@ Margaret turned to the kindly giant.
 “I will,” she promised. “I thank you, sir.”
 
 ===Chinese===
-“哦，我并不多问！”他答道。“你们要走只管走，可我是个无主之人，一眼瞧着你便投了缘。带着妹妹独自在外乡闯荡，你的年纪还忒小了。”
+“哦，我并不多问！”他答道。“你们要走只管走，可我是个无主之人，一眼瞧着你便投了缘。带着姐姐独自在外乡闯荡，你的年纪还忒小了。”
 
 “你——愿意跟我们同行？”玛格丽特拿不准地问。
 

@@ -33,11 +33,12 @@ Passing through the inn on his way to the road, he made inquiries. It appeared t
 “Do you remember anything about them?” asked Sheen.
 Further details came out. One of the pair had worn a cap like Sheen’s. The other’s headgear, minutely described, showed him that its owner was a member of the school second eleven.
 ===Chinese===
+
 “路可不近。你要迟到了，是不是？”贝文先生说。
 “没法子。大概是要迟了。”顿了顿他又说，“真不知是谁砸了那条船。”
 上大路前穿过客栈时，他打听了一番。据说有两位学校的年轻绅士来喝过下午茶，坐船来，又坐船走的。此外没有别人进过客栈。嫌疑显然落在这两位身上。
 “关于他们，你们还记得什么吗？”希恩问。
-又问出了更多细节。两人中有一个戴的帽子与希恩的那顶相仿；另一人的头上穿戴，经仔细描述，表明其主人是学校乙组足球队的队员。
+又问出了更多细节。两人中有一个戴的帽子与希恩的那顶相仿；另一人的头上穿戴，经仔细描述，表明其主人是学校板球二线队的队员。
 
 ===Original===
 Sheen pursued the inquiry. He would be so late in any case that a minute or so more or less would make no material difference; and he was very anxious to find out, if possible, who it was that had placed him in this difficulty. He knew that he was unpopular in the school, but he had not looked for this sort of thing.
@@ -59,8 +60,9 @@ He stopped and listened. No sound of horse’s hoof broke the silence. He walked
 Then, faint at first, but growing stronger every instant, there came from some point in the road far behind him a steady droning sound. He almost shouted with joy. A motor! Even now he might do it.
 But could he stop it? Would the motorist pay any attention to him, or would he flash past and leave him in the dust? From the rate at which the drone increased the car seemed to be travelling at a rare speed.
 ===Chinese===
+
 正是这个。
-希恩道了谢，满腹狐疑地离开了。就他所知，林顿不是干这种事的人。另一个，那个乙组队的人，准是邓斯特布尔。他们俩总在一处晃。他对邓斯特布尔知之甚少，但很难相信这等行径也是他的路数。罢了，这事只好回头再想。眼下他必须心无旁骛，用最短的时间赶完这段路。他看了看表：还剩二十分钟。要是抓紧，也许不至于迟到得太离谱。他盼着有谁能赶辆大车路过，捎他一程。
+希恩道了谢，满腹狐疑地离开了。就他所知，林顿不是干这种事的人。另一个，那个板球二线队的人，准是邓斯特布尔。他们俩总在一处晃。他对邓斯特布尔知之甚少，但很难相信这等行径也是他的路数。罢了，这事只好回头再想。眼下他必须心无旁骛，用最短的时间赶完这段路。他看了看表：还剩二十分钟。要是抓紧，也许不至于迟到得太离谱。他盼着有谁能赶辆大车路过，捎他一程。
 他停下侧耳细听。寂静中没有半点马蹄声。他又走了下去。
 就在这时，从身后远处路面的某一点，传来一阵平稳的嗡嗡声，起初微弱，随即一刻比一刻响亮。他险些欢呼出声。汽车！事到如今说不定还来得及。
 可他拦得住吗？开车的人会理会他吗，还是会一闪而过，把他撇在尘土里？听那嗡声增大的速度，车似乎正以罕见的高速行驶。

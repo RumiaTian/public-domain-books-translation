@@ -94,9 +94,8 @@ At tea on the following evening the first really serious engagement of the campa
 It was after this matter of the sausages that a luminous idea occurred to Trentham. He had been laid up with a slight football accident, and his family, reading between the lines of his written statement that he “had got crocked at footer, nothing much, only (rather a nuisance) might do him out of the House-matches,” a notification of mortal injuries, and seeming to hear a death-rattle through the words “felt rather chippy yesterday,” had come down en masse to investigate. En masse, that is to say, with the exception of his father, who said he was too busy, but felt sure it was nothing serious. (“Why, when I was a boy, my dear, I used to think nothing of an occasional tumble. There’s nothing the matter with Dick. Why, etc., etc.”)
 
 ===Chinese===
-正是这场香肠风波之后，特伦特姆灵光乍现。他因一桩小小的足球事故卧床休养，家里人从他那份书面声明的字里行间——声明说他「踢球挂了彩，没什么大事，只是（颇为讨厌）兴许要错过宿舍赛」——读出了重伤通报，又仿佛从「昨天觉得有点发冷」几个字里听到了临终的喉鸣，于是举家浩浩荡荡杀到学校查探情由。所谓举家，也就是说，除去他的父亲——后者自称太忙，但断定绝非大事。（「嗐，亲爱的，我做孩子那会儿，偶尔摔个跟头算得了什么。迪克根本没毛病。想当年，如此等等，如此等等。」）
 
----
+正是这场香肠风波之后，特伦特姆灵光乍现。他因一桩小小的足球事故卧床休养，家里人从他那份书面声明的字里行间——声明说他「踢球挂了彩，没什么大事，只是（颇为讨厌）兴许要错过宿舍赛」——读出了重伤通报，又仿佛从「昨天觉得有点发冷」几个字里听到了临终的喉鸣，于是举家浩浩荡荡杀到学校查探情由。所谓举家，也就是说，除去他的父亲——后者自称太忙，但断定绝非大事。（「嗐，亲爱的，我做孩子那会儿，偶尔摔个跟头算得了什么。迪克根本没毛病。想当年，如此等等，如此等等。」）
 
 ===Original===
 Trentham’s sister was his first visitor.
@@ -162,6 +161,7 @@ She intimated that she would be delighted, and asked for details.
 “Thanks, awfully. And, I say, you might just look in here on your way out and report.”
 
 ===Chinese===
+
 「可普拉特先生肯把猫给我吗？」
 
 「好歹试试嘛。话说得动情些，你懂的。什么『生平只爱过这一只猫』之类的。」
@@ -169,8 +169,6 @@ She intimated that she would be delighted, and asked for details.
 「好吧。我试试。」
 
 「多谢多谢。哦对了，你出去的时候顺道来这儿一趟，汇报汇报。」
-
----
 
 ===Original===
 Mrs. James Williamson, née Miss Trentham, made her way dutifully to the Merevale’s part of the House. Mrs. Prater had expressed a hope that she would have some tea before catching her train. With tea it is usual to have milk, and with milk it is usual, if there is a cat in the house, to have feline society. Captain Kettle, which was the name thought suitable to this cat by his godfathers and godmothers, was on hand early. As he stood there pawing the mat impatiently, and mewing in a minor key, Mrs. Williamson felt that here was the cat for her. He certainly was good to look upon. His black heart was hidden by a sleek coat of tabby fur, which rendered stroking a luxury. His scheming brain was out of sight in a shapely head.

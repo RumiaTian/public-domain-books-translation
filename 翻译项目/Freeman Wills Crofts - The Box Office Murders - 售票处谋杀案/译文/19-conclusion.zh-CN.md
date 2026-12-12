@@ -1,4 +1,4 @@
-## XIX Conclusion / 十九 结局
+## XIX Conclusion / XIX 结局
 
 ===Original===
 Little more remains to be told.
@@ -20,7 +20,7 @@ It seemed that Jim Sibley had long been convinced as to the possibility of profi
 He was up, however, against one overwhelming difficulty. He had no capital and the inception of his scheme required what was to him a big sum. For a time his plans hung fire and then he saw his way.
 
 ===Chinese===
-原来，吉姆·西布利早就有数，伪造银币是可以有利可图的。就算硬币近乎纯银，他也相信此事可行；而 1920 年法案把纯银比例降到百分之五十，随后银价又一跌，他便再没有一丝疑虑。因此，当他发现自己被皇家造币厂辞退时，便觉得一个检验自己信念的吉时已到。
+原来，吉姆·西布利早就有数，伪造银币是可以有利可图的。就算硬币近乎纯银，他也相信此事可行；而 1920 年法令把纯银比例降到百分之五十，随后银价又一跌，他便再没有一丝疑虑。因此，当他发现自己被皇家造币厂辞退时，便觉得一个检验自己信念的吉时已到。
 
 然而，他面前横着一道压倒一切的难题。他没有本钱，而计划的起步需要一笔在他看来数目可观的钱。一时间他的计划迟迟无法发动，后来才见到了门路。
 
@@ -58,7 +58,7 @@ Every morning and night, while passing along a quiet stretch of byroad, Style ch
 It was part of Style’s duty to spend a good part of his time in shadowing the four box office girls whom they had made their dupes. French’s inquiries were thus early known to the gang. Welland instantly saw through the trick of the broken window and this convinced the gang that they were in dangerous waters. The manufacture of coins was suspended while Sibley and his wife, both disguised, shadowed the girls. French’s interview with Molly in the Charing Cross Gardens thus became known to them and they saw that they were on the eve of discovery. At once a message was got through to Style to supply Welland with “good” coins for the girls. Style kept a supply in his safe for this purpose, and he passed good bundles to Welland, replacing them with the four faked lots he had brought to town. It was in this way that the coins obtained by French from Molly proved to be good, while those which he found in Style’s safe were faked.
 
 ===Chinese===
-斯泰尔分内的一项差事，就是花大量时间盯梢他们诱入彀中的那四个售票姑娘。弗伦奇的调查于是很早就传进了团伙的耳朵。韦兰一眼便看破了砸窗的把戏，这让他们确信自己已身处险境。铸币就此停工，西布利夫妇双双乔装，改去盯梢那几个姑娘。弗伦奇同莫莉在查令十字花园的会面因此也被他们探知，他们明白，败露已在旦夕。他们立刻给斯泰尔递了话，要他供出「真」币给韦兰，好交给那几个姑娘。斯泰尔的保险柜里正为此备着一笔存货，他把真币成捆交给韦兰，再用他从城里带来的那四捆伪币补上空缺。正因如此，弗伦奇从莫莉那里得到的硬币经查是真币，而他在斯泰尔保险柜里找到的那些却是伪币。
+斯泰尔分内的一项差事，就是花大量时间盯梢他们诱入彀中的那四个售票姑娘。弗伦奇的调查于是很早就传进了团伙的耳朵。韦兰一眼便看破了砸窗的把戏，这让他们确信自己已身处险境。铸币就此停工，西布利夫妇双双乔装，改去盯梢那几个姑娘。弗伦奇同莫莉在查令十字花园的会面因此也被他们探知，他们明白，败露已在旦夕。他们立刻给斯泰尔递了话，要他供出「真」币给韦兰，好交给那几个姑娘。斯泰尔的保险柜里正为此备着一笔存货，他把真币成捆交给韦兰，再用他带进城来的那四捆伪币补上空缺。正因如此，弗伦奇从莫莉那里得到的硬币经查是真币，而他在斯泰尔保险柜里找到的那些却是伪币。
 
 ===Original===
 The eventuality which the quartet found themselves up against they had long foreseen and provided against. Their idea was that if England should get too hot to hold them, they would transfer their activities to France. Welland had therefore bought the launch, storing it at Ryde. They were determined, however, not to go without their plant, and preparations for the removal of this were in hand when the whole situation was altered by Molly’s recognition of Style at the silversmiths’.
@@ -66,7 +66,7 @@ The eventuality which the quartet found themselves up against they had long fore
 Style instantly saw that if Molly were allowed to see French again they were done for. French would get on his trail and would find the house at Guildford before the plant had been got away. He therefore decided to kidnap her, so as to gain the necessary time for this operation.
 
 ===Chinese===
-四人班底如今撞上的这个结局，其实他们早就料到，也早有防备。他们的盘算是，倘若英格兰让他们待得太烫手，就把活动转移到法国去。韦兰为此购置了那艘汽艇，存放在赖德。但他们打定主意，机器设备不带走就不走；正当搬运设备的准备紧锣密鼓进行时，莫莉在银器作坊认出斯泰尔，把整个局面彻底改变了。
+四人班底如今撞上的这个结局，其实他们早就料到，也早有防备。他们的盘算是，倘若英格兰让他们待得太烫手，就把活动转移到法国去。韦兰为此购置了那艘汽艇，存放在里德。但他们打定主意，机器设备不带走就不走；正当搬运设备的准备紧锣密鼓进行时，莫莉在银器作坊认出斯泰尔，把整个局面彻底改变了。
 
 斯泰尔立刻看出，若让莫莉再去见弗伦奇，他们就全完了。弗伦奇会循迹追来，赶在设备运走之前找到吉尔福德那座宅子。于是他决定绑架她，好为搬运之举挣得必要的时间。
 
@@ -78,7 +78,7 @@ By the evening of the day on which Molly was kidnapped all the preparations for 
 ===Chinese===
 要不要像前几任那样，凡流露过向苏格兰场通风报信之意便惨遭毒手，把她也杀掉灭口——这个问题经过了仔细权衡，最后留她一命，算是留一手孤注一掷的指望。万一弗伦奇竟在他们脱身之前察觉了他们的逃跑，就把莫莉亮出来，告诉弗伦奇：他若胆敢阻拦他们逃走，就地一枪，冷酷地结果她。他们以为，这或许能让弗伦奇犹豫得足够久，好叫他们从容达到目的。
 
-莫莉被绑架的那天傍晚，出逃的准备已全部就绪；倘若团伙当夜便动身，多半早已远走高飞。可最后关头出了节外生枝的岔子，把他们耽搁了两天，也就断送了他们。韦兰发现汽艇的发动机打不着火，在赖德白白耗掉了要命的两天，才把毛病修好。
+莫莉被绑架的那天傍晚，出逃的准备已全部就绪；倘若团伙当夜便动身，多半早已远走高飞。可最后关头出了节外生枝的岔子，把他们耽搁了两天，也就断送了他们。韦兰发现汽艇的发动机打不着火，在里德白白耗掉了要命的两天，才把毛病修好。
 
 ===Original===
 The working out of a method of transshipping their plant from car to launch proved one of their most difficult problems. The need for secrecy forbade the use of a wharf and crane and they knew of no natural harbour or rock from which the machines could be embarked. They therefore chose the position on Southampton Water, one of the rare “hards” on a shore of soft and sedgy flats. At low water they ran the car down on the beach, unloaded and buoyed the machines, and when the tide rose floated the launch to the place and hoisted the machines on board. Two journeys of the car had been necessary to transport all the plant, the second being that by which Molly had been taken. On reaching the shore for the second time the balance of the machines had been unloaded and the whole of the party except Style had gone on board. Style utilized the time until the tide rose high enough to lift the machines in attempting a further safeguard. With the object of confusing the chase, should one materialize, he had run the car into Southampton, and it was when walking back after abandoning it there that French and his party met him.
@@ -92,7 +92,7 @@ Though French found out all these details without much difficulty, he was at mor
 Before his death Welland made a full confession. In it he admitted that he and Sibley had murdered all three girls in the horrible and revolting way with which Style had threatened Molly. Following the example of Smith, the “brides in the bath” murderer, they had drowned their unfortunate victims in the bath in the house at Guildford before disposing of their bodies in the quarry hole, the river, and the sea respectively.
 
 ===Chinese===
-这些细节弗伦奇没费多大周折便查了个水落石出，可要证明瑟扎·达克的谋杀确系这伙人所为，他却一度颇感棘手。但最终这件事也办成了。米兰电影院的看门人指认格温·莱斯特兰奇，说瑟扎失踪当晚来叫走她的正是这个年轻女人；李-昂-索伦特的拉平医生则起誓，斯泰尔的相貌同山岬附近路上俯身修理灰色轿车发动机的那个人的特征完全吻合。这些证据同弗伦奇搜集的其余证据加在一起，把罪名坐实了。最终四人全都为罪行付出了代价：韦兰和西布利上了绞架，另外两人判处终身监禁。
+这些细节弗伦奇没费多大周折便查了个水落石出，可要证明瑟扎·达克的谋杀确系这伙人所为，他却一度颇感棘手。但最终这件事也办成了。米兰电影院的服务员指认格温·莱斯特兰奇，说瑟扎失踪当晚来叫走她的正是这个年轻女人；李-昂-索伦特的拉平医生则起誓，斯泰尔的相貌同山岬附近路上俯身修理灰色轿车发动机的那个人的特征完全吻合。这些证据同弗伦奇搜集的其余证据加在一起，把罪名坐实了。最终四人全都为罪行付出了代价：韦兰和西布利上了绞架，另外两人判处终身监禁。
 
 临刑之前，韦兰作了彻底招供。供词里他承认，三个姑娘全是他和西布利杀的，用的正是斯泰尔恫吓莫莉时说的那套骇人而残忍的手段。他们仿照「浴缸新娘杀手」史密斯的先例，在吉尔福德那座宅子的浴缸里溺死了不幸的受害人，然后把尸体分别抛进采石坑、河里和大海。
 

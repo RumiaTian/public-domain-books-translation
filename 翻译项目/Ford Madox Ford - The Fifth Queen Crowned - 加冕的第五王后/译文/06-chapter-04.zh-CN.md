@@ -1,4 +1,4 @@
-### IV
+### IV / 第四章
 
 ===Original===
 The Lady Mary of England sat alone in a fair room with little arched windows that gave high up on to the terrace. It was the best room that ever she had had since her mother, the Queen Katharine of Aragon, had been divorced.
@@ -156,9 +156,10 @@ The woman, dressed all in black, like her mistress, and with a little frill of w
 The little boy in the chair looked over his paper at his sister.
 
 ===Chinese===
+
 尽管如此，那一天她偏偏犯上了比往常更坏的心绪；不多时，又写了几笔，她便摇响一只小银铃——铃身铸成一个宽裙荷兰妇人的模样。
 
-「这王子搅扰我，」她对待女说，「去把他的女傅请来。」
+「这王子搅扰我，」她对侍女说，「去把他的女傅请来。」
 
 那侍女一身黑衣，同她女主子一样，鬓角覆着一圈细白麻纱的小褶边，活像位修女。她站在敞开的门口——那门正与玛丽公主的座椅齐平——走廊的石墙承着窗光。她双手交叠在身前。
 
@@ -688,7 +689,8 @@ As they went through the door, the little Prince holding his father's hand and s
 The King, in the gallery, looked with a gentle apprehension at his wife.
 
 ===Chinese===
-「您该快些上路了，」她说，「我已叫人在我房里备下一桌点心。」都铎家这些人的火爆心性，她如今早已见惯。「这起子被生生扯散的可怜人儿该怎样发落，」她添道，「您还得给我个示下。」
+
+「您该快些上路了，」她说，「我已叫人在我房里备下一桌点心。」都铎家这些人的火爆心性，她如今早已见惯。「这些夺回来的被劫牛群该怎样发落，」她添道，「您还得给我个示下。」
 
 他们出门而去，小王子牵着父亲的手，她轻轻扶着他的肩引他前行，孩子说道——
 
@@ -706,7 +708,8 @@ She answered﻿—
 That pleased him, for it made him think she was unwilling he should go.
 
 ===Chinese===
-「俺想，汝是觉得俺做错了。」他说。
+
+「我想，汝是觉得我做错了。」他说。
 
 她答道——
 

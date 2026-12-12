@@ -32,9 +32,10 @@ Neel hesitated, feeling his hands quiver ever so slightly, groping for the right
 "No they're not. And, if any man I taught believes that nonsense, I'm retiring tomorrow and dropping dead the day after. My science—and it is really not logical to call it a science—is based on observation, experimentation, control groups and corrected observations. And though we have made observations in the millions, we are dealing in units in the billions, and the interactions of these units are multiples of that. And let us never forget that our units are people who, when they operate as individuals, do so in a completely different manner. So you cannot truthfully call my theories exact. They fit the facts well enough and produce results in practice, that has been empirically proven. So far. Some day, I am sure, we will run across a culture that doesn't fit my rules. At that time the rules will have to be revised. We may have that situation now on Himmel. There's trouble cooking there."
 
 ===Chinese===
+
 「支配社会工程学的那些定律，正如……您所设定的，和统一场论（unified-field theory）宇宙中的其他任何定律一样精确。」
 
-「不，它们不是。要是任何我教过的人相信这种胡话，我明天就退休，后天就倒地死掉。我这门科学——把它叫作一门科学其实并不合乎逻辑——建立在观察、实验、对照组和修正后的观察之上。尽管我们已经做了上百万次观察，我们所处理的基本单位却是以十亿计的，而这些单位之间的相互作用又是它的数倍。更别让我们永远记住，我们的单位是人，而当他们作为个体行动时，其方式完全不同。所以你不能如实地说我的理论是精确的。它们与事实足够吻合，在实践中也能产生结果，这一点已被经验所证明。到目前为止。我确信，总有一天我们会碰到一种不符合我的规则的文化。到那时，这些规则就必须加以修正。我们现在在希梅尔（Himmel）上，可能正是这种情况。那里正在酝酿着麻烦。」
+「不，它们不是。要是任何我教过的人相信这种胡话，我明天就退休，后天就倒地死掉。我这门科学——把它叫作一门科学其实并不合乎逻辑——建立在观察、实验、对照组和修正后的观察之上。尽管我们已经做了上百万次观察，我们所处理的基本单位却是以十亿计的，而这些单位之间的相互作用又是它的数倍。而且我们永远不要忘记，我们的基本单位是人，而当他们作为个体行动时，其方式完全不同。所以你不能如实地说我的理论是精确的。它们与事实足够吻合，在实践中也能产生结果，这一点已被经验所证明。到目前为止。我确信，总有一天我们会碰到一种不符合我的规则的文化。到那时，这些规则就必须加以修正。我们现在在希梅尔（Himmel）上，可能正是这种情况。那里正在酝酿着麻烦。」
 
 ===Original===
 "They have always had a high activity count, sir," Neel put in hopefully.
@@ -78,13 +79,12 @@ Neel answered by rote. "The applied study of the interaction of individuals in a
 "Excellent. Then it is now time to meet your assistant." Abravanel touched a button on his desk.
 
 ===Chinese===
+
 「很好，那么毫无疑问我们谈的是什么了。你将悄悄地在希梅尔着陆，尽快完成一次调查，并把数据传回这里。没理由把它看作是在亨利背后偷偷摸摸，而应看作是做点事帮他拨乱反正。听明白了吗？」
 
 「明白了，先生。」这次尼尔说得很坚定，他挺直了背，让右手安抚性地搭在腰间挂着的那台计算机上。
 
 「好极了。那么现在该见见你的助手了。」阿布拉瓦内尔按了桌上一个按钮。
-
----
 
 ===Original===
 It was an unexpected development and Neel waited with interest as the door opened. But he turned away abruptly, his eyes slitted and his face white with anger. Abravanel introduced them.
@@ -134,11 +134,10 @@ Costa left without a word and Abravanel waved Neel back to his chair. "Listen to
 "This policy has worked well in turning out men with the correct attitude towards their work. It has also turned out a fair number of self-centered, egocentric horrors."
 
 ===Chinese===
+
 「我们遵循的是对人类的恰当研究，而要做到这一点，就必须在个人立场上置身事外，以保持我们的视角。等你明白了这一点，你就能理解这所大学的许多细枝末节。为什么我们只在学生年幼时给住校奖学金，为什么学校偏偏选在多洛米蒂山区（Dolomites）这么个偏僻地方。你也会明白，为什么校园书店备齐了所有出版的书，却从来不备足报纸。既定的方针是要让你们都带着长远的眼光成熟起来。这样——但愿如此——你们毕业后就能对短期的政治利益免疫。
 
 「这项方针在培养出对自己的工作抱有正确态度的人方面，效果不错。它也培养出了相当一批以自我为中心、妄自尊大的怪物。」
-
----
 
 ===Original===
 Neel flushed. "Do you mean that I—"
@@ -186,11 +185,10 @@ Neel was speechless at the awful enormity of the thought. Abravanel rose from be
 "Of course," Neel agreed quickly. "The whole thing takes a bit of getting used to, but I think I can manage. We'll do as good a job on Himmel as it is possible to do. Don't worry about me, sir."
 
 ===Chinese===
+
 这个念头骇人的份量让尼尔说不出话来。阿布拉瓦内尔费力地从书桌后站起身，蹒跚着走过去，把一条细得轻如鸿毛的手臂搭在年轻人肩上。「这些就是生活的真相啊，我的孩子。既然我们逃不掉，就只能与之为伴。科斯塔不过是个在尽本分的人。所以就试着容忍他吧。就算不为你自己，也看在我的份上。」
 
 「当然，」尼尔连忙应允，「整件事得稍微适应一下，但我想我应付得来。我们在希梅尔上会做得尽可能出色。别为我担心，先生。」
-
----
 
 ===Original===
 Costa was waiting in the next room, puffing quietly on a long cigarette. They left together, walking down the hall in silence. Neel glanced sideways at the wiry, dark-skinned Brazilian and wondered what he could say to smooth things out. He still had his reservations about Costa, but he'd keep them to himself now. Abravanel had ordered peace between them, and what the old man said was the law.
@@ -264,11 +262,10 @@ Neel was warming to his topic now. "It's a term borrowed from nucleonics, and be
 "All the pressures, cross-relationships, hungers, needs, hatreds, desires of people are reflected in their interrelationships. One man standing by himself tells us nothing. But as soon as he says something, passes on information in an altered form, or merely expresses an attitude—he becomes a reference point. He can be marked, measured and entered on a graph. His actions can be grouped with others and the action of the group measured. Man—and his society—then becomes a systems problem that can be fed into a computer. We've cut the Gordian knot of the three-L's and are on our way towards a solution."
 
 ===Chinese===
+
 「这是一种概括——你必须这样看待它。在现实中，社会是无限复杂的，其枝蔓与可能性无穷无尽。它能做的远不止嘶地一声熄火或者轰地一声爆炸。人口的压力、战争或迫害的模式都能掀起移民的浪潮。动植物物种可能因一时的需要或风尚而被斩尽杀绝。还记得旅鸽和美洲野牛的命运吧。
 
 「人的一切压力、相互关系、饥饿、需求、仇恨、欲望，都反映在他们彼此之间的关系之中。一个人孤零零地站在那儿，什么也告诉不了我们。可一旦他说了点什么，以改变了的形式传递了信息，或者仅仅是表达了一种态度——他就成了一个参照点。他可以被标记、被测量、被记入图表。他的行为可以与别人的归到一起，从而测出这个群体的行为。于是人——以及他的社会——就变成了一个可以输入计算机的系统问题。我们已经斩断了『三L』（线性逻辑语言，Linear Logic Language）这个戈尔迪之结，正朝着解决之道前进。」
-
----
 
 ===Original===
 "Stop!" Costa said, raising his hand. "I was with you as far as the three-L's. What are they? A private code?"
@@ -334,11 +331,10 @@ They were both on their feet now, moved by the same emotion.
 "And Himmel has a positive one that stays positive," Costa said. Neel Sidorak nodded agreement. "Then let's get into the ship and get going," he said.
 
 ===Chinese===
+
 此刻两人都站了起来，被同一种情绪所驱使。
 
 「而希梅尔就有这么一个保持正值的 K 因子。」科斯塔说。尼尔·西多拉克点头表示赞同。「那就上船出发吧。」他说。
-
----
 
 ===Original===
 It was a fast trip and a faster landing. The UN cruiser cut its engines and dropped like a rock in free fall. Night rain washed the ports and the computer cut in the maximum permissible blast for the minimum time that would reduce their speed to zero at zero altitude. Deceleration sat on their chests and squeezed their bones to rubber. Something crunched heavily under their stern at the exact instant the drive cut out. Costa was unbelted and out the door while Neel was still feeling his insides shiver back into shape.
@@ -376,19 +372,18 @@ In theory at least, Adao Costa was Neel's assistant. In practice he took complet
 Costa groaned hollowly and reached for the papers.
 
 ===Chinese===
+
 至少在理论上，阿道·科斯塔是尼尔的助手。可在实践中，搬运设备并把它们安置到首都基捷日（Kitezh）的藏身之处，全是他一手包办。人和卡车冒出来帮他们的忙，活儿一干完就消失得无影无踪。不到二十个小时，他们就在一间宽敞的阁楼里安顿下来，所有机器都开了箱、通了电。尼尔吞了一片抗眠剂，开始对所有线路做调试检查，乐得有点事可做。科斯塔在最后一个默默无语的帮手身后锁上那扇厚重的门，然后如释重负地一屁股坐到一副铺盖卷上。
 
 「这些玩意儿扛得住吗？」他问。
 
-「我正在查。它们造得经得起折腾——可被扔进十二英尺深的泥汤里、又被火箭尾焰烤一遍，这可不在原始规格里。」
+「我正在查。它们造得经得起折腾——可从十二英尺高处扔进泥汤里、又被火箭尾焰烤一遍，这可不在原始规格里。」
 
 「这年头东西包装得好。」科斯塔满不在乎地说，吸着一瓶著名的希梅尔啤酒。「你什么时候开工？」
 
 「我们现在就在干，」尼尔告诉他，从档案里抽出一叠文件，「出发前我开列了一张我需要的近期杂志和报纸清单。你可以从这些开始入手。等你回来时，我会把一套抽样方案计划好。」
 
 科斯塔空洞地呻吟了一声，伸手去拿那些文件。
-
----
 
 ===Original===
 Once the survey was in operation it went ahead of its own momentum. Both men grabbed what food and sleep they could. The computers gulped down Neel's figures and spat out tape-reels of answers that demanded even more facts. Costa and his unseen helpers were kept busy supplying the material.
@@ -602,11 +597,10 @@ Reaching back for a chair, Neel fell heavily into it. "You're right… of course
 "Good," Costa said. "We'll do something to help Hengly tomorrow, but this operation comes first. Sit tight. Get some rest. And don't open the door for anyone except me."
 
 ===Chinese===
+
 尼尔回手摸到一把椅子，重重地跌坐进去。「你说得对……当然！我从来没意识到。」
 
 「很好，」科斯塔说，「我们明天会做点什么帮帮亨利，但这次行动在先。待着别动。休息一下。除了我，别给任何人开门。」
-
----
 
 ===Original===
 It had been a long job—and a tiring one—but it was almost over. Neel allowed himself the luxury of a long yawn, then shuffled over to the case of rations they had brought. He stripped the seal from something optimistically labeled Chicken Dinner—it tasted just like the algae it had been made from—and boiled some coffee while it was heating.
@@ -664,13 +658,12 @@ The bridges were burned. Now he had to find Adao Costa.
 This entire operation was outside of his experience and knowledge. He could think of no plan that could possibly make things easier or safer. All he could do was head for the offices of the Society for the Protection of the Native Born and hope he could catch Adao before he ran into any trouble.
 
 ===Chinese===
+
 在这个紧凑的军火库中，还有一样他认得出的东西——一枚定时炸弹。学校里讲过这种装置的课，因为有这样一个清醒的认识：总有一天，设备宁可销毁也不能落入歹人之手。从那以后他再没见过实物，但这一课他学得很扎实。尼尔把敞开的箱子推近他的仪器，把炸弹的定时盘拨到十五分钟。他把枪塞进口袋，启动了引信，出门时仔细地锁上了门。
 
 退路已断。现在他必须找到阿道·科斯塔。
 
 这整个行动都超出了他的经验和知识。他想不出任何能让事情更轻松或更安全的方案。他能做的，只有直奔本土出生者保护协会的办事处，指望自己能在阿道遇上麻烦之前截住他。
-
----
 
 ===Original===
 Two blocks away from the address he heard the sirens. Trying to act as natural as the other pedestrians, he turned to look as the armored cars and trucks hurtled by. Packed with armed police, their sirens and revolving lights cleared a path through the dark streets. Neel kept walking, following the cars now.
@@ -748,6 +741,7 @@ Shock after shock had destroyed his capacity for fear. There was nothing left th
 "Ahh, it is you—" the voice came softly out of the darkness, the gun barrel wavered and sank. "Lift me up so I can get at this door. Can't seem to stand too well any more."
 
 ===Chinese===
+
 某个露宿巷中的流浪汉，因为在这个错误的时间出现在错误的地点，而赔上了性命。可他的死给尼尔多换来了一点时间。他一转身，正对上一根枪管。
 
 接连不断的惊吓已经摧毁了他感受恐惧的能力。再没有什么能撼动他了，哪怕是自己的死亡。他静静地——木然地——望着那枪口。他的脑子缓缓地翻了个个儿，终于意识到，这一次没什么好怕的了。
@@ -755,8 +749,6 @@ Shock after shock had destroyed his capacity for fear. There was nothing left th
 「是我，阿道。」他低声说，「你现在没事了。」
 
 「啊，是你——」那声音轻轻地从黑暗中传来，枪管晃了晃，垂了下去。「把我扶起来，好让我够得着这扇门。我好像没法好好站起来了。」
-
----
 
 ===Original===
 Neel reached down, found Costa's shoulders and slowly dragged him to his feet. His eyes were adjusting to the glare above them now, and he could make out the gleam of reflected light on the metal in Costa's fingers. The UN man's other hand was clutched tightly to his waist. The gun had vanished. The metal device wasn't a key, but Costa used it like one. It turned in the lock and the door swung open under their weight. Neel half carried, half dragged the other man's dead weight through it, dropping him to the floor inside. Before he closed the door he reached down and felt a great pool of blood outside.
@@ -872,6 +864,7 @@ Neel didn't argue. He knew what needed doing, but Costa could tell him how best 
 Costa didn't answer him. There was nothing more to say. They shook hands in the darkness and Neel crawled away.
 
 ===Chinese===
+
 尼尔没有争辩。他知道该做什么，但科斯塔能告诉他怎样才能做得最好。那些指令很好记，他按吩咐把武器收好。
 
 「你一离开这栋楼，就得先把身上收拾干净，」科斯塔说，「但这是你唯一该停下做的事。趁亨利还心神不宁，赶到他那儿，尽可能打他个措手不及。然后——等你料理了他——就把自己藏好。至少潜伏三天，再去尝试任何联络。到时候事情应该已经平息一些了。」
@@ -884,17 +877,16 @@ Costa didn't answer him. There was nothing more to say. They shook hands in the 
 
 科斯塔没有回答他。再没什么可说的了。他们在黑暗中握了握手，尼尔爬了出去。
 
----
-
 ===Original===
 There was little difficulty in finding the front door of the building, but Neel hesitated before he opened it. Costa had been sure Neel could get away without being noticed, but he didn't feel so sure himself. There certainly would be plenty of police in the streets, even here. Only as he eased the door did he understand why Costa had been so positive about this.
 
 Gunfire hammered somewhere behind him; other guns answered. Costa must have had another gun. He had planned it this way and the best thing Neel could do was not to think about it and go ahead with the plan. A car whined by in the roadway. As soon as it had passed Neel slipped out and crossed the empty street to the nearest monosub entrance. Most of the stations had valet machines.
 
 ===Chinese===
+
 找到这栋楼的正门并不难，可尼尔在开门前犹豫了一下。科斯塔认定尼尔能不被察觉地脱身，可他自己并没那么有把握。街上肯定到处是警察，哪怕在这儿也一样。直到他轻轻推开那扇门，他才明白科斯塔凭什么如此肯定。
 
-身后某处响起了枪声如锤击；别的枪也回应着。科斯塔一定还藏了另一把枪。他早就这么盘算好了，尼尔所能做的最好的事，就是不去想它，按计划往前走。一辆汽车在路面上呜咽着驶过。车一过去，尼尔便溜了出去，穿过空荡荡的街道，奔向最近的单人舱入口。大多数车站都配有自动盥洗机。
+身后某处响起了枪声如锤击；别的枪也回应着。科斯塔一定还藏了另一把枪。他早就这么盘算好了，尼尔所能做的最好的事，就是不去想它，按计划往前走。一辆汽车在路面上呜咽着驶过。车一过去，尼尔便溜了出去，穿过空荡荡的街道，奔向最近的单轨地铁入口。大多数车站都配有自动盥洗机。
 
 ===Original===
 It was less than an hour later when he reached Hengly's apartment. Washed, shaved—and with his clothes cleaned—Neel felt a little more sure of himself. No one had stopped him or even noticed him. The lobby had been empty and the automatic elevator left him off at the right floor when he gave it Hengly's name. Now, facing the featureless door, he had a sharp knife of fear. It was too easy. He reached out slowly and tried the handle. The door was unlocked. Taking a deep breath, he opened it and stepped inside.
@@ -956,11 +948,10 @@ Neel didn't want to listen to the words, he thought instead of how right Costa h
 "Walk right in there," Costa had said. "He won't kill you. Not at first, at least. He's the loneliest man in the universe, because he has given up one world for another that he hasn't gained yet. There will be no one he can confide in. He'll know you have come to kill him, but he won't be able to resist talking to you first. Particularly if you make it easy for him to defeat you. Not too easy—he must feel he is outthinking you. You'll have a gun for him to take away, but that will be too obvious. This small gun will be hidden as well, and when he finds that, too, he should be taken off his guard. Not much, but enough for you to kill him. Don't wait. Do it at the first opportunity."
 
 ===Chinese===
+
 尼尔不想听这些话，他反倒想着科斯塔说得有多对。他死了，可这仍是他的行动。一切正按计划进行着。
 
 「就那样径直走进去，」科斯塔曾说过，「他不会杀你。至少，一开始不会。他是全宇宙最孤独的人，因为他已经为了一个尚未到手的另一个世界，而放弃了原来的这一个。再没有谁能让他吐露心声。他会知道你是来杀他的，可他没法抗拒先和你聊聊。尤其是当你让他轻而易举地占了上风的时候。别太容易——他必须觉得自己在智谋上压你一头。你会带一把枪让他缴掉，但那太明显了。这把小枪也要藏好，等他连这把也找出来，他就该放松警惕了。不会太多，但够你杀他了。别等。一有机会就动手。」
-
----
 
 ===Original===
 Out of the corner of his eye, Neel could see the radiophone clipped to the front of his jacket. It was slightly tarnished, looking like any one of ten thousand in daily use—almost a duplicate of the one Hengly wore. A universal symbol of the age, like the keys and small change in his pockets.
@@ -1024,11 +1015,10 @@ The results were horribly dramatic. Every efferent neuron in his system carried 
 Neel closed his eyes, covered them, turned away gasping. It couldn't be watched. An epileptic in a seizure can break the bones in a leg or arm by simultaneous contraction of opposing muscles. When all the opposed muscles of Hengly's body did this the results were horrible beyond imagining.
 
 ===Chinese===
+
 结果骇人地惨烈。他体内每一根传出神经元都以全功率传递着那个讯息。他全身上下每一块肌肉都以全力的收缩作为回应。
 
 尼尔闭上眼睛，捂住它们，喘着气转过脸去。这没法看下去。一个癫痫患者发作时，会因为拮抗肌的同时收缩而折断腿骨或臂骨。当亨利全身所有拮抗肌都这么做的时候，其后果可怖得超乎想象。
-
----
 
 ===Original===
 When Neel recovered a measure of sanity he was in the street, running. He slowed to a walk, and looked around. It was just dawn and the streets were empty. Ahead was the glowing entrance of a monotube and he headed for it. The danger was over now, as long as he was careful.

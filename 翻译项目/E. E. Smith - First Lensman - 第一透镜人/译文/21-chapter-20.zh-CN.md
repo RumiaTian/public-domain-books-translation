@@ -147,7 +147,8 @@ And why, the reader asks, were not at least some of those named persons arrested
 But couldn’t the voters tell easily enough which side was on the offensive and which on the defensive? Which pressed for action and which insisted on postponement and delay? They could have, easily enough, if they had cared enough about the basic issues involved to make the necessary mental effort, but almost everyone was too busy doing something else. And it was so much easier to take somebody else’s word for it. And finally, *thinking* is an exercise to which all too few brains are accustomed.
 
 ===Chinese===
-可选民们难道不容易看出哪一方在进攻、哪一方在防守吗？哪一方催着开庭、哪一方面死守着延期与拖延？本来看出来并不难——只要他们足够在乎其中的根本症结、肯费那份必要的脑力；可几乎人人都忙着别的事。而听信旁人之言，又何其省事。更何况，*思考*这门功课，惯于修习的头脑实在寥寥无几。
+
+可选民们难道不容易看出哪一方在进攻、哪一方在防守吗？哪一方催着开庭、哪一方死守着延期与拖延？本来看出来并不难——只要他们足够在乎其中的根本症结、肯费那份必要的脑力；可几乎人人都忙着别的事。而听信旁人之言，又何其省事。更何况，*思考*这门功课，惯于修习的头脑实在寥寥无几。
 
 ===Original===
 But Morgan neither ranted nor raved nor blustered when he sat in conference with his faintly-blue superior, who had come storming in as soon as he had learned of the crushing defeat of the Black fleet. The Kalonian was very highly concerned; so much so that the undertone of his peculiar complexion was turning slowly to a delicate shade of green.
@@ -363,4 +364,5 @@ The two events came practically together: Witherspoon conceded a couple of minut
 “Yes, Rod. Fully. At last.” No more than his friend did he dare to use his Lens; to plumb the depths he knew so well were there. “Now it will roll﻿—under its own power﻿—no one man now is or ever will be indispensable to the Galactic Patrol﻿—*nothing* can stop it now!”
 
 ===Chinese===
-「是的，罗德。彻底满意。终于等到了。」他同他的朋友一样，不敢启用透镜，去探勘那他深知就在那里的心底深处。「现在它会滚滚向前了——凭自身的力量——如今没有任何一个人，对银河巡逻队来说是、也永远是不可或缺的——如今*没有什么*能再拦住它了！」
+
+「是的，罗德。彻底满意。终于等到了。」他同他的朋友一样，不敢启用透镜，去探勘那他深知就在那里的心底深处。「现在它会滚滚向前了——凭自身的力量——如今没有任何一个人，现在不是、将来也永远不会对银河巡逻队不可或缺——如今*没有什么*能再拦住它了！」

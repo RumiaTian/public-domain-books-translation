@@ -104,6 +104,7 @@ The Sergeant said:
 It was almost a disappointment: in an hour or so, without bombs, they might all have been done with. As quiet as the seventeenth century: in heaven.… The beastly bombs would have to explode before that, now! They might, in consequence, survive.… Then what was he, Tietjens, going to do! Take orders! It was thinkable.…
 
 ===Chinese===
+
 他说：
 
 「那些该死的米尔斯手榴弹到底来不来？」
@@ -112,7 +113,7 @@ It was almost a disappointment: in an hour or so, without bombs, they might all 
 
 「十分钟里头就到，长官。**阿连（A 连）**刚打来电话，说这就在送来的道儿上了。」
 
-这几乎叫人失望：再过一个来钟头，倘若没有手榴弹，他们兴许就统统了结了。像十七世纪一样安静：在天国里。……可如今，那些畜生手榴弹非得在那之前炸响不可了！这么着，他们兴许还能活下来。……那么他蒂金斯到时候可怎么办！听人号令！这倒不是不能想。……
+这几乎叫人失望：再过一个来钟头，倘若没有手榴弹，他们兴许就统统了结了。像十七世纪一样安静：在天国里。……可如今，那些畜生手榴弹非得在那之前炸响不可了！这么着，他们兴许还能活下来。……那么他蒂金斯到时候可怎么办！受圣职当牧师！这倒不是不能想。……
 
 ===Original===
 He said:
@@ -276,12 +277,13 @@ The men wavered like the edge of a field of tall grass with the wind running alo
  W’ere’s me swegger-kine, you fellers!’”
 
 ===Chinese===
+
 「听见长官说的没。……咱们叫他膈应了，咱们！……这不，带着咱家妞儿上园子里遛弯儿来着，俺们。……」话虽如此，他们还是斜着眼往上瞟彼此的钢盔檐，说：「往前推它一丁点儿，奥勒斯。……你把你的马缰绳勒紧点儿，厄布！」他们嘻嘻哈哈地懊恼着，一派满不在乎的粗话：他们刚捞着三十六个钟头的假。一个家伙哼出声来，比哼哼响一些：
 
 > 「『俺顺着布洛涅林子遛达呀
  
 
- 一副独立不羁的派头…… …
+ 一副独立不羁的派头……
  
 
  俺那耍派头的手杖棍儿哪儿去啦，伙计们！』」
@@ -560,7 +562,8 @@ Mckechnie said:
 “That’s the damnable thing! Terence is ratty with him. He won’t take a pill!”
 
 ===Chinese===
-奇怪的是，这种境遇总能把男人身上蛰伏的女人气逼出来。那个德国傻教授的理论是什么来着……公式？「M 加 Wx 等于 Man」？……唉，若不是上帝早已发明了女人，男人到头来也只好自己动手发明。在这种地方。人就多愁善感起来。他，蒂金斯，正在多愁善感起来。他说：
+
+奇怪的是，这种境遇总能把男人身上蛰伏的女人气逼出来。那个德国傻教授的理论是什么来着……公式？「My 加 Wx 等于 Man」？……唉，若不是上帝早已发明了女人，男人到头来也只好自己动手发明。在这种地方。人就多愁善感起来。他，蒂金斯，正在多愁善感起来。他说：
 
 「特伦斯今儿早上怎么说他的？」
 

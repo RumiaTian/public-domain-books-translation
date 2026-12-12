@@ -56,11 +56,12 @@ George read one sentence in this letter several times. Then he dropped the missi
 > I will be glad my friend *will* be waiting for me. I am not capable of friendship except for the very few, and, looking back over my life, I remember there were times when I doubted if I could feel a great friendship for anybody—especially girls. I do not take a great interest in many people, as you know, for I find most of them shallow. Here in the old place I do not believe in being hail-fellow-well-met with every Tom, Dick, and Harry just because he happens to be a classmate, any more than I do at home, where I have always been careful who I was seen with, largely on account of the family, but also because my disposition ever since my boyhood has been to encourage real intimacy from but the few.
 
 ===Chinese===
+
 信里有一句话，乔治翻来覆去读了好几遍。随后，他把这封信丢进废纸篓，同那张剪报作伴，又踱达着下了宿舍的走廊，去借一部《第十二夜》。书到手之后，他回到书桌前，把那出戏重温了一遍——却丝毫没有获得启迪，仍旧捉摸不透露西那句怪话。不过，他发现自己有一股提笔作书的冲动，于是不多时便写成了一封信——并不是回给他姑妈的。
 
 > 亲爱的露西：
 
-> 这么快又接到我的信，你无疑要吃惊的；何况回到这老地方以后，你的一封来信，我如今已是第二回作复了。我听说你在戏院里对我说长道短，说有位演员的举止做派比我还民主，这话我可弄不明白。我的人生哲学你是知道的，因为咱们头一回一道驱车出游，我就向你阐释过；当时我告诉过你，我心里感触到的种种，我不肯逢人便谈，像同你谈我的人生哲学那样。我相信，凡有力能的人都应当有一套真实的人生哲学，而我的哲学，很久很久以前便已成形。
+> 这么快又接到我的信，你无疑要吃惊的；何况回到这老地方以后，你的一封来信，我如今已是第二回作复了。我听说你在戏院里对我说长道短，说有位演员的举止做派比我还民主，这话我可弄不明白。我的人生哲学你是知道的，因为咱们头一回一道驱车出游，我就向你阐释过；当时我告诉过你，我心里感触到的种种，我不肯逢人便谈，像同你谈我的人生哲学那样。我相信，凡有能力的人都应当有一套真实的人生哲学，而我的哲学，很久很久以前便已成形。
 
 > 好了，此刻我坐在这里，抽着我那忠实的石楠木烟斗，沉醉在我那*板烟*（tabac）的芬芳里，从多格玻璃窗里眺望校园；如今我的心境，同远在一年级那阵子大不相同了。如今我看清了，那时候自己在多少方面还满身孩子气。我相信，要说有什么改变了我的话，最要紧的便是那次回家、遇见了你。于是我便守着忠实的石楠木烟斗坐在这里，仿佛把旧梦重新做了一遍——梦见我们一道跳过的那些华尔兹，梦见我们分别前的那最后一夜：你告诉我那个好消息，说你要住到那边去了，来年夏天我回家，*我的朋友将等着我。*
 
@@ -78,7 +79,8 @@ George read one sentence in this letter several times. Then he dropped the missi
 > G. A. M.
 
 ===Chinese===
-> 你如今在读什么书？《亨利·艾斯蒙德》（Henry Esmond）和《弗吉尼亚人》（The Virginians）我都读完了。我喜欢萨克雷（Thackeray），因为他不沾低级趣味，而且他笔下写的多半是正派人。我的文学理论是：作者不该沉溺于低级趣味——要写那种你请进自己家门也无妨的人物。这一点我同悉尼叔叔看法一致，因为我听他说过：一本书、一出戏，写的若是他自家饭桌上不愿会见的人物，他就不乐意读、不乐意看。我相信我们为人处世应当遵循一定的标准与理想，这一点，从我向你讲过我的人生哲学，你是知道的。
+
+> 你如今在读什么书？《亨利·艾斯蒙德》（Henry Esmond）和《弗吉尼亚人》（The Virginians）我都读完了。我喜欢萨克雷（Thackeray），因为他不沾低级趣味，而且他笔下写的多半是正派人。我的文学理论是：作者不该沉溺于低级趣味——要写那种你请进自己家门也无妨的人物。这一点我同悉尼舅舅看法一致，因为我听他说过：一本书、一出戏，写的若是他自家饭桌上不愿会见的人物，他就不乐意读、不乐意看。我相信我们为人处世应当遵循一定的标准与理想，这一点，从我向你讲过我的人生哲学，你是知道的。
 
 > 好了，信不是深谈的场合，这个题目我就不展开了。从我母亲的几封信和范妮姑妈的一封信里，我得知自我离开之后，你同我们家里人往来颇多。我希望，有时候你也会想起那位不在场的成员。我在纽约为你的相片配了一只银相框，就摆在我的书桌上。这是我平生头一遭、也是唯一一次不怕麻烦为一位姑娘的相片配框；不过，正如我坦率向你讲过的，别的姑娘的相片我原本也存过不少，可那些统统只是过眼云烟；往年的我常常怀疑，自己是否有能力对女性怀有多深的友谊——我一向觉得女性大多浅薄，直到我们这份友谊开始。每当我看着你的相片，我便对自己说：“终于，终于有一个人，不会是浅薄的了。”
 

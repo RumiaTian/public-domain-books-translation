@@ -1,4 +1,4 @@
-## XII Aubrey Determines to Give Service That’s Different / 十二 奥布里决意提供「与众不同」的服务
+## XII Aubrey Determines to Give Service That’s Different / 十二 奥布里决意提供“与众不同”的服务
 
 ===Original===
 Seldom has a young man spent a more desolate afternoon than Aubrey on that Sunday. His only consolation was that twenty minutes after he had left the bookshop he saw a taxi drive up (he was then sitting gloomily at his bedroom window) and Titania enter it and drive away. He supposed that she had gone to join the party in Larchmont, and was glad to know that she was out of what he now called the war zone. For the first time on record, O. Henry failed to solace him. His pipe tasted bitter and brackish. He was eager to know what Weintraub was doing, but did not dare make any investigations in broad daylight. His idea was to wait until dark. Observing the Sabbath calm of the streets, and the pageant of baby carriages wheeling toward Thackeray Boulevard, he wondered again whether he had thrown away this girl’s friendship for a merely imaginary suspicion.
@@ -10,13 +10,15 @@ Seldom has a young man spent a more desolate afternoon than Aubrey on that Sunda
 At last he could endure his cramped bedroom no longer. Downstairs someone was dolefully playing a flute, most horrible of all tortures to tightened nerves. While her lodgers were at church the tireless Mrs. Schiller was doing a little housecleaning: he could hear the monotonous rasp of a carpet-sweeper passing back and forth in an adjoining room. He creaked irritably downstairs, and heard the usual splashing behind the bathroom door. In the frame of the hall mirror he saw a pencilled note: “Will Mrs. Smith please call Tarkington 1565,” it said. Unreasonably annoyed, he tore a piece of paper out of his notebook and wrote on it “Will Mrs. Smith please call Bath 4200.” Mounting to the second floor he tapped on the bathroom door. “Don’t come in!” cried an agitated female voice. He thrust the memorandum under the door, and left the house.
 
 ===Chinese===
-他终于无法再忍受他狭小的卧室了。楼下有人在哀伤地吹长笛，这对紧绷的神经是最可怕的折磨。当她的房客们在教堂时，不知疲倦的施勒太太正在做一些小清扫：他能听到隔壁房间地毯清扫机来回单调的摩擦声。他烦躁地吱吱嘎嘎地下楼，听到浴室门后照常的水花声。在门厅镜子的镜框里，他看到一张铅笔写的便条：“请史密斯太太致电Tarkington 1565，”上面写道。他无端恼火，从笔记本上撕下一张纸，在上面写道：“请史密斯太太致电Bath 4200。”他上到二楼，敲了敲浴室门。“别进来！”一个激动的女声喊道。他把备忘录塞到门下，然后离开了房子。
+
+他终于再也受不了这间狭小的卧室了。楼下有人在哀伤地吹长笛，对紧绷的神经而言简直是最可怕的折磨。趁房客们去做礼拜，不知疲倦的施勒太太正在打扫屋子：他能听到隔壁房间地毯清扫机来回摩擦的单调声响。他烦躁地走下吱嘎作响的楼梯，听到浴室门后照例传来泼水声。门厅镜框里夹着一张铅笔便条，上面写着：“请史密斯太太致电塔金顿 1565（Tarkington 1565）。”他无名火起，从笔记本上撕下一张纸，写道：“请史密斯太太致电浴室 4200（Bath 4200）。”他走上二楼，敲了敲浴室门。“别进来！”一个慌张的女声喊道。他把便条从门缝塞进去，随即离开了屋子。
 
 ===Original===
 Walking the windy paths of Prospect Park he condemned himself to relentless self-scrutiny. “I’ve damned myself forever with her,” he groaned, “unless I can prove something.” The vision of Titania’s face silhouetted against the shelves of books came maddeningly to his mind. “I was going to have such a good time, and you’ve spoilt it all!” With what angry conviction she had said: “I never saw a man like you before—and I’ve seen a good many!”
 
 ===Chinese===
-走在展望公园（Prospect Park）多风的路径上，他谴责自己进行无情的自我审视。“我永远在她心里毁了自己，”他呻吟道，“除非我能证明些什么。”蒂塔尼亚的脸庞映衬在书架上的景象令人发疯地浮现在他脑海中。“我本来要过得那么开心，你却毁了一切！”她曾带着多么愤怒的信念说：“我以前从没见过像你这样的男人——而我见过很多！”
+
+走在展望公园（Prospect Park）多风的小径上，他强迫自己进行无情的自我审视。“我在她心里怕是彻底完了，”他呻吟道，“除非我能拿出真凭实据。”蒂塔尼亚映衬在书架前的面容令人发疯地浮现在他脑海中。“我来这儿本来以为会过得很开心，结果全被您搅了！”她曾带着多么愤怒的笃定说：“我以前从没见过您这样的人——我也见过不少了！”
 
 ===Original===
 Even in his disturbance of soul the familiar jargon of his profession came naturally to utterance. “At least she admits I’m *different*,” he said dolefully. He remembered the first item in the Grey-Matter Code, a neat little booklet issued by his employers for the information of their representatives:
@@ -46,7 +48,8 @@ Nevertheless, he thought about it a good deal, stimulated from time to time as i
 Aubrey walked many miles, gradually throwing his despair to the winds. The bright spirits of Orison Swett Marden and Ralph Waldo Trine, Dioscuri of Good Cheer, seemed to be with him reminding him that nothing is impossible. In a small restaurant he found sausages, griddle cakes and syrup. When he got back to Gissing Street it was dark, and he girded his soul for further endeavour.
 
 ===Chinese===
-奥布里走了很多英里，逐渐将绝望抛向风中。奥里森·斯威特·马登（Orison Swett Marden）和拉尔夫·沃尔多·特莱恩（Ralph Waldo Trine）这两位快乐的狄俄斯库里（Dioscuri of Good Cheer）的明亮精神似乎与他同在，提醒他没有什么是不可能的。在一家小餐馆里，他找到了香肠、煎饼和糖浆。当他回到吉辛街时，天已黑了，他准备好继续努力。
+
+奥布里走了好几英里，渐渐把绝望抛诸脑后。奥里森·斯威特·马登（Orison Swett Marden）和拉尔夫·沃尔多·特赖恩（Ralph Waldo Trine）这两位乐观主义双子星的明亮精神仿佛与他同在，提醒他世上无难事。他在一家小餐馆里吃了香肠、煎饼配糖浆。回到吉辛街时天已黑透，他鼓起勇气，准备再接再厉。
 
 ===Original===
 About nine o’clock he walked up the alley. He had left his overcoat in his room at Mrs. Schiller’s and also the Cromwell bookcover—having taken the precaution, however, to copy the inscriptions into his pocket memorandum-book. He noticed lights in the rear of the bookshop, and concluded that the Mifflins and their employee had got home safely. Arrived at the back of Weintraub’s pharmacy, he studied the contours of the building carefully.
@@ -58,13 +61,15 @@ About nine o’clock he walked up the alley. He had left his overcoat in his roo
 The drug store lay, as we have explained before, at the corner of Gissing Street and Wordsworth Avenue, just where the Elevated railway swings in a long curve. The course of this curve brought the scaffolding of the viaduct out over the back roof of the building, and this fact had impressed itself on Aubrey’s observant eye the day before. The front of the drug store stood three storeys, but in the rear it dropped to two, with a flat roof over the hinder portion. Two windows looked out upon this roof. Weintraub’s back yard opened onto the alley, but the gate, he found, was locked. The fence would not be hard to scale, but he hesitated to make so direct an approach.
 
 ===Chinese===
-正如我们之前解释的，药店位于吉辛街和华兹华斯大道拐角处，高架铁路（Elevated railway）在那里形成一个长长的弯道。弯道的走向使高架桥的脚手架伸到建筑后屋顶上方，这个事实前一天就引起了奥布里观察的眼睛的注意。药店正面有三层高，但后面降到两层，后部上方是平屋顶。两扇窗户俯瞰着这个屋顶。温特劳布的后院通向小巷，但他发现大门是锁着的。围墙不难翻越，但他犹豫是否要如此直接地接近。
+
+正如前文所述，药店坐落在吉辛街和华兹华斯大道的拐角处，高架铁路（Elevated railway）恰好在这里划出一道长弯。高架桥的支架沿着弯道伸到了药店后屋顶上方，这一细节前一天就已落入奥布里敏锐的眼中。药店临街有三层高，后半截降为两层，上面是个平屋顶，两扇窗户俯瞰着屋顶。温特劳布的后院通向小巷，但院门锁着。翻墙倒不算难，但他一时拿不准是否该如此直接闯进去。
 
 ===Original===
 He ascended the stairs of the “L” station, on the near side, and paying a nickel passed through a turnstile onto the platform. Waiting until just after a train had left, and the long, windy sweep of planking was solitary, he dropped onto the narrow footway that runs beside the track. This required watchful walking, for the charged third rail was very near, but hugging the outer side of the path he proceeded without trouble. Every fifteen feet or so a girder ran sideways from the track, resting upon an upright from the street below. The fourth of these overhung the back corner of Weintraub’s house, and he crawled cautiously along it. People were passing on the pavement underneath, and he greatly feared being discovered. But he reached the end of the beam without mishap. From here a drop of about twelve feet would bring him onto Weintraub’s back roof. For a moment he reflected that, once down there, it would be impossible to return the same way. However, he decided to risk it. Where he was, with his legs swinging astride the girder, he was in serious danger of attracting attention.
 
 ===Chinese===
-他爬上“L”站（“L” station）的楼梯，到了近侧，付了五美分通过旋转门进入站台。等到一列火车刚刚离开，长长、多风的木质站台空无一人时，他跳到轨道旁狭窄的步道上。这需要小心行走，因为带电的第三轨非常近，但紧贴步道外侧行进，他顺利通过了。每隔大约十五英尺，就有一根横梁从轨道横向延伸，支撑在下方街道的立柱上。第四根横梁悬在温特劳布房子的后角上方，他小心翼翼地沿着它爬行。下方人行道上有人走过，他非常害怕被发现。但他安全地到达了横梁尽头。从这里向下约十二英尺就能落到温特劳布的后屋顶上。他思考了一下，一旦下去，就无法原路返回了。然而，他决定冒险一试。他此刻双腿跨在横梁上，有严重引起注意的危险。
+
+他爬上近侧的“L”站（“L” station）楼梯，投进一枚五美分硬币穿过旋转门走上站台。等到一列车刚驶离、寒风呼啸的长条木站台空无一人时，他跳上轨道旁狭窄的检修步道。走起来得格外留神，带电的第三轨近在咫尺，但他紧贴步道外缘，安然走了过去。每隔大约十五英尺，便有一根钢梁从轨道横伸出来，架在下方街道的立柱上。第四根钢梁正悬在温特劳布家屋后一角上方，他小心翼翼地顺着钢梁往前爬。下面人行道上有行人经过，他提心吊胆怕被人撞见，但还是有惊无险地爬到了钢梁尽头。从这里往下约十二英尺便是温特劳布家的后屋顶。他暗自盘算了一瞬：一旦跳下去，就再也回不到原路了。不过他还是决定冒险一试——此刻他双腿跨坐在横梁上，极易引人注目。
 
 ===Original===
 He would have given a great deal, just then, to have his overcoat with him, for by lowering it first he could have jumped onto it and muffled the noise of his fall. He took off his coat and carefully dropped it on the corner of the roof. Then cannily waiting until a train passed overhead, drowning all other sounds with its roar, he lowered himself as far as he could hang by his hands, and let go.
@@ -124,7 +129,8 @@ Did that refer to Mifflin? he wondered.
 The door closed again. Leaning over the rain-gutter, he saw the light go out in the kitchen. He tried to look through the upper portion of the window just below him, but leaning out too far, the tin spout gave beneath his hands. Without knowing just how he did it, he slithered down the side of the wall, and found his feet on a windowsill. His hands still clung to the tin gutter above. He made haste to climb down from his position, and found himself outside the back door. He had managed the descent rather more quietly than if it had been carefully planned. But he was badly startled, and retreated to the bottom of the yard to see if he had aroused notice.
 
 ===Chinese===
-门又关上了。他俯身越过雨水槽，看到厨房的灯灭了。他试图透过正下方窗户的上半部分看进去，但探身太远，锡制水管在他手下弯曲了。不知怎么做到的，他顺着墙边滑下，双脚落在了一个窗台上。双手仍然抓着上方的锡槽。他赶紧从位置上爬下来，发现自己在后门外。他下来时比精心计划时更安静。但他吓坏了，退到院子底部，看看是否引起了注意。
+
+门又关上了。他探身越过雨水槽，看见厨房的灯灭了。他试图透过正下方窗户的上半截往里瞧，却探得太远，锡制落水管在他手下弯了下去。也不知是怎么做到的，他顺着墙面滑了下来，双脚正好踩在一处窗台上，双手还抓着上面的锡槽。他赶紧从窗台爬下来，发现自己已经到了后门外。他这一番滑落，倒比精心计划还要悄无声息。可他还是吓了一跳，连忙退到院子尽头，看看是否惊动了屋里。
 
 ===Original===
 A wait of several minutes brought no alarm, and he plucked up courage. On the inner side of the house—away from Wordsworth Avenue—a narrow paved passage led to an outside cellar-way with old-fashioned slanting doors. He reconnoitred this warily. A bright light was shining from a window in this alley. He crept below it on hands and knees fearing to look in until he had investigated a little. He found that one flap of the cellar door was open, and poked his nose into the aperture. All was dark below, but a strong, damp stench of paints and chemicals arose. He sniffed gingerly. “I suppose he stores drugs down there,” he thought.
@@ -142,7 +148,8 @@ Very carefully he crawled back, on hands and knees, toward the lighted window. L
 It seemed to be the room where prescriptions were compounded. As it was empty, he allowed himself a hasty survey. All manner of bottles were ranged along the walls; there was a high counter with scales, a desk, and a sink. At the back he could see the bamboo curtain which he remembered having noticed from the shop. The whole place was in the utmost disorder: mortars, glass beakers, a typewriter, cabinets of labels, dusty piles of old prescriptions strung on filing hooks, papers of pills and capsules, all strewn in an indescribable litter. Some infusion was heating in a glass bowl propped on a tripod over a blue gas flame. Aubrey noticed particularly a heap of old books several feet high piled carelessly at one end of the counter.
 
 ===Chinese===
-这似乎是配药的房间。因为没人，他允许自己快速扫视。各种各样的瓶子排列在墙上；有一个高高的柜台，上面有天平、一张书桌和一个水槽。在后面，他能看到竹帘，他记得从店里注意过。整个地方一片狼藉：研钵、玻璃烧杯、打字机、标签柜、成堆的旧处方挂在文件钩上，药丸和胶囊的纸包，所有这些都散乱得难以形容。一些浸剂在玻璃碗中加热，玻璃碗架在蓝色煤气火焰上的三脚架上。奥布里特别注意到一堆几英尺高的旧书，随意堆放在柜台一端。
+
+这似乎是配药间。见屋里没人，他便放心地快速打量了一番。四壁摆满各式药瓶；一张高柜台上放着天平、一张书桌和一个水槽。后方挂着那道他从店堂里注意过的竹帘。满屋子一片狼藉：研钵、玻璃烧杯、打字机、标签柜、穿在文件钩上积满灰尘的旧处方，还有装药丸和胶囊的纸包，杂乱得难以形容。蓝色煤气火苗上的三脚架支着一只玻璃碗，里面正加热着某种浸液。奥布里特别注意到柜台一端随意堆着几英尺高的一摞旧书。
 
 ===Original===
 Looking more carefully, he saw that what he had taken for a mirror over the prescription counter was an aperture looking into the shop. Through this he could see Weintraub, behind the cigar case, waiting upon some belated customer with his shopworn air of affability. The visitor departed, and Weintraub locked the door after him and pulled down the blinds. Then he returned toward the prescription room, and Aubrey ducked out of view.
@@ -154,7 +161,8 @@ Looking more carefully, he saw that what he had taken for a mirror over the pres
 Presently he risked looking again, and was just in time to see a curious sight. The druggist was bending over the counter, pouring some liquid into a glass vessel. His face was directly under a hanging bulb, and Aubrey was amazed at the transformation. The apparently genial apothecary of cigar stand and soda fountain was gone. He saw instead a heavy, cruel, jowlish face, with eyelids hooded down over the eyes, and a square thrusting chin buttressed on a mass of jaw and suetty cheek that glistened with an oily shimmer. The jaw quivered a little as though with some intense suppressed emotion. The man was completely absorbed in his task. The thick lower lip lapped upward over the mouth. On the cheekbone was a deep red scar. Aubrey felt a pang of fascinated amazement at the gross energy and power of that abominable relentless mask.
 
 ===Chinese===
-很快他又冒险看了一眼，正好看到一个奇怪的景象。药剂师俯身在柜台上，将一些液体倒入一个玻璃容器。他的脸正悬在一个灯泡下，奥布里对这种变化感到惊讶。那个在雪茄柜台和苏打水喷泉旁看似和蔼的药剂师不见了。取而代之的是一张沉重、残忍、双下巴的脸，眼睑低垂遮住眼睛，一个方正的下巴由一堆下巴和油腻的脸颊支撑着，闪烁着油光。下巴微微颤抖，仿佛压抑着某种强烈的情感。那人完全专注于他的任务。厚实的下唇向上翻卷覆盖着嘴巴。颧骨上有一道深红色的伤疤。奥布里对那张可恶而无情的面具所表现出的巨大能量和力量感到一阵着迷的惊讶。
+
+很快他又冒险探头看了一眼，正撞见一幅奇异的画面。药剂师俯身柜台前，正把某种液体倒进一只玻璃容器。他的脸正对着头顶的灯泡，奥布里对这副判若两人的模样大为震惊。那个在雪茄柜台和苏打水机旁看似和善的药剂师不见了，取而代之的是一张沉重、冷酷、肥硕的脸：眼皮低垂遮着眼睛，前突的方下巴嵌在肥厚的下颌与油腻的胖脸颊之间，泛着一层油光。下颌微微抽动，仿佛压抑着某种剧烈的情绪。那人全神贯注于手头的活计，厚实的下唇向上抿紧，颧骨上一道深红的伤疤格外刺眼。这张可憎而无情的面具所透出的粗暴能量与狠劲，让奥布里既惊骇又着迷。
 
 ===Original===
 “So this is the harmless old thing!” he thought.
@@ -208,4 +216,5 @@ His teeth were chattering after the long exposure and he was wet through from ly
 He found a little confectionery shop on Wordsworth Avenue that was still open, and went in for a cup of hot chocolate to warm himself. “The expense account on this business is going to be rather heavy,” he said to himself. “I think I’ll have to charge it up to the Daintybits account. Say, old Grey Matter gives service that’s *different*, don’t she! We not only keep Chapman’s goods in the public eye, but we face all the horrors of Brooklyn to preserve his family from unlawful occasions. No, I don’t like the company that bookseller runs with. If nach Philadelphia is the word, I think I’ll tag along. I guess it’s off for Philadelphia in the morning!”
 
 ===Chinese===
-他在华兹华斯大道上找到一家仍在营业的小糖果店，进去喝了一杯热巧克力暖身。“这件事的费用开支会相当大，”他自言自语。“我想我得把它记在Daintybits账户上。嘿，老灰质（Grey Matter）提供*与众不同*的服务，不是吗！我们不仅让查普曼的商品保持在公众视野中，而且我们面对布鲁克林的一切恐怖，以保护他的家人免受非法场合的侵害。不，我不喜欢那个书商交往的人。如果Nach Philadelphia是暗号，我想我会跟着去。我猜明天一早出发去费城！”
+
+他在华兹华斯大道上找到一家还在营业的小糖果店，进去喝了杯热巧克力暖身。“这趟活的开销可不小，”他暗自嘀咕，“我看得记在‘美味一口’的账上。嘿，咱们老灰质（Grey Matter）提供的服务真是*与众不同*，可不是嘛！我们不仅让查普曼的商品家喻户晓，还冒着布鲁克林的重重险恶，护他家人免遭不法侵害。不行，我不喜欢那个书商结交的人。既然 *Nach Philadelphia* 是暗号，我看我也得跟去。明儿一早，出发去费城！”

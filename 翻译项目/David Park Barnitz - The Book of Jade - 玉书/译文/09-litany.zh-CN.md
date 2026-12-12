@@ -14,17 +14,18 @@ All the authors that there are bore Me;
  All the statues and all the temples bore Thee.
 
 ===Chinese===
-世间所有的著作者都生下了我；
 
- 所有的哲学都生下了我；
+世间所有的著作者都令我生厌；
 
- 所有的雕像和所有的神庙都生下了我；
+ 所有的哲学都令我生厌；
 
-——世间所有的著作者都生下了你；
+ 所有的雕像和所有的神庙都令我生厌；
 
- 所有的哲学都生下了你；
+——世间所有的著作者都令你生厌；
 
- 所有的雕像和所有的神庙都生下了你。
+ 所有的哲学都令你生厌；
+
+ 所有的雕像和所有的神庙都令你生厌。
 
 ===Original===
 All the women of the earth weary Me;

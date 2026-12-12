@@ -92,9 +92,10 @@ As I stood exhausted amidst the dead, after the first worthy deed of my life, I 
 "After all, however," I said to myself, and my heart sank, "it was only skill. Your giant was but a blunderer."
 
 ===Chinese===
+
 我平生第一桩配得上称道的功业做完了，正力竭地站在死者的中间，忽然回头一望：那魔影就躺在那里，黑黑地卧在阳光里。我走进那座孤塔，高贵的青年们那副再无用处的铠甲就躺在那里——同他们一样仰面朝天。啊，那模样何等凄凉！那是荣耀的死，可它终归是死。此刻我的歌安慰不了我。他们，那些忠心的人，已经不在了，而我竟还活着，我几乎为此羞愧。然而一想到我经受了这场试炼而没有失败，呼吸倒也自由了些。当我俯视那具因我之手倒毙的巨大身形时，胸中涌起几分自豪——这一点，或许可以得到宽宥。
 
-「可是，说到底，」我自语道，心头一沉，「那不过是指画的灵巧罢了。你的那个巨人，不过是个笨拙的莽汉。」
+「可是，说到底，」我自语道，心头一沉，「那不过是技法的灵巧罢了。你的那个巨人，不过是个笨拙的莽汉。」
 
 ===Original===
 I left the bodies of friends and foes, peaceful enough when the death-fight was over, and, hastening to the country below, roused the peasants. They came with shouting and gladness, bringing wagons to carry the bodies. I resolved to take the princes home to their father, each as he lay, in the arms of his country's foe. But first I searched the giants, and found the keys of their castle, to which I repaired, followed by a great company of the people. It was a place of wonderful strength. I released the prisoners, knights and ladies, all in a sad condition, from the cruelties and neglects of the giants. It humbled me to see them crowding round me with thanks, when in truth the glorious brothers, lying dead by their lonely tower, were those to whom the thanks belonged. I had but aided in carrying out the thought born in their brain, and uttered in visible form before ever I laid hold thereupon. Yet I did count myself happy to have been chosen for their brother in this great deed.

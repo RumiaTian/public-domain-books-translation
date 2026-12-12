@@ -68,7 +68,7 @@ A letter was accordingly written to Mrs. Carter, at her sister’s address, tell
 ===Chinese===
 「哦，会，我会写字，」他说；有人请他去施展一种在这四堵墙里几乎被人遗忘了的手艺，他脸上仿佛掠过一丝光亮。
 
-于是给卡特太太写了一封信，寄到她姐姐的地址，简要告诉她出了什么事，又说不必惊慌，写信人正在迅速康复。他还能亲手签上名字；可是信写完了，他才想起口袋里连一枚付邮资的硬币也没有。好在济贫院里有一项「院制」，是一个被唤作「下级管事」的人开的小当铺，撒迦利亚当掉一把小刀，预支了一先令。信总算如期发出，他付给这位「秘书」一便士，酬谢他的辛苦。这一来两人又亲近了几分，撒迦利亚问他是怎么进到这里来的。
+于是给卡特太太写了一封信，寄到她妹妹的地址，简要告诉她出了什么事，又说不必惊慌，写信人正在迅速康复。他还能亲手签上名字；可是信写完了，他才想起口袋里连一枚付邮资的硬币也没有。好在济贫院里有一项「院制」，是一个被唤作「下级管事」的人开的小当铺，撒迦利亚当掉一把小刀，预支了一先令。信总算如期发出，他付给这位「秘书」一便士，酬谢他的辛苦。这一来两人又亲近了几分，撒迦利亚问他是怎么进到这里来的。
 
 「说不清，」他答道。「我生在乡下，十四岁那年，爹送我去当学徒，学的钟表手艺。爹家境不坏——我爹——我满师以后，他出钱叫我在利物浦（Liverpool）开了间铺子。那是个开了有些年头的买卖，生意也还过得去。可我一到利物浦，心里就觉得发闷。」
 
@@ -252,7 +252,7 @@ Another day passed, and he was lying half asleep when a visitor was announced, a
 
 又过了一天，他正半睡半醒，有人通报来了客，话音未落，客已站到他跟前——你道是谁？——不是别人，正是卡特太太，气喘吁吁，红光满面，健旺泼辣。
 
-「上帝保佑这可怜的好人儿哪！」她脱口嚷道。「想想看，竟叫我在这么个地方找着了你，先前也不给我们捎个信儿。不过我琢磨你也是没法子。你那封信一寄出去我就动身来了，这不，我到了。」
+「上帝保佑这可怜的好人儿哪！」她脱口嚷道。「想想看，竟叫我在这么个地方找着了你，先前也不给我们捎个信儿。不过我琢磨你也是没法子。我一收到你的信就动身来了，这不，我到了。」
 
 ===Original===
 Her presence was like the southwest wind and sunlight after long northeasterly gloom and frost. Astonishing is that happy power which some people possess which enables them at once to dispel depression and even disease. A woman like Mrs. Carter comes into a house where there is misery and darkness; where the sufferer is possessed by demons; unnameable apprehensions, which thicken his blood and make him cry for death, and they retreat precipitately, as their brethren were fabled to retreat at the sign of the cross. No man who is so blessed as to have a friend with that magnetic force in him need disbelieve in much of what is recorded as miraculous. Zachariah felt as if a draught of good wine had been poured down his throat. But he instantly asked:
@@ -270,7 +270,7 @@ Her presence was like the southwest wind and sunlight after long northeasterly g
 
 「我妻子怎么样？」
 
-「她好着呢；你可不许为她操心。你得马上搬出去。眼下先别回曼彻斯特——倒不是他们如今还把你放在心上；纳丁（Nadin）手头有的是事要忙，顾不上理会你——只是你身子还没好，离开那边更好。听我说——我告诉你我都办了些什么。我有个表妹就住在这利物浦，天底下再没有比她心眼更好的人。我这就去找她，跟她说你必须住到她那儿去。」
+「她好着呢；你可不许为她操心。你得马上搬出去。眼下先别回曼彻斯特——倒不是他们如今还把你放在心上；纳丁（Nadin）手头有的是事要忙，顾不上理会你——只是你身子还没好，离开那边更好。听我说——我告诉你我都办了些什么。我有个表妹就住在这利物浦，天底下再没有比她心眼更好的人。我跑去找她，跟她说你必须住到她那儿去。」
 
 「可我怎么能呢？想想这要给人添多少麻烦、多少花费。我连认都不认识她。」
 

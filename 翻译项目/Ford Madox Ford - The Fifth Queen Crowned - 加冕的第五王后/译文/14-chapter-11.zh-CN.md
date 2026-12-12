@@ -1,4 +1,4 @@
-### III
+### III / 第三章
 
 ===Original===
 The Sieur Lascelles looked round him in that dim cave.
@@ -57,7 +57,8 @@ She said—
 He looked her full in the eyes with his own that twinkled inscrutably. He said very slowly—
 
 ===Chinese===
-「上帝在上，」他笑道，「这倒是打听一个轻狂婆娘底细的一个法子。如今咱们成了囚徒，只等他去查你的品行。」
+
+「天主在上，」他笑道，「这倒是打听一个轻狂婆娘底细的一个法子。如今咱们成了囚徒，只等他去查你的品行。」
 「唉，苦也！」玛丽·霍尔说着，双手向天一扬。
 「罢了，在他回来之前，咱们就是囚徒，」她哥哥好脾气地说。「不过这可是个腌臜洞。出来晒晒太阳吧。」
 她说——
@@ -99,10 +100,9 @@ Their faces differed only in that hers was afraid and his smiling as he thought 
 “Sister,” he said, “this I tell you most truly: that this shall fall out according as you obey me and inform me”; and, because he was a little the taller, he leaned over her as they walked away together.
 
 ===Chinese===
+
 「跟我说句真话，」她说，「我此去见的是宫廷，还是牢狱？……可你说不了真话，打我们还是小小一对双生儿的时候起便是如此。天主可怜我：上个礼拜日，我都动了念头要嫁给我家的长工。为了能离开这里，我都甘愿变得同你这谎话精一样。」
 「妹妹，」他说，「这一句我说得最真：事情的结局如何，全看你顺不顺我、肯不肯把实情告诉我。」因他身材略高些，两人一同走开时，他朝她微微俯着身。
-
----
 
 ===Original===
 On the fourth day from then they were come to the great wood that is to south and east of the castle of Pontefract. Here Lascelles, who had ridden much with his sister, forsook her and went ahead of the slow and heavy horses of that troop of men. The road was broadened out to forty yards of green turf between the trees, for this was a precaution against ambushes of robbers. Across the road, after he had ridden alone for an hour and a half, there was a guard of four men placed. And here, whilst he searched for his pass to come within the limits of the Court, he asked what news, and where the King was.
@@ -159,12 +159,11 @@ Lascelles said, “Well, well!”
 “Pray God they be not wandered fore,” the woodman said. “You could have found this way without me.”
 
 ===Chinese===
+
 「嗯，嗯，」拉塞尔斯说，「我还不至于无知到连这个都不懂。我正因如此才问你，因为这事看起来太离奇了。」
 「那是个顶愚蠢、顶恶毒的闲话，」那人答道。「这一点俺敢起誓：王后陛下——俺拿自己和她两人的名誉担保——守着林木、荒原与围猎的法度，戒慎之至。」
 「我也这么听说，」拉塞尔斯说。「不过我望见城堡了。不劳你再送，放你回去照看你那些好鹿吧。」
 「求天主保佑它们没走散，」林中人说。「没有俺，您这条路也找得着。」
-
----
 
 ===Original===
 There was but one road into the castle, and that from the south, up a steep green bank. Up the roadway Lascelles must ride his horse past four men that bore a litter made of two pikes wattled with green boughs and covered with a horse-cloth. As Lascelles passed by the very head of it, the man that lay there sprang off it to his feet, and cried out—
@@ -175,10 +174,11 @@ But before them upon his horse was Lascelles and impeded their way. Culpepper dr
 The men set Culpepper on the horse-cloth, and one of them knelt down to hold him there.
 
 ===Chinese===
+
 进城堡只有一条路，在南边，上一道陡峭的绿坡。拉塞尔斯沿路骑行，必须从四个抬担架的人身边经过——那担架是用两根长枪绑上青枝编成的，上头盖着一块马衣。拉塞尔斯刚从担架头边擦过，躺在上头的那人便一跃而起，直喊——
 「俺是王后的表兄和仆人。是俺把她带进宫廷的。」拉塞尔斯的马惊得横里一蹿，朝坡上高高跃起。它一口气跑出十来步，骑的人才勒得住它、回过头来。那人衣衫褴褛，一脸黑灰，已跌进路面的尘土里，兀自声嘶力竭地叫骂。抬担架的把担架放下，抹了抹额头上的汗，随即四个人一齐扑上卡尔佩珀，抓腿的抓腿、抓胳膊的抓胳膊，把他架起来——他们已经烦透了他一次次从担架上蹦起来。
 可拉塞尔斯骑马挡在他们面前的路上。卡尔佩珀一收一蹬他的手脚，四个人被晃得东倒西歪，只听——
-「看在上帝份上，老爷，」其中一个呼哧呼哧地喊，「劳驾闪开，让俺们过去。抬这厮，俺们吃的苦头够啦。」
+「看在天主份上，老爷，」其中一个呼哧呼哧地喊，「劳驾闪开，让俺们过去。抬这厮，俺们吃的苦头够啦。」
 「唉，把这位可怜的先生放回担架上吧，」拉塞尔斯说，「咱们说会儿话。」
 几人把卡尔佩珀放回马衣上，其中一个跪下来按住他。
 
@@ -223,7 +223,8 @@ If this were indeed the Queen’s cousin, come unknown to the Queen and mazed an
 But did he dare?
 
 ===Chinese===
-「嗐，她离他从来没有进过四分之一英里，」抬担架的说。
+
+「嗐，她离他从来没有近过四分之一英里，」抬担架的说。
 「那么，王后对一位从未谋面的人大发慈悲，真是莫大的善举，」拉塞尔斯心不在焉地答道。他的目光正细细扫过卡尔佩珀的周身。卡尔佩珀一动不动地躺着，污黑的脸朝着天，双手摊开在头顶上方。可拉塞尔斯俯身看他时，他似乎打了个哆嗦，接着便哭了。
 拉塞尔斯弯下腰去，双手撑在膝上。他害怕——他非常害怕。王后的表兄托马斯·卡尔佩珀，他此生从未见过。但他听人说起过：此人生着红头发、红胡须，总是一身绿衣裳、配红袜子。而这人的头发是红的；他的胡须，煤灰底下，是卷曲的红色；那件外衣，在一层黑垢的硬壳底下，是上好料子的林肯绿（Lincoln green）呢；黑垢之下，长袜是红丝线的。他缓缓思量着，抬担架的人们则在一边彼此哄笑，笑这个衣衫褴褛、满身垢污的王室姻亲。
 拉塞尔斯把自己那瓶萨克酒（sack）拿给他们分着喝干，好多挣得一点盘算的工夫。

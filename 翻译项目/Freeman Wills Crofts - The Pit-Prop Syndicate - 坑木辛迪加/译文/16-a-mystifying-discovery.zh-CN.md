@@ -145,9 +145,10 @@ With what, then, did this second instrument communicate? There were no other wir
 He examined the instrument more closely, and then he saw that it was not of the standard government pattern. It was marked “The A. M. Curtiss Co., Philadelphia, Pa.” It was therefore part of a private installation and, as such, illegal, as the British Government hold the monopoly for all telephones in the country. At least it would be illegal if it were connected up.
 But was it? The wires passed through the back of the cupboard into the wall, and, looking down, Willis saw that one of the wall sheeting boards, reaching from the cupboard to the floor, had at some time been taken out and replaced with screws.
 ===Chinese===
+
 他大惑不解，环顾靠门那面墙。不错，他没有看错：那里也装着一部电话。他走过去，顺着电线的走向看去，见它同那些从铁路对面引到库房来的线连在一起。
 那么，这第二部话机同什么相通呢？再没有别的电线通向库房，他也找不出它能接上去的任何接头。
-他把这部话机细看了一番，才看出它不是政府的标准制式。机上标着“The A. M. Curtiss Co., Philadelphia, Pa.”——A. M. 柯蒂斯公司，宾夕法尼亚州费城。可见它属于一套私人装置，照理便是非法，因为英国的电话业务全由政府垄断。至少，它若接通了线，便是非法。
+他把这部话机细看了一番，才看出它不是政府的标准制式。机上标着“A. M. 柯蒂斯公司，宾夕法尼亚州费城”（The A. M. Curtiss Co., Philadelphia, Pa.）。可见它属于一套私人装置，照理便是非法，因为英国的电话业务全由政府垄断。至少，它若接通了线，便是非法。
 可它接通了吗？电线穿过橱柜后壁钻进墙里；威利斯往下一看，发现从橱柜直到地面的一块墙板，曾经被拆下过，后来用螺丝重新装了上去。
 
 ===Original===

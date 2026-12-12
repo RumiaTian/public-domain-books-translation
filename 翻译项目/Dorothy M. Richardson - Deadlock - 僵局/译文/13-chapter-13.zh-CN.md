@@ -22,7 +22,7 @@ The little leaves, seen from the doorstep, shone like bright enamel in the misty
 The door flew open revealing a tall resentfully handsome butler past whom she went confidently announcing her appointment, into an immense hall, its distances leading in every direction to doors, suggesting a variety of interiors beyond her experience. She was left standing. Someone who had come up the steps as the door opened, was being swiftly conveyed, a short squat polished wealthy old English Jew with curly grey hair and an eager busy plunging gait, across the hall to the centremost door. It opened on a murmur of voices and the light from within fell upon a table just outside, its surface crowded with gleaming top-hats. Some kind of men’s meeting was in progress. The woman was not in it. … Had she anticipated, before she married, what it would be, however she might fortify herself with scorn, to breathe always the atmosphere of the Jewish religious and social oblivion of women? Had she had any experience of Jewesses, their sultry conscious femineity, their dreadful acceptance of being admitted to synagogue on sufferance, crowded away upstairs in a stuffy gallery, while the men downstairs, bathed in light, draped in the symbolic shawl, thanked God aloud for making them men and not women? Had she thought what it must be to have always at her side a Jewish consciousness, unconscious of her actuality, believing in its own positive existence, seeing her as human only in her consecration to relationships?
 
 ===Chinese===
-门霍地开了，露出一个高个的、含着忿色的英俊管家；她自信地从他身边走过，报上自己的约会，走进一座巨大的厅堂，它的纵深朝着四面八方通向一道道门，暗示着种种超出她经验的室内天地。她被留在那儿站着。开门时上台阶来的某个人，正被匆匆引送着穿过厅堂，朝正中那道门去——一个矮壮敦实、油光水滑、富有的英国老犹太人，灰色鬈发，一副急切忙碌、一往直前的步态。那门开在一阵人语的低鸣上，里面的灯光落在门外近旁一张桌子上，桌面挤满了锃亮的大礼帽。某种男人们的聚会正在进行。那女子不在其中。……她婚前可曾料到，那会是什么滋味——无论她怎样用轻蔑把自己武装起来——永远呼吸道的是犹太人那种宗教与社交上对女人的遗忘？她可曾领教过犹太女子，她们那种湿热而自觉的女性气质，她们那可怕的接受：被勉强获准进入犹太会堂，塞到楼上间气闷人的楼廊里，而楼下的男人们浸在光里，披着象征性的祈祷披巾，高声感谢上帝使他们生为男人而非女人？她可曾想过，身边永远携着一种犹太意识会是什么滋味——那意识对她的实际存在浑然不觉，只信着自己确凿的存在，唯有在她献身于种种关系时，才把她看做一个人？
+门霍地开了，露出一个高个的、含着忿色的英俊管家；她自信地从他身边走过，报上自己的约会，走进一座巨大的厅堂，它的纵深朝着四面八方通向一道道门，暗示着种种超出她经验的室内天地。她被留在那儿站着。开门时上台阶来的某个人，正被匆匆引送着穿过厅堂，朝正中那道门去——一个矮壮敦实、油光水滑、富有的英国老犹太人，灰色鬈发，一副急切忙碌、一往直前的步态。那门开在一阵人语的低鸣上，里面的灯光落在门外近旁一张桌子上，桌面挤满了锃亮的大礼帽。某种男人们的聚会正在进行。那女子不在其中。……她婚前可曾料到，那会是什么滋味——无论她怎样用轻蔑把自己武装起来——永远呼吸到的是犹太人那种宗教与社交上对女人的遗忘？她可曾领教过犹太女子，她们那种湿热而自觉的女性气质，她们那可怕的接受：被勉强获准进入犹太会堂，塞到楼上一间闷人的楼廊里，而楼下的男人们浸在光里，披着象征性的祈祷披巾，高声感谢上帝使他们生为男人而非女人？她可曾想过，身边永远携着一种犹太意识会是什么滋味——那意识对她的实际存在浑然不觉，只信着自己确凿的存在，唯有在她献身于种种关系时，才把她看作一个人？
 
 ===Original===
 The returning butler ushered her unannounced through a doorway near at hand into a room that spread dimly about her in a twilight deepened by a single core of rosy light at the centre of the expanse.
@@ -126,9 +126,9 @@ The Queen, who is religious, puts love before religion, for woman. Her Protestan
 Mrs. Bergstein was amazed at his willingness. Envious… *I am a Jew, a “head” man incapable of “love.”… It is your eyes. I must see them always.… I know now what is meant by love.… I am even willing to renounce my Judaism.… Michael* to think and say that. I am crowned, for life; by a sacrifice I cannot accept. He must keep his Judaism.… You *must* marry me.… The discovery, flowing through the grey noisy street, of the secret of the “mastery” idea; that women can only be sure that a man is sure when—
 
 ===Chinese===
-那位女王，本自虔信宗教，却为了女人，把爱情置于宗教之前。她的新教。他只为上帝，她为他身上的上帝，出嫁时便可以改换自己的信条。天主教徒*不能*。而她还会把天主教徒称做拜偶像者。*她*才是拜偶像者；拜男人。
+那位女王，本自虔信宗教，却为了女人，把爱情置于宗教之前。她的新教。他只为上帝，她为他身上的上帝，出嫁时便可以改换自己的信条。天主教徒*不能*。而她还会把天主教徒称作拜偶像者。*她*才是拜偶像者；拜男人。
 
-贝格斯坦太太为他的甘愿感到惊异。羡慕……*我是个犹太人，一个「头脑」之人，不懂得「爱」。……是你的这双眼睛。我必须永远望着它们。……如今我知道了爱指的是什么。……我甚至甘愿舍弃我的犹太教。……迈克尔*，竟去想、去说这样的话。我被加冕了，以终身；以一场我无法领受的牺牲。他必须守住他的犹太教。……你*必须*嫁给我。……那发现，流过灰色喧闹的街道，是「主宰」这一观念的秘密——女人唯有当一个男人确信时，才能确信——
+贝格斯坦太太为他的甘愿感到惊异。羡慕……*我是个犹太人，一个「头脑」之人，不懂得「爱」。……是你的这双眼睛。我必须永远望着它们。……如今我知道了爱指的是什么。……我甚至甘愿舍弃我的犹太教。……迈克尔*，竟去想、去说这样的话。我被加冕了，以终身；以一场我无法领受的牺牲。他必须守住他的犹太教。……你*必须*嫁给我。……那发现，流过灰色喧闹的街道，是「主宰」这一观念的秘密——女人要确信一个男人是确信的，唯有当——
 
 ===Original===
 “There is then *no* common religious feeling between you?”
@@ -138,7 +138,7 @@ She had moved. The light fell upon her. She was about *forty*. She had come fort
 ===Chinese===
 「那么，你们之间*没有*共同的宗教感情？」
 
-她动过了。灯光落在她身上。她约莫*四十*岁。她这样迟才从她那成功的独立生活的秘密麻木里走出来，却没有找到她来寻的东西。在她周而复始的一天里，她仍旧独自一人。到了穿晚礼服的时辰，她戴上了一只沉甸甸的金手镯，丑陋，一副沉重丑陋的形状。她的脸枯瘦而扭曲；她面前横着一场迟来为母的磨难。这桩事，就这般粗俗地亵渎了她那份精致的忍耐。端庄的谴责，从她那转避开的眼睛里说了出来。她该说的已经说完，只盼着不要再有进一步的耗时光。
+她动过了。灯光落在她身上。她约莫*四十*岁。她这样迟才从她那成功的独立生活的秘密麻木里走出来，却没有找到她来寻的东西。在她周而复始的一天里，她仍旧独自一人。到了穿晚礼服的时辰，她戴上了一只沉甸甸的金手镯，丑陋，一副沉重丑陋的形状。她的脸枯瘦而扭曲；她面前横着一场迟来为母的磨难。这桩事，就这般粗俗地亵渎了她那份精致的忍耐。端庄的谴责，从她那转避开的眼睛里说了出来。她该说的已经说完，只盼着不要再进一步耗费时光。
 
 ===Original===
 Miriam made no sound. In the stillness that followed the blow she faced the horrible summary, stricken to her feet, her strength ebbing with her thoughts into the gathering swirling darkness. She waited for a moment. But Mrs. Bergstein made no sign. Imponderable, conscious only of the weight of her body about her holding her to the ground beneath her feet, she went away from the room and the house. In the lamplit darkness her feet carried her joyously forward into the freshness of the tree-filled air. The large square lying between her and the street where he was waiting seemed an immensity. She recovered within it the strange unfailing freedom of solitude in the sounding spaces of London and hurried on to be by his side generally expressive of her rejoicing. The world’s condemnation was out of sight behind her. But he would ask, and whatever she said, the whole problem would be there afresh, insoluble. He would never see that it had been confirmed, never admit anything contemptible in their association.… It was because there was no contempt in him that she was hurrying. But alone again with him, the troubled darkness behind her would return with its maddening influence. She was fleeing from it only towards its darkest centre.

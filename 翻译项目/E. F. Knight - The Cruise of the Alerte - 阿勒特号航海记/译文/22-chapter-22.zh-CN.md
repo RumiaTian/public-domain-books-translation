@@ -82,9 +82,8 @@ Delighted as we had been to get all this water, we soon wearied of such excessiv
 Another peculiarity of this tract of broken water—out of which we soon emerged as quickly as we had got into it—was that it swarmed with fish and other forms of life. Shoals of small fish were dashing about merrily in the spray, while fleets of large pink Portuguese men-of-war—as the sailors call the Nautilus—were floating on the surface. Until we had got into this curious portion of the ocean we had seen very few fish.
 
 ===Chinese===
-这片乱水还有一个特点——我们闯出去跟闯进来一样快——便是鱼群和其他生灵多得成群结队。成群的小鱼在浪沫里欢蹦乱跳，一队队硕大的粉红色「葡萄牙军舰水母」——水手们管它们叫「鹦鹉螺」（Nautilus）——浮在水面上。在闯进大洋中这一带奇境之前，我们很少见到鱼。
 
----
+这片乱水还有一个特点——我们闯出去跟闯进来一样快——便是鱼群和其他生灵多得成群结队。成群的小鱼在浪沫里欢蹦乱跳，一队队硕大的粉红色「葡萄牙军舰水母」——水手们管它们叫「鹦鹉螺」（Nautilus）——浮在水面上。在闯进大洋中这一带奇境之前，我们很少见到鱼。
 
 ===Original===
 After some days of similar uncomfortable weather, we drifted or sailed—when the squalls allowed—into a respectable climate again, and ran before the trade-wind at a fair pace. Our best day’s run was on March 6, when we made 192 miles. On this day we got into soundings, the colour of the deep ocean changing to the dark green of comparatively shallow water; for we were nearing the coast, so as to make the entrance of the Gulf of Paria. We sighted the mountains of Trinidad right ahead of us at daybreak of March 8, about two leagues distant. We ran, before a light wind, between Galeota Point and Baja Point. The sun now blazed down out of a cloudless sky, the morning mists lifted and disclosed the scenery around us, which was of a very different nature from that we had left on the desert Trinidad.
@@ -132,9 +131,8 @@ We were anchored at about two-thirds of a mile from the jetty, and there was onl
 I had visited Trinidad before, and had many friends here, so was at once at home on shore, as, too, were, very soon, my companions. We were made honorary members of the pleasant Port of Spain Club, and were treated everywhere with that hearty hospitality for which the West Indies have always been noted.
 
 ===Chinese===
-我从前到过特立尼达，在这里有许多朋友，所以一上岸便如归故里，我的同伴们不久也个个如鱼得水。我们被推为西班牙港俱乐部（Port of Spain Club）的名誉会员，走到哪里都受到西印度群岛素来闻名的热诚款待。
 
----
+我从前到过特立尼达，在这里有许多朋友，所以一上岸便如归故里，我的同伴们不久也个个如鱼得水。我们被推为西班牙港俱乐部（Port of Spain Club）的名誉会员，走到哪里都受到西印度群岛素来闻名的热诚款待。
 
 ===Original===
 Our voyage was now over, and though most of my companions were anxious to sail away with me in search of any other treasure we might hear of on West Indian cays—or to turn our vessel’s head southward again, and make for Demerara, to travel inland to the gold districts of Upper Guiana on the Venezuelan frontier—or, in short, set sail for any part of the world that promised adventure and possible profit (I believe they would have turned filibusters if the chance had presented itself)—and though I had four paid hands on board also willing to have gone anywhere we should choose to lead them—still, I could not see my way to extending the voyage any further for the present, and decided to lay up the *Alerte* at Port of Spain.
@@ -158,9 +156,8 @@ Before leaving Trinidad—that cosmopolitan island of Britons, Frenchmen, Spania
 When the old vessel was dismantled and laid up, we last remaining three took passage on the Royal Mail Steamer *Dee*, which, being an extra-cargo boat, was bound on a sort of roving commission round the West Indies, in search of bags of cacao to complete her cargo. This was a most enjoyable voyage, thanks to the officers of the *Dee*. Pursell and myself were the only passengers. We visited several of the Windward Islands—old friends of mine, most of them—before sailing across the Atlantic to Havre, and thence to London Docks.
 
 ===Chinese===
-等老船卸下索具、封存停当，我们最后剩下的三个人便搭上了皇家邮轮「迪号」（Dee）——她是一条补载货船，正奉着一纸巡游差事，绕西印度群岛各处收揽一袋袋可可豆，以凑足货舱。多亏「迪号」的高级船员们，这是一趟极为惬意的航行。乘客只有珀塞尔和我两个。我们访问了好几座向风群岛（Windward Islands）——多半是我的旧相识——然后横渡大西洋驶往勒阿弗尔（Havre），再从那里前往伦敦码头。
 
----
+等老船卸下索具、封存停当，我们最后剩下的三个人便搭上了皇家邮轮「迪号」（Dee）——她是一条补载货船，正奉着一纸巡游差事，绕西印度群岛各处收揽一袋袋可可豆，以凑足货舱。多亏「迪号」的高级船员们，这是一趟极为惬意的航行。乘客只有珀塞尔和我两个。我们访问了好几座向风群岛（Windward Islands）——多半是我的旧相识——然后横渡大西洋驶往勒阿弗尔（Havre），再从那里前往伦敦码头。
 
 ===Original===
 Thus ended our treasure-hunting expedition—a vain search; but, as I have already said, my companions bore their disappointment well. It was amusing to hear them argue, like the grape-loving fox in the fable, but in a more good-natured way, that we were far better off without the treasure. I remember one favourite argument to this effect. It had been decided that, if the treasure was found, we should not return to England in the yacht, but insure our wealth and go home in the biggest mail steamer we could find. That was our great difficulty—how to find a suitable vessel. As we were now, we cared not much what sort of a craft we sailed in; but, once wealthy, how terribly valuable would our lives become! In anticipation even of it we became nervous. Would any vessel be large and safe enough for us then that we were millionaires? Well, indeed, was it for us that we had not found the pirates’ gold; for we seemed happy enough as we were, and if possessed of this hoard our lives would of a certainty have become a burden to us. We should be too precious to be comfortable. We should degenerate into miserable, fearsome hypochondriacs, careful of our means of transit, dreadfully anxious about what we ate or drank, miserably cautious about everything, “Better far, no doubt,” exclaimed these cheerful philosophers, “to remain the careless, happy paupers that we are.”

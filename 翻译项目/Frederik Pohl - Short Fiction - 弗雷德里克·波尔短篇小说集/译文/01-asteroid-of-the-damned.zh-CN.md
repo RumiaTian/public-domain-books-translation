@@ -80,12 +80,9 @@ Like everything else in Pallas, it was completely underground, with a purely art
 MacCauley curled the tip of his nose when he got a whiff of the atmosphere. It had been bad enough in the bar—thin, moist air, representing a compromise between the atmospheres of Earth, Mars and Venus; enjoyable to the members of none of the races from those planets, but just barely breathable to all. That atmosphere, even when pure, was obnoxious. And here, in the densely-packed main hall, it was really foul. There was something about Venusians, Mac decided, that he didn’t like. It wasn’t their fault, of course, that they had evolved in a wet climate, and had distinct auras of unearthly B.O. in consequence of their need to perspire. But it wasn’t his fault, either, and he didn’t see why he should suffer for it.
 
 ===Chinese===
-这地方和智神星上的一切一样，完全位于地下，靠的是纯人工大气。“人工”，实际上正是智神星的写照。这里的一切都是合成的；找不出一星半点的真实。智神星能给游客的全部东西，就是豁免于各个较文明——也较大——的星球上那些较为要紧的法律。再有就是基迪，最早的空间探险家抵达这颗小行星时发现的那个奇特种族。智神星能有今天的一切，全仗着一个事实：从本质上说，它一无所有。没有值得开采的矿藏；没有农业；没有科学；没有器物；没有历史。它彻底没用，以至于太阳系各大星球一致宣布：“别插手！”也正是托这个事实的福，智神星有了宽松的法律，使它成了三星法（Tri-Planet Law）正义之网下逃亡者的避难所，同时也是一个星球大小的赌窟。
+这地方和智神星上的一切一样，完全位于地下，靠的是纯人工大气。“人工”，实际上正是智神星的写照。这里的一切都是合成的；找不出一星半点的真实。智神星能给游客的全部东西，就是豁免于各个较文明——也较大——的星球上那些较为要紧的法律。再有就是基迪，最早的空间探险家抵达这颗小行星时发现的那个奇特种族。智神星能有今天的一切，全仗着一个事实：从本质上说，它一无所有。没有值得开采的矿藏；没有农业；没有科学；没有器物；没有历史。它彻底没用，以至于太阳系各大星球一致宣布：“别插手！”也正是托这个事实的福，智神星有了宽松的法律，使它成了三星法律（Tri-Planet Law）正义之网下逃亡者的避难所，同时也是一个星球大小的赌窟。
 
 闻到那股空气，麦考利皱起了鼻尖。酒吧里的空气就已经够呛了——稀薄、潮湿，是地球、火星与金星三种大气的折中产物；那三个星球来的哪个种族都不觉得舒服，但都勉强能呼吸。这种大气，就算是纯净的，也够难闻的。而在这挤得密不透风的大厅里，它简直腐臭。麦克认定，金星人身上有某种他不喜欢的玩意儿。当然，他们生在潮湿的气候里，因为出汗的需要而带着一股非人间的体臭气场，这不是他们的错。可这也不是他的错呀，他不明白凭什么要他来受这份罪。
-
----
-
 ===Original===
 Mentally holding his nostrils, he waded into the reek and halted by a magneto-roulette table. A casual observer, MacCauley hoped, would think he was engrossed in watching the game. Actually he was carefully scrutinizing each of the score of players and spectators at the table. Somewhere in this motley mob made of the dwellers of a half-dozen planets there might be a cool, levelheaded, thoroughly dangerous man, the brains of the syndicate that was flooding Earth and Venus with narcophene. That drug was the most formidable in the history of narcotics. You chewed it—if you were insane or ignorant!—and you felt nothing but a pleasant coolness on your tongue. There weren’t any mad hallucinations of grandeur; you never lost consciousness of what you were doing or who you were. Just, without your consciously realizing it, you felt better all around. Things that should have worried you sick seemed trivial; you could laugh at the specter of sickness or agony or anything, however fearsome that endangered or injured you. The drug had a certain medical value; it was used to prevent total insanity in persons suffering from utterly incurable and horribly painful diseases. For with them it didn’t matter that the narcophene habit was permanent, once acquired; they didn’t have to fear the mental and moral and eventually physical collapse that was bound to come. They were as good as dead anyhow.
 
@@ -131,9 +128,6 @@ MacCauley didn’t pursue him; there was no reason, of course, for him to do so.
 基迪缩成一团，像是无声地呜咽起来。他眼睛四周的发光腺闪出惊恐的粉紫色。他想说什么——用他那个种族与外星人交流的原始手语——可比划到一半又停住，猛地转身溜走了。他那七岁男孩身材和模样的小身板，几乎立刻就消失在一群虎背熊腰的金星人和火星来的苍白细长竹竿人堆里。
 
 麦考利没有追他；他自然没有理由去追。
-
----
-
 ===Original===
 But that, “of course,” like so many others, was wrong. There was a definite reason for Mac to follow the metals-mad asterite. Mac found the reason when he reached the cloakroom. He reached in his pocket to tip the pretty Terrestrial check-girl—and found not even a pocket. Just a slit that had been made not more than ten minutes before, through which the pocket itself and contents had been neatly extracted. Presumably by the Kiddie.
 
@@ -165,9 +159,6 @@ And without a penny to his name.
 有人大喊：“好家伙，打架喽！”随即穿着一双磁底宇航靴欢天喜地扑到麦克身上。之后的事越闹越糟。赌场里的人似乎个个心怀杀机。几乎无一例外，他们全涌出来加入了这场混战。等麦克听见赌场私人保镖和打手队伍的武器发出轻微的噗噗声时，智神星的流动人口仿佛已有一半在他太阳神经丛上安营扎寨了。等麦考利再次能四下张望时，人已躺在街上半死不活的灯光下，被镇暴毒气弹熏得又恶心又虚弱。
 
 而且身无分文。
-
----
-
 ===Original===
 It would have been foolhardy to have left his money in the “safe” at the hotel, though there was slight comfort in that thought. One place was as good as another on Pallas, where laws were made for the sheer pleasure of violating them; the native Palladians, shifty and unmoral as they were, were hopelessly outclassed in dishonesty by the civilized men of the inner planets. The one law all respected was the law of pure and applied force.
 
@@ -258,7 +249,7 @@ The Venusian smirked, and regarded his greenish, webbed hand with great interest
 ===Chinese===
 他很快便有了答案。那间破破烂烂、耗子成群的警察所里，一个吊儿郎当的金星混血通译听他讲完案情，麻利地翻译给一只虫蛀斑驳的基迪听——这基迪在这里就算顶管事的了。麦考利舒舒服服缓了口气，两个钟头以来的头一口——接着——
 
-通译拖长了调子、念经似的说：“四十地球元，劳驾。立案费。”
+通译拖长了调子、念经似的说：“四十地球美元，劳驾。立案费。”
 
 麦考利眯起眼睛。老掉牙的敲诈把戏。“别装傻，”他淡淡地说，薄嘴唇紧紧贴着牙，“我连四十美分都没有。那只小虱子把我口袋掏了个精光。”
 
@@ -308,7 +299,7 @@ When you broke the law within the territories mandated by T.P.L., you did so wit
 
 三星法律是个颇有年头的组织，它的历史也没法全部写出来。随便你怎么算，它都是太阳系任何行星历史上最强大的单股力量。它是唯一一个统治几乎从未受到挑战的力量。
 
-在 T.P.L. 管辖的境内犯法，你得拿出十二万分的小心。被逮住也绝不还手。相对蜂拥充塞太阳系的芸芸智慧众生，它实在算不上庞大。它只占三十颗有人星球总人口的一个百分点的小数点后一位。可你要想到，人口普查显示，脑力高到足以评为有感知者的个体逾一千亿，你就会明白，一个百分点的零头，也差不多意味着近十三万人，拧成一支由一百名训练有素的社会技师所能设计出的组织最严密的警察兼军事力量。
+在 T.P.L. 管辖的境内犯法，你得拿出十二万分的小心。被逮住也绝不还手。相对蜂拥充塞太阳系的芸芸智慧众生，它实在算不上庞大。它只占三十颗有人星球总人口中百分之一的极小零头。可你要想到，人口普查显示，脑力高到足以评为有感知者的个体逾一千亿，你就会明白，一个百分点的零头，也差不多意味着近十三万人，拧成一支由一百名训练有素的社会技师所能设计出的组织最严密的警察兼军事力量。
 
 ===Original===
 That is why MacCauley couldn’t understand the fact that the half-breed interpreter had practically laughed in his face.
@@ -611,9 +602,6 @@ The thing that hit MacCauley on the back of the neck first didn’t quite knock 
 “抱歉，”基特雷尔说，绷得更紧了，“我不能说。”就在最后一刻，他的眼珠朝麦克身后、越过他的肩膀斜过去了。
 
 先砸在麦考利后颈上的那一记没能把他打晕。他是懵了，可在下一击把他震进彻底的黑暗之前的半秒里，他听见基特雷尔用最漫不经心的口气下了结论：“你瞧，卖纳可芬的那个人，就是我。”
-
----
-
 ===Original===
 A shiver rippled along Mac’s spine, and another one. That was his first waking impression. He was cold, frozen stiff, he decided next, when his limbs failed to react to the stimuli of his neural commands. As the fog cleared away from his aching head he discovered that his hands were tightly bound behind him, hobbles on his feet to keep him from walking far or fast.
 
@@ -713,9 +701,6 @@ Until that semi-silence was broken by the descending siren-scream of the outer d
 基特雷尔没影了，被汹涌漫溢的智神星人的浪潮卷进气闸。麦克双手在背后拼命乱摸控制开关——在哪儿来着！——他咒骂自己僵硬不中用的手指，咒骂自己没法后脑勺长眼。他碰到一个开关——不，不是这个！——又碰到一个，狠狠按下去。马达轻轻嗡鸣，杂沓的人声随内门回旋着合拢而渐息——那么慢！——有那么一秒，舱室里唯一的声音，是他瘫软地靠上冰冷金属墙时，喉咙里抽风似的粗喘。
 
 直到那半片寂静被外门开启时一落千丈的汽笛尖啸击破，又戛然收在一声呼啸里——最后一批空气分子撕进外面的真空，以不可抗拒之力拖拽着那些试图堵住它去路的、或生或死的团团物质。……
-
----
-
 ===Original===
 “And that’s the story.” MacCauley turned away from the recorder. “Here’s the notebook I found among Kittrell’s things.” He flipped a thin, black pad at the major. “I think you’ll be able to break the code easily enough, as there are enough names known for you to work on. It seems to include his whole organization.”
 

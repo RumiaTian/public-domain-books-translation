@@ -6,9 +6,9 @@ The village of Maxley, where, last summer and autumn, these strange events took 
 I am the fortunate possessor of one of these small Georgian houses, and consider myself no less fortunate in having so interesting and stimulating a neighbour as Francis Urcombe, who, the most confirmed of Maxleyites, has not slept away from his house, which stands just opposite to mine in the village street, for nearly two years, at which date, though still in middle life, he resigned his Physiological Professorship at Cambridge University and devoted himself to the study of those occult and curious phenomena which seem equally to concern the physical and the psychical sides of human nature. Indeed his retirement was not unconnected with his passion for the strange uncharted places that lie on the confines and borders of science, the existence of which is so stoutly denied by the more materialistic minds, for he advocated that all medical students should be obliged to pass some sort of examination in mesmerism, and that one of the tripos papers should be designed to test their knowledge in such subjects as appearances at time of death, haunted houses, vampirism, automatic writing, and possession.
 
 ===Chinese===
-去年夏秋两季发生这些奇事的马克斯利（Maxley）村，坐落在萨塞克斯郡（Sussex）一片长满石楠与松树的高地上。在全英格兰，你再难觅一处比它更可爱、更令人神清气爽的所在。风若从南面吹来，便满载着海的咸香；东面有高高的丘原遮挡三月的料峭；而自西、自北吹到这里的微风，都要先掠过绵延数英里的芳馨林莽与石楠丛。这村子在人口上无足轻重，宜人的风物与秀色却颇为可观。村里只有一条街，路面宽阔，两侧是开阔的草地，街的中段立着那座小小的诺曼式教堂，旁边是一片久已不用的古旧墓地：此外还有十来栋小巧端庄的乔治王朝式住宅，红砖长窗，房前各有一方花园，屋后另有一片更宽敞的长条地；再加上二十来家铺子，和四十大几座属于邻近庄园雇工的茅顶小屋，便构成了它那一片宁静居所的全部。然而每到周六周日，这一派宁静便被搅得稀烂：我们这儿正坐落在伦敦（London）与布莱顿（Brighton）之间的一条要道上，我们这条清静的街道便成了飞驰的汽车和自行车角逐的赛道。村口竖着一块告示，恳请他们缓行，倒似乎反倒催得他们加了速，因为这条路又直又开阔，他们也实在想不出该走成别的样子。于是，作为抗议，马克斯利的太太小姐们一见汽车驶近，便用手帕掩住口鼻，尽管街道既已铺了柏油，这般防尘的举措其实大可不必。可一到周日深夜，那群飞车党便尽数散去，我们又重新安顿下来，回到那五天快活而悠闲的隐居里。那些闹得举国不宁的铁路罢工，也丝毫搅扰不到我们，因为马克斯利的大多数居民压根儿就从不离开这里。
+去年夏秋两季发生这些奇事的马克斯利（Maxley）村，坐落在萨塞克斯郡（Sussex）一片长满石楠与松树的高地上。在全英格兰，你再难觅一处比它更可爱、更令人神清气爽的所在。风若从南面吹来，便满载着海的咸香；东面有高高的丘原遮挡三月的料峭；而自西、自北吹到这里的微风，都要先掠过绵延数英里的芳馨林莽与石楠丛。这村子在人口上无足轻重，宜人的风物与秀色却颇为可观。村里只有一条街，路面宽阔，两侧是开阔的草地，街的中段立着那座小小的诺曼式教堂，旁边是一片久已不用的古旧墓地：此外还有十来栋小巧端庄的乔治王朝式住宅，红砖长窗，房前各有一方花园，屋后另有一片更宽敞的长条地；再加上二十来家铺子，和四十来座属于邻近庄园雇工的茅顶小屋，便构成了它那一片宁静居所的全部。然而每到周六周日，这一派宁静便被搅得稀烂：我们这儿正坐落在伦敦（London）与布莱顿（Brighton）之间的一条要道上，我们这条清静的街道便成了飞驰的汽车和自行车角逐的赛道。村口竖着一块告示，恳请他们缓行，倒似乎反倒催得他们加了速，因为这条路又直又开阔，他们也实在想不出该走成别的样子。于是，作为抗议，马克斯利的太太小姐们一见汽车驶近，便用手帕掩住口鼻，尽管街道既已铺了柏油，这般防尘的举措其实大可不必。可一到周日深夜，那群飞车党便尽数散去，我们又重新安顿下来，回到那五天快活而悠闲的隐居里。那些闹得举国不宁的铁路罢工，也丝毫搅扰不到我们，因为马克斯利的大多数居民压根儿就从不离开这里。
 
-我有幸拥有这些小乔治式住宅中的一栋，而同样令我庆幸的，是有弗朗西斯·厄克姆（Francis Urcombe）这样一位饶有趣味、令人振作的芳邻。他是最铁杆的马克斯利人，已有近两年不曾离家外宿——他的房子就坐落在村街上，正对着我这一栋。正是在两年前，他虽仍在中年，却辞去了剑桥大学（Cambridge University）生理学教授的席位，潜心研究起那些玄秘而奇异的现像来；这些现象似与人之生理、心理两面都同样息息相关。说起来，他这番退隐，与他心中对科学边陲那些未入版图的神秘地带的痴迷不无干系——那一带的存在，被头脑偏于唯物的人一口否认得最为决绝——因为他曾极力主张，所有医学生都应被强制通过某种催眠术的考试，并应在荣誉学位考试（tripos）的某份试卷里，考核他们对于人临终时的显灵、闹鬼的宅子、吸血鬼作祟（vampirism）、自动书写、神灵附身之类事物的知识。
+我有幸拥有这些小乔治式住宅中的一栋，而同样令我庆幸的，是有弗朗西斯·厄克姆（Francis Urcombe）这样一位饶有趣味、令人振作的芳邻。他是最铁杆的马克斯利人，已有近两年不曾离家外宿——他的房子就坐落在村街上，正对着我这一栋。正是在两年前，他虽仍在中年，却辞去了剑桥大学（Cambridge University）生理学教授的席位，潜心研究起那些玄秘而奇异的现象来；这些现象似与人之生理、心理两面都同样息息相关。说起来，他这番退隐，与他心中对科学边陲那些未入版图的神秘地带的痴迷不无干系——那一带的存在，被头脑偏于唯物的人一口否认得最为决绝——因为他曾极力主张，所有医学生都应被强制通过某种催眠术的考试，并应在荣誉学位考试（tripos）的某份试卷里，考核他们对于人临终时的显灵、闹鬼的宅子、吸血鬼作祟（vampirism）、自动书写、神灵附身之类事物的知识。
 
 ===Original===
 "Of course they wouldn't listen to me," ran his account of the matter, "for there is nothing that these seats of learning are so frightened of as knowledge, and the road to knowledge lies in the study of things like these. The functions of the human frame are, broadly speaking, known. They are a country, anyhow, that has been charted and mapped out. But outside that lie huge tracts of undiscovered country, which certainly exist, and the real pioneers of knowledge are those who, at the cost of being derided as credulous and superstitious, want to push on into those misty and probably perilous places. I felt that I could be of more use by setting out without compass or knapsack into the mists than by sitting in a cage like a canary and chirping about what was known. Besides, teaching is very bad for a man who knows himself only to be a learner: you only need to be a self-conceited ass to teach."
@@ -112,7 +112,7 @@ I met Dr. Ross in the street one afternoon about this time, and in answer to my 
 "I always sleep with my windows open," said I.
 
 ===Chinese===
-大约就在这几日，有一天下午我在街上遇见罗斯医生，问起他的病人，他说恐怕那孩子快不行了。他坦言，这桩病例叫全然摸不着头脑：他只能推测是某种隐晦的恶性贫血。但他不知厄克姆先生肯不肯去看看那少年，兴许能为这病例投下一些新的光亮；既然厄克姆那晚要来我这儿吃饭，我便提议罗斯医生一同入席。他来不了，却说过会儿会来一趟。他一到，厄克姆便一口答应把自己的本事拿出来相助，两人当即一同走了。我那原本热闹的夜晚既被这样削了去，便给阿姆沃斯太太挂了个电话，问她我可否过去叨扰一个钟头。她回了一声欢迎的应允，于是在皮克牌和音乐之间，那一个钟头竟拖成了两个。她说起那个命悬一线、病得莫名其妙的孩子，告诉我她常去看他，给他送去滋养而精致的食物。可是今天——她说着，那双慈和的眼睛湿润了——她怕是已去看了最后一回。我知道她与厄克姆彼此心存嫌恶，便没告诉他已被请去会诊；待我告辞回家时，她陪我走到我家门口，一来为吸一口夜里的空气，二来为借一本杂志，那上面有一篇她想读的园艺文章。
+大约就在这几日，有一天下午我在街上遇见罗斯医生，问起他的病人，他说恐怕那孩子快不行了。他坦言，这桩病例叫他全然摸不着头脑：他只能推测是某种隐晦的恶性贫血。但他不知厄克姆先生肯不肯去看看那少年，兴许能为这病例投下一些新的光亮；既然厄克姆那晚要来我这儿吃饭，我便提议罗斯医生一同入席。他来不了，却说过会儿会来一趟。他一到，厄克姆便一口答应把自己的本事拿出来相助，两人当即一同走了。我那原本热闹的夜晚既被这样削了去，便给阿姆沃斯太太挂了个电话，问她我可否过去叨扰一个钟头。她回了一声欢迎的应允，于是在皮克牌和音乐之间，那一个钟头竟拖成了两个。她说起那个命悬一线、病得莫名其妙的孩子，告诉我她常去看他，给他送去滋养而精致的食物。可是今天——她说着，那双慈和的眼睛湿润了——她怕是已去看了最后一回。我知道她与厄克姆彼此心存嫌恶，便没告诉她厄克姆已被请去会诊；待我告辞回家时，她陪我走到我家门口，一来为吸一口夜里的空气，二来为借一本杂志，那上面有一篇她想读的园艺文章。
 
 「啊，这夜里的空气真惬意，」她说着，惬意地吸着那一份清凉，「夜气和园艺是两大补品。再没有比直接亲近那肥沃的大地母亲更提神的了。你永远没有比双手在泥土里刨过一阵之后更精神的时候——一手的黑，一指甲的黑，靴子上糊满了泥。」她说着，发出那一阵爽朗的大笑。
 
@@ -307,8 +307,6 @@ He went off, and Urcombe turned to me. "I know now what we have to do," he said.
 「做什么？」我问。
 
 「路上告诉你。我们要去墓园。」
-
----
 ===Original===
 He carried a pick, a shovel, and a screwdriver when he rejoined me, and wore round his shoulders a long coil of rope. As we walked, he gave me the outlines of the ghastly hour that lay before us.
 
@@ -329,7 +327,7 @@ He carried a pick, a shovel, and a screwdriver when he rejoined me, and wore rou
 
 「可她已死了将近两个月。」我说。
 
-「便是死了两年也会如此，只要吸血鬼占着她。所以你记住：无论你看见做了什么，那都不是对她做的——若按常理，她此刻本该正在坟上养着青草——而是对一个邪恶与狠毒都无可名状的灵体做的，是它给了她的肉身一种幽灵般的生活。」
+「便是死了两年也会如此，只要吸血鬼占着她。所以你记住：无论你看见做了什么，那都不是对她做的——若按常理，她此刻本该正在坟上养着青草——而是对一个邪恶与狠毒都无可名状的灵体做的，是它给了她的肉身一种幽灵般的生命。」
 
 「可我会看见做什么？」我问。
 

@@ -8,7 +8,7 @@ The days passed. Dick had lost his restlessness: his wish to wander had vanished
 Instead now of finding a half-naked savage followed doglike by his mate, you would have found of an evening a pair of lovers wandering on the reef. They had in a pathetic sort of way attempted to adorn the house with a blue flowering creeper taken from the wood and trained over the entrance.
 
 ===Chinese===
-有一天，迪克爬上屋旁的树上，把正孵蛋的科科夫人从巢里赶开，探头往里看。巢里有好几枚淡绿色的蛋。他没有动它们，又爬了下来，母鸟回到巢里坐好，仿佛什么也没发生过。这样的事若发生在一只熟知人类习性的鸟身上，早把它吓坏了；可这里的鸟毫无惧色、满怀信任，常会跟着埃米琳进林子，从一根枝飞到另一根枝，隔着叶子窥看她，落在离她很近的地方——有一次，甚至落在她肩上。
+有一天，迪克爬上屋旁的树，把正孵蛋的科科夫人从巢里赶开，探头往里看。巢里有好几枚淡绿色的蛋。他没有动它们，又爬了下来，母鸟回到巢里坐好，仿佛什么也没发生过。这样的事若发生在一只熟知人类习性的鸟身上，早把它吓坏了；可这里的鸟毫无惧色、满怀信任，常会跟着埃米琳进林子，从一根枝飞到另一根枝，隔着叶子窥看她，落在离她很近的地方——有一次，甚至落在她肩上。
 
 日子一天天过去。迪克不再躁动：四处游荡的愿望消失了。他没有了游荡的理由；也许这正是缘故。在这广袤大地上，他再也找不到比眼前所有更可心的了。
 

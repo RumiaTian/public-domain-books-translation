@@ -4,13 +4,15 @@
 The hoarse yell for assistance rose yet again, this time more feeble than before. It was horrible to stand there in the darkness, looking helplessly around and trying to locate the direction from which the call came. It was horrible, too, to listen to the mumbling and snarling of the dog, just as if he were worrying a bone. Vera clung terrified to Lord Ravenspur. It was in vain that the latter whistled and called to the dog.
 
 ===Chinese===
-那声嘶哑的呼救又响了起来，这一次比先前更加微弱。站在黑暗里，无助地四下张望，想要辨明呼救传来的方向，实在叫人胆寒。听着那狗呜呜低吼、狺狺撕咬的动静，活像它正啃着一根骨头，也同样叫人心惊。薇拉（Vera）吓得紧紧攀住拉文斯珀勋爵（Lord Ravenspur）。后者打着唿哨、呼唤那狗，却全然无济于事。
+
+那声嘶哑的呼救又响了起来，这一次比先前更加微弱。站在黑暗里，无助地四下张望，想要辨明呼救传来的方向，实在叫人胆寒。听着那狗呜呜低吼、狺狺撕咬的动静，活像它正啃着一根骨头，也同样叫人心惊。薇拉吓得紧紧攀住拉文斯珀勋爵。后者打着唿哨、呼唤那狗，却全然无济于事。
 
 ===Original===
 “We must have a light here,” he said hoarsely. “There is no other way of discovering where the trouble lies. Fool that I was not to think of it before. That man, Perks, has a lantern.”
 
 ===Chinese===
-“这儿得有亮光才行，”他哑着嗓子说，“要弄清祸事出在哪里，再没有别的法子了。我真是个傻瓜，先前竟没想到这一层。那个人——珀克斯（Perks）——他有一盏提灯。”
+
+“这儿得有亮光才行，”他哑着嗓子说，“要弄清祸事出在哪里，再没有别的法子了。我真是个傻瓜，先前竟没想到这一层。那个人——珀克斯——他有一盏提灯。”
 
 ===Original===
 Ravenspur strode back to the house again, and yelled aloud for Perks and his lantern.
@@ -22,13 +24,15 @@ Ravenspur strode back to the house again, and yelled aloud for Perks and his lan
 “What is wrong?” Venables demanded.
 
 ===Chinese===
-“出了什么事？”维纳布斯（Venables）问。
+
+“出了什么事？”维纳布斯问。
 
 ===Original===
 “Oh, you’ll see soon enough,” Ravenspur said grimly. “For heaven’s sake, bring Perks here with the lantern. Unless I am greatly mistaken, our troubles are over as far as the Italian is concerned. Bruno has got hold of him.”
 
 ===Chinese===
-“哦，你很快就明白了，”拉文斯珀冷冷地说，“看在老天的份上，快把珀克斯连提灯一起带来。要是我没大看错，就那个意大利人而言，我们的麻烦算是到头了。布鲁诺（Bruno）已经咬住他了。”
+
+“哦，你很快就明白了，”拉文斯珀冷冷地说，“看在老天的份上，快把珀克斯连提灯一起带来。要是我没大看错，就那个意大利人而言，我们的麻烦算是到头了。布鲁诺已经咬住他了。”
 
 ===Original===
 They all raced together down the garden path in the direction of the gate. There was no mistaking where the trouble lay, for that mumbling snarl was close at hand now. It seemed to proceed from the foot of a tree. Even Perks, hardened as he was, shuddered and turned pale as the shining disc of the lantern showed a picture so horrible and revolting that Perks staggered back.
@@ -46,7 +50,8 @@ They all raced together down the garden path in the direction of the gate. There
 One glance at the prostrate body, and Venables turned away without further question. Obviously Perks was right, and assuredly it was no place for Vera. Silva lay there on the broad of his back, his arms thrown out, and crouched upon his body was the enormous weight of the dog. The pressure in itself was enough to cause suffocation. But the mischief lay in the terrible gash in the throat where the hound’s teeth had met. Bruno crouched there now with evil, bloodshot eyes; a long, deep terrifying growl came steadily and persistently. Perks drew cautiously near.
 
 ===Chinese===
-朝那具直挺挺躺着的人体望了一眼，维纳布斯便不再多问，转身走开。珀克斯显然说得不错，这里实在不是薇拉该待的地方。西尔瓦（Silva）仰面朝天躺在那里，双臂摊开，那狗庞大的身躯蹲伏在他身上，光这一份分量就足以把人压得窒息。但致命的祸根，是喉咙上那道可怕的豁口——猎犬的双牙正是在那里咬合的。布鲁诺这会儿蹲在原处，一双眼睛狠毒而充血，喉间不住地、执拗地发出低沉悠长、慑人心魄的咆哮。珀克斯小心翼翼地凑上前去。
+
+朝那具直挺挺躺着的人体望了一眼，维纳布斯便不再多问，转身走开。珀克斯显然说得不错，这里实在不是薇拉该待的地方。西尔瓦仰面朝天躺在那里，双臂摊开，那狗庞大的身躯蹲伏在他身上，光这一份分量就足以把人压得窒息。但致命的祸根，是喉咙上那道可怕的豁口——猎犬的双牙正是在那里咬合的。布鲁诺这会儿蹲在原处，一双眼睛狠毒而充血，喉间不住地、执拗地发出低沉悠长、慑人心魄的咆哮。珀克斯小心翼翼地凑上前去。
 
 ===Original===
 “Well, if this doesn’t beat everything,” he said. “Why, there are two bodies. One of them is Mr. Lance.”
@@ -76,7 +81,8 @@ As he spoke, Ravenspur stepped forward, and gave Bruno a tremendous blow with a 
 They conveyed the unconscious body of Silva upstairs, and laid him on a bed. Once Walter had been brought under cover also, there was only one thing to be done, and that was to send for a doctor without delay. It was obvious enough to Ravenspur and his companions that Silva’s wounds were exceedingly critical. The throat seemed to be almost bitten away. The man had lost a deal of blood. He lay there absolutely unconscious. His swarthy features were deadly pale. It was impossible to say whether he breathed or not.
 
 ===Chinese===
-他们把西尔瓦不省人事的身子抬上楼，安放在一张床上。等沃尔特（Walter）也被抬进屋里之后，就只剩一件事要办，那就是毫不耽搁地去请医生。拉文斯珀和同伴们都看得分明，西尔瓦的伤势凶险至极。喉咙几乎被咬烂了，这人已流掉大量的血，直挺挺躺在那里，全无知觉，黝黑的面孔死一般惨白，连他还有没有气都说不准了。
+
+他们把西尔瓦不省人事的身子抬上楼，安放在一张床上。等沃尔特也被抬进屋里之后，就只剩一件事要办，那就是毫不耽搁地去请医生。拉文斯珀和同伴们都看得分明，西尔瓦的伤势凶险至极。喉咙几乎被咬烂了，这人已流掉大量的血，直挺挺躺在那里，全无知觉，黝黑的面孔死一般惨白，连他还有没有气都说不准了。
 
 ===Original===
 “You leave the doctor to me,” Perks said. “I know the neighbourhood. I can be back here well within the hour.”
@@ -148,7 +154,8 @@ The maid seemed to anticipate such a request, for she led the way up the stairs 
 “I am glad to see you looking none the worse for your adventure,” Ravenspur said. “I have managed to convince the servants that our appearance here is quite natural. One had to tell a few falsehoods, but in the circumstances it was necessary. Still, servants are suspicious creatures, and I don’t want their curiosity to go too far. Already they are wondering where the mistress of the house is, so that there is no help for it, and we must have your mother here without delay. Do you happen to know her London address?”
 
 ===Chinese===
-“很高兴见你经过这一场惊险，气色竟没什么两样，”拉文斯珀说，“我总算把仆人们说通了，让他们相信我们在这儿出现是再自然不过的事。免不了撒了几句谎，可处在眼下这情形，也是势出必然。不过仆人到底是多疑的族类，我不想让他们的好奇心走得太远。他们已经在嘀咕这宅子的女主人在哪儿了，所以毫无办法，我们必须立刻请您母亲到这儿来。你可知道她伦敦的地址？”
+
+“很高兴见你经过这一场惊险，气色竟没什么两样，”拉文斯珀说，“我总算把仆人们说通了，让他们相信我们在这儿出现是再自然不过的事。免不了撒了几句谎，可处在眼下这情形，也是势出必然。不过仆人到底是多疑的族类，我不想让他们的好奇心走得太远。他们已经在嘀咕这宅子的女主人在哪儿了，所以毫无办法，我们必须立刻请你母亲到这儿来。你可知道她伦敦的地址？”
 
 ===Original===
 “No; I don’t,” Vera replied. “I saw her for an hour last night.”
@@ -178,13 +185,15 @@ Walter murmured something in reply. Then his face brightened.
 “You are quite right, uncle,” he said. “It is absolutely necessary that the Countess Flavio should be here at once. We can get her address from Mrs. Delahay. If you like I will go up myself.”
 
 ===Chinese===
-“您说得完全对，叔父，”他说，“弗拉维奥伯爵夫人（Countess Flavio）务必立刻到这儿来，这是断不可少的。我们可以从德拉海夫人（Mrs. Delahay）那里问到她的地址。您若愿意，我这就亲自上伦敦去一趟。”
+
+“您说得完全对，叔父，”他说，“弗拉维奥伯爵夫人务必立刻到这儿来，这是断不可少的。我们可以从德拉海夫人那里问到她的地址。您若愿意，我这就亲自上伦敦去一趟。”
 
 ===Original===
 “Do you feel equal to it?” Vera asked anxiously.
 
 ===Chinese===
-“您撑得住吗？”薇拉焦急地问。
+
+“你撑得住吗？”薇拉焦急地问。
 
 ===Original===
 “Oh, I’m all right now,” Walter said, “with the exception of a certain shakiness and a splitting headache. It must have been a pretty severe dose that our interesting friend gave me last night. But I don’t think there is any occasion to worry about me.”
@@ -196,7 +205,8 @@ Walter murmured something in reply. Then his face brightened.
 “Then we will have some breakfast, and get up to London at once,” Venables said, in his quick, decisive fashion. “We can leave Lord Ravenspur and Miss Rayne here till we come back. I don’t think that Lord Ravenspur has anything to fear from his enemy now.”
 
 ===Chinese===
-“那么我们先吃点早饭，立刻上伦敦去，”维纳布斯以他干脆果断的做派说道，“拉文斯珀勋爵和雷恩小姐（Miss Rayne）留在这儿，等我们回来。我想拉文斯珀勋爵如今不必再怕他的仇敌了。”
+
+“那么我们先吃点早饭，立刻上伦敦去，”维纳布斯以他干脆果断的做派说道，“拉文斯珀勋爵和雷恩小姐留在这儿，等我们回来。我想拉文斯珀勋爵如今不必再怕他的仇敌了。”
 
 ===Original===
 Breakfast was despatched without delay, and immediately Venables and Walter left for London. The house was now quiet and still, for as yet practically nothing was known as to the cause of Silva’s action, and public curiosity still slept.

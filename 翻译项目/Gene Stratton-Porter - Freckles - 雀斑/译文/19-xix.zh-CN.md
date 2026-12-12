@@ -10,11 +10,12 @@ That she had good word to give him was his salvation, for despite the heavy plas
 The words seemed to leap from his burning lips. The Angel dropped the bundle on the bed and laid the picture face down across his knees. She gently pushed his head to the pillow and caught his arms in a firm grasp.
 
 ===Chinese===
+
 天使抱着小衣包和相片走进屋来，护士便悄悄退了出去。屋里只剩他们两个的时候，她转过身来向着弗雷克尔斯，看出那危急关头当真到了。
 
 亏得她带来的是好消息，这才救了他——尽管沉重的石膏背甲把他上身箍得动弹不得，他的头还是从枕上抬了起来。两条胳膊都朝她伸了过去。他嘴唇和双颊烧得通红，眼里闪着激动的光。
 
-「天使，」他喘着气说。「哦，天使！你找到它们了吗？它们白吗？那些细小的针脚都在吗？*哦天使！俺的妈妈疼过俺吗？*
+「天使，」他喘着气说。「哦，天使！你找到它们了吗？它们白吗？那些细小的针脚都在吗？*哦天使！俺的妈妈疼过俺吗？*」
 
 这几句话像是从他滚烫的唇上直接蹦出来的。天使把衣包放在床上，把相片面朝下摆在他膝头。她轻轻把他的头按回枕上，双手牢牢攥住他的胳膊。
 
@@ -28,7 +29,8 @@ A nervous trembling seized Freckles.
 “I know,” said the Angel firmly. “And Freckles, while you rest and be glad, I want to tell you a story. When you feel stronger we will look at the clothes together. They are here. They are all right. But while I was at the Home getting them, I heard of some people that were hunting a lost boy. I went to see them, and what they told me was all so exactly like what might have happened to you that I must tell you. Then you’ll understand that things could be very different from what you always have tortured yourself with thinking. Are you strong enough to listen? May I tell you?”
 
 ===Chinese===
-「是的，亲爱的心肝，」她用十足的笃定说。「再没有哪件小衣裳比这更白净了。我活到今天，从没见过这样精巧细密的小针脚；至于疼你，天底下没有哪个孩子的妈妈疼他疼得比这更深！
+
+「是的，亲爱的心肝，」她用十足的笃定说。「再没有哪件小衣裳比这更白净了。我活到今天，从没见过这样精巧细密的小针脚；至于疼你，天底下没有哪个孩子的妈妈疼他疼得比这更深！」
 
 一阵紧张的颤抖攫住了弗雷克尔斯。
 
@@ -78,9 +80,10 @@ Freckles lay quietly under her touch, but he did not hear a word that she was sa
 “When the younger son found that she had left London, he followed her. When she got here all alone, and afraid, and saw him coming to her, why, she was so glad she up and married him, just like anybody else would have done. He didn’t want her to travel with the troupe, so when they reached Chicago they thought that would be a good place, and they stopped, while he hunted work. It was slow business, because he never had been taught to do a useful thing, and he didn’t even know how to hunt work, least of all to do it when he found it; so pretty soon things were going wrong. But if he couldn’t find work, she could always sing, so she sang at night, and made little things in the daytime. He didn’t like her to sing in public, and he wouldn’t allow her when he could *help* himself; but winter came, it was very cold, and fire was expensive. Rents went up, and they had to move farther out to cheaper and cheaper places; and you were coming﻿—I mean, the boy that is lost was coming﻿—and they were almost distracted. Then the man wrote and told his father all about it; and his father sent the letter back unopened with a line telling him never to write again. When the baby came, there was very little left to pawn for food and a doctor, and nothing at all for a nurse; so an old neighbor woman went in and took care of the young mother and the little baby, because she was so sorry for them. By that time they were away in the suburbs on the top floor of a little wooden house, among a lot of big factories, and it kept growing colder, with less to eat. Then the man grew desperate and he went just to find something to eat and the woman was desperate, too. She got up, left the old woman to take care of her baby, and went into the city to sing for some money. The woman became so cold she put the baby in bed and went home. Then a boiler blew up in a big factory beside the little house and set it on fire. A piece of iron was pitched across and broke through the roof. It came down smash, and cut just one little hand off the poor baby. It screamed and screamed; and the fire kept coming closer and closer.
 
 ===Chinese===
+
 「接着他又打发次子去娶一个乏味闷人、谁也不待见的姑娘，好在另一头再添一大宗田产，这可就不一样了。那是天差地别的不一样，因为长子娶的是自己一辈子倾心的姑娘；哦，弗雷克尔斯，这也难怪，因为我见过她！她是位美人，性子又顶温柔可人。
 
-「可那可怜的次子，他一辈子倾心的是村里牧师的女儿。这也不奇怪，因为她生得还要更美。她唱起歌来同天使一样，却身无分文。她也爱他爱得要死，哪怕他瘦骨嶙峋、满脸雀斑、一头红发——哦不，我不是说那个！他们没说他头发是什么颜色，可他父亲的头发准是红到了顶，因为待他发觉这两个人的事——其实也算不得什么大不了的过犯——*他当场就垮了*！
+「可那可怜的次子，他一辈子倾心的是村里牧师的女儿。这也不奇怪，因为她生得还要更美。她唱起歌来同天使一样，却身无分文。她也爱他爱得要死，哪怕他瘦骨嶙峋、满脸雀斑、一头红发——哦不，我不是说那个！他们没说他头发是什么颜色，可他父亲的头发准是红到了顶，因为待他发觉这两个人的事——其实也算不得什么大不了的过犯——*他当场就发了狂*！
 
 「老头子便去见那姑娘——自然是没有钱的那个漂亮姑娘——他把她说得伤心欲绝，她一气之下逃走了。她去了伦敦，开始学音乐。不久她成了出色的歌唱家，便搭上一个剧团，来到了这个国家。
 
@@ -346,11 +349,12 @@ The Angel’s tear-stained face flashed into dazzling beauty. A half-hysterical 
 “Oh, Freckles, forgive me!” she cried. “I’ve been through so much that I’m scarcely myself, or I wouldn’t be here bothering you when you should be sleeping. Of course you couldn’t! I knew it all the time! I was just scared! I was forgetting that you were you! You’re too good a knight to remember a thing like that. Of course you are! And when you don’t remember, why, then it’s the same as if it never happened. I was almost killed because I’d gone and spoiled everything, but now it will be all right. Now you can go on and do things like other men, and I can have some flowers, and letters, and my sweetheart coming, and when you are *sure*, why, then *you* can tell *me* things, can’t you? Oh, Freckles, I’m so glad! Oh, I’m so happy! It’s dear of you not to remember, Freckles; perfectly dear! It’s no wonder I love you so. The wonder would be if I did not. Oh, I should like to know how I’m ever going to make you understand how much I love you!”
 
 ===Chinese===
+
 「可你总有一天会的，」天使说。「你说不定会活到很老很老，到那时候你就会记得了。」
 
 「俺不会！」弗雷克尔斯喊。「你怎么能这么想，天使？」
 
-「你连装出记得的*样子*，都不肯吗？」
+「你连一点记得的*神色*也不会露出来？」
 
 「俺不会！」弗雷克尔斯执意道。「你要是愿意，俺可以起誓。你要不是累得没法把这件事想个周全，你就会看出俺做不到——俺压根儿就是做不到！俺宁可现在就把这一切统统撒手，独自一个走进永恒，从此不见一滴同俺相同的血，不见俺的家，也再不听任何人用俺生下来的名字呼唤俺，也不愿记得任何会叫你伤心的事，天使。俺想你会明白的，这事俺无论如何办不到。」
 

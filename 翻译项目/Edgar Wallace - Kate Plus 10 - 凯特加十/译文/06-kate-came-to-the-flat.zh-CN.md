@@ -6,8 +6,9 @@
 Michael Pretherston ended off the report with his neat signature, folded it and inserted it into an official envelope which he addressed to his chief. By good fortune he met that brilliant man coming into Scotland House as Michael was going out.
 
 ===Chinese===
+
 > 本月 15 日晚 9 点 40 分，本人在塞博俱乐部。室内宾客满座，其中有雷金纳德·博尔托弗先生和一位自称维拉·弗莱明小姐的姑娘——她实为凯特·韦斯特汉杰。9 点 52 分，一名叫埃米尔·托尔米尼的意大利人，系塞博俱乐部侍者，企图行刺凯特·韦斯特汉杰，未遂被捕。在缴其凶器的搏斗中，他头部受了轻伤，经准许被带往厨房包扎。本人遗憾地陈述：他已逃脱。此人是假释中的罪犯（档案号 P.C.A./C.C.C. 85943），系犯罪街团伙的旧相识，显然是因某种或真或幻的宿怨，企图向该姑娘泄愤报复。
-> 本人未尝试就同伴的底细向博尔托弗先生提出警告。随后本人以了解这宗谋杀未遂案为由，到他在皮卡迪利的公寓拜访，得知他是在一家剧院结识该姑娘的，当时她正扮作歌舞队女孩。她显然为结识他布下了深远的计划，目的何在尚不清楚。他极为富有，日后也许有必要向他提出警告，但目前本人自行担起了暂不此举的责任。
+> 本人未尝试就同伴的底细向博尔托弗先生提出警告。随后本人以了解这宗谋杀未遂案为由，到他在皮卡迪利的公寓拜访，得知他是在一家剧院结识该姑娘的，当时她正扮作歌舞女郎。她显然为结识他布下了深远的计划，目的何在尚不清楚。他极为富有，日后也许有必要向他提出警告，但目前本人自行担起了暂不此举的责任。
 迈克尔·普雷瑟斯顿以他端正的签名结束报告，折好，装进一只公函信封，写上呈交长官的地址。也是凑巧，他出门时正碰见那位杰出人物走进苏格兰场。
 
 ===Original===
@@ -18,11 +19,12 @@ T. B. Smith pursed his lips.
 “Kate isn’t the chorus girl type,” said Michael, “if it is big enough for her to be in it, it is quite big enough for me.”
 
 ===Chinese===
+
 “我认为你做得对。”T. B. 听完事情经过后说，“我纳闷她葫芦里卖的什么药？我很想派个人把这案子整个接过去。”
 “让我来吧。”迈克尔急切地说。
 T. B. 史密斯抿起了嘴唇。
-“干这种差事，你这尊神未免太大了，迈克尔，”他说，“说不定到头来不过是歌舞队姑娘的一段寻常韵事。”
-“凯特不是歌舞队姑娘那路人，”迈克尔说，“这案子够她下场，就足够我接手。”
+“干这种差事，你这尊神未免太大了，迈克尔，”他说，“说不定到头来不过是歌舞女郎的一段寻常韵事。”
+“凯特不是歌舞女郎那路人，”迈克尔说，“这案子够她下场，就足够我接手。”
 
 ===Original===
 The chief thought for a moment.
@@ -32,11 +34,12 @@ He hesitated again.
 All Latin criminals came under this generic description with T. B.
 
 ===Chinese===
+
 长官想了一会儿。
 “那好吧，”他终于说，“这差事归你了。能单干就尽量单干，我抽不出人手。但要随时跟我联络。这帮人要是动真格的、盯上了你，吹哨子可救不了你。”
 他又迟疑了一下。
 “凯特这家伙真折腾人！”他说，“那个卖冰激凌的，通缉描述你已经发了通稿吧？”
-“在 T. B. 那里，凡是拉丁裔罪犯一概归在这个统称之下。”
+在 T. B. 那里，凡是拉丁裔罪犯一概归在这个统称之下。
 
 ===Original===
 Michael nodded.
@@ -86,10 +89,11 @@ Reggie’s theoretical interests were multifarious. He was the nominal head of a
 “Oh, dear no,” replied Mr. Boltover in alarm, as though the very thought that anybody should be discouraged from an interest in his affairs, caused him acute mental unhappiness; “oh, dear no. Certainly not. Not at all.”
 
 ===Chinese===
+
 “一定，”博尔托弗先生热诚地说，“我一定告诉她您问起了。”过了一会儿他又补一句，“等我再见到她的时候。”
 “恕我冒昧，她好像对什么都那么感兴趣。”迈克尔引逗着说。
 “您说得太对了，”雷吉急切地说，“说得千真万确。这话正好形容她。她对什么都感兴趣。”
-“遇到对自己的生意感兴趣的人，真是件乐事。”迈克尔一副天真相地继续说，“别人关心我的行当，我从不介意，您呢？”
+“遇到对自己的生意感兴趣的人，真是件乐事。”迈克尔一脸天真地继续说，“别人关心我的行当，我从不介意，您呢？”
 “哦，那哪里话，”博尔托弗先生惶恐地答道，仿佛光是想到有人被劝阻、不去关心他的事务，就令他痛心不已，“哦，哪里话。当然不。一点儿也不。”
 
 ===Original===
@@ -113,7 +117,8 @@ Michael might have said that he too was unaware of the fact, but he knew just th
 Michael had never heard the great joke about the lunatic. What he was anxious to hear were details of Kate’s projected purchase but in this he was foiled. There was precious little of the business man about Mr. Reggie Boltover but one lesson he had learnt, and learnt thoroughly, and that was the art of silence. His revered father was wont to say, “If you never open your mouth, Reggie, nobody will know what an ass you are,” and in business, at any rate, Reggie most religiously lived up to this injunction.
 
 ===Chinese===
-“那就太好了。”对方如释重负地答道，“我刚才说到哪儿了？哦，对她外祖父，对了。我想我也许该把那处产业卖给他。我舍不得出手产业——好几份像样的报价我们都回绝了——纯粹是出于感情，您知道吧？”
+
+“那就太好了。”对方如释重负地答道，“我刚才说到哪儿了？哦，说到她外祖父，对了。我想我也许该把那处产业卖给他。我舍不得出手产业——好几份像样的报价我们都回绝了——纯粹是出于感情，您知道吧？”
 “可这处产业也许并不赚钱。”
 “哦，不，根本不赚，”博尔托弗先生说，“无论如何都不赚。可我们还是不愿出手。当然，关于有人想买下整个厂子的话，我说过一大堆浑话，我还老讲那个疯子的绝妙笑话——哈，哈——其实那不是真的。不，不是真的，哦，不是。”
 那个关于疯子的绝妙笑话，迈克尔从未听过。他急于听到的是凯特那笔拟议中收购的详情，但这一手落了空。雷吉·博尔托弗先生身上商人的气派少得可怜，可有一课他学到了家，那就是沉默的艺术。他那可敬的父亲常说：“雷吉，只要你不开口，就没有人知道你是个蠢驴。”至少在生意场上，雷吉对这条训诫奉行得虔诚无比。
@@ -400,9 +405,10 @@ He shrugged his shoulders.
 “In fact you rob the people who have the money,” said Michael. “That isn’t clever.”
 
 ===Chinese===
+
 他耸耸肩。
 “那是我为你下的评语。我也许看错了。”
-“我永远不结婚，”她斩钉截铁地说，“我不是结婚那类人。我在某些方面恨男人。恨到这般地步，以至于把世上他们唯一真正心爱的东西拿走，能给我实实在在的快乐。你知道克劳德·杜瓦尔的传统吧——我是说传说里理想化了的克劳德·杜瓦尔，不是现实中那个顺手牵马的贴身男仆——劫富而不劫贫——嘿，我劫男人，从不劫女人。”
+“我永远不结婚，”她斩钉截铁地说，“我不是结婚那类人。我在某些方面恨男人。恨到这般地步，以至于把世上他们唯一真正心爱的东西拿走，能给我实实在在的快乐。你知道克劳德·杜瓦尔（Claude Duval）的传统吧——我是说传说里理想化了的克劳德·杜瓦尔，不是现实中那个顺手牵马的贴身男仆——劫富而不劫贫——嘿，我劫男人，从不劫女人。”
 “说穿了，你劫的是有钱的人，”迈克尔说，“这算不得聪明。”
 
 ===Original===
@@ -424,7 +430,8 @@ She clapped her hands like a child.
 He jumped up and flung out his hand.
 
 ===Chinese===
-“我告诉你，迈克尔·普雷瑟斯顿，”她伸出一根白皙的手指点着他说，“咱们公平较量。我要干一件大事。我要来一桩举世未见的绝妙大窃案。所以我结识别雷吉。所以我甘当殉道者，忍受了弗兰伯勒勋爵社交的乏味。”
+
+“我告诉你，迈克尔·普雷瑟斯顿，”她伸出一根白皙的手指点着他说，“咱们公平较量。我要干一件大事。我要来一桩举世未见的绝妙大窃案。所以我结识了雷吉。所以我甘当殉道者，忍受了弗兰伯勒勋爵社交的乏味。”
 她孩子似的拍起手来。
 “这是件大事，迈克尔，处处是曲折，妙不可言的全是谋略，而我，要借你的鼎力相助来把它办成。”
 他跳起来，猛地伸出手。
@@ -505,8 +512,9 @@ She shook herself free of the man and looked wrathfully up at the dim figure.
 For Kate Westhanger had blushed for the first time in her life.
 
 ===Chinese===
+
 “行了，警长。”他说。
 她挣脱那人，怒冲冲地抬头望着楼上模糊的身影。
 “我倒忘了，你的保姆随叫随到，迈克尔。”她讥笑道。
-“晚安，亲爱的。”阳台上的声音说。令她懊恼万分的是，她竟感到一阵全然陌生的异样滋味；她带着女人的机敏，一边气冲冲地沿街疾走，一边就把那滋味诊断了个正着。
+“晚安，亲爱的。”阳台上的声音说。令她懊恼万分的是，她竟感到一阵全然陌生的异样滋味；她带着女人的机敏，气冲冲地沿街疾走，边走边给这滋味下了诊断。
 因为凯特·韦斯特汉杰平生头一回，脸红了。

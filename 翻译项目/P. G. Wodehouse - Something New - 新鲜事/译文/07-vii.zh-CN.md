@@ -232,13 +232,12 @@ Aline stamped her foot.
 The fact that it never even occurred to George Emerson he was being offensively patronizing shows the stern stuff of which these supermen are made.
 
 ===Chinese===
+
 「好了，不提了。请你别这么叫了。」
 
 「好吧，小姑娘，」乔治柔声说。「我不愿意做任何伤害你的事。」
 
 乔治·埃默森压根儿没想到自己这副腔调有多气人的居高临下，这一事实恰恰显出这些超人是何等坚硬的材料铸就的。
-
----
 
 ===Original===
 The Efficient Baxter bicycled broodingly to Market Blandings for tobacco. He brooded for several reasons. He had just seen Aline Peters and George Emerson in confidential talk on the upper terrace, and that was one thing which exercised his mind, for he suspected George Emerson. He suspected him nebulously as a snake in the grass; as an influence working against the orderly progress of events concerning the marriage that had been arranged and would shortly take place between Miss Peters and the Honorable Frederick Threepwood.
@@ -306,9 +305,10 @@ To Baxter’s chagrin, this person engaged him in conversation directly he took 
 It is doubtful whether he could have done it, however, had they been separated by yards of floor, for the fat man was not only naturally talkative but, as appeared from his opening remarks, speech had been dammed up within him for some time by lack of a suitable victim.
 
 ===Chinese===
+
 他原指望那间餐室归他独享，因为布兰丁斯集镇的人不大兴吃午饭；可叫他恼火又失望的是，屋里已经坐着一位穿棕色粗花呢的汉子。
 
-说『占据了』一词用得贴切，因为乍一看，此人似乎把整个房间都填满了。打从他常跑马戏班和杂耍场子的那些几乎淡忘的日子以来，巴克斯特还从未见过一个同类如此异乎寻常地肥胖。此人五十上下年纪，头发花白，面色青紫，通身的气派透着股乐呵劲儿。
+说『占据了』一词用得贴切，因为乍一看，此人似乎把整个房间都填满了。打从他常跑马戏班和杂耍场子的那些几乎淡忘的日子以来，巴克斯特还从未见过一个同类如此异乎寻常地肥胖。此人五十上下年纪，头发花白，面色泛紫，通身的气派透着股乐呵劲儿。
 
 叫巴克斯特气结的是，他刚在桌边落座，此人便攀谈起来。屋里只有一张桌子，这是英国酒馆的惯例；它的不便之处在于，会把坐在桌边的诸位拢成一伙。巴克斯特想缩回自己心里，不理会此人的亲热攻势，也做不到了。
 

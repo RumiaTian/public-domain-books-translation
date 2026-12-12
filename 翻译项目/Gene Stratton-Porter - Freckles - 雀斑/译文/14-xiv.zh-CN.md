@@ -36,9 +36,10 @@ McLean rode to the Limberlost, and stopping in the shade, sat waiting for Freckl
 Along the north line came Freckles, fairly staggering. When he turned east and reached Sleepy Snake Creek, sliding through the swale as the long black snake for which it was named, he sat on the bridge and closed his burning eyes, but they would not remain shut. As if pulled by wires, the heavy lids flew open, while the outraged nerves and muscles of his body danced, twitched, and tingled.
 
 ===Chinese===
+
 他终于开口：「我想我明白了。不管怎样，我总查得出来。多谢你告诉我。」
 
-「等你亲眼一见，就用不着谁告诉了，」邓肯太太像是预言似的说。「他那张脸焦黄焦黄的没有一点光泽，人瘦削得像笼子里饿坏的鸟儿。」
+「等你亲眼一见，就用不着谁告诉了，」邓肯太太像是预言似的说。「他那张脸蜡黄蜡黄的泛着一层虚汗光，人瘦削得像笼子里饿坏的鸟儿。」
 
 麦克莱恩骑马来到林伯洛斯特，在树荫里勒住马，坐等弗雷克尔斯——照时辰，他这会儿该从租林地的末端经过了。
 
@@ -90,9 +91,10 @@ A muskrat waddled down the bank and swam for the swamp, its pointed nose rifflin
 Then, below the turtle-log, a dripping silver-gray head, with shining eyes, was cautiously lifted, and Freckles’ hand slid to his revolver. Higher and higher came the head, a long, heavy, furcoated body arose, now half, now three-fourths from the water. Freckles looked at his shaking hand and doubted, but he gathered his forces, the shot rang, and the otter lay quiet. He hurried down and tried to lift it. He scarcely could muster strength to carry it to the bridge. The consciousness that he really could go no farther with it made Freckles realize the fact that he was close the limit of human endurance. He could bear it little, if any, longer. Every hour the dear face of the Angel wavered before him, and behind it the awful distorted image of Black Jack, as he had sworn to the punishment he would mete out to her. He must either see McLean, or else make a trip to town and find her father. Which should he do? He was almost a stranger, so the Angel’s father might not be impressed with what he said as he would if McLean went to him. Then he remembered that McLean had said he would come that morning. Freckles never had forgotten before. He hurried on the east trail as fast as his tottering legs would carry him.
 
 ===Chinese===
+
 他烦躁地挪动了一下；这一动，蜻蜓们便轻掠着飞散了。生命的嗡嗡声在他紧绷的耳朵里涨起来，轰鸣起来。爬上浮木晒太阳的小龟们扑通扑通、笨手笨脚地扎进水里。桥木的什么地方，一只嗜血的小青蛙尖声叫起来。*杀了他！杀了他！*
 
-弗雷克尔斯咕哝道：「小家伙，那可比黑杰克赌着咒要加到俺身上的还要狠呢。」
+弗雷克尔斯咕哝道：「小家伙，黑杰克赌着咒要加到俺身上的，可比杀了我还要狠呢。」
 
 一只麝鼠摇摇摆摆下了岸，朝沼泽游去，尖尖的鼻子犁开水面，身后拖出一道亮闪闪的水痕。
 
@@ -178,7 +180,8 @@ Freckles stepped back, squared his shoulders, and with a royal lift of his head 
 “Yis,” said Freckles simply.
 
 ===Chinese===
-「您在她那间漂亮的小屋里见过她，您忘不了她是怎样为俺求您、恳您的。她碰过俺的身子，那一碰便是祝圣；她把嘴唇印上俺的额头，那一吻便是圣礼。她的高处，谁也不及俺知道得清楚；俺的深处，谁也不及她探得那样近。俺们之间隔着偌大的距离，是没有桥可通的，先生，而这一点，俺比谁都看得清楚：可她到那伙贼中间来找俺的时候，是拿可怕的事在冒险。为了把俺从死亡这么容易的一件事里救出来，她把自己都耗得超出了人能承受的地步！可如今，看看俺，一个男子汉，一条高大结实的汉子，却由她活在那个可怕的毒誓底下——那对她比什么死都更可怕——自己却一根手指也不抬起来救她。俺受不了了，先生。这是在一点儿、一点儿地要俺的命！黑杰克那只手，未必就伤得那么重。随便哪个钟头，他都可能打她背后摸上去！随便哪一分钟，他赌咒要施行的那场可怕的报复，都可能变着法儿落到她头上，而俺竟连她的父亲都还没有警告一声。俺再也不能待在这儿，一个钟头什么也不做了。过去的五个夜晚，俺守在她窗户底下，可还有一整个的白天。她有她自己的马和小马车，爱赶着在城里乡下走，随她的高兴。要是黑杰克害了她，那祸根就是她对俺这份天使般的好心。他正藏在什么地方！他正等着他的机会！他正朝她伸出手去！俺告诉您，俺不能，俺不敢再这样扛下去了！」
+
+「您在她那间漂亮的小屋里见过她，您忘不了她是怎样为俺求您、恳您的。她碰过俺的身子，那一碰便是祝圣；她把嘴唇印上俺的额头，那一吻便是圣礼。她的高处，谁也不及俺知道得清楚；俺的低处，也没有谁比俺自己揣摩得更透。俺们之间隔着偌大的距离，是没有桥可通的，先生，而这一点，俺比谁都看得清楚：可她到那伙贼中间来找俺的时候，是拿可怕的事在冒险。为了把俺从死亡这么容易的一件事里救出来，她把自己都耗得超出了人能承受的地步！可如今，看看俺，一个男子汉，一条高大结实的汉子，却由她活在那个可怕的毒誓底下——那对她比什么死都更可怕——自己却一根手指也不抬起来救她。俺受不了了，先生。这是在一点儿、一点儿地要俺的命！黑杰克那只手，未必就伤得那么重。随便哪个钟头，他都可能打她背后摸上去！随便哪一分钟，他赌咒要施行的那场可怕的报复，都可能变着法儿落到她头上，而俺竟连她的父亲都还没有警告一声。俺再也不能待在这儿，一个钟头什么也不做了。过去的五个夜晚，俺守在她窗户底下，可还有一整个的白天。她有她自己的马和小马车，爱赶着在城里乡下走，随她的高兴。要是黑杰克害了她，那祸根就是她对俺这份天使般的好心。他正藏在什么地方！他正等着他的机会！他正朝她伸出手去！俺告诉您，俺不能，俺不敢再这样扛下去了！」
 
 「弗雷克尔斯，静一静！」麦克莱恩说，他眼里噙着湿意，声音为这一切悲悯得发颤。「相信我，我原先不明白。天使的父亲，我同他熟识。我这就去找他。过去三年里，我一直同他办着生意。我会叫他把话听进去的！你的痛苦，还有天使眼前的真正危险，我这才开始领会。相信我，我担保她昼夜每一个钟头都得到周全的保护，直到杰克被找到、被了结为止。我还进一步答应你：万一我打动不了她的父亲，或是没法叫他明白这危险，我也会在她身边一直安置守卫，直到杰克落网。现在，你去洗个澡，喝点牛奶，上床睡上几个钟头，再重新做我那个勇敢、明朗的好孩子，好不好？」
 

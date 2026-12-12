@@ -160,7 +160,7 @@ He learned that a train left for Plymouth in a few minutes, and travelling by it
 “I think we’ll hear something before long. If you haven’t had a meal, I should get it while you have the chance. The Dartmoor Arms, a few doors away, is quite good, and I’ll send for you if there is news.”
 
 ===Chinese===
-「我想用不了多久就会有信儿。您要是还没用饭，趁这机会赶紧去吃。「达特穆尔纹章」（Dartmoor Arms）就在几步开外，挺不错，一有消息我立刻派人去请您。」
+「我想用不了多久就会有信儿。您要是还没用饭，趁这机会赶紧去吃。『达特穆尔纹章』（Dartmoor Arms）就在几步开外，挺不错，一有消息我立刻派人去请您。」
 
 ===Original===
 As this seemed sound advice, Tanner followed it. But he had not finished his hastily served dinner when he was sent for. News had come in.
@@ -748,7 +748,7 @@ The sergeant shook his head.
 “He’s not there, sir. He’s gone. I’ve just learnt that he left by the *Vaal River*. She sailed at four o’clock.”
 
 ===Chinese===
-「他不在船上，先生。人已经走了。我刚获悉，他是坐「瓦尔河」（Vaal River）号走的。船四点钟就开了。」
+「他不在船上，先生。人已经走了。我刚获悉，他是坐『瓦尔河』（Vaal River）号走的。船四点钟就开了。」
 
 ===Original===
 “Damnation!” cried Tanner angrily. “What were you thinking about, sergeant? How in hell did you let him slip through your fingers?”
@@ -772,7 +772,7 @@ The sergeant shook his head.
 “I posted the men, sir, first, then I went round them myself. I got to the *Vaal River*’s berth as she was sheering out. I made inquiries at the office. There is no doubt the man booked.”
 
 ===Chinese===
-「我先把弟兄们布出去，先生，然后自己挨处查巡。赶到「瓦尔河」号的泊位时，那条船正拐头驶出。我到营业处查问过了，那人确实买了票，没有疑问。」
+「我先把弟兄们布出去，先生，然后自己挨处查巡。赶到『瓦尔河』号的泊位时，那条船正拐头驶出。我到营业处查问过了，那人确实买了票，没有疑问。」
 
 ===Original===
 “Where to?”
@@ -880,7 +880,7 @@ The clerk produced a *Continental Bradshaw*.
 “Here you are,” he said, turning to the “Through Routes” on page 6. “You see there are two trains a day from Paris to Lisbon. One, the ordinary, leaves Paris at 10:22 at night. It gets to Lisbon at 12:33 two nights later﻿—that is, about a fifty hours’ run. That’s out of the question, and you’ll see the other is too. It’s a special fast train, the Sud Express, and it leaves Paris at 12:17 midday, and reaches Lisbon at 10:50 the following evening﻿—that is thirty-four hours and a half. Now if you could catch that train today you’d be all right. But you couldn’t. Even if you could catch the 8:00 a.m. from Victoria, which you couldn’t. That would only bring you into Paris at 5:29﻿—five hours late.”
 
 ===Chinese===
-「喏，」他说着翻到第 6 页的「直达路线」。「您看，每天有两班车从巴黎去里斯本。一班是普通车，夜里 10:22 离巴黎，隔两夜 12:33 才到里斯本——也就是路上要走大约五十个钟头。这班免谈；另一班您看，也一样。那是趟特别快车，「南方快车」（Sud Express），中午 12:17 离巴黎，次日晚 10:50 到里斯本——三十四个半钟头。您今天要是能赶上那班车就成了。可惜赶不上。哪怕能赶上维多利亚（Victoria）站 8:00 的早班车——事实上也赶不上——到巴黎也是 5:29，晚了五个钟头。」
+「喏，」他说着翻到第 6 页的「直达路线」。「您看，每天有两班车从巴黎去里斯本。一班是普通车，夜里 10:22 离巴黎，隔两夜 12:33 才到里斯本——也就是路上要走大约五十个钟头。这班免谈；另一班您看，也一样。那是趟特别快车，『南方快车』（Sud Express），中午 12:17 离巴黎，次日晚 10:50 到里斯本——三十四个半钟头。您今天要是能赶上那班车就成了。可惜赶不上。哪怕能赶上维多利亚（Victoria）站 8:00 的早班车——事实上也赶不上——到巴黎也是 5:29，晚了五个钟头。」
 
 ===Original===
 “How long does your boat lie at Lisbon?”
@@ -922,7 +922,7 @@ Absently thanking the clerk, he walked with the sergeant back to his car and dro
 “Yes, I’m Tanner,” he said, when the connection was made. “The Ponson Case. That man Douglas I’m after got away on the *Vaal River*. Sailed from Southampton at four this morning. First call Lisbon. I must be there to meet him. It can only be done if I leave Paris at 12:17 today. None of the ordinary services would get me over in time. Can you arrange with the Air people to give me a plane?”
 
 ===Chinese===
-「对，我是坦纳，」接通后他说。「庞森案。我追的那个道格拉斯坐「瓦尔河」号跑了。今晨四点从南安普敦起航，第一停靠港里斯本。我必须赶到那儿截他。只有今天 12:17 离开巴黎才办得到。寻常的班轮都来不及把我送过海。能不能同航空方面说妥，给我一架飞机？」
+「对，我是坦纳，」接通后他说。「庞森案。我追的那个道格拉斯坐『瓦尔河』号跑了。今晨四点从南安普敦起航，第一停靠港里斯本。我必须赶到那儿截他。只有今天 12:17 离开巴黎才办得到。寻常的班轮都来不及把我送过海。能不能同航空方面说妥，给我一架飞机？」
 
 ===Original===
 He was told to wait, and at six o’clock the reply came.
@@ -1138,7 +1138,7 @@ The captain pointed to a single-funnelled steamer of about 4,000 tons lying not 
 “That’s the *Chrysostom*, a Booth liner, due out in about an hour. If you take my advice you’ll get aboard and don’t favour the shore with your presence. I’ll run you over in the launch.”
 
 ===Chinese===
-「那是「克里索斯托」（Chrysostom）号，布思轮船公司（Booth）的船，个把钟头后启航。听我一句劝，您干脆上那条船待着，别劳大驾再在岸上露面。我这就用摩托艇送您过去。」
+「那是『克里索斯托』（Chrysostom）号，布思轮船公司（Booth）的船，个把钟头后启航。听我一句劝，您干脆上那条船待着，别劳大驾再在岸上露面。我这就用摩托艇送您过去。」
 
 ===Original===
 Tanner thanked the man warmly.

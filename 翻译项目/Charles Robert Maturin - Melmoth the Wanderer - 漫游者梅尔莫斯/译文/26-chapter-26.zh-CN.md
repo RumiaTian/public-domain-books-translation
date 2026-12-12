@@ -16,12 +16,13 @@ Of what I am about to read to you (said the stranger), I have witnessed part mys
 
 In the city of Seville, where I lived many years, I knew a wealthy merchant, far advanced in years, who was known by the name of Guzman the rich. He was of obscure birth﻿—and those who honoured his wealth sufficiently to borrow from him frequently, never honoured his name so far as to prefix Don to it, or to add his surname, of which, indeed, most were ignorant, and among the number, it is said, the wealthy merchant himself. He was well respected, however; and when Guzman was seen, as regularly as the bell tolled for vespers, to issue from the narrow door of his house﻿—lock it carefully﻿—view it twice or thrice with a wistful eye﻿—then deposit the key in his bosom, and move slowly to church, feeling for the key in his vest the whole way﻿—the proudest heads in Seville were uncovered as he passed﻿—and the children who were playing in the streets, desisted from their sports till he had halted by them.
 ===Chinese===
+
 ……而那两个正在掷骰子……
 
 ……局势已定，我赢了，我赢了，
 她说道，随即吹了三声口哨。
 
-> 柯勒律治——《古舟子咏》（*Rime of the Ancient Mariner*）
+——柯勒律治《古舟子咏》（Rime of the Ancient Mariner）
 
 古斯曼家族的故事
 
@@ -67,7 +68,8 @@ The eldest son, who was called Everhard, inherited his father’s musical talent
 
 They had struggled on for many years in difficulties too petty to be made the subject of detail, yet too severe not to be painfully felt by those whose lot is to encounter them every day, and every hour of the day﻿—when the sudden intelligence, brought by an express from Spain, of their wealthy relative Guzman inviting them to return thither, and proclaiming them heirs to all his vast riches, burst on them like the first dawn of his half-year’s summer on the crouching and squalid inmate of a Lapland hut. All trouble was forgot﻿—all cares postponed﻿—their few debts paid off﻿—and their preparations made for an instant departure to Spain.
 ===Chinese===
-不出一年，妹妹携同丈夫与四个孩子回到了西班牙。妹妹叫伊内丝，丈夫名叫沃尔伯格（Walberg）。他是个勤勉持家的人，也是一位杰出的音乐家。他的才华曾为他谋得萨克森公爵宫廷*乐长*（*Maestro di Capella*）的职位；几个孩子也（按他的财力所及）受过良好的音乐熏陶，指望日后父亲亡故或遇变故时能顶替其缺，或在德国各诸侯宫廷里担任音乐教师。夫妻二人向来生活节俭至极，指望着孩子们日后施展才华，能帮补他们终日劳作挣来的微薄家用。
+
+不出一年，妹妹携同丈夫与四个孩子回到了西班牙。妹妹叫伊内丝，丈夫名叫沃尔伯格（Walberg）。他是个勤勉持家的人，也是一位杰出的音乐家。他的才华曾为他谋得萨克森公爵宫廷乐长（Maestro di Capella）的职位；几个孩子也（按他的财力所及）受过良好的音乐熏陶，指望日后父亲亡故或遇变故时能顶替其缺，或在德国各诸侯宫廷里担任音乐教师。夫妻二人向来生活节俭至极，指望着孩子们日后施展才华，能帮补他们终日劳作挣来的微薄家用。
 
 长子名叫埃弗哈德（Everhard），继承了父亲的音乐天赋。两个女儿朱莉娅（Julia）和伊内丝同样精通音律，且擅长刺绣。最小的儿子莫里斯（Maurice）则时而是全家的开心果，时而是全家的捣蛋鬼。
 
@@ -106,16 +108,18 @@ The next day was sunny and cloudless. The priest again called on them, and, afte
 ===Original===
 I saw them (said the stranger, interrupting himself)﻿—I saw them on the evening of that day of union, and a painter, who wished to embody the image of domestic felicity in a group of living figures, need have gone no further than the mansion of Walberg. He and his wife were seated at the head of the table, smiling on their children, and seeing them smile in return, without the intervention of one anxious thought﻿—one present harassing of petty difficulty, or heavy presage of future mischance﻿—*one fear of the morrow*, or aching remembrance of the past. Their children formed indeed a group on which the eye of painter or of parent, the gaze of taste or of affection, might have hung with equal delight. Everhard their eldest son, now sixteen, possessed too much beauty for his sex, and his delicate and brilliant complexion, his slender and exquisitely moulded form, and the modulation of his tender and tremulous voice, inspired that mingled interest, with which we watch, in youth, over the strife of present debility with the promise of future strength, and infused into his parents’ hearts that fond anxiety with which we mark the progress of a mild but cloudy morning in spring, rejoicing in the mild and balmy glories of its dawn, but fearing lest clouds may overshade them before noon. The daughters, Ines and Julia, had all the loveliness of their colder climate﻿—the luxuriant ringlets of golden hair, the large bright blue eyes, the snow-like whiteness of their bosoms, and slender arms, and the rose-leaf tint and peachiness of their delicate cheeks, made them, as they attended their parents with graceful and fond officiousness, resemble two young Hebes ministering cups, which their touch alone was enough to turn into nectar.
 ===Chinese===
-我见过他们（陌生人打断自己的朗读说道）——就在他们全家团聚那天的傍晚，我亲眼见过他们；倘若哪位画师想借一群鲜活人物来描绘天伦之乐的图景，实在不必再到别处去寻，沃尔伯格家的宅邸里便现成摆着。他与妻子坐在餐桌主位，微笑着望向儿女，看着儿女也回以微笑，其间没有半丝忧虑的阴影——没有眼前琐碎生计的烦扰，没有对日后厄运的沉重预感——*没有对明日的恐惧*，也没有对往昔的辛酸回忆。他们的儿女确乎构成了一幅令画师与父母、令审美的眼光与慈爱的凝视同样流连忘返的画卷。长子埃弗哈德年方 16 岁，生得比寻常男儿还要俊美几分；他那白皙透亮的肤色、修长精致的身姿，以及温柔微颤的嗓音起伏，令人怀着一种复杂的关切注视着他——恰如人们在少年身上观察着眼下的柔弱与日后刚强的许诺之间的角力；也令他父母心里泛起一种怜爱的焦灼，正如我们看着一个温和却多云的春日清晨渐行渐亮，既欣喜于破晓时分温煦芳菲的晨光，又生怕未到正午乌云便会遮蔽天日。两个女儿伊内丝与朱莉娅，则兼具北方寒地美人的一切娇娆——浓密垂卷的金发、明亮硕大的蓝眼睛、雪白的胸颈与纤细玉臂，以及娇嫩脸颊上如玫瑰花瓣与蜜桃般的红晕；当她们优雅而殷勤地伺候双亲时，活脱脱就像两位年轻的青春女神赫柏（Hebe）正在奉上只需经她们纤指一触便足化作琼浆的玉盏。
+
+我见过他们（陌生人打断自己的朗读说道）——就在他们全家团聚那天的傍晚，我亲眼见过他们；倘若哪位画师想借一群鲜活人物来描绘天伦之乐的图景，实在不必再到别处去寻，沃尔伯格家的宅邸里便现成摆着。他与妻子坐在餐桌主位，微笑着望向儿女，看着儿女也回以微笑，其间没有半丝忧虑的阴影——没有眼前琐碎生计的烦扰，没有对日后厄运的沉重预感——没有对明日的恐惧，也没有对往昔的辛酸回忆。他们的儿女确乎构成了一幅令画师与父母、令审美的眼光与慈爱的凝视同样流连忘返的画卷。长子埃弗哈德年方 16 岁，生得比寻常男儿还要俊美几分；他那白皙透亮的肤色、修长精致的身姿，以及温柔微颤的嗓音起伏，令人怀着一种复杂的关切注视着他——恰如人们在少年身上观察着眼下的柔弱与日后刚强的许诺之间的角力；也令他父母心里泛起一种怜爱的焦灼，正如我们看着一个温和却多云的春日清晨渐行渐亮，既欣喜于破晓时分温煦芳菲的晨光，又生怕未到正午乌云便会遮蔽天日。两个女儿伊内丝与朱莉娅，则兼具北方寒地美人的一切娇娆——浓密垂卷的金发、明亮硕大的蓝眼睛、雪白的胸颈与纤细玉臂，以及娇嫩脸颊上如玫瑰花瓣与蜜桃般的红晕；当她们优雅而殷勤地伺候双亲时，活脱脱就像两位年轻的青春女神赫柏（Hebe）正在奉上只需经她们纤指一触便足化作琼浆的玉盏。
 
 ===Original===
 The spirits of these young persons had been early depressed by the difficulties in which their parents were involved; and even in childhood they had acquired the timid tread, the whispered tone, the anxious and inquiring look, that the constant sense of domestic distress painfully teaches even to children, and which it is the most exquisite pain to a parent to witness. But now there was nothing to restrain their young hearts﻿—that stranger, a *smile*, fled back rejoicing to the lovely home of their lips﻿—and the timidity of their former habits only lent a grateful shade to the brilliant exuberance of youthful happiness. Just opposite this picture, whose hues were so bright, and whose shades were so tender, were seated the figures of the aged grandfather and grandmother. The contrast was very strong; there was no connecting link, no graduated medium﻿—you passed at once from the first and fairest flowers of spring, to the withered and rootless barrenness of winter.
 
 These very aged persons, however, had something in their looks to soothe the eye, and Teniers or Wouverman would perhaps have valued their figures and costume far beyond those of their young and lovely grandchildren. They were stiffly and quaintly habited in their German garb﻿—the old man in his doublet and cap, and the old woman in her ruff, stomacher, and headgear resembling a skullcap, with long depending pinners, through which a few white, but very long hairs, appeared on her wrinkled cheeks; but on the countenances of both there was a gleam of joy, like the cold smile of a setting sun on a wintry landscape. They did not distinctly hear the kind importunities of their son and daughter, to partake more amply of the most plentiful meal they had ever witnessed in their frugal lives﻿—but they bowed and smiled with that thankfulness which is at once wounding and grateful to the hearts of affectionate children. They smiled also at the beauty of Everhard and their elder grandchildren﻿—at the wild pranks of Maurice, who was as wild in the hour of trouble as in the hour of prosperity;﻿—and finally, they smiled at all that was said, though they did not hear half of it, and at all they saw, though they could enjoy very little﻿—and that *smile of age*, that placid submission to the pleasures of the young, mingled with undoubted anticipations of a more pure and perfect felicity, gave an almost heavenly expression to features, that would otherwise have borne only the withering look of debility and decay.
 ===Chinese===
-这几个年轻人早年因父母家境拮据，心气一直颇受压抑；甚至还在垂髫之年，便已养成了怯生生的脚步、压低了的说话声以及焦灼探询的眼神——那是长年累月的家庭窘迫甚至连孩子也痛切学会的习惯，而父母亲眼目睹此情此景，心头所受的刺痛尤为剧烈。可如今再没有什么束缚得住他们年轻的心了——那位久违的稀客，*微笑*，欢欣雀跃地飞回到了他们娇美的唇边——而往日养成的羞怯习惯，反倒只为这青春洋溢的欢愉添了一抹柔和悦目的荫翳。就在这幅色彩明丽、光影柔婉的画卷正对面，坐着年迈的祖父与祖母。两下里的对比强烈之极：中间既无过渡的纽带，也无渐变的层次——你的视线一眨眼便从春天头一批最娇艳的鲜花，猛然跨到了枯萎无根、寸草不生的寒冬。
 
-然而这两位风烛残年的老人，神情中却自有一股抚慰人心的韵味；在特尼尔斯（Teniers）或沃韦尔曼（Wouverman）等风俗画大师眼里，二老的身形与装束兴许远比他们年轻俊美的孙辈更具画意。他们端端正正地穿着古朴的德国服饰——老翁戴着圆帽、穿着紧身短上衣，老妪戴着褶领、绣花胸衣，头上戴着一顶贴头小帽，两旁垂下长长的帽带，几缕雪白却极长的发丝从帽檐下露出，搭在布满皱纹的脸颊上；可二老的脸上都泛着一抹喜悦的光彩，宛如冬日荒原上落日余晖那一丝清冷的微笑。儿子与儿媳热情劝他们多用些这辈子在节俭度日中所见过的最丰盛饭菜，二老听不大真切——只是连连欠身微笑，那副感激涕零的模样，教孝顺儿女看了既心酸又欣慰。他们也为埃弗哈德与几个大孙女的俊美而笑——为莫里斯的淘气胡闹而笑，这孩子无论顺境逆境都一样野得没边；——到头来，旁人说的每一句话他们虽听不见一半，却统统报以微笑，眼前所见的一切他们虽已无福消受多少，却也样样欢喜——那份*暮年的微笑*，那份对年轻人欢愉的安详顺从，交织着对彼岸更纯净圆满之福乐的确信盼望，竟赋予了那两张原本只会显出衰弱枯槁之相的脸庞一种近乎天国的光辉。
+这几个年轻人早年因父母家境拮据，心气一直颇受压抑；甚至还在垂髫之年，便已养成了怯生生的脚步、压低了的说话声以及焦灼探询的眼神——那是长年累月的家庭窘迫甚至连孩子也痛切学会的习惯，而父母亲眼目睹此情此景，心头所受的刺痛尤为剧烈。可如今再没有什么束缚得住他们年轻的心了——那位久违的稀客，微笑，欢欣雀跃地飞回到了他们娇美的唇边——而往日养成的羞怯习惯，反倒只为这青春洋溢的欢愉添了一抹柔和悦目的荫翳。就在这幅色彩明丽、光影柔婉的画卷正对面，坐着年迈的祖父与祖母。两下里的对比强烈之极：中间既无过渡的纽带，也无渐变的层次——你的视线一眨眼便从春天头一批最娇艳的鲜花，猛然跨到了枯萎无根、寸草不生的寒冬。
+
+然而这两位风烛残年的老人，神情中却自有一股抚慰人心的韵味；在特尼尔斯（Teniers）或沃韦尔曼（Wouverman）等风俗画大师眼里，二老的身形与装束兴许远比他们年轻俊美的孙辈更具画意。他们端端正正地穿着古朴的德国服饰——老翁戴着圆帽、穿着紧身短上衣，老妪戴着褶领、绣花胸衣，头上戴着一顶贴头小帽，两旁垂下长长的帽带，几缕雪白却极长的发丝从帽檐下露出，搭在布满皱纹的脸颊上；可二老的脸上都泛着一抹喜悦的光彩，宛如冬日荒原上落日余晖那一丝清冷的微笑。儿子与儿媳热情劝他们多用些这辈子在节俭度日中所见过的最丰盛饭菜，二老听不大真切——只是连连欠身微笑，那副感激涕零的模样，教孝顺儿女看了既心酸又欣慰。他们也为埃弗哈德与几个大孙女的俊美而笑——为莫里斯的淘气胡闹而笑，这孩子无论顺境逆境都一样野得没边；——到头来，旁人说的每一句话他们虽听不见一半，却统统报以微笑，眼前所见的一切他们虽已无福消受多少，却也样样欢喜——那份暮年的微笑，那份对年轻人欢愉的安详顺从，交织着对彼岸更纯净圆满之福乐的确信盼望，竟赋予了那两张原本只会显出衰弱枯槁之相的脸庞一种近乎天国的光辉。
 
 ===Original===
 Some circumstances occurred during this family feast, which were sufficiently characteristic of the partakers. Walberg (himself a very temperate man) pressed his father repeatedly to take more wine than he was accustomed to﻿—the old man gently declined it. The son still pressed it heartfully, and the old man complied with a wish to gratify his son, not himself.
@@ -138,6 +142,7 @@ The younger children, too, caressed their grandmother with the boisterous fondne
 
 “And do you wish,” said the old man jocularly, “that the blessing should *always* issue from lips as rough and hoary as mine?”
 ===Chinese===
+
 这场合家欢宴席间发生了几件小事，颇能见出各人的性情。沃尔伯格（他自己向来是个极有节制的人）再三劝父亲比平时多饮几杯酒——老翁温言婉拒。儿子仍满腔热忱地劝个不停，老翁便顺从地饮了，只为教儿子高兴，并非自己贪杯。
 
 几个年幼的孩子也带着孩童特有的喧闹亲热劲儿扑上去搂抱祖母。母亲出言责备他们。
@@ -156,7 +161,7 @@ The younger children, too, caressed their grandmother with the boisterous fondne
 
 「绝不会的，父亲！」敏感的少年因自己的激动涨红了脸说道，「除了像祖父这样为我祝福的嘴唇，我永远不想去亲吻别的嘴唇。」
 
-「难道你巴望着，」老翁打趣道，「这祝福*永远*都从我这么一张粗糙斑白的老嘴里吐出来么？」
+「难道你巴望着，」老翁打趣道，「这祝福永远都从我这么一张粗糙斑白的老嘴里吐出来么？」
 
 ===Original===
 Everhard stood blushing behind the old man’s chair at this question, and Walberg, who heard the clock strike the hour at which he had been always accustomed, in prosperity or adversity, to summon his family to prayer, made a signal which his children well understood, and which was communicated in whispers to their aged relatives.

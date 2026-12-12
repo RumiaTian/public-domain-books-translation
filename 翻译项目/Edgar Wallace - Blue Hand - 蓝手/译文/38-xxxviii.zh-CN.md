@@ -26,8 +26,6 @@ She breathed more freely when she saw the little black case dropped into the bag
 
 「快出来。」他咬牙切齿地说，「别忘了你答应过我。」
 
----
-
 ===Original===
 With difficulty she lowered herself in the darkness and his arm supported her as she dropped to the permanent way. Still clutching her arm, they stumbled and slid down the steep embankment and came presently to a field of high grass. Her shoes and stockings were sodden by the rain which was falling more heavily than ever, and she could scarcely keep her feet, but the hand that gripped her arm did not relax, nor did its owner hesitate. He seemed to know the way they were going, though to the girl it was impossible to see a yard before her.
 
@@ -50,8 +48,6 @@ Once Digby stopped and listened. He heard nothing but the patter of the rain and
 
 「我敢赌咒，方才明明听见有人在泥里吧唧吧唧地走。」迪格比说，「走吧，车就在那儿。」
 
----
-
 ===Original===
 She caught the faint glimmer of a light and immediately afterwards they left the rough and soggy fields and reached the hard road, where walking was something more of a pleasure.
 
@@ -69,8 +65,6 @@ The distance they had traversed was not far. They came from the side-lane on to 
 他们走的这段路并不远。从一条岔道上了大路，路旁停着一辆封闭式轿车，迪格比把她塞进车里，低声跟司机交代了几句，也跟着钻了进去。
 
 「呸，这该死的雨。」他说，随即又笑着补了一句：「倒也不该抱怨，它一向帮了我大忙。」
-
----
 
 ===Original===
 Suddenly there was a gleam of light in the car. He had switched on a small electric lamp.
@@ -98,8 +92,6 @@ He did not reply to this, but sat huddled in a corner of the car, as it ran alon
 
 他没接这话，只缩在车厢一角，任车子沿着漆黑的乡间公路疾驶。
 
----
-
 ===Original===
 They must have been travelling for a quarter of an hour when the car stopped before a small house and Digby jumped out. She would have followed him, but he stopped her.
 
@@ -121,8 +113,6 @@ He lifted her in his arms; it would have been foolish of her to have made resist
 「对我来说很有必要。」他打断她，「我可不想让你那双只穿长袜的脚印留在路边。」
 
 他把她拦腰抱起；她若反抗未免愚蠢，只得由他抱着，直到他在一条石头走廊里把她放下。这幢房子里透着一股潮湿发霉的气味。
-
----
 
 ===Original===
 “Is there a fire here?” He spoke over his shoulders to the chauffeur.
@@ -146,8 +136,6 @@ She was in a very little better case, but she did not trouble to think about her
 
 她的情形也只强得有限，可她顾不上想自己、想什么仪容。她冷得发抖，往炉火跟前挪了挪，把冻僵的双手伸向火苗。
 
----
-
 ===Original===
 Digby went out. She heard him still speaking in his low mumbling voice, but the man who replied was obviously not the chauffeur, though his voice seemed to have a faintly familiar ring. She wondered where she had heard it before, and after awhile she identified its possessor. It was the voice of the man whom she and Jim had met coming down the steps of the house in Grosvenor Square.
 
@@ -166,8 +154,6 @@ He pointed to a bed which was in the corner of the room.
 
 他指了指屋角的一张床。
 
----
-
 ===Original===
 “We have no towels, but if you care to forgo your night’s sleep, or sleep in blankets, you can use the sheets to dry yourself,” he said.
 
@@ -185,8 +171,6 @@ She made no reply to this, and waited until he had gone out of the room before s
 「我就喜欢你这副样子。」他赞叹道，「吸引我的，正是你这份胆气，你身上那股邪劲。你要是那种哭哭啼啼、动辄一惊一乍的小姐，我早就跟你了结了。正因为我要摧折你那份可恶的傲气，也因为你肯跟我较量一番，你才跟所有别的女人不同，比她们都高出一头。」
 
 她没有答话，等他出了屋，才去找法子闩门。看来看去，唯一的办法只有把椅子抵在门把底下。她照办了，随即飞快脱下湿衣，照迪格比出的主意，拿床单擦干了身子。
-
----
 
 ===Original===
 The windows were shuttered and barred. The room itself, except for the bed and the chair, was unfurnished and dilapidated. The paper was hanging in folds from the damp walls, and the under part of the grate was filled with the ashes of fires that had burnt years before, and the smell of decay almost nauseated her.
@@ -213,8 +197,6 @@ Her principal hope lay in her﻿—her mother. How difficult that word was to sa
 「什么也不要。」她答道，退回了屋里。没用了，没用了，她痛苦地想，只能等着看明天会带来什么。
 
 她最大的指望，落在她——她的母亲身上。这个词说出口有多难！而要把那个名字，同她在吉姆·斯蒂尔公寓里见到的那位雍容贵妇对上号，就更是难上加难——一提起那个名字，她眼前浮现的，是南非那位面容和善的女人，一个把母亲的本分尽到了十足的女人。
-
----
 
 ===Original===
 She lay down, not intending to sleep, but the warmth of the room and her own tiredness made her doze. It seemed she had not slept more than a few minutes when she woke to find Villa standing by her side with a huge cup of cocoa in his hand.

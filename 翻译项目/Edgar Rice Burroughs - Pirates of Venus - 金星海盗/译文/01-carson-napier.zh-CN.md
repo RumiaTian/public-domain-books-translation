@@ -108,10 +108,11 @@ A few days later I received a telegram from Napier dated Guaymas.
 I must admit that we both awaited the arrival of Carson Napier with equal interest. I think Ralph expected to see a wild-eyed maniac. I could not visualize the man at all.
 
 ===Chinese===
+
 几天后，我收到内皮尔从瓜伊马斯发来的电报。
-「信已收悉 顿首 致谢 明日登门拜访。」电文如此。
+「信已收悉 停 致谢 停 明日登门拜访。」电文如此。
 「他一定是飞过来的。」我说。
-「要么是穿着白裹尸布飘过来的。」拉尔夫接口道，「我想给霍德森上尉打个电话，让他派辆警车过来；有时候这些疯子挺危险。」他仍将信将疑。
+「要么是穿着白裹尸布飘过来的。」拉尔夫接口道，「我想给霍德森上尉（Captain Hodson）打个电话，让他派辆警车过来；有时候这些疯子挺危险。」他仍将信将疑。
 我必须承认，我和拉尔夫以同样的心情盼着卡森·内皮尔的到来。我想拉尔夫等着看的是一个两眼发直的狂人。至于这个人长什么样，我脑海里一片空白。
 
 ===Original===
@@ -133,7 +134,8 @@ He came forward with extended hand as I rose to greet him, a smile lighting his 
 “And it was thus you caused me to see my midnight visitor on the thirteenth?” I inquired.
 
 ===Chinese===
-「为了让您把事情的全貌看得一清二楚，」他开口道，「我得先谈谈我自己。家父是英国陆军军官，家母是来自弗吉尼亚（Virginia）的美国姑娘。我出生在印度，那时家父正驻防那里，我由一位老印度人启蒙教养，他与家父家母感情极深。这位钱德·卡比（Chand Kabi）多少算个神秘主义者，他教了我许多十岁以下男童学校课程里没有的东西，其中之一便是心灵感应。他把这门功夫练到了这般地步：与一个和他心理契合的人交谈，不论相隔多远，都和当面一样轻松。不仅如此，他还能将心智影像投射到遥远的地方，让接收他脑波的人看到钱德·卡比正在看的东西，或是任何钱德·卡比希望对方看到的东西。这些，他都传授给了我。」
+
+「为了让您把事情的全貌看得一清二楚，」他开口道，「我得先谈谈我自己。家父是英国陆军军官，家母是来自弗吉尼亚（Virginia）的美国姑娘。我出生在印度，那时家父正驻防那里，我由一位老印度人启蒙教养，他与家父家母感情极深。这位昌德·卡比（Chand Kabi）多少算个神秘主义者，他教了我许多十岁以下男童学校课程里没有的东西，其中之一便是心灵感应。他把这门功夫练到了这般地步：与一个和他心理契合的人交谈，不论相隔多远，都和当面一样轻松。不仅如此，他还能将心智影像投射到遥远的地方，让接收他脑波的人看到昌德·卡比正在看的东西，或是任何昌德·卡比希望对方看到的东西。这些，他都传授给了我。」
 「那么，十三号午夜让我看见那位不速之客的，也正是您了？」我问。
 
 ===Original===
@@ -214,10 +216,12 @@ When Napier entered there was a questioning look in his eyes. “Do you fully gr
 “I have already arranged a trust that will give you ample protection,” he replied in a manner that precluded further argument. I saw that he was a young man who brooked no obstacles; in fact I think he never admitted the existence of an obstacle. “As for your remuneration,” he continued, “you may name your own figure.”
 
 ===Chinese===
+
 「对！看得出来您全听进去了。那么现在，我尽可能简短地把希望您能为我做的事讲一讲。我找您有几个原因，其中较为要紧的是：您对火星感兴趣、您的职业（我的实验结果必须由一位有经验的作家记录下来）、以及您为人正直的声名——我已冒昧地将您彻彻底底地调查了一番。我希望您记录并发表从我这里收到的讯息，并在我离开期间代为打理我的财产。」
+
 「前者我乐意从命，但后一项责任，我怕是不敢应承。」我婉拒道。
+
 「我已经安排好了一项信托，足以为您提供周全的保障。」他的语气不容再辩。我看出这是个不承认任何障碍的年轻人；事实上，我想他压根儿不承认障碍的存在。「至于您的报酬，」他接着说，「您自己开个价便是。」
-我摆了摆手，表示不必在意。「这是件乐事。」我向他保证。
 
 ===Original===
 “It may take a great deal of your time,” interjected Ralph, “and your time is valuable.”

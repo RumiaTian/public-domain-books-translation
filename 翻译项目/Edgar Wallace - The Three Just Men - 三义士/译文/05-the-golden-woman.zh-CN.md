@@ -263,7 +263,7 @@ There were amongst the papers several other receipts. In St. Paul he had bought 
 ===Chinese===
 「在他口袋里找到了。」米多斯简短地说。「那家伙早防着有麻烦，也怪不得他防——要是他们在莫萨莫德斯拷问过他的事属实。」
 
-「莫萨**马**德斯。」曼弗雷德纠正他的误读。听人把地名念错他就隐隐不快，这在他几乎成了一桩怪癖。
+「莫萨·马·德斯。」曼弗雷德纠正他的误读。听人把地名念错他就隐隐不快，这在他几乎成了一桩怪癖。
 
 ===Original===
 Meadows was reading a letter, turning the pages slowly.

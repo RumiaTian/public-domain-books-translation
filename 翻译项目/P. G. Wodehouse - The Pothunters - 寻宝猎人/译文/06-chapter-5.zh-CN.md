@@ -643,8 +643,7 @@ Plunkett snorted, and the passage of arms ended, as it usually did, in his retir
 “是啊。这种事，不真发生，谁也想不到可能。”
 
 
-“到底见什么鬼要把东西搁休息亭？他们总该如何道那儿不保险。”
-
+“到底见什么鬼要把东西搁休息亭？他们总该知道那儿不保险。”
 
 ===Original===
 

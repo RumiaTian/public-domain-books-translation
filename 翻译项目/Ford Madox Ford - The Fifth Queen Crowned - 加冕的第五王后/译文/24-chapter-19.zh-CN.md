@@ -1,4 +1,4 @@
-### III
+### III / 第三章
 
 ===Original===
 In the Master Printer Badge’s house﻿—and he was the uncle of Margot and of the young Poins﻿—there was a great and solemn dissertation towards. For word had been brought that certain strangers come on an embassy from the Duke of Cleves were minded to hear how the citizens of London﻿—or at any rate those of them that held German doctrines﻿—bore themselves towards Schmalkaldnerism and the doctrines of Luther.
@@ -136,9 +136,10 @@ A deep “Aye!” came from all these chests. There was one old man that could n
 “Never was a better since Solomon ruled in Jewry,” the shipman cried out.
 
 ===Chinese===
+
 「汝等这话从何说起？」他道。「汝等众口一词，都是这般说法么？」
 
-一声深沉的「是！」从所有人的胸膛里发出来。有一个老头儿怎么也安坐不住。他四肢魁伟，一头蓬乱的花白头发，裹在红皮裤里的两条腿不住地小抽小颤、踢个不停。他每一分钟都要凑得极近去细看一样新鲜东西：先是那块举得只剩一只眼看得见的写字板，接着是挂在脖颈上的哨子，再是一张从随身小袋里掏出来的纸片。他扯着深嗓门喊道——「是！是！算不得十分好。妖术、坏天气，还有礁石，我的伙伴们、列位师傅！」听这口气他像个跑海的——他也确实往安特卫普（Antwerp）港做买卖，那港在尼德兰地界，他在那里学得了几分旧教的道理。
+一声深沉的「是！」从所有人的胸膛里发出来。有一个老头儿怎么也安坐不住。他四肢魁伟，一头蓬乱的花白头发，裹在红皮裤里的两条腿不住地小抽小颤、踢个不停。他每一分钟都要凑得极近去细看一样新鲜东西：先是那块举得只剩一只眼看得见的写字板，接着是挂在脖颈上的哨子，再是一张从随身小袋里掏出来的纸片。他扯着深嗓门喊道——「是！是！算不得十分好。妖术、坏天气，还有礁石，我的伙伴们、列位师傅！」听这口气他像个跑海的——他也确实往安特卫普（Antwerp）港做买卖，那港在尼德兰地界，他在那里学得了几分新教的道理。
 
 「哟，」拉塞尔斯说，「咱们这位贤明的国王，汝等还不称心么？」
 

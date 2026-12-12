@@ -196,7 +196,8 @@ Then with philosophy I bor’d me duly;
  The earth was full.
 
 ===Chinese===
-后来我又以哲学按时地磨蚀自己；
+
+后来我又用哲学按时地令自己厌烦；
 
  既然不能整天酣睡，
 
@@ -300,6 +301,7 @@ And my gold-crowned wanton goddess Pleasure,
  No rhyme for shawms.
 
 ===Chinese===
+
 而我那金冠加冕、淫逸的快乐女神，
 
  （我的蜡烛都在她的神龛前燃着）
@@ -310,7 +312,7 @@ And my gold-crowned wanton goddess Pleasure,
 
  那天鹅绒般流泻的节拍起舞。
 
- 「肖姆管」无韵可押。
+ “肖姆管”无韵可押。
 
 ===Original===
 All they that wait upon me in my glory,

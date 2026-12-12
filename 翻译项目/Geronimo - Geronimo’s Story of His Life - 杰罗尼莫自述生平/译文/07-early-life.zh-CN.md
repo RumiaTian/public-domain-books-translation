@@ -94,7 +94,7 @@ The Indians knew what herbs to use for medicine, how to prepare them, and how to
 In gathering the herbs, in preparing them, and in administering the medicine, as much faith was held in prayer as in the actual effect of the medicine. Usually about eight persons worked together in making medicine, and there were forms of prayer and incantations to attend each stage of the process. Four attended to the incantations and four to the preparation of the herbs.
 
 ===Chinese===
-采集药草、炮制药草、施用药剂，每一个环节，人们对祈祷的信靠，不亚于对药石实效的信靠。制药通常由八人左右合力进行，过程的第一阶段都有相应的祷文和咒仪。四人司咒仪，四人司药草的炮制。
+采集药草、炮制药草、施用药剂，每一个环节，人们对祈祷的信靠，不亚于对药石实效的信靠。制药通常由八人左右合力进行，过程的每一阶段都有相应的祷文和咒仪。四人司咒仪，四人司药草的炮制。
 
 ===Original===
 Some of the Indians were skilled in cutting out bullets, arrowheads, and other missiles with which warriors were wounded. I myself have done much of this, using a common dirk or butcher knife.7

@@ -10,7 +10,7 @@ June 1, 1593
 ===Chinese===
 1593 年 6 月 1 日
 
-「她是古往今来最可赞叹的一位贵妇：所以，博士先生，倘蒙您赏脸，容我们一睹那位绝世无双的夫人，我们必将感念您的大德。」
+「*She was the admirablest lady that ever lived: therefore, Master Doctor, if you will do us that favor, as to let us see that peerless dame, we should think ourselves much beholding unto you.*（英语，马洛《浮士德博士的悲剧》：她是古往今来最可赞叹的一位贵妇：所以，博士先生，倘蒙您赏脸，容我们一睹那位绝世无双的夫人，我们必将感念您的大德。）」
 
 ===Original===
 There was a double wedding some two weeks later in the chapel at Longaville: and each marriage appears to have been happy enough.
@@ -36,7 +36,7 @@ That is as it may have been: at all events, it is with this Lord Pevensey, at th
 
 ### I / I
 
-Of Greatness Intimately Viewed / 近观伟大
+#### Of Greatness Intimately Viewed / 近观伟大
 
 ===Original===
 “Ah, but they are beyond praise,” said Cynthia Allonby, enraptured, “and certainly you should have presented them to the Queen.”
@@ -162,7 +162,7 @@ Cynthia let him talk. She was just a little afraid of his self-confidence, and o
 
 ### II / II
 
-What Comes of Scribbling / 舞文弄墨的下场
+#### What Comes of Scribbling / 舞文弄墨的下场
 
 ===Original===
 Now when Pevensey had gone the room seemed darkened by the withdrawal of so much magnificence. Cynthia watched from the window as the tall earl rode away, with three handsomely clad retainers. Yes, George was very fine and admirable, no doubt of it: even so, there was relief in the reflection that for a month or two she was rid of him.
@@ -446,7 +446,7 @@ With buckles of the purest gold—”
 
 ### III / III
 
-Economics of Egeria / 埃格里娅的经济学
+#### Economics of Egeria / 埃格里娅的经济学
 
 ===Original===
 She sat quite still when Marlowe had gone.
@@ -480,7 +480,7 @@ But now the sun had set, and the room was growing quite dark. So Cynthia stood a
 
 ### IV / IV
 
-Treats Philosophically of Breakage / 以哲学论碎裂
+#### Treats Philosophically of Breakage / 以哲学论碎裂
 
 ===Original===
 The door opened. Stalwart young Captain Edward Musgrave came with a lighted candle, which he placed carefully upon the table in the room’s centre.

@@ -36,7 +36,7 @@ Thus, for instance, there were Mr. H. G. Wells and others, who thought that scie
 Then there was the opposite school. There was Mr. Edward Carpenter, who thought we should in a very short time return to Nature, and live simply and slowly as the animals do. And Edward Carpenter was followed by James Pickie, D.D. (of Pocohontas College), who said that men were immensely improved by grazing, or taking their food slowly and continuously, after the manner of cows. And he said that he had, with the most encouraging results, turned city men out on all fours in a field covered with veal cutlets. Then Tolstoy and the Humanitarians said that the world was growing more merciful, and therefore no one would ever desire to kill. And Mr. Mick not only became a vegetarian, but at length declared vegetarianism doomed ("shedding," as he called it finely, "the green blood of the silent animals"), and predicted that men in a better age would live on nothing but salt. And then came the pamphlet from Oregon (where the thing was tried), the pamphlet called Why Should Salt Suffer? and there was more trouble.
 
 ===Chinese===
-接着是另一个相反的学派。有爱德华·卡本特先生（Edward Carpenter），认为我们不久便会回归自然，像动物那样简单而缓慢地生活。卡本特之后，又来了波卡洪塔斯学院（Pocohontas College）的詹姆斯·皮基博士（神学博士）（James Pickie, D.D.），他声称人一旦像牛那样吃草——即缓慢而持续地进食——便大有长进。他还说自己曾把城里人放到一块铺满小牛肉片的田野里，让他们四肢着地爬行，结果最令人鼓舞。随后托尔斯泰（Tolstoy）和人道主义者们宣称世界正变得愈发仁慈，因此再无人会有杀戮之心。而米克先生（Mr. Mick）不仅成了素食者，最终更宣告素食主义注定灭亡（他用了个漂亮的说法，称其为"使沉默的动物们流出绿色的血"），并预言在一个更美好的时代，人将只靠盐为生。紧接着又冒出了一本从俄勒冈（Oregon，据说在那儿做过实验）传来小册子，题为《盐为何要受苦？》（Why Should Salt Suffer?），于是又生出更多的麻烦。
+接着是另一个相反的学派。有爱德华·卡本特先生（Edward Carpenter），认为我们不久便会回归自然，像动物那样简单而缓慢地生活。卡本特之后，又来了波卡洪塔斯学院（Pocohontas College）的詹姆斯·皮基博士（神学博士）（James Pickie, D.D.），他声称人一旦像牛那样吃草——即缓慢而持续地进食——便大有长进。他还说自己曾把城里人放到一块铺满小牛肉片的田野里，让他们四肢着地爬行，结果最令人鼓舞。随后托尔斯泰（Tolstoy）和人道主义者们宣称世界正变得愈发仁慈，因此再无人会有杀戮之心。而米克先生（Mr. Mick）不仅成了素食者，最终更宣告素食主义注定灭亡（他用了个漂亮的说法，称其为"使沉默的动物们流出绿色的血"），并预言在一个更美好的时代，人将只靠盐为生。紧接着又冒出了一本从俄勒冈（Oregon，据说在那儿做过实验）传来的小册子，题为《盐为何要受苦？》（Why Should Salt Suffer?），于是又生出更多的麻烦。
 
 ===Original===
 And on the other hand, some people were predicting that the lines of kinship would become narrower and sterner. There was Mr. Cecil Rhodes, who thought that the one thing of the future was the British Empire, and that there would be a gulf between those who were of the Empire and those who were not, between the Chinaman in Hong Kong and the Chinaman outside, between the Spaniard on the Rock of Gibraltar and the Spaniard off it, similar to the gulf between man and the lower animals. And in the same way his impetuous friend, Dr. Zoppi ("the Paul of Anglo-Saxonism"), carried it yet further, and held that, as a result of this view, cannibalism should be held to mean eating a member of the Empire, not eating one of the subject peoples, who should, he said, be killed without needless pain. His horror at the idea of eating a man in British Guiana showed how they misunderstood his stoicism who thought him devoid of feeling. He was, however, in a hard position; as it was said that he had attempted the experiment, and, living in London, had to subsist entirely on Italian organ-grinders. And his end was terrible, for just when he had begun, Sir Paul Swiller read his great paper at the Royal Society, proving that the savages were not only quite right in eating their enemies, but right on moral and hygienic grounds, since it was true that the qualities of the enemy, when eaten, passed into the eater. The notion that the nature of an Italian organ-man was irrevocably growing and burgeoning inside him was almost more than the kindly old professor could bear.
@@ -146,7 +146,7 @@ So the short government official looked at the coattails of the tall government 
 Two black dragons were walking backwards in front of him. Two black dragons were looking at him with evil eyes. The dragons were walking backwards it was true, but they kept their eyes fixed on him none the less. The eyes which he saw were, in truth, only the two buttons at the back of a frock-coat: perhaps some traditional memory of their meaningless character gave this half-witted prominence to their gaze. The slit between the tails was the nose-line of the monster: whenever the tails flapped in the winter wind the dragons licked their lips. It was only a momentary fancy, but the small clerk found it imbedded in his soul ever afterwards. He never could again think of men in frock-coats except as dragons walking backwards. He explained afterwards, quite tactfully and nicely, to his two official friends, that (while feeling an inexpressible regard for each of them) he could not seriously regard the face of either of them as anything but a kind of tail. It was, he admitted, a handsome tail—a tail elevated in the air. But if, he said, any true friend of theirs wished to see their faces, to look into the eyes of their soul, that friend must be allowed to walk reverently round behind them, so as to see them from the rear. There he would see the two black dragons with the blind eyes.
 
 ===Chinese===
-两条黑龙正在他面前倒退着行走。两条黑龙正以恶毒的眼睛盯着他。两条龙诚然在倒退，却依旧目不转睛地拿眼盯住他。他所看见的那一双眼睛，其实不过是 frock-coat（礼服）背后的两颗纽扣罢了：也许是某种世代相传的记忆——记得这两颗扣子毫无意义——赋予了这凝视一种痴愚的突出意味。两片后摆之间的开口便是怪物的鼻梁：每当后摆在冬风中拍动，那龙便舔一舔嘴唇。这不过是一闪而过的幻象，可那小书记官却发现，它从此永远嵌进了他的灵魂。此后他再也无法不把穿礼服的人想作倒着走的龙。事后他十分委婉、十分客气地向两位书记官朋友解释说：（虽然他对他们两位都怀有难以言表的敬意）他却无论如何也不能一本正经地把他们任何一人的脸，当作别的什么东西，而只能当作某种尾巴。他承认，那确是一条漂亮的尾巴——一条翘在空中的尾巴。可是他说，他们任何一位真正的朋友，若想看看他们的脸、看一看他们灵魂之窗的眼睛，那就得容许他恭恭敬敬地绕到他们身后，从背后去看他们。在那儿，他将看见两条瞎了眼的黑龙。
+两条黑龙正在他面前倒退着行走。两条黑龙正以恶毒的眼睛盯着他。两条龙诚然在倒退，却依旧目不转睛地拿眼盯住他。他所看见的那一双眼睛，其实不过是礼服（frock-coat）背后的两颗纽扣罢了：也许是某种世代相传的记忆——记得这两颗扣子毫无意义——赋予了这凝视一种痴愚的突出意味。两片后摆之间的开口便是怪物的鼻梁：每当后摆在冬风中拍动，那龙便舔一舔嘴唇。这不过是一闪而过的幻象，可那小书记官却发现，它从此永远嵌进了他的灵魂。此后他再也无法不把穿礼服的人想作倒着走的龙。事后他十分委婉、十分客气地向两位书记官朋友解释说：（虽然他对他们两位都怀有难以言表的敬意）他却无论如何也不能一本正经地把他们任何一人的脸，当作别的什么东西，而只能当作某种尾巴。他承认，那确是一条漂亮的尾巴——一条翘在空中的尾巴。可是他说，他们任何一位真正的朋友，若想看看他们的脸、看一看他们灵魂之窗的眼睛，那就得容许他恭恭敬敬地绕到他们身后，从背后去看他们。在那儿，他将看见两条瞎了眼的黑龙。
 
 ===Original===
 But when first the two black dragons sprang out of the fog upon the small clerk, they had merely the effect of all miracles—they changed the universe. He discovered the fact that all romantics know—that adventures happen on dull days, and not on sunny ones. When the chord of monotony is stretched most tight, then it breaks with a sound like song. He had scarcely noticed the weather before, but with the four dead eyes glaring at him he looked round and realised the strange dead day.
@@ -236,7 +236,7 @@ The pale young man reflected conscientiously for some minutes, and then said—
 "I admit I can't make him out," resumed Barker, abstractedly; "he never opens his mouth without saying something so indescribably half-witted that to call him a fool seems the very feeblest attempt at characterisation. But there's another thing about him that's rather funny. Do you know that he has the one collection of Japanese lacquer in Europe? Have you ever seen his books? All Greek poets and medieval French and that sort of thing. Have you ever been in his rooms? It's like being inside an amethyst. And he moves about in all that and talks like—like a turnip."
 
 ===Chinese===
-"我承认我也摸不透他，"巴克心不在焉地接着说，"他一开口，说出来的话就蠢得无法形容，以至于管他叫傻瓜，都像是给人物下定义时最软弱无力的一次尝试。可他身上还有件事挺古怪。你知不知道，全欧洲数一数二的日本漆器收藏就在他手里？你见过他的藏书没有？全是希腊诗人和中世纪法文那一类。你进过他的屋子吗？那简直像是待在一块紫水晶里头。可他置身于这一切之中，开口却像——像一棵萝卜。"
+"我承认我也摸不透他，"巴克心不在焉地接着说，"他一开口，说出来的话就蠢得无法形容，以至于管他叫傻瓜，都像是给人物下定义时最软弱无力的一次尝试。可他身上还有件事挺古怪。你知不知道，全欧洲独一份的日本漆器收藏就在他手里？你见过他的藏书没有？全是希腊诗人和中世纪法文那一类。你进过他的屋子吗？那简直像是待在一块紫水晶里头。可他置身于这一切之中，开口却像——像一棵萝卜。"
 
 ===Original===
 "Well, damn all books. Your blue books as well," said the ingenuous Mr. Lambert, with a friendly simplicity. "You ought to understand such things. What do you make of him?"
@@ -772,8 +772,6 @@ And with a pleasant smile he finished his coffee and rose, bowing profoundly, pa
 ===Chinese===
 他带着和悦的微笑喝完咖啡，站起身来，深深一鞠躬，便走入了雾中——雾又变得浓重而阴沉了。三天之后，他们听说他已在苏荷区（Soho）的一处寓所里安然辞世。
 
----
-
 ===Original===
 Drowned somewhere else in the dark sea of fog was a little figure shaking and quaking, with what might at first sight have seemed terror or ague: but which was really that strange malady, a lonely laughter. He was repeating over and over to himself with a rich accent—"But speaking in the interests of the public.…";
 
@@ -876,7 +874,7 @@ Again there was a silence, and then Lambert said—
 "It is very simple," replied the other. "Hitherto it was the ruin of a joke that people did not see it. Now it is the sublime victory of a joke that people do not see it. Humour, my friends, is the one sanctity remaining to mankind. It is the one thing you are thoroughly afraid of. Look at that tree."
 
 ===Chinese===
-"很简单，"对方答道。"从前，一个笑话之所以完蛋，是因为人们看出了它。如今，一个笑话之所以赢得了崇高的胜利，正是因为人们看不出它。幽默，我的朋友们，是人类仅存的一桩圣事。它是你们唯一深怀恐惧的东西。且看那棵树。"
+"很简单，"对方答道。"从前，一个笑话之所以完蛋，是因为人们看不出它。如今，一个笑话之所以赢得了崇高的胜利，也正是因为人们看不出它。幽默，我的朋友们，是人类仅存的一桩圣事。它是你们唯一深怀恐惧的东西。且看那棵树。"
 
 ===Original===
 His interlocutors looked vaguely towards a beech that leant out towards them from the ridge of the hill.
@@ -1326,7 +1324,7 @@ He passed swiftly up a street in the neighbourhood of Notting Hill, when suddenl
 The King was a kindhearted man, and very fond of children, like all people who are fond of the ridiculous.
 
 ===Chinese===
-他快步走过诺丁山（Notting Hill）附近的一条街，忽然感到一个硬邦邦的东西顶进了自己的马甲。他停下，举起单片眼镜，看见一个男孩，手持木剑、头戴纸折的三只角帽，脸上带着那种又敬畏又得意的神情——一个孩子狠狠打中了谁之后，打量自己杰作时正是这种神情。国王若有所思地端详了袭击者好一阵，慢慢从胸前的口袋里掏出一个笔记本。
+他快步走过诺丁山（Notting Hill）附近的一条街，忽然感到一个硬邦邦的东西顶进了自己的马甲。他停下，举起单片眼镜，看见一个男孩，手持木剑、头戴纸折的三角帽，脸上带着那种又敬畏又得意的神情——一个孩子狠狠打中了谁之后，打量自己杰作时正是这种神情。国王若有所思地端详了袭击者好一阵，慢慢从胸前的口袋里掏出一个笔记本。
 
 "我有几份笔记，"他说，"是给我的临终遗言用的；"他翻动着纸页。"政治暗杀用的临终遗言；同上，若凶手是旧友——嗯，嗯。死于被伤害的丈夫之手的临终遗言（忏悔版）。同上（愤世版）。我拿不准哪一篇正合眼前这情形……"
 
@@ -1407,7 +1405,7 @@ The King paused, visibly affected, but collecting himself, resumed once more.
 —to quote the words of a little-known poet who was a friend of my youth? I have resolved, as I have said, so far as possible, to preserve the eyes of policemen and omnibus conductors in their present dreamy state. For what is a state without dreams? And the remedy I propose is as follows:—
 
 ===Chinese===
-"我相信，至少你们当中很少有人需要我赘述这些传说的崇高起源。你们各区的名字本身就是明证。只要哈默史密斯（Hammersmith）仍叫哈默史密斯，它的人民便活在那位原始英雄——铁匠（the Blacksmith）——的荫庇之下。正是他率领大马路（the Broadway）的平民投入战斗，把肯辛顿的骑士们一路驱赶，终于在那处地方把他们击溃——为了纪念败方贵族所流的最好的血，那地方至今仍叫肯辛顿戈（Kensington Gore）。哈默史密斯的人不会忘记：'肯辛顿'这名字本身，正是出自他们那位英雄之口。因为战后召开了盛大的和解宴会，那些傲慢的寡头不肯与大马路的人们一同唱歌（这些歌至今仍带着粗犷而通俗的风味），伟大的共和派领袖便以其粗豪的幽默说出了那句铭刻在他纪念碑上、以金字书写的话：'会唱歌却不肯唱的小鸟儿，须得逼着它唱。'从此以后，东方的骑士们便被称作'坎辛'（Cansings）或'肯辛'（Kensings）。可你们也有伟大的记忆啊，肯辛顿的男儿们！你们证明了自己会唱，而且唱的是雄壮的战歌。即便在肯辛顿戈那阴沉的一天之后，历史也不会忘记那三位骑士——他们掩护你们从海德公园（Hyde Park，此名正得自你们曾躲藏于此）狼狈撤退，骑士桥（Knightsbridge）正是以这三位骑士命名。历史也不会忘记你们重新崛起的那一天——在灾祸的烈火中淬炼过，洗净了寡头式的腐朽——那一天你们手持长剑，把哈默史密斯帝国一英里一英里地击退，把它扫过它自家的大马路，终于在这一场旷日持久、血流成河的战役中将它击溃，连猛禽都在那里留下了名字。人们以冷峻的反讽，称之为雷文斯考特（the Ravenscourt）。我希望自己并未触伤贝斯沃特的爱国心，也未曾冒犯布朗普顿（Brompton）那更为孤傲的自尊，或任何其他历史古镇的情怀——我所以特举这两个例子，并非因为它们比别人更辉煌，部分是出于个人渊源（我本人便是骑士桥那三位英雄中一位的后裔），部分是因为我自觉不过是个业余的考据家，不敢妄议那些更遥远、更神秘的时空。两位如哈格教授（Professor Hugg）与威廉·威士忌爵士（Sir William Whisky）这般的人物，尚且就'诺丁山究竟是坚果山（Nutting Hill，暗指昔日覆盖其上、今已不存的茂林），还是 Nothing-ill 的讹写（意指古人视之为人间乐园）'争执不下——这种问题，岂是我所能裁断的。当一位波德金斯（Podkins）与一位乔西（Jossy）都坦承自己拿不准西肯辛顿（West Kensington）的疆界（据说以牛血画成）时，我自认怀有同样的疑惑，也不必羞愧。请诸位容我就此打住历史，转而以你们的鼓励助我一臂，共济眼下所面对的难题。难道这伦敦各镇的古风，竟要就此消亡？难道我们的公共马车售票员与警察，要彻底丧失我们时常在他们眼中见到的那种光——那种梦一般的光，那种——
+"我相信，至少你们当中很少有人需要我赘述这些传说的崇高起源。你们各区的名字本身就是明证。只要哈默史密斯（Hammersmith）仍叫哈默史密斯，它的人民便活在那位原始英雄——铁匠（the Blacksmith）——的荫庇之下。正是他率领大马路（the Broadway）的平民投入战斗，把肯辛顿的骑士们一路驱赶，终于在那处地方把他们击溃——为了纪念败方贵族所流的最好的血，那地方至今仍叫肯辛顿戈（Kensington Gore）。哈默史密斯的人不会忘记：'肯辛顿'这名字本身，正是出自他们那位英雄之口。因为战后召开了盛大的和解宴会，那些傲慢的寡头不肯与大马路的人们一同唱歌（这些歌至今仍带着粗犷而通俗的风味），伟大的共和派领袖便以其粗豪的幽默说出了那句铭刻在他纪念碑上、以金字书写的话：'会唱歌却不肯唱的小鸟儿，须得逼着它唱。'从此以后，东方的骑士们便被称作'坎辛'（Cansings）或'肯辛'（Kensings）。可你们也有伟大的记忆啊，肯辛顿的男儿们！你们证明了自己会唱，而且唱的是雄壮的战歌。即便在肯辛顿戈那阴沉的一天之后，历史也不会忘记那三位骑士——他们掩护你们从海德公园（Hyde Park，此名正得自你们曾躲藏于此）狼狈撤退，骑士桥（Knightsbridge）正是以这三位骑士命名。历史也不会忘记你们重新崛起的那一天——在灾祸的烈火中淬炼过，洗净了寡头式的腐朽——那一天你们手持长剑，把哈默史密斯帝国一英里一英里地击退，把它扫过它自家的大马路，终于在这一场旷日持久、血流成河的战役中将它击溃，连猛禽都在那里留下了名字。人们以冷峻的反讽，称之为雷文斯考特（the Ravenscourt）。我希望自己并未触伤贝斯沃特的爱国心，也未曾冒犯布朗普顿（Brompton）那更为孤傲的自尊，或任何其他历史古镇的情怀——我所以特举这两个例子，并非因为它们比别人更辉煌，部分是出于个人渊源（我本人便是骑士桥那三位英雄中一位的后裔），部分是因为我自觉不过是个业余的考据家，不敢妄议那些更遥远、更神秘的时空。两位如哈格教授（Professor Hugg）与威廉·威士忌爵士（Sir William Whisky）这般的人物，尚且就'诺丁山究竟是坚果山（Nutting Hill，暗指昔日覆盖其上、今已不存的茂林），还是'百无邪厄'（Nothing-ill）的讹写（意指古人视之为人间乐园）'争执不下——这种问题，岂是我所能裁断的。当一位波德金斯（Podkins）与一位乔西（Jossy）都坦承自己拿不准西肯辛顿（West Kensington）的疆界（据说以牛血画成）时，我自认怀有同样的疑惑，也不必羞愧。请诸位容我就此打住历史，转而以你们的鼓励助我一臂，共济眼下所面对的难题。难道这伦敦各镇的古风，竟要就此消亡？难道我们的公共马车售票员与警察，要彻底丧失我们时常在他们眼中见到的那种光——那种梦一般的光，那种——
 
 '古老、哀伤、遥远的事物，					
 					以及久远的战役'
@@ -1426,7 +1424,7 @@ The members of the Society for the Recovery of London Antiquities rose in an ind
 
 说到这里，国王以手帕掩面，匆匆走下讲台，情难自禁。
 
-伦敦古物搜求会的会员们站起身来，陷入一种难以言状的茫然。有些人因义愤而涨紫了脸；少数有学问的因大笑而涨紫了脸；绝大多数只觉脑中一片空白。流传下来的一种说法是：有一张灼着湛蓝双眼的苍白的脸，始终凝望着讲台者；散场之后，一个红发男孩奔出了大厅。
+伦敦古物搜求会的会员们站起身来，陷入一种难以言状的茫然。有些人因义愤而涨紫了脸；少数有学问的因大笑而涨紫了脸；绝大多数只觉脑中一片空白。流传下来的一种说法是：有一张灼着湛蓝双眼的苍白的脸，始终凝望着演讲者；散场之后，一个红发男孩奔出了大厅。
 
 ## II. The Council of the Provosts / 第二章 区督议会
 
@@ -2138,7 +2136,7 @@ King Auberon got up absently.
 
 "你说的话有几分道理，"他说，"你似乎动过脑筋，年轻人。"
 
-"不过是凭感觉罢了，陛下，"区督答道。"我同别人一样，出生在大地上某一个地点，我爱它，因为我在那里玩过孩童的游戏，在那里坠入爱河，在那里与友人彻夜长谈——那样的夜，是诸神之夜。我感受着这个谜。这些小小的花园，我们在其中倾诉过爱情。这些街道，我们从上面抬出过我们的死者。它们为什么就该平庸？为什么就该可笑？凭什么说一根邮筒不富诗意就是荒诞——曾有整整一年，每当我看见一只红色邮筒映着某条街上黄色的傍晚，我便被某种比悲伤或欢乐更有力的东西攫住，那力量，其奥秘只归上帝所知？凭什么有人一说出'诺丁山的事业'，就能博得一阵哄笑？——那诺丁山，有成千上万不灭的灵魂，在希望与恐惧的交替中熊熊燃烧。"
+"不过是凭感觉罢了，陛下，"区督答道。"我同别人一样，出生在大地上某一个地点，我爱它，因为我在那里玩过孩童的游戏，在那里坠入爱河，在那里与友人彻夜长谈——那样的夜，是诸神之夜。我感受着这个谜。这些小小的花园，我们在其中倾诉过爱情。这些街道，我们从上面抬出过我们的死者。它们为什么就该平庸？为什么就该可笑？凭什么说一根邮筒富有诗意就是荒诞——曾有整整一年，每当我看见一只红色邮筒映着某条街上黄色的傍晚，我便被某种比悲伤或欢乐更有力的东西攫住，那力量，其奥秘只归上帝所知？凭什么有人一说出'诺丁山的事业'，就能博得一阵哄笑？——那诺丁山，有成千上万不灭的灵魂，在希望与恐惧的交替中熊熊燃烧。"
 
 ===Original===
 Auberon was flicking dust off his sleeve with quite a new seriousness on his face, distinct from the owlish solemnity which was the pose of his humour.
@@ -2718,7 +2716,7 @@ He stepped to the counter with a depression which he rapidly conquered as he add
 "I am glad to hear it," replied Wayne. "I confess that I feared for my military schemes the awful innocence of your profession. How, I thought to myself, will this man, used only to the wooden swords that give pleasure, think of the steel swords that give pain? But I am at least partly reassured. Your tone suggests to me that I have at least the entry of a gate of your fairyland—the gate through which the soldiers enter, for it cannot be denied—I ought, sir, no longer to deny, that it is of soldiers that I come to speak. Let your gentle employment make you merciful towards the troubles of the world. Let your own silvery experience tone down our sanguine sorrows. For there is war in Notting Hill."
 
 ===Chinese===
-"听你这么说，我就放心了，"韦恩答道，"我承认，我曾为我那些军事方案担心过，怕的就是你这一行那种骇人的天真。我暗自思忖：这个人，一向只习惯给人快乐的木剑，会怎样看待那给人痛苦的钢剑呢？可我如今至少略略宽心。你这话的口气告诉我，我至少摸到了你那仙乡的一道门——士兵们从那道门进来，因为无可否认——先生，我也不该再否认——我来正是要谈谈士兵的事。愿你这温柔的营生，使你对世上的苦难心怀怜悯。愿你那段银铃般的经历，冲淡我们这些血色斑斓的悲哀。因为诺丁山要打仗了。"
+"听你这么说，我就放心了，"韦恩答道，"我承认，我曾为我那些军事方案担心过，怕的就是你这一行那种骇人的天真。我暗自思忖：这个人，一向只习惯给人快乐的木剑，会怎样看待那给人痛苦的钢剑呢？可我如今至少略略宽心。你这话的口气告诉我，我至少摸到了你那仙乡的一道门——士兵们从那道门进来，因为无可否认——先生，我也不该再否认——我来正是要谈谈士兵的事。愿你这温柔的营生，使你对世上的苦难心怀怜悯。愿你那段鬓白如银的阅历，冲淡我们这些血色斑斓的悲哀。因为诺丁山要打仗了。"
 
 ===Original===
 The little toyshop keeper sprang up suddenly, slapping his fat hands like two fans on the counter.
@@ -2877,8 +2875,6 @@ Mr. Turnbull looked at the other for a moment, then hesitated, and then sat down
 
 ===Chinese===
 特恩布尔先生看了对方一会儿，犹豫了一下，然后在积木旁、在那陌生人身边坐下。他这一坐便是七个钟头没有起来——直到天亮。
-
----
 
 ===Original===
 The headquarters of Provost Adam Wayne and his Commander-in-Chief consisted of a small and somewhat unsuccessful milk-shop at the corner of Pump Street. The blank white morning had only just begun to break over the blank London buildings when Wayne and Turnbull were to be found seated in the cheerless and unswept shop. Wayne had something feminine in his character; he belonged to that class of persons who forget their meals when anything interesting is in hand. He had had nothing for sixteen hours but hurried glasses of milk, and, with a glass standing empty beside him, he was writing and sketching and dotting and crossing out with inconceivable rapidity with a pencil and a piece of paper. Turnbull was of that more masculine type in which a sense of responsibility increases the appetite, and with his sketch-map beside him he was dealing strenuously with a pile of sandwiches in a paper packet, and a tankard of ale from the tavern opposite, whose shutters had just been taken down. Neither of them spoke, and there was no sound in the living stillness except the scratching of Wayne's pencil and the squealing of an aimless-looking cat. At length Wayne broke the silence by saying—
@@ -3408,8 +3404,6 @@ And he went out of the room before anyone else could stir.
 
 他趁着别人还没来得及动弹，便走出了房间。
 
----
-
 ===Original===
 Forty workmen, a hundred Bayswater Halberdiers, two hundred from South, and three from North Kensington, assembled at the foot of Holland Walk and marched up it, under the general direction of Barker, who looked flushed and happy in full dress. At the end of the procession a small and sulky figure lingered like an urchin. It was the King.
 
@@ -3458,7 +3452,7 @@ The King watched the tail of the retreating regiment with a look of genuine depr
 It took about an hour to erect in Holland Lane the monarch's simple repast, during which time he walked up and down and whistled, but still with an unaffected air of gloom. He had really been done out of a pleasure he had promised himself, and had that empty and sickened feeling which a child has when disappointed of a pantomime. When he and the equerry had sat down, however, and consumed a fair amount of dry champagne, his spirits began mildly to revive.
 
 ===Chinese===
-在荷兰巷（Holland Lane）支起这位君主那顿简朴的便餐，前后花了大约一个钟头；这期间他来回踱着、吹着口哨，却仍带着一种不假掩饰的郁色。他确乎被夺去了一桩他指望着的乐事，心里头有一种空落落的、败兴的感觉，正如一个孩子因一场哑剧落空而失望时的那种感觉。然而，等他和副官坐了下来，灌下相当份量的纯香槟之后，他的兴致便微微地回升了。
+在荷兰巷（Holland Lane）支起这位君主那顿简朴的便餐，前后花了大约一个钟头；这期间他来回踱着、吹着口哨，却仍带着一种不假掩饰的郁色。他确乎被夺去了一桩他指望着的乐事，心里头有一种空落落的、败兴的感觉，正如一个孩子因一场哑剧落空而失望时的那种感觉。然而，等他和副官坐了下来，灌下相当份量的干香槟之后，他的兴致便微微地回升了。
 
 ===Original===
 "Things take too long in this world," he said. "I detest all this Barkerian business about evolution and the gradual modification of things. I wish the world had been made in six days, and knocked to pieces again in six more. And I wish I had done it. The joke's good enough in a broad way, sun and moon and the image of God, and all that, but they keep it up so damnably long. Did you ever long for a miracle, Bowler?"
@@ -3488,7 +3482,7 @@ The wind blew round them as they sat at their little table, with its white cloth
 "Yesterday I thought that something next door to a really entertaining miracle might happen to me before I went to amuse the worms. To see that red-haired maniac waving a great sword, and making speeches to his incomparable followers, would have been a glimpse of that Land of Youth from which the Fates shut us out. I had planned some quite delightful things. A Congress of Knightsbridge with a treaty, and myself in the chair, and perhaps a Roman triumph, with jolly old Barker led in chains. And now these wretched prigs have gone and stamped out the exquisite Mr. Wayne altogether, and I suppose they will put him in a private asylum somewhere in their damned humane way. Think of the treasures daily poured out to his unappreciative keeper! I wonder whether they would let me be his keeper. But life is a vale. Never forget at any moment of your existence to regard it in the light of a vale. This graceful habit, if not acquired in youth—"
 
 ===Chinese===
-"昨天我还以为，在我去给虫子逗乐之前，说不定会有一桩近乎真正有趣的神迹落到我头上。眼看那个红发疯子挥舞一柄大剑，向他那群举世无双的追随者发表演说——那该是青春之国的一瞥，而命运之神偏把我们关在青春之国之外。我盘算过一些相当赏心乐事。一场骑士桥的会议，外加一项条约，本人坐在主席位上，也许再来一场罗马式的凯旋式，快活的詹姆斯·巴克戴着锁链被牵进来。可如今这帮可恶的道学先生跑去把那位精致的韦恩先生整个儿踏灭了，我想他们会以他们那该死的人道方式，把他塞进某个私家疯人院去。想想那些每日倾注在他那不懂领情的看护面前的珍宝吧！不知他们肯不肯让我当他的看护。可人生是一道山谷。你此生任何一刻，都别忘记把它视作一道山谷。这一优雅的习惯若非在少年时养成——"
+"昨天我还以为，在我去给虫子逗乐之前，说不定会有一桩近乎真正有趣的神迹落到我头上。眼看那个红发疯子挥舞一柄大剑，向他那群举世无双的追随者发表演说——那该是青春之国的一瞥，而命运之神偏把我们关在青春之国之外。我盘算过一些相当赏心的乐事。一场骑士桥的会议，外加一项条约，本人坐在主席位上，也许再来一场罗马式的凯旋式，快活的詹姆斯·巴克戴着锁链被牵进来。可如今这帮可恶的道学先生跑去把那位精致的韦恩先生整个儿踏灭了，我想他们会以他们那该死的人道方式，把他塞进某个私家疯人院去。想想那些每日倾注在他那不懂领情的看护面前的珍宝吧！不知他们肯不肯让我当他的看护。可人生是一道山谷。你此生任何一刻，都别忘记把它视作一道山谷。这一优雅的习惯若非在少年时养成——"
 
 ===Original===
 The King stopped, with his cigar lifted, for there had slid into his eyes the startled look of a man listening. He did not move for a few moments; then he turned his head sharply towards the high, thin, and lath-like paling which fenced certain long gardens and similar spaces from the lane. From behind it there was coming a curious scrambling and scraping noise, as of a desperate thing imprisoned in this box of thin wood. The King threw away his cigar, and jumped on to the table. From this position he saw a pair of hands hanging with a hungry clutch on the top of the fence. Then the hands quivered with a convulsive effort, and a head shot up between them—the head of one of the Bayswater Town Council, his eyes and whiskers wild with fear. He swung himself over, and fell on the other side on his face, and groaned openly and without ceasing. The next moment the thin, taut wood of the fence was struck as by a bullet, so that it reverberated like a drum, and over it came tearing and cursing, with torn clothes and broken nails and bleeding faces, twenty men at one rush. The King sprang five feet clear off the table on to the ground. The moment after the table was flung over, sending bottles and glasses flying, and the debris was literally swept along the ground by that stream of men pouring past, and Bowler was borne along with them, as the King said in his famous newspaper article, "like a captured bride." The great fence swung and split under the load of climbers that still scaled and cleared it. Tremendous gaps were torn in it by this living artillery; and through them the King could see more and more frantic faces, as in a dream, and more and more men running. They were as miscellaneous as if someone had taken the lid off a human dustbin. Some were untouched, some were slashed and battered and bloody, some were splendidly dressed, some tattered and half naked, some were in the fantastic garb of the burlesque cities, some in the dullest modern dress. The King stared at all of them, but none of them looked at the King. Suddenly he stepped forward.
@@ -3498,7 +3492,7 @@ The King stopped, with his cigar lifted, for there had slid into his eyes the st
 "Beaten," said the politician—"beaten all to hell!" And he plunged past with nostrils shaking like a horse's, and more and more men plunged after him.
 
 ===Chinese===
-国王住了口，雪茄擎在半空——他眼里掠过一种倾听者受惊的神情。他僵了几息没动；接着猛地把头转向那道高高的、薄薄的、板条似的栅栏——那栅栏把一块块狭长的花园和类似的空地与巷子隔开。栅栏后头传来一阵古怪的攀爬抓挠之声，像是一件绝望的东西被关在这个薄板箱子里挣命。国王扔掉雪茄，跳上桌子。从这上面他看见一双手，饥饿地抠住栅栏的顶端。接着那双手一阵痉挛似的使力一颤，一颗脑袋从两手之间蹿了上来——那是贝斯沃特市议会一位议员的脑袋，他的眼睛和络腮胡因恐惧而散乱。他翻身而过，摔到另一侧，脸着地，毫不掩饰地、不住地呻吟。紧接着，栅栏那绷紧的薄板被像子弹似的一击，嗡嗡地震响如鼓，二十个人一涌而过，撕着衣裳、断着指甲、流着血脸，破口大骂地翻了过来。国王从桌上一跃五英尺，跳到地上。紧接着桌子被掀翻，酒瓶酒杯乱飞，那群人涌过，把残骸简直是从地面上一路扫走，鲍勒也被他们裹挟着带走了——正如国王在他那篇著名的报纸文章里所说，"像一个被掳的新娘"。那道大栅栏在还在攀越的攀登者的重压下摇晃、开裂。这一门门活的炮弹在它上面撕开一个个巨大的口子；透过口子，国王像在梦里一样，看见一张张愈发惊狂的脸，看见越来越多的人奔逃着。他们五花八门，活像有人掀开了一口人类的垃圾箱。有的毫发无损，有的被砍被砸、血肉模糊，有的盛装华服，有的衣衫褴褛、半身赤裸，有的穿着那些滑稽城邦的古怪装束，有的穿着最乏味不过的现代衣装。国王瞪着他们全体，却没有一个人看国王一眼。忽然他跨上一步。
+国王住了口，雪茄擎在半空——他眼里掠过一种倾听者受惊的神情。他僵了几息没动；接着猛地把头转向那道高高的、薄薄的、板条似的栅栏——那栅栏把一块块狭长的花园和类似的空地与巷子隔开。栅栏后头传来一阵古怪的攀爬抓挠之声，像是一件绝望的东西被关在这个薄板箱子里挣命。国王扔掉雪茄，跳上桌子。从这上面他看见一双手，饥饿地抠住栅栏的顶端。接着那双手一阵痉挛似的使力一颤，一颗脑袋从两手之间蹿了上来——那是贝斯沃特市议会一位议员的脑袋，他的眼睛和络腮胡因恐惧而散乱。他翻身而过，摔到另一侧，脸着地，毫不掩饰地、不住地呻吟。紧接着，栅栏那绷紧的薄板被像子弹似的一击，嗡嗡地震响如鼓，二十个人一涌而过，撕着衣裳、断着指甲、脸上流着血，破口大骂地翻了过来。国王从桌上一跃五英尺，跳到地上。紧接着桌子被掀翻，酒瓶酒杯乱飞，那群人涌过，把残骸简直是从地面上一路扫走，鲍勒也被他们裹挟着带走了——正如国王在他那篇著名的报纸文章里所说，"像一个被掳的新娘"。那道大栅栏在还在攀越的攀登者的重压下摇晃、开裂。这一门门活的炮弹在它上面撕开一个个巨大的口子；透过口子，国王像在梦里一样，看见一张张愈发惊狂的脸，看见越来越多的人奔逃着。他们五花八门，活像有人掀开了一口人类的垃圾箱。有的毫发无损，有的被砍被砸、血肉模糊，有的盛装华服，有的衣衫褴褛、半身赤裸，有的穿着那些滑稽城邦的古怪装束，有的穿着最乏味不过的现代衣装。国王瞪着他们全体，却没有一个人看国王一眼。忽然他跨上一步。
 
 "詹姆斯·巴克，"他说，"这都是怎么回事？"
 
@@ -3924,7 +3918,7 @@ The Editor’s name was Hoskins, but the King called him Pally, which was an abb
 
 "这个，陛下，"霍斯金斯慢吞吞地说（他是个满面愁容、看着颇有绅士派头的人，生着一把乱蓬蓬的棕胡子）——"这个，陛下，我确是听到了些颇为古怪的事，可是我——"
 
-"你还会听到更多，"国王说，跳了几步一种黑人曳步舞。'你还会听到更多，我那位血肉横飞的保民官。你可知道我要为你做什么？"
+"你还会听到更多，"国王说，跳了几步一种黑人曳步舞。"你还会听到更多，我那位血肉横飞的保民官。你可知道我要为你做什么？"
 
 "不知道，陛下，"那位"帕拉第昂"茫然答道。
 
@@ -4000,7 +3994,7 @@ He contemplated it for some time, with his head on one side, and got up, with a 
 
 "韦恩的辉煌大捷。"
 
-"我看，"他抬起头，央求似的望着，一边吮着铅笔——"我看我们能不能写成'辉皇大捷'——'韦恩的辉皇大捷'（原文明为 alliteration 头韵 'Wayne's wonderful wictory'，故意把 victory 儿化作 wictory）？不，不成。要雅致，帕利，要雅致。有了。"
+"我看，"他抬起头，央求似的望着，一边吮着铅笔——"我看我们能不能写成'辉皇大捷'——'韦恩的辉皇大捷'（原文用头韵 'Wayne's wonderful wictory'，故意以伦敦土腔把 victory 写成 wictory）？不，不成。要雅致，帕利，要雅致。有了。"
 
 "韦恩获胜。
 
@@ -4008,7 +4002,7 @@ He contemplated it for some time, with his head on one side, and got up, with a 
 
 					路灯循其轨道，与巴克争战。"
 
-（这出自《旧约·士师记》"星宿从其轨道，与西西拉争战"的戏仿——到底还是我们那部优美的古英文《圣经》译本好啊。）我们还能说点什么？嗯，凡是叫老巴克窝火的都行；"他一边若有所思地用更小的字添道——
+"（这出自《旧约·士师记》'星宿从其轨道，与西西拉争战'的戏仿——到底还是我们那部优美的古英文《圣经》译本好啊。）我们还能说点什么？嗯，凡是叫老巴克窝火的都行；"他一边若有所思地用更小的字添道——
 
 "传闻将对巴克将军进行军法审判。"
 
@@ -4082,7 +4076,7 @@ The King made a note on his paper—
 
 "威尔逊先生之浪漫行径。"
 
-"可不是，"巴克说，"这叫人对自己说话咬字那点体面，多少没那么得意了。"（原文明为"对自己的 h 音（表示教养的吐字）没那么得意"，因威尔逊操伦敦土腔，把 h 音略去。）
+"可不是，"巴克说，"这叫人对自己说话咬字那点体面，多少没那么得意了。"（原文为"对自己的 h 音（表示教养的吐字）没那么得意"，因威尔逊操伦敦土腔，把 h 音略去。）
 
 ===Original===
 The King suddenly folded or crumpled up the paper, and put it in his pocket.
@@ -4132,7 +4126,7 @@ There was a silence for a few moments, and Barker lay back wearily in a chair. T
 
 巴克先生冷酷地一笑。
 
-"我亲爱的巴克，能告诉你这一点，颇令我快慰：我们已经丝毫不差地料到了你的建议。我们尽可能早地出动，去侦察那九个入口。不幸的是，当我们像一帮喝醉的苦力似的在黑暗里自相残杀之时，韦恩先生的朋友们却干得极卖力。离泵街三百码处，每一个入口都筑起了一道几乎与房屋齐高的街垒。我们赶到时，他们正在彭布里奇路那一段修最后的一道路障。"我们的错误，"他痛心地喊，把香烟摔在地上，"学到东西的，并不是我们。"
+"我亲爱的巴克，能告诉你这一点，颇令我快慰：我们已经丝毫不差地料到了你的建议。我们尽可能早地出动，去侦察那九个入口。不幸的是，当我们像一帮喝醉的苦力似的在黑暗里自相残杀之时，韦恩先生的朋友们却干得极卖力。离泵街三百码处，每一个入口都筑起了一道几乎与房屋齐高的街垒。我们赶到时，他们正在彭布里奇路那一段修最后的一道路障。我们的错误，"他痛心地喊，把香烟摔在地上，"学到东西的，并不是我们。"
 
 沉默了一会儿，巴克先生疲惫地向后靠在椅子里。编辑部那只钟在寂静中嘀嗒作响，走得一丝不苟。
 
@@ -4234,7 +4228,7 @@ Auberon put up his hand with indescribable grandeur.
 
 "那么，请您这边走，好吗？"O 连的连长说。
 
-"我一向很好，"平克先生说，"带路吧。
+"我一向很好，"平克先生说，"带路吧。"
 
 ## III. The Great Army of South Kensington / 第三章 南肯辛顿的大军
 
@@ -4270,7 +4264,7 @@ This also stopped abruptly. The next annotation at the side was almost undeciphe
 “As I passed them and came over the curve of Silver Street, I saw the blue cloudy masses of Barker’s men blocking the entrance to the high road like a sapphire smoke (good). The disposition of the allied troops, under the general management of Mr. Wilson, appears to be as follows: The Yellow army (if I may so describe the West Kensingtonians) lies, as I have said, in a strip along the ridge, its furthest point westward being the west side of Campden Hill Road, its furthest point eastward the beginning of Kensington Gardens. The Green army of Wilson lines the Notting Hill High Road itself from Queen’s Road to the corner of Pembridge Road, curving round the latter, and extending some three hundred yards up towards Westbourne Grove. Westbourne Grove itself is occupied by Barker of South Kensington. The fourth side of this rough square, the Queen’s Road side, is held by some of Buck’s Purple warriors.
 
 ===Chinese===
-"晨光在坎普登山（Campden Hill）那截峭立的边缘及其房屋锐利的阴影之上，略带倦意地向我眨了眨眼。在那一片突兀的黑纸板似的轮廓之下，要辨出颜色颇费了些工夫；但终于，我看见一抹褐黄色在昏暗里移动，我便知道，那是斯温登的西肯辛顿军的哨兵。他们被留作后备，沿着贝斯沃特路（Bayswater Road）上方那整道山脊排开。他们的营地与主力，驻在坎普登山那座大水塔（Waterworks Tower）之下。忘了说一句，那座水塔瞧着黑黝黝的。
+"晨光在坎普登山（Campden Hill）那截峭立的边缘及其房屋锐利的阴影之上，略带倦意地向我眨了眨眼。在那一片突兀的黑纸板似的轮廓之下，要辨出颜色颇费了些工夫；但终于，我看见一抹褐黄色在昏暗里移动，我便知道，那是斯温登的西肯辛顿军的守备队。他们被留作后备，沿着贝斯沃特路（Bayswater Road）上方那整道山脊排开。他们的营地与主力，驻在坎普登山那座大水塔（Waterworks Tower）之下。忘了说一句，那座水塔瞧着黑黝黝的。
 
 "我从他们身边经过，越过银街（Silver Street）的弯道，便看见巴克先生那些蓝莹莹的人马，像一团蓝宝石色的烟雾似的堵住了大路的入口（好）。盟军的部署，据我看是在威尔逊先生总揽之下，情形如下：黄军（姑且这样称呼西肯辛顿人罢）如我方才所言，呈一条带状沿山脊铺开，其最西端抵坎普登山公路（Campden Hill Road）西侧，最东端抵肯辛顿花园（Kensington Gardens）入口。威尔逊的绿军，则沿诺丁山高街本身一字排开，从王后街直到彭布里奇路拐角，再绕过后者，朝韦斯特伯恩格罗夫方向延伸约三百码。韦斯特伯恩格罗夫那一道，由南肯辛顿的巴克先生占据。这个大致方阵的第四边，即王后街那一边，由巴克的一部分紫衣武士把守。
 
@@ -4278,7 +4272,7 @@ This also stopped abruptly. The next annotation at the side was almost undeciphe
 “The whole resembles some ancient and dainty Dutch flowerbed. Along the crest of Campden Hill lie the golden crocuses of West Kensington. They are, as it were, the first fiery fringe of the whole. Northward lies our hyacinth Barker, with all his blue hyacinths. Round to the southwest run the green rushes of Wilson of Bayswater, and a line of violet irises (aptly symbolised by Mr. Buck) complete the whole. The argent exterior… (I am losing the style. I should have said ‘Curving with a whisk’ instead of merely ‘Curving.’ Also I should have called the hyacinths ‘sudden.’ I cannot keep this up. War is too rapid for this style of writing. Please ask office-boy to insert mots justes.)
 
 ===Chinese===
-"整个布阵，恰似一方古雅而精致的荷兰花圃。沿坎普登山山脊一字排开的，是西肯辛顿那些金黄色的番红花。它们可以说是全阵最外缘那一圈火热的镶边。北面是我们那位风信子巴克先生，带着他全部蓝色的风信子。向西南逶迤而去的，是贝斯沃特的威尔逊那一丛绿色的灯芯草，而一排紫罗兰色的鸢尾花（恰恰由巴克先生来象征，再贴切不过）为全阵收了尾。那银白的外缘……（我这股笔劲撑不住了。我方才应当写'嗖地一弯'，而不光是'一弯'。还有，我本该把那些风信子称作'猝然绽放的'。我撑不下去了。这种笔法跟不上打仗的速度。请叫茶房把'恰当的词'替我填上。）
+"整个布阵，恰似一方古雅而精致的荷兰花圃。沿坎普登山山脊一字排开的，是西肯辛顿那些金黄色的番红花。它们可以说是全阵最外缘那一圈火热的镶边。北面是我们那位风信子巴克先生，带着他全部蓝色的风信子。向西南逶迤而去的，是贝斯沃特的威尔逊那一丛绿色的灯芯草，而一排紫罗兰色的鸢尾花（恰恰由巴克来象征，再贴切不过）为全阵收了尾。那银白的外缘……（我这股笔劲撑不住了。我方才应当写'嗖地一弯'，而不光是'一弯'。还有，我本该把那些风信子称作'猝然绽放的'。我撑不下去了。这种笔法跟不上打仗的速度。请叫听差把'恰当的词'替我填上。）
 
 ===Original===
 “The truth is that there is nothing to report. That commonplace element which is always ready to devour all beautiful things (as the Black Pig in the Irish Mythology will finally devour the stars and gods); that commonplace element, as I say, has in its Black Piggish way devoured finally the chances of any romance in this affair; that which once consisted of absurd but thrilling combats in the streets, has degenerated into something which is the very prose of warfare—it has degenerated into a siege. A siege may be defined as a peace plus the inconvenience of war. Of course Wayne cannot hold out. There is no more chance of help from anywhere else than of ships from the moon. And if old Wayne had stocked his street with tinned meats till all his garrison had to sit on them, he couldn’t hold out for more than a month or two. As a matter of melancholy fact, he has done something rather like this. He has stocked his street with food until there must be uncommonly little room to turn round. But what is the good? To hold out for all that time and then to give in of necessity, what does it mean? It means waiting until your victories are forgotten, and then taking the trouble to be defeated. I cannot understand how Wayne can be so inartistic.
@@ -4382,7 +4376,7 @@ This also stopped abruptly. The next annotation at the side was almost undeciphe
 ===Chinese===
 "'兰伯特！'我说，'莫不是年轻的威尔弗里德·兰伯特（Wilfrid Lambert）——我的老朋友。'
 
-"'威尔弗里德·兰伯特正是他，'将军说，'从前是个"花花公子"；大鼻子、傻里傻气的家伙。这种人总会自告奋勇去参加这个那个的战争；而更妙的是，他往往干得还不赖。兰伯特就干得相当漂亮。西肯辛顿那帮黄衣兵，我一向看作全军最弱的一环；可他把他们出奇地拧成了一股绳，尽管他得听命于斯温登——那是一头驴。前两天夜里从彭布里奇路发起进攻时，他表现得极有胆量。'
+"'威尔弗里德·兰伯特正是他，'将军说，'从前是个"混迹城中的男人"；大鼻子、傻里傻气的家伙。这种人总会自告奋勇去参加这个那个的战争；而更妙的是，他往往干得还不赖。兰伯特就干得相当漂亮。西肯辛顿那帮黄衣兵，我一向看作全军最弱的一环；可他把他们出奇地拧成了一股绳，尽管他得听命于斯温登——那是一头驴。前两天夜里从彭布里奇路发起进攻时，他表现得极有胆量。'
 
 "'他表现的胆量比这还大，'我说，'他批评过我的幽默感。那才是他第一次上阵。'
 
@@ -4408,7 +4402,7 @@ This also stopped abruptly. The next annotation at the side was almost undeciphe
 “I don’t know why I have talked so much about this silly old Waterworks Tower, which at the very best was only a tremendous background. It was that, certainly, a sombre and awful landscape, against which our figures were relieved. But I think the real reason was, that there was in my own mind so sharp a transition from the tower of stone to the man of flesh. For what I saw first when I had shaken off, as it were, the shadow of the tower, was a man, and a man I knew.
 
 ===Chinese===
-"请恕我略带一点自吹自擂，可好？人人都喜欢一点自吹自擂——尤其当它像我这回这样，以一种丢脸的忏悔形式出现。这件事还真有一点意思，因为它显出：纯粹的艺术习惯，已怎样咬进了像我这样的人骨里。这是我有生以来最最叫人血脉偾张的一桩遭遇；我也确乎为它血脉偾张。然而，就在我们拐过那个弯的当口，我头一个得到的印象，竟是一桩与这场厮杀毫不相干的事。我像被雷霆当头劈下似的，被坎普登山上那座水塔的高度震慑住了。我不知道伦敦人通常是否意识到，当一个人这样几乎是径直走到它的脚下时，它看上去有多高。有那么一秒钟，我觉得在它的脚下，连人类的战争都成了一桩微不足道的小事。有那么一秒钟，我觉得自己仿佛刚为某场无谓的狂欢醉倒，而那道阴影的冲击把我泼醒了。片刻之后，我才意识到，在它脚下正进行着的，是某种比石头更持久的东西，某种比最高的高处更狂放的东西——人的 agony、人的剧痛。而我知道，与之相比，这座压顶之塔本身也不过是一件微不足道的小事；它不过是一根石头的茎梗，人类大可像折一根棍子似的把它折断。
+"请恕我略带一点自吹自擂，可好？人人都喜欢一点自吹自擂——尤其当它像我这回这样，以一种丢脸的忏悔形式出现。这件事还真有一点意思，因为它显出：纯粹的艺术习惯，已怎样咬进了像我这样的人骨里。这是我有生以来最最叫人血脉偾张的一桩遭遇；我也确乎为它血脉偾张。然而，就在我们拐过那个弯的当口，我头一个得到的印象，竟是一桩与这场厮杀毫不相干的事。我像被雷霆当头劈下似的，被坎普登山上那座水塔的高度震慑住了。我不知道伦敦人通常是否意识到，当一个人这样几乎是径直走到它的脚下时，它看上去有多高。有那么一秒钟，我觉得在它的脚下，连人类的战争都成了一桩微不足道的小事。有那么一秒钟，我觉得自己仿佛刚为某场无谓的狂欢醉倒，而那道阴影的冲击把我泼醒了。片刻之后，我才意识到，在它脚下正进行着的，是某种比石头更持久的东西，某种比最高的高处更狂放的东西——人的剧痛。而我知道，与之相比，这座压顶之塔本身也不过是一件微不足道的小事；它不过是一根石头的茎梗，人类大可像折一根棍子似的把它折断。
 
 "我不知道自己为什么对这座傻乎乎的旧水塔唠叨了这么久——它充其量不过是一块惊人的背景罢了。它确是一块背景，一幅阴沉而骇人的风景，我们的人影就映衬在它之上。可我想，真正的原因是：在我自己心里，从那座石塔到那个血肉之躯的人，转换得太突兀了。因为，当我把那塔的阴影——可以这样讲——从心头抖落之后，我头一眼看见的，是一个人，一个我认识的人。
 
@@ -4514,7 +4508,7 @@ This also stopped abruptly. The next annotation at the side was almost undeciphe
 ===Chinese===
 "我待不下去了。这里的一切，都把这出戏弄得比它本来的更难堪。比方说，黎明已经在坎普登山四周破开；一片片辉煌的银光，镶着金边，从天上撕扯出来。更糟的是，韦恩和他的人感觉到了黎明；他们的脸虽浴着血、虽惨白，却奇异地满含希望……令人难以忍受地令人心酸。最糟的是，眼下他们正在赢。要不是有巴克和那支新军，他们说不定，勉强地，刚好能赢。
 
-"我再说一遍，我受不了。这就像看老梅特林克（Maeterlinck）那出绝妙的戏（你知道我对十九世纪那些健康、快活的老作家是有偏爱的）——在那戏里，你不得不看着客厅里几个人安安静静地举止谈笑，而心里却明白：门外站着的，正是那开口一句便能以悲剧毁灭一切的人。而眼前这出更糟，因为这些人不是在谈笑，而是在扭动、在流血、在一具具倒下死去——为了一桩早已定局的事，而且定局对她们不利。一大片灰色的人群，仍在那座灰色的大塔四周劳苦、拉扯、摇来摆去；而那座塔仍纹丝不动，正如它将永远纹丝不动。这些人，不等日落就要被碾碎；而新的人又会起来，又被碾碎，新的冤屈又会发生，暴政总会像太阳一样重新升起，不义总会像春天的花朵一样新鲜。而那座石塔，将永远俯瞰着这一切。物质，以它那蛮荒之美，将永远俯瞰着那些疯狂到甘愿赴死的人——更疯狂，因为他们还甘愿活着。"
+"我再说一遍，我受不了。这就像看老梅特林克（Maeterlinck）那出绝妙的戏（你知道我对十九世纪那些健康、快活的老作家是有偏爱的）——在那戏里，你不得不看着客厅里几个人安安静静地举止谈笑，而心里却明白：门外站着的，正是那开口一句便能以悲剧毁灭一切的人。而眼前这出更糟，因为这些人不是在谈笑，而是在扭动、在流血、在一具具倒下死去——为了一桩早已定局的事，而且定局对他们不利。一大片灰色的人群，仍在那座灰色的大塔四周劳苦、拉扯、摇来摆去；而那座塔仍纹丝不动，正如它将永远纹丝不动。这些人，不等日落就要被碾碎；而新的人又会起来，又被碾碎，新的冤屈又会发生，暴政总会像太阳一样重新升起，不义总会像春天的花朵一样新鲜。而那座石塔，将永远俯瞰着这一切。物质，以它那蛮荒之美，将永远俯瞰着那些疯狂到甘愿赴死的人——更疯狂，因为他们还甘愿活着。"
 
 ===Original===
 Thus ended abruptly the first and last contribution of the Special Correspondent of the Court Journal to that valued periodical.
@@ -4702,7 +4696,7 @@ In this way the vast army of South Kensington surrendered and the Empire of Nott
 
 "我们只能投降，"他说，"十分钟后，五万吨水顺着陡坡冲下来，谁也挡不住。我们只能投降。我们这四千人，跟四个也差不多。*Vicisti Galilaee!*（加利利人啊，你胜了！）珀金斯（Perkins），你也替我再弄一杯酒来吧。"
 
-南肯辛顿这支庞大的军队，就这样投降了；诺丁山的帝国，就此肇始。关于这一节，还有一桩事或许值得一提——那就是：亚当·韦恩得胜之后，下令把坎普登山上的那座大塔镀了金，又刻上一段长长的墓志铭，说它是威尔弗里德·兰伯特——此地的英勇保卫者——的纪念碑；塔顶还安了一座雕像，只是雕像上那只大鼻子，对他未免有失公道。"
+南肯辛顿这支庞大的军队，就这样投降了；诺丁山的帝国，就此肇始。关于这一节，还有一桩事或许值得一提——那就是：亚当·韦恩得胜之后，下令把坎普登山上的那座大塔镀了金，又刻上一段长长的墓志铭，说它是威尔弗里德·兰伯特——此地的英勇保卫者——的纪念碑；塔顶还安了一座雕像，只是雕像上那只大鼻子，对他未免有失公道。
 
 ## Book V / 第五卷
 
@@ -4952,7 +4946,7 @@ For in truth every lamp in the street had gone out, so that they could not see e
 ===Chinese===
 原来这条街上每一盏灯确确实实都熄灭了，他们甚至连彼此的轮廓也看不清了，只能隐隐约约地辨出一点。药剂师的声音从那浓密的黑暗中传来，欢快得令人吃惊。
 
-"哦，你们不知道吗？"他说，"难道从来没人告诉过你们，这是灯节（the Feast of the Lamps），是那场几乎断送、又恰好拯救了诺丁山的大战的周年纪念？陛下难道不知道，二十一年前的这个夜晚，我们亲眼看着威尔逊的绿军服沿着这条街冲锋，把韦恩和特恩布尔一路逼退到煤气厂，他们那寥寥数人如地狱的恶鬼般死战？而就在那伟大的时刻，韦恩从煤气厂的一扇窗子纵身跃入，只一掌便打得全城陷入黑暗，随即发出一声怒狮般的吼叫——那吼声穿透了四条街——他便手持长剑扑向威尔逊的人，把那些在黑暗中晕头转向、又不识路况的人，从这条神圣的街上扫地出门？难道你们不知道，每年这一夜，全城的灯都要熄灭半个时辰，让我们在黑暗中齐唱诺丁山颂歌吗？听！开始了。"
+"哦，你们不知道吗？"他说，"难道从来没人告诉过你们，这是灯节（the Feast of the Lamps），是那场几乎断送、又恰好拯救了诺丁山的大战的周年纪念？陛下难道不知道，二十一年前的这个夜晚，我们亲眼看着威尔逊的绿军服沿着这条街冲锋，把韦恩和特恩布尔一路逼退到煤气厂，他们那寥寥数人如地狱的恶鬼般死战？而就在那伟大的时刻，韦恩从煤气厂的一扇窗子纵身跃入，只一掌便打得全城陷入黑暗，随即发出一声怒狮般的吼叫——那吼声穿透了四条街——他便手持长剑扑向威尔逊的人，把那些在黑暗中晕头转向、又不识路况的人，从这条神圣的街上扫地出门？难道你们不知道，每年这一夜，全城的灯都要熄灭半个钟头，让我们在黑暗中齐唱诺丁山颂歌吗？听！开始了。"
 
 ===Original===
 Through the night came a crash of drums, and then a strong swell of human voices—
@@ -5023,7 +5017,7 @@ There was again a tumult and a vagueness for a moment, then the whole street and
 "What is this, my people?" he said. "Is it altogether impossible to make a thing good without it immediately insisting on being wicked? The glory of Notting Hill in having achieved its independence, has been enough for me to dream of for many years, as I sat beside the fire. Is it really not enough for you, who have had so many other affairs to excite and distract you? Notting Hill is a nation. Why should it condescend to be a mere Empire? You wish to pull down the statue of General Wilson, which the men of Bayswater have so rightly erected in Westbourne Grove. Fools! Who erected that statue? Did Bayswater erect it? No. Notting Hill erected it. Do you not see that it is the glory of our achievement that we have infected the other cities with the idealism of Notting Hill? It is we who have created not only our own side, but both sides of this controversy. O too humble fools, why should you wish to destroy your enemies? You have done something more to them. You have created your enemies. You wish to pull down that gigantic silver hammer, which stands, like an obelisk, in the centre of the Broadway of Hammersmith. Fools! Before Notting Hill arose, did any person passing through Hammersmith Broadway expect to see there a gigantic silver hammer? You wish to abolish the great bronze figure of a knight standing upon the artificial bridge at Knightsbridge. Fools! Who would have thought of it before Notting Hill arose? I have even heard, and with deep pain I have heard it, that the evil eye of our imperial envy has been cast towards the remote horizon of the west, and that we have objected to the great black monument of a crowned raven, which commemorates the skirmish of Ravenscourt Park. Who created all these things? Were they there before we came? Cannot you be content with that destiny which was enough for Athens, which was enough for Nazareth? the destiny, the humble purpose, of creating a new world. Is Athens angry because Romans and Florentines have adopted her phraseology for expressing their own patriotism? Is Nazareth angry because as a little village it has become the type of all little villages out of which, as the Snobs say, no good can come? Has Athens asked everyone to wear the chlamys? Are all followers of the Nazarene compelled to wear turbans? No! but the soul of Athens went forth and made men drink hemlock, and the soul of Nazareth went forth and made men consent to be crucified. So has the soul of Notting Hill gone forth and made men realise what it is to live in a city. Just as we inaugurated our symbols and ceremonies, so they have inaugurated theirs; and are you so mad as to contend against them? Notting Hill is right; it has always been right. It has moulded itself on its own necessities, its own sine qua non; it has accepted its own ultimatum. Because it is a nation it has created itself; and because it is a nation it can destroy itself. Notting Hill shall always be the judge. If it is your will because of this matter of General Wilson's statue to make war upon Bayswater—"
 
 ===Chinese===
-"这是怎么一回事，我的人民？"他说，"难道一件事情，就非得在变好之后，立即又闹着要变坏不可吗？诺丁山既已赢得了独立，那一份荣耀，已够我在炉火旁梦想了许多年了。这难道当真还不够你们受用的吗——你们还有那么多别的事务来激发你们、分你们的心？诺丁山是一个国度。它何苦降低身份，去当一个区区的帝国呢？你们想要推倒威尔逊将军的铜像——那座贝斯沃特人理直气壮地竖在韦斯特伯恩格罗夫（Westbourne Grove）的铜像。蠢人！那座铜像是谁竖的？是贝斯沃特竖的吗？不。是诺丁山竖的。你们难道看不出，我们这一番事业的荣耀之处，正是在于我们已用诺丁山的理想主义感染了其他城邦吗？这场争端的双方，不仅是我们这一方，连对方都是我们一手创造出来的。哦，谦卑过了头的蠢人啊，你们何苦要毁灭你们的敌人呢？你们对他们做了更进一步的事。你们创造了你们的敌人。你们想要推倒那柄巨硕无朋的银锤——它像方尖碑一样，矗立在哈默史密斯大马路（the Broadway of Hammersmith）的正中央。蠢人！在诺丁山崛起之前，可有谁穿过哈默史密斯大马路时，指望着在那里看见一柄巨硕的银锤？你们想要废除骑士桥（Knightsbridge）那座人造桥上、傲然伫立的青铜骑士巨像。蠢人！在诺丁山崛起之前，谁会想到这个？我甚至听人说——我怀着深痛听人这么说——我们那帝国式的妒眼，已投向了西方遥远的天际线，我们对那座加冕乌鸦的黑色巨碑起了异议——那座碑是为纪念雷文斯考特公园（Ravenscourt Park）那场小冲突而立的。这一切，是谁创造的？在我们到来之前，它们就在那里吗？难道你们就不能满足于那一份足以令雅典满足、足以令拿撒勒（Nazareth）满足的天命吗？那一份创造一个新世界的天命，那一个谦卑的旨意。雅典会因罗马人和佛罗伦萨人借用了她的辞令来表达他们自己的爱国之心而恼怒吗？拿撒勒会因自己作为一个小村庄，竟成了所有小村庄的典型——势利鬼们说，从那种小村庄里'出不了什么好人'——而恼怒吗？雅典可曾要求人人都披上希腊披风（chlamys）？拿撒勒人（the Nazarene）的信徒可曾被强令缠头巾？不！然而雅典的灵魂出去了，叫人饮鸩（hemlock）；拿撒勒的灵魂出去了，叫人情愿被钉上十字架。诺丁老的灵魂也已出去了，叫人明白住在一座城里究竟意味着什么。正如我们创立了我们的象征与仪典，他们也创立了他们的；你们难道疯得要去与他们相争吗？诺丁山是对的；它一向是对的。它是按照它自身的必需、它自身那不可或缺的根本（sine qua non）来塑造自己的；它已接受了它自己的最后通牒。因为它是一个国度，它创造了自己；又因为它是一个国度，它也能毁灭自己。诺丁山将永远是裁判者。倘若你们因威尔逊将军铜像一事，便执意要向贝斯沃特开战——"
+"这是怎么一回事，我的人民？"他说，"难道一件事情，就非得在变好之后，立即又闹着要变坏不可吗？诺丁山既已赢得了独立，那一份荣耀，已够我在炉火旁梦想了许多年了。这难道当真还不够你们受用的吗——你们还有那么多别的事务来激发你们、分你们的心？诺丁山是一个国度。它何苦降低身份，去当一个区区的帝国呢？你们想要推倒威尔逊将军的铜像——那座贝斯沃特人理直气壮地竖在韦斯特伯恩格罗夫（Westbourne Grove）的铜像。蠢人！那座铜像是谁竖的？是贝斯沃特竖的吗？不。是诺丁山竖的。你们难道看不出，我们这一番事业的荣耀之处，正是在于我们已用诺丁山的理想主义感染了其他城邦吗？这场争端的双方，不仅是我们这一方，连对方都是我们一手创造出来的。哦，谦卑过了头的蠢人啊，你们何苦要毁灭你们的敌人呢？你们对他们做了更进一步的事。你们创造了你们的敌人。你们想要推倒那柄巨硕无朋的银锤——它像方尖碑一样，矗立在哈默史密斯大马路（the Broadway of Hammersmith）的正中央。蠢人！在诺丁山崛起之前，可有谁穿过哈默史密斯大马路时，指望着在那里看见一柄巨硕的银锤？你们想要废除骑士桥（Knightsbridge）那座人造桥上、傲然伫立的青铜骑士巨像。蠢人！在诺丁山崛起之前，谁会想到这个？我甚至听人说——我怀着深痛听人这么说——我们那帝国式的妒眼，已投向了西方遥远的天际线，我们对那座加冕乌鸦的黑色巨碑起了异议——那座碑是为纪念雷文斯考特公园（Ravenscourt Park）那场小冲突而立的。这一切，是谁创造的？在我们到来之前，它们就在那里吗？难道你们就不能满足于那一份足以令雅典满足、足以令拿撒勒（Nazareth）满足的天命吗？那一份创造一个新世界的天命，那一个谦卑的旨意。雅典会因罗马人和佛罗伦萨人借用了她的辞令来表达他们自己的爱国之心而恼怒吗？拿撒勒会因自己作为一个小村庄，竟成了所有小村庄的典型——势利鬼们说，从那种小村庄里'出不了什么好人'——而恼怒吗？雅典可曾要求人人都披上希腊披风（chlamys）？拿撒勒人（the Nazarene）的信徒可曾被强令缠头巾？不！然而雅典的灵魂出去了，叫人饮鸩（hemlock）；拿撒勒的灵魂出去了，叫人情愿被钉上十字架。诺丁山的灵魂也已出去了，叫人明白住在一座城里究竟意味着什么。正如我们创立了我们的象征与仪典，他们也创立了他们的；你们难道疯得要去与他们相争吗？诺丁山是对的；它一向是对的。它是按照它自身的必需、它自身那不可或缺的根本（sine qua non）来塑造自己的；它已接受了它自己的最后通牒。因为它是一个国度，它创造了自己；又因为它是一个国度，它也能毁灭自己。诺丁山将永远是裁判者。倘若你们因威尔逊将军铜像一事，便执意要向贝斯沃特开战——"
 
 ===Original===
 A roar of cheers broke in upon his words, and further speech was impossible. Pale to the lips, the great patriot tried again and again to speak; but even his authority could not keep down the dark and roaring masses in the street below him. He said something further, but it was not audible. He descended at last sadly from the garret in which he lived, and mingled with the crowd at the foot of the houses. Finding General Turnbull, he put his hand on his shoulder with a queer affection and gravity, and said—
@@ -5089,7 +5083,7 @@ He seized one from some passing guard, and, shouldering it, stamped solemnly aft
 The day was cloudy when Wayne went down to die with all his army in Kensington Gardens; it was cloudy again when that army had been swallowed up by the vast armies of a new world. There had been an almost uncanny interval of sunshine, in which the Provost of Notting Hill, with all the placidity of an onlooker, had gazed across to the hostile armies on the great spaces of verdure opposite; the long strips of green and blue and gold lay across the park in squares and oblongs like a proposition in Euclid wrought in a rich embroidery. But the sunlight was a weak and, as it were, a wet sunlight, and was soon swallowed up. Wayne spoke to the King, with a queer sort of coldness and languor, as to the military operations. It was as he had said the night before—that being deprived of his sense of an impracticable rectitude, he was, in effect, being deprived of everything. He was out of date, and at sea in a mere world of compromise and competition, of Empire against Empire, of the tolerably right and the tolerably wrong. When his eye fell on the King, however, who was marching very gravely with a top hat and a halberd, it brightened slightly.
 
 ===Chinese===
-韦恩率领他全部的军队，开赴肯辛顿花园（Kensington Gardens）去赴死的那一天，天是阴的；当这支军队被一个新世界的浩大联军所吞没时，天仍旧是阴的。当中有过一段近乎诡异的阳光，在那段阳光里，诺丁山区督以一种旁观者才有的全然恬静，凝望着对面大片绿地上对峙的敌军；一条条绿、蓝、金的长带横陈于公园之中，呈方块与长方，恰如一道以华美绣工做成的欧几里得几何题。可那阳光是一种软弱的、可以说湿润的阳光，很快便被吞没了。韦恩以一股古怪的冷淡与倦怠，向国王谈及军事。正如果他前一夜所说的那样——他既被剥夺了那种不讲道理的正直之感，实际上便等于被剥夺了一切。他已经过时了，在一个纯属妥协与竞争、帝国对帝国、差强人意的对与差强人意的错的世界里茫然失措。然而，当他的目光落到国王身上——那国王正戴着高筒帽、提着一柄戟，极其庄重地行进着——他的眼神微微亮了一下。
+韦恩率领他全部的军队，开赴肯辛顿花园（Kensington Gardens）去赴死的那一天，天是阴的；当这支军队被一个新世界的浩大联军所吞没时，天仍旧是阴的。当中有过一段近乎诡异的阳光，在那段阳光里，诺丁山区督以一种旁观者才有的全然恬静，凝望着对面大片绿地上对峙的敌军；一条条绿、蓝、金的长带横陈于公园之中，呈方块与长方，恰如一道以华美绣工做成的欧几里得几何题。可那阳光是一种软弱的、可以说湿润的阳光，很快便被吞没了。韦恩以一股古怪的冷淡与倦怠，向国王谈及军事。正如他前一夜所说的那样——他既被剥夺了那种不讲道理的正直之感，实际上便等于被剥夺了一切。他已经过时了，在一个纯属妥协与竞争、帝国对帝国、差强人意的对与差强人意的错的世界里茫然失措。然而，当他的目光落到国王身上——那国王正戴着高筒帽、提着一柄戟，极其庄重地行进着——他的眼神微微亮了一下。
 
 ===Original===
 "Well, your Majesty," he said, "you at least ought to be proud today. If your children are fighting each other, at least those who win are your children. Other kings have distributed justice, you have distributed life. Other kings have ruled a nation, you have created nations. Others have made kingdoms, you have begotten them. Look at your children, father!" and he stretched his hand out towards the enemy.
@@ -5299,7 +5293,7 @@ And there was silence again, and then again there was a voice, but it had not th
 "If all things are always the same, it is because they are always heroic. If all things are always the same, it is because they are always new. To each man one soul only is given; to each soul only is given a little power—the power at some moments to outgrow and swallow up the stars. If age after age that power comes upon men, whatever gives it to them is great. Whatever makes men feel old is mean—an empire or a skinflint shop. Whatever makes men feel young is great—a great war or a love-story. And in the darkest of the books of God there is written a truth that is also a riddle. It is of the new things that men tire—of fashions and proposals and improvements and change. It is the old things that startle and intoxicate. It is the old things that are young. There is no sceptic who does not feel that many have doubted before. There is no rich and fickle man who does not feel that all his novelties are ancient. There is no worshipper of change who does not feel upon his neck the vast weight of the weariness of the universe. But we who do the old things are fed by nature with a perpetual infancy. No man who is in love thinks that anyone has been in love before. No woman who has a child thinks that there have been such things as children. No people that fight for their own city are haunted with the burden of the broken empires. Yes, O dark voice, the world is always the same, for it is always unexpected."
 
 ===Chinese===
-在一个整整数时辰全然漆黑的地方，也整整数时辰全然寂静。而后，一个声音从黑暗中响起——谁也说不清来自何方——高声说道——
+在一个整整数个钟头全然漆黑的地方，也整整数个钟头全然寂静。而后，一个声音从黑暗中响起——谁也说不清来自何方——高声说道——
 
 "诺丁山的帝国，就这样落幕了。它始于血，亦终于血；万事万物，向来皆是如此。"
 
@@ -5393,7 +5387,7 @@ And a gust of wind blew away some clouds that sealed the skyline, and showed a s
 
 一阵风吹走了封住天际线的几片云，在他那两条巨大的、漆黑的腿后，露出了一道银色。随后另一个声音又响起，又爬得近了些。
 
-"亚当·韦恩，"它说，"世有些人，只在临终之际（in articulo mortis，拉丁语，意为'在临死的时刻'）才肯忏悔；有些人，只在再也帮不了别人的时候才肯自责。我便是其中之一。在这儿，在这鲜血淋漓的结局的战场上，我来向你坦白讲明一件你从前怎么也弄不懂的事。你知道我是谁吗？"
+"亚当·韦恩，"它说，"世上有些人，只在临终之际（in articulo mortis，拉丁语，意为'在临死的时刻'）才肯忏悔；有些人，只在再也帮不了别人的时候才肯自责。我便是其中之一。在这儿，在这鲜血淋漓的结局的战场上，我来向你坦白讲明一件你从前怎么也弄不懂的事。你知道我是谁吗？"
 
 ===Original===
 "I know you, Auberon Quin," answered the tall figure, "and I shall be glad to unburden your spirit of anything that lies upon it."
@@ -5455,7 +5449,7 @@ In the blank white light Auberon hesitated a moment. Then he made the formal sal
 ===Chinese===
 奎因低头望着脚下那一堆落叶与断木的残骸——那场战役与奔逃所留下的遗物，此刻在渐明的天光里闪闪发亮——末了他说——
 
-"然而，那一种对立是无可更改的——我嘲笑这些东西，而你想这些东西，这一事实无可更改。"
+"然而，那一种对立是无可更改的——我嘲笑这些东西，而你珍爱这些东西，这一事实无可更改。"
 
 韦恩那张狂野的脸，在他转过脸去迎接日出之时，因某种近乎神祇的光彩而燃烧起来。
 

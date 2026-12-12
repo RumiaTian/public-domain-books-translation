@@ -8,7 +8,7 @@ Two hours later, John Quincy rose from the table where he and his aunt had dined
 ===Chinese===
 两个钟头后，约翰·昆西从餐桌旁起身，方才他和姑婆在这张桌上共进了晚餐。
 
-「正好向你显摆一下，我学新语言学得多快，」他说，「我已经相当*pau*（完事了）。现在我要*makai*（往海边去），坐到露台上去，把这一天的*pilikia*（烦恼）统统忘掉。」
+「正好向你显摆一下，我学新语言学得多快，」他说，「我已经相当帕乌（*pau*，完事）了。现在我要朝玛凯（*makai*，海边）走，坐到露台上去，把这一天的皮利基亚（*pilikia*，烦恼）统统忘掉。」
 
 ===Original===
 Miss Minerva smiled and rose too. “I expect Amos shortly,” she said as they crossed the hall. “A family conference seemed advisable, so I’ve asked him to come over.”
@@ -490,7 +490,7 @@ John Quincy wasted no words; he seized the woman’s wrist. She screamed. A door
 
 「那是我的。」女人硬邦邦地答道。
 
-约翰·昆西不再费话，一把攥住她的手腕。她尖叫起来。他们身后有一扇门开了。
+约翰·昆西不再废话，一把攥住她的手腕。她尖叫起来。他们身后有一扇门开了。
 
 ===Original===
 “What’s going on here?” inquired Mr. Leatherbee.

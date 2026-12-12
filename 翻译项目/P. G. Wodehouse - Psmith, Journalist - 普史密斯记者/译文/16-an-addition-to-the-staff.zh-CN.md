@@ -9,11 +9,12 @@ Penetrating into the Kid’s dressing room some moments later, the editorial sta
 “Sure, I never felt them. He’s a good quick boy, is Al., but,” continued the Kid with powerful imagery, “he couldn’t hit a hole in a block of ice-cream, not if he was to use a hammer.”
 
 ===Chinese===
+
 片刻之后，编辑部一行人走进小子（the Kid）的更衣室，只见这场俱乐部会员十回合表演赛的胜者正坐在椅子上，任一个穿毛衣的乱发汉子揉他的右腿——比赛时此人是他的场边助手之一。见他们进来，小子满脸堆笑。
 
 「各位，」他说，「快请进。见到你们真是太高兴了。」
 
-「见到你还能看见我们，布雷迪同志（Comrade Brady），」普史密斯说，「我总算放心了。我还道沃尔曼同志那几下不怀好意的重拳，早把你那对明星似的眼睛打得睁不开了呢。」
+「见到你还能看见我们，布雷迪同志，」普史密斯说，「我总算放心了。我还道沃尔曼同志那几下不怀好意的重拳，早把你那对明星似的眼睛打得睁不开了呢。」
 
 「哪儿的话，我压根儿没觉着。阿尔这小子手脚倒是挺快，可是，」小子用雄浑的比喻接着说，「他就是拿上锤子，也砸不出一块冰淇淋上的坑来。」
 

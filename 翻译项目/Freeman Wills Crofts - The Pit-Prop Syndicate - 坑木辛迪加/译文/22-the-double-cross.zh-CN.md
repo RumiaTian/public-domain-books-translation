@@ -16,9 +16,10 @@ As the train ran past the depot at Ferriby, Willis observed that the *Girondin* 
 The 5:03 p.m. ran, with a stop at Goole, to Doncaster, where the through carriage was shunted on to one of the great expresses from the north. More from force of habit than otherwise, Willis put his head out of the window at Goole to watch if anyone should leave Archer’s carriage. But no one did.
 At Doncaster Willis received something of a shock. As his train drew into the station another was just coming out, and he idly ran his eye along the line of coaches. A figure in the corner of a third-class compartment attracted his attention. It seemed vaguely familiar, but it was already out of sight before the inspector realised that it was a likeness to Benson that had struck him. He had not seen the man’s face and at once dismissed the matter from his mind with the careless thought that everyone has his double. A moment later they pulled up at the platform.
 ===Chinese===
+
 阿彻定于 5:03 启程。出于防备，威利斯打算同他一路进伦敦，把他置于监视之下。他仍是一身渔夫装扮，买了自己的票，进了列车尾部，眼睛盯住站台，直到看见阿彻提着手提箱和旅行毯走过。随后他小心地探头张望，看着那人上了挂往国王十字车站的直达车厢。
 列车驶过费里比的货栈时，威利斯注意到*吉伦丁号*不是在卸坑木，而是在装某种桶。上一个星期五他在那一带时就已注意到，有几车皮这样的桶被调进了围场，正由辛迪加的人往下卸。那些桶看上去同装运船上柴油机所用原油的桶一样，而船在装这些未曾倒空的桶——他猜是未曾倒空的——似乎表明码头上的泵送设备出了毛病。
-下午 5:03 的班车中途在古尔停一站，到了唐卡斯特（Doncaster），那节直达车厢被调挂到一列北方开来的特快上。多半是出于习惯，威利斯在古尔把头探出车窗，看有没有人离开阿彻的车厢。但没有人下。
+下午 5:03 的班车中途在古尔停一站，到了唐卡斯特，那节直达车厢被调挂到一列北方开来的特快上。多半是出于习惯，威利斯在古尔把头探出车窗，看有没有人离开阿彻的车厢。但没有人下。
 在唐卡斯特，威利斯吃了一惊。他的列车进站时，另一班列车正开出去，他漫不经心地扫过那一长串车厢。三等车厢角落里的一个人影引起了他的注意。那身影隐隐有些眼熟，可等探长醒悟到打动他的正是那份与本森的相像时，车已驶出了视线。他没有看清那人的脸，随即抱着“人人都有个酷似自己的双影儿”的满不在乎的念头，把这事从心里撂开了。片刻之后，列车停靠在站台上。
 
 ===Original===
@@ -38,9 +39,10 @@ Willis slipped into a doorway until he had passed, then hurrying to the booking-
 He bought a timetable and began to study the possibilities. First he made himself clear as to the lie of the land. The main line of the great East Coast route from London to Scotland ran almost due north and south through Doncaster. Eighteen miles to the north was Selby, the next important station. At Selby a line running east and west crossed the other, leading in one direction to Leeds and the west, in the other to Hull.
 About halfway between Selby and Hull, at a place called Staddlethorpe, a line branched off and ran southwesterly through Goole to Doncaster. Selby, Staddlethorpe, and Doncaster therefore formed a railway triangle, one of the sides of which, produced, led to Hull. From this it followed, as indeed the inspector had known, that passengers to and from Hull had two points of connection with the main line, either direct to Selby, or through Goole to Doncaster.
 ===Chinese===
+
 威利斯又等了十五分钟，才见那位蒸馏酒商走出茶点室，慢慢沿站台走回来。威利斯跟在后面，心里已经明白：对方是故意放走自己那班车的，只是他图的是什么，探长无从想象。只见他走向售票处，显然买了一张票，随后又转身沿站台往回走。
 威利斯闪进一处门洞，等他走过去，然后快步来到售票窗口，亮明身份，问方才那位最后来的乘客买的是到哪站的票。得到的回答是“塞尔比”。他退了出来，又是恼火又是纳闷，简直无以言表。阿彻究竟要干什么？
-他买了一份列车时刻表，开始研究各种可能。首先他把这一带的铁路格局弄了个清楚。从伦敦到苏格兰的大东海岸干线，几乎正南正北地穿过唐卡斯特。往北十八英里是塞尔比，即下一个大站。在塞尔比，一条东西走向的线路与干线交叉，一头通往利兹（Leeds）和西部，另一头通往赫尔。
+他买了一份列车时刻表，开始研究各种可能。首先他把这一带的铁路格局弄了个清楚。从伦敦到苏格兰的大东海岸干线，几乎正南正北地穿过唐卡斯特。往北十八英里是塞尔比，即下一个大站。在塞尔比，一条东西走向的线路与干线交叉，一头通往利兹和西部，另一头通往赫尔。
 在塞尔比与赫尔之间的半道上，一个叫斯特拉德尔索普（Staddlethorpe）的地方，有一条线岔出，向西南经古尔通到唐卡斯特。于是塞尔比、斯特拉德尔索普和唐卡斯特构成了一个铁路三角，三角形的一边延长出去，便通到赫尔。由此可知——其实探长本来也知道——往返赫尔的旅客有两处与干线衔接：要么直达塞尔比，要么取道古尔到唐卡斯特。
 
 ===Original===
@@ -75,7 +77,8 @@ At Selby the quarry alighted, and passed along the platform towards the booking-
 For a moment the distiller seemed so overwhelmed with surprise as to be incapable of movement, and before he could pull himself together there was a click, and handcuffs gleamed on his wrists. Then his eyes blazed, and with the inarticulate roar of a wild beast he flung himself wildly on Willis, and, manacled as he was, attempted to seize his throat. But the struggle was brief. In a moment the three other men had torn him off, and he stood glaring at his adversary, and uttering savage curses.
 “You look after him, sergeant,” Willis directed a little breathlessly, as he tried to straighten the remnants of his tie. “I must go on to Ferriby.”
 ===Chinese===
-“阿奇博尔德·查尔斯·阿彻（Archibald Charles Archer），”他一字一顿地说，“我是苏格兰场的威利斯探长。我持有对你的逮捕证，罪名是去年 9 月 12 日在伦敦一辆出租汽车里谋杀弗朗西斯·科伯恩。我必须警告你，你所说的任何话都可能被用作呈堂证供。”
+
+“阿奇博尔德·查尔斯·阿彻，”他一字一顿地说，“我是苏格兰场的威利斯探长。我持有对你的逮捕证，罪名是刚过去的 9 月 12 日在伦敦一辆出租汽车里谋杀弗朗西斯·科伯恩。我必须警告你，你所说的任何话都可能被用作呈堂证供。”
 那位蒸馏酒商一时之间似乎惊得整个人瘫住了，动弹不得；不等他定下神来，咔哒一声，手铐已经扣上了他的双腕。随即他双目喷火，发出野兽般含混不清的咆哮，不顾一切地朝威利斯扑去，戴着手铐还想掐住他的喉咙。但这场搏斗为时甚短。转眼间另外三人已把他撕扯开来，他站在那里，怒视着对手，口吐恶毒的咒骂。
 “你把他看管好，巡佐，”威利斯吩咐道，微微有些气喘，一边竭力想把领带剩下的那半截摆正。“我必须赶到费里比去。”
 
@@ -146,7 +149,8 @@ The inspector could now see in. Five men were squeezed round the tiny table. Bea
 “Yes,” Fox answered. “He came out sort of stealthy and looked around. I didn’t know who it was then, but I knew no one had any business in the cottage at that hour, so I followed him to Ferriby station. I saw his face by the lamps there.”
 “And you knew him?”
 ===Chinese===
-探长现在能看见里面了。五个人挤在那张小桌四周。比米什和布拉坐在靠他这一侧的一边，正对着他。桌端坐着福克斯。余下两人背朝窗户，探长相信是雷蒙德（Raymond）和亨利。每人面前一大杯威士忌苏打，桌上还摆着一盒雪茄。人人似乎都紧张而亢奋，简直像在承受一种难以负荷的重压，坐立不安，频频看表。谈话显然是硬撑着维持的，为的是免得彻底垮下来。正在说话的是雷蒙德：
+
+探长现在能看见里面了。五个人挤在那张小桌四周。比米什和布拉坐在靠他这一侧的一边，正对着他。桌端坐着福克斯。余下两人背朝窗户，探长相信是雷蒙和亨利。每人面前一大杯威士忌苏打，桌上还摆着一盒雪茄。人人似乎都紧张而亢奋，简直像在承受一种难以负荷的重压，坐立不安，频频看表。谈话显然是硬撑着维持的，为的是免得彻底垮下来。正在说话的是雷蒙：
 “那么你看见他出来了？”他正问着。
 “看见了，”福克斯答道。“他出来时鬼鬼祟祟的，四下张望。当时我不知道是谁，可我知道那个钟点谁也不该到那座村舍里去，就一路跟到了费里比车站。借那儿的灯光，我看清了他的脸。”
 “你认得他？”
@@ -157,10 +161,11 @@ The inspector could now see in. Five men were squeezed round the tiny table. Bea
 “Well, naturally I told the chief. He knew who it was.”
 “*Bien!* There is not﻿—how do you say?﻿—flies on Archer, *n’est-ce pas*? And then?”
 ===Chinese===
+
 “不认得，不过我认出他跟那位消费税局稽查员一起在那一带转悠过，我就猜他盯上了什么。”
-“*Oui, oui.*（是，是。）后来呢？”法国人追问道。
+“是，是（*Oui, oui*）。后来呢？”法国人追问道。
 “咳，我自然报告了头儿。他知道那是谁。”
-“*Bien!*（好！）阿彻他——你们英语怎么说？——身上落不住苍蝇，*n’est-ce pas*（不是吗）？后来呢？”
+“好（*Bien!*）！阿彻他——你们英语怎么说？——身上落不住苍蝇，不是吗（*n’est-ce pas*）？后来呢？”
 
 ===Original===
 “The chief guessed who it was from the captain’s description.”
@@ -181,8 +186,9 @@ Bulla chuckled fatly.
 “I’ve always thought a lot of Archer,” Beamish remarked, “but I never thought so much of him as that night we drew lots for who should put Coburn out of the way. When he drew the long taper he never as much as turned a hair. That’s the last time we had a full meeting, and we never reckoned that this would be the next.”
 At this moment a train passed going towards Hull.
 ===Chinese===
+
 布拉胖声胖气地笑了笑。
-“正如你说的，”他朝雷蒙德点头道，“阿彻身上落不住苍蝇，嗯？”
+“正如你说的，”他朝雷蒙点头道，“阿彻身上落不住苍蝇，嗯？”
 “我一向很看得起阿彻，”比米什说道，“可从没有像我们抽签决定由谁去把科伯恩干掉的那晚那样看得起他。他抽到那根长纸捻儿时，连眼皮都没眨一下。那是我们最后一次全员聚齐，谁也没想到，再下一次竟会是今夜这般光景。”
 正在这时，一列火车驶过，朝赫尔方向去了。
 
@@ -193,8 +199,9 @@ At this moment a train passed going towards Hull.
 The men showed more and more nervousness, but the talk dragged on for some quarter of an hour. Suddenly from the wharf sounded the approaching footsteps of a running man. He crossed the gangway and raced up the ladder to the captain’s cabin. The others sprang to their feet as the door opened and Benson appeared.
 “He hasn’t come!” he cried excitedly. “I watched at the station and he didn’t get out!”
 ===Chinese===
+
 “他坐的就是这班车，”福克斯叫道。“他该快到了。”
-“从车站到这儿要走多久？”雷蒙德问。
+“从车站到这儿要走多久？”雷蒙问。
 “大约一刻钟，”比米什船长答道。“咱们动身，时间是绰绰有余的。”
 众人越发坐立不安，话却拖拖沓沓地又说了一刻钟上下。忽然，码头上传来一个人奔跑而来的脚步声。他跨过跳板，飞奔上梯子，直奔船长舱。门一开，本森出现，其余几人霍地站起。
 “他没到！”他激动地叫道。“我在车站守着，他没下车！”
@@ -241,17 +248,19 @@ Suddenly a wild commotion arose on the lower deck. There was a warning shout fro
 For a moment there was silence in the cabin, the men gazing at each other with consternation on their faces. Then Bulla yelled: “Copped, by heck!” and with an agility hardly credible in a man of his years, whipped out a revolver, and sprang out of the cabin. Instantly he was seized by three constables, and the four went swinging and lurching across the deck, Bulla fighting desperately to turn his weapon on his assailants. At the same moment Willis leaped to the door, and with his automatic levelled, shouted, “Hands up, all of you! You are covered from every quarter!”
 Henri and Fox, who were next the door, obeyed as if in a stupor, but Raymond’s hand flew out, and a bullet whistled past the inspector’s head. Instantly Willis fired, and with a scream the Frenchman staggered back.
 ===Chinese===
+
 突然，下层甲板上掀起一阵大乱。比米什发出一声示警的喊叫，随即被捂住；接着是一阵杂沓的脚步、一声枪响，还有激烈扭打的声音。
 舱里一时寂静，众人面面相觑，个个惊惶失色。随后布拉大叫一声：“乖乖，着了道儿了！”便以他这把年纪几乎令人难以置信的敏捷，唰地掏出左轮手枪，冲出舱去。他立刻被三名警员扑住，四个人在甲板上摇晃着、跌撞着扭作一团，布拉拼命想把枪口转向袭击他的人。与此同时，威利斯跃到门口，平端着自动手枪喝道：“全都举起手来！四面八方都有枪口对着你们！”
-亨利和福克斯挨着门边，茫然如梦地照办了；雷蒙德却猛地出手，一颗子弹嗖地擦过探长的头侧。威利斯当即还击，法国人惨叫一声，踉跄后退。
+亨利和福克斯挨着门边，茫然如梦地照办了；雷蒙却猛地出手，一颗子弹嗖地擦过探长的头侧。威利斯当即还击，法国人惨叫一声，踉跄后退。
 
 ===Original===
 It was the work of a few seconds for the remaining constables to dash in under the inspector’s pistol and handcuff the two men in the cabin, and Willis then turned to see how the contests on deck were faring. But these also were over. Both Beamish and Bulla, borne down by the weight of numbers, had been secured.
 The inspector next turned to examine Raymond. His shot had been well aimed. The bullet had entered the base of the man’s right thumb, and passed out through his wrist. His life was not in danger, but it would be many a long day before he would again fire a revolver.
 Four blasts on the *Girondin*’s horn recalled Willis’s car, and when, some three hours later, the last batch of prisoners was safely lodged in the Hull police station, Willis began to feel that the end of his labours was at last coming in sight.
 ===Chinese===
+
 余下的警员趁着探长枪口的掩护冲进舱去，给里面两人铐上手铐，前后不过几秒钟的事。威利斯随即转身去看甲板上的两场搏斗进行得如何。但那两场也已收场。比米什和布拉都已寡不敌众，被制服了。
-探长接着转身查看雷蒙德。他那一枪打得极准。子弹从那人右手拇指根部射入，从手腕穿了出去。性命无碍，只是距他再开左轮枪，还有漫长的时日要熬。
+探长接着转身查看雷蒙。他那一枪打得极准。子弹从那人右手拇指根部射入，从手腕穿了出去。性命无碍，只是距他再开左轮枪，还有漫长的时日要熬。
 *吉伦丁号*的汽笛响了四声，把威利斯的汽车召了回来。约莫三个钟头后，当最后一批囚犯被稳妥地关进赫尔警察局时，威利斯开始觉得，这番辛劳的尽头终于遥遥在望了。
 
 ===Original===
@@ -259,8 +268,9 @@ The arrests supplied the inspector with fresh material on which to work. As a re
 It seemed that the original idea of the fraud was Raymond’s. He looked round for a likely English partner, selected Archer, broached the subject to him, and found him willing to go in. Soon, from his dominating personality, Archer became the leader. Details were worked out, and the necessary confederates carefully chosen. Beamish and Bulla went in as partners, the four being bound together by their joint liability. The other three members were tools over whom the quartet had obtained some hold. In Coburn’s case, Archer learned of the defalcations in time to make the erring cashier his victim. He met the deficit in return for a signed confession of guilt and an I.O.U. for a sum that would have enabled the distiller to sell the other up, and ruin his home and his future.
 An incompletely erased address in a pocket diary belonging to Beamish led Willis to a small shop on the south side of London, where he discovered an assistant who had sold a square of black serge to two men, about the time of Coburn’s murder. The salesman remembered the transaction because his customers had been unable to describe what they wanted otherwise than by the word “cloth,” which was not the technical name for any of his commodities. The fabric found in the cab was identical to that on the roll this man stated he had used; moreover, he identified Beamish and Bulla as the purchasers.
 ===Chinese===
+
 这些落网之人为探长提供了可供追查的新材料。经过他对各囚犯以往三年间行踪的细致调查，坑木辛迪加的全部底细被一寸寸揭开，科伯恩谋杀案的种种细节也随之水落石出。
-看来，这场骗局最初的主意出自雷蒙德。他四处物色一个合适的英国合伙人，选中了阿彻，向他挑明了这件事，发现他乐意入伙。不久，凭着那凌驾众人的强势性格，阿彻做了头领。各项细节逐步敲定，必要的同党也经过细心挑选。比米什和布拉以合伙人身份入伙，四人被连带责任捆在一起。其余三名成员则是四人组抓了把柄在手里的工具。至于科伯恩，阿彻及时得知了他的亏空，便让这个失足的出纳做了自己的猎物。他替科伯恩补上亏空，换来一份签字画押的认罪书，和一张数目大得足以让他能把对方逼到变卖家产、毁掉其家庭与前程的借据。
+看来，这场骗局最初的主意出自雷蒙。他四处物色一个合适的英国合伙人，选中了阿彻，向他挑明了这件事，发现他乐意入伙。不久，凭着那凌驾众人的强势性格，阿彻做了头领。各项细节逐步敲定，必要的同党也经过细心挑选。比米什和布拉以合伙人身份入伙，四人被连带责任捆在一起。其余三名成员则是四人组抓了把柄在手里的工具。至于科伯恩，阿彻及时得知了他的亏空，便让这个失足的出纳做了自己的猎物。他替科伯恩补上亏空，换来一份签字画押的认罪书，和一张数目大得足以让他能把对方逼到变卖家产、毁掉其家庭与前程的借据。
 比米什的一本袖珍日记里有个擦得不彻底的地址，把威利斯引到伦敦南部的一家小店。他在那里找到一名店员，此人在科伯恩遇害前后卖过一块黑哔叽给两个男人。那售货员记得这笔买卖，因为两位顾客要买的东西，除了“布”这个字，竟无法说清自己要什么——而“布”并不是他店里任何一样货品的正式名称。在出租汽车里发现的那块料子，同此人声称自己当时裁过料的那匹布上的布料一模一样；不但如此，他还指认买主正是比米什和布拉。
 
 ===Original===

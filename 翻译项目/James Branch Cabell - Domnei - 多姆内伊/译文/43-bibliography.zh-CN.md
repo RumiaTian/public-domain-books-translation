@@ -16,7 +16,7 @@
 
 1. ***Les Amants de Melicent**（《梅莉森特的恋人们》）, Traduction moderne, annotée et procedée d’un notice historique sur Nicolas de Caen, par l’Abbé. * * * A Paris. Pour Iaques Keruer aux deux Cochetz, Rue S. Iaques, M.D. XLVI. Avec Privilège du Roy.* 1788 年那个略有删节的重印本，一度被认为是最早以法文印行的版本，直至 1917 年这册孤本被发现。
 
-2. **Armageddon**（《哈米吉多顿》）; or the Great Day of the Lord’s Judgement: a *Parcenesis* to Prince Henry﻿—**Melicent**; an heroicke poeme intended, drawne from French bookes, the First Booke, by Sir William Allonby. London. Printed for Nathaniel Butler, dwelling at the Pied Bull, at Saint Austen’s Gate. 1626.
+2. **Armageddon**; or the Great Day of the Lord’s Judgement: a *Parcenesis* to Prince Henry—**Melicent**; an heroicke poeme intended, drawne from French bookes, the First Booke（《哈米吉多顿，或主审判之大日：致亨利亲王劝诫诗——梅莉森特：采自法文古籍之拟作英雄诗第一卷》），威廉·阿隆比爵士（Sir William Allonby）著。伦敦，圣奥斯汀门花斑公牛店纳撒尼尔·巴特勒（Nathaniel Butler）印行，1626年。
 
 3. ***Perion und Melicent**（《佩里翁与梅莉森特》）, zum erstenmale aus dem Franzôsischen ins Deutsche ubersetzt, von J. H. G. Lowe. Stuttgart und Tübingen, 1823.*
 
@@ -40,13 +40,13 @@
 
 6. ***Prindsesses Melicent**（《梅莉森特公主》）, oversat af **Le Roman de Lusignan**（《吕西尼昂罗曼史》）, og udgivna paa Dansk vid R. Knôs.* Copenhagen, 1840.
 
-7. **Antiquae Fabulae et Comediae**（《古代寓言与喜剧》）, edid. G. Rask. Göttingen, 1852. Vol. II, p. 61 et seq. “**De Fide Melicentis**（《论梅莉森特的忠贞》）”﻿——此篇为这部罗曼史的一个节本。
+7. **Antiquae Fabulae et Comediae**（《古代寓言与喜剧》）, edid. G. Rask. Göttingen, 1852. Vol. II, p. 61 et seq. 「**De Fide Melicentis**（《论梅莉森特的忠贞》）」﻿——此篇为这部罗曼史的一个节本。
 
 8. ***Perion en Melicent**（《佩里翁与梅莉森特》）, voor de Nederlandsche Jeugduiitgegeven door J. M. L. Wolters.* Groningen, 1862.
 
-9. ***Nouvelles Françoises en prose du XIVe et de XVe siècle**（《十四与十五世纪法语散文故事集》）, Les textes anciens, édités et annotés par MM. Armin et Moland.* Lyons, 1880. Vol. IV, p. 89 et seq., “**Le Roman de la Belle Melicent**（《美丽的梅莉森特罗曼史》）”﻿——此篇为该故事的一个大幅节缩本。
+9. ***Nouvelles Françoises en prose du XIVe et de XVe siècle**（《十四与十五世纪法语散文故事集》）, Les textes anciens, édités et annotés par MM. Armin et Moland.* Lyons, 1880. Vol. IV, p. 89 et seq., 「**Le Roman de la Belle Melicent**（《美丽的梅莉森特罗曼史》）」﻿——此篇为该故事的一个大幅节缩本。
 
-10. **The Soul of Melicent**（《梅莉森特之魂》）, by James Branch Cabell. 彩色插图由霍华德·派尔（Howard Pyle）绘制。 New York, 1913. 当然，这一译本作于 1546 年版本被发现之前，因而未能得益于那一版本中相较于 1788 年节本的种种有趣异文。
+10. **The Soul of Melicent**（《梅莉森特之魂》），詹姆斯·布兰奇·卡贝尔著。彩色插图由霍华德·派尔（Howard Pyle）绘制。纽约，1913年。 当然，这一译本作于 1546 年版本被发现之前，因而未能得益于那一版本中相较于 1788 年节本的种种有趣异文。
 
 ===Original===
 

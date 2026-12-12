@@ -128,7 +128,8 @@ We assured him that we would be glad to hear how it all happened, and he began t
 “Dey wuz a sight er niggers in de naberhood er de vimya’d. Dere wuz ole Mars Henry Brayboy’s niggers, en ole Mars Jeems McLean’s niggers, en Mars Dugal’s own niggers; den dey wuz a settlement er free niggers en po’ buckrahs down by de Wim’l’ton Road, en Mars Dugal’ had de only vimya’d in de naberhood. I reckon it ain’ so much so nowadays, but befo’ de wah, in slab’ry times, a nigger didn’ mine goin’ fi’ er ten mile in a night, w’en dey wuz sump’n good ter eat at de yuther een’.
 
 ===Chinese===
-「葡萄园左近一带，黑人可多了去了。有老亨利·布雷博伊老爷（Mars Henry Brayboy）家的黑奴，有老詹姆斯·麦克莱恩老爷（Mars Jeems McLean）家的黑奴，还有杜加尔老爷自家的黑奴；另外，威尔明顿大道（Wilmington Road）边上还住着一伙自由黑人，夹着些穷白人。而这一带，只有杜加尔老爷家有葡萄园。俺估摸如今不大这样了，可从前，还没打仗、还当奴隶的那阵子，只要另一头有好吃的候着，黑人不嫌夜里赶五英里十英里的路。
+
+「葡萄园左近一带，黑人可多了去了。有老亨利·布雷博伊老爷（Mars Henry Brayboy）家的黑奴，有老詹姆斯·麦克莱恩老爷（Mars Jeems McLean）家的黑奴，还有杜加尔老爷自家的黑奴；另外，威明顿大道（Wilmington Road）边上还住着一伙自由黑人，夹着些穷白人。而这一带，只有杜加尔老爷家有葡萄园。俺估摸如今不大这样了，可从前，还没打仗、还当奴隶的那阵子，只要另一头有好吃的候着，黑人不嫌夜里赶五英里十英里的路。
 
 ===Original===
 “So atter a w’ile Mars Dugal’ begin ter miss his scuppernon’s. Co’se he ’cuse’ de niggers er it, but dey all ’nied it ter de las’. Mars Dugal’ sot spring guns en steel traps, en he en de oberseah sot up nights once’t er twice’t, tel one night Mars Dugal’﻿—he ’uz a monst’us keerless man﻿—got his leg shot full er cow-peas. But somehow er nudder dey couldn’ nebber ketch none er de niggers. I dunner how it happen, but it happen des like I tell you, en de grapes kep’ on a-goin’ des de same.
@@ -140,7 +141,8 @@ We assured him that we would be glad to hear how it all happened, and he began t
 “But bimeby ole Mars Dugal’ fix’ up a plan ter stop it. Dey wuz a cunjuh ’oman livin’ down ’mongs’ de free niggers on de Wim’l’ton Road, en all de darkies fum Rockfish ter Beaver Crick wuz feared er her. She could wuk de mos’ powerfulles’ kin’ er goopher﻿—could make people hab fits, er rheumatiz, er make ’em des dwinel away en die; en dey say she went out ridin’ de niggers at night, fer she wuz a witch ’sides bein’ a cunjuh ’oman. Mars Dugal’ hearn ’bout Aun’ Peggy’s doin’s, en begun ter ’flect whe’r er no he couldn’ git her ter he’p him keep de niggers off’n de grapevimes. One day in de spring er de year, ole miss pack’ up a basket er chick’n en poun’-cake, en a bottle er scuppernon’ wine, en Mars Dugal’ tuk it in his buggy en driv ober ter Aun’ Peggy’s cabin. He tuk de basket in, en had a long talk wid Aun’ Peggy.
 
 ===Chinese===
-「可后来老杜加尔老爷想出了个法子，要绝了这个祸根。威尔明顿大道那边自由黑人住的地方，有一个巫女（conjure woman），从罗克菲什（Rockfish）到比弗溪（Beaver Creek），这一带的黑人个个怕她。她能下顶厉害的那种咒——能叫人害羊痫风、得风湿，还能叫人一天天枯下去、枯死；人家还说，她夜里骑着黑人出门逛，因为她不光是个巫女，还是个女巫。杜加尔老爷听说了佩姬大娘（Aun’ Peggy）的种种手段，就盘算起能不能请她帮把手，把黑人从葡萄藤跟前挡开。一年春天，老夫人装起一篮子鸡肉、磅蛋糕，又添上一瓶斯卡珀农葡萄酒，杜加尔老爷把它搁上轻便马车，赶车去了佩姬大娘的小屋。他提着篮子进了门，跟佩姬大娘谈了老半天。
+
+「可后来老杜加尔老爷想出了个法子，要绝了这个祸根。威明顿大道那边自由黑人住的地方，有一个巫女（conjure woman），从罗克菲什（Rockfish）到比弗溪（Beaver Creek），这一带的黑人个个怕她。她能下顶厉害的那种咒——能叫人害羊痫风、得风湿，还能叫人一天天枯下去、枯死；人家还说，她夜里骑着黑人出门逛，因为她不光是个巫女，还是个女巫。杜加尔老爷听说了佩姬大娘（Aun’ Peggy）的种种手段，就盘算起能不能请她帮把手，把黑人从葡萄藤跟前挡开。一年春天，老夫人装起一篮子鸡肉、磅蛋糕，又添上一瓶斯卡珀农葡萄酒，杜加尔老爷把它搁上轻便马车，赶车去了佩姬大娘的小屋。他提着篮子进了门，跟佩姬大娘谈了老半天。
 
 ===Original===
 “De nex’ day Aun’ Peggy come up ter de vimya’d. De niggers seed her slippin’ ’roun’, en dey soon foun’ out what she ’uz doin’ dere. Mars Dugal’ had hi’ed her ter goopher de grapevimes. She sa’ntered ’roun’ ’mongs’ de vimes, en tuk a leaf fum dis one, en a grape-hull fum dat one, en a grape-seed fum anudder one; en den a little twig fum here, en a little pinch er dirt fum dere﻿—en put it all in a big black bottle, wid a snake’s toof en a speckle’ hen’s gall en some ha’rs fum a black cat’s tail, en den fill’ de bottle wid scuppernon’ wine. W’en she got de goopher all ready en fix’, she tuk ’n went out in de woods en buried it under de root uv a red oak tree, en den come back en tole one er de niggers she done goopher de grapevimes, en a’er a nigger w’at eat dem grapes ’ud be sho ter die inside’n twel’ mont’s.
@@ -258,7 +260,8 @@ We assured him that we would be glad to hear how it all happened, and he began t
 “W’en de sap ris nex’ spring, ole Henry ’n’inted his head ez yuzhal, en his ha’r ’mence’ ter grow des de same ez it done eve’y year. De scuppernon’ vimes growed monst’s fas’, en de leaves wuz greener en thicker dan dey eber be’n dyoin’ my rememb’ance; en Henry’s ha’r growed out thicker dan eber, en he ’peared ter git younger ’n younger, en soopler ’n soopler; en seein’ ez he wuz sho’t er han’s dat spring, havin’ tuk in consid’able noo groun’, Mars Dugal’ ’cluded he wouldn’ sell Henry ’tel he git de crap in en de cotton chop’. So he kep’ Henry on de plantation.
 
 ===Chinese===
-「第二年开春浆汁上来，老亨利照旧抹了脑袋，头发也照旧一年一茬地长。斯卡珀农藤长得飞快，叶子比俺记事儿以来哪一年都绿、都厚；亨利的头发也长得比哪年都旺，人瞧着一年比一年后生，一天比一天活泛。那年春天杜加尔老爷手头正缺人，因为新开了好些生地，他打定主意，等庄稼进了仓、棉花锄完末一遍苗，再卖亨利不迟。就这样，亨利留在了种植园上。
+
+「第二年开春浆汁上来，老亨利照旧抹了脑袋，头发也照旧一年一茬地长。斯卡珀农藤长得飞快，叶子比俺记事儿以来哪一年都绿、都厚；亨利的头发也长得比哪年都旺，人瞧着一年比一年后生，一天比一天活泛。那年春天杜加尔老爷手头正缺人，因为新开了好些生地，他打定主意，等庄稼种下地、棉花间完苗，再卖亨利不迟。就这样，亨利留在了种植园上。
 
 ===Original===
 “But ’long ’bout time fer de grapes ter come on de scuppernon’ vimes, dey ’peared ter come a change ober ’em; de leaves withered en swivel’ up, en de young grapes turn’ yaller, en bimeby eve’ybody on de plantation could see dat de whole vimya’d wuz dyin’. Mars Dugal’ tuk’n water de vimes en done all he could, but ’t wa’n’ no use: dat Yankee had done bus’ de watermillyum. One time de vimes picked up a bit, en Mars Dugal’ ’lowed dey wuz gwine ter come out ag’in; but dat Yankee done dug too close under de roots, en prune de branches too close ter de vime, en all dat lime en ashes done burn’ de life out’n de vimes, en dey des kep’ a-with’in’ en a-swivelin’.
@@ -286,7 +289,8 @@ We assured him that we would be glad to hear how it all happened, and he began t
 “It’s des ez true ez I’m a-settin’ here, miss. Dey’s a easy way ter prove it: I kin lead de way right ter Henry’s grave ober yander in de plantation buryin’-groun’. En I tell yer w’at, marster, I wouldn’ ’vise you to buy dis yer ole vimya’d, ’caze de goopher’s on it yit, en dey ain’ no tellin’ w’en it’s gwine ter crap out.”
 
 ===Chinese===
-「后来打起了仗，杜加尔老爷自己招了一队人马，开拔去打北方佬。他说，这仗打起来他高兴得很，他正巴望着，那坑走他钱的种葡萄北方佬每坑他一块钱，他就要宰一个北方仔回本。俺看他真干得出来——要不是北方佬起了疑心，先把他结果了。投降之后，老夫人搬进了城，黑人们都从种植园四散走了，这葡萄园打那以后就再没人侍弄过。」
+
+「后来打起了仗，杜加尔老爷自己招了一队人马，开拔去打北方佬。他说，这仗打起来他高兴得很，他正巴望着，那坑走他钱的种葡萄北方佬每坑他一块钱，他就要宰一个北方佬回本。俺看他真干得出来——要不是北方佬起了疑心，先把他结果了。投降之后，老夫人搬进了城，黑人们都从种植园四散走了，这葡萄园打那以后就再没人侍弄过。」
 
 「这故事是真的吗？」老人讲完这段叙述，安妮将信将疑，却又神情郑重地问。
 

@@ -27,13 +27,12 @@ I turned to walk to the station. I could not guess even remotely what time it wa
 It was half past five when I reached the station. A sleepy porter informed me that there would be a train to London, a slow train, at six.
 
 ===Chinese===
+
 想必是大约半个钟头之后，一套行动方案的最初端倪才来到我脑中。在这个奥黛丽的魔咒笼罩着万物的地方，我信不过自己，没法把我的处境清清楚楚、老老实实地推究明白。我身上那个挣扎着要忠于辛西娅的部分，在这里溃不成军。伦敦在向我呼唤。到了那边，我能思考，能安静地面对我的处境，能拿定主意。
 
 我转身向车站走去。此刻是什么时辰，我连个约数也估不出。太阳正透过树隙照耀，可园子外的大路上，还看不见上工的人们开始一天营生的动静。
 
 我走到车站时，是五点半。一个睡眼惺忪的搬运工告诉我，六点有一班去伦敦的火车，慢车。
-
----
 
 ===Original===
 I remained in London two days, and on the third went down to Sanstead to see Audrey for the last time. I had made my decision.

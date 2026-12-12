@@ -116,6 +116,7 @@ Black nodded.
 
 “There was,” said the baronet with a grin, “a high-spirited nephew, who ran away from home, and is believed to have been killed on a cattle-ranch in Texas. At any rate, Lord Verlond intends applying to the court to presume his death.”
 ===Chinese===
+
 「弗隆德嘛，亲爱的伙计，」从男爵说，「是这世上我万万不能开口借钱的人。」
 
 「他是个大富翁。」布莱克若有所思。
@@ -124,7 +125,7 @@ Black nodded.
 
 「没有继承人吗？」上校来了兴致。
 
-「有过一个。」从男爵咧嘴一笑，「一个血气方刚的侄子，从家里跑了，据信死在德克萨斯（Texas）的一座牧牛场上。反正弗隆德勋爵（Lord Verlond）打算向法院申请宣告他死亡。」
+「有过一个。」从男爵咧嘴一笑，「一个血气方刚的侄子，从家里跑了，据信死在得克萨斯（Texas）的一座牧牛场上。反正弗隆德勋爵（Lord Verlond）打算向法院申请宣告他死亡。」
 
 ===Original===
 “That was a blow for the old man,” said Black.
@@ -137,15 +138,16 @@ This statement seemed to amuse Sir Isaac. He leant back in his chair and laughed
 
 “Some interested people took the trouble to follow his movements. He went out to Texas and got on to a pretty bad ranch. Later, a man after his description was shot in a street fight; it was one of those little ranching towns that you see so graphically portrayed in cinema palaces.”
 ===Chinese===
+
 「这对老头儿是个打击。」布莱克说。
 
 这话似乎把艾萨克爵士逗乐了。他往椅背上一仰，大笑了好一阵。
 
-「打击！」他说，「亲爱的伙计，他恨那小子恨得比毒药还厉害。你瞧，弗隆德这一族的血脉——他是家族旁支的成员。那小子却是地地道道的嫡派弗隆德。老头儿恨的就是这个。我相信他把那孩子的小日子弄成了小地狱。他常在周末把那孩子叫到府上，好作践他，最后那孩子被逼急了，攒起全部零花钱，跑了。
+「打击！」他说，「亲爱的伙计，他恨那小子恨得比毒药还厉害。你瞧，弗隆德这一族的血脉——他是家族旁支的成员。那小子却是地地道道的嫡派弗隆德。老头儿恨的就是这个。我相信他把那孩子的小日子弄成了小地狱。他常在周末把那孩子叫到府上，好作践他，最后那孩子被逼急了，攒起全部零花钱，跑了。」
 
-「家族里的几个朋友追查到了他的下落；老头儿一步也没动身去找。朋友们在伦敦一家印刷所给他寻了几个月的活计。后来他出了国——拿一张移民船票，坐船去了美洲。
+「家族里的几个朋友追查到了他的下落；老头儿一步也没动身去找。朋友们在伦敦一家印刷所给他寻了几个月的活计。后来他出了国——拿一张移民船票，坐船去了美洲。」
 
-「有些好事的人不厌其烦地追踪他的行踪。他去了德克萨斯，进了一家糟糕透顶的牧场。后来，一个相貌同他对得上号的人在一场街斗中吃了枪子儿；就是那种小牧场镇——电影宫里演得活灵活现的地方。」
+「有些好事的人不厌其烦地追踪他的行踪。他去了得克萨斯，进了一家糟糕透顶的牧场。后来，一个相貌同他对得上号的人在一场街斗中吃了枪子儿；就是那种小牧场镇——电影宫里演得活灵活现的地方。」
 
 ===Original===
 “Who is the heir?” asked Black.
@@ -452,7 +454,8 @@ He was on his favourite hobby now, and Sir Isaac shifted uneasily, for the old m
 
 “Let us walk about a little,” said the girl.
 ===Chinese===
-「就在人捡到大多数不想结交的熟人的地方。」他说，「会员围场（members' enclosure）。不过赛马这行当如今体面得要命，艾基，真正一流的讨厌人物反倒难碰上了。
+
+「就在人捡到大多数不想结交的熟人的地方。」他说，「会员围场（members' enclosure）。不过赛马这行当如今体面得要命，艾基，真正一流的讨厌人物反倒难碰上了。」
 
 「上一回我去看赛马，你猜我瞧见了什么？茶室挤得水泄不通，门口都挤不进去；酒吧间空空荡荡。赛马这门行当完蛋了，艾基。」
 

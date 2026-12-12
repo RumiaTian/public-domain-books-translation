@@ -8,9 +8,10 @@ And Agatha was acting wistfully. He knew what would be the inevitable outcome of
 Oh, he was scared of that long red steel cage whose rumbling rollers were eternally heavy-lipped upon shining, continent-circling rods. If he forced himself to stay longer he would bang right off his head. Once upon a time he used to wonder at that great body of people who worked in nice cages: bank clerks in steel-wire cages, others in wooden cages, salespeople behind counters, neat, dutiful, respectful, all of them. God! how could they carry it on from day to day and remain quietly obliging and sane? If the railroad had not been cacophonous and riotous enough to balance the dynamo roaring within him, he would have jumped it long ago.
 
 ===Chinese===
+
 雷（Ray）和格兰特（Grant）在一条货轮上找到了活计。那条船要往南横渡太平洋去澳大利亚，再从那儿去欧洲。雷已经到了这一步：在铁路上再往前走一步都不可能了。费城和巴尔的摩，匹兹堡和华盛顿，他受够了，受够得想吐。铁路生活里那种从一间酒吧混到另一间酒吧的哥们儿情谊，他受得更是绰绰有余。
 
-而阿加莎（Agatha）呢，一颦一笑都透出怅惘的渴念。他明白，倘若顺着那缕幽微缠绵的渴念迎上半步，会有怎样的结局——那是注定的。用不了多久，他就会变成哈莱姆猪圈里一头心满意足的肥猪，养肥了预备下崽，生出一窝小黑猪来。倘若他看待事情能像杰克那样，他的一生该会多么不同！干脆短短暂地套上轭，从此什么都不必负责！可他和阿加莎都是文明传统的奴隶。……招摇过市的哈莱姆黑鬼……哈莱姆的黑鬼们！这样的话，他不知听过多少回，从工友们的嘴唇里喷出来，像一口口唾沫。它们追赶他，惊吓他，缠住他不放。他害怕有朝一日，肉身的冲动加上脑子对体面安逸那套模式的贪恋，会把他高远的梦从身体里撵出去，把他放瘪，放成那头心满意足的动物——招摇过市的哈莱姆黑鬼。「黑鬼欢腾的那套步态，我可不要，」每当对阿加莎的情欲像热病一样在他肉身里发作，他就这样咕哝。他从她那双大大的、含着梦一样哀愁的眼睛里，看见命运在暗中活动，把听天由命的柔顺一点一点注满那双眼睛，一心要把他圈住、套牢，套成哈莱姆一千个黑鬼里的平平常常的一个。于是他恨阿加莎，并且为了逃遁，把自己黑黢黢地裹进自恋里。
+而阿加莎（Agatha）呢，一颦一笑都透出怅惘的渴念。他明白，倘若顺着那缕幽微缠绵的渴念迎上半步，会有怎样的结局——那是注定的。用不了多久，他就会变成哈莱姆猪圈里一头心满意足的肥猪，养肥了预备下崽，生出一窝小黑猪来。倘若他看待事情能像杰克那样，他的一生该会多么不同！干脆短暂地套上轭，从此什么都不必负责！可他和阿加莎都是文明传统的奴隶。……招摇过市的哈莱姆黑鬼……哈莱姆的黑鬼们！这样的话，他不知听过多少回，从工友们的嘴唇里喷出来，像一口口唾沫。它们追赶他，惊吓他，缠住他不放。他害怕有朝一日，肉身的冲动加上脑子对体面安逸那套模式的贪恋，会把他高远的梦从身体里撵出去，把他放瘪，放成那头心满意足的动物——招摇过市的哈莱姆黑鬼。「黑鬼欢腾的那套步态，我可不要，」每当对阿加莎的情欲像热病一样在他肉身里发作，他就这样咕哝。他从她那双大大的、含着梦一样哀愁的眼睛里，看见命运在暗中活动，把听天由命的柔顺一点一点注满那双眼睛，一心要把他圈住、套牢，套成哈莱姆一千个黑鬼里的平平常常的一个。于是他恨阿加莎，并且为了逃遁，把自己黑黢黢地裹进自恋里。
 
 唉，他怕那个红色的长钢笼子，怕它那隆隆滚转的轮轴，永远厚着脸皮压在闪亮的、环贯大陆的钢杆上。他要再强迫自己多待些时候，脑袋非撞裂不可。从前他曾纳闷过那一大帮在漂亮笼子里讨生活的人：银行职员关在钢丝笼子里，另一些关在木头笼子里，柜台后面站着售货员，一个个衣着整洁，恪尽职守，恭恭敬敬。老天！他们怎么能日复一日地撑下来，还始终安安静静、有求必应、神志健全？倘若不是铁路上这般嘈杂喧腾，刚好抵得住他体内那台轰鸣的发电机，他早就跳出去不干了。
 

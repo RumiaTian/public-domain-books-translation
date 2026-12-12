@@ -14,8 +14,6 @@ So he arrived at Great Queen Street. He was introduced to Madam Harcourt. She ca
 
 于是他到了大女王街。他被引见给哈考特夫人。夫人出身古老的清教徒世家，眼见克里斯托弗厮混的那班朋友，自然要循着体统痛心一番。有几回他撞见她用一种哀伤的端庄神色打量自己，惹得他烦恼得难以言表。好容易挨到晚饭用罢，夫人离席，把丈夫和客人留给瓶中之酒，他这才松了口气。
 
----
-
 ===Original===
 Harcourt pushed the decanter towards him.
 
@@ -37,8 +35,6 @@ Christopher obeyed the first behest.
 “我想我什么也没做，”他说。“我的日子平淡无事得很。你倒该有更多话讲给我听。”
 
 “哦，我……！不，我做我的差事，其余的没什么可说。来，说说你自己吧！”
-
----
 
 ===Original===
 Christopher laughed.
@@ -66,8 +62,6 @@ Christopher tilted his glass so that the red wine caught the light, and sparkled
 
 “奇怪！我还道勋爵大人断不会离开白厅这么久。”
 
----
-
 ===Original===
 “If you cast your mind back,” said Christopher, slowly, “you will remember that there was a slight difference﻿—between His Majesty and my master. Roxhythe found it expedient to go abroad for a while.”
 
@@ -90,8 +84,6 @@ Christopher tilted his glass so that the red wine caught the light, and sparkled
 
 “他在荷兰有许多朋友，想去望一望，”克里斯托弗答道。
 
----
-
 ===Original===
 Harcourt drew him on to the subject of the Prince of Orange. He wanted to know if Christopher had ever seen him. In fact, there was much that he wanted to know. He insisted that Christopher should tell him of his life with Roxhythe. At the end of the recital he regarded Christopher rather strangely for a moment. Then he smiled.
 
@@ -109,8 +101,6 @@ Christopher felt that this was not true.
 克里斯托弗觉得这话并非由衷。
 
 “换到我家主人手底下做事，您会觉得同罗素勋爵治下大不一样！”他说。“我想您不会喜欢我这种日子。”
-
----
 
 ===Original===
 “Perhaps not. By the way, I saw Lord Roxhythe at the play the other night. What a comely man he is!”
@@ -134,8 +124,6 @@ Christopher warmed.
 
 “我不是指权势。我是说，他有一副伟大的天性。”
 
----
-
 ===Original===
 Harcourt pushed his chair back from the table, so that his face was slightly in the shadow.
 
@@ -153,8 +141,6 @@ Harcourt pushed his chair back from the table, so that his face was slightly in 
 “您不认得他！”克里斯托弗急忙说。“他勇敢，正直，又精——”他陡然住口。
 
 “精明？”哈考特顺水推舟地替他收了尾。“他可看不出这一层。”
-
----
 
 ===Original===
 Christopher recovered himself.
@@ -178,8 +164,6 @@ Christopher recovered himself.
 
 “是啊。”哈考特心不在焉地剥着一颗干果。“想必正因如此，他才不掺和那些阴谋勾当。”
 
----
-
 ===Original===
 “He has no taste for plotting,” replied Christopher, in all good faith. “Indeed he laughs at intrigue.”
 
@@ -201,8 +185,6 @@ The shrewd eyes looked up for a moment and fell once more.
 那双精明的眼睛抬起来望了一瞬，又垂了下去。
 
 “又出门了？”哈考特问。“恐怕你家主人秉性风流得紧，克里斯！我猜，巴黎？”
-
----
 
 ===Original===
 Christopher sipped his wine.
@@ -226,8 +208,6 @@ Christopher sipped his wine.
 
 “无论她是谁，想必风情万种，”他评了一句。“这一年里，勋爵大人往法国跑得那样勤。我们原不信那单单是为着一个女人。他在那边必有正事，不是么？”
 
----
-
 ===Original===
 Christopher’s brows drew perceptively nearer.
 
@@ -246,8 +226,6 @@ Harcourt ate his nut.
 
 “恕我冒昧！凡与您相干的事，我都有兴味，克里斯。咱们谈点别的吧！”
 
----
-
 ===Original===
 Christopher went home, thinking hard. Unperceptive he might be, but he was wise enough to see that Harcourt had been more than casually curious about his affairs. He went over the evening in his mind. First the questions concerning the journey to Holland; then the questions concerning my lord’s French journeys. Christopher remembered that Lady Frances had talked to him on that subject. She had wanted to know what it was that drew my lord to Paris. Well, he had not known. He still did not know. He guessed that it was some woman for it was always that. He had not puzzled over the matter at all. It was not unusual for Roxhythe to journey to Paris; no one, save Lady Frances and Harcourt, had thought it unusual. Why should these two strive to draw explanations from him? What did they suspect? Why did they suspect? He resolved to speak to Roxhythe himself. If he had aught to confide, surely my lord would tell it to him?
 
@@ -261,8 +239,6 @@ It was a letter such as his mother might have written. Christopher folded it car
 克里斯托弗走进藏书室，点起蜡烛。他发现弗朗西丝夫人发来的一张请柬，邀他择日过府一叙。夫人嗔怪他怠慢——用她自己的说法——还认定他早已腻了她了！
 
 那封信写得就像出自他母亲的手笔。克里斯托弗把它仔细折好，收了起来。
-
----
 
 ===Original===
 Next day he went to her house, and was admitted into my lady’s private parlour. It was a tastefully furnished room, hung in blue and gold to suit my lady’s colouring. It looked south on to the gardens.
@@ -280,13 +256,11 @@ Frances came to him, wonderfully dressed and coiffed.
 
 弗朗西丝迎上前来，衣饰发式装扮得妙不可言。
 
-“你这促狭的孩子！想不到竟要我个人打发人去请你！”她容他吻了吻手。“招了吧！你没有可辩解的了？”
+“你这促狭的孩子！想不到竟要我亲自打发人去请你！”她容他吻了吻手。“招了吧！你没有可辩解的了？”
 
 “我不敢太常来搅扰您呀，弗朗西丝夫人！”克里斯托弗讷讷地说。
 
 “胡说！”她坐了下来。“你不知道我就喜欢身边围着些年轻活泼的人儿么？”
-
----
 
 ===Original===
 “It is very kind of you,” said Christopher. “I love to come.”
@@ -314,8 +288,6 @@ Frances came to him, wonderfully dressed and coiffed.
 
 “那也该有了！罢了，你还年轻。这种事顶好躲得远远的。……”她叹了口气。“这是个伤心世道，克里斯，我过的又是一段荒唐日子！所以这里头的门道我全懂！除非你觅着个顶顶正经的好姑娘，否则我可不许你有什么甜心！”
 
----
-
 ===Original===
 “Indeed, I do not want one!”
 
@@ -333,8 +305,6 @@ Frances came to him, wonderfully dressed and coiffed.
 “只要有您在场，那自然如此！”克里斯托弗答道。
 
 “我自然在场。你可不许拿甜言蜜语灌我！好吧，正如我说的，这场欢宴必须大获成功。因为我打算恭请国王陛下大驾光临，为它增光。”
-
----
 
 ===Original===
 “Will he?” asked Christopher, wide-eyed.
@@ -354,8 +324,6 @@ Frances came to him, wonderfully dressed and coiffed.
 
 “你知道要紧！若是保不齐罗克斯海斯肯赏光，谁还敢起款待王室的念头。所以我必须保个万全。难就难在这里。大卫这个人靠不住。你只道十拿九稳，直到最后一刻——嘿，睁眼一看，罗克斯海斯没影了！”
 
----
-
 ===Original===
 “He would never serve you so.” Christopher shook his head. “You have only to ask him.”
 
@@ -373,8 +341,6 @@ Frances came to him, wonderfully dressed and coiffed.
 “我能帮上您什么忙呢？”克里斯托弗纳罕。
 
 “木头孩子！头一桩，你得看着他，那一晚别的请帖他一概不许应。哦，可不是，这种事出过的，克里斯。罗克斯海斯请帖来者不拒，一概应承，到头来发现同一个晚上积了足足六张。于是索性统统丢开，单去那家没请他的宅门。好了，别笑！这是顶要紧的事。你肯向我担保，不让这种事发生么？”
-
----
 
 ===Original===
 “I promise it shall not happen!” chuckled Christopher. “But what am I to do if your invitation comes not first?”
@@ -394,8 +360,6 @@ Frances came to him, wonderfully dressed and coiffed.
 
 “你求他的，他都会照办，千万别担心！我真个觉得，他对你有那么几分情意。”
 
----
-
 ===Original===
 Christopher flushed.
 
@@ -413,8 +377,6 @@ Lady Frances looked at him for a moment. Her bright eyes softened.
 弗朗西丝夫人望了他片刻。明亮的眼眸柔和了下来。
 
 “克里斯，好孩子，别太爱罗克斯海斯，”她说。话音里的笑意褪尽了。
-
----
 
 ===Original===
 Christopher’s thoughts leapt back two years. He saw himself walking with de Staal in Rotterdam, and heard de Staal’s warning:
@@ -438,8 +400,6 @@ Lady Frances stared down at her rings.
 
 “我喜欢你，克里斯。我——不愿你——受伤害。”
 
----
-
 ===Original===
 “… One day, per’aps, he hurt you ver’ mooch, eef you not take care. So I warn you.﻿ ﻿…”
 
@@ -454,8 +414,6 @@ Lady Frances stared down at her rings.
 
 “我说不上来，克里斯。我也不知道。可是罗克斯海斯——终究是罗克斯海斯，我想总有一天你会失望的。你当他伟大非常，良善非常；倘若并非如此呢？倘若他没有那样真诚呢？”
 
----
-
 ===Original===
 “It is impossible! When have you found him untrue? What right have you to warn me against him?”
 
@@ -469,8 +427,6 @@ She laid an impulsive hand on his arm.
 她情不自禁地把手搭上他的手臂。
 
 “没有——没有缘故！诚然，那或许是绝无可能的！可是——唉，他绝不会回报你的敬爱！他除了自己，谁也不放在心上！我不愿你把他想得十全十美——不愿你这样地敬若神明！我不愿你这样深深受他左右！”
-
----
 
 ===Original===
 Christopher’s eyes were flashing.
@@ -494,8 +450,6 @@ Christopher’s eyes were flashing.
 
 “这事咱们别再谈了！你大大怪罪我了，我知道！可是——记住我的话，克里斯！”
 
----
-
 ===Original===
 The angry look died out of his eyes.
 
@@ -514,8 +468,6 @@ Lady Frances nodded.
 
 “咱们真正要商量的，是怎么把他弄到我的假面舞会上来，”她说。“瞧我又跑题了。”
 
----
-
 ===Original===
 “I’ll send him to you,” promised Christopher. “I think he will be only too honoured.”
 
@@ -533,8 +485,6 @@ Lady Frances nodded.
 “您——您真是太好了！”克里斯托弗嚷道。“多谢多谢，不过您当真用得着我么？”
 
 “不然我何至于请你。好了，听着，克里斯！我已拿定主意，舞会顶好放在六月，只要我不改主意，便定在六月。请帖还得过些时日才发，不过你可以先告诉罗克斯海斯。再告诉他，我这场欢宴成不成，全系于他肯不肯赏光。这话正搔着他的虚荣心。”
-
----
 
 ===Original===
 “I will. I’ll tell him as soon as he comes home.” The words were hardly out of his mouth before he had regretted them.

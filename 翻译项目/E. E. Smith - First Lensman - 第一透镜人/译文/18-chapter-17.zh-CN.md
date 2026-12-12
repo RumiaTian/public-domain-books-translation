@@ -304,9 +304,8 @@ Kinnison *fils* cursed and damned fulminantly the edict which had forbidden arms
 He got.
 
 ===Chinese===
-他滚了。
 
----
+他滚了。
 
 ===Original===
 “That buttons thionite up, don’t you think?” Rod Kinnison asked. “And the lawyers will have plenty of time to get the case licked into shape and lined up for trial.”
@@ -576,7 +575,8 @@ Bennett had been informed of the First Lensman’s arrival, and Kinnison had bee
 “Not only that, but the enthusiasm will carry through. We’ll be piping hot and ready to go. But about this stumping﻿—you said I’d better start as soon as we get back?”
 
 ===Chinese===
-「还不止如此，这股热忱会一路保持下去。到时候我们热气腾腾、随时能战。不过，说回巡回拉票演说——你是说我最好一回咱们就动身？」
+
+「还不止如此，这股热忱会一路保持下去。到时候我们热气腾腾、随时能战。不过，说回巡回拉票演说——你是说咱们一回去我最好就动身？」
 
 ===Original===
 “Within a few days, I’d say.”

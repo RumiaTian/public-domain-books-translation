@@ -5,7 +5,7 @@ The night after we had chased the Tough Customer and the Rat from Birch Island w
 Everybody knows it is hardly worth while going fishing unless you have worms or minnows for bait. Minnows are the best bait, but they are hard to get and harder to keep, so nearly everybody uses worms. When everything is moist, you can dig worms almost anywhere on the island, but, when a dry spell comes on, the ground gets drier and drier, and the worms go down so deep that you can dig for an hour out back of the cottages and not get a worm. Then there is only one place on the island where you can get worms. That is in what we all called Mosquito Hollow. This year the worms went deep, and we had to try Mosquito Hollow for them.
 
 ===Chinese===
-我们把凶汉（the Tough Customer）和耗子（the Rat）从桦树岛赶走的第二天晚上，我们在五友虫矿（Five Friends’ Worm Mine）的竖井屋里开了个会，这个虫矿是我们的海盗陆地寻宝探险公司（Land Pirate’s Treasure-Hunting and Exploration Company）的产业，几天前我们刚成立的。
+我们把凶汉和耗子从桦树岛赶走的第二天晚上，我们在五友虫矿（Five Friends' Worm Mine）的竖井屋里开了个陆地海盗寻宝探险公司的会。这个虫矿是我们几天前开办的。
 大家都知道，除非有蚯蚓或小鱼当鱼饵，否则钓鱼根本不值得。小鱼是最好的鱼饵，但很难弄到，更难养活，所以几乎所有人都用蚯蚓。地里湿润的时候，在岛上几乎任何地方都能挖到蚯蚓。但一旦干旱来临，土地越来越干，蚯蚓会钻得很深，你在小屋后面挖上一个小时也挖不到一条。这时，岛上唯一能挖到蚯蚓的地方，就是我们都叫它“蚊子洼”（Mosquito Hollow）的地方。今年蚯蚓钻得很深，我们不得不去蚊子洼试试。
 
 ===Original===
@@ -19,11 +19,11 @@ Jibby was with us when we said we guessed we would have to try Mosquito Hollow f
 This was true. Jibby always wore tortoiseshell rim spectacles, and he did swell up when a mosquito bit him.
 
 ===Chinese===
-吉比（Jibby）当时和我们在一起，我们说估计得去蚊子洼挖蚯蚓，话音刚落，他就坐在一根浮木上，闭上眼睛，把手指按在鼻子旁边。
-“你这是干嘛？”旺普斯·斯梅尔（Wampus Smale）问他。
+吉比当时和我们在一起，我们说估计得去蚊子洼挖蚯蚓，话音刚落，他就坐在一根浮木上，闭上眼睛，把手指按在鼻子旁边。
+“你这是干嘛？”旺普斯·斯梅尔问他。
 “为了蚯蚓，”吉比说。
 “想闻出它们在哪儿？”旺普斯笑着问。
-“也许吧，”吉比·琼斯（Jibby Jones）说，“挖蚯蚓的事我也想出份力，可你们知道我去不了蚊子洼。我在想——”
+“也许吧，”吉比·琼斯说，“挖蚯蚓的事我也想出份力，可你们知道我去不了蚊子洼。我在想——”
 “为什么去不了蚊子洼？”旺普斯问。
 “要不是因为这副眼镜，我还能忍忍，”吉比说，“蚊子会钻到眼镜后面去，我打不着。然后我就肿起来。”
 这是真的。吉比总是戴着玳瑁框眼镜，蚊子一咬他，他就会肿起来。
@@ -40,7 +40,7 @@ We laughed, but Jibby Jones was entirely serious. If he had ever heard, or read,
 “你想什么？”旺普斯问。
 “我在想，能不能像人们逗蛇那样，吹笛子把蚯蚓逗出来，”吉比说，“要是能，我们或许可以弄支笛子，把蚯蚓逗出来，不管干旱把它们送得多深。不过我从没听说过笛子能逗蚯蚓。”
 我们都笑了，但吉比·琼斯是认真的。要是他听说过或读过逗蚯蚓的事，他肯定会试，因为他就是这种人。但他没听说过。
-“不，”他说，“我觉得这招行不通。要是行得通，艾萨克·沃尔顿（Izaak Walton）早就写在他的钓鱼书里了。我得想别的办法。”
+“不，”他说，“我觉得这招行不通。要是行得通，艾萨克·沃尔顿早就写在他的钓鱼书里了。我得想别的办法。”
 
 ===Original===
 “No, don’t you bother,” Tad said. “We’ll get the worms.”
@@ -50,7 +50,7 @@ Mosquito Hollow is the lowest ground on Birch Island and the dampst, and that is
 “Don’t you bother, Jibby,” I said. “We’ll get worms for all of us.”
 
 ===Chinese===
-“不，你别操心了，”塔德（Tad）说，“我们会挖到蚯蚓的。”
+“不，你别操心了，”塔德说，“我们会挖到蚯蚓的。”
 于是我们都这么说，因为我们知道吉比被蚊子咬了会肿成什么样。有些人肿有些人不肿，但吉比会肿。而蚊子洼差不多是全世界蚊子最多的地方。
 蚊子在桦树岛上任何地方都够多的了，因为从池塘和沼泽飞来的蚊子数以十亿计，但在蚊子洼，简直像是全世界的蚊子都聚到了一个地方。一秒钟内，一百只蚊子就会落上你的手，同时开始咬。
 蚊子洼是桦树岛上地势最低、最潮湿的地方，所以那里总是有蚯蚓，但也正因为如此，那里总是有蚊子。它在岛的尽头，所有真正的小屋都在它上面。那里有一间旧棚屋，大概跟游戏房差不多大，但已经好多年没人住了——我想是因为蚊子太多。洼地周围和里面，荨麻长得像人头那么高，挡住了风，蚊子简直把这儿当成了蚊子世界的首府。早春时节蚊子还不算太多，但到了夏天，蚊子多得数不清，它们的噪音听起来像锯木厂一样。
@@ -71,7 +71,7 @@ That did not seem so, but he proved it was so.
 
 ===Chinese===
 于是吉比跟我们沿河边小路走，但快到旧棚屋时，他坐在一根榆树根上，琢磨怎么才能弄到蚯蚓又不被蚊子咬，而我们其他人则钻进荨麻丛去挖蚯蚓。其实没多远，可我们一到低地，蚊子就扑上来了。我们所有人都开始拍打脖子、脸、手和胳膊，抽打后背、脚踝和腿，跳来跳去，挥舞着手臂。
-我们带着铁锹和锡罐。旺普斯把铲子插进地里，然后大叫起来，开始到处拍打自己。塔德抓住铲柄，用力一铲，翻起一块土，然后他也开始大叫着拍打自己。我用脚踢开土块，捡起一条肥蚯蚓放进罐子里，然后也大叫起来拍打自己。斯基皮（Skippy）连一条蚯蚓都没捡；他只是大叫着拍打，然后拖着铲子朝河岸狂奔，我们都跟着他跑了。没用；蚊子太凶猛了，我们受不了。
+我们带着铁锹和锡罐。旺普斯把铲子插进地里，然后大叫起来，开始到处拍打自己。塔德抓住铲柄，用力一铲，翻起一块土，然后他也开始大叫着拍打自己。我用脚踢开土块，捡起一条肥蚯蚓放进罐子里，然后也大叫起来拍打自己。斯基皮连一条蚯蚓都没捡；他只是大叫着拍打，然后拖着铲子朝河岸狂奔，我们都跟着他跑了。没用；蚊子太凶猛了，我们受不了。
 吉比·琼斯还坐在我们离开时的地方，我们开始挠脚踝，揉脖子、脸和手背，嘴里喊着“天哪！”“哎呀！”“哦，老天！”因为被咬得够呛。
 “我一直在等你们回来，”吉比·琼斯说。
 “嗯，我们回来了，”我说，“我猜我们待的时间不够长，没让你想我们吧，对吧？”
@@ -92,7 +92,7 @@ We saw that was true and we said so.
 “I wouldn’t want to do that,” Jibby said, as solemn as an owl. “I didn’t think of doing that. I thought of mining in the old shack over yonder. It has a dirt floor and it has screens over the windows and at the door. I thought we could go into the shack and close the screen door and sink a shaft there, and then tunnel out under Mosquito Hollow and get the worms. I don’t suppose a worm cares whether you dig down to get him or tunnel up under him to get him. I never heard so.”
 
 ===Chinese===
-“因为我的鼻子，”他说，“旺普斯的鼻子几乎不算鼻子——就一小块——但我的鼻子像船首三角帆（jib sail）。就像从我脸上伸出的一个大三角。你量旺普斯的脸，量到的就是蚊子能咬到的所有面积，因为他的鼻子不算什么。但你量我的脸，量到鼻子时，还得量我的鼻子。你得量我鼻子一侧的底边、高和斜边，再量另一侧的底边、高和斜边，加起来面积可不小。蚊子在我鼻子上能咬的地方，比你们任何人都多。”
+“因为我的鼻子，”他说，“旺普斯的鼻子几乎不算鼻子——就一小块——但我的鼻子像船首三角帆。就像从我脸上伸出的一个大三角。你量旺普斯的脸，量到的就是蚊子能咬到的所有面积，因为他的鼻子不算什么。但你量我的脸，量到鼻子时，还得量我的鼻子。你得量我鼻子一侧的底边、高和斜边，再量另一侧的底边、高和斜边，加起来面积可不小。蚊子在我鼻子上能咬的地方，比你们任何人都多。”
 我们承认这是真的，也说了。
 “所以我觉得最好想个办法弄到我们需要的蚯蚓，又不被蚊子咬，”吉比说，“我想出来了。”
 “怎么弄？”我问他。
@@ -111,7 +111,7 @@ We began planning while it was daylight, but before we were through we had light
 当然，吉比是在开玩笑，说蚯蚓在不在乎我们怎么抓它们。但他一提到蚯蚓矿，我们都纳闷为什么从没想过这个主意。仔细想想，从蚊子几乎能把人活活吃掉的地方挖蚯蚓，开矿是唯一合理的办法。你在地底下，蚊子咬不到你，而且你在最深的地方，能挖到最大最好的蚯蚓。你有自己的矿，什么时候需要鱼饵，就下矿挖点蚯蚓矿石，把蚯蚓取出来。
 吉比还没说完，我们就冲向旧棚屋。门和窗户上的纱网还算凑合——即使生了锈也够用了——没一会儿，塔德就用铁锹在坚硬的地面上画出了该挖的竖井的大小。但吉比没跟我们在一起。我们太兴奋了，一开始没注意到他不在，但当我们开始试着挖那坚硬的地面时，他扛着一把真正的挖沟镐进来了。这正是我们需要的。吉比总是想得周全。
 蚯蚓矿大获成功。我们轮流挖竖井，有些人挖，有些人在挖出来的土里找蚯蚓，有些人把土运出棚屋倒掉。竖井里挖出来的土是富矿，但蚯蚓含量不算很高；是低品位矿石，蚯蚓个头中等偏小。
-我们一边干活一边聊了很多，决定把矿命名为“五友虫矿”。我们对挖蚯蚓和把矿经营得一流那么着迷，连钓鱼都忘了。想到我们大概是世界上第一批蚯蚓矿工，而这又是世界上唯一的蚯蚓矿，简直太棒了。所以从那以后，只要我们想要蚯蚓，就下棚屋去挖一些。这就是五友虫矿的来历，那间旧棚屋就是“竖井屋”，我们在这里开会，讨论海盗陆地寻宝探险公司的计划。
+我们一边干活一边聊了很多，决定把矿命名为“五友虫矿”。我们对挖蚯蚓和把矿经营得一流那么着迷，连钓鱼都忘了。想到我们大概是世界上第一批蚯蚓矿工，而这又是世界上唯一的蚯蚓矿，简直太棒了。所以从那以后，只要我们想要蚯蚓，就下棚屋去挖一些。这就是五友虫矿的来历，那间旧棚屋就是“竖井屋”，我们在这里开会，讨论陆地海盗寻宝探险公司的计划。
 我们天还亮着就开始计划，但等我们计划完，已经点上了灯笼。
 
 ===Original===
@@ -123,11 +123,11 @@ Jibby drew a deep, solemn breath, if you can call a breath solemn. He looked at 
 As soon as Jibby said it, we all wondered why we hadn’t known it from the first minute. It looked like a pine tree, once anybody said so, and it was in the corner of the lot, where all the John A. Murrell signal pines were.
 
 ===Chinese===
-首先，吉比从帽子里取下别着的地图，铺在一个旧锡桶的底上。即使纸不旧，看起来也旧了，又脏又黄。整张地图还没我手掌大。我们先看背面，上面清清楚楚写着“里弗班克”（Riverbank）几个字。然后吉比把地图翻过来。我们都凑过去看。
-地图跟凶汉给耗子解释的一模一样。上面标着“河”的河流，还有沼泽，还有汇入沼泽的小溪，还有十字路口，还有房子，还有藏宝处可能的X标记，还有指向北的箭头。上面有“2-3英里”和“格陵兰”（Greenland）。
+首先，吉比从帽子里取下别着的地图，铺在一个旧锡桶的底上。即使纸不旧，看起来也旧了，又脏又黄。整张地图还没我手掌大。我们先看背面，上面清清楚楚写着“里弗班克”几个字。然后吉比把地图翻过来。我们都凑过去看。
+地图跟凶汉给耗子解释的一模一样。上面标着“河”的河流，还有沼泽，还有汇入沼泽的小溪，还有十字路口，还有房子，还有藏宝处可能的X标记，还有指向北的箭头。上面有“2-3英里”和“格陵兰”。
 “没错！”旺普斯说，“小溪流入格陵兰沼泽的样子，跟格陵兰沼泽流入河的样子差不多。看看X在哪儿。从代表房子的那个方块后面画一条直线，正好指向那个X。宝藏肯定在那儿！除非是在箭头指向的地方，就是小溪过路那儿。”
 吉比深吸了一口气，庄重得没法再庄重。他带着敬畏的神情看着我们。
-“伙计们，”他说，“这才是真地图！不管是谁画的，为什么画的，这是一张真正的海盗陆地藏宝图。因为那不是箭头。那是棵松树——一棵信号松树；那是约翰·A·默雷尔（John A. M’rell）的信号松！”
+“伙计们，”他说，“这才是真地图！不管是谁画的，为什么画的，这是一张真正的陆地海盗藏宝图。因为那不是箭头。那是棵松树——一棵信号松树；那是约翰·A·默雷尔的信号松！”
 吉比一说出口，我们立马纳闷为什么一开始没看出来。一旦有人说那是棵松树，它看起来确实像，而且它在土地的角落，所有约翰·A·默雷尔的信号松都在那儿。
 
 ===Original===
@@ -175,7 +175,7 @@ But Jibby Jones had spread himself flat on the ground alongside the barbed-wire 
 And then we heard Jibby Jones, off in the cornfield, calling “Hi-hoo! Hi-hoo!” and we hunched under the barbed wire and hurried through the corn to where he was.
 
 ===Chinese===
-第二天一早，我们检查了旺普斯的摩托艇，加满了油，每人带了份午餐，一大早就出发去格陵兰沼泽了。我们带着铁锹、一把旧十字镐，还有一个结实的麻袋用来装宝藏。阳光灿烂，河面因为凉爽的微风泛着小浪，一切都很棒、很刺激、很美妙。船开得很快，没多久我们就沿着伊利诺伊州（Illinois）那边的河岸行驶，就在格陵兰沼泽口下方。
+第二天一早，我们检查了旺普斯的摩托艇，加满了油，每人带了份午餐，一大早就出发去格陵兰沼泽了。我们带着铁锹、一把旧十字镐，还有一个结实的麻袋用来装宝藏。阳光灿烂，河面因为凉爽的微风泛着小浪，一切都很棒、很刺激、很美妙。船开得很快，没多久我们就沿着伊利诺伊州那边的河岸行驶，就在格陵兰沼泽口下方。
 吉比从帽子里取出地图看了看。
 “这下对了，”他说，“现在我们知道了地图上唯一不知道的东西。现在我们明白了沼泽口下面那些交叉的涂鸦标记是什么意思。那是沼泽。就好像画地图的人说：‘如果你来找宝藏，别在这儿上岸，这是沼泽。’”
 于是我们拐进沼泽，朝小溪口驶去，首先看到的是烟。烟从溪岸上飘来，但生火的地方被柳树挡住了。直到我们到达小溪，才看到一条小艇拴在溪边，岸边有一堆火，上面吊着个锡桶，凶汉和耗子坐在一根圆木上，从一个平底锅里吃东西。

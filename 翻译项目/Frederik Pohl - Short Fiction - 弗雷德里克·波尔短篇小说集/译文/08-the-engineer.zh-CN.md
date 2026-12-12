@@ -22,7 +22,7 @@ Still, it did look kind of serious. The water driving in the pitted faults had t
 Muhlenhoff flicked off the screen and marched into the room where the Engineering Board was waiting in attitudes of flabby panic.
 
 ===Chinese===
-电视屏幕上，事情显得比实际更严重——米伦霍夫（Muhlenhoff）狠狠盯着屏幕，这么告诉自己。往下一英里多地，总会有些小小的技术问题。深海油井之所以至今还在那儿等着人，就是这个道理。
+电视屏幕上，事情显得比实际更严重——米伦霍夫（Muhlenhoff）狠狠盯着屏幕，这么告诉自己。往下一英里多地，总会有些小小的技术问题。深海油井之所以至今还在那儿，就是这个道理。
 
 不过，看上去确实有几分严重。顺着蚀坑裂纹往里灌的水，背后顶着一千八百米的水压，砸到哪里都不溅水花——只管捣毁。米伦霍夫眼看着一扇舱壁在一片水雾爆炸中塌了下去；远程摄像机捕捉到飞散咸水的一小滴，屏幕上的画面颤了颤、缩了缩，又带着一波横抖回来了。
 
@@ -80,12 +80,9 @@ Each of the executives assumed some version of a cheerful, courageous attitude. 
 ===Chinese===
 他镇住了他们；他们都在听。他斩钉截铁地说：“我要一支特别工作组，由一名石油化学家、一名振动专家、一名流体静力学专家和一名结构工程师组成。按需增选数学家和计算机人员。我会把所有能处理傅里叶级数以上运算的机器都批给你们使用。工作组的工作分两个阶段。第一阶段，成员尽量压缩手下的班子。第一阶段的目标，是查明泄漏的成因，并预测工程其他部位是否可能发生类似泄漏。等拿到工作组的初步近似结果，我将着手设立第二阶段，处理对策。”
 
-他顿了顿。“诸位，”他说，“我们不能乱了方寸。我们不能恐慌。也许大西洋公司史上最严重的技术危机就摆在我们面前。你们最要紧的职责，是随时随地保持——乐观勇敢的姿态。我们绝不能、重复一遍、不能，让工程的技术下层因为我们没能做出好榜样而陷入恐慌。”他挨个把他们狠狠瞪了一遍。“还有，”他收尾道，“要是我听说谁突然发现在岸上有急事非办不可——那位最好先去量身油泥猴的工装，因为那就是他明天的差事。明白？”
+他顿了顿。“诸位，”他说，“我们不能乱了方寸。我们不能恐慌。也许大西洋公司史上最严重的技术危机就摆在我们面前。你们最要紧的职责，是随时随地保持——乐观勇敢的姿态。我们绝不能、重复一遍、不能，让工程的技术下层因为我们没能做出好榜样而陷入恐慌。”他挨个把他们狠狠瞪了一遍。“还有，”他收尾道，“要是我听说谁突然发现在岸上有急事非办不可——那位最好先去量身定做油泥猴的工装，因为那就是他明天的差事。明白？”
 
 每位高管都摆出了某种版本的乐观勇敢姿态。一个个面如死灰，连自己看着都害怕。
-
----
-
 ===Original===
 Muhlenhoff stalked into his private office, the nerve-center of the whole bulkheaded works.
 
@@ -157,9 +154,6 @@ Well, why not?
 也许有一天，海图上会写：米伦霍夫海盆（Muhlenhoff Basin）。
 
 嗯，有什么不可以？
-
----
-
 ===Original===
 The emergency intercom was flickering its red call light pusillanimously. Muhlenhoff calmly lifted the handset off its cradle and ignored the tinny bleat. When you gave an order, you had to leave the men alone to carry it out.
 
@@ -227,9 +221,6 @@ Said the author:
 > “所谓‘政治将军’的得势，意味着军队效率的衰退。在其他条件相当的情况下，心无旁骛的职业军人，必胜过半是军人半是政客的军官。一个以打赢战争为唯一职事的将军，必胜过这样的对手——他出于自愿或受制于人，不得开罪敌裔选民，不得毁掉报界推崇的文化宗教圣地，要在国内流行宽大时显示宽大，要在选民要求时显示相应的铁腕（哪怕这使他的交通线燃起游击战的怒火），要挑选能让国务院放心的入侵路线，因为国务院惦记着将来可能的结盟。
 
 “不幸的是，弗格森的大多数文献在战后乱局中随他的宅邸一同焚毁。但我们知道，墨西哥的洛佩斯总统对参谋部说的是：‘将军们，替我把这一仗打赢。’而美利坚合众国的将军们从白宫、国会全体、军事事务各委员会、战争行为特别委员会、国务院、商务部、内政部、预算局长、战争人力委员会、共和党全国委员会、民主党全国委员会、钢铁游说团、石油游说团、劳工游说团、政论刊物、日报、广播公司、教会、格兰奇会、商会那里领受了什么指示，本卷篇幅再多也录不完全。然而我们确实知道——很遗憾——合众国的将军们服从了命令。这个可悲的事实，在加尔维斯顿和约上留下了抹不掉的记录。”
-
----
-
 ===Original===
 Muhlenhoff yawned and closed the book. An amusing theory, he thought, but thin. Political generals? Nonsense.
 

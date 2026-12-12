@@ -32,11 +32,11 @@ The stewards distributed money among the beggars. Lucius had gone on board. The 
 ===Chinese===
 稠密的人群围拢过来，贪婪地观看。一乘罗马式的肩舆过来了，四四方方的形制一望即知；又是一乘，主人在男女奴隶的搀扶下下了轿。随行的是一位年老肥胖的亲戚，还有一位神情庄重的导师。
 
-「他去做梦了！他去做梦了！」百姓们喊道。「看哪，他蒙着做梦的面纱！他简直就像萨拉皮斯（Serapis）本人！」
+“他去做梦了！他去做梦了！”百姓们喊道。“看哪，他蒙着做梦的面纱！他简直就像萨拉皮斯（Serapis）本人！”
 
 乞丐们围住了这些游客：
 
-「神圣的老爷，尊贵的王子！俄西里斯（Osiris）之子荷鲁斯（Horus）的化身！愿萨拉皮斯赐您好梦！愿萨拉皮斯降福于您！愿他把噩梦紧锁在幽冥地府，远离您身旁！」
+“神圣的老爷，尊贵的王子！俄西里斯（Osiris）之子荷鲁斯（Horus）的化身！愿萨拉皮斯赐您好梦！愿萨拉皮斯降福于您！愿他把噩梦紧锁在幽冥地府，远离您身旁！”
 
 管家们向乞丐们散发钱币。卢基乌斯（Lucius）已经上了船。他行走时，女奴们在他脚前撒下鲜花。
 
@@ -82,13 +82,13 @@ Beyond stretched the sea, wide and blue. Only a narrow strip of land separated i
 “I was reading,” Thrasyllus explained, “that at the same place where that temple now stands there once stood the city of Thonis, named after the king who hospitably entreated Menelaus and Helen. Homer mentions it and speaks of the secret herbs and precious balsams which Helen received from Queen Polydamna, Thonis’ spouse.”
 
 ===Chinese===
-「卢基乌斯，」特拉叙卢斯（Thrasyllus）说。他出神地坐在年轻罗马人的脚边，而后者坐在高起的宝座上，像祭司一样凝望着前方，满心渴望着今夜之梦。「卢基乌斯，卡图卢斯（Catullus）大人，看哪！我们已经过了尼科波利斯，它的圆剧场和竞技场都过去了；那边是塔波西里斯（Taposiris）和泽菲里乌姆角（Cape Zephyrium）；在高岗上，我看得见阿尔西诺伊·阿佛洛狄忒（Aphrodite Arsinoe）神庙。」
+“卢基乌斯，”特拉叙卢斯（Thrasyllus）说。他出神地坐在年轻罗马人的脚边，而后者坐在高起的宝座上，像祭司一样凝望着前方，满心渴望着今夜之梦。“卢基乌斯，卡图卢斯（Catullus）大人，看哪！我们已经过了尼科波利斯，它的圆剧场和竞技场都过去了；那边是塔波西里斯（Taposiris）和泽菲里乌姆角（Cape Zephyrium）；在高岗上，我看得见阿尔西诺伊·阿佛洛狄忒（Aphrodite Arsinoe）神庙。”
 
-「我看见了。」卢基乌斯说着，把目光转向那座神庙。神庙燃着一线线火光，像奥林波斯（Olympus）山上的一座宫殿，耸出水面。
+“我看见了。”卢基乌斯说着，把目光转向那座神庙。神庙燃着一线线火光，像奥林波斯（Olympus）山上的一座宫殿，耸出水面。
 
-「我也看见了。」卡图卢斯叔父（Uncle Catullus）应声道，他坐在卢基乌斯身旁。
+“我也看见了。”卡图卢斯叔父（Uncle Catullus）应声道，他坐在卢基乌斯身旁。
 
-「我读到过，」特拉叙卢斯解释道，「在那座神庙如今矗立的地方，从前有座托尼斯（Thonis）城，城名得自那位殷勤款待过墨涅拉俄斯（Menelaus）与海伦（Helen）的国王。荷马（Homer）提到过它，还讲到海伦从托尼斯的王后波吕丹娜（Polydamna）那里得到的秘药香草与珍贵的香膏。」
+“我读到过，”特拉叙卢斯解释道，“在那座神庙如今矗立的地方，从前有座托尼斯（Thonis）城，城名得自那位殷勤款待过墨涅拉俄斯（Menelaus）与海伦（Helen）的国王。荷马（Homer）提到过它，还讲到海伦从托尼斯的王后波吕丹娜（Polydamna）那里得到的秘药香草与珍贵的香膏。”
 
 ===Original===
 “You know everything, Thrasyllus,” said Uncle Catullus, warmly, “and it is a joy to travel with you.”
@@ -106,19 +106,19 @@ Thrasyllus went to Cora and communicated the master’s order. Forthwith a group
 > Hark to thy slave!”
 
 ===Chinese===
-「你真是无所不知啊，特拉叙卢斯，」卡图卢斯叔父热切地说，「与你同行实在是件乐事。」
+“你真是无所不知啊，特拉叙卢斯，”卡图卢斯叔父热切地说，“与你同行实在是件乐事。”
 
-「吩咐那个科斯（Cos）岛来的女奴，等我们摇过女神的神庙时，唱《阿佛洛狄忒赞歌》（Hymn to Aphrodite）。」卢基乌斯说。
+“吩咐那个科斯（Cos）岛来的女奴，等我们摇过女神的神庙时，唱《阿佛洛狄忒赞歌》（Hymn to Aphrodite）。”卢基乌斯说。
 
 特拉叙卢斯走到科拉（Cora）面前，传达了主人的吩咐。随即一队歌者与舞女站起身来。科拉亲手拨响了铮铮的琴弦。她唱道：
 
-> 「厄洛斯（Eros）之母，垂听你的女奴！
-> 「泡沫之女，伟大的爱之女神，
+> “厄洛斯（Eros）之母，垂听你的女奴！
+> “泡沫之女，伟大的爱之女神，
 > 阿佛洛狄忒，请自高天俯望！
 > 你，使诸神为爱欲而癫狂；
 > 你，以烈火盈满世人之心，
 > 唯独我渴念的主君之心未得盈满，
-> 垂听你的女奴！」
+> 垂听你的女奴！”
 
 ===Original===
 She stood as one inspired while she sang, with her fingers on the chords, facing the temple. Around her the girls danced to the song. The movements of their lithe bodies, light as the ripple of a silken scarf in the breeze, met and dissolved in picture after picture with each word of the song. The singer’s voice swelled crystal-clear. From the bank of the canal, from the open houses, on the temple-steps the people listened to her song. In the tall reeds lay smaller boats, wherein a man and woman embraced in love. Their hands thrust aside the yielding stems; and their smiles glanced at Cora.
@@ -137,12 +137,12 @@ the other singers now sang after her.
 Cora heard him. She blushed crimson between the great rose-coloured flowers at her temples. But she behaved as though she had heard nothing. And she sat down quietly among her companions, at the foot of the silver statue of Aphrodite.
 
 ===Chinese===
-> 「唯独我渴念的主君之心未得盈满，
-> 垂听你的女奴！」
+> “唯独我渴念的主君之心未得盈满，
+> 垂听你的女奴！”
 
 其他歌者这时跟着她唱了起来。
 
-「她唱得很好。」卢基乌斯说。
+“她唱得很好。”卢基乌斯说。
 
 科拉听见了。她两鬓大朵的玫瑰色花朵之间，泛起了绯红。但她装作什么也没听见，安安静静地坐回同伴中间，坐在阿佛洛狄忒银像的脚下。
 

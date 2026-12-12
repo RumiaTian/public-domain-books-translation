@@ -22,7 +22,8 @@ So it was with Lindbergh, and all the praise awarded him, judged by the rigid st
 For he was needed and he came at the moment which seemed exactly preordained. He was needed by France and needed by America, and had his arrival been merely the triumph of a great adventure the influence of his act would have gone no further than have other great sporting and commercial achievements.
 
 ===Chinese===
-因为人们正需要他，而他恰似命中注定的时刻翩然而至。法国需要他，美国也需要他。倘若他的到来仅仅是一次伟大冒险的凯旋，那么他的壮举所产生的影响，也就不会比其他伟大的体育或商业成就走得更远。
+
+因为人们正需要他，而他恰在似乎早已注定的时刻翩然而至。法国需要他，美国也需要他。倘若他的到来仅仅是一次伟大冒险的凯旋，那么他的壮举所产生的影响，也就不会比其他伟大的体育或商业成就走得更远。
 
 ===Original===
 There have been moments here in France when all that my eye could reach or my intelligence fathom appeared dark and foreboding and yet, in spite of all, my soul would be warmed as by invisible sunshine. At such times when all human efforts had apparently failed, suddenly the affairs of nations seemed to be taken from out of the hands of men and directed by an unseen power on high.
@@ -40,7 +41,8 @@ Just before the Battle of the Marne I was standing on the Seine embankment.
 A great harvest moon was rising over the city near Notre Dame. It seemed to rest on the corner of a building. The French flag was blowing steadily across its face. In fleeting moments while this spectacle lasted people knelt on the quay in prayer. I inquired the meaning of these prayers. The answer was that there is a prophecy centuries old that the fate of France will finally be settled upon the fields where Attila's horde was halted and driven back and where many battles in defence of France have been won. And pointing up the Seine to the French flag outlined across the moon people cried, "See, see the sign in heaven. It means the victory of French arms. The prophecy of old is come true and France is once again to be saved on those chalky fields."
 
 ===Chinese===
-一轮巨大的丰收之月正从巴黎圣母院附近的城市上空升起，仿佛停驻在一座建筑的角上，法兰西三色旗平稳地飘展于月面之前。在这景象稍纵即逝的片刻间，人们跪在河岸码头上祈祷。我询问这些祈祷的含义。得到的回答是：有一个流传数百年之久的预言，说法兰西的命运终将在那片原野上尘埃落定——正是在那里，阿提拉的部落大军被遏止并被击退，也是在那里，法兰西赢得过许多场保卫国土的战役。人们指着塞纳河上游、映衬在月亮之上的三色旗高喊："看哪，看那天上的征兆。它意味着法国军队的胜利。古老的预言应验了，法兰西将再一次在那片白垩原野上得救。"
+
+一轮巨大的丰收之月正从巴黎圣母院附近的城市上空升起，仿佛停驻在一座建筑的角上，法兰西三色旗平稳地飘展于月面之前。在这景象稍纵即逝的片刻间，人们跪在河岸码头上祈祷。我询问这些祈祷的含义。得到的回答是：有一个流传数百年之久的预言，说法兰西的命运终将在那片原野上尘埃落定——正是在那里，阿提拉的部落大军被遏止并被击退，也是在那里，法兰西赢得过许多场保卫国土的战役。人们指着塞纳河上游、映衬在月亮之上的三色旗高喊：“看哪，看那天上的征兆。它意味着法国军队的胜利。古老的预言应验了，法兰西将再一次在那片白垩原野上得救。”
 
 ===Original===
 Now when this boy of ours came unheralded out of the air, and circling the Eiffel tower settled to rest as gently as a bird on the field at Le Bourget, I was seized with the same premonition as those French people on the quay that August night. I felt without knowing why, that his arrival was far more than a fine deed well accomplished, and there glowed within me the prescience of splendor yet to come. Lo! it did come and has gone on spreading its beneficence upon two sister nations which a now-conquered ocean joins.
@@ -52,13 +54,15 @@ Now when this boy of ours came unheralded out of the air, and circling the Eiffe
 For I feel with every fibre of my being that Lindbergh's landing here marks one of the supreme moments in the history of America and France, and the faith we have in the deciding power of spiritual things is strengthened by every circumstance of his journey, by all his acts after landing, and by the electrical thrill which ran like some religious emotion through a whole vast population. The *Spirit of St. Louis* was to the French people another sign come out of the sky—a sign which bore the promise that all would be well between them and us.
 
 ===Chinese===
-因为我以整个生命的每一根纤维感到，林德伯格在此地的降落标志着美国与法国历史上最崇高的时刻之一。他旅程中的每一个境遇、他降落之后的每一项举动，以及那种如宗教情感般传遍亿万民众的电击般的震颤，都在增强我们对精神力量之决定作用的信念。对法国人民来说，"圣路易斯精神号"（Spirit of St. Louis）是天空中传来的又一个征兆——一个承载着允诺的征兆：他们和我们之间一切都会好起来。
+
+因为我以整个生命的每一根纤维感到，林德伯格在此地的降落标志着美国与法国历史上最崇高的时刻之一。他旅程中的每一个境遇、他降落之后的每一项举动，以及那种如宗教情感般传遍亿万民众的电击般的震颤，都在增强我们对精神力量之决定作用的信念。对法国人民来说，“圣路易斯精神号”（Spirit of St. Louis）是天空中传来的又一个征兆——一个承载着允诺的征兆：他们和我们之间一切都会好起来。
 
 ===Original===
 What a happy inspiration it was to christen his ship with such a name! It brought as from on high a new spiritual message of peace and goodwill, and it was more than a coincidence that Lindbergh should drop from his ship his farewell message to Paris on that spot, in the Place de la Concorde, where once the Spirit of Saint Louis was invoked in tragic circumstances. The priest who stood there beside King Louis the Sixteenth as the guillotine fell, cried defiantly to the assembled mob: "The Spirit of Saint Louis ascends to the skies." With Lindbergh, *out* of the skies, the noble Spirit of Saint Louis came back to France.
 
 ===Chinese===
-为他的座机取这样一个名字，是何等幸福的灵感啊！它宛如自天际传来一道和平与善意的新精神讯息。林德伯格从机上向巴黎投下告别函的地点，恰是在协和广场（Place de la Concorde）——正是在那里，圣路易之灵曾在惨痛的境况中被呼唤。当年断头台落下时，站在路易十六身旁的教士向聚集的人群高呼："圣路易之灵升天了。"而随着林德伯格的到来，高贵的圣路易之灵又自天空*归*来，回到了法兰西。
+
+为他的座机取这样一个名字，是何等幸福的灵感啊！它宛如自天际传来一道和平与善意的新精神讯息。林德伯格从机上向巴黎投下告别函的地点，恰是在协和广场（Place de la Concorde）——正是在那里，圣路易之灵曾在惨痛的境况中被呼唤。当年断头台落下时，站在路易十六身旁的教士向聚集的人群高呼：“圣路易之灵升天了。”而随着林德伯格的到来，高贵的圣路易之灵又自天空*归*来，回到了法兰西。
 
 ===Original===
 France took Charles Lindbergh to her heart because of what he was and because of what she knew he represented. His little ship came to the meeting place of the greatest conference that has ever gathered between two nations, for under the shadow of its wings a hundred and fifty million Frenchmen and Americans have come together in generous accord. No diplomatic bag ever carried so stupendous a document as this all unaccredited messenger bore, and no visiting squadron ever delivered such a letter of thanks as he took up the Potomac in returning. Has any such Ambassador ever been known?
@@ -76,7 +80,8 @@ Lindbergh was not commissioned by our government any more than Lafayette was by 
 The way Lindbergh bore himself after getting here was but the continuation of his flight. He started with no purpose but to arrive. He remained with no desire but to serve. He sought nothing; he was offered all. No flaw marked any act or word, and he stood forth amidst clamor and crowds the very embodiment of fearless, kindly, cultivated, American youth—unspoiled, unspoilable. A nation which breeds such boys need never fear for its future. When a contract for one million dollars was sent him through his associates he cabled back to them, "You must remember this expedition was not organized to make money but to advance aviation." There is the measure of his spirit; the key to his intentions.
 
 ===Chinese===
-林德伯格抵达此地之后的举止风度，不过是他飞行历程的延续。他启程时，除抵达之外别无目的。他驻留时，除效力之外别无他求。他一无所求；人们却把一切都捧到他面前。他的每一举动、每一言辞都无可挑剔。在喧嚣与人群之中，他卓然而立，正是无畏、仁厚、有教养的美国青年的化身——未染尘俗，亦不可染尘俗。一个能养育出这样男孩的民族，永远无须为它的未来担忧。当合伙人把一份百万美元的合同送交给他们时，他回电称："你们必须记住，这次远征不是为了赚钱，而是为了推进航空事业。"这就是他精神的度量；这就是他志向的注脚。
+
+林德伯格抵达此地之后的举止风度，不过是他飞行历程的延续。他启程时，除抵达之外别无目的。他驻留时，除效力之外别无他求。他一无所求；人们却把一切都捧到他面前。他的每一举动、每一言辞都无可挑剔。在喧嚣与人群之中，他卓然而立，正是无畏、仁厚、有教养的美国青年的化身——未染尘俗，亦不可染尘俗。一个能养育出这样男孩的民族，永远无须为它的未来担忧。当一份百万美元的合同经由他的合伙人转交给他时，他回电给他们说：“你们必须记住，这次远征不是为了赚钱，而是为了推进航空事业。”这就是他精神的度量；这就是他志向的注脚。
 
 ===Original===
 Flying was his trade, his means of livelihood. But the love of it burned in him with fine passion, and now that his fame will give him a wider scope of usefulness, he has announced that he will devote himself wholeheartedly to the advancement of aeronautics.

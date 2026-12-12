@@ -12,7 +12,7 @@ And yet the second day began well. On reaching the Portsmouth police station the
 
 头一天建了功劳之后，跟着来的是一段停滞的时期。这并不是说他不曾显出干劲和勤勉。恰恰相反，谁也不可能比他做得更多。倒不如说，仿佛命运女神看不惯他那份心绪，把他那份努力应得的成效扣住不发了。
 
-可是第二天开头倒好。次日一早，他一到朴茨茅斯（Portsmouth）警察局，便有消息在等着他，而且乍一看还是满有分量的消息。出事那天凌晨将进 4 点钟的时候，有人看见一辆汽车驶过蒂奇菲尔德（Titchfield），朝李-昂-索伦特（Lee）方向开去；那辆车在各方面都同他通令里描述的那辆毫无二致。车开得很快，却还没有快到会招致那个望见它的警员出面干预的地步。既然没有什么引起那人特别注意，他不幸没有记下车的号码。但他注意到左侧踏脚板上放着一个物件，长约四五英尺，直径约六英寸，用帆布捆扎着，颇像一包大号高尔夫球杆。
+可是第二天开头倒好。次日一早，他一到朴茨茅斯（Portsmouth）警察局，便有消息在等着他，而且乍一看还是满有分量的消息。出事那天凌晨将近 4 点钟的时候，有人看见一辆汽车驶过蒂奇菲尔德（Titchfield），朝李-昂-索伦特（Lee）方向开去；那辆车在各方面都同他通令里描述的那辆毫无二致。车开得很快，却还没有快到会招致那个望见它的警员出面干预的地步。既然没有什么引起那人特别注意，他不幸没有记下车的号码。但他注意到左侧踏脚板上放着一个物件，长约四五英尺，直径约六英寸，用帆布捆扎着，颇像一包大号高尔夫球杆。
 
 ===Original===
 A second report had come in from Fareham. At about five or a little later a similar car had passed through the town. It had been seen twice, first approaching from the direction of Gosport, and a few moments later leaving on the road towards Bishop’s Waltham. Both the men who had seen it believed that it contained two persons besides the driver, and both had seen the canvas package.
@@ -30,7 +30,7 @@ The clue of the car number had also petered out, though as French had not expect
 
 那辆车出了法勒姆之后，仿佛消失在稀薄的空气里了。任凭弗伦奇怎样锲而不舍地追索，再没找到它一丝一毫的踪迹。而在那支四出守望的浩浩大军里，也没有一个人能指认出谁可能是这场可怕戏剧里的一个角色。
 
-车牌号码这条线索也渐渐枯竭了；不过弗伦奇对它本来期望不高，失望也就轻一些。查询表明：挂着拉平医生所见号码的那辆车，属于萨里郡（Surrey）一位品行无可指摘的知名居民。何况还有充分的证据表明，出事的整个夜里，那辆车都停在车主的车库里。
+车牌号码这条线索也渐渐枯竭了；不过弗伦奇对它本来期望不高，失望也就轻一些。查询表明：挂着拉平医生所见号码的那辆车，属于萨里郡（Surrey）一位品行无可指摘的知名居民。何况还有充分的证据表明，出事的整个夜里，那辆车都停在车主的汽车房里。
 
 ===Original===
 As soon as he was satisfied that every agency which could be directed towards the tracing of the car or the gang was working at highest pressure, French went down to Arundel and made exhaustive inquiries into the tragic death of Agatha Frinton. But though he was untiring in his efforts, he found out nothing more than the local police had already reported.

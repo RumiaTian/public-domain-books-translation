@@ -7,10 +7,14 @@ Boscombe, March 28th–April 5th,
  1919
 
 ===Chinese===
+
 献给
 
 梅布尔（Mabel）和吉米（Jimmy）
-博斯库姆，1919年3月28日至4月5日
+
+博斯库姆，3月28日至4月5日，
+
+1919年
 
 ===Original===
 
@@ -18,9 +22,9 @@ Boscombe, March 28th–April 5th,
 
 ===Chinese===
 
-> "整夜，那水都在对我哭泣。"
+> “整夜，那水都在对我哭泣。”
 
-## Part / 部分
+## Part / 部
 
 ===Original===
 I Simon and Sarah
@@ -28,7 +32,7 @@ I Simon and Sarah
 ===Chinese===
 一 西蒙（Simon）与萨拉（Sarah）
 
-### I
+### I / I
 
 ===Original===
 Perhaps it would never have happened but for the day. A brave, buoyant day, with a racing wind, might have scattered the clinging obsession just in time. A tender, laughing day might have laid a healing finger on old sores. A clean, frosty day might have braced the naturally sane old mind. But Fate, out of all the days in the year, took upon itself to send just this.
@@ -37,7 +41,7 @@ All day the earth retained that stillness which it keeps as a rule only for the 
 
 ===Chinese===
 若非那天，这一切或许永远不会发生。倘若换作一个晴朗明快的日子，劲风劲吹，或许就能及时驱散那挥之不去的执念；换作一个温柔欢笑的日子，或许就能用一根疗愈的手指抚过旧日伤痕；换作一个清爽霜寒的日子，或许就能让那原本清明的苍老头脑重新振作。然而命运偏偏从一年三百六十五天中挑中了这一天。
-人的灵魂看似遥不可及，其实只是被隔绝于其他灵魂之外罢了。除此之外，它就像一把挂在树上的竖琴。甚至每一天本身到来时，便是许多命运的杠杆。有些日子所做的事，换到别的日子不过是转瞬即逝的冲动，入夜之前便已消亡。这个阴沉的马丁节（Martinmas Day）整天把头埋在云层里，仿佛认定太阳再也不会升起。的确，正是因为什么都看不见，邪恶才得以滋长；否则——"当妈的不会做出那种事来，"正如乔迪（Geordie）会说的那样。
+人的灵魂看似遥不可及，其实只是被隔绝于其他灵魂之外罢了。除此之外，它就像一把挂在树上的竖琴。甚至每一天本身到来时，便是许多命运的杠杆。有些日子所做的事，换到别的日子不过是转瞬即逝的冲动，入夜之前便已消亡。这个阴沉的马丁节（Martinmas Day）整天把头埋在云层里，仿佛认定太阳再也不会升起。的确，正是因为什么都看不见，邪恶才得以滋长；否则——“当妈的不会做出那种事来，”正如乔迪（Geordie）会说的那样。
 整整一天，大地都保持着那种通常只有黎明前最后一小时才有的寂静。清晨到处都是雾——那种奇怪的、游荡的、仿佛在思索的雾，似乎与大地和空气都毫无关系；待到迟缓的暮色退去，雾又弥漫了各处。在那些朦胧的潮汐印迹之间，有一小段时刻，白雾在树梢上方飘散，留下一片仿佛被人呼过气却始终无法澄清的空气。
 
 ===Original===
@@ -62,9 +66,9 @@ But today, as they jogged and jolted endlessly towards Witham, the whole, drear,
 Martinmas hirings would be in full swing when they got in, but there was no need now for Simon to enter the ring. Their hired man had seen them through the busiest time, but they could manage without him through the winter months. Their hired men had never stayed very long, because the depression of the place seemed to get into their bones. They tired of crops which seemed to make a point of "finger and toe," and of waiting through dismal weeks to get in the hay. Now the Thornthwaites would never have the worry of hay-time on their own account again——never open the door to catch the scent from their waiting fields——never watch the carts coming back on the golden evening to the barn. "Never again" would be written over many things after today, but perhaps it was there that they saw it written first. After all this time things had somehow stopped of themselves, and after all this time there was nothing to do but go.
 
 ===Chinese===
-他们有一位好说话的房东，好说话又有钱；对索恩思韦特一家来说，也许太好说话太有钱了。那座农场花了钱——房东的和租户的——远超它应得的份儿；是的，还有一定数额借来的铜板（brass）。它被投入了劳力，投入了足以经营一个殖民地的智慧和勇气，投入了足以建一座教堂的善意。而它作为回报所做的一切，就是不断倒退，变成一个累赘、一连串事故、一个没完没了的失望和意外。它成了那句老话——"对土地诚恳，土地便对你诚恳"——的永久反例。那座农场上，一切能出错的事都出了错，甚至那些无论如何不可能出错的事也跟着出了岔子。大多数人早就朝它扔石头了，但索恩思韦特一家的宿命就是无法把自己从那里撕开。即使留下来的理由早已不复存在，他们仍然留了下来。在那些阴沉岁月里幸存下来的一丝感伤，用它丝线般的绳索将他们牢牢拴在那里。
+他们有一位好说话的房东，好说话又有钱；对索恩思韦特一家来说，也许太好说话太有钱了。那座农场花了钱——房东的和租户的——远超它应得的份儿；是的，还有一定数额借来的铜板（brass）。它被投入了劳力，投入了足以经营一个殖民地的智慧和勇气，投入了足以建一座教堂的善意。而它作为回报所做的一切，就是不断倒退，变成一个累赘、一连串事故、一个没完没了的失望和意外。它成了那句老话——“对土地诚恳，土地便对你诚恳”——的永久反例。那座农场上，一切能出错的事都出了错，甚至那些无论如何不可能出错的事也跟着出了岔子。大多数人早就朝它扔石头了，但索恩思韦特一家的宿命就是无法把自己从那里撕开。即使留下来的理由早已不复存在，他们仍然留了下来。在那些阴沉岁月里幸存下来的一丝感伤，用它丝线般的绳索将他们牢牢拴在那里。
 然而今天，当他们不停地朝着威瑟姆（Witham）颠簸前行时，那漫长的、阴郁的、没完没了的营生终于走到了尽头。不管他们对自己可能的未来有过怎样的想法，此前他们一直倔强地闭紧嘴巴、紧紧相依。他们甚至从未对彼此说过，总有一天他们不得不离开。他们把这件事拖了太久，仿佛只需要轻轻一推，它就会再往后推得更远。但今天这件事突然间尘埃落定；几乎就发生在两个电线杆之间。
-马丁节雇工集市（Martinmas hirings）等他们到了镇上时应该正热闹，但西蒙已不需要再进雇工市场了。他们雇的帮工帮他们熬过了最忙的时节，但整个冬天他们可以不需要他。他们的雇工向来待不长，因为这地方的萧条似乎渗进了他们的骨头里。他们厌倦了那些偏偏爱烂根的庄稼，厌倦了在沉闷的星期里苦等收割干草。如今索恩思韦特一家再也不必为干草季操心了——再也不会打开门去闻等候在田野里的气息——再也不会在金色的傍晚看马车驶回谷仓。"再也不会"将从此刻起写在许多事情之上，但也许他们最先看到这几个字就写在这里。这么长时间了，事情不知怎的自行停止了；这么长时间了，除了离开，已经无事可做。
+马丁节雇工集市（Martinmas hirings）等他们到了镇上时应该正热闹，但西蒙已不需要再进雇工市场了。他们雇的帮工帮他们熬过了最忙的时节，但整个冬天他们可以不需要他。他们的雇工向来待不长，因为这地方的萧条似乎渗进了他们的骨头里。他们厌倦了那些偏偏爱烂根的庄稼，厌倦了在沉闷的星期里苦等收割干草。如今索恩思韦特一家再也不必为干草季操心了——再也不会打开门去闻等候在田野里的气息——再也不会在金色的傍晚看马车驶回谷仓。“再也不会”将从此刻起写在许多事情之上，但也许他们最先看到这几个字就写在这里。这么长时间了，事情不知怎的自行停止了；这么长时间了，除了离开，已经无事可做。
 
 ===Original===
 Lads and lasses went by them on cycles, or tugging bundles as they walked; youth with bright cheeks and strong shoulders and clear eyes, taking its health and strength to the market to be hired. Some of them greeted the old folks as they passed, but others did not as much as know their names. Both Simon and Sarah（萨拉） came of old and respectable stock, but to the young generation skimming by on wheels these two had been as good as buried years ago. Sarah's eyes strained themselves after the lithe bodies of the lads, while Simon looked at the lasses with their loads. He would have liked to have offered some of them a lift, but he knew he would catch it from Sarah if he did. Sarah hated the younger end of folk, she always said, and the flyaway lasses she hated most of all. She saw them going past her into beautiful life, just as their swifter wheels went past the trap. Always they were leaving her behind as it seemed to her that she had always been left. It was true, of course, that she had had her turn, but now it seemed so far away it might never have been. All she could see in the background when she looked behind was the cheerless desert which she had had to cover since.
@@ -90,11 +94,11 @@ He dropped his gaze from the hedges with a startled stare. "Oh, ay? That's summa
 "I doubt it is."
 
 ===Chinese===
-"我这双眼睛闹得厉害，西蒙，"她轻声说道，"我想今天最好去找大夫看看。"
-他从树篱上收回目光，吃了一惊。"噢，是吗？这是新鲜事，可不是？"他问道，"你以前从没提过（nowt）一个字。"
-"不（Nay），我以为大概就是上了年纪。但这几个礼拜越来越厉害了。我连一点针线活（owt）都做不了了。"
-"唉，那你最好这就去看大夫，"西蒙说。马又往上爬了一小段。两人好一阵没再说话，但那些在巨大孤独中共同生活的人，会在思想和言语两方面都渐渐同步。正因如此，他下一句话说出来时显得相当平静。"我琢磨（doubt）是时候该走了。"
-"我琢磨是的。"
+“我这双眼睛闹得厉害，西蒙，”她轻声说道，“我想今天最好去找大夫看看。”
+他从树篱上收回目光，吃了一惊。“噢，是吗？这是新鲜事，可不是？”他问道，“你以前从没提过（nowt）一个字。”
+“不（Nay），我以为大概就是上了年纪。但这几个礼拜越来越厉害了。我连一点针线活（owt）都做不了了。”
+“唉，那你最好这就去看大夫，”西蒙说。马又往上爬了一小段。两人好一阵没再说话，但那些在巨大孤独中共同生活的人，会在思想和言语两方面都渐渐同步。正因如此，他下一句话说出来时显得相当平静。“我琢磨（doubt）是时候该走了。”
+“我琢磨是的。”
 
 ===Original===
 "I never meant to gang till I was carried," Simon said, "and then I doubt there'd still ha' been some o' me left. But I've seen the end o' things coming for a while back now. It seems kind o' meant, you being bothered wi' your eyes an' all."
@@ -102,8 +106,8 @@ He dropped his gaze from the hedges with a startled stare. "Oh, ay? That's summa
 Simon threw her an uneasy glance.
 
 ===Chinese===
-"我从没想过要自己走（gang），一直想着被人抬出去，"西蒙说，"那样我琢磨我身上好歹还有点什么剩下。但这阵子我一直在看到结局向我们走来。你这眼睛闹毛病，好像也是命中注定的。"
-"也许（Happen）是的，"她又说了一遍，叹了口气。然后她笑了，微微一笑，却苦涩而阴沉。"光那些还不够，偏偏又加上这么一出（nobbut）！"
+“我从没想过要自己走（gang），一直想着被人抬出去，”西蒙说，“那样我琢磨我身上好歹还有点什么剩下。但这阵子我一直在看到结局向我们走来。你这眼睛闹毛病，好像也是命中注定的。”
+“也许（Happen）是的，”她又说了一遍，叹了口气。然后她笑了，微微一笑，却苦涩而阴沉。“光那些还不够，偏偏又加上这么一出（nobbut）！”
 西蒙不安地看了她一眼。
 
 ===Original===
@@ -112,23 +116,26 @@ Simon threw her an uneasy glance.
 Again he looked at her with that uncomfortable air, though he took no notice of her bitter speech. He knew only too well that haunted corner of her mind. That sour, irreclaimable pasture had been trodden in every inch.
 
 ===Chinese===
-"好了好了（Nay），你可不能灰心，太太，"他连忙说，"灰心可不行。大夫总会有办法治好你的。可咱们这一路走来真是太苦了，"他阴沉沉地接着说，把自己刚说的话忘在了脑后。"好像我们俩被人盯着（overlooked）似的。要说开头，我们也不算多差呀。我们结婚那会儿两人都是又壮实又勤快。就好像这该死的地方（summat）被下了什么咒！"
-"我们这帮人确实被诅咒了没错！"萨拉说。"是啊，我们也用不着别人告诉我们咒从哪儿来的！"
+
+“好了好了（Nay），你可不能灰心，太太，”他连忙说，“灰心可不行。大夫总会有办法治好你的。可咱们这一路走来真是太苦了，”他阴沉沉地接着说，把自己刚说的话忘在了脑后。“好像我们俩被人下了邪眼（overlooked）似的。要说开头，我们也不算多差呀。我们结婚那会儿两人都是又壮实又勤快。就好像这该死的地方被下了什么咒！”
+“我们这帮人确实被诅咒了没错！”萨拉说。“是啊，我们也用不着别人告诉我们咒从哪儿来的！”
 他又带着那种令人不自在的神情看着她，尽管对她那番刻薄话不置一词。他对她脑海中那个阴魂不散的角落再清楚不过了。那片荒凉的、无法挽回的牧场，每一寸都被踩遍了。
 
 ===Original===
 "Ay, well, we're through on t'far side on't now," he said morosely. "Sandholes can grind the soul out o' some other poor body for the next forty year! I never hear tell o' such a spot!" he went on crossly, with that puzzled exasperation which he always showed when discussing the marsh-farm. "It'd be summat to laugh at if only it didn't make you dancin' mad! What, it's like as if even slates had gitten a spite agen sticking to t'roof! We've had t'tide in t'house more nor once, and sure an' certain it'd be when we'd summat new in the way o' gear. We'd a fire an' all, you'll think on, and it took us a couple o' year getting to rights agen. Burned out and drownded out——why, it's right silly, that's what it is! As for t'land, what it fair swallers up lime an' slag and any mak' o' manure, and does as lile or nowt as it can for it in return. Nigh every crop we've had yet was some sort of a letdown——that's if we'd happen luck to get it at all! Kitchen garden's near as bad; lile or nowt'll come up in't, nobbut you set by it and hod its hand! Ay, and the stock, now——if there was sickness about, sure an' certain it'd fix on us. You'd nobbut just to hear o' tell o' foot and mouth, or anthrax, or summat o' the sort, an' it'd be showing at Sandholes inside a week! Same wi' t'folk in t'house as wi' folk in t'shuppon——fever, fluenzy, diphthery——the whole doctor's bag o' tricks. Nay, there's summat queer about spot, and that's Bible truth! We should ha' made up our minds to get shot of it long since, and tried our luck somewheres else."
 
 ===Chinese===
-"唉，好了，咱们现在已经翻到另一边（t'far side）了，"他阴郁地说，"桑德霍尔斯可以去找下一个可怜人去折磨它四十年！我从没听说过这么个地方（mak'）！"他气恼地接着说，每次谈到这个沼泽农场，他总是带着那种困惑的恼怒。"要不是能把人逼疯，这本来还算个笑柄！你瞧，就连瓦片都跟房顶作对似的！潮水灌进屋里不止一回了，而且偏偏赶上我们添了新家什（summat）。那场火你记得吧，我们花了两年才重新收拾好。烧了又被淹——咳，这不就是邪了门嘛！说到这地，它可劲地吞石灰渣和各种肥料（mak'），能回报给你的却少得可怜（lile or nowt）。差不多每一季庄稼都是某种形式的失望——这还是在我们运气好能种成的情况下！菜园也好不到哪儿去；种什么长什么少（lile or nowt），你不天天守着它、牵着它的手可不行！再说牲口——周围要是有疫病，保准找上咱们。你只要一听说口蹄疫啊、炭疽啊什么的，不出一个礼拜桑德霍尔斯准保出现！屋里的人跟棚里的人（t'shuppon）一样——伤寒、流感、白喉——大夫包里那套把戏全齐了。不，这地方有古怪，这是板上钉钉的真话！我们早该下决心把它甩了，去别处碰碰运气。"
+
+“唉，好了，咱们现在已经翻到另一边（t‘far side）了，”他阴郁地说，“桑德霍尔斯可以去找下一个可怜人去折磨它四十年！我从没听说过这么个地方！”他气恼地接着说，每次谈到这个沼泽农场，他总是带着那种困惑的恼怒。“要不是能把人逼疯，这本来还算个笑柄！你瞧，就连瓦片都跟房顶作对似的！潮水灌进屋里不止一回了，而且偏偏赶上我们添了新家什。那场火你记得吧，我们花了两年才重新收拾好。烧了又被淹——咳，这不就是邪了门嘛！说到这地，它可劲地吞石灰渣和各种肥料，能回报给你的却少得可怜（lile or nowt）。差不多每一季庄稼都是某种形式的失望——这还是在我们运气好能种成的情况下！菜园也好不到哪儿去；种什么长什么少，你不天天守着它、牵着它的手可不行！再说牲口——周围要是有疫病，保准找上咱们。你只要一听说口蹄疫啊、炭疽啊什么的，不出一个礼拜桑德霍尔斯准保出现！屋里的人跟牛棚里的牲口（t’shuppon）一样——伤寒、流感、白喉——大夫包里那套把戏全齐了。不，这地方有古怪，这是板上钉钉的真话！我们早该下决心把它甩了，去别处碰碰运气。”
 
 ===Original===
 "We'd likely just ha' taken our luck along wi' us," Sarah said, "and there was yon brass we'd sunk in the spot——ay, and other folks' brass an' all." (Simon growled "Ay, ay," to this, but in a reproachful tone, as if he thought it might well have been left unsaid.) "We were set enough on Sandholes when we was wed, think on; and when Geordie was running about as a bit of a lad."
 "Ay, and Jim."
 
 ===Chinese===
-"我们大概只会把运气随身带着，"萨拉说，"而且还有我们投在那地方的钱——还有别人的铜板（brass）呢。"（西蒙对这话嘟囔了一句"是啊是啊"，但语气里带着责备，好像觉得这话大可不必说出口。）"我们结婚那会儿对桑德霍尔斯可满意了，你记得吧；乔迪（Geordie）还是个小不点到处跑的时候也是。"
-"是啊，还有吉姆（Jim）。"
+
+“我们大概只会把运气随身带着，”萨拉说，“而且还有我们投在那地方的钱——还有别人的钱呢。”（西蒙对这话嘟囔了一句“是啊是啊”，但语气里带着责备，好像觉得这话大可不必说出口。）“我们结婚那会儿对桑德霍尔斯可满意了，你记得吧；乔迪（Geordie）还是个小不点到处跑的时候也是。”
+“是啊，还有吉姆（Jim）。”
 
 ===Original===
 "Nay, then, I want nowt about Jim!"
@@ -137,10 +144,11 @@ Again he looked at her with that uncomfortable air, though he took no notice of 
 "It's a bit since," he said again, just as he said equally of the Creation of the world, or his own boyhood, or the last time he was at Witham Show.
 
 ===Chinese===
-"那可不行，我不想听关于吉姆（Jim）的任何事！"
-"是啊，好吧，那也是好久以前（nowt）的事了，"西蒙连忙说，心想那感觉就像从爱尔兰到沼泽还是一片坚实陆地的年代一样久远。
-"四十多年了。"
-"好久以前了，"他又说了一遍，就像他说起世界创造、他的少年时代，或是上次威瑟姆集市（Witham Show）一样，都用同样的话。
+
+“那可不行，我不想听关于吉姆（Jim）的任何事！”
+“是啊，好吧，那也是好久以前的事了，”西蒙连忙说，心想那感觉就像从爱尔兰到沼泽还是一片坚实陆地的年代一样久远。
+“四十多年了。”
+“好久以前了，”他又说了一遍，就像他说起世界创造、他的少年时代，或是上次威瑟姆集市（Witham Show）一样，都用同样的话。
 
 ===Original===
 "Surely to goodness we were right enough then? We shouldn't ha' said thank you for any other spot. Nay, and we wouldn't ha' gone later on, neither, if we'd gitten chanst. It would never ha' done for Geordie to come back and find the old folks quit."
@@ -148,9 +156,9 @@ Again he looked at her with that uncomfortable air, though he took no notice of 
 "He's likely best where he is." Sarah shut her mouth with a hard snap. Once again she stared straight in front of her over the horse's head, staring and staring at the image which she had set up.
 
 ===Chinese===
-"我们那时候可是实实在在过得不错的，可不是吗？换作别的地方我们才不会说声谢呢。不，后来我们也不会走，要是能找到出路的话。让乔迪（Geordie）回来看到老人家走了，那可不行。"
-"对，吉姆（Jim）也不该回来的时候看到——"他又不假思索地开了口，随即咬住了话头。"唉，好了，我琢磨他现在再也不会回来了！"
-"他在那儿大概比在这儿好。"萨拉的嘴啪地一声紧紧抿上。她又一次直直地盯着马头前方，凝视着凝视着，盯着她自己树立起来的那个幻影。
+“我们那时候可是实实在在过得不错的，可不是吗？换作别的地方我们才不会说声谢呢。不，后来我们也不会走，要是能找到出路的话。让乔迪（Geordie）回来看到老人家走了，那可不行。”
+“对，吉姆（Jim）也不该回来的时候看到——”他又不假思索地开了口，随即咬住了话头。“唉，好了，我琢磨他现在再也不会回来了！”
+“他在那儿大概比在这儿好。”萨拉的嘴啪地一声紧紧抿上。她又一次直直地盯着马头前方，凝视着凝视着，盯着她自己树立起来的那个幻影。
 
 ===Original===
 A motor-horn challenged them presently from behind, and Simon pulled aside without even turning his head. He had never really grown used to the cars and the stricter rule of the road. He belonged to the days when the highway to Witham saw a leisurely procession of farmers' shandrydans, peat-carts, and carriers' carts with curved hoods; with here and there a country gentleman's pair of steppers flashing their way through. He never took to the cars with their raucous voices and trains of dust, their sudden gusts of passage which sent his heart into his mouth. His slack-reined driving forced him to keep to the crown of the road, and only an always forthcoming miracle got him out of the way in time. He used to shrink a little when the cars drew level, and the occupants turned their curious heads. Somehow the whole occurrence had the effect of a definite personal attack. Sometimes he thought they laughed at the jolting trap, the shabby old couple and the harness tied with string. The rush of the cars seemed to bring a crescendo of mocking voices and leave a trail of diminishing mirth. But as a matter of fact he did not often look at them when they looked at him. There was nothing to link their hurrying world with his.
@@ -182,10 +190,11 @@ Sarah straightened her bonnet, and tugged at her mantle upon which Simon had col
 He climbed down, grumbling at the new strap which had gone back on him so soon, and began to add a fresh ornamentation to the mended gear. The horse stood with drooped head, emitting great breaths which shook and stirred the trap. Simon's hands trembled as he worked at his woolly knot, his eyes still full of that vision of sweeping plumes. Further down the road the car had stopped again, but as soon as Simon had finished, it moved away. It went over the hill as if it indeed had wings——feathery, velvet-black and soft on the misty air.……
 
 ===Chinese===
-"好了好了（master），你这是干嘛！"萨拉抗议道，紧紧抓住车架。"我们又不赶时间，你想想。"
-"是那辆该死的车（danged）！"西蒙咆哮道，不知怎的感觉自己也在跟着狂奔。他现在完全确信有一个鬼怪（boggle）在追踪他，汗珠挂满了额头，一边拍打着一边猛抽。他完全失去了勇气，大喊一声站了起来，同时挥手让汽车先过去。它立刻照办了，一转眼就到了他旁边，而就在到达他身旁的一瞬间又放慢了速度。雇来的司机满脸笑容，但从汽车后座探出身来的那个人却表情十分严肃。他是个大块头，皮肤晒得黝黑，一双灰蓝色的眼睛沉稳而坚定，认真地注视着这对老夫妻。然而西蒙就是给黄金也不会看他一眼，汽车短暂犹豫之后，便疾驰而去。马感觉到主人又跌回座位，便喘着粗气放慢到最慢的步子。
-萨拉扶正帽子，拽了拽西蒙方才瘫靠其上的斗篷。"你到底为什么做出那种样子来？"她问道，"我可看不出有什么事能让你慌成那样。"
-"是那辆该死的车（danged）！"西蒙又嘟囔了一遍，但已经开始觉得有些不好意思了。"它花了那么长时间才超过去，把我吓得不轻。嘿，过了一会儿我甚至觉得它根本不是什么汽车！更像是辆灵车，当它开过去的时候——一辆巨大的、黑色的灵车，上面插着东摇西晃（nid-noddin'）的羽毛。……"他长叹一声，不停地擦着脸，好像永远也擦不够似的。"该死（Danged），那根新皮带居然这么快就断了！"
+
+“好了好了，当家的（master），你这是干嘛！”萨拉抗议道，紧紧抓住车架。“我们又不赶时间，你想想。”
+“是那辆该死的车（danged）！”西蒙咆哮道，不知怎的感觉自己也在跟着狂奔。他现在完全确信有一个鬼怪（boggle）在追踪他，汗珠挂满了额头，一边拍打着一边猛抽。他完全失去了勇气，大喊一声站了起来，同时挥手让汽车先过去。它立刻照办了，一转眼就到了他旁边，而就在到达他身旁的一瞬间又放慢了速度。雇来的司机满脸笑容，但从汽车后座探出身来的那个人却表情十分严肃。他是个大块头，皮肤晒得黝黑，一双灰蓝色的眼睛沉稳而坚定，认真地注视着这对老夫妻。然而西蒙就是给黄金也不会看他一眼，汽车短暂犹豫之后，便疾驰而去。马感觉到主人又跌回座位，便喘着粗气放慢到最慢的步子。
+萨拉扶正帽子，拽了拽西蒙方才瘫靠其上的斗篷。“你到底为什么做出那种样子来？”她问道，“我可看不出有什么事能让你慌成那样。”
+“是那辆该死的车！”西蒙又嘟囔了一遍，但已经开始觉得有些不好意思了。“它花了那么长时间才超过去，把我吓得不轻。嘿，过了一会儿我甚至觉得它根本不是什么汽车！更像是辆灵车，当它开过去的时候——一辆巨大的、黑色的灵车，上面插着东摇西晃（nid-noddin’）的羽毛。……”他长叹一声，不停地擦着脸，好像永远也擦不够似的。“该死，那根新皮带居然这么快就断了！”
 他爬下马车，嘴里抱怨着那根这么快就背叛了他的新皮带，开始给修好的挽具添上新的装饰。马垂着头站着，大口大口地喘气，震得马车晃动不已。西蒙的手在打着他那毛茸茸的结时不停地颤抖，眼前仍满是那掠过的羽饰幻影。远处路上那辆汽车又停下了，但西蒙一完事，它便驶离了。它翻过山丘，仿佛真的有翅膀——羽毛般的、天鹅绒般漆黑的、在雾蒙蒙的空气中轻柔飘逸的翅膀。……
 
 ## II / II
@@ -294,7 +303,8 @@ Simon drew the lash gently along the horse’s back.
 “Blind weather for blind folk!” Sarah put in with a grim laugh. Simon grunted a protest but she took no notice. “I never thought as I should be blind,” she went on, almost as if to herself. “I’ve always been terble sharp wi’ my eyes; likely that’s why I’ve managed to wear ’em out. And I’ve always been terble feared o’ folk as couldn’t see. There’s no telling what blind weather and a blind body’s brain may breed.﻿ ﻿… Ay, well, likely I’ll know a bit more about they sort o’ things now.﻿ ﻿…”
 
 ===Chinese===
-西蒙朝她举手回应，微笑间一股突然的柔情改变了他整张脸。萨拉认出是谁后也放松了，两人都明朗了片刻。他们喜欢梅，一个始终如一的好姑娘，从不轻视那些被命运计数的人。她总能增强他们对生活的坚守，将他们奄奄一息的勇气吹成火焰。她身上有种宁静而搏动的力量，像夏潮般令人慰藉又振奋。萨拉年轻时曾嫉妒她，拒她于门外，但梅早已以她那耐心的方式走进了她心里。如今，她对这两位老人而言，是他们与过去之间唯一的坚实纽带，因此比红宝石更珍贵，比亮金更可贵。
+
+西蒙朝她举手回应，微笑间一股突然的柔情改变了他整张脸。萨拉认出是谁后也放松了，两人都明朗了片刻。他们喜欢梅，一个始终如一的好姑娘，从不轻视那些被命运宣告出局的人。她总能增强他们对生活的坚守，将他们奄奄一息的勇气吹成火焰。她身上有种宁静而搏动的力量，像夏潮般令人慰藉又振奋。萨拉年轻时曾嫉妒她，拒她于门外，但梅早已以她那耐心的方式走进了她心里。如今，她对这两位老人而言，是他们与过去之间唯一的坚实纽带，因此比红宝石更珍贵，比亮金更可贵。
 
 “好姑娘！”西蒙说道，嘴角仍挂着笑意。
 
@@ -336,7 +346,8 @@ Witham wore this air of detachment when Simon and Sarah came to it today, as if 
 He made as if to draw up at the house of a well-known doctor in the town, but Sarah stopped him before he reached the kerb. “Nay, nay,” she said nervously, “it’ll likely bide. I don’t know as I’m that fain to hear what he’s got to say. Anyway, I’d a deal sooner get my marketing done first.”
 
 ===Chinese===
-所有古老而有历史的城镇，似乎总在某些日子里显得更古旧、更有意蕴。但这些古老而丰饶的日子，也往往最为疏离。城镇仿佛敛容退避，沉思自己的过往。凭借某种自身的魔力，它们剔除一切最新的点缀——图书馆、车库、崭新的市政厅——只让你看到蜿蜒的巷弄，倾斜的墙垣与苔痕斑驳的屋顶。目光轻易便能捕捉那些看了一辈子却从未真正看见的东西：镌刻着石刻年份的碑石、漆色斑驳、凌驾于磨损廊柱之上的房屋、夹在店铺间的灰色竖框窗老屋。古老的颜料与图案在熟悉的招牌上突兀地显现，客栈的古老名字在耳中奏出新的乐音。河畔的母教堂仿佛因拱顶上萦绕的祈祷之重而俯首尘埃。圣坛中的旗帜似乎比上周更显脆弱。整座城镇的神魂沉落下去，宛如黄昏时分老人的眼睑低垂。
+
+所有古老而有历史的城镇，似乎总在某些日子里显得更古旧、更有意蕴。但这些古老而丰饶的日子，也往往最为疏离。城镇仿佛敛容退避，沉思自己的过往。凭借某种自身的魔力，它们剔除一切最新的点缀——图书馆、车库、崭新的市政厅——只让你看到蜿蜒的巷弄，倾斜的墙垣与苔痕斑驳的屋顶。目光轻易便能捕捉那些看了一辈子却从未真正看见的东西：镌刻着石刻年份的碑石、漆色斑驳、凌驾于磨损廊柱之上的房屋、夹在店铺间的灰色竖框窗老屋。古老的颜料与图案在熟悉的招牌上突兀地显现，客栈的古老名字在耳中奏出新的乐音。河畔的母教堂仿佛因拱顶上萦绕的祈祷之重而俯首尘埃。圣坛地面铺的石板似乎比上周更显脆弱。整座城镇的神魂沉落下去，宛如黄昏时分老人的眼睑低垂。
 
 西蒙（Simon）和萨拉（Sarah）今日来到威瑟姆（Witham）时，这座城便带着这副疏离的神情，仿佛从一年中最热闹的盛景之一抽身而退。长长的主街起伏绵延，除此之外却像筑在山坡台地上一般延伸，沿途散落着形形色色的路人。闲散的车流自动地阻塞又疏通，宛如一群深谙彼此习性的人自然形成的默契。人行道上簇拥着成群的交谈者，随意溢流到街道上。马头从他们肩后探出，车轮抵在他们膝边，既未扰动他们的谈话，也未惊扰他们的心神。牧羊犬紧贴主人脚跟，或是歪着脑袋从马蹄间溜过。店铺里人满为患，但那些在外面闲逛等候的人总能找到熟人消磨时光。西蒙经过时，他的老伙计们朝他扬扬头，忙碌的主妇们则在马鼻子前匆匆走过时颔首致意。
 
@@ -372,9 +383,10 @@ A door opened at the end of the dark passage, showing a warm parlour with flower
 Sarah, shaken and faint, and longing to sit down, yet hesitated as if afraid to step inside. It seemed to her, as she paused, that there was some ordeal in front of her which she could not face. Her heart beat and her throat was dry, and though she longed to go in, she was unable to stir. The man inside saw her against a background of misty yard, a white face and homely figure dressed in threadbare black. Once or twice his gaze left her to dwell on Simon, but it was always to the more dramatic figure that it returned. There was a current in the passage, full and sweeping like the wind that went before the still, small Voice of God. Sarah was caught by it, urged forward, filled with it with each breath. But even as she lifted her foot she heard a woman’s voice in the room beyond.
 
 ===Chinese===
-但萨拉坚称自己一点也不担心医生的事。她说自己原本好好的，只是突然间浑身不对劲。“兴许是站了那么久，听你跟那个铁皮人为了辆车吵吵闹闹！”她抖着嗓子补充道。“我敢说你为那事儿闹得天翻地覆。马车停在原处挺好。”
 
-“我就是受不了那些开铁皮车的家伙！”西蒙嘟囔着，垂头丧气却仍怒气未消。“不过别管那个了。进去坐下吧。要是我碰见梅，就让她来瞧你。”
+但萨拉坚称自己一点也不担心医生的事。她说自己原本好好的，只是突然间浑身不对劲。“兴许是站了那么久，听你跟那个开汽车的家伙为了辆车吵吵闹闹！”她抖着嗓子补充道。“我敢说你为那事儿闹得天翻地覆。马车停在原处挺好。”
+
+“我就是受不了那些开汽车的家伙！”西蒙嘟囔着，垂头丧气却仍怒气未消。“不过别管那个了。进去坐下吧。要是我碰见梅，就让她来瞧你。”
 
 黑暗过道尽头的一扇门开了，露出一间温暖的客厅，摆着鲜花，挂着深红的百叶窗。矮胖的女房东摇摇摆摆地朝他们走来，边走边说，她欢迎的声音振动先于她本人如浪潮般涌来。右边墙上又开了一扇门，一个男人从后面幽暗的角落探出头来。
 
@@ -453,7 +465,7 @@ They spoke of it, indeed, but only casually, as it were, before passing on to th
 
 梅（May）却满心只想着怎样帮上忙，一路上说说笑笑，十分爽朗愉快。她已经听到了一两桩新鲜事，讲给萨拉（Sarah）听，逗得萨拉也笑起来。有一两次她们碰见别的人又有新消息，便一起站在人行道上把事情掰扯个明白。梅的笑声听着年轻而欢快，脸上泛起了少女般的红晕。身旁这个苍老的身影似乎从她慷慨的热情和那股把平淡日子也过得有声有色的勇气中汲取了生气。萨拉甚至自己也讲了一两个笑话，走到医生家门口时精神已经好了许多。她不肯喝茶也不肯歇一歇，说等事情办完了再说也不迟，那股劲头十足。
 
-可到了医生那儿，医生硬是不放她们走，让她们两个都留下了。他吩咐梅把萨拉领进餐厅，在壁炉旁找了把安乐椅给她坐。客厅女仆端来茶盘，萨拉开开心心地喝着茶，舒适安静的环境和某种甜香的花的气息让她心绪平和。医生已经好得不能再好了，送走两位女客时自己反倒有些闷闷不乐。他不知道，两位女客坐在壁炉旁时，心里最后想着的那件事，是萨拉正在失明这个可怕的事实。
+可到了医生那儿，医生硬是不放她们走，让她们两个都留下了。他吩咐梅把萨拉领进餐厅，在壁炉旁找了把安乐椅给她坐。客厅女仆端来茶盘，萨拉开开心心地喝着茶，舒适安静的环境和某种甜香的花的气息让她心绪平和。医生已经好得不能再好了，送走两位女客时自己反倒有些闷闷不乐。他不知道，两位女客坐在壁炉旁时，最没放在心上的那件事，是萨拉正在失明这个可怕的事实。
 
 她们确实提到了这件事，不过只是一笔带过，随即就转到了它背后那件更大的事情上。萨拉的礼节感至少逼着她给了医生几句好话。
 
@@ -465,11 +477,12 @@ They spoke of it, indeed, but only casually, as it were, before passing on to th
 "Happen," Sarah said casually, and withdrew it at once. "I don't know as it is."
 
 ===Chinese===
-「是啊，他人倒真好，」她实事求是地说，「我替他说句公道话，他看起来很在行。我疑心好一阵子了，觉得总有什么地方大不对劲。说到底，这对我也不算什么新鲜事。至于他说的那个兴许能帮上忙的手术，我看我是太老了。再说了，我们也没那个闲钱去折腾那种花样。」
-「还有医院呢，」梅说——「疗养院什么的，免费收治。去的人多着呢，哪怕到您这把年纪；他们准能把您照料得好好的，我保证。」
-「是啊，医生也是这么说的，」萨拉附和着，语气却提不起兴致。「可如今我怕是受不了那种地方，」她啜了口茶补充道，「我怕是一脚刚迈进门槛，就又拔腿走出来了。」
-「听说人一旦拿定了主意，住着就格外能安下心来。只要他们能把您治好，费点麻烦也值当。」
-「也许吧，」萨拉随口答了句，随即又收了回去。「我看未必。」
+
+“是啊，他人倒真好，”她实事求是地说，“我替他说句公道话，他看起来很在行。我疑心好一阵子了，觉得总有什么地方大不对劲。说到底，这对我也不算什么新鲜事。至于他说的那个兴许能帮上忙的手术，我看我是太老了。再说了，我们也没那个闲钱去折腾那种花样。”
+“还有医院呢，”梅说——“疗养院什么的，免费收治。去的人多着呢，哪怕到您这把年纪；他们准能把您照料得好好的，我保证。”
+“是啊，医生也是这么说的，”萨拉附和着，语气却提不起兴致。“可如今我怕是受不了那种地方，”她啜了口茶补充道，“我怕是一脚刚迈进门槛，就又拔腿走出来了。”
+“听说人一旦拿定了主意，住着就格外能安下心来。只要他们能把您治好，费点麻烦也值当。”
+“也许吧，”萨拉随口答了句，随即又收了回去。“我看未必。”
 
 ===Original===
 "You're down, that's what it is. You'll feel better after a bit."
@@ -479,11 +492,12 @@ They spoke of it, indeed, but only casually, as it were, before passing on to th
 "We'll work it some way," May urged, not knowing of the big pause that had come into Sarah's life. "You may have to get a word put in for you, but that's easy done. I'll see the Squire and Mrs. Wilson and maybe a few more, and it'll be all fixed up without you putting yourself about."
 
 ===Chinese===
-「您只是心里难受，才这么想。过一阵子就会好些的。」
-「我看未必。」
-「过一两天您就会想开了。您准能顺顺当当地挺过来。您的胆量顶得上十个人呢。」
-「唉，好吧，反正这事我横竖拿不定主意，」萨拉固执地说，充耳不闻。「眼下事情乱糟糟的，」她闪烁其词地补了一句，手里摆弄着茶杯，心里纳闷自己为什么就是说不出要离开农场的话来。可只要她们不提，就好像什么都没发生过，好像那些敲定主意的话从未出口一样。然而就在眼下这一刻，西蒙多半正在告诉威尔和丹特先生（Mr. Dent），消息会一路飞传遍威瑟姆（Witham），直到传进伊莱莎（Eliza）的耳朵里……
-「我们总能想出办法的，」梅劝道，全不知道萨拉的生活里刚迎来了多么大的一场停顿。「您兴许需要有人替您美言几句，可那好办得很。我去见乡绅和威尔逊太太（Mrs. Wilson），兴许再托几个人，不用您自己操心受累，事情就能全办妥。」
+
+“您只是心里难受，才这么想。过一阵子就会好些的。”
+“我看未必。”
+“过一两天您就会想开了。您准能顺顺当当地挺过来。您的胆量顶得上十个人呢。”
+“唉，好吧，反正这事我横竖拿不定主意，”萨拉固执地说，充耳不闻。“眼下事情乱糟糟的，”她闪烁其词地补了一句，手里摆弄着茶杯，心里纳闷自己为什么就是说不出要离开农场的话来。可只要她们不提，就好像什么都没发生过，好像那些敲定主意的话从未出口一样。然而就在眼下这一刻，西蒙多半正在告诉威尔和丹特先生（Mr. Dent），消息会一路飞传遍威瑟姆（Witham），直到传进伊莱莎（Eliza）的耳朵里……
+“我们总能想出办法的，”梅劝道，全不知道萨拉的生活里刚迎来了多么大的一场停顿。“您兴许需要有人替您美言几句，可那好办得很。我去见乡绅和威尔逊太太（Mrs. Wilson），兴许再托几个人，不用您自己操心受累，事情就能全办妥。”
 
 ===Original===
 "You're right kind, you are that."
@@ -492,10 +506,11 @@ They spoke of it, indeed, but only casually, as it were, before passing on to th
 May said—"It's best not to think of such things," as cheerfully as she could, but her own face clouded as she spoke, and suddenly she looked old. Here was the old trouble, if the doctor had known, that was still big enough to make the new one seem almost small. Blindness was not so dreadful a thing to these two women, who had both of them lost the light of their eyes so long before. Long ago they had known what it was to rise and see no shine in the day, no blue in the sea for May who had lost her lover, no sun in the sky for Sarah without her child.
 
 ===Chinese===
-「你心肠真好，真是个好姑娘。」
-「值得的，」梅又说了一遍。
-「是啊……我不知道……」萨拉心不在焉地答道，随后猛地坐直了身子。「要是在从前，倒真值得，」她忽然脱口而出，像是豁了出去。「曾经有那么一阵子，我宁愿去死也不愿瞎掉，可如今这倒没多大干系了。反正我敢说，也没剩下多少东西值得我去看了。大半时候，正是眼睛才惹得心里难受。可要是乔迪（Geordie）回来，我却没法端详他的脸，那我心里可真要受不了啦。」
-梅尽量欢快地说——「最好别想这些事，」可她说话时自己的脸色也阴沉下来，陡然显出了老态。这才是旧日里的心病——要是医生知道的话——它依然庞大得足以让眼前的新灾难显得微不足道。失明对这两个女人来说算不得什么可怕的事，因为她们早在很久以前就已经失去了眼前的光明。很久以前她们就懂得了：清晨起身，白昼中却不见一丝光芒——梅失去了恋人，碧海再无蔚蓝；萨拉没有了孩子，苍穹再无艳阳。
+
+“你心肠真好，真是个好姑娘。”
+“值得的，”梅又说了一遍。
+“是啊……我不知道……”萨拉心不在焉地答道，随后猛地坐直了身子。“要是在从前，倒真值得，”她忽然脱口而出，像是豁了出去。“曾经有那么一阵子，我宁愿去死也不愿瞎掉，可如今这倒没多大干系了。反正我敢说，也没剩下多少东西值得我去看了。大半时候，正是眼睛才惹得心里难受。可要是乔迪（Geordie）回来，我却没法端详他的脸，那我心里可真要受不了啦。”
+梅尽量欢快地说——“最好别想这些事，”可她说话时自己的脸色也阴沉下来，陡然显出了老态。这才是旧日里的心病——要是医生知道的话——它依然庞大得足以让眼前的新灾难显得微不足道。失明对这两个女人来说算不得什么可怕的事，因为她们早在很久以前就已经失去了眼前的光明。很久以前她们就懂得了：清晨起身，白昼中却不见一丝光芒——梅失去了恋人，碧海再无蔚蓝；萨拉没有了孩子，苍穹再无艳阳。
 
 ===Original===
 It was twenty years now since Geordie had gone away, clearing out overseas as casually as if into the next field. Eliza's eldest from Blindbeck had gone as well, as like him in face and voice as if hatched in the same nest. They were too lively, too restless for the calm machinery of English country life, and when the call came from over the ocean they had vanished in a night. Canada, which has so many links with Westmorland now, seemed farther away then than the world beyond the grave. Death at least left you with bones in a green yard and a stone with a graven name, but Canada made you childless, and there was no sign of your grief beneath the church's wall. Geordie had written, indeed, from time to time, but though the letters were light enough on the top, there was heartache underneath. He was a failure there, they gathered, after a while, just as they were failures here; as if the curse of the Sandholes luck had followed even across the sea, Jim was a failure, too, as far as they knew, though their impression of Jim's doings was always vague. His very name on the page seemed to have the trick of dissolving itself in invisible ink, and his own letters were never answered and barely even read. He had been fond of his aunt, but Sarah had given him only the scantiest tolerance in return. Sarah, indeed, would not have cared if Jim had been burning in everlasting fire. …
@@ -511,11 +526,12 @@ May felt her heart shake as she leaned forward, clasping her hands.
 "I've a bit put by I could spare," she began, with a thrill in her voice. "It could go from you, Mrs. Thornthet—he need never know. You've only to say the word, and you can have it when you want."
 
 ===Chinese===
-「一个月前我们收到了乔迪的一封信，」停顿片刻后她忽然说道，「求着借一两镑路费接他回家。」
+
+“一个月前我们收到了乔迪的一封信，”停顿片刻后她忽然说道，“求着借一两镑路费接他回家。”
 梅微微一惊，双颊又泛起了红晕。她已经好久没听到关于乔迪的任何新消息了。从前她总习惯去桑德霍尔斯打听，用些拐弯抹角的由头，想起来至今仍觉得难为情。那些年萨拉总在嫉妒她，连一个字都舍不得施舍；而自从萨拉不再嫉妒之后，几乎也没什么消息可供计较了……
-「是啊，他要路费，可我们手头没有钱寄给他。他要是连这都混不出来，我看我们也不稀罕他回来。」
+“是啊，他要路费，可我们手头没有钱寄给他。他要是连这都混不出来，我看我们也不稀罕他回来。”
 梅双手紧扣，身子前倾，只觉心头猛然一颤。
-「我手头攒了点积蓄，可以拿出来，」她开口道，声音里带着一阵颤动。「这钱可以算作您出的，索恩思韦特太太（Mrs. Thornthwaite）——他决不会知道。您只要点个头，什么时候要就能什么时候拿去。」
+“我手头攒了点积蓄，可以拿出来，”她开口道，声音里带着一阵颤动。“这钱可以算作您出的，索恩思韦特太太（Mrs. Thornthwaite）——他决不会知道。您只要点个头，什么时候要就能什么时候拿去。”
 
 ===Original===
 A twinge of the ancient jealousy caught suddenly at Sarah's heart. With difficulty she remembered May's kindness and the long bond of the years.
@@ -524,10 +540,11 @@ A twinge of the ancient jealousy caught suddenly at Sarah's heart. With difficul
 "You'd ha' wed right enough but for Geordie—dad or no dad!" Sarah scoffed. "You're the sort as is meant to be wed, from the start. Nay, he's spoilt your life, and no doubt about it, but there's no sense in lossing the can because you've gone and spilt the milk. Say you sent him the brass, and he come back without a cent, what'd be the end o' the business then? You'd wed him, I'll be bound—for pity, if for nowt else. Your father'll likely leave you a nice bit, and you'd get along on that, but who's to say how Geordie'd frame after all these years? Happen he's lost the habit o' work by now, and it'll be a deal more likely than not if he's taken to drink."
 
 ===Chinese===
+
 一阵久违的陈年妒意忽然又攥住了萨拉的心。她好不容易才记起梅的好意和这些年漫长的交情。
-「我绝不拿别家姑娘的积蓄来贴补我的儿子！」她粗暴地答道，随即语气又软了下来。「不，梅，我的好姑娘，你是一片好心，可这不行。天老爷保佑！难道他对你亏欠得还不够多么？」她冷冷地补充道，「你早就该成家嫁人了，耽误了这么多年，哪能为了他这种人苦等！」
-「我看我横竖都不会嫁人的，」梅说，「我不知道自己能不能狠下心离开我爹。」
-「要不是为了乔迪，你早就嫁人了——管他爹不爹的！」萨拉嘲弄道，「从一开始，你就是那种天生该成家的人。不，毫无疑问，他毁了你的一生，可泼了牛奶，没道理连奶罐也跟着摔了。就算你寄钱给他，他两手空空跑回来，到头来又能怎么样？我敢打赌，你肯定会嫁给他——哪怕不图别的，单为了可怜他也会嫁。你父亲多半会给你留下一笔体面的财产，靠那个你也过得下去，可谁说得准过了这么多年，乔迪能混成个什么样？说不定他如今早把干活的习惯丢光了，十有八九八成还染上了酗酒的毛病。」
+“我绝不拿别家姑娘的积蓄来贴补我的儿子！”她粗暴地答道，随即语气又软了下来。“不，梅，我的好姑娘，你是一片好心，可这不行。天老爷保佑！难道他对你亏欠得还不够多么？”她冷冷地补充道，“你早就该成家嫁人了，耽误了这么多年，哪能为了他这种人苦等！”
+“我看我横竖都不会嫁人的，”梅说，“我不知道自己能不能狠下心离开我爹。”
+“要不是为了乔迪，你早就嫁人了——管他爹不爹的！”萨拉嘲弄道，“从一开始，你就是那种天生该成家的人。不，毫无疑问，他毁了你的一生，可泼了牛奶，没道理连奶罐也跟着摔了。就算你寄钱给他，他两手空空跑回来，到头来又能怎么样？我敢打赌，你肯定会嫁给他——哪怕不图别的，单为了可怜他也会嫁。你父亲多半会给你留下一笔体面的财产，靠那个你也过得下去，可谁说得准过了这么多年，乔迪能混成个什么样？说不定他如今早把干活的习惯丢光了，十有八九还染上了酗酒的毛病。”
 
 ===Original===
 "Geordie wasn't that sort." May shook her head. "He'll not have taken to drink, not he!"
@@ -536,10 +553,11 @@ A twinge of the ancient jealousy caught suddenly at Sarah's heart. With difficul
 "Ay," Sarah said slowly, "fine enough, to be sure! A fine lad to leave his folks for t'far side o' the world wi' never a word! A fine man as can't look to himself at forty, let alone give his father and mother a bit o' help! … Nay, my lass, don't you talk to me!" she finished brusquely. "We've thought a deal o' Geordie, me and Simon and you, but I reckon he's nowt to crack on, all the same!"
 
 ===Chinese===
-「乔迪不是那种人。」梅摇了摇头。「他绝不会酗酒的，绝不会是他！」
-「人是会变的，变得面目全非——是啊，里里外外全会变。」
-「天性端正的人就不会变，」梅倔强地说，「乔迪骨子里是个好人。他是个疯疯癫癫的冒失鬼，这我承认，总爱恶作剧开玩笑什么的，可那不过是他浑身的朝气罢了——别的什么也没有。尽管如此，他当年是个好小伙，如今我也敢发誓，他依然是个顶天立地的好男人。」
-「是啊，」萨拉慢条斯理地说，「好得很哪，那还用说！一个抛下爹娘跑去天涯海角、连半句话都不留的好小伙！一个到了四十岁连自己都养不活、更别提拉扯爹娘一把的好男人！……行了，我的姑娘，你别跟我掰扯了！」她生硬地打断道，「我和西蒙，还有你，我们心里总念着乔迪，可依我看，他根本就没什么值得夸口的！」
+
+“乔迪不是那种人。”梅摇了摇头。“他绝不会酗酒的，绝不会是他！”
+“人是会变的，变得面目全非——是啊，里里外外全会变。”
+“天性端正的人就不会变，”梅倔强地说，“乔迪骨子里是个好人。他是个疯疯癫癫的冒失鬼，这我承认，总爱恶作剧开玩笑什么的，可那不过是他浑身的朝气罢了——别的什么也没有。尽管如此，他当年是个好小伙，如今我也敢发誓，他依然是个顶天立地的好男人。”
+“是啊，”萨拉慢条斯理地说，“好得很哪，那还用说！一个抛下爹娘跑去天涯海角、连半句话都不留的好小伙！一个到了四十岁连自己都养不活、更别提拉扯爹娘一把的好男人！……行了，我的姑娘，你别跟我掰扯了！”她生硬地打断道，“我和西蒙，还有你，我们心里总念着乔迪，可依我看，他根本就没什么值得夸口的！”
 
 ===Original===
 "You'd think different when he was back," May pleaded—"I'm sure you would. And you needn't fret about me if that's all there is in the road. I made up my mind long since as I shouldn't wed. But I'd be rarely glad, all the same, to have had a hand in fetching him home."
@@ -552,14 +570,15 @@ For a moment or two May put her hand to her face. "Eh, but what a pity!" she mur
 "It matters a deal more that you're breaking your heart—"
 
 ===Chinese===
-「等他回来，您就会另有想法了，」梅哀求道——「我敢肯定您会的。要是因为顾虑我才挡住了路，您大可不必为我发愁。我早就下定决心不嫁人了。可不管怎么说，要是能搭一把手把他接回家来，我心里不知道该有多高兴。」
-「你真好，正如我说的，可已经太迟了。」她停顿片刻，接着又说道。「回信两周前就寄出去了。」
+
+“等他回来，您就会另有想法了，”梅哀求道——“我敢肯定您会的。要是因为顾虑我才挡住了路，您大可不必为我发愁。我早就下定决心不嫁人了。可不管怎么说，要是能搭一把手把他接回家来，我心里不知道该有多高兴。”
+“你真好，正如我说的，可已经太迟了。”她停顿片刻，接着又说道。“回信两周前就寄出去了。”
 泪水涌上了梅的眼眶。
-「您该不会是拒绝了他吧？哎呀，索恩思韦特太太，我听了心里真不是滋味！」
-「那种事，最好当机立断回绝掉。」
-梅把手按在脸上捂了好一会儿。「哎，可真是太可惜了！」过了一会儿她喃喃道。「究竟是谁出的路费接他回家，又有什么要紧呢？」
-「对我来说要紧。」
-「可更要紧的是您正在痛断肝肠——」
+“您该不会是拒绝了他吧？哎呀，索恩思韦特太太，我听了心里真不是滋味！”
+“那种事，最好当机立断回绝掉。”
+梅把手按在脸上捂了好一会儿。“哎，可真是太可惜了！”过了一会儿她喃喃道。“究竟是谁出的路费接他回家，又有什么要紧呢？”
+“对我来说要紧。”
+“可更要紧的是您正在痛断肝肠——”
 
 ===Original===
 "Nay, then, I'm not! … Ay, well, then, what if I be?"
@@ -572,14 +591,15 @@ Sarah snorted scorn, but her face softened a little.
 "Geordie isn't the sort as grows old—Geordie an' Jim—"
 
 ===Chinese===
-「胡说，我才没有！……哼，好吧，就算我难受，那又怎么样？」
-「让我立刻去把钱拿来吧！」梅哄劝着说，「让我去吧——这就去！今天就给他寄去。」
-「不行。」
-「您满脑子认定他变了，可我敢发誓您想错了！模样变了也许，可他人绝不会变坏。只要一定下心来，他向来都长得一表人才。到时候您围着他转，准会忙得像只守着假蛋孵个没完的老母鸡似的。」
+
+“胡说，我才没有！……哼，好吧，就算我难受，那又怎么样？”
+“让我立刻去把钱拿来吧！”梅哄劝着说，“让我去吧——这就去！今天就给他寄去。”
+“不行。”
+“您满脑子认定他变了，可我敢发誓您想错了！模样变了也许，可他人绝不会变坏。只要一定下心来，他向来都长得一表人才。到时候您围着他转，准会忙得像只守着假蛋孵个没完的老母鸡似的。”
 萨拉轻蔑地哼了一声，但脸上的神色却稍稍和缓了些。
-「他四十岁了，可我敢打包票他一点没变。我敢说他骨子里仍是那个快活的小伙子。」
-「即便如此，怕也未必是件好事。」
-「乔迪不是那种会变老的人——乔迪和吉姆——」
+“他四十岁了，可我敢打包票他一点没变。我敢说他骨子里仍是那个快活的小伙子。”
+“即便如此，怕也未必是件好事。”
+“乔迪不是那种会变老的人——乔迪和吉姆——”
 
 ===Original===
 "Nay, then, I want nowt about Jim!" Sarah flared, and the other laughed.
@@ -590,12 +610,13 @@ Sarah snorted scorn, but her face softened a little.
 "You'll remember yon calls they had, Geordie an' Jim—"
 
 ===Chinese===
-「得了吧，吉姆的事我半个字也不想听！」萨拉登时动了怒，梅却笑了起来。
-「直到如今，也很难把他俩分得开——他们长得实在太像了。瞧瞧，连我自己都弄混过好几回呢，对他们俩来说，那可真是好玩极了！」
-「我可从来没认错过！」萨拉反驳道，一双失明的眼睛茫然地怒视着，「我自己就从没看出过半点相像的地方来。」
-「哎呀，方圆几十里谁也分不清他们俩——连学校里的教书先生和同学都分不出！不仅长相一模一样，连说话的嗓音也如出一辙。」
-「快给我闭嘴！」
-「您总该记得乔迪和吉姆当年吹的那种呼哨吧——」
+
+“得了吧，吉姆的事我半个字也不想听！”萨拉登时动了怒，梅却笑了起来。
+“直到如今，也很难把他俩分得开——他们长得实在太像了。瞧瞧，连我自己都弄混过好几回呢，对他们俩来说，那可真是好玩极了！”
+“我可从来没认错过！”萨拉反驳道，一双失明的眼睛茫然地怒视着，“我自己就从没看出过半点相像的地方来。”
+“哎呀，方圆几十里谁也分不清他们俩——连学校里的教书先生和同学都分不出！不仅长相一模一样，连说话的嗓音也如出一辙。”
+“快给我闭嘴！”
+“您总该记得乔迪和吉姆当年吹的那种呼哨吧——”
 
 ===Original===
 "Whisht, I tell ye!" There was something scared as well as angry in Sarah's tone, and May was hushed into silence in spite of herself. "Jim was sweet on you, too," the old woman went on surlily, after a pause. "If there wasn't that much to choose between 'em, why didn't you choose him?"
@@ -604,10 +625,11 @@ The rough colour came suddenly into Sarah's face. She tried to turn it away, wit
 "Not but what Jim was a rare good sort," she was saying, with the tenderness of a woman towards a lover who once might have been and just was not. "Eh, and how fond he was of you, Mrs. Thornthet!" she added, turning again. "No lad could ha' thought more of his own mother than he did of you."
 
 ===Chinese===
-「我叫你闭嘴！」萨拉的语气里不仅有恼怒，更有几分惶恐，梅不由自主地噤住了声。「吉姆当年也迷恋过你，」停顿片刻后，老妇人没好气地接着说，「既然他俩没什么分别，你当初为什么不挑他？」
-「真到了关头，他们俩之间有天壤之别，」梅微笑着说，声音里却带着泪意，「只要乔迪亲过我一回，我就再也不会把他俩搞混了！」
+
+“我叫你闭嘴！”萨拉的语气里不仅有恼怒，更有几分惶恐，梅不由自主地噤住了声。“吉姆当年也迷恋过你，”停顿片刻后，老妇人没好气地接着说，“既然他俩没什么分别，你当初为什么不挑他？”
+“真到了关头，他们俩之间有天壤之别，”梅微笑着说，声音里却带着泪意，“只要乔迪亲过我一回，我就再也不会把他俩搞混了！”
 粗糙的红晕猛然涌上了萨拉的面庞。她试图扭过头去，带着盲人特有的凄凉无助——盲人永远无法知晓旁人能违背她的意愿从她的脸上读出些什么。然而梅正别过目光，凝望着消逝的往昔。
-「虽说如此，吉姆确实是个难得的好小伙，」她说道，带着一个女人对曾经可能成为却终究未成的昔日恋人特有的温柔。「哎，而且他是多么喜欢您啊，索恩思韦特太太！」她回过头来补充道，「哪怕亲生儿子对自己的母亲，也不可能比他对您更上心了。」
+“虽说如此，吉姆确实是个难得的好小伙，”她说道，带着一个女人对曾经可能成为却终究未成的昔日恋人特有的温柔。“哎，而且他是多么喜欢您啊，索恩思韦特太太！”她回过头来补充道，“哪怕亲生儿子对自己的母亲，也不可能比他对您更上心了。”
 
 ===Original===
 "I wanted nowt wi' his fondness," Sarah said in a hard tone. "And I want no mewling about him now, as I said afore!"
@@ -620,14 +642,15 @@ The rough colour came suddenly into Sarah's face. She tried to turn it away, wit
 "I'm not so young myself, if it comes to that," May said. "And I don't know as I ever had a real friend, barring Geordie-an'-Jim."
 
 ===Chinese===
-「我才不要他的喜欢呢，」萨拉冷酷地说，「我早就说过，现在别在我面前为了他哼哼唧唧的！」
-「是啊，您当初狠狠骂过他，可怜的小伙子，可他那么依恋您，一点也不往心里去。他从前总给您带些集市礼物什么的，不是么——就跟乔迪一样？他可从来不给他亲娘带，带的向来都是给您的。」
-「伊莱莎有那么大个家底撑腰，从来犯不着要什么集市礼物！」萨拉猛地站起身，摸索着要拿自己的披肩和手套。「你翻这些陈芝麻烂谷子，无非就是想哄我借那笔钱罢了！」在梅上前照应时她又补了一句。……「听说你爹身子不大好？」
-「他好一阵子都没精神了，而且身子骨越来越垮。我看他衰退得厉害，可怜的老头子！」
-「唉，好吧，人生到头都有这么一天，我们也不奢求别的。不过要是没了他，你一个人终究太孤单了。」
-「我已经习惯一个人过了，虽说这算不上什么体面好事。……到时候您可得容我常来照料您和索恩思韦特先生，」她爽朗地笑着补充道。
-「我们太老了，哪能劳动你这样的人。你需要找些同龄的朋友，好让自己快活些。」
-「真要说起来，我自己也谈不上多年轻了，」梅说，「除了乔迪和吉姆，我不知道自己到底算不算有过真正的知己。」
+
+“我才不要他的喜欢呢，”萨拉冷酷地说，“我早就说过，现在别在我面前为了他哼哼唧唧的！”
+“是啊，您当初狠狠骂过他，可怜的小伙子，可他那么依恋您，一点也不往心里去。他从前总给您带些集市礼物什么的，不是么——就跟乔迪一样？他可从来不给他亲娘带，带的向来都是给您的。”
+“伊莱莎有那么大个家底撑腰，从来犯不着要什么集市礼物！”萨拉猛地站起身，摸索着要拿自己的披肩和手套。“你翻这些陈芝麻烂谷子，无非就是想哄我借那笔钱罢了！”在梅上前照应时她又补了一句。……“听说你爹身子不大好？”
+“他好一阵子都没精神了，而且身子骨越来越垮。我看他衰退得厉害，可怜的老头子！”
+“唉，好吧，人生到头都有这么一天，我们也不奢求别的。不过要是没了他，你一个人终究太孤单了。”
+“我已经习惯一个人过了，虽说这算不上什么体面好事。……到时候您可得容我常来照料您和索恩思韦特先生，”她爽朗地笑着补充道。
+“我们太老了，哪能劳动你这样的人。你需要找些同龄的朋友，好让自己快活些。”
+“真要说起来，我自己也谈不上多年轻了，”梅说，“除了乔迪和吉姆，我不知道自己到底算不算有过真正的知己。”
 
 ===Original===
 "That's enough o' the two on 'em!" Sarah snarled, as they went out. "Geordie's been a bonny friend to you, anyway—he has that! We'd best be getting about our business. Talking o' things as is dead and gone won't make us any more lish."
@@ -636,18 +659,20 @@ The rough colour came suddenly into Sarah's face. She tried to turn it away, wit
 "Nay, you'd do it right enough, I'm sure," she said kindly, "but it'd come best from me. You've enough o' your own to fash you, wi'out that. Married folk mun do their own telling over things like yon. …"
 
 ===Chinese===
-「他俩的事说得够多了！」走出大门时萨拉低吼道，「不管怎么说，乔迪待你倒真算得上个顶好的朋友——千真万确！我们最好赶紧办正事去。总嚼些陈年烂谷子的死人旧事，不会让我们多长半点精神。」
-「西蒙要是知道我的眼睛，准得愁坏了，」她们转步朝店铺走去时，她过了一会儿说道，「要把这事讲给他听，比我自己咬牙忍着还要难受得多呢。」
-「也许您想让我替您跟他说？」梅建议道，萨拉却摇了摇头。
-「不，你肯定能说得妥妥帖帖的，我敢说，」她温和地说，「可这种事最好还是由我亲自告诉他。你自己的烦心事已经够多了，用不着再添乱。两口子过日子，这种大事终归得由自己亲口讲……」
 
-### V
+“他俩的事说得够多了！”走出大门时萨拉低吼道，“不管怎么说，乔迪待你倒真算得上个顶好的朋友——千真万确！我们最好赶紧办正事去。总嚼些陈年烂谷子的死人旧事，不会让我们多长半点精神。”
+“西蒙要是知道我的眼睛，准得愁坏了，”她们转步朝店铺走去时，她过了一会儿说道，“要把这事讲给他听，比我自己咬牙忍着还要难受得多呢。”
+“也许您想让我替您跟他说？”梅建议道，萨拉却摇了摇头。
+“不，你肯定能说得妥妥帖帖的，我敢说，”她温和地说，“可这种事最好还是由我亲自告诉他。你自己的烦心事已经够多了，用不着再添乱。两口子过日子，这种大事终归得由自己亲口讲……”
+
+### V / V
 
 ===Original===
 But though Sarah had held to the telling of Simon, she seemed in no hurry to break the dismal news. All morning she clung to May, as if they drew together as a matter of course, and May was glad to have her, not only because she was old and needed help, but because of the tie between them which had never been loosed. It was true that they had seen little of each other of late years, but it had only needed the talk in the doctor's house to draw them together again. The dwelling upon a lost hope may sometimes make the impossible possible and the dead live, if only for a space. The two of them had recreated Geordie in the quiet room, so that his mother had seen him plain before her darkened eyes, and his sweetheart had felt his kisses on her lips.
 
 ===Chinese===
-不过，尽管萨拉（Sarah）已经告诉了西蒙（Simon），她似乎并不急着把这令人沮丧的消息说开。整个上午她都和梅（May）黏在一起，仿佛两人本就该如此亲近。梅也乐得有她作伴——不单因为老人家年事已高、需要照料，更因两人之间那条从未断开的纽带。这些年来她们确实难得见面，但医生家里的那番话，便足以让她们重新走到一起。反复咀嚼一个失去的希望，有时反倒能让不可能变为可能、让死去的复活，哪怕只是片刻。她们两人在那间安静的屋子里重塑了乔迪（Geordie），以至于母亲在昏花的泪眼中看见了他的模样，他的心上人也感受到了他落在唇上的吻。
+
+不过，尽管萨拉（Sarah）坚持要由自己来告诉西蒙（Simon），她似乎并不急着把这令人沮丧的消息说开。整个上午她都和梅（May）黏在一起，仿佛两人本就该如此亲近。梅也乐得有她作伴——不单因为老人家年事已高、需要照料，更因两人之间那条从未断开的纽带。这些年来她们确实难得见面，但医生家里的那番话，便足以让她们重新走到一起。反复咀嚼一个失去的希望，有时反倒能让不可能变为可能、让死去的复活，哪怕只是片刻。她们两人在那间安静的屋子里重塑了乔迪（Geordie），以至于母亲在昏花的泪眼中看见了他的模样，他的心上人也感受到了他落在唇上的吻。
 
 ===Original===
 So all morning they stayed together, even though they did not speak of him again, because while they were together the glamour persisted and the dream remained. Just as one name had robbed them that day, though they did not know it, so another name sweetened everything for them, and for a little space made them rich. Things might so easily have been as they wished that it seemed as if even now just a little determination might twist them into shape. In the ordinary course of events, and with ever such an ordinary share of luck, Geordie and May should have been married long ago, with a home of their own to offer the old folk at the last. Even now, so it seemed, Geordie might be somewhere in the street, in the midst of that crowd of healthy youth, sturdy manhood and wiry age. Instinctively, as they came out of each shop, they looked to find him the centre of some chaffing group, the laughing, handsome, witty centre, as he had always been. He would break away when he saw them to ask his old mother how she did, and suddenly the greatest and best of all happenings would have happened, and they would have heard the miracle of his speech.﻿
@@ -707,7 +732,7 @@ She, too, had paused in the doorway, looking for a place, but as soon as she saw
 "Eh, now, if I haven't been seeking you all over the shop!" Eliza exclaimed. "Will had it you wanted me most particular, so I've been looking out. I couldn't find you, though, whatever I did. I never see folks so set on keeping out of the road!"
 
 ===Chinese===
-"哎呀，我可找了你满屋子了！"伊莱莎大声说道。"威尔（Will）说你特别要找我，所以我一直在找你。可我怎么也找不着。我可从没见过这么一心要躲着人的人！"
+“哎呀，我可找了你满屋子了！”伊莱莎大声说道。“威尔（Will）说你特别要找我，所以我一直在找你。可我怎么也找不着。我可从没见过这么一心要躲着人的人！”
 
 ===Original===
 Sarah still continued to look as though she had shrunk. Even her voice seemed to have grown less. It sounded far off and rather prim.
@@ -719,7 +744,7 @@ Sarah still continued to look as though she had shrunk. Even her voice seemed to
 "Nay, I don't know as I did, thank ye," was all she said. "Will mun ha' gitten hold o' the wrong end o' the stick."
 
 ===Chinese===
-"不，我没那么说，谢谢，"她只说了这一句。"威尔怕是搞错了。"
+“不，我没那么说，谢谢，”她只说了这一句。“威尔怕是搞错了。”
 
 ===Original===
 Eliza looked at her with the little smile which the sight of Sarah always brought to her lips. She pulled a chair towards her and collapsed into it without waiting to be asked.
@@ -731,43 +756,43 @@ Eliza looked at her with the little smile which the sight of Sarah always brough
 "Ay, well, that's queer, to be sure! Will's no more muddled than most on market-day, as a rule. I made sure you were wanting me right off the reel, from what he said."
 
 ===Chinese===
-"哎呀，那可真怪了！威尔在赶集日犯糊涂可不比旁人多。从他那话来看，我满以为你急着找我呢。"
+“哎呀，那可真怪了！威尔在赶集日犯糊涂可不比旁人多。从他那话来看，我满以为你急着找我呢。”
 
 ===Original===
 May explained nervously that she had come to Sarah's assistance instead. Eliza always made her nervous, because she never seemed to know she was in the room. "There wasn't that much to do," she finished hurriedly, stumbling over her words. "It's a pity Mr. Thornthwaite set you looking her up."
 
 ===Chinese===
-梅紧张地解释说，是她来帮萨拉的忙。伊莱莎总是让她紧张，因为伊莱莎似乎从来没意识到她在场。"也没什么太多事要做，"她匆忙说完，话说得磕磕巴巴。"索恩思韦特先生（Mr. Thornthwaite）叫你来找她，真是多此一举。"
+梅紧张地解释说，是她来帮萨拉的忙。伊莱莎总是让她紧张，因为伊莱莎似乎从来没意识到她在场。“也没什么太多事要做，”她匆忙说完，话说得磕磕巴巴。“索恩思韦特先生（Mr. Thornthwaite）叫你来找她，真是多此一举。”
 
 ===Original===
 "Nay, I don't know. … I'd have been glad to do anything, I'm sure!" Eliza spoke in her heartiest tones, so that everybody could hear. "Nobody can say I'm one as can't be bothered to lend a hand. I reckon me and Will have done as much in that line as most." She looked at Sarah again, the smile growing on her lips. … "You'll not mind me sitting down with you, I suppose?"
 
 ===Chinese===
-"不，我不觉得。……我肯定乐意帮忙的！"伊莱莎用她最响亮的嗓门说道，好让所有人都听得见。"谁也不能说我是个不肯伸手帮忙的人。我和威尔在这上头做得不比谁少。"她又看向萨拉，嘴角的笑意更浓了。……"你们不会介意我坐下吧？"
+“不，我不觉得。……我肯定乐意帮忙的！”伊莱莎用她最响亮的嗓门说道，好让所有人都听得见。“谁也不能说我是个不肯伸手帮忙的人。我和威尔在这上头做得不比谁少。”她又看向萨拉，嘴角的笑意更浓了。……“你们不会介意我坐下吧？”
 
 ===Original===
 "We're through, thank ye. We're just off." Sarah pushed her plate from her, and began to fumble shakily for the thread gloves. May looked across at her with a troubled glance, and gathered the parcels together, ready to move. Eliza, however, had no intention of allowing them to escape so soon.
 
 ===Chinese===
-"我们吃完了，谢谢。正要走。"萨拉把盘子推开，开始抖抖索索地摸线手套。梅忧虑地看了她一眼，收拾好包袱准备走。然而伊莱莎并不打算这么轻易放她们走。
+“我们吃完了，谢谢。正要走。”萨拉把盘子推开，开始抖抖索索地摸线手套。梅忧虑地看了她一眼，收拾好包袱准备走。然而伊莱莎并不打算这么轻易放她们走。
 
 ===Original===
 "You're surely not thinking o' stirring yet!" she exclaimed, in a hurt tone. "What, we've barely as much as passed the time o' day! You'll not grudge me a word or two after all my trouble, and me that throng wi' shopping I didn't know where to turn. Will was as full of nods and becks as a row o' poppies in a wind, and I've been fair aching ever since to know what he could be at."
 
 ===Chinese===
-"你们总不会这就想走吧！"她带着委屈的口气叫道。"什么呀，我们连句正经话都还没说呢！我费了这么大劲儿，你们总不至于连说两句都不肯吧？我忙着买东西忙得不知往哪儿转好。威尔那副挤眉弄眼的样子，活像风里的一排罂粟花，我从那会儿起就一直纳闷他到底在搞什么名堂。"
+“你们总不会这就想走吧！”她带着委屈的口气叫道。“什么呀，我们连句正经话都还没说呢！我费了这么大劲儿，你们总不至于连说两句都不肯吧？我忙着买东西忙得不知往哪儿转好。威尔那副挤眉弄眼的样子，活像风里的一排罂粟花，我从那会儿起就一直纳闷他到底在搞什么名堂。”
 
 ===Original===
 She turned in her seat to call a waitress, and ordered a substantial meal; after which, throwing back her fur, she leaned her arms on the table, and resumed her smile. Everybody in the place knew what Eliza Thornthwaite was having for her dinner, and here and there they were saying to each other, "They do themselves rarely at Blindbeck. … There's a deal o' brass to Blindbeck … ay, Blindbeck's plenty o' brass!" Eliza knew what they were saying, of course, and felt unctuously pleased; but May's heart swelled as she looked at Sarah's scanty, unfinished repast and the thin thread gloves that she was smoothing over her wrists. Eliza had taken off her own gloves by now, showing thick fingers and short nails. They were trapped in the alcove as long as she sat at the table-end, because of her big, overflowing figure which shut the two of them in. They would have to push their way past her if they wanted to get out, and Sarah would never as much as touch her with the end of a ten-foot pole.
 
 ===Chinese===
-她转过身去叫了一位女侍，点了一份丰盛的饭；之后，她把毛皮披肩往后一甩，双臂搁在桌上，又恢复了笑容。这里人人都知道伊莱莎·索恩思韦特（Eliza Thornthwaite）的午餐是什么，三三两两的人在互相嘀咕："布林德贝克家过得可真阔气。……布林德贝克家有的是钱。……对，布林德贝克家钱多得很！"伊莱莎自然知道他们在说什么，心里美滋滋的；可是梅望着萨拉那份少得可怜、还没吃完的饭，望着她正在手腕上捋平的薄薄的线手套，心里一阵酸楚。伊莱莎已经脱了自己的手套，露出粗短的手指和指甲。只要她坐在桌角，她们就等于被困在了壁龛里，因为她那庞大的、横溢的身躯把她们堵在里面。她们想出去，就得从她身旁挤过去，而萨拉是绝不会碰她一下的，哪怕拿十英尺长的杆子也不肯。
+她转过身去叫了一位女侍，点了一份丰盛的饭；之后，她把毛皮披肩往后一甩，双臂搁在桌上，又恢复了笑容。这里人人都知道伊莱莎·索恩思韦特（Eliza Thornthwaite）的午餐是什么，三三两两的人在互相嘀咕：“布林德贝克家过得可真阔气。……布林德贝克家有的是钱。……对，布林德贝克家钱多得很！”伊莱莎自然知道他们在说什么，心里美滋滋的；可是梅望着萨拉那份少得可怜、还没吃完的饭，望着她正在手腕上捋平的薄薄的线手套，心里一阵酸楚。伊莱莎已经脱了自己的手套，露出粗短的手指和指甲。只要她坐在桌角，她们就等于被困在了壁龛里，因为她那庞大的、横溢的身躯把她们堵在里面。她们想出去，就得从她身旁挤过去，而萨拉是绝不会碰她一下的，哪怕拿十英尺长的杆子也不肯。
 
 ===Original===
 "I'd ha' done what I could, I'm sure," Eliza was busy telling them again. "I'd never say no to folks as can't help themselves. But there—I needn't ha' bothered about it—you're as right as rain. Will had it you were off to t'doctor's, but I made sure he was wrong. I haven't seen you looking so well for a month o' Sundays, and that's the truth."
 
 ===Chinese===
-"我肯定会尽力帮忙的，"伊莱莎又忙着对她们说。"对那些没法自顾的人，我可从来不会说不。不过——我也不用操那份心——你们好着呢。威尔说你去看医生了，我可觉得他说得不对。我可有日子没见你气色这么好了，这是实话。"
+“我肯定会尽力帮忙的，”伊莱莎又忙着对她们说。“对那些没法自顾的人，我可从来不会说不。不过——我也不用操那份心——你们好着呢。威尔说你去看医生了，我可觉得他说得不对。我可有日子没见你气色这么好了，这是实话。”
 
 ===Original===
 She raised herself as the waitress set a steaming plate in front of her, and stared at it critically.
@@ -779,7 +804,7 @@ She raised herself as the waitress set a steaming plate in front of her, and sta
 "Eh, well, you've not that much to bother you, have you?" she added kindly, setting to work—"nobbut Simon to see to, and just that bit of a spot? 'Tisn't the same for you as it is for me, with that great place of our'n on my hands, and the house fair crowded out."
 
 ===Chinese===
-"哎呀，你可没什么好操心的，是不是？"她一边开始吃，一边亲切地补充道。"就照看西蒙一个人，再加上那么一小点毛病？你的日子跟我的可不一样，我们那么大一个家全靠我撑着，家里都快挤不下了。"
+“哎呀，你可没什么好操心的，是不是？”她一边开始吃，一边亲切地补充道。“就照看西蒙一个人，再加上那么一小点毛病？你的日子跟我的可不一样，我们那么大一个家全靠我撑着，家里都快挤不下了。”
 
 ===Original===
 Sarah did not speak, but she saw, as she was intended to see, a picture of the good farm where Mrs. Will reigned supreme, of her sons and daughters and their friends, and her hired lasses and lads; and after that another picture of her own empty home, where no youthful steps sounded along the floors, and no vibrant young voices rang against the roof. The pictures hurt her, as they were meant to do, as well as the cheerful comment upon her looks. Eliza always assumed that you were as strong as a horse, even if you lay on your deathbed at her feet.
@@ -791,25 +816,25 @@ Sarah did not speak, but she saw, as she was intended to see, a picture of the g
 "I never heard tell you were badly," she persisted, fixing her eyes on Sarah's face, which looked like parchment against the misty pane, "and surely to goodness I'd be more like to know than Will?"
 
 ===Chinese===
-"我可没听说你有病，"她继续说道，两眼盯着萨拉的脸——那张脸映在雾蒙蒙的窗户前，像一张羊皮纸。"我总比威尔更清楚吧？"
+“我可没听说你有病，”她继续说道，两眼盯着萨拉的脸——那张脸映在雾蒙蒙的窗户前，像一张羊皮纸。“我总比威尔更清楚吧？”
 
 ===Original===
 "I'll do, thank ye. I'm right enough," Sarah said stiffly, forced into speech at last; and Eliza laughed victoriously and returned to her food with zest.
 
 ===Chinese===
-"我没事，谢谢。我好得很，"萨拉生硬地说，终于被逼开了口；伊莱莎胜利地大笑起来，兴冲冲地继续吃她的饭。
+“我没事，谢谢。我好得很，”萨拉生硬地说，终于被逼开了口；伊莱莎胜利地大笑起来，兴冲冲地继续吃她的饭。
 
 ===Original===
 "You've always been rarely strong, as far as I can think on. I never heard tell as you ailed anything in your life. You were always a rare hand wi' a knife and fork an' all!" she finished, laughing again. "Will's a bonny fool to go scaring folk wi' suchlike tales."
 
 ===Chinese===
-"就我所知，你一直壮得很。我可没听说你这辈子有什么毛病。你向来是个吃饭的好手！"她笑着补了一句。"威尔尽拿这种话吓唬人，真是个傻瓜。"
+“就我所知，你一直壮得很。我可没听说你这辈子有什么毛病。你向来是个吃饭的好手！”她笑着补了一句。“威尔尽拿这种话吓唬人，真是个傻瓜。”
 
 ===Original===
 "Yes, but we *did* go to the doctor's!" May broke out warmly, goaded into speech. "Mrs. Thornthwaite's bothered with her eyes."
 
 ===Chinese===
-"可是我们*确实*去了医生那儿！"梅被激得开口了，急切地说。"索恩思韦特夫人眼睛有毛病。"
+“可是我们*确实*去了医生那儿！”梅被激得开口了，急切地说。“索恩思韦特夫人眼睛有毛病。”
 
 ===Original===
 Mrs. Will lifted her own sharply for a fresh stare at the defenceless face.
@@ -821,61 +846,61 @@ Mrs. Will lifted her own sharply for a fresh stare at the defenceless face.
 "Eh, now, you don't say so!" she exclaimed cheerfully, with a quite uninterested air. "It's bad hearing, is that, but they look right enough, I'm sure."
 
 ===Chinese===
-"哎呀，真的吗！"她兴高采烈地叫道，语气里全然不带兴趣。"那可真不好，不过眼睛看上去挺好的呀。"
+“哎呀，真的吗！”她兴高采烈地叫道，语气里全然不带兴趣。“那可真不好，不过眼睛看上去挺好的呀。”
 
 ===Original===
 "They're bad, all the same!" May answered indignantly, on the verge of tears. "Doctor says she ought to have an operation right off."
 
 ===Chinese===
-"不好，真的不好！"梅愤愤地回答，快要哭了。"医生说她应该立刻动手术。"
+“不好，真的不好！”梅愤愤地回答，快要哭了。“医生说她应该立刻动手术。”
 
 ===Original===
 There was a little pause after the dread word operation, poignant in every class, but especially so in this. Even Mrs. Will was shocked momentarily into quiet. Her fork stayed arrested in midair, halfway to her mouth.
 
 ===Chinese===
-那个可怕的词"手术"落下后，有一小段沉默，在每个阶层都令人心悸，在这个阶层尤其如此。连威尔太太也一时惊得说不出话来。她的叉子停在半空，举到嘴边就不动了。
+那个可怕的词“手术”落下后，有一小段沉默，在每个阶层都令人心悸，在这个阶层尤其如此。连威尔太太也一时惊得说不出话来。她的叉子停在半空，举到嘴边就不动了。
 
 ===Original===
 "Well, I never!" she observed at last, withdrawing her startled gaze. "Eh, now, I never did!" She set to work again at her food like a machine that has been stopped for a second by an outside hand. "I don't hold much by operations myself," she went on presently, growing fluent again. "I doubt they're never no use. They're luxuries for rich folk, anyway, seems to me, same as servants and motorcars and the like. But you'll likely be asking somebody for a hospital ticket, so as you needn't pay?"
 
 ===Chinese===
-"真是的！"她终于说道，收回了惊愕的目光。"哎呀，真是的！"她又开始吃她的饭，像一台被外面的手按停了一秒的机器。"我可不怎么相信手术，"她很快又流利起来。"我看那从来没什么用。反正在我看来，那是有钱人的奢侈品，跟佣人、汽车什么的一样。你们大概会找人要一张医院免费券吧，那样就不用花钱了？"
+“真是的！”她终于说道，收回了惊愕的目光。“哎呀，真是的！”她又开始吃她的饭，像一台被外面的手按停了一秒的机器。“我可不怎么相信手术，”她很快又流利起来。“我看那从来没什么用。反正在我看来，那是有钱人的奢侈品，跟佣人、汽车什么的一样。你们大概会找人要一张医院免费券吧，那样就不用花钱了？”
 
 ===Original===
 "Nay, I think not," Sarah said calmly, though her hands gripped each other in her threadbare lap.
 
 ===Chinese===
-"不，我想不会，"萨拉平静地说，尽管她的双手在磨薄了的膝头紧紧攥着。
+“不，我想不会，”萨拉平静地说，尽管她的双手在磨薄了的膝头紧紧攥着。
 
 ===Original===
 "You'll never go wasting your own brass on a job like yon!"
 
 ===Chinese===
-"你总不会拿自己的钱去干那种事吧！"
+“你总不会拿自己的钱去干那种事吧！”
 
 ===Original===
 "Nay, nor that, neither."
 
 ===Chinese===
-"不，也不是那样。"
+“不，也不是那样。”
 
 ===Original===
 "You'll borrow it, likely?" A slyness came into her voice. She peered at Sarah over her cup.
 
 ===Chinese===
-"那是打算借？"她的声音里多了一丝狡黠。她端着杯子，隔着杯沿窥视萨拉。
+“那是打算借？”她的声音里多了一丝狡黠。她端着杯子，隔着杯沿窥视萨拉。
 
 ===Original===
 "Nay."
 
 ===Chinese===
-"不。"
+“不。”
 
 ===Original===
 "Ay, well, no matter where it come from, it would nobbut be money thrown away. You're an old body now, Sarah, and folk don't mend that much when they get to your age. It's real lucky you've only that small spot, as I said, and neither chick nor child to fret after you when you've gone."
 
 ===Chinese===
-"哎呀，不管从哪儿来的，都只是白扔钱罢了。你是个老太婆了，萨拉，人到了你这个年纪，不会好到哪儿去的。就像我说的，万幸你只有那么一小点毛病，而且也没个孩子要你操心。"
+“哎呀，不管从哪儿来的，都只是白扔钱罢了。你是个老太婆了，萨拉，人到了你这个年纪，不会好到哪儿去的。就像我说的，万幸你只有那么一小点毛病，而且也没个孩子要你操心。”
 
 ===Original===
 Sarah stood up suddenly when she said that, trying to focus her eyes on Eliza's face. She stood very stiff and straight, as if she were all of one piece from feet to crown. A sudden notion came to May that, if she had thrown off the shabby black cloak, a column of fierce flame would have shot up towards the roof.﻿
@@ -887,31 +912,31 @@ Sarah stood up suddenly when she said that, trying to focus her eyes on Eliza's 
 "I'll be saying good day, Eliza," was all she said, however, and moved, but stopped because the other's skirts still lay before her feet. Mrs. Will leaned back in her chair, looking up at her, and smiled.
 
 ===Chinese===
-"那我告辞了，伊莱莎，"她只说了这一句，便要走，但停住了——因为对方的裙摆还挡在她脚前。威尔太太往椅背上一靠，仰头看着她，笑了。
+“那我告辞了，伊莱莎，”她只说了这一句，便要走，但停住了——因为对方的裙摆还挡在她脚前。威尔太太往椅背上一靠，仰头看着她，笑了。
 
 ===Original===
 "Nay, now, Sarah, what's the sense o' getting mad? I'm real sorry about your eyes, but you'd ha' done better to tell me right off. As for saying good day and suchlike so mighty grand, you know as well as me we're looking to see you at Blindbeck this afternoon." She paused a moment, and then her voice rose on an insolent note. "Ay, and you know well enough what you're coming for an' all!"
 
 ===Chinese===
-"好了好了，萨拉，发脾气有什么用呢？你的眼睛我是真心疼的，不过你早跟我说就好了。至于这么大模大样地告辞什么的，你和我一样清楚，我们下午在布林德贝克等着你来呢。"她顿了顿，然后声音拔高了，带着一股傲慢的调子。"对了，你也清清楚楚你是来干什么的！"
+“好了好了，萨拉，发脾气有什么用呢？你的眼睛我是真心疼的，不过你早跟我说就好了。至于这么大模大样地告辞什么的，你和我一样清楚，我们下午在布林德贝克等着你来呢。”她顿了顿，然后声音拔高了，带着一股傲慢的调子。“对了，你也清清楚楚你是来干什么的！”
 
 ===Original===
 "Nay, then, I don't." Sarah seemed actually to grow in height. She looked down at her quietly. "Nay, I don't."
 
 ===Chinese===
-"不，我不清楚。"萨拉仿佛真的长高了一截。她居高临下地平静看着她。"不，我不清楚。"
+“不，我不清楚。”萨拉仿佛真的长高了一截。她居高临下地平静看着她。“不，我不清楚。”
 
 ===Original===
 "That's a lie, if I say it to all Witham!" Eliza cried in furious tones. Battle was really joined now, and her voice, strident and loud, carrying into and disturbed even the street. Those near turned about openly to listen, or listened eagerly without turning. The man in the adjoining room got up and came to the door. May stood poised for flight, looking from one to the other of the warriors with dismay.
 
 ===Chinese===
-"你撒谎，就算我当着威瑟姆（Witham）所有人的面说！"伊莱莎愤怒地叫道。战斗正式打响了，她的声音尖锐而响亮，传到了街上，惊扰了行人。近处的人公然转过身来听，或者不转身也竖着耳朵偷听。隔壁房间的男人站起来走到门口。梅摆出随时要逃跑的姿势，惊慌地看看这个，又看看那个。
+“你撒谎，就算我当着威瑟姆（Witham）所有人的面说！”伊莱莎愤怒地叫道。战斗正式打响了，她的声音尖锐而响亮，传到了街上，惊扰了行人。近处的人公然转过身来听，或者不转身也竖着耳朵偷听。隔壁房间的男人站起来走到门口。梅摆出随时要逃跑的姿势，惊慌地看看这个，又看看那个。
 
 ===Original===
 "You're leaving Sandholes, aren't you?" Eliza asked, exactly as if she were addressing somebody over the road—"leaving because you're broke! You're coming to Blindbeck to beg of Blindbeck, just as you've begged of us before. Simon told Will, if you want to know, and Will told me, and every farmer at market'll be taking it home by now.…"
 
 ===Chinese===
-"你们要离开桑德霍尔斯（Sandholes）了，是不是？"伊莱莎问道，那语气就像在隔着马路冲谁喊。"穷得待不下去了！你们要去布林德贝克讨饭，就像以前跟我们讨过一样。你想知道的话，是西蒙告诉威尔的，威尔告诉我的，这会儿赶集的每个农场主都该把这事儿带回家了。……"
+“你们要离开桑德霍尔斯（Sandholes）了，是不是？”伊莱莎问道，那语气就像在隔着马路冲谁喊。“穷得待不下去了！你们要去布林德贝克讨饭，就像以前跟我们讨过一样。你想知道的话，是西蒙告诉威尔的，威尔告诉我的，这会儿赶集的每个农场主都该把这事儿带回家了。……”
 
 ===Original===
 There was a murmur of discomfort and disapproval all over the room, and then somebody in a corner whispered something and laughed. May roused herself and pushed her way past Eliza with burning cheeks; but Sarah stood perfectly still, looking down at the blurred presence sneering from her chair.
@@ -923,13 +948,13 @@ There was a murmur of discomfort and disapproval all over the room, and then som
 "Ay, we're quitting right enough," she answered her in a passionless voice. "We're finished, Simon and me, and there's nowt for it but to give up. But I've gitten one thing to be thankful for, when everything's said and done… I'm that bad wi' my eyes I can't rightly see your face.…"
 
 ===Chinese===
-"对，我们确实要走了，"她用一种毫无感情的声音回答。"我们完了，我和西蒙，除了认命别无他法。不过，话说回来，有一件事我得谢天谢地……我的眼睛差得看不清你的脸。……"
+“对，我们确实要走了，”她用一种毫无感情的声音回答。“我们完了，我和西蒙，除了认命别无他法。不过，话说回来，有一件事我得谢天谢地……我的眼睛差得看不清你的脸。……”
 
 ===Original===
 The person who had laughed before laughed again, and faint titters broke out on every side. Sarah, however, did not seem to hear. She lifted a thread-gloved hand and pointed at Eliza's skirts. "Happen you'll shift yon gown o' yours, Eliza Thornthet?" she added, coolly. "I've a deal o' dirt on my shoes as I reckon you won't want."
 
 ===Chinese===
-先前笑过的人又笑了，四周响起了一片轻声窃笑。但萨拉似乎没听见。她抬起一只戴着线手套的手，指着伊莱莎的裙子。"劳驾把你那条裙子挪挪，伊莱莎·索恩思韦特？"她冷冷地补了一句。"我鞋上全是泥，我想你不会乐意蹭上的。"
+先前笑过的人又笑了，四周响起了一片轻声窃笑。但萨拉似乎没听见。她抬起一只戴着线手套的手，指着伊莱莎的裙子。“劳驾把你那条裙子挪挪，伊莱莎·索恩思韦特？”她冷冷地补了一句。“我鞋上全是泥，我想你不会乐意蹭上的。”
 
 ===Original===
 The laughter was unrestrained now, and Eliza flushed angrily as she dragged her skirts reluctantly out of the way. From the corner of a raging eye she observed the elaborate care with which Sarah went by.
@@ -941,9 +966,9 @@ The laughter was unrestrained now, and Eliza flushed angrily as she dragged her 
 "We'll finish our bit of a crack at Blindbeck!" she called after her with a coarse laugh; but Sarah and May were already on the stairs. The stranger put out his hand to them as they brushed past, but in their anger and concentration they did not notice that he was there. Even if he had spoken to them they would not have heard him, for through the cloud of hate which Eliza had cast about them the voice of the Trump itself would never have found a way. He stood aside, therefore, and let them go, but presently, as if unable to help himself, he followed them into the street. They were soon cheerful again, he noticed, walking at their heels, as the charm which they had for each other reasserted its power. Once, indeed, as they looked in at a window, they even laughed, and he frowned sharply and felt aggrieved. When they laughed again he turned on his heel with an angry movement, and flung away down the nearest street. He could not know that it was only in their memories they ever really laughed or smiled.﻿
 
 ===Chinese===
-"咱们到了布林德贝克再接着聊！"她在她们身后粗声大笑着喊道；但萨拉和梅已经走到了楼梯上。那个陌生人朝她们伸出了手，两人经过时擦到了他，但她们又气又专注，没注意到他在那里。即使他开了口，她们也听不见，因为伊莱莎撒在她们头顶的那片仇恨的乌云，连末日号角的声音也穿不透。他于是站到一旁，让她们走了，但过了一会儿，仿佛情不自禁似的，他跟着她们走进了街道。他注意到，她们很快又高兴起来——他走在她们身后——因为他俩之间的那种魔力又发挥了威力。有那么一次，她们朝一个橱窗里看的时候，甚至笑了起来，他皱紧了眉头，感到恼火。她们又笑的时候，他猛地转过身去，气冲冲地朝最近的那条街走了。他不可能知道，在她们的记忆之外，她们从未真正地笑过或快乐过。……
+“咱们到了布林德贝克再接着聊！”她在她们身后粗声大笑着喊道；但萨拉和梅已经走到了楼梯上。那个陌生人朝她们伸出了手，两人经过时擦到了他，但她们又气又专注，没注意到他在那里。即使他开了口，她们也听不见，因为伊莱莎撒在她们头顶的那片仇恨的乌云，连末日号角的声音也穿不透。他于是站到一旁，让她们走了，但过了一会儿，仿佛情不自禁似的，他跟着她们走进了街道。他注意到，她们很快又高兴起来——他走在她们身后——因为他俩之间的那种魔力又发挥了威力。有那么一次，她们朝一个橱窗里看的时候，甚至笑了起来，他皱紧了眉头，感到恼火。她们又笑的时候，他猛地转过身去，气冲冲地朝最近的那条街走了。他不可能知道，在她们的记忆之外，她们从未真正地笑过或快乐过。……
 
-## VI
+## VI / VI
 
 ===Original===
 Simon had been right in thinking that the tale of the car would be all over the town by the time he arrived. He came across it, indeed, almost the moment that he got in. The driver of the car had told a farmer or two in the innyard, and the farmer or two had chuckled with glee and gone out to spread it among the rest. Of course, they took good care that it lost nothing in the telling, and, moreover, the driver had given it a good shove-off at the start. He told them that Simon had shaken his fist and wept aloud, and that Sarah had fainted away and couldn't be brought round. A later account had it that the chase had lasted fast and furious for miles, ending with an accident in Witham streets. Simon encountered the tale in many lengths and shapes, and it was hard to say whether the flippant or sympathetic folk annoyed him most. He always started out by refusing to discuss the matter at all, and then wouldn't stop talking about it once he had begun.
@@ -955,7 +980,7 @@ Simon had been right in thinking that the tale of the car would be all over the 
 "Ay, well, ye see, I thought it was a hearse," he always growled, when forced to admit that part of the tale, at least, was true. "Mebbe I was half asleep, or thinking o' summat else; or likely I'm just daft, like other folk not so far." Here he usually threw a glance at the enquiring friend, who gave a loud guffaw and shifted from foot to foot. "Ay, a hearse—yon's what I thought it was, wi' nid-noddin' plumes, and happen a corp in a coffin fleein' along inside. You've no call to make such a stir about it as I can see," he wound up helplessly, with a threatening scowl. "Boggles isn't out o' date yet by a parlish long while, and there's many a body still wick as can mind seeing Jamie Lowther's headless Coach and Four!"
 
 ===Chinese===
-"嗯，唉，你瞧，我当那是辆灵车，"每次被人逼着承认至少这部分是真的，他总是嘟囔着说。"也许我当时半睡半醒，要么在想别的什么；要么就是我脑子有毛病，跟离这儿不远的那些人一样。"说着他通常朝打听的朋友瞟一眼，那人便哈哈大笑，两脚来回倒腾着。"嗯，灵车——那就是我看到的，上面插着颤颤悠悠的翎毛，说不定里头还躺着口棺材，有个死人在里面飞奔。我看你们犯不着这么大惊小怪的，"他无可奈何地收了尾，还威胁似的皱了皱眉。"鬼怪（Boggles）一时半会儿还过不了时呢，好些眼明心亮的人还记得见过杰米·洛瑟（Jamie Lowther）那辆无头马拉四轮车！"
+“嗯，唉，你瞧，我当那是辆灵车，”每次被人逼着承认至少这部分是真的，他总是嘟囔着说。“也许我当时半睡半醒，要么在想别的什么；要么就是我脑子有毛病，跟离这儿不远的那些人一样。”说着他通常朝打听的朋友瞟一眼，那人便哈哈大笑，两脚来回倒腾着。“嗯，灵车——那就是我看到的，上面插着颤颤悠悠的翎毛，说不定里头还躺着口棺材，有个死人在里面飞奔。我看你们犯不着这么大惊小怪的，”他无可奈何地收了尾，还威胁似的皱了皱眉。“鬼怪（Boggles）一时半会儿还过不了时呢，好些眼明心亮的人还记得见过杰米·洛瑟（Jamie Lowther）那辆无头马拉四轮车！”
 
 ===Original===
 He forgot to feel annoyed, however, when he found that his story had made him in some sort the hero of the day. He could see folks talking about him and pointing him out as he went along, and men came up smiling and wanting a chat who as a rule had no more for him than a casual nod. Often, indeed, he had only a dreary time, bemoaning his fate with one or two cronies almost as luckless as himself; listening, perhaps, on the edge of an interested group, or wandering into some bar for a sup of ale and a pipe. But today he was as busy as an old wife putting the story to rights, and when he had stopped being angry for having behaved like a fool, he began to feel rather proud of himself for having done something rather fine. He ended, indeed, by laughing as heartily as the rest, and allowed several points to pass which had nothing whatever to do with the truth. He felt more important than he had done for years, and forgot for a while the press of his troubles and the fear about Sarah's eyes. Will told himself that he hadn't seen him so cheerful for long, and wondered whether things were really as bad at the farm as his brother had made out.
@@ -973,79 +998,80 @@ They made a curious couple as they went about, because in face and figure they w
 They had encountered the agent early on, and fixed an appointment for twelve o'clock; and afterwards they spent the morning together until noon struck from the Town Hall. Will had grown rather tired of hearing the hearse story by then, and felt slightly relieved when the time came for them to part. "Nay, I'll not come in," he demurred, as Simon urged him at the door of the "Rising Sun." "You'll manage a deal better by yourself. You needn't fear, though, but what I'll see you through. We'll settle summat or other at Blindbeck this afternoon."
 
 ===Chinese===
-他们一早就碰上了代理人，约好了十二点见面；之后两人一道消磨了一整个上午，直到市政厅的钟声敲响正午。到这时候威尔已经听灵车的故事听得有点腻了，到了该分手的时候倒松了口气。"不，我不进去了，"西蒙在"旭日升"（Rising Sun）客栈门口拉他，他推辞道。"你一个人进去反而好办些。不过你放心，我会帮你到底的。下午我们在布林德贝克（Blindbeck）再商量。"
+他们一早就碰上了代理人，约好了十二点见面；之后两人一道消磨了一整个上午，直到市政厅的钟声敲响正午。到这时候威尔已经听灵车的故事听得有点腻了，到了该分手的时候倒松了口气。“不，我不进去了，”西蒙在“旭日升”（Rising Sun）客栈门口拉他，他推辞道。“你一个人进去反而好办些。不过你放心，我会帮你到底的。下午我们在布林德贝克（Blindbeck）再商量。”
 
 ===Original===
 But at the very moment he turned away he changed his mind again and turned back. "I can't rightly make out about yon car," he asked, almost as if against his will. "What, in the name o' fortune, made you behave like yon?"
 
 ===Chinese===
-可就在他转身要走的那一刻，他又改了主意，折回来问："我实在搞不懂那辆汽车，"他问道，几乎是不由自主的。"看在老天爷的份上，你到底为什么那副样子？"
+可就在他转身要走的那一刻，他又改了主意，折回来问：“我实在搞不懂那辆汽车，”他问道，几乎是不由自主的。“看在老天爷的份上，你到底为什么那副样子？”
 
 ===Original===
 Simon muttered gloomily that he didn't know, and shuffled his feet uncomfortably on the step. Now that the shadow of the coming interview was upon him, he was not so perfectly sure as he had been that the story was a joke. He remembered his terror when the car was at his back, his frantic certainty that there were strange things in the air. He took it amiss, too, both as a personal insult and from superstition, that the Town Hall chimes should be playing "There is no luck about the house" just as he stepped inside.
 
 ===Chinese===
-西蒙阴沉沉地嘟囔了一句不知道，在台阶上不自在地搓着脚。眼下面谈的阴影已经压到头上了，他不再像之前那么确定那件事只是个笑话了。他还记得汽车紧跟在身后的那份恐惧，记得那种近乎疯狂的直觉——有什么古怪的东西在空气里弥漫。市政厅的钟声偏偏在他踏进门的那一刻敲响"这屋里没有好运"（There is no luck about the house），他觉得那既是对他个人的冒犯，也是一种不祥之兆。
+西蒙阴沉沉地嘟囔了一句不知道，在台阶上不自在地搓着脚。眼下面谈的阴影已经压到头上了，他不再像之前那么确定那件事只是个笑话了。他还记得汽车紧跟在身后的那份恐惧，记得那种近乎疯狂的直觉——有什么古怪的东西在空气里弥漫。市政厅的钟声偏偏在他踏进门的那一刻敲响“这屋里没有好运”（There is no luck about the house），他觉得那既是对他个人的冒犯，也是一种不祥之兆。
 
 ===Original===
 "It was nobbut a hired car, wasn't it," Will went on—"wi' two chaps in it, they said, as come from Liverpool way?"
 
 ===Chinese===
-"那只不过是一辆租车，对吧，"威尔接着说——"他们说里头有两个从利物浦那边来的家伙？"
+“那只不过是一辆租车，对吧，”威尔接着说——“他们说里头有两个从利物浦那边来的家伙？”
 
 ===Original===
 "That's what they've tellt me since," Simon agreed, "though I never see it plain. … Seems as if it might be a warning or summat," he added, with a shamefaced air.
 
 ===Chinese===
-"他们是后来才跟我这么说的，"西蒙承认道，"虽然我当时没看清楚。……看着倒像是个警告什么的，"他带着几分不好意思补了一句。
+“他们是后来才跟我这么说的，”西蒙承认道，“虽然我当时没看清楚。……看着倒像是个警告什么的，”他带着几分不好意思补了一句。
 
 ===Original===
 "Warning o' what?" Will threw at him with a startled glance. "Nay, now! Whatever for?"
 
 ===Chinese===
-"警告什么？"威尔吃了一惊，瞪着他问。"不，得了！干什么要警告？"
+“警告什么？”威尔吃了一惊，瞪着他问。“不，得了！干什么要警告？”
 
 ===Original===
 "Death, happen," Simon said feebly—"nay, it's never that! I'm wrong in my head, I doubt," he added, trying to laugh; "but there's queerish things, all the same. There's some see coffins at the foot o' their beds, and you'll think on when last Squire's missis died sudden-like yon hard winter, she had it she could smell t'wreaths in t'house every day for a month before."
 
 ===Chinese===
-"也许是死，"西蒙有气无力地说——"不，肯定不是那回事！我看我是脑子糊涂了，"他试图笑一笑；"可总有些稀奇古怪的事。有人在自己床脚看到棺材，你还记得上回那个冬天特别冷的时候，乡绅（Squire）太太突然死了吧？她说在那之前整整一个月，天天都能在家里闻到花圈的味儿。"
+“也许是死，”西蒙有气无力地说——“不，肯定不是那回事！我看我是脑子糊涂了，”他试图笑一笑；“可总有些稀奇古怪的事。有人在自己床脚看到棺材，你还记得上回那个冬天特别冷的时候，乡绅（Squire）太太突然死了吧？她说在那之前整整一个月，天天都能在家里闻到花圈的味儿。”
 
 ===Original===
 "Ay, well, you'd best put it out of your head as sharp as you can," Will soothed him, moving away. "You're bothering overmuch about the farm, that's what it is. A nip o' frost in the air'll likely set you right. Weather's enough to make anybody dowly, it's that soft."
 
 ===Chinese===
-"嗯，唉，你最好尽快把这事从脑子里赶出去，"威尔安慰着，一边走开。"你是农场的事操心太多了，就是这么回事。空气里来点霜冻没准就让你爽快了。这天气软绵绵的，谁都觉得闷。"
+“嗯，唉，你最好尽快把这事从脑子里赶出去，”威尔安慰着，一边走开。“你是农场的事操心太多了，就是这么回事。空气里来点霜冻没准就让你爽快了。这天气软绵绵的，谁都觉得闷。”
 
 ===Original===
 "Ay, it's soft," Simon agreed, lifting his eyes to look at the sky, and wondering suddenly how long it had taken the gull to get itself out to sea. His brother nodded and went away, and he drifted unwillingly into the inn. The chimes had finished their ill-omened song, but the echo of it still seemed to linger on the air. They told him inside that Mr. Dent was engaged, so he went into the bar to wait, seating himself where he could see the stairs. The landlord tried to coax him to talk, but he was too melancholy to respond, and could only sit waiting for the door to open and summon him overhead. He was able to think, now that he was away from the crowd and the chaff about the hearse, but no amount of thinking could find him a way out. He had already given the agent a hint of his business, and would only have to confirm it when he got upstairs, but it seemed to him at the moment as if the final words would never be said. After a while, indeed, he began to think that he would sneak away quietly and let the appointment go. He would say no more about the notice to Mr. Dent, and things might take their way for another year. It was just possible, with the promised help from Will, that they might manage to scrape along for another year. …
 
 ===Chinese===
-"嗯，是软，"西蒙附和着，抬眼望了望天空，忽然想起那只海鸥不知花了多久才飞到海上。他弟弟点了点头便走了，他心不甘情不愿地晃进了客栈。那不祥的钟声已经唱完了，余音似乎还在空气中回荡。里面的人告诉他丹特先生（Dent）正在忙，他便走进酒吧等着，拣了个能看到楼梯的位子坐下。酒馆老板试图引他说话，但他心情太沉闷了，搭不上腔，只能坐着等那扇门打开、有人叫他上去。离开了人群和灵车那些闲话，他终于能静下来想想了，可怎么想也想不出一条出路。他已经给代理人透了个口风，上楼后只需确认一下就行，但此刻他觉得那些最终的话好像永远也说不出口了。过了一阵子，他果真开始想不如悄悄溜走算了，让那个约作废。他不再跟丹特先生提退租的事，也许还能再熬一年。有了威尔答应帮忙，说不定真能凑合着再撑一年。……
+“嗯，是软，”西蒙附和着，抬眼望了望天空，忽然想起那只海鸥不知花了多久才飞到海上。他弟弟点了点头便走了，他心不甘情不愿地晃进了客栈。那不祥的钟声已经唱完了，余音似乎还在空气中回荡。里面的人告诉他丹特先生（Dent）正在忙，他便走进酒吧等着，拣了个能看到楼梯的位子坐下。酒馆老板试图引他说话，但他心情太沉闷了，搭不上腔，只能坐着等那扇门打开、有人叫他上去。离开了人群和灵车那些闲话，他终于能静下来想想了，可怎么想也想不出一条出路。他已经给代理人透了个口风，上楼后只需确认一下就行，但此刻他觉得那些最终的话好像永远也说不出口了。过了一阵子，他果真开始想不如悄悄溜走算了，让那个约作废。他不再跟丹特先生提退租的事，也许还能再熬一年。有了威尔答应帮忙，说不定真能凑合着再撑一年。……
 
 ===Original===
 He left it there at last and got to his feet, but even as he did so he remembered Sarah's eyes. He wondered what the doctor had said and wished he knew, because, of course, there would be no question of staying if the report were bad. He was still standing, hesitating, and wondering what he should do, when the door of the Stewards' Room opened above, and a man came out.
 
 ===Chinese===
-他终于打住了，站起身来，可刚站起来又想起了萨拉的眼睛。他不知道医生说了什么，真希望自己知道，因为要是结果不好，留下来的事就不用再想了。他还在那儿站着，犹豫不决，不知该怎么办，这时候楼上管理人办公室（Stewards' Room）的门开了，一个人走了出来。
+
+他终于打住了，站起身来，可刚站起来又想起了萨拉的眼睛。他不知道医生说了什么，真希望自己知道，因为要是结果不好，留下来的事就不用再想了。他还在那儿站着，犹豫不决，不知该怎么办，这时候楼上管理人办公室（Stewards’ Room）的门开了，一个人走了出来。
 
 ===Original===
 It was, as somehow might have been expected, the stranger of the car, otherwise Simon's now celebrated "hearse." Simon, however, had not looked at him then, and he barely glanced at him now. It was a blind day, as Sarah had said, and all through the Thornthwaites seemed determined to be as blind as the day. The agent followed him out, looking cheerful and amused. "I wish you luck all round!" Simon heard him say, as he shook the stranger's hand, and thought morosely that it was easy and cheap to wish folks luck. "This should be the finest day of your life," he added more gravely, looking over the rail, and the man going down looked up and said "That's so!" in a fervent tone. The old farmer waiting in the bar felt a spasm of envy and bitterness at the quietly triumphant words. "The finest day of your life,"—that was for the man going down. "The heaviest day of your life,"—that was for the man going up. With a touch of dreary humour he thought to himself that it was really he who was going down, if it came to that. …
 
 ===Chinese===
-不用说，那人正是汽车里的陌生人，也就是西蒙那辆出了名的"灵车"的司机。不过西蒙当时没看他，现在也只是瞥了一眼。正如萨拉所说，这天灰蒙蒙的，索恩思韦特（Thornthwaites）一家子似乎打定主意要跟这天气一样——什么都看不见。代理人跟着他出来，一脸喜气洋洋、兴致勃勃。"祝你一切顺利！"西蒙听见他跟那人握手时说，心里闷闷地想：祝别人好运倒是便宜又省事。"今天该是你一生中最美好的日子，"他更郑重地补了一句，朝栏杆下方望去，走下去的那人抬起头来，热切地说了声"可不是嘛！"在酒吧里等候的老农夫听了那句沉静而得意的话，一阵嫉妒和苦涩涌上心头。"一生中最美好的日子"——那是对走下去的人说的。"一生中最沉重的日子"——那是对走上来的人说的。带着一丝凄凉的幽默感，他暗自想到，要是论起来，真正往下走的人其实是他自己。……
+不用说，那人正是汽车里的陌生人，也就是西蒙那辆出了名的“灵车”的司机。不过西蒙当时没看他，现在也只是瞥了一眼。正如萨拉所说，这天灰蒙蒙的，索恩思韦特（Thornthwaites）一家子似乎打定主意要跟这天气一样——什么都看不见。代理人跟着他出来，一脸喜气洋洋、兴致勃勃。“祝你一切顺利！”西蒙听见他跟那人握手时说，心里闷闷地想：祝别人好运倒是便宜又省事。“今天该是你一生中最美好的日子，”他更郑重地补了一句，朝栏杆下方望去，走下去的那人抬起头来，热切地说了声“可不是嘛！”在酒吧里等候的老农夫听了那句沉静而得意的话，一阵嫉妒和苦涩涌上心头。“一生中最美好的日子”——那是对走下去的人说的。“一生中最沉重的日子”——那是对走上来的人说的。带着一丝凄凉的幽默感，他暗自想到，要是论起来，真正往下走的人其实是他自己。……
 
 ===Original===
 With a feeling of something like shame he kept himself out of sight until the stranger had disappeared, and then experienced a slight shock when Dent called to him in the same cheery tone. Almost without knowing it he had looked for the voice to change, and its geniality jarred on his dismal mood. Somehow it seemed to put him about at the start, and when Dent laid a hand on his shoulder, saying—"Well, Simon!" with a smile, it was all he could do not to give him a surly snarl by way of reply. They went into the old-fashioned room, which smelt of horsehair and wool mats, and Simon seated himself miserably on the extreme edge of a chair. Dent went to the window and lifted a finger to somebody in the street, and then seated himself at the table, and said "Well, Simon!" and smiled again. He was a strongly built man, with a pleasant face, which seemed rather more pleasant than need be to his visitor's jaundiced eye.
 
 ===Chinese===
-他带着几分羞愧把自己藏起来，直到那陌生人走远了才露面，可当丹特用同样欢快的语调叫他时，他还是微微一惊。他几乎不自觉地期待那声音会变个调子，它的热络劲儿跟他灰暗的心绪格格不入。不知怎的，这让他一开始就乱了阵脚。丹特把手搭在他肩上，笑着说——"嘿，西蒙！"他差一点没忍住冲他恶声恶气地吼回去。他们走进一间老式的屋子，里面弥漫着马鬃和毛毡垫子的气味，西蒙凄凄惨惨地在椅子最边上坐下来。丹特走到窗前，朝街上的什么人竖了竖手指，然后在桌旁坐下，又说了一遍"嘿，西蒙！"又笑了一回。他是个体格健壮的人，面容和善，在满腹心事的客人看来，那和善似乎有点过了头。
+他带着几分羞愧把自己藏起来，直到那陌生人走远了才露面，可当丹特用同样欢快的语调叫他时，他还是微微一惊。他几乎不自觉地期待那声音会变个调子，它的热络劲儿跟他灰暗的心绪格格不入。不知怎的，这让他一开始就乱了阵脚。丹特把手搭在他肩上，笑着说——“嘿，西蒙！”他差一点没忍住冲他恶声恶气地吼回去。他们走进一间老式的屋子，里面弥漫着马鬃和毛毡垫子的气味，西蒙凄凄惨惨地在椅子最边上坐下来。丹特走到窗前，朝街上的什么人竖了竖手指，然后在桌旁坐下，又说了一遍“嘿，西蒙！”又笑了一回。他是个体格健壮的人，面容和善，在满腹心事的客人看来，那和善似乎有点过了头。
 
 ===Original===
 He looked away from it, however, staring at the floor, and after the first conventional remarks began his tale of woe, that slow trickle of disaster which always gathered itself into terrible spate. "You'll know what I'm here for, sir," he concluded, at the end of his first breath, twisting his hat like a tea-tray in his restless hands. "Things has got that bad wi' us I doubt we can't go on, and so we've made up our minds we'd best clear out next year."
 
 ===Chinese===
-不过他把目光从那张脸上移开，盯着地板，寒暄几句之后便开始诉苦，那些零零散散的倒霉事一旦说开了，就像山洪一样收不住。"您知道我为什么来，先生，"他一口气说完开场白，把帽子在不安的手里拧来拧去，像转茶盘似的。"我们的日子已经过到这份上了，怕是撑不下去了，所以我们打定主意明年搬走。"
+不过他把目光从那张脸上移开，盯着地板，寒暄几句之后便开始诉苦，那些零零散散的倒霉事一旦说开了，就像山洪一样收不住。“您知道我为什么来，先生，”他一口气说完开场白，把帽子在不安的手里拧来拧去，像转茶盘似的。“我们的日子已经过到这份上了，怕是撑不下去了，所以我们打定主意明年搬走。”
 
 ===Original===
 Dent nodded kindly in answer, but with a rather abstracted air. He had listened patiently enough to the slow tale, but Simon had a feeling that his tragic recital was not receiving the sympathy it deserved. He began a fresh relation of the ills which had befallen him at the farm, intending a grand climax to be capped by Sarah's eyes; but there were so many dead troubles to dig out of their graves as he went along, that the last and most vital dropped from the reckoning, after all.
@@ -1057,79 +1083,79 @@ Dent nodded kindly in answer, but with a rather abstracted air. He had listened 
 "Ay, well, you've likely heard all this before," he finished lamely in the middle of a speech, conscious that he had missed his point, though without being able to say how. "We've had a bad year this year an' all, and I can't see as it's any use holding on. Me and my missis fixed it up as we come in, so if you'll take my notice, sir, we'll go next spring."
 
 ===Chinese===
-"嗯，唉，这些您大概早就听说过了，"他话说到一半就草草收场了，虽然说不清到底哪儿出了问题，但心里明白自己跑题了。"今年的年景也不好，我看再撑下去也没用了。我和我老婆进城前就商量好了，所以您要是肯接我的退租通知，先生，我们明年春天就走。"
+“嗯，唉，这些您大概早就听说过了，”他话说到一半就草草收场了，虽然说不清到底哪儿出了问题，但心里明白自己跑题了。“今年的年景也不好，我看再撑下去也没用了。我和我老婆进城前就商量好了，所以您要是肯接我的退租通知，先生，我们明年春天就走。”
 
 ===Original===
 "Your wife's in town, is she?" Dent asked. For some reason he looked again at the window from which he had waved. "How does she take the thought of leaving the farm?"
 
 ===Chinese===
-"你老婆也在镇上？"丹特问道。不知为什么，他又朝方才挥手的那扇窗户看了一眼。"她对离开农场这事怎么看？"
+“你老婆也在镇上？”丹特问道。不知为什么，他又朝方才挥手的那扇窗户看了一眼。“她对离开农场这事怎么看？”
 
 ===Original===
 "Well, sir, we'll both feel it, after all these years, but I don't know as it's any use calling out. I put it to her as we'd better quit, and she agreed to it right off."
 
 ===Chinese===
-"嗯，先生，毕竟住了这么多年，我们俩心里都不好受，可叫唤也没用。我跟她说了我们不如走，她马上就答应了。"
+“嗯，先生，毕竟住了这么多年，我们俩心里都不好受，可叫唤也没用。我跟她说了我们不如走，她马上就答应了。”
 
 ===Original===
 "I wish you'd brought her along," the agent said, still speaking in a detached tone. There were some notes on the table within reach of his hand, and he glanced thoughtfully at them as he spoke.
 
 ===Chinese===
-"我倒希望你把她也带来，"代理人说，语气仍然淡淡的。他手边的桌子上放着几张便笺，他说话时若有所思地朝那些纸瞥了一眼。
+“我倒希望你把她也带来，”代理人说，语气仍然淡淡的。他手边的桌子上放着几张便笺，他说话时若有所思地朝那些纸瞥了一眼。
 
 ===Original===
 Simon stiffened a little, and looked surprised. "I'm speaking for both on us, sir, as I said before."
 
 ===Chinese===
-西蒙微微一僵，脸上露出惊讶之色。"我说过，先生，我代表我们两个说话。"
+西蒙微微一僵，脸上露出惊讶之色。“我说过，先生，我代表我们两个说话。”
 
 ===Original===
 "Of course, Simon," Dent said, rousing himself. "I know that. But I'd have liked a word with her, all the same." His glance went back to the notes, and he smiled as if at his own thoughts. … "And so you've really made up your minds that you'd better go?"
 
 ===Chinese===
-"当然，西蒙，"丹特回过神来。"这我知道。不过我还是想跟她本人谈谈。"他的目光又回到那些便笺上，嘴角泛起一丝微笑，仿佛想到了什么自己的事。……"所以你们真的打定主意要走了？"
+“当然，西蒙，”丹特回过神来。“这我知道。不过我还是想跟她本人谈谈。”他的目光又回到那些便笺上，嘴角泛起一丝微笑，仿佛想到了什么自己的事。……“所以你们真的打定主意要走了？”
 
 ===Original===
 "Haven't I been saying so, sir, all along?" Simon was really injured now, and his wounded dignity showed in his tone. Mr. Dent was taking the whole thing far too easily, he thought. First of all, he did not seem to be listening as much as he might, and then, when the notice was offered, he actually smiled! Tenants of forty years' standing do not look to have their departure speeded with smiles. Simon thought it heartless, to say the least, and only to be excused because Mr. Dent did not know what they had to face. They had not been very satisfactory tenants, of course—even Simon admitted that—and it was more than likely that the agent was rather relieved. At least he was saved the unpleasant task of turning them out, a duty which, as Simon knew, had seemed imminent more than once. But they were respectable folk of good stock, and they were not entirely to blame because they were failures, too. Gravity was their due, anyhow, if not sympathy, but Mr. Dent, on this solemn occasion, seemed to be failing them in both.
 
 ===Chinese===
-"我不是一直在说吗，先生？"西蒙真的受了伤，自尊心受挫的语气暴露无遗。丹特先生对这件事未免太不当回事了，他想。首先，他好像没怎么认真听；然后，当他递上退租通知的时候，他居然笑了！住了四十年的老佃户要搬走，可没人会笑着来送行的。西蒙觉得这至少是冷酷无情，唯一的开脱理由是丹特先生不知道他们要面对什么。他们当然算不上好佃户——连西蒙自己也承认——代理人多半反而松了口气。至少他省了亲自赶人的苦差事，西蒙知道这差事不止一次眼看就要落到头上。可他们是体面人，出身也不差，他们成了失败者也不全是自己的错。不管怎样，他们至少该得到一份庄重，即便不是同情，可丹特先生在这个庄严的场合，两样都给不出来。
+“我不是一直在说吗，先生？”西蒙真的受了伤，自尊心受挫的语气暴露无遗。丹特先生对这件事未免太不当回事了，他想。首先，他好像没怎么认真听；然后，当他递上退租通知的时候，他居然笑了！住了四十年的老佃户要搬走，可没人会笑着来送行的。西蒙觉得这至少是冷酷无情，唯一的开脱理由是丹特先生不知道他们要面对什么。他们当然算不上好佃户——连西蒙自己也承认——代理人多半反而松了口气。至少他省了亲自赶人的苦差事，西蒙知道这差事不止一次眼看就要落到头上。可他们是体面人，出身也不差，他们成了失败者也不全是自己的错。不管怎样，他们至少该得到一份庄重，即便不是同情，可丹特先生在这个庄严的场合，两样都给不出来。
 
 ===Original===
 "Of course you know you're late with your notice?" he observed presently, looking up. "You ought to have made up your minds a couple of months ago."
 
 ===Chinese===
-"你当然知道你的通知迟了吧？"他抬起头，过了一会儿才说。"你们两个月前就该拿定主意了。"
+“你当然知道你的通知迟了吧？”他抬起头，过了一会儿才说。“你们两个月前就该拿定主意了。”
 
 ===Original===
 "Ay, we're late, I know, but we weren't thinking of owt o' the sort then. I'm sorry if we've put you about, but you'll not have that much trouble in getting rid of the farm. It's nobbut a small spot, you'll think on. It'll let right off the reel."
 
 ===Chinese===
-"嗯，我们知道迟了，可那时候我们压根没往这方面想。给您添了麻烦我很抱歉，不过把农场退掉不会有多大难处。您还记得的，那就是一小块地方，租出去不费什么劲。"
+“嗯，我们知道迟了，可那时候我们压根没往这方面想。给您添了麻烦我很抱歉，不过把农场退掉不会有多大难处。您还记得的，那就是一小块地方，租出去不费什么劲。”
 
 ===Original===
 "It's been going back a long while, though," Dent said thoughtfully, and then felt penitent as the old man flushed. Just for the moment he had forgotten that Simon was in the room.
 
 ===Chinese===
-"不过这农场走下坡路已经很久了，"丹特若有所思地说，随即看到老人涨红了脸，便觉得有些过意不去。那一瞬间他忘了西蒙就坐在屋里。
+“不过这农场走下坡路已经很久了，”丹特若有所思地说，随即看到老人涨红了脸，便觉得有些过意不去。那一瞬间他忘了西蒙就坐在屋里。
 
 ===Original===
 "Of course I know you've had pretty rough luck," he went on hastily, trying to cover it up. "Sandholes holds the record for every sort of mischance. It sounds like one of the old fairytales," he added, laughing—"curses and all that! … But I can't help thinking it would have been better for everybody if there had been a change earlier on."
 
 ===Chinese===
-"我当然知道你们运气一直不好，"他赶紧接着说，试图遮掩过去。"桑德霍尔斯（Sandholes）简直是各种厄运的纪录保持者。听着就像那些老童话，"他笑着补了一句——"诅咒什么的全有！……不过我不禁觉得，要是早点换人，对所有人都会更好。"
+“我当然知道你们运气一直不好，”他赶紧接着说，试图遮掩过去。“桑德霍尔斯（Sandholes）简直是各种厄运的纪录保持者。听着就像那些老童话，”他笑着补了一句——“诅咒什么的全有！……不过我不禁觉得，要是早点换人，对所有人都会更好。”
 
 ===Original===
 "Ay, well, you've gitten your change now, and no mistake about it!" Simon retorted angrily, deeply hurt. There was something wrong with the scene, though he could not tell what it was. He only knew that he had not expected it to go in the very least like this.
 
 ===Chinese===
-"嗯，唉，那您现在如愿以偿了，一点没错！"西蒙气恼地回了一句，心被深深地刺痛了。这个场面有什么不对劲，虽然他说不上来到底是什么。他只知道事情完全没有按他预想的那样发展。
+“嗯，唉，那您现在如愿以偿了，一点没错！”西蒙气恼地回了一句，心被深深地刺痛了。这个场面有什么不对劲，虽然他说不上来到底是什么。他只知道事情完全没有按他预想的那样发展。
 
 ===Original===
 "It should have been made long since if it was to do you any good. …" Dent did not seem to notice that there was anything amiss. He sat, tapping the table, deep in thought, while Simon seethed. … "Sure you couldn't put on for another year?"
 
 ===Chinese===
-"要是为了对你们有好处，早就该换了。……"丹特似乎没注意到有什么不对。他坐在那儿，手指轻敲着桌子，沉思着，而西蒙在一旁怒火中烧。……"你确定不能再撑一年？"
+“要是为了对你们有好处，早就该换了。……”丹特似乎没注意到有什么不对。他坐在那儿，手指轻敲着桌子，沉思着，而西蒙在一旁怒火中烧。……“你确定不能再撑一年？”
 
 ===Original===
 This change of front upset his visitor so completely that he dropped his hat. He sat glaring at Mr. Dent with a dropped mouth.
@@ -1141,31 +1167,31 @@ This change of front upset his visitor so completely that he dropped his hat. He
 "Nay, then, I just couldn't!" he snapped at last, wondering whether he was on his head or his heels. "Losh save us!" he added angrily, "haven't I tellt you I meant to gang ever since I come in? It'll take me all my time to hang on till spring, as it is."
 
 ===Chinese===
-"不，不行，我做不到！"他终于厉声说道，搞不清自己到底是醒着还是在做梦。"老天保佑！"他气呼呼地补了一句，"我不是打进门起就说了要走吗？现在这样子我撑到春天就已经费尽全力了。"
+“不，不行，我做不到！”他终于厉声说道，搞不清自己到底是醒着还是在做梦。“老天保佑！”他气呼呼地补了一句，“我不是打进门起就说了要走吗？现在这样子我撑到春天就已经费尽全力了。”
 
 ===Original===
 "You've run it as close as that?" Dent enquired, and Simon gave a grunt.
 
 ===Chinese===
-"已经紧到这份上了？"丹特问。西蒙哼了一声。
+“已经紧到这份上了？”丹特问。西蒙哼了一声。
 
 ===Original===
 "Ay, and I'm not the first as has done it, neither!"
 
 ===Chinese===
-"嗯，而且我又不是头一个这样的！"
+“嗯，而且我又不是头一个这样的！”
 
 ===Original===
 "Couldn't your Blindbeck brother see to give you a hand? He's done well for himself, I should say, and his children are getting on."
 
 ===Chinese===
-"你布林德贝克那边的弟弟就不能帮你们一把吗？他混得挺不错的，我该说，他的孩子们也在往上走。"
+“你布林德贝克那边的弟弟就不能帮你们一把吗？他混得挺不错的，我该说，他的孩子们也在往上走。”
 
 ===Original===
 "He's given us a hand more than once already, has Will, but there's no sense in throwing good money after bad. We'll have to quit next year, if we don't this. Farm's going back, as you say, and I'm over old to pull it round. I can't keep going forever, nay, nor my missis, neither."
 
 ===Chinese===
-"威尔已经帮过我们不止一次了，可把好钱往坏钱里扔没意思。明年不走，后年也得走。农场在走下坡路，您说的没错，我也上了年纪，拉不回来了。我不可能永远撑下去，我老婆也不行。"
+“威尔已经帮过我们不止一次了，可把好钱往坏钱里扔没意思。明年不走，后年也得走。农场在走下坡路，您说的没错，我也上了年纪，拉不回来了。我不可能永远撑下去，我老婆也不行。”
 
 ===Original===
 He remembered Sarah's eyes as he spoke, and how they were enough to clinch the matter in themselves, but he was too offended even to mention them by now. There was no telling today how Mr. Dent would take the tragic news. He had smiled and looked cheerful over the notice to quit, but Simon felt he would not be able to bear it if he smiled at Sarah's eyes. Indeed, it was all he could do to keep a hold on himself, as it was—first of all hearing that he ought to have gone long since, and then being told to stop when he'd settled to clear out!
@@ -1183,7 +1209,7 @@ The trend of his injured thought must have reached the other at last, for he rou
 "You needn't think I'm trying to shove the place down your throat!" he said, with a laugh. "But I certainly thought you'd rather be stopping on!"
 
 ===Chinese===
-"你别以为我是要把这地方硬塞给你！"他笑着说。"我确实以为你更愿意留下来！"
+“你别以为我是要把这地方硬塞给你！”他笑着说。“我确实以为你更愿意留下来！”
 
 ===Original===
 Simon felt a little appeased, though he took care not to show any sign. He growled miserably that they had never intended to quit except under a coffin-lid.
@@ -1195,25 +1221,25 @@ Simon felt a little appeased, though he took care not to show any sign. He growl
 "This is where you want a lad of your own to take hold—a lad with a good wife who would be able to see to you both. You've no news, I suppose, of that son of yours that went overseas?"
 
 ===Chinese===
-"这时候就需要你们自己的儿子来接手了——一个有好老婆的、能照顾你们两口子的儿子。你那个去了海外的儿子，大概还没什么消息吧？"
+“这时候就需要你们自己的儿子来接手了——一个有好老婆的、能照顾你们两口子的儿子。你那个去了海外的儿子，大概还没什么消息吧？”
 
 ===Original===
 "A word or two, now and then—nowt more. Nowt as'd set you running across t'countryside to hear."
 
 ===Chinese===
-"偶尔一两句话——也就这些。没什么值得你跑大老远来听的。"
+“偶尔一两句话——也就这些。没什么值得你跑大老远来听的。”
 
 ===Original===
 "No chance of getting him home again, is there?" Dent enquired, and Simon stared at the floor and shook his head. He must have felt a change in the atmosphere, however, for suddenly he began to repeat what Sarah had told May, how Geordie had written for money, and there had been none to send. The words came easily after he had made a start, and for the time being he forgot his resentment and injured-tenant's pride.
 
 ===Chinese===
-"没有机会让他回来吗？"丹特问道，西蒙盯着地板摇了摇头。不过他大概感觉到了气氛的变化，因为他忽然开始复述萨拉告诉梅（May）的那些事——乔迪（Geordie）写信来要钱，可家里没钱寄。开了头之后话就顺了，他一时忘了自己的委屈和受伤的佃户尊严。
+“没有机会让他回来吗？”丹特问道，西蒙盯着地板摇了摇头。不过他大概感觉到了气氛的变化，因为他忽然开始复述萨拉告诉梅（May）的那些事——乔迪（Geordie）写信来要钱，可家里没钱寄。开了头之后话就顺了，他一时忘了自己的委屈和受伤的佃户尊严。
 
 ===Original===
 "I reckon you know, sir, how it all come about. There'll ha' been plenty o' folk ready to tell you, I'll be bound, and them as knowed least'll likely ha' tellt you most. We never had but the one lad, Sarah and me, and, by Gox! but he was a limb! The queer thing was that my brother Will's eldest should ha' been the very marrow o' mine—looks, voice, ways, ay, and character an' all. Will and me were whyet enough lads, I'm sure; it was terble strange we should breed a pair o' rattlehorns like yon. You couldn't rightly say there was any harm to 'em, but they were that wick they mun always be making a stir. Being that like, too, helped 'em rarely when there was chanst o' their getting catched. Each on 'em had a call for telling when he was about. Jim's was a heron like, but Geordie's was nobbut a gull—"
 
 ===Chinese===
-"先生，我想您知道是怎么回事。我敢说有不少人争着跟您讲过，知道得最少的人反倒讲得最多。我和萨拉就这么一个儿子，天哪！那可真是个闯祸精！说来也怪，我弟弟威尔的大儿子偏偏跟我那个一模一样——长相、嗓音、做派，嗯，连脾气都一个样。我跟威尔小时候都是安安静静的，说真的；偏偏生出这么一对混世魔王，真是太邪门了。你也不能说他们有什么坏心眼，可他们就是太活泛了，非得闹出点动静不可。两个人长得那么像，被抓包的时候可就帮了大忙了。每个人在附近晃悠的时候都有个记号。吉姆（Jim）的像只苍鹭，乔迪的不过是一只海鸥——"
+“先生，我想您知道是怎么回事。我敢说有不少人争着跟您讲过，知道得最少的人反倒讲得最多。我和萨拉就这么一个儿子，天哪！那可真是个闯祸精！说来也怪，我弟弟威尔的大儿子偏偏跟我那个一模一样——长相、嗓音、做派，嗯，连脾气都一个样。我跟威尔小时候都是安安静静的，说真的；偏偏生出这么一对混世魔王，真是太邪门了。你也不能说他们有什么坏心眼，可他们就是太活泛了，非得闹出点动静不可。两个人长得那么像，被抓包的时候可就帮了大忙了。每个人在附近晃悠的时候都有个记号。吉姆（Jim）的像只苍鹭，乔迪的不过是一只海鸥——”
 
 ===Original===
 This time it was his own glance that went to the window, as again he remembered the bird gone out to the waves. When Dent spoke, his mind came back from its flight with a tiny jerk.
@@ -1225,49 +1251,50 @@ This time it was his own glance that went to the window, as again he remembered 
 "Then they made off to Canada, didn't they, the two lads? You told me something about it when I first came."
 
 ===Chinese===
-"后来他们去了加拿大，对吧，那两个小伙子？我刚来的时候你跟我提过。"
+“后来他们去了加拿大，对吧，那两个小伙子？我刚来的时候你跟我提过。”
 
 ===Original===
 "Ay, they cleared off in a night without a word or owt, and they've never done no good from then to this. Sarah sticks to it Geordie would never ha' gone at all if it hadn't been for Jim, and Will's missis sticks to it t'other way about. I reckon there was nowt to choose between 'em myself, but my missis never could abide poor Jim. He was that set on her, though, there was no keeping him off the spot. Right cruel she was to him sometimes, but she couldn't drive him off. He'd just make off laughing and whistling, and turn up again next day. Of course, she was bound to have her knife into him, for his mother's sake. She and Eliza have always been fit to scratch at each other all their lives."
 
 ===Chinese===
-"嗯，他们一夜之间不声不响就跑了，从那以后再没干出什么名堂。萨拉一口咬定要不是因为吉姆，乔迪根本不会走；威尔的老婆则咬定正好反过来。要我说他们俩半斤八两，可我老婆一直受不了可怜的吉姆。吉姆偏偏对她死心塌地，赶都赶不走。她有时候对他残忍得很，可就是赶不走他。他笑嘻嘻吹着口哨走了，第二天又冒出来了。当然，她对他有气也是因为他的母亲。她跟伊莱莎这辈子一直像要互挠对方似的。"
+“嗯，他们一夜之间不声不响就跑了，从那以后再没干出什么名堂。萨拉一口咬定要不是因为吉姆，乔迪根本不会走；威尔的老婆则咬定正好反过来。要我说他们俩半斤八两，可我老婆一直受不了可怜的吉姆。吉姆偏偏对她死心塌地，赶都赶不走。她有时候对他残忍得很，可就是赶不走他。他笑嘻嘻吹着口哨走了，第二天又冒出来了。当然，她对他有气也是因为他的母亲。她跟伊莱莎这辈子一直像要互挠对方似的。”
 
 ===Original===
 "Long enough to finish any feud, surely, and a bit over? It's a pity they can't bury the hatchet and make friends."
 
 ===Chinese===
-"再大的仇也该了结了吧，而且还绰绰有余？可惜她们就不能和好如初。"
+“再大的仇也该了结了吧，而且还绰绰有余？可惜她们就不能和好如初。”
 
 ===Original===
 "They'll happen make friends when the rabbit makes friends wi' the ferret," Simon said grimly, "and the blackbird wi' the cat! I don't say Sarah isn't to blame in some ways, but she's had a deal to put up wi', all the same. There's summat about Eliza as sets you fair bilin' inside your bones! It's like as if she'd made up her mind to pipe Sarah's eye straight from the very start. She never said ay to Will, for one thing, till Sarah and me had our wedding-day fixed, and then danged if she didn't make up her mind to get wed that day an' all! She fixed same church, same parson, same day and same time—ay, an' there's some folk say she'd ha' fixed on t'same man if she'd gitten chanst!" He paused for a moment to chuckle when he had said that, but he was too bitter to let his vanity dwell on it for long. "She tellt parson it was a double wedding or summat o' the sort, but she never let wit on't to Sarah and me until she was fair inside door. Sarah and me walked to kirk arm in arm, wi' nowt very much by-ordinar' on our backs; but Eliza come scampering up in a carriage and pair, donned up in a white gown and wi' a gert, waggling veil. Will was that shammed on it all he couldn't abide to look me in t'face, but there, I reckon he couldn't help hisself, poor lad! Sarah was that wild I could feel her fair dodderin' wi' rage as we stood alongside at chancel-step. She was that mad she could hardly shape to get her tongue round Weddin'-Service or owt, and when we was in t'vestry I see her clump both her feet on the tail of Eliza's gown. She would have it nobody knew she was as much as getting married at all—they were that busy gawping at Eliza and her veil. She was a fine, strapping lass, Eliza was, and I'd a deal o' work keeping my eyes off'n her myself! … ay, and I won't say but what she give me a sheep's eye or so at the back o' Will as well. …" He chuckled again, and his face became suddenly youthful, with a roguish eye. "But yon was no way o' starting in friendly, was it, Mr. Dent?
 
 ===Chinese===
-"等兔子跟雪貂交了朋友、乌鸦跟猫交了朋友再说吧！"西蒙冷酷地说。"我不说萨拉没一点错，可她受的气也够多了。伊莱莎身上有股劲儿让你骨头里都冒火！就好像她打一开始就跟萨拉较劲似的。有一件事——萨拉和我把婚期定下来之前，她一直不肯答应威尔，结果该死的，她居然也决定在同一天结婚！同一个教堂、同一个牧师、同一天同一个时辰——嗯，还有人说要是她逮着机会，她连男人都想抢同一个呢！"说到这里他停了一下，嘿嘿笑了一声，但苦涩太深了，没让自己的虚荣心在上面停留太久。"她跟牧师说是双婚礼什么的，可直到她踏进教堂门口才让萨拉和我知道。萨拉和我手挽手走去教堂，身上穿的也没什么特别的；伊莱莎却坐着一辆双马马车蹦蹦跳跳地来了，穿着白裙子，戴着一面又大又晃的面纱。威尔觉得丢人丢到家了，看都不好意思看我一眼，不过嘛，我想他也由不得自己，可怜的家伙！萨拉气得要命，我们并排站在圣坛台阶上时，我能感觉到她在浑身发抖。她气得连婚礼祷词都说不利索了，到了圣器室我还看见她两脚一起跺在伊莱莎的裙摆上。她巴不得没人知道她也在结婚——因为所有人都瞪着眼看伊莱莎和她的面纱呢。伊莱莎是个漂亮壮实的姑娘，我自己也费了好大劲才不看她！……嗯，而且我不能说她没在威尔背后对我抛过几个媚眼。……"他又嘿嘿笑了起来，脸上忽然年轻了，眼神里带着调皮。"可这可不是友好的开头，对吧，丹特先生？"
+
+“等兔子跟雪貂交了朋友、乌鸫跟猫交了朋友再说吧！”西蒙冷酷地说。“我不说萨拉没一点错，可她受的气也够多了。伊莱莎身上有股劲儿让你骨头里都冒火！就好像她打一开始就跟萨拉较劲似的。有一件事——萨拉和我把婚期定下来之前，她一直不肯答应威尔，结果该死的，她居然也决定在同一天结婚！同一个教堂、同一个牧师、同一天同一个时辰——嗯，还有人说要是她逮着机会，她连男人都想抢同一个呢！”说到这里他停了一下，嘿嘿笑了一声，但苦涩太深了，没让自己的虚荣心在上面停留太久。“她跟牧师说是双婚礼什么的，可直到她踏进教堂门口才让萨拉和我知道。萨拉和我手挽手走去教堂，身上穿的也没什么特别的；伊莱莎却坐着一辆双马马车蹦蹦跳跳地来了，穿着白裙子，戴着一面又大又晃的面纱。威尔觉得丢人丢到家了，看都不好意思看我一眼，不过嘛，我想他也由不得自己，可怜的家伙！萨拉气得要命，我们并排站在圣坛台阶上时，我能感觉到她在浑身发抖。她气得连婚礼祷词都说不利索了，到了圣器室我还看见她两脚一起跺在伊莱莎的裙摆上。她巴不得没人知道她也在结婚——因为所有人都瞪着眼看伊莱莎和她的面纱呢。伊莱莎是个漂亮壮实的姑娘，我自己也费了好大劲才不看她！……嗯，而且我不能说她没在威尔背后对我抛过几个媚眼。……”他又嘿嘿笑了起来，脸上忽然年轻了，眼神里带着调皮。“可这可不是友好的开头，对吧，丹特先生？”
 
 ===Original===
 "Ay, well, things has gone on like that atween 'em more or less ever since, and I won't say but Sarah's gitten a bit of her own back when she's gitten chanst. Will having all the luck and suchlike hasn't made things better, neither. Blindbeck's ganged up and Sandholes has ganged down—and seems like to hit bottom afore it stops! Will and me have hung together all along, but the women have always been at each other's throats. It riled Eliza Jim being always at our spot, and thinking a deal more o' Sarah than he did of her. Neither on 'em could break him of it, whatever they said or did. He always stuck to it Sandholes was his home by rights."
 
 ===Chinese===
-"嗯，唉，从那以后她们之间差不多一直是那样。我不能说萨拉逮着机会没找回点场子。威尔样样走运什么的，也没让事情好到哪儿去。布林德贝克蒸蒸日上，桑德霍尔斯每况愈下——而且看起来不跌到底不会停！我跟威尔一直处得来，可那两个女人一直互相掐。吉姆老往我们这边跑，对萨拉比对伊莱莎好得多，这让伊莱莎很不痛快。她们俩怎么也没法让他改了这脾气。他一直坚持说桑德霍尔斯才是他真正的家。"
+“嗯，唉，从那以后她们之间差不多一直是那样。我不能说萨拉逮着机会没找回点场子。威尔样样走运什么的，也没让事情好到哪儿去。布林德贝克蒸蒸日上，桑德霍尔斯每况愈下——而且看起来不跌到底不会停！我跟威尔一直处得来，可那两个女人一直互相掐。吉姆老往我们这边跑，对萨拉比对伊莱莎好得多，这让伊莱莎很不痛快。她们俩怎么也没法让他改了这脾气。他一直坚持说桑德霍尔斯才是他真正的家。”
 
 ===Original===
 "Pity the two of them aren't here to help you now," Dent said. "Those runabout lads often make fine men."
 
 ===Chinese===
-"可惜那两个现在没在这儿帮你，"丹特说。"在外头闯荡的小伙子往往能成大器。"
+“可惜那两个现在没在这儿帮你，”丹特说。“在外头闯荡的小伙子往往能成大器。”
 
 ===Original===
 "Nay, I doubt they've not made much out, anyway round." Simon shook his head. "Likely they're best where they be," he said, as Sarah had said on the road in. He sat silent a moment longer for politeness' sake, and then was stopped again as he rose to go.
 
 ===Chinese===
-"不，我估计他们混得不怎么样。"西蒙摇了摇头。"也许他们待在那儿反而最好，"他说，跟萨拉在来的路上说的一样。出于礼貌他又坐了一会儿，然后起身要走，又被拦住了。
+“不，我估计他们混得不怎么样。”西蒙摇了摇头。“也许他们待在那儿反而最好，”他说，跟萨拉在来的路上说的一样。出于礼貌他又坐了一会儿，然后起身要走，又被拦住了。
 
 ===Original===
 "May I enquire what you intend to do when you leave the farm?"
 
 ===Chinese===
-"请问你离开农场后打算怎么办？"
+“请问你离开农场后打算怎么办？”
 
 ===Original===
 The old man's face had brightened as he talked, but now the shadow came over it again.
@@ -1279,7 +1306,7 @@ The old man's face had brightened as he talked, but now the shadow came over it 
 "I can't rightly tell, sir, till I've had a word wi' Will, but anyway he'll not let us come to want. He's offered us a home at Blindbeck afore now, but I reckon his missis'd have summat to say to that. Ay, and mine an' all!" he added, with a fresh attempt at a laugh. "There'd be lile or nowt done on t'farm, I reckon, if it ever come about. It'd take the lot on us all our time to keep them two apart!"
 
 ===Chinese===
-"我现在说不好，先生，得先跟威尔商量。不过不管怎样，他不会让我们挨饿的。他以前就提出过让我们去布林德贝克住，可我估摸着他老婆会有话说。嗯，我老婆也会！"他又试着笑了一声。"我估摸着真要是住到一起，农场里的活儿怕是一点也干不了了。我们所有的时间都得用来把她们俩拉开！"
+“我现在说不好，先生，得先跟威尔商量。不过不管怎样，他不会让我们挨饿的。他以前就提出过让我们去布林德贝克住，可我估摸着他老婆会有话说。嗯，我老婆也会！”他又试着笑了一声。“我估摸着真要是住到一起，农场里的活儿怕是一点也干不了了。我们所有的时间都得用来把她们俩拉开！”
 
 ===Original===
 Again, as he finished, he remembered Sarah's eyes, and once again he let the opportunity pass. He was on his feet now, anxious to get away, and there seemed little use in prolonging this evil hour. Mr. Dent would think they were forever whingeing and whining and like enough calling out before they were hurt. … He moved hurriedly to the door, conscious of a sense of relief as well as of loss, and Sarah's eyes missed their final chance of getting into the talk. …
@@ -1291,13 +1318,13 @@ Again, as he finished, he remembered Sarah's eyes, and once again he let the opp
 "You're likely throng, sir," he finished, "and I'll not keep you." He put a hand to the latch. "Anyway, you'll kindly take it as we'll quit next year."
 
 ===Chinese===
-"您大概很忙，先生，"他最后说道，"我就不耽搁您了。"他伸手搭上门闩。"总之，麻烦您当我们明年搬走。"
+“您大概很忙，先生，”他最后说道，“我就不耽搁您了。”他伸手搭上门闩。“总之，麻烦您当我们明年搬走。”
 
 ===Original===
 Dent said—"No, Simon, I shan't do anything of the sort!" and laughed when the other shot round on him again with open mouth. His expression was grave, however, as he ended his speech. "I want you to think it over a bit first."
 
 ===Chinese===
-丹特说——"不，西蒙，我不会这么做的！"西蒙又猛地转过身来张大了嘴，他笑了。不过他最后说这话的时候表情很认真。"我希望你先好好想想。"
+丹特说——“不，西蒙，我不会这么做的！”西蒙又猛地转过身来张大了嘴，他笑了。不过他最后说这话的时候表情很认真。“我希望你先好好想想。”
 
 ===Original===
 Simon felt his head going round for the second time. The red came into his thin face.
@@ -1309,31 +1336,31 @@ Simon felt his head going round for the second time. The red came into his thin 
 "I don't rightly know what you're driving at, sir," he said, with a dignified air. "I reckon I can give in my notice same as anybody else?"
 
 ===Chinese===
-"我不太明白您的意思，先生，"他端着架子说。"我估摸着我跟别人一样有权递退租通知吧？"
+“我不太明白您的意思，先生，”他端着架子说。“我估摸着我跟别人一样有权递退租通知吧？”
 
 ===Original===
 "Oh, Lord, yes, Simon! Of course." Dent's eyes went back to the notes. "Yes, of course you can."
 
 ===Chinese===
-"哦，天哪，当然可以，西蒙！当然。"丹特的目光又回到了那些便笺上。"是的，你当然可以。"
+“哦，天哪，当然可以，西蒙！当然。”丹特的目光又回到了那些便笺上。“是的，你当然可以。”
 
 ===Original===
 "Ay, well, then?" Simon demanded stiffly. "What's all this stir?"
 
 ===Chinese===
-"嗯，那到底怎么回事？"西蒙硬邦邦地追问。"这又是唱的哪一出？"
+“嗯，那到底怎么回事？”西蒙硬邦邦地追问。“这又是唱的哪一出？”
 
 ===Original===
 "Well, … it's like this, you see … you've missed your time. It was due a couple of months back, as I said before."
 
 ===Chinese===
-"嗯，……是这么回事，你看……你的时间已经过了。我之前说过，应该在两个月前就递上来的。"
+“嗯，……是这么回事，你看……你的时间已经过了。我之前说过，应该在两个月前就递上来的。”
 
 ===Original===
 "Ay, but you're not that hard and fast about notice, as a rule! Tom Robison did t'same thing last year, you'll think on, and you let it pass. Seems to me you're by way of having a joke wi' me, sir," he added, in a pitiful tone, "and I don't know as it's kind, seeing how I'm placed."
 
 ===Chinese===
-"嗯，可你们对退租通知一般也没那么死板！汤姆·罗宾逊（Tom Robison）去年也干了同样的事，您还记得吧，你们就让他过去了。我看您这是拿我开玩笑呢，先生，"他用可怜巴巴的语气补了一句，"照我如今这处境，我不觉得这有什么善意。"
+“嗯，可你们对退租通知一般也没那么死板！汤姆·罗宾逊（Tom Robison）去年也干了同样的事，您还记得吧，你们就让他过去了。我看您这是拿我开玩笑呢，先生，”他用可怜巴巴的语气补了一句，“照我如今这处境，我不觉得这有什么善意。”
 
 ===Original===
 Dent jumped to his feet and came across to lay a hand on his arm.
@@ -1345,13 +1372,14 @@ Dent jumped to his feet and came across to lay a hand on his arm.
 "It's only that I've a feeling you'll change your mind, Simon," he said earnestly, "and you'll be sorry if you've spread it about that you're going to quit. A week, say—a week won't make that much difference, will it? Can't you let it stand over another week?"
 
 ===Chinese===
-"我只是有一种感觉，你会改变主意的，西蒙，"他认真地说，"要是你已经把要走的事传出去了，你会后悔的。一个星期，就说一个星期——一个星期不会有多大差别，对吧？你能不能再等一个星期？"
+“我只是有一种感觉，你会改变主意的，西蒙，”他认真地说，“要是你已经把要走的事传出去了，你会后悔的。一个星期，就说一个星期——一个星期不会有多大差别，对吧？你能不能再等一个星期？”
 
 ===Original===
 "You said a minute back 'twas a pity we'd stopped so long! I can't make out what you're at, Mr. Dent—I'm danged if I can!"
 
 ===Chinese===
-"你方才还说我们停得太久了可惜！我实在搞不懂您到底要干什么，丹特先生——我真他妈搞不懂！"
+
+“你方才还说我们停得太久了可惜！我实在搞不懂您到底要干什么，丹特先生——我真是死活搞不懂！”
 
 ===Original===
 The agent laughed and left him to stroll back again to the window, where he stood looking down into the full street.
@@ -1363,13 +1391,13 @@ The agent laughed and left him to stroll back again to the window, where he stoo
 "Perhaps we're neither of us as clear in our minds as we might be!" he observed, with a cryptic smile. "The weather, perhaps; it's only a dreary day. I'm not one of the folks who like November grey."
 
 ===Chinese===
-"也许我们俩心里都不像应该的那样清楚！"他带着一丝神秘的微笑说道。"也许是天气的缘故——不过就是个阴沉的日子。我可不是那种喜欢十一月灰色的人。"
+“也许我们俩心里都不像应该的那样清楚！”他带着一丝神秘的微笑说道。“也许是天气的缘故——不过就是个阴沉的日子。我可不是那种喜欢十一月灰色的人。”
 
 ===Original===
 "Tides is big an' all," Simon found himself saying, unable to resist the lure. "We've had t'watter up agen t'wall every night this week. Last night I went out for a look afore it was dark, but it was that thick it was all I could do to tell it was there at all. There was just summat grey-like lifting under my nose; but, by Gox! it was deep enough for all it was so whyet!"
 
 ===Chinese===
-"潮水也很大，"西蒙不由自主地说，挡不住那份话头的诱惑。"这整个星期每天晚上水都涨到墙根了。昨天天黑前我出去看了看，雾太浓了，能不能看清水在那里都成问题。鼻子底下只有一团灰蒙蒙的东西在涌动；可天哪！那水深得很，虽然那么安静！"
+“潮水也很大，”西蒙不由自主地说，挡不住那份话头的诱惑。“这整个星期每天晚上水都涨到墙根了。昨天天黑前我出去看了看，雾太浓了，能不能看清水在那里都成问题。鼻子底下只有一团灰蒙蒙的东西在涌动；可天哪！那水深得很，虽然那么安静！”
 
 ===Original===
 Dent shivered at the drear little picture which the other had conjured up.
@@ -1381,39 +1409,39 @@ Dent shivered at the drear little picture which the other had conjured up.
 "I don't know how you sleep," he said, "perched on the edge of things like that! It would give me fits to have the sea knocking twice a day at my back door."
 
 ===Chinese===
-"我不知道你们怎么睡得着，"他说，"就那么悬在水边！要是大海一天两次来敲我的后门，非把我吓出毛病不可。"
+“我不知道你们怎么睡得着，”他说，“就那么悬在水边！要是大海一天两次来敲我的后门，非把我吓出毛病不可。”
 
 ===Original===
 "Ay, it knocks," Simon said slowly, with a thoughtful air. "There's whiles you'd fair think it was axing for somebody to come out. … You'll mind yon time you were near catched by the tide?" he went on, after a pause. "Eh, man, but I was in a terble tew yon night!"
 
 ===Chinese===
-"嗯，它会敲，"西蒙慢悠悠地说，一副若有所思的样子。"有时候你真觉得它是在叫谁出去。……你还记得那回差点被潮水卷走的事吗？"他停了一下又说。"哎呀，老兄，那天晚上我可慌了！"
+“嗯，它会敲，”西蒙慢悠悠地说，一副若有所思的样子。“有时候你真觉得它是在叫谁出去。……你还记得那回差点被潮水卷走的事吗？”他停了一下又说。“哎呀，老兄，那天晚上我可慌了！”
 
 ===Original===
 "It was my own fault," Dent laughed—"not that it was any the nicer for that! I knew the time of the tide, but I'd forgotten the time of day. It was a day something like this, much the same dismal colour all through. Lord, no!" He shivered again. "I've not forgotten, not I! I'll never forget pounding away from that horrible wave, and finding myself, quite without knowing it, back below the farm!"
 
 ===Chinese===
-"是我自己的错，"丹特笑着说——"可那也没让事情好受多少！我知道涨潮的时间，可忘了当时是几点。那天也像今天这样，从头到尾灰蒙蒙的。天哪，不！"他又打了个寒噤。"我没忘，我才不会忘呢！我永远忘不了从那可怕的浪头下拼命逃开，回过神来已经到了农场下面！"
+“是我自己的错，”丹特笑着说——“可那也没让事情好受多少！我知道涨潮的时间，可忘了当时是几点。那天也像今天这样，从头到尾灰蒙蒙的。天哪，不！”他又打了个寒噤。“我没忘，我才不会忘呢！我永远忘不了从那可怕的浪头下拼命逃开，回过神来已经到了农场下面！”
 
 ===Original===
 "It was my missis saved you that night," Simon said, "and a near shave it was an' all! Tide would ha' got you even then if it hadn't been for her. We heard you hollerin' and came out to look, but we couldn't see nowt, it was that dark. I thought we'd fancied it like, as we didn't hear no more, but Sarah wouldn't hear of owt o' the sort. She would have it she could see you liggin' at bottom o' t'bank, and she give me no peace till I'd crammelled down to look."
 
 ===Chinese===
-"那天晚上是我老婆救了你，"西蒙说，"而且还悬得很呢！要不是她，潮水已经把你卷走了。我们听见你喊就出来看，可天太黑了什么也看不见。没再听到声音了，我还以为是我们听岔了，可萨拉不依不饶。她说她能看到你躺在堤岸底下，不让我下去看个究竟她就不罢休。"
+“那天晚上是我老婆救了你，”西蒙说，“而且还悬得很呢！要不是她，潮水已经把你卷走了。我们听见你喊就出来看，可天太黑了什么也看不见。没再听到声音了，我还以为是我们听岔了，可萨拉不依不饶。她说她能看到你躺在堤岸底下，不让我下去看个究竟她就不罢休。”
 
 ===Original===
 "Well, you may be sure I'm grateful enough," the agent said, as they shook hands. "I wouldn't wish my worst enemy a death like that. I hope it's been put to the credit side of her account."
 
 ===Chinese===
-"嗯，你可以相信我是非常感激的，"代理人说着，两人握了握手。"我可不希望我的死敌落得那样的下场。我希望这笔账已经记在了她的贷方。"
+“嗯，你可以相信我是非常感激的，”代理人说着，两人握了握手。“我可不希望我的死敌落得那样的下场。我希望这笔账已经记在了她的贷方。”
 
 ===Original===
 He followed this caller out as he had done the last, and again, leaning over the railing, he called "Good luck!" Simon, looking up, full of resentment, saw the face above him bright with smiles. He went out with offended dignity written in every line.
 
 ===Chinese===
-他跟送走前一位客人一样把这位也送了出去，又靠在栏杆上喊了声"祝你好运！"西蒙抬起头，满腹怨气，看到上面那张脸满面春风。他出去的时候，每一根线条里都写满了被冒犯的尊严。
+他跟送走前一位客人一样把这位也送了出去，又靠在栏杆上喊了声“祝你好运！”西蒙抬起头，满腹怨气，看到上面那张脸满面春风。他出去的时候，每一根线条里都写满了被冒犯的尊严。
 
-## Part / 部分
+## Part / 部
 
 ===Original===
 II Eliza
@@ -1421,7 +1449,7 @@ II Eliza
 ===Chinese===
 二 伊莱莎（Eliza）
 
-### I
+### I / I
 
 ===Original===
 It was two o'clock and after before the old folks left Witham. Simon had gone to his dinner on quitting the agent, and at his favourite eating-house he encountered others who wanted the hearse-story at first hand. He was not at all averse to talking about it by now, and after a good dinner it improved with the telling every time. Once more he forgot the interview of the morning as well as the coming one in the afternoon, and stayed smoking and talking and sunning himself in the fine atmosphere of success.
@@ -1434,7 +1462,7 @@ She had always been a still woman, when she had had time to be still, but she fo
 
 老两口离开威瑟姆（Witham）时已是两点过半。西蒙（Simon）从代理人那儿出来后径直去了饭馆，在他常去的馆子里碰见几个人，正想亲耳听听灵车的故事。到这会儿他已经完全不排斥聊这桩事了，一顿好饭下肚，故事越讲越精彩。他又一次把上午的会面以及下午即将到来的那场统统抛在脑后，叼着烟斗，谈天说地，在成功的得意氛围里晒着太阳，流连忘返。
 
-萨拉（Sarah）却既没有烟斗，也没有一群仰慕者来安抚或消磨这沉闷难熬的时光。"船号"（Ship）双轮马车哐当驶远后，她走进旅馆，想从客厅的壁炉旁寻得些许慰藉；可清晨的光彩已经随梅（May）一道消逝了。此刻她独自一人，只觉得疲惫而低落。医生的诊断当时从她耳边溜过，此刻却猛然袭回，搅得她心神不宁、遍体生寒。她开始琢磨真瞎了会是什么滋味，突如其来的恐慌中，她拼命辨认屋里的画片和年历，用颤抖的手指描摹椅背套的花纹，摸辨椅背和桌腿的形状。等她真瞎了，就轮到西蒙来服侍她，而非她服侍他了——她敢断定他准会干得一塌糊涂。尽管"事情已经到了尽头"，他们俩仍然有大把事要做。离搬家还有好几个月的漫长冬日要熬，搬家的忙碌和操心也等着他们。梅毫无疑问会帮忙——她永远靠得住；但她知道自己能不欠就尽量不欠。这固然有一部分是死去的嫉妒心和骄傲心理再次抬头，不愿依赖一个不属于自家的人。但在这一切背后，还有一个比这两者都更正当更慷慨的动机——她意识到梅已经付出太多，不该再被索求。搬家虽然还在数月之后，她已经开始用一个女人的心思去想这个家的分崩离析了。虽说他们值钱的东西没几样，但她知道仍有许多东西是舍不得丢的。有些东西换新的太贵，旧的还能凑合用几年；另有些东西对别人无用、对他们自己也无用，却是骨中之骨、肉中之肉。她在心里列起清单，尽己所能给家具估价。她这辈子参加过不少拍卖，对每样东西能卖多少钱、最终被哪家收走了，都记得一清二楚。她仿佛看见桑德霍尔斯（Sandholes）挤满了东张西望翻翻拣拣的人，叽叽喳喳的人群一直涌进花园和院子，在沼泽地的道路上排成长长一列黑压压的队伍。她看见轻便马车和大货车，还有载着沉甸甸货物的人，缓缓驶去，把她生活的所有家什一点点带走；而留给她的残余，捆扎堆放在一辆等候的平板车上，在光天化日下显得比任何时候都寒碜。她看见花园的砂石地上踩满了靴印，院子被车辙横七竖八地犁过。她看见一栋房子的窗户敞开着，却没有人朝外张望；擦拭得干干净净的地板光秃秃的，似乎已发誓不再承受脚步的踩踏。她看见平板车依依不舍地驶入那广袤无际的、无家可归的世界。而最后，她看见自己和西蒙关上了那扇门——一扇从此将他们挡在外面的门。把人关在里面的门声，与把同一扇门关在外面的门声，有着天壤之别……
+萨拉（Sarah）却既没有烟斗，也没有一群仰慕者来安抚或消磨这沉闷难熬的时光。“船号”（Ship）双轮马车哐当驶远后，她走进旅馆，想从客厅的壁炉旁寻得些许慰藉；可清晨的光彩已经随梅（May）一道消逝了。此刻她独自一人，只觉得疲惫而低落。医生的诊断当时从她耳边溜过，此刻却猛然袭回，搅得她心神不宁、遍体生寒。她开始琢磨真瞎了会是什么滋味，突如其来的恐慌中，她拼命辨认屋里的画片和年历，用颤抖的手指描摹椅背套的花纹，摸辨椅背和桌腿的形状。等她真瞎了，就轮到西蒙来服侍她，而非她服侍他了——她敢断定他准会干得一塌糊涂。尽管“事情已经到了尽头”，他们俩仍然有大把事要做。离搬家还有好几个月的漫长冬日要熬，搬家的忙碌和操心也等着他们。梅毫无疑问会帮忙——她永远靠得住；但她知道自己能不欠就尽量不欠。这固然有一部分是死去的嫉妒心和骄傲心理再次抬头，不愿依赖一个不属于自家的人。但在这一切背后，还有一个比这两者都更正当更慷慨的动机——她意识到梅已经付出太多，不该再被索求。搬家虽然还在数月之后，她已经开始用一个女人的心思去想这个家的分崩离析了。虽说他们值钱的东西没几样，但她知道仍有许多东西是舍不得丢的。有些东西换新的太贵，旧的还能凑合用几年；另有些东西对别人无用、对他们自己也无用，却是骨中之骨、肉中之肉。她在心里列起清单，尽己所能给家具估价。她这辈子参加过不少拍卖，对每样东西能卖多少钱、最终被哪家收走了，都记得一清二楚。她仿佛看见桑德霍尔斯（Sandholes）挤满了东张西望翻翻拣拣的人，叽叽喳喳的人群一直涌进花园和院子，在沼泽地的道路上排成长长一列黑压压的队伍。她看见轻便马车和大货车，还有载着沉甸甸货物的人，缓缓驶去，把她生活的所有家什一点点带走；而留给她的残余，捆扎堆放在一辆等候的平板车上，在光天化日下显得比任何时候都寒碜。她看见花园的砂石地上踩满了靴印，院子被车辙横七竖八地犁过。她看见一栋房子的窗户敞开着，却没有人朝外张望；擦拭得干干净净的地板光秃秃的，似乎已发誓不再承受脚步的踩踏。她看见平板车依依不舍地驶入那广袤无际的、无家可归的世界。而最后，她看见自己和西蒙关上了那扇门——一扇从此将他们挡在外面的门。把人关在里面的门声，与把同一扇门关在外面的门声，有着天壤之别……
 
 她向来是个安静的人，只要有安静的工夫。可今天她怎么也安静不下来。她开始来回走动，侧耳听着西蒙的声响，在陌生的房间里磕碰到家具，被陌生器物冰凉的表面和四壁陡然逼仄的空间撞得生疼。走了一阵她放弃了，强迫自己站定。西蒙终于推门进来时，看见的就是她这副模样。
 
@@ -1451,13 +1479,13 @@ At once the shadow fell again on the fine sun of Simon's success.
 
 ===Chinese===
 
-但她还得再等一阵——西蒙发现那辆轻便马车已经抢占了汽车梦寐以求的好位置。起初他还担心灵车故事给他招来了太多请酒的，不过即便在赶集人的眼光里，事实也一目了然。他走过去看看这辆又看看那辆，咯咯笑着，嘴里念叨："Gox！"（坎伯兰方言，惊叹词）"Ye ever now？""Losh save us！""Wha'd ha' thowt it！"司机不见踪影，否则等的时间怕更长。不过他们很快就坐上了那几条瘦骨嶙峋的座凳，西蒙猛地一扬缰绳，马在最后一阵胜利的狂喜中腾跃起来。
+但她还得再等一阵——西蒙发现那辆轻便马车已经抢占了汽车梦寐以求的好位置。起初他还担心灵车故事给他招来了太多请酒的，不过即便在赶集人的眼光里，事实也一目了然。他走过去看看这辆又看看那辆，咯咯笑着，嘴里念叨：“天哪！”“真有这事儿？”“老天爷保佑！”“谁能想得到呢！”司机不见踪影，否则等的时间怕更长。不过他们很快就坐上了那几条瘦骨嶙峋的座凳，西蒙猛地一扬缰绳，马在最后一阵胜利的狂喜中腾跃起来。
 
 有好几英里路，他翻来覆去只讲他在威瑟姆引起的轰动，灵车的故事怎样传遍了全镇。
 
-"Nay（坎伯兰方言，意为"不"），我只要一转弯，"他得意洋洋地说，虽然装出一副嫌弃的样子，"保准就有人在街那头等着堵我！伯顿（Burton），威尔逊（Wilson），丹尼·艾伦（Danny Allen），还有一大堆人，个个 ready——'嘿，西蒙，那辆灵车是怎么回事？'我在半条街外就看见他们 oppenin'（张开）嘴了！"他哈哈大笑。"有人抓住我胳膊央我把事讲给他们听，还有人从店铺里冲出来，我一经过就 fair（简直）扑上来！"
+“不，我只要一转弯，”他得意洋洋地说，虽然装出一副嫌弃的样子，“保准就有人在街那头等着堵我！伯顿（Burton），威尔逊（Wilson），丹尼·艾伦（Danny Allen），还有一大堆人，个个都蓄势待发——‘嘿，西蒙，那辆灵车是怎么回事？’我在半条街外就看见他们张大了嘴！”他哈哈大笑。“有人抓住我胳膊央我把事讲给他们听，还有人从店铺里冲出来，我一经过就简直扑上来！”
 
-"他们 mun（坎伯兰方言，意为"必定"）闲得发慌，没 summat（坎伯兰方言，意为"什么事"）好干了，"萨拉没好气地答道。"你跟丹特先生（Mr. Dent）谈得怎么样？"
+“他们准是闲得发慌，没正事好干了，”萨拉没好气地答道。“你跟丹特先生（Mr. Dent）谈得怎么样？”
 
 西蒙成功的阳光顿时又被阴云遮住了。
 
@@ -1482,23 +1510,23 @@ Simon stirred uneasily when she mentioned her eyes, remembering how they had pla
 
 ===Chinese===
 
-"Nay，你问得倒好，"他嘟囔道，"可老天爷，我自己也搞不清楚！他那模样，跟他根本 owt（坎伯兰方言，意为"任何事"）都谈不拢。大半时间都在想别的——眼睛盯着窗外发呆，冲着什么东西傻笑。不管有没有灵车，他可比我 quecr（古怪）多了，我这话可是当真！"
+“唉，你问得倒好，”他嘟囔道，“可老天爷，我自己也搞不清楚！他那模样，跟他根本什么都谈不拢。大半时间都在想别的——眼睛盯着窗外发呆，冲着什么东西傻笑。不管有没有灵车，他可比我古怪多了，我这话可是当真！”
 
-"可你递了通知，不是吗？大概搞定了吧？"
+“可你递了通知，不是吗？大概搞定了吧？”
 
-"嗯，递了也没递，怎么说呢。我一个劲儿往里递，他一个劲儿往外退。他说不如再给点时间考虑考虑。"
+“嗯，递了也没递，怎么说呢。我一个劲儿往里递，他一个劲儿往外退。他说不如再给点时间考虑考虑。”
 
-"我们有的是时间，够够的了！"萨拉叹道——"ay（坎伯兰方言，意为"是的"），可不！……我估摸你 tellt（告诉）他了我的眼睛吧？"
+“我们有的是时间，够够的了！”萨拉叹道——“可不是嘛！……我估摸你把我的眼睛告诉他了吧？”
 
 她一提眼睛，西蒙就不自在起来，想起它们整天在脑子里转来转去，却一次也没冒出头来处理。
 
-"Nay，你想知道的话，我确实没说，因为我 never gitten chanst（始终没找到机会）。而且我自己也不知道该怎么开口。你倒是见到医生了吧？"
+“没有，你想知道的话，我确实没说，因为我始终没找到机会。而且我自己也不知道该怎么开口。你倒是见到医生了吧？”
 
-"见到了，没让我们多等 owt。他可真是 right kind（好心极了），太好了！"
+“见到了，一点也没让我们多等。他可真是好心极了，太好了！”
 
-"Happen（坎伯兰方言，意为"也许"）他也没什么好多说的吧？"西蒙满怀希望地问。萨拉轻声笑了。
+“也许他也没什么好多说的吧？”西蒙满怀希望地问。萨拉轻声笑了。
 
-"Nobbut（坎伯兰方言，意为"只不过"）说要是不马上动手术，明年我就跟谷仓门上的猫头鹰一样瞎了！"
+“只不过说要是不马上动手术，明年我就跟谷仓门上的猫头鹰一样瞎了！”
 
 ===Original===
 Simon said "Gox!" and jerked the horse so violently that it nearly went through the hedge. "Losh, missis, that's bad!" he went on dismally, when he had straightened out. "It's worse than I looked for, by a deal. I've always been terble feared of operations and suchlike. What's to be done about it, d'ye think?"
@@ -1515,17 +1543,17 @@ Simon said "Gox!" and jerked the horse so violently that it nearly went through 
 
 ===Chinese===
 
-西蒙喊了一声"Gox！"猛地一扯缰绳，马差点冲进树篱。"Losh（坎伯兰方言，惊叹词），太太，那可糟了！"他把马赶正后沮丧地说。"比我预想的严重多了。我一直 terble（坎伯兰方言，意为"极"）怕手术什么的。你觉得该怎么办？"
+西蒙喊了一声“天哪！”猛地一扯缰绳，马差点冲进树篱。“老天爷，太太，那可糟了！”他把马赶正后沮丧地说。“比我预想的严重多了。我一直特别怕手术什么的。你觉得该怎么办？”
 
-"Nowt（坎伯兰方言，意为"没办法"）。"
+“没办法。”
 
-"Nay，可是该死的！"他急切地喊道——"我们不能就这么扔着不管！要是他们能 owt（为你做点什么），我们就该让他们试。听说有些人运气好，做完就没事了。"
+“不，可是该死的！”他急切地喊道——“我们不能就这么扔着不管！要是他们能为你做点什么，我们就该让他们试。听说有些人运气好，做完就没事了。”
 
-"运气这东西，我看跟我们没什么缘分，"她叹了口气说，"而且那 mean（意味着）求人，我估摸着——求人的事我受够了。梅说像我们这样的人有免费的地方，可我这辈子还没见过这世上有什么是 free（免费）的。我看那 mean（意味着）到头来得花某个人的 brass（坎伯兰方言，意为"钱"）。"
+“运气这东西，我看跟我们没什么缘分，”她叹了口气说，“而且我估摸着，那意味着得求人——求人的事我受够了。梅说像我们这样的人有免费的地方，可我这辈子还没见过这世上有什么是免费的。我看那到头来还得花别人的钱。”
 
-"我可以 ax（坎伯兰方言，意为"问"）威尔——"西蒙脱口而出，还没来得及想，但那个熟悉的句式刚开了个头，就被她打断了。
+“我可以问问威尔——”西蒙脱口而出，还没来得及细想，但那个熟悉的句式刚开了个头，就被她打断了。
 
-"Nay，主人，你不会干那种事的，这事就这么定了！他是你兄弟，你有权自己做主，但哪怕只为了我自个儿，我也绝不会拿他一分钱。"
+“不行，当家的，你别干那种事，这事就这么定了！他是你弟弟，你有权自己做主，但哪怕只为了我自个儿，我也绝不会拿他一分钱。”
 
 ===Original===
 "He'd have his hand in his pocket for you right off. He's never been close about brass and suchlike, hasn't Will."
@@ -1540,15 +1568,15 @@ Sarah laughed faintly again, though this time it was an echo of triumph.
 
 ===Chinese===
 
-"他会立刻把手伸进口袋掏给你的。威尔从来不 close（吝啬）brass（钱）什么的。"
+“他会立刻把手伸进口袋掏给你的。威尔对钱财什么的从来不吝啬。”
 
-"Ay，可你想想，那也是伊莱莎（Eliza）的 brass（钱），她可是 close（吝啬）得很！她宁可看我 blind（瞎了）流落 t'streets（街头）也不会抬一抬手，就算 happen（碰巧）她抬了手，我也要一掌拍下去！Nay，主人，你 ax（问）你自己要的东西随便问，但不许替我 ax（问）。至于农场和丹特先生，不管怎样，我们现在非得 get shot of（摆脱）它不可。越快 fixed（定下来）我越称心，所以请你尽快把这事 seen to（办妥）。"
+“是啊，可你想想，那也是伊莱莎（Eliza）的钱，她可是吝啬得很！她宁可看我瞎了流落街头也不会抬一抬手，就算碰巧她抬了手，我也要一掌拍下去！不行，当家的，你自己要什么尽管去问，但不许替我开口。至于农场和丹特先生，不管怎样，我们现在非得摆脱它不可。越快定下来我越称心，所以请你尽快把这事办妥。”
 
-"可这 nowt（不）是我的 fault（错），它们这 minute（这会儿）还没 fixed（定下来）！"西蒙嘟囔着，觉得委屈极了。……"你有没有在威瑟姆碰见伊莱莎？"过了一会儿他突然问她。
+“可这会儿还没定下来，又不是我的错！”西蒙嘟囔着，觉得委屈极了。……“你有没有在威瑟姆碰见伊莱莎？”过了一会儿他突然问她。
 
 萨拉又轻声笑了，不过这次是胜利的回声。
 
-"我们在 t'caif（坎伯兰方言，意为"咖啡馆"）说了几句话，"她平静地答道，"旁边还有些人看着呢。她到处说我们 broke（破产了），gitten the sack（被解雇了），还说了一大堆；不过我估摸着在说完之前 I give her summat to bite on（给了她点东西嚼嚼）。……感觉好像你和我搞了个 sort o' sideshow（变戏法似的），"她最后说，带着一丝苦笑。"Ay，好吧，就算我们没干成别的，好歹给了威瑟姆 summat（点什么）to crack about（嚼舌根）。……"
+“我们在咖啡馆说了几句话，”她平静地答道，“旁边还有些人看着呢。她到处说我们破产了，被赶出去了，还说了一大堆；不过我估摸着在说完之前，我给了她点厉害尝尝。……感觉好像你和我各自演了场戏似的，”她最后说，带着一丝苦笑。“唉，好吧，就算我们没干成别的，好歹给了威瑟姆一点嚼舌根的材料。……”
 
 ===Original===
 Their minds had been full of Eliza as they drove to market, and now they were busy turning her over in their minds again. Sarah's account of her splendid effort cheered and uplifted them for a while, but they knew only too well that their sense of superiority would not last. Even their victories, ever so dearly bought, turned to Eliza's advantage in the end. Life was on the side of Eliza, for whom all things were certain to work out well. Heaven was on the side of Eliza, whose face had never registered a single memory of pain. The Simon Thornthwaites never got over the feeling that somehow she had played them false, had wheedled by undue influence the balance of justice off the straight. Alone, they were able to see some dignity in their tragic lives, but once with Eliza they were suddenly cheap—mere poor relations fawning at her skirts. They saw themselves framed as such in her mocking eyes, and felt for the moment the shameful thing they seemed.
@@ -1578,7 +1606,7 @@ They felt very small as they waited among the climbing pillars and under the spr
 
 她在镜子里端详自己时，觉得自己整洁得体，觉得这就够了——因为她所有的本能都是整洁朴素的。命运把她推进了一条病态的、炽烈的轨道，这是多么残酷的讽刺。在那些日子里，她连心灵的执念这个词都没有听说过，即便听说了也不会相信它们会降临到自己头上。她对生活的唯一要求就是干干净净、堂堂正正，至今仍然难以相信生活竟证明自己是那样一个晦暗扭曲的东西。
 
-西蒙还没有给她一个家之前，她的父母就已过世，所以她出去做了佣人，从"做工的地方"出嫁。下楼时她发现他在等她，衣着和她自己一样整洁得体，他送了她一束铃兰和一本棕色封皮的小祈祷书。他们做恋人时一向实事求是，此刻也非常实事求是，但从这遥远的距离回望，萨拉知道他们到底没有错过那份悸动。就连那栋窗小屋静、住着一位老姑娘的房子里，也有一丝精妙的东西——同样的细腻喜悦正展开它薄如蝉翼的翅膀，覆盖在色彩斑斓的山海之上……
+西蒙还没有给她一个家之前，她的父母就已过世，所以她出去做了佣人，从“做工的地方”出嫁。下楼时她发现他在等她，衣着和她自己一样整洁得体，他送了她一束铃兰和一本棕色封皮的小祈祷书。他们做恋人时一向实事求是，此刻也非常实事求是，但从这遥远的距离回望，萨拉知道他们到底没有错过那份悸动。就连那栋窗小屋静、住着一位老姑娘的房子里，也有一丝精妙的东西——同样的细腻喜悦正展开它薄如蝉翼的翅膀，覆盖在色彩斑斓的山海之上……
 
 他们沿着穿过田野的小路走向教堂，牛群抬起头打量西蒙那身得体的衣服，以及萨拉那顶得体帽子上探出来的一寸缎带。他们手挽手走过寂静的墓地，先人们并排躺在那里，对这两个古老姓氏的新结合并不觉得奇怪；又手挽手沿空荡荡的过道走向圣坛的穹窿，玫瑰窗的花瓣如一颗宝石般的眼睛镶嵌其中。他们的靴子踩在没有铺地毯的瓷砖上，声音响得吓人；走过墓穴的石板时他们踮起脚尖，因为石板上仰望的名字似乎不知不觉变成了匍匐死者仰起的面庞。不一会儿，圣坛台阶的石头像一道栏杆似的拦住了他们，要他们在最后这一刻想一想，他们的脚步是否迈得正当。
 
@@ -1597,7 +1625,7 @@ Eliza sailed down the aisle again amid giggles and loud asides, but Simon and Sa
 
 ===Chinese===
 
-后来有许多人向他们描述过伊莱莎穿着华丽的盛装、在践踏的马蹄声中驶向古老的停柩门时，村里引起的轰动。马蹄声和面纱第一道闪光传来，房屋里的人就像你倾斜茶壶时茶水一样涌了出来。在那个年代，面纱是"上等人"的特权，光这一点就足以引起骚动。转眼间草地上聚满了人群，孩子们沿着街道跑过来，人们挤进墓地；又转眼间，那个遮着面纱却仍然招摇的身影已走进教堂，像一艘装饰过度的船驶入了笔直的河口——过道。
+后来有许多人向他们描述过伊莱莎穿着华丽的盛装、在践踏的马蹄声中驶向古老的停柩门时，村里引起的轰动。马蹄声和面纱第一道闪光传来，房屋里的人就像你倾斜茶壶时茶水一样涌了出来。在那个年代，面纱是“上等人”的特权，光这一点就足以引起骚动。转眼间草地上聚满了人群，孩子们沿着街道跑过来，人们挤进墓地；又转眼间，那个遮着面纱却仍然招摇的身影已走进教堂，像一艘装饰过度的船驶入了笔直的河口——过道。
 
 西蒙和萨拉身后突然嘈杂起来，低语声、拖沓的脚步声、沉重的脚步踩踏声，钉了铁掌的靴子在光滑瓷砖上的叮当声响成一片。不一会儿，原先在教堂里面的人像被扫帚扫了一样全涌了出去，外面的人则哗啦一下涌进来，塞满了好奇的面孔、拥挤的身体、压低的笑声和窃窃私语。那个原本只属于西蒙和萨拉的安静时刻，被伊莱莎带着一群看客风风火火地闯了进来。高耸廊柱间的宁静不属于她——那些廊柱在她面前像被人手撕开的帘幕一样裂向两边。她大胆而自满地踏过那些死者的名字——对她而言它们只是名字而已。她把上帝简朴的祝福变成了一场庸俗的洋片秀。
 
@@ -1703,7 +1731,7 @@ It was the only time in her life that she ever stood openly by Eliza’s hated s
 Now they had left the high-road and were making southeast through the winding lanes. Their shoulders were turned to the sea, though in that lost world of the mist only the native could tell where the bay was supposed to lie. It was one of the dead hours, too, when even the salt goes out of the marsh-air, and no pulse in it warns you subconsciously of the miracle coming. Between the high-mounted hedges it was still and close, and beyond them the land rose until its dank green surface stood soft against the sky. All the way Simon looked at the land with a critical eye, the eye of the lover which loves and asks at the same time. He looked at the ploughland and knew the rotation through which it had run and would have to run again; at rich grassland which seemed never to have known the steel, and fields which, at rest for a hundred years, still spoke to some long-rusted share. He loved it, but he thought of it first and foremost as good material for the good workman engaged on the only job in the world. It was always the land that he coveted when he came to Blindbeck, never the house. Eliza had made of the house a temple to the god of Blessed Self-Satisfaction, but even Eliza could not spoil the honest, workable land.
 
 ===Chinese===
-此刻他们已离开大路，正沿着蜿蜒的小巷向东南方向行进。他们的肩膀朝着大海，尽管在这迷雾笼罩的失落世界里，只有土著才知道海湾究竟在何处。这正值一天中最沉寂的时辰，连沼泽空气中的咸味都已消散，没有一丝脉动在潜意识里提醒你那奇迹即将来临。高耸的树篱之间一片寂静而闷热，树篱之外地势渐升，潮湿的青绿色地表柔和地映衬着天空。一路上，西蒙（Simon）用挑剔的目光审视着土地，那是恋人的目光——既爱又审视。他望着耕田，知道它经历过怎样的轮作，将来还得再经历一遍；望着丰美的草地，那草地似乎从未被犁铧触碰过；望着休耕了一百年的田野，它们仍在向某副早已锈蚀的犁铧倾诉。他爱这片土地，但他首先把它视为世界唯一这份行当中优秀工匠手中的好材料。每次来到布林德贝克（Blindbeck），他觊觎的总是这片土地，而非那座房子。伊莱莎（Eliza）已把那座房子打造成了"至福的自我满足"之神的殿堂，但即便是伊莱莎，也无法糟蹋这片诚实而实用的土地。
+此刻他们已离开大路，正沿着蜿蜒的小巷向东南方向行进。他们的肩膀朝着大海，尽管在这迷雾笼罩的失落世界里，只有土著才知道海湾究竟在何处。这正值一天中最沉寂的时辰，连沼泽空气中的咸味都已消散，没有一丝脉动在潜意识里提醒你那奇迹即将来临。高耸的树篱之间一片寂静而闷热，树篱之外地势渐升，潮湿的青绿色地表柔和地映衬着天空。一路上，西蒙（Simon）用挑剔的目光审视着土地，那是恋人的目光——既爱又审视。他望着耕田，知道它经历过怎样的轮作，将来还得再经历一遍；望着丰美的草地，那草地似乎从未被犁铧触碰过；望着休耕了一百年的田野，它们仍在向某副早已锈蚀的犁铧倾诉。他爱这片土地，但他首先把它视为世界唯一这份行当中优秀工匠手中的好材料。每次来到布林德贝克（Blindbeck），他觊觎的总是这片土地，而非那座房子。伊莱莎（Eliza）已把那座房子打造成了“至福的自我满足”之神的殿堂，但即便是伊莱莎，也无法糟蹋这片诚实而实用的土地。
 
 ===Original===
 The farm kept showing itself to them as they drove, a quadrangle of long, well-kept buildings backed by trees. When the sun shone, the white faces of house and shippon looked silver through the peeping-holes of the hedge, but today they were wan and ghostly in the deadening mist. The turned beeches and chestnuts were merely rusty, instead of glowing, and seemed to droop as if with the weight of moisture on their boughs. The Scotch firs on a mound alone, stark, straight, aloof, had more than ever that air of wild freedom which they carry into the tamest country; and the pearly shadow misting their green alike in wet weather or in dry, was today the real mist, of which always they wear the other in remembrance.
@@ -1721,13 +1749,14 @@ The farm had its back well into the grassy hill, and the blind river which gave 
 Folk who came to Blindbeck for the first time believed that at last they had found the farm of all their dreams. They called it an Earthly Paradise, a model miniature village, a moral object-lesson, a True Home. They came to it between well-cropped fields, marked by trim hedges and neat stone walls, and through uniformly painted gates secure in hinge and hasp into a tidy yard. They looked with pleasure at the shining knocker on the green house-door and the fruit tree lustily climbing the warm south wall. They looked with delight at the healthy, handsome family, the well-placed buildings and the show of pedigree stock. They looked at Will as he went shyly by, and said that his wife was undoubtedly the better horse. They looked at Eliza and said that she was the Housewife of Romance. When they went away they told others of this Paradise which was Blindbeck, and the others came in their turn and looked and said the same. But to Simon and Sarah it was plain Purgatory and nothing else, and with each gate that they loosed they unloosed a devil as well.
 
 ===Chinese===
-初次来到布林德贝克的人们相信，他们终于找到了梦想中的农场。他们称之为人间天堂、模范微型村庄、道德示范、真正的家园。他们穿过修剪整齐的田野——由利落的树篱和整洁的石墙界定——经过铰链和搭扣都牢靠的统一漆色大门，走进整洁的院落。他们愉悦地望着绿色房门上闪亮的门环，以及热烈攀爬着温暖南墙的果树。他们欣喜地望着健康英俊的一家人、布局合理的建筑和血统纯良的牲畜展示。他们望着威尔害羞地走过，说他的妻子无疑更像一匹好马。他们望着伊莱莎，说她是浪漫故事中的贤妻良母。离开时，他们向别人讲述布林德贝克这个天堂，其他人又依次来看，也发出同样的赞叹。但对西蒙和萨拉来说，这里纯粹是炼狱，别无其他，而每打开一扇门，就放出一个魔鬼。
+
+初次来到布林德贝克的人们相信，他们终于找到了梦想中的农场。他们称之为人间天堂、模范微型村庄、道德示范、真正的家园。他们穿过修剪整齐的田野——由利落的树篱和整洁的石墙界定——经过铰链和搭扣都牢靠的统一漆色大门，走进整洁的院落。他们愉悦地望着绿色房门上闪亮的门环，以及热烈攀爬着温暖南墙的果树。他们欣喜地望着健康英俊的一家人、布局合理的建筑和血统纯良的牲畜展示。他们望着威尔害羞地走过，说他的妻子无疑更占上风。他们望着伊莱莎，说她是浪漫故事中的贤妻良母。离开时，他们向别人讲述布林德贝克这个天堂，其他人又依次来看，也发出同样的赞叹。但对西蒙和萨拉来说，这里纯粹是炼狱，别无其他，而每打开一扇门，就放出一个魔鬼。
 
 ===Original===
 There was a party at Blindbeck this afternoon, as long custom might have led them to expect. It was part of Eliza's Method to gather a party together when the poor relations were due. There was always a noisy crowd, it seemed to the Simons, when they were tired, or when they had any particular business to transact. On the day after the lads had flown there had been an unusually large crowd, with faces that looked like masks to the parents' tired eyes. Will was fond of young folk, and made no objection to the stream of "company" passing beneath his roof. His shy, quiet eyes watched the young tide of life surging ahead, with Eliza floundering like a porpoise in its midst. He was content only to watch, but he was not stranded, like the thirsty Simons; the waves still lapped about his feet. He could see youth and the pride of youth without the sense of desolation which embittered his brother and took his brother's wife by the throat. Simon was always surly when he came to Blindbeck, while Sarah was like a bomb in the hand which any unconscious soul might throw. Will did not know that for them every lad that they looked at should have been Geordie, and each lass a lass of their own with Geordie's face. He was sorry and sympathetic, but he did not know those things. It was Eliza who knew, and used the knowledge for her private ends. You could always be sure that Eliza knew where your hidden things were kept.
 
 ===Chinese===
-今天下午布林德贝克有聚会，正如长期的习惯所预料的那样。伊莱莎的做法之一，就是在穷亲戚来访时召集一帮人。对西蒙夫妇来说，似乎每次他们疲惫时，或有什么要紧事要办时，总有一群吵吵嚷嚷的人。儿子们飞走后的第二天，人群格外庞大，那些面孔在父母疲惫的眼中宛如面具。威尔喜欢年轻人，对"客人"流水般从他屋顶下经过毫无异议。他那双害羞而沉静的眼睛望着年轻生命的潮水汹涌向前，伊莱莎像海豚一样在其中扑腾。他满足于只做一个旁观者，但他不像饥渴的西蒙夫妇那样被抛弃在岸上——浪花仍在拍打他的双脚。他能看到青春和青春的骄傲，却没有那令他兄弟心酸、扼住他兄弟妻子咽喉的荒凉感。西蒙每次来到布林德贝克总是阴沉着脸，而萨拉则像一颗随时可能被某个无心之人掷出的手雷。威尔不知道，对他们来说，每个看到的年轻人都应该是乔迪（Geordie），每个姑娘都应该是他们自己的、有着乔迪面容的姑娘。他同情、关切，但他不知道这些。只有伊莱莎知道，并利用这些来达到她私人的目的。你总能确定伊莱莎知道你的秘密藏在哪里。
+今天下午布林德贝克有聚会，正如长期的习惯所预料的那样。伊莱莎的做法之一，就是在穷亲戚来访时召集一帮人。对西蒙夫妇来说，似乎每次他们疲惫时，或有什么要紧事要办时，总有一群吵吵嚷嚷的人。儿子们飞走后的第二天，人群格外庞大，那些面孔在父母疲惫的眼中宛如面具。威尔喜欢年轻人，对“客人”流水般从他屋顶下经过毫无异议。他那双害羞而沉静的眼睛望着年轻生命的潮水汹涌向前，伊莱莎像海豚一样在其中扑腾。他满足于只做一个旁观者，但他不像饥渴的西蒙夫妇那样被抛弃在岸上——浪花仍在拍打他的双脚。他能看到青春和青春的骄傲，却没有那令他兄弟心酸、扼住他兄弟妻子咽喉的荒凉感。西蒙每次来到布林德贝克总是阴沉着脸，而萨拉则像一颗随时可能被某个无心之人掷出的手雷。威尔不知道，对他们来说，每个看到的年轻人都应该是乔迪（Geordie），每个姑娘都应该是他们自己的、有着乔迪面容的姑娘。他同情、关切，但他不知道这些。只有伊莱莎知道，并利用这些来达到她私人的目的。你总能确定伊莱莎知道你的秘密藏在哪里。
 
 ===Original===
 Today, tired as they were with the hours in town, and already reacting from their great decision, a jovial party seemed more than they could stand. Signs of it reached them as they came to the last gate, making Sarah draw in her lips and Simon scowl. The sounds seemed intensified by the stillness of the day, crossing and jarring the mood of Nature as well as that of the approaching guests. Faces were pressed to panes as they rattled up, but nobody came out to give Sarah a hand down, or to offer to help Simon with the horse. They were too common a sight to arouse any interest or even courtesy in that house.
@@ -1763,7 +1792,7 @@ Will talked shyly as he led the way, trying to brighten the melancholy pair.
 "You must have a sup o' tea before we get to business," he said to his brother, "and Sarah can rest herself while we have our crack. We're over soon wi' tea today, but I reckon you won't mind that. You'll be tired likely, and it's none so warm. I'll be bound Simon'll have a thirst on him anyway!" he smiled to Sarah. "He's done a deal o' tattling, Simon has, today!"
 
 ===Chinese===
-"咱们谈正事之前，你得先喝口茶，"他对弟弟说，"萨拉可以趁我们聊天歇一歇。今天茶喝得早，但我想你们不会介意的。你们大概累了，天也不怎么暖和。我敢说西蒙肯定渴了！"他朝萨拉笑道，"今天西蒙说了一大堆话，可不少呢！"
+“咱们谈正事之前，你得先喝口茶，”他对弟弟说，“萨拉可以趁我们聊天歇一歇。今天茶喝得早，但我想你们不会介意的。你们大概累了，天也不怎么暖和。我敢说西蒙肯定渴了！”他朝萨拉笑道，“今天西蒙说了一大堆话，可不少呢！”
 
 ===Original===
 He could not get any response from them, however; indeed, they scarcely seemed to hear. The fear of Eliza was upon them, that was always so strong until they were actually in her presence, the same fear that had sent them scuttling like scared rabbits out of the Witham inn. Sarah was struggling with the usual jealous ache as they entered the spacious, cleanly place, with the kindly smell of new-baked bread filling the whole house. She knew as well as the mistress where the kitchen things were kept, the special glories such as the bread-maker, the fruit-bottler, and the aluminium pans. The Blindbeck motto had always been that nothing beats the best. Half her own tools at home were either broken or gone, and there was only a blind woman to make shift with the rest as well as she could. Little need, indeed, for a great array, with the little they had to cook; and little heart in either cooking or eating since Geordie had gone away.
@@ -1781,13 +1810,13 @@ Will opened the door of the main kitchen, and at once the warmth and jollity swe
 The room was cloudy to Sarah as she went in, but jealousy had long ago printed its details on her mind. She knew what the vivid wallpaper was like, the modern furniture and the slow-combustion grate. Once it had been a beautiful old houseplace with a great fire-spot and a crane, an inglenook, a bacon-loft, and a chimney down which both sun and moon could slant a way. Eliza, however, had soon seen to it that these absurdities were changed, and Sarah, though she affected contempt, approved of the changes in her heart. It was true that she always returned to Sandholes with a great relief, but she did not know that its bare austerity soothed her finer taste. She only knew that her mind expanded and her nerves eased, and, though grief went with her over every flag and board, a cool hand reached to her forehead as she went in.
 
 ===Chinese===
-萨拉走进房间时觉得一片朦胧，但嫉妒早已把这里的细节印在了她的脑海里。她知道鲜艳的墙纸是什么样子，现代家具和缓燃炉是什么样子。这里曾经是一个美丽的旧厨房，有一个大火塘和火钳、一个壁角、一个熏肉阁楼，阳光和月光都能从烟囱斜射而下。然而，伊莱莎很快就让人把这些"荒谬之物"改掉了，而萨拉虽然装出一副不屑的样子，心里却暗暗赞同这些改变。确实，她每次回到桑德霍尔斯（Sandholes）都感到如释重负，但她不知道那里简朴的清苦正抚慰着她更精细的品味。她只知道自己的心境变得开阔，神经得以舒缓，尽管悲伤仍陪伴着她走过每一块石板和木板，但走进去时，总有一只清凉的手抚上她的额头。
+萨拉走进房间时觉得一片朦胧，但嫉妒早已把这里的细节印在了她的脑海里。她知道鲜艳的墙纸是什么样子，现代家具和缓燃炉是什么样子。这里曾经是一个美丽的旧厨房，有一个大火塘和火钳、一个壁角、一个熏肉阁楼，阳光和月光都能从烟囱斜射而下。然而，伊莱莎很快就让人把这些“荒谬之物”改掉了，而萨拉虽然装出一副不屑的样子，心里却暗暗赞同这些改变。确实，她每次回到桑德霍尔斯（Sandholes）都感到如释重负，但她不知道那里简朴的清苦正抚慰着她更精细的品味。她只知道自己的心境变得开阔，神经得以舒缓，尽管悲伤仍陪伴着她走过每一块石板和木板，但走进去时，总有一只清凉的手抚上她的额头。
 
 ===Original===
 Simon included in one surly glance the faces round the loaded table, the bright flowers, the china with the gilded rim, and the new window-curtains which he would never even have seen in any house but this. "Plush, by the look on 'em, and the price of a five pun note!" he thought resentfully, as he stood waiting to be given a place, and wondering which of the people present he disliked the most. There were the two Swainson lasses from the nearest farm, with their young duke of a brother, who was in a Witham bank. There was a Lancashire youth whom Will had taken as pupil, and Stephen Addison and his missis, who were both of them preaching-mad. He held forth at chapel and she at Institute meetings and the like, and folk said they kept each other awake at nights, practising which of them could do it best. There was Sam Battersby of Kitty Fold, who never knew where his own heaf ended and other people's began, and the familiar smug cousin, long since formally pledged to Eliza's eldest lass. There was a grandchild or two, and of course the Blindbeck brood, with the exception of a couple of married daughters and the obliterated Jim. It was small wonder, indeed, that, after all those years, nobody missed him in that upcoming crowd.
 
 ===Chinese===
-西蒙以一个阴沉的眼神扫过挤满的餐桌周围——那些面孔、鲜艳的花束、镶金边的瓷器，以及他在任何别的房子里都不会看到的新窗帘。"看起来像长毛绒，值一张五镑的票子呢！"他愤愤地想，一边等着被安排座位，一边琢磨着在座的人中他最讨厌哪个。有最近农场来的两个斯温森（Swainson）家的姑娘，还有她们那个在威瑟姆（Witham）银行当差的年轻贵族般的兄弟。有一个兰开夏郡的青年，威尔收他做了学徒，还有斯蒂芬·艾迪生（Stephen Addison）和他的妻子——两人都对布道着了迷。他在小教堂里滔滔不绝，她在学院会议之类的地方也是如此，人们说他们晚上互相较劲，看谁更能熬。有基蒂·福尔德（Kitty Fold）的山姆·巴特斯比（Sam Battersby），他永远搞不清楚自己的地界在哪里结束、别人的从哪里开始，还有那个熟悉的势利堂兄——他早已正式与伊莱莎的大女儿订了婚。有一两个孙辈，当然还有布林德贝克的一窝孩子，除了两个已婚的女儿和被遗忘的吉姆。难怪，在这么多年后，在那喧闹的人群中，没有人想念他。
+西蒙以一个阴沉的眼神扫过挤满的餐桌周围——那些面孔、鲜艳的花束、镶金边的瓷器，以及他在任何别的房子里都不会看到的新窗帘。“看起来像长毛绒，值一张五镑的票子呢！”他愤愤地想，一边等着被安排座位，一边琢磨着在座的人中他最讨厌哪个。有最近农场来的两个斯温森（Swainson）家的姑娘，还有她们那个在威瑟姆（Witham）银行当差的年轻贵族般的兄弟。有一个兰开夏郡的青年，威尔收他做了学徒，还有斯蒂芬·艾迪生（Stephen Addison）和他的妻子——两人都对布道着了迷。他在小教堂里滔滔不绝，她在学院会议之类的地方也是如此，人们说他们晚上互相较劲，看谁更能熬。有基蒂·福尔德（Kitty Fold）的山姆·巴特斯比（Sam Battersby），他永远搞不清楚自己的地界在哪里结束、别人的从哪里开始，还有那个熟悉的势利堂兄——他早已正式与伊莱莎的大女儿订了婚。有一两个孙辈，当然还有布林德贝克的一窝孩子，除了两个已婚的女儿和被遗忘的吉姆。难怪，在这么多年后，在那喧闹的人群中，没有人想念他。
 
 ===Original===
 Eliza's hearty voice, that was never hearty at core, rose like a strong-winged, evil bird at the unwanted guests. The sight of them seemed to surprise her so much that she dropped a gold-rimmed cup.
@@ -1799,7 +1828,7 @@ Eliza's hearty voice, that was never hearty at core, rose like a strong-winged, 
 "Surely to goodness, Simon and Sarah, yon's never you! I'd give you up an hour back or more, I had indeed. You've been a terble while on t'road, surely—a terble while after us? But there—I always forget how fast yon grand little mare of ours gets over t'ground! You'd need to start sooner than most folk wi' your poor old crock."
 
 ===Chinese===
-"天哪，西蒙和萨拉，真是你们吗！我一个钟头前就不指望你们来了，真的。你们路上花了好长时间，确实——让我们等了好久？不过也是——我总忘了咱们那匹漂亮的小母马跑得多快！你们那匹可怜的老马，可得比大多数人早些出发才行。"
+“天哪，西蒙和萨拉，真是你们吗！我一个钟头前就不指望你们来了，真的。你们路上花了好长时间，确实——让我们等了好久？不过也是——我总忘了咱们那匹漂亮的小母马跑得多快！你们那匹可怜的老马，可得比大多数人早些出发才行。”
 
 ===Original===
 She broke off to throw a remonstrance at Will, who was bundling two of his daughters out of their seats to make room for their uncle and aunt.
@@ -1811,7 +1840,7 @@ She broke off to throw a remonstrance at Will, who was bundling two of his daugh
 "Nay, now, Will," she called vexedly down the table. "What d'ye think you're at? Leave t'lasses alone, can't you? Let the poor things be! If it's a chair you're wanting, there's one here by me as'll suit Sarah just grand. Sarah can't abide a chair wi' a cane bottom—says it rubs her gown. It's right enough, too, I'm sure, wi' velvet and the like—(I made a bonny mess o' yon grand gown I had when Annie Belle was wed)—but I can't see as it'll do any harm to a bit o' poorish serge. Anyway, Sarah can have the best plush to set on, if she sets here, and, as for Simon, you're forever sticking him where I can't so much as see the end of his nose! You're never thinking I'm still sweet on him, surely," she added, laughing, "or that happen he'll be making sheep's eyes at me, as he used to do?"
 
 ===Chinese===
-"行了，威尔，"她恼怒地朝餐桌那头喊道，"你在干什么？别管那些姑娘们了，行不行？让可怜的孩子们安静一会儿！要是你想找椅子，我这儿有一把，萨拉坐正合适。萨拉受不了藤编座面的椅子——说会刮她的裙子。当然，天鹅绒什么的确实好——（我那件漂亮裙子在安妮·贝尔（Annie Belle）婚礼上就毁了）——但我觉得粗呢料子也不会有什么损伤。再说了，萨拉要是坐这儿，就有最好的长毛绒可坐，至于西蒙，你总是把他塞到我连他的鼻子尖都看不见的地方！你该不会以为我还对他有意思吧，"她笑着加了一句，"或者他还会像从前那样对我抛媚眼吧？"
+“行了，威尔，”她恼怒地朝餐桌那头喊道，“你在干什么？别管那些姑娘们了，行不行？让可怜的孩子们安静一会儿！要是你想找椅子，我这儿有一把，萨拉坐正合适。萨拉受不了藤编座面的椅子——说会刮她的裙子。当然，天鹅绒什么的确实好——（我那件漂亮裙子在安妮·贝尔（Annie Belle）婚礼上就毁了）——但我觉得粗呢料子也不会有什么损伤。再说了，萨拉要是坐这儿，就有最好的长毛绒可坐，至于西蒙，你总是把他塞到我连他的鼻子尖都看不见的地方！你该不会以为我还对他有意思吧，”她笑着加了一句，“或者他还会像从前那样对我抛媚眼吧？”
 
 ===Original===
 She looked at the young folk, and chuckled and winked, and they nudged each other and laughed, too. But Sarah did not laugh as she waited behind the chairs, or Simon, red to the ears, and recalling the machinations of Eliza's youth. He pushed one of his nieces roughly out of his way and took her place, while Sarah went slowly to seat herself on the red plush chair that was warranted not to hurt her poor patched gown.
@@ -1823,7 +1852,7 @@ She looked at the young folk, and chuckled and winked, and they nudged each othe
 "I hope there's summat for you, I'm sure!" Eliza went on, when the giggling and whispering had died down, and Simon's thin cheeks had lost their furious red. She cast an anxious glance down the well-filled table, but her tone was complacency itself. "Folks as come late can't expect to find everything just so. Ay, I give you up a long while back. Sally here'll tell you I give you up. 'Sally,' I says to her, 'likely yon old horse'll be put to it to do the extra bit, and so they've happen thought better on't, and gone straight home. You're that used to good horses, Sally,' I says, 'you don't rightly know how poor folks has to shift. Not but what they'll get a deal better tea here than they will at home, Sally,' I says, 'and though I says it as shouldn't, that's the truth! Ay, they'll come to tea, I'll be bound, Sally,' I says, but I changed my mind when I thought on the old horse."
 
 ===Chinese===
-"我敢说你们总得吃点东西吧！"当咯咯的笑声和低语平息下来、西蒙瘦削的脸颊失去愤怒的红色后，伊莱莎接着说道。她焦虑地扫视了一下坐满的餐桌，但语气却是十足的自得。"来晚了的人可别指望样样都齐整。哎，我一个钟头前就不指望你们了。萨莉（Sally）可以作证，我当时说不等了。'萨莉，'我对她说，'那匹老马怕是跑不动额外那段路了，所以他们可能改变主意，直接回家了。萨莉，你用惯了好马，'我说，'你不懂穷人得怎么将就。不过他们在这儿喝的茶，可比在家里的好多了，萨莉，'我说，'虽然不该我这么说，但这是实话！哎，他们总会来喝茶的，我敢说，萨莉，'我说，但想到那匹老马，我又改主意了。"
+“我敢说你们总得吃点东西吧！”当咯咯的笑声和低语平息下来、西蒙瘦削的脸颊失去愤怒的红色后，伊莱莎接着说道。她焦虑地扫视了一下坐满的餐桌，但语气却是十足的自得。“来晚了的人可别指望样样都齐整。哎，我一个钟头前就不指望你们了。萨莉（Sally）可以作证，我当时说不等了。‘萨莉，’我对她说，‘那匹老马怕是跑不动额外那段路了，所以他们可能改变主意，直接回家了。萨莉，你用惯了好马，’我说，‘你不懂穷人得怎么将就。不过他们在这儿喝的茶，可比在家里的好多了，萨莉，’我说，‘虽然不该我这么说，但这是实话！哎，他们总会来喝茶的，我敢说，萨莉，’我说，但想到那匹老马，我又改主意了。”
 
 ===Original===
 Sarah said nothing in reply to this, partly because her brain was swimming with the heat of the room, but chiefly because she never did say anything until Eliza was well ahead in the race for speech. This particular method helped her to reserve her strength, but at the same time it deepened the bitterness in her heart. It would have been better for both of them if they could have got the inevitable tussle over at the start; exhaustion on both sides might have brought at least a pretence at amity in its train. But it had always been Sarah's instinct to hold herself back, and time had turned the instinct into a fixed need. For the moment, at least, her strength was certainly to sit still.
@@ -1835,7 +1864,7 @@ Sarah said nothing in reply to this, partly because her brain was swimming with 
 "I doubt there's no tea for you just this minute, Sarah," Eliza said, affecting great concern as she lifted the teapot lid. "Sally, my lass, you'd best see about mashing another pot. There'll be a deal o' folk sending up for more in a brace o' shakes, and we can't have them saying they're not as well-tret at Blindbeck as they're used. Not as anybody's ever said it yet as I've heard tell, though you never know what folks'll do for spite. Most on 'em get through their three cups afore they're done, and me like as not just barely through my first. Eh, but I used to be terble bothered, just at the start, keeping folks filled and their mugs as they rightly should! You bairns wasn't up then, of course, but we'd farm-lads in the house, and wi' a rare twist to 'em an' all! Yon's a thing you've never been bothered with, Sarah, wi' such a small spot and lile or nowt in the way o' work. You'd nobbut a couple o' hands at any time, had you, and not them when you'd Geordie-an'-Jim? You've a deal to be thankful for, I'm sure, you have that! You've always been able to set down comfortable to your meat, instead o' fretting yourself to skin and bone seeing as other folk had their wants."
 
 ===Chinese===
-"我怀疑这会儿没你的茶了，萨拉，"伊莱莎说着，装出一副十分关切的样子掀开了茶壶盖。"萨莉，我亲爱的，你最好再去泡一壶。过不了一会儿，肯定有不少人要加茶，我们可不能让他们说在布林德贝克没受到惯常的好招待。虽然我没听说有人说过这话，但谁知道人们会不会出于怨恨做出什么事来。他们大多数人喝完三杯才算够，而我可能连第一杯都还没喝完。哎，当初我刚开始操持时，可被客人添茶续水这事烦透了！你们这些孩子那时还没出生，但家里有农场帮工，一个个难伺候得很呢！萨拉，这种事你从来没烦心过，你的地方那么小，也没什么活计。你向来只雇一两个人手，而且有了乔迪和吉姆之后连他们也不需要了。你确实有太多值得感恩的了，真的！你总能舒舒服服坐下来吃饭，不用像我这样愁得皮包骨头，看着别人家缺这少那。"
+“我怀疑这会儿没你的茶了，萨拉，”伊莱莎说着，装出一副十分关切的样子掀开了茶壶盖。“萨莉，我亲爱的，你最好再去泡一壶。过不了一会儿，肯定有不少人要加茶，我们可不能让他们说在布林德贝克没受到惯常的好招待。虽然我没听说有人说过这话，但谁知道人们会不会出于怨恨做出什么事来。他们大多数人喝完三杯才算够，而我可能连第一杯都还没喝完。哎，当初我刚开始操持时，可被客人添茶续水这事烦透了！你们这些孩子那时还没出生，但家里有农场帮工，一个个难伺候得很呢！萨拉，这种事你从来没烦心过，你的地方那么小，也没什么活计。你向来只雇一两个人手，而且有了乔迪和吉姆之后连他们也不需要了。你确实有太多值得感恩的了，真的！你总能舒舒服服坐下来吃饭，不用像我这样愁得皮包骨头，看着别人家缺这少那。”
 
 ===Original===
 Here Mrs. Addison offered to pass her cup, and then thought better of it, remembering the new brew. Eliza, however, urged it forward. Apparently she had discovered concealed virtue under the teapot lid.
@@ -1847,7 +1876,7 @@ Here Mrs. Addison offered to pass her cup, and then thought better of it, rememb
 "Nay, now, Mrs. Addison, there's a sup in the pot yet! You've no call to look shy about it—I wasn't talking at you! Pass Mrs. Addison the cream, Mary Phyllis, and waken up and look sharp about it! Blindbeck tea's none the worse, I reckon, for a drop o' Blindbeck cream." She returned the cup, smiling benignly, and then pretended to have lost Sarah and suddenly found her again. "Losh, Mrs. Simon, you're that whyet I'd clean forgot you were there! You'll not want to be waiting on Sally and the fresh brew. I'll wet leaves again for you just to be going on with!"
 
 ===Chinese===
-"哎呀，艾迪生太太，壶里还有茶呢！你不用不好意思——我又不是说你！玛丽·菲利斯（Mary Phyllis），把奶油递给艾迪生太太，醒醒神，利索点！布林德贝克的茶加了布林德贝克的奶油，只会更好，不会更差。"她微笑着把杯子还回去，然后假装刚发现萨拉。"哎呀，西蒙太太，你安静得我都忘了你还在那儿！你不用等萨莉和新茶了。我先给你倒点润润嗓子！"
+“哎呀，艾迪生太太，壶里还有茶呢！你不用不好意思——我又不是说你！玛丽·菲利斯（Mary Phyllis），把奶油递给艾迪生太太，醒醒神，利索点！布林德贝克的茶加了布林德贝克的奶油，只会更好，不会更差。”她微笑着把杯子还回去，然后假装刚发现萨拉。“哎呀，西蒙太太，你安静得我都忘了你还在那儿！你不用等萨莉和新茶了。我先给你倒点润润嗓子！”
 
 ===Original===
 So Sarah got the bottom of the pot after a little more talk, a hunt for a clean cup and an address on the value of the spoons. Half a cup—consisting chiefly of tea-leaves—was passed to Simon, but was intercepted on its way by Will. Simon did not notice the manoeuvre, being busy glowering at a niece's shoulder turned sulkily on him from the left; but Eliza saw it from her end of the table and turned an angry red. She never forgot Simon's indifference to her as a girl, and would have made him pay for the insult if she could. She could not always reach him, however, because of the family tie which nothing seemed able to break. But Sarah, at least, it was always consoling to think, could be made to pay. There were times when all her reserve could not hide from a gleeful Eliza that she paid.
@@ -1859,19 +1888,21 @@ So Sarah got the bottom of the pot after a little more talk, a hunt for a clean 
 So Simon got the new brew without even knowing that it was new, while Sarah drank the unpleasant concoction that was weak at the top and bitter as seawater at the bottom. Sally came in with another great brown pot, and sat down languidly at her aunt's side. She and the smug cousin had been engaged for years, but there seemed little prospect of the wedding taking place. She had been a handsome girl, and was good to look at still, but there were handsomer Thornthwaites growing and grown up, as apparently the cousin was quick enough to perceive. Today he had found a seat for himself beside Mary Phyllis, who kept glancing across at her sister with defiant pride. Sally had a cheap town-look nowadays, the cousin thought, not knowing that she had assumed it long ago to please himself. Now that he was more mature, he preferred the purer country type of Mary Phyllis, as well as the fresher atmosphere of her youth. Sally talked to young Swainson, and pretended not to care, but she was too unhappy to bother about her aunt. The Simon Thornthwaites were boring at any time, like most permanently unlucky people, and today she was too worried even to try to be kind. So Sarah, after whom she was called, and who was her godmother to boot, got very little to eat and only the dregs of things to drink; and nobody at all rose up to deliver her from Eliza.
 
 ===Chinese===
-于是西蒙喝上了新泡的茶，却浑然不知那是新泡的，而萨拉喝的则是那杯难喝的东西——上面寡淡无味，下面苦如海水。萨莉端着另一个棕色大壶进来，懒洋洋地在姑姑身边坐下。她和那个势利堂兄已订婚多年，但婚礼似乎遥遥无期。她曾经是个漂亮的姑娘，现在依然好看，但索恩思韦特（Thornthwaite）家有更漂亮的姑娘正在长大或已经长大，堂兄显然很快意识到了这一点。今天他在玛丽·菲利斯身边找了个位子，而玛丽·菲利斯一直带着挑衅的骄傲频频看向她姐姐。萨莉如今一副廉价的城里派头，堂兄心想，殊不知她早已为了讨好他而故意装成那样。现在他更成熟了，更喜欢玛丽·菲利斯那种更纯粹的乡村类型，以及她青春的新鲜气息。萨莉和年轻的斯温森聊天，假装不在乎，但她太难过了，没心情理会姑姑。索恩思韦特家的人任何时候都令人厌烦，就像大多数长期不幸的人一样，今天她甚至没心思装出友善的样子。于是萨拉——她以萨莉命名，还是她的教母——几乎没吃到什么东西，喝的也只是残渣；而没有人站出来把她从伊莱莎手中解救出来。
+
+于是西蒙喝上了新泡的茶，却浑然不知那是新泡的，而萨拉喝的则是那杯难喝的东西——上面寡淡无味，下面苦如海水。萨莉端着另一个棕色大壶进来，懒洋洋地在姑姑身边坐下。她和那个势利堂兄已订婚多年，但婚礼似乎遥遥无期。她曾经是个漂亮的姑娘，现在依然好看，但索恩思韦特（Thornthwaite）家有更漂亮的姑娘正在长大或已经长大，堂兄显然很快意识到了这一点。今天他在玛丽·菲利斯身边找了个位子，而玛丽·菲利斯一直带着挑衅的骄傲频频看向她姐姐。萨莉如今一副廉价的城里派头，堂兄心想，殊不知她早已为了讨好他而故意装成那样。现在他更成熟了，更喜欢玛丽·菲利斯那种更纯粹的乡村类型，以及她青春的新鲜气息。萨莉和年轻的斯温森聊天，假装不在乎，但她太难过了，没心情理会姑姑。索恩思韦特家的人任何时候都令人厌烦，就像大多数长期不幸的人一样，今天她甚至没心思装出友善的样子。于是萨拉——萨莉本是随她取的名，她还是萨莉的教母——几乎没吃到什么东西，喝的也只是残渣；而没有人站出来把她从伊莱莎手中解救出来。
 
 ===Original===
 Mrs. Addison had opened her mouth very impressively more than once, but it was only now that she got a chance to speak. In spite of their boasted fluency, both she and her husband had always to yield the palm to Mrs. Will. Mrs. Addison, however, always watched her chance, while Stephen was simply flabby, and did not try. She and Eliza in the same room were like firmly opposing currents, flowing strongly in the same stream.
 
 ===Chinese===
-艾迪生太太已好几次非常夸张地张开了嘴，但直到现在才得到说话的机会。尽管她和丈夫都自称口才了得，但在威尔太太面前，他们总得甘拜下风。不过艾迪生太太总是伺机而动，而斯蒂芬则干脆懒得争辩。她和伊莱莎在同一个房间里，就像同一条溪流中方向相反的强劲水流。
+
+艾迪生太太已好几次非常夸张地张开了嘴，但直到现在才得到说话的机会。尽管她和丈夫都自称口才了得，但在威尔太太面前，他们总得甘拜下风。不过艾迪生太太总是伺机而动，而斯蒂芬则纯粹软绵绵的，根本不去试。她和伊莱莎在同一个房间里，就像同一条溪流中方向相反的强劲水流。
 
 ===Original===
 "Mr. Addison's to preach at this mission they're having, next week," she announced proudly. "There's to be a Service for men only, and our Stephen's to give 'em a talk. I won't say but what he'll do as well as a real minister, even though I do happen to be his wife. Likely you'll think on about it, and send some of your lads along, Mrs. Will?"
 
 ===Chinese===
-"艾迪生先生下礼拜要在他们办的布道会上讲道，"她骄傲地宣布。"有一场专为男人办的礼拜，我们斯蒂芬要给他们做一次演讲。我不敢说他比真正的牧师讲得好，虽然我碰巧是他妻子。威尔太太，你大概会考虑一下，派几个你们的年轻人去吧？"
+“艾迪生先生下礼拜要在他们办的布道会上讲道，”她骄傲地宣布。“有一场专为男人办的礼拜，我们斯蒂芬要给他们做一次演讲。我不敢说他比真正的牧师讲得好，虽然我碰巧是他妻子。威尔太太，你大概会考虑一下，派几个你们的年轻人去吧？”
 
 ===Original===
 Eliza was quite unable to conceal her disgust at a distinction achieved by somebody not her own.
@@ -1883,7 +1914,7 @@ Eliza was quite unable to conceal her disgust at a distinction achieved by someb
 "I'll do my best, I'm sure," she assented casually and without looking at her, "though I doubt they'll want coaxing a bit wi' a broom-handle or a clout!" She disliked being called Mrs. Will, and knew that Mrs. Addison did it with fell intent. It was galling to be reminded that, in spite of his success, Will had still not managed to make himself into the elder son. "I can't say they're that set on either church or chapel unless it's to see a lass," she went on, busy with the cups, "and I doubt they don't reckon much o' sermons unless they're good. They've been better eddicated than most folk, you'll think on, so they're hard to suit. 'Tisn't likely they could do wi' secondhand preaching from some as happen never went to school at all."
 
 ===Chinese===
-"我尽力吧，我肯定，"她漫不经心地应道，连看都没看对方，"不过我估计得用扫帚柄或巴掌才能劝动他们一点！"她不喜欢被称为威尔太太，而且知道艾迪生太太这样叫是别有用心的。提醒她威尔尽管成功了，却始终没能成为长子，这让她感到恼怒。"我不能说他们对教堂或小教堂有多热衷，除非是为了看某个姑娘，"她一边忙着倒茶，一边接着说，"而且我估计他们对布道不太在意，除非讲得好。你知道，他们受的教育比大多数人好，所以很难满足。不可能让他们听那些可能连学都没上过的人讲二手布道。"
+“我尽力吧，我肯定，”她漫不经心地应道，连看都没看对方，“不过我估计得用扫帚柄或巴掌才能劝动他们一点！”她不喜欢被称为威尔太太，而且知道艾迪生太太这样叫是别有用心的。提醒她威尔尽管成功了，却始终没能成为长子，这让她感到恼怒。“我不能说他们对教堂或小教堂有多热衷，除非是为了看某个姑娘，”她一边忙着倒茶，一边接着说，“而且我估计他们对布道不太在意，除非讲得好。你知道，他们受的教育比大多数人好，所以很难满足。不可能让他们听那些可能连学都没上过的人讲二手布道。”
 
 ===Original===
 Mr. Addison made a sudden attempt to speak, but choked instead, while Eliza looked as innocent as a large-sized lamb.
@@ -1895,7 +1926,8 @@ Mr. Addison made a sudden attempt to speak, but choked instead, while Eliza look
 "Ay, I've heard a deal o' sermons as was just waste breath," she went on kindly, "and that's the truth. All the same, I'll likely look in at Mission myself, one o' these days, if I can get away. I'm always glad to set still after a hard week, and to get a look at other folks' jackets and hats. Not that there's much to crack on at chapel, that way. I'm a deal fonder o' church. I was wed at St. Michael's, you'll think on—ay, and Sarah an' all. Eh, I could laugh even yet at yon march we stole on her, me an' Will!"
 
 ===Chinese===
-"哎，我听过不少纯粹是白费唾沫的布道，"她和善地接着说，"这是实话。不过，等哪天我能抽开身，大概也会去布道会坐坐。辛苦了一星期后，我总喜欢安静地坐着，看看别人的衣裳帽子。倒不是说小教堂在这方面有什么好夸的。我更喜欢教堂。你知道，我是在圣迈克尔教堂（St. Michael's）结的婚——对，萨拉也是。哎，想到那次我和威尔偷偷策划的婚礼，我现在还能笑出声来！"
+
+“哎，我听过不少纯粹是白费唾沫的布道，”她和善地接着说，“这是实话。不过，等哪天我能抽开身，大概也会去布道会坐坐。辛苦了一星期后，我总喜欢安静地坐着，看看别人的衣裳帽子。倒不是说小教堂在这方面有什么好夸的。我更喜欢教堂。你知道，我是在圣迈克尔教堂（St. Michael’s）结的婚——对，萨拉也是。哎，想到那次我和威尔偷偷策划的婚礼，我现在还能笑出声来！”
 
 ===Original===
 Sally moved impatiently at her aunt's elbow, and muttered something under her breath. She was tired of the old story, and disapproved of it as well. Sarah had lifted her cup to her lips, but now she set it down.
@@ -1913,19 +1945,19 @@ Mary Phyllis stopped giggling a moment, and leaned forward to speak.
 "I was telling Cousin Elliman about it only this morning," she said noisily, "and he says it's the funniest thing he ever heard! I thought everybody knew about it, but he says he didn't. He said it was real smart of you, Mother, and he wished he could have been there."
 
 ===Chinese===
-"我今天早上才跟埃利曼堂兄讲过这事，"她大声说道，"他说这是他听过的最好笑的事！我以为大家都知道，但他说他不知道。他说你真聪明，妈妈，他真希望自己当时在场。"
+“我今天早上才跟埃利曼堂兄讲过这事，”她大声说道，“他说这是他听过的最好笑的事！我以为大家都知道，但他说他不知道。他说你真聪明，妈妈，他真希望自己当时在场。”
 
 ===Original===
 "I'll be bound Sarah didn't think it smart!" Eliza chuckled, but without glancing at her victim's face. She had a trick of discussing people when they were present, as Sarah knew. She could tell by the trend of Eliza's voice that she spoke without turning her head.
 
 ===Chinese===
-"我敢说萨拉可不觉得聪明！"伊莱莎咯咯笑道，但没有看受害者一眼。她有个习惯，当着别人的面讨论别人，萨拉很清楚这一点。她从伊莱莎的声音走向可以判断，她是头也没回地说的。
+“我敢说萨拉可不觉得聪明！”伊莱莎咯咯笑道，但没有看受害者一眼。她有个习惯，当着别人的面讨论别人，萨拉很清楚这一点。她从伊莱莎的声音走向可以判断，她是头也没回地说的。
 
 ===Original===
 "Smart? Nay! Sarah was real wild, you take my word! I spoke to her in t'vestry when the show was through, and she give me a look as was more like a dog's bite. Eh, well, I reckon poor Sarah was jealous o' my gown, seeing her own was nowt to crack on—and nowt then! I'd always settled to be real smart when I got wed, and my own lasses was just the same. None o' my folk can do wi' owt as isn't first-class and happen a bit over. Yon's the photo we had took at Annie Belle's wedding," she added, turning to point, "and there's another of Alice Evelyn's in the parlour."
 
 ===Chinese===
-"聪明？才不！萨拉当时可气坏了，我敢跟你说！演出结束后，我在更衣室跟她说，她看我的眼神简直像狗咬人。哎，我估摸着可怜的萨拉是嫉妒我的裙子，看她自己那件破烂玩意儿——当时也破破烂烂的！我一直下定决心结婚时要风风光光的，我自己的女儿们也一样。我的人没有一个能忍受非一流的东西，而且还要再多一点。那是我们在安妮·贝尔婚礼上拍的照片，"她转身指着说，"客厅里还有爱丽丝·伊芙琳（Alice Evelyn）的一张。"
+“聪明？才不！萨拉当时可气坏了，我敢跟你说！演出结束后，我在更衣室跟她说，她看我的眼神简直像狗咬人。哎，我估摸着可怜的萨拉是嫉妒我的裙子，看她自己那件破烂玩意儿——当时也破破烂烂的！我一直下定决心结婚时要风风光光的，我自己的女儿们也一样。我的人没有一个能忍受非一流的东西，而且还要再多一点。那是我们在安妮·贝尔婚礼上拍的照片，”她转身指着说，“客厅里还有爱丽丝·伊芙琳（Alice Evelyn）的一张。”
 
 ===Original===
 The cousin and Mary Phyllis left their seats to giggle together over the stiff figures, and presently the girl turned to her sister with a malicious taunt.
@@ -1937,7 +1969,7 @@ The cousin and Mary Phyllis left their seats to giggle together over the stiff f
 "I say, our Sally, you'd best look out when you do get wed, or happen I'll play a trick on you, same as mother did Aunt Sarah! You'll be rarely riled if I come marching up the aisle with a fine young man, taking all the shine out of you and Elliman!"
 
 ===Chinese===
-"我说，萨莉姐姐，你最好小心点，等你真结婚的时候，不然我可能也要对你耍个花招，就像妈妈对萨拉姑姑那样！要是我挽着一个英俊的年轻人昂首走过教堂过道，把你的风头全抢光，你可别气疯了！"
+“我说，萨莉姐姐，你最好小心点，等你真结婚的时候，不然我可能也要对你耍个花招，就像妈妈对萨拉姑姑那样！要是我挽着一个英俊的年轻人昂首走过教堂过道，把你的风头全抢光，你可别气疯了！”
 
 ===Original===
 The cousin said something in a low tone which made her flush and laugh, and Sally guessed at it quickly enough, though it did not reach her ears. The tears came into her eyes, and on an impulse of fellow-feeling she turned towards her aunt. She was asking after May Fleming when her mother broke across her talk.
@@ -1949,7 +1981,7 @@ The cousin said something in a low tone which made her flush and laugh, and Sall
 "Eh, now, Sarah, yon was never May, was it, along wi' you in Witham? I'll be bound I'd never have known her if she hadn't been with you, but there's not that many you're seen about with nowadays at market. 'Tisn't like me, as can't stir a step without somebody wanting a crack or hanging on to my gown. But May's changed out of all knowledge—I was fair bothered to see her look so old! I'll swear our Annie Belle looks as young again, for all she's been wed a dozen year at least. Ay, I thought May terble old, and terble unmannerly as well. I'd be shammed to think as any lass o' mine had suchlike ways. You weren't over-pleasant spoken yourself, Sarah, if it comes to that. The folk in the caif were laughing a deal after you'd gone out, and saying you must be wrong in the garrets to act so queer."
 
 ===Chinese===
-"哎，萨拉，和你一起在威瑟姆的那位可不是梅吧？我敢说要不是她跟你在一起，我根本认不出她来。不过你如今在市场上也没多少伴儿了。我就不一样了，我一步也走不开，总有人想跟我聊天或者拉着我的裙摆。但梅变得完全认不出来了——看到她老成那样，我真是吓了一跳！我敢打赌我们的安妮·贝尔看起来跟她一样年轻，虽然安妮至少结婚十二年了。哎，我觉得梅老得可怕，而且粗鲁得不行。要是我的哪个女儿有那样的举止，我可要羞死了。说到这儿，你自己说话也不怎么好听，萨拉。你出去之后，茶馆里的人笑个不停，说你肯定是脑子有毛病，才会做出那么古怪的事。"
+“哎，萨拉，和你一起在威瑟姆的那位可不是梅吧？我敢说要不是她跟你在一起，我根本认不出她来。不过你如今在市场上也没多少伴儿了。我就不一样了，我一步也走不开，总有人想跟我聊天或者拉着我的裙摆。但梅变得完全认不出来了——看到她老成那样，我真是吓了一跳！我敢打赌我们的安妮·贝尔看起来跟她一样年轻，虽然安妮至少结婚十二年了。哎，我觉得梅老得可怕，而且粗鲁得不行。要是我的哪个女儿有那样的举止，我可要羞死了。说到这儿，你自己说话也不怎么好听，萨拉。你出去之后，茶馆里的人笑个不停，说你肯定是脑子有毛病，才会做出那么古怪的事。”
 
 ===Original===
 Sarah had regained her spirit a little, in spite of her poor tea. She straightened herself on the plush chair and answered calmly.
@@ -1961,7 +1993,7 @@ Sarah had regained her spirit a little, in spite of her poor tea. She straighten
 "They can say what suits 'em and welcome, as long as they let me be. You know what put me about, Eliza, and nobody to thank for it but yourself. As for folks laughing and making game o' me and suchlike, it was you they was sniggering at plain enough when I come out."
 
 ===Chinese===
-"他们爱怎么说就怎么说好了，只要不打扰我。你知道是什么让我难受的，伊莱莎，这只能怪你自己。至于人们嘲笑我什么的，我出来的时候，他们明明在笑话你。"
+“他们爱怎么说就怎么说好了，只要不打扰我。你知道是什么让我难受的，伊莱莎，这只能怪你自己。至于人们嘲笑我什么的，我出来的时候，他们明明在笑话你。”
 
 ===Original===
 Eliza's colour rose, but she struggled to keep her virtuous air. She looked at Sarah with a sorrowful eye.
@@ -1973,25 +2005,25 @@ Eliza's colour rose, but she struggled to keep her virtuous air. She looked at S
 "I wouldn't get telling lies about it, Sarah," she observed kindly, "I wouldn't indeed! Mrs. Addison's listening, think on, and she'll be rarely shocked at suchlike ways. Caif-folk were shocked more than a deal, an' me just having a friendly talk an' all!"
 
 ===Chinese===
-"我可不会说那种谎话，萨拉，"她好心地说，"真的不会！艾迪生太太在听着呢，想想吧，她会对这种行为大吃一惊的。茶馆里的人也都惊呆了，而我不过是友好的闲聊而已！"
+“我可不会说那种谎话，萨拉，”她好心地说，“真的不会！艾迪生太太在听着呢，想想吧，她会对这种行为大吃一惊的。茶馆里的人也都惊呆了，而我不过是友好的闲聊而已！”
 
 ===Original===
 "It's a queer sort o' friendliness as puts folk to open shame!" Sarah's colour was flying a flag, too. "It's nobbut a queer sort o' friend as goes shouting your private business at the end of a bell!"
 
 ===Chinese===
-"这种把人当众羞辱的友好可真够奇怪的！"萨拉的脸也涨红了。"只有那种奇怪的朋友才会拿着喇叭到处宣扬你的私事！"
+“这种把人当众羞辱的友好可真够奇怪的！”萨拉的脸也涨红了。“只有那种奇怪的朋友才会拿着喇叭到处宣扬你的私事！”
 
 ===Original===
 "There isn't a deal that's private, surely, about the mess o' things you've made on the marsh?" The fight was really begun now, and Eliza turned in her seat, fixing her adversary with merciless eyes. Sarah could see very little but a monstrous blur, but she felt her malignant atmosphere in every nerve. She could hear the big, solid presence creaking with malice as it breathed, and had an impression of strained whalebone and stretching cloth. But it was always Eliza's most cherished garments that she visioned when they fought—the velvet gown that was folded away upstairs gloves, furs, and a feathered hat; furthest of all, the wedding-gown and the flaunting veil.
 
 ===Chinese===
-"你在沼泽上搞得一团糟的事，有什么是秘密的吗？"真正的较量现在开始了，伊莱莎在座位上转过身来，用毫不留情的目光盯着对手。萨拉只能看到一团模糊的巨影，但她能从每一根神经里感受到那恶毒的氛围。她能听到那庞大而结实的身躯在呼吸中发出恶意的嘎吱声，还能感觉到绷紧的鲸骨和拉伸的布料。但她们争吵时，她眼前浮现的总是伊莱莎最珍爱的衣物——楼上收起的天鹅绒礼服、手套、皮草和一顶羽毛帽子；最遥远的，是那件婚纱和招摇的头纱。
+“你在沼泽上搞得一团糟的事，有什么是秘密的吗？”真正的较量现在开始了，伊莱莎在座位上转过身来，用毫不留情的目光盯着对手。萨拉只能看到一团模糊的巨影，但她能从每一根神经里感受到那恶毒的氛围。她能听到那庞大而结实的身躯在呼吸中发出恶意的嘎吱声，还能感觉到绷紧的鲸骨和拉伸的布料。但她们争吵时，她眼前浮现的总是伊莱莎最珍爱的衣物——楼上收起的天鹅绒礼服、手套、皮草和一顶羽毛帽子；最遥远的，是那件婚纱和招摇的头纱。
 
 ===Original===
 "Private!" Eliza repeated the sneered word as if it were something too precious to let go. "There can't be that much private about things as we've all on us known for years. What, folks has puzzled no end why you've never ended in t'bankruptcy court long since! Will and me could likely ha' tellt them about it, though, couldn't we, Sarah? Will an' me could easy ha' tellt 'em why! Will and me could ha' tellt where brass come from as was keeping you on t'rails—"
 
 ===Chinese===
-"秘密！"伊莱莎重复着这个轻蔑的词，仿佛它是什么太珍贵而不能放手的东西。"我们大家都知道了这么多年的事，哪有那么多秘密可言。哎，人们一直搞不明白你怎么还没进破产法庭！不过威尔和我本可以告诉他们的，对不对，萨拉？威尔和我本可以轻而易举地告诉他们为什么！威尔和我本可以告诉他们，是谁的钱在让你们勉强维持——"
+“秘密！”伊莱莎重复着这个轻蔑的词，仿佛它是什么太珍贵而不能放手的东西。“我们大家都知道了这么多年的事，哪有那么多秘密可言。哎，人们一直搞不明白你怎么还没进破产法庭！不过威尔和我本可以告诉他们的，对不对，萨拉？威尔和我本可以轻而易举地告诉他们为什么！威尔和我本可以告诉他们，是谁的钱在让你们勉强维持——”
 
 ===Original===
 Will had been lending a careful ear to Simon's surly talk, but he lifted his head at the sound of his name.
@@ -2003,13 +2035,13 @@ Will had been lending a careful ear to Simon's surly talk, but he lifted his hea
 "Now, missis, just you let Mrs. Simon be!" he admonished, with a troubled frown. "You're over fond of other folks' business by a deal."
 
 ===Chinese===
-"好了，太太，你别管西蒙太太了！"他皱着眉告诫道。"你太爱管别人的闲事了。"
+“好了，太太，你别管西蒙太太了！”他皱着眉告诫道。“你太爱管别人的闲事了。”
 
 ===Original===
 "I'll let her be and welcome, if she'll keep a civil tongue in her head!" Eliza cried. She went redder than ever, and slapped a teaspoon angrily on the cloth. "But if our brass isn't our business, I'd like to know what is, and as for this stir about quitting Sandholes, it's nothing fresh, I'm sure! We all on us know it's a marvel landlord didn't get shot on 'em long ago."
 
 ===Chinese===
-"只要她说话客气点，我巴不得不管她！"伊莱莎叫道。她比刚才更红了，愤怒地把一把茶匙拍在桌布上。"但如果我们的钱不是我们自己的事，我想知道什么才是。至于说要搬离桑德霍尔斯的风声，那可一点都不新鲜，我敢说！我们都知道，房东没把他们赶走，简直是个奇迹。"
+“只要她说话客气点，我巴不得不管她！”伊莱莎叫道。她比刚才更红了，愤怒地把一把茶匙拍在桌布上。“但如果我们的钱不是我们自己的事，我想知道什么才是。至于说要搬离桑德霍尔斯的风声，那可一点都不新鲜，我敢说！我们都知道，房东没把他们赶走，简直是个奇迹。”
 
 ===Original===
 The last remark galvanised Battersby into lively speech. Hitherto he had been busily concentrated on his food, but now his mean little features sharpened and his mean little eyes shone. He bent eagerly forward, leaning on the cloth, knife and fork erect like stakes in a snatched plot.
@@ -2021,25 +2053,25 @@ The last remark galvanised Battersby into lively speech. Hitherto he had been bu
 "What's yon about quitting Sandholes?" he asked, in a thin voice. "Are you thinking o' leaving, Simon? Is it true?"
 
 ===Chinese===
-"搬离桑德霍尔斯是怎么回事？"他尖声问道。"你们在考虑搬家吗，西蒙？是真的吗？"
+“搬离桑德霍尔斯是怎么回事？”他尖声问道。“你们在考虑搬家吗，西蒙？是真的吗？”
 
 ===Original===
 "I don't see as it's any affair o' yours if it is," Simon answered him, with a sulky stare.
 
 ===Chinese===
-"就算搬家，我看也不关你的事，"西蒙阴沉地瞪着他回答。
+“就算搬家，我看也不关你的事，”西蒙阴沉地瞪着他回答。
 
 ===Original===
 "Nay, it was nobbut a friendly question between man and man. If you're quitting the farm it would only be neighbourly just to give me a hint. There's a lad o' mine talking o' getting wed, and I thought as how Sandholes'd likely be going cheap. Has anybody put in for it yet wi' t'agent, do ye think?"
 
 ===Chinese===
-"哪儿啊，不过是男人之间友好的问候罢了。要是你们要搬走，打个招呼也算是邻居情分。我有个儿子在谈婚事，我想桑德霍尔斯大概会很便宜。你觉得有没有人已经向经纪人报过名了？"
+“哪儿啊，不过是男人之间友好的问候罢了。要是你们要搬走，打个招呼也算是邻居情分。我有个儿子在谈婚事，我想桑德霍尔斯大概会很便宜。你觉得有没有人已经向经纪人报过名了？”
 
 ===Original===
 "Nay, nor like to do, yet awhile," Simon answered glumly, full of sullen hurt. All his love for his tiresome dwelling-place rose to the surface at this greed. "I don't mind telling you, Mr. Battersby, as you ax so kind, that I give in my notice but it wasn't took. Mr. Dent would have it I mun think it over a bit more. Your lad'll just have to bide or look out for somebody else's shoes."
 
 ===Chinese===
-"没有，暂时也不会有人这样做，"西蒙阴郁地回答，满腹闷闷不乐的委屈。这种贪婪把他对那烦人居所的所有爱都激发了出来。"我不介意告诉你，巴特斯比先生，你这么客气地问——我交了退租通知，但没被接受。丹特先生（Dent）非要我再考虑考虑。你儿子就等着吧，或者去找别人的鞋穿。"
+“没有，暂时也不会有人这样做，”西蒙阴郁地回答，满腹闷闷不乐的委屈。这种贪婪把他对那烦人居所的所有爱都激发了出来。“我不介意告诉你，巴特斯比先生，你这么客气地问——我交了退租通知，但没被接受。丹特先生（Dent）非要我再考虑考虑。你儿子就等着吧，或者去找别人的鞋穿。”
 
 ===Original===
 This dreadful exhibition of meanness aggrieved Battersby almost to the verge of tears.
@@ -2051,7 +2083,7 @@ This dreadful exhibition of meanness aggrieved Battersby almost to the verge of 
 "Well, now, if yon isn't dog-in-the-manger and nowt else!" he appealed to the company at large. "What, you're late wi' your notice already, and yet you're for sitting tight to the farm like a hen on a pot egg! I shouldn't ha' thought it of you, Simon, I shouldn't indeed. Here's a farmer wanting to quit and my lad wanting a farm, and yet the moment I ax a decent question I get sneck-posset geyly sharp. You're jealous, that's what it is, Simon; you're acting jealous-mean. You've nobbut made a terble poor job o' things yourself, and you want to keep others from getting on an' all!"
 
 ===Chinese===
-"哎呀，这不就是占着茅坑不拉屎嘛！"他向在座的人申诉道。"什么，你已经交了退租通知，却还像母鸡孵寡蛋一样死死守着农场！我真没想到你会这样，西蒙，真的没想到。一个农场主想搬走，我儿子想租农场，可我一问正经问题，你就给我来个闭门羹。你是嫉妒，就这么回事，西蒙；你嫉妒又刻薄。你自己把事情搞得一团糟，还想拦着别人不让别人好过！"
+“哎呀，这不就是占着茅坑不拉屎嘛！”他向在座的人申诉道。“什么，你已经交了退租通知，却还像母鸡孵寡蛋一样死死守着农场！我真没想到你会这样，西蒙，真的没想到。一个农场主想搬走，我儿子想租农场，可我一问正经问题，你就给我来个闭门羹。你是嫉妒，就这么回事，西蒙；你嫉妒又刻薄。你自己把事情搞得一团糟，还想拦着别人不让别人好过！”
 
 ===Original===
 Simon gave vent to an ironic laugh.
@@ -2063,19 +2095,19 @@ Simon gave vent to an ironic laugh.
 "Nay, now, Sam, never fret yourself!" he jeered. "You and your lad'll get on right enough, I'll be bound, what wi' your heaf-snatching and your sheep-grabbing and the rest o' your bonny ways! What, man, one o' your breed'd be fair lost on a marsh farm, wi' nowt to lay hands on barrin' other folks' turmuts, and never a lile chance of an overlap!"
 
 ===Chinese===
-"得了吧，山姆，别操那份心了！"他嘲讽道。"我敢说你和你儿子会过得好好的，靠你们的地界蚕食、绵羊偷牧，还有你们那些美好的做派！伙计，你们这种人放在沼泽农场上可真是屈才了——除了别人的芜菁，没有什么可下手的，连一点越界的机会都没有！"
+“得了吧，山姆，别操那份心了！”他嘲讽道。“我敢说你和你儿子会过得好好的，靠你们的地界蚕食、绵羊偷牧，还有你们那些美好的做派！伙计，你们这种人放在沼泽农场上可真是屈才了——除了别人的芜菁，没有什么可下手的，连一点越界的机会都没有！”
 
 ===Original===
 Battersby's reputation was well known, and an irrepressible laugh greeted Simon's speech, but was instantly cut short by the terrible spectacle of the victim's face. Only the smug cousin went on laughing, because he was ignorant as well as smug, and did not know what a heaf meant, let alone how it was possible to add to it by Sam's skilful if unlawful ways. Battersby jumped to his feet and thumped the table, so that the blue and gold china danced like dervishes from end to end. Mrs. Addison's tea made a waterfall down her second-best bodice, and Sarah's heart, not being prepared for the thump, leaped violently into her mouth.
 
 ===Chinese===
-巴特斯比的名声众所周知，西蒙的话引来一阵忍不住的笑声，但看到受害者那可怕的面孔，笑声立刻戛然而止。只有那个势利堂兄还在笑，因为他既势利又无知，不知道"地界"是什么意思，更不知道山姆那套巧妙但不合法的手段是如何蚕食的。巴特斯比跳起来猛拍桌子，蓝金相间的瓷器像旋转的托钵僧一样从桌子一头跳到另一头。艾迪生太太的茶水顺着她第二好的上衣像瀑布一样流下来，萨拉的心毫无准备地被这声拍击惊得跳到了嗓子眼。
+巴特斯比的名声众所周知，西蒙的话引来一阵忍不住的笑声，但看到受害者那可怕的面孔，笑声立刻戛然而止。只有那个势利堂兄还在笑，因为他既势利又无知，不知道“地界”是什么意思，更不知道山姆那套巧妙但不合法的手段是如何蚕食的。巴特斯比跳起来猛拍桌子，蓝金相间的瓷器像旋转的托钵僧一样从桌子一头跳到另一头。艾迪生太太的茶水顺着她第二好的上衣像瀑布一样流下来，萨拉的心毫无准备地被这声拍击惊得跳到了嗓子眼。
 
 ===Original===
 "I'll not be insulted in your spot nor nobody else's," he stormed at Will; "nay, and I'll not take telling from yon wastrel you call brother, neither! All on us know what a bonny mess o' things he's made at Sandholes. All on us know it'll be right fain to see his back. As for you, you gomeless half-thick," he added, swinging round so suddenly on the smug cousin that he was left gaping, "you can just shut yon calf's head o' yours and mighty sharp or I'll shut it for you! Them as knows nowt'd do best to say nowt, and look as lile like gawping jackasses as Nature'll let 'em!" He sent a final glare round the stifled table, and let Eliza have the sting in his tail. "I'd been looking to be real friendly wi' Blindbeck," he finished nastily, "and my lad an' all, but I don't know as we'll either on us be fain for it after this. Nay, I wain't set down agen, missis, and that's flat, so you needn't ax me! I'm off home and glad to be going, and no thanks to none o' you for nowt!"
 
 ===Chinese===
-"我不会在你的地盘上或任何人的地盘上受侮辱，"他对威尔咆哮道；"而且我也不会听你那个废物兄弟指手画脚！我们都知道他在桑德霍尔斯搞得一团糟。我们都知道大家都巴不得看到他滚蛋。至于你，你这没脑子的半傻子，"他突然转向势利堂兄，把对方惊得目瞪口呆，"你最好把那颗小牛犊脑袋闭上，越快越好，否则我替你关上！什么都不懂的人最好什么都不说，尽量别装出一副目瞪口呆的蠢驴样！"他最后朝沉闷的餐桌扫了一眼，让伊莱莎也感受到了他话里的刺。"我本来想跟布林德贝克好好做邻居，"他恶毒地总结道，"我儿子也一样，但经历了这些，我看我们谁都不会乐意了。不，我不坐下了，太太，就这样，你不用请我了！我要回家了，走人高兴得很，你们谁也别想从我这儿得到一个谢字！"
+“我不会在你的地盘上或任何人的地盘上受侮辱，”他对威尔咆哮道；“而且我也不会听你那个废物兄弟指手画脚！我们都知道他在桑德霍尔斯搞得一团糟。我们都知道大家都巴不得看到他滚蛋。至于你，你这没脑子的半傻子，”他突然转向势利堂兄，把对方惊得目瞪口呆，“你最好把那颗小牛犊脑袋闭上，越快越好，否则我替你关上！什么都不懂的人最好什么都不说，尽量别装出一副目瞪口呆的蠢驴样！”他最后朝沉闷的餐桌扫了一眼，让伊莱莎也感受到了他话里的刺。“我本来想跟布林德贝克好好做邻居，”他恶毒地总结道，“我儿子也一样，但经历了这些，我看我们谁都不会乐意了。不，我不坐下了，太太，就这样，你不用请我了！我要回家了，走人高兴得很，你们谁也别想从我这儿得到一个谢字！”
 
 ===Original===
 He glanced at his plate to make certain there was nothing left, snatched at his cup and hastily swallowed the dregs; then, thrusting his chair backward so violently that it fell to the floor, he clapped his hat on his head and marched rudely out. Eliza, catching a glance from a tearful daughter, got to her feet, too. They swam from the room in a torrent of loud apologies and bitter, snarled replies.
@@ -2087,43 +2119,45 @@ He glanced at his plate to make certain there was nothing left, snatched at his 
 Will leaned back in his chair with a fretted expression on his gentle face. The cousin, slowly turning from red to mottled mauve, observed to Mary Phyllis that the old man's language was "really remarkably like my chief's!" Some of the younger end started to giggle afresh, but Sarah was still trembling from the unexpected shock, and Simon felt gloomy again after his public effort. He could see that he had upset Will, and that was the last thing he wanted to do, today. Will did not like Battersby, but he liked peace, and there were other reasons for friendly relations at present. Will's youngest daughter had a direct interest in Battersby's lad and his hopes of a farm, and now the father had shaken the Blindbeck dust from his proud feet. She looked across at the cause of the trouble with tear-filled, indignant eyes.
 
 ===Chinese===
-威尔靠在椅背上，温和的脸上露出烦恼的表情。堂兄慢慢地从红色变成斑驳的紫色，对玛丽·菲利斯说那老头的语言"真像我老板说的！"几个年轻的又开始咯咯笑，但萨拉仍在为这意外的打击而颤抖，而西蒙在公开的争执后又感到郁郁寡欢。他看得出他惹恼了威尔，而今天这是他最不想做的事。威尔不喜欢巴特斯比，但他喜欢和平，而且目前还有其他理由维持友好关系。威尔最小的女儿对巴特斯比的儿子和他租农场的希望有着直接的利益关系，而现在那位父亲已经从布林德贝克骄傲地抖掉了脚上的尘土。她含泪带着愤恨的目光望向麻烦的根源。
+威尔靠在椅背上，温和的脸上露出烦恼的表情。堂兄慢慢地从红色变成斑驳的紫色，对玛丽·菲利斯说那老头的语言“真像我老板说的！”几个年轻的又开始咯咯笑，但萨拉仍在为这意外的打击而颤抖，而西蒙在公开的争执后又感到郁郁寡欢。他看得出他惹恼了威尔，而今天这是他最不想做的事。威尔不喜欢巴特斯比，但他喜欢和平，而且目前还有其他理由维持友好关系。威尔最小的女儿对巴特斯比的儿子和他租农场的希望有着直接的利益关系，而现在那位父亲已经从布林德贝克骄傲地抖掉了脚上的尘土。她含泪带着愤恨的目光望向麻烦的根源。
 
 ===Original===
 "Seems to me things is always wrong when you come to Blindbeck, Uncle Simon!" she exclaimed hotly. "Nobody wants your old farm, I'm sure! I wouldn't have it at a gift! But you might have spoken him fair about it, all the same. I never see such folks as you and Aunt Sarah for setting other folk by the ears!"
 
 ===Chinese===
-"在我看来，西蒙叔叔，你们每次来布林德贝克总是出事！"她激动地喊道。"我敢说没人要你们那个老农场！白送我也不要！但你至少可以好好跟他说啊。我从没见过像你和萨拉婶婶这样专门惹是生非的人！"
+“在我看来，西蒙叔叔，你们每次来布林德贝克总是出事！”她激动地喊道。“我敢说没人要你们那个老农场！白送我也不要！但你至少可以好好跟他说啊。我从没见过像你和萨拉婶婶这样专门惹是生非的人！”
 
 ===Original===
 Will said "Whisht, lass, whisht!" in as cross a tone as he ever used to his girls, and Simon glowered at her sulkily, but he did not speak. She was a fair, pretty thing, with Geordie-an'-Jim's eyes, and he did not wish to injure her happiness in any way. It was true enough, as she said, that there was generally something in the shape of a row as soon as he and Sarah set foot in the house, but he could not tell for the life of him how it came about. It could not be altogether their fault, he thought resentfully, yet with a sort of despair. Today, for instance, he had every reason for keeping the peace, and yet that fool of a Battersby must come jumping down his throat! Nobody could be expected to stand such manners and such nasty greed—grabbing a man's homestead before his notice was well in! There was nothing surprising, of course, in the fact that the women had already come to blows. He had expected it from the start, and, with the resignation of custom, thought it as well over soon as late. They had had one scrap, as it was, from what Sarah had said, and the dregs of that pot of passion would still be hot enough to stir.
 
 ===Chinese===
-威尔用他对女儿们说过的最严厉的语气说："安静，姑娘，安静！"西蒙也阴沉地瞪着她，但没有说话。她是个白皙漂亮的姑娘，有着乔迪和吉姆的眼睛，他不愿以任何方式伤害她的幸福。她说得确实不错，每当他和萨拉一踏进这间屋子，总会出现某种形式的争吵，但他怎么也想不明白这是怎么造成的。他愤愤地想，这不可能全是他们的错，却也带着一种绝望。比如今天，他本有充分的理由保持和平，可那个愚蠢的巴特斯比偏要往他枪口上撞！谁受得了那样的态度和贪婪——在别人的退租通知还没正式生效之前就来抢人家的宅子！当然，女人们已经打起来这件事并不奇怪。他从一开始就预料到了，而且习惯性地认为早来比晚来好。据萨拉说，她们已经吵过一架了，而那锅激情的余烬依然滚烫得足以搅动。
+威尔用他对女儿们说过的最严厉的语气说：“安静，姑娘，安静！”西蒙也阴沉地瞪着她，但没有说话。她是个白皙漂亮的姑娘，有着乔迪和吉姆的眼睛，他不愿以任何方式伤害她的幸福。她说得确实不错，每当他和萨拉一踏进这间屋子，总会出现某种形式的争吵，但他怎么也想不明白这是怎么造成的。他愤愤地想，这不可能全是他们的错，却也带着一种绝望。比如今天，他本有充分的理由保持和平，可那个愚蠢的巴特斯比偏要往他枪口上撞！谁受得了那样的态度和贪婪——在别人的退租通知还没正式生效之前就来抢人家的宅子！当然，女人们已经打起来这件事并不奇怪。他从一开始就预料到了，而且习惯性地认为早来比晚来好。据萨拉说，她们已经吵过一架了，而那锅激情的余烬依然滚烫得足以搅动。
 
 ===Original===
 "It's a shame, that's what it is!" the girl was saying, over and over again. Tears dropped from the Geordie-an'-Jim eyes, and Simon felt furious with everybody, but particularly with himself.
 
 ===Chinese===
-"这太丢人了，就是这样！"那姑娘一遍又一遍地说着。泪水从乔迪和吉姆那样的眼睛里滴落，西蒙对每个人都很愤怒，但尤其对自己。
+“这太丢人了，就是这样！”那姑娘一遍又一遍地说着。泪水从乔迪和吉姆那样的眼睛里滴落，西蒙对每个人都很愤怒，但尤其对自己。
 
 ===Original===
 "You needn't bother yourself," he growled across at last, making a rough attempt to put the trouble right. "Young Battersby's over much sense to go taking a spot like ourn, and as for his dad, he'll be back afore you can speak. 'Tisn't Sam Battersby, I'll be bound, if he isn't as pleased as punch to be running in double harness wi' Blindbeck and its brass!"
 
 ===Chinese===
-"你不必操心，"他终于咆哮着回了一句，粗率地试图补救。"小巴特斯比聪明得很，才不会租我们那种地方，至于他老子，不等你话说完他就会回来的。我敢打包票，山姆·巴特斯比要是能跟布林德贝克双驾并驱，沾它的光，那他可高兴坏了！"
+“你不必操心，”他终于咆哮着回了一句，粗率地试图补救。“小巴特斯比聪明得很，才不会租我们那种地方，至于他老子，不等你话说完他就会回来的。我敢打包票，山姆·巴特斯比要是能跟布林德贝克双驾并驱，沾它的光，那他可高兴坏了！”
 
 ===Original===
 "Ay, like other folk!" Eliza dropped on him from the clouds, reappearing panting from her chase. "Like other folk a deal nearer home, Simon Thornthet, as you don't need telling! Battersby wanted nowt wi' the farm—he tellt me so outside. 'Tisn't good enough for the likes of him, nor for our Emily Marion, neither! He was that stamping mad he was for breaking it all off, but I got him promised to look in again next week. I'd a deal o' work wi' him, all the same," she added, flushing angrily at her brother-in-law's ironic smile, "and no thanks to you, neither, if I come out top, after all! Anyway, I'll thank you to speak folk civilly at my table, if you can, whatever-like hired man's ways you keep for your own!"
 
 ===Chinese===
-"哎，跟其他人一样！"伊莱莎从云端俯冲而下，气喘吁吁地回到争斗中。"跟更亲近的人一样，西蒙·索恩思韦特（Simon Thornthwaite），这不用我说！巴特斯比对那个农场不感兴趣——他在外面对我这么说了。那种地方配不上他这样的人，也配不上我们的艾米莉·马里恩（Emily Marion）！他气得直跺脚，说要一刀两断，但我答应让他下个礼拜再来看看。我可是费了好大劲才搞定的，"她补充道，对她姐夫讽刺的微笑愤怒地红了脸，"而且到最后要是我赢了，你可别指望我谢你！总之，我希望你在我的餐桌上对人客气点，你那副雇工做派，留着自己用吧！"
+
+“哎，跟其他人一样！”伊莱莎从云端俯冲而下，气喘吁吁地回到争斗中。“跟更亲近的人一样，西蒙·索恩思韦特（Simon Thornthwaite），这不用我说！巴特斯比对那个农场不感兴趣——他在外面对我这么说了。那种地方配不上他这样的人，也配不上我们的艾米莉·马里恩（Emily Marion）！他气得直跺脚，说要一刀两断，但我总算让他答应下个礼拜再来看看。我可是费了好大劲才搞定的，”她补充道，对她姐夫讽刺的微笑愤怒地红了脸，“而且到最后要是我赢了，你可别指望我谢你！总之，我希望你在我的餐桌上对人客气点，你那副雇工做派，留着自己用吧！”
 
 ===Original===
 She would have hectored him longer if Will had not got to his feet and taken himself and his brother out of the room, so instead she went back to her seat and drank a large cup of tea in angry gulps. Between drinks, however, she managed to say to the wife the things she had wanted to say to the man, though Sarah was silent and paid little or no heed. She wished she could have gone outside with the men, and helped to decide what her future was to be. But it was not for her to advise, who would soon be no better than a helpless log. It was her part to wait patiently until Simon fetched her away.
 
 ===Chinese===
-如果不是威尔站起来，带着他弟弟离开了房间，她还会继续训斥他很久，所以她只好回到座位上，愤怒地大口喝着一杯茶。然而在喝茶的间隙，她还是设法把想对那个男人说的话对他的妻子说了，尽管萨拉沉默着，几乎没怎么理会。她真希望她能和男人们一起出去，帮着决定她的未来会是什么样子。但她一个很快就比无助的木头好不了多少的人，没有资格出主意。她的角色就是耐心等待，直到西蒙把她接走。
+
+如果不是威尔站起来，带着他哥哥离开了房间，她还会继续训斥他很久，所以她只好回到座位上，愤怒地大口喝着一杯茶。然而在喝茶的间隙，她还是设法把想对那个男人说的话对他的妻子说了，尽管萨拉沉默着，几乎没怎么理会。她真希望她能和男人们一起出去，帮着决定她的未来会是什么样子。但她一个很快就比无助的木头好不了多少的人，没有资格出主意。她的角色就是耐心等待，直到西蒙把她接走。
 
 ===Original===
 But it was not easy to wait at all in that atmosphere of critical dislike. The successive passages of arms had had their natural effect, and the party which had been so merry at the start was now in a state of boredom and constraint. The thoughts of most of those present were unfriendly towards the folk of the marsh, and Sarah could feel the thoughts winding about her in the air. Emily Marion was right, so they were saying in their minds; trouble always followed the Thornthwaites the moment they appeared. Storms arose out of nowhere and destroyed some festive occasion with a rush. Even to look at them, dowdy and disapproving, was to take the heart out of any happy day. It was certainly hard on the poor Will Thornthwaites that the tiresome Simons should dare to exist.
@@ -2141,7 +2175,7 @@ Sarah, bringing her mind back from the absent brothers with an effort, found the
 "And so Mr. Addison's preaching next week, is he?" she reverted suddenly, making even that supreme egotist blink and start. Her Voice, furred and soft, reminded Sarah of a paw reaching out for someone to scratch. "Eh, now, but I should be in a rare twitter if it was Will as was setting up to preach! But there, we're none of us much of a hand at talking at our spot, and Will's summat better to do than just wagging a loose tongue. I'll see the lads come along, though, as it's you, Mrs. Addison, and an old friend, unless there's summat useful they're happen wanted for at home. Eh, Sarah, but wouldn't they talks to young men ha' done a sight o' good to Geordie-an'-Jim? It's a sad pity you didn't start preaching before they went, Mr. Addison—it is that! Like enough, if you had, they'd be at Sandholes yet."
 
 ===Chinese===
-"所以艾迪生先生下个礼拜要布道，是吗？"她突然转回话题，连那个最自负的人都眨了眨眼，吓了一跳。她的声音，毛茸茸的、柔软的，让萨拉想起一只伸出来抓人的爪子。"哎呀，要是威尔出来布道，那我可要紧张坏了！不过算了，我们谁都不太擅长在我们那儿讲话，威尔也有比摇弄那张嘴更重要的事。不过我会让小伙子们来的，既然是你，艾迪生太太，又是老朋友，除非家里有什么用得上他们的活儿。哎，萨拉，那些关于年轻人的布道对乔迪和吉姆该有多大的好处啊！真可惜你没在他们走之前开始布道，艾迪生先生——确实可惜！也许你要是在他们走之前布了道，他们现在还在桑德霍尔斯呢。"
+“所以艾迪生先生下个礼拜要布道，是吗？”她突然转回话题，连那个最自负的人都眨了眨眼，吓了一跳。她的声音，毛茸茸的、柔软的，让萨拉想起一只伸出来抓人的爪子。“哎呀，要是威尔出来布道，那我可要紧张坏了！不过算了，我们谁都不太擅长在我们那儿讲话，威尔也有比摇弄那张嘴更重要的事。不过我会让小伙子们来的，既然是你，艾迪生太太，又是老朋友，除非家里有什么用得上他们的活儿。哎，萨拉，那些关于年轻人的布道对乔迪和吉姆该有多大的好处啊！真可惜你没在他们走之前开始布道，艾迪生先生——确实可惜！也许你要是在他们走之前布了道，他们现在还在桑德霍尔斯呢。”
 
 ===Original===
 The preacher's brow had been thunderous during the early part of this speech, but now he looked suddenly coy. Sally, dropping her glance to her aunt's lap, saw her fingers clench and unclench on a fold of her own black gown.
@@ -2153,13 +2187,14 @@ The preacher's brow had been thunderous during the early part of this speech, bu
 "Any news of the prodigals?" Elliman Wilkinson suddenly enquired. He looked at Eliza as he spoke, and smiled as at a well-known joke. "I'm always in hopes to find one of them eating the fatted calf."
 
 ===Chinese===
-"那两个浪子有什么消息吗？"埃利曼·威尔金森（Elliman Wilkinson）突然问道。他说话时看着伊莱莎，脸上带着仿佛在讲一个众所周知的笑话的微笑。"我一直盼着能在哪天看到他们在吃肥牛犊。"
+
+“那两个浪子有什么消息吗？”埃利曼·威尔金森突然问道。他说话时看着伊莱莎，脸上带着仿佛在讲一个众所周知的笑话的微笑。“我一直盼着能在哪天看到他们在吃肥牛犊。”
 
 ===Original===
 "Nay, you must ask Sarah, not me!" Eliza answered, with an affected laugh. She despised Elliman in her heart, but she was grateful for the cue. "Sarah knows what they're at, if there's anybody does at all. Like enough they'll turn up one o' these days, but I don't know as we'll run to calves. They'll be terble rough in their ways, I doubt, after all this time. Out at elbows an' all, as like as not, and wi' happen a toe or two keeking through their boots!"
 
 ===Chinese===
-"不，你得问萨拉，不是问我！"伊莱莎答道，装腔作势地笑着。她内心鄙视埃利曼，但对这个提示心存感激。"要是有人知道他们的行踪，那一定是萨拉。他们也许某天会冒出来，但我不知道我们会不会杀牛犊。我怀疑经过这么长时间，他们的举止会粗野得很。八成也穷得破衣烂衫，脚趾头从靴子里探出来也说不定！"
+“不，你得问萨拉，不是问我！”伊莱莎答道，装腔作势地笑着。她内心鄙视埃利曼，但对这个提示心存感激。“要是有人知道他们的行踪，那一定是萨拉。他们也许某天会冒出来，但我不知道我们会不会杀牛犊。我怀疑经过这么长时间，他们的举止会粗野得很。八成也穷得破衣烂衫，脚趾头从靴子里探出来也说不定！”
 
 ===Original===
 There was a ripple of laughter at this show of wit, and then Elliman, urged by a nudge and a whisper from Mary Phyllis, repeated the question in the proper quarter. He raised his voice when he spoke to Sarah, as if she were deaf as well as blind, and when she paused a moment before replying, he apostrophised her again. The whole table had pricked its ears and was listening by the time the answer came.
@@ -2177,7 +2212,7 @@ Sarah felt the giggles and the impertinent voice striking like arrows through th
 "Ay, but there's rare good news!" she heard herself saying in a cheerful tone, and instantly felt her courage spring up and her heart lighten as the lie took shape. "I'd been saving it up, Eliza, for when we were by ourselves, but there's no sense, I reckon, in not saying it straight out. Geordie's on his way home to England at this very minute, and he says he's a rare good lining to his jacket an' all!"
 
 ===Chinese===
-"哎，可是有天大的好消息呢！"她听到自己用欢快的语气说道，随着谎言成形，她立刻感到勇气涌起，心情变得轻松。"伊莱莎，我本来想留着等我们单独在一起时再说，但我觉得直说也没什么。乔迪这会儿正在回英格兰的路上呢，他说他口袋里可鼓了！"
+“哎，可是有天大的好消息呢！”她听到自己用欢快的语气说道，随着谎言成形，她立刻感到勇气涌起，心情变得轻松。“伊莱莎，我本来想留着等我们单独在一起时再说，但我觉得直说也没什么。乔迪这会儿正在回英格兰的路上呢，他说他口袋里可鼓了！”
 
 ===Original===
 The air changed about her at once as she had always dreamed it would, and she heard the gasp of surprise pass from one to another like a quick-thrown ball. Eliza started so violently that she upset her cup and let it lie. She stared malevolently at the other's face, her own set suddenly into heavy lines.
@@ -2189,31 +2224,32 @@ The air changed about her at once as she had always dreamed it would, and she he
 "Nay, but that's news and no mistake!" she exclaimed, striving after her former tone, but without success. The note in her voice was clear to her blind hearer, sending triumphant shivers through her nerves. "Tell us again, will you, Sarah?" she added sharply. "I doubt I heard you wrong."
 
 ===Chinese===
-"哎，那可是千真万确的消息！"她叫道，试图找回先前的语气，但没有成功。那个音调对失聪的听者来说是清晰的，胜利的战栗穿透了她的神经。"你再说一遍，萨拉？"她尖锐地补充道。"我怀疑我听错了。"
+
+“哎，那可是千真万确的消息！”她叫道，试图找回先前的语气，但没有成功。那个音调对失明的听者来说清晰可辨，胜利的战栗穿透了她的神经。“你再说一遍，萨拉？”她尖锐地补充道。“我怀疑我听错了。”
 
 ===Original===
 "I'll tell you and welcome till the cows come home!" Sarah said, with a sudden sprightliness that made the Wilkinson cousin open his eyes. It was almost as if another person had suddenly taken possession of Sarah's place. There was a vitality about her that seemed to change her in every feature, an easy dignity that transformed the shabbiest detail of her dress. Her voice, especially, had changed—that grudging, dully defiant voice. This was the warm, human voice of one who rejoiced in secret knowledge, and possessed her soul in perfect security and content.
 
 ===Chinese===
-"我乐意告诉你，告诉你一千遍也行！"萨拉说道，一种突如其来的活泼让威尔金森堂兄瞪大了眼睛。仿佛另一个人突然占据了萨拉的身体。她身上有一种生命力，似乎改变了她的每一个特征，一种从容的尊严把她衣着中最寒碜的细节都转化了。尤其是她的声音变了——那个原本吝啬、沉闷而挑衅的声音。这是一个因秘密知识而欢欣的人温暖而人性的声音，在完全的安全和满足中拥有自己的灵魂。
+“我乐意告诉你，告诉你一千遍也行！”萨拉说道，一种突如其来的活泼让威尔金森堂兄瞪大了眼睛。仿佛另一个人突然占据了萨拉的身体。她身上有一种生命力，似乎改变了她的每一个特征，一种从容的尊严把她衣着中最寒碜的细节都转化了。尤其是她的声音变了——那个原本吝啬、沉闷而挑衅的声音。这是一个因秘密知识而欢欣的人温暖而人性的声音，在完全的安全和满足中拥有自己的灵魂。
 
 ===Original===
 "He's coming, I tell you—our Geordie's coming back!" The wonderful words seemed to fill her with strong courage every time she spoke. "I can't rightly tell you when it'll be, but he said we could look for him any minute now. Likely we'll find him waiting at Sandholes when we've gitten home. He's done well an' all, from what he says. I'll be bound he's a rich man. He talks o' buying Sandholes, happen—or happen a bigger spot. I make no doubt he's as much brass as'd buy Blindbeck out an' out!"
 
 ===Chinese===
-"他要回来了，我告诉你们——我们的乔迪要回来了！"这美妙的话语每说一次，似乎都给她注入更强的勇气。"我说不准他什么时候到，但他说我们随时可以等他。等我们回到家，说不定他已经等在桑德霍尔斯了。据他说，他也混得不错。我敢说他是个有钱人。他说要买下桑德霍尔斯，也许——或者买个更大的地方。我毫不怀疑他有的是钱，买下整个布林德贝克都绰绰有余！"
+“他要回来了，我告诉你们——我们的乔迪要回来了！”这美妙的话语每说一次，似乎都给她注入更强的勇气。“我说不准他什么时候到，但他说我们随时可以等他。等我们回到家，说不定他已经等在桑德霍尔斯了。据他说，他也混得不错。我敢说他是个有钱人。他说要买下桑德霍尔斯，也许——或者买个更大的地方。我毫不怀疑他有的是钱，买下整个布林德贝克都绰绰有余！”
 
 ===Original===
 She fell silent again after this comprehensive statement, merely returning brief ayes and noes to the questions showered upon her from every side. Her air of smiling dignity, however, remained intact, and even her blind eyes, moving from one to another eager face, impressed her audience with a sense of truth. And then above the excited chatter there rose Eliza's voice, with the mother-note sounding faintly through the jealous greed.
 
 ===Chinese===
-说完这番全面的声明后，她又沉默了，只是用简短的"是"或"不是"回答从四面八方抛来的问题。然而，她那微笑而尊严的神态依然完好，甚至她那双失明的眼睛，从一张张急切的面孔上扫过，也给听众留下了真实的印象。然后，在激动的喋喋不休声中，伊莱莎的声音升了起来，母亲的音调在嫉妒的贪婪中隐约可闻。
+说完这番全面的声明后，她又沉默了，只是用简短的“是”或“不是”回答从四面八方抛来的问题。然而，她那微笑而尊严的神态依然完好，甚至她那双失明的眼睛，从一张张急切的面孔上扫过，也给听众留下了真实的印象。然后，在激动的喋喋不休声中，伊莱莎的声音升了起来，母亲的音调在嫉妒的贪婪中隐约可闻。
 
 ===Original===
 "Yon's all very fine and large, Sarah, but what about my Jim? Jim's made his pile an' all, I reckon, if Geordie's struck it rich. He's as smart as Geordie, is our Jim, any day o' the week! Hark ye, Sarah! What about my Jim?"
 
 ===Chinese===
-"你说得倒很好听，萨拉，可我的吉姆呢？既然乔迪发了财，我估摸着吉姆也攒了一笔。我们吉姆哪天都不比乔迪差！你听好了，萨拉！我的吉姆呢？"
+“你说得倒很好听，萨拉，可我的吉姆呢？既然乔迪发了财，我估摸着吉姆也攒了一笔。我们吉姆哪天都不比乔迪差！你听好了，萨拉！我的吉姆呢？”
 
 ===Original===
 Quite suddenly Sarah began to tremble, exactly as if the other had struck her a sharp blow. She shrank instantly in her chair, losing at once her dignity and ease. The fine wine of vitality ran out of her as out of a crushed grape, leaving only an empty skin for any malignant foot to stamp into the earth. She tried to speak, but could find no voice brave enough to meet the fierce rain of Eliza's words. A mist other than that of blindness came over her eyes, and with a lost movement she put out a groping, shaking hand. Sally, in a sudden access of pity, gathered it in her own.
@@ -2231,7 +2267,7 @@ She slid her arm round her aunt, and drew her, tottering and trembling, to her f
 "It's overmuch for her, that's what it is," she said kindly, but taking care to avoid her mother's angry glance. "It's knocked her over, coming that sudden, and no wonder, either. Come along, Aunt Sarah, and sit down for a few minutes in the parlour. You'll be as right as a bobbin after you've had a rest."
 
 ===Chinese===
-"她受不住了，就是这样，"她和善地说，但小心避开了母亲愤怒的目光。"来得这么突然，把她打垮了，也难怪。来吧，萨拉姑姑，去客厅坐几分钟。休息一下你就会好起来的。"
+“她受不住了，就是这样，”她和善地说，但小心避开了母亲愤怒的目光。“来得这么突然，把她打垮了，也难怪。来吧，萨拉姑姑，去客厅坐几分钟。休息一下你就会好起来的。”
 
 ===Original===
 She led her to the door, a lithe, upright figure supporting trembling age, and Elliman's eyes followed her, so that for once he was heedless of Mary Phyllis when she spoke. Most of the company, indeed, had fallen into a waiting silence, as if they knew that the act was not yet finished, and that the cue for the curtain still remained to be said. And the instinct that held them breathless was perfectly sound, for in the square of the door Sarah halted herself and turned. Her worn hands gripped her gown on either side, and if May had been there to see her, she would again have had her impression of shrouded flame. She paused for a moment just to be sure of her breath, and then her voice went straight with her blind glance to the point where Eliza sat.
@@ -2243,7 +2279,7 @@ She led her to the door, a lithe, upright figure supporting trembling age, and E
 "Jim's dead, I reckon!" she said, clearly and cruelly… "ay, I doubt he's dead. Geordie'd never be coming without him if he was over sod. You'd best make up your mind, Eliza, as he's dead and gone!"
 
 ===Chinese===
-"吉姆死了，我估摸着！"她清晰而残忍地说……"哎，我怀疑他已经死了。要是他还活着，乔迪绝不会不带他回来。你最好死了这条心，伊莱莎，他已经死了，不在了！"
+“吉姆死了，我估摸着！”她清晰而残忍地说……“哎，我怀疑他已经死了。要是他还活着，乔迪绝不会不带他回来。你最好死了这条心，伊莱莎，他已经死了，不在了！”
 
 ===Original===
 It was the voice of an oracle marking an open grave, of Cassandra, crying her knowledge in Troy streets. It held them all spellbound until she had gone out. Even Eliza was silent for once on her red plush chair.
@@ -2263,13 +2299,15 @@ Each of the brothers Thornthwaite drew a breath of relief as soon as he got outs
 While Sarah sat through her long torment in the kitchen, rising up at last for that great blow which at all events felled her adversary for the time being, Simon was enjoying himself airing his knowledge in the buildings, contradicting his brother on every possible occasion, and ending by feeling as if he actually owned the place. However, the reason of his visit came up at length, as it was bound to do, and his air of expert authority vanished as the position changed. One by one, as he had already done to Mr. Dent, he laid before his brother his difficulties and disappointments, much as a housewife lays out the chickens that some weasel has slain in the night. He wore the same air of disgust at such absurd accumulation of disaster, of incredulity at this overdone effort on the part of an inartistic fate. The story was not new to Will, any more than to the agent, but he listened to it patiently, nevertheless. He knew from experience that, unless you allow a man to recapitulate his woes, you cannot get him to the point from which a new effort may be made. He may seem to be following you along the fresh path which you are marking out, but in reality he will be looking back at the missed milestones of the past. And there were so many milestones in Simon’s case—so many behind him, and so few to come. After all, it could only be a short road and a bare into which even the kindest brotherly love had power to set his feet.
 
 ===Chinese===
-当萨拉（Sarah）在厨房里忍受着漫长的煎熬，最后终于站起身给予那致命一击、至少暂时击倒了对手时，西蒙（Simon）正在牛棚里得意洋洋地卖弄着自己的学问，一有机会就反驳哥哥，末了竟觉得这地方仿佛真归他所有了。不过，他此行的缘由终究还是被提起了——这是不可避免的——随着话题的转变，他那副专家权威的派头也消失了。他像之前对丹特先生（Mr. Dent）做的那样，一个接一个地向弟弟诉说自己的困境与失意，活像一个家庭主妇把夜里被鼬鼠咬死的鸡一只只摆出来。他脸上带着同样厌恶的神情，对这荒唐累积的灾难感到难以置信，对这命运之神过于刻意的刁难感到不可思议。这个故事威尔并不陌生，对代理人也一样，但他还是耐心地听着。经验告诉他，除非让一个人把他的苦水倒个干净，否则你无法把他引向重新开始的起点。他可能看似正沿着你标示的新路前行，实际上却在频频回望过去那些错过的路标。而在西蒙的案例中，路标是如此之多——身后的那么多，前方的却寥寥无几。说到底，这只能是一段短暂而荒凉的路途，即便是最仁慈的手足之情，也无力将他引向远方。
+
+当萨拉（Sarah）在厨房里忍受着漫长的煎熬，最后终于站起身给予那致命一击、至少暂时击倒了对手时，西蒙（Simon）正在牛棚里得意洋洋地卖弄着自己的学问，一有机会就反驳弟弟，末了竟觉得这地方仿佛真归他所有了。不过，他此行的缘由终究还是被提起了——这是不可避免的——随着话题的转变，他那副专家权威的派头也消失了。他像之前对丹特先生（Mr. Dent）做的那样，一个接一个地向弟弟诉说自己的困境与失意，活像一个家庭主妇把夜里被鼬鼠咬死的鸡一只只摆出来。他脸上带着同样厌恶的神情，对这荒唐累积的灾难感到难以置信，对这命运之神过于刻意的刁难感到不可思议。这个故事威尔并不陌生，对代理人也一样，但他还是耐心地听着。经验告诉他，除非让一个人把他的苦水倒个干净，否则你无法把他引向重新开始的起点。他可能看似正沿着你标示的新路前行，实际上却在频频回望过去那些错过的路标。而在西蒙的案例中，路标是如此之多——身后的那么多，前方的却寥寥无几。说到底，这只能是一段短暂而荒凉的路途，即便是最仁慈的手足之情，也无力将他引向远方。
 
 ===Original===
 So for the second time that day Simon lived his long chapter of accidents over again, his voice, by turns emphatic and indignant or monotonous and resigned, falling like slanting rain over the unheeding audience of the cattle. Will, listening and nodding and revolving the question of ways and means, had yet always a slice of attention for his immediate belongings. His eye, casual yet never careless, wandered over the warm roan and brown and creamy backs between the clean stone slabs which Simon had advocated in place of the ancient wooden stalls. The herd was indoors for the winter, but had not yet lost its summer freshness, and he had sufficient cause for pride in the straight-backed, clean-horned stuff, with its obvious gentle breeding and beautiful feminine lines. That part of his mind not given to his brother was running over a string of names, seeing in every animal a host of others whose characteristics had gone to its creation, and building upon them the stuff of the generations still to come—turning over, in fact, that store of knowledge of past history and patient prophecy for the future which gives the study of breeding at once its dignity and its fascination. At the far end of the shippon, where the calf-pens were, he could see the soft bundles of calves, with soft eyes and twitching ears, in which always the last word in the faith of the stock-breeder was being either proved or forsworn. The daylight still dropping through skylights and windows seemed to enter through frosted glass, dimmed as it was by the warm cloud of breathing as well as the mist that lined the sky beyond. A bird flew in at intervals through the flung-back swinging panes, and perched for a bar of song on the big crossbeells supporting the pointed roof. A robin walked pertly but daintily down the central aisle, a brave little spot of colour on the concrete grey, pecking as it went at the scattered corn under the monster-noses thrust between the rails. Simon leaned against a somnolent white cow, with an arm flung lengthways down her back, his other hand fretting the ground with the worn remnant of a crooked stick. Will’s dog, a bushy, silvered thing, whose every strong grey hair seemed separately alive, curled itself, with an eye on the robin, at its master’s feet.
 
 ===Chinese===
-于是，西蒙（Simon）在这一天里第二次重述他那漫长的不幸篇章，他的声音时而激昂愤慨，时而单调顺从，像斜织的雨丝般落在对这一切充耳不闻的牛群身上。威尔（Will）一边听着、点着头、盘算着各种法子和手段，一边总分出一缕注意力照看着自家的产业。他那随意却从不粗心的目光，扫过干净的石板之间那些温暖的棕红、深褐与乳白色的牛背——那些石板是西蒙主张用来取代旧式木制畜栏的。牛群已为过冬被赶进棚内，但尚未失去夏日的鲜活气息，威尔完全有理由为这些腰背挺直、犄角光洁的牲畜感到骄傲，它们血统优良，线条柔美如女性。他分给弟弟之外的那部分心思，此刻正掠过一连串名字，在每一头牲畜身上看到无数曾贡献了其特征的先辈，并以此为基础构筑未来世代的蓝图——实际上，他是在翻阅那关于过去历史的知识储备与对未来耐心的预言，正是这种储备与预言赋予了育种研究以尊严与魅力。在牛棚的尽头，也就是牛犊栏所在的地方，他能看到那一团团柔软的小牛，眼睛温顺，耳朵不时抽动，育种者的信念之最终论断总是在它们身上得到验证或被推翻。透过天窗和窗户洒下的日光仿佛穿过磨砂玻璃一般昏暗，既被呼吸形成的温暖雾气所遮蔽，也被远处天际的薄雾所笼罩。一只鸟儿不时从敞开的活动窗页飞入，停在支撑着尖顶的大横梁上，唱一小节歌。一只知更鸟（robin）神气活现却又优雅地沿着中央过道走来，在水泥灰的地面上留下一抹勇敢的小亮色，边走边啄食那些从栏杆间伸出的巨兽鼻子底下散落的谷粒。西蒙靠在一头昏昏欲睡的白牛身上，一条胳膊长长地搭在它的背上，另一只手用一截弯曲磨损的残杖在地上划拉。威尔的狗，一只毛发蓬松、毛色银灰的家伙，每一根粗壮的灰毛似乎都各自有生命，蜷伏在主人脚边，眼睛盯着那只知更鸟。
+
+于是，西蒙（Simon）在这一天里第二次重述他那漫长的不幸篇章，他的声音时而激昂愤慨，时而单调顺从，像斜织的雨丝般落在对这一切充耳不闻的牛群身上。威尔（Will）一边听着、点着头、盘算着各种法子和手段，一边总分出一缕注意力照看着自家的产业。他那随意却从不粗心的目光，扫过干净的石板之间那些温暖的棕红、深褐与乳白色的牛背——那些石板是西蒙主张用来取代旧式木制畜栏的。牛群已为过冬被赶进棚内，但尚未失去夏日的鲜活气息，威尔完全有理由为这些腰背挺直、犄角光洁的牲畜感到骄傲，它们血统优良，线条柔美如女性。他分给哥哥之外的那部分心思，此刻正掠过一连串名字，在每一头牲畜身上看到无数曾贡献了其特征的先辈，并以此为基础构筑未来世代的蓝图——实际上，他是在翻阅那关于过去历史的知识储备与对未来耐心的预言，正是这种储备与预言赋予了育种研究以尊严与魅力。在牛棚的尽头，也就是牛犊栏所在的地方，他能看到那一团团柔软的小牛，眼睛温顺，耳朵不时抽动，育种者的信念之最终论断总是在它们身上得到验证或被推翻。透过天窗和窗户洒下的日光仿佛穿过磨砂玻璃一般昏暗，既被呼吸形成的温暖雾气所遮蔽，也被远处天际的薄雾所笼罩。一只鸟儿不时从敞开的活动窗页飞入，停在支撑着尖顶的大横梁上，唱一小节歌。一只知更鸟（robin）神气活现却又优雅地沿着中央过道走来，在水泥灰的地面上留下一抹勇敢的小亮色，边走边啄食那些从栏杆间伸出的巨兽鼻子底下散落的谷粒。西蒙靠在一头昏昏欲睡的白牛身上，一条胳膊长长地搭在它的背上，另一只手用一截弯曲磨损的残杖在地上划拉。威尔的狗，一只毛发蓬松、毛色银灰的家伙，每一根粗壮的灰毛似乎都各自有生命，蜷伏在主人脚边，眼睛盯着那只知更鸟。
 
 ===Original===
 He roused himself to greater attention when Simon reached the account of his interview with Mr. Dent. Accustomed as he was to more or less traditional behaviour under the traditional circumstances which govern such lives as his, he fastened at once on the puzzling attitude of the agent.
@@ -2287,19 +2325,20 @@ Simon poked the flags harder than ever, and from injured dignity sank to sulks. 
 “I’ll have to get a job o’ some sort, I reckon, to keep us going. I’m over old for most folk, but I could happen do odds and ends—fetching milk and siding up, and a bit o’ gardening and suchlike. The trouble is the missis won’t be able to do for herself before so long. The doctor tellt her today she was going blind.”
 
 ===Chinese===
+
 当西蒙（Simon）讲到他与丹特先生（Mr. Dent）会面的经历时，威尔（Will）打起精神，更加专注起来。尽管他已习惯于在那些左右着他们这种人生活的传统环境下，人们多少遵循着传统的行事方式，但他立刻注意到了代理人那令人费解的态度。
 
 “丹特先生到底在想什么，这可真把我搞糊涂了，”他若有所思地说道。“你一旦决定要走，就没道理让你这么拖着。依我看，干脆利落地把事情了结才是正理。丹特先生这么做，也不像他一贯的作风。真纳闷他干嘛这么古怪？”
 
 西蒙靠在牛身上，脸上带着最初那种受了委屈的尊严。
 
-“不，我不知道，真的，但他实在古怪（terble queer）得很！你可能会以为他病了或者怎么了，但他好像没什么事。说起来，他看上去精神得很，兴高采烈的！你简直会以为他得了一大笔遗产，或者是得了国王的冠冕！”
+“不，我不知道，真的，但他实在古怪得很！你可能会以为他病了或者怎么了，但他好像没什么事。说起来，他看上去精神得很，兴高采烈的！你简直会以为他得了一大笔遗产，或者是得了国王的冠冕！”
 
 “兴许是什么私事，”威尔说，“跟你一点关系也没有。……你离开农场后打算怎么办？”
 
 西蒙比以往更用力地戳着地砖，从受伤的尊严陷入了闷闷不乐。他胳膊突然一使劲，惊动了那头昏睡的牛，它猛地尥了个蹶子。他开口时语气阴沉，眼睛躲开了威尔的目光。
 
-“我想我得找点活儿干，好歹养家糊口。我年纪大了，大多数人不会雇我，但我兴许能干些零活——送牛奶、搬搬抬抬，还有点园艺什么的。麻烦的是，我那口子（missis）用不了多久就没法自己料理了。医生今天告诉她，她快瞎了。”
+“我想我得找点活儿干，好歹养家糊口。我年纪大了，大多数人不会雇我，但我兴许能干些零活——送牛奶、搬搬抬抬，还有点园艺什么的。麻烦的是，我那口子用不了多久就没法自己料理了。医生今天告诉她，她快瞎了。”
 
 ===Original===
 His brother’s face filled at once with sympathy and dismay. In that forbidden compartment of his mind where he sometimes ventured to criticise his wife, he saw in a flash how she would take the news. This latest trouble of Sarah’s would indeed be the summit of Eliza’s triumph. Poverty Sarah had withstood; blindness she might have mastered, given time; but poverty and blindness combined would deliver her finally into the enemy’s hand.
@@ -2315,13 +2354,14 @@ His brother’s face filled at once with sympathy and dismay. In that forbidden 
 “She’s no call, I’m sure, to be proud with me!” Will’s voice was almost hot. “I’ve always been ready any time to stand her friend. Anyway, there’s the offer, and she can take it or leave it as best suits her. If she changes her mind after a while, she won’t find as I’ve altered mine.... But there’s no sense in your taking a job and leaving a blind woman to fend for herself. There’s nowt for it but Sarah’ll have to come to us.”
 
 ===Chinese===
-他弟弟的脸上立刻充满了同情和惊愕。在他那偶尔才敢用来批评妻子的思想禁区里，他一下子就想到伊莱莎（Eliza）会如何对待这个消息。萨拉（Sarah）这最新的麻烦，确实将是伊莱莎胜利的顶点。贫穷萨拉已经忍受过；失明假以时可也许还能克服；但贫穷与失明若同时降临，她终将被彻底交到敌人手中。
+
+他弟弟的脸上立刻充满了同情和惊愕。在他那偶尔才敢用来批评妻子的思想禁区里，他一下子就想到伊莱莎（Eliza）会如何对待这个消息。萨拉（Sarah）这最新的麻烦，确实将是伊莱莎胜利的顶点。贫穷萨拉已经忍受过；失明假以时日也许还能克服；但贫穷与失明若同时降临，她终将被彻底交到敌人手中。
 
 “我从没想过会这么糟，”他怜悯地低语道。“这可是桩糟糕事啊！……医生没说有什么办法能治吗？”
 
 “是说了些什么手术的事，但没下文了，”西蒙（Simon）说。“他们想的那些花头，萨拉可吃不消。”
 
-“如果是要钱，你不必为这个操心（fash）……”见西蒙摇头，他更急切地补充道，“我要是为你这种事还心疼钱（brass），那才叫古怪呢！”
+“如果是要钱，你不必为这个操心……”见西蒙摇头，他更急切地补充道，“我要是为你这种事还心疼钱，那才叫古怪呢！”
 
 “你真是太好了，”西蒙感激地说，“可没用。萨拉就是那么骄傲，她绝不会同意。我疑心她是打算听之任之了。”
 
@@ -2335,11 +2375,12 @@ Simon laughed when he said that, a grim, mirthless laugh which made the dog open
 “It’s my own spot, I reckon!” Will spoke with unusual force. “I can do as suits me, I suppose. T’lasses hasn’t that much to do they can’t see to a blind body, and as for room and suchlike, there’ll be plenty soon. Young Battersby’s made it up with our Em, and it’s more than time yon Elliman Wilkinson was thinking o’ getting wed. He’s been going with our Sally a terble long while, though he and Mary Phyllis seem mighty throng just now. Anyway, there’ll be a corner for Sarah right enough—ay, and for you an’ all.”
 
 ===Chinese===
+
 西蒙（Simon）听了这话笑了，一种冷酷、毫无欢意的笑，引得那只没睡的狗睁开眼睛，探究地瞥了他一眼。
 
-“不，不，威尔（Will）老弟！你真是太好了，但那样不行。家里搁着她们俩，你可有好日子过了，真是的！再说了，你那位夫人（missis）是绝不会同意这种事的，所以这事儿没商量。”
+“不，不，威尔老弟！你真是太好了，但那样不行。家里搁着她们俩，你可有好日子过了，真是的！再说了，你那位夫人是绝不会同意这种事的，所以这事儿没商量。”
 
-“这是我自己的地盘，我想！”威尔异乎寻常地用力说道。“我想怎么做就怎么做，应该吧。丫头们（lasses）又不忙得不可开交，照顾个瞎眼人总能行。至于住处什么的，很快就有的是地方。小巴特斯比（Young Battersby）跟咱们的埃姆（Em）和好了，那个埃利曼·威尔金森（Elliman Wilkinson）也早该想着结婚了。他跟咱们的萨莉（Sally）交往（going with）有好长一阵子了，虽然他跟玛丽·菲利斯（Mary Phyllis）眼下好像挺忙（throng）的。总之，给萨拉（Sarah）留个位置是肯定没问题的——对，也给你留一个。”
+“这是我自己的地盘，我想！”威尔异乎寻常地用力说道。“我想怎么做就怎么做，应该吧。丫头们又不忙得不可开交，照顾个瞎眼人总能行。至于住处什么的，很快就有的是地方。小巴特斯比跟咱们的埃姆（Em）和好了，那个埃利曼·威尔金森也早该想着结婚了。他跟咱们的萨莉交往有好长一阵子了，虽然他跟玛丽·菲利斯（Mary Phyllis）眼下好像走得很近。总之，给萨拉（Sarah）留个位置是肯定没问题的——对，也给你留一个。”
 
 ===Original===
 But Simon shook his head again, and stood up straight and took his arm off the back of the cow.
@@ -2377,13 +2418,14 @@ They’ve always a deal to say, so what’s the odds? As for younger and older, 
 Simon was busy shaking his head and saying he wasn’t worth it and that he was over old, but all the time he was listening with interest and even pleasure to Will’s talk. Milking had now begun, and already, as the levers swung back and forwards over the cattle’s heads, he found himself looking about the shippon with a possessive eye. Even in these few moments, life had taken a turn for the Thornthwaite of the desolate marsh farm. Already his back felt straighter, his eye brighter, his brain more alive. The drawbacks of the proposed position began to recede before the many advantages it had to offer. It was true, of course, that he would be his brother’s hired man, but it was equally true that he was the master’s brother, too. To all intents and purposes he would be master himself—that is to say, when Eliza wasn’t about! Will’s cottages were good, like everything else of Will’s, and the lasses could see to Sarah, as he said. For himself there would be the constant interest and stimulant of a big farm, as well as the mental relief of a steady weekly wage. He felt almost excited about it as they crossed the yard, making for Taylor’s cottage over the road. He tried not to think of what Sarah might say when she heard the news, still less of what Mrs. Will would most certainly say. He felt equal to both of them in his present spirited mood, and even tried to convince himself that in time they would make friends.
 
 ===Chinese===
+
 但西蒙（Simon）又摇了摇头，站直身子，把胳膊从牛背上拿开。
 
-“我担心会闹出人命的，”他相当直白地说，这次他没有笑。“那两个女人之间积怨太深，只有死才能化解。不，我非常感谢你，威尔（Will），但那匹马不会拉套（yon horse won’t pull）……”
+“我担心会闹出人命的，”他相当直白地说，这次他没有笑。“那两个女人之间积怨太深，只有死才能化解。不，我非常感谢你，威尔（Will），但那匹马不会拉套……”
 
-“我必须找份工作，就这样，”在威尔能再次开口前，他快速地接着说，“找个地方，我出门时邻居们能照看一下我那口子（missis）。我再去见见代理人（t’agent），跟他好好说说我是一定要走的，如果你听说有什么合适的事，或许能告诉我？”
+“我必须找份工作，就这样，”在威尔能再次开口前，他快速地接着说，“找个地方，我出门时邻居们能照看一下我那口子（missis）。我再去见见代理人，跟他好好说说我是一定要走的，如果你听说有什么合适的事，或许能告诉我？”
 
-威尔点了点头，但没来得及回答，因为脚步声近了，两人静静地站着等待，直到牛倌（cowman）出现在门口。一看到他们的仆人提着泔水（swill）出现，牛群立刻发出饥饿的深沉交响。那幅原本静谧得仿佛画在墙上的画面，骤然间陷入一片摇摆、哞叫的牲畜的混乱之中。巨大的头颅挣拽着轭具，巨大的眼睛恳求着、翻滚着。抱怨与渴望的宏亮管风琴般的音符交织碰撞，随着那人从一栏走到另一栏，渐渐化为满足的寂静。威尔在他从远处的门出去时朝他身后甩了甩头，说他也很快就要离开了。
+威尔点了点头，但没来得及回答，因为脚步声近了，两人静静地站着等待，直到牛倌出现在门口。一看到他们的仆人提着饲料出现，牛群立刻发出饥饿的深沉交响。那幅原本静谧得仿佛画在墙上的画面，骤然间陷入一片摇摆、哞叫的牲畜的混乱之中。巨大的头颅挣拽着轭具，巨大的眼睛恳求着、翻滚着。抱怨与渴望的宏亮管风琴般的音符交织碰撞，随着那人从一栏走到另一栏，渐渐化为满足的寂静。威尔在他从远处的门出去时朝他身后甩了甩头，说他也很快就要离开了。
 
 “呃？你说泰勒（Taylor）？”西蒙瞪大了眼睛，因为这人已在布林德贝克（Blindbeck）干了好些年了。“出什么事了？”
 
@@ -2391,7 +2433,7 @@ Simon was busy shaking his head and saying he wasn’t worth it and that he was 
 
 西蒙又开始用他那根旧棍子猛烈地戳着地。“你心里八成已经有人选了吧？”他问道。“想要这差事的人多得很。”
 
-“哦，是啊，但教人熟悉你的套路（ways）可是件累人的事。”他瞥了弟弟一眼，然后羞涩地移开目光。“西蒙，如果你真想要个差事，自己干有什么不好？”
+“哦，是啊，但教人熟悉你的门道可是件累人的事。”他瞥了弟弟一眼，然后羞涩地移开目光。“西蒙，如果你真想要个差事，自己干有什么不好？”
 
 一阵痛苦的红晕涌上西蒙那别过去的脸庞。他胡乱地戳着，结果戳到了那只狗，它不满地狺狺低吼着爬了起来。
 
@@ -2401,15 +2443,15 @@ Simon was busy shaking his head and saying he wasn’t worth it and that he was 
 
 “我太老了，”西蒙再次提出异议，“而且干不动了。我值不了那份工钱。”
 
-“我们这儿人手够得很，”威尔说。“光是让你在身边就值了。简直跟请了个兽医（vet）驻场差不多！”他开玩笑地补充道，想哄他答应。“说实话，我自己会非常高兴的，”他接着说，脸色又变得严肃，略带惆怅。“有时候我真渴望跟自己的人聊聊（have a crack）。说到底，女人终究是女人，而小伙子们（lads）总觉得他们比老爹懂得多……好吧，你考虑考虑再告诉我，”他用失望的语气结束道。
+“我们这儿人手够得很，”威尔说。“光是让你在身边就值了。简直跟请了个兽医驻场差不多！”他开玩笑地补充道，想哄他答应。“说实话，我自己会非常高兴的，”他接着说，脸色又变得严肃，略带惆怅。“有时候我真渴望跟自己的人聊聊。说到底，女人终究是女人，而小伙子们总觉得他们比老爹懂得多……好吧，你考虑考虑再告诉我，”他用失望的语气结束道。
 
 西蒙又戳了一会儿地，还成功地戳到了牛和狗。他一边卖力地刮着地砖，一边与自己的骄傲激烈交战。血缘的牵绊拉着他，这兴旺地方的整个氛围也拉着他。他内心知道，他从未像和弟弟在一起时那么快乐，从未像在威尔（Will）的牛棚里说教时那么像个好人。至于骄傲，那迟早得抛到脑后；说真的，即使到现在，谁又能说他还有什么权利骄傲呢？最终，他一时冲动，猛地抬起头，下了决心。
 
-“我受够了想来想去，多谢了。威尔，这差事我非常乐意接受，这是实话……”然而，他立刻又缩了回去，重新开始戳地。“不过我想，人们会说三道四的，”他苦涩地补充道，“当他们听说我给我弟弟当雇工（hired man）！”
+“我受够了想来想去，多谢了。威尔，这差事我非常乐意接受，这是实话……”然而，他立刻又缩了回去，重新开始戳地。“不过我想，人们会说三道四的，”他苦涩地补充道，“当他们听说我给我弟弟当雇工！”
 
-“他们总是有说不完的闲话，那有什么关系？至于弟弟和哥哥，等你上了年纪，也就没多大分别了……路对面有间不错的农舍，”他急切地继续说，在西蒙打退堂鼓前先抛出条件。“离牲口棚近，还有个园子和果园。丫头们（lasses）好照看萨拉（Sarah），你想，要是离得那么近。园子里有莓子灌木（berry-bushes）还有不少别的……”
+“他们总是有说不完的闲话，那有什么关系？至于弟弟和哥哥，等你上了年纪，也就没多大分别了……路对面有间不错的农舍，”他急切地继续说，在西蒙打退堂鼓前先抛出条件。“离牲口棚近，还有个园子和果园。丫头们好照看萨拉，你想，要是离得那么近。园子里有莓果丛还有不少别的……”
 
-西蒙忙着摇头，说自己不值得、太老了，但自始至终都饶有兴致甚至愉悦地听着威尔的话。挤奶现在已经开始了，当杠杆在牛群头顶来回摆动时，他已经不由自主地用一种主人的眼光打量着牛棚。即便在这短短片刻，对于那荒凉沼泽农场（marsh farm）的索恩思韦特（Thornthwaite）家的人来说，生活已然转向。他的腰杆似乎挺得更直了，眼睛更亮了，头脑也更活跃了。拟议职位的种种弊端在众多优势面前开始退却。当然，他将成为弟弟的雇工，但同样真实的是，他也是主人的哥哥。实际上，他几乎就是主人——也就是说，当伊莱莎（Eliza）不在的时候！威尔的农舍很好，威尔的一切都很好，丫头们也能照看萨拉，正如他所说的。对他自己而言，一个大农场带来的持续兴趣与激励，以及固定周薪带来的精神宽慰，都将是实实在在的。当他们穿过院子，朝路对面泰勒（Taylor）的农舍走去时，他几乎为此感到兴奋起来。他努力不去想萨拉听到消息后会说什么，更不去想威尔夫人（Mrs. Will）毫无疑问会说的话。在当下这精神抖擞的心境里，他觉得自己能应付她们俩，甚至试图说服自己，假以时日她们会成为朋友。
+西蒙忙着摇头，说自己不值得、太老了，但自始至终都饶有兴致甚至愉悦地听着威尔的话。挤奶现在已经开始了，当杠杆在牛群头顶来回摆动时，他已经不由自主地用一种主人的眼光打量着牛棚。即便在这短短片刻，对于那荒凉沼泽农场的索恩思韦特家的人来说，生活已然转向。他的腰杆似乎挺得更直了，眼睛更亮了，头脑也更活跃了。拟议职位的种种弊端在众多优势面前开始退却。当然，他将成为弟弟的雇工，但同样真实的是，他也是主人的哥哥。实际上，他几乎就是主人——也就是说，当伊莱莎（Eliza）不在的时候！威尔的农舍很好，威尔的一切都很好，丫头们也能照看萨拉，正如他所说的。对他自己而言，一个大农场带来的持续兴趣与激励，以及固定周薪带来的精神宽慰，都将是实实在在的。当他们穿过院子，朝路对面泰勒（Taylor）的农舍走去时，他几乎为此感到兴奋起来。他努力不去想萨拉听到消息后会说什么，更不去想威尔夫人（Mrs. Will）毫无疑问会说的话。在当下这精神抖擞的心境里，他觉得自己能应付她们俩，甚至试图说服自己，假以时日她们会成为朋友。
 
 ===Original===
 As they stood looking at Taylor’s cottage and Taylor’s gooseberry bushes and canes, Will suddenly asked his brother whether there was any news of Geordie. And Simon, when he had given the old answer that there was no news that was worth crossing the road to hear, turned his face away in the direction of Taylor’s hens, and enquired whether there was any news of Jim.
@@ -2423,17 +2465,18 @@ Will raised himself from the wall, and watched him, too.
 “Ay, but I’d nobbut the one eldest son!” was all he said.
 
 ===Chinese===
-当他们站在那里望着泰勒（Taylor）的农舍、醋栗丛（gooseberry bushes）和藤架（canes）时，威尔（Will）突然问弟弟有没有乔迪（Geordie）的消息。西蒙（Simon）给了那个老答案——没什么值得过路来听的消息——之后，把脸转向泰勒家母鸡的方向，问道有没有吉姆（Jim）的消息。
 
-“已经好些年没消息了，”威尔靠在墙上，忧伤地答道。“伊莱莎（Eliza）给他写了封信，让他很恼火（put his back up），自那以后他就再没给我们寄过一行字。他一向看重你和你夫人（missis）远胜过我们。可怜的孩子，要是他肯让我帮忙，我本该做他的朋友的，可他总觉得我也跟他作对（agen him）。”
+当他们站在那里望着泰勒（Taylor）的农舍、醋栗丛和树莓藤架时，威尔突然问哥哥有没有乔迪的消息。西蒙（Simon）给了那个老答案——没什么值得过路来听的消息——之后，把脸转向泰勒家母鸡的方向，问道有没有吉姆（Jim）的消息。
+
+“已经好些年没消息了，”威尔靠在墙上，忧伤地答道。“伊莱莎（Eliza）给他写了封信，让他很恼火，自那以后他就再没给我们寄过一行字。他一向看重你和你夫人远胜过我们。可怜的孩子，要是他肯让我帮忙，我本该做他的朋友的，可他总觉得我也跟他作对。”
 
 两人沉默了一会儿，然后——“唉，好吧，你这儿有大把的人能填补他的位置！”西蒙叹息道，看着一个体格健壮的小伙子吹着口哨、摇摇晃晃地穿过院子。
 
 威尔也从墙上直起身，看着他。
 
-“是啊，可我只有那一个长子（eldest son）！”他只说了这一句。
+“是啊，可我只有那一个长子！”他只说了这一句。
 
-### V
+### V / V
 
 ===Original===
 Sally led her aunt to the grand but unused parlour in which so many expensive and handsome things were doomed to spend their lives. There was a piano, of course, which none of the Blindbeck folk knew how to play, in spite of Eliza's conviction that the gift was included in the price. A Chippendale bookcase made a prison for strange books never opened and never named, and the shut doors of a cabinet kept watch and ward over some lovely china and glass. There was a satinwood table with a velvet sheen, whose polished mirror never reflected a laughing human face. There was an American rocking-chair, poised like a floating bird, with cushions filled with the finest down ever drawn from an heirloom of a featherbed. Sarah would not have taken the rocking-chair, as a rule; she would have thought herself either too humble or too proud. But today she went to it as a matter of course, because of the false pomp that she had drawn to herself like a stolen royal robe. With a sigh of relief that was half physical and half mental, she let herself gently down, dropped her rusty bonnet against the silk, and peacefully closed her eyes.
@@ -2456,14 +2499,15 @@ Sarah's lids quivered a little, and then tightened over her eyes.
 "Ay. True enough."
 
 ===Chinese===
-"您太累了吧，萨拉姑妈？"她又问了一遍，因为找不到更好的话来说。她说得颇为胆怯，仿佛意识到这些话只是拂过了底下更深的事物。
+
+“您太累了吧，萨拉姑妈？”她又问了一遍，因为找不到更好的话来说。她说得颇为胆怯，仿佛意识到这些话只是拂过了底下更深的事物。
 萨拉没有睁开眼睛就回答了她。
-"是啊（Ay），孩子（lass）。就一点点。"
-"您最好在这里安静地待到西蒙姑父套好车。要是您想打个盹，我保证没人来打扰您。我本来想给您倒一杯黄花九轮草酒（cowslip wine），但钥匙在妈妈那儿。"
-"不（Nay），我不需要那个（nowt），谢谢你，"萨拉说。"我会没事的。"她心满意足地抬起双手，叠放在腿上。"也许（Likely）我会像你说的那样打个盹儿。"
-"那好吧，那我最好还是回去。"她现在果断地动了身，但手放在门闩上时又停了下来。"萨拉姑妈，"她颇为气喘地问道，"关于乔迪（Geordie）表哥的事，都是真的吗？"
+“是啊，孩子。就一点点。”
+“您最好在这里安静地待到西蒙姑父套好车。要是您想打个盹，我保证没人来打扰您。我本来想给您倒一杯黄花九轮草酒（cowslip wine），但钥匙在妈妈那儿。”
+“不，我不需要那个，谢谢你，”萨拉说。“我会没事的。”她心满意足地抬起双手，叠放在腿上。“也许我会像你说的那样打个盹儿。”
+“那好吧，那我最好还是回去。”她现在果断地动了身，但手放在门闩上时又停了下来。“萨拉姑妈，”她颇为气喘地问道，“关于乔迪（Geordie）表哥的事，都是真的吗？”
 萨拉的眼皮微微颤了颤，然后紧紧地闭上了。
-"是啊。千真万确。"
+“是啊。千真万确。”
 
 ===Original===
 "It's grand news, if it is!… I'm right glad about it, I'm sure! I've always thought it hard lines, him going off like that. And you said he'd done well for himself, didn't you, Aunt Sarah?… Eh, but I wish Elliman could make some brass an' all!"
@@ -2472,12 +2516,14 @@ Sarah's lids quivered a little, and then tightened over her eyes.
 "Ay, we all on us want that," Sarah said, with a grim smile. "But it's only another fancy name for the whole world!"
 
 ===Chinese===
-"那真是天大的好消息！……我真的替他高兴，我保证！我一直觉得他那样走掉太委屈了。而且您说他自己干得不错，是吧，萨拉姑妈？……唉，但愿埃利曼（Elliman）也能赚点铜板（brass）就好了！"
-"铜板有好大的力道。"这话仿佛是从那张面具般的脸后面自己蹦出来的。"人们说铜板不意味着幸福，但它意味着力量。就算别的什么都不是，它也是一根敲打别人的棍子。"
-"我可不想敲打谁，我保证！"萨莉笑了，虽然笑声里带着泪水。"我只想要属于我自己的那份。"
-"是啊（Ay），我们所有人都想要那个，"萨拉说，带着一个冷酷的微笑。"但那不过是整个世界的另一个花名罢了！"
 
-— —
+“那真是天大的好消息！……我真的替他高兴，我保证！我一直觉得他那样走掉太委屈了。而且您说他自己干得不错，是吧，萨拉姑妈？……唉，但愿埃利曼（Elliman）也能赚点钱就好了！”
+
+“钱这东西有好大的力道。”这话仿佛是从那张面具般的脸后面自己蹦出来的。“人们说钱不意味着幸福，但它意味着力量。就算别的什么都不是，它也是一根敲打别人的棍子。”
+
+“我可不想敲打谁，我保证！”萨莉笑了，虽然笑声里带着泪水。“我只想要属于我自己的那份。”
+
+“是啊，我们所有人都想要那个，”萨拉说，带着一个冷酷的微笑。“但那不过是整个世界的另一个花名罢了！”
 
 ===Original===
 She sat still for some time after the girl had gone out, as if she were afraid that she might betray herself before she was actually alone. Presently, however, she began to rock gently to and fro, still keeping her hands folded and her eyes closed. The good chair moved easily without creak or jar, and the good cushions adapted themselves to every demand of her weary bones. Geordie should buy her a chair like this, she told herself as she rocked, still maintaining the wonderful fiction even to herself. She would have cushions, too, of the very best, covered with silk and cool to a tired cheek. A footstool, also, ample and well stuffed, and exactly the right height for a pair of aching feet.
@@ -2517,7 +2563,7 @@ She smoothed her hands on the arms of the precious chair, and reached out and sm
 她拥有了这片刻未被仇恨亵渎的纯净美好，乔迪（Geordie）的面容在金色的薄雾中浮现在她眼前。随后，她那伸向梦境中丝绸与亚麻的手，猛然触碰到了凄凉现实中补丁累累、磨得露线的哔叽粗布。梦境在她四周霍然撕裂，将她重新抛回这个丑陋冰冷的人世。她刚才甚至把自己的失明都忘到了脑后，因为在梦中她从不曾眼瞎。如今指尖下粗糙的补丁触感，勾起了在烛光下彻夜缝补的漫长岁月——正是那无休无止的辛劳剥夺了她的视力。她再也不能在烛光下缝补了，而连失去这份苦工，此刻在她心头也成了一种平添的哀痛；因为凡是女人都懂得，在这桩苦活以及所有类似的劳作里，都倾注着对未来的期盼，又在日后重新化作往昔岁月的精魂……萨拉知道，自己的手渴望摸到缝衣针，正如水手的手渴望握住舵轮、残废的骑手渴望触到平整的缰绳一样焦灼。她心中还猛然升起一阵绝望的怒火，冲着那个将来替西蒙（Simon）缝补衣衫的女人而去。至于乔迪的衣服，她深知自己哪怕从任何生人手里生抢也会夺回来，但既然世上根本没有乔迪，她便无须去想了。这场梦境，不过是被逼入绝境的苦命人以孤注一掷的谎言作为最后避难所的一场自欺欺人罢了。然而那份甘美依旧余香袅袅，守护着她内心的平静，宛如走过花园后残存的最后一缕芬芳，抑或暮色群山上升起的最后一抹余晖。
 她用双手抚摩着这把珍贵摇椅的扶手，又伸出手去轻抚桌面上光滑如缎的木纹。幽暗中，那架沉稳的钢琴隐隐浮现，恰似一座装殓着千百支歌曲的花梨木棺椁。脚下的地毯踩上去既富有弹性，又深邃柔软。屋里陈设着各式摆件，既有上等好货，也有不值钱的破烂，全是指向伊莱莎（Eliza）那颗怪异灵魂之癖好的零碎玩艺。然而在熬过了这么多年之后，只消这一次，哪怕坐拥万贯家财，伊莱莎的灵魂也终将痛苦万状。回到厨房里，她必定正咬牙切齿地咽下一桩事实：归家的是萨拉的儿子，他带着花不完的万贯家资归来，带着挥金如土的豪迈与气派归来。当然，真相大白之时，她必定会勒索偿还，但哪怕连最后一分一厘都索还回去，也休想再把这一个钟头夺回去了。至少在眼下这一个钟头里，该由她来忍受折磨，而该由萨拉君临天下。至少在这一个钟头里，命运那沉重倾斜的赌桌，已经被彻底掀翻了过来。
 
-### VI
+### VI / VI
 
 ===Original===
 That which had been the terrible Eliza sat still for a long moment after Sarah had gone out. There was silence about the table until Elliman Wilkinson took upon himself to speak.
@@ -2525,9 +2571,10 @@ That which had been the terrible Eliza sat still for a long moment after Sarah h
 "But Jim's never your son, Cousin Eliza?" he exclaimed, puzzled, rushing in where not only angels would have feared to tread, but where the opposite host also would have taken care to keep their distance. "It's very stupid of me, of course, but I've always made sure that Geordie-an'-Jim were twins."
 
 ===Chinese===
-萨拉出去之后，那个可怕的伊莱莎（Eliza）一动不动地坐了好一阵。桌边一片寂静，直到埃利曼·威尔金森（Elliman Wilkinson）自告奋勇开了口。
 
-"可吉姆（Jim）不是你儿子吧，伊莱莎表姐？"他困惑地大声问道，一头扎进了连天使都不敢涉足、连对面阵营都会小心回避的领地。"我当然很蠢，可我一直以为乔迪（Geordie）和吉姆是双胞胎。"
+萨拉出去之后，那个可怕的伊莱莎（Eliza）一动不动地坐了好一阵。桌边一片寂静，直到埃利曼·威尔金森自告奋勇开了口。
+
+“可吉姆（Jim）不是你儿子吧，伊莱莎表姐？”他困惑地大声问道，一头扎进了连天使都不敢涉足、连对面阵营都会小心回避的领地。“我当然很蠢，可我一直以为乔迪（Geordie）和吉姆是双胞胎。”
 
 ===Original===
 Eliza turned baleful eyes upon the eager, inquisitive face. Her mind, concentrated in sullen fury upon the enemy recently departed with banners, found a difficulty in focusing itself upon this insignificant shape. When it succeeded, however, she ground him into dust.
@@ -2539,9 +2586,9 @@ Eliza turned baleful eyes upon the eager, inquisitive face. Her mind, concentrat
 ===Chinese===
 伊莱莎把恶毒的目光投向那张急切而好奇的脸。她的注意力刚才还凝聚在那个刚刚扬旗离去的敌人身上，满心阴沉的怒火，一时间很难集中到这个微不足道的身影上。然而一旦对准了目标，她便将他碾成了齑粉。
 
-"啊，那好，下回你觉得什么事十拿九稳的时候，你就该知道自己大错特错了！"她残忍地告诉他，冷冷地打量着他那张平和的面孔，满是轻蔑。"吉姆是我大儿子，你要是想知道的话，他比乔迪好得远，就跟布林德贝克（Blindbeck）比沼泽地下面那个泥坑好得远一样！他从来都是兄弟俩里头更机灵的那个——才不会被落下呢。……我敢打赌，最后真正要回来的是吉姆！"
+“啊，那好，下回你觉得什么事十拿九稳的时候，你就该知道自己大错特错了！”她残忍地告诉他，冷冷地打量着他那张平和的面孔，满是轻蔑。“吉姆是我大儿子，你要是想知道的话，他比乔迪好得远，就跟布林德贝克（Blindbeck）比沼泽地下面那个泥坑好得远一样！他从来都是兄弟俩里头更机灵的那个——才不会被落下呢。……我敢打赌，最后真正要回来的是吉姆！”
 
-"可那样的话，他自己应该写信告诉你才对吧？"埃利曼依然不知死活地在禁地上嬉戏着那份天真的愚蠢。"他肯定会写信告诉母亲的——不会告诉姑妈吧？"
+“可那样的话，他自己应该写信告诉你才对吧？”埃利曼依然不知死活地在禁地上嬉戏着那份天真的愚蠢。“他肯定会写信告诉母亲的——不会告诉姑妈吧？”
 
 ===Original===
 A distinct thrill of apprehension ran through the company at this tactful speech. Mary Phyllis's nudge on this occasion was one of sharp reproof. The clouds thickened on Eliza's brow.
@@ -2551,7 +2598,7 @@ A distinct thrill of apprehension ran through the company at this tactful speech
 ===Chinese===
 这番不合时宜的话在众人中引起了一阵明显的恐慌。玛丽·菲莉丝（Mary Phyllis）这回用胳膊肘捅他是狠狠的责备。伊莱莎额头上阴云密布。
 
-"才不呢，他就是不会写，自作聪明先生，就这么回事！我是他母亲没错，傻子才需要人家告诉他，可他照样不会给我写信。我和吉姆前阵子闹翻了，从那以后他就一直跟我赌气。他十有八九会给萨拉（Sarah）写信，算是回敬我一下。萨拉那可真叫一个惯他，什么事都向着跟我作对。要是真像她说的有钱的话，她一定会替他捂得热乎乎的，放心好了！她一定会把钱看得死死的，一分也别想流到布林德贝克或者他自家人手里！"
+“才不呢，他就是不会写，自作聪明先生，就这么回事！我是他母亲没错，傻子才需要人家告诉他，可他照样不会给我写信。我和吉姆前阵子闹翻了，从那以后他就一直跟我赌气。他十有八九会给萨拉（Sarah）写信，算是回敬我一下。萨拉那可真叫一个惯他，什么事都向着跟我作对。要是真像她说的有钱的话，她一定会替他捂得热乎乎的，放心好了！她一定会把钱看得死死的，一分也别想流到布林德贝克或者他自家人手里！”
 
 ===Original===
 "Jim would ha' been right enough but for Geordie all along." Mrs. Addison shook a loose and agile bonnet with an impressive air. "He was a right-down nuisance, was Geordie Thornthet—a bad lad as well as a reg'lar limb! Such tricks as he was up to, I'm sure—turmut-lanterns and the like, booin' at folks' winders after dark, and hiding behind hedges when folk was courting about t'lanes! Stephen and me wasn't wed then, you'll think on, and I mind a terble fright as Geordie give us one summer night. Stephen was terble sweet on me, as you'll likely know, though he'd choke himself black in the face afore he'd own to it now. Well, yon night as I'm speaking of he had hold o' my hand, and was looking as near like a dying duck in a thunderstorm as ever I see. 'Jenny Sophia,' he was saying, as sweet as a field of clover, 'I'm that set on you, Jenny Sophia'—when up pops Geordie on t'far side o' the hedge, girning and making a hullaballoo like a donkey afore rain!"
@@ -2559,9 +2606,10 @@ A distinct thrill of apprehension ran through the company at this tactful speech
 "You've no call to go raking up yon d—d rubbish!" Mr. Addison burst out, crimson to the hair, and quite forgetting the obligations of his Christian mission. He had said the same thing to Eliza's eldest lass, and much about the same time, and knew that Eliza knew it as well as he. "Folks isn't right in their heads when they're courting, as everybody knows, and it's real mean to bring it agen 'em after all these years. As for Geordie Thornthet, there was lile or nowt I could learn him, and that's sure! T'lasses was always after him like bees at a bottle o' rum."
 
 ===Chinese===
-"要不是乔迪的话，吉姆本来一直挺好的。"艾迪生太太（Mrs. Addison）摇晃着一顶松垮灵活的软帽，一脸郑重。"那个乔迪·索恩思韦特（Geordie Thornthet）真是个彻头彻尾的祸害——又坏又淘气，是个真正的捣蛋鬼！他干的那些事，真是——什么田鼠灯笼之类的，天黑了冲人家窗户起哄，人家在小路上谈恋爱的时候躲在树篱后面偷看！你想想，那时候斯蒂芬（Stephen）和我还没结婚呢，我还记得有个夏天的晚上乔迪把我们吓得够呛。斯蒂芬那会儿对我可着迷了，你大概也知道，虽然现在要他承认的话，非把自己憋得脸发紫不可。嗯，就是我说的那天晚上，他拉着我的手，那副模样活像暴风雨里一只快淹死的鸭子。'珍妮·索菲亚，'他说，声音甜得像一片三叶草田，'我对你太着迷了，珍妮·索菲亚'——这时候乔迪突然从树篱那头冒出来，龇牙咧嘴地像下雨前的驴子一样叫唤起来！"
 
-"你犯不着把那些该死的破事翻出来！"艾迪生先生（Mr. Addison）突然爆发，脸红到了发根，完全忘了他作为基督徒的使命。当年他对伊莱莎的大女儿说过差不多一模一样的话，而且差不多是同一阵子，他知道伊莱莎跟他一样清楚。"谁都知道谈恋爱的时候脑子都不太好使，过了这么多年再翻出来就太缺德了。至于乔迪·索恩思韦特，我能教他的实在是少之又少，这倒是真的！姑娘们对他总是像蜜蜂围着朗姆酒瓶一样。"
+“要不是乔迪的话，吉姆本来一直挺好的。”艾迪生太太（Mrs. Addison）摇晃着一顶松垮灵活的软帽，一脸郑重。“那个乔迪·索恩思韦特（Geordie Thornthet）真是个彻头彻尾的祸害——又坏又淘气，是个真正的捣蛋鬼！他干的那些事，真是——什么芜菁灯笼之类的，天黑了冲人家窗户起哄，人家在小路上谈恋爱的时候躲在树篱后面偷看！你想想，那时候斯蒂芬（Stephen）和我还没结婚呢，我还记得有个夏天的晚上乔迪把我们吓得够呛。斯蒂芬那会儿对我可着迷了，你大概也知道，虽然现在要他承认的话，非把自己憋得脸发紫不可。嗯，就是我说的那天晚上，他拉着我的手，那副模样活像暴风雨里一只快淹死的鸭子。‘珍妮·索菲亚，’他说，声音甜得像一片三叶草田，‘我对你太着迷了，珍妮·索菲亚’——这时候乔迪突然从树篱那头冒出来，龇牙咧嘴地像下雨前的驴子一样叫唤起来！”
+
+“你犯不着把那些该死的破事翻出来！”艾迪生先生（Mr. Addison）突然爆发，脸红到了发根，完全忘了他作为基督徒的使命。当年他对伊莱莎的大女儿说过差不多一模一样的话，而且差不多是同一阵子，他知道伊莱莎跟他一样清楚。“谁都知道谈恋爱的时候脑子都不太好使，过了这么多年再翻出来就太缺德了。至于乔迪·索恩思韦特，我能教他的实在是少之又少，这倒是真的！姑娘们对他总是像蜜蜂围着朗姆酒瓶一样。”
 
 ===Original===
 "Nay, now, you mean our Jim!" Jim's mother corrected him with an air of offence. "Nobody never reckoned nowt o' Geordie but May Fleming. He couldn't hold a candle to Jim, any day o' the week. Folk said they couldn't tell 'em apart, but I never see a scrap o' likeness myself." She glanced defiantly round the table, as if expecting opposition, and then swung round eagerly as Sally reappeared. "Well, my lass, well?" she rapped out—"did she tell you anything more? You've taken your time about coming back, I'm sure!"
@@ -2571,11 +2619,11 @@ A distinct thrill of apprehension ran through the company at this tactful speech
 "Well, of all the gert, helpless gabies!" she exploded violently. "I made sure she'd talk when she'd gitten you by herself. Didn't she say when letter come, or how much brass there was, or owt? … Eh, well, it's never Geordie as made it, that I'll swear!"
 
 ===Chinese===
-"才不是呢，你说的是我们家吉姆！"吉姆的母亲带着受了冒犯的神气纠正道。"除了梅·弗莱明（May Fleming），没人把乔迪当回事。他给吉姆提鞋都不配，哪天都不行。人家说他俩分不出来，可我从来就没看出一丁点像来。"她挑衅地环顾餐桌，仿佛等着有人反驳，接着一看到萨莉（Sally）回来了，便急切地转过身去。"怎么样，闺女，怎么样？"她厉声追问——"她还跟你说了什么？你这趟回来可真够慢的，我敢说！"
+“才不是呢，你说的是我们家吉姆！”吉姆的母亲带着受了冒犯的神气纠正道。“除了梅·弗莱明（May Fleming），没人把乔迪当回事。他给吉姆提鞋都不配，哪天都不行。人家说他俩分不出来，可我从来就没看出一丁点像来。”她挑衅地环顾餐桌，仿佛等着有人反驳，接着一看到萨莉（Sally）回来了，便急切地转过身去。“怎么样，闺女，怎么样？”她厉声追问——“她还跟你说了什么？你这趟回来可真够慢的，我敢说！”
 
-"没有，她没再说什么新鲜的。"萨莉躲闪着回答，没有迎上她的目光。她走到桌前，开始收拾瓷器，准备撤掉。她母亲猛地推开椅子，发出刺耳的刮擦声。
+“没有，她没再说什么新鲜的。”萨莉躲闪着回答，没有迎上她的目光。她走到桌前，开始收拾瓷器，准备撤掉。她母亲猛地推开椅子，发出刺耳的刮擦声。
 
-"真是的，天底下还有比这更没用的笨蛋吗！"她猛烈爆发了。"我原以为你们俩单独在一起的时候她会多说点的。她没说信是什么时候到的，也没说有多少钱，或者别的什么？……唉，不管怎么说，那钱肯定不是乔迪挣的，我敢打包票！"
+“真是的，天底下还有比这更没用的笨蛋吗！”她猛烈爆发了。“我原以为你们俩单独在一起的时候她会多说点的。她没说信是什么时候到的，也没说有多少钱，或者别的什么？……唉，不管怎么说，那钱肯定不是乔迪挣的，我敢打包票！”
 
 ===Original===
 "She said it was Geordie." Sally went on mechanically with her task, collecting cups and plates from under the noses of the still-stupefied clan. "It's real nice, anyway, to see somebody happy," she added suddenly, raising her eyes to look at the smug cousin. Elliman met them unexpectedly and coloured furiously. On a sudden remorseful impulse he shuffled a couple of plates together, and handed them to her with a deprecating air.
@@ -2587,13 +2635,13 @@ A distinct thrill of apprehension ran through the company at this tactful speech
 "As for Uncle Simon, he was as cross as a pair of shears!" Emily Marion added in a fretted tone. The Thornthwaites were making things awkward today for the bride-to-be. Simon had nearly queered the engagement at the start, and now the company's interest was all for a Thornthwaite whom she had never seen.
 
 ===Chinese===
-"她说就是乔迪。"萨莉机械地继续手上的活计，从那一帮仍然目瞪口呆的人鼻子底下把杯子和盘子一一收走。"不管怎么说，看到有人高兴真是件好事，"她突然补了一句，抬起眼睛看向那个自鸣得意的堂兄。埃利曼出其不意地与她四目相交，顿时涨红了脸。他一阵懊悔的冲动，手忙脚乱地把几个盘子摞在一起，递给她，一脸歉疚的样子。
+“她说就是乔迪。”萨莉机械地继续手上的活计，从那一帮仍然目瞪口呆的人鼻子底下把杯子和盘子一一收走。“不管怎么说，看到有人高兴真是件好事，”她突然补了一句，抬起眼睛看向那个自鸣得意的堂兄。埃利曼出其不意地与她四目相交，顿时涨红了脸。他一阵懊悔的冲动，手忙脚乱地把几个盘子摞在一起，递给她，一脸歉疚的样子。
 
-"反正我看她也没怎么高兴！"伊莱莎冷笑道。"她那副模样，比平时还要阴沉，我觉得！"
+“反正我看她也没怎么高兴！”伊莱莎冷笑道。“她那副模样，比平时还要阴沉，我觉得！”
 
-"倒像是在办丧事，根本不像迎人回家！"玛丽·菲莉丝替她下了结论，带着轻蔑的笑声。
+“倒像是在办丧事，根本不像迎人回家！”玛丽·菲莉丝替她下了结论，带着轻蔑的笑声。
 
-"至于西蒙（Simon）舅舅，他气得跟一把剪刀似的！"艾米莉·马里恩（Emily Marion）烦躁地补了一句。索恩思韦特家的人今天尽给这位准新娘添堵。西蒙一开始差点把婚事搅黄，而现在众人的注意力全放在了一个她从未见过的索恩思韦特家人身上。
+“至于西蒙（Simon）舅舅，他气得跟一把剪刀似的！”艾米莉·马里恩（Emily Marion）烦躁地补了一句。索恩思韦特家的人今天尽给这位准新娘添堵。西蒙一开始差点把婚事搅黄，而现在众人的注意力全放在了一个她从未见过的索恩思韦特家人身上。
 
 ===Original===
 "Not how *I* should take good news, certainly!" Elliman said, hoping that no one had noticed his menial act. "I should have something more to say for myself, I hope, than that."
@@ -2603,11 +2651,11 @@ Eliza's eyes brightened considerably at this unanimous point of view.
 "Nay, you're right there," she took them up eagerly, "you're right enough! 'Tisn't natural to be so quiet. I'll tell you what it is," she added impressively, "it's one o' two things, that's all. It's either a lie from beginning to end, or else—or else—well, it's our Jim!" She pushed her chair further still, and got hurriedly to her feet. "Ay, well, whichever it is, I'd best see for myself," she added quickly. "You'll not mind me leaving you, Mrs. Addison, just for a little while? I don't know as we're doing right to leave Sarah so long alone. She's getting a bit of an old body now, you know, and she was never that strong in her poor head."
 
 ===Chinese===
-"换了是*我*，我可不会这样对待好消息！"埃利曼说道，希望没人注意到他刚才那番卑微的举动。"我总该还有更多话要说的，我敢想。"
+“换了是*我*，我可不会这样对待好消息！”埃利曼说道，希望没人注意到他刚才那番卑微的举动。“我总该还有更多话要说的，我敢想。”
 
 伊莱莎听到这众口一词的观点，眼睛明显亮了起来。
 
-"不，你说得对，"她急切地附和道，"说得太对了！这么安静太不正常了。我告诉你们，"她故作郑重地补充道，"只有两种可能，就这么简单。要么从头到尾都是个谎言，要么——要么——嗯，那就是我们家吉姆！"她把椅子推得更远，匆匆站了起来。"唉，不管哪种，我最好还是亲自去看看，"她飞快地补了一句。"你们不会介意我离开一会儿吧，艾迪生太太？我不知道我们这么把萨拉一个人丢着对不对。你知道的，她现在也算是上了年纪的人了，而且她那可怜的脑子向来不太灵光。"
+“不，你说得对，”她急切地附和道，“说得太对了！这么安静太不正常了。我告诉你们，”她故作郑重地补充道，“只有两种可能，就这么简单。要么从头到尾都是个谎言，要么——要么——嗯，那就是我们家吉姆！”她把椅子推得更远，匆匆站了起来。“唉，不管哪种，我最好还是亲自去看看，”她飞快地补了一句。“你们不会介意我离开一会儿吧，艾迪生太太？我不知道我们这么把萨拉一个人丢着对不对。你知道的，她现在也算是上了年纪的人了，而且她那可怜的脑子向来不太灵光。”
 
 ===Original===
 She departed noisily after this surprisingly sympathetic speech, and Sarah, hearing her heavy step along the passage, chuckled for the last time. Her mind braced itself for the coming contest with a grim excitement that was almost joy. Nothing could have been more unlike her attitude of the morning in the innyard. She lay back in her chair again and closed her eyes, and was rocking peacefully when Eliza opened the door.
@@ -2617,11 +2665,12 @@ Just for the moment the sight of the tranquil figure gave her pause, but neither
 Sarah exclaimed, "Eh now, whatever's yon!" at the sound of the harsh voice, and sat up stiffly, winking her blind eyes. She even turned her head and blinked behind, as if she thought the voice had come out of the grandfather's clock. "Nay, I'll do now, thank ye," she answered politely, discovering Eliza's whereabouts with a show of surprise. "It'll be about time we were thinking of getting off."
 
 ===Chinese===
+
 这番出人意料的体贴话音刚落，她便闹哄哄地走了。萨拉听见她在走廊上沉重的脚步声，最后一次暗自轻笑。她的心为即将到来的较量做好了准备，带着一种近乎喜悦的严峻兴奋。这与她早上在客栈院子里的态度简直判若两人。她重新靠回椅背，闭上眼睛，正安详地摇着，伊莱莎推开了门。
 
-一时间，那个安详的身影让伊莱莎犹豫了一下，但无论是睡眠还是那位更伟大的同类，都无法让伊莱莎安静太久。"感觉好些了，是吧，萨拉？"她试探性地探问，见没有回答，又把问题重复了一遍。最后，被对方那显然并非在睡的纹丝不动惹恼了，她沉重地走进房间，"咔哒"一声把门关上。"看你气色倒没什么不对，"她一边走过来一边大声说道。
+一时间，那个安详的身影让伊莱莎犹豫了一下，但无论是睡眠还是死神，都无法让伊莱莎安静太久。“感觉好些了，是吧，萨拉？”她试探性地探问，见没有回答，又把问题重复了一遍。最后，被对方那显然并非在睡的纹丝不动惹恼了，她沉重地走进房间，“咔哒”一声把门关上。“看你气色倒没什么不对，”她一边走过来一边大声说道。
 
-萨拉听到那刺耳的声音，惊呼道："哎呀，那是什么！"随即僵硬地坐了起来，眨着她那双失明的眼睛。她甚至转过头朝后面眨巴，仿佛以为声音是从那座落地大钟里传出来的。"不用了，我好了，谢谢你，"她客气地回答，装出才发现伊莱莎在哪儿的样子。"我们也该想想动身的事了。"
+萨拉听到那刺耳的声音，惊呼道：“哎呀，那是什么！”随即僵硬地坐了起来，眨着她那双失明的眼睛。她甚至转过头朝后面眨巴，仿佛以为声音是从那座落地大钟里传出来的。“不用了，我好了，谢谢你，”她客气地回答，装出才发现伊莱莎在哪儿的样子。“我们也该想想动身的事了。”
 
 ===Original===
 Eliza, however, had no intention of parting with her just yet. She stopped her hastily when she tried to rise.
@@ -2635,11 +2684,11 @@ Sarah wanted to chuckle again, but was forced to deny herself the pleasure. For 
 ===Chinese===
 然而伊莱莎压根没打算现在放她走。萨拉刚要起身，她就急忙拦住了。
 
-"别急，没那么赶吧？"她尖声问道。"你那匹老马怕是还没伸开腿呢。你家主人和我家主人也有的是话要说。"她迟疑了一下，双脚来回挪动，嘎吱作响，犹豫不决地盯着那张面具般的脸。"你在那屋里说了一大通，萨拉，"她终于忍不住了，"可我琢磨你其实啥意思也没有吧？"
+“别急，没那么赶吧？”她尖声问道。“你那匹老马怕是还没伸开腿呢。你家主人和我家主人也有的是话要说。”她迟疑了一下，双脚来回挪动，嘎吱作响，犹豫不决地盯着那张面具般的脸。“你在那屋里说了一大通，萨拉，”她终于忍不住了，“可我琢磨你其实啥意思也没有吧？”
 
 萨拉又想笑出来，但不得不克制住这份快乐。为了做做样子，她挺直了腰板，对伊莱莎的语气微微竖起了毛。
 
-"啊，我可是认真的！"她干脆利落地回敬道，声音坚定。"我还能是什么意思，倒要请教你？"
+“啊，我可是认真的！”她干脆利落地回敬道，声音坚定。“我还能是什么意思，倒要请教你？”
 
 ===Original===
 The strong hope that had sprung in Eliza's heart died down again before this brazen show.
@@ -2655,17 +2704,18 @@ The strong hope that had sprung in Eliza's heart died down again before this bra
 "Eh, well, I never did!" The angry wind of her sigh passed over Sarah's head and rustled the honesty in a vase behind. She repeated "I never did!" and creaked away from the enemy towards the window. Behind her, Geordie's mother allowed the ghost of a smile to find a fleeting resting-place on her lips.
 
 ===Chinese===
+
 伊莱莎心头涌起的强烈希望，在这副厚颜无耻的做派面前再次熄灭了。
 
-"你根本不知道自己在说什么，萨拉，"她冷冷地说，"你真的不知道！乔迪隔了这么多年要回来——别逗了，那不是真的！"
+“你根本不知道自己在说什么，萨拉，”她冷冷地说，“你真的不知道！乔迪隔了这么多年要回来——别逗了，那不是真的！”
 
-"啊，是真的，我告诉你——千真万确！就像你在威瑟姆（Witham）买的那个礼拜天头纱一样真！"
+“啊，是真的，我告诉你——千真万确！就像你在威瑟姆（Witham）买的那个礼拜天戴的假刘海一样真！”
 
-"还说带了钱？"伊莱莎对那番轻佻的话不置一词，萨拉点了点头。"很多钱？"
+“还说带了钱？”伊莱莎对那番轻佻的话不置一词，萨拉点了点头。“很多钱？”
 
-"他是那么说的。"
+“他是那么说的。”
 
-"唉，我可真没想到！"她愤怒的叹息化作一阵风，从萨拉头顶掠过，吹动了身后花瓶里的草。她又重复了一遍"我可真没想到！"然后嘎吱嘎吱地从敌人身边走开，朝窗户走去。她身后，乔迪的母亲任由一丝微笑的幽影在唇边短暂停留。
+“唉，我可真没想到！”她愤怒的叹息化作一阵风，从萨拉头顶掠过，吹动了身后花瓶里的干银扇草。她又重复了一遍“我可真没想到！”然后嘎吱嘎吱地从敌人身边走开，朝窗户走去。她身后，乔迪的母亲任由一丝微笑的幽影在唇边短暂停留。
 
 ===Original===
 "And so he's on his road home, is he—coming right back?" Mrs. Will kept her back turned, thinking hard as she spoke. There was no section of Sarah's statement but she intended to prove by the inch. "Ay, well, it's what they mostly do when they've made their brass."
@@ -2677,9 +2727,9 @@ There was such conviction in her tone that Eliza, too, was startled into turning
 She was silent for a while, trying vainly to grapple the situation in the pause. She saw well enough that there was nothing to be gained by dispute if the story were true. She still looked to be top-dog in that or any other case, because Blindbeck pride was founded on solid Blindbeck gold; but there was no denying that the enemy would lie in a totally different position, and would have to be met on totally different ground. If, on the other hand, the great statement was a lie, there would be plenty of time for vengeance when the facts were known. Her malicious soul argued that the real game was to give Sarah plenty of rope, but her evil temper stood in the way of the more subtle method. It got the upper hand of her at last, and she flung round with an angry swing.
 
 ===Chinese===
-"那他就是在回家的路上了，是不是——真的要回来了？"威尔太太背对着她，一边说一边苦苦思索。萨拉说的每一句话她都要一字一句地验证。"唉，挣了钱的人大多都这样。"
+“那他就是在回家的路上了，是不是——真的要回来了？”威尔太太背对着她，一边说一边苦苦思索。萨拉说的每一句话她都要一字一句地验证。“唉，挣了钱的人大多都这样。”
 
-"我估摸着，说时迟那时快他就到了！他说要坐头班船，或者他能找到的最快的那班。"她把头转向那个在梦里传来他声音的门口。"嘿，他要是现在就推门进来，我也不会太吃惊！"
+“我估摸着，说时迟那时快他就到了！他说要坐头班船，或者他能找到的最快的那班。”她把头转向那个在梦里传来他声音的门口。“嘿，他要是现在就推门进来，我也不会太吃惊！”
 
 她语气里那种深信不疑让伊莱莎也吃了一惊，不由转过头去。当然什么也没看到，她又转回来，但耳朵里还回荡着萨拉声音里的那份激动。路过的牛倌看见玻璃窗后面她的脸，暗自心想：女主人又来找麻烦了。
 
@@ -2699,17 +2749,17 @@ This coarse description of her effort hurt Sarah in her artistic pride. She stif
 "More particular when you're making it up out o' your own head!" Eliza scoffed, but growing more and more unwillingly convinced. "Nay, now, Sarah!" she added impatiently, her hands twitching—"what d'ye think ye're at? What about all yon talk o' giving up the farm? No need for such a to-do if Geordie's coming home!"
 
 ===Chinese===
-"不行，我没法相信！"她激愤地喊道——"我就是没法信！这一大堆谎言，萨拉——一长串毫无道理的谎言！"
+“不行，我没法相信！”她激愤地喊道——“我就是没法信！这一大堆谎言，萨拉——一长串毫无道理的谎言！”
 
 这种粗暴的描述刺伤了萨拉作为艺术家的自尊。她更加僵硬了。
 
-"我料到你会这么想，"她端着架子回答。"这既不体面也不像基督徒的做派，但也太自然不过了。"
+“我料到你会这么想，”她端着架子回答。“这既不体面也不像基督徒的做派，但也太自然不过了。”
 
-"我倒想看看谁能指望别人换种方式！"伊莱莎叫道。"这故事怎么说都不像真的。二流子又不是天天都能发财，你家乔迪要是个败家子的话，我还没见过比他更败的。再说了，你自己看着也不像有好消息的样子。刚才屋里他们也这么说来着。"
+“我倒想看看谁能指望别人换种方式！”伊莱莎叫道。“这故事怎么说都不像真的。二流子又不是天天都能发财，你家乔迪要是个败家子的话，我还没见过比他更败的。再说了，你自己看着也不像有好消息的样子。刚才屋里他们也这么说来着。”
 
-"好消息需要点时间去消化，"萨拉平静地说，"什么都是这样。当你多少年多少年都没走过好运的时候，一开始你都不大能真正接受得了。"
+“好消息需要点时间去消化，”萨拉平静地说，“什么都是这样。当你多少年多少年都没走过好运的时候，一开始你都不大能真正接受得了。”
 
-"尤其是你自己编出来的时候！"伊莱莎嘲笑道，但越来越不情愿地开始信了。"别闹了，萨拉！"她急躁地补了一句，双手不停抽搐——"你到底想干什么？说什么放弃农场？要是乔迪要回家的话，犯得着闹这么大动静吗！"
+“尤其是你自己编出来的时候！”伊莱莎嘲笑道，但越来越不情愿地开始信了。“别闹了，萨拉！”她急躁地补了一句，双手不停抽搐——“你到底想干什么？说什么放弃农场？要是乔迪要回家的话，犯得着闹这么大动静吗！”
 
 ===Original===
 For the first time, though only just for a second, Sarah quailed. For the first time she had a glimpse of the maze in which she had set her feet, and longed sharply for her physical sight as if it would help her mental vision. But her brain was still quick with the power of the dream, and it rose easily to the sudden need. "It's like this, d'ye see," she announced firmly. "Simon knows nowt about it yet. I didn't mean telling him till we'd gitten back."
@@ -2729,21 +2779,21 @@ But now, to her vexed surprise, it was Sarah who laughed, and with a society smo
 "Eh, now, Eliza!" she said good-humouredly, and with something almost like kindliness in her voice, "whatever-like use is it telling a man owt when he's chock full o' summat else? Simon was fit to crack himself over some joke as he'd heard in Witham, talking a deal o' nonsense and laughing fit to shake the trap! Coming from market's no time any day for telling a man important news, and anyway I'd never ha' got a word in edgeways if I'd tried." She paused a moment, and then continued, aspiring to still greater heights. "I'd another reason an' all for wanting it kept quiet. I knew he'd be sure an' certain to go shouting it out here."
 
 ===Chinese===
-萨拉第一次退缩了，虽然只有一秒钟。她第一次瞥见了自己踏进的迷宫，强烈地渴望自己能恢复视力，仿佛那样能帮助她看清心路。但她的头脑因梦境的力量而依然敏捷，轻松地迎上了这突如其来的需求。"事情是这样的，你听我说，"她坚定地宣布。"西蒙还什么都不知道。我打算等我们回去了再说。"
+萨拉第一次退缩了，虽然只有一秒钟。她第一次瞥见了自己踏进的迷宫，强烈地渴望自己能恢复视力，仿佛那样能帮助她看清心路。但她的头脑因梦境的力量而依然敏捷，轻松地迎上了这突如其来的需求。“事情是这样的，你听我说，”她坚定地宣布。“西蒙还什么都不知道。我打算等我们回去了再说。”
 
 伊莱莎皱着眉头听完了这番解释，此刻爆发出一阵大笑。
 
-"天哪，萨拉，女人！我编的故事都比这强！什么，你才不会让他去递辞呈呢，而你还在旁边装聋作哑！……你那封宝贝信是什么时候收到的？"她迅速切换到另一条轨道上追问。
+“天哪，萨拉，女人！我编的故事都比这强！什么，你才不会让他去递辞呈呢，而你还在旁边装聋作哑！……你那封宝贝信是什么时候收到的？”她迅速切换到另一条轨道上追问。
 
-"就是今天早上我们刚要出门的时候。"萨拉此刻已经彻底踏上了她这场疯狂的冒险。每一个需要的细节都得意洋洋地涌到了她的唇边。"邮差来的时候西蒙在马棚里跟马在一起，所以我把信揣进口袋里，决定啥也不说。我寻思大概是来要钱的或者差不多那样的事，西蒙已经够烦的了。我让梅·弗莱明在诊所那儿帮我念的，"她简单地收了尾，还加了绝妙的一笔。"我的眼睛很不好，伊莱莎，你费心想想就知道了。"
+“就是今天早上我们刚要出门的时候。”萨拉此刻已经彻底踏上了她这场疯狂的冒险。每一个需要的细节都得意洋洋地涌到了她的唇边。“邮差来的时候西蒙在马棚里跟马在一起，所以我把信揣进口袋里，决定啥也不说。我寻思大概是来要钱的或者差不多那样的事，西蒙已经够烦的了。我让梅·弗莱明在诊所那儿帮我念的，”她简单地收了尾，还加了绝妙的一笔。“我的眼睛很不好，伊莱莎，你费心想想就知道了。”
 
 伊莱莎再一次被迫违背自己的意愿开始相信，然后她又一次抓住了故事中唯一的破绽。
 
-"你路上轻轻松松就能告诉西蒙嘛！"她飞快地甩出一句尖刻的嘲讽。"照你的速度，路上有的是时间说！"
+“你路上轻轻松松就能告诉西蒙嘛！”她飞快地甩出一句尖刻的嘲讽。“照你的速度，路上有的是时间说！”
 
 但此刻让伊莱莎恼怒而吃惊的是，笑的居然是萨拉，笑得那么从容优雅，无懈可击。正是在这样的事情上，梦境将她提升到了另一个境界，让她的笨拙对手困惑于她似乎在呼吸的那种更为清新的空气。
 
-"哎呀，伊莱莎！"她和气地说道，声音里甚至带着几分近似善意的东西，"人家满脑子装着别的事的时候，你跟他说什么有用呢？西蒙当时正乐得不行，因为他在威瑟姆（Witham）听到了一个笑话，说了好些废话，笑得马车都要散架了！赶集回来那天可不是告诉男人重要消息的时候，而且就算我想说，也根本插不进嘴。"她停了一下，然后继续说道，朝着更高的境界攀升。"我还有个理由想保密。我知道他一定会嚷嚷到这里来。"
+“哎呀，伊莱莎！”她和气地说道，声音里甚至带着几分近似善意的东西，“人家满脑子装着别的事的时候，你跟他说什么有用呢？西蒙当时正乐得不行，因为他在威瑟姆（Witham）听到了一个笑话，说了好些废话，笑得马车都要散架了！赶集回来那天可不是告诉男人重要消息的时候，而且就算我想说，也根本插不进嘴。”她停了一下，然后继续说道，朝着更高的境界攀升。“我还有个理由想保密。我知道他一定会嚷嚷到这里来。”
 
 ===Original===
 "Ay, and why ever not, I'd like to know!" Eliza gasped, when she was able to speak. "Come to that, you were smart enough shoving it down our throats yourself!"
@@ -2755,13 +2805,13 @@ Eliza was making a noise like a motorcar trying to start, but Sarah took up her 
 "As for letting Simon give in his notice as we'd fixed, I don't know as it'll make that much differ, after all. There's my eyes, for one thing, as I mentioned before. Blind folk is only a nuisance wherever they be, but they're a real, right-down nuisance on a farm. And Geordie'll want more nor a farm, I reckon, wi' all yon brass to splash. He'll want summat wi' stables and gardens and happen fishing an' all—a grand gentleman's spot, likely, same as the Hall itself."
 
 ===Chinese===
-"啊，我倒想知道为什么不行！"伊莱莎好不容易才说出话来。"再说了，你自己倒挺利索地把它塞到了我们嘴里！"
+“啊，我倒想知道为什么不行！”伊莱莎好不容易才说出话来。“再说了，你自己倒挺利索地把它塞到了我们嘴里！”
 
-"是啊，可那是因为我发了脾气，"萨拉承认道，那高贵的坦率再次让对方哑口无言。"要是我没发脾气的话，"她补充道，"我是什么也不会说的——*什么也不会说！*"——这句话本身就是千真万确的，根本不需要别的来证明。"我不是有意让你这么突然地听到的，"她温和地继续说道，声音里的善意在滋长。"我们的乔迪过得这么好，而你的吉姆却没有，这真是命苦。我不是有意在你面前得意洋洋，伊莱莎——真的不是。我从来没想过这种事！"
+“是啊，可那是因为我发了脾气，”萨拉承认道，那高贵的坦率再次让对方哑口无言。“要是我没发脾气的话，”她补充道，“我是什么也不会说的——*什么也不会说！*”——这句话本身就是千真万确的，根本不需要别的来证明。“我不是有意让你这么突然地听到的，”她温和地继续说道，声音里的善意在滋长。“我们的乔迪过得这么好，而你的吉姆却没有，这真是命苦。我不是有意在你面前得意洋洋，伊莱莎——真的不是。我从来没想过这种事！”
 
 伊莱莎发出一阵像汽车试图发动的声响，但萨拉没等她回答就继续讲了下去。
 
-"至于让西蒙递辞呈的事，我估摸着其实也不会有多大差别。一个是我的眼睛，我刚才提过。瞎子到哪儿都是累赘，可在农场上，那真是实打实的累赘。而且我估摸着，乔迪有了那么多钱可花，光一个农场他也不会满足。他会想要有马厩、有花园、没准还有钓鱼的地方——一个气派的绅士的宅子，大概跟那座大宅（Hall）差不多。"
+“至于让西蒙递辞呈的事，我估摸着其实也不会有多大差别。一个是我的眼睛，我刚才提过。瞎子到哪儿都是累赘，可在农场上，那真是实打实的累赘。而且我估摸着，乔迪有了那么多钱可花，光一个农场他也不会满足。他会想要有马厩、有花园、没准还有钓鱼的地方——一个气派的绅士的宅子，大概跟那座大宅（Hall）差不多。”
 
 ===Original===
 Mrs. Will felt the world wheeling rapidly about her, and tried to clutch at it as it went. Her temples throbbed and her throat worked, and her staring eyes went blind. She groped her way to the window, and flung up the stiff sash; and, as she stood there, drawing panting breaths, Simon and Will came sauntering through the yard. Her eyes, clearing again in the rush of air, caught the incipient smile on Simon's face, the new signs of interest and life in his whole look. He could know nothing about the great news, if what Sarah said was true; the utmost that he could do was to sense it in the air. But his look of subtle contentment was a sufficient annoyance in itself. It was the last straw, indeed, which broke the back of Eliza's self-control. When she turned again her words and her breath came with the leap of a mountain stream.
@@ -2775,11 +2825,11 @@ She choked when she came to the last words, both from sudden nervousness, and la
 ===Chinese===
 威尔太太觉得整个世界在飞速旋转，她拼命想抓住它，却抓不住。她的太阳穴在跳动，喉咙在翻涌，瞪大的眼睛一片茫然。她摸索着走到窗前，猛地推开沉重的窗扇；正当她站在那里喘着粗气的时候，西蒙和威尔正慢悠悠地穿过院子。她的眼睛在涌入的空气中重新看清了东西，捕捉到西蒙脸上浮起的微笑，他整个神情中流露出的新兴趣和新活力。如果萨拉说的是真的，他不可能知道这个重大消息；充其量只是有所察觉。但他那种微妙的满足神情本身就够让人心烦的了。这确实是压垮伊莱莎自制力的最后一根稻草。当她再次转过身来时，话语和气息如同山涧般奔涌而出。
 
-"我真纳闷你怎么不害怕，萨拉·索恩思韦特，坐在那里像从线轴上抽棉线一样扯谎！你大概是想激怒我和我们家的人吧，可你要是觉得这就是你能开的最好的玩笑，那我告诉你，我一点也瞧不上！乔迪带着钱回来！乔迪想要大宅什么的！不，萨拉，别的我推一推拉一拉的也许还能信，可这最后一条也太过分了。哼，我还不如信他要去把国王的皇冠偷来，没准还拿威瑟姆市政厅当住处呢！至于说什么体谅我的感受之类的话，你从来就没有关心过，现在也犯不着装模作样。事情只有两种可能，萨拉，我知道是哪种。要么你从头到尾说了一套漂亮的谎话，要么回来的根本不是乔迪，而是我们家吉姆！"
+“我真纳闷你怎么不害怕，萨拉·索恩思韦特，坐在那里像从线轴上抽棉线一样扯谎！你大概是想激怒我和我们家的人吧，可你要是觉得这就是你能开的最好的玩笑，那我告诉你，我一点也瞧不上！乔迪带着钱回来！乔迪想要大宅什么的！不，萨拉，别的我推一推拉一拉的也许还能信，可这最后一条也太过分了。哼，我还不如信他要去把国王的皇冠偷来，没准还拿威瑟姆市政厅当住处呢！至于说什么体谅我的感受之类的话，你从来就没有关心过，现在也犯不着装模作样。事情只有两种可能，萨拉，我知道是哪种。要么你从头到尾说了一套漂亮的谎话，要么回来的根本不是乔迪，而是我们家吉姆！”
 
 说到最后几个字的时候她噎住了，一半是因为突如其来的紧张，一半是因为喘不上气来，萨拉再次发出了她那教养良好的笑声。
 
-"我可不会像你那样不肯相信，伊莱莎，"她平静地说——"绝对不会！该听到吉姆要回家的消息的人是你，不是我。吉姆跟我有什么关系？"
+“我可不会像你那样不肯相信，伊莱莎，”她平静地说——“绝对不会！该听到吉姆要回家的消息的人是你，不是我。吉姆跟我有什么关系？”
 
 ===Original===
 "He'd a deal to do wi' you when he was in England, as everybody knows! Nay, you hated the sight o' him—that's true enough—but you were right keen on trying to set him agen me, all the same. What, the last letter I had from him—and terble saucy an' all—was blacking me over summat I'd said of you as his lordship didn't like! Nay, if he come home, Sarah, he'd come to you, not me, and right glad you'd be to have him while he'd a penny before his teeth! Ay, and why shouldn't our lad ha' done as well as yours, and happen better, come to that? He was the smarter lad o' the two, and come o' smarter folk—ay, but he did now, Sarah, so you'll kindly shut your mouth! You've only to look at the way we've done at Blindbeck, me and Will, and then at the mess o' things you've made at yon pig-hull on the marsh! It stands to reason our lad would be the likely one to make out, just as it isn't in reason to expect owt from yours!"
@@ -2799,21 +2849,22 @@ She came a step nearer still, holding out her hand, and instantly Sarah's lips t
 "Ay, I'd be like to show you his letter, wouldn't I?" she answered, with a wicked smile. "You and me have been such terble friends all these years—I'd be like to show you owt from my bonny lad! Nay, Eliza, you know I'd shove it in t'fire unread, afore I'd let you as much as clap eyes on a single word!"
 
 ===Chinese===
-"他在英格兰的时候跟你可有不少瓜葛，这谁都知道！没错，你讨厌看见他——这倒是真的——可你也挺起劲地想把他拉到我这边来。哼，我收到的他最后一封信——还特没规矩——就是在骂我说了你什么，他家老爷不爱听的话！不，他要是回来了，萨拉，他第一个找的是你，不是我，而且只要他还有钱在身上，你会高兴得不得了！啊，凭什么我们家的孩子就不能跟你们家的混得一样好，甚至更好？他是两兄弟里更机灵的那个，出身也更体面——啊，他就是这样，萨拉，所以请你闭嘴！你只要看看我和威尔在布林德贝克干得怎么样，再看看你在沼泽上那个猪窝一样的地方搞成什么烂摊子就行了！照理说我们家的孩子才是能出息的那个，指望你们家的成事才叫不讲道理！"
+
+“他在英格兰的时候跟你可有不少瓜葛，这谁都知道！没错，你讨厌看见他——这倒是真的——可你也挺起劲地想挑拨他跟我作对。哼，我收到的他最后一封信——还特没规矩——就是在骂我说了你什么，他家老爷不爱听的话！不，他要是回来了，萨拉，他第一个找的是你，不是我，而且只要他还有钱在身上，你会高兴得不得了！啊，凭什么我们家的孩子就不能跟你们家的混得一样好，甚至更好？他是两兄弟里更机灵的那个，出身也更体面——啊，他就是这样，萨拉，所以请你闭嘴！你只要看看我和威尔在布林德贝克干得怎么样，再看看你在沼泽上那个猪窝一样的地方搞成什么烂摊子就行了！照理说我们家的孩子才是能出息的那个，指望你们家的成事才叫不讲道理！”
 
 她边说边往前走了一步，胖乎乎的双手不停地绞着，声音越抬越高，满是困惑和愤怒的泪水。
 
-"你敢发誓吉姆不会回来吗，萨拉？"她逼问道——"你敢发誓吗？你敢发誓回来的不是我的孩子而是你的？"
+“你敢发誓吉姆不会回来吗，萨拉？”她逼问道——“你敢发誓吗？你敢发誓回来的不是我的孩子而是你的？”
 
-萨拉说："啊，我敢！"语气爽朗，干脆利落得让伊莱莎咬住了嘴唇。"你手边要是有本圣经的话，"她不动声色地接着说，"我马上就可以发誓。"
+萨拉说：“啊，我敢！”语气爽朗，干脆利落得让伊莱莎咬住了嘴唇。“你手边要是有本圣经的话，”她不动声色地接着说，“我马上就可以发誓。”
 
 但伊莱莎已经退了一步，去追一条新的线索。她突然发现了一个揭开真相的唯一手段。
 
-"不，我就不麻烦你了，"她冷笑道。"毕竟也不值得。我可不想咱们那本气派的家族圣经因为发假誓而变黄！我想到一个法子——乔迪的信就是最好的证明，萨拉。你要是给我看那封信，大宅什么的我都信！"
+“不，我就不麻烦你了，”她冷笑道。“毕竟也不值得。我可不想咱们那本气派的家族圣经因为发假誓而变黄！我想到一个法子——乔迪的信就是最好的证明，萨拉。你要是给我看那封信，大宅什么的我都信！”
 
 她又凑近了一步，伸出手来，萨拉的嘴唇立刻绷紧了，眼睛也眯了起来。从她那一刻的神情来看，她身上简直揣了十二封神圣的信件。她护着的也许就是乔迪本人的面孔，不让伊莱莎的手碰触。
 
-"我哪会给你看他的信呢，对吧？"她回答道，带着一个恶意的微笑。"你和我这么多年来一直是'好朋友'——我哪会让你看到我漂亮儿子的一星半点！不，伊莱莎，你知道的，我宁可看都不看就把信塞进火里，也不会让你瞄到一个字！"
+“我哪会给你看他的信呢，对吧？”她回答道，带着一个恶意的微笑。“你和我这么多年来一直是‘好朋友’——我哪会让你看到我漂亮儿子的一星半点！不，伊莱莎，你知道的，我宁可看都不看就把信塞进火里，也不会让你瞄到一个字！”
 
 ===Original===
 Eliza wheeled away from her with an angry oath, and began to walk to and fro, setting the loose planks jumping and creaking under her feet, and the china rattling and clinking on the shelves. Her hands worked in and out of each other with convulsive movements, and now and then she flung out her heavy arms. She was working herself into one of those storms which the folk at the farm knew only too well, but Sarah, who was the cause of it, did not seem to care. She, too, however, was breathing faster than before, and a faint colour had stayed in her waxen cheek. She still felt as if, in that last bout, she had protected something vital from Eliza's hands.
@@ -2829,13 +2880,13 @@ But even while the words were on her lips, Eliza, creaking to and fro, was broug
 ===Chinese===
 伊莱莎愤怒地骂了一句，从她身边转身走开，开始来回踱步，脚下的松动木板跳动着、嘎吱作响，架子上的瓷器也叮叮当当地碰在一起。她的双手痉挛般地绞来绞去，不时猛地甩出沉重的双臂。她正在酝酿一场农场上的人们太熟悉的风暴，而萨拉这个始作俑者似乎并不在意。不过，萨拉自己的呼吸也比之前急促了，蜡黄的面颊上泛起了一丝淡淡的红晕。她仍然觉得，在最后那一回合中，她保护了某种至关重要的东西，不让伊莱莎的手碰到。
 
-"我敢说一定是吉姆！"伊莱莎一遍又一遍地无意义地重复着。"我敢发誓是吉姆！"……这声音像一个巨人的声音，萨拉暗自想，一个残忍而笨拙的巨人孩子发出的声音。"你在撒谎，萨拉——卑鄙的谎言！你是嫉妒，就嫉妒！*乔迪*有钱？不可能！……不，是吉姆！"
+“我敢说一定是吉姆！”伊莱莎一遍又一遍地无意义地重复着。“我敢发誓是吉姆！”……这声音像一个巨人的声音，萨拉暗自想，一个残忍而笨拙的巨人孩子发出的声音。“你在撒谎，萨拉——卑鄙的谎言！你是嫉妒，就嫉妒！*乔迪*有钱？不可能！……不，是吉姆！”
 
-"明摆着你看上的只是钱，别的都不在乎，"萨拉冷冷地说。"那可怜的小伙子要是身无分文地回来，你才不会搭理他呢！"
+“明摆着你看上的只是钱，别的都不在乎，”萨拉冷冷地说。“那可怜的小伙子要是身无分文地回来，你才不会搭理他呢！”
 
 但就在话还在嘴边的时候，来回踱步的伊莱莎突然停住了。让她停下的是吉姆的一张照片，在深红色天鹅绒的相框里映入她的眼帘。要是拍的时候他大些，这照片早就被扔掉了，但照片里的他只是一个调皮的婴儿，正在母亲的臂弯里挣扎。伊莱莎站在壁炉架前盯着照片，突然哭了起来。泪水顺着她的脸庞流淌，双手颤抖，身体摇晃。那粗暴的嗓音里出现了一个音调，虽然萨拉无法辨认原因，却浑身每根神经都为之颤栗。
 
-"不，萨拉，你错了，萨拉，你大错特错了！我会很高兴见到他，就为他这个人，我会的！他一辈子尽是麻烦和失望，但我还是高兴见到他。"她伸出萨拉厌恶的胖手指，温柔地抚摸着那张婴儿的脸。"我受不了失败者，"她断断续续地说；"他们让我发疯；吉姆是布林德贝克生出来的唯一一个失败者。可尽管如此，他是所有孩子里最漂亮的一个，有时候我什么都不记得，只记得那个。有些日子我简直渴望听到他的声音，想到他永远不回来了，心都碎了。"
+“不，萨拉，你错了，萨拉，你大错特错了！我会很高兴见到他，就为他这个人，我会的！他一辈子尽是麻烦和失望，但我还是高兴见到他。”她伸出萨拉厌恶的胖手指，温柔地抚摸着那张婴儿的脸。“我受不了失败者，”她断断续续地说；“他们让我发疯；吉姆是布林德贝克生出来的唯一一个失败者。可尽管如此，他是所有孩子里最漂亮的一个，有时候我什么都不记得，只记得那个。有些日子我简直渴望听到他的声音，想到他永远不回来了，心都碎了。”
 
 ===Original===
 There was no doubting the sincerity of her grief, and the big sobs shaking their way through her shook Sarah, too. Her own lips trembled, and her eyes filled; her hands quivered on the arms of the chair. She could not see the pitiful fingers stroking the child's face, but she who had offered that worship herself needed little help to guess. She had her revenge in full as she sat and listened to the passion that never dies, forcing its way upward even through Eliza's leathern soul; but the revenge was a two-edged sword that wounded herself as well. All the generosity in her that was still alive and kind would have sprung to the surface instantly if the story had been true. She would have groped her way to Eliza's side in an effort to console, and perhaps the lifelong enemies might have drawn together for once. But the story was not true, and she had nothing to offer and no right of any sort to speak. She could only sit where she was and suffer and shake, hating herself more in this moment of absolute conquest than she had ever hated Eliza in her darkest hour.
@@ -2851,7 +2902,7 @@ The fierce malice of the voice penetrated into the passage, and carried its mess
 
 但事实上，在萨拉还没来得及挣扎着站起来之前，伊莱莎的悲伤就已经过去了。萨拉的嘴唇还在颤抖的时候，伊莱莎的嘴唇已经重新绷紧；萨拉的眼睛还满含泪水的时候，伊莱莎的眼睛已经被仇恨烤干了。那短暂一瞬里无私而真挚的激情，再次被导入了嫉妒与愤怒的河道。她猛地一转身，衣袖刮到了那个小相框，相框朝前翻倒，发出一声清脆的玻璃碎裂声，没有人注意到。
 
-"这事儿处处透着蹊跷，"她恶毒地喊道，"我非得查个水落石出不可！乔迪凭什么这么阔气地回来，把我们家吉姆甩在千里之外？说难听点，要是没有更糟的话，这可够卑鄙的——要知道他们小时候可好得像一个人似的。我告诉你吧，萨拉，你爱听不听——乔迪要是有了钱，那准是从我们家吉姆那里抢来的！他很可能为了钱把那可怜的老实孩子给害了——捅了他……做掉了他……把他推下了沟……！"
+“这事儿处处透着蹊跷，”她恶毒地喊道，“我非得查个水落石出不可！乔迪凭什么这么阔气地回来，把我们家吉姆甩在千里之外？说难听点，要是没有更糟的话，这可够卑鄙的——要知道他们小时候可好得像一个人似的。我告诉你吧，萨拉，你爱听不听——乔迪要是有了钱，那准是从我们家吉姆那里抢来的！他很可能为了钱把那可怜的老实孩子给害了——捅了他……做掉了他……把他推下了沟……！”
 
 那凶狠的恶意穿透了走廊，传进了厨房和院子。威尔和西蒙在马棚门口听到了，对视一眼，立刻朝房子走去。经过客厅的窗户时，他们看到两个女人直挺挺地站着，感受到一股强烈的仇恨从他们面前横扫而过。他们瞥见了萨拉的脸，苍白、失明而平静；还有伊莱莎的脸，满是报复的神情，涨得紫红，泪流满面。她沉重的嗓音像真正的拳击一样敲打着对方的沉默，橱柜里的玻璃器皿叮当作响，像是在甜美地回应。威尔快步走近房子，因为他知道伊莱莎并不总是适可而止。事实上，就在他踏进门槛的那一刻，她的手正朝萨拉的喉咙伸去。
 
@@ -2867,15 +2918,16 @@ The eyes of the brothers met in a startled glance, and the red came painfully in
 "What's come to Jim, I want to know? Why isn't it our Jim? Geordie's made his pile, so Sarah says, but I can't hear of a pile for Jim. He's dead, that's what it is! … Geordie's finished him, I'll swear! He's robbed him! … knifed him! … given him a shove in t'beck …!"
 
 ===Chinese===
-"安静，听见没有，伊莱莎！"他粗声命令道，声音因他和弟弟刚刚度过的那一小段安宁时光而格外粗砺。"你怎么回事，太太，闹成这样？"
+
+“安静，听见没有，伊莱莎！”他粗声命令道，声音因他和哥哥刚刚度过的那一小段安宁时光而格外粗砺。“你怎么回事，太太，闹成这样？”
 
 他现在走进了客厅，西蒙紧随其后，厨房里的人则聚拢在门口。他们从各自脑袋之间的缝隙往里窥探，又好奇又害怕地咯咯笑、窃窃私语。萨拉虽然看不见，却能听到他们在视线之外窸窸窣窣、叽叽咕咕，感觉到他们贪婪的目光钉在她脸上。萨莉试图挤到姑妈身边，却被挡在最前面的埃利曼那结实的身躯堵住了。小伙子们丢下了挤奶的活儿跑到窗前往里偷看，一条狗抬起明亮的脑袋，前爪搭上了窗台。整个地方的生命力似乎都被吸进了这个小房间，两个女人终于在这里拼了个你死我活。
 
-"你说什么，出什么事了？"伊莱莎附和着他的话。"还有什么事不出问题的！萨拉说她家乔迪要回来了，可我一个字也没听到关于我家吉姆的事！"
+“你说什么，出什么事了？”伊莱莎附和着他的话。“还有什么事不出问题的！萨拉说她家乔迪要回来了，可我一个字也没听到关于我家吉姆的事！”
 
 兄弟俩惊愕地对视了一眼，西蒙的脸上痛苦地泛起了红晕。但他们还没来得及开口，伊莱莎就像一阵西风一样把他们的意图刮跑了。
 
-"吉姆怎么了，我要知道！为什么不是我们家吉姆？萨拉说乔迪发了财，可我没听说吉姆发了财。他死了，准是这么回事！……乔迪把他害了，我敢发誓！他抢了他的钱！……捅了他！……把他推下了河沟……！"
+“吉姆怎么了，我要知道！为什么不是我们家吉姆？萨拉说乔迪发了财，可我没听说吉姆发了财。他死了，准是这么回事！……乔迪把他害了，我敢发誓！他抢了他的钱！……捅了他！……把他推下了河沟……！”
 
 ===Original===
 Again she made that threatening movement towards Sarah's throat, but Will put out his hand and caught her by the wrist. Both the giggles and whispers had died a sudden death, and the lads at the window pressed nearer and looked scared. Sally succeeded at last in forcing her way through, careless that Elliman suffered severely as she passed.
@@ -2895,21 +2947,22 @@ Elliman looked across to Sally for help, but did not get it. Instead, she turned
 "It's hardly my place to enlighten you, sir," he said, with an offended shrug, "but I don't mind telling you the little I know. Apparently your son Geordie is expected soon, and with a fat purse in his pocket to buy him a welcome home."
 
 ===Chinese===
+
 她又做出了朝萨拉喉咙伸手的威胁动作，但威尔伸出手抓住了她的手腕。咯咯的笑声和窃窃私语骤然消失，窗前的小伙子们挤得更紧了，一脸惊恐。萨莉终于挤了进来，顾不上埃利曼被她挤得够呛。
 
-"看在上帝的份上，别闹了，妈！"她厉声喊道。"你简直疯了！你就不能等乔迪到了家再说吗？到时候他自然会告诉我们吉姆到底怎么了。"
+“看在上帝的份上，别闹了，妈！”她厉声喊道。“你简直疯了！你就不能等乔迪到了家再说吗？到时候他自然会告诉我们吉姆到底怎么了。”
 
-"他什么也不会告诉我们的——什么也不会——！"伊莱莎又尖声叫起来，但西蒙猛地一抬手，发出一声怒吼。
+“他什么也不会告诉我们的——什么也不会——！”伊莱莎又尖声叫起来，但西蒙猛地一抬手，发出一声怒吼。
 
-"安静，听见没有！你简直要把人耳朵震聋了，伊莱莎！"他甩出一句。"乔迪回来是怎么回事，闹成这样？"
+“安静，听见没有！你简直要把人耳朵震聋了，伊莱莎！”他甩出一句。“乔迪回来是怎么回事，闹成这样？”
 
-"那是假的，就这么回事！"伊莱莎又爆发了，西蒙再次用一声愤怒的"安静！"让她闭了嘴。他又盯了她一会儿，仿佛在挑战她开口，然后目光缓慢地、几乎不情愿地转向了妻子的脸。他张开嘴要对她说什么，又改变了主意，转而望向门外那帮人。
+“那是假的，就这么回事！”伊莱莎又爆发了，西蒙再次用一声愤怒的“安静！”让她闭了嘴。他又盯了她一会儿，仿佛在挑战她开口，然后目光缓慢地、几乎不情愿地转向了妻子的脸。他张开嘴要对她说什么，又改变了主意，转而望向门外那帮人。
 
-"谁能告诉我怎么回事？"他愤怒地要求道。"你们谁开口！艾米莉·马里恩——艾迪生——你那个胖脸的！"他轻蔑地朝埃利曼竖了竖大拇指，埃利曼厌恶得脸都红了。"你们谁来告诉我这场宝贝闹剧到底是怎么回事！"
+“谁能告诉我怎么回事？”他愤怒地要求道。“你们谁开口！艾米莉·马里恩——艾迪生——你那个胖脸的！”他轻蔑地朝埃利曼竖了竖大拇指，埃利曼厌恶得脸都红了。“你们谁来告诉我这场宝贝闹剧到底是怎么回事！”
 
 埃利曼向萨莉投去求助的目光，但没有得到回应。相反，她把目光移开了，对他的请求视若无睹。
 
-"我不太适合来为您答疑解惑，先生，"他带着冒犯的耸肩说道，"不过我很乐意把我所知道的告诉你。显然您儿子乔迪很快就要回来了，而且兜里揣着一袋钱，要买一个衣锦还乡的欢迎。"
+“我不太适合来为您答疑解惑，先生，”他带着冒犯的耸肩说道，“不过我很乐意把我所知道的告诉您。显然您儿子乔迪很快就要回来了，而且兜里揣着一袋钱，要买一个衣锦还乡的欢迎。”
 
 ===Original===
 "Geordie's coming back, d'ye say?" Simon stared at him with bewildered eyes.
@@ -2935,27 +2988,27 @@ Still she did not speak, and quite suddenly he was wroth, vexed by her mask-like
 She stirred then, moved by the cheated sound in his angry voice. She gave a sigh. The fooling of Eliza had been utterly great and glorious, but it had come to an end. "It was just lies," she heard herself saying in a passionless tone, and then with a last twinge of regret, she sighed again.
 
 ===Chinese===
-"你说乔迪要回来了？"西蒙困惑地盯着他。
+“你说乔迪要回来了？”西蒙困惑地盯着他。
 
-"索恩思韦特太太是这么让我们理解的。"
+“索恩思韦特太太是这么让我们理解的。”
 
-"还带了钱？很多钱？*乔迪*有钱？"
+“还带了钱？很多钱？*乔迪*有钱？”
 
-"够多的了，要是我们听到的都是真话的话。"
+“够多的了，要是我们听到的都是真话的话。”
 
-"啊，可偏偏就不是真的！"伊莱莎发出一声孔雀般的尖叫，这次威尔真的把她摇得安静了下来。这一刻的尖锐刺痛让其余的观众都安静下来，鸦雀无声。房间里只听得见伊莱莎的呼吸声，这时西蒙再次看向妻子。
+“啊，可偏偏就不是真的！”伊莱莎发出一声孔雀般的尖叫，这次威尔真的把她摇得安静了下来。这一刻的尖锐刺痛让其余的观众都安静下来，鸦雀无声。房间里只听得见伊莱莎的呼吸声，这时西蒙再次看向妻子。
 
-"到底是怎么回事，萨拉？"他轻声问道，尽管声音在发颤。"你从来没跟我提过乔迪要回来的事。"
+“到底是怎么回事，萨拉？”他轻声问道，尽管声音在发颤。“你从来没跟我提过乔迪要回来的事。”
 
 紧随而来的沉默中，萨莉退离了姑妈身边，仿佛意识到这一刻只属于他们两个人。沉默等待着萨拉的回答，但她无法让自己开口。在胜利的热狂中，她忘记了西蒙也会听到这个弥天大谎。这是这场辉煌骗局中唯一的破绽，但足以让整个骗局轰然倒塌。西蒙就在她面前，问她要真相，哪怕有一百个伊莱莎在场，她也只能给他真相。但事实上，在那一刻，伊莱莎以及伊莱莎所代表的一切，都已被荡涤干净。在这片寂静和灵魂的突然对峙中，萨拉和西蒙真正地独处了。
 
-"乔迪不会回来了，是不是，萨拉？"他焦虑地问道。"不，你是做梦梦到的，闺女！你说他还发了财？——那就更不可能了！前阵子他还写信回家要钱呢！"
+“乔迪不会回来了，是不是，萨拉？”他焦虑地问道。“不，你是做梦梦到的，闺女！你说他还发了财？——那就更不可能了！前阵子他还写信回家要钱呢！”
 
 她依然没有开口，他突然暴怒了，被她那面具般的脸和希望骤然破灭所激怒。
 
-"天哪，女人！"他愤怒地喊道。"你看起来半疯了！我们的那个孩子到底回不回来？你跟我说的是真话还是一堆谎言？"
+“天哪，女人！”他愤怒地喊道。“你看起来半疯了！我们的那个孩子到底回不回来？你跟我说的是真话还是一堆谎言？”
 
-这时她动了，被他愤怒声音里那份被欺骗的滋味所触动。她叹了口气。愚弄伊莱莎确实痛快淋漓，但一切都结束了。"都是谎言，"她听到自己用毫无感情的语调说道，然后带着最后的遗憾，又叹了一口气。
+这时她动了，被他愤怒声音里那份被欺骗的滋味所触动。她叹了口气。愚弄伊莱莎确实痛快淋漓，但一切都结束了。“都是谎言，”她听到自己用毫无感情的语调说道，然后带着最后的遗憾，又叹了一口气。
 
 ===Original===
 Eliza's scream of "I knew it! I knew it!" merged in the chorus of exclamation from the group about the door. Will said nothing, fixing his sister-in-law with his kindly gaze, but Simon fell back muttering, and staring as if afraid. He wondered, looking at her unemotional face, whether the trouble about her eyes was beginning to touch her brain. She herself had said there was no knowing what blind weather might possibly do, no telling what a blind body's brain might someday suddenly breed. …
@@ -2973,19 +3026,20 @@ She shook her fist at the window, and the faces disappeared like morning frost. 
 "You'd best be getting about your business!" she commanded them, hand on hip. "You should be in t'dairy this minute, Mary Phyllis—you know that as well as me. I'd think shame o' myself, Mr. and Mrs. Addison, to be helping other folks' wi' their weekly wash! Same to you, Elliman Wilkinson, and a bit over, come to that! You're not one o' the family yet by a long chalk, my lad; nay, nor like to be, neither, if you don't see to mend your ways!"
 
 ===Chinese===
-伊莱莎尖叫着"我就知道！我就知道！"与门口那群人的惊呼合为一片。威尔什么也没说，只是用他那温和的目光注视着嫂子，但西蒙却往后退了几步，嘟囔着，一脸惶恐地看着。他望着她那毫无表情的脸，琢磨着她眼睛的毛病是不是开始影响到脑子了。她自己曾经说过，不知道失明的天气会带来什么后果，不知道一个失明之人的脑子哪天会突然冒出什么来。……
+
+伊莱莎尖叫着“我就知道！我就知道！”与门口那群人的惊呼合为一片。威尔什么也没说，只是用他那温和的目光注视着嫂子，但西蒙却往后退了几步，嘟囔着，一脸惶恐地看着。他望着她那毫无表情的脸，琢磨着她眼睛的毛病是不是开始影响到脑子了。她自己曾经说过，不知道失明的天气会带来什么后果，不知道一个失明之人的脑子哪天会突然冒出什么来。……
 
 他回过神来，听到伊莱莎的声音，如同一个从死里复活的人重新听到生命的喧嚣。
 
-"我真纳闷你怎么没当场倒下，萨拉·索恩思韦特！我真纳闷你没躺在地上死过去！可你迟早要遭报应的，放心；你跑不掉的，别担心！你等着，不出多久就会有事落到你头上——没准明天一早就有！很可能，我们下次听到乔迪的消息就是他已经死了或者淹死了。……你要是再不管我，威尔，我给你一巴掌！"
+“我真纳闷你怎么没当场倒下，萨拉·索恩思韦特！我真纳闷你没躺在地上死过去！可你迟早要遭报应的，放心；你跑不掉的，别担心！你等着，不出多久就会有事落到你头上——没准明天一早就有！很可能，我们下次听到乔迪的消息就是他已经死了或者淹死了。……你要是再不管我，威尔，我给你一巴掌！”
 
 是萨莉在这一天第二次挽救了局面。
 
-"去把马车赶来，西蒙舅舅，快点！"她干脆利落地命令道。"萨拉姑妈，你过来坐一会儿，等马车来了再说。你就不能让她安静会儿吗！"她粗声粗气地转向母亲补充道。"她又累又烦，都不知道自己在干什么了。"
+“去把马车赶来，西蒙大伯，快点！”她干脆利落地命令道。“萨拉姑妈，你过来坐一会儿，等马车来了再说。你就不能让她安静会儿吗！”她粗声粗气地转向母亲补充道。“她又累又烦，都不知道自己在干什么了。”
 
 她朝窗户挥了挥拳头，那些面孔像晨霜一样消失了。然后她又转过来命令其他人也出去。
 
-"你们最好去干自己的活儿！"她叉着腰命令道。"你这会儿该在奶酪房里，玛丽·菲莉丝——这你跟我一样清楚。艾迪生先生、艾迪生太太，我觉得帮别人家洗每周的衣服真丢人！你也是，埃利曼·威尔金森，还多加几分！你还差得远呢，想当我们家的人，小伙子；嗯，照你这个样子，也别指望了，要是你不改改你那做派的话！"
+“你们最好去干自己的活儿！”她叉着腰命令道。“你这会儿该在奶酪房里，玛丽·菲莉丝——这你跟我一样清楚。艾迪生先生、艾迪生太太，换作是我，帮别人家抖落脏衣服可真觉得丢人！你也是，埃利曼·威尔金森，还多加几分！你还差得远呢，想当我们家的人，小伙子；嗯，照你这个样子，也别指望了，要是你不改改你那做派的话！”
 
 ===Original===
 Eliza still lingered, however, loth that anything should be left unsaid, but Sally ushered her resolutely to the door. She protested to the last inch, and the hand that had been denied judgment on Sarah flew up and slapped Sally's face. The girl looked at her with scornful eyes.
@@ -3001,123 +3055,141 @@ The silence persisted in the room that she had left, as if the air was so laden 
 ===Chinese===
 伊莱莎仍然赖着不走，不愿意留下什么话没说到，但萨莉坚决地把她引向门口。她一路抗议到最后一步，那只在审判萨拉时被剥夺了机会的手突然扬起来，扇了萨莉一巴掌。姑娘用轻蔑的目光看着她。
 
-"是啊，你就管不住自己的手，是不是？"她苦涩地说。"你从来就管不住。我记得吉姆小时候说过他讨厌你这样。所以他一直比喜欢你更喜欢萨拉姑妈！"
+“是啊，你就管不住自己的手，是不是？”她苦涩地说。“你从来就管不住。我记得吉姆小时候说过他讨厌你这样。所以他一直比喜欢你更喜欢萨拉姑妈！”
 
-"你要是那张嘴再这么放肆，"伊莱莎怒吼道，"你就会发现别人的手也不干净！那个傻瓜埃利曼看起来奶嫩奶嫩的，可他不吃那一套！而且依我看，他根本就不想搭理你。他两眼离不开的是玛丽·菲莉丝，这也不奇怪。她本来就比你好看得多，还比你年轻不少。你又老又讨嫌，光是在屋里跟奶油待在一起就能把奶油给酸了！哼，我估摸着婚礼什么的你趁早别想了！*你*永远也不会有自己的房子，更不会有个男人住进去；至于说自己的孩子让你扇巴掌嘛，你永远也不会有*那些*东西的……！"
+“你要是那张嘴再这么放肆，”伊莱莎怒吼道，“你就会发现别人的手也不干净！那个傻瓜埃利曼看起来奶嫩奶嫩的，可他不吃那一套！而且依我看，他根本就不想搭理你。他两眼离不开的是玛丽·菲莉丝，这也不奇怪。她本来就比你好看得多，还比你年轻不少。你又老又讨嫌，光是在屋里跟奶油待在一起就能把奶油给酸了！哼，我估摸着婚礼什么的你趁早别想了！*你*永远也不会有自己的房子，更不会有个男人住进去；至于说自己的孩子让你扇巴掌嘛，你永远也不会有*那些*东西的……！”
 
 其余的话她是对着关上的门说的——一扇结实的橡木门，连她也不舍得去砸。她在偶尔停顿的间隙里听不到屋里的任何声音，渐渐地，对这场单方面的较量感到厌倦了，便沿着走廊沉重地蹒跚而去。一分钟后她进了奶酪房，透过窗户看到兄弟俩正在给老马套挽具。透过窗户，她也听到了他们谈话的只言片语，竖起耳朵急切地想抓住话头。仿佛施展了魔法一般，怒气从她脸上消退了，一丝微笑快活地浮上了嘴唇。她甚至一边靠着窗框看着听着，一边哼起了小调。……
 
 她离开的那个房间里，寂静仍在延续，仿佛空气中充满了话语，再也装不下一个字了。萨拉摸索着走到摇椅前，重新坐下来等待。萨莉走到窗前，凄楚地望着院子。她们就这样一起等着，直到听见车轮碾过石子路的声响。……
 
-### VII
+### VII / VII
 
 ===Original===
 Even now, however, the Blindbeck comedy was not quite played out. Eliza had still to give it its finishing touch. The lately routed audience must have been conscious of this, for they assembled again in order to watch the Thornthwaites take their leave. As a rule, the Simons simply faded away, unperceived and unsped of anybody but Will. They were not welcome when they came, and they were not lamented when they went away. But today Sarah had managed to touch the imagination of the crowd, arousing unwilling admiration and even respect. The Addisons, for instance, though outwardly badly shocked, rejoiced by proxy in a crime which they would never have had the courage to commit themselves. Even Elliman was heard to remark that Sarah’s psychology seemed possibly worthy of study, after all. The main motive with all, however, was a sneaking hope that, on some ground or another, the opponents might go for each other again.
 
 ===Chinese===
-然而，即使现在，布林德贝克的喜剧也还没有完全结束。伊莱莎还需要给它最后的点睛之笔。最近被击败的观众一定意识到了这一点，因为他们又聚在一起，准备观看索恩思韦特一家离开。通常，西蒙一家只是悄然离去，除了威尔没人注意到，也没人送别。他们来时不受欢迎，走时也没人惋惜。但今天萨拉设法触动了人群的想象力，激起了不情愿的钦佩甚至尊敬。例如，艾迪生一家，尽管表面上深受震惊，却间接地为他们自己永远不会有勇气犯下的罪行感到高兴。甚至有人听到埃利曼说，萨拉的心理学似乎终于值得研究了。然而，所有人的主要动机是一种隐秘的希望，即无论基于何种理由，对手们可能会再次互相攻击。
+
+然而，即便是到此刻，布林德贝克（Blindbeck）的这出喜剧也还没有完全演完。伊莱莎（Eliza）还得给它添上最后点睛的一笔。方才被赶散的看客们显然也意识到了这一点，于是又聚拢起来，准备目送索恩思韦特（Thornthwaite）一家离去。按常例，西蒙（Simon）两口子总是悄无声息地离开，除了威尔（Will）之外没人留意，更没人相送。他们来时不受欢迎，走时也无人惋惜。但今天，萨拉（Sarah）却着实撩动了众人的兴致，甚至赢得了几分勉强的钦佩与敬意。譬如艾迪生（Addison）夫妇，嘴上虽装作大为震惊，心里却替她暗暗痛快——毕竟她犯下的那桩“罪行”，正是他们自己有贼心没贼胆干的。就连埃利曼（Elliman）也让人听见嘀咕了一句，说萨拉的心理倒真值得研究一番。不过，大伙儿最主要的心思，还是暗暗盼着不管因为什么由头，这两位死对头能再撕打上一场。
 
 ===Original===
 As if by accident, therefore, they drifted out of the house, and on Sarah’s appearance were to be found sitting on rails or pigsty walls, or leaning in graceful attitudes against the porch. Sarah could not see them, but Simon could, and divided a scowl of dislike amongst the lot. The Thornthwaites were actually settled in the trap when Eliza came bustling after them into the yard.
 
 ===Chinese===
-因此，仿佛偶然地，他们漂出了房子，当萨拉出现时，发现他们坐在栅栏或猪圈墙上，或优雅地靠在门廊上。萨拉看不见他们，但西蒙能看见，他将厌恶的皱眉分给了所有人。当伊莱莎匆忙跟着他们进入院子时，索恩思韦特一家实际上已经安顿在轻便马车里了。
+
+于是，大伙儿仿佛不经意似的纷纷踱出屋子；等到萨拉露面时，只见他们有的坐在栏杆或猪圈矮墙上，有的摆出优雅的架势倚在门廊边。萨拉看不见他们，西蒙却看得一清二楚，冲这群人逐个瞪了一眼，满脸厌恶。索恩思韦特两口子已经坐进了轻便马车，伊莱莎这才急匆匆地追进院子里来。
 
 ===Original===
 It was such a different Eliza, however, that at first it looked as if the audience were to be cheated of their scene. The virulent harridan of ten minutes ago had vanished as if she had never been. This Eliza was hearty, smiling, serene, the smooth-faced, smooth-tongued mocker which Sarah detested most. Even her hair and dress, lately dishevelled by rage, were now as tidy and sleek as the fur of a well-brushed cat. She came to a halt close beside the wheel, and Sarah started when she heard her speak.
 
 ===Chinese===
-然而，这是如此不同的伊莱莎，起初看起来仿佛观众要被骗取他们的场景。十分钟前那个恶毒的老泼妇已经消失，仿佛从未存在过。这个伊莱莎热情、微笑、平静，是萨拉最讨厌的那种油嘴滑舌、圆滑奉承的嘲弄者。甚至她的头发和衣服，最近因愤怒而凌乱，现在也像梳理整齐的猫毛一样整洁光滑。她在车轮旁停下，当萨拉听到她说话时，吓了一跳。
+
+然而，眼前的伊莱莎完全换了一副模样，起初看去，看客们仿佛要错过一场好戏了。十分钟前那个凶神恶煞的泼妇已消失得无影无踪。此刻的伊莱莎满面春风、笑容可掬、神态安详，正是萨拉最痛恨的那副笑里藏刀、甜言蜜语的嘴脸。就连方才因暴怒而散乱的头发和衣裳，如今也收拾得妥妥帖帖，光洁得像只刚梳理过的猫。她在车轮旁站定，萨拉一听见她的声音，不由得微微一惊。
 
 ===Original===
 "So you’re off, are you, Sarah? Ay, well, you’ll be best at home! I reckon our Sally’s right, and you’re not yourself at all. Mind and see doctor again, first thing as ever you can. It’s a bad sign, they say, to go making up fancy tales. Folks as get telling lies is framing for softening of the brain."
 
 ===Chinese===
-"那么你要走了，是吗，萨拉？唉，好吧，你最好待在家里！我猜我们的萨莉是对的，你完全不是你自己了。记住尽快再去看医生。他们说，编造虚构的故事是个坏兆头。那些开始说谎的人是在为大脑软化做准备。"
+
+“这么说你们要走了，萨拉？唉，也好，还是待在家里舒坦！我看我们萨莉（Sally）说得对，你今儿个实在不大对劲。记着尽快再去瞧瞧大夫。人家都说，满嘴胡编乱造可不是什么好兆头。人要是开始胡说八道，多半是脑子要犯糊涂的先兆。”
 
 ===Original===
 Will looked back with a frown as he hurried on to open the gate.
 
 ===Chinese===
-威尔皱着眉头回头，同时急忙去开门。
+
+威尔正急着往前去开大门，闻言皱起眉头回头望了一眼。
 
 ===Original===
 "We’ve had enough o’ that, missis!" he called sharply. "Just you let Sarah be!"
 
 ===Chinese===
-"我们受够了那个，夫人！"他尖锐地喊道。"你让萨拉安静点！"
+
+“行了，当家的，少说两句！”他厉声喝道。“你就让萨拉消停会儿吧！”
 
 ===Original===
 Mrs. Will tossed her head, but managed to preserve her compassionate air.
 
 ===Chinese===
-威尔夫人甩了甩头，但设法保持了她同情的神态。
+
+威尔夫人（Mrs. Will）把头一扬，却仍设法维持着那副慈悲为怀的神色。
 
 ===Original===
 "Losh, master!" she reproached him loudly. "You’ve no call to speak so sharp. I’m meaning kindly enough by poor Sarah here, I’m sure! She’s welcome to tell lies till they turn her black in the face, but it isn’t healthy for her, all the same. I shouldn’t like to see poor Sarah in Garland’s Asylum, or some such spot as yon. Ay, well, we’ll be having her close at hand afore so long, and then we can do our best for her ourselves!"
 
 ===Chinese===
-"哎呀，主人！"她大声责备他。"你没理由说得这么尖刻。我肯定我是出于好意对可怜的萨拉！她可以说谎直到脸变黑，但这对她不健康，都一样。我不想看到可怜的萨拉在加兰疯人院或类似的地方。唉，好吧，我们很快就会把她放在手边，然后我们可以亲自为她尽力！"
+
+“天哪，当家的！”她高声埋怨他，“你何必说话这么冲。我敢说对可怜的萨拉，我可是一片好心！她爱怎么撒谎就怎么撒，撒到脸色发黑也随她去，可这对她身子终究不好。我可不忍心看着可怜的萨拉进加兰疯人院（Garland’s Asylum）或者那种地方。唉，好在用不了多久就把她安置在近旁了，到时候咱们自己也能尽心照料她！”
 
 ===Original===
 Sarah started a second time when she said that, and the pigsty audience brightened and pricked its ears. Simon muttered an oath and pulled at the horse until it sidled and backed, forcing the subtle tormentor to retreat.
 
 ===Chinese===
-当她说这话时，萨拉又吓了一跳，猪圈观众高兴起来，竖起了耳朵。西蒙低声咒骂，拉着马直到它侧身和后退，迫使那微妙的折磨者后退。
+
+她这话一出口，萨拉又惊了一下，猪圈墙上的看客们顿时精神一振，竖起了耳朵。西蒙低声咒骂了一句，猛地一勒缰绳，马儿侧身往后退了几步，逼得那阴险的折磨者不得不往后退开。
 
 ===Original===
 "You stand back, missis," he cried angrily, waving a threatening whip, "and take your long tongue with you, or it’ll be tripping us in t’road!"
 
 ===Chinese===
-"你退后，夫人，"他愤怒地喊道，挥舞着威胁性的鞭子，"带着你的长舌头一起走，否则它会在路上绊倒我们！"
+
+“往后站，太太！”他怒吼着，威胁似的扬起马鞭，“把你那条长舌头也一道收回去，省得在路上绊着我们！”
 
 ===Original===
 There was a burst of laughter at this show of wit, and Eliza flared instantly into open war. She raised her voice after the departing pair, stepping back heavily upon Elliman’s feet.
 
 ===Chinese===
-对这种机智的表现，爆发出一阵笑声，伊莱莎立刻爆发为公开的战争。她对离去的两人提高声音，重重地踩在埃利曼的脚上。
+
+这句俏皮话引来一阵哄笑，伊莱莎登时撕破了脸皮，公然开战。她朝正要离去的两人拔高嗓门大喊，自己往后一退，重重踩在了埃利曼的脚上。
 
 ===Original===
 "You’ll have to speak different from that, Mr. Thornthet," she called shrilly, "if you’re coming to Blindbeck to act as our hired man!"
 
 ===Chinese===
-"你得说不同的话，索恩思韦特先生，"她尖声喊道，"如果你要来布林德贝克做我们的雇工！"
+
+“索恩思韦特先生，”她尖声叫道，“你要是来布林德贝克给我们当雇工，说话可得换个腔调！”
 
 ===Original===
 The laughter broke out again, and then stopped, cut short. Simon, red to the ears, raised the whip violently above the horse’s back, but it was checked before it descended by Sarah’s outstretched hand.
 
 ===Chinese===
-笑声再次爆发，然后停止，被切断了。西蒙，脸红到耳朵，猛烈地将鞭子举过马背，但在它落下之前被萨拉伸出的手阻止了。
+
+笑声又起，却又骤然掐断。西蒙涨红了脸，一直红到耳根，猛地高高举起马鞭朝马背抽去，却在落下之前被萨拉伸手拦住了。
 
 ===Original===
 "Bide a minute, Simon," she said quietly. "Just hold on. What’s Eliza meaning to say by that?"
 
 ===Chinese===
-"等一下，西蒙，"她平静地说。"就等一下。伊莱莎那样说是什么意思？"
+
+“等等，西蒙，”她平静地说，“先别急。伊莱莎那话是什么意思？”
 
 ===Original===
 Simon looked helplessly about him, noting the interested gaping faces on all sides. "Ax me on t’road," he said desperately, yearning to get away. "It’s time we were getting on, missis. Ax me on t’road!"
 
 ===Chinese===
-西蒙无助地环顾四周，注意到四面八方感兴趣、目瞪口呆的脸。"在路上问我，"他绝望地说，渴望离开。"我们该上路了，夫人。在路上问我！"
+
+西蒙无助地环顾四周，只见四面八方全是兴致勃勃、张大嘴巴看热闹的脸。“路上再问我，”他绝望地说，恨不得立刻逃离此地。“咱们该上路了，老伴。路上再问我！”
 
 ===Original===
 "Nay, ax him now, and ha’ done wi’ it, Sarah!" Eliza jeered, advancing again. "Or ax me if you want, and I’ll tell you mighty sharp! Likely you’ve been wondering what’s to come o’ you when you leave the farm? Ay, well, our cowman’s job is going begging at present, and I hear your master’s thinking o’ taking it on."
 
 ===Chinese===
-"不，现在就问他，把它了结，萨拉！"伊莱莎嘲笑道，再次前进。"或者如果你想问就问我，我会非常尖锐地告诉你！可能你一直在想当你离开农场时会怎么样？唉，好吧，我们的牛倌的工作目前空缺，我听说你的主人在考虑接手。"
+
+“得了吧，现在就问他，一次问个明白，萨拉！”伊莱莎冷笑着，又往前凑了凑，“或者问我也行，我这就痛痛快快告诉你！你大概一直在琢磨，离开农场之后你们该怎么办吧？唉，正好，我们家牛倌的位子眼下正空着呢，我听说你家当家的正打算接手呢。”
 
 ===Original===
 There was a pause after that, in which even the pigsty audience was hushed as mice, and the fretting horse itself was suddenly still. Those nearest to Sarah heard her give a sigh, the same little sigh with which she had loosed her hold on the Parlour Dream. The next moment Simon had thankfully eased the reins, and the trap went creaking and jolting out of the still yard.……
 
 ===Chinese===
-在那之后是一阵停顿，连猪圈观众都像老鼠一样安静下来，烦躁的马也突然静止了。那些离萨拉最近的人听到她叹了口气，就像她放开客厅梦时一样的小叹气。下一刻，西蒙感激地放松了缰绳，轻便马车嘎吱作响、颠簸着离开了寂静的院子。……
+
+这话说完，院子里一片死寂，连猪圈墙上的看客也静得像老鼠，就连那匹躁动不安的马也突然站定不动。离萨拉最近的人听见她轻轻叹了一口气——正是方才她松开客厅美梦时发出的那声轻叹。下一刻，西蒙如蒙大赦般松了缰绳，轻便马车嘎吱嘎吱、颠颠簸簸地驶出了寂静的院子。……
 
 ===Original===
 Eliza watched it triumphantly until the very last, and then, bursting into a laugh, turned expectantly for applause. But for once her usually appreciative audience failed her of her due. They avoided her eyes and looked at their boots, or leaned over the pigsty walls and pretended a passionate interest in the pigs. The Addisons, in whom Christian charity was apt to rise and fall like a turned-on jet, murmured tepid thanks for their entertainment, and hurried away. Even the smug cousin refused to play up to Eliza for once, partly because of a latent fineness of feeling which she had hurt, but chiefly because she had trodden on his toes. Turning his back determinedly upon Mary Phyllis, he bent to whisper something in Sally’s ear. She hesitated a moment, lifting her eyes to his sobered face, and then followed him slowly towards the track across the fields.
 
 ===Chinese===
-伊莱莎胜利地一直看着到最后，然后，爆发出一阵笑声，期待地转身寻求掌声。但这一次，她通常欣赏的观众没有给予她应得的。他们避开她的眼睛，看着自己的靴子，或者靠在猪圈墙上，假装对猪有浓厚的兴趣。艾迪生一家，其中基督教的慈善就像打开的水龙头一样容易起伏，对他们的娱乐喃喃地说了些冷淡的感谢，然后匆匆离开了。甚至那个势利堂兄这一次也拒绝配合伊莱莎，部分是因为她伤害了一种潜在的美好感情，但主要是因为她踩了他的脚。他坚决地背对着玛丽·菲利斯（Mary Phyllis），弯腰在萨莉耳边低语。她犹豫了一会儿，抬起眼睛看着他严肃的脸，然后慢慢地跟着他走向田野间的小路。
+
+伊莱莎得意洋洋地一直目送到最后，随后放声大笑，转过身来等着众人喝彩。可这一回，她那向来捧场的看客们却没给她应得的掌声。大伙儿纷纷避开她的目光，低头盯着自己的靴子，或者伏在猪圈墙上，装出对猪仔浓厚无比的兴趣。艾迪生夫妇的基督徒仁爱向来像拧开的水龙头般收放自如，此刻也只含糊地谢了一声款待，便匆匆告辞。就连那位势利堂兄，这回也不肯再配合伊莱莎了——一则她伤了人家那点隐微的体面，二则更要紧的是她刚才踩了他的脚。他决然转过身去背对玛丽·菲利斯（Mary Phyllis），俯下身在萨莉耳边低语了几句。萨莉犹豫片刻，抬眼望了望他那张变得严肃的脸，随后慢慢跟着他朝穿过田野的小径走去。
 
 ## VIII / 第八章
 
@@ -3130,11 +3202,12 @@ Sarah looked away from the house the moment he started to speak, as if some spel
 Simon, cut off in mid-flight, repeated "Rasps!" in a feeble tone, and again Sarah said "Ay," and requested him to get on. He drove away rather reluctantly, looking behind him as he went, and muttering of Taylor's rasps and cabbishes until they were finally lost to sight.
 
 ===Chinese===
+
 农舍院墙外，萨拉（Sarah）又一次伸手抓住西蒙（Simon）的胳膊。“那是泰勒家的地方，对吧？”她望着那栋小屋问道。“稍等一下，让我看看。”
 他顺从了，紧张地看着她俯身打量那房子，心里不安地揣测着她要干什么。她对这房子再熟悉不过了，里里外外都清楚，所以她停下来看绝不是为了这个。她一定是想在脑海中勾勒出一个全新的印象，也许是在想象自己将来住在这里会是什么样子。
 见她不说话，他便开始断断续续地说起来，急切地指出一些她根本看不见的东西。
 “这房子不错，太太。……您还记得这是个整洁的地方。有个还算像样的菜园子种卷心菜什么的，还有一小块晾晒场。至于浆果丛，有醋栗、黑加仑、红醋栗……墙那边还有几棵树莓呢，该死的真有！”
-他一开口，萨拉就把目光从房子上移开了，好像他的声音打破了某种魔咒。“嗯，”她毫无兴趣地说，眼睛直视前方。“好了，先生，我们该走了。”
+他一开口，萨拉就把目光从房子上移开了，好像他的声音打破了某种魔咒。“嗯，”她毫无兴趣地说，眼睛直视前方。“好了，当家的，我们该走了。”
 西蒙话说到一半被打断，虚弱地重复了一声“树莓！”，萨拉又应了声“嗯”，催他快走。他很不情愿地驾车离开，一边走一边回头张望，嘴里念叨着泰勒家的树莓和卷心菜，直到它们完全消失在视野里。
 
 ===Original===
@@ -3143,7 +3216,8 @@ Evening was coming, but the day was still alive, incredibly long as the afternoo
 Sun﻿—evening sun lying over the sea﻿—would have made things easier for both of them, but especially for his wife. Even though there was so little that she could see, the warmth and light would at least have lain tenderly upon her lids. Trouble and change were always easier to bear under a smiling sky; it did not mock at the trouble, as smiling faces so often seemed to do. Rain and the dark seemed to narrow a trouble in, so that change was a nameless peril into which each step was into a void. But there was to be no sun for these lost folk who seemed to be straying all the day long; only the unstirred breath of the mist in the blotted west, filling the mighty bowl at whose bottom lay the sea.
 
 ===Chinese===
-他们又一次回到了高墙夹峙的巷子里，布林德贝克（Blindbeck）及其所代表的一切终于抛在了身后。十字架确实与他们同在，但那受难像（calvary）却落在了后面。马儿朝着家的方向走去，受了威尔（Will）的谷粒鼓舞，突然焕发了青春的余晖，精力异常地充沛。自行车在窄路上与他们相遇又擦肩而过，像风中的蓟絮一样滑行而过，骑车的人只看到一对昏昏欲睡的老夫妇。然而，即便是最迟钝的农家小伙子，若知道他们要去向何方，也会大声呼喊的。他会从自行车上跳下来拦住道路，谦卑却勇敢地扮演上帝天使的角色。
+
+他们又一次回到了高墙夹峙的巷子里，布林德贝克（Blindbeck）及其所代表的一切终于抛在了身后。十字架确实仍背在他们身上，但那受难地却落在了身后。马儿朝着家的方向走去，受了威尔（Will）的谷粒鼓舞，突然焕发了青春的余晖，精力异常地充沛。自行车在窄路上与他们相遇又擦肩而过，像风中的蓟絮一样滑行而过，骑车的人只看到一对昏昏欲睡的老夫妇。然而，即便是最迟钝的农家小伙子，若知道他们要去向何方，也会大声呼喊的。他会从自行车上跳下来拦住道路，谦卑却勇敢地扮演上帝天使的角色。
 傍晚来临，但白昼尚未消逝，尽管下午显得那么漫长。西蒙的老怀表——当天早上在威瑟姆（Witham）校准过——显示才四点半。天色从未真正明亮过，只是不知不觉地暗向黄昏。灰色似乎加深了一些，沉淀了一些，但仅此而已。正如丹特先生（Mr. Dent）所说，这是人们忘记时间的一天，他们完全有理由忘记正确的时间。西蒙突然觉得仿佛自己至少一周没看过日出或日落了。昨天只有匆匆的日落，仓促地抹去，而今天，若有那转瞬即逝的告别亮光，也必定是在他们仍在农场时就已消逝。黑夜正不当地降临到这片从未得到充足阳光的灰绿色土地上，正如黑夜不公地降临到那些错过了光彩与荣耀的生活。他渴望看到西边亮起一道光，照亮银色水面的粼粼波光，重新渲染这片沉郁、中性的大地。
 太阳——悬在海上的夕阳——本会让事情对他们俩都容易些，尤其是对他的妻子。即便她能看到的那么少，温暖和光亮至少会温柔地停留在她的眼睑上。在微笑的天空下，麻烦和变故总是更容易承受；它不会嘲笑麻烦，而微笑的脸庞却常常如此。雨水和黑暗似乎将麻烦收拢得更紧，以至于变故成了一种无名的危险，每一步都踏入虚空。但对于这些整天似乎在流浪的迷途之人，不会有阳光；只有西沉的暮霭中那纹丝不动的雾息，注满了底部是大海的巨碗。
 
@@ -3218,12 +3292,13 @@ The drop from the highway was like being dropped from a cliff, so distinct was t
 The straight miles dragged reluctantly past their heavy wheels, and on the unending road they seemed to go forward without purpose and to be set on a journey that had no goal. When at length the stretches of meadow and cropped land gave place to the pale-coloured desert of the sand, there seemed no possible reason why one should cease and the other begin. Away out behind the mist there was a living, moving tide, but here on the marsh there was no consciousness of tide. Things just stopped, that was all, and from the garden became the waste, just as the growth and renewal of life had stopped for the old pair, leaving nothing but desolation before their feet.
 
 ===Chinese===
-直到失去这条路，他们才会意识到这条久惯之路永恒的慰藉。他们无数次行驶其上，心中翻腾着愤怒与憎恨，但走过之后总是变得更富有。西蒙一心想着布林德贝克和富庶农场的一切好处，却不知道他每想一次都在推开自己真正的财富。然而，在他余生中，当他行驶在一条未被岁月 consecrated 的道路上时，当他向路旁打招呼的人们并非毕生链条的一部分时；当道路的转弯不再是画册，每座房子不再在其应在的位置并永远如此时；当他暮色中停在一道大门前，知道那不是他家时；当他终于走进一栋毫无意义的建筑，知道那不是家时——他会明白这一切。
+
+直到失去这条路，他们才会意识到这条久惯之路永恒的慰藉。他们无数次行驶其上，心中翻腾着愤怒与憎恨，但走过之后总是变得更富有。西蒙一心想着布林德贝克和富庶农场的一切好处，却不知道他每想一次都在推开自己真正的财富。然而，在他余生中，当他行驶在一条未被岁月祝圣的道路上时，当他向路旁打招呼的人们并非毕生链条的一部分时；当道路的转弯不再是画册，每座房子不再在其应在的位置并永远如此时；当他暮色中停在一道大门前，知道那不是他家时；当他终于走进一栋毫无意义的建筑，知道那不是家时——他会明白这一切。
 但此刻他既未想及当下，也未想及漫长过往的大部分。他的心思被当天的事件异常激发，在布林德贝克的未来与他和威尔共度的遥远少年时代之间轻易摇摆。布林德贝克在任何意义上从未成为他的家，但对他的召唤却是对过去的召唤。两位老人将为彼此重焕青春，聚在一起时忘却老去。他们本能地转向彼此，正如所有人转向那些能为他们重现生命初始的人。在沼泽上，西蒙总感到无比苍老，岁月像真正的重担压在他身上。他看到自己回头凝视岁月，如同凝视自己骄傲中创造出的怪物，此刻及永远都已失控。有威尔在身边，岁月将像往常一样横亘在前方，绵延起伏的草甸仍未被时光之犁耕耘。因为他们曾一起年轻，所以不可能真正老去。因为他们曾一起年轻，所以能微笑着、肩并肩步入那难以置信的坟墓。
 他的渴望并非有如此明确的思维框架，尽管他意识到其中蕴含着使他定心的动机。他只是向着它的实现迈进，正如所有未受教导的灵魂自然趋向从压力中解脱。谈话结束后，他几乎记不起萨拉，那谈话几乎没有结束，像一根散开的绳，无人费心去数松开的股线。他跨越岁月的那伟大一跃将他高高举过萨拉和乔迪的头顶。求学岁月，那些攀爬、奔跑、饥饿的岁月，比婚姻和中年那沉重、负有责任的岁月更清晰地浮现在他眼前。他看到自己和威尔追逐猎犬，在金光闪烁的暮潮平静湖泊中涉水，在缓缓升起的月亮下滑冰。他看到一个青涩少年羞怯却坚定地去第一个雇主家，在留在身后的弟弟敬畏眼中已是男人。他听到自己赚到的第一笔钱叮当作响，那钱直接从他口袋进了家庭钱袋。他交出时毫无懊悔，空空的双手继续因骄傲而激动。后来，他讨了几先令给自己和威尔，从那时起，从未想过那笔钱是礼物之外的东西。
 他们终于来到那个危险的直角转弯处，道路将他们抛向沼泽，马儿开始颠簸着下山时，一辆汽车沿着开阔的道路缓缓驶过他们上方。尽管天光尚存，尾灯已经亮起，仿佛汽车正要启程远行而非归家。然而它开得很慢，几乎不情愿，像一个不断回头张望的人。仿佛它只是在等待机会掉头。但它始终在缓缓远去，那抹红光——在暮色中还几乎无法显形——似乎在道路的一个弯处犹豫了片刻，然后，仿佛一只手掌在它面前一拍，突然消失了。
 从大路下来的落差就像从悬崖上坠落，沼泽的孤寂感如此鲜明地袭来。将他们联结成有目的线路的纽带断裂了，留给他们的是无人知晓的流浪者身份。几座农舍在沉寂的光线中显得毫无生气，总是越过矮小的屋顶凝视遥远的地平线。几棵树木突然在面前拔地而起，在毫无意义的场景中显得陌生，几乎带着暴力的个性。
-笔直的英里不情愿地拖过沉重的车轮，在无尽的道路上他们似乎漫无目的地前行，踏上一段没有终点的旅程。当绵延的草地和耕地最终让位于苍白的沙地荒漠时，似乎没有可能的理由解释为何一个停止而另一个开始。雾霭背后有一片生机勃勃、涌动的潮汐，但在这片沼泽上，却没有潮汐的意识。万物只是停止了，仅此而已，从花园变成了荒地，正如这对老夫妇的生命成长与更新已经停止，只剩下他们脚前的荒凉。
+笔直的英里不情愿地拖过沉重的车轮，在无尽的道路上他们似乎漫无目的地前行，踏上一段没有终点的旅程。当绵延的草地和耕地最终让位于苍白的沙地荒漠时，似乎没有可能的理由解释为何一个停止而另一个开始。雾霭背后有一片生机勃勃、涌动的潮汐，但在这片沼泽上，却没有潮汐的意识。万物只是停止了，仅此而已，从田园变成了荒地，正如这对老夫妇的生命成长与更新已经停止，只剩下他们脚前的荒凉。
 
 ===Original===
 Yet still the earth was with them, and Simon turned his eyes again and again to its vague outlines with relief. Across the bay the cone of the Knott still held to its tangibility and form, protesting against the swamping hand of night. The crown of it, fitted with wood as closely as with a cap, was darker against the sky than the shadowy slopes on which the houses climbed. And, nearer inland still, on the low edge of shore that was like a trail of smoke on the farther side of the sands, a blur of formless yet purposeful grey showed where the tiny hamlet of Sandyeat clustered about the "Ship."
@@ -3232,20 +3307,22 @@ The house was dark, but they were accustomed to that, used to the door that woul
 So lonely looked the place, that it seemed as if it might even revenge itself upon those who had the temerity to awaken it during that sinking hour, but, as they reached the gate, the old dog asleep in a loose box aroused himself to a hoarse, recognising bark. The few cows, also, waiting to be fed, sent out deep complaints at the sound of the coming wheels. And as they finally rattled into the uneven yard, a woman's figure stood up and waved to them from the seawall.
 
 ===Chinese===
+
 然而大地仍与他们同在，西蒙一次又一次地将目光转向它模糊的轮廓，感到宽慰。海湾对面，诺特山（Knott）的锥形山体仍固守着它的实体与形态，抗拒着黑夜的吞噬之手。山顶覆盖着林木，像戴着一顶帽子，在天空映衬下比房屋攀爬的阴影斜坡更显深暗。而在更靠近内陆的地方，在沙滩另一侧如一缕轻烟般的海岸低洼处，一抹无形却带有目的性的灰色模糊地显现出来，那是桑迪特（Sandyeat）小村簇拥着“船”号酒馆的地方。
 桑德霍尔斯（Sandholes）已在眼前，马儿加快了步伐，战胜了最后几码令人疲倦的路途。当他们接近那栋房子——白色门脸矗立在身后隐约的建筑群前——他们一如既往地感受到一种悲伤与解脱的交织。并非因为这地方在荒芜田野中的凄凉空寂令他们悲伤。多年来，它对他们而言已成为一种氛围，而非视觉之物。他们只是因其对他们而言是失败与失落的核心而感到沮丧。同样，他们也因其而感到解脱、庄严、得到庇护和慰藉，因为这是他们躲避世界的藏身之处，也是他们仅有的欢乐记忆的核心。
 房子一片漆黑，但他们已习惯了，习惯了那扇无论怎么敲都不开的门，习惯了那些无论怎么招呼都永远不会框出一张脸的窗户。他们习惯了在渐浓的暮色中跌跌撞撞走进屋里，划亮火柴只给他们留下身后死寂等待的物品的僵硬轮廓。他们也习惯了火柴划亮时升起的恐惧——空房子里可能发生了可怕的变故；甚至那些等待的物品也可能在他们离开时背叛了他们。
-这地方看起来如此孤独，仿佛它甚至会报复那些胆敢在沉落时刻唤醒它的人，但当他们到达院门时，睡在松狗舍里的老狗被惊醒了，发出一声嘶哑的、认出他们的吠叫。几头等待喂食的奶牛也随着车轮靠近的声音发出深沉的抱怨。当他们最终颠簸着驶入坑洼不平的院子时，一个女人的身影从海堤上站起来向他们挥手。
+这地方看起来如此孤独，仿佛它甚至会报复那些胆敢在沉落时刻唤醒它的人，但当他们到达院门时，睡在牲口棚隔间里的老狗被惊醒了，发出一声嘶哑的、认出他们的吠叫。几头等待喂食的奶牛也随着车轮靠近的声音发出深沉的抱怨。当他们最终颠簸着驶入坑洼不平的院子时，一个女人的身影从海堤上站起来向他们挥手。
 
 ## Part III May / 第三部 梅
 
-### I
+### I / I
 
 ===Original===
 The afternoon which had seen Sarah's short-lived splendour had been sweet also for May. Sweeter, indeed, since for her there was no clashing of fierce passions to jar the tender witchery of her mood. And though the glamour was of the past—a sheet of gold as of sunlight far at the back of her mind; a sea of gold from which she moved ever inward towards the darkness of the hills—a tongue of light had suddenly darted from it to stream like a golden windblown ribbon over her path. That light was the knowledge that in her own hands lay the possibility of Geordie's return.
 
 ===Chinese===
-那个见证了萨拉短暂辉煌的下午，对梅来说也是甜美的。其实更甜，因为她的世界里没有猛烈的情感碰撞来扰乱这份温柔的陶醉。虽然那魔法属于过去——是一片金光，如阳光般远在她脑海深处；是一片金色的海洋，她从中一直向山峦的幽暗处走去——但一道光舌忽然从那片金海中射出，像一条被风吹动的金色丝带，飘落在她前方的路上。那道光，就是她知道乔迪（Geordie）的回归可能就握在她自己手中的知识。
+
+那个见证了萨拉短暂辉煌的下午，对梅来说也是甜美的。其实更甜，因为她的世界里没有猛烈的情感碰撞来扰乱这份温柔的陶醉。虽然那魔法属于过去——是一片金光，如阳光般远在她脑海深处；是一片金色的海洋，她从中一直向山峦的幽暗处走去——但一道光舌忽然从那片金海中射出，像一条被风吹动的金色丝带，飘落在她前方的路上。那道光，就是她深知，乔迪（Geordie）能否归来或许正握在她自己手中。
 
 ===Original===
 Youth came back to her with the thought, and she sat straighter still in the trap, holding her unused whip at a jaunty angle across the elastic bar of the reins. The good horse swung homwards in a generous stride; the bright wheels of the dogcart flashed through the dull country like a whirled autumn leaf. The passersby found a special sweetness in her ready smile, because it reflected the secret in her heart. As they went on their way they said what they always said—that it was a marvel she had not married long ago.
@@ -3257,7 +3334,8 @@ Youth came back to her with the thought, and she sat straighter still in the tra
 Yet the secret, fair as it was, had also the folly of all great ventures, since, in laying her hands upon the future, she risked the memory that had coloured her whole life. To bring Geordie home might mean nothing but disappointment for herself, sordid disappointment and shame for a misspent girlish dream. Things would be different, at the very best; part of the memory would have to go. But the chief people to be considered were the old folks who had so often been the footballs of fate. Nothing that she might fear on her own account should stand in the way of this sudden fulfilment for a frustrated old man, this light to the eyes for an old woman going blind. In any case May was the sort that would tenderly handle the cracked and mended pot right up to the moment of dissolution at the well. No disappointment that Geordie could bring her would remain sordid for very long. Out of her shattered idols her wisdom and humour would gather her fresh beauty; clear-eyed, uplifting affection for youthful worship, and pity and tenderness for passion.
 
 ===Chinese===
-然而这个秘密，虽然美好，却也带着所有伟大冒险的鲁莽——因为，当她伸手去够未来时，她押上的是染色了她整个人生的记忆。把乔迪带回来，对她自己而言可能只有失望——肮脏的失望，以及为一个虚度的少女梦而生的羞耻。再好的结局也不过是物是人非；记忆的一部分势必得割舍。但最该顾念的人，是那两位屡屡被命运当皮球踢的老人。她自己可能畏惧的任何事，都不该阻碍这位失意老人突然降临的圆满，不该阻碍这位正在失明的老妇人眼前的光亮。无论如何，梅是那种人——哪怕一只裂了又补了的陶罐，她也会温柔地捧着，直到它在井边碎裂的那一刻。乔迪带给她的一切失望，都不会肮脏太久。从她破碎的偶像废墟中，她的智慧与幽默会拾起新的美；目光清明，升华少年人的崇拜为深情，对激情则报以怜悯与柔情。
+
+然而这个秘密，虽然美好，却也带着所有伟大冒险的鲁莽——因为，当她伸手去够未来时，她押上的是渲染了她整个人生的记忆。把乔迪带回来，对她自己而言可能只有失望——肮脏的失望，以及为一个虚度的少女梦而生的羞耻。再好的结局也不过是物是人非；记忆的一部分势必得割舍。但最该顾念的人，是那两位屡屡被命运当皮球踢的老人。她自己可能畏惧的任何事，都不该阻碍这位失意老人突然降临的圆满，不该阻碍这位正在失明的老妇人眼前的光亮。无论如何，梅是那种人——哪怕一只裂了又补了的陶罐，她也会温柔地捧着，直到它在井边碎裂的那一刻。乔迪带给她的一切失望，都不会肮脏太久。从她破碎的偶像废墟中，她的智慧与幽默会拾起新的美；目光清明，升华少年人的崇拜为深情，对激情则报以怜悯与柔情。
 
 ===Original===
 It was true that Sarah had already rejected her offer—brutally, almost, in her determination that May should suffer no further for her son. But May had already almost forgotten the rough sentences which for the time being had slammed the opening door in her eager face. Sarah was strong, she knew, but she herself, because of love in the past and pity in the present, felt stronger still. She said to herself, smiling, that sooner or later she would find an argument that would serve. Sooner or later Sarah would yield, and share with secret delight in the surprise that they would so gaily prepare for the old man. Sooner or later the boat would put out from port that carried the lost lad—Geordie, with his pockets empty but his heart full, and every nerve of him reaching towards his home.
@@ -3299,13 +3377,14 @@ She talked until he was tired, and then she made his tea, and left him happy wit
 She went upstairs again to put on her coat and hat, wondering as she did so what her father would have to say. He would be sure to enquire what took her across the sands so late, yet he would wonder and fret if she left him without a word. Geordie's name had dropped into silence between them for many a year, and, lately as she had spoken it to Sarah, it would be hard to speak it now. She knew only too well what her father would think of her offer of hard-saved gold. He had always been bitter against Geordie for her sake, and would want no wastrel fetched overseas to play on her pity again. She stole halfway down the stairs, and then was vexed with herself and went up again with a resolute tread. Once more she hesitated, with her hand on the door-latch, and then it slipped from her finger and she found herself in the room.
 
 ===Chinese===
-她又上楼去穿外套戴帽子，一边做一边想父亲会说什么。他肯定会问她这么晚了为什么还要过沙滩去，可如果她不辞而别，他又会着急烦恼。乔迪的名字已经在他们之间沉默了许多年，虽然她不久前才在萨拉面前提起过，此刻再说却很难。她太清楚父亲会怎么看待她拿出辛苦攒下的积蓄这件事了。他一直因为她而怨恨乔迪，绝不会乐意让一个浪荡子从海外回来再利用她的同情心。她悄悄溜下楼梯走到一半，又生自己的气，转身上楼时脚步坚决。到了门口，她的手搭在门闩上，又一次犹豫了，然后门闩从指间滑落，她发现自己已经站在了房间里。
+
+她又上楼去穿外套戴帽子，一边做一边想父亲会说什么。他肯定会问她这么晚了为什么还要过沙滩去，可如果她不辞而别，他又会着急烦恼。乔迪的名字已经在他们之间沉默了许多年，虽然她不久前才在萨拉面前提起过，此刻再说却很难。她太清楚父亲会怎么看待她拿出辛苦攒下的积蓄这件事了。他一直因为她而怨恨乔迪，绝不会乐意让一个浪荡子从海外回来再利用她的同情心。她悄悄溜下楼梯走到一半，又生自己的气，转身上楼时脚步坚决。到了门口，她的手搭在门闩上，又一次犹豫了，然后她松开手推门而入，发现自己已经站在了房间里。
 
 ===Original===
 Fleming looked up from his paper with his faded eyes. "Off again, lass?" he enquired, noticing how she was dressed. "Is there a pill-gill Milthrop way tonight?"
 
 ===Chinese===
-弗莱明（Fleming）从报纸上抬起头，用他那双浑浊的眼睛看着她。"又要出去，丫头？"他注意到她的打扮，问道。"今晚米尔索普（Milthrop）那边有什么聚会吗？"
+弗莱明（Fleming）从报纸上抬起头，用他那双浑浊的眼睛看着她。“又要出去，丫头？”他注意到她的打扮，问道。“今晚米尔索普（Milthrop）那边有什么聚会吗？”
 
 ===Original===
 She shook her head.
@@ -3317,43 +3396,43 @@ She shook her head.
 "Not as I know of. … Nay, I'm sure there's not." She stood staring at him, uncertain what to say, and then her eyes, as if of their own accord, turned back towards the sands. "I just felt like going out a bit again, that's all."
 
 ===Chinese===
-"据我所知没有。……不，肯定没有。"她站着看着他，不知该怎么说，然后她的眼睛仿佛不由自主地又转向了沙滩那边。"我就是想再出去走走，没什么别的。"
+“据我所知没有。……不，肯定没有。”她站着看着他，不知该怎么说，然后她的眼睛仿佛不由自主地又转向了沙滩那边。“我就是想再出去走走，没什么别的。”
 
 ===Original===
 "Likely you're going up road for a crack wi' Mrs. Bridge?"
 
 ===Chinese===
-"大概是想沿路去跟布里奇太太（Mrs. Bridge）聊天吧？"
+“大概是想沿路去跟布里奇太太（Mrs. Bridge）聊天吧？”
 
 ===Original===
 "Nay … I didn't think o' going there."
 
 ===Chinese===
-"不……我没想上那儿去。"
+“不……我没想上那儿去。”
 
 ===Original===
 "To t'station, happen?"
 
 ===Chinese===
-"那是去车站？"
+“那是去车站？”
 
 ===Original===
 "Nor that, neither. …" There was a little pause. "Just—out," she added, and the note in her voice seemed to reach before her over the sandy waste. Fleming heard it, and saw the track of her gaze as well.
 
 ===Chinese===
-"也不是。……"沉默了片刻。"就是——出去走走，"她补了一句，而她声音里那个音符仿佛已经先她一步，飘过了荒凉的沙地。弗莱明听见了，也看见了她目光掠过的方向。
+“也不是。……”沉默了片刻。“就是——出去走走，”她补了一句，而她声音里那个音符仿佛已经先她一步，飘过了荒凉的沙地。弗莱明听见了，也看见了她目光掠过的方向。
 
 ===Original===
 "What's up, lass?" he asked quietly, letting his paper drop. "What d'you want to do?"
 
 ===Chinese===
-"怎么了，丫头？"他轻声问道，放下了报纸。"你想干什么？"
+“怎么了，丫头？”他轻声问道，放下了报纸。“你想干什么？”
 
 ===Original===
 She braced herself then, swinging round to him with one of her cheerful laughs. "You'll think I'm daft, I know," she said, looking down at him with dancing eyes, "but I'm right set on seeing Mrs. Thornthet again tonight. We'd a deal to say to each other this morning, but we didn't finish our talk. I thought I could slip over sand and back before it was dark."
 
 ===Chinese===
-她振作起来，转身朝他露出一个开朗的笑。"我知道你会觉得我疯了，"她低头看着他，眼睛里闪着光，说道。"但我今晚真的特别想再见索恩思韦特太太一面。我们今天早上有很多话要说，可没来得及说完。我想趁天黑前溜过沙滩去去就回。"
+她振作起来，转身朝他露出一个开朗的笑。“我知道你会觉得我疯了，”她低头看着他，眼睛里闪着光，说道。“但我今晚真的特别想再见索恩思韦特太太一面。我们今天早上有很多话要说，可没来得及说完。我想趁天黑前溜过沙滩去去就回。”
 
 ===Original===
 Fleming looked perturbed.
@@ -3365,37 +3444,37 @@ Fleming looked perturbed.
 "It's over late for that, isn't it?" he asked. "Light's going pretty fast an' all. Hadn't you best bide till morning, and gang then?"
 
 ===Chinese===
-"那太晚了吧，不是吗？"他问道。"天色暗得很快呢。你最好等到明天早上再去？"
+“那太晚了吧，不是吗？”他问道。“天色暗得很快呢。你最好等到明天早上再去？”
 
 ===Original===
 "I don't feel as I can. I'm set on going tonight. I've often been across as late, you'll think on. I'll take right good care."
 
 ===Chinese===
-"我觉得等不了。我今晚非去不可。你知道的，我以前也这么晚去过。我会小心的。"
+“我觉得等不了。我今晚非去不可。你知道的，我以前也这么晚去过。我会小心的。”
 
 ===Original===
 "What about tide?"
 
 ===Chinese===
-"潮水呢？"
+“潮水呢？”
 
 ===Original===
 "Not for a couple of hours yet, and I've not that much to say. Boat's ready alongside channel; it nobbut wants shoving off. I'll be there and back before you can say knife."
 
 ===Chinese===
-"还有两个钟头呢，我也没太多话要说。船就在河道边停着，推一下就走。我去去就回，快得很。"
+“还有两个钟头呢，我也没太多话要说。船就在河道边停着，推一下就走。我去去就回，快得很。”
 
 ===Original===
 "Ay, well, then, you'd best be off, and look sharp about it!" Fleming conceded in a reluctant tone. "I'll have t'lamp put in winder as usual to set you back. Don't you get clattin' now and forget to see if it's there."
 
 ===Chinese===
-"好吧，那你就赶紧去吧，快去快回！"弗莱明不情愿地让步了。"我照老规矩把灯放在窗户上给你照路。你可别光顾着聊天，忘了看灯在不在。"
+“好吧，那你就赶紧去吧，快去快回！”弗莱明不情愿地让步了。“我照老规矩把灯放在窗户上给你照路。你可别光顾着聊天，忘了看灯在不在。”
 
 ===Original===
 "I'll look out for it, don't you fret. Like as not I'll never go inside the house. There's just something I want to make sure of before I sleep."
 
 ===Chinese===
-"我会留意的，别担心。我很可能连屋都不会进去。就是有件事想在睡觉前确认一下。"
+“我会留意的，别担心。我很可能连屋都不会进去。就是有件事想在睡觉前确认一下。”
 
 ===Original===
 She nodded brightly and began to move away, but he called her back before she reached the door. With the quickness of those who lie long in a sick room, he had noticed the change in her atmosphere at once. Restlessness and impatience were strange things to find in May, and there was a touch of excitement in her manner as well. He looked at her thoughtfully as she retraced her steps.
@@ -3407,7 +3486,7 @@ She nodded brightly and began to move away, but he called her back before she re
 "Is there any news o' that wastrel lad o' theirs? Happen he's thinking o' coming back?"
 
 ===Chinese===
-"是不是他们那个浪荡小子有什么消息？他是不是想回来了？"
+“是不是他们那个浪荡小子有什么消息？他是不是想回来了？”
 
 ===Original===
 The words spoken from another's mouth brought a rush of certainty to her longing heart. She answered him confidently, as if she held the actual proof.
@@ -3419,25 +3498,25 @@ The words spoken from another's mouth brought a rush of certainty to her longing
 "That's it, father! That's right." She laughed on a buoyant, happy note. "Our Geordie's coming home!"
 
 ===Chinese===
-"就是这么回事，爹！没错。"她用轻快而快乐的声调笑了起来。"我们的乔迪要回家了！"
+“就是这么回事，爹！没错。”她用轻快而快乐的声调笑了起来。“我们的乔迪要回家了！”
 
 ===Original===
 "Tonight?" Fleming's mouth opened. "D'ye mean he's coming tonight?"
 
 ===Chinese===
-"今晚？"弗莱明张大了嘴。"你是说他今晚就回来？"
+“今晚？”弗莱明张大了嘴。“你是说他今晚就回来？”
 
 ===Original===
 "Nay, I don't know about that!" She laughed again. "But it'll be before so long. I feel as sure about it as if he was knocking at Sandholes door!"
 
 ===Chinese===
-"不，那倒不知道！"她又笑了。"但不会太久了。我确信得很，就好像他正在敲桑德霍尔斯的门似的！"
+“不，那倒不知道！”她又笑了。“但不会太久了。我确信得很，就好像他正在敲桑德霍尔斯的门似的！”
 
 ===Original===
 "You've no call to be glad of it, as I can see," Fleming said, with a touch of fretfulness in his tone. "Are you thinking o' wedding him after all this time?"
 
 ===Chinese===
-"你有什么好高兴的呢，我实在看不出，"弗莱明说，语气中带着一丝烦躁。"过了这么多年，你难道还想嫁给他？"
+“你有什么好高兴的呢，我实在看不出，”弗莱明说，语气中带着一丝烦躁。“过了这么多年，你难道还想嫁给他？”
 
 ===Original===
 Her head drooped a little.
@@ -3449,25 +3528,25 @@ Her head drooped a little.
 "I'm past thinking o' that, and he'll have been past it long ago. I'm just glad for the old folks' sake, that's all. It's like as if it was somebody dead that was coming back, so that I needn't believe in death and suchlike any more. It's like as if it's myself as is coming back—as if I should open door and see the lass I used to be outside."
 
 ===Chinese===
-"我早就不想那些了，他大概也早不想了。我只是为两位老人高兴，仅此而已。就好像是一个已经死了的人回来了，那样我就不用再相信死亡什么的了。就好像是我自己回来了——好像打开门就能看到门外站着从前的我。"
+“我早就不想那些了，他大概也早不想了。我只是为两位老人高兴，仅此而已。就好像是一个已经死了的人回来了，那样我就不用再相信死亡什么的了。就好像是我自己回来了——好像打开门就能看到门外站着从前的我。”
 
 ===Original===
 "I'd be glad to see you settled afore I went, but not wi' an idle do-nowt as'd spoil your life. It'll be queer to me if Geordie Thornthet's made much out. He was a wastrel, right enough, for all his wheedlin' ways."
 
 ===Chinese===
-"我倒巴不得在我走之前看到你有了归宿，但不是跟一个游手好闲、毁你一辈子的混小子。乔迪·索恩思韦特要是能干出什么名堂来，那才叫怪了。他就是个浪荡子，没错，别看他嘴甜。"
+“我倒巴不得在我走之前看到你有了归宿，但不是跟一个游手好闲、毁你一辈子的混小子。乔迪·索恩思韦特要是能干出什么名堂来，那才叫怪了。他就是个浪荡子，没错，别看他嘴甜。”
 
 ===Original===
 "I'm past thinking o' marriage," she said again. "It's just what it means to the old folks, poor old souls!"
 
 ===Chinese===
-"我已经不想结婚的事了，"她又说了一遍。"我只是可怜那两位老人家！"
+“我已经不想结婚的事了，”她又说了一遍。“我只是可怜那两位老人家！”
 
 ===Original===
 "Ay. They've had a mighty poor time, they have that." He sighed, thinking of many a tale of woe unfolded by Simon beside his bed. Then he looked up at her with a whimsical smile. "They'd nobbut the one bairn, same as your mother and me, and there's been whiles I've been real mad because you weren't a lad. Ay, well, I've lived to see the folly o' my ways, and to thank God I'd nobbut a lass! You're worth a dozen Geordie Thornthets any day o' the week.…"
 
 ===Chinese===
-"是啊。他们过的日子可真苦，确实如此。"他叹了口气，想起西蒙在他床边讲过的那些苦难事。然后他抬起头，朝她露出一个古怪的微笑。"他们就这一个孩子，跟你娘和我一样，有好些时候我真恨你不是个男娃。唉，好吧，我活到这把年纪，总算明白了自己的蠢，也学会感谢上帝我只有你一个闺女！你比一打乔迪·索恩思韦特加起来都强，任何时候都是。……"
+“是啊。他们过的日子可真苦，确实如此。”他叹了口气，想起西蒙在他床边讲过的那些苦难事。然后他抬起头，朝她露出一个古怪的微笑。“他们就这一个孩子，跟你娘和我一样，有好些时候我真恨你不是个男娃。唉，好吧，我活到这把年纪，总算明白了自己的蠢，也学会感谢上帝我只有你一个闺女！你比一打乔迪·索恩思韦特加起来都强，任何时候都是。……”
 
 ===Original===
 She was gone with an answering smile directly he finished his speech, and the sound of her feet was light and swift on the stair. Hearing her, he, too, seemed to see her a girl again, gone to meet Geordie Thornthwaite along the shore. But instead of reviving and cheering him, it made him sad. He was too near the end to wish himself back at the start. He glanced at the lamp on the table to make sure that it was filled, and settled himself back to his papers with a sigh.
@@ -3475,7 +3554,7 @@ She was gone with an answering smile directly he finished his speech, and the so
 ===Chinese===
 他话音刚落，她便笑着走了，脚步轻快地落在楼梯上。听着那脚步声，他仿佛也看见了她还是个小姑娘的时候，沿着海岸去赴乔迪·索恩思韦特的约会。但这情景并没有让他振作、让他高兴，反而让他难过。他离终点太近了，不可能再想回到起点。他瞥了一眼桌上的灯，确认油是满的，然后叹了口气，又靠回报纸上。
 
-## II
+## II / II
 
 ===Original===
 May stopped to speak to the hired girl as she went out, and was alarmed by the creeping dusk already in the inn. She breathed again when she was in the road, and saw the dull light holding yet on either hand. The soft closing of the door behind her back gave her a long-forgotten thrill, bringing back similar autumn evening hours, when she had gone to meet a lover from over the sands.
@@ -3487,7 +3566,7 @@ May stopped to speak to the hired girl as she went out, and was alarmed by the c
 She got down to the shore about the time that the scene at Blindbeck was drawing to an end. She hurried, not only because she had little or no time to waste, but because she could not have gone slowly if she had tried. The young May had never gone slowly, who was all kindness and knew nothing of pride. She ran down the shingle and across the sand, only pausing to draw breath and to reprove herself at the channel's edge. Passersby on the flat road stopped to stare at her as she sped across, wondering what she could be doing at that hour. Pausing, she looked across at the farm before she bent to the boat, chiding herself for her almost childish haste. But her tongue ached to let loose the words of persuasion that she carried with her, and her heart ached for the word of permission that she was sure she would carry back. She did not doubt for a moment that Sarah would give way, so strong was her inward belief that Geordie was coming home.
 
 ===Chinese===
-她赶到岸边的时候，布林德贝克那边的场面差不多快收场了。她一路小跑，不仅因为几乎没有时间可浪费，还因为她想慢也慢不下来。年轻的梅从来没有慢过，她浑身上下都是善意，不知道骄傲为何物。她跑下卵石滩，跑过沙地，只在水道边上停下来喘了口气、责备自己太急。平坦大路上的行人停下脚步盯着她疾跑而过，纳闷她这个时候在干什么。她站住脚，朝对岸的农场望了一眼，才弯腰去解船缆，心里嗔怪自己简直像个孩子似的急不可耐。可她的舌头急切地想要释放那些带来的劝说的话，她的心也在急切地盼着那一句许可——她确信自己一定能带回去。她一刻也没有怀疑萨拉会让步，因为"乔迪（Geordie）要回来了"这个信念在她心里太强烈了。
+她赶到岸边的时候，布林德贝克那边的场面差不多快收场了。她一路小跑，不仅因为几乎没有时间可浪费，还因为她想慢也慢不下来。年轻的梅从来没有慢过，她浑身上下都是善意，不知道骄傲为何物。她跑下卵石滩，跑过沙地，只在水道边上停下来喘了口气、责备自己太急。平坦大路上的行人停下脚步盯着她疾跑而过，纳闷她这个时候在干什么。她站住脚，朝对岸的农场望了一眼，才弯腰去解船缆，心里嗔怪自己简直像个孩子似的急不可耐。可她的舌头急切地想要释放那些带来的劝说的话，她的心也在急切地盼着那一句许可——她确信自己一定能带回去。她一刻也没有怀疑萨拉会让步，因为“乔迪（Geordie）要回来了”这个信念在她心里太强烈了。
 
 ===Original===
 At last she pushed off, stepped in and punted herself across, and once out again on dry ground tried to hold herself to a walk. The sand, ribbed and hard beneath her feet, spoke to the fact that the tide had been gone for hours. It was extraordinary how forgotten the sands always seemed as soon as the tide had gone away. Only those who had proved it by daily experience could believe that the water would ever return. Even to them it remained something of the miracle that it was in truth, arousing continually a thrill of awed surprise. Yet, side by side with that impression of final retreat, of waste that had always been waste and would never be reclaimed, was one of a brooding terror that was only waiting its hour. The sea and the sands were like cat and mouse, May thought—the one, aloof, indifferent, yet always poised to leap; the other, inert, paralysed though apparently free, and always the certain victim in the end.
@@ -3499,13 +3578,15 @@ At last she pushed off, stepped in and punted herself across, and once out again
 She looked behind and before from the quiet home which she had left to the still more lonely and quiet house which was her goal. There was a point about halfway across at which it seemed as if she would never reach the one, never get back to the other in all time. Both seemed to recede from her equally as she moved, vague shapes formed only of imagination and the mist. Just for a moment that vagueness of things which she knew to be concrete caught her by the throat. The little that she could see of the earth was so cloudlike, so lacking in sturdy strength. The very shore of the marsh looked as though a breath might dissolve it in thin air. Though the distance across was little more than a mile, the feeling of space around her was infinite as the sky. The sands seemed suddenly to become a treadmill under her feet, turning and turning, but never bringing her to the horizon which she sought. The whole doorway of the bay was blocked by the great wall of mist, and over the Lake mountains there was a smother of mist, and mist over all the land that went east to the Pennine range. She began to fear even the crinkled sand which felt so firm, as if it might suddenly sway and shift like one of the many traps with which the bay was sowed. Behind her, the grey, faint-gleaming strip of the channel seemed to cut her off from her safe home. A slice of the bank broke suddenly with an echoing spash, chilling her with the lonely terror of water that has a victim in its hold. The boat, helpless-looking, inert, a mere black speck on the channel edge, seemed the only insoluble thing beside herself. She longed for the comfort of her feet on thearred boards, for the reassurance of her hands against the sculls. It was a moment or two before she had the courage to let it go, and face a world that was full of bodiless shapes and evanescent shores.
 
 ===Chinese===
-她从身后那个安静的家向前望去，又望向前方那个更加孤寂冷清的目标。走到大约一半的时候，她觉得似乎永远也到不了对岸，也永远回不到出发的地方了。随着她往前走，两边似乎同样在后退，只剩下由想象和薄雾构成的模糊轮廓。有那么一瞬间，那些明明是实实在在的东西却如此模糊，让她喉咙一紧。她能看到的大地是那么如云似雾，那么缺乏坚实的力量。沼泽的堤岸看上去仿佛一口气就能把它吹散在空中。虽然渡过去的距离不过一英里多一点，可她四周的空间感却像天空一样无边无际。沙滩突然在她脚下变成了一架永不停歇的跑步机，转啊转，却永远到不了她渴望的地平线。整个海湾的入口被一堵巨大的雾墙堵住了，湖区群山之上弥漫着浓雾，东边一直延伸到奔宁山脉（Pennine）的土地上也全是雾。她开始害怕脚下那些踩上去明明很结实的皱褶沙地了，好像它们会突然像海湾里布满的那些陷阱一样晃动移位。身后那条灰蒙蒙、微微发亮的水道似乎将她与安全的家隔绝了。一块堤岸突然塌了下去，发出回荡的啪嗒声，那种孤零零的恐怖让她浑身发冷——水里已经有猎物了。那条船，看起来无依无靠、一动不动，只是水道边上的一个黑色小点，似乎是除了她自己之外唯一一个无法解开的谜。她渴望双脚踩在涂了焦油的木板上的那份踏实，渴望双手抵住船桨的那种安慰。过了好一会儿她才有勇气松开船缆，面对一个满是无形魅影和转瞬即逝的堤岸的世界。
+
+她从身后那个安静的家向前望去，又望向前方那个更加孤寂冷清的目标。走到大约一半的时候，她觉得似乎永远也到不了对岸，也永远回不到出发的地方了。随着她往前走，两边似乎同样在后退，只剩下由想象和薄雾构成的模糊轮廓。有那么一瞬间，那些明明是实实在在的东西却如此模糊，让她喉咙一紧。她能看到的大地是那么如云似雾，那么缺乏坚实的力量。沼泽的堤岸看上去仿佛一口气就能把它吹散在空中。虽然渡过去的距离不过一英里多一点，可她四周的空间感却像天空一样无边无际。沙滩突然在她脚下变成了一架永不停歇的跑步机，转啊转，却永远到不了她渴望的地平线。整个海湾的入口被一堵巨大的雾墙堵住了，湖区群山之上弥漫着浓雾，东边一直延伸到奔宁山脉（Pennine）的土地上也全是雾。她开始害怕脚下那些踩上去明明很结实的皱褶沙地了，好像它们会突然像海湾里布满的那些陷阱一样晃动移位。身后那条灰蒙蒙、微微发亮的水道似乎将她与安全的家隔绝了。一块堤岸突然塌了下去，发出回荡的啪嗒声，那种孤零零的恐怖让她浑身发冷——水里已经有猎物了。那条船，看起来无依无靠、一动不动，只是水道边上的一个黑色小点，似乎是除了她自己之外唯一不会消融的实体。她渴望双脚踩在涂了焦油的木板上的那份踏实，渴望双手抵住船桨的那种安慰。过了好一会儿她才有勇气松开船缆，面对一个满是无形魅影和转瞬即逝的堤岸的世界。
 
 ===Original===
 But almost before she knew it she was on the opposite side, scrambling up the stones to the grassy slope beyond, and so, panting and hurrying, to the top of the seawall. She saw at once that there was nobody in the house, that it was still with the growing stillness of augmented hours, and a further chill fell on her happy mood. Yet she was glad at least to be there to welcome the old folks when they came, and in any case they could not be very far. Every jolt of the trap must be bringing them nearer to the net which she was spreading so lovingly for their feet. They would be tired, of course, and probably very cross, but May was used to market-day moods and would not care. With affectionate ruthlessness she told herself that would yield to her all the sooner for being tired. Presently they would agree unwillingly that she might have her way, and then she would hurry home again as if on wings. They would be crosser than ever after she had gone, vexed both with her and themselves and terribly touched in their pride. And then, slowly but surely, the hope that she had forced upon them would begin to race its stimulant through their veins. They would lie down to sleep with a secret gladness that they had not the courage to confess, and would wake in the morning and know that the world had been made for them anew.
 
 ===Chinese===
-可几乎还没等她回过神来，她已经到了对岸，手脚并用地爬上石头，穿过草地斜坡，气喘吁吁地赶到了海堤顶上。她立刻看出房子里没有人，寂静在时间的累积中愈发深沉，她原本愉快的心情又添了一层寒意。不过，她至少可以在老人到家的时候迎接他们，而且不管怎样他们也不会太远了。马车每颠簸一下，都是在把她充满爱心地张开的网拉近一步。他们当然会很累，也许还会脾气很坏，但梅习惯了赶集日的情绪，不会在意。她带着深情的冷酷告诉自己，越累就越容易向她让步。过一会儿他们会不情愿地同意让她如愿，然后她就会像生了翅膀一样飞回家去。她走后他们会比之前更生气，生她的气、生自己的气，自尊心也会被狠狠刺痛。然后，缓慢却确定无疑地，她强加给他们的希望会在血管里奔涌，带着它特有的兴奋剂。他们躺下睡觉的时候会藏着一份不敢承认的隐秘欢喜，第二天早上醒来，会发现世界为他们重新造了一遍。
+
+可几乎还没等她回过神来，她已经到了对岸，手脚并用地爬上石头，穿过草地斜坡，气喘吁吁地赶到了海堤顶上。她立刻看出房子里没有人，寂静在时间的累积中愈发深沉，她原本愉快的心情又添了一层寒意。不过，她至少可以在老人到家的时候迎接他们，而且不管怎样他们也不会太远了。马车每颠簸一下，都是在把她充满爱心地张开的网拉近一步。他们当然会很累，也许还会脾气很坏，但梅习惯了赶集日的情绪，不会在意。她带着深情的冷酷告诉自己，他们越累就越容易向她让步。过一会儿他们会不情愿地同意让她如愿，然后她就会像生了翅膀一样飞回家去。她走后他们会比之前更生气，生她的气、生自己的气，自尊心也会被狠狠刺痛。然后，缓慢却确定无疑地，她强加给他们的希望会在血管里奔涌，带着它特有的兴奋剂。他们躺下睡觉的时候会藏着一份不敢承认的隐秘欢喜，第二天早上醒来，会发现世界为他们重新造了一遍。
 
 ===Original===
 She kept stopping the rush of her thoughts to send her senses over the marsh, but no sign of life came back to her, or sound of wheel or hoof. The wide stretches of grass and plough and the long length of road seemed almost as unsuggestive of human influence as the sands themselves. Swifter and swifter faded the passionate confidence which had sent her out, leaving the risks of the matter uppermost in her mind. She remembered that it was possible to be patient all one's life, and yet to wreck the fruits of it in an unguarded hour. This sudden mental and physical rashness might be symbolical of a greater rashness of the soul. Perhaps after tonight all her footholds and anchorages might go, leaving the world that she had managed so bravely only a nightmare blurred by tears.
@@ -3545,13 +3626,14 @@ She reassured him with a shake of the head and a smile, and, as in the case of M
 “You’ve been a terble while on the road, though!” she added gaily, before he could speak. “I’d about made up my mind as I’d have to be getting back.”
 
 ===Chinese===
-“不，这到底是啥事（nowt），让你这么晚还跑到这儿来？没啥事吧（nowt）？爹又病重了？他是不是在找我，兴许是？”
+
+“哎呀，到底是什么事，让你这么晚还跑到这儿来？没出啥事吧？爹又病重了？他是不是在找我，兴许是？”
 
 她摇摇头，笑了笑，让他宽心，但就像面对丹特先生（Mr. Dent）时一样，西蒙突然对笑容感到一阵反感。他这辈子还从没见过像今天这样多朝他微笑的脸。
 
-“一切都好，谢谢。……爹的情况差不多。我只是想跟索恩思韦特夫人（Mrs. Thornthet）说句话，仅此而已。
+“一切都好，谢谢。……爹的情况差不多。我只是想跟索恩思韦特夫人（Mrs. Thornthet）说句话，仅此而已。”
 
-“不过，你路上可耽搁了好久（terble）！”她在他开口前快活地补充道。“我差点都决定要回去了。”
+“不过，你路上可耽搁了好久！”她在他开口前快活地补充道。“我差点都决定要回去了。”
 
 ===Original===
 “We were kept at Blindbeck, that’s how it was,” Simon said, remembering suddenly and with gloom the precise circumstances under which they had been kept. “But if you nobbut wanted a word wi’ the missis, you could surely ha’ waited while morn. It’s a daft-like trick to be lakin’ on t’sands when it’s getting dark.”
@@ -3561,11 +3643,12 @@ His words made her turn again to throw a glance at the inn, but still there was 
 Sarah, ignoring the pair of them, had already clambered out, and Simon remembered that he had the horse to stable and the cows to milk and feed. “Danged foolishness, that’s what it is!” he growled, as he scrambled down, giving May a very unaccustomed scowl. “If I did as I ought, I’d be skifting you pretty sharp. Say what you’ve gitten to say, and then clear out!”
 
 ===Chinese===
-“我们被留在布林德贝克（Blindbeck）了，就是这样，”西蒙（Simon）说，突然阴沉地想起他们被留住的确切缘由。“可你要是只想跟夫人（missis）说句话，天亮再来也不迟嘛。天快黑了还在沙洲（sands）上玩耍（lakin’），这可真是傻透了（daft-like trick）。”
+
+“我们被留在布林德贝克（Blindbeck）了，就是这样，”西蒙（Simon）说，突然阴沉地想起他们被留住的确切缘由。“可你要是只想跟夫人说句话，天亮再来也不迟嘛。天快黑了还在沙洲上晃荡，这可真是傻透了。”
 
 他的话让她再次回头望了一眼小楼，但楼上的房间里依然没有召唤的灯光。“是啊，但潮水要到六点才涨呢，”她转过身来，哄劝似的回答道，“我不会待太久的。到我该走的时候，爹会给我点灯的。”
 
-萨拉（Sarah）对他们俩视而不见，已经自顾自爬下了车，西蒙这才想起自己还得把马牵进马厩，还得给牛挤奶喂料。“真他娘的蠢（Danged foolishness），”他一边往下爬一边咕哝道，朝梅（May）投去一道极不常见的怒视。“我要是按规矩办，早就把你赶走了（skifting）。有啥话快说，说完就滚！”
+萨拉（Sarah）对他们俩视而不见，已经自顾自爬下了车，西蒙这才想起自己还得把马牵进马厩，还得给牛挤奶喂料。“真是蠢透了，”他一边往下爬一边咕哝道，朝梅（May）投去一道极不常见的怒视。“我要是按规矩办，早就把你撵走了。有啥话快说，说完就滚！”
 
 ===Original===
 Sarah had been moving away from them towards the house, but, as May followed her, she swung about. There was no invitation, however, in her rigid face.
@@ -3579,15 +3662,16 @@ Sarah had been moving away from them towards the house, but, as May followed her
 “You’ve no business wi’ me,” Sarah said stolidly, “so you can stop off yon weam voice. You’re not coming into Sandholes tonight, May Fleming, so that’s flat!”
 
 ===Chinese===
+
 萨拉（Sarah）一直朝屋子走去，但当梅（May）跟上她时，她猛地转过身来。然而，她那僵硬的脸上并无半点邀请之意。
 
-“你没话跟我（I know on）说，”她生硬地说道，“我累坏了（rarely tired）。再说了，为闲聊几句（bit of a chat）把自己弄丢了（lossing yourself）也不值当。”
+“依我看，你跟我没什么好说的，”她生硬地说道，“我累坏了。再说了，为闲聊几句把自己弄丢了也不值当。”
 
-“我不会丢的，我不会！”梅笑着朝她走近，满怀着善意的温暖。她早已料到会受此冷遇，并未气馁。“咳，我常走那条路，对我来说就跟大路一样！下雪时我过去过——对，月光下也去过。至于乔迪（Geordie），”她带着温柔的笑意补充道，“他在漆黑的夜里也过去过，全凭鼻子认路呢！
+“我不会丢的，我不会！”梅笑着朝她走近，满怀着善意的温暖。她早已料到会受此冷遇，并未气馁。“咳，我常走那条路，对我来说就跟大路一样！下雪时我过去过——对，月光下也去过。至于乔迪（Geordie），”她带着温柔的笑意补充道，“他在漆黑的夜里也过去过，全凭鼻子认路呢！”
 
-“睡前我必须再求你一次，”她催促道，瞥了一眼正忙着照料马匹的西蒙（Simon）。我就不能进去一会儿吗？——不会待太久的。在院子里谈我的事，天已经晚了。”
+“睡前我必须再求你一次，”她催促道，瞥了一眼正忙着照料马匹的西蒙（Simon）。“我就不能进去一会儿吗？——不会待太久的。在院子里谈我的事，天已经晚了。”
 
-“你跟我没啥事（business），”萨拉冷淡地说，“所以你那套甜言蜜语（weam voice）可以收起来了。你今晚别想进桑德霍尔斯（Sandholes），梅·弗莱明（May Fleming），就这么定了（flat）！”
+“你跟我没什么事，”萨拉冷淡地说，“所以你那套甜言蜜语可以收起来了。你今晚别想进桑德霍尔斯（Sandholes），梅·弗莱明（May Fleming），就这么定了！”
 
 ===Original===
 May laughed again, but there was less confidence in the laugh. She waited to speak again until Simon had moved away, the dog leaping and barking under the horse’s nose.
@@ -3613,15 +3697,16 @@ May laughed again, but there was less confidence in the laugh. She waited to spe
 “You’d have lile or nowt to be proud on, I’ll be bound!” There was a touch of weary impatience in Sarah’s voice. “And what-like happiness would it be for you in the end? Nay, May, my girl, we’ve thrashed the matter out, and I’m overtired to be fret wi’ it tonight.”
 
 ===Chinese===
+
 梅（May）又笑了，但笑声里少了些底气。她等到西蒙（Simon）牵着马走开，狗在马鼻子底下蹦跳吠叫时，才再次开口。
 
 “这么晚还来打扰你，真是不好意思，”她开朗地说，“可我实在等不及了。说起来，是你在医生那儿说什么乔迪（Geordie）要回家，把事情都勾起来了，索恩思韦特夫人（Mrs. Thornthet）！”
 
 “没人说过他要回来，”萨拉（Sarah）冷冷地说，“从来就没有。”她大手一挥，下午那个荒谬的念头便被扫到了一边。“你该放明白些，别净想这种事！”
 
-“可你说收到他的信，要路费？”梅有些困惑，但仍坚持问道。“你说他想回来，只要有钱（brass）。”
+“可你说收到他的信，要路费？”梅有些困惑，但仍坚持问道。“你说他想回来，只要有钱。”
 
-“是啊，可没钱（brass）；所以那事儿到此为止（finished and by wi’），”萨拉说。
+“是啊，可没钱；所以那事儿到此为止，”萨拉说。
 
 “不，有钱，”梅恳求道。“大把的钱！”见对方毫无反应，她犹豫了一下。“不，索恩思韦特夫人，你别那样看着我！只要能让大伙儿高兴，钱从哪儿来又有什么关系？”
 
@@ -3629,11 +3714,11 @@ May laughed again, but there was less confidence in the laugh. She waited to spe
 
 “我确实出得起这钱——如果只是这个问题。”
 
-“是啊，可我拉不下脸（pride）来拿，”萨拉说。
+“是啊，可我拉不下脸来拿，”萨拉说。
 
 “那好，就当是我花钱买我的快乐好了！”梅哀求道。“想到是我把他接回来的，我会非常自豪的，即使他再也不会看我一眼。”
 
-“我敢说你没什么好自豪的！”萨拉的声音里带着一丝疲惫的不耐烦。“到头来，那种快乐对你又算什么呢？不，梅，我的姑娘，这事我们已经翻来覆去说透了，我累得（overtired）今晚实在没心思（fret）再谈了。”
+“我敢说你没什么好自豪的！”萨拉的声音里带着一丝疲惫的不耐烦。“到头来，那种快乐对你又算什么呢？不，梅，我的姑娘，这事我们已经翻来覆去说透了，我累得今晚实在没心思再谈了。”
 
 ===Original===
 May sighed, and stood looking at her with troubled eyes, but she was unable to let the whole of her hope go.
@@ -3657,17 +3742,18 @@ Sarah gave a sneering laugh.
 May uttered a little cry, wounded to the heart.
 
 ===Chinese===
+
 梅（May）叹了口气，用忧伤的眼神望着她，但她无法完全放弃自己的希望。
 
 “真抱歉给你添了麻烦，”她难过地说。“真是太不应该了！你就不能答应再考虑一下吗？我明天再过来谈。”
 
-“我既不想谈，也不想想，就这么定了（flat）！”萨拉（Sarah）厉声说道。“我向你保证，看见你来我就锁门，仅此而已！”
+“我既不想谈，也不想想，就这么定了！”萨拉（Sarah）厉声说道。“我向你保证，看见你来我就锁门，仅此而已！”
 
 泪水涌上了梅的眼眶。
 
 “你没理由那样责备我，”她说，声音有些哽咽。“我敢肯定，我没做错任何事。”
 
-“你多管闲事（shoved your nose into other folks’ business），”萨拉粗声粗气地说——“这就是你干的好事！请你让我们按自己的法子对付我们的孩子，那才最合我们心意！”
+“你多管闲事，”萨拉粗声粗气地说——“这就是你干的好事！请你让我们按自己的法子对付我们的孩子，那才最合我们心意！”
 
 “他以前也是我的！”梅突然脱口而出，终于被激怒了。“也许是很久以前——很多年前——但他也是我的！”
 
@@ -3709,11 +3795,12 @@ But Sarah, too, cried out before she had gone a yard, her voice harsh with wrath
 She stopped with an indrawn breath, and the door, creaking abruptly, showed that her weight was heavy on the latch. May stood still in the yard, as still as the shadow that had once again turned to ancient stone. The silence that had fallen between them seemed to push her away, to drive them so far apart that never again would they be able to speak. At last, in that terrible outpouring, May had discovered the real barrier to her desire. There were pride and generosity in the way, but there was also something which she could not fight. The monstrous, lifelong obsession of Eliza had slopped even the natural road to a mother’s heart.
 
 ===Chinese===
+
 “那我就去问索恩思韦特先生（Mr. Thornthet）！”她尖声叫道，开始走开。“也许他会替我办成，而不是你。也许他会看出这番好意，不让骄傲什么的从中作梗！”
 
 但萨拉（Sarah）还没等她走出一码远，也叫了起来，声音因愤怒和一种恐惧而变得刺耳。
 
-“你别去招惹西蒙（Simon），”她厉声叫道——“别去烦他！我已经受够了你的纠缠（worry），别再去折磨（plaguin’）他。你回你爹那儿去，别再来干涉了。你插足了我和我儿子之间，但你休想再插手我的男人！我毫不怀疑你是一片好心，可你终究不过是个爱管闲事的家伙（meddler）。对那些一再说‘不’的人，把你的善意硬塞过去从来行不通。如果你强迫他们，到头来弊大于利，差得远呢。你以为我想让乔迪穿着破烂回来，像个路上的流浪汉，活像双胞胎（couple o’ peas）一样吗？你以为我想让一个醉醺醺的废物（do-nowt）在附近游荡——也许是个贼，或者更糟？你觉得那样的人对布林德贝克（Blindbeck）算什么食物和饮料（food and drink）？伊莱莎（Eliza）已经够多话了，再加上那号人还了得！不，走的时候那小子是个孽障（limb），可他漂亮又机灵（bonny and smart），伊莱莎会永远那样想他。她心里总会觉得他比吉姆（Jim）强，不管她嘴上说得那么大声。可他要是回来丢我们的脸，那也会夺走我这一点念想。我受不了！”她激烈地结束道。“那比死还糟。我宁愿大海在他到家之前就把他收走！”
+“你别去招惹西蒙（Simon），”她厉声叫道——“别去烦他！我已经受够了你的纠缠，别再去烦他。你回你爹那儿去，别再来干涉了。你插足了我和我儿子之间，但你休想再插手我的男人！我毫不怀疑你是一片好心，可你终究不过是个爱管闲事的家伙。对那些一再说‘不’的人，把你的善意硬塞过去从来行不通。如果你强迫他们，到头来弊大于利，差得远呢。你以为我想让乔迪穿着破烂回来，像个路上的流浪汉，活脱脱一个模子里刻出来的吗？你以为我想让一个醉醺醺的废物在附近游荡——也许是个贼，或者更糟？你觉得那样的人传到布林德贝克耳朵里，岂不成了他们现成的绝妙谈资？伊莱莎（Eliza）已经够多话了，再加上那号人还了得！不，走的时候那小子是个淘气精，可他漂亮又机灵，伊莱莎会永远那样想他。她心里总会觉得他比吉姆（Jim）强，不管她嘴上说得那么大声。可他要是回来丢我们的脸，那也会夺走我这一点念想。我受不了！”她激烈地结束道。“那比死还糟。我宁愿大海在他到家之前就把他收走！”
 
 她倒吸一口气停了下来，门突然嘎吱作响，显示她身体的重量正压在门闩上。梅（May）在院子里僵立不动，如同那再次化作顽石的身影一般静默。降临在她们之间的沉默仿佛要将她推开，将她们驱隔得如此遥远，以至于永远无法再开口。最终，在那番可怕的倾吐中，梅发现了阻碍她愿望的真正障碍。骄傲和慷慨挡在路上，但还有一样她无法对抗的东西。伊莱莎（Eliza）那畸形的、终生的执念甚至阻塞了通向母亲之心的天然之路。
 
@@ -3729,17 +3816,18 @@ She wondered drearily what had become of the passionate certainty with which she
 She made one last entreating movement towards the shadow that was stone, but nobody moved in the darkness and nobody spoke. She could not be sure at that moment whether Sarah was there, or whether all that she begged of was merely blackened space. Then she began by degrees to move away, wrenching her feet, as it were, from the ground of the yard. Sadly, without looking back, she mounted the seawall, bowed by her burden of failure and sorrow and self-contempt. But the fear took her again as soon as she faced the sands, and she hurried down the further side. The good angel of the Thornthwaites fled away into the night as if driven by flails.
 
 ===Chinese===
+
 恐惧攫住了她，一种比在沙洲上时更可怕的恐惧。在这个本该因移动的灯光和沉默的牲畜而显得亲切的僻静之处，她隐约感到某种不太对劲的东西。那些不属于土地生活的事物仿佛突然强行闯入。她凝视着萨拉（Sarah）心灵的黑暗，如同她的肉眼在搜寻她隐藏的面容。
 
 老狗友善地将鼻子拱进她的手，再次将她惊得动了起来。它一直竖着耳朵听着那些急迫的声音，本能地知道有人在受苦和恐惧。现在它来到梅（May）面前，恳求她照看好自己的灵魂，以免它这唯一信赖人类的生灵也遭受恐惧。她把手放在它温暖的头上片刻，垂下目光迎向它仰视的眼睛。然而，仿佛它带来了另一个讯息，她立刻望向海湾，看见父亲窗里的灯火倏地亮了起来。
 
 她不忍心带着这一片狼藉离开，但心碎神伤之际，她又害怕留下。若是带着承诺，她本不在乎黑暗或潮水，但心头压着这样的重担，似乎要花上整整一夜才能穿过沙洲。她试图相信白天会再来与萨拉抗争，但她心知肚明自己再也不会回来了。伊莱莎（Eliza），以及伊莱莎在她们这被毁掉的人生中所代表的一切，像一条毒蛇横亘在她的路途上。
 
-她阴郁地思忖着，当初出发时那满腔的笃定如今何在。大海依旧隔开她与爱人，那道海障（bar）比任何陆地的阻隔都要巨大。对有些人而言，大海是一种诅咒，而她或许在不知不觉中也是其中之一。她确实爱大海，但她从未忘记是它夺走了她的第一个希望。也许大海在嘲弄她的爱，就像萨拉嘲弄她的爱一样。也许它只是在黑暗中等待着伤害她……
+她阴郁地思忖着，当初出发时那满腔的笃定如今何在。大海依旧隔开她与爱人，那道海障比任何陆地的阻隔都要巨大。对有些人而言，大海是一种诅咒，而她或许在不知不觉中也是其中之一。她确实爱大海，但她从未忘记是它夺走了她的第一个希望。也许大海在嘲弄她的爱，就像萨拉嘲弄她的爱一样。也许它只是在黑暗中等待着伤害她……
 
 她朝那石化般的身影做了最后一次恳求的举动，但黑暗中无人移动，也无人说话。那一刻她无法确定萨拉是否还在，抑或她所恳求的一切只是漆黑一片。接着，她渐渐开始移动，仿佛将双脚从院子的地面硬生生拔了出来。她悲伤地、头也不回地登上海堤，被失败、悲伤和自惭形秽的重负压弯了腰。但当她面对沙洲时，恐惧再次袭来，她匆匆走下堤的另一侧。索恩思韦特家的守护天使就这样逃离了夜色，仿佛被连枷驱赶一般。
 
-## Part / 部分
+## Part / 部
 
 ===Original===
 IV Geordie-an’-Jim
@@ -3758,10 +3846,11 @@ All about that little challenge of light were the brooding obscurities of sand a
 Sarah was different, somehow, now that she was at home, and free of the outdoor-clothes which she had worn all day. It was as if bonnet and mantle were the armour of her class, in which she was ready to face the offensive of the world. Without it she was more primitive and more human, relaxed in muscles and nerves. Now one could guess at the motherliness in her to which Jim had clung, unswervingly trusting in spite of her dislike. Her grey hair had been slightly ruffled both by the bonnet and the drive, and on her old neck it even curled a little, showing itself still soft and fine.
 
 ===Chinese===
+
 黑暗在门廊里动了一下，又变成了人形，坚定果决地将门推回门框。萨拉（Sarah）沿着昏暗的石板通道走向厨房，在熟悉的地面上自由行走。在这间简陋寂静的房间里，暮色使它显得更加空荡，却又仿佛有了更多生气。她脱下旧斗篷、破帽子和黑色线织手套，将点燃的蜡烛放在房间中央的桌子上。从壁炉旁的橱柜里取出纸和木柴，在满是灰尘和炉灰的炉栅里生起一簇微弱、不温馨的火焰。在作为洗碗间的外间黑暗中，她灌满水壶，将它放在炉火旁等待那不情愿的惠顾。沙地上空还没入夜，但蜡烛已足以扼杀白昼最后的挣扎。外面唯一的光源是酒馆正面那盏稳定发光的灯，召唤着它的女儿回家。
 然而，房子似乎仍未苏醒，在主人回来之前也不会醒来，因为独居太久的人听不见自己脚步的声音。他们觉得自己像幽灵一样在房间里穿行；能听见的只有自己的思绪。没有比那些半生都在倾听大海——那永恒的演说家——的房子更寂静的了。它们生命的另一半像沙地一样静止，共享着那种永恒解脱的印象。
 厨房曾经一尘不染，如今已开始显露萨拉视力衰退的迹象。她在炉前铺开的布毯上有破洞，蒲草坐垫的拼布靠垫上有裂口。半空的锅架上的锅具全都歪斜，磨损的锡器和铜器也不再冒充金银。老钟下面是一本过时的年历，壁炉架上方是一张古老的潮汐表。但这个地方真正的悲剧不在贫穷，而在其灵魂。物质舒适匮乏的背后，是更深的贫瘠——缺乏希望、前瞻和继续下去的理由。这地方冰冷，因为居住者的心正在变冷。
-蜡烛一如既往地将彻底荒凉的印象深深印入心底。没有其他光线会产生同样与黑暗无助搏击的效果。没有其他光线能如此确切地象征 defiant 的人类灵魂，以为自己照亮了浩瀚的宇宙奥秘。没有其他光线能如此清晰地展示灵魂的恐惧，却仍以勇气之名称呼恐惧，挺直身躯，在黑暗的海洋中央向所有人呼喊，要他们看见这勇气并振作起来。
+蜡烛一如既往地将彻底荒凉的印象深深印入心底。没有其他光线会产生同样与黑暗无助搏击的效果。没有其他光线能如此确切地象征桀骜不屈的人类灵魂，以为自己照亮了浩瀚的宇宙奥秘。没有其他光线能如此清晰地展示灵魂的恐惧，却仍以勇气之名称呼恐惧，挺直身躯，在黑暗的海洋中央向所有人呼喊，要他们看见这勇气并振作起来。
 那小小的光之挑战周围，是沙地与沼泽的沉郁幽暗，更近处，是空房子的隐现谜团。脑海深处总是意识到未点灯的房间、回声的走廊和吱呀作响的楼梯。在半空的房子里，夜晚总有那种恐怖的神秘感，压迫着蜷缩在某个受庇佑角落的人。
 萨拉回到家，脱去了穿了一整天的外衣，不知怎地变得不一样了。仿佛帽子和斗篷是她的阶级盔甲，她准备好用它来迎击世界的攻击。脱去它，她变得更原始、更人性，肌肉和神经都放松了。现在人们可以猜出她身上的母性，吉姆（Jim）曾紧抓不放，尽管她不喜欢，他却坚定不移地信任。她的灰发因帽子和驱车而略微凌乱，在衰老的脖子上甚至微微卷曲，显出仍柔软细腻。
 
@@ -3780,13 +3869,14 @@ There was a nervous sound in his voice, at which Sarah almost smiled, knowing th
 "Losh save us, no! It was nowt to do wi' that."
 
 ===Chinese===
+
 她累坏了，那种可怕的疲惫感使身后的一天像一系列折叠的纸板风景。她似乎在这一天里活过了许多天，中间没有任何一刻能为下一天做好准备。事实上，不止一次，她几乎要崩溃了，但总有某个新事件的刺激让她重新振作。现在她达到了一个点，累得无法允许自己疲惫，身心通常小心翼翼地为第二天保存精力，此刻却鲁莽地将双手伸向全部所有。
 甚至在最后一刻，与梅（May）的突然争执发生了，那场争斗的兴奋仍在她血管里刺痛。在自尊受损的漫长一天之后，最终得以维护它，声称受苦的权利而非被迫接受祝福，这令人愉快。一整天她都在预见他人面包的咸涩滋味，但这里有一样她可以拒绝的东西。她仍因争斗而僵硬，顾不上自己在这个过程中伤害了一颗慷慨的天性。确实，她无法忍受看到一个会给她带来新耻辱的乔迪（Geordie）。关心破碎者胜过健全者的爱，在她恐惧那不愿屈从的偶像的嘲讽时，无法茁壮成长。
 外面，奶品间传来钉靴的声音，西蒙（Simon）放下桶时，桶在石板上发出悦耳的声响。她听到他拖着脚走过来打开内门，然后——“牛奶进来了，太太！”他的头探进来时喊道。
 他声音里有一种紧张，萨拉几乎笑了，知道他的良心一定不安。她头也不回地应了声“哦，嗯”，因为她正忙着对付炉火，那火仿佛憎恶自己降生的氛围，正尽力再次逃逸出去。
 “我来帮你照看炉火，太太，”他说着走到她身边。“坐下来歇会儿吧。你大概累了。”
 “不，我应付得来，”她固执地抗议，然后突然让步，走开了。然而她没有坐下，而是站在炉边，而他跪下来将风箱放在炉栅之间。
-“梅（May）可给了我个好开头，”等火焰同意生长后，他说道。“她那么晚过来，到底想干什么？”
+“梅刚才可吓了我一大跳，”等火焰同意生长后，他说道。“她那么晚过来，到底想干什么？”
 “不，没什么大不了的，”萨拉轻松地说，语气淡漠。“就是她脑子里一些蠢念头，仅此而已。”
 “她那么晚还过来，一定是很急切。是有什么事想让你做吗？”
 “是的，”萨拉坚定地说，“但我看不出办法。今天早上在镇上见到她时我就告诉她了。”
@@ -3828,6 +3918,7 @@ He nodded doubtfully in reply, and began slowly to edge away. But before he had 
 Simon said﻿—"Ay, well, then, I'll be off!" and looked at the door; and stared at the door, and said﻿—"Ay, well, I'll be off!" again. He had an uneasy feeling that he ought to stay, but there was that job in the far shippon he wanted to do. He wandered uncertainly towards the outer door, and then, almost as if the door had pushed him, stumbled into the yard.
 
 ===Chinese===
+
 “我告诉他医生怎么说时，威尔（Will）可气坏了，”西蒙继续说。“他真难过，真的，而且真心想尽力帮忙。”
 “是啊，他很善良，威尔。他是个好朋友。但我还是不会接受他能帮的东西。”
 “因为那个女人？”西蒙愤怒地问，踉跄着站起来。他最后瞥了一眼炉火，看到它似乎已屈服于现在显而易见的命运。他为萨拉感到难过，也内疚地意识到自己的解脱，但想到伊莱莎（Eliza），他的思绪又被愤怒鞭笞。不过，对这对夫妻来说，这在周末例行会面后并不新鲜。无论他们多久不提她的名字，它突然就出来了，空气中立刻振动着他们仇恨上升的颤音。
@@ -3836,7 +3927,7 @@ Simon said﻿—"Ay, well, then, I'll be off!" and looked at the door; and stare
 “伊莱莎为他做了不少事，”西蒙嘲笑道，“除了给他最厉害的舌头！我敢说，如果你和伊莱莎是朋友，你绝不会对那笔钱犹豫两次。正是你们之间的怨恨让你把事情往坏处想。要不是你总确信她欠揍，伊莱莎可能也不会比大多数人更糟！”
 萨拉带着讽刺的微笑听着这些话。
 “我们本该是知心朋友，你这么想，”她问道，“如果我稍微多留点心的话？”
-“不，嗯，我不确定，”他高贵地回答，轻松地回避。“但我敢发誓，如果我们都没那么聪明地生气，我们大家都会过得更好。”
+“不，嗯，我不确定，”他大模大样地回答，轻松地回避。“但我敢发誓，要是你当初没那么容易动气，我们大家都会过得更好。”
 “也许我最好闭嘴，当她告诉全镇我们被赶出来的时候？”
 “不，我不知道！”他在地板上跺着脚。“对她稍微圆滑点，也许？……不，该死，我不知道！……至少，你今天下午不必告诉她那些废话，”他总结道，停了下来。
 “你想让我坐在那儿什么都不说，而她嘲笑我们的孩子？”
@@ -3871,11 +3962,12 @@ It was cruel to grudge him the little solace he had left, but the thing which ea
 For her, the change would simply deliver her, blind and bound, into Eliza’s hand. She could have laughed as she saw how the thing she had fought against all her life had captured her at last. Even with Eliza dead or gone, Blindbeck would still have stifled her as with unbreathable air. Her spirit and Eliza’s would have lived their battles again, and even over a grave she would have suffered and struggled afresh. But Eliza was neither dead nor mercifully removed, but was already snuffing the battle-smoke from afar. The whole account of their lives would come up in full, and be settled against the underdog for good. It was as whipping-boy to Eliza that she would go to the house by Blindbeck gates.
 
 ===Chinese===
+
 西蒙（Simon）走后，萨拉（Sarah）站在那儿沉思，轻易地便揣摩出他那纷乱的心思。当她回想起他那明显的愧疚感时，嘴角又泛起了笑意。在他所有的愤怒和恼人的屈辱背后，不难看出他与日俱增的愉悦和宽慰。很有可能，要不了多久他就会为自己这新位置而自鸣得意。或许，岁月既能带来仁慈的盲目，也能带来残酷的盲目，或许能让他永远意识不到自己所处的位置。她能想象出他如何对天性温和的威尔（Will）颐指气使，甚至最终如何掌控了农场。唯独对她，他才无法作威作福——而且看得一清二楚。唯独因为她的缘故，他仍然感到羞愧。
 
 吝啬于给他那仅存的一点慰藉是残忍的，但那为他解围的事对她而言将是双重的背叛。迄今为止，他们曾同仇敌忾，憎恨布林德贝克（Blindbeck）及其女主人，在最深沉的黑暗中仍能彼此抚慰羞耻。但现在西蒙的态度至少对农场而言必将改变。总有一天他会因为她的某句无心之言而反戈一击，从那一刻起，他便会公开站在布林德贝克一边。新的纽带会让他忘却那些因嫉妒而生的苦涩暴怒。慢慢地，这地方会横亘在他们之间，直到她被留下来独自恨着。
 
-对她而言，这变化只会将她盲目的、被束缚着的，交到伊莱莎（Eliza）手中。她几乎要笑出来，看着这她毕生都在与之抗争的东西最终还是俘获了她。即便伊莱莎死了或不在了，布林德贝克依然会像令人窒息的空气一样扼杀她。她的灵魂与伊莱莎的灵魂将再次交战，即便隔着坟墓，她也会重新受苦、重新挣扎。但伊莱莎既未死去，也未被仁慈地带走，她早已在远处嗅着这战斗的硝烟。她们一生的旧账将被彻底清算，永远不利于她这个处于劣势的人。她将以替罪羊的身份，走进布林德贝克大门旁的那座宅子。
+对她而言，这变化只会将双目失明、动弹不得的她交到伊莱莎（Eliza）手中。她几乎要笑出来，看着这她毕生都在与之抗争的东西最终还是俘获了她。即便伊莱莎死了或不在了，布林德贝克依然会像令人窒息的空气一样扼杀她。她的灵魂与伊莱莎的灵魂将再次交战，即便隔着坟墓，她也会重新受苦、重新挣扎。但伊莱莎既未死去，也未被仁慈地带走，她早已在远处嗅着这战斗的硝烟。她们一生的旧账将被彻底清算，永远不利于她这个处于劣势的人。她将以替罪羊的身份，走进布林德贝克大门旁的那座宅子。
 
 ===Original===
 At the present moment, however, she neither suffered nor rebelled. Physically, she had reached the point at which the mind detaches itself resolutely from further emotional strain. The flame of hate burnt steadily but without effort, and with almost as pure a light as the flame of love itself. Like all great passions, it lifted her out of herself, lending her for the time being a still, majestic strength. There is little to choose at the farthest point of all between the exaltation of holiness and the pure ecstasy of hate. To the outside eye they show the same shining serenity, almost the same air of smiling peace. It is the strangest quality in the strange character of this peculiarly self-destroying sin. Because of it she was able to go about her evening tasks with ease, to speak gently to Simon in the little scene which had just passed, and even to dwell on his methods with a humorous smile upon her lips.
@@ -3925,31 +4017,35 @@ She stood there smiling, softly folding her hands, as if she laid them lightly o
 ===Chinese===
 她站在那里微笑着，双手轻柔地交叠，仿佛正轻轻搁在某个突然出现的礼物上。她的两侧各有一张欢笑的脸，连她自己也难以分辨哪个是哪个。当她如此完美地过渡到过去时，她静立不动，耳中唯一的声音是那些欢笑的唇间传出的。接着，在这片万籁俱寂中——没有脚步移动，没有声音呼唤，没有鸟儿飞过——门外传来了苍鹭（heron）的叫声。
 
-### III
+### III / III
 
 ===Original===
 It did not reach her at first. She heard it, indeed, coming back to the present with the sound, but that Was all. The thing behind it had to travel after her over twenty years. The cry of the heron was natural enough, with a famous heronry so near, and it was only because of the exceptional stillness of the night that it drew her attention now. Her mind went mechanically to the high wood behind the Hall, to the long-necked, slender-legged birds going home to the tall trees that on this unstirred evening would be stiff as a witch’s broom. She even had time to remember the old legend of their battle with the rooks, before the thing that had been running for twenty years entered her consciousness with a rush.
 
 ===Chinese===
-起初她并没有听懂。她确实听到了，随着声音回到了现实，但仅此而已。声音背后的东西需要跨越二十年才能追上她。苍鹭的叫声再自然不过，附近就有一个著名的苍鹭栖息地，若非这夜晚异常寂静，它也不会在此刻引起她的注意。她的思绪机械地飘向大厅后面的高大树林，飘向那些长颈细腿的鸟儿归巢的高树——在这无风的傍晚，那些树会僵硬得像女巫的扫帚。她甚至有时间回忆起它们与乌鸦争斗的古老传说，然后那奔跑二十年的东西才猛然冲入她的意识。
+
+起初她并没有听懂。她确实听见了，随着那声响回到了现实，但也仅此而已。声音背后的东西需要跨越二十年才能追上她。苍鹭的叫声再自然不过，附近就有一处著名的苍鹭栖息地，若非这夜色格外沉寂，它此刻也未必会引起她的注意。她的思绪机械地飘向大宅后面的高大树林，飘向那些长颈细腿的鸟儿归巢的高树——在这无风的傍晚，那些树会僵硬得像女巫的扫帚。她甚至还来得及想起它们与白嘴鸦争斗的古老传说，然后那奔跑了二十年的东西才猛然冲入她的意识。
 
 ===Original===
 She stiffened then. From being softly still she became a rigid thing, stiller than sleep, stiller than death, because it was passionate willpower that held her still. It was already a moment or two since the sound had passed, but it still rang in the ear which had seemed to refuse to take it in. It had flashed through her brain like a bright sword flung in a high arc through a night without a star, but the truth that was behind it she held rigidly from her even as it tried to step within. She knew that it was too low for a bird’s call, too sharp and clear in that muffle of mist, but she shut the knowledge out. She would not let herself either breathe or think until she had heard the sound again.
 
 ===Chinese===
-然后她僵住了。从轻柔的静止变成了僵硬的东西，比睡眠更静，比死亡更静，因为是炽热的意志力让她保持不动。声音已经过去了一两刻，但它仍在那个似乎拒绝接受它的耳朵里回响。它像一把明亮的剑划过无星的夜空般闪过她的脑海，但她坚决地将背后的真实挡在外面，不让它踏入内心。她知道那声音太低，不像鸟鸣，在这雾气朦胧中又过于尖锐清晰，但她将这认知拒之门外。她不让自己呼吸，也不让自己思考，直到再次听到那声音。
+
+然后她僵住了。从轻柔的静止变成了一尊僵硬的塑像，比睡眠更静，比死亡更静，因为是炽热的意志力将她定在原地。那声响已经过去片刻，却仍在她那似乎拒绝接受它的耳畔回响。它像一把亮剑划过无星的夜空般闪过她的脑海，但她坚决地将背后的真相挡在门外，不让它踏入内心。她知道那声音太低沉，不像鸟鸣，在这浓雾笼罩中又显得过于尖锐清晰，但她把这认知拒之门外。她不让自己呼吸，也不让自己思考，直到再次听到那声音。
 
 ===Original===
 The shock was as great the second time, but it had a different effect. She began to tremble from head to foot; even her lips parted and shook; her hands relaxed and began to pluck at her gown. Her breath came in quick gasps that were almost sobs as her eyes strained towards the darkness that held the door. Her brain kept telegraphing her body that it must be still, but it was too strong for it, and paid no heed. Her heart alone, beating in hard, ponderous strokes, seemed as if by itself it must shut out any further sound; and when the call came the third time, breaking the silence so that it could not close again, her own power of restraint went by the board as well. Her hands lifted themselves and gripped each other across her breast, and her voice, shaken and full of tears, forced itself into her throat. “Jim!” she heard herself saying, “Jim!”—with no knowledge that she had meant to speak, and in that one word admitted the final defeat of all her life.
 
 ===Chinese===
-第二次的震惊同样巨大，但效果不同。她开始从头到脚颤抖；连嘴唇都分开颤抖；她的手放松了，开始揪扯自己的裙子。她的眼睛紧盯着黑暗中那扇门的方向，呼吸急促得几乎像啜泣。她的大脑不断向身体发出电报命令它必须静止，但身体太强大了，根本不听。唯有她的心脏，沉重而有力地跳动着，似乎单凭自己就能挡住任何进一步的声音；当第三次呼唤传来，打破寂静再也无法闭合时，她自己的克制力也随之崩溃。她的手抬起来，在胸前紧握在一起，她的声音颤抖着，充满泪水，强行挤出喉咙。"吉姆！"她听到自己说，"吉姆！"——完全不知道自己竟开了口，这一个词承认了她一生最终的失败。
+
+第二次的震动同样巨大，效果却截然不同。她开始从头到脚颤抖起来；连嘴唇都微微张开、不住发颤；她的双手松开了，开始揪扯自己的衣裙。她的眼睛紧盯着黑暗中那扇门的方向，呼吸急促得几乎像啜泣。她的大脑不断向身体发出指令要它保持静止，但身体太强大了，根本不听使唤。唯有她的心脏，沉重而有力地跳动着，仿佛单凭自己就能挡住任何后续的声响；而当第三次呼唤传来，打破寂静再也无法闭合时，她自己的克制力也随之土崩瓦解。她的双手抬起来，在胸前紧紧交握，她的声音颤抖着，噙满泪水，强行挤出喉咙。“吉姆！”她听到自己喊道，“吉姆！”——完全不知道自己竟开了口，而这一个词，便承认了她一生最终的败局。
 
 ===Original===
 Then the knocking began, the terrible brazen knocking which soulless iron makes on the unresponsive door of an empty house. It was as if whoever knocked frightened himself by the knocking, and tried to beat away his fear with still louder blows. But to the woman who tried to pretend that the house was really empty it was more terrible still. It seemed to take on the sound of a summons to the soul itself to issue forth. The noise of it flooded the place, echoed its way upstairs and into far rooms, so that strange voices answered it sharply from wood and stone. The heavy, storm-tried walls were suddenly no more than paper, so that the knocking became folly when a push would have forced them in. It seemed to Sarah that they must hear it from end to end of the marsh, across at the “Ship,” and out to the hidden edge of sea. She wondered why Simon did not come running, and the dog break into hoarse barks, for even in the far shippon they must surely hear. But there was only that great knocking in all the world, cheerful, impatient, or resigned by turn. It paused at moments, but only as the passing-bell pauses, Sarah thought, waiting to speak its single word afresh.
 
 ===Chinese===
-然后敲门声开始了，那可怕的、厚颜的敲击，是无魂的铁器敲在空房子无反应的门上的声音。仿佛敲门的人自己也被敲门声吓到了，试图用更响的敲击驱走恐惧。但对那个试图假装房子真的空无一人的女人来说，这更可怕。它仿佛变成了召唤灵魂本身出来的声音。敲击声淹没了整个地方，回响着上楼，进入遥远的房间，所以木头和石头里传来奇怪的声音尖锐地回应。沉重的、经受过风暴考验的墙壁突然变得像纸一样薄，所以敲门声变成了一种徒劳，只需一推就能破门而入。对萨拉来说，他们一定从沼泽的这一端到那一端都听到了，穿过"船"酒馆，一直传到隐秘的海岸边缘。她不明白为什么西蒙没有跑来，狗也没有发出嘶哑的吠叫，因为即使在遥远的牛棚里他们肯定也能听到。但整个世界只有那巨大的敲击声，时而欢快，时而不耐，时而顺从。它偶尔停顿，但就像丧钟的停顿一样，萨拉想，等待着重新说出它唯一的词。
+
+接着敲门声响了起来，那可怕的、铜铁撞击的敲门声，是无魂的铁门环敲在空屋无应答的门板上的声响。仿佛敲门的人自己也被这敲门声吓到了，试图用更响的敲击来驱散恐惧。但对那个试图假装屋里真的空无一人的女人来说，这声音更加可怕。它仿佛化作了召唤灵魂出窍的传票。敲击声淹没了整座屋子，回响着传上楼去，传进遥远的房间，木头与石头里仿佛传出奇怪的声音尖锐地应和。沉重的、经受过风暴考验的墙壁突然变得薄如纸片，敲门声成了一种徒劳，仿佛轻轻一推便能破门而入。在萨拉看来，这声音一定从沼泽的这一头传到了那一头，传过了“船”号客栈，一直传到隐秘的海边。她不明白西蒙为什么不跑回来，老狗为什么不发出嘶哑的吠叫，因为哪怕在遥远的牛棚里，他们也肯定听得见。但天地之间仿佛只剩下那巨大的敲门声，时而欢快，时而不耐，时而又顺从。它偶尔停顿，但就像丧钟的停顿一样，萨拉想，等着重新敲出它唯一的话语。
 
 ===Original===
 The noise had swept away in a moment both the false serenity of hate and the almost falser calm of that dwelling memory of love. From the respite, indeed, the live passion seemed to have sunk, as it were, on its haunches for a fiercer leap. She could not think clearly or control her limbs under the sudden impact of its spring. It seemed to fling itself on her as she had seen the tides in the winter crash against the wall. She, too, went under as if the water had beaten her down, and the noise at the door became the blows of the waves and the roar of the dragged beach.
@@ -3961,13 +4057,15 @@ The noise had swept away in a moment both the false serenity of hate and the alm
 She had that impulse to laughter which comes with long-expected woe, as if the gods were guilty of bathos when they stooped at last to strike. Scorn is the first sensation of those who seem to have watched the springs of action long before the hour. Sudden sorrows, quick blows have a majesty of their own, as if the gifts of the gods made for honour in good or ill. But long-deferred trouble, like suspended joy, has a meaner quality in fulfilment, and a subtle humiliation in its ache. That when the gods come they come quickly is true for both libations from the emptied cup. Royal sorrows, like royal joys, fall swift as thunderbolts from heaven.
 
 ===Chinese===
-她有一种想笑的冲动，那是伴随长期预期的灾难而来的，仿佛众神最终俯身打击时犯了平庸之罪。蔑视是那些似乎早已预见行动时刻来临的人的第一感觉。突然的悲伤、迅速的打击自有其庄严，仿佛神的恩赐无论好坏都为了荣耀。但长期拖延的麻烦，如同悬置的欢乐，在实现时具有更卑劣的品质，其痛楚中带着微妙的屈辱。当众神降临时他们来得很快，这对从空杯中倒出的祭酒来说都是真的。皇家的悲伤，如同皇家的欢乐，像天堂的闪电般迅速落下。
+
+她忽然涌起一股想笑的冲动，那是伴随着久已预料的灾祸而来的，仿佛众神最终俯身降罚时却显得虎头蛇尾。轻蔑，是那些仿佛早已洞悉幕后机关的人最先感到的情绪。突如其来的悲伤、迅疾的打击自有其庄严，仿佛众神的馈赠无论吉凶都带着荣耀。可拖延已久的灾祸，就像悬置太久的欢喜，一旦降临便显得卑琐，痛楚中也带着微妙的屈辱。众神降临时总是来得极快，无论是倒空哪一只祭杯里的酒皆是如此。王侯般的悲哀，一如王侯般的欢欣，都像天庭的霹雳般骤然落下。
 
 ===Original===
 She had always known in her heart that there was no fighting Blindbeck luck, that even the dregs of it were more potent than the best of the Sandholes brand. It could hardly fail to reach even across the sea, so that one of the failures would be less of a failure than the other in the end. The trouble of being the underdog too long is that even the dog himself begins at last to think it his rightful place. For all her dreaming and lying on Geordie’s behalf, she would have found it hard to believe in his ultimate success. Not for nothing had Eliza carefully tended her Method all this while, and watered it weekly with the Simons’ tears.
 
 ===Chinese===
-她心里一直知道，无法与布林德贝克（Blindbeck）的运气抗争，即使它的残渣也比桑德霍尔斯（Sandholes）品牌的精华更有效力。它几乎不可能不跨越海洋，所以最终一个失败会比另一个失败更少失败。长期处于劣势的麻烦是，连狗自己最后也开始认为这是它应有的位置。尽管她为乔迪（Geordie）做梦和撒谎，她很难相信他最终会成功。伊莱莎（Eliza）这些年来小心翼翼地照料她的方法，每周用西蒙（Simon）的眼泪浇灌，这不是没有原因的。
+
+她心里一直清楚，人是斗不过布林德贝克（Blindbeck）的运气的，哪怕那运气的残渣也比桑德霍尔斯（Sandholes）最上等的好运更有威力。它势必越过大洋，让两个失败者里头终究有一个不那么失败。长期处于下风的坏处在于，连狗自己到头来也会觉得那是它应得的位子。尽管她替乔迪（Geordie）做过那么多梦、撒过那么多谎，她心里其实很难相信他真能出人头地。伊莱莎（Eliza）这些年来煞费苦心地照料她的那套手段，每周用西蒙两口子的眼泪去浇灌，可不是白费工夫的。
 
 ===Original===
 At first she told herself that she would put out the light, and let the knocker knock until he was tired. Perhaps he would open the door and step inside, but the darkness would surely thrust him out again. He might even go to the foot of the stairs and call, until the silence itself put a hand upon his throat. But already the strain was more than she could bear, and each blow as it came was a blow on her own heart. She tried to move, but was afraid of the sound of her own feet, and it was only under the cover of fresh knocking that she made the effort at last. Now she was facing the door which she could not see, though she knew its panels like the palm of her hand. Behind it, she felt the knocking ring on her brain, but now she had come within range of a more persistent power than that. Plainly, through the wooden barrier that was raised between them, she felt the presence of the man who stood without.
@@ -3985,7 +4083,8 @@ There is always an effort, a faint dread, about the opening of a door, as if the
 And then suddenly the knocking ceased, as if the knocker was now as aware of her presence as she of his. They were like enemies, crouched on either side of a barricade; or like lovers, so near and yet so far, in the last, long second before the bars are down. Each waited for a breath, a touch, a turn of the hand that would bring the flash of the final blow or the thrill of the first kiss.
 
 ===Chinese===
-然后敲门声突然停止了，仿佛敲门的人现在和她一样意识到了对方的存在。他们像敌人一样，蹲在路障的两边；或者像爱人一样，如此接近却又如此遥远，在栅栏放下的前最后、漫长的一秒钟。每个人都等待着一次呼吸、一次触摸、一次手的转动，那将带来最终打击的闪光或初吻的颤栗。
+
+接着敲门声突然停了，仿佛敲门的人此刻也像她感知他一样，感知到了她的存在。他们就像蹲在路障两侧的敌人；又像一对恋人，在最后的栅栏落下前那漫长的最后一秒里，近在咫尺却又远在天涯。彼此都在等待一声呼吸、一次触碰、一次手的转动，那将带来最后一击的闪光，抑或初吻的战栗。
 
 ===Original===
 Their consciousness of each other was so strong that she knew at once when he lifted his arm again, just as he knew when she stirred in fear of the fresh attack. The latch gave its loose, metallic clink as she raised it and let it drop, and then the door began to open with the almost human grudging of old doors. The stranger put out a hand to help it on its way, and with a harsh shriek that sounded like protest it dragged across the flags.
@@ -4003,25 +4102,27 @@ At once the bulk of his big form was in the open square, substantial even in the
 “Everybody dead here?” he demanded gaily, bending forward to peer at the figure set like a statue just inside. The tone of his voice, deep and kindly, had yet a touch of nervousness at its back. The strain of the waiting had told upon him as well as on her. “Say, you *are* real, ain’t you?” he enquired sharply, and then laughed. “Mercy! I sure thought everybody must be dead!”
 
 ===Chinese===
-"这里的人都死了吗？"他愉快地问道，弯腰看着里面那个像雕像一样站着的身影。他声音的语调深沉而友善，但背后仍有一丝紧张。等待的压力对他和她都产生了影响。"嘿，你是*真的*，不是吗？"他尖锐地问道，然后笑了。"天哪！我真以为所有人都死了！"
+“这里的人都死了吗？”他愉快地问道，弯腰看着里面那个像雕像一样站着的身影。他声音的语调深沉而友善，但背后仍有一丝紧张。等待的压力对他和她都产生了影响。“嘿，你是*真的*，不是吗？”他尖锐地问道，然后笑了。“天哪！我真以为所有人都死了！”
 
 ===Original===
 Sarah had another shock at the sound of his voice, topped by the accent from over the pond as the deep note of flood is topped by the thinner note of the surf. She had listened instinctively for the Jim-an’-Geordie voice, but this was the voice of neither Geordie nor Jim. It was as strange to her who knew nothing of other peoples’ speech as if it had been a voice from another star. She shrank away from him, saying—"I thought it was Jim." And then, almost violently, "You’re never Jim!"
 
 ===Chinese===
-萨拉听到他的声音又是一惊，那来自大洋彼岸的口音盖过了其他，就像洪水的深沉音调被浪花更尖细的音调盖过一样。她本能地听着吉姆和乔迪的声音，但这既不是乔迪也不是吉姆的声音。对于对他人语言一无所知的她来说，这声音就像来自另一个星球的声音一样陌生。她退缩着远离他，说——"我以为是吉姆。"然后，几乎是激烈地，"你绝不是吉姆！"
+萨拉听到他的声音又是一惊，那来自大洋彼岸的口音盖过了其他，就像洪水的深沉音调被浪花更尖细的音调盖过一样。她本能地听着吉姆和乔迪的声音，但这既不是乔迪也不是吉姆的声音。对于对他人语言一无所知的她来说，这声音就像来自另一个星球的声音一样陌生。她退缩着远离他，说——“我以为是吉姆。”然后，几乎是激烈地，“你绝不是吉姆！”
 
 ===Original===
 The man laughed a second time, but more naturally, as if reassured the moment he heard her speak. "I sure am!" he answered her joyfully. "Why shouldn’t I be? Leastways, I’m all of Jim Thornthet that’s managed to swim across!" The smile stayed on his lips as he stared, but died when she did not respond. "May I come in a spell?" he enquired anxiously. "I’ve only struck England today, and I’ve a bag of news."
 
 ===Chinese===
-那人又笑了，但更自然了，仿佛一听到她说话就放心了。"我确实是！"他愉快地回答她。"我为什么不是？至少，我是吉姆·索恩思韦特（Jim Thornthet）中成功游过来的全部！"当他凝视时，微笑停留在他嘴唇上，但当他没有回应时就消失了。"我能进来一会儿吗？"他焦急地问道。"我今天刚到英国，我有一袋子消息。"
+
+那人又笑了一声，这回自然多了，仿佛一听见她说话就放了心。“那可不！”他快活地回答她，“怎么不是呢？至少，我是那个好歹游过大海回来的吉姆·索恩思韦特！”他凝视着她，嘴角还挂着笑，见她毫无回应，笑容便敛去了。“我能进来坐一会儿吗？”他焦急地问道，“我今天才刚踏上英国的土地，带着一肚子消息呢。”
 
 ===Original===
 But again she blocked the entrance as she had blocked it for May. It was the way into herself as well as into the house that these people sought, and she yielded to neither of them by an inch. "You can get out, if you’re Jim," she said caustically, "and as smart as you like! Blindbeck’s your spot. We want nowt wi’ you here."
 
 ===Chinese===
-但她再次挡住了入口，就像她为梅（May）挡住一样。这些人寻求的是进入她内心以及进入房子的路，她寸步不让。"你可以出去，如果你是吉姆，"她讽刺地说，"而且越快越好！布林德贝克是你的地盘。我们在这里跟你没关系。"
+
+但她再次挡住了门，就像刚才挡住梅（May）一样。这些人想闯进的不仅是她的屋子，更是她的内心，而她寸步不让。“你要真是吉姆，就给我滚出去，”她尖刻地说，“越快越好！布林德贝克才是你的地方。我们这儿跟你半点关系也没有。”
 
 ===Original===
 The sharp words did not depress him, however. They were too reminiscent of old time.
@@ -4033,7 +4134,8 @@ The sharp words did not depress him, however. They were too reminiscent of old t
 "That’s a real mean Howdy!" he answered her humorously, advancing a foot. " ’Tisn’t like Westmorland folk to keep folk tugging at the latch.…… Shucks for Blindbeck!" he added laughingly, as she began the word again. "Sandholes is my little old home—always was, and always will be." He advanced further, a merry, teasing note in his big voice. "You can’t keep me out, old woman! You never could. I’m coming right in, old woman!…… I’m sure coming.…… I’m right in!"
 
 ===Chinese===
-"那真是个刻薄的问候！"他幽默地回答她，向前走了一步。"这不是威斯特摩兰（Westmorland）人让人一直拽门闩的样子。……去他的布林德贝克！"他笑着补充道，当她又开始说那个词时。"桑德霍尔斯是我小小的旧家——一直是，永远是。"他进一步前进，他洪亮的声音中带着欢快、戏谑的音调。"你不能把我挡在外面，老太婆！你从来不能。我要进来了，老太婆！……我肯定要进来。……我进来了！"
+
+“这见面礼可真够刻薄的！”他幽默地回了一句，往前迈了一步。“让人干站着拉门闩，可不是威斯特摩兰（Westmorland）人的待客之道。……管他什么布林德贝克！”见她又要开口提那个词，他笑着补了一句。“桑德霍尔斯才是我的老家——一直都是，永远都是。”他又往前走了几步，洪亮的嗓音里带着欢快戏谑的调子。“你拦不住我的，老太太！你从来就拦不住。我要进来了，老太太！……我可真进来了……进来喽！”
 
 ===Original===
 It was true, too. He was in the passage now, making his way by a force of desire stronger than May’s entreating love. Something else helped him as well, perhaps—some old extorted freedom of house and board. He put out his hand to Sarah as he turned to the light, but she shrank away from him against the wall.
@@ -4045,7 +4147,7 @@ It was true, too. He was in the passage now, making his way by a force of desire
 "I won’t have you in t’house!" she cried angrily to his dim form. "Be off with you now, and look sharp about it!"
 
 ===Chinese===
-"我不会让你进房子的！"她愤怒地对着他模糊的身影喊道。"现在就走，而且越快越好！"
+“我不会让你进房子的！”她愤怒地对着他模糊的身影喊道。“现在就走，而且越快越好！”
 
 ===Original===
 But again he seemed to be pleasantly cheered by her wrath, as if with a happy echo from the past.
@@ -4057,7 +4159,7 @@ But again he seemed to be pleasantly cheered by her wrath, as if with a happy ec
 "I’ll shin off right quick when I’ve had a word," he coaxed. "Come on in, old woman, and look at me where there’s a bit more sun!" The flickering light seemed to beckon him on, for he began to move towards its dim dwelling. "I’ve news of Geordie for you," he called back to her, as she did not stir. "You’ll sure be wanting to hear that!"
 
 ===Chinese===
-"我说完话马上就走，"他哄道。"进来吧，老太婆，在光线好一点的地方看看我！"闪烁的灯光似乎在召唤他前进，因为他开始向它昏暗的居所移动。"我有关于乔迪的消息给你，"他回头对她喊道，而她没有动。"你肯定想听听！"
+“我说完话马上就走，”他哄道。“进来吧，老太婆，在光线好一点的地方看看我！”闪烁的灯光似乎在召唤他前进，因为他开始向它昏暗的居所移动。“我有关于乔迪的消息给你，”他回头对她喊道，而她没有动。“你肯定想听听！”
 
 ===Original===
 She heard him pass into the kitchen, his firm, confident tread raising a ring from every flag, and wondered, as with the knocking, why it did not carry all over the marsh. But still she stayed behind, fighting with herself and with the longing to hear his news. It could be of nothing but failure, she reminded herself, and her heart answered that that would be better than nothing at all. She heard him walking about the kitchen, as if he walked from this memory to that, peering into old cupboards and laying a hand upon old chairs. Presently, however, there came a silence as if he had seen enough, and, in a sudden panic lest he should be gone, she hurried after him into the room.
@@ -4069,7 +4171,8 @@ She heard him pass into the kitchen, his firm, confident tread raising a ring fr
 At once, as she went in, she traced the shape of him on the hearth, though she could not see his huge shadow that climbed the ceiling and swamped the wall. Clearly, too, she could feel his dominant personality all about, too heady a wine for the frail, cob webbed bottle of the place. Paused on the hearth, he was still looking around him with a wistful, humorous smile. He was thinking, as all think who return, how strong and yet how slender was the chain, how futile and yet how tenacious were the humble things which had held him through the years! He was thinking, too, how amazingly tiny everything had grown—the house, the kitchen, and the old woman within the door. Even the stretch of sand, which he could vaguely see, seemed narrow to him who had known much greater wastes.
 
 ===Chinese===
-当她一进去，她就在炉边勾勒出他的形状，尽管她看不见他那爬上天花板、淹没墙壁的巨大阴影。同样清楚的是，她能感觉到他那主导的人格无处不在，对于这个地方脆弱、布满蛛网的瓶子来说，这酒太浓烈了。他在炉边停顿，仍然带着怀旧、幽默的微笑环顾四周。他像所有归来的人一样在想，这链条是多么强大 yet 又是多么纤细，那些卑微的东西是多么徒劳 yet 又是多么顽强，它们支撑他度过了这些年！他还在想，一切都变得多么惊人地渺小——房子、厨房、门里的老妇人。即使他隐约看到的那片沙滩，在他这个见过更大荒野的人看来也显得狭窄。
+
+她一进屋，便在炉火边勾勒出他的轮廓，尽管她看不见他那高大的影子正爬上天花板、淹没了整面墙。同样清晰的是，她能感受到他那极具支配力的气息充斥着整间屋子，对这脆弱而布满蛛网的旧瓶来说，这酒实在太烈了。他在炉边停下脚步，仍带着几分怀旧而幽默的微笑环顾四周。他像所有归乡者一样在想，那根链条是多么坚韧却又纤细，那些卑微的小物件是多么微不足道却又顽强，竟在这么多年里一直牵系着他！他还在想，一切怎么都变得如此惊人地渺小——房子、厨房，还有门边的老妇人。甚至连隐约可见的那片沙滩，在他这个见过更广袤荒原的人眼里，也显得狭窄起来。
 
 ===Original===
 He turned his smiling eyes suddenly to Sarah’s face.
@@ -4081,121 +4184,133 @@ He turned his smiling eyes suddenly to Sarah’s face.
 "How’s the old man, by the way? Still keeping uppermost of the weeds?"
 
 ===Chinese===
-"顺便问一下，老头子怎么样？还是在杂草中最厉害吗？"
+
+“顺便问一句，老爷子怎么样？还硬朗着吧？”
 
 ===Original===
 "He’s nobbut middlin’, that’s all," she forced herself to reply.
 
 ===Chinese===
-"他只是中等，仅此而已，"她强迫自己回答。
+
+“马马虎虎吧，就那样，”她强迫自己答道。
 
 ===Original===
 "Is he anywhere about?"
 
 ===Chinese===
-"他在附近吗？"
+“他在附近吗？”
 
 ===Original===
 "Like enough…… but you needn’t wait."
 
 ===Chinese===
-"可能吧……但你不必等。"
+“可能吧……但你不必等。”
 
 ===Original===
 "I’d like a chin with him, all the same!" He hugged himself as he stood on the hearth, and his huge shadow hugged itself on the wall. The same mischievous sound crept back into his voice. "I’m mighty glad to see you again, old woman, I am that! Perhaps you’ll feel like slinging me a smile or two after a bit."
 
 ===Chinese===
-"无论如何，我想和他聊聊！"他站在炉边抱着自己，他巨大的影子在墙上也抱着自己。同样的淘气声音回到了他的声音里。"我非常高兴再次见到你，老太婆，我真的很高兴！也许过一会儿你会觉得给我一两个微笑。"
+
+“不管怎样，我总想跟他聊几句！”他站在炉边抱了抱双臂，墙上巨大的影子也跟着抱了抱双臂。他声音里又透出那种调皮的腔调。“能再见到你我真高兴，老太太，我是认真的！说不定待会儿你还会冲我笑一两个呢。”
 
 ===Original===
 "Eliza’ll smile, I’ll warrant, if you’ve nobbut a pound or two in your poke."
 
 ===Chinese===
-"伊莱莎会笑的，我敢说，如果你口袋里只有一两英镑的话。"
+“伊莱莎会笑的，我敢说，如果你口袋里只有一两英镑的话。”
 
 ===Original===
 "I have that—sure!" He slapped his coat as he spoke, laughing a great laugh which shook her as cruelly as his knock. "It’s up to me to keep my pockets stitched, nowadays," he finished, in a contented tone.
 
 ===Chinese===
-"我有——当然！"他边说边拍外套，大笑着，这笑声像他的敲门声一样残酷地摇动着她。"现在该由我来保持口袋缝好，"他以满足的语调结束。
+
+“那我可太有福了——那是当然！”他一边说一边拍了拍外套，爆发出一阵大笑，那笑声像他的敲门声一样狠狠震动着她。“如今我可把口袋缝得严严实实的，生怕漏了呢，”他心满意足地收尾道。
 
 ===Original===
 "I’m main glad to hear it," she said sardonically, and he nodded gaily.
 
 ===Chinese===
-"我主要很高兴听到这个，"她讽刺地说，他愉快地点点头。
+
+“听你这么说我可真高兴，”她冷嘲热讽地说。他愉快地点了点头。
 
 ===Original===
 "That’s real nice of you, old woman! You can keep right on. You’d a terrible down on me in the old days, hadn’t you now?"
 
 ===Chinese===
-"你真好，老太婆！你可以继续。过去你对我很不好，不是吗？"
+
+“你这话可真中听，老太太！只管继续。从前你可恨透了我，是不是？”
 
 ===Original===
 "I’ve no use for you, Jim Thornthwaite, and never had. You know that as well as me."
 
 ===Chinese===
-"我对你没用，吉姆·索恩思韦特（Jim Thornthwaite），从来没有过。你和我一样清楚。"
+
+“我从来就瞧不上你，吉姆·索恩思韦特，以前没有，现在也没有。你跟我一样清楚。”
 
 ===Original===
 "That’s so!" He laughed again. "But I was always mighty fond of *you*." He made a movement as if to cross to her side, but she backed instantly, as if she guessed. "Of course, you’d a deal rather it had been Geordie," he said. "I know that. But he was never much of a sparkle in the family tarara, and that’s honest. I left him serving in a store—poor lad Geordie—and hankering like honey after the old spot!"
 
 ===Chinese===
-"确实如此！"他又笑了。"但我一直非常喜欢*你*。"他做了个动作，仿佛要走到她那边，但她立刻后退，仿佛猜到了。"当然，你更希望是乔迪，"他说。"我知道。但他从来不是家族荣耀中的闪光点，这是实话。我离开时他在商店里服务——可怜的小伙子乔迪——像蜂蜜一样渴望着旧地方！"
+
+“这倒是！”他又笑了。“可我一直特别喜欢*你*。”他作势要朝她走过来，她却立刻往后退，仿佛猜透了他的心思。“当然，你宁愿回来的是乔迪，”他说。“这我知道。可他从来不是家族里最出风头的那一个，这是实话。我走的时候他还在一家杂货店里打杂——可怜的乔迪——像馋蜜一样惦记着老家呢！”
 
 ===Original===
 "And you left him behind," Sarah flung at him—"you wi’ brass?"
 
 ===Chinese===
-"而你把他抛在后面，"萨拉对他喊道——"你有钱？"
+
+“你就这么把他丢在那边了，”萨拉冲他甩出一句——“自个儿带着钱回来？”
 
 ===Original===
 "He wouldn’t take a red cent. I looked him up as soon as I struck it rich, but he was always set on hoeing his own row. He’d have taken it from his own folks, but he wouldn’t from me. Guess it was Blindbeck hate in him coming out at last! But if ever he’d had the dollars, he’d have been home before you could hear him shout."
 
 ===Chinese===
-"他不肯拿一分钱。我一发财就去找他，但他总是坚持自己耕耘自己的行。他会从自己人那里接受，但不会从我这里接受。我猜是他内心布林德贝克的仇恨终于爆发了！但如果他曾经有过那些钱，他在你听到他喊叫之前就已经回家了。"
+
+“他一分钱也不肯要。我一发了财就去找他，可他死活要自食其力。换作他自己家人给的，他或许会收，可我的他不收。大概他骨子里对布林德贝克的恨终于冒头了吧！不过要是他手里真有钱，不等你喊他，他早就回家了。”
 
 ===Original===
 "He’s best where he is," Sarah said coldly, repenting her charge. Eliza’s son should not see that she grudged or cared. "Them as makes beds can likely lie on the straw."
 
 ===Chinese===
-"他待在原地最好，"萨拉冷冷地说，后悔自己的指责。伊莱莎的儿子不应该看出她吝啬或在乎。"那些铺床的人很可能躺在稻草上。"
+“他待在原地最好，”萨拉冷冷地说，后悔自己的指责。伊莱莎的儿子不应该看出她吝啬或在乎。“那些铺床的人很可能躺在稻草上。”
 
 ===Original===
 "Well, Blindbeck luck still holds, anyway!" Jim smiled. "See here!" He put his hand in the greatcoat that seemed to hide from her that he was a creature of flesh and blood, and instantly she heard the rustle of notes. He opened the big pocketbook under the light, running his hand over the clean slips with joyous pride. "Don’t that talk?" he said cheerfully. "Doesn’t it sure talk?" and in spite of her resolve she shrank from the crisp, unaccustomed sound.
 
 ===Chinese===
-"嗯，无论如何，布林德贝克的运气仍然有效！"吉姆微笑着说。"看这里！"他把手伸进那件似乎让她忘记他是血肉之躯的大衣里，她立刻听到了钞票的沙沙声。他在灯光下打开大皮夹，手带着喜悦的自豪划过干净的纸币。"这不说话吗？"他愉快地说。"它确实说话，不是吗？"尽管她下定决心，她还是退缩了，因为那清脆、不习惯的声音。
+
+“行了，不管怎么说，布林德贝克的运气到底还是灵！”吉姆笑着说。“瞧这儿！”他把手伸进那件仿佛掩盖了他是血肉之躯的大衣里，她立刻听见钞票的沙沙声。他在灯光下打开大皮夹，手指带着欢欣的自豪拂过那一叠崭新的钞票。“这还不够响亮吗？”他快活地说，“这还不说明问题吗？”尽管她打定主意不动摇，听见那清脆而陌生的声响时，还是不由得往后一缩。
 
 ===Original===
 "Good enough, eh?" he demanded warmly—"and there’s plenty more behind! That’s only to pass the time o’ day with, so to speak. Guess it’ll do for a fairing for my old mother, that’s about all." He snapped the elastic again and flung the book on the table, so that it slid across within Sarah’s reach. Lifting his eyes he met her gaze fixed blindly upon his face, and his brow contracted as he puzzled over that hard, unrecognising stare.
 
 ===Chinese===
-"足够好，嗯？"他热情地问道——"后面还有更多！这只是用来消磨时间的，可以说。我想这够给我老母亲的集市赠礼了，大概就是这样。"他再次弹开皮筋，把皮夹扔在桌子上，它滑过桌子到了萨拉够得着的地方。抬起眼睛，他迎上她茫然盯着他脸的目光，当他困惑于那坚硬、不认得的凝视时，他的眉头皱了起来。
+“足够好，嗯？”他热情地问道——“后面还有更多！这只是用来消磨时间的，可以说。我想这够给我老母亲的集市赠礼了，大概就是这样。”他再次弹开皮筋，把皮夹扔在桌子上，它滑过桌子到了萨拉够得着的地方。抬起眼睛，他迎上她茫然盯着他脸的目光，当他困惑于那坚硬、不认得的凝视时，他的眉头皱了起来。
 
 ===Original===
 "Can’t we sit down for a spell?" he asked her coaxingly, turning back to the hearth. "I feel real unwanted, standing on my hind legs."
 
 ===Chinese===
-"我们不能坐一会儿吗？"他哄着她问道，转身回到炉边。"我觉得真的很不受欢迎，用后腿站着。"
+“我们不能坐一会儿吗？”他哄着她问道，转身回到炉边。“我觉得真的很不受欢迎，用后腿站着。”
 
 ===Original===
 "Eliza’ll be waiting on you," Sarah said, through a stiff throat.
 
 ===Chinese===
-"伊莱莎会等着你的，"萨拉说，喉咙发紧。
+“伊莱莎会等着你的，”萨拉说，喉咙发紧。
 
 ===Original===
 "She’s waited twenty years." He laid a hand on a chair, and pulled it nearer to the warmth. It protested violently when it felt his weight, but he settled himself snugly, and did not care. The fire, as if heartened at sight of him on the hearth, changed its cold yellow for a crimson glow.
 
 ===Chinese===
-"她等了二十年。"他把手放在一把椅子上，把它拉近温暖的地方。当他感到他的重量时，它强烈地抗议，但他舒适地安顿下来，不在乎。火焰，仿佛看到他在炉边而受到鼓舞，将它冰冷的黄色变成了深红色的光辉。
+“她等了二十年。”他把手放在一把椅子上，把它拉近温暖的地方。当他感到他的重量时，它强烈地抗议，但他舒适地安顿下来，不在乎。火焰，仿佛看到他在炉边而受到鼓舞，将它冰冷的黄色变成了深红色的光辉。
 
 ===Original===
 "It’s good to be home," he said happily—"good as a Sunday-school treat—sure!" He pulled his pipe from his pocket, and began to fill it meditatively, with quiet hands.…… "Now, if it had been Geordie that had struck it rich, it would have been a real hum for you, wouldn’t it, old woman? Guess I feel real mean, for your sake, that it’s only me. Guess I could almost wish it was Geordie out and out!"
 
 ===Chinese===
-"回家真好，"他愉快地说——"像主日学校的款待一样好——确实！"他从口袋里掏出烟斗，开始沉思地、用安静的手装烟丝。……"现在，如果是乔迪发了财，对你来说才是真正的荣耀，不是吗，老太婆？我想我真的很卑鄙，为你着想，只有我。我想我几乎希望完全是乔迪！"
+
+“回家真好啊，”他幸福地说——“跟主日学校的郊游一样美——真的！”他从口袋里掏出烟斗，用沉稳的手一边沉思一边装填烟丝。……“说真的，要是发了财的是乔迪，那你可就真风光了，是不是，老太太？替你着想，我觉得挺过意不去的，回来的偏偏只有我。说实在的，我倒真希望回来的干脆就是乔迪！”
 
 ===Original===
 He leaned forward with the firelight on his face, looking at her with the same smile that was like a hand that he reached out.
@@ -4207,31 +4322,33 @@ He leaned forward with the firelight on his face, looking at her with the same s
 "He was always making a song," he said, "about what he’d do when he struck it rich. ’I’ll be off home that slick you’ll hear the bump,’ he used to say, ’and I’ll be planning all the way how I’ll burn the cash!’ I’d like to buy the farm for the old dad;—guess Squire’d part all right if I could pass him enough. As for the old woman, there’s just no end to what I’d do—glad rags and brooches, and help all round the house. It’d be just Heaven and Witham Gala, playing Providence to the old woman!…… That’s what I want my brass for, when I strike it rich!’"
 
 ===Chinese===
-"他总是在唱歌，"他说，"关于他发财后会做什么。'我会那么快回家，你会听到碰撞声，'他过去常说，'而且我会一直在路上计划怎么烧钱！'我想为老爹买下农场；——我想如果我能给他足够的钱，乡绅会同意的。至于老妇人，我能做的没有尽头——漂亮的衣服和胸针，以及房子周围的帮助。那就像天堂和威瑟姆（Witham）嘉年华，扮演老妇人的上帝！……这就是我发财后想要钱的原因！'"
+
+“他从前总念叨个不停，”他说，“说等他发了财要干些什么。‘我一溜烟就回家，动静大得你们都听得见，’他过去常说，‘一路上我都计划好怎么花这笔钱！’我想给老爹买下农场；——我想只要出价够高，乡绅总会肯让出来的。至于老太太嘛，我要为她做的事可就数不清了——漂亮衣裳、胸针，家里里外外都雇上帮手。给老太太当一回活菩萨，那简直就像进了天堂、赶上威瑟姆游乐节一样快活！……等我发了财，钱就这么花！”
 
 ===Original===
 "A fool’s dream!" Sarah said.
 
 ===Chinese===
-"傻瓜的梦想！"萨拉说。
+“傻瓜的梦想！”萨拉说。
 
 ===Original===
 "A fine fool’s dream."
 
 ===Chinese===
-"一个美好的傻瓜梦想。"
+“一个美好的傻瓜梦想。”
 
 ===Original===
 "Them as dreams over much likely never does nowt else."
 
 ===Chinese===
-"那些梦想太多的人可能永远不做其他事。"
+“那些梦想太多的人可能永远不做其他事。”
 
 ===Original===
 He leaned forward still further, the smile more urgent on his lips. "There was only one thing used to fret him," he went on, "and he spent a powerful lot of time thinking about it, and wearing himself thin. ’S’pose she don’t know me when I sail in?’ he used to say. ’S’pose I’m that changed I might as well be any other mother’s son as well as hers? There’s a mighty pile o’ years between us—big, terrible years! I’d sure break my heart if she didn’t know me right off, even if I’d grown a face like a pump-handle and a voice like a prize macaw! But I guess I needn’t trouble,’ he used to say, ’because mothers always know. I’ve got that slick by heart—they always know.’" He waited a moment, and then pressed on, with a note that was like alarm. "Say, he was right, wa’n’t he?"—he asked anxiously—"dead right? It’s a sure cinch that mothers always know?"
 
 ===Chinese===
-他进一步向前倾身，嘴唇上的微笑更迫切。"只有一件事过去让他烦恼，"他继续说，"他花了很多时间思考它，把自己想瘦了。'假设她认不出我当我走进来？'他过去常说。'假设我变了那么多，我可能成为任何其他母亲的儿子而不只是她的儿子？我们之间有很多年——大而可怕的年头！如果她不立刻认出我，我肯定会心碎，即使我长得像水泵手柄，声音像一只获奖的金刚鹦鹉！但我想我不必麻烦，'他过去常说，'因为母亲总是知道。我已经把这一点记在心里——她们总是知道。'"他停了一会儿，然后带着警报的音调继续说。"嘿，他是对的，不是吗？"——他焦急地问道——"完全正确？母亲总是知道，这是肯定的？"
+
+他身子又往前倾了倾，嘴角的笑意更急切了。“过去只有一件事让他发愁，”他接着说，“他花了好大工夫琢磨这事，人都想瘦了。‘万一我大摇大摆走进去，她却认不出我怎么办？’他过去常说。‘万一我变了样，变得跟别人家的儿子没两样怎么办？咱们中间隔了那么多年——漫长、可怕的年头！如果她不能一眼认出我，就算我长得像水泵把儿、嗓子像获奖的金刚鹦鹉，我也会心碎的！不过我想我用不着发愁，’他过去常说，‘因为当娘的总能认出来。这一点我背得滚瓜烂熟——她们总能认出来。’”他顿了顿，接着追问下去，语气里带着几分警觉。“嘿，他说得对，不是吗？”他焦急地问——“千真万确？当娘的总能认出来，这准没错吧？”
 
 ===Original===
 The force of his demand seemed almost to shake the obstinate figure so cynically aloof. It was as if he were prompting her to something that she knew as well as he, but would not admit for some reason of her own. Even after he had stopped speaking the demand seemed to persist, and she answered at last with a cold smile on her hard face.
@@ -4243,31 +4360,32 @@ The force of his demand seemed almost to shake the obstinate figure so cynically
 "Nay, my lad," she said sneeringly, "you needn’t put yourself about! Eliza’ll be fain to see you, wherever you got your brass. She’ll know you well enough, never fret, wi’ yon pack o’ cards in your hand!"
 
 ===Chinese===
-"不，我的小伙子，"她讥讽地说，"你不必让自己费心！伊莱莎会很高兴见到你，不管你的钱是从哪里来的。她会很好地认出你，别担心，用你手里的那副牌！"
+“不，我的小伙子，”她讥讽地说，“你不必让自己费心！伊莱莎会很高兴见到你，不管你的钱是从哪里来的。她会很好地认出你，别担心，用你手里的那副牌！”
 
 ===Original===
 His smile died as if she had struck him—the whole laughing pleasure of him died. "I worked for it honest," he said in reply, but his voice sounded dull and tired. Even in the dusk she might have seen the spirit go out of him, the lines in his face deepen, his head sink, his shoulders droop. The merry boy that had come into the house was gone, leaving the stern man of middle age. Sarah could not see what she had done to him, but she could feel the change. Scenes with Jim in the old days had always ended much as this. Many a time he had come to her full of affection and fun, and in a few moments she had slain them both. He had looked up at her with hurt eyes that still laughed because they couldn’t do anything else, and had held to his old cry—"I’m *your* lad *really*, Aunt Sarah—same as Geordie is!"
 
 ===Chinese===
-他的笑容消失了，仿佛她打了他——他整个欢笑的快乐都消失了。"我是诚实工作赚来的，"他回答道，但他的声音听起来沉闷而疲惫。即使在暮色中，她也可能看到他的精神消失了，他脸上的皱纹加深了，他的头垂下了，他的肩膀耷拉下来。那个快乐的男孩走进房子消失了，留下了严厉的中年男子。萨拉看不出她对他做了什么，但她能感觉到变化。过去与吉姆的场景总是这样结束。许多次他充满感情和乐趣地来找她，而几分钟内她就杀死了他们两个。他用受伤的眼睛抬头看她，那些眼睛仍然在笑，因为它们无法做其他事，并坚持着他旧日的呼喊——"我*真的*是*你的*小伙子，萨拉阿姨——就像乔迪一样！"
+
+他的笑容仿佛挨了一巴掌似的骤然熄灭——他浑身那股欢畅的快活劲儿一扫而空。“我可是凭本事诚实挣来的，”他答道，嗓音却变得沉闷而疲惫。哪怕在暮色之中，她也能看出他的神采黯淡了下去，脸上的皱纹加深了，头垂了下来，肩膀也塌了下去。刚才走进屋子时那个快活的小伙子不见了，留下的只是一位严峻的中年男人。萨拉看不见自己对他做了什么，却能感觉到那份变化。从前跟吉姆闹僵的时候，结局总是这样。多少回他满怀热情与欢喜来找她，三言两语间她便把这两样都扼杀了。他用受伤的眼睛仰望着她，那双眼睛因为不懂别的表情而依然带着笑意，嘴里却固执地喊着他那句老话——“我*真的*是*你的*孩子，萨拉婶婶——跟乔迪一样！”
 
 ===Original===
 He sat for a few minutes staring at the floor, his pipe with its filled bowl hanging idly from his hand. He seemed to be adjusting himself to new ideas, painfully making room for them by throwing overboard the old. Then he rose to his feet with a half-sigh, half-yawn—and laughed. Sarah heard him, and started—it was so like the old-time Jim! But though she might have winced in the old days, it did not trouble her now. If she had had no tenderness for the scapegrace lad she was not likely to pity the grown, successful man.…… Without looking at her again he went across to the window and stared out. The pane swung open wide on its bent rod, and not a breath of wind troubled its buckled frame. Across the vanished sands the light still glowed from the "Ship," red on the dark that seemed like a mere dissolution of everything into mist.
 
 ===Chinese===
-他坐了几分钟，盯着地板，装满的烟斗懒散地挂在他手上。他似乎在调整自己适应新观念，痛苦地通过抛弃旧观念为它们腾出空间。然后他站起身，半是叹息，半是哈欠——笑了。萨拉听到了，吃了一惊——这太像过去的吉姆了！但尽管她过去可能畏缩，现在却不困扰她了。如果她过去对这个顽皮的小伙子没有温柔，她不太可能同情这个长大后成功的男人。……他没有再看她一眼，就走到窗前凝视外面。窗玻璃在它弯曲的杆上大开着，没有一丝风打扰它弯曲的框架。在消失的沙滩对面，"船"酒馆的灯光仍在闪烁，在黑暗上泛着红色，那黑暗仿佛只是万物融入薄雾。
+他坐了几分钟，盯着地板，装满的烟斗懒散地挂在他手上。他似乎在调整自己适应新观念，痛苦地通过抛弃旧观念为它们腾出空间。然后他站起身，半是叹息，半是哈欠——笑了。萨拉听到了，吃了一惊——这太像过去的吉姆了！但尽管她过去可能畏缩，现在却不困扰她了。如果她过去对这个顽皮的小伙子没有温柔，她不太可能同情这个长大后成功的男人。……他没有再看她一眼，就走到窗前凝视外面。窗玻璃在它弯曲的杆上大开着，没有一丝风打扰它弯曲的框架。在消失的沙滩对面，“船”酒馆的灯光仍在闪烁，在黑暗上泛着红色，那黑暗仿佛只是万物融入薄雾。
 
 ===Original===
 "Old Fleming still at the ’Ship’?" he enquired, keeping his back turned. "And May?" His voice warmed again on the little name. "May’s married this many a year, I guess!"
 
 ===Chinese===
-"老弗莱明（Fleming）还在'船'酒馆？"他背对着问道。"还有梅（May）？"他的声音在小小的名字上再次温暖起来。"我想梅已经结婚好多年了！"
+“老弗莱明（Fleming）还在‘船’酒馆？”他背对着问道。“还有梅（May）？”他的声音在小小的名字上再次温暖起来。“我想梅已经结婚好多年了！”
 
 ===Original===
 "Nay, not she!" Sarah said. "She’s not wed, nor like to be." Unconsciously she relaxed a little. "She was always terble sweet on Geordie, was May."
 
 ===Chinese===
-"不，不是她！"萨拉说。"她没有结婚，也不太可能。"她不自觉地放松了一点。"她一直对乔迪（Geordie）非常甜蜜，是梅。"
+“不，不是她！”萨拉说。“她没有结婚，也不太可能。”她不自觉地放松了一点。“她一直对乔迪（Geordie）非常甜蜜，是梅。”
 
 ===Original===
 The man looking out smiled at the light as if it had been a face. He spoke low, as if speaking to himself.
@@ -4279,121 +4397,125 @@ The man looking out smiled at the light as if it had been a face. He spoke low, 
 "I’d sure forgot!"
 
 ===Chinese===
-"我真的忘了！"
+“我真的忘了！”
 
 ===Original===
 "I reckon she’s waiting for him yet, but I doubt she’ll wait till the Judgment, and after that!"
 
 ===Chinese===
-"我猜她还在等他，但我怀疑她会等到审判日，甚至之后！"
+“我猜她还在等他，但我怀疑她会等到审判日，甚至之后！”
 
 ===Original===
 "She was always a sticker, was May.……" He swung round, cheerful again, though lacking the ecstasy with which he had come in. "Sweet on Geordie, was she? Well, I guess a live dog’s better than a dead lion! I’ll hop across for a chin."
 
 ===Chinese===
-"她一直是个坚持的人，是梅。……"他转过身来，再次变得欢快，尽管缺少他进来时的狂喜。"对乔迪甜蜜，是吗？嗯，我想活狗比死狮子好！我要跳过去聊聊。"
+
+“梅向来是个痴心人……”他转过身来，又恢复了些许快活，尽管已没了进门时的那股狂喜。“一直惦记着乔迪，是吧？哼，我寻思活狗总比死狮子强！我这就溜过去跟她聊聊。”
 
 ===Original===
 "You’ll loss yourself, crossing t’sand."
 
 ===Chinese===
-"你会迷失自己，穿过沙地。"
+“你会迷失自己，穿过沙地。”
 
 ===Original===
 "I’ve crossed it every night in my dreams!" He came back to her, with his face tender again, the thin flame of the candle showing his pleasant eyes and kindly lips. "Say, though!" he added anxiously. "I can come back?"
 
 ===Chinese===
-"我在梦中每晚都穿过它！"他回到她身边，脸上再次变得温柔，蜡烛的微弱火焰显出他愉快的眼睛和友善的嘴唇。"不过，嘿！"他焦急地补充道。"我能回来吗？"
+“我在梦中每晚都穿过它！”他回到她身边，脸上再次变得温柔，蜡烛的微弱火焰显出他愉快的眼睛和友善的嘴唇。“不过，嘿！”他焦急地补充道。“我能回来吗？”
 
 ===Original===
 "Best bide at t’ ’Ship.’"
 
 ===Chinese===
-"最好待在'船'酒馆。"
+“最好待在‘船’酒馆。”
 
 ===Original===
 "But I’d a deal rather sleep here!"
 
 ===Chinese===
-"但我更想在这里睡觉！"
+“但我更想在这里睡觉！”
 
 ===Original===
 "Well, you wain’t, and that’s flat!"
 
 ===Chinese===
-"嗯，你不会的，就这么定了！"
+“嗯，你不会的，就这么定了！”
 
 ===Original===
 "There’s Geordie’s bed, ain’t there?" he urged her, in pleading tones. "I’ll lay you’ve kept it fixed for him all along!"
 
 ===Chinese===
-"有乔迪的床，不是吗？"他用恳求的语气催促她。"我敢打赌你一直为他保留着！"
+“有乔迪的床，不是吗？”他用恳求的语气催促她。“我敢打赌你一直为他保留着！”
 
 ===Original===
 "Ay—for Geordie!" said Geordie’s mother, setting her mouth.
 
 ===Chinese===
-"是的——为乔迪！"乔迪的母亲说，抿紧了嘴。
+“是的——为乔迪！”乔迪的母亲说，抿紧了嘴。
 
 ===Original===
 "Couldn’t you kinder think I was Geordie once in a while?"
 
 ===Chinese===
-"你就不能偶尔想我是乔迪吗？"
+“你就不能偶尔想我是乔迪吗？”
 
 ===Original===
 "Nay."
 
 ===Chinese===
-"不。"
+“不。”
 
 ===Original===
 "Not for a mite of a minute?" His voice shook.
 
 ===Chinese===
-"连一小会儿也不行？"他的声音颤抖了。
+“连一小会儿也不行？”他的声音颤抖了。
 
 ===Original===
 "Nay, not I!"
 
 ===Chinese===
-"不，我不！"
+“不，我不！”
 
 ===Original===
 He lifted his shoulders, and let them droop again. "I’m sure coming back, though!" he finished, in his persistent way.…… "Stop a shake, though! What about the tide?"
 
 ===Chinese===
-他抬起肩膀，又让它们耷拉下来。"不过，我肯定要回来的！"他以坚持的方式结束。……"不过，等一下！潮水怎么样？"
+他抬起肩膀，又让它们耷拉下来。“不过，我肯定要回来的！”他以坚持的方式结束。……“不过，等一下！潮水怎么样？”
 
 ===Original===
 His eyes turned from old custom to the table over the hearth, and, crossing over to it, he struck a light. The silver box in his hand flashed a tiny scintilla on the dusky air. He looked up at the table, but he did not see it, the match dwindling above his brooding face.
 
 ===Chinese===
-他的眼睛从旧习俗转向炉子上方的桌子，走过去点燃了一支火柴。他手里的银盒子在昏暗的空气中闪出小小的火花。他抬头看着桌子，但他没有看到它，火柴在他沉思的脸上方逐渐变小。
+
+出于旧习，他的目光转向壁炉上方的潮汐表，走过去划亮了一根火柴。他手里的银火柴盒在昏暗的空气中闪过一丝微光。他抬头望着那张表，却没有看清，火柴在他沉思的脸庞上方渐渐燃尽。
 
 ===Original===
 "You might ha’ been just a mite glad to see me!" he exclaimed wistfully, stamping it out upon the flags. "Why, you’d never ha’ known me from Adam if I hadn’t given you the call! It’ll give me the knock right out if May don’t know me neither when I sail in. They say sweethearts don’t forget, no more than mothers, but perhaps it’s all a doggoned lie!"
 
 ===Chinese===
-"你本可以对我回来有一点点高兴的！"他渴望地喊道，在石板上踩灭了它。"为什么，如果我没有给你打电话，你根本认不出我！如果梅也认不出我，当我走进来时，这会给我致命一击。他们说恋人不会忘记，就像母亲一样，但也许这都是该死的谎言！"
+
+“你原本哪怕对我回来高兴那么一丁点儿也好啊！”他惆怅地喊道，用脚把火柴踩灭在石板上。“说真的，要不是我吹了那声暗号，你压根就认不出我来！要是等我大步走进门，梅也认不出我，那可真是要给我致命一击了。人家都说情人跟娘一样不会忘，可说不定这全都是鬼话！”
 
 ===Original===
 "She was Geordie’s lass—not yours!" Sarah told him, with jealous haste.
 
 ===Chinese===
-"她是乔迪的姑娘——不是你的！"萨拉嫉妒地匆忙告诉他。
+“她是乔迪的姑娘——不是你的！”萨拉嫉妒地匆忙告诉他。
 
 ===Original===
 "Sure!" he said with a smile, and struck a second match.
 
 ===Chinese===
-"当然！"他微笑着说道，点燃了第二根火柴。
+“当然！”他微笑着说道，点燃了第二根火柴。
 
 ===Original===
 Now he looked at the table in earnest, but only for a space. "Saturday," she heard him murmuring, in an absent voice. "Martinmas, ain’t it?…… Tide at ten.……"
 
 ===Chinese===
-现在他认真地看着桌子，但只看了一会儿。"星期六，"她听到他用心不在焉的声音喃喃自语。"马丁mas（Martinmas），不是吗？……十点潮水。……"
+
+这回他认真地看了看那张表，但也只看了一眼。“星期六，”她听见他心不在焉地喃喃自语。“马丁节，不是吗？……十点涨潮……”
 
 ===Original===
 She made a movement forward and put out her hands.
@@ -4405,73 +4527,77 @@ She made a movement forward and put out her hands.
 "Nay, but yon’s never—" she began; and stopped.
 
 ===Chinese===
-"不，但那绝不是——"她开始说；然后停下了。
+“不，但那绝不是——”她开始说；然后停下了。
 
 ===Original===
 "Eh, old woman?"
 
 ===Chinese===
-"嗯，老太婆？"
+“嗯，老太婆？”
 
 ===Original===
 "Nay, it’s nowt."
 
 ===Chinese===
-"不，没什么。"
+“不，没什么。”
 
 ===Original===
 "It’s Saturday, ain’t it?"
 
 ===Chinese===
-"是星期六，不是吗？"
+“是星期六，不是吗？”
 
 ===Original===
 "I reckon it is."
 
 ===Chinese===
-"我想是的。"
+“我想是的。”
 
 ===Original===
 "Saturday’s my day for luck," she heard him saying, as the match died down. "I’ve got a cinch on Saturdays, that’s sure!" The gaiety in his tone was only a mockery of what it had been before. "Tide at ten, eh?—and it’s six, now." He drew his watch from his pocket and gave it a glance. "Well, so long! I’ll be right back!"
 
 ===Chinese===
-"星期六是我的幸运日，"她听到他说，当火柴熄灭时。"我在星期六有把握，这是肯定的！"他语调中的欢快只是对他以前样子的模仿。"十点潮水，嗯？——现在是六点。"他从口袋里掏出表看了一眼。"好了，再见！我马上回来！"
+
+“星期六是我的幸运日，”她听见他说，火柴渐渐熄灭。“星期六我准走运，那没跑！”他语气里的欢快不过是在强颜欢笑。“十点涨潮，嗯？——现在才六点。”他从口袋里掏出怀表看了一眼。“好吧，再见！我马上就回来！”
 
 ===Original===
 To both the moments seemed endless in which he moved across the floor. His look dwelt upon her in a last effort to reach her heart, and then lingered about the room on the dim fellowships of his youth. But even Geordie himself could hardly have touched her in that hour. The strongest motive that had ruled her life had her finally by the throat.
 
 ===Chinese===
-对他和她来说，他在地板上移动的时刻似乎都是无尽的。他的目光最后努力触及她的心，然后停留在房间里他青年时期模糊的友谊上。但即使乔迪本人在那个时刻也几乎无法触动她。那个主宰她一生的最强动机最终扼住了她的喉咙。
+
+对他们两人而言，他走过地板的那几步仿佛漫长无比。他的目光停留在她身上，作着最后一次触动她心弦的努力，随后又在屋子里流连，抚过他少年时代那些模糊的旧友记忆。可那一刻，哪怕是乔迪本人也未必能打动她。那个主宰了她一生的最强大的执念，终于死死扼住了她的咽喉。
 
 ===Original===
 Yet she called to him even as he went, afraid, womanlike, of the sound of the shut door. "Jim!" she flung after him. "Jim, lad!…… Jim!"
 
 ===Chinese===
-然而她在他离开时叫住了他，像女人一样害怕关门的声音。"吉姆！"她对他喊道。"吉姆，小伙子！……吉姆！"
+然而她在他离开时叫住了他，像女人一样害怕关门的声音。“吉姆！”她对他喊道。“吉姆，小伙子！……吉姆！”
 
 ===Original===
 "Say! Did you call?" He was back again on wings.
 
 ===Chinese===
-"嘿！你叫了吗？"他如飞般又回来了。
+“嘿！你叫了吗？”他如飞般又回来了。
 
 ===Original===
 "Nay…… it was nowt." She indicated the pocketbook within reach of her hand. "You’d best take yon truck along wi’ you an’ all."
 
 ===Chinese===
-"不……没什么。"她示意她手够得着的皮夹。"你最好把那东西也带走。"
+“不……没什么。”她示意她手够得着的皮夹。“你最好把那东西也带走。”
 
 ===Original===
 Even in his disappointment he was still able to smile. "It don’t need a safe between it and a Thornthet, I guess!" was all he said. In that moment, indeed, the money was nothing and less than nothing to them both. Sarah was honest to the core, and never remembered once that dead men tell no tales and that the sea does not betray.…… The thing that had conquered her soul was at least also above that.
 
 ===Chinese===
-即使在失望中，他仍然能够微笑。"我想它不需要在它和索恩思韦特之间放一个保险箱！"这是他说的全部。在那一刻，确实，钱对他们俩来说什么都不是，甚至比什么都不是更少。萨拉本质上是诚实的，从未想起过死人不会说话，大海不会背叛。……征服她灵魂的东西至少也高于那个。
+
+即便在失望中，他依然笑得出来。“我想这东西在索恩思韦特家面前用不着锁进保险箱！”他只说了这一句。在那一刻，钱对他们俩而言确实毫无分量，甚至微不足道。萨拉骨子里诚实得很，从未想过死人不会开口、大海也不会告密……征服了她灵魂的那个东西，至少还高于贪财。
 
 ===Original===
 "Ten, wa’n’t it?" he asked, drifting reluctantly out again. His voice came from further away, like the gull’s voice from the sky. "So long! Cheero! I’ll be back again with the tide.……"
 
 ===Chinese===
-"十点，不是吗？"他问道，不情愿地再次漂出去。他的声音从更远的地方传来，就像海鸥的声音从天空传来。"再见！再见！我会在潮水回来时回来。……"
+
+“十点，不是吗？”他问道，不情愿地缓缓踱出门去。他的声音从更远的地方传来，像海鸥从天际传来的鸣叫。“再见！回头见！等潮水来了我就回来……”
 
 ## IV / IV
 
@@ -4483,9 +4609,12 @@ Yet all the time her mind had followed the man who had gone out, hearing the thu
 But never tonight or in all time would he get as far as the bank. Suddenly, as he walked, he would hear a whisper out of the west. It would mean nothing to him at first, nor the wind feeling along his cheek. He would only say to himself that the trees were astir on the far point. Then he would hear a noise like a coming shower, and lift up his face to meet the first of the rain. But the sound that came after would come running along the sand, until every rib was vibrating its message to his feet. When he knew what it was, he would stand perfectly still, and then he would spring in the air and start to run. But, run as he might, he would never reach the shore, or stand on the gold road that would take him over to May. The white tide-horses were swifter far than he; their unshod hoofs would outrun his heavy boots. The sweeping advance-water would suddenly hem him in, swirling before his feet and shooting behind his back. He would run this way and that in the dark, but it would be no use. He would run and run, but it would never be any use.﻿ ﻿…
 
 ===Chinese===
+
 她与其说是感到，不如说是听见寂静重新包裹了房屋，像一幅帘幕轻轻垂落的窸窣声。她敏锐地警觉着这沉思般的静寂中的每一丝变化，却并不惧怕那不久必将再次打破它的必然声响。对她自己而言，她仿佛被关进了万物的核心，那是每个人都知道自己秘密藏身之处的地方。在那里没有任何东西能伤害她，因为它与痛苦隔绝。在那片平静中，悔恨与恐惧都无法触及她。
 
-然而她的思绪始终追随着那个走出去的人，听见他的脚步踏在沙地上的闷响，看见他庞大的身影在海堤上显得巨大。到了海滩上，他的脚步声会更清晰，但当他踏上沙地时，声音会像蒙了布般沉闷。等他到了水道边，他会停下呼喊，“船”号客栈的灯光会像一条路般铺在水面上。然而今夜，乃至永恒，他都到不了对岸。走着走着，他会突然听见西边传来一声低语。起初那对他毫无意义，拂过他脸颊的风亦然。他只会对自己说，远处岬角上的树在沙沙作响。接着他会听见一阵像骤雨将至的声响，仰起脸迎接第一滴雨。但随后而来的声音会沿着沙滩奔跑，直到每一根肋骨都向他的双脚传递着它的讯息。当他明白那是什么时，他会僵立不动，然后他会纵身跃起开始奔跑。但无论怎么跑，他都到不了岸边，也站不上那条通往梅的金色道路。白色的潮水之马远比他迅捷；它们未钉蹄铁的蹄子会跑过他沉重的靴子。席卷而来的先头潮水会突然将他围困，在他脚前打着旋，射向他身后。他会在黑暗中左冲右突，但都无济于事。他会跑啊跑，但永远无济于事。然而，今夜乃至永恒，他都到不了对岸。
+然而她的思绪始终追随着那个走出去的人，听见他的脚步踏在沙地上的闷响，看见他庞大的身影在海堤上显得巨大。到了海滩上，他的脚步声会更清晰，但当他踏上沙地时，声音会像蒙了布般沉闷。等他到了水道边，他会停下呼喊，“船”号客栈的灯光会像一条路般铺在水面上。
+
+然而今夜，乃至永恒，他都到不了对岸。走着走着，他会突然听见西边传来一声低语。起初那对他毫无意义，拂过他脸颊的风亦然。他只会对自己说，远处岬角上的树在沙沙作响。接着他会听见一阵像骤雨将至的声响，仰起脸迎接第一滴雨。但随后而来的声音会沿着沙滩奔跑，直到每一根肋骨都向他的双脚传递着它的讯息。当他明白那是什么时，他会僵立不动，然后他会纵身跃起开始奔跑。但无论怎么跑，他都到不了岸边，也站不上那条通往梅的金色道路。白色的潮水之马远比他迅捷；它们未钉蹄铁的蹄子会跑过他沉重的靴子。席卷而来的先头潮水会突然将他围困，在他脚前打着旋，射向他身后。他会在黑暗中左冲右突，但都无济于事。他会跑啊跑，但永远无济于事。
 
 ===Original===
 From complete detachment she passed gradually to a comforting sense of quittance and ease. It was as if a burden that she had carried all her life had been cut away, so that she could lift up her head and look in front of her and breathe free. The sickening jealousy was gone, the gnawing pain at her heart, the fierce up-swelling of decimating rage, the long, narrowed-down brooding of helpless hate. Never again would she be able to see herself as the poor relation fawning at Eliza’s skirts. The thing had been done at last which paid Eliza in full.
@@ -4535,9 +4664,10 @@ Even as he spoke the room was suddenly filled with the sound of the sea. Before 
 “There it be!” Simon said, raising himself. “It’s big, as I said.” He clanked across to the window as he spoke, the laces slapping and trailing on the flags, and again, as he put his face to the square, the wind that blows before the tide stirred mightily through the room. Far-off, but coming fast, they could hear the messenger from the deep, sweeping its garment over the head of the crouched waste, as it sped to deliver its challenge at the locked gate of the seawall.
 
 ===Chinese===
+
 西蒙哐啷哐啷走进房间时，她突然住口，凭借最后的意志力让自己僵立不动。他不安地瞥了一眼那个静止的身影、未铺开的桌子和熄灭的炉火，但没有说话。他仍心怀愧疚，准备做出补偿，甚至宁愿饿着肚子上床睡觉。在门外时，他奇怪地确信萨拉不是一个人，即使此刻他仍在角落里寻找并不存在的身影。从沼泽的黑暗中走进来时，他的本能立刻告诉他气氛变了，但一旦进屋，这感觉就消退了。他想知道牛奶有没有人动过，但不好意思问，于是把仍亮着的灯笼放在地上，弯腰解开靴子。
 
-“全是些关于乔迪（Geordie）赠礼的闲话，听得我直发毛！”他突然开口，尴尬地笑了笑。“我敢发誓我锁上牛棚门时听见了他的声音！”
+“刚才净说那些关于乔迪（Geordie）的话，听得我直发毛！”他突然开口，尴尬地笑了笑。“我敢发誓我锁上牛棚门时听见了他的声音！”
 
 她没有回答，他内心咒骂着自己的愚蠢，弯腰更低地摆弄靴子。“又一场那样的大潮，”等鞋带解开后，他匆忙接着说。“现在路上声音很响。我进来时就能听见。”
 
@@ -4555,10 +4685,11 @@ Instantly, as the light went out, there came from the sands a whistle and then a
 But at the same moment Sarah burst her bonds. “Geordie, Geordie!” she screamed, and ran frenziedly to the door. “Nay, it’s over now,” she finished, falling back against the wall. “Gang out and seek our fairing, master﻿—mine and thine!”
 
 ===Chinese===
+
 萨拉仍能控制自己的身体，仅此而已。随着西蒙的进入，她再次意识到自己，知道自己衰弱而年迈，心智已脱离她的掌控，像吉姆（Jim）听到潮声时那样哭喊、奔跑。她似乎总是在他身后，但现在她跑去警告他，边跑边跌倒。她向他伸出双臂，怀着想紧紧抱住他的痛苦激情，在那一刻，她感到真相悄然落入她旋转的脑海。当他们离去时，他迅速转向她，尽管那张脸如此相像，却不是吉姆的脸。她看见他在潮水的漩涡中无助地翻滚，在黑暗与喧嚣中，她知道那宝贵的身体不是吉姆的。她看见他在晨光中被带往那座闹鬼的什一谷仓（Tithe-Barn），所有溺亡者都停放在那里，凭着生与死之间存在的真相之光，她知道自己一直都知道那不是吉姆。
 
-“我希望梅已经回去了，”西蒙焦急地说，一边向外张望。“我希望她已经靠岸回去了……”不一会儿，他探得更远，松了口气。“啊——弗莱明的灯亮了！”
+“我希望梅已经回去了，”西蒙焦急地说，一边向外张望。“我希望她已经靠岸回去了……”不一会儿，他探得更远，松了口气。“啊——弗莱明的灯灭了！”
 
 灯光一灭，沙滩上立刻传来一声口哨，接着是一声呼喊。西蒙转过身，带着惊恐的神色说：“那是什么？”当呼喊再次响起时，他从地上抓起灯笼。第三声呼喊突然变得微弱，仿佛发出者正奔向潮水，随着一声刺耳的鸣叫，一只巨大的白色海鸥从窗外掠过。西蒙一见它便向后倒去，大声叫喊，用手臂遮住眼睛。
 
-但与此同时，萨拉挣脱了束缚。“乔迪，乔迪！”她尖叫着，疯狂地冲向门口。“不，一切都结束了，”她背靠着墙说道。“出去找我们的赠礼吧，主人——你我的赠礼！”
+但与此同时，萨拉挣脱了束缚。“乔迪，乔迪！”她尖叫着，疯狂地冲向门口。“不，一切都结束了，”她背靠着墙说道。“出去找咱们的赠礼吧，当家的——你的，也是我的！”

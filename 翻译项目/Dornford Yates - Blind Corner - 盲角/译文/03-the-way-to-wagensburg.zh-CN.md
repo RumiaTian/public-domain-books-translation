@@ -24,11 +24,12 @@ The disappearance of Ellis must have restored my wits, for I realized in a flash
 Directly he saw me, he turned, and I followed him through his hall and into the dining-room.
 
 ===Chinese===
+
 我头一个念头便是跟上去，虽然跟上又能怎样，我也说不出；而且我确实起步踉跄，沿着街快步追去。可这点算盘顷刻落空，因为他钻进了一辆正贴着路边缓行的出租车，车子立时开走了。
 
 我们肩并肩站在橱窗前的时候，假如他知道我胸口袋里放着那份供状，心中会作何感想，会不会当场孤注一掷，把那份文件夺到手——这一点我时常纳闷；而通盘想来，我实在相信他会动手，因为为了那张纸，他已经把脖子伸进了绞索；俗话说得好，反正「偷大羊是绞刑，偷羊羔也是绞刑」。
 
-埃利斯一走，我方才回过神来，因为我恍然省得，头一件要办的事便是通知曼塞尔（Mansel）。于是我沿街奔到克利夫兰罗街（Cleveland Row），运气不坏，正赶上他要出门。
+埃利斯一走，我方才回过神来，因为我恍然省得，头一件要办的事便是通知曼塞尔（Mansel）。于是我沿街奔到克利夫兰街，运气不坏，正赶上他要出门。
 
 他一见我，便转过身去，我跟着他穿过门厅，进了餐室。
 
@@ -56,11 +57,12 @@ Then he gave me careful directions, told me on no account to return to Cleveland
 “You see,” he said, “you’ve lost Ellis, but you mustn’t make sure that Ellis has lost you. I rather expect he’s thinking of other things, but you never can tell. And those cabs can turn on sixpence.”
 
 ===Chinese===
+
 「他没瞧见我。」我说。
 
 「我猜是那车后头有窗，」曼塞尔说。「反正埃利斯会有动作。他甚至可能想法来盯梢。」他掏出烟盒，点了一支烟。「我要你明天和汉伯里（Hanbury）搭渡轮联运列车走。今晚我自己过海。」
 
-随后他细细叮嘱了一番，要我无论如何别再回克利夫兰罗街，天黑之后不要独自走路。
+随后他细细叮嘱了一番，要我无论如何别再回克利夫兰街，天黑之后不要独自走路。
 
 「要明白，」他说，「你甩掉了埃利斯，可千万别认定埃利斯也甩掉了你。我倒想他这会儿满脑子是别的事，可谁也说不准。再说那些出租车，一枚六便士硬币大的地方就能掉头。」
 
@@ -72,11 +74,12 @@ I lodged the envelope at the Bank, and then drove off to find Hanbury and tell h
 I do not suppose two men ever used their eyes as we did from then until we saw Mansel again; and that, I imagine, was just what Mansel wanted, for, although I do not think he thought it likely that I should be followed, he would have been very glad to know what Ellis was doing and whether the man was alone or going to work with a gang. But Hanbury and I proved broken reeds, and, when we rejoined him, we had nothing at all to report: and this shows of how much use we were, for it afterwards appeared that Ellis had turned at the top of St. James’s Street and had driven back to see me turn into Cleveland Row, that I had been followed to the Bank, to Hanbury’s father’s house and to Cook’s office, and that it was only at Boulogne that touch with me had been lost. And for that relief we had Mansel’s prevision to thank.
 
 ===Chinese===
-我沿帕尔马尔街（Pall Mall）走去，只觉得每迈一步，都有一百双眼睛盯着。
+
+我沿蓓尔美尔街走去，只觉得每迈一步，都有一百双眼睛盯着。
 
 我把信封寄存进银行，随即坐车去寻汉伯里，把我们计划的变动告诉他。然后我们一道出门，买了两张次日去巴黎的车票。
 
-依我看，打那时起直到我们再见到曼塞尔，天下没有两个人像我们这样使足了眼睛四处察看；而我想，这正是曼塞尔求之不得的：因为尽管他未必认为我会被人跟踪，他却很乐意知道埃利斯在干什么，这人是单枪匹马，还是要纠集一伙。可惜汉伯里和我是两根靠不住的芦苇，同他会合时一无所报；这也足见我们顶什么用——因为事后才知道：埃利斯在圣詹姆斯街口就掉转车头，折回来看我拐进克利夫兰罗街；此后我被一路跟到银行、跟到汉伯里父亲家、又跟到库克旅行社（Cook's），直到布洛涅（Boulogne）才把我的行踪跟丢。能有这份解脱，全亏曼塞尔料事在先。
+依我看，打那时起直到我们再见到曼塞尔，天下没有两个人像我们这样使足了眼睛四处察看；而我想，这正是曼塞尔求之不得的：因为尽管他未必认为我会被人跟踪，他却很乐意知道埃利斯在干什么，这人是单枪匹马，还是要纠集一伙。可惜汉伯里和我是两根靠不住的芦苇，同他会合时一无所报；这也足见我们顶什么用——因为事后才知道：埃利斯在圣詹姆斯街口就掉转车头，折回来看我拐进克利夫兰街；此后我被一路跟到银行、跟到汉伯里父亲家、又跟到库克旅行社（Cook's），直到布洛涅（Boulogne）才把我的行踪跟丢。能有这份解脱，全亏曼塞尔料事在先。
 
 ===Original===
 At four that afternoon the commissionaire attached to my Club brought me my passport and took away all my luggage, both light and heavy; and, when I left Town the next morning, the suitcase I took with me held nothing but worn-out clothes, for which I had no use. Of Hanbury the same can be said. We left by the morning train, and came to Boulogne about noon of a beautiful day. We were soon off the boat and, since we had reserved no seats in the Paris train, we made a fuss of securing the ones we wanted as well as a table for the first luncheon to be served. When our luggage was up on the rack and the porters had been dismissed, we strolled up and down the platform, like everyone else, but, after a little, we wandered on to the quay and presently out of sight.
@@ -236,13 +239,14 @@ Then the Rolls shot forward, and, as I was unready, I fell myself upon Mansel, w
 Before I had got my balance, the closed car was out of sight, but Hanbury told us, with tears, that its occupants’ haste to alight, before it had stopped, had done as much damage as I, for that, as a man was descending from the front of the car, someone behind him flung open the second door and that this hit the one in the back and knocked him down and then returned upon the other, who was himself halfway out. So it seemed that we had had very much the best of the brush and that Ellis and his friends had gained nothing but a couple of heavy falls: but Mansel, when he had done laughing, began to frown, “because,” said he, “though I’d sooner be before than behind them, I’d very much sooner not be on their road at all. Too many ‘circumstances over which one has no control’ on the road today.”
 
 ===Chinese===
+
 「要我打发人来帮你吗？」曼塞尔说着，劳斯莱斯动了起来。
 
 陌生人的回答是伸手去扳手刹；可他的手还在摸那根杆，我一拳已捣在他下颌底下，他仰面跌倒在路上。
 
 劳斯莱斯猛地蹿了出去；我没有提防，一头跌在曼塞尔身上。他正笑得像马戏场里的孩子；泰斯特吠得天翻地覆，拚命要把链子挣断；汉伯里跪在后排座位上，高喊「跑啦——」，两只手比着嘲弄的手势。
 
-还没等我站稳，那辆封闭汽车已经没了踪影。不过汉伯里笑得眼泪直流地告诉我们，车上那伙人不等车停稳便抢着下车，摔得跟我一样惨：前头一个人正往下爬，后面有人猛地推开另一扇车门，那门撞着后头那位，把他撞倒，又荡回来砸在另外那位身上，而后者半个身子已经探出了车外。这样看来，这场交手我们占足了便宜，埃利斯一伙什么也没捞着，只结结实实摔了两跤。可曼塞尔笑够了，却皱起眉头，「因为，」他说，「我宁可在他们前头，不愿在他们后头，更巴不得压根儿不同他们走一条路。今天路上，『人力无法左右的意外』未免太多了。」
+还没等我站稳，那辆封闭汽车已经没了踪影。不过汉伯里笑得眼泪直流地告诉我们，车上那伙人不等车停稳便抢着下车，自己造成的损伤，抵得上我那一手：前头一个人正往下爬，后面有人猛地推开另一扇车门，那门撞着后头那位，把他撞倒，又荡回来砸在另外那位身上，而后者半个身子已经探出了车外。这样看来，这场交手我们占足了便宜，埃利斯一伙什么也没捞着，只结结实实摔了两跤。可曼塞尔笑够了，却皱起眉头，「因为，」他说，「我宁可在他们前头，不愿在他们后头，更巴不得压根儿不同他们走一条路。今天路上，『人力无法左右的意外』未免太多了。」
 
 ===Original===
 The words were hardly out of his mouth, when we rounded a bend to see a level-crossing ahead. And the barriers were down.
@@ -484,6 +488,7 @@ Then Mansel took over the wheel, and I showed him and Hanbury the drain-plug and
 We came to Salzburg that night, to find the three servants arrived and our rooms waiting: and here Mansel slept in a bed for the first time since he had left London, while Carson, his servant, lay in the car in his stead.
 
 ===Chinese===
+
 待我赶到车边：
 
 「开车。」曼塞尔说。
@@ -493,8 +498,6 @@ We came to Salzburg that night, to find the three servants arrived and our rooms
 随后曼塞尔接过方向盘，我把放油塞拿给他和汉伯里看，讲了我的经过。不多时我们穿过一座村庄，村里连个铁匠炉都没有；再行几英里，来到一条平缓清澈的溪流边。在这里，曼塞尔给了我五分钟，让我脱衣下水；我沐浴的工夫，汉伯里打开干净的衣裳，备我换上。回到车上时，他们已经开了三瓶啤酒，十分漂亮地为我的健康干杯。不过我想有一点是明白的：只要不太胖，谁都能从那两辆车底下爬过去；可要把四个那样的恶棍钳住近十分钟、教我们平平安安闯过这样一处险境的，只有一位顶天立地的大人物。
 
 当天夜里我们到了萨尔茨堡（Salzburg），见三个仆人已然赶到，房间也为我们备好；在这里，曼塞尔自离伦敦以来头一回睡上了床，他的仆人卡森（Carson）便代他躺在车里。
-
----
 
 ===Original===
 The next day we breakfasted together in Hanbury’s room, and there, after we had eaten, a council was held.
@@ -602,7 +605,8 @@ Then we alighted, and the landlord took us over the house.
 This was agreeable, and full of fine, big rooms; but there was no running water, and a lot would have had to be done to turn the mansion into a comfortable home.
 
 ===Chinese===
-我们过了桥，不多时便离开大路，向右拐上一条更窄、更糙的路；这条路眼见得只通往瓦根斯堡。开头一段，路贴着河走；随后渐渐爬进树林；末了像一层搁板，从水面上方的林坡里凿出来，又像一道斜坡，直翘到城堡跟前。城堡没有门楼，路一直通到露台——就是我们从对岸望见墙沿的那一座。房子又长又低，坐落在宜人庭院的两面；第三面，露台铺成一片前坪，两下之间立着一排香椴。第四面是马厩和小教堂，当中隔着一座雄伟的门楼：我们来的那条路便穿过这道门楼继续延伸，照我看，通向树林和悬在坡上的草场，无疑是为庄园产业修的。庭院里有树；稍偏一侧、靠着房子的地方，有一口老井，围着石栏。
+
+我们过了桥，不多时便离开大路，向右拐上一条更窄、更糙的路；这条路眼见得只通往瓦根斯堡。开头一段，路贴着河走；随后渐渐爬进树林；末了像一层搁板，从水面上方的林坡里凿出来，又像一道斜坡，直翘到城堡跟前。城堡没有门楼，路一直通到露台——就是我们从对岸望见墙沿的那一座。房子又长又低，坐落在宜人庭院的两面；第三面，露台铺成一片前坪，两下之间立着一排椴树。第四面是马厩和小教堂，当中隔着一座雄伟的门楼：我们来的那条路便穿过这道门楼继续延伸，照我看，通向树林和悬在坡上的草场，无疑是为庄园产业修的。庭院里有树；稍偏一侧、靠着房子的地方，有一口老井，围着石栏。
 
 日头正照满露台，曼塞尔把车开进庭院，停在荫凉里。
 
@@ -690,13 +694,14 @@ While he was gone we walked to the farther wood and gradually round the meadow, 
 Whilst we were looking about us, we perceived the landlord returning, bucket in hand, and, when we got back to the well, he and Carson were lowering it into the depths.
 
 ===Chinese===
+
 井口宽十二英尺，四周围着宽宽的石栏，顶上一座塔楼似的罩顶。
 
 四根柱子撑着罩顶，其中两根架着辘轳——那是笨重的大件家什，缠着好些铁链。水桶是没有的，只一只空钩悬在深井上头晃荡。
 
 店主一见没有水桶，脸色便沉了下去；过了一会儿，他说那桶准是怕人偷走，收进马厩去了，随即央我们等他回来，顺着来路回去了。
 
-趁他不在，我们走到那头的林子，又慢慢绕着草场走了一遭；发觉这草场颇像一块台地，因为三面的地势都往下落，只有一面升高——就是说，靠着那头林子的那一面：在这里，地势很快陡升为一座峰头，望得见城堡、望得见我们来路的一段，还有相当距离之内通往草场的两条路——那两条路上没有树子遮挡。
+趁他不在，我们走到那头的林子，又慢慢绕着草场走了一遭；发觉这草场颇像一块台地，因为三面的地势都往下落，只有一面升高——就是说，靠着那头林子的那一面：在这里，地势很快陡升为一座峰头，望得见城堡、望得见我们来路的一段，还有相当距离之内通往草场的两条路——那两条路边没有树林遮挡。
 
 我们正在四下打量，看见店主提着桶回来了；等我们回到井边，他和卡森正把桶往深处放。
 

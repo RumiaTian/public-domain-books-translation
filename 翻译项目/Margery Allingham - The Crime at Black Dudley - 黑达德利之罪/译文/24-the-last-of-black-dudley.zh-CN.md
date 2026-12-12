@@ -312,7 +312,7 @@ He found Wyatt alone in the great hall. He was standing with his back to the fir
 Abbershaw looked at him curiously.
 
 ===Chinese===
-“不了，多谢你的好意，老伙计，”他答阿伯肖的提议道，“你要是不介意，我宁愿独自留下来。无非是看守房子、上锁闭户这些烦心事儿要料理。还有我叔父的私人文件得一一过目，虽说道利什好像已经毁掉了不少。我宁愿一个人待着。你理解的，对不对？”
+“不了，多谢你的好意，老伙计，”他答阿伯肖的提议道，“你要是不介意，我宁愿独自留下来。无非是看守房子、上锁闭户这些烦心事儿要料理。还有我姑父的私人文件得一一过目，虽说道利什好像已经毁掉了不少。我宁愿一个人待着。你理解的，对不对？”
 
 “啊，那是自然，我亲爱的朋友……”阿伯肖赶忙说道，“等你回城，我们无疑会在伦敦再见。”
 
@@ -334,7 +334,7 @@ The little doctor’s courage seemed suddenly to fail him.
 Wyatt let the feeble explanation suffice, and presently Abbershaw, realizing that he wished to be alone, made his adieux and went off to find Campion and to prepare for the oncoming journey. His round cherubic face was graver than its wont, however, and there was a distinctly puzzled expression in his grey eyes.
 
 ===Chinese===
-“怀亚特，”他忽然说，“你对你叔父，了解得多吗？”
+“怀亚特，”他忽然说，“你对你姑父，了解得多吗？”
 
 对方霍然抬眼，锐利地瞥了他一下。
 
@@ -400,7 +400,7 @@ Abbershaw was silent. The other had voiced the argument that had occurred to him
 
 坎皮恩先生迟疑片刻，随即耸了耸肩。
 
-“恐怕你对我的看法是大错特错，”他说，“我告诉过你，我从不做有失品位的事，我说到做到。在一场家庭聚会的客厅游戏里把一位老先生捅了，依我看简直是失礼之尤。再者说，想想吧，我统共才拿一百基尼。倘若我的品位真恶劣到那步田地，我总不至于为一百基尼把脖子伸进绞索里去，对不对？”
+“恐怕你对我的看法是大错特错，”他说，“我告诉过你，我从不做有失品位的事，我说到做到。在一场家庭聚会的客厅游戏里把一位老先生捅了，依我看简直是失礼之尤。再者说，想想吧，我统共才拿一百几尼。倘若我的品位真恶劣到那步田地，我总不至于为一百几尼把脖子伸进绞索里去，对不对？”
 
 阿伯肖沉默了。对方说出的正是他自己也曾想到的那层道理，可它并未让谜团比先前清楚分毫。
 

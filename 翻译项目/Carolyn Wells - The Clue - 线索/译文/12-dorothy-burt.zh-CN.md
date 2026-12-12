@@ -17,9 +17,10 @@ Fessenden looked at her thoughtfully. “I think that Hunt man testified accurat
 “Miss French, you have a logical mind, and I think you’d make a clever little detective. But you have overlooked the possibility that she was killed by someone in the house.”
 
 ===Chinese===
+
 “这话不假；可他们两个都是火爆性子。至少马德琳是。她轻易不动怒，可一旦当真发作起来，便快如闪电。卡尔顿先生动怒的模样我没见过，可我知道他也会发火，玛迪亲口同我说过。”
 “不过依我看，一刻钟终究太短，吵不出一桩致命的口角来。倘若真是卡尔顿杀的她，那他便是专为这件事而来，乃是蓄谋而为。”
-“你为什么偏要说‘倘若’是他杀的？已经证明，她不是自杀；已经证明，没有弹簧锁钥匙谁也进不了这宅子；也已经证明，案发就在十点半到十一点之间那一小时里。那么，凶手就非卡尔顿先生莫属。”
+“你为什么偏要说‘倘若’是他杀的？已经证明，她不是自杀；已经证明，没有弹簧锁钥匙谁也进不了这宅子；也已经证明，案发就在十点半到十一点半之间那一小时里。那么，凶手就非卡尔顿先生莫属。”
 “弗伦奇小姐，你的头脑条理分明，我看你准能当个机灵的小侦探。只是你漏想了一种可能：她兴许是被宅中之人所杀。”
 
 ===Original===
@@ -83,12 +84,13 @@ It pleased Kitty greatly to imagine she was really helping Fessenden, and she we
 “Oh, yes; she was like a beautiful Amazon. Well, she either had reason to think, or she imagined, that Schuyler pretended to love her, and was really in love with some dear little clinging rosebud.”
 
 ===Chinese===
+
 基蒂一想到自己果真在给费森登帮忙，心里说不出的欢喜，便滔滔不绝地讲下去：
 “嗳，你是知道的，玛迪心里不快活——这咱们都知道——而根子总是或多或少牵在斯凯勒身上。可婚事照样要办。只是玛迪有时会带着那么一副怅然的神情问我：男人是不是更喜欢娇小娇憨的姑娘，而不喜欢她那样高大骄傲的？”
 “那么你呢，身为一个娇小娇憨的姑娘，就答了声是？”
 “别失礼。”基蒂说着，朝他飞快地嫣然一笑。“我这份娇憨全在名字上，人是一点儿也沾不上的。再说，我也并不娇小！”
 “同范·诺曼小姐那一类型一比，你就算娇小了。”
-“哦，那是自然；她就像一位美丽的亚马逊女杰。总之，她要么有根有据地疑心，要么就是自家臆想，认定斯凯勒对她的爱全是装出来的，心里真正恋着的是哪个娇小可人、缠人依人的玫瑰花蕾。”
+“哦，那是自然；她就像一位美丽的亚马逊女杰。总之，她要么有根有据地疑心，要么就是自家臆想，认定斯凯勒对她的爱全是装出来的，心里真正恋着的是哪个娇小可人、缠人的玫瑰花蕾。”
 
 ===Original===
 “Clinging rosebud! What an absurd expression! And yet﻿—by Jove!﻿—it just fits her! And Miss Van Norman said to me﻿—oh, I say, Miss French, don’t you know who the rosebud is?”
@@ -160,8 +162,9 @@ Fessenden thought.
 “Did she say that! Then, of course, it was only so that Schuyler should never see the Burt girl again. Poor, dear Maddy; she was so proud, and so self-contained. But how she must have suffered! You see, she knew Schuyler admired her, and respected her and all that, and she must have thought that, once removed from the presence of the rosebud girl, he would forget her.”
 
 ===Chinese===
+
 “她说了什么？”
-“说来像是辜负人家的私房话，其实不然，因为我们必须查明这话究竟有无深意。她当时心绪激荡地对我说：‘你认识多萝西·伯特吗？’那时候我还没见过伯特小姐，连听也没听说过她，便答道：‘不认识；她是谁？’‘谁也不是，’范·诺曼小姐说，‘比谁也不是还不如！往后别再向我提起她！’她的声气，比她的言语更见出悲戚，甚至愠怒，这个话头自然就此撂下了。可这不正说明，她为那姑娘悬着心么——即便算不上真正的妒忌？”
+“说来像是辜负人家的私房话，其实不然，因为我们必须查明这话究竟有无深意。她当时心绪激荡地对我说：‘你认识多萝西·伯特吗？’那时候我还没见过伯特小姐，连听也没听说过她，便答道：‘不认识；她是谁？’‘谁也不是，’范·诺曼小姐说，‘连无名小卒都算不上！往后别再向我提起她！’她的声气，比她的言语更见出悲戚，甚至愠怒，这个话头自然就此撂下了。可这不正说明，她为那姑娘悬着心么——即便算不上真正的妒忌？”
 “当然说明，”基蒂说，“我知道，一直折磨着马德琳的正是这个人。唉，这一切多么可怕啊！”
 “还有一层，”费森登说，语气里仍带着追忆，“范·诺曼小姐说过，婚礼一完她就要立刻离开梅普尔顿，从此再不回来。”
 “她真说过这话！那么不用说，那无非是要斯凯勒从此再见不着那位伯特姑娘。可怜的、亲爱的玛迪；她那么高傲，又那么矜持自守。可她心里得熬得多苦啊！你是知道的，她明白斯凯勒敬慕她、敬重她等等；可她一定在想，只要叫他远离了那位玫瑰花蕾姑娘，他就会把她忘掉了。”

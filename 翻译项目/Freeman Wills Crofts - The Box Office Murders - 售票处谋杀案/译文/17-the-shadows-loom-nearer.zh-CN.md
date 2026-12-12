@@ -1,4 +1,4 @@
-## XVII The Shadows Loom Nearer / 十七 阴影步步逼近
+## XVII The Shadows Loom Nearer / XVII 阴影步步逼近
 
 ===Original===
 For a few minutes after she had been left alone Molly lay motionless, too full of horror even to think. She felt herself near death, and with all the intensity of her being she longed to live. Never had life seemed so sweet. She wanted to get out of this awful room, to see the sun, the fields, the trees, to feel the fresh air blowing on her cheeks, to hear the birds and the sounds of life around her. More than that she wanted to see her friends and to be once again amid her familiar surroundings in London. Even to be back in her box office, weary of it though she often had been, would now be heaven! But death was before her and at the very idea she grew once more sick and faint.
@@ -86,7 +86,7 @@ Slowly the interminable hours dragged away, while the square of sunshine from th
 
 看来她是什么法子也没有了。她慢慢把椅子和箱子搬下来，把床推回原处。她躺下，心里的念头比被掳以来的任何时候都更接近绝望。她多么懊悔没把弗伦奇的警告放在心上！她竟自以为能同一伙这样的匪徒对抗，多么蠢！她凭什么认定自己比瑟扎·达克更能干、更机灵？唉，当初见到斯泰尔的时候，她要是鞠一躬、笑一笑，径直走过去该多好！只要那么做了，此刻她说不定正坐在她的售票窗里——在万花筒！那只售票窗她腻味过不知多少回，可如今她多想念它！她情愿拿出自己所有的一切，只求再回到那熟悉的四壁之中。可再怎么盼也盼不回去了。
 
-漫长得知没有尽头的钟点慢慢地挨过去，天窗漏进来的那方阳光在墙上爬过，缩成一条线，随即消失了。不一会儿她发觉自己饿得厉害。她午饭没吃，此刻已过了五点。他们总不至于要饿死她吧？
+漫长得没有尽头的钟点慢慢地挨过去，天窗漏进来的那方阳光在墙上爬过，缩成一条线，随即消失了。不一会儿她发觉自己饿得厉害。她午饭没吃，此刻已过了五点。他们总不至于要饿死她吧？
 
 ===Original===
 While she was considering the idea she dropped into a light sleep. She was roused by the rattling of the key in the door and sat up blinking as Style entered with a tray on which was set out a plain but sufficient supper.
@@ -262,7 +262,7 @@ Mass production was now the order of the day. There were thirty-seven clean doub
 ===Chinese===
 她按捺不住地激动起来，从床上一跃而下，拿起克里斯蒂娜·怀亚特那本旧手稿簿，剪断装订的线，小心地抽出几张没用过的纸页。双页纸相当大，约莫 15 英寸乘 9 英寸。可是，她还记得怎么折吗？先顺着长边对折；再把两个角折回中间的折缝；然后……她试验了一阵，终于，眼前躺着一只纸镖，同她上学时代折过成百上千的那种一模一样。她急切地站起来，掷了出去。纸镖轻飘飘地飞过了屋子。
 
-如今该大批赶制了。本子里还有三十七张干净的双页纸，几分钟工夫，床上便齐齐整整地摞起三十七只纸镖。折的时候，莫莉就想好了纸上要写的话，所以等纸镖备齐，词句她也定了下来。她拿出自来水笔，在每一只的顶端写道：「拾到者：求求你打电话给维多利亚7000，告知莫莉·莫兰被关在这栋大宅里。性命攸关。」
+如今该大批赶制了。本子里还有三十七张干净的双页纸，几分钟工夫，床上便齐齐整整地摞起三十七只纸镖。折的时候，莫莉就想好了纸上要写的话，所以等纸镖备齐，词句她也定了下来。她拿出自来水笔，在每一只的顶端写道：「拾到者：求求你打电话给维多利亚 7000，告知莫莉·莫兰被关在这栋大宅里。性命攸关。」
 
 ===Original===
 By this time it was getting dusk. As quickly and silently as possible Molly rebuilt her tower beneath the skylight, withdrew the screw and opened the frame. Then taking up a bunch of darts, she began to launch them one by one.

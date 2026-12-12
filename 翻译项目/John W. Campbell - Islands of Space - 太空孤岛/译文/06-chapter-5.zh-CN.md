@@ -20,7 +20,7 @@ The cosmic ray power generators were still charging the coils, preventing the us
 
 飞船此刻正以分子运动动力单元的拉力向前冲刺，以恒定的速率加速，飞船与地球之间的距离在迅速拉大。
 
-宇宙射线能量发生器仍在为线圈充电，空间形变驱动器暂时无法使用。事实上，他们还需要好几个小时才能远离太阳到足以将飞船投入超空间的程度。
+宇宙射线能量发生器仍在为线圈充电，空间应变驱动器暂时无法使用。事实上，他们还需要好几个小时才能远离太阳到足以将飞船投入超空间的程度。
 
 ===Original===
 In the meantime, Morey was methodically checking every control as Arcot called out the readings on the control panel. Everything was working to perfection. Their every calculation had checked out in practice so far. But the real test was yet to come.
@@ -36,7 +36,7 @@ Suddenly, a strange tingling feeling of power ran through them—space around th
 ===Chinese===
 与此同时，莫里（Morey）正有条不紊地检查每一项控制，阿科特则报出控制面板上的读数。一切运转完美。到目前为止，他们的每项计算都在实践中得到了验证。真正的考验尚未到来。
 
-当他们确信使用空间形变驱动器将飞船投入超空间已经安全时，飞船早已飞过了冥王星的轨道。
+当他们确信使用空间应变驱动器将飞船投入超空间已经安全时，飞船早已飞过了冥王星的轨道。
 
 莫里在超空间控制室里，注视着那里的仪表。他们准备好了！
 
@@ -136,7 +136,7 @@ The others reached for the handgrips in the walls while Arcot swung the ship gen
 
 其他人抓住墙壁上的扶手，而阿科特则轻轻调转船头，使船尾指向天狼星。由于天狼星亮度极高且相对太阳较近，从地球上看，它是天空中最亮的恒星。在这个远近的距离上，它闪耀成一个灿烂的光点，光芒四射。他们将远程望远镜对准它，但能看到的景象与月球大型天文台所见相差无几。
 
-"我觉得我们可以再靠近些，"莫里建议道，"看看近距离观测能发现什么。与此同时，把船头转回去，我从这个距离给太阳和它周围的星场拍些照片。我们回去的唯一凭据就是这组照片，所以最好拍得完整些。在第一个光年范围内，我们应该每十光年拍一张，之后每光年拍一张，直到我们只能看到本星团不断缩小的影像。再之后，我们可以等到抵达银河系边缘再说。"
+"我觉得我们可以再靠近些，"莫里建议道，"看看近距离观测能发现什么。与此同时，把船头转回去，我从这个距离给太阳和它周围的星场拍些照片。我们回去的唯一凭据就是这组照片，所以最好拍得完整些。在第一个光世纪（一百光年）范围内，我们应该每十光年拍一张，之后每一光世纪拍一张，直到我们只能看到本星团不断缩小的影像。再之后，我们可以等到抵达银河系边缘再说。"
 
 "我觉得没问题，"阿科特同意道，"毕竟你是天文学家，我不是。说实话，我得找一阵子才能再找到老太阳。我看不出它的确切位置。当然，我可以通过陀螺仪定位，但恐怕用肉眼没那么容易找到它。"
 
@@ -162,7 +162,7 @@ Arcot gazed out at the spot that was their immediate goal and said slowly: "How 
 
 新型自显影短曝光底片虽然色彩平衡不够完美，但更适合这项工作，因为曝光时间更短。
 
-莫里和其他人来到控制室与阿科特会合，系好了减震座椅的安全带。由于空间形变机构已经在第一次测试中证明了自身，他们觉得只需要从控制室仪表上观察就足够了。
+莫里和其他人来到控制室与阿科特会合，系好了减震座椅的安全带。由于空间应变机构已经在第一次测试中证明了自身，他们觉得只需要从控制室仪表上观察就足够了。
 
 阿科特凝望着他们当前的目标，缓缓说道："那颗星比太阳大多少，莫里？"
 
@@ -173,7 +173,7 @@ Arcot gazed out at the spot that was their immediate goal and said slowly: "How 
 
 "You sure have those statistics down pat!" said Fuller, laughing. "But I must say they're interesting. What's that star made of, anyway? Solid lux metal?"
 
-"Hardly!" Morey replied. "光金属 metal has a density of around 103, while this star has a density so high that one cubic inch of its matter would weigh a ton on Earth."
+"Hardly!" Morey replied. "Lux metal has a density of around 103, while this star has a density so high that one cubic inch of its matter would weigh a ton on Earth."
 
 "Wow!" Wade ejaculated. "I'd hate to drop a baseball on my toe on that star!"
 
@@ -264,9 +264,9 @@ Arcot gave Wade a long, withering stare and then pushed himself into the library
 
 "如果是这样的话，"富勒突然担心地问，"我们的时间与地球的时间关系是什么？"
 
-"如果我们始终使用空间形变驱动器，"阿科特解释道，"我们就会在离开的同一时刻返回。地球上的时间现在和我们的时间一样正常流逝，但每当我们使用空间形变，就地球和宇宙其余部分而言，我们是从一个点瞬间移动到另一个点的。在我们看来之所以需要时间，是因为我们身处力场的影响范围内。
+"如果我们始终使用空间应变驱动器，"阿科特解释道，"我们就会在离开的同一时刻返回。地球上的时间现在和我们的时间一样正常流逝，但每当我们使用空间应变，就地球和宇宙其余部分而言，我们是从一个点瞬间移动到另一个点的。在我们看来之所以需要时间，是因为我们身处力场的影响范围内。
 
-"假设我们要进行一次需要一周的旅行。换句话说，三天在空间形变中旅行，一天观察目的地，再用三天返回。当我们回到地球时，他们会坚持说我们只离开了一天，也就是我们在驱动器外度过的时间。明白吗？"
+"假设我们要进行一次需要一周的旅行。换句话说，三天在空间应变中旅行，一天观察目的地，再用三天返回。当我们回到地球时，他们会坚持说我们只离开了一天，也就是我们在驱动器外度过的时间。明白吗？"
 
 ===Original===
 "I catch," said Fuller. "By the way, shouldn't we take some photographs of this system? Otherwise, Earth won't get the news for several years yet."
@@ -300,7 +300,7 @@ Again he threw the little red tumbler that threw a flood of energy into the coil
 
 "好了，就是这样，"阿科特在拍完必要的照片后说，"现在我们可以轻松证明我们进行了超光速旅行。等我们回去，天文学家们就可以继续对行星进行分类，获取轨道细节的工作了。
 
-"既然尼格拉人现在有了自己的太阳，我们两个种族之间就没有理由敌对了。也许我们可以和他们开始商业贸易。想象一下！横跨数万亿英里的太空贸易！"
+"既然尼格拉人现在有了自己的太阳，我们两个种族之间就没有理由敌对了。也许我们可以和他们开始商业贸易。想象一下！横跨数亿亿英里的太空贸易！"
 
 "而且，"韦德插嘴道，"他们来到这个星系所用的时间，比去金星还短！"
 

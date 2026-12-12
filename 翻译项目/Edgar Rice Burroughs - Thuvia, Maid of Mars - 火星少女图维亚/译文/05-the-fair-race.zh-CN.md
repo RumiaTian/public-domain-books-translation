@@ -240,7 +240,8 @@ Here seemed to be the principal force of the attacking horde. Here a great platf
 This, then, must be the notorious Hortan Gur, Jeddak of Torquas, the fierce old ogre of the southwestern hemisphere, as only for a jeddak are platforms raised in temporary camps or upon the march by the green hordes of Barsoom.
 
 ===Chinese===
-他没被发现，真是个奇迹，因为骑马的武士不断在营地与森林之间来来去去。漫长的一天渐渐过去，他仍旧继续着这看似徒劳的搜寻；将近日落时，他来到了正对西城墙一座巨大城门的地方。
+
+他没被发现，真是个奇迹，因为骑乘索阿特的武士不断在营地与森林之间来来去去。漫长的一天渐渐过去，他仍旧继续着这看似徒劳的搜寻；将近日落时，他来到了正对西城墙一座巨大城门的地方。
 
 这里似乎聚集着进攻部族的主力。这里搭起了一座高台，卡托里斯看见台上蹲踞着一个魁梧的绿人武士，四周围着他的族人。
 
@@ -274,7 +275,8 @@ The Torquasians were not looking in the direction of the forest. All eyes had be
 Carthoris had covered about half the distance between the forest and the green warriors, when a new factor succeeded in still further directing the attention of the latter from him.
 
 ===Chinese===
-于是，约翰·卡特之子——众杰达克之杰达克、巴苏姆大统领——疯了。他的父亲当年透过它怒视过无数仇敌的那层血红色的旧日迷雾，浮上了他的眼睛。
+
+于是，众杰达克之杰达克、巴苏姆大统领约翰·卡特的儿子疯了。他的父亲当年透过它怒视过无数仇敌的那层血红色的旧日迷雾，浮上了他的眼睛。
 
 他那半是地球血统的筋肉一呼即应，载着他腾跃如飞，直扑那个殴打他心上人的绿人怪物。
 

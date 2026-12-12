@@ -9,7 +9,7 @@ But I believe the story, and so would you, and so would the learned Fellow of th
 首先请你明白，我并不指望你相信这个故事。倘若你亲眼目睹过我最近的一段遭遇，你也不会感到奇怪——那是在我上一次去伦敦的时候，我浑身上下裹着幸福而惊人的无知的甲胄，兴冲冲地把这故事的梗概讲给皇家地质学会（Royal Geological Society）的一位会员听。
 你准会以为我被人当场揭发的，不是别的什么罪过，而正是从伦敦塔里盗走御宝、或是往国王陛下的咖啡里下毒这般十恶不赦的大罪。
 那位听我吐露心声的博学绅士，还没等我把话讲到一半便冻住了！——幸亏如此，他才没有当场炸开——而我那荣誉会员资格、金质奖章、名垂殿堂的美梦，也就消散在他那北极般稀薄寒冷的空气里了。
-然而我相信这个故事，你也会相信，那位皇家地质学会的博学会员也会相信——只要你和他都像我一样，亲耳从给我讲这故事的人口中听到它。只要你见过我所见到的、那双灰眼睛里燃烧的真诚之火；感受过那平静嗓音中恳切的音调；体会到这一切的哀婉动人之处——你也会相信的。你甚至不需要我拿到的那最后的亲眼实证——他从内心世界带回来的那只形似*喙嘴龙*（*rhamphorhynchus*）的奇异生物。
+然而我相信这个故事，你也会相信，那位皇家地质学会的博学会员也会相信——只要你和他都像我一样，亲耳从给我讲这故事的人口中听到它。只要你见过我所见到的、那双灰眼睛里燃烧的真诚之火；感受过那平静嗓音中恳切的音调；体会到这一切的哀婉动人之处——你也会相信的。你甚至不需要我拿到的那最后的亲眼实证——他从地心世界带回来的那只形似*喙嘴翼龙*（*rhamphorhynchus*）的奇异生物。
 
 ===Original===
 I came upon him quite suddenly, and no less unexpectedly, upon the rim of the great Sahara Desert. He was standing before a goatskin tent amidst a clump of date palms within a tiny oasis. Close by was an Arab *douar* of some eight or ten tents.
@@ -18,8 +18,8 @@ I had come down from the north to hunt lion. My party consisted of a dozen child
 And when I had told him he staggered as though he had been struck full in the face, so that he was compelled to grasp my stirrup leather for support.
 ===Chinese===
 我与他相遇得十分突然，也同样出乎意料，地点在撒哈拉大沙漠的边缘。他正站在一顶山羊皮帐篷前面，帐篷藏在一个小小绿洲里的一片椰枣树丛中。不远处有一个阿拉伯*村落*（*douar*），约有八到十顶帐篷。
-我从北边下来猎狮。我的随行队伍由十二个沙漠之子组成——我是其中唯一的“白人”。当我们走近那一小片翠绿时，我看见那人从帐篷里出来，手搭在眼上遮着阳光，专注地凝望我们。一看见我，他便快步迎上前来。
-“白人！”他喊道，“赞美仁慈的上帝！我盯着你们好几个钟头了，一次次绝望中又抱着希望，盼着*这*一回队伍里能有个白人。告诉我日期。现在是哪一年？”
+我从北边下来猎狮。我的随行队伍由十二个沙漠之子组成——我是其中唯一的「白人」。当我们走近那一小片翠绿时，我看见那人从帐篷里出来，手搭在眼上遮着阳光，专注地凝望我们。一看见我，他便快步迎上前来。
+「白人！」他喊道，「赞美仁慈的上帝！我盯着你们好几个钟头了，一次次绝望中又抱着希望，盼着*这*一回队伍里能有个白人。告诉我日期。现在是哪一年？」
 等我告诉了他，他踉跄了一下，仿佛被人迎面重重击了一拳，不得不抓住我的马镫皮带才勉强站稳。
 
 ===Original===
@@ -28,10 +28,10 @@ And when I had told him he staggered as though he had been struck full in the fa
 For some time he stood in silence, with bowed head.
 “Ten years!” he murmured, at last. “Ten years, and I thought that at the most it could be scarce more than one!” That night he told me his story﻿—the story that I give you here as nearly in his own words as I can recall them.
 ===Chinese===
-过了片刻，他叫道：“不可能！不可能！告诉我，是你弄错了，要么就是你在开玩笑。”
-“我说的都是实话，朋友，”我答道，“在日期这样简单的一件事上，我为什么要欺骗一个陌生人，或者说存心去骗呢？”
+过了片刻，他叫道：「不可能！不可能！告诉我，是你弄错了，要么就是你在开玩笑。」
+「我说的都是实话，朋友，」我答道，「在日期这样简单的一件事上，我为什么要欺骗一个陌生人，或者说存心去骗呢？」
 他低着头，默默站了好一阵子。
-“十年！”他终于喃喃说道，“十年！我还以为顶多不过一年多一点呢！”当天夜里，他把他的故事讲给了我——就是我在这里讲给你的这个故事，尽量照我记忆所及，用他本人的原话复述。
+「十年！」他终于喃喃说道，「十年！我还以为顶多不过一年多一点呢！」当天夜里，他把他的故事讲给了我——就是我在这里讲给你的这个故事，尽量照我记忆所及，用他本人的原话复述。
 
 ## I Toward the Eternal Fires / 驶向永世之火
 
@@ -96,7 +96,7 @@ But to my astonishment I discovered that with death staring him in the face Abne
 ===Chinese===
 但令我吃惊的是，我发现死神瞪眼当前，阿布纳·佩里竟换了一个人。从他唇边滔滔涌出的——不是祷告——而是一股清亮纯正、毫不含糊的咒骂，矛头全指着那件安安静静、顽固不化的机件。
 「佩里，」我责备道，「依我看，像你这样自命虔诚的人，与其在暴死的关头咒骂，还不如多多祷告才是。」
-「死！」他叫道，「吓着你的原来是死？比起世界必将蒙受的损失，这算得了什么。嗐，戴维，就在这具铁圆筒里，我们证明了科学几乎不曾梦见的种种可能。我们驾驭了一条新原理，用它赋予一块钢铁以万人的力量。两条命呜呼尚属小事，真正是世界性的灾难是：我的种种发现——并且已在这件东西的成功建造中证实了的——将随之葬身地腹，而它此刻正载着我们，离永世不灭的地心之火越来越近。」
+「死！」他叫道，「吓着你的原来是死？比起世界必将蒙受的损失，这算得了什么。嗐，戴维，就在这具铁圆筒里，我们证明了科学几乎不曾梦见的种种可能。我们驾驭了一条新原理，用它赋予一块钢铁以万人的力量。两条命呜呼尚属小事，真正的世界性灾难是：我的种种发现——并且已在这件东西的成功建造中证实了的——将随之葬身地腹，而它此刻正载着我们，离永世不灭的地心之火越来越近。」
 
 ===Original===
 I am frank to admit that for myself I was much more concerned with our own immediate future than with any problematic loss which the world might be about to suffer. The world was at least ignorant of its bereavement, while to me it was a real and terrible actuality.
@@ -220,7 +220,7 @@ For an hour I battled against the cruelly enveloping death that surrounded me up
 With my last flickering ray of consciousness I turned mechanically toward the distance meter. It stood at exactly five hundred miles from the earth’s surface﻿—and then of a sudden the huge thing that bore us came to a stop. The rattle of hurtling rock through the hollow jacket ceased. The wild racing of the giant drill betokened that it was running loose in *air*﻿—and then another truth flashed upon me. The point of the prospector was *above* us. Slowly it dawned on me that since passing through the ice strata it had been above. We had turned in the ice and sped upward toward the earth’s crust. Thank God! We were safe!
 I put my nose to the intake pipe through which samples were to have been taken during the passage of the prospector through the earth, and my fondest hopes were realized﻿—a flood of fresh air was pouring into the iron cabin. The reaction left me in a state of collapse, and I lost consciousness.
 ===Chinese===
-整整一个钟头，我同四面八方裹挟而来的死亡搏斗。起初我发现爬到头顶的机架高处，能多吸到些造命的气息，靠它们又撑了一阵。佩里倒下之后大约又过了一个钟头，我才终于明白：这场众寡悬殊、对抗必然的搏斗，我再也打下去了。
+整整一个钟头，我同四面八方裹挟而来的死亡搏斗。起初我发现爬到头顶的机架高处，能多吸到些造命的气息，靠它们又撑了一阵。佩里倒下之后大约又过了一个钟头，我才终于明白：这场众寡悬殊、对抗必然的搏斗，我再也打不下去了。
 我凭着最后一星摇曳的知觉，机械地转向距离表。指针恰好停在离地面五百英里处——猛然间，载着我们的这个庞然大物停住了。石块穿击空壳的哗啦声止息了。巨钻空转的狂响表明它正在*空气*中空转——随即又一个真相闪进我脑海：探勘器的钻头在我们*上方*。我慢慢明白过来：穿过冰层之后，它就一直在上方了。我们在冰里翻了个身，一路朝地壳向上飞驰。感谢上帝！我们得救了！
 我把鼻子凑到进气口——探勘器穿地途中本该从那里采集样品——我最热切的盼望实现了：一股新鲜空气正涌进铁舱。这松懈令我虚脱，我便失去了知觉。
 
@@ -397,7 +397,7 @@ Between them and the beasts behind me there was little choice, but at least ther
 
 ===Chinese===
 可我惊愕的眼里看到的还不止这些。一批似人的生物正穿行在树木的下层枝桠间，叽叽喳喳、咿咿呀呀，显然在给狗群助威。它们模样酷似非洲黑人。皮肤极黑，五官很像较典型的尼格罗人种，只是前额在眼睛上方收得更快，几乎不留额部。与躯干相比，它们的胳膊偏长，腿偏短；后来我还注意到，它们的大脚趾与脚掌成直角外撇——我想，这是树上生活的习性使然。它们身后拖着细长的尾巴，爬树时用得同手脚一样多。
-一发现狼狗们缠住了德里思，我便挣扎着爬了起来。一看见我，几只凶悍的家伙便丢下那巨兽，龇着牙朝我悄然逼近；我转身又要往树下跑，想到低枝间寻个安全，却见最近的树上正有几个人猿似的东西在枝叶间蹦跳喧哗。
+一发现狼犬们缠住了德里思，我便挣扎着爬了起来。一看见我，几只凶悍的家伙便丢下那巨兽，龇着牙朝我悄然逼近；我转身又要往树下跑，想到低枝间寻个安全，却见最近的树上正有几个人猿似的东西在枝叶间蹦跳喧哗。
 在它们和身后那群野兽之间，几乎无从选择；可至少，这些对人类的滑稽模仿会给我什么接待，尚在未定之天，而在我那些凶残追兵龇笑的獠牙之下等着我的命运，却是明摆着的。
 
 ===Original===
@@ -406,7 +406,7 @@ There they fell to examining me with the utmost excitement and curiosity. They p
 When they had examined me for a few moments one of them discovered that my clothing was not a part of me, with the result that garment by garment they tore it from me amidst peals of the wildest laughter. Apelike, they essayed to don the apparel themselves, but their ingenuity was not sufficient to the task and so they gave it up.
 
 ===Chinese===
-于是我朝树下奔去，打算从栖着那些猿人的树下穿过，躲进更前面的一棵里；可狼狗们已紧逼到我身后——近得我几乎断了逃脱的指望，这时上方树里的一只生物头朝下荡了下来，尾巴在一根大枝上挽了个圈，一把攥住我的两边腋下，把我稳稳荡上去，送到它的同伴中间。
+于是我朝树下奔去，打算从栖着那些猿人的树下穿过，躲进更前面的一棵里；可狼犬们已紧逼到我身后——近得我几乎断了逃脱的指望，这时上方树里的一只生物头朝下荡了下来，尾巴在一根大枝上挽了个圈，一把攥住我的两边腋下，把我稳稳荡上去，送到它的同伴中间。
 它们随即兴冲冲、好奇万分地打量起我来。它们扯我的衣服、我的头发、我的皮肉。它们把我转来转去，看我有没有尾巴，等发现我竟没有这装备，便哄堂大笑起来。它们的牙齿又大又白又整齐，只有上犬齿比别的牙略长些——嘴合拢时会稍稍露出来。
 它们端详了我一阵之后，其中一只发现我的衣着并非我身体的一部分，结果它们便一件一件，把衣服从我身上撕了下来，笑声连成一片，狂野至极。它们学猴子的样，想自己把衣裳穿戴起来，可那份巧劲不够使，只得作罢。
 
@@ -417,10 +417,10 @@ From tree to tree the agile creatures sprang like flying squirrels, while the co
 
 ===Chinese===
 这当口，我一直瞪大眼睛想望见佩里，可哪儿也瞧不见他，尽管他最初避难的那一丛树就在视野之内。我忧心忡忡，生怕他遭了什么不测，虽然我高声喊了他几遍名字，却没有回音。
-那些生物玩够了我的衣服，把它扔到地上，随即两边各一个，攥住我一条胳膊，以一种极其吓人的速度，穿行树冠而去。此前后此，我从未经历过这样一段旅程——直到如今，我还时常从沉睡中惊醒，被那段可怕经历的骇人记忆纠缠。
+那些生物玩够了我的衣服，把它扔到地上，随即两边各一个，攥住我一条胳膊，以一种极其吓人的速度，穿行树冠而去。此前此后，我从未经历过这样一段旅程——直到如今，我还时常从沉睡中惊醒，被那段可怕经历的骇人记忆纠缠。
 这些敏捷的生物像鼯鼠一样从一棵树跃向另一棵树，冷汗浸透我的额头，因为每当我瞥见下方的深渊——两位「轿夫」中任何一个失脚，都会把我抛进去。被它们抬着前行时，我脑子里塞满千头万绪。佩里怎么了？我还能见到他吗？这些半人的东西——我落到了它们手里——意欲何为？它们是我出生的那个世界的居民吗？不！不可能。可不是这儿又是哪儿？我没有离开那个地球——这一点我有把握。可同样，我又无法把亲眼所见的一切，同「我仍在出生的世界里」这个信念调和起来。我叹了口气，索性不去想了。
 
-## III A Change of Masters / 三 换主
+## III A Change of Masters / 换主
 
 ===Original===
 We must have traveled several miles through the dark and dismal wood when we came suddenly upon a dense village built high among the branches of the trees. As we approached it my escort broke into wild shouting which was immediately answered from within, and a moment later a swarm of creatures of the same strange race as those who had captured me poured out to meet us. Again I was the center of a wildly chattering horde. I was pulled this way and that. Pinched, pounded, and thumped until I was black and blue, yet I do not think that their treatment was dictated by either cruelty or malice﻿—I was a curiosity, a freak, a new plaything, and their childish minds required the added evidence of all their senses to back up the testimony of their eyes.
@@ -442,11 +442,11 @@ He had seen me fall before the *dyryth*, and then he had been seized by a number
 “With a tail, David,” remarked Perry, “you would make a very handsome ape.”
 “Maybe we can borrow a couple,” I rejoined. “They seem to be quite the thing this season. I wonder what the creatures intend doing with us, Perry. They don’t seem really savage. What do you suppose they can be? You were about to tell me where we are when that great hairy frigate bore down upon us﻿—have you really any idea at all?”
 ===Chinese===
-“佩里！”我喊道，“亲爱的老佩里！感谢上帝你平安无事。”
-“戴维！你居然逃出来了，这可能吗？”老人踉跄着朝我扑来，张开双臂抱住我。
+「佩里！」我喊道，「亲爱的老佩里！感谢上帝你平安无事。」
+「戴维！你居然逃出来了，这可能吗？」老人踉跄着朝我扑来，张开双臂抱住我。
 他眼看着我摔倒在*德里思*面前，随后便被一群猿猴般的生物抓住，从树顶上被扛到了他们的村里。捉他的那些家伙对他那身奇怪的衣着，同捉我的一样好奇，结果也一样。我们对望一眼，都忍不住笑了。
-“再有条尾巴，戴维，”佩里说，“你就是一只非常英俊的猿猴了。”
-“也许咱们能借两条来，”我回敬道，“这一季它们看起来相当流行呢。我在想，这些家伙打算拿我们怎么办，佩里。他们好像并不真凶。你猜他们能是什么？上次那艘毛茸茸的大战舰朝我们扑过来时，你正要告诉我咱们在哪儿——你到底有点眉目没有？”
+「再有条尾巴，戴维，」佩里说，「你就是一只非常英俊的猿猴了。」
+「也许咱们能借两条来，」我回敬道，「这一季它们看起来相当流行呢。我在想，这些家伙打算拿我们怎么办，佩里。他们好像并不真凶。你猜他们能是什么？上次那艘毛茸茸的大战舰朝我们扑过来时，你正要告诉我咱们在哪儿——你到底有点眉目没有？」
 
 ===Original===
 “Yes, David,” he replied, “I know precisely where we are. We have made a magnificent discovery, my boy! We have proved that the earth is hollow. We have passed entirely through its crust to the inner world.”
@@ -455,11 +455,11 @@ He had seen me fall before the *dyryth*, and then he had been seized by a number
 “But the sun, Perry!” I urged. “How in the world can the sun shine through five hundred miles of solid crust?”
 “It is not the sun of the outer world that we see here. It is another sun﻿—an entirely different sun﻿—that casts its eternal noonday effulgence upon the face of the inner world. Look at it now, David﻿—if you can see it from the doorway of this hut﻿—and you will see that it is still in the exact center of the heavens. We have been here for many hours﻿—yet it is still noon.
 ===Chinese===
-“有，戴维，”他答道，“我确切知道我们在哪儿。我们有了一项了不起的发现，孩子！我们证明了地球是空心的。我们已经完全穿透了它的外壳，到了内心世界。”
-“佩里，你疯了！”
-“一点也没疯，戴维。我们的钻探车载着我们，在外层世界之下的外壳里穿行了两百五十英里。到那一点，它到达了五百英里厚的外壳的引力中心。在那之前我们一直在下降——所谓方向，当然只是相对的说法。随后，就在我们的座椅旋转过来的那一刻——就是那一下，让你以为我们掉了头、正朝上飞驰——我们越过了引力中心，于是，尽管我们并没有改变前进的方向，实际上却在向上行进——朝着内心世界的表面。我们一路见到的这些奇异动植物，还不足以让你相信你已不在你出生的那个世界了吗？还有那地平线——倘若我们不是确确实实站在一只圆球的内表面上，它可能呈现出我们两个都注意到的那些奇特景象吗？”
-“可太阳呢，佩里！”我急道，“太阳到底怎么能穿透五百英里厚的实心外壳照进来？”
-“我们在这里看到的，不是外层世界的太阳。它是另一个太阳——一颗截然不同的太阳——把永恒的正午的光辉投在内心世界的表面。现在就看看它吧，戴维——要是你从这窝棚门口望得见——你会发现它仍稳稳悬在天空的正中央。我们已经来了好多个钟头——可现在依然是正午。”
+「有，戴维，」他答道，「我确切知道我们在哪儿。我们有了一项了不起的发现，孩子！我们证明了地球是空心的。我们已经完全穿透了它的外壳，到了地心世界。」
+「佩里，你疯了！」
+「一点也没疯，戴维。我们的探勘器载着我们，在外层世界之下的外壳里穿行了两百五十英里。到那一点，它到达了五百英里厚的外壳的引力中心。在那之前我们一直在下降——所谓方向，当然只是相对的说法。随后，就在我们的座椅旋转过来的那一刻——就是那一下，让你以为我们掉了头、正朝上飞驰——我们越过了引力中心，于是，尽管我们并没有改变前进的方向，实际上却在向上行进——朝着地心世界的表面。我们一路见到的这些奇异动植物，还不足以让你相信你已不在你出生的那个世界了吗？还有那地平线——倘若我们不是确确实实站在一只圆球的内表面上，它可能呈现出我们两个都注意到的那些奇特景象吗？」
+「可太阳呢，佩里！」我急道，「太阳到底怎么能穿透五百英里厚的实心外壳照进来？」
+「我们在这里看到的，不是外层世界的太阳。它是另一个太阳——一颗截然不同的太阳——把永恒的正午的光辉投在地心世界的表面。现在就看看它吧，戴维——要是你从这窝棚门口望得见——你会发现它仍稳稳悬在天空的正中央。我们已经来了好多个钟头——可现在依然是正午。」
 
 ===Original===
 “And withal it is very simple, David. The earth was once a nebulous mass. It cooled, and as it cooled it shrank. At length a thin crust of solid matter formed upon its outer surface﻿—a sort of shell; but within it was partially molten matter and highly expanded gases. As it continued to cool, what happened? Centrifugal force hurled the particles of the nebulous center toward the crust as rapidly as they approached a solid state. You have seen the same principle practically applied in the modern cream separator. Presently there was only a small super-heated core of gaseous matter remaining within a huge vacant interior left by the contraction of the cooling gases. The equal attraction of the solid crust from all directions maintained this luminous core in the exact center of the hollow globe. What remains of it is the sun you saw today﻿—a relatively tiny thing at the exact center of the earth. Equally to every part of this inner world it diffuses its perpetual noonday light and torrid heat.
@@ -468,10 +468,10 @@ He had seen me fall before the *dyryth*, and then he had been seized by a number
 “Who can tell?” he rejoined. “They may constitute the link between ape and man, all traces of which have been swallowed by the countless convulsions which have racked the outer crust, or they may be merely the result of evolution along slightly different lines﻿—either is quite possible.”
 Further speculation was interrupted by the appearance of several of our captors before the entrance of the hut. Two of them entered and dragged us forth. The perilous pathways and the surrounding trees were filled with the black ape-men, their females, and their young. There was not an ornament, a weapon, or a garment among the lot.
 ===Chinese===
-“而且道理极简单，戴维。地球当年是一团星云状的物质。它冷却，冷却时便收缩。终于，一层薄薄的固体物质外壳在它的外表面上形成了——像一只壳；壳内则是部分熔融的物质和高度膨胀的气体。它继续冷却下去，会发生什么？离心力把星云中心的粒子甩向外壳，其速度之快，不亚于它们逼近固态的速度。同样的原理，你在现代的奶油分离机里见到过实际应用。不久，内部只剩下一小团过热的气体核心，悬在冷却气体收缩后留下的巨大空腔之中。固体外壳从四面八方发出的相等的引力，把这团发光的核心固定在空心地球的正中心。它剩下的部分，就是你今天见到的太阳——一件相当小的东西，悬在地球的正中心。它把永恒的正午之光和酷热，均等地洒向内心世界的每一个角落。”
-“这个内心世界冷却到可以养育动物生命的程度，想必是在外壳上出现生命之后许久许久；可是同样的力量在这里起过作用，这一点从我们已见到的动植物造化的相似形态上看得出来。拿袭击我们的那头巨兽来说，毫无疑问，它是外壳后上新世时期大地懒（Megatherium）的翻版——大地懒的化石骨架曾在南美洲被发现。”
-“可这片林子里的这些怪模怪样的居民呢？”我追问道，“他们总不会在地球历史上有什么对应之物吧。”
-“谁说得准？”他答道，“他们可能正是猿与人之间的那一环，其全部痕迹都已被撼动外壳的无数次剧变吞没；也可能只是沿略不同的路线演化的结果——两种可能都不小。”
+「而且道理极简单，戴维。地球当年是一团星云状的物质。它冷却，冷却时便收缩。终于，一层薄薄的固体物质外壳在它的外表面上形成了——像一只壳；壳内则是部分熔融的物质和高度膨胀的气体。它继续冷却下去，会发生什么？离心力把星云中心的粒子甩向外壳，其速度之快，不亚于它们逼近固态的速度。同样的原理，你在现代的奶油分离机里见到过实际应用。不久，内部只剩下一小团过热的气体核心，悬在冷却气体收缩后留下的巨大空腔之中。固体外壳从四面八方发出的相等的引力，把这团发光的核心固定在空心地球的正中心。它剩下的部分，就是你今天见到的太阳——一件相当小的东西，悬在地球的正中心。它把永恒的正午之光和酷热，均等地洒向地心世界的每一个角落。」
+「这个地心世界冷却到可以养育动物生命的程度，想必是在外壳上出现生命之后许久许久；可是同样的力量在这里起过作用，这一点从我们已见到的动植物造化的相似形态上看得出来。拿袭击我们的那头巨兽来说，毫无疑问，它是外壳后上新世时期大地懒（Megatherium）的翻版——大地懒的化石骨架曾在南美洲被发现。」
+「可这片林子里的这些怪模怪样的居民呢？」我追问道，「他们总不会在地球历史上有什么对应之物吧。」
+「谁说得准？」他答道，「他们可能正是猿与人之间的那一环，其全部痕迹都已被撼动外壳的无数次剧变吞没；也可能只是沿略不同的路线演化的结果——两种可能都不小。」
 进一步的猜测被打断了——几个捕捉我们的人出现在窝棚门口。其中两个进来，把我们拖了出去。那些危险的通路和四周的树上，挤满了黑皮肤的猿人，还有他们的雌性和幼崽。这一大群里，没有一件饰物、一件武器、一片衣裳。
 
 ===Original===
@@ -481,11 +481,11 @@ We were not long in learning. As on the occasion of our trip to the village we w
 Twice my bearers missed their footing, and my heart ceased beating as we plunged toward instant death among the tangled deadwood beneath. But on both occasions those lithe, powerful tails reached out and found sustaining branches, nor did either of the creatures loosen their grasp upon me. In fact, it seemed that the incidents were of no greater moment to them than would be the stubbing of one’s toe at a street crossing in the outer world﻿—they but laughed uproariously and sped on with me.
 For some time they continued through the forest﻿—how long I could not guess for I was learning, what was later borne very forcefully to my mind, that time ceases to be a factor the moment means for measuring it cease to exist. Our watches were gone, and we were living beneath a stationary sun. Already I was puzzled to compute the period of time which had elapsed since we broke through the crust of the inner world. It might be hours, or it might be days﻿—who in the world could tell where it was always noon! By the sun, no time had elapsed﻿—but my judgment told me that we must have been several hours in this strange world.
 ===Chinese===
-“在造物的阶梯上相当低等。”佩里评论道。
-“可要收拾咱们，也绰绰有余了。”我答道，“你说他们打算拿我们怎么办？”
+「在造物的阶梯上相当低等。」佩里评论道。
+「可要收拾咱们，也绰绰有余了。」我答道，「你说他们打算拿我们怎么办？」
 我们没多久就知道了。同上次去村子时一样，我们被两个强壮的家伙一把抓起，从树顶上呼啸而去，我们周围和身后，一群油光乌黑、猿猴似的东西叽叽喳喳、哇啦哇啦、龇牙咧嘴地追赶着。
 搬运我的家伙有两次失了脚，我们朝下面缠结的枯木间直坠下去，眼看当场就要没命，我的心都停止了跳动。可那两次，都有一条条柔韧有力的尾巴伸出去，找到了可以攀住的树枝；两个家伙也谁都没有松开抓我的手。事实上，这些意外在他们看来，似乎不比在外层世界过马路时踢了一下脚趾更了不起——他们只是放声大笑，带着我继续飞奔。
-他们在森林里走了好一阵——走了多久我猜不出，因为我正在领会一件后来深深印进我脑子的事：计量时间的手段一消失，时间就不再是一个因素。我们的表都不见了，我们又生活在一轮不动的太阳底下。自从突破内心世界的外壳以来，究竟过了多久，我已经算不清了。也许是几个钟头，也许是好几天——在永远是正午的地方，天知道谁能说得清！按太阳算，半点时间也没过去——可我的判断告诉我，我们在这个奇怪的世界里想必已有好几个钟头了。
+他们在森林里走了好一阵——走了多久我猜不出，因为我正在领会一件后来深深印进我脑子的事：计量时间的手段一消失，时间就不再是一个因素。我们的表都不见了，我们又生活在一轮不动的太阳底下。自从突破地心世界的外壳以来，究竟过了多久，我已经算不清了。也许是几个钟头，也许是好几天——在永远是正午的地方，天知道谁能说得清！按太阳算，半点时间也没过去——可我的判断告诉我，我们在这个奇怪的世界里想必已有好几个钟头了。
 
 ===Original===
 Presently the forest terminated, and we came out upon a level plain. A short distance before us rose a few low, rocky hills. Toward these our captors urged us, and after a short time led us through a narrow pass into a tiny, circular valley. Here they got down to work, and we were soon convinced that if we were not to die to make a Roman holiday, we were to die for some other purpose. The attitude of our captors altered immediately as they entered the natural arena within the rocky hills. Their laughter ceased. Grim ferocity marked their bestial faces﻿—bared fangs menaced us.
@@ -518,11 +518,11 @@ Their only redeeming feature lay in the development of the head above and back o
 Their arms and necks were encircled by many ornaments of metal﻿—silver predominating﻿—and on their tunics were sewn the heads of tiny reptiles in odd and rather artistic designs. They talked among themselves as they marched along on either side of us, but in a language which I perceived differed from that employed by our fellow prisoners. When they addressed the latter they used what appeared to be a third language, and which I later learned is a mongrel tongue rather analogous to the Pidgin-English of the Chinese coolie.
 How far we marched I have no conception, nor has Perry. Both of us were asleep much of the time for hours before a halt was called﻿—then we dropped in our tracks. I say “for hours,” but how may one measure time where time does not exist! When our march commenced the sun stood at zenith. When we halted our shadows still pointed toward nadir. Whether an instant or an eternity of earthly time elapsed who may say. That march may have occupied nine years and eleven months of the ten years that I spent in the inner world, or it may have been accomplished in the fraction of a second﻿—I cannot tell. But this I do know that since you have told me that ten years have elapsed since I departed from this earth I have lost all respect for time﻿—I am commencing to doubt that such a thing exists other than in the weak, finite mind of man.
 ===Chinese===
-他们唯一可取之处在于耳朵上方和后部头颅的发育。在这一方面，他们同我们相比毫不逊色于人。他们穿一种齐膝的薄布束腰外衣，里面只围一条同样料子的遮羞布，脚上穿着用这内心世界某种巨兽的厚皮做的鞋。
+他们唯一可取之处在于耳朵上方和后部头颅的发育。在这一方面，他们同我们相比毫不逊色于人。他们穿一种齐膝的薄布束腰外衣，里面只围一条同样料子的遮羞布，脚上穿着用这地心世界某种巨兽的厚皮做的鞋。
 他们的手臂和脖子上套着许多金属饰物——以白银居多——束腰外衣上缝着小爬虫的头，拼出种种古怪而颇有艺术趣味的花样。他们行军时走在我们两侧，彼此交谈，用的语言我听得出同我们的难友所说的不同。他们同难友讲话时，用的似乎是第三种语言，我后来得知，那是一种混杂语，颇似中国苦力的洋泾浜英语。
-我们走了多远，我说不上，佩里也说不上。停下之前的好些钟头里，我们俩大半时间都是边走边睡——随后便一头栽倒在原地。我说“好些钟头”，可在一个不存在时间的地方，又怎能计量时间！行军开始时，太阳悬在天顶。我们停下时，我们的影子仍旧指向天底。究竟过去了一瞬还是一永恒，谁说得上呢。那次行军也许占去了我在内心世界那十年的九年零十一个月，也许只用了不到弹指一瞬——我说不清。可这一点我确知不疑：自从你告诉我，自我离开地球以来已过去十年，我就对时间失去了全部敬意——我开始怀疑，除了在人类软弱有限的心智里，这种东西是否真的存在。
+我们走了多远，我说不上，佩里也说不上。停下之前的好些钟头里，我们俩大半时间都是边走边睡——随后便一头栽倒在原地。我说「好些钟头」，可在一个不存在时间的地方，又怎能计量时间！行军开始时，太阳悬在天顶。我们停下时，我们的影子仍旧指向天底。究竟过去了一瞬还是一永恒，谁说得上呢。那次行军也许占去了我在地心世界那十年的九年零十一个月，也许只用了不到弹指一瞬——我说不清。可这一点我确知不疑：自从你告诉我，自我离开地球以来已过去十年，我就对时间失去了全部敬意——我开始怀疑，除了在人类软弱有限的心智里，这种东西是否真的存在。
 
-## IV Dian the Beautiful / 四 美人黛安
+## IV Dian the Beautiful / 美人黛安
 
 ===Original===
 When our guards aroused us from sleep we were much refreshed. They gave us food. Strips of dried meat it was, but it put new life and strength into us, so that now we too marched with high-held heads, and took noble strides. At least I did, for I was young and proud; but poor Perry hated walking. On earth I had often seen him call a cab to travel a square﻿—he was paying for it now, and his old legs wobbled so that I put my arm about him and half carried him through the balance of those frightful marches.
@@ -533,9 +533,9 @@ She told me that she was called Dian the Beautiful, and that she belonged to the
 ===Chinese===
 当看守们把我们从睡梦中唤醒时，我们已恢复了许多精神。他们给了我们食物——干肉条，却给我们注入了新的生命与力气，于是如今我们也能昂着头颅、迈着堂堂的步伐行军了。至少我是如此，因为我年轻气盛；可怜的佩里却最恨走路。在地球上，我常常见他为一个街区的路程就雇马车——如今这笔债可要偿还了，他两条老腿抖得厉害，我只得伸手揽住他，在余下那些可怕行军中半搀半抱地架着他走。
 地势终于开始变化，我们蜿蜒爬出平坦的平原，穿过一座座原生花岗岩的巍峨大山。低地的热带草木换成了更为耐寒的植物，但即便在这里，持续炎热与光照的影响依然显见于树木的高大、枝叶花果的繁茂。晶莹的溪流在岩石河道里轰鸣，水源便是我们头顶远处望得见的终年积雪。雪峰之上悬着大团沉重的云。佩里解释说，正是这些云显然起着双重作用：补充消融的积雪，又使积雪免遭太阳光的直射。
-这时我们已能听懂几句看守们同我们讲话的那种混杂语言，对同囚的俘虏们那颇为悦耳的语言也进步很快。锁链队列里，走在我正前方的是个年轻女子。三英尺长的锁链把我们连在一起，结成一种强制的伙伴关系——至少我很快就为之庆幸了。因为我发现她是个热心的小老师，我从她那里学到了她部族的语言，也学到许多内心世界的生活与风俗——至少是她所熟悉的那一部分。
+这时我们已能听懂几句看守们同我们讲话的那种混杂语言，对同囚的俘虏们那颇为悦耳的语言也进步很快。锁链队列里，走在我正前方的是个年轻女子。三英尺长的锁链把我们连在一起，结成一种强制的伙伴关系——至少我很快就为之庆幸了。因为我发现她是个热心的小老师，我从她那里学到了她部族的语言，也学到许多地心世界的生活与风俗——至少是她所熟悉的那一部分。
 她告诉我，她叫美人黛安（Dian the Beautiful），属于阿莫兹（Amoz）部落，那部落住在达雷尔阿兹（Darel Az）——也就是浅海——上方的悬崖上。
-“你怎么会到这儿来的？”我问她。
+「你怎么会到这儿来的？」我问她。
 
 ===Original===
 “I was running away from Jubal the Ugly One,” she answered, as though that was explanation quite sufficient.
@@ -545,11 +545,11 @@ She looked at me in surprise.
 “They do not, where I come from,” I replied. “Sometimes they run after them.”
 But she could not understand. Nor could I get her to grasp the fact that I was of another world. She was quite as positive that creation was originated solely to produce her own kind and the world she lived in as are many of the outer world.
 ===Chinese===
-“我是从丑八怪朱巴尔（Jubal the Ugly One）那里逃出来的。”她答道，仿佛这一句解释便绰绰有余了。
-“丑八怪朱巴尔是谁？”我问，“你为什么要从他那里逃走？”
+「我是从丑八怪朱巴尔（Jubal the Ugly One）那里逃出来的。」她答道，仿佛这一句解释便绰绰有余了。
+「丑八怪朱巴尔是谁？」我问，「你为什么要从他那里逃走？」
 她诧异地看着我。
-“女人为什么*要*从男人身边逃走呢？”她用另一个问题来回答我的问题。
-“在我来的地方，女人不逃，”我答道，“有时候，她们倒是追男人。”
+「女人为什么*要*从男人身边逃走呢？」她用另一个问题来回答我的问题。
+「在我来的地方，女人不逃，」我答道，「有时候，她们倒是追男人。」
 可她无法理解。我也没法让她明白我来自另一个世界。她深信，造物之所以被创造出来，就是为了产出她自己的族类和她所生活的这个世界——其笃信的程度，同外部世界的许多人一模一样。
 
 ===Original===
@@ -560,12 +560,12 @@ Again she looked her incredulity.
 “I can almost believe that you are of another world,” she said, “for otherwise such ignorance were inexplicable. Do you really mean that you do not know that the Sagoths are the creatures of the Mahars﻿—the mighty Mahars who think they own Pellucidar and all that walks or grows upon its surface, or creeps or burrows beneath, or swims within its lakes and oceans, or flies through its air? Next you will be telling me that you never before heard of the Mahars!”
 I was loath to do it, and further incur her scorn; but there was no alternative if I were to absorb knowledge, so I made a clean breast of my pitiful ignorance as to the mighty Mahars. She was shocked. But she did her very best to enlighten me, though much that she said was as Greek would have been to her. She described the Mahars largely by comparisons. In this way they were like unto *thipdars*, in that to the hairless *lidi*.
 ===Chinese===
-“说说朱巴尔吧，”我坚持道，“告诉我他的事，还有你为什么宁可逃出来，被人用链子锁着脖子、鞭打着驱过一个世界。”
-“丑八怪朱巴尔把他的战利品放在了我父亲的屋前。那是一头巨大的*坦多尔*（*tandor*）的头。它一直摆在那里，旁边不曾摆出过更大的战利品。于是我明白，丑八怪朱巴尔终归要来把我娶去作他的配偶。别的心慕我的人没有他那样强大；若有，他们就会宰一头更强大的野兽，从而把我从朱巴尔手里赢走。我父亲不是强大的猎手。他从前是，可一头*萨多克*（*sadok*）把他掀翻过，从此他的右臂就不听使唤了。我哥哥强者达科尔（Dacor the Strong One），到萨里的地界给自己抢配偶去了。就这样，父亲也好，哥哥也好，情人也好，没有一个能把我从丑八怪朱巴尔手里救出来，我便逃走，藏进了阿莫兹地界边上的群山里。就在那儿，这些萨戈思人发现了我，把我捉了来。”
-“他们会拿你怎么处置？”我问，“他们要把我们带到哪里去？”
+「说说朱巴尔吧，」我坚持道，「告诉我他的事，还有你为什么宁可逃出来，被人用链子锁着脖子、鞭打着驱过一个世界。」
+「丑八怪朱巴尔把他的战利品放在了我父亲的屋前。那是一头巨大的*坦多尔*（*tandor*）的头。它一直摆在那里，旁边不曾摆出过更大的战利品。于是我明白，丑八怪朱巴尔终归要来把我娶去作他的配偶。别的心慕我的人没有他那样强大；若有，他们就会宰一头更强大的野兽，从而把我从朱巴尔手里赢走。我父亲不是强大的猎手。他从前是，可一头*萨多克*（*sadok*）把他掀翻过，从此他的右臂就不听使唤了。我哥哥强者达科尔（Dacor the Strong One），到萨里的地界给自己抢配偶去了。就这样，父亲也好，哥哥也好，情人也好，没有一个能把我从丑八怪朱巴尔手里救出来，我便逃走，藏进了阿莫兹地界边上的群山里。就在那儿，这些萨戈思人发现了我，把我捉了来。」
+「他们会拿你怎么处置？」我问，「他们要把我们带到哪里去？」
 她又露出难以置信的神色。
-“我几乎要相信你是另一个世界来的了，”她说，“不然这样的无知简直没法解释。你当真不知道萨戈思人是玛哈尔人的造物吗——那些强大的玛哈尔人，自以为佩卢西达尔归他们所有，连同地面上行走生长的一切、地底下爬行掘穴的一切、湖泊海洋里游动的一切、天空中飞翔的一切？再往下，你恐怕要告诉我，你从来没听说过玛哈尔人！”
-我很不愿这样做，再招她的讥诮；可要想学到知识，别无他法，于是我把自己对强大的玛哈尔人那可怜的无知和盘托出。她大为震惊。但她尽了全力来开导我，尽管她说的许多话，对她而言不啻天书。她多半用打比方来描述玛哈尔人：说他们在某方面像*提普达*（*thipdar*），在另一方面则像无毛的*利迪*（*lidi*）。
+「我几乎要相信你是另一个世界来的了，」她说，「不然这样的无知简直没法解释。你当真不知道萨戈思人是玛哈尔人的造物吗——那些强大的玛哈尔人，自以为佩卢西达尔归他们所有，连同地面上行走生长的一切、地底下爬行掘穴的一切、湖泊海洋里游动的一切、天空中飞翔的一切？再往下，你恐怕要告诉我，你从来没听说过玛哈尔人！」
+我很不愿这样做，再招她的讥诮；可要想学到知识，别无他法，于是我把自己对强大的玛哈尔人那可怜的无知和盘托出。她大为震惊。但她尽了全力来开导我，尽管她说的许多话，对我而言简直如同对她讲希腊语一样不知所云。她多半用打比方来描述玛哈尔人：说他们在某方面像*提普达*（*thipdar*），在另一方面则像无毛的*利迪*（*lidi*）。
 
 ===Original===
 About all I gleaned of them was that they were quite hideous, had wings, and webbed feet; lived in cities built beneath the ground; could swim under water for great distances, and were very, very wise. The Sagoths were their weapons of offense and defense, and the races like herself were their hands and feet﻿—they were the slaves and servants who did all the manual labor. The Mahars were the heads﻿—the brains﻿—of the inner world. I longed to see this wondrous race of supermen.
@@ -575,12 +575,12 @@ After passing over the first chain of mountains we skirted a salt sea, upon whos
 Dian told me they were *tandorazes*, or *tandors* of the sea, and that the other, and more fearsome reptiles, which occasionally rose from the deep to do battle with them, were *azdyryths*, or sea-*dyryths*﻿—Perry called them Ichthyosaurs. They resembled a whale with the head of an alligator.
 I had forgotten what little geology I had studied at school﻿—about all that remained was an impression of horror that the illustrations of restored prehistoric monsters had made upon me, and a well-defined belief that any man with a pig’s shank and a vivid imagination could “restore” most any sort of paleolithic monster he saw fit, and take rank as a first class paleontologist. But when I saw these sleek, shiny carcasses shimmering in the sunlight as they emerged from the ocean, shaking their giant heads; when I saw the waters roll from their sinuous bodies in miniature waterfalls as they glided hither and thither, now upon the surface, now half submerged; as I saw them meet, open-mouthed, hissing and snorting, in their titanic and interminable warring I realized how futile is man’s poor, weak imagination by comparison with Nature’s incredible genius.
 ===Chinese===
-关于他们，我打听到的全部情况就是：他们生得相当丑陋，有翅膀和蹼足；住在地下建造的城里；能在水下长距离游泳；而且非常、非常聪明。萨戈思人是他们攻防的武器，而像她这样的种族则是他们的手脚——是干一切体力活的奴隶和仆役。玛哈尔人是内心世界的头颅——是脑子。我渴望见一见这个了不起的超人种族。
+关于他们，我打听到的全部情况就是：他们生得相当丑陋，有翅膀和蹼足；住在地下建造的城里；能在水下长距离游泳；而且非常、非常聪明。萨戈思人是他们攻防的武器，而像她这样的种族则是他们的手脚——是干一切体力活的奴隶和仆役。玛哈尔人是地心世界的头颅——是脑子。我渴望见一见这个了不起的超人种族。
 佩里同我一起学语言。每逢队伍停下歇息——虽然间歇有时恍如隔世——他便会加入谈话，一起加入的还有多毛人格哈克（Ghak the Hairy One），他就锁在美人黛安前面；格哈克前面是狡猾鬼胡贾（Hooja the Sly One）。他偶尔也插进来说几句，多半是说给美人黛安听的。不用半只眼睛也看得出，他害了很重的相思病；可姑娘对他那层薄纱都谈不上的示好全然视若无睹。我说薄纱？新西兰还是澳大利亚——我忘了是哪处——有一个人种，看中了心上哪位女子，便用大棒敲她的头来表达心意。同这种方法一比，胡贾的求爱倒真算得上含蓄了。起初这害得我满脸通红，虽说我在雷克托饭店（Rectors）、在百老汇之外其他不那么时兴的地方、在维也纳和汉堡，都守过好几个除夕。
 再说这姑娘！她真是气度非凡。一眼便看得出，她全然把自己当作高踞于眼下处境和同伴之上、置身事外的人。她同我谈，同佩里谈，也同沉默寡言的格哈克谈，因为我们敬重她；可狡猾鬼胡贾她连看都看不见，更别说听见了，这叫他勃然大怒。他想让一个萨戈思人把姑娘调到队伍里他前面去，那家伙却只用矛捅了他一下，说他已把姑娘挑中作了自己的私产——说一到富特拉，他就向玛哈尔人把她买下来。富特拉看来就是我们此行的目的地。
 翻过第一道山脉之后，我们沿着一片盐海的岸边走，海面上游着数不清的可怕东西。有海豹似的生物，长长的脖子从庞大的身躯上伸出十几英尺，蛇一样的头颅裂开大口，口里密密排满无数獠牙。还有巨大的龟鳖，在这些别的爬虫中间划水游动——佩里说它们是里阿斯期的蛇颈龙。我没有质疑他的权威——它们几乎什么都能是。
 黛安告诉我，它们叫*坦多拉泽斯*（*tandorazes*），就是海里的*坦多尔*；另外那些更可怕的、不时从深处浮上来同它们搏斗的爬虫，是*阿兹德里思斯*（*azdyryths*），也就是海*德里思*——佩里管它们叫鱼龙。它们像一头长着鳄鱼脑袋的鲸。
-我把在学校里学的那点地质学忘光了——剩下的只有往日复原图上那些史前怪物给我留下的恐怖印象，以及一个清清楚楚的信念：随便哪个手里有块猪腿骨、想象力又够活跃的人，都能“复原”出他看中的几乎任何一种旧石器时代的怪物，从而跻身一流古生物学家的行列。可是，当我看见这些油光水滑的庞大躯体从海里冒出来、在阳光下闪闪发亮、摇着巨大的头颅；当我看见水从它们蜿蜒的身躯上滚落，宛如一道道小小的瀑布，它们四处游动，时而浮在水面，时而半沉半浮；当我看见它们张着大嘴相遇，嘶嘶吼吼，进行那巨人之间无休无止的战争——我才明白，同大自然不可思议的天才相比，人类贫乏软弱的想象力是多么徒劳。
+我把在学校里学的那点地质学忘光了——剩下的只有往日复原图上那些史前怪物给我留下的恐怖印象，以及一个清清楚楚的信念：随便哪个手里有块猪腿骨、想象力又够活跃的人，都能「复原」出他看中的几乎任何一种旧石器时代的怪物，从而跻身一流古生物学家的行列。可是，当我看见这些油光水滑的庞大躯体从海里冒出来、在阳光下闪闪发亮、摇着巨大的头颅；当我看见水从它们蜿蜒的身躯上滚落，宛如一道道小小的瀑布，它们四处游动，时而浮在水面，时而半沉半浮；当我看见它们张着大嘴相遇，嘶嘶吼吼，进行那巨人之间无休无止的战争——我才明白，同大自然不可思议的天才相比，人类贫乏软弱的想象力是多么徒劳。
 
 ===Original===
 And Perry! He was absolutely flabbergasted. He said so himself.
@@ -591,7 +591,7 @@ A roar of approval went up from those of the other prisoners and the Sagoths who
 And the girl? At first she looked at me with wide, wondering eyes, and then she dropped her head, her face half averted, and a delicate flush suffused her cheek. For a moment she stood thus in silence, and then her head went high, and she turned her back upon me as she had upon Hooja. Some of the prisoners laughed, and I saw the face of Ghak the Hairy One go very black as he looked at me searchingly. And what I could see of Dian’s cheek went suddenly from red to white.
 ===Chinese===
 还有佩里！他简直是目瞪口呆。这是他自己说的。
-“戴维，”我们沿着那片可怕的海走了许久之后，他说道，“戴维，我从前是教地质学的，我自以为相信自己所教的东西；可现在我明白，我并不相信——这类事情，人若非亲眼看见，是不可能相信的。我们把许多事当成理所当然，或许因为我们听人翻来覆去讲了无数遍，又无从反驳——比如宗教，就是个例子；可我们并不相信它们，只是自以为相信罢了。你若有一天回到地表，会发现地质学家和古生物学家头一个把你当成骗子，因为他们知道，他们复原出来的那些生物从来就不曾存在过。把它们*想象*成存在于一个同样想象出来的年代里，那没什么不行——可现在是亲眼看着？呸！”
+「戴维，」我们沿着那片可怕的海走了许久之后，他说道，「戴维，我从前是教地质学的，我自以为相信自己所教的东西；可现在我明白，我并不相信——这类事情，人若非亲眼看见，是不可能相信的。我们把许多事当成理所当然，或许因为我们听人翻来覆去讲了无数遍，又无从反驳——比如宗教，就是个例子；可我们并不相信它们，只是自以为相信罢了。你若有一天回到地表，会发现地质学家和古生物学家头一个把你当成骗子，因为他们知道，他们复原出来的那些生物从来就不曾存在过。把它们*想象*成存在于一个同样想象出来的年代里，那没什么不行——可现在是亲眼看着？呸！」
 下一次歇脚时，狡猾鬼胡贾总算从锁链里凑出足够的富余，把自己一点点蹭到离黛安很近的地方。我们都站着，他朝姑娘身边挨过去，她把脊背转向他——那副做派同地表的女人一模一样，害我差点憋不住笑；可这笑意转瞬即逝，因为刹那间狡猾鬼的手落到了姑娘裸露的手臂上，猛地把她朝自己这边一拽。
 我当时还不熟悉佩卢西达尔的风俗和社会伦理；可即便如此，也用不着姑娘用她那双明丽的眼睛向我投来恳求的一瞥，来促成我接下来的举动。狡猾鬼意欲何为，我没停下来打听；相反，趁他另一只手还没抓稳她，我一记右拳正中他的下巴，把他当场撂倒在原地。
 目睹了这出短短戏码的其他俘虏和萨戈思人齐声吼出一片喝彩；后来我才知道，倒不是因为我护了姑娘，而是因为我打倒胡贾的手段干净利落，令他们叹为观止。
@@ -621,11 +621,11 @@ He looked at me closely for a moment.
 “I do not know, Ghak,” I replied.
 ===Chinese===
 原先锁在我前面的十二名俘虏，从黛安起每隔一个就被人放走了一个。胡贾跑了。格哈克还在。这意味着什么？这是怎么得手的？警卫队长正在查。很快他发现，固定颈圈的粗陋锁具被人巧妙地撬开了。
-“是狡猾鬼胡贾，”如今排在我旁边的格哈克喃喃道，“他把你不要的姑娘带走了。”他接着说，眼睛瞥了我一眼。
-“我不要的！”我叫起来，“你这话什么意思？”
+「是狡猾鬼胡贾，」如今排在我旁边的格哈克喃喃道，「他把你不要的姑娘带走了。」他接着说，眼睛瞥了我一眼。
+「我不要的！」我叫起来，「你这话什么意思？」
 他紧盯着我看了片刻。
-“我本来疑心你那套来自另一个世界的说法，”他终于开口，“可若不是这样，你对佩卢西达尔规矩的无知又作何解释。你当真不知道你冒犯了美人，也不知道是怎么冒犯的？”
-“我不知道，格哈克。”我答道。
+「我本来疑心你那套来自另一个世界的说法，」他终于开口，「可若不是这样，你对佩卢西达尔规矩的无知又作何解释。你当真不知道你冒犯了美人，也不知道是怎么冒犯的？」
+「我不知道，格哈克。」我答道。
 
 ===Original===
 “Then shall I tell you. When a man of Pellucidar intervenes between another man and the woman the other man would have, the woman belongs to the victor. Dian the Beautiful belongs to you. You should have claimed her or released her. Had you taken her hand, it would have indicated your desire to make her your mate, and had you raised her hand above her head and then dropped it, it would have meant that you did not wish her for a mate and that you released her from all obligation to you. By doing neither you have put upon her the greatest affront that a man may put upon a woman. Now she is your slave. No man will take her as mate, or may take her honorably, until he shall have overcome you in combat, and men do not choose slave women as their mates﻿—at least not the men of Pellucidar.”
@@ -635,12 +635,12 @@ I believe Ghak must have read the truth more in my expression than in my words, 
 I asked Ghak if there was not some way in which I could release the girl from the bondage and ignominy I had unwittingly placed upon her.
 “If ever you find her, yes,” he answered. “Merely to raise her hand above her head and drop it in the presence of others is sufficient to release her; but how may you ever find her, you who are doomed to a life of slavery yourself in the buried city of Phutra?”
 ===Chinese===
-“那我说给你听。在佩卢西达尔，一个男人插到另一个男人与他想要的女人之间，那女人便属于胜者。美人黛安属于你。你本该认领她，或者放走她。你若握住她的手，便表明你想娶她为配偶；你若把她的手举过她的头顶然后放开，便意味着你不想娶她，把她对你的一切义务尽数解除。你两样都没做，便是把一个男人能给一个女人的最大羞辱加在了她身上。如今她是你的奴隶。没有男人会娶她做配偶，或者说没法光明正大地娶，除非他先在决斗中打败你——而男人们是不挑女奴做配偶的——至少佩卢西达尔的男人不。”
-“我不知道啊，格哈克，”我叫道，“我不知道。哪怕拿整个佩卢西达尔来换，我也决不愿凭我的言语、眼神或举动伤害美人黛安。我不要她做我的奴隶。我不要她做我的——”话到这里，我停住了。那张甜美纯真的面容，在想象柔和的雾霭中浮现在我眼前；方才一瞬间，我还以为自己紧抓不放的只是一段失去的温柔情谊的记忆，可此刻我才明白，倘若说我不想娶美人黛安做配偶，那便是对她的不忠。我一直只把她当作这陌生残酷世界里一位受欢迎的朋友，从未有过别的想法。即便是现在，我也不认为我爱上了她。
+「那我说给你听。在佩卢西达尔，一个男人插到另一个男人与他想要的女人之间，那女人便属于胜者。美人黛安属于你。你本该认领她，或者放走她。你若握住她的手，便表明你想娶她为配偶；你若把她的手举过她的头顶然后放开，便意味着你不想娶她，把她对你的一切义务尽数解除。你两样都没做，便是把一个男人能给一个女人的最大羞辱加在了她身上。如今她是你的奴隶。没有男人会娶她做配偶，或者说没法光明正大地娶，除非他先在决斗中打败你——而男人们是不挑女奴做配偶的——至少佩卢西达尔的男人不。」
+「我不知道啊，格哈克，」我叫道，「我不知道。哪怕拿整个佩卢西达尔来换，我也决不愿凭我的言语、眼神或举动伤害美人黛安。我不要她做我的奴隶。我不要她做我的——」话到这里，我停住了。那张甜美纯真的面容，在想象柔和的雾霭中浮现在我眼前；方才一瞬间，我还以为自己紧抓不放的只是一段失去的温柔情谊的记忆，可此刻我才明白，倘若说我不想娶美人黛安做配偶，那便是对她的不忠。我一直只把她当作这陌生残酷世界里一位受欢迎的朋友，从未有过别的想法。即便是现在，我也不认为我爱上了她。
 我相信，格哈克与其说是从我的话语里、不如说是从我的神情里读出了真相，因为不多时他便把手搭在了我的肩上。
-“异世界的人，”他说，“我相信你。嘴唇会说谎，可当心借着眼睛说话时，道出的只能是真话。你的心已经对我说了话。我现在明白，你无意冒犯美人黛安。她不是我族的人；可她母亲是我妹妹。她本人并不知道——当年她母亲被黛安的父亲掳走，那人带着阿莫兹部族的许多人为我们的女人来同我们开战——为了佩卢西达尔最美的女人们。那时她父亲是阿莫兹的王，她母亲是萨里王的女儿——他的权柄，如今由我这个儿子继承。黛安是王者的女儿，虽说自打那头*萨多克*把他掀翻、丑八怪朱巴尔从他手里夺走王位之后，她父亲已不再是王。因为她这样的血统，你冒犯她的这桩过错，在所有目击者眼里便被放大了许多倍。她永远不会原谅你。”
+「异世界的人，」他说，「我相信你。嘴唇会说谎，可当心借着眼睛说话时，道出的只能是真话。你的心已经对我说了话。我现在明白，你无意冒犯美人黛安。她不是我族的人；可她母亲是我妹妹。她本人并不知道——当年她母亲被黛安的父亲掳走，那人带着阿莫兹部族的许多人为我们的女人来同我们开战——为了佩卢西达尔最美的女人们。那时她父亲是阿莫兹的王，她母亲是萨里王的女儿——他的权柄，如今由我这个儿子继承。黛安是王者的女儿，虽说自打那头*萨多克*把他掀翻、丑八怪朱巴尔从他手里夺走王位之后，她父亲已不再是王。因为她这样的血统，你冒犯她的这桩过错，在所有目击者眼里便被放大了许多倍。她永远不会原谅你。」
 我问格哈克，有没有什么法子能把我无意间加在姑娘身上的奴役和耻辱解除。
-“你若再找到她，有的，”他答道，“只需当着旁人的面，把她的手举过头顶再放开，便足以解救她；可你到哪儿再去找她呢？你自己还要在埋藏地下的富特拉城里当一辈子奴隶。”
+「你若再找到她，有的，」他答道，「只需当着旁人的面，把她的手举过头顶再放开，便足以解救她；可你到哪儿再去找她呢？你自己还要在埋藏地下的富特拉城里当一辈子奴隶。」
 
 ===Original===
 “Is there no escape?” I asked.
@@ -650,10 +650,10 @@ It was a cheerful prospect. I asked Perry what he thought about it; but he only 
 I took a long chance, I realized, but if we could make any capital out of Perry’s harmless mania I wanted to make it while the making was prime. It worked splendidly. The Sagoths treated us both with marked respect during the balance of the journey, and then passed the word along to their masters, the Mahars.
 Two marches after this episode we came to the city of Phutra. The entrance to it was marked by two lofty towers of granite, which guarded a flight of steps leading to the buried city. Sagoths were on guard here as well as at a hundred or more other towers scattered about over a large plain.
 ===Chinese===
-“没有逃跑的路子吗？”我问。
-“狡猾鬼胡贾逃了，还带走了其余的人，”格哈克答道，“可去富特拉的路上再没有黑暗的地方了，而一旦到了那儿，就绝不容易——玛哈尔人非常精明。就算有人从富特拉逃出去，还有*提普达*——它们会找到你，那时候——”多毛人打了个寒噤。“不，你们永远逃不出玛哈尔人的手心。”
+「没有逃跑的路子吗？」我问。
+「狡猾鬼胡贾逃了，还带走了其余的人，」格哈克答道，「可去富特拉的路上再没有黑暗的地方了，而一旦到了那儿，就绝不容易——玛哈尔人非常精明。就算有人从富特拉逃出去，还有*提普达*——它们会找到你，那时候——」多毛人打了个寒噤。「不，你们永远逃不出玛哈尔人的手心。」
 前景真叫人振奋。我问佩里有何高见；他只耸耸肩，接着做他那篇已经做了半天的冗长祷告。他常说，我们被俘这桩事唯一可取之处，就是给他留出了充裕的时间来即兴创作祷文——这快成了他的执念。萨戈思人已开始留意他整段行军都念念有词的习惯。有一个萨戈思人问他嘴里念的是什么——在同谁说话。这个问题给了我一个主意，我便抢在佩里开口之前飞快地答道：
-“别打岔。他是我们来的那个世界里一位非常神圣的人。他在同你们看不见的神灵说话——别打搅他，不然神灵会从空中扑到你们身上，把你们撕成碎块——像这样，”说着我朝那大块头猛地扑过去，大喝一声“呸！”，吓得他踉跄倒退。
+「别打岔。他是我们来的那个世界里一位非常神圣的人。他在同你们看不见的神灵说话——别打搅他，不然神灵会从空中扑到你们身上，把你们撕成碎块——像这样，」说着我朝那大块头猛地扑过去，大喝一声「呸！」，吓得他踉跄倒退。
 我知道这是冒了天大的险，可要是能从佩里这无害的痴念里捞一点资本，我只想趁热打铁。效果妙极了。余下的路程里，萨戈思人对我们两个都敬重有加，随后又把话传给了他们的主人——玛哈尔人。
 这件事过后又行军两程，我们来到了富特拉城。城的入口以两座高耸的花岗岩塔为标志，塔间守卫着一段通向这座地下之城的台阶。这里同散布在大平原上一百多座其他塔楼一样，都有萨戈思人把守。
 
@@ -794,7 +794,7 @@ He got me to go over the plan again most carefully, and for some reason which wa
 
 ===Chinese===
 他让我把计划又极仔细地过了一遍，还出于某种当时我不明白的缘由，坚持要我非常仔细地描述我方才探过的那些房间和走廊。
-「我在想，戴维，」他终于说，「既然你铁了心要实行你那狂想，我们何不同时为佩卢西达尔的人类做成一件真正有恒久益处的事呢？听着，我从这些玛哈尔人的档案里了解到许多最令人惊讶的内情。为了让你领会我的计划，我先把他们的种族史简要说一遍。」
+「我在想，戴维，」他终于说，「既然你铁了心要实行你那狂想，我们何不同时为佩卢西达尔的人类做成一件真正有恒久益处的事呢？听着，我从这些玛哈尔人的档案里了解到许多最令人惊讶的内情。为了让你领会我的计划，我先把她们的种族史简要说一遍。」
 「从前，雄性曾经是全能的，但许多世代以前，雌性一点一点地夺走了主宰权。此后又有许多世代，玛哈尔人这个种族没有发生显著的变化。它在诸位女士的贤明仁慈的统治下继续进步。科学突飞猛进，尤其在我们如今称为生物学和优生学的那些学科上。最后，一位雌性科学家宣布，她发现了一种方法，卵产下之后，可以凭化学手段使之受精——你知道，一切真正的爬虫都是从卵里孵出来的。」
 
 ===Original===
@@ -804,7 +804,7 @@ He got me to go over the plan again most carefully, and for some reason which wa
 
 ===Chinese===
 「结果如何？雄性的必要性立刻不复存在——种族不再依赖他们了。又过了许多世代，到如今我们看到的是一个全由雌性组成的种族。而关键在这里：这个化学配方的秘密，由单独一支玛哈尔人保有。它就在富特拉城里，而且除非我大错特错，从你今天对你所经地窖的描述判断，它就藏在这栋建筑的地窖里。」
-「它们把它藏起来严加看守，有两个缘故。其一，玛哈尔人种族的命脉全系于它；其二，由于它起初是公共财产时，拿它做实验的人实在太多，人口过剩的危险变得非常严重。」
+「她们把它藏起来严加看守，有两个缘故。其一，玛哈尔人种族的命脉全系于它；其二，由于它起初是公共财产时，拿它做实验的人实在太多，人口过剩的危险变得非常严重。」
 「戴维，倘若我们能逃出去，同时带上这桩大秘密，我们对佩卢西达尔的人类，还有什么做不成的呢！」光是这么一想，我就心潮难平。嗐，我们两个，将把地心世界的男人送到造物中他们应有的位置上。到那时，横在他们与绝对霸权之间的就只剩萨戈思人了；而我几乎确信，萨戈思人的一切权势，全有赖于玛哈尔人更高的智能——我不信这些类大猩猩的畜生，在智力上竟胜得过佩卢西达尔的人类。
 
 ===Original===
@@ -864,7 +864,7 @@ Their technique consisted in waving their tails and moving their heads in a regu
 ===Chinese===
 到了栅栏跟前，萨戈思人以十足猿类的矫捷攀上陡壁；随后，傲慢的女王振翅升起，两只可怕的翼龙紧随两侧，降落在全场最大的那块巨石上——正对着竞技场为统治种族保留的那一面的正中央。她蹲踞在那里，一位最叫人厌恶、最乏味的女王；不过她对自己的美貌和神授君权，无疑同外层世界最骄傲的君主一样自信十足。
 接着乐声响起——无声的音乐！玛哈尔人没有听觉，所以尘世乐队的鼓、笛、号，在它们中间一概阙如。「乐队」由二三十名玛哈尔人组成。它开进场子中央，好让石头上的同类看得见，就在那里演奏了一刻钟到二十分钟。
-它们的技法是：挥动尾巴，摆动脑袋，按固定的次序做出一量一顿的动作，形成一种韵律——它显然悦玛哈尔人之目，一如我们自己器乐的韵律之悦耳。有时乐队步调一致地齐向一侧、或另一侧迈着量步，或退或又进——在我看来全都愚蠢透顶、莫名其妙；但第一曲终了，石上的玛哈尔人表现出我首次在这统治种族身上见到的热情迹象：它们上下扑打巨翅，用大尾巴抽击石座，抽得大地震动。随后乐队奏起另一曲，一切又静得坟场一般。这便是玛哈尔音乐的一大妙处——你若不喜欢正演奏的曲子，只消闭上眼睛。
+它们的技法是：挥动尾巴，摆动脑袋，按固定的次序做出有节律的动作，形成一种韵律——它显然悦玛哈尔人之目，一如我们自己器乐的韵律之悦耳。有时乐队步调一致地齐向一侧、或另一侧迈着齐整的步伐，或退或又进——在我看来全都愚蠢透顶、莫名其妙；但第一曲终了，石上的玛哈尔人表现出我首次在这统治种族身上见到的热情迹象：它们上下扑打巨翅，用大尾巴抽击石座，抽得大地震动。随后乐队奏起另一曲，一切又静得坟场一般。这便是玛哈尔音乐的一大妙处——你若不喜欢正演奏的曲子，只消闭上眼睛。
 
 ===Original===
 When the band had exhausted its repertory it took wing and settled upon the rocks above and behind the queen. Then the business of the day was on. A man and woman were pushed into the arena by a couple of Sagoth guardsmen. I leaned forward in my seat to scrutinize the female﻿—hoping against hope that she might prove to be another than Dian the Beautiful. Her back was toward me for a while, and the sight of the great mass of raven hair piled high upon her head filled me with alarm.
@@ -916,7 +916,7 @@ As the animal’s fierce clawing ceased, the bull raised his gory, sightless hea
 Forgetful of us, our guards joined in the general rush for the exits, many of which pierced the wall of the amphitheater behind us. Perry, Ghak, and I became separated in the chaos which reigned for a few moments after the beast cleared the wall of the arena, each intent upon saving his own hide.
 I ran to the right, passing several exits choked with the fear-mad mob that were battling to escape. One would have thought that an entire herd of *thags* was loose behind them, rather than a single blinded, dying beast; but such is the effect of panic upon a crowd.
 ===Chinese===
-老虎的狂抓一停，公牛便昂起血淋淋的瞎脑袋，一声可怕的吼叫，横冲过竞技场。它连蹦带跳直奔而来，冲向正对我们座位下面那段围墙；再一次猛跳中，偶然把它整个带过了栅栏，落进我们跟前奴隶和萨戈思人中间。巨兽左右挥舞血角，在它面前犁出一条宽阔的路，直冲我们的座位。它前面的奴隶和人猿拼死奔逃，乱作一团，只为躲开这头畜生临死挣扎的凶险——那样可怕的一次冲撞，也只能是临死的挣扎了。
+老虎的狂抓一停，公牛便昂起血淋淋的瞎脑袋，一声可怕的吼叫，横冲过竞技场。它连蹦带跳直奔而来，冲向正对我们座位下面那段围墙；在一次猛跳中，机缘巧合竟把它整个带过了栅栏，落进我们跟前奴隶和萨戈思人中间。巨兽左右挥舞血角，在它面前犁出一条宽阔的路，直冲我们的座位。它前面的奴隶和人猿拼死奔逃，乱作一团，只为躲开这头畜生临死挣扎的凶险——那样可怕的一次冲撞，也只能是临死的挣扎了。
 看守们把我们忘了个干净，加入夺路而逃的大乱——我们身后竞技场墙上开着一排出口。巨兽翻过围墙后那片刻的乱象里，佩里、格哈克和我被冲散了，各顾各的性命。
 我朝右边跑，经过几个出口，全都塞满了夺路狂奔的、吓疯的人群——谁都会以为他们身后放出了整整一群*塔格*，而不是一头瞎了眼、垂死的畜生；可恐慌之于人群，向来如此。
 
@@ -974,7 +974,7 @@ As I walked, my eyes were bent upon the beach so that it was not until I had com
 ===Chinese===
 景色美到极处；眼看既没有人也没有兽会威胁我新得的自由，我便滑下断崖的边，半滑半跌，落进那可喜的山谷——单看它的模样，就像一处和平与安稳的庇护所。
 我沿岸走过的缓坡海滩上，密密铺满了形状古怪、五颜六色的贝壳：有的空着，有的还住着软体动物，其种类之繁，不亚于当年在外层洪荒海岸上拖着懒散一生的那芸芸众生。一路走，我不禁把自己比作另一个世界的第一个人：四周的孤独这样彻底，青春大自然的万般处女奇景这样原始而未经触犯。我自觉是第二个亚当，孤身跋涉在一个世界的童年里，寻找我的夏娃；这念头一起，我心灵的眼前便浮起一张完美脸庞的清丽轮廓，上面松松堆着一头美妙的乌发。
-我一路走，眼睛只顾盯着海滩，直到几乎撞上那样东西，才发现了它——它把我这孤独、安全、和平与原始君主权的美梦砸了个粉碎。那是一拖到沙滩上的挖空的木头，底里横着一支粗糙的桨。
+我一路走，眼睛只顾盯着海滩，直到几乎撞上那样东西，才发现了它——它把我这孤独、安全、和平与原始君主权的美梦砸了个粉碎。那是一根拖到沙滩上的挖空木头，底里横着一支粗糙的桨。
 
 ===Original===
 The rude shock of awakening to what doubtless might prove some new form of danger was still upon me when I heard a rattling of loose stones from the direction of the bluff, and turning my eyes in that direction I beheld the author of the disturbance, a great copper-colored man, running rapidly toward me.
@@ -1011,10 +1011,10 @@ With a loud hiss the creature abandoned its prey to turn upon me, but the spear,
 ===Chinese===
 蛇升起缠住追我的人时，我不知不觉停了桨，于是那小筏子仍旧漂在两者近旁。那怪物似乎先拿它的猎物耍弄一番，才合上那可怕的腭把他拖下去，拖进水面下它黑暗的巢穴里吞吃。那巨蛇似的躯体在猎物身上一盘一松；那丑恶的血盆大口对着猎物的脸猛咬；那叉状的舌头闪电般在铜色皮肤上进进出出。
 那巨人英勇地为性命搏斗，用石斧砍击盖住那可怕躯体的骨甲；可他砍出的那点损伤，还不如张开手掌拍打。
-终于，我再也不能眼睁睁坐着，看一个同胞被那讨厌的爬虫拖下去不得好死。筏头里嵌着那支矛——正是我突然想救的这个人掷来掷我的。我使劲一拧把它拔了出来，在那摇晃的木舟里挺身直立，双臂使出全部力气，把矛笔直捅进那海蛇张开的大口。
+终于，我再也不能眼睁睁坐着，看一个同胞被那讨厌的爬虫拖下去不得好死。筏头里嵌着那支矛——正是我此刻突然想救的这个人先前掷向我的。我使劲一拧把它拔了出来，在那摇晃的木舟里挺身直立，双臂使出全部力气，把矛笔直捅进那海蛇张开的大口。
 那怪物嘶的一声大响，丢下猎物转身来对付我；可那矛深深扎在它喉咙里，使它抓不到我，虽然它发疯般够我，险些把筏子掀翻。
 
-## VIII The Mahar Temple / 八 玛哈尔神庙
+## VIII The Mahar Temple / 玛哈尔神庙
 
 ===Original===
 The aborigine, apparently uninjured, climbed quickly into the skiff, and seizing the spear with me helped to hold off the infuriated creature. Blood from the wounded reptile was now crimsoning the waters about us and soon from the weakening struggles it became evident that I had inflicted a death wound upon it. Presently its efforts to reach us ceased entirely, and with a few convulsive movements it turned upon its back quite dead.
@@ -1029,7 +1029,7 @@ To my delight he understood and answered me in the same jargon.
 他心里想什么，我无从知晓；我心里只有一个念头：这家伙多久会重新动手。
 不多时他开口对我说话，可那语言我译解不出。我摇了摇头，表示听不懂他的话，同时用萨戈思人同玛哈尔人的人类奴隶交谈时用的那种混杂土语对他说话。
 令我高兴的是，他听懂了，并用同样的行话回答我。
-“你要我的矛做什么？”他问。
+「你要我的矛做什么？」他问。
 
 ===Original===
 “Only to keep you from running it through me,” I replied.
@@ -1039,12 +1039,12 @@ I too sat down, laying the spear between us, and tried to explain how I came to 
 So I gave it up and asked him about himself. He said he was a Mezop, and that his name was Ja.
 “Who are the Mezops?” I asked. “Where do they live?”
 ===Chinese===
-“不过是防着你拿它捅我一个对穿。”我答道。
-“我才不会那么干，”他说，“因为你方才救了我的命。”说着，他便松开手，在小艇底上蹲坐下来。
-“你是谁？”他接着问，“从哪个国家来？”
-我也坐了下来，把长矛放在两人中间，尽力解释我是怎样、又从何处来到佩卢西达尔的。可是，要他领会或相信我讲给他的这个离奇故事，恐怕就像要你们这些地表外壳上的人相信内心世界的存在一样，同样不可能。在他看来，自己脚下极深处居然还有另一个世界，住着同他一样的生灵，这念头实在荒唐；他越想越觉得好笑，索性放声大笑。但事情向来如此。凡是从未进入我们那实在少得可怜的世界经验范围之内的东西，便不可能存在——我们有限的心智，无法领会任何不能依照种种条件而存在的事物；而这些条件，只在我们这粒微尘之外才成立——这粒微尘在宇宙的巨砾之间迤逦而行，正是那滴被我们骄傲地称作“世界”的湿泥点。
+「不过是防着你拿它捅我一个对穿。」我答道。
+「我才不会那么干，」他说，「因为你方才救了我的命。」说着，他便松开手，在小艇底上蹲坐下来。
+「你是谁？」他接着问，「从哪个国家来？」
+我也坐了下来，把长矛放在两人中间，尽力解释我是怎样、又从何处来到佩卢西达尔的。可是，要他领会或相信我讲给他的这个离奇故事，恐怕就像要你们这些地表外壳上的人相信地心世界的存在一样，同样不可能。在他看来，自己脚下极深处居然还有另一个世界，住着同他一样的生灵，这念头实在荒唐；他越想越觉得好笑，索性放声大笑。但事情向来如此。凡是从未进入我们那实在少得可怜的世界经验范围之内的东西，便不可能存在——我们有限的心智，无法领会任何不能依照种种条件而存在的事物；而这些条件，只在我们这粒微尘之外才成立——这粒微尘在宇宙的巨砾之间迤逦而行，正是那滴被我们骄傲地称作「世界」的湿泥点。
 于是我只好作罢，转而问起他的来历。他说自己是梅佐普人（Mezop），名叫雅（Ja）。
-“梅佐普人是什么人？”我问，“他们住在哪儿？”
+「梅佐普人是什么人？」我问，「他们住在哪儿？」
 
 ===Original===
 He looked at me in surprise.
@@ -1055,9 +1055,9 @@ As Ja talked I had an excellent opportunity to inspect him more closely. He was 
 During our conversation Ja had taken the paddle and was propelling the skiff with vigorous strokes toward a large island that lay some half-mile from the mainland. The skill with which he handled his crude and awkward craft elicited my deepest admiration, since it had been so short a time before that I had made such pitiful work of it.
 ===Chinese===
 他诧异地望着我。
-“我倒真要相信你是从另一个世界来的了，”他说，“佩卢西达尔之内还有谁能无知到这般地步！梅佐普人住在四海的岛屿上。据我所闻，没有一个梅佐普人住在别处，也没有别的部族住在岛上；当然，在别的那遥远地方或许不同，我不知道。无论如何，在这片海和附近几片海里，岛上住的的确只有我族之人，这一点不假。
-“我们是打鱼的，不过同时也是了不起的猎人，常到大陆上去猎取野味——除了大岛，各处野味都稀少。我们还是武士，”他自豪地补充道，“连玛哈尔人的萨戈思人都怕我们。从前，佩卢西达尔还年轻时，萨戈思人惯于捉我们去做奴隶，就像他们对佩卢西达尔别的人类所做的那样——这是我们中间父子相传的说法；但我们打得太狠，杀了那么多萨戈思人，被掳去的同族又在他们自己的城里杀了许多玛哈尔人，于是他们终于明白，还是别惹我们为好。后来到了那样一个时期：玛哈尔人变得太懒，除了取乐，连自己的鱼都懒得捕了，于是便需要我们来供给他们的所需，两族之间就此立下休战之约。如今他们拿一些我们自己造不出的东西，换取我们捕到的鱼，梅佐普人和玛哈尔人便相安无事了。
-“那些大人物们甚至到我们的岛上来。正是在那里，远离他们自己萨戈思人窥探的眼睛，他们在借我们之力建起的神庙里奉行他们的宗教仪式。你若住在我们中间，必定会见识到他们敬拜的方式——那真是古怪至极，对被带来参与仪式的可怜奴隶们来说，更是苦不堪言。”
+「我倒真要相信你是从另一个世界来的了，」他说，「佩卢西达尔之内还有谁能无知到这般地步！梅佐普人住在四海的岛屿上。据我所闻，没有一个梅佐普人住在别处，也没有别的部族住在岛上；当然，在别的那遥远地方或许不同，我不知道。无论如何，在这片海和附近几片海里，岛上住的的确只有我族之人，这一点不假。
+「我们是打鱼的，不过同时也是了不起的猎人，常到大陆上去猎取野味——除了大岛，各处野味都稀少。我们还是武士，」他自豪地补充道，「连玛哈尔人的萨戈思人都怕我们。从前，佩卢西达尔还年轻时，萨戈思人惯于捉我们去做奴隶，就像他们对佩卢西达尔别的人类所做的那样——这是我们中间父子相传的说法；但我们打得太狠，杀了那么多萨戈思人，被掳去的同族又在他们自己的城里杀了许多玛哈尔人，于是他们终于明白，还是别惹我们为好。后来到了那样一个时期：玛哈尔人变得太懒，除了取乐，连自己的鱼都懒得捕了，于是便需要我们来供给他们的所需，两族之间就此立下休战之约。如今他们拿一些我们自己造不出的东西，换取我们捕到的鱼，梅佐普人和玛哈尔人便相安无事了。
+「那些大人物们甚至到我们的岛上来。正是在那里，远离他们自己萨戈思人窥探的眼睛，他们在借我们之力建起的神庙里奉行他们的宗教仪式。你若住在我们中间，必定会见识到他们敬拜的方式——那真是古怪至极，对被带来参与仪式的可怜奴隶们来说，更是苦不堪言。」
 雅说话时，我正好趁机把他细细打量一番。他是个大块头，依我看足有六英尺六七英寸高，体格健壮，肤色红铜，同我们的北美印第安人相去不远，相貌也同他们不无相似。他生着许多较开化部族里常见的鹰钩鼻、高耸的颧骨，头发和眼睛都是黑的，只是嘴和唇的轮廓长得更为端正。总而言之，雅是个仪表堂堂的俊美汉子；而且即便用我们不得不说那套糟糕的凑合语言，他讲起话来也颇为在行。
 我们交谈的当口，雅已拿过桨，一阵猛划，小艇朝一座离大陆约半英里的大岛驶去。他操纵那条粗陋笨拙小船的娴熟本领，赢得我最深的钦佩——要知道，就在不久之前，我还在把这条船划得惨不忍睹呢。
 
@@ -1070,7 +1070,7 @@ As the purpose of this remarkable avenue dawned upon me I could not but admire t
 To you of the outer earth it might seem a slow and tortuous method of traveling through the jungle, but were you of Pellucidar you would realize that time is no factor where time does not exist. So labyrinthine are the windings of these trails, so varied the connecting links and the distances which one must retrace one’s steps from the paths’ ends to find them that a Mezop often reaches man’s estate before he is familiar even with those which lead from his own city to the sea.
 ===Chinese===
 小艇触到那片漂亮平整的沙滩，雅纵身跃下，我也跟着跳下。我们俩合力把小艇拖进沙滩那头生长的灌木丛深处。
-“我们必须把船藏好，”雅解释道，“因为卢阿纳（Luana）的梅佐普人总在同我们打仗，让他们看见，船就得被偷走。”他朝海上更远处的一座岛点点头——那岛太远，看上去只是悬在天际的一抹模糊影子。佩卢西达尔的地面向上弯成弧形，不断在来自地表的眼睛前展现出种种不可能的景象。眼看陆地与海水在远处向上弯曲，直到仿佛竖立起来、融进遥远的天际；又感到大海与群山就悬在自己头顶正上方——这需要把感知与推理的能力整个颠倒过来，几乎要把人弄傻。
+「我们必须把船藏好，」雅解释道，「因为卢阿纳（Luana）的梅佐普人总在同我们打仗，让他们看见，船就得被偷走。」他朝海上更远处的一座岛点点头——那岛太远，看上去只是悬在天际的一抹模糊影子。佩卢西达尔的地面向上弯成弧形，不断在来自地表的眼睛前展现出种种不可能的景象。眼看陆地与海水在远处向上弯曲，直到仿佛竖立起来、融进遥远的天际；又感到大海与群山就悬在自己头顶正上方——这需要把感知与推理的能力整个颠倒过来，几乎要把人弄傻。
 藏好小艇，雅便一头扎进丛林，不多时踏上一条狭窄却轮廓分明的小径。它曲折蜿蜒，同一切原始民族的大路颇为相像；但这条梅佐普小径有个特点——我后来才发现，正是它把梅佐普人的小径同我在这地球内外见过的所有其他道路区别开来。
 这小径会一直延伸，清楚、明白、轮廓分明，却在盘结缠杂的密林深处陡然断掉；于是雅便循着原路倒退一小段，纵身跃上一棵树，从树里攀到另一边，落到一根倒木上，跳过一丛矮灌木，重新踏上另一条清晰的小径；他沿它往回走一小段，又蓦地掉头折返，直到一英里上下之后，这条新路也同前一段一样突然而神秘地到了尽头。随后他又会穿过某种不留行迹的介质，把小径中断的线头在那一边重新接上。
 待我领会了这条奇径的用途，便不由得不佩服梅佐普人古代先祖的天生狡黠——他想出了这个新奇的主意，甩开敌人、拖住或挫败他们，不让他们循路找到自己深藏地底的城池。
@@ -1099,11 +1099,11 @@ Here was a mighty temple of hewn rock built in the shape of a rough oval with ro
 “We are within the outer wall,” said Ja. “It is hollow. Follow me closely.”
 The red man groped ahead a few paces and then began to ascend a primitive ladder similar to that which leads from the ground to the upper stories of his house. We ascended for some forty feet when the interior of the space between the walls commenced to grow lighter and presently we came opposite an opening in the inner wall which gave us an unobstructed view of the entire interior of the temple.
 ===Chinese===
-我们吃了东西，歇息了一阵；我还睡了一觉，这让雅大为有趣——他似乎极少睡觉，或者根本从不睡。随后这红皮肤人提议我陪他到玛哈尔人的神庙去，庙就坐落在他村子不远的地方。“按理说我们不该去，”他说，“可那些大人物们听不见，只要我们藏得妥帖，他们就永远不必知道我们去过。就我而论，我恨他们，向来就恨；可岛上别的首领们认为，最好还是维持两族之间现有的和睦关系；不然的话，再没有比率领我的武士冲进那些丑类中间、把他们斩尽杀绝更合我心意的事了——要是没有他们，佩卢西达尔会是个更好的住处。”
+我们吃了东西，歇息了一阵；我还睡了一觉，这让雅大为有趣——他似乎极少睡觉，或者根本从不睡。随后这红皮肤人提议我陪他到玛哈尔人的神庙去，庙就坐落在他村子不远的地方。「按理说我们不该去，」他说，「可那些大人物们听不见，只要我们藏得妥帖，他们就永远不必知道我们去过。就我而论，我恨他们，向来就恨；可岛上别的首领们认为，最好还是维持两族之间现有的和睦关系；不然的话，再没有比率领我的武士冲进那些丑类中间、把他们斩尽杀绝更合我心意的事了——要是没有他们，佩卢西达尔会是个更好的住处。」
 我完全赞成雅的看法，只是要把佩卢西达尔的统治种族灭绝干净，看来是件难事。我们就这样边说边顺着曲折的小径向神庙走去，最终在一小片林间空地上望见了它；空地四周环着参天巨树，同地表石炭纪时代想必曾遍布各地的那些树木如出一辙。
 眼前是一座凿岩筑成的宏伟神庙，呈不甚规则的椭圆形，穹顶浑圆，顶上开着几个大口子。庙身四壁看不见一扇门窗，也用不着——只消留一个供奴隶进出的入口——因为照雅的解释，玛哈尔人飞来飞去参加他们的典礼，从屋顶上的洞口进出这座建筑。
-“不过，”雅又补充道，“基座附近还有一个入口，连玛哈尔人自己也一无所知。来。”他领我穿过空地，绕到庙的一端，来到一堆倚着墙脚的碎石前。他搬开两块大圆石，露出一个小口子，看样子直通庙内；可我跟着雅钻进去之后，却发现自己置身于一道狭窄至极、伸手不见五指的夹缝里。
-“我们这是在外墙里头，”雅说，“墙是空心的。紧跟住我。”
+「不过，」雅又补充道，「基座附近还有一个入口，连玛哈尔人自己也一无所知。来。」他领我穿过空地，绕到庙的一端，来到一堆倚着墙脚的碎石前。他搬开两块大圆石，露出一个小口子，看样子直通庙内；可我跟着雅钻进去之后，却发现自己置身于一道狭窄至极、伸手不见五指的夹缝里。
+「我们这是在外墙里头，」雅说，「墙是空心的。紧跟住我。」
 红皮肤人在前头摸索着走了几步，随即开始攀一道原始的梯子，同他家从地面通往楼上的梯子相仿。我们攀了约莫四十英尺，夹壁内的空间渐渐亮了起来，不多时我们便来到内墙一处开口的近旁，从那里可以把神庙内部一览无余。
 
 ===Original===
@@ -1115,8 +1115,8 @@ There were several Mahars first, and then at least twenty awe-inspiring pterodac
 Three times they wheeled about the interior of the oval chamber, to settle finally upon the damp, cold boulders that fringe the outer edge of the pool. In the center of one side the largest rock was reserved for the queen, and here she took her place surrounded by her terrible guard.
 ===Chinese===
 底层是一泓清澈的大水池，许多丑陋的玛哈尔人正在池中懒洋洋地上下游动。花岗岩堆成的人工小岛点缀着这片人工的海，其中几座岛上，我看见了同我一样的人类男女。
-“这些人在这里做什么？”我问。
-“等着吧，你自会看见，”雅答道，“女王驾临之后的仪式里，他们要充当重要的角色。你该庆幸，你没有同他们站在墙的同一边。”
+「这些人在这里做什么？」我问。
+「等着吧，你自会看见，」雅答道，「女王驾临之后的仪式里，他们要充当重要的角色。你该庆幸，你没有同他们站在墙的同一边。」
 他话音未落，我们便听见头顶上一阵响亮的振翅之声；片刻之后，一长列佩卢西达尔可怕的爬虫缓缓而威严地鼓动着翅膀，穿过屋顶正中的大洞口飞了进来，绕着神庙庄严地盘旋。
 打头是几名玛哈尔人，随后是至少二十只令人望而生畏的翼手龙——在佩卢西达尔，人们称它们为*提普达*（*thipdar*）。再后面是女王，两侧有别的*提普达*护卫，同她当初进入富特拉的圆形剧场时一样。
 他们在椭圆形殿堂内部转了三圈，最后纷纷落定在水池外缘环列的湿冷大圆石上。一侧正中那块最大的岩石留给女王，她便在那里就位，四周环着她那可怕的卫队。
@@ -1131,7 +1131,7 @@ The Mahar sank now till only the long upper bill and eyes were exposed above the
 ===Chinese===
 各自落定之后，满殿寂静了好几分钟，简直会让人以为他们在默祷。小小岛上的可怜奴隶们睁大眼睛，望着这些可怕的生物。男人们大多抱臂直立、庄重威严，静候自己的厄运；女人们和孩子则相互偎依，躲在他们身后。这些佩卢西达尔的穴居人是个相貌高贵的种族；倘若我们的祖先便是他们这副模样，那么随着世代的前行，地表的人类不是进步了，而是退化了。他们所缺的只是机会。而我们所有的，差不多也只剩机会而已。
 女王动了起来。她抬起丑陋的头颅，环顾四周；随后十分缓慢地爬到宝座边缘，无声无息地滑入水中。她在长长的水池里来回游动，到两端便折返，就像你们见过的被囚的海豹在小池子里转身那样，翻过脊背，潜入水下。
-她离小岛越来越近，最后在最最大的一座跟前停了下来——那岛正对着她的宝座。她从水中抬起狰狞的头，把那双又大又圆的眼睛盯住了奴隶们。这些人都养得膘肥体壮，因为他们是从一座遥远的玛哈尔城市运来的；在那座城里，人类成群地被豢养、配种、催肥，就像我们饲养催肥肉牛一样。
+她离小岛越来越近，最后在最大的一座跟前停了下来——那岛正对着她的宝座。她从水中抬起狰狞的头，把那双又大又圆的眼睛盯住了奴隶们。这些人都养得膘肥体壮，因为他们是从一座遥远的玛哈尔城市运来的；在那座城里，人类成群地被豢养、配种、催肥，就像我们饲养催肥肉牛一样。
 女王把目光钉在一位丰满的年轻姑娘身上。那猎物想转过身去，双手掩面，跪在一名妇人身后；可那爬虫的眼睛一眨不眨，直勾勾地盯个不停，盯得那样死，我几乎可以起誓：她的视线穿透了那妇人，又穿透姑娘的双臂，最后直抵她脑髓的正中央。
 爬虫的头颅开始缓缓地来回摇动，那双眼睛却始终钻向吓坏了的姑娘；接着，猎物有了回应。她睁大惊惶的双眼望向玛哈尔女王，缓缓站起身来，随即仿佛被某种看不见的力量拖拽着，如中了梦魇一般径直朝那爬虫走去，呆滞的目光锁在她捕捉者的眼睛上。她走到水边，一步也不曾停顿，径直踏进小岛旁的浅水。她继续朝那玛哈尔人走去，后者则缓缓后退，仿佛在引着猎物上前。水漫到姑娘的膝头，她仍在前进，被那只阴冷黏湿的眼睛锁住不放。水到了她的腰际，又到了她的腋下。岛上的同伴们惊恐地看着，无力挽回她的厄运——在那厄运里，他们看见了自己下场的前兆。
 这时玛哈尔人往下沉去，直到只有长长的上喙和眼睛还露在水面上；姑娘也已走到那令人作呕的喙尖离她的脸只有一二英寸的地方，她那盈满恐惧的眼睛牢牢钉住爬虫的眼睛。
@@ -1160,11 +1160,11 @@ There was no hypnotism here﻿—just the plain, brutal ferocity of the beast of
 “Why should they object to eating human flesh,” I asked, “if it is true that they look upon us as lower animals?”
 ===Chinese===
 最后，女王在水下待的时间比以往任何时候都长；待她浮上来时，孤身一人，睡意惺忪地朝自己的大圆石游去。她登上石头的那一刻，似乎便是其他玛哈尔人入池的信号；于是一场更大规模的表演开始了，重演着女王引她猎物经历过的那诡异的一幕。
-只有女人和孩子成了玛哈尔人的猎物——他们最弱小、最细嫩——等到他们噬食人肉的餍足之后——其中几个吞下了两三个奴隶——只剩二十个成年男人。我原以为这些人不知为何会被饶过，其实远非如此：最后一名玛哈尔人爬上自己的岩石时，女王的*提普达*们腾空而起，绕神庙盘旋一周，随即像蒸汽机一般嘶嘶啸叫着，朝剩下的奴隶们猛扑下去。
+只有女人和孩子成了玛哈尔人的猎物——他们最弱小、最细嫩——等到他们饱啖人肉餍足之后——其中几个吞下了两三个奴隶——只剩二十个成年男人。我原以为这些人不知为何会被饶过，其实远非如此：最后一名玛哈尔人爬上自己的岩石时，女王的*提普达*们腾空而起，绕神庙盘旋一周，随即像蒸汽机一般嘶嘶啸叫着，朝剩下的奴隶们猛扑下去。
 这里没有催眠术——只有食肉猛兽赤裸裸的凶残，撕、扯、吞咽着它的肉食；但即便如此，也比玛哈尔人那诡异的手法少些恐怖。等到*提普达*们把最后一批奴隶收拾干净，玛哈尔人已全都睡在各自的岩石上；片刻之后，巨大的翼手龙们飞回女王身旁的岗位，也自沉入了梦乡。
-“我还以为玛哈尔人即使睡觉，也极少极少呢。”我对雅说。
-“他们在这座神庙里干的事，有许多是在别处不干的，”他答道，“富特拉的玛哈尔人照理不吃人肉，可奴隶们成千上万地被运到这里，而你也几乎总能看到玛哈尔人守在一旁把他们吃掉。我猜想他们不带萨戈思人来，是因为他们羞于此道——据说这习气只在他们种族中最不开化的那些中间才有；可我敢拿我的独木舟对赌一支断桨：没有一个玛哈尔人不是一弄到人肉就要吃的。”
-“倘若他们果真把我们看作低等动物，”我问，“那他们又何必反感吃人肉呢？”
+「我还以为玛哈尔人即使睡觉，也极少极少呢。」我对雅说。
+「他们在这座神庙里干的事，有许多是在别处不干的，」他答道，「富特拉的玛哈尔人照理不吃人肉，可奴隶们成千上万地被运到这里，而你也几乎总能看到玛哈尔人守在一旁把他们吃掉。我猜想他们不带萨戈思人来，是因为他们羞于此道——据说这习气只在他们种族中最不开化的那些中间才有；可我敢拿我的独木舟对赌一支断桨：没有一个玛哈尔人不是一弄到人肉就要吃的。」
+「倘若他们果真把我们看作低等动物，」我问，「那他们又何必反感吃人肉呢？」
 
 ===Original===
 “It is not because they consider us their equals that they are supposed to look with abhorrence upon those who eat our flesh,” replied Ja; “it is merely that we are warm-blooded animals. They would not think of eating the meat of a *thag*, which we consider such a delicacy, any more than I would think of eating a snake. As a matter of fact it is difficult to explain just why this sentiment should exist among them.”
@@ -1174,8 +1174,8 @@ Fortunately the tank was deep at this point, and I suffered no injury from the f
 As long as I could I remained beneath the surface, swimming rapidly in the direction of the islands that I might prolong my life to the utmost. At last I was forced to rise for air, and as I cast a terrified glance in the direction of the Mahars and the thipdars I was almost stunned to see that not a single one remained upon the rocks where I had last seen them, nor as I searched the temple with my eyes could I discern any within it.
 For a moment I was puzzled to account for the thing, until I realized that the reptiles, being deaf, could not have been disturbed by the noise my body made when it hit the water, and that as there is no such thing as time within Pellucidar there was no telling how long I had been beneath the surface. It was a difficult thing to attempt to figure out by earthly standards﻿—this matter of elapsed time﻿—but when I set myself to it I began to realize that I might have been submerged a second or a month or not at all. You have no conception of the strange contradictions and impossibilities which arise when all methods of measuring time, as we know them upon earth, are nonexistent.
 ===Chinese===
-“他们照理对吃我们肉的同类深恶痛绝，倒并非因为他们把我们当作同侪，”雅答道，“只因我们是温血动物罢了。他们绝想不到去吃*塔格*（*thag*）的肉——那可是我们视作珍馐的东西——就像我绝想不到去吃蛇一样。说实在的，他们中间何以存在这种情感，实在难以解释清楚。”
-“不知他们可曾留下一个活口。”我说着，把身子探出石墙上的洞口，想把神庙看得更真切些。正下方，池水就贴着墙边荡漾——这一带的圆石有个缺口，神庙侧面另外几处也有这样的缺口。
+「他们照理对吃我们肉的同类深恶痛绝，倒并非因为他们把我们当作同侪，」雅答道，「只因我们是温血动物罢了。他们绝想不到去吃*塔格*（*thag*）的肉——那可是我们视作珍馐的东西——就像我绝想不到去吃蛇一样。说实在的，他们中间何以存在这种情感，实在难以解释清楚。」
+「不知他们可曾留下一个活口。」我说着，把身子探出石墙上的洞口，想把神庙看得更真切些。正下方，池水就贴着墙边荡漾——这一带的圆石有个缺口，神庙侧面另外几处也有这样的缺口。
 我的双手正撑在一小块花岗岩上，那是墙体的一部分；我全身的重量压上去，它便承受不住了。石头一滑，我猛地向前扑去。没有任何可以攀抓的东西，我头朝下栽进了下面的水里。
 所幸水池此处很深，我这一摔并未受伤；可当我向水面浮升时，心头已塞满处境的恐怖——一想到那些爬虫的眼睛一旦落到这个搅扰了它们睡眠的家伙身上，怎样的灭顶之灾便会在那一刻等着它。
 我尽量待在水面之下，朝小岛的方向疾游，好把性命多延片刻。终于，我不得不浮上来换气；当我朝玛哈尔人和提普达们的方向投去惊恐的一瞥时，我几乎惊呆了：在我上次看见它们的那片岩石上，竟一只也不剩；我用目光搜遍神庙，里面也寻不出任何一只。
@@ -1196,7 +1196,7 @@ Here I sank panting and trembling upon the matted grasses beneath the giant tree
 稍稍用力，便足以撬下足够的石块，容我钻出去爬到空地上；片刻之后，我已一溜烟穿过当中的空地，钻进了外面茂密的丛林。
 我扑倒在巨树之下盘结的草丛上，气喘吁吁，浑身发抖；因为我觉得，自己刚刚是从自家坟墓的深处、从死神龇露的獠牙底下逃了出来。这座岛上的丛林里无论藏着怎样的凶险，都断不会比我刚刚逃脱的更加骇人。我知道，只要死神化作某种熟悉的野兽或人的模样前来，我都尽可以从容赴死——什么都行，只消不是那些丑恶诡异的玛哈尔人。
 
-## IX The Face of Death / 九 死亡的面孔
+## IX The Face of Death / 死亡的面孔
 
 ===Original===
 I must have fallen asleep from exhaustion. When I awoke I was very hungry, and after busying myself searching for fruit for a while, I set off through the jungle to find the beach. I knew that the island was not so large but that I could easily find the sea if I did but move in a straight line, but there came the difficulty as there was no way in which I could direct my course and hold it, the sun, of course, being always directly above my head, and the trees so thickly set that I could see no distant object which might serve to guide me in a straight line.
@@ -1273,7 +1273,7 @@ Well, Ja should know his own business, I thought, and so I grasped the spear and
 我跑到崖脚时，看出了雅的用意，可我怀疑这一着是否真能成功。他已经下到离崖底二十英尺的地方，一只手扒着一条小小的岩台，两脚悬悬地踩在从整块岩面长出的小灌木上，把长矛的矛尖垂下来，让它悬在离地约莫六英尺的地方。
 要攀上那根细长的矛杆而不把雅拽下来、不让我们俩一同栽向他正要救我脱离的那种下场，看来全然不可能；跑到矛前，我把这话告诉了雅，说我不能拿他的命冒险来救我自己。
 可他坚持说他知道自己在做什么，自己并没有危险。
-“危险还是你的，”他喊道，“因为除非你比现在快得多，不等你在矛上爬到一半，*西西克*（*sithic*）就会扑上来，把你拖回去——在我站的这个高度以下任何地方，它都能直立起来，轻易够着你。”
+「危险还是你的，」他喊道，「因为除非你比现在快得多，不等你在矛上爬到一半，*西西克*（*sithic*）就会扑上来，把你拖回去——在我站的这个高度以下任何地方，它都能直立起来，轻易够着你。」
 好吧，雅对自己的行当总该内行，我想，于是我抓住长矛，尽快朝那红皮肤人攀上去——尽管我离我的猿猴祖先已隔了这么远的年代。我想，那头脑迟钝的*西西克*——雅这么叫它——突然明白了我们的意图，明白它那顿饭不但加不了倍，反倒很可能整个儿泡汤。
 
 ===Original===
@@ -1342,7 +1342,7 @@ I attempted to explain the force of gravity to him, and by the means of the drop
 “Your own illustration,” he said finally, “proves the falsity of your theory.” He dropped a fruit from his hand to the ground. “See,” he said, “without support even this tiny fruit falls until it strikes something that stops it. If Pellucidar were not supported upon the flaming sea it too would fall as the fruit falls﻿—you have proven it yourself!” He had me, that time﻿—you could see it in his eye.
 ===Chinese===
 「你住在佩卢西达尔的底面，走路永远头朝下？」他讥讽道，「我的朋友，我若信了这个，那才真是疯了。」
-我试着向他解释重力的作用，又借丢下的果子作演示，说明无论如何物体都不可能跌离地球。他听得那样专注，我还以为自己打动了它，启动了一串终将引他部分领悟真相的思路。可我错了。
+我试着向他解释重力的作用，又借丢下的果子作演示，说明无论如何物体都不可能跌离地球。他听得那样专注，我还以为自己打动了他，启动了一串终将引他部分领悟真相的思路。可我错了。
 「你自己举的例子，」他末了说道，「恰恰证明你的理论站不住。」他让一枚果子从手中落到地上。「瞧，」他说，「失去了支撑，连这小小的果子也要一直往下掉，直到撞上什么挡住它的东西。倘若佩卢西达尔不是浮在燃烧之海上面，它也会像果子一样坠落——这是你自己证明的！」这一回可让他问住了我——你从他眼色里就看得出来。
 
 ===Original===
@@ -1369,7 +1369,7 @@ Ja asked me what Sheol was, and when I explained, as best I could, he said, “Y
 As we talked we had been walking up the canyon down which I had come to the great ocean and the sithic. Ja did his best to dissuade me from returning to Phutra, but when he saw that I was determined to do so, he consented to guide me to a point from which I could see the plain where lay the city. To my surprise the distance was but short from the beach where I had again met Ja. It was evident that I had spent much time following the windings of a tortuous canyon, while just beyond the ridge lay the city of Phutra near to which I must have come several times.
 ===Chinese===
 「我别无他路，雅，」我说，「不过我大可以向你保证：与其去富特拉，我倒宁愿跟着佩里下希奥耳（Sheol）。好在佩里虔诚得很，要我到前一个地方去救他，这可能性实在小得很。」
-雅问我希奥耳是什么，我尽力解释了一番，他说：「你说的是莫洛普阿兹（Molop Az），托着佩卢西达尔的那片燃烧之海。凡是埋进土里的死者都往那里去，被住在那里的个小妖一块一块地搬下莫洛普阿兹。这个我们知道，因为坟墓扒开时，我们发现尸身总被搬走了一部分或者整个没了。所以我们阿诺罗克人把死者安放在高树上，让飞鸟去找他们，一口一口把他们衔到可怖之影之地（Land of Awful Shadow）上方的死亡世界去。要是杀了仇敌，我们就把他的尸身埋进土里，好叫他下莫洛普阿兹。」
+雅问我希奥耳是什么，我尽力解释了一番，他说：「你说的是莫洛普阿兹（Molop Az），托着佩卢西达尔的那片燃烧之海。凡是埋进土里的死者都往那里去，被住在那里的小妖一块一块地搬下莫洛普阿兹。这个我们知道，因为坟墓扒开时，我们发现尸身总被搬走了一部分或者整个没了。所以我们阿诺罗克人把死者安放在高树上，让飞鸟去找他们，一口一口把他们衔到可怖之影之地（Land of Awful Shadow）上方的死亡世界去。要是杀了仇敌，我们就把他的尸身埋进土里，好叫他下莫洛普阿兹。」
 我们说着话，已沿着峡谷往上走——我先前正是从这条峡谷下到大洋和那只西西克（*sithic*）那里去的。雅竭力劝我别回富特拉，但见我心意已决，便答应把我送到一处能望见那座城所在平原的地方。令我吃惊的是，从我再遇雅的沙滩到那里路途很短。显然，我先前尽在曲折峡谷的弯道里兜圈子，费去许多时光，而山脊那一面便是富特拉城，我必定几次三番走到离它很近的地方了。
 
 ===Original===
@@ -1415,7 +1415,7 @@ I hadn’t heard of anything of that nature, but I thought best not to admit it.
 ===Chinese===
 「你说你自愿回到富特拉，是因为自以为这里比别处强——你可知道，我们博学之士们不断忙着种种了不起的科学研究，下一个被选中交出性命的，说不定就是你？」
 这一类事情我从未听说过，但我想还是不认账为妙。
-「我在这里能有什么危险，」我说，「总不至于大过赤身露体、手无寸铁地闯荡佩卢西达尔的蛮荒丛林或孤寂平原吧。我想，我能回到富特拉已属万幸；实情是我险些死在一头巨大*西西克*的腭间。不，我敢肯定，在这班统治富特拉的智慧生物手中我更安全。至少在我自己的世界里情形如此：在那里，如我这般的人类君临一切，较高的人种对入界的外乡人一概给予保护和款待；我在此地既是外乡人，自然以为会受到同等的礼遇。」
+「我在这里能有什么危险，」我说，「总不至于大过赤身裸体、手无寸铁地闯荡佩卢西达尔的蛮荒丛林或孤寂平原吧。我想，我能回到富特拉已属万幸；实情是我险些死在一头巨大*西西克*的腭间。不，我敢肯定，在这班统治富特拉的智慧生物手中我更安全。至少在我自己的世界里情形如此：在那里，如我这般的人类君临一切，较高的人种对入界的外乡人一概给予保护和款待；我在此地既是外乡人，自然以为会受到同等的礼遇。」
 
 ===Original===
 The Mahar looked at me in silence for some time after I ceased speaking and the Sagoth had translated my words to his master. The creature seemed deep in thought. Presently he communicated some message to the Sagoth. The latter turned, and motioning me to follow him, left the presence of the reptile. Behind and on either side of me marched the balance of the guard.
@@ -1554,7 +1554,7 @@ During this apparent silence they were debating through the medium of strange, u
 ===Chinese===
 片刻之后，我已站在十几只玛哈尔人（Mahars）面前——富特拉（Phutra）的社会调查官们。它们通过一个萨戈思人（Sagoth）通译，问了我许多问题。我一一如实作答。它们对我讲述的外层地球，以及把佩里（Perry）和我带到佩卢西达尔（Pellucidar）的那台奇怪载具，似乎格外感兴趣。我原以为已经说服了它们；它们在我受审之后又静坐了很久，随后我等着被押回住处去。
 在这表面的沉默中，它们正用那种古怪的无声语言，辩论我这番话的价值。最后，法庭的主审把合议的结果，传达给了统领萨戈思卫兵的军官。
-「来吧，」他对我说，「你被判投入实验坑，因为你竟敢用你有胆量向强者们编造的荒唐故事，侮辱他们的智力。」
+「来吧，」他对我说，「你被判投入实验坑，因为你竟敢斗胆向强者们编造这套荒唐故事，侮辱他们的智力。」
 「你是说，他们不相信我？」我全然愕然地问。
 
 ===Original===
@@ -1653,7 +1653,7 @@ Thus we started up toward the main floor of the building. Ghak headed the strang
 
 ===Chinese===
 过了一些时候，我们把四张玛哈尔皮剥了下来，而且成功地钻了进去，从富特拉（Phutra）混出去不被察觉，看来颇有胜算。皮子是顺着肚皮剖开从尸体上剥下的，要把它们重新缀合起来可不容易；但靠着先由我帮着把其余三人一一缝进去，再在佩里那张皮的胸口留一个口子、好让他把手伸出来缝我，我们竟把这桩事办得远比我原先指望的妥帖。我们把手中的剑从脖颈里穿上去，让兽头保持直立，还靠这法子让脑袋活灵活现地转动。带蹼的脚最叫我们为难，可这个问题最后也解决了，于是我们走动起来相当自然。松垮的喉袋上扎出的小孔——我们的头就伸在里面——让我们看得见路，足以引路前行。
-我们就这样朝建筑的主层进发。格哈克领头，这一队古怪的行列，接着是佩里，随后胡贾，我殿后；我警告过胡贾，我的剑已安排停当，只消从他那张假头的顶上捅过去，就能扎进他的要害，只要他露出半点动摇的迹象。
+我们就这样朝建筑的主层进发。格哈克领头，这一队古怪的行列，接着是佩里，随后胡贾，我殿后；我警告过胡贾，我的剑已安排停当，只消从我这副伪装的头部捅出去，就能直刺他的要害，只要他露出半点动摇的迹象。
 
 ===Original===
 As the noise of hurrying feet warned me that we were entering the busy corridors of the main level, my heart came up into my mouth. It is with no sense of shame that I admit that I was frightened﻿—never before in my life, nor since, did I experience any such agony of soulsearing fear and suspense as enveloped me. If it be possible to sweat blood, I sweat it then.
@@ -1715,7 +1715,7 @@ Perry realized that he was jeopardizing Ghak’s life and mine and the old fello
 不，他不肯离开我们，事情就这么定了；不过他提议，胡贾可以快步先行，去警告萨里人（Sarian），他们的国王身陷险境。打发胡贾上路用不着多劝——光是「国王有难」这个光秃秃的念头，就足以让他蹿到我们前头，跃进我们此刻已到达的山麓丘陵里去了。
 佩里明白，他正拿格哈克和我的性命冒险，老人恳求我们丢下他先走；虽然我知道，一想到落入萨戈思人之手，他心里正忍受着十足的恐怖煎熬。最后，格哈克总算解决了问题的一半：他用那双有力的臂膀抱起佩里，扛着走。这一来固然拖慢了格哈克的速度，可比半搀半架着跌跌撞撞的老人，他这样走得还是快些。
 
-## XIII The Sly One / 十三 狡猾鬼
+## XIII The Sly One / 狡猾鬼
 
 ===Original===
 The Sagoths were gaining on us rapidly, for once they had sighted us they had greatly increased their speed. On and on we stumbled up the narrow canyon that Ghak had chosen to approach the heights of Sari. On either side rose precipitous cliffs of gorgeous, parti-colored rock, while beneath our feet a thick mountain grass formed a soft and noiseless carpet. Since we had entered the canyon we had had no glimpse of our pursuers, and I was commencing to hope that they had lost our trail and that we would reach the now rapidly nearing cliffs in time to scale them before we should be overtaken.
@@ -1739,7 +1739,7 @@ Realizing that I could not hope to outdistance the Sagoths to the top of the can
 ===Chinese===
 峡谷再度猛地向左一拐，而右侧另一条岔谷同总方向的偏角较小，看上去倒比左边的支谷更像主谷。萨戈思人此刻离我们已不足两百五十码，我明白，除了用计，再别指望逃脱。还有一线机会救下格哈克和佩里；跑到岔口，我抓住了这个机会。
 我在岔口停住，等到最前面的萨戈思人现身。格哈克和佩里已消失在左边峡谷的一道弯后；萨戈思人狂野的吼叫宣告他看见了我，我转身便朝右边的支谷飞奔而上。我的计策成功了：整队猎人的队伍争先恐后地追着我涌上一条峡谷，而格哈克则带着佩里从另一条脱险而去。
-跑步从来不是我特别擅长的运动；如今性命就系在这双腿上，我也说不出自己跑得比往日好到哪里去——想当年我那可怜的跑垒，就曾招来看台上球迷们沙哑的、责骂的吼叫：“冰车！”“快叫辆马车吧！”
+跑步从来不是我特别擅长的运动；如今性命就系在这双腿上，我也说不出自己跑得比往日好到哪里去——想当年我那可怜的跑垒，就曾招来看台上球迷们沙哑的、责骂的吼叫：「冰车！」「快叫辆马车吧！」
 萨戈思人飞快地追近。其中有一个比同伙更快，已经逼近到危险的程度。峡谷已变成一道石缝，朝着两座相抵的山峰之间一处像是垭口的地方陡峭上升。那边是什么，我连猜也猜不出——也许是一面直壁，往下几百英尺，落到对面的谷底。难道我一头扎进了死胡同？
 我明白，论跑步无论如何抢先不过萨戈思人到达峡谷顶端，便决意孤注一掷，设法暂时挡住他们；为此，我解下那张粗制的弓，从挂在肩后的皮箭囊里抽出一支箭。我右手搭箭的当口，便停住脚步，转身面向那大猩猩似的人。
 
@@ -1865,7 +1865,7 @@ Hissing like the escape valve of a steam engine, the mighty creature fell turnin
 ===Chinese===
 她直直地望进我的眼睛。
 「我恨你。」她说。我正要请求她给我一个申辩的机会，她却指向我的肩后。「提普达（thipdar）来了。」她说。我转过身去，再度迎战那爬虫。
-原来这就是提普达。我本该想到的。玛哈尔人（Mahars）的残忍猎犬。外层世界早已绝迹的翼手龙。不过这一次，我用一件它从未领教过的武器迎战。我选了最长的一支箭，使出全身力气把弓拉弯，直到箭杆尾端抵在我左手的拇指上；随后，趁那巨兽扑向我们之际，我照着它那坚韧的胸膛径直射去。
+原来这就是提普达。我本该想到的。玛哈尔人（Mahars）的残忍猎犬。外层世界早已绝迹的翼手龙。不过这一次，我用一件它从未领教过的武器迎战。我选了最长的一支箭，使出全身力气把弓拉弯，直到箭杆前端抵在我左手的拇指上；随后，趁那巨兽扑向我们之际，我照着它那坚韧的胸膛径直射去。
 那庞然大物像蒸汽机的泄气阀一样嘶嘶作响，翻着滚、拧着身栽进下方的大海，我的箭整个没进它的躯壳。我转向姑娘。她的目光越过我，望向别处。显然，提普达毙命的经过她已经看见了。
 
 ===Original===
@@ -1915,7 +1915,7 @@ Dian certainly was candid. There was no gainsaying that. In fact I found candor 
 This is how it happened. I had led Dian back along the ledge the way she had come, searching for a path that would lead us to the top of the cliff, for I knew that we could then cross over to the edge of my own little valley, where I felt certain we should find a means of ingress from the cliff top. As we proceeded along the ledge I gave Dian minute directions for finding my cave against the chance of something happening to me. I knew that she would be quite safely hidden away from pursuit once she gained the shelter of my lair, and the valley would afford her ample means of sustenance.
 
 ===Chinese===
-黛安的坦率毋庸置疑，这一点没得辩驳。事实上，我发现坦率与直截了当，正是佩卢西达尔穴居人十分鲜明的一种特质。最后我提议，我们设法回我的洞穴去，在那里或许能躲开四下搜索的朱巴尔——我坦白承认，我并不怎么渴望会见那可怕而凶残的家伙；黛安初见我时，曾对我讲过他那惊人的武艺。正是他，凭着一把小小的刀，在徒手相搏中会猎并杀死过一头洞熊。正是朱巴尔，能在五十步开外把长矛整个掷穿萨多克的披甲躯体。也正是他，只用战棒一击，便砸碎了迎面冲来的德里思（dyryth）的头骨。不，我并不渴望与「丑八怪」会面——而且可以肯定，我也绝不会外出寻他；可这件事很快就不再由我做主了——世事往往如此——我终究同丑陋的朱巴尔面对面遇上了。
+黛安的坦率毋庸置疑，这一点没得辩驳。事实上，我发现坦率与直截了当，正是佩卢西达尔穴居人十分鲜明的一种特质。最后我提议，我们设法回我的洞穴去，在那里或许能躲开四下搜索的朱巴尔——我坦白承认，我并不怎么渴望会见那可怕而凶残的家伙；黛安初见我时，曾对我讲过他那惊人的武艺。正是他，凭着一把小小的刀，在徒手相搏中会猎并杀死过一头洞熊。正是朱巴尔，能在五十步开外把长矛整个掷穿萨多克的披甲躯体。也正是他，只用战棒一击，便砸碎了迎面冲来的德里思（dyryth）的头骨。不，我并不渴望与「丑八怪」会面——而且可以肯定，我也绝不会外出寻他；可这件事很快就不再由我做主了——世事往往如此——我终究同「丑八怪」朱巴尔面对面遇上了。
 事情是这样发生的。我领着黛安沿着她来时的岩架往回走，寻找一条能带我们登上崖顶的路，因为我知道，上去之后便可以横穿到我那小山谷的边上，我确信在那儿能找到从崖顶下谷的入口。沿岩架走的时候，我把找到我洞穴的详细路径一一告诉了黛安，以防我有个三长两短。我知道，她一旦进了我的巢穴藏身，追兵便休想找到她，而山谷也足以为她提供充裕的生计。
 
 ===Original===
@@ -1977,7 +1977,7 @@ He was bleeding very profusely now from the wound in his lungs, and presently a 
 
 ===Chinese===
 他像一头大熊般朝我扑来，我又一次低头闪过他张开的手臂，起身时，在他下巴上结结实实送上了一记干净利落的重拳，那样漂亮的拳，你未必亲眼见过。那座肉山轰然倒塌，四仰八叉瘫在地上。他又惊又懵，躺了好几秒才想起身，我便立在他上方，等他撑起膝盖，好再补他一剂。
-他终于爬了起来，恼羞成怒，几乎要咆哮出声；可他没能站多久——我对准他下巴尖公平地赏了一记左拳，把他打得仰面翻倒。到这时，我想朱巴尔已被仇恨逼疯了，因为任何神志清醒的人，都不会像他那样一次次回来讨打。他刚摇摇晃晃爬起，我便把他再次打翻，如此周而复始，直到后来，他两拳之间躺在地上的时间越来越久，每一次爬起来都比前一次更加虚弱。
+他终于爬了起来，恼羞成怒，几乎要咆哮出声；可他没能站多久——我对准他下巴尖不偏不倚地赏了一记左拳，把他打得仰面翻倒。到这时，我想朱巴尔已被仇恨逼疯了，因为任何神志清醒的人，都不会像他那样一次次回来讨打。他刚摇摇晃晃爬起，我便把他再次打翻，如此周而复始，直到后来，他两拳之间躺在地上的时间越来越久，每一次爬起来都比前一次更加虚弱。
 这时，他肺部的伤口血流如注，不久，对准心口的一记可怕重拳把他打得踉跄着重重倒地，躺在那里一动不动。不知怎的，我当下便明白，丑八怪朱巴尔再也起不来了。可即便望着那具庞大的躯体躺在那里，死状如此狰狞可怖，我仍难以相信，我凭一己之力，竟战胜了这位屠戮猛兽的杀手——这石器时代的巨人妖魔。
 
 ===Original===
@@ -2140,7 +2140,7 @@ To me it was a revelation of the things my early forebears must have endured tha
 ===Chinese===
 「你个小罪人！」我嚷道，「你害我白白受了这一场煎熬！」
 「我受的苦只多不少，」她简单地答道，「因为我以为你不爱我，而我毫无办法。我可不能像你方才那样，跑到你面前去，要求你回报我的爱。方才你一走，希望也跟着你走了。我又凄惶，又惊惧，又痛苦，我的心都要碎了。我哭了——自打母亲死后，我还从来没有哭过。」这时我才看见，她的眼眶里还噙着泪痕。想到这可怜的姑娘经历过的一切，我自己也险些落泪。无母无靠，被那个人面兽心的丑类追得穿越蛮荒的原始世界亡命奔逃，暴露在山岭、平原和丛林中无数可怕生灵的攻击之下——她竟能全部熬过来，实在是个奇迹。
-在我看来，这桩事揭示了我的远古祖先们为了外层地壳的人类得以延续，必定经受过的种种磨难。想到我赢得了这样一个女人的爱情，我自豪得很。当然，她不识字，也不会写字；若照你们评判教养与文雅的标准，她身上没有半点教养或文雅可言；可她是女人一切至善品性的精华，因为她善良、勇敢、高尚、贞洁。而她之所以兼有这些品德，全然不顾恪守它们意味着受苦、涉险、乃至可能的死亡。
+在我看来，这桩事揭示了我的远古祖先们为了外层地壳的人类得以延续，必定经受过的种种磨难。想到我赢得了这样一个女人的爱情，我自豪得很。当然，她不识字，也不会写字；若照你们评判教养与文雅的标准，她身上没有半点教养或文雅可言；可她是女人一切至善品性的精华，因为她善良、勇敢、高尚、贞洁。而且哪怕恪守这些品德意味着受苦、涉险乃至可能的死亡，她依然始终如一。
 
 ===Original===
 How much easier it would have been to have gone to Jubal in the first place! She would have been his lawful mate. She would have been queen in her own land﻿—and it meant just as much to the cave woman to be a queen in the Stone Age as it does to the woman of today to be a queen now; it’s all comparative glory any way you look at it, and if there were only half-naked savages on the outer crust today, you’d find that it would be considerable glory to be the wife of a Dahomey chief.
@@ -2188,9 +2188,9 @@ As they drew still nearer we discovered that upon the back of each sat a human b
 “It is the land which lies beneath the Dead World,” replied Dian; “the Dead World which hangs forever between the sun and Pellucidar above the Land of Awful Shadow. It is the Dead World which makes the great shadow upon this portion of Pellucidar.”
 ===Chinese===
 它们再走近些，我们发现每头兽背上坐着一个人。黛安于是认出了它们是什么，虽然她从未见过。
-「它们是索里亚人（Thoria）之地来的*利迪*（*lidi*），」她喊道，「索里亚位于可怖之影之地的最外缘。佩卢西达尔诸种族中，只有索里亚人骑*利迪*，因为这种兽除了那黑暗国度旁边，别处找不到。」
+「它们是索里亚人（Thorians）之地来的*利迪*（*lidi*），」她喊道，「索里亚（Thoria）位于可怖之影之地的最外缘。佩卢西达尔诸种族中，只有索里亚人骑*利迪*，因为这种兽除了那黑暗国度旁边，别处找不到。」
 「什么是可怖之影之地？」我问。
-「就是悬在死亡世界下面的那片地方，」黛安答道，「死亡世界永远悬在太阳与佩卢西达尔之间、可怖之影之地的上空，是它在佩卢西达尔的这一部分投下了巨大的阴影。」
+「就是位于死亡世界下面的那片地方，」黛安答道，「死亡世界永远悬在太阳与佩卢西达尔之间、可怖之影之地的上空，是它在佩卢西达尔的这一部分投下了巨大的阴影。」
 
 ===Original===
 I did not fully understand what she meant, nor am I sure that I do yet, for I have never been to that part of Pellucidar from which the Dead World is visible; but Perry says that it is the moon of Pellucidar﻿—a tiny planet within a planet﻿—and that it revolves around the earth’s axis coincidently with the earth, and thus is always above the same spot within Pellucidar.
@@ -2290,7 +2290,7 @@ That I ever shall see her again seems but remotely possible, for how may I know 
 ===Chinese===
 那趟旅程的恐怖与单调，不必细述。它同把我们从外层世界带到内层世界的那一趟几乎没有分别。由于入地的角度偏斜，这趟多花了将近一天，把我送到了这里的撒哈拉沙漠的沙地上，而不是我希望的美国。
 数月以来，我一直在这里等候白人来。我不敢离开探勘器，生怕再也找不到它——流沙很快就会把它埋掉，那时我重返我的黛安、重返她的佩卢西达尔的唯一指望，便永远完了。
-我是否还能再见她一面，看来希望渺茫；因为我怎知道重返的旅程会在佩卢西达尔的哪一处终结？而没有了北、没有了南、没有了东和西，我又怎能指望穿越那茫茫世界，找到我那失恋的爱人为我悲伤垂泪的那一小点地方？
+我是否还能再见她一面，看来希望渺茫；因为我怎知道重返的旅程会在佩卢西达尔的哪一处终结？而没有了北、没有了南、没有了东和西，我又怎能指望穿越那茫茫世界，找到我那失散的爱人为我悲伤垂泪的那一小点地方？
 
 ===Original===
 ---
@@ -2341,5 +2341,5 @@ Did the Arabs murder him, after all, just on the eve of his departure? Or, did h
 Does the answer lie somewhere upon the bosom of the broad Sahara, at the end of two tiny wires, hidden beneath a lost cairn? I wonder.
 ===Chinese===
 而每当想起戴维·英尼斯和他的奇异历险，这几个可怕的问题总在纠缠我。
-阿拉伯人到底还是没让他走到动身前夜？还是，他又把那铁怪的鼻子掉向了内层世界？他到达了吗，还是横躺在巨壳深处某处，埋骨沙石？倘若他真的又回到了佩卢西达尔，他是破水而出，钻进某座海上大岛的湖底呢，还是落在某个蛮族之中，离他心之所系的国土千里之遥？
+阿拉伯人到底还是在他动身前夜杀害了他？还是，他又把那铁怪的鼻子掉向了内层世界？他到达了吗，还是横躺在巨壳深处某处，埋骨沙石？倘若他真的又回到了佩卢西达尔，他是钻穿某片浩瀚多岛之海的海底呢，还是落在某个蛮族之中，离他心之所系的国土千里之遥？
 答案会不会就藏在这片浩瀚撒哈拉的某处怀抱里，在两根细导线的尽头，埋在一座无人知晓的石冢之下？我不知道。

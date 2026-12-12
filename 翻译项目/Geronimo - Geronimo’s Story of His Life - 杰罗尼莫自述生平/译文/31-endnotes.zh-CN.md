@@ -30,7 +30,7 @@
  Geronimo is the fourth of a family of four boys and four girls. He has had four wives that were full-blood Bedonkohe Apaches, and four that were part Bedonkohe Apache and part other Apache blood. Four of his children have been killed by Mexicans and four have been held in bondage by the U.S. Government. He firmly believes in destiny and in the magic of the number four. Besides Geronimo, only four full-blood Bedonkohe Apaches are now living. They are Porico (White Horse), Nah-da-ste, Moh-ta-neal, and To-klon-nen. ↩︎
 
 ===Chinese===
-5. 四对于贝东科黑（Bedonkohe）阿帕奇人是一个具有魔力的数字。龙有四层鳞甲；它四次抢走小阿帕奇的肉；两者（龙与阿帕奇）互射了四箭——龙翻滚着跌下了四道峭壁。部落的赌戏卡戏（Kah）用四只莫卡辛鞋，能出的招数也只有四种。男孩必须随武士出征四次，方能进入议事会。
+5. 四对于贝东科黑（Bedonkohe）阿帕奇人是一个具有魔力的数字。龙有四层鳞甲；它四次抢走小阿帕奇的肉；两者（龙与阿帕奇）互射了四箭——龙翻滚着跌下了四道峭壁。部落的赌戏卡戏（Kah）用四只鹿皮鞋，能出的招数也只有四种。男孩必须随武士出征四次，方能进入议事会。
 
  杰罗尼莫在家中排行第四，家中原有四个男孩、四个女孩。他先后娶过四位纯血统的贝东科黑阿帕奇妻子，又娶过四位兼有贝东科黑与其他阿帕奇血统的妻子。他的孩子中，四个被墨西哥人杀害，四个被美国政府囚禁。他坚信命运，也坚信数字四的魔力。如今在世的纯血统贝东科黑阿帕奇人，除杰罗尼莫外仅剩四人：波里科（Porico，白马 White Horse）、纳达斯特（Nah-da-ste）、莫塔尼尔（Moh-ta-neal）和托克隆嫩（To-klon-nen）。 ↩︎
 
@@ -195,7 +195,7 @@
 ===Chinese===
 29. 关于曼加斯-科罗拉多被杀一事，亚利桑那图森《星报》的 L. C. 休斯来信如下：
 
- 「那是 '63 年初，韦斯特（West）将军和他的部队驻扎在梅姆布拉斯（Membras）附近，他派侦察兵杰克·斯威林（Jack Swilling）去把曼加斯带来——自从鲍伊堡柯奇斯那桩事之后，曼加斯一直在征途上。老酋长向来主和，欣然应允了这一邀约；可他一到营地，韦斯特将军便下令把他关进禁闭室，那屋子后墙只有一个小开口，仅有一扇小窗。老酋长进门时说道：『我的末日到了。我再也不能在我人民的山岭和谷地间狩猎了。』他自觉将要被害。卫兵奉令，他若试图逃脱便开枪。他躺下想睡，夜里却有人扔来一块大石头，砸在他胸口。他猛地跳起，昏乱之中，卫兵以为他要逃跑，几人一齐向他开枪；曼加斯就这样终了。
+ 「那是 63 年初，韦斯特（West）将军和他的部队驻扎在梅姆布拉斯（Membras）附近，他派侦察兵杰克·斯威林（Jack Swilling）去把曼加斯带来——自从鲍伊堡柯奇斯那桩事之后，曼加斯一直在征途上。老酋长向来主和，欣然应允了这一邀约；可他一到营地，韦斯特将军便下令把他关进禁闭室，那屋子后墙只有一个小开口，仅有一扇小窗。老酋长进门时说道：『我的末日到了。我再也不能在我人民的山岭和谷地间狩猎了。』他自觉将要被害。卫兵奉令，他若试图逃脱便开枪。他躺下想睡，夜里却有人扔来一块大石头，砸在他胸口。他猛地跳起，昏乱之中，卫兵以为他要逃跑，几人一齐向他开枪；曼加斯就这样终了。
  「他的头由一名外科医生从躯体上切下，脑髓被取出称重。他的头颅量起来比丹尼尔·韦伯斯特（Daniel Webster）的还大，脑髓的重量也与之相称。头骨被送往华盛顿，现藏于史密森学会（Smithsonian Institution）展出。」
 
  ↩︎

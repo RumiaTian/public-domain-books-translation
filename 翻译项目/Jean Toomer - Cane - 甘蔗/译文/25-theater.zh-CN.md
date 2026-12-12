@@ -111,10 +111,11 @@ And her singing is of canebrake loves and mangrove feastings.
 The walls press in, singing. Flesh of a throbbing body, they press close to John and Dorris. They close them in. John’s heart beats tensely against her dancing body. Walls press his mind within his heart. And then, the shaft of light goes out the window high above him. John’s mind sweeps up to follow it. Mind pulls him upward into dream.
 
 ===Chinese===
+
 多丽丝跳着。她忘了她的花招。她跳着。
 荣耀之歌是她四肢的肌肉。
 她的歌唱的是甘蔗林里的爱和红树林里的宴饮。
-墙唱着，挤进来。它们是一个悸动身体的肉，紧紧贴住约翰和多丽丝。把它们围在当中。约翰的心紧张地贴着她舞动的身体跳。墙把他的头脑压进他的心里。然后，那道光柱从头顶高处的窗户熄了出去。约翰的心思一扫而起，追上去。心思把他往上拽，拽进梦。
+墙唱着，挤进来。它们是一个悸动身体的肉，紧紧贴住约翰和多丽丝。把他们围在当中。约翰的心紧张地贴着她舞动的身体跳。墙把他的头脑压进他的心里。然后，那道光柱从头顶高处的窗户熄了出去。约翰的心思一扫而起，追上去。心思把他往上拽，拽进梦。
 
 ===Original===
 Dorris dances﻿ ﻿…

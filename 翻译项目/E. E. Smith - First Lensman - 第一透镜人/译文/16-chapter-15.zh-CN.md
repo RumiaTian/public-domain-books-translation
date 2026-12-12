@@ -46,7 +46,8 @@ They knew.
 “I knew, of course, that I was on probation. I would have to get promoted, and fast, or stay sunk forever. To get promoted fast, a man can either be enough of a bootlicker to be pulled up from on high, or he can be shoved up by the men he is working with. The best way to get a crowd of hard-rock men to like you is to lick a few of ’em﻿—off hours, of course, and according to Hoyle﻿—and the more of ’em you can lick at once, the better. I’m pretty good at rough-and-tumble brawling, so I gambled that the cops would step in before I got banged up too much. I won.”
 
 ===Chinese===
-「我当然知道自己还在考察期。我必须得到提拔，而且要快，否则就永世沉底。想升得快，一个人要么把自己舔成一个够分量的马屁精，让人从上面拽他上去；要么就让一起干活的弟兄们把他往上推。要让一帮硬岩矿工喜欢你，最好的法子就是撂倒他们几个——当然是在下班时间，而且规规矩矩按章来——我打架的本事相当过硬，所以我赌的是，不等我挨得太惨，警察就会插手。我赌赢了。」
+
+「我当然知道自己还在考察期。我必须得到提拔，而且要快，否则就永世沉底。想升得快，一个人要么把自己舔成一个够分量的马屁精，让人从上面拽他上去；要么就让一起干活的弟兄们把他往上推。要让一帮硬岩矿工喜欢你，最好的法子就是撂倒他们几个——当然是在下班时间，而且规规矩矩按章来——而且一次撂倒得越多越好。我打架的本事相当过硬，所以我赌的是，不等我挨得太惨，警察就会插手。我赌赢了。」
 
 ===Original===
 “I see,” Isaacson said again, in an entirely different tone. He did see, now. “The first technique is so universally used that the possibility of the second did not occur to me. Nice work﻿—*very* nice.” He turned to the other members of the Board. “This, I believe, concludes the business of the meeting?”
@@ -202,9 +203,8 @@ Jones had noticed it; and, although he did not say so, he had been wondering abo
 “I’m sure you will. And now, to go into greater detail.﻿ ﻿…”
 
 ===Chinese===
-「我相信你摸得清。那么现在，来谈得更细一些。……」
 
----
+「我相信你摸得清。那么现在，来谈得更细一些。……」
 
 ===Original===
 Virgil Samms had to be sure of his facts. More than that, he had to be able to prove them; not merely to the satisfaction of a law-enforcement officer, but beyond any reasonable doubt of the hardest-headed member of a cynical and skeptical jury. Wherefore Jack Kinnison and Mase Northrop took up the thionite trail at the exact point where, each trip, George Olmstead had had to abandon it; in the atmosphere of Cavenda. And fortunately, not too much preparation was required.
@@ -300,7 +300,8 @@ And Jack Kinnison, lounging idly and elegantly in the concourse of Danopolis Spa
 “Hm﻿ ﻿… m﻿ ﻿… m. I don’t know her, either,” Costigan reported, “but both of them are wearing four-inch spy-ray blocks and are probably wired up like Christmas trees. By inference, P-gun proof. I can’t penetrate, of course, but maybe I can get a viewpoint.﻿ ﻿… You’re right, Jack. Nostrils plugged. Anti-thionite, anti-Vee-Two, anti-everything. In fact, antisocial. I’ll spread their pictures around and see if anybody knows either of them.”
 
 ===Chinese===
-「唔……唔……唔。她我也不认识，」科斯蒂根汇报道，「不过她们俩都戴着四英寸的侦察波屏蔽器，而且八成浑身布线，跟圣诞树似的。由此推断，防麻痹枪（P-gun）的配置。我当然穿不透，不过也许能钻个空子看上一眼。……你说对了，杰克。鼻孔堵着呢。抗塞奥尼特，抗维二号（Vee-Two），抗一切。说白了，反社会。我把她们的照片撒出去，看看有没有人认识她们俩中的哪一个。」
+
+「唔……唔……唔。她我也不认识，」科斯蒂根汇报道，「不过她们俩都戴着四英寸的侦察波屏蔽器，而且八成浑身布线，跟圣诞树似的。由此推断，防 P 式手枪的配置。我当然穿不透，不过也许能钻个空子看上一眼。……你说对了，杰克。鼻孔堵着呢。抗塞奥尼特，抗维二号（Vee-Two），抗一切。说白了，反社会。我把她们的照片撒出去，看看有没有人认识她们俩中的哪一个。」
 
 ===Original===
 He did so, and over a hundred of the Patrol’s shrewdest operatives﻿—upon this occasion North America had invaded Eridan in force﻿—studied and thought. No one knew the tall brunette, but﻿—
@@ -504,7 +505,8 @@ Nothing did. The laughing, chattering four came abreast of the portal. The door 
 They did not like to strong-arm women, but speed was their first consideration, with safety a close second; and it is impossible for a man to make speed while carrying a conscious, lithe, strong, heavily-armed woman in such a position that she cannot use fists, feet, teeth, gun or knife. An unconscious woman, on the other hand, can be carried easily and safely enough. Therefore Jack spun his partner around, forced both of her hands into one of his. The free hand flashed upward toward the neck; a hard finger pressed unerringly against a nerve; the girl went limp. The two victims were hustled aboard and the spaceship, surrounded now by full-coverage screen, took off.
 
 ===Chinese===
-他们不喜欢对女人动粗，但速度是第一考量，安全紧随其后；而一个男人若要扛着一个清醒的、矫健的、强壮的、浑身武装的女人，还得把她钳制得拳脚牙齿枪刀一样都使不出来，是无论如何快不起来的。反过来说，一个不省人事的女人，搬运起来倒是够轻松、够安全。于是杰克把他的舞伴一把旋过来，把她的双手并进自己的一只手里。空出的那只手闪电般探向颈侧；一根硬手指分毫不差地压上一条神经；姑娘瘫软了下去。两名受害者被架进飞船，飞船随即张起全覆盖力屏，腾空而起。
+
+他们不喜欢对女人动粗，但速度是第一考量，安全紧随其后；而一个男人若要扛着一个清醒的、矫健的、强壮的、浑身武装的女人，还得把她钳制得拳脚牙齿枪刀一样都使不出来，是无论如何快不起来的。反过来说，一个不省人事的女人，搬运起来倒是够轻松、够安全。于是杰克把他的女伴一把旋过来，把她的双手并进自己的一只手里。空出的那只手闪电般探向颈侧；一根硬手指分毫不差地压上一条神经；姑娘瘫软了下去。两名受害者被架进飞船，飞船随即张起全覆盖力屏，腾空而起。
 
 ===Original===
 Kinnison paid no attention to ship or course; orders had been given long since and would be carried out. Instead, he lowered his burden to the floor, spread her out flat, and sought out and removed item after item of wiring, apparatus, and offensive and defensive armament. He did not undress her﻿—quite﻿—but he made completely certain that the only weapons left to the young lady were those with which Nature had endowed her. And, Northrop having taken care of his alleged cousin with equal thoroughness, the small-arms were sent out and both doors of the room were securely locked.
@@ -648,7 +650,8 @@ Samms was called, and considered the matter for approximately one minute. “You
 “And it ain’t, bub,” Northrop grinned back. “Moderately so, maybe, if they had got us, but not at all so now they can’t. The Lensmen have landed and the situation is well in hand. It is written. Selah.”
 
 ===Chinese===
-「本来就不重要嘛，老兄。」诺斯罗普咧嘴回敬。「要是她们真得了手，或许还算有点重要；可如今她们没戏了，就一点也不重要了。透镜人已然登陆，局势尽在掌控。天命早经写明。西拉。」
+
+「本来就不重要嘛，老兄。」诺斯罗普咧嘴回敬。「要是她们真得了手，或许还算有点重要；可如今她们没戏了，就一点也不重要了。透镜人已然登陆，局势尽在掌控。天命早经写明。细拉。」
 
 ===Original===
 “Check. Let’s wrap it up.” Jack turned to the blonde. “Come on, Hazel. Out. Number Four lifeboat. Do you want to come peaceably or shall I work on your neck again?”

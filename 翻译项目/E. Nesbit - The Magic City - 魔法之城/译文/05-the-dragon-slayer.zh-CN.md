@@ -131,7 +131,7 @@ The loneliness of the place grew more and more unpleasing to Philip. But he went
 
 不过他看见前方矗立着一座粗粝的大建筑，挺像巨石阵（Stonehenge）的。
 
-「真希望我进的是另一座城，城里有人，有士兵，有灵狗，还有椰子。」他暗自想道，「这地方一个人也没有，连露西都不在。」
+「真希望我进的是另一座城，城里有人，有士兵，有灵缇犬，还有椰子。」他暗自想道，「这地方一个人也没有，连露西都不在。」
 
 这地方越来越冷清，越来越让菲利普喜欢不起来。可他还是继续走。往前走总比走回头路讲得通些。
 
@@ -893,13 +893,13 @@ When he came to himself again, Mr. Noah was giving him something nasty to drink
 “You did indeed,” said Mr. Noah; “however you may succeed with the other deeds, you are the hero of this one. And now, if you feel well enough, prepare to receive the reward of Valour and Chivalry.”
 
 ===Chinese===
+---
+
 等他再醒过来，诺亚先生正用一只药剂杯喂他喝一种难喝的东西，佩林先生在给他拍背，所有人都在疯了一样地欢呼，放的焰火比先前更多。他身边卧着那条龙，已没了气息，一动不动。
 
 「哦！」菲利普说，「我真的办到了？」
 
 「你确实办到了，」诺亚先生说，「后面几项功绩成与不成另说，这一项的英雄是你。现在，你要是觉得撑得住，就准备领受勇武与骑士精神的犒赏吧。」
-
-「哦！」菲利普说，眼睛一亮，「我还不知道有犒赏呢。」
 
 ===Original===
 “Oh!” said Philip, brightening, “I didn’t know there was to be a reward.”
@@ -911,13 +911,13 @@ Philip became aware that a figure in a white veil was standing quite near him; r
 “The Princess is yours,” said Mr. Noah, with generous affability.
 
 ===Chinese===
+「哦！」菲利普说，眼睛一亮，「我还不知道有犒赏呢。」
+
 「不过是惯例的那份，」诺亚先生说，「你知道的，公主。」
 
 菲利普这才发觉，一个罩着白面纱的身影就站在离他很近的地方；她脚边散着一截截砍断的绳子。
 
 「这位公主归你了。」诺亚先生说，一副慨然大方的和气模样。
-
-「可我不要她，」菲利普说，又想了想，补上一句，「谢谢。」
 
 ===Original===
 “But I don’t want her,” said Philip, adding by an afterthought, “thank you.”
@@ -929,13 +929,13 @@ Philip became aware that a figure in a white veil was standing quite near him; r
 “That’s not my affair,” said Mr. Noah. “Perhaps you might arrange to board her out while you’re doing your deeds. But at present she is waiting for you to take her by the hand and raise her veil.”
 
 ===Chinese===
+「可我不要她，」菲利普说，又想了想，补上一句，「谢谢。」
+
 「那你早该想到这一层，」诺亚先生说，「你不能立了功就躲犒赏，这可不成体统。带上她。她是你的了。」
 
 「谁想要谁拿去好了，」菲利普绝望地说，「她要是我的，我总可以把她送人吧？您自己也看得出来，我还有那么多功绩要办，哪有工夫伺候公主。」
 
 「那可不归我管，」诺亚先生说，「要不你办事期间，把她寄养在别人家也行。可眼下她正等着你牵她的手，掀起她的面纱呢。」
-
-「非得这样吗？」菲利普苦着脸说，「好吧，豁出去了。」
 
 ===Original===
 “Must I?” said Philip miserably. “Well, here goes.”
@@ -945,6 +945,8 @@ He took a small cold hand in one of his and with the other lifted, very gingerly
 “Why!” cried Philip, between relief and disgust, “it’s only Lucy!”
 
 ===Chinese===
+「非得这样吗？」菲利普苦着脸说，「好吧，豁出去了。」
+
 他一只手握住一只小小的冰凉的手，另一只手小心翼翼地掀起面纱的一角。公主的另一只手把面纱整个拉开——屠龙者和公主面对面了。
 
 「咦！」菲利普喊道，一半是如释重负，一半是大失所望，「不就是露西嘛！」

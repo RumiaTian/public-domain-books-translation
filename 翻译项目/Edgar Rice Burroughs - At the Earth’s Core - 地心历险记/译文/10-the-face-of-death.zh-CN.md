@@ -1,4 +1,4 @@
-## IX The Face of Death / 九 死亡的面孔
+## IX The Face of Death / 死亡的面孔
 
 ===Original===
 I must have fallen asleep from exhaustion. When I awoke I was very hungry, and after busying myself searching for fruit for a while, I set off through the jungle to find the beach. I knew that the island was not so large but that I could easily find the sea if I did but move in a straight line, but there came the difficulty as there was no way in which I could direct my course and hold it, the sun, of course, being always directly above my head, and the trees so thickly set that I could see no distant object which might serve to guide me in a straight line.
@@ -75,7 +75,7 @@ Well, Ja should know his own business, I thought, and so I grasped the spear and
 我跑到崖脚时，看出了雅的用意，可我怀疑这一着是否真能成功。他已经下到离崖底二十英尺的地方，一只手扒着一条小小的岩台，两脚悬悬地踩在从整块岩面长出的小灌木上，把长矛的矛尖垂下来，让它悬在离地约莫六英尺的地方。
 要攀上那根细长的矛杆而不把雅拽下来、不让我们俩一同栽向他正要救我脱离的那种下场，看来全然不可能；跑到矛前，我把这话告诉了雅，说我不能拿他的命冒险来救我自己。
 可他坚持说他知道自己在做什么，自己并没有危险。
-“危险还是你的，”他喊道，“因为除非你比现在快得多，不等你在矛上爬到一半，*西西克*（*sithic*）就会扑上来，把你拖回去——在我站的这个高度以下任何地方，它都能直立起来，轻易够着你。”
+「危险还是你的，」他喊道，「因为除非你比现在快得多，不等你在矛上爬到一半，*西西克*（*sithic*）就会扑上来，把你拖回去——在我站的这个高度以下任何地方，它都能直立起来，轻易够着你。」
 好吧，雅对自己的行当总该内行，我想，于是我抓住长矛，尽快朝那红皮肤人攀上去——尽管我离我的猿猴祖先已隔了这么远的年代。我想，那头脑迟钝的*西西克*——雅这么叫它——突然明白了我们的意图，明白它那顿饭不但加不了倍，反倒很可能整个儿泡汤。
 
 ===Original===

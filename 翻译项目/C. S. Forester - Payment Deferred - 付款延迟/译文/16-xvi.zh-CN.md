@@ -1,5 +1,4 @@
-## XVI
-
+## XVI / XVI
 ===Original===
 Mr. Marble had just finished his preliminary morning’s work when Dr. Atkinson’s *rat-tat-tat* came at the door.
 “How is she this morning?” asked Atkinson as they went up the stairs together.
@@ -8,9 +7,10 @@ They entered the room, where Annie lay in the big gilt bed, with the other gilt 
 “She’s dead!” said Atkinson, moving forward.
 Marble was there before him, standing by the bed with his hands clasped in front of him. It is impossible to say whether he was moved or not; all that he was conscious of at the moment was that his heart was thumping and thudding within him the way it always did nowadays when anything unusual happened. It beat and it beat, and his hands shook with the vibrations.
 ===Chinese===
+
 马布尔先生（Mr. Marble）刚做完清晨的例行杂务，阿特金森医生（Dr. Atkinson）的*笃笃笃*敲门声便到了门口。
 “她今天早上怎么样？”两人一同上楼时，阿特金森问道。
-“我上回陪她的时候，她好像有点蔫。不过我已有好些日子没上她屋里去了。”马布尔说。
+“我上回陪她的时候，她好像有点蔫。不过我已有好一会儿没上她屋里去了。”马布尔说。
 两人进了屋。安妮（Annie）躺在那张镀金大床里，其余的镀金家具在她四周熠熠生辉。她躺卧的姿势自自然然，脸颊上还留着一抹血色。可有什么地方不一样了——阿特金森那双训练有素的眼睛刚一落到她身上，便立刻看了出来。
 “她死了！”阿特金森说着，抢步上前。
 马布尔比他抢先一步到了床边，站在那里，双手交握在身前。他心里究竟有无触动，谁也说不清；此刻他只意识到一件事：自己的心正在胸腔里咚咚狂跳——如今但凡出了什么不寻常的事，它总要这样跳。它一下又一下地跳，他的双手也随着那阵震动抖个不停。
@@ -36,7 +36,8 @@ Marble took it. The note was an order to the boy to fetch a policeman, but Marbl
 So they hanged William Marble for the murder of his wife. It was a simple case. They proved that she had died of cyanide poisoning, and they proved that Marble had cyanide in his possession. Dr. Atkinson swore that Annie Marble would be quite incapable of going into the bathroom to get it for herself. Everything else pointed towards the same end. He would not have a nurse for her, but had insisted on doing everything himself, against the urgent advice of his doctor. Neighbours came flocking in, eager to swear that there had been bad blood between Marble and his wife for a long time, and that they had often heard quarrels and cries. They even found downstairs a number of books on crime, and in one book on medical jurisprudence the page where cyanide poisoning was discussed was much thumbed and dirty, through constant study. And for a motive﻿—well, they found in a drawer a letter from a woman that amply proved a motive. It was a letter that Marble knew nothing about, but no one believed him when he said so. In fact, Marble went down through history as an extraordinarily clumsy murderer.
 And Winnie inherited twelve hundred a year.
 ===Chinese===
-“这个我也要带走，”他说，“麻烦你把这张字条送给外头我车上的那个小伙计，叫他径直回家去取来，行吗？”
+
+“我还得要这个，”他说，“麻烦你把这张字条送给外头我车上的那个小伙计，叫他径直回家去取来，行吗？”
 马布尔接了过来。那张字条是吩咐小伙计去叫一名警察，可马布尔对此毫不知情。
 于是，威廉·马布尔因杀妻罪被送上了绞架。这桩案子再简单不过。他们证明她死于氰化物中毒，又证明马布尔手中持有氰化物。阿特金森医生宣誓作证，说安妮·马布尔绝不可能自己走进浴室去取那东西。其余的一切也都指向同一个结局。他不肯为妻子请看护，不顾自己医生的一再力劝，坚持事事亲自照料。邻居们蜂拥而至，争相宣誓作证，说马布尔夫妇积怨已久，他们常常听见两口子吵嚷哭喊。他们甚至在楼下搜出了好几本犯罪学的书，其中一本论法医学的书里，讲到氰化物中毒的那一页因反复研读而翻得又脏又旧。至于作案动机——喏，他们在抽屉里搜出了一封女人写来的信，动机足足有余了。那封信马布尔毫不知情，可他这么说的时候，没有一个人肯信。事实上，马布尔作为一桩凶案里笨得出奇的凶手，就此留在了历史之中。
 而温妮（Winnie）则继承了每年一千二百英镑的进项。

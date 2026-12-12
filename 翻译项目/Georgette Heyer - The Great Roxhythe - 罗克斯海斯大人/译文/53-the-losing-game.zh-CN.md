@@ -27,9 +27,6 @@ Lady Frances compressed her lips.
 “求夫人恕罪，小人可不敢放您进去。”
 
 弗朗西丝夫人抿紧了嘴唇。
-
----
-
 ===Original===
 
 “I will enter.”
@@ -57,9 +54,6 @@ The footman’s face cleared. He conducted Lady Frances to a great empty room at
 “约翰，他怎么样？”
 
 “身子还好，夫人，只是心口郁结。”
-
----
-
 ===Original===
 
 “He﻿—he does not﻿—seek to﻿—take his life?”
@@ -87,9 +81,6 @@ John read her fear.
 “只怕他不肯见您，夫人。”
 
 “哎，可你替我问问去！告诉他是我，芬妮夫人，求他容我跟他说几句话。”
-
----
-
 ===Original===
 
 John was irresolute.
@@ -117,9 +108,6 @@ When he had gone Lady Frances paced up and down the room, gripping her fingers n
 “小人去问一声，夫人。”
 
 他去后，弗朗西丝夫人在屋里焦躁地踱来踱去，紧张地绞着手指。
-
----
-
 ===Original===
 
 Roxhythe entered quietly. He was dressed all in black; his face was very pale, but his eyes were the same as ever, soft and hard by turns, always inscrutable.
@@ -147,9 +135,6 @@ Frances went to him and took his hands.
 “不，”罗克斯海斯声色不动。“别说这个。”他抽回了手。
 
 “大卫，难道连我——连我这么个始终是你朋友的人——也不能——试着宽慰你么？”
-
----
-
 ===Original===
 
 “I want no pity. You cannot comfort me.”
@@ -177,9 +162,6 @@ Lady Frances was silent. She realized that that impenetrable mask would not be d
 弗朗西丝夫人不言语了。她明白，那副无从窥透的假面不会为她摘下。
 
 “我很难过，大卫。你打算怎么办？”
-
----
-
 ===Original===
 
 “In what way?” asked Roxhythe.
@@ -207,9 +189,6 @@ Roxhythe smiled.
 “怎么会？”她难以置信地问。
 
 “詹姆斯软弱，”罗克斯海斯说。“假以时日，我在他手下能同我从前在——陛下——手下时一样位极人臣。”
-
----
-
 ===Original===
 
 “It would mean truckling to him.”
@@ -237,9 +216,6 @@ Roxhythe smiled.
 “那是一局输定的赌。”她说。
 
 “如今不论我拣哪一局来赌，都是输定的赌局。白厅那边的事，我半点儿也不想沾了。”
-
----
-
 ===Original===
 
 Lady Frances hesitated. Then she turned to him.
@@ -267,9 +243,6 @@ Lady Frances hesitated. Then she turned to him.
 “这个我正等着呢。”
 
 “你有所防备么？”
-
----
-
 ===Original===
 
 “I am still Roxhythe,” said my lord.
@@ -277,9 +250,6 @@ Lady Frances hesitated. Then she turned to him.
 ===Chinese===
 
 “我依然是罗克斯海斯。”爵爷说。
-
----
-
 ===Original===
 
 Hardly a fortnight after the King’s death, my Lord Sunderland waited on Lord Roxhythe at Bevan House. He was conducted to the library, and there Roxhythe joined him, a sombre figure in black and silver.
@@ -307,9 +277,6 @@ Sunderland returned the bow stiffly.
 “勋爵大人，我是为一件不讨人喜欢的差事来的。”
 
 “我就想，总不至于单单是为了看我一眼的乐子。请坐！”
-
----
-
 ===Original===
 
 Sunderland remained on his feet.
@@ -334,12 +301,9 @@ Sunderland’s sharp face crimsoned.
 
 桑德兰那张尖刻的脸涨红了。
 
-“这不是什么好笑的事，勋爵大人！詹姆斯国王深知你卷入蒙茅斯之乱有多深。”
+“这不是什么好笑的事，勋爵大人！詹姆斯国王深知您卷入蒙茅斯之乱有多深。”
 
 “那他怎么不来拿办我？”罗克斯海斯问。
-
----
-
 ===Original===
 
 “He wishes to be lenient. So he advises you to leave the country.”
@@ -367,9 +331,6 @@ Sunderland stared.
 桑德兰瞪目而视。
 
 “您可真冷静得可以，先生！”
-
----
-
 ===Original===
 
 “I see nothing to be hot about.”
@@ -397,9 +358,6 @@ Sunderland sat down.
 “我可以向您担保，有的。”他带着挑衅的神气去迎爵爷那莫测高深的微笑。可那双眼睛却泄露了他的不安。
 
 “这倒非常有意思，”罗克斯海斯说。“您放心，我不会想法儿躲避拿办的。”
-
----
-
 ===Original===
 
 Sunderland fidgeted.
@@ -427,9 +385,6 @@ Sunderland rose.
 桑德兰站起身。
 
 “我听不明白您的话，先生。”
-
----
-
 ===Original===
 
 “Yes?” said Roxhythe, always polite. “A pity.”
@@ -457,9 +412,6 @@ My lady studied herself in a silver-backed hand mirror.
 “那个人危险。”
 
 夫人正对着一柄银柄手镜端详自己。
-
----
-
 ===Original===
 
 “Roxhythe. Have you but just discovered it?”
@@ -487,9 +439,6 @@ The Countess laughed long and low.
 “就为我在奥兰治那头掺和的那一份。遭瘟的家伙，我从来就没信过他！”
 
 “你当初何苦对奥兰治那头的事那么上心。那时机本就不对。你顶好当心着些。爵爷心里明白，自打你为排斥案投了一票，你的地位就已是岌岌可危。”
-
----
-
 ===Original===
 
 Sunderland was plunged in thought.
@@ -517,9 +466,6 @@ Sunderland was plunged in thought.
 “罗克斯海斯可曾影射过这个？”
 
 “兴许有那意思。他守口如瓶。”
-
----
-
 ===Original===
 
 “Then I do not think he has authority,” said the Countess.
@@ -547,9 +493,6 @@ Sunderland was plunged in thought.
 “横竖他都可能毁了我。他起初深得哈利法克斯（Halifax）的信任。”
 
 “他若把那事抖搂出来，自己也就完了。除非人家指控他卷入蒙茅斯之乱，他才会那么做。”
-
----
-
 ===Original===
 
 “In fact, it is a threat.”
@@ -577,9 +520,6 @@ Sunderland was plunged in thought.
 “哼！怎么个有用法？”
 
 “用处多着呢。”夫人款款打了个呵欠。“他若愿意，自能讨好詹姆斯——那位可是忽东忽西、拿不定主意的。有他相助，你缺的那份权势便到手了。”
-
----
-
 ===Original===
 
 “I can gain it myself in time. James will forget the Exclusion. When has Roxhythe ever worked with any man?”
@@ -591,9 +531,6 @@ Sunderland was plunged in thought.
 “迟早我自己挣得来。詹姆斯早晚会把排斥案忘掉。罗克斯海斯几时同谁合手共事过？”
 
 “可如今国王已经死了。”夫人柔声说。
-
----
-
 ===Original===
 
 An invitation came from the Countess of Sunderland to the Marquis of Roxhythe. Would he wait on her at his convenience?
@@ -621,9 +558,6 @@ Whitehall﻿ ﻿… packed with bittersweet memories. Whitehall.﻿ ﻿… T
 还有奥兰治那边……不，凭上天起誓，不行！威廉信不过他。威廉也不要人相助。威廉是条汉子，同他自己一样。一条孤身挺立的汉子。孤身！……好——那又如何？何不借桑德兰之力，把自己重新抬回昔日的高度？回白厅去……有什么不可？都这些年了，难道他如今倒要感伤起来？
 
 白厅……满盛着又苦又甜的记忆。白厅……国王的私室。……不。
-
----
-
 ===Original===
 
 Suddenly he rose. God, why not submit to arrest? Why defend himself? It were an easy way out, after all.﻿ ﻿… Too easy. And they would not arrest him. They dared not.
@@ -651,9 +585,6 @@ His eyes grew less hard. Had Christopher chosen the better part?
 他环顾这间静室。记忆，除了记忆什么也没有。克里斯托弗如今在哪里？倘若克里斯托弗今日还在，坐在他的旧位上……他咬住了嘴唇。克里斯托弗选的是更好的一条路。更好的一条路。……更好的一条路……？
 
 他眼里的硬意淡了下去。克里斯托弗当真选了更好的一条路么？
-
----
-
 ===Original===
 
 “No! *Mordieu*, no!”

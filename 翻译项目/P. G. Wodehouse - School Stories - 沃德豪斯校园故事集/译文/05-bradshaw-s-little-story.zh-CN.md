@@ -108,6 +108,7 @@ It now became plain that he had something up his sleeve. We expressed a unanimou
 Bradshaw, however, was not to be drawn. Much of his success in the paths of crime, both at school and afterwards, was due to his secretive habits. He never permitted accomplices.
 
 ===Chinese===
+
 这下事情清楚了：他袖中另有乾坤。我们一致表达了想知道那是什么的愿望。
 
 「跟哥们儿说说呗。」我说。
@@ -115,8 +116,6 @@ Bradshaw, however, was not to be drawn. Much of his success in the paths of crim
 「快招，布拉德肖，不然我们对你动私刑。」肯德尔补上一句。
 
 然而布拉德肖滴水不漏。他在犯罪之路上——无论在校时还是日后——多有建树，很大程度正得力于这种守口如瓶的习惯。他从不容许有同伙。
-
----
 
 ===Original===
 On the following Wednesday the marks were read out. Out of a possible hundred I had obtained sixty﻿—which pleased me very much indeed﻿—White, fifty-five, Kendal, sixty-one. The unspeakable Bradshaw’s net total was four.
@@ -216,6 +215,7 @@ I said nothing, but it was to me that the wounded one addressed himself.
 “But why was it?” asked Kendal. “That’s what we want to know. What have you been and gone and done?”
 
 ===Chinese===
+
 「你这个十足的蠢驴。」他说，语调里浓缩着怨毒。
 
 「听着，布拉德肖——」我开口抗议。
@@ -225,8 +225,6 @@ I said nothing, but it was to me that the wounded one addressed himself.
 「十二下不算糟。」怀特以品鉴的口吻说，「我最惨也就挨过六下。」
 
 「可到底为什么呀？」肯德尔问，「这才是我们想知道的。你究竟闯了什么祸？」
-
----
 
 ===Original===
 “It’s about that Euripides paper,” said Bradshaw.

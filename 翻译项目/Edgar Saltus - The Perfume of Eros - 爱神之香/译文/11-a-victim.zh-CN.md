@@ -50,9 +50,9 @@ The account, very inexact as such accounts always are, was also highly colored, 
 ===Chinese===
 一旦确确实实认识到这一点，便仿佛有一条蒙眼布从她眼前落下。随即，在她那柔嫩的良知里，她看见了自己——骄傲得可憎，一个没有心的姑娘，而他，毫无疑问，摆脱了她倒是件幸事。
 
-正是在这一觉来的过程中，纳拉甘西特码头（Narragansett Pier）的那场大火发生了。西尔维娅读到了消息。她也读到了那个被她辞退的人所表现的若干英勇事迹。
+正是在这一觉醒来的过程中，纳拉甘西特码头（Narragansett Pier）的那场大火发生了。西尔维娅读到了消息。她也读到了那个被她辞退的人所表现的若干英勇事迹。
 
-那篇报道，正如这类报道向来那样，极不准确，而且渲染得花团锦簇，为了凑篇幅而注的水，远比那点版面所值的多。若非你知根知底，你定会想当然地认为，安南代尔的英勇足可与温泉关的列奥尼达（Leonidas at Thermopylae）比肩，甚至不亚于圣胡安（San Juan）的罗斯福（Roosevelt）。它确实叫你心潮澎湃。
+那篇报道，正如这类报道向来那样，极不准确，而且渲染得花团锦簇，为了凑篇幅而注的水，远比那点版面所值的多。若非你知根知底，你定会想当然地认为，安南代尔的英勇足可与温泉关的列奥尼达（Leonidas at Thermopylae）比肩，甚至不亚于圣胡安的罗斯福（Roosevelt at San Juan）。它确实叫你心潮澎湃。
 
 ===Original===
 It stirred Sylvia. The paper fell from her. But the past returned. At once it seemed to her that it might be mended and the old days renewed. The hero of whom the paper told she knew now that she had wholly loved, and she knew, too, that wholly she still loved him.

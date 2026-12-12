@@ -231,8 +231,9 @@ Inspector Willis gasped. He could scarcely believe his ears. So he had been tric
 Inspector Willis swore bitterly as he lay back on the dusty floor and pillowed his head on his hands. And then while he still fumed and fretted, outraged nature asserted herself and he fell asleep.
 He woke, ravenously hungry, as it was getting dusk, and he did not delay long in letting himself out of the house, regaining the lane, and walking to Ferriby Station. An hour later he was dining at his hotel in Hull.
 ===Chinese===
+
 威利斯探长倒抽了一口气。他简直不敢相信自己的耳朵。原来他到底还是被耍了！尽管他布下了周密的岗哨，尽管他自己一刻不停地守望，他还是被耍了。二百五十件非法的什么玩意儿，就在他和他那班人马的鼻子底下，从货栈运进了蒸馏酒厂。他几乎被怒气和惊愕噎住，又听阿彻继续说道：
-“昨天通话之后，我做了一笔走运的买卖，意外弄到七百，都已藏置妥当。你愿意的话，今晚可以多送两百上来。”
+“昨天通话之后，我做了一笔走运的买卖，意外塞出去了七百。你愿意的话，今晚可以多送两百上来。”
 “好。我会的。”本森答道，通话就此结束。
 威利斯探长仰面躺倒在积尘的地板上，双手枕着头，狠狠地咒骂了一场。而他还在那儿又气又恼，被亏待透了的身体天性却自行做主，他睡着了。
 他醒来时天色将暮，饿得发慌。他没有多耽搁便出了那座房子，回到小路上，步行到费里比车站。一个钟头后，他已在赫尔的旅馆里用晚饭了。

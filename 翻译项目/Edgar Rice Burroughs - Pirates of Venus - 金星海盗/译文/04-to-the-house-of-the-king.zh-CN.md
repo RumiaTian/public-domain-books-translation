@@ -14,8 +14,9 @@ He beckoned me to follow him from the room, but I made signs indicating that I w
 At first, when he realized what I wished to do, he motioned me to leave my clothes where they were and come with him as I was; but eventually he gave in with another of his pleasant smiles. He was a man of fine physique, a little shorter than I; by daylight, I could see that his skin was about that shade of brown that a heavy sun tan imparts to people of my own race; his eyes were dark brown, his hair black. His appearance formed a marked contrast to my light skin, blue eyes, and blond hair.
 
 ===Chinese===
+
 正当我凝视眼前的景象时，身后那扇门响了起来。我转身一看，俘获我的人当中有一个正走进屋来。他用几句我听不懂的话、和一个我看得懂的友善微笑向我致意。我也回他一个微笑，说道：「早安！」
-他招手让我随他出屋，可比划着示意我想先把衣裳穿上。我明知穿着它会又热又不舒服；我也清楚在这里所见的人没有一个穿衣服，可习俗与习惯的禁锢之力竟如此强大，使我对做那件明智之事——只穿条内裤——也踟蹰不前。
+他招手让我随他出屋，可我比划着示意我想先把衣裳穿上。我明知穿着它会又热又不舒服；我也清楚在这里所见的人没有一个穿衣服，可习俗与习惯的禁锢之力竟如此强大，使我对做那件明智之事——只穿条内裤——也踟蹰不前。
 起初，他弄明白我的意图后，示意我把衣服留在原处、就这么跟他走；可终究他还是带着又一个友善的微笑让了步。他体格健美，比我略矮；在日光下，我看清他的肤色大约就是我本族人晒得黝黑时那种棕色；他的眼睛是深棕色的，头发乌黑。他的模样与我浅色的皮肤、蓝色的眼睛、金色的头发形成了鲜明的对照。
 
 ===Original===
@@ -46,9 +47,10 @@ Presently we approached a tree of such enormous diameter that I could scarcely b
 I thought at the time that he called this man Tofar, and such I learned later was his name. He wore a necklace from which depended a metal disc bearing a hieroglyphic in relief; otherwise he was not accoutered differently from his companions. As he and Duran conversed, he appraised me carefully from head to feet. Presently he and Duran passed through the doorway into the interior of the tree, while the others continued to examine me and question Kamlot and Olthar.
 
 ===Chinese===
+
 我们不时被我的俘获者——或者主人（究竟是哪一类我一时还拿不准）——那些好奇的朋友们拦下；可谁也没有加害我或侮辱我，如果说我是他们好奇打量的对象，他们也是我打量的对象。他们当中没有两个人长得一模一样，却个个英俊，年纪显然也都相仿。我没看见老人，也没看见小孩。
 不多时我们走近一棵直径大得惊人的树，我看见它时几乎不敢相信自己的眼睛。它足有五百英尺粗。在栈道上下各一百英尺的范围内，它的树身不见一枝一桠，表面布满门窗，又被一道道宽阔的阳台或回廊环绕。一扇宽阔而雕工繁复的大门前站着一群武装的人，我们在他们面前停下，杜兰与其中一人搭话。
-我当时听他唤那人「托法尔」，后来得知这确是他的名字。他脖子上挂着一串项链，下面垂着一块金属圆牌，上面浮雕着一个象形文字；除此之外，他的装束与同伴并无不同。他与杜兰交谈时，把我从头到脚仔细打量了一番。不多时他和杜兰穿过大门进入树内，其余人则继续打量我，向卡姆洛特和奥尔塔询问。
+我当时听他唤那人「托法尔（Tofar）」，后来得知这确是他的名字。他脖子上挂着一串项链，下面垂着一块金属圆牌，上面浮雕着一个象形文字；除此之外，他的装束与同伴并无不同。他与杜兰交谈时，把我从头到脚仔细打量了一番。不多时他和杜兰穿过大门进入树内，其余人则继续打量我，向卡姆洛特和奥尔塔询问。
 
 ===Original===
 While I waited there, I embraced the opportunity to study the elaborate carvings that surrounded the portal, forming a frame fully five feet wide. The motif appeared historical, and I could easily imagine that the various scenes depicted important events in the life of a dynasty or a nation. The workmanship was exquisite, and it required no stretch of the imagination to believe that each delicately carved face was the portrait of some dead or living celebrity. There was nothing grotesque in the delineation of the various figures, as is so often the case in work of a similar character on earth, and only the borders that framed the whole and separated contiguous plaques were conventional.
@@ -107,7 +109,8 @@ One of the first questions that Danus had asked me when I had acquired a working
 He stepped to a shelf and returned with a large volume, which he opened at a beautifully executed map of Amtor. It showed three concentric circles. Between the two inner circles lay a circular belt designated as Trabol, which means warm country. Here the boundaries of seas, continents, and islands were traced to the edges of the two circles that bounded it, in some places crossing these boundaries as though marking the spots at which venturesome explorers had dared the perils of an unknown and inhospitable land.
 
 ===Chinese===
-「你对——的看法是？」我开口，却不得不说下去。阿姆托语里没有「宇宙」一词，也没有「太阳」「月亮」「星星」「行星」。我们所见那壮丽的苍穹，金星上的居民从未见过——它们被环绕行星的两重巨大云幕永远遮蔽。我重新起头：「你认为阿姆托之外是什么？」我问。
+
+「你对——的看法是？」我开口，却不得不打住。阿姆托语里没有「宇宙」一词，也没有「太阳」「月亮」「星星」「行星」。我们所见那壮丽的苍穹，金星上的居民从未见过——它们被环绕行星的两重巨大云幕永远遮蔽。我重新起头：「你认为阿姆托之外是什么？」我问。
 他走到一个书架前，拿来一卷大开本，翻到一幅绘制精美的阿姆托地图。图上是三个同心圆。两个内圆之间是一片环形地带，标注为特拉博尔（Trabol），意为「温暖的国度」。这里海洋、大陆和岛屿的疆界都画到界定它的两个圆的边上，有些地方还越过了这些疆界，仿佛在标记胆大的探险家冒险闯入那片未知而不宜居之地的所在。
 
 ===Original===
@@ -167,7 +170,8 @@ I nodded my assent.
 I saw that argument was useless and said no more; there is no use arguing with a man who can multiply anything by the square root of minus one.
 
 ===Chinese===
-「等量加等量，其和相等，对吧？因此，特拉博尔的内外两条边界长度相等，而这一点之所以成立，是因为距离相对论是真理。度，是我们的线性计量单位。倘若说离阿姆托中心越远、单位距离便越长，那便是荒谬的；它只是看上去变长了；相对于圆周、相对于离阿姆托中心的距离而言，它恰恰是一样的。
+
+「等于同一个量的两个量彼此相等，对吧？因此，特拉博尔的内外两条边界长度相等，而这一点之所以成立，是因为距离相对论是真理。度，是我们的线性计量单位。倘若说离阿姆托中心越远、单位距离便越长，那便是荒谬的；它只是看上去变长了；相对于圆周、相对于离阿姆托中心的距离而言，它恰恰是一样的。
 「我知道，」他承认，「在地图上它看上去并不一样，实测也显示不一样；但它必然是一样的，因为倘若不然，那么显然，越接近阿姆托中心，圆周便越大，而在最外缘处最小——这显然荒谬得无须反驳。
 「这一看似矛盾之处曾令古人相当困惑，直到约三千年前的伟大科学家克卢法尔（Klufar）阐明了距离相对论，并证明真实的与表观的距离测量可以通过各自乘以负一的平方根来调和。」
 我明白再争下去也是徒劳，便不再多言；跟一个能把任何东西乘以负一的平方根的人争论，是毫无意义的。

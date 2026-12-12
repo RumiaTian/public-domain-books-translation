@@ -46,7 +46,7 @@ One night as Sam lay in his tent dreaming that he had just won the battle of Wat
 
 “到，长官。”
 
-“这儿有一道命令，命你即刻到林子里老哈特堡（Fort Hut）去报到。口令是‘老光荣’（Old Gory）；说出口令，哨兵就会放你出营。快去，立刻向堡里的上校报到。”
+“这儿有一道命令，命你即刻到林子里老哈特堡（Fort Hut）去报到。口令是‘老血旗’（Old Gory，星条旗昵称‘老光荣’Old Glory 的血腥谐仿）；说出口令，哨兵就会放你出营。快去，立刻向堡里的上校报到。”
 
 “出了什么事？”萨姆喊道，“是敌人来进攻吗？”
 
@@ -270,7 +270,7 @@ Sam was untied again and led forward to the middle of the ring, the faithful Smi
 “I should say so. All the generals were ducked in it. Kneel down there and look in. Do you see that round dent in the middle? That’s where General Meriden bumped his head in it. He never did things by halves.”
 
 ===Chinese===
-“天哪，他肚子里衬了铁皮。”桑德斯失声道，他那偏塌的鼻子给他添了一副凶相。“克拉克，你真该查一查他的五脏管道。”
+“天哪，他肚子里衬了铁皮。”桑德斯失声道，他那偏塌的鼻子给他添了一副凶相。“克拉克，当年你要是有他这副下水管道就好了。”
 
 “闭嘴，少管闲事。”克拉克说，“来，让他上水桶。这一味不顶事了。另外那家伙待在原地已经够快活了。”
 

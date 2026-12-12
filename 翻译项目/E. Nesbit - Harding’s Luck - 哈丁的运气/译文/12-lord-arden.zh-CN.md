@@ -30,7 +30,7 @@ Once they went over to Talbot Court, and saw the secret place where Edward Talbo
 
 没有哪个孩子的天性会没完没了地惦念过去或未来。孩子活在当下。迪基住在阿登，爱着它，乐在其中；阿登勋爵还给他买了一匹小马，那条瘸腿便几乎不再是什么拖累。另外两个孩子有一辆驴车，三个人便做出种种有趣的远行来。
 
-有一回他们过河去了塔尔博特府（Talbot Court），见到了那处密藏的地方——三代之前，爱德华·塔尔博特（Edward Talbot）曾把自己偷走阿登家婴儿的供状藏在里面。他们也见到了塔尔博特夫人的画像，她未出嫁时原是位阿登家的小姐。画上她穿一件玫瑰红的织锦袍，配着绿绸衬裙，扑了粉的头发架在大大的垫托上高高挽起；可她的眼睛、她的嘴，分明就是德普特福德的迪基的眼睛。
+有一回他们去了塔尔博特府（Talbot Court），见到了那处密藏的地方——三代之前，爱德华·塔尔博特（Edward Talbot）曾把自己偷走阿登家婴儿的供状藏在里面。他们也见到了塔尔博特夫人的画像，她未出嫁时原是位阿登家的小姐。画上她穿一件玫瑰红的织锦袍，配着绿绸衬裙，扑了粉的头发架在大大的垫托上高高挽起；可她的眼睛、她的嘴，分明就是德普特福德的迪基的眼睛。
 
 ===Original===
 Lady Talbot was very charming to the children, played hide-and-seek with them, and gave them a delightful and varied tea in the yew arbor.
@@ -190,11 +190,11 @@ He paused a moment before he decided to answer her without reserve.
 They got there first. The stream, knowing its own mind better and better as it recognized its old road, reached the Castle, and by dinnertime all the grass round the Castle was under water. By teatime the water in the moat was a foot or more deep, and when they got up next morning the Castle was surrounded by a splendid moat fifty feet wide, and a stream ran from it, in a zigzag way it is true, but still it ran, to the lower arch under the mound, and disappeared there, to run underground into the sea. They enjoyed the moat for one whole day, and then the stream was dammed again and condemned to run underground till next spring, by which time the walls of the Castle would have been examined and concrete laid to their base, lest the water should creep through and sap the foundations.
 
 ===Chinese===
-「我相信迪基*就是*阿登勋爵，」埃尔弗里达开了头；她究竟还会不会接着讲出理由——连莫迪耶斯特瓦普（Mouldiestwarp）讲给迪基听的那整个故事都算上——我说不准；可就在那一刻，洞里响起一阵轰隆奔涌的吼声，一道亮银的闪光掠过山坡上那黑黢黢的豁口。囚禁了许久的光华迸发了出来。溪水一跃而出，漫过干草，左一股右一股，直到细小的波浪拍上他们脚下的小丘——「像沙堆城堡似的」，埃尔弗里达说。水摊开成一面湖，越摊越宽；可是不多时便又聚拢起来，开始往山下爬，在小丘间曲一曲、绕一绕，越流越深。
+「我相信迪基*就是*阿登勋爵，」埃尔弗里达开了头；她究竟还会不会接着讲出理由——连莫迪斯特瓦普（Mouldiestwarp）讲给迪基听的那整个故事都算上——我说不准；可就在那一刻，洞里响起一阵轰隆奔涌的吼声，一道亮银的闪光掠过山坡上那黑黢黢的豁口。囚禁了许久的光华迸发了出来。溪水一跃而出，漫过干草，左一股右一股，直到细小的波浪拍上他们脚下的小丘——「像沙堆城堡似的」，埃尔弗里达说。水摊开成一面湖，越摊越宽；可是不多时便又聚拢起来，开始往山下爬，在小丘间曲一曲、绕一绕，越流越深。
 
 「来，心肝儿，咱们往护城河那儿跑。拼足了劲儿跑，咱们准头一个到，」埃尔弗里达的父亲说。他牵着小女儿的手跑了起来。
 
-果真是他们头一个到。溪水认出了自己的故道，越来越有主见，一路奔到城堡；到吃正饭的时候，城堡四周的草场全都漫在水里了。到喝茶的时候，护城河里的水深了一英尺还多；第二天早晨起身，一座五十英尺宽的堂皇护城河已经把城堡团团围住，还有一道溪水从河里流出去，弯弯曲曲是真的，可到底是在流——流到土丘下那一道较低的拱洞口，消失在那里，往地底下奔海去了。他们痛痛快快玩了护城河一整天；随后溪水又被拦住，判了下去年春天以前都在地底流刑；到那时候，城堡的墙身都将查验过，墙基要铺上混凝土，免得水渗过去，掏空了根基。
+果真是他们头一个到。溪水认出了自己的故道，越来越有主见，一路奔到城堡；到吃正饭的时候，城堡四周的草场全都漫在水里了。到喝茶的时候，护城河里的水深了一英尺还多；第二天早晨起身，一座五十英尺宽的堂皇护城河已经把城堡团团围住，还有一道溪水从河里流出去，弯弯曲曲是真的，可到底是在流——流到土丘下那一道较低的拱洞口，消失在那里，往地底下奔海去了。他们痛痛快快玩了护城河一整天；随后溪水又被拦住，判了到明年春天以前都在地底流淌；到那时候，城堡的墙身都将查验过，墙基要铺上混凝土，免得水渗过去，掏空了根基。
 
 ===Original===
 “It’s going to be a very costly business, it seems,” Elfrida heard her father say to the engineer, “and I don’t know that I ought to do it. But I can’t resist the temptation. I shall have to economize in other directions, that’s all.”
@@ -329,7 +329,7 @@ He was not crying, however, but thinking, thinking, thinking, and trying to find
 
 是他把堂兄妹带到这儿来的——他必须把他们平安带回去。可是怎么带呢？路上一个清静的晚上，比尔教过他怎么解开反绑在背后的手。这会儿他记起了那一课，便动手解起来——只是解得很慢。他一边解，一边想呀想呀。他怎么出去呢？柴棚他是再熟不过的。门很结实，外头上着一根山毛榉的门闩。可这柴棚的顶子，不像城堡其他屋顶那样盖着瓦，也不包着铅，而是苫的草。苫草顶的门道，迪基是懂的。他在梅德韦河（the Medway）边看人给烘花屋（oast-house）苫顶，那不是白看的。两手一得空，他站起来，摸索着去寻那些钉草用的木钉。
 
-忽然他的两手垂落下来。就算出去了，他又上哪儿去找堂兄妹呢？他只会叫叛党发现，关得更严实。他躺倒在地板上，一动不动地躺着。这是绝望。他一身机灵，到此统统算数。他把埃德雷德和埃尔弗里达带进了险境，却再也没法子把他们带回去。是他的怒气引着他去顶撞圆颅党人；为着痛快一时、泄一泄对他们的恨，他把信任他的那两个孩子搭了进去。他在那儿躺了很久很久；就算他掉了几滴泪也不要紧，柴棚里黑得很，谁也看不见他。
+忽然他的两手垂落下来。就算出去了，他又上哪儿去找堂兄妹呢？他只会叫叛党发现，关得更严实。他躺倒在地板上，一动不动地躺着。这是绝望。他一身机灵，到此全算到头了。他把埃德雷德和埃尔弗里达带进了险境，却再也没法子把他们带回去。是他的怒气引着他去顶撞圆颅党人；为着痛快一时、泄一泄对他们的恨，他把信任他的那两个孩子搭了进去。他在那儿躺了很久很久；就算他掉了几滴泪也不要紧，柴棚里黑得很，谁也看不见他。
 
 其实他并没有哭，他是在想，想，想，想找出一条活路，这时候，他听见棚子角落里响起窸窸窣窣轻轻的搔刮。他坐起来听。搔刮声继续着。他屏住了呼吸。会不会有人正设法进来救他？胡说，当然不过是一只耗子。可就在下一刻，一个声音贴着他响起来，惊得他浑身一哆嗦，险些叫出声来。
 
@@ -357,15 +357,15 @@ The three children hugged each other, and then turned to the Mouldiwarp.
 “The old way,” he said; and from the sky above a swan carriage suddenly swooped. “In with you,” said the Mouldiwarp; “swan carriages can take you from one time to another just as well as one place to another. But we don’t often use ’em—’cause why? swans is dat contrary dey won’t go invisible not for no magic, dey won’t. So everybody can see ’em. Still we can’t pick nor choose when it’s danger like dis ’ere. In with you. Be off with you. This is the last you’ll see o’ me. Be off afore the soldiers sees you.”
 
 ===Chinese===
-「待在原地，孩子，待着别动；是我呢——阿登家的老莫迪瓦普（Mouldiwarp）。你是个有胆气的好小子，我对天说，你就是。阿登家数你顶好。一家人里数一数二。」
+「待在原地，孩子，待着别动；是我呢——阿登家的老莫德瓦普（Mouldiwarp）。你是个有胆气的好小子，我对天说，你就是。阿登家数你顶好。一家人里数一数二。」
 
-「哦，莫迪瓦普，亲爱的莫迪瓦普，快救救我！是我领他们闯进来的——帮我把他们平平安安带回去吧。求你，求你，求你！」
+「哦，莫德瓦普，亲爱的莫德瓦普，快救救我！是我领他们闯进来的——帮我把他们平平安安带回去吧。求你，求你，求你！」
 
 「我会的，那还用说——急得乱了方寸可没个道理。像你这样直面过死神的愣小子，犯不上失体统，」那声音说。「我给你掘了一条小地道——掘好了的——就在这个角落里——你猫着腰、贴着地皮摸过来，就能摸着它。你顺着它爬出去，外头保管太平无事。」
 
 迪基朝着声音摸过去；果然，一如那声音说的，地上有一个洞，大小恰够他手脚并用地钻下去。
 
-「我在前头走，」莫迪瓦普说，「你跟着来。没什么可害怕的，阿登勋爵。」
+「我在前头走，」莫德瓦普说，「你跟着来。没什么可害怕的，阿登勋爵。」
 
 「我果真是阿登勋爵吗？」迪基停住问。
 
@@ -373,11 +373,11 @@ The three children hugged each other, and then turned to the Mouldiwarp.
 
 于是迪基手脚并用，钻进那甜软芳香的泥土里鼹鼠掘出的地道，先往下爬，再往前走，然后往上爬——转眼他们已在庭院里了。埃德雷德和埃尔弗里达也在那儿。
 
-三个孩子抱作一团，随后一齐转向莫迪瓦普。
+三个孩子抱作一团，随后一齐转向莫德瓦普。
 
 「我们怎么回家呢？」
 
-「老法子，」他说；话音未落，天上忽然俯冲下一辆天鹅车。「进去吧，」莫迪瓦普说；「天鹅车送你们从一个时代到另一个时代，同从一个地方到另一个地方一样便当。只是我们不大常用它——为什么？天鹅性子忒别扭，任凭你什么魔法，它也不肯隐形，就是不肯。于是谁都能看得见它们。可是像这样的险境，由不得我们挑拣。进去吧。快去吧。这是我最后一回见你们了。趁士兵们还没瞧见，快走。」
+「老法子，」他说；话音未落，天上忽然俯冲下一辆天鹅车。「进去吧，」莫德瓦普说；「天鹅车送你们从一个时代到另一个时代，同从一个地方到另一个地方一样便当。只是我们不大常用它——为什么？天鹅性子忒别扭，任凭你什么魔法，它也不肯隐形，就是不肯。于是谁都能看得见它们。可是像这样的险境，由不得我们挑拣。进去吧。快去吧。这是我最后一回见你们了。趁士兵们还没瞧见，快走。」
 
 ===Original===
 They squeezed into the swan carriage, all three. The white wings spread and the whole equipage rose into the air unseen by anyone but a Roundhead sentinel, who with great presence of mind gave the alarm, and was kicked for his pains, because when the guard turned out there was nothing to be seen.
@@ -399,7 +399,7 @@ He got it, and when he came back Dickie was on his knees by the wall, and he had
 ===Chinese===
 三个人都挤进了天鹅车。白翼一张，整个车驾腾空而起，谁也没有瞧见——只除了一个圆颅党哨兵。那哨兵机灵得很，当即发出警报，却为此白吃了一脚：卫队闻声赶到，天上什么也没有。
 
-天鹅飞得太快，孩子们根本看不见正飞向哪里；后来天鹅扑翅慢了下来，孩子们本该看得见了，却又什么也看不见，因为天已黑透。空气又冷得厉害。可是不多时，前方现出一点光，转眼间他们已在洞里，下了车，落脚的地方不多不少，正是迪基摊开月籽、叮铃（Tinkler）和白图章的那一小块地。
+天鹅飞得太快，孩子们根本看不见正飞向哪里；后来天鹅扑翅慢了下来，孩子们本该看得见了，却又什么也看不见，因为天已黑透。空气又冷得厉害。可是不多时，前方现出一点光，转眼间他们已在洞里，下了车，落脚的地方不多不少，正是迪基摊开月籽、叮铃（Tinkler）和白印章的那一小块地。
 
 天鹅车扇着翅膀，飒飒作响，回身往洞穴深处去了；孩子们尽快往山下走——其实快不了，因为迪基那条可怜的瘸腿。方才用小剑杀了一个克伦威尔部下的那个男孩，是不瘸的。
 
@@ -515,7 +515,7 @@ The cheers went up, given with a good heart.
 ===Chinese===
 那位律师是骑脚踏车来的，这会儿蹬上车，赛跑似的飞驰而去，去叫克利夫维尔（Cliffville）的银行来把宝藏运走，并带上警察来看守，直到宝藏安然进了银行的地下金库。
 
-「我这个人呢，」他临走前说，「胆子比孩子大，心思倒也够缜密，我要求你们：我回来之前，一件也别往外搬；警察没到，谁也别离开进口去守着。」
+「我这个人呢，」他临走前说，「心里还留着几分孩子气，心思倒也够缜密，所以求你们：我回来之前，一件也别往外搬；警察没到，可千万别撤了洞口的守卫。」
 
 于是，宝藏重见天日的那一刻，围着看的，有警察，有银行的经理们，有全体仆人，有全家上下，有比尔一家（the Beales）和特鲁（True），还有半个村子的人——他们听说城堡里出了稀奇事，早已从那扇如今无人把守的大门蜂拥而入。
 

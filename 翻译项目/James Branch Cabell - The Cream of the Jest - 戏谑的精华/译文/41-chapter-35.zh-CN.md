@@ -148,10 +148,6 @@ And we obeyed her, and﻿—somehow﻿—got to talking of the recent thundersto
 
 于是我们依了她，随后——不知怎么一来——就谈起近来的几场雷雨，谈起收干草，以及诸如此类的话题。
 
----
-
-			
-
 ===Original===
 
 Yes, it was much the usual sort of late-afternoon call customarily exchanged by country neighbors. I remember Moira’s yawning as she closed the cellarette, and her wondering how Mrs. Kennaston could keep on rouging and powdering at her age, and why Kennaston never had anything in particular to say for himself?

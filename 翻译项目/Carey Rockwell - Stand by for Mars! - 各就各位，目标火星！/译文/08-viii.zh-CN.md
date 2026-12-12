@@ -44,8 +44,9 @@ On the forty-second floor of the dormitory building, two thirds of the newly for
 The curly-haired cadet felt his big friend weaken and he pressed his advantage.
 
 ===Chinese===
+
 “阿斯特罗，你这是没动脑子，”汤姆争辩道，“那在你的档案上该怎么写？往后每次要飞深空，他们都会抽出你的档案，看看你在压力下怎么跟别人协作。等他们瞧见你申请过调离小队，得，那就全完了！”
-“是——是——我知道——档案上会写『性格不合』——可是说真的，汤姆——”
+“是——是——我知道——档案上会写‘性格不合’——可是说真的，汤姆——”
 卷发学员觉出大个子朋友口气松了，便趁势进逼。
 
 ===Original===

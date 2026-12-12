@@ -786,7 +786,7 @@ The others piled the things they were carrying with Little Fuzzy’s steel weapo
 
 “原来你是为这个才跑掉、害杰克爸爸担心的？你是想让全家都搬过来！”
 
-其余几只把随身带来的东西跟小毛绒的钢凿放在一起，迟疑着凑上前来。他跟它们说话，小毛绒也跟它们说——至少听着像那么回事——最后有一只走过来，摸了摸他的衬衫，又踮脚拽了拽他的胡子。很快它们全都爬到了他身上，连抱着幼崽的雌毛绒也不例外。那小家伙小得能坐在他掌心上，可一转眼它已经爬上他的肩膀，接着就坐到了他头顶上。
+其余几只把随身带来的东西跟小毛绒的钢制武器放在一起，迟疑着凑上前来。他跟它们说话，小毛绒也跟它们说——至少听着像那么回事——最后有一只走过来，摸了摸他的衬衫，又踮脚拽了拽他的胡子。很快它们全都爬到了他身上，连抱着幼崽的雌毛绒也不例外。那小家伙小得能坐在他掌心上，可一转眼它已经爬上他的肩膀，接着就坐到了他头顶上。
 
 ===Original===
 “You people want dinner?” he asked.
@@ -1190,7 +1190,7 @@ Mamma and Baby and Ko-Ko came in, seemed to approve what was on the screen and s
 ===Chinese===
 小毛绒、迈克和米琪从厨房溜达进来。小毛绒跳上扶手椅，打开观影屏。它拨弄着选择器，调到了大黑水的焚林画面。迈克和米琪欢喜得尖叫，像两个看恐怖片的小孩。它们如今已经明白，屏幕里的东西出不来伤人。
 
-“它们几个要是到这儿来看看小毛绒们，你不介意吧？”
+“他们俩要是到这儿来看看小毛绒们，你不介意吧？”
 
 “嗐，小毛绒们求之不得。它们喜欢客人。”
 
@@ -1232,7 +1232,7 @@ They shook their own hands at one another in the ancient Terran-Chinese gesture 
 
 “小毛绒的一个家庭小组，”雷恩斯福德说。“成年雄性、成年雌性、幼年雄性。”他把小宝贝抱下来，放回毛绒妈妈怀里。“种名*Fuzzy fuzzy holloway zarathustra*。我左手边这位是杰克·霍洛韦，太阳石采掘人，最初的发现者。杰克，这位是胡安·希门尼斯。”
 
-两人隔着屏幕互相朝对方挥了挥自己的手，用的是通讯屏上通行的特兰—中华古老手势，彼此问候「幸会」——希门尼斯那边颇有些心不在焉。他的眼睛离不开小毛绒们。
+两人隔着屏幕互相朝对方拱了拱手，用的是通讯屏上通行的特兰—中华古老礼节，彼此问候「幸会」——希门尼斯那边颇有些心不在焉。他的眼睛离不开小毛绒们。
 
 “它们打哪儿来？”他想知道。“确定是本地原产吗？”
 
@@ -1800,7 +1800,7 @@ Before anybody could stop him, the communication screen got itself into an uproa
 
 “晚上好；我是霍洛韦。”
 
-“哦，霍洛韦先生，晚上好。”来电者朝他挥了挥自己的手，绽出一个晃眼的微笑。“我是伦纳德·凯洛格，公司科学部部长。我刚听了您录的那盘——小毛绒的带子。”他垂下眼看地板。“这些就是其中几只动物吗？”
+“哦，霍洛韦先生，晚上好。”来电者朝他拱了拱手，绽出一个晃眼的微笑。“我是伦纳德·凯洛格，公司科学部部长。我刚听了您录的那盘——小毛绒的带子。”他垂下眼看地板。“这些就是其中几只动物吗？”
 
 ===Original===
 “These are the Fuzzies.” He hoped it sounded like the correction it was intended to be. “Dr. Bennett Rainsford’s here with me now, and so are Dr. Jimenez, Dr. van Riebeek and Dr. Ortheris.” Out of the corner of his eye he could see Jimenez squirming as though afflicted with ants, van Riebeek getting his poker face battened down and Ben Rainsford suppressing a grin. “Some of us are out of screen range, and I’m sure you’ll want to ask a lot of questions. Pardon us a moment, while we close in.”
@@ -1832,7 +1832,7 @@ Kellogg gave a musically blithe laugh, showing even more dental equipment.
 “I hope not,” Ben Rainsford said, not too pleasantly. “I vouched for Mr. Holloway’s statements, if you’ll recall.”
 
 ===Chinese===
-“是，霍洛韦先生。”凯洛格的笑容一分钟比一分钟机械。他很难把眼睛从小宝贝身上挪开。“我必须说，这些生物被称具有的那种高级智能，实在让我惊叹。”
+“是，霍洛韦先生。”凯洛格的笑容一分钟比一分钟机械。他很难把眼睛从小宝贝身上挪开。“我必须说，这些生物据称具有的那种高级智能，实在让我惊叹。”
 
 “你还想看看我这牛皮吹得多大。我不怪你；起初连我自己都不信。”
 
@@ -1986,7 +1986,7 @@ The recorded voice ceased; for a moment the record player hummed voicelessly. Lo
 “Well, I knew Jack Holloway thirty years ago, on Fenris, when I was just an ensign. He must be past seventy now,” he parenthesized. “If he says he saw anything, I’ll believe it. And Bennett Rainsford’s absolutely reliable, of course.”
 
 ===Chinese===
-录音停了；有一阵，唱机空响着嗡嗡声。寂静中显得响亮的一声双响，光电管动作起来，穹顶一侧的遮阳板开启一块，对面一侧的合上一块。太空准将（Space Commodore）亚历克斯·内皮尔（Alex Napier）从公文桌上抬起眼，望向薛西斯棱角嶙峋的荒凉地貌，望向近得失礼的地平线之外那片无气太空的黑。然后他拿起烟斗，把斗磕进了烟灰缸。谁也没说话。他开始往斗钵里装烟丝。
+录音停了；有一阵，唱机空响着嗡嗡声。寂静中显得响亮的一声双响，光电管动作起来，穹顶一侧的遮阳板开启一块，对面一侧的合上一块。太空准将（Space Commodore）亚历克斯·内皮尔（Alex Napier）从公文桌上抬起眼，望向薛西斯棱角嶙峋的荒凉地貌，望向近得令人不安的地平线之外那片无气太空的黑。然后他拿起烟斗，把斗磕进了烟灰缸。谁也没说话。他开始往斗钵里装烟丝。
 
 “怎么样，各位？”他请大家发表意见。
 
@@ -2176,7 +2176,7 @@ He started to tell them about some of the things the Fuzzies did. He was still t
 ---
 
 ===Chinese===
-两位姑娘得了名字：金凤花（Goldilocks）和灰姑娘（Cinderella）。午饭做好时，它们全在客厅里，观影屏开着；午饭后，全体进卧室，在杰克爸爸床上睡午觉。他一下午都在冲洗胶片，赫德和鲁思则整理前一天的笔记，合作撰写收养实录。傍晚时分完工，小毛绒们出屋，撒欢、猎虾。
+两位姑娘得了名字：金凤花（Goldilocks）和辛德瑞拉（Cinderella）。午饭做好时，它们全在客厅里，观影屏开着；午饭后，全体进卧室，在杰克爸爸床上睡午觉。他一下午都在冲洗胶片，赫德和鲁思则整理前一天的笔记，合作撰写收养实录。傍晚时分完工，小毛绒们出屋，撒欢、猎虾。
 
 人类谁都没听见，小毛绒们先听见了飞行车，全体跑过去爬上厨房门边的长凳。是治安队的巡逻车；车落了地，两名队员跳下来，说他们是顺路来看看小毛绒的。新来的这几只是打哪儿来的？等杰克一说，两人对视了一眼。
 
@@ -2192,7 +2192,7 @@ He started to tell them about some of the things the Fuzzies did. He was still t
 
 “明天我们最好也开车上去一趟，”一名队员说。“本，你们具体在哪儿看见的？”
 
-“我在地图上指给你们看。”随即他看见了金凤花和灰姑娘。“嘿！你们俩打哪儿来的？这一带我从没见过你们。”
+“我在地图上指给你们看。”随即他看见了金凤花和辛德瑞拉。“嘿！你们俩打哪儿来的？这一带我从没见过你们。”
 
 ---
 
@@ -2228,7 +2228,7 @@ They ate outside on the picnic table, with the Fuzzies watching them interestedl
 “Now, please don’t misunderstand me,” Kellogg reiterated. “I don’t doubt Mr. Holloway’s statements. I was just thinking of how they would be received on Terra.”
 
 ===Chinese===
-晚饭在屋外野餐桌上吃，小毛绒们看得津津有味。凯洛格和马林小心翼翼地避开谈论它们。直到暮色降临、小毛绒们把球搬进屋、众人都聚到客厅，凯洛格才摆出会议主席的做派，把话头引上正题。有好一阵，他不给别人任何插话的机会，滔滔不绝地颂扬小毛绒们是怎样重大的发现。小毛绒们自己懒得理他，动手拆卸那座棍球建筑。金凤花和灰姑娘先看了一阵，随即加入帮忙。
+晚饭在屋外野餐桌上吃，小毛绒们看得津津有味。凯洛格和马林小心翼翼地避开谈论它们。直到暮色降临、小毛绒们把球搬进屋、众人都聚到客厅，凯洛格才摆出会议主席的做派，把话头引上正题。有好一阵，他不给别人任何插话的机会，滔滔不绝地颂扬小毛绒们是怎样重大的发现。小毛绒们自己懒得理他，动手拆卸那座棍球建筑。金凤花和辛德瑞拉先看了一阵，随即加入帮忙。
 
 “遗憾的是，”凯洛格接着说，“我们的资料，太多是以霍洛韦先生的一面之词的形式存在。请注意，请千万别误会。我个人对霍洛韦先生在带子里的每一句话，一瞬都没有怀疑过；但诸位必须理解，专业科学家最不愿意采信的，就是——恕我直言——他们心目中非合格观察者的无佐证报告。”
 
@@ -2256,7 +2256,7 @@ He pulled down the screen in front of the gunrack, got the film and loaded his p
 
 “冲洗出不少了。就差今天下午林子里拍的。现在就能放。”
 
-他拉下枪架前的幕布，取出胶片，装好放映机。刚动工新一座棍球建筑的小毛绒们，灯一灭很光火；等屏幕上出现小毛绒拿木凿挖卫生坑的画面，又全都狂喜。小毛绒本尊尤其激动；它就算没认出自己，也认出了那把凿子。接下来是小毛绒宰陆虾、吃陆虾的画面，小毛绒从螺栓上拧下螺母又拧回去的画面，还有其余几位来家之后狩猎和嬉戏的画面。最后，是收养金凤花和灰姑娘的那卷。
+他拉下枪架前的幕布，取出胶片，装好放映机。刚动工新一座棍球建筑的小毛绒们，灯一灭很光火；等屏幕上出现小毛绒拿木凿挖卫生坑的画面，又全都狂喜。小毛绒本尊尤其激动；它就算没认出自己，也认出了那把凿子。接下来是小毛绒宰陆虾、吃陆虾的画面，小毛绒从螺栓上拧下螺母又拧回去的画面，还有其余几位来家之后狩猎和嬉戏的画面。最后，是收养金凤花和辛德瑞拉的那卷。
 
 ===Original===
 “What Juan and I got this afternoon, up in the woods, isn’t so good, I’m afraid,” Rainsford said when the show was over and the lights were on again. “Mostly it’s rear views disappearing into the brush. It was very hard to get close to them in the jeep. Their hearing is remarkably acute. But I’m sure the pictures we took this afternoon will show the things they were carrying—wooden prawn-killers like the two that were traded from the new ones in that last film.”
@@ -2330,7 +2330,7 @@ He sat down on the floor, and was putting sticks and balls together when Ben bro
 “Hell, I didn’t know it was loaded, either.” He rose and took his coffee cup, blowing on it to cool it. “What do you think Kellogg’s up to, anyhow? That whole act he’s been putting on since he came here is phony as a nine-sol bill.”
 
 ===Chinese===
-杰克和雷恩斯福德回到自己营地，只见小毛绒们晚饭已毕，正在客厅里用分子模型的球和棍，开工一件新构建——他想不出别的名字。金凤花撇下同伴，拿着两个拼在一起的球走过来，一只手举给它看，另一只手拽他的裤腿。
+杰克和雷恩斯福德回到自己营地，只见小毛绒们晚饭已毕，正在客厅里用分子模型的球和棍，开工一件新构建——他想不出别的名字。金凤花撇下同伴，拿着两个拼在一起的球走过来，一只手举给他看，另一只手拽他的裤腿。
 
 “看见了看见了。很漂亮，”他对她说。
 
@@ -2430,11 +2430,11 @@ The airjeeps returned in the middle of the afternoon, first Mallin’s, and then
 ===Chinese===
 两辆飞行吉普下午三点来钟先后回来，先是马林的，后是凯洛格的。人都进了屋。一小时后，一辆治安队飞行车降落在凯洛格营地前。乔治·伦特和艾哈迈德·卡德拉下了车。凯洛格出来交谈了几句，领他们进了主起居屋。半小时后，中尉和队员出来，把车升空挪过小溪，降到草坪上。小毛绒们跑上去迎接——多半以为又有哨子——跟着他们进了客厅。伦特和卡德拉摘了贝雷帽，却没有解枪带的意思。
 
-“你的包裹顺利发出去了，本，”伦特说。他坐下，把金凤花抱上膝头；灰姑娘立刻也跳了上来。“杰克，对面那伙人到底在搞什么名堂？”
+“你的包裹顺利发出去了，本，”伦特说。他坐下，把金凤花抱上膝头；辛德瑞拉立刻也跳了上来。“杰克，对面那伙人到底在搞什么名堂？”
 
 “这你们也听说了？”
 
-“那味道顺风一英里都闻得见。头一条，那个博尔希。真想弄到他的指纹；我打赌所里有存档。而且那伙人整个在藏一件事，藏的还是件他们怕的东西，跟衣柜里藏了具尸体似的。我们在那边的时候，话全让凯洛格说了；谁想插嘴，立刻被堵回去。凯洛格不喜欢你，杰克，也不喜欢本，也不喜欢小毛绒们。最不喜欢的是小毛绒们。”
+“那味道逆风一英里都闻得见。头一条，那个博尔希。真想弄到他的指纹；我打赌所里有存档。而且那伙人整个在藏一件事，藏的还是件他们怕的东西，跟衣柜里藏了具尸体似的。我们在那边的时候，话全让凯洛格说了；谁想插嘴，立刻被堵回去。凯洛格不喜欢你，杰克，也不喜欢本，也不喜欢小毛绒们。最不喜欢的是小毛绒们。”
 
 ===Original===
 “Well, I told you what I thought this morning,” Rainsford said. “They don’t want outsiders discovering things on this planet. It wouldn’t make them look good to the home office on Terra. Remember, it was some non-Company people who discovered the first sunstones, back in ’Forty-eight.”
@@ -2450,9 +2450,9 @@ Kellogg didn’t want the Fuzzies to be sapient beings. If they weren’t they�
 
 乔治·伦特一副若有所思的样子。搁在他脸上，就是怒容。
 
-“我看不止于此，本。我们跟他谈的时候，你和杰克发现了小毛绒这事，他承认得爽快得很。听他那口气，它们压根不值当发现。他还问了你不少怪问题，杰克。就是我要核查某人精神能力时会问的那种问题。”怒容此刻成了真怒。“老天作证，真想有个由头审他一回——用测真仪（veridicator）！”
+“我看不是这么回事，本。我们跟他谈的时候，你和杰克发现了小毛绒这事，他承认得爽快得很。听他那口气，它们压根不值当发现。他还问了你不少怪问题，杰克。就是我要核查某人精神能力时会问的那种问题。”怒容此刻成了真怒。“老天作证，真想有个由头审他一回——用测真仪（veridicator）！”
 
-凯洛格不想让小毛绒们成为智慧生命。若不是，它们就……是毛皮兽。杰克想起特兰或巴尔德哪个脑满肠肥的社交贵妇，把小毛绒、毛绒妈妈、迈克、米琪、科科、灰姑娘和金凤花的皮，裹在她那身肥膘上。他只觉得恶心。
+凯洛格不想让小毛绒们成为智慧生命。若不是，它们就……是毛皮兽。杰克想起特兰或巴尔德哪个脑满肠肥的社交贵妇，把小毛绒、毛绒妈妈、迈克、米琪、科科、辛德瑞拉和金凤花的皮，裹在她那身肥膘上。他只觉得恶心。
 
 ## VII / VII
 
@@ -2684,7 +2684,7 @@ He punched out a combination on the communication screen. It lighted and opened 
 
 “嗨，杰克。家里都好？”他问。“哪天晚上我上去看看它们。”
 
-“现在就能看几只。”科科、金凤花和灰姑娘正从卧室那边的过道出来；他把它们拢起来放上桌。警士看得入迷。随即他准是注意到杰克和赫德在屋里都带着枪。他的眼睛微微眯起来。
+“现在就能看几只。”科科、金凤花和辛德瑞拉正从卧室那边的过道出来；他把它们拢起来放上桌。警士看得入迷。随即他准是注意到杰克和赫德在屋里都带着枪。他的眼睛微微眯起来。
 
 “遇上麻烦了，杰克？”他问。
 
@@ -2768,7 +2768,7 @@ He blanked the screen while Kellogg was trying to tell him that it was all a mis
 
 “你不能这样下逐客令。嗐，当初是你准许我们——”
 
-“许可作废。我已经打了电话给红丘的迈克·亨嫩（Mike Hennen）；他的驳船这就回来拉他运来的东西。伦特中尉也会带两名队员过来。他们到的时候，我指望你们的私人杂物已经装上你们的飞行艇。”
+“许可作废。我已经打了电话给红丘的迈克·亨嫩（Mike Hennen）；他的驳船这就回来拉他运来的东西。伦特中尉也会派两名队员过来。他们到的时候，我指望你们的私人杂物已经装上你们的飞行艇。”
 
 凯洛格还想解释这全是误会，他关掉了屏幕。
 
@@ -3042,9 +3042,9 @@ Then, when the cairn was finished, he replaced it, drew his pistol and checked t
 “That does it, Jack,” he said. “I am now going to arrest Leonard Kellogg for the murder of a sapient being.”
 
 ===Chinese===
-小毛绒们正在起身，把砍挖铲滑插到金凤花遗体的下面，用钢柄把它抬起来。灰姑娘拾起她姐妹的武器，拿着跟在后面，本·雷恩斯福德的镜头对准了这一幕；其余的抬着遗体，走向林中空地远离营地的那一角。雷恩斯福德紧紧跟在后面，时而停下拍摄，时而赶步跟上。
+小毛绒们正在起身，把砍挖铲滑插到金凤花遗体的下面，用钢柄把它抬起来。辛德瑞拉拾起她姐妹的武器，拿着跟在后面，本·雷恩斯福德的镜头对准了这一幕；其余的抬着遗体，走向林中空地远离营地的那一角。雷恩斯福德紧紧跟在后面，时而停下拍摄，时而赶步跟上。
 
-他们把遗体放下。迈克、米琪和灰姑娘开始挖坑；其余的散开去找石头。乔治·伦特走到他们身后，摘下贝雷帽，双手捧着站在那里；当草裹的遗体被放进小小的墓穴、覆上泥土时，他低下了头。
+他们把遗体放下。迈克、米琪和辛德瑞拉开始挖坑；其余的散开去找石头。乔治·伦特走到他们身后，摘下贝雷帽，双手捧着站在那里；当草裹的遗体被放进小小的墓穴、覆上泥土时，他低下了头。
 
 然后，石冢垒成，他把帽子戴了回去，拔出手枪，检查了弹膛。
 
@@ -3096,7 +3096,7 @@ Leslie Coombes, the Company’s top attorney, had come out from Mallorysport in 
 
 “你最好还是愁一愁，杰克，”雷恩斯福德说。“预审听证会上跟咱们对阵的那路人马，你是亲眼见过的。”
 
-莱斯利·库姆斯，公司的首席律师，乘一艘定级 6 马赫的游艇从马洛里斯波特赶来，一路上准是把船逼到了极限。跟他同来的——几乎是拿皮带拴着牵来的——是殖民地总检察长穆罕默德·奥布莱恩，此人兼任首席检察官。他们俩都曾力主把整桩事一笔勾销——霍洛韦按正当防卫销案，凯洛格按猎杀无保护野兽销案。此计不成，两人又明目张胆地串通起来，阻挠任何有关小毛绒们的证据入场。说到底，这不过是个控告庭；伦特中尉身为警务裁判官，权限小得很。
+莱斯利·库姆斯，公司的首席律师，乘一艘定级 6 马赫的游艇从马洛里斯波特赶来，一路上准是把船逼到了极限。跟他同来的——几乎是拿皮带拴着牵来的——是殖民地总检察长穆罕默德·阿里·奥布莱恩，此人兼任首席检察官。他们俩都曾力主把整桩事一笔勾销——霍洛韦按正当防卫销案，凯洛格按猎杀无保护野兽销案。此计不成，两人又明目张胆地串通起来，阻挠任何有关小毛绒们的证据入场。说到底，这不过是个控告庭；伦特中尉身为警务裁判官，权限小得很。
 
 “他们捞到了多少，你是看见了的，不是吗？”
 
@@ -3148,7 +3148,7 @@ Leslie Coombes, the Company’s top attorney, had come out from Mallorysport in 
 ===Chinese===
 “我会提，而且绝不含糊。殖民地的杀人法你们都清楚。凡有人在实施重罪的过程中被杀，对任何人都不得以任何程度提起控诉。我将主张：伦纳德·凯洛格当时正在谋杀一个智慧生命；杰克·霍洛韦出手阻止，行为合法；而库尔特·博尔希（Kurt Borch）企图救援凯洛格时，他本人即已构成重罪；因此，任何针对杰克·霍洛韦的控诉均属非法。要让这个主张站得住，我就得说上许许多多的话，拿出大量证词，统统关于小毛绒们的智慧。”
 
-“那就非得是专家证词不可了，”雷恩斯福德说。心理学家的证词。这颗行星上仅有的几位心理学家都受雇于特许佐拉图斯特拉公司，这一点想必你是知道的。他喝干杯中剩下的海波酒，看看杯底的碎冰，起身再去调一杯。“换了我，也会跟你一样干，杰克。可我还是希望这一切从没发生过。”
+“那就非得是专家证词不可了，”雷恩斯福德说。“心理学家的证词。这颗行星上仅有的几位心理学家都受雇于特许佐拉图斯特拉公司，这一点想必你是知道的。”他喝干杯中剩下的海波酒，看看杯底的碎冰，起身再去调一杯。“换了我，也会跟你一样干，杰克。可我还是希望这一切从没发生过。”
 
 “嘿！”毛绒妈妈被这声惊呼吓了一跳，抬起头来。“你说维克托·格雷戈这会儿正盼着什么？”
 
@@ -3573,7 +3573,7 @@ Gus wanted to busy him with something, so he wouldn’t have to watch what was g
 
 “法院命令，没错，首席大法官签署的。”他把它递了回去。“小毛绒们他们是非带走不可的，就这么回事。不过，那道命令要收好，还要让他们给你一张签字按拇指印的收据。现在就打一张给他们，杰克。”
 
-格斯想拿点事占住他的手，好让他不必眼看眼前这一幕。两个副官中矮小的那个已经把腋下那捆东西放开了——是几只帆布袋。他在打字机前坐下，把耳朵对屋里的声响关了起来，敲出那张收据：逐一写明小毛绒们的名字和相貌特征，并注明他们个个健康、没有损伤。有一只想爬上他的膝头，慌得咿克咿克直叫；它攥住他的衬衫，还是被一把拽走了。他打完字的时候，闯进来的人还没忙完他们的活。已经有三只小毛绒装进了袋子。卡德拉正在捉辛德瑞拉（Cinderella）。科科和小毛绒朝外墙上的小门奔去，伦特却用脚跟抵住门，把它关得死死的；他们见状，双双一头扎进被褥里刨了起来。第三名治安兵和矮个副官把他们拖出来，塞进了袋子。
+格斯想拿点事占住他的手，好让他不必眼看眼前这一幕。两个副官中矮小的那个已经把腋下那捆东西放开了——是几只帆布袋。他在打字机前坐下，把耳朵对屋里的声响关了起来，敲出那张收据：逐一写明小毛绒们的名字和相貌特征，并注明他们个个健康、没有损伤。有一只想爬上他的膝头，慌得咿克咿克直叫；它攥住他的衬衫，还是被一把拽走了。他打完字的时候，闯进来的人还没忙完他们的活。已经有三只小毛绒装进了袋子。卡德拉正在捉辛德瑞拉。科科和小毛绒朝外墙上的小门奔去，伦特却用脚跟抵住门，把它关得死死的；他们见状，双双一头扎进被褥里刨了起来。第三名治安兵和矮个副官把他们拖出来，塞进了袋子。
 
 ===Original===
 He got to his feet, still stunned and only half comprehending, and took the receipt out of the typewriter. There was an argument about it; Lunt told the deputies to sign it or get the hell out without the Fuzzies. They signed, inked their thumbs and printed after their signatures. Jack gave the paper to Gus, trying not to look at the six bulging, writhing sacks, or hear the frightened little sounds.
@@ -3585,7 +3585,7 @@ He got to his feet, still stunned and only half comprehending, and took the rece
 “Their bedding. Some of their toys.”
 
 ===Chinese===
-他站起身，仍旧懵着，只明白了一半，把收据从打字机里抽了出来。为这张纸还起了一场争执；伦特对两个副官说，要么签字，要么滚蛋，小毛绒一只也别想带走。他们签了名，蘸了印泥按上拇指印，又在签名后面补了印刷体。杰克把纸交给格斯，竭力不去看那六只鼓胀扭动的袋子，不去听那些受惊的小声音。
+他站起身，仍旧懵着，只明白了一半，把收据从打字机里抽了出来。为这张纸还起了一场争执；伦特对两个副官说，要么签字，要么滚蛋，小毛绒一只也别想带走。他们签了名，拇指蘸了印泥，在签名后面按上了指纹。杰克把纸交给格斯，竭力不去看那六只鼓胀扭动的袋子，不去听那些受惊的小声音。
 
 “乔治，总得让他们带点自己的东西吧？”他问。
 
@@ -3688,7 +3688,7 @@ The judge looked at the two papers. “As you know, Miss Ugatori took prints of 
 “And, your Honor,” Brannhard leaped into the breach, “it cannot be denied that these Fuzzies have suffered a most outrageous wrong! Picture them—no, picture innocent and artless children, for that is what these Fuzzies are, happy trusting little children, who, until then, had known only kindness and affection—rudely kidnapped, stuffed into sacks by brutal and callous men—”
 
 ===Chinese===
-法官看了看那两份文件。“你们知道的，你们打电话预约的时候，乌加托里小姐就把它们的拷贝拍给了我。我都看过了。可是请相信，布兰哈特先生，这道令状的原件，我还是头一回见到。你们知道这类文件都是预先空着内容签好名的。这个做法省下了大量的时间和精力，而直到如今，它们只在没有疑问——我或任何一位法官都会批准——的场合动用过。而这一案，疑问本该是明摆着的，因为假如我见过这道令状，我绝不会签字。”他转向已经坐立不安的首席检察官。“奥布莱恩先生，”他说，“智慧生命是不能当证物扣押的——总不能像改烙印案子里扣押一头草原兽牛犊那样。这些小毛绒们的智慧尚在审理之中（*sub judice*），这一事实本身，就包含着“智慧有可能成立”的推定。而您心里完全清楚，只要存在无辜者可能蒙受冤屈的可能，法院就不得采取任何行动。”
+法官看了看那两份文件。“你们知道的，你们打电话预约的时候，乌加托里小姐就把它们的拷贝拍给了我。我都看过了。可是请相信，布兰哈特先生，这道令状的原件，我还是头一回见到。你们知道这类文件都是预先空着内容签好名的。这个做法省下了大量的时间和精力，而直到如今，它们只在没有疑问——我或任何一位法官都会批准——的场合动用过。而这一案，疑问本该是明摆着的，因为假如我见过这道令状，我绝不会签字。”他转向已经坐立不安的首席检察官。“奥布莱恩先生，”他说，“智慧生命是不能当证物扣押的——总不能像改烙印案子里扣押一头草原兽牛犊那样。这些小毛绒们的智慧尚在审理之中（*sub judice*），这一事实本身，就包含着‘智慧有可能成立’的推定。而您心里完全清楚，只要存在无辜者可能蒙受冤屈的可能，法院就不得采取任何行动。”
 
 “而且，法官大人，”布兰哈特立刻乘虚而入，“无可否认，这些小毛绒们已经蒙受了最骇人的冤屈！请想象他们——不，请想象天真无邪的孩子们，因为这些小毛绒们正是孩子，是快活、信任人的小孩子，在那之前，他们认识的只有仁慈和疼爱——却遭到粗暴的绑架，被凶横冷漠的汉子塞进袋子——”
 
@@ -3774,7 +3774,7 @@ Pendarvis cursed blasphemously. Brannhard looked as startled as though his own b
 “Dr. Kellogg’s been relieved of his duties, pending the outcome of the trial. The division is now headed by Dr. Ernst Mallin.”
 
 ===Chinese===
-“那么你认为，”彭达维斯说，明显费了些劲才恢复镇定，“谋杀案审判中，控方证物最合逻辑的保管人，就是被告本人？奥布莱恩先生，你简直开阔了我对“可能”二字的见识！”
+“那么你认为，”彭达维斯说，明显费了些劲才恢复镇定，“谋杀案审判中，控方证物最合逻辑的保管人，就是被告本人？奥布莱恩先生，你简直开阔了我对‘可能’二字的见识！”
 
 “佐拉图斯特拉公司不是被告，”奥布莱恩闷声争辩。
 
@@ -3928,7 +3928,7 @@ Ruth Ortheris came in. She didn’t try to avoid Jack’s eyes, nor did she try 
 “What happened, Marshal?” she asked. “Why are you here with these gentlemen?”
 
 ===Chinese===
-“行，你说说吧？”费恩问希门尼斯。“就从昨晚你和哈姆·奥布莱恩在中央法院大楼接走小毛绒们讲起。
+“行，你说说吧？”费恩问希门尼斯。“就从昨晚你和哈姆·奥布莱恩在中央法院大楼接走小毛绒们讲起。”
 
 “呃，我们把他们带到了这儿。我事先备好了几只笼子，然后——”
 
@@ -3964,7 +3964,7 @@ The deputy came in, herding the Company cop ahead of him.
 “Yeah. Big Fuzzy jailbreak. What did they do, make little wooden pistols and bluff their way out?”
 
 ===Chinese===
-无手的、几乎无脑的东西——笼子就是按这种标准造的。自打凯洛格和马林去过营地，马林就一直给自己催眠，坚信“不过是一群蠢萌小兽”的教条。他显然催眠成功了；昨晚他照此办理。
+无手的、几乎无脑的东西——笼子就是按这种标准造的。自打凯洛格和马林去过营地，马林就一直给自己催眠，坚信“不过是一群傻乎乎的小动物”的教条。他显然催眠成功了；昨晚他照此办理。
 
 “我们要看看那些笼子，”杰克说。
 
@@ -3988,7 +3988,7 @@ He wondered briefly how a polyencephalographic veridicator would react to some o
 “I’ll stay here,” Gus Brannhard was saying, “and see if I can get some more truth out of these people.”
 
 ===Chinese===
-“老天作证，这种事他们真干得出来。走吧。把这位老伙计也带上；这地方的里里外外他比咱们熟。皮特（Piet），呼叫我局里。我们再要六个人。叫张（Chang）必要时向治安队借人。”
+“老天作证，这种事他们真干得出来。走吧。把这位老伙计也带上；这地方的里里外外他比咱们熟。皮特（Piet），呼叫局里。我们再要六个人。叫张（Chang）必要时向治安队借人。”
 
 “等一等，”杰克说。他转向鲁思。“这事你知道多少？”
 
@@ -4135,7 +4135,7 @@ She started for the door, then hesitated. “Gerd, I…” she began. Then she w
 ---
 
 ===Chinese===
-曾几何时，他有一句非常重要的话想问她。如今他庆幸，自己一直没能开口。见鬼，她已经跟公司结得死死的婚了，她若再嫁给他，那就得算重婚。
+曾几何时，他有一句非常重要的话想问她。如今他庆幸，自己一直没能开口。见鬼，她早就跟公司死死结了婚，她若再嫁给他，那就得算重婚。
 
 “不，我一点儿也不想跟她说话。”
 
@@ -4274,7 +4274,7 @@ He hadn’t thought Brannhard and Holloway would try to fight a court order eith
 
 “真要为这事给他定渎职罪（malfeasance），定不了吧？充其量算个公务不当（misfeasance），可是——”
 
-“起诉是能起诉的。然后他们可以在测真仪下就他任内的全部行为盘问他，你会把他们问出什么来，”库姆斯说。“他签辞职书的时候，胳膊都快写断了。当然，他还是殖民地总检察长；尼克发了一份声明支持他。这没给尼克造成多大伤害——比起奥布莱恩把他知道的驻地总代表府（Residency）内幕抖搂出来可能造成的伤害。”
+“起诉是能起诉的。然后他们可以在测真仪下就他任内的全部行为盘问他，你也知道他们会问出什么来，”库姆斯说。“他签辞职书的时候，胳膊都快写断了。当然，他还是殖民地总检察长；尼克发了一份声明支持他。这没给尼克造成多大伤害——比起奥布莱恩把他知道的驻节官邸内幕抖搂出来可能造成的伤害。”
 
 “如今布兰哈特扬言要起诉公司，还把霍洛韦手里所有小毛绒影片的拷贝提供给各新闻机构。星际新闻网炒得发了疯，连我们控制的几家也压不了太多。我不知道这两桩案子将来由谁来主控；但无论是谁，他都不敢手下留情。而这一整件事，已经把彭达维斯推到了咱们的敌对面。我知道，法律和证据，除了法律和证据别无他物——可证据要渗进他的意识，就得先滤过这层敌意。他已约了布兰哈特和我明天下午碰头；我不知道那会开成什么样。”
 
@@ -4336,7 +4336,7 @@ A momentary glow of unholy glee on Gus Brannhard’s face; Coombes didn’t like
 ===Chinese===
 “不是玩笑，库姆斯先生。”
 
-“那么，倘若阁下不因此判我藐视法庭，我不得不说，这是我所听说过的最骇人听闻的不合常规——我还不至于说“不合规”——的审判程序。这不是同一罪案多名共犯并控的情形；这是两个人被控不同的罪行，而任何一方被定罪，都几乎意味着另一方自动无罪。我不知道将派谁来接穆罕默德·奥布莱恩的班，可我打心底里可怜他。嘿，到时候布兰哈特先生和我大可以找个地方打扑克去，任凭主控官把案子砸个稀烂。”
+“那么，倘若阁下不因此判我藐视法庭，我不得不说，这是我所听说过的最骇人听闻的不合常规——我还不至于说‘不合规’——的审判程序。这不是同一罪案多名共犯并控的情形；这是两个人被控不同的罪行，而任何一方被定罪，都几乎意味着另一方自动无罪。我不知道将派谁来接穆罕默德·奥布莱恩的班，可我打心底里可怜他。嘿，到时候布兰哈特先生和我大可以找个地方打扑克去，任凭主控官把案子砸个稀烂。”
 
 “这个嘛，我们不会只设一位主控官，库姆斯先生，我们设两位。我将任命你和布兰哈特先生为特别主控官，由你主控布兰哈特先生的委托人，他主控你的。我想，这下任何进一步的异议都该烟消云散了。”
 
@@ -4535,7 +4535,7 @@ They had a drink when Gus came in. He was delighted with the offer from Lunt. An
 
 “你这话怎么讲，格斯？”赫德问。
 
-“我自己也说不真切。只是今天冒出来的一个念头。你们拿去琢磨琢磨，看能不能咂摸出点东西来。
+“我自己也说不真切。只是今天冒出来的一个念头。你们拿去琢磨琢磨，看能不能咂摸出点东西来。”
 
 ---
 
@@ -4643,7 +4643,7 @@ The communication screen began buzzing. Baby Fuzzy looked up disinterestedly, an
 
 “没有。有动静了？”
 
-“老天，可不是！警察满城搜捕小毛绒；接到了见着就开的命令。尼克·埃默特刚在广播里宣布悬赏——每只五百索尔，死的活的都要。”
+“老天，可不是！警察满城搜捕小毛绒；接到了见着就开枪的命令。尼克·埃默特刚在广播里宣布悬赏——每只五百索尔，死的活的都要。”
 
 ===Original===
 It took a few seconds for that to register. Then he became frightened. Gus and Gerd were both on their feet and crowding to the screen behind him.
@@ -4891,7 +4891,7 @@ Gerd looked up the stream that came rushing down from among the wooded foothills
 ===Chinese===
 赫德抬头望向那条从林木葱茏的丘陵间奔泻而下的溪流。
 
-“再往上还有几户人家，”他说。“我会越过他们头顶。然后钻进那边哪条岔沟，爬到石头堆里去，让该死怪够不着我。当然啦，离城这么近根本没有该死怪，可他们上哪儿知道去。”
+“再往上还有几户人家，”他说。“我会绕到他们上头去。然后钻进那边哪条岔沟，爬到石头堆里去，让该死怪够不着我。当然啦，离城这么近根本没有该死怪，可他们上哪儿知道去。”
 
 “咱们还得再要几辆车。我去给弗格森上校打电话，看他能给我调点什么。马克斯让格斯张罗的这项调查缠住了，脱不开身。”
 
@@ -4991,7 +4991,7 @@ They sent the car up, and while all three of them circled about, they went up th
 
 确实是。不管他们用的是什么家伙，反正不是利刃；虾头是被砸碎的，不是利利索索剁下来的。可虾壳是从底下按标准手法破开的，四只大颚也都掰下来充作了镐具。这只陆虾准是他们分着吃的，见者有份。这活儿刚干过没多久。
 
-他们让车升上去，三辆车在上空盘旋，他们仨徒步沿冲沟往上走，一路喊着：“小毛绒！小毛绒！”他们找到一枚脚印，接着又是一枚，都印在渗水润湿的地面上。赫德对着胸前挎的便携电台兴奋地说着话。
+他们让车升上去，三辆车在上空盘旋，他们俩徒步沿冲沟往上走，一路喊着：“小毛绒！小毛绒！”他们找到一枚脚印，接着又是一枚，都印在渗水润湿的地面上。赫德对着胸前挎的便携电台兴奋地说着话。
 
 “你们哪辆，先往前飞四分之一英里，再兜回来。他们就在这条沟里的什么地方。”
 
@@ -5643,7 +5643,7 @@ He snapped off the hearing aid. Baby Fuzzy was saying, “*Yeeek.*” When he tu
 ===Chinese===
 “*Pa-pee Jaaak！*”小宝贝喊道。“*Ba-bee za-hinga; Pa-pee Jaak za zag ga he-izza！*”
 
-“那咿克声只是他们语音里听得见的边缘；咱们的话音里，八成也有一堆他们听不全的频率。”
+“那咿克声只是他们语音里听得见的边缘；咱们的话音里，八成也有大量跨声频的音调。”
 
 “反正他听得见咱们说话；他把自己的名字和你的都听熟了。”
 
@@ -5727,7 +5727,7 @@ The Chief Justice picked up a paper. “Lieutenant (J.G.) Ruth Ortheris, T.F.N. 
 
 “是的，法官大人。请您点我交给您的名单上的第四个名字，并准许我来质证，这一点即可确认。”
 
-首席大法官拿起一张纸。“特兰联邦海军预备役中尉鲁思·奥特利斯，”他点名。
+首席大法官拿起一张纸。“特兰联邦海军预备役（初级）中尉鲁思·奥特里斯，”他点名。
 
 ===Original===
 This time, Jack Holloway looked up into the big screen, in which he could see everybody. Gerd van Riebeek, who had been trying to ignore the existence of the woman beside him, had turned to stare at her in amazement. Coombes’s face was ghastly for an instant, then froze into corpselike immobility: Ernst Mallin was dithering in incredulous anger; beside him Ben Rainsford was grinning in just as incredulous delight. As Ruth came around in front of the bench, the Fuzzies gave her an ovation; they remembered and liked her. Gus Brannhard was gripping his arm and saying: “Oh, brother! This is it, Jack; it’s all over but shooting the cripples!”
@@ -5739,9 +5739,9 @@ Lieutenant (J.G.) Ortheris, under a calmly blue globe, testified to coming to Za
 ===Chinese===
 这一次，杰克·霍洛韦抬头望向大屏幕，屏幕里人人尽收眼底。赫德·范·里贝克本一直在假装身边那个女人不存在，此刻也愕然转头盯着她。库姆斯的脸霎时惨白，随即僵成一具死尸般的面具；恩斯特·马林难以置信地气得直哆嗦；他身边的本·雷恩斯福德则以同样难以置信的欢喜咧开了嘴。鲁思绕到法官席前时，小毛绒们为她热烈欢呼；他们记得她，也喜欢她。格斯·布兰哈特攥着他的胳膊说：“好家伙！就是它了，杰克；大局已定，只剩收拾残局了！”
 
-中尉奥特利斯在一片沉静的蓝球之下作证：她以被情报部门征召回役的联邦海军预备役军官身份来到佐拉图斯特拉，入职了公司。
+（初级）中尉奥特里斯在一片沉静的蓝球之下作证：她以被情报部门征召回役的联邦海军预备役军官身份来到佐拉图斯特拉，入职了公司。
 
-“作为一名资质齐全的心理学博士，我在科学部马林博士手下工作，也兼管教育部门和少年法庭的事务。与此同时，我定期向薛西斯情报处长埃尔伯格中校递交报告。这项监视的目的，是确保佐拉图斯特拉公司不违反特许状条款或联邦法律。直到上月中旬，我除了一些牵涉驻地总代表埃默特的相当不规矩的金钱往来之外，无可报告。随后，6 月 15 日晚上……”
+“作为一名资质齐全的心理学博士，我在科学部马林博士手下工作，也兼管学校部和少年法庭的事务。与此同时，我定期向薛西斯情报处长埃尔伯格中校递交报告。这项监视的目的，是确保佐拉图斯特拉公司不违反特许状条款或联邦法律。直到上月中旬，我除了一些牵涉驻地总代表埃默特的相当不规矩的金钱往来之外，无可报告。随后，6 月 15 日晚上……”
 
 ===Original===
 That was when Ben had transmitted the tape to Juan Jimenez; she described how it had come to her attention.
@@ -5765,7 +5765,7 @@ That was when Ben had transmitted the tape to Juan Jimenez; she described how it
 Coombes sat down hastily.
 
 ===Chinese===
-“这是海军情报部向奥特利斯中尉通报的局势评估的一部分，依据的是我们从其他情报员那里收到的报告，”格雷本费尔德上校说。“要知道，我们在佐拉图斯特拉的眼线不止她一个。库姆斯先生，你若再对这位军官的证词说半个不字，我就要请布兰哈特先生传召维克托·格雷戈，让他上测真仪把这事问个明白。”
+“这是海军情报部向奥特里斯中尉通报的局势评估的一部分，依据的是我们从其他情报员那里收到的报告，”格雷本费尔德上校说。“要知道，我们在佐拉图斯特拉的眼线不止她一个。库姆斯先生，你若再对这位军官的证词说半个不字，我就要请布兰哈特先生传召维克托·格雷戈，让他上测真仪把这事问个明白。”
 
 “布兰哈特先生求之不得，上校，”格斯响亮而清晰地说。
 
@@ -5779,7 +5779,7 @@ Coombes sat down hastily.
 Mallin looked singularly unappreciative.
 
 ===Chinese===
-“这个嘛，奥特利斯中尉，真是精彩纷呈。不过眼下我们要确认的，是这几只小毛绒如何到了薛西斯海军基地，”圆胖的那位合议法官鲁伊斯（Ruiz）插话。
+“这个嘛，奥特里斯中尉，真是精彩纷呈。不过眼下我们要确认的，是这几只小毛绒如何到了薛西斯海军基地，”圆胖的那位合议法官鲁伊斯（Ruiz）插话。
 
 “我尽快说到那一节，法官大人，”她说。“22 日星期五夜里，小毛绒们被人从霍洛韦先生身边夺走，带进马洛里斯波特；穆罕默德·奥布莱恩把他们移交给胡安·希门尼斯，希门尼斯把他们运到科学中心，关进他办公室后面一个房间的笼子里。他们当场就跑了。第二天早晨我找到了他们，设法把他们弄出大楼，移交给了埃尔伯格中校——他已从薛西斯下来，亲自主持小毛绒行动。至于我是如何做到这一点的，我不予作证。我当时是、现在仍是特兰联邦武装部队的军官；法庭无权强迫联邦军官作出涉及泄露军事机密的证词。此后，我在马洛里斯波特的联络人不时向我通报那边测定小毛绒心理水平工作的进展；我偶尔也转达一些建议。凡遇建议源自马林博士想法之处，我都小心把功劳全数归于他。”
 
@@ -5897,7 +5897,7 @@ He was perfectly safe so far. He talked about sensory stimuli and responses, and
 
 “算了，先不用，马林博士。等你下了证人席、讨论开始时，再演示你的意思不迟。现在我们只要一个大而化之的意见。”
 
-“这个，智慧的心灵能够概括。对非智慧动物来说，每一次经验要么全然陌生，要么与记忆中的某次经验完全同一。一只兔子见了这条狗会逃，因为在兔子的心里，它和追过它的另一条狗一模一样。一只鸟会被一只苹果吸引，而每只苹果都是一件独一无二的、可以啄的红东西。智慧的生命则会说：『这些红色物体是苹果；作为一个类别，它们可食而味美。』他建立起一个以“苹果”为通名的类别。这又进而引出抽象观念的形成——红、滋味等等——脱开任何具体实物来构想；引出抽象的分层排序——从苹果里分出『果子』，从果子里分出『食物』。”
+“这个，智慧的心灵能够概括。对非智慧动物来说，每一次经验要么全然陌生，要么与记忆中的某次经验完全同一。一只兔子见了这条狗会逃，因为在兔子的心里，它和追过它的另一条狗一模一样。一只鸟会被一只苹果吸引，而每只苹果都是一件独一无二的、可以啄的红东西。智慧的生命则会说：『这些红色物体是苹果；作为一个类别，它们可食而味美。』他建立起一个以‘苹果’为通名的类别。这又进而引出抽象观念的形成——红、滋味等等——脱开任何具体实物来构想；引出抽象的分层排序——从苹果里分出『果子』，从果子里分出『食物』。”
 
 ===Original===
 The globe was still placidly blue. The three judges waited, and he continued:
@@ -6307,7 +6307,7 @@ And we’re getting married with a ready-made family, too. Four Fuzzies and a bl
 “You’re sure you really want to go to Beta?” Gerd asked. “When Napier gets this new government organized, it’ll be taking over Science Center. We could both get our old jobs back. Maybe something better.”
 
 ===Chinese===
-鲁思·奥特利斯啜了一口酸冽冰凉的鸡尾酒。真好；啊，真好，什么都好！乐声轻柔，灯光幽暗，桌子彼此隔得远远的；只有她跟赫德，谁也不来打扰他们。而且她也彻底脱身了这桩差事。出庭作证过的情报员，向来像一颗打出去的子弹，算用掉了。一年之后，等调查委员会从特兰过来，他们还会要她回去作证，不过那时候她就不再是（初级）中尉奥特利斯了，她会是赫德·范·里贝克夫人。她放下杯子，摩挲着指上的太阳石。这是一枚可爱的太阳石，而它意味着一件那么可爱的事。
+鲁思·奥特里斯啜了一口酸冽冰凉的鸡尾酒。真好；啊，真好，什么都好！乐声轻柔，灯光幽暗，桌子彼此隔得远远的；只有她跟赫德，谁也不来打扰他们。而且她也彻底脱身了这桩差事。出庭作证过的情报员，向来像一颗打出去的子弹，算用掉了。一年之后，等调查委员会从特兰过来，他们还会要她回去作证，不过那时候她就不再是（初级）中尉奥特里斯了，她会是赫德·范·里贝克夫人。她放下杯子，摩挲着指上的太阳石。这是一枚可爱的太阳石，而它意味着一件那么可爱的事。
 
 而且我们结婚还自带一个现成的家。四只小毛绒，加一只黑白花的小猫。
 
@@ -6491,7 +6491,7 @@ He had talked about that with the others﻿—with Flora and Fauna, and Dr. Cri
 And soon all the people would find Big Ones to live with, who would take care of them and have fun with them and love them, and give them the Wonderful Food. And with the Big Ones taking care of them, maybe more of their babies would live and not die so soon. And they would pay the Big Ones back. First they would give their love and make them happy. Later, when they learned how, they would give their help, too.
 
 ===Chinese===
-他们要回家了，回那「奇妙之地」去。自打被塞进袋子的那一夜起，他们见过许多奇妙的地方：那个到处亮堂堂、能跳得老高又落得轻轻的地方；那个遇见了他们族人所有的伙伴、玩得痛痛快快的地方。可现在，他们要回林子里那处旧的「奇妙之地」去了——一切开始的地方。
+他们要回家了，回那「奇妙之地」去。自打被塞进袋子的那一夜起，他们见过许多奇妙的地方：那个什么东西都轻飘飘、能跳得老高又落得轻轻的地方；那个遇见了他们族人所有的伙伴、玩得痛痛快快的地方。可现在，他们要回林子里那处旧的「奇妙之地」去了——一切开始的地方。
 
 他们还遇见了那么多大个子。有的大个子是坏的，可只有寥寥几个；大多数大个子都是好的。连那个杀了人的大个子，也为自己做的事难过过了；这一点他们全都确信。别的大个子把他带走了，后来他们再没见过他。
 

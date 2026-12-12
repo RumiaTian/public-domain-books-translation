@@ -383,9 +383,10 @@ Then two hands seized him, something cold and hard snapped on his wrists, and a 
 
 “You know me best as Constable Fellowe,” said the voice.
 ===Chinese===
+
 随即两只手抓住他，一样又冷又硬的东西咔哒扣上手腕，一个熟悉的声音说：
 
-「我是弗朗西斯·莱德伯勒勋爵，警察副总监，我以蓄意谋杀的罪名逮捕你。」
+「我是弗朗西斯·莱德伯勒勋爵，警察助理总监，我以蓄意谋杀的罪名逮捕你。」
 
 「莱德伯勒？」布莱克木然地重复。
 
@@ -417,9 +418,10 @@ The old earl turned fretfully.
 
 And he made a little grimace, for the wound in his shoulder was still painful.
 ===Chinese===
+
 「认识？」他咆哮道，「当然认识；他是我朋友里唯一被绞死的。」
 
-「您在哪儿认识他的？」这位满腹狐疑的警察副总监追问。
+「您在哪儿认识他的？」这位满腹狐疑的警察助理总监追问。
 
 「我从没认识过他，」老头儿冷冷地说，「是他认识了我。」
 

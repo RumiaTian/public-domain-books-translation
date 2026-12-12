@@ -166,7 +166,8 @@ Historically considered, the relation of Lear to his children was archaic and ba
 Wounded affection there is sure to be, but this could be reduced to a modicum if we could preserve a sense of the relation of the individual to the family, and of the latter to society, and if we had been given a code of ethics dealing with these larger relationships, instead of a code designed to apply so exclusively to relationships obtaining only between individuals.
 
 ===Chinese===
-受伤的情感在所难免，但只要我们还能保有个人与家庭、家庭与社会的种种关系的意识，只要我们得到过一套处理这些更宏大关系的伦理法典——而不是一套如此专断地只为个人之间的关系而设计的法典——这份创伤原可减至毫末。
+
+受伤的情感在所难免，但只要我们还能保有个人与家庭、家庭与社会的种种关系的意识，只要我们得到过一套处理这些更宏大关系的伦理法典——而不是一套如此排他地只为个人之间的关系而设计的法典——这份创伤原可减至毫末。
 
 ===Original===
 Doubtless the clashes and jars which we all feel most keenly are those which occur when two standards of morals, both honestly held and believed in, are brought sharply together. The awkwardness and constraint we experience when two standards of conventions and manners clash but feebly prefigure this deeper difference.

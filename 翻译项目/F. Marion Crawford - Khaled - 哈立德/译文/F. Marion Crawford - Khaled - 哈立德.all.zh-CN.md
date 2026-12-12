@@ -363,11 +363,12 @@ The minister smiled and gazed at Khaled in silence for a moment, but when he had
 “I fear that he will not provide you with the Sultan’s daughter for a wife,” said the minister as he went away, but Khaled did not hear the words, though he would have cared little if he had.
 
 ===Chinese===
+
 大臣微微一笑，默默打量了哈立德片刻，可当他细细端详过他的面容，神色便郑重起来。
 
 “说不定，”他心想，“这是哪位大人物微服私访，还是别惹恼他为妙。”
 
-“我会转达你的话，”他出声答道，“尽管这要求很不寻常。来向少女求婚的人，照例要带上礼物﻿——还要收下回礼。”他补了一句。
+“我会转达你的话，”他出声答道，“尽管这要求很不寻常。来向少女求婚的人，照例要带上礼物——还要收下回礼。”他补了一句。
 
 “我既不带礼物，也不求回礼，”哈立德说，“安拉是伟大的，他自会供给我所需的一切。”
 
@@ -385,9 +386,10 @@ By and by there was a cry that the Sultan was coming into the room, and the wome
 “Yes, I see him,” answered Zehowah indifferently.
 
 ===Chinese===
+
 且说那天早晨，泽霍瓦恰巧坐在院子上方围着格子的凉廊里，看见了哈立德牵着马走进来。她虽闲闲地打量了这外乡人和他的坐骑好一阵，却对他和马都没放在心上，因为她的心不曾向爱情敞开，而且她对马一窍不通。可她的女眷们想法不同，大声夸赞人马两俊。
 
-“这真是一员能在我军阵前冲锋陷阵的猛将，”她们说，“说真的，这样的人在先知﻿——愿他平安——的时代，必定是哈立德·伊本·瓦利德（Khaled ibn Walad），‘安拉之剑’。”
+“这真是一员能在我军阵前冲锋陷阵的猛将，”她们说，“说真的，这样的人在先知——愿他平安——的时代，必定是哈立德·伊本·瓦利德（Khaled ibn Walad），‘安拉之剑’。”
 
 不一会儿，有人喊苏丹驾到，女眷们纷纷起身退下。苏丹在凉廊里挨着女儿，在地毯上坐下。
 
@@ -409,6 +411,7 @@ By and by there was a cry that the Sultan was coming into the room, and the wome
 “I see the mare, the sword and the hand,” answered Zehowah. “But the hand is like any other hand﻿—how can I tell whether it be strong? The sword is in its sheath, and I cannot see its edge, and though the mare is pretty enough, I have seen many of your own I liked as well. The elephants of the Indian prince were more amusing, and the prince himself was more beautiful than this stranger with his black beard and his solemn face.”
 
 ===Chinese===
+
 “他是来向你求婚的。”
 
 “又一个！”她漫不经心地笑道，“若是安拉的旨意，我就嫁他。若不是，他也会像旁人一样走掉。”
@@ -419,7 +422,7 @@ By and by there was a cry that the Sultan was coming into the room, and the wome
 
 “他捎来的话很不寻常，”苏丹说，“他说他既不带礼物也不求礼物，说他无父无母，除了一匹快马、一把利剑和一只强壮的手臂之外一无所有。”
 
-“马我看见了，剑和手臂也看见了，”泽霍瓦答道，“可手臂跟别人的手臂没什么两样﻿——我怎么知道它强不强？剑在鞘里，我看不见剑刃；马倒是够漂亮，可你自己的马我也见过许多匹，同样喜欢。印度王子的象比这有趣多了，王子本人也比这个黑胡子、板着脸的外乡人俊美。”
+“马我看见了，剑和手臂也看见了，”泽霍瓦答道，“可手臂跟别人的手臂没什么两样——我怎么知道它强不强？剑在鞘里，我看不见剑刃；马倒是够漂亮，可你自己的马我也见过许多匹，同样喜欢。印度王子的象比这有趣多了，王子本人也比这个黑胡子、板着脸的外乡人俊美。”
 
 ===Original===
 “That is true,” said the Sultan with a sigh.
@@ -461,9 +464,10 @@ Khaled made the customary salutation with the greatest respect, and the Sultan m
 “You are a strange suitor,” said the Sultan; but he kept a pleasant countenance, since Khaled was his guest. “You are no doubt the sheikh of a tribe of the Red Desert, though I was not aware that any tribes dwelt there.”
 
 ===Chinese===
+
 “真的，”泽霍瓦笑道，“他要是没有财产，仁厚也帮不了他什么忙，因为他没什么可施舍的。”
 
-“除了施舍钱财，还有别的仁厚，我的女儿，连善意地想着别人也算仁厚，这你是知道的。可我并没有说你该嫁这个人，你是自由的。再说我也还没有跟他谈过。不过我已经派人去请他，你会听到他说话。瞧﻿——他们这会儿正带他去朝见大厅。说实话，依我看他终究不是配你的丈夫。”
+“除了施舍钱财，还有别的仁厚，我的女儿，连善意地想着别人也算仁厚，这你是知道的。可我并没有说你该嫁这个人，你是自由的。再说我也还没有跟他谈过。不过我已经派人去请他，你会听到他说话。瞧——他们这会儿正带他去朝见大厅。说实话，依我看他终究不是配你的丈夫。”
 
 苏丹起身去接哈立德，泽霍瓦则走到大殿里父亲宝座上方那扇秘窗后面。
 
@@ -529,15 +533,17 @@ Thereupon the Sultan rose and Khaled was conducted to the apartments set apart f
 “It may be,” said the Sultan thoughtfully, “that if I threaten to cut off his head he will tell us. But on the other hand, he is a guest.”
 
 ===Chinese===
+
 “在此期间，”苏丹十分客气地答道，“你是我的客人，你来得正巧，能赶上节庆的第三天，奉慈悲的安拉之名，欢迎你光临。”
 
 说罢苏丹起身，哈立德被引到宾客专用的居室。苏丹则心事重重地回到后宫，不久便找到了已回到凉廊座位上的泽霍瓦。
 
 “这真是个古怪透顶的求婚者。”他说着摇摇头，望着女儿的脸。
 
-“他至少大胆直率，”她答道，“不掩饰自己的贫穷，也不掩饰自己的愿望。不管他是什么人，他是认真的，说的是实话。我倒很想知道他唯一想保守的秘密﻿——他究竟是谁。”
+“他至少大胆直率，”她答道，“不掩饰自己的贫穷，也不掩饰自己的愿望。不管他是什么人，他是认真的，说的是实话。我倒很想知道他唯一想保守的秘密——他究竟是谁。”
 
 “也许，”苏丹若有所思地说，“我要是吓唬他砍他的头，他就会说出来。可另一方面，他是客人。”
+
 ===Original===
 “He is not of those who are easily terrified, I think. Tell me, my father, do you wish me to marry him?”
 
@@ -938,13 +944,14 @@ Finding himself confronted by such an amazing question, Khaled was silent, and t
 A certain wit has also said that although it be impossible for any man to explain the nature of love to many persons at the same time, he generally finds it easy to make his explanations to one person only. But this is a mere quibbling jest and not deserving of any attention.
 
 ===Chinese===
+
 “不过，”她末了补了一句，“这也是安拉的旨意，不然我不会挑中你。”
 
 “可是，”他说，这最后几句话让他稍稍鼓起勇气，“这选择里多少总也有几分爱吧。”
 
 “我怎么说得清！”她轻笑一声，“爱是什么？”
 
-面对这样一个惊人的问题，哈立德沉默了，又握住她的手。因为虽然古往今来许多人问过爱是什么，却从没有人能用言语给出令发问者满意的回答，须知这答案与言语的缘分，并不比爱情本身更多——这层道理，某位洞悉人心的智者早已说得很透。他说，倘若一个爱着女人的男人，或一个爱着男人的女人，能用言语说清他或她之所以爱的确切缘由，那么爱情本身便可诉诸定义；但既然从无一人做到过，我便推断：爱得最深的人，自己也不知道爱由何构成﻿——旁人就更无从知晓，所以下定义是不可能的，谁也不必浪费时间去找它。
+面对这样一个惊人的问题，哈立德沉默了，又握住她的手。因为虽然古往今来许多人问过爱是什么，却从没有人能用言语给出令发问者满意的回答，须知这答案与言语的缘分，并不比爱情本身更多——这层道理，某位洞悉人心的智者早已说得很透。他说，倘若一个爱着女人的男人，或一个爱着男人的女人，能用言语说清他或她之所以爱的确切缘由，那么爱情本身便可诉诸定义；但既然从无一人做到过，我便推断：爱得最深的人，自己也不知道爱由何构成——旁人就更无从知晓，所以下定义是不可能的，谁也不必浪费时间去找它。
 
 还有一位俏皮人也说过：一个人虽无法同时向许多人解释爱的本性，向单独一个人解释却往往容易。不过这不过是强词夺理的笑话，不值一顾。
 
@@ -982,6 +989,7 @@ But again Khaled was silent, debating whether he should tell her the truth, how 
 “You mean, perhaps, that a woman is too weak to love so well,” she suggested. “And you think, perhaps, that we are weak because we sit all our lives upon the carpets in the harem eating sweetmeats, and listening to singing girls and to old women who tell us tales of long ago. Yet there have been strong women too﻿—as strong as men. Kenda, who tore out the heart of Kamsa﻿—was she weak?”
 
 ===Chinese===
+
 “可我怎么知道那是什么？”泽霍瓦问，一面把腕上光滑的金镯子往臂上捋，又任它们滑回腕间，叮叮当当响得像驼铃。
 
 “你若爱我，自然就知道了，”哈立德答道，“因为到那时，你或许能感受到我所感受的十分之一。”
@@ -990,7 +998,7 @@ But again Khaled was silent, debating whether he should tell her the truth, how 
 
 “因为世上没有一个女子能像我爱你这样爱，泽霍瓦。”
 
-“你也许是说，女子太弱，爱不了那么深，”她接口道，“你也许还想，我们弱，是因为我们一辈子坐在后宫的地毯上吃甜食，听歌女唱歌，听老太婆讲古时候的故事。可历史上也有过刚强的女子﻿——跟男人一样刚强。肯达（Kenda）挖出卡姆萨（Kamsa）的心——她弱吗？”
+“你也许是说，女子太弱，爱不了那么深，”她接口道，“你也许还想，我们弱，是因为我们一辈子坐在后宫的地毯上吃甜食，听歌女唱歌，听老太婆讲古时候的故事。可历史上也有过刚强的女子——跟男人一样刚强。肯达（Kenda）挖出卡姆萨（Kamsa）的心——她弱吗？”
 
 ===Original===
 “Women are stronger to hate than to love,” said Khaled.
@@ -1004,6 +1012,7 @@ But again Khaled was silent, debating whether he should tell her the truth, how 
 “Yet love is beauty,” Khaled answered. “For Kadijah was lovely in the eyes of the Prophet, upon whom be peace, because she loved him, though she was a widow and old.”
 
 ===Chinese===
+
 “女子恨起来强，爱起来弱。”哈立德说。
 
 “可男人会在对女人的爱里忘掉他的恨，也忘掉他的力量，”泽霍瓦笑道，“我宁可你根本不爱我，也不愿你在上阵的那天忘了刚强。因为我嫁你，是要你领我的人民去打仗，把战利品带回家来。”
@@ -1012,7 +1021,7 @@ But again Khaled was silent, debating whether he should tell her the truth, how 
 
 “那时我为什么要比现在更爱你？打仗与爱有什么相干？我再问一遍：我爱不爱你，与你何干？我不是你的妻、你不是我的主吗？你口口声声说的这个爱，究竟是什么？是你能穿的一件华服？是能缀在你头巾上的一颗宝石？是能铺在你屋里的一张地毯？是一窖黄金、一座龙涎香山、一斗阿曼（Oman）珍珠？你为什么非要它不可？难道我不够美吗？难道爱是让头发鲜亮的指甲花，是让眼睛变黑的眼墨（kohl），是让脸蛋光洁的杏仁煮蛋？这些东西我都有，还有埃及的香膏、叙利亚的香水；我若美得还不足以取悦你，那是安拉的旨意，爱也不会让我更美。”
 
-“可爱就是美，”哈立德答道，“因为赫蒂彻（Kadijah）虽是寡妇，又已年老，却在先知﻿——愿他平安——眼里可爱，就因为她爱他。”
+“可爱就是美，”哈立德答道，“因为赫蒂彻（Kadijah）虽是寡妇，又已年老，却在先知——愿他平安——眼里可爱，就因为她爱他。”
 
 ===Original===
 “Am I a widow? Am I old?” asked Zehowah with some indignation. “Do I need the imaginary cosmetic you call love to smooth my wrinkles, to lighten my eyes, or to make my teeth white?”
@@ -1451,9 +1460,10 @@ Khaled would have risen at once, but Zehowah took his hand and entreated him to 
 “I will come back when I have destroyed the Shammars.”
 
 ===Chinese===
-“原来你爱的是胜利﻿——不是我？”
 
-“我爱得了败仗吗？别生我的气。至少挨到傍晚再走。想想那毒日头，那烧心的渴，想想你只包扎过一遍、还火辣辣疼的伤口。也想想士兵们﻿——”
+“原来你爱的是胜利——不是我？”
+
+“我爱得了败仗吗？别生我的气。至少挨到傍晚再走。想想那毒日头，那烧心的渴，想想你只包扎过一遍、还火辣辣疼的伤口。也想想士兵们——”
 
 “他们受得了的，我也受得了。先知出兵讨伐罗马人，不也是夏天吗？”
 
@@ -1493,13 +1503,15 @@ Meanwhile Khaled went into the outer court of the palace, where many soldiers we
 Thereupon a division arose among the soldiers. Some were for going at once with Khaled, but others said it was the hot season and no time for war.
 
 ===Chinese===
-她叹了口气，回到两人方才同坐的地毯上。随后她唤进女眷，叫她们把听来的晨间厮杀一五一十讲给她听；她们存心讨她欢心，把哈立德的战功越说越大——他杀的十人被说成百人，敌军的几千被说成几万，说到后来，里雅得的城墙都装不下她们口中的人马，沙漠的干沙也吸不尽他们所说的血。
+
+她叹了口气，回到两人方才同坐的地毯上。随后她唤进女眷，叫她们把听来的晨间厮杀一五一十讲给她听；她们存心讨她欢心，把哈立德的战功越说越大——他杀的十人被说成百人，敌军的几千被说成几万，说到后来，里雅得的城墙都装不下她们口中的人马，沙漠的干沙也吸不尽她们所说的血。
 
 这时哈立德来到王宫外院，许多士兵正聚在高墙的荫凉里，吃骆驼肉和薄饼，喝井水。他们个个健全无伤，因为受伤的都已回家，由妻子照料。
 
 “里雅得的儿郎们！”哈立德站到他们面前喊道，“今早我们打了一场漂亮仗，敌人的威风被打垮了。可他们还没有死绝，说不定还有几千人埋伏在离城一天路程的地方，杀我们的百姓，烧他们的房子，毁我们的收成。趁他们回不了老家，让我们出去把他们斩尽杀绝。随后再追击那些已经在逃的，叫沙玛尔各部落统统纳贡，把他们的女人掳回来。”
 
 士兵中顿时起了分歧。有的愿意立刻随哈立德出征，有的说时值酷暑，不是打仗的时候。
+
 ===Original===
 “It is indeed summer,” said Khaled. “But if the Shammars were able to come to Riad in the heat, the men of Riad are able to go to them. And I at least will go at once, and those who wish to share the spoil will go with me, but those who are satisfied to sit in the shade and eat camel’s meat will stay behind. In an hour’s time I will ride out of the northern gate.”
 
@@ -1600,13 +1612,14 @@ Then the woman who sat at his feet threw aside her veil, and all the others did 
 “Not Aziz﻿—Almasta,” said the beautiful woman in an accent which showed that she could not speak Arabic fluently. “Almasta, a Christian.”
 
 ===Chinese===
+
 坐在他脚边的那个女子便甩开面纱，其余的也纷纷照样。哈立德看出这一个确实比其余的更美：她的皮肤白得像奶，眼睛像冬日泛蓝的阿曼海。她还留着一头长发，编成三条辫子，一直垂到脚面，红得像夕阳照着的蝗虫，不是染的。
 
 “黑马群里出了匹枣红马，”哈立德说，“这匹枣红马叫什么名字？”
 
 “她叫阿齐兹（Aziz），是个基督徒。”一个女人说。
 
-“不是阿齐兹﻿——是阿尔玛丝塔（Almasta），”那美丽的女子说，口音一听便知她说不好阿拉伯话，“阿尔玛丝塔，基督徒。”
+“不是阿齐兹——是阿尔玛斯塔（Almasta），”那美丽的女子说，口音一听便知她说不好阿拉伯话，“阿尔玛斯塔，基督徒。”
 
 ===Original===
 “She was lately sent as a present to our master by the Emir of Basrah,” said one of the others.
@@ -1636,13 +1649,14 @@ The others saw their folly and were silent and drew back, but Khaled only smiled
 But Almasta was silent and sat at his feet, looking into his face.
 
 ===Chinese===
+
 “你们才是傻子，”方才说话的那个女子反唇相讥，“你们本该也说自己个个是自由身、人人是埃米尔的千金，主人就会高看你们一眼。”
 
 众人自知失策，都不做声，缩了回去，哈立德只微微一笑。
 
 “马厩里育得出好马，沙漠里也育得出好马。”他说。女人们见这话逗乐了他，便跟着他一起笑。
 
-阿尔玛丝塔却不出声，坐在他脚边，望着他的脸。
+阿尔玛斯塔却不出声，坐在他脚边，望着他的脸。
 
 ===Original===
 “You must learn to talk in Arabic,” he said, “and then you will be able to tell stories of your native country to the Sultan, for he loves tales of travel.”
@@ -1654,9 +1668,10 @@ Almasta smiled and bent her head a little, but she did not understand all he sai
 “Yes. You will go with me to Riad to the Sultan, and perhaps he will make you his wife, for he has none at present.”
 
 ===Chinese===
-“你得学会讲阿拉伯话，”他说，“学会了，就能给你的苏丹讲讲你家乡的故事，他最爱听游历见闻。”
 
-阿尔玛丝塔微微一笑，轻轻点了点头，可她没全听懂——她来阿拉伯才不久。
+“你得学会讲阿拉伯话，”他说，“学会了，就能给苏丹讲讲你家乡的故事，他最爱听游历见闻。”
+
+阿尔玛斯塔微微一笑，轻轻点了点头，可她没全听懂——她来阿拉伯才不久。
 
 “我跟你一起去。”她答道。
 
@@ -1672,13 +1687,14 @@ Almasta smiled and bent her head a little, but she did not understand all he sai
 “I will go with you,” Almasta said again.
 
 ===Chinese===
+
 “我跟你一起去。”她又说了一遍，眼睛望着他。
 
 “她听不懂你的话。”女人们说，笑她不懂她们的语言。
 
 “不打紧，”哈立德说，“到时候她自然学得会。说不定安拉乐意送我主上苏丹一位没舌头的夫人，好在他晚年得个福分。”
 
-“我跟你一起去。”阿尔玛丝塔又说。
+“我跟你一起去。”阿尔玛斯塔又说。
 
 ===Original===
 “She can say nothing else,” jeered the women.
@@ -1690,13 +1706,15 @@ One of them pulled her by her upper garment, so that she looked round.
 But Almasta pushed her angrily away, for she half understood. Then the woman grew angry too, and shook her fist in Almasta’s face.
 
 ===Chinese===
+
 “她除了这句说不出别的。”女人们讥笑道。
 
 有个女人拽了拽她的上衣，她回过头来。
 
 “这句你会说吗：‘我爹是条狗，狗崽子’？”那女人问。
 
-阿尔玛丝塔气愤地把她推开，因为她听懂了一半。那女人也恼了，冲着阿尔玛丝塔的脸挥起拳头。
+阿尔玛斯塔气愤地把她推开，因为她听懂了一半。那女人也恼了，冲着阿尔玛斯塔的脸挥起拳头。
+
 ===Original===
 “If you fight, you shall eat sticks,” said Khaled, and then they were all quiet.
 
@@ -1705,11 +1723,12 @@ Thus he took possession of the city of Haïl and remaining there some time he re
 During the march most of the women captives rode on camels, but a few of the most beautiful were taken in litters lest the fatigues of riding should injure their appearance and thus diminish their value. Almasta was one of these, and the Sultan of Haïl was taken in a cage as has been said, though he was not otherwise ill-treated, and received his portion of camel’s meat and bread, equal to that of the soldiers.
 
 ===Chinese===
+
 “再打，就请你们吃棍子。”哈立德说。她们这才都安静了。
 
 他就这样占据了哈伊勒城，在那里驻了一些时日，把四境统统收服，此后许多年，那片地方一直归内志王国所有。因为沙玛尔人的势力已被打断，他们再也凑不出一千个拿得动兵器的人来。哈立德委了一名总督接替苏丹，把当地的法令统统改成内志的规矩。在离开里雅得将近两个月之后，他分出一部分人马留守弹压、以防变乱，自己带着其余人马和大队战利品、成群俘虏，启程还乡。
 
-行军途中，被掳的女子大多骑骆驼，最美的几个则坐进轿子里，生怕骑行的劳顿伤了容颜、折了身价。阿尔玛丝塔就在这几个里头。哈伊勒的苏丹则如前所说装在笼子里，只是此外并未受什么虐待，骆驼肉和饼也照士兵的份例分给他。
+行军途中，被掳的女子大多骑骆驼，最美的几个则坐进轿子里，生怕骑行的劳顿伤了容颜、折了身价。阿尔玛斯塔就在这几个里头。哈伊勒的苏丹则如前所说装在笼子里，只是此外并未受什么虐待，骆驼肉和饼也照士兵的份例分给他。
 
 ===Original===
 Khaled sent messengers on fleet mares to Riad to give warning of his coming, but he could not himself proceed very quickly, because his army was burdened with so much spoil; and as there was now no haste to overtake an enemy he journeyed chiefly at night, resting during the day wherever there was water, for although the summer was far advanced it was still hot. He thought continually of Zehowah, by day in his tent and by night on the march, for he supposed that she would be glad when she heard of the victory and that she would now love him, because he had avenged her people, and taken Haïl, and brought back gold and captives, besides other treasures.
@@ -1721,13 +1740,14 @@ It chanced once during this journey that Khaled was sitting at the door of his t
 “Oh you whose portion it shall be to broil everlastingly, and to eat thistles and thorns, and to lie bound in red-hot chains as I lie in this cage! Have you brought me out into the desert to die of thirst like a lame camel? Surely your entertainment on the day of judgment shall be boiling water and the fruit of Al Zakkam, and whenever you try to get out of hell you shall be dragged back again and beaten with iron clubs, and your skin shall dissolve, and the boiling water shall be poured upon your head!”
 
 ===Chinese===
+
 哈立德先派快马信使去里雅得报信，他自己却走不快，因为大军驮着太多战利品；如今已没有要追赶的敌人，他便多在夜间赶路，白天寻有水的地方歇息——夏天虽已过去大半，暑气仍未消。他日日夜夜想着泽霍瓦：白天在帐篷里，夜里在行军路上。他料想她听到捷报必定欢喜，如今总该爱他了，因为他为她的百姓报了仇，拿下了哈伊勒，带回了黄金、俘虏，还有别的珍宝。
 
 “离开里雅得之前，她就已经满意我的作为了，”他想，“她问我亲手杀了多少沙玛尔人，末了又留我陪她，多半是想多听听战况。如今我又杀了这许多，带回了财宝，还叫一整个国家归了她父亲，她该欢喜到什么地步？血和黄金，还买不来一个女人的爱吗？”
 
 旅途中有一回，日落之后、夜行尚未开始，哈立德正坐在帐门口。一边不远处的，是从哈伊勒宫里掳来的女俘们的帐篷；另一边，士兵们放下了装沙玛尔苏丹的那只笼子。白天大热的时候，他们在笼上盖了条地毯给囚徒遮阳，免得他到不了里雅得就死了——哈立德要的是活口，因为这位苏丹肥胖，肝火又旺。这时士兵们给了他吃的，却忘了给他水，入夜之后，地毯底下闷热难当。好在笼上的地毯能掀起一角，他掀了起来，便开始破口大骂，咒诅哈立德，不知他就近在咫尺。
 
-“你这注定永世受火烤、啃荆棘吃蒺藜、像我被关在这笼子里一样被烧红的锁链捆住的家伙！你把我弄到这沙漠里来，就是要叫我像头瘸骆驼一样渴死吗？到了审判的日子，管保拿滚水招待你，请你自己吃宰库姆树（Al Zakkam）的果；你想逃出地狱，便把你拖回去，用铁棍打你，打得你皮都化掉，滚水往你头顶上浇！”
+“你这注定永世受火烤、啃荆棘吃蒺藜、像我被关在这笼子里一样被烧红的锁链捆住的家伙！你把我弄到这沙漠里来，就是要叫我像头瘸骆驼一样渴死吗？到了审判的日子，管保拿滚水招待你，请你吃宰库姆树（Al Zakkam）的果；你想逃出地狱，便把你拖回去，用铁棍打你，打得你皮都化掉，滚水往你头顶上浇！”
 
 ===Original===
 In this way the captive cried out, for he was very thirsty. But when Khaled saw that no one gave him water he called in the darkness to the women who sat by their tent.
@@ -1757,11 +1777,12 @@ Khaled knew from her broken speech that it was Almasta, and he understood that s
 “Did I not tell you to give him drink?” he asked, standing before the woman.
 
 ===Chinese===
+
 这时月亮升起来了，刚过望月不久。哈立德朝笼子那边望去，见那女子站在离苏丹伸出的手两步远的地方。她用手指在凉水里搅着，溅起哗哗的水声，自己喝了，然后往那渴极的囚徒脸上洒了几滴。
 
 “水很好，”她说，“很凉。”
 
-哈立德从她断断续续的话语里听出是阿尔玛丝塔，也明白她是在拿水声、水影和这话折磨囚徒。他便从座位上起身，朝笼子走去。
+哈立德从她断断续续的话语里听出是阿尔玛斯塔，也明白她是在拿水声、水影和这话折磨囚徒。他便从座位上起身，朝笼子走去。
 
 “我不是叫你给他水喝吗？”他站到那女子面前，问道。
 
@@ -1775,13 +1796,14 @@ Khaled knew from her broken speech that it was Almasta, and he understood that s
 Then Khaled put out his hand to take the jar of water, but Almasta threw it violently to the ground, and it broke to pieces. Thereupon the captive began again to rail and curse at Almasta and to implore Khaled with many blessings.
 
 ===Chinese===
+
 “啊，我的主上，发发慈悲，”囚徒一见哈立德亲自来了，忙喊道，“行行好让我喝吧，您的心是容易动怜悯的；行这一件善事，日后您就能坐在塞德拉特树的荫下，永远喝乐园的酒。”
 
-“酒我不想喝，”哈立德说，“可你一定不会渴着。把罐子给他。”他对阿尔玛丝塔说。她却摇头。
+“酒我不想喝，”哈立德说，“可你一定不会渴着。把罐子给他。”他对阿尔玛斯塔说。她却摇头。
 
-“他又坏又丑，”她说，“他要是喝了，就不死了。”
+“他又坏又丑，”她说，“他要是不喝，就会死。”
 
-哈立德伸手去接水罐，阿尔玛丝塔却把它狠狠掼在地上，摔了个粉碎。囚徒于是又冲着阿尔玛丝塔咒骂起来，又对哈立德千恩万谢、百般哀告。
+哈立德伸手去接水罐，阿尔玛斯塔却把它狠狠掼在地上，摔了个粉碎。囚徒于是又冲着阿尔玛斯塔咒骂起来，又对哈立德千恩万谢、百般哀告。
 
 ===Original===
 “You shall drink, for I will bring water myself,” said Khaled. He went back to his tent and took his own jar to the well, and filled it carefully.
@@ -1793,11 +1815,12 @@ When he turned he saw that Almasta was running from his tent towards the cage, w
 “Kill me, then!” she cried.
 
 ===Chinese===
+
 “你会喝上的，我自己去打水。”哈立德说。他回帐取了自己的水罐，到井边小心打满。
 
-转身时，他看见阿尔玛丝塔正从他的帐篷朝笼子跑来，手里握着一柄出鞘的剑。他也飞奔过去，仗着腿快，赶在她举剑朝苏丹隔笼刺去的一刹那追上了她。可剑尖绞进软地毯的褶皱里，哈立德把剑从她手里夺下，把她一搡，搡得她跪倒在地。随后他把罐里剩下的水递给囚徒——他奔跑时洒掉了些。
+转身时，他看见阿尔玛斯塔正从他的帐篷朝笼子跑来，手里握着一柄出鞘的剑。他也飞奔过去，仗着腿快，赶在她举剑朝苏丹隔笼刺去的一刹那追上了她。可剑尖绞进软地毯的褶皱里，哈立德把剑从她手里夺下，把她一搡，搡得她跪倒在地。随后他把罐里剩下的水递给囚徒——他奔跑时洒掉了些。
 
-“谁给了你权利，杀我的俘虏？”他问阿尔玛丝塔。
+“谁给了你权利，杀我的俘虏？”他问阿尔玛斯塔。
 
 “那你杀了我吧！”她喊道。
 
@@ -1811,13 +1834,14 @@ When he turned he saw that Almasta was running from his tent towards the cage, w
 But Almasta laid her hand on the sword he held and tried to bring it to her own throat.
 
 ===Chinese===
+
 “说真的，你要不是这么值钱，我就砍了你的头，”哈立德答道，“你为什么要我杀你？”
 
 “我恨他。”她指着那正像渴骆驼般牛饮的囚徒说。
 
 “这不能成为我杀你的理由。回帐篷去。”
 
-阿尔玛丝塔却把手按在他握着的剑上，想拉到自己的咽喉上。
+阿尔玛斯塔却把手按在他握着的剑上，想拉到自己的咽喉上。
 
 ===Original===
 “This is a strange woman,” said Khaled. “Why do you wish to die? You shall go to Riad and be the Sultan’s wife.”
@@ -2190,9 +2214,10 @@ Then his face became very dark and his eyes were like camp fires far off in the 
 “I will not take another,” he said. “What is the love of any other woman to me? It is as dust in the throat of a man thirsting for water. Show me a woman who loves me. Her face shall be but a cold mirror in which the image of a fire is reflected without warmth, her soft words shall be to me as the screaming of a parrot, her touch a thorn and her lips ashes. What is it to me if all the women of the world love me? Kindle a fire and burn them before me, for I care not. Let them perish all together, for I shall not know that they are gone. I love you and not another. Shall it profit a man to fill his mouth with dust, though it be the dust of gold mingled with precious stones, when he desires water? Or shall he be warmed in winter by the reflection of a fire in a mirror? By Allah! I want neither the wealth of Haïl, nor a wife with red hair. Let them take gold who do not ask for love. I want but one thing, and Zehowah alone can give it to me. *Wallah!* My heart burns. But I would give it to be burned forever in hell if I might get your love now. This I ask. This only I desire. For this I will suffer and for this I am ready to die before my time.”
 
 ===Chinese===
+
 他的脸色变得阴沉，双眼像沙漠远处的篝火。他握住泽霍瓦的手腕，紧紧攥着，仿佛再不肯放开。胸中火热起来，话便不觉到了唇边，像梦中之人的言语，他听着自己的声音，仿佛来自远方。
 
-“我不要再娶，”他说，“别的女人的爱于我算什么？那不过是干渴之人喉咙里的尘土。给我看一个爱我的女人吧。她的脸不过是一面冰冷的镜子，映着火的影像却没有温度；她的软语于我不过是鹦鹉的聒叫；她的抚摸是荆棘，她的唇是灰烬。全世界的女人都爱我，于我又有什么相干？点火来，把她们烧给我看，我不在乎。让她们一起死绝好了，因为她们死了我也不会察觉。我爱的是你，不是别人。一个人渴的时候，嘴里塞满尘土——纵是混着宝石的金尘——能顶什么用？冬天里对着镜中映出的火，能暖得了身吗？安拉作证！哈伊勒的财富我不要，红头发的妻室我也不要。让不求爱情的人拿金子去吧。我只要一样东西，只有泽霍瓦能给我。*瓦拉*！（Wallah！）我的心在燃烧。可若此刻能得到你的爱，我甘愿把它扔进地狱里永世焚烧。这就是我所求的。这是我唯一想要的。为此我甘受苦难，为此我随时准备死在我的寿数之前。”
+“我不要再娶，”他说，“别的女人的爱于我算什么？那不过是干渴之人喉咙里的尘土。给我看一个爱我的女人吧。她的脸不过是一面冰冷的镜子，映着火的影像却没有温度；她的软语于我不过是鹦鹉的聒叫；她的抚摸是荆棘，她的唇是灰烬。全世界的女人都爱我，于我又有什么相干？点火来，把她们烧给我看，我不在乎。让她们一起死绝好了，因为她们死了我也不会察觉。我爱的是你，不是别人。一个人渴的时候，嘴里塞满尘土——纵是混着宝石的金尘——能顶什么用？冬天里对着镜中映出的火，能暖得了身吗？安拉作证！哈伊勒的财富我不要，红头发的妻室我也不要。让不求爱情的人拿金子去吧。我只要一样东西，只有泽霍瓦能给我。*Wallah*！我的心在燃烧。可若此刻能得到你的爱，我甘愿把它扔进地狱里永世焚烧。这就是我所求的。这是我唯一想要的。为此我甘受苦难，为此我随时准备死在我的寿数之前。”
 
 ===Original===
 Zehowah was silent, looking at him with wonder, and yet not altogether pleased. She saw that she could not understand him, though she did as well as she could.
@@ -2369,9 +2394,10 @@ Zehowah looked at Khaled and laughed.
 When Zehowah heard him say this, even while Almasta’s face was unveiled before him, she understood that he was greatly in earnest.
 
 ===Chinese===
+
 “她既然爱他，我的主人想必要把最美的留给自己了，”泽霍瓦说，又笑起来，笑里却有些苦涩。
 
-“我若另娶一妻、不娶你，就让我的舌头裂开、双眼被剜，双手从腕上枯落、双脚从踝上断掉，”哈立德说，“*雅拉*！（Yallah！）就这样吧。”
+“我若除你之外另娶任何妻室，就让我的舌头裂开、双眼被剜，双手从腕上枯落、双脚从踝上断掉，”哈立德说，“*Yallah*！就这样吧。”
 
 泽霍瓦听他这样说——当着阿尔玛斯塔揭了面纱的脸——明白他是万分认真的。
 
@@ -2487,13 +2513,14 @@ The physician withdrew, for he saw that Khaled was displeased, and he was himsel
 “*Min Allah!*” he said as he departed. “We are in the hand of the Lord, who knoweth our rising up and our lying down. It is possible that if I had seen this man at the moment of death, or a little before, I might have discovered the nature of his disease, for I could have talked with him and questioned him.”
 
 ===Chinese===
+
 “没有痕迹。以安拉（Allah）起誓！我说的是实话。主人可以亲自去看，人还没有下葬。”
 
 “难道我是豺狼，要去嗅尸体吗？”哈立德问，“去吧，愿你平安。”
 
 医生退下了，他看出哈立德不悦。阿卜杜勒·克里姆精瘦强健，饮食有节，正当盛年，他的死连医生自己也和别人一样惊讶。
 
-“*安拉在上*！（Min Allah!）”他临走时说，“我们在主的手中，主晓得我们的起与卧。倘若我在这人断气之时、或稍早一点见到他，或许能查出他的病症，因为我本可以同他说话，问他话。”
+“*Min Allah*！（安拉在上！）”他临走时说，“我们在主的手中，主晓得我们的起与卧。倘若我在这人断气之时、或稍早一点见到他，或许能查出他的病症，因为我本可以同他说话，问他话。”
 
 ===Original===
 But Khaled went in and talked with Zehowah. She was greatly astonished when she heard that Almasta’s husband was dead, but she was satisfied with the answer of the Jewish physician, who enjoyed great reputation and was believed to be at that time the wisest man in Arabia.
@@ -2706,11 +2733,12 @@ Zehowah was seated in her accustomed place and Almasta was beside her. Khaled co
 “He died in peace,” Zehowah repeated, watching her narrowly. “But it is better to die in battle by the enemy’s hand. Such a man, falling in the front of the fight for the true faith, enters immediately into paradise, to dwell forever under the perpetual shade of the tree Sedrat, and neither blackness nor shame shall cover his face. There the rivers flow with milk and with clarified honey, and he shall rest on a couch covered with thick silk embroidered with gold, and shall possess seventy beautiful virgins whose eyes are blacker than mine and their skin whiter than yours, having colour like rubies and pearls, and their voices like the song of nightingales in Ajjem, of which travellers tell. These are the rewards of the true believer as set forth in Al Koran by our prophet, upon whom peace. A man slain in battle for the faith enters directly into the possession of all this, but unbelievers shall be taken by the forelock and the heels and cast into hell, to drink boiling molten brass, as a thirsty camel drinks clear water.”
 
 ===Chinese===
+
 “是啊，里雅得（Riad）还有别的俊美男子，虽然认识阿卜杜勒·克里姆的人都说他是其中的佼佼者。他是苏丹的朋友，但他与其说是朝臣，不如说是战士。他不该死得那样。”
 
 “阿卜杜勒·克里姆走得平安。他睡着了。”阿尔玛斯塔仍笑着，却笑得更哀伤，双眼低垂。
 
-“他走得平安，”泽霍瓦重复道，眼睛紧盯着她，“可死在敌人的刀下、殁于战阵才是更好的死法。这样的人为正教倒在战阵最前，随即进入天园，永居赛德拉特树（Sedrat）不落的浓荫之下，黑影与耻辱都不会蒙上他的脸。那里河流淌着奶与净蜜，他安卧在金绣厚锦的榻上，拥有七十位美丽的处女，她们的眼睛比我的黑，皮肤比你的白，色如红宝石与珍珠，声音像旅人们传说的阿杰姆（Ajjem）夜莺的歌唱。这些便是《古兰经》（Al Koran）中我们的先知——愿他平安——所昭示的信士的报偿。为信仰战死的人径直得享这一切；而不信的人，将被揪住额发和脚跟扔进地狱，饮滚沸的铜汁，像干渴的骆驼畅饮清水。”
+“他走得平安，”泽霍瓦重复道，眼睛紧盯着她，“可死在敌人的刀下、殁于战阵才是更好的死法。这样的人为正教倒在战阵最前，随即进入天园，永居塞德拉特树（Sedrat）不落的浓荫之下，黑影与耻辱都不会蒙上他的脸。那里河流淌着奶与净蜜，他安卧在金绣厚锦的榻上，拥有七十位美丽的处女，她们的眼睛比我的黑，皮肤比你的白，色如红宝石与珍珠，声音像旅人们传说的阿杰姆（Ajjem）夜莺的歌唱。这些便是《古兰经》（Al Koran）中我们的先知——愿他平安——所昭示的信士的报偿。为信仰战死的人径直得享这一切；而不信的人，将被揪住额发和脚跟扔进地狱，饮滚沸的铜汁，像干渴的骆驼畅饮清水。”
 
 ===Original===
 Almasta understood very little of what Zehowah said, but she smiled, nevertheless, catching the meaning of some of the words.
@@ -2981,9 +3009,10 @@ Though Khaled was by no means softhearted, he could not but pity her sometimes, 
 “Shall I be of the Hur al Oyun of whom you speak?” Almasta inquired.
 
 ===Chinese===
-哈立德心肠绝不软，可有时也不免怜惜她：她被他表面的恩宠蒙在鼓里，而他不过是装作偏爱她，好赢得泽霍瓦的爱。他常常阖着眼久坐，听她唱歌，或听她轻轻弹拨*巴尔巴特*（barbat）琴，竭力想象那嗓音、那身影都是泽霍瓦的。可她那奇怪的语言搅扰他，里面有些音像蛇的嘶嘶声，又像噎住的声音，恰在她唱得最甜的时候，猛地惊他一跳。因为格鲁吉亚话粗野剌耳，天底下不像任何人话，一时像鸟儿不成腔的啭鸣，一时像乌鸦的聒噪，一时又像发怒的猫叫。尽管如此，哈立德总装出欢喜的样子，只嘱咐阿尔玛斯塔学用阿拉伯语唱歌。
 
-“因为阿拉伯语，”他对她说，“是天园的语言，蒙福的众生都说它，从在第一重天等候复活的我们始祖亚当（Adam），到飞翔在安拉宝座近旁赛德拉特树（Sedrat）枝头的群鸟，都在永不停歇地诵唱《古兰经》（Al Koran）的经文。为信士们预备下的那些黑眼处女，也只说阿拉伯语。”
+哈立德心肠绝不软，可有时也不免怜惜她：她被他表面的恩宠蒙在鼓里，而他不过是装作偏爱她，好赢得泽霍瓦的爱。他常常阖着眼久坐，听她唱歌，或听她轻轻弹拨*巴尔巴特*（barbat）琴，竭力想象那嗓音、那身影都是泽霍瓦的。可她那奇怪的语言搅扰他，里面有些音像蛇的嘶嘶声，又像噎住的声音，恰在她唱得最甜的时候，猛地惊他一跳。因为格鲁吉亚话粗野刺耳，天底下不像任何人话，一时像鸟儿不成腔的啭鸣，一时像乌鸦的聒噪，一时又像发怒的猫叫。尽管如此，哈立德总装出欢喜的样子，只嘱咐阿尔玛斯塔学用阿拉伯语唱歌。
+
+“因为阿拉伯语，”他对她说，“是天园的语言，蒙福的众生都说它，从在第一重天等候复活的我们始祖亚当（Adam），到飞翔在安拉宝座近旁塞德拉特树（Sedrat）枝头的群鸟，都在永不停歇地诵唱《古兰经》（Al Koran）的经文。为信士们预备下的那些黑眼处女，也只说阿拉伯语。”
 
 “我能成为你所说的胡尔·奥尤恩（Hur al Oyun，黑眼仙女）吗？”阿尔玛斯塔问。
 
@@ -3266,11 +3295,12 @@ Then Zehowah was greatly astonished, for neither she nor anyone else had ever kn
 “I never loved him,” Zehowah answered, at last. “How was it possible? But I would perhaps have married him, hoping to convert all his people to the true faith.”
 
 ===Chinese===
+
 “夜里众人睡熟时，我把他带出宫去，然后就杀了他，”哈立德说。泽霍瓦再问不出别的话来，因为他不肯承认自己曾是精灵（genii）之一，惟恐她不信这实情，或者信了，往后却又怕他。
 
 “你若想要他的骨头，我就给你，”他说，“因为我知道埋在哪里；你一定爱过他，如今还在为他服丧。他若能活过来，我就再杀他一次。”
 
-“我从没爱过他，”泽霍瓦终于答道，“怎么可能呢？我或许会嫁给他，是指望让他全家归化正教。”
+“我从没爱过他，”泽霍瓦终于答道，“怎么可能呢？我或许会嫁给他，是指望让他所有的臣民归化正教。”
 
 ===Original===
 “As you have married me in the hope, or the assurance, of giving your people a just king.”
@@ -3317,9 +3347,10 @@ She was silent after this, for Khaled’s words were earnest and sank into her s
 After this Khaled never called Almasta to sit at his feet and sing to him, as he had done before, and Zehowah was constantly with him in her stead. At first Almasta supposed that Khaled only made a pretence of disregarding her, out of respect for his wife, but she soon perceived that he was indifferent and no longer noticed her. She then grew fierce and jealous, and her voice was not heard singing in the harem; but she went and took her needle again from the crevice in the pavement and hid it in her hair, and though Zehowah often called her, when Khaled was not in the house, she made as though she understood even less of the Arabic language than before and sat stupidly on the carpet, gazing at her hands. Zehowah wearied of her silence, for she understood the reason of it well enough.
 
 ===Chinese===
+
 此后她沉默了，因为哈立德的话恳切，沉进了她的灵魂。可她越是想想象他心里那股情焰是什么模样，就越发不懂：哈立德的有些行事本是愚蠢的，可她想那里面必定藏着某种智慧，根子扎在爱的天性里。
 
-“他说的不假，”她想，“我嫁他，是为了给我的臣民一位公正勇敢的王，而他既勇敢又公正。我也确实是个好妻子：别的男人若看一眼我的脸，我会羞得化掉；我又体贴他的需要，亲手摘他头上的凯菲耶头巾（kefiyeh），替他抚平软垫，他想要什么饮食便端来。宫里的财宝我可曾短过他一样？他要再娶，我可曾拦过？直到今天，我还当这爱的空谈没多少意思，当他说这些不过是想找借口娶阿尔玛斯塔——她爱他。可我碰巧说破他想让我吃醋，他就认了实情。老妇人们讲的爱情故事，说的都是远遥相望、却受阻不能成婚的年轻人。可我们早已成婚。这真是难懂得很。”
+“他说的不假，”她想，“我嫁他，是为了给我的臣民一位公正勇敢的王，而他既勇敢又公正。我也确实是个好妻子：别的男人若看一眼我的脸，我会羞得化掉；我又体贴他的需要，亲手摘他头上的凯菲耶头巾（kefiyeh），替他抚平软垫，他想要什么饮食便端来。宫里的财宝我可曾短过他一样？他要再娶，我可曾拦过？直到今天，我还当这爱的空谈没多少意思，当他说这些不过是想找借口娶阿尔玛斯塔——她爱他。可我碰巧说破他想让我吃醋，他就认了实情。老妇人们讲的爱情故事，说的都是遥遥相望、却受阻不能成婚的年轻人。可我们早已成婚。这真是难懂得很。”
 
 从此哈立德再不像从前那样叫阿尔玛斯塔坐在脚边唱歌了，泽霍瓦时时在他身边替代了她。起初阿尔玛斯塔还当哈立德只是顾念妻子，装作不理会她，可她很快便看出他是真的冷淡，再也不留意她了。她于是变得凶狠而嫉妒，内院里再听不见她唱歌；她去把那根针从地缝里重新取出来，藏回发间。哈立德不在家时，泽霍瓦常唤她，她却装作连阿拉伯语都比从前更不懂了，傻坐在地毯上盯着自己的手。泽霍瓦烦透了她的沉默，因为她太明白这沉默的缘故了。
 
@@ -3453,7 +3484,8 @@ On that day Khaled sent for the young man of whom he had spoken, whose name was 
 The marriage was therefore celebrated in the customary manner, and no harm came to Abdullah. But as the autumn had now set in, he soon afterwards left the city, taking Almasta with him, to live in tents, after the manner of the Bedouins.
 
 ===Chinese===
-当天哈立德便派人去请他说的那个年轻人——名叫阿卜杜拉·伊本·穆罕默德·埃尔-赫里尔（Abdullah ibn Mohammed el Herir）——把阿尔玛斯塔许给他为妻。年轻人欢天喜地地接受了，因为他早听说过她惊人的美貌，何况得到的这位女子，先苏丹若在世多半会自己娶下，这更让他体面。哈立德还送了他一匹灰色母马作聘礼，外加一件漂亮的袍服。
+
+当天哈立德便派人去请他说的那个年轻人——名叫阿卜杜拉·伊本·穆罕默德·埃尔赫里尔（Abdullah ibn Mohammed el Herir）——把阿尔玛斯塔许给他为妻。年轻人欢天喜地地接受了，因为他早听说过她惊人的美貌，何况得到的这位女子，先苏丹若在世多半会自己娶下，这更让他体面。哈立德还送了他一匹灰色母马作聘礼，外加一件漂亮的袍服。
 
 婚礼于是按习俗办了，阿卜杜拉安然无恙。其时秋凉已至，他不久便带着阿尔玛斯塔离了城，照贝都因人的方式住帐篷去了。
 
@@ -3551,7 +3583,8 @@ Almasta had said this to please him, though it was not true. For she knew that m
 “O Abdullah, you are simple, and you believe all things!” cried Almasta. “But I heard of him in Basrah.”
 
 ===Chinese===
-“你夸的这个哈立德又是什么人？”阿尔玛斯塔问，“我在宫里住过，替他妻子梳过头，他渴了是我端水给他喝的，他的奸滑我岂能不如你清楚？他是你们部落的人吗？他的家世你数着指头数得上来吗——从他数到他祖父，一直数到伊斯玛仪和易卜拉欣（Abraham）？还是他是你认得的部落里的人，他的世世代代你也知道？可有人叫过他哈立德·伊本·穆罕默德，或哈立德·伊本·阿卜杜拉？他可曾提起过他父亲？他父亲这会儿多半正在喝滚水，黑天使正抡着铁锤砸他的头呢。可他口口声声说自己是从沙漠里来的。那么你们这些沙漠里的人，其实不认得沙漠，因为你们不知道他从哪里来。可偏偏有人知道，他就怕这些人，怕他们说出实话来毁了他。”
+
+“你夸的这个哈立德又是什么人？”阿尔玛斯塔问，“我在宫里住过，替他妻子梳过头，他渴了是我端水给他喝的，他的奸滑我岂能不如你清楚？他是你们部落的人吗？他的家世你数着指头数得上来吗——从他数到他祖父，一直数到伊斯玛仪和易卜拉希姆（Abraham）？还是他是你认得的部落里的人，他的世世代代你也知道？可有人叫过他哈立德·伊本·穆罕默德，或哈立德·伊本·阿卜杜拉？他可曾提起过他父亲？他父亲这会儿多半正在喝滚水，黑天使正抡着铁锤砸他的头呢。可他口口声声说自己是从沙漠里来的。那么你们这些沙漠里的人，其实不认得沙漠，因为你们不知道他从哪里来。可偏偏有人知道，他就怕这些人，怕他们说出实话来毁了他。”
 
 “这些都是没影儿的闲话，”阿卜杜拉说，“苏丹若没有查问过他的家世，会把女儿和你说的那些财宝全都许给这样一个人吗？就算苏丹没对我们说起这事，哈立德自己也闭口不言，那必定有他们的缘故。说不定哈立德家族同里雅得的哪位大人物之间有血仇，他说出父亲的名字，就有性命之忧。安拉知道。这不关我们的事。”
 
@@ -3592,11 +3625,12 @@ Then Abdullah laughed aloud.
 “Who shall deliver over the Bedouin to a white-faced people, who live on boiled chestnuts and ride astride of a camel? And when a man has got a kingdom, why should he give it up to anyone, except under force?”
 
 ===Chinese===
+
 “他是个出了名的人物，也是个强盗，”阿尔玛斯塔答道，“因为他是波斯人，是什叶派，暗地里向阿里祷告。他作下的无法无天的事太多，整个波斯都悬了重赏买他的脑袋，他便逃进了阿拉伯，凭着他的胆大和奸猾娶了泽霍瓦。如今他立下了密约，要把内志王国出卖给波斯人。”
 
 阿卜杜拉听了放声大笑。
 
-“谁能把贝都因人交到一群面粉脸色的货色手里——靠煮栗子过活、跨骑骆驼的民族？再说，一个人既已得了王国，若不是迫于刀兵，为什么要把他让给旁人？”
+“谁能把贝都因人交到一群面粉脸色的货色手里——靠煮栗子过活、跨骑骆驼的民族？再说，一个人既已得了王国，若不是迫于刀兵，为什么要把它让给旁人？”
 
 ===Original===
 “There is a reason for this, too,” Almasta answered unabashed. “For the King of the Persians, whom they call the Padeshah, has an only daughter, of great beauty, and Khaled is to receive her in marriage as the price of Nejed. Then he will by treachery destroy the Padeshah’s sons and will inherit Persia also, as he has inherited Nejed; and after that he will make war upon the Romans in Stamboul and will become the master of the whole world.”
@@ -3938,11 +3972,12 @@ The next also found an answer, having collected his thoughts while the others we
 “This is a fable,” said Khaled, “and it is not without truth. I am the sheepdog and the people are the sheep. But in the name of Allah, which are the foxes?”
 
 ===Chinese===
+
 “哈立德啊！”那人叫道，“难道牛奶酸了，只因为女奴起了个谎念，心想‘我说它坏了，人家就会把它赏给我喝’？难道蜂蜜苦了，只因为厨子往甜食里搁了盐？难道天黑了，只因为妇人关上门窗，要把太阳关在外头？”
 
 再旁边一位也寻出了答话，他是在别人说话的当儿把心思攒齐的。
 
-“从前有个人，”他说，“在塔巴尔沙玛尔（Tabal Shammar）放羊，狗同羊一起关在羊圈里。傍晚来了两只狐狸，一只对那人说：‘凡狗皆是狼，我们在山里见过它们的同类，你的狗也是狼，会把你的羊吃光。快快杀了它，把尸首扔出去。’另一只狐狸对羊说：‘多少羊倒挂在屠户的架子上！多少狗住在羊圈里！这世道对清白无辜的人真是险恶。’羊起先被说动了，可是不多时狗窜出去，咬住一只狐狸折断了它的脖子，那人又拿石头砸中另一只，它也死了。于是羊彼此说道：‘狐狸遭了应得的报应，因为它们是说谎者和强盗，狗和主人保护了我们；他们若真想毁掉我们，就不会这样做了。’百姓也是一样，哈立德啊。你若放任说谎的人不受惩治，百姓就会相信他们；你若除灭了他们，大众的信心就会重新归向你。”
+“从前有个人，”他说，“在塔巴勒沙玛尔（Tabal Shammar）放羊，狗同羊一起关在羊圈里。傍晚来了两只狐狸，一只对那人说：‘凡狗皆是狼，我们在山里见过它们的同类，你的狗也是狼，会把你的羊吃光。快快杀了它，把尸首扔出去。’另一只狐狸对羊说：‘多少羊倒挂在屠户的架子上！多少狗住在羊圈里！这世道对清白无辜的人真是险恶。’羊起先被说动了，可是不多时狗窜出去，咬住一只狐狸折断了它的脖子，那人又拿石头砸中另一只，它也死了。于是羊彼此说道：‘狐狸遭了应得的报应，因为它们是说谎者和强盗，狗和主人保护了我们；他们若真想毁掉我们，就不会这样做了。’百姓也是一样，哈立德啊。你若放任说谎的人不受惩治，百姓就会相信他们；你若除灭了他们，大众的信心就会重新归向你。”
 
 “这是个寓言，”哈立德说，“并非没有道理。我是牧羊犬，百姓是羊。可是凭安拉之名，狐狸是哪些人呢？”
 
@@ -3958,11 +3993,12 @@ Then he turned to another, an old man who was the Kadi, celebrated for his wisdo
 “Allah is wise, and knows,” answered the Kadi, but he would say nothing more.
 
 ===Chinese===
+
 随后他转向另一位，那是个老人，是教法官，以智慧和大清真寺里的宗教讲学闻名。
 
 “我把你留在最后问，”哈立德说，“因为你最有智慧，而最有智慧的话放在最后听，最容易记住。我们点灯的时候，先往灯里倒水，再倒油浮在水面上，然后放灯芯，最后拿火把把灯点着，黑暗就消失了。所以，教法官啊，请点亮我们的灯，让我们看个清楚。”
 
-“哈立德啊，”教法官答道，“我老了，见过世面。砍掉一两条树枝，毁不掉一棵树。必须斫到根上。如今这棵长起来的谎言之树，根子就在这里：我们和百姓都不知道你从何处来，也不知道你父亲叫什么名字。虽说我本人绝不敢放肆去问安拉把赐给人的恩物从哪里取来，却有许多人心怀不满，会怀着妒忌四处生事，直到他们的疑问得到解答。你若问我有何良策，我说：请当着我们这些在场的人，讲明你属于哪个部落，因为我们相信你同我们中间最优秀的人一样，是个纯粹的贝都因人；再说出你父亲的名字——愿他平安。我们是在位掌权的人，自会去对百姓讲，我还要在大清真寺的讲坛上向他们宣讲，他们便会信我们。到那时一切都完了结，谎言会像冬夜寒霜落到营地上时、晚间篝火的余烬一般熄灭。但你若不肯说，我本人并不会因此往坏处想你；何况你是主上，我们是臣仆，只要你身为国王、把善恶握在手中一日，便始终如此。”
+“哈立德啊，”教法官答道，“我老了，见过世面。砍掉一两条树枝，毁不掉一棵树。必须斫到根上。如今这棵长起来的谎言之树，根子就在这里：我们和百姓都不知道你从何处来，也不知道你父亲叫什么名字。虽说我本人绝不敢放肆去问安拉把赐给人的恩物从哪里取来，却有许多人心怀不满，会怀着妒忌四处生事，直到他们的疑问得到解答。你若问我有何良策，我说：请当着我们这些在场的人，讲明你属于哪个部落，因为我们相信你同我们中间最优秀的人一样，是个纯粹的贝都因人；再说出你父亲的名字——愿他平安。我们是在位掌权的人，自会去对百姓讲，我还要在大清真寺的讲坛上向他们宣讲，他们便会信我们。到那时一切便了结了，谎言会像冬夜寒霜落到营地上时、晚间篝火的余烬一般熄灭。但你若不肯说，我本人并不会因此往坏处想你；何况你是主上，我们是臣仆，只要你身为国王、把善恶握在手中一日，便始终如此。”
 
 “‘只要我身为国王，’”哈立德重复道，“那么你认为，我若不说出父亲的名字，如今这个位子便坐不长久了。”
 
@@ -4151,13 +4187,14 @@ On that day Khaled again called the chief men together in his *kahwah*, and addr
 So they departed, shaking their heads, but saying nothing.
 
 ===Chinese===
+
 哈立德心里全明白了。他起身离座，走了出去，想独自待着。他知道此刻四面八方都被危险围住，连妻子那里也讨不到安慰，因为她也把他当成了骗子。
 
 “真的，”他自言自语道，“安拉加在我身上的，是一件办不成的差事。得一个女人的爱，比征服王国还难；一剑扫荡一支大军，也比叫一个女人相信她不愿相信的事容易。如今结局近了。她永远不会爱我，这一场争斗里我孤身对抗众人，必死无疑。安拉自然不是造我来逃跑的，再说，活下去也已没有理由了。”
 
 当天，哈立德又把头人们召到*卡赫瓦*厅里，简短地讲了话。
 
-“里雅得的众人，”他说，“我知道有一桩阴谋，要推翻我、毁灭我，而且我敢说，你们自己就在同谋之列。我不会告诉你们我是谁，但我凭安拉起誓，我既不是波斯人，也不是强盗，更不是什叶派。你们多半会乘我不备下手，可你们不会发现我在酣睡。我能杀你们多少人，便杀多少，随后我自己无疑也会被杀，因为我孤身一人，你们那边却有成千上万。*Min Allah*﻿——一切都在安拉手中。平安地去吧。”
+“里雅得的众人，”他说，“我知道有一桩阴谋，要推翻我、毁灭我，而且我敢说，你们自己就在同谋之列。我不会告诉你们我是谁，但我凭安拉起誓，我既不是波斯人，也不是强盗，更不是什叶派。你们多半会乘我不备下手，可你们不会发现我在酣睡。我能杀你们多少人，便杀多少，随后我自己无疑也会被杀，因为我孤身一人，你们那边却有成千上万。*Min Allah*——一切都在安拉手中。平安地去吧。”
 
 于是他们摇着头走了，一句话也没有说。
 
@@ -4189,7 +4226,8 @@ Then the others looked, and at last one of them spoke, a hunchback having but on
 “If that is the case, I will indeed give thanks,” answered the blind man, “for there is little in my barley-sack, less in my wallet and nothing at all in my stomach. Allah is gracious and compassionate!”
 
 ===Chinese===
-“准是个朝觐的。”一个年轻乞丐答道。他是个外乡人，却不知怎么靠没有双腿找到了里雅得来。
+
+“准是个朝觐的。”一个年轻乞丐答道。他是个外乡人，没有双腿，却不知怎么寻到了里雅得来。
 
 “埃及的蠢驴，”谢赫申斥道，“朝觐的人会骑着纯血的骏马全速飞奔吗？你的眼睛倒是睁着，耳朵却叫愚蠢的酣睡堵聋了，那种觉是睡不醒的。那是匹好马，马上骑着个轻骑手。说真的，在去麦加（Mecca）的大路上这样狂奔的人，必定是急着想被人称作哈吉。”
 
@@ -4281,13 +4319,14 @@ But the blind man laughed in his beard.
 “I did not know this,” answered the Bedouin. “But the knowledge does not change my plan. Now hear me. You are the Sheikh of all the beggars in Riad﻿—may Allah send you long life and much gain﻿—they are an army and you are a captain. Moreover the beggars are doubtless attached to Khaled by his generosity, and all of you say in your hearts that under Abdullah there may be more sticks and less barley for you.”
 
 ===Chinese===
+
 “这实在是糊涂事了，”乞丐们的谢赫说，“你在沙漠里遇上了热风，脑子被它吹乱了。我求你随我进城到我住处用些点心，至少让我打发人去井里打点水来你喝。”
 
 “我的头脑清凉，也不渴，这个时节也刮不了热风。听我说。我告诉你怎样把哈立德从毁灭里救出来，你将得到的金子超过你梦中所见，还有一座宅子、华美的衣裳，和一个好人家的年轻妻子安慰你的晚年。这桩事又容易又稳妥，报酬却大，只有你能做成这一件、挣得那一件。”
 
 “我看得出，”瞎子说，“你当真是认真的，可我不明白我能做什么。我们知道哈立德已得了预警，因为没过几天前，他把里雅得的头人们连同教法官召进宫去，不肯说出他父亲的名字，只说他们若动手攻他，他能杀多少便杀多少。”
 
-“这个我不知道，”贝都因人答道，“可知道了也不改我的主意。听我说。你是里雅得全城乞丐的谢赫﻿——愿安拉赐你长寿、多多进益﻿——他们是一支军队，而你是统领。再者，乞丐们承哈立德慷慨之恩，必然向着他，你们心里都在说，在阿卜杜拉治下，棍子或许更多，大麦或许更少。”
+“这个我不知道，”贝都因人答道，“可知道了也不改我的主意。听我说。你是里雅得全城乞丐的谢赫——愿安拉赐你长寿、多多进益——他们是一支军队，而你是统领。再者，乞丐们承哈立德慷慨之恩，必然向着他，你们心里都在说，在阿卜杜拉治下，棍子或许更多，大麦或许更少。”
 
 ===Original===
 “This is true. But then, my brother, it is otherwise with you, for you are of Abdullah’s tribe and will have honour and riches if he is made Sultan. How then is my advantage also yours?”
@@ -4317,9 +4356,10 @@ But the blind man laughed in his beard.
 “I have thought of it long in the nights of winter, both by the camp fire and in my tent and on the march. But I have told no one, nor will tell anyone until all is done. But so soon as you have taken Abdullah and hidden him, let me know of it. To this end, when we are encamped outside the city I will come every evening to prayers in the great mosque and afterwards will wait for you near the door. As soon as I know that Abdullah is out of finding I will spread the report that he is lost, and before long all our tribe will give up the search, being indeed glad to get rid of him. And the rest is in the hand of Allah. I have done what I can, you must now do your share.”
 
 ===Chinese===
+
 “这算什么话？”瞎子摇着头问，“你要我做的事，我怎么能办到？”
 
-“这容易得很，因为我知道你同你的伙伴们亲如一人，为着共同的利益过活。你只管去把我的话告诉众乞丐，不必害怕，他们不会出卖你。等阿卜杜拉独自在城里走动时，你们埋伏下来，在窄街上轻易就能截住他，你们二三十个人跟在他身后讨施舍，把他四面围住。然后扑上去，捆了他，悄悄带到你们哪一处住处藏起来，叫谁也寻不着，直等风头过去。这样你就救了哈立德和这个王国，等一切平静了，再把他交出去，让王宫里和所有信过他的人拿他取笑。这事没什么可怕的，而且我敢说，阿卜杜勒·克里姆之子立刻就会当上我们部落的谢赫，阿卜杜拉也就回不去了。”
+“这容易得很，因为我知道你同你的伙伴们亲如一人，为着共同的利益过活。你只管去把我的话告诉众乞丐，不必害怕，他们不会出卖你。等阿卜杜拉独自在城里走动时，你们埋伏下来，在窄街上轻易就能截住他，你们四五十个人跟在他身后讨施舍，把他四面围住。然后扑上去，捆了他，悄悄带到你们哪一处住处藏起来，叫谁也寻不着，直等风头过去。这样你就救了哈立德和这个王国，等一切平静了，再把他交出去，让王宫里和所有信过他的人拿他取笑。这事没什么可怕的，而且我敢说，阿卜杜勒·克里姆之子立刻就会当上我们部落的谢赫，阿卜杜拉也就回不去了。”
 
 “你可真够精明的，我的兄弟，”乞丐们的谢赫笑道，捋着胡子，“这是个好主意，好在简单，哈立德会感激我们，把我们乞丐抬举到十分。我方才不是说这玩笑开得好么？它实在比我起先想的还要好，还更有赚头。”
 
@@ -4442,11 +4482,12 @@ The beggars saw that this plan was wise and safe for themselves, and they did as
 “It is well,” said the blind man. “The cat is now asleep, and dreams of mice, but he shall wake in the midst of dogs. Abdullah will not leave his house tonight, for it is late, and though he is not afraid in the daytime, he will not go out much at night, lest a secret messenger from Khaled, bearing evil in his hand, should meet him by the way. But tomorrow before dawn, some of us will wait in the neighbourhood of his house, and two or three score of others feigning to be all blind, as I am, must always be near at hand, watching us. We will then begin to importune him for alms, flattering him with fine language, as though we knew his plans. And this we will do continually, when he is abroad, until one day to escape from us he will turn quickly into a narrow street, supposing that we cannot see him. For he will not wish to be pursued by our cries in the bazaar lest he be obliged for shame to give something to each. Then those who can see will open their eyes and we will catch him in the lane, and bind rags over his head so that he cannot cry out, and lead him away to my dwelling by the Yemamah gate. And if any meet us by the way and inquire whom we are taking with us, we will say that he is one of ourselves, who is an epileptic and has fallen down in a fit, and that we are taking him to the farrier’s by the gate, to be burned with red-hot irons for his recovery, as the physicians recommend in such cases. Surely we have now foreseen most things, but if we have forgotten anything, Allah will doubtless provide.”
 
 ===Chinese===
+
 “但愿安拉不许我们见血，”谢赫答道，“等阿卜杜勒·克里姆之子当了部落谢赫，阿卜杜拉多半就不想回他的人那里去了。况且这人的处置，自有哈立德来断，他多半会砍掉他的头。眼下先要从我们中间挑出探子，每座城门两个，共二十二个人，守候阿卜杜拉。我们不知道他几时来；望见他进城的两个探子都得跟着他，看他到哪里去，然后一个立刻去通知众人，另一个守在原地等他。从进城那一刻起，他走到哪里都逃不出我们的耳目，早晚有一天，我们会趁黄昏在城里哪条窄街上逮住他。”
 
 乞丐们看这主意对自己又稳妥又聪明，便照谢赫说的办，在各座城门都派了人守候阿卜杜拉。他果然离得不远，没过几天，便在傍晚骑马进了城，跟着几个奴隶和两个贝都因人，他的妻子阿尔玛斯塔骑着一头骆驼走在他们中间。他没有蒙面，守门两个乞丐一眼便认出了他。两人都跟了上去，直到他进了自家的宅子；于是一个坐在街上看守，等他出来，又向随他来的人讨施舍，直讨到他们连同牲口也都进了门；另一个赶紧去找谢赫报信：阿卜杜拉来了，如今正在自己家里。
 
-“这就好，”瞎子说，“猫如今睡着了，梦见耗子，可他要在狗群里醒来。阿卜杜拉今夜不会出他的宅子，天已晚了；他白天虽不怕，夜里却不常出门，生怕哈立德的密使手里攥着祸事，半路上迎着他。可明天天亮之前，我们几个人就在他宅子附近守着，另外二三十人装作和我一样全是瞎子，必须总在近旁看着我们。我们就缠着他讨施舍，用好话奉承他，仿佛我们识得他的计策。他出门在外，我们就日日如此，直到有一天他为了躲开我们，一头拐进窄街，以为我们看不见他——他不肯让我们一路叫喊着追进集市，免得臊得只好见人就赏。那时看得见的便睁开眼，我们在巷子里逮住他，用破布缠住他的头叫他喊不出声，把他带到我亚玛玛门边的住处去。路上若有人撞见，问我们带走的是谁，就说他是我们自己人，犯了羊癫疯倒在地上，我们正送他去城门边蹄铁匠那里，照医师们在这种情况下开的方子，用烧红的烙铁烙一烙，好叫他痊愈。如今我们多半都料到了；若还有什么没想到的，安拉必定补上。”
+“这就好，”瞎子说，“猫如今睡着了，梦见耗子，可他要在狗群里醒来。阿卜杜拉今夜不会出他的宅子，天已晚了；他白天虽不怕，夜里却不常出门，生怕哈立德的密使手里攥着祸事，半路上迎着他。可明天天亮之前，我们几个人就在他宅子附近守着，另外四五十人装作和我一样全是瞎子，必须总在近旁看着我们。我们就缠着他讨施舍，用好话奉承他，仿佛我们识得他的计策。他出门在外，我们就日日如此，直到有一天他为了躲开我们，一头拐进窄街，以为我们看不见他——他不肯让我们一路叫喊着追进集市，免得臊得只好见人就赏。那时看得见的便睁开眼，我们在巷子里逮住他，用破布缠住他的头叫他喊不出声，把他带到我亚玛玛门边的住处去。路上若有人撞见，问我们带走的是谁，就说他是我们自己人，犯了羊癫疯倒在地上，我们正送他去城门边蹄铁匠那里，照医师们在这种情况下开的方子，用烧红的烙铁烙一烙，好叫他痊愈。如今我们多半都料到了；若还有什么没想到的，安拉必定补上。”
 
 ===Original===
 All the beggars in council approved this plan, for they saw that it could be easily carried out, if they could only catch Abdullah in a lonely street at the hour of prayer when few persons are passing.
@@ -4522,7 +4563,8 @@ Abdullah was not dissatisfied with these words, and the beggars said much more t
 The hour of prayer was passed and it was almost the time when lights are extinguished. Then Abdullah took his sword under his aba, and also a good knife, which he had proved in battle, and which in his hand would pierce a coat of mail as though it were silk. Almasta, his wife, also made a bundle of woman’s clothing and carried it in her arms. For they intended to go to a lonely place by the city wall, that Abdullah might there put on female garments, before entering the palace. He feared, indeed, lest if it were afterwards known by what disguise he had accomplished his purpose, he might receive some name in derision, from which he should never escape so long as he lived. Yet he had no choice but to dress as a woman, since he could not otherwise by any means have gone into the harem.
 
 ===Chinese===
-“看哪，谢赫中的谢赫！”他们喊道，“他右手擎着金子，左手捧着银子。*Yallah*！求安拉赐他长寿兴旺，因为他爱护穷人，他的名号便是大施主。他不是‘埃尔赫里尔’，分明是‘拉赫曼’（Er Rahman）——仁慈从他心里满溢，就像小钱从他钱袋里满得往外洒。来呀，兄弟们，尝尝他慈善的味道，那是一棵结满蜜枣的椰枣树旁一口常流的甘泉！呀，阿卜杜拉，安拉的仆人，我们爱你！你是我们的爹娘。你的卡菲耶（kefiyeh）头巾，就是我们朝觐路上的前导旗。来呀，兄弟们，尝尝他慈善的味道。”
+
+“看哪，谢赫中的谢赫！”他们喊道，“他右手擎着金子，左手捧着银子。*Yallah*！求安拉赐他长寿兴旺，因为他爱护穷人，他的名号便是大施主。他不是‘埃尔赫里尔’，分明是‘拉赫曼’（Er Rahman）——仁慈从他心里满溢，就像小钱从他钱袋里满得往外洒。来呀，兄弟们，尝尝他慈善的味道，那是一棵结满蜜枣的椰枣树旁一口常流的甘泉！呀，阿卜杜拉，安拉的仆人，我们爱你！你是我们的爹娘。你的凯菲耶（kefiyeh）头巾，就是我们朝觐路上的前导旗。来呀，兄弟们，尝尝他慈善的味道。”
 
 这些话叫阿卜杜拉听着受用。乞丐们还说了许多大同小异的好话，他都当做人望的凭据，于是不时解开钱袋，成把地把钱撒进人群，也不计较破费——反正不出几天，里雅得的全部财宝就都是他的了。乞丐们却大失所望，他们原盼着他是个吝啬鬼，会设法钻进偏僻窄巷甩开他们，好叫他们下手。于是他们一天比一天缠得更紧，想耗尽他的耐心和善心。这一着却落了空，他们不明白，这种人的虚荣心是用不完的，不识价钱。阿卜杜拉也宁可白天在外走动，不拣傍晚或清晨，因为他愿意让大众看见，听人议论他走过集市。然而到末了的那个晚上，他还是落进了乞丐谢赫的手里，祸事找上了他。
 
@@ -4592,11 +4634,12 @@ By this time the blind Sheikh of the beggars was present, and he pushed forward,
 “My friend,” said Abdullah, interrupting him again, “I pray you to let me go forward now, for I have a very important matter in hand, though it is with difficulty that I tear myself away from your society and I would willingly listen much longer to the words of the wise.”
 
 ===Chinese===
-“你们这些贪心的！”他叫道，“我说过多少回，叫你们别这样死缠？可你们围着他，像黄蜂叮着一枚椰枣，仗着他心肠好，挤不下了就互相挤。饶了他们吧，阿卜杜拉！”他转脸对他说，“因为他们长着豺狼的胃口，却只有小孩子的悟性。他们伸进盘里的手小得像乌鸦爪子，抽出来时瞧着倒有骆驼蹄子那么大。他们的举止也是﻿——”
+
+“你们这些贪心的！”他叫道，“我说过多少回，叫你们别这样死缠？可你们围着他，像黄蜂叮着一枚椰枣，仗着他心肠好，挤不下了就互相挤。饶了他们吧，阿卜杜拉！”他转脸对他说，“因为他们长着豺狼的胃口，却只有小孩子的悟性。他们伸进盘里的手小得像乌鸦爪子，抽出来时瞧着倒有骆驼蹄子那么大。他们的举止也是——”
 
 “我的朋友，”阿卜杜拉说，“能给的我都给了。请放我过去吧，我有要紧的事，可人围得这样密，我一步也挪不动。明天我大大地布施给你们众人。”
 
-“您仁慈面容的光辉于我们足矣，”乞丐们的谢赫答道，“连我这个瞎子也叫它的光芒暖着了，像春天的太阳照着一般，我肚子里的饿也叫您那无与伦比的口才之蜜喂饱了﻿——”
+“您仁慈面容的光辉于我们足矣，”乞丐们的谢赫答道，“连我这个瞎子也叫它的光芒暖着了，像春天的太阳照着一般，我肚子里的饿也叫您那无与伦比的口才之蜜喂饱了——”
 
 “我的朋友，”阿卜杜拉又打断他，“求你现在放我往前去吧，我手头有十分要紧的大事，虽然离开您的陪伴真叫人难舍，智者的话我本愿意再多听上一阵。”
 
@@ -4765,9 +4808,10 @@ Then there was the sound of a blow, and the man who was speaking was struck on t
 “Peace and be silent!” said a voice. “They who speak lies will receive no share with the rest when the time comes.”
 
 ===Chinese===
+
 “这话不假，”另一些人应道，“再说，进王宫何用阿卜杜拉帮忙？没有他，我们照样砸得开大门，杀得了卫兵，也杀得了哈立德本人。只是我们自己不愿见一个向来待我们极为慷慨之人的血，也不信哈伊勒那批骆驼暗中驮宝的传闻。罢了，命里注定的总要发生，我们坐在这儿看一宿星星，就白白得一大笔金子。”
 
-“骆驼的事不是真的，”有一个人独自开口，“我就是赶那趟骆驼的，路上饿了，解开了一包货。凭安拉！里面除了麦子什么都没有，麦子又白又好；别的什么也没有，连几个小钱都没有﻿——”
+“骆驼的事不是真的，”有一个人独自开口，“我就是赶那趟骆驼的，路上饿了，解开了一包货。凭安拉！里面除了麦子什么都没有，麦子又白又好；别的什么也没有，连几个小钱都没有——”
 
 随即响起一记耳光，说话的人嘴上挨了一下，话被打断了。
 
@@ -4917,13 +4961,14 @@ Khaled turned away his head, smiling bitterly, for he desired not to see the sat
 “You believed it yesterday, you believe it today, and you will believe it tomorrow when you are free to make choice of some other man﻿—whom you will doubtless love.”
 
 ===Chinese===
+
 “这个玩笑开得可怜，”她低声答道，巴尔巴特琴从她膝上滚落，掉在身旁的地毯上。
 
 “我不是说笑，我不想叫你失望，摆脱了我，你自然要高兴的。不过你若肯唱歌给我听，我是欢喜的，这夜实在太长了。”
 
 “你以为我会信你这话么？”过了半晌，泽霍瓦问道。
 
-“你昨天信，今天信，等你自由了，另拣了一个男人﻿——你无疑会爱的那个男人——明天你还是会信。”
+“你昨天信，今天信，等你自由了，另拣了一个男人——你无疑会爱的那个男人——明天你还是会信。”
 
 ===Original===
 “Yet I know that it is not true,” she said suddenly.
@@ -4935,9 +4980,10 @@ Khaled turned away his head, smiling bitterly, for he desired not to see the sat
 “Will you sing to me again, Zehowah?” he repeated. “I like your sad music.”
 
 ===Chinese===
+
 “可我知道这不是真的。”她忽然说。
 
-“太迟了，”哈立德答道，“我越爱你，越看清你对我何等少信﻿——我也越难信你。再为我唱一支好么？”
+“太迟了，”哈立德答道，“我越爱你，越看清你对我何等少信——我也越难信你。再为我唱一支好么？”
 
 “这话说得太狠、太苦了。”泽霍瓦叹了口气，望着他。
 
@@ -5007,13 +5053,14 @@ He looked towards the door as though he would say nothing further. Zehowah sighe
 Then Zehowah took up the *barbat* and began to sing a careless song not like any which Khaled had ever heard. This is the song﻿—
 
 ===Chinese===
+
 他朝门口望去，仿佛再没有什么可说的了。泽霍瓦叹了口气，她不懂他，却在心口那层娇嫩的薄膜上受了伤——那膜隔开外面骄傲的荒漠和里面爱的园圃，两不相属，却像一面帷幕把两者分开。帷幕一旦裂开一道口子，骄傲便俯视着爱，狠狠讥诮；爱便仰望着骄傲，流下火一样的泪。
 
 “你恨我，我很难过。”她说，可这话在她口中苦涩难当，像一眼被仇人投了苦艾的泉水，从此叫谁也无法再饮。
 
 “安拉是伟大的！”哈立德想道，“这已经是一步进展了。”
 
-泽霍瓦重新拿起巴尔巴特琴，唱起一支散漫无羁的歌，哈立德从未听过这样的调子。歌是这样唱的﻿——
+泽霍瓦重新拿起巴尔巴特琴，唱起一支散漫无羁的歌，哈立德从未听过这样的调子。歌是这样唱的——
 
 ===Original===
 > “The fisherman of Oman tied the halter under his arms,
@@ -5133,6 +5180,7 @@ Then Zehowah took up the *barbat* and began to sing a careless song not like any
  When the sky was as blue as the sea in winter.”
 
 ===Chinese===
+
 > “阿曼的渔夫把绳套系在腋下，
 
 > 天空蓝得像冬日的海。
@@ -5149,7 +5197,7 @@ Then Zehowah took up the *barbat* and began to sing a careless song not like any
 
 > 渔夫瞧见黑暗里两只螃蟹之间躺着一只粗糙的贝壳，
 
-> “那壳里必定有一颗大珍珠，”他说。
+> ‘那壳里必定有一颗大珍珠，’他说。
 
 > 可他刚要伸手，两只螃蟹一齐扑来，钳住了他的手。
 
@@ -5165,19 +5213,19 @@ Then Zehowah took up the *barbat* and began to sing a careless song not like any
 
 > 风掠过蓝得像冬日之天的海面。
 
-> “这片海里没有珍珠，”他对同伴们说，
+> ‘这片海里没有珍珠，’他对同伴们说，
 
-> “谁想潜水，这里有的是螃蟹。”
+> ‘谁想潜水，这里有的是螃蟹。’
 
 > 一个同伴瞧见螃蟹腿间夹着的贝壳，
 
 > 他掰开它，找到一颗价值一个王国的珍珠。
 
-> “珍珠归我，螃蟹赏你吃，”他对渔夫说，
+> ‘珍珠归我，螃蟹赏你吃，’他对渔夫说，
 
-> “既然你说这片海里没有珍珠，
+> ‘既然你说这片海里没有珍珠，
 
-> 这片蓝得像冬日之天的海。”
+> 这片蓝得像冬日之天的海。’
 
 > 渔夫一拳打去，要抢那颗珍珠，
 
@@ -5185,11 +5233,11 @@ Then Zehowah took up the *barbat* and began to sing a careless song not like any
 
 > 沉进那蓝得像冬日之天的海里。
 
-> “我要绑上重物淹死你，”渔夫说，“你抢了我的财运。”
+> ‘我要绑上重物淹死你，’渔夫说，‘你抢了我的财运。’
 
-> “我没有抢你，兄弟啊，珍珠又回到了你找到它的地方，
+> ‘我没有抢你，兄弟啊，珍珠又回到了你找到它的地方，
 
-> 就在这蓝得像冬日之天的海里。”
+> 就在这蓝得像冬日之天的海里。’
 
 > 于是渔夫一次次徒劳地潜下去，
 
@@ -5447,7 +5495,8 @@ He would have passed by her, but still she held him and kept before him.
 “You shall not go!” she cried. “I will prevent you with my body. Pity, you say? Oh, Khaled! Is pity fierce? Is pity strong? Does pity burn like fire? You shall not go, I say!”
 
 ===Chinese===
-“有什么相干？凭安拉起誓，那就是我整条的命﻿——我决不放你走！”她用她柔弱的女人的双手抓住他的手腕，想把他推回去。
+
+“有什么相干？凭安拉起誓，那就是我整条的命——我决不放你走！”她用她柔弱的女人的双手抓住他的手腕，想把他推回去。
 
 “去吧，泽霍瓦，”他答道，轻轻把她从身前推开，“这就去吧，让我独自去会他们，只要知道你平安。因为你此刻觉出的纵然是怜悯，我知道也就仅止于此了。”
 
@@ -5463,11 +5512,12 @@ Then her hands grew cold upon his wrists, her cheeks burned and in her eyes ther
 “Not love? Khaled, Khaled﻿—my life, my breath, my soul﻿—breath of my life, life of my spirit﻿—oh, Khaled, you have never loved as I love you now!”
 
 ===Chinese===
+
 这时她搭在他腕上的双手渐渐变凉，脸颊却烧得通红，眼里燃着深深的、灼灼的光。外面的群情鼎沸声中，这一切哈立德都觉出了，都看见了。他的视线又模糊起来。凉气第三次拂上他的脸。
 
 “可这不可能是爱。”他迟疑地说。她却听见了。
 
-“不是爱？哈立德，哈立德﻿——我的命，我的呼吸，我的灵魂﻿——我生命的呼吸，我性灵的生命﻿——哦，哈立德，你从来不像我现在这样爱过你！”
+“不是爱？哈立德，哈立德——我的命，我的呼吸，我的灵魂——我生命的呼吸，我性灵的生命——哦，哈立德，你从来不曾像我现在爱你这样爱过！”
 
 ===Original===
 Her hands let go his wrists and clasped about his neck, and her face was hidden upon his shoulder while her breath came and went like the gusts of the burning storm in summer.
@@ -5525,11 +5575,12 @@ And so he would have stooped to take up his sword which had fallen upon the floo
 “The Angel was indeed here, for he brought me the soul that was promised, if you loved me. And now all is changed, for if we live, we get the victory and if we die we shall inherit paradise.”
 
 ===Chinese===
-“你原说要在这里等的，”她央求道，“若是非死不可，就让我们死在这里﻿——这样我们的命还能长上一点。”
+
+“你原说要在这里等的，”她央求道，“若是非死不可，就让我们死在这里——这样我们的命还能长上一点。”
 
 “我说过这话吗？那时我以为你不爱我，我原只打算为着自己杀几个，好叫我的血不至于白白流了。可现在，为了你，我要把他们统统杀尽，让死人的尸首给你垒成一道壁垒。”
 
-“哦，别去！”她又喊道，“我知道宫里有一条秘道，直通到城墙外头﻿——快来，还来得及，我们能逃出去﻿——安拉必保佑我们。真的，我昏倒在你怀里的时候，听见了一个天使的声音﻿——那天使一定还在我们身边，会一路照亮我们走的路。”
+“哦，别去！”她又喊道，“我知道宫里有一条秘道，直通到城墙外头——快来，还来得及，我们能逃出去——安拉必保佑我们。真的，我昏倒在你怀里的时候，听见了一个天使的声音——那天使一定还在我们身边，会一路照亮我们走的路。”
 
 “天使确实来过，因为你爱了我，他便把许下的灵魂给我带来了。如今一切都变了：我们若活，便得胜利；我们若死，便承受乐园。”
 
@@ -5541,9 +5592,10 @@ And Zehowah looked into his eyes and saw the living soul flaming within, and she
 Then he kissed her once more, and she kissed him, and putting one arm about her, he led her swiftly out by the passage towards the great gate. It was now broad dawn and the light was coming in by the narrow windows.
 
 ===Chinese===
+
 泽霍瓦望进他的眼睛，看见活的灵魂在里头灼灼燃烧，她信了他的话。
 
-“你要是从来都像现在这样，我早就一直爱你了。”她轻声说，一面俯身拾起他的剑，抽出来放进他手里。“方才你没看见的时候，我试过抡剑，”她说，“可它伤了我的手腕。来，哈立德﻿——我们一同去。”
+“你要是从来都像现在这样，我早就一直爱你了。”她轻声说，一面俯身拾起他的剑，抽出来放进他手里。“方才你没看见的时候，我试过抡剑，”她说，“可它伤了我的手腕。来，哈立德——我们一同去。”
 
 他又吻了她，她也吻了他。他一手揽住她，领着她沿过道疾步朝大门走去。这时天已大亮，晨光从窄窗里照了进来。
 
@@ -5569,7 +5621,8 @@ Then Khaled and Zehowah paused for a moment near the gate.
 So he went up to the gate, and Zehowah stood a little behind him so as to be free of the first sweep of his sword.
 
 ===Chinese===
-“我不离开你﻿——活着不离开，死了也不离开。”她答道。
+
+“我不离开你——活着不离开，死了也不离开。”她答道。
 
 “那就这样吧，”哈立德说，“我必尽力。如今就是一百个人也拦不住我的去路，我想五百个人里，我也能杀掉许多。”
 

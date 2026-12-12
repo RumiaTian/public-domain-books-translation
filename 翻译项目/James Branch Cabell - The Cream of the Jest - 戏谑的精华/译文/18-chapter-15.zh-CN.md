@@ -58,7 +58,7 @@ She kept silence; and he went on in lightheaded wonder as to what this dream, so
 
 「你是个窃贼？」她问道，若有所思。
 
-「不如这么说吧：在人生的严酷学堂里，我证明了自己是个不高明的拉丁文学生，时不时会把「我的」（*meum*）同「你的」（*tuum*）混为一谈。」
+「不如这么说吧：在人生的严酷学堂里，我证明了自己是个不高明的拉丁文学生，时不时会把『我的』（*meum*）同『你的』（*tuum*）混为一谈。」
 
 「杀人凶手呢？」
 
@@ -135,10 +135,6 @@ This much he heard and saw as her hand went out gladly toward him. Then as she t
 「哎呀，是霍文迪尔！我们又做起同一个梦来了！」
 
 她的手欣然向他伸来，他听到、看到的便是这么多。随后她一触到他，宇宙便仿佛围着费利克斯·肯纳斯顿合拢过来，恰似一只手握拢了一般，于是他已坐在书房的写字台前，面前搁着一片闪着微光的金属。
-
----
-
-			
 
 ===Original===
 

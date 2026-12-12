@@ -1,4 +1,4 @@
-## V Lee-on-the-Solent / 五 李-昂-索伦特
+## V Lee-on-the-Solent / V 李-昂-索伦特
 
 ===Original===
 When French woke next morning he found a brilliant sun pouring in through his window. A good omen, he thought, as he gazed out on a sea just as blue and sparkling as the Mediterranean had looked from the hotel in Nice at which he had stayed when investigating the wanderings of the Pyke cousins. With luck he would make progress today.
@@ -248,7 +248,7 @@ Caught in a splinter of one of the stern bottom boards was a tiny scrap—little
 
 他上了船，开始做他那种一丝不苟的检查。几乎立刻就得了报偿。
 
-挂在船尾一块舱底板的木刺上的，是一小片浅黄褐色的织物——比线头大不了多少。那色调正是达克小姐（Miss Darke）上装裙套装的色调；他先前留意到裙子上有道小口子，这一小片准能对上，对此他没有半点怀疑。
+挂在船尾一块舱底板的木刺上的，是一小片浅黄褐色的织物——比线头大不了多少。那色调正是达克小姐（Miss Darke）那身上衣和裙子的色调；他先前留意到裙子上有道小口子，这一小片准能对上，对此他没有半点怀疑。
 
 「依我看，这一来事情就定下来了，」他一面说，一面把这点收获小心收进一只信封。「是遇害姑娘裙子上的。我注意到裙子撕破过。现在再看看还有没有别的东西。」
 

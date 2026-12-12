@@ -28,9 +28,10 @@ Only the wind my loathed incense flings
  Unchangeable return of changeless things.
 
 ===Chinese===
-唯有风把我憎恶的香炉
 
- 甩向远远的远方；唯有在我头顶上
+唯有风把我憎恶的熏香
+
+ 吹向远远的远方；唯有在我头顶上
 
  白昼经过，白昼一逃黑夜便归来，
 
@@ -44,9 +45,10 @@ Unto the dead all things bring only pain,
  For the vile worms that gnaw it lying low;
 
 ===Chinese===
+
 对死者来说万物只带来痛苦，
 
- 我那已死的 心永远悲切，
+ 我那已死的心永远悲切，
 
  为了那些低低噬咬它的恶蛆；
 

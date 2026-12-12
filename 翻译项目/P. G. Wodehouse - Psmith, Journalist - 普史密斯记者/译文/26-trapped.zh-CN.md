@@ -179,6 +179,7 @@ He looked round the assembled company.
 He looked inquiringly at the long youth, who remained mute. Psmith clicked his tongue regretfully.
 
 ===Chinese===
+
 「雪茄就在桌上，」普史密斯殷勤地说，「搬椅子来坐，大伙儿乐呵乐呵。我起个头，先来一支歌。」
 
 他以丰厚的男中音——单片眼镜自始至终牢盯住雷佩托先生——一板一眼地唱起了《我只知道我爱你》（I only know I love thee）的第一段。
@@ -191,7 +192,7 @@ He looked inquiringly at the long youth, who remained mute. Psmith clicked his t
 
 他环视满座宾客。
 
-「接下来，」他说，「由奥托同志朗诵那首凄婉的小诗《宝宝的袜子如今成了漂洗袋》（Baby’s Sock is now a Blue-bag）。诸位先生，请为奥托同志保持肃静。」
+「接下来，」他说，「由奥托同志朗诵那首凄婉的小诗《宝宝的袜子如今成了漂洗袋》（Baby』s Sock is now a Blue-bag）。诸位先生，请为奥托同志保持肃静。」
 
 他询问地望着那高个青年，青年依旧哑然。普史密斯遗憾地咂了咂舌头。
 

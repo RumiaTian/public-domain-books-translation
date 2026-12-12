@@ -113,13 +113,14 @@ The door opened, and Pugsy announced Mr. Waring.
 The owner of the Pleasant Street Tenements was of what is usually called commanding presence. He was tall and broad, and more than a little stout. His face was clean-shaven and curiously expressionless. Bushy eyebrows topped a pair of cold grey eyes. He walked into the room with the air of one who is not wont to apologise for existing. There are some men who seem to fill any room in which they may be. Mr. Waring was one of these.
 
 ===Chinese===
+
 他坐下了。
 
 「威尔伯弗洛斯同志，」他说，「本刊事务眼下正处在危急关头，不过我看我们能渡过难关。」
 
 门开了，普格西通报沃林先生到。
 
-普莱森特街廉租公寓的房东生就一副通常所谓不怒自威的相貌。他高大宽阔，还不止有一点发福。脸刮得干干净净，却出奇地面无表情。浓密的眉毛压着一双冷灰色的眼睛。他走进屋来，那副神气，仿佛一个不惯为自己的存在向人道 歉的人。有些人似乎能把他们置身其中的任何房间填满。沃林先生便是此辈中人。
+普莱森特街廉租公寓的房东生就一副通常所谓不怒自威的相貌。他高大宽阔，还不止有一点发福。脸刮得干干净净，却出奇地面无表情。浓密的眉毛压着一双冷灰色的眼睛。他走进屋来，那副神气，仿佛一个不惯为自己的存在向人道歉的人。有些人似乎能把他们置身其中的任何房间填满。沃林先生便是此辈中人。
 
 ===Original===
 He set his hat down on the table without speaking. After which he looked at Mr. Wilberfloss, who shrank a little beneath his gaze.
@@ -251,9 +252,10 @@ Mr. Wilberfloss, thus suddenly pulled into the conversation, again leaped in his
 “What I propose to do,” continued Psmith, without waiting for an answer, “is to touch you for the good round sum of five thousand and three dollars.”
 
 ===Chinese===
+
 沃林先生未作评论。
 
-「唯一真正让我上心的，」普史密斯接着说，「是这些廉租公寓的事。我不久就要离开这个国家，重新掐住我在大长假开始时撒手的学问的咽喉。倘若不把普莱森特街一带的改造办妥就走，我将食不甘味。惊惶的呼声将传遍剑桥：『普史密斯不对劲了。他胃口倒了。他该试试布伦金索普肝郁香膏（Blenkinsop’s Balm for the Bilious）。』但什么香膏也救不了我。我只会像一株无人照料的百合，蔫了，慢慢枯萎下去。您总不乐意看到那步田地吧，威尔伯弗洛斯同志？」
+「唯一真正让我上心的，」普史密斯接着说，「是这些廉租公寓的事。我不久就要离开这个国家，重新掐住我在大长假开始时撒手的学问的咽喉。倘若不把普莱森特街一带的改造办妥就走，我将食不甘味。惊惶的呼声将传遍剑桥：『普史密斯不对劲了。他胃口倒了。他该试试布伦金索普肝郁香膏（Blenkinsop』s Balm for the Bilious）。』但什么香膏也救不了我。我只会像一株无人照料的百合，蔫了，慢慢枯萎下去。您总不乐意看到那步田地吧，威尔伯弗洛斯同志？」
 
 威尔伯弗洛斯先生被这样冷不丁拽进谈话，又在椅子上蹦了一下。
 

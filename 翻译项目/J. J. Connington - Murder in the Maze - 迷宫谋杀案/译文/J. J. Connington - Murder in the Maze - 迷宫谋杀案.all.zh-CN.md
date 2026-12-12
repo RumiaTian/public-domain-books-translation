@@ -76,9 +76,10 @@ The barrister nodded:
 “Constructive murder, simply. But that would be a trifle to Hackleton. He’d do anything for money.”
 
 ===Chinese===
+
 “那么你自认稳能拿下他？他自己心里有数吗？”
 “我料他有数。”
-“照我听到的种种，他这人讲起天良来，可没什么可夸口的。他是靠投机“棺材船”（超额投保、专等沉底的破船）起家的，对吧？我记得好像还不止一回跟保险公司闹过麻烦。”
+“照我听到的种种，他这人讲起天良来，可没什么可夸口的。他是靠投机‘棺材船’（超额投保、专等沉底的破船）起家的，对吧？我记得好像还不止一回跟保险公司闹过麻烦。”
 出庭律师点点头：
 “说白了，就是推定谋杀。可这对哈克尔顿不过是桩小事。为了钱，他什么都干得出来。”
 
@@ -310,9 +311,10 @@ The sound of the piano reasserted itself in the comparative silence which follow
 “It sounds like him. Since he had that attack of sleepy sickness he always fumbles a bit on his chords—doesn’t seem able to manage his fingers perfectly. That makes this din all the harder to bear.”
 
 ===Chinese===
+
 “我想，这是我那外甥在弹吧？”他质问道。
 “方才他还在花园里朝靶子掷飞镖，”斯滕内斯解释道，“不过我想，几分钟前他进屋了。”
-“听着就像他。自从害过那场嗜睡症，他按和弦总要打个磕绊——手指头好像总不能完全听使唤。这样一来，这片噪音就更叫人难以忍受了。”
+“听着就像他。自从害过那场嗜睡性脑炎，他按和弦总要打个磕绊——手指头好像总不能完全听使唤。这样一来，这片噪音就更叫人难以忍受了。”
 
 ===Original===
 Stenness refrained from any comment. Roger, after a pause, continued irritably.
@@ -339,7 +341,8 @@ In order to give his irritation time to cool down, Roger refrained from speaking
 “Must you hammer that piano for hours at a time, Arthur? I hate to interfere with your simple pleasures, of course; but the infernal din you make has had quite a long enough run. You’ve played ‘Frühlingsrauschen’ at least two dozen times today; and that’s just twenty-four times oftener than I want to hear it. You can cut it out of the bill, after this. In fact, you can leave the piano alone, once for all. I’m sick of hearing you play. You’re a nuisance to everyone, raising Pandemonium at all hours of the day. Find some quieter amusement, or clear out of the house.”
 
 ===Chinese===
-为了让火气有个冷却的工夫，罗杰没有立刻开口。他示意外甥坐下，自己则掏出雪茄匣，忙起的点烟的一应准备。雪茄燃得旺透了，他才转过身来。
+
+为了让火气有个冷却的工夫，罗杰没有立刻开口。他示意外甥坐下，自己则掏出雪茄烟盒，不慌不忙地做着点烟的一应准备。雪茄燃得旺透了，他才转过身来。
 “阿瑟，你就非得一连几个钟头地砸那架钢琴吗？我自然不愿干涉你这点简单的乐趣；可你弄出来的这片地狱般的喧闹，也叫得够久了。今天你把《春之喧响》足足弹了两打遍；而这恰好比我愿意听的遍数，多了二十四遍。往后，你就把这支曲子从节目单上划掉吧。不客气说，这架钢琴你从此就别碰了。听你弹琴，我听腻了。你就是满宅上下的祸害，一天到晚不管什么时辰，都闹得天翻地覆。要么找点安静些的消遣，要么就从这个家里滚出去。”
 
 ===Original===
@@ -461,7 +464,8 @@ He replaced the A.B.C. on its shelf and went up to his own room. First locking t
 “Nothing else? No, all the rest of the stuff is waiting for me in London.”
 
 ===Chinese===
-他把 A.B.C. 时刻表放回架上，上楼进了自己的房间。先锁上门，然后不慌不忙地动手，把剃刀和其他盥洗用品装进一只手提箱。装完之后，他环视了一遍房间。
+
+他把 A.B.C. 时刻表放回架上，上楼进了自己的房间。先锁上门，然后不慌不忙地动手，把剃刀和其他盥洗用品装进一只手提公文箱。装完之后，他环视了一遍房间。
 “还有别的吗？没有了，其余的东西，都在伦敦等着我呢。”
 
 ## II The Affair in the Maze / 二 迷宫凶案
@@ -587,10 +591,11 @@ Howard saw the dig, but took no offence.
 “One uncle’s off with Sylvia. The other two were in the study when I saw them last. Stenness is somewhere around. I met young Arthur when you sent me up to the house a few minutes ago. He was coming out of the gun-room with a nasty look in his eye and an airgun in his hand. Gave him a cheery hail and got a grunt in reply. Seemed peevish about something or other, quite fretful, even. Wished him Good Hunting and asked him if he was going to shoot rabbits in the spinney. All I got was a growl that he was going to shoot something sitting if he couldn’t shoot it any other way. Seemed determined to work off bad temper by slaughtering something, no matter what!”
 
 ===Chinese===
+
 “西尔维娅住在这儿，真是福气。对了，她今天下午去哪儿了，你知道吗？午饭以后我就没见过她。”
 “开车出门见几个人，安排明天的网球去了。不得不说，来这儿做客，西尔维娅把人照顾得妥妥帖帖。一刻也不得闲。”
 “村里其余的人都上哪儿去了？”
-“一位舅舅跟西尔维娅出去了。另外两位，我最后见到时还在书房里。斯滕内斯在宅子哪个角落转悠。几分钟前你打发我回宅子的时候，我撞见了小阿瑟。他正从枪房里出来，眼里带着一股凶气，手里提着气枪。我快快活活地招呼了他一声，得回来的却是一声闷哼。不知为什么事发着躁，甚至可以说是心烦意乱。我祝他狩猎愉快，又问他是不是要去矮树林里打兔子。他只冲我咆哮了一句，说要是别的法子打不着，他就打那些坐着不动的。瞧那意思，是铁了心要靠宰点什么来消火，不管宰什么都行！”
+“一位舅舅跟西尔维娅出去了。另外两位，我最后见到时还在书房里。斯滕内斯在宅子哪个角落转悠。几分钟前你打发我回宅子的时候，我撞见了小阿瑟。他正从枪械室里出来，眼里带着一股凶气，手里提着气枪。我快快活活地招呼了他一声，得回来的却是一声闷哼。不知为什么事发着躁，甚至可以说是心烦意乱。我祝他狩猎愉快，又问他是不是要去小树林里打兔子。他只冲我咆哮了一句，说要是别的法子打不着，他就打那些坐着不动的。瞧那意思，是铁了心要靠宰点什么来消火，不管宰什么都行！”
 
 ===Original===
 Vera’s face betrayed sympathy.
@@ -685,8 +690,9 @@ However, on reaching the wall of hedge which seemed to bar her way, she came upo
 “After walking all that distance, I’m still on the very outer rim of this Maze! However, this turn’s going to take me in towards the centre.”
 
 ===Chinese===
+
 维拉沿着一条笔直的廊道疾行了约莫二十码，随后在小径转向处猛地向右一拐。再往前，一垛凸出的树篱逼得她折进绿墙的一处凹湾，绕出凹湾，又回到主道上。又一个右拐角转过去，她似乎走进了一条死胡同。
-“要是一开局就挑了条瞎胡同行，那可真够栽的，”她暗自想道，“霍华德一旦知道，非得意坏了不可。”
+“要是一开局就挑了条瞎胡同，那可真够栽的，”她暗自想道，“霍华德一旦知道，非得意坏了不可。”
 然而，走到那垛仿佛拦死去路的绿墙跟前，她发现了一个藏在暗处的右转口。
 “走了这么老远，我还兜在这迷宫最外圈上！不过，这个弯道总该把我往中心带了吧。”
 
@@ -1424,7 +1430,8 @@ Leaving one of the constables on guard over the corpse, the party made its way, 
 “I believe Shandon made part of his money there,” Stenness volunteered in confirmation.
 
 ===Chinese===
-留下一一名警员看守尸体，一行人在斯滕内斯引领下，走向迷宫的第二个中心。路上，温多弗又给斯滕内斯补充了几句。
+
+留下一名警员看守尸体，一行人在斯滕内斯引领下，走向迷宫的第二个中心。路上，温多弗又给斯滕内斯补充了几句。
 “德里菲尔德正巧在场，真是万幸，是不是？他很快就会把事情查个水落石出；这一点你尽管放心。他从前在南非供职；在那边警察界担任要职。后来为家事回国，顺势接了这儿的郡警察局长。论才干，这位置实在屈才，你知道的；不过好歹够他忙的。对了，在开普那会儿，他对罗杰·香农就略知一二。”
 “我相信，香农的一部分钱就是在那儿挣下的。”斯滕内斯主动补了一句，以作印证。
 
@@ -1522,9 +1529,10 @@ Then, as Stenness and Howard Torrance showed signs of joining in the search, the
 Again he appeared to be more interested in the hedge itself than in the roots where more darts might be hidden; and after a moment or two he went forward and seemed to peer closely into the greenery at one particular point. When he stepped back again, Howard moved forward in curiosity; and Sir Clinton made way for him. As he brought his eye to the position in which he had seen the Chief Constable’s, he looked into a concealed loophole. The twigs had been trimmed away to form a tunnel, the ends of which had been left covered with a thin screen of leafage; and a glance through the aperture showed that it bore directly on the chair in which Roger Shandon had been killed.
 
 ===Chinese===
+
 这时，斯滕内斯和霍华德·托伦斯露出要加入搜寻的架势，郡警察局长一抬手拦住了他们。
 “这活儿，我想还是留给当差的来干。”他的语气里带着几分不容分说。
-他又一次显得对树篱本身的兴趣，大过对可能还藏着飞镖的篱根；过了一两分钟，他走上前去，仿佛在贴近细看绿墙上的某一点。他退开之后，霍华德好奇地凑了上去；克林顿爵士给他让了位。等他把眼睛凑到方才郡警察局长那个位置上，他望进了一个暗藏的孔道。枝条被修剪掉，形成一条隧道，两端还留着一层薄薄的枝叶遮掩；从这个孔望进去，视线正对着罗杰·香农遇害时坐的那把椅子。
+他又一次显得对树篱本身的兴趣，大过对可能还藏着飞镖的篱根；过了一两分钟，他走上前去，仿佛在贴近细看绿墙上的某一点。他退开之后，霍华德好奇地凑了上去；克林顿爵士给他让了位。等他把眼睛凑到方才郡警察局长那个位置上，他望进了一个暗藏的暗孔。枝条被修剪掉，形成一条隧道，两端还留着一层薄薄的枝叶遮掩；从这个孔望进去，视线正对着罗杰·香农遇害时坐的那把椅子。
 
 ===Original===
 But already Sir Clinton seemed to have lost interest in the matter. He whistled; and the dog which had been left behind in Helen’s Bower came running to him.
@@ -1533,8 +1541,9 @@ He turned to his companions.
 “It’s a poor chance. Don’t blame the animal if it fails.”
 
 ===Chinese===
+
 可到了这时，克林顿爵士似乎已对这件事失去了兴致。他吹了声口哨；留在海伦亭的那条狗一路跑了过来。
-“闻一闻。”他把手 里还拿着的那半只铁盒朝狗递过去，请它嗅，“看看你能闻出个什么名堂。”
+“闻一闻。”他把手里还拿着的那半只铁盒朝狗递过去，请它嗅，“看看你能闻出个什么名堂。”
 他转向同伴们。
 “希望不大。它要是办不成，可别怪这畜生。”
 
@@ -1839,10 +1848,11 @@ Stenness considered for a moment as though arranging his facts.
 “The three brothers always seemed to me to be on good enough terms. I never noticed any ill-feeling amongst them. Neville was rather a bully—in his manner, I mean. He always treated one as if one were a hostile witness; but probably that was just a mannerism. Roger was hot-tempered at times. He didn’t hit it off with his nephew somehow. But as far as I saw, the feeling was all on one side. Young Hawkhurst seems a harmless boy—rather moody since he had that attack of sleepy sickness.”
 
 ===Chinese===
+
 克林顿爵士只说了一句：“科斯托克的履历，我知道一些。”他望着斯滕内斯，像在等下文，但秘书在这个话题上，似乎再无可补充的了。
 “也许你能给我们讲讲，这一家各成员之间的关系。这方面想必逃不过你的眼睛。”克林顿爵士提点道。
 斯滕内斯略作思量，像是在理清自己的事实。
-“在我看来，兄弟三人相处得一向还算融洽。我从没察觉他们之间有什么恶感。内维尔有点好压人——我是说做派上。他总把人当敌对证人对待；不过那大概只是种职业习惯。罗杰有时脾气火爆。他跟外甥不知怎么不大对付。但就我所见，恶感全在一头。小霍克赫斯特似乎是个无害的青年——自从害过那场嗜睡症，就有些郁郁寡欢。”
+“在我看来，兄弟三人相处得一向还算融洽。我从没察觉他们之间有什么恶感。内维尔有点好压人——我是说做派上。他总把人当敌对证人对待；不过那大概只是种职业习惯。罗杰有时脾气火爆。他跟外甥不知怎么不大对付。但就我所见，恶感全在一头。小霍克赫斯特似乎是个无害的青年——自从害过那场嗜睡性脑炎，就有些郁郁寡欢。”
 
 ===Original===
 Sir Clinton seemed to prick up his ears at the words.
@@ -1854,8 +1864,9 @@ Stenness racked his memory for a moment or two.
 “No, nothing that I can recall. There was some slight disagreement with Dr. Ardsley over fishing rights not long ago; and a few angry letters passed between him and Roger Shandon. But it wasn’t an important matter—rather a squabble, but nothing to leave real ill-feeling.”
 
 ===Chinese===
+
 听到这话，克林顿爵士似乎竖起了耳朵。
-“他害过嗜睡症，是吗？留下什么后遗症没有？”
+“他害过嗜睡性脑炎，是吗？留下什么后遗症没有？”
 “表面看不出什么，只有这种反复无常——情绪阴沉，随您怎么叫它。我有时注意到，他头一天还兴高采烈，没多久就情绪低落。”
 克林顿爵士没有深究这个话题。
 “听说过本地有什么仇怨吗？”他问，“我是指同女仆、园丁或者邻居们的摩擦？”
@@ -1870,8 +1881,9 @@ Stenness racked his memory for a moment or two.
 Sir Clinton seemed to make a mental note of this.
 
 ===Chinese===
+
 “钱财方面，你知道些什么吗？他们两位都算富有吧？”
-“据信，内维尔有些案子收费高得吓人。罗杰呢，我知道，钱很充裕。他常打发我拿他账户的来人支票去兑现，有几笔高达数千镑。”
+“据信，内维尔有些案子收费高得吓人。罗杰呢，我知道，钱很充裕。他常打发我拿他账户的不记名支票去兑现，有几笔高达数千镑。”
 “而这些他都要现金？有点不寻常。”
 “我的印象是，他赌得很凶——轮盘赌那一类——下的都是大注。我常替他大笔大笔地存入现钞。”
 克林顿爵士似乎把这一点记进了脑子。
@@ -1998,8 +2010,9 @@ Ernest Shandon shuffled into the room and blinked round the assembled group in d
 “I’ve had a devil of a time,” he said grumpily, “I’ve been walking miles with a nail in my boot.”
 
 ===Chinese===
+
 话头一换，阿瑟的哀伤似乎也随之散去了。
-“今天下午，我就提着它在矮树林里打兔子来着。它比鸦枪动静还小。开枪时不容易惊着兔子。可一整个下午，我也只打到两对。”
+“今天下午，我就提着它在小树林里打兔子来着。它比鸦枪动静还小。开枪时不容易惊着兔子。可一整个下午，我也只打到两对。”
 克林顿爵士没有答话。他试了试气枪的弹簧；看了看，确认枪里没装弹；然后扣下扳机。就它这个尺寸的枪械而言，响声并不大。他正要再试一回，走廊里一瘸一拐的脚步声传进耳朵。房门再度打开，克林顿爵士急忙把枪靠回了墙边。
 欧内斯特·香农拖着脚步进了房，迟钝而惊讶地朝众人眨着眼。
 “我可倒了八辈子霉，”他没好气地说，“鞋里有颗钉子，我走了好几里地。”
@@ -2037,7 +2050,8 @@ Ernest reflected for some moments as though trying to fix the time. Then he shoo
 “It was just before I saw Mr. Neville Shandon look in that door that I heard your car leaving, Mr. Shandon,” Stenness volunteered. “That would be about ten minutes past three.”
 
 ===Chinese===
-“你是说，他们是被毒镖杀死的？我自己鞋里也正好有颗钉子。不留神的话，我说不定会得血液中毒。这一点，我直到现在才想起来。”
+
+“你是说，他们是被淬毒飞镖杀死的？我自己鞋里也正好有颗钉子。不留神的话，我说不定会得血液中毒。这一点，我直到现在才想起来。”
 克林顿爵士容许了一段得体的间歇，才加入谈话；此刻他看了看表，提出一个问题。
 “您能告诉我们，您最后一次见到活着的两位兄弟，是什么时候吗，香农先生？”
 欧内斯特寻思了好一阵，像是要把时间钉住。末了，他懊恼地摇了摇头：
@@ -2496,10 +2510,11 @@ As the car moved off, the Chief Constable glanced along the street and then, wit
 The ironmonger, it seemed, kept such things in stock.
 
 ===Chinese===
+
 他下了车。
 “好了，走吧。一刻也别耽搁！”
 汽车开走后，郡警察局长沿着街面扫了一眼，随即带着刻意的收敛，慢悠悠地踱到本地那家五金铺门口。匆忙的痕迹一扫而空。他看上去只是个随便逛逛的买主。
-“晚上好。”他和气地对柜台后的人说，“看贵店的橱窗，货色似乎相当齐全。我想买一支小钻头，不知店里有沒有。能让我看一两支吗？”
+“晚上好。”他和气地对柜台后的人说，“看贵店的橱窗，货色似乎相当齐全。我想买一支小钻头，不知店里没有。能让我看一两支吗？”
 五金铺老板看来，确实备着这类货。
 
 ===Original===
@@ -2541,11 +2556,12 @@ He made his way to the police station, where the sergeant-in-charge, recognising
 “Yes, Sir Clinton. This way.”
 
 ===Chinese===
+
 碰巧，这些药剂师全都备着。
 “今晚就这些了，先生？”克林顿爵士接过纸包、付了钱时，他问道。
 “暂时就这些。”郡警察局长心不在焉地说；道过晚安，便出了店门。
-他一路走到警察站，值班巡佐认出他，立刻迎上前来。
-“这儿有没有一间房，能让我单独用十来分钟，巡佐？”
+他一路走到警察局，值班警佐认出他，立刻迎上前来。
+“这儿有没有一间房，能让我单独用十来分钟，警佐？”
 “有，克林顿爵士。这边请。”
 
 ===Original===
@@ -2556,11 +2572,12 @@ When this was brought, he shut the door again. Some minutes later he came out an
 “Here’s your Navy Cut, sergeant. I’m sorry I can’t give you the tins.”
 
 ===Chinese===
-“这间就挺好。”郡警察局长扫了一眼屋子，说道，“对了，巡佐，马上派个人去五金铺，替我买一只小台钳来——就是那种便携式的。我路过时在橱窗里见过。再等等——你抽 Navy Cut 吗？好。那就再捎两小罐来。”
-巡佐满腹狐疑地执行了命令；各色物件置办齐后，克林顿爵士关上门，动手干了起来。这活儿花去的时间比他预想的长，但末了总算办得称心。他又把下属唤了进来。
-“麻烦来一杯水，巡佐。”
-水送来后，他又关上了门。几分钟后，他出来唤巡佐。
-“这是你的 Navy Cut，巡佐。很抱歉，那两只罐子不能给你了。”
+
+“这间就挺好。”郡警察局长扫了一眼屋子，说道，“对了，警佐，马上派个人去五金铺，替我买一只小台钳来——就是那种便携式的。我路过时在橱窗里见过。再等等——你抽 Navy Cut 吗？好。那就再捎两小罐来。”
+警佐满腹狐疑地执行了命令；各色物件置办齐后，克林顿爵士关上门，动手干了起来。这活儿花去的时间比他预想的长，但末了总算办得称心。他又把下属唤了进来。
+“麻烦来一杯水，警佐。”
+水送来后，他又关上了门。几分钟后，他出来唤警佐。
+“这是你的 Navy Cut，警佐。很抱歉，那两只罐子不能给你了。”
 
 ===Original===
 The sergeant, completely at a loss to understand these proceedings, thanked him in a dazed fashion and began to sweep the tobacco from the table into his pouch.
@@ -2570,11 +2587,12 @@ On learning the distance he borrowed a bicycle from one of the constables.
 And with that the Chief Constable mounted the machine and rode off. The sergeant watched him out of sight and then returned into the police-station. He entered the room which Sir Clinton had been using and looked at the debris of the unknown experiment.
 
 ===Chinese===
-巡佐对这一连串作为全然摸不着头脑，晕晕乎乎地道了谢，动手把桌上的烟丝扫进自己的烟袋。
+
+警佐对这一连串作为全然摸不着头脑，晕晕乎乎地道了谢，动手把桌上的烟丝扫进自己的烟袋。
 “到惠斯特菲尔德有多远？”克林顿爵士问。
 问明距离后，他向一名警员借了辆自行车。
 “明天派人去惠斯特菲尔德取车——愿意的话，一个钟头后也行。我会留话，叫他们把车还你。”
-说罢，郡警察局长跨上车，骑走了。巡佐目送他消失，才转回警察站。他走进克林顿爵士方才用的那间房，望着那场不明实验留下的残局。
+说罢，郡警察局长跨上车，骑走了。警佐目送他消失，才转回警察局。他走进克林顿爵士方才用的那间房，望着那场不明实验留下的残局。
 
 ===Original===
 “He’s had something clipped in that vice, I suppose. And there’s a drill; I wonder where he picked that up. And he’s got some pinky stuff in that glass of water, too. And he takes away the tins and he leaves the tobacco to me. This is a rum kind of Chief Constable to have, for sure. What’s he getting at?”
@@ -2817,9 +2835,10 @@ Sir Clinton waved the suggestion aside at once.
 “Of course not. I only asked out of curiosity. I knew you were interested.”
 
 ===Chinese===
+
 “一时说不上来。”他不情愿地承认，“我随手能拿得出的有六支；可零零碎碎搁在这样那样地方的，还不止这个数。它们东丢西落。园丁们有时拿它们打老鼠取乐什么的，不开口问，谁也说不上枪在哪儿。”
 克林顿爵士显得有几分愕然。
-“你们这简直置办下了一座军械库。”他说。
+“你们这简直置办下了一座枪械库。”他说。
 “我就是迷气枪。”阿瑟解释道，“您总不至于连*它们*也要收走吧？”
 克林顿爵士立刻挥开了这话头。
 “当然不至于。我不过随口问问。我知道你有这份爱好。”
@@ -3088,9 +3107,10 @@ He thought in silence for a moment or two, then added:
 “And of course he’s very keen on airguns; and he knew of the store of curare in the house.”
 
 ===Chinese===
+
 “说老实话，对小霍克赫斯特，我心里有点犯嘀咕。我几乎不愿想那是他干的；可自打那场嗜睡性脑炎发作之后，他的脾气确实变得很古怪。我们上宅子去取箭毒那回，你要是在场，准能看上一场好爆发。还有一点没法否认：他跟罗杰全然不睦。一颗失衡的脑子，摆上这么一层关系，就得承认，是可能生出古怪结果来的。”
 “放到他身上，机会这一项你怎么看？”
-“我们手里有的，只是他的一面之词，说自己在矮树林里打兔子。天知道呢，他说不定就在迷宫里。那地方他熟得很。一家人当然都熟。”
+“我们手里有的，只是他的一面之词，说自己在小树林里打兔子。天知道呢，他说不定就在迷宫里。那地方他熟得很。一家人当然都熟。”
 他默默想了一会儿，又补了一句：
 “当然喽，他对气枪痴迷得很；宅子里存着箭毒，他也知道。”
 
@@ -3808,13 +3828,14 @@ Ernest looked helplessly round the room for a moment.
 “After dinner, I thought I’d go down and have a look at the Maze,” Ernest continued. “I hadn’t been there, you know, since the affair happened; and I thought I might as well go down and look round the place. I wish I’d never had the idea. Such a time I’ve had.”
 
 ===Chinese===
+
 欧内斯特束手无策地朝屋里四下望了片刻。
 
 “我简直不敢相信自己脱了险。”他解释道，“我遭了多大一场罪啊，多大一场。可怕极了！”
 
 “是吗，讲给我们听听。”
 
-“晚饭之后，我想下楼去迷宫看看。”欧内斯特接着说，“你知道，出事之后我就没再去过那儿；我想不如下去到那地方转一转。真希望我从没起过这个念头。我遭了多大一场罪啊。”
+“饭后，我想下去到迷宫看看。”欧内斯特接着说，“你知道，出事之后我就没再去过那儿；我想不如下去到那地方转一转。真希望我从没起过这个念头。我遭了多大一场罪啊。”
 
 ===Original===
 His eyeglasses slipped askew on his nose and he laboriously set them right before continuing.
@@ -3826,13 +3847,14 @@ His eyeglasses slipped askew on his nose and he laboriously set them right befor
 “After lunch I thought I’d go down to the Maze; but it seemed a lot of trouble, going all that distance; and I very nearly gave up the idea. I wish I had. But then I thought of the push-bike I keep in the garage. It would be easy enough to pedal down on it. So I got it out and went off by the road that leads to the East Gate.”
 
 ===Chinese===
+
 他的夹鼻眼镜在鼻子上滑歪了，他费劲地把它扶正，才接着往下说。
 
 “这玩意儿真该死！我必须换一副新的。它们老是往下掉。”
 
 “是吗？”克林顿爵士耐心地重复道。温多弗注意到，一旦办起正事，他那一身轻浮之气都消失净尽了。
 
-“午饭之后，我想下楼去迷宫；可是要走那么远一段路，似乎太费事；我差一点儿就打消了这个念头。真希望我当时打消了。可这时候，我想起了我搁在车库里的那辆自行车。骑着它蹬下去，容易得很。于是我把它推出来，顺着通往东门的那条路去了。”
+“午饭之后，我想下去到迷宫；可是要走那么远一段路，似乎太费事；我差一点儿就打消了这个念头。真希望我当时打消了。可这时候，我想起了我搁在车库里的那辆自行车。骑着它蹬下去，容易得很。于是我把它推出来，顺着通往东门的那条路去了。”
 
 ===Original===
 He put out his hand tentatively towards the tumbler, but drew it back again at the sight of Sir Clinton’s frown. He looked like an overgrown baby caught in the act of mischief.
@@ -3954,11 +3976,12 @@ He indicated a track almost grazing his cheek.
 “Then I ran through the Maze as hard as I could. Such a time! Fancy having the fellow after me with those darts!”
 
 ===Chinese===
+
 “我跳了起来。我没等着再听下文。下正确的决断，我的速度不输大多数人，我向你保证，克林顿爵士。我拼了命朝入口跑，就在那时候，我听见那家伙在给枪装弹！可怕极了！我的血倒没有凝固，也没那一类的事，可我受了大罪——大罪呀！”
 
 “正是如此。”克林顿爵士抚慰道，“你是吓破了胆。我们十分理解。形势确实吓人。那之后又怎样了？”
 
-“我跑出了迷宫。幸亏我看出了那家伙待的地方。他就在他杀罗杰时所用的那同一个暗孔那里。哦，我当时脑筋齐全得很；考虑到当时的局面，我实在是非常镇定的。”
+“我跑出来冲进了迷宫。幸亏我看出了那家伙待的地方。他就在他杀罗杰时所用的那同一个暗孔那里。哦，我当时脑筋齐全得很；考虑到当时的局面，我实在是非常镇定的。”
 
 “然后呢？”
 
@@ -4154,7 +4177,8 @@ Ernest’s starting eyes showed that he had no liking for such plain discourse.
 He applied himself again to the decanter.
 
 ===Chinese===
-“这一层我可想没想到。”欧内斯特感激地说，“这真是叫人松了口气，我跟你说。太让人宽心了！那么你认为，不会再有人袭击我了？”
+
+“这一层我可真没想到。”欧内斯特感激地说，“这真是叫人松了口气，我跟你说。太让人宽心了！那么你认为，不会再有人袭击我了？”
 
 “这种事，几乎什么赔率我都肯押它不会发生。”克林顿爵士宽慰他道。
 
@@ -4548,7 +4572,8 @@ Sir Clinton smiled.
 Wendover looked at his map.
 
 ===Chinese===
-“是的。”克林顿爵士解释道，“三点十八分左右，她和咱们的朋友欧内斯特一起坐汽车从宅子出发。三点三刻——差不多正命案发生的时候——她正在一家铺子里买鞋带。这样一来，她在关键时刻开车赶回迷宫的可能就完全排除了。之后她去几位朋友家拜客，一直待到六点多钟才回家。”
+
+“是的。”克林顿爵士解释道，“三点十八分左右，她和咱们的朋友欧内斯特一起坐汽车从宅子出发。三点三刻——差不多正是命案发生的时候——她正在一家铺子里买鞋带。这样一来，她在关键时刻开车赶回迷宫的可能就完全排除了。之后她去几位朋友家拜客，一直待到六点多钟才回家。”
 “欧内斯特·香农呢？”
 克林顿爵士微微一笑。
 “霍克赫斯特小姐开车出去的时候，顺路把他放在了东门。到东门大约两英里半，她说自己一路的车速在每小时十五英里上下——那条路窄，你记得的。这样算来，她是在三点半左右把他放在东门的。从那儿折回迷宫，足足有两英里。咱们的朋友欧内斯特总不能十五分钟就走完吧？再看他今早那副尊容，他也不是个能跑的主。事实上，他的说法被旁的证据完全证实了。我的人问过邮车的驾驶人。4 点 20 分，他在公路上撞见欧内斯特蹲在路边，离东门通往的那条大路走出一英里开外。那地方有一小片树林，很好辨认。咱们的朋友欧内斯特正坐在那儿，脱了靴子，咒骂那颗硌了他的钉子。”
@@ -4721,9 +4746,10 @@ Sir Clinton also seemed to have grown tired of the business.
 Wendover was only too glad to let the matter rest at this point. Irresponsible speculation is one thing; speculation which may lead up to a death sentence is something quite different. Suppose his ingenious reasoning—he had to admit that some of it was ingenious—were to lead to a wrongful conviction? He hadn’t quite seen it in that light before. It was all very well for Clinton to go in for theorising. It was his job to find the criminal and convict him. But Wendover had begun to feel that it was hardly for an amateur to step in and take a hand. Why, already he had light-heartedly thrown out suspicions against several people; and obviously some, at least, of these suspicions must be baseless. He would keep out of the field in future, he resolved.
 
 ===Chinese===
+
 “关于他那天下午的行踪，你手里有证据吗？”温多弗心不在焉地问。
 克林顿爵士似乎也对这套把戏倦了。
-“等这案子水落石出，我想你会发现，阿德斯利的名字在其中相当扎眼。但他到头来究竟在其中扮演什么角色，眼下我还说不准。”
+“等惠斯特菲尔德这案子水落石出，我想你会发现，阿德斯利的名字在其中相当扎眼。但他到头来究竟在其中扮演什么角色，眼下我还说不准。”
 事情到此为止，温多弗求之不得。不负责任的臆测是一回事；可能通向死刑判决的臆测，就完全是另一回事了。倘若他那套巧思推出来的理路——他不得不承认，其中有些确属巧思——竟导致一桩冤狱呢？这层他从前没有好好看到。克林顿去搞理论推演，那是他的本分。他的差事就是找出罪犯、将其定罪。可温多弗已渐渐觉得，一个外行实在不宜插上一手。要知道，他已经轻飘飘地把疑点撒向了好几个人；而这些疑点，显然至少总有一些必定是无根无据的。往后他要置身局外，他这样下了决心。
 
 ===Original===
@@ -5236,13 +5262,14 @@ He led the boy gently outside into the hall.
 “But who’d do a thing like that?” he demanded.
 
 ===Chinese===
+
 从他的语气听得分明，他对这桩案子并不往轻里看。话音才落，他们就听见有人蹬蹬蹬奔上楼来。门被猛地推开；克林顿爵士刚来得及横身挡住，阿瑟·霍克赫斯特便闯进了房。这少年显然激动已极。他在楼下得了信，一时情急便冲了上来。
 
 “嘘！”克林顿爵士恼火地说，“别像头蛮牛似的往里闯！”
 
 他把少年温和地带出去，到了门厅里。
 
-“你姐姐跟你两位舅舅一样，挨了那种飞镖。”他解释道，“到目前为止，这东西还没有要她的命；可你也用不着往乐观里想。我已经派人去请阿德斯利博士。他懂那种毒药；或许他能有点办法。”阿瑟似乎管不住自己的激动。
+“你妹妹跟你两位舅舅一样，挨了那种飞镖。”他解释道，“到目前为止，这东西还没有要她的命；可你也用不着往乐观里想。我已经派人去请阿德斯利博士。他懂那种毒药；或许他能有点办法。”阿瑟似乎管不住自己的激动。
 
 “可谁会干出这种事？”他质问道。
 
@@ -5312,6 +5339,7 @@ Arthur glared at him with unconcealed fury.
 He turned back to the window again, and stared out into the night.
 
 ===Chinese===
+
 阿瑟·霍克赫斯特一直背对房间站在窗前，克林顿爵士一进来，他便霍地转过身。他那张脸仿佛被一团翻腾的情绪搅得变了形：愤怒、猜忌与忧急，清清楚楚写在上面。
 
 “怎么样，”他尖利地质问道，“你还有什么能再告诉我们的？”
@@ -5320,7 +5348,7 @@ He turned back to the window again, and stared out into the night.
 
 阿瑟毫不掩饰怒火，瞪着他。
 
-“躺在鬼门关口边的又不是你的姐姐，这还看不出来吗！换了你，未必还这样沉得住气。”
+“躺在鬼门关口边的又不是你的妹妹，这还看不出来吗！换了你，未必还这样沉得住气。”
 
 他又转回窗前，瞪视着外面的黑夜。
 
@@ -5364,6 +5392,7 @@ At the exclamation Arthur turned back towards the room. His face changed as he c
 He looked Arthur up and down for a moment; then, disregarding the owner’s outstretched hand, he passed the airgun to Sir Clinton, who took it from him without a word. Arthur stepped forward angrily as though to recover his property; but at that moment a fresh interruption occurred. Again the door opened, but this time the grim figure of Ardsley appeared on the threshold. He waited for a moment until he saw that he had secured the attention of them all, then he turned towards Sir Clinton and gave him his verdict.
 
 ===Chinese===
+
 克林顿爵士还不及答话，门开了，温多弗匆匆进了房。他头发蓬乱，领带松垮，晚宴服上东一块绿西一块棕的污渍，分明是长时间搜寻蹭上的。可他手里提着的，正是克林顿爵士要的东西——那支气枪。
 
 “好样的！”郡警察局长赞了一句，目光落在这件武器上。
@@ -5372,7 +5401,7 @@ He looked Arthur up and down for a moment; then, disregarding the owner’s outs
 
 “你从哪儿弄来的，嗯？那是我最好的一支气枪！”
 
-“那么说，这就是那件差点儿送了你姐姐命的东西。”温多弗说，一面带疑虑地望着阿瑟那张失态的脸，“我在外头那丛杜鹃花里找到的。它被人硬塞进了灌木丛正当中；所以才找了那么久。”
+“那么说，这就是那件差点儿送了你妹妹命的东西。”温多弗说，一面带疑虑地望着阿瑟那张失态的脸，“我在外头那丛杜鹃花里找到的。它被人硬塞进了灌木丛正当中；所以才找了那么久。”
 
 他把阿瑟上下打量了片刻；随后，并不理会主人伸出的手，把气枪递给了克林顿爵士，爵士一言不发地接了过去。阿瑟怒冲冲抢上一步，像要夺回自己的东西；可就在这时，又来了一重新的打断。门再度打开，这一回，门槛上出现的是阿德斯利那神情严峻的身影。他等了一等，直到看清自己抓住了所有人的注意，才转向克林顿爵士，宣布了他的判断。
 
@@ -5476,13 +5505,14 @@ Sir Clinton made no comment and Ernest proceeded with his complaints.
 “I offered you a guard of constables for Whistlefield not so long ago, Mr. Shandon. You refused it then. I’m sorry it isn’t available now. I have other work for my men at present.”
 
 ===Chinese===
+
 “福雷斯特小姐这会儿想必正在歇着吧？”
 
 “是啊。”欧内斯特向他担保，“护士们来之前，她一直起着身帮阿德斯利的忙；过后她像是睡不着，便又坐了一阵。凌晨时分阿德斯利下楼来撞见了她，就打发她上床去了。这是他告诉我的。我自己呢，比这早些时候就睡了。”
 
 克林顿爵士未作评论，欧内斯特接着数落下去。
 
-“我心中的感受是：警察什么也没干。你们怎么还不抓人？我告诉你们，在这种折磨底下，我的神经已经开始撑不住了。眼下就有那么一个杀人犯在这一带出没。他杀了我的两个哥哥；他袭击了我；他把我的外甥女逼到了鬼门关口——而警察呢，自始至终袖着手站在一边看。他们的薪水是拿来讲什么的？我倒要请问你。他们为什么还不动手拿人？你想想我这阵子过的是什么日子？每次一出这宅子，我就觉得那恶棍说不定正蹲在下一丛灌木后头，把他的枪都端好了。这算什么样的一种光景。可你们连一根指头也不抬来帮帮忙！”
+“我心中的感受是：警察什么也没干。你们怎么还不抓人？我告诉你们，在这种折磨底下，我的神经已经开始撑不住了。眼下就有那么一个杀人犯在这一带出没。他杀了我的两个哥哥；他袭击了我；他把我的外甥女逼到了鬼门关口——而警察呢，自始至终袖着手站在一边看。他们的薪水是拿来干什么的？我倒要请问你。他们为什么还不动手拿人？你想想我这阵子过的是什么日子？每次一出这宅子，我就觉得那恶棍说不定正蹲在下一丛灌木后头，把他的枪都端好了。这算什么样的一种光景。可你们连一根指头也不抬来帮帮忙！”
 
 “不久前我提出过给惠斯特菲尔德派一队警士守卫，香农先生。那时候你回绝了。很抱歉，现在办不到了。我的人手眼下另有差事。”
 
@@ -5882,9 +5912,10 @@ Sir Clinton made no defence. Instead, he turned Wendover’s vehemence into anot
 “It’s easy to say ‘Arrest somebody!’ Suppose you were in my shoes, Squire, and you wanted to be absolutely on the safe side; whom would you arrest at this very moment?”
 
 ===Chinese===
+
 温多弗与日俱增的不安，终于靠言语找到了一个出口。
 
-“我看不出你在这桩案子里图的是什么，克林顿。你说你知道凶手是谁。那你为什么不立刻逮捕他？几天前你就声称认得他了；可你什么也没做。如今你又放任事态漂流；结果就是西尔维娅·霍克赫斯特遭了这场毒手。哎呀，这个你是有责任的！这些淬毒的飞镖，你处置得粗心大意，简直到了犯罪的 地步，随手乱放，谁都能捡了去。”
+“我看不出你在这桩案子里图的是什么，克林顿。你说你知道凶手是谁。那你为什么不立刻逮捕他？几天前你就声称认得他了；可你什么也没做。如今你又放任事态漂流；结果就是西尔维娅·霍克赫斯特遭了这场毒手。哎呀，这个你是有责任的！这些淬毒的飞镖，你处置得粗心大意，简直到了犯罪的地步，随手乱放，谁都能捡了去。”
 
 克林顿爵士没有辩白。他转而把温多弗的火气引向了另一条水道。
 
@@ -6025,10 +6056,11 @@ He got the connection in a moment or two and then astounded Wendover by asking f
 “Sir Clinton Driffield speaking. Mr. Shandon, you must treat this as absolutely confidential. … Absolutely for yourself. Not a breath of it to anyone else, you understand? … I want you to keep an eye on your secretary … Yes, Stenness. I want him kept under observation. If you see him leave the house, ring me up immediately … Yes, at once … It won’t be for long. I’m coming across very shortly … I didn’t catch that … Yes, you weren’t far out in your suspicions. Most fortunate you mentioned the matter of the cheque … Anything further? Do you mean about the murderer? … Oh, I think I’ll have him tomorrow, quite possibly—if he doesn’t bolt. If he doesn’t bolt, I said. That’s the only thing I’m afraid of. … Yes, I’m sure that would interest you. After all, one’s skin is one’s dearest possession. Good night. We shall be across shortly after dinner.”
 
 ===Chinese===
+
 克林顿爵士给他的主人还备着又一桩出人意料的招数。晚饭前不久，他显然打定了主意要往惠斯特菲尔德挂个电话；而让温多弗吃惊的是，他竟提议乡绅陪他一同到电话跟前去。
 “这通话你只能听到一头。”他说道，神情颇为冷峻，“可我想它或许会让你感兴趣。再者，电线我这头说了些什么，有个见证人可以作证，兴许不是坏事。但愿咱们有两只听筒，那样你就能听个全须全尾了。”
 不出一两分钟他便接通了线路，随后他指名要找的不是阿德斯利、而是欧内斯特·香农，这叫温多弗吃了一惊。过了几分钟，温多弗听到了这场谈话的开头。
-“我是克林顿·德里菲尔德爵士。香农先生，底下这些话，你必须当作绝密。……绝对只许你一人与闻。对任何旁人都不得透半点口风，你明白吗？……我要你盯住你的秘书……对，斯滕内斯。我要让他处于监视之下。你若见他离开宅子，立刻打电话给我……对，马上……为时不会太久。我很快就要过来……我没听清……是的，你的疑心离谱不远。多亏你提起了支票那桩事……还有别的吗？你是问凶手？……哦，我想明天我就能拿住他，很有这个可能——只要他不跑。我是说，只要他不跑。那是我唯一担心的事。……是的，我敢说那准会让你感兴趣。毕竟，人这条命是他最宝贵的家当。晚安。晚饭后不久我们就过去。”
+“我是克林顿·德里菲尔德爵士。香农先生，底下这些话，你必须当作绝密。……绝对只许你一人与闻。对任何旁人都不得透半点口风，你明白吗？……我要你盯住你的秘书……对，斯滕内斯。我要让他处于监视之下。你若见他离开宅子，立刻打电话给我……对，马上……为时不会太久。我很快就要过来……我没听清……是的，你的疑心离真相不远。多亏你提起了支票那桩事……还有别的吗？你是问凶手？……哦，我想明天我就能拿住他，很有这个可能——只要他不跑。我是说，只要他不跑。那是我唯一担心的事。……是的，我敢说那准会让你感兴趣。毕竟，人这条命是他最宝贵的家当。晚安。晚饭后不久我们就过去。”
 
 ===Original===
 Wendover had been able to gather the gist of the conversation from the side which he had heard.
@@ -6360,7 +6392,8 @@ Stenness paid no attention to the interruption.
 “I suggested it as an hypothesis that some people might be inclined to put forward,” corrected Sir Clinton. “If you remember, I refrained from supporting it myself.”
 
 ===Chinese===
-“至于实际的手法，我不必赘述了；因为不出十分钟之前，你已经在相当程度上一语点破了。我伪造了他的签名，销毁了那张作废的支票，从支票簿上剪去了存根，然后把伪造的支票兑成了现款。没有任何人起过疑心。”
+
+“至于实际的手法，我不必赘述了；因为不出十分钟之前，你已经在相当程度上一语点破了。我伪造了他的签名，销毁了那张注销的支票，从支票簿上剪去了存根，然后把伪造的支票兑成了现款。没有任何人起过疑心。”
 
 “当时，他们也没有理由起疑。”
 
@@ -7414,8 +7447,9 @@ Considerably mystified, Wendover followed Sir Clinton towards the river bank. Wh
 “My ferret!”
 Ardsley had gone over and inspected one of the bags. He rubbed his finger on the outside of one and then inspected the skin with interest. Then, suddenly, he laughed grimly:
 ===Chinese===
+
 他舔湿一根手指，举到空中。
-“再好不过。空气里正有一丝极轻的流动。东西都在船屋那边？”他转向警察，补了一句，“好。那咱们就过去。只是路上须离迷宫远远的；那畜生可能正藏在外层树篱后头，等咱们经过时好拿准星套咱们。”
+“再好不过。空气里正有一丝极轻的流动。东西都在船屋那边？”他转向警察，补了一句，“好。那咱们就过去。只是路上须离迷宫远远的；那家伙可能正藏在外层树篱后头，等咱们经过时好拿准星套咱们。”
 温多弗满腹狐疑，跟着克林顿爵士朝河岸走去。到了船屋左近，他愈发吃惊地发现，草地上躺着好些麻袋，显然装着什么材料。三把铁锹拢在一旁。克林顿爵士又一次举起润湿的手指，估量那阵微风的去向。随后，眼见同伴们一脸惊异，他指向那几只麻袋：
 “我的雪貂！”
 阿德斯利早走过去查验了其中一袋。他在袋外抹了一指头，随即饶有兴味地端详那根手指。忽然间，他冷冷地笑了：
@@ -7546,9 +7580,10 @@ Arthur dropped his rifle and went off to put his project into execution. After h
 “Not much family affection left in the Whistlefield circle, Squire. But can you wonder, after all. Friend Ernest wasn’t the sort of man who’d attract much liking at the best; and that boy was very keen on his sister, undoubtedly. I have a certain sympathy with his feelings. And I can tell you I’ve been on pins and needles for some time back lest young Hawkhurst should find out who the murderer really was and take the law into his own hands at once. He wouldn’t have been hanged, of course; that mental instability of his would have saved him. But it would have been a case for Broadmoor; and that’s not much better than the drop in his state. It’s a relief to get it all over as easily as we have done.”
 In a few minutes, Arthur came back with his report.
 ===Chinese===
+
 “这是个好办法。他到底也可能是装死；拿不准之前，我谁也不往迷宫里派，一步险不冒。你只要好好藏在枝叶里，横竖尽够安全。你要是发现他死了，也省得咱们干等。”
 阿瑟放下枪，去把他这计划付诸实施。他走后，克林顿爵士转向温多弗。
-“惠斯特菲尔德这一圈子里，骨肉之情所剩无几了，乡绅。可细想想，这又何足怪。欧内斯特朋友那个人，往好里说，也不是个招人喜欢的料；而那孩子疼他妹妹，这是无疑的。他的心情，我有几分同情。我还可以告诉你，先前好一阵子，我一直如坐针毡，就怕小霍克赫斯特查出凶手究竟是谁，当下动起私刑来。他当然不至于被判绞刑；他那精神上的失稳自会救下他。可那就得送去布罗德莫尔（Broadmoor）了；以他那状态，这也不比上绞架好多少。这桩事能像咱们这样轻易了结，真是一桩宽慰。”
+“惠斯特菲尔德这一圈子里，骨肉之情所剩无几了，乡绅。可细想想，这又何足怪。咱们这位欧内斯特朋友，往好里说，也不是个招人喜欢的料；而那孩子疼他妹妹，这是无疑的。他的心情，我有几分同情。我还可以告诉你，先前好一阵子，我一直如坐针毡，就怕小霍克赫斯特查出凶手究竟是谁，当下动起私刑来。他当然不至于被判绞刑；他那精神上的失稳自会救下他。可那就得送去布罗德莫尔（Broadmoor）了；以他那状态，这也不比上绞架好多少。这桩事能像咱们这样轻易了结，真是一桩宽慰。”
 不出几分钟，阿瑟回来复命。
 
 ===Original===
@@ -7647,7 +7682,7 @@ Sir Clinton laughed.
 斯滕内斯的目光越过房间望过来，神情像是拿不准这句问话背后有何用意。
 “我得先挣出些钱来。”他答道，“总不能靠别人的进项过日子。”
 克林顿爵士笑了。
-“有些人倒好像不觉得这事有那么难。不过你若为这个犯难，我兴许能帮上点忙。我在南非有几分薄面，恰巧那边有位先生托我物色一个人补一个位子。那份薪水，成了家也尽够用。明天上午我到惠斯特菲尔德去一趟，同你细谈。我印象中那位于你相宜。它还有一大好处：能把你们两个都带出旧环境，同这桩事一刀两断——你们若留在这个国家，它是要一辈子缠在你们脖子上的。无论事情如何了结，人们的舌头总要动的；霍克赫斯特小姐若继续留在此地，人家背地里的议论，她想不知道也难。”
+“有些人倒好像不觉得这事有那么难。不过你若为这个犯难，我兴许能帮上点忙。我在南非有几分薄面，恰巧那边有位先生托我物色一个人补一个位子。那份薪水，成了家也尽够用。明天上午我到惠斯特菲尔德去一趟，同你细谈。我印象中那个位子于你相宜。它还有一大好处：能把你们两个都带出旧环境，同这桩事一刀两断——你们若留在这个国家，它是要一辈子缠在你们脖子上的。无论事情如何了结，人们的舌头总要动的；霍克赫斯特小姐若继续留在此地，人家背地里的议论，她想不知道也难。”
 
 ===Original===
 
@@ -7841,7 +7876,7 @@ At this point Sir Clinton seemed to find his narrative growing more interesting 
 
 ===Chinese===
 
-“哦，实际上是的。”克林顿爵士应道，“当然，我心里的定见还流动得很，随时准备把整盘棋重摆。下一个环节，是把各人的不在场证明尽量过一遍筛子。温多弗搭了把手。一钻进这件事，便看得相当清楚：够格当嫌疑人的，只剩你斯滕内斯、小霍克赫斯特、你阿德斯利——因为你那天的行止我一无所得知——末了，再添上一个有自行车的人。可自行车一旦请进案来，欧内斯特·香农的不在场证明便碎成齑粉。我这就摆给你们看。”
+“哦，实际上是的。”克林顿爵士应道，“当然，我心里的定见还流动得很，随时准备把整盘棋重摆。下一个环节，是把各人的不在场证明尽量过一遍筛子。温多弗搭了把手。一钻进这件事，便看得相当清楚：够格当嫌疑人的，只剩你斯滕内斯、小霍克赫斯特、你阿德斯利——因为你那天的行止我一无所知——末了，再添上一个有自行车的人。可自行车一旦请进案来，欧内斯特·香农的不在场证明便碎成齑粉。我这就摆给你们看。”
 “以下是我对迷宫那两桩命案的复原：我不敢说细节处处无误——真正要紧的只是大轮廓。欧内斯特·香农随霍克赫斯特小姐乘车外出了。我疑心两位哥哥那天下午要去迷宫，他是知情的。他事先已把自行车带了过去，藏进东门附近一片小树地；气枪也一并藏在了那里。”
 “他在东门下了车，沿大路疾走，从树篱豁口钻进小树地。他取出自行车和气枪，拼出吃奶的力气往迷宫蹬。他唯一的风险，是在路上撞见人。真撞见了，这桩事便只好改日再办。他一个人也没遇上——那条路，我记得几乎没人步行。他到了迷宫，进到他那个俯瞰海伦亭的暗孔跟前。在那里，他望见一个他认作内维尔·香农的人。我疑心他筹划之初，心底便垫着哈克尔顿案；他要把局面装成内维尔是栽在这案子上。这条假线索起初给我们添了多少麻烦，你们都是亲历的。”
 
@@ -8024,7 +8059,7 @@ Sir Clinton acknowledged Ardsley’s support.
 ===Chinese===
 
 “我承认，我当时看不出他为什么要去迷宫。”斯滕内斯说，“你能未卜先知料到这一层，简直像看你在变戏法。”
-“手提箱一到手，”克林顿爵士接着说，“剩下的，便是替他安排潜逃的时刻，好教我一把拿住他。干等他自己定日子，毫无用处。我给了他一个明白的暗示：他走，我乐见——由他去想，我是想躲开一场审判的丑闻。这话里没有半点虚谎。我确实不想看他站上被告席。”
+“一找到那只手提箱，”克林顿爵士接着说，“剩下的，便是替他安排潜逃的时刻，好教我一把拿住他。干等他自己定日子，毫无用处。我给了他一个明白的暗示：他走，我乐见——由他去想，我是想躲开一场审判的丑闻。这话里没有半点虚谎。我确实不想看他站上被告席。”
 “恰好那段时日，斯滕内斯正变现一笔钱；我便让他在那天夜里把现钱收进书房的保险柜。我又告诉欧内斯特朋友，钱就在那里——好大一个整数。这便白白供上了他潜逃的军费，你们明白么？他只消顺手一捞。而我觉得他咬了钩，便给警察局挂了个暗语电话：几句关于 Navy Cut 烟草的屁话。凭这句事先约定的暗语，他们知道只消拆开一只信封，照我留在那里的密令行事。他们夜里便摸上了迷宫；清晨六点上下，眼看着欧内斯特走了进去——那一夜我一直盯着他的房间，他横竖休想金蝉脱壳。随后，他一进迷宫，我的人便把他身后的门尽数关上——这局棋，就此下完了！”
 
 ===Original===

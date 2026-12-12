@@ -24,8 +24,6 @@ Roxhythe picked up his mirror.
 
 “请陛下进来，”他说。“把那把梳子给我，克里斯。”
 
----
-
 ===Original===
 
 “Should I not go to escort His Majesty?” asked Christopher, flustered.
@@ -50,8 +48,6 @@ Charles went quickly to him, pressing him back on to the pillows.
 
 查理快步走到他跟前，把他按回枕上。
 
----
-
 ===Original===
 
 “Don’t move, Davy! Ah, what a crime!”
@@ -71,8 +67,6 @@ Roxhythe kissed his master’s hand.
 罗克斯海斯吻了吻主上的手。
 
 “陛下如此抬爱，臣实在不知如何谢恩才好——”
-
----
 
 ===Original===
 
@@ -94,8 +88,6 @@ Charles sat down.
 
 “好一桩古怪的意外！”查理道。“我要听实话，大卫。”
 
----
-
 ===Original===
 
 “For what purpose, Sir?”
@@ -115,8 +107,6 @@ Charles was incredulous.
 “可我并没有死。臣再说一遍——那是意外。”
 
 查理满心不信。
-
----
 
 ===Original===
 
@@ -138,8 +128,6 @@ Charles was incredulous.
 
 “绝不。”
 
----
-
 ===Original===
 
 “David, I will have the truth!”
@@ -159,8 +147,6 @@ Charles was incredulous.
 “许我不去追究那恶徒？”
 
 “正是，陛下。”
-
----
 
 ===Original===
 
@@ -186,8 +172,6 @@ The King tried to keep back a laugh and failed.
 
 “上帝的血，你好大的胆子！”
 
----
-
 ===Original===
 
 Roxhythe smiled.
@@ -204,8 +188,6 @@ Roxhythe smiled.
 
 “陛下说过。克鲁认为我对他妻子的殷勤有损于他，便下战书要同我决斗。我拒绝了。”
 
----
-
 ===Original===
 
 “Challenged you! What presumption!”
@@ -221,8 +203,6 @@ Roxhythe smiled.
 “我也如此想。前些日子克鲁夫人来到我宅上——哦，全然是无心的！克鲁发觉了，又来下战书。我又拒绝了。于是那年少轻狂的纨绔子锁上房门，把两支手枪摆在我面前。真是刺激极了。我们本要站到房间两端开枪对射。上帝的伤痕，他火气可大了！”
 
 “大卫，你是说你当真应下了这等提议？”
-
----
 
 ===Original===
 
@@ -244,8 +224,6 @@ Roxhythe was pained.
 
 “正是无礼。我原当他没这份胆量。显然他有，所以我才躺在这儿。”
 
----
-
 ===Original===
 
 The King’s brow was very black.
@@ -266,8 +244,6 @@ The King’s brow was very black.
 
 “可为什么？为什么？”
 
----
-
 ===Original===
 
 “There were several reasons. First, it was so damned amusing. And Roxhythe does not descend to vengeance on gnats. He was altogether too little. Lastly there is his wife.”
@@ -283,8 +259,6 @@ The King’s brow was very black.
 “*Sangdieu*——上帝的血！你竟叫那小丫头片子迷得这般神魂颠倒？”
 
 “不。恰恰相反。我同她相见见得倦透了，也看腻了她投到我身上的恹恹目光，决意就此了结。我已把他们打发走。倘若我把克鲁送交官法，米莉森特就会留下。十有八九，她还会指望我娶她。”
-
----
 
 ===Original===
 
@@ -310,8 +284,6 @@ The King’s lips twitched.
 
 “我也自认如此，”爵爷谦虚地说。
 
----
-
 ===Original===
 
 “You’ve still to combat the gossip,” warned Charles. “London is shrieking the news that you have been murdered by Crewe. No one will believe your tale of accidents.”
@@ -331,8 +303,6 @@ The King’s lips twitched.
 “也许你说得对。可流言是杀不死的。”
 
 “我不打算去试。没人敢当着我的面嚼舌。而克鲁也将远遁在外，无从触及。”
-
----
 
 ===Original===
 
@@ -354,8 +324,6 @@ Charles laughed at him.
 
 “自当依你，勋爵大人。眼下还有另一桩事。”
 
----
-
 ===Original===
 
 “I know, Sir. I have been cursing my ill-luck all day.”
@@ -375,8 +343,6 @@ Charles laughed at him.
 “臣恭请陛下恕罪。”
 
 “不，不，达维！不是你的错。可是让魔鬼把咱们统统收了去，我该怎么办呢？”
-
----
 
 ===Original===
 
@@ -398,8 +364,6 @@ Charles laughed at him.
 
 “我说了不干！你说五万是路易开的价。不够。*Cordieu*——上帝在上！这差事照眼下的章程本就难办。我要拿足重金。”
 
----
-
 ===Original===
 
 “Fifty thousand is a very fair price, Sir.”
@@ -419,8 +383,6 @@ Charles bit his lip moodily.
 “不错。可自那以后，陛下您同他忽冷忽热、出尔反尔。那个数目再也拿不到了。”
 
 查理怏怏地咬着嘴唇。
-
----
 
 ===Original===
 
@@ -442,8 +404,6 @@ Charles bit his lip moodily.
 
 “丹比（Danby）怎么说？”爵爷问。
 
----
-
 ===Original===
 
 “He is a fool.”
@@ -463,8 +423,6 @@ Charles bit his lip moodily.
 “哦，他也赞成得很，直到一阵良心发作的毛病袭上来。于是他便愁眉苦脸、嘟嘟囔囔。他们这班人我烦得要死。”
 
 “那殿下呢？”
-
----
 
 ===Original===
 
@@ -486,8 +444,6 @@ Charles bit his lip moodily.
 
 “这话我附议。那个人您得当心，陛下！”
 
----
-
 ===Original===
 
 “Pah! I have him in a vice. He fears impeachment.”
@@ -507,8 +463,6 @@ A shadow crossed Roxhythe’s face.
 “我写信给路易。”
 
 一片阴影掠过罗克斯海斯的脸。
-
----
 
 ===Original===
 
@@ -530,8 +484,6 @@ The firm lips curled.
 
 “您要向路易乞求，陛下？”
 
----
-
 ===Original===
 
 Charles was silent.
@@ -552,8 +504,6 @@ Charles moved his hand wearily.
 
 “我没有选择。我必须有钱。去年我试过下议院。你看见了落得个什么结果。此外我还能怎样？”
 
----
-
 ===Original===
 
 Roxhythe turned his head.
@@ -568,13 +518,11 @@ Roxhythe turned his head.
 
 罗克斯海斯偏过头去。
 
-“唉……也罢，就依你。横竖又有什么要紧？”
+“唉……也罢，就这样吧。横竖又有什么要紧？”
 
 “可不是么！我就知道你会站在我这边，达维！”国王的兴致高了起来。却又转眼阴沉下去。
 
 “我本想让你把信送到巴黎去——替我向路易陈情。可他们告诉我，你这个星期出不了房门。”
-
----
 
 ===Original===
 
@@ -600,8 +548,6 @@ Roxhythe turned his head.
 
 “遵命，陛下。再说，我想我也做不成个合适的信使。”
 
----
-
 ===Original===
 
 “I am sure you would,” smiled Charles.
@@ -621,8 +567,6 @@ The favourite lay back. There were grim lines about his mouth.
 “罗克斯海斯！”
 
 宠臣仰靠了回去。他嘴角绷出冷硬的线条。
-
----
 
 ===Original===
 
@@ -648,8 +592,6 @@ The King grew colder.
 
 “臣若有冒犯，恳请陛下恕罪。臣不过直陈己见。”
 
----
-
 ===Original===
 
 Charles was very angry. He rose and put back his chair.
@@ -669,8 +611,6 @@ He stood looking down at the drawn face for a moment. Then he bent, laying his h
 他站了片刻，俯视着那张绷紧的脸。随后他俯下身来，把手覆在罗克斯海斯的手上。
 
 “我倒忘了，我差一点就失去了你，达维。凭良心说，我狠不下心来罚你的无礼。”他的声音十分温柔。
-
----
 
 ===Original===
 
@@ -696,8 +636,6 @@ Roxhythe’s fingers closed on his.
 
 “既知你的心思，我便不勉强你。只得差迪姆科克（Dimcock）送了。”
 
----
-
 ===Original===
 
 Dimcock was the King’s private messenger.
@@ -717,8 +655,6 @@ Dimcock was the King’s private messenger.
 “不。丘奇靠不住了。”
 
 “陛下几时发觉的？”
-
----
 
 ===Original===
 
@@ -740,8 +676,6 @@ Charles smiled.
 
 “是么？我一得空便再来。还有，罗克斯海斯！”
 
----
-
 ===Original===
 
 “Sire?”
@@ -757,8 +691,6 @@ Charles smiled.
 “答应我，务必听外科医生的话！*Mordieu*——我的老天，倘若我失去你——！”
 
 “臣遵命，陛下。”罗克斯海斯伸手去够身侧的铃。查理替他摇了。
-
----
 
 ===Original===
 
@@ -780,8 +712,6 @@ Christopher smiled, bowing.
 
 克里斯托弗含笑躬身。
 
----
-
 ===Original===
 
 “No, Sir. My lord is quite tractable.”
@@ -801,8 +731,6 @@ The King bent over Roxhythe again.
 “是，陛下，”克里斯托弗绷着脸应道。
 
 国王再度俯身向着罗克斯海斯。
-
----
 
 ===Original===
 
@@ -824,8 +752,6 @@ Christopher accompanied the King downstairs, nearly bursting with pride.
 
 克里斯托弗陪国王下楼，满腔的骄傲几乎要涨破胸膛。
 
----
-
 ===Original===
 
 “Is the surgeon satisfied with him?” asked Charles, his hand on the baluster.
@@ -845,8 +771,6 @@ Christopher accompanied the King downstairs, nearly bursting with pride.
 “你务必盯紧，不叫他动，达特先生。他于我至亲至爱。”
 
 “他也是我至亲至爱之人，陛下。”
-
----
 
 ===Original===
 
@@ -868,8 +792,6 @@ Charles looked at him kindly.
 
 “他跟着我三十年了。普天之下无出其右。”
 
----
-
 ===Original===
 
 Christopher blushed in anticipation of what he was going to say.
@@ -889,8 +811,6 @@ Charles laughed.
 查理放声大笑。
 
 “好得很，达特先生！”
-
----
 
 ===Original===
 

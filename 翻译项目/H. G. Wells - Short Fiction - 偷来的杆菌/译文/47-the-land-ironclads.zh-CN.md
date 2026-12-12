@@ -76,7 +76,7 @@ When one early morning the men the defenders sent to lie out five hundred yards 
 
 ===Chinese===
 “那*他们*怎么不这么干？”
-“他们的人不够凶悍：毛病就在这儿。他们是一群没精打采的城里人，事情的真相处就在于此。他们是店员，是工厂工人，是学生，是文明人。他们会写会算，能说会道，会造会做各式各样的东西，可一打仗就是一群蹩脚的门外汉。他们身上没有一点体力上的韧劲，而这一点才是全部的要害。他们一辈子没有在露天里睡过一夜；他们喝的，除了自来水公司最最纯净的水，再没旁的；自打离开奶瓶之后，他们就没少过一日三餐。他们的骑兵有一半，直到六个月前入伍，才头一回跨上马背。他们骑马就跟骑自行车似的——你瞧着吧！这行当里他们是蠢货，他们自己也心知肚明。咱们十四岁的小子，能让他们那些成年汉子几步棋都不在话下……好极了——”
+“他们的人不够凶悍：毛病就在这儿。他们是一群没精打采的城里人，事情的真相就在于此。他们是店员，是工厂工人，是学生，是文明人。他们会写会算，能说会道，会造会做各式各样的东西，可一打仗就是一群蹩脚的门外汉。他们身上没有一点体力上的韧劲，而这一点才是全部的要害。他们一辈子没有在露天里睡过一夜；他们喝的，除了自来水公司最最纯净的水，再没旁的；自打离开奶瓶之后，他们就没少过一日三餐。他们的骑兵有一半，直到六个月前入伍，才头一回跨上马背。他们骑马就跟骑自行车似的——你瞧着吧！这行当里他们是蠢货，他们自己也心知肚明。咱们十四岁的小子，能让他们那些成年汉子几步棋都不在话下……好极了——”
 
 ===Original===
 The war correspondent mused on his face with his nose between his knuckles.
@@ -131,7 +131,7 @@ Both men were silent, peering through their glasses for a space. “Just when it
 The lieutenant shook his head. “There is nothing to see,” he apologized, and then went down to where his little squad of sun-brown, loose-limbed men had been yarning in the trench. The war correspondent stood up also, glanced for a moment at the businesslike bustle below him, gave perhaps twenty seconds to those enigmatical trees again, then turned his face toward the camp.
 
 ===Chinese===
-帐后人声之外，传来一阵军号。战地记者从沙地上溜了下来，站起身。“轰！”一声从左边远处某处传来。“哎哟！”他喊了一声，迟疑片刻，又爬回去再望。“这会儿开火，真是大大地不讲规矩。”
+后面的帐篷里传来一阵军号声。战地记者从沙地上溜了下来，站起身。“轰！”一声从左边远处某处传来。“哎哟！”他喊了一声，迟疑片刻，又爬回去再望。“这会儿开火，真是大大地不讲规矩。”
 年轻的中尉又沉默了一阵。
 然后他又一次指向远处那一丛树木。“是我们的一门大炮。在朝那个开火，”他说。
 “朝那个什么也不是的东西？”
@@ -162,3 +162,12 @@ The war correspondent returned their salutations and went on his way.
 “Louts,” he whispered. “Cunning, elementary louts. And they are going to beat the townsmen at the game of war!”
 From the red glow among the nearer tents came first one and then half a dozen hearty voices, bawling in a drawling unison the words of a particularly slab and sentimental patriotic song.
 “Oh, *go* it!” muttered the war correspondent, bitterly.
+
+===Chinese===
+他心里郁郁寡欢。他相信，人生中还有比精于战事更值得拥有的东西；他相信，在文明的核心深处，纵然伴随着种种重压、令人窒息的力量集中、不公与苦难，依然蕴藏着某种或许能成为世界希望的东西；而一想到竟有这样一群人，单凭终年露宿荒野、不停打猎、与书本、艺术以及一切使生命更丰盈的事物隔绝，便有望一直抵挡并摧毁那场伟大的发展进程直到天荒地老——这个念头刺痛了他那颗文明人的灵魂。
+仿佛正应着他的思绪，一列防守方的士兵走了过来，在路标处一盏摇晃的提灯微光里与他擦肩而过。
+他瞥了一眼他们被灯火映红的脸庞，其中一张刹那间格外醒目——那是防守方队列里常见的一副面孔：生得不好看的鼻子，肉欲的厚唇，明亮清澈的眼睛里满是警觉的狡黠，宽边软帽歪戴在一边，帽上插着一根乡野唐璜从军后仍戴着的孔雀翎，黝黑粗糙的皮肤，筋骨强健的身架，迈着大而不知疲倦的步子，握着步枪的手沉稳老练。
+战地记者回敬了他们的敬礼，继续往前走去。
+“粗人，”他低声嘀咕道，“狡猾、原始的粗人。可他们偏偏要在战争这场游戏里打败城里人！”
+较近几顶帐篷间的红光里，先传来一个、接着汇成五六个浑厚的嗓音，拖长了调子齐声高唱起一首格外黏腻而矫情的爱国歌曲。
+“噢，*可劲儿唱*吧！”战地记者苦涩地嘟囔了一声。

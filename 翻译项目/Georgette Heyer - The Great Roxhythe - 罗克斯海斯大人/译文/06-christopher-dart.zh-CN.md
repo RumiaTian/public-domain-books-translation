@@ -22,8 +22,6 @@ Roxhythe made his way back to the gallery. He found it crowded, and across the r
 
 “在下听闻夫人您倾倒四座。塞德利（Sedley）还说起一件黄袍裙、蓝缎带，还有——”
 
----
-
 ===Original===
 “Yes. And what said Sir Charles of Miss Stewart?” She spat the words at him.
 
@@ -45,8 +43,6 @@ Roxhythe shook with quiet laughter. Her ladyship flung him a wrathful glance.
 罗克斯海斯憋着笑，肩膀直抖。夫人狠狠剜了他一眼。
 
 “哦，笑吧，罗克斯海斯，你只管笑！我毫不怀疑，你也害着一模一样的疯病！美人斯图尔特！呸！”她怒气冲冲地抽身走了。
-
----
 
 ===Original===
 Roxhythe felt the King’s eyes upon him. As soon as he could conveniently do so, he made his way to where Charles was sitting, and went to talk to Digby who stood behind the King’s chair with one or two others.
@@ -70,8 +66,6 @@ Charles passed on.
 
 查理走过去了。
 
----
-
 ===Original===
 The audience next morning was short. Charles was in a flippant mood, and although he at first objected to publicly snubbing his favourite, he soon consented. He was more interested in Roxhythe’s account of yesterday’s interview, and he laughed heartily at the description of the ill-assorted pair. For a fleeting few moments he was inclined to cancel his commands, reproaching himself for thinking to send Roxhythe into danger. Then that inclination faded, and he fell to discussing various minor details with Roxhythe.
 
@@ -85,8 +79,6 @@ Christopher lived in a house looking out on to the river; a jeweller’s shop, o
 傍晚，罗克斯海斯登门拜访克里斯托弗·达特（Christopher Dart）。
 
 克里斯托弗住在一栋临河的宅子里；楼下是珠宝铺，他在楼上赁屋而居。这天晚上，他正待就寝，小侍女来敲门，隔着锁孔尖声禀报，说有位先生求见达特先生。克里斯托弗已掐熄了两支蜡烛，此刻正要掐第三支，手下一顿。他走过去开了门。
-
----
 
 ===Original===
 The maid did not know who the gentleman was.
@@ -110,8 +102,6 @@ The maid smoothed her dress with plump, red hands.
 
 “可我没睡呀，露西（Lucy）。你进来的时候，我正打算歇息呢。”
 
----
-
 ===Original===
 “Be I to send him about his business, sir?” Her tone implied that she would find the task congenial.
 
@@ -133,8 +123,6 @@ He tried to think who would be likely to come disguised to see him. His friends 
 “还真是个危险人物，”克里斯托弗目中闪光，附和道。“好在墙角搁着我的剑呢！别让客人久等，小丫头。”
 
 他暗自揣度，会有谁乔装改扮来看他。他的朋友们都安分守己，其中也没有一个称得上高过常人。趁侍女蹬蹬蹬下楼去，他把掐熄的两支蜡烛重新点亮，又将垂死的炉火拨旺。他到底年轻，忍不住朝壁炉架上方的镜子里瞥了一眼，拢了拢头发。那是他自己的头发，生得天然鬈曲，披垂在肩头。
-
----
 
 ===Original===
 The maid opened the door. She put her head into the room, announcing resentfully: “The gentleman!” and vanished.
@@ -158,8 +146,6 @@ Roxhythe shed his heavy cloak. He was gorgeously dressed in rose velvet and purp
 
 “实在得向您赔个不是，”罗克斯海斯用他那副无可摹仿的腔调说。“这个时辰还来叨扰达特先生，委实失礼之至。只是近来诸事缠身，信我一句。见您尚未安睡，我便放心了；万分放心。”
 
----
-
 ===Original===
 Christopher swallowed twice, and stammered something inane. The deep brown eyes cast a spell over him which was strengthened by his visitor’s strange manner. Feeling that his murmured remark was inadequate, he bowed, and told Roxhythe that he was honoured. From my lord’s attitude he supposed that he had met him somewhere and forgotten him. He did not know the ways of Roxhythe.
 
@@ -172,17 +158,15 @@ Christopher spoke rather coldly.
 “I confess, sir, I am at a loss.”
 
 ===Chinese===
-克里斯托弗咽了两口唾沫，讷讷地应了句没头没脑的话。那双深棕色的眼睛仿佛对他施了咒，来客古怪的做派又令这魔力愈发深沉。他自觉嗫嚅之语不足以达意，便躬了躬身，说能得罗克斯海斯光临，实乃荣幸。瞧大人这副作派，他揣度自己多半在什么地方见过此人，却又忘了。他还全然不识罗克斯海斯的门道。
+克里斯托弗咽了两口唾沫，讷讷地应了句没头没脑的话。那双深棕色的眼睛仿佛对他施了咒，来客古怪的做派又令这魔力愈发深沉。他自觉嗫嚅之语不足以达意，便躬了躬身，说能得罗克斯海斯光临，实乃荣幸。瞧爵爷这副作派，他揣度自己多半在什么地方见过此人，却又忘了。他还全然不识罗克斯海斯的门道。
 
-大人褪下镶流苏的手套，指上戒指熠熠生辉。
+爵爷褪下镶流苏的手套，指上戒指熠熠生辉。
 
 “你在纳闷，我究竟找你有什么见鬼的勾当，”他说。
 
 克里斯托弗的口吻相当冷淡。
 
 “不瞒您说，先生，我一头雾水。”
-
----
 
 ===Original===
 “Naturally. I shall have to explain, and I was ever a bad hand at that. May I sit down?”
@@ -206,8 +190,6 @@ Roxhythe took the chair and leant back in it, looking up at the stiff young figu
 
 “亲爱的达特先生，您这般居高临下、满脸不以为然地杵着，我可没法说明来意。”
 
----
-
 ===Original===
 In spite of his slightly offended self, Christopher went over to another chair.
 
@@ -224,13 +206,11 @@ The naive egotism passed over Christopher’s head. He stood transfixed in an am
 
 “看来先生知道我的名字。可否也容我有幸请教尊姓大名？”
 
-大人的眉毛扬了起来。
+爵爷的眉毛扬了起来。
 
 “我是罗克斯海斯，”他略带诧异地说。
 
 这份天真得可以的自负，克里斯托弗竟没能领会。他呆立当场，一脸惊愕，一望即知。待回过神来，又躬身一礼。
-
----
 
 ===Original===
 “I am indeed honoured,” he said.
@@ -254,8 +234,6 @@ Christopher conceived that he was being laughed at.
 
 “阿什利-库珀勋爵是我的至交，先生，”他冷冷地说。
 
----
-
 ===Original===
 “A most praiseworthy, energetic gentleman,” nodded Roxhythe. “He recommended me to wait on you.”
 
@@ -272,13 +250,11 @@ Light began to dawn on Christopher.
 
 克里斯托弗渐渐恍然大悟。
 
-“大人有差事要交给我？”他问道，早把那副故作的冷淡忘到了脑后。
+“爵爷有差事要交给我？”他问道，早把那副故作的冷淡忘到了脑后。
 
 “正是，达特先生。为——啊，为国王为国家效劳，只要您有这份心意。”他看着年轻人的眼神热切起来。“性质极为机密的差事。”
 
 “我能够——守口如瓶，先生！”
-
----
 
 ===Original===
 “So Ashley assures me. I stand in need of a secretary.”
@@ -302,8 +278,6 @@ For one moment Christopher looked blank. Then he flushed angrily.
 
 “我——”
 
----
-
 ===Original===
 “I could not trust my present secretary for the work I have to do.”
 
@@ -325,8 +299,6 @@ For one moment Christopher looked blank. Then he flushed angrily.
 “我是说——这桩差事是为国事效力？”
 
 “国事，正是，达特先生，就是这么回事。我为我的主上效力，你为我效力。格局便是如此。”
-
----
 
 ===Original===
 “Is your master the King, sir?”
@@ -354,8 +326,6 @@ Roxhythe drew his gloves lazily through his fingers. He did not look at Christop
 
 罗克斯海斯懒懒地把指间的手套拉来扯去，并不看克里斯托弗。他简明扼要地把这场密谋中可以让对方听闻的部分勾勒了一遍，末了说到克里斯托弗要扮演的角色。他方才还自谦不擅言辞，此刻铺陈出来的却是一篇干净利落、毫无迟滞的叙述。他把整件事情讲得兴致恹恹，仿佛君王与其大臣背着一班同僚、同身陷囹圄的亲王们密缔条约，乃是世间再寻常不过的事。只是他讲得实在太好，这一层意味竟全然不曾掠过年轻的达特心头。罗克斯海斯讲完时，他深深吸了一口气。他两眼放光。
 
----
-
 ===Original===
 Roxhythe ate a sweet meat.
 
@@ -382,8 +352,6 @@ Youthful impetuosity cried yes! Native caution hesitated. Native caution won.
 
 “容我——考虑考虑，”克里斯托弗壮着胆子说，心知这纯属怯懦，又不免有几分惭愧。
 
----
-
 ===Original===
 “I will give you—” Roxhythe glanced at the clock, “—fourteen hours.”
 
@@ -405,8 +373,6 @@ Christopher shut the window.
 “您这会儿心里早有数了，”罗克斯海斯懒懒地答道。“不过，请便，只管去请教他的高见。”
 
 “先生！”克里斯托弗吓了一跳，一时傻相毕露，随即那孩子气的笑容又浮了上来。“也罢，是的，先生，我是可以请教阿什利勋爵。他是我父亲的老友，家兄又不在——”
-
----
 
 ===Original===
 “Don’t apologize. Of course consult him. Your brother is in the Prince of Orange’s service, I believe?”
@@ -430,8 +396,6 @@ Christopher shut the window.
 
 “当真？河岸街（the Strand）上的贝文府（Bevan House）。”
 
----
-
 ===Original===
 “Oh, yes, sir! By Charing Cross.”
 
@@ -450,11 +414,9 @@ The keen eyes rested kindly on his face.
 
 “我届时必到，”克里斯托弗许诺道。他望着罗克斯海斯拿起帽子，猛然惊觉自己竟不曾奉上一杯一盏。
 
-“大人，可肯留下陪我喝杯酒？我竟把待客之礼忘得一干二净，实在失仪。万望恕罪——”
+“爵爷，可肯留下陪我喝杯酒？我竟把待客之礼忘得一干二净，实在失仪。万望恕罪——”
 
 那双锐利的眼睛和蔼地停在他脸上。
-
----
 
 ===Original===
 “I am sure you will excuse me, Mr. Dart. Already it is late and I would not put you to any further inconvenience.”
@@ -478,8 +440,6 @@ In that moment Christopher was first conscious of his fascination. He bowed.
 
 “不敢强留，先生，只是我实在太过怠慢了。”
 
----
-
 ===Original===
 “My dear boy,” replied his lordship, “I have occupied all your thoughts for the past hour. No, don’t come down with me; I shall find my way very well.”
 
@@ -490,15 +450,13 @@ Again Roxhythe smiled.
 When Christopher reentered the room, alone, he bethought himself that Roxhythe had neither sworn him to secrecy, nor adjured him to be discreet. He puzzled over this curious omission for some time. If it was not carelessness, it must mean that Roxhythe deemed him above suspicion. He lifted his chin a little.
 
 ===Chinese===
-“亲爱的孩子，”大人答道，“过去这一个钟头，我可把你整个心思都占满啦。不用陪我下楼，我自己认得路，好得很。”
+“亲爱的孩子，”爵爷答道，“过去这一个钟头，我可把你整个心思都占满啦。不用陪我下楼，我自己认得路，好得很。”
 
 “一定要送的，先生！”
 
 罗克斯海斯又是一笑。
 
 克里斯托弗独自回到房里，这才想起，罗克斯海斯既没叫他发誓保密，也没叮嘱他谨慎行事。这桩古怪的疏漏让他纳闷了好一阵。若非粗心大意，那便是罗克斯海斯认定他无可置疑。他微微扬了扬下巴。
-
----
 
 ===Original===
 He lay awake long that night, recalling all that had passed. As he turned from side to side in the great four-poster, he tried to argue the matter reasonably. Roxhythe had been right when he remarked that Christopher had already made up his mind, but the boy was young, he felt himself to be inexperienced, and he wanted older and wiser counsel.
@@ -517,8 +475,6 @@ When he at length fell asleep the clocks were striking three, and the grey light
 说不出为什么，克里斯托弗就是不喜欢这个人。他疑心，这般漫不经心的浪荡子，未必是当此重任的合适人选。倘若来访的是阿什利手下的什么人，或是位老成持重之士，他决计不会犹豫。可这位矫饰作态、恹恹慵懒的御前宠儿，却把整桩事摆出一副无足轻重的派头。与此同时，此人的气度又摄住了克里斯托弗。少年人自己承认，会面将毕之时，他确曾有些被耀花了眼；可如今独处一室，魔咒已破，自能清醒持平地审视全局。
 
 待他终于睡去，各处的钟正敲三下，灰白的曙色已悄悄潜入窗来。他一觉睡到九点，若非露西擂鼓也似地砸门，追问他早餐可否伺候——还告诉他早饭早摆下一个多钟头了——他还不会醒。
-
----
 
 ===Original===
 At eleven o’clock that morning, Christopher waited on Lord Ashley-Cooper, and was lucky enough to find him at home. He was ushered into a severely furnished apartment where Ashley was dictating to his secretary, and motioned briefly to a chair.
@@ -542,8 +498,6 @@ Christopher took his outstretched hand.
 
 “想必您知道我是为何事而来，先生，”他说。“昨天傍晚，罗克斯海斯勋爵屈尊见访。”
 
----
-
 ===Original===
 Ashley nodded. He sat down again at his desk, watching Christopher draw up a chair for himself.
 
@@ -565,8 +519,6 @@ Ashley nodded. He sat down again at his desk, watching Christopher draw up a cha
 “这差事倒是千真万确。”
 
 “哎呀，这个我倒从未疑心，先生！”
-
----
 
 ===Original===
 “Oh? The venture is precarious, and the result most uncertain. Yet if the Prince might be won over, it would be a great thing for England. We do not stand to gain much by the Triple Alliance alone, and if King Louis also has it in mind to coax the Prince, our cause is but the more urgent. Well, well; what is your own opinion?”
@@ -590,8 +542,6 @@ Ashley grunted.
 
 阿什利哼了一声。
 
----
-
 ===Original===
 “Oh, he has cast his net over you! I expected nothing better. Well, what shall you do?”
 
@@ -614,8 +564,6 @@ Ashley grunted.
 
 “也许罢，也许罢。动身之前再来见我一趟，克里斯。”
 
----
-
 ===Original===
 Christopher rose.
 
@@ -633,8 +581,6 @@ On his way through the hall, Christopher met Mr. Hyde whom he had seen once or t
 “日后再看，”阿什利肯赏的答复仅此一句。
 
 穿过门厅时，克里斯托弗遇见了海德先生（Mr. Hyde）——此人他在阿什利家见过一两回。他躬身致意，径直走向正门。海德的马由仆人牵着候在外面。克里斯托弗漫不经心地朝那仆人瞥了一眼，便顺着大街去了。
-
----
 
 ===Original===
 That afternoon, punctual to the minute, he arrived at Bevan House, and was ushered into the library. A spacious room, this, with oriel windows to the south, and a wide fireplace with an oaken mantelshelf, very cunningly carved. A writing-table stood at one end of the room near a door, other than the one at which he had entered. He sat down near this, and waited.
@@ -658,8 +604,6 @@ The minutes ticked by; he grew impatient. Roxhythe had bidden him to come not la
 
 “多谢，”克里斯托弗应道，人却站着。他认定，罗克斯海斯这副做派实在令人难以忍受。
 
----
-
 ===Original===
 My lord walked to the table where lay a sheaf of papers. One of these he picked up, and folded into three.
 
@@ -672,7 +616,7 @@ My lord walked to the table where lay a sheaf of papers. One of these he picked 
 Christopher sat down.
 
 ===Chinese===
-大人踱到桌前，桌上摊着一沓文件。他拈起其中一页，折成三折。
+爵爷踱到桌前，桌上摊着一沓文件。他拈起其中一页，折成三折。
 
 “怎么样，达特先生？”
 
@@ -681,8 +625,6 @@ Christopher sat down.
 “可您不肯坐下么，达特先生？”
 
 克里斯托弗坐下了。
-
----
 
 ===Original===
 “I had—thought to—accept your offer, Lord Roxhythe.”
@@ -702,8 +644,6 @@ For a moment Christopher stared.
 
 克里斯托弗怔怔地望了他片刻。
 
----
-
 ===Original===
 “I confess, sir, that was in my mind. However, I trust I put my Country before my personal feelings. I will accompany you to Holland.” He had not intended to say that. Even as the words left his mouth he regretted them.
 
@@ -716,7 +656,7 @@ There was another silence.
 ===Chinese===
 “不瞒您说，先生，我确有过这个念头。不过，我自信国事当先，私情在后。我愿陪您去荷兰（Holland）。”这话并非出自本心。话一出口，他便悔了。
 
-“嗯，那很好，”大人颔首道。“只是您当真拿定了主意？”
+“嗯，那很好，”爵爷颔首道。“只是您当真拿定了主意？”
 
 又是一阵沉默。
 

@@ -7,9 +7,10 @@ I’ll not wed Paris﻿—Romeo is my husband.
 
 Isidora was so accustomed to the wild exclamations and (to her) unintelligible allusions of her mysterious lover, that she felt no unwonted alarm at his singular language, and abrupt departure. There was nothing in either more menacing or formidable than she had often witnessed; and she recollected, that after these paroxysms, he often reappeared in a mood comparatively tranquil. She felt sustained, therefore, by this reflection﻿—and perhaps by that mysterious conviction impressed on the hearts of those who love profoundly﻿—that passion must always be united with suffering; and she seemed to hear, with a kind of melancholy submission to the fatality of love, that her lot was to suffer from lips that were sure to verify the oracle. The disappearance, therefore, of Melmoth, gave her less surprise than a summons from her mother a few hours after, which was delivered in these words: “Madonna Isidora, your lady-mother desires your presence in the tapestried chamber﻿—having received intelligence by a certain express, which she deems fitting you should be acquainted withal.”
 ===Chinese===
+
 我不嫁帕里斯——罗密欧才是我的丈夫。
 
-> 莎士比亚
+——莎士比亚
 
 伊西多拉对神秘情人那些狂野的呼喊以及（于她而言）晦涩难解的暗喻早已习以为常，因此对他方才那番奇特的言辞与突兀的离去，倒也并未感到格外的惊慌。无论言辞还是去意，都不比她先前屡次见识过的更显凶险可怖；况且她还记得，每逢这般狂躁发作之后，他往往会以相对平静的心境再度现身。这番思忖——兴许还有深爱之人刻在心底的那种神秘信念，即激情注定与痛苦相伴——支撑着她；她仿佛怀着一种对爱情宿命的忧郁顺从，从那张必定会应验神谕的嘴唇里听见了自己的命运本就该是受苦。因此，梅尔莫斯的突然消失带给她的惊讶，反倒不如几小时后母亲遣人传来的召见；传话人如是说道：「伊西多拉小姐，夫人请您移步挂毯厅——她刚收到一封急递，认为理当让您知晓其中消息。」
 
@@ -20,11 +21,12 @@ Isidora had been in some degree prepared for extraordinary intelligence by an ex
 
 and thought not of what they meant. She imagined that her mother might have some communication to make about some intricate point of conscience which Fra Jose had not discussed to her satisfaction, from which she would make an instant transition to the levity visible in the mode in which one attendant damsel arranged her hair, and the suspected sound of a *guitarra* under the window of another, and then fly off at a tangent to inquire how the capons were fed, and why the eggs and Muscadine had not been duly prepared for Fra Jose’s supper. Then would she fret about the family clock not chiming synchronically with the bells of the neighbouring church where she performed her devotions. And finally, she fretted about everything, from the fattening of the “pullen,” and the preparation for the olio, up to the increasing feuds between the Molinists and Jansenists, which had already visited Spain, and the deadly dispute between the Dominican and Franciscan orders, relative to the habit in which it was most effective to salvation for the dying body of the sinner to be wrapped. So between her kitchen and her oratory﻿—her prayers to the saints, and her scoldings to her servants﻿—her devotion and her anger﻿—Doña Clara continued to keep herself and domestics in a perpetual state of interesting occupation and gentle excitement.
 ===Chinese===
+
 这座向来庄重沉寂的宅邸里突然出现的一阵反常忙碌，早已多少让伊西多拉料到兴许有非同寻常的消息。她听见脚步来往穿梭，人声四下回响，只是
 
 「她不知那是些什么声音，」
 
-也未曾深究其中缘由。她猜想母亲无非是要同她谈论某桩何塞神父未能令她满意的良心疑难，接着便会话锋一转，斥责某名侍女梳发髻的模样太轻浮，又怀疑另一名侍女窗下曾响起*吉他*（*guitarra*）声，随后又岔开话头追问阉鸡喂得如何，以及为何没给何塞神父的夜宵备妥鸡蛋与麝香葡萄酒。紧接着，她又会为家里的座钟没能与她常去做礼拜的邻近教堂钟声同步敲响而烦躁不已。归根结底，她事事都要操心发愁，小到育肥「家禽」和熬制杂烩浓汤，大到已波及西班牙的莫林纳派与冉森派之间愈演愈烈的争端，以及多明我会与方济各会之间关于罪人临终遗体究竟该裹上哪一派会服方能最有效地获得拯救的殊死争论。就这样，在厨房与祈祷室之间——在对圣徒的祷告与对仆役的斥责之间——在虔敬与怒火之间——克拉拉夫人始终让自己和一众仆从保持着忙碌充实而又微澜起伏的生活状态。
+也未曾深究其中缘由。她猜想母亲无非是要同她谈论某桩何塞神父未能令她满意的良心疑难，接着便会话锋一转，斥责某名侍女梳发髻的模样太轻浮，又怀疑另一名侍女窗下曾响起吉他（guitarra）声，随后又岔开话头追问阉鸡喂得如何，以及为何没给何塞神父的夜宵备妥鸡蛋与麝香葡萄酒。紧接着，她又会为家里的座钟没能与她常去做礼拜的邻近教堂钟声同步敲响而烦躁不已。归根结底，她事事都要操心发愁，小到育肥「家禽」和熬制杂烩浓汤，大到已波及西班牙的莫林纳派与冉森派之间愈演愈烈的争端，以及多明我会与方济各会之间关于罪人临终遗体究竟该裹上哪一派会服方能最有效地获得拯救的殊死争论。就这样，在厨房与祈祷室之间——在对圣徒的祷告与对仆役的斥责之间——在虔敬与怒火之间——克拉拉夫人始终让自己和一众仆从保持着忙碌充实而又微澜起伏的生活状态。
 
 ===Original===
 Something of this Isidora expected on the summons, and she was, therefore, surprised to see Doña Clara seated at her writing desk﻿—a large and fairly written manuscript of a letter extended before her﻿—and to hear words thereafter uttered thus: “Daughter, I have sent for you, that you might with me partake of the pleasure these lines should afford both; and that you may do so, I desire you to sit and hear while they are read to you.”
@@ -52,11 +54,12 @@ Finally, as maidens should be rewarded for their chastity and reserve by being j
 
 Francisco di Aliaga.
 ===Chinese===
+
 克拉拉夫人：
 
 约莫一年前，我收到你的来信，告知我们寻回了女儿——当初她尚在襁褓之中随奶妈乘船赴印度，我们一直以为她早已失踪罹难。若非商务繁冗缠身，我本该早些复信。
 
-我要你明白，我之所以欣喜，与其说是失而复得了一个女儿，不如说是上天重又挽回了一个灵魂与子民，可谓*出自恶龙之口——拔自无底深渊*（*e faucibus Draconis—e profundis Barathri*）——这些词句何塞神父自会向你那较弱的悟性解释清楚。
+我要你明白，我之所以欣喜，与其说是失而复得了一个女儿，不如说是上天重又挽回了一个灵魂与子民，可谓出自恶龙之口——拔自无底深渊（e faucibus Draconis—e profundis Barathri）——这些词句何塞神父自会向你那较弱的悟性解释清楚。
 
 我深信，借着那位上帝与教会虔诚仆人的教化，她在一切必要、绝对、存疑或不可思议之教义上——无论是形式、本质、可赦抑或不可或缺之端——如今皆已修成一名完备的天主教徒，方不负作为我这等自诩为老牌基督徒（尽管我实不敢当此荣光）之女的身份。此外，我盼望见到她如西班牙闺秀理当具备的那般，修得一切本分美德，尤以审慎与矜持为要。这些品行我向来见你身上颇具，故也盼你竭力传授予她——此等传授，受者愈丰而授者不损。
 
@@ -75,6 +78,7 @@ Here she was interrupted by a slight noise, which did not, however, draw her att
 
 Doña Clara lowered her spectacles, glanced at the figure of her daughter, who had fallen from her cushion, and lay breathless on the floor, and, after a short pause, replied, “She *has* fainted. Raise her.﻿—Call for assistance, and apply some cold water, or bear her into the open air. I fear I have lost the mark in the life of this holy saint,” muttered Doña Clara when alone; “this comes of this foolish business of love and marriage. I never loved in my life, thank the saints!﻿—and as to marriage, that is according to the will of God and of our parents.”
 ===Chinese===
+
 「女儿，你已听完你父亲的信了，」克拉拉夫人摆出准备长篇训话的架势说道，「想必正静坐着，盼我向你重申你即将步入的婚姻本分——依我看，无非三条，即顺从、缄默与节俭。先说第一条，依我之见，又可细分为十三款——」
 
 「诸位圣徒啊！」老女伴压低嗓音惊呼，「伊西多拉小姐的脸色多惨白啊！」
@@ -83,7 +87,7 @@ Doña Clara lowered her spectacles, glanced at the figure of her daughter, who h
 
 话说到这里，她被一阵轻微的响动打断了，不过起初并未引起她的注意，直到老女伴发出一声尖叫才惊动了她：「圣母娘娘保佑！伊西多拉小姐晕过去了！」
 
-克拉拉夫人放下眼镜，瞥了一眼从软垫上跌落下来、毫无气息地躺在地上的女儿，停顿片刻后说道：「她*确实*晕过去了。扶她起来。——叫人来搭把手，敷点冷水，或者抬到室外透透气。只怕我把这本圣徒传记里的书签弄丢了，」待众人退去、只剩她一人时，克拉拉夫人咕哝道，「都是这蠢透了的男欢女爱、嫁娶之事惹的祸。我这辈子从未爱过谁，谢天谢地！——至于婚嫁，那全凭上帝与父母之命罢了。」
+克拉拉夫人放下眼镜，瞥了一眼从软垫上跌落下来、毫无气息地躺在地上的女儿，停顿片刻后说道：「她确实晕过去了。扶她起来。——叫人来搭把手，敷点冷水，或者抬到室外透透气。只怕我把这本圣徒传记里的书签弄丢了，」待众人退去、只剩她一人时，克拉拉夫人咕哝道，「都是这蠢透了的男欢女爱、嫁娶之事惹的祸。我这辈子从未爱过谁，谢天谢地！——至于婚嫁，那全凭上帝与父母之命罢了。」
 
 ===Original===
 The unfortunate Isidora was lifted from the floor, conveyed into the open air, whose breath had the same effect on her still elementary existence, that water was said to have on that of the *hombre pez* (man-fish), of whom the popular traditions of Barcelona were at that time, and still have been, rife.
@@ -96,7 +100,8 @@ Her former independent and instinctive existence revived in her heart at some mo
 
 Her former feelings, her new duties, beat in terrible conflict against her heart; and, trembling at the isthmus on which she stood, she felt it, under the influence of opposing tides, narrowing every moment under her feet.
 ===Chinese===
-可怜的伊西多拉被人从地板上抬起，送到了户外；清新的空气吹拂在她那依然贴近自然本性的躯体上，立刻起了奇效，正如同清水对巴塞罗那民间传说中当时乃至此后仍津津乐道的那个*人鱼*（*hombre pez*）所起的作用一般。
+
+可怜的伊西多拉被人从地板上抬起，送到了户外；清新的空气吹拂在她那依然贴近自然本性的躯体上，立刻起了奇效，正如同清水对巴塞罗那民间传说中当时乃至此后仍津津乐道的那个人鱼（hombre pez）所起的作用一般。
 
 她苏醒过来，打发人向克拉拉夫人致歉，托词突发不适，恳请侍女们退下，只因自己想独自待一会儿。独自一人！——对恋爱中的人而言，这个词只意味着一件事：与那个构成自己全部世界的人待在一起。在这场（于她而言）可怕的危机之中，她渴望向那位身影永驻她心间、即便不在身边她也能用灵魂之耳清晰听见其声音的人讨个主意。
 
@@ -124,7 +129,8 @@ To those whose minds incline them rather to observe, than to sympathize with the
 
 On her plea of continued indisposition, Isidora was excused from appearing before her mother during the remainder of the day. The night came on﻿—the night, which, by concealing the artificial objects and manners which surrounded her, restored to her, in some degree, the consciousness of her former existence, and gave her a sense of independence she never felt by day. The absence of Melmoth increased her anxiety. She began to apprehend that his departure was intended to be final, and her heart sunk at the thought.
 ===Chinese===
-对于那些宁愿冷眼旁观而不愿同情世间百态情感的人来说，看着伊西多拉坐立难安的煎熬，与她母亲那份冷漠安详的惬意形成鲜明对比，倒不失为一桩趣事——后者整整一天都在何塞神父的协助下，拟写尤维纳利斯（Juvenal）所谓「*冗长而堂皇的书信*」（*verbosa et grandis epistola*），以回复丈夫的来函；人们也不禁要思索，两个看似构造相同的血肉之躯、且按理天生就该彼此共情的人，何以竟能从同一眼泉水中汲出甘甜与苦涩截然相反的水来。
+
+对于那些宁愿冷眼旁观而不愿同情世间百态情感的人来说，看着伊西多拉坐立难安的煎熬，与她母亲那份冷漠安详的惬意形成鲜明对比，倒不失为一桩趣事——后者整整一天都在何塞神父的协助下，拟写尤维纳利斯（Juvenal）所谓「冗长而堂皇的书信」（verbosa et grandis epistola），以回复丈夫的来函；人们也不禁要思索，两个看似构造相同的血肉之躯、且按理天生就该彼此共情的人，何以竟能从同一眼泉水中汲出甘甜与苦涩截然相反的水来。
 
 以身体仍未痊愈为由，伊西多拉获准当天余下的时间不必再去见母亲。夜幕降临了——黑夜掩去了她周遭那些矫揉造作的器物与礼法，多少令她找回了几分昔日生活的意识，也赐予了她一种白昼里从未体会过的独立感。梅尔莫斯的缺席加剧了她的焦灼。她开始担心他昨夜的离去莫非真成了永别，一念及此，她的心便沉了下去。
 
@@ -185,13 +191,14 @@ At these words, Melmoth advanced and gazed on her more closely. Anything of inte
 
 “Because I can love but one. You were the first human being I ever saw who could teach me language, and who taught me feeling. Your image is forever before me, present or absent, sleeping or waking. I have seen fairer forms﻿—I have listened to softer voices﻿—I might have met gentler hearts﻿—but the first, the indelible image, is written on mine, and its characters will never be effaced till that heart is a clod of the valley. I loved you not for comeliness﻿—I loved you not for gay deportment, or fond language, or all that is said to be lovely in the eye of woman﻿—I loved you because you were my *first*﻿—the sole connecting link between the human world and my heart﻿—the being who brought me acquainted with that wondrous instrument that lay unknown and untouched within and me, whose chords, as long as they vibrate, will disdain to obey any touch but that of their first mover﻿—because your image is mixed in my imagination with all the glories of nature﻿—because your voice, when I heard it first, was something in accordance with the murmur of the ocean, and the music of the stars. And still its tones recall the unimaginable blessedness of those scenes where first I heard it﻿—and still I listen to it like an exile who hears the music of his native country in a land that is very far off﻿—because nature and passion, memory and hope, alike cling round your image; and amid the light of my former existence, and the gloom of my present, there is but one form that retains its reality and its power through light and shade. I am like one who has traversed many climates, and looks but to one sun as the light of all, whether bright or obscure. I have loved once﻿—and forever!” Then, trembling at the words she uttered, she added, with that sweet mixture of maiden pride and purity that redeems while it pledges the hostage of the heart, “The feelings I have entrusted you with may be abused, but never alienated.”
 ===Chinese===
+
 「这么说，」他偏过头去，用一种仿佛羞于自己竟流露出几分温存的语调说道，「——你肯为一个你不愿为之活下去的人去死么？」
 
 「我已经说过，我宁死也不做蒙蒂利亚的新娘，」伊西多拉答道，「我对死亡一无所知，对人生也所知甚少——但我宁愿死，也不愿违背良心去作一个我不爱的男人的妻子。」
 
 「你又为什么不能爱他呢？」梅尔莫斯说道，把玩着他攥在手里的那颗心，活像一个顽劣男孩摆弄着脚上系了细绳的小鸟。
 
-「因为我只能爱一个人。你是我生平见过的第一个教我说话、教我动情的人。无论你在不在眼前，无论我是醒是睡，你的身影永远浮现在我面前。我见过更俊美的容貌——听过更柔和的嗓音——兴许也遇见过更温存的心肠——可那最初的、不可磨灭的印记早已刻在我心上，直到这颗心化作山谷里的一抔黄土，那些字迹也永不会磨灭。我爱你并非图你相貌堂堂——并非图你风度翩翩、甜言蜜语，或是世人口中女子眼里一切讨喜的东西——我爱你，只因你是我的*初见*——是人类世界与我这颗心之间唯一的纽带——是你让我识得了我体内那架原本沉睡无闻、无人触碰的奇妙乐器，只要它的琴弦还在震颤，便不屑顺从除最初拨弦者之外任何人的触碰——只因在我的想象里，你的身影早已与大自然的万千荣光交织在一起——只因我初闻你声音时，它正合着大海的呢喃与星辰的乐章。至今它的音调仍能唤起我初闻此声时那些景象里难以想象的福祉——至今我聆听它时，仍像一个流亡者在遥远异乡听见故国乐曲一般——只因天性与激情、记忆与希望，全都紧紧依附在你的身影上；在我昔日生活的光明与眼下处境的阴霾之中，唯有这一道身影历经明暗变幻而始终保有真实与力量。我恰似一个走遍许多水土的人，无论晴朗或阴晦，眼中却只仰望同一轮太阳作为万物之光。我爱过一次——便爱到永远！」接着，她因自己吐露的这番话而微微发抖，又带着少女特有的自尊与纯洁交融出的动人神情——那神情在交出心头人质的同时亦保全了自身的尊严——补充道：「我托付给你的这份情意兴许会遭你辜负，却永不会转投他人。」
+「因为我只能爱一个人。你是我生平见过的第一个教我说话、教我动情的人。无论你在不在眼前，无论我是醒是睡，你的身影永远浮现在我面前。我见过更俊美的容貌——听过更柔和的嗓音——兴许也遇见过更温存的心肠——可那最初的、不可磨灭的印记早已刻在我心上，直到这颗心化作山谷里的一抔黄土，那些字迹也永不会磨灭。我爱你并非图你相貌堂堂——并非图你风度翩翩、甜言蜜语，或是世人口中女子眼里一切讨喜的东西——我爱你，只因你是我的初见——是人类世界与我这颗心之间唯一的纽带——是你让我识得了我体内那架原本沉睡无闻、无人触碰的奇妙乐器，只要它的琴弦还在震颤，便不屑顺从除最初拨弦者之外任何人的触碰——只因在我的想象里，你的身影早已与大自然的万千荣光交织在一起——只因我初闻你声音时，它正合着大海的呢喃与星辰的乐章。至今它的音调仍能唤起我初闻此声时那些景象里难以想象的福祉——至今我聆听它时，仍像一个流亡者在遥远异乡听见故国乐曲一般——只因天性与激情、记忆与希望，全都紧紧依附在你的身影上；在我昔日生活的光明与眼下处境的阴霾之中，唯有这一道身影历经明暗变幻而始终保有真实与力量。我恰似一个走遍许多水土的人，无论晴朗或阴晦，眼中却只仰望同一轮太阳作为万物之光。我爱过一次——便爱到永远！」接着，她因自己吐露的这番话而微微发抖，又带着少女特有的自尊与纯洁交融出的动人神情——那神情在交出心头人质的同时亦保全了自身的尊严——补充道：「我托付给你的这份情意兴许会遭你辜负，却永不会转投他人。」
 
 ===Original===
 “And these are your *real* feelings?” said Melmoth, pausing long, and moving his frame like one agitated by deep and uneasy thoughts.
@@ -206,7 +213,8 @@ Melmoth looked up once more as she spoke﻿—“If such is your resolution﻿�
 
 “Oh let me not think!” cried Isidora, wringing her white and slender hands; “tell me﻿—tell me what may be done to escape them!”
 ===Chinese===
-「这些当真是你*真实*的心意么？」梅尔莫斯沉吟良久，身躯微微晃动，仿佛正被深沉而不安的思绪搅扰。
+
+「这些当真是你真实的心意么？」梅尔莫斯沉吟良久，身躯微微晃动，仿佛正被深沉而不安的思绪搅扰。
 
 「真实！」伊西多拉重复道，苍白的脸颊上掠过一丝转瞬即逝的红晕，「——真实！除了真话，我还能说出什么别的来？我岂能这么快就忘掉自己的本性？」
 
@@ -243,6 +251,7 @@ Melmoth looked up once more as she spoke﻿—“If such is your resolution﻿�
 
 “*Tomorrow night*,” said Isidora, after a long pause, and in accents almost inarticulate. She closed the casement as she spoke, and Melmoth slowly departed.
 ===Chinese===
+
 「说实话，」梅尔莫斯答道，眉头紧蹙起一道极深沉思的皱纹，教人完全看不透他脸上占上风的究竟是讥讽，还是深沉诚挚的情感，「——依我看，除了嫁给我之外，你别无出路。」
 
 「嫁给你！」伊西多拉惊叫着从窗边退开，「——嫁给你！」她双手捂住苍白的额头；——就在这一刻，当她心底的盼望、当她性命所系的那根丝线近在咫尺时，她反倒战栗着不敢去触碰。「嫁给你！——可这怎么可能呢？」
@@ -253,9 +262,9 @@ Melmoth looked up once more as she spoke﻿—“If such is your resolution﻿�
 
 「是啊！或者任何别的教会的礼仪都行！」
 
-「啊，别说得这么狂悖！——别用那样可怕的嗓音说*是啊*！你会依照一名基督教少女理应享受的婚礼娶我么？——你会依照一名基督教妻子理应得到的深情爱我么？我昔日的生活宛如一场大梦——可如今我已经醒了。倘若我将自己的命运与你的系在一处——倘若我抛弃我的家人、我的祖国、我的——」
+「啊，别说得这么狂悖！——别用那样可怕的嗓音说是啊！你会依照一名基督教少女理应享受的婚礼娶我么？——你会依照一名基督教妻子理应得到的深情爱我么？我昔日的生活宛如一场大梦——可如今我已经醒了。倘若我将自己的命运与你的系在一处——倘若我抛弃我的家人、我的祖国、我的——」
 
-「你若真这么做，又会损失什么呢？——你的家人折磨你、囚禁你——你的祖国巴不得看着你在火刑柱上欢呼焚身，因为你身上本来就带着几分异端心思，伊西多拉。至于其余的——」
+「你若真这么做，又会损失什么呢？——你的家人折磨你、囚禁你——你的祖国巴不得欢呼着看你走上火刑柱，因为你身上本来就带着几分异端心思，伊西多拉。至于其余的——」
 
 「上帝啊！」可怜的牺牲品合掌仰望苍天说道，「上帝啊，在这走投无路的关头救救我吧！」
 
@@ -265,4 +274,4 @@ Melmoth looked up once more as she spoke﻿—“If such is your resolution﻿�
 
 「我凭什么法子神不知鬼不觉地进出这地方——你便凭同样的法子逃出去。倘若你有决心，这番举动费不了你多少气力——倘若你有爱——便全不费力。说吧，明晚这个时辰我是否该来此地，领你走向自由与——」他本想接上「平安」，嗓音却微微一颤。
 
-「*明晚*，」伊西多拉停顿良久，几乎含糊不清地吐出这两个字。话音刚落，她便合上了窗扇，梅尔莫斯也缓缓离去。
+「明晚，」伊西多拉停顿良久，几乎含糊不清地吐出这两个字。话音刚落，她便合上了窗扇，梅尔莫斯也缓缓离去。

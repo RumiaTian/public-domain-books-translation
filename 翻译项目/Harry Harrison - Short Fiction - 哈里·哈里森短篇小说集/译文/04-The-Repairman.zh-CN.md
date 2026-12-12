@@ -10,13 +10,14 @@ The grin was even wider now and he actually chortled as he thumbed a button on h
 “This is your contract,” he said. “It tells how and when you will work. A steel-and-vanadium-bound contract that you couldn’t crack with a molecular disruptor.”
 
 ===Chinese===
+
 老头子脸上挂着那种喜形于色的神情，意味着有人要倒大霉了。既然屋里只有我们俩，用不着多高的智商也能猜到那个人就是我。我先开了口——都说进攻是最好的防御嘛。
 
-“我辞职。别费神告诉我你又琢磨出了什么脏活儿，我已经辞职了，你总不想把公司机密透露给我吧。”
+「我辞职。别费神告诉我你又琢磨出了什么脏活儿，我已经辞职了，你总不想把公司机密透露给我吧。」
 
 这会儿他咧得更开了，一边按动控制台上的按钮，竟还咯咯地笑出了声。一份厚厚的法律文件从输送槽里滑出来，落到他桌上。
 
-“这是你的合同，”他说，“上面写明了你该怎么干、什么时候干。一份钢与钒箍死的合同，你就是拿分子分解器（molecular disruptor）也啃不动它。”
+「这是你的合同，」他说，「上面写明了你该怎么干、什么时候干。一份钢与钒箍死的合同，你就是拿分子分解器（molecular disruptor）也啃不动它。」
 
 ===Original===
 I leaned out quickly, grabbed it and threw it into the air with a single motion. Before it could fall, I had my Solar out and, with a wide-angle shot, burned the contract to ashes.
@@ -34,21 +35,20 @@ I slumped, defeated, waiting for the blow to land. The Old Man fondled my contra
 “Mark III,” the Old Man repeated, practically chortling. “I never heard of it either until Records dug up the specs. They found them buried in the back of their oldest warehouse. This was the earliest type of beacon ever built—by Earth, no less. Considering its location on one of the Proxima Centauri planets, it might very well be the first beacon.”
 
 ===Chinese===
+
 我探身过去，一把抓起它，顺势往空中一抛。它还没来得及落下，我的索拉枪（Solar）已经出手，一记宽角射击把合同烧成了灰。
 
-老头子又按了一下按钮，另一份合同从桌上滑了出来。要是可能的话，这会儿他笑得更开了。
+老头子又按了一下按钮，另一份合同滑到了他桌上。要是可能的话，这会儿他笑得更开了。
 
-“我应该说一份你合同的 *副本* ——就像这份。”他在秘书板上飞快地记了一笔。“我已经从你薪水里扣除了 13 信用点作为副本的费用——外加 100 信用点的罚款，因为在建筑物内开了一枪索拉枪。”
+「我应该说一份你合同的 *副本* ——就像这份。」他在秘书板上飞快地记了一笔。「我已经从你薪水里扣除了 13 信用点作为副本的费用——外加 100 信用点的罚款，因为在建筑物内开了一枪索拉枪。」
 
 我颓然瘫坐，一败涂地，等着那记重锤落下。老头子摩挲着我的合同。
 
-“根据这份文件，你辞不了职。永远也辞不了。所以呢，我手头有件小活儿，我知道你会喜欢的。修理活儿。半人马座信标停了。是个 Mark III 信标……”
+「根据这份文件，你辞不了职。永远也辞不了。所以呢，我手头有件小活儿，我知道你会喜欢的。修理活儿。半人马座信标停了。是个 Mark III 信标……」
 
-“什么……*什么* 型号的信标？”我问他。从银河系这条旋臂到那条旋臂，超空间信标我修了个遍，自以为世上每一种型号、每一个款式我都上手过。可这种我闻所未闻。
+「什么……*什么* 型号的信标？」我问他。从银河系这条旋臂到那条旋臂，超空间信标我修了个遍，自以为世上每一种型号、每一个款式我都上手过。可这种我闻所未闻。
 
-“Mark III，”老头子重复了一遍，几乎要乐出声来。“在档案室把规格挖出来之前，我也没听说过。他们是在最老的那间仓库的最里头翻出来的。这是有史以来建造的最早的一型信标——还是地球（Earth）造的。考虑到它坐落在半人马座比邻星（Proxima Centauri）的某颗行星上，它很可能就是第一座信标。”
-
----
+「Mark III，」老头子重复了一遍，几乎要乐出声来。「在档案室把规格挖出来之前，我也没听说过。他们是在最老的那间仓库的最里头翻出来的。这是有史以来建造的最早的一型信标——还是地球（Earth）造的。考虑到它坐落在半人马座比邻星（Proxima Centauri）的某颗行星上，它很可能就是第一座信标。」
 
 ===Original===
 I looked at the blueprints he handed me and felt my eyes glaze with horror. “It’s a monstrosity! It looks more like a distillery than a beacon—must be at least a few hundred meters high. I’m a repairman, not an archeologist. This pile of junk is over 2000 years old. Just forget about it and build a new one.”
@@ -56,9 +56,10 @@ I looked at the blueprints he handed me and felt my eyes glaze with horror. “I
 The Old Man leaned over his desk, breathing into my face. “It would take a year to install a new beacon—besides being too expensive—and this relic is on one of the main routes. We have ships making fifteen-light-year detours now.”
 
 ===Chinese===
-我看着递过来的蓝图，惊恐得两眼发直。“这怪物！这看着更像座酿酒厂，不像信标——少说也有几百米高。我是个修理工，不是考古学家。这堆破烂足有 2000 多年的历史了。别管它了，造座新的吧。”
 
-老头子隔着办公桌探过身来，一口口气喷到我脸上。“装一座新信标得花一年——何况还太贵——而这老古董正处在一条主干航线上。我们现在的船都得多绕十五光年的弯路。”
+我看着递过来的蓝图，惊恐得两眼发直。「这怪物！这看着更像座酿酒厂，不像信标——少说也有几百米高。我是个修理工，不是考古学家。这堆破烂足有 2000 多年的历史了。别管它了，造座新的吧。」
+
+老头子隔着办公桌探过身来，一口气喷到我脸上。「装一座新信标得花一年——何况还太贵——而这老古董正处在一条主干航线上。我们现在的船都得多绕十五光年的弯路。」
 
 ===Original===
 He leaned back, wiped his hands on his handkerchief and gave me Lecture Forty-four on Company Duty and My Troubles.
@@ -70,13 +71,14 @@ He was telling *me*—the guy who did the job while he sat back on his fat paych
 He rambled on. “How I wish that were all it took! I would have a fleet of parts ships and junior mechanics to install them. But its not like that at all. I have a fleet of expensive ships that are equipped to do almost anything—manned by a bunch of irresponsibles like *you*.”
 
 ===Chinese===
+
 他往椅背上一靠，用手帕擦了擦手，开始对我宣讲他第四十四号训词：论公司责任与我的苦处。
 
-“这个部门官方名称叫维护与修理处，其实真该叫排障处才对。超空间信标造出来就是要用一辈子的——至少也差不到哪儿去。所以哪一座出了毛病，*绝不是* 意外，而修理它这种事，也绝不是随便插个新零件就能了事的。”
+「这个部门官方名称叫维护与修理处，其实真该叫排障处才对。超空间信标造出来就是要用一辈子的——至少也差不到哪儿去。所以哪一座出了毛病，*绝不是* 意外，而修理它这种事，也绝不是随便插个新零件就能了事的。」
 
 他竟然跟 *我* 说这个——活儿都是我干的，他倒是坐在空调办公室里揣着他那份肥厚的薪水。
 
-他絮絮叨叨地接着说：“我要是能这么省事就好了！那我就能配上一整支零件船队，再弄一帮小技师去装。可哪有那么美的事。我手里是一整支装备精良、几乎无所不能的昂贵船队——由 *你* 这种不负责任的家伙操控着。”
+他絮絮叨叨地接着说：「我要是能这么省事就好了！那我就能配上一整支零件船队，再弄一帮小技师去装。可哪有那么美的事。我手里是一整支装备精良、几乎无所不能的昂贵船队——由 *你* 这种不负责任的家伙操控着。」
 
 ===Original===
 I nodded moodily at his pointing finger.
@@ -92,19 +94,18 @@ I smiled, a little weakly, I’m afraid, as if I had never meant to keep that ac
 It was all very depressing, so I stopped for a drink, then went on to the spaceport.
 
 ===Chinese===
+
 我阴郁地冲他戳过来的手指点了点头。
 
-“我多想把你们通通关了！一帮子集太空飞行员、技工、工程师、大兵、骗子于一身的家伙，修个活儿需要什么就得是什么。我不得不连哄带骗、威逼利诱、软硬兼施，才把这帮恶棍撵去干件简单活儿。你要是觉得自己受够了，那就想想我的滋味吧。可船必须通航！信标必须运转！”
+「我多想把你们通通关了！一帮子集太空飞行员、技工、工程师、大兵、骗子于一身的家伙，修个活儿需要什么就得是什么。我不得不连哄带骗、威逼利诱、软硬兼施，才把这帮恶棍撵去干件简单活儿。你要是觉得自己受够了，那就想想我的滋味吧。可船必须通航！信标必须运转！」
 
 我认出这句不朽台词便是谢幕词了，于是撑着爬起身来。他把 Mark III 的档案朝我一甩，又埋头去扒拉他的文件。我刚走到门口，他抬起头，那根手指又把我钉住了。
 
-“至于跳槽毁约之类的花心思，你趁早别想。我们轻而易举就能在大陵五二（Algol II）冻结你那个银行账户，比你去取钱快得多。”
+「至于跳槽毁约之类的花心思，你趁早别想。我们轻而易举就能在大陵五二（Algol II）冻结你那个银行账户，比你去取钱快得多。」
 
 我笑了笑——恐怕笑得有点虚——好像我压根儿就没打算瞒着那个账户似的。他的眼线一天比一天能干。我沿着走廊走着，一边琢磨怎么把那笔钱转走又不让他察觉——同时也明白，他这会儿正琢磨着怎么把我的琢磨给琢磨掉。
 
 这一切都叫人十分丧气，于是我先停下来喝了一杯，才往太空港走去。
-
----
 
 ===Original===
 By the time the ship was serviced, I had a course charted. The nearest beacon to the broken-down Proxima Centauri Beacon was on one of the planets of Beta Circinis and I headed there first, a short trip of only about nine days in hyperspace.
@@ -136,6 +137,7 @@ This job didn’t turn out to be quite that bad. I zeroed on the Beta Circinus b
 I would much rather take a chance of breaking through near some star than spend time just barreling through normal space, but apparently Tech knows this, too. They had a safety factor built into the computer so you couldn’t end up inside a star no matter how hard you tried. I’m sure there was no humaneness in this decision. They just didn’t want to lose the ship.
 
 ===Chinese===
+
 我们驾着备货充足的飞船出行，船上什么都有点儿；一船一人，因为操纵那些效率过人的修理机械，一个人就足够了。由于我们这活儿的本性，我们大部分时间其实都在普通空间里开着火箭赶路。毕竟信标坏了，你怎么找得到它？
 
 没法靠超空间找。你所能做的，就是借助别的信标尽可能靠近，再在普通空间里把剩下那段路走完。这有时要花上几个月，而且常常如此。
@@ -143,8 +145,6 @@ I would much rather take a chance of breaking through near some star than spend 
 这趟活儿倒没那么糟。我对准圆规座β信标，把一道复杂的八点运算题喂给领航仪，凡是能定准的信标我都用上了。计算机给了我一条航线，附有预计到达点，以及一个我怎么也消不掉的内置安全系数。
 
 我宁可赌一把，从某颗恒星附近破空而出，也不想闷头在普通空间里耗时间，可显然技术部也深知这一点。他们在计算机里预置了安全系数，叫你无论怎样拼命都没法把自己弄进一颗恒星肚子里去。我敢肯定这决定里没有半点人道关怀。他们只是不想损失飞船罢了。
-
----
 
 ===Original===
 It was a twenty-hour jump, ship’s time, and I came through in the middle of nowhere. The robot analyzer chuckled to itself and scanned all the stars, comparing them to the spectra of Proxima Centauri. It finally rang a bell and blinked a light. I peeped through the eyepiece.
@@ -174,6 +174,7 @@ Or wasn’t it?
 I dived the eye lower. The pyramid was a crude-looking thing of undressed stone, without carvings or decorations. There was a shimmer of light from the top and I took a closer look at it. On the peak of the pyramid was a hollow basin filled with water. When I saw that, something clicked in my mind.
 
 ===Chinese===
+
 按旧海图，信标坐落在二号行星上，那是一颗湿漉漉、软塌塌、看着一团糟的星球。我努力从那些古老的方位说明里理出点头绪，总算找到了正确的区域。我留在大气层外，放一只飞眼下地去打探。干这行的，早早就得学会什么时候、什么地方值得拿自己的皮肉去冒险。先做初步勘察，这只眼就够用了。
 
 那些老前辈脑子还够用，给信标选了个可追踪的位置——在两座最显眼的山峰连线上，与两峰等距。我毫不费力地找到了那两座山峰，让飞眼从第一座峰出发，沿着直指第二座峰的航线前进。飞眼的头尾各装一部雷达，我把它们的信号作为振幅曲线送进示波器。当两座山峰的信号重合时，我拧转飞眼的操纵，让它俯冲下去。
@@ -185,8 +186,6 @@ I dived the eye lower. The pyramid was a crude-looking thing of undressed stone,
 果真如此吗？
 
 我让飞眼降得更低。这金字塔是粗陋的毛石砌成，没有雕刻，没有装饰。顶端有一抹微光闪烁，我凑近细看。金字塔顶是一个盛着水的凹盆。一见这情形，我脑子里有什么东西咔哒一响。
-
----
 
 ===Original===
 Locking the eye in a circular course, I dug through the Mark III plans—and there it was. The beacon had a precipitating field and a basin on top of it for water; this was used to cool the reactor that powered the monstrosity. If the water was still there, the beacon was still there—inside the pyramid. The natives, who, of course, weren’t even mentioned by the idiots who constructed the thing, had built a nice heavy, thick stone pyramid around the beacon.
@@ -228,13 +227,12 @@ After about five of the local days, I had a sea of native conversation in the me
 When you get enough reference phrases like this in the memory bank, the M.T. brain takes over and starts filling in the missing pieces. As soon as the M.T. could give a running translation of any conversation it heard, I figured it was time to make a contact.
 
 ===Chinese===
+
 我有一只自制的窥探眼（pryeye）。它看上去就像一块一英尺来长的石头。一旦落地，谁也不会留意它——尽管眼看它飘过去会叫人有点发毛。我在离金字塔约一千公里处找到一座蜥蜴城镇，把这只眼投了下去。它嗖地落下，夜里落在当地泥塘的岸边。白天这儿是个热闹去处，能引来一大群。第二天早晨，头一批来打滚的到了，我便打开了录音机。
 
 大约五个本地日之后，翻译机（M.T.）的存储库里已积下了海量的土著对话，我还给几个说法贴了标签。当你手头有一台机器记忆可用时，这事挺容易。有一只蜥蜴朝另一只咕噜了一串，第二只便转过身来。我把这个说法贴上了「喂，乔治！」的标签，等着找机会用一用。当天晚些时候，我撞见一只落单的，便冲它喊了一声「喂，乔治！」。那句话用本地腔从扬声器里咕噜出来，它果然转过身来。
 
 当你在存储库里攒够了足够多这样的参考短句，翻译机的脑瓜子就会接手，开始填补空缺。等它能对听到的任何对话进行同声翻译时，我想，是时候建立接触了。
-
----
 
 ===Original===
 I found him easily enough. He was the Centaurian version of a goat-boy—he herded a particularly loathsome form of local life in the swamps outside the town. I had one of the working eyes dig a cave in an outcropping of rock and wait for him.
@@ -246,13 +244,14 @@ Goat-boy stopped as if he’d been shot. Before he could move, I pushed a switch
 “Here is some money from paradise, because you have been a good boy.” Not really from paradise—I had lifted it from the treasury the night before. “Come back tomorrow and we will talk some more,” I called after the fleeing figure. I was pleased to notice that he took the cash before taking off.
 
 ===Chinese===
+
 我没费什么劲就找着了他。他是半人马星人版本的牧童——在城外的沼泽里放牧一种特别叫人恶心的本地生物。我让一只工作眼在一处岩层突起里挖了个洞，等着他。
 
-第二天他经过时，我对着话筒低声道：“欢迎啊，牧童孙子！这是你爷爷的灵魂从天堂在跟你说话呢。”这跟我所能揣摩出的本地宗教对得上。
+第二天他经过时，我对着话筒低声道：「欢迎啊，牧童孙子！这是你爷爷的灵魂从天堂在跟你说话呢。」这跟我所能揣摩出的本地宗教对得上。
 
 牧童像挨了一枪似的站住了。他还没来得及动，我按下开关，一把本地货币——贝珠串式的贝壳——从洞里滚了出来，落在他脚边。
 
-“这是天堂赏的钱，因为你是个乖孩子。”其实哪是什么天堂赏的——前一天夜里我刚从宝库里顺出来。“明天再来，咱们再多聊聊。”我冲那个逃开的背影喊道。我挺高兴地注意到，他是在揣上钱之后才溜的。
+「这是天堂赏的钱，因为你是个乖孩子。」其实哪是什么天堂赏的——前一天夜里我刚从宝库里顺出来。「明天再来，咱们再多聊聊。」我冲那个逃开的背影喊道。我挺高兴地注意到，他是在揣上钱之后才溜的。
 
 ===Original===
 After that, Grandpa in paradise had many heart-to-heart talks with Grandson, who found the heavenly loot more than he could resist. Grandpa had been out of touch with things since his death and Goat-boy happily filled him in.
@@ -292,11 +291,10 @@ It would have been easy enough if we were allowed a little mayhem. I could have 
 Diplomacy was called for. I sighed and dragged out the plastiflesh equipment.
 
 ===Chinese===
-要是允许我们稍微搞点破坏，那就轻松多了。我可以来场蜥蜴烧烤，修好信标，拍屁股走人。只可惜“本地生命形态”受着相当周全的保护。我船上有好些间谍装置，我还没能把它们全找出来，等我回去时它们会高高兴兴地把我出卖个干净。
+
+要是允许我们稍微搞点破坏，那就轻松多了。我可以来场蜥蜴烧烤，修好信标，拍屁股走人。只可惜「本地生命形态」受着相当周全的保护。我船上有好些间谍装置，我还没能把它们全找出来，等我回去时它们会高高兴兴地把我出卖个干净。
 
 这就要靠外交手腕了。我叹了口气，拖出了塑肉（plastiflesh）装备。
-
----
 
 ===Original===
 Working from 3D snaps of Grandson, I modeled a passable reptile head over my own features. It was a little short in the jaw, me not having one of their toothy mandibles, but that was all right. I didn’t have to look *exactly* like them, just something close, to soothe the native mind. It’s logical. If I were an ignorant aborigine of Earth and I ran into a Spican, who looks like a two-foot gob of dried shellac, I would immediately leave the scene. However, if the Spican was wearing a suit of plastiflesh that looked remotely humanoid, I would at least stay and talk to him. This was what I was aiming to do with the Centaurians.
@@ -332,25 +330,24 @@ It took off straight up a bit faster than I wanted; little pieces of wind-torn p
 Before they could think up a good answer, I was inside.
 
 ===Chinese===
+
 那天夜里，我把飞船降到离金字塔最近的丘陵里——一处两栖土著绝不会去的偏僻干地。天将破晓时，飞眼勾在我肩上，我们径直升了空。我们在神庙上方约 2,000 米处悬停，直到天亮，然后笔直落下。
 
 那场面一定壮观极了。飞眼被伪装成一只飞蜥，有点像个纸板糊的翼手龙，那慢慢扇动的翅膀显然与我们的飞行毫无干系。但对土著来说已足够唬人。头一个瞧见我的尖叫一声，仰面翻倒在地。其余的纷纷跑来。它们乱挤乱撞、叠作一堆，这时我已在神庙前的广场上落了地。祭司们到了。
 
-我摆出威严的姿态，抱起双臂。“致敬吧，伟大神祇的高贵仆从。”我说。当然我并没有出声，只是低语得足以让喉头话筒收进去。这话经无线电送回翻译机，译句又嗖地送回我颌间的扬声器。
+我摆出威严的姿态，抱起双臂。「致敬吧，伟大神祇的高贵仆从。」我说。当然我并没有出声，只是低语得足以让喉头话筒收进去。这话经无线电送回翻译机，译句又嗖地送回我颌间的扬声器。
 
 土著们嘎吱嘎吱地响着，译句几乎同时滚了出来。我把音量开到最大，整个广场回声震荡。
 
 一些更轻信的土著五体投地，另一些尖叫着逃开。有个将信将疑的家伙举起长矛，可在翼手龙飞眼把他叼起来扔进沼泽之后，再没别人敢试了。祭司们是些死脑筋，才不肯隔着口袋买蜥蜴，只站着嘀嘀咕咕。我只好再度先发制人。
 
-“去吧，忠实的坐骑。”我对飞眼说，同时按下了掌心的控制器。
+「去吧，忠实的坐骑。」我对飞眼说，同时按下了掌心的控制器。
 
 它径直蹿了上去，比我预想的稍快了点；被风撕碎的塑料小片纷纷扬扬落下。趁人群对着这升空目瞪口呆，我迈步走过了神庙的门。
 
-“我要与你们谈谈，高贵的祭司们。”我说。
+「我要与你们谈谈，高贵的祭司们。」我说。
 
 还没等他们想出一句得体的答话，我已到了里面。
-
----
 
 ===Original===
 The temple was a small one built against the base of the pyramid. I hoped I wasn’t breaking too many taboos by going in. I wasn’t stopped, so it looked all right. The temple was a single room with a murky-looking pool at one end. Sloshing in the pool was an ancient reptile who clearly was one of the leaders. I waddled toward him and he gave me a cold and fishy eye, then growled something.
@@ -366,17 +363,18 @@ This raised a buzz of conversation behind me, but got no rise out of the chief. 
 “Stop!” I thundered before he got so far in that he couldn’t back out. “I said your ancestors sent me as emissary—I am not one of your ancestors. Do not try to harm me or the wrath of those who have Passed On will turn against you.”
 
 ===Chinese===
+
 神庙不大，贴着金字塔的底部而建。我但愿自己闯进去没有触犯太多的禁忌。没人拦我，看来还行。神庙是个单间，一端有一池看上去浑浊不堪的水。池里哗啦着一只老朽的爬行类，显然是首领之一。我摇摇摆摆地朝他走去，他冷冷地、鱼似的瞟了我一眼，然后低吼了一句什么。
 
-翻译机在我耳边低语：“你到底是什么玩意儿，凭第十三重罪之名，你在这儿干什么？”
+翻译机在我耳边低语：「你到底是什么玩意儿，凭第十三重罪之名，你在这儿干什么？」
 
-我昂起一身鳞甲的身形，做出庄严的姿态，朝天花板一指。“我从你们的先人那里来，为的是帮助你们。我来，是要让圣水复流。”
+我昂起一身鳞甲的身形，做出庄严的姿态，朝天花板一指。「我从你们的先人那里来，为的是帮助你们。我来，是要让圣水复流。」
 
 这话在我身后激起一片嗡嗡的议论，那首领却纹丝不动。他缓缓沉入水中，直到只剩两只眼睛露出水面。我几乎听得见那长满青苔的脑门后面齿轮在转动。接着他猛地蹿起，滴着水的手指指向我。
 
-“你是个骗子！你才不是我们的先人！我们要——”
+「你是个骗子！你才不是我们的先人！我们要——」
 
-“住口！”在他一脚踏得太深收不回来之前，我雷鸣般喝道。“我说的是你们的先人派我来当使者——我可不是你们的先人之一。休想伤害我，否则已逝者的怒火将反噬到你们头上。”
+「住口！」在他一脚踏得太深收不回来之前，我雷鸣般喝道。「我说的是你们的先人派我来当使者——我可不是你们的先人之一。休想伤害我，否则已逝者的怒火将反噬到你们头上。」
 
 ===Original===
 When I said this, I turned to jab a claw at the other priests, using the motion to cover my flicking a coin grenade toward them. It blew a nice hole in the floor with a great show of noise and smoke.
@@ -388,13 +386,14 @@ I found out that they were new priests; the previous ones had all been boiled fo
 “Undoubtedly you know of the rule,” he said. “Because the old priests did pry and peer, it was ruled henceforth that only the blind could enter the Holy of Holies.” I’d swear he was smiling, if thirty teeth peeking out of what looked like a crack in an old suitcase can be called smiling.
 
 ===Chinese===
+
 我说这话时，转身用爪子指向其余祭司，借这动作的掩护朝他们弹了一枚硬币大小的手雷。它在地板上炸出一个漂亮的洞，声势浩大，烟与轰鸣齐飞。
 
 头号蜥蜴（the First Lizard）这下明白我说的在理，立刻召集萨满开会。地点当然在那只公共浴缸里，我也只得挤进去一同泡着。我们哇啦哇啦、咕噜咕噜地谈了约莫一个钟头，把所有要点都敲定了。
 
 我得知他们是新任祭司；前任那批因为让圣水断流，全被煮了。他们则得知我此来只为帮他们让水复流。他们半信半疑地接受了，于是我们一个个从缸里爬出来，淌着泥水在地板上拖出一道道泥印。有一扇加了闩、有人把守的门通向金字塔的内部。门正被打开时，头号蜥蜴转向我。
 
-“想必你是知道这条规矩的，”他说，“因为从前那些祭司偷窥乱看，所以此后规定：唯有盲者方可进入至圣所。”我敢发誓他在笑——如果从一只仿佛裂了口子的旧皮箱里探出来的三十颗牙齿也能叫笑的话。
+「想必你是知道这条规矩的，」他说，「因为从前那些祭司偷窥乱看，所以此后规定：唯有盲者方可进入至圣所。」我敢发誓他在笑——如果从一只仿佛裂了口子的旧皮箱里探出来的三十颗牙齿也能叫笑的话。
 
 ===Original===
 He was also signaling to him an underpriest who carried a brazier of charcoal complete with red-hot irons. All I could do was stand and watch as he stirred up the coals, pulled out the ruddiest iron and turned toward me. He was just drawing a bead on my right eyeball when my brain got back in gear.
@@ -402,11 +401,10 @@ He was also signaling to him an underpriest who carried a brazier of charcoal co
 “Of course,” I said, “blinding is only right. But in my case you will have to blind me before I *leave* the Holy of Holies, not now. I need my eyes to see and mend the Fount of Holy Waters. Once the waters flow again, I will laugh as I hurl myself on the burning iron.”
 
 ===Chinese===
+
 他同时还在给一个下手祭司打暗号，那家伙端着一盆炭火，里头还配着烧得通红的烙铁。我只能干站着瞧他拨旺炭火、抽出那根最红的烙铁转向我。他正瞄准我的右眼珠时，我的脑子才重新转起来。
 
-“当然，”我说，“弄瞎本是理所应当。但在我这情形，你们必须等到我 *离开* 至圣所时再动手，而不是现在。我得靠这双眼睛去察看、去修补圣水之源。一旦圣水复流，我会笑着扑上那根烧红的烙铁。”
-
----
+「当然，」我说，「弄瞎本是理所应当。但在我这情形，你们必须等到我 *离开* 至圣所时再动手，而不是现在。我得靠这双眼睛去察看、去修补圣水之源。一旦圣水复流，我会笑着扑上那根烧红的烙铁。」
 
 ===Original===
 He took a good thirty seconds to think it over and had to agree with me. The local torturer sniffled a bit and threw a little more charcoal on the fire. The gate crashed open and I stalked through; then it banged to behind me and I was alone in the dark.
@@ -428,11 +426,10 @@ I unzipped the front of my camouflage suit and pulled out the blueprints. With t
 I checked the readings carefully and found just what I had suspected. One of the eager lizards had managed to open a circuit box and had polished the switches inside. While doing this, he had thrown one of the switches and that had caused the trouble.
 
 ===Chinese===
-我拉开伪装服的前襟，掏出蓝图。在几个忠心的祭司跌跌撞撞地跟着我的情况下，我找到了控制室，开亮了灯。应急电池里还残留着些许电量，刚好够发出一团昏光。仪表和指示灯看上去状态良好；若说有什么不同，反倒是因不停地擦拭而格外锃亮。
+
+我拉开伪装服的前襟，掏出蓝图。几个忠心的祭司跌跌撞撞地跟在我身后，我找到了控制室，开亮了灯。应急电池里还残留着些许电量，刚好够发出一团昏光。仪表和指示灯看上去状态良好；若说有什么不同，反倒是因不停地擦拭而格外锃亮。
 
 我仔细核对读数，发现的正是我怀疑的情形。某个热心的蜥蜴设法打开了一只接线盒，把里面的开关擦得干干净净。擦的同时，它扳动了其中一只开关，麻烦便由此而起。
-
----
 
 ===Original===
 Rather, that had *started* the trouble. It wasn’t going to be ended by just reversing the water-valve switch. This valve was supposed to be used only for repairs, after the pile was damped. When the water was cut off with the pile in operation, it had started to overheat and the automatic safeties had dumped the charge down the pit.
@@ -442,7 +439,8 @@ I could start the water again easily enough, but there was no fuel left in the r
 I wasn’t going to play with the fuel problem at all. It would be far easier to install a new power plant. I had one in the ship that was about a tenth the size of the ancient bucket of bolts and produced at least four times the power. Before I sent for it, I checked over the rest of the beacon. In 2000 years, there should be *some* sign of wear.
 
 ===Chinese===
-更确切地说，那只是 *引起了* 麻烦。光把水阀开关扳回去可收不了场。这只阀门本该只在修理时使用，而且要先把反应堆压下去。在水被切断而反应堆还在运转的情况下，它便开始过热，自动保险装置把堆芯的电荷倒进了坑底。
+
+更确切地说，那只是 *引起了* 麻烦。光把水阀开关扳回去可收不了场。这只阀门本该只在修理时使用，而且要先把反应堆压下去。在水被切断而反应堆还在运转的情况下，它便开始过热，自动保险装置把堆芯的燃料装料倒进了坑底。
 
 让水重新流起来倒容易，可反应堆里已经没有燃料了。
 
@@ -456,13 +454,12 @@ The parts, the new power plant and a few other odds and ends were chuted into a 
 I watched the priests through the pryeye while they tried to open it. When they had given up, I boomed orders at them through a speaker in the crate. They spent most of the day sweating the heavy box up through the narrow temple stairs and I enjoyed a good sleep. It was resting inside the beacon door when I woke up.
 
 ===Chinese===
+
 老前辈们造得够结实，这点我得给他们记一功。九成的机械都没有活动部件，毫无磨损。另一些部件他们则刻意加厚，料到会磨损，只是慢些罢了。比如那根从屋顶下来的给水管。管壁至少有三米厚——而管口本身还没我的脑袋大。不过也有些事是我能做的，我列了张零件单。
 
 零件、新动力装置，还有零零碎碎几样东西，都被滑槽整整齐齐码到了船上。我用屏幕逐一核验零件，才让它们装进一只金属箱。黎明前最暗的那个时辰，重型飞眼把箱子空投到神庙外，一溜烟飞走，没人瞧见。
 
 我透过窥探眼瞧着祭司们折腾着要打开它。等他们放弃了，我便对着箱子里的扬声器轰隆隆地下命令。他们大汗淋漓地把这沉重的箱子搬上神庙那段狭窄的楼梯，花了大半天功夫，而我美美地睡了一觉。等我醒来时，它已安安稳稳地待在信标的门里头了。
-
----
 
 ===Original===
 The repairs didn’t take long, though there was plenty of groaning from the blind lizards when they heard me ripping the wall open to get at the power leads. I even hooked a gadget to the water pipe so their Holy Waters would have the usual refreshing radioactivity when they started flowing again. The moment this was all finished, I did the job they were waiting for.
@@ -488,13 +485,14 @@ A delightful prospect, eternity spent in a locked beacon with three blind lizard
 “What—you dare interfere with the messenger of your ancestors!” I had the speaker on full volume and the vibration almost shook my head off.
 
 ===Chinese===
+
 那几个瞎蜥蜴在门边等着我，看上去比平日还要愁苦。我一推门便明白了缘由——门从另一侧加了闩，上了杠。
 
-“已经议定了，”一只蜥蜴说，“你将永远留在这里，照看圣水。我们会陪着你，伺候你的一切所需。”
+「已经议定了，」一只蜥蜴说，「你将永远留在这里，照看圣水。我们会陪着你，伺候你的一切所需。」
 
 多美妙的远景啊——和三只瞎蜥蜴一道，在一座上了锁的信标里度过永恒。尽管他们如此好客，我却恕难从命。
 
-“什么——你们竟敢阻挠先人的使者！”我把扬声器开到最大，震得脑袋都快掉了。
+「什么——你们竟敢阻挠先人的使者！」我把扬声器开到最大，震得脑袋都快掉了。
 
 ===Original===
 The lizards cringed and I set my Solar for a narrow beam and ran it around the door jamb. There was a great crunching and banging from the junk piled against it, and then the door swung free. I threw it open. Before they could protest, I had pushed the priests out through it.
@@ -508,17 +506,16 @@ The torture-master was too frightened to move, so I grabbed out his hot iron. A 
 A cry went up from the crowd as I dropped the iron and staggered in blind circles. I must admit it went off pretty well.
 
 ===Chinese===
+
 蜥蜴们缩成一团，我把索拉枪调成窄束，沿门框绕了一圈。门后堆着的杂物发出一阵惊天动地的嘎吱乱响，然后门便松脱开来。我把它一把拉开。没等他们抗议，我已把祭司们推了出去。
 
 他们家族其余的人涌到楼梯脚下，大吵大闹，而我趁这工夫把门焊死了。我从人群中穿过，径直面对浴缸里的头号蜥蜴。他缓缓沉到水面之下。
 
-“何等的失礼！”我喝道。他在水里吐着小气泡。“先人已动怒，决定永远禁止任何人进入内殿；不过出于仁慈，他们会让水继续流。如今我必须归去了——仪式开始吧！”
+「何等的失礼！」我喝道。他在水里吐着小气泡。「先人已动怒，决定永远禁止任何人进入内殿；不过出于仁慈，他们会让水继续流。如今我必须归去了——仪式开始吧！」
 
 行刑官吓得动弹不得，我便自己一把抽出他的烙铁。我在脸侧一按，一块钢板便从塑皮（plastiskin）底下盖住了我的眼睛。然后我把烙铁狠狠戳进我那假冒的眼窝，塑料散发出一股再地道不过的焦味。
 
 我丢下烙铁，踉踉跄跄地兜着瞎圈，人群中爆发出一阵呼喊。我得承认，这一幕演得相当漂亮。
-
----
 
 ===Original===
 Before they could get any more bright ideas, I threw the switch and my plastic pterodactyl sailed in through the door. I couldn’t see it, of course, but I knew it had arrived when the grapples in the claws latched onto the steel plates on my shoulders.

@@ -1,4 +1,4 @@
-## XV / 第十五章
+## XV / 画眉鸟巢
 
 The Thrush's Nest / 画眉鸟巢
 
@@ -98,7 +98,7 @@ The other birds were extremely jealous and said that the boat would not balance 
 He had promised the thrushes to begin by making short voyages, with them to his guides, but far away he saw the Kensington Gardens beckoning to him beneath the bridge, and he could not wait. His face was flushed, but he never looked back; there was an exultation in his little breast that drove out fear. Was Peter the least gallant of the English mariners who have sailed westward to meet the Unknown?
 
 ===Chinese===
-其他鸟儿极其嫉妒，说这船在水上不会平衡，但它浮得极其平稳；它们说水会灌进去，但一滴水也没进去。接着它们又说彼得没有船桨，这让画眉鸟们面面相觑、惊慌失措。但彼得回答说他不需要船桨，因为他有帆。他满脸骄傲和幸福地亮出一面帆——那是他用睡衣改制的，虽然看上去还很像一件睡衣，但它做了一面可爱的帆。那天晚上，月圆之夜，万鸟入睡，他登上了他的小船（正如弗朗西斯·普雷蒂少爷[Master Francis Pretty]会说的那样），驶离了小岛。起初，他不知为何，双手合十仰望天空，而从那一刻起，他的目光便锁定在了西方。
+其他鸟儿极其嫉妒，说这船在水上不会平衡，但它浮得极其平稳；它们说水会灌进去，但一滴水也没进去。接着它们又说彼得没有船桨，这让画眉鸟们面面相觑、惊慌失措。但彼得回答说他不需要船桨，因为他有帆。他满脸骄傲和幸福地亮出一面帆——那是他用睡衣改制的，虽然看上去还很像一件睡衣，但它做了一面可爱的帆。是夜月圆，万鸟栖息，彼遂登其小舟（正如弗朗西斯·普雷蒂先生（Master Francis Pretty）所言），辞岛而去。起初，他不知为何，双手合十仰望天空，而从那一刻起，他的目光便锁定在了西方。
 
 他本已向画眉鸟们承诺，先进行短途航行，由它们为他引路，但远处的肯辛顿花园在桥下向他招手，他等不及了。他的脸涨得通红，但他从未回头；他小小的胸膛里洋溢着一种狂喜，驱散了恐惧。在所有向西航行去迎接未知的英国航海者中，彼得难道是最不勇敢的那一个吗？
 
@@ -110,7 +110,7 @@ Nevertheless, he was not yet in safety; for, on pretending to disembark, he foun
 Then Peter, who knew them for the fairies, called out that he was not an ordinary human and had no desire to do them displeasure, but to be their friend; nevertheless, having found a jolly harbour, he was in no temper to draw off therefrom, and he warned them if they sought to mischief him to stand to their harms.
 
 ===Chinese===
-起初，他的船不停地打转，他被吹回了出发的地方。于是他拆下一只袖子来收帆，结果立刻被一阵逆风吹向后退，危险不小。他于是放开了帆，结果船漂向了远方的岸边——那里有黑色的阴影，他不知道其中有什么危险，但心生疑虑，于是再次升起他的睡衣，驶入阴影之中摸索前行，直到遇上一阵顺风。顺风将他送向西方，但速度之快，他差点撞到桥上。他避过了桥，从桥下穿过，终于满心欢喜地望见了美丽的花园全景。但他试着抛锚——那是一块系在风筝线末端的石头——却发现水太深，够不着底，只得退开寻找停泊处。他在摸索中撞上了一处暗礁，巨大的冲击力将他甩出了船外，他差点溺水，但还是爬回了船上。这时一场猛烈的风暴骤起，伴随着他从未听过的滔天水声，他被颠得东倒西歪，双手冻得完全失去了知觉。逃离了这场灾难之后，他终于被仁慈地送进了一个小海湾，船在那儿平静地浮着。
+初时舟旋而不前，复吹回始发之地；乃去其一袖以减帆，旋为逆风所迫，退行不止，诚非小险。遂松帆任漂，舟趋远岸，彼处黑影森然，虽不知其险而心甚疑之，因复扬睡衣之帆，绕避阴影而行，终遇顺风，送之西去，其势甚疾，几触桥柱而碎。幸得避之，穿桥而过，喜见佳园全貌。然欲抛锚——系石于风筝线端——而水深不及底，只得退避另觅泊所；摸索间触一暗礁，震荡甚剧，竟堕水几溺，复攀舟而上。俄而风暴骤起，水声轰鸣，生平未闻，舟颠簸无定，双手冻僵不能握。幸免于难，终得天佑，漂入一小湾，舟始安泊。
 
 然而，他仍然没有安全；因为当他佯装要上岸时，发现一大群小人在岸边列阵，准备阻止他登陆。它们尖声厉喝，要他离开，因为早已过了禁园时间（Lockout Time）。它们一边疯狂挥舞着冬青叶，一边还有一队人扛着一支箭——那是某个男孩遗落在花园里的——准备把它当作攻城锤来用。
 
@@ -146,7 +146,7 @@ Another time, when he found a child's pail, he thought it was for sitting in, an
 Perhaps the most surprising thing he found was a perambulator. It was under a lime-tree, near the entrance to the Fairy Queen's Winter Palace (which is within the circle of the seven Spanish chestnuts), and Peter approached it warily, for the birds had never mentioned such things to him. Lest it was alive, he addressed it politely, and then, as it gave no answer, he went nearer and felt it cautiously. He gave it a little push, and it ran from him, which made him think it must be alive after all; but, as it had run from him, he was not afraid. So he stretched out his hand to pull it to him, but this time it ran at him, and he was so alarmed that he leapt the railing and scudded away to his boat. You must not think, however, that he was a coward, for he came back next night with a crust in one hand and a stick in the other, but the perambulator had gone, and he never saw another one. I have promised to tell you also about his paddle. It was a child's spade which he had found near St. Govor's Well, and he thought it was a paddle.
 
 ===Chinese===
-还有一次，他捡到了一个孩子的水桶，他以为那是用来坐的，便使劲往里坐，结果差点出不来。他还发现了一个气球。它在小丘上蹦来蹦去，仿佛在独自做游戏，他经过一场激动人心的追逐后抓住了它。但他以为那是个球，珍妮·鹪鹩（Jenny Wren）告诉过他男孩们会踢球，于是他踢了它一脚；之后就再也找不着了。
+还有一次，他捡到了一个孩子的水桶，他以为那是用来坐的，便使劲往里坐，结果差点出不来。他还发现了一个气球。它在驼背上蹦来蹦去，仿佛在独自做游戏，他经过一场激动人心的追逐后抓住了它。但他以为那是个球，珍妮·鹪鹩（Jenny Wren）告诉过他男孩们会踢球，于是他踢了它一脚；之后就再也找不着了。
 
 他发现的最令人惊讶的东西也许是一辆婴儿车。它停在一棵菩提树下，靠近仙子女王的冬宫（在七棵西班牙栗树围成的圆圈里）的入口处。彼得小心翼翼地靠近，因为鸟儿们从未向他提起过这种东西。唯恐它是活物，他彬彬有礼地向它打了招呼，见它没有回应，便走近些小心翼翼地摸了摸。他轻轻推了一下，它竟然跑开了，这让他觉得它果然是活的；但既然它是从他身边跑开的，他倒也不怕。于是他伸出手想把它拉回来，这次它却朝他冲了过来，他吓得跳过栅栏，飞速逃回了自己的船上。不过，你别以为他是个胆小鬼，因为第二天晚上他一只手拿着一块面包皮、另一只手拿着一根棍子回来了，但婴儿车已经不见了，他再也没见过另一辆。我还答应过要讲讲他的桨是怎么来的。那是他在圣戈弗井（St. Govor's Well）附近捡到的一把孩子的铲子，他以为那就是船桨。
 
@@ -158,7 +158,7 @@ Oh, he was merry. He was as much merrier than you, for instance, as you are merr
 And think of the music of his pipe. Gentlemen who walk home at night write to the papers to say they heard a nightingale in the Gardens, but it is really Peter's pipe they hear. Of course, he had no mother—at least, what use was she to him? You can be sorry for him for that, but don't be too sorry, for the next thing I mean to tell you is how he revisited her. It was the fairies who gave him the chance.
 
 ===Chinese===
-你是否会因为彼得·潘犯下这些错误而同情他？如果是的话，我觉得你实在有点傻。我的意思是，当然了，你偶尔同情他一下也就罢了，但时刻同情他就太不识趣了。他觉得自己在花园里度过了最美好的时光，而一个人觉得自己拥有了美好的时光，几乎等同于真的拥有了。他不停地玩耍，而你却常常浪费时间去装疯卖傻或无病呻吟。他既不会装疯卖傻也不会无病呻吟——因为他从未听说过这些——但你会因此觉得他值得同情吗？
+你是否会因为彼得·潘犯下这些错误而同情他？如果是的话，我觉得你实在有点傻。我的意思是，当然了，你偶尔同情他一下也就罢了，但时刻同情他就太不识趣了。他觉得自己在花园里度过了最美好的时光，而一个人觉得自己拥有了美好的时光，几乎等同于真的拥有了。他不停地玩耍，而你却常常浪费时间去发"疯狗"脾气或"娘里娘气"。他既不会发"疯狗"脾气，也不会"娘里娘气"——因为他从未听说过这些——但你会因此觉得他值得同情吗？
 
 哦，他快乐极了。比如说，他比你快乐的程度，就像你比你父亲快乐的程度一样。有时他纯粹因为太高兴了，就像陀螺一样摔倒在地。你见过灵缇犬跳过花园栅栏吗？彼得就是那样跳的。
 

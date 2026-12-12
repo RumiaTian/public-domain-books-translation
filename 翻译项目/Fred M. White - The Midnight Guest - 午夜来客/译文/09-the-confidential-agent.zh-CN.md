@@ -71,6 +71,7 @@ After all, he had little to tell. He described his late visit to Fitzjohn Square
 
 ===Chinese===
 “天底下最不像会结仇的人了，”证人斩钉截铁地说，“我的朋友为人既正直又坦率。说实在的，我把他看作一个绝做不出卑劣行径的人。”
+
 ===Original===
 One or two desultory questions followed, and then Lord Ravenspur sat down. To a certain extent his evidence had been dramatic enough, but, at the same time, he had not said a single word likely to throw any light on the mystery. The audience thrilled and bent forward eagerly as Mrs. Delahay stood up to give her evidence. She was just as deadly pale, just as calm and set, as she had been when she called upon Ravenspur in Park Lane with the dreadful news. She gave her evidence slowly and distinctly, speaking more like an automaton than a creature of flesh and blood. She told how she had become alarmed at her husband’s prolonged absence, how she had gone down to Fitzjohn Square to see if anything had happened, how she found the dead body there, and how the police had come to her assistance. But more than that she could not say, more than that she did not know. So far as she knew her husband had always been a cheerful man. She had never heard him say an evil word of anyone. She had not been married long, in fact she was still a bride. Altogether she had known her husband for a little over three years. She was older than her husband, she proceeded to say. The coroner asked her age.
 
@@ -111,7 +112,8 @@ One or two desultory questions followed, and then Lord Ravenspur sat down. To a 
 With something which might have been a sigh of relief Mrs. Delahay resumed her seat close to the table. Then Inspector Dallas put forward a witness who gave the name of John Stevens. He looked like a broken-down professional man in his greasy, shabby frock-coat and dingy linen. His watery eye glanced nervously over the court. The red tinge on his cheeks spoke quite plainly of the cause of his downfall. He proceeded to give his evidence so incoherently that the coroner had to reprimand him sharply once or twice.
 
 ===Chinese===
-德拉海夫人发出一声近似如释重负的叹息，在近旁的桌边重新落了座。接着，达拉斯探长提请传唤一名证人，此人报的姓名是约翰·史蒂文斯（John Stevens）。他身穿油腻寒酸的长礼服，衬着暗沉发乌的衬衣，看上去像个败落潦倒的专业人士。他那双水汪汪的眼睛惶惶不安地扫视着法庭。两颊上那片红星，清清楚楚地道出了他败落的根由。他的证词陈述得颠三倒四，验尸官不得不一两回厉声训斥他。
+
+德拉海夫人发出一声近似如释重负的叹息，在近旁的桌边重新落了座。接着，达拉斯探长提请传唤一名证人，此人报的姓名是约翰·史蒂文斯（John Stevens）。他身穿油腻寒酸的长礼服，衬着暗沉发乌的衬衣，看上去像个败落潦倒的专业人士。他那双水汪汪的眼睛惶惶不安地扫视着法庭。两颊上那片潮红，清清楚楚地道出了他败落的根由。他的证词陈述得颠三倒四，验尸官不得不一两回厉声训斥他。
 
 ===Original===
 “I can’t hear half you say,” that official said irritably. “I think you said your name was John Stevens. What can you tell us about this case? Did you know Mr. Delahay?”
@@ -142,6 +144,7 @@ With something which might have been a sigh of relief Mrs. Delahay resumed her 
 
 ===Chinese===
 “这么说，你是个职业密探了？”验尸官问。
+
 ===Original===
 “Well, sir, if you like to put it like that,” the witness said humbly. “On the night of the murder about a quarter past one, I was in the Square gardens watching through the railings at the corner of John Street. I could see perfectly well what was going on because there is a large electric arc light where John Street and the Square adjoin. As I said, it was just about a quarter past one, because I looked at my watch to see what the time was. It was nearly time for me to leave, as my instructions﻿—”
 

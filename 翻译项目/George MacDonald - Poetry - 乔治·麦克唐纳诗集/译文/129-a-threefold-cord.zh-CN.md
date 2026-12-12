@@ -5,7 +5,7 @@ By George MacDonald, John Hill MacDonald, and Greville Matheson MacDonald
 
 ===Chinese===
 
-乔治·麦克唐纳（George MacDonald）、约翰·希尔·麦克唐纳（John Hill MacDonald）、格雷维尔·马西森·麦克唐纳（Greville Matheson MacDonald） 合著
+乔治·麦克唐纳（George MacDonald）、约翰·希尔·麦克唐纳（John Hill MacDonald）、格雷维尔·马西森·麦克唐纳（Greville Matheson MacDonald）合著
 
 ### Dedication / 献辞
 ===Original===
@@ -37,8 +37,7 @@ Casa Coraggio: May, 1883.
 
 首先，最先，我把这本书献给你，我的儿，
 其中一位朋友兼兄弟的诗句
-与我的相融；因为你不只是儿子——
-你是兄弟，是朋友，
+与我的相融；因为你不只是儿子——你是兄弟，是朋友，
 借着一个儿子名分——没有任何帷幕能阻隔
 那两双彼此凝望的眼睛，
 也没有任何阴影能隔开那两颗
@@ -53,7 +52,7 @@ Casa Coraggio: May, 1883.
 
 科拉焦宅（Casa Coraggio，「勇气之家」）：1883年5月。
 
-### The Haunted House / 
+### The Haunted House / 鬼屋
 ===Original===
 
 Suggested by a drawing of Thomas Moran, the American painter.
@@ -310,7 +309,7 @@ VIII
 像不动的时间一样在它周围盘旋，
 一张咧开的嘴，一对打着呵欠的眼，
 昏花、闪眨、盛满了月光，
-像一个人在地狱般的黎明惊呆！——
+像一个人在阴间般的黎明惊呆！——
 那罪行！那罪行！它就要来了！
 
 VI
@@ -441,7 +440,8 @@ XII
 但是，唉，那样一来，那鬼魂
 就要翻山越岭、沿着海岸
 游荡，游荡！从没有一头猪
-在加大拉的群山上拱土、用鼻息和尖叫说话时收留过他，
+拱土、用鼻息和尖叫说话
+在加大拉的群山上，肯收留他，
 而会冲进湖里，好卸除那罪！
 因为对任何一座藏骸窟
 这鬼魂都太属肉体了；
@@ -563,7 +563,7 @@ And let its white moon stare!
 
 ### In the Winter /
 
-### In the Winter / 
+### In the Winter / 冬日
 ===Original===
 
 In the winter, flowers are springing;
@@ -662,7 +662,7 @@ And a soul for every star.
 
 ### Christmas-Day, 1878 /
 
-### Christmas-Day, 1878 / 
+### Christmas-Day, 1878 / 1878年圣诞日
 ===Original===
 
 I think I might be weary of this day
@@ -713,7 +713,7 @@ And I thy brother, new-born every day.
 
 ### The New Year /
 
-### The New Year / 
+### The New Year / 新年
 ===Original===
 
 Be welcome, year! with corn and sickle come;
@@ -821,7 +821,7 @@ II
 我不需要从你而来的声音，主啊，
 越过夜的半海中央。
 
-### Rondel / 
+### Rondel / 回旋诗
 ===Original===
 
 *Heart, Thou Must Learn to Do Without﻿—*
@@ -866,7 +866,7 @@ And so be humbly, richly poor.
 
 ### Song /
 
-### Song / 
+### Song / 歌
 ===Original===
 
 *Lighter and Sweeter*
@@ -889,7 +889,7 @@ With melody!
 
 ### Smoke /
 
-### Smoke / 
+### Smoke / 烟
 ===Original===
 
 Lord, I have laid my heart upon thy altar
@@ -928,7 +928,7 @@ Send thou thy lightning back.
 
 ### To a Certain Critic /
 
-### To a Certain Critic / 
+### To a Certain Critic / 致某位批评家
 ===Original===
 
 Such guests as you, sir, were not in my mind
@@ -955,7 +955,7 @@ Cried, “Sorry cook! why, what a mess of dirt!”
 
 ### Song /
 
-### Song / 
+### Song / 歌
 ===Original===
 
 *She Loves Thee, Loves Thee Not!*
@@ -1000,7 +1000,7 @@ Thee, poor, pinched, selfish heart?
 
 ### A Cry /
 
-### A Cry / 
+### A Cry / 呼喊
 ===Original===
 
 Lord, hear my discontent: all blank I stand,
@@ -1067,7 +1067,7 @@ I in thy allness have my perfect share.
 
 ### From Home /
 
-### From Home / 
+### From Home / 离家
 ===Original===
 
 Some men there are who cannot spare
@@ -1106,7 +1106,7 @@ Hath power to make me sorrowful.
 
 ### To My Mother Earth /
 
-### To My Mother Earth / 
+### To My Mother Earth / 致大地母亲
 ===Original===
 
 O Earth, Earth, Earth,
@@ -1369,7 +1369,7 @@ That nurses a life in me.
 
 ### Thy Heart /
 
-### Thy Heart / 
+### Thy Heart / 你的心
 ===Original===
 
 Make not of thy heart a casket,
@@ -1388,7 +1388,7 @@ Or a cup that overflows.
 
 ### O Lord, How Happy! /
 
-### O Lord, How Happy! / 
+### O Lord, How Happy! / 主啊，何等有福！
 ===Original===
 
 From the German of Dessler.
@@ -1509,7 +1509,7 @@ The heaven of heaven is won!
 
 ### No Sign /
 
-### No Sign / 
+### No Sign / 无神迹
 ===Original===
 
 O Lord, if on the wind, at cool of day,
@@ -1598,7 +1598,7 @@ Knock at my window as thou passest by!
 
 ### The Chrysalis /
 
-### The Chrysalis / 
+### The Chrysalis / 蛹
 ===Original===
 
 Methought I floated sightless, nor did know
@@ -1637,7 +1637,7 @@ And from that world a mighty angel fled.
 
 ### November, 1851 /
 
-### November, 1851 / 
+### November, 1851 / 1851年十一月
 ===Original===
 
 What dost thou here, O soul,
@@ -1828,8 +1828,7 @@ Sang sweet through the window-cases!
 从你眼前的每一块土！
 难道唯独你的盼望衰残凋落，
 当每一个分散的部分
-都被一个意图吸到
-它行动的中心，
+都被一个意图吸到它行动的中心，
 除了效果，什么都不剩？
 啊哈，你的信仰！你的信仰是什么？
 是等待死亡来临的睡眠——
@@ -1949,7 +1948,7 @@ And died like the rest for aye!
 那些彼此深爱的人脸上；
 声调越来越暗、越来越野；
 面孔的光越来越淡、越来越微；
-狂野的夜楼住了他们，他们去了——
+狂野的夜搂住了他们，他们去了——
 而你也正在逝去！
 
 看哪，清晨缓缓升起，
@@ -2227,7 +2226,7 @@ Fail﻿—falter﻿—cease.
 
 ### Of One Who Died in Spring /
 
-### Of One Who Died in Spring / 
+### Of One Who Died in Spring / 悼逝于春日者
 ===Original===
 
 Loosener of springs, he died by thee!
@@ -2246,7 +2245,7 @@ Of all the place thou comest from!
 
 ### An Autumn Song /
 
-### An Autumn Song / 
+### An Autumn Song / 秋歌
 ===Original===
 
 Are the leaves falling round about
@@ -2301,7 +2300,7 @@ Gilesgate, Durham.
 
 ### Triolet /
 
-### Triolet / 
+### Triolet / 八行回旋诗
 ===Original===
 
 *Few in Joy’s Sweet Riot*
@@ -2332,7 +2331,7 @@ That the heart may listen.
 
 ### I See Thee Not /
 
-### I See Thee Not / 
+### I See Thee Not / 我不见你
 ===Original===
 
 Yes, Master, when thou comest thou shalt find
@@ -2401,7 +2400,7 @@ And sends them forth to do what thou dost say.
 
 ### A Broken Prayer /
 
-### A Broken Prayer / 
+### A Broken Prayer / 破碎的祷告
 ===Original===
 
 O Lord, my God, how long
@@ -2581,8 +2580,7 @@ But lays bold siege at my heart’s doors.
 使我成为一条宽阔强劲的河，
 从它高高的群山带着呼喊奔下，
 那些山岩的心以水的脉搏，
-从它们最深的内部，搏出
-它们稳固不移的喜乐；
+从它们最深的内部搏出稳固不移的喜乐；
 我就要成为你世界的一条脉络，
 从那母体深洋出发，永恒地循环。
 
@@ -2593,9 +2591,8 @@ But lays bold siege at my heart’s doors.
 唉，我那些念想你的圣洁喜乐的念头，
 不能在我魂里筑永久的巢，
 只像羽色炫目的奇异鸟群，
-收拢它们向日疾飞的
-曳尾光辉，停留
-一霎欢喜的时刻，用它们翅膀的
+收拢它们向日疾飞的曳尾光辉，
+停留一霎欢喜的时刻，用它们翅膀的
 阳光充满我焦枯的枝头。使我成为一座
 最欢喜生命的森林，其中永久的春天
 在风里扬起她叶茂的发。
@@ -2740,8 +2737,7 @@ Blowing the souls of men about like leaves.
 清楚张在你火焰般目的的杆上？
 还是你那不能熄灭的旨意
 站在夜的陡崖上，举着手，
-用混杂的思想填满
-怪物空间那张口的井——
+用混杂的思想填满怪物空间那张口的井——
 像在杯中一样，饮尽单个的生命？从那
 微光目的的开裂褶层里，你成队的众星
 是否带着神秘的乐音滑过幽暗，
@@ -2754,8 +2750,7 @@ Blowing the souls of men about like leaves.
 因为我的灵站立着，
 在你环绕的诸奥秘里迷失彷徨！
 
-哦，求你掀起那重压的幽暗，
-它以黑暗的露水窒息我的魂；
+哦，求你掀起那以黑暗露水窒息我魂的重压幽暗；
 击打死亡那些精瘦的风，
 它们围着倾圮的殿宇嚎叫奔行，
 把人的魂像叶子一样吹得四处飘零。
@@ -2826,8 +2821,7 @@ Of mighty peace upon the quivering flood.
 让你车轮的微光
 烧穿夜的裂缝！就这样，主啊，
 我慢慢用劳苦的双手
-把自己举向你，攀着那未蒙垂听之
-祷告的湿滑悬崖！
+把自己举向你，攀着那未蒙垂听之祷告的湿滑悬崖！
 在我闲散的日子里举起一只手——
 一根召唤的手指：我就要抛开
 尘世境遇的枷锁，奔上
@@ -2856,8 +2850,7 @@ Of mighty peace upon the quivering flood.
 走在水的地面：哦，求你把人的魂
 摇聚在一起，像聚拢一切的洋海，
 从它们隐藏的腔室里撕开，直到波浪
-沿着回响的岩壁
-扬起它们百万个高喜的声音！
+沿着回响的岩壁扬起它们百万个高喜的声音！
 就这样来吧，哦主，
 带着每夜星光的礼物，把一只
 大平安的手按在战栗的洪水上。
@@ -2902,7 +2895,7 @@ And leaden confidence.
 
 ### Come Down /
 
-### Come Down / 
+### Come Down / 下来吧
 ===Original===
 
 Still am I haunting
@@ -2929,7 +2922,7 @@ Be what thou art?
 
 ### A Thanksgiving for F. D. Maurice /
 
-### A Thanksgiving for F. D. Maurice / 
+### A Thanksgiving for F. D. Maurice / 为F. D. 莫里斯感恩
 ===Original===
 
 The veil hath lifted and hath fallen; and him
@@ -2984,10 +2977,10 @@ His spirit send thou back in thine again.
 我们看不见了；但在二基路伯之间，
 光烧得更明亮：来吧——唱一首感恩的歌！
 
-主啊，为你先知那平静而有号合力的声音，
+主啊，为你先知那平静而有号召力的声音，
 为他那尊贵的无辜与诚实，
 为他那从不偏离的纯洁抉择，
-为他全部温柔的义愤和丰盛的慈忠；
+为他全部温柔的义愤和丰盛的慈悲；
 
 为他那顺服、智慧、清澈聆听的关切，
 替我们听「道」要说的话；
@@ -3028,7 +3021,7 @@ His spirit send thou back in thine again.
 
 ### A Mood /
 
-### A Mood / 
+### A Mood / 心境
 ===Original===
 
 My thoughts are like fire-flies, pulsing in moonlight;
@@ -3047,7 +3040,7 @@ Will flood the gold earth with a torrent divine.
 
 ### The Carpenter /
 
-### The Carpenter / 
+### The Carpenter / 木匠
 ===Original===
 
 O Lord, at Joseph’s humble bench
@@ -3093,7 +3086,7 @@ Another child made like to thee.
 绕开木节，顺着木理。
 
 你看起来是什么，你就真是什么；
-你游戏时，并不使用工具；
+你并非把工具当作儿戏；
 帮助雇工或渔夫的需用时，
 也不因过分挑剔，拒绝工匠的工钱。
 
@@ -3126,7 +3119,7 @@ Another child made like to thee.
 
 ### The Old Garden /
 
-### The Old Garden / 
+### The Old Garden / 古老的花园
 ===Original===
 
 I
@@ -3232,12 +3225,12 @@ I
 我站在一座古老的花园里，
 四周是高高的红墙；
 墙上灰的绿的苔藓，
-绕成影影绰的阿拉伯花纹。
+绕成影影绰绰的阿拉伯花纹。
 
 攀得最高的花朵
 朝牛群游荡的田野外望；
 墙内却是庇护和浓荫，
-四国是最精致的芬芳。
+四周是最精致的芬芳。
 
 有小径，有幽蔽的凉亭，
 有可以潜入的深深暗处。
@@ -3297,7 +3290,7 @@ II
 唱蜷收起来的冬天。
 
 它们唱，从来没有一种忧伤
-不会融化、不会清逝；
+不会融化、不会消逝；
 它们唱，从来没有一片黑暗，
 得胜的白昼不会进来。
 
@@ -3321,7 +3314,7 @@ III
 玫瑰已褪了红，
 草也长冷了；
 鸽子和孔雀都已归栖，
-日晰像一块墓碑。
+日晷像一块墓碑。
 
 ===Original===
 
@@ -3561,7 +3554,7 @@ A hundred years ago.
 
 ### A Noonday Melody /
 
-### A Noonday Melody / 
+### A Noonday Melody / 正午旋律
 ===Original===
 
 Everything goes to its rest;
@@ -3626,7 +3619,7 @@ Then why should not I in my grave?
 
 ### Who Lights the Fire? /
 
-### Who Lights the Fire? / 
+### Who Lights the Fire? / 谁点的火？
 ===Original===
 
 Who lights the fire﻿—that forth so gracefully
@@ -3669,7 +3662,7 @@ Dancing ’twixt man and nothing like a fairy.
 
 ### Who Would Have Thought? /
 
-### Who Would Have Thought? / 
+### Who Would Have Thought? / 谁会想到？
 ===Original===
 
 Who would have thought that even an idle song
@@ -3710,7 +3703,7 @@ And music runs like dews and rivers there!
 
 ### On a December Day /
 
-### On a December Day / 
+### On a December Day / 十二月的一天
 ===Original===
 
 I
@@ -3793,7 +3786,7 @@ II
 
 ### Christmas Day, 1850 /
 
-### Christmas Day, 1850 / 
+### Christmas Day, 1850 / 1850年圣诞日
 ===Original===
 
 Beautiful stories wed with lovely days
@@ -3836,7 +3829,7 @@ And so, fair day, thou hast thy story sweet.
 
 ### To a February Primrose /
 
-### To a February Primrose / 
+### To a February Primrose / 致二月的报春花
 ===Original===
 
 I know not what among the grass thou art,
@@ -3877,7 +3870,7 @@ Thy spirit, beautiful Unspeakable!
 
 ### In February /
 
-### In February / 
+### In February / 在二月
 ===Original===
 
 Now in the dark of February rains,
@@ -3920,7 +3913,7 @@ Nor leave us, for we know what God hath spoken.
 
 ### The True /
 
-### The True / 
+### The True / 真实者
 ===Original===
 
 I envy the tree-tops that shake so high
@@ -3961,7 +3954,7 @@ The Heaven of thy Thought, thy Rest, thy Love.
 
 ### The Dwellers Therein /
 
-### The Dwellers Therein / 
+### The Dwellers Therein / 居于其中者
 ===Original===
 
 Down a warm alley, early in the year,
@@ -4000,7 +3993,7 @@ Of Music’s flow and flow for evermore.
 
 ### Autumn’s Gold /
 
-### Autumn’s Gold / 
+### Autumn’s Gold / 秋日之金
 ===Original===
 
 Along the tops of all the yellow trees,
@@ -4041,7 +4034,7 @@ And autumn old has shone into a Day!
 
 ### Punishment /
 
-### Punishment / 
+### Punishment / 惩罚
 ===Original===
 
 Mourner, that dost deserve thy mournfulness,
@@ -4064,7 +4057,7 @@ He does not kill the hope that reaches there!”
 ===Chinese===
 
 哀哭的人哪，你配得你的哀恸，
-就称自己受了罚，称这地为你的地狱；
+就称自己受了罚，称这地为你的阴间；
 说：「神在发怒，我完全挣得了它——
 我不愿他对邪恶微笑：」
 
@@ -4084,7 +4077,7 @@ He does not kill the hope that reaches there!”
 
 ### Show Us the Father /
 
-### Show Us the Father / 
+### Show Us the Father / 求你将父显给我们看
 ===Original===
 
 “Show us the Father.” Chiming stars of space,
@@ -4123,7 +4116,7 @@ Revealed in beauty, is there One above?
 
 ### The Pinafore /
 
-### The Pinafore / 
+### The Pinafore / 围裙
 ===Original===
 
 When peevish flaws his soul have stirred
@@ -4232,7 +4225,7 @@ To friend and foe a friendly face.
 
 ### The Prism /
 
-### The Prism / 
+### The Prism / 棱镜
 ===Original===
 
 I
@@ -4349,7 +4342,7 @@ II
 
 ### Sleep /
 
-### Sleep / 
+### Sleep / 睡眠
 ===Original===
 
 Oh! is it Death that comes
@@ -4466,7 +4459,7 @@ And lose myself upon such ground!
 
 ### Sharing /
 
-### Sharing / 
+### Sharing / 分享
 ===Original===
 
 On the far horizon there
@@ -4585,7 +4578,7 @@ There is glory far and near.
 
 ### In Bonds /
 
-### In Bonds / 
+### In Bonds / 在捆锁中
 ===Original===
 
 Of the poor bird that cannot fly
@@ -4622,7 +4615,7 @@ Will you not also pity those?
 
 ### Hunger /
 
-### Hunger / 
+### Hunger / 饥饿
 ===Original===
 
 Father, I cry to thee for bread
@@ -4671,7 +4664,7 @@ And keep the faintness at my heart.
 
 ### To the Clouds /
 
-### To the Clouds / 
+### To the Clouds / 致云朵
 ===Original===
 
 Through the unchanging heaven, as ye have sped,
@@ -4710,7 +4703,7 @@ Even thence, O God, draw thy rich gifts of rains.
 
 ### New Year’s Eve: A Waking Dream /
 
-### New Year’s Eve: A Waking Dream / 
+### New Year’s Eve: A Waking Dream / 除夕：一场醒着的梦
 ===Original===
 
 I have not any fearful tale to tell
@@ -5127,7 +5120,7 @@ And the two men walked homewards side by side.
 
 ### Death /
 
-### Death / 
+### Death / 死
 ===Original===
 
 *Mourn Not, My Friends, That We Are Growing Old*
@@ -5160,8 +5153,8 @@ The mother of our youth!﻿—she maketh speed.
 ——啊，不；这样我赢不了你们倾听的耳！
 但请听，亲爱的姐妹们；弟兄们，要得安慰：——
 在我身后确实来了一位发光的；
-基督的朋友，他曾把祂从生命的十字架上取下，
-又把星夜的冠冕戴上祂的白日！
+基督的朋友，他曾把他从生命的十字架上取下，
+又把星夜的冠冕戴上他的白日！
 「死」，你这样说？不——你的信条不该这样卑怯！——
 一个女天使！看——穿着长长的白袍！
 我们青春的母亲！——她正快快前来。
@@ -5170,7 +5163,7 @@ The mother of our youth!﻿—she maketh speed.
 
 ### From North Wales: To the Mother /
 
-### From North Wales: To the Mother / 
+### From North Wales: To the Mother / 自北威尔士：致母亲
 ===Original===
 
 When the summer gave us a longer day,
@@ -5259,7 +5252,7 @@ Who love the green earth and the heavenly air.
 
 ### Come to Me /
 
-### Come to Me / 
+### Come to Me / 到我这里来
 ===Original===
 
 Come to me, come to me, O my God;
@@ -5338,7 +5331,7 @@ His father everywhere!
 
 ### A Fear /
 
-### A Fear / 
+### A Fear / 一种恐惧
 ===Original===
 
 O Mother Earth, I have a fear
@@ -5407,7 +5400,7 @@ Have lost thee in the skies!
 
 ### The Lost House /
 
-### The Lost House / 
+### The Lost House / 失落的屋子
 ===Original===
 
 Out of thy door I run to do the thing
@@ -5454,7 +5447,7 @@ Sighing with joy, and hoping utterly.
 
 ### The Talk of the Echoes /
 
-### The Talk of the Echoes / 
+### The Talk of the Echoes / 回声的对话
 ===Original===
 
 *A Fragment.*
@@ -5541,7 +5534,7 @@ And a shred of tempest-cloud in the glory when it breaks.
 
 ### The Goal /
 
-### The Goal / 
+### The Goal / 终点
 ===Original===
 
 In God alone, the perfect end,
@@ -5556,7 +5549,7 @@ Wilt thou find thyself or friend.
 
 ### The Healer /
 
-### The Healer / 
+### The Healer / 医治者
 ===Original===
 
 They come to thee, the halt, the maimed, the blind,
@@ -5613,8 +5606,8 @@ Then art thou lord indeed.
 
 你若是基督，看我这颗心，
 撕裂、空洞、呻吟、无福！
-若你的心真有安息，
-可有哪颗心比你更渴慕？
+可有哪颗心更需要你的心，
+若你的心真有安息？
 
 你的话、你的手很快就吓退了
 他们身体里死亡孕育的毒害；
@@ -5625,7 +5618,7 @@ Then art thou lord indeed.
 
 ### Oh That a Wind /
 
-### Oh That a Wind / 
+### Oh That a Wind / 哦，愿有一阵风
 ===Original===
 
 Oh that a wind would call
@@ -5706,7 +5699,7 @@ For it sitteth alone, alone.
 
 ### A Vision of St. Eligius /
 
-### A Vision of St. Eligius / 
+### A Vision of St. Eligius / 圣埃利吉乌斯的异象
 ===Original===
 
 I
@@ -5787,7 +5780,7 @@ III
 
 ### Of the Son of Man /
 
-### Of the Son of Man / 
+### Of the Son of Man / 论人子
 ===Original===
 
 I
@@ -5993,9 +5986,8 @@ VIII
 独自寻寻觅觅、不得安息地走过世界，
 寻而不见，直到他自己深沉的
 心里反射出一线冷光，
-像霜咬过的日光，或像风暴
-躲闪后的一弯新月底下
-积雪发出的、沦为嘲弄的微光；
+像霜咬过的日光，或像躲闪风暴的
+一弯新月下积雪所发、沦为嘲弄的微光；
 在这样的微光下，他苍白的
 构思找到了出口；它们若找到
 一线真实、阳光的光束，
@@ -6005,8 +5997,7 @@ VIII
 
 VI
 
-「可灵魂伟大的人从来
-是最先为艺术之作欢欣的人；
+「可灵魂伟大的人从来是最先为艺术之作欢欣的；
 因为从那天才的形式里，总有
 一道灵感之光射出，还有一阵
 像新的来临的光辉；我们自己
@@ -6029,8 +6020,7 @@ VII
 发出最大的冲力，从而把
 他的魂掷进未来，撒播
 智慧的活种？他手下要不要
-闪耀出一行无匹的线条，
-一行高天的大地之美，直到
+闪耀出无匹的高贵大地之美，直到
 广大世界轰响，远远传出
 那宣告一个奉差之魂的钟声，
 众人跪伏在他脚四围朝拜？
@@ -6099,16 +6089,14 @@ XI
 你若越过了艺术，你却没有轻看
 那些凭这象征枉然切慕、
 想从真理与爱得真滋养的魂：
-在你温暖的胸膛上，这些
-几乎才出生的乳子又冷又孤，
+在你温暖的胸膛上，这些初生的乳子又冷又孤，
 使你痛苦不堪，于是有一场雨
 从你有福的眼睑落下；你在
 忧伤和疼痛中，又舍下他们
 一夜一晨，去为他们寻找
 有益的食物和滋养，
 代替他们盲目当作食物的东西，
-你自己躺成一粒种子，撒在
-泥土的裂缝里，从此长出，
+你自己躺成一粒种子，撒在泥土的裂缝里，从此长出，
 迎着情愿的手，为一切
 你的儿女升起大丰收，
 他们都将学着称颂你。
@@ -6118,7 +6106,7 @@ IX
 忧伤抬起那些眼睑时，你看见
 美在条纹的云里；紫色的清晨
 沿着雪松的顶，从不曾
-轻蔑地闯进你的眼；夜的四寂
+轻蔑地闯进你的眼；夜的孤寂
 向你高声说话，当大地
 静默、俯伏在你脚前，多石而疲惫；
 你慈爱地留意未剪毛的羔羊
@@ -6134,8 +6122,7 @@ X
 
 无疑你的眼睛曾看太阳
 从那同一座橄榄山升起，
-当某夜痛苦之后，你自己
-的神格带着更纯的火
+当某夜痛苦之后，你自己的神格带着更纯的火
 向上照红了你，把你的无限
 染成紫色；你在强烈的渴望里
 坐在那个将临的黎明中，
@@ -6224,8 +6211,7 @@ XV
 
 所以你不需要我们人类的技艺
 来固定这些转瞬即逝的东西——
-它们长在那里，与你的完全
-联了婚；随着每一个来临的
+它们长在那里，与你的完全联了婚；随着每一个来临的
 异象，总有某个活的原则
 再度升起，成全你最合法的
 人性；你的魂从一切自然
@@ -6261,8 +6247,7 @@ XIII
 高踞在过去的壁龛里，
 你们这些大理石的雕像，昏暗
 而被牢锁在你们石头的家里！
-人的呼喊不曾把你们从冰冻的
-幻想里震醒，不曾把生命的血
+人的呼喊不曾把你们从冰冻的幻想里震醒，不曾把生命的血
 送进你们身体，直到有一阵
 新生命的气息从永活者那里
 穿过你们寒冷的全躯，你们就从
@@ -6279,16 +6264,14 @@ XIV
 在紧扼的岩石下，永远保持着
 一种巨怪的翻搅，当它睡着
 在某座大山胸膛浑圆的洼里，
-直到藏它在闷热巢中的
-某场地震找到它，它的水
+直到某场地震在闷热巢中找到它，它的水
 一跃而出，迎着阳光，冲下
 巨大的陡壁：你里面也曾这样
 痛苦地涌出那寻求——人
 躺在他自己骄傲的心和黑色
 绝望底下，被忧虑的重载
 塞紧、闷住，却仍与暴虐的
-泥土作哑然的争斗时，对
-生命大能的寻求；你曾下到
+泥土作哑然争斗时对生命大能的寻求；你曾下到
 祷告的根底以下，从那一天起
 他就放声呼喊！
 
@@ -6318,8 +6301,7 @@ March, 1852.
 像那怀着恨与朋友分别的人，
 混在众人中间，忘了那痛苦——
 当他看见，看哪，两个魂
-在同一片蓝天底下曾经
-相互俯就，如今却各自飞散！
+在同一片蓝天底下曾相互俯就，如今却各自飞散！
 然而在末了以前，当喧闹的
 世界把他抛来掷去，那最初的
 热常常会奇怪地重新亮起，
@@ -6328,10 +6310,8 @@ March, 1852.
 你就是这样，神差来的，穿着
 卑微的形像降临，敲响
 简单的琴弦——在那时刻
-没有惊奇，也没有最宏伟的
-追忆，只像一个人
-以人的心和爱的眼，
-记起的一朵花的芬芳。
+没有惊奇，也没有最宏伟的追忆，只像一个人
+以人的心和爱的眼，记起一朵花的芬芳。
 
 1852年3月。
 
@@ -6339,7 +6319,7 @@ March, 1852.
 
 ### A Song-Sermon: /
 
-### A Song-Sermon: / 
+### A Song-Sermon: / 歌道：
 ===Original===
 
 *Rondel*
@@ -6384,7 +6364,7 @@ And kept me with death’s gaoler-care!
 
 ### Words in the Night /
 
-### Words in the Night / 
+### Words in the Night / 夜中语
 ===Original===
 
 I woke at midnight, and my heart,
@@ -6500,8 +6480,7 @@ Than a white stone heavy upon the plain.
 被这大世界不安的柔闹哄睡。
 
 整个自然只有一颗心在跳，
-分别只在它所做的工；它的疑惑与
-喧嚷不过是做工的器具
+分别只在它所做的工；它的疑惑与喧嚷不过是做工的器具
 剩下的废料和冲撞，或像锻锤
 在独眼巨人的炉上抡动，在至低
 埃特纳的裂口底下，把坚硬
@@ -6568,7 +6547,7 @@ And I am alive, I only, I!
 
 ### Consider the Ravens /
 
-### Consider the Ravens / 
+### Consider the Ravens / 想念乌鸦
 ===Original===
 
 Lord, according to thy words,
@@ -6677,8 +6656,7 @@ And henceforth will be thy bird.
 也不把神的旨意
 同自己小灶上的点滴掺混。
 
-可接下来我又看见，在我的
-察究里，你的鸟在这里
+可接下来我在察究里又看见，你的鸟在这里
 不是永远活着；寒冷或饥饿、
 疾病或老衰
 总会结束它们地上的戏台；
@@ -6704,7 +6682,7 @@ And henceforth will be thy bird.
 
 ### The Wind of the World /
 
-### The Wind of the World / 
+### The Wind of the World / 世间之风
 ===Original===
 
 Chained is the Spring. The Night-wind bold
@@ -6733,7 +6711,7 @@ And Spring the frost behind.
 
 ### Sabbath Bells /
 
-### Sabbath Bells / 
+### Sabbath Bells / 安息日的钟声
 ===Original===
 
 Oh holy Sabbath bells,
@@ -6794,7 +6772,7 @@ London, December 15, 1840.
 
 ### Fighting /
 
-### Fighting / 
+### Fighting / 争战
 ===Original===
 
 Here is a temple strangely wrought:
@@ -6877,7 +6855,7 @@ The same celestial air.
 
 ### After the Fashion of an Old Emblem /
 
-### After the Fashion of an Old Emblem / 
+### After the Fashion of an Old Emblem / 仿古寓意诗体
 ===Original===
 
 I have long enough been working down in my cellar,
@@ -6956,7 +6934,7 @@ Till in burst the waters of God’s eternal sea.
 
 ### George Rolleston /
 
-### George Rolleston / 
+### George Rolleston / 乔治·罗尔斯顿
 ===Original===
 
 Dead art thou? No more dead than was the maid
@@ -6987,7 +6965,7 @@ Or in thy loving change!
 也把你从死里举起。
 
 哦活着的你，已经过了第二次出生，
-发现万像都更新了，有些美妙而陌生；
+发现万象都更新了，有些美妙而陌生；
 但你不会忘记大地，
 不会在你爱的改变里！
 
@@ -6995,7 +6973,7 @@ Or in thy loving change!
 
 ### A Prayer in Sickness /
 
-### A Prayer in Sickness / 
+### A Prayer in Sickness / 病中祷告
 ===Original===
 
 Thou foldest me in sickness;
@@ -7036,7 +7014,7 @@ I am not reconciled.
 
 ### Quiet Dead! /
 
-### Quiet Dead! / 
+### Quiet Dead! / 安静的死者！
 ===Original===
 
 Quiet, quiet dead,
@@ -7155,7 +7133,7 @@ Otherwhere again.”
 
 ### Let Your Light So Shine /
 
-### Let Your Light So Shine / 
+### Let Your Light So Shine / 你们的光也当这样照在人前
 ===Original===
 
 Sometimes, O Lord, thou lightest in my head
@@ -7204,7 +7182,7 @@ Who kindled it if not the shining God?
 
 ### Triolet /
 
-### Triolet / 
+### Triolet / 八行回旋诗
 ===Original===
 
 *When the Heart Is a Cup*
@@ -7237,7 +7215,7 @@ In the body low lying.
 
 ### The Souls’ Rising /
 
-### The Souls’ Rising / 
+### The Souls’ Rising / 众魂升起
 ===Original===
 
 See how the storm of life ascends
@@ -7485,8 +7463,9 @@ Death is swallowed up of Life!
 你可看见一个灵停住，
 直立在一座云的峰顶，
 当闪电可怕的断裂
-劈开那露齿雷云的脸颊——
-它仍围困、拥挤着
+在露齿雷云的脸颊上
+劈开一道伤口——
+那雷云仍围困、拥挤着
 从下面的深坑上来，
 怪物混沌坐在那里，
 在奔逃的云骸上空
@@ -7494,7 +7473,7 @@ Death is swallowed up of Life!
 是的，我看见了！我要呼喊，
 直到喝止那可怕的溃奔。
 嗬，嗬！灵的魅影，说说，
-你的路通往天堂还是地狱？
+你的路通往天国还是阴间？
 我们还要再听你说，
 你在人群中的身份，
 你从前的经历，
@@ -7539,7 +7518,7 @@ Death is swallowed up of Life!
 
 ### Awake! /
 
-### Awake! / 
+### Awake! / 醒来！
 ===Original===
 
 The stars are all watching;
@@ -7618,7 +7597,7 @@ Life from the dead!
 
 ### To an Autograph-Hunter /
 
-### To an Autograph-Hunter / 
+### To an Autograph-Hunter / 致索求签名者
 ===Original===
 
 Seek not my name﻿—it doth no virtue bear;
@@ -7667,7 +7646,7 @@ To meet ere long at the unending end.
 
 ### Second Sight /
 
-### Second Sight / 
+### Second Sight / 灵视
 ===Original===
 
 Rich is the fancy which can double back
@@ -7706,7 +7685,7 @@ With sights and sounds of life most beautiful.
 
 ### With a Copy of “In Memoriam” /
 
-### With a Copy of “In Memoriam” / 
+### With a Copy of “In Memoriam” / 赠《悼念集》一册
 ===Original===
 
 *To E. M. H.*
@@ -7849,7 +7828,7 @@ Be round us all for evermore!
 
 ### They Are Blind /
 
-### They Are Blind / 
+### They Are Blind / 他们是瞎眼的
 ===Original===
 
 They are blind, and they are dead:
@@ -7926,7 +7905,7 @@ March 27, 1852.
 
 ### When the Storm Was Proudest /
 
-### When the Storm Was Proudest / 
+### When the Storm Was Proudest / 当风暴最傲慢时
 ===Original===
 
 When the storm was proudest,
@@ -8005,7 +7984,7 @@ But I waited on its coming, and I am waiting now.
 
 ### Not Understood /
 
-### Not Understood / 
+### Not Understood / 尚未明白
 ===Original===
 
 Tumultuous rushing o’er the outstretched plains;
@@ -8044,7 +8023,7 @@ Until I learn to read more perfectly.
 
 ### Hom. Il.V 403 /
 
-### Hom. Il.V 403 / 
+### Hom. Il.V 403 / 荷马《伊利亚特》卷五第403行
 ===Original===
 
 If thou art tempted by a thought of ill,
@@ -8070,7 +8049,7 @@ Who own no impulse save to God and bliss.
 正直的意志，你就是懦夫；
 因为有噩梦压着你，直到
 你的魂捉住清晨最早的微光之前，
-不要寻求以痛苦的內省
+不要寻求以痛苦的内省
 去解析那怪异的梦；不如
 让你的眼装满你确知为真的形像；
 但要怀抱比这更高的盼望——
@@ -8083,7 +8062,7 @@ Who own no impulse save to God and bliss.
 
 ### The Dawn /
 
-### The Dawn / 
+### The Dawn / 黎明
 ===Original===
 
 And must I ever wake, gray dawn, to know
@@ -8122,7 +8101,7 @@ Bursteth a sun unutterably bright!
 
 ### Galileo /
 
-### Galileo / 
+### Galileo / 伽利略
 ===Original===
 
 “And yet it moves!” Ah, Truth, where wert thou then
@@ -8161,7 +8140,7 @@ And now, sweet Truth, shine upon these, I pray.”
 
 ### Subsidy /
 
-### Subsidy / 
+### Subsidy / 接济
 ===Original===
 
 If thou wouldst live the Truth in very deed,
@@ -8191,8 +8170,7 @@ Of far-off populous realms where spirits dwell.
 午夜的大雨要把你浇透；是的，
 大地的速度会超过你，朝圣者，
 当你的脚缓慢地走上高处。可仍会有
-一支箭，从真理自己的弓射出，
-甜美地燃烧着，穿过你移动的
+一支甜美燃烧的箭从真理自己的弓射出，穿过你移动的
 小室四围时间的裂缝，射向绝望；
 还常有远方人烟稠密的疆土的嗡鸣，
 那里住着众灵。
@@ -8201,7 +8179,7 @@ Of far-off populous realms where spirits dwell.
 
 ### The Prophet /
 
-### The Prophet / 
+### The Prophet / 先知
 ===Original===
 
 Speak, Prophet of the Lord! We may not start
@@ -8240,7 +8218,7 @@ He stared at his own feet from morn to night.
 
 ### The Watcher /
 
-### The Watcher / 
+### The Watcher / 守望者
 ===Original===
 
 From out a windy cleft there comes a gaze
@@ -8267,8 +8245,7 @@ This conscious nightmare from us, and we wake.
 搅扰它们流水的转动，没有争斗
 搅扰它们深沉的注视；那双
 越来越圣洁的眼球稳定地发亮，
-因为它们长得越来越像
-一个祷告之人的眼睛。
+因为它们长得越来越像一个祷告之人的眼睛。
 那紧握的双手若颤抖，就有一股
 如众世界之力的能力来，它们被托住，
 在金色的日出里在我们上面祝福；
@@ -8280,7 +8257,7 @@ This conscious nightmare from us, and we wake.
 
 ### The Beloved Disciple /
 
-### The Beloved Disciple / 
+### The Beloved Disciple / 所爱的门徒
 ===Original===
 
 I
@@ -8357,7 +8334,7 @@ II
 
 ### The Lily of the Valley /
 
-### The Lily of the Valley / 
+### The Lily of the Valley / 谷中百合
 ===Original===
 
 There is not any weed but hath its shower,
@@ -8396,7 +8373,7 @@ A patient watching flower about the brim?
 
 ### Evil Influence /
 
-### Evil Influence / 
+### Evil Influence / 恶的影响
 ===Original===
 
 ’Tis not the violent hands alone that bring
@@ -8425,7 +8402,8 @@ Which through the living heart at once doth pierce.
 那只往幽暗里播撒
 死亡之静种的眼，等将来情欲的太阳
 炽烈地烧穿境遇仁厚的云，
-它们就要发芽；苦毒的话，不和善的一瞥，
+它们就要发芽；
+苦毒的话，不和善的一瞥，
 随年岁而来的硬壳和溃疡，
 比箭和长枪更像死——
 那枪箭一击就穿透活人的心。
@@ -8434,7 +8412,7 @@ Which through the living heart at once doth pierce.
 
 ### Spoken of Several Philosophers /
 
-### Spoken of Several Philosophers / 
+### Spoken of Several Philosophers / 论几位哲学家
 ===Original===
 
 I pray you, all ye men who put your trust
@@ -8473,7 +8451,7 @@ Thy silly beverage﻿—spill it piping hot!
 
 ### Nature a Moral Power /
 
-### Nature a Moral Power / 
+### Nature a Moral Power / 自然乃道德之力
 ===Original===
 
 Nature, to him no message dost thou bear
@@ -8512,7 +8490,7 @@ Roll upward through the void, sunny and green.
 
 ### To June /
 
-### To June / 
+### To June / 致六月
 ===Original===
 
 Ah, truant, thou art here again, I see!
@@ -8551,7 +8529,7 @@ There they are lying, hills and vales and brooks.
 
 ### Summer /
 
-### Summer / 
+### Summer / 夏
 ===Original===
 
 Summer, sweet Summer, many-fingered Summer!
@@ -8573,7 +8551,7 @@ And all the earth shines like a silver cup!
 
 夏天，甜美的夏天，多指的夏天！
 我们非常爱你，理所当然：
-今天是这一年果核——
+今天是这一年的果核——
 万岁！你是一位受欢迎的来客！
 如果每只昆虫都是仙子的鼓手，
 而我是吹笛人，能灵巧地吹奏，
@@ -8590,7 +8568,7 @@ And all the earth shines like a silver cup!
 
 ### On a Midge /
 
-### On a Midge / 
+### On a Midge / 咏蠓虫
 ===Original===
 
 Whence do ye come, ye creatures? Each of you
@@ -8629,7 +8607,7 @@ Hark to the buz a moment, my good sirs!
 
 ### Steadfast /
 
-### Steadfast / 
+### Steadfast / 坚定
 ===Original===
 
 Here stands a giant stone from whose far top
@@ -8657,8 +8635,7 @@ Waving serenely from a sunlit crack!
 不停地降下去！我又把眼睛
 举向你，黑色的岩石；穿过雾霭，
 我一见你那根支柱
-在摇荡的云骸间严峻而稳定地发亮，
-力量就回来了。
+在摇荡的云骸间严峻而稳定地发亮，力量就回来了。
 真的，你的力量是人的，像我一样，
 你背上驮着雷霆的重载！
 而且看，你黑色的脸上一丝微笑——
@@ -8669,7 +8646,7 @@ Waving serenely from a sunlit crack!
 
 ### Provision /
 
-### Provision / 
+### Provision / 预备
 ===Original===
 
 Above my head the great pine-branches tower;
@@ -8708,7 +8685,7 @@ If evermore I keep not watch and ward.
 
 ### First Sight of the Sea /
 
-### First Sight of the Sea / 
+### First Sight of the Sea / 初见大海
 ===Original===
 
 I do remember how, when very young,
@@ -8747,7 +8724,7 @@ When I look seaward through the quiet skies.
 
 ### On the Source of the Arve /
 
-### On the Source of the Arve / 
+### On the Source of the Arve / 咏阿尔沃河源头
 ===Original===
 
 Hears’t thou the dash of water, loud and hoarse,
@@ -8786,7 +8763,7 @@ Against the glittering rocks!﻿—oh, haste, and fly!
 
 ### Confidence /
 
-### Confidence / 
+### Confidence / 信赖
 ===Original===
 
 Lie down upon the ground, thou hopeless one!
@@ -8825,7 +8802,7 @@ Though cloudy tempests beat upon her breast.
 
 ### Fate /
 
-### Fate / 
+### Fate / 命运
 ===Original===
 
 Oft, as I rest in quiet peace, am I
@@ -8864,7 +8841,7 @@ As if we were all huddled in one doom!
 
 ### Unrest /
 
-### Unrest / 
+### Unrest / 不安
 ===Original===
 
 Comes there, O Earth, no breathing time for thee,
@@ -8903,7 +8880,7 @@ Of infant generations rising too!
 
 ### My Two Geniuses /
 
-### My Two Geniuses / 
+### My Two Geniuses / 我的两位守护灵
 ===Original===
 
 I
@@ -9014,7 +8991,7 @@ III
 
 ### Sudden Calm /
 
-### Sudden Calm / 
+### Sudden Calm / 骤然平静
 ===Original===
 
 There is a bellowing in me, as of might
@@ -9053,7 +9030,7 @@ On, on for ever to eternity!
 
 ### Thou Also /
 
-### Thou Also / 
+### Thou Also / 你亦如此
 ===Original===
 
 Cry out upon the crime, and then let slip
@@ -9086,14 +9063,13 @@ Lie deeper gulfs and blacker crimes than these.
 就睁大无泪的眼，把那些
 谋杀的牢房看个遍！可是要想——
 你们若不向圣洁屈膝，
-那么在你们里面，也躺着
-比这些更深的深渊、更黑的罪。
+那么在你们里面，也躺着比这些更深的深渊、更黑的罪。
 
 ### The Aurora Borealis / 北极光
 
 ### The Aurora Borealis /
 
-### The Aurora Borealis / 
+### The Aurora Borealis / 北极光
 ===Original===
 
 Now have I grown a sharpness and an edge
@@ -9132,7 +9108,7 @@ My soul is all abroad: I cannot find it here!
 
 ### The Human /
 
-### The Human / 
+### The Human / 人性
 ===Original===
 
 Within each living man there doth reside,
@@ -9171,7 +9147,7 @@ With prayer and love from Faith and Duty flowing!
 
 ### Written on a Stormy Night /
 
-### Written on a Stormy Night / 
+### Written on a Stormy Night / 暴风雨夜作
 ===Original===
 
 O wild and dark! a night hath found me now
@@ -9210,7 +9186,7 @@ Above the sobbing clouds, up through the steady fires!
 
 ### Reverence Waking Hope /
 
-### Reverence Waking Hope / 
+### Reverence Waking Hope / 敬畏唤醒盼望
 ===Original===
 
 A power is on me, and my soul must speak
@@ -9249,7 +9225,7 @@ A look of reverence on thy wrinkled brow.
 
 ### Born of Water /
 
-### Born of Water / 
+### Born of Water / 从水而生
 ===Original===
 
 Methought I stood among the stars alone,
@@ -9288,7 +9264,7 @@ With trees, flowers, boats upon the bounding wave!
 
 ### To a Thunder-Cloud /
 
-### To a Thunder-Cloud / 
+### To a Thunder-Cloud / 致雷云
 ===Original===
 
 Oh, melancholy fragment of the night
@@ -9313,23 +9289,21 @@ To sparkle on us as our footsteps pass!
 你本该等到白日完了，
 与同族的幽暗一起筑你的殿，
 崇高地在光的废墟中间！
-可你竟这样，在我们还没怎么
-开始寻找影子之前，就用
+可你竟这样，在我们还没开始寻找影子之前，就用
 可畏的手，把我们一份份荣耀
 塑进明亮里！然而我们仍可
 从你胸中咒出一课，从你
 雷的褶层里咒出隐秘的智慧：
 有一阵风要从西边来，
 要把你摇摇欲坠的幽暗之垛
-撕裂，把你抛成一路的残骸
-撒在草上，随着我们经过的脚步，
+撕裂，把你抛成一路残骸撒在草上，随着我们经过的脚步，
 在我们身上闪闪发光！
 
 ### Sun and Moon / 太阳与月亮
 
 ### Sun and Moon /
 
-### Sun and Moon / 
+### Sun and Moon / 日与月
 ===Original===
 
 First came the red-eyed sun as I did wake;
@@ -9368,7 +9342,7 @@ Which fed my hope with fear, and made my strength a truth.
 
 ### Doubt Heralding Vision /
 
-### Doubt Heralding Vision / 
+### Doubt Heralding Vision / 疑惑预告异象
 ===Original===
 
 An angel saw me sitting by a brook,
@@ -9407,7 +9381,7 @@ And signalled things I hope to hold although I die!
 
 ### Life of Death? /
 
-### Life of Death? / 
+### Life of Death? / 死中生？
 ===Original===
 
 Is there a secret Joy, that may not weep,
@@ -9446,7 +9420,7 @@ When thou wouldst lift thine eyes to greet the day?
 
 ### Lost and Found /
 
-### Lost and Found / 
+### Lost and Found / 失而复得
 ===Original===
 
 I missed him when the sun began to bend;
@@ -9485,7 +9459,7 @@ A light I knew not till my soul was dark.
 
 ### The Moon /
 
-### The Moon / 
+### The Moon / 月亮
 ===Original===
 
 She comes! again she comes, the bright-eyed moon!
@@ -9524,7 +9498,7 @@ I saw them hanging by thy girdle there!
 
 ### Truth, Not Form! /
 
-### Truth, Not Form! / 
+### Truth, Not Form! / 重真理，不重形式！
 ===Original===
 
 I came upon a fountain on my way
@@ -9563,7 +9537,7 @@ And so I journeyed on most pleasantly.
 
 ### God in Growth /
 
-### God in Growth / 
+### God in Growth / 生长中的神
 ===Original===
 
 I said, I will arise and work some thing,
@@ -9602,7 +9576,7 @@ Who cometh up in haste to make his glory new.”
 
 ### In a Churchyard /
 
-### In a Churchyard / 
+### In a Churchyard / 在教堂墓地
 ===Original===
 
 There may be seeming calm above, but no!﻿—
@@ -9641,7 +9615,7 @@ Comes there no rushing sound: these do not trample!
 
 ### Power /
 
-### Power / 
+### Power / 能力
 ===Original===
 
 Power that is not of God, however great,
@@ -9680,7 +9654,7 @@ Only through reverence and humility!
 
 ### Death /
 
-### Death / 
+### Death / 死
 ===Original===
 
 *Yes, There Is One Who Makes Us All Lay Down*
@@ -9723,7 +9697,7 @@ But he sees all and lets not any slip.
 
 ### That Holy Thing /
 
-### That Holy Thing / 
+### That Holy Thing / 那圣洁的婴孩
 ===Original===
 
 They all were looking for a king
@@ -9762,7 +9736,7 @@ Yea, every bygone prayer!
 
 ### What Man Is There of You? /
 
-### What Man Is There of You? / 
+### What Man Is There of You? / 你们中间有谁？
 ===Original===
 
 The homely words how often read!
@@ -9811,7 +9785,7 @@ Would give his son a stone?
 
 ### Bell Upon Organ /
 
-### Bell Upon Organ / 
+### Bell Upon Organ / 钟论管风琴
 ===Original===
 
 It’s all very well,
@@ -9859,7 +9833,8 @@ I chose to be made in one perfect piece!
 
 可是在我的小室里，
 在紧挨着天空的隔壁，
-钟说，我住得
+钟说，
+我住得
 很高；
 而且带着荣耀的摆动，
 我来回地荡；
@@ -9881,7 +9856,7 @@ I chose to be made in one perfect piece!
 
 ### O Wind of God /
 
-### O Wind of God / 
+### O Wind of God / 哦，神的风
 ===Original===
 
 O wind of God, that blowest in the mind,
@@ -9916,13 +9891,13 @@ Breathe cold, O wind of God, and kill my cankerworms.
 让花合上所有的眼，不再被看见：
 一切曾活过的都活在你里面！
 吹，用冰凉的风暴充满我上层的空气；
-神的风啊，吹出寒冷，杀死我的蠧虫。
+神的风啊，吹出寒冷，杀死我的蠹虫。
 
 ### Shall the Dead Praise Thee? / 死人岂能赞美你？
 
 ### Shall the Dead Praise Thee? /
 
-### Shall the Dead Praise Thee? / 
+### Shall the Dead Praise Thee? / 死人岂能赞美你？
 ===Original===
 
 I cannot praise thee. By his instrument
@@ -10001,7 +9976,7 @@ Thy windows with a storm of jubilant praise.
 
 ### One with Nature /
 
-### One with Nature / 
+### One with Nature / 与自然合一
 ===Original===
 
 I have a fellowship with every shade
@@ -10040,7 +10015,7 @@ Peaceful as God, and full of majesty.
 
 ### A Year Song /
 
-### A Year Song / 
+### A Year Song / 岁歌
 ===Original===
 
 Sighing above,
@@ -10137,7 +10112,7 @@ Thy dead will comfort thee.
 
 ### Song /
 
-### Song / 
+### Song / 歌
 ===Original===
 
 *Why Do the Houses Stand*
@@ -10182,7 +10157,7 @@ For the builders are not gone.
 
 ### For Where Your Treasure Is, There Will Your Heart Be Also /
 
-### For Where Your Treasure Is, There Will Your Heart Be Also / 
+### For Where Your Treasure Is, There Will Your Heart Be Also / 因为你的财宝在哪里，你的心也在那里
 ===Original===
 
 The miser lay on his lonely bed;
@@ -10248,9 +10223,9 @@ But a heart all eaten away?
 只是我要我的心回到胸膛；
 我要去把它从箱子里取出来！」
 穿过黑暗，一道更黑的影跳起，
-说：「地狱是虚构的火焰！」
+说：「阴间是虚构的火焰！」
 
-他掀开盖子。哦，地狱自己的夜！
+他掀开盖子。哦，阴间自己的夜！
 他的鬼眼看不见金子！——
 空空如也，扫得干干净净！没有一丝光！
 他的手伸进去，箱子却是空底！
@@ -10278,8 +10253,7 @@ But a heart all eaten away?
 也不理会那颗离开他胸膛的心，
 它正是那冰冷一堆的无血之核。
 
-那么，坐在教堂底下整天
-数着鬼币的老鬼，
+那么，坐在教堂底下整天数着鬼币的老鬼，
 与那个以低伏的灵
 紧抓住永远不能属他之物的人，
 究竟差在哪里？
@@ -10290,7 +10264,7 @@ But a heart all eaten away?
 
 ### The Asthmatic Man to the Satan That Binds Him /
 
-### The Asthmatic Man to the Satan That Binds Him / 
+### The Asthmatic Man to the Satan That Binds Him / 气喘者致捆绑他的撒但
 ===Original===
 
 Satan, avaunt!
@@ -10397,7 +10371,7 @@ By making me a man.
 
 ### Song-Sermon /
 
-### Song-Sermon / 
+### Song-Sermon / 歌道
 ===Original===
 
 *Lord, What Is Man*
@@ -10428,7 +10402,7 @@ That thou art mindful of him!
 
 ### Shadows /
 
-### Shadows / 
+### Shadows / 影子
 ===Original===
 
 All things are shadows of thee, Lord;
@@ -10487,7 +10461,7 @@ My darkness, light delayed!
 
 ### A Winter Prayer /
 
-### A Winter Prayer / 
+### A Winter Prayer / 冬日祷告
 ===Original===
 
 Come through the gloom of clouded skies,
@@ -10546,7 +10520,7 @@ And name the names of those I love!
 
 ### Song of a Poor Pilgrim /
 
-### Song of a Poor Pilgrim / 
+### Song of a Poor Pilgrim / 贫穷朝圣者之歌
 ===Original===
 
 Roses all the rosy way!
@@ -10625,7 +10599,7 @@ Surging, rosing from the east!
 
 ### An Evening Prayer /
 
-### An Evening Prayer / 
+### An Evening Prayer / 晚祷
 ===Original===
 
 I am a bubble
@@ -10674,7 +10648,7 @@ But I shall sleep at length!
 
 ### Song-Sermon /
 
-### Song-Sermon / 
+### Song-Sermon / 歌道
 ===Original===
 
 *Mercy to Thee, O Lord, Belongs*
@@ -10705,7 +10679,7 @@ For as his work thou giv’st the man.
 
 ### A Dream-Song /
 
-### A Dream-Song / 
+### A Dream-Song / 梦歌
 ===Original===
 
 The stars are spinning their threads,
@@ -10754,7 +10728,7 @@ And the something that nobody knows!
 
 ### Christmas, 1880 /
 
-### Christmas, 1880 / 
+### Christmas, 1880 / 1880年圣诞
 ===Original===
 
 Great-hearted child, thy very being The Son,
@@ -10813,7 +10787,7 @@ With all his being’s being, even as thou!
 但你急忙说，仿佛气息将尽，
 在你的灵过去之前喊出「父」，
 耗尽在成全任何誓愿之外，
-只行那比你的更大者的旨意。
+只行那比你更大者的旨意。
 
 为叫我们认识他，你来过、活过；
 为叫我们寻见他，你来过、死过；
@@ -10843,7 +10817,7 @@ With all his being’s being, even as thou!
 
 ### Rondel /
 
-### Rondel / 
+### Rondel / 回旋诗
 ===Original===
 
 *I Do Not Know Thy Final Will*
@@ -10888,7 +10862,7 @@ Godwise too good for me to know!
 
 ### The Sparrow /
 
-### The Sparrow / 
+### The Sparrow / 麻雀
 ===Original===
 
 O Lord, I cannot but believe
@@ -10957,7 +10931,7 @@ He may with a trumpet-throat awake, and a trumpet-song to swell it!
 
 ### December 23, 1879 /
 
-### December 23, 1879 / 
+### December 23, 1879 / 1879年12月23日
 ===Original===
 
 I
@@ -11022,8 +10996,10 @@ heeds.
 I
 
 一千座诗的房屋在我四周各处站立；
-它们充满大地、充满我的思想，它们在空气里、也在空气上；
-但今夜它们关了门，关上了明亮美好的窗，
+它们充满大地、充满我的思想，它们在空气里、也在
+空气上；
+但今夜它们关了门，关上了明亮美好的
+窗，
 我被撇在一个荒漠的世界，带着一阵仿佛忧愁的疼。
 
 II
@@ -11035,8 +11011,9 @@ II
 
 III
 
-我要坐下，酸痛又疲倦，坐在这门与窗
-永不开启的中间——它看上去仿佛真理自己在打盹；
+我要坐下，酸痛又疲倦，坐在这
+永不开启的
+门与窗之间——它看上去仿佛真理自己在打盹；
 我要坐下，给自己搭一顶帐，叫它作诗或叫它作散文，
 用我伸手可及的一切，用我这穷人可支配的东西！
 
@@ -11059,21 +11036,25 @@ VI
 
 可我想起一样更好的！——更好，是的，最好的！
 「我正躺卧，一件无声无羽的东西，在神自己完全的巢里；
-声音和歌在我里面生长，慢慢抬起我的胸膛；
-他宽阔的夜翅合拢在我四围，因为他的太阳已落在西方！」
+声音和歌在我里面生长，慢慢抬起我的
+胸膛；
+他宽阔的夜翅合拢在我四围，因为他的太阳已落在
+西方！」
 
 VII
 
 门和窗、帐棚和寿衣、冬天、蛋和种子，
 你们都要被打开、被打破、被撕开；你们只是为我的需要服务！
-一切可爱的事物都串在父的旨意上，像一串珠子，
-给那听从父旨意的顺命孩子，好让他心得着它们。
+一切可爱的事物都串在父的旨意上，像一串
+珠子，
+给那听从父旨意的顺命孩子，好让他心得着
+它们。
 
 ### Song-Prayer / 歌之祷告
 
 ### Song-Prayer /
 
-### Song-Prayer / 
+### Song-Prayer / 歌祷
 ===Original===
 
 *After King David*
@@ -11104,7 +11085,7 @@ With the seeing of thy face.
 
 ### December 27, 1879 /
 
-### December 27, 1879 / 
+### December 27, 1879 / 1879年12月27日
 ===Original===
 
 Every time would have its song
@@ -11253,7 +11234,7 @@ Every month in the year!
 
 ### Sunday, December 28, 1879 /
 
-### Sunday, December 28, 1879 / 
+### Sunday, December 28, 1879 / 1879年12月28日星期日
 ===Original===
 
 A dim, vague shrinking haunts my soul,
@@ -11492,7 +11473,7 @@ Into creation’s sea!
 
 ### Song-Sermon / 歌之讲道
 
-### Song-Sermon / 
+### Song-Sermon / 歌道
 ===Original===
 
 *In His Arms Thy Silly Lamb*
@@ -11521,7 +11502,7 @@ See him gather to his breast!
 
 ### The Donkey in the Cart to the Horse in the Carriage / 车里的驴对车上的马
 
-### The Donkey in the Cart to the Horse in the Carriage / 
+### The Donkey in the Cart to the Horse in the Carriage / 大车里的驴对马车里的马说
 ===Original===
 
 I
@@ -11714,7 +11695,7 @@ XIII
 
 ### Room to Roam / 游走之地
 
-### Room to Roam / 
+### Room to Roam / 游荡的空间
 ===Original===
 
 Strait is the path? He means we must not roam?
@@ -11727,18 +11708,17 @@ Yes; but the strait path leads into a boundless home.
 
 ### Cottage Songs / 农舍之歌
 
-### Cottage Songs / 
+### Cottage Songs / 农舍之歌
 ===Original===
 
 
 
 ===Chinese===
 
-农舍之歌
 
 ## By the Cradle / 在摇篮旁
 
-## By the Cradle / 
+## By the Cradle / 摇篮旁
 ===Original===
 
 Close her eyes: she must not peep!
@@ -11795,7 +11775,7 @@ God is round us like the wind.
 
 ## Sweeping the Floor / 扫地
 
-## Sweeping the Floor / 
+## Sweeping the Floor / 扫地板
 ===Original===
 
 Sweep and sweep and sweep the floor,
@@ -11842,7 +11822,7 @@ Right before the sweeping broom!
 
 ## Washing the Clothes / 洗衣
 
-## Washing the Clothes / 
+## Washing the Clothes / 洗衣裳
 ===Original===
 
 This is the way we wash the clo’es
@@ -11889,7 +11869,7 @@ For the Sunday, folded neat!
 
 ## Drawing Water / 汲水
 
-## Drawing Water / 
+## Drawing Water / 打水
 ===Original===
 
 Dark, as if it would not tell,
@@ -11986,7 +11966,7 @@ Rise in mine straight from his heart.
 
 ## Cleaning the Windows / 擦窗
 
-## Cleaning the Windows / 
+## Cleaning the Windows / 擦窗子
 ===Original===
 
 Wash the window; rub it dry;
@@ -12073,7 +12053,7 @@ That no moth corrupt my heart.
 
 ### The Wind and the Moon / 风与月亮
 
-### The Wind and the Moon / 
+### The Wind and the Moon / 风与月亮
 ===Original===
 
 Said the Wind to the Moon, “I will blow you out!
@@ -12158,7 +12138,7 @@ She never had heard the great Wind blare.
 风对月亮说：「我要把你吹灭！
 你瞪
 在空中
-仿佛喊着「当心」，
+仿佛喊着『当心』，
 总盯着我的一举一动：
 我恨被盯着；我要把你吹灭！」
 
@@ -12234,7 +12214,7 @@ She never had heard the great Wind blare.
 
 ### The Foolish Harebell / 愚蠢的风铃草
 
-### The Foolish Harebell / 
+### The Foolish Harebell / 愚蠢的风铃草
 ===Original===
 
 A harebell hung her wilful head:
@@ -12355,7 +12335,7 @@ She’ll be simple and sweet! But I fear, I fear!
 
 ### Song / 歌
 
-### Song / 
+### Song / 歌
 ===Original===
 
 *I Was Very Cold*
@@ -12396,7 +12376,7 @@ Daisies and white clover!
 太阳照出他全部的金，
 可我很冷——
 唉，我们老了，
-爱与和我一起！
+爱与我一起！
 哦，我真冷，
 在夏天的天气里！
 
@@ -12420,7 +12400,7 @@ Daisies and white clover!
 
 ### An Improvisation / 即兴
 
-### An Improvisation / 
+### An Improvisation / 即兴曲
 ===Original===
 
 The stars cleave the sky.
@@ -12457,7 +12437,7 @@ Of eternity!
 
 大地交出她的树，
 给圣洁的空气；
-它们活在上风里；
+它们活在微风里；
 它们是祷告的圣徒！
 
 夏夜，从神而来的，
@@ -12467,7 +12447,7 @@ Of eternity!
 
 ### Equity / 公道
 
-### Equity / 
+### Equity / 公义
 ===Original===
 
 No bird can sing in tune but that the Lord
@@ -12506,7 +12486,7 @@ Sits throned in equity above the heaven.
 
 ### The Consoler / 安慰者
 
-### The Consoler / 
+### The Consoler / 安慰者
 ===Original===
 
 *On an Engraving of Scheffer’s Christus Consolator*
@@ -12619,7 +12599,7 @@ III
 
 ### To —﻿—﻿— / 致———
 
-### To —﻿—﻿— / 
+### To —﻿—﻿— / 致———
 ===Original===
 
 I cannot write old verses here,
@@ -12676,7 +12656,7 @@ And find them on the hills.
 
 ### To a Sister / 致一位姐妹
 
-### To a Sister / 
+### To a Sister / 致一位姐妹
 ===Original===
 
 A fresh young voice that sings to me
@@ -12743,7 +12723,7 @@ So live and grow, dear voice.
 
 ### Contrition / 悔罪
 
-### Contrition / 
+### Contrition / 痛悔
 ===Original===
 
 Out of the gulf into the glory,
@@ -12808,19 +12788,19 @@ In the dust of thy glory I nestle.
 帮它痛到所需要的程度；
 是你在洁净我、修补我、重造我吗，
 亲爱的陶匠之手，这样温柔细心？
-我厌透了我的过去，为我自己的疼——
+我厌透了我的过去，为我自己而疼——
 继续造吧，亲爱的手，继续你们的制作。
 
 我曾为你器皿的形自负，
 为自己骄傲，忘了我的赐予者；
 我在尘土里开始安卧，
 不给你斟酒，却深饮了羞辱！
-主啊，你打碎了你破碎的器皿，又修补它！
+主啊，你打碎了，你又修补你的器皿！
 我在你荣耀的尘土里安卧。
 
 ### The Shortest and Sweetest of Songs / 最短最甜的歌
 
-### The Shortest and Sweetest of Songs / 
+### The Shortest and Sweetest of Songs / 最短最甜的歌
 ===Original===
 
 Come

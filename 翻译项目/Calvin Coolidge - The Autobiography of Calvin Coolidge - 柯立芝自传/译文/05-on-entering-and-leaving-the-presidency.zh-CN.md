@@ -198,7 +198,8 @@ Wealth comes from industry and from the hard experience of human toil. To dissip
 When I became President it was perfectly apparent that the key by which the way could be opened to national progress was constructive economy. Only by the use of that policy could the high rates of taxation, which were retarding our development and prosperity, be diminished, and the enormous burden of our public debt be reduced.
 
 ===Chinese===
-我个人经商务的阅历，不过是一个乡间律师所能有的那一点。
+
+我个人在商务上的阅历，不过是一个乡间律师所能有的那一点。
 
 我主理公务的历练却相当广泛。任市长时，我执掌北安普顿市的财政；任副州长时，我担任州长委员会（Governor's Council）财政委员会主席，全州每一分钱的开支，都须先经该会核准，方能支取；任州长时，拨款与支出，两副担子都落在我肩上。
 

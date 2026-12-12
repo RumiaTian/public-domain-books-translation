@@ -108,6 +108,7 @@ A great many voices came from below stairs. He could not leave Valentine to batt
 “Yes, do. I’m very tired.”
 
 ===Chinese===
+
 皇家统计部会把他调走的。所有政府各部——人员自然全是没上过阵的——都巴不得把打过仗的人调给随便哪个别的老衙门。
 
 楼下传来好多人声。他不能丢下瓦伦丁独自去对付一大群嗓门。他说：
@@ -115,8 +116,6 @@ A great many voices came from below stairs. He could not leave Valentine to batt
 「我得走了！」万诺普太太的声音答道：
 
 「去吧。我很累了。」
-
----
 
 ===Original===
 He came mooning slowly down the stairs. He smiled. He exclaimed:
@@ -164,11 +163,12 @@ He said:
 “Who have you got in the dining-room? It used to be the dining-room!”
 
 ===Chinese===
+
 她知道他想要说：「我把你拥在怀中。我的唇贴着你的额头。你的乳正被我的胸膛硌得生疼！」
 
 他说：
 
-「餐厅里那几位是谁？那儿从前是餐厅！」
+「餐厅里是谁？那儿从前是餐厅！」
 
 ===Original===
 Dreadful fear went through her. She said:
@@ -212,13 +212,12 @@ Mckechnie took her hand:
 “You’ll have to have a shave before you come out with us!” Tietjens said.
 
 ===Chinese===
+
 麦克凯克尼握住她的手：
 
 「你要真是这么了不得的拉丁文大家，那可太不公平了……」他嘟囔着。
 
 「跟我们一起出门之前，你得先刮个脸！」蒂金斯说。
-
----
 
 ===Original===
 They three went up the stairs together, but they two were alone. They were going on their honeymoon journey.… The bride’s going away!… She ought not to think such things. It was perhaps blasphemy. You go away in a neatly shining coupé with cockaded footmen!
@@ -342,9 +341,10 @@ He said:
 “Hullo, Aranjuez! Better?”
 
 ===Chinese===
+
 她感到……左边空落落的，像缺了什么。果然，蒂金斯不在了。他带麦克凯克尼刮脸去了。戴单片眼镜那位挑剔地环顾这间喊声震天的屋子。他盯住她，朝她直压过来。他叉开两腿，居高临下站在她面前。他说：
 
-「喂！谁想得到会在这儿见着*你*？普林塞普家见过你。德国佬的朋友的朋友，是不是？」
+「喂！谁想得到会在这儿见着*你*？普林塞普家见过你。德国佬的好朋友，是不是？」
 
 他说：
 
@@ -372,11 +372,12 @@ He said:
 “Know Groby?” He squinted through his glasses round the room. “Looks like a mess this… Only needs the *Vie Parisienne* and the *Pink Un*.… Suppose he has moved his stuff to Groby. He’ll be going to live at Groby, now. The war’s over!”
 
 ===Chinese===
+
 「他们说你在替蒂金斯当家待客！谁想得到？你一个亲德派，他却是个铁杆托利。格罗比庄主等等一应俱全，嗯哼？」
 
 他说：
 
-「知道格罗比吗？」他眯着眼从镜片后扫视这间屋子。「这地方像遭了洗劫……只差一份《巴黎生活》（Vie Parisienne）和一份《粉红报》（the Pink Un）了……估摸着他把家什都搬去格罗比了。这下他要住回格罗比去喽。仗打完了嘛！」
+「知道格罗比吗？」他眯着眼从镜片后扫视这间屋子。「这地方活像个军官食堂……只差一份《巴黎生活》（Vie Parisienne）和一份《粉红报》（the Pink Un）了……估摸着他把家什都搬去格罗比了。这下他要住回格罗比去喽。仗打完了嘛！」
 
 ===Original===
 He said:
@@ -432,11 +433,12 @@ They were going round them: yelling in unison:
  That’s the word that’s the word; Over here.…”
 
 ===Chinese===
-> 「在这儿！嘭嘭！在这儿！嘭嘭！」
+
+> 「在这儿！嘭嘭！在这儿！嘭嘭！
  
 
 
- 就是这个词儿这个词儿；在这儿打……
+ 就是这个词儿这个词儿；在这儿打……」
 
 ===Original===
 At least they weren’t over there! They were prancing. The whole world round them was yelling and prancing round. They were the centre of unending roaring circles. The man with the eyeglass had stuck a half-crown in his other eye. He was well-meaning. A brother. She had a brother with the V.C. All in the family.
@@ -452,6 +454,7 @@ On an elephant. A dear, meal-sack elephant. She was setting out on.…
 **Paris**, 21st, July 1926
 
 ===Chinese===
+
 至少他们不用到「那边」去了！他们在欢腾地蹦跳。他们四周，整个世界嚎叫着、欢腾着团团打转。他们是那永不停歇的咆哮圈层的圆心。戴单片眼镜那位往另一只眼窝里扣了半克朗硬币。他是一片好意。一位老大哥。她有位得过 V.C. 的老大哥。全在一家人的份上。
 
 蒂金斯从腰部伸出两手。不可思议。他的右手在她背后，左手握在她的右手里。她害怕。她惊异。你几时见过！他在缓缓摇曳。大象！他们在跳舞！阿兰胡埃斯吊在高个子女人身上，像个孩子扒着电线杆。那位扬言捞着一小团绒毛的军官……嗐，还真捞着了！他跑出去把它领了进来。它戴一双白棉手套、一顶碎花帽。它说：「哎哟！行啦！」……有个家伙生了一副顶美的嗓子。他领唱：比留声机还强。还强……
@@ -460,6 +463,6 @@ On an elephant. A dear, meal-sack elephant. She was setting out on.…
 
 骑在大象上。一头可爱的、面粉口袋似的大象。她正要出发去……
 
-**土伦（Toulon）**，9th January, 1926
+**土伦（Toulon）**，1926 年 1 月 9 日
 
-**巴黎（Paris）**，21st, July 1926
+**巴黎（Paris）**，1926 年 7 月 21 日

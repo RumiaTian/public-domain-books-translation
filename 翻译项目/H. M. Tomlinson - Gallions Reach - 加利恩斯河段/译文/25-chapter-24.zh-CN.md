@@ -12,7 +12,8 @@ Apparently his thought had been heard, for a genie in a blue tunic approached hi
 What at once was seen there, and nothing else, was a bowl of pale jade that appeared to give the silence a faint light, as though it were a lamp. It was honourably isolated and elevated, as though it were the significance of a poet. It was then that Colet noticed that the backs of his hands were not only moist with sweat, but a little hairy. He did not care to approach that luminous fragility; he looked about and saw by his side some shelves of books. They were as unusual as the bowl; perhaps they were even stranger, in that place. They were of European mathematics, philosophy, and theology, and though a chance collection of books on such subjects is placed, usually, where it will not be in the way, the names on the backs of those volumes betrayed a knowledge of the latest mental enterprises of the Occident which shook Colet’s confidence in the range of his own reading.
 
 ===Chinese===
-要找一位阿洛伊（Ah Loi）先生，到头来竟毫不费力。旅馆的人知道他。连人力车夫，被一问，也做出几乎叫人满意的了然神色。科利特疑心地打量他，心里揣摩：这是不是昨夜那位精灵，还在近旁流连，指望妖法再有长进。可这是他到马来亚（Malaya）的第一个早晨，槟城（Penang）之美，压倒了一切凡人的伎俩。它明净得仿佛这就是大地开天辟地最初的日光。清晨固然有一轮太阳以洪荒之力烘晒，但空气含着香气，而且闪闪发亮。他想，他们与苏门答腊（Sumatra）岛之间的那片蓝宝石色，终究比马可·波罗（Marco Polo）和古代航海家们的传说还要年轻。一艘中国帆船悬在那片蓝色里，是头一个来探这蓝色的。乘车穿过集市、再掠过更远处的灌木林时，他欢欣地自信：任何中国人的伎俩，他都应付得了。
+
+要找一位阿洛伊先生，到头来竟毫不费力。旅馆的人知道他。连人力车夫，被一问，也做出几乎叫人满意的了然神色。科利特疑心地打量他，心里揣摩：这是不是昨夜那位精灵，还在近旁流连，指望妖法再有长进。可这是他到马来亚（Malaya）的第一个早晨，槟城（Penang）之美，压倒了一切凡人的伎俩。它明净得仿佛这就是大地开天辟地最初的日光。清晨固然有一轮太阳以洪荒之力烘晒，但空气含着香气，而且闪闪发亮。他想，他们与苏门答腊（Sumatra）岛之间的那片蓝宝石色，终究比马可·波罗（Marco Polo）和古代航海家们的传说还要年轻。一艘中国帆船悬在那片蓝色里，是头一个来探这蓝色的。乘车穿过集市、再掠过更远处的灌木林时，他欢欣地自信：任何中国人的伎俩，他都应付得了。
 
 这一回，他的车夫认得路，转进一道大门，门旁蹲着一对瓷兽，不是龙，也不该是狗。园子后面是一座挺大的粉红色宅子，颇像一座庙。
 

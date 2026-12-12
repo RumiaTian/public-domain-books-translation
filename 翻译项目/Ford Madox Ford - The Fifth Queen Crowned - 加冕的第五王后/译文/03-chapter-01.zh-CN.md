@@ -1,4 +1,4 @@
-### I
+### I / 第一章
 
 ===Original===
 “The Bishop of Rome—”
@@ -40,15 +40,16 @@ He paused and then struck his hand upon the table: “Cold porridge is thy porti
 A heavy and minatory silence seemed to descend upon him; the Archbishop’s thin hands opened suddenly as if he were letting something fall to the ground. The King scowled heavily, but rather as if he were remembering past heavinesses than for any present griefs.
 
 ===Chinese===
+
 「朕这陛下要汝这大人写信给教皇陛下。」
 
 他沉入一种滞重的漠然，转着眼珠，肿胀的手指在红漆描金的桌面上扑扑轻颤，随后清清楚楚地说：「朕的。汝的。他的。」
 
 每逢这种心境，他说话便带着一种异样的明晰，自他那嘶哑而寻常的快活腔调里升起来，如同某种凶险可怖之物——恰似晴明无风的日子，忽然使你想起那永远潜藏在澄澈海水之下的残忍。
 
-「归恺撒——egomet，朕躬自身——归恺撒之物；归他——就是说，归教皇陛下、我们罗马之主——归上帝之物！至于汝，大主教，朕不知还有什么当归于汝。」
+「归恺撒——egomet，朕躬自身——归恺撒之物；归他——就是说，归教皇陛下、我们罗马之主——归天主之物！至于汝，大主教，朕不知还有什么当归于汝。」
 
-他顿了顿，一掌拍在桌上：「冷粥便是汝的分！冷粥！」他笑道，「常言道：冷粥给魔鬼！汝既非上帝的人，亦非国王的人，朕若不称汝是魔鬼本人的仆役，还能称汝什么？」
+他顿了顿，一掌拍在桌上：「冷粥便是汝的分！冷粥！」他笑道，「常言道：冷粥给魔鬼！汝既非天主的人，亦非国王的人，朕若不称汝是魔鬼本人的仆役，还能称汝什么？」
 
 一阵沉重的、含着威吓的沉默仿佛降落在他身上；大主教瘦削的双手蓦地摊开，仿佛把什么东西撒落地上。国王沉沉地皱起眉，却不像是为了眼前的烦忧，倒像是在追想往昔的重负。
 
@@ -228,9 +229,10 @@ Henry stroked the short hairs of his neck below the square grey beard. He was re
 He had been speaking as if with a malicious glee, for his words seemed to strike, each one, into the face of the pallid figure, darkly standing before him. And he was aware that each word increased the stiff and watchful constraint of the figure that knelt beside the table to write. But suddenly his glee left him; he scowled at the Archbishop as if Cranmer had caused him to sin. He pulled at the collar around his throat.
 
 ===Chinese===
+
 亨利抚着方正灰须之下颈后的短毛。他心中盘算着：过不多久，这城堡里的所有人，再过不多久，这国土上的大多数人，都将知道他要说的话。
 
-「现在写，」他说。「『亨利——托上帝洪恩——信仰的捍卫者——国王、至尊领主。』」他在椅子里挪动了一下身子。
+「现在写，」他说。「『亨利——托天主洪恩——信仰的捍卫者——国王、至尊领主。』」他在椅子里挪动了一下身子。
 
 「把朕的尊称头衔尽数写下：『王领公爵——伯爵——男爵——骑士』——一样也不许漏，朕要显一显朕是何等威赫。」他哼了一声，思量片刻，把头一偏，随即急促地说道——
 
@@ -292,13 +294,12 @@ He rolled his eyes, first to the face of the Archbishop, then to Lascelles—
 Cranmer suddenly stretched out, with a timid pitifulness, his white hands. But, rolling his huge shoulders, like a hastening bear, the King went over the rushes. He pulled the heavy door to with such a vast force that the latch came again out of the hasp, and the door, falling slowly back and quivering as if with passion, showed them his huge legs mounting the little staircase.
 
 ===Chinese===
-「上帝的圣体——好一对雕出来的芜菁！」他说，因为一张脸上唯有惊惶，另一张脸上则什么都没有。他撑住桌子稳住身子，滚动着站了起来。
+
+「天主的圣体——好一对雕出来的芜菁！」他说，因为一张脸上唯有惊惶，另一张脸上则什么都没有。他撑住桌子稳住身子，滚动着站了起来。
 
 「你们想写什么便写什么，」他喊道，「只要合乎这层宗旨就行。要么且慢写——朕自会从楼上的屋子，给你们送一封好得多的信下来。」
 
 克兰默蓦地伸出一双白手，带着怯懦的哀恳。可国王滚动着巨大的双肩，像一头赶路的熊，一路踏过灯芯草去了。他关门用那样一股巨力，门闩又从搭扣里崩脱出来，那扇门缓缓荡回，仿佛激愤难抑似的颤动着，让他们望见他粗大的双腿正登上那道小小的楼梯。
-
----
 
 ===Original===
 A long silence fell in that dim room. The Archbishop’s lips moved silently, the spy’s glance went, level, along his parchment. Suddenly he grinned mirthlessly and as if at a shameless thought.

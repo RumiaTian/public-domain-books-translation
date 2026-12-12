@@ -16,7 +16,7 @@ When the first surprise at the discovery waned, delight took its place. He saw h
 ===Chinese===
 尽管众口一词地持相反意见，世上毕竟极少有人知道爱情究竟是什么。而在知情者中间，肯说出来的更是寥寥。有一位早该被人遗忘的词典编纂家给它下过定义，说它是幻想的交换，是两层表皮的相触。另一位更聪明却少了些警句锋芒的，则宣布它是一种谁也不知道是什么的东西，不知从何处来，也不知怎样收场。但无论怎样去描述它，有一点是确定的：它被大大地高估了。
 在特里斯特雷姆·瓦里克身上，它以最完美的形态显现。用这个最高级，是经过斟酌的。爱情有一百副面孔，一千套衣妆。它可能一见即生——倘若是这样，而它又能持久，那么如巴尔扎克（Balzac）所言，它便是那种名为「第二视觉」的预知的合力。或者，它可能生于两个天性的逐渐交融。它可能生于比邻，生于好奇，生于怜惜，生于憎恨。它可能生于青春期的震颤，生于两性之间的相互吸引；而它又可能生于自然选择，生于那种鉴别力——引着一个男人穿过女人堆成的重重迷宫，走到其中特定的一位跟前，走到那位在他眼中是普天之下独一无二的女人跟前，用镣铐把他锁在她的脚边。倘若特里斯特雷姆·瓦里克不曾遇见拉里坦小姐（Miss Raritan），那么十有八九，他永远不会知道这个词的含义。
-当发现带来的最初惊异渐渐淡去，喜悦便接了它的班。他看见她那双琥珀色的眼睛，回想她穿过房间时腰肢慵懒的摆荡，呼吸她周身散发的健康气息，耳畔还萦绕着她的嗓音。她歌中的《*Non più mesta*》（不再忧伤）几乎像一句许诺，《*O Magali*》（哦，玛加利）则像一份邀约。他回想她唇瓣的动作，随即琢磨起她的名字可能是什么。起初他猜想或许是斯特拉（Stella）；但出于某种只有恋人才懂的玄秘理由，他弃之而取了西拉（Thyra）——这名字让他愉悦了一阵，他高声念着它，直到它响亮得仿佛铸进了贵族的封号。可不久便显出某种缺憾：它听着不那么贴切了，更适合一位蓝眼睛的北欧海盗之女，而不适合像她这样*brune*（深发棕肤）的姑娘。西拉断然配不上她。然而她的名字也可能俗不可耐，比如范妮（Fanny），或者阿格尼丝（Agnes），或者格特鲁德（Gertrude）。但这种可能性他不屑去想。一个女孩受洗的时候，做母亲的选择名字，他对自己说，应当想到将来要念这个名字的恋人。那么她母亲选了什么呢？倘若她选的是温蒂妮（Undine）、甚至伊索尔德（Iseult），那真是深谋远虑；可天下哪有母亲能未卜先知到这个地步呢？
+当发现带来的最初惊异渐渐淡去，喜悦便接了它的班。他看见她那双琥珀色的眼睛，回想她穿过房间时腰肢慵懒的摆荡，呼吸她周身散发的健康气息，耳畔还萦绕着她的嗓音。她歌中的《*Non più mesta*》（不再忧伤）几乎像一句许诺，《*O Magali*》（哦，玛加丽）则像一份邀约。他回想她唇瓣的动作，随即琢磨起她的名字可能是什么。起初他猜想或许是斯特拉（Stella）；但出于某种只有恋人才懂的玄秘理由，他弃之而取了西拉（Thyra）——这名字让他愉悦了一阵，他高声念着它，直到它响亮得仿佛铸进了贵族的封号。可不久便显出某种缺憾：它听着不那么贴切了，更适合一位蓝眼睛的北欧海盗之女，而不适合像她这样*brune*（深发棕肤）的姑娘。西拉断然配不上她。然而她的名字也可能俗不可耐，比如范妮（Fanny），或者阿格尼丝（Agnes），或者格特鲁德（Gertrude）。但这种可能性他不屑去想。一个女孩受洗的时候，做母亲的选择名字，他对自己说，应当想到将来要念这个名字的恋人。那么她母亲选了什么呢？倘若她选的是温蒂妮（Undine）、甚至伊索尔德（Iseult），那真是深谋远虑；可天下哪有母亲能未卜先知到这个地步呢？
 
 ===Original===
 He thought this over awhile and was about to give the query up, when suddenly, without an effort on his part, he was visited by a name that announced her as the perfume announces the rose, a name that pictured and painted her, a name that suited her as did her gown of canary, a name that crowned her beauty and explained the melancholy of her lips. “It is Madeleine,” he said, “it can be nothing else.”
@@ -114,7 +114,7 @@ Miss Raritan threw back her head with a movement indicative of impatience.
 “I didn’t mean to tell you,” he added﻿—“that is, not yet.”
 ===Chinese===
 「是的，我是这样认定的。」
-拉里坦小姐猛地一场头，那动作透着不耐。
+拉里坦小姐猛地一扬头，那动作透着不耐。
 「我本不打算告诉您的，」他补充道——「至少，现在还不。」
 
 ===Original===

@@ -9,9 +9,10 @@ We have now to retrace a short period of our narrative to the night on which Don
 
 He was journeying homewards, full of the contemplation of his wealth﻿—the certainty of having attained complete security against the evils that harass life﻿—and being able to set at defiance all external causes of infelicity. He felt like a man “at ease in his possessions,”﻿—and he felt also a grave and placid satisfaction at the thought of meeting a family who looked up to him with profound respect as the author of their fortunes﻿—of walking in his own house, amid bowing domestics and obsequious relatives, with the same slow authoritative step with which he paced the mart among wealthy merchants, and saw the wealthiest bow as he approached﻿—and when he had passed, point out the man of whose grave salute they were proud, and whisper, That is Aliaga the rich.﻿—So thinking and feeling, as most prosperous men do, with an honest pride in their worldly success﻿—an exaggerated expectation of the homage of society﻿—(which they often find frustrated by its contempt)﻿—and an ultimate reliance on the respect and devotion of their family whom they have enriched, making them ample amends for the slights they may be exposed to where their wealth is unknown, and their newly assumed consequence unappreciated﻿—or if appreciated, not valued:﻿—So thinking and feeling, Don Francisco journeyed homeward.
 ===Chinese===
+
 亡者的灵魂与幻影远远地将我阻隔。
 
-> 荷马
+——荷马
 
 此刻我们须将叙述稍稍倒回一小段时日，回到伊西多拉的父亲唐·弗朗西斯科·迪·阿利亚加「偶遇」（按他自己的说法）那伙人、并与之谈话从而心神深受震动的那个夜晚。
 

@@ -106,7 +106,7 @@ He nodded.
 ===Chinese===
 他点了点头。
 
-「是的，相当熟悉——当然，说的是战前的光景。我从前往那儿有过几位好朋友。」
+「是的，相当熟悉——当然，说的是战前的光景。我从前在那儿有过几位好朋友。」
 
 「我也曾有过。」她说。
 
@@ -138,7 +138,7 @@ The keen-faced clergyman glanced at her quickly, but said nothing. A minute or t
 
 「反正我做得太少。」她说，声音里突然涌起一阵压住的激动。
 
-那位面容精明的教士迅速看了她一眼，却什么也没说。一两分钟后，他宣称自己还有几封信件要过目，随即带着当初上前搭话时那副说干就干的决断气派离了她。他穿过甲板室的门，她瞥见他的头顺着舱梯下去了。她脸上依旧十分平静，可眼睛里似乎含着一丝这样的意味：绅士们这样快就撤下她的身边，这样的情形她可不常见。
+那位面容精明的教士迅速看了她一眼，却什么也没说。一两分钟后，他宣称自己还有几封信件要过目，随即带着当初上前搭话时那副说干就干的决断气派离了她。他穿过甲板室的门，她瞥见他的头顺着舱梯下去了。她脸上依旧十分平静，可眼睛里似乎含着一丝这样的意味：绅士们这样快就离开她身边，这样的情形她可不常见。
 
 ===Original===
 A few minutes later she went down herself to the ladies’ cabin. Coming out, the foot of the companion was immediately opposite, and beyond stretched the saloon. At the far end of this sat the clergyman, and at the sight of him Miss Holland paused for a moment at the foot of the ladder and looked at him with a face that seemed to show both a little amusement and a little wonder. He sat quite by himself, with a bundle of papers on the table at his elbow. One of these was in his hand, and he was reading it with an air of extraordinary concentration. He had carelessly pushed back his black felt hat, and what arrested her was the odd impression this produced. With his hat thus rakishly tilted, all traces of his clerical profession seemed mysteriously to have vanished. The white dog-collar was there all right, but unaided it seemed singularly incapable of making him into a conventional minister. Miss Holland went up on deck rather thoughtfully. The little mail boat was now far out in the midst of a waste of waters. The ill-omened tideway was on its best behaviour; but even so, there was a constant gentle roll as the oily swell swung in from the Atlantic. Ahead, on the starboard bow, loomed the vast island precipices; astern the long Scottish coast faded into haze. One other vessel alone was to be seen﻿—a long, low, black ship with a single spike of a mast and several squat funnels behind it. An eccentric vessel this seemed; for she first meandered towards the mail boat and then meandered away again, with no visible business on the waters.
@@ -238,6 +238,6 @@ The gangway shot aboard, and with a brief handshake the pair parted. A few minut
 
 「我倒要瞅瞅，这两个人打算在那儿站到几时！」这一回他这样说。
 
-峭壁低落下去，豁开一道绿意盈盈的海峡。邮船转进海峡，一路展现出岛内的景色。海峡尽头接着一个安适的小海湾，一座灰色山墙的小镇紧贴着潮水漫淹的边沿，湾当中泊着一群小船。邮船轰隆隆闯进海湾，朝小镇驶去；直到这时，那位得意洋洋的牧师和他美丽的女伴才从船头踱了回来。打趣先生和他的朋友好奇地打量他们俩，却不能不承认，这样一场旷日持久的调情，还很少留下过比这更少的痕迹。两人简直像一对兄妹，神情都那样淡然。
+峭壁低落下去，豁开一道绿意盈盈的海峡。邮船转进海峡，一路展现出岛内的景色。海峡尽头接着一个安适的小海湾，一座灰色山墙的小镇紧贴着潮水漫淹的边沿，湾当中泊着一群小船。邮船轰隆隆闯进海湾，朝小镇驶去；直到这时，那位殷勤的牧师和他美丽的女伴才从船头踱了回来。打趣先生和他的朋友好奇地打量他们俩，却不能不承认，这样一场旷日持久的调情，还很少留下过比这更少的痕迹。两人简直像一对兄妹，神情都那样淡然。
 
 跳板甩搭上船，两人略一握手便分了手。几分钟后，霍兰德小姐受到一位身穿厚重呢大衣的老先生的迎接，而那位牧师则跟着一名搬运工，朝一辆小型旅行马车走去。

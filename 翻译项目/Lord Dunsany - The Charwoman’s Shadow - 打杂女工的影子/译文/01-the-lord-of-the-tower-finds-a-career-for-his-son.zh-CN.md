@@ -24,7 +24,7 @@ His name was Ramon Alonzo Matthew-Mark-Luke-John of the Tower and Rocky Forest. 
 And in such a manner as this spoke the Lord of the Tower and Rocky Forest to his son when they were seated before the logs in the room where the boar-spears hung. “Whether to hunt the boar or the stag be sweeter I know not; methinks the boar, but only the blessed Saints know which is truly the sweeter: and yet there are other considerations besides these, and the world were happier were it not so, yet it is ever thus.” And the boy nodded his head, for he knew what it was of which his father would speak, that it was of lucre, which hath much to do with worldly affairs: the good fathers had warned him of it. And indeed of this very thing his father told.
 
 ===Chinese===
-他名叫拉蒙·阿隆索·马太—马可—路加—约翰（Ramon Alonzo Matthew-Mark-Luke-John），是塔楼与岩林之主（Lord of the Tower and Rocky Forest）。前些日子，他正同妹妹玩球——两人隔着一道幽深的紫杉树篱，把球彼此打来打去；那球四周缀着一圈羽毛，好教它飞得舒缓而端正；紫杉树篱的尽头是一道白色石栏，石栏之外便是荒野的山岩，和森然蹙眉的树林：父亲唤他，他便从醇熟的暮色里走进屋去，央求妹妹稍待；可他同父亲一谈，直谈到天光尽灭，那场球再没有续上。
+他名叫拉蒙·阿隆索·马太—马可—路加—约翰（Ramon Alonzo Matthew-Mark-Luke-John），出自塔楼与岩林之家。前些日子，他正同妹妹玩球——两人隔着一道幽深的紫杉树篱，把球彼此打来打去；那球四周缀着一圈羽毛，好教它飞得舒缓而端正；紫杉树篱的尽头是一道白色石栏，石栏之外便是荒野的山岩，和森然蹙眉的树林：父亲唤他，他便从醇熟的暮色里走进屋去，央求妹妹稍待；可他同父亲一谈，直谈到天光尽灭，那场球再没有续上。
 
 在挂着猎猪矛的那间屋里，塔楼与岩林之主与儿子坐在柴火前，说了下面这样一番话。“猎野猪与猎牡鹿，哪一样更有滋味，我说不上；依我看是野猪，可唯有蒙福的众圣徒才知道哪一样才是真有滋味：然而除此之外还有别的事要计较，这世界若没有那些事本会更安乐，可世事从来如此。”少年点头，他知道父亲要谈的是什么，知道那谈的是钱财——钱财与世间俗务大有干系：高岗上善心的神父们早已就此告诫过他。而父亲要说的，恰恰正是这个。
 

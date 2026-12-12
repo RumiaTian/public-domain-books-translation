@@ -1,4 +1,4 @@
-## II The Two Curates; or, the Burglary Charge / 二　两位副牧师；或曰入室行窃罪
+## II The Two Curates; or, the Burglary Charge / 第二章　两位副牧师；或曰入室行窃罪
 
 ===Original===
 Arthur Inglewood handed the document he had just read to the leaders of the prosecution, who examined it with their heads together. Both the Jew and the American were of sensitive and excitable stocks, and they revealed by the jumpings and bumpings of the black head and the yellow that nothing could be done in the way of denial of the document. The letter from the Warden was as authentic as the letter from the Sub-Warden, however regrettably different in dignity and social tone.
@@ -16,7 +16,7 @@ Arthur Inglewood handed the document he had just read to the leaders of the pros
 “There are promising per‑spectives in hypnotism and dual personality,” said Dr. Cyrus Pym dreamily; “the science of criminology is in its infancy, and﻿—”
 
 ===Chinese===
-「催眠术和双重人格里有很有前·途的透·视图，」赛勒斯·皮姆博士梦呓般地说，「犯罪学这门科学还在襁褓之中，而且——」
+「催眠术和双重人格里大有前·景（per-spectives），」赛勒斯·皮姆博士梦呓般地说，「犯罪学这门科学还在襁褓之中，而且——」
 
 ===Original===
 “Infancy!” cried Moon, jerking his red pencil in the air with a gesture of enlightenment; “why, that explains it!”
@@ -33,7 +33,7 @@ Arthur Inglewood handed the document he had just read to the leaders of the pros
 The little Yankee had slipped to his feet with some return of a cockfighting coolness. “The defence,” he said, “omits a coldly colossal fact. They say we produce none of the actual victims. Wal, here is one victim﻿—England’s celebrated and stricken Warner. I reckon he is pretty well produced. And they suggest that all the outrages were followed by reconciliation. Wal, there’s no flies on England’s Warner; and he isn’t reconciliated much.”
 
 ===Chinese===
-那小个子美国佬已经溜着站了起来，多少找回了一点斗鸡式的冷静。「辩方，」他说，「漏掉了一个冷冰冰的庞然大事实。他们说我们拿不出一个真正的受害人。嗐，这儿就有一个受害人——英格兰那位大名鼎鼎、新遭不幸的华纳。我认为他拿得出手得很。他们又暗示说，每一起暴行之后都 followed by 大和解。嗐，英格兰的华纳身上可落不住苍蝇；要说和解，他没怎么和解。」
+那小个子美国佬已经溜着站了起来，多少找回了一点斗鸡式的冷静。「辩方，」他说，「漏掉了一个冷冰冰的庞然大事实。他们说我们拿不出一个真正的受害人。嗐，这儿就有一个受害人——英格兰那位大名鼎鼎、新遭不幸的华纳。我认为他拿得出手得很。他们又暗示说，每一起暴行之后都接着来一场大和解。嗐，英格兰的华纳可是挑不出毛病的人；要说和解，他可没怎么和解。」
 
 ===Original===
 “My learned friend,” said Moon, getting elaborately to his feet, “must remember that the science of shooting Dr. Warner is in its infancy. Dr. Warner would strike the idlest eye as one specially difficult to startle into any recognition of the glory of God. We admit that our client, in this one instance, failed, and that the operation was not successful. But I am empowered to offer, on behalf of my client, a proposal for operating on Dr. Warner again, at his earliest convenience, and without further fees.”
@@ -87,7 +87,7 @@ There was a cold crash of stillness in the room; and Moon said, “*Pax populi v
 It was about an hour later. Dr. Cyrus Pym had remained for an unprecedented time with his eyes closed and his thumb and finger in the air. It almost seemed as if he had been “struck so,” as the nurses say; and in the deathly silence Michael Moon felt forced to relieve the strain with some remark. For the last half-hour or so the eminent criminologist had been explaining that science took the same view of offences against property as it did of offences against life. “Most murder,” he had said, “is a variation of homicidal mania, and in the same way most theft is a version of kleptomania. I cannot entertain any doubt that my learned friends opposite adequately con‑ceive how this must involve a scheme of punishment more tol’rant and humane than the cruel methods of ancient codes. They will doubtless exhibit consciousness of a chasm so eminently yawning, so thought-arresting, so﻿—” It was here that he paused and indulged in the delicate gesture to which allusion has been made; and Michael could bear it no longer.
 
 ===Chinese===
-约莫一个钟头之后。赛勒斯·皮姆博士闭着眼、拇指和食指悬在半空，保持了空前长久的时间。他几乎像是被「定住了」，正如保姆们说的那样；在这死一般的寂静里，迈克尔·穆恩觉得非得讲句话来松松这口气。前半个钟头左右，这位显赫的犯罪学家一直在解释：科学对侵犯财产之罪的见解，与对侵犯生命之罪相同。「大多数谋杀，」他说过，「是杀人狂的一种变体；同样，大多数偷窃是偷窃狂的一种版本。我毫不怀疑，我对面的博学朋友们充分地领·悟到，这势必牵涉一种比古代法典的残酷手段更为宽·容、更为人道的惩罚方案。他们无疑会对一道如此高高张口、如此令人思索、如此——的鸿沟表露认识」正是在这儿他停了下来，摆出了方才提到的那记精巧手势；迈克尔再也忍不住了。
+约莫一个钟头之后。赛勒斯·皮姆博士闭着眼、拇指和食指悬在半空，保持了空前长久的时间。他几乎像是被「定住了」，正如保姆们说的那样；在这死一般的寂静里，迈克尔·穆恩觉得非得讲句话来松松这口气。前半个钟头左右，这位显赫的犯罪学家一直在解释：科学对侵犯财产之罪的见解，与对侵犯生命之罪相同。「大多数谋杀，」他说过，「是杀人狂的一种变体；同样，大多数偷窃是偷窃狂的一种版本。我毫不怀疑，我对面的博学朋友们充分地领·悟到，这势必牵涉一种比古代法典的残酷手段更为宽·容、更为人道的惩罚方案。他们无疑会对一道如此高高张口、如此令人思索、如此——的鸿沟表露认识。」正是在这儿他停了下来，摆出了方才提到的那记精巧手势；迈克尔再也忍不住了。
 
 ===Original===
 “Yes, yes,” he said impatiently, “we admit the chasm. The old cruel codes accuse a man of theft and send him to prison for ten years. The tolerant and humane ticket accuses him of nothing and sends him to prison forever. We pass the chasm.”
@@ -122,7 +122,7 @@ It was characteristic of the eminent Pym, in one of his trances of verbal fastid
 “It has been maintained by some of our boldest young truth-seekers, that the eye of a burglar beyond the back-garden wall could hardly be caught and hypnotized by a fork that is insulated in a locked box under the butler’s bed. They have thrown down the gauntlet to American science on this point. They declare that diamond links are not left about in conspicuous locations in the haunts of the lower classes, as they were in the great test experiment of Calypso College. We hope this experiment here will be an answer to that young ringing challenge, and will bring the burglar once more into line and union with his fellow criminals.”
 
 ===Chinese===
-「我们一些最大胆的年轻真理追求者已经主张：隔着后花园的墙，一只锁在盒子里、藏在管家床底下的叉子，是很难逮住并催眠一个窃贼的眼睛的。在这一点上，他们已经向美国科学掷下了手套。他们宣称，在下层阶级出没的地带，人们并不把钻石袖扣摆在显眼位置，不像卡吕普索学院（Calypso College）那次伟大的检验实验那样。我们希望此间这桩案子将成为对那声年轻嘹亮的应战书的一个回答，并把窃贼重新带回行列，与他的罪犯同仁们破镜重圆。」
+「我们一些最大胆的年轻真理追求者已经主张：隔着后花园的墙，一只锁在盒子里、藏在管家床底下的叉子，是很难逮住并催眠一个窃贼的眼睛的。在这一点上，他们已经向美国科学掷下了手套。他们宣称，在下层阶级出没的地带，人们并不把钻石袖扣摆在显眼位置，不像卡吕普索学院（Calypso College）那次伟大的检验实验那样。我们希望此间这桩案子将成为对那声年轻嘹亮的应战书的一个回答，并把窃贼重新带回行列，与他的罪犯同侪重新归队合流。」
 
 ===Original===
 Moon, whose face had gone through every phase of black bewilderment for five minutes past, suddenly lifted his hand and struck the table in explosive enlightenment.
@@ -220,7 +220,7 @@ With a slight start, Michael rose to his feet, bowed solemnly, and sat down agai
 
 ===Chinese===
 > 「这些人即便没沉默，至少在珀西先生演讲时还知道鼓掌。他不惜降低身份，拿地租和劳动后备军说了些俏皮话。没收、剥夺、仲裁，还有这类我不肯让它们玷污嘴唇的字眼，频频出现。几个钟头之后，风暴爆发了。我向会众讲话已有一阵子，正指出工人阶级不知节俭、晚祷出勤不足、怠慢丰收感恩节，还有许多别的只要照办就能大大改善其命运的事。我想正是这个时候，一次非同寻常的打断发生了。一个大得出奇、精壮有力的汉子，半张脸糊着白灰泥，从会场中间站起来，用（公牛似的吼声般的）大嗓门发表了一番听上去像是外语的高见。我的同事雷蒙德·珀西先生便降低身份，与他对斗起妙语来，而且似乎是赢家。会众一时规矩了些；然而没等我再讲满十二句，冲讲台的暴动就开始了。尤其那个灰泥巨人，朝我们直扑过来，像一头大象摇撼着地面；要不是一个同样高大、衣着却没他那么寒碜的人也跳起来拖住了他，我真不知道会发生什么。这另一个大汉一边把人群往回推，一边朝暴民吼着一篇类似演讲的东西。他说了什么我不知道，反正又吼又推又这么一通胡闹，他把我们从一扇后门弄了出去，那帮可怜虫则顺着另一条过道咆哮而去。
-> 「接下来才是我故事里真正离奇的部分。他把我们弄到外面——一条寒酸的 后院，草皮晒得起了泡，通向一条小巷，巷口一根望之孤零零的路灯柱——这位巨人对我这样说：『您从那儿脱身是万幸，先生；现在您最好跟我来一趟。我要您帮我做一桩社会正义的事，就是咱们方才大伙儿谈的那种。来吧！』说着他猛地转开他那宽大的背影，领我们沿那条精瘦的老巷、那根精瘦的老灯柱走了下去，我们简直不知如何是好，只好跟上。他确实在极困难的处境里帮了我们，而身为绅士，若无重大理由，我不能以怀疑相待这样的恩人。我那位社会主义的同事所见亦然——他（尽管满口仲裁之类的可怕话）也是位绅士。事实上，他出身斯塔福德郡的珀西家，是旧家的一个支脉，生得全族标志性的黑发和苍白清秀的脸。他偏要用黑丝绒或一枚相当招摇的红十字来增添本已出众的仪表，我只能把这归于虚荣心，况且——不过我离题了。
+> 「接下来才是我故事里真正离奇的部分。他把我们弄到外面——一座寒酸的后院，草皮晒得起了泡，通向一条小巷，巷口一根望之孤零零的路灯柱——这位巨人对我这样说：『您从那儿脱身是万幸，先生；现在您最好跟我来一趟。我要您帮我做一桩社会正义的事，就是咱们方才大伙儿谈的那种。来吧！』说着他猛地转开他那宽大的背影，领我们沿那条精瘦的老巷、那根精瘦的老灯柱走了下去，我们简直不知如何是好，只好跟上。他确实在极困难的处境里帮了我们，而身为绅士，若无重大理由，我不能以怀疑相待这样的恩人。我那位社会主义的同事所见亦然——他（尽管满口仲裁之类的可怕话）也是位绅士。事实上，他出身斯塔福德郡的珀西家，是旧家的一个支脉，生得全族标志性的黑发和苍白清秀的脸。他偏要用黑丝绒或一枚相当招摇的红十字来增添本已出众的仪表，我只能把这归于虚荣心，况且——不过我离题了。
 
 ===Original===
 > “A fog was coming up the street, and that last lost lamppost faded behind us in a way that certainly depressed the mind. The large man in front of us looked larger and larger in the haze. He did not turn round, but he said with his huge back to us, ‘All that talking’s no good; we want a little practical Socialism.’
@@ -412,7 +412,7 @@ Dr. Pym rose and planted the points of his fingers on the table, as he did when 
 Mr. Moses Gould once more attempted the arrest of the bus. He was understood to suggest that the reader should shorten the proceedings by leaving out all the adjectives. Mrs. Duke, who had woken up, observed that she was sure it was all very nice, and the decision was duly noted down by Moses with a blue, and by Michael with a red pencil. Inglewood then resumed the reading of the document.
 
 ===Chinese===
-摩西·古尔德先生又一次试图拦截公共汽车。大家听出他的意思是：念信的应该把形容词统统略去，好缩短程序。醒过来的杜克太太表示，她敢说这一切都非常好，这项裁决当场合规地记录在案——摩西用蓝铅笔、迈克尔用红铅笔各记一笔。英格尔伍德随后继续念那份文件。
+摩西·古尔德先生又一次试图叫停这辆车。大家听出他的意思是：念信的应该把形容词统统略去，好缩短程序。醒过来的杜克太太表示，她敢说这一切都非常好，这项裁决当场合规地记录在案——摩西用蓝铅笔、迈克尔用红铅笔各记一笔。英格尔伍德随后继续念那份文件。
 
 ===Original===
 > “Then I read the writing of the smoke. Smoke was like the modern city that makes it; it is not always dull or ugly, but it is always wicked and vain.
@@ -420,7 +420,7 @@ Mr. Moses Gould once more attempted the arrest of the bus. He was understood to 
 
 ===Chinese===
 > 「于是我读起了烟写的字。烟就像造出它的现代城市；它并不总是灰暗或丑陋，但它总是邪恶而虚荣。
-> 「现代英格兰就像一团烟；它载得起万般颜色，却只留下得一块污渍。往天空中倾倒丰盛的垃圾，是我们的软弱，不是我们的力量。这些是我们虚荣的河流，灌进虚空。我们曾接过旋风那神圣的圆环，朝下看它，把它看成了漩涡。然后我们拿它当了污水池。这正好象征我心中的叛乱。只有我们最坏的东西还在升天。只有我们的罪犯还能像天使一样冉冉上升。
+> 「现代英格兰就像一团烟；它载得起万般颜色，却只留得一块污渍。往天空中倾倒丰盛的垃圾，是我们的软弱，不是我们的力量。这些是我们虚荣的河流，灌进虚空。我们曾接过旋风那神圣的圆环，朝下看它，把它看成了漩涡。然后我们拿它当了污水池。这正好象征我心中的叛乱。只有我们最坏的东西还在升天。只有我们的罪犯还能像天使一样冉冉上升。
 
 ===Original===
 > “As my brain was blinded with such emotions, my guide stopped by one of the big chimney-pots that stood at the regular intervals like lampposts along that uplifted and aerial highway. He put his heavy hand upon it, and for the moment I thought he was merely leaning on it, tired with his steep scramble along the terrace. So far as I could guess from the abysses, full of fog on either side, and the veiled lights of red brown and old gold glowing through them now and again, we were on the top of one of those long, consecutive, and genteel rows of houses which are still to be found lifting their heads above poorer districts, the remains of some rage of optimism in earlier speculative builders. Probably enough, they were entirely untenanted, or tenanted only by such small clans of the poor as gather also in the old emptied palaces of Italy. Indeed, some little time later, when the fog had lifted a little, I discovered that we were walking round a semicircle of crescent which fell away below us into one flat square or wide street below another, like a giant stairway, in a manner not unknown in the eccentric building of London, and looking like the last ledges of the land. But a cloud sealed the giant stairway as yet.
@@ -526,7 +526,7 @@ Mr. Moses Gould once more attempted the arrest of the bus. He was understood to 
 > “There was something in him of what the old world called the solemnity of revels﻿—when they spoke of ‘solemnizing’ a mere masquerade or wedding banquet. Nevertheless he was not a mere pagan any more than he was a mere practical joker. His eccentricities sprang from a static fact of faith, in itself mystical, and even childlike and Christian.
 
 ===Chinese===
-> 「家里送他上剑桥，本意是要他走数学与科学的路子，而不是古典或文学。那时学校里的时兴哲学是一种没有星光的虚无主义；这哲学在他身上掀起了一场血肉与精神之间的战争——而这一回，血肉是对的。他的头脑接受了那条黑色教义，他的肉体却起而造反。用他自己的话说，是他的右手教给了他可怕的东西。用剑桥大学当局的话说，不幸的是，这事的表现形式是：他的右手在一 位杰出学人的鼻子底下挥舞一把上了膛的火器，逼得人家翻窗出去，扒住了一截排水管。他干这事，仅仅因为那位可怜的学人在理论上声称过自己宁肯不存在。为了这种毫无学院气的论证方式，他被勒令退学了。他呕吐着，从他手枪底下吓破了胆的悲观主义里呕出来，从此把自己修炼成了生之欢乐的一种狂热信徒。他横切过一切严肃人士的交往圈。他快活，但绝非没心没肺。他的恶作剧比他的俏皮话来得认真。虽然他不算那种主张人生全是啤酒和九柱戏的荒唐乐观主义者，但他确实似乎主张：啤酒和九柱戏是人生最严肃的部分。『还有什么，』他常喊，『比爱与战争更不朽？一切欲望与欢乐的典范——啤酒。一切战斗与征服的典范——九柱戏。』
+> 「家里送他上剑桥，本意是要他走数学与科学的路子，而不是古典或文学。那时学校里的时兴哲学是一种没有星光的虚无主义；这哲学在他身上掀起了一场血肉与精神之间的战争——而这一回，血肉是对的。他的头脑接受了那条黑色教义，他的肉体却起而造反。用他自己的话说，是他的右手教给了他可怕的东西。用剑桥大学当局的话说，不幸的是，这事的表现形式是：他的右手在一位杰出学人的鼻子底下挥舞一把上了膛的火器，逼得人家翻窗出去，扒住了一截排水管。他干这事，仅仅因为那位可怜的学人在理论上声称过自己宁肯不存在。为了这种毫无学院气的论证方式，他被勒令退学了。他呕吐着，从他手枪底下吓破了胆的悲观主义里呕出来，从此把自己修炼成了生之欢乐的一种狂热信徒。他横切过一切严肃人士的交往圈。他快活，但绝非没心没肺。他的恶作剧比他的俏皮话来得认真。虽然他不算那种主张人生全是啤酒和九柱戏的荒唐乐观主义者，但他确实似乎主张：啤酒和九柱戏是人生最严肃的部分。『还有什么，』他常喊，『比爱与战争更不朽？一切欲望与欢乐的典范——啤酒。一切战斗与征服的典范——九柱戏。』
 > 「他身上有那么一点旧世界所谓的狂欢的庄严——那时的人说「使一场化装舞会或喜筵庄严起来」，用的就是这个庄严。然而他既不单单是个异教徒，也不单单是个恶作剧者。他的种种古怪，皆发端于一项静定的信仰事实——这信仰本身是神秘主义的，甚至是孩子气的、基督徒的。
 ===Original===
 > “ ‘I don’t deny,’ he said, ‘that there should be priests to remind men that they will one day die. I only say that at certain strange epochs it is necessary to have another kind of priests, called poets, actually to remind men that they are not dead yet. The intellectuals among whom I moved were not even alive enough to fear death. They hadn’t enough blood in them to be cowards. Until a pistol barrel was poked under their very noses they never even knew they had been born. For ages looking up an eternal perspective it might be true that life is a learning to die. But for these little white rats it was just as true that death was their only chance of learning to live.’
@@ -593,7 +593,7 @@ Finding that this was not well received, he explained further, exuberance deepen
 “Always fun to see a bloke swallow a wasp when ’e’s corfin’ up a fly,” he said pleasantly. “Don’t you see you’ve bunged up old Smith anyhow. If this parson’s tale’s OK﻿—why, Smith is ’ot. ’E’s pretty ’ot. We find him elopin’ with Miss Gray (best respects!) in a cab. Well, what abart this Mrs. Smith the curate talks of, with her blarsted shyness﻿—transmigogrified into a blighted sharpness? Miss Gray ain’t been very sharp, but I reckon she’ll be pretty shy.”
 
 ===Chinese===
-「瞧见一个家伙咳（corfin'）出一只苍蝇、又吞（swallow）进一只黄蜂，从来都是乐事，」他和和气气地说，「你们还看不出吗，这下老史密斯横竖堵死了。要是这位牧师的话作数——嗐，史密斯就发烫（'ot）了。烫得很呐。咱们逮着他跟格雷小姐坐马车私奔来着（谨致敬意！）。那么，副牧师念叨的这位史密斯太太呢？她那股倒霉的腼腆——转世投胎成了晦气的精明？格雷小姐精明得有限，可我估摸着，她要腼腆起来可够瞧的。」
+「瞧见一个家伙咳（corfin'）出一只苍蝇、又吞进一只黄蜂，从来都是乐事，」他和和气气地说，「你们还看不出吗，这下老史密斯横竖堵死了。要是这位牧师的话作数——嗐，史密斯就发烫（'ot）了。烫得很呐。咱们逮着他跟格雷小姐坐马车私奔来着（谨致敬意！）。那么，副牧师念叨的这位史密斯太太呢？她那股倒霉的腼腆——转世投胎成了晦气的精明？格雷小姐精明得有限，可我估摸着，她要腼腆起来可够瞧的。」
 
 ===Original===
 “Don’t be a brute,” growled Michael Moon.

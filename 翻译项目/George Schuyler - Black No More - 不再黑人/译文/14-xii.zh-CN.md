@@ -26,15 +26,15 @@ He wondered how it would all come out. He hated to leave. He had had such a good
 “Aw, cut th’ comedy,” exclaimed Bunny, reddening and turning his head swiftly away.
 
 ===Chinese===
-“全都安排妥了。”邦尼说，在软垫厚实的扶手椅里挪了挪身子。“飞机全准备好了，油箱加得满满的，拉格尔斯（Ruggles）就在机库里守着。钱都在那只小铁皮箱里：全是千元大钞。”
+「全都安排妥了。」邦尼说，在软垫厚实的扶手椅里挪了挪身子。「飞机全准备好了，油箱加得满满的，拉格尔斯（Ruggles）就在机库里守着。钱都在那只小铁皮箱里：全是千元大钞。」
 
-“你会跟我一块儿走的，对吧，邦尼？”马修问，语气近乎哀求。
+「你会跟我一块儿走的，对吧，邦尼？」马修问，语气近乎哀求。
 
-“我才不待在这儿呢！”他的秘书答道。
+「我才不待在这儿呢！」他的秘书答道。
 
-“天哪，邦尼，你可真够朋友！”马修俯过身去，把手搭在胖乎乎的小个子朋友的膝盖上。“你一向是个难得的好伙计。”
+「天哪，邦尼，你可真够朋友！」马修俯过身去，把手搭在胖乎乎的小个子朋友的膝盖上。「你一向是个难得的好伙计。」
 
-“哎呀，快别演苦情戏啦。”邦尼嚷道，脸一红，赶紧把头扭向一边。
+「哎呀，快别演苦情戏啦。」邦尼嚷道，脸一红，赶紧把头扭向一边。
 
 ===Original===
 Suddenly the telephone rang, loud, clear, staccato. Both men sprang for it, eagerly, open-eyed, apprehensive. Matthew was first.
@@ -50,13 +50,13 @@ In the midst of her pain Helen was jubilant. What a present to give her Matthew 
 ===Chinese===
 突然，电话铃响了，响亮、清脆、断断续续。两个人一齐扑上去，急切、瞪圆了眼、心里发虚。马修抢在了前头。
 
-“喂！”他吼道。“什么？……好，我马上上来。”
+「喂！」他吼道。「什么？……好，我马上上来。」
 
-“嗯，事情来了。”他放下听筒，听天由命地宣布。随即又精神一振，夸口道：“是个男孩！”
+「嗯，事情来了。」他放下听筒，听天由命地宣布。随即又精神一振，夸口道：「是个男孩！」
 
 疼痛交加之中，海伦却乐得心花怒放。在他马修平生最大胜利的前夜，送上这样一份礼物，多棒！上帝待她多好，竟这样加倍地降福于她。护士替年轻妈妈拭去眼里喜悦的泪水。
 
-“您可得安安静静的，太太。”她提醒道。
+「您可得安安静静的，太太。」她提醒道。
 
 ===Original===
 Outside in the hall, squirming uneasily on the window seat, was Matthew, his fists clenched, his teeth biting into his thin lower lip. At another window stood Bunny looking vacantly out into the street, feeling useless and out of place in such a situation, and yet convinced that it was his duty to stay here by his best friend during this great crisis.
@@ -84,15 +84,15 @@ Helen’s door opened and the physician came out looking quite grave and concern
 “I’m very sorry to have to tell you, Mr. Fisher, that something terrible has happened. Your son is very, very dark. Either you or Mrs. Fisher must possess some Negro blood. It might be called reversion to type if any such thing had ever been proved. Now I want to know what you want done. If you say so I can get rid of this child and it will save everybody concerned a lot of trouble and disgrace. Nobody except the nurse knows anything about this and she’ll keep her mouth shut for a consideration. Of course, it’s all in the day’s work for me, you know. I’ve had plenty of cases like this in Atlanta, even before the disappearance of the Negroes. Come now, what shall I do?” he wailed.
 
 ===Chinese===
-“好家伙！”邦尼嚷道，抹去额头上的汗。“这地方要再不出点动静，我可要从那扇窗户学布罗迪来个跳楼了（do a Brodie）。”
+「好家伙！」邦尼嚷道，抹去额头上的汗。「这地方要再不出点动静，我可要从那扇窗户学布罗迪来个跳楼了（do a Brodie）。」
 
-“要跳咱俩一块儿跳。”马修说。“我从前竟不知道这些大夫办个事要磨蹭这么久，真见鬼。”
+「要跳咱俩一块儿跳。」马修说。「我从前竟不知道这些大夫办个事要磨蹭这么久，真见鬼。」
 
 海伦的房门开了，大夫走出来，一脸凝重忧色。马修一个箭步扑上去。那人把手指竖在唇边，朝走廊对面的房间示意。马修走了进去。
 
-“怎么样？”马修问，心里发虚。
+「怎么样？」马修问，心里发虚。
 
-“费舍尔（Fisher）先生，很遗憾我不得不告诉您，出了一桩糟糕透顶的事。您的儿子黑得非常、非常厉害。不是您就是费舍尔太太，身上必定带有黑人血统。倘若这种事真被证明过，倒可以管它叫返祖现象。现在我要知道的是，您打算怎么办。只要您一句话，我就能把这孩子处理掉，替有关各方省去许许多多麻烦和耻辱。除了护士，没有旁人知道这件事，只要给点好处，她保管守口如瓶。当然了，您知道，这种事对我来说不过是家常便饭。在亚特兰大，这样的案子我经手过不知多少，还是在黑人集体消失之前呢。行了，您倒说说我该怎么办吧？”他哀声催促。
+「费舍尔（Fisher）先生，很遗憾我不得不告诉您，出了一桩糟糕透顶的事。您的儿子黑得非常、非常厉害。不是您就是费舍尔太太，身上必定带有黑人血统。倘若这种事真被证明过，倒可以管它叫返祖现象。现在我要知道的是，您打算怎么办。只要您一句话，我就能把这孩子处理掉，替有关各方省去许许多多麻烦和耻辱。除了护士，没有旁人知道这件事，只要给点好处，她保管守口如瓶。当然了，您知道，这种事对我来说不过是家常便饭。在亚特兰大，这样的案子我经手过不知多少，还是在黑人集体消失之前呢。行了，您倒说说我该怎么办吧？」他哀声催促。
 
 ===Original===
 “Yes,” thought Matthew to himself, “what should he do?” The doctor had suggested an excellent way out of the dilemma. They could just say that the child had died. But what of the future? Must he go on forever in this way? Helen was young and fecund. Surely one couldn’t go on murdering one’s children, especially when one loved and wanted children. Wouldn’t it be better to settle the matter once and for all? Or should he let the doctor murder the boy and then hope for a better situation the next time? An angel of frankness beckoned him to be done with this life of pretense; to take his wife and son and flee far away from everything, but a devil of ambition whispered seductively about wealth, power and prestige.
@@ -106,15 +106,15 @@ Matthew opened his mouth to reply when the butler burst into the room waving a n
 “Excuse me, sir,” he blurted, excitedly, “but Mister Brown said to bring this right to you.”
 
 ===Chinese===
-“是啊，”马修心里暗想，“他该怎么办呢？”大夫倒是指点了一条脱身的妙计。对外只说孩子落地就死了便是。可往后呢？难道要永远这样过下去？海伦年轻，又能生养。总不能一个接一个地亲手弄死自己的孩子吧，何况自己疼孩子，还盼着要孩子。何不把这件事一劳永逸地了断掉？还是先让大夫把这男婴弄死，指望下一胎情形好些？一位坦诚的天使朝他招手，劝他结束这种弄虚作假的日子，带上妻子儿子远走高飞，逃离这一切；可一个野心勃勃的魔鬼却在耳畔娇声细语，念叨着财富、权力和名望。
+「是啊，」马修心里暗想，「他该怎么办呢？」大夫倒是指点了一条脱身的妙计。对外只说孩子落地就死了便是。可往后呢？难道要永远这样过下去？海伦年轻，又能生养。总不能一个接一个地亲手弄死自己的孩子吧，何况自己疼孩子，还盼着要孩子。何不把这件事一劳永逸地了断掉？还是先让大夫把这男婴弄死，指望下一胎情形好些？一位坦诚的天使朝他招手，劝他结束这种弄虚作假的日子，带上妻子儿子远走高飞，逃离这一切；可一个野心勃勃的魔鬼却在耳畔娇声细语，念叨着财富、权力和名望。
 
 前后不过几秒钟工夫，过去三年的一幕幕盛景，便在他受尽煎熬的记忆银幕上次第闪过：欢乐调俱乐部那个新年除夕，初次瞥见美艳绝伦的海伦，变白手术的那场磨难，头几天摆脱琐碎羞辱和廉价歧视后的甜蜜日子——想当年身为黑人，这些气他哪天不受个遍——随后是亚特兰大四处寻访海伦，北欧骑士团的草创，接二连三的成功，邦尼的到来，由他一手策划、一手执行的竞选：如今，终局到了。非得是终局不可吗？
 
-“怎么样？”大夫的声音追着问。
+「怎么样？」大夫的声音追着问。
 
 马修张嘴正要回答，男管家挥着一张报纸闯了进来。
 
-“对不起，先生，”他激动地脱口而出，“布朗先生说这报纸得马上送给您。”
+「对不起，先生，」他激动地脱口而出，「布朗先生说这报纸得马上送给您。」
 
 ===Original===
 The lurid headlines seemed to leap from the paper and strike Matthew between the eyes:
@@ -136,9 +136,9 @@ Matthew braced up, threw back his shoulders and drew a long, deep breath. It see
 
 马修和大夫并肩站着，屏息噤声地读完那篇长篇报道。邦尼进了门。
 
-“能跟你借一步说话吗，马特（Matt）？”他若无其事地问。马修几乎有些不情愿挪窝，还是跟他到了走廊上。
+「能跟你借一步说话吗，马特（Matt）？」他若无其事地问。马修几乎有些不情愿挪窝，还是跟他到了走廊上。
 
-“沉住气，大个子，”邦尼几乎是乐呵呵地说，“他们还没抓着你什么把柄呢。你一改名，就把他们甩脱了。报上连提都没提你。”
+「沉住气，大个子，」邦尼几乎是乐呵呵地说，「他们还没抓着你什么把柄呢。你一改名，就把他们甩脱了。报上连提都没提你。」
 
 马修顿时来了精神，肩膀一挺，长长地、深深地吸了一口气。就像卸下了压在肩头的千斤大山。信心回来了，他竟咧嘴笑了。他伸手拉过邦尼的手，两人握了握，无声地欢庆。
 
@@ -154,13 +154,13 @@ Matthew braced up, threw back his shoulders and drew a long, deep breath. It see
 Sure enough, the little gray-faced, bald-headed man, came leaping up the stairs like a goat, his face haggard, his eyes bulging in mingled rage and terror, his necktie askew. He was waving a newspaper in his hand and opened his mouth without speaking as he shot past them and dashed into Helen’s room. The old fellow was evidently out of his head.
 
 ===Chinese===
-“唉，大夫，”马修说，左眉往上一挑，还是他那副熟悉的靡菲斯特式（Mephistophelian）神情，“这么看来，那套返祖的把戏还真有几分道理。我从前还一直当它全是胡扯呢。唉，就像我一贯说的：这事儿谁也说不准。”
+「唉，大夫，」马修说，左眉往上一挑，还是他那副熟悉的靡菲斯特式（Mephistophelian）神情，「这么看来，那套返祖的把戏还真有几分道理。我从前还一直当它全是胡扯呢。唉，就像我一贯说的：这事儿谁也说不准。」
 
-“是啊，这一例瞧着还挺真章。”大夫表示赞同，目光锐利地瞥了一眼马修那张白净平和的金发面孔。“那么，下一步怎么办？”
+「是啊，这一例瞧着还挺真章。」大夫表示赞同，目光锐利地瞥了一眼马修那张白净平和的金发面孔。「那么，下一步怎么办？」
 
-“我得去见见吉文斯（Givens）。”马修说，两人转身准备出屋。
+「我得去见见吉文斯（Givens）。」马修说，两人转身准备出屋。
 
-“这就来了。”邦尼通报。
+「这就来了。」邦尼通报。
 
 果不其然，那个灰白脸、秃脑门的小个子男人，像山羊似的连蹦带跳蹿上楼梯，面如死灰，两眼暴突，又惊又怒，领带也歪到了一边。他手里挥着一张报纸，嘴巴张着却说不出话，一阵风从他们身边刮过，一头扎进海伦的房间。这老头显然是急昏了头。
 
@@ -176,11 +176,11 @@ They followed him into the room in time to see him with his face buried in the c
 ===Chinese===
 两人跟着他进了屋，正瞧见他把脸埋在海伦床上的被子里，而海伦惊骇地瞟着那个六英寸高的大标题。海伦往枕头上一仰，昏死过去，马修抢步冲到她身边。大夫和护士赶忙上前抢救。老头儿跪在地上，嘶哑地抽泣。吉文斯太太出现在门口，看上去老了十五岁。邦尼瞟了马修一眼，马修微微垂下左眼皮，好容易才压住一丝笑意。
 
-“咱们得赶紧脱身！”帝国大巫师（Imperial Grand Wizard）吼道。“咱们必须脱身。哦，太可怕了……这事儿我自己也从来没个准信儿……哦，马修，带我们脱离这步田地，我跟你说。他们差点在办公室把我给围殴了……我前脚从后门溜出去，他们后脚就冲进来了……差不多有一万号人……一分钟也耽搁不得。快，我跟你说！他们会把咱们全都干掉的。”
+「咱们得赶紧脱身！」帝国大巫师（Imperial Grand Wizard）吼道。「咱们必须脱身。哦，太可怕了……这事儿我自己也从来没个准信儿……哦，马修，带我们脱离这步田地，我跟你说。他们差点在办公室把我给围殴了……我前脚从后门溜出去，他们后脚就冲进来了……差不多有一万号人……一分钟也耽搁不得。快，我跟你说！他们会把咱们全都干掉的。」
 
-“一切有我照应，”马修摆出施恩的口吻安抚道。“我不会撇下你们。”随即他迅速转向合伙人，发话道：“邦尼，马上叫两辆车一齐开出来。咱们直奔机场。……布罗克（Brocker）医生，您跟我们一起走，照看海伦和孩子，行不行？咱们现在就得动身。酬金您开价。”
+「一切有我照应，」马修摆出施恩的口吻安抚道。「我不会撇下你们。」随即他迅速转向合伙人，发话道：「邦尼，马上叫两辆车一齐开出来。咱们直奔机场。……布罗克（Brocker）医生，您跟我们一起走，照看海伦和孩子，行不行？咱们现在就得动身。酬金您开价。」
 
-“我当然跟您走，费舍尔先生。”大夫平静地说。“这个时候，我不会丢下费舍尔太太的。”
+「我当然跟您走，费舍尔先生。」大夫平静地说。「这个时候，我不会丢下费舍尔太太的。」
 
 ===Original===
 The nurse had succeeded in bringing Helen to consciousness. She was weeping bitterly, denouncing fate and her father. With that logicality that frequently causes people to accept as truth circumstantial evidence that is not necessarily conclusive, she was assuming that the suspiciously brown color of her newborn son was due to some hidden Negro drop of blood in her veins. She looked up at her husband beseechingly.
@@ -196,13 +196,13 @@ He looked down worshipfully at the chubby, ball of brownness in the nurse’s ar
 ===Chinese===
 护士总算把海伦弄醒了。她哭得死去活来，咒骂命运，也咒骂自己的父亲。人常常凭着那么一种逻辑，把未必算得上铁证的间接证据当作事实来接受——她正是如此，认定新生儿子那可疑的棕色，必定是自家血管里潜藏着黑人血脉的点滴所致。她抬起头，哀哀地望着丈夫。
 
-“哦，马修，亲爱的，”她哭喊道，红金色的长发披散在脸庞四周，“这一切都让我难受极了。早知道的话，我死也不会把你拖累进来。也就不会让你蒙受这份耻辱和难堪。哦，马修，宝贝儿，求你原谅我。我爱你，我的丈夫。求你别离开我，求你别离开我！”她伸出手去，一把攥住他外套的后摆，仿佛他马上就要走掉似的。
+「哦，马修，亲爱的，」她哭喊道，红金色的长发披散在脸庞四周，「这一切都让我难受极了。早知道的话，我死也不会把你拖累进来。也就不会让你蒙受这份耻辱和难堪。哦，马修，宝贝儿，求你原谅我。我爱你，我的丈夫。求你别离开我，求你别离开我！」她伸出手去，一把攥住他外套的后摆，仿佛他马上就要走掉似的。
 
-“好了，好了，小乖乖，”马修柔声安慰道，被她的话打动了，“你没有辱没我；你给了我一个漂亮的儿子，是给了我体面。”
+「好了，好了，小乖乖，」马修柔声安慰道，被她的话打动了，「你没有辱没我；你给了我一个漂亮的儿子，是给了我体面。」
 
 他低头虔敬地望着护士怀里那个胖乎乎的棕色小肉团。
 
-“你不用替我担心，海伦。只要你要我，我就一直守着你；没有你，这条命一个子儿也不值。咱们孩子的肤色怪不着你，亲爱的。有罪的是我。”
+「你不用替我担心，海伦。只要你要我，我就一直守着你；没有你，这条命一个子儿也不值。咱们孩子的肤色怪不着你，亲爱的。有罪的是我。」
 
 ===Original===
 Dr. Brocker smiled knowingly, Givens rose up indignantly, Bunny opened his mouth in surprise, Mrs. Givens folded her arms and her mouth changed to a slit and the nurse said “Oh!”
@@ -214,11 +214,11 @@ Dr. Brocker smiled knowingly, Givens rose up indignantly, Bunny opened his mouth
 Helen felt a wave of relief go over her. There was no feeling of revulsion at the thought that her husband was a Negro. There once would have been but that was seemingly centuries ago when she had been unaware of her remoter Negro ancestry. She felt proud of her Matthew. She loved him more than ever. They had money and a beautiful, brown baby. What more did they need? To hell with the world! To hell with society! Compared to what she possessed, thought Helen, all talk of race and color was damned foolishness. She would probably have been surprised to learn that countless Americans at that moment were thinking the same thing.
 
 ===Chinese===
-布罗克医生会心一笑，吉文斯愤然立起身来，邦尼吃惊地张大了嘴，吉文斯太太双臂一抱，嘴巴抿成一条细缝，护士则“哦”了一声。
+布罗克医生会心一笑，吉文斯愤然立起身来，邦尼吃惊地张大了嘴，吉文斯太太双臂一抱，嘴巴抿成一条细缝，护士则「哦」了一声。
 
-“你？”海伦惊得叫出声来。
+「你？」海伦惊得叫出声来。
 
-“对，是我。”马修又说了一遍，心头仿佛卸下了千斤重担。接着，他花了几分钟，把自己的秘密向那一小圈目瞪口呆的听众和盘托出。
+「对，是我。」马修又说了一遍，心头仿佛卸下了千斤重担。接着，他花了几分钟，把自己的秘密向那一小圈目瞪口呆的听众和盘托出。
 
 一阵如释重负的暖流传遍海伦全身。想到丈夫是黑人，她心里竟没有一丝反感。搁在从前或许是会有的，可那仿佛已是几个世纪以前的事了，那时她还不晓得自己较远的黑人血统。她为自己的马修感到骄傲。她比以往任何时候都更爱他。他们有钱，又有了一个漂亮的棕色娃娃。还要什么呢？让这个世界见鬼去吧！让上流社会见鬼去吧！海伦心想，比起她所拥有的一切，什么种族不种族、肤色不肤色的空谈，全他妈是蠢话。倘若她知道此时此刻有无数美国人心里转的正是一模一样的念头，她多半会大吃一惊。
 
@@ -232,13 +232,13 @@ Helen felt a wave of relief go over her. There was no feeling of revulsion at th
 “Don’t worry, Doc,” said Bunny. “They’ll win all right. And how! Gee whiz! I bet Sherlock Holmes, Nick Carter and all the Pinkertons couldn’t find old Senator Kretin and Arthur Snobbcraft now.”
 
 ===Chinese===
-“嘿，”邦尼咧嘴笑道，“又能痛痛快快承认自己是个黑鬼了，这滋味可真不赖。”
+「嘿，」邦尼咧嘴笑道，「又能痛痛快快承认自己是个黑鬼了，这滋味可真不赖。」
 
-“是啊，邦尼，”吉文斯老头说，“我看咱们如今全是黑鬼了。”
+「是啊，邦尼，」吉文斯老头说，「我看咱们如今全是黑鬼了。」
 
-“是黑人，吉文斯先生，黑人。”布罗克医生走进屋来，纠正道。“我和诸位坐在同一条船上，只不过我那些黑人祖先离现在近得多。我实在盼着共和党赢。”
+「是黑人，吉文斯先生，黑人。」布罗克医生走进屋来，纠正道。「我和诸位坐在同一条船上，只不过我那些黑人祖先离现在近得多。我实在盼着共和党赢。」
 
-“您甭操心，大夫，”邦尼说。“他们准赢。赢得那叫一个漂亮！乖乖！我敢打赌，这会儿就算歇洛克·福尔摩斯、尼克·卡特（Nick Carter）带着平克顿侦探社（Pinkertons）全体人马出马，也休想找到克雷廷老参议员和亚瑟·斯诺布克拉夫特的影儿。”
+「您甭操心，大夫，」邦尼说。「他们准赢。赢得那叫一个漂亮！乖乖！我敢打赌，这会儿就算歇洛克·福尔摩斯、尼克·卡特（Nick Carter）带着平克顿侦探社（Pinkertons）全体人马出马，也休想找到克雷廷老参议员和亚瑟·斯诺布克拉夫特的影儿。」
 
 ===Original===
 “Come on,” shouted the apprehensive Givens, “let’s get out o’ here before that mob comes.”
@@ -250,11 +250,11 @@ Helen felt a wave of relief go over her. There was no feeling of revulsion at th
 ---
 
 ===Chinese===
-“快走，”惶惶不安的吉文斯嚷道，“趁那伙暴民还没到，赶紧离开这儿。”
+「快走，」惶惶不安的吉文斯嚷道，「趁那伙暴民还没到，赶紧离开这儿。」
 
-“什么暴民呀，孩子他爸？”吉文斯太太问。
+「什么暴民呀，孩子他爸？」吉文斯太太问。
 
-“你再不麻利点儿，立马就知道了。”她丈夫答道。
+「你再不麻利点儿，立马就知道了。」她丈夫答道。
 
 ---
 
@@ -272,11 +272,11 @@ But Givens was greatly depressed, much more so than the others. He had really be
 ===Chinese===
 秋夜清冽的空气里，费舍尔那架大型三引擎飞机疾速飞行，朝西南方向，奔往安全的墨西哥。海伦·费舍尔仰倚在一张宽大舒适的躺椅里，心境平和，与世无争。她近旁的吊床上，躺着她的棕色小儿子——小马修。马修坐在她身边，握着她的手。前头飞行员旁边，邦尼和吉文斯正打着康魁安牌（Conquian）。两人身后坐着护士和布罗克医生，默默望着窗外墨西哥湾沿岸闪闪烁烁的灯火。吉文斯老太太在机尾鼾声大作。
 
-“见鬼！”吉文斯咕哝道，邦尼摊下最后一把成形的牌，连胜了第三局。“真恨咱们撤出亚特兰大的时候没来得及捞点票子。我名下统共只剩五块五毛三分钱。”
+「见鬼！」吉文斯咕哝道，邦尼摊下最后一把成形的牌，连胜了第三局。「真恨咱们撤出亚特兰大的时候没来得及捞点票子。我名下统共只剩五块五毛三分钱。」
 
-“这您就不用愁啦，老前辈，”邦尼大笑。“我看咱们留在库里的钱，可不止一千块。瞧见那边那只铁皮箱了吗？嗐，里头除了票子还是票子。最小的面额也是一千。”
+「这您就不用愁啦，老前辈，」邦尼大笑。「我看咱们留在库里的钱，连一千块都不到。瞧见那边那只铁皮箱了吗？嗐，里头除了票子还是票子。最小的面额也是一千。」
 
-“嘿，好家伙！”帝国大巫师脱口而出。“这小子什么都想得到。”
+「嘿，好家伙！」帝国大巫师脱口而出。「这小子什么都想得到。」
 
 可吉文斯却郁郁寡欢，比谁都消沉。他传道时讲的那些话——白人至上、种族纯正，以及外侨、天主教徒、现代派教徒和犹太人的威胁——他自己原本是真信的。他的偏见，从来都是真心实意的。
 
@@ -293,7 +293,7 @@ Matthew glanced over the message and handed it to Givens without comment. It rea
 ===Chinese===
 飞机降落在墨西哥城郊外的瓦尔布埃纳机场（Valbuena Air Field），一个信使给邦尼送来一封电报。
 
-“马特，你能从那儿脱身，真得谢天谢地。”他咧嘴笑着，把电报递给朋友。“瞧瞧我那姑娘怎么说？”
+「马特，你能从那儿脱身，真得谢天谢地。」他咧嘴笑着，把电报递给朋友。「瞧瞧我那姑娘怎么说？」
 
 马修扫了一眼电文，一言不发地递给吉文斯。电报上写道：
 
@@ -312,15 +312,15 @@ Matthew glanced over the message and handed it to Givens without comment. It rea
 “She must be the last black gal in the country,” Matthew remarked, glancing enviously at his friend. “How come she didn’t get white, too?”
 
 ===Chinese===
-“这个斯克兰顿娘们儿是谁？”马修压低嗓子问，一面提防似的瞟了妻子一眼。
+「这个斯克兰顿娘们儿是谁？」马修压低嗓子问，一面提防似的瞟了妻子一眼。
 
-“一朵甜滋滋的佐治亚棕妞儿（sweet Georgia brown）！”邦尼眉飞色舞地嚷道。
+「一朵甜滋滋的佐治亚棕妞儿（sweet Georgia brown）！」邦尼眉飞色舞地嚷道。
 
-“不会吧！”马修倒抽一口冷气，难以置信。
+「不会吧！」马修倒抽一口冷气，难以置信。
 
-“她可不是高加索种（白人）哟！”邦尼答道。
+「她可不是高加索种（白人）哟！」邦尼答道。
 
-“她八成是全国最后一个黑人姑娘了。”马修说着，艳羡地瞟了朋友一眼。“她怎么没跟着去变白呢？”
+「她八成是全国最后一个黑人姑娘了。」马修说着，艳羡地瞟了朋友一眼。「她怎么没跟着去变白呢？」
 
 ===Original===
 “Well,” Bunny replied, a slight hint of pride in his voice. “She’s a race patriot. She’s funny that way.”
@@ -334,12 +334,12 @@ Old man Givens came over to where they were standing, the telegram in his hand a
 “*Looks* like it’s healthier?” mocked Bunny. “Brother, you know damn *well* it’s healthier!”
 
 ===Chinese===
-“这个嘛，”邦尼答道，话音里透着一丝得意。“她是位种族爱国者。她那人就是那么个怪脾气。”
+「这个嘛，」邦尼答道，话音里透着一丝得意。「她是位种族爱国者。她那人就是那么个怪脾气。」
 
-“嗐，我的老天爷！”马修嚷道，抓了抓脑袋，半信半疑地咧着嘴。“那到底是个*什么样*的*宝贝妞儿*？”
+「嗐，我的老天爷！」马修嚷道，抓了抓脑袋，半信半疑地咧着嘴。「那到底是个*什么样*的*宝贝妞儿*？」
 
 吉文斯老头走到两人站的地方，手里捏着那封电报，脸上如今是一片安详。
 
-“小伙子们，”他宣布道，“眼下瞧着，待在这儿可比回佐治亚那边健康多喽。”
+「小伙子们，」他宣布道，「眼下瞧着，待在这儿可比回佐治亚那边健康多喽。」
 
-“*瞧着*更健康？”邦尼揶揄道。“老兄，你心里*透亮*得很，这分明就是更健康！”
+「*瞧着*更健康？」邦尼揶揄道。「老兄，你心里*透亮*得很，这分明就是更健康！」

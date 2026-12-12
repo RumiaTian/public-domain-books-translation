@@ -50,6 +50,7 @@ Forthwith, while I finished my meal, we fell to discussing the classics, and to 
 All my fatigue had now flown, to be succeeded by a rare sense of well-being, of physical comfort combined with mental alertness and keenness. So, when the abbot suggested that we pay a visit to the library, I assented with alacrity.
 
 ===Chinese===
+
 “我是希莱尔（Hilaire），佩里贡修道院的院长。我们属本笃会（Benedictine），与上帝、与一切世人皆和睦共处；我们并不以为，灵魂的丰盈须借肉身的苦行或匮乏来成就。我们的储膳室里备有丰足的康健之食，地窖之中藏有阿维罗涅全境最上乘、最陈年的佳酿。再者，若这类事物也能令阁下发生兴趣——也许确是如此——我们还有一座藏书楼，里面满是珍本典籍、贵重写卷，汇集了异教与基督教世界最精妙的著作，甚至还有几部劫后仅存的孤本，是从亚历山大城那场浩劫之中幸存下来的。”
 
 “多谢您的盛情款待，”我躬身说道。“我是克里斯托夫·莫朗，一名法科学生，正从图尔赶回穆兰附近父亲的田庄。我亦是个爱书之人，若能有幸一观您所说的那样一座丰富而珍奇的藏书楼，再没有比这更叫我欢喜的事了。”
@@ -57,8 +58,6 @@ All my fatigue had now flown, to be succeeded by a rare sense of well-being, of 
 于是，在我吃完那顿饭的当儿，我们便讨论起古典，引征并互答拉丁、希腊或基督教作家的章句。我很快便发觉，我的主人是一位造诣非凡的学者，其博学、其对古今著述那种信手拈来的熟稔，相形之下使我自家的所学显得不过是个最浅陋的初学者。他那一头，倒也不吝称赞我那远称不上完美的拉丁文；待我将那一瓶红葡萄酒饮尽之时，我们已如老友一般熟络地闲谈了。
 
 我这一路的劳乏此刻已飞散净尽，取而代之的是一种难得的安适之感——身体的舒泰与心智的清明敏锐交织在一起。于是，当院长提议我们去看一看藏书楼时，我便欣然应允。
-
----
 
 ===Original===
 He led me down a long corridor, on each side of which were cells belonging to the brothers of the order, and unlocked, with a huge brazen key that depended from his girdle, the door of a great room with lofty ceiling and several deep-set windows. Truly, he had not exaggerated the resources of the library; for the long shelves were overcrowded with books, and many volumes were piled high on the tables or stacked in corners. There were rolls of papyrus, of parchment, of vellum; there were strange Byzantine or Coptic bibles; there were old Arabic and Persian manuscripts with floriated or jewel-studded covers; there were scores of incunabula from the first printing-presses; there were innumerable monkish copies of antique authors, bound in wood or ivory, with rich illuminations and lettering that was often in itself a work of art.
@@ -122,9 +121,8 @@ As I gazed with mingled awe and curiosity on the unique, unheard-of treasures he
 At last, toward midnight, he led me to my room—a room especially reserved for visitors, and with more of comfort, of actual luxury in its hangings, carpets and deeply quilted bed than was allowable in the cells of the monks or of the abbot himself. Even when Hilaire had withdrawn, and I had proved for my satisfaction the softness of the bed allotted me, my brain still whirled with questions concerning the forbidden manuscript. Though the storm had now ceased, it was long before I fell asleep; but slumber, when it finally came, was dreamless and profound.
 
 ===Chinese===
-终于，临近午夜时分，他领我到我的卧房——这是一间专为来客保留的屋子，其帷幔、地毯与厚厚絮棉的床铺所含的舒适、乃至实在的奢华，比之修士乃至院长本人的静室所容许的，都更胜一筹。纵然希莱尔已经退出，纵然我已为了称心而试过那张分派给我的床的柔软，我的脑子仍因那部禁书所引发的种种疑问而旋转不休。风暴此时虽已止息，我却许久方才入睡；然而睡眠一旦真正降临，便是无梦而深沉的。
 
----
+终于，临近午夜时分，他领我到我的卧房——这是一间专为来客保留的屋子，其帷幔、地毯与厚厚絮棉的床铺所含的舒适、乃至实在的奢华，比之修士乃至院长本人的静室所容许的，都更胜一筹。纵然希莱尔已经退出，纵然我已为了称心而试过那张分派给我的床的柔软，我的脑子仍因那部禁书所引发的种种疑问而旋转不休。风暴此时虽已止息，我却许久方才入睡；然而睡眠一旦真正降临，便是无梦而深沉的。
 
 ===Original===
 When I awoke, a river of sunshine clear as molten gold was pouring through my window. The storm had wholly vanished, and no lightest tatter of cloud was visible anywhere in the pale-blue October heavens. I ran to the window and peered out on a world of autumnal forest and fields all a-sparkle with the diamonds of rain. All was beautiful, all was idyllic to a degree that could be fully appreciated only by one who had lived for a long time, as I had, within the walls of a city, with towered buildings in lieu of trees and cobbled pavements where grass should be. But, charming as it was, the foreground held my gaze only for a few moments; then, beyond the tops of the trees, I saw a hill, not more than a mile distant, on whose summit there stood the ruins of some old château, the crumbling, broken-down condition of whose walls and towers was plainly visible. It drew my gaze irresistibly, with an overpowering sense of romantic attraction, which somehow seemed so natural, so inevitable, that I did not pause to analyze or wonder; and once having seen it, I could not take my eyes away, but lingering at the window for how long I knew not, scrutinizing as closely as I could the details of each time-shaken turret and bastion. Some undefinable fascination was inherent in the very form, the extent, the disposition of the pile—some fascination not dissimilar to that exerted by a strain of music, by a magical combination of words in poetry, by the features of a beloved face. Gazing, I lost myself in reveries that I could not recall afterward, but which left behind them the same tantalizing sense of innominable delight which forgotten nocturnal dreams may sometimes leave.
@@ -154,9 +152,8 @@ When I had breakfast, I told Hilaire, with many expressions of gratitude for his
 A little later, he excused himself and departed. With inward felicitations on the longed-for opportunity that had fallen so readily into my hands, I hastened to the library, with no thought save to read the proscribed manuscript. Giving scarcely a glance at the laden shelves, I sought the table with the secret drawer, and fumbled for the spring. After a little anxious delay, I pressed the proper spot and drew forth the drawer. An impulsion that had become a veritable obsession, a fever of curiosity that bordered upon actual madness, drove me, and if the safety of my soul had really depended upon it, I could not have denied the desire which forced me to take from the drawer the thin volume with plain unlettered binding.
 
 ===Chinese===
-稍后，他告辞而去。我暗自庆幸这朝思暮想的机会竟如此轻易地落入我手中，便急匆匆赶往藏书楼，心头再无别的念头，只想着去读那部被禁的手稿。我几乎不曾向那塞得满满的书架瞥上一眼，径直寻到那张带暗屉的书案，摸索起那个暗簧。经过一阵焦灼的耽搁之后，我终于按中了那一处，把抽屉拉了出来。一股冲动——它已变成了一种名副其实的痴迷，一种近乎真正疯狂的、好奇的狂热——驱使着我，纵然我灵魂的安危真的系于此，我也无法抑制那股欲望，它迫着我从抽屉里取出了那本素净无字装帧的薄册。
 
----
+稍后，他告辞而去。我暗自庆幸这朝思暮想的机会竟如此轻易地落入我手中，便急匆匆赶往藏书楼，心头再无别的念头，只想着去读那部被禁的手稿。我几乎不曾向那塞得满满的书架瞥上一眼，径直寻到那张带暗屉的书案，摸索起那个暗簧。经过一阵焦灼的耽搁之后，我终于按中了那一处，把抽屉拉了出来。一股冲动——它已变成了一种名副其实的痴迷，一种近乎真正疯狂的、好奇的狂热——驱使着我，纵然我灵魂的安危真的系于此，我也无法抑制那股欲望，它迫着我从抽屉里取出了那本素净无字装帧的薄册。
 
 ===Original===
 Seating myself in a chair near one of the windows, I began to peruse the pages, which were only six in number. The writing was peculiar, with letter-forms of a fantasticality I had never met before, and the French was not only old but well-nigh barbarous in its quaint singularity. Notwithstanding the difficulty I found in deciphering them, a mad, unaccountable thrill ran through me at the first words, and I read on with all the sensations of a man who had been bewitched or who had drunken a philtre of bewildering potency.
@@ -236,13 +233,12 @@ I determined to go that very afternoon, in the absence of Hilaire, who, I felt i
 My preparations were very simple: I put in my pockets a small taper from my room and the heel of a loaf of bread from the refectory; and making sure that a little dagger which I always carried was in its sheath, I left the monastery forthwith. Meeting two of the brothers in the courtyard, I told them I was going for a short walk in the neighboring woods. They gave me a jovial pax vobiscum and went upon their way in the spirit of the words.
 
 ===Chinese===
+
 在他话音未落之时，一个决心便已在我心中瓜熟蒂落、应运而生：我觉得自己必须亲往伪焰堡，尽可能把一切能查知的事，一一亲身查个明白。这股冲动是那样迅疾、那样压倒一切、那样无可违逆；纵然我想要抵抗，也抵抗不了，正如一个中了某位术士巫蛊之术的受害者一般无能为力。希莱尔院长的禁令、那部古卷中那个怪异而未完的故事、那修士此刻所暗示的邪祟传说——这一切，照理本应将我从这般决心之中吓退、阻遏；然而恰恰相反，借由某种古怪的心念倒错，它们仿佛遮掩着某种甘美的玄秘，昭示着一个隐秘的世界，一个充满不可言说之物、充满模糊而不可揣度之欢愉的世界，将我的脑子点燃，令我的脉息狂乱地悸动。我并不知道、也无法设想这些欢愉究竟会是些什么；但以某种神秘的方式，我对它们终极的真实性确信不疑，一如希莱尔院长对天堂的确信。
 
 我决意就在那天下午动身，趁希莱尔不在之时——我本能地觉得，他对我这等念头或会生出疑心，也必定会阻挠它的实现。
 
 我的准备十分简单：我把卧房里的一支细烛、食堂里一条面包的一头塞进口袋；确认了那柄我随身常带的匕首就在鞘中，我便径自离开了修道院。在庭院里遇见两位修士兄弟，我告诉他们我要到附近的林子里散一散步。他们欢快地朝我说了一声 pax vobiscum（愿和平与你们同在），便怀着那句话的精神上路去了。
-
----
 
 ===Original===
 Heading as directly as I could for Faussesflammes, whose turrets were often lost behind the high and interlacing boughs, I entered the forest. There were no paths, and often I was compelled to brief detours and divagations by the thickness of the underbrush. In my feverous hurry to reach the ruins, it seemed hours before I came to the top of the hill which Faussesflammes surmounted, but probably it was little more than thirty minutes. Climbing the last declivity of the boulder-strewn slope, I came suddenly within view of the château, standing close at hand in the center of the level table which formed the summit. Trees had taken root in its broken-down walls, and the ruinous gateway that gave on the courtyard was half-choked by bushes, brambles and nettle-plants. Forcing my way through, not without difficulty, and with clothing that had suffered from the bramblethorns, I went, like Gerard de Venteillon in the old manuscript, to the northern end of the court. Enormous evil-looking weeds were rooted between the flagstones, rearing their thick and fleshy leaves that had turned to dull sinister maroons and purples with the onset of autumn. But I soon found the triangular flagstone indicated in the tale, and without the slightest delay or hesitation I pressed upon it with my right foot.
@@ -286,7 +282,8 @@ Now, with ever-increasing stupefaction, I stared about me, and could find nothin
 It was a scene of such loveliness as I have never before beheld. The meadow-grass at my feet was softer and more lustrous than emerald velvet, and was full of violets and many-colored asphodels. The dark green of ilex-trees was mirrored in the golden river, and far away I saw the pale gleam of a marble acropolis on a low summit above the plain. All things bore the aspect of a mild and clement spring that was verging upon an opulent summer. I felt as if I had stepped into a land of classic myth, of Grecian legend; and moment by moment, all surprise, all wonder as to how I could have come there, was drowned in a sense of ever-growing ecstasy before the utter, ineffable beauty of the landscape.
 
 ===Chinese===
-此时，怀着愈来愈甚的惊骇，我四下张望，在我所走出的这片景色之中，再也寻不见一丝熟悉的、哪怕是可信的东西。与一切合乎情理的预料相反，这里全无伪焰堡所踞的那座山丘的踪影，也全无周遭乡野的踪影；我周围是一片宁谧的、连绵草甸之乡，一条金光闪闪的河流蜿蜒穿过其中，流向一片最深邃的碧蓝之海——那海在月桂树的树梢之外依稀可见……可是阿维罗涅并无月桂树，而大海远在数百里格之外：那么，且想象一下我那彻底的迷乱与瞠目结舌吧。
+
+此时，怀着愈来愈甚的惊骇，我四下张望，在我所走出的这片景色之中，再也寻不见一丝熟悉的、哪怕是可信的东西。与一切合乎情理的预料相反，这里全无伪焰堡所踞的那座山丘的踪影，也全无周遭乡野的踪影；我周围是一片宁谧的、连绵草甸之乡，一条金光闪闪的河流蜿蜒穿过其中，流向一片最深邃的碧蓝之海——那海在月桂树的树梢之外依稀可见……可是阿维罗涅并无月桂树，而大海远在数百英里之外：那么，且想象一下我那彻底的迷乱与瞠目结舌吧。
 
 那是一片我前所未见的、如此之美的景色。我脚下的草甸，比翡翠的天鹅绒更柔软、更润泽，开满了紫罗兰与五色斑斓的常春花（asphodels）。冬青栎的墨绿倒映在金色的河流之中，远处我望见一座大理石卫城在平原之上的一座低矮山巅上闪着苍淡的微光。万物皆呈现出一种温和、和煦的、正趋近于丰饶盛夏的春日气象。我觉得自己仿佛一步踏入了古典神话之境、希腊传说之乡；而一时复一时，所有的惊愕、所有对我是如何来到此处的惊奇，都淹没在一种不断高涨的狂喜之中——在那片景色那彻底的、不可言喻的美之前。
 
@@ -296,11 +293,10 @@ Near by, in a laurel-grove, a white roof shone in the late rays of the sun. I wa
 As I entered the grove, I heard laughter among the trees, blending harmoniously with the low murmur of their leaves in a soft, balmy wind. I thought I saw vague forms that melted among the boles at my approach; and once a shaggy, goat-like creature with human head and body ran across my path, as if in pursuit of a flying nymph.
 
 ===Chinese===
+
 近处，一片月桂林中，一道白色的屋顶在迟暮的阳光里闪耀。我被它吸引过去，那吸引之力，正是我看见那部禁书、看见伪焰堡废墟时所感到的同一种魅惑，只不过更为强烈、更为急切。以一种秘传般的确定性，我知道：这里便是我这番追寻的极顶，便是我所有癫狂的、也许是不虔的好奇心的酬报。
 
 我走入那片林子，听见树丛之间的笑声，与它们树叶在一阵轻柔、和煦的风中那低低的絮语，和谐地交融在一起。我仿佛看见一些模糊的身影，在我靠近之际隐没到了树干之间；还有一次，一个毛茸茸的、山羊般的生灵，却长着人的头颅与身躯，从我路上横穿而过，仿佛正在追逐一个奔逃的宁芙。
-
----
 
 ===Original===
 In the heart of the grove, I found a marble place with a portico of Doric columns. As I neared it, I was greeted by two women in the costume of ancient slaves; and though my Greek is of the meagerest, I found no difficulty in comprehending their speech, which was of Attic purity.
@@ -344,12 +340,10 @@ The slaves had disappeared. I flung myself beside the couch and kissed the hand 
 The servants entered noiselessly, lighting rich lamps of intricately carven gold, and setting before us a meal of spicy meats, of unknown savorous fruits and potent wines. But I could eat little, and while I drank, I thirsted for the sweeter wine of Nycea’s mouth.
 
 ===Chinese===
+
 那些奴婢已然退去。我扑到卧榻之旁，亲吻她伸给我的那只手，倾吐出一连串无疑语无伦次、却满含令她温柔微笑之炽热的表白。她的手在我唇边是沁凉的，可那触碰却将我的欲念点燃。我斗胆在她身畔的榻上坐下，她并未拒绝我的狎昵。当一层柔和的紫色暮色开始充盈这间屋子的各个角落之时，我们欢悦地交谈着，一遍又一遍地诉说那些甜蜜而荒唐的连祷之辞、那些自然涌上情人唇间的恰切而无谓的絮语。她在我的臂弯里柔软得难以置信，她那般彻底的顺从，竟仿佛全然不受她那可爱身躯之中骨骼存在的妨碍。
 
 仆人们悄无声息地进来，点亮了一盏盏雕工繁复的华美金灯，又在我们面前摆下一席香料的肉食、叫不出名字的美味鲜果与烈性的美酒。可我几乎食不下咽；我虽饮酒，所渴慕的却是妮赛娅唇间那更甘美的酒。
-
-
----
 
 ===Original===
 I do not know when we fell asleep; but the evening had flown like an enchanted moment. Heavy with felicity, I drifted off on a silken tide of drowsiness, and the golden lamps and the face of Nycea blurred in a blissful mist and were seen no more.

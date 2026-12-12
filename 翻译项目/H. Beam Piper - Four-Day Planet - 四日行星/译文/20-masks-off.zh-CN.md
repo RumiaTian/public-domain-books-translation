@@ -158,9 +158,9 @@ Mobs are a little different from soldiers, and our Rebel Army was still a mob. M
 I got the combat car and the lone soldier in the turban—that would look good in anybody's history book—and moved forward, taking care that he saw the *Times* lettering on the jeep and taking care to stay well short of the deadline. I let down to the street and got out, taking off my gun belt and hanging it on the control handle of the jeep. Then I walked forward.
 
 ===Chinese===
-一个人，一辆战斗车，对上五千人、二十来门炮、近百挺机枪。他撑的时间，大约跟一品脱贸易金酒摆在一场上舍尚人（Sheshan）的葬礼上差不多长。唯一的问题是，在他和战斗车乘员被干掉之前，他们能报销我们十几辆车、一两百号人——而且报销的偏偏是打头阵的人和车。
+一个人，一辆战斗车，对上五千人、二十来门炮、近百挺机枪。他撑的时间，大约跟一品脱贸易金酒摆在一场舍尚人（Sheshan）的葬礼上差不多长。唯一的问题是，在他和战斗车乘员被干掉之前，他们能报销我们十几辆车、一两百号人——而且报销的偏偏是打头阵的人和车。
 
-暴民跟士兵总有点不一样，我们这支造反大军到这会儿还是一群暴民。暴民不爱朝着必死无疑的地方冲，也不爱踩着自己先头队伍的尸首和残骸往前推。士兵其实也不爱，可士兵做得到。士兵穿上军装时就明白，有朝一日自己可能会在战场上面对死亡——真到了那一步，那就是那一步。
+暴民跟士兵总有点不一样，我们这支起义军到这会儿还是一群暴民。暴民不爱朝着必死无疑的地方冲，也不爱踩着自己先头队伍的尸首和残骸往前推。士兵其实也不爱，可士兵做得到。士兵穿上军装时就明白，有朝一日自己可能会在战场上面对死亡——真到了那一步，那就是那一步。
 
 我把战斗车和那个裹缠头巾的孤身士兵拍了下来——这画面搁进谁的史书里都不丢份——然后驱车向前，既留心让他看清吉普车身上《时报》（*Times*）的字样，也留心同那条死线（deadline）保持足够的距离。我把车降到街面，跨出车来，解下枪带挂在吉普的操纵杆上。然后步行上前。
 
@@ -196,7 +196,7 @@ Nobody in the Rebel Army, if that was what it still was, had any comment to make
 
 「是，长官。乐意效劳，」另一个声音答道。
 
-造反大军里——如果它还配叫大军的话——没人对此发表什么意见。兰吉特中尉转向我。
+起义军里——如果它还配叫起义军的话——没人对此发表什么意见。兰吉特中尉转向我。
 
 「博伊德（Boyd）先生，」他说。没有半句「小家伙」之类的口气；兰吉特·辛格是个有尊严的人，也尊重他人的尊严。「如果我放你进太空港，你肯不肯把你了解到的事实，原原本本讲给这些人听？」
 
@@ -234,9 +234,9 @@ Vehicles in front began grounding, and men got out and bunched together on the s
 ===Chinese===
 兰吉特·辛格略作思量。他不怕死——我相信他听见旁人谈论恐惧时，是真心感到困惑——但他的职责是保护几个逃亡者不受暴民伤害，而不是白白死出一场英雄殉难。要是放进一小队代表，就能既不折损人命、又不耗费弹药地保住太空港免遭攻打——说不定他把这两样的轻重次序正颠倒着排——那他就义不容辞，值得一试。
 
-「可以。你们可以挑选五个人，陪同博伊德先生，」他说。「他们不得携带武器入内。随身佩枪，」他补充道，「不算武器。」
+「可以。你们可以挑选五个人，陪同博伊德先生，」他说。「他们不得携带武器入内。随身佩械，」他补充道，「不算武器。」
 
-毕竟，克尔潘短剑也算随身佩枪，而他的宗教要求他佩着它。这个裁决让我不怎么痛快。尊重他人的尊严，在军官身上是种美德，可就像新闻记者尊重事实一样，一旦过了头，就不再是美德了。我觉得他高估了乔·基维尔森的自制力。
+毕竟，克尔潘短剑也算随身佩械，而他的宗教要求他佩着它。这个裁决让我不怎么痛快。尊重他人的尊严，在军官身上是种美德，可就像新闻记者尊重事实一样，一旦过了头，就不再是美德了。我觉得他高估了乔·基维尔森的自制力。
 
 前头的车辆纷纷落地，人们下了车，在街上聚作一团。最后，代表选了出来：乔·基维尔森、奥斯卡·藤泽、造船厂的卡斯米尔·乌古尔良（Casmir Oughourlian）、营养剂厂的一名工程师，还有正统一性论派（Orthodox-Monophysite）的传道人希拉姆·齐尔克（Hiram Zilker）牧师。人人都有手枪，连齐尔克牧师也不例外，于是我也折回吉普，把我那把戴上。兰吉特·辛格已把电台从扩音器上切换开，正在跟别人通话。过了一会儿，一辆橄榄绿大型轿车，由一名穿制服、戴钢盔的警察驾驶，飘了进来，落了地。我们六个人上了车，车又升了起来。
 
@@ -388,7 +388,7 @@ Special Agent Ware took out a cigar, inspected it with the drunken oversolemnity
 "Least of all one who died fourteen years ago," Bish agreed. "But the fingerprints were hers. A pauper, dying in a public ward of a big hospital. And a man who has to change his identity, and who has small, woman-sized hands. And a crooked hospital staff surgeon. You get the picture now?"
 
 ===Chinese===
-「谢谢你，沃尔特。刚才要没这物件，我还真点不着。我讲到哪儿了？哦，对。我取到了赫里特——化名拉维克——的指纹，跟我们档里赫里特的存档指纹对不上，便把它们呈报了上去。过了十八个月，我才等到回音。按指纹的结论，史蒂夫·拉维克其实是个女人，名叫埃内斯蒂娜·科永（Ernestine Coyón），十四年前就死于急性酒精中毒，死在巴尔德星巴黎城（Paris-on-Baldur）一家医院的免费公共病房里。」
+「谢谢你，沃尔特。要不是有这物件，我可办不成这事。我讲到哪儿了？哦，对。我取到了赫里特——化名拉维克——的指纹，跟我们档里赫里特的存档指纹对不上，便把它们呈报了上去。过了十八个月，我才等到回音。按指纹的结论，史蒂夫·拉维克其实是个女人，名叫埃内斯蒂娜·科永（Ernestine Coyón），十四年前就死于急性酒精中毒，死在巴尔德星巴黎城（Paris-on-Baldur）一家医院的免费公共病房里。」
 
 「哎呀，这太不可思议了！」齐尔克牧师脱口而出，乔·基维尔森也在嚷嚷：「史蒂夫·拉维克怎么可能是女人。……」
 

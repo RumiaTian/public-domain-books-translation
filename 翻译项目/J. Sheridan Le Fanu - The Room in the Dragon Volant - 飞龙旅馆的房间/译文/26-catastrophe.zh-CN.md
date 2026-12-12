@@ -8,7 +8,8 @@ In another moment I was placed, as he described, sustained in Planard’s arms, 
 The Count, who was very methodical, took my clothes, which had just been removed, folded them rapidly together and locked them up, as I afterwards heard, in one of the three presses which opened by doors in the panel.
 
 ===Chinese===
-"这几匹马看着不错，路上还可以换马，"普拉纳尔说，"赏车夫们一两枚拿破仑金币；我们必须在三个钟头一刻之内赶到。来吧；我把他抱直了，好把他的脚安放到该在的位置，你得把他的双脚并拢，把白衬衫好好拉下来盖住它们。"
+
+「这几匹马看着不错，路上还可以换马，」普拉纳尔说，「赏车夫们一两枚拿破仑金币；我们必须在三个钟头一刻之内赶到。来吧；我把他抱直了，好把他的脚安放到该在的位置，你得把他的双脚并拢，把白衬衫好好拉下来盖住它们。」
 
 转眼间，我便如他所说的那样，被普拉纳尔抱在臂弯里，立在棺材脚端，然后被缓缓向后放低，直到我全身平躺在里面。接着，这个被他唤作普拉纳尔的人，把我的双臂抻直放在身体两侧，细心理好我胸前的褶边和裹尸布的褶皱，随后站到棺材脚端，打量了一番，似乎颇为满意。
 
@@ -44,9 +45,10 @@ I must not try to recall what is indeed indescribable—the multiform horrors of
 The rest I must relate, not as it then reached my ears, which was too imperfectly and interruptedly to supply a connected narrative, but as it was afterwards told me by other people.
 
 ===Chinese===
-"殡葬的人在大厅里了，"伯爵说。
 
-"这事没弄好之前不能让他们进来，"普拉纳尔答道，"劳驾，你抬那头，我抬这头。"没容我猜想多久接下来是什么，只几秒钟，一样东西便滑了过来，在我脸上方几英寸处，把光完全遮死了，也闷住了声响，从此凡不是特别清晰的动静，都到不了我耳中；但那螺丝刀的转动声，还有螺丝一颗接一颗咬紧到位的嘎吱声，却听得清清楚楚。比起这些粗鄙的声音，雷霆之中宣判的死刑也不会更惊心动魄。
+「殡葬的人在大厅里了，」伯爵说。
+
+「这事没弄好之前不能让他们进来，」普拉纳尔答道，「劳驾，你抬那头，我抬这头。」没容我猜想多久接下来是什么，只几秒钟，一样东西便滑了过来，在我脸上方几英寸处，把光完全遮死了，也闷住了声响，从此凡不是特别清晰的动静，都到不了我耳中；但那螺丝刀的转动声，还有螺丝一颗接一颗咬紧到位的嘎吱声，却听得清清楚楚。比起这些粗鄙的声音，雷霆之中宣判的死刑也不会更惊心动魄。
 
 接下来的事，我不能按当时传到我耳中的样子来讲——那太破碎、太断续，串不成连贯的叙述——只能按旁人后来告诉我的样子讲。
 
@@ -74,13 +76,14 @@ Planard came first. He entered the room through the apartment in which the coffi
 “Monsieur Carmaignac, may I hope,” interposed Planard, “that you will permit the Count de St. Alyre to attend the funeral of his kinsman, who lies here, as you see—” (he pointed to the plate upon the coffin)—“and to convey whom to Père la Chaise, a hearse waits at this moment at the door.”
 
 ===Chinese===
-"伯爵先生，"他跨进门来，身后跟着六七个人，说道，"很抱歉，我不得不向您通报一桩极不合时宜的搅扰。这位是卡马尼亚克先生，警务部门的一位官员。他说，据密报，大批走私的英国货和其他货物散匿在本乡一带，其中一部分就藏在您府上。我冒昧地以我所知向他担保，这情报再虚假不过；还说您必定乐于随时把府上每一间房、每一格小间、每一口橱柜都敞开任他查验。"
 
-"那是自然，"伯爵叫道，嗓音硬气，脸色却白得很。"谢谢你，我的好朋友，替我抢先说了。只要他肯行好告诉我，他究竟来搜的是什么具体的走私货，我马上就把宅子和钥匙都交由他查个遍。"
+「伯爵先生，」他跨进门来，身后跟着六七个人，说道，「很抱歉，我不得不向您通报一桩极不合时宜的搅扰。这位是卡马尼亚克先生，警务部门的一位官员。他说，据密报，大批走私的英国货和其他货物散匿在本乡一带，其中一部分就藏在您府上。我冒昧地以我所知向他担保，这情报再虚假不过；还说您必定乐于随时把府上每一间房、每一格小间、每一口橱柜都敞开任他查验。」
 
-"圣阿利尔伯爵会原谅我的，"卡马尼亚克答道，语气有点干巴巴，"我的指令不许我透露这一层；至于我奉命作全面搜查这一点，这张搜查状足以让伯爵先生知悉了。"
+「那是自然，」伯爵叫道，嗓音硬气，脸色却白得很。「谢谢你，我的好朋友，替我抢先说了。只要他肯行好告诉我，他究竟来搜的是什么具体的走私货，我马上就把宅子和钥匙都交由他查个遍。」
 
-"卡马尼亚克先生，我可否指望，"普拉纳尔插话道，"您允许圣阿利尔伯爵送一送他亲人的葬礼——他就在这里躺着，如您所见——"（他指了指棺材上的铭牌）"——为送他去拉雪兹神父公墓，一辆灵车此刻正在门口候着。"
+「圣阿利尔伯爵会原谅我的，」卡马尼亚克答道，语气有点干巴巴，「我的指令不许我透露这一层；至于我奉命作全面搜查这一点，这张搜查状足以让伯爵先生知悉了。」
+
+「卡马尼亚克先生，我可否指望，」普拉纳尔插话道，「您允许圣阿利尔伯爵送一送他亲人的葬礼——他就在这里躺着，如您所见——」（他指了指棺材上的铭牌）「——为送他去拉雪兹神父公墓，一辆灵车此刻正在门口候着。」
 
 ===Original===
 “That, I regret to say, I cannot permit. My instructions are precise; but the delay, I trust, will be but trifling. Monsieur le Comte will not suppose for a moment that I suspect him; but we have a duty to perform, and I must act as if I did. When I am ordered to search, I search; things are sometimes hid in such *bizarre* places. I can’t say, for instance, what that coffin may contain.”
@@ -102,23 +105,24 @@ The Count stole a quick glance at Planard.
 “Of course—of course; instantly—perfectly. What! Pierre de St. Amand? Not know him at a glance? No, no, poor fellow, I know him too well for that.”
 
 ===Chinese===
-"那个嘛，很遗憾，我不能允许。我的指令一清二楚；不过耽搁，我相信只是片刻的事。伯爵先生千万不要以为我怀疑他；但我们有职责在身，我行事就只得装作怀疑。奉命搜查，我就搜查；东西有时藏在些古怪（bizarre）得出奇的地方。比如说，那口棺材里装着什么，我就说不好。"
 
-"我亲人的遗体，皮埃尔·德·圣阿芒先生，"伯爵居高临下地答道。
+「那个嘛，很遗憾，我不能允许。我的指令一清二楚；不过耽搁，我相信只是片刻的事。伯爵先生千万不要以为我怀疑他；但我们有职责在身，我行事就只得装作怀疑。奉命搜查，我就搜查；东西有时藏在些古怪（bizarre）得出奇的地方。比如说，那口棺材里装着什么，我就说不好。」
 
-"哦！那么您见过他了？"
+「我亲人的遗体，皮埃尔·德·圣阿芒先生，」伯爵居高临下地答道。
 
-"见过？常见，太常见了！"伯爵显然颇为动情。
+「哦！那么您见过他了？」
 
-"我是说遗体？"
+「见过？常见，太常见了！」伯爵显然颇为动情。
+
+「我是说遗体？」
 
 伯爵飞快地瞟了普拉纳尔一眼。
 
-"没——没有，先生——就是说，只见过一小会儿。"又飞快地瞟了普拉纳尔一眼。
+「没——没有，先生——就是说，只见过一小会儿。」又飞快地瞟了普拉纳尔一眼。
 
-"不过我想，要认出他来，这点时间总还是够的吧？"那位先生旁敲侧击道。
+「不过我想，要认出他来，这点时间总还是够的吧？」那位先生旁敲侧击道。
 
-"当然——当然；一眼便认得——认得真切。什么话！皮埃尔·德·圣阿芒？看了一眼还认不出？不，不，可怜的人，我同他太熟了，不会认不出。"
+「当然——当然；一眼便认得——认得真切。什么话！皮埃尔·德·圣阿芒？看了一眼还认不出？不，不，可怜的人，我同他太熟了，不会认不出。」
 
 ===Original===
 “The things I am in search of,” said Monsieur Carmaignac, “would fit in a narrow compass—servants are so ingenious sometimes. Let us raise the lid.”
@@ -136,19 +140,20 @@ The Count stole a quick glance at Planard.
 “Of course Monsieur le Comte believes all that; but he does not know so well as I the legerdemain in use among servants, who are accustomed to smuggling. Here, Philippe, you must take off the lid of that coffin.”
 
 ===Chinese===
-"我要找的东西，"卡马尼亚克先生说，"占地很小——仆人们有时手巧得很。咱们把棺盖掀开吧。"
 
-"恕难从命，先生，"伯爵斩钉截铁地说，抢步到棺材边上，伸出一条手臂横在棺上，"我不能容许那般羞辱——那般亵渎。"
+「我要找的东西，」卡马尼亚克先生说，「占地很小——仆人们有时手巧得很。咱们把棺盖掀开吧。」
 
-"不会有任何亵渎的，先生——不过是掀一掀盖子；您可以留在房里。倘若结果如我们所愿，您还能有幸再看一眼您亲爱的亲人——真正是最后一眼。"
+「恕难从命，先生，」伯爵斩钉截铁地说，抢步到棺材边上，伸出一条手臂横在棺上，「我不能容许那般羞辱——那般亵渎。」
 
-"可是，先生，我不能。"
+「不会有任何亵渎的，先生——不过是掀一掀盖子；您可以留在房里。倘若结果如我们所愿，您还能有幸再看一眼您亲爱的亲人——真正是最后一眼。」
 
-"可是，先生，我必须。"
+「可是，先生，我不能。」
 
-"再说，那家伙——螺丝刀——拧最后一颗螺丝的时候断掉了；我以我神圣的名誉担保，这棺材里除了遗体，什么也没有。"
+「可是，先生，我必须。」
 
-"伯爵先生自然信得过这一切；只是他不像我这样深知那些惯于走私的仆人们惯用的戏法。菲利普，来，你把那口棺材的盖子卸下来。"
+「再说，那家伙——螺丝刀——拧最后一颗螺丝的时候断掉了；我以我神圣的名誉担保，这棺材里除了遗体，什么也没有。」
+
+「伯爵先生自然信得过这一切；只是他不像我这样深知那些惯于走私的仆人们惯用的戏法。菲利普，来，你把那口棺材的盖子卸下来。」
 
 ===Original===
 The Count protested; but Philippe—a man with a bald head, and a smirched face, looking like a working blacksmith—placed on the floor a leather bag of tools, from which, having looked at the coffin, and picked with his nail at the screw-heads, he selected a turnscrew, and, with a few deft twirls at each of the screws, they stood up like little rows of mushrooms, and the lid was raised. I saw the light, of which I thought I had seen my last, once more; but the axis of vision remained fixed. As I was reduced to the cataleptic state in a position nearly perpendicular, I continued looking straight before me, and thus my gaze was now fixed upon the ceiling. I saw the face of Carmaignac leaning over me with a curious frown. It seemed to me that there was no recognition in his eyes. Oh, heaven! that I could have uttered were it but one cry! I saw the dark, mean mask of the little Count staring down at me from the other side; the face of the pseudo-marquis also peering at me, but not so full in the line of vision; there were other faces also.
@@ -156,9 +161,10 @@ The Count protested; but Philippe—a man with a bald head, and a smirched face,
 “I see, I see,” said Carmaignac, withdrawing. “Nothing of the kind there.”
 
 ===Chinese===
+
 伯爵还在抗议；可是菲利普——一个秃头、花脸、模样像个打铁匠的人——把一只皮革工具袋放在地上，看了看棺材，用指甲剔了剔螺头，从中挑出一把螺丝刀，对着每颗螺丝利落地拧了几转，螺丝便像一排排小蘑菇般立了起来，棺盖掀开了。我又见到了光——我原以为已与它永诀的光；可视线仍僵直不动。因为我陷入僵住状态时，身子近乎笔直，我便一直径直望着前方；于是一躺进棺材，目光便落在了天花板上。我看见卡马尼亚克的脸俯视着我，眉头好奇地皱着。我看他眼里似乎没有认出谁来。哦，上天！哪怕能喊出一声也好啊！我看见小个子伯爵那张阴沉猥琐的假面，从另一侧死死盯着我；那位假侯爵的脸也探过来端详我，只是不那么正对视线；此外还有别的面孔。
 
-"看见了，看见了，"卡马尼亚克一面退开一面说，"那里头没有这类东西。"
+「看见了，看见了，」卡马尼亚克一面退开一面说，「那里头没有这类东西。」
 
 ===Original===
 “You will be good enough to direct your man to readjust the lid of the coffin, and to fix the screws,” said the Count, taking courage; “and—and—really the funeral *must* proceed. It is not fair to the people who have but moderate fees for night-work, to keep them hour after hour beyond the time.”
@@ -178,21 +184,22 @@ He pointed direct at the press, in which the clothes had just been locked up.
 “If you have not got it about you, it is quite unnecessary. Philippe, try your skeleton-keys with that press. I want it opened. Whose clothes are these?” inquired Carmaignac when, the press having been opened, he took out the suit that had been placed there scarcely two minutes since.
 
 ===Chinese===
-"有劳您吩咐您的人，把棺盖重新盖好，把螺丝拧上，"伯爵壮起胆子说，"还有——还有——葬礼实在必须进行了。人家夜里当差挣的不过区区几文，把他们一个钟头一个钟头地拖过时辰，太不公平了。"
 
-"圣阿利尔伯爵，再过几分钟您就走。棺材的事，我马上吩咐。"
+「有劳您吩咐您的人，把棺盖重新盖好，把螺丝拧上，」伯爵壮起胆子说，「还有——还有——葬礼实在必须进行了。人家夜里当差挣的不过区区几文，把他们一个钟头一个钟头地拖过时辰，太不公平了。」
+
+「圣阿利尔伯爵，再过几分钟您就走。棺材的事，我马上吩咐。」
 
 伯爵朝门口望去，看见一名宪兵；房间里还有两三名同样庄重魁伟的宪兵。伯爵烦躁难安；这局面越来越叫人受不住了。
 
-"既然这位先生对我送亲人下葬诸多为难，那就请你，普拉纳尔，代我随灵车走一趟吧。"
+「既然这位先生对我送亲人下葬诸多为难，那就请你，普拉纳尔，代我随灵车走一趟吧。」
 
-"再过几分钟，"那个不可救药的卡马尼亚克答道，"我得先劳驾您交出开那口柜子的钥匙。"
+「再过几分钟，」那个不可救药的卡马尼亚克答道，「我得先劳驾您交出开那口柜子的钥匙。」
 
 他直指着那口柜子——我的衣裳刚被锁进去的那口。
 
-"我——我没有异议，"伯爵说，"当然没有；只是那些柜子多年没动用了。我吩咐人去找钥匙。"
+「我——我没有异议，」伯爵说，「当然没有；只是那些柜子多年没动用了。我吩咐人去找钥匙。」
 
-"您若没随身带着，那大可不必。菲利普，拿你的万能钥匙开那口柜子。我要它打开。这是谁的衣服？"柜门一开，卡马尼亚克取出那套放进去还不到两分钟的衣裳，问道。
+「您若没随身带着，那大可不必。菲利普，拿你的万能钥匙开那口柜子。我要它打开。这是谁的衣服？」柜门一开，卡马尼亚克取出那套放进去还不到两分钟的衣裳，问道。
 
 ===Original===
 “I can’t say,” answered the Count. “I know nothing of the contents of that press. A roguish servant, named Lablais, whom I dismissed about a year ago, had the key. I have not seen it open for ten years or more. The clothes are probably his.
@@ -204,13 +211,14 @@ He pointed direct at the press, in which the clothes had just been locked up.
 “It strikes me that he possibly stole these clothes,” continued Carmaignac, “from the man in the coffin, who, in that case, would be Monsieur Beckett, and not Monsieur de St. Amand. For, wonderful to relate, Monsieur, the watch is still going! That man in the coffin, I believe, is not dead, but simply drugged. And for having robbed and intended to murder him, I arrest you, Nicolas de la Marque, Count de St. Alyre.”
 
 ===Chinese===
-"我说不上，"伯爵答道，"那口柜子里有什么我一概不知。有个刁滑的仆人，名叫拉布莱，约一年前被我辞退了，钥匙在他手里。我有十年开外没见这柜子开过。这衣裳多半是他的。"
 
-"这儿有名片，瞧，还有一条做了记号的手帕——上面绣着'R. B.'。他准是偷自一个姓贝克特的人——R. 贝克特。名片上写着：'贝克特先生，伯克利广场'；乖乖！还有一块怀表和一串图章；其中一枚上就刻着'R. B.'的起首字母。那个仆人拉布莱，一定是个彻头彻尾的惯贼！"
+「我说不上，」伯爵答道，「那口柜子里有什么我一概不知。有个刁滑的仆人，名叫拉布莱，约一年前被我辞退了，钥匙在他手里。我有十年开外没见这柜子开过。这衣裳多半是他的。」
 
-"他正是；您说得对，先生。"
+「这儿有名片，瞧，还有一条做了记号的手帕——上面绣着『R. B.』。他准是偷自一个姓贝克特的人——R. 贝克特。名片上写着：『贝克特先生，伯克利广场』；乖乖！还有一块怀表和一串图章；其中一枚上就刻着『R. B.』的起首字母。那个仆人拉布莱，一定是个彻头彻尾的惯贼！」
 
-"依我看，这些衣裳，他多半是偷自棺材里的那位，"卡马尼亚克继续道，"果真如此，那人便是贝克特先生，而不是德·圣阿芒先生了。因为，说来奇怪，先生，这块表还在走呢！棺材里那个人，我相信并没有死，只是被下了药。而您，因抢劫了他并图谋害他性命，我逮捕您，尼古拉·德·拉马尔克，圣阿利尔伯爵。"
+「他正是；您说得对，先生。」
+
+「依我看，这些衣裳，他多半是偷自棺材里的那位，」卡马尼亚克继续道，「果真如此，那人便是贝克特先生，而不是德·圣阿芒先生了。因为，说来奇怪，先生，这块表还在走呢！棺材里那个人，我相信并没有死，只是被下了药。而您，因抢劫了他并图谋害他性命，我逮捕您，尼古拉·德·拉马尔克，圣阿利尔伯爵。」
 
 ===Original===
 In another moment the old villain was a prisoner. I heard his discordant voice break quaveringly into sudden vehemence and volubility; now croaking—now shrieking, as he oscillated between protests, threats, and impious appeals to the God who will “judge the secrets of men!” And thus lying and raving, he was removed from the room, and placed in the same coach with his beautiful and abandoned accomplice, already arrested; and, with two gendarmes sitting beside them, they were immediately driving at a rapid pace towards the Conciergerie.
@@ -302,7 +310,8 @@ I divided the remainder of the summer and autumn between Switzerland and Italy.
 As the well-worn phrase goes, I was a sadder if not a wiser man. A great deal of the horrible impression left upon my mind was due, of course, to the mere action of nerves and brain. But serious feelings of another and deeper kind remained. My after life was ultimately formed by the shock I had then received. Those impressions led me—but not till after many years—to happier though not less serious thoughts; and I have deep reason to be thankful to the all-merciful Ruler of events, for an early and terrible lesson in the ways of sin.
 
 ===Chinese===
-在我那难忘的夜车赴巴黎途中，在车厢里翻检我文件的，正是她——化装得妙极了。凡尔赛舞会上轿辇里那位解语的神巫，也是她扮的。就我受那场精心设计的迷局影响而言，其用意是重新点燃我的兴致——他们担心，我对那位美丽伯爵夫人的兴趣也许会冷却。这套把戏对其他预定的受害人也自有其算计和效用；不过那些人眼下不必多讲。引进一具真正的尸体——从一个给巴黎的解剖学家们供货的人那里弄来的——并无真正的风险，反倒加深了神秘，让那位先知在城里的闲谈中、在他接见过的那些傻子们的脑海里，一直活灵活现。
+
+在我那难忘的夜车赴巴黎途中，在车厢里翻检我文件的，正是她——化装得妙极了。凡尔赛舞会上轿辇旁那位解语的魔术师，也是她扮的。就我受那场精心设计的迷局影响而言，其用意是重新点燃我的兴致——他们担心，我对那位美丽伯爵夫人的兴趣也许会冷却。这套把戏对其他预定的受害人也自有其算计和效用；不过那些人眼下不必多讲。引进一具真正的尸体——从一个给巴黎的解剖学家们供货的人那里弄来的——并无真正的风险，反倒加深了神秘，让那位先知在城里的闲谈中、在他接见过的那些傻子们的脑海里，一直活灵活现。
 
 那年夏天剩下的时光和秋天，我一半在瑞士，一半在意大利度过。
 

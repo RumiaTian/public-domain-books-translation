@@ -112,8 +112,6 @@ Jim laughed.
 
 「我也这么想。而且那些兔子也古怪；个头大，毛色很深。咱们出去跟他们一块儿坐坐吧。天哪！好一个闷热的晚上！」
 
----
-
 ===Original===
 Even as Mabel had said, that day fortnight found us all four, the four who had stifled and sweltered in Chelsea, flying through the cool and invigorating winds of the north. The road was in admirable condition, and I should not wonder if for the second time Jim’s big Napier went not noticeably below the legal limit. The servants had gone straight up, starting the same day as we, while we had got out at Perth, motored to Inverness, and were now, on the second day, nearing our goal. Never have I seen so depopulated a road. I do not suppose there was a man to a mile of it.
 
@@ -166,7 +164,7 @@ It was immediately after this that we came to the track up to the house, and in 
 ===Chinese===
 就在这之后不久，我们便拐上了通往宅子的那条小道，再过几分钟便进了门。进门一瞧，才发觉「猎墅」这称呼固不相宜，「农舍」这称呼也同样不称——我们这住所竟是这般宽敞，比例这般合宜，陈设这般齐全；而从巴克斯顿脸上洋溢出来的那份满意，已足为杂役房作最好的保证了。门厅里有一口大敞开的壁炉，还有两只庄重的大书橱，满满的尽是些严肃的典籍，仿佛某位有学问的牧师留下来的；我比旁人先换好赴晚餐的礼服下了楼，便到书橱前随手翻翻。后来——必有某种念头早已在我脑子里隐约地翻腾了许久，因为我一瞧见那书便扑了过去——我翻到了埃尔韦斯（Elwes）的《西北高地民俗志》（*Folklore of the North West Highlands*），从索引里查了「野兔」一条。随后我读到：
 
-「世人相信，能将自身化作禽兽者，并不仅仅是女巫。……有些男女，平日并不见有何可疑之处，也被认为能行此事，能穿上某些禽兽的躯壳，尤其是野兔的躯壳......据当地的迷信说，此类变怪之物，可凭其体型与毛色轻易辨识：其色近乎纯黑。」
+「世人相信，能将自身化作禽兽者，并不仅仅是女巫。……有些男女，平日并不见有何可疑之处，也被认为能行此事，能穿上某些禽兽的躯壳，尤其是野兔的躯壳……据当地的迷信说，此类变怪之物，可凭其体型与毛色轻易辨识：其色近乎纯黑。」
 
 ===Original===
 I was up and out early next morning, prey to the vivid desire that attacks many folk in new places﻿—namely, to look on the fresh country and the new horizons﻿—and, on going out, certainly the surprise was great. For I had imagined an utterly lonely and solitary habitation; instead, scarce half a mile away, down the steep brae-side at the top of which stood our commodious farmhouse, ran a typically Scotch village street, the hamlet no doubt of Achnaleish. So steep was this hillside that the village was really remote; if it was half a mile away in crow-flying measurement, it must have been a couple of hundred yards below us. But its existence was the odd thing to me: there were some four dozen houses, at the least, while we had not seen half that number since leaving Lairg. A mile away, perhaps, lay the shining shield of the western sea; to the other side, away from the village, I had no difficulty in recognising the river and the loch. The house, in fact, was set on a hog’s back; from all sides it must needs be climbed to. But, as is the custom of the Scots, no house, however small, should be without its due brightness of flowers, and the walls of this were purple with clematis and orange with tropaeolum. It all looked very placid and serene and homelike.
@@ -510,7 +508,7 @@ It was about two o’clock when these meetings finally broke up, and at once the
 Then vaguely, with a sense of impossibility, a thought flashed across me; again it flashed, more vividly. This time I left my hiding-place with considerable alacrity and went to find Jim down by the burn. I told him exactly what I had seen and what I believed it meant, and I fancy that his belief in the possibility of folklore entering the domain of practical life was very considerably quickened. In any case, it was not a quarter of an hour afterwards that the chauffeur and I were going, precisely as fast as the Napier was able, along the road to Lairg. We had not told the women what my conjecture was, because we believed that, making the dispositions we were making, there was no cause for alarm-sounding. One private signal only existed between Jim within the house that night and me outside. If my conjecture proved to be correct, he was to place a light in the window of my room, which I should see returning after dark from Lairg. My ostensible reason for going was to get some local fishing-flies.
 
 ===Chinese===
-大约两点钟光景，这些集会终于散了，随即全村的人都离开了街道、往山坡上去，情形颇像他们都要重新去做活。唯一古怪的是，没有一个人留下来：妇女和孩子也一样出去，都是两人一组、三人一伙的。其中几伙我颇无聊地望着，因为我草草下了结论，以为他们都不过是回去做各自的日常营生，便瞧见这一处一个女人和一个女孩在割枯死的蕨草和帚石楠。这倒合情合理，我便把望远镜转向别处。一伙又一伙，我看过去；他们全在做同一件事，割柴火......柴火。
+大约两点钟光景，这些集会终于散了，随即全村的人都离开了街道、往山坡上去，情形颇像他们都要重新去做活。唯一古怪的是，没有一个人留下来：妇女和孩子也一样出去，都是两人一组、三人一伙的。其中几伙我颇无聊地望着，因为我草草下了结论，以为他们都不过是回去做各自的日常营生，便瞧见这一处一个女人和一个女孩在割枯死的蕨草和帚石楠。这倒合情合理，我便把望远镜转向别处。一伙又一伙，我看过去；他们全在做同一件事，割柴火……柴火。
 
 随后，模糊地，带着一种不可思议之感，一个念头闪过我心头；它又一次闪过，愈发鲜明。这一回我相当敏捷地离开了藏身之处，下山涧去找吉姆。我把我所见的、以及我猜测它意味着什么，原原本本地告诉了他，我想，他之于民俗学可能闯进实际生活领域这一信念，是被大大地加深了。总之，不到一刻钟之后，司机和我便已沿着通往莱尔格的公路，以那辆纳皮尔所能开出的最快速度，飞驰而去了。我们没有把我的猜测告诉太太们，因为我们相信，只要按我们正在部署的去做，便没有理由拉响警报。当夜，在屋内的吉姆和在屋外的我之间，只存在一个私下的暗号。倘若我的猜测得到证实，他便在我房间的窗台上放一盏灯，我夜里从莱尔格赶回来时便可看见。我此行的明面理由，是要去买几枚本地的假蝇钓钩。
 

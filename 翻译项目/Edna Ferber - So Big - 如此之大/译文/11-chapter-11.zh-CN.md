@@ -168,7 +168,7 @@ By nine o’clock trading began to fall off. In a panic Selina realized that the
 ===Original===
 “To another street, Sobig﻿—”
 ===Chinese===
-「去另一条街，这么大——」
+「去另一条街，『这么大』——」
 
 ===Original===
 “Dirk!”
@@ -298,7 +298,7 @@ As she gathered up the reins he stood again in his doorway, cool, remote, his un
 ===Original===
 The sun was very hot. She took the boy’s hat off, passed her tender work-calloused hand over the damp hair that clung to his forehead. “It’s been fun, hasn’t it?” she said. “Like an adventure. Look at all the kind people we’ve met. Mr. Spanknoebel, and Mr. Talcott﻿—”
 ===Chinese===
-太阳很毒。她摘下孩子的帽子，用她那双做活了生茧却依然温柔的手，抚过他黏在前额上的湿头发。「这一路挺好玩儿的，是不是？」她说。「像一场探险。瞧咱们一路遇见的这些好人。斯潘克诺贝尔先生，还有塔尔科特先生——」
+太阳很毒。她摘下孩子的帽子，用她那双做活生茧却依然温柔的手，抚过他黏在前额上的湿头发。「这一路挺好玩儿的，是不是？」她说。「像一场探险。瞧咱们一路遇见的这些好人。斯潘克诺贝尔先生，还有塔尔科特先生——」
 
 ===Original===
 “And Mabel.”
@@ -353,7 +353,7 @@ Prairie Avenue at last, turning in at Sixteenth Street. It was like calm after a
 ===Original===
 There were groceries near Eighteenth, and at the other cross-streets﻿—Twenty-second, Twenty-sixth, Thirty-first, Thirty-fifth. They were passing the great stone houses of Prairie Avenue of the ’90s. Turrets and towers, cornices and cupolas, humpbacked conservatories, porte-cochères, bow windows﻿—here lived Chicago’s rich that had made their riches in pork and wheat and dry goods; the selling of necessities to a city that clamoured for them.
 ===Chinese===
-十八街左近有几家杂货铺，其余各条横街上也有一——二十二街、二十六街、三十一街、三十五街。他们正走过九十年代草原大道的那些石头大宅。角楼与塔楼，飞檐与穹顶，驼了背的暖房，通车门廊，凸肚窗——芝加哥的有钱人住在这儿，他们的钱财置在猪肉、麦子和干货上；置在把日用品卖给一座为它们嚷破了口的城市上。
+十八街左近有几家杂货铺，其余各条横街上也都有——二十二街、二十六街、三十一街、三十五街。他们正走过九十年代草原大道的那些石头大宅。角楼与塔楼，飞檐与穹顶，驼了背的暖房，通车门廊，凸肚窗——芝加哥的有钱人住在这儿，他们的钱财置在猪肉、麦子和干货上；置在把日用品卖给一座为它们嚷破了口的城市上。
 
 ===Original===
 “Just like me,” Selina thought, humorously. Then another thought came to her. Her vegetables, canvas covered, were fresher than those in the nearby markets. Why not try to sell some of them here, in these big houses? In an hour she might earn a few dollars this way at retail prices slightly less than those asked by the grocers of the neighbourhood.
@@ -363,7 +363,7 @@ There were groceries near Eighteenth, and at the other cross-streets﻿—Twenty
 ===Original===
 She stopped her wagon in the middle of the block on Twenty-fourth Street. Agilely she stepped down the wheel, gave the reins to Dirk. The horses were no more minded to run than the wooden steeds on a carrousel. She filled a large market basket with the finest and freshest of her stock and with this on her arm looked up a moment at the house in front of which she had stopped. It was a four-story brownstone, with a hideous high stoop. Beneath the steps were a little vestibule and a door that was the tradesmen’s entrance. The kitchen entrance, she knew, was by way of the alley at the back, but this she would not take. Across the sidewalk, down a little flight of stone steps, into the vestibule under the porch. She looked at the bell﻿—a brass knob. You pulled it out, shoved it in, and there sounded a jangling down the dim hallway beyond. Simple enough. Her hand was on the bell. “Pull it!” said the desperate Selina. “I can’t! I can’t!” cried all the prim dim Vermont Peakes, in chorus. “All right. Starve to death and let them take the farm and Dirk, then.”
 ===Chinese===
-她在二十四街那段街的中段停了车。她手脚轻捷地顺着车轮跳下来，把缰绳交给德克。这两匹马要跑的意思，比旋转木马上的木头马多不出一丝一毫。她挑车上最好最新鲜的菜装满一只大提篮，挎在臂弯，抬眼端详了一忽儿她停在这座宅子。这是一座四层楼的褐石宅子，带一道丑得扎眼的高门阶。门阶底下有一小间门厅和一扇门，那是送货人进出的入口。厨房的门，她知道，得绕后头小巷进去，可她偏不走那个。横过人行道，走下一小截石阶，进了廊子底下的小门厅。她端详那只门铃——一个黄铜旋钮。你把它拔出来，再推进去，昏暗的门厅深处便叮零零响起一串。够简单的了。她的手已经搭上铃钮。「拉呀！」走投无路的塞莉娜说。「我不敢！我不敢！」那一族拘谨黯淡的佛蒙特皮克家（Vermont Peakes），齐声喊道。「那好。那就饿死去，让他们把农庄收走，把德克也收走，拉倒。」
+她在二十四街那段街的中段停了车。她手脚轻捷地顺着车轮跳下来，把缰绳交给德克。这两匹马要跑的意思，比旋转木马上的木头马多不出一丝一毫。她挑车上最好最新鲜的菜装满一只大提篮，挎在臂弯，抬眼端详了一忽儿她停在门前的这座宅子。这是一座四层楼的褐石宅子，带一道丑得扎眼的高门阶。门阶底下有一小间门厅和一扇门，那是送货人进出的入口。厨房的门，她知道，得绕后头小巷进去，可她偏不走那个。横过人行道，走下一小截石阶，进了廊子底下的小门厅。她端详那只门铃——一个黄铜旋钮。你把它拔出来，再推进去，昏暗的门厅深处便叮零零响起一串。够简单的了。她的手已经搭上铃钮。「拉呀！」走投无路的塞莉娜说。「我不敢！我不敢！」那一族拘谨黯淡的佛蒙特皮克家（Vermont Peakes），齐声喊道。「那好。那就饿死去，让他们把农庄收走，把德克也收走，拉倒。」
 
 ===Original===
 At that she pulled the knob hard. Jangle went the bell in the hall. Again. Again.

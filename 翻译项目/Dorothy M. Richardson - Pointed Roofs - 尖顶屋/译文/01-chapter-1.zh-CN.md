@@ -59,9 +59,6 @@ There was nothing to look forward to now but governessing and old age. Perhaps M
 为什么他整个冬天每个星期天都来喝茶——一个星期天都没落下？如果他并不在意，为什么昨天他说“弹《求主同住》吧”，一遍遍地说“弹《求主同住》吧”？这么安静、一言不发又有什么用？他为什么不说“别走”，或者问“你什么时候回来？”伊芙说他看上去惨兮兮的。
 
 如今再没有什么可盼望的了，只有当家庭教师，然后老去。也许吉尔克斯小姐（Miss Gilkes）是对的。……摆脱掉男人和种种纷乱，让一切平平常常，就快活了。“下决心快活起来。没有一个可以惦记的人，你也*照样*能快活。……”她别着那枚大大的浮雕玉石胸针——长长的、白白的、手指扁扁的双手，还有那种轻轻的一笑。……手摇风琴已奏到最后一支曲子。最后的音群正翻涌之际，房门猛地开了。米丽亚姆一跃而起，摸索火柴。
-
----
-
 ===Original===
 Harriett came in waggling a thin brown paper parcel.
 
@@ -410,10 +407,7 @@ Miriam watched her as she went down the long room﻿—the great oval of dark ha
 
 “我去弄点热水来，”伊芙说，“咱们把自己打扮得漂漂亮亮的。”
 
-米丽亚姆望着她穿过长长的房间走去——深色头发拢成的大椭圆，纤细的脖颈，窄窄的背，绷紧的、丰润的小手垂在身侧，侧影里白白的，近腕处有一小块紫色的护垫。
-
----
-
+米丽亚姆望着她穿过长长的房间走去——深色头发拢成的大椭圆，纤细的脖颈，窄窄的背，绷紧的、丰润的小手垂在身侧，侧影里白白的，近腕处有一小块泛紫的印子。
 ===Original===
 When Miriam woke the next morning she lay still with closed eyes. She had dreamed that she had been standing in a room in the German school and the staff had crowded round her, looking at her. They had dreadful eyes﻿—eyes like the eyes of hostesses she remembered, eyes she had seen in trains and ’buses, eyes from the old school. They came and stood and looked at her, and saw her as she was, without courage, without funds or good clothes or beauty, without charm or interest, without even the skill to play a part. They looked at her with loathing. “Board and lodging﻿—privilege to attend Masters’ lectures and laundry (body linen only).” That was all she had thought of and clutched at﻿—all along, since first she read the Fräulein’s letter. Her keep and the chance of learning﻿﻿ … and Germany﻿—Germany, *das deutsche Vaterland*﻿—Germany, all woods and mountains and tenderness﻿—Hermann and Dorothea in the dusk of a happy village.
 
@@ -546,7 +540,7 @@ The sound of the breakfast bell came clanging up through the house. She hurried 
 ===Chinese===
 过了一会儿，哈丽特拿起一枚胸针，滑冰似的溜过房间，“塔-拉-拉-拉-咿-蒂！”她欢声唱道，“别磨蹭哦”，人就不见了。
 
-“我好看。”米丽亚姆喃喃道，一屁股站定在梳妆台前。“我好看——他们喜欢我——他们*喜欢*我。我以前怎么会不知道？”她没有照镜子。“他们都喜欢我，喜欢*我*。”
+“我好看。”米丽亚姆喃喃道，稳稳站定在梳妆台前。“我好看——他们喜欢我——他们*喜欢*我。我以前怎么会不知道？”她没有照镜子。“他们都喜欢我，喜欢*我*。”
 
 早饭铃的声音当当地穿过整座宅子传上来。她急忙跑到挂帘凹室自己那一侧。挂在那儿的是她那件旧的红色平针针织上衣和蓝裙子……再也不能穿了……就再穿一回……回头再换好了。她那件棕色厚重的最佳裙装——泡泡的抽褶袖、厚厚的打褶收拢的骨撑紧身胸衣——正拿在她手里。她又把它挂回挂钩上，飞快地穿上旧衣裳。那件针织上衣都磨得发亮了。“你们这些可爱的老伙计。”她咕哝着，胳膊滑进袖子。
 

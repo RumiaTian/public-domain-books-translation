@@ -253,7 +253,6 @@ Another man followed and, lifting the struggling girl, carried her into the draw
 ===Chinese===
 又一条汉子跟着进来，抱起拼命挣扎的姑娘，把她抬进了客厅。两人中有一个从口袋里掏出一只小铁瓶，瓶上接出一根软橡皮管，管子头上是一顶红色的大罩。擒她的人把手挪开，时间刚够把那罩子扣上她的脸。一个小小的旋塞被拧开了。米拉贝尔觉着脸上一股气扑来，一股奇异的甜味，跟着她的心便擂鼓般狂跳起来。她只道自己要死了，拼命扭动，想挣脱出去。
 
----
 ===Original===
 "She's all right," said Monty Newton, lifting an eyelid for a second. "Get a blanket." He turned fiercely to the whimpering girl behind him. "Shut up, you!" he said savagely. "Do you want to rouse the whole house?"
 

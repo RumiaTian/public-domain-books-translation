@@ -80,8 +80,6 @@ From Trask’s viewpoint, it wasn’t ridiculous at all. He merely mentioned tha
 
 在特拉斯克看来，这一点也不荒唐。他只是提了一句，说安德雷·邓南是个精神失常的疯子，便不再往下说了。
 
----
-
 ===Original===
 
 The *Victrix* was not completely unrepairable, although quite beyond the resources at hand. A fully equipped engineer-ship from Marduk could patch her hull and replace her Dillinghams and her Abbot lift-and-drive engines and make her temporarily spaceworthy, until she could be gotten to a shipyard. They concentrated on repairing the *Nemesis*, and in another two weeks she was ready for the voyage.
@@ -116,7 +114,7 @@ The Mardukans talked a lot about democracy. They thought well of it; their gover
 
 「不，我看不会。大家只会惊得目瞪口呆——原来太空维京人并不是身高十二英尺、像琐罗亚斯德的鬼东西兽（damnthing）一样长着三只角、像法夫纳曼提克尔兽（Fafnir mantichore）一样拖着条带刺尾巴的怪物——光顾着吃惊，再小的出入就一概注意不到了。从长远看，说不定还有好处。埃德瓦德王储会喜欢你的太空维京人。他非常反对阶级分野和种姓偏见。他说，非得把这些清除干净，民主才能真正运转起来。」
 
-马杜克人满口谈民主。他们对民主评价很高；他们的政府是代议制民主。同时也是世袭君主制——如果这两样搁在一起还能自圆其说的话。
+马杜克人满口谈民主。他们对民主评价很高；他们的政府是代议制民主。同时也是世袭君主制——如果这两样搁在一起还能自圆其说的话。特拉斯克试图解释剑世界的政治与社会结构，在本特里克那里同样遭遇了不解。
 
 「嗐，这在我听来分明就是封建制度嘛！」
 
@@ -125,8 +123,6 @@ The Mardukans talked a lot about democracy. They thought well of it; their gover
 「那么，要是某个男爵领的子民造反呢？国王难道不会派兵去支援男爵吗？」
 
 「哪儿来的兵？除了贴身卫队，再加上维持王都治安、守卫王家领地的那点人手，国王手里一个兵也没有。他若要兵，得向大贵族去讨；大贵族得向他们的封臣男爵去讨，男爵再征召自己的子民来出兵。」这也是人们对格拉姆的安格斯国王不满的又一条根由；他一直在雇星外雇佣兵扩充兵力。「再说，子民们也不会帮着别家男爵去压迫他的子民；下一个说不定就轮到自家头上。」
-
----
 
 ===Original===
 
@@ -191,8 +187,6 @@ He wished Otto Harkaman were there. All he knew of history was the little he had
 「嗐，人民*就*是政府嘛。人民绝不会立法把自己变成奴隶。」
 
 他真希望奥托·哈卡曼此刻在场。他对历史的全部所知，无非是读哈卡曼的几本书得来的那一点，再加上舰上超空间里、在里文顿的夜晚那些漫无边际的长谈。可是他确信，哈卡曼准能举出成百上千个实例，发生在几十颗星球上、绵延十多个世纪，那里的人民恰恰就干出了这种事，而且直到无可挽回之后，仍然不明白自己干了什么。
-
----
 
 ===Original===
 

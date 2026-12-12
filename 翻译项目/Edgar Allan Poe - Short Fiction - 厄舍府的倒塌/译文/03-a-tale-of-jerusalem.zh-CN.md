@@ -25,7 +25,9 @@ Simeon, Abel-Phittim, and Duzi-Ben-Levi were the Gizbarim, or sub-collectors of 
 
 ===Chinese===
 
-鬃毛倒竖的灰白，爬上了他僵硬的额头——
+他任凭那灰白之发，
+
+在僵硬的额前倒竖起——（Intensos rigidam in frontem ascendere canos / Passus erat—）
 
 ——卢坎《论加图》（Lucan, De Catone）
 
@@ -131,7 +133,7 @@ It was not until the basket had arrived within a few feet of the Gizbarim that a
 
 「这是一头头生的羊羔，」亚伯·菲蒂姆说，「我听得出它嘴唇的咩咩声，看得出它四肢天真的蜷卧。它的眼睛比胸牌上的宝石还美，它的肉像希伯仑的蜂蜜。」
 
-「这是巴珊草场上一头养肥的牛犊，」法利赛人说，「异教徒待我们好得出奇——我们来高声唱一篇诗篇——我们拿萧和琴来谢恩——拿竖琴和哈嘎布——拿基瑟琴和萨布卡！」
+「这是巴珊草场上一头养肥的牛犊，」法利赛人说，「异教徒待我们好得出奇——我们来高声唱一篇诗篇——我们拿箫和琴来谢恩——拿竖琴和哈嘎布——拿基瑟琴和萨布卡！」
 
 直到那筐子升到离吉兹巴林只有几尺的地方，一声低低的哼哼才叫他们觉出：那是一头个头不小的猪。
 

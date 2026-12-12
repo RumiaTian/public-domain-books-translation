@@ -24,15 +24,11 @@ And now it had come to the surface and was with her all the time. Away in the di
 
 而今它已浮上表面，时时刻刻同她在一起。远处填满天际的，是家里的生活。天际之外，永远隐没进某种外层黑暗里去的，是她关于烦恼、疾病与死亡的旧观念。它们一度总在近旁，随时准备出击，把冰冷的手搭上一切。它们还会回来，但将会变了样。再不必怕它们了。她已经见过它们变化。而等它们终于回来、她面前再没有别的东西的时候，它们也仍将变化着。“去吧去吧，老幽灵。”她说，它们显得又友善、又含着笑。她的父亲和母亲——她小时候曾带着突然涌上的苦泪，预见过他们的败落与死亡——如今正在冈纳斯伯里那幢灯火明亮的小小别墅里，一步一步走向这些幽灵似的东西。来纽兰兹之前的那个冬天，她曾在那里望着他们。他们俩之间有一个共同的秘密，感觉不到黑暗。他们的眼睛无忧无虑、亮亮的。她曾吃了一惊，听见他们在自己房间里说着话、一同笑起来。他们的眼睛常常是若有所思的，仿佛正望着一幅画。每逢有个由头，她就为这个念头放声大笑，而每逢她放声大笑，他们总要朝她望过来。他们懂了么？他们可知道，在她身上笑着的，正是他们自己？一家人只要有个由头，原就该一同大笑。她觉得，她自己这长大成人的笑，是一切可怕年月的终结。再过三个星期，就是那两场婚礼。家里的来信亮闪闪地写满了越积越多的赠礼、一件件新做的衣裳。米丽亚姆觉得它们都是她自己的；她会在它们圆满齐全的最后最美好的时刻，把它们全都看到。她将拥有这一切，连同她那份对萨拉与哈丽特的骄傲——她们那两条洒满阳光的溪流般流出去的生命。而与此同时，就在她双手之间的，是纽兰兹。三个星期的、无忧无虑的美丽的日日夜夜。没有尽头。
 
----
-
 ===Original===
 The roses were in bud. Every day she managed to visit them at least once, running out alone into the garden at twilight and coming back rich with the sense of the twilit green garden and the increasing stripes of colour between the tight shining green sheaths.
 
 ===Chinese===
 玫瑰都打苞了。每天她总要设法去看它们至少一回，独自在暮色里跑进花园，回来时满载着那暮色中青翠花园的感觉，还有紧绷绷、亮闪闪的绿鞘之间日渐增多的一道道色彩。
-
----
 
 ===Original===
 There had been no more talk of painting lessons. The idea had died in Mrs. Corrie’s mind the day after it had been born and a strange interest, something dreadful that was happening in London had taken its place. It seemed to absorb her completely and to spread a strange curious excitement throughout the house. She sent a servant every afternoon up to the station for an evening newspaper. The pink papers disappeared, but she was perpetually making allusions to their strange secret in a way that told Miriam she wanted to impart it and that irritated without really arousing her interest. She felt that anything that was being fussed over in pink evening papers was probably really nothing at all. She could not believe that anything that had such a strange effect on Mrs. Corrie could really interest her. But she longed to know exactly what the mysterious thing was. If it was simply a divorce case Mrs. Corrie would have told her about it, dropping out the whole story abstractedly in one of her little shocked sentences and immediately going on to speak of something else. She did not want to hear anything more about divorce; all her interested curiosity in divorced people had been dispersed by her contact with the Kronens. They had both been divorced and their lives were broken and muddly and they were not sure of themselves. Mrs. Kronen was strong and alone. But she was alone and would always be. If it were a murder everybody would talk about it openly. It must be something worse than a murder or a divorce. She felt she must know, must make Mrs. Corrie tell her and knew at the same time that she did not want to be distracted from the pure solid glory of the weeks by sharing a horrible secret. The thing kept Mrs. Corrie occupied and interested and left her free to live undisturbed. It was a barrier between them. And yet﻿ ﻿… something that a human being had done that was worse than a murder or a divorce.
@@ -70,15 +66,11 @@ There had been no more talk of painting lessons. The idea had died in Mrs. Corr
 
 “那是天底下顶顶可怕的事。简直像《圣经》里的事。”科里太太说着，逃进屋里去了。
 
----
-
 ===Original===
 Little cities burning and flaring in a great plain until everything was consumed. Everything beginning again﻿—clean. Would London be visited by destruction? Humanity was as bad now as in Bible days. It made one feel cold and sick. In the midst of the beauty and happiness of England﻿—awful things, the worst things there were. What awful faces those people must have. It would be dreadful to see them.
 
 ===Chinese===
 小小的城池在大平原上焚烧、腾焰，直到一切烧尽。一切重新开始——干干净净。毁灭也会临到伦敦么？如今的人类和《圣经》时代一样坏。这让人发冷、发呕。就在英格兰的美与幸福正当中——可怕的东西，顶顶坏的东西。那些人必定长着多么可怕的脸。见到他们将是可怕的。
-
----
 
 ===Original===
 At the weekend the house seemed full of little groups of conspirators, talking in corners, full of secret glee﻿ ﻿… someone describing a room, drawn curtains and candlelight at midday﻿ ﻿… wonderful﻿ ﻿… and laughing. Why did they laugh? A candlelit room in the midst of bright day﻿ ﻿… wonderful, like a shrine.
@@ -89,8 +81,6 @@ The low-toned talk went on, in Mr. Corrie’s little study behind the half-clos
 
 压低嗓音的谈话继续着，在科里先生那间小书房里、半掩的门后，在门厅的角落里。有人提到一些名字——写那些戏的那人的名字，克罗嫩太太的“天才”。米丽亚姆只有在独自一人时才能记起，那是个属于林间春光的名字。想到这个名字也牵涉在这可怕的神秘里，她反而觉得安心。她的同情隐隐约约地转向伦敦那一小块耻辱，她的兴味便渐渐熄下去了。
 
----
-
 ===Original===
 The general preoccupation and excitement seemed to destroy her link with the household. As soon as the children’s tea was over she felt herself free. A strange tall woman came to stay in the house, trailing about in long jewelled dresses with a slight limp; Miss Tower, Mrs. Corrie called her Jin. But the name did not belong to her. Miriam could not think of any name that would belong to her﻿ ﻿… talking to Mrs. Corrie at lunch with amused eyes and expressionless, small fine features of some illness that was going to kill her in eight or ten years, of her friends, talking about her men friends as if they were boys to be cried over. “Why don’t you marry him?” Mrs. Corrie would say of one or another. How happy the man would be, thought Miriam, gazing into the strange eyes and daring her to marry anyone and alter the eyes. Miss Tower spoke to her now and again as if she had known her all her life. One day after lunch she suddenly said, “You ought to smile more often﻿—you’ve got pretty teeth; but you forget about them. Don’t forget about them”; and one evening she came into her room just as she was beginning to undress and stood by the fire and said, “Your evening dresses are all wrong. You should have them cut higher, above the collarbone﻿—or much lower﻿—don’t forget. Don’t forget, you could be charming.”
 Mrs. Corrie came in herself the next evening and gave Miriam a full-length cabinet photograph of herself, suddenly. Afterwards she heard her saying to Kate on the landing, “Let the poor thing rest when she can,” and they both went into Kate’s room.
@@ -100,15 +90,11 @@ Mrs. Corrie came in herself the next evening and gave Miriam a full-length cabi
 
 第二天傍晚，科里太太竟亲自进了她的房间，突然送给米丽亚姆一张她自己的全身照片（cabinet photograph）。随后她听见她在楼梯平台上对凯特（Kate）说：“能让这可怜的人儿歇的时候就让她歇歇吧。”接着她们俩进了凯特的房间。
 
----
-
 ===Original===
 Every day as soon as the children’s tea was over she fled to her room. The memory of Mrs. Corrie’s little sketchbook had haunted her for days. She had bought a block and brushes, a small box of paints and a book on painting in water colours. For days she painted, secure in the feeling of Mrs. Corrie and Kate occupied with each other. She filled sheet after sheet with swift efforts to recall Brighton skies﻿—sunset, the red mass of the sun, the profile of the cliffs, the sky clear or full of heavy cloud, the darkness of the afternoon sea streaked by a path of gold, bird-specks, above the cliffs, above the sea. The painting was thick and confused, the objects blurred and ran into each other, the image of each recalled object came close before her eyes, shaking her with its sharp reality, her heart and hand shook as she contemplated it, and her body thrilled as she swept her brushes about. She found herself breathing heavily and deeply, sure each time of registering what she saw, sweeping rapidly on until the filled paper confronted her, a confused mass of shapeless images, leaving her angry and cold. Each day what she had done the day before thrilled her afresh and drove her on, and the time she spent in contemplation and hope became the heart of the days as April wore on.
 
 ===Chinese===
-每天，孩子们的茶点一结束，她就逃回自己房间。科里太太那本小小写生簿的记忆，一连好几天缠着她。她买了一本画纸本（block）、几支画笔、一小盒颜料和一本讲水彩画的书。一连多日她画着画，心里安稳，知道科里太太和凯特正彼此忙着彼此。她一张接一张地画满画纸，飞快地试着追回布莱顿（Brighton）的天空——落日，太阳那红彤彤的一团，断崖的侧影，或澄澈或堆满重云的天，午后海面的幽暗被一条金色的小径划开，鸟雀的墨点点，在断崖之上，在大海之上。画出来的东西又厚又乱，物象模糊洇散、彼此渗透，每一个追回的物象的影像直逼到她眼前，用它锋利的真实撼着她，她凝视它时，心和手都在抖，她挥动画笔时，浑身战栗。她发觉自己呼吸又重又深，每一次都确信这回总算把她看见的记了下来，飞快地一路画下去，直到画满的纸迎面对着她——一团乱糟糟、不成形状的影像——留下她又恼又冷。每一天，前一天画下的东西都重新让她激动、催着她往前，而她花在凝望与盼望上的光阴，随着四月一天天过去，成了这些日子的心脏。
-
----
+每天，孩子们的茶点一结束，她就逃回自己房间。科里太太那本小小写生簿的记忆，一连好几天缠着她。她买了一本画纸本（block）、几支画笔、一小盒颜料和一本讲水彩画的书。一连多日她画着画，心里安稳，知道科里太太和凯特正彼此厮守着忙活。她一张接一张地画满画纸，飞快地试着追回布莱顿（Brighton）的天空——落日，太阳那红彤彤的一团，断崖的侧影，或澄澈或堆满重云的天，午后海面的幽暗被一条金色的小径划开，鸟雀的墨点点，在断崖之上，在大海之上。画出来的东西又厚又乱，物象模糊洇散、彼此渗透，每一个追回的物象的影像直逼到她眼前，用它锋利的真实撼着她，她凝视它时，心和手都在抖，她挥动画笔时，浑身战栗。她发觉自己呼吸又重又深，每一次都确信这回总算把她看见的记了下来，飞快地一路画下去，直到画满的纸迎面对着她——一团乱糟糟、不成形状的影像——留下她又恼又冷。每一天，前一天画下的东西都重新让她激动、催着她往前，而她花在凝望与盼望上的光阴，随着四月一天天过去，成了这些日子的心脏。
 
 ===Original===
 On the last day of Jin Tower’s visit, Miriam came in from the garden upon Mrs. Corrie sitting in the hall with her guest. Jin was going and was sorry that she was going. But Miriam saw that her gladness was as great as her sorrow. It always would be. Whatever happened to her. Mrs. Corrie was sitting at her side bent from the waist with her arms stretched out and hands clasped beyond her knees. Miriam was amazed to see how much Mrs. Corrie had been talking, and that she was treating Jin’s departure as if it were a small crisis. There was a touch of soft heat and fussiness in the air. Mrs. Corrie’s features were discomposed. They both glanced at her as she came across the hall and she smiled, awkwardly and half paused. Her mind was turned towards her vision of a great cliff in profile against a still sky with a deep sea brimming to its feet in a placid afterglow; the garden with its lawn and trees, its bushiness and its buttons of bright rosebuds had seemed small and troubled and talkative in comparison. In her slight pause she offered them her vision, but knew as she went on upstairs that her attitude had said, “I am the paid governess. You must not talk to me as you would to each other; I am an inferior and can never be an intimate.” She was glad that Jin had left off coming to her room. She did not want intimacy with anyone if it meant that strained fussiness in the hall. Meeting Mrs. Corrie later on the landing she asked with a sudden sense of inspiration whether she might have her meal in her room, adding in an insincere effort at explanation that she wanted to do some reading up for the children. Mrs. Corrie agreed with an alacrity that gave her a vision of possible freedom ahead and a shock of apprehension. Perhaps she had not succeeded even so far as she thought in living the Newlands social life. She spent the evening writing to Eve, asking her if she remembered sea scenes at Weymouth and Brighton, pushing on and on weighed down by a sense of the urgency of finding out whether to Eve the registration and the recalling of her impressions was a thing that she must either do or lose hold of some essential thing﻿ ﻿… she felt that Eve would somehow admire her own stormy emphasis but would not really understand how much it meant to her. She remembered Eve’s comparison of the country round the Greens’ house to Leader landscapes﻿—pictures, and how delightful it had seemed to her that she had such things all round her to look at. But her thoughts of the great brow and downward sweep of cliff and the sea coming up to it was not a picture, it was a thing; her cheeks flared as she searched for a word﻿—it was an experience, perhaps the most important thing in life﻿—far in away from any “glad mask,” a thing belonging to that strange inner life and independent of everybody. Perhaps it was a betrayal, a sort of fat noisy gossiping to speak of it even to Eve. “You’ll think I’m *mad*,” she concluded, “but I’m not.”
@@ -120,4 +106,4 @@ On the last day of Jin Tower’s visit, Miriam came in from the garden upon Mrs.
 When the letter was finished the Newlands life seemed very remote. She was alone in a strange, luxurious room that did not belong to her, lit by a hard electric light that had been put there by some hardworking mechanic to whom the house was just a house with electric fittings. She felt a touch of the half-numb half-feverish stupor that had been her daily mood at Banbury Park. She would go on teaching the Corrie children, but her evenings in future would be divided between unsuccessful efforts to put down her flaming or peaceful sunset scenes and to explain their importance to Eve.
 
 ===Chinese===
-信号好了，纽兰兹的生活显得非常遥远。她独自在一间豪华而陌生的、不属于她的房间里，头顶亮着一道硬邦邦的电灯光——那灯是哪个卖力气的匠人装上去的，对那匠人来说，这宅子不过是一所装了电灯的宅子。她感到了一点那种半麻木、半发热的昏沉——在班伯里园，这曾是她天天的心境。她还要继续教科里家的孩子，可她往后的夜晚，将分成两半：一半用来徒劳地试着把她那些火焰般或宁静的落日景象落到纸面，一半用来向伊芙解释它们的重要性。
+信写好了，纽兰兹的生活显得非常遥远。她独自在一间豪华而陌生的、不属于她的房间里，头顶亮着一道硬邦邦的电灯光——那灯是哪个卖力气的匠人装上去的，对那匠人来说，这宅子不过是一所装了电灯的宅子。她感到了一点那种半麻木、半发热的昏沉——在班伯里园，这曾是她天天的心境。她还要继续教科里家的孩子，可她往后的夜晚，将分成两半：一半用来徒劳地试着把她那些火焰般或宁静的落日景象落到纸面，一半用来向伊芙解释它们的重要性。

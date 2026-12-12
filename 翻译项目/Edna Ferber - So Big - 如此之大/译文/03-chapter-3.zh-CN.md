@@ -4,7 +4,7 @@
 The Klaas Pools lived in a typical High Prairie house. They had passed a score like it in the dusk. These sturdy Holland-Americans had built here in Illinois after the pattern of the squat houses that dot the lowlands about Amsterdam, Haarlem, and Rotterdam. A row of pollards stood stiffly by the roadside. As they turned in at the yard Selina’s eye was caught by the glitter of glass. The house was many-windowed, the panes the size of pocket-handkerchiefs. Even in the dusk Selina thought she had never seen windows sparkle so. She did not then know that spotless windowpanes were a mark of social standing in High Prairie. Yard and dwelling had a geometrical neatness like that of a toy house in a set of playthings. The effect was marred by a clothesline hung with a dado of miscellaneous wash﻿—a pair of faded overalls, a shirt, socks, a man’s drawers carefully patched and now bellying grotesquely in the breeze like a comic tramp turned bacchanal. Selina was to know this frieze of nether garments as a daily decoration in the farm-wife’s yard.
 
 ===Chinese===
-克拉斯·普尔家住的是一座典型的高草原房子。暮色里，他们一路已经走过二十来座一模一样的。这些结结实实的荷兰裔美国人，照着阿姆斯特丹、哈勒姆（Haarlem）、鹿特丹（Rotterdam）四周低地上星星点点的那些低矮房子的式样，在伊利诺伊这儿盖起了自己的家。路边一排截头树直挺挺地立着。车子拐进院子时，一片玻璃的闪光攫住了塞莉娜的眼睛。这房子开着一扇扇窗，玻璃只有手帕大小。即便在暮色里，塞莉娜也觉得从没见过哪家的窗玻璃这样亮。她那时还不知道，一尘不染的窗玻璃，在高草原上是身分体面的标志。院子和住房有种几何图形般的齐整，像一套玩具里的小房子。只是这效果叫一根晾衣绳破了相：绳上垂着一圈五花八门的换洗衣裳，像给房子添了道墙裙——一条褪色的工装裤，一件衬衫，几双袜子，还有一条细心补缀过的男人衬裤，这会儿正在风里古里古怪地鼓着胀着，活像个改行当酒神的滑稽流浪汉。塞莉娜日后会知道，这条下身衣物缀成的横饰带，是农妇院子里天天张挂的装饰。
+克拉斯·普尔家住的是一座典型的高草原房子。暮色里，他们一路已经走过二十来座一模一样的。这些结结实实的荷兰裔美国人，照着阿姆斯特丹、哈勒姆（Haarlem）、鹿特丹（Rotterdam）四周低地上星星点点的那些低矮房子的式样，在伊利诺伊这儿盖起了自己的家。路边一排截头树直挺挺地立着。车子拐进院子时，一片玻璃的闪光攫住了塞莉娜的眼睛。这房子开着一扇扇窗，玻璃只有手帕大小。即便在暮色里，塞莉娜也觉得从没见过哪家的窗玻璃这样亮。她那时还不知道，一尘不染的窗玻璃，在高草原上是身份体面的标志。院子和住房有种几何图形般的齐整，像一套玩具里的小房子。只是这效果叫一根晾衣绳破了相：绳上垂着一圈五花八门的换洗衣裳，像给房子添了道墙裙——一条褪色的工装裤，一件衬衫，几双袜子，还有一条细心补缀过的男人衬裤，这会儿正在风里古里古怪地鼓着胀着，活像个改行当酒神的滑稽流浪汉。塞莉娜日后会知道，这条下身衣物缀成的横饰带，是农妇院子里天天张挂的装饰。
 
 ===Original===
 Peering down over the high wheel she waited for Klaas Pool to assist her in alighting. He seemed to have no such thought. Having jumped down, he was throwing empty crates and boxes out of the back of the wagon. So Selina, gathering her shawls and cloak about her, clambered down the side of the wheel and stood looking about her in the dim light, a very small figure in a very large world. Klaas had opened the barn door. Now he returned and slapped one of the horses smartly on the flank. The team trotted obediently off to the barn. He picked up her little hidebound trunk. She took her satchel. The yard was quite dark now. As Klaas Pool opened the kitchen door the red mouth that was the open draught in the kitchen stove grinned a toothy welcome at them.
@@ -154,7 +154,7 @@ Selina laughed delightedly. “Not really! Do come in. This is a good place, don
 Jakob Hoogendunk grunted and plodded across the room, the trunk lurching perilously above his bowlegged stride. He set it down with a final thump, wiped his nose with the back of his hand﻿—sign of a task completed﻿—and surveyed the trunk largely, as if he had made it. “Thank you, Mr. Hoogendunk,” said Selina, and put out her hand. “I’m Selina Peake. How”﻿—she couldn’t resist it﻿—“how did you leave Rip?”
 
 ===Chinese===
-雅各布·胡根敦克哼了一声，一路蹬蹬地趟过屋子，那口箱子在他罗圈腿的步子顶上摇摇欲坠。他把箱子咚的一声顿到底，用手背抹了抹鼻子——活计完工的记号——然后大大咧咧地打量那口箱子，仿佛它是他亲手做的。「谢谢您，胡根敦克先生。」塞莉娜说着，伸出手去。「我是塞莉娜·皮克。您来的时候——」她实在忍不住——「里普（Rip）他可好啊？」
+雅各布·胡根敦克哼了一声，一路蹬蹬地趟过屋子，那口箱子在他罗圈腿的步子顶上摇摇欲坠。他把箱子咚的一声顿到底，用手背抹了抹鼻子——活计完工的记号——然后大大咧咧地打量那口箱子，仿佛它是他亲手做的。「谢谢您，胡根敦克先生。」塞莉娜说着，伸出手去。「我是塞莉娜·皮克。您来的时候——」她实在忍不住——「瑞普（Rip）他可好啊？」
 
 ===Original===
 It was characteristic of her that in this grizzled hired man, twisted with rheumatism, reeking of mould and manure, she should see a direct descendant of those gnarled and bearded bowlers so mysteriously encountered by Rip Van Winkle on that fatal day in the Kaatskills. The name, too, appealed to her in its comic ugliness. So she laughed a soft little laugh; held out her hand. The man was not offended. He knew that people laughed when they were introduced. So he laughed, too, in a mixture of embarrassment and attempted ease, looking down at the small hand extended to him. He blinked at it curiously. He wiped his two hands down his thighs, hard; then shook his great grizzled head. “My hand is all muck. I ain’t washed up yet,” and lurched off, leaving Selina looking rather helplessly down at her own extended hand. His clatter on the wooden stairway sounded like cavalry on a frozen road.
@@ -374,7 +374,7 @@ Well. That meant nothing. *Woorden boek.* *Woorden b*﻿—Dimly the meaning of 
 Mrs. Pool glanced around. “School teacher he gave it to Roelf time he quit last year for spring planting. A word book. In it is more as a hundred thousand words, all different.”
 
 ===Chinese===
-普尔太太回头看了一眼。「去年开春下种他不念了，女教师就把这本给了鲁尔夫。一本词书。里头有十多万个词，个个都不一样。」
+普尔太太回头看了一眼。「去年开春下种他不念了，教书先生就把这本给了鲁尔夫。一本词书。里头有十多万个词，个个都不一样。」
 
 ===Original===
 Selina flung a good night over her shoulder and made for the stairway. He should have all her books. She would send to Chicago for books. She would spend her thirty dollars a month buying books for him. He had been reading the dictionary!

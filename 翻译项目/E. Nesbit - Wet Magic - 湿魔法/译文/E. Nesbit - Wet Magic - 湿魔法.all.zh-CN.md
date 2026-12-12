@@ -32,25 +32,25 @@ To
 
  肯特（Kent）
 
-## I. Sabrina Fair / 一、萨布丽娜集市
+## I. Sabrina Fair / 一、美丽的萨布丽娜
 
 ===Original===
 That going to the seaside was the very beginning of everything﻿—only it seemed as though it were going to be a beginning without an end, like the roads on the Sussex downs which look like roads and then look like paths, and then turn into sheep tracks, and then are just grass and furze bushes and tottergrass and harebells and rabbits and chalk.
 
 ===Chinese===
-去海边度假，正是一切事情的开端——只是它看上去像是一个没有尽头的开端，就像苏塞克斯丘陵草原上的路：起初好好儿的像条路，接着变得像条小径，再变成羊肠兽道，到末了就只剩下青草、荆豆丛、摇摇草、风铃花、兔子和白垩土了。
+去海边度假，正是一切事情的开端——只是它看上去像是一个没有尽头的开端，就像萨塞克斯丘陵草原上的路：起初好好儿的像条路，接着变得像条小径，再变成羊肠兽道，到末了就只剩下青草、荆豆丛、摇摇草、风铃花、兔子和白垩土了。
 
 ===Original===
 The children had been counting the days to The Day. Bernard indeed had made a calendar on a piece of cardboard that had once been the bottom of the box in which his new white sandshoes came home. He marked the divisions of the weeks quite neatly in red ink, and the days were numbered in blue ink, and every day he crossed off one of those numbers with a piece of green chalk he happened to have left out of a penny box. Mavis had washed and ironed all the dolls’ clothes at least a fortnight before The Day. This was thoughtful and farsighted of her, of course, but it was a little trying to Kathleen, who was much younger and who would have preferred to go on playing with her dolls in their dirtier and more familiar state.
 
 ===Chinese===
-孩子们一直掰着指头数"大日子"还有几天。伯纳德（Bernard）果真用一块硬纸板做了本日历——那纸板原是装他那双新白帆布鞋的鞋盒底。他用红墨水整整齐齐地标出每周的分隔，日子用蓝墨水编上号，每天还要用一截绿粉笔划掉其中一个号码——那截粉笔，是他碰巧从一便士一盒的粉笔盒里省下来的。梅维斯（Mavis）早在"大日子"前至少两个星期，就把娃娃们的衣裳全都洗好熨平了。这当然很见她的细心与远虑，只是有点儿难为了凯思琳（Kathleen）：她年纪小得多，情愿让娃娃们保持那副更脏也更熟悉的老样子，接着跟它们玩。
+孩子们一直掰着指头数“大日子”还有几天。伯纳德（Bernard）果真用一块硬纸板做了本日历——那纸板原是装他那双新白帆布鞋的鞋盒底。他用红墨水整整齐齐地标出每周的分隔，日子用蓝墨水编上号，每天还要用一截绿粉笔划掉其中一个号码——那截粉笔，是他碰巧从一便士一盒的粉笔盒里省下来的。梅维斯（Mavis）早在“大日子”前至少两个星期，就把娃娃们的衣裳全都洗好熨平了。这当然很见她的细心与远虑，只是有点儿难为了凯思琳（Kathleen）：她年纪小得多，情愿让娃娃们保持那副更脏也更熟悉的老样子，接着跟它们玩。
 
 ===Original===
 “Well, if you do,” said Mavis, a little hot and cross from the ironing board, “I’ll never wash anything for you again, not even your face.”
 
 ===Chinese===
-"哼，你要是再弄脏，"梅维斯说——她在熨衣板前忙得有点儿上火动气，"我往后什么都不给你洗了，连你的脸都不洗。"
+“哼，你要是再弄脏，”梅维斯说——她在熨衣板前忙得有点儿上火动气，“我往后什么都不给你洗了，连你的脸都不洗。”
 
 ===Original===
 Kathleen somehow felt as if she could bear that.
@@ -62,85 +62,85 @@ Kathleen somehow felt as if she could bear that.
 “But mayn’t I have just one of the dolls” was, however, all she said, “just the teeniest, weeniest one? Let me have Lord Edward. His head’s half gone as it is, and I could dress him in a clean hanky and pretend it was kilts.”
 
 ===Chinese===
-不过她只说了这么一句："就不能给我留一个娃娃吗？就留一个顶顶小的小不点儿？让我留爱德华勋爵（Lord Edward）吧。反正他的脑袋已经掉了半边了，我可以拿块干净手帕给他围上，就装作那是苏格兰短裙。"
+不过她只说了这么一句：“就不能给我留一个娃娃吗？就留一个顶顶小的小不点儿？让我留爱德华勋爵（Lord Edward）吧。反正他的脑袋已经掉了半边了，我可以拿块干净手帕给他围上，就装作那是苏格兰短裙。”
 
 ===Original===
 Mavis could not object to this, because, of course, whatever else she washed she didn’t wash hankies. So Lord Edward had his pale kilts, and the other dolls were put away in a row in Mavis’s corner drawer. It was after that that Mavis and Francis had long secret consultations﻿—and when the younger ones asked questions they were told, “It’s secrets. You’ll know in good time.” This, of course, excited everyone very much indeed﻿—and it was rather a comedown when the good time came, and the secret proved to be nothing more interesting than a large empty aquarium which the two elders had clubbed their money together to buy, for eight-and-ninepence in the Old Kent Road. They staggered up the front garden path with it, very hot and tired.
 
 ===Chinese===
-梅维斯没法反对，因为不用说，别的什么都洗，手帕她可是从来不洗的。于是爱德华勋爵穿上了他浅色的"短裙"，其余的娃娃一排收进梅维斯墙角的抽屉里。打那以后，梅维斯和弗朗西斯（Francis）开始了一场又一场长长的密谈——小的们一问，就得到这么一句："是秘密。到时候你们就知道了。"这自然让大家个个兴奋得了不得——可到时候真到了，秘密揭开，却叫人大跌眼镜：原来不过是只大空水族箱，是两个大的把各自的钱凑在一起，在老肯特路（Old Kent Road）花八先令九便士买来的，再没什么更稀罕的了。他们抬着它，摇摇晃晃地走上屋前花园的小径，一个个热得要命、累得要命。
+梅维斯没法反对，因为不用说，别的什么都洗，手帕她可是从来不洗的。于是爱德华勋爵穿上了他浅色的“短裙”，其余的娃娃一排收进梅维斯墙角的抽屉里。打那以后，梅维斯和弗朗西斯（Francis）开始了一场又一场长长的密谈——小的们一问，就得到这么一句：“是秘密。到时候你们就知道了。”这自然让大家个个兴奋得了不得——可到时候真到了，秘密揭开，却叫人大跌眼镜：原来不过是只大空水族箱，是两个大的把各自的钱凑在一起，在老肯特路（Old Kent Road）花八先令九便士买来的，再没什么更稀罕的了。他们抬着它，摇摇晃晃地走上屋前花园的小径，一个个热得要命、累得要命。
 
 ===Original===
 “But what are you going to do with it?” Kathleen asked, as they all stood around the nursery table looking at it.
 
 ===Chinese===
-"可你们打算拿它做什么呢？"凯思琳问。这时大家都围着育儿室的桌子看它。
+“可你们打算拿它做什么呢？”凯思琳问。这时大家都围着育儿室的桌子看它。
 
 ===Original===
 “Fill it with seawater,” Francis explained, “to put sea anemones in.”
 
 ===Chinese===
-"装上海水，"弗朗西斯解释说，"好养海葵。"
+“装上海水，”弗朗西斯解释说，“好养海葵。”
 
 ===Original===
 “Oh yes,” said Kathleen with enthusiasm, “and the crabs and starfish and prawns and the yellow periwinkles﻿—and all the common objects of the seashore.”
 
 ===Chinese===
-"哦，对，"凯思琳满腔热忱地说，"还有螃蟹、海星、虾、黄的滨螺——还有海滨一切寻常之物。"
+“哦，对，”凯思琳满腔热忱地说，“还有螃蟹、海星、虾、黄的滨螺——还有海滨一切寻常之物。”
 
 ===Original===
 “We’ll stand it in the window,” Mavis added: “it’ll make the lodgings look so distinguished.”
 
 ===Chinese===
-"咱们把它摆在窗口，"梅维斯补了一句，"咱们这出租屋看上去会多有气派呀。"
+“咱们把它摆在窗口，”梅维斯补了一句，“咱们这出租屋看上去会多有气派呀。”
 
 ===Original===
 “And then perhaps some great scientific gentleman, like Darwin or Faraday, will see it as he goes by, and it will be such a joyous surprise to him to come face-to-face with our jellyfish; he’ll offer to teach Francis all about science for nothing﻿—I see,” said Kathleen hopefully.
 
 ===Chinese===
-"到时候说不定哪位科学界的大绅士，像达尔文（Darwin）啊、法拉第（Faraday）啊，打门口路过瞧见了它，跟咱们的水母打了个正着——对他来说，那该是多叫人欢喜的一场意外；他会主动提出来分文不取，把科学统统教给弗朗西斯——我都能想见那情景。"凯思琳满怀希望地说。
+“到时候说不定哪位科学界的大绅士，像达尔文（Darwin）啊、法拉第（Faraday）啊，打门口路过瞧见了它，跟咱们的水母打了个正着——对他来说，那该是多叫人欢喜的一场意外；他会主动提出来分文不取，把科学统统教给弗朗西斯——我都能想见那情景。”凯思琳满怀希望地说。
 
 ===Original===
 “But how will you get it to the seaside?” Bernard asked, leaning his hands on the schoolroom table and breathing heavily into the aquarium, so that its shining sides became dim and misty. “It’s much too big to go in the boxes, you know.”
 
 ===Chinese===
-"可你们怎么把它弄到海边去呢？"伯纳德问。他双手撑在家庭教室的桌子上，朝着水族箱呼哧呼哧直喘粗气，把亮晶晶的箱壁哈得又暗又雾。"要知道，它太大啦，箱子可装不下。"
+“可你们怎么把它弄到海边去呢？”伯纳德问。他双手撑在家庭教室的桌子上，朝着水族箱呼哧呼哧直喘粗气，把亮晶晶的箱壁哈得又暗又雾。“要知道，它太大啦，箱子可装不下。”
 
 ===Original===
 “Then I’ll carry it,” said Francis, “it won’t be in the way at all﻿—I carried it home today.”
 
 ===Chinese===
-"那我就自己抱着它，"弗朗西斯说，"一点儿也不碍事——今天就是我抱回来的。"
+“那我就自己抱着它，”弗朗西斯说，“一点儿也不碍事——今天就是我抱回来的。”
 
 ===Original===
 “We had to take the bus, you know,” said truthful Mavis, “and then I had to help you.”
 
 ===Chinese===
-"可我们不得不坐公共汽车，你知道吧，"实话实说的梅维斯说，"而且到后来，还得我搭把手帮你。"
+“可我们不得不坐公共汽车，你知道吧，”实话实说的梅维斯说，“而且到后来，还得我搭把手帮你。”
 
 ===Original===
 “I don’t believe they’ll let you take it at all,” said Bernard﻿—if you know anything of grownups you will know that Bernard proved to be quite right.
 
 ===Chinese===
-"我看呀，他们压根儿不会让你带的，"伯纳德说——只要你对大人有半点儿了解，就知道伯纳德这话后来完全说中了。
+“我看呀，他们压根儿不会让你带的，”伯纳德说——只要你对大人有半点儿了解，就知道伯纳德这话后来完全说中了。
 
 ===Original===
 “Take an aquarium to the seaside﻿—nonsense!” they said. And “What for?” not waiting for the answer. “They,” just at present, was Aunt Enid.
 
 ===Chinese===
-"带只水族箱去海边——胡闹！"他们说。还有"带它干什么？"——问完也不等回答。眼下这个"他们"，指的就是伊妮德姨妈（Aunt Enid）。
+“带只水族箱去海边——胡闹！”他们说。还有“带它干什么？”——问完也不等回答。眼下这个“他们”，指的就是伊妮德姨妈（Aunt Enid）。
 
 ===Original===
 Francis had always been passionately fond of water. Even when he was a baby he always stopped crying the moment they put him in the bath. And he was the little boy who, at the age of four, was lost for three hours and then brought home by the police who had found him sitting in a horse trough in front of the Willing Mind, wet to the topmost hair of his head, and quite happy, entertaining a circle of carters with pots of beer in their hands. There was very little water in the horse trough and the most talkative of the carters explained that, the kid being that wet at the first start off, him and his mates thought he was as safe in the trough as anywhere﻿—the weather being what it was and all them nasty motors and trams about.
 
 ===Chinese===
-弗朗西斯天生就狂热地爱水。他还是个奶娃娃的时候，一放进澡盆就立刻不哭了。而且就是这个小男孩，四岁那年走丢了三个钟头，末了是警察把他送回家的——警察发现他正坐在"乐意心"酒馆（the Willing Mind）门前的马槽里，湿到头顶最上头那根头发，快活得很，正给一圈手捧啤酒壶的马车夫逗乐子呢。马槽里本来就没多少水，话最多的那个马车夫解释说：这小家伙一开头就湿成那副样子了，他跟他那几个伙计寻思，他待在马槽里跟待在别处一样稳妥——眼下天气又是那个样子，四下里又尽是那些讨厌的汽车和电车。
+弗朗西斯天生就狂热地爱水。他还是个奶娃娃的时候，一放进澡盆就立刻不哭了。而且就是这个小男孩，四岁那年走丢了三个钟头，末了是警察把他送回家的——警察发现他正坐在“乐意心”酒馆（the Willing Mind）门前的马槽里，湿到头顶最上头那根头发，快活得很，正给一圈手捧啤酒壶的马车夫逗乐子呢。马槽里本来就没多少水，话最多的那个马车夫解释说：这小家伙一开头就湿成那副样子了，他跟他那几个伙计寻思，他待在马槽里跟待在别处一样稳妥——眼下天气又是那个样子，四下里又尽是那些讨厌的汽车和电车。
 
 ===Original===
 To Francis, passionately attracted as he was by water in all forms, from the simple mud puddle to the complicated machinery by which your bath supply is enabled to get out of order, it was a real tragedy that he had never seen the sea. Something had always happened to prevent it. Holidays had been spent in green countries where there were rivers and wells and ponds, and waters deep and wide﻿—but the water had been fresh water, and the green grass had been on each side of it. One great charm of the sea, as he had heard of it, was that it had nothing on the other side “so far as eye could see.” There was a lot about the sea in poetry, and Francis, curiously enough, liked poetry.
 
 ===Chinese===
-对弗朗西斯来说——凡是水他都狂热地着迷，从最简单的小泥坑，到那套能让你们家洗澡水说坏就坏的复杂机器——他居然从来没有见过大海，这实在是一场真正的悲剧。总有事发生，拦着他去不成。假期都是在绿色的乡间过的，那儿有河，有井，有池塘，有又深又宽的水——可那水是淡水，两岸长着青青的草。照他听来的说法，大海有一大妙处：在"目力所及"的范围之内，对岸什么都没有。诗里写了许许多多大海，而说来奇怪，弗朗西斯偏偏喜欢诗。
+对弗朗西斯来说——凡是水他都狂热地着迷，从最简单的小泥坑，到那套能让你们家洗澡水说坏就坏的复杂机器——他居然从来没有见过大海，这实在是一场真正的悲剧。总有事发生，拦着他去不成。假期都是在绿色的乡间过的，那儿有河，有井，有池塘，有又深又宽的水——可那水是淡水，两岸长着青青的草。照他听来的说法，大海有一大妙处：在“目力所及”的范围之内，对岸什么都没有。诗里写了许许多多大海，而说来奇怪，弗朗西斯偏偏喜欢诗。
 
 ===Original===
 The buying of the aquarium had been an attempt to make sure that, having found the sea, he should not lose it again. He imagined the aquarium fitted with a real rock in the middle, to which radiant sea anemones clung and limpets stuck. There were to be yellow periwinkles too, and seaweeds, and gold and silver fish (which don’t live in the sea by the way, only Francis didn’t know this), flitting about in radiant scaly splendor, among the shadows of the growing water plants. He had thought it all out﻿—how a cover might be made, very light, with rubber in between, like a screw-top bottle, to keep the water in while it traveled home in the guard’s van to the admiration of passengers and porters at both stations. And now﻿—he was not to be allowed to take it.
@@ -158,7 +158,7 @@ He told Mavis, and she agreed with him that it was a shame.
 “But I’ll tell you what,” she said, for she was not one of those comforters who just say, “I’m sorry,” and don’t try to help. She generally thought of something that would make things at any rate just a little better. “Let’s fill it with fresh water, and get some goldfish and sand and weeds; and I’ll make Eliza promise to put ants’ eggs in﻿—that’s what they eat﻿—and it’ll be something to break the dreadful shock when we have to leave the sea and come home again.”
 
 ===Chinese===
-"不过我有个主意，"她说。因为她不是那种只会说声"真遗憾"、却不想法子帮忙的安慰人的人。她总能想出点什么，叫事情至少好转那么一丝丝。"咱们给它灌上淡水，买几条金鱼，添些沙子和水草；我再让伊莱扎（Eliza）答应喂蚂蚁蛋——金鱼吃的就是这个——等咱们不得不离开海边回家的时候，有它挡一挡，那个可怕的打击也就好受些。"
+“不过我有个主意，”她说。因为她不是那种只会说声“真遗憾”、却不想法子帮忙的安慰人的人。她总能想出点什么，叫事情至少好转那么一丝丝。“咱们给它灌上淡水，买几条金鱼，添些沙子和水草；我再让伊莱扎（Eliza）答应喂蚂蚁蛋——金鱼吃的就是这个——等咱们不得不离开海边回家的时候，有它挡一挡，那个可怕的打击也就好受些。”
 
 ===Original===
 Francis admitted that there was something in this and consented to fill the aquarium with water from the bath. When this was done the aquarium was so heavy that the combined efforts of all four children could not begin to move it.
@@ -170,7 +170,7 @@ Francis admitted that there was something in this and consented to fill the aqua
 “Never mind,” said Mavis, the consoler; “let’s empty it out again and take it back to the common room, and then fill it by secret jugfuls, carried separately, you know.”
 
 ===Chinese===
-"不要紧，"安慰人的梅维斯说，"咱们把水倒出去，把它搬回公共休息室，然后偷偷地灌——一罐一罐地运，每回单提一罐，你们懂吧。"
+“不要紧，”安慰人的梅维斯说，“咱们把水倒出去，把它搬回公共休息室，然后偷偷地灌——一罐一罐地运，每回单提一罐，你们懂吧。”
 
 ===Original===
 This might have been successful, but Aunt Enid met the first secret jugful﻿—and forbade the second.
@@ -182,19 +182,19 @@ This might have been successful, but Aunt Enid met the first secret jugful﻿—
 “Messing about,” she called it. “No, of course I shan’t allow you to waste your money on fish.” And Mother was already at the seaside getting the lodgings ready for them. Her last words had been﻿—
 
 ===Chinese===
-她管这叫"瞎折腾"。"不行，我当然不能容许你们把钱糟蹋在鱼身上。"这时候，妈妈已经先去了海边，替他们收拾租住的房子。她临别的最后一句话是——
+她管这叫“瞎折腾”。“不行，我当然不能容许你们把钱糟蹋在鱼身上。”这时候，妈妈已经先去了海边，替他们收拾租住的房子。她临别的最后一句话是——
 
 ===Original===
 “Be sure you do exactly what Aunt Enid says.” So, of course, they had to. Also Mother had said, “Don’t argue,” so they had not even the melancholy satisfaction of telling Aunt Enid that she was quite wrong, and that they were not messing about at all.
 
 ===Chinese===
-"千万记住，伊妮德姨妈说什么就做什么。"于是他们当然只好照办。妈妈还说过"不许争辩"，所以他们连那一点点凄凄惨惨的痛快也没有——没法告诉伊妮德姨妈，说她大错特错，说他们压根儿不是在瞎折腾。
+“千万记住，伊妮德姨妈说什么就做什么。”于是他们当然只好照办。妈妈还说过“不许争辩”，所以他们连那一点点凄凄惨惨的痛快也没有——没法告诉伊妮德姨妈，说她大错特错，说他们压根儿不是在瞎折腾。
 
 ===Original===
 Aunt Enid was not a real aunt, but just an old friend of Grandmamma’s, with an aunt’s name and privileges and rather more than an aunt’s authority. She was much older than a real aunt and not half so nice. She was what is called “firm” with children, and no one ever called her auntie. Just Aunt Enid. That will tell you in a moment.
 
 ===Chinese===
-伊妮德姨妈不是亲姨妈，只是外婆的一位老朋友，占了姨妈的名分和好处，权威却比真姨妈还要大上一截。她比真姨妈老得多，可爱劲儿还不及人家一半。她属于那种对孩子们"严格"得出名的人，从来没有人叫过她一声"姨妈咪"。就叫伊妮德姨妈。光凭这一点，你立刻就明白她是个怎样的人了。
+伊妮德姨妈不是亲姨妈，只是外婆的一位老朋友，占了姨妈的名分和好处，权威却比真姨妈还要大上一截。她比真姨妈老得多，可爱劲儿还不及人家一半。她属于那种对孩子们“严格”得出名的人，从来没有人叫过她一声“姨妈咪”。就叫伊妮德姨妈。光凭这一点，你立刻就明白她是个怎样的人了。
 
 ===Original===
 So there the aquarium was, dishearteningly dry﻿—for even the few drops left in it from its first filling dried up almost at once.
@@ -212,31 +212,31 @@ Even in its unwatery state, however, the aquarium was beautiful. It had not any 
 “Let’s put flowers in it,” Kathleen suggested, “and pretend they’re anemones. Do let’s, Francis.”
 
 ===Chinese===
-"咱们往里头摆花吧，"凯思琳出主意，"假装是海葵。就让咱们摆嘛，弗朗西斯。"
+“咱们往里头摆花吧，”凯思琳出主意，“假装是海葵。就让咱们摆嘛，弗朗西斯。”
 
 ===Original===
 “I don’t care what you do,” said Francis. “I’m going to read *The Water Babies*.”
 
 ===Chinese===
-"你们爱怎么弄随你们，"弗朗西斯说，"我要读《水孩子》（The Water Babies）了。"
+“你们爱怎么弄随你们，”弗朗西斯说，“我要读《水孩子》（The Water Babies）了。”
 
 ===Original===
 “Then we’ll do it, and make it a lovely surprise for you,” said Kathleen cheerily.
 
 ===Chinese===
-"那我们就动手，还要给你一个大大的惊喜，"凯思琳乐呵呵地说。
+“那我们就动手，还要给你一个大大的惊喜，”凯思琳乐呵呵地说。
 
 ===Original===
 Francis sat down squarely with *The Water Babies* flat before him on the table, where also his elbows were, and the others, respecting his sorrow, stole quietly away. Mavis just stepped back to say, “I say, France, you don’t mind their putting flowers? It’s to please you, you know.”
 
 ===Chinese===
-弗朗西斯端端正正地坐下，《水孩子》摊平在面前的桌上，胳膊肘也照旧支在桌上。其余几个体谅他的伤心，蹑手蹑脚地溜出去了。只有梅维斯折回来交代了一句："我说，弗兰（France），你不介意他们摆花吧？你知道，这是为了讨你高兴。"
+弗朗西斯端端正正地坐下，《水孩子》摊平在面前的桌上，胳膊肘也照旧支在桌上。其余几个体谅他的伤心，蹑手蹑脚地溜出去了。只有梅维斯折回来交代了一句：“我说，弗兰（France），你不介意他们摆花吧？你知道，这是为了讨你高兴。”
 
 ===Original===
 “I tell you I don’t mind *anything*,” said Francis savagely.
 
 ===Chinese===
-"我跟你说了，我*什么*都不介意，"弗朗西斯恶声恶气地说。
+“我跟你说了，我*什么*都不介意，”弗朗西斯恶声恶气地说。
 
 ===Original===
 When the three had finished with it, the aquarium really looked rather nice, and, if you stooped down and looked sideways through the glass, like a real aquarium.
@@ -248,61 +248,61 @@ When the three had finished with it, the aquarium really looked rather nice, and
 Kathleen took some clinkers from the back of the rockery﻿—“where they won’t show,” she said﻿—and Mavis induced these to stand up like an arch in the middle of the glassy square. Tufts of long grass, rather sparingly arranged, looked not unlike waterweed. Bernard begged from the cook some of the fine silver sand which she uses to scrub the kitchen tables and dressers with, and Mavis cut the thread of the Australian shell necklace that Uncle Robert sent her last Christmas, so that there should be real, shimmery, silvery shells on the sand. (This was rather self-sacrificing of her, because she knew she would have to put them all back again on their string, and you know what a bother shells are to thread.) They shone delightfully through the glass. But the great triumph was the sea anemones﻿—pink and red and yellow﻿—clinging to the rocky arch just as though they were growing there.
 
 ===Chinese===
-凯思琳从假山后头搬来几块煤渣石——"搁在不显眼的地方"，她说——梅维斯设法让它们在玻璃方框正中立起一道拱门。几丛长草，插得疏疏朗朗，看上去竟和水草有几分相像。伯纳德向厨娘讨来一点细银沙，就是她用来擦洗厨房桌案碗柜的那种；梅维斯则铰断了罗伯特叔叔（Uncle Robert）去年圣诞寄给她的那条澳大利亚贝壳项链的线，好让沙地上躺上真正闪闪发亮、银灿灿的贝壳。（这在她可算得自我牺牲，因为她知道自己回头还得把贝壳一个个重新穿回线上，而穿贝壳有多烦人，你是知道的。）贝壳透过玻璃闪闪发亮，可爱极了。不过最了不起的胜利还是海葵——粉的、红的、黄的——攀在石拱上，就像当真长在那儿一样。
+凯思琳从假山后头搬来几块煤渣石——“搁在不显眼的地方”，她说——梅维斯设法让它们在玻璃方框正中立起一道拱门。几丛长草，插得疏疏朗朗，看上去竟和水草有几分相像。伯纳德向厨娘讨来一点细银沙，就是她用来擦洗厨房桌案碗柜的那种；梅维斯则铰断了罗伯特叔叔（Uncle Robert）去年圣诞寄给她的那条澳大利亚贝壳项链的线，好让沙地上躺上真正闪闪发亮、银灿灿的贝壳。（这在她可算得自我牺牲，因为她知道自己回头还得把贝壳一个个重新穿回线上，而穿贝壳有多烦人，你是知道的。）贝壳透过玻璃闪闪发亮，可爱极了。不过最了不起的胜利还是海葵——粉的、红的、黄的——攀在石拱上，就像当真长在那儿一样。
 
 ===Original===
 “Oh, lovely, lovely,” Kathleen cried, as Mavis fixed the last delicate flesh-tinted crown. “Come and look, France.”
 
 ===Chinese===
-"哦，美极了，美极了，"凯思琳喊道——这时梅维斯正安放最后一顶娇嫩的肉色花冠。"快来看呀，弗兰。"
+“哦，美极了，美极了，”凯思琳喊道——这时梅维斯正安放最后一顶娇嫩的肉色花冠。“快来看呀，弗兰。”
 
 ===Original===
 “Not yet,” said Mavis, in a great hurry, and she tied the thread of the necklace round a tin goldfish (out of the box with the duck and the boat and the mackerel and the lobster and the magnet that makes them all move about﻿—you know) and hung it from the middle of the arch. It looked just as though it were swimming﻿—you hardly noticed the thread at all.
 
 ===Chinese===
-"还不到时候，"梅维斯急急忙忙地说。她把项链的线拴上一条马口铁金鱼（就是从那个盒子里拿的——盒子里有鸭子、小船、鲭鱼、龙虾，还有一块磁铁，能让它们统统动来动去——你们知道的），把它挂在拱门正中央。它看上去就像正在游——那根线你几乎注意不到。
+“还不到时候，”梅维斯急急忙忙地说。她把项链的线拴上一条马口铁金鱼（就是从那个盒子里拿的——盒子里有鸭子、小船、鲭鱼、龙虾，还有一块磁铁，能让它们统统动来动去——你们知道的），把它挂在拱门正中央。它看上去就像正在游——那根线你几乎注意不到。
 
 ===Original===
 “*Now*, France,” she called. And Francis came slowly with his thumb in *The Water Babies*. It was nearly dark by now, but Mavis had lighted the four dollhouse candles in the gilt candlesticks and set them on the table around the aquarium.
 
 ===Chinese===
-"*现在*看吧，弗兰。"她喊道。弗朗西斯慢吞吞地走来，拇指还夹在《水孩子》里。这会儿天差不多黑了，梅维斯点亮了插在镀金烛台里的四支娃娃屋小蜡烛，围着水族箱摆上桌面。
+“*现在*看吧，弗兰。”她喊道。弗朗西斯慢吞吞地走来，拇指还夹在《水孩子》里。这会儿天差不多黑了，梅维斯点亮了插在镀金烛台里的四支娃娃屋小蜡烛，围着水族箱摆上桌面。
 
 ===Original===
 “Look through the side,” she said; “isn’t it ripping?”
 
 ===Chinese===
-"从侧面看，"她说，"是不是棒极了？"
+“从侧面看，”她说，“是不是棒极了？”
 
 ===Original===
 “Why,” said Francis slowly, “you’ve got water in it﻿—and real anemones! Where on earth﻿ ﻿… ?”
 
 ===Chinese===
-"咦，"弗朗西斯慢吞吞地说，"你们往里头装了水——还是真海葵！到底是打哪儿……？"
+“咦，”弗朗西斯慢吞吞地说，“你们往里头装了水——还是真海葵！到底是打哪儿……？”
 
 ===Original===
 “Not real,” said Mavis. “I wish they were; they’re only dahlias. But it does look pretty, doesn’t it?”
 
 ===Chinese===
-"不是真的，"梅维斯说，"我倒希望是呢；那不过是几朵大丽花。不过看着确实美，是不是？"
+“不是真的，”梅维斯说，“我倒希望是呢；那不过是几朵大丽花。不过看着确实美，是不是？”
 
 ===Original===
 “It’s like Fairyland,” said Kathleen, and Bernard added, “I *am* glad you bought it.”
 
 ===Chinese===
-"这简直像仙境。"凯思琳说。伯纳德又添了一句："买了它，我*真*高兴。"
+“这简直像仙境。”凯思琳说。伯纳德又添了一句：“买了它，我*真*高兴。”
 
 ===Original===
 “It just shows what it will be like when we *do* get the sea creatures,” said Mavis. “Oh, Francis, you do like it, don’t you?”
 
 ===Chinese===
-"这正好叫人瞧瞧，等咱们*真的*把海里的活物弄到手，它该是什么模样，"梅维斯说，"哦，弗朗西斯，你确实喜欢它，是不是？"
+“这正好叫人瞧瞧，等咱们*真的*把海里的活物弄到手，它该是什么模样，”梅维斯说，“哦，弗朗西斯，你确实喜欢它，是不是？”
 
 ===Original===
 “Oh, I like it all right,” he answered, pressing his nose against the thick glass, “but I wanted it to be waving weeds and mysterious wetness like the Sabrina picture.”
 
 ===Chinese===
-"哦，喜欢，我当然喜欢，"他答道，一边把鼻子压在厚玻璃上，"可我原本想要的，是飘摇的水草、湿漉漉的神秘，就像萨布丽娜（Sabrina）那幅画里的样子。"
+“哦，喜欢，我当然喜欢，”他答道，一边把鼻子压在厚玻璃上，“可我原本想要的，是飘摇的水草、湿漉漉的神秘，就像萨布丽娜（Sabrina）那幅画里的样子。”
 
 ===Original===
 The other three glanced at the picture which hung over the mantelpiece﻿—Sabrina and the water nymphs, drifting along among the waterweeds and water lilies. There were words under the picture, and Francis dreamily began to say them:
@@ -326,7 +326,7 @@ The other three glanced at the picture which hung over the mantelpiece﻿—Sabr
  The loose train of thy amber-dropping hair.﻿ ﻿…’ ”
 
 ===Chinese===
-> "'美丽的萨布丽娜，
+> “‘美丽的萨布丽娜，
 
  请听，就在你端坐之处，
 
@@ -334,37 +334,37 @@ The other three glanced at the picture which hung over the mantelpiece﻿—Sabr
 
  百合编成扭缠的发辫，织就
 
- 你滴淌琥珀的松散长发。……'"
+ 你滴淌琥珀的松散长发。……’”
 
 ===Original===
 “Hullo﻿—what was that?” he said in quite a different voice, and jumped up.
 
 ===Chinese===
-"喂——那是什么？"他说话的调子完全变了，人一下子跳了起来。
+“喂——那是什么？”他说话的调子完全变了，人一下子跳了起来。
 
 ===Original===
 “What was what?” the others naturally asked.
 
 ===Chinese===
-"什么是什么？"其余几个自然要这么问。
+“什么是什么？”其余几个自然要这么问。
 
 ===Original===
 “Did you put something alive in there?” Francis asked.
 
 ===Chinese===
-"你们是不是往里头放了什么活物？"弗朗西斯问。
+“你们是不是往里头放了什么活物？”弗朗西斯问。
 
 ===Original===
 “Of course not,” said Mavis. “Why?”
 
 ===Chinese===
-"当然没有，"梅维斯说，"怎么啦？"
+“当然没有，”梅维斯说，“怎么啦？”
 
 ===Original===
 “Well, I saw something move, that’s all.”
 
 ===Chinese===
-"呃，我看见有个东西动了一下，就这么回事。"
+“呃，我看见有个东西动了一下，就这么回事。”
 
 ===Original===
 They all crowded around and peered over the glass walls. Nothing, of course, but the sand and the grass and the shells, the clinkers and the dahlias and the little suspended tin goldfish.
@@ -376,25 +376,25 @@ They all crowded around and peered over the glass walls. Nothing, of course, but
 “I expect the goldfish swung a bit,” said Bernard. “That’s what it must have been.”
 
 ===Chinese===
-"我看是金鱼晃了一晃，"伯纳德说，"准是那么回事。"
+“我看是金鱼晃了一晃，”伯纳德说，“准是那么回事。”
 
 ===Original===
 “It didn’t look like that,” Francis answered. “It looked more like﻿—”
 
 ===Chinese===
-"看着可不像，"弗朗西斯回答，"它更像是——"
+“看着可不像，”弗朗西斯回答，“它更像是——”
 
 ===Original===
 “Like what?”
 
 ===Chinese===
-"像什么？"
+“像什么？”
 
 ===Original===
 “I don’t know﻿—get out of the light. Let’s have another squint.”
 
 ===Chinese===
-"我说不上来——别挡着光。让我再眯着眼瞅一眼。"
+“我说不上来——别挡着光。让我再眯着眼瞅一眼。”
 
 ===Original===
 He stooped down and looked again through the glass.
@@ -406,49 +406,49 @@ He stooped down and looked again through the glass.
 “It’s not the goldfish,” he said. “That’s as quiet as a trout asleep. No﻿—I suppose it was a shadow or something.”
 
 ===Chinese===
-"不是金鱼，"他说，"它安静得像条睡熟的鳟鱼。不——我看，八成是个影子什么的。"
+“不是金鱼，”他说，“它安静得像条睡熟的鳟鱼。不——我看，八成是个影子什么的。”
 
 ===Original===
 “You might tell us what it looked like,” said Kathleen.
 
 ===Chinese===
-"你总可以告诉我们它长什么模样吧。"凯思琳说。
+“你总可以告诉我们它长什么模样吧。”凯思琳说。
 
 ===Original===
 “Was it like a rat?” Bernard asked with interest.
 
 ===Chinese===
-"像不像一只老鼠？"伯纳德颇感兴趣地问。
+“像不像一只老鼠？”伯纳德颇感兴趣地问。
 
 ===Original===
 “Not a bit. It was more like﻿—”
 
 ===Chinese===
-"一点儿也不像。它更像是——"
+“一点儿也不像。它更像是——”
 
 ===Original===
 “Well, like what?” asked three aggravated voices.
 
 ===Chinese===
-"到底像什么呀？"三个声音一齐恼了。
+“到底像什么呀？”三个声音一齐恼了。
 
 ===Original===
 “Like Sabrina﻿—only very, very tiny.”
 
 ===Chinese===
-"像萨布丽娜——只是非常非常小。"
+“像萨布丽娜——只是非常非常小。”
 
 ===Original===
 “A sort of doll﻿—Sabrina,” said Kathleen, “how awfully jolly!”
 
 ===Chinese===
-"一个洋娃娃萨布丽娜，"凯思琳说，"多来劲呀！"
+“一个洋娃娃萨布丽娜，”凯思琳说，“多来劲呀！”
 
 ===Original===
 “It wasn’t at all like a doll, and it wasn’t jolly,” said Francis shortly﻿—“only I wish it would come again.”
 
 ===Chinese===
-"它一点儿也不像洋娃娃，也谈不上来劲，"弗朗西斯没好气地说——"我只是盼着它再来一次。"
+“它一点儿也不像洋娃娃，也谈不上来劲，”弗朗西斯没好气地说——“我只是盼着它再来一次。”
 
 ===Original===
 It didn’t, however.
@@ -460,49 +460,49 @@ It didn’t, however.
 “I say,” said Mavis, struck by a new idea, “perhaps it’s a magic aquarium.”
 
 ===Chinese===
-"我说，"梅维斯开了口，一个新念头忽然击中她，"说不定这是只魔法水族箱。"
+“我说，”梅维斯开了口，一个新念头忽然击中她，“说不定这是只魔法水族箱。”
 
 ===Original===
 “Let’s play it is,” suggested Kathleen﻿—“let’s play it’s a magic glass and we can see what we like in it. I see a fairy palace with gleaming spires of crystal and silver.”
 
 ===Chinese===
-"咱们就装作它是呗，"凯思琳提议，"装作这是块魔法玻璃，想看什么就能看见什么。我看见一座仙宫，塔尖的水晶和白银闪闪发光。"
+“咱们就装作它是呗，”凯思琳提议，“装作这是块魔法玻璃，想看什么就能看见什么。我看见一座仙宫，塔尖的水晶和白银闪闪发光。”
 
 ===Original===
 “I see a football match, and our chaps winning,” said Bernard heavily, joining in the new game.
 
 ===Chinese===
-"我看见一场足球赛，咱们这队赢了。"伯纳德瓮声瓮气地说，也加入了这个新游戏。
+“我看见一场足球赛，咱们这队赢了。”伯纳德瓮声瓮气地说，也加入了这个新游戏。
 
 ===Original===
 “Shut up,” said Francis. “That isn’t play. There was something.”
 
 ===Chinese===
-"闭嘴，"弗朗西斯说，"这不是闹着玩。刚才真有个东西。"
+“闭嘴，”弗朗西斯说，“这不是闹着玩。刚才真有个东西。”
 
 ===Original===
 “Suppose it is magic,” said Mavis again.
 
 ===Chinese===
-"万一它真是魔法呢，"梅维斯又说。
+“万一它真是魔法呢，”梅维斯又说。
 
 ===Original===
 “We’ve played magic so often, and nothing’s ever happened﻿—even when we made the fire of sweet-scented woods and eastern gums, and all that,” said Bernard; “it’s much better to pretend right away. We always have to in the end. Magic just wastes time. There isn’t any magic really, is there, Mavis?”
 
 ===Chinese===
-"咱们玩魔法玩过多少回了，回回什么事儿也不出——连那回烧起香木和东方树胶的火，还有那一整套，也没用，"伯纳德说，"不如干脆一上来就装假。到头来反正都得装假。魔法纯粹耽误工夫。世上根本就没有魔法，是不是，梅维斯？"
+“咱们玩魔法玩过多少回了，回回什么事儿也不出——连那回烧起香木和东方树胶的火，还有那一整套，也没用，”伯纳德说，“不如干脆一上来就装假。到头来反正都得装假。魔法纯粹耽误工夫。世上根本就没有魔法，是不是，梅维斯？”
 
 ===Original===
 “Shut up, I tell you,” was the only answer of Francis, his nose now once more flattened against the smooth green glass.
 
 ===Chinese===
-"我叫你闭嘴，"弗朗西斯只回了这么一句，鼻子这会儿又贴平在那块光滑的绿玻璃上。
+“我叫你闭嘴，”弗朗西斯只回了这么一句，鼻子这会儿又贴平在那块光滑的绿玻璃上。
 
 ===Original===
 Here Aunt Enid’s voice was heard on the landing outside, saying, “Little ones﻿—bed,” in no uncertain tones.
 
 ===Chinese===
-正在这时，外面楼梯平台上响起了伊妮德姨妈的声音："小的们——上床。"口气毫不含糊。
+正在这时，外面楼梯平台上响起了伊妮德姨妈的声音：“小的们——上床。”口气毫不含糊。
 
 ===Original===
 The two grunted as it were in whispers, but there was no appeal against Aunt Enid, and they went, their grunts growing feebler as they crossed the room, and dying away in a despairing silence as they and Aunt Enid met abruptly at the top of the stairs.
@@ -514,109 +514,109 @@ The two grunted as it were in whispers, but there was no appeal against Aunt Eni
 “Shut the door,” said Francis, in a strained sort of voice. And Mavis obeyed, even though he hadn’t said “please.” She really was an excellent sister. Francis, in moments of weakness, had gone so far as to admit that she wasn’t half bad.
 
 ===Chinese===
-"把门关上，"弗朗西斯说，声音有点发紧。梅维斯照办了，尽管他没说一个"请"字。她真是个顶好的姐姐。弗朗西斯在意志薄弱的时刻，甚至承认过：她还真不赖。
+“把门关上，”弗朗西斯说，声音有点发紧。梅维斯照办了，尽管他没说一个“请”字。她真是个顶好的妹妹。弗朗西斯在意志薄弱的时刻，甚至承认过：她还真不赖。
 
 ===Original===
 “I say,” she said when the click of the latch assured her that they were alone, “how could it be magic? We never said any spell.”
 
 ===Chinese===
-"我说，"等门闩咔哒一响、让她确信屋里只剩他们两个，她才开口，"它怎么会是魔法呢？咱们又没念咒语。"
+“我说，”等门闩咔哒一响、让她确信屋里只剩他们两个，她才开口，“它怎么会是魔法呢？咱们又没念咒语。”
 
 ===Original===
 “No more we did,” said Francis, “unless﻿—And besides, it’s all nonsense, of course, about magic. It’s just a game we play, isn’t it?”
 
 ===Chinese===
-"可不是没念嘛，"弗朗西斯说，"除非——再说，什么魔法不魔法的，当然全是胡扯。那不过是咱们玩的一种游戏，对不对？"
+“可不是没念嘛，”弗朗西斯说，“除非——再说，什么魔法不魔法的，当然全是胡扯。那不过是咱们玩的一种游戏，对不对？”
 
 ===Original===
 “Yes, of course,” Mavis said doubtfully; “but what did you mean by ‘unless’?”
 
 ===Chinese===
-"对，当然，"梅维斯将信将疑地说，"可你说'除非'是什么意思？"
+“对，当然，”梅维斯将信将疑地说，“可你说‘除非’是什么意思？”
 
 ===Original===
 “We weren’t saying any spells, were we?”
 
 ===Chinese===
-"咱们刚才没念什么咒语，对吧？"
+“咱们刚才没念什么咒语，对吧？”
 
 ===Original===
 “No, of course we weren’t﻿—we weren’t saying anything﻿—”
 
 ===Chinese===
-"没有，当然没有——咱们什么也没说——"
+“没有，当然没有——咱们什么也没说——”
 
 ===Original===
 “As it happens *I* was.”
 
 ===Chinese===
-"说来凑巧，*我*念了。"
+“说来凑巧，*我*念了。”
 
 ===Original===
 “Was what? When?”
 
 ===Chinese===
-"念了什么？什么时候？"
+“念了什么？什么时候？”
 
 ===Original===
 “When it happened.”
 
 ===Chinese===
-"那件事发生的时候。"
+“那件事发生的时候。”
 
 ===Original===
 “What happened?”
 
 ===Chinese===
-"什么事发生了？"
+“什么事发生了？”
 
 ===Original===
 Will it be believed that Aunt Enid chose this moment for opening the door just wide enough to say, “Mavis﻿—bed.” And Mavis had to go. But as she went she said again: “What happened?”
 
 ===Chinese===
-说来叫人不敢相信，伊妮德姨妈偏偏挑中这个当口，把门推开一条缝，刚好够说一句："梅维斯——上床。"梅维斯只好去。可临走她又问了一遍："什么事发生了？"
+说来叫人不敢相信，伊妮德姨妈偏偏挑中这个当口，把门推开一条缝，刚好够说一句：“梅维斯——上床。”梅维斯只好去。可临走她又问了一遍：“什么事发生了？”
 
 ===Original===
 “*It*,” said Francis, “whatever it was. I was saying.﻿ ﻿…”
 
 ===Chinese===
-"*它*，"弗朗西斯说，"不管它究竟是什么。我当时正念着。……"
+“*它*，”弗朗西斯说，“不管它究竟是什么。我当时正念着……”
 
 ===Original===
 “**Mavis!**” called Aunt Enid.
 
 ===Chinese===
-"**梅维斯！**"伊妮德姨妈喊道。
+“**梅维斯！**”伊妮德姨妈喊道。
 
 ===Original===
 “Yes, Aunt Enid﻿—you were saying *what*?”
 
 ===Chinese===
-"来了，伊妮德姨妈——你当时念的*什么*？"
+“来了，伊妮德姨妈——你当时念的*什么*？”
 
 ===Original===
 “I was saying, ‘Sabrina fair,’ ” said Francis, “do you think﻿—but, of course, it couldn’t have been﻿—and all dry like that, no water or anything.”
 
 ===Chinese===
-"我当时念的是：'美丽的萨布丽娜，'"弗朗西斯说，"你想会不会——不过，当然，不可能是——再说它干成那样，没有水，什么都没有。"
+“我当时念的是：‘美丽的萨布丽娜，’”弗朗西斯说，“你想会不会——不过，当然，不可能是——再说它干成那样，没有水，什么都没有。”
 
 ===Original===
 “Perhaps magic *has* to be dry,” said Mavis. “Coming, Aunt Enid! It seems to be mostly burning things, and, of course, that wouldn’t do in the water. What *did* you see?”
 
 ===Chinese===
-"说不定魔法*非*得是干的不可，"梅维斯说，"来了，伊妮德姨妈！魔法好像多半是把东西烧掉，那当然不能在水里烧。你*到底*看见了什么？"
+“说不定魔法*非*得是干的不可，”梅维斯说，“来了，伊妮德姨妈！魔法好像多半是把东西烧掉，那当然不能在水里烧。你*到底*看见了什么？”
 
 ===Original===
 “It looked like Sabrina,” said Francis﻿—“only tiny, tiny. Not doll-small, you know, but live-small, like through the wrong end of a telescope. I do wish you’d seen it.”
 
 ===Chinese===
-"它看上去像萨布丽娜，"弗朗西斯说——"只是小小的，小小的。你知道，不是洋娃娃那么小，是活物那么小，就像从望远镜倒过来的那一头望出去似的。我真希望你也看见了。"
+“它看上去像萨布丽娜，”弗朗西斯说——“只是小小的，小小的。你知道，不是洋娃娃那么小，是活物那么小，就像从望远镜倒过来的那一头望出去似的。我真希望你也看见了。”
 
 ===Original===
 “Say, ‘Sabrina fair’ again quick while I look.”
 
 ===Chinese===
-"快，趁我看着的时候，再念一遍'美丽的萨布丽娜'。"
+“快，趁我看着的时候，再念一遍‘美丽的萨布丽娜’。”
 
 ===Original===
 > “ ‘Sabrina fair,
@@ -628,35 +628,35 @@ Will it be believed that Aunt Enid chose this moment for opening the door just w
  Under the﻿—’ ”
 
 ===Chinese===
-> "'美丽的萨布丽娜，
+> “‘美丽的萨布丽娜，
 
  请听，就在你端坐之处，
 
- 在那——'"
+ 在那——’”
 
 ===Original===
 “Oh, Mavis, it is﻿—it did. There’s something there truly. Look!”
 
 ===Chinese===
-"哦，梅维斯，是真的——真有。那里头真有个东西。快看！"
+“哦，梅维斯，是真的——真有。那里头真有个东西。快看！”
 
 ===Original===
 “Where?” said Mavis. “I can’t see﻿—oh, let me look.”
 
 ===Chinese===
-"在哪儿？"梅维斯说，"我看不见——哦，让我瞧瞧。"
+“在哪儿？”梅维斯说，“我看不见——哦，让我瞧瞧。”
 
 ===Original===
 “**Mavis!**” called Aunt Enid very loud indeed; and Mavis tore herself away.
 
 ===Chinese===
-"**梅维斯！**"伊妮德姨妈这回喊得可是真响；梅维斯只得硬生生把自己拽开。
+“**梅维斯！**”伊妮德姨妈这回喊得可是真响；梅维斯只得硬生生把自己拽开。
 
 ===Original===
 “I must go,” she said. “Never mind, we’ll look again tomorrow. Oh, France, if it *should* be﻿—magic, I mean﻿—I’ll tell you what﻿—”
 
 ===Chinese===
-"我必须走了，"她说，"别管啦，咱们明天再看。哦，弗兰，万一它真的是——我是说，万一真是魔法——我告诉你一件事——"
+“我必须走了，”她说，“别管啦，咱们明天再看。哦，弗兰，万一它真的是——我是说，万一真是魔法——我告诉你一件事——”
 
 ===Original===
 But she never told him what, for Aunt Enid swept in and swept out, bearing Mavis away, as it were, in a whirlwind of impatient exasperation, and, without seeming to stop to do it, blowing out the four candles as she came and went.
@@ -668,19 +668,19 @@ But she never told him what, for Aunt Enid swept in and swept out, bearing Mavis
 At the door she turned to say, “Good night, Francis. Your bath’s turned on ready. Be sure you wash well behind your ears. We shan’t have much time in the morning.”
 
 ===Chinese===
-到门口她回过头来说："晚安，弗朗西斯。洗澡水给你放好了。耳朵后头务必好好洗。明天早上咱们工夫不多。"
+到门口她回过头来说：“晚安，弗朗西斯。洗澡水给你放好了。耳朵后头务必好好洗。明天早上咱们工夫不多。”
 
 ===Original===
 “But Mavis always bathes first,” said he. “I’m the eldest.”
 
 ===Chinese===
-"可平时总是梅维斯先洗呀，"他说，"我才是老大。"
+“可平时总是梅维斯先洗呀，”他说，“我才是老大。”
 
 ===Original===
 “Don’t argue, child, for goodness’ sake,” said Aunt Enid. “Mavis is having the flat bath in my bedroom to save time. Come﻿—no nonsense,” she paused at the door to say. “Let me see you go. Right about face﻿—quick march!”
 
 ===Chinese===
-"看在老天爷份上，别顶嘴，孩子，"伊妮德姨妈说，"梅维斯这会儿在我卧室里用浅底浴盆洗，为的是省工夫。走吧——少来那套，"她在门口顿了顿，又补一句，"让我看着你走。向后转——齐步走！"
+“看在老天爷份上，别顶嘴，孩子，”伊妮德姨妈说，“梅维斯这会儿在我卧室里用浅底浴盆洗，为的是省工夫。走吧——少来那套，”她在门口顿了顿，又补一句，“让我看着你走。向后转——齐步走！”
 
 ===Original===
 And he had to.
@@ -692,7 +692,7 @@ And he had to.
 “If she must pretend to give orders like drill, she might at least learn to say ‘ ’Bout turn!’ ” he reflected, struggling with his collar stud in the steaming bathroom. “Never mind. I’ll get up early and see if I can’t see it again.”
 
 ===Chinese===
-"她既然非要摆出操练下口令的架势，那起码也该学会喊一声像样的'向后转！'"他一边在热气腾腾的浴室里跟领扣搏斗，一边想。"不要紧。我要早早起来，看看能不能再见到它。"
+“她既然非要摆出操练下口令的架势，那起码也该学会喊一声像样的‘向后转！’”他一边在热气腾腾的浴室里跟领扣搏斗，一边想。“不要紧。我要早早起来，看看能不能再见到它。”
 
 ===Original===
 And so he did﻿—but early as he was, Aunt Enid and the servants were earlier. The aquarium was empty﻿—clear, clean, shining and quite empty.
@@ -710,25 +710,25 @@ Aunt Enid could not understand why Francis ate so little breakfast.
 “What has she done with them?” he wondered later.
 
 ===Chinese===
-"她把它们怎么处置了？"他后来直犯嘀咕。
+“她把它们怎么处置了？”他后来直犯嘀咕。
 
 ===Original===
 “*I* know,” said Bernard solemnly. “She told Esther to put them on the kitchen fire﻿—I only just saved my fish.”
 
 ===Chinese===
-"*我*知道，"伯纳德一本正经地说，"她叫埃丝特（Esther）把它们搁上厨房的炉火——我的金鱼是好不容易才抢下来的。"
+“*我*知道，”伯纳德一本正经地说，“她叫埃丝特（Esther）把它们搁上厨房的炉火——我的金鱼是好不容易才抢下来的。”
 
 ===Original===
 “And what about my shells?” asked Mavis in sudden fear.
 
 ===Chinese===
-"那我的贝壳呢？"梅维斯突然害怕起来，忙问。
+“那我的贝壳呢？”梅维斯突然害怕起来，忙问。
 
 ===Original===
 “Oh, she took those to take care of. Said you weren’t old enough to take care of them yourself.”
 
 ===Chinese===
-"哦，贝壳她收去'代为保管'了。说你年纪还不够大，自己保管不了。"
+“哦，贝壳她收去‘代为保管’了。说你年纪还不够大，自己保管不了。”
 
 ===Original===
 You will wonder why the children did not ask their Aunt Enid right out what had become of the contents of the aquarium. Well, you don’t know their Aunt Enid. And besides, even on that first morning, before anything that really *was* anything could be said to have happened﻿—for, after all, what Francis said he had seen might have been just fancy﻿—there was a sort of misty, curious, trembling feeling at the hearts of Mavis and her brother which made them feel that they did not want to talk about the aquarium and what had been in it to any grownup﻿—and least of all to their Aunt Enid.
@@ -768,13 +768,13 @@ And leaving the aquarium, that was the hardest thing of all. They thought of tel
 alone would be eightpence﻿—and the simplest appeal, such as “May we bring aquarium please say yes wire reply” brought the whole thing hopelessly beyond their means.
 
 ===Chinese===
-光地址这一项就得八便士——而最简单的请求，比如"可否携水族箱速回电允许"，一算下来，就把整件事毫无指望地推到了他们的财力之外。
+光地址这一项就得八便士——而最简单的请求，比如“可否携水族箱速回电允许”，一算下来，就把整件事毫无指望地推到了他们的财力之外。
 
 ===Original===
 “It’s no good,” said Francis hopelessly. “And, anyway,” said Kathleen, “there wouldn’t be time to get an answer before we go.”
 
 ===Chinese===
-"没用的，"弗朗西斯绝望地说。"再说，"凯思琳接了话，"出发以前也来不及等到回电了。"
+“没用的，”弗朗西斯绝望地说。“再说，”凯思琳接了话，“出发以前也来不及等到回电了。”
 
 ===Original===
 No one had thought of this. It was a sort of backhanded consolation.
@@ -786,7 +786,7 @@ No one had thought of this. It was a sort of backhanded consolation.
 “But think of coming back to it,” said Mavis: “it’ll be something to live for, when we come back from the sea and everything else is beastly.”
 
 ===Chinese===
-"可是想想回来还能见到它，"梅维斯说，"等我们从海边回来、别的什么都糟心透顶的时候，它总归是个盼头。"
+“可是想想回来还能见到它，”梅维斯说，“等我们从海边回来、别的什么都糟心透顶的时候，它总归是个盼头。”
 
 ===Original===
 And it was.
@@ -802,7 +802,7 @@ The luggage that goes in the van is not much trouble﻿—of course, it has to b
 The children were traveling under the care of Aunt Enid, who always had far more of these tiresome odds and ends than Mother had﻿—and it was at the last moment, when the cab was almost to be expected to be there, that Aunt Enid rushed out to the corner shop and returned with four new spades, four new pails, and four new shrimping nets, and presented them to the children just in time for them to be added to the heap of odds and ends with which the cab was filled up.
 
 ===Chinese===
-木铲上还罩着一层新物件特有的浅粉光泽，漆桶滑腻光洁，绿的红的桶面上找不出一道划痕、一个凹坑；捞虾网蓬蓬松松、鼓鼓囊囊——等它们一旦同沙子、同海水打过照面，就再也蓬松不起来了。桶啊铲啊网啊，堆在一大堆行李的最上层——你知道那种堆法：大箱子垫底；大旅行袋塞满了披肩外套和雨衣，撑得鼓鼓囊囊；旧皮箱的裂缝里露出条纹衬里，拿来装靴子再合适不过；还有洗漱包，还有所有那些临了被落在外头的小零碎。你几乎总能把一只球、一盒颜料、一盒粉笔，或者随便什么诸如此类的东西——大人们说你反正要等回了家才用得着——塞进那只旧皮箱——这样等旅程终点开箱的时候，最坏的下场也不过是有人说一句"我记得我说过别带这个"，你只要不还嘴，事情就算过去了。不过十有八九，在开箱和安顿的忙乱里，你的网球也好，铅笔盒也好，随便什么吧，都会神不知鬼不觉地混过去。当然，鱼缸是塞不进旧皮箱的——一对兔子塞不进，刺猬也塞不进——但凡讲点道理的东西，都塞得进。
+木铲上还罩着一层新物件特有的浅粉光泽，漆桶滑腻光洁，绿的红的桶面上找不出一道划痕、一个凹坑；捞虾网蓬蓬松松、鼓鼓囊囊——等它们一旦同沙子、同海水打过照面，就再也蓬松不起来了。桶啊铲啊网啊，堆在一大堆行李的最上层——你知道那种堆法：大箱子垫底；大旅行袋塞满了披肩外套和雨衣，撑得鼓鼓囊囊；旧皮箱的裂缝里露出条纹衬里，拿来装靴子再合适不过；还有洗漱包，还有所有那些临了被落在外头的小零碎。你几乎总能把一只球、一盒颜料、一盒粉笔，或者随便什么诸如此类的东西——大人们说你反正要等回了家才用得着——塞进那只旧皮箱——这样等旅程终点开箱的时候，最坏的下场也不过是有人说一句“我记得我说过别带这个”，你只要不还嘴，事情就算过去了。不过十有八九，在开箱和安顿的忙乱里，你的网球也好，铅笔盒也好，随便什么吧，都会神不知鬼不觉地混过去。当然，水族箱是塞不进旧皮箱的——一对兔子塞不进，刺猬也塞不进——但凡讲点道理的东西，都塞得进。
 装进行李车的大行李倒不怎么麻烦——当然，得打包、捆扎、贴标签，到了枢纽站还得照看；可撇开这些不谈，大行李规规矩矩，安分守己，就像你上了大学的哥哥们一样，从不让朋友们为它操一刻心。麻烦的是行李家族里的小字辈，就是随身带进客车车厢的那些东西——雨伞手杖扎成的一捆、高尔夫球杆、毯子、大衣、装吃食的篮子、你打算在火车上看的书（十有八九你压根不翻一眼）、大人们看腻了却又舍不得扔的报纸，还有他们的小手袋、公文箱、旅行箱、名片盒，以及围巾和手套——
 孩子们这趟出行，归伊妮德姨妈（Aunt Enid）照管，而这种恼人的零七碎八，她总比母亲带得多得多——就在最后一刻，眼看马车按说就要到了，伊妮德姨妈冲进街角的铺子，抱着四把新木铲、四只新桶、四张新捞虾网回来，赶趟儿似的把东西送给孩子，正好来得及添进马车上已经堆得满满登登的那堆零碎里头。
 
@@ -813,8 +813,8 @@ Kathleen and Bernard were, however, young enough to derive a certain pleasure fr
 I am sorry that the first thing you should hear about the children should be that they did not care about their Aunt Enid, but this was unfortunately the case. And if you think this was not nice of them I can only remind you that you do not know their Aunt Enid.
 
 ===Chinese===
-"但愿我这么说不算没良心，"到了车站，大家站在行李堆旁，等伊妮德姨妈去买票，梅维斯（Mavis）说，"可她为什么就不能在比奇菲尔德（Beachfield）买呢？"
-"这不是显得我们跟小娃娃似的嘛。"弗朗西斯（Francis）说。倒不是说他多有架子，到了合适的时机场合，木铲他也照样肯用，只是他不愿意当着整个滑铁卢枢纽站（Waterloo Junction）的乘客，被人看成那种拎着小铲小桶去海边的小孩子。
+“但愿我这么说不算没良心，”到了车站，大家站在行李堆旁，等伊妮德姨妈去买票，梅维斯（Mavis）说，“可她为什么就不能在比奇菲尔德（Beachfield）买呢？”
+“这不是显得我们跟小娃娃似的嘛。”弗朗西斯（Francis）说。倒不是说他多有架子，到了合适的时机场合，木铲他也照样肯用，只是他不愿意当着整个滑铁卢枢纽站（Waterloo Junction）的乘客，被人看成那种拎着小铲小桶去海边的小孩子。
 不过凯思琳（Kathleen）和伯纳德（Bernard）年纪还小，抚摸着木铲光滑的弧面，倒也自有一番乐趣，一直摸到伊妮德姨妈风风火火拿着车票回来，叫他们看在老天爷份上戴上手套，尽量别弄得像街头的野孩子。
 很抱歉，你们听到的关于这几个孩子的头一件事，居然是他们不喜欢他们的伊妮德姨妈，可惜事实偏偏如此。要是你们觉得他们这样不像话，我只能说：那是因为你们不认识他们的伊妮德姨妈。
 
@@ -826,11 +826,11 @@ There was a short, sharp struggle with the porter, a flustered passage along the
 “I know,” said Francis, morosely, “but look at all this﻿—” he indicated the tangle of their possessions which littered seats and rack﻿—“I do wish﻿—”
 
 ===Chinese===
-跟搬运工短短狠狠地较劲了一场，又慌慌张张穿过站台，孩子们总算安安稳稳进了那节标着"已预订"的车厢——可以说，是同我刚才描述过的那一小窝行李一起，被一股脑儿扔了进去。随后伊妮德姨妈又风风火火地走开了，去同搬运工最后交流几句逆耳的忠言，孩子们这才落了单。
-"咱们又喘上气了。"梅维斯说。
-"还早着呢。"弗朗西斯说，"她一回来，保准还有一通忙乱。与其跟她一块儿去海边，我差不多宁可不去。"
-"可你还从来没见过海啊。"梅维斯提醒他。
-"我知道。"弗朗西斯没精打采地说，"可你瞧瞧这些——"他指了指散乱在座位和行李架上、缠成一团的家当——"我真希望——"
+跟搬运工短短狠狠地较劲了一场，又慌慌张张穿过站台，孩子们总算安安稳稳进了那节标着“已预订”的车厢——可以说，是同我刚才描述过的那一小窝行李一起，被一股脑儿扔了进去。随后伊妮德姨妈又风风火火地走开了，去同搬运工最后交流几句逆耳的忠言，孩子们这才落了单。
+“咱们又喘上气了。”梅维斯说。
+“还早着呢。”弗朗西斯说，“她一回来，保准还有一通忙乱。与其跟她一块儿去海边，我差不多宁可不去。”
+“可你还从来没见过海啊。”梅维斯提醒他。
+“我知道。”弗朗西斯没精打采地说，“可你瞧瞧这些——”他指了指散乱在座位和行李架上、缠成一团的家当——“我真希望——”
 
 ===Original===
 He stopped, for a head appeared in the open doorway﻿—in a round hat very like Aunt Enid’s﻿—but it was not Aunt Enid’s. The face under the hat was a much younger, kinder one.
@@ -841,10 +841,10 @@ The lady said: “I’m an aunt too﻿—I’m going to meet my nephew at the ju
 
 ===Chinese===
 他收住了口，因为敞开的车门口探进来一颗脑袋——戴着一顶跟伊妮德姨妈那顶很像的圆帽——可那不是伊妮德姨妈的脑袋。帽子底下那张脸要年轻得多，也和善得多。
-"恐怕这节车厢是预订了的。"那张脸的主人开口说。
-"是啊，"凯思琳说，"不过您要是愿意一起坐，地方有的是。"
-"不知道跟我们一起的那位姨妈肯不肯。"比较谨慎的梅维斯说。"我们当然欢迎。"她又补了一句，迎着帽子底下那双望着她的、和善含笑的眼睛——那顶帽子跟伊妮德姨妈的很像。
-那位太太说："我也是当姨妈的——我要去枢纽站接我外甥。车上挤得吓人。……要是我去跟你们姨妈说一声……也许凭着咱们同是姨妈的交情。车马上就要开了。我没有行李添麻烦——就一张报纸。"——她手里确实拿着一张折好的报纸。
+“恐怕这节车厢是预订了的。”那张脸的主人开口说。
+“是啊，”凯思琳说，“不过您要是愿意一起坐，地方有的是。”
+“不知道跟我们一起的那位姨妈肯不肯。”比较谨慎的梅维斯说。“我们当然欢迎。”她又补了一句，迎着帽子底下那双望着她的、和善含笑的眼睛——那顶帽子跟伊妮德姨妈的很像。
+那位太太说：“我也是当姨妈的——我要去枢纽站接我外甥。车上挤得吓人。……要是我去跟你们姨妈说一声……也许凭着咱们同是姨妈的交情。车马上就要开了。我没有行李添麻烦——就一张报纸。”——她手里确实拿着一张折好的报纸。
 
 ===Original===
 “Oh, do get in,” said Kathleen, dancing with anxiety, “I’m sure Aunt Enid won’t mind,”﻿—Kathleen was always hopeful﻿—“suppose the train were to start or anything!”
@@ -852,9 +852,9 @@ The lady said: “I’m an aunt too﻿—I’m going to meet my nephew at the ju
 “Excuse me,” said a voice, “this carriage is reserved.” The pleasant face of the lady disappeared and the﻿—well, the face of Aunt Enid took its place. The lady vanished. Aunt Enid trod on Kathleen’s foot, pushed against Bernard’s waistcoat, sat down, partly on Mavis and partly on Francis and said﻿—“Of all the impertinence!” Then someone banged the door﻿—the train shivered and trembled and pulled itself together in the way we all know so well﻿—grunted, snorted, screamed, and was off. Aunt Enid stood up arranging things on the rack, so that the children could not even see if the nice lady had found a seat in the train.
 
 ===Chinese===
-"哦，快上来吧。"凯思琳说，急得直打转，"伊妮德姨妈肯定不会介意的。"——凯思琳永远这么满怀希望——"万一车开了还是怎么的！"
-"好吧，要是你们觉得我可以的话。"太太说着，轻快地把报纸往角落里一抛，孩子们觉得这个样子可爱极了。她那张愉快的脸正从车厢门口那方长方形的门洞里往上升，一只脚已经踩上车梯，忽然间她却往后一缩、退了下去，简直像是叫人从车梯上拽了下去似的。
-"对不起，"一个声音说，"这节车厢是预订的。"太太那张愉快的脸不见了，顶上来的是——嗯，伊妮德姨妈的脸。太太无影无踪。伊妮德姨妈一脚踩上凯思琳的脚，一膀子撞着伯纳德的背心，坐了下来——半边压着梅维斯，半边压着弗朗西斯——说道："真是放肆透顶！"接着不知是谁砰地摔上车门——火车一个哆嗦、一阵颤抖，又像我们大家都熟透了的那样振作起来——哼哧、呼哧、尖叫一声，开走了。伊妮德姨妈站起来张罗行李架上的东西，孩子们连那位好心的太太在车上找到座没有，都没法看上一眼。
+“哦，快上来吧。”凯思琳说，急得直打转，“伊妮德姨妈肯定不会介意的。”——凯思琳永远这么满怀希望——“万一车开了还是怎么的！”
+“好吧，要是你们觉得我可以的话。”太太说着，轻快地把报纸往角落里一抛，孩子们觉得这个样子可爱极了。她那张愉快的脸正从车厢门口那方长方形的门洞里往上升，一只脚已经踩上车梯，忽然间她却往后一缩、退了下去，简直像是叫人从车梯上拽了下去似的。
+“对不起，”一个声音说，“这节车厢是预订的。”太太那张愉快的脸不见了，顶上来的是——嗯，伊妮德姨妈的脸。太太无影无踪。伊妮德姨妈一脚踩上凯思琳的脚，一膀子撞着伯纳德的背心，坐了下来——半边压着梅维斯，半边压着弗朗西斯——说道：“真是放肆透顶！”接着不知是谁砰地摔上车门——火车一个哆嗦、一阵颤抖，又像我们大家都熟透了的那样振作起来——哼哧、呼哧、尖叫一声，开走了。伊妮德姨妈站起来张罗行李架上的东西，孩子们连那位好心的太太在车上找到座没有，都没法看上一眼。
 
 ===Original===
 “Well﻿—I do think﻿—” Francis could not help saying.
@@ -862,8 +862,8 @@ The lady said: “I’m an aunt too﻿—I’m going to meet my nephew at the ju
 When she had arranged the things in the rack to her satisfaction she pointed out a few little faults that she had noticed in the children and settled down to read a book by Miss Marie Corelli. The children looked miserably at each other. They could not understand why Mother had placed them under the control of this most unpleasant mock aunt.
 
 ===Chinese===
-"真是的——我确实觉得——"弗朗西斯忍不住说。
-"哦——是吗？"伊妮德姨妈说，"我可真想不到你会是这个样子。"
+“真是的——我确实觉得——”弗朗西斯忍不住说。
+“哦——是吗？”伊妮德姨妈说，“我可真想不到你会是这个样子。”
 等她把行李架上的东西张罗得称心如意之后，又指出了她注意到的孩子们身上的几样小毛病，然后坐定下来，读一本玛丽·科雷利（Marie Corelli）小姐写的书。孩子们愁眉苦脸地你看我、我看你。他们不明白，母亲为什么把他们交给这么一位顶顶讨厌的假姨妈管。
 
 ===Original===
@@ -882,11 +882,11 @@ You will not find it easy to believe, and I myself can’t see why it should hav
 > “ ‘At this season of the year, which has come to be designated the silly season, the public press is deluged with puerile old-world stories of gigantic gooseberries and enormous sea serpents. So that it is quite in keeping with the weird traditions of this time of the year to find a story of some wonder of the deep, arising even at so well-known a watering place as Beachfield. Close to an excellent golf course, and surrounded by various beauty spots, with a thoroughly revised water supply, a newly painted pier and three rival Cinematograph Picture Palaces, Beachfield has long been known as a rising plage of exceptional attractions, the quaint charm of its.﻿ ﻿…’ ”
 
 ===Chinese===
-你们不会轻易相信，我自己也闹不明白怎么会有这样的巧事：他们在这张报纸上看到的第一个词是"比奇菲尔德"，第二个是"海"，第三个是"滨"，第五个是"美人鱼"。而夹在"滨"和"美人鱼"之间的第四个词，是"疑现"。
-"喂，"梅维斯说，"咱们看看吧。"
-"那就别拽呀，你还看得见呢。"弗朗西斯说。下面就是他们一起读到的内容：
+你们不会轻易相信，我自己也闹不明白怎么会有这样的巧事：他们在这张报纸上看到的第一个词是“比奇菲尔德”，第二个是“海”，第三个是“滨”，第五个是“美人鱼”。而夹在“滨”和“美人鱼”之间的第四个词，是“疑现”。
+“喂，”梅维斯说，“咱们看看吧。”
+“那就别拽呀，你还看得见呢。”弗朗西斯说。下面就是他们一起读到的内容：
 
-> " '每年的这个时节，都被人称作新闻淡季，大小报章灌满了老掉牙的幼稚奇谈——什么大得惊人的鹅莓啦，长得出奇的海蛇啦。因此，就在这样一个素来流传怪谈的季节里，冒出一桩深水奇闻，而且偏偏出在像比奇菲尔德这样远近闻名的海滨浴场，倒也正合时宜。比奇菲尔德紧邻一流的高尔夫球场，四周名胜环抱，供水系统经过彻底改造，码头新漆过一遍，还有三家互别苗头的电影宫，久已被誉为一处蒸蒸日上、魅力非凡的海滨胜境，其古雅的风韵令……' "
+> “‘每年的这个时节，都被人称作新闻淡季，大小报章灌满了老掉牙的幼稚奇谈——什么大得惊人的鹅莓啦，长得出奇的海蛇啦。因此，就在这样一个素来流传怪谈的季节里，冒出一桩深水奇闻，而且偏偏出在像比奇菲尔德这样远近闻名的海滨浴场，倒也正合时宜。比奇菲尔德紧邻一流的高尔夫球场，四周名胜环抱，供水系统经过彻底改造，码头新漆过一遍，还有三家互别苗头的电影宫，久已被誉为一处蒸蒸日上、魅力非凡的海滨胜境，其古雅的风韵令……’”
 
 ===Original===
 “Hold on,” said Francis, “this isn’t about any old Mermaid.”
@@ -894,9 +894,9 @@ You will not find it easy to believe, and I myself can’t see why it should hav
 “I don’t think it means anything,” said Francis, “it’s just a word they use, like weird and dainty. You always see it in a newspaper. Ah﻿—got her. Here she is﻿—‘The excitement may be better imagined than described’﻿—no, that’s about the Gymkhana﻿—here we are:
 
 ===Chinese===
-"打住，"弗朗西斯说，"这讲的根本不是什么美人鱼。"
-"哦，那准在后头呢。"梅维斯说，"我看这些话是免不了的——写给比奇菲尔德捧场的——咱们跳过去——'宜人的滨海步道，一切现代便利设施应有尽有，同时不失其古雅的……''古雅'是什么意思？他们干嘛翻来覆去老说它？"
-"我看它没什么意思，"弗朗西斯说，"就是个他们爱用的词儿，跟'离奇'呀、'精致'呀一个样。报纸上老见着。啊——找着了。在这儿——'其轰动之状，可想而不可言'——不对，这是说竞技大会的——这就对了：
+“打住，”弗朗西斯说，“这讲的根本不是什么美人鱼。”
+“哦，那准在后头呢。”梅维斯说，“我看这些话是免不了的——写给比奇菲尔德捧场的——咱们跳过去——‘宜人的滨海步道，一切现代便利设施应有尽有，同时不失其古雅的……’‘古雅’是什么意思？他们干嘛翻来覆去老说它？”
+“我看它没什么意思，”弗朗西斯说，“就是个他们爱用的词儿，跟‘离奇’呀、‘精致’呀一个样。报纸上老见着。啊——找着了。在这儿——‘其轰动之状，可想而不可言’——不对，这是说竞技大会的——这就对了：
 
 ===Original===
 > “ ‘Master Wilfred Wilson, the son of a well-known and respected resident, arrived home yesterday evening in tears. Inquiry elicited a statement that he had been paddling in the rock pools, which are to be found in such profusion under the West Cliff, when something gently pinched his foot. He feared that it might be a lobster, having read that these crustaceans sometimes attack the unwary intruder, and he screamed. So far his story, though unusual, contains nothing inherently impossible. But when he went on to state that a noise “like a lady speaking” told him not to cry, and that, on looking down, he perceived that what held him was a hand “coming from one of the rocks under water,” his statement was naturally received with some incredulity. It was not until a boating party returning from a pleasure trip westward stated that they had seen a curious sort of white seal with a dark tail darting through the clear water below their boat that Master Wilfred’s story obtained any measure of credence.’ ”
@@ -907,12 +907,12 @@ You will not find it easy to believe, and I myself can’t see why it should hav
 > “ ‘﻿—of credence. Mr. Wilson, who seems to have urged an early retirement to bed as a cure for telling stories and getting his feet wet, allowed his son to rise and conduct him to the scene of adventure. But Mr. Wilson, though he even went to the length of paddling in some of the pools, did not see or feel any hands nor hear any noise, ladylike or otherwise. No doubt the seal theory is the correct one. A white seal would be a valuable acquisition to the town, and would, no doubt, attract visitors. Several boats have gone out, some with nets and some with lines. Mr. Carrerras, a visitor from South America, has gone out with a lariat, which in these latitudes is, of course, quite a novelty.’ ”
 
 ===Chinese===
-> " '威尔弗雷德·威尔逊（Wilfred Wilson）小少爷——本地一位素孚众望的居民之子——昨天晚上哭着回了家。经询问，他陈述道：当时他正在西崖（West Cliff）下多不胜数的石洼里蹚水玩，有什么东西轻轻夹了一下他的脚。他读过大鳌虾有时会袭击不留神的闯入者的文章，生怕那是一只鳌虾，便尖叫起来。到这里为止，他的说法虽然离奇，倒还没有什么根本不可能的地方。可是他接着又说，有个"像女士说话"的声音叫他别哭，还说低头一看，发现攥住他的原来是一只"从水下岩石里伸出来的手"，他的说法自然就被人将信将疑地收下了。直到一支乘船出游、自西边尽兴而归的人报告说，他们看见一只模样古怪的白海豹拖着一条深色尾巴，在他们船底下清澈的水里一蹿而过，小威尔弗雷德的说法才算得到了几分采信。' "
+> “‘威尔弗雷德·威尔逊（Wilfred Wilson）小少爷——本地一位素孚众望的居民之子——昨天晚上哭着回了家。经询问，他陈述道：当时他正在西崖（West Cliff）下多不胜数的石洼里蹚水玩，有什么东西轻轻夹了一下他的脚。他读过大鳌虾有时会袭击不留神的闯入者的文章，生怕那是一只鳌虾，便尖叫起来。到这里为止，他的说法虽然离奇，倒还没有什么根本不可能的地方。可是他接着又说，有个“像女士说话”的声音叫他别哭，还说低头一看，发现攥住他的原来是一只“从水下岩石里伸出来的手”，他的说法自然就被人将信将疑地收下了。直到一支乘船出游、自西边尽兴而归的人报告说，他们看见一只模样古怪的白海豹拖着一条深色尾巴，在他们船底下清澈的水里一蹿而过，小威尔弗雷德的说法才算得到了几分采信。’”
 
-（"采信是什么？"梅维斯说。
-"哦，不用管。我想，大概就是人家拿来相信事儿用的东西吧。往下念。"弗朗西斯说。）
+（“采信是什么？”梅维斯说。
+“哦，不用管。我想，大概就是人家拿来相信事儿用的东西吧。往下念。”弗朗西斯说。）
 
-> " '——几分采信。威尔逊先生似乎力主，治编瞎话和弄湿脚的灵丹妙药就是早早上床，不过他还是让儿子起身，领着他去了出事的现场。可是威尔逊先生哪怕亲自下到几个水洼里蹚了蹚，也没看见或摸到什么手，也没听见什么声响——不管像不像女士。毫无疑问，海豹之说才是正解。一只白海豹将是本镇一笔宝贵的进项，毫无疑问会招来游客。已经开出去了好几条船，有的带网，有的带钓线。来自南美的游客卡雷拉斯（Carrerras）先生带着一条套索出海了——在这种纬度，这当然算得上一件稀罕玩意儿。' "
+> “‘——几分采信。威尔逊先生似乎力主，治编瞎话和弄湿脚的灵丹妙药就是早早上床，不过他还是让儿子起身，领着他去了出事的现场。可是威尔逊先生哪怕亲自下到几个水洼里蹚了蹚，也没看见或摸到什么手，也没听见什么声响——不管像不像女士。毫无疑问，海豹之说才是正解。一只白海豹将是本镇一笔宝贵的进项，毫无疑问会招来游客。已经开出去了好几条船，有的带网，有的带钓线。来自南美的游客卡雷拉斯（Carrerras）先生带着一条套索出海了——在这种纬度，这当然算得上一件稀罕玩意儿。’”
 
 ===Original===
 “That’s all,” whispered Francis, and glanced at Aunt Enid. “I say﻿—she’s asleep.” He beckoned the others, and they screwed themselves along to that end of the carriage farthest from the slumbering aunt. “Just listen to this,” he said. Then in hoarse undertones he read all about the Mermaid.
@@ -922,11 +922,11 @@ You will not find it easy to believe, and I myself can’t see why it should hav
 “So do I,” said Mavis. “I’m certain she would die in captivity.”
 
 ===Chinese===
-"完了。"弗朗西斯低声说，朝伊妮德姨妈瞟了一眼。"喂——她睡着了。"他招呼其他几个过来，大家蜷着身子一点点挪到车厢里离熟睡的姨妈最远的那一头。"你们听好了。"他说。然后他压着一副沙哑的嗓子，把美人鱼的始末全念给他们听。
-"喂，"伯纳德说，"我还真希望那是只海豹。我还从没见过海豹呢。"
-"我倒希望他们*真能*逮住它。"凯思琳说。想想看，能亲眼见到一条活生生的美人鱼。
-"要真是条活生生的美人鱼，我可巴不得他们逮不着她。"弗朗西斯说。
-"我也巴不得。"梅维斯说，"我敢肯定，她被俘必死。"
+“完了。”弗朗西斯低声说，朝伊妮德姨妈瞟了一眼。“喂——她睡着了。”他招呼其他几个过来，大家蜷着身子一点点挪到车厢里离熟睡的姨妈最远的那一头。“你们听好了。”他说。然后他压着一副沙哑的嗓子，把美人鱼的始末全念给他们听。
+“喂，”伯纳德说，“我还真希望那是只海豹。我还从没见过海豹呢。”
+“我倒希望他们*真能*逮住它。”凯思琳说，“想想看，能亲眼见到一条活生生的美人鱼。”
+“要真是条活生生的美人鱼，我可巴不得他们逮不着她。”弗朗西斯说。
+“我也巴不得。”梅维斯说，“我敢肯定，她被俘必死。”
 
 ===Original===
 “But I’ll tell you what,” said Francis, “we’ll go and look for her, first thing tomorrow. I suppose,” he added thoughtfully, “Sabrina was a sort of Mermaid.”
@@ -937,12 +937,12 @@ You will not find it easy to believe, and I myself can’t see why it should hav
 “Or Mermaid-shooting,” said Kathleen. “Yes, that would have been ripping.”
 
 ===Chinese===
-"不过我跟你们说，"弗朗西斯说，"明天头一件事，咱们就去找她。我琢磨着，"他若有所思地补了一句，"萨布丽娜（Sabrina）也算是一种美人鱼吧。"
-"她可没有尾巴，你知道吧。"凯思琳提醒他。
-"光有尾巴可当不成美人鱼。"弗朗西斯反过来提醒她，"得能在水底下过日子才算。要是看尾巴，那鲭鱼个个都是美人鱼了。"
-"它们当然不是。*我*明白了。"凯思琳说。
-"我倒希望，"伯纳德说，"她送咱们的是弓箭，不是铲子桶，那咱们就能去猎海豹了——"
-"或者猎美人鱼。"凯思琳说，"对呀，那才叫带劲呢。"
+“不过我跟你们说，”弗朗西斯说，“明天头一件事，咱们就去找她。我琢磨着，”他若有所思地补了一句，“萨布丽娜（Sabrina）也算是一种美人鱼吧。”
+“她可没有尾巴，你知道吧。”凯思琳提醒他。
+“光有尾巴可当不成美人鱼。”弗朗西斯反过来提醒她，“得能在水底下过日子才算。要是看尾巴，那鲭鱼个个都是美人鱼了。”
+“它们当然不是。*我*明白了。”凯思琳说。
+“我倒希望，”伯纳德说，“她送咱们的是弓箭，不是铲子桶，那咱们就能去猎海豹了——”
+“或者猎美人鱼。”凯思琳说，“对呀，那才叫带劲呢。”
 
 ===Original===
 Before Francis and Mavis could say how shocked they were at the idea of shooting Mermaids, Aunt Enid woke up and took the newspaper away from them, because newspapers are not fit reading for children.
@@ -950,7 +950,7 @@ She was somehow the kind of person before whom you never talk about anything tha
 But the last two remarks of Bernard and Kathleen had sunk into the minds of the two elder children. That was why, when they had reached Beachfield and found Mother and rejoiced over her, and when Aunt Enid had unexpectedly gone on by that same train to stay with her really relations at Bournemouth, they did not say any more to the little ones about Mermaids or seals, but just joined freely in the chorus of pleasure at Aunt Enid’s departure.
 
 ===Chinese===
-弗朗西斯和梅维斯还没来得及说出一听"猎美人鱼"他们心里有多不是滋味，伊妮德姨妈就醒了，把报纸从他们手里收走了，因为报纸可不是给孩子们读的东西。
+弗朗西斯和梅维斯还没来得及说出一听“猎美人鱼”他们心里有多不是滋味，伊妮德姨妈就醒了，把报纸从他们手里收走了，因为报纸可不是给孩子们读的东西。
 她偏偏是那么一种人——在她面前，你真正放在心上的事是一句也提不得的，因此海豹也好美人鱼也好，都谈不下去了。看来顶好还是读《埃里克》和其余那几本书。那可是桩一步一喘的苦活。
 可是伯纳德和凯思琳最后那两句话，已经落进了两个大孩子的心里。所以，等他们到了比奇菲尔德、找到了母亲、欢天喜地团聚过了，等伊妮德姨妈出人意料地坐着同一班车继续前行、去伯恩茅斯（Bournemouth）投奔她真正的亲戚之后，他们没有再对两个小的提起美人鱼或海豹，只管痛痛快快加入了大家对伊妮德姨妈离去的齐声欢呼。
 
@@ -962,11 +962,11 @@ All four thought of the spades and pails and shrimping nets, and of *Eric* and *
 “Then what was it?” Mother asked. And they could not tell her. It is sometimes awfully difficult to tell things to your mother, however much you love her. The best Francis could do was:
 
 ===Chinese===
-"我还以为她要一直陪着咱们呢。"凯思琳说，"哦，妈妈，她不陪着我可太高兴了。"
-"怎么啦？你不喜欢伊妮德姨妈？她待你不好吗？"
+“我还以为她要一直陪着咱们呢。”凯思琳说，“哦，妈妈，她不陪着我可太高兴了。”
+“怎么啦？你不喜欢伊妮德姨妈？她待你不好吗？”
 四个孩子都想起了那些铲子、桶和捞虾网，想起了《埃里克》《埃尔茜》和其余那几本书——齐声答道：
-"好。"
-"那到底是为了什么呢？"母亲问。他们却说不出口。有些事要说给母亲听，有时候难得很——哪怕你多么爱她。弗朗西斯至多也只说得出一句：
+“好。”
+“那到底是为了什么呢？”母亲问。他们却说不出口。有些事要说给母亲听，有时候难得很——哪怕你多么爱她。弗朗西斯至多也只说得出一句：
 
 ===Original===
 “Well﻿—you see we’re not used to her.”
@@ -974,8 +974,8 @@ And Kathleen said: “I don’t think perhaps she’s used to being an aunt. But
 And Mother was wise and didn’t ask any more questions. Also she at once abandoned an idea one had had of asking Aunt Enid to come and stay at Beachfield for part of the holidays; and this was just as well, for if Aunt Enid had not passed out of the story exactly when she did, there would not have been any story to pass out of. And as she does now pass out of the story I will say that she thought she was very kind, and that she meant extremely well.
 
 ===Chinese===
-"嗯——你知道，我们跟她处不惯。"
-凯思琳则说："我想，也许她还没当惯姨妈吧。不过她是好意的。"
+“嗯——你知道，我们跟她处不惯。”
+凯思琳则说：“我想，也许她还没当惯姨妈吧。不过她是好意的。”
 母亲很明智，没有再问下去。她还立刻打消了一个先前有人起过的念头——请伊妮德姨妈到比奇菲尔德来，一起度过假期的一部分日子。这样正好，因为伊妮德姨妈若不是恰恰在那个节骨眼上退出了这个故事，这故事也就根本无从谈起了。既然她如今确实退出了故事，我愿意在这儿补上一句：她自认为非常和善，也确实是一片至诚的好心。
 
 ===Original===
@@ -984,7 +984,7 @@ The lodgings were very nice﻿—a little way out of the town﻿—not a villa a
 
 ===Chinese===
 喝过下午茶，弗朗西斯和梅维斯悄悄嘀咕了一小阵，上床前又嘀咕了一小阵，不过干得很有分寸，没被嘀咕到的两个小的始终没有察觉。
-住处非常好——离镇子稍稍偏出去一点——完全不是大家担心的那种"别墅"。我猜女房东管它叫别墅，是觉得这么叫着更气派；可它其实是一座从前做过磨坊坊舍的房子，通体是柔和的灰色木料，顶上铺着红瓦，屋后就是那座老磨坊，也是灰色的，很好看——如今已不干它本行的营生——只用来堆放渔网、手推车、旧兔笼、蜂箱、马具和各色零碎，还有一袋喂女房东家鸡的饲料。那儿还有一只很大的谷箱——从前准是摆在哪个大马厩里的——还有几把破椅子和一只旧木摇篮，从女房东的母亲还是个小姑娘的年代起，那摇篮里就再没睡过婴儿。
+住处非常好——离镇子稍稍偏出去一点——完全不是大家担心的那种“别墅”。我猜女房东管它叫别墅，是觉得这么叫着更气派；可它其实是一座从前做过磨坊坊舍的房子，通体是柔和的灰色木料，顶上铺着红瓦，屋后就是那座老磨坊，也是灰色的，很好看——如今已不干它本行的营生——只用来堆放渔网、手推车、旧兔笼、蜂箱、马具和各色零碎，还有一袋喂女房东家鸡的饲料。那儿还有一只很大的谷箱——从前准是摆在哪个大马厩里的——还有几把破椅子和一只旧木摇篮，从女房东的母亲还是个小姑娘的年代起，那摇篮里就再没睡过婴儿。
 
 ===Original===
 On any ordinary holiday the mill would have had all the charm of a magic palace for the children, with its wonderful collection of pleasant and unusual things to play with, but just now all their thoughts were on Mermaids. And the two elder ones decided that they would go out alone the first thing in the morning and look for the Mermaid.
@@ -1004,11 +1004,11 @@ This desire to find the Mermaid must have been wonderfully strong in Francis, fo
 
 ===Chinese===
 想找到美人鱼的愿望，在弗朗西斯心里一定强烈得出奇，因为它把积攒了多年的渴望整个吞了下去——看海的渴望。前一天夜里天太黑，马车驶过时，除了房子一眨一眨的脸，什么也看不见。可是现在，他和梅维斯穿着胶鞋，悄没声儿地跑下沙土小径，拐过路角，他看见一大片灰白的什么东西在自己眼前铺展开来，太阳照到的地方，燃起一星星红的、金的火光。他站住了。
-"梅维斯。"他说，嗓音相当古怪，"那就是海。"
-"是啊。"她说，也站住了。
-"跟我原先想的一点也不一样。"他说着，接着跑。
-"你不喜欢吗？"梅维斯问，跟在他后面跑。
-"哦——喜欢不喜欢的，"弗朗西斯说，"它可不是那种能让你拿来*喜欢*的东西。"
+“梅维斯。”他说，嗓音相当古怪，“那就是海。”
+“是啊。”她说，也站住了。
+“跟我原先想的一点也不一样。”他说着，接着跑。
+“你不喜欢吗？”梅维斯问，跟在他后面跑。
+“哦——喜欢不喜欢的，”弗朗西斯说，“它可不是那种能让你拿来*喜欢*的东西。”
 
 ===Original===
 When they got down to the shore the sands and the pebbles were all wet because the tide had just gone down, and there were the rocks and the little rock pools, and the limpets, and whelks, and the little yellow periwinkles looking like particularly fine Indian corn all scattered among the red and the brown and the green seaweed.
@@ -1019,9 +1019,9 @@ They had sat down and were hastily pulling off their shoes and stockings.
 
 ===Chinese===
 他们下到岸边时，沙子和卵石还全是湿的，因为潮水刚刚退下去；礁石就在那儿，还有一个个小小的石洼水，帽贝呀、蛾螺呀，还有小小的黄色滨螺，看着就像颗粒特别饱满的玉米，撒落在红的、褐的、绿的海藻中间。
-"这才叫*痛快*呢。"弗朗西斯说，"要说痛快，这才真是痛快。我几乎后悔没叫醒他们俩。好像有点不够意思。"
-"哦，他们早见过了。"梅维斯说，说得一点不假，"再说，四个人一齐出动去找美人鱼，我看也没什么好处，你说呢？"
-"还有，"弗朗西斯说，把从昨天在火车上起就搁在他们心里的想法说了出来，"凯思琳是想拿箭射美人鱼的，伯纳德呢，反正一口咬定那是海豹。"
+“这才叫*痛快*呢。”弗朗西斯说，“要说痛快，这才真是痛快。我几乎后悔没叫醒他们俩。好像有点不够意思。”
+“哦，他们早见过了。”梅维斯说，说得一点不假，“再说，四个人一齐出动去找美人鱼，我看也没什么好处，你说呢？”
+“还有，”弗朗西斯说，把从昨天在火车上起就搁在他们心里的想法说了出来，“凯思琳是想拿箭射美人鱼的，伯纳德呢，反正一口咬定那是海豹。”
 他们已经坐下来，正急急忙忙脱鞋脱袜子。
 
 ===Original===
@@ -1032,11 +1032,11 @@ They had sat down and were hastily pulling off their shoes and stockings.
 “As if I﻿—” said Francis, again, and sat down suddenly and splashingly in a large, clear sparkling pool.
 
 ===Chinese===
-"当然啦，"他说，"咱们什么也找不着。本来就没什么指望。"
-"那可说不准，"她说，"就咱们所知，说不定人家早就把她找着了呢。走这些石头当心点，滑得厉害。"
-"说得好像我不知道似的。"他说着，跑过隔开礁石和卵石滩的那窄窄一条沙带，平生第一次把脚踏进了大海。那不过是浅浅的一小洼绿一块白一块的石洼水，可它终究是海。
-"哎呀，真凉啊。"梅维斯说着，缩回粉红的、滴滴答答淌水的脚趾，"千万当心脚下——"
-"说得好像我——"弗朗西斯又来了这么一句，随即扑通一声，猛地坐进了一汪又大又清、波光闪闪的水洼里。
+“当然啦，”他说，“咱们什么也找不着。本来就没什么指望。”
+“那可说不准，”她说，“就咱们所知，说不定人家早就把她找着了呢。走这些石头当心点，滑得厉害。”
+“说得好像我不知道似的。”他说着，跑过隔开礁石和卵石滩的那窄窄一条沙带，平生第一次把脚踏进了大海。那不过是浅浅的一小洼绿一块白一块的石洼水，可它终究是海。
+“哎呀，真凉啊。”梅维斯说着，缩回粉红的、滴滴答答淌水的脚趾，“千万当心脚下——”
+“说得好像我——”弗朗西斯又来了这么一句，随即扑通一声，猛地坐进了一汪又大又清、波光闪闪的水洼里。
 
 ===Original===
 “Now, I suppose we’ve got to go home at once and you change,” said Mavis, not without bitterness.
@@ -1046,11 +1046,11 @@ They had sat down and were hastily pulling off their shoes and stockings.
 “Halfway then, not more,” said Mavis, firmly, “it’s dangerous﻿—deep outside﻿—Mother said so.”
 
 ===Chinese===
-"这下好了，我看咱们只好马上回家，给你换衣裳了。"梅维斯说，话音里不是没有怨气。
-"胡说，"弗朗西斯说，颇费了点劲才爬起来，湿淋淋地攀住梅维斯站稳了身子，"我干着呢——差不多干着呢。"
-"你知道感冒是什么滋味，"梅维斯说，"一整天闷在屋里，说不定还得卧床，贴芥末膏，喝搁了黄油的麦片稀糊。哦，还是回家吧，咱们反正也找不着美人鱼。眼下这么亮堂、这么敞亮、这么家常日子里似的，哪会发生什么魔法。快回家吧，求你了。"
-"咱们就走到礁石尽头去，"弗朗西斯央求道，"就去看看水变深的地方是什么样子，看看海藻唰啦、唰啦地摆动，长长的、瘦瘦的、跟草似的，就像萨布丽娜那幅画里画的。"
-"那就走到一半，不能再多了。"梅维斯斩钉截铁地说，"危险——外边是深水——母亲说过的。"
+“这下好了，我看咱们只好马上回家，给你换衣裳了。”梅维斯说，话音里不是没有怨气。
+“胡说，”弗朗西斯说，颇费了点劲才爬起来，湿淋淋地攀住梅维斯站稳了身子，“我干着呢——差不多干着呢。”
+“你知道感冒是什么滋味，”梅维斯说，“一整天闷在屋里，说不定还得卧床，贴芥末膏，喝搁了黄油的麦片稀糊。哦，还是回家吧，咱们反正也找不着美人鱼。眼下这么亮堂、这么敞亮、这么家常日子里似的，哪会发生什么魔法。快回家吧，求你了。”
+“咱们就走到礁石尽头去，”弗朗西斯央求道，“就去看看水变深的地方是什么样子，看看海藻唰啦、唰啦地摆动，长长的、瘦瘦的、跟草似的，就像萨布丽娜那幅画里画的。”
+“那就走到一半，不能再多了。”梅维斯斩钉截铁地说，“危险——外边是深水——母亲说过的。”
 
 ===Original===
 And halfway they went, Mavis still cautious, and Francis, after his wetting, almost showing off in his fine carelessness of whether he went in again or not. It was very jolly. You know how soft and squeezy the blobby kind of seaweed is to walk on, and how satin smooth is the ribbon kind; how sharp are limpets, especially when they are covered with barnacles, and how comparatively bearable to the foot are the pale primrose-colored hemispheres of the periwinkle.
@@ -1061,10 +1061,10 @@ And halfway they went, Mavis still cautious, and Francis, after his wetting, alm
 
 ===Chinese===
 于是他们走到了一半，梅维斯还是小心在意，弗朗西斯挨过那一浸之后，倒近乎卖弄起来，拿出满不在乎的漂亮劲儿，仿佛再掉进去一回也无所谓。一路非常痛快。你们知道的：那种一团一团的海藻踩上去多么软和、多么绵乎，那种缎带似的海藻又多么像缎子一样光滑；帽贝多么硌脚，尤其是浑身长满藤壶的时候；而滨螺那淡报春花色的半球，搁在脚底下，又算得上多么好受的了。
-"行了，"梅维斯说，"往回走吧。一穿上鞋和袜子，咱们就一路跑回去，免得着凉。"
-"我几乎后悔来这一趟了。"弗朗西斯说着转过身，一脸的阴沉。
-"你不会真以为咱们能找着美人鱼吧，啊？"梅维斯问，还笑了——虽然她心里着实生弗朗西斯的气，怪他弄湿了身，把这场来劲的清晨游戏拦腰截断了。可她是个好妹妹。
-"这一趟全完了，蠢透了。一头栽进水洼里，又是说又是闹，走出去又走回来。咱们本该趁着月光来，本该安安静静、郑重其事，然后念道——
+“行了，”梅维斯说，“往回走吧。一穿上鞋和袜子，咱们就一路跑回去，免得着凉。”
+“我几乎后悔来这一趟了。”弗朗西斯说着转过身，一脸的阴沉。
+“你不会真以为咱们能找着美人鱼吧，啊？”梅维斯问，还笑了——虽然她心里着实生弗朗西斯的气，怪他弄湿了身，把这场来劲的清晨游戏拦腰截断了。可她是个好妹妹。
+“这一趟全完了，蠢透了。一头栽进水洼里，又是说又是闹，走出去又走回来。咱们本该趁着月光来，本该安安静静、郑重其事，然后念道——
 
 ===Original===
 > “ ‘Sabrina fair,
@@ -1079,16 +1079,16 @@ Francis looked down and had a sort of sudden sight of something white and brown 
 “I say,” he said, on a deep breath of awe and wonder, “did you hear that?”
 
 ===Chinese===
-> " '美丽的萨布丽娜，
+> “‘美丽的萨布丽娜，
  
 
- 且听，你今在何处端坐——' "
+ 且听，你今在何处端坐——’”
 
-"哎哟——等一下。我的脚叫什么东西绊住了。"
+“哎哟——等一下。我的脚叫什么东西绊住了。”
 梅维斯站住脚，抓住哥哥的胳膊扶稳他；就在这时，两个孩子清清楚楚听见了一个声音——不是他们俩任何一个的声音。他们觉得那是世界上最甜美的声音。它说：
-"救救她。我们被俘必死。"
+“救救她。我们被俘必死。”
 弗朗西斯低头一看，恍惚瞥见一团白的、褐的、绿的东西动了动，飞快地钻进梅维斯脚下那块石头的底下去了。这会儿，攥着他脚的东西没有了。
-"喂。"他深深吸进一口又敬又奇的气，"你听见了吗？"
+“喂。”他深深吸进一口又敬又奇的气，“你听见了吗？”
 
 ===Original===
 “Of course, I heard it.”
@@ -1099,12 +1099,12 @@ Francis looked down and had a sort of sudden sight of something white and brown 
 “Mermaids aren’t magic,” he said, “anymore than flying fishes or giraffes are.”
 
 ===Chinese===
-"当然听见了。"
-"咱们俩总不至于一起出了幻觉，"他说，"它要肯告诉咱们救谁、上哪儿救、怎么救就好了——"
-"你觉得那是谁的声音？"梅维斯轻声问。
-"美人鱼的，"弗朗西斯说，"还能是谁的？"
-"这么说，魔法真的开始了——"
-"美人鱼可不是魔法，"他说，"就跟飞鱼、长颈鹿不是魔法一个道理。"
+“当然听见了。”
+“咱们俩总不至于一起出了幻觉，”他说，“它要肯告诉咱们救谁、上哪儿救、怎么救就好了——”
+“你觉得那是谁的声音？”梅维斯轻声问。
+“美人鱼的，”弗朗西斯说，“还能是谁的？”
+“这么说，魔法真的开始了——”
+“美人鱼可不是魔法，”他说，“就跟飞鱼、长颈鹿不是魔法一个道理。”
 
 ===Original===
 “But she came when you said ‘Sabrina fair,’ ” said Mavis.
@@ -1114,10 +1114,10 @@ Francis looked down and had a sort of sudden sight of something white and brown 
 They had reached the shore by now and Mavis looked up from turning her brown stockings right way out to say:
 
 ===Chinese===
-"可是你一念'美丽的萨布丽娜'，她就来了呀。"梅维斯说。
-"萨布丽娜又不是美人鱼。"弗朗西斯斩钉截铁地说，"两件搭不上的事硬要往一块儿搭，也是白搭。走吧，咱们还是趁早回家的好。"
-"她就不能是吗？"梅维斯提议道，"我是说，当一条美人鱼。就像鲑鱼，住在河里，又游下海去。"
-"哎呀，我可从没想过这个。要是到头来真是萨布丽娜，那该多带劲——是不是？可你猜她们俩哪个才是她——是跟咱们说话的那个，还是她怕被俘必死的那个——她要咱们去救的那个。"
+“可是你一念‘美丽的萨布丽娜’，她就来了呀。”梅维斯说。
+“萨布丽娜又不是美人鱼。”弗朗西斯斩钉截铁地说，“两件搭不上的事硬要往一块儿搭，也是白搭。走吧，咱们还是趁早回家的好。”
+“她就不能是吗？”梅维斯提议道，“我是说，当一条美人鱼。就像鲑鱼，住在河里，又游下海去。”
+“哎呀，我可从没想过这个。要是到头来真是萨布丽娜，那该多带劲——是不是？可你猜她们俩哪个才是她——是跟咱们说话的那个，还是她怕被俘必死的那个——她要咱们去救的那个。”
 这时他们已经到了岸边，梅维斯正把棕色长袜翻回正面，抬起头来，说道：
 
 ===Original===
@@ -1126,9 +1126,9 @@ They had reached the shore by now and Mavis looked up from turning her brown sto
 “Aunt Dorothea once told me that all magic was like Prince Rupert’s drop,” Mavis owned: “if once you broke it there was nothing left but a little dust.”
 
 ===Chinese===
-"我看咱们俩并不是真一起出了幻觉。会吗？不是有一种科学的魔法吗，能让人俩同时想到一模一样的事，其实压根儿没那回事，就像印度人的芒果戏法那样？弗雷德叔叔（Uncle Fred）就说过，他们管它叫'心电感应'来着。"
-"我倒要告诉你一件事，"弗朗西斯说，手上急着系鞋带，"咱们要是明明白白知道事情发生了，还一个劲儿嚷嚷没发生过，那用不了多久，咱们这辈子可能沾上的那一丁点儿魔法的机会，就全给葬送光了。你在书里几时见过谁这样磨叽的？书里的人只说一声'这是魔法！'然后就照真有那么回事的样子行事。他们可不会装出一副拿不准的样子。嗨，什么魔法也受不了这个。"
-"多萝西娅阿姨（Aunt Dorothea）有一回跟我说过，天下的魔法都跟鲁珀特之泪（Prince Rupert's drop）一个样，"梅维斯承认道，"一旦打破了，剩下的就只有一小撮粉末。"
+“我看咱们俩并不是真一起出了幻觉。会吗？不是有一种科学的魔法吗，能让人俩同时想到一模一样的事，其实压根儿没那回事，就像印度人的芒果戏法那样？弗雷德叔叔（Uncle Fred）就说过，他们管它叫‘心电感应’来着。”
+“我倒要告诉你一件事，”弗朗西斯说，手上急着系鞋带，“咱们要是明明白白知道事情发生了，还一个劲儿嚷嚷没发生过，那用不了多久，咱们这辈子可能沾上的那一丁点儿魔法的机会，就全给葬送光了。你在书里几时见过谁这样磨叽的？书里的人只说一声‘这是魔法！’然后就照真有那么回事的样子行事。他们可不会装出一副拿不准的样子。嗨，什么魔法也受不了这个。”
+“多萝西娅阿姨（Aunt Dorothea）有一回跟我说过，天下的魔法都跟鲁珀特之泪（Prince Rupert's drop）一个样，”梅维斯承认道，“一旦打破了，剩下的就只有一小撮粉末。”
 
 ===Original===
 “That’s just what I’m saying, isn’t it? We’ve always felt there was magic right enough, haven’t we? Well, now we’ve come across it, don’t let’s be silly and pretend. Let’s believe in it as hard as ever we can. Mavis﻿—shall we, eh? Believing in things makes them stronger. Aunt Dorothea said that too﻿—you remember.”
@@ -1138,11 +1138,11 @@ They stood up in their shoes.
 “I only wish I knew who it is we’ve got to save,” said Mavis.
 
 ===Chinese===
-"我说的不就是这个理儿吗？咱们一直都觉着世上分明有魔法，不是吗？好，如今真叫咱们撞上了，就别犯傻、别装蒜了。咱们要使足了劲儿去相信它。梅维斯——信不信，啊？相信一件事，就能让它变得更有力气。多萝西娅阿姨也这么说过——你记得的。"
+“我说的不就是这个理儿吗？咱们一直都觉着世上分明有魔法，不是吗？好，如今真叫咱们撞上了，就别犯傻、别装蒜了。咱们要使足了劲儿去相信它。梅维斯——信不信，啊？相信一件事，就能让它变得更有力气。多萝西娅阿姨也这么说过——你记得的。”
 他们穿好鞋，站起身来。
-"要不要告诉他们俩？"梅维斯问。
-"必须告诉，"弗朗西斯说，"瞒着他们，太鬼鬼祟祟了。不过他们是不会信的。咱们只好学卡珊德拉（Cassandra）的样，别往心里去。"
-"我只盼着能知道，咱们要救的到底是谁。"梅维斯说。
+“要不要告诉他们俩？”梅维斯问。
+“必须告诉，”弗朗西斯说，“瞒着他们，太鬼鬼祟祟了。不过他们是不会信的。咱们只好学卡珊德拉（Cassandra）的样，别往心里去。”
+“我只盼着能知道，咱们要救的到底是谁。”梅维斯说。
 
 ===Original===
 Francis had a very strong and perfect feeling that they would know this all in good time. He could not have explained this, but he felt it. All he said was, “Let’s run.”
@@ -1153,12 +1153,12 @@ Kathleen and Bernard met them at the gate, dancing with excitement and impatienc
 “You might have called us,” said Kathleen in a more-in-sorrow-than-in-anger sort of voice, “but anyhow you’ve lost something by going out so early without us.”
 
 ===Chinese===
-弗朗西斯心里有一种十分强烈、十分完满的感觉：到了时候，他们自然会知道的。这道理他讲不出来，可他感觉得到。他只说了一句："跑吧。"
+弗朗西斯心里有一种十分强烈、十分完满的感觉：到了时候，他们自然会知道的。这道理他讲不出来，可他感觉得到。他只说了一句：“跑吧。”
 于是他们跑了起来。
 凯思琳和伯纳德在院门口迎住他们，兴奋加着急，蹦个不停。
-"你们上哪儿去了？"他们嚷道，还嚷"到底怎么回事？"还嚷"哎呀，你浑身都湿了，弗兰（France）。"
-"去海边了——闭嘴，我知道湿了——"他们的大哥一边答，一边跨进院门，顺着小径往屋里走。
-"你们本来该叫上我们的，"凯思琳用一种哀多于怒的口气说，"不过不管怎么说，你们撇下我们这么早出去，可是错过东西了。"
+“你们上哪儿去了？”他们嚷道，还嚷“到底怎么回事？”还嚷“哎呀，你浑身都湿了，弗兰（France）。”
+“去海边了——闭嘴，我知道湿了——”他们的大哥一边答，一边跨进院门，顺着小径往屋里走。
+“你们本来该叫上我们的，”凯思琳用一种哀多于怒的口气说，“不过不管怎么说，你们撇下我们这么早出去，可是错过东西了。”
 
 ===Original===
 “Lost something. What?”
@@ -1168,11 +1168,11 @@ Kathleen and Bernard met them at the gate, dancing with excitement and impatienc
 “Out with it,” said Francis, with a hand on Bernard’s ear. There came a yell from Bernard and Mother’s voice from the window, saying, “Children, children.”
 
 ===Chinese===
-"错过东西。什么？"
-"错过听天大的新闻，"伯纳德说，还补上一声："啊哈！"
-"什么新闻？"
-"你们不是想知道吗？偏不告诉。"假期里的头一回探险被撇在了外头，伯纳德自然憋着气。换了谁都会憋气的。连你或者我都一样。
-"快说，"弗朗西斯说着，一只手捏上了伯纳德的耳朵。伯纳德一声怪叫，窗口传来母亲的声音："孩子们，孩子们。"
+“错过东西。什么？”
+“错过听天大的新闻，”伯纳德说，还补上一声：“啊哈！”
+“什么新闻？”
+“你们不是想知道吗？偏不告诉。”假期里的头一回探险被撇在了外头，伯纳德自然憋着气。换了谁都会憋气的。连你或者我都一样。
+“快说，”弗朗西斯说着，一只手捏上了伯纳德的耳朵。伯纳德一声怪叫，窗口传来母亲的声音：“孩子们，孩子们。”
 
 ===Original===
 “All right, Mummy. Now, Bear﻿—don’t be a young rotter. What’s the news?”
@@ -1182,10 +1182,10 @@ Kathleen and Bernard met them at the gate, dancing with excitement and impatienc
 Francis had released Bernard’s ear and now he turned to Mavis.
 
 ===Chinese===
-"没事儿，妈妈。好了，小熊（Bear）——别耍小无赖。什么新闻？"
-"你把我的耳朵拧疼了。"伯纳德回敬的就这一句。
-"行啦，"弗朗西斯说，"我们也有条新闻。可我们偏不说，对吧，梅维斯？"
-"哦，*别这样*，"凯思琳说，"别搞鬼鬼祟祟那一套，还是头一天呢。不就是他们把美人鱼逮住了嘛，我怕她像你说的那样，被俘必死。你们的是什么？"
+“没事儿，妈妈。好了，小熊（Bear）——别耍小无赖。什么新闻？”
+“你把我的耳朵拧疼了。”伯纳德回敬的就这一句。
+“行啦，”弗朗西斯说，“我们也有条新闻。可我们偏不说，对吧，梅维斯？”
+“哦，*别这样*，”凯思琳说，“别搞鬼鬼祟祟那一套，还是头一天呢。不就是他们把美人鱼逮住了嘛，我怕她像你说的那样，被俘必死。你们的是什么？”
 弗朗西斯早松开了伯纳德的耳朵，这时他转向梅维斯。
 
 ===Original===
@@ -1194,17 +1194,17 @@ Francis had released Bernard’s ear and now he turned to Mavis.
 “After brek,” said Francis. “Yes, Mother, half a sec! I apologize about the ear, Bernard. We will tell you all. Oh, it’s quite different from what you think. We meet and discuss the situation in the mill the minute we’re free from brek. Agreed? Right! Yes, Mother, coming!”
 
 ===Chinese===
-"原来是这样。"他慢慢地说，"谁逮住她了？"
-"马戏团的人。你们的新闻是什么？"凯思琳急切地问。
-"吃完早饭再说，"弗朗西斯说，"哎，妈妈，马上来！我给耳朵的事道歉，伯纳德。我们会全告诉你们的。哦，这事跟你们想的完全不是一码事。等咱们从早饭里一解放出来，就到磨坊碰头，商议当前局势。同意？好！哎，妈妈，来了！"
+“原来是这样。”他慢慢地说，“谁逮住她了？”
+“马戏团的人。你们的新闻是什么？”凯思琳急切地问。
+“吃完早饭再说，”弗朗西斯说，“哎，妈妈，马上来！我给耳朵的事道歉，伯纳德。我们会全告诉你们的。哦，这事跟你们想的完全不是一码事。等咱们从早饭里一解放出来，就到磨坊碰头，商议当前局势。同意？好！哎，妈妈，来了！”
 
 ===Original===
 “Then there must,” Mavis whispered to Francis, “be two Mermaids. They can’t both be Sabrina﻿ ﻿… then which﻿ ﻿… ?”
 “We’ve got to save one of them anyhow,” Francis answered with the light of big adventure in his eye, “*they die in captivity*.”
 
 ===Chinese===
-"那么一定，"梅维斯悄悄对弗朗西斯说，"有两条美人鱼。她们总不会都是萨布丽娜……那么哪一条……？"
-"不管怎样，咱们总得救出其中一条，"弗朗西斯答道，眼里闪着大冒险的光，"*她们被俘必死*。"
+“那么一定，”梅维斯悄悄对弗朗西斯说，“有两条美人鱼。她们总不会都是萨布丽娜……那么哪一条……？”
+“不管怎样，咱们总得救出其中一条，”弗朗西斯答道，眼里闪着大冒险的光，“*她们被俘必死*。”
 
 ## III The Rescue / 三、营救
 
@@ -1242,7 +1242,7 @@ She came back after a little while, however, quickly running.
 
 不过没过一会儿，她就一路飞跑着回来了。
 
-“都妥啦。”她说，“妈妈今天下午要去枢纽站接爸爸，顺便给我们买遮阳帽。我们呢，带上铲子，上海边一直玩到晚饭时候——晚饭是烤兔肉和苹果团子——我问过皮尔斯太太（Mrs. Pearce）了——马戏我们可以自己去——还有，关于不许碰动物的保证，她一个字也没提。”
+“都妥啦。”她说，“妈妈今天下午要去枢纽站接爸爸，顺便给我们买遮阳帽。我们呢，带上铲子，上海边一直玩到午饭时候——午饭是烤兔肉和苹果团子——我问过皮尔斯太太（Mrs. Pearce）了——马戏我们可以自己去——还有，关于不许碰动物的保证，她一个字也没提。”
 
 ===Original===
 So off they went, down the white road where the yellowhammer was talking about himself as usual on the tree just beyond wherever you happened to be walking. And so to the beach.
@@ -1356,13 +1356,14 @@ It was Bernard’s blood that was up. He determined to clear the board.
 “Hard luck,” said she. “We don’t give more than two penn’orth to any one party.”
 
 ===Chinese===
+
 “手气不好。圈得蓝面朝上。”
 
 这下子伯纳德的血冲上了脑门。他打定主意，要把台面扫荡个干净。
 
 “蓝面朝上，是吧。”他绷着脸说，又买了一便士的圈。这一回，他扫落了一只马口铁针盘和一个小盒子——但愿里头真装了点什么。姑娘迟疑了一下，还是把奖品交了出来。“再来一便士的圈。”伯纳德说着，干劲上来了。
 
-这些奖品可不是你乐意留在家里的东西，连当战绩纪念都不配——何况你面前还压着营救美人鱼的大事呢。孩子们把奖品送给了一位围观的小姑娘，便朝打靶棚去了。那地方至少耍不了花招。你瞄准瓶子，打中了，瓶子就碎。再贪心自私的看摊人，也夺不走瓶子碎裂时那一声悦耳的叮当。哪怕家伙不济，瞄准瓶子打中它，也并非不可能。这话不假——可在这打靶棚，麻烦偏偏*不是*打不中瓶子。瓶子又多，又近。孩子们十四枪，打出了十三声脆响。瓶子挂在十五英尺开外，而不是三十英尺。为什么？集市的地面又不金贵——总不至于萨塞克斯（Sussex）人的枪法太潮，三十英尺对他们就算遥不可及了吧？
+“手气不好。”她说，“我们给同一拨客人，最多只卖两便士的圈。”
 
 ===Original===
 The prizes were not the kind of things you care to keep, even as trophies of victory﻿—especially when you have before you the business of rescuing a Mermaid. The children gave their prizes to a small female bystander and went to the shooting gallery. That, at least, could have no nonsense about it. If you aimed at a bottle and hit it it would break. No sordid self-seeking custodian could rob you of the pleasant tinkling of the broken bottle. And even with a poor weapon it is not impossible to aim at a bottle and hit it. This is true﻿—but at the shooting gallery the trouble was *not* to hit the bottles. There were so many of them and they were so near. The children got thirteen tinkling smashes for their fourteen shots. The bottles were hung fifteen feet away instead of thirty. Why? Space is not valuable at the fair﻿—can it be that the people of Sussex are such poor shots that thirty feet is to them a prohibitive distance?
@@ -1370,11 +1371,12 @@ They did not throw for coconuts, nor did they ride on the little horses or pull 
 Laughter and song, music and good-fellowship, dancing and innocent revelry, there were none of these at Beachfield Fair. For music there was the steam roundabout’s echoes of the sordid musical comedy of the year before the year before last﻿—laughter there was not﻿—nor revelry﻿—only the dirty guardians of the machines for getting your pennies stood gloomily huddled, and a few groups of dejected girls and little boys shivered in the cold wind that had come up with the sunset. In that wind, too, danced the dust, the straw, the newspaper and the chocolate wrappers. The only dancing there was. The big tent that held the circus was at the top of the ground, and the people who were busy among the ropes and pegs and between the bright vans resting on their shafts seemed gayer and cleaner than the people who kept the little arrangements for people not to win prizes at. And now the circus at last was opened; the flap of the tent was pinned back, and a gypsy-looking woman, with oily black ringlets and eyes like bright black beads, came out at the side to take the money of those who wished to see the circus. People were now strolling toward it in twos and threes, and of these our four were the very first, and the gypsy woman took four warm sixpences from their four hands.
 
 ===Chinese===
+
+这些奖品可不是你乐意留在家里的东西，连当战绩纪念都不配——何况你面前还压着营救美人鱼的大事呢。孩子们把奖品送给了一位围观的小姑娘，便朝打靶棚去了。那地方至少耍不了花招。你瞄准瓶子，打中了，瓶子就碎。再贪心自私的看摊人，也夺不走瓶子碎裂时那一声悦耳的叮当。哪怕家伙不济，瞄准瓶子打中它，也并非不可能。这话不假——可在这打靶棚，麻烦偏偏*不是*打不中瓶子。瓶子又多，又近。孩子们十四枪，打出了十三声脆响。瓶子挂在十五英尺开外，而不是三十英尺。为什么？集市的地面又不金贵——总不至于萨塞克斯（Sussex）人的枪法太潮，三十英尺对他们就算遥不可及了吧？
+
 他们没有去掷椰子，也没有去骑那些小马，更没有坐上秋千把自己荡到头晕眼花的高处。玩这些的心思是一点儿也不剩了——再说，集市上的人，除了他们自己、那个围观的小姑娘和套圈摊的两位姑娘，个个脏得超乎你的想象。我估摸比奇菲尔德总归是有自来水的。可你要是到过那集市，准会疑心这一点。他们听不见笑声，听不见快活的谈天，听不见假日玩笑里那种痛痛快快的你来我往。一片沉闷滞重的寂静伏在场子上，在蒸汽转马那浅薄虚伪的热闹底下，你听得见的，恰恰是这寂静。
 
 笑声与歌唱，音乐与情谊，舞蹈与无邪的欢闹——比奇菲尔德集市上一样也没有。要说音乐，只有蒸汽转马放出的、大前年那出俗气歌舞喜剧的回声——笑声没有——欢闹也没有——只有那些替赚便士的机器看摊的、脏兮兮的人愁眉苦脸地挤作一团，还有几伙垂头丧气的姑娘和小男孩，在日落时刮起的冷风里打哆嗦。风里还舞着尘土、稻草、报纸和巧克力糖纸。全场唯一的舞蹈就是这个。装马戏的大帐篷扎在场地高处，那些在缆绳木桩间忙活、在支起车辕歇脚的漂亮篷车之间穿来穿去的人，看着倒比看守那些让人赢不着奖的小把戏的人快活些，也干净些。这时马戏总算开场了；帐篷的门帘用钉子别了回去，一个长得像吉卜赛人的女人从边上走出来，收想看马戏的人的钱——她一头油亮的黑卷发，一双眼睛像乌亮的小黑珠。人们开始三三两两朝那边溜达过去，我们的四个打头一个到，吉卜赛女人从四只小手里收走了四枚热乎乎的六便士。
-
-“往里请，往里请，亲爱的小少爷小姑娘们，来看白象呀。”说话的是个蓄着黑唇髭的壮胖子，一身晚礼服——绿了吧唧的，接缝处还磨得发亮。他说话时挥着一条长鞭。孩子们虽然付过了六便士，还是站住了脚，要听听进去以后能看上什么。“白象——尾巴、长鼻子、象牙，样样齐全，只收六便士。瞧巴克特里亚骆驼，阿拉伯的沙漠之船——逮着机会就猛灌一气的海量酒客——横穿沙漠期间绝对滴酒不沾的禁酒模范。快来呀，快来呀。瞧受训狼与狼獾同跳盛大的万国旗帜舞。快来呀，快来呀，快来呀。瞧有学问的海豹，还有东方独一份的莲花姑娘，表演她那著名的无鞍马术，一人同骑三匹马，王公贵胄又惊又妒。快来瞧这条如假包换的美人鱼，就是昨天——千真万确——在你们自家海边捉到的。”
 
 ===Original===
 “Walk in, walk in, my little dears, and see the white elephant,” said a stout, black-mustached man in evening dress﻿—greenish it was and shiny about the seams. He flourished a long whip as he spoke, and the children stopped, although they had paid their sixpences, to hear what they were to see when they did walk in. “The white elephant﻿—tail, trunk, and tusks all complete, sixpence only. See the Back Try A or Camels, or Ships of the Arabs﻿—heavy drinker when he gets the chance﻿—total abstainer while crossing the desert. Walk up, walk up. See the Trained Wolves and Wolverines in their great National Dance with the flags of all countries. Walk up, walk up, walk up. See the Educated Seals and the Unique Lotus of the Heast in her famous barebacked act, riding three horses at once, the wonder and envy of royalty. Walk up and see the very table Mermaid caught on your own coast only yesterday as ever was.”
@@ -1382,11 +1384,12 @@ Laughter and song, music and good-fellowship, dancing and innocent revelry, ther
 “Where’s the Mermaid?” Mavis asked a little boy in tights and a spangled cap.
 
 ===Chinese===
+
+“往里请，往里请，亲爱的小少爷小姑娘们，来看白象呀。”说话的是个蓄着黑唇髭的壮胖子，一身晚礼服——绿了吧唧的，接缝处还磨得发亮。他说话时挥着一条长鞭。孩子们虽然付过了六便士，还是站住了脚，要听听进去以后能看上什么。“白象——尾巴、长鼻子、象牙，样样齐全，只收六便士。瞧巴克特里亚骆驼，阿拉伯的沙漠之船——逮着机会就猛灌一气的海量酒客——横穿沙漠期间绝对滴酒不沾的禁酒模范。快来呀，快来呀。瞧受训狼与狼獾同跳盛大的万国旗帜舞。快来呀，快来呀，快来呀。瞧有学问的海豹，还有东方独一份的莲花姑娘，表演她那著名的无鞍马术，一人同骑三匹马，王公贵胄又惊又妒。快来瞧这条如假包换的美人鱼，就是昨天——千真万确——在你们自家海边捉到的。”
+
 “谢谢你，我们就去看。”弗朗西斯说。于是四个孩子从掀开的帆布钻了进去，钻进一片黄蒙蒙、灰扑扑的宜人幽暗里——那是一顶四四方方的帐篷的内部，顶头开着一个口子，从那口子望出去，看得见铺着锯末的马戏场子和围成一圈的条凳，还有两个人，正给前排条凳绑红布条，眼看就要绑完了。
 
 “美人鱼在哪儿？”梅维斯问一个穿紧身衣、戴亮片帽的小男孩。
-
-“在那儿。”他指着方帐篷侧面一扇小帆布门说。“不过我劝你们别碰她。凶着呢，她。抡尾巴乱甩——把李婆婆（Mother Lee）溅了个浑身是水，真的——还危险着呢：咱们的比尔想按住她，手腕子的骨头都给闹错位了。凑近看还得另加三便士。”
 
 ===Original===
 “In there,” he said, pointing to a little canvas door at the side of the squarish tent. “I don’t advise you to touch her, though. Spiteful, she is. Lashes out with her tail﻿—splashed old Mother Lee all over water she did﻿—an’ dangerous too: our Bill ’e got ’is bone set out in his wrist a-trying to hold on to her. An’ it’s thruppence extry to see her close.”
@@ -1395,6 +1398,9 @@ There are times, as we all know, when threepence extra is a baffling obstacle﻿
 So Mavis, who was treasurer, paid over the extra threepences to a girl with hair as fair and lank as hemp, and a face as brown and round as a tea cake, who sat on a kitchen chair by the Mermaid door. Then one by one they went in through the narrow opening, and at last there they were alone in the little canvas room with a tank in it that held﻿—well, there was a large label, evidently written in a hurry, for the letters were badly made and arranged quite crookedly, and this label declared:
 
 ===Chinese===
+
+“在那儿。”他指着方帐篷侧面一扇小帆布门说。“不过我劝你们别碰她。凶着呢，她。抡尾巴乱甩——把李婆婆（Mother Lee）溅了个浑身是水，真的——还危险着呢：咱们的比尔想按住她，手腕子的骨头都给闹错位了。凑近看还得另加三便士。”
+
 谁都经历过这样的时刻：额外的三便士成了一道解不开的难关——一道拦住心愿的残酷关卡；所幸眼下不是那种时刻。孩子们的钱宽裕得很，因为妈妈给了他们合起来两枚半克朗，随他们高兴怎么花。
 
 “就算这样，”伯纳德说——他指的是那额外的三便士——“咱们还能剩下两先令呢。”
@@ -1641,7 +1647,7 @@ And now they picked their way between the pegs and guy ropes and came quite clos
 
 他们照办了。帆布鞋踩着带露的草，悄然无声；他们踮起脚尖，一步一留神，摸到了帐篷跟前。弗朗西斯差点绊上一根拉绳，好在及时看见，躲了过去。
 
-“换了我伯纳德，非在那上头栽个惊天动地的大跟头不可。”他对自己说。他们绕着帐篷匍匐过去，一直挪到那一小块方方的鼓包跟前——那底下正是水箱、海藻和美人鱼的所在。
+“换了我是伯纳德，非在那上头栽个惊天动地的大跟头不可。”他对自己说。他们绕着帐篷匍匐过去，一直挪到那一小块方方的鼓包跟前——那底下正是水箱、海藻和美人鱼的所在。
 
 “她们被俘必死，她们被俘必死，她们被俘必死。”梅维斯在心里一遍又一遍地默念，靠默想这次冒险十万火急的性质，给自己撑着胆子。“这是人命关天的大事。”她告诉自己——“人命关天。”
 
@@ -1752,43 +1758,43 @@ It was indeed hard. And what was more, it was dangerous.
 “We shall pass the night in the cells,” thought Mavis, in agony; “and whatever will Mother do when she finds we’re gone?” In her mind “the cells” were underground dungeons, dark and damp and vaulted, where toads and lizards crawled, and no daylight ever penetrated. That is how dungeons are described in books about the Inquisition.
 
 ===Chinese===
-"咱们要在牢房里过夜了，"梅维斯痛苦地想，"妈妈发现咱们不见了，可怎么办呀？"在她心目中，"牢房"是地底下的地牢，又黑又潮，顶着穹顶，癞蛤蟆和蜥蜴爬来爬去，一线天光也透不进去。讲宗教裁判所的书里，地牢就是这么写的。
+“咱们要在牢房里过夜了，”梅维斯痛苦地想，“妈妈发现咱们不见了，可怎么办呀？”在她心目中，“牢房”是地底下的地牢，又黑又潮，顶着穹顶，癞蛤蟆和蜥蜴爬来爬去，一线天光也透不进去。讲宗教裁判所的书里，地牢就是这么写的。
 
 ===Original===
 When the voice from the bush had said “The police,” a stricken silence followed. The mouth of Francis felt dry inside, just as if he had been eating cracknels, he explained afterward, and he had to swallow nothing before he could say:
 
 ===Chinese===
-灌木丛里那个声音说出"警察"两个字以后，跟着来的是一片中了雷击似的沉默。弗朗西斯只觉得嘴里发干——照他事后的说法，就像刚嚼过一把硬脆饼——他得先咽下一口什么也没有，才说得出话来：
+灌木丛里那个声音说出“警察”两个字以后，跟着来的是一片中了雷击似的沉默。弗朗西斯只觉得嘴里发干——照他事后的说法，就像刚嚼过一把硬脆饼——他得先咽下一口什么也没有，才说得出话来：
 
 ===Original===
 “What for?”
 
 ===Chinese===
-"干什么？"
+“干什么？”
 
 ===Original===
 “Let go his arm,” said Mavis to the hidden foe. “We won’t run away. Really we won’t.”
 
 ===Chinese===
-"放开他的胳膊，"梅维斯对那个藏在暗处的敌人说，"我们不会跑的。真的不跑。"
+“放开他的胳膊，”梅维斯对那个藏在暗处的敌人说，“我们不会跑的。真的不跑。”
 
 ===Original===
 “You can’t,” said the Mermaid. “You can’t leave me.”
 
 ===Chinese===
-"你们跑不了，"美人鱼说，"你们不能丢下我。"
+“你们跑不了，”美人鱼说，“你们不能丢下我。”
 
 ===Original===
 “Leave go,” said Francis, wriggling. And then suddenly Mavis made a dart at the clutching hand and caught it by the wrist and whispered savagely:
 
 ===Chinese===
-"松手。"弗朗西斯一边挣脱一边说。接着，梅维斯突然朝那只死抓住不放的手猛冲过去，一把攥住手腕，恶狠狠地低声道：
+“松手。”弗朗西斯一边挣脱一边说。接着，梅维斯突然朝那只死抓住不放的手猛冲过去，一把攥住手腕，恶狠狠地低声道：
 
 ===Original===
 “It’s not a policeman at all. Come out of that bush﻿—come out,” and dragged. And something did come out of the bush. Something that certainly was not a policeman. It was small and thin, whereas policemen are almost always tall and stout. It did not wear the blue coats our Roberts wear, but velveteen knickerbockers and a tweed jacket. It was, in fact, a very small boy.
 
 ===Chinese===
-"根本就不是警察。从灌木丛里出来——出来，"她一边说一边往外拽。灌木丛里也真出来了样东西。一样肯定不是警察的东西。它又小又瘦，而警察几乎个个长得高高壮壮。它身上穿的，也不是咱们那些"罗伯特"警察穿的那种蓝制服，而是平绒灯笼裤配一件粗花呢外套。说到底，那是个很小很小的男孩。
+“根本就不是警察。从灌木丛里出来——出来，”她一边说一边往外拽。灌木丛里也真出来了样东西。一样肯定不是警察的东西。它又小又瘦，而警察几乎个个长得高高壮壮。它身上穿的，也不是咱们那些“罗伯特”警察穿的那种蓝制服，而是平绒灯笼裤配一件粗花呢外套。说到底，那是个很小很小的男孩。
 
 ===Original===
 Francis broke into a cackle of relief.
@@ -1800,13 +1806,13 @@ Francis broke into a cackle of relief.
 “You little﻿—animal,” he said. “What a fright you gave me.”
 
 ===Chinese===
-"你这个小——畜生，"他说，"你可把人吓坏了。"
+“你这个小——畜生，”他说，“你可把人吓坏了。”
 
 ===Original===
 “Animal yourself, if you come to that, let alone her and her tail,” the boy answered; and Mavis thought his voice didn’t sound unfriendly. “My! But I did take a rise out of you that time, eh? Ain’t she bit you yet, nor yet strook you with that there mackerel-end of hers?”
 
 ===Chinese===
-"要说畜生，你自己才是呢——更别提她和她那条尾巴了。"男孩答道；梅维斯倒觉得，他的嗓音听不出什么恶意。"嚯！这一回我可把你们捉弄得够呛，嗯？她还没咬过你们？也没拿她那条鲭鱼尾巴梢抽过你们？"
+“要说畜生，你自己才是呢——更别提她和她那条尾巴了。”男孩答道；梅维斯倒觉得，他的嗓音听不出什么恶意。“嚯！这一回我可把你们捉弄得够呛，嗯？她还没咬过你们？也没拿她那条鲭鱼尾巴梢抽过你们？”
 
 ===Original===
 And then they recognized him. It was the little Spangled Boy. Only now, of course, being off duty he was no more spangled than you and I are.
@@ -1818,49 +1824,49 @@ And then they recognized him. It was the little Spangled Boy. Only now, of cours
 “Whatever did you do it for?” Mavis asked crossly. “It was horrid of you.”
 
 ===Chinese===
-"你到底为着什么要这么干？"梅维斯没好气地质问，"你也太可恶了。"
+“你到底为着什么要这么干？”梅维斯没好气地质问，“你也太可恶了。”
 
 ===Original===
 “It wasn’t only just a lark,” said the boy. “I cut around and listened this afternoon when you was jawing, and I thought why not be in it? Only I do sleep that heavy, what with the riding and the tumbling and all. So I didn’t wake till you’d got her out and then I cut up along ahind the hedge to be beforehand with you. An’ I was. It was a fair cop, matey, eh?”
 
 ===Chinese===
-"可不单单是闹着玩，"男孩说，"今儿下午你们在那儿争争吵吵的时候，我绕过去听了一耳朵，心里就想，干吗不算我一股？只是我睡得实在死——又是骑马又是翻跟头，那些活计累人。等你们把她弄出来我才醒，我就抄到树篱后头，抢在你们前头。还真叫我抢着了。这回可算逮个正着，伙计，嗯？"
+“可不单单是闹着玩，”男孩说，“今儿下午你们在那儿争争吵吵的时候，我绕过去听了一耳朵，心里就想，干吗不算我一股？只是我睡得实在死——又是骑马又是翻跟头，那些活计累人。等你们把她弄出来我才醒，我就抄到树篱后头，抢在你们前头。还真叫我抢着了。这回可算逮个正着，伙计，嗯？”
 
 ===Original===
 “What are you going to do about it?” Francis asked flatly; “tell your father?” But Mavis reflected that he didn’t seem to have told his father yet, and perhaps wouldn’t.
 
 ===Chinese===
-"这事你打算怎么着？"弗朗西斯干巴巴地问，"告诉你父亲去？"不过梅维斯心里想，他看样子还没告诉过他父亲，说不定压根儿也不会去说。
+“这事你打算怎么着？”弗朗西斯干巴巴地问，“告诉你父亲去？”不过梅维斯心里想，他看样子还没告诉过他父亲，说不定压根儿也不会去说。
 
 ===Original===
 “Ain’t got no father,” said the Spangled Boy, “nor yet mother.”
 
 ===Chinese===
-"没父亲，"亮片小子说，"也没母亲。"
+“没父亲，”亮片小子说，“也没母亲。”
 
 ===Original===
 “If you are rested enough you’d better go on,” said the Mermaid. “I’m getting dry through.”
 
 ===Chinese===
-"你们要是歇够了，最好赶路，"美人鱼说，"我都快干透了。"
+“你们要是歇够了，最好赶路，”美人鱼说，“我都快干透了。”
 
 ===Original===
 And Mavis understood that to her that was as bad as getting wet through would be to us.
 
 ===Chinese===
-梅维斯心里明白，对她来说，"干透"就跟咱们"湿透"一样难熬。
+梅维斯心里明白，对她来说，“干透”就跟咱们“湿透”一样难熬。
 
 ===Original===
 “I’m so sorry,” she said gently, “but﻿—”
 
 ===Chinese===
-"真对不起，"她轻声说，"可是——"
+“真对不起，”她轻声说，“可是——”
 
 ===Original===
 “I must say I think it’s very inconsiderate of you to keep me all this time in the dry,” the Mermaid went on. “I really should have thought that even *you*﻿—”
 
 ===Chinese===
-"我不得不说，你们让我在干地方待这么半天，实在太不体谅人了，"美人鱼接着说，"我真该想到，就连*你们*也——"
+“我不得不说，你们让我在干地方待这么半天，实在太不体谅人了，”美人鱼接着说，“我真该想到，就连*你们*也——”
 
 ===Original===
 But Francis interrupted her.
@@ -1872,13 +1878,13 @@ But Francis interrupted her.
 “What are you going to *do*?” he asked the Spangled Boy. And that surprising child answered, spitting on his hands and rubbing them:
 
 ===Chinese===
-"你到底打算*怎么*办？"他问亮片小子。这个出人意表的孩子往手心啐了口唾沫，搓了搓手，答道：
+“你到底打算*怎么*办？”他问亮片小子。这个出人意表的孩子往手心啐了口唾沫，搓了搓手，答道：
 
 ===Original===
 “Do? Why, give a ’and with the barrer.”
 
 ===Chinese===
-"怎么办？嗨，搭把手，帮着推车呗。"
+“怎么办？嗨，搭把手，帮着推车呗。”
 
 ===Original===
 The Mermaid put out a white arm and touched him.
@@ -1890,25 +1896,25 @@ The Mermaid put out a white arm and touched him.
 “You are a hero,” she said. “I can recognize true nobility even under a once-spangled exterior. You may kiss my hand.”
 
 ===Chinese===
-"你是一位英雄，"她说，"哪怕外头裹的是一层缀过亮片的皮，我也认得出真正的高贵。你可以吻我的手。"
+“你是一位英雄，”她说，“哪怕外头裹的是一层缀过亮片的皮，我也认得出真正的高贵。你可以吻我的手。”
 
 ===Original===
 “Well, of all the.﻿ ﻿…” said Francis.
 
 ===Chinese===
-"嗬，这可真是……天底下少有……"弗朗西斯说。
+“嗬，这可真是……天底下少有……”弗朗西斯说。
 
 ===Original===
 “Shall I?” the boy asked, more of himself than of the others.
 
 ===Chinese===
-"我吻吗？"男孩问，与其说是问旁人，不如说是问他自己。
+“我吻吗？”男孩问，与其说是问旁人，不如说是问他自己。
 
 ===Original===
 “Do,” Mavis whispered. “Anything to keep her in a good temper.”
 
 ===Chinese===
-"吻吧，"梅维斯悄声说，"只要她脾气好，怎么都行。"
+“吻吧，”梅维斯悄声说，“只要她脾气好，怎么都行。”
 
 ===Original===
 So the Spangled Boy kissed the still dampish hand of the Lady from the Sea, took the handles of the barrow and off they all went.
@@ -1926,25 +1932,25 @@ Mavis and Francis were too thankful for this unexpected help to ask any question
 “You see,” he said, “it’s like this here. This party in the barrow﻿—”
 
 ===Chinese===
-"你瞧，"他说，"事情是这么档子事。车上这位'人儿'——"
+“你瞧，”他说，“事情是这么档子事。车上这位‘人儿’——”
 
 ===Original===
 “I know you don’t mean it disrespectfully,” said the Mermaid, sweetly; “but *not* party﻿—and *not* a barrow.”
 
 ===Chinese===
-"我知道你们没有不敬的意思，"美人鱼甜甜地说，"可是*不能*是'人儿'——也*不能*是'独轮车'。"
+“我知道你们没有不敬的意思，”美人鱼甜甜地说，“可是*不能*是‘人儿’——也*不能*是‘独轮车’。”
 
 ===Original===
 “Lady,” suggested Mavis.
 
 ===Chinese===
-"太太。"梅维斯提议道。
+“女士。”梅维斯提议道。
 
 ===Original===
 “This lydy in the chariot, she’d been kidnapped﻿—that’s how I look at it. Same as what I was.”
 
 ===Chinese===
-"这位坐御辇的太太呀，她是让人拐了来的——照我看就是这么回事。跟我当年一个样。"
+“这位坐御辇的女士呀，她是让人拐了来的——照我看就是这么回事。跟我当年一个样。”
 
 ===Original===
 This was romance indeed; and Mavis recognized it and said:
@@ -1956,55 +1962,55 @@ This was romance indeed; and Mavis recognized it and said:
 “You, kidnapped? I say!”
 
 ===Chinese===
-"你？被拐过？哎呀！"
+“你？被拐过？哎呀！”
 
 ===Original===
 “Yus,” said Spangles, “when I was a baby kid. Old Mother Romaine told me, just afore she was took all down one side and never spoke no more.”
 
 ===Chinese===
-"可不，"亮片儿说，"我还是个小奶娃的时候。老罗梅因大妈（Old Mother Romaine）亲口告诉我的，就在她瘫了半边身子、再没能开口说话之前不久。"
+“可不，”亮片儿说，“我还是个小奶娃的时候。老罗梅因大妈（Old Mother Romaine）亲口告诉我的，就在她瘫了半边身子、再没能开口说话之前不久。”
 
 ===Original===
 “But why?” Mavis asked. “I never could understand in the books why gypsies kidnapped babies. They always seem to have so many of their own﻿—far, far more than anyone could possibly want.”
 
 ===Chinese===
-"可是为什么呀？"梅维斯问，"书里写吉普赛人拐婴儿，我从来就没弄明白过。他们自己的娃娃好像总多得很——多得远远超过任何人用得着的数儿。"
+“可是为什么呀？”梅维斯问，“书里写吉卜赛人拐婴儿，我从来就没弄明白过。他们自己的娃娃好像总多得很——多得远远超过任何人用得着的数儿。”
 
 ===Original===
 “Yes, indeed,” said the Mermaid, “they prodded at me with sticks﻿—a multitude of them.”
 
 ===Chinese===
-"可不是嘛，"美人鱼说，"他们就拿棍子捅过我——还是一大群人呢。"
+“可不是嘛，”美人鱼说，“他们就拿棍子捅过我——还是一大群人呢。”
 
 ===Original===
 “It wasn’t kids as was wanted,” said the boy, “it was revenge. That’s what Mother Romaine said﻿—my father he was a sort of Beak, so he give George Lee eighteen months for poaching. An’ the day they took him the church bells was ringing like mad, and George, as he was being took, he said: ‘What’s all that row? It ain’t Sunday.’ And then they tells him as how the bells was ringing ’cause him that was the Beak﻿—my father, you know﻿—he’d got a son and hare. And that was me. You wouldn’t think it to look at me,” he added, spitting pensively and taking up the barrow handles, “but I’m a son and hare.”
 
 ===Chinese===
-"人家要的本来就不是娃娃，"男孩说，"是报仇。罗梅因大妈是这么说的——我爸爸他算是个治安法官（Beak）那一号人物，因为偷猎，判了乔治·李（George Lee）十八个月。他们把乔治带走那天，教堂的钟正敲得跟发了疯似的，乔治一边让人押着走，一边说：'吵吵嚷嚷这是干什么？今儿又不是礼拜天。'他们就告诉他，说钟敲得那么欢，是因为那位当法官的——就是我爸爸，你知道——他得了个'儿子和野兔'。那说的就是我。你光瞧我这样子准想不到，"他补了一句，若有所思地啐了口唾沫，抓起车把，"可我就是个'儿子和野兔'。"
+“人家要的本来就不是娃娃，”男孩说，“是报仇。罗梅因大妈是这么说的——我爸爸他算是个治安法官（Beak）那一号人物，因为偷猎，判了乔治·李（George Lee）十八个月。他们把乔治带走那天，教堂的钟正敲得跟发了疯似的，乔治一边让人押着走，一边说：‘吵吵嚷嚷这是干什么？今儿又不是礼拜天。’他们就告诉他，说钟敲得那么欢，是因为那位当法官的——就是我爸爸，你知道——他得了个‘儿子和野兔’。那说的就是我。你光瞧我这样子准想不到，”他补了一句，若有所思地啐了口唾沫，抓起车把，“可我就是个‘儿子和野兔’。”
 
 ===Original===
 “And then what happened?” Mavis asked as they trudged on.
 
 ===Chinese===
-"后来怎么样了呢？"他们吭哧吭哧往前赶路，梅维斯问。
+“后来怎么样了呢？”他们吭哧吭哧往前赶路，梅维斯问。
 
 ===Original===
 “Oh, George﻿—he done his time, and I was a kiddy then, year-and-a-half old, all lace and ribbons and blue shoes made of glove-stuff, and George pinched me, and it makes me breff short, wheeling and talking.”
 
 ===Chinese===
-"哦，乔治——他把牢坐满了，那会儿我是个小不点儿，一岁半，浑身的花边呀、缎带呀，脚上一双小山羊皮手套料做的蓝鞋子，是乔治把我偷走的。又是推车又是说话的，我气都喘不上来了。"
+“哦，乔治——他把牢坐满了，那会儿我是个小不点儿，一岁半，浑身的花边呀、缎带呀，脚上一双小山羊皮手套料做的蓝鞋子，是乔治把我偷走的。又是推车又是说话的，我气都喘不上来了。”
 
 ===Original===
 “Pause and rest, my spangled friend,” said the Mermaid in a voice of honey, “and continue your thrilling narrative.”
 
 ===Chinese===
-"停下来歇歇吧，我缀亮片的朋友，"美人鱼用蜜糖似的嗓音说，"然后再继续讲你那惊心动魄的故事。"
+“停下来歇歇吧，我缀亮片的朋友，”美人鱼用蜜糖似的嗓音说，“然后再继续讲你那惊心动魄的故事。”
 
 ===Original===
 “There ain’t no more to it,” said the boy, “except that I got one of the shoes. Old Mother Romaine ’ad kep’ it, and a little shirt like a lady’s handkercher, with R. V. on it in needlework. She didn’t ever tell me what part of the country my dad was Beak in. Said she’d tell me next day. An’ then there wasn’t no next day for her﻿—not fer telling things in, there wasn’t.”
 
 ===Chinese===
-"再没有别的了，"男孩说，"只除了那双鞋里我留下一只。老罗梅因大妈把它收着，还有一件小衬衫，小得像位太太的手帕，上头用刺绣绣着 R. V. 两个字母。她始终没告诉过我，我爸爸当年是在哪一乡当的法官。说是第二天告诉我。可对她来说，就再没有第二天了——再没有一个能拿来告诉我事儿的第二天了。"
+“再没有别的了，”男孩说，“只除了那双鞋里我留下一只。老罗梅因大妈把它收着，还有一件小衬衫，小得像位太太的手帕，上头用刺绣绣着 R. V. 两个字母。她始终没告诉过我，我爸爸当年是在哪一乡当的法官。说是第二天告诉我。可对她来说，就再没有第二天了——再没有一个能拿来告诉我事儿的第二天了。”
 
 ===Original===
 He rubbed his sleeve across his eyes.
@@ -2016,37 +2022,37 @@ He rubbed his sleeve across his eyes.
 “She wasn’t half a bad sort,” he explained.
 
 ===Chinese===
-"她这人不赖。"他解释道。
+“她这人不赖。”他解释道。
 
 ===Original===
 “Don’t cry,” said Mavis unwisely.
 
 ===Chinese===
-"别哭。"梅维斯不知轻重地说。
+“别哭。”梅维斯不知轻重地说。
 
 ===Original===
 “Cry? Me?” he answered scornfully. “I’ve got a cold in me ’ead. You oughter know the difference between a cold in the head and sniveling. You been to school, I lay?﻿—they might have taught you that.”
 
 ===Chinese===
-"哭？我吗？"他轻蔑地答道，"我这是脑袋瓜着了凉。伤风鼻涕跟哭鼻子有什么分别，你总该分得清吧。我敢说你上过学？——这个他们总该教过你。"
+“哭？我吗？”他轻蔑地答道，“我这是脑袋瓜着了凉。伤风鼻涕跟哭鼻子有什么分别，你总该分得清吧。我敢说你上过学？——这个他们总该教过你。”
 
 ===Original===
 “I wonder the gypsies didn’t take the shoe and the shirt away from you?”
 
 ===Chinese===
-"我倒奇怪，吉普赛人怎么没把那只鞋和那件衬衫从你手里拿走？"
+“我倒奇怪，吉卜赛人怎么没把那只鞋和那件衬衫从你手里拿走？”
 
 ===Original===
 “Nobody know’d I’d got ’em; I always kep’ ’em inside my shirt, wrapt up in a bit of paper, and when I put on me tights I used to hide ’em. I’m a-going to take the road one of these days, and find out who it was lost a kid with blue shoes and shirt nine years come April.”
 
 ===Chinese===
-"没人知道我藏着它们；我一直把它们贴身揣在衬衫里头，拿一小块纸包着，每回穿演出紧身衣，我都先把它们藏好。过些日子我就要上路去，寻出那户人家——他们丢了个穿蓝鞋、带绣花小衬衫的娃娃，到四月，这事就满九年了。"
+“没人知道我藏着它们；我一直把它们贴身揣在衬衫里头，拿一小块纸包着，每回穿演出紧身衣，我都先把它们藏好。过些日子我就要上路去，寻出那户人家——他们丢了个穿蓝鞋、带绣花小衬衫的娃娃，到四月，这事就满九年了。”
 
 ===Original===
 “Then you’re ten and a half,” said Mavis.
 
 ===Chinese===
-"那你现在十岁半。"梅维斯说。
+“那你现在十岁半。”梅维斯说。
 
 ===Original===
 And the boy answered admiringly:
@@ -2058,7 +2064,7 @@ And the boy answered admiringly:
 “How do you do it in your head so quick, miss? Yes, that’s what I am.”
 
 ===Chinese===
-"小姐，你怎么脑子里一算就这么快？对啦，我正是这个岁数。"
+“小姐，你怎么脑子里一算就这么快？对啦，我正是这个岁数。”
 
 ===Original===
 Here the wheelbarrow resumed its rather bumpety progress, and nothing more could be said till the next stoppage, which was at that spot where the seafront road swings around and down, and glides into the beach so gently that you can hardly tell where one begins and the other ends. It was much lighter there than up on the waste space. The moon was just breaking through a fluffy white cloud and cast a trembling sort of reflection on the sea. As they came down the slope all hands were needed to steady the barrow, because as soon as she saw the sea the Mermaid began to jump up and down like a small child at a Christmas tree.
@@ -2070,31 +2076,31 @@ Here the wheelbarrow resumed its rather bumpety progress, and nothing more could
 “Oh, look!” she cried, “isn’t it beautiful? Isn’t it the only home in the world?”
 
 ===Chinese===
-"哦，瞧呀！"她喊道，"它多美呀！它难道不是世上独一无二的家吗？"
+“哦，瞧呀！”她喊道，“它多美呀！它难道不是世上独一无二的家吗？”
 
 ===Original===
 “Not quite,” said the boy.
 
 ===Chinese===
-"不见得。"男孩说。
+“不见得。”男孩说。
 
 ===Original===
 “Ah!” said the lady in the barrow, “Of course you’re heir to one of the﻿—what is it﻿ ﻿… ?”
 
 ===Chinese===
-"啊！"独轮车里的这位太太说，"你当然是那一座座……那什么来着……的继承人喽？"
+“啊！”独轮车里的这位女士说，“你当然是那一座座……那什么来着……的继承人喽？”
 
 ===Original===
 “ ‘Stately homes of England﻿—how beautiful they stand,’ ” said Mavis.
 
 ===Chinese===
-"'英格兰气派的庄园——它们矗立得多美，'"梅维斯念道。
+“‘英格兰气派的庄园——它们矗立得多美，’”梅维斯念道。
 
 ===Original===
 “Yes,” said the lady. “I knew by instinct that he was of noble birth.”
 
 ===Chinese===
-"正是，"这位太太说，"我凭本能就知道，他出身于高贵的门第。"
+“正是，”这位女士说，“我凭本能就知道，他出身于高贵的门第。”
 
 ===Original===
 > “ ‘I bid ye take care of the brat,’ said he,
@@ -2103,10 +2109,10 @@ Here the wheelbarrow resumed its rather bumpety progress, and nothing more could
  ‘For he comes of a noble race,’ ”
 
 ===Chinese===
-> "'替我把这小崽子照看好，'他说，
+> “‘替我把这小崽子照看好，’他说，
  
 
- '因为他出身于高贵的种族。'"
+ ‘因为他出身于高贵的种族。’”
 
 ===Original===
 Francis hummed. He was feeling a little cross and sore. He and Mavis had had all the anxious trouble of the adventure, and now the Spangled Boy was the only one the Mermaid was nice to. It was certainly hard.
@@ -2118,43 +2124,43 @@ Francis hummed. He was feeling a little cross and sore. He and Mavis had had all
 “But your stately home would not do for me at all,” she went on. “My idea of home is all seaweed of coral and pearl﻿—so cosy and delightful and wet. Now﻿—can you push the chariot to the water’s edge, or will you carry me?”
 
 ===Chinese===
-"不过，你那气派的庄园压根儿不适合我，"她接着说，"我理想中的家呀，满眼是珊瑚和珍珠的海草——那么舒适，那么可心，还湿漉漉的。好了——你们能把这辆御辇推到水边去吗？还是你们打算抱着我走？"
+“不过，你那气派的庄园压根儿不适合我，”她接着说，“我理想中的家呀，满眼是珊瑚和珍珠的海草——那么舒适，那么可心，还湿漉漉的。好了——你们能把这辆御辇推到水边去吗？还是你们打算抱着我走？”
 
 ===Original===
 “Not much we won’t,” the Spangled Boy answered firmly. “We’ll push you as far as we can, and then you’ll have to wriggle.”
 
 ===Chinese===
-"怎么不能推。"亮片小子斩钉截铁地回答，"能推多远，我们推多远；再往后，你就得自己扭了。"
+“才不抱呢。”亮片小子斩钉截铁地回答，“能推多远，我们推多远；再往后，你就得自己扭了。”
 
 ===Original===
 “I will do whatever you suggest,” she said amiably; “but what is this wriggle of which you speak?”
 
 ===Chinese===
-"你们怎么建议，我就怎么做，"她和和气气地说，"不过，你说的这个'扭'，究竟是怎么个扭法？"
+“你们怎么建议，我就怎么做，”她和和气气地说，“不过，你说的这个‘扭’，究竟是怎么个扭法？”
 
 ===Original===
 “Like a worm,” said Francis.
 
 ===Chinese===
-"像蚯蚓那样扭。"弗朗西斯说。
+“像蚯蚓那样扭。”弗朗西斯说。
 
 ===Original===
 “Or an eel,” said Mavis.
 
 ===Chinese===
-"或者像鳗鱼。"梅维斯说。
+“或者像鳗鱼。”梅维斯说。
 
 ===Original===
 “Nasty low things,” said the Mermaid; and the children never knew whether she meant the worm and the eel, or the girl and the boy.
 
 ===Chinese===
-"下贱低微的东西。"美人鱼说；而这两个孩子始终没能弄明白，她指的是蚯蚓和鳗鱼呢，还是姑娘和小子。
+“下贱低微的东西。”美人鱼说；而这两个孩子始终没能弄明白，她指的是蚯蚓和鳗鱼呢，还是姑娘和小子。
 
 ===Original===
 “Now then. All together,” said the Spangled Child. And the barrow bumped down to the very edge of the rocks. And at the very edge its wheel caught in a chink and the barrow went sideways. Nobody could help it, but the Mermaid was tumbled out of her chariot on to the seaweed.
 
 ===Chinese===
-"来喽。一齐使劲儿。"亮片孩子说。独轮车一路颠到了礁石的边边上。不偏不倚，就在最边上，车轮卡进一道石缝，车身横了过去。这谁也没法子，美人鱼就从她的御辇里翻了出来，摔在了海草上。
+“来喽。一齐使劲儿。”亮片孩子说。独轮车一路颠到了礁石的边边上。不偏不倚，就在最边上，车轮卡进一道石缝，车身横了过去。这谁也没法子，美人鱼就从她的御辇里翻了出来，摔在了海草上。
 
 ===Original===
 The seaweed was full and cushiony and soft, and she was not hurt at all﻿—but she was very angry.
@@ -2166,43 +2172,43 @@ The seaweed was full and cushiony and soft, and she was not hurt at all﻿—but
 “You have been to school,” she said, “as my noble preserver reminds you. You might have learned how not to upset chariots.”
 
 ===Chinese===
-"你们上过学，"她说，"我那位高贵的救命恩人不是提醒过了嘛。你们本该学会怎样不把御辇掀翻。"
+“你们上过学，”她说，“我那位高贵的救命恩人不是提醒过了嘛。你们本该学会怎样不把御辇掀翻。”
 
 ===Original===
 “It’s we who are your preservers,” Francis couldn’t help saying.
 
 ===Chinese===
-"救你的恩人可是我们。"弗朗西斯忍不住说。
+“救你的恩人可是我们。”弗朗西斯忍不住说。
 
 ===Original===
 “Of course you are,” she said coolly, “plain preservers. Not noble ones. But I forgive you. You can’t help being common and clumsy. I suppose it’s your nature﻿—just as it’s his to be.﻿ ﻿…”
 
 ===Chinese===
-"当然是你们，"她冷冷地说，"普普通通的救命恩人，不是高贵的恩人。不过我原谅你们。你们天生平庸、笨手笨脚，这怪不得你们。我想这就是你们的天性——就像他的天性，天生就是……"
+“当然是你们，”她冷冷地说，“普普通通的救命恩人，不是高贵的恩人。不过我原谅你们。你们天生平庸、笨手笨脚，这怪不得你们。我想这就是你们的天性——就像他的天性，天生就是……”
 
 ===Original===
 “Goodbye,” said Francis, firmly.
 
 ===Chinese===
-"再见。"弗朗西斯斩钉截铁地说。
+“再见。”弗朗西斯斩钉截铁地说。
 
 ===Original===
 “Not at all,” said the lady. “You must come with me in case there are any places where I can’t exercise the elegant and vermiform accomplishment you spoke about. Now, one on each side, and one behind, and don’t walk on my tail. You can’t think how annoying it is to have your tail walked on.”
 
 ===Chinese===
-"那可不行。"这位太太说，"你们必须陪我一道走，以防遇上什么地段，我用不出你们刚才说的那种优雅而蠕行的高强本领。好了，一边一个，一个在后头，别踩着我的尾巴。尾巴让人踩着有多恼人，你们想象不出。"
+“那可不行。”这位女士说，“你们必须陪我一道走，以防遇上什么地段，我用不出你们刚才说的那种优雅而蠕行的高强本领。好了，一边一个，一个在后头，别踩着我的尾巴。尾巴让人踩着有多恼人，你们想象不出。”
 
 ===Original===
 “Oh, can’t I,” said Mavis. “I’ll tell you something. My mother has a tail too.”
 
 ===Chinese===
-"我怎么想象不出，"梅维斯说，"告诉你件事吧。我妈妈也有一条尾巴。"
+“我怎么想象不出，”梅维斯说，“告诉你件事吧。我妈妈也有一条尾巴。”
 
 ===Original===
 “I *say*!” said Francis.
 
 ===Chinese===
-"*我的天*！"弗朗西斯说。
+“*我的天*！”弗朗西斯说。
 
 ===Original===
 But the Spangled Child understood.
@@ -2214,19 +2220,19 @@ But the Spangled Child understood.
 “She don’t wear it every day, though,” he said; and Mavis is almost sure that he winked. Only it is so difficult to be sure about winks in the starlight.
 
 ===Chinese===
-"不过她不是天天都穿在身上罢了。"他说。梅维斯几乎可以肯定，他还挤了挤眼。只是星光底下的挤眼，实在难说得很。
+“不过她不是天天都穿在身上罢了。”他说。梅维斯几乎可以肯定，他还挤了挤眼。只是星光底下的挤眼，实在难说得很。
 
 ===Original===
 “Your mother must be better born than I supposed,” said the Mermaid. “Are you *quite* sure about the tail?”
 
 ===Chinese===
-"你母亲的家世，想必比我原先料想的更为高贵。"美人鱼说，"关于那条尾巴，你*当真*拿得准？"
+“你母亲的家世，想必比我原先料想的更为高贵。”美人鱼说，“关于那条尾巴，你*当真*拿得准？”
 
 ===Original===
 “I’ve trodden on it often,” said Mavis﻿—and then Francis saw.
 
 ===Chinese===
-"我常踩到它。"梅维斯说——到这时，弗朗西斯才恍然大悟。
+“我常踩到它。”梅维斯说——到这时，弗朗西斯才恍然大悟。
 
 ===Original===
 Wriggling and sliding and pushing herself along by her hands, and helped now and then by the hands of the others, the Mermaid was at last got to the edge of the water.
@@ -2238,7 +2244,7 @@ Wriggling and sliding and pushing herself along by her hands, and helped now and
 “How glorious! In a moment I shall be quite wet,” she cried.
 
 ===Chinese===
-"多痛快呀！转眼我就要浑身湿透啦。"她喊道。
+“多痛快呀！转眼我就要浑身湿透啦。”她喊道。
 
 ===Original===
 In a moment everyone else was quite wet also﻿—for with a movement that was something between a squirm and a jump, she dropped from the edge with a splashing flop.
@@ -2422,7 +2428,7 @@ It was with a feeling that Fate had not, after all, been unduly harsh with them 
 ===Chinese===
 梅维斯和弗朗西斯下楼来吃那顿晚得很的早饭时，心里都带着一种感觉：命运待他们，终究还不算太苛刻。
 
-“你们爸妈骑自行车出去了。”皮尔斯太太端着鸡蛋和咸肉进来，“要到晚饭才回来。所以我就让你们睡了个够。小家伙们三个钟头前就睡足了，已经出门到沙滩上去了。我叫他们别吵醒你们——不过我知道，他们可急着要听听你们捉了多少虾了。我敢保他们还指望有一整车虾呢，跟你们俩原先想的一样。”
+“你们爸妈骑自行车出去了。”皮尔斯太太端着鸡蛋和咸肉进来，“要到午饭才回来。所以我就让你们睡了个够。小家伙们三个钟头前就睡足了，已经出门到沙滩上去了。我叫他们别吵醒你们——不过我知道，他们可急着要听听你们捉了多少虾了。我敢保他们还指望有一整车虾呢，跟你们俩原先想的一样。”
 
 “您怎么知道他们晓得我们出去过？”弗朗西斯问。
 
@@ -2445,7 +2451,7 @@ On the sands they found Kathleen and Bernard, and it really now, in the bright w
 ===Chinese===
 在沙滩上，他们找到了凯思琳（Kathleen）和伯纳德。此刻，在明亮温暖的阳光里，昨夜那场冒险几乎算是值得的了——哪怕单为着能把那番经历讲给那两个自始至终安安稳稳、暖暖和和、干干爽爽躺在被窝里的人听一听，也是值得的。
 
-“不过说真的，”故事讲完之后，梅维斯说，“坐在这儿，望着这些帐篷，望着挖沙子的孩子、织毛线的太太、抽烟扔石子的先生，简直叫人觉得根本*不可能*有什么魔法。可是您知道的，偏偏真就有过。”
+“不过说真的，”故事讲完之后，梅维斯说，“坐在这儿，望着这些帐篷，望着挖沙子的孩子、织毛线的太太、抽烟扔石子的先生，简直叫人觉得根本*不可能*有什么魔法。可是你们知道的，偏偏真就有过。”
 
 “这就像我跟你们讲过的镭那一类东西。”伯纳德说，“东西还没被琢磨明白的时候，人们就说它是魔法。美人鱼其实一直都有，这不用说，只是人们不知道罢了。”
 
@@ -2467,7 +2473,7 @@ The barrow was where they had left it, but it was not empty. A very dirty piece 
 ===Chinese===
 “哦。”伯纳德不为所动，“那你要她说什么话呢？”
 
-就这样，在明媚的阳光里，在蓝天与好沙滩之间，美人鱼的冒险似乎到了头，如今只剩下一个讲过了的故事。四个孩子慢慢走回家去吃晚饭的时候，我想，人人都有点儿为此难过。
+就这样，在明媚的阳光里，在蓝天与好沙滩之间，美人鱼的冒险似乎到了头，如今只剩下一个讲过了的故事。四个孩子慢慢走回家去吃午饭的时候，我想，人人都有点儿为此难过。
 
 “咱们绕过去看看那辆空独轮车吧。”梅维斯说，“它会叫这一切都回到我们眼前，让我们想起车里装过的东西——比如女式手套呀，游吟诗人呀。”
 
@@ -2547,7 +2553,7 @@ A voice from the bush by the gate made them all start.
 
 “可怎么去得了呢？”其他人问。
 
-“哦，”伯纳德说，“那个得好好想想。喂，小哥儿，我们得回去吃晚饭了。回头你还在这儿吗？”
+“哦，”伯纳德说，“那个得好好想想。喂，小哥儿，我们得回去吃午饭了。回头你还在这儿吗？”
 
 “在。我哪儿也不挪窝儿。你们兴许能给我捎点儿吃的来——打昨天下午茶到现在，我一口东西还没下肚呢。”
 
@@ -2650,13 +2656,13 @@ At that Reuben burst out laughing and then hummed: “ ‘Go, flatterer, go, I
 ===Chinese===
 一听这话，鲁本放声大笑，接着还相当好听地哼唱起来：“‘去吧，谄媚的人，去吧，你的誓言我再也不信啦。’”
 
-“哦，你知道《吉普赛伯爵夫人》（Gypsy Countess）？真好！”凯思琳说。
+“哦，你知道《吉卜赛伯爵夫人》（Gypsy Countess）？真好！”凯思琳说。
 
 “老罗梅因大妈（Old Mother Romaine）会好多的歌。”他忽然正色道，“来吧，把衣裳递进来。”
 
 “你干脆脱了外套出来，我帮你穿戴。”弗朗西斯出了个主意。
 
-“顶好先把裙子递给我，套上我这两条腿，”鲁本说，“免得有人打这儿过，认出这个吉普赛小子。把那身绫罗绸缎递进来，珠宝要是有富余，也一并递来。”
+“顶好先把裙子递给我，套上我这两条腿，”鲁本说，“免得有人打这儿过，认出这个吉卜赛小子。把那身绫罗绸缎递进来，珠宝要是有富余，也一并递来。”
 
 ===Original===
 They pushed the blue serge skirt and jersey through the branches, which he held apart.
@@ -2670,7 +2676,7 @@ Nor were they. Thrusting the tin spoon and the pie plate and the discarded boots
 ===Chinese===
 他们把蓝哔叽裙和针织上衣从枝杈间递了进去，鲁本扒开枝条接着。
 
-“现在，递帽子。”他说着，伸手来拿。可那顶帽子对灌木丛的口子来说太大了，他只好从里头钻出来。他刚一露面，姑娘们就给他戴上那顶大灯芯草帽，帽顶上缠着一条蓝头巾；弗朗西斯和伯纳德一人抓住一条腿，给那两条腿套上棕色长袜和白沙地鞋。鲁本——那个从吉普赛营地跑出来的亮片孩子——就这样在新朋友中间站起身来，成了个有点局促、却也相当像样的小姑娘。
+“现在，递帽子。”他说着，伸手来拿。可那顶帽子对灌木丛的口子来说太大了，他只好从里头钻出来。他刚一露面，姑娘们就给他戴上那顶大灯芯草帽，帽顶上缠着一条蓝头巾；弗朗西斯和伯纳德一人抓住一条腿，给那两条腿套上棕色长袜和白沙地鞋。鲁本——那个从吉卜赛营地跑出来的亮片孩子——就这样在新朋友中间站起身来，成了个有点局促、却也相当像样的小姑娘。
 
 “好了，”他低头望着自己身上的哔叽裙子，古怪地笑了笑，“好了，这回用不了多大工夫啦。”
 
@@ -2812,7 +2818,7 @@ It was very, very quiet. Only now and then one fat drop of water would fall from
 ===Chinese===
 “*我*看也没人知道，”鲁本说，“因为两天前洞口塌开之前，压根儿就没有路能进来——那会儿我正想挖一棵荆豆根。”
 
-“你要是想藏身，我就藏在这儿。”伯纳德说。
+“要是你想藏身，换了我就藏在这儿。”伯纳德说。
 
 “我正是这么打算的。”鲁本说。
 
@@ -2830,11 +2836,11 @@ It was very, very quiet. Only now and then one fat drop of water would fall from
  Under the glassie, cool.﻿ ﻿…’ ”
 
 ===Chinese===
-> "'美丽的萨布丽娜，
+> “‘美丽的萨布丽娜，
 
  请听，就在你端坐之处，
 
- 在玻璃般清凉……'"
+ 在玻璃般清凉……’”
 
 ===Original===
 There was a splash and a swirl in the pool, and there was the Mermaid herself, sure enough. Their eyes had grown used to the dusk and they could see her quite plainly, could see too that she was holding out her arms to them and smiling so sweetly that it almost took their breath away.
@@ -2906,7 +2912,7 @@ She looked very kind, very friendly. But Francis thought of the Lorelei. Just so
 ===Chinese===
 “你是说，跟你一块儿下到海底去？”她问——
 
-> "'在海底，海蛇盘绕蜿蜒，
+> “‘在海底，海蛇盘绕蜿蜒，
 
  晾干鳞甲，泡在咸浪里晒太阳，
 
@@ -2914,7 +2920,7 @@ She looked very kind, very friendly. But Francis thought of the Lorelei. Just so
 
  睁着不阖的眼睛，
 
- 航呀，航呀，永永远远绕遍世界？'"
+ 航呀，航呀，永永远远绕遍世界？’”
 
 ===Original===
 “Well, it’s not exactly like that, really,” said the Mermaid; “but you’ll see soon enough.”
@@ -3062,7 +3068,7 @@ They hurried up, and they came on; and the gleaming soft light grew brighter and
 
 洞窟里靠一根根磷光照明，像柱子似的倚墙立着。水清澈而深绿，水道两旁尽是海葵和海星，形态最美，颜色最炫目。洞壁由深色的方块砌成，间或嵌着一块白色的长方，或是一蓝一红；洞顶是珍珠母的，在磷光柱淡金色的光辉里闪闪发亮。这一切美极了，光是游得这么漂亮、这么轻快的那份快活，就几乎把他们最后的恐惧一扫而空。最后这点恐惧，也在前头远处一个声音喊起来的时候飞散了：“快点，弗兰——来呀，梅维斯。”——那声音，是凯思琳的声音。
 
-他们加快脚步赶上去，一路向前；那闪烁的柔光越来越亮。它照亮了他们要走的整条路，铺出一条光辉的路，就像夏夜里月亮在海上铺出的那条。不一会儿他们就看见，这越来越亮的光，来自一扇横锁着水道的大门。五级台阶通向这扇门，凯思琳、鲁本、伯纳德和美人鱼正坐在门上等他们。只是她现在没有尾巴了。尾巴摊在大理石台阶上她的身旁，就像你脱下来的长袜那样摊着；一双白白的脚，从一条轻软如羽的红色海藻裙底下伸出来。
+他们加快速度游上去，一路向前；那闪烁的柔光越来越亮。它照亮了他们要走的整条路，铺出一条光辉的路，就像夏夜里月亮在海上铺出的那条。不一会儿他们就看见，这越来越亮的光，来自一扇横锁着水道的大门。五级台阶通向这扇门，凯思琳、鲁本、伯纳德和美人鱼正坐在门上等他们。只是她现在没有尾巴了。尾巴摊在大理石台阶上她的身旁，就像你脱下来的长袜那样摊着；一双白白的脚，从一条轻软如羽的红色海藻裙底下伸出来。
 
 ===Original===
 They could see it was seaweed though it was woven into a wonderful fabric. Bernard and Kathleen and the Spangled Boy had somehow got seaweed dresses too, and the Spangled Boy was no longer dressed as a girl; and looking down as they scrambled up the steps Mavis and Francis saw that they, too, wore seaweed suits﻿—“Very pretty, but how awkward to go home in,” Mavis thought.
@@ -3126,7 +3132,7 @@ As the children passed through the golden doors a sort of swollen feeling which 
 “I *could* do sums now, and no mistake,” Bernard whispered to Kathleen, who replied to the effect that dates no longer presented the slightest difficulty to her.
 
 ===Chinese===
-"我这会儿*连算术都会做了*，错不了。"伯纳德悄悄对凯思琳说；凯思琳回了一句，意思是说，历史年代在她已经丝毫不成问题了。
+“我这会儿*连算术都会做了*，错不了。”伯纳德悄悄对凯思琳说；凯思琳回了一句，意思是说，历史年代在她已经丝毫不成问题了。
 
 ===Original===
 Mavis and Francis felt as though they had never before known what it was to have a clear brain. They followed the others through the golden door, and then came Reuben, and the Mermaid came last. She had picked up her discarded tail and was carrying it over her arm as you might a shawl. She shut the gate, and its lock clicked sharply.
@@ -3138,7 +3144,7 @@ Mavis and Francis felt as though they had never before known what it was to have
 “We have to be careful, you know,” she said, “because of the people in the books. They are always trying to get out of the books that the cave is made of; and some of them are very undesirable characters. There’s a Mrs. Fairchild﻿—we’ve had a great deal of trouble with her, and a person called Mrs. Markham who makes everybody miserable, and a lot of people who think they are being funny when they aren’t﻿—dreadful.”
 
 ===Chinese===
-"要知道，我们不得不小心，"她说，"全是因为书里那些人。他们总想从砌成山洞的那些书里逃出去，其中有些家伙实在要不得。有一位费尔柴尔德太太（Mrs. Fairchild）——她给我们添过好大的麻烦；还有一个叫马卡姆太太（Mrs. Markham）的，把人人都弄得愁眉苦脸；还有一大批自以为逗乐、其实一点也不逗的角色——可怕极了。"
+“要知道，我们不得不小心，”她说，“全是因为书里那些人。他们总想从砌成山洞的那些书里逃出去，其中有些家伙实在要不得。有一位费尔柴尔德太太（Mrs. Fairchild）——她给我们添过好大的麻烦；还有一个叫马卡姆太太（Mrs. Markham）的，把人人都弄得愁眉苦脸；还有一大批自以为逗乐、其实一点也不逗的角色——可怕极了。”
 
 ===Original===
 The party was now walking along a smooth grassy path, between tall, clipped box hedges﻿—at least they looked like box hedges, but when Mavis stroked the close face of one she found that it was not stiff box, but soft seaweed.
@@ -3150,67 +3156,67 @@ The party was now walking along a smooth grassy path, between tall, clipped box 
 “Are we in the water or not?” said she, stopping suddenly.
 
 ===Chinese===
-"我们这是在水里呢，还是不在水里？"她说着，猛地站住。
+“我们这是在水里呢，还是不在水里？”她说着，猛地站住。
 
 ===Original===
 “That depends on what you mean by water. Water’s a thing human beings can’t breathe, isn’t it? Well, you are breathing. So this can’t be water.”
 
 ===Chinese===
-"那得看你说的水是什么意思。水嘛，是人类没法呼吸的东西，是不是？可你们这不正呼吸着吗？所以这儿不可能是在水里。"
+“那得看你说的水是什么意思。水嘛，是人类没法呼吸的东西，是不是？可你们这不正呼吸着吗？所以这儿不可能是在水里。”
 
 ===Original===
 “I see that,” said Mavis, “but the soft seaweed won’t stand up in air, and it does in water.”
 
 ===Chinese===
-"这我明白，"梅维斯说，"可软软的海草在空气里立不住，在水里才立得住。"
+“这我明白，”梅维斯说，“可软软的海草在空气里立不住，在水里才立得住。”
 
 ===Original===
 “Oh, you’ve found out, have you?” said the Mermaid. “Well, then, perhaps it is water. Only you see it can’t be. Everything’s like that down here.”
 
 ===Chinese===
-"哦，让你瞧出破绽来啦？"美人鱼说，"那么，这儿兴许真是水。只是你瞧，它又偏偏不可能是。底下的事情，件件都是这个样子。"
+“哦，让你瞧出破绽来啦？”美人鱼说，“那么，这儿兴许真是水。只是你瞧，它又偏偏不可能是。底下的事情，件件都是这个样子。”
 
 ===Original===
 “Once you said you lived in water, and you wanted to be wet,” said Mavis.
 
 ===Chinese===
-"你从前说过，你们住在水里，还说自己想要湿着。"梅维斯说。
+“你从前说过，你们住在水里，还说自己想要湿着。”梅维斯说。
 
 ===Original===
 “Mer-people aren’t responsible for what they say in your world. I told you that, you know,” the Mermaid reminded them.
 
 ===Chinese===
-"人鱼族在你们那个世界里说过的话，是作不得数的。这话我跟你们讲过。"美人鱼提醒他们。
+“人鱼族在你们那个世界里说过的话，是作不得数的。这话我跟你们讲过。”美人鱼提醒他们。
 
 ===Original===
 Presently they came to a little coral bridge over a stream that flowed still and deep. “But if what we’re in is water, what’s that?” said Bernard, pointing down.
 
 ===Chinese===
-不久，他们来到一座小小的珊瑚桥前，桥下一道溪流，流得又静又深。"可要是咱们泡着的这算水，那这算什么？"伯纳德指着桥下说。
+不久，他们来到一座小小的珊瑚桥前，桥下一道溪流，流得又静又深。“可要是咱们泡着的这算水，那这算什么？”伯纳德指着桥下说。
 
 ===Original===
 “Ah, now you’re going too deep for me,” said the Mermaid, “at least if I were to answer I should go too deep for you. Come on﻿—we shall be too late for the banquet.”
 
 ===Chinese===
-"啊，这下你可把我问到深水里去了，"美人鱼说，"至少，我若答了，你们就要跟着沉到深水里去了。走吧——再耽搁，宴席要赶不上了。"
+“啊，这下你可把我问到深水里去了，”美人鱼说，“至少，我若答了，你们就要跟着沉到深水里去了。走吧——再耽搁，宴席要赶不上了。”
 
 ===Original===
 “What do you have for the banquet?” Bernard asked; and the Mermaid answered sweetly: “Things to eat.”
 
 ===Chinese===
-"宴席上有什么吃的？"伯纳德问；美人鱼甜甜地答道："吃的东西。"
+“宴席上有什么吃的？”伯纳德问；美人鱼甜甜地答道：“吃的东西。”
 
 ===Original===
 “And to drink?”
 
 ===Chinese===
-"那喝的呢？"
+“那喝的呢？”
 
 ===Original===
 “It’s no use,” said she; “you can’t get at it that way. We drink﻿—but you wouldn’t understand.”
 
 ===Chinese===
-"问也是白问，"她说，"你们这么问，是问不出来的。我们也喝——不过你们不会懂的。"
+“问也是白问，”她说，“你们这么问，是问不出来的。我们也喝——不过你们不会懂的。”
 
 ===Original===
 Here the grassy road widened, and they came onto a terrace of mother-of-pearl, very smooth and shining. Pearly steps led down from it into the most beautiful garden you could invent if you tried for a year and a day with all the loveliest pictures and the most learned books on gardening to help you. But the odd thing about it was that when they came to talk it over afterward they never could agree about the shape of the beds, the direction of the walks, the kinds and colors of the flowers, or indeed any single thing about it. But to each it seemed and will always seem the most beautiful garden ever imagined or invented. And everyone saw, beyond a distant belt of trees the shining domes and minarets of very beautiful buildings, and far, far away there was a sound of music, so far away that at first they could only hear the music and not the tune. But soon that too was plain, and it was the most beautiful tune in the world.
@@ -3222,37 +3228,37 @@ Here the grassy road widened, and they came onto a terrace of mother-of-pearl, v
 “Crikey,” said Reuben, speaking suddenly and for the first time, “ain’t it ’evingly neither. Not arf,” he added with decision.
 
 ===Chinese===
-"乖乖，"鲁本突然开了口，这是他头一回说话，"这可不就是上了天堂嘛。可不是咋的。"他又斩钉截铁地补了一句。
+“乖乖，”鲁本突然开了口，这是他头一回说话，“这可不就是上了天堂嘛。可不是咋的。”他又斩钉截铁地补了一句。
 
 ===Original===
 “Now,” said the Mermaid, as they neared the belt of trees, “you are going to receive something.”
 
 ===Chinese===
-"听着，"一行人走近那带树影时，美人鱼说，"你们就要领受一样东西了。"
+“听着，”一行人走近那带树影时，美人鱼说，“你们就要领受一样东西了。”
 
 ===Original===
 “Oh, thank you,” said everybody, and no one liked to add: “What?”﻿—though that simple word trembled on every tongue. It slipped off the tip of Reuben’s, indeed, at last, and the Mermaid answered:
 
 ===Chinese===
-"哦，谢谢你。"人人都说；谁也不好意思再添一句"什么？"——尽管这个简单的字眼在每条舌头上打颤。到头来，它终究从鲁本的舌尖上滑了出去，美人鱼便答道：
+“哦，谢谢你。”人人都说；谁也不好意思再添一句“什么？”——尽管这个简单的字眼在每条舌头上打颤。到头来，它终究从鲁本的舌尖上滑了出去，美人鱼便答道：
 
 ===Original===
 “An ovation.”
 
 ===Chinese===
-"一场夹道欢呼（ovation）。"
+“一场夹道欢呼（ovation）。”
 
 ===Original===
 “That’s something to do with eggs, I know,” said Kathleen. “Father was saying so only the other day.”
 
 ===Chinese===
-"我知道，这个跟鸡蛋沾亲带故，"凯思琳说，"前几天爸爸还这么说来着。"
+“我知道，这个跟鸡蛋沾亲带故，”凯思琳说，“前几天爸爸还这么说来着。”
 
 ===Original===
 “There will be no eggs in this,” said the Mermaid, “and you may find it a trifle heavy. But when it is over the fun begins. Don’t be frightened, Kathleen﻿—Mavis, don’t smooth your hair. Ugly untidiness is impossible here. You are about to be publicly thanked by our Queen. You’d rather not? You should have thought of that before. If you will go about doing these noble deeds of rescue you must expect to be thanked. Now, don’t forget to bow. And there’s nothing to be frightened of.”
 
 ===Chinese===
-"这场里头可没有鸡蛋，"美人鱼说，"而且你们兴许会觉得它有点儿沉。不过等它一完，乐子就开场了。别害怕，凯思琳——梅维斯，别捋头发了。丑兮兮的乱相，在这儿是不会有的。你们就要当众受我们女王致谢了。你们不情愿？当初就该想到哇。既然你们肯到处去做这些舍己救人的义举，就得指望着受人感谢。记着，别忘了鞠躬。没什么可怕的。"
+“这场里头可没有鸡蛋，”美人鱼说，“而且你们兴许会觉得它有点儿沉。不过等它一完，乐子就开场了。别害怕，凯思琳——梅维斯，别捋头发了。丑兮兮的乱相，在这儿是不会有的。你们就要当众受我们女王致谢了。你们不情愿？当初就该想到哇。既然你们肯到处去做这些舍己救人的义举，就得指望着受人感谢。记着，别忘了鞠躬。没什么可怕的。”
 
 ===Original===
 They passed through the trees and came on a sort of open courtyard in front of a palace of gleaming pearl and gold. There on a silver throne sat the loveliest lady in the world. She wore a starry crown and a gown of green, and golden shoes, and she smiled at them so kindly that they forgot any fear they may have felt. The music ended on a note of piercing sweetness and in the great hush that followed the children felt themselves gently pushed forward to the foot of the throne. All around was a great crowd, forming a circle about the pearly pavement on which they stood.
@@ -3270,7 +3276,7 @@ The Queen rose up in her place and reached toward them the end of her scepter wh
 “Welcome,” she said in a voice far sweeter than the music, “Welcome to our Home. You have been kind, you have been brave, you have been unselfish, and all my subjects do homage to you.”
 
 ===Chinese===
-"欢迎，"她开口，嗓音比乐声甜美得多，"欢迎你们光临我们的家。你们仁爱，你们勇敢，你们无私，我全体臣民都向你们致敬。"
+“欢迎，”她开口，嗓音比乐声甜美得多，“欢迎你们光临我们的家。你们仁爱，你们勇敢，你们无私，我全体臣民都向你们致敬。”
 
 ===Original===
 At the word the whole of that great crowd bent toward them like bulrushes in the wind, and the Queen herself came down the steps of her throne and held out her hands to the children.
@@ -3282,7 +3288,7 @@ At the word the whole of that great crowd bent toward them like bulrushes in the
 A choking feeling in their throats became almost unbearable as those kind hands rested on one head after another.
 
 ===Chinese===
-那双慈爱的手挨个儿抚在他们头上，他们喉咙里的哽咽，几乎忍无可忍。
+那双慈爱的手挨个儿抚在他们头上，他们喉咙里哽咽得几乎按捺不住。
 
 ===Original===
 Then the crowd raised itself and stood upright, and someone called out in a voice like a trumpet:
@@ -3294,19 +3300,19 @@ Then the crowd raised itself and stood upright, and someone called out in a voic
 “The children saved one of us﻿—*We die in captivity*. Shout for the children. Shout!”
 
 ===Chinese===
-"孩子们救了我们中的一个——*我们被俘必死*。为孩子们欢呼吧。欢呼！"
+“孩子们救了我们中的一个——*我们被俘必死*。为孩子们欢呼吧。欢呼！”
 
 ===Original===
 And a roar like the roar of wild waves breaking on rocks went up from the great crowd that stood all about them. There was a fluttering of flags or handkerchiefs﻿—the children could not tell which﻿—and then the voice of their own Mermaid, saying: “There﻿—that’s over. And now we shall have the banquet. Shan’t we, Mamma?”
 
 ===Chinese===
-围站在他们四周的一大群人轰然发出吼声，像野浪扑碎在礁石上。旗帜还是手帕，一时翻飞——孩子们分不清是哪种——随后传来他们那位美人鱼的声音："好啦——这一节过去了。现在咱们要开宴了。对不对，妈妈？"
+围站在他们四周的一大群人轰然发出吼声，像野浪扑碎在礁石上。旗帜还是手帕，一时翻飞——孩子们分不清是哪种——随后传来他们那位美人鱼的声音：“好啦——这一节过去了。现在咱们要开宴了。对不对，妈妈？”
 
 ===Original===
 “Yes, my daughter,” said the Queen.
 
 ===Chinese===
-"对，我的女儿。"女王说。
+“对，我的女儿。”女王说。
 
 ===Original===
 So the Mermaid they had rescued was a Queen’s daughter!
@@ -3318,19 +3324,19 @@ So the Mermaid they had rescued was a Queen’s daughter!
 “I didn’t know you were a Princess,” said Mavis, as they followed the Queen along a corridor.
 
 ===Chinese===
-"我还不知道你是位公主呢。"他们随女王走过一道长廊时，梅维斯说。
+“我还不知道你是位公主呢。”他们随女王走过一道长廊时，梅维斯说。
 
 ===Original===
 “That’s why they have made such a fuss, I suppose,” said Bernard.
 
 ===Chinese===
-"难怪他们这么大张旗鼓，我猜。"伯纳德说。
+“难怪他们这么大张旗鼓，我猜。”伯纳德说。
 
 ===Original===
 “Oh, no, we should have given the ovation to anyone who had saved any of us from captivity. We love giving ovations. Only we so seldom get the chance, and even ordinary entertaining is difficult. People are so prejudiced. We can hardly ever get anyone to come and visit us. I shouldn’t have got you if you hadn’t happened to find that cave. It would have been quite impossible for me to give Kathleen that clinging embrace from shallow water. The cave water is so much more buoyant than the sea. I daresay you noticed that.”
 
 ===Chinese===
-"哦不，不管是谁，只要把我们哪一个从囚禁里救出来，我们都会给他这样一场欢呼的。我们最爱办欢呼了。只可惜这样的机会难得，就连寻常待客也不容易。世人的成见太深。我们几乎从来请不到谁来家里做客。若不是你们碰巧发现那个山洞，我根本没法把你们弄来。要隔着浅水给凯思琳那样紧紧一搂，是万万办不到的。洞里的水比海水浮力大得多。想来你们也察觉了。"
+“哦不，不管是谁，只要把我们哪一个从囚禁里救出来，我们都会给他这样一场欢呼的。我们最爱办欢呼了。只可惜这样的机会难得，就连寻常待客也不容易。世人的成见太深。我们几乎从来请不到谁来家里做客。若不是你们碰巧发现那个山洞，我根本没法把你们弄来。要隔着浅水给凯思琳那样紧紧一搂，是万万办不到的。洞里的水比海水浮力大得多。想来你们也察觉了。”
 
 ===Original===
 Yes﻿—they had.
@@ -3342,25 +3348,25 @@ Yes﻿—they had.
 “May we sit next you at the banquet?” Kathleen asked suddenly, “because, you know, it’s all rather strange to us.”
 
 ===Chinese===
-"宴席上，我们能挨着你坐吗？"凯思琳突然问，"因为，你知道，这一切对我们未免太生疏啦。"
+“宴席上，我们能挨着你坐吗？”凯思琳突然问，“因为，你知道，这一切对我们未免太生疏啦。”
 
 ===Original===
 “Of course, dear,” said the sea lady.
 
 ===Chinese===
-"当然可以，亲爱的。"海姑娘说。
+“当然可以，亲爱的。”海姑娘说。
 
 ===Original===
 “But,” said Bernard, “I’m awfully sorry, but I think we ought to go home.”
 
 ===Chinese===
-"可是，"伯纳德说，"实在对不住，我想我们该回家了。"
+“可是，”伯纳德说，“实在对不住，我想我们该回家了。”
 
 ===Original===
 “Oh, don’t talk of it,” said the Mermaid. “Why, you’ve only just come.”
 
 ===Chinese===
-"哎呀，别说这个，"美人鱼说，"怎么，你们这才刚到呢。"
+“哎呀，别说这个，”美人鱼说，“怎么，你们这才刚到呢。”
 
 ===Original===
 Bernard muttered something about getting home in time to wash for tea.
@@ -3372,19 +3378,19 @@ Bernard muttered something about getting home in time to wash for tea.
 “There’ll be heaps of time,” said Francis impatiently; “don’t fuss and spoil everything.”
 
 ===Chinese===
-"时间多的是，"弗朗西斯不耐烦地说，"别穷操心，把什么都搅和了。"
+“时间多的是，”弗朗西斯不耐烦地说，“别穷操心，把什么都搅和了。”
 
 ===Original===
 “I’m not fussing,” said Bernard, stolid as ever. “I never fuss. But I think we ought to be thinking of getting home.”
 
 ===Chinese===
-"我才不是穷操心，"伯纳德说，还是那副死心眼，"我从不瞎操心。可我想，我们该把回家的事放在心上了。"
+“我才不是穷操心，”伯纳德说，还是那副死心眼，“我从不瞎操心。可我想，我们该把回家的事放在心上了。”
 
 ===Original===
 “Well, think about it then,” said Francis impatiently, and turned to admire the clusters of scarlet flowers that hung from the pillars of the gallery.
 
 ===Chinese===
-"那就想你的去吧，"弗朗西斯不耐烦地说，转身去欣赏廊柱上悬垂的一簇簇猩红花朵。
+“那就想你的去吧，”弗朗西斯不耐烦地说，转身去欣赏廊柱上悬垂的一簇簇猩红花朵。
 
 ===Original===
 The banquet was very magnificent, but they never could remember afterward what it was that they ate out of the silver dishes and drank out of the golden cups. They none of them forgot the footmen, however, who were dressed in tight-fitting suits of silver scales, with silver fingerless gloves, and a sort of helmet on that made them look less like people than like fish, as Kathleen said.
@@ -3396,49 +3402,49 @@ The banquet was very magnificent, but they never could remember afterward what i
 “But they *are* fish,” said the Princess, opening her beautiful eyes; “they’re the Salmoners, and the one behind Mother’s chair is the Grand Salmoner. In your country I have heard there are Grand Almoners. We have Grand Salmoners.”
 
 ===Chinese===
-"可他们*本来就是*鱼呀，"公主睁大她那双美丽的眼睛说，"他们是鲑赈员（Salmoners），妈妈座椅后头站着的那位是大鲑赈官。听说在你们国家，有大施赈官。我们有的是大鲑赈官。"
+“可他们*本来就是*鱼呀，”公主睁大她那双美丽的眼睛说，“他们是鲑赈员（Salmoners），妈妈座椅后头站着的那位是大鲑赈官。听说在你们国家，有大施赈官。我们有的是大鲑赈官。”
 
 ===Original===
 “Are all your servants fish?” Mavis asked.
 
 ===Chinese===
-"你们的仆人全都是鱼吗？"梅维斯问。
+“你们的仆人全都是鱼吗？”梅维斯问。
 
 ===Original===
 “Of course,” said the Princess, “but we don’t use servants much except for state occasions. Most of our work is done by the lower orders﻿—electric eels, most of them. We get all the power for our machinery from them.”
 
 ===Chinese===
-"那当然，"公主说，"只是除了大典之日，我们不大用得着仆人。大半的活计都由下等族类来做——多半是电鳗。我们机器的动力，全从它们身上取。"
+“那当然，”公主说，“只是除了大典之日，我们不大用得着仆人。大半的活计都由下等族类来做——多半是电鳗。我们机器的动力，全从它们身上取。”
 
 ===Original===
 “How do you do it?” Bernard asked, with a fleeting vision of being some day known as the great man who discovered the commercial value of the electricity obtainable from eels.
 
 ===Chinese===
-"怎么个取法呢？"伯纳德问，脑中闪过一个念头：有朝一日，自己将以那位发现了鳗鱼发电之商业价值的大人物而名扬四海。
+“怎么个取法呢？”伯纳德问，脑中闪过一个念头：有朝一日，自己将以那位发现了鳗鱼发电之商业价值的大人物而名扬四海。
 
 ===Original===
 “We keep a tank of them,” said she, “and you just turn a tap﻿—they’re connected up to people’s houses﻿—and you connect them with your looms or lathes or whatever you’re working. That sets up a continuous current and the eels swim around and around in the current till the work’s done. It’s beautifully simple.”
 
 ===Chinese===
-"我们养着一池子，"她说，"只管拧开龙头就行——它们统统接着通到各家各户——你要用的时候，把它们接上你的织机呀车床呀，或者你干活的什么家伙。这样便生出一股不断的电流，电鳗就在电流里一圈一圈地游，直到活儿干完。简单得漂亮。"
+“我们养着一池子，”她说，“只管拧开龙头就行——它们统统接着通到各家各户——你要用的时候，把它们接上你的织机呀车床呀，或者你干活的什么家伙。这样便生出一股不断的电流，电鳗就在电流里一圈一圈地游，直到活儿干完。简单得漂亮。”
 
 ===Original===
 “It’s simply beautiful,” said Mavis warmly. “I mean all this.” She waved her hand to the row of white arches through which the green of the garden and the blue of what looked like the sky showed plainly. “And you live down here and do nothing but play all day long? How lovely.”
 
 ===Chinese===
-"真是漂亮极了，"梅维斯热烈地说，"我是说这一切。"她朝那一排白色的拱门挥了挥手，门外园子的绿意和那片看上去像天空的蔚蓝，清清楚楚地透进来。"你们就住在这底下，成天什么也不干，光是玩？多美啊。"
+“真是漂亮极了，”梅维斯热烈地说，“我是说这一切。”她朝那一排白色的拱门挥了挥手，门外园子的绿意和那片看上去像天空的蔚蓝，清清楚楚地透进来。“你们就住在这底下，成天什么也不干，光是玩？多美啊。”
 
 ===Original===
 “You’d soon get tired of play if you did nothing else,” said Bernard wisely. “At least I know I should. Did you ever make a steam engine?” he asked the Princess. “That’s what I call work.”
 
 ===Chinese===
-"要是除了玩什么都不干，你们很快就会玩腻的，"伯纳德一副明白人的口气说，"至少我知道我准会腻。你做过蒸汽机吗？"他问公主，"那才是我所说的工作。"
+“要是除了玩什么都不干，你们很快就会玩腻的，”伯纳德一副明白人的口气说，“至少我知道我准会腻。你做过蒸汽机吗？”他问公主，“那才是我所说的工作。”
 
 ===Original===
 “It would be, to me,” she said, “but don’t you know that work is what you have to do and don’t like doing? And play’s whatever you want to do. Have some more Andrew Aromaticus.”
 
 ===Chinese===
-"在我，那就算是工作了，"她说，"可你不知道吗——工作，就是你不得不做又不爱做的事；玩，就是你心想做的随便什么。再来点安德鲁香果（Andrew Aromaticus）吧。"
+“在我，那就算是工作了，”她说，“可你不知道吗——工作，就是你不得不做又不爱做的事；玩，就是你心想做的随便什么。再来点安德鲁香果（Andrew Aromaticus）吧。”
 
 ===Original===
 She made a sign to a Salmoner, who approached with a great salver of fruit. The company were seated by fours and fives and sixes at little tables, such as you see in the dining rooms of the big hotels where people feed who have motors. These little tables are good for conversation.
@@ -3450,85 +3456,85 @@ She made a sign to a Salmoner, who approached with a great salver of fruit. The 
 “Then what *do* you do?” Kathleen asked.
 
 ===Chinese===
-"那你们*到底*做些什么呀？"凯思琳问。
+“那你们*到底*做些什么呀？”凯思琳问。
 
 ===Original===
 “Well, we have to keep all the rivers flowing, for one thing﻿—the earthly rivers, I mean﻿—and to see to the rain and snow taps, and to attend to the tides and whirlpools, and open the cages where the winds are kept. Oh, it’s no easy business being a Princess in our country, I can tell you, whatever it may be in yours. What do your Princesses do? Do they open the wind cages?”
 
 ===Chinese===
-"这个嘛，头一件，我们得让所有的河流流个不停——我是说陆地上的河——还得照管落雨落雪的龙头，照应潮汐和漩涡，还要去打开那些关着风的笼子。哦，我可以告诉你，在我们国家当公主可不是轻松差事，你们国家怎样我就不知道了。你们的公主都做些什么？她们开风的笼子吗？"
+“这个嘛，头一件，我们得让所有的河流流个不停——我是说陆地上的河——还得照管落雨落雪的龙头，照应潮汐和漩涡，还要去打开那些关着风的笼子。哦，我可以告诉你，在我们国家当公主可不是轻松差事，你们国家怎样我就不知道了。你们的公主都做些什么？她们开风的笼子吗？”
 
 ===Original===
 “I﻿ ﻿… I don’t know,” said the children. “I think they only open bazaars.”
 
 ===Chinese===
-"我……我不知道，"孩子们说，"我想，她们就只会给义卖会剪彩吧。"
+“我……我不知道，”孩子们说，“我想，她们就只会给义卖会剪彩吧。”
 
 ===Original===
 “Mother says they work awfully hard, and they go and see people who are ill in hospitals,” Kathleen was beginning, but at this moment the Queen rose and so did everyone else.
 
 ===Chinese===
-"妈妈说，她们干活辛苦极了，还要去医院看望病人——"凯思琳刚开了个头，这时女王站起身来，众人也纷纷起立。
+“妈妈说，她们干活辛苦极了，还要去医院看望病人——”凯思琳刚开了个头，这时女王站起身来，众人也纷纷起立。
 
 ===Original===
 “Come,” said the Princess, “I must go and take my turn at river-filling. Only Princesses can do the finest sort of work.”
 
 ===Chinese===
-"来吧，"公主说，"我得去轮我灌河的班了。顶精细的活儿，只有公主干得了。"
+“来吧，”公主说，“我得去轮我灌河的班了。顶精细的活儿，只有公主干得了。”
 
 ===Original===
 “What is the hardest thing you have to do?” Francis asked as they walked out into the garden.
 
 ===Chinese===
-"你们要做的活计里，顶难的是什么？"他们往园子里走时，弗朗西斯问。
+“你们要做的活计里，顶难的是什么？”他们往园子里走时，弗朗西斯问。
 
 ===Original===
 “Keeping the sea out of our kingdom,” was the answer, “and fighting the Under Folk. We kept the sea out by trying very hard with both hands, inside our minds. And, of course, the sky helps.”
 
 ===Chinese===
-"把海水挡在王国之外，"对方答道，"还有跟深渊族（the Under Folk）打仗。挡海水嘛，靠的是在心里头用两只手死命使劲。当然啦，天穹也帮衬着。"
+“把海水挡在王国之外，”对方答道，“还有跟深渊族（the Under Folk）打仗。挡海水嘛，靠的是在心里头用两只手死命使劲。当然啦，天穹也帮衬着。”
 
 ===Original===
 “And how do you fight the Under Folk﻿—and who are they?” Bernard wanted to know.
 
 ===Chinese===
-"那你们怎么跟深渊族打——他们又是些什么人？"伯纳德想知道。
+“那你们怎么跟深渊族打——他们又是些什么人？”伯纳德想知道。
 
 ===Original===
 “Why, the thickheaded, heavy people who live in the deep sea.”
 
 ===Chinese===
-"嗐，就是住在深海里那些脑子不开窍、沉甸甸的家伙呗。"
+“嗐，就是住在深海里那些脑子不开窍、沉甸甸的家伙呗。”
 
 ===Original===
 “Different from you?” Kathleen asked.
 
 ===Chinese===
-"跟你们不一样吗？"凯思琳问。
+“跟你们不一样吗？”凯思琳问。
 
 ===Original===
 “My dear child!”
 
 ===Chinese===
-"哎，亲爱的孩子！"
+“哎，亲爱的孩子！”
 
 ===Original===
 “She means,” explained Mavis, “that we didn’t know there were any other kind of people in the sea except your kind.”
 
 ===Chinese===
-"她的意思是，"梅维斯解释道，"我们原先不知道，海里除了你们这一族，还有别样的人。"
+“她的意思是，”梅维斯解释道，“我们原先不知道，海里除了你们这一族，还有别样的人。”
 
 ===Original===
 “You know much less about us than we do about you,” said the Princess. “Of course there are different nations and tribes, and different customs and dresses and everything. But there are two great divisions down here besides us, the Thick-Heads and the Thin-Skins, and we have to fight both of them. The Thin-Skins live near the surface of the water, frivolous, silly things like nautiluses and flying fish, very pleasant, but deceitful and light-minded. They are very treacherous. The Thick-Heads live in the cold deep dark waters. They are desperate people.”
 
 ===Chinese===
-"你们对我们的了解，远不如我们对你们的了解，"公主说，"海里当然有各种民族、各种部落，风俗、衣着、样样都各不相同。可除了我们这一族，底下还有两大支：厚头族（the Thick-Heads）和薄皮族（the Thin-Skins），这两族我们都得打。薄皮族住在靠近水面的地方，都是些轻浮愚蠢的玩意儿，像鹦鹉螺呀、飞鱼呀，挺讨人喜欢，可又爱撒谎、没个定性，奸诈得很。厚头族住在又冷又深又黑的水里，是些亡命之徒。"
+“你们对我们的了解，远不如我们对你们的了解，”公主说，“海里当然有各种民族、各种部落，风俗、衣着、样样都各不相同。可除了我们这一族，底下还有两大支：厚头族（the Thick-Heads）和薄皮族（the Thin-Skins），这两族我们都得打。薄皮族住在靠近水面的地方，都是些轻浮愚蠢的玩意儿，像鹦鹉螺呀、飞鱼呀，挺讨人喜欢，可又爱撒谎、没个定性，奸诈得很。厚头族住在又冷又深又黑的水里，是些亡命之徒。”
 
 ===Original===
 “Do you ever go down there?”
 
 ===Chinese===
-"你们下到那儿去过吗？"
+“你们下到那儿去过吗？”
 
 ===Original===
 The Princess shuddered.
@@ -3540,31 +3546,31 @@ The Princess shuddered.
 “No,” she said, “but we might have to. If the water ever came into our kingdom they would attack us, and we should have to drive them out; and then we should have to drive them right down to their own kingdom again. It happened once, in my grandfather’s time.”
 
 ===Chinese===
-"没有，"她说，"可没准儿有一天不得不去。万一水进了我们的王国，他们就会来攻打我们，我们就得把他们赶出去；赶出去之后，还得一路把他们赶回他们自己的王国去。这种事发生过一回，在我祖父的时代。"
+“没有，”她说，“可没准儿有一天不得不去。万一水进了我们的王国，他们就会来攻打我们，我们就得把他们赶出去；赶出去之后，还得一路把他们赶回他们自己的王国去。这种事发生过一回，在我祖父的时代。”
 
 ===Original===
 “But how on earth,” asked Bernard, “did you ever get the water out again?”
 
 ===Chinese===
-"可是你们究竟，"伯纳德问，"后来是怎么把水再弄出去的呢？"
+“可是你们究竟，”伯纳德问，“后来是怎么把水再弄出去的呢？”
 
 ===Original===
 “It wasn’t on earth, you know,” said the Princess, “and the Whales blew a good deal of it out﻿—the Grampuses did their best, but they don’t blow hard enough. And the Octopuses finished the work by sucking the water out with their suckers.”
 
 ===Chinese===
-"要知道，那可不是在陆地上办的事，"公主说，"鲸鱼们把好些水都吹了出去——虎鲸们也尽了力，可它们喷得不够带劲。末了是章鱼们用吸盘把水吸干，才算收了工。"
+“要知道，那可不是在陆地上办的事，”公主说，“鲸鱼们把好些水都吹了出去——虎鲸们也尽了力，可它们喷得不够带劲。末了是章鱼们用吸盘把水吸干，才算收了工。”
 
 ===Original===
 “Do you have cats here then?” asked Kathleen, whose attention had wandered, and had only caught a word that sounded like Pussies.
 
 ===Chinese===
-"这么说，你们这儿有猫了？"凯思琳问。她方才走了神，只抓住了一个听着像'猫咪'的词。
+“这么说，你们这儿有猫了？”凯思琳问。她方才走了神，只抓住了一个听着像‘猫咪’的词。
 
 ===Original===
 “Only Octopussies,” said the Princess, “but then they’re eight times as pussy as your dry-land cats.”
 
 ===Chinese===
-"只有八爪猫儿（Octopussies），"公主说，"不过话说回来，它们的猫劲儿，可比你们旱地上的猫大上八倍。"
+“只有八爪猫儿（Octopussies），”公主说，“不过话说回来，它们的猫劲儿，可比你们旱地上的猫大上八倍。”
 
 ===Original===
 What Kathleen’s attention had wandered to was a tall lady standing on a marble pedestal in the middle of a pool. She held a big vase over her head, and from it poured a thin stream of water. This stream fell in an arch right across the pool into a narrow channel cut in the marble of the square in which they now stood, ran across the square, and disappeared under a dark arch in the face of the rock.
@@ -3576,19 +3582,19 @@ What Kathleen’s attention had wandered to was a tall lady standing on a marble
 “There,” said the Princess, stopping.
 
 ===Chinese===
-"到了。"公主说着，停下脚步。
+“到了。”公主说着，停下脚步。
 
 ===Original===
 “What is it?” asked Reuben, who had been singularly silent.
 
 ===Chinese===
-"这是个啥？"一直出奇地沉默的鲁本问。
+“这是个啥？”一直出奇地沉默的鲁本问。
 
 ===Original===
 “This,” she said simply, “is the source of the Nile. And of all other rivers. And it’s my turn now. I must not speak again till my term of source-service is at an end. Do what you will. Go where you will. All is yours. Only beware that you do not touch the sky. If once profane hands touch the sky the whole heaven is overwhelmed.”
 
 ===Chinese===
-"这个嘛，"她平平淡淡地说，"就是尼罗河的源头。也是普天之下所有河流的源头。现在轮到我了。守源值役满期之前，我不能再开口说话。随你们做什么，随你们去哪里，这里的一切都归你们。只一件要当心：别去碰天。凡俗之手一碰着天，整重天穹便要倾覆。"
+“这个嘛，”她平平淡淡地说，“就是尼罗河的源头。也是普天之下所有河流的源头。现在轮到我了。守源值役满期之前，我不能再开口说话。随你们做什么，随你们去哪里，这里的一切都归你们。只一件要当心：别去碰天。凡俗之手一碰着天，整重天穹便要倾覆。”
 
 ===Original===
 She ran a few steps, jumped, and landed on the marble pedestal without touching the lady who stood there already. Then, with the utmost care, so that the curved arc of the water should not be slackened or diverted, she took the vase in her hands and the other lady in her turn leaped across the pool and stood beside the children and greeted them kindly.
@@ -3600,85 +3606,85 @@ She ran a few steps, jumped, and landed on the marble pedestal without touching 
 “I am Maia. My sister has told me all you did for her,” she said; “it was I who pinched your foot,” and as she spoke they knew the voice that had said, among the seaweed-covered rocks at Beachfield: “Save her. We die in captivity.”
 
 ===Chinese===
-"我是迈亚（Maia）。我妹妹把你们为她做的一切都讲给我听了，"她说，"掐你们脚的，就是我。"她一开口，他们便认出了这个声音——在比奇菲尔德海藻覆顶的礁石间说过的那个声音："救救她。我们被俘必死。"
+“我是迈亚（Maia）。我妹妹把你们为她做的一切都讲给我听了，”她说，“掐你们脚的，就是我。”她一开口，他们便认出了这个声音——在比奇菲尔德海藻覆顶的礁石间说过的那个声音：“救救她。我们被俘必死。”
 
 ===Original===
 “What will you do?” she asked, “while my sister performs her source-service?”
 
 ===Chinese===
-"在我妹妹行守源值役的当儿，你们打算做些什么呢？"她问。
+“在我妹妹行守源值役的当儿，你们打算做些什么呢？”她问。
 
 ===Original===
 “Wait, I suppose,” said Bernard. “You see we want to know about going home.”
 
 ===Chinese===
-"等着呗，我猜，"伯纳德说，"你是知道的，我们想知道回家的事。"
+“等着呗，我猜，”伯纳德说，“你是知道的，我们想知道回家的事。”
 
 ===Original===
 “Didn’t you fix a time to be recalled?” asked Maia. And when they said no, her beautiful smiling face suddenly looked grave.
 
 ===Chinese===
-"你们没定下召回的时辰吗？"迈亚问。听他们答说没有，她那张含笑的美丽面庞顿时郑重起来。
+“你们没定下召回的时辰吗？”迈亚问。听他们答说没有，她那张含笑的美丽面庞顿时郑重起来。
 
 ===Original===
 “With whom have you left the charge of speaking the spell of recall?”
 
 ===Chinese===
-"那念召回咒的差事，你们交给谁了？"
+“那念召回咒的差事，你们交给谁了？”
 
 ===Original===
 “I don’t know what you mean,” said Bernard. “What spell?”
 
 ===Chinese===
-"我不明白你的意思，"伯纳德说，"什么咒？"
+“我不明白你的意思，”伯纳德说，“什么咒？”
 
 ===Original===
 “The one which enabled me to speak to you that day in the shallows,” said Maia. “Of course my sister explained to you that the spell which enables us to come at your call is the only one by which you can yourselves return.”
 
 ===Chinese===
-"就是那天在浅水里让我能对你们说话的那道咒，"迈亚说，"我妹妹当然给你们讲过了：那道能让我们应声而来的咒，也就是你们自己回去的唯一门路。"
+“就是那天在浅水里让我能对你们说话的那道咒，”迈亚说，“我妹妹当然给你们讲过了：那道能让我们应声而来的咒，也就是你们自己回去的唯一门路。”
 
 ===Original===
 “She didn’t,” said Mavis.
 
 ===Chinese===
-"她没讲过。"梅维斯说。
+“她没讲过。”梅维斯说。
 
 ===Original===
 “Ah, she is young and impulsive. But no doubt she arranged with someone to speak the spell and recall you?”
 
 ===Chinese===
-"啊，她年纪轻，性子急。可她总归跟什么人讲好了、让人念咒召你们回去的吧？"
+“啊，她年纪轻，性子急。可她总归跟什么人讲好了、让人念咒召你们回去的吧？”
 
 ===Original===
 “No, she didn’t. She doesn’t know any land people except us. She told me so,” said Kathleen.
 
 ===Chinese===
-"没有，她没跟谁讲好。除了我们，她一个陆地上的人也不认识。她自己说的。"凯思琳道。
+“没有，她没跟谁讲好。除了我们，她一个陆地上的人也不认识。她自己说的。”凯思琳道。
 
 ===Original===
 “Well, is the spell written anywhere?” Maia asked.
 
 ===Chinese===
-"那么，那道咒写在什么地方没有？"迈亚问。
+“那么，那道咒写在什么地方没有？”迈亚问。
 
 ===Original===
 “Under a picture” they told her, not knowing that it was also written in the works of Mr. John Milton.
 
 ===Chinese===
-"在一幅画底下。"他们告诉她。他们并不知道，这道咒在约翰·弥尔顿（John Milton）先生的大作里也写着呢。
+“在一幅画底下。”他们告诉她。他们并不知道，这道咒在约翰·弥尔顿（John Milton）先生的大作里也写着呢。
 
 ===Original===
 “Then I’m afraid you’ll have to wait ’til someone happens to read what is under the picture,” said Maia kindly.
 
 ===Chinese===
-"那么，恐怕你们只好等下去，等哪天有人碰巧念了那幅画底下的字了。"迈亚语气温和地说。
+“那么，恐怕你们只好等下去，等哪天有人碰巧念了那幅画底下的字了。”迈亚语气温和地说。
 
 ===Original===
 “But the house is locked up; there’s no one there to read anything,” Bernard reminded them.
 
 ===Chinese===
-"可那座房子锁着门呢；里头一个人也没有，什么都念不成。"伯纳德提醒大家。
+“可那座房子锁着门呢；里头一个人也没有，什么都念不成。”伯纳德提醒大家。
 
 ===Original===
 There was a dismal silence. Then:
@@ -3690,37 +3696,37 @@ There was a dismal silence. Then:
 “Perhaps burglars will break in and read it,” suggested Reuben kindly. “Anyhow, what’s the use of kicking up a shine about it? *I* can’t see what you want to go back for. It’s a little bit of all right here, so it is﻿—I *don’t* think. Plucky sight better than anything *I* ever come across. I’m a-goin’ to enjoy myself I am, and see all the sights. Miss, there, said we might.”
 
 ===Chinese===
-"兴许会有小偷撬门进去，把它念出来呢，"鲁本好心地出主意，"再说，为这点事哭丧着脸，有啥用处？*我*就瞧不出你们干吗非要回去。这地方真是没得挑，真的——要说有得挑，*我*头一个不信。比我*这辈子*碰见过的什么都强出一大截。我呀，这就去痛痛快快地玩，把景致瞧个遍。那边那位小姐说了，咱们可以随便逛。"
+“兴许会有小偷撬门进去，把它念出来呢，”鲁本好心地出主意，“再说，为这点事哭丧着脸，有啥用处？*我*就瞧不出你们干吗非要回去。这地方真是没得挑，真的——要说有得挑，*我*头一个不信。比我*这辈子*碰见过的什么都强出一大截。我呀，这就去痛痛快快地玩，把景致瞧个遍。那边那位小姐说了，咱们可以随便逛。”
 
 ===Original===
 “Well spoken indeed,” said Maia, smiling at his earnest face. “That is the true spirit of the explorer.”
 
 ===Chinese===
-"说得真好，"迈亚望着他那张诚恳的脸，微笑道，"这才是探险家真正的精神。"
+“说得真好，”迈亚望着他那张诚恳的脸，微笑道，“这才是探险家真正的精神。”
 
 ===Original===
 “But we’re not explorers,” said Mavis, a little crossly, for her; “and we’re not so selfish as you think, either. Mother will be awfully frightened if we’re not home to tea. She’ll think we’re drowned.”
 
 ===Chinese===
-"可我们不是探险家，"梅维斯说——就她而言，这口气算够冲的了，"我们也不像你想的那样自私。要是喝茶时我们还没到家，妈妈会吓坏了的。她会以为我们淹死了。"
+“可我们不是探险家，”梅维斯说——就她而言，这口气算够冲的了，“我们也不像你想的那样自私。要是喝茶时我们还没到家，妈妈会吓坏了的。她会以为我们淹死了。”
 
 ===Original===
 “Well, you *are* drowned,” said Maia brightly. “At least that’s what I believe you land people call it when you come down to us and neglect to arrange to have the spell of return said for you.”
 
 ===Chinese===
-"这个嘛，你们*确实*是淹死了，"迈亚轻快地说，"至少我料想，你们陆上人对这种事是这么叫法的：人下到我们这儿来，又忘了安排人替他们念返家的咒。"
+“这个嘛，你们*确实*是淹死了，”迈亚轻快地说，“至少我料想，你们陆上人对这种事是这么叫法的：人下到我们这儿来，又忘了安排人替他们念返家的咒。”
 
 ===Original===
 “How horrible,” said Mavis. “Oh, Cathay,” and she clutched her sister tightly.
 
 ===Chinese===
-"太可怕了，"梅维斯说，"哦，凯西（Cathay）。"她一把紧紧搂住妹妹。
+“太可怕了，”梅维斯说，“哦，凯西（Cathay）。”她一把紧紧搂住妹妹。
 
 ===Original===
 “But you needn’t *stay* drowned,” said the Princess. “Someone’s sure to say the spell somehow or other. I assure you that this is true; and then you will go home with the speed of an eel.”
 
 ===Chinese===
-"可你们用不着*一直*淹死着，"公主说，"不管怎样，总会有人把那道咒念出来的。我向你担保这是真的；到那时，你们就会以鳗鱼的速度回家去。"
+“可你们用不着*一直*淹死着，”公主说，“不管怎样，总会有人把那道咒念出来的。我向你担保这是真的；到那时，你们就会以鳗鱼的速度回家去。”
 
 ===Original===
 They felt, somehow, in their bones that this was true, and it consoled them a little. Things which you feel in your bones are most convincing.
@@ -3732,37 +3738,37 @@ They felt, somehow, in their bones that this was true, and it consoled them a li
 “But Mother,” said Mavis.
 
 ===Chinese===
-"可是妈妈呢，"梅维斯说。
+“可是妈妈呢，”梅维斯说。
 
 ===Original===
 “You don’t seem to know much about magic,” said Maia pityingly: “the first principle of magic is that time spent in other worlds doesn’t count in your own home. No, I see you don’t understand. In your home it’s still the same time as it was when you dived into the well in the cave.”
 
 ===Chinese===
-"你们对魔法好像知道得不多，"迈亚怜惜地说，"魔法的第一条原理就是：在别的世界里花掉的时间，在自家家里是不算数的。不，我看你们还是不明白。在你们家里，此刻还停在你们跳进山洞里那口井的时候呢。"
+“你们对魔法好像知道得不多，”迈亚怜惜地说，“魔法的第一条原理就是：在别的世界里花掉的时间，在自家家里是不算数的。不，我看你们还是不明白。在你们家里，此刻还停在你们跳进山洞里那口井的时候呢。”
 
 ===Original===
 “But that’s hours ago,” said Bernard; and she answered:
 
 ===Chinese===
-"可那已是好几个钟头以前的事了。"伯纳德说；她答道：
+“可那已是好几个钟头以前的事了。”伯纳德说；她答道：
 
 ===Original===
 “I know. But your time is not like our time at all.”
 
 ===Chinese===
-"我知道。可你们的时间跟我们的时间，压根儿不是一回事。"
+“我知道。可你们的时间跟我们的时间，压根儿不是一回事。”
 
 ===Original===
 “What’s the difference?”
 
 ===Chinese===
-"有什么不一样？"
+“有什么不一样？”
 
 ===Original===
 “I can’t explain,” said the Princess. “You can’t compare them any more than you can compare a starlight and a starfish. They’re quite, quite different. But the really important thing is that your Mother won’t be anxious. So now why not enjoy yourselves?”
 
 ===Chinese===
-"没法解释，"公主说，"这两样没法比较，就像星光跟海星没法比较一样。它们完完全全是两码事。不过真正要紧的是：你们的妈妈不会着急。那么现在，何不痛痛快快地玩呢？"
+“没法解释，”公主说，“这两样没法比较，就像星光跟海星没法比较一样。它们完完全全是两码事。不过真正要紧的是：你们的妈妈不会着急。那么现在，何不痛痛快快地玩呢？”
 
 ===Original===
 And all this time the other Princess had been holding up the jar which was the source of all the rivers in all the world.
@@ -3774,13 +3780,13 @@ And all this time the other Princess had been holding up the jar which was the s
 “Won’t she be very tired?” asked Reuben.
 
 ===Chinese===
-"她不会累得很吗？"鲁本问。
+“她不会累得很吗？”鲁本问。
 
 ===Original===
 “Yes, but suppose all the rivers dried up﻿—and she had to know how people were suffering﻿—that would be something much harder to bear than tiredness. Look in the pool and see what she is doing for the world.”
 
 ===Chinese===
-"会的。可你想想，万一所有的河都干了——她还得知道世人正受着怎样的苦——那可比累难受多啦。往池子里瞧瞧，看看她正为这个世界做什么。"
+“会的。可你想想，万一所有的河都干了——她还得知道世人正受着怎样的苦——那可比累难受多啦。往池子里瞧瞧，看看她正为这个世界做什么。”
 
 ===Original===
 They looked, and it was like a colored cinematograph; and the pictures melted into one another like the old dissolving views that children used to love so before cinematographs were thought of.
@@ -3804,25 +3810,25 @@ I don’t know how long they would have stayed leaning their elbows on the cool 
 “It’s for the review,” said Maia, through the rattle of the drums. “Do you care for soldiers?”
 
 ===Chinese===
-"这是阅兵，"鼓声咚咚里，迈亚说，"你们喜欢士兵吗？"
+“这是阅兵，”鼓声咚咚里，迈亚说，“你们喜欢士兵吗？”
 
 ===Original===
 “Rather,” said Bernard, “but I didn’t know you had soldiers.”
 
 ===Chinese===
-"喜欢得很，"伯纳德说，"可我不知道你们还有兵。"
+“喜欢得很，”伯纳德说，“可我不知道你们还有兵。”
 
 ===Original===
 “We’re very proud of our troops,” said the Princess. “I am Colonel of the Lobster Battalion, and my sister commands the Crustacean Brigade; but we’re not going on parade today.”
 
 ===Chinese===
-"我们的军队可让我们骄傲呢，"公主说，"我是龙虾营的上校，我妹妹统领甲壳旅；不过今天我们不参加检阅。"
+“我们的军队可让我们骄傲呢，”公主说，“我是龙虾营的上校，我妹妹统领甲壳旅；不过今天我们不参加检阅。”
 
 ===Original===
 The sound of drums was drawing nearer. “This way to the parade ground,” said the Princess, leading the way. They looked at the review through a big arch, and it was like looking into a very big aquarium.
 
 ===Chinese===
-鼓声越来越近。"检阅场这边走。"公主说着，领路前行。他们从一座大拱门里观礼，那光景，就像往一口硕大无朋的水族箱里张望。
+鼓声越来越近。“检阅场这边走。”公主说着，领路前行。他们从一座大拱门里观礼，那光景，就像往一口硕大无朋的水族箱里张望。
 
 ===Original===
 The first regiment they saw was, as it happened, the 23rd Lobsters.
@@ -3846,7 +3852,7 @@ Then came the 16th Swordfish﻿—in uniform of delicate silver, their drawn swo
 The Queen’s Own Gurnards were magnificent in pink and silver, with real helmets and spiked collars; and the Boy Scouts﻿—“The Sea Urchins” as they were familiarly called﻿—were the last of the infantry.
 
 ===Chinese===
-女王直属鲂鮄团一身粉色配银，威风凛凛，戴的是真正的头盔，衬着带尖刺的项圈；压轴的步兵是那支童子军——大伙儿顺口管他们叫"海胆们"。
+女王直属鲂鮄团一身粉色配银，威风凛凛，戴的是真正的头盔，衬着带尖刺的项圈；压轴的步兵是那支童子军——大伙儿顺口管他们叫“海胆们”。
 
 ===Original===
 Then came Mermen, mounted on Dolphins and Sea Horses, and the Cetacean Regiments, riding on their whales. Each whale carried a squadron.
@@ -3858,37 +3864,37 @@ Then came Mermen, mounted on Dolphins and Sea Horses, and the Cetacean Regiments
 “They look like great trams going by,” said Francis. And so they did. The children remarked that while the infantry walked upright like any other foot soldiers, the cavalry troops seemed to be, with their mounts, suspended in the air about a foot from the ground.
 
 ===Chinese===
-"它们瞧着倒像一列列开过去的大电车。"弗朗西斯说。瞧着也真像。孩子们注意到，步兵同寻常步兵一样直着身子走路，骑兵队伍却似乎连人带坐骑悬在离地约一英尺的空中。
+“它们瞧着倒像一列列开过去的大电车。”弗朗西斯说。瞧着也真像。孩子们注意到，步兵同寻常步兵一样直着身子走路，骑兵队伍却似乎连人带坐骑悬在离地约一英尺的空中。
 
 ===Original===
 “And that shows it’s water,” said Bernard.
 
 ===Chinese===
-"这就说明这儿是水。"伯纳德说。
+“这就说明这儿是水。”伯纳德说。
 
 ===Original===
 “No, it doesn’t,” said Francis.
 
 ===Chinese===
-"不，说明不了。"弗朗西斯说。
+“不，说明不了。”弗朗西斯说。
 
 ===Original===
 “Well, a whale’s not a bird,” said Bernard.
 
 ===Chinese===
-"哼，鲸鱼可不是鸟。"伯纳德说。
+“哼，鲸鱼可不是鸟。”伯纳德说。
 
 ===Original===
 “And there are other things besides air and water,” said Francis.
 
 ===Chinese===
-"再说，除了空气和水，还有别的东西呢。"弗朗西斯说。
+“再说，除了空气和水，还有别的东西呢。”弗朗西斯说。
 
 ===Original===
 The Household Brigade was perhaps the handsomest. The Grand Salmoner led his silvery soldiers, and the 100th Halibuts were evidently the sort of troops to make the foes of anywhere “feel sorry they were born.”
 
 ===Chinese===
-最威风的恐怕要数禁卫旅。大鲑赈官率领他那些银亮的士兵，而第一百大比目鱼团，一看就是那种走到哪儿都教敌人"悔不该生下来"的队伍。
+最威风的恐怕要数禁卫旅。大鲑赈官率领他那些银亮的士兵，而第一百大比目鱼团，一看就是那种走到哪儿都教敌人“悔不该生下来”的队伍。
 
 ===Original===
 It was a glorious review, and when it was over the children found that they had been quite forgetting their desire to get home.
@@ -3912,25 +3918,25 @@ Suddenly everything seemed to have grown tiresome.
 “Oh, I do wish we could go home,” said Kathleen. “Couldn’t we just find the door and go out?”
 
 ===Chinese===
-"唉，真希望咱们能回家，"凯思琳说，"咱们就不能找到那扇门，自己出去吗？"
+“唉，真希望咱们能回家，”凯思琳说，“咱们就不能找到那扇门，自己出去吗？”
 
 ===Original===
 “We might *look* for the door,” said Bernard cautiously, “but I don’t see how we could get up into the cave again.”
 
 ===Chinese===
-"门嘛，咱们倒可以*找找*，"伯纳德谨慎地说，"可我怎么也看不出，咱们怎么再回到上面那个山洞里去。"
+“门嘛，咱们倒可以*找找*，”伯纳德谨慎地说，“可我怎么也看不出，咱们怎么再回到上面那个山洞里去。”
 
 ===Original===
 “We can swim all right, you know,” Mavis reminded them.
 
 ===Chinese===
-"咱们游泳可是满在行的，别忘了。"梅维斯提醒大家。
+“咱们游泳可是满在行的，别忘了。”梅维斯提醒大家。
 
 ===Original===
 “I think it would be pretty low down to go without saying goodbye to the Princesses,” said Francis. “Still, there’s no harm in *looking* for the door.”
 
 ===Chinese===
-"不跟公主们道个别就走，我看未免太不地道，"弗朗西斯说，"不过，*找找*门总没什么害处。"
+“不跟公主们道个别就走，我看未免太不地道，”弗朗西斯说，“不过，*找找*门总没什么害处。”
 
 ===Original===
 They did look for the door. And they did not find it. What they did find was a wall﻿—a great gray wall built of solid stones﻿—above it nothing could be seen but blue sky.
@@ -3942,7 +3948,7 @@ They did look for the door. And they did not find it. What they did find was a w
 “I do wonder what’s on the other side,” said Bernard; and someone, I will not say which, said: “Let’s climb up and see.”
 
 ===Chinese===
-"我真想知道墙那头是什么光景，"伯纳德说；于是有一个人——我不说是谁——开了口："咱们爬上去瞧瞧。"
+“我真想知道墙那头是什么光景，”伯纳德说；于是有一个人——我不说是谁——开了口：“咱们爬上去瞧瞧。”
 
 ===Original===
 It was easy to climb up, for the big stones had rough edges and so did not fit very closely, and there was room for a toe here and a hand there. In a minute or two they were all up, but they could not see down on the other side because the wall was about eight feet thick. They walked toward the other edge, and still they could not see down; quite close to the edge, and still no seeing.
@@ -3954,31 +3960,31 @@ It was easy to climb up, for the big stones had rough edges and so did not fit v
 “It isn’t sky at all,” said Bernard suddenly. “It’s a sort of dome﻿—tin I shouldn’t wonder, painted to look like sky.”
 
 ===Chinese===
-"这根本不是天，"伯纳德忽然说，"是个穹顶——要我说，八成是白铁皮，漆成天的模样。"
+“这根本不是天，”伯纳德忽然说，“是个穹顶——要我说，八成是白铁皮，漆成天的模样。”
 
 ===Original===
 “It can’t be,” said someone.
 
 ===Chinese===
-"不可能是的。"有人说。
+“不可能是的。”有人说。
 
 ===Original===
 “It is though,” said Bernard.
 
 ===Chinese===
-"偏偏就是。"伯纳德说。
+“偏偏就是。”伯纳德说。
 
 ===Original===
 “There couldn’t be one so big,” said someone else.
 
 ===Chinese===
-"哪能有这么大的穹顶。"又有人说。
+“哪能有这么大的穹顶。”又有人说。
 
 ===Original===
 “But there *is*,” said Bernard.
 
 ===Chinese===
-"可它*明明就有*。"伯纳德说。
+“可它*明明就有*。”伯纳德说。
 
 ===Original===
 And then someone﻿—I will not tell you who﻿—put out a hand, and, quite forgetting the Princess’s warning, touched the sky. That hand felt something as faint and thin as a bubble﻿—and instantly this something broke, and the sea came pouring into the Mer-people’s country.
@@ -3990,7 +3996,7 @@ And then someone﻿—I will not tell you who﻿—put out a hand, and, quite fo
 “Now you’ve done it,” said one of those whose hand it wasn’t. And there was no doubt about it; the person who owned the hand *had* done it﻿—and done it very thoroughly. It was plain enough now that what they had been living in was not water, and that this was. The first rush of it was terrible﻿—but in less than a moment the whole kingdom was flooded, and then the water became clear and quiet.
 
 ===Chinese===
-"这下你闯了祸啦。"说话的是个没伸过手的人。而这也毫无疑问；那只手的主人*确实*闯了祸——而且闯得干净彻底。眼下再明白不过：他们方才一直待着的，并不是水；而现在的，才是水。头一股水的来势可怕极了——可不到一忽儿，整个王国已是一片汪洋，随后水又变得清亮安静了。
+“这下你闯了祸啦。”说话的是个没伸过手的人。而这也毫无疑问；那只手的主人*确实*闯了祸——而且闯得干净彻底。眼下再明白不过：他们方才一直待着的，并不是水；而现在的，才是水。头一股水的来势可怕极了——可不到一忽儿，整个王国已是一片汪洋，随后水又变得清亮安静了。
 
 ===Original===
 The children found no difficulty in breathing, and it was as easy to walk as it is on land in a high wind. They could not run, but they walked as fast as they could to the place where they had left the Princess pouring out the water for all the rivers in all the world.
@@ -4002,7 +4008,7 @@ The children found no difficulty in breathing, and it was as easy to walk as it 
 And as they went, one of them said, “Oh don’t, don’t tell it was me. You don’t know what punishments they may have here.”
 
 ===Chinese===
-走着走着，他们中有一个说："哦，别说，千万别说是我干的。你们不知道他们这儿会有些什么刑罚。"
+走着走着，他们中有一个说：“哦，别说，千万别说是我干的。你们不知道他们这儿会有些什么刑罚。”
 
 ===Original===
 The others said of course they wouldn’t tell. But the one who had touched the sky felt that it was despised and disgraced.
@@ -4026,7 +4032,7 @@ The Princess was not there, and they began to look for her, more and more anxiou
 “It’s all your fault,” said Francis to the guilty one who had broken the sky by touching it; and Bernard said, “You shut up, can’t you?”
 
 ===Chinese===
-"这全怪你。"弗朗西斯对那个闯祸的——伸手把天碰破的那个——说；伯纳德却说："你少说两句行不行？"
+“这全怪你。”弗朗西斯对那个闯祸的——伸手把天碰破的那个——说；伯纳德却说：“你少说两句行不行？”
 
 ===Original===
 It was a long time before they found their Princess, and when they did find her they hardly knew her. She came swimming toward them, and she was wearing her tail, and a cuirass and helmet of the most beautiful mother-of-pearl﻿—thin scales of it overlapping; and the crest on her helmet was one great pearl, as big as a billiard ball. She carried something over her arm.
@@ -4038,73 +4044,73 @@ It was a long time before they found their Princess, and when they did find her 
 “Here you are,” she said. “I’ve been looking for you. The future is full of danger. The water has got in.”
 
 ===Chinese===
-"你们在这儿呢，"她说，"我正找你们。往后处处是危险。水已经进来了。"
+“你们在这儿呢，”她说，“我正找你们。往后处处是危险。水已经进来了。”
 
 ===Original===
 “Yes, we noticed that,” said Bernard.
 
 ===Chinese===
-"是啊，这我们注意到了。"伯纳德说。
+“是啊，这我们注意到了。”伯纳德说。
 
 ===Original===
 And Mavis said: “Please, it was us. We touched the sky.”
 
 ===Chinese===
-梅维斯说："求您，是我们干的。我们碰了天。"
+梅维斯说：“求您，是我们干的。我们碰了天。”
 
 ===Original===
 “Will they punish us?” asked Cathay.
 
 ===Chinese===
-"他们会罚我们吗？"凯西问。
+“他们会罚我们吗？”凯西问。
 
 ===Original===
 “There are no punishments here,” said the pearly Princess gravely, “only the consequences of your action. Our great defense against the Under Folk is that thin blue dome which you have broken. It can only be broken from the inside. Our enemies were powerless to destroy it. But now they may attack us at any moment. I am going to command my troops. Will you come too?”
 
 ===Chinese===
-"这里没有刑罚，"珠光莹莹的公主正色道，"只有你们的行为带来的后果。我们抵御深渊族的最大屏障，就是你们捅破的那层薄薄的蓝色穹顶。它只有从里头才破得了。我们的敌人怎么也毁不了它。可如今，他们随时都可能打进来。我要去统率我的队伍了。你们也去吗？"
+“这里没有刑罚，”珠光莹莹的公主正色道，“只有你们的行为带来的后果。我们抵御深渊族的最大屏障，就是你们捅破的那层薄薄的蓝色穹顶。它只有从里头才破得了。我们的敌人怎么也毁不了它。可如今，他们随时都可能打进来。我要去统率我的队伍了。你们也去吗？”
 
 ===Original===
 “Rather,” said Reuben, and the others, somewhat less cordially, agreed. They cheered up a little when the Princess went on.
 
 ===Chinese===
-"那还用说，"鲁本说；其余几个也应了，只是没那么起劲。听公主接着一说，他们才稍稍振作。
+“那还用说，”鲁本说；其余几个也应了，只是没那么起劲。听公主接着一说，他们才稍稍振作。
 
 ===Original===
 “It’s the only way to make you safe. There are four posts vacant on my staff, and I have brought you the uniforms that go with the appointments.” She unfolded five tails, and four little pearly coats like her own, with round pearls for buttons, pearls as big as marbles. “Put these on quickly,” she said, “they are enchanted coats, given by Neptune himself to an ancestor of ours. By pressing the third button from the top you can render yourself invisible. The third button below that will make you visible again when you wish it, and the last button of all will enable you to become intangible as well as invisible.”
 
 ===Chinese===
-"唯有这样才能保你们平安。我的参谋班子正空着四个缺，随缺的制服我也给你们带来了。"她抖开五条鱼尾，又抖开四件跟她身上一样的小珠甲，圆珍珠做纽扣，颗颗有弹珠大。"快穿上，"她说，"这是有魔法的甲衣，是尼普顿（Neptune）他老人家亲自赐给我们一位祖先的。按住从上往下数第三颗纽扣，你就能隐身；那颗再往下第三颗，你想现身时一按便现身；最末一颗纽扣，则能叫你隐身之外，还摸不着、碰不上。"
+“唯有这样才能保你们平安。我的参谋班子正空着四个缺，随缺的制服我也给你们带来了。”她抖开五条鱼尾，又抖开四件跟她身上一样的小珠甲，圆珍珠做纽扣，颗颗有弹珠大。“快穿上，”她说，“这是有魔法的甲衣，是尼普顿（Neptune）他老人家亲自赐给我们一位祖先的。按住从上往下数第三颗纽扣，你就能隐身；那颗再往下第三颗，你想现身时一按便现身；最末一颗纽扣，则能叫你隐身之外，还摸不着、碰不上。”
 
 ===Original===
 “Intangible?” said Cathay.
 
 ===Chinese===
-"摸不着？"凯西问。
+“摸不着？”凯西问。
 
 ===Original===
 “Unfeelable, so you’re quite safe.”
 
 ===Chinese===
-"就是摸不到、打不着，这样你们就万无一失啦。"
+“就是摸不到、打不着，这样你们就万无一失啦。”
 
 ===Original===
 “But there are only four coats,” said Francis. “That is so,” said the Princess. “One of you will have to take its chance with the Boy Scouts. Which is it to be?”
 
 ===Chinese===
-"可甲衣只有四件呀。"弗朗西斯说。"正是这么回事。"公主说，"你们当中得有一个，去童子军那儿碰碰运气。是哪一位呢？"
+“可甲衣只有四件呀。”弗朗西斯说。“正是这么回事。”公主说，“你们当中得有一个，去童子军那儿碰碰运气。是哪一位呢？”
 
 ===Original===
 Each of the children always said, and thought that it meant to say “I will,” but somehow or other the person who spoke first was Reuben. The instant the Princess had said “be,” Reuben shouted: “Me,” adding however almost at once, “please.”
 
 ===Chinese===
-孩子们个个事后都一口咬定，说当时心里要讲的本是"我去"；可不知怎么，先出声的偏偏是鲁本。公主那句"是哪一位呢"的"呢"字刚落地，鲁本就喊："我！"不过紧跟着几乎立刻又添了一句："劳驾。"
+孩子们个个事后都一口咬定，说当时心里要讲的本是“我去”；可不知怎么，先出声的偏偏是鲁本。公主那句“是哪一位呢”的“呢”字刚落地，鲁本就喊：“我！”不过紧跟着几乎立刻又添了一句：“劳驾。”
 
 ===Original===
 “Right,” said the Princess kindly, “off with you! The Sea Urchins’ barracks are behind that rock. Off with you! Here, don’t forget your tail. It enables you to be as comfortable in the water as any fish.”
 
 ===Chinese===
-"好，"公主和气地说，"去吧！海胆们的营房就在那块石头后头。去吧！哎，别落下你的尾巴。有它在身，你在水里就跟随便哪条鱼一样自在。"
+“好，”公主和气地说，“去吧！海胆们的营房就在那块石头后头。去吧！哎，别落下你的尾巴。有它在身，你在水里就跟随便哪条鱼一样自在。”
 
 ===Original===
 Reuben took the tail and hastened away.
@@ -4116,37 +4122,37 @@ Reuben took the tail and hastened away.
 “Now,” said the Princess. And they all began putting on their tails. It was like putting both your feet into a very large stocking. Then came the mail coats.
 
 ===Chinese===
-"来吧。"公主说。大家便动手穿各自的尾巴。那滋味，就像把两只脚一齐塞进一只特大号的绒线长袜。接着穿鳞甲小衣。
+“来吧。”公主说。大家便动手穿各自的尾巴。那滋味，就像把两只脚一齐塞进一只特大号的绒线长袜。接着穿鳞甲小衣。
 
 ===Original===
 “Don’t we have swords?” Francis asked, looking down at his slim and silvery extremity.
 
 ===Chinese===
-"咱们没有剑吗？"弗朗西斯问，一面低头打量自己那截苗条银亮的尾巴。
+“咱们没有剑吗？”弗朗西斯问，一面低头打量自己那截苗条银亮的尾巴。
 
 ===Original===
 “Swords? In the Crustacean Brigade? Never forget, children, that you belong to the Princess’s Own Oysters. Here are your weapons.” She pointed to a heap of large oyster shells, as big as Roman shields.
 
 ===Chinese===
-"剑？在甲壳旅里？孩子们，永远别忘了，你们是公主直属牡蛎队的人。你们的兵器在这儿。"她指着一堆大牡蛎壳，个个有罗马盾牌那么大。
+“剑？在甲壳旅里？孩子们，永远别忘了，你们是公主直属牡蛎队的人。你们的兵器在这儿。”她指着一堆大牡蛎壳，个个有罗马盾牌那么大。
 
 ===Original===
 “See,” she said, “you hold them this way as a rule. A very powerful spring is released when you hold them *that* way.”
 
 ===Chinese===
-"瞧，"她说，"通常这么个拿法。等你*那么*一拿，一股极强劲的弹簧便绷开了。"
+“瞧，”她说，“通常这么个拿法。等你*那么*一拿，一股极强劲的弹簧便绷开了。”
 
 ===Original===
 “But what do you do with it?” Mavis asked.
 
 ===Chinese===
-"可拿它干什么用呢？"梅维斯问。
+“可拿它干什么用呢？”梅维斯问。
 
 ===Original===
 “Nip the feet of the enemy,” said the Princess, “and it holds on. Under Folk have no tails. You wait till they are near a rock; then nip a foeman’s foot with your good weapon, laying the other end on the rock. The oyster shell will at once attach itself to the rock and.﻿ ﻿…”
 
 ===Chinese===
-"夹敌人的脚，"公主说，"一夹上就死死咬住不放。深渊族没有尾巴。你们等他们挨近岩石，就拿你们的好兵器夹住一个敌人的脚，把另一头搭在岩石上。牡蛎壳立刻就会牢牢附在岩石上，然后……"
+“夹敌人的脚，”公主说，“一夹上就死死咬住不放。深渊族没有尾巴。你们等他们挨近岩石，就拿你们的好兵器夹住一个敌人的脚，把另一头搭在岩石上。牡蛎壳立刻就会牢牢附在岩石上，然后……”
 
 ===Original===
 A terrible shout rang out, and the Princess stopped.
@@ -4158,7 +4164,7 @@ A terrible shout rang out, and the Princess stopped.
 “What is it; oh, what is it?” said the children. And the Princess shuddered.
 
 ===Chinese===
-"是什么？哦，是什么呀？"孩子们说。公主打了个寒噤。
+“是什么？哦，是什么呀？”孩子们说。公主打了个寒噤。
 
 ===Original===
 Again that shout﻿—the most terrible sound the children had ever heard.
@@ -4170,7 +4176,7 @@ Again that shout﻿—the most terrible sound the children had ever heard.
 “What is it?” they said again.
 
 ===Chinese===
-"到底是什么呀？"他们又问。
+“到底是什么呀？”他们又问。
 
 ===Original===
 The Princess drew herself up, as if ashamed of her momentary weakness, and said:
@@ -4182,7 +4188,7 @@ The Princess drew herself up, as if ashamed of her momentary weakness, and said:
 “It is the war cry of the Under Folk.”
 
 ===Chinese===
-"这是深渊族的战吼。"
+“这是深渊族的战吼。”
 
 ## VIII. The Water War / 八、水之战
 
@@ -4196,37 +4202,37 @@ After the sound of that terrible shouting there came silence﻿—that is, there
 “The war cry of the People of the Depths,” said the Princess.
 
 ===Chinese===
-"这是深渊族的战吼。"公主说。
+“这是深渊族的战吼。”公主说。
 
 ===Original===
 “I suppose,” said Kathleen forlornly, “that if they’re so near as that all is lost.”
 
 ===Chinese===
-"我看，"凯思琳绝望地说，"他们既然已经近到这个地步，那就全完了。"
+“我看，”凯思琳绝望地说，“他们既然已经近到这个地步，那就全完了。”
 
 ===Original===
 “Lost? No, indeed,” cried the Princess. “The People of the Depths are very strong, but they are very heavy. They cannot rise up and come to us from the water above. Before they can get in they must scale the wall.”
 
 ===Chinese===
-"完了？不，才不呢。"公主喊道。"深渊族力气很大，可他们也非常沉重。他们没法从上方的水里腾起身子扑到我们这儿来。他们要想打进来，就得先攀上城墙。"
+“完了？不，才不呢。”公主喊道。“深渊族力气很大，可他们也非常沉重。他们没法从上方的水里腾起身子扑到我们这儿来。他们要想打进来，就得先攀上城墙。”
 
 ===Original===
 “But they will get over the wall﻿—won’t they?”
 
 ===Chinese===
-"可他们总会越过城墙的——不是吗？"
+“可他们总会越过城墙的——不是吗？”
 
 ===Original===
 “Not while one of the Royal Halibuts still lives. The Halibuts have manned the wall; they will keep back the foe. But they won’t attack yet. They’ll send out their scouts and skirmishers. Till they approach, the Crustacean Brigade can do nothing. It is a hard thing to watch a fight in which you may not share. I must apologize for appointing you to such an unsatisfactory position.”
 
 ===Chinese===
-"只要王家大比目鱼还有一条活着，他们就过不来。大比目鱼们已经上了城墙，他们会挡住敌人。不过他们暂时还不会出击。他们会先放出侦察兵和散兵。在他们逼近之前，甲壳旅无事可做。眼睁睁看着一场自己不能插手的仗，是件难受的事。我把你们安置在这么一个不尽如人意的位置上，实在要道一声抱歉。"
+“只要王家大比目鱼还有一条活着，他们就过不来。大比目鱼们已经上了城墙，他们会挡住敌人。不过他们暂时还不会出击。他们会先放出侦察兵和散兵。在他们逼近之前，甲壳旅无事可做。眼睁睁看着一场自己不能插手的仗，是件难受的事。我把你们安置在这么一个不尽如人意的位置上，实在要道一声抱歉。”
 
 ===Original===
 “Thank you, *we* don’t mind,” said Cathay hastily. “What’s that?”
 
 ===Chinese===
-"谢谢您，*我们*不在乎。"凯西连忙说。"那是什么？"
+“谢谢您，*我们*不在乎。”凯西连忙说。“那是什么？”
 
 ===Original===
 It was a solid, gleaming sheet of silver that rose above them like a great carpet﻿—which split and tore itself into silver threads.
@@ -4238,7 +4244,7 @@ It was a solid, gleaming sheet of silver that rose above them like a great carpe
 “It is the Swordfish Brigade,” said the Princess. “We could swim up a little and watch them, if you’re not afraid. You see, the first attack will probably be delivered by one of their Shark regiments. The 7th Sharks have a horrible reputation. But our brave Swordfish are a match for them,” she added proudly.
 
 ===Chinese===
-"是剑鱼旅。"公主说。"要是你们不害怕，我们可以往上游一点儿，看看他们。你们瞧，他们的第一击多半会由一支鲨鱼团来发动。第七鲨鱼团的名声可怕得很。不过我们勇敢的剑鱼足以同他们匹敌。"她自豪地补了一句。
+“是剑鱼旅。”公主说。“要是你们不害怕，我们可以往上游一点儿，看看他们。你们瞧，他们的第一击多半会由一支鲨鱼团来发动。第七鲨鱼团的名声可怕得很。不过我们勇敢的剑鱼足以同他们匹敌。”她自豪地补了一句。
 
 ===Original===
 The Swordfish, who were slowly swimming to and fro above, seemed to stiffen as though to meet some danger at present unseen by the others. Then, with a swift, silent, terrible movement, the Sharks rushed on the noble defenders of Merland.
@@ -4268,13 +4274,13 @@ The children could not help cheering as the victorious Swordfish reformed.
 “Pursuit is unnecessary,” said the Princess. “The Sharks have lost too heavily to resume the attack.”
 
 ===Chinese===
-"不必追击了。"公主说，"鲨鱼损失惨重，无力再攻了。"
+“不必追击了。”公主说，“鲨鱼损失惨重，无力再攻了。”
 
 ===Original===
 A Shark in terror-stricken retreat passed close by her, and she clipped its tail with her oyster shell.
 
 ===Chinese===
-一条魂飞魄散、仓皇败退的鲨鱼恰好从她身旁擦过，她挥起牡蛎壳，一下剪掉了它的尾巴。
+一条魂飞魄散、仓皇败退的鲨鱼恰好从她身旁擦过，她挥起牡蛎壳，一下夹住了它的尾巴。
 
 ===Original===
 The Shark turned savagely, but the Princess with one tail-swish was out of danger, pushing the children before her outspread arms, and the Shark began to sink, still making vain efforts to pursue them.
@@ -4286,7 +4292,7 @@ The Shark turned savagely, but the Princess with one tail-swish was out of dange
 “The shell will drag him down,” said the Princess; “and now I must go and get a fresh shield. I wish I knew where the next attack would be delivered.”
 
 ===Chinese===
-"这贝壳会拖着他沉下去。"公主说，"现在我得去弄一面新盾牌了。真希望我知道他们下一击会打向哪里。"
+“这贝壳会拖着他沉下去。”公主说，“现在我得去弄一面新盾牌了。真希望我知道他们下一击会打向哪里。”
 
 ===Original===
 They sank slowly through the water.
@@ -4298,13 +4304,13 @@ They sank slowly through the water.
 “I wonder where Reuben is?” said Bernard.
 
 ===Chinese===
-"不知鲁本在哪儿？"伯纳德说。
+“不知鲁本在哪儿？”伯纳德说。
 
 ===Original===
 “Oh, he’s quite safe,” said the Princess. “The Boy Scouts don’t go outside the walls﻿—they just do a good turn for anybody who wants it, you know﻿—and help the kind Soles to look after the wounded.”
 
 ===Chinese===
-"哦，他保险得很。"公主说。"童子军是不出城墙的——他们嘛，专门给需要的人搭把手，这你知道——还帮着好心的鳎鱼照料伤员。"
+“哦，他保险得很。”公主说。“童子军是不出城墙的——他们嘛，专门给需要的人搭把手，这你知道——还帮着好心的鳎鱼照料伤员。”
 
 ===Original===
 They had reached the great flooded garden again and turned toward the Palace, and as they went a Sea Urchin shell suddenly rose from behind one of the clipped hedges﻿—a Sea Urchin shell and behind it a long tail.
@@ -4322,25 +4328,25 @@ The shell was raised, and the face under it was Reuben’s.
 “Hi, Princess!” he shouted. “I’ve been looking for you everywhere. We’ve been scouting. I got a lot of seaweed, and they thought I was nothing *but* seaweed; and so I got quite close to the enemy.”
 
 ===Chinese===
-"喂，公主！"他喊道。"我到处找你们。我们一直在侦察。我披了好多海草，他们竟当我*就*是一堆海草，我就这么着凑到敌人跟前去了。"
+“喂，公主！”他喊道。“我到处找你们。我们一直在侦察。我披了好多海草，他们竟当我*就*是一堆海草，我就这么着凑到敌人跟前去了。”
 
 ===Original===
 “It was very rash,” said the Princess severely.
 
 ===Chinese===
-"这也太莽撞了。"公主严厉地说。
+“这也太莽撞了。”公主严厉地说。
 
 ===Original===
 “The others don’t think so,” he said, a little hurt. “They began by saying I was only an irregular Sea Urchin, because I’ve got this jolly tail”﻿—he gave it a merry wag﻿—“and they called me Spatangus, and names like that. But they’ve made me their General now﻿—General Echinus. I’m a regular now, and no mistake, and what I was going to say is the enemy is going to attack the North Tower in force in half an hour.”
 
 ===Chinese===
-"别人可不这么想。"他有点委屈地说。"起初他们说我不算个正经海胆，因为我长了这条好玩儿的尾巴"——他美滋滋地摇了摇尾巴——"管我叫什么斯帕坦古斯，还有一串这样的名儿。可如今他们已经推我当将军了——艾基努斯将军。我这会儿是正规军了，错不了。我要说的是：半个钟头以后，敌人就要大举进攻北塔。"
+“别人可不这么想。”他有点委屈地说。“起初他们说我不算个正经海胆，因为我长了这条好玩儿的尾巴”——他美滋滋地摇了摇尾巴——“管我叫什么斯帕坦古斯，还有一串这样的名儿。可如今他们已经推我当将军了——艾基努斯将军。我这会儿是正规军了，错不了。我要说的是：半个钟头以后，敌人就要大举进攻北塔。”
 
 ===Original===
 “You good boy,” said the Princess. I do believe if it hadn’t been for his Sea Urchin’s uniform she would have kissed him. “You’re splendid. You’re a hero. If you could do it safely﻿—there’s heaps of seaweed﻿—could you find out if there’s any danger from the Book People? You know﻿—the ones in the cave. It’s always been our fear that they might attack, *too:* and if they did﻿—well, I’d rather be the slave of a Shark than of Mrs. Fairchild.” She gathered an armful of seaweed from the nearest tree, and Reuben wrapped himself in it and drifted off﻿—looking less like a live Boy Scout than you could believe possible.
 
 ===Chinese===
-"真是好孩子。"公主说。我敢说，要不是他穿着那身海胆军服，她准会亲他一下的。"你真了不起。你是个英雄。要是你能平平安安地办到——海草有的是——能不能去探一探书里人那头有没有危险？你知道的——就是洞里那伙人。我们一直担心他们*也*会来攻：真要那样——唉，我宁可给鲨鱼当奴隶，也不给费尔柴尔德太太当奴隶。"她从最近的一棵树上抱下一捧海草，鲁本把自己裹在里面漂走了——那模样要多不像个活生生的童子军有多不像，简直叫人不敢相信。
+“真是好孩子。”公主说。我敢说，要不是他穿着那身海胆军服，她准会亲他一下的。“你真了不起。你是个英雄。要是你能平平安安地办到——海草有的是——能不能去探一探书里人那头有没有危险？你知道的——就是洞里那伙人。我们一直担心他们*也*会来攻：真要那样——唉，我宁可给鲨鱼当奴隶，也不给费尔柴尔德太太当奴隶。”她从最近的一棵树上抱下一捧海草，鲁本把自己裹在里面漂走了——那模样要多不像个活生生的童子军有多不像，简直叫人不敢相信。
 
 ===Original===
 The defenders of Merland, now acting on Reuben’s information, began to mass themselves near the North Wall.
@@ -4352,7 +4358,7 @@ The defenders of Merland, now acting on Reuben’s information, began to mass th
 “Now is our time,” said the Princess. “We must go along the tunnel, and when we hear the sound of their heavy feet shaking the flow of ocean we must make sallies, and fix our shell shields in their feet. Major, rally your men.”
 
 ===Chinese===
-"现在该我们了。"公主说。"我们必须沿隧道进发，一听见他们沉重的脚步震得海水发颤，就冲出去突袭，把贝壳盾牌扎进他们的脚里。少校，集合你的人马。"
+“现在该我们了。”公主说。“我们必须沿隧道进发，一听见他们沉重的脚步震得海水发颤，就冲出去突袭，把贝壳盾牌扎进他们的脚里。少校，集合你的人马。”
 
 ===Original===
 A tall Merchild in the Crustacean uniform blew a clear note, and the soldiers of the Crustacean Brigade, who having nothing particular to do had been helping anyone and everyone as best they could, which is the way in Merland, though not in Europe, gathered about their officers.
@@ -4370,7 +4376,7 @@ When they were all drawn up before her, the Princess addressed her troops.
 “My men,” she said, “we have been suddenly plunged into war. But it has not found us unprepared. I am proud to think that my regiments are ready to the last pearl button. And I know that every man among you will be as proud as I am that our post is, as tradition tells us it has always been, the post of danger. We shall go out into the depths of the sea to fight the enemies of our dear country, and to lay down our lives, if need be, for that country’s sake.”
 
 ===Chinese===
-"弟兄们，"她说，"我们突然之间被卷入了战争。但战争并没有把我们打个措手不及。一想到我的各个团都已准备停当，连最后一颗珍珠纽扣都系得端端正正，我就觉得骄傲。我知道，你们每一个人都会像我一样自豪，因为一如传统所言、历来如此，我们的岗位素来就是最危险的岗位。我们将开赴大海深处，同我们亲爱的祖国的敌人作战，必要时，为这个祖国献出生命。"
+“弟兄们，”她说，“我们突然之间被卷入了战争。但战争并没有把我们打个措手不及。一想到我的各个团都已准备停当，连最后一颗珍珠纽扣都系得端端正正，我就觉得骄傲。我知道，你们每一个人都会像我一样自豪，因为一如传统所言、历来如此，我们的岗位素来就是最危险的岗位。我们将开赴大海深处，同我们亲爱的祖国的敌人作战，必要时，为这个祖国献出生命。”
 
 ===Original===
 The soldiers answered by cheers, and the Princess led the way to one of those little buildings, like Temples of Flora in old pictures, which the children had noticed in the gardens. At the order given a sergeant raised a great stone by a golden ring embedded in it and disclosed a dark passage leading underground.
@@ -4388,19 +4394,19 @@ A splendid captain of Cockles, six feet high if he was an inch, with a sergeant 
 “You see,” she said, “the inside of our wall is only about ten feet high, but it goes down on the other side for forty feet or more. It is built on a hill. Now, I don’t want you to feel obliged to come out and fight. You can stay inside and get the shields ready for us to take. We shall keep on rushing back for fresh weapons. Of course the tunnel’s much too narrow for the Under Folk to get in, but they have their regiment of highly trained Sea Serpents, who, of course, can make themselves thin and worm through anything.”
 
 ===Chinese===
-"你们瞧，"她说，"咱们城墙里面不过十来英尺高，可在另一面，墙往下延伸四十多英尺。墙是筑在一座山上的。我说这话，是不想让你们觉得非出去作战不可。你们可以待在里面，替我们把盾牌预备好，供我们取用。我们要不停地冲回来取新兵器。这条隧道当然窄得很，深渊族钻不进来，可他们有一支训练有素的海蛇团，海蛇嘛，自然能把自己变得细细的，什么窟窿都钻得过。"
+“你们瞧，”她说，“咱们城墙里面不过十来英尺高，可在另一面，墙往下延伸四十多英尺。墙是筑在一座山上的。我说这话，是不想让你们觉得非出去作战不可。你们可以待在里面，替我们把盾牌预备好，供我们取用。我们要不停地冲回来取新兵器。这条隧道当然窄得很，深渊族钻不进来，可他们有一支训练有素的海蛇团，海蛇嘛，自然能把自己变得细细的，什么窟窿都钻得过。”
 
 ===Original===
 “Cathay doesn’t like serpents,” said Mavis anxiously.
 
 ===Chinese===
-"凯西不喜欢蛇。"梅维斯不安地说。
+“凯西不喜欢蛇。”梅维斯不安地说。
 
 ===Original===
 “You needn’t be afraid,” said the Princess. “They’re dreadful cowards. They know the passage is guarded by our Lobsters. They won’t come within a mile of the entrance. But the main body of the enemy will have to pass quite close. There’s a great sea mountain, and the only way to our North Tower is in the narrow ravine between that mountain and Merland.”
 
 ===Chinese===
-"用不着怕。"公主说。"他们是天字第一号的胆小鬼。他们知道这条通道由我们的龙虾把守，洞口一英里之内都不敢挨近。不过敌人的主力就不得不从极近的地方经过了。那儿有一座很大的海山，通到我们北塔的路，只有那座大山和人鱼国之间那条窄窄的山峡。"
+“用不着怕。”公主说。“他们是天字第一号的胆小鬼。他们知道这条通道由我们的龙虾把守，洞口一英里之内都不敢挨近。不过敌人的主力就不得不从极近的地方经过了。那儿有一座很大的海山，通到我们北塔的路，只有那座大山和人鱼国之间那条窄窄的山峡。”
 
 ===Original===
 The tunnel ended in a large rocky hall with the armory, hung with ten thousand gleaming shields, on the one side, and the guardroom crowded with enthusiastic Lobsters on the other. The entrance from the sea was a short, narrow passage, in which stood two Lobsters in their beautiful dark coats of mail.
@@ -4418,55 +4424,55 @@ Since the moment when the blue sky that looked first so like sky and then so lik
 “You needn’t go out and attack the enemy unless you like,” they all answered, in some astonishment:
 
 ===Chinese===
-"你们不必出去攻打敌人，除非你们自己乐意。"他们全都有些惊讶地答道：
+“你们不必出去攻打敌人，除非你们自己乐意。”他们全都有些惊讶地答道：
 
 ===Original===
 “But we *want* to.”
 
 ===Chinese===
-"可我们*偏*要去。"
+“可我们*偏*要去。”
 
 ===Original===
 “That’s all right,” said the Princess. “I only wanted to see if they were in working order.”
 
 ===Chinese===
-"这就对了。"公主说。"我不过是想看看它们灵不灵。"
+“这就对了。”公主说。“我不过是想看看它们灵不灵。”
 
 ===Original===
 “If what were?”
 
 ===Chinese===
-"什么灵不灵？"
+“什么灵不灵？”
 
 ===Original===
 “Your coats. They’re coats of valor, of course.”
 
 ===Chinese===
-"你们的甲衣呀。它们自然是勇气之衣。"
+“你们的甲衣呀。它们自然是勇气之衣。”
 
 ===Original===
 “I think I could be brave without a coat,” said Bernard, and began to undo his pearl buttons.
 
 ===Chinese===
-"我看不用甲衣，我自己也勇敢得了。"伯纳德说着，动手去解他的珍珠纽扣。
+“我看不用甲衣，我自己也勇敢得了。”伯纳德说着，动手去解他的珍珠纽扣。
 
 ===Original===
 “Of course you could,” said the Princess. “In fact, you must be brave to begin with, or the coat couldn’t work. It would be no good to a coward. It just keeps your natural valor warm and your wits cool.”
 
 ===Chinese===
-"你当然能。"公主说。"说实在的，得先有胆量打底，甲衣才使得上劲。胆小鬼穿它一点儿用也没有。它不过是让你天生的勇气保住热气，让你的头脑保持冷静。"
+“你当然能。”公主说。“说实在的，得先有胆量打底，甲衣才使得上劲。胆小鬼穿它一点儿用也没有。它不过是让你天生的勇气保住热气，让你的头脑保持冷静。”
 
 ===Original===
 “It makes you braver,” said Kathleen suddenly. “At least I hope it’s me﻿—but I expect it’s the coat. Anyhow, I’m glad it does. Because I do want to be brave. Oh, Princess!”
 
 ===Chinese===
-"它让人更勇敢。"凯思琳忽然说。"至少我希望那是我的功劳——不过我料想是甲衣的。不管怎样，有这效果我挺高兴。因为我实在想做个勇敢的人。哦，公主！"
+“它让人更勇敢。”凯思琳忽然说。“至少我希望那是我的功劳——不过我料想是甲衣的。不管怎样，有这效果我挺高兴。因为我实在想做个勇敢的人。哦，公主！”
 
 ===Original===
 “Well?” said the Princess, gravely, but not unkindly, “what is it?”
 
 ===Chinese===
-"怎么啦？"公主问，口气郑重，却不严厉。"什么事？"
+“怎么啦？”公主问，口气郑重，却不严厉。“什么事？”
 
 ===Original===
 Kathleen stood a moment, her hands twisting in each other and her eyes downcast. Then in an instant she had unbuttoned and pulled off her coat of pearly mail and thrown it at the Princess’s feet.
@@ -4478,7 +4484,7 @@ Kathleen stood a moment, her hands twisting in each other and her eyes downcast.
 “I’ll do it without the coat,” she said, and drew a long breath.
 
 ===Chinese===
-"不用甲衣，我也办得到。"她说，深深吸了一口气。
+“不用甲衣，我也办得到。”她说，深深吸了一口气。
 
 ===Original===
 The others looked on in silence, longing to help her, but knowing that no one could help her now but herself.
@@ -4490,25 +4496,25 @@ The others looked on in silence, longing to help her, but knowing that no one co
 “It was me,” said Kathleen suddenly, and let go a deep breath of relief. “It was me that touched the sky and let in the water; and I am most frightfully sorry, and I know you’ll never forgive me. But﻿—”
 
 ===Chinese===
-"是我。"凯思琳猛地说了出来，长长地舒了一口气。"是我碰了天，把水放进来的。我难过得要命，我知道你们永远也不会原谅我了。可是——"
+“是我。”凯思琳猛地说了出来，长长地舒了一口气。“是我碰了天，把水放进来的。我难过得要命，我知道你们永远也不会原谅我了。可是——”
 
 ===Original===
 “Quick,” said the Princess, picking up the coat, “get into your armor; it’ll prevent your crying.” She hustled Kathleen into the coat and kept her arms around her. “Brave girl,” she whispered. “I’m glad you did it without the coat.” The other three thought it polite to turn away. “Of course,” the Princess added, “I knew﻿—but you didn’t know I knew.”
 
 ===Chinese===
-"快，"公主说着拾起甲衣，"把铠甲穿上，免得你哭出来。"她三下两下帮凯思琳套上甲衣，又张开手臂搂住她。"勇敢的姑娘。"她悄声说。"你能不靠甲衣就做到，我很高兴。"另外三个识趣地转过头去。"其实呢，"公主补了一句，"我早就知道了——只是你不知道我知道罢了。"
+“快，”公主说着拾起甲衣，“把铠甲穿上，免得你哭出来。”她三下两下帮凯思琳套上甲衣，又张开手臂搂住她。“勇敢的姑娘。”她悄声说。“你能不靠甲衣就做到，我很高兴。”另外三个识趣地转过头去。“其实呢，”公主补了一句，“我早就知道了——只是你不知道我知道罢了。”
 
 ===Original===
 “How did you know?” said Kathleen.
 
 ===Chinese===
-"您是怎么知道的？"凯思琳问。
+“您是怎么知道的？”凯思琳问。
 
 ===Original===
 “By your eyes,” said the Princess, with one last hug; “they’re quite different now. Come, let us go to the gate and see if any of our Scouts are signaling.”
 
 ===Chinese===
-"看你的眼睛。"公主说着，最后搂了她一下。"现在你的眼睛完全两样了。来，我们到城门去，看看咱们的侦察兵有没有在打信号。"
+“看你的眼睛。”公主说着，最后搂了她一下。“现在你的眼睛完全两样了。来，我们到城门去，看看咱们的侦察兵有没有在打信号。”
 
 ===Original===
 The two Lobster sentries presented claws as the Princess passed with her Staff through the narrow arch and onto the sandy plain of the sea bottom. The children were astonished to find that they could see quite plain a long way through the water﻿—as far as they could have seen in air, and the view was very like one kind of land view. First, the smooth flat sand dotted with copses of branching seaweed﻿—then woods of taller treelike weeds with rocks shelving up and up to a tall, rocky mountain. This mountain sent out a spur, then ran along beside the Merkingdom and joined the rock behind it; and it was along the narrow gorge so formed that the Under Folk were expected to advance. There were balls of seaweed floating in the air﻿—at least, it really now had grown to seem like air, though, of course, it was water﻿—but no signs of Scouts.
@@ -4520,13 +4526,13 @@ The two Lobster sentries presented claws as the Princess passed with her Staff t
 Suddenly the balls of seaweed drew together and the Princess murmured, “I thought so,” as they formed into orderly lines, sank to the ground, and remained motionless for a moment, while one ball of seaweed stood in front of them.
 
 ===Chinese===
-忽然，那些海草团聚拢起来，排成整整齐齐的队伍，落到地上，一动不动地停了片刻，一团海草立在队前。"果然不出我所料。"公主低声道。
+忽然，那些海草团聚拢起来，排成整整齐齐的队伍，落到地上，一动不动地停了片刻，一团海草立在队前。“果然不出我所料。”公主低声道。
 
 ===Original===
 “It’s the Boy Scouts,” she said. “Your Reuben is giving them their orders.”
 
 ===Chinese===
-"是童子军。"她说。"你们的鲁本正在向他们发号施令呢。"
+“是童子军。”她说。“你们的鲁本正在向他们发号施令呢。”
 
 ===Original===
 It seemed that she was right, for next moment the balls of seaweed drifted away in different directions, and the one who had stood before them drifted straight to the arch where the Princess and the children stood. It drifted in, pulled off its seaweed disguise, and was, in effect, Reuben.
@@ -4538,73 +4544,73 @@ It seemed that she was right, for next moment the balls of seaweed drifted away 
 “We’ve found out something more, your Highness,” he said, saluting the Princess. “The vanguard are to be Sea Horses; you know, not the little ones, but the great things they have in the depths.”
 
 ===Chinese===
-"我们又探出新情况了，殿下。"他向公主敬了个礼。"打头阵的是海马——您知道，不是那种小不点儿，是深渊里养的那种大家伙。"
+“我们又探出新情况了，殿下。”他向公主敬了个礼。“打头阵的是海马——您知道，不是那种小不点儿，是深渊里养的那种大家伙。”
 
 ===Original===
 “No use our attacking the horses,” said the Princess. “They’re as hard as ice. Who rides them?”
 
 ===Chinese===
-"咱们去攻海马没用。"公主说。"他们硬得像冰。骑在马上的是谁？"
+“咱们去攻海马没用。”公主说。“他们硬得像冰。骑在马上的是谁？”
 
 ===Original===
 “The First Dipsys,” said Reuben. “They’re the young Under Folk who want to cut a dash. They call them the Forlorn Hopers, for short.”
 
 ===Chinese===
-"第一深潜团。"鲁本说。"都是些想出风头的深渊族小伙子。大伙儿给这支部队起了个简称，叫'敢死队'。"
+“第一深潜团。”鲁本说。“都是些想出风头的深渊族小伙子。大伙儿给这支部队起了个简称，叫‘敢死队’。”
 
 ===Original===
 “Have they got armor?”
 
 ===Chinese===
-"他们有铠甲吗？"
+“他们有铠甲吗？”
 
 ===Original===
 “No﻿—that’s their swank. They’ve no armor but their natural scales. Those look thick enough, though. I say, Princess, I suppose we Sea Urchins are free to do exactly as we choose?”
 
 ===Chinese===
-"没有——那正是他们摆阔的地方。他们除了天生的鳞片啥护身也不穿。不过那些鳞片瞧着倒也够厚的。我说公主，我们海胆是不是想咋干就咋干？"
+“没有——那正是他们摆阔的地方。他们除了天生的鳞片啥护身也不穿。不过那些鳞片瞧着倒也够厚的。我说公主，我们海胆是不是想咋干就咋干？”
 
 ===Original===
 “Yes,” said the Princess, “unless orders are given.”
 
 ===Chinese===
-"是的。"公主说，"只要没有接到命令。"
+“是的。”公主说，“只要没有接到命令。”
 
 ===Original===
 “Well, then﻿—my idea is that the Lobsters are the fellows to tackle the Sea Horses. Hold on to their tails, see? They can’t hurt the Lobsters because they can’t get at their own tails.”
 
 ===Chinese===
-"那么——我的主意是，收拾海马就得靠龙虾这班家伙。死死钳住海马的尾巴，明白不？海马伤不着龙虾，因为海马够不着自己的尾巴。"
+“那么——我的主意是，收拾海马就得靠龙虾这班家伙。死死钳住海马的尾巴，明白不？海马伤不着龙虾，因为海马够不着自己的尾巴。”
 
 ===Original===
 “But when the Lobsters let go?” said the Princess.
 
 ===Chinese===
-"可龙虾一松钳呢？"公主问。
+“可龙虾一松钳呢？”公主问。
 
 ===Original===
 “The Lobsters wouldn’t let go till they had driven back the enemy,” said the Lobster Captain, saluting. “Your Highness, may I ask if you propose to take this Urchin’s advice?”
 
 ===Chinese===
-"龙虾不把敌人打退，是决不松钳的。"龙虾上尉敬礼说。"殿下，请允许属下问一句：您打算采纳这只海胆的进言吗？"
+“龙虾不把敌人打退，是决不松钳的。”龙虾上尉敬礼说。“殿下，请允许属下问一句：您打算采纳这只海胆的进言吗？”
 
 ===Original===
 “Isn’t it good?” she asked.
 
 ===Chinese===
-"难道这进言不好吗？"她问。
+“难道这进言不好吗？”她问。
 
 ===Original===
 “Yes, your Highness,” the Lobster Captain answered, “but it’s impertinent.”
 
 ===Chinese===
-"好是好，殿下，"龙虾上尉答道，"只是他僭越失礼。"
+“好是好，殿下，”龙虾上尉答道，“只是他僭越失礼。”
 
 ===Original===
 “I am the best judge of that,” said the Princess gently; “remember that these are noble volunteers, who are fighting for us of their own free will.”
 
 ===Chinese===
-"失礼不失礼，我最有资格评断。"公主温和地说。"别忘了，这些是高贵的志愿者，是全凭自愿来替我们打仗的。"
+“失礼不失礼，我最有资格评断。”公主温和地说。“别忘了，这些是高贵的志愿者，是全凭自愿来替我们打仗的。”
 
 ===Original===
 The Lobster saluted and was silent.
@@ -4616,49 +4622,49 @@ The Lobster saluted and was silent.
 “I cannot send the Lobsters,” said the Princess, “we need them to protect the gate. But the Crabs﻿—”
 
 ===Chinese===
-"龙虾我派不得。"公主说，"守卫城门全靠他们。可是螃蟹——"
+“龙虾我派不得。”公主说，“守卫城门全靠他们。可是螃蟹——”
 
 ===Original===
 “Ah, Highness, let us go,” pleaded the Lobster Captain.
 
 ===Chinese===
-"啊，殿下，让我们去吧。"龙虾上尉央告道。
+“啊，殿下，让我们去吧。”龙虾上尉央告道。
 
 ===Original===
 “The Crabs cannot keep the gate,” said the Princess kindly. “You know they are not narrow enough. Francis, will you be my aide-de-camp and take a message to the Queen?”
 
 ===Chinese===
-"螃蟹守不住城门。"公主和气地说。"你知道，他们不够窄。弗朗西斯，你愿意当我的传令副官，给女王送封信去吗？"
+“螃蟹守不住城门。”公主和气地说。“你知道，他们不够窄。弗朗西斯，你愿意当我的传令副官，给女王送封信去吗？”
 
 ===Original===
 “May I go, too?” asked Mavis.
 
 ===Chinese===
-"我也能一起去吗？"梅维斯问。
+“我也能一起去吗？”梅维斯问。
 
 ===Original===
 “Yes. But we must deliver a double assault. If the Crabs attack the Horses, who will deal with the riders?”
 
 ===Chinese===
-"可以。但我们得来一场双路夹击。要是螃蟹去攻海马，谁来收拾骑手呢？"
+“可以。但我们得来一场双路夹击。要是螃蟹去攻海马，谁来收拾骑手呢？”
 
 ===Original===
 “I have an idea about that, too,” said Reuben.
 
 ===Chinese===
-"这个我也有主意。"鲁本说。
+“这个我也有主意。”鲁本说。
 
 ===Original===
 “If we could have some good heavy shoving regiment﻿—and someone sharp to finish them off. The Swordfish, perhaps?”
 
 ===Chinese===
-"要是能有一支顶会用蛮力猛撞的重装团——再有谁的尖家伙来结果他们。剑鱼，成不？"
+“要是能有一支顶会用蛮力猛撞的重装团——再有谁的尖家伙来结果他们。剑鱼，成不？”
 
 ===Original===
 “You are a born general,” the Princess said; “but you don’t quite know our resources. The United Narwhals can do the shoving, as you call it﻿—and their horns are sharp and heavy. Now”﻿—she took a smooth white chalkstone from the seafloor, and a ready Lobster brought her a sharpened haddock bone. She wrote quickly, scratching the letters deep on the chalk. “Here,” she said, “take this to the Queen. You will find her at Headquarters at the Palace yard. Tell her everything. I have only asked for the two regiments; you must explain the rest. I don’t suppose there’ll be any difficulty in getting through our lines, but, if there should be, the password is ‘Glory’ and the countersign is ‘or Death.’ And hurry, hurry, hurry for your lives!”
 
 ===Chinese===
-"你是个天生的将军。"公主说，"不过你对我们的家底还不摸门。联军独角鲸就能干你说的一桩'撞'的差事——他们的角又尖又沉。来——"她从海底拾起一块光滑的白垩石，一只手脚利落的龙虾给她递来一根磨尖的黑线鳕骨。她飞快地写起来，字划得深深地嵌进白垩。"喏，"她说，"把这个带给女王。她在王宫院子的总指挥部里。把一切原原本本告诉她。信上我只讨了两个团，其余的你们得讲清楚。我想，穿过咱们的防线不会有什么难处，万一真有，口令是'荣耀'，回令是'或死亡'。快去，快去，拿出性命地快去！"
+“你是个天生的将军。”公主说，“不过你对我们的家底还不摸门。联军独角鲸就能干你说的‘撞’的差事——他们的角又尖又沉。来——”她从海底拾起一块光滑的白垩石，一只手脚利落的龙虾给她递来一根磨尖的黑线鳕骨。她飞快地写起来，字划得深深地嵌进白垩。“喏，”她说，“把这个带给女王。她在王宫院子的总指挥部里。把一切原原本本告诉她。信上我只讨了两个团，其余的你们得讲清楚。我想，穿过咱们的防线不会有什么难处，万一真有，口令是‘荣耀’，回令是‘或死亡’。快去，快去，拿出性命地快去！”
 
 ===Original===
 Never before had Mavis and Francis felt anything like the glow of excitement and importance which warmed them as they went up the long tunnel to take the message to the Queen.
@@ -4670,25 +4676,25 @@ Never before had Mavis and Francis felt anything like the glow of excitement and
 “But where is the Palace?” Mavis said, and they stopped, looking at each other.
 
 ===Chinese===
-"可是王宫在哪儿呀？"梅维斯说。两人停下脚步，你望望我，我望望你。
+“可是王宫在哪儿呀？”梅维斯说。两人停下脚步，你望望我，我望望你。
 
 ===Original===
 “I’ll show you, please,” said a little voice behind them. They turned quickly to find a small, spruce, gentlemanly Mackerel at their heels. “I’m one of the Guides,” it said. “I felt sure you’d need me. This way, sir, please,” and it led the way across the gardens in and out of the clumps of trees and between the seaweed hedges till they came to the Palace. Rows and rows of soldiers surrounded it, all waiting impatiently for the word of command that should send them to meet the enemies of their country.
 
 ===Chinese===
-"请让我来带路吧。"身后一个细细的声音说。他们急忙回头，只见一条干净利落、绅士派头的小鲭鱼跟在脚后。"我是向导队的一员。"它说，"我料定你们会用得着我。这边请，先生。"它领着他们穿过花园，绕进绕出树丛，又穿行在海草树篱之间，一直把他们领到王宫跟前。宫外四周列着一排又一排的士兵，个个心急火燎地等着一声令下，好去迎击祖国的仇敌。
+“请让我来带路吧。”身后一个细细的声音说。他们急忙回头，只见一条干净利落、绅士派头的小鲭鱼跟在脚后。“我是向导队的一员。”它说，“我料定你们会用得着我。这边请，先生。”它领着他们穿过花园，绕进绕出树丛，又穿行在海草树篱之间，一直把他们领到王宫跟前。宫外四周列着一排又一排的士兵，个个心急火燎地等着一声令下，好去迎击祖国的仇敌。
 
 ===Original===
 “Glory,” said the gentlemanly Mackerel, as he passed the outposts.
 
 ===Chinese===
-"荣耀。"那位绅士派头的鲭鱼走过前哨时说。
+“荣耀。”那位绅士派头的鲭鱼走过前哨时说。
 
 ===Original===
 “Or Death,” replied the sentinel Sea Bream.
 
 ===Chinese===
-"或死亡。"哨兵海鲷应道。
+“或死亡。”哨兵海鲷应道。
 
 ===Original===
 The Queen was in the courtyard, in which the children had received their ovation﻿—so short a time ago, and yet how long it seemed. Then the courtyard had been a scene of the calm and charming gaiety of a nation at peace; now it was full of the ardent, intense inactivity of waiting warriors. The Queen in her gleaming coral armor met them as the password opened a way to her through the close-packed ranks of the soldiers. She took the stone and read it, and with true royal kindness she found time, even at such a moment, for a word of thanks to the messengers.
@@ -4700,25 +4706,25 @@ The Queen was in the courtyard, in which the children had received their ovation
 “See the Narwhals start,” she added, “and then back to your posts with all speed. Tell your commanding officer that so far the Book People have made no sign, but the golden gate is strongly defended by the King’s Own Cod, and﻿—”
 
 ===Chinese===
-"看着独角鲸开拔，"她又吩咐道，"然后火速赶回岗位。告诉你们的指挥官：书里人至今没有动静，不过金门有国王直属鳕鱼团重兵把守，还有——"
+“看着独角鲸开拔，”她又吩咐道，“然后火速赶回岗位。告诉你们的指挥官：书里人至今没有动静，不过金门有国王直属鳕鱼团重兵把守，还有——”
 
 ===Original===
 “I didn’t know there was a King,” said Francis.
 
 ===Chinese===
-"我还不知道有位国王呢。"弗朗西斯说。
+“我还不知道有位国王呢。”弗朗西斯说。
 
 ===Original===
 The Queen looked stern, and the Mackerel guide jerked Francis’s magic coattail warningly and whispered “Hush!”
 
 ===Chinese===
-女王登时神色一凛，鲭鱼向导警告似的扯了扯弗朗西斯那件魔法甲衣的后襟，悄声道："嘘！"
+女王登时神色一凛，鲭鱼向导警告似的扯了扯弗朗西斯那件魔法甲衣的后襟，悄声道：“嘘！”
 
 ===Original===
 “The King,” said the Queen quietly, “is no more. He was lost at sea.”
 
 ===Chinese===
-"国王，"女王平静地说，"已经不在了。他在海上失踪了。"
+“国王，”女王平静地说，“已经不在了。他在海上失踪了。”
 
 ===Original===
 When the splendid steady column of Narwhals had marched off to its appointed place the children bowed to the Queen and went back to their posts.
@@ -4730,37 +4736,37 @@ When the splendid steady column of Narwhals had marched off to its appointed pla
 “I’m sorry I said anything,” said Francis to the Mackerel, “but I didn’t know. Besides, how can a Mer-king be lost at sea?”
 
 ===Chinese===
-"对不起，我不该多嘴。"弗朗西斯对鲭鱼说，"可我原先不知道啊。再说，人鱼国的国王怎么会在海上失踪呢？"
+“对不起，我不该多嘴。”弗朗西斯对鲭鱼说，“可我原先不知道啊。再说，人鱼国的国王怎么会在海上失踪呢？”
 
 ===Original===
 “Aren’t your Kings lost on land?” asked the Mackerel, “or if not Kings, men quite as good? What about explorers?”
 
 ===Chinese===
-"你们的国王在陆地上就不失踪了吗？"鲭鱼反问，"就算国王不失踪，同他们一样了不起的人呢？那些探险家怎么说？"
+“你们的国王在陆地上就不失踪了吗？”鲭鱼反问，“就算国王不失踪，同他们一样了不起的人呢？那些探险家怎么说？”
 
 ===Original===
 “I see,” said Mavis; “and doesn’t anyone know what has become of him?”
 
 ===Chinese===
-"我明白了。"梅维斯说。"那么，没有人知道他的下落吗？"
+“我明白了。”梅维斯说。“那么，没有人知道他的下落吗？”
 
 ===Original===
 “No,” said the Mackerel; “he has been lost for a very long time. We fear the worst. If he were alive he would have come back. We think the Under Folk have him. They bewitch prisoners so that they forget who they are. Of course, there’s the antidote. Every uniform is made with a little antidote pocket just over the heart.” He put his fin inside his scales and produced a little golden case, just like a skate’s egg. “You’ve got them, too, of course,” he added. “If you are taken prisoner swallow the contents at once.”
 
 ===Chinese===
-"没有。"鲭鱼说，"他失踪很久很久了。我们只怕凶多吉少。他要还活着，早回来了。我们想，他是落在深渊族手里了。他们给俘虏施魔法，叫俘虏忘掉自己是谁。当然啦，有解药。每件军服都在心口正上方缝了一个小小的解药袋。"他把鱼鳍探进鳞片底下，摸出一只小小的金盒子，活像一枚鳐鱼卵。"当然，你们也一人有一只。"他补了一句。"万一被俘，立刻把里面的东西吞下去。"
+“没有。”鲭鱼说，“他失踪很久很久了。我们只怕凶多吉少。他要还活着，早回来了。我们想，他是落在深渊族手里了。他们给俘虏施魔法，叫俘虏忘掉自己是谁。当然啦，有解药。每件军服都在心口正上方缝了一个小小的解药袋。”他把鱼鳍探进鳞片底下，摸出一只小小的金盒子，活像一枚鳐鱼卵。“当然，你们也一人有一只。”他补了一句。“万一被俘，立刻把里面的东西吞下去。”
 
 ===Original===
 “But if you forget who you are,” said Francis, “don’t you forget the antidote?”
 
 ===Chinese===
-"可要是你连自己是谁都忘了，"弗朗西斯说，"不会把解药也忘了吗？"
+“可要是你连自己是谁都忘了，”弗朗西斯说，“不会把解药也忘了吗？”
 
 ===Original===
 “No charm,” the Mackerel assured him, “is strong enough to make one forget one’s counter-charm.”
 
 ===Chinese===
-"天底下没有一道魔咒，"鲭鱼让他放心，"强得能叫人忘掉自己的解咒之物。"
+“天底下没有一道魔咒，”鲭鱼让他放心，“强得能叫人忘掉自己的解咒之物。”
 
 ===Original===
 And now they were back at the Lobster-guarded gate. The Princess ran to meet them.
@@ -4772,7 +4778,7 @@ And now they were back at the Lobster-guarded gate. The Princess ran to meet the
 “What a time you’ve been,” she said. “Is all well? Have the Narwhals taken up their position?”
 
 ===Chinese===
-"你们去了这么半天。"她说。"一切都好吗？独角鲸进入位置了吗？"
+“你们去了这么半天。”她说。“一切都好吗？独角鲸进入位置了吗？”
 
 ===Original===
 Satisfied on this point, she led the children up a way long and steep to a window in the wall whence they could look down on the ravine and see the advance of the foe. The Narwhals were halted about halfway up the ravine, where it widened to a sort of amphitheater. Here, among the rocks, they lay in ambush, waiting for the advance of the foe.
@@ -4784,7 +4790,7 @@ Satisfied on this point, she led the children up a way long and steep to a windo
 “If it hadn’t been for you, Reuben,” said the Princess, as they leaned their elbows on the broad rocky ledge of the window, “they might easily have stormed the North Tower﻿—we should not have been ready﻿—all our strongest defenses were massed on the south side. It was there they attacked last time, so the history books tell us.”
 
 ===Chinese===
-"要是没有你，鲁本，"公主说——这时他们正把胳膊肘支在窗口宽阔的石沿上——"他们很可能轻而易举就攻陷了北塔——我们会措手不及——我们最坚固的防御都集结在南边。上一回他们就是从那儿进攻的，史书上是这么说的。"
+“要是没有你，鲁本，”公主说——这时他们正把胳膊肘支在窗口宽阔的石沿上——“他们很可能轻而易举就攻陷了北塔——我们会措手不及——我们最坚固的防御都集结在南边。上一回他们就是从那儿进攻的，史书上是这么说的。”
 
 ===Original===
 And now a heavy, thundering sound, faint yet terrible, announced the approach of the enemy﻿—and far away across the sea plain something could be seen moving. A ball of seaweed seemed to drift up the ravine.
@@ -4796,7 +4802,7 @@ And now a heavy, thundering sound, faint yet terrible, announced the approach of
 “A Sea Urchin gone to give the alarm,” said the Princess; “what splendid things Boy Scouts are. We didn’t have them in the last war. My dear father only invented them just before﻿—” She paused and sighed. “Look,” she said.
 
 ===Chinese===
-"是海胆去报警了。"公主说，"童子军真是好东西。上一场战争里我们还没有他们呢。是我亲爱的父亲在开战前不久才把他们创办起来的——"她顿住了，叹了口气。"看。"她说。
+“是海胆去报警了。”公主说，“童子军真是好东西。上一场战争里我们还没有他们呢。是我亲爱的父亲就在那之前不久才把他们创办起来的——”她顿住了，叹了口气。“看。”她说。
 
 ===Original===
 The enemy’s heavy cavalry were moving in a solid mass toward Merland﻿—the great Sea Horses, twenty feet long, and their great riders, who must have been eight or ten feet high, came more and more quickly, heading to the ravine. The riders were the most terrible beings the children had ever seen. Clothed from head to feet in closely fitting scales, with large heads, large ears, large mouths and blunt noses and large, blind-looking eyes, they sat each erect on his armored steed, the long harpoons swaying lightly in their enormous hands.
@@ -4814,13 +4820,13 @@ The Sea Horses quickened their pace﻿—and a noise like a hoarse trumpet rang 
 “They are sounding the charge,” said the Princess; and as she spoke the Under Folk charged at the ravine, in a determined, furious onrush.
 
 ===Chinese===
-"他们在吹冲锋号了。"公主说。话音未落，深渊族已经朝峡谷猛冲过来，那是一股破釜沉舟般的狂暴势头。
+“他们在吹冲锋号了。”公主说。话音未落，深渊族已经朝峡谷猛冲过来，那是一股破釜沉舟般的狂暴势头。
 
 ===Original===
 “Oh, no one can stand up against that﻿—they can’t,” said Cathay, in despair.
 
 ===Chinese===
-"哦，谁也顶不住那样的冲势——顶不住的。"凯西绝望地说。
+“哦，谁也顶不住那样的冲势——顶不住的。”凯西绝望地说。
 
 ===Original===
 From the window they could see right down onto the amphitheater, where the Narwhals were concealed.
@@ -4838,7 +4844,7 @@ On came the Sea Cavalry﻿—so far unresisted﻿—but as they neared the ambus
 “Come away,” said the Princess.
 
 ===Chinese===
-"我们走吧。"公主说。
+“我们走吧。”公主说。
 
 ===Original===
 Already the Sea Horses, urged by the enormous Crabs, were retreating in the wildest disorder, pursued by Narwhals and harassed by Sea Urchins.
@@ -4856,37 +4862,37 @@ The Princess and the children went back to the Lobster sentries.
 “Repulsed,” said the Princess, “with heavy loss”﻿—and the Lobsters cheered.
 
 ===Chinese===
-"击退了，"公主说，"敌人损失惨重。"龙虾们一听，欢呼起来。
+“击退了，”公主说，“敌人损失惨重。”龙虾们一听，欢呼起来。
 
 ===Original===
 “How’s that, Princess?” said a ball of seaweed, uncurling itself at the gate and presenting the familiar features of Reuben.
 
 ===Chinese===
-"战况如何，公主？"一团海草在门口舒展开来，露出鲁本那张熟面孔。
+“战况如何，公主？”一团海草在门口舒展开来，露出鲁本那张熟面孔。
 
 ===Original===
 “How is it?” she said. “It is Victory. And we owe it to you. But you’re wounded?”
 
 ===Chinese===
-"如何？"她说。"是大胜。这全亏了你。可你受伤了？"
+“如何？”她说。“是大胜。这全亏了你。可你受伤了？”
 
 ===Original===
 “Only a scratch,” said Reuben; “harpoon just missed me.”
 
 ===Chinese===
-"就擦破点儿皮。"鲁本说，"鱼叉差一丁点儿就扎着我了。"
+“就擦破点儿皮。”鲁本说，“鱼叉差一丁点儿就扎着我了。”
 
 ===Original===
 “Oh, Reuben, you are a hero,” said Cathay.
 
 ===Chinese===
-"哦，鲁本，你真是个英雄。"凯西说。
+“哦，鲁本，你真是个英雄。”凯西说。
 
 ===Original===
 “Get along, you silly,” he answered gracefully.
 
 ===Chinese===
-"去你的，小傻瓜。"他潇洒地答道。
+“去你的，小傻瓜。”他潇洒地答道。
 
 ## IX The Book People / 九、书里人
 
@@ -5056,7 +5062,7 @@ And outside the noise grew louder and the words more definite.
 “I am Eric, or Little by Little. I *will* come in!”
 
 ===Chinese===
-“我是埃里克，就是那个‘一点又一点’（Eric, or Little by Little）。我*偏要*进去！”
+“我是埃里克，就是那个‘积少成多’（Eric, or Little by Little）。我*偏要*进去！”
 
 ===Original===
 “I am Elsie, or Like a Little Candle. Let me in﻿—let me in!”
@@ -5206,7 +5212,7 @@ Every eye was fixed on the golden door, and then slowly﻿—very slowly, the do
 Then slowly, terribly, without words, the close ranks of the Book People advanced. Mrs. Fairchild, Mrs. Markham, and Mrs. Barbauld led the van. Closely following came the Dragon of Wantley, the Minotaur, and the Little Man that Sintram knew. Then came Mr. Murdstone, neat in a folded white neckcloth, and clothes as black as his whiskers. Miss Murdstone was with him, every bead of her alight with gratified malice. The children found that they knew, without being told, the name of each foe now advancing on them. Paralyzed with terror, they watched the slow and terrible advance. It was not till Eric, or Little by Little, broke the silence with a whoop of joy and rushed upon them that they remembered their own danger, and clutched the waiting Porpoises. Alas! it was too late. Mrs. Markham had turned a frozen glare upon them, Mrs. Fairchild had wagged an admonitory forefinger, wave on wave of sheer stupidity swept over them, and next moment they lost consciousness and sank, each with his faithful Porpoise, into the dreamless sleep of the entirely unintelligent. In vain the main body of the Porpoises hurled themselves against the intruders; their heroism was fruitless. Overwhelmed by the heavy truisms wielded by the enemy, they turned and fled in disorder, and the conquering army entered Merland.
 
 ===Chinese===
-随后，缓慢地、可怕地、一言不发地，书里人的密集队列开动了。费尔柴尔德太太、马卡姆太太和巴鲍德太太（Mrs. Barbauld）打头阵。紧跟在后面的是旺特利之龙、弥诺陶洛斯（the Minotaur）和辛特拉姆（Sintram）认得的那个小人儿。再后面是默德斯通先生，脖颈上端端正正系着叠好的白领巾，衣裳黑得跟他的连鬓胡子一样。默德斯通小姐（Miss Murdstone）随在他身边，浑身每颗珠子都因得逞的恶意而亮闪闪的。孩子们发觉，此刻朝他们逼近的每一个仇敌，他们不用谁说，就认得名字。他们吓瘫了，眼睁睁望着那缓慢而可怕的逼近。直到埃里克——“一点又一点”——一声欢呼划破寂静、朝他们猛扑过来，他们才想起自身的危险，慌忙抓住等候在旁的鼠海豚。唉！太迟了。马卡姆太太朝他们投来一道冷凝的怒视，费尔柴尔德太太摇了摇训诫的食指，一阵又一阵纯粹的愚蠢席卷过他们，下一刻他们便失去了知觉，各自带着自己忠心的鼠海豚，沉入了全然无智者的无梦酣睡。鼠海豚的主力朝入侵者们猛扑过去，却是徒劳；它们的英勇毫无结果。它们被敌人抡起的沉沉的大道理压垮了，转身溃逃，得胜的大军开进了人鱼国。
+随后，缓慢地、可怕地、一言不发地，书里人的密集队列开动了。费尔柴尔德太太、马卡姆太太和巴鲍德太太（Mrs. Barbauld）打头阵。紧跟在后面的是旺特利之龙、弥诺陶洛斯（the Minotaur）和辛特拉姆（Sintram）认得的那个小人儿。再后面是默德斯通先生，脖颈上端端正正系着叠好的白领巾，衣裳黑得跟他的连鬓胡子一样。默德斯通小姐（Miss Murdstone）随在他身边，浑身每颗珠子都因得逞的恶意而亮闪闪的。孩子们发觉，此刻朝他们逼近的每一个仇敌，他们不用谁说，就认得名字。他们吓瘫了，眼睁睁望着那缓慢而可怕的逼近。直到埃里克——“积少成多”——一声欢呼划破寂静、朝他们猛扑过来，他们才想起自身的危险，慌忙抓住等候在旁的鼠海豚。唉！太迟了。马卡姆太太朝他们投来一道冷凝的怒视，费尔柴尔德太太摇了摇训诫的食指，一阵又一阵纯粹的愚蠢席卷过他们，下一刻他们便失去了知觉，各自带着自己忠心的鼠海豚，沉入了全然无智者的无梦酣睡。鼠海豚的主力朝入侵者们猛扑过去，却是徒劳；它们的英勇毫无结果。它们被敌人抡起的沉沉的大道理压垮了，转身溃逃，得胜的大军开进了人鱼国。
 
 ===Original===
 Francis was the first to recover consciousness. The Porpoise to which he had clung was fanning him with its fin, and imploring him, for its sake, to look up, to speak.
@@ -5362,13 +5368,13 @@ You see for yourselves what a splendid company it was that swam to the golden ga
 It was a proud moment for the children when they marched toward the Palace at the head of the band of heroes whom they had pressed into the service of the Merland. Between the clipped seaweed hedges they went, and along the paths paved with pearl and marble, and so, at last, drew near the Palace. They gave the watchword “Glory.”
 
 ===Chinese===
-孩子们领着这支被他们强征来为人鱼国效力的英雄队伍朝王宫进发，那是他们顶风光的一刻。他们走在修剪齐整的海草树篱之间，沿着珍珠和大理石铺就的路，终于来到王宫近前。他们报上口令：“光荣。”
+孩子们领着这支被他们强征来为人鱼国效力的英雄队伍朝王宫进发，那是他们顶风光的一刻。他们走在修剪齐整的海草树篱之间，沿着珍珠和大理石铺就的路，终于来到王宫近前。他们报上口令：“荣耀。”
 
 ===Original===
 “Or Death,” said the sentry. And they passed on to the Queen.
 
 ===Chinese===
-“或者死亡。”哨兵应道。他们便过去见女王。
+“或死亡。”哨兵应道。他们便过去见女王。
 
 ===Original===
 “We’ve brought a reinforcement,” said Francis, who had learned the word from Quentin Durward as they came along. And the Queen gave one look at her reinforcement’s faces and said simply:
@@ -5608,7 +5614,7 @@ But the Princess was not listening; she had enough to do to find cover for her t
 And now the tramp, tramp, tramp of the great army sounded nearer and more near, and through the dimly lighted water the children could see the great Deep Sea People advancing.
 
 ===Chinese===
-这时，那支大军的脚步声——咚，咚，咚——越响越近，透过幽幽发亮的水，孩子们看得见伟大的深渊族开过来了。
+这时，那支大军的脚步声——咚，咚，咚——越响越近，透过幽幽发亮的水，孩子们看得见高大的深渊族开过来了。
 
 ===Original===
 Very terrible they were, big beyond man-size, more stalwart and more finely knit than the Forlorn Hopers who had led the attack so happily and gloriously frustrated by the Crabs, the Narwhals and the Sea Urchins. As the advance guard drew near all the children stared, from their places of concealment, at the faces of these terrible foes of the happy Merland. Very strong the faces were, and, surprisingly, very, very sad. They looked﻿—Francis at least was able to see it﻿—like strong folk suffering proudly an almost intolerable injury﻿—bearing, bravely, an almost intolerable pain.
@@ -5638,7 +5644,7 @@ The pleasant nature of these reflections had kept our four rooted to the spot. I
 The omission was fatal. Even as they stood there rejoicing in their cleverness and boldness and in the helpless anger of the enemy, something thin and string-like spread itself around them﻿—their feet caught in string, their fingers caught in string, string tweaked their ears and flattened their noses﻿—string confined their elbows and confused their legs. The Lobster-guarded doorway seemed farther off﻿—and farther, and farther.﻿ ﻿… They turned their heads; they were following backward, and against their will, a retreating enemy.
 
 ===Chinese===
-这一疏忽是致命的。就在他们站在那儿，为自己的机灵大胆、为敌人那无可奈何的狂怒而得意的时候，一样细细的、绳子似的东西在他们四周张开了——脚被绳缠住，手指被绳缠住，绳子扯他们的耳朵、压扁他们的鼻子——绳子捆住他们的胳膊肘，搅乱他们的两腿。龙虾把守的那道门显得远了——更远了，又更远了…… 他们回过头去；他们正倒退着、身不由己地，跟随着一支后撤的敌军。
+这一疏忽是致命的。就在他们站在那儿，为自己的机灵大胆、为敌人那无可奈何的狂怒而得意的时候，一样细细的、绳子似的东西在他们四周张开了——脚被绳缠住，手指被绳缠住，绳子扯他们的耳朵、压扁他们的鼻子——绳子捆住他们的胳膊肘，搅乱他们的两腿。龙虾把守的那道门显得远了——更远了，又更远了……他们回过头去；他们正倒退着、身不由己地，跟随着一支后撤的敌军。
 
 ===Original===
 “Oh, why didn’t we do what she said?” breathed Cathay. “Something’s happened!”
@@ -5670,25 +5676,25 @@ Those of us who have had the misfortune to be caught in a net in the execution o
 The net was very strong﻿—made of twisted fibrous filaments of seaweed. All efforts to break it were vain, and they had, unfortunately, nothing to cut it with. They had not even their oyster shells, the rough edges of which might have done something to help, or at least would have been useful weapons, and the discomfort of their position was extreme. They were, as Cathay put it, “all mixed up with each other’s arms and legs,” and it was very difficult and painful to sort themselves out without hurting each other.
 
 ===Chinese===
-那张网非常结实——是用搓扭的海草纤维丝编的。想挣破它全是白费力气，不幸的是，他们手头又没有一件能割网的东西。他们连牡蛎壳都没带在身上，那壳上粗粝的边缘本可以帮上点忙，至少也能当件顶用的兵器。他们眼下的处境难受到了极点。用凯西的话说，他们是"胳膊腿儿全缠作了一团"，要想不弄疼彼此就把各自择出来，实在又难又痛。
+那张网非常结实——是用搓扭的海草纤维丝编的。想挣破它全是白费力气，不幸的是，他们手头又没有一件能割网的东西。他们连牡蛎壳都没带在身上，那壳上粗粝的边缘本可以帮上点忙，至少也能当件顶用的兵器。他们眼下的处境难受到了极点。用凯西的话说，他们是“胳膊腿儿全缠作了一团”，要想不弄疼彼此就把各自择出来，实在又难又痛。
 
 ===Original===
 “Let’s do it, one at a time,” said Mavis, after some minutes of severe and unsuccessful struggle. “France first. Get right away, France, and see if you can’t sit down on a piece of the net that isn’t covered with *us*, and then Cathay can try.”
 
 ===Chinese===
-"咱们一个一个来。"梅维斯说。他们已经狠狠挣扎了好几分钟，一无所获。"弗兰先来。使劲挪远些，弗兰，看看你能不能坐到一块没被*咱们*压着的网面上，然后凯西再试。"
+“咱们一个一个来。”梅维斯说。他们已经狠狠挣扎了好几分钟，一无所获。“弗兰先来。使劲挪远些，弗兰，看看你能不能坐到一块没被*咱们*压着的网面上，然后凯西再试。”
 
 ===Original===
 It was excellent advice and when all four had followed it, it was found possible to sit side by side on what may be called the floor of the net, only the squeezing of the net walls tended to jerk one up from one’s place if one wasn’t very careful.
 
 ===Chinese===
-这主意好极了。等四个人都照办之后，果然可以并排坐在那张网堪称"网底"的地方了，只是两侧的网壁不住地往里挤，稍一不留神，就会把人从座位上颠起来。
+这主意好极了。等四个人都照办之后，果然可以并排坐在那张网堪称“网底”的地方了，只是两侧的网壁不住地往里挤，稍一不留神，就会把人从座位上颠起来。
 
 ===Original===
 By the time the rearrangement was complete, and they were free to look about them, the whole aspect of the world had changed. The world, for one thing, was much darker, in itself that is, though the part of it where the children were was much lighter than had been the sea where they were first netted. It was a curious scene﻿—rather like looking down on London at night from the top of St. Paul’s. Some bright things, like trams or omnibuses, were rushing along, and smaller lights, which looked mighty like cabs and carriages, dotted the expanse of blackness till, where they were thick set, the darkness disappeared in a blaze of silvery light.
 
 ===Chinese===
-等这一切重新安顿停当、他们总算能四下打量时，整个世界的面貌已经变了。首先，这世界本身暗多了——虽说孩子们如今所在的这一角，比他们最初落网的那片海亮堂得多。这是一幅奇景——很像从圣保罗大教堂（St. Paul's）顶上俯瞰夜里的伦敦。一些发亮的东西，像电车啦、公共马车啦，匆匆来去；更小的光点，瞧着活脱是些出租马车和四轮马车，星星点点洒满黑沉沉的一大片，它们密的地方，黑暗便消融在一片银辉里。
+等这一切重新安顿停当、他们总算能四下打量时，整个世界的面貌已经变了。首先，这世界本身暗多了——虽说孩子们如今所在的这一角，比他们最初落网的那片海亮堂得多。这是一幅奇景——很像从圣保罗大教堂（St. Paul’s）顶上俯瞰夜里的伦敦。一些发亮的东西，像电车啦、公共马车啦，匆匆来去；更小的光点，瞧着活脱是些出租马车和四轮马车，星星点点洒满黑沉沉的一大片，它们密的地方，黑暗便消融在一片银辉里。
 
 ===Original===
 Other light-bearers had rows of round lights like the portholes of great liners. One came sweeping toward them, and a wild idea came to Cathay that perhaps when ships sink they go on living and moving underwater just as she and the others had done. Perhaps they do. Anyhow, this was not one of them, for, as it came close, it was plainly to be perceived as a vast fish with phosphorescent lights in rows along its gigantic sides. It opened its jaws as it passed, and for an instant everyone shut their eyes and felt that all was over. When the eyes were opened again, the mighty fish was far away. Cathay, however, was discovered to be in tears.
@@ -5700,43 +5706,43 @@ Other light-bearers had rows of round lights like the portholes of great liners.
 “I wish we hadn’t come,” she said; and the others could not but feel that there was something in what she said. They comforted her and themselves as best they could by expressing a curious half-certainty which they had that everything would be all right in the end. As I said before, there are some things so horrible that if you can bring yourself to face them you see at once that they can’t be true. The barest idea of poetic justice﻿—which we all believe in at the bottom of our hearts﻿—made it impossible to think that the children who had nobly (they couldn’t help feeling it *was* noble) defended their friends, the Mer Folk, should have anything really dreadful happen to them in consequence. And when Bernard talked about the fortunes of war he did it in an unconvinced sort of way and Francis told him to shut up.
 
 ===Chinese===
-"我真后悔来了。"她说。其余几个也不由得觉得，她这话有几分道理。他们只好竭力安慰她、也安慰自己，把心里那种说不清道不明的半吊子把握说出口来：到头来一切总会好的。我从前就说过，世上有些事情可怕到这般地步，只要你逼着自己去正面看它一眼，立刻就会看出它不可能是真的。单凭"善有善报"这最起码的公道观念——它在我们每个人心底里都信着——就不可能想象：这几个孩子如此高尚地（他们不由得不觉得那*就是*高尚）卫护了他们的朋友人鱼族，反倒要因此遭上什么真正可怕的大难。伯纳德说起"战争的胜负无常"时，语气里连自己也不大信，弗朗西斯索性叫他闭嘴。
+“我真后悔来了。”她说。其余几个也不由得觉得，她这话有几分道理。他们只好竭力安慰她、也安慰自己，把心里那种说不清道不明的半吊子把握说出口来：到头来一切总会好的。我从前就说过，世上有些事情可怕到这般地步，只要你逼着自己去正面看它一眼，立刻就会看出它不可能是真的。单凭“善有善报”这最起码的公道观念——它在我们每个人心底里都信着——就不可能想象：这几个孩子如此高尚地（他们不由得不觉得那*就是*高尚）卫护了他们的朋友人鱼族，反倒要因此遭上什么真正可怕的大难。伯纳德说起“战争的胜负无常”时，语气里连自己也不大信，弗朗西斯索性叫他闭嘴。
 
 ===Original===
 “But what are we to do,” sniffed Cathay for the twentieth time, and all the while the Infantryman was going steadily on, dragging the wretched netful after him.
 
 ===Chinese===
-"可咱们到底怎么办呢？"凯西抽抽搭搭地问——这已经是第二十遍了。而那名步兵照旧不紧不慢地一路前进，身后拖着满满一网的倒霉蛋。
+“可咱们到底怎么办呢？”凯西抽抽搭搭地问——这已经是第二十遍了。而那名步兵照旧不紧不慢地一路前进，身后拖着满满一网的倒霉蛋。
 
 ===Original===
 “Press our pearl buttons,” suggested Francis hopefully. “Then we shall be invisible and unfeelable and we can escape.” He fumbled with the round marble-like pearl.
 
 ===Chinese===
-"按咱们的珍珠纽扣呀。"弗朗西斯满怀希望地出主意，"那样咱们就隐了身，又叫人摸不着、碰不上，就能逃出去了。"他摸弄着那颗弹珠似的圆珍珠。
+“按咱们的珍珠纽扣呀。”弗朗西斯满怀希望地出主意，“那样咱们就隐了身，又叫人摸不着、碰不上，就能逃出去了。”他摸弄着那颗弹珠似的圆珍珠。
 
 ===Original===
 “No, no,” said Bernard, catching at his hand, “don’t you see? If we do, we may never get out of the net. If they can’t see us or feel us they’ll think the net’s empty, and perhaps hang it up on a hook or put it away in a box.”
 
 ===Chinese===
-"不，不行。"伯纳德一把抓住他的手，"你还不明白？咱们要是隐了身，只怕就永远出不了这张网了。他们瞧不见咱们、摸不着咱们，只当网是空的，说不定就把它往钩子上一挂，或者收进哪口箱子里去。"
+“不，不行。”伯纳德一把抓住他的手，“你还不明白？咱们要是隐了身，只怕就永远出不了这张网了。他们瞧不见咱们、摸不着咱们，只当网是空的，说不定就把它往钩子上一挂，或者收进哪口箱子里去。”
 
 ===Original===
 “And forget it while years roll by. *I* see,” said Cathay.
 
 ===Chinese===
-"然后一忘就是一年又一年。*我*明白了。"凯西说。
+“然后一忘就是一年又一年。*我*明白了。”凯西说。
 
 ===Original===
 “But we can undo them the minute we’re there. Can’t we?” said Mavis.
 
 ===Chinese===
-"可咱们一到那儿，马上就能把纽扣解开呀。不是吗？"梅维斯说。
+“可咱们一到那儿，马上就能把纽扣解开呀。不是吗？”梅维斯说。
 
 ===Original===
 “Yes, of course,” said Bernard; but as a matter of fact they couldn’t.
 
 ===Chinese===
-"对，那当然。"伯纳德说。可事实上，他们解不开。
+“对，那当然。”伯纳德说。可事实上，他们解不开。
 
 ===Original===
 At last the Infantryman, after threading his way through streets of enormous rocky palaces, passed through a colossal arch, and so into a hall as big as St. Paul’s and Westminster Abbey into one.
@@ -5748,19 +5754,19 @@ At last the Infantryman, after threading his way through streets of enormous roc
 A crowd of Under Folk, who were seated on stone benches around rude tables, eating strange luminous food, rose up, and cried, “What news?”
 
 ===Chinese===
-一群深渊族围坐在石凳上，守着粗陋的桌子吃些发着亮光的怪食物，这时纷纷起身喊道："有什么新闻？"
+一群深渊族围坐在石凳上，守着粗陋的桌子吃些发着亮光的怪食物，这时纷纷起身喊道：“有什么新闻？”
 
 ===Original===
 “Four prisoners,” said the Infantryman.
 
 ===Chinese===
-"四个俘虏。"步兵说。
+“四个俘虏。”步兵说。
 
 ===Original===
 “Upper Folk,” the Colonel said; “and my orders are to deliver them to the Queen herself.”
 
 ===Chinese===
-"上界族。"上校说，"我奉的命令，是要把他们亲自呈交女王本人。"
+“上界族。”上校说，“我奉的命令，是要把他们亲自呈交女王本人。”
 
 ===Original===
 He passed to the end of the hall and up a long wide flight of steps made of something so green and clear that it was plainly either glass or emerald, and I don’t think it could have been glass, because how could they have made glass in the sea? There were lights below it which shone through the green transparency so clear and lovely that Francis said dreamily﻿—
@@ -5778,13 +5784,13 @@ He passed to the end of the hall and up a long wide flight of steps made of some
  Under the glassie, cool, translucent wave﻿—’ ”
 
 ===Chinese===
->"'美丽的萨布丽娜，
+>“‘美丽的萨布丽娜，
  
 
  请听，就在你端坐之处，
  
 
- 在玻璃般清凉澄澈的水波底下——'"
+ 在玻璃般清凉澄澈的水波底下——’”
 
 ===Original===
 and quite suddenly there was much less room in the net, and they were being embraced all at once and with tears of relief and joy by the Princess Freia﻿—their own Mer Princess.
@@ -5796,37 +5802,37 @@ and quite suddenly there was much less room in the net, and they were being embr
 “Oh, I *didn’t* mean to﻿—Princess dear, I *didn’t*,” said Francis. “It was the emerald steps made me think of translucent.”
 
 ===Chinese===
-"哦，我不是故意的——亲爱的公主，我*不是*故意的。"弗朗西斯说，"是那绿宝石台阶害我想起了'澄澈'两个字。"
+“哦，我不是故意的——亲爱的公主，我*不是*故意的。”弗朗西斯说，“是那绿宝石台阶害我想起了‘澄澈’两个字。”
 
 ===Original===
 “So they are,” she said, “but oh, if you knew what I’ve felt﻿—you, our guests, our knights-errant, our noble defenders﻿—to be prisoners and all of us safe. I did so hope you’d call me. And I’m so proud that you didn’t﻿—that you were brave enough not to call for me until you did it by accident.”
 
 ===Chinese===
-"可不是嘛。"她说，"可是唉，你们哪里知道我心里是什么滋味——你们，我们的贵客，我们的游侠骑士，我们高尚的卫护者——竟成了俘虏，而我们大家倒个个平安。我一心盼着你们召唤我；可你们竟然没有——你们竟有那么大的勇气，硬是忍着不叫我来，直到无意之间才把那句话念了出来——这又让我多么骄傲。"
+“可不是嘛。”她说，“可是唉，你们哪里知道我心里是什么滋味——你们，我们的贵客，我们的游侠骑士，我们高尚的卫护者——竟成了俘虏，而我们大家倒个个平安。我一心盼着你们召唤我；可你们竟然没有——你们竟有那么大的勇气，硬是忍着不叫我来，直到无意之间才把那句话念了出来——这又让我多么骄傲。”
 
 ===Original===
 “We never thought of doing it,” said Mavis candidly, “but I hope we shouldn’t have, if we *had* thought of it.”
 
 ===Chinese===
-"我们压根儿没想到要那么做。"梅维斯坦白说，"不过就算*想到*了，我也希望我们不至于真那么干。"
+“我们压根儿没想到要那么做。”梅维斯坦白说，“不过就算*想到*了，我也希望我们不至于真那么干。”
 
 ===Original===
 “Why haven’t you pressed your pearl buttons?” she asked, and they told her why.
 
 ===Chinese===
-"你们怎么不按珍珠纽扣？"她问。他们把缘故讲给她听。
+“你们怎么不按珍珠纽扣？”她问。他们把缘故讲给她听。
 
 ===Original===
 “Wise children,” she said, “but at any rate we must all use the charm that prevents our losing our memories.”
 
 ===Chinese===
-"聪明的孩子。"她说，"不过不管怎样，咱们都得把防失忆的解药用上。"
+“聪明的孩子。”她说，“不过不管怎样，咱们都得把防失忆的解药用上。”
 
 ===Original===
 “I shan’t use mine,” said Cathay. “I don’t want to remember. If I didn’t remember I should forget to be frightened. Do please let me forget to remember.” She clung pleadingly to the Princess, who whispered to Mavis, “Perhaps it would be best,” and they let Cathay have her way.
 
 ===Chinese===
-"我不用我的。"凯西说，"我不想记住。我要是不记得了，就会忘了害怕。求求你们，就让我把'要记住'这回事忘掉吧。"她缠着公主苦苦央求，公主悄悄对梅维斯说："也许这样最好。"于是他们依了凯西。
+“我不用我的。”凯西说，“我不想记住。我要是不记得了，就会忘了害怕。求求你们，就让我把‘要记住’这回事忘掉吧。”她缠着公主苦苦央求，公主悄悄对梅维斯说：“也许这样最好。”于是他们依了凯西。
 
 ===Original===
 The others had only just time to swallow their charms before the Infantryman threw the net onto a great table, which seemed to be cut out of one vast diamond, and fell on his face on the ground. It was his way of saluting his sovereign.
@@ -5838,25 +5844,25 @@ The others had only just time to swallow their charms before the Infantryman thr
 “Prisoners, your Majesty,” he said when he had got up again. “Four of the young of the Upper Folk﻿—” and he turned to the net as he spoke, and stopped short﻿—“there’s someone else,” he said in an altered voice, “someone as wasn’t there when we started, I’ll swear.”
 
 ===Chinese===
-"陛下，俘虏押到。"他爬起来后说，"四名上界族的小孩儿——"他一边说一边转向网，猛地顿住了——"这里头多出一位，"他换了副声调说，"出发的时候明明没有这位，我可以起誓。"
+“陛下，俘虏押到。”他爬起来后说，“四名上界族的小孩儿——”他一边说一边转向网，猛地顿住了——“这里头多出一位，”他换了副声调说，“出发的时候明明没有这位，我可以起誓。”
 
 ===Original===
 “Open the net,” said a strong, sweet voice, “and bid the prisoners stand up that I may look upon them.”
 
 ===Chinese===
-"把网打开。"一个有力而甜美的声音说，"叫俘虏们站起来，好让我看看他们。"
+“把网打开。”一个有力而甜美的声音说，“叫俘虏们站起来，好让我看看他们。”
 
 ===Original===
 “They might escape, my love,” said another voice anxiously, “or perhaps they bite.”
 
 ===Chinese===
-"他们兴许会逃走，亲爱的。"另一个声音焦急地说，"没准儿还会咬人呢。"
+“他们兴许会逃走，亲爱的。”另一个声音焦急地说，“没准儿还会咬人呢。”
 
 ===Original===
 “Submersia,” said the first voice, “do you and four of my women stand ready. Take the prisoners one by one. Seize each a prisoner and hold them, awaiting my royal pleasure.”
 
 ===Chinese===
-"萨布默西娅（Submersia），"头一个声音说，"你带上我的四名女官，各就各位，把俘虏一个一个提出来。你们一人擒住一个，牢牢握定，听候我的旨意发落。"
+“萨布默西娅（Submersia），”头一个声音说，“你带上我的四名女官，各就各位，把俘虏一个一个提出来。你们一人擒住一个，牢牢握定，听候我的旨意发落。”
 
 ===Original===
 The net was opened and large and strong hands took Bernard, who was nearest the mouth of the net back, and held him gently but with extreme firmness in an upright position on the table. None of them could stand because of their tails.
@@ -5880,13 +5886,13 @@ And with a dreadful unanimity the five acted; with one dexterous movement they t
 “What funny little things,” said the King, not unkindly.
 
 ===Chinese===
-"多有趣的小东西。"国王说，口气并不刻薄。
+“多有趣的小东西。”国王说，口气并不刻薄。
 
 ===Original===
 “Hush,” said the Queen, “perhaps they can understand what you say﻿—and at any rate that Mer-girl can.”
 
 ===Chinese===
-"嘘。"女王说，"没准儿他们听得懂你的话——反正那条人鱼姑娘一定听得懂。"
+“嘘。”女王说，“没准儿他们听得懂你的话——反正那条人鱼姑娘一定听得懂。”
 
 ===Original===
 The children were furious to hear their Princess so disrespectfully spoken of. But she herself remained beautifully calm.
@@ -5898,73 +5904,73 @@ The children were furious to hear their Princess so disrespectfully spoken of. B
 “Now,” said the Queen, “before we destroy your memories, will you answer questions?”
 
 ===Chinese===
-"那么，"女王说，"在抹掉你们的记忆之前，肯不肯回答几个问题？"
+“那么，”女王说，“在抹掉你们的记忆之前，肯不肯回答几个问题？”
 
 ===Original===
 “Some questions, yes﻿—others, no,” said the Princess.
 
 ===Chinese===
-"有的问题肯——有的不肯。"公主说。
+“有的问题肯——有的不肯。”公主说。
 
 ===Original===
 “Are these human children?”
 
 ===Chinese===
-"这些是人类的孩子吗？"
+“这些是人类的孩子吗？”
 
 ===Original===
 “Yes.”
 
 ===Chinese===
-"是。"
+“是。”
 
 ===Original===
 “How do they come under the sea?”
 
 ===Chinese===
-"他们怎么到海底下来的？"
+“他们怎么到海底下来的？”
 
 ===Original===
 “Mer-magic. You wouldn’t understand,” said the Princess haughtily.
 
 ===Chinese===
-"人鱼的魔法。说了你们也不懂。"公主傲然道。
+“人鱼的魔法。说了你们也不懂。”公主傲然道。
 
 ===Original===
 “Were they fighting against us?”
 
 ===Chinese===
-"他们同我们作过战吗？"
+“他们同我们作过战吗？”
 
 ===Original===
 “Yes,” cried Bernard and Mavis before the Princess answered.
 
 ===Chinese===
-"作过！"不等公主开口，伯纳德和梅维斯就喊了出来。
+“作过！”不等公主开口，伯纳德和梅维斯就喊了出来。
 
 ===Original===
 “And lucky to do it,” Francis added.
 
 ===Chinese===
-"而且能打这一仗还是我们的运气。"弗朗西斯补了一句。
+“而且能打这一仗还是我们的运气。”弗朗西斯补了一句。
 
 ===Original===
 “If you will tell us the fighting strength of the Merlanders, your tails and coats shall be restored to you and you shall go free. Will you tell?”
 
 ===Chinese===
-"你们要是肯把人鱼族的兵力说出来，就把鱼尾和甲衣都还给你们，放你们自由。说不说？"
+“你们要是肯把人鱼族的兵力说出来，就把鱼尾和甲衣都还给你们，放你们自由。说不说？”
 
 ===Original===
 “Is it likely?” the Princess answered. “I am a Mer-woman, and a Princess of the Royal House. Such do not betray their country.”
 
 ===Chinese===
-"你觉得像吗？"公主答道，"我是个人鱼，又是王室的公主。这样的人，是不会背叛自己的国家的。"
+“你觉得像吗？”公主答道，“我是个人鱼，又是王室的公主。这样的人，是不会背叛自己的国家的。”
 
 ===Original===
 “No, I suppose not,” said the Queen. And she paused a moment before she said, “Administer the cup of forgetfulness.”
 
 ===Chinese===
-"是啊，想来是不会。"女王说。她顿了片刻，才道："把遗忘之杯端上来。"
+“是啊，想来是不会。”女王说。她顿了片刻，才道：“把遗忘之杯端上来。”
 
 ===Original===
 The cup of forgetfulness was exceedingly pleasant. It tasted of toffee and coconuts, and pineapple ices, and plum cake, and roast chicken, with a faint underflavor of lavender, rose leaves and the very best eau de cologne.
@@ -5994,7 +6000,7 @@ Mavis had her arm protectingly around Kathleen, and the moment the draught had b
 Now, it had been agreed, while still the captives were in the net, that all of them should pretend that the cup of oblivion had taken effect, that they should just keep still and say nothing and look as stupid as they could. But this coldness of her dear Cathay’s was more than Mavis could bear, and no one had counted on it. So when Cathay looked at Mavis as at a stranger whom she rather disliked, and drew away from her arm, Mavis could not bear it, and cried out in heart-piercing tones, “Oh, Cathay, darling, what is it? What’s the matter?” before the Princess or the boys could stop her. And to make matters worse, both boys said in a very loud, plain whisper, “Shut up, Mavis,” and only the Princess kept enough presence of mind to go on saying nothing.
 
 ===Chinese===
-原来，还在网里当俘虏的时候，他们就讲定了：人人都装出遗忘杯已经见效的样子，只消一动不动、一言不发，尽量摆出一副呆相。可是亲爱的小凯西这般冷淡，实在超出了梅维斯的承受，这是谁也没料到的。于是当凯西望着梅维斯，像望一个她相当厌恶的陌生人，又从她臂弯里挣开时，梅维斯再也忍不住，没等公主或两个男孩拦住，便发出一声撕心裂肺的呼喊："哦，凯西，亲爱的，你怎么了？出什么事了？"更糟的是，两个男孩都用又响又明白的耳语说："闭嘴，梅维斯。"只有公主还镇定自若，继续一言不发。
+原来，还在网里当俘虏的时候，他们就讲定了：人人都装出遗忘杯已经见效的样子，只消一动不动、一言不发，尽量摆出一副呆相。可是亲爱的小凯西这般冷淡，实在超出了梅维斯的承受，这是谁也没料到的。于是当凯西望着梅维斯，像望一个她相当厌恶的陌生人，又从她臂弯里挣开时，梅维斯再也忍不住，没等公主或两个男孩拦住，便发出一声撕心裂肺的呼喊：“哦，凯西，亲爱的，你怎么了？出什么事了？”更糟的是，两个男孩都用又响又明白的耳语说：“闭嘴，梅维斯。”只有公主还镇定自若，继续一言不发。
 
 ===Original===
 Cathay turned and looked at her sister.
@@ -6006,7 +6012,7 @@ Cathay turned and looked at her sister.
 “Cathay, darling,” Mavis said again, and stopped, for no one could go on saying “darling” to anyone who looked at you as Cathay was looking.
 
 ===Chinese===
-"凯西，亲爱的。"梅维斯又叫了一声，就打住了。任谁也没法对着一个用凯西此刻这种眼神望着你的人，再说下去一声"亲爱的"。
+“凯西，亲爱的。”梅维斯又叫了一声，就打住了。任谁也没法对着一个用凯西此刻这种眼神望着你的人，再说下去一声“亲爱的”。
 
 ===Original===
 She turned her eyes away as Cathay looked toward the Queen﻿—looked, and went, to lean against the royal knee as though it had been her mother’s.
@@ -6018,19 +6024,19 @@ She turned her eyes away as Cathay looked toward the Queen﻿—looked, and went
 “Dear little thing,” said the Queen; “see, it’s quite tame. I shall keep it for a pet. Nice little pet then!”
 
 ===Chinese===
-"亲爱的小东西。"女王说，"瞧，它已经很驯服了。我要把它留下当宠物。乖乖的小宠物哟！"
+“亲爱的小东西。”女王说，“瞧，它已经很驯服了。我要把它留下当宠物。乖乖的小宠物哟！”
 
 ===Original===
 “You shan’t keep her,” cried Mavis, but again the Princess hushed her, and the Queen treated her cry with contemptuous indifference. Cathay snuggled against her new mistress.
 
 ===Chinese===
-"你们不许把她留下！"梅维斯喊道。可公主又一次让她噤声，女王对这声喊叫报以不屑一顾的淡漠。凯西紧紧偎进了新主人的怀抱。
+“你们不许把她留下！”梅维斯喊道。可公主又一次让她噤声，女王对这声喊叫报以不屑一顾的淡漠。凯西紧紧偎进了新主人的怀抱。
 
 ===Original===
 “As for the rest of you,” said the Queen, “it is evident from your manner that the draught of oblivion has not yet taken effect on you. So it is impossible for me to make presents of you to those prominent members of the nobility, who are wanting pets, as I should otherwise have done. We will try another draught tomorrow. In the meantime﻿ ﻿… the fetters, Jailer.”
 
 ===Chinese===
-"至于你们其余几个，"女王说，"看你们这副样子就明白，遗忘之饮在你们身上还没见效。这么着，我就没法把你们当礼物，送给那些正缺宠物的显赫贵族了——不然我原是要这么办的。明天再换一副药试试。眼下嘛……上镣铐，狱卒。"
+“至于你们其余几个，”女王说，“看你们这副样子就明白，遗忘之饮在你们身上还没见效。这么着，我就没法把你们当礼物，送给那些正缺宠物的显赫贵族了——不然我原是要这么办的。明天再换一副药试试。眼下嘛……上镣铐，狱卒。”
 
 ===Original===
 A tall sour-looking Under-man stepped forward. Hanging over his arm were scaly tails, which at first sight of the children’s hearts leaped, for they hoped they were their own. But no sooner were the tails fitted on than they knew the bitter truth.
@@ -6042,25 +6048,25 @@ A tall sour-looking Under-man stepped forward. Hanging over his arm were scaly t
 “Yes,” said the Queen, “they are false tails. You will not be able to take them off, and you can neither swim nor walk with them. You can, however, move along quite comfortably on the floor of the ocean. What’s the matter?” she asked the Jailer.
 
 ===Chinese===
-"不错。"女王说，"这是假尾巴。你们自己脱不下来，戴着它又游不得、走不得。不过在海底的地面上蹭着走动，倒是相当自在的。怎么回事？"她问狱卒。
+“不错。”女王说，“这是假尾巴。你们自己脱不下来，戴着它又游不得、走不得。不过在海底的地面上蹭着走动，倒是相当自在的。怎么回事？”她问狱卒。
 
 ===Original===
 “None of the tails will fit this prisoner, your Majesty,” said the Jailer.
 
 ===Chinese===
-"回陛下，这些尾巴一条也扣不到这位俘虏身上。"狱卒说。
+“回陛下，这些尾巴一条也扣不到这位俘虏身上。”狱卒说。
 
 ===Original===
 “I am a Princess of the reigning Mer House,” said Freia, “and your false, degrading tails cannot cling to me.”
 
 ===Chinese===
-"我是当朝人鱼王室的公主。"弗蕾亚说，"你们那虚假而侮辱人的尾巴，休想沾上我的身。"
+“我是当朝人鱼王室的公主。”弗蕾亚说，“你们那虚假而侮辱人的尾巴，休想沾上我的身。”
 
 ===Original===
 “Oh, put them all in the lockup,” said the King, “as sullen a lot of prisoners as ever I saw﻿—what?”
 
 ===Chinese===
-"哦，把他们统统关进拘留所吧。"国王说，"这么一帮子闷葫芦俘虏，我生平还是头一回见——嗯？"
+“哦，把他们统统关进拘留所吧。”国王说，“这么一帮子闷葫芦俘虏，我生平还是头一回见——嗯？”
 
 ===Original===
 The lockup was a great building, broader at the top than at the bottom, which seemed to be balanced on the sea floor, but really it was propped up at both ends with great chunks of rock. The prisoners were taken there in the net, and being dragged along in nets is so confusing, that it was not till the Jailer had left them that they discovered that the prison was really a ship﻿—an enormous ship﻿—which lay there, perfect in every detail as on the day when it first left dock. The water did not seem to have spoiled it at all. They were imprisoned in the saloon, and, worn out with the varied emotions of the day, they lay down on the comfortable red velvet cushions and went to sleep. Even Mavis felt that Kathleen had found a friend in the Queen, and was in no danger.
@@ -6078,7 +6084,7 @@ The Princess was the last to close her eyes. She looked long at the sleeping chi
 “Oh, *why* don’t they think of it?” she said, “and why mustn’t I tell them?”
 
 ===Chinese===
-"哦，他们*为什么*就想不到呢？"她说，"我又为什么偏偏不能告诉他们？"
+“哦，他们*为什么*就想不到呢？”她说，“我又为什么偏偏不能告诉他们？”
 
 ===Original===
 There was no answer to either question, and presently she too slept.
@@ -6090,7 +6096,7 @@ There was no answer to either question, and presently she too slept.
 I must own that I share the Princess’s wonder that the children did not spend the night in saying “Sabrina fair” over and over again. Because of course each invocation would have been answered by an inhabitant of Merland, and thus a small army could easily have been collected, the Jailer overpowered and a rush made for freedom.
 
 ===Chinese===
-我必须承认，孩子们竟没有整夜翻来覆去地念"美丽的萨布丽娜"，这一点我跟公主一样纳闷。因为每念一遍，当然就会有一位人鱼国的居民应召而来，这样轻而易举就能聚起一支小小队伍，制服狱卒，一冲而出奔向自由。
+我必须承认，孩子们竟没有整夜翻来覆去地念“美丽的萨布丽娜”，这一点我跟公主一样纳闷。因为每念一遍，当然就会有一位人鱼国的居民应召而来，这样轻而易举就能聚起一支小小队伍，制服狱卒，一冲而出奔向自由。
 
 ===Original===
 I wish I had time to tell you all that happened to Kathleen, because the daily life of a pampered lap-child to a reigning Queen is one that you would find most interesting to read about. As interesting as your Rover or Binkie would find it to read﻿—if he could read﻿—about the life of one of Queen Alexandra’s Japanese Spaniels. But time is getting on, and I must make a long story short. And anyhow you can never tell all about everything, can you?
@@ -6108,115 +6114,115 @@ The next day the Jailers brought food to the prison, as well as a second draught
 “I say,” he said.
 
 ===Chinese===
-"喂，我说。"他开了口。
+“喂，我说。”他开了口。
 
 ===Original===
 “What do you say?” the Under-lad asked.
 
 ===Chinese===
-"你说什么呀？"那深渊族少年问。
+“你说什么呀？”那深渊族少年问。
 
 ===Original===
 “Are you forbidden to talk to us?”
 
 ===Chinese===
-"他们不许你跟我们说话吗？"
+“他们不许你跟我们说话吗？”
 
 ===Original===
 “No.”
 
 ===Chinese===
-"没有的事。"
+“没有的事。”
 
 ===Original===
 “Then do tell us what they will do with us.”
 
 ===Chinese===
-"那就快给我们说说，他们要拿我们怎么办。"
+“那就快给我们说说，他们要拿我们怎么办。”
 
 ===Original===
 “I do not know. But we shall have to know before long. The prisons are filling up quickly﻿—they will soon be quite full. Then we shall have to let some of you out on what is called ticket-of-leave﻿—that means with your artificial tails on, which prevent you getting away, even if the oblivion-cup doesn’t take effect.”
 
 ===Chinese===
-"我不知道。不过要不了多久，我们总得知道。监狱正飞快地住满——很快就要全满了。到那时，我们就只好放你们一些人出去，行话叫'假释'——就是说，给你们戴上人造的假尾巴，叫你们逃不走，哪怕遗忘杯不灵也一样。"
+“我不知道。不过要不了多久，我们总得知道。监狱正飞快地住满——很快就要全满了。到那时，我们就只好放你们一些人出去，行话叫‘假释’——就是说，给你们戴上人造的假尾巴，叫你们逃不走，哪怕遗忘杯不灵也一样。”
 
 ===Original===
 “I say,” it was Bernard’s turn to ask.
 
 ===Chinese===
-"喂，我说。"这回轮到伯纳德问了。
+“喂，我说。”这回轮到伯纳德问了。
 
 ===Original===
 “What do you say?”
 
 ===Chinese===
-"你说什么？"
+“你说什么？”
 
 ===Original===
 “Why don’t the King and Queen go and fight, like the Mer Royal Family do?”
 
 ===Chinese===
-"国王和王后怎么不亲自上阵打仗，像人鱼王室那样？"
+“国王和王后怎么不亲自上阵打仗，像人鱼王室那样？”
 
 ===Original===
 “Against the law,” said the Under-lad. “We took a King prisoner once, and our people were afraid our King and Queen might be taken, so they made that rule.”
 
 ===Chinese===
-"法律不容许。"深渊族少年说，"我们从前俘虏过一位国王，我们的百姓生怕自己的国王和王后也被人掳去，就立下了那条规矩。"
+“法律不容许。”深渊族少年说，“我们从前俘虏过一位国王，我们的百姓生怕自己的国王和王后也被人掳去，就立下了那条规矩。”
 
 ===Original===
 “What did you do with him﻿—the prisoner King?” the Princess asked.
 
 ===Chinese===
-"你们把他怎么处置了——那位被俘的国王？"公主问。
+“你们把他怎么处置了——那位被俘的国王？”公主问。
 
 ===Original===
 “Put him in an Iswater,” said the lad, “a piece of water entirely surrounded by land.”
 
 ===Chinese===
-"把他关进了一座'水岛'（Iswater），"少年说，"就是一片四面八方全叫陆地围住的水。"
+“把他关进了一座‘水岛’（Iswater），”少年说，“就是一片四面八方全叫陆地围住的水。”
 
 ===Original===
 “I should like to see him,” said the Princess.
 
 ===Chinese===
-"我倒想去见见他。"公主说。
+“我倒想去见见他。”公主说。
 
 ===Original===
 “Nothing easier,” said the Under-lad, “as soon as you get your tickets-of-leaves. It’s a good long passage to the lake﻿—nearly all water, of course, but lots of our young people go there three times a week. Of course, he can’t be a King anymore now﻿—but they made him Professor of Conchology.”
 
 ===Chinese===
-"再容易不过了。"深渊族少年说，"等你们一领到假释票就行。到那片湖去，路途可着实不近——当然，一路几乎全是水——可我们好多年轻人一星期还要去上三趟呢。他如今当然当不成国王了——不过他们让他当了贝类学教授。"
+“再容易不过了。”深渊族少年说，“等你们一领到假释票就行。到那片湖去，路途可着实不近——当然，一路几乎全是水——可我们好多年轻人一星期还要去上三趟呢。他如今当然当不成国王了——不过他们让他当了贝类学教授。”
 
 ===Original===
 “And has he forgotten he was a *King*?” asked the Princess.
 
 ===Chinese===
-"那他把自己当过*国王*的事也忘了么？"公主问。
+“那他把自己当过*国王*的事也忘了么？”公主问。
 
 ===Original===
 “Of course: but he was so learned the oblivion-cup wasn’t deep enough to make him forget everything: that’s why he’s a Professor.”
 
 ===Chinese===
-"当然忘了。可他学问太大，遗忘杯不够深，淹不没他一肚子的学问：所以才当上了教授。"
+“当然忘了。可他学问太大，遗忘杯不够深，淹不没他一肚子的学问：所以才当上了教授。”
 
 ===Original===
 “What was he King of?” the Princess asked anxiously.
 
 ===Chinese===
-"他从前是哪一国的国王？"公主焦急地问。
+“他从前是哪一国的国王？”公主焦急地问。
 
 ===Original===
 “He was King of the Barbarians,” said the Jailer’s son﻿—and the Princess sighed.
 
 ===Chinese===
-"他是野蛮人的国王。"狱卒的儿子说。公主叹了口气。
+“他是野蛮人的国王。”狱卒的儿子说。公主叹了口气。
 
 ===Original===
 “I thought it might have been my father,” she said, “he was lost at sea, you know.”
 
 ===Chinese===
-"我还当有可能是我的父王呢。"她说，"要知道，他是在海上失踪的。"
+“我还当有可能是我的父王呢。”她说，“要知道，他是在海上失踪的。”
 
 ===Original===
 The Under-lad nodded sympathetically and went away.
@@ -6228,49 +6234,49 @@ The Under-lad nodded sympathetically and went away.
 “He doesn’t seem such a bad sort,” said Mavis.
 
 ===Chinese===
-"他瞧着不像个坏家伙。"梅维斯说。
+“他瞧着不像个坏家伙。”梅维斯说。
 
 ===Original===
 “No,” said the Princess, “I can’t understand it. I thought all the Under Folk were terrible fierce creatures, cruel and implacable.”
 
 ===Chinese===
-"是啊。"公主说，"这我就不懂了。我原以为深渊族个个都是凶得可怕的生灵，残忍成性，仇怨不解。"
+“是啊。”公主说，“这我就不懂了。我原以为深渊族个个都是凶得可怕的生灵，残忍成性，仇怨不解。”
 
 ===Original===
 “And they don’t seem so very different from us﻿—except to look at,” said Bernard.
 
 ===Chinese===
-"再说他们瞧着跟我们也差不到哪儿去——除了那副长相。"伯纳德说。
+“再说他们瞧着跟我们也差不到哪儿去——除了那副长相。”伯纳德说。
 
 ===Original===
 “I wonder,” said Mavis, “what the war began about?”
 
 ===Chinese===
-"我倒纳闷，"梅维斯说，"这仗当初是为了什么打起来的？"
+“我倒纳闷，”梅维斯说，“这仗当初是为了什么打起来的？”
 
 ===Original===
 “Oh﻿—we’ve always been enemies,” said the Princess, carelessly.
 
 ===Chinese===
-"哦——我们从来就是仇敌呗。"公主满不在乎地说。
+“哦——我们从来就是仇敌呗。”公主满不在乎地说。
 
 ===Original===
 “Yes﻿—but how did you begin being enemies?”
 
 ===Chinese===
-"是——可你们当初是怎么结上仇的呢？"
+“是——可你们当初是怎么结上仇的呢？”
 
 ===Original===
 “Oh, that,” said the Princess, “is lost in the mists of antiquity, before the dawn of history and all that.”
 
 ===Chinese===
-"哦，那个呀，"公主说，"早就湮没在上古的迷雾里了，在历史破晓以前，诸如此类。"
+“哦，那个呀，”公主说，“早就湮没在上古的迷雾里了，在历史破晓以前，诸如此类。”
 
 ===Original===
 “Oh,” said Mavis.
 
 ===Chinese===
-"哦。"梅维斯说。
+“哦。”梅维斯说。
 
 ===Original===
 But when Ulfin came with the next meal﻿—did I tell you that the Jailer’s son’s name was Ulfin?﻿—Mavis asked him the same question.
@@ -6282,7 +6288,7 @@ But when Ulfin came with the next meal﻿—did I tell you that the Jailer’s s
 “I don’t know﻿—little land-lady,” said Ulfin, “but I will find out﻿—my uncle is the Keeper of the National Archives, graven on tables of stone, so many that no one can count them, but there are smaller tables telling what is on the big ones﻿—” he hesitated. “If I could get leave to show you the Hall of the Archives, would you promise not to try to escape?”
 
 ===Chinese===
-"我不知道——小陆上娘子。"乌尔芬说，"可我会去查个明白——我伯父是国家档案馆总管，档案全镌刻在石板上，多得谁也数不清，另有小些的石板，注明大石板上刻的是什么——"他迟疑了一下。"要是我能求得准许，带你们去档案馆大厅看看，你们能保证不设法逃跑吗？"
+“我不知道——小陆上娘子。”乌尔芬说，“可我会去查个明白——我伯父是国家档案馆总管，档案全镌刻在石板上，多得谁也数不清，另有小些的石板，注明大石板上刻的是什么——”他迟疑了一下。“要是我能求得准许，带你们去档案馆大厅看看，你们能保证不设法逃跑吗？”
 
 ===Original===
 They had now been shut up for two days and would have promised anything in reason.
@@ -6294,43 +6300,43 @@ They had now been shut up for two days and would have promised anything in reaso
 “You see, the prisons are quite full now,” he said, “and I don’t see why you shouldn’t be the first to get your leaves-tickets. I’ll ask my father.”
 
 ===Chinese===
-"你们瞧，监狱如今已经全满了。"他说，"我看不出你们有什么理由不当头一批领到树叶假释票的。我去问问父亲。"
+“你们瞧，监狱如今已经全满了。”他说，“我看不出你们有什么理由不当头一批领到树叶假释票的。我去问问父亲。”
 
 ===Original===
 “I say!” said Mavis.
 
 ===Chinese===
-"喂，我说！"梅维斯说。
+“喂，我说！”梅维斯说。
 
 ===Original===
 “What do you say?” said Ulfin.
 
 ===Chinese===
-"你说什么？"乌尔芬说。
+“你说什么？”乌尔芬说。
 
 ===Original===
 “Do you know anything about my sister?”
 
 ===Chinese===
-"你知道我妹妹的下落吗？"
+“你知道我妹妹的下落吗？”
 
 ===Original===
 “The Queen’s new lap-child? Oh﻿—she’s a great pet﻿—her gold collar with her name on it came home today. My cousin’s brother-in-law made it.”
 
 ===Chinese===
-"女王新得的膝上宠儿？哦——她可真是大红人——她那只刻着名字的金项圈，今天送到家了。我表哥的连襟打的。"
+“女王新得的膝上宠儿？哦——她可真是大红人——她那只刻着名字的金项圈，今天送到家了。我表哥的连襟打的。”
 
 ===Original===
 “The name﻿—Kathleen?” said Mavis.
 
 ===Chinese===
-"刻的名字——是凯思琳？"梅维斯说。
+“刻的名字——是凯思琳？”梅维斯说。
 
 ===Original===
 “The name on the collar is Fido,” said Ulfin.
 
 ===Chinese===
-"项圈上刻的名字是菲多（Fido）。"乌尔芬说。
+“项圈上刻的名字是菲多（Fido）。”乌尔芬说。
 
 ===Original===
 The next day Ulfin brought their tickets-of-leaves, made of the leaves of the tree of Liberty which grows at the bottom of the well where Truth lies.
@@ -6342,7 +6348,7 @@ The next day Ulfin brought their tickets-of-leaves, made of the leaves of the tr
 “Don’t lose them,” he said, “and come with me.” They found it quite possible to move along slowly on hands and tails, though they looked rather like seals as they did so.
 
 ===Chinese===
-"别弄丢了。"他说，"跟我来吧。"他们发现，凭双手加尾巴慢慢往前蹭，倒也走得动，只是那模样活像几只海豹。
+“别弄丢了。”他说，“跟我来吧。”他们发现，凭双手加尾巴慢慢往前蹭，倒也走得动，只是那模样活像几只海豹。
 
 ===Original===
 He led them through the strange streets of massive passages, pointing out the buildings, giving them their names as you might do if you were showing the marvels of your own city to a stranger.
@@ -6354,43 +6360,43 @@ He led them through the strange streets of massive passages, pointing out the bu
 “That’s the Astrologers’ Tower,” he said, pointing to a huge building high above the others. “The wise men sit there and observe the stars.”
 
 ===Chinese===
-"那是占星家塔楼。"他指着一座高出群宇的巨厦说，"智者们就坐在里面观星。"
+“那是占星家塔楼。”他指着一座高出群宇的巨厦说，“智者们就坐在里面观星。”
 
 ===Original===
 “But you can’t see the stars down here.”
 
 ===Chinese===
-"可你们在这儿底下，看不见星星呀。"
+“可你们在这儿底下，看不见星星呀。”
 
 ===Original===
 “Oh, yes, we can. The tower is fitted up with tubes and mirrors and water transparence apparatus. The wisest men in the country are there﻿—all but the Professor of Conchology. He’s the wisest of all. He invented the nets that caught you﻿—or rather, making nets was one of the things that he had learned and couldn’t forget.”
 
 ===Chinese===
-"哦，看得见，看得见。塔楼里装配着管子呀、镜子呀，还有清水透光仪。全国顶有智慧的人都在那儿——只除了贝类学教授，而他比谁都更有智慧。捉住你们的那几张网就是他发明的——或者说，结网是他学过的诸般本事里的一门，想忘也忘不掉。"
+“哦，看得见，看得见。塔楼里装配着管子呀、镜子呀，还有清水透光仪。全国顶有智慧的人都在那儿——只除了贝类学教授，而他比谁都更有智慧。捉住你们的那几张网就是他发明的——或者说，结网是他学过的诸般本事里的一门，想忘也忘不掉。”
 
 ===Original===
 “But who thought of using them for catching prisoners?”
 
 ===Chinese===
-"可这是谁想出来的主意——拿网来捉俘虏？"
+“可这是谁想出来的主意——拿网来捉俘虏？”
 
 ===Original===
 “I did,” said Ulfin proudly, “I’m to have a glass medal for it.”
 
 ===Chinese===
-"我想出来的。"乌尔芬骄傲地说，"为这个，我还要得一枚玻璃勋章呢。"
+“我想出来的。”乌尔芬骄傲地说，“为这个，我还要得一枚玻璃勋章呢。”
 
 ===Original===
 “Do you have glass down here?”
 
 ===Chinese===
-"你们这儿底下也有玻璃？"
+“你们这儿底下也有玻璃？”
 
 ===Original===
 “A little comes down, you know. It is very precious. We engrave it. That is the Library﻿—millions of tables of stone﻿—the Hall of Public Joy is next to it﻿—that garden is the mothers’ garden where they go to rest while their children are at school﻿—that’s one of our schools. And here’s the Hall of Public Archives.”
 
 ===Chinese===
-"总有那么一点儿沉下来的，你们知道的。那可金贵了。我们在上头镌刻花纹。那是图书馆——几百万块石板——挨着它是公众欢乐堂——那座花园是母亲们的花园，孩子们上学的时候，她们好去歇歇腿——那是我们的一所学校。这儿就是公共档案馆。"
+“总有那么一点儿沉下来的，你们知道的。那可金贵了。我们在上头镌刻花纹。那是图书馆——几百万块石板——挨着它是公众欢乐堂——那座花园是母亲们的花园，孩子们上学的时候，她们好去歇歇腿——那是我们的一所学校。这儿就是公共档案馆。”
 
 ===Original===
 The Keeper of the Records received them with grave courtesy. The daily services of Ulfin had accustomed the children to the appearance of the Under Folk, and they no longer found their strange, mournful faces terrifying, and the great hall where, on shelves cut out of the sheer rock, were stored the graven tables of Underworld Records, was very wonderful and impressive.
@@ -6402,49 +6408,49 @@ The Keeper of the Records received them with grave courtesy. The daily services 
 “What is it you want to know?” said the Keeper, rolling away some of the stones he had been showing them. “Ulfin said there was something special.”
 
 ===Chinese===
-"你们想打听什么事？"总管说着，把他方才指给他们看的几块石板推到一旁。"乌尔芬说有件特别的事。"
+“你们想打听什么事？”总管说着，把他方才指给他们看的几块石板推到一旁。“乌尔芬说有件特别的事。”
 
 ===Original===
 “Why the war began?” said Francis.
 
 ===Chinese===
-"这仗为什么打起来的？"弗朗西斯说。
+“这仗为什么打起来的？”弗朗西斯说。
 
 ===Original===
 “Why the King and Queen are different?” said Mavis.
 
 ===Chinese===
-"国王和王后为什么跟别人不同？"梅维斯说。
+“国王和王后为什么跟别人不同？”梅维斯说。
 
 ===Original===
 “The war,” said the Keeper of the Records, “began exactly three million five hundred and seventy-nine thousand three hundred and eight years ago. An Under-man, getting off his Sea Horse in a hurry trod on the tail of a sleeping Merman. He did not apologize because he was under a vow not to speak for a year and a day. If the Mer-people had only waited he would have explained, but they went to war at once, and, of course, after that you couldn’t expect him to apologize. And the war has gone on, off and on and on and off, ever since.”
 
 ===Chinese===
-"这场战争，"档案总管说，"开始于整整三百五十七万九千三百零八年前。一个深渊族男人慌里慌张地下海马，一脚踩在了一位酣睡的男人鱼尾巴上。他没有道歉，因为他正许着誓愿，一年零一天不开口。人鱼族要是肯等一等，他本来是会解释明白的，可他们当场就开了战；这以后，当然，你就不好再指望他道歉了。于是这场战争便断断续续、停停打打，一直打到了今天。"
+“这场战争，”档案总管说，“开始于整整三百五十七万九千三百零八年前。一个深渊族男人慌里慌张地下海马，一脚踩在了一位酣睡的男人鱼尾巴上。他没有道歉，因为他正许着誓愿，一年零一天不开口。人鱼族要是肯等一等，他本来是会解释明白的，可他们当场就开了战；这以后，当然，你就不好再指望他道歉了。于是这场战争便断断续续、停停打打，一直打到了今天。”
 
 ===Original===
 “And won’t it ever stop?” asked Bernard.
 
 ===Chinese===
-"那它就永远也停不了了吗？"伯纳德问。
+“那它就永远也停不了了吗？”伯纳德问。
 
 ===Original===
 “Not till we apologize, which, of course, we can’t until *they* find out why the war began and that it wasn’t our fault.”
 
 ===Chinese===
-"非等我们道歉不可，可我们偏偏又道不了这个歉，除非*他们*先查明白这仗是怎么起的，知道那并不是我们的错。"
+“非等我们道歉不可，可我们偏偏又道不了这个歉，除非*他们*先查明白这仗是怎么起的，知道那并不是我们的错。”
 
 ===Original===
 “How awful!” said Mavis; “then it’s all really about nothing.”
 
 ===Chinese===
-"太可怕了！"梅维斯说，"这么说来，这一切争来斗去，其实什么也不为。"
+“太可怕了！”梅维斯说，“这么说来，这一切争来斗去，其实什么也不为。”
 
 ===Original===
 “Quite so,” said the Keeper, “what are your wars about? The other question I shouldn’t answer only I know you’ll forget it when the oblivion-cup begins to work. Ulfin tells me it hasn’t begun yet. Our King and Queen are *imported*. We used to be a Republic, but Presidents were so uppish and so grasping, and all their friends and relations too; so we decided to be a Monarchy, and that all jealousies might be taken away we imported the two handsomest Land Folk we could find. They’ve been a great success, and as they have no relations we find it much less expensive.”
 
 ===Chinese===
-"正是如此。"总管说，"你们那些战争又是为了什么呢？另一个问题，我本是不该回答的，好在我知道，等遗忘杯一见效，你们就会把它忘掉。乌尔芬告诉我，它还没见效。我们的国王和王后是*进口*来的。我们本来是个共和国，可历届总统一个个眼高于顶、贪得无厌，连他们的亲朋故旧也全是一路货；于是我们决定改行君主制，又为了把一切猜忌连根拔掉，我们进口了所能寻到的最漂亮的一对陆地人。他们干得非常成功，而且没有三亲六眷，我们发觉这样省了好大一笔开销。"
+“正是如此。”总管说，“你们那些战争又是为了什么呢？另一个问题，我本是不该回答的，好在我知道，等遗忘杯一见效，你们就会把它忘掉。乌尔芬告诉我，它还没见效。我们的国王和王后是*进口*来的。我们本来是个共和国，可历届总统一个个眼高于顶、贪得无厌，连他们的亲朋故旧也全是一路货；于是我们决定改行君主制，又为了把一切猜忌连根拔掉，我们进口了所能寻到的最漂亮的一对陆地人。他们干得非常成功，而且没有三亲六眷，我们发觉这样省了好大一笔开销。”
 
 ===Original===
 When the Keeper had thus kindly gratified the curiosity of the prisoners the Princess said suddenly:
@@ -6456,25 +6462,25 @@ When the Keeper had thus kindly gratified the curiosity of the prisoners the Pri
 “Couldn’t we learn Conchology?”
 
 ===Chinese===
-"我们能不能学贝类学？"
+“我们能不能学贝类学？”
 
 ===Original===
 And the Keeper said kindly, “Why not? It’s the Professor’s day tomorrow.”
 
 ===Chinese===
-总管和气地答道："怎么不能？明天正赶上教授的日子呢。"
+总管和气地答道：“怎么不能？明天正赶上教授的日子呢。”
 
 ===Original===
 “Couldn’t we go there today?” asked the Princess, “just to arrange about times and terms and all that?”
 
 ===Chinese===
-"那我们今天能不能先上那儿去一趟？"公主问，"就把时间、学费这一类事情先讲定，好不好？"
+“那我们今天能不能先上那儿去一趟？”公主问，“就把时间、学费这一类事情先讲定，好不好？”
 
 ===Original===
 “If my Uncle says I may take you there,” said Ulfin, “I will, for I have never known any pleasure so great as doing anything that you wish will give me.”
 
 ===Chinese===
-"只要我伯父准我带你们去，"乌尔芬说，"我就带。因为我生平还从不知道有什么快乐，比得上做一件您盼望的事所能给我的快乐。"
+“只要我伯父准我带你们去，”乌尔芬说，“我就带。因为我生平还从不知道有什么快乐，比得上做一件您盼望的事所能给我的快乐。”
 
 ===Original===
 The Uncle looked a little anxious, but he said he thought there could be no harm in calling on the Professor. So they went. The way was long for people who were not seals by nature and were not yet compelled to walk after the manner of those charming and intelligent animals. The Mer Princess alone was at her ease. But when they passed a building, as long as from here to the end of the Mile End Road, which Ulfin told them was the Cavalry Barracks, a young Under-man leaned out of a window and said:
@@ -6486,13 +6492,13 @@ The Uncle looked a little anxious, but he said he thought there could be no harm
 “What ho! Ulf.”
 
 ===Chinese===
-"嘿喽！乌尔夫。"
+“嘿喽！乌尔夫。”
 
 ===Original===
 “What ho! yourself,” said Ulfin, and approaching the window spoke in whispers. Two minutes later the young Cavalry Officer who had leaned out of the window gave an order, and almost at once some magnificent Sea Horses, richly caparisoned, came out from under an arched gateway. The three children were mounted on these, and the crowd which had collected in the street seemed to find it most amusing to see people in fetter-tails riding on the chargers of the Horse Marines. But their laughter was not ill-natured. And the horses were indeed a boon to the weary tails of the amateur seals.
 
 ===Chinese===
-"嘿喽你自己个儿。"乌尔芬应道，走近窗口，低低说了一阵。两分钟后，那位探身窗外的年轻骑兵军官下了道命令，几匹神骏的海马几乎立刻从一道拱形大门底下牵了出来，鞍鞯华丽。三个孩子被扶上了马背。街上围拢来瞧热闹的人群，看见几个拖着镣铐尾巴的人骑着骑马水兵队的战马，似乎都觉得妙不可言。不过他们的笑并没有恶意。而对这几只业余海豹疲惫不堪的尾巴来说，这些马实在是天大的恩物。
+“嘿喽你自己个儿。”乌尔芬应道，走近窗口，低低说了一阵。两分钟后，那位探身窗外的年轻骑兵军官下了道命令，几匹神骏的海马几乎立刻从一道拱形大门底下牵了出来，鞍鞯华丽。三个孩子被扶上了马背。街上围拢来瞧热闹的人群，看见几个拖着镣铐尾巴的人骑着骑马水兵队的战马，似乎都觉得妙不可言。不过他们的笑并没有恶意。而对这几只业余海豹疲惫不堪的尾巴来说，这些马实在是天大的恩物。
 
 ===Original===
 Riding along the bottom of the sea was a wonderful experience﻿—but soon the open country was left behind and they began to go up ways cut in the heart of the rock﻿—ways long and steep, and lighted, as all that great Underworld was, with phosphorescent light.
@@ -6510,7 +6516,7 @@ When they had been traveling for some hours and the children were beginning to t
 “We leave the Sea Horses here,” said Ulfin, “they cannot live in the air. Come.”
 
 ===Chinese===
-"海马就留在这儿。"乌尔芬说，"它们在空气里活不成。来吧。"
+“海马就留在这儿。”乌尔芬说，“它们在空气里活不成。来吧。”
 
 ===Original===
 They dismounted and swam up. At least Ulfin and the Princess swam and the others held hands and were pulled by the two swimmers. Almost at once their heads struck the surface of the water, and there they were, on the verge of a rocky shore. They landed, and walked﻿—if you can call what seals do walking﻿—across a ridge of land, then plunged into a landlocked lake that lay beyond.
@@ -6522,31 +6528,31 @@ They dismounted and swam up. At least Ulfin and the Princess swam and the others
 “This is the Iswater,” said Ulfin as they touched bottom, “and yonder is the King.” And indeed a stately figure in long robes was coming toward them.
 
 ===Chinese===
-"这就是那座水岛。"他们触到湖底时，乌尔芬说，"那边就是国王。"果然，一个身穿长袍的庄严身影，正朝他们走来。
+“这就是那座水岛。”他们触到湖底时，乌尔芬说，“那边就是国王。”果然，一个身穿长袍的庄严身影，正朝他们走来。
 
 ===Original===
 “But this,” said the Princess, trembling, “is just like our garden at home, only smaller.”
 
 ===Chinese===
-"可是这儿，"公主颤声说，"这儿跟我们家乡的花园一模一样，只是小一点儿。"
+“可是这儿，”公主颤声说，“这儿跟我们家乡的花园一模一样，只是小一点儿。”
 
 ===Original===
 “It was made as it is,” said Ulfin, “by wish of the captive King. Majesty is Majesty, be it never so conquered.”
 
 ===Chinese===
-"照现在这副模样造起来的，"乌尔芬说，"全凭那位被俘国王的心愿。君威终究是君威，哪怕败得再惨。"
+“照现在这副模样造起来的，”乌尔芬说，“全凭那位被俘国王的心愿。君威终究是君威，哪怕败得再惨。”
 
 ===Original===
 The advancing figure was now quite near them. It saluted them with royal courtesy.
 
 ===Chinese===
-那走来身影这时已经离他们很近了。他以王者的谦和向他们致意。
+那走来的身影这时已经离他们很近了。他以王者的谦和向他们致意。
 
 ===Original===
 “We wanted to know,” said Mavis, “please, your Majesty, if we might have lessons from you.”
 
 ===Chinese===
-"我们想请问陛下，"梅维斯说，"我们能不能跟您上课？"
+“我们想请问陛下，”梅维斯说，“我们能不能跟您上课？”
 
 ===Original===
 The King answered, but the Princess did not hear. She was speaking with Ulfin, apart.
@@ -6558,49 +6564,49 @@ The King answered, but the Princess did not hear. She was speaking with Ulfin, a
 “Ulfin,” she said, “this captive King is my Father.”
 
 ===Chinese===
-"乌尔芬，"她说，"这位被俘的国王，是我的父王。"
+“乌尔芬，”她说，“这位被俘的国王，是我的父王。”
 
 ===Original===
 “Yes, Princess,” said Ulfin.
 
 ===Chinese===
-"是，公主。"乌尔芬说。
+“是，公主。”乌尔芬说。
 
 ===Original===
 “And he does not know me﻿—”
 
 ===Chinese===
-"可他不认得我了——"
+“可他不认得我了——”
 
 ===Original===
 “He will,” said Ulfin strongly.
 
 ===Chinese===
-"他会认得的。"乌尔芬斩钉截铁地说。
+“他会认得的。”乌尔芬斩钉截铁地说。
 
 ===Original===
 “Did you know?”
 
 ===Chinese===
-"你早知道？"
+“你早知道？”
 
 ===Original===
 “Yes.”
 
 ===Chinese===
-"是。"
+“是。”
 
 ===Original===
 “But the people of your land will punish you for bringing us here, if they find out that he is my Father and that you have brought us together. They will kill you. Why did you do it, Ulfin?”
 
 ===Chinese===
-"可要是你国里的人查出来，他就是我的父王，是你把我们带到一处来的，他们必定要罚你。他们会杀了你的。你为什么还要这么做，乌尔芬？"
+“可要是你国里的人查出来，他就是我的父王，是你把我们带到一处来的，他们必定要罚你。他们会杀了你的。你为什么还要这么做，乌尔芬？”
 
 ===Original===
 “Because you wished it, Princess,” he said, “and because I would rather die for you than live without you.”
 
 ===Chinese===
-"因为您盼望这样，公主。"他说，"也因为与其没有您而活着，我宁愿为您去死。"
+“因为您盼望这样，公主。”他说，“也因为与其没有您而活着，我宁愿为您去死。”
 
 ## XI. The Peacemaker / 十一、调停者
 
@@ -6614,55 +6620,55 @@ The children thought they had never seen a kinder face or more noble bearing tha
 “You had better join a class,” said the Professor, “you will learn less that way.”
 
 ===Chinese===
-"你们还是进个合班好，"教授说，"那样学得的东西少些。"
+“你们还是进个合班好，”教授说，“那样学到的东西少些。”
 
 ===Original===
 “But we want to learn,” said Mavis.
 
 ===Chinese===
-"可我们是想学呀。"梅维斯说。
+“可我们是想学呀。”梅维斯说。
 
 ===Original===
 And the Professor looked at her very searchingly and said, “Do you?”
 
 ===Chinese===
-教授目光灼灼地端详了她一番，说："是吗？"
+教授目光灼灼地端详了她一番，说：“是吗？”
 
 ===Original===
 “Yes,” she said, “at least﻿—”
 
 ===Chinese===
-"是，"她说，"至少——"
+“是，”她说，“至少——”
 
 ===Original===
 “Yes,” he said, “I quite understand. I am only an exiled Professor, teaching Conchology to youthful aliens, but I retain some remnants of the wisdom of my many years. I know that I am not what I seem, and that you are not what you seem, and that your desire to learn my special subject is not sincere and wholehearted, but is merely, or mainly, the cloak to some other design. Is it not so, my child?”
 
 ===Chinese===
-"是呀，"他说，"我心里雪亮。我不过是个流亡的教授，给年幼的外邦孩子教贝类学罢了，可我多年积攒下的智慧，还剩下零零星星一点残余。我知道，我不是我表面看来的这个人；你们也不是你们表面看来的这几个人；你们想学我这门专门学问，那心愿并不真诚，也不恳切，只不过、或者说主要是给另一桩图谋打掩护。是不是这样，我的孩子？"
+“是呀，”他说，“我心里雪亮。我不过是个流亡的教授，给年幼的外邦孩子教贝类学罢了，可我多年积攒下的智慧，还剩下零零星星一点残余。我知道，我不是我表面看来的这个人；你们也不是你们表面看来的这几个人；你们想学我这门专门学问，那心愿并不真诚，也不恳切，只不过、或者说主要是给另一桩图谋打掩护。是不是这样，我的孩子？”
 
 ===Original===
 No one answered. His question was so plainly addressed to the Princess. And she must have felt the question, for she turned and said, “Yes, O most wise King.”
 
 ===Chinese===
-谁也没有作答。他这一问，分明是对着公主去的。公主想必也感到了这一问，因为她转过身来说："是的，哦，至智的君王。"
+谁也没有作答。他这一问，分明是对着公主去的。公主想必也感到了这一问，因为她转过身来说：“是的，哦，至智的君王。”
 
 ===Original===
 “I am no King,” said the Professor, “rather I am a weak child picking up pebbles by the shore of an infinite sea of knowledge.”
 
 ===Chinese===
-"我不是什么君王，"教授说，"毋宁说，我只是个孱弱的孩子，在无穷无尽的知识大海岸边捡拾卵石罢了。"
+“我不是什么君王，”教授说，“毋宁说，我只是个孱弱的孩子，在无穷无尽的知识大海岸边捡拾卵石罢了。”
 
 ===Original===
 “You *are*,” the Princess was beginning impulsively, when Ulfin interrupted her.
 
 ===Chinese===
-"您*就是*——"公主一时冲动，正要说下去，乌尔芬打断了她。
+“您*就是*——”公主一时冲动，正要说下去，乌尔芬打断了她。
 
 ===Original===
 “Lady, lady!” he said, “all will be lost! Can you not play your part better than this? If you continue these indiscretions my head will undoubtedly pay the forfeit. Not that I should for a moment grudge that trifling service, but if my head is cut off you will be left without a friend in this strange country, and I shall die with the annoying consciousness that I shall no longer be able to serve you.”
 
 ===Chinese===
-"小姐，小姐！"他说，"万事都要泡汤啦！您就不能把戏演得像样点儿吗？您要是再这样口无遮拦，我这颗脑袋十有八九要拿去抵罪。倒不是说这点儿微末的效劳我会舍不得，只是脑袋一掉，您在这异国他乡就孤零零没了朋友，而我到死还要揣着一桩恼人的心事：从此再不能伺候您了。"
+“小姐，小姐！”他说，“万事都要泡汤啦！您就不能把戏演得像样点儿吗？您要是再这样口无遮拦，我这颗脑袋十有八九要拿去抵罪。倒不是说这点儿微末的效劳我会舍不得，只是脑袋一掉，您在这异国他乡就孤零零没了朋友，而我到死还要揣着一桩恼人的心事：从此再不能伺候您了。”
 
 ===Original===
 He whispered this into the Princess’s ear while the Professor of Conchology looked on with mild surprise.
@@ -6674,43 +6680,43 @@ He whispered this into the Princess’s ear while the Professor of Conchology lo
 “Your attendant,” he observed, “is eloquent but inaudible.”
 
 ===Chinese===
-"您这位随从，"他评点道，"雄辩滔滔，只是无声无息。"
+“您这位随从，”他评点道，“雄辩滔滔，只是无声无息。”
 
 ===Original===
 “I mean to be,” said Ulfin, with a sudden change of manner. “Look here, sir, I don’t suppose you care what becomes of you.”
 
 ===Chinese===
-"我就是要让人听不见。"乌尔芬说，神态陡然一变。"听着，先生，我想您并不在乎自己落个什么下场。"
+“我就是要让人听不见。”乌尔芬说，神态陡然一变。“听着，先生，我想您并不在乎自己落个什么下场。”
 
 ===Original===
 “Not in the least,” said the Professor.
 
 ===Chinese===
-"一点儿也不在乎。"教授说。
+“一点儿也不在乎。”教授说。
 
 ===Original===
 “But I suppose you would be sorry if anything uncomfortable happened to your new pupils?”
 
 ===Chinese===
-"不过，要是您这几位新学童遭了什么不痛快，您就要心疼了吧？"
+“不过，要是您这几位新学童遭了什么不痛快，您就要心疼了吧？”
 
 ===Original===
 “Yes,” said the Professor, and his eye dwelt on Freia.
 
 ===Chinese===
-"是的。"教授说，目光在弗蕾亚身上流连。
+“是的。”教授说，目光在弗蕾亚身上流连。
 
 ===Original===
 “Then please concentrate your powerful mind on being a Professor. Think of nothing else. More depends on this than you can easily believe.”
 
 ===Chinese===
-"那就请把您那颗强有力的心智，集中用在当教授这件事上。别的什么也别想。这中间干系之大，您轻易信不过来。"
+“那就请把您那颗强有力的心智，集中用在当教授这件事上。别的什么也别想。这中间干系之大，您轻易信不过来。”
 
 ===Original===
 “Believing is easy,” said the Professor. “Tomorrow at two, I think you said?” and with a grave salutation he turned his back on the company and walked away through his garden.
 
 ===Chinese===
-"相信倒容易。"教授说。"明天两点，我记得你们是这么说的？"说罢他郑重行了一礼，便转身撇下众人，穿过他的花园走了。
+“相信倒容易。”教授说。“明天两点，我记得你们是这么说的？”说罢他郑重行了一礼，便转身撇下众人，穿过他的花园走了。
 
 ===Original===
 It was a thoughtful party that rode home on the borrowed chargers of the Deep Sea Cavalry. No one spoke. The minds of all were busy with the strange words of Ulfin, and even the least imaginative of them, which in this case was Bernard, could not but think that Ulfin had in that strange oddly shaped head of his, some plan for helping the prisoners, to one of whom at least he was so obviously attached. He also was silent, and the others could not help encouraging the hope that he was maturing plans.
@@ -6728,31 +6734,31 @@ They reached the many-windowed prison, gave up their tickets-of-leaves and reent
 “Look here,” he said, “I think Ulfin means to help us to escape.”
 
 ===Chinese===
-"我说，"他开腔道，"我看乌尔芬是想帮咱们逃走。"
+“我说，”他开腔道，“我看乌尔芬是想帮咱们逃走。”
 
 ===Original===
 “Do you,” said Mavis. “I think he means to help us to something, but I don’t somehow think it’s as simple as that.”
 
 ===Chinese===
-"是吗。"梅维斯说，"我看他是要帮咱们做成一件什么大事，可不知怎么的，我不觉得事情就那么简单。"
+“是吗。”梅维斯说，“我看他是要帮咱们做成一件什么大事，可不知怎么的，我不觉得事情就那么简单。”
 
 ===Original===
 “Nothing near,” said Francis simply.
 
 ===Chinese===
-"差得远呢。"弗朗西斯说得直截了当。
+“差得远呢。”弗朗西斯说得直截了当。
 
 ===Original===
 “But that’s all we want, isn’t it?” said Bernard.
 
 ===Chinese===
-"可咱们要的不就是这个吗？"伯纳德说。
+“可咱们要的不就是这个吗？”伯纳德说。
 
 ===Original===
 “It’s not all *I* want,” said Mavis, finishing the last of a fine bunch of sea-grapes, “what I want is to get the Mer King restored to his sorrowing relations.”
 
 ===Chinese===
-"我要的可不止*这个*。"梅维斯说，把一大串上好的海葡萄吃到了最后一颗，"我要的是送人鱼国王回到他哀伤的亲人们身边去。"
+“我要的可不止*这个*。”梅维斯说，把一大串上好的海葡萄吃到了最后一颗，“我要的是送人鱼国王回到他哀伤的亲人们身边去。”
 
 ===Original===
 The Mer Princess pressed her hand affectionately.
@@ -6764,55 +6770,55 @@ The Mer Princess pressed her hand affectionately.
 “So do I,” said Francis, “but I want something more than that even. I want to stop this war. For always. So that there’ll never be any more of it.”
 
 ===Chinese===
-"我也是，"弗朗西斯说，"可我想要的还不止这个。我要叫这场战争停下来。永远停住。叫它再也不会重演。"
+“我也是，”弗朗西斯说，“可我想要的还不止这个。我要叫这场战争停下来。永远停住。叫它再也不会重演。”
 
 ===Original===
 “But how can you,” said the Mer Princess, leaning her elbows on the table, “there’s always been war; there always will be.”
 
 ===Chinese===
-"可你怎么能呢，"人鱼公主两肘支在桌上说，"战争从来就有，往后也永远会有。"
+“可你怎么能呢，”人鱼公主两肘支在桌上说，“战争从来就有，往后也永远会有。”
 
 ===Original===
 “Why?” asked Francis.
 
 ===Chinese===
-"为什么？"弗朗西斯问。
+“为什么？”弗朗西斯问。
 
 ===Original===
 “I don’t know; it’s Merman nature, I suppose.”
 
 ===Chinese===
-"不知道；我想，这是人鱼的天性吧。"
+“不知道；我想，这是人鱼的天性吧。”
 
 ===Original===
 “I don’t believe it,” said Francis earnestly, “not for a minute I don’t. Why, don’t you see, all these people you’re at war with are *nice*. Look how kind the Queen is to Cathay﻿—look how kind Ulfin is to us﻿—and the Librarian, and the Keeper of the Archives, and the soldiers who lent us the horses. They’re all as decent as they can stick, and all the Mer-people are nice too﻿—and then they all go killing each other, and all those brave, jolly soldier fish too, just all about nothing. I call it simply *rot*.”
 
 ===Chinese===
-"我才不信，"弗朗西斯恳切地说，"半分钟也不信。嗐，你们没瞧见吗，同你们打仗的这些人，个个都*好*。瞧女王待凯西多亲——瞧乌尔芬待咱们多好——还有图书馆长，还有档案总管，还有借海马给咱们的那些兵。他们个个好得没挑儿，人鱼族这边的也都是好人——可他们偏偏要你杀我、我杀你，还有那些又勇敢又快活的士兵鱼，统统为的是压根儿不算事儿的事。我管这干脆就叫*荒唐*。"
+“我才不信，”弗朗西斯恳切地说，“半分钟也不信。嗐，你们没瞧见吗，同你们打仗的这些人，个个都*好*。瞧女王待凯西多亲——瞧乌尔芬待咱们多好——还有图书馆长，还有档案总管，还有借海马给咱们的那些兵。他们个个好得没挑儿，人鱼族这边的也都是好人——可他们偏偏要你杀我、我杀你，还有那些又勇敢又快活的士兵鱼，统统为的是压根儿不算事儿的事。我管这干脆就叫*荒唐*。”
 
 ===Original===
 “But there always has been war I tell you,” said the Mer-Princess. “People would get slack and silly and cowardly if there were no wars.”
 
 ===Chinese===
-"可我告诉你，战争从来就有过。"人鱼公主说。"要是没了战争，人就要变得懈怠、愚蠢、胆小。"
+“可我告诉你，战争从来就有过。”人鱼公主说。“要是没了战争，人就要变得懈怠、愚蠢、胆小。”
 
 ===Original===
 “If I were King,” said Francis, who was now thoroughly roused, “there should never be any more wars. There are plenty of things to be brave about without hurting other brave people﻿—exploring and rescuing and saving your comrades in mines and in fires and floods and things and﻿—” his eloquence suddenly gave way to a breathless shyness﻿—“oh, well,” he ended, “it’s no use gassing; you know what I mean.”
 
 ===Chinese===
-"我要是当国王，"弗朗西斯说，这时他已经完全激动起来了，"就永远不再打仗。勇敢的事有的是，用不着去伤害别的勇敢的人——探探险呀，救救人呀，矿难里、大火里、洪水里搭救自己的伙伴呀什么的，还有——"他的滔滔雄辩忽然化作一阵让人喘不上来的害臊——"哦，算了，"他收了尾，"瞎吹没用；你们懂我的意思。"
+“我要是当国王，”弗朗西斯说，这时他已经完全激动起来了，“就永远不再打仗。勇敢的事有的是，用不着去伤害别的勇敢的人——探探险呀，救救人呀，矿难里、大火里、洪水里搭救自己的伙伴呀什么的，还有——”他的滔滔雄辩忽然化作一阵让人喘不上来的害臊——“哦，算了，”他收了尾，“瞎吹没用；你们懂我的意思。”
 
 ===Original===
 “Yes,” said Mavis, “and oh, France﻿—I think you’re right. But what can we *do*?”
 
 ===Chinese===
-"是啊，"梅维斯说，"哦，弗兰——我觉得你说得对。可咱们能*做*点什么呢？"
+“是啊，”梅维斯说，“哦，弗兰——我觉得你说得对。可咱们能*做*点什么呢？”
 
 ===Original===
 “I shall ask to see the Queen of the Under Folk, and try to make her see sense. She didn’t look an absolute duffer.”
 
 ===Chinese===
-"我要去求见深渊族女王，想法子叫她明白事理。她瞧着又不像个十足的笨蛋。"
+“我要去求见深渊族女王，想法子叫她明白事理。她瞧着又不像个十足的笨蛋。”
 
 ===Original===
 They all gasped at the glorious and simple daring of the idea. But the Mer Princess said:
@@ -6824,84 +6830,84 @@ They all gasped at the glorious and simple daring of the idea. But the Mer Princ
 “I know you’d do everything you could﻿—but it’s very difficult to talk to kings unless you’ve been accustomed to it. There are books in the cave, *Straight Talks with Monarchs*, and *Kings I Have Spoken My Mind To*, which might help you. But, unfortunately, we can’t get them. You see, Kings start so much further than subjects do: they know such a lot more. Why, even I﻿—”
 
 ===Chinese===
-"我知道你会尽你所能——可是，除非打小惯于此道，跟君王说话难得很。学问洞里有几本书，《与君王直言》（*Straight Talks with Monarchs*）、《我直言进谏过的国王们》（*Kings I Have Spoken My Mind To*），也许能帮上你的忙。可惜呀，我们弄不到它们。你要知道，国王们的起点比臣子远得多：他们懂的多着呢。嗐，就连我——"
+“我知道你会尽你所能——可是，除非打小惯于此道，跟君王说话难得很。学问洞里有几本书，《与君王直言》（*Straight Talks with Monarchs*）、《我直言进谏过的国王们》（*Kings I Have Spoken My Mind To*），也许能帮上你的忙。可惜呀，我们弄不到它们。你要知道，国王们的起点比臣子远得多：他们懂的多着呢。嗐，就连我——”
 
 ===Original===
 “Then why won’t *you* try talking to the Queen?”
 
 ===Chinese===
-"那*你*怎么不去试着同女王谈谈呢？"
+“那*你*怎么不去试着同女王谈谈呢？”
 
 ===Original===
 “I shouldn’t dare,” said Freia. “I’m only a girl-Princess. Oh, if only my dear Father could talk to her. If he believed it possible that war could cease﻿ ﻿… *he* could persuade anybody of anything. And, of course, they would start on the same footing﻿—both Monarchs, you know.”
 
 ===Chinese===
-"我可不敢。"弗蕾亚说，"我不过是个小姑娘公主罢了。哦，但愿我亲爱的父王能去同她谈。只要他相信战争有可能终止……*他*啊，什么人都能说服，什么事都能说成。而且他们自然也平起平坐——都是君主，你知道的。"
+“我可不敢。”弗蕾亚说，“我不过是个小姑娘公主罢了。哦，但愿我亲爱的父王能去同她谈。只要他相信战争有可能终止……*他*啊，什么人都能说服，什么事都能说成。而且他们自然也平起平坐——都是君主，你知道的。”
 
 ===Original===
 “I see: like belonging to the same club,” said Francis vaguely.
 
 ===Chinese===
-"我明白了：就像同属一家俱乐部。"弗朗西斯含含糊糊地说。
+“我明白了：就像同属一家俱乐部。”弗朗西斯含含糊糊地说。
 
 ===Original===
 “But, of course, as things are, my royal Father thinks of nothing but shells﻿—if only we could restore his memory.﻿ ﻿…”
 
 ===Chinese===
-"可是如今呢，我的父王心里除了贝壳再没有别的——但愿咱们能恢复他的记忆。……"
+“可是如今呢，我的父王心里除了贝壳再没有别的——但愿咱们能恢复他的记忆……”
 ===Original===
 “I say,” said Bernard suddenly, “does that Keep-your-Memory charm work backward?”
 
 ===Chinese===
-"我说，"伯纳德忽然开腔，"那个保住记忆的护符，能不能倒着用？"
+“我说，”伯纳德忽然开腔，“那个保住记忆的护符，能不能倒着用？”
 
 ===Original===
 “Backward?”
 
 ===Chinese===
-"倒着用？"
+“倒着用？”
 
 ===Original===
 “I mean﻿—is it any use taking it after you’ve swallowed your dose of oblivion-cup? Is it a rester what’s its name as well as an antidote?”
 
 ===Chinese===
-"我是说——要是先喝下了那一剂遗忘杯，回头再吃它，还管用吗？它除了是解药，是不是也是个复原……那个什么来着的？"
+“我是说——要是先喝下了那一剂遗忘杯，回头再吃它，还管用吗？它除了是解药，是不是也是个复原……那个什么来着的？”
 
 ===Original===
 “Surely,” said the Princess, “it is a restorative; only we have no charm to give my Father﻿—they are not made in this country﻿—and alas! we cannot escape and go to our own kingdom and return with one.”
 
 ===Chinese===
-"自然是管用的，"公主说，"它本是复原的灵药；只是我们没有护符好给我的父王——这国里不造这种护符——唉！我们又逃不出去，回自己的王国去取一枚再来。"
+“自然是管用的，”公主说，“它本是复原的灵药；只是我们没有护符好给我的父王——这国里不造这种护符——唉！我们又逃不出去，回自己的王国去取一枚再来。”
 
 ===Original===
 “No need,” said Bernard, with growing excitement, “no need. Cathay’s charm is there, in the inner pocket of her magic coat. If we could get that, give the charm to your Father, and then get him an interview with the Queen?”
 
 ===Chinese===
-"用不着，"伯纳德说，越说越兴奋，"用不着。凯西的护符就在那儿，在她那件魔法甲衣的内袋里。咱们要是能把它弄到手，把护符给你父王，再让他见上女王一面，怎么样？"
+“用不着，”伯纳德说，越说越兴奋，“用不着。凯西的护符就在那儿，在她那件魔法甲衣的内袋里。咱们要是能把它弄到手，把护符给你父王，再让他见上女王一面，怎么样？”
 
 ===Original===
 “But what about Cathay?” said Mavis.
 
 ===Chinese===
-"那凯西怎么办呢？"梅维斯说。
+“那凯西怎么办呢？”梅维斯说。
 
 ===Original===
 “If my Father’s memory were restored,” said the Princess, “his wisdom would find us a way out of all our difficulties. To find Cathay’s coat: that is what we have to do.”
 
 ===Chinese===
-"只要我父王的记忆恢复了，"公主说，"他的智慧自会替我们想出办法，走出这一切难关。要找到凯西的甲衣：这就是我们眼下要办的事。"
+“只要我父王的记忆恢复了，”公主说，“他的智慧自会替我们想出办法，走出这一切难关。要找到凯西的甲衣：这就是我们眼下要办的事。”
 
 ===Original===
 “Yes,” said Francis. “That’s all.” He spoke a little bitterly, for he had really rather looked forward to that straight talk with the King, and the others had not been as enthusiastic as he felt he had a right to expect.
 
 ===Chinese===
-"是啊，"弗朗西斯说，"就剩这么点儿事了。"他的话音里带着些酸意，因为他原本实实在在盼着那一场对君王的直言相谈，而旁人的热心，远没有达到他自觉有权指望的那般热度。
+“是啊，”弗朗西斯说，“就剩这么点儿事了。”他的话音里带着些酸意，因为他原本实实在在盼着那一场对君王的直言相谈，而旁人的热心，远没有达到他自觉有权指望的那般热度。
 
 ===Original===
 “Let’s call Ulfin,” said the Princess, and they all scratched on the door of polished bird’s-eye maple that separated their apartments from the rest of the prison. The electric bells were out of order, so one scratched instead of ringing. It was quite as easy.
 
 ===Chinese===
-"去叫乌尔芬来吧。"公主说。于是大家都在那扇门上挠了起来——那是扇抛光的鸟眼枫木门，把他们的房间同监狱其余的地方隔开。电铃坏了，只好用挠代替按铃。倒也一样便当。
+“去叫乌尔芬来吧。”公主说。于是大家都在那扇门上挠了起来——那是扇抛光的鸟眼枫木门，把他们的房间同监狱其余的地方隔开。电铃坏了，只好用挠代替按铃。倒也一样便当。
 
 ===Original===
 Ulfin came with all speed.
@@ -6913,13 +6919,13 @@ Ulfin came with all speed.
 “We’re holding a council,” said Freia, “and we want you to help. We know you will.”
 
 ===Chinese===
-"我们在开议事会，"弗蕾亚说，"要请你帮忙。我们知道你一定肯。"
+“我们在开议事会，”弗蕾亚说，“要请你帮忙。我们知道你一定肯。”
 
 ===Original===
 “I know it,” said Ulfin, “tell me your needs﻿—”
 
 ===Chinese===
-"我知道。"乌尔芬说，"把你们的需要告诉我——"
+“我知道。”乌尔芬说，“把你们的需要告诉我——”
 
 ===Original===
 And without more ado they told him all.
@@ -6931,25 +6937,25 @@ And without more ado they told him all.
 “You trust me, Princess, I am proud,” he told her, but when he heard Francis’s dream of universal peace he took the freckled paw of Francis and laid his lips to it. And Francis, even in the midst of his pride and embarrassment at this token, could not help noticing that the lips of Ulfin were hard, like horn.
 
 ===Chinese===
-"公主，你们信得过我，我引以为荣。"他对她说。可等他听说弗朗西斯那个四海升平的梦想，他便捧起弗朗西斯那只雀斑点点的小爪子，举到了自己的唇边。而弗朗西斯呢，纵然正为这一礼数又得意又发窘，仍不免注意到：乌尔芬的嘴唇硬邦邦的，像角质一样。
+“公主，你们信得过我，我引以为荣。”他对她说。可等他听说弗朗西斯那个四海升平的梦想，他便捧起弗朗西斯那只雀斑点点的小爪子，举到了自己的唇边。而弗朗西斯呢，纵然正为这一礼数又得意又发窘，仍不免注意到：乌尔芬的嘴唇硬邦邦的，像角质一样。
 
 ===Original===
 “I kiss your hand,” said Ulfin, “because you give me back my honor, which I was willing to lay down, with all else, for the Princess to walk on to safety and escape. I would have helped you to find the hidden coat﻿—for her sake alone, and that would have been a sin against my honor and my country﻿—but now that I know it is to lead to peace, which, warriors as we are, the whole nation passionately desires, then I am acting as a true and honorable patriot. My only regret is that I have one gift the less to lay at the feet of the Princess.”
 
 ===Chinese===
-"我吻您的手，"乌尔芬说，"因为您把我的名誉还给了我——这名誉，我本来甘愿连同其余的一切一并放下，铺在地上让公主踏着走向安全、逃出险境。我原本也会帮你们找到那件藏起来的甲衣——只为她的缘故——而那本是对我的名誉、对我的国家的一桩罪过。可如今我知道这事通向和平——我们虽是尚武之邦，全国上下却如饥似渴地盼着和平——那么我所为的，就是一名真诚而高尚的爱国者的事了。我唯一的遗憾是，能奉献到公主脚边的礼物，从此少了一件。"
+“我吻您的手，”乌尔芬说，“因为您把我的名誉还给了我——这名誉，我本来甘愿连同其余的一切一并放下，铺在地上让公主踏着走向安全、逃出险境。我原本也会帮你们找到那件藏起来的甲衣——只为她的缘故——而那本是对我的名誉、对我的国家的一桩罪过。可如今我知道这事通向和平——我们虽是尚武之邦，全国上下却如饥似渴地盼着和平——那么我所为的，就是一名真诚而高尚的爱国者的事了。我唯一的遗憾是，能奉献到公主脚边的礼物，从此少了一件。”
 
 ===Original===
 “Do you know where the coats are?” Mavis asked.
 
 ===Chinese===
-"你知道甲衣在哪儿吗？"梅维斯问。
+“你知道甲衣在哪儿吗？”梅维斯问。
 
 ===Original===
 “They are in the Foreign Curiosities Museum,” said Ulfin, “strongly guarded: but the guards are the Horse Marines﻿—whose officer lent you your chargers today. He is my friend, and when I tell him what is toward, he will help me. I only ask of you one promise in return. That you will not seek to escape, or to return to your own country, except by the free leave and license of our gracious Sovereigns.”
 
 ===Chinese===
-"它们在外国奇珍博物馆里，"乌尔芬说，"看守森严：不过看守是骑马水兵队——今天借战马给你们的，正是他们的军官。他是我的朋友，等我把事情的来龙去脉告诉他，他会帮我的。我只求你们回报我一个承诺：除非蒙我们仁慈的君主慨然恩准，你们决不设法逃走，也决不设法回自己的国家去。"
+“它们在外国奇珍博物馆里，”乌尔芬说，“看守森严：不过看守是骑马水兵队——今天借战马给你们的，正是他们的军官。他是我的朋友，等我把事情的来龙去脉告诉他，他会帮我的。我只求你们回报我一个承诺：除非蒙我们仁慈的君主慨然恩准，你们决不设法逃走，也决不设法回自己的国家去。”
 
 ===Original===
 The children easily promised﻿—and they thought the promise would be easily kept.
@@ -6961,7 +6967,7 @@ The children easily promised﻿—and they thought the promise would be easily k
 “Then tomorrow,” said Ulfin, “shall begin the splendid Peace Plot which shall hand our names down, haloed with glory, to remotest ages.”
 
 ===Chinese===
-"那么明天，"乌尔芬说，"就要开始那桩辉煌的和平密谋了——它要把我们的名字戴上荣耀的光环，一直传到最遥远的后世。"
+“那么明天，”乌尔芬说，“就要开始那桩辉煌的和平密谋了——它要把我们的名字戴上荣耀的光环，一直传到最遥远的后世。”
 
 ===Original===
 He looked kindly on them and went out.
@@ -6973,13 +6979,13 @@ He looked kindly on them and went out.
 “He *is* a dear, isn’t he?” said Mavis.
 
 ===Chinese===
-"他*真*是个可爱人儿，对不对？"梅维斯说。
+“他*真*是个可爱人儿，对不对？”梅维斯说。
 
 ===Original===
 “Yes, indeed,” said the Princess absently.
 
 ===Chinese===
-"可不是嘛。"公主心不在焉地应道。
+“可不是嘛。”公主心不在焉地应道。
 
 ===Original===
 And now next day the children, carrying their tickets-of-leaves, were led to the great pearl and turquoise building, which was the Museum of Foreign Curiosities. Many were the strange objects preserved there﻿—china and glass and books and land-things of all kinds, taken from sunken ships. And all the things were under dome-shaped cases, apparently of glass. The Curator of the Museum showed them his treasures with pride, and explained them all wrong in the most interesting way.
@@ -6991,31 +6997,31 @@ And now next day the children, carrying their tickets-of-leaves, were led to the
 “Those discs,” he said, pointing to the china plates, “are used in games of skill. They are thrown from one hand to another, and if one fails to catch them his head is broken.”
 
 ===Chinese===
-"那些圆盘，"他指着瓷盘子说，"是技巧游戏里用的。把它们从一只手里抛到另一只手里，谁要是接不住，脑袋就开花。"
+“那些圆盘，”他指着瓷盘子说，“是技巧游戏里用的。把它们从一只手里抛到另一只手里，谁要是接不住，脑袋就开花。”
 
 ===Original===
 An egg boiler, he explained, was a Land Queen’s jewel case, and four egg-shaped emeralds had been fitted into it to show its use to the vulgar. A silver ice pail was labeled: “Drinking Vessel of the Horses of the Kings of Earth,” and a cigar case half full was called “Charm case containing Evil Charms: probably Ancient Barbarian.” In fact it was very like the museums you see on land.
 
 ===Chinese===
-他解释说，一只煮蛋器是陆地女王的珠宝匣，里头恰好嵌着四颗蛋形祖母绿，正合那用途，好教凡夫俗子明白它是干什么用的。一只银冰桶标着："尘世诸王马匹的饮具"；一只装了半盒的雪茄盒，被唤作"邪恶魔符收藏匣：大概属于上古野蛮人"。说实在的，这同你们在陆地上见到的博物馆像得很呐。
+他解释说，一只煮蛋器是陆地女王的珠宝匣，里头恰好嵌着四颗蛋形祖母绿，正合那用途，好教凡夫俗子明白它是干什么用的。一只银冰桶标着：“尘世诸王马匹的饮具”；一只装了半盒的雪茄盒，被唤作“邪恶魔符收藏匣：大概属于上古野蛮人”。说实在的，这同你们在陆地上见到的博物馆像得很呐。
 
 ===Original===
 They were just coming to a large case containing something whitish and labeled, “Very valuable indeed,” when a messenger came to tell the Curator that a soldier was waiting with valuable curiosities taken as loot from the enemy.
 
 ===Chinese===
-他们正走到一个大展柜跟前，里面装着一件微微发白的东西，标签写着"确属非常珍贵"，恰好有个信差来禀报馆长：外面有个士兵等着，带来了从敌人那儿缴获的贵重珍品。
+他们正走到一个大展柜跟前，里面装着一件微微发白的东西，标签写着“确属非常珍贵”，恰好有个信差来禀报馆长：外面有个士兵等着，带来了从敌人那儿缴获的贵重珍品。
 
 ===Original===
 “Excuse me one moment,” said the Curator, and left them.
 
 ===Chinese===
-"失陪片刻。"馆长说着，撇下他们走了。
+“失陪片刻。”馆长说着，撇下他们走了。
 
 ===Original===
 “*I* arranged that,” said Ulfin, “quick, before he returns﻿—take your coats if you know any spell to remove the case.”
 
 ===Chinese===
-"这是*我*安排下的。"乌尔芬说，"快，趁他没回来——你们要是会什么咒语能挪开罩子，就把甲衣取走。"
+“这是*我*安排下的。”乌尔芬说，“快，趁他没回来——你们要是会什么咒语能挪开罩子，就把甲衣取走。”
 
 ===Original===
 The Princess laughed and laid her hand on the glassy dome, and lo! it broke and disappeared as a bubble does when you touch it.
@@ -7027,37 +7033,37 @@ The Princess laughed and laid her hand on the glassy dome, and lo! it broke and 
 “Magic,” whispered Ulfin.
 
 ===Chinese===
-"魔法。"乌尔芬悄声说。
+“魔法。”乌尔芬悄声说。
 
 ===Original===
 “Not magic,” said the Princess. “Your cases are only bubbles.”
 
 ===Chinese===
-"不是魔法，"公主说，"你们的罩子不过是些泡泡罢了。"
+“不是魔法，”公主说，“你们的罩子不过是些泡泡罢了。”
 
 ===Original===
 “And I never knew,” said Ulfin.
 
 ===Chinese===
-"我竟一直不知道。"乌尔芬说。
+“我竟一直不知道。”乌尔芬说。
 
 ===Original===
 “No,” said the Princess, “because you never dared to touch them.”
 
 ===Chinese===
-"是啊，"公主说，"因为你们从来不敢碰它们。"
+“是啊，”公主说，“因为你们从来不敢碰它们。”
 
 ===Original===
 The children were already busy pulling the coats off the ruby slab where they lay. “Here’s Cathay’s,” whispered Mavis.
 
 ===Chinese===
-孩子们早已忙着把甲衣从摊放它们的红宝石台板上拽下来。"这件是凯西的。"梅维斯低声说。
+孩子们早已忙着把甲衣从摊放它们的红宝石台板上拽下来。“这件是凯西的。”梅维斯低声说。
 
 ===Original===
 The Princess snatched it and her own pearly coat which, in one quick movement, she put on and buttoned over Cathay’s little folded coat, holding this against her. “Quick,” she said, “put yours on, all of you. Take your mer-tails on your arms.”
 
 ===Chinese===
-公主一把抓过它，又抓过她自己那件珠光甲衣，手疾眼快，把珠光甲衣穿在身上，扣上纽扣，罩在凯西那件叠得小小的甲衣外面，把它贴身掩在怀里。"快，"她说，"你们全都把自己那件穿上。鱼尾都搭在胳膊上带走。"
+公主一把抓过它，又抓过她自己那件珠光甲衣，手疾眼快，把珠光甲衣穿在身上，扣上纽扣，罩在凯西那件叠得小小的甲衣外面，把它贴身掩在怀里。“快，”她说，“你们全都把自己那件穿上。鱼尾都搭在胳膊上带走。”
 
 ===Original===
 They did. The soldiers at the end of the long hall had noticed the movements and came charging up toward them.
@@ -7069,7 +7075,7 @@ They did. The soldiers at the end of the long hall had noticed the movements and
 “Quick, quick!” said the Princess, “now﻿—altogether. One, two, three. Press your third buttons.”
 
 ===Chinese===
-"快，快！"公主说，"现在——一起来。一，二，三。按你们的第三颗纽扣。"
+“快，快！”公主说，“现在——一起来。一，二，三。按你们的第三颗纽扣。”
 
 ===Original===
 The children did, and the soldiers tearing up the hall to arrest the breakers of the cases of the Museum﻿—for by this time they could see what had happened﻿—almost fell over each other in their confusion. For there, where a moment ago had been four children with fin-tail fetters, was now empty space, and beside the rifled Museum case stood only Ulfin.
@@ -7086,25 +7092,25 @@ And then an odd thing happened. Out of nowhere, as it seemed, a little pearly co
 “Put it on,” said a voice from invisibility, “put it on,” and Ulfin did put it on.
 
 ===Chinese===
-"穿上它。"一个声音从无形之处传来，"穿上它。"乌尔芬果真把它穿上了。
+“穿上它。”一个声音从无形之处传来，“穿上它。”乌尔芬果真把它穿上了。
 
 ===Original===
 The soldiers were close upon him. “Press the third button,” cried the Princess, and Ulfin did so. But as his right hand sought the button, the foremost soldier caught his left arm with the bitter cry﻿—
 
 ===Chinese===
-士兵们眼看就要扑到他身上。"按第三颗纽扣。"公主喊道。乌尔芬的右手刚去摸纽扣，冲在最前头的士兵已一把揪住他的左臂，恨声喊道——
+士兵们眼看就要扑到他身上。“按第三颗纽扣。”公主喊道。乌尔芬的右手刚去摸纽扣，冲在最前头的士兵已一把揪住他的左臂，恨声喊道——
 
 ===Original===
 “Traitor, I arrest you in the King’s name,” and though he could now not see that he was holding anything, he could feel that he was, and he held on.
 
 ===Chinese===
-"叛徒，我以国王的名义逮捕你。"虽说这会儿他已经看不见自己抓着什么，却觉出手里有东西，便死死攥住不放。
+“叛徒，我以国王的名义逮捕你。”虽说这会儿他已经看不见自己抓着什么，却觉出手里有东西，便死死攥住不放。
 
 ===Original===
 “The last button, Ulfin,” cried the voice of the unseen Princess, “press the last button,” and next moment the soldier, breathless with amazement and terror, was looking stupidly at his empty hand. Ulfin, as well as the three children and the Princess, was not only invisible but intangible, the soldiers could not see or feel anything.
 
 ===Chinese===
-"最后一颗纽扣，乌尔芬。"看不见的公主的声音喊道，"按最后一颗纽扣。"下一刹那，那士兵惊骇交加，气都喘不过来，呆呆地望着自己空空如也的手。乌尔芬同三个孩子和公主一样，不但隐形，而且无形无质，士兵们什么也看不见、什么也摸不着了。
+“最后一颗纽扣，乌尔芬。”看不见的公主的声音喊道，“按最后一颗纽扣。”下一刹那，那士兵惊骇交加，气都喘不过来，呆呆地望着自己空空如也的手。乌尔芬同三个孩子和公主一样，不但隐形，而且无形无质，士兵们什么也看不见、什么也摸不着了。
 
 ===Original===
 And what is more, neither could the Princess or the children or Ulfin.
@@ -7116,49 +7122,49 @@ And what is more, neither could the Princess or the children or Ulfin.
 “Oh, where are you? Where am I?” cried Mavis.
 
 ===Chinese===
-"哦，你在哪儿？我又在哪儿？"梅维斯喊道。
+“哦，你在哪儿？我又在哪儿？”梅维斯喊道。
 
 ===Original===
 “Silence,” said the Princess, “we must keep together by our voices, but that is dangerous. *A la porte!*” she added. How fortunate it was that none of the soldiers understood French!
 
 ===Chinese===
-"静一静。"公主说，"咱们只有靠声音聚拢，可这太危险。*A la porte!*"她又添了一句。亏得士兵们谁也不懂法语！
+“静一静。”公主说，“咱们只有靠声音聚拢，可这太危险。*A la porte!*”她又添了一句。亏得士兵们谁也不懂法语！
 
 ===Original===
 As the five were invisible and intangible and as the soldiers were neither, it was easy to avoid them and to get to the arched doorway. The Princess got there first. There was no enemy near﻿—all the soldiers were crowding around the rifled Museum case, talking and wondering, the soldier who had seized Ulfin explaining again and again how he had had the caitiff by the arm, “as solid as solid, and then, all in a minute, there was nothing﻿—nothing at all,” and his comrades trying their best to believe him. The Princess just waited, saying, “Are you there?” every three seconds, as though she had been at the telephone.
 
 ===Chinese===
-这五位既看不见又摸不着，士兵们却两样都不缺，要避开他们、走到拱门那儿，本来容易得很。公主第一个到了。附近没有一个敌人——士兵们全都拥在被劫掠一空的博物馆柜子四周，议论纷纷，啧啧称奇；揪过乌尔芬的那个士兵一遍又一遍地讲，他分明攥着那家伙的胳膊，"结结实实的，忽然间，一眨眼，就什么都没有了——什么都没有了"，他的弟兄们则竭尽全力想相信他的话。公主只管等着，每三秒钟问一声："你在吗？"就像在打电话一般。
+这五位既看不见又摸不着，士兵们却两样都不缺，要避开他们、走到拱门那儿，本来容易得很。公主第一个到了。附近没有一个敌人——士兵们全都拥在被劫掠一空的博物馆柜子四周，议论纷纷，啧啧称奇；揪过乌尔芬的那个士兵一遍又一遍地讲，他分明攥着那家伙的胳膊，“结结实实的，忽然间，一眨眼，就什么都没有了——什么都没有了”，他的弟兄们则竭尽全力想相信他的话。公主只管等着，每三秒钟问一声：“你在吗？”就像在打电话一般。
 
 ===Original===
 “Are you there?” said the Princess for the twenty-seventh time. And then Ulfin said, “I am here, Princess.”
 
 ===Chinese===
-"你在吗？"公主问到第二十七遍，乌尔芬终于说："我在，公主。"
+“你在吗？”公主问到第二十七遍，乌尔芬终于说：“我在，公主。”
 
 ===Original===
 “We must have connecting links,” she said﻿—“bits of seaweed would do. If you hold a piece of seaweed in your hand I will take hold of the other end of it. We cannot feel the touch of each other’s hands, but we shall feel the seaweed, and you will know, by its being drawn tight that I have hold of the other end. Get some pieces for the children, too. Good stout seaweed, such as you made the nets of with which you captured us.”
 
 ===Chinese===
-"咱们得有互相连着的链环。"她说——"几段海草就行。你手里攥住一段海草，我攥住另一头。咱们彼此的手碰不到一块儿，可海草摸得着，海草一绷紧，你就知道我这头攥住了。也给孩子们备几段。要结实的好海草，就照你们织网逮咱们用的那种。"
+“咱们得有互相连着的链环。”她说——“几段海草就行。你手里攥住一段海草，我攥住另一头。咱们彼此的手碰不到一块儿，可海草摸得着，海草一绷紧，你就知道我这头攥住了。也给孩子们备几段。要结实的好海草，就照你们织网逮咱们用的那种。”
 
 ===Original===
 “Ah, Princess,” he said, “how can I regret that enough? And yet how can I regret it at all since it has brought you to me.”
 
 ===Chinese===
-"唉，公主啊，"他说，"这事我悔也悔不过来！可话说回来，我又怎么能有半分悔意呢——正是它把您带到了我身边。"
+“唉，公主啊，”他说，“这事我悔也悔不过来！可话说回来，我又怎么能有半分悔意呢——正是它把您带到了我身边。”
 
 ===Original===
 “Peace, foolish child,” said the Princess, and Ulfin’s heart leaped for joy because, when a Princess calls a grown-up man “child,” it means that she likes him more than a little, or else, of course, she would not take such a liberty. “But the seaweed,” she added, “there is no time to lose.”
 
 ===Chinese===
-"安静点儿，傻孩子。"公主说。乌尔芬的心欢喜得直跳，因为一位公主管一个长大成人的男人叫"孩子"，意思就是她喜欢他，喜欢得不止一点点——不然的话，她当然不会这样放肆。"不过海草，"她补了一句，"一刻也耽搁不得。"
+“安静点儿，傻孩子。”公主说。乌尔芬的心欢喜得直跳，因为一位公主管一个长大成人的男人叫“孩子”，意思就是她喜欢他，喜欢得不止一点点——不然的话，她当然不会这样放肆。“不过海草，”她补了一句，“一刻也耽搁不得。”
 
 ===Original===
 “I have some in my pocket,” said Ulfin, blushing, only she could not see that. “They keep me busy making nets in my spare time﻿—I always have some string in my pocket.”
 
 ===Chinese===
-"我口袋里就有。"乌尔芬说，脸都红了，只是她看不见。"他们叫我一有空就织网——我口袋里向来揣着些草绳。"
+“我口袋里就有。”乌尔芬说，脸都红了，只是她看不见。“他们叫我一有空就织网——我口袋里向来揣着些草绳。”
 
 ===Original===
 A piece of stringy seaweed suddenly became visible as Ulfin took it out of his invisible pocket, which, of course, had the property of making its contents invisible too, so long as they remained in it. It floated toward the Princess, who caught the end nearest to her and held it fast.
@@ -7170,7 +7176,7 @@ A piece of stringy seaweed suddenly became visible as Ulfin took it out of his i
 “Where are you?” said a small voice.
 
 ===Chinese===
-"你在哪儿呀？"一个小小的声音问。
+“你在哪儿呀？”一个小小的声音问。
 
 ===Original===
 It was Mavis﻿—and almost at once Francis and Bernard were there too. The seaweed chain was explained to them, and they each held fast to their ends of the seaweed links. So that when the soldiers, a little late in the day, owing to the careful management of Ulfin’s friend, reached the front door, there was nothing to be seen but four bits of seaweed floating down the street, which, of course, was the sort of thing that nobody could possibly notice unless they *knew*.
@@ -7182,13 +7188,13 @@ It was Mavis﻿—and almost at once Francis and Bernard were there too. The sea
 The bits of seaweed went drifting to the Barracks, and no one noticed that they floated on to the stables and that invisible hands loosed the halters of five Sea Horses. The soldier who ought to have been looking after the horses was deeply engaged in a game of Animal Grab with a comrade. The cards were of narwhal ivory, very fine, indeed, and jeweled on every pip. The invisible hands saddled the Sea Horses and invisible forms sprang to the saddles, and urged the horses forward.
 
 ===Chinese===
-那几段海草一路飘进了营房，谁也没有留意它们又飘进了马厩，更没人瞧见几双看不见的手解开了五匹海马的缰绳。本该看马的士兵，正同一名伙伴埋头玩"动物抢牌"（Animal Grab）玩得起劲。牌是独角鲸牙做的，讲究极了，牌面上每个点子都嵌着宝石。看不见的手给海马备好鞍，几副看不见的身子一跃上鞍，催马便行。
+那几段海草一路飘进了营房，谁也没有留意它们又飘进了马厩，更没人瞧见几双看不见的手解开了五匹海马的缰绳。本该看马的士兵，正同一名伙伴埋头玩“动物抢牌”（Animal Grab）玩得起劲。牌是独角鲸牙做的，讲究极了，牌面上每个点子都嵌着宝石。看不见的手给海马备好鞍，几副看不见的身子一跃上鞍，催马便行。
 
 ===Original===
 The unfortunate Animal Grabber was roused from his game by the sight of five retreating steeds﻿—saddled and bridled indeed, but, as far as he could see, riderless, and long before other horses could be got out and saddled the fugitives were out of sight and pursuit was vain. Just as before they went across country to the rock cut and then swam up, holding by the linking seaweed.
 
 ===Chinese===
-那位倒霉的"动物抢牌"玩家，一抬眼瞥见五匹骏马扬长而去——鞍辔俱全，在他眼里却不见骑手——顿时从牌局里惊跳起来。等旁的海马再牵出来、备好鞍，逃亡者早已无影无踪，追赶也是徒劳。同上回一样，他们越野穿行，到凿岩坡道跟前，攥着相连的海草一路游了上去。
+那位倒霉的“动物抢牌”玩家，一抬眼瞥见五匹骏马扬长而去——鞍辔俱全，在他眼里却不见骑手——顿时从牌局里惊跳起来。等旁的海马再牵出来、备好鞍，逃亡者早已无影无踪，追赶也是徒劳。同上回一样，他们越野穿行，到凿岩坡道跟前，攥着相连的海草一路游了上去。
 
 ===Original===
 Because it was Tuesday and nearly two o’clock, the Professor of Conchology was making ready to receive pupils, which he did in an arbor of coral of various shades of pink, surrounded by specimen shells of all the simpler species. He was alone in the garden, and as they neared him, the Princess, the three children and Ulfin touched the necessary buttons and became once more visible and tangible.
@@ -7200,13 +7206,13 @@ Because it was Tuesday and nearly two o’clock, the Professor of Conchology was
 “Ha,” said the Professor, but without surprise. “Magic. A very neat trick, my dears, and excellently done.”
 
 ===Chinese===
-"哈。"教授说，却毫无惊讶之意。"魔法。好一手干净利落的戏法，亲爱的孩子们，干得漂亮极了。"
+“哈。”教授说，却毫无惊讶之意。“魔法。好一手干净利落的戏法，亲爱的孩子们，干得漂亮极了。”
 
 ===Original===
 “You need not remove your jacket,” he added to Ulfin, who was pulling off his pearly coat. “The mental exercises in which we propose to engage do not require gymnasium costume.”
 
 ===Chinese===
-"你不必脱外衣。"他又对正往下扒那件珠光甲衣的乌尔芬说，"我们接下来要做的是头脑操练，用不着体操的装束。"
+“你不必脱外衣。”他又对正往下扒那件珠光甲衣的乌尔芬说，“我们接下来要做的是头脑操练，用不着体操的装束。”
 
 ===Original===
 But Ulfin went on taking off his coat, and when it was off he handed it to the Princess, who at once felt in its inner pocket, pulled out a little golden case and held it toward the Professor. It has been well said that no charm on earth﻿—I mean underwater﻿—is strong enough to make one forget one’s antidote. The moment the Professor’s eye fell on the little golden case, he held out his hand for it, and the Princess gave it to him. He opened it, and without hesitation as without haste, swallowed the charm.
@@ -7224,7 +7230,7 @@ Next moment the Princess was clasped in his arms, and the moment after that, sti
 “I know, my child, I know,” he said. “You have brought me the charm which gives back to me my memory and makes a King of Merland out of a Professor of Conchology. But why, oh why, did you not bring me my coat﻿—my pearly coat?” said the King, “it was in the case with the others.”
 
 ===Chinese===
-"我知道，我的孩子，我知道。"他说，"你给我带来了护符，它把记忆还给了我，把一个贝类学教授重新变成了人鱼国的国王。可是为什么，哦，为什么，你不把我的甲衣也带来——我那件珠光甲衣？"国王说，"它本来同其余的那些一起，就在柜子里。"
+“我知道，我的孩子，我知道。”他说，“你给我带来了护符，它把记忆还给了我，把一个贝类学教授重新变成了人鱼国的国王。可是为什么，哦，为什么，你不把我的甲衣也带来——我那件珠光甲衣？”国王说，“它本来同其余的那些一起，就在柜子里。”
 
 ===Original===
 No one had thought of it, and everyone felt and looked exceedingly silly, and no one spoke till Ulfin said, holding out the coat which the Princess had given back to him﻿—
@@ -7236,43 +7242,43 @@ No one had thought of it, and everyone felt and looked exceedingly silly, and no
 “You will have this coat, Majesty. I have no right to the magic garments of your country.”
 
 ===Chinese===
-"陛下就请收下这件甲衣。贵国的魔法衣裳，我无权占用。"
+“陛下就请收下这件甲衣。贵国的魔法衣裳，我无权占用。”
 
 ===Original===
 “But,” said Francis, “you need the coat more than anybody. The King shall have mine﻿—I shan’t want it if you’ll let me go and ask for an interview with the King of the Under Folk.”
 
 ===Chinese===
-"可是，"弗朗西斯说，"您比谁都需要甲衣。国王就拿我这件吧——只要你们肯让我去求见深渊族国王，我就用不着它了。"
+“可是，”弗朗西斯说，“您比谁都需要甲衣。国王就拿我这件吧——只要你们肯让我去求见深渊族国王，我就用不着它了。”
 
 ===Original===
 “No, have mine,” said Mavis﻿—and “have mine,” said Bernard, and the Princess said, “Of course my Father will have mine.” So they all protested at once. But the King raised his hand, and there was silence, and they saw that he no longer looked only a noble and learned gentleman, but that he looked every inch a King.
 
 ===Chinese===
-"不，用我的。"梅维斯说。"用我的。"伯纳德说。公主则说："我父王当然用我的。"一时间大家争让起来。可国王一举手，四下便肃静了。他们这才看出，他如今看上去已不只是一位高贵博学的绅士，而是浑身上下、十足十的一位国王。
+“不，用我的。”梅维斯说。“用我的。”伯纳德说。公主则说：“我父王当然用我的。”一时间大家争让起来。可国王一举手，四下便肃静了。他们这才看出，他如今看上去已不只是一位高贵博学的绅士，而是浑身上下、十足十的一位国王。
 
 ===Original===
 “Silence,” he said, “if anyone speaks with the King and Queen of this land it is fitting that it should be I. See, we will go out by the back door, so as to avoid the other pupils who will soon be arriving in their thousands, for my Conchology Course is very popular. And as we go, tell me who is this man of the Under Folk who seems to be one of you”﻿—(“I am the Princess’ servant,” Ulfin put in)﻿—“and why you desire to speak with the King of this land.”
 
 ===Chinese===
-"肃静。"他说，"若要同这片国土的国王和王后讲话，相宜的人也理当是我。这样吧，我们从后门出去，免得撞上别的学童——他们转眼就要成千上万地涌来，因为我的贝类学课程大得人心。一路走，一路告诉我：这个深渊族人是谁，瞧着倒像你们一伙的"——（"我是公主的仆人。"乌尔芬插口道）——"还有，你们为什么想同这个国家的国王说话。"
+“肃静。”他说，“若要同这片国土的国王和王后讲话，相宜的人也理当是我。这样吧，我们从后门出去，免得撞上别的学童——他们转眼就要成千上万地涌来，因为我的贝类学课程大得人心。一路走，一路告诉我：这个深渊族人是谁，瞧着倒像你们一伙的”——（“我是公主的仆人。”乌尔芬插口道）——“还有，你们为什么想同这个国家的国王说话。”
 
 ===Original===
 So they made great haste to go out by the back way so as not to meet the Conchology students, and cautiously crept up to their horses﻿—and, of course, the biggest and best horse was given to the King to ride. But when he saw how awkwardly their false tails adapted themselves to the saddle he said, “My daughter, you can remove these fetters.”
 
 ===Chinese===
-于是他们急急从后路出去，免得撞见贝类学的学生，又蹑手蹑脚、悄悄摸到他们的海马跟前——自然，最大最好的那匹让给了国王骑。可他一见那些假尾巴搭上马鞍时那副别扭相，便道："我的女儿，你能解掉这些镣铐。"
+于是他们急急从后路出去，免得撞见贝类学的学生，又蹑手蹑脚、悄悄摸到他们的海马跟前——自然，最大最好的那匹让给了国王骑。可他一见那些假尾巴搭上马鞍时那副别扭相，便道：“我的女儿，你能解掉这些镣铐。”
 
 ===Original===
 “How?” said she. “My shell knife won’t cut them.”
 
 ===Chinese===
-"怎么解？"她说，"我的贝壳刀割不断。"
+“怎么解？”她说，“我的贝壳刀割不断。”
 
 ===Original===
 “Bite through the strings of them with your little sharp teeth,” said the King, “nothing but Princess teeth is sharp enough to cut through them. No, my son﻿—it is not degrading. A true Princess cannot be degraded by anything that is for the good of her subjects and her friends.”
 
 ===Chinese===
-"用你那口尖尖的小牙，把系绳一根根咬断。"国王说，"唯有公主的牙齿才够尖利，啃得断它们。不，我的孩子——这并不辱没人。一位真正的公主，凡是为了臣民和朋友的益处去做的事，没有一件能辱没了她。"
+“用你那口尖尖的小牙，把系绳一根根咬断。”国王说，“唯有公主的牙齿才够尖利，啃得断它们。不，我的孩子——这并不辱没人。一位真正的公主，凡是为了臣民和朋友的益处去做的事，没有一件能辱没了她。”
 
 ===Original===
 So the Mer Princess willingly bit through the strings of the false tails﻿—and everybody put on his or her proper tail again, with great comfort and enjoyment﻿—and they all swam toward the town.
@@ -7290,7 +7296,7 @@ And as they went they heard a great noise of shouting, and saw parties of Under 
 “I must make haste,” said the King, “and see to it that our Peace Conference be not too late”﻿—so they hurried on.
 
 ===Chinese===
-"我得抓紧了，"国王说，"务必别让我们的和平会议开得太迟。"于是他们加紧赶路。
+“我得抓紧了，”国王说，“务必别让我们的和平会议开得太迟。”于是他们加紧赶路。
 
 ===Original===
 And the noise grew louder and louder, and the crowds of flying Under Folk thicker and fleeter, and by and by Ulfin made them stand back under the arch of the Astrologers’ Tower to see what it was from which they fled. And there, along the streets of the great city of the Under Folk, came the flash of swords and the swirl of banners and the army of the Mer Folk came along between the great buildings of their foes, and on their helmets was the light of victory, and at their head, proud and splendid, rode the Princess Maia and﻿—Reuben.
@@ -7302,19 +7308,19 @@ And the noise grew louder and louder, and the crowds of flying Under Folk thicke
 “Oh﻿—Reuben, Reuben! We’re saved,” called Mavis, and would have darted out, but Francis put his hand over her mouth.
 
 ===Chinese===
-"哦——鲁本，鲁本！我们得救了。"梅维斯喊着就要冲出去，弗朗西斯一把捂住了她的嘴。
+“哦——鲁本，鲁本！我们得救了。”梅维斯喊着就要冲出去，弗朗西斯一把捂住了她的嘴。
 
 ===Original===
 “Stop!” he said, “don’t you remember we promised not to escape without the Queen’s permission? Quick, quick to the Palace, to make peace before our armies can attack it.”
 
 ===Chinese===
-"站住！"他说，"你们不记得吗，咱们答应过，不奉女王恩准决不逃走。快，快去王宫，赶在咱们的军队攻打它之前，把和平谈成。"
+“站住！”他说，“你们不记得吗，咱们答应过，不奉女王恩准决不逃走。快，快去王宫，赶在咱们的军队攻打它之前，把和平谈成。”
 
 ===Original===
 “You speak well,” said the Mer King. And Ulfin said, “This is no time for ceremony. Quick, quick, I will take you in by the tradesmen’s entrance.” And, turning their backs on that splendid and victorious procession, they marched to the back entrance of the royal Palace.
 
 ===Chinese===
-"你说得好。"人鱼国王说。乌尔芬说："这时候讲不得虚礼了。快，快，我带你们从下人进出的边门进宫。"于是他们背对那支凯旋辉煌的队伍，向王宫的后门走去。
+“你说得好。”人鱼国王说。乌尔芬说：“这时候讲不得虚礼了。快，快，我带你们从下人进出的边门进宫。”于是他们背对那支凯旋辉煌的队伍，向王宫的后门走去。
 
 ## XII The End / 十二、结局
 
@@ -7526,7 +7532,7 @@ But Francis was not to be found; it was only his name which was presented to the
 It was a glorious banquet. The only blot on its rapturous splendor was the fact that Cathay still remained Fido, the Queen’s pet﻿—and her eyes were still those cold, unremembering eyes which her brothers and sister could not bear to meet. Reuben sat at the right hand of the Queen, and from the moment he took his place there he seemed to think of no one else. He talked with her, sensibly and modestly, and Francis remarked that during his stay in Merland Reuben had learned to talk as you do, and not in the language of gypsy circus-people. The Commander-in-Chief of the Forces of the Under Folk sat at the left hand of his King. The King of the Mer Folk sat between his happy daughters, and the children sat together between the Chief Astrologer and the Curator of the Museum of Foreign Curiosities, who was more pleased to see them again than he had ever expected to be, and much more friendly than they had ever hoped to find him. Everyone was extremely happy, even Fido-which-was-Cathay, who sat on the Queen’s lap and was fed with delicacies from the Queen’s own plate.
 
 ===Chinese===
-那是一场盛大辉煌的宴会。唯一败兴的，是凯西仍旧是女王的爱宠菲多——她那双眼睛，依旧是那种冷冷的、不认人的眼睛，她的哥哥姐姐怎么也不忍心去对视。鲁本坐在女王右首；从落座那一刻起，他仿佛心里就再没有第二个人了。他同女王交谈，谈得有见地而又谦逊；弗朗西斯评论说，鲁本在人鱼国住的这一阵，学会了像你们这样说话，不再操那口吉普赛马戏班的腔调了。深渊族全军总司令坐在他的国王左首。人鱼族国王坐在他那两个喜气洋洋的女儿中间。孩子们则一块儿坐在御前大星官和外国奇珍博物馆馆长之间——那位馆长重见他们时那份欢喜，连他自己都始料未及；那份亲热劲儿，也远超出孩子们敢于指望的。人人都快活极了，连如今唤作菲多的凯西也不例外：她坐在女王膝上，专享女王自己碟中的珍馐美味。
+那是一场盛大辉煌的宴会。唯一败兴的，是凯西仍旧是女王的爱宠菲多——她那双眼睛，依旧是那种冷冷的、不认人的眼睛，她的哥哥姐姐怎么也不忍心去对视。鲁本坐在女王右首；从落座那一刻起，他仿佛心里就再没有第二个人了。他同女王交谈，谈得有见地而又谦逊；弗朗西斯评论说，鲁本在人鱼国住的这一阵，学会了像你们这样说话，不再操那口吉卜赛马戏班的腔调了。深渊族全军总司令坐在他的国王左首。人鱼族国王坐在他那两个喜气洋洋的女儿中间。孩子们则一块儿坐在御前大星官和外国奇珍博物馆馆长之间——那位馆长重见他们时那份欢喜，连他自己都始料未及；那份亲热劲儿，也远超出孩子们敢于指望的。人人都快活极了，连如今唤作菲多的凯西也不例外：她坐在女王膝上，专享女王自己碟中的珍馐美味。
 
 ===Original===
 It was at about the middle of the feast, just after everybody had drunk the health of the two Commanders-in-Chief, amid tempestuous applause, that a serving-fish whispered behind his fin to the Under Folk Queen:
@@ -7562,7 +7568,7 @@ The King took them, and feeling in the pocket of the coat drew out three golden 
 The Queen could not but agree﻿—though her heart was sore at losing the little Fido-Kathleen, of whom she had grown so fond. But she was hoping that Reuben would consent to let her adopt him, and be more to her than many Fidos. She administered the charm herself, and the moment Cathay had swallowed it the royal arms were loosened, and the Queen expected her pet to fly to her brothers and sister. But to Cathay it was as though only an instant had passed since she came into that hall, a prisoner. So that when suddenly she saw her brothers and sister honored guests at what was unmistakably a very grand and happy festival, and found herself in the place of honor on the very lap of the Queen, she only snuggled closer to that royal lady and called out very loud and clear, “Hullo, Mavis! Here’s a jolly transformation scene. That was a magic drink she gave us and it’s made everybody jolly and friends﻿—I am glad. You dear Queen,” she added, “it is nice of you to nurse me.”
 
 ===Chinese===
-女王不能不容应——尽管一想到要失去小菲多——小凯思琳——她就心头发酸，她早已疼极了这孩子。好在她还盼着鲁本肯让她收养，那样他对她的情分，赛过十个菲多。她亲手喂下了那道魔咒；凯西刚一咽下去，王家的臂膀便松开了。女王满心等着她的爱宠扑向哥哥姐姐。可对凯西来说，从她被当作俘虏带进这座大厅，到此刻，仿佛只过了一眨眼的工夫。所以，当她猛然看见哥哥姐姐成了这场明明白白又盛大又欢喜的宴席上的贵客，又发觉自己正坐在荣耀的位子上——女王的膝头——她只是往那位王家贵妇怀里偎得更紧，又清又亮地大声喊道：“喂，梅维斯！这场大变戏法可真带劲。她方才给我们喝的是一种魔水，把大家都变得高高兴兴、和和好好——我真高兴。亲爱的女王，”她添了一句，“你这样疼我、照看我，真好。”
+女王不能不答应——尽管一想到要失去小菲多——小凯思琳——她就心头发酸，她早已疼极了这孩子。好在她还盼着鲁本肯让她收养，那样他对她的情分，赛过十个菲多。她亲手喂下了那道魔咒；凯西刚一咽下去，王家的臂膀便松开了。女王满心等着她的爱宠扑向哥哥姐姐。可对凯西来说，从她被当作俘虏带进这座大厅，到此刻，仿佛只过了一眨眼的工夫。所以，当她猛然看见哥哥姐姐成了这场明明白白又盛大又欢喜的宴席上的贵客，又发觉自己正坐在荣耀的位子上——女王的膝头——她只是往那位王家贵妇怀里偎得更紧，又清又亮地大声喊道：“喂，梅维斯！这场大变戏法可真带劲。她方才给我们喝的是一种魔水，把大家都变得高高兴兴、和和好好——我真高兴。亲爱的女王，”她添了一句，“你这样疼我、照看我，真好。”
 
 ===Original===
 So everybody was pleased: only Princess Freia looked sad and puzzled and her eyes followed Ulfin as he bowed and made to retire from the royal presence. He had almost reached the door when she spoke quickly in the royal ear that was next to her.
@@ -7598,7 +7604,7 @@ So everybody was pleased: only Princess Freia looked sad and puzzled and her eye
 “If you’ll sit a little nearer to me, Father,” said Maia obligingly, “the young man can sit between you and my sister.”
 
 ===Chinese===
-“父王要是肯往我这边坐近一点儿，”迈亚殷勤地说，“这位年轻人就可以坐在您和我姐姐中间了。”
+“父王要是肯往我这边坐近一点儿，”迈亚殷勤地说，“这位年轻人就可以坐在您和我妹妹中间了。”
 
 ===Original===
 So that is where Ulfin found himself, and that was where he had never dared to hope to be.

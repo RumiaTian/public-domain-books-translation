@@ -1,4 +1,4 @@
-## III
+## III / 第三章
 
 ===Original===
 One impression of those first golden hours that stayed with him always was the certainty with which they had dwelt on the details of their common future; he could see Phillida with her hands on his shoulders explaining earnestly that they must live very near to the Dad﻿—the dear old boy had no one but herself and they mustn’t let him miss her too much. And when Theodore asked, “You don’t think he’ll object to me?” Rathbone’s disapproval was the only possible cloud﻿—which lifted at Phillida’s amused assurance that the old dear wasn’t as blind as all that and, having objections, would have voiced them before it was too late.
@@ -52,7 +52,8 @@ Again he paused so long that Theodore repeated “Only?”
 He was dry and curiously deliberate﻿—leaning back in his chair, speaking quietly, with fingers pressed together.﻿ ﻿… To the end Theodore remembered him like that; a square-jawed man, leaning back in his chair, speaking slowly, unemotionally﻿—the harbinger of infinite misfortune.﻿ ﻿… And himself, the listener, a young man engrossed by his own new happiness; irritated, at first, by the intrusion of that which did not concern it; then (as once before in Vallance’s rooms) uneasy and conscious of a threat.
 
 ===Chinese===
-他语气平淡，出奇地从容——靠在椅背上，轻声说话，手指交叉。……西奥多至死都记得他这副模样；一个方下巴的男人，靠在椅背上，说话缓慢，毫无感情——他是无尽不幸的先兆。……而他自己，这个倾听者，是个沉浸在新婚幸福中的年轻人；起初，他因这无关之事的侵入而恼怒；随后（就像以前在瓦兰斯房间里一样）感到不安，意识到了威胁。
+
+他语气平淡，出奇地从容——靠在椅背上，轻声说话，手指交叉。……西奥多至死都记得他这副模样；一个方下巴的男人，靠在椅背上，说话缓慢，毫无感情——他是无尽不幸的先兆。……而他自己，这个倾听者，是个沉浸在初尝订婚幸福中的年轻人；起初，他因这无关之事的侵入而恼怒；随后（就像以前在瓦兰斯房间里一样）感到不安，意识到了威胁。
 
 ===Original===
 He heard himself asking, “You think it’s﻿—serious?” and saw Rathbone’s mouth twist into the odd semblance of a smile.
@@ -185,6 +186,9 @@ It was his restless delight that made sleep impossible﻿—and he sat at his wi
 Events in the next few days moved rapidly in an atmosphere of tense and rising life; races and peoples were suddenly and acutely意识地 the awareness of their collective life; and the neighbourly quarrel and bitterness of yesterday was forgotten in the new comradeship born of common hatred and common passion for self-sacrifice. There was talk at first, with diplomatists and leader-writers, of a possibility of localizing the conflict; but within forty-eight hours of the issue of the minority protest it was clear that the League would be rent. On one side, as on the other, statesmen were popular only when known to be unyielding in the face of impossible demands; crowds gathered when ministers met to take counsel and greeted them with cries to stand fast. Behind vulgar effervescence and music-hall thunder was faith in a righteous cause; and, as ever, man believed in himself and his cause with a hand on the hilt of his sword. Freedom and justice were suddenly real and attainable swiftly﻿—through violence wrought on their enemies.﻿ ﻿… Humanity, once more, was inspired by ideals that justified the shedding of blood and looked death in the face without fear.
 
 ===Chinese===
+
+---
+
 接下来的几天里，事件在紧张而高涨的生活气氛中迅速发展；种族与民族突然强烈地意识到他们的集体生活；昨天的邻里争吵与苦涩在共同仇恨和共同自我牺牲热情中诞生的新同志情谊中被遗忘。起初，外交官和社论作者们还在谈论局部化冲突的可能性；但在少数派抗议发出后的四十八小时内，很明显联盟将被撕裂。双方的政治家只有在表现出面对不可能要求时毫不屈服才受民众欢迎；当部长们会商时，人群聚集起来，高呼要坚守立场。在庸俗的亢奋和音乐厅的雷鸣背后，是对正义事业的信念；一如既往，人们相信自己和自己的事业，手按剑柄。自由与正义突然变得真实且可迅速实现——通过对敌人施加暴力。……人类再次被那些为流血辩护、无惧死亡的理想所鼓舞。
 
 ===Original===
@@ -204,6 +208,9 @@ At the news young men surged to the recruiting-stations, awaiting their turn for
 Theodore Savage, in the days that followed his betrothal, was kept with his nose to the Distributive grindstone, working long hours of overtime in an atmosphere transformed out of recognition. The languid and formal routine of departments was succeeded by a fever of hurried innovation; gone were the lazy, semi-occupied hours when he had been wont to play with his thoughts of Phillida and the long free evenings that were hers as a matter of course. In the beginning he felt himself curiously removed from the strong, heady atmosphere that affected others like wine. Absorption in Phillida counted for something in his aloofness, but even without it his temperament was essentially averse from the crowd-life; he was stirred by the common desire to be of service, but was conscious of no mounting of energy restless and unsatisfied.﻿ ﻿… Having little conviction or bias in politics, he accepted without question the general version of the origins of conflict and resented, in orthodox fashion, the gross breach of faith and agreement which betrayed long established design. “It had got to be” and “They’ve been getting ready for years” were phrases on the general lip which he saw no reason to discredit; and, with acceptance of the inevitability of conflict, he ceased to find conflict “unthinkable.” In daily intercourse with those to whom it was thinkable, practical, a certainty﻿—to some, in the end, a desirable certainty﻿—Holt’s phrase lost its meaning and became a symbolic extravagance.﻿ ﻿… So far he was caught in the swirl of the crowd-life; but he was never one with it and remained conscious of it always as something that flowed by him, something apart from himself.
 
 ===Chinese===
+
+---
+
 在订婚后的日子里，西奥多·萨维奇埋头于配给局的工作，在完全改变的气氛中长时间加班。部门慵懒而正式的日常被匆忙创新的狂热所取代；那些他惯于思念菲莉达的慵懒、半工作状态的时光消失了，那些原本理所当然属于她的漫长自由夜晚也消失了。起初，他感到自己奇怪地远离了那如酒般影响他人的浓烈气氛。对菲莉达的专注在一定程度上造成了他的疏离，但即使没有它，他的性情本质上也厌恶群体生活；他被服务大众的共同愿望所触动，但并未感到那种不安而未满足的能量在增长。……由于对政治缺乏信念或偏见，他毫无异议地接受了冲突起源的普遍说法，并以正统方式憎恶背信弃义和对长期既定计划的严重背叛。“必须如此”和“他们已经准备了好几年”是人们嘴边的话，他没有理由不相信；随着接受冲突的必然性，他不再觉得冲突“不可想象”。在与那些认为冲突可想象、实际、确定——对某些人来说最终是可喜的确定——的人日常交往中，霍尔特的话失去了意义，成为一种象征性的夸张。……至此，他被卷入了群体生活的漩涡；但他从未与之合一，并始终意识到它是流经他的事物，是与他分离的事物。
 
 ===Original===
@@ -222,7 +229,8 @@ Above all he knew it as something apart when he saw how it had seized and master
 He felt the implied consolation and sympathy﻿—with a twinge of conscience, not entirely sure of deserving it. But for the rigid departmental order, he knew he should have thought it his duty to volunteer and take his share of the danger that others were clamouring to face; but he had not cursed vehemently, like his junior, Cassidy, when Holles, equally blasphemous, burst into the room with the news that enlistment was barred. He thought of Cassidy’s angry blue eyes as he swore that, by hook or by crook, he would find his way into the air-service.﻿ ﻿… Phillida would have sympathized with Cassidy and the flash of her eyes answered his; she too, for the moment, was one with the crowd-life, and there were moments when he felt it was sweeping her away from his hold.
 
 ===Chinese===
-他感受到那隐含的安慰与同情——带着一丝良心不安，并不完全确定自己值得。但若非严格的部门规定，他本应认为志愿参军、承担他人争相面对的危险是他的责任；但他没有像他的下级卡西迪那样激烈咒骂，当同样亵渎的霍勒斯冲进房间宣布征募被禁止时。他想起卡西迪愤怒的蓝眼睛，他发誓无论如何都要进入航空队。……菲莉达会同情卡西迪，她眼神的闪光回应了他的眼神；那一刻，她也与群体生活合一，有时他觉得它正将她从他的掌控中卷走。
+
+他感受到那隐含的安慰与同情——带着一丝良心不安，并不完全确定自己值得。但若非严格的部门规定，他本应认为志愿参军、承担他人争相面对的危险是他的责任；当同样满口脏话的霍勒斯冲进房间宣布禁止入伍时，他却没有像下属卡西迪那样激烈咒骂。他想起卡西迪愤怒的蓝眼睛，他发誓无论如何都要进入航空队。……菲莉达会同情卡西迪，她眼神的闪光回应了他的眼神；那一刻，她也与群体生活合一，有时他觉得它正将她从他的掌控中卷走。
 
 ===Original===
 He felt it most on their last evening, on the night the ultimatum expired; when he came from the office, after hours of overtime, uncertain whether he should find her, wondering whether her excited restlessness had driven her out into the crowds that surged round Whitehall. As he ran up the stairs the sound of a piano drifted from the room above; no definite melody but a vague, irregular striking of chords that came to an end as he entered the room and Phillida looked up, expectant.
@@ -366,7 +374,8 @@ It was just the crowd and its going to and fro that she needed, and she set to w
 He could feel her arm tremble and thrill on his own as they came in sight of the Clock Tower and the swarm of expectant humanity that moved and murmured round Westminster. On him the first impression was of seething insignificance that the Clock Tower dwarfed and the dignity of night reproved; on her, as he knew by the trembling of her fingers, a quickening of life and sensation.﻿ ﻿…
 
 ===Chinese===
-当他看到大本钟和威斯敏斯特周围涌动、低语的期待人群时，他能感觉到她的手臂在他手臂上颤抖和悸动。对他来说，第一印象是沸腾的微不足道，大本钟将其矮化，夜晚的庄严加以责备；对她，正如他从她手指的颤抖所知，是生命与感觉的加速。……
+
+当他们看到大本钟和威斯敏斯特周围涌动、低语的期待人群时，他能感觉到她的手臂在他手臂上颤抖和悸动。对他来说，第一印象是沸腾的微不足道，大本钟将其矮化，夜晚的庄严加以责备；对她，正如他从她手指的颤抖所知，是生命与感觉的加速。……
 
 ===Original===
 They were still at the shifting edges of the crowd when a man’s voice called “Phillida!” and one of her undergraduate cousins linked himself on to their company. For nearly an hour the three moved backwards and forwards﻿—through the hum and mutter of voices, the ceaseless turning of eyes to Big Ben and the shuffling of innumerable feet.﻿ ﻿… When the quarters chimed, there was always a hush; when eleven throbbed solemnly, no man stirred till the last beat died.﻿ ﻿… With silence and arrested movement the massed humanity at the base of the Clock Tower was no longer a seething insignificance; without speech, without motion, it was suddenly dignified﻿—life faced with its destiny and intent upon a Moving Finger.﻿ ﻿…

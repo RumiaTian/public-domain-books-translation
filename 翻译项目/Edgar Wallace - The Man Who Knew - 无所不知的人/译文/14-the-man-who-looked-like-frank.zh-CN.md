@@ -7,7 +7,7 @@ Saul Arthur Mann came back to England full of his news, and found Frank at the l
 
 ===Chinese===
 索尔·阿瑟·曼满载着他的新闻回到英格兰，在杰明街那家小旅馆里找到了安顿下来的弗兰克。弗兰克毫不打断地听他讲完了那封信的故事。
-“当然啦，”小个子接着说，“我径直去了蒙特勒。信纸上没有饭店的抬头，不过把各家饭店用纸的质地一比对，我毫不费力地查出信是从宫殿饭店写出的。领班侍者认识这位雷克斯·霍兰——他是位常客，给小费一贯出手大方，日子过得颇有派头。他说不出他那位主顾的模样，只知道是个举止十分倦怠的年轻人，前一天早晨从荷兰来，一到就打听弗兰克·梅里尔。”
+“当然啦，”小个子接着说，“我径直去了蒙特勒。信纸上没有旅馆的抬头，不过把各家旅馆用纸的质地一比对，我毫不费力地查出信是从宫殿旅馆写出的。领班侍者认识这位雷克斯·霍兰——他是位常客，给小费一贯出手大方，日子过得颇有派头。他说不出他那位主顾的模样，只知道是个举止十分倦怠的年轻人，前一天早晨从荷兰来，一到就打听弗兰克·梅里尔。”
 “从荷兰来的！您确定是早晨？我这么问有特别的缘故。”弗兰克急急地问。
 
 ===Original===
@@ -16,7 +16,7 @@ Saul Arthur Mann came back to England full of his news, and found Frank at the l
 “Obviously from the visitors’ list. The waiter on duty in the writing room remembered having seen him consulting the newspaper. Now, my boy, you have to be perfectly candid with me. What do you know about Rex Holland?”
 
 ===Chinese===
-“不，您这一提我想起来了，不是早晨，是傍晚。第二天早晨他搭北上的火车又走了。”
+“不，你这一提我想起来了，不是早晨，是傍晚。第二天早晨他搭北上的火车又走了。”
 “他怎么会知道我的地址？”弗兰克问。
 “显然是从旅客名单上查到的。阅览室里当班的侍者记得见过他翻报纸。好了，我的孩子，这回你可得对我彻彻底底说实话。关于雷克斯·霍兰，你知道些什么？”
 

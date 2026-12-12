@@ -8,11 +8,12 @@ Its oppression seemed congenial to George; he sat upon the copestone of the ston
 “It’s so nice of you always to dress in the evening, Georgie,” his mother said, her glance resting upon this surface. “Your Uncle George always used to, and so did father, for years; but they both stopped quite a long time ago. Unless there’s some special occasion, it seems to me we don’t see it done any more, except on the stage and in the magazines.”
 
 ===Chinese===
+
 那天傍晚，晚饭过后，乔治同母亲和姑妈范妮一道坐在阳台上。往年夏天，他们傍晚到户外坐，惯常是用房子侧面那方露天的平台，朝着少校家的方向；可那处更清静的退步之地，如今正对着新起的房子里最近的一幢，望过去空空荡荡、突兀逼人；于是谁也没商量，他们便弃了它，挪到前头那座罗马风式的石头凉台上——一个沉闷压人的地方。
 
 这份沉闷倒像是同乔治投缘；他坐在石栏杆的压顶石上，背靠着根石壁柱；那姿势并不舒服，只是僵直；他的沉默也不舒服，只是沉重。不过，在他母亲和姑妈眼里——两位坐在稍远处的藤椅上——他几乎无从辨认，唯有那身晚礼服的前襟，挺得像一方僵硬的白盾。
 
-“小乔治，你天天晚上都换上礼服，真是难得，”他母亲说，目光正落在这方白盾上。“你乔治舅舅从前一向如此，你父亲也是，好些年都是；可他们俩都歇下好久了。若没有什么特别的场合，我看如今已经见不到谁这么做了——戏台上和画报里除外。”
+“小乔治，你天天晚上都换上礼服，真是难得，”他母亲说，目光正落在这方白盾上。“你乔治舅舅从前一向如此，我父亲也是，好些年都是；可他们俩都歇下好久了。若没有什么特别的场合，我看如今已经见不到谁这么做了——戏台上和画报里除外。”
 
 ===Original===
 He made no response, and Isabel, after waiting a little while, as if she expected one, appeared to acquiesce in his mood for silence, and turned her head to gaze thoughtfully out at the street.
@@ -38,11 +39,12 @@ There, in the highway, the evening life of the Midland city had begun. A rising 
 “I am, though!”
 
 ===Chinese===
+
 “为什么？”伊莎贝尔问。
 
 “因为我渐渐开始同意乔治的话了：汽车这东西，与其说是别的，不如说是一阵时髦，而眼下必定正是这时髦的顶点。你知道溜冰是怎样风行起来的——普天之下的人仿佛都往溜冰场里挤——如今只剩几个孩子踩着轮子鞋上学去了。再说，人们也不会容许汽车横行。真的，我看他们会立法治它们。你瞧它们把骑车和驾马兜风糟蹋成什么样；人人看样子都恨透了它们！大家绝不会容忍——断乎不会容忍！当然，这样的祸事若落到尤金头上，我心里也不好受；可要是真见一道法令颁下来，禁止销售汽车，就像禁售暗藏凶器那样，我也不会当真吃惊。”
 
-“范妮！”她的妯娌失声叫道，“你不是当真吧？”
+“范妮！”她的嫂子失声叫道，“你不是当真吧？”
 
 “我可是当真的！”
 

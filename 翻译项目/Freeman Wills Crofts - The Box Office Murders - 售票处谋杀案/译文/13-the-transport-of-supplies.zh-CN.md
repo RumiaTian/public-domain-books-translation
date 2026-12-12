@@ -1,4 +1,4 @@
-## XIII The Transport of Supplies / 十三 补给品的运送
+## XIII The Transport of Supplies / XIII 补给品的运送
 
 ===Original===
 Inspector French continued his stroll along the Embankment until he reached the Yard. There, after an interview with his chief, he got a cheque for ten pounds, and going to the nearest bank, asked for the money to be paid in half crowns. With his pockets weighted down with the silver he went on to the Panopticon and asked for the manager. As a result of his conversation he was shown into a waiting room, where presently he was joined by Molly Moran.
@@ -78,7 +78,7 @@ He simply could not do it! He had been watched too carefully. French did not bel
 
 紧接着，弗伦奇发现自己出了个错。这番推想并没有回答他的问题。韦兰每交给姑娘们一枚半克朗，便换回一枚。那换回来的这些，他怎么脱手？他究竟*怎样*脱手？
 
-他根本脱不了手！他被人盯得太紧了。弗伦奇不相信他连「白雪」那样的小包都递不出去，更何况体积大得多的成袋半克朗！弗伦奇又咒骂了一声，这回是半出声的。
+他根本脱不了手！他被人盯得太紧了。弗伦奇不相信他连「白雪」那样的小包也递得出去，更何况体积大得多的成袋半克朗！弗伦奇又咒骂了一声，这回是半出声的。
 
 「您说什么，弗伦奇先生？」
 
@@ -224,7 +224,7 @@ A wave of excitement swept over French. “Style!” he thought, in high delight
 The manager nodded and in a few moments the young man returned with a voluminous ledger.
 
 ===Chinese===
-「不是，长官，」那个职员答道。「韦兰先生身材瘦小，面包苍白，蓄着浅色的小胡子。他的眼睛很特别，是浅蓝色的，有一种怪里怪气的凝视。」
+「不是，长官，」那个职员答道。「韦兰先生身材瘦小，面色苍白，蓄着浅色的小胡子。他的眼睛很特别，是浅蓝色的，有一种怪里怪气的凝视。」
 
 一阵兴奋掠过弗伦奇全身。「斯泰尔！」他满心欢喜地想道。事情终于开始转动了！
 

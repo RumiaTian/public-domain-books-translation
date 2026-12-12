@@ -38,7 +38,8 @@ But what was the anxiety that covered the faces of all on board, who were now pr
 And he led his uncle into the diversorium; and his uncle was now weeping; and his slaves unpinned his travelling-veil for him and relieved him of his travelling-cloak; and Vettius and Rufus also looked so strange and so gloomy and solemn; and it was as though the air were filled with dread.
 
 ===Chinese===
-可船上众人脸上笼罩的焦虑是怎么回事？他们此刻正准备踏过跳板走上码头。卡图卢斯叔父为什么高举双手、连连摇头，旅行面纱把他围裹得那样滑稽？维提乌斯和鲁弗斯在指手划脚地说些什么？他们为什么都板着那样尴尬的脸上了岸？
+
+可船上众人脸上笼罩的焦虑是怎么回事？他们此刻正准备踏过跳板走上码头。卡图卢斯叔父为什么高举双手、连连摇头，旅行面纱把他围裹得那样滑稽？维提乌斯和鲁弗斯在指手画脚地说些什么？他们为什么都板着那样尴尬的脸上了岸？
 
 “哎呀，卢基乌斯，”卡图卢斯叔父拥抱着他说，“你气色好极了，我亲爱的伙计，好极了，晒得黑红黑红的，活像个宁录（Nimrod）；你的手臂摸着结实，你眼睛发亮，嘴角含着快活的笑，和我们离开巴伊亚时那副模样判若两人。……啊，我亲爱的、亲爱的卢基乌斯！命运女神是瞎子，天道是谜语，我们这些可怜的凡人是残酷诸神的玩物；我们在欢天喜地之中，永远不知道头顶上悬着什么……尤其是在旅途上，亲爱的孩子：我亲爱的孩子，*尤其*是在旅途上！”
 

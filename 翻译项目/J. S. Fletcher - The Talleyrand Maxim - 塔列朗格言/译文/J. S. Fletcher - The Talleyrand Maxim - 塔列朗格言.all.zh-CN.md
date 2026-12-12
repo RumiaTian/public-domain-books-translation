@@ -322,7 +322,7 @@ Pratt shook his head again.
 Eldrick silently motioned his clerk to open the door; together they walked into the room. And Eldrick looked at his quiet figure and wan face, and knew that Pratt was right.
 
 ===Chinese===
-“您拿得准他是死了？——不是晕过去了？”埃尔德里克问。
+“你拿得准他是死了？——不是晕过去了？”埃尔德里克问。
 
 “死了，先生——死透了，”普拉特答道。“我已经给梅尔罗斯医生（Dr. Melrose）挂了电话——他一两分钟就到——市政厅——警察局——也都通知了。您去看看他吗，先生？”
 
@@ -362,9 +362,9 @@ Eldrick silently motioned his clerk to open the door; together they walked into 
 Pratt had not thought of that—he began to think. And while he was thinking, the doctor whom he had summoned came in. He looked at the dead man, asked the clerk a few questions, and was apparently satisfied. “I don’t think there’s any need for an inquest,” he said in reply to Eldrick. “I knew the old man very well—he was much feebler than he would admit. The exertion of coming up these stairs of yours, and the coughing brought on by the fog outside—that was quite enough. Of course, the death will have to be reported in the usual way, but I have no hesitation in giving a certificate. You’ve let the Town Hall people know? Well, the body had better be removed to his rooms—we must send over and tell his housekeeper. He’d no relations in the town, had he?”
 
 ===Chinese===
-“哦，他明儿一早头一趟赶来也来得及——由他自己定吧，”埃尔德里克说。“我说，普拉特，你看需要验尸审理吗？”
+“哦，他明儿一早头一趟赶来也来得及——由他自己定吧，”埃尔德里克说。“我说，普拉特，你看需要验尸审讯吗？”
 
-这一层普拉特倒没想过——他开始盘算起来。他正盘算着，他请的那位医生走了进来。医生看了看死者，问了文书几句话，看样子颇为满意。“我看用不着验尸审理，”他回答埃尔德里克道。“这老头子我熟得很——他的身子骨，比他自己肯承认的虚得多。爬你们那道楼梯费的力气，再加上外头的雾呛出来的咳嗽——光这两样就尽够了。当然，死亡照例得申报，不过开具死亡证明，我是毫无顾虑的。市政厅那边你们通知过了？嗯，遗体最好抬回他住处去——得派人知会他的女管家一声。他在镇上没有亲眷，是吧？”
+这一层普拉特倒没想过——他开始盘算起来。他正盘算着，他请的那位医生走了进来。医生看了看死者，问了文书几句话，看样子颇为满意。“我看用不着验尸审讯，”他回答埃尔德里克道。“这老头子我熟得很——他的身子骨，比他自己肯承认的虚得多。爬你们那道楼梯费的力气，再加上外头的雾呛出来的咳嗽——光这两样就尽够了。当然，死亡照例得申报，不过开具死亡证明，我是毫无顾虑的。市政厅那边你们通知过了？嗯，遗体最好抬回他住处去——得派人知会他的女管家一声。他在镇上没有亲眷，是吧？”
 
 ===Original===
 “Only one in the world that he ever mentioned—his grandson—a young barrister in London,” answered Eldrick. “We’ve just been wiring to him. Here, Pratt, you take these messages now, and get them off. Then we’ll see about making all arrangements. By the by,” he added, as Pratt moved towards the door, “you don’t know what—what he came to see me about?”
@@ -400,7 +400,7 @@ It was past eight o’clock before Pratt was able to go home to his lodgings. Hi
 First of all, the will was a good will. Nothing could upset it. It was absolutely valid. It was not couched in the terms which a solicitor would have employed, but it clearly and plainly expressed John Mallathorpe’s intentions and meanings in respect to the disposal of his property. Nothing could be clearer. The properly appointed trustees were to realize his estate. They were to distribute it according to his specified instructions. It was all as plain as a pikestaff. Pratt, who was a good lawyer, knew what the Probate Court would say to that will if it were ever brought up before it, as he did, a quite satisfactory will. And it was validly executed. Hundreds of people, competent to do so, could swear to John Mallathorpe’s signature; hundreds to Gaukrodger’s; thousands to Marshall’s—who as cashier was always sending his signature broadcast. No, there was nothing to do but to put that into the hands of the trustees named in it, and then. …
 
 ===Chinese===
-首先，这是一份立得住的遗嘱。什么都推翻不了它。它绝对有效。措辞虽不是律师惯用的那套章程，却清清楚楚、明明白白道出了约翰·马拉索普对自己财产处分的心意和盘算。再没有比这更清楚的了。正式指定的受托人须把他的产业变现，再照他明定的指示分发出去。桩桩件件，一望而知。普拉特是个懂行的，深知这份遗嘱若果真呈到遗嘱检验法庭面前，法庭会下什么断语——同他一样：一份无可挑剔的遗嘱。何况它签署手续完备有效。够格作证的人成百上千：能起誓认得约翰·马拉索普签名的，成百；认得高克罗杰的，成百；认得马歇尔的，上千——他当着出纳主任，成天把签名撒向四面八方。所以说，别无二话，只消把这份遗嘱交到其中指名的受托人手上，然后。……
+首先，这是一份立得住的遗嘱。什么都推翻不了它。它绝对有效。措辞虽不是律师惯用的那套章程，却清清楚楚、明明白白道出了约翰·马拉索普对自己财产处分的心意和盘算。再没有比这更清楚的了。正式指定的受托人须把他的产业变现，再照他明定的指示分发出去。桩桩件件，一望而知。普拉特是个懂行的，深知这份遗嘱若果真呈到遗嘱检验法庭面前，法庭会下什么断语——同他一样：一份无可挑剔的遗嘱。何况它签署手续完备有效。够格作证的人成百上千：能起誓认得约翰·马拉索普签名的，成百；认得高克罗杰的，成百；认得马歇尔的，上千——他当着出纳主任，成天把签名撒向四面八方。所以说，别无二话，只消把这份遗嘱交到其中指名的受托人手上，然后……
 
 ===Original===
 Pratt thought next of the two trustees. They were well-known men in the town. They were comparatively young men—about forty. They were men of great energy. Their chief interests were in educational matters—that, no doubt, was why John Mallathorpe had appointed them trustees. Wyatt had been plaguing the town for two years to start commercial schools: Charlesworth was a devoted champion of technical schools. Pratt knew how the hearts of both would leap, if he suddenly told them that enormous funds were at their disposal for the furtherance of their schemes. And he also knew something else—that neither Charlesworth nor Wyatt had the faintest, remotest notion or suspicion that John Mallathorpe had ever made such a will, or they would have moved heaven and earth, pulled down Normandale Grange and Mallathorpe’s Mill, in their efforts to find it.
@@ -486,7 +486,7 @@ Pratt walked in﻿—armed and prepared. He was a clever hand at foreseeing thin
 “Mr. Pratt made himself very useful last night in making arrangements,” remarked Eldrick, looking at Collingwood. “As it is, there is very little to do. There will be no need for any inquest; Melrose has given his certificate. So﻿—there are only the funeral arrangements. We can help you with that matter, of course. But first you’d no doubt like to go to your grandfather’s place and look through his papers? We have his will here, you know﻿—and I’ve already told you its effect.”
 
 ===Chinese===
-“昨晚张罗各项事宜，普拉特先生帮了很大的忙，”埃尔德里克望着科林伍德说。“如今看来，要办的事不多。验尸审理是用不着了；梅尔罗斯已经开了证明。所以——剩下的只有丧葬的安排。这件事我们自然可以帮您料理。不过，您总想先去您祖父的铺子，把他那些文书翻检一遍吧？您知道，他的遗嘱就在我们手里——遗嘱的效力，我也已经对您说过了。”
+“昨晚张罗各项事宜，普拉特先生帮了很大的忙，”埃尔德里克望着科林伍德说。“如今看来，要办的事不多。验尸审讯是用不着了；梅尔罗斯已经开了证明。所以——剩下的只有丧葬的安排。这件事我们自然可以帮您料理。不过，您总想先去您祖父的铺子，把他那些文书翻检一遍吧？您知道，他的遗嘱就在我们手里——遗嘱的效力，我也已经对您说过了。”
 
 ===Original===
 “I’m much obliged to you, Mr. Pratt,” said Collingwood, turning to the clerk. He turned again to Eldrick. “All right,” he went on. “I’ll go over to Quagg Alley. By the by, Mr. Pratt﻿—my grandfather didn’t tell you anything of the reason of his call here?”
@@ -528,13 +528,13 @@ Eldrick and his clerk both shook their heads. No, Mr. Bartle had no business of
 Collingwood thanked him and went off. He had travelled down from London by the earliest morning train, and leaving his portmanteau at the hotel of the Barford terminus, had gone straight to Eldrick & Pascoe’s office; accordingly this was his first visit to the shop in Quagg Alley. But he knew the shop and its surroundings well enough, though he had not been in Barford for some time; he also knew Antony Bartle’s old housekeeper, Mrs. Clough, a rough and ready Yorkshirewoman, who had looked after the old man as long as he, Collingwood, could remember. She received him as calmly as if he had merely stepped across the street to inquire after his grandfather’s health.
 
 ===Chinese===
-科林伍德道了谢，动身走了。他是搭当天头一班早车从伦敦下来的，把旅行皮箱往巴福德车站的旅馆里一寄，便径直奔了埃尔德里克—帕斯科的事务所；因此，夸格巷这爿铺子，他还是头一回登门。不过铺子和左近的环境他熟得很，虽说已有一些日子没回巴福德了；安东尼·巴特尔那位老女管家克拉夫太太（Mrs. Clough），他也认得——一个粗直爽利的约克郡妇人，打他科林伍德记事的时候起，照应老人的一直是她。她迎见他时那份安然，倒好像他不过是穿过一条街来问问祖父的安。
+科林伍德道了谢，动身走了。他是搭当天头一班早车从伦敦下来的，把旅行皮箱往巴福德车站旅馆里一寄，便径直奔了埃尔德里克—帕斯科的事务所；因此，夸格巷这爿铺子，他还是头一回登门。不过铺子和左近的环境他熟得很，虽说已有一些日子没回巴福德了；安东尼·巴特尔那位老女管家克拉夫太太（Mrs. Clough），他也认得——一个粗直爽利的约克郡妇人，打他科林伍德记事的时候起，照应老人的一直是她。她迎见他时那份安然，倒好像他不过是穿过一条街来问问祖父的安。
 
 ===Original===
 “I thowt ye’d be down here first thing, Mestur Collingwood,” she said, as he walked into the parlor at the back of the shop. “Of course, there’s naught to be done except to see after yer grandfather’s burying. I don’t know if ye were surprised or no when t’ lawyers tellygraphed to yer last night? I weren’t surprised to hear what had happened. I’d been expecting summat o’ that sort this last month or two.”
 
 ===Chinese===
-“俺就琢磨着，你今儿一早准得头一个赶到，克林伍德先生，”他走进铺子后身的客堂时，她说。“事到如今，自然没啥可办的了，就剩下张罗你爷爷的丧事。昨儿晚上律师们给你拍电报，你受惊了没有，俺不知道？俺听得出了这么件事，可一点儿也没吃惊。前个把月俺就估摸着，早晚要出这么一桩。”
+“俺就琢磨着，你今儿一早准得头一个赶到，科林伍德先生，”他走进铺子后身的客堂时，她说。“事到如今，自然没啥可办的了，就剩下张罗你爷爷的丧事。昨儿晚上律师们给你拍电报，你受惊了没有，俺不知道？俺听得出了这么件事，可一点儿也没吃惊。前个把月俺就估摸着，早晚要出这么一桩。”
 
 ===Original===
 “You mean﻿—he was failing?” asked Collingwood.
@@ -546,7 +546,7 @@ Collingwood thanked him and went off. He had travelled down from London by the e
 “He were gettin’ feebler and feebler every day,” said the housekeeper. “But nobody dare say so to him, and he wouldn’t admit it hisself. He were that theer high-spirited ’at he did things same as if he were a young man. But I knew how it ’ud be in the end﻿—and so it has been﻿—I knew he’d go off all of a sudden. And of course I had all in readiness﻿—when they brought him back last night there was naught to do but lay him out. Me and Mrs. Thompson next door, did it, i’ no time. Wheer will you be for buryin’ him, Mestur Collingwood?”
 
 ===Chinese===
-“他一天虚似一天、一天弱似一天，”女管家说。“可谁也不敢当他面儿说，他自己也死不肯认。他那心气儿高着呢，做起事来还只当自己是个年轻人。可俺早知道末了儿是这个收场——如今果然应了——俺就知道他会说走就走。俺自然样样都备妥了——昨儿晚上他们把他抬回来，只消装裹入殓就是。俺跟隔壁的汤普森太太（Mrs. Thompson）两个，没多大工夫就拾掇停当了。你打算把他葬在哪儿，克林伍德先生？”
+“他一天虚似一天、一天弱似一天，”女管家说。“可谁也不敢当他面儿说，他自己也死不肯认。他那心气儿高着呢，做起事来还只当自己是个年轻人。可俺早知道末了儿是这个收场——如今果然应了——俺就知道他会说走就走。俺自然样样都备妥了——昨儿晚上他们把他抬回来，只消装裹入殓就是。俺跟隔壁的汤普森太太（Mrs. Thompson）两个，没多大工夫就拾掇停当了。你打算把他葬在哪儿，科林伍德先生？”
 
 ===Original===
 “We must think that over,” answered Collingwood.
@@ -870,7 +870,7 @@ When the boy had gone Collingwood locked up the shop from the house side, put th
 “They’re in that little room aside of his bedchamber, Mestur Collingwood,” replied the housekeeper. “I laid ’em all there, on the clothespress, just as they were taken off of him, by Lawyer Eldrick’s orders﻿—he said they hadn’t been examined, and wasn’t to be, till you came. Nobody whatever’s touched ’em since.”
 
 ===Chinese===
-“在他卧房隔壁那间小屋里，克林伍德先生，”女管家答道。“俺全摆在那屋的衣柜上了，照着从他身上褪下来时的原样摆的——这是埃尔德里克律师吩咐的——他说那些衣裳还没有查验过，你来了以前不许查验。打那以后，无论谁都没碰过一下。”
+“在他卧房隔壁那间小屋里，科林伍德先生，”女管家答道。“俺全摆在那屋的衣柜上了，照着从他身上褪下来时的原样摆的——这是埃尔德里克律师吩咐的——他说那些衣裳还没有查验过，你来了以前不许查验。打那以后，无论谁都没碰过一下。”
 
 ===Original===
 Collingwood went upstairs and into the little room﻿—a sort of box-room opening out of that in which the old man lay. There were the clothes; he went through the pockets of every garment. He found such things as keys, a purse, loose money, a memorandum book, a bookseller’s catalogue or two, two or three letters of a business sort﻿—but there was no big folded paper, covered with writing, such as Jabey Naylor had described.
@@ -894,7 +894,7 @@ He lingered in the little room for a few minutes, thinking. No one but Pratt had
 He was half inclined to go straight back to Eldrick & Pascoe’s and tell Eldrick what Jabey Naylor had just told him. But he reflected that while Naylor went out to post the letter, the old bookseller might have put the paper elsewhere; locked it up in his safe, perhaps. One thing, however, he, Collingwood, could do at once﻿—he could ask Mrs. Mallathorpe if the letter referred to the paper. He was fully acquainted with all the facts of the Mallathorpe history; old Bartle, knowing they would interest his grandson, had sent him the local newspaper accounts of its various episodes. It was only twelve miles to Normandale Grange﻿—a motorcar would carry him there within the hour. He glanced at his watch﻿—just ten o’clock.
 
 ===Chinese===
-他一时很想径直折回埃尔德里克—帕斯科的事务所，把杰贝兹·奈勒方才这番话一五一十告诉埃尔德里克。可他转念一想，纳勒出门投信那会儿，老书商兴许已把那张纸挪到了旁的地方；说不定锁进了他的保险柜。不过有一件事，他科林伍德眼下立刻就能办——他可以去问马拉索普太太，那封信说的是不是就是那张纸。马拉索普家这段始末根由，他早已知之甚详；老巴特尔料定孙儿会对这些事感兴趣，当初本地报纸对桩桩件件的报道，都给他剪寄了过去。到诺曼代尔庄园不过十二英里——一辆汽车，一个钟头之内就能把他载到。他看了一眼表——恰好十点。
+他一时很想径直折回埃尔德里克—帕斯科的事务所，把杰贝兹·奈勒方才这番话一五一十告诉埃尔德里克。可他转念一想，奈勒出门投信那会儿，老书商兴许已把那张纸挪到了旁的地方；说不定锁进了他的保险柜。不过有一件事，他科林伍德眼下立刻就能办——他可以去问马拉索普太太，那封信说的是不是就是那张纸。马拉索普家这段始末根由，他早已知之甚详；老巴特尔料定孙儿会对这些事感兴趣，当初本地报纸对桩桩件件的报道，都给他剪寄了过去。到诺曼代尔庄园不过十二英里——一辆汽车，一个钟头之内就能把他载到。他看了一眼表——恰好十点。
 
 ===Original===
 An hour later, Collingwood found himself standing in a fine oak-panelled room, the windows of which looked out on a romantic valley whose thickly wooded sides were still bright with the red and yellow tints of autumn. A door opened﻿—he turned, expecting to see Mrs. Mallathorpe. Instead, he found himself looking at a girl, who glanced inquiringly at him, and from him to the card which he had sent in on his arrival.
@@ -1208,7 +1208,7 @@ There was immediate occupation for Collingwood himself when he reached the town.
 Within ten minutes of beginning his task Collingwood knew that he had gone out to Normandale Grange about a mere nothing. Picking up the *History of Barford* which Jabey Naylor had spoken of, and turning over its leaves, two papers dropped out; one a half sheet of foolscap, folded; the other, a letter from some correspondent in the United States. Collingwood read the letter first—it was evidently that which Naylor had referred to as having been delivered the previous afternoon. It asked for a good, clear copy of Hopkinson’s *History of Barford*—and then it went on, “If you should come across a copy of what is, I believe, a very rare tract or pamphlet, *Customs of the Court Leet of the Manor of Barford*, published, I think, about 1720, I should be glad to pay you any price you like to ask for it—in reason.” So much for the letter—Collingwood turned from it to the folded paper. It was headed “List of Barford Tracts and Pamphlets in my box marked B. P. in the library at N Grange,” and it was initialled at the foot J. M. Then followed the titles of some twenty-five or thirty works—amongst them was the very tract for which the American correspondent had inquired. And now Collingwood had what he believed to be a clear vision of what had puzzled him—his grandfather having just read the American buyer’s request had found the list of these pamphlets inside the *History of Barford*, and in it the entry of the particular one he wanted, and at once he had written to Mrs. Mallathorpe in the hope of persuading her to sell what his American correspondent desired to buy. It was all quite plain—and the old man’s visit to Eldrick & Pascoe’s had nothing to do with the letter to Mrs. Mallathorpe. Nor had he carried the folded paper in his pocket to Eldrick’s—when Jabey Naylor went out to post the letter, Antony had placed the folded paper and the American letter together in the book and left them there. Quite, quite simple!—he had had his run to Normandale Grange and back all about nothing, and for nothing—except that he had met Nesta Mallathorpe, whom he was already sufficiently interested in to desire to see again. But having arrived at an explanation of what had puzzled him and made him suspicious, he dismissed that matter from his mind and thought no more of it.
 
 ===Chinese===
-动手不到十分钟，科林伍德便明白了：自己那一趟诺曼代尔庄园，纯粹是为一桩微不足道的小事白跑了。他拿起杰比·奈勒说过的那部《巴福德史》，一翻书页，掉出来两张纸：一张是对折的大裁纸半页；另一封是美国的某位主顾写来的信。科林伍德先读那封信——显然就是纳勒所说头一天下午送到的那封。信里求购一册书页干净、书品清爽的霍普金森《巴福德史》——接着又写道：“倘若您碰巧遇上一册据我所知十分罕见的传单或小册子——《巴福德庄园领主法庭惯例》（Customs of the Court Leet of the Manor of Barford），我记得大约是 1720 年前后出版的——只要价钱在情理之中，您开多少我皆乐意照付。”信上的话便是这些——科林伍德把它放下，去看那张折叠的纸。纸端标题是“藏于N.庄园书房中标明B. P.的箱内的巴福德传单及小册子清单”，纸尾署着缩写“J. M.”。随后开列着二三十种书的名目——其中正有那位美国主顾求购的那一册。至此，科林伍德自以为把先前惑住他的谜团看了个透亮——祖父刚读完美国买主的信，便在《巴福德史》里发现了这份小册子清单，清单上恰有对方想要的那一种的名目，于是他当即写信给马拉索普太太，巴望劝得她出让美国主顾想买的东西。事情再明白不过——老人到埃尔德里克—帕斯科事务所那一趟，与写给马拉索普太太的信毫不相干。他也没有把那张折纸揣进衣袋带到埃尔德里克那里去——杰比·纳勒出门投信的当口，安东尼已把折纸同美国来信一并夹回书里，撂在了原处。清清楚楚，明明白白！——他这一趟诺曼代尔庄园来回，所为之事子虚乌有，所得也是一场空——唯一的例外，是结识了妮斯塔·马拉索普，这位姑娘已叫他大感兴趣，很想再见一面。不过，既然已经把惑住自己、惹自己起疑的事想通了，他便把这一桩从心里撂开，不再去想。
+动手不到十分钟，科林伍德便明白了：自己那一趟诺曼代尔庄园，纯粹是为一桩微不足道的小事白跑了。他拿起杰比·奈勒说过的那部《巴福德史》，一翻书页，掉出来两张纸：一张是对折的大裁纸半页；另一封是美国的某位主顾写来的信。科林伍德先读那封信——显然就是奈勒所说头一天下午送到的那封。信里求购一册书页干净、书品清爽的霍普金森《巴福德史》——接着又写道：“倘若您碰巧遇上一册据我所知十分罕见的传单或小册子——《巴福德庄园领主法庭惯例》（Customs of the Court Leet of the Manor of Barford），我记得大约是 1720 年前后出版的——只要价钱在情理之中，您开多少我皆乐意照付。”信上的话便是这些——科林伍德把它放下，去看那张折叠的纸。纸端标题是“藏于N.庄园书房中标明B. P.的箱内的巴福德传单及小册子清单”，纸尾署着缩写“J. M.”。随后开列着二三十种书的名目——其中正有那位美国主顾求购的那一册。至此，科林伍德自以为把先前惑住他的谜团看了个透亮——祖父刚读完美国买主的信，便在《巴福德史》里发现了这份小册子清单，清单上恰有对方想要的那一种的名目，于是他当即写信给马拉索普太太，巴望劝得她出让美国主顾想买的东西。事情再明白不过——老人到埃尔德里克—帕斯科事务所那一趟，与写给马拉索普太太的信毫不相干。他也没有把那张折纸揣进衣袋带到埃尔德里克那里去——杰比·奈勒出门投信的当口，安东尼已把折纸同美国来信一并夹回书里，撂在了原处。清清楚楚，明明白白！——他这一趟诺曼代尔庄园来回，所为之事子虚乌有，所得也是一场空——唯一的例外，是结识了妮斯塔·马拉索普，这位姑娘已叫他大感兴趣，很想再见一面。不过，既然已经把惑住自己、惹自己起疑的事想通了，他便把这一桩从心里撂开，不再去想。
 
 ===Original===
 But across the street, all unknown to Collingwood, Linford Pratt was thinking a good deal. Collingwood had taken his car from a rank immediately opposite Eldrick & Pascoe’s windows; Pratt, whose desk looked on to the street, had seen him drive away soon after ten o’clock and return about half-past twelve. Pratt, who knew everybody in the business centre of the town, knew the man who had driven Collingwood, and when he went out to his lunch he asked him where he had been that morning. The man, who knew no reason for secrecy, told him—and Pratt went off to eat his bread and cheese and drink his one glass of ale and to wonder why young Collingwood had been to Normandale Grange. He became slightly anxious and uneasy. He knew that Collingwood must have made some slight examination of old Bartle’s papers. Was it—could it be possible that the old man, before going to Eldrick’s, had left some memorandum of his discovery in his desk—or in a diary? He had said that he had not shown the will, nor mentioned the will, to a soul—but he might;—old men were so fussy about things—he might have set down in his diary that he had found it on such a day, and under such-and-such circumstances.
@@ -1896,7 +1896,7 @@ Parrawhite listened in silence, taking in every point. Pratt, knowing that conce
 “With the risk of some discovery being made, some time, any time!” sneered Parrawhite. “Where are your brains, man? The old fellow, John Mallathorpe, probably made a draft or two of that will before he did his fair copy—he may have left those drafts among his papers.”
 
 ===Chinese===
-“指望着哪一天、随便哪一天就败露么！”帕拉怀特讥讽道。“你的脑子哪儿去了，老兄？那老头子约翰·马拉索普，誊清那份遗嘱之前，八成打过高一两份草稿——那些草稿，他兴许就混在自己的文件里没销掉呢。”
+“指望着哪一天、随便哪一天就败露么！”帕拉怀特讥讽道。“你的脑子哪儿去了，老兄？那老头子约翰·马拉索普，誊清那份遗嘱之前，八成打过一两份草稿——那些草稿，他兴许就混在自己的文件里没销掉呢。”
 
 ===Original===
 “If he did, Mrs. Mallathorpe ’ud find ’em,” said Pratt slowly. “I don’t believe there’s the slightest risk. I’ve figured everything out. I don’t believe there’s any danger from Collingwood or from anybody—it’s impossible! And if we take cash now—we’re selling for a penny what we ought to get pounds for.”
@@ -1968,7 +1968,7 @@ He stood up at last, cursing Parrawhite with the anger of despair. He had not on
 Pratt was very well acquainted with the spot at which he stood. Those old quarries had a certain picturesqueness. They had become grass-grown; ivy, shrubs, trees had clustered about them—the people who lived in the few houses half a mile away, sometimes walked around them; the children made a playground of the place: Pratt himself had often gone into some quiet corner to read and smoke. And now his quick mind immediately suggested a safe hiding place for this thing that he could not carry away with him, and dare not leave to the morning sun—close by was a pit, formerly used for some quarrying purpose, which was filled, always filled, with water. It was evidently of considerable depth; the water was black in it; the mouth was partly obscured by a maze of shrub and bramble. It had been like that ever since Pratt came to lodge in that part of the district—ten or twelve years before; it would probably remain like that for many a long year to come. That bit of land was absolutely useless and therefore neglected, and as long as rain fell and water drained, that pit would always be filled to its brim.
 
 ===Chinese===
-普拉特对自己立足的这块地方熟得很。那些老采石场自有一种荒野的景致。场上长满了草，常春藤、灌木、树木在四周丛生——半英里外那几所房子里的居民，有时绕着这里散步；孩子们拿这地方当游乐场：普拉特自己也常寻个僻静角落读书抽烟。此刻他那转得飞快的脑子，立刻为这件带不走、又不敢留给朝阳的东西，想出了一个稳妥的藏处——近旁有一口坑，从前是采石用的，里头积着水，常年积得满满的。那坑显然颇深，水是黑的，坑口被一片盘错的灌木和野蔷薇半掩着。打从普拉特到这一带赁屋居住起——那是十一年前还是十二年前的事了——它就是这副模样；往后多半还会这么样上许多个年头。那一小片地毫无用处，因此也就无人过问，只要天还下雨、水还往里渗，那坑就永远满到边沿。
+普拉特对自己立足的这块地方熟得很。那些老采石场自有一种荒野的景致。场上长满了草，常春藤、灌木、树木在四周丛生——半英里外那几所房子里的居民，有时绕着这里散步；孩子们拿这地方当游乐场：普拉特自己也常寻个僻静角落读书抽烟。此刻他那转得飞快的脑子，立刻为这件带不走、又不敢留给朝阳的东西，想出了一个稳妥的藏处——近旁有一口坑，从前是采石用的，里头积着水，常年积得满满的。那坑显然颇深，水是黑的，坑口被一片盘错的灌木和野蔷薇半掩着。打从普拉特到这一带赁屋居住起——那是十年前还是十二年前的事了——它就是这副模样；往后多半还会这么样上许多个年头。那一小片地毫无用处，因此也就无人过问，只要天还下雨、水还往里渗，那坑就永远满到边沿。
 
 ===Original===
 He remembered something else: also close by where he stood—a heap of old iron things—broken and disused picks, smashed rails, fragments thrown aside when the last of the limestone had been torn out of the quarries. Once more luck was playing into his hands—those odds and ends might have been put there for the very purpose to which he now meant to turn them. And being certain that he was alone, and secure, Pratt proceeded to go about his unpleasant task skilfully and methodically. He fetched a quantity of the iron, fastened it to the dead man’s clothing, drew the body, thus weighted, to the edge of the pit, and prepared to slide it into the black water. But there an idea struck him. While he made these preparations he had had hosts of ideas as to his operations next morning—this idea was supplementary to them. Quickly and methodically he removed the contents of Parrawhite’s pockets to his own—everything: money, watch and chain, even a ring which the dead man had been evidently vain of. Then he let Parrawhite glide into the water—and after him he sent the heavy stick, carefully fastened to a bar of iron.
@@ -2180,7 +2180,7 @@ Parrawhite, having robbed his employer, had been robbed himself, possibly by men
 For the form of the thing, he called at the place whereat Parrawhite had lodged—they had seen nothing of him since the previous morning. They were poor, cheap lodgings in a mean street. The woman of the house said that Parrawhite had gone out as usual the morning before, and had never been in again. In order to find out all he could, Pratt asked if he had left much behind him in the way of belongings, and—just as he had expected—he learned that Parrawhite’s personal property was remarkably limited: he possessed only one suit of clothes and not over much besides, said the landlady.
 
 ===Chinese===
-为了把场面做足，他到帕拉怀特赁住的地方走了一趟——从头天早上起，那儿的人就再没见过他。那是条寒酸街上的一所廉价寄宿屋。女房东说，帕拉怀特前天早上照常出了门，就再没回来过。为了能打听的都打听到，普拉特问他留下的衣物家什多不多——果然，正合他的预料——他得知帕拉怀特的私物少得可怜：照女房东的说法，他统共只有一身衣裳，外加的东西也没几件。
+为了把场面做足，他到帕拉怀特赁住的地方走了一趟——从头天早上起，那儿的人就再没见过他。那是条寒酸街上的一所廉价寄宿屋。女房东说，帕拉怀特头天早上照常出了门，就再没回来过。为了能打听的都打听到，普拉特问他留下的衣物家什多不多——果然，正合他的预料——他得知帕拉怀特的私物少得可怜：照女房东的说法，他统共只有一身衣裳，外加的东西也没几件。
 
 ===Original===
 “Is there aught wrong?” she asked, when Pratt had finished his questions. “Are you from where he worked?”
@@ -3322,13 +3322,13 @@ Until that afternoon Collingwood had never been in the village to which he was n
 "Bad job, this, sir!" said the landlord, an elderly, serious-faced man, to whom Collingwood had made known his wants, and who had quickly formed the opinion that his guest was of the legal profession. "And a queer one, too! Odd thing, sir, that our old squire, and now the young one, should both have met their deaths in what you might term violent fashion."
 
 ===Chinese===
-"这回可是桩惨事，先生！"店主说。他是个上了年纪、面目严肃的人，科林伍德已向他说明了来意，他也就一眼断定，这位客人是吃法律饭的。"而且蹊跷得很！先生，怪就怪在，我们的老东家，如今又轮到小东家，爷儿俩竟都落了个横死——照您那说法，都死得那么暴烈。"
+“这回可是桩惨事，先生！”店主说。他是个上了年纪、面目严肃的人，科林伍德已向他说明了来意，他也就一眼断定，这位客人是吃法律饭的。“而且蹊跷得很！先生，怪就怪在，我们的老东家，如今又轮到小东家，爷儿俩竟都落了个横死——照您那说法，都死得那么暴烈。”
 
 ===Original===
 "Accident—in both cases," remarked Collingwood.
 
 ===Chinese===
-"两桩都是意外，"科林伍德说。
+“两桩都是意外，”科林伍德说。
 
 ===Original===
 The landlord nodded his head—and then shook it in a manner which seemed to indicate that while he agreed with this proposition in one respect he entertained some sort of doubt about it in others.
@@ -3340,31 +3340,31 @@ The landlord nodded his head—and then shook it in a manner which seemed to ind
 "Ay, well!" he answered. "Of course, a mill chimney falling, without notice, as it were, and a bridge giving way—them's accidents, to be sure. But it's a very strange thing about this footbridge, up yonder at the Grange—very strange indeed! There's queer talk about it, already."
 
 ===Chinese===
-"唉，话是这么说！"他答道。"当然了，工厂的烟囱说倒就倒，事先没半点风声；桥说塌就塌——这些自然都算意外。可庄园上头那座便桥，这事透着邪性——实在邪性得很！外头已经有闲话了。"
+“唉，话是这么说！”他答道。“当然了，工厂的烟囱说倒就倒，事先没半点风声；桥说塌就塌——这些自然都算意外。可庄园上头那座便桥，这事透着邪性——实在邪性得很！外头已经有闲话了。”
 
 ===Original===
 "What sort of talk?" asked Collingwood. Ever since the old woodman had come up to him and Pratt, as they stood looking at the footbridge, he had been aware of a curious sense of mystery, and the landlord's remark tended to deepen it. "What are people talking about?"
 
 ===Chinese===
-"什么样的闲话？"科林伍德问。打从老看林人走到他和普拉特跟前——就在他们站着察看便桥那会儿起——他便隐约觉出这里有桩蹊跷，店主这话更让那感觉深了一层。"人们都在说些什么？"
+“什么样的闲话？”科林伍德问。打从老看林人走到他和普拉特跟前——就在他们站着察看便桥那会儿起——他便隐约觉出这里有桩蹊跷，店主这话更让那感觉深了一层。“人们都在说些什么？”
 
 ===Original===
 "Nay—it's only one or two," replied the landlord. "There's been two men in here since the affair happened that crossed that bridge Friday afternoon—and both of 'em big, heavy men. According to what one can learn that there bridge wasn't used much by the Grange people—it led to nowhere in particular for them. But there is a right of way across that part of the park, and these two men as I'm speaking of—they made use of it on Friday—getting towards dark. I know 'em well—they'd both of 'em weigh four times as much—together—as young Squire Mallathorpe, and yet it didn't give way under them. And then—only a few hours later, as you might say, down it goes with him!"
 
 ===Chinese===
-"也没什么——就一两个人，"店主答道。"出了这桩事以后，有两个进过我店里的人，礼拜五下午恰恰从那桥上走过——还都是魁梧沉重的汉子。据我所知，庄园的人本不大走那座桥——对他们来说，那桥也通不到什么特别的地方去。可穿过园子那一带有一条大伙儿有权通行的老路，我说的这两个人——礼拜五走的正是那条路——那会儿天都快擦黑了。这两个人我都熟——他们俩加在一块儿，分量足有小东家马拉索普的四倍，桥在他们脚下愣是没塌。可接下来——您瞧，不过几个钟头，他一踩上去，桥就塌了！"
+“也没什么——就一两个人，”店主答道。“出了这桩事以后，有两个进过我店里的人，礼拜五下午恰恰从那桥上走过——还都是魁梧沉重的汉子。据我所知，庄园的人本不大走那座桥——对他们来说，那桥也通不到什么特别的地方去。可穿过园子那一带有一条大伙儿有权通行的老路，我说的这两个人——礼拜五走的正是那条路——那会儿天都快擦黑了。这两个人我都熟——他们俩加在一块儿，分量足有小东家马拉索普的四倍，桥在他们脚下愣是没塌。可接下来——您瞧，不过几个钟头，他一踩上去，桥就塌了！”
 
 ===Original===
 "I don't think you can form any opinion from that!" said Collingwood. "These things, these old structures, often give way quite suddenly and unexpectedly."
 
 ===Chinese===
-"我看凭这个推不出什么名堂！"科林伍德说。"这种东西，这些老构筑，常会毫无征兆、说塌就塌地垮掉。"
+“我看凭这个推不出什么名堂！”科林伍德说。“这种东西，这些老构筑，常会毫无征兆、说塌就塌地垮掉。”
 
 ===Original===
 "Ay, well, they did admit, these men too, that it seemed a bit tottery, like," remarked the landlord. "Talking it over, between themselves, in here, they agreed, to be sure, that it felt to give a bit. All the same, there's them as says that it's a queer thing it should ha' given altogether when young squire walked on it."
 
 ===Chinese===
-"唉，也是，那两个人自己也承认，那桥像是有点儿晃悠，"店主说。"他们俩在我这儿当面合计过，也确实都说，踩上去觉得桥身有点儿活动。话虽如此，还是有人说，偏偏小东家一上去，桥就整个儿塌了，这事透着怪。"
+“唉，也是，那两个人自己也承认，那桥像是有点儿晃悠，”店主说。“他们俩在我这儿当面合计过，也确实都说，踩上去觉得桥身有点儿活动。话虽如此，还是有人说，偏偏小东家一上去，桥就整个儿塌了，这事透着怪。”
 
 ===Original===
 Collingwood clinched matters with a straight question.
@@ -3376,19 +3376,19 @@ Collingwood clinched matters with a straight question.
 "You don't mean to say that people are suggesting that the footbridge had been tampered with?" he asked.
 
 ===Chinese===
-"你不是要说，人们在暗示那座便桥是叫人动了手脚的吧？"他问。
+“你不是要说，人们在暗示那座便桥是叫人动了手脚的吧？”他问。
 
 ===Original===
 "There is them about as wouldn't be slow to say as much," answered the landlord. "Folks will talk! You see, sir—nobody saw what happened. And when country folk doesn't see what takes place, with their own eyes, then they—"
 
 ===Chinese===
-"四下里就有人，这话他们张口就来，"店主答道。"人嘴两张皮，总要说话的！您知道，先生——出事的时候，没有一个人瞧见。乡下人要是没亲眼看见事情是怎么发生的，那他们就要——"
+“四下里就有人，这话他们张口就来，”店主答道。“人嘴两张皮，总要说话的！您知道，先生——出事的时候，没有一个人瞧见。乡下人要是没亲眼看见事情是怎么发生的，那他们就要——”
 
 ===Original===
 "Make mysteries out of it," interrupted Collingwood, a little impatiently. "I don't think there's any mystery here, landlord—I understood that this footbridge was in a very unsafe condition. No! I'm afraid the whole affair was only too simple."
 
 ===Chinese===
-"就要把它编成疑案，"科林伍德有点不耐烦地打断他。"我看这里头没什么疑案，店主——据我所知，那座便桥本就险得很，早到了不能走人的地步。是啊！恐怕整桩事情再简单不过了。"
+“就要把它编成疑案，”科林伍德有点不耐烦地打断他。“我看这里头没什么疑案，店主——据我所知，那座便桥本就险得很，早到了不能走人的地步。是啊！恐怕整桩事情再简单不过了。”
 
 ===Original===
 But he was conscious, as he said this, that he was not precisely voicing his own sentiments. He himself was mystified. He was still wondering why Pratt had been so pertinacious in asking the old woodman when, precisely, he had told Mrs. Mallathorpe about the unsafe condition of the bridge—still wondering about a certain expression which had come into Pratt's face when the old man told them what he did—still wondering at the queer look which Pratt had given the information as he went off into the plantation. Was there, then, something—some secret which was being kept back by—somebody?
@@ -3406,25 +3406,25 @@ He was still pondering over these things when he went back to the Grange, later 
 "If there is anything that I can do—or if you should want me, during the night," said Collingwood, earnestly, "promise me that you'll send at once to the inn!"
 
 ===Chinese===
-"倘若有什么我能做的——或者夜里万一用得着我，"科林伍德恳切地说，"答应我，立刻打发人上旅馆来叫我！"
+“倘若有什么我能做的——或者夜里万一用得着我，”科林伍德恳切地说，“答应我，立刻打发人上旅馆来叫我！”
 
 ===Original===
 "Yes," answered Nesta. "I will. But—I don't think there will be any need. We have two nurses here, and the doctor will stop. There is something I should be glad if you would do tomorrow," she went on, looking at him a little wistfully, "You know about—the inquest?"
 
 ===Chinese===
-"好，"妮斯塔答道。"我答应你。不过——我想不至于。家里请了两位看护，大夫也要留下守夜。倒是明天有件事，你若肯替我办，我就安心了，"她接着说，带着几分怅惘望着他，"你知道——验尸审讯的事吧？"
+“好，”妮斯塔答道。“我答应你。不过——我想不至于。家里请了两位看护，大夫也要留下守夜。倒是明天有件事，你若肯替我办，我就安心了，”她接着说，带着几分怅惘望着他，“你知道——验尸审讯的事吧？”
 
 ===Original===
 "They say we—that is I, because, of course, my mother couldn't—that I need not be present," she continued. "Mr. Robson—our solicitor—says it will be a very short, formal affair. He will be there, of course—but—would you mind being there, too!—so that you can—afterwards—tell me all about it?"
 
 ===Chinese===
-"他们说我们——也就是我，我母亲自然是去不了的——可以不必到场，"她接着说。"罗布森先生——我们家的律师——说那不过是个走形式的短会。他自然会在场——可是——你可愿意也到场！——这样你就能——事后——把经过原原本本讲给我听？"
+“他们说我们——也就是我，我母亲自然是去不了的——可以不必到场，”她接着说。“罗布森先生——我们家的律师——说那不过是个走形式的短会。他自然会在场——可是——你可愿意也到场！——这样你就能——事后——把经过原原本本讲给我听？”
 
 ===Original===
 "Will you tell me something—straight out?" answered Collingwood, looking intently at her. "Have you any doubt of any description about the accepted story of your brother's death? Be plain with me!"
 
 ===Chinese===
-"你肯不肯跟我说句实话——痛痛快快地？"科林伍德凝视着她，答道。"对你哥哥去世的说法——世人认定的那套说法——你心里可有半点疑影？跟我明说吧！"
+“你肯不肯跟我说句实话——痛痛快快地？”科林伍德凝视着她，答道。“对你哥哥去世的说法——世人认定的那套说法——你心里可有半点疑影？跟我明说吧！”
 
 ===Original===
 Nesta hesitated for awhile before answering.
@@ -3436,19 +3436,19 @@ Nesta hesitated for awhile before answering.
 "Not of the actual circumstances," she replied at last—"none at all of what you call the accepted story. The fact is, I'm not a good hand at explaining anything, and perhaps I can't convey to you what I mean. But I've a feeling—an impression—that there is—or was some mystery on Saturday which might have—and might not have—oh, I can't make it clear, even to myself."
 
 ===Chinese===
-"对事实经过，倒不怀疑，"她终于答道，"对你所谓的公认说法，一点儿也不。实话说，我这个人不善于把事情讲明白，或许我的心意思没法传到你那儿。可我有一种感觉——一种印象——礼拜六那天，存在——或者曾存在某种隐秘，它也许有——也许没有——唉，连我自己也说不清楚。"
+“对事实经过，倒不怀疑，”她终于答道，“对你所谓的公认说法，一点儿也不。实话说，我这个人不善于把事情讲明白，或许我的意思没法传到你那儿。可我有一种感觉——一种印象——礼拜六那天，存在——或者曾存在某种隐秘，它也许有——也许没有——唉，连我自己也说不清楚。”
 
 ===Original===
 "If you would be at the inquest tomorrow, and listen carefully to everything—and then tell me afterwards—do you understand?"
 
 ===Chinese===
-"明天你要是能到验尸审讯上去，仔细听个究竟——回头再讲给我听——你明白吗？"
+“明天你要是能到验尸审讯上去，仔细听个究竟——回头再讲给我听——你明白吗？”
 
 ===Original===
 "I understand," answered Collingwood. "Leave it to me."
 
 ===Chinese===
-"我明白，"科林伍德答道。"交给我就好。"
+“我明白，”科林伍德答道。“交给我就好。”
 
 ===Original===
 Whether he expected to hear anything unusual at the inquest, whether he thought any stray word, hint, or suggestion would come up during the proceedings, Collingwood was no more aware than Nesta was certain of her vague ideas. But he was very soon assured that there was going to be nothing beyond brevity and formality. He had never previously been present at an inquest—his legal mind was somewhat astonished at the way in which things were done. It was quickly evident to him that the twelve good men and true of the jury—most of them cottagers and labourers living on the estate—were quite content to abide by the directions of the coroner, a Barford solicitor, whose one idea seemed to be to get through the proceedings as rapidly and smoothly as possible. And Collingwood felt bound to admit that, taking the evidence as it was brought forward, no simpler or more straightforward cause of investigation could be adduced. It was all very simple indeed—as it appeared there and then.
@@ -3484,7 +3484,7 @@ Collingwood heard no comments on the inquest from those who were present. But th
 "You remember what we were talking of this afternoon when you come in, sir?" he whispered. "There's some of 'em—regular nightly customers, village folk, you understand—talking of the same thing now, and of this here inquest. And if you'd like to hear a bit of what you may call local opinion—and especially one man's—I'll put you where you can hear it, without being seen. It's worth hearing, anyway."
 
 ===Chinese===
-"您还记得今儿下午您进门时咱们谈的话么，先生？"他压低嗓子说。"有那么几位——每晚必到的老主顾，都是村里人，您明白——这会儿正谈着同一件事，还谈到了这场审讯。您要是有兴致听听那种您可称之为本地舆论的东西——尤其是其中一个人的高论——我把您安置个地方，管保听得着，又没人瞧见。横竖值得一听。"
+“您还记得今儿下午您进门时咱们谈的话么，先生？”他压低嗓子说。“有那么几位——每晚必到的老主顾，都是村里人，您明白——这会儿正谈着同一件事，还谈到了这场审讯。您要是有兴致听听那种您可称之为本地舆论的东西——尤其是其中一个人的高论——我把您安置个地方，管保听得着，又没人瞧见。横竖值得一听。”
 
 ===Original===
 Collingwood, curious to know what the village wiseacres had to say, rose, and followed the landlord into a small room at the back of the bar-parlour.
@@ -3496,73 +3496,73 @@ Collingwood, curious to know what the village wiseacres had to say, rose, and fo
 An open hatchment in the wall, covered by a thin curtain, allowed him to hear every word which came from what appeared to be a full company. But it was quickly evident that in that company there was one man who either was, or wished to be dictator and artifex—a man of loud voice and domineering tone, who was laying down the law to the accompaniment of vigorous thumpings of the table at which he sat. "What I say is—and I say agen—I reckon nowt at all o' crowners' quests!" he was affirming, as Collingwood and his guide drew near the curtained opening. "What is a crowner's quest, anyway? It's nowt but formality—all form and show—it means nowt. All them 'at sits on t' jury does and says just what t' crowner tells 'em to say and do. They nivver ax no questions out o' their own mouths—they're as dumb as sheep—that's what yon jury wor this mornin'—now then!"
 
 ===Chinese===
-墙上开着一个口子，遮着一幅薄帘，那头满满一座子人说的每一个字，他都能听个真切。不过很快便听得出，那座中人有一位，俨然是——或巴望是——众人头上发号施令、一言定乾坤的角色——嗓门洪亮，口气专横，一边发表宏论，一边把身子底下的桌子捶得咚咚响。"俺的说法是——俺再说一遍——验尸审讯那玩意儿，俺压根儿瞧不上！"科林伍德和带路人走近那挂着帘子的口子时，他正宣讲到这儿。"验尸审讯到底是个啥？不过是走形式——全是场面货——顶不了啥用。坐陪审席的那些人，验尸官叫他们说啥就说啥，叫他们干啥就干啥。他们从来不肯自己张嘴问一句——跟羊群似的一声不吭——今儿早上那帮陪审的就是这路货——可不就是这个理儿！"
+墙上开着一个口子，遮着一幅薄帘，那头满满一座子人说的每一个字，他都能听个真切。不过很快便听得出，那座中人有一位，俨然是——或巴望是——众人头上发号施令、一言定乾坤的角色——嗓门洪亮，口气专横，一边发表宏论，一边把身子底下的桌子捶得咚咚响。“俺的说法是——俺再说一遍——验尸审讯那玩意儿，俺压根儿瞧不上！”科林伍德和带路人走近那挂着帘子的口子时，他正宣讲到这儿。“验尸审讯到底是个啥？不过是走形式——全是场面货——顶不了啥用。坐陪审席的那些人，验尸官叫他们说啥就说啥，叫他们干啥就干啥。他们从来不肯自己张嘴问一句——跟羊群似的一声不吭——今儿早上那帮陪审的就是这路货——可不就是这个理儿！”
 
 ===Original===
 "That's James Stringer, the blacksmith," whispered the landlord, coming close to Collingwood's elbow. "He thinks he knows everything!"
 
 ===Chinese===
-"那是铁匠詹姆斯·斯特林杰（James Stringer），"店主凑到科林伍德肘边低声说。"他自个儿觉得天底下的事没有他不懂的！"
+“那是铁匠詹姆斯·斯特林杰（James Stringer），”店主凑到科林伍德肘边低声说。“他自个儿觉得天底下的事没有他不懂的！”
 
 ===Original===
 "And pray, what would you ha' done, Mestur Stringer, if you'd been on yon jury?" inquired a milder voice. "I suppose ye'd ha' wanted to know a bit more, what?" "Mestur Stringer 'ud ha' wanted to know a deal more," observed another voice. "He would do!"
 
 ===Chinese===
-"倒要请教，斯特林杰先生，您要是坐上了那陪审席，又会咋办呢？"一个温和些的声音问。"我猜您总想多知道一点儿，是吧？""斯特林杰先生想多知道的可就多了，"另一个声音搭腔。"他准会来这一套！"
+“倒要请教，斯特林杰先生，您要是坐上了那陪审席，又会咋办呢？”一个温和些的声音问。“我猜您总想多知道一点儿，是吧？”“斯特林杰先生想多知道的可就多了，”另一个声音搭腔。“他准会来这一套！”
 
 ===Original===
 "There's a many things I want to know," continued the blacksmith, with a stout thump of the table. "They all tak' it for granted 'at young squire walked on to yon bridge, an' 'at it theer and then fell to pieces. Who see'd it fall to pieces? Who was theer to see what did happen?"
 
 ===Chinese===
-"俺想知道的事可多着呢，"铁匠接着说，又结结实实捶了一记桌子。"大伙儿全想当然了，认定小东家是一脚踏上了那座桥，桥当场就散了架。谁瞧见桥散架了？当时有谁在场，瞧见了到底是咋回事？"
+“俺想知道的事可多着呢，”铁匠接着说，又结结实实捶了一记桌子。“大伙儿全想当然了，认定小东家是一脚踏上了那座桥，桥当场就散了架。谁瞧见桥散架了？当时有谁在场，瞧见了到底是咋回事？”
 
 ===Original===
 "What else did happen or could happen nor what were testified to?" asked a new voice. "Theer wor what they call circumstantial evidence to show how all t' affair happened!"
 
 ===Chinese===
-"除了证词里说的，还能出别的事、还可能出别的事么？"一个新的声音问。"整桩事的来龙去脉，不是有他们所谓的旁证摆在那儿指明白了么！"
+“除了证词里说的，还能出别的事、还可能出别的事么？”一个新的声音问。“整桩事的来龙去脉，不是有他们所谓的旁证摆在那儿指明白了么！”
 
 ===Original===
 "Circumstantial evidence be blowed!" sneered the blacksmith heartily. "I reckon nowt o' circumstantial evidence! Look ye here! How do you know—how does anybody know 'at t' young squire worn't thrown off that bridge, an' 'at t' bridge collapsed when he wor thrown? He might ha' met somebody on t' bridge, an' quarrelled wi' 'em, an' whoivver it wor might ha' been t' strongest man, an' flung him into t' road beneath!"
 
 ===Chinese===
-"旁证？见鬼去吧！"铁匠不无快意地嗤笑一声。"旁证那玩意儿，俺压根儿不认！你们听着！你们咋知道——凭啥知道小东家不是叫人从桥上扔下去的，桥不是在他被扔下去的时候才塌的？兴许他在桥上撞见了什么人，跟那人吵了起来，对方兴许是个力气更壮的，把他一下子摔到了底下那条路上呢！"
+“旁证？见鬼去吧！”铁匠不无快意地嗤笑一声。“旁证那玩意儿，俺压根儿不认！你们听着！你们咋知道——凭啥知道小东家不是叫人从桥上扔下去的，桥不是在他被扔下去的时候才塌的？兴许他在桥上撞见了什么人，跟那人吵了起来，对方兴许是个力气更壮的，把他一下子摔到了底下那条路上呢！”
 
 ===Original===
 "Aye, but i' that case t' other feller—t' assailant—'ud ha' fallen wi' him," objected somebody.
 
 ===Chinese===
-"哎，可要真是那样，那另一个家伙——动手行凶的那个——不也得跟他一块儿摔下去了么，"有人反驳。
+“哎，可要真是那样，那另一个家伙——动手行凶的那个——不也得跟他一块儿摔下去了么，”有人反驳。
 
 ===Original===
 "Nowt o' t' sort!" retorted the blacksmith. "He'd be safe on t' sound part o' t' bridge—it's only a piece on 't that gave way. I say that theer idea wants in-quirin' into. An' theer's another thing—what wor that lawyer-clerk chap fro' Barford—Pratt—doin' about theer? What reight had he to be prowlin' round t' neighbourhood o' that bridge, an' at that time? Come, now!—theer's a tickler for somebody."
 
 ===Chinese===
-"才不是呢！"铁匠顶了回去。"人家稳稳站在桥的好那一头上——塌的不过是桥的一截。俺说这层意思就该好好查一查。还有一桩——巴福德来的那个律师行里的伙计——普拉特——在那一带转悠个啥？他有啥权利在桥跟前那一带踅来踅去，还偏偏挑那个时辰？想想吧！——这可是个扎手的问题，够谁喝一壶的。"
+“才不是呢！”铁匠顶了回去。“人家稳稳站在桥的好那一头上——塌的不过是桥的一截。俺说这层意思就该好好查一查。还有一桩——巴福德来的那个律师行里的伙计——普拉特——在那一带转悠个啥？他有啥权利在桥跟前那一带踅来踅去，还偏偏挑那个时辰？想想吧！——这可是个扎手的问题，够谁喝一壶的。”
 
 ===Original===
 "He telled that," exclaimed several voices. "He had business i' t' place. He had some papers to 'liver."
 
 ===Chinese===
-"这事他说过了，"好几个声音嚷起来。"他去那儿是有正事的。他带着要递送的文书呢。"
+“这事他说过了，”好几个声音嚷起来。“他去那儿是有正事的。他带着要递送的文书呢。”
 
 ===Original===
 "Then why didn't he go t' nearest way to t' house t' 'liver 'em?" demanded Stringer. "T' shortest way to t' house fro' t' railway station is straight up t' carriage drive—not through them plantations. I ax agen—what wor that feller doin' theer? It's important."
 
 ===Chinese===
-"那他咋不走最近的路进宅子递文书？"斯特林杰质问。"从火车站到宅子，最近的路是顺着马车道直着上去——犯不着钻那片人造林。俺再问一遍——那家伙在那儿干的啥？这可不是小事。"
+“那他咋不走最近的路进宅子递文书？”斯特林杰质问。“从火车站到宅子，最近的路是顺着马车道直着上去——犯不着钻那片人造林。俺再问一遍——那家伙在那儿干的啥？这可不是小事。”
 
 ===Original===
 "Why, ye don't suspect him of owt, do yer, Mestur Stringer?" asked somebody. "A respectable young feller like that theer—come!"
 
 ===Chinese===
-"嗐，您总不是疑心他吧，斯特林杰先生？"有人问。"那么体面的一个年轻人——可不至于！"
+“嗐，您总不是疑心他吧，斯特林杰先生？”有人问。“那么体面的一个年轻人——可不至于！”
 
 ===Original===
 "I'm sayin' nowt about suspectin' nobody!" vociferated the blacksmith. "I'm doin' nothin' but puttin' a case, as t' lawyers 'ud term it. I say 'at theer's a lot o' things 'at owt to ha' comed out. I'll tell ye one on 'em—how is it 'at nowt—not a single word—wor said at yon inquest about Mrs. Mallathorpe and t' affair? Not one word!"
 
 ===Chinese===
-"俺可没说疑心谁！"铁匠扯开嗓门嚷道。"俺不过是摆一桩假设案情——照律师们的说法。俺是说，有一大堆事本该抖搂出来的。给你们说一桩——那场审讯上，关于马拉索普太太跟这案子的事，咋就一个字——半个字——也没提？一个字也没有！"
+“俺可没说疑心谁！”铁匠扯开嗓门嚷道。“俺不过是摆一桩假设案情——照律师们的说法。俺是说，有一大堆事本该抖搂出来的。给你们说一桩——那场审讯上，关于马拉索普太太跟这案子的事，咋就一个字——半个字——也没提？一个字也没有！”
 
 ===Original===
 A sudden silence fell on the company, and the landlord tapped Collingwood's arm and took the liberty of winking at him.
@@ -3574,7 +3574,7 @@ A sudden silence fell on the company, and the landlord tapped Collingwood's arm 
 "Why," inquired somebody, at last, "what about Mrs. Mallathorpe and t' affair? What had she to do wi' t' affair?"
 
 ===Chinese===
-"哦？"终于有人问了，"马拉索普太太跟这案子怎么了？她跟这案子能有啥相干？"
+“哦？”终于有人问了，“马拉索普太太跟这案子怎么了？她跟这案子能有啥相干？”
 
 ===Original===
 The blacksmith's voice became judicial in its solemnity.
@@ -3586,13 +3586,13 @@ The blacksmith's voice became judicial in its solemnity.
 "Ye listen to me!" he said with emphasis. "I know what I'm talking about. Ye know what came out at t' inquest. When this here Pratt ran to tell t' news at t' house he returned to what they term t' fatal spot i' company wi' t' butler, an' a couple o' footmen, an' Dan Scholes, one o' t' grooms. Now theer worn't a word said at t' inquest about what that lot—five on em, mind yer—found when they reached t' dead corpse—not one word! But I know—Dan Scholes tell'd me!"
 
 ===Chinese===
-"你们听俺说！"他加重了语气。"俺说的话，俺心里有数。审讯上抖出些啥，你们都听见了。这位普拉特跑到宅子报了信之后，是同管家、两个男仆，还有马夫里的丹·斯科尔斯（Dan Scholes）一道，回到他们所称的出事地点去的。可他们这一伙——留神，一共五个人——赶到死人跟前瞧见了啥，审讯上一个字也没提——一个字也没有！可俺知道——丹·斯科尔斯亲口告诉俺的！"
+“你们听俺说！”他加重了语气。“俺说的话，俺心里有数。审讯上抖出些啥，你们都听见了。这位普拉特跑到宅子报了信之后，是同管家、两个男仆，还有马夫里的丹·斯科尔斯（Dan Scholes）一道，回到他们所称的出事地点去的。可他们这一伙——留神，一共五个人——赶到死人跟前瞧见了啥，审讯上一个字也没提——一个字也没有！可俺知道——丹·斯科尔斯亲口告诉俺的！”
 
 ===Original===
 "What did they find, then, Mestur Stringer?" asked an eager member of the assemblage. "What wor it?"
 
 ===Chinese===
-"那他们发现了啥，斯特林杰先生？"人群里一个心急的追问。"是啥呀？"
+“那他们发现了啥，斯特林杰先生？”人群里一个心急的追问。“是啥呀？”
 
 ===Original===
 The blacksmith's voice sank to a mysterious whisper.
@@ -3604,7 +3604,7 @@ The blacksmith's voice sank to a mysterious whisper.
 "I'll tell yer!" he replied. "They found Mrs. Mallathorpe, lyin' i' a dead faint—close by! An' they say 'at she's nivver done nowt but go out o' one faint into another, ivver since. So, of course, she's nivver been able to tell if she saw owt or knew owt! An' what I say is," he concluded, with a heavy thump of the table, "that theer crowner's quest owt to ha' been what they term adjourned, until Mrs. Mallathorpe could tell if she did see owt, or if she knew owt, or heer'd owt! She mun ha' been close by—or else they wo'dn't ha' found her lyin' theer aside o' t' corpse. What did she see? What did she hear? Does she know owt? I tell ye 'at theer's questions 'at wants answerin'—an' theer's trouble ahead for somebody if they aren't answered—now then!"
 
 ===Chinese===
-"俺说给你们听！"他答道。"他们发现马拉索普太太躺在那儿——人事不省——就在尸首近旁！听说打那以后，她除了晕过去一回又一回，别的事一概没做。这么着，她瞧见了啥、知道了啥，自然一直没能说出口！俺的说法是，"他末了重重捶了一记桌子，总结道，"那场验尸审讯就该照他们的说法——延期再审，等马拉索普太太能开口了，问问她到底瞧见没有、知道没有、听见没有！她那会儿必定就在近旁——不然，他们也不会发现她躺在尸首旁边。她瞧见了啥？她听见了啥？她可知道点啥？俺告诉你们，这些问题都得有人答——答不上来，有人就要有麻烦临头——可不就是这个理儿！"
+“俺说给你们听！”他答道。“他们发现马拉索普太太躺在那儿——人事不省——就在尸首近旁！听说打那以后，她除了晕过去一回又一回，别的事一概没做。这么着，她瞧见了啥、知道了啥，自然一直没能说出口！俺的说法是，”他末了重重捶了一记桌子，总结道，“那场验尸审讯就该照他们的说法——延期再审，等马拉索普太太能开口了，问问她到底瞧见没有、知道没有、听见没有！她那会儿必定就在近旁——不然，他们也不会发现她躺在尸首旁边。她瞧见了啥？她听见了啥？她可知道点啥？俺告诉你们，这些问题都得有人答——答不上来，有人就要有麻烦临头——可不就是这个理儿！”
 
 ===Original===
 Collingwood went away from his retreat, beckoning the landlord to follow. In the parlour he turned to him.
@@ -3616,13 +3616,13 @@ Collingwood went away from his retreat, beckoning the landlord to follow. In the
 "Have you heard anything of what Stringer said just now?" he asked. "I mean—about Mrs. Mallathorpe?"
 
 ===Chinese===
-"斯特林杰刚才那番话，你以前可听说过？"他问。"我是说——关于马拉索普太太的部分？"
+“斯特林杰刚才那番话，你以前可听说过？”他问。“我是说——关于马拉索普太太的部分？”
 
 ===Original===
 "Heard just the same—and from the same chap, Scholes, the groom, sir," replied the landlord. "Oh, yes! Of course, people will wonder why they didn't get some evidence from Mrs. Mallathorpe—just as Stringer says."
 
 ===Chinese===
-"听说的跟他讲的一模一样——也是从同一个人那儿听来的，马夫斯科尔斯，先生，"店主答道。"哦，这个自然！人们当然要纳闷，怎么不从马拉索普太太身上取点儿证词——跟斯特林杰说的一样。"
+“听说的跟他讲的一模一样——也是从同一个人那儿听来的，马夫斯科尔斯，先生，”店主答道。“哦，这个自然！人们当然要纳闷，怎么不从马拉索普太太身上取点儿证词——跟斯特林杰说的一样。”
 
 ===Original===
 Collingwood sat a long time that night, thinking over the things he had heard. He came to the conclusion that the domineering blacksmith was right in one of his dogmatic assertions—there was trouble ahead. And next morning, before going up to the Grange, he went to the nearest telegraph office, and sent Sir John Standridge a lengthy message in which he resigned the appointment that would have taken him to India.
@@ -3648,7 +3648,7 @@ He must make some plausible excuse: then he must settle down in Barford, accordi
 He remembered, as he walked along, that he had formed some queer, uneasy suspicion about Pratt when he first hurried down to Barford on hearing of Antony Bartle's death: that feeling, subsequently allayed to some extent, had been revived. There might be nothing in it, he said to himself, over and over again; everything that seemed strange might be easily explained; the evidence of Pratt at the inquest had appeared absolutely truthful and straightforward, and yet the blunt, rough, downright question of the blacksmith, crudely voiced as it was, found a ready agreement in Collingwood's mind. As he drew near the house he found himself repeating Stringer's broad Yorkshire—"What wor that lawyer-clerk chap fro' Barford—Pratt—doin' about theer? What reight had he to be prowlin' round t' neighbourhood o' that bridge, and at that time? Come, now—theer's a tickler for somebody!" And even as he smiled at the remembrance of the whole rustic conversation of the previous evening, and thought that the blacksmith's question certainly might be a ticklish one—for somebody—he looked up from the frosted grass at his feet, and saw Pratt.
 
 ===Chinese===
-一路走着，他记起自己当初一听到安东尼·巴特尔的死讯、赶下巴福德来的时候，就对普拉特起过某种说不清道不明的疑心：那感觉后来淡了一些，如今却又翻腾起来。也许纯属子虚乌有，他一遍又一遍地对自己说；凡是看着蹊跷的事，也许都容易解释清楚；验尸审讯上普拉特的证词，听上去也句句是实话、直截了当；然而铁匠那句直筒筒、粗拉拉、不留情面的问话——虽说出口的话糙得很——却在科林伍德心里应声起了共鸣。快走到宅子时，他发觉自己嘴里正念叨着斯特林杰那口浓重的约克郡土话——"巴福德来的那个律师行里的伙计——普拉特——在那一带转悠个啥？他有啥权利在桥跟前那一带踅来踅去，还偏偏挑那个时辰？想想吧！——这可是个扎手的问题，够谁喝一壶的！"他想起头天晚上那一整场乡野闲谈，不禁莞尔，心想铁匠这一问，对某个人来说，兴许当真是个扎手的问题——恰在此时，他从脚边结霜的草叶上抬起眼来，一眼望见了普拉特。
+一路走着，他记起自己当初一听到安东尼·巴特尔的死讯、赶下巴福德来的时候，就对普拉特起过某种说不清道不明的疑心：那感觉后来淡了一些，如今却又翻腾起来。也许纯属子虚乌有，他一遍又一遍地对自己说；凡是看着蹊跷的事，也许都容易解释清楚；验尸审讯上普拉特的证词，听上去也句句是实话、直截了当；然而铁匠那句直筒筒、粗拉拉、不留情面的问话——虽说出口的话糙得很——却在科林伍德心里应声起了共鸣。快走到宅子时，他发觉自己嘴里正念叨着斯特林杰那口浓重的约克郡土话——“巴福德来的那个律师行里的伙计——普拉特——在那一带转悠个啥？他有啥权利在桥跟前那一带踅来踅去，还偏偏挑那个时辰？想想吧！——这可是个扎手的问题，够谁喝一壶的！”他想起头天晚上那一整场乡野闲谈，不禁莞尔，心想铁匠这一问，对某个人来说，兴许当真是个扎手的问题——恰在此时，他从脚边结霜的草叶上抬起眼来，一眼望见了普拉特。
 
 ===Original===
 Pratt, a professional-looking bag in his hand, a morning newspaper under the other arm, was standing at the gate of one of the numerous shrubberies which flanked the Grange, talking to a woman who leaned over it. Collingwood recognized her as a person whom he had twice seen in the house during his visits on the day before—a middle-aged, slightly built woman, neatly dressed in black, and wearing a sort of nurse's cap which seemed to denote some degree of domestic servitude. She was a woman who had once been pretty, and who still retained much of her good looks; she was also evidently of considerable shrewdness and intelligence and possessed a pair of remarkably quick eyes—the sort of eyes, thought Collingwood, that see everything that happens within their range of vision. And she had a firm chin and a mouth which expressed determination; he had seen all that as she exchanged some conversation with the old butler in Collingwood's presence—a noticeable woman altogether. She was evidently in close conference with Pratt at that moment—but as Collingwood drew near she turned and went slowly in the direction of the house, while Pratt, always outwardly polite, stepped towards the interrupter of this meeting, and lifted his hat.
@@ -3660,19 +3660,19 @@ Pratt, a professional-looking bag in his hand, a morning newspaper under the oth
 "Good morning, Mr. Collingwood," he said. "A fine, sharp morning, sir! I was just asking Mrs. Mallathorpe's maid how her mistress is this morning—she was very ill when I left last night. Better, sir, I'm glad to say—Mrs. Mallathorpe has had a much better night."
 
 ===Chinese===
-"早安，科林伍德先生，"他说。"今儿早晨真清爽，先生！我正向马拉索普太太的女仆打听，太太今早身子如何——昨儿夜里我走的时候，她病得还很重。好些了，先生，我很欣慰——马拉索普太太这一夜安稳多了。"
+“早安，科林伍德先生，”他说。“今儿早晨真清爽，先生！我正向马拉索普太太的女仆打听，太太今早身子如何——昨儿夜里我走的时候，她病得还很重。好些了，先生，我很欣慰——马拉索普太太这一夜安稳多了。”
 
 ===Original===
 "I'm very pleased to hear it," replied Collingwood. He was going towards the front of the Grange, and Pratt walked at his side, evidently in the same direction. "I am afraid she has had a great shock. You are still here, then?" he went on, feeling bound to make some remark, and saying the first obvious thing. "Still busy?"
 
 ===Chinese===
-"听见这话我很高兴，"科林伍德答道。他正朝庄园正面走去，普拉特走在身旁，显然同路。"恐怕她受的刺激不小。这么说，你还在这儿？"他接着说，觉得总得搭句话，便拣了句顶现成的话说。"还在忙？"
+“听见这话我很高兴，”科林伍德答道。他正朝庄园正面走去，普拉特走在身旁，显然同路。“恐怕她受的刺激不小。这么说，你还在这儿？”他接着说，觉得总得搭句话，便拣了句顶现成的话说。“还在忙？”
 
 ===Original===
 "Mr. Eldrick has lent me—so to speak—until the funeral's over, tomorrow," answered Pratt. "There are a lot of little things in which I can be useful, you know, Mr. Collingwood. I suppose your arrangements—you said you were sailing for India—won't permit of your being present tomorrow, sir?"
 
 ===Chinese===
-"埃尔德里克先生把我借了出来——可以这么说吧——用到明天丧礼办完为止，"普拉特答道。"有许多零碎事上头，我都能搭把手，您知道的，科林伍德先生。我想，您的安排——您说过要坐船去印度——明天大概容不出空来到场吧，先生？"
+“埃尔德里克先生把我借了出来——可以这么说吧——用到明天丧礼办完为止，”普拉特答道。“有许多零碎事上头，我都能搭把手，您知道的，科林伍德先生。我想，您的安排——您说过要坐船去印度——明天大概容不出空来到场吧，先生？”
 
 ===Original===
 Collingwood was not sure if the clerk was fishing for information. Pratt's manner was always polite, his questions so innocently put, that it was difficult to know what he was actually after. But he was not going to give him any information—either then, or at any time.
@@ -3684,7 +3684,7 @@ Collingwood was not sure if the clerk was fishing for information. Pratt's manne
 "I don't quite know what my arrangements may be," he answered. And just then they came to the front entrance, and Collingwood was taken off in one direction by a footman, while Pratt, who already seemed to be fully acquainted with the house and its arrangements, took himself and his bag away in another.
 
 ===Chinese===
-"我自己的安排会怎样，我也还说不大准，"他答道。恰在这时，两人走到了正门前，一名男仆把科林伍德引向一边，普拉特——他对这宅子和它的种种安排仿佛早已烂熟——则带着他自己和那只提包往另一边去了。
+“我自己的安排会怎样，我也还说不大准，”他答道。恰在这时，两人走到了正门前，一名男仆把科林伍德引向一边，普拉特——他对这宅子和它的种种安排仿佛早已烂熟——则带着他自己和那只提包往另一边去了。
 
 ===Original===
 Nesta came to Collingwood looking less anxious than when he had left her at his last call the night before. He had already told her what his impressions of the inquest were, and he was now wondering whether to tell her of the things he had heard said at the village inn. But remembering that he was now going to stay in the neighbourhood, he decided to say nothing at that time—if there was anything in these vague feelings and suspicions it would come out, and could be dealt with when it arose. At present he had need of a little diplomacy.
@@ -3696,13 +3696,13 @@ Nesta came to Collingwood looking less anxious than when he had left her at his 
 "Oh!—I wanted to tell you," he said, after talking to her awhile about Mrs. Mallathorpe. "I—there's a change in my arrangements, I'm not going to India, after all."
 
 ===Chinese===
-"哦！——我正要告诉你，"同她谈了一会儿马拉索普太太的病情之后，他说。"我——我的安排有个变动，到头来，我还是不去印度了。"
+“哦！——我正要告诉你，”同她谈了一会儿马拉索普太太的病情之后，他说。“我——我的安排有个变动，到头来，我还是不去印度了。”
 
 ===Original===
 He was not prepared for the sudden flush that came over the girl's face. It took him aback. It also told him a good deal that he was glad to know—and it was only by a strong effort of will that he kept himself from taking her hands and telling her the truth. But he affected not to see anything, and he went on talking rapidly. "Complete change in the arrangements at the last minute," he said. "I've just been writing about it. So—as that's off, I think I shall follow Eldrick's advice, and take chambers in Barford for a time, and see how things turn out. I'm going into Barford now, to see Eldrick about all that."
 
 ===Chinese===
-姑娘脸上蓦地飞起的红晕，是他始料未及的。这叫他一时发窘。这也向他透露了许多他乐于知道的心事——全凭一股坚强的意志，他才按住自己，没有拉起她的双手、把实情和盘托出。可他装作什么也没瞧见，只顾飞快地说下去。"最后一分钟，安排整个儿变了，"他说。"我方才一直在写信料理这事。这样——既然印度去不成了，我想我就照埃尔德里克的劝告，在巴福德租一间事务室待上一阵子，看看事态如何发展。我这会儿就上巴福德去，找埃尔德里克商量这一切。"
+姑娘脸上蓦地飞起的红晕，是他始料未及的。这叫他一时发窘。这也向他透露了许多他乐于知道的心事——全凭一股坚强的意志，他才按住自己，没有拉起她的双手、把实情和盘托出。可他装作什么也没瞧见，只顾飞快地说下去。“最后一分钟，安排整个儿变了，”他说。“我方才一直在写信料理这事。这样——既然印度去不成了，我想我就照埃尔德里克的劝告，在巴福德租一间事务室待上一阵子，看看事态如何发展。我这会儿就上巴福德去，找埃尔德里克商量这一切。”
 
 ===Original===
 Nesta, who was conscious of her betrayal of more than she cared to show just then, tried to speak calmly.
@@ -3714,13 +3714,13 @@ Nesta, who was conscious of her betrayal of more than she cared to show just the
 "But—isn't it an awful disappointment?" she said. "You were looking forward so to going there, weren't you?"
 
 ===Chinese===
-"可是——这不叫人大失所望么？"她说。"你先前一直盼着去那儿的，不是吗？"
+“可是——这不叫人大失所望么？”她说。“你先前一直盼着去那儿的，不是吗？”
 
 ===Original===
 "Can't be helped," replied Collingwood. "All these affairs are—provisional. I thought I'd tell you at once, however—so that you'll know—if you ever want me—that I shall be somewhere round about. In fact, as it's quite comfortable there, I shall stop at the inn until I've got rooms in the town."
 
 ===Chinese===
-"没法子的事，"科林伍德答道。"这些事，说到底都是——权宜的。不过我想还是立刻告诉你好——这样你就知道了——万一你用得着我——我就在左近什么地方。其实呢，那家旅馆住着挺舒服，城里房子寻妥之前，我就先在那儿落脚。"
+“没法子的事，”科林伍德答道。“这些事，说到底都是——权宜的。不过我想还是立刻告诉你好——这样你就知道了——万一你用得着我——我就在左近什么地方。其实呢，那家旅馆住着挺舒服，城里房子寻妥之前，我就先在那儿落脚。”
 
 ===Original===
 Then, not trusting himself to remain longer, he went off to Barford, certain that he was now definitely pledged in his own mind to Nesta Mallathorpe, and not much less that when the right time came she would not be irresponsive to him. And on that, like a cold douche, came the remembrance of her actual circumstances—she was what Eldrick had said, one of the wealthiest young women in Yorkshire. The thought of her riches made Collingwood melancholy for a while—he possessed a curious sort of pride which made him hate and loathe the notion of being taken for a fortune-hunter. But suddenly, and with a laugh, he remembered that he had certain possessions of his own—ability, knowledge, and perseverance. Before he reached Eldrick's office, he had had a vision of the Woolsack.
@@ -3738,19 +3738,19 @@ Eldrick received Collingwood's news with evident gratification. He immediately s
 "Pratt shall deliver the papers to you at once," he said. "That is, as soon as he's back from Normandale this afternoon. I sent him there again to make himself useful."
 
 ===Chinese===
-"普拉特这就把案卷给您送去，"他说。"也就是说，等他今天下午从诺曼代尔回来。我又派他上那边去帮着照应了。"
+“普拉特这就把案卷给您送去，”他说。“也就是说，等他今天下午从诺曼代尔回来。我又派他上那边去帮着照应了。”
 
 ===Original===
 "I saw him this morning," remarked Collingwood. "He appears to be a very useful person."
 
 ===Chinese===
-"今天早晨我见到他了，"科林伍德说。"他这个人，看来倒是处处得用。"
+“今天早晨我见到他了，”科林伍德说。“他这个人，看来倒是处处得用。”
 
 ===Original===
 "Clever chap," asserted Eldrick, carelessly. "I don't know what'll be done about that stewardship that he was going to apply for. Everything will be altered now that young Mallathorpe's dead. Of course, I, personally, shouldn't have thought that Pratt would have done for a job like that, but Pratt has enough self-assurance and self-confidence for a dozen men, and he thought he would do, and I couldn't refuse him a testimonial. And as he's made himself very useful out there, it may be that if this steward business goes forward, Pratt will get the appointment. As I say, he's a smart chap."
 
 ===Chinese===
-"机灵的小子，"埃尔德里克随口断言。"他原先打算应征的那个总管差事，往后怎么办，我也不知道了。小马拉索普一死，一切都变了。当然，就我个人而论，本想不到普拉特能胜任那样一份差事；可普拉特那份自负自信，抵得上十二个人，他自己觉得行，我又不好拒绝给他出推荐书。再说他在那边也确实得用，这总管的事倘若照旧办下去，说不定这位置就落到普拉特头上了。我说么，这小子精明得很。"
+“机灵的小子，”埃尔德里克随口断言。“他原先打算应征的那个总管差事，往后怎么办，我也不知道了。小马拉索普一死，一切都变了。当然，就我个人而论，本想不到普拉特能胜任那样一份差事；可普拉特那份自负自信，抵得上十二个人，他自己觉得行，我又不好拒绝给他出推荐书。再说他在那边也确实得用，这总管的事倘若照旧办下去，说不定这位置就落到普拉特头上了。我说么，这小子精明得很。”
 
 ===Original===
 Collingwood offered no comment. But he was conscious that it would not be at all pleasing to him to know that Linford Pratt held any official position at Normandale. Foolish as it might be, mere inspiration though it probably was, he could not get over his impression that Eldrick's clerk was not precisely trustworthy. And yet, he reflected, he himself could do nothing—it would be utter presumption on his part to offer any gratuitous advice to Nesta Mallathorpe in business matters. He was very certain of what he eventually meant to say to her about his own personal hopes, some time hence, when all the present trouble was over, but in the meantime, as regarded anything else, he could only wait and watch, and be of service to her if she asked him to render any.
@@ -3774,13 +3774,13 @@ But Collingwood found something else than love to talk about when he presented h
 "I am glad you have come," she said, when they were alone. "I want some advice. Something has happened—something that bothers—and puzzles—me very, very much! I'm dreadfully bothered."
 
 ===Chinese===
-"你来了正好，"独处时她说。"我要讨个主意。出事了——有件事搅得我——也让我纳闷——纳闷得不得了！我烦得要命。"
+“你来了正好，”独处时她说。“我要讨个主意。出事了——有件事搅得我——也让我纳闷——纳闷得不得了！我烦得要命。”
 
 ===Original===
 "Tell me," suggested Collingwood.
 
 ===Chinese===
-"说给我听，"科林伍德说。
+“说给我听，”科林伍德说。
 
 ===Original===
 Nesta frowned—at some recollection or thought.
@@ -3792,7 +3792,7 @@ Nesta frowned—at some recollection or thought.
 "Yesterday afternoon," she answered, "I was obliged to go into Barford, on business. I left my mother fairly well—she has been recovering fast lately, and she only has one nurse now. Unfortunately, she, too, was out for the afternoon. I came back to find my mother ill and much upset—and there's no use denying it—she'd all the symptoms of having been—well, frightened. I can't think of any other term than that—frightened. And then I learned that, in my absence, Mr. Eldrick's clerk, Mr. Pratt—you know him—had been here, and had been with her for quite an hour. I am furiously angry!"
 
 ===Chinese===
-"昨天下午，"她答道，"我有事不得已进了趟巴福德城。我出门时母亲还算安好——她近来恢复得很快，如今只用一位看护了。不巧那位看护那天下午也外出了。我回到家，发现母亲病了，心绪大乱——这事赖也赖不掉——她浑身上下全是叫人——吓着了的模样。除了「受惊」两个字，我想不出别的说法——就是受惊了。随后我才听说，我不在家的时候，埃尔德里克先生家的书记员，普拉特先生——你认得他的——来过这儿，还陪了她足足一个钟头。我气得不得了！"
+“昨天下午，”她答道，“我有事不得已进了趟巴福德城。我出门时母亲还算安好——她近来恢复得很快，如今只用一位看护了。不巧那位看护那天下午也外出了。我回到家，发现母亲病了，心绪大乱——这事赖也赖不掉——她浑身上下全是叫人——吓着了的模样。除了‘受惊’两个字，我想不出别的说法——就是受惊了。随后我才听说，我不在家的时候，埃尔德里克先生家的书记员，普拉特先生——你认得他的——来过这儿，还陪了她足足一个钟头。我气得不得了！”
 
 ===Original===
 Collingwood had expected this announcement as soon as she began to explain. So—the trouble was beginning!
@@ -3804,61 +3804,61 @@ Collingwood had expected this announcement as soon as she began to explain. So�
 "How came Pratt to be admitted to your mother?" he asked.
 
 ===Chinese===
-"普拉特是怎么得以见到令堂的？"他问。
+“普拉特是怎么得以见到令堂的？”他问。
 
 ===Original===
 "That makes me angry, too," answered Nesta. "Though I confess I ought to be angry with myself for not giving stricter orders. I left the house about two—he came about three, and asked to see my mother's maid, Esther Mawson. He told her that it was absolutely necessary for him to see my mother on business, and she told my mother he was there. My mother consented to see him—and he was taken up. And as I say, I found her ill—and frightened—and that's not the worst of it!"
 
 ===Chinese===
-"这事也叫我动气，"妮斯塔答道。"不过我认账，我更该生自己的气，谁叫我没下更严的吩咐。我两点来钟出的门——他三点上下来了，指名要见我母亲的女仆埃丝特·莫森（Esther Mawson）。他对她说，他有桩事务上的事，非见我母亲不可，她便上去禀报我母亲说他来了。我母亲答应见他——他就被引上楼去。就像我方才说的，我回到家，见她病着——吓着了——而这还不是最糟的！"
+“这事也叫我动气，”妮斯塔答道。“不过我认账，我更该生自己的气，谁叫我没下更严的吩咐。我两点来钟出的门——他三点上下来了，指名要见我母亲的女仆埃丝特·莫森（Esther Mawson）。他对她说，他有桩事务上的事，非见我母亲不可，她便上去禀报我母亲说他来了。我母亲答应见他——他就被引上楼去。就像我方才说的，我回到家，见她病着——吓着了——而这还不是最糟的！”
 
 ===Original===
 "What is the worst of it?" asked Collingwood, anxiously. "Better tell me!—I may be able to do something."
 
 ===Chinese===
-"最糟的是什么？"科林伍德焦急地问。"还是告诉我吧！——兴许我能想点办法。"
+“最糟的是什么？”科林伍德焦急地问。“还是告诉我吧！——兴许我能想点办法。”
 
 ===Original===
 "The worst of it," she said, "is just this—my mother won't tell me what that man came about! She flatly refuses to tell me anything! She will only say that it was business of her own. She won't trust me with it, you see!—her own daughter! What business can that man have with her?—or she with him? Eldrick & Pascoe are not our solicitors! There's some secret and—"
 
 ===Chinese===
-"最糟的，"她说，"就是这个——我母亲不肯告诉我，那人究竟是为什么来的！她一口回绝，什么也不肯对我说！只说那是她自己的私事。你瞧，她连这点事都不肯交托给我！——我可是她的亲女儿！那人跟她能有什么事？——她跟那人又能有什么事？埃尔德里克—帕斯科又不是我们家的律师！这里头有蹊跷，而且——"
+“最糟的，”她说，“就是这个——我母亲不肯告诉我，那人究竟是为什么来的！她一口回绝，什么也不肯对我说！只说那是她自己的私事。你瞧，她连这点事都不肯交托给我！——我可是她的亲女儿！那人跟她能有什么事？——她跟那人又能有什么事？埃尔德里克—帕斯科又不是我们家的律师！这里头有蹊跷，而且——”
 
 ===Original===
 "Will you answer one or two questions?" said Collingwood quietly. He had never seen Nesta angry before, and he now realized that she had certain possibilities of temper and determination which would be formidable when roused. "First of all, is that maid you speak of, Esther Mawson, reliable?"
 
 ===Chinese===
-"你肯不肯回答我一两个问题？"科林伍德平静地说。他从前从未见过妮斯塔动怒，此刻他才明白，她那性子和决断里潜藏的火性，一旦被激发出来，是何等厉害。"首先，你说的那个女仆，埃丝特·莫森，靠得住么？"
+“你肯不肯回答我一两个问题？”科林伍德平静地说。他从前从未见过妮斯塔动怒，此刻他才明白，她那性子和决断里潜藏的火性，一旦被激发出来，是何等厉害。“首先，你说的那个女仆，埃丝特·莫森，靠得住么？”
 
 ===Original===
 "I don't know!" answered Nesta. "My mother has had her two years—she's a Barford woman. Sometimes I think she's sly and cunning. But I've given her such strict orders now that she'll never dare to let anyone see my mother again without my consent."
 
 ===Chinese===
-"我不知道！"妮斯塔答道。"母亲用她两年了——她是个巴福德人。有时我觉得她滑头，心眼儿多。不过如今我已经下了死命令，没有我的应允，她再也不敢放任何人去见我母亲。"
+“我不知道！”妮斯塔答道。“母亲用她两年了——她是个巴福德人。有时我觉得她滑头，心眼儿多。不过如今我已经下了死命令，没有我的应允，她再也不敢放任何人去见我母亲。”
 
 ===Original===
 "The other question's this," said Collingwood. "Have you any idea, any suspicion of why Pratt wanted to see your mother?"
 
 ===Chinese===
-"另一个问题是这样的，"科林伍德说。"普拉特为什么要见令堂，你可有什么想法，什么疑心么？"
+“另一个问题是这样的，”科林伍德说。“普拉特为什么要见令堂，你可有什么想法，什么疑心么？”
 
 ===Original===
 "Not unless it was about that stewardship," replied Nesta. "But—how could that frighten her? Besides, all that's over. Normandale is mine!—and if I have a steward, or an estate agent, I shall see to the appointment myself. No!—I do not know why he should have come here! But—there's some mystery. The curious thing is—"
 
 ===Chinese===
-"除非是为了总管那份差事，"妮斯塔答道。"可那——那怎么会吓着她？再说了，那一切都过去了。诺曼代尔是我的了！——往后要不要总管，要不要地产经理人，人选我自己会安排。不！——我不知道他凭什么上这儿来！可是——这里头有名堂。蹊跷的是——"
+“除非是为了总管那份差事，”妮斯塔答道。“可那——那怎么会吓着她？再说了，那一切都过去了。诺曼代尔是我的了！——往后要不要总管，要不要地产经理人，人选我自己会安排。不！——我不知道他凭什么上这儿来！可是——这里头有名堂。蹊跷的是——”
 
 ===Original===
 "What?" asked Collingwood, as she paused.
 
 ===Chinese===
-"是什么？"见她停住，科林伍德问。
+“是什么？”见她停住，科林伍德问。
 
 ===Original===
 "Why," she said, shaking her head wonderingly, "that I'm absolutely certain that my mother never even knew this man Pratt—I don't I think she even knew his name—until quite recently. I know when she got to know him, too. It was just about the time that you first called here—at the time of Mr. Bartle's death. Our butler told me this morning that Pratt came here late one evening—just about that time!—and asked to see my mother, and was with her for some time in the study. Oh! what is it all about?—and why doesn't she tell me?"
 
 ===Chinese===
-"嗐，"她说，一脸讶异地摇着头，"我敢百分之百地断定，我母亲从前压根儿就不认识这个普拉特——我琢磨着，她先前连他的名字都不曾听过——直到最近才认识的。她是什么时候认识他的，我也知道。恰恰就在你头一回到这儿来的时候——就是巴特尔先生去世那阵子。今儿早晨我们家管家告诉我，有一天天都黑透了，普拉特上这儿来过——正是那阵子！——求见我母亲，还在书房里陪她待了好一阵子。唉！这到底是怎么回事？——她为什么不肯告诉我？"
+“嗐，”她说，一脸讶异地摇着头，“我敢百分之百地断定，我母亲从前压根儿就不认识这个普拉特——我琢磨着，她先前连他的名字都不曾听过——直到最近才认识的。她是什么时候认识他的，我也知道。恰恰就在你头一回到这儿来的时候——就是巴特尔先生去世那阵子。今儿早晨我们家管家告诉我，有一天天都黑透了，普拉特上这儿来过——正是那阵子！——求见我母亲，还在书房里陪她待了好一阵子。唉！这到底是怎么回事？——她为什么不肯告诉我？”
 
 ===Original===
 Collingwood stood silently staring out of the window. At the time of Antony Bartle's death? An evening visit?—evidently of a secret nature. And why paid to Mrs. Mallathorpe at that particular time? He suddenly turned to Nesta.
@@ -3870,13 +3870,13 @@ Collingwood stood silently staring out of the window. At the time of Antony Bart
 "What do you wish me to do?" he asked.
 
 ===Chinese===
-"你要我做什么？"他问。
+“你要我做什么？”他问。
 
 ===Original===
 "Will you speak to Mr. Eldrick?" she said. "Tell him that his clerk must not call upon, or attempt to see, my mother. I will not have it!"
 
 ===Chinese===
-"你肯去同埃尔德里克先生说一声么？"她说。"告诉他，他那位书记员不得再来登门，也不得设法见我母亲。这事我断不容许！"
+“你肯去同埃尔德里克先生说一声么？”她说。“告诉他，他那位书记员不得再来登门，也不得设法见我母亲。这事我断不容许！”
 
 ===Original===
 Collingwood went off to Barford, and straight to Eldrick's office. He noticed as he passed through the outer rooms that Pratt was not in his accustomed place—as a rule, it was impossible to get at either Eldrick or Pascoe without first seeing Pratt.
@@ -3888,13 +3888,13 @@ Collingwood went off to Barford, and straight to Eldrick's office. He noticed as
 "Hullo!" said Eldrick. "Just got in from town? That's lucky—I've got a big case for you."
 
 ===Chinese===
-"哟！"埃尔德里克说。"刚从城里回来？来得正好——我手头有桩大案子给你。"
+“哟！”埃尔德里克说。“刚从城里回来？来得正好——我手头有桩大案子给你。”
 
 ===Original===
 "I got in last night," replied Collingwood. "But I went out to Normandale first thing this morning: I've just come back from there. I say, Eldrick, here's an unpleasant matter to tell you of"; and he told the solicitor all that Nesta had just told him, and also of Pratt's visit to Mrs. Mallathorpe about the time of Antony Bartle's death. "Whatever it is," he concluded sternly, "it's got to stop! If you've any influence over your clerk—"
 
 ===Chinese===
-"昨儿夜里到的，"科林伍德答道。"可今儿早晨头一件事就是去了趟诺曼代尔：刚从那边回来。我说，埃尔德里克，有桩不痛快的事得告诉你。"于是他把妮斯塔方才说的话原原本本告诉了这位律师，还说了普拉特在安东尼·巴特尔去世那阵子夜访马拉索普太太的事。"不管这里头是什么名堂，"他末了语气严厉地说，"都非煞住不可！你要是还管得住你那书记员——"
+“昨儿夜里到的，”科林伍德答道。“可今儿早晨头一件事就是去了趟诺曼代尔：刚从那边回来。我说，埃尔德里克，有桩不痛快的事得告诉你。”于是他把妮斯塔方才说的话原原本本告诉了这位律师，还说了普拉特在安东尼·巴特尔去世那阵子夜访马拉索普太太的事。“不管这里头是什么名堂，”他末了语气严厉地说，“都非煞住不可！你要是还管得住你那书记员——”
 
 ===Original===
 Eldrick made a grimace and waved his hand.
@@ -3906,7 +3906,7 @@ Eldrick made a grimace and waved his hand.
 "He's our clerk no longer!" he said. "He left us the week after you went up to town, Collingwood. He was only a weekly servant, and he took advantage of that to give me a week's notice. Now, what game is Master Pratt playing? He's smart, and he's deep, too. He—"
 
 ===Chinese===
-"他已经不是我们的书记员了！"他说。"你上城去之后那个礼拜，他就离开我们了，科林伍德。他不过是按周雇的人，就钻这个空子，只提前一个礼拜打了招呼。你说说，普拉特这小子这回在耍什么把戏？这人精明，城府也深。他——"
+“他已经不是我们的书记员了！”他说。“你上城去之后那个礼拜，他就离开我们了，科林伍德。他不过是按周雇用的人，就钻这个空子，只提前一个礼拜打了招呼。你说说，普拉特这小子这回在耍什么把戏？这人精明，城府也深。他——”
 
 ===Original===
 Just then an office-boy announced Mr. Robson, the Mallathorpe family solicitor, a bustling, rather rough-and-ready type of man, who came into Eldrick's room looking not only angry but astonished. He nodded to Collingwood, and flung himself into a chair at the side of Eldrick's desk.
@@ -3918,7 +3918,7 @@ Just then an office-boy announced Mr. Robson, the Mallathorpe family solicitor, 
 "Look here, Eldrick!" he exclaimed. "What on earth has that clerk of yours, Pratt, got to do with Mrs. Mallathorpe? Do you know what Mrs. Mallathorpe has done? Hang it, she must be out of her senses—or—or there's something I can't fathom. She's given your clerk, Linford Pratt, a power of attorney to deal with all her affairs and all her property! Oh, it's all right, I tell you! Pratt's been to my office, and exhibited it to me as if—as if he were the Lord Chancellor!"
 
 ===Chinese===
-"你听着，埃尔德里克！"他嚷道。"你家那个书记员普拉特，究竟跟马拉索普太太有什么相干？你知道马拉索普太太干了什么吗？见鬼，她准是昏了头——要么——要么就是出了桩我参不透的事。她给了你家书记员林福德·普拉特一份授权委托书（power of attorney），让他全权经手她的一切事务、全部财产！哼，一点不假，我告诉你吧！普拉特上我办公室来过了，把那玩意儿亮给我看，那副神气——活像他当上了大法官！"
+“你听着，埃尔德里克！”他嚷道。“你家那个书记员普拉特，究竟跟马拉索普太太有什么相干？你知道马拉索普太太干了什么吗？见鬼，她准是昏了头——要么——要么就是出了桩我参不透的事。她给了你家书记员林福德·普拉特一份授权委托书（power of attorney），让他全权经手她的一切事务、全部财产！哼，一点不假，我告诉你吧！普拉特上我办公室来过了，把那玩意儿亮给我看，那副神气——活像他当上了大法官！”
 
 ===Original===
 Eldrick turned to Collingwood, and Collingwood to Eldrick—and then both turned to Robson.
@@ -3938,49 +3938,49 @@ The Mallathorpe family solicitor shook his head impatiently under those question
 "It's not a bit of use appealing to me to know what it means!" he exclaimed. "I know no more than what I've told you. That chap walked into my office as bold as brass, half an hour ago, and exhibited to me a power of attorney, all duly drawn up and stamped, executed in his favour by Mrs. Mallathorpe yesterday. And as Mrs. Mallathorpe is, as far as I know, in her senses—why—there you are!"
 
 ===Chinese===
-"指望我说出这里头的名堂，一点儿用也没有！"他嚷道。"我知道的都告诉你们了。半个钟头前，那小子大摇大摆地闯进我的办公室，掏出一份授权委托书给我看——各项手续一应齐备、印花也贴得妥妥帖帖，是昨天由马拉索普太太签字、写明授予他本人行使的。而据我所知，马拉索普太太神志清明——所以——就是这么回事！"
+“指望我说出这里头的名堂，一点儿用也没有！”他嚷道。“我知道的都告诉你们了。半个钟头前，那小子大摇大摆地闯进我的办公室，掏出一份授权委托书给我看——各项手续一应齐备、印花也贴得妥妥帖帖，是昨天由马拉索普太太签字、写明授予他本人行使的。而据我所知，马拉索普太太神志清明——所以——就是这么回事！”
 
 ===Original===
 "What is it?" asked Eldrick. "A general power? Or a special?"
 
 ===Chinese===
-"是哪一种？"埃尔德里克问。"一般授权？还是特别授权？"
+“是哪一种？”埃尔德里克问。“一般授权？还是特别授权？”
 
 ===Original===
 "General!" answered Robson, with an air of disgust. "Authorizes him to act for her in all business matters. It means, of course, that that fellow now has full control over—why, a tremendous amount of money! The estate, of course, is Miss Mallathorpe's—he can't interfere with that. But Mrs. Mallathorpe shares equally with her daughter as regards the personal property of Harper Mallathorpe—his share in the business, and all that he left, and what's more, Mrs. Mallathorpe is administratrix of the personal property. She's simply placed in Pratt's hands an enormous power! And—for what reason? Who on earth is Pratt—what right, title, age, or qualification, has he to be entrusted with such a big affair? I never knew of such a business in the whole course of my professional experiences!"
 
 ===Chinese===
-"一般授权！"罗布森带着一脸厌恶答道。"授权他代她处理一切商务。这就是说，那家伙如今全权掌控着——嗐，好一大笔钱！庄园产业当然归马拉索普小姐——那个他插不上手。可哈珀·马拉索普的动产，马拉索普太太跟她女儿是对半分——他在厂子里的股份，还有他留下的一切；还不止呢，动产的遗产管理人正是马拉索普太太。她等于是把天大的权柄交到了普拉特手里！可是——图什么呢？普拉特到底算个什么人——他有什么权利、什么名分、什么年纪、什么资历，配把这样大一桩事托付给他？我执业这么多年，从没见过这号事！"
+“一般授权！”罗布森带着一脸厌恶答道。“授权他代她处理一切商务。这就是说，那家伙如今全权掌控着——嗐，好一大笔钱！庄园产业当然归马拉索普小姐——那个他插不上手。可哈珀·马拉索普的动产，马拉索普太太跟她女儿是对半分——他在厂子里的股份，还有他留下的一切；还不止呢，动产的遗产管理人正是马拉索普太太。她等于是把天大的权柄交到了普拉特手里！可是——图什么呢？普拉特到底算个什么人——他有什么权利、什么名分、什么年纪、什么资历，配把这样大一桩事托付给他？我执业这么多年，从没见过这号事！”
 
 ===Original===
 "Nor I!" agreed Eldrick. "But there's one thing in which you're mistaken, Robson. You ask what qualification Pratt has for a post of that sort? Pratt's a very smart, clever, managing chap!"
 
 ===Chinese===
-"我也没见过！"埃尔德里克附和道。"不过有一件事你可想岔了，罗布森。你问普拉特凭什么资格担任这样的位置？普拉特可是个非常精明、机灵、能当家理事的小子！"
+“我也没见过！”埃尔德里克附和道。“不过有一件事你可想岔了，罗布森。你问普拉特凭什么资格担任这样的位置？普拉特可是个非常精明、机灵、能当家理事的小子！”
 
 ===Original===
 "Oh, of course! He's your clerk!" retorted Robson, a little sneeringly. "Naturally, you've a big idea of his abilities. But—"
 
 ===Chinese===
-"哦，可不是嘛！他是你家的书记员！"罗布森略带讥诮地顶了一句。"你自然把他的本事估得很高。可是——"
+“哦，可不是嘛！他是你家的书记员！”罗布森略带讥诮地顶了一句。“你自然把他的本事估得很高。可是——”
 
 ===Original===
 "He's not our clerk any longer," said Eldrick. "He left us about a week ago. I heard this morning that he's set up an office in Market Street—in the Atlas Building—and I wondered for what purpose."
 
 ===Chinese===
-"他已经不是我们的书记员了，"埃尔德里克说。"约莫一个礼拜前他就离开我们了。今儿早晨我听说，他在马克特街开了间办公室——在阿特拉斯大楼（Atlas Building）里——我还纳闷他图的是什么。"
+“他已经不是我们的书记员了，”埃尔德里克说。“约莫一个礼拜前他就离开我们了。今儿早晨我听说，他在马克特街开了间办公室——在阿特拉斯大楼（Atlas Building）里——我还纳闷他图的是什么。”
 
 ===Original===
 "Purpose of fleecing Mrs. Mallathorpe, I should say!" grumbled Robson. "Of course, everything of hers must pass through his hands. What on earth can her daughter have been thinking of to allow—"
 
 ===Chinese===
-"我看图的是宰马拉索普太太一笔！"罗布森咕哝道。"当然了，她的一切都得打他手里过。她女儿究竟是怎么想的，竟然容许——"
+“我看图的是宰马拉索普太太一笔！”罗布森咕哝道。“当然了，她的一切都得打他手里过。她女儿究竟是怎么想的，竟然容许——”
 
 ===Original===
 "Stop a bit!" interrupted Eldrick. "Collingwood came in to tell me about that—he's just come from Normandale Grange. Miss Mallathorpe complains that Pratt called there yesterday in her absence. That's probably when this power of attorney was signed. But Miss Mallathorpe doesn't know anything of it—she insists that Pratt shall not visit her mother."
 
 ===Chinese===
-"且慢！"埃尔德里克打断他。"科林伍德正是为这事来找我的——他刚从诺曼代尔庄园回来。马拉索普小姐抱怨说，昨天她不在家，普拉特上门来了。这份授权委托书多半就是那时候签的。可马拉索普小姐对此一无所知——她坚持不许普拉特再见她母亲。"
+“且慢！”埃尔德里克打断他。“科林伍德正是为这事来找我的——他刚从诺曼代尔庄园回来。马拉索普小姐抱怨说，昨天她不在家，普拉特上门来了。这份授权委托书多半就是那时候签的。可马拉索普小姐对此一无所知——她坚持不许普拉特再见她母亲。”
 
 ===Original===
 Robson stirred impatiently in his chair.
@@ -3992,19 +3992,19 @@ Robson stirred impatiently in his chair.
 "That's all bosh!" he said. "She can't prevent it. I saw Mrs. Mallathorpe myself three days ago—she's recovering very well, and she's in her right senses, and she's capable of doing business. Her daughter can't prevent her from doing anything she likes! And if she did what she liked yesterday when she signed that document—why, everybody's powerless—except Pratt."
 
 ===Chinese===
-"那全是废话！"他说。"她拦不住的。三天前我亲眼见过马拉索普太太——她恢复得很好，神志清楚，能主事。她女儿拦不住她想做的任何事！倘若昨天签那份文书是她自己的主意——嗐，那就谁都无能为力了——除了普拉特。"
+“那全是废话！”他说。“她拦不住的。三天前我亲眼见过马拉索普太太——她恢复得很好，神志清楚，能主事。她女儿拦不住她想做的任何事！倘若昨天签那份文书是她自己的主意——嗐，那就谁都无能为力了——除了普拉特。”
 
 ===Original===
 "There's the question of how the document was obtained," remarked Collingwood. "There may have been undue influence."
 
 ===Chinese===
-"问题在这份文书是怎么弄到手的，"科林伍德说。"说不定有不当影响（undue influence）呢。"
+“问题在这份文书是怎么弄到手的，”科林伍德说。“说不定有不当影响（undue influence）呢。”
 
 ===Original===
 The two solicitors looked at each other. Then Eldrick rose from his chair. "I'll tell you what I'll do," he said. "It's no affair of mine, but we employed Pratt for years, and he'll confide in me. I'll go and see him, and ask him what it's all about. Wait here a while, you two."
 
 ===Chinese===
-两位律师对望了一眼。埃尔德里克随即从椅子里站起身来。"我告诉你们我打算怎么办，"他说。"这本不关我的事，不过我们雇了普拉特那么多年，他会跟我说实话的。我去找他一趟，问问他这究竟是怎么回事。你们俩在这儿稍等片刻。"
+两位律师对望了一眼。埃尔德里克随即从椅子里站起身来。“我告诉你们我打算怎么办，”他说。“这本不关我的事，不过我们雇了普拉特那么多年，他会跟我说实话的。我去找他一趟，问问他这究竟是怎么回事。你们俩在这儿稍等片刻。”
 
 ===Original===
 He went out of his office and across into Market Street, where the Atlas Building, a modern range of offices and chambers, towered above the older structures at its foot. In the entrance hall a man was gilding the name of a new tenant on the address board—that name was Pratt's, and Eldrick presently found himself ascending in the lift to Pratt's quarters on the fifth floor. Within five minutes of leaving Collingwood and Robson, he was closeted with Pratt in a well-furnished and appointed little office of two rooms, the inner one of which was almost luxurious in its fittings. And Pratt himself looked extremely well satisfied, and confident—and quite at his ease. He wheeled forward an easy chair for his visitor, and pushed a box of cigarettes towards him.
@@ -4016,19 +4016,19 @@ He went out of his office and across into Market Street, where the Atlas Buildin
 "Glad to see you, Mr. Eldrick," he said, with a cordial politeness which suggested, however, somehow, that he and the solicitor were no longer master and servant. "How do you like my little place of business?"
 
 ===Chinese===
-"见到您真高兴，埃尔德里克先生，"他说。那殷勤客气的语气里，不知怎么却透出一层意思：他和这位律师之间，如今已不再是主仆了。"我这点小小的生意场，您瞧着如何？"
+“见到您真高兴，埃尔德里克先生，”他说。那殷勤客气的语气里，不知怎么却透出一层意思：他和这位律师之间，如今已不再是主仆了。“我这点小小的生意场，您瞧着如何？”
 
 ===Original===
 "You're making a comfortable nest of it, anyhow, Pratt," answered Eldrick, looking round. "And—what sort of business are you going to do, pray?"
 
 ===Chinese===
-"不管怎么说，你这窝倒是筑得挺舒坦的，普拉特，"埃尔德里克环顾四周，答道。"那么——请问你打算做哪一路生意？"
+“不管怎么说，你这窝倒是筑得挺舒坦的，普拉特，”埃尔德里克环顾四周，答道。“那么——请问你打算做哪一路生意？”
 
 ===Original===
 "Agency," replied Pratt, promptly. "It struck me some little time ago that a smart man—like myself, eh?—could do well here in Barford as an agent in a new sort of fashion—attending to things for people who aren't fitted or inclined to do 'em for themselves—or are rich enough to employ somebody to look after their affairs. Of course, that Normandale stewardship dropped out when young Harper died, and I don't suppose the notion'll be revived now that his sister's come in. But I've got one good job to go on with—Mrs. Mallathorpe's given me her affairs to look after."
 
 ===Chinese===
-"代理行，"普拉特应声答道。"前一阵子我忽然想到，一个精明人——比如我这样的人，呃？——在咱们巴福德开一种新式的代理，准能发达——替那些不合适、也无意亲自张罗的人经管事务——要么就是家底厚实、雇得起人照管产业的主顾。当然了，小哈珀一死，诺曼代尔总管那份差事就吹了；如今他妹妹继承了产业，我想这主意也不会再有人重提了。不过我手头已经有一桩好差事可以起步——马拉索普太太已经把她的事务交给我照管了。"
+“代理行，”普拉特应声答道。“前一阵子我忽然想到，一个精明人——比如我这样的人，呃？——在咱们巴福德开一种新式的代理，准能发达——替那些不合适、也无意亲自张罗的人经管事务——要么就是家底厚实、雇得起人照管产业的主顾。当然了，小哈珀一死，诺曼代尔总管那份差事就吹了；如今他妹妹继承了产业，我想这主意也不会再有人重提了。不过我手头已经有一桩好差事可以起步——马拉索普太太已经把她的事务交给我照管了。”
 
 ===Original===
 Eldrick took one of the cigarettes and lighted it—as a sign of his peaceable and amicable intentions.
@@ -4040,19 +4040,19 @@ Eldrick took one of the cigarettes and lighted it—as a sign of his peaceable a
 "Pratt!" he said. "That's just what I've come to see you about. Unofficially, mind—in quite a friendly way. It's like this"; and he went on to tell Pratt of what had just occurred at his own office. "So—there you are," he concluded. "I'm saying nothing, you know, it's no affair of mine—but if these people begin to say that you've used any undue influence—"
 
 ===Chinese===
-"普拉特！"他说。"我正是为这事来找你的。请注意，这不算公务——纯粹是朋友之间的好意。事情是这样。"于是他把方才自己办公室里那一幕，原原本本对普拉特讲了一遍。"所以——就是这么回事，"他末了说。"我不发表意见，你知道，这不关我的事——可要是这些人开口说你用了什么不当影响——"
+“普拉特！”他说。“我正是为这事来找你的。请注意，这不算公务——纯粹是朋友之间的好意。事情是这样。”于是他把方才自己办公室里那一幕，原原本本对普拉特讲了一遍。“所以——就是这么回事，”他末了说。“我不发表意见，你知道，这不关我的事——可要是这些人开口说你用了什么不当影响——”
 
 ===Original===
 "Mr. Collingwood, and Mr. Robson, and Miss Mallathorpe—and anybody," answered Pratt, slowly and firmly, "had better mind what they are saying, Mr. Eldrick. There's such a thing as slander, as you're well aware. I'm not the man to be slandered, or libelled, or to have my character defamed—without fighting for my rights. There has been no undue influence! I went to see Mrs. Mallathorpe yesterday at her own request. The arrangement between me and her is made with her approval and free will. If her daughter found her a bit upset, it's because she'd such a shock at the time of her son's death. I did nothing to frighten her, not I! The fact is, Miss Mallathorpe doesn't know that her mother and I have had a bit of business together of late. And all that Mrs. Mallathorpe has entrusted to me is the power to look after her affairs for her. And why not? You know that I'm a good man of business, a really good hand at commercial accountancy, and well acquainted with the trade of this town. You know too, Mr. Eldrick, that I'm scrupulously honest—I've had many and many a thousand pounds of yours and your partner's through my hands! Who's got anything to say against me? I'm only trying to earn an honest living."
 
 ===Chinese===
-"科林伍德先生，罗布森先生，马拉索普小姐——还有随便什么人，"普拉特答道，说得又慢又坚决，"都最好留神自己的话，埃尔德里克先生。您很清楚，这世上有诽谤这么一回事。我可不是那种任人诽谤、任人中伤、任人糟践名声的人——我必得为我的权利斗到底。根本没有什么不当影响！我昨天去见马拉索普太太，是她自己请我去的。我和她之间的安排，是经她认可、出于她自愿定下的。她女儿若是发现她有点心绪不宁，那是因为她儿子死那阵子受的刺激太大了。我可没做半点吓着她的事，我才没有呢！实情是，马拉索普小姐不知道，她母亲和我近来有过一桩小小的交易。马拉索普太太托付给我的，无非是替她照管事务的权限。这有什么不可以的呢？您知道我办事是把好手，商业账务上真正有一手，对本城的各行生意也都烂熟。您也知道，埃尔德里克先生，我一向清廉自守、分毫不苟——经我手过的您和您合伙人的钱，何止一次又一次成千上万镑！谁能说出我半点不是？我不过是想挣一口正当的饭吃罢了。"
+“科林伍德先生，罗布森先生，马拉索普小姐——还有随便什么人，”普拉特答道，说得又慢又坚决，“都最好留神自己的话，埃尔德里克先生。您很清楚，这世上有诽谤这么一回事。我可不是那种任人诽谤、任人中伤、任人糟践名声的人——我必得为我的权利斗到底。根本没有什么不当影响！我昨天去见马拉索普太太，是她自己请我去的。我和她之间的安排，是经她认可、出于她自愿定下的。她女儿若是发现她有点心绪不宁，那是因为她儿子死那阵子受的刺激太大了。我可没做半点吓着她的事，我才没有呢！实情是，马拉索普小姐不知道，她母亲和我近来有过一桩小小的交易。马拉索普太太托付给我的，无非是替她照管事务的权限。这有什么不可以的呢？您知道我办事是把好手，商业账务上真正有一手，对本城的各行生意也都烂熟。您也知道，埃尔德里克先生，我一向清廉自守、分毫不苟——经我手过的您和您合伙人的钱，何止一次又一次成千上万镑！谁能说出我半点不是？我不过是想挣一口正当的饭吃罢了。”
 
 ===Original===
 "Well, well!" said Eldrick, who, being an easygoing and kindly-dispositioned man, was somewhat inclined to side with his old clerk. "I suppose Mr. Robson thinks that if Mrs. Mallathorpe wished to put her affairs in anybody's hands, she should have put them in his. He's their family solicitor, you know, Pratt, while you're a young man with no claim on Mrs. Mallathorpe."
 
 ===Chinese===
-"好了，好了！"埃尔德里克说。他本是个随和心善的人，不免有点偏向自家的老书记员。"我猜罗布森先生是想，马拉索普太太若要把事务交到什么人手里，就该交到他手里。他是他们家自聘的律师嘛，你知道的，普拉特；可你呢，是个对马拉索普太太没有任何名分的年轻人。"
+“好了，好了！”埃尔德里克说。他本是个随和心善的人，不免有点偏向自家的老书记员。“我猜罗布森先生是想，马拉索普太太若要把事务交到什么人手里，就该交到他手里。他是他们家自聘的律师嘛，你知道的，普拉特；可你呢，是个对马拉索普太太没有任何名分的年轻人。”
 
 ===Original===
 Pratt smiled—a queer, knowing smile—and reached out his hand to some papers which lay on his desk.
@@ -4064,19 +4064,19 @@ Pratt smiled—a queer, knowing smile—and reached out his hand to some papers 
 "You're wrong there, Mr. Eldrick," he said. "But of course, you don't know. I didn't know myself, nor did Mrs. Mallathorpe, until lately. But I have a claim—and a good one—to get a business lift from Mrs. Mallathorpe. I'm a relation."
 
 ===Chinese===
-"这一点您可想错了，埃尔德里克先生，"他说。"不过您自然无从知晓。连我自己先前也不知道，马拉索普太太也是直到近来才知道。可我确实有一个名分——而且是不坏的名分——有资格从马拉索普太太那里得一份生意上的提携。我是个亲戚。"
+“这一点您可想错了，埃尔德里克先生，”他说。“不过您自然无从知晓。连我自己先前也不知道，马拉索普太太也是直到近来才知道。可我确实有一个名分——而且是不坏的名分——有资格从马拉索普太太那里得一份生意上的提携。我是个亲戚。”
 
 ===Original===
 "What—of the Mallathorpe family?" exclaimed Eldrick, whose legal mind was at once bitten by notion of kinship and succession, and who knew that Harper Mallathorpe was supposed to have no male relatives at all, of any degree. "You don't mean it?"
 
 ===Chinese===
-"什么——马拉索普家的亲戚？"埃尔德里克失声叫道。他那颗法律的头脑立刻被亲缘与继承的念头咬住了，况且他知道，哈珀·马拉索普一向被认为根本没有男性亲属——什么血统远近都算上也没有。"你不会是当真的吧？"
+“什么——马拉索普家的亲戚？”埃尔德里克失声叫道。他那颗法律的头脑立刻被亲缘与继承的念头咬住了，况且他知道，哈珀·马拉索普一向被认为根本没有男性亲属——什么血统远近都算上也没有。“你不会是当真的吧？”
 
 ===Original===
 "No!—but of hers, Mrs. Mallathorpe," answered Pratt. "My mother was her cousin. I found that out by mere chance, and when I'd found it, I worked out the facts from our parish church register. They're all here—fairly copied—Mrs. Mallathorpe has seen them. So I have some claim—even if it's only that of a poor relation."
 
 ===Chinese===
-"不是——是她那边的，马拉索普太太那边的，"普拉特答道。"我母亲是她的表亲。这事我是纯属偶然发现的，发现之后，我又从我们教区教堂的登记册里把事实一一考了出来。全在这儿呢——誊得清清楚楚——马拉索普太太也看过了。所以我多少算有个名分——哪怕只是个穷亲戚的名分。"
+“不是——是她那边的，马拉索普太太那边的，”普拉特答道。“我母亲是她的表亲。这事我是纯属偶然发现的，发现之后，我又从我们教区教堂的登记册里把事实一一考了出来。全在这儿呢——誊得清清楚楚——马拉索普太太也看过了。所以我多少算有个名分——哪怕只是个穷亲戚的名分。”
 
 ===Original===
 Eldrick took the sheets of foolscap which Pratt handed to him, and looked them over with interest and curiosity. He was something of an expert in such matters, and had helped to edit a print more than once of the local parish registers. He soon saw from a hasty examination of the various entries of marriages and births that Pratt was quite right in what he said.
@@ -4088,13 +4088,13 @@ Eldrick took the sheets of foolscap which Pratt handed to him, and looked them o
 "I call it a poor—and a mean—game," remarked Pratt, while his old master was thus occupied, "a very mean game indeed, of well-to-do folk like Mr. Collingwood and Mr. Robson to want to injure me in a matter which is no business of theirs. I shall do my duty by Mrs. Mallathorpe—you yourself know I'm fully competent to do it—and I shall fully earn the percentage that she'll pay me. What right have these people—what right has her daughter—to come between me and my living?"
 
 ===Chinese===
-"我倒要说这是一手卑劣的——而且下作的——把戏，"趁老东家埋头看这些的当口，普拉特说道，"科林伍德先生、罗布森先生这班有钱人，想在一件跟他们毫不相干的事上坑害我，实在是非常下作的把戏。我要为马拉索普太太尽我的职分——您本人也知道我完全办得了——她要付我的那份佣金，我也定会挣得问心无愧。这些人有什么权利——她女儿又有什么权利——来断我的生路？"
+“我倒要说这是一手卑劣的——而且下作的——把戏，”趁老东家埋头看这些的当口，普拉特说道，“科林伍德先生、罗布森先生这班有钱人，想在一件跟他们毫不相干的事上坑害我，实在是非常下作的把戏。我要为马拉索普太太尽我的职分——您本人也知道我完全办得了——她要付我的那份佣金，我也定会挣得问心无愧。这些人有什么权利——她女儿又有什么权利——来断我的生路？”
 
 ===Original===
 "Oh, well, well!" said Eldrick, as he handed back the papers and rose. "It's one of those matters that hasn't been understood. You made a mistake, you know, Pratt, when you went to see Mrs. Mallathorpe yesterday in her daughter's absence. You shouldn't have done that."
 
 ===Chinese===
-"嗐，好了，好了！"埃尔德里克说着，把那几页纸递还回去，站起身来。"这是桩没说开的误会。你可失算了，知道么，普拉特——昨天趁她女儿不在家去看马拉索普太太。你不该那样做的。"
+“嗐，好了，好了！”埃尔德里克说着，把那几页纸递还回去，站起身来。“这是桩没说开的误会。你可失算了，知道么，普拉特——昨天趁她女儿不在家去看马拉索普太太。你不该那样做的。”
 
 ===Original===
 Pratt pulled open a drawer and, after turning over some loose papers, picked out a letter.
@@ -4106,7 +4106,7 @@ Pratt pulled open a drawer and, after turning over some loose papers, picked out
 "Do you know Mrs. Mallathorpe's handwriting?" he asked. "Very well—there it is! Isn't that a request from her that I should call on her yesterday afternoon? Very well then!"
 
 ===Chinese===
-"您认得马拉索普太太的笔迹么？"他问。"很好——这不就是！这难道不是她写来的、请我昨天下午去见她的信么？那不就结了！"
+“您认得马拉索普太太的笔迹么？”他问。“很好——这不就是！这难道不是她写来的、请我昨天下午去见她的信么？那不就结了！”
 
 ===Original===
 Eldrick looked at the letter with some surprise. He had a good memory, and he remembered that Collingwood had told him that Nesta had said that Pratt had gone to Normandale Grange, seen Esther Mawson, and told her that it was absolutely necessary for him to see Mrs. Mallathorpe. And though Eldrick was naturally unsuspicious, an idea flashed across his mind—had Pratt got Mrs. Mallathorpe to write that letter while he was there—yesterday—and brought it away with him?
@@ -4118,13 +4118,13 @@ Eldrick looked at the letter with some surprise. He had a good memory, and he re
 "I think there's a good deal of misunderstanding," he said. "Mr. Collingwood says that you went there and told her maid that it was absolutely necessary for you to see her mistress—sort of forced yourself in, you see, Pratt."
 
 ===Chinese===
-"我看这里头误会不小，"他说。"科林伍德先生说，你到了那儿，对她的女仆说，你有要事、非见她家太太不可——你瞧，这多少有点硬闯进去的意思，普拉特。"
+“我看这里头误会不小，”他说。“科林伍德先生说，你到了那儿，对她的女仆说，你有要事、非见她家太太不可——你瞧，这多少有点硬闯进去的意思，普拉特。”
 
 ===Original===
 "Nothing of the sort!" retorted Pratt. He flourished the letter in his hand. "Doesn't it say there, in Mrs. Mallathorpe's own handwriting, that she particularly desires to see me at three o'clock? It does! Then it was absolutely necessary for me to see her. Come, now! And Mr. Collingwood had best attend to his own business. What's he got to do with all this? After Miss Mallathorpe and her money, I should think!—that's about it!"
 
 ===Chinese===
-"根本没有的事！"普拉特顶了回去。他把那封信在手里一抖。"那上面白纸黑字，马拉索普太太亲笔写的，说她特意要在三点钟见我，是不是？正是这么写的！那我去见她自然就是非见不可的要事。您想想吧！科林伍德先生还是先管好自己的事要紧。这一切关他什么事？我琢磨着，他是盯上马拉索普小姐和她的钱了！——八九不离十！"
+“根本没有的事！”普拉特顶了回去。他把那封信在手里一抖。“那上面白纸黑字，马拉索普太太亲笔写的，说她特意要在三点钟见我，是不是？正是这么写的！那我去见她自然就是非见不可的要事。您想想吧！科林伍德先生还是先管好自己的事要紧。这一切关他什么事？我琢磨着，他是盯上马拉索普小姐和她的钱了！——八九不离十！”
 
 ===Original===
 Eldrick said another soothing word or two, and went back to his own office. He was considerably mystified by certain things, but inclined to be satisfied about others, and in giving an account of what had just taken place he unconsciously seemed to take Pratt's side—much to Robson's disgust, and to Collingwood's astonishment.
@@ -4136,13 +4136,13 @@ Eldrick said another soothing word or two, and went back to his own office. He w
 "You can't get over this, you know, Robson," said Eldrick. "Pratt went there yesterday by appointment—went at Mrs. Mallathorpe's own express desire, made in her own handwriting. And it's quite certain that what he says about the relationship is true—I examined the proof myself. It's not unnatural that Mrs. Mallathorpe should desire to do something for her own cousin's son."
 
 ===Chinese===
-"这一层你可绕不过去，你知道的，罗布森，"埃尔德里克说。"普拉特昨天是如约而去——应的是马拉索普太太亲笔写明、白纸黑字的特请。至于他说的那层亲缘，也确凿不假——凭据我亲自查验过了。马拉索普太太想为自家表亲的儿子出点力，原也在人情之中。"
+“这一层你可绕不过去，你知道的，罗布森，”埃尔德里克说。“普拉特昨天是如约而去——应的是马拉索普太太亲笔写明、白纸黑字的特请。至于他说的那层亲缘，也确凿不假——凭据我亲自查验过了。马拉索普太太想为自家表亲的儿子出点力，原也在人情之中。”
 
 ===Original===
 "To that extent?" sneered Robson. "Bless me, you talk as if it were no more than presenting him with a twenty pound note, instead of its being what it is—giving him the practical control of many a thousand pounds every year. There'll be more heard of this—yet!"
 
 ===Chinese===
-"出到这个份上？"罗布森讥笑道。"老天爷，照你这么说，不过是送他一张二十镑的钞票罢了——可实际呢，是把每年好几千镑的实权都交到了他手里。这事还没完呢——往后有得听的！"
+“出到这个份上？”罗布森讥笑道。“老天爷，照你这么说，不过是送他一张二十镑的钞票罢了——可实际呢，是把每年好几千镑的实权都交到了他手里。这事还没完呢——往后有得听的！”
 
 ===Original===
 He went away angrier than when he came, and Eldrick looked at Collingwood and shook his head.
@@ -4154,13 +4154,13 @@ He went away angrier than when he came, and Eldrick looked at Collingwood and sh
 "I don't see what more there is to do," he said. "So far as I can make out, or see, Pratt is within his rights. If Mrs. Mallathorpe liked to entrust her business to him, what is to prevent it? I see nothing at all strange in that. But there is a fact which does seem uncommonly strange to me! It's this—how is it that Mrs. Mallathorpe doesn't consult, hasn't consulted—doesn't inform, hasn't informed—her daughter about all this?"
 
 ===Chinese===
-"我看不出还有什么可做的了，"他说。"依我推断，依我眼见，普拉特都没越出他的权利半步。马拉索普太太若乐意把事务托付给他，谁拦得住？我看这里头毫无奇怪之处。倒是有一桩事实，我觉着蹊跷得很！就是这么一条——马拉索普太太怎么不商量、也不曾商量——不告诉、也不曾告诉——她女儿这一切呢？"
+“我看不出还有什么可做的了，”他说。“依我推断，依我眼见，普拉特都没越出他的权利半步。马拉索普太太若乐意把事务托付给他，谁拦得住？我看这里头毫无奇怪之处。倒是有一桩事实，我觉着蹊跷得很！就是这么一条——马拉索普太太怎么不商量、也不曾商量——不告诉、也不曾告诉——她女儿这一切呢？”
 
 ===Original===
 "That," answered Collingwood, "is precisely what strikes me—and I can't give any explanation. Nor, I believe, can Miss Mallathorpe."
 
 ===Chinese===
-"这正是叫我纳闷的地方，"科林伍德答道，"我也说不出个所以然来。我想，马拉索普小姐也一样说不出。"
+“这正是叫我纳闷的地方，”科林伍德答道，“我也说不出个所以然来。我想，马拉索普小姐也一样说不出。”
 
 ===Original===
 He felt obliged to go back to Normandale, and tell Nesta the result of the afternoon's proceedings. And having seen during his previous visit how angry she could be, he was not surprised to see her become angrier and more determined than ever.
@@ -4172,25 +4172,25 @@ He felt obliged to go back to Normandale, and tell Nesta the result of the after
 "I will not have Mr. Pratt coming here!" she exclaimed. "He shall not see my mother—under my roof, at any rate. I don't believe she sent for him."
 
 ===Chinese===
-"我决不容普拉特先生再上这个门！"她嚷道。"他休想再见我母亲——至少在我屋檐底下不行。我不信是她叫他来的。"
+“我决不容普拉特先生再上这个门！”她嚷道。“他休想再见我母亲——至少在我屋檐底下不行。我不信是她叫他来的。”
 
 ===Original===
 "Mr. Eldrick saw her letter!" interrupted Collingwood quietly.
 
 ===Chinese===
-"埃尔德里克先生见过她的亲笔信！"科林伍德平静地插了一句。
+“埃尔德里克先生见过她的亲笔信！”科林伍德平静地插了一句。
 
 ===Original===
 "Then that man made her write it while he was here!" exclaimed Nesta. "As to the relationship—it may be so. I never heard of it. But I don't care what relation he is to my mother—he is not going to interfere with her affairs!"
 
 ===Chinese===
-"那准是那人上这儿来的时候逼她写的！"妮斯塔嚷道。"至于亲缘——兴许是真有这回事，我从没听说过。可我不管他是我母亲的什么亲戚——他休想插手她的事务！"
+“那准是那人上这儿来的时候逼她写的！”妮斯塔嚷道。“至于亲缘——兴许是真有这回事，我从没听说过。可我不管他是我母亲的什么亲戚——他休想插手她的事务！”
 
 ===Original===
 "The strange thing," said Collingwood, as pointedly as was consistent with kindness, "is that your mother—just now, at any rate—doesn't seem to be taking you into her confidence."
 
 ===Chinese===
-"蹊跷的是，"科林伍德尽量说得委婉、却又点得明白，"令堂——至少眼下——似乎并不肯把心事说给你听。"
+“蹊跷的是，”科林伍德尽量说得委婉、却又点得明白，“令堂——至少眼下——似乎并不肯把心事说给你听。”
 
 ===Original===
 Nesta looked steadily at him for a moment, without speaking. When she did speak it was with decision.
@@ -4202,7 +4202,7 @@ Nesta looked steadily at him for a moment, without speaking. When she did speak 
 "Quite so!" she said. "She is keeping something from me! And if she won't tell me things—well, I must find them out for myself."
 
 ===Chinese===
-"正是这样！"她说。"她有事瞒着我！她要是不肯告诉我——好，那我就自己去查个水落石出。"
+“正是这样！”她说。“她有事瞒着我！她要是不肯告诉我——好，那我就自己去查个水落石出。”
 
 ===Original===
 She would say no more than that, and Collingwood left her. And as he went back to Barford he cursed Linford Pratt soundly for a deep and underhand rogue who was most certainly playing some fine game.
@@ -4234,7 +4234,7 @@ Nesta Mallathorpe, looking very dignified and almost stately in her mourning, wa
 "Good morning, Miss Mallathorpe!" he said. "You wish to see me? Come into my private office, if you please. I haven't fixed on a clerk yet," he went on, as he led his visitor through the outer room, and to the easy chair by his desk. "I have several applications from promising aspirants, but I have to be careful, you know, Miss Mallathorpe—it's a position of confidence. And now," he concluded, as he closed the door upon Nesta and himself, "how is Mrs. Mallathorpe today? Improving, I hope?"
 
 ===Chinese===
-"早上好，马拉索普小姐！"他说。"您要见我？请进我的私人办公室吧。我还没定下书记员呢，"他一面领着来客穿过外间、走到书桌旁那把安乐椅前，一面接着往下说。"有好几个很有出息的年轻人来应征，可我不得不仔细着点儿，您知道的，马拉索普小姐——这是个要信得过才托付得的位子。好了，"他随手关上门，屋里只剩妮斯塔和他两个人，末了说道，"马拉索普太太今天可好？我想，总见好了吧？"
+“早上好，马拉索普小姐！”他说。“您要见我？请进我的私人办公室吧。我还没定下书记员呢，”他一面领着来客穿过外间、走到书桌旁那把安乐椅前，一面接着往下说。“有好几个很有出息的年轻人来应征，可我不得不仔细着点儿，您知道的，马拉索普小姐——这是个要信得过才托付得的位子。好了，”他随手关上门，屋里只剩妮斯塔和他两个人，末了说道，“马拉索普太太今天可好？我想，总见好了吧？”
 
 ===Original===
 Nesta made no reply to these remarks, or to the question. And instead of taking the easy chair which Eldrick had found so comfortable, she went to one which stood against the wall opposite Pratt's desk and seated herself in it in as upright a position as the wall behind her.
@@ -4246,7 +4246,7 @@ Nesta made no reply to these remarks, or to the question. And instead of taking 
 "I wish to speak to you—plainly!" she said, as Pratt, who now regarded her somewhat doubtfully, realizing that he was in for business of a serious nature, sat down at his desk. "I want to ask you a plain question—and I expect a plain answer. Why are you blackmailing my mother?"
 
 ===Chinese===
-"我要跟你说话——明明白白地说！"她开口了。普拉特这时已觉出有一桩非同小可的事要临头，带着几分疑虑打量着她，在书桌旁坐了下来。"我要问你一个直截了当的问题——也要你一个直截了当的回答。你为什么勒索我母亲？"
+“我要跟你说话——明明白白地说！”她开口了。普拉特这时已觉出有一桩非同小可的事要临头，带着几分疑虑打量着她，在书桌旁坐了下来。“我要问你一个直截了当的问题——也要你一个直截了当的回答。你为什么勒索我母亲？”
 
 ===Original===
 Pratt shook his head—as if he felt more sorrow than anger. He glanced deprecatingly at his visitor.
@@ -4258,13 +4258,13 @@ Pratt shook his head—as if he felt more sorrow than anger. He glanced deprecat
 "I think you'll be sorry—on reflection—that you said that, Miss Mallathorpe," he answered. "You're a little—shall we say—upset? A little—shall we say—angry? If you were calmer, you wouldn't say such things—you wouldn't use such a term as—blackmailing. It's—dear me, I dare say you don't know it!—it's actionable. If I were that sort of man, Miss Mallathorpe, and you said that of me before witnesses—ah! I don't know what mightn't happen. However—I'm not that sort of man. But—don't say it again, if you please!"
 
 ===Chinese===
-"我想您细细想过之后，会为方才那句话后悔的，马拉索普小姐，"他答道。"您有点儿——怎么说呢——心绪不宁？有点儿——怎么说呢——动气了？您要是冷静些，就不会说这种话了——就不会用上这样一个字眼——勒索。这话——哎呀，我敢说您还不知道呢！——是要吃官司的。我若是那种人，马拉索普小姐，您又当着证人这样说我——啊！那就不知道会闹出什么来了。不过——我不是那种人。可是——请您别再说第二遍！"
+“我想您细细想过之后，会为方才那句话后悔的，马拉索普小姐，”他答道。“您有点儿——怎么说呢——心绪不宁？有点儿——怎么说呢——动气了？您要是冷静些，就不会说这种话了——就不会用上这样一个字眼——勒索。这话——哎呀，我敢说您还不知道呢！——是要吃官司的。我若是那种人，马拉索普小姐，您又当着证人这样说我——啊！那就不知道会闹出什么来了。不过——我不是那种人。可是——请您别再说第二遍！”
 
 ===Original===
 "If you don't answer my question—and at once," said Nesta, whose cheeks were pale with angry determination, "I shall say it again in a fashion you won't like—not to you, but to the police!"
 
 ===Chinese===
-"你要是不回答我的问题——而且立刻回答，"妮斯塔说，她的双颊苍白，透着含怒的决意，"我就要换个你不会喜欢的法子，再说一遍——不对你说，对警察说！"
+“你要是不回答我的问题——而且立刻回答，”妮斯塔说，她的双颊苍白，透着含怒的决意，“我就要换个你不会喜欢的法子，再说一遍——不对你说，对警察说！”
 
 ===Original===
 Pratt smiled—a quiet, strange smile which made his visitor feel a sudden sense of fear. And again he shook his head, slowly and deprecatingly.
@@ -4276,7 +4276,7 @@ Pratt smiled—a quiet, strange smile which made his visitor feel a sudden sense
 "Oh, no!" he said gently. "That's a bigger mistake than the other, Miss Mallathorpe! The police! Oh, not the police, I think, Miss Mallathorpe. You see—other people than you might go to the police—about something else."
 
 ===Chinese===
-"哦，不！"他温和地说。"这个错可比刚才那个更大了，马拉索普小姐！警察！哦，依我看，可千万别找警察，马拉索普小姐。您想——除了您，别的人也可能去找警察——为了别的事情。"
+“哦，不！”他温和地说。“这个错可比刚才那个更大了，马拉索普小姐！警察！哦，依我看，可千万别找警察，马拉索普小姐。您想——除了您，别的人也可能去找警察——为了别的事情。”
 
 ===Original===
 Nesta's anger cooled down under that scarcely veiled threat. The sight of Pratt, of his self-assurance, his comfortable offices, his general atmosphere of almost sleek satisfaction, had roused her temper, already strained to breaking point. But that smile, and the quiet look which accompanied his last words, warned her that anger was mere foolishness, and that she was in the presence of a man who would have to be dealt with calmly if the dealings were to be successful. Yet—she repeated her words, but this time in a different tone.
@@ -4288,25 +4288,25 @@ Nesta's anger cooled down under that scarcely veiled threat. The sight of Pratt,
 "I shall certainly go to the police authorities," she said, "unless I get some proper explanation from you. I shall have no option. You are forcing—or have forced—my mother to enter into some strange arrangements with you, and I can't think it is for anything but what I say—blackmail. You've got—or you think you've got—some hold on her. Now what is it? I mean to know, one way or another!"
 
 ===Chinese===
-"除非你给我一个像样的解释，否则我必定要去警察当局，"她说，"我将别无选择。你正在强迫——或者已经强迫——我母亲同你订下某种古怪的安排，我想来想去，这只能是我说的那两个字——勒索。你抓住了——或者自以为抓住了——她的什么把柄。究竟是什么？我非要弄个水落石出不可！"
+“除非你给我一个像样的解释，否则我必定要去警察当局，”她说，“我将别无选择。你正在强迫——或者已经强迫——我母亲同你订下某种古怪的安排，我想来想去，这只能是我说的那两个字——勒索。你抓住了——或者自以为抓住了——她的什么把柄。究竟是什么？我非要弄个水落石出不可！”
 
 ===Original===
 "Miss Mallathorpe," said Pratt. "You're taking a wrong course—with me. Now who advised you to come here and speak to me like this, as if I were a common criminal? Mr. Collingwood, no doubt? Or perhaps Mr. Robson? Now if either—"
 
 ===Chinese===
-"马拉索普小姐，"普拉特说，"您对着我——走的可是步错棋。我倒要问问，是谁撺掇您上这儿来，这样跟我说话，仿佛我是个寻常罪犯似的？不用问，是科林伍德先生？要不就是罗布森先生？倘若二者之一——"
+“马拉索普小姐，”普拉特说，“您对着我——走的可是步错棋。我倒要问问，是谁撺掇您上这儿来，这样跟我说话，仿佛我是个寻常罪犯似的？不用问，是科林伍德先生？要不就是罗布森先生？倘若二者之一——”
 
 ===Original===
 "Neither Mr. Robson nor Mr. Collingwood know anything whatever about my coming here!" retorted Nesta. "No one knows! I am quite competent to manage my own affairs—of this sort. I want to know why my mother has been forced into that arrangement with you—for I am sure you have forced her! If you will not tell me why—then I shall do what I said."
 
 ===Chinese===
-"罗布森先生也罢，科林伍德先生也罢，谁都不知道我上这儿来！"妮斯塔顶了回去。"没有任何人知道！这一类的事，我自己完全料理得了。我要知道，我母亲为什么会被逼着跟你订下那样的安排——因为我确信你是逼了她！你要是不肯说为什么——那我就照我方才说的去做。"
+“罗布森先生也罢，科林伍德先生也罢，谁都不知道我上这儿来！”妮斯塔顶了回去。“没有任何人知道！这一类的事，我自己完全料理得了。我要知道，我母亲为什么会被逼着跟你订下那样的安排——因为我确信你是逼了她！你要是不肯说为什么——那我就照我方才说的去做。”
 
 ===Original===
 "You'll go to the police authorities?" asked Pratt. "Ah!—but let us consider things a little, Miss Mallathorpe. Now, to start with, who says there has been any forcing? I know one person who won't say so—and that's your mother herself!"
 
 ===Chinese===
-"您要去警察当局？"普拉特问。"啊！——不过咱们且把事情掂量掂量，马拉索普小姐。首先，谁说有什么强迫来着？有一个人我就知道她不会这么说——那就是令堂本人！"
+“您要去警察当局？”普拉特问。“啊！——不过咱们且把事情掂量掂量，马拉索普小姐。首先，谁说有什么强迫来着？有一个人我就知道她不会这么说——那就是令堂本人！”
 
 ===Original===
 Nesta felt unable to answer that assertion. And Pratt smiled triumphantly and went on.
@@ -4318,37 +4318,37 @@ Nesta felt unable to answer that assertion. And Pratt smiled triumphantly and we
 "She'll tell you—Mrs. Mallathorpe'll tell you—that she's very pleased indeed to have my poor services," he said. "She knows that I shall serve her well. She's glad to do a kind service to a poor relation. And since I am your mother's relation, Miss Mallathorpe, I'm yours, too. I'm some degree of cousin to you. You might think rather better, rather more kindly, of me!"
 
 ===Chinese===
-"她会告诉您——马拉索普太太会告诉您——说能得我这点微末的效力，她实在非常满意，"他说。"她知道我会好好为她办事。她乐于帮一个穷亲戚一把。而我既然是令堂的亲戚，马拉索普小姐，自然也是您的亲戚。论起来，我还是您的一门表亲呢。您不妨把我想得好些，厚道些！"
+“她会告诉您——马拉索普太太会告诉您——说能得我这点微末的效力，她实在非常满意，”他说。“她知道我会好好为她办事。她乐于帮一个穷亲戚一把。而我既然是令堂的亲戚，马拉索普小姐，自然也是您的亲戚。论起来，我还是您的一门表亲呢。您不妨把我想得好些，厚道些！”
 
 ===Original===
 "Are you going to tell me anything more than that?" asked Nesta steadily. Pratt shrugged his shoulders and waved his hands.
 
 ===Chinese===
-"除了这些，你还打算告诉我别的吗？"妮斯塔不动声色地问。普拉特耸了耸肩，又摊开双手。
+“除了这些，你还打算告诉我别的吗？”妮斯塔不动声色地问。普拉特耸了耸肩，又摊开双手。
 
 ===Original===
 "What more can I tell?" he asked. "The fact is, there's a business arrangement between me and your mother—and you object to it. Well—I'm sorry, but I've my own interests to consider."
 
 ===Chinese===
-"还能告诉您什么呢？"他问。"事实就是，我和令堂之间有一桩交易上的安排——而您不答应。这个嘛——很抱歉，可我总得顾着自己的利益。"
+“还能告诉您什么呢？”他问。“事实就是，我和令堂之间有一桩交易上的安排——而您不答应。这个嘛——很抱歉，可我总得顾着自己的利益。”
 
 ===Original===
 "Are you going to tell me what it was that induced my mother to sign that paper you got from her the other day?" asked Nesta.
 
 ===Chinese===
-"你可打算告诉我，前几天你从她手里弄到的那份文书，究竟是什么缘故让我母亲签的？"妮斯塔问。
+“你可打算告诉我，前几天你从她手里弄到的那份文书，究竟是什么缘故让我母亲签的？”妮斯塔问。
 
 ===Original===
 "Can I say more than that it was—a business arrangement?" pleaded Pratt. "There's nothing unusual in one party in a business arrangement giving a power of attorney to another party. Nothing!"
 
 ===Chinese===
-"除了说那是一桩——交易上的安排，我还能多说一句么？"普拉特辩解道。"交易安排里的一方授予另一方一份授权委托书，这没有什么不寻常的。一点儿也没有！"
+“除了说那是一桩——交易上的安排，我还能多说一句么？”普拉特辩解道。“交易安排里的一方授予另一方一份授权委托书，这没有什么不寻常的。一点儿也没有！”
 
 ===Original===
 "Very well!" said Nesta, rising from the straight-backed chair, and looking very rigid herself as she stood up. "You won't tell me anything! So—I am now going to the police. I don't know what they'll do. I don't know what they can do. But—I can tell them what I think and feel about this, at any rate. For as sure as I am that I see you, there's something wrong! And I'll know what it is."
 
 ===Chinese===
-"很好！"妮斯塔说着，从那把直背椅上站起身来，站得笔直，人也显得僵硬。"你什么都不肯告诉我！那么——我现在就去警察那儿。我不知道他们会怎么做。我也不知道他们能怎么做。可是——至少我可以把我对这件事的想法和看法告诉他们。因为正如我确信我眼前看得见你一样，这里头一定有鬼！我非要查个明白不可。"
+“很好！”妮斯塔说着，从那把直背椅上站起身来，站得笔直，人也显得僵硬。“你什么都不肯告诉我！那么——我现在就去警察那儿。我不知道他们会怎么做。我也不知道他们能怎么做。可是——至少我可以把我对这件事的想法和看法告诉他们。因为正如我确信我眼前看得见你一样，这里头一定有鬼！我非要查个明白不可。”
 
 ===Original===
 Pratt recognized that she had passed beyond the stage of mere anger to one of calm determination. And as she marched towards the door he called her back—as the result of a second's swift thought on his part.
@@ -4360,7 +4360,7 @@ Pratt recognized that she had passed beyond the stage of mere anger to one of ca
 "Miss Mallathorpe," he said. "Oblige me by sitting down again. I'm not in the least afraid of your going to the police. But my experience is that if one goes to them on errands of this sort, it sets all sorts of things going—scandal, and suspicion, and I don't know what! You don't want any scandal. Sit down, if you please, and let us think for a moment. And I'll see if I can tell you—what you want to know."
 
 ===Chinese===
-"马拉索普小姐，"他说，"劳驾请再坐下。您去报警，我一点儿也不怕。只是依我的经验，为这类事去找他们，会搅起各种各样的事端——流言蜚语，无端猜疑，还有天知道些什么！您总不愿闹出什么丑闻吧。请坐，请坐，让咱们想一想。我倒要看看，能不能把您想知道的——告诉您。"
+“马拉索普小姐，”他说，“劳驾请再坐下。您去报警，我一点儿也不怕。只是依我的经验，为这类事去找他们，会搅起各种各样的事端——流言蜚语，无端猜疑，还有天知道些什么！您总不愿闹出什么丑闻吧。请坐，请坐，让咱们想一想。我倒要看看，能不能把您想知道的——告诉您。”
 
 ===Original===
 Nesta already had a hand on the door. But after looking at him for a second or two, she turned back, and sat down in her old position. And Pratt, still seated at his desk, plunged his hands in his trousers pockets, tilted back his chair, and for five minutes stared with knitted brows at his blotting pad. A queer silence fell on the room. The windows were double-sashed; no sound came up from the busy street below. But on the mantelpiece a cheap Geneva clock ticked and ticked, and Nesta felt at last that if it went on much longer, without the accompaniment of a human voice, she should suddenly snatch it up, and hurl it—anywhere.
@@ -4384,25 +4384,25 @@ He looked up at last and saw Nesta regarding him sternly. But Pratt smiled—the
 "Miss Mallathorpe!" he said. "I was thinking of two things just then—a game at cards—and the science of warfare. In both it's a good thing sometimes to let your adversary see what a strong hand you've got. Now, then, a question, if you please—are you and I adversaries?"
 
 ===Chinese===
-"马拉索普小姐！"他说。"我方才想到了两样东西——一样是打牌——一样是兵法。在这两样里头，有时候让对手瞧瞧你手里握着一副多硬的牌，倒是件好事。那么现在，请允许我问一个问题——你我二人，是对手么？"
+“马拉索普小姐！”他说。“我方才想到了两样东西——一样是打牌——一样是兵法。在这两样里头，有时候让对手瞧瞧你手里握着一副多硬的牌，倒是件好事。那么现在，请允许我问一个问题——你我二人，是对手么？”
 
 ===Original===
 "Yes!" answered Nesta unflinchingly. "You're acting like an enemy—you are an enemy!"
 
 ===Chinese===
-"是的！"妮斯塔毫不畏缩地答道。"你的所作所为像个仇敌——你就是个仇敌！"
+“是的！”妮斯塔毫不畏缩地答道。“你的所作所为像个仇敌——你就是个仇敌！”
 
 ===Original===
 "I've hoped that you and I would be friends—good friends," said Pratt, with something like a sigh. "And if I may say so, I've no feeling of enmity towards you. When I speak of us being adversaries, I mean it in—well, let's say a sort of legal sense. But now I'll show you my hand—that is, as far as I please. Will you listen quietly to me?"
 
 ===Chinese===
-"我一直指望你我二人能做朋友——好朋友，"普拉特说，语气里带着近似一声叹息的东西。"请允许我说一句，我对您并无敌意。我说咱们是对手，是在——嗯，姑且说，某种法律意义上说的。不过现在，我要把我的牌亮给您看——也就是说，亮到我自己愿意的程度。您肯安安静静听我说么？"
+“我一直指望你我二人能做朋友——好朋友，”普拉特说，语气里带着近似一声叹息的东西。“请允许我说一句，我对您并无敌意。我说咱们是对手，是在——嗯，姑且说，某种法律意义上说的。不过现在，我要把我的牌亮给您看——也就是说，亮到我自己愿意的程度。您肯安安静静听我说么？”
 
 ===Original===
 "I've no choice," replied Nesta bluntly. "And I came here to know what you've got to say for yourself. Say it!"
 
 ===Chinese===
-"我别无选择，"妮斯塔直截了当地答道。"我上这儿来，就是要听听你有什么可说的。说吧！"
+“我别无选择，”妮斯塔直截了当地答道。“我上这儿来，就是要听听你有什么可说的。说吧！”
 
 ===Original===
 Pratt moved his chair a little nearer to his visitor.
@@ -4414,7 +4414,7 @@ Pratt moved his chair a little nearer to his visitor.
 "Now," he said, speaking very quietly and deliberately, "I'll go through what I have to say to you carefully, point by point. I shall ask you to go back a little way. It is now some time since I discovered a secret about your mother, Mrs. Mallathorpe. Ah, you start!—it may be with indignation, but I assure you I'm telling you, and am going to tell you, the absolute truth. I say—a secret! No one knows it but myself—not one living soul! Except, of course, your mother. I shall not reveal it to you—under any consideration, or in any circumstances—but I can tell you this—if that secret were revealed, your mother would be ruined for life—and you yourself would suffer in more ways than one."
 
 ===Chinese===
-"那么，"他说，语气极平静、极从容，"我要把必须对您说的话，一点一点仔细说给您听。我得请您把日子往回倒一点儿。自从我发现令堂马拉索普太太的一个秘密，到现在已有些时候了。啊，您一震！——也许是出于愤慨，可我向您保证，我现在告诉您的、接下来要告诉您的，都是不折不扣的实话。我说——一个秘密！除我之外无人知晓——一个活口也没有！当然，令堂除外。我不会把它泄露给您——无论什么考虑、无论什么情形之下都不会——可有一句话我能告诉您——那秘密若是泄露出去，令堂这辈子就毁了——而您自己，也要在不止一个方面跟着遭殃。"
+“那么，”他说，语气极平静、极从容，“我要把必须对您说的话，一点一点仔细说给您听。我得请您把日子往回倒一点儿。自从我发现令堂马拉索普太太的一个秘密，到现在已有些时候了。啊，您一震！——也许是出于愤慨，可我向您保证，我现在告诉您的、接下来要告诉您的，都是不折不扣的实话。我说——一个秘密！除我之外无人知晓——一个活口也没有！当然，令堂除外。我不会把它泄露给您——无论什么考虑、无论什么情形之下都不会——可有一句话我能告诉您——那秘密若是泄露出去，令堂这辈子就毁了——而您自己，也要在不止一个方面跟着遭殃。”
 
 ===Original===
 Nesta looked at him incredulously—and yet she began to feel he was telling some truth. And Pratt shook his head at the incredulous expression.
@@ -4426,67 +4426,67 @@ Nesta looked at him incredulously—and yet she began to feel he was telling som
 "It's quite so!" he said. "You'll begin to believe it—from other things. Now, it was in connection with this that I paid a visit to Normandale Grange one evening some months ago. Perhaps you never heard of that? I was alone with your mother for some time in the study."
 
 ===Chinese===
-"千真万确！"他说。"往后您从别的事上会渐渐相信的。喏，正是为着这个，几个月前的一个傍晚，我到诺曼代尔庄园走了一趟。这事您兴许从没听说过？当时我和令堂单独在书房里待了一些时候。"
+“千真万确！”他说。“往后您从别的事上会渐渐相信的。喏，正是为着这个，几个月前的一个傍晚，我到诺曼代尔庄园走了一趟。这事您兴许从没听说过？当时我和令堂单独在书房里待了一些时候。”
 
 ===Original===
 "I have heard of it," she answered.
 
 ===Chinese===
-"我听说过，"她答道。
+“我听说过，”她答道。
 
 ===Original===
 "Very good," said Pratt. "But you haven't heard that your mother came to see me at my rooms here in Barford—my lodgings—the very next night! On the same business, of course. But she did—I know how she came, too. Secretly—heavily veiled—naturally, she didn't want anybody to know. Are you beginning to see something in it, Miss Mallathorpe?"
 
 ===Chinese===
-"很好，"普拉特说。"可有一件事您就没有听说过了——就在第二天夜里，令堂到巴福德我住的地方——我的寓所——来见我！自然，还是为着同一桩事。她确实来了——连她是怎么来的我都知道。悄悄地来的——脸上蒙着厚厚的面纱——不消说，她不愿让任何人知道。您开始咂摸出一点儿味儿来了吧，马拉索普小姐？"
+“很好，”普拉特说。“可有一件事您就没有听说过了——就在第二天夜里，令堂到巴福德我住的地方——我的寓所——来见我！自然，还是为着同一桩事。她确实来了——连她是怎么来的我都知道。悄悄地来的——脸上蒙着厚厚的面纱——不消说，她不愿让任何人知道。您开始咂摸出一点儿味儿来了吧，马拉索普小姐？”
 
 ===Original===
 "Go on with your—story," answered Nesta.
 
 ===Chinese===
-"接着讲你的——故事吧，"妮斯塔答道。
+“接着讲你的——故事吧，”妮斯塔答道。
 
 ===Original===
 "I go on, then, to the day before your brother's death," continued Pratt. "Namely, a certain Friday. Now, if you please, I'll invite you to listen carefully to certain facts—which are indisputable, which I can prove, easily. On that Friday, the day before your brother's death, Mrs. Mallathorpe was in the shrubbery at Normandale Grange which is near the north end of the old footbridge. She was approached by Hoskins, an old woodman, who has been on the estate a great many years—you know him well enough. Hoskins told Mrs. Mallathorpe that the footbridge between the north and south shrubberies, spanning the cut which was made there a long time since so that a nearer road could be made to the stables, was in an extremely dangerous condition—so dangerous, in fact, that in his opinion, it would collapse under even a moderate weight. I impress this fact upon you strongly."
 
 ===Chinese===
-"那么，我接着讲到你哥哥死去的头一天，"普拉特继续说，"也就是某个礼拜五。现在，请您赏脸仔细听几件事实——这些事实无可争辩，我可以轻而易举地证明。就在那个礼拜五，你哥哥死去的头一天，马拉索普太太正在诺曼代尔庄园的灌木林里，就在老便桥北端近旁的那片。老看林人霍斯金斯（Hoskins）走上前来见她——那人在庄园里当差多年了——您跟他也很熟的。霍斯金斯告诉马拉索普太太，那座横跨南北两片灌木林之间路堑的便桥——那道堑是很久以前开的，好修一条离马厩更近的路——已经破败到了极其危险的地步；危险到什么程度呢？依他看，稍有一点儿分量压上去，桥就会塌。这个事实，我要请您牢牢记住。"
+“那么，我接着讲到您哥哥死去的头一天，”普拉特继续说，“也就是某个礼拜五。现在，请您赏脸仔细听几件事实——这些事实无可争辩，我可以轻而易举地证明。就在那个礼拜五，您哥哥死去的头一天，马拉索普太太正在诺曼代尔庄园的灌木林里，就在老便桥北端近旁的那片。老看林人霍斯金斯（Hoskins）走上前来见她——那人在庄园里当差多年了——您跟他也很熟的。霍斯金斯告诉马拉索普太太，那座横跨南北两片灌木林之间路堑的便桥——那道堑是很久以前开的，好修一条离马厩更近的路——已经破败到了极其危险的地步；危险到什么程度呢？依他看，稍有一点儿分量压上去，桥就会塌。这个事实，我要请您牢牢记住。”
 
 ===Original===
 "Well?" said Nesta.
 
 ===Chinese===
-"后来呢？"妮斯塔说。
+“后来呢？”妮斯塔说。
 
 ===Original===
 "Hoskins," Pratt went on, "urged upon Mrs. Mallathorpe the necessity of having the bridge closed at once, or barricaded. He pointed out to her from where they stood certain places in the bridge, and in the railing on one side of it, which already sagged in such a fashion, that he, as a man of experience, knew that planks and railings were literally rotten with damp. Now what did Mrs. Mallathorpe do? She said nothing to Hoskins, except that she'd have the thing seen to. But she immediately went to the estate carpenter's shop, and there she procured two short lengths of chain, and two padlocks, and she herself went back to the footbridge and secured its wicket gates at both ends. I beg you will bear that in mind, too, Miss Mallathorpe."
 
 ===Chinese===
-"霍斯金斯，"普拉特接着说，"力劝马拉索普太太务必立即把桥封闭起来，要么就设障拦住。他还站在原地指给她看，桥身上、还有桥一侧栏杆上的好几处地方，都已经塌陷成了那个样子，凭他一个有经验的人看来，桥板和栏杆分明是潮得朽透了。那么，马拉索普太太做了什么呢？她对霍斯金斯一个字没多说，只说这事会叫人去料理。可她随即就去了庄园的木工房，在那里取了两小截铁链、两把挂锁，又亲自回到便桥跟前，把桥两头的小栅门都锁了个严实。这一条，我也求您牢牢记住，马拉索普小姐。"
+“霍斯金斯，”普拉特接着说，“力劝马拉索普太太务必立即把桥封闭起来，要么就设障拦住。他还站在原地指给她看，桥身上、还有桥一侧栏杆上的好几处地方，都已经塌陷成了那个样子，凭他一个有经验的人看来，桥板和栏杆分明是潮得朽透了。那么，马拉索普太太做了什么呢？她对霍斯金斯一个字没多说，只说这事会叫人去料理。可她随即就去了庄园的木工房，在那里取了两小截铁链、两把挂锁，又亲自回到便桥跟前，把桥两头的小栅门都锁了个严实。这一条，我也求您牢牢记住，马拉索普小姐。”
 
 ===Original===
 "I am bearing everything in mind," said Nesta resolutely. "Don't be afraid that I shall forget one word that you say."
 
 ===Chinese===
-"我什么都记着呢，"妮斯塔坚决地说，"你别怕我会忘掉你说的哪一个字。"
+“我什么都记着呢，”妮斯塔坚决地说，“你别怕我会忘掉你说的哪一个字。”
 
 ===Original===
 "I hear that sneer in your voice," answered Pratt, as he turned, unlocked a drawer, and drew out some papers. "But I think you will soon learn that the sneer at what I'm telling you is foolish. Mrs. Mallathorpe had a set purpose in locking up those gates—as you will see presently. You will see it from what I am now going to tell you. Oblige me, if you please, by looking at that letter. Do you recognize your mother's handwriting?"
 
 ===Chinese===
-"我听出您话音里的讥诮了，"普拉特答道，一边转过身去，开了一只抽屉的锁，取出几页纸来。"可我想您很快就会明白，讥诮我告诉您的这些话，是愚蠢的。马拉索普太太锁上那些门，是有着一个既定的目的——这层您马上就会看到。从我现在要告诉您的事情里，您就会看到。劳驾，请看一看那封信。您认得令堂的笔迹么？"
+“我听出您话音里的讥诮了，”普拉特答道，一边转过身去，开了一只抽屉的锁，取出几页纸来。“可我想您很快就会明白，讥诮我告诉您的这些话，是愚蠢的。马拉索普太太锁上那些门，是有着一个既定的目的——这层您马上就会看到。从我现在要告诉您的事情里，您就会看到。劳驾，请看一看那封信。您认得令堂的笔迹么？”
 
 ===Original===
 "Yes!" admitted Nesta, with a sudden feeling of apprehension. "That is her writing."
 
 ===Chinese===
-"认得！"妮斯塔承认道，心里突然生出一阵不祥之感。"那是她的笔迹。"
+“认得！”妮斯塔承认道，心里突然生出一阵不祥之感。“那是她的笔迹。”
 
 ===Original===
 "Very good," said Pratt. "Then before I read it to you, I'll just tell you what this letter is. It formed, when it was written, an invitation from Mrs. Mallathorpe to me—an invitation to walk, innocently, into what she knew—knew, mind you!—to be a deathtrap! She meant *me* to fall through the bridge!"
 
 ===Chinese===
-"很好，"普拉特说。"那么，在我念给您听之前，我先告诉您这封信是什么。这封信写成的当时，是马拉索普太太对我发出的一封邀请——邀请我全然不知地走进一个她明知道——您注意，是明知道！——是死亡陷阱的地方！她想掉下便桥送命的，是*我*！"
+“很好，”普拉特说。“那么，在我念给您听之前，我先告诉您这封信是什么。这封信写成的当时，是马拉索普太太对我发出的一封邀请——邀请我全然不知地走进一个她明知道——您注意，是明知道！——是死亡陷阱的地方！她想掉下便桥送命的，是*我*！”
 
 ## XV. Pratt Offers a Hand / 十五 普拉特伸出手
 
@@ -4692,7 +4692,7 @@ Nesta made no answer. She continued to look steadily at the man who evidently ha
 “You can do this,” he said. “To start with—and it’ll go a long way—just try and think better of me. I told you, you don’t understand me. Try to! I’m not a bad lot. I’ve great abilities. I’m a hard worker. Eldrick & Pascoe could tell you that I’m scrupulously honest in money matters. You’ll see that I’ll look after your mother’s affairs in a fashion that’ll commend itself to any firm of auditors and accountants who may look into my accounts every year. I’m only taking the salary from her that I was to have had for the stewardship. So—why not leave it at that? Let things be! Perhaps—in time you’ll come to see that—I’m to be trusted.”
 
 ===Chinese===
-“您可以这样做，”他说。“头一件——这一件顶要紧——就是试着把我想得好一些。我说过，您不理解我。试试看！我不是什么坏坯子。我有大本事。我是个肯下苦力气的人。埃尔德里克—帕斯科可以告诉您，我在银钱事务上干净得一丝不苟。您往后会看到，我打理令堂事务的那套做法，任凭哪一家审计师、会计师行逐年查我的账，都挑得出挑不出错处。我从她那里领的薪水，也不过就是原先总管职位上说定给我的那一份。那么——何不就这样算了？让一切照旧！说不定——假以时日，您终会明白——我这个人，是信得过的。”
+“您可以这样做，”他说。“头一件——这一件顶要紧——就是试着把我想得好一些。我说过，您不理解我。试试看！我不是什么坏坯子。我有大本事。我是个肯下苦力气的人。埃尔德里克—帕斯科可以告诉您，我在银钱事务上干净得一丝不苟。您往后会看到，我打理令堂事务的那套做法，任凭哪一家审计师、会计师行逐年查我的账，都挑不出半点错处。我从她那里领的薪水，也不过就是原先总管职位上说定给我的那一份。那么——何不就这样算了？让一切照旧！说不定——假以时日，您终会明白——我这个人，是信得过的。”
 
 ===Original===
 “How can I trust a man who deliberately tells me that he holds a secret and a document over a woman’s head?” demanded Nesta. “You’ve admitted a previous hold on my mother. You say you’re in possession of a secret that would ruin her—quite apart from recent events. Is that honest?”
@@ -5946,7 +5946,7 @@ They separated on that understanding, and Byner went his own ways. His first pro
 “If person named Pratt sends any communication to us re Parrawhite, on no account let him know I am in Barford, but forward whatever he sends to me at once, addressed to H. D. Black, Central Station Hotel.”
 
 ===Chinese===
-“如有名唤普拉特之人就帕拉怀特一事向本所来函，切不可让他知道我人在巴福德，惟将其寄来的一切即刻转寄于我，收报人：H. D. 布莱克，中央车站旅馆。”
+“如有名唤普拉特之人就帕拉怀特一事向本所来函，切不可让他知道我人在巴福德，惟将其寄来的一切即刻转寄于我，收报人：H·D·布莱克，中央车站旅馆。”
 
 ## XIX. The Eyewitness / 十九 目击者
 
@@ -6172,7 +6172,7 @@ And now arose two big questions. What were the terms of that will? And—where w
 ===Chinese===
 于是冒出了两个大问题。那份遗嘱的条款是什么？还有——那份副本如今在哪里？他还在心里这么自问的当口，第二天正午到了，埃尔德里克同拜纳如约前来，赴那场说定了的郑重商议。
 
-## XX. The Green Man / 二十 ‘绿人’酒馆
+## XX. The Green Man / 二十 “绿人”酒馆
 
 ===Original===
 Byner, in taking his firm’s advertisement for Parrawhite to the three Barford newspaper offices, had done so with a special design﻿—he wanted Pratt to see that a serious wish to discover Parrawhite was alive in more quarters than one. He knew that Pratt was almost certain to see Eldrick’s advertisement in his own name; now he wanted Pratt to see another advertisement of the same nature in another name. Already he had some suspicion that Pratt had not told Eldrick the truth about Parrawhite, and that nothing would suit him so well as that Parrawhite should never be heard of or mentioned again: now he wished Pratt to learn that Parrawhite was much wanted, and was likely to be much mentioned﻿—wherefore the supplementary advertisements with Halstead & Byner’s name attached. It was extremely unlikely that Pratt could fail to see those advertisements.
@@ -6196,7 +6196,7 @@ There were three newspapers in Barford: one a morning journal of large circulati
 Meanwhile, there was something he himself wanted to do, and on the morning following his arrival in the town, he set out to do it. Byner had been much struck by Pickard’s account of his dealings with James Parrawhite on the evening which appeared to be the very last wherein Parrawhite was ever seen. He had watched the landlord of the Green Man closely as he told his story, and had set him down for an honest, if somewhat sly and lumpish soul, who was telling a plain tale to the best of his ability. Byner believed all the details of that story﻿—he even believed that when Parrawhite told Pickard that he would find him fifty pounds that evening, or early next day, he meant to keep his word. In the circumstances﻿—as far as Byner could reckon them up from what he had gathered﻿—it would not have paid Parrawhite to do otherwise. Byner put the situation to himself in this fashion﻿—Pratt had got hold of some secret which was being, or could be made to be, highly profitable to him. Parrawhite had discovered this, and was in a position to blackmail Pratt. Therefore Parrawhite would not wish to leave Pratt’s neighbourhood﻿—so long as there was money to be got out of Pratt, Parrawhite would stick to him like a leech. But if Parrawhite was to abide peaceably in Barford, he must pay Pickard that little matter of between fifty and sixty pounds. Accordingly, in Byner’s opinion, Parrawhite had every honest intention of returning to the Green Man on the evening of the twenty-third of November after having seen Pratt. And, in Byner’s further﻿—and very seriously considered﻿—opinion, the whole problem for solution﻿—possibly involving the solution of other and more important problems﻿—was this: Did Parrawhite meet Pratt that night, and if he did what took place between them which prevented Parrawhite from returning to Pickard?
 
 ===Chinese===
-这当口，他自己另有一件事要办，到镇上的第二天早晨，他便动身去办了。皮卡德讲述了自己同詹姆斯·帕拉怀特打交道的那晚经过——那一晚看来正是帕拉怀特在人前露面的最后一晚——拜纳对此印象极深。‘绿人’酒馆的店主讲这段事的时候，他一直在细细端详，把他断定成一个老实人——虽说带几分狡黠，也带几分愚拙——正竭其所能，把一段实情平平实实地讲出来。那段事的种种细节，拜纳都信——他甚至相信，帕拉怀特对皮卡德说当天晚上、至迟第二天一早准给他弄来五十镑的时候，是真心打算践约的。照拜纳从已汇集的情形来盘算，处在他那个境地里，帕拉怀特不这么做，划不来。拜纳把这局面在心里掂量成这么一副棋——普拉特攥住了一桩秘密，这秘密正在给他、或者略加摆布就能给他带来天大的好处；帕拉怀特窥破了这一层，手里正握着可以敲诈普拉特的把柄。因此帕拉怀特不会愿意离开普拉特的左近——只要还能从普拉特身上榨出钱来，帕拉怀特就会像条水蛭似的死叮着他不放。可帕拉怀特要想在巴福德太太平平住下去，就得先还上皮卡德那笔五十到六十镑之间的小小账目。照此看来，拜纳认为，帕拉怀特在十一月二十三日见过普拉特之后，原本是满心打算回‘绿人’酒馆去的。而且，照拜纳更进一层——也是他郑重掂量过的——见解，待解的全部谜团——兴许还牵连着别的一些更要紧谜团的解答——归结起来就是这一条：那天夜里，帕拉怀特究竟见没见普拉特？若是见了，两人之间出了什么事，才叫帕拉怀特没能回到皮卡德那里去？
+这当口，他自己另有一件事要办，到镇上的第二天早晨，他便动身去办了。皮卡德讲述了自己同詹姆斯·帕拉怀特打交道的那晚经过——那一晚看来正是帕拉怀特在人前露面的最后一晚——拜纳对此印象极深。“绿人”酒馆的店主讲这段事的时候，他一直在细细端详，把他断定成一个老实人——虽说带几分狡黠，也带几分愚拙——正竭其所能，把一段实情平平实实地讲出来。那段事的种种细节，拜纳都信——他甚至相信，帕拉怀特对皮卡德说当天晚上、至迟第二天一早准给他弄来五十镑的时候，是真心打算践约的。照拜纳从已汇集的情形来盘算，处在他那个境地里，帕拉怀特不这么做，划不来。拜纳把这局面在心里掂量成这么一副棋——普拉特攥住了一桩秘密，这秘密正在给他、或者略加摆布就能给他带来天大的好处；帕拉怀特窥破了这一层，手里正握着可以敲诈普拉特的把柄。因此帕拉怀特不会愿意离开普拉特的左近——只要还能从普拉特身上榨出钱来，帕拉怀特就会像条水蛭似的死叮着他不放。可帕拉怀特要想在巴福德太太平平住下去，就得先还上皮卡德那笔五十到六十镑之间的小小账目。照此看来，拜纳认为，帕拉怀特在十一月二十三日见过普拉特之后，原本是满心打算回“绿人”酒馆去的。而且，照拜纳更进一层——也是他郑重掂量过的——见解，待解的全部谜团——兴许还牵连着别的一些更要紧谜团的解答——归结起来就是这一条：那天夜里，帕拉怀特究竟见没见普拉特？若是见了，两人之间出了什么事，才叫帕拉怀特没能回到皮卡德那里去？
 
 ===Original===
 It was in an endeavour to get at some first stage of a solution of this problem that Byner, having breakfasted at the Central Hotel on his second day in the town, went out immediately afterwards, asked his way to Whitcliffe, and was directed to an electric tram which started from the Town Hall Square, and after running through a district of tall warehouses and squat weaving-sheds, began a long and steady climb to the heights along the town. When he left it, he found himself in a district eminently characteristic of that part of the country. The tram set him down at a crossroads on a high ridge of land. Beneath him lay Barford, its towers and spires and the gables of its tall buildings showing amongst the smoke of its many chimneys. All about him lay open ground, broken by the numerous stone quarries of which Eldrick had spoken, and at a little distance along one of the four roads at the intersection of which he stood, he saw a few houses and cottages, one of which, taller and bigger than the rest, was distinguished by a pole, planted in front of its stone porch and bearing a swinging sign whereon was rudely painted the figure of a man in Lincoln green. Byner walked on to this, entered a flagged hall, and found himself confronting Pickard, who at sight of him, motioned him into a little parlour behind the bar.
@@ -6370,7 +6370,7 @@ Byner turned﻿—to find the landlord pointing at the old shaft which had gradu
 Byner made no further remark. He and Pickard strolled back to the Green Man together. And declining the landlord’s invitation to step inside and take another glass, but promising to see him again very soon, the inquiry agent walked on to the tramcar and rode down to Barford to keep his appointment with Eldrick and Collingwood at the barrister’s chambers.
 
 ===Chinese===
-拜纳没再言语。他同皮卡德一道遛遛达达回了‘绿人’酒馆。店主请他进屋再喝上一杯，他婉谢了，只答应很快就再来看他；随后这位私家侦探便步行到电车站，乘车下到巴福德，赴那位出庭律师的事务室里同埃尔德里克、科林伍德的约去了。
+拜纳没再言语。他同皮卡德一道遛遛达达回了“绿人”酒馆。店主请他进屋再喝上一杯，他婉谢了，只答应很快就再来看他；随后这位私家侦探便步行到电车站，乘车下到巴福德，赴那位出庭律师的事务室里同埃尔德里克、科林伍德的约去了。
 
 ## XXI. The Direct Charge / 二十一 直接指控
 
@@ -6378,7 +6378,7 @@ Byner made no further remark. He and Pickard strolled back to the Green Man toge
 While Byner was pursuing his investigations in the neighbourhood of the Green Man, Collingwood was out at Normandale Grange, discussing certain matters with Nesta Mallathorpe. He had not only thought long and deeply over his conversation with Cobcroft the previous evening, but had begun to think about the crucial point of the clerk’s story as soon as he spoke in the morning, and the result of his meditations was that he rose early, intercepted Cobcroft before he started for Mallathorpe’s Mill and asked his permission to retell the story to Miss Mallathorpe. Cobcroft raised no objection, and when Collingwood had been to his chambers and seen his letters, he chartered a car and rode out to Normandale where he told Nesta of what he had learned and of his own conclusions. And Nesta, having listened carefully to all he had to tell, put a direct question to him.
 
 ===Chinese===
-拜纳在‘绿人’酒馆左近一路查访的当口，科林伍德则出了城，在诺曼代尔庄园同妮斯塔·马拉索普商谈几桩事情。头天傍晚同科布克罗夫特的那番谈话，他不但想了很久、想得很深；而且那位职员第二天清早刚一开口，他就开始琢磨起这故事的关键一节来了。反复思量的结果是：他一早起身，赶在科布克罗夫特动身去马拉索普工厂之前把他截住，求他应允，把这段故事转述给马拉索普小姐听。科布克罗夫特没有异议。科林伍德先去自己的事务室看过信件，便雇了一辆汽车，乘车出城到了诺曼代尔，把自己探听得来的事、连同自家的结论，一五一十讲给妮斯塔听。妮斯塔仔仔细细听罢他要讲的一切，向他提了一个直截了当的问题。
+拜纳在“绿人”酒馆左近一路查访的当口，科林伍德则出了城，在诺曼代尔庄园同妮斯塔·马拉索普商谈几桩事情。头天傍晚同科布克罗夫特的那番谈话，他不但想了很久、想得很深；而且那位职员第二天清早刚一开口，他就开始琢磨起这故事的关键一节来了。反复思量的结果是：他一早起身，赶在科布克罗夫特动身去马拉索普工厂之前把他截住，求他应允，把这段故事转述给马拉索普小姐听。科布克罗夫特没有异议。科林伍德先去自己的事务室看过信件，便雇了一辆汽车，乘车出城到了诺曼代尔，把自己探听得来的事、连同自家的结论，一五一十讲给妮斯塔听。妮斯塔仔仔细细听罢他要讲的一切，向他提了一个直截了当的问题。
 
 ===Original===
 “You think this document which Pratt told me he holds is my late uncle’s will?” she said. “What do you suppose its terms to be?”
@@ -6462,7 +6462,7 @@ Collingwood knew what she was thinking of﻿—her mind was still uneasy about P
 Eldrick was already waiting when Collingwood reached his chambers: Byner came there a few moments later. Within half an hour the barrister had told his story of Cobcroft, and the inquiry agent his of his visit to the Green Man and the quarries. And the solicitor listened quietly and attentively to both, and in the end turned to Collingwood.
 
 ===Chinese===
-科林伍德回到事务室时，埃尔德里克已在候着；不多几分钟，拜纳也到了。不到半个钟头，出庭律师讲完了科布克罗夫特那段事，征信代理人也讲完了走访‘绿人’酒馆和采石场的经过。这位事务律师静静细细听罢两人所讲，末了转向科林伍德。
+科林伍德回到事务室时，埃尔德里克已在候着；不多几分钟，拜纳也到了。不到半个钟头，出庭律师讲完了科布克罗夫特那段事，征信代理人也讲完了走访“绿人”酒馆和采石场的经过。这位事务律师静静细细听罢两人所讲，末了转向科林伍德。
 
 ===Original===
 “I’ll withdraw my opinion about the nature of the document which Pratt got hold of,” he said. “What he’s got is what you think﻿—John Mallathorpe’s will!”
@@ -6722,7 +6722,7 @@ That evening, instead of going home to dinner, Pratt remained in town, and dined
 Pratt turned into a somewhat mean and shabby street—a street of small, poor-class shops. He went forward amongst them until he came to one which, if anything, was meaner and shabbier than the others and bore over its window the name Reuben Murgatroyd—Watchmaker and Jeweller. There were few signs of jewellery in Reuben Murgatroyd’s window—some cheap clocks, some foreign-made watches of the five-shilling and seven-and-six variety, a selection of flashy rings and chains were spread on the shelves, equally cheap and flashy bangles, bracelets, and brooches lay in dust-covered trays on the sloping bench beneath them. At these things Pratt cast no more than a contemptuous glance. But he looked with interest at the upper part of the window, in which were displayed numerous gaily-coloured handbills and small posters relating to shipping—chiefly in the way of assisted passages to various parts of the globe. These set out that you could get an assisted passage to Canada for so much; to Australia for not much more—and if the bills and posters themselves did not tell you all you wanted to know, certain big letters at the foot of each invited you to apply for further information to Mr. R. Murgatroyd, agent, within. And Pratt pushed open the shop-door and walked inside.
 
 ===Chinese===
-普拉特拐进一条颇为寒碜破败的街——一条净是小铺子、做穷人生意的街。他在这些铺子间一路走去，直到来到一家铺子跟前——若说同别家有什么两样，那就是更寒碜、更破败——橱窗上头一行字号：鲁本·默加特罗伊德——钟表匠兼珠宝商。鲁本·默加特罗伊德的橱窗里，几乎寻不见珠宝的影子——几座廉价座钟，几只外国造的怀表，尽是五先令、七先令六便士一档的货色；一批花里胡哨的戒指和表链摊在架子上，同样廉价花哨的镯子、手镯和胸针，落满了灰，盛在架子底下斜面柜台的托盘里。这些东西，普拉特只撇着嘴扫了一眼。橱窗上半截却叫他看得来了兴致——那儿贴满了花花绿绿的传单和小海报，全是轮船航运的告白，大半是去往天下各地的资助船票一类的招徕。上头写着：去加拿大，资助船票若干；去澳大利亚，也贵不了多少——倘若这些传单海报没能把你想知道的都告诉你，每张末脚都有几个大字，请你进店向代理人鲁·默加特罗伊德先生详询详情。普拉特推开铺门，走了进去。
+普拉特拐进一条颇为寒碜破败的街——一条净是小铺子、做穷人生意的街。他在这些铺子间一路走去，直到来到一家铺子跟前——若说同别家有什么两样，那就是更寒碜、更破败——橱窗上头一行字号：鲁本·默加特罗伊德——钟表匠兼珠宝商。鲁本·默加特罗伊德的橱窗里，几乎寻不见珠宝的影子——几座廉价座钟，几只外国造的怀表，尽是五先令、七先令六便士一档的货色；一批花里胡哨的戒指和表链摊在架子上，同样廉价花哨的镯子、手镯和胸针，落满了灰，盛在架子底下斜面柜台的托盘里。这些东西，普拉特只撇着嘴扫了一眼。橱窗上半截却叫他看得来了兴致——那儿贴满了花花绿绿的传单和小海报，全是轮船航运的告白，大半是去往天下各地的资助船票一类的招徕。上头写着：去加拿大，资助船票若干；去澳大利亚，也贵不了多少——倘若这些传单海报没能把你想知道的都告诉你，每张末脚都有几个大字，请你进店向代理人鲁·默加特罗伊德先生洽询详情。普拉特推开铺门，走了进去。
 
 ===Original===
 An untidily dressed, careworn, anxious-looking man came forward from a parlour at the rear of his shop. At sight of Pratt—who in the course of business had once served him with a writ—his pale face flushed, and then whitened, and Pratt hastened to assure him of his peaceful errand.
@@ -7060,7 +7060,7 @@ Eldrick’s intense curiosity in what was rapidly becoming a fascinating mystery
 “He mentioned them readily enough,” replied the solicitor. “But to go on—Parrawhite mentioned to him, November 23rd last, that he wanted to go to America at once, Murgatroyd told him about bookings. Parrawhite called very early next morning, paid for his passage under the name of Parsons, and went off—en route for Liverpool, of course. So—there you are!”
 
 ===Chinese===
-“日子他张口就来，”这位事务律师答道。“接着往下讲——去年11月23日，帕拉怀特向他提起，说自己想即刻动身去美国，默加特罗伊德给他讲了订票的章程。第二天一清早，帕拉怀特就上了门，用帕森斯的名字付清了船钱，随后便动身了——照自然是取道奔利物浦去的。所以——就是这么回事！”
+“日子他张口就来，”这位事务律师答道。“接着往下讲——去年11月23日，帕拉怀特向他提起，说自己想即刻动身去美国，默加特罗伊德给他讲了订票的章程。第二天一清早，帕拉怀特就上了门，用帕森斯的名字付清了船钱，随后便动身了——自然是取道奔利物浦去的。所以——就是这么回事！”
 
 ===Original===
 “That’s all Murgatroyd could tell?” inquired Byner.
@@ -7380,7 +7380,7 @@ Murgatroyd emerged from that ordeal very satisfactorily. Eldrick’s questions w
 “Evening, Mr. Murgatroyd,” he said cheerily. “We’ve come to see if you can give us a bit of information. You’ve had Mr. Eldrick, the lawyer, here today on the same business. You know—this affair of an old clerk of his—Parrawhite?”
 
 ===Chinese===
-“晚上好，默加特罗伊德先生，”他兴致颇高地招呼道。“我们来瞧瞧，您能不能给我们提供一点儿情况。今天白天，律师埃尔德里克先生为同一桩事到您这儿来过。您知道的——就是他手下那位老书记员的闲事——帕拉怀特？”
+“晚上好，默加特罗伊德先生，”他兴致颇高地招呼道。“我们来瞧瞧，您能不能给我们提供一点儿情况。今天白天，律师埃尔德里克先生为同一桩事到您这儿来过。您知道的——就是他手下那位老书记员的那桩事——帕拉怀特？”
 
 ===Original===
 “I told Mr. Eldrick all I know,” muttered Murgatroyd.
@@ -7458,7 +7458,7 @@ Murgatroyd fetched his wife to mind the shop, and took the callers into the parl
 “Ah!” said Prydale, with a glance at Byner, who had already told him of Parrawhite’s presence at the Green Man on the other side of the town, a good two miles away, at the hour which Murgatroyd mentioned. “Ah!—he was here in your shop at half-past eight on the evening of November 23rd last? Asking about a ticket to America?”
 
 ===Chinese===
-“啊！”普赖代尔说，眼风朝拜纳扫了一下——帕拉怀特当晚在镇子另一头、足足两英里外的‘绿人’酒馆露过面，这事拜纳早已告诉他了，时辰恰是默加特罗伊德所说的那一刻。“啊！——去年11月23日晚上八点半，他在您这铺子里？打听去美国的船票？”
+“啊！”普赖代尔说，眼风朝拜纳扫了一下——帕拉怀特当晚在镇子另一头、足足两英里外的“绿人”酒馆露过面，这事拜纳早已告诉他了，时辰恰是默加特罗伊德所说的那一刻。“啊！——去年11月23日晚上八点半，他在您这铺子里？打听去美国的船票？”
 
 ===Original===
 “New York,” muttered Murgatroyd.
@@ -7698,7 +7698,7 @@ Murgatroyd turned to a drawer and pulled out a book and some papers. “It’s s
 “Nothing of the sort!” answered Pratt scornfully. “Don’t be a fool! You’re all right. You listen to me. You write—straight off—to the Royal Atlantic. Tell ’em you had some inquiry made about a man named Parsons, who booked a passage with you for New York last November. Say that on looking up your books you found that you unaccountably forgot to send them the forms for him and his passage money. Make out a form for that date, and crumple it up—as if it had been left lying in a drawer. Enclose the money in it—here, I’ll give you ten pounds to cover it,” he went on, drawing a banknote from his purse. “Get it off at once—you’ve time now—plenty—to catch the night-mail at the General. And then, d’ye see, you’re all right. It’s only a case then—as far as you’re concerned—of forgetfulness. What’s that?—we all forget something in business, now and then. They’ll overlook that—when they get the money.”
 
 ===Chinese===
-“哪儿至于！”普拉特轻蔑地答道。“别犯傻！你没事的。听我说。你写信——立刻就写——给皇家大西洋。告诉他们，去年十一月里，有个名叫帕森斯的人在你这儿打过问讯，还在你手上订了一张去纽约的船票。就说你翻了翻簿子，发觉自己不知怎么竟忘了把他的票据连同船钱寄给他们。你照那个日子填一张票据出来，把它揉搓皱了——装出一副一直搁在抽屉里的样子。把钱包卷在里头——给，我给你十英镑，正好抵上，”他说着，从皮夹子里抽出一张钞票。“这就寄出去——眼下来得及——宽裕得很——赶得上邮政总局的夜班收寄。到那时，你明白么，你就没事了。往后就只是一桩——于你而言——忘性的事儿。怎么啦？——做生意的人，谁还不时忘个一星半点。他们不会计较的——钱一到手，就更不计较了。”
+“哪儿至于！”普拉特轻蔑地答道。“别犯傻！你没事的。听我说。你写信——立刻就写——给皇家大西洋。告诉他们，有人向你打听一个名叫帕森斯的人，此人去年十一月曾在你手上订过一张去纽约的船票。就说你翻了翻簿子，发觉自己不知怎么竟忘了把他的票据连同船钱寄给他们。你照那个日子填一张票据出来，把它揉搓皱了——装出一副一直搁在抽屉里的样子。把钱包卷在里头——给，我给你十英镑，正好抵上，”他说着，从皮夹子里抽出一张钞票。“这就寄出去——眼下来得及——宽裕得很——赶得上邮政总局的夜班收寄。到那时，你明白么，你就没事了。往后就只是一桩——于你而言——忘性的事儿。怎么啦？——做生意的人，谁还不时忘个一星半点。他们不会计较的——钱一到手，就更不计较了。”
 
 ===Original===
 “Aye, but you’re forgetting something now!” remarked Murgatroyd. “You’re forgetting this—no such passenger ever went! They’ll know that by their passenger lists.”
@@ -7758,7 +7758,7 @@ Since Eldrick’s visit of the previous day, Pratt had been prepared for all eve
 Pratt began his flight in methodical fashion. He locked up his office, and left the building by a back entrance which took him into a network of courts and alleys at the rear of the business part of Barford. He made his way in and out of these places until he reached a bicycle-dealer’s shop in an obscure street, whereat he had left a machine of his own on the previous evening under the excuse of having it thoroughly cleaned and oiled. It was all ready for him on his arrival, and he presently mounted it and rode away through the outskirts of the town, carefully choosing the less frequented streets and roads. He rode on until he was clear of Barford: until, in fact, he was some miles from it, and had reached a village which was certainly not on the way to Normandale. And then, at the post-office he dismounted, and going inside, wrote out and dispatched a telegram. It was a brief message containing but three words—“One as usual”—and it was addressed Esther Mawson, The Grange, Normandale. This done, he remounted his bicycle, rode out of the village, and turned across country in quite a different direction. It was not yet ten o’clock—he had three hours to spare before the time came for keeping the appointment which he had just made.
 
 ===Chinese===
-普拉特有条不紊地开始逃亡。他锁好事务所，从一道后门出了楼——后门通着巴福德商业区背后一片纵横交错的小院窄巷。他在这些地方穿进穿出，一直走到一条僻静街上的一家自行车铺——头天晚上，他借口要把车彻底擦洗上油，把自己的一辆车寄放在了那里。他一到，车已收拾得妥妥帖帖，他随即跨上去，穿过镇郊骑行而出，一路上留心拣行人稀少的街巷道路。他一路骑到出了巴福德地界：确切地说，骑出去好几英里，到了一个村子——那村子分明不在去诺曼代尔的路上。到了那儿，他在邮局门前下了车，进店写了份电报发出去。电文很短，只有三个词——“照旧”（One as usual）——收报人是诺曼代尔庄园的埃丝特·莫森。办完这事，他重新跨上车，骑出村子，折向野外一条截然不同的方向。这时还不到十点钟——离他刚约定下的会面时辰，还有整整三个钟头的富余。
+普拉特有条不紊地开始逃亡。他锁好事务所，从一道后门出了楼——后门通着巴福德商业区背后一片纵横交错的小院窄巷。他在这些地方穿进穿出，一直走到一条僻静街上的一家自行车铺——头天晚上，他借口要把车彻底擦洗上油，把自己的一辆车寄放在了那里。他一到，车已收拾得妥妥帖帖，他随即跨上去，穿过镇郊骑行而出，一路上留心拣行人稀少的街巷道路。他一路骑到出了巴福德地界：确切地说，骑出去好几英里，到了一个村子——那村子分明不在去诺曼代尔的路上。到了那儿，他在邮局门前下了车，进店写了份电报发出去。电文很短，只有三个词——“一点，照旧”（One as usual）——收报人是诺曼代尔庄园的埃丝特·莫森。办完这事，他重新跨上车，骑出村子，折向野外一条截然不同的方向。这时还不到十点钟——离他刚约定下的会面时辰，还有整整三个钟头的富余。
 
 ===Original===
 At an early stage of his operations, Pratt had found that even the cleverest of schemers cannot work unaided. It had been absolutely necessary to have some tool close at hand to Normandale Grange and its inhabitants; to have some person there upon whom he could depend for news. He had found that person, that tool, in Esther Mawson, who, as Mrs. Mallathorpe’s maid, had opportunities which he at once recognized as being likely to be of the greatest value to him. The circumstances of Harper Mallathorpe’s death had thrown Pratt and the maid together, and he had quickly discovered that she was to be bought, and would do anything for money. He had soon come to an understanding with her; soon bargained with her, and made her a willing accomplice in certain of his schemes, without letting her know their full meaning and extent: all, indeed, that she had learned from Pratt was that he had some considerable hold on her mistress.
@@ -7952,7 +7952,7 @@ But before long Pratt indulged in no more reflections—sentiment or practical. 
 If Pratt had only known what was going on in the old quarries at Whitcliffe, about the very time that he was riding slowly out to Barford on his bicycle, he would not only have accelerated his pace, but would have taken good care to have chosen another route: he would also have made haste to exchange bicycle for railway train as quickly as possible, and to have got himself far away before anybody could begin looking for him in his usual haunts, or at places wherein there was a possibility of his being found. But Pratt knew nothing of what Byner had done. He was conscious of Byner’s visit to the Green Man. He did not know what Pickard had been told by Bill Thomson. He was unaware of anything which Pickard had told to Byner. If he had known that Byner, guided by Pickard, had been to the old quarries, had fixed his inquiring eye on the shaft which was filled to its brim with water, and had got certain ideas from the mere sight of it, Pratt would have hastened to put hundreds of miles between himself and Barford as quickly as possible. But all that Pratt knew was that there was a possibility of suspicion—which might materialize eventually, but not immediately.
 
 ===Chinese===
-普拉特若是知道，就在他慢悠悠骑着自行车离开巴福德的那阵子，惠特克利夫（Whitcliffe）的老采石场里正进行着什么，那他非但要加快脚程，还必定仔仔细细另拣一条路线不可；更要急急慌忙把自行车换成火车，越快越好，赶在任何人想到去他惯常出没的地方、或是那些有可能寻见他的处所找他之前，先把自己送到远远的地方去。可普拉特对拜纳干下的事一无所知。他只晓得拜纳去过‘绿人’酒馆。皮卡德从比尔·汤姆森那儿听了些什么，他不知道。皮卡德又向拜纳讲了些什么，他更无从知晓。他若知道拜纳由皮卡德领着到过老采石场，把那双刨根问底的眼睛盯在灌得齐了井口的那口竖井上，又单凭望见那一眼便生出了某些想头，普拉特准会火速在自己和巴福德之间隔出几百英里去。可普拉特知道的，无非是事情有被起疑的可能——这疑心或许终归会坐实，却不会是眼面前的事。
+普拉特若是知道，就在他慢悠悠骑着自行车离开巴福德的那阵子，惠特克利夫（Whitcliffe）的老采石场里正进行着什么，那他非但要加快脚程，还必定仔仔细细另拣一条路线不可；更要急急慌忙把自行车换成火车，越快越好，赶在任何人想到去他惯常出没的地方、或是那些有可能寻见他的处所找他之前，先把自己送到远远的地方去。可普拉特对拜纳干下的事一无所知。他只晓得拜纳去过“绿人”酒馆。皮卡德从比尔·汤姆森那儿听了些什么，他不知道。皮卡德又向拜纳讲了些什么，他更无从知晓。他若知道拜纳由皮卡德领着到过老采石场，把那双刨根问底的眼睛盯在灌得齐了井口的那口竖井上，又单凭望见那一眼便生出了某些想头，普拉特准会火速在自己和巴福德之间隔出几百英里去。可普拉特知道的，无非是事情有被起疑的可能——这疑心或许终归会坐实，却不会是眼面前的事。
 
 ===Original===
 On the previous evening, Pratt—had he but known it—made a great mistake. Instead of going into Murgatroyd’s shop after he had watched Byner and Prydale away from it—he should have followed those two astute and crafty persons, and have ascertained something of their movements. Had he done so, he would certainly not have troubled to return to Peel Row, nor to remain in Barford an hour longer than was absolutely necessary. For Pratt was sharp-witted enough when it came to a question of putting one and two together, and if he had tracked Prydale and the unknown man who was with him to a certain house whereto they repaired as soon as they quitted Murgatroyd’s shop, he would have drawn an inference from the mere fact of their visit which would have thrown him into a cold sweat of fear. But Pratt, after all, was only one man, one brain, one body, and could not be in two places, nor go in two ways, at the same time. He took his own way—ignorant of his destruction.
@@ -8574,9 +8574,7 @@ Prydale looked at Byner and at his fellow-detectives. Then he turned to the butl
 “Come on!” he said brusquely. “Take us there at once!” He glanced at Eldrick. “I’m beginning to see through it, Mr. Eldrick!” he whispered. “This maid’s caught Pratt for us. Let’s hope he’s still—”
 
 ===Chinese===
-“走吧！”他粗声粗气地说。“马上带我们去！”他朝埃尔德里克瞥了一眼。“我算开始看出门道了，埃尔德里克先生！”他压低嗓子说。“这女仆替咱们把普拉特逮住了。但愿他还——
-
----
+“走吧！”他粗声粗气地说。“马上带我们去！”他朝埃尔德里克瞥了一眼。“我算开始看出门道了，埃尔德里克先生！”他压低嗓子说。“这女仆替咱们把普拉特逮住了。但愿他还——”
 
 ===Original===
 But before he could say more, and just as the butler opened a door which led into a corridor at the rear of the hall, a sharp crack which was unmistakably that of a revolver, rang through the house, waking equally sharp echoes in the silent room. And at that, Nesta hurried up the stairway to her mother’s apartment, and the men, after a hurried glance at each other, ran along the corridor after the butler and the footmen.
@@ -8614,8 +8612,6 @@ There was but one thing for it, now. Esther Mawson had robbed him of everything 
 ===Chinese===
 如今只剩一条路了。埃丝特·莫森把他身上的文件钱财掳了个精光。可在他的后裤袋里，她留下了一支左轮手枪——普拉特带着它有些时日了，向来压着子弹。此刻，他毫不迟疑地拔出枪来，一颗子弹射穿了自己的脑袋。
 
----
-
 ===Original===
 Eldrick and Collingwood, returning to the hall from the room in which they and the detectives had found Pratt’s dead body, stood a little later in earnest conversation with Prydale, who had just come there from an interview with Esther Mawson. Nesta Mallathorpe suddenly called to them from the stairs, at the same time beckoning them to go up to her.
 
@@ -8638,7 +8634,7 @@ Eldrick and Collingwood exchanged glances without speaking. They followed Nesta 
 “I am sorry that you gentlemen should have been drawn into all this wretched business!” she exclaimed, as she pointed the two men to chairs. “Everything must seem very strange, and indeed have seemed so for some time. But I have been the victim of as bad a scoundrel as ever lived—I’m not going to be so hypocritical as to pretend that I’m sorry he’s dead—I’m not! I only wish he’d met his proper fate—on the scaffold. I don’t know what you may have heard, or gathered—my daughter herself, from what she tells me, has only the vaguest notions—but I wanted to tell you, Mr. Eldrick, and you, Mr. Collingwood—seeing that you’re one a solicitor and the other a barrister, that Pratt invented a most abominable plot against me, which, of course, hasn’t a word of truth in it, yet was so clever that—”
 
 ===Chinese===
-“真对不起，两位先生竟被卷进这桩糟糕透顶的事情里来！”她一面招呼两人落座，一面说道。“这一切想必显得非常离奇——老实说，此前一阵子就已经显得离奇了。可我一直是个受害的人，害我的是世上少有的恶棍——我犯不上假惺惺装作遗憾他死了——我不遗憾！我只恨他没落得他应得的下场——上绞刑架。我不知道你们听到了些什么，或是猜到了些什么——我女儿自己，听她说来，也只摸到一点影影绰绰的边——可我想告诉你们，埃尔德里克先生，还有您，科林伍德先生——既然你们一位是事务律师，一位是出庭律师——普拉特凭空编造了一个针对我的十恶不赦的阴谋，那阴谋自然没有半个字是真的，却编得那样巧，以致——
+“真对不起，两位先生竟被卷进这桩糟糕透顶的事情里来！”她一面招呼两人落座，一面说道。“这一切想必显得非常离奇——老实说，此前一阵子就已经显得离奇了。可我一直是个受害的人，害我的是世上少有的恶棍——我犯不上假惺惺装作遗憾他死了——我不遗憾！我只恨他没落得他应得的下场——上绞刑架。我不知道你们听到了些什么，或是猜到了些什么——我女儿自己，听她说来，也只摸到一点影影绰绰的边——可我想告诉你们，埃尔德里克先生，还有您，科林伍德先生——既然你们一位是事务律师，一位是出庭律师——普拉特凭空编造了一个针对我的十恶不赦的阴谋，那阴谋自然没有半个字是真的，却编得那样巧，以致——”
 
 ===Original===
 Eldrick suddenly raised his hand.
@@ -8662,7 +8658,7 @@ Collingwood, anxious for Nesta, was watching her closely, and now he saw her tur
 “What do you mean?—John Mallathorpe’s will!” she exclaimed. “What do I know of John Mallathorpe’s will? There never was—”
 
 ===Chinese===
-“您这是什么意思？——约翰·马拉索普的遗嘱！”她嚷道。“约翰·马拉索普的遗嘱，我知道什么？从来就没有过——
+“您这是什么意思？——约翰·马拉索普的遗嘱！”她嚷道。“约翰·马拉索普的遗嘱，我知道什么？从来就没有过——”
 
 ===Original===
 “Mrs. Mallathorpe!” interrupted Eldrick. “Don’t! I’m speaking in your interest, I tell you! There was a will! It was made on the morning of John Mallathorpe’s death. It was found by Mr. Collingwood’s late grandfather, Antony Bartle: when he died suddenly in my office, it fell into Pratt’s hands. That is the document which Pratt held over you—and not an hour ago, Esther Mawson took it from Pratt, and she gave it to you. Again I ask you—what have you done with it?”
@@ -8674,7 +8670,7 @@ Collingwood, anxious for Nesta, was watching her closely, and now he saw her tur
 Mrs. Mallathorpe hesitated a moment. Then she suddenly faced Eldrick with a defiant look. “Let them—let everybody—do what they like!” she exclaimed. “It’s burnt! I threw it in that fire as soon as I got it! And now—”
 
 ===Chinese===
-马拉索普太太迟疑了片刻。随后她突然带着不肯屈服的神色，直面埃尔德里克。“随他们——随他们大家——爱怎么着就怎么着！”她嚷道。“烧掉了！我一拿到手就把它扔进那炉火里了！这下——
+马拉索普太太迟疑了片刻。随后她突然带着不肯屈服的神色，直面埃尔德里克。“随他们——随他们大家——爱怎么着就怎么着！”她嚷道。“烧掉了！我一拿到手就把它扔进那炉火里了！这下——”
 
 ===Original===
 Nesta interrupted her mother.
@@ -8818,7 +8814,7 @@ Mrs. Mallathorpe steadied herself on the edge of the table and looked at him fi
 “Will—will they make me give up—what we’ve—saved?” she whispered.
 
 ===Chinese===
-“他们会不会——会不会叫我把——我们把攒下的——都交出去？”她低声问。
+“他们会不会——会不会叫我把——我们攒下的——都交出去？”她低声问。
 
 ===Original===
 “Mother!” said Nesta appealingly. “Don’t! Come away somewhere and let me talk to you—come!”
@@ -8903,8 +8899,6 @@ Eldrick and Collingwood, left alone, looked at each, other in silence for a mome
 
 ===Chinese===
 “我留下，”科林伍德说。
-
----
 
 ===Original===
 He remained for a time where Eldrick left him; at last he went down to the hall and out into the gardens. And presently Nesta came to him there, and as if with a mutual understanding they walked away into the nearer stretches of the park. Normandale had never looked more beautiful than it did that afternoon, and in the midst of a silence which up to then neither of them had cared to break, Collingwood suddenly turned to the girl who had just lost it.

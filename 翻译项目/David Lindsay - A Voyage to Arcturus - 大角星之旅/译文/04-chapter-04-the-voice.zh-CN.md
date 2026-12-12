@@ -233,7 +233,8 @@ Nightspore’s dark form came forward. “Was Krag there?”
 ===Original===
 “If he was. I didn’t see him. But I heard someone speak.”
 ===Chinese===
-“在是在的。我没见到他。可我听见有人说话。”
+
+“即便他在，我也没见到他。可我听见有人说话。”
 
 ===Original===
 “Was it Krag?”

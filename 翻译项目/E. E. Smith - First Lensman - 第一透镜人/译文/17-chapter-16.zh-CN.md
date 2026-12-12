@@ -256,7 +256,8 @@ And in the office of the president of Interstellar Spaceways, Isaacson got up an
 “Nor is it necessary. Our thought is to make you a key man in a new and increasingly important branch of the business, known as Department Q. It is concerned neither with production nor with uranium.”
 
 ===Chinese===
-「也没这个必要。我们的想法，是让你充当一个新兴且日益重要的业务分支的枢纽人物，该分支名为 Q 部门。它既不管生产，也不管铀。」
+
+「也没这个必要。我们的想法，是让你充当一个新兴且日益重要的业务分支的枢纽人物，该分支名为Q部。它既不管生产，也不管铀。」
 
 ===Original===
 “Q as in ‘quiet,’ eh? I’m listening with both ears. What duties would be connected with this﻿ ﻿… er﻿ ﻿… position? What would I really do?”
@@ -412,7 +413,8 @@ The conversation went on, but the rest of it is of little importance here. The p
 It was clear from the first that the Research Department was not going to be an easy one to manage. The top men were defiant, the middle ranks were sullen, the smaller fry were apprehensive as well as sullen. The secretary flaunted chips on both shapely shoulders. Men and women alike expected the application of the old wheeze “a new broom sweeps clean” for the third time in scarcely twice that many months, and they were defying him to do his worst. Wherefore they were very much surprised when the new boss did nothing whatever for two solid weeks except read reports and get acquainted with his department.
 
 ===Chinese===
-从一开始就一目了然：研究部不会是个好管的部门。头面人物公然叫板，中间层阴沉含怒，小喽啰们则既惶惶不安又满面不忿。那位秘书则在两条漂亮的肩膀上公然各顶着一块「来碰碰看」的牌子。无论男女，都在等着「新官上任三把火」这句老话在两个月不到的时间里第三次应验，公然放马让他尽管使出最狠的手段。于是，当新老板整整两个星期什么事也不做、只看报告、只跟自己这个部门混个脸熟时，众人大为错愕。
+
+从一开始就一目了然：研究部不会是个好管的部门。头面人物公然叫板，中间层阴沉含怒，小喽啰们则既惶惶不安又满面不忿。那位秘书则在两条漂亮的肩膀上公然各顶着一块「来碰碰看」的牌子。无论男女，都在等着「新官上任三把火」这句老话在短短不到六个月的时间里第三次应验，公然放马让他尽管使出最狠的手段。于是，当新老板整整两个星期什么事也不做、只看报告、只跟自己这个部门混个脸熟时，众人大为错愕。
 
 ===Original===
 “How d’ya like your new boss, May?” another secretary asked, during a break.
@@ -544,19 +546,22 @@ Olmstead led the Big Boss into his private office and flipped the switch which s
 “Good work, George. So *damned* good that I’m going to have to take you out of Department Q entirely and make you Works Manager of our new plant on Vegia. Have you got a man you can break in to take your place here?”
 
 ===Chinese===
-「干得好，乔治。好得*要命*，好得我不得不把你整个儿调出 Q 部门，让你去当我们维吉亚新工厂的工厂经理。你有没有能带出来接你班的人？」
+
+「干得好，乔治。好得*要命*，好得我不得不把你整个儿调出Q部，让你去当我们维吉亚新工厂的工厂经理。你有没有能带出来接你班的人？」
 
 ===Original===
 “Including Department Q? No.” Although Olmstead did not show it, he was disappointed at hearing the word “Vegia.” He had been aiming much higher than that﻿—at the secret planet of the Boskonian Armed Forces, no less﻿—but there might still be enough time to win a transfer there.
 
 ===Chinese===
-「连 Q 部门一起算吗？没有。」奥姆斯特德虽然没露在脸上，听见「维吉亚」一词时心里是失望的。他瞄准的靶子比这高得多——直指着博斯康武装部队的秘密行星，不折不扣——不过，要赢得一纸调往彼处的调令，时间或许还来得及。
+
+「连Q部一起算吗？没有。」奥姆斯特德虽然没露在脸上，听见「维吉亚」一词时心里是失望的。他瞄准的靶子比这高得多——直指着博斯康武装部队的秘密行星，不折不扣——不过，要赢得一纸调往彼处的调令，时间或许还来得及。
 
 ===Original===
 “Excluding. I’ve got another good man here now for that. Jones. Not heavy enough, though, for Vegia.”
 
 ===Chinese===
-「不算 Q 部门。那方面我现在已经另有一位好人选。琼斯。不过他的分量还不够，撑不起维吉亚。」
+
+「不算Q部。那方面我现在已经另有一位好人选。琼斯。不过他的分量还不够，撑不起维吉亚。」
 
 ===Original===
 “In that case, yes. Dr. Whitworth, one of the boys who worked out the new process. It’ll take a little time, though. Three weeks minimum.”
@@ -628,7 +633,8 @@ Olmstead led the Big Boss into his private office and flipped the switch which s
 Lunch-box in hand and encumbered with tackle, Olmstead walked blithely along the corridor to the office of Assistant Works Manager Jones. While he had not known just what to expect, he was not surprised to see a lunch-box exactly like his own upon the side-table. He placed his box beside it.
 
 ===Chinese===
-手里拎着午餐盒、身上挂满钓具的奥姆斯特德，脚步轻快地沿走廊走向助理工厂经理琼斯的办公室。他虽然没料到会确切见到什么，可当看见边桌上放着一只与他那只一模一样的午餐盒时，他并不意外。他把自己的盒子放在它旁边。
+
+手里拎着午餐盒、身上挂满钓具的奥姆斯特德，脚步轻快地沿走廊走向副厂长琼斯的办公室。他虽然没料到会确切见到什么，可当看见边桌上放着一只与他那只一模一样的午餐盒时，他并不意外。他把自己的盒子放在它旁边。
 
 ===Original===
 “Hi, Olmstead.” By no slightest flicker of expression did either Lensman step out of character. “Shoving off early?”

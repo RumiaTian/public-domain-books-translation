@@ -14,8 +14,6 @@
 > 是生自兽类，还是出于泥土，我未尝读到：
 > 但千真万确，他是吃狼奶和虎奶长大的。（译注：斯宾塞《仙后》。）
 
----
-
 ===Original===
 I guess when they really push the button or throw the switch or spring the trap or focus the beam or what have you, you don’t faint or go crazy or anything else convenient. I didn’t. Everything, everybody, every move that was made, every word that was spoken, was painfully real to me, like a hand twisting and squeezing things deep inside me, and I saw every least detail spotlighted and magnified like I had the seven skulls.
 
@@ -41,8 +39,6 @@ Bruce was resting one hand on the head of the control divan and was looking towa
 西德如我所说折了回来，一只手朝副维持器伸去，但没有碰，那张多须的脸上，一副要把死亡与毁灭呼到每一个从金斯林醉醺醺闯去剑桥和伦敦的泼皮头上的神情，我随即明白了缘由：他若早一秒想到副维持器，本可以用重压重力把埃里希钉死在够不着按钮的地方。
 
 布鲁斯一只手搭着控制躺椅的椅头，望向围在箱子边的那群人，我想是望着埃里希，那眼神仿佛埃里希为他做了件相当美妙的事，虽说换了我，被人拉进任何人的自杀惊喜派对，实在乐不起来。布鲁斯看上去实在太悠然出神了，梵天雷劈他——要知道他脑袋里必然钉着同一根钢刺，而我们其余人脑子里钉着它，我是再清楚不过的：再过二十九分钟左右，场所就要变成一只口袋里的太阳。
-
----
 
 ===Original===
 Erich was the first to get down to business, as I’d have laid any odds he would be. He had the jump on us and he wasn’t going to lose it.
@@ -84,8 +80,6 @@ Bruce laughed a little—deprecatingly, so help me—and started toward him. “
 
 「在他们使着打补丁战术的时候吗？」埃里希笑着把他自己的话原样掷回去。
 
----
-
 ===Original===
 Kaby spoke up beside me and said, “Benson-Carter was a magician of matter and he was going on the operation disguised as an old woman. We have the cloak and hood with the other garments,” and I wondered how this cold fish of a she-officer could be the same girl who was giving Mark slurpy looks not ten minutes ago.
 
@@ -112,11 +106,9 @@ Erich didn’t make a move to mix into either fight, which is my little commanda
 
 可这个宇宙里，除了人，别的东西也会选边站、也会动作快。伊尔利半路落在博身上，触手把他一圈圈勒紧，两人歪歪扭扭滚作一团，像一根喝醉的白银两色理发店旋柱。博两只手各攥住一条触手，与此同时他的脸开始发紫，他们俩各自受的那份罪，看得我直龇牙。
 
-没准七观也往西德的炼狱里掺了一蹄子，因为布鲁斯从半人羊手里挣脱出来，想放倒马克，却被罗马人拧住胳膊，没让他结结实实挨上这一拳。
+没准七观也往西德的炼狱里掺了一蹄子，因为布鲁斯从半人羊手里挣脱出来，想放倒马克，却被罗马人拧住胳膊，没让他结结实实打上这一拳。
 
 埃里希却没有挪一步去掺和任何一场，这才是我的小指挥官的做派。除了对我，抡拳头打人有失他的身份。
-
----
 
 ===Original===
 Then Sid made his choice, but there was no way for me to tell what it was, for, as he reached for the Minor Maintainer, Kaby contemptuously snatched it away from his hands and gave him a knee in the belly that doubled me up in sympathy and sent him sprawling on his knees toward the fighters. On the return, Kaby gave Lili, who’d started to grab too, an effortless backhand smash that set her down on the divan.
@@ -146,4 +138,4 @@ Erich, Mark and Illy had got clear and they headed toward us. Maud picked the mo
 
 重力没逮住我，虽说左胳膊已经觉出了分量。我大半个身子在盥洗区，可我也跟着趴平了，一半出于我那股疯癫的恻隐，多半是不想赌卡比会不会把我撂倒。
 
-埃里希、马克和伊尔利脱出了重压区，朝我们奔来。莫德挑了这一刻出手；她若想出手，也没多少时刻好挑。老姑娘这回可真显出了「老」字，可我猜，她那个奇迹的念头，必是在「太阳被劫」的恐惧旁边活了下来，而且分量不轻，因为她迅猛扑出，摆好架势，一只直臂要把卡比推进重压区，另一只手去夺副维持器。
+埃里希、马克和伊尔利脱出了重压区，朝我们奔来。莫德挑了这一刻出手；她若想出手，也没多少时刻好挑。老姑娘这回可真显出了「老」字，可我猜，她那个奇迹的念头，必是在「口袋太阳」的恐惧旁边活了下来，而且分量不轻，因为她迅猛扑出，摆好架势，一只直臂要把卡比推进重压区，另一只手去夺副维持器。

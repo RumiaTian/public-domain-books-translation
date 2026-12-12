@@ -306,9 +306,10 @@ With that, he began to step lightly over the grass, making straight for the cove
 “Oh, I reckon they’re dirty,” said Rose Noble. “You haven’t drawn enough water to rinse them clean.” The other’s protest he scorched with a terrible oath. “Oh, if I’d ‘Holy’ Gordon and two of his lads! They didn’t care where they slept, whiles the job was raw. They’d’ve shifted a ——— river, if it was keeping gold.” He expired violently. “Are you certain sure there’s no one back in the house?”
 
 ===Chinese===
+
 「『懒』？」乔布尖声叫道。「『*懒*』？看看我这———双手。」
 
-「哦，我看是够脏的，」罗斯·诺布尔说。「你打上来的水，还不够把它冲干净呢。」对方的分辩，被他一句可怕的咒骂烧了回去。「唉，要是『神圣』戈登（"Holy" Gordon）和他那两个小子在就好了！活儿刚开张那阵子，他们睡觉从来不挑地方。只要金子在里头存得住，他们能把一条———大河都给搬走。」他剧烈地喘着，像断了气似的。「你担保，房那边确实没有人？」
+「哦，我看是够脏的，」罗斯·诺布尔说。「你打上来的水，还不够把它冲干净呢。」对方的分辩，被他一句可怕的咒骂烧了回去。「唉，要是『神圣』戈登（"Holy" Gordon）和他那两个小子在就好了！活儿刚开张那阵子，他们睡觉从来不挑地方。只要金子在里头存得住，他们能把一条———大河都给搬走。」他狠狠喷出一口气。「你担保，房那边确实没有人？」
 
 ===Original===
 “Certain sure,” said Punter. “And every mark’s as it was. There’s no one been through that courtyard for more than a week.”
@@ -354,9 +355,10 @@ Rose, said Punter, “they’re waitin’. What else can they do? They didn’t 
 “ ‘Diggin’,’ ” said Job. “My Gawd.”
 
 ===Chinese===
+
 「罗斯，」潘特说，「他们等着呢。不等着又能干什么？那颗炸弹够他们受的。所以井就给了咱们。可他们盯着、祷着，这是一定的；泵一开吸，他们就要露头了。」
 
-「也许会，」罗斯·诺布尔说。「可别跟我说他们干坐着。威利家的人（the Willies）我从前见过，他们不是那副德性。我敢起誓他们在挖，可他们的———竖井在哪儿？」
+「也许会，」罗斯·诺布尔说。「可别跟我说他们干坐着。这伙威利一流的人物我从前见过，他们不是那副德性。我敢起誓他们在挖，可他们的———竖井在哪儿？」
 
 「『挖』，」乔布说。「我的老天。」
 
@@ -440,11 +442,12 @@ Had I been alone, I should have run for cover, and, as like as not, had a bullet
 It seemed an age before Rose Noble passed by, for he went very slowly, as a man in his enemy’s camp, and every four or five paces he stood where he was, still as a graven image, using his eyes and ears. Indeed, I shall always believe that the fellow’s instinct had told him that we were at hand, for I never saw demeanour so suspicious, and I think that, but for the light of the lamp with which he had just been sitting, which had taken the edge from his vision, he must have perceived Mansel, for he certainly looked straight at him for two or three seconds at a time.
 
 ===Chinese===
+
 「你们两个待在这儿，」罗斯·诺布尔说。「我出去遛遛。」
 
 倘若只有我一个人，我准会拔腿就跑，找地方躲，而且多半还要为此在后背上挨一颗子弹。可曼塞尔纹丝不动。经他一声令下，我和卡森伏在地上，他自己则背靠墙壁，下巴沉到胸口——他后来告诉我，这是为了遮住脸上的白色——双臂交抱。
 
-罗斯·诺布尔从我们身边走过，仿佛隔了一世那么久：他走得极慢，像置身敌营的人，每走四五步便站定不动，像一尊石像，眼观六路，耳听八方。说真的，我要求远相信，这家伙的直觉已告诉他我们就在近旁，因为我从没见过这般疑神疑鬼的行止；我想，若不是他方才一直坐在灯旁，灯光磨钝了他的眼力，他准会看出曼塞尔，因为他分明一连两三秒钟直直地盯着曼塞尔看。
+罗斯·诺布尔从我们身边走过，仿佛隔了一世那么久：他走得极慢，像置身敌营的人，每走四五步便站定不动，像一尊石像，眼观六路，耳听八方。说真的，我永远相信，这家伙的直觉已告诉他我们就在近旁，因为我从没见过这般疑神疑鬼的行止；我想，若不是他方才一直坐在灯旁，灯光磨钝了他的眼力，他准会看出曼塞尔，因为他分明一连两三秒钟直直地盯着曼塞尔看。
 
 ===Original===
 At last, however, the darkness swallowed him up, and Mansel lifted his head. For a moment he stood peering: then he signed to me to lie still and began to steal, like a shadow, the way the other had gone. I was taken aback at his movement, for, armed though he was, to go after the monster alone seemed out of reason. And, when I remembered the humour Rose Noble was in, I broke into a sweat.
@@ -496,11 +499,12 @@ I instantly fell to work, and a moment later the crowbar was descending the well
 “You see,” said he, “though I don’t suppose you know it, these springs are intermittent. It’s a well-known thing in Natural History, an intermittent spring. It ebbs and flows, you know, rather like the tides of the sea. Well, we had them on the ebb: and, if you’d got down to it that night you’d have had the treasure. I confess I was rather anxious, but when I took the depth the next day, while you were down in the combe, to my intense relief I found that the flood had begun. Now I shouldn’t tell you all this if the information would do you the slightest good. But it won’t: and I’ll tell you why. *Because you don’t know when to expect the ebb.* That’s where the well-digger’s statement is so valuable. Of course you can find out—by the process of—er—exhaustion.”
 
 ===Chinese===
+
 「打扰了，抱歉，」曼塞尔说，「可我大老远从维希（Vichy）赶来，白跑一趟，不合我的规矩。真正叫人生气的是，我把测深绳忘了：不过想必你们能借我一段绳子。威廉，你左手边有一卷。把它拴牢在那根撬棍上，量一量深度。」
 
 我立刻动起手来；转眼间撬棍已经下了井。我忙着量的时候，曼塞尔只管说他的话。
 
-「你们瞧，」他说，「尽管我想你们并不知道，这些泉水是间歇泉。这是博物学上尽人皆知的事，间歇泉。它有涨有落，你们知道，很像海上的潮水。喏，那晚咱们赶上的正是落潮：你们要是那晚下了井，财宝就到手了。我承认我当时很捏一把汗；可第二天，趁你们下到谷底去，我量了量深度，如释重负地发现潮水已经涨起来了。这种事，倘或对你们有半点好处，我是断然不会告诉你们的。可它没有：为什么，我来告诉你们。*因为你们不知道落潮几时来。*这正是那掘井人的供述如此值钱的地方。当然，你们也能弄明白——用——呃——耗干的法子。」
+「你们瞧，」他说，「尽管我想你们并不知道，这些泉水是间歇泉。这是博物学上尽人皆知的事，间歇泉。它有涨有落，你们知道，很像海上的潮水。喏，那晚咱们赶上的正是落潮：你们要是那晚下了井，财宝就到手了。我承认我当时很捏一把汗；可第二天，趁你们下到谷地去，我量了量深度，如释重负地发现潮水已经涨起来了。这种事，倘或对你们有半点好处，我是断然不会告诉你们的。可它没有：为什么，我来告诉你们。*因为你们不知道落潮几时来。*这正是那掘井人的供述如此值钱的地方。当然，你们也能弄明白——用——呃——耗干的法子。」
 
 ===Original===
 Here I touched bottom and began to pull up the bar.
@@ -622,11 +626,12 @@ For an instant we stood breathless, staring at the three long windows, through w
 Our passage, usually so soon over, seemed that night as though it would never be done, and I well remember remarking how lovely the landscape looked, and what a queer contrast we offered—all of us dripping, and Carson, except for his shoes, mother-naked. All the time Tester was baying someone furiously.
 
 ===Chinese===
+
 换班已过大半：卡森确实已经下了溜槽，曼塞尔上衣已褪到腰间，*就在这时，我们听见泰斯特报吠*。
 
 低沉而雄健的吠声隔着水面传来，又尖又亮，勇猛而吓人。
 
-有那么一瞬，我们屏息立定，瞪着三扇长窗，声音正是从那里来的。随即，说时迟那时快，曼塞尔已经跨进溜槽。我紧跟着下去，上身只穿一件薄绒衫，下身一条短裤，几乎与他同时落进船里。卡森一言不发，俯身荡桨，小船箭一般蹿了出去。
+有那么一瞬，我们屏息立定，瞪着三扇长窗，声音正是从那里来的。随即，说时迟那时快，曼塞尔已经跨进溜槽。我紧跟着下去，上身只穿一件薄纱衫，下身一条短裤，几乎与他同时落进船里。卡森一言不发，俯身荡桨，小船箭一般蹿了出去。
 
 平常一会儿就完的水路，那晚像是永没有尽头；我至今记得自己还在心不在焉地想，夜色多美，而我们的模样多么古怪——人人滴着水，卡森除了脚上一双鞋，赤条条一丝不挂。一路之上，泰斯特冲着什么人狂吠不止。
 

@@ -26,9 +26,10 @@ From Syene to Philae the journey was done in carts. There was an end to any luxu
 “Herodotus tells us,” said Thrasyllus, “that the mysterious sources of the Nile ought to be here, near Syene and Elephantina, and that the canal which leads to them is an abyss and a bottomless sea! But Herodotus often tells us fairytales! For observe, the abyss, the bottomless sea, is covered all over with islands; and they are inhabited; and the sources of the Nile are certainly not here!”
 
 ===Chinese===
+
 在叙埃涅，旅行者们见到了最后的罗马士兵：埃及边陲的这一处，常年驻扎着三个步兵队。厄勒凡廷（Elephantina）有那小瀑布，在河中央，越过岩石的台阶跌落；台阶的水面平滑，水先是急速前射，接着轰鸣着、哗啦着，越过一道石垒，一头扎进深处。旅行者们看见船夫们从菲莱驾着轻舟溯流而上，然后连人带船，随着湍急喧腾的水流射过台阶，跃过石壁，欢叫着一滑而下，坠入瀑布的深处；这运动看上去那样安全，于是先是卡莱布，接着卢基乌斯，最后连科拉也捆进一艘小划子里冲了激流，跃过石壁，滑下了瀑布。
 
-从叙埃涅到菲莱，路要坐车走。奢华的享受就此到头；道路在一片平坦的旷野里绵延数百斯塔迪亚，路边立着一块块奇形怪状的巨岩，像希腊城里一尊尊赫尔墨斯神像。它们浑圆如柱，像打磨过的黑石头，三块相叠，从大到小。旅行者们被摆渡到岛上，乘的是板条和柳条扎的筏子，湖水漫过他们的脚背。
+从叙埃涅到菲莱，路要坐车走。奢华的享受就此到头；道路在一片平坦的旷野里绵延数百斯塔迪亚，路边立着一块块奇形怪状的巨岩，像希腊城里一尊尊赫尔墨斯神像。它们浑圆如柱，像打磨过的黑石头，三块相叠，从大到小。旅行者们被摆渡到岛上，乘的是板条和柳条扎的筏子，河水漫过他们的脚背。
 
 “希罗多德告诉我们，”特拉叙卢斯说，“尼罗河神秘的源头应该就在这里，在叙埃涅和厄勒凡廷附近，通往源头的那条水道是一道深渊、一片无底的海！可希罗多德常常给我们讲童话！你看，那深渊、那无底的海，满布着岛屿；岛上有人居住；尼罗河的源头肯定不在这里！”
 

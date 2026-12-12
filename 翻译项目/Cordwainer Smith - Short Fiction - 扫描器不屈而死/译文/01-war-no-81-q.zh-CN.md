@@ -86,11 +86,12 @@ There now remained three ships on each side, darting in and out of the smoke scr
 Among the spectators, excitement prevailed, for it was announced from the City of Franklin that a new and virtually unknown pilot, Jack Bearden, was going to take command of three ships at once! And never before had one pilot commanded, by radio, more than two ships! Besides, two of the most famous Mongolian aces, Baartek and Soong, were on the field, while an even more famous person, the Chinese mercenary T’ang, commanded the *Yuen*.
 
 ===Chinese===
+
 *凯列班*号与*宋*号继续漂移，彼此对射。人们一见这两艘舰在战斗中已再无用处，便经默契同意，将它们撤出了战场。
 
 此时双方各余三舰，在烟幕中穿梭出入，偶尔升到高空让引擎冷却。
 
-观众群情激奋，因为富兰克林城传来公告：一位崭露头角、几乎无名的飞行员杰克·比尔登（Jack Bearden），将同时指挥三艘舰！此前从未有飞行员能以无线电同时指挥两艘以上的舰！况且，蒙古联盟最负盛名的两位王牌巴尔特克（Baartek）与宋（Soong）都已在场，而更有名的人物——中国的雇佣飞行员唐（T’ang）——正指挥着*元*号。
+观众群情激奋，因为富兰克林城传来公告：一位新来的、几乎无名的飞行员杰克·比尔登（Jack Bearden），将同时指挥三艘舰！此前从未有飞行员能以无线电同时指挥两艘以上的舰！况且，蒙古联盟最负盛名的两位王牌巴尔特克（Baartek）与宋（Soong）都已在场，而更有名的人物——中国的雇佣飞行员唐（T’ang）——正指挥着*元*号。
 
 ===Original===
 The Americans among the spectators protested that a pilot so young and inexperienced should not be allowed to endanger the ships.

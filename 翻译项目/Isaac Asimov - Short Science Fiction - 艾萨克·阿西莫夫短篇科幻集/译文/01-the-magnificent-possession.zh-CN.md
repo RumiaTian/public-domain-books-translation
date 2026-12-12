@@ -72,6 +72,7 @@ Taylor remained unresponsive and Sills waxed enthusiastic. “Don’t you see th
 “I haven’t finished by any means, Gene. I’ve got to get it in its free metallic state, and I can’t do that so far. Every time I try to evaporate the Ammonaline, the ammonium breaks down to everlasting ammonia and hydrogen.… But I’ll get it—I’ll get it!”
 
 ===Chinese===
+
 「铵汞齐不算很稳定，」他告诉泰勒，「所以我得动作快点。」他抓起一只烧瓶，里头是淡黄色、闻起来很悦鼻的液体，把它倒满试管。一摇晃，那松散的铵汞齐便消失了，取而代之的是一小滴金属般的液体在试管底滚来滚去。
 
 泰勒目瞪口呆地盯着试管。「发生什么了？」
@@ -84,8 +85,6 @@ Taylor remained unresponsive and Sills waxed enthusiastic. “Don’t you see th
 
 「我还差得远呢，吉恩。我得把它弄成游离的金属态，可到目前为止我还做不到。每次我一想蒸干氨莫林，铵就分解成那永远也除不尽的氨气和氢气……可我会弄成的——我一定会弄成的！」
 
----
-
 ===Original===
 Two weeks later, the epilogue to the previous scene was enacted. Taylor received a hurried and emphatic call from his chemist friend and appeared at the laboratory in a flurry of anticipation.
 
@@ -96,13 +95,14 @@ Two weeks later, the epilogue to the previous scene was enacted. Taylor received
 “I’ve been working from the wrong angle up to now,” he explained. “Heating the solvent always broke down the dissolved ammonium, so I separated it out by freezing. It works the same way as brine, which, when frozen slowly, freezes into fresh ice, the salt crystallizing out. Luckily, the Ammonaline freezes at 18 degrees Centigrade and doesn’t require much cooling.”
 
 ===Chinese===
+
 两周以后，上一幕的尾声上演了。泰勒接到化学家朋友一通急切而郑重的电话，便满怀期待、风风火火地赶到了实验室。
 
 「你弄成了？」
 
 「弄成了——而且这玩意儿比我原先想的还要大！这里头真有几百万元的赚头。」西尔斯的双眼欣喜若狂地放着光。
 
-「到现在为止，我一直从错误的角度下手，」他解释道，「加热溶剂总会让溶解在其中的铵分解，所以我就改用冷冻法把它分离出来。这原理跟海水一样：海水慢慢冷冻时会结成淡水冰，盐分则结晶析出。巧的是，氨莫林的凝固点是 18 摄氏度，用不着怎么降温。」
+「到现在为止，我一直从错误的角度下手，」他解释道，「加热溶剂总会让溶解在其中的铵分解，所以我就改用冷冻法把它分离出来。这原理跟盐水一样：盐水慢慢冷冻时会结成淡水冰，盐分则结晶析出。巧的是，氨莫林的凝固点是 18 摄氏度，用不着怎么降温。」
 
 ===Original===
 He pointed dramatically to a small beaker, inside a glass-walled case. The beaker contained pale, straw-colored, needle-like crystals and covering the top of this, a thin layer of a dullish, yellow substance.
@@ -150,6 +150,7 @@ Taylor frowned, “Maybe you’d better keep it a secret, Walt.”
 But Sills was wrong! The article in the paper ushered in a very, very hectic two days for the two of them.
 
 ===Chinese===
+
 「是我们发财了。」西尔斯温和地纠正他。他朝电话走去。「报纸该听听这个消息了。我现在就要开始把名望变现。」
 
 泰勒皱起眉头。「也许你最好保密，沃尔特。」
@@ -157,8 +158,6 @@ But Sills was wrong! The article in the paper ushered in a very, very hectic two
 「噢，工艺的事我一个字也不会漏。我只会给他们讲个大概。再说，我们安全得很；专利申请这会儿已经在华盛顿了。」
 
 可西尔斯错了！报上登出的那篇文章，给他们俩招来了极其极其忙碌的两天。
-
----
 
 ===Original===
 J. Throgmorton Bankhead is what is commonly known as a “captain of industry.” As head of the Acme Chromium and Silver Plating Corporation, he no doubt deserved the title; but to his patient and long-suffering wife, he was merely a dyspeptic and grouchy husband, especially at the breakfast table… and he was at the breakfast table now.
@@ -172,6 +171,7 @@ Rustling his morning paper angrily, he sputtered between bites of buttered toast
 He raised the cup of coffee to his mouth and took a critical sip. While he did so, his eyes fell upon a more insignificant headline towards the bottom of the page: “Savant Discovers Gold Substitute.”
 
 ===Chinese===
+
 J·思罗格莫顿·班克黑德（J. Throgmorton Bankhead）就是人们通常所说的那种「工业巨头」。作为顶尖镀铬银器公司的老板，他无疑当得起这个头衔；可对他那位耐着性子、久受煎熬的妻子来说，他不过是个消化不良、脾气乖戾的丈夫，尤其是在早餐桌上的时候……而他此刻正坐在早餐桌前。
 
 他气鼓鼓地把晨报抖得沙沙响，一边咬着涂黄油的吐司一边含混不清地说：「这个人正在毁掉这个国家。」他惊恐地指着粗黑的大标题。「我从前就说过，现在我还要再说一遍：这个人疯得像只臭虫。他不会善罢甘休的……」
@@ -181,8 +181,6 @@ J·思罗格莫顿·班克黑德（J. Throgmorton Bankhead）就是人们通常�
 「医生是个大傻瓜，你也是。」J·思罗格莫顿·班克黑德吼道。「我高兴读什么新闻就读什么新闻，我愿意把脸憋紫就憋紫。」
 
 他把咖啡杯送到嘴边，挑剔地抿了一小口。就在这时，他的目光落到版面下方一个不起眼的标题上：「学者发现黄金替代品。」
-
----
 
 ===Original===
 The coffee cup remained in the air while he scanned the article quickly. “This new metal,” it ran in part, “is claimed by its discoverer to be far superior to chromium, nickel, or silver for plating purposes, besides being ideal material for cheap and beautiful jewelry. ‘The twenty-dollar-a-week clerk,’ said Professor Sills, ‘will eat off ammonium plate more impressive in appearance than the gold plate of the Indian Nabob.’ There is no.…”
@@ -214,7 +212,8 @@ Peter Q. Hornswoggle was, as usual, speaking fluently. His subject, again, as us
 “I remember a case in point,” he was saying, “when that same argument was brought up in the house, and which I answered as follows: ‘The eminent gentleman from Nevada in his statements overlooks one very important aspect of the problem. He does not realize that it is to the interest of the entire nation that the apple-parers of this country be attended to promptly; for, gentlemen, on the welfare of the apple-parers depends the future of the entire fruit industry and on the fruit-industry is based the entire economy of this great and glorious nation, the United States of America.’”
 
 ===Chinese===
-第十五街上的「鲍勃酒馆（Bob’s Tavern）」通常什么时候都挺热闹，可是在我们所说的那个早晨，除了四五个衣着颇为寒酸的男人之外，酒馆里空荡荡的。这几个人围着彼得·Q·霍恩斯沃格（Peter Q. Hornswoggle）——那位赫赫有名的前国会议员——那肥硕而气派的身躯簇拥着。
+
+第十五街上的「鲍勃酒馆（Bob』s Tavern）」通常什么时候都挺热闹，可是在我们所说的那个早晨，除了四五个衣着颇为寒酸的男人之外，酒馆里空荡荡的。这几个人簇拥在彼得·Q·霍恩斯沃格（Peter Q. Hornswoggle）——那位赫赫有名的前国会议员——那肥硕而气派的身躯四周。
 
 彼得·Q·霍恩斯沃格一如既往地侃侃而谈。他的话题呢，也一如既往，是关于国会议员的生涯。
 
@@ -244,11 +243,10 @@ The ex-Congressman winced and in a very dignified tone began, “I have been rel
 Clutching the quarter, reluctantly given, Peter Q. Hornswoggle left.
 
 ===Chinese===
+
 「我的朋友们，」他转过身来对他们说，「我发现我得告辞了。市政厅有桩火烧眉毛的活儿，得马上去办。」他俯身在酒保耳边低语，「你身上没有二十五美分吧？我发现我把钱包错落在市长办公室里了。我明天一定还你。」
 
 彼得·Q·霍恩斯沃格攥着那枚勉强到手的硬币，离开了。
-
----
 
 ===Original===
 In a small and dimly lit room somewhere in the lower reaches of First Avenue, Michael Maguire, known to the police by the far more euphonious name of Mike the Slug, cleaned his trusty revolver and hummed a tuneless song. The door opened a crack and Mike looked up.
@@ -360,6 +358,7 @@ Sills shook his head. “I can’t, Mr. Bankhead. Those are the first samples of
 “A million would be more like it,” shouted Taylor in an outraged tone. “This discovery is a goldmine.”
 
 ===Chinese===
+
 班克黑德看着那氧化物，心里凉了半截，脸上却分毫不露。「把它拿出来，」他说，「到亮处瞧瞧。」
 
 西尔斯摇摇头。「不行啊，班克黑德先生。那些是有史以来的头一批铵和氧化铵样品。它们是博物馆级的珍品。您若要，我可以轻而易举地再给您做一些。」
@@ -371,8 +370,6 @@ Sills shook his head. “I can’t, Mr. Bankhead. Those are the first samples of
 「一个很公道的价钱，先生们。」
 
 「一百万还差不多。」泰勒愤愤不平地嚷道，「这项发现就是一座金矿。」
-
----
 
 ===Original===
 “A million, indeed! You are dreaming, gentlemen. The fact of the matter is that my company has been on the track of ammonium for years now, and we are just at the point of solving the problem. Unfortunately you beat us by a week or so, and so I wish to buy up your patent in order to save my company a great deal of annoyance. You realize, of course, that if you refuse my price, I could just go ahead and manufacture the metal, using my own process.”
@@ -386,7 +383,8 @@ Sills shook his head. “I can’t, Mr. Bankhead. Those are the first samples of
 “All right, gentlemen,” Bankhead walked towards the door, “think it over. You’ll see it my way, I’m sure.”
 
 ===Chinese===
-「一百万，亏您想得出来！先生们，您们是在做梦。事实是，本公司追踪铵金属已有多年，我们眼看就要把问题攻下来了。不幸的是，你们比我们早了一个星期左右，所以我才想买断你们的专利，好省去本公司一大堆麻烦。当然，你们也明白，要是你们拒绝我开的价，我大可径自开工，用我自家的工艺来制造这种金属。」
+
+「一百万，亏你们想得出来！先生们，你们是在做梦。事实是，本公司追踪铵金属已有多年，我们眼看就要把问题攻下来了。不幸的是，你们比我们早了一个星期左右，所以我才想买断你们的专利，好省去本公司一大堆麻烦。当然，你们也明白，要是你们拒绝我开的价，我大可径自开工，用我自家的工艺来制造这种金属。」
 
 「你要敢这么干，我们就告你。」泰勒说。
 
@@ -426,6 +424,7 @@ The financier passed by disdainfully and Hornswoggle entered, slammed the door b
 “Well, after all, you two are not men of the world. With your new invention, you are prey for every self-seeking unscrupulous person that comes along—like Bankhead, for instance. Now, a practical man of affairs, such as I, one with experience of the world, would be of inestimable use to you. I could handle your affairs, attend to details, see that—”
 
 ===Chinese===
+
 「我？」霍恩斯沃格愣了一下。「这个——呃——我是彼得·昆图斯·霍恩斯沃格（Peter Quintus Hornswoggle）。您一定认识我吧。去年我还在众议院里呢。」
 
 「从没听说过你。你来干什么？」
@@ -434,7 +433,7 @@ The financier passed by disdainfully and Hornswoggle entered, slammed the door b
 
 「效什么劳？」
 
-「这个嘛，说到底，您二位算不上是见过世面的人。凭着这项新发明，您们可就成了每一个趋炎附势、不择手段之徒的猎物——比方说班克黑德那种。如今，要有一位像我这样讲求实际、谙于世务的人物，那对您们可有无穷的用处。我能替您们打理事务，照应细节，确保——」
+「这个嘛，说到底，您二位算不上是见过世面的人。凭着这项新发明，您二位可就成了每一个趋炎附势、不择手段之徒的猎物——比方说班克黑德那种。如今，要有一位像我这样讲求实际、谙于世务的人物，那对您二位可有无穷的用处。我能替您二位打理事务，照应细节，确保——」
 
 ===Original===
 “All for nothing, of course, eh?” Taylor asked, sardonically.
@@ -462,13 +461,12 @@ Sills sank wearily into the nearest chair. “What are we to do, Gene? He offers
 Unfortunately, however, Taylor was wrong; their troubles were only beginning.
 
 ===Chinese===
+
 西尔斯疲惫地瘫进最近的一把椅子里。「咱们该怎么办，吉恩？他才出两千。一星期前，那对我来说还是想都不敢想的天文数字，可现在——」
 
 「别想它了。那家伙不过是虚张声势。听我说，我现在就去找斯特普尔斯。我们能把这东西卖个什么价就卖个什么价（应该少不了），往后要是班克黑德再来找麻烦——嘿，那是斯特普尔斯的头疼事。」他拍了拍伙伴的肩膀。「咱们的麻烦差不多到头了。」
 
 然而不幸的是，泰勒错了；他们的麻烦才刚刚开始。
-
----
 
 ===Original===
 Across the street, a furtive figure, with beady eyes peering from upturned coat collar, surveyed the house carefully. A curious policeman might have identified him as “Slappy” Egan, if he had bothered to look, but no one did and “Slappy” remained unmolested.
@@ -482,6 +480,7 @@ And J. Throgmorton Bankhead was likewise active. Belonging to that virile class 
 This acquaintance, while a very useful one, was a bit unsavory, and Bankhead found it advisable to be very careful and cautious while visiting him. However, the conversation that ensued ended in a pleasing manner for both of them.
 
 ===Chinese===
+
 街对面，一个鬼祟的身影，竖起的衣领间露出一双贼溜溜的小眼睛，正仔仔细细地打量着那栋房子。要是有哪个好奇的警察肯费神看一眼，说不定能认出他就是「滑头」埃根（Slappy Egan）——可惜没人看，于是「滑头」也就无人打扰。
 
 「乖乖，」他自个儿嘟囔，「这还不是手到擒来。玩意儿全在一楼，后窗拿根牙签就能撬开，没警报，啥也没有。」他窃笑一声，走开了。
@@ -491,8 +490,6 @@ This acquaintance, while a very useful one, was a bit unsavory, and Bankhead fou
 J·思罗格莫顿·班克黑德同样没闲着。他属于那一类雷厉风行的所谓「钻营家」，对于自己如何「钻营」丝毫不讲究手段，而且一千万个不打算为铵金属的秘密掏一百万美元，于是他觉得有必要去拜访某位熟人。
 
 这位熟人虽说十分管用，名声却有点不大光彩，班克黑德登门拜访时，觉得还是小心谨慎为妙。不过，接下去的那场谈话，结局令双方都颇为满意。
-
----
 
 ===Original===
 Walter Sills snapped out of an uneasy sleep with startled suddenness. He listened anxiously for a while and then leaned over and nudged Taylor. He was rewarded by a few incoherent snuffles.
@@ -552,6 +549,7 @@ One of the two lurched to his feet from amid a tangle of broken beakers and flas
 “Immediately, I risked life and limb in following the criminal, attempting desperately to save your great discovery. I really feel I deserve great credit for what I have done. I’m sure you will feel that I am a valuable person to deal with and reconsider your answers to my earlier proposals.”
 
 ===Chinese===
+
 化学家冲进实验室，满嘴咒骂的合伙人紧跟在后，他「啪」地开了灯。两个扭作一团的身影在骤亮的灯光里猫头鹰似地眨着眼，随即分了开来。
 
 泰勒的枪口罩住了他们。「嘿，这不是挺热闹嘛。」他说。
@@ -560,9 +558,9 @@ One of the two lurched to his feet from amid a tangle of broken beakers and flas
 
 「毫无疑问，」他说着，紧张地瞟着那纹丝不动的枪口，「眼下这情形看着是可疑，可我轻而易举就能解释清楚。您瞧，尽管我提出那个合情合理的提议之后，竟受到了那样粗暴的对待，我对您二位仍怀着深切的善意。
 
-「因此，作为一个见过世面、深知人心险恶的人，我就决定今晚替您们看看家，因为我发现您们疏于防备撬门贼。各位想象一下我有多惊讶——竟看见这个卑鄙的家伙，」他指着那个塌鼻子、一脸凶相、还瘫在地上发懵的人，「从后窗爬了进来。
+「因此，作为一个见过世面、深知人心险恶的人，我就决定今晚替您二位看看家，因为我发现您二位疏于防备撬门贼。各位想象一下我有多惊讶——竟看见这个卑鄙的家伙，」他指着那个塌鼻子、一脸凶相、还瘫在地上发懵的人，「从后窗爬了进来。
 
-「我当即冒着生命危险去追那个罪犯，拼死也要保住您们这项伟大的发现。老实说，我觉得自己这番所为实在功不可没。我相信您们也会觉得，我是个值得打交道的要紧人物，从而重新考虑您们对我先前那些提议的答复。」
+「我当即冒着生命危险去追那个罪犯，拼死也要保住您二位这项伟大的发现。老实说，我觉得自己这番所为实在功不可没。我相信您二位也会觉得，我是个值得打交道的要紧人物，从而重新考虑您二位对我先前那些提议的答复。」
 
 ===Original===
 Taylor listened to all this with a cynical smile. “You can certainly lie fluently, can’t you, P. Q.?”
@@ -600,6 +598,7 @@ From the hallway, a cool individual, hat drawn well over his eyes, entered. A re
 The new menace surveyed the four others with a sardonic glance. “Well! So there were two others trying to beat me to it. This seems to be a very popular place.”
 
 ===Chinese===
+
 「那就好，」泰勒刚开口，却惊得噎住了。
 
 从过道里走进来一个神态从容的人，帽子压得低低的遮住眼睛。一把被行家稳稳握着的左轮手枪，叫局面顿时大变。
@@ -607,8 +606,6 @@ The new menace surveyed the four others with a sardonic glance. “Well! So ther
 「行，」他冲泰勒哼了一声，「把家伙放下！」泰勒的枪从百般不愿的指间滑落，「当啷」一声掉在地上。
 
 这位新来的威胁者讥诮地扫了其余四人一眼。「嘿！原来还有两位想抢在我前头啊。看来这地方挺抢手。」
-
----
 
 ===Original===
 Sills and Taylor stared stupidly, while Hornswoggle’s teeth chattered energetically. The first mobster moved back uneasily, muttering as he did so, “For Pete’s sake, it’s Mike the Slug.”
@@ -656,7 +653,8 @@ Sills groaned, “What are we going to do now, Gene? Our very lives are in dange
 The chemist shook his head dolefully. “Ammonium has certainly proved to be very upsetting so far. I almost wish I had never heard of it. I’d almost rather be back doing ore analysis.”
 
 ===Chinese===
-「嘘！」他说，「这一夜可真够呛！」
+
+「呼——」他说，「这一夜可真够呛！」
 
 西尔斯呻吟一声：「咱们现在可怎么办，吉恩？咱们的小命都搭进去了。我从没想过会有贼，要不然我绝不会把这发现捅给报纸。」
 
@@ -750,13 +748,12 @@ The chemist related the events at the bank and Taylor nodded grimly. “Well, it
 “Well, let’s eat dinner first.”
 
 ===Chinese===
+
 「嗯，」泰勒摸着下巴，「这话说得是。不过我倒有个办法。趁斯特普尔斯来之前，咱们先镀点东西——比方说，一把勺子——好让自己心里有底。」
 
 「这实在叫人恼火，」西尔斯烦躁地抱怨，「要不是这帮讨厌的流氓，咱们也不必这么潦草、这么不科学地行事。」
 
-「行了，咱们先吃晚饭。」
-
----
+「行了，咱们先吃午饭。」
 
 ===Original===
 After the midday meal, they began. The apparatus was set up in feverish haste. In a cubic vat, a foot each way, a saturated solution of Ammonaline was poured. An old, battered spoon was the cathode and a mass of ammonium amalgam (separated from the rest of the solution by a perforated glass partition) was the anode. Three batteries in series provided the current.
@@ -842,13 +839,12 @@ Taylor pounced upon the spoon and looked about wildly. The odor grew steadily mo
 “Take off your clothes. We’ll have to burn them,” Sills was gasping. “Then spray something over the laboratory—anything with a strong smell. Burn sulphur. Get some liquid bromine.”
 
 ===Chinese===
+
 西尔斯发出一声被噎住的喘息，勺子脱了手。两人又是咳嗽又是干呕，发狂似的抓挠自己的喉咙和嘴巴，叫喊着、流泪、打着喷嚏！
 
 泰勒扑向勺子，四下里疯狂地张望。那臭味越来越浓烈，他们为了躲避它而乱冲乱撞，早已把实验室砸了个稀烂，还把那槽氨莫林掀翻了。眼下只有一件事可做，西尔斯便做了。那把勺子飞出敞开的窗子，落到了第十二大道的中央。它正好砸在其中一个警察脚边的人行道上，可泰勒也顾不上了。
 
 「把衣服脱了。得烧掉。」西尔斯喘着粗气，「然后在整个实验室里喷点什么——随便什么气味冲的都行。烧硫磺。弄点液溴来。」
-
----
 
 ===Original===
 Both were tearing at their clothes in distraction when they realized that someone had walked in through the unlocked door. The bell had rung, but neither had heard it. It was Staples, six-foot, lion-maned Steel King.
@@ -862,11 +858,12 @@ Men and women were pouring out of the neighboring houses, horses were bolting. F
 Sills and Taylor finally gave up, and clad only in trousers, ran pell-mell for the Hudson. They did not stop until they found themselves neck-deep in water, with blessed, pure air above them.
 
 ===Chinese===
+
 两人正手忙脚乱地撕扯着自己衣服的时候，才发觉有人从没上锁的门走了进来。门铃是响过的，可他俩谁也没听见。来人是斯特普尔斯——身高六英尺、生着一头狮鬃般头发的钢铁大王。
 
 踏进过道一步，他的尊严便荡然无存。他一屁股崩溃下来，发出一声撕裂般的抽泣，于是第十二大道上有幸目睹了这样一幕：一位衣着华贵的老绅士，一边尽可能多地扯掉身上的衣裳，一边撒腿往城北没命地狂奔。
 
-那把勺子仍在干它那要命的勾当。三名警察早就丢盔弃甲地溃散了，而此刻，这桩乱子两位无辜而又遭罪始作俑者的麻木、备受折磨的感官，又迎来了街上一阵喧腾混乱的呼喊。
+那把勺子仍在干它那要命的勾当。三名警察早就丢盔弃甲地溃散了，而此刻，这两位无辜而又遭罪的乱子始作俑者，感官早已麻木而备受折磨，耳边又传来街上一阵喧腾混乱的呼喊。
 
 男男女女正从邻近的房子里蜂拥而出，马匹挣脱缰绳四处乱窜。消防车当当当地沿街驶来，却被车上的消防员弃之不顾。一队又一队的警察赶来——又走了。
 

@@ -64,13 +64,12 @@ As the Clerk of the Courts I learned much relating to Massachusetts practice, so
 My earnings had been such that I was able to make some small savings. My prospects appeared to be good. I had many friends and few enemies. There was a little more time for me to give to the amenities of life. I took my meals at Rahar’s Inn where there was much agreeable company consisting of professional and business men of the town and some of the professors of Smith College. I had my rooms on Round Hill with the steward of the Clarke School for the Deaf. While these relations were most agreeable and entertaining I suppose I began to want a home of my own.
 
 ===Chinese===
+
 我一向认为，对我专业才能的最大褒奖，来自 1903 年。那年暮春，担任汉普夏县法院书记官（Clerk of the Courts）多年的威廉·H·克拉普去世了。以才具、学识和勤勉而论，他在律师中名列前茅。他所居的职位关系重大，因为要保管全县高等法院与州最高司法法院的一切民刑案卷。州最高司法法院的各位法官任命我填补遗缺。我始终觉得，这是全州最高法院对我专业资历的一次评判。倘若我肯长任此职，同年 11 月本可顺利当选。薪俸 2,300 美元，职位也极清贵，但我宁可留在律师界——它或许更不安稳，却也更有天地。后来之事如今人尽皆知，任何人都可以评判我这一抉择。倘若当年另有决定，过去 25 年里，我本可以安心得多。
 
 担任法院书记官期间，我学得许多马萨诸塞州的诉讼实务，此后凡庭审文书，我都知道如何处置——倘若不是后来被迫把太多时间给了政治，这本会于我大有裨益。1904 年回到事务所之后，政治占去了我大量心力，那一年收入也随之减少。此前我已当选共和党市委员会主席。那是马萨诸塞政治永不停歇的年代：州选年年 11 月举行，市选紧接着 12 月到来。这一年又逢总统大选。州选中，我把我们选区出席州议会（General Court，马萨诸塞州立法机关）的众议员候选人以可观的优势送了上去；市选却没那么顺利。我们的市长已连任三届——在北安普顿这向来是极限——却又被提名第四次竞选，结果以大约 80 票之差落败。我们的错误在于：对对手的短处说得太多，对自己候选人的长处说得太少。这个错，我后来再没有犯过。自忖主席一职至多只能担任一年，我便没有接受连任，但仍留在委员会中。
 
 我的收入已能小有积蓄。前程看上去不坏。朋友多，仇怨少。人生的闲情逸致，也多少有了一份。我在拉哈尔旅馆（Rahar’s Inn）搭伙，那里的同伴很可人意——本镇的专业人士、商人，还有史密斯学院的几位教授。我的住处在圆山（Round Hill），与克拉克聋哑学校的管家同住。这些交往固然惬意有趣，但我想，我开始想要一个自己的家了。
-
----
 
 ===Original===
 After she had finished her course at the University of Vermont Miss Grace Goodhue went to the Clarke School to take the training to enable her to teach the deaf. When she had been there a year or so I met her and often took her to places of entertainment.
@@ -80,9 +79,10 @@ In 1904 Northampton celebrated its two hundred and fiftieth anniversary. One eve
 From our being together we seemed naturally to come to care for each other. We became engaged in the early summer of 1905 and were married at her home in Burlington, Vermont, on October fourth of that year. I have seen so much fiction written on this subject that I may be pardoned for relating the plain facts. We thought we were made for each other. For almost a quarter of a century she has borne with my infirmities, and I have rejoiced in her graces.
 
 ===Chinese===
+
 格雷斯·古德休小姐（Grace Goodhue）在佛蒙特大学完成学业后，进入克拉克聋哑学校接受训练，以便将来教导聋哑人。她在那里一年左右，我结识了她，时常带她去各处游乐。
 
-1904 年，北安普顿庆祝建镇 250 周年。其中一个晚上，是美国革命女儿会（Daughters of the American Revolution）为州长及其参事会举行的招待会。古德休小姐陪我到市政厅赴会，转了一阵之后，我们在两把舒适的空椅子上坐了下来。不多时，一位风致嫣然的女士向我们走来，说那两把椅子是留给州长和贝茨夫人的，我们只好让出来——我们也确实让了。14 年后，当收到的选票统计足以表明我已当选马萨诸塞州州长时，我转向她说：“美国革命女儿会如今可没法把我们从州长的椅子上请出去了。”
+1904 年，北安普顿庆祝建镇 250 周年。其中一个晚上，是美国革命女儿会（Daughters of the American Revolution）为州长及其委员会举行的招待会。古德休小姐陪我到市政厅赴会，转了一阵之后，我们在两把舒适的空椅子上坐了下来。不多时，一位风致嫣然的女士向我们走来，说那两把椅子是留给州长和贝茨夫人的，我们只好让出来——我们也确实让了。14 年后，当收到的选票统计足以表明我已当选马萨诸塞州州长时，我转向她说：“美国革命女儿会如今可没法把我们从州长的椅子上请出去了。”
 
 相处既久，我们自然而然彼此属意。1905 年初夏订婚，同年 10 月 4 日，在她佛蒙特州伯灵顿的家中成婚。关于这个题目，虚构的文字我见得太多了，容我把平实的事实讲出来：我们觉得彼此正是为对方而造。将近 25 年来，她宽容了我的种种短处，我则欣享她的种种美好。
 
@@ -108,12 +108,12 @@ My main thought in those days was to improve myself in my profession. I was stil
 The Speaker assigned me to the Committees on Constitutional Amendments and Mercantile Affairs. During the session I helped draft, and the Committee reported, a bill to prevent large concerns from selling at a lower price in one locality than they did in others, for the purpose of injuring their competitor. This seemed to me an unfair trade practice that should be abolished. We secured the passage of the bill in the House, but the Senate rewrote it in such a way that it finally failed. I also supported a resolution favoring the direct election of United States Senators and another providing for woman suffrage. These measures did not have the approbation of the conservative element of my party, but I had all the assurance of youth and ignorance in supporting them, and later I saw them all become the law.
 
 ===Chinese===
+
 我们喜欢孩子们降生的这所宅子，也喜欢那些厚道的邻里。后来本可以住进更阔气的宅邸，我们仍守着它。只要住在那里，我便是独立的，尽可以为公众效力，从不必担心一旦去职便撑持不起自己的身份。直到就任州长之前，我始终以执业律师为生，不倚赖任何官职的薪俸。这使我能自由地依自己认定的公共利益作出决断。我们住在那里，正是为了我能更好地服务人民。
 
 那些日子，我心心念念的是精进本业。我仍在研习法律与文学。因为觉得这段经历于此有益，我便做了马萨诸塞州众议院的候选人。在那场竞选中，我赢得了大批民主党人的选票——其中许多此后从未背离我——以大约 260 票的多数当选。
 
-议长把我分派到宪法修正与商务两个委员会。会期内，我参与起草、并由委员会提出了一项法案，禁止大商行为打击竞争者而在一地压价贱卖、在他处抬价出售。在我看来，这是不公道的商业行径，理应废除。法案在众议院获得通过，参议院却把它改写得以致最终夭折。我还支持一项赞成直选联邦参议员的决议，又支持另一项赋予妇女选举权的决议。这些主张未得党内保守一派的赞许，但我有青春与无知所赋予的全部自信去拥护它们；后来，我眼见它们尽数成为法律。
-
+议长把我分派到宪法修正与商务两个委员会。会期内，我参与起草、并由委员会提出了一项法案，禁止大商行为打击竞争者而在一地压价贱卖、在他处却维持较高售价。在我看来，这是不公道的商业行径，理应废除。法案在众议院获得通过，参议院却把它改写得以致最终夭折。我还支持一项赞成直选联邦参议员的决议，又支持另一项赋予妇女选举权的决议。这些主张未得党内保守一派的赞许，但我有青春与无知所赋予的全部自信去拥护它们；后来，我眼见它们尽数成为法律。
 
 ===Original===
 The next year I was reelected, but in running against a man who had a strong hold on some of the Republican Wards, my vote was cut down. Serving on the Judiciary Committee, which I wanted because I felt it would assist me in my profession, I became much interested in modifying the law so that an injunction could not be issued in a labor dispute to prevent one person seeking by argument to induce another to leave his employer. This bill failed. While I think it had merit, in later years I came to see that what was of real importance to the wage earners was not how they might conduct a quarrel with their employers, but how the business of the country might be so organized as to insure steady employment at a fair rate of pay. If that were done there would be no occasion for a quarrel, and if it were not done a quarrel would do no one any good.
@@ -237,12 +237,12 @@ It did not seem to me desirable to pursue a course of partisan opposition to the
 In the midst of the following summer the World War enveloped Europe. It had a distinctly sobering effect upon the whole people of our country. It was very apparent in Massachusetts, where they at once began to abandon their wanderings and seek their old landmarks for guidance. The division in our party was giving way to reunion. Confidence was returning.
 
 ===Chinese===
-参议院议长一职，尊严而有权柄。参议院各委员会概由他任命。当州长属于对立政党时——1914 年正是如此——主导立法的便是他。就职典礼上，他主持州议会两院联席会议，依照一套沿自殖民地时代的正式仪节，监誓州长与参事们就职；其仪式之隆重，远过首都华盛顿的总统宣誓就职。
+
+参议院议长一职，尊严而有权柄。参议院各委员会概由他任命。当州长属于对立政党时——1914 年正是如此——主导立法的便是他。就职典礼上，他主持州议会两院联席会议，依照一套沿自殖民地时代的正式仪节，监誓州长与州长委员会委员就职；其仪式之隆重，远过首都华盛顿的总统宣誓就职。
 
 在我看来，对州长一味走党派对抗的路子并不可取，我也没有那样做，而是与他合作，促成看似合乎公众利益的立法。1913 年秋关税税率下调，举国信心普遍低落，商业萧条，致使那年冬天不得不拨出大笔款项救济失业。但我看得出，民间的激进情绪正在稳步消退。
 
 次年盛夏，世界大战席卷欧洲。它使我国全体人民陡然清醒。这在马萨诸塞尤为明显：人们当即止住了游荡，重寻旧日的界标以为指引。我党的分裂正让位于重新团结。信心正在归来。
-
 
 ===Original===
 The Republican State Committee chose me to be chairman of the committee on resolutions at the state convention which met at Worcester, largely because of the impression made by my speech at the opening of the Senate. I drew a conservative platform, pitched in the same key, pointing out the great mass of legislation our party had placed on the statute books for the benefit of the wage earners and the welfare of the people, but declaring for the strict and unimpaired maintenance of our present social, economic and political institutions. While I did not deliver it well, in print it made an effective campaign document. After starting in the contest with little confidence, our strength increased, so that our candidate, Samuel W. McCall, received 198,627 votes and was defeated by only 11,815 plurality. All the rest of our state ticket was victorious. The political complexion of the Senate was completely changed. From a bare majority of twenty-one the Republican strength rose to thirty-three, and the opposition was reduced to seven Democrats.
@@ -309,7 +309,8 @@ It has become the custom in our country to expect all Chief Executives, from the
 It was during this period that I wrote nearly all of the speeches afterwards published in *Have Faith in Massachusetts*. They were short and mostly committed to memory for delivery. This forced me to be a constant student of public questions.
 
 ===Chinese===
-马萨诸塞的副州长一职与多数州不同。如前所述，他并不主持参议院。我们这个州的宪法比联邦宪法更古老，沿袭的是旧殖民地体制，多数州则仿行联邦体制。我依职分成为州长参事会的成员，并任财政和赦免两个委员会的主席。参事会每周只开会一天，我暗自庆幸，指望能重新腾出时间执业律师。但不久便见分晓：我必须时常外出，只得请拉尔夫·W·海门威（Ralph W. Hemenway）与我合伙。此后他把事务所经营得如此成功，以致那已是他的律师事务所，而非我的了。
+
+马萨诸塞的副州长一职与多数州不同。如前所述，他并不主持参议院。我们这个州的宪法比联邦宪法更古老，沿袭的是旧殖民地体制，多数州则仿行联邦体制。我依职分成为州长委员会的成员，并任财政和赦免两个委员会的主席。委员会每周只开会一天，我暗自庆幸，指望能重新腾出时间执业律师。但不久便见分晓：我必须时常外出，只得请拉尔夫·W·海门威（Ralph W. Hemenway）与我合伙。此后他把事务所经营得如此成功，以致那已是他的律师事务所，而非我的了。
 
 在我国，上自总统、下至各级行政首长，都得兼营一摊近乎娱乐承办处的活动，这已成惯例。无论多么琐屑的场合，主办者也要请他们光临致辞。麦考尔州长的做法似乎是来者不拒，届时能到的到场，其余的分派给属下。我便这样忙得不可开交。代表州长出席是一种荣誉，按我们的惯例也是职分的一部分。有些日子，我为此一连赶好几场集会，直到深夜，所以大部分时间只得住在波士顿。
 
@@ -452,12 +453,12 @@ Soon, Samuel Gompers began to telegraph me asking the removal of Mr. Curtis and 
 This issue I took to the people in my campaign for reelection as Governor. Though I was hampered by an attack of influenza and spoke but three or four times, I was able to make the issue plain even beyond the confines of Massachusetts. Many of the wage earners both organized and unorganized, who knew I had always treated them fairly, must have supported me, for I won by 125,101 votes. The people decided in favor of the integrity of their own government. President Wilson sent me a telegram of congratulations.
 
 ===Chinese===
+
 当传言四起，说为全波士顿供电的电厂也将罢工时，一艘军舰便驶抵电厂，舰上满载电气工人，随时准备翻越船舷登岸，维持电厂运转。一队队满载补给、枪械弹药的辎重车队从迪文斯营开来，全州卫队总动员。威尔逊总统发表声明，强烈谴责警察的叛离。志愿警察纷纷前来；民众认捐了 50 余万美元，以支付必要的开支——既照料卫队队员的家属，甚至也接济了一些离岗警察的家人。后来我帮这些人另谋生计，但拒绝再让他们当警察。群情激愤。支持的声援来自四面八方，反对的力量也十分活跃。
 
-不久，塞缪尔·冈珀斯开始连番致电我，要求撤换柯蒂斯先生、恢复工会警察的职务。这迫使我作答，答复中有一句话：“任何人，在任何时候、任何地方，都无权罢工以危害公共安全。”这句话引起了全国的注意。人们开始看清：倘若听任自愿结社把它们的意志凌驾于政府官员的权力之上，我们的政府便到头了。争点说到底只有一个——人民经由正式授权的机构制定的法律，究竟应当不应当至高无上。
+不久，塞缪尔·龚珀斯开始连番致电我，要求撤换柯蒂斯先生、恢复工会警察的职务。这迫使我作答，答复中有一句话：“任何人，在任何时候、任何地方，都无权罢工以危害公共安全。”这句话引起了全国的注意。人们开始看清：倘若听任自愿结社把它们的意志凌驾于政府官员的权力之上，我们的政府便到头了。争点说到底只有一个——人民经由正式授权的机构制定的法律，究竟应当不应当至高无上。
 
 州长连任竞选，我便把这个争点交给人民裁断。流感缠身使我只演说了三四次，但我把这个争点讲得明明白白，连马萨诸塞州境之外也听得见。许多工资劳动者——有组织的和无组织的——深知我一向待他们公道，想必投了我的票：我以 125,101 票获胜。人民作出了裁决：维护他们自己政府的廉正。威尔逊总统给我发来贺电。
-
 
 ===Original===
 I felt at the time that the speeches I made and the statements I issued had a clearness of thought and revealed a power I had not before been able to express, which confirmed my belief that, when a duty comes to us, with it a power comes to enable us to perform it. I was not thinking so much of the Governorship, which I already had, as of the grave danger to the country if the voters did not decide correctly. My faith that the people would respond to the truth was justified.

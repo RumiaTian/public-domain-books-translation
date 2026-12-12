@@ -5,11 +5,7 @@
 
 ===Chinese===
 
-​
-
 ### (Told the First Night) / （第一夜所讲）
-
-### (Told the First Night) / 
 ===Original===
 
 In the days of the ancients, when Mátsaki was the home of the children of men, there lived, in that town, which is called “Salt City,” because the Goddess of Salt made a white lake there in the days of the New, a beautiful maiden. She was passing beautiful, and the daughter of the priest-chief, who owned more buckskins and blankets than he could hang on his poles, and whose portholes were covered with turquoises and precious shells from the ocean﻿—so many were the sacrifices he made to the gods. His house was the largest in Mátsaki, and his ladder-poles were tall and decorated with slabs of carved wood﻿—which you know was a great thing, for our grandfathers cut with the *tímush* or flint knife, and even tilled their cornfields with wooden hoes sharpened with stone and weighted with granite. That’s the reason why all the young men in the towns round about were in love with the beautiful maiden of Salt City.
@@ -161,8 +157,7 @@ When the sun rose the maiden looked forth and saw that his task was already half
 ===Chinese===
 
 万籁俱寂后，年轻人爬上天口，在星光下祈求林地与水泽的诸神赐他双手以力气、赐他的祈祷之药以神效，求他们降临，以恩宠之光照拂他；又向夜风撒出大地种子之粉与世界之水——智者行路，从不忘以它们铺平人生的道途。然后他一觉睡到天国之天转黄、夜国之影转灰，便扛起锄头下玉米田去。他的活计不算重，因为前头的人已锄掉了大半。从他们停下的地方，他左右开弓、全力以赴地刨下去，直到硬土松软、泥土在他锄头前飞溅，像从意志最坚的囊鼠和别的掘地生灵的洞穴里喷出来一样。
-日头升起，少女往外一望，见他的活计已完成一半。可她还是等。太阳晒暖了天，年轻人干个不停，肉身的汗珠周身直冒；他把毯子、腰带、连护腿和鹿皮鞋都一件件甩掉了。然后他停下来四下望。田边长着高高的黄顶花丛。他跑进花丛，拿指根草的树皮把周身每一处都擦了——连头发、耳尖、鼻孔都擦了。他又埋头干起来，像方才不过是歇了口气似的，纳闷为什么蜉蝣蠓虫蚊子不像对别人那样来烦他。
-可姑娘还在拖延；末了她慢慢走到立着水瓮的那间屋子。
+日头升起，少女往外一望，见他的活计已完成一半。可她还是等。太阳晒暖了天，年轻人干个不停，肉身的汗珠周身直冒；他把毯子、腰带、连护腿和鹿皮鞋都一件件甩掉了。然后他停下来四下望。田边长着高高的黄顶花丛。他跑进花丛，拿指根草的树皮把周身每一处都擦了——连头发、耳尖、鼻孔都擦了。他又埋头干起来，像方才不过是歇了口气似的，纳闷为什么蜉蝣蠓虫蚊子不像对别人那样来烦他。可姑娘还在拖延；末了她慢慢走到立着水瓮的那间屋子。
 “我还抱着指望，甚至把这事放在心上，这真荒唐，”她想，“可要是当真有个年轻人爱我到这般地步——经得起这样一场试炼还把脸朝着前方——那可真是了不得。”话虽如此，她还是掀开盖子，吩咐她那些怪孩子：对他一点也别比对其余几位客气。
 
 ===Original===
@@ -284,7 +279,7 @@ Then the young man ceased bemoaning his beautiful bride. He looked at her sadly,
 可他到早晨才走，天一黑，又回到坟边。
 那夜光亮起时，少女比先前更美，从坟床里出来，坐在恋人身边。她又劝他回父辈家去；见他不肯，她便说：“你还是回去的好，因为我要走一程远路。风有多轻，我的脚就有多轻；白日有多长，你也见不着我的形影。你不知道魂灵只有在黑暗里才看得见吗？因为，唉！啊，我的恋人，我的丈夫认不出我，错当了别人；他不爱我，所以杀了我；我指望过他的爱，可他不爱我，所以杀了我！”
 于是年轻人不再哀叹他的新娘。他悲伤地望着她，说：“我当真爱你，我美丽的妻子！我当真爱你，你到哪里，就让我跟你到哪里！路多长我不管，路多难我也不管。只要能见着你——哪怕只在夜里——我就欢喜，就不再哀叹。那正是因为我爱你、想救你；可是唉，我美丽的妻子！我不认得你，所以害死了你！”
-“唉！啊，我的恋人；还有啊，”
+“唉！啊，我的恋人；还有啊，
 
 ===Original===
 

@@ -9,7 +9,8 @@ To alter the scheme of a weekly from cover to cover is not a task that is comple
 “Comrade Jackson,” he said to Mike, as they set forth one evening in search of their new flat, “I fancy I have found my *métier*. Commerce, many considered, was the line I should take; and doubtless, had I stuck to that walk in life, I should soon have become a financial magnate. But something seemed to whisper to me, even in the midst of my triumphs in the New Asiatic Bank, that there were other fields. For the moment it seems to me that I have found the job for which nature specially designed me. At last I have Scope. And without Scope, where are we? Wedged tightly in among the ribstons. There are some very fine passages in that editorial. The last paragraph, beginning ‘*Cosy Moments* cannot be muzzled,’ in particular. I like it. It strikes the right note. It should stir the blood of a free and independent people till they sit in platoons on the doorstep of our office, waiting for the next number to appear.”
 
 ===Chinese===
-「杰克逊同志，」一天傍晚，他们出门去寻新公寓时，他对迈克说，「我觉得我找到了自己的天职（métier）。从前许多人认为我该走商业这条路；毫无疑问，倘若我当初坚守那一行，如今早成了金融巨子。可是似乎总有个声音对我低语——甚至当我在新亚银行（New Asiatic Bank）凯歌频传的时候——说世上还有别的天地。眼下这一刻，我觉得自己终于找到了造化专为我设计的差事。我终于有了用武之地（Scope）。人若没有用武之地，算什么呢？不过是被紧紧夹在里斯本苹果堆里罢了。那篇社论里有几段相当精彩的文字。尤其是不以「《舒适时光》是堵不住嘴的」开头的那最后一段。我很喜欢。它定准了调子。它应当能搅动一个自由而不受羁縻的民族的热血，直到他们成连成排地坐到我们编辑部门口的台阶上，坐等下一期出炉。」
+
+「杰克逊同志，」一天傍晚，他们出门去寻新公寓时，他对迈克说，「我觉得我找到了自己的天职（métier）。从前许多人认为我该走商业这条路；毫无疑问，倘若我当初坚守那一行，如今早成了金融巨子。可是似乎总有个声音对我低语——甚至当我在新亚银行（New Asiatic Bank）凯歌频传的时候——说世上还有别的天地。眼下这一刻，我觉得自己终于找到了造化专为我设计的差事。我终于有了用武之地（Scope）。人若没有用武之地，算什么呢？不过是被紧紧夹在雷布斯通苹果堆里罢了。那篇社论里有几段相当精彩的文字。尤其是以『《舒适时光》是堵不住嘴的』开头的那最后一段。我很喜欢。它定准了调子。它应当能搅动一个自由而不受羁縻的民族的热血，直到他们成连成排地坐到我们编辑部门口的台阶上，坐等下一期出炉。」
 
 ===Original===
 “How about that next number?” asked Mike. “Are you and Windsor going to fill the whole paper yourselves?”

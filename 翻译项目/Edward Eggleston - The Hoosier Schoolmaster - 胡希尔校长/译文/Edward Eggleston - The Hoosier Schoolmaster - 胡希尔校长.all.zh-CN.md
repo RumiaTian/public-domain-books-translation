@@ -50,11 +50,11 @@ He had walked right to where Jack Means was at work shaving shingles in his own 
 The disheartening words of the old man, the immense muscles of the young man who was to be his rebellious pupil, the jaws of the ugly bulldog, and the heartless giggle of the girl, gave Ralph a delightful sense of having precipitated himself into a den of wild beasts. Faint with weariness and discouragement, and shivering with fear, he sat down on a wheelbarrow.
 
 ===Chinese===
-「想当教书先生，是吧？就凭你？嘿，俺倒要问问，*你*能在弗拉特克里克学区干出个啥名堂？前头那两个，都叫小子们撵跑了，再前头那个，挨了顿火烧火燎的狠揍。夏天学堂你兴许教得了，来的光是小娃娃。可俺寻思，要在弗拉特克里克当冬天学堂的老师，得是个响当当的*男子汉*。不等过圣诞，他们就得揪着你脖领子脚脖子，把你倒提着扔出门去，小子。」
+「想当教书先生，是吧？就凭你？嘿，俺倒要问问，*你*能在弗拉特溪学区干出个啥名堂？前头那两个，都叫小子们撵跑了，再前头那个，挨了顿火烧火燎的狠揍。夏天学堂你兴许教得了，来的光是小娃娃。可俺寻思，要在弗拉特溪当冬天学堂的老师，得是个响当当的*男子汉*。不等过圣诞，他们就得揪着你脖领子脚脖子，把你倒提着扔出门去，小子。」
 
-年轻人是走了十英里路来谋这个学区的教职的，一路走一路在心里把满肚子的学问过了一遍又一遍，直打哆嗦，生怕委员会查出他懂得不够。这厢一见面，「老杰克·明斯」——他撞见的第一位学董——就迎头来了这么一句欢迎辞，叫他好不措手不及。这番不祥之言留下的印象，又叫杰克·明斯家两个儿子的目光加重了几分。大的那个，从他那一副虎背熊腰的高处睨着他，带着大狗抖小狗之前惯有的那副和善眼色。拉尔夫·哈茨克从没想过，自己有朝一日要拿筋肉当尺子量。要把学问硬打进一群年少野人的脑袋里、还由不得他们——这个念头，叫他的一腔热望凉了半截。
+年轻人是走了十英里路来谋这个学区的教职的，一路走一路在心里把满肚子的学问过了一遍又一遍，直打哆嗦，生怕委员会查出他懂得不够。这厢一见面，「老杰克·米恩斯」——他撞见的第一位学董——就迎头来了这么一句欢迎辞，叫他好不措手不及。这番不祥之言留下的印象，又叫杰克·米恩斯家两个儿子的目光加重了几分。大的那个，从他那一副虎背熊腰的高处睨着他，带着大狗抖小狗之前惯有的那副和善眼色。拉尔夫·哈茨克从没想过，自己有朝一日要拿筋肉当尺子量。要把学问硬打进一群年少野人的脑袋里、还由不得他们——这个念头，叫他的一腔热望凉了半截。
 
-他是一路直走到杰克·明斯干活的跟前 的——明斯正在自家前院刮木瓦。明斯先生发表我们上文记下的那篇演说、又拿吐痰当标点的当儿，一条虎斑大斗牛犬一直在嗅拉尔夫的脚后跟；门口还站着一个穿新麻毛混纺裙子的姑娘，一想到眼看要瞧见一位新老师葬身恶犬之口的美妙前景，险些把脑袋笑掉下来。
+他是一路直走到杰克·米恩斯干活的跟前的——米恩斯正在自家前院刮木瓦。米恩斯先生发表我们上文记下的那篇演说、又拿吐痰当标点的当儿，一条虎斑大斗牛犬一直在嗅拉尔夫的脚后跟；门口还站着一个穿新麻毛混纺裙子的姑娘，一想到眼看要瞧见一位新老师葬身恶犬之口的美妙前景，险些把脑袋笑掉下来。
 
 老人那番泄气话，那个日后要当他顽劣学生的小伙子的一身蛮肉，那条丑斗牛犬的上下牙，加上姑娘没心没肺的嗤笑，给了拉尔夫一种妙不可言的感觉：自己一头扎进了兽笼。他又累又丧，头昏眼花，又怕得发抖，便在一只独轮车上坐了下来。
 
@@ -66,7 +66,7 @@ The disheartening words of the old man, the immense muscles of the young man who
 ===Chinese===
 「你，布尔！」老头子对狗喝道——那狗拿这位初出茅庐的教书匠当一顿饭的心思，越来越露骨了——「你，布尔！滚出去1，你个小崽子！」狗悻悻地走开了，可临走还丢给拉尔夫一眼，满眼都是「等俺逮着好机会，有你好瞧」的许诺。拉尔夫直巴望自己还待在他来的刘易斯堡村子里。
 
-「你瞧，」明斯先生接着说，若有所思地吐了一口，「你瞧，俺们这地界的人，没一个是你那路软骨头。要镇住这个学区，得是个*男子汉*。话又说回来，你要是信得过你那张皮，敢进弗拉特克里克的校舍，俺也没啥不乐意的。可你要是挨了揍，别来寻俺们。弗拉特克里克可不出保险费，这个你放心！还有别的学董没？呃，有。可俺缴的税最多，旁人就都由着俺当家。你礼拜一直接开工就得。旁人一个来应这差事的都没有。你瞧，应这个学堂的差，得有点胆水。上回那位老师，乌眼青挂了一个月。不过，俺方才说了，你只管挽起袖子蹚进来。俺瞅你兴许有点血性，对付小子们，这个可比筋骨值钱得多啦。进来吧，上俺家过个礼拜天。你往后得轮流在各家搭伙，俺瞅你就打俺家起头。」
+「你瞧，」米恩斯先生接着说，若有所思地吐了一口，「你瞧，俺们这地界的人，没一个是你那路软骨头。要镇住这个学区，得是个*男子汉*。话又说回来，你要是信得过你那张皮，敢进弗拉特溪的校舍，俺也没啥不乐意的。可你要是挨了揍，别来寻俺们。弗拉特溪可不出保险费，这个你放心！还有别的学董没？呃，有。可俺缴的税最多，旁人就都由着俺当家。你礼拜一直接开工就得。旁人一个来应这差事的都没有。你瞧，应这个学堂的差，得有点胆水。上回那位老师，乌眼青挂了一个月。不过，俺方才说了，你只管挽起袖子蹚进来。俺瞅你兴许有点血性，对付小子们，这个可比筋骨值钱得多啦。进来吧，上俺家过个礼拜天。你往后得轮流在各家搭伙，俺瞅你就打俺家起头。」
 
 ===Original===
 Ralph did not go in, but sat out on the wheelbarrow, watching the old man shave shingles, while the boys split the blocks and chopped wood. Bull smelled of the newcomer again in an ugly way, and got a good kick from the older son for his pains. But out of one of his red eyes the dog warned the young schoolmaster that *he* should yet suffer for all kicks received on his account.
@@ -80,9 +80,9 @@ After supper, the boys began to get ready for something. Bull stuck up his ears 
 ===Chinese===
 拉尔夫没有进去，只在外头独轮车上坐着，看老头子刮木瓦，看两个小子劈木墩、砍柴。布尔又恶狠狠地过来嗅这位新客，为此挨了大小子结结实实一脚，算白辛苦。可它从一只红眼睛里警告这位年轻教师：为它挨的这些脚，往后都记在*他*的账上，一笔一笔要还。
 
-「布尔一旦咬住了，老天爷和大地7也掰不开它的嘴。」大小子对拉尔夫说，算是安慰。
+「布尔一旦咬住了，老天爷和大地也掰不开它的嘴。」大小子对拉尔夫说，算是安慰。
 
-拉尔夫这「轮流搭伙」的头一站落在明斯先生家，倒是件好事。拉尔夫觉得，弗拉特克里克正是他缺的那一课。他过的向来是书本子里的日子；可这儿摆着的是一门驭人的功课——谁能驾驭胡普尔县冬天学堂里那帮没笼头的壮小子，谁就等于修完了天底下最难功课的一大半。何况在拉尔夫那时候，世道比现在还要糟些。明斯先生家的大小子，大家叫他巴德·明斯。他真名叫什么，拉尔夫打听不出来，因为这一带许多人家，大儿子的诨名「巴德」，还有大闺女生来就该的诨名「妹子」，把正经的教名埋得严严实实。拉尔夫看准了他的头一个战略要点：拿下巴德·明斯。
+拉尔夫这「轮流搭伙」的头一站落在米恩斯先生家，倒是件好事。拉尔夫觉得，弗拉特溪正是他缺的那一课。他过的向来是书本子里的日子；可这儿摆着的是一门驭人的功课——谁能驾驭胡波尔县冬天学堂里那帮没笼头的壮小子，谁就等于修完了天底下最难功课的一大半。何况在拉尔夫那时候，世道比现在还要糟些。米恩斯先生家的大小子，大家叫他巴德·米恩斯。他真名叫什么，拉尔夫打听不出来，因为这一带许多人家，大儿子的诨名「巴德」，还有大闺女生来就该的诨名「妹子」，把正经的教名埋得严严实实。拉尔夫看准了他的头一个战略要点：拿下巴德·米恩斯。
 
 吃过晚饭，两个小子开始张罗起什么来。布尔庄重地竖起了耳朵，三四个围着它转的黄毛野狗，欢天喜地、南腔北调地吠成一片。
 
@@ -100,13 +100,13 @@ After supper, the boys began to get ready for something. Bull stuck up his ears 
 “Why, yes,” said Ralph, “there’s nothing I should like better, if I could only be sure Bull wouldn’t mistake me for the coon.”
 
 ===Chinese===
-「比尔，」巴德·明斯对弟弟说，「去问问老师想不想打浣熊。俺想煞煞那神气家伙的威风。」
+「比尔，」巴德·米恩斯对弟弟说，「去问问老师想不想打浣熊。俺想煞煞那神气家伙的威风。」
 
 「就这么着。2」比尔应道。
 
 「你不敢。3」巴德说。
 
-「这种激将，俺不吃。4」比尔答道，说着走向院门。拉尔夫正站在门边，看星星一颗一颗出来，一半巴望着这辈子没见过什么弗拉特克里克。
+「这种激将，俺不吃。4」比尔答道，说着走向院门。拉尔夫正站在门边，看星星一颗一颗出来，一半巴望着这辈子没见过什么弗拉特溪。
 
 「俺说，先生，」比尔开了腔，「先生，有个浣熊，这些天老来吃俺们的鸡，俺们打算去逮5那家伙。你不想一块儿去打趟浣熊啥的，是不是？」
 
@@ -122,7 +122,7 @@ But as they walked home, Bud carrying the raccoon by the tail, Ralph felt that h
 But Bud deigned no reply. Perhaps because he knew that Ralph heard the conversation through the thin partition.
 
 ===Chinese===
-于是，出于方略，拉尔夫拖着他那两条累腿，翻山上沟，跟在巴德、比尔、布尔和浣熊后头，跑了八九到十英里。可浣熊6上了树。孩子们吵起架来，争的是带斧子该算谁的差、树砍不倒又怪谁。要说拉尔夫的筋肉天生顶得了什么用，那便是爬树。他请巴德托了他一把，不多时就够到了浣熊蹲的那根枝子上头的一根。拉尔夫不晓得浣熊是多大一号难缠的主顾，于是得了个比他实有更大的胆名。他冒着两条腿喂浣熊牙的危险，终于把那可怜东西抖了下去，正落在狂吠的狗群和嚎叫的孩子中间。拉尔夫忍不住心疼那被围猎的畜生：它把命卖得顶贵，给狗留了好些抓痕和咬口。他觉得自己就像那只浣熊，一个趔趄栽进了一群狗中间——那群狗巴望着把*他的*性命磨掉，正如布尔和它那一伙，眼下正在结果那只可怜的浣熊。等布尔终于咬住浣熊、送它归了西，拉尔夫不能不佩服它那副干脆利落，心里想起巴德的考语：「布尔一旦咬住了，老天爷和大地7也掰不开它的嘴。」
+于是，出于方略，拉尔夫拖着他那两条累腿，翻山上沟，跟在巴德、比尔、布尔和浣熊后头，跑了八九到十英里。可浣熊6上了树。孩子们吵起架来，争的是带斧子该算谁的差、树砍不倒又怪谁。要说拉尔夫的筋肉天生顶得了什么用，那便是爬树。他请巴德托了他一把，不多时就够到了浣熊蹲的那根枝子上头的一根。拉尔夫不晓得浣熊是多大一号难缠的主顾，于是得了个比他实有更大的胆名。他冒着两条腿喂浣熊牙的危险，终于把那可怜东西抖了下去，正落在狂吠的狗群和嚎叫的孩子中间。拉尔夫忍不住心疼那被围猎的畜生：它把命卖得顶贵，给狗留了好些抓痕和咬口。他觉得自己就像那只浣熊，一个趔趄栽进了一群狗中间——那群狗巴望着把*他的*性命磨掉，正如布尔和它那一伙，眼下正在结果那只可怜的浣熊。等布尔终于咬住浣熊、送它归了西，拉尔夫不能不佩服它那副干脆利落，心里想起巴德的考语：「布尔一旦咬住了，老天爷和大地也掰不开它的嘴。」
 
 回家路上，巴德倒提着浣熊尾巴，拉尔夫觉得这一趟打猎没有白去。他恍惚觉得，连那条红眼睛的布尔——它贴着他的脚后跟走，走得人心里发毛——自打他爬了那棵树，也多敬了他三分。
 
@@ -140,13 +140,13 @@ Ralph had caught his fish. The hungry minds of these backwoods people were refre
 What Ralph wanted was to make a friend of Bud. It’s a nice thing to have the seventy-four-gun ship on your own side, and the more Hartsook admired the knotted muscles of Bud Means the more he desired to attach him to himself. So, whenever he struck out a peculiarly brilliant passage, he anxiously watched Bud’s eye. But the young Philistine kept his own counsel. He listened, but said nothing, and the eyes under his shaggy brows gave no sign. Ralph could not tell whether those eyes were deep and inscrutable or only stolid. Perhaps a little of both. When Monday morning came, Ralph was nervous. He walked to school with Bud.
 
 ===Chinese===
-拉尔夫一觉醒来，见下着雨，喜出望外。他本就不想在礼拜天打猎钓鱼，这场稳稳当当的雨，正好成全他同巴德交朋友。他怎么起的头，我不知道，反正早饭后他就开讲起来。他把读过的书翻了个底朝天，一个故事接一个故事地讲。「明斯老头子」、「明斯*老*太太」、巴德·明斯、比尔·明斯、「妹子」明斯，全都瞪圆了大眼睛听：听辛巴达的奇遇，听海上老人的故事，听鲁滨逊·克鲁索，听格列佛船长在小人国的经历，听明希豪森男爵的壮举。
+拉尔夫一觉醒来，见下着雨，喜出望外。他本就不想在礼拜天打猎钓鱼，这场稳稳当当的雨，正好成全他同巴德交朋友。他怎么起的头，我不知道，反正早饭后他就开讲起来。他把读过的书翻了个底朝天，一个故事接一个故事地讲。「米恩斯老头子」、「米恩斯*老*太太」、巴德·米恩斯、比尔·米恩斯、「妹子」米恩斯，全都瞪圆了大眼睛听：听辛巴达的奇遇，听海上老人的故事，听鲁滨逊·克鲁索，听格列佛船长在小人国的经历，听明希豪森男爵的壮举。
 
-拉尔夫钓着他的鱼了。这些林莽人家饥渴的心智，被故事灌进想象里的一股新鲜活水，浇了个透。要知道明斯家的藏书统共一本，还是那本翻烂了的《赖利船长航海记》，新鲜劲儿早没了。
+拉尔夫钓着他的鱼了。这些林莽人家饥渴的心智，被故事灌进想象里的一股新鲜活水，浇了个透。要知道米恩斯家的藏书统共一本，还是那本翻烂了的《赖利船长航海记》，新鲜劲儿早没了。
 
 「叫俺天打雷劈8，」比尔加重了语气说，「俺这辈子看马戏看过的顶好的日子，也比不上听老师讲这些个牛皮故事过瘾！」比尔能捧出的最高的好话，也就到这一句了。
 
-拉尔夫要的，是同巴德交成朋友。七十四炮的大战船肯站在你这一边，总是件美事；哈茨克越看巴德·明斯那一疙瘩一疙瘩的筋肉入眼，越想把他拢到自己身边来。于是每逢讲到一段格外出彩的地方，他就眼巴巴地瞟巴德的眼色。可这位年轻的非利士人不露一点口风。他听，可不说，乱眉毛底下那双眼睛不透一丝消息。拉尔夫说不清那双眼是深沉莫测呢，还是不过木然。兴许两样都占一点。礼拜一早晨到了，拉尔夫心头发慌。他同巴德一道走路上学。
+拉尔夫要的，是同巴德交成朋友。七十四炮的大战船肯站在你这一边，总是件美事；哈茨克越看巴德·米恩斯那一疙瘩一疙瘩的筋肉入眼，越想把他拢到自己身边来。于是每逢讲到一段格外出彩的地方，他就眼巴巴地瞟巴德的眼色。可这位年轻的非利士人不露一点口风。他听，可不说，乱眉毛底下那双眼睛不透一丝消息。拉尔夫说不清那双眼是深沉莫测呢，还是不过木然。兴许两样都占一点。礼拜一早晨到了，拉尔夫心头发慌。他同巴德一道走路上学。
 
 ===Original===
 “I guess you’re a little skeered by what the old man said, a’n’t you?”
@@ -164,7 +164,7 @@ Ralph was about to deny it, but on reflection concluded that it was best to spea
 ===Chinese===
 「俺瞅，老头子那些话把你吓着了点，是不是？」
 
-拉尔夫正要否认，转念一想，觉得还是照实说的好。他说，明斯先生对这学堂的那番描画，叫他心里有点发蔫。
+拉尔夫正要否认，转念一想，觉得还是照实说的好。他说，米恩斯先生对这学堂的那番描画，叫他心里有点发蔫。
 
 「那些愣小子你咋办？你可不是他们的对手。」拉尔夫觉出巴德那双眼不但在量他的筋骨，还在端详他的脸色。他只答道：
 
@@ -190,11 +190,11 @@ And again the eyes of Bud Means looked out sharply from his shadowing brows to s
 ===Chinese===
 「嘿，俺就是里头顶坏的那号。上回那个老师，就是俺亲手揍的。」
 
-巴德·明斯那双眼又从浓眉毛底下尖锐地探出来，看这句话在这位瘦削的年轻人身上起了什么作用。
+巴德·米恩斯那双眼又从浓眉毛底下尖锐地探出来，看这句话在这位瘦削的年轻人身上起了什么作用。
 
 「可你不会揍我。」拉尔夫说。
 
-「啐！俺寻思俺单用左手，半点力气不费，就能把你揍个半死。」小明斯说，带着威吓的冷笑。
+「啐！俺寻思俺单用左手，半点力气不费，就能把你揍个半死。」小米恩斯说，带着威吓的冷笑。
 
 「这个，我跟你一样明白。」
 
@@ -248,7 +248,7 @@ In the morning Ralph got out of bed slowly. He put his clothes on slowly. He pul
 
 拉尔夫环视学生们的脸——小脸蛋满是调皮和好奇，大脸盘子挂满一种离轻蔑顶多隔着个隔山二表哥的表情——年轻的哈茨克望进这一张张脸，心里怦怦直跳，害起怯场来。天底下最难面对的看客，莫过于一屋子学童，多少人吃了亏才明白这一点。兴许是因为，你一举一动、一言一语，只要可笑，任什么礼法拘束也按不住他们的哄笑。
 
-哈茨克头一天过得仓皇而不如意。他不在状态，因而不但做不了自己的主，更做不了任何人的主。到了傍晚，全校都露出犯上的苗头。可怜的拉尔夫心里发苦。他觉得，自己同巴德之间那点同盟的影子，就算有过，如今也全「黄」了。在哈茨克看来，连布尔都对这位老师失了敬意。那晚年轻人半宿没合眼。后来，安慰终于来了。浣熊之死的回忆，像幻象一样闪过他眼前。他想起布尔那一口——不出声、却干净彻底的一口。他想起巴德的那纸鉴定：「布尔一旦咬住了，老天爷和大地也掰不开它的嘴。」他想，弗拉特克里克缺的，是一条斗牛犬。他就来做这条斗牛犬：不出声，可打不垮。他要咬得那样牢，任什么都别想掰开。想着想着，他睡着了。
+哈茨克头一天过得仓皇而不如意。他不在状态，因而不但做不了自己的主，更做不了任何人的主。到了傍晚，全校都露出犯上的苗头。可怜的拉尔夫心里发苦。他觉得，自己同巴德之间那点同盟的影子，就算有过，如今也全「黄」了。在哈茨克看来，连布尔都对这位老师失了敬意。那晚年轻人半宿没合眼。后来，安慰终于来了。浣熊之死的回忆，像幻象一样闪过他眼前。他想起布尔那一口——不出声、却干净彻底的一口。他想起巴德的那纸鉴定：「布尔一旦咬住了，老天爷和大地也掰不开它的嘴。」他想，弗拉特溪缺的，是一条斗牛犬。他就来做这条斗牛犬：不出声，可打不垮。他要咬得那样牢，任什么都别想掰开。想着想着，他睡着了。
 
 早晨，拉尔夫慢吞吞地下了床，慢吞吞地穿衣裳，憋着一股斗牛犬的劲头蹬上靴子。他试着照布尔的样子动作——要是布尔是个人，想必就是这么动的。他不慌不忙地吃饭，直直地看着每个人的眼睛，那副做派引得巴德好奇地打量他。他发觉自己不住地拿自己同布尔比，还发觉布尔对他有一股说不出的魔力。别人先走了，他独自一人上学去。他走进教室，端着一副冷静而执拗的做派。他从孩子们的眼里看出，有一场淘气正在酝酿。他不敢往椅子上坐，怕椅子上有图钉。人人一脸庄重。拉尔夫掀开讲桌的盖子。「汪汪！汪汪！」是一只被囚的小狗崽的嗓音，全校先嗤嗤，后哄堂。随后，一切归于安静。
 
@@ -264,15 +264,15 @@ There was a long, derisive laugh. The wit was indifferent, but by one stroke Ral
 “William Means, will you be so good as to put this dog out of doors?”
 
 ===Chinese===
-学生们等着老师大发雷霆。因为他们早把全世界看成两等人：老师算一等人，代表官家的威权；学生算另一等，处于常年造反的状态。捉弄老师，是有血性的凭证；「揍」了老师，就是弗拉特克里克学区戴冠的英雄。这样的英雄，就是巴德·明斯；筋骨差些的比尔，则看准了机会，要在一位瘦条老师身上显一显身手。讲桌里那只小狗崽，就是这么来的。
+学生们等着老师大发雷霆。因为他们早把全世界看成两等人：老师算一等人，代表官家的威权；学生算另一等，处于常年造反的状态。捉弄老师，是有血性的凭证；「揍」了老师，就是弗拉特溪学区戴冠的英雄。这样的英雄，就是巴德·米恩斯；筋骨差些的比尔，则看准了机会，要在一位瘦条老师身上显一显身手。讲桌里那只小狗崽，就是这么来的。
 
 一看见小狗崽，拉尔夫·哈茨克脸涨红了。可他一路给自己端着的那副冷静、压抑的斗牛犬心绪救了他。他把狗抱进怀里，抚它，一直抚到笑声平息。然后，他拿出一副郑重其事的腔调，开了口：
 
-「我很难过，」他拿一双又稳又硬的眼睛扫视全屋——人人都觉出一场冲突要来了——「我很难过，这学堂里竟有学生能这么下作」——这个词咬得极重，大男孩们个个拿准，这一架跟比尔·明斯是打定了，兴许还得搭上巴德——「能这么*下作*——以至于——把自己的*亲弟弟*关在这么个地方！」
+「我很难过，」他拿一双又稳又硬的眼睛扫视全屋——人人都觉出一场冲突要来了——「我很难过，这学堂里竟有学生能这么下作」——这个词咬得极重，大男孩们个个拿准，这一架跟比尔·米恩斯是打定了，兴许还得搭上巴德——「能这么*下作*——以至于——把自己的*亲弟弟*关在这么个地方！」
 
 起了一长串哄笑。这俏皮话本不高明，可就这一手，拉尔夫把全校拉到了自己这边。从孩子们彼此使的眼色里，哈茨克认出了这场玩笑的主犯，便拿眼里那副又硬又拗的神情——正是布尔看小狗崽的那种神情——嘴里却用十二分的和气，说道：
 
-「威廉·明斯，劳你的驾，把这条狗放到门外去，好不好？」
+「威廉·米恩斯，劳你的驾，把这条狗放到门外去，好不好？」
 
 ## II A Spell Coming / 二 一场风波将起
 
@@ -284,7 +284,7 @@ And all that day and the next, the bulldog in the master’s eye was a terror to
 Did he inflict corporal punishment? inquired some philanthropic friend. Would you inflict corporal punishment if you were tiger-trainer in Van Amburgh’s happy family? But poor Ralph could never satisfy his constituency in this regard.
 
 ===Chinese===
-有那么一瞬全场死寂；可拉尔夫眼里的磁力，叫比尔·明斯招架不住。请求那么客气，老师的神情那么无辜，却又那么坚决。比尔后来常常纳闷，自己怎么没当场「干一架」，反倒听了话。反正不知怎么的，他把狗弄出去了。他一半是猝不及防，一半是被哄住了，一半是被镇住了，做的偏偏是他原本不打算做的事。接下来那个礼拜，比尔为「狗崽子明斯」这个外号，跟六个男孩子打了架。比尔说，早知如此，不如当场就把老师狠揍一顿——那样六场架能省下五场。
+有那么一瞬全场死寂；可拉尔夫眼里的磁力，叫比尔·米恩斯招架不住。请求那么客气，老师的神情那么无辜，却又那么坚决。比尔后来常常纳闷，自己怎么没当场「干一架」，反倒听了话。反正不知怎么的，他把狗弄出去了。他一半是猝不及防，一半是被哄住了，一半是被镇住了，做的偏偏是他原本不打算做的事。接下来那个礼拜，比尔为「狗崽子米恩斯」这个外号，跟六个男孩子打了架。比尔说，早知如此，不如当场就把老师狠揍一顿——那样六场架能省下五场。
 
 那一整天加第二天，老师眼里那条斗牛犬，一直叫存心捣蛋的胆战心惊。第二天放学的时候，有人听见巴德发表他的高见：「老师真交起手来怕是不咋的，可他肚里的雷火多着咧。」
 
@@ -296,7 +296,7 @@ Did he inflict corporal punishment? inquired some philanthropic friend. Would yo
 And Mr. Jones, like some wiser people, was the more pleased with his formula that it had an alliterative sound. Nevertheless, Ralph was master from this time until the spelling-school came. If only it had not been for that spelling-school! Many and many a time after the night of the fatal spelling-school Ralph used to say, “If only it had not been for that spelling-school!”
 
 ===Chinese===
-「瞅他不中。」皮特·琼斯先生对明斯先生这么评论。「揍得不够。不打不成器，俺说的。反正俺家那几个，不打不成器。俺跟老师就交代一句：下手要狠。下手狠狠的。不碍事。挨揍跟开窍是一路货。不挨揍，不开窍，俺说的。挨揍开窍，挨揍开窍，老规矩顶用。」
+「瞅他不中。」皮特·琼斯先生对米恩斯先生这么评论。「揍得不够。不打不成器，俺说的。反正俺家那几个，不打不成器。俺跟老师就交代一句：下手要狠。下手狠狠的。不碍事。挨揍跟开窍是一路货。不挨揍，不开窍，俺说的。挨揍开窍，挨揍开窍，老规矩顶用。」
 
 琼斯先生跟某些更有学问的人一样，正因为这口诀念着押韵合辙，越发自鸣得意。尽管如此，从这时起直到拼字学校那晚来临之前，拉尔夫稳稳当当是这学校的主人。要不是那场拼字学校就好了！在那要命的拼字学校之夜以后，拉尔夫不知多少回念叨：「要不是那场拼字学校就好了！」
 
@@ -306,11 +306,11 @@ There had to be a spelling-school. Not only for the sake of my story, which woul
 So the fatal spelling-school had to be appointed for the Wednesday of the second week of the session, just when Ralph felt himself master of the situation. Not that he was without his annoyances. One of Ralph’s troubles in the week before the spelling-school was that he was loved. The other that he was hated. And while the time between the appointing of the spelling tournament and the actual occurrence of that remarkable event is engaged in elapsing, let me narrate two incidents that made it for Ralph a trying time.
 
 ===Chinese===
-这场拼字学校是免不了的。不光是为了我这故事——没有这场拼字学校，故事就不值一讲——更因为弗拉特克里克学区非有拼字学校不可。这是胡普尔县所知道的唯一公共文学活动，讲演厅的讲座啦、辩论会啦，一概由它兼任。明斯家那位「妹子」——如今她愿意人家叫她米兰迪·明斯了——对此表态最是斩钉截铁。她说她「寻思」这学区的乡亲们断断少它不得。不过她指的多半是它的交际好处，而非益智好处。因为开天辟地以来所有拼字学校加在一起，也没能叫她站到班级末尾以外的任何位置。边远林区的学校里，有一门功课是勤勤恳恳教的。公众的心思似乎被英文拼写的难处镇住了，人人都庄严地相信：人生在世，头等大事就是学会拼字。希腊人的名言若按林区的说法，就得改成「认识《韦伯斯特基础拼写课本》乃是上天所赐」——只可惜希腊人的名气没传到那么远，委屈了他们。学生不认得课文中任何一个词的意思，是常有的事。这毫无关系。你要知道一个词的意思干什么？词造出来就是给人拼的，人被造出来，多半也就是为了拼它们。所以，非得叫一个学生把拼写课本过足五遍，才许他开始读书，或者当真去做别的什么事，这是必要的。所以，每天上午、下午放学之前的那些长长的拼字班是必要的——站上班级的头名，是每个学童珍藏于心的宏愿。所以，每个星期五把整个下午都拿来搞一场「拼字比赛」，也是必要的。事实上，拼写就是胡普尔县的「国民运动」。棒球和槌球比赛在这里闻所未闻，跟奥林匹亚战车赛一样稀罕。拼字和剥玉米9是仅有的两项公开竞技。
+这场拼字学校是免不了的。不光是为了我这故事——没有这场拼字学校，故事就不值一讲——更因为弗拉特溪学区非有拼字学校不可。这是胡波尔县所知道的唯一公共文学活动，讲演厅的讲座啦、辩论会啦，一概由它兼任。米恩斯家那位「妹子」——如今她愿意人家叫她米兰迪·米恩斯了——对此表态最是斩钉截铁。她说她「寻思」这学区的乡亲们断断少它不得。不过她指的多半是它的交际好处，而非益智好处。因为开天辟地以来所有拼字学校加在一起，也没能叫她站到班级末尾以外的任何位置。边远林区的学校里，有一门功课是勤勤恳恳教的。公众的心思似乎被英文拼写的难处镇住了，人人都庄严地相信：人生在世，头等大事就是学会拼字。希腊人的名言若按林区的说法，就得改成「认识《韦伯斯特基础拼写课本》乃是上天所赐」——只可惜希腊人的名气没传到那么远，委屈了他们。学生不认得课文中任何一个词的意思，是常有的事。这毫无关系。你要知道一个词的意思干什么？词造出来就是给人拼的，人被造出来，多半也就是为了拼它们。所以，非得叫一个学生把拼写课本过足五遍，才许他开始读书，或者当真去做别的什么事，这是必要的。所以，每天上午、下午放学之前的那些长长的拼字班是必要的——站上班级的头名，是每个学童珍藏于心的宏愿。所以，每个星期五把整个下午都拿来搞一场「拼字比赛」，也是必要的。事实上，拼写就是胡波尔县的「国民运动」。棒球和槌球比赛在这里闻所未闻，跟奥林匹亚战车赛一样稀罕。拼字和剥玉米9是仅有的两项公开竞技。
 
 于是，这场要命的拼字学校就定在开学第二周的星期三，正是拉尔夫自觉大局在握的时候。倒不是说他没有烦心事。拼字学校前的那一个礼拜，拉尔夫的一桩烦恼是有人爱他，另一桩是有人恨他。趁这场拼字大赛从定下日子到那桩大事真正发生之间的时光正自流逝，且容我讲两件小事——正是它们，叫拉尔夫的日子不好过起来。
 
-## III Mirandy, Hank, and Shocky / 米兰迪、汉克和肖基
+## III Mirandy, Hank, and Shocky / 三 米兰迪、汉克和肖基
 
 ===Original===
 Mirandy had nothing but contempt for the new master until he developed the bulldog in his character. Mirandy fell in love with the bulldog. Like many other girls of her class, she was greatly enamored with the “subjection of women,” and she stood ready to fall in love with any man strong enough to be her master. Much has been said of the strong-minded woman. I offer this psychological remark as a contribution to the natural history of the weak-minded woman.
@@ -320,7 +320,7 @@ It was at the close of that very second day on which Ralph had achieved his firs
 ===Chinese===
 在新老师露出性格里那条斗牛犬之前，米兰迪对他只有轻蔑。老师一露出斗牛犬，米兰迪就爱上了这条斗牛犬。和她那一类的许多姑娘一样，她一心迷恋「女人的臣服」，随便哪个男人只要强悍得能做她的主，她随时准备爱上他。关于心智强悍的女人，人们已经谈得够多。我谨献上这条心理学的观察，算是对心智柔弱的女人之自然史的一点小小贡献。
 
-正是拉尔夫初胜全校的那第二天傍晚——米兰迪那场不要命的热恋也正是这天发作的——她把这事告诉了他。不是用话说的。在最文明的国家里我们也不兴*那个*，在胡普尔县（Hoopole County）就更不能容许了。可米兰迪确实让老师知道了她爱他，虽然嘴唇上没吐一个字。放学她挨着他走。朝他抛那种俗话叫「媚眼」的眼风。拉尔夫觉得那更像牛犊的眼。她把整个嗓音的调门都换了。平常她是嗲声嗲气，如今是呜咽缠绵。就这样，又是媚眼，又是红脸，又是吃吃笑，又是咯咯笑，又是嘿然窃笑，又是傻笑不迭，把自己弄得比天生造就的还蠢上十倍，总算把这吓人的消息传进了年轻教师惊惶的灵魂：爱上他的，是弗拉特溪学区最有钱、最丑、最蠢、最粗、也最叫人瞧不上眼的姑娘。
+正是拉尔夫初胜全校的那第二天傍晚——米兰迪那场不要命的热恋也正是这天发作的——她把这事告诉了他。不是用话说的。在最文明的国家里我们也不兴*那个*，在胡波尔县（Hoopole County）就更不能容许了。可米兰迪确实让老师知道了她爱他，虽然嘴唇上没吐一个字。放学她挨着他走。朝他抛那种俗话叫「媚眼」的眼风。拉尔夫觉得那更像牛犊的眼。她把整个嗓音的调门都换了。平常她是嗲声嗲气，如今是呜咽缠绵。就这样，又是媚眼，又是红脸，又是吃吃笑，又是咯咯笑，又是嘿然窃笑，又是傻笑不迭，把自己弄得比天生造就的还蠢上十倍，总算把这吓人的消息传进了年轻教师惊惶的灵魂：爱上他的，是弗拉特溪学区最有钱、最丑、最蠢、最粗、也最叫人瞧不上眼的姑娘。
 
 ===Original===
 Ralph sat by the fire the next morning trying to read a few minutes before school-time, while the boys were doing the chores and the bound girl was milking the cows, with no one in the room but the old woman. She was generally as silent as Bud, but now she seemed for some unaccountable reason disposed to talk. She had sat down on the broad hearth to have her usual morning smoke; the poplar table, adorned by no cloth, stood in the middle of the floor; the unwashed blue teacups sat in the unwashed blue saucers; the unwashed blue plates kept company with the begrimed blue pitcher. The dirty skillets by the fire were kept in countenance by the dirtier pots, and the ashes were drifted and strewn over the hearthstones in a most picturesque way.
@@ -328,9 +328,9 @@ Ralph sat by the fire the next morning trying to read a few minutes before schoo
 “You see,” said the old woman, knocking the residuum from her cob pipe, and chafing some dry leaf between her withered hands preparatory to filling it again, “you see, Mr. Hartsook, my ole man’s purty well along in the world. He’s got a right smart lot of this world’s plunder,10 one way and another.” And while she stuffed the tobacco into her pipe Ralph wondered why she should mention it to him. “You see, we moved in here nigh upon twenty-five years ago. ’Twas when my Jack, him as died afore Bud was born, was a baby. Bud’ll be twenty-one the fif’ of next June.”
 
 ===Chinese===
-第二天早晨，拉尔夫坐在炉边，想在上课前读几分钟书。男孩子们在外面做杂活，帮工姑娘在挤牛奶，屋里只有那老太太一个人。她平日和巴德一样闷声不响，此刻却不知为什么来了谈话的兴致。她已在宽宽的炉台上坐定，抽她每天早晨的那一袋烟；白木桌子上不铺桌布，立在屋子正中；没洗的蓝茶杯坐在没洗的蓝茶碟里；没洗的蓝盘子陪着油腻发黑的蓝水壶。炉边脏兮兮的平底锅，靠更脏的汤锅撑着场面；炉灰在炉板上堆积飘洒，别有一种生动的景致。
+第二天早晨，拉尔夫坐在炉边，想在上课前读几分钟书。男孩子们在外面做杂活，抵债姑娘在挤牛奶，屋里只有那老太太一个人。她平日和巴德一样闷声不响，此刻却不知为什么来了谈话的兴致。她已在宽宽的炉台上坐定，抽她每天早晨的那一袋烟；白木桌子上不铺桌布，立在屋子正中；没洗的蓝茶杯坐在没洗的蓝茶碟里；没洗的蓝盘子陪着油腻发黑的蓝水壶。炉边脏兮兮的平底锅，靠更脏的汤锅撑着场面；炉灰在炉板上堆积飘洒，别有一种生动的景致。
 
-「你瞧，」老太太说着，把玉米芯烟斗里的残灰磕出来，又用两只干瘪的手搓碎几片干烟叶，预备再装一斗，「你瞧，哈茨克先生，俺们老头子在世上混得挺不赖。七凑八凑，他攒下好一大票世上的浮财。10」她往斗里塞烟叶的工夫，拉尔夫纳闷她为什么要对自己说这个。「你瞧，俺们搬进这儿来，都快二十五年了。那时俺的杰克——就是巴德出生前死去的那个——还是个吃奶的娃娃。到下个月六月十五，巴德就满二十一了。」
+「你瞧，」老太太说着，把玉米芯烟斗里的残灰磕出来，又用两只干瘪的手搓碎几片干烟叶，预备再装一斗，「你瞧，哈茨克先生，俺们老头子在世上混得挺不赖。七凑八凑，他攒下好一大票世上的浮财。10」她往斗里塞烟叶的工夫，拉尔夫纳闷她为什么要对自己说这个。「你瞧，俺们搬进这儿来，都快二十五年了。那时俺的杰克——就是巴德出生前死去的那个——还是个吃奶的娃娃。到来年六月五号，巴德就满二十一了。」
 
 ===Original===
 Here Mrs. Means stopped to rake a live coal out of the fire with her skinny finger, and then to carry it in her skinny palm to the bowl﻿—or to the *hole*﻿—of her cob pipe. When she got the smoke a-going, she proceeded:
@@ -360,7 +360,7 @@ If Ralph felt it a misfortune to be loved by Mirandy Means, he found himself alm
 ===Chinese===
 可巴德呢？万一他也掺和进这门亲事，要把他拴给这个眼皮子软、脑瓜子也软的林中仙子——或者说荒林仙子——呢？
 
-如果说被米兰迪·米恩斯爱上是一场不幸，那么惹上全校最卑劣的男孩的仇恨，也几乎是同样地不幸。「汉克」·班塔（“Hank” Banta），低额头，一脸假笑，一肚子奸猾，是拉尔夫决意动用体罚后的第一个受害者。于是这位由狡诈和怨恨合成的亨利·班塔，从不放过任何一个作弄年轻教师的机会，害得教师不得不时时刻刻提防着他的诡计。
+如果说被米兰迪·米恩斯爱上是一场不幸，那么惹上全校最卑劣的男孩的仇恨，也几乎是同样地不幸。「汉克」·班塔（Hank Banta），低额头，一脸假笑，一肚子奸猾，是拉尔夫决意动用体罚后的第一个受害者。于是这位由狡诈和怨恨合成的亨利·班塔，从不放过任何一个作弄年轻教师的机会，害得教师不得不时时刻刻提防着他的诡计。
 
 ===Original===
 One morning, as Ralph walked toward the schoolhouse, he met little Shocky. What the boy’s first name or last name was the teacher did not know. He had given his name as Shocky, and all the teacher knew was that he was commonly called Shocky, that he was an orphan, that he lived with a family named Pearson over in Rocky Hollow, and that he was the most faithful and affectionate child in the school. On this morning that I speak of, Ralph had walked toward the school early to avoid the company of Mirandy. But not caring to sustain his dignity longer than was necessary, he loitered along the road, admiring the trunks of the maples, and picking up a beechnut now and then. Just as he was about to go on toward the school, he caught sight of little Shocky running swiftly toward him, but looking from side to side, as if afraid of being seen.
@@ -492,7 +492,7 @@ But Ralph had no time for exultation; for just here came the spelling-school.
 
 可是当天晚上，巴德狡黠地说：「我的雷公电母！你可真是个*当家的*，哈茨克先生！」拉尔夫只回了他一个友善的笑，别的什么也没说。那一回，是力气向脑子纳了贡。
 
-可拉尔夫顾不上得意；因为恰恰在这当口，拼字赛来了。
+可拉尔夫顾不上得意；因为恰恰在这当口，拼字学校来了。
 
 ## IV Spelling Down the Master / 四 拼倒先生
 
@@ -529,7 +529,7 @@ Ralph walked to the schoolhouse with Bill. They were friends again. For when Han
 
 拉尔夫同比尔一道走去学校。他们又成了朋友。汉克·班塔那次落水，加上他死心眼儿穿着湿衣裳坐着不换，害了一场大病，拉尔夫把大孩子们召到一起，说：「咱们得互相照应，伙计们。谁愿意报名，轮流陪亨利守夜？」他先写下了自己的名字，其余的人跟着都写了。
 
-「今晚威廉·米恩斯跟我守。」拉尔夫说。可怜的比尔打那一刻起就成了这位教师的朋友，还被选作拉尔夫的同伴。他再也不是「小牛头犬米恩斯」了！汉克是好心感化不了的，教师往后还久久尝着他那份怨恨的苦味。可比尔·米恩斯这阵子全然消了气，跟拉尔夫一道上拼字学校去了。
+「今晚威廉·米恩斯跟我守。」拉尔夫说。可怜的比尔打那一刻起就成了这位教师的朋友，还被选作拉尔夫的同伴。他再也不是「狗崽子米恩斯」了！汉克是好心感化不了的，教师往后还久久尝着他那份怨恨的苦味。可比尔·米恩斯这阵子全然消了气，跟拉尔夫一道上拼字学校去了。
 
 ===Original===
 Every family furnished a candle. There were yellow dips and white dips, burning, smoking, and flaring. There was laughing, and talking, and giggling, and simpering, and ogling, and flirting, and courting. What a full-dress party is to Fifth Avenue, a spelling-school is to Hoopole County. It is an occasion which is metaphorically inscribed with this legend: “Choose your partners.” Spelling is only a blind in Hoopole County, as is dancing on Fifth Avenue. But as there are some in society who love dancing for its own sake, so in Flat Creek district there were those who loved spelling for its own sake, and who, smelling the battle from afar, had come to try their skill in this tournament, hoping to freshen the laurels they had won in their schooldays.
@@ -614,11 +614,11 @@ For half an hour the Squire gave out hard words. What a blessed thing our crooke
 Ralph always believed that he would have been speedily defeated by Phillips had it not been for two thoughts which braced him. The sinister shadow of young Dr. Small sitting in the dark corner by the water-bucket nerved him. A victory over Phillips was a defeat to one who wished only ill to the young schoolmaster. The other thought that kept his pluck alive was the recollection of Bull. He approached a word as Bull approached the raccoon. He did not take hold until he was sure of his game. When he took hold, it was with a quiet assurance of success. As Ralph spelled in this dogged way for half an hour the hardest words the Squire could find, the excitement steadily rose in all parts of the house, and Ralph’s friends even ventured to whisper that “maybe Jim had cotched his match, after all!”
 
 ===Chinese===
-吉姆·菲利普斯是个高瘦的、驼肩膀的家伙，除了拼字，干什么都没露过脸。单在拼字这一门上，他是个角色，别的门里一概不算数。打球，他接不好也击不好；扔掷差得远，够不上西部那门出名的「牛栏」游戏里露一手；什么功课都不成，独独《韦氏初级拼字课本》例外。而在这门上，他——照弗拉特溪的惯用说法——是「一把好手」。这种拼字的天才，在有些人身上是第六感，是直觉的事。有些拼字家是天生的，不是练出来的，他们的娴熟叫人想起那些隔三差五冒出来迷惑世界的算术神童。巴德·米恩斯早料到拉尔夫早晚要对上吉姆·菲利普斯，提醒过他的朋友：吉姆「拼字拼得跟打雷打闪似的」，要赢他「得一个顶顶聪明的拼字家」才行，因为他肚里「装着老大一摊拼字课本」。 「把先生拼倒」，在胡波尔县是仅次于揍趴全县头号恶霸的一桩功名，而吉姆已经把前三任先生全「拼倒」了。全学区的英雄崇拜，由他和巴德·米恩斯二人平分。
+吉姆·菲利普斯是个高瘦的、驼肩膀的家伙，除了拼字，干什么都没露过脸。单在拼字这一门上，他是个角色，别的门里一概不算数。打球，他接不好也击不好；扔掷差得远，够不上西部那门出名的「牛栏」游戏里露一手；什么功课都不成，独独《韦氏初级拼字课本》例外。而在这门上，他——照弗拉特溪的惯用说法——是「一把好手」。这种拼字的天才，在有些人身上是第六感，是直觉的事。有些拼字家是天生的，不是练出来的，他们的娴熟叫人想起那些隔三差五冒出来迷惑世界的算术神童。巴德·米恩斯早料到拉尔夫早晚要对上吉姆·菲利普斯，提醒过他的朋友：吉姆「拼字拼得跟打雷打闪似的」，要赢他「得一个顶顶聪明的拼字家」才行，因为他肚里「装着老大一摊拼字课本」。「把先生拼倒」，在胡波尔县是仅次于揍趴全县头号恶霸的一桩功名，而吉姆已经把前三任先生全「拼倒」了。全学区的英雄崇拜，由他和巴德·米恩斯二人平分。
 
-治安官发了半个钟头的难词。我们这门七扭八歪的拼写法，真是天大的恩物！没有它，就不会有拼字学校。拉尔夫摸清了对手的斤两，越拼越谨慎。他如今拿定了：吉姆终究要赢他。这家伙对拼字课本的熟络，分明赛过老诺亚·韦伯斯特本人。他站在那儿，一张呆脸，一只又长又尖的鼻子，双手背在身后，嗓音不出错地一个字母一个字母往外拼——哈特索克觉得，他的优势八成就长在那只鼻子上。拉尔夫的谨慎一箭双雕：既叫他步步踩得稳，又叫吉姆错当他怯阵。菲利普斯这会儿笃定了：不等天黑，第四任校长的头皮就要让他揭走。他拼得起劲、笃定、漂亮。驼着的肩膀，也渐渐直起来了。满场人心目中，赌注都压在他这边。他瞧出来了，便起了雄心，要露一手绝的：不假思索地拼。
+治安官发了半个钟头的难词。我们这门七扭八歪的拼写法，真是天大的恩物！没有它，就不会有拼字学校。拉尔夫摸清了对手的斤两，越拼越谨慎。他如今拿定了：吉姆终究要赢他。这家伙对拼字课本的熟络，分明赛过老诺亚·韦伯斯特本人。他站在那儿，一张呆脸，一只又长又尖的鼻子，双手背在身后，嗓音不出错地一个字母一个字母往外拼——哈茨克觉得，他的优势八成就长在那只鼻子上。拉尔夫的谨慎一箭双雕：既叫他步步踩得稳，又叫吉姆错当他怯阵。菲利普斯这会儿笃定了：不等天黑，第四任校长的头皮就要让他揭走。他拼得起劲、笃定、漂亮。驼着的肩膀，也渐渐直起来了。满场人心目中，赌注都压在他这边。他瞧出来了，便起了雄心，要露一手绝的：不假思索地拼。
 
-拉尔夫后来一直相信，若不是有两桩念头撑着，他早叫菲利普斯利利索索拼倒了。年轻的斯莫尔大夫坐在水桶旁黑角落里那道阴险的影子，给他打了气：赢菲利普斯一场，就是对那个只盼年轻校长倒霉的人的一场败仗。另一桩撑住他胆气的念头，是想起「公牛」。他凑近一个词，就像公牛凑近那只浣熊：不摸准猎物，绝不下口；一下口，便带着一种不动声色的稳操胜券。拉尔夫就这样跟头倔脑地拼了半个钟头，治安官翻箱倒柜找出来的难词全让他接住了。满屋的激动稳稳地往上涨，拉尔夫这边的哥们儿都敢咬耳朵了：「兴许吉姆这回总算碰上对手了！」
+拉尔夫后来一直相信，若不是有两桩念头撑着，他早叫菲利普斯利利索索拼倒了。年轻的斯莫尔大夫坐在水桶旁黑角落里那道阴险的影子，给他打了气：赢菲利普斯一场，就是对那个只盼年轻校长倒霉的人的一场败仗。另一桩撑住他胆气的念头，是想起布尔。他凑近一个词，就像布尔凑近那只浣熊：不摸准猎物，绝不下口；一下口，便带着一种不动声色的稳操胜券。拉尔夫就这样跟头倔脑地拼了半个钟头，治安官翻箱倒柜找出来的难词全让他接住了。满屋的激动稳稳地往上涨，拉尔夫这边的哥们儿都敢咬耳朵了：「兴许吉姆这回总算碰上对手了！」
 
 ===Original===
 But Phillips never doubted of his success.
@@ -668,7 +668,7 @@ But one suffocating look from the aqueous eyes of Mirandy destroyed the last spa
 It was now not so hard. The other spellers on the opposite side went down quickly under the hard words which the Squire gave out. The master had mowed down all but a few, his opponents had given up the battle, and all had lost their keen interest in a contest to which there could be but one conclusion, for there were only the poor spellers left. But Ralph Hartsook ran against a stump where he was least expecting it. It was the Squire’s custom, when one of the smaller scholars or poorer spellers rose to spell against the master, to give out eight or ten easy words, that they might have some breathing-spell before being slaughtered, and then to give a poser or two which soon settled them. He let them run a little, as a cat does a doomed mouse. There was now but one person left on the opposite side, and, as she rose in her blue calico dress, Ralph recognized Hannah, the bound girl at old Jack Means’s. She had not attended school in the district, and had never spelled in spelling-school before, and was chosen last as an uncertain quantity. The Squire began with easy words of two syllables, from that page of Webster, so well known to all who ever thumbed it, as “baker,” from the word that stands at the top of the page. She spelled these words in an absent and uninterested manner. As everybody knew that she would have to go down as soon as this preliminary skirmishing was over, everybody began to get ready to go home, and already there was the buzz of preparation. Young men were timidly asking girls if “they could see them safe home,” which was the approved formula, and were trembling in mortal fear of “the mitten.” Presently the Squire, thinking it time to close the contest, pulled his scalp forward, adjusted his glass eye, which had been examining his nose long enough, and turned over the leaves of the book to the great words at the place known to spellers as “incomprehensibility,” and began to give out those “words of eight syllables with the accent on the sixth.” Listless scholars now turned round, and ceased to whisper, in order to be in at the master’s final triumph. But to their surprise “ole Miss Meanses’ white nigger,” as some of them called her in allusion to her slavish life, spelled these great words with as perfect ease as the master. Still not doubting the result, the Squire turned from place to place and selected all the hard words he could find. The school became utterly quiet, the excitement was too great for the ordinary buzz. Would “Meanses’ Hanner” beat the master? beat the master that had laid out Jim Phillips? Everybody’s sympathy was now turned to Hannah. Ralph noticed that even Shocky had deserted him, and that his face grew brilliant every time Hannah spelled a word. In fact, Ralph deserted himself. As he saw the fine, timid face of the girl so long oppressed flush and shine with interest; as he looked at the rather low but broad and intelligent brow and the fresh, white complexion and saw the rich, womanly nature coming to the surface under the influence of applause and sympathy—he did not want to beat. If he had not felt that a victory given would insult her, he would have missed intentionally. The bulldog, the stern, relentless setting of the will, had gone, he knew not whither. And there had come in its place, as he looked in that face, a something which he did not understand. You did not, gentle reader, the first time it came to you.
 
 ===Chinese===
-眼下这场仗不难打了。对面剩下的拼字手，在治安官发出来的难词底下一个接一个很快倒下。先生把人差不多刈了个净光，对手们早已撂下不拼了，大家对这场只剩一个下场可看的比赛也淡了兴致，因为留下的净是不济的拼字手。可拉尔夫·哈茨克偏偏在他最没防备的地方撞上了一截树桩。治安官有个规矩：每逢个头小的学生或不济的拼字手起来跟先生对拼，他先发八个十个容易词，叫他们在挨宰之前喘口气，然后再发一两个刁钻词，很快打发他们下场。他先放他们跑一小会儿，就像猫放那只注定活不成的耗子。这时对面只剩下一个人了。她穿着蓝印花布裙子站起来，拉尔夫认出是汉娜，老杰克·米恩斯家的抵债姑娘。她没在学区里上过学，从前也没在拼字学校拼过字，末一个才被挑走，算是个未知数。治安官从韦氏拼字课本那一页上发些双音节的容易词——那一页凡捻过这书的人没有不熟的，按页首顶上立着的那个词，人人都管它叫「baker（面包师）」页。这些词她拼得心不在焉、意兴索然。人人都知道，这场前哨战一完，她就得倒下，于是人人张罗起回家来，收拾动身的嗡嗡声已经起来了。年轻后生怯生生地问姑娘「能不能送你平安到家」——这是公认的老套程式——一面又抖着心跳，生怕吃到那记「手套」——遭姑娘回绝的代称。不多时，治安官觉得该收场了，把头皮往前拽了拽，把那只对着他的鼻子端详了半晌的玻璃眼睛扶正，把书页翻到拼字家们称作「incomprehensibility（不可理解性）」的那一处大词，开始发那些「重音落在第六音节上的八字节的词」。方才没精打采的学生们如今都转过身来，停了咬耳朵，好赶上瞧先生的最后凯旋。可叫他们吃惊的是，「老米恩斯家的白黑鬼」——有人这么称呼她，暗指她那奴隶般的日子——拼起这些大词来，同先生一样从容妥帖。治安官依旧不疑心这个结果，把书东翻西翻，寻得着的难词全挑了出来。学校里彻底静了下来，这激动太大，寻常的嗡嗡声都盛不下了。「米恩斯家的汉娜」会把先生拼倒么？把那位撂倒了吉姆·菲利普斯的先生拼倒么？人人的同情如今都倒向了汉娜。拉尔夫注意到，连肖基也把他撇下了；汉娜每拼上一个词，肖基的脸就放一回光。说实在的，拉尔夫把自己也撇下了。他望着这个久受欺压的姑娘那张秀气、怯生生的脸，因了兴头而泛红发亮；望着那副不算高、却宽阔而有灵气的额头和水嫩白净的肤色，看见她那丰厚的女人天性在喝彩与同情里浮上了面——他不想赢了。倘若不是觉得把胜利拱手相让会羞辱了她，他情愿故意拼错。那头「公牛」，那股子严峻、不依不饶的狠劲，不知跑到哪儿去了。他望着那张脸，心里换上来的那个东西，他可闹不明白。温和的读者，它头一回落到您身上的时候，您也一样闹不明白。
+眼下这场仗不难打了。对面剩下的拼字手，在治安官发出来的难词底下一个接一个很快倒下。先生把人差不多刈了个净光，对手们早已撂下不拼了，大家对这场只剩一个下场可看的比赛也淡了兴致，因为留下的净是不济的拼字手。可拉尔夫·哈茨克偏偏在他最没防备的地方撞上了一截树桩。治安官有个规矩：每逢个头小的学生或不济的拼字手起来跟先生对拼，他先发八个十个容易词，叫他们在挨宰之前喘口气，然后再发一两个刁钻词，很快打发他们下场。他先放他们跑一小会儿，就像猫放那只注定活不成的耗子。这时对面只剩下一个人了。她穿着蓝印花布裙子站起来，拉尔夫认出是汉娜，老杰克·米恩斯家的抵债姑娘。她没在学区里上过学，从前也没在拼字学校拼过字，末一个才被挑走，算是个未知数。治安官从韦氏拼字课本那一页上发些双音节的容易词——那一页凡捻过这书的人没有不熟的，按页首顶上立着的那个词，人人都管它叫「baker（面包师）」页。这些词她拼得心不在焉、意兴索然。人人都知道，这场前哨战一完，她就得倒下，于是人人张罗起回家来，收拾动身的嗡嗡声已经起来了。年轻后生怯生生地问姑娘「能不能送你平安到家」——这是公认的老套程式——一面又抖着心跳，生怕吃到那记「手套」——遭姑娘回绝的代称。不多时，治安官觉得该收场了，把头皮往前拽了拽，把那只对着他的鼻子端详了半晌的玻璃眼睛扶正，把书页翻到拼字家们称作「incomprehensibility（不可理解性）」的那一处大词，开始发那些「重音落在第六音节上的八音节的词」。方才没精打采的学生们如今都转过身来，停了咬耳朵，好赶上瞧先生的最后凯旋。可叫他们吃惊的是，「老米恩斯家的白黑鬼」——有人这么称呼她，暗指她那奴隶般的日子——拼起这些大词来，同先生一样从容妥帖。治安官依旧不疑心这个结果，把书东翻西翻，寻得着的难词全挑了出来。学校里彻底静了下来，这激动太大，寻常的嗡嗡声都盛不下了。「米恩斯家的汉娜」会把先生拼倒么？把那位撂倒了吉姆·菲利普斯的先生拼倒么？人人的同情如今都倒向了汉娜。拉尔夫注意到，连肖基也把他撇下了；汉娜每拼上一个词，肖基的脸就放一回光。说实在的，拉尔夫把自己也撇下了。他望着这个久受欺压的姑娘那张秀气、怯生生的脸，因了兴头而泛红发亮；望着那副不算高、却宽阔而有灵气的额头和水嫩白净的肤色，看见她那丰厚的女人天性在喝彩与同情里浮上了面——他不想赢了。倘若不是觉得把胜利拱手相让会羞辱了她，他情愿故意拼错。那条斗牛犬，那股子严峻、不依不饶的狠劲，不知跑到哪儿去了。他望着那张脸，心里换上来的那个东西，他可闹不明白。温和的读者，它头一回落到您身上的时候，您也一样闹不明白。
 
 ===Original===
 The Squire was puzzled. He had given out all the hard words in the book. He again pulled the top of his head forward. Then he wiped his spectacles and put them on. Then out of the depths of his pocket he fished up a list of words just coming into use in those days—words not in the spelling-book. He regarded the paper attentively with his blue right eye. His black left eye meanwhile fixed itself in such a stare on Mirandy Means that she shuddered and hid her eyes in her red silk handkerchief.
@@ -736,7 +736,7 @@ For the first time in three years, for the first time since she had crossed the 
 ===Chinese===
 还有你，我的葛擂梗朋友，你觉得我多愁善感。两个小傻子，夜色那么清冷还走得那么慢，在树底下磨蹭，梦想一个哪怕一切愿望都遂了也实现不了的天堂。他们当然是傻子！要么他们傻在这么快活，要么另一些人傻在不肯这么快活。说到底，亲爱的葛擂梗，由他们去吧。这又没什么害处。不等天亮，他们的苦头有得吃呢。且让他们享用这个夜晚吧。我简直疑心，这些被我们记作傻子的恋人，到头来才是唯一的聪明人。快活难道不聪明么？别去管他们。
 
-三年来头一回，打从跨进「老杰克·米恩斯」家的门槛、落到老杰克·米恩斯太太的管辖之下以来头一回，汉娜说起话来眉飞色舞，简直是快活了。有个伴儿可以说说话，总是一桩事。哪怕是拼字赛里当一回赢家、哪怕是让弗拉特溪的人鼓一回掌，也总是一桩事。于是，拉尔夫一边就着最没趣味的话题恳切地闲谈，一边客客气气地扶汉娜过栅栏，他们照例抄近路，穿过「蓝草牧场」。飘来一小阵雨，跟毛毛雨差不多少，可他们刚走到泉边那棵梣叶槭树底下，雨就来了，这有多好！拉尔夫多么体贴，提醒说梣叶槭树荫浓，汉娜会着凉的！而汉娜听从这提醒，又是多么顺理成章！仿佛这三年里顶大的风暴她没有在露天的圈里挤过奶似的！仿佛房子不就在扔一块石头就到的跟前似的！在这儿停下，当然欠审慎。可咱们待他们厚道些吧。谁不肯在人间的乐园里多待十分钟，哪怕事后炼狱因此烧得更旺？于是汉娜留下了。
+三年来头一回，打从跨进「老杰克·米恩斯」家的门槛、落到老杰克·米恩斯太太的管辖之下以来头一回，汉娜说起话来眉飞色舞，简直是快活了。有个伴儿可以说说话，总是一桩事。哪怕是拼字学校里当一回赢家、哪怕是让弗拉特溪的人鼓一回掌，也总是一桩事。于是，拉尔夫一边就着最没趣味的话题恳切地闲谈，一边客客气气地扶汉娜过栅栏，他们照例抄近路，穿过「蓝草牧场」。飘来一小阵雨，跟毛毛雨差不多少，可他们刚走到泉边那棵梣叶槭树底下，雨就来了，这有多好！拉尔夫多么体贴，提醒说梣叶槭树荫浓，汉娜会着凉的！而汉娜听从这提醒，又是多么顺理成章！仿佛这三年里顶大的风暴她没有在露天的圈里挤过奶似的！仿佛房子不就在扔一块石头就到的跟前似的！在这儿停下，当然欠审慎。可咱们待他们厚道些吧。谁不肯在人间的乐园里多待十分钟，哪怕事后炼狱因此烧得更旺？于是汉娜留下了。
 
 ===Original===
 “Tell me your circumstances,” said Ralph, at last. “I am sure I can help you in something.”
@@ -748,7 +748,7 @@ As they came to the gate, Dr. Small pushed past them in his cool, deliberate way
 ===Chinese===
 「把你的境况讲给我听听吧，」拉尔夫终于说。「我敢说，总有我能帮上一点的地方。」
 
-「不，不！你帮不上，」汉娜的脸罩上了阴云。「谁也帮不上我。只有时间和上帝。我得进去了，哈特索克先生。」于是他们默默走到前门，彼此都有些拘束。但依然是快活的。
+「不，不！你帮不上，」汉娜的脸罩上了阴云。「谁也帮不上我。只有时间和上帝。我得进去了，哈茨克先生。」于是他们默默走到前门，彼此都有些拘束。但依然是快活的。
 
 他们走到院门时，斯莫尔大夫用他那副冷冰冰、慢条斯理的做派从他们身边挤过去，上了马。拉尔夫向汉娜道了晚安——他原本拿「有事」当借口，才说服自己绕这一段路的，这会儿忘了个干净。他赶紧奔他的新住处、皮特·琼斯先生的家去了。这位琼斯先生，正是那位笃信「不打不学」、二者不可分的人。
 
@@ -778,9 +778,9 @@ Stung by the insults to which she could not grow insensible, Hannah lay awake un
 She sat there a long time. Then she saw someone come over the fence and walk to the tree, and then on toward Pete Jones’s. Who could it be? She thought she recognized the figure. But she was chilled and shivering, and she crept back again into bed, and dreamed not of the uncertain days to come, but of the blessed days that were past—of a father and a mother and a brother in a happy home. But somehow the schoolmaster was there too.
 
 ===Chinese===
-那些骂她的话像针一样扎人，她又无法麻木不仁，汉娜睁着眼躺在那儿，直到那趟穿过黑暗的散步像祝福一样进到她灵魂里。骂人的粗嗓门消散了，哈特索克那温存有礼的声音充满了她的心。她一段一段回想起整场谈话——所有关于天气的平常话；所有关于收成的不要紧话；所有关于拼字学校的不紧要字句。不是为了那些话。不是为了天气。不是为了收成。不是为了拼字学校。是为了那底下的低音。然后她回望过去三年的苦役，又前望将来要来的三年，拿一个渺茫的希望喂养自己的心：盼着有朝一日，以某种样子，把那个曾经那么幸福的家重新立起来。于是她祷告，比以往任何时候都更有信心地，求上帝搭救。因为爱情带来信心。不眠之夜的某一刻，她站在了窗前。月亮这会儿出来了，那条穿过牧场的路在那儿，那道栅栏在那儿，那棵梣叶槭也在那儿。
+那些骂她的话像针一样扎人，她又无法麻木不仁，汉娜睁着眼躺在那儿，直到那趟穿过黑暗的散步像祝福一样进到她灵魂里。骂人的粗嗓门消散了，哈茨克那温存有礼的声音充满了她的心。她一段一段回想起整场谈话——所有关于天气的平常话；所有关于收成的不要紧话；所有关于拼字学校的不紧要字句。不是为了那些话。不是为了天气。不是为了收成。不是为了拼字学校。是为了那底下的低音。然后她回望过去三年的苦役，又前望将来要来的三年，拿一个渺茫的希望喂养自己的心：盼着有朝一日，以某种样子，把那个曾经那么幸福的家重新立起来。于是她祷告，比以往任何时候都更有信心地，求上帝搭救。因为爱情带来信心。不眠之夜的某一刻，她站在了窗前。月亮这会儿出来了，那条穿过牧场的路在那儿，那道栅栏在那儿，那棵梣叶槭也在那儿。
 
-她在窗前坐了很久。随后她看见一个人翻过栅栏，走到树跟前，又朝皮特·琼斯家的方向去了。会是谁呢？她觉得认出了那个身影。可她身上发冷，抖个不停，便又爬回床上。她梦见的不是未卜的来日，而是过去那些有福的日子——一位父亲、一位母亲、一个哥哥，一个快活的家。只是不知怎么，那位教书先生也在梦里。
+她在窗前坐了很久。随后她看见一个人翻过栅栏，走到树跟前，又朝皮特·琼斯家的方向去了。会是谁呢？她觉得认出了那个身影。可她身上发冷，抖个不停，便又爬回床上。她梦见的不是未卜的来日，而是过去那些有福的日子——一位父亲、一位母亲、一个弟弟，一个快活的家。只是不知怎么，那位教书先生也在梦里。
 
 ## VI A Night at Pete Jones’s / 六 在皮特·琼斯家过夜
 
@@ -804,9 +804,9 @@ In this comfortless bed “in the furdest corner,” Ralph found sleep out of th
 Hours wore on, and still the mind of Ralph Hartsook went back and traveled the same road, over the fence, past the box-elder, up to the inexplicable part of the conversation, and stood bewildered with the same puzzling questions about the bound girl’s life.
 
 ===Chinese===
-在那张「顶里头犄角」的、毫不舒服的床上，拉尔夫觉得睡着是别指望了。皮特占了床的四分之三，汉娜占了他心思的全部。他就那么躺着，透过「护墙板」——老西部的人管粗木瓦这么叫——的板缝望星星。云这时候已经散尽了。他躺在那儿，像守财奴一枚一枚数他窖里的钱那样，把那段路上的一步一程数给自己听：从他在沟里追上汉娜那一刻起，一直到那道栅栏。跟着他又在想象里重温了一遍扶她翻栅栏的快活，再顺着原路走回泉边那棵羽叶槭下，把那场对话在心里过了一遍又一遍，直到她说只有时间和上帝能救她那一段。她是什么意思？她日子背后藏着的那一半是什么？她跟肖基，是什么干系？
+在那张「顶里头犄角」的、毫不舒服的床上，拉尔夫觉得睡着是别指望了。皮特占了床的四分之三，汉娜占了他心思的全部。他就那么躺着，透过「护墙板」——老西部的人管粗木瓦这么叫——的板缝望星星。云这时候已经散尽了。他躺在那儿，像守财奴一枚一枚数他窖里的钱那样，把那段路上的一步一程数给自己听：从他在沟里追上汉娜那一刻起，一直到那道栅栏。跟着他又在想象里重温了一遍扶她翻栅栏的快活，再顺着原路走回泉边那棵梣叶槭下，把那场对话在心里过了一遍又一遍，直到她说只有时间和上帝能救她那一段。她是什么意思？她日子背后藏着的那一半是什么？她跟肖基，是什么干系？
 
-时辰一点点捱过去，拉尔夫·哈茨克的心思还是往回跑，还是走那条老路：翻过栅栏，走过羽叶槭，走到那场叫人摸不着头脑的对话跟前，对着这个帮工姑娘身世的那些谜，站在那儿发懵。
+时辰一点点捱过去，拉尔夫·哈茨克的心思还是往回跑，还是走那条老路：翻过栅栏，走过梣叶槭，走到那场叫人摸不着头脑的对话跟前，对着这个抵债姑娘身世的那些谜，站在那儿发懵。
 
 ===Original===
 At last he got up, drew on his clothes, and sat down on the top of the ladder, looking down over the bluegrass pasture which lay on the border between the land of Jones and the land of Means. The earth was white with moonlight. He could not sleep. Why not walk? It might enable him to sleep. And once determined on walking, he did not hesitate a moment as to the direction in which he should walk. The bluegrass pasture (was it not like unto the garden of Eden?) lay right before him. That box-elder stood just in sight. To spring over the fence and take the path down the hill and over the brook was as quickly done as decided upon. To stand again under the box-elder, to climb again over the farther fence, and to walk down the road toward the schoolhouse was so easy and so delightful that it was done without thought. For Ralph was an eager man—when he saw no wrong in anything that proposed itself, he was wont to follow his impulse without deliberation. And this keeping company with the stars, and the memory of a delightful walk, were so much better than the commonplace Flat Creek life that he threw himself into his night excursion with enthusiasm.
@@ -814,9 +814,9 @@ At last he got up, drew on his clothes, and sat down on the top of the ladder, l
 At last he stood in the little hollow where he had joined Hannah. It was the very spot at which Shocky, too, had met him a few mornings before. He leaned against the fence and tried again to solve the puzzle of Hannah’s troubles. For that she had troubles he did not doubt. Neither did he doubt that he could help her if he could discover what they were. But he had no clue. In the midst of his meditations he heard the thud of horses’ hoofs coming down the road. Until that moment he had not felt his own loneliness. He shrank back into the fence-corner. The horsemen were galloping. There were three of them, and there was one figure that seemed familiar to Ralph. But he could not tell who it was. Neither could he remember having seen the horse, which was a sorrel with a white left forefoot and a white nose. The men noticed him and reined up a little. Why he should have been startled by the presence of these men he could not tell, but an indefinable dread seized him. They galloped on, and he stood still shivering with a nervous fear. The cold seemed to have got into his bones. He remembered that the region lying on Flat Creek and Clifty Creek had the reputation of being infested with thieves, who practiced horse-stealing and housebreaking. Forever since the day when Murrell’s confederate bands were paralyzed by the death of their leader, there have still existed gangs of desperadoes in parts of Southern Indiana and Illinois, and in Iowa, Missouri, Kentucky, and the Southwest. It is out of these materials that border ruffianism has grown, and the nine members of the Reno band who were hanged two or three years ago by lynch law,16 were remains of the bad blood that came into the West in the days of Daniel Boone. Shall I not say that these bands of desperadoes still found among the “poor whitey, dirt-eater” class are the outcroppings of the bad blood sent from England in convict-ships? Ought an old country to sow the fertile soil of a colony with such noxious seed?
 
 ===Chinese===
-他终于爬起来，穿上衣裳，在梯子顶上坐下，俯望琼斯家和明斯家地界之间那片蓝草牧场。地上铺着一层月光，白花花的。他睡不着。何不出去走走？走一走，兴许就困了。而一旦定了要走，往哪个方向走，他一刻也不曾犹豫。蓝草牧场（这岂不正像伊甸园么？）就在眼前；那棵羽叶槭，也正望得见。翻过栅栏、顺小路下山、蹚过小溪，说做就做，念头一转人已经到了。再站到羽叶槭底下，再翻过远处那道栅栏，顺着大路朝校舍走去——这件事又轻巧又快活，不假思索就做成了。拉尔夫原是个性急的人：凡是他看不出有什么不对的事，他向来不盘算就由着性子去做。何况这样同星星做伴，又有那一段快活散步的回忆垫底，比弗拉特克里克平平常常的日子强出太多，他便满腔热忱，一头扎进了这场夜游。
+他终于爬起来，穿上衣裳，在梯子顶上坐下，俯望琼斯家和米恩斯家地界之间那片蓝草牧场。地上铺着一层月光，白花花的。他睡不着。何不出去走走？走一走，兴许就困了。而一旦定了要走，往哪个方向走，他一刻也不曾犹豫。蓝草牧场（这岂不正像伊甸园么？）就在眼前；那棵梣叶槭，也正望得见。翻过栅栏、顺小路下山、蹚过小溪，说做就做，念头一转人已经到了。再站到梣叶槭底下，再翻过远处那道栅栏，顺着大路朝校舍走去——这件事又轻巧又快活，不假思索就做成了。拉尔夫原是个性急的人：凡是他看不出有什么不对的事，他向来不盘算就由着性子去做。何况这样同星星做伴，又有那一段快活散步的回忆垫底，比弗拉特溪平平常常的日子强出太多，他便满腔热忱，一头扎进了这场夜游。
 
-他终于站到了那条小沟里——他同汉娜结伴同行的地方。就在这块地方，几天前的一个早晨，肖基也碰到过他。他倚着栅栏，想再解一解汉娜苦处的谜。她有苦处，这他不疑；他也不疑，只要探明苦处是什么，他就帮得上她。可是他没有头绪。正想得出神，他听见大路上传来一阵马蹄的橐橐声。直到那一刻，他才觉出自己的孤单来。他缩回栅栏角上。来的是飞跑的三骑，其中一个身影拉尔夫觉得眼熟，却认不出是谁；那匹马他也想不起见过——一匹栗色马，左前脚一只白蹄，鼻子也是白的。那些人看见了他，略略勒了勒马。他自己也说不清，这几个人在场为什么叫他心惊，可一阵说不清道不明的惧意攫住了他。他们纵马跑远了，他还站在原地，一阵阵神经质地发抖。寒气像是钻进了骨头缝。他想起来，弗拉特克里克和克利夫蒂溪一带，向来背着贼患的名声，干的就是偷马、破门两类营生。自从默雷尔（Murrell）那伙联帮匪众因头目之死陷于瘫痪的那天起，南印第安纳和伊利诺伊的部分地区，还有艾奥瓦、密苏里、肯塔基和西南各地，就一直有亡命徒的匪帮存在。边境的凶悍之风，正是从这些材料里长出来的；两三年前被私刑吊死的雷诺帮那九个成员，16正是丹尼尔·布恩时代流进西部的那股坏血的余孽。我何妨不说：至今仍在「穷白人、吃泥巴」阶层里找得到的这些匪帮，就是当年英国用苦役犯船运出来的坏血，在地皮上露的头？一个老牌国家，该拿这样的毒种，去撒殖民地的沃土么？
+他终于站到了那条小沟里——他同汉娜结伴同行的地方。就在这块地方，几天前的一个早晨，肖基也碰到过他。他倚着栅栏，想再解一解汉娜苦处的谜。她有苦处，这他不疑；他也不疑，只要探明苦处是什么，他就帮得上她。可是他没有头绪。正想得出神，他听见大路上传来一阵马蹄的橐橐声。直到那一刻，他才觉出自己的孤单来。他缩回栅栏角上。来的是飞跑的三骑，其中一个身影拉尔夫觉得眼熟，却认不出是谁；那匹马他也想不起见过——一匹栗色马，左前脚一只白蹄，鼻子也是白的。那些人看见了他，略略勒了勒马。他自己也说不清，这几个人在场为什么叫他心惊，可一阵说不清道不明的惧意攫住了他。他们纵马跑远了，他还站在原地，一阵阵神经质地发抖。寒气像是钻进了骨头缝。他想起来，弗拉特溪和克利夫蒂溪一带，向来背着贼患的名声，干的就是偷马、破门两类营生。自从默雷尔（Murrell）那伙联帮匪众因头目之死陷于瘫痪的那天起，南印第安纳和伊利诺伊的部分地区，还有艾奥瓦、密苏里、肯塔基和西南各地，就一直有亡命徒的匪帮存在。边境的凶悍之风，正是从这些材料里长出来的；两三年前被私刑吊死的雷诺帮那九个成员，16正是丹尼尔·布恩时代流进西部的那股坏血的余孽。我何妨不说：至今仍在「穷白人、吃泥巴」阶层里找得到的这些匪帮，就是当年英国用苦役犯船运出来的坏血，在地皮上露的头？一个老牌国家，该拿这样的毒种，去撒殖民地的沃土么？
 
 ===Original===
 Before Ralph was able to move, he heard the hoofs of another horse striking upon the hard ground in an easy pace. The rider was Dr. Small. He checked his horse in a cool way, and stood still a few seconds while he scrutinized Ralph. Then he rode on, keeping the same easy gait as before, Ralph had a superstitious horror of Henry Small. And, shuddering with cold, he crept like a thief over the fence, past the tree, through the pasture, back to Pete Jones’s, never once thinking of the eyes that looked out of the window at Means’s. Climbing the ladder, he got into bed, and shook as with the ague. He tried to reason himself out of the foolish terror that possessed him, but he could not.
@@ -824,7 +824,7 @@ Before Ralph was able to move, he heard the hoofs of another horse striking upon
 Half an hour later he heard a latch raised. Were the robbers breaking into the house below? He heard a soft tread upon the floor. Should he rise and give the alarm? Something restrained him. He reflected that a robber would be sure to stumble over some of the “brats.” So he lay still and finally slumbered, only awakening when the place in which he slept was full of the smoke of frying grease from the room below.
 
 ===Chinese===
-拉尔夫还没来得及挪步，又听见一匹马的蹄子踏在硬地上，步子从容。骑马的是斯莫尔医生。他不动声色地勒住马，站了几秒钟，端详拉尔夫。随后照旧用方才那副从容的步子走远了。拉尔夫对亨利·斯莫尔怀着一种近乎迷信的恐惧。他冷得直打战，贼似的翻过栅栏，绕过那棵树，穿过牧场，回到皮特·琼斯家，压根儿没想到明斯家那扇窗户后头，正有一双眼睛望着他。爬上梯子钻进被窝，他抖得像打摆子。他想同自己讲道理，把攫住他的那股傻恐怖赶出去，可是赶不出去。
+拉尔夫还没来得及挪步，又听见一匹马的蹄子踏在硬地上，步子从容。骑马的是斯莫尔大夫。他不动声色地勒住马，站了几秒钟，端详拉尔夫。随后照旧用方才那副从容的步子走远了。拉尔夫对亨利·斯莫尔怀着一种近乎迷信的恐惧。他冷得直打战，贼似的翻过栅栏，绕过那棵树，穿过牧场，回到皮特·琼斯家，压根儿没想到米恩斯家那扇窗户后头，正有一双眼睛望着他。爬上梯子钻进被窝，他抖得像打摆子。他想同自己讲道理，把攫住他的那股傻恐怖赶出去，可是赶不出去。
 
 半个钟头以后，他听见门闩抬了一下。是贼在撬楼下的门么？他听见地板上一阵软软的脚步。要不要起来喊人？有什么东西拦住了他。他一想，贼准会叫那些「崽子」绊个跟头。于是他躺着没动，终于睡着，一觉醒来，只觉他睡的这一间已经灌满了楼下屋里煎油的烟。
 
@@ -844,7 +844,7 @@ To shake off his nervousness, Ralph started to school before the time. But, plag
 “Hanner’s got a bad cold this mornin’ from bein’ out last night, and she can’t come to spellin’-school tonight,” began Mirandy, in her most simpering voice.
 
 ===Chinese===
-为了抖掉这一身神经质，拉尔夫提前动身上学去了。可是祸不单行！米兰迪·明斯瞧见他出了皮特·琼斯家的门，掐着时辰出发，正好在他上大路的地方赶上他。一夜没合眼的拉尔夫本就没好气，叫米兰迪这么盯梢，气更是不打一处来。于是他发觉自己话里带刺，冲着这位首席学董的千金说话，想拦都拦不住。
+为了抖掉这一身神经质，拉尔夫提前动身上学去了。可是祸不单行！米兰迪·米恩斯瞧见他出了皮特·琼斯家的门，掐着时辰出发，正好在他上大路的地方赶上他。一夜没合眼的拉尔夫本就没好气，叫米兰迪这么盯梢，气更是不打一处来。于是他发觉自己话里带刺，冲着这位首席学董的千金说话，想拦都拦不住。
 
 「汉娜昨儿夜里出去了，今儿早上得了重感冒，晚上来不了拼字学校了。」米兰迪拿她那最嗲的腔调开了头。
 
@@ -858,7 +858,7 @@ Ralph had forgotten that there was to be another spelling-school. It seemed to h
 “I should say so. What’s him and her been a-courtin’ fer for a year ef he didn’t think she was smart? Marm don’t like it; but ef Bud and her does, and they seem to, I don’t see as it’s marm’s lookout.”
 
 ===Chinese===
-拉尔夫忘了今晚还有一场拼字学校。昨夜那场拼字的鏖战，在他恍如隔世。米兰迪这句话落进他耳朵，像极远极远的过去传来的回声。打那以后他又活了一辈子，都拿不准自己还是不是十二个钟头前拼死拼活跟吉姆·菲利普斯对拼的那一个了。可听说汉娜着了凉，他心里不好受。在他那消沉的境地，他觉着这都得怪他。其实他觉着好些事都得怪他。他像是身不由己，一直在造下罪孽。崩坏的神经、不眠的长夜，常常养出一颗病态的良心。再说，他凭什么半夜两点在这条道上晃荡，看见三骑飞驰，其中一骑的马左前脚一只白蹄、鼻子也是白的？他又凭什么天蒙蒙亮还瞅着斯莫尔医生从一个垂死病人的床边回家？他心里发虚，于是对米兰迪更存着气；听到她提汉娜，他只回了一句：「汉娜是个伶俐的姑娘。」
+拉尔夫忘了今晚还有一场拼字学校。昨夜那场拼字的鏖战，在他恍如隔世。米兰迪这句话落进他耳朵，像极远极远的过去传来的回声。打那以后他又活了一辈子，都拿不准自己还是不是十二个钟头前拼死拼活跟吉姆·菲利普斯对拼的那一个了。可听说汉娜着了凉，他心里不好受。在他那消沉的境地，他觉着这都得怪他。其实他觉着好些事都得怪他。他像是身不由己，一直在造下罪孽。崩坏的神经、不眠的长夜，常常养出一颗病态的良心。再说，他凭什么半夜两点在这条道上晃荡，看见三骑飞驰，其中一骑的马左前脚一只白蹄、鼻子也是白的？他又凭什么天蒙蒙亮还瞅着斯莫尔大夫从一个垂死病人的床边回家？他心里发虚，于是对米兰迪更存着气；听到她提汉娜，他只回了一句：「汉娜是个伶俐的姑娘。」
 
 「可不，」米兰迪说，「巴德就这么想。」
 
@@ -878,15 +878,15 @@ Ralph thought of the three men on horseback, and to save his life he could not h
 
 「听着信儿没有？」肖基跑出来迎他，喊道。「『荷兰人』家昨儿夜里叫人抢啦。」
 
-拉尔夫想起那三骑，拼了命也没法不把斯莫尔医生同他们连到一块儿。跟着他又想起那匹左前脚和口鼻皆白的栗色马，又想起他听见的那一声，像门闩被抬了起来。他当真觉得，自己既然知道这些，在这桩劫案里，也就多少有了份儿罪。
+拉尔夫想起那三骑，拼了命也没法不把斯莫尔大夫同他们连到一块儿。跟着他又想起那匹左前脚和口鼻皆白的栗色马，又想起他听见的那一声，像门闩被抬了起来。他当真觉得，自己既然知道这些，在这桩劫案里，也就多少有了份儿罪。
 
-## VII Ominous Remarks of Mr. Jones / 琼斯先生的凶话
+## VII Ominous Remarks of Mr. Jones / 七 琼斯先生的凶话
 
 ===Original===
 The schoolmaster’s mind was like ancient Gaul﻿—divided into three parts. With one part he mechanically performed his school duties. With another he asked himself, What shall I do about the robbery? And with the third he debated about Bud and Hannah. For Bud was not present, and it was clear that he was angry, and there was a storm brewing. In fact, it seemed to Ralph that there was a storm brewing all round the sky. For Pete Jones was evidently angry at the thought of having been watched, and it was fair to suppose that Dr. Small was not in any better humor than usual. And so, between Bud’s jealousy and revenge and the suspicion and resentment of the men engaged in the robbery at “the Dutchman’s” (as the only German in the whole region was called), Ralph’s excited nerves had cause for tremor. At one moment he would resolve to have Hannah at all costs. In the next his conscience would question the rightfulness of the conclusion. Then he would make up his mind to tell all he knew about the robbery. But if he told his suspicions about Small, nobody would believe him. And if he told about Pete Jones, he really could tell only enough to bring vengeance upon himself. And how could he explain his own walk through the pasture and down the road? What business had he being out of bed at two o’clock in the morning? The circumstantial evidence was quite as strong against him as against the man on the horse with the white left forefoot and the white nose. Suspicion might fasten on himself. And then what would be the effect on his prospects? On the people at Lewisburg? On Hannah? It is astonishing how much instruction and comfort there is in a bulldog. This slender schoolmaster, who had been all his life repressing the animal and developing the finer nature, now found a need of just what the bulldog had. And so, with the thought of how his friend the dog would fight in a desperate strait, he determined to take hold of his difficulties as Bull took hold of the raccoon. Moral questions he postponed for careful decision. But for the present he set his teeth together in a desperate, bulldog fashion, and he set his feet down slowly, positively, bulldoggedly. After a wretched supper at Pete Jones’s he found himself at the spelling-school, which, owing to the absence of Hannah, and the excitement about the burglary, was a dull affair. Half the evening was spent in talking in little knots. Pete Jones had taken the afflicted “Dutchman” under his own particular supervision.
 
 ===Chinese===
-这位老师的心思活像古高卢——分作三块。一块机械地应付着教学的本职。另一块问自己：劫案这件事，我该怎么办？第三块则拿来斟酌巴德和汉娜的事。因为巴德没来上学，明摆着在生气，一场风暴正在酝酿。其实，在拉尔夫看来，满天四下里都在酝酿风暴。皮特·琼斯一想到被人盯了梢，显然动了火；而斯莫尔医生的心情，料想也不会比平常好到哪里去。于是，一边是巴德的醋意和报复心，一边是参与抢劫「荷兰佬」家（这一带唯一的德国人就得了这么个称呼）的那伙人的疑心和怨毒，拉尔夫绷紧的神经有的是发抖的理由。这一刻他下定决心，不惜一切也要得到汉娜；下一刻良心又来质问这结论正当不正当。然后他拿定主意，要把劫案里自己知道的全说出来。可他要是说出对斯莫尔的怀疑，没有人会信；要是说皮特·琼斯，他真正能说的那点东西，只够把仇引到自己头上。再说，他自己穿过牧场、顺着大路走的那一段，又怎么解释？凌晨两点不躺在床上，他有什么正经事？旁证指向他的分量，跟指向那个骑马的人——骑一匹左前脚和鼻子都是白色的马的人——的分量一样沉。嫌疑没准儿就落到他自己头上。到那时，他的前程会怎样？刘易斯堡那些人会怎样？汉娜会怎样？一条斗牛犬身上竟有这么多教益和安慰，实在叫人吃惊。这位瘦削的老师，一辈子都在压抑身上的兽性、涵养精细的天性，如今却发现，自己恰恰缺一条斗牛犬有的东西。于是，想到他的朋友那条狗在绝境里会怎样厮打，他决意像布尔咬住浣熊那样，一口咬住自己的难题不放。道德问题，他暂且搁起，留待从长计议。但眼下，他绝望地、斗牛犬式地把牙关咬紧，把脚步放慢、放实、放到斗牛犬那份固执。在皮特·琼斯家吃过一顿难以下咽的晚饭，他来到了拼字赛——汉娜没来，人人又为失窃的事激动，拼字赛开得兴味索然。半个晚上都耗在一小团一小团的窃窃私语里。皮特·琼斯把那位受害的「荷兰佬」置于自己特别的照管之下。
+这位老师的心思活像古高卢——分作三块。一块机械地应付着教学的本职。另一块问自己：劫案这件事，我该怎么办？第三块则拿来斟酌巴德和汉娜的事。因为巴德没来上学，明摆着在生气，一场风暴正在酝酿。其实，在拉尔夫看来，满天四下里都在酝酿风暴。皮特·琼斯一想到被人盯了梢，显然动了火；而斯莫尔大夫的心情，料想也不会比平常好到哪里去。于是，一边是巴德的醋意和报复心，一边是参与抢劫「荷兰佬」家（这一带唯一的德国人就得了这么个称呼）的那伙人的疑心和怨毒，拉尔夫绷紧的神经有的是发抖的理由。这一刻他下定决心，不惜一切也要得到汉娜；下一刻良心又来质问这结论正当不正当。然后他拿定主意，要把劫案里自己知道的全说出来。可他要是说出对斯莫尔的怀疑，没有人会信；要是说皮特·琼斯，他真正能说的那点东西，只够把仇引到自己头上。再说，他自己穿过牧场、顺着大路走的那一段，又怎么解释？凌晨两点不躺在床上，他有什么正经事？旁证指向他的分量，跟指向那个骑马的人——骑一匹左前脚和鼻子都是白色的马的人——的分量一样沉。嫌疑没准儿就落到他自己头上。到那时，他的前程会怎样？刘易斯堡那些人会怎样？汉娜会怎样？一条斗牛犬身上竟有这么多教益和安慰，实在叫人吃惊。这位瘦削的老师，一辈子都在压抑身上的兽性、涵养精细的天性，如今却发现，自己恰恰缺一条斗牛犬有的东西。于是，想到他的朋友那条狗在绝境里会怎样厮打，他决意像布尔咬住浣熊那样，一口咬住自己的难题不放。道德问题，他暂且搁起，留待从长计议。但眼下，他绝望地、斗牛犬式地把牙关咬紧，把脚步放慢、放实、放到斗牛犬那份固执。在皮特·琼斯家吃过一顿难以下咽的晚饭，他来到了拼字学校——汉娜没来，人人又为失窃的事激动，拼字学校开得兴味索然。半个晚上都耗在一小团一小团的窃窃私语里。皮特·琼斯把那位受害的「荷兰佬」置于自己特别的照管之下。
 
 ===Original===
 “I s’pose,” said Pete, “that them air fellers what robbed your house must a come down from Jinkins Run. They’re the blamedest set up there I ever see.”
@@ -902,7 +902,7 @@ And Betsey Short, who had found the whole affair very funny, was transported wit
 ===Chinese===
 「俺琢磨，」皮特说，「抢你家的那帮家伙，准是从金金斯溪（Jinkins Run）那边下来的。那一带的货色，是俺这辈子见过最操蛋的一窝。」
 
-「是——呀，」施罗德（Schroeder）说，「可是金金斯的伙计怎么地晓得我要把草场卖给乡绅，嘿？他们怎么地晓得乡绅要拿现款付我三百块——嘿？」
+「是——呀，」施罗德（Schroeder）说，「可是金金斯的伙计怎么地晓得我要把草场卖给治安官，嘿？他们怎么地晓得治安官要拿现款付我三百块——嘿？」
 
 「咱们这地界里有些恶棍，跟金金斯溪是一伙的，俺敢拿一匹马打赌。」皮特说。拉尔夫暗想，不知他敢不敢拿那匹左前脚和鼻子都是白色的马来赌。「这么着，」皮特说，「要是叫俺逮着那个帮这帮恶棍抢咱们乡亲的家伙，俺乐意搭把手，把他吊上最近的一棵树。」
 
@@ -948,13 +948,13 @@ But to Ralph, lying there in the still darkness, with his conscience as wide awa
 
 可是对躺在死寂黑暗里的拉尔夫来说——他的良心大睁着眼，仿佛就是末日审判——他明白，等良心的声音一钝，这更好的天性便必然这样溃堤，这里头有一种说不出的可怕，于是他四下里寻求帮助。他起初没有想到上帝；可是他想起了一个风尘仆仆的加利利庄稼人：饥饿、困倦、疲乏、受试探、遭熬炼，跟旁人一样，身子里却存着一种奇异的、属天的得胜，凡邪恶的，他一到，便都被克伏。他想起祂怎样向每一个无助者伸出手来，怎样做一切软弱者的帮助者。于是他从灵魂的深处向那位帮助者呼求，并且得了安慰。不是得胜——是比得胜更好的东西：力量。就这样，没有半点细抠神学名目的念头，也做梦想不到这是一场宗教经历的起头，他找到了他所需要的：帮助。而那位帮助者，叫祂所亲爱的安然睡了。
 
-## IX Has God Forgotten Shocky? / 上帝忘掉肖基了吗？
+## IX Has God Forgotten Shocky? / 九 上帝忘掉肖基了吗？
 
 ===Original===
 “Pap wants to know ef you would spend to-morry and Sunday at our house?” said one of Squire Hawkins’s girls, on the very next evening, which was Friday. The old Squire was thoughtful enough to remember that Ralph would not find it very pleasant “boarding out” all the time he was entitled to spend at Pete Jones’s. For in view of the fact that Mr. Pete Jones sent seven children to the school, the “master” in Flat Creek district was bound to spend two weeks in that comfortable place, sleeping in a preoccupied bed, in the “furdest corner,” with insufficient cover, under an insufficient roof, and eating floating islands of salt pork fished out of oceans of hot lard. Ralph was not slow to accept the relief offered by the hospitable justice of the peace, whose principal business seemed to be the adjustment of the pieces of which he was composed. And as Shocky traveled the same road, Ralph took advantage of the opportunity to talk with him. The master could not dismiss Hannah wholly from his mind. He would at least read the mystery of her life, if Shocky could be prevailed on to furnish the clue.
 
 ===Chinese===
-「俺爹想问问你，明儿个和礼拜天，肯不肯上俺家去过？」第二天傍晚——那是礼拜五——霍金斯乡绅（Squire Hawkins）家的一位姑娘这么问。老乡绅心思周到，想到拉尔夫在皮特·琼斯（Pete Jones）家该搭伙的那段日子若全靠「外宿」打发，怕不会好过。因为皮特·琼斯先生送了七个孩子上学，弗拉特溪学区的「老师」按规定就得在那户舒坦人家住上两星期：睡一张被人先睡过的床，睡在「顶里头的角落」，盖的不够厚，房顶也不严实，吃的是从滚烫猪油的大洋里捞出来的咸肉浮岛。这位好客的治安法官递来解围的好意，拉尔夫一点也没有迟疑就接下了——这位法官的主要营生，似乎就是把他浑身上下的零件逐一调摆妥帖。而肖基走的是同一条路，拉尔夫便趁这个机会跟他说话。老师的心里放不下汉娜。哪怕肖基肯提供线索，让他至少读懂她生命里的谜也好。
+「俺爹想问问你，明儿个和礼拜天，肯不肯上俺家去过？」第二天傍晚——那是礼拜五——霍金斯治安官（Squire Hawkins）家的一位姑娘这么问。老治安官心思周到，想到拉尔夫在皮特·琼斯（Pete Jones）家该搭伙的那段日子若全靠「外宿」打发，怕不会好过。因为皮特·琼斯先生送了七个孩子上学，弗拉特溪学区的「老师」按规定就得在那户舒坦人家住上两星期：睡一张被人先睡过的床，睡在「顶里头的角落」，盖的不够厚，房顶也不严实，吃的是从滚烫猪油的大洋里捞出来的咸肉浮岛。这位好客的治安法官递来解围的好意，拉尔夫一点也没有迟疑就接下了——这位法官的主要营生，似乎就是把他浑身上下的零件逐一调摆妥帖。而肖基走的是同一条路，拉尔夫便趁这个机会跟他说话。老师的心里放不下汉娜。哪怕肖基肯提供线索，让他至少读懂她生命里的谜也好。
 
 ===Original===
 “Poor old tree!” said Shocky, pointing to a crooked and gnarled elm standing by itself in the middle of a field. For when the elm, naturally the most graceful of trees, once gets a “bad set,” it can grow to be the most deformed. This solitary tree had not a single straight limb.
@@ -994,7 +994,7 @@ And then they walked on in silence a minute. Presently Shocky began looking up i
 “Kind o’ bad and lonesome, and like as if I wanted to die, you know. Felt that way ever sence they put my father into the graveyard, and sent my mother to the poorhouse and Hanner to ole Miss Means’s. What kind of a place is a poorhouse? Is it a poorer place than Means’s? I wish I was dead and one of them clouds was a-carryin’ me and Hanner and mother up to where father’s gone, you know! I wonder if God forgets all about poor folks when their father dies and their mother gits into the poorhouse? Do you think He does? Seems so to me. Maybe God lost track of my father when he come away from England and crossed over the sea. Don’t nobody on Flat Creek keer fer God, and I guess God don’t keer fer Flat Creek. But I would, though, ef he’d git my mother out of the poorhouse and git Hanner away from Means’s, and let me kiss my mother every night, you know, and sleep on my Hanner’s arm, jes like I used to afore father died, you see.”
 
 ===Chinese===
-「就是有点难受、有点孤单，就像想死掉算了，你知道的。打从他们把我爹埋进墓地、把我娘送进贫民院、把汉娜送到老米恩斯太太家那天起，我就一直是这个滋味。贫民院是个什么样的地方？比米恩斯家还穷的地方吗？我恨不得自己死了，有一朵云把我、汉娜和娘一起接到爹去了的地方，你知道的！我不知道，穷人家的爹死了、娘进了贫民院，上帝是不是就把这家人忘得一干二净？你说他会不会？我瞧着像。兴许我爹当年离开英国、漂洋过海过来的时候，上帝就跟丢了他。弗拉特溪上没有一个人把上帝放在心上，我猜上帝也不把弗拉特溪放在心上。可我还是愿意把上帝放在心上，只要他把娘从贫民院里弄出来，把汉娜从米恩斯家弄出来，让我每天夜里亲亲娘，睡在我汉娜的胳膊上，就像爹没死的时候那样，你瞧。」
+「就是有点难受、有点孤单，就像想死掉算了，你知道的。打从他们把我爹埋进墓地、把我娘送进济贫院、把汉娜送到老米恩斯太太家那天起，我就一直是这个滋味。济贫院是个什么样的地方？比米恩斯家还穷的地方吗？我恨不得自己死了，有一朵云把我、汉娜和娘一起接到爹去了的地方，你知道的！我不知道，穷人家的爹死了、娘进了济贫院，上帝是不是就把这家人忘得一干二净？你说他会不会？我瞧着像。兴许我爹当年离开英国、漂洋过海过来的时候，上帝就跟丢了他。弗拉特溪上没有一个人把上帝放在心上，我猜上帝也不把弗拉特溪放在心上。可我还是愿意把上帝放在心上，只要他把娘从济贫院里弄出来，把汉娜从米恩斯家弄出来，让我每天夜里亲亲娘，睡在我汉娜的胳膊上，就像爹没死的时候那样，你瞧。」
 
 ===Original===
 Ralph wanted to speak, but he couldn’t. And so Shocky, with his eyes looking straight ahead, and as if forgetting Ralph’s presence, told over the thoughts that he had often talked over to the fence-rails and the trees. “It was real good in Mr. Pearson to take me, wasn’t it? Else I’d a been bound out tell I was twenty-one, maybe, to some mean man like Ole Means. And I a’n’t but seven. And it would take me fourteen years to git twenty-one, and I never could live with my mother again after Hanner gets done her time. ’Cause, you see, Hanner’ll be through in three more year, and I’ll be ten and able to work, and we’ll git a little place about as big as Granny Sanders’s, and﻿—”
@@ -1006,9 +1006,9 @@ What took Ralph’s breath was to find Dr. Small’s fine, faultless horse stand
 ===Chinese===
 拉尔夫想说话，却说不出来。于是肖基眼睛望着正前方，像是忘了拉尔夫就在身边，把那些他常常讲给篱笆桩子和树木听的念头，一一数了出来。「皮尔逊先生肯收留我，真是天大的好心，是不是？不然我兴许要被卖身帮工到二十一岁，给老米恩斯那样刻薄的人干活。我今年才七岁。到二十一岁还得熬十四年；那样的话，等汉娜满期之后，我就再也不能跟娘一块儿过日子了。因为，你瞧，汉娜再有三年就满期，那时我十岁，能干活了，我们就能置一个小地方，跟桑德斯婆婆（Granny Sanders）家差不多大，还有——」
 
-那天下午肖基后来还说了些什么，拉尔夫一个字也没听进去。因为就在他们眼前，立着桑德斯婆婆的圆木小屋：屋前立着一排高高的向日葵秆，如今枯死了；矮门边放着一口接雨水的大桶，篱笆旁是一炉灰桶。屋里独住着那个干瘪的老妖婆，她那副丑相，倒让她得了个近乎通晓神鬼的名声。她一身兼作医生和报纸：采集并散布草药，也采集并散布家长里短。无论从哪方面说，她都是这一带精神生活里少不了的人物。至于她的医道，我们不便置评，因为她那些「草头药」（yarbs），在科学的药典里是查不到的。
+那天下午肖基后来还说了些什么，拉尔夫一个字也没听进去。因为就在他们眼前，立着桑德斯婆婆的圆木小屋：屋前立着一排高高的向日葵秆，如今枯死了；矮门边放着一口接雨水的大桶，篱笆旁是一口灰桶。屋里独住着那个干瘪的老妖婆，她那副丑相，倒让她得了个近乎通晓神鬼的名声。她一身兼作医生和报纸：采集并散布草药，也采集并散布家长里短。无论从哪方面说，她都是这一带精神生活里少不了的人物。至于她的医道，我们不便置评，因为她那些「草头药」（yarbs），在科学的药典里是查不到的。
 
-叫拉尔夫倒吸一口凉气的是，斯莫尔医生那匹漂亮无瑕的马正拴在门前。亨利·斯莫尔（Henry Small）来看这个老巫婆做什么？
+叫拉尔夫倒吸一口凉气的是，斯莫尔大夫那匹漂亮无瑕的马正拴在门前。亨利·斯莫尔（Henry Small）来看这个老巫婆做什么？
 
 ## X The Devil of Silence / 十 沉默的魔鬼
 
@@ -1164,7 +1164,7 @@ He had not spoken twenty words, but he had satisfied the newsmonger of Flat Cree
 
 他统共没说上二十个字，却让弗拉特溪这位包打听的婆婆信定了：拉尔夫在家乡就是个坏种，眼下这桩盗窃案，也犯得着疑他。
 
-## XI Miss Martha Hawkins / 玛莎·霍金斯小姐
+## XI Miss Martha Hawkins / 十一 玛莎·霍金斯小姐
 
 ===Original===
 “It’s very good for the health to dig in the elements. I was quite emaciated last year at the East, and the doctor told me to dig in the elements. I got me a florial hoe and dug, and it’s been most excellent for me.”18 Time, the Saturday following the Friday on which Ralph kept Shocky company as far as the “forks” near Granny Sanders’s house. Scene, the Squire’s garden. Ralph helping that worthy magistrate perform sundry little jobs such as a warm winter day suggests to the farmer. Miss Martha Hawkins, the Squire’s niece, and his housekeeper in his present bereaved condition, leaning over the palings﻿—pickets she called them﻿—of the garden fence, talking to the master. Miss Hawkins was recently from Massachusetts. How many people there are in the most cultivated communities whose education is partial!
@@ -1172,7 +1172,7 @@ He had not spoken twenty words, but he had satisfied the newsmonger of Flat Cree
 “It’s very common for schoolmaster to dig in the elements at the East,” proceeded Miss Martha. Like many other people born in the celestial empires (of which there are three﻿—China, Virginia, Massachusetts), Miss Martha was not averse to reminding outside barbarians of her good fortune in this regard. It did her good to speak of the East.
 
 ===Chinese===
-「在元素里刨土，对身体大有好处。我去年在东部的时候瘦得不成样子，医生就嘱咐我在元素里刨土。我置了一把花锄，刨啊刨的，对我真是再好没有了。」18 时间：礼拜五拉尔夫陪肖基走到桑德斯婆婆家附近那个「岔路口」之后的礼拜六。地点：乡绅家的园子。拉尔夫帮那位可敬的法官做些零活——暖和的冬日会让庄稼人想起来的那些零活。玛莎·霍金斯小姐，乡绅的侄女，如今乡绅丧妻，便由她主持家务；她正倚在菜园栅栏——她管栅栏木条叫「尖桩」——上，跟老师说话。霍金斯小姐新近才从马萨诸塞来。最有教养的社群里，教育残缺不全的人何其多啊！
+「在元素里刨土，对身体大有好处。我去年在东部的时候瘦得不成样子，医生就嘱咐我在元素里刨土。我置了一把花锄，刨啊刨的，对我真是再好没有了。」18 时间：礼拜五拉尔夫陪肖基走到桑德斯婆婆家附近那个「岔路口」之后的礼拜六。地点：治安官家的园子。拉尔夫帮那位可敬的法官做些零活——暖和的冬日会让庄稼人想起来的那些零活。玛莎·霍金斯小姐，治安官的侄女，如今治安官丧妻，便由她主持家务；她正倚在菜园栅栏——她管栅栏木条叫「尖桩」——上，跟老师说话。霍金斯小姐新近才从马萨诸塞来。最有教养的社群里，教育残缺不全的人何其多啊！
 
 「在东部，老师们在元素里刨土，是顶平常的事。」玛莎小姐接着说。生在天朝上国的人（天朝上国世上共有三个——中国、弗吉尼亚、马萨诸塞）多半有个通病，就是爱在外邦蛮子跟前念叨自己这方面的好福气，玛莎小姐也不例外。说说东部，对她身心有益。
 
@@ -1182,9 +1182,9 @@ Now Ralph was amused with Miss Martha. She really had a good deal of intelligenc
 “When I was to Bosting﻿—” Miss Martha was *to* Boston only once in her life, but as her visit to that sacred city was the most important occurrence of her life, she did not hesitate to air her reminiscences of it frequently. “When I was to Bosting,” she was just saying, when, following the indication of Ralph’s eyes, she saw Bud coming up the hill near Squire Hawkins’s house. Bud looked red and sulky, and to Ralph’s and Miss Martha Hawkins’s polite recognitions he returned only a surly nod. They both saw that he was angry. Ralph was able to guess the meaning of his wrath.
 
 ===Chinese===
-跟玛莎小姐在一起，拉尔夫觉得挺有意思。她虽然做作，人却实在聪明，同她说话既有趣又解闷。这能让他暂时忘掉汉娜、巴德、劫案和其余的一切；而她好不容易逮着一个能被打动的人，欢喜得趁拉尔夫干活也跑出来聊天。可偏偏在这个当口，老师对她那些有趣的高论不那么着迷，对那些逗笑的妙语也不那么开怀了。他望见一个人顺着大路过来，骑着一匹马，还牵着一匹，离老远就认出了那两匹马。来的准是巴德，骑着米恩斯家的栗色母马，牵着自己的沙毛马驹。巴德是去磨坊了；磨坊主自己只养了一匹瞎眼老马，所以巴德必须带两匹去。转动那座磨坊得用三匹马：瞎眼老马只够磨谷子的，另外两匹是用来克服那台笨机器的摩擦力的。可拉尔夫心里想的既不是马力磨坊，也不是那两匹马。打从礼拜三晚上送汉娜离开拼字赛回家之后，他就没见过巴德·米恩斯。倘若他对米兰迪那番话还有半点疑心，巴德不来上学这件事也早把疑心扫光了。
+跟玛莎小姐在一起，拉尔夫觉得挺有意思。她虽然做作，人却实在聪明，同她说话既有趣又解闷。这能让他暂时忘掉汉娜、巴德、劫案和其余的一切；而她好不容易逮着一个能被打动的人，欢喜得趁拉尔夫干活也跑出来聊天。可偏偏在这个当口，老师对她那些有趣的高论不那么着迷，对那些逗笑的妙语也不那么开怀了。他望见一个人顺着大路过来，骑着一匹马，还牵着一匹，离老远就认出了那两匹马。来的准是巴德，骑着米恩斯家的栗色母马，牵着自己的沙毛马驹。巴德是去磨坊了；磨坊主自己只养了一匹瞎眼老马，所以巴德必须带两匹去。转动那座磨坊得用三匹马：瞎眼老马只够磨谷子的，另外两匹是用来克服那台笨机器的摩擦力的。可拉尔夫心里想的既不是马力磨坊，也不是那两匹马。打从礼拜三晚上送汉娜离开拼字学校回家之后，他就没见过巴德·米恩斯。倘若他对米兰迪那番话还有半点疑心，巴德不来上学这件事也早把疑心扫光了。
 
-「我在波士顿那阵——」玛莎小姐一辈子只*去过*一次波士顿，不过既然那趟圣地之行是她生平头等大事，她也就毫不客气，动不动就要翻出来讲讲。「我在波士顿那阵，」她正说到这儿，顺着拉尔夫的眼光一望，看见巴德正走上霍金斯乡绅家旁边那道坡。巴德涨红着脸，一脸愠色；拉尔夫和玛莎·霍金斯小姐客客气气地跟他打招呼，他只闷闷地点了一下头。两人都看得出他在生气。拉尔夫猜得到他这火气的来路。
+「我在波士顿那阵——」玛莎小姐一辈子只*去过*一次波士顿，不过既然那趟圣地之行是她生平头等大事，她也就毫不客气，动不动就要翻出来讲讲。「我在波士顿那阵，」她正说到这儿，顺着拉尔夫的眼光一望，看见巴德正走上霍金斯治安官家旁边那道坡。巴德涨红着脸，一脸愠色；拉尔夫和玛莎·霍金斯小姐客客气气地跟他打招呼，他只闷闷地点了一下头。两人都看得出他在生气。拉尔夫猜得到他这火气的来路。
 
 ===Original===
 Toward evening Ralph strolled through the Squire’s cornfield toward the woods. The memory of the walk with Hannah was heavy upon the heart of the young master, and there was comfort in the very miserableness of the cornstalks with their disheveled blades hanging like tattered banners and rattling discordantly in the rising wind. Wandering without purpose, Ralph followed the rows of stalks first one way and then the other in a zigzag line, turning a right angle every minute or two. At last he came out in a woods mostly of beech, and he pleased his melancholy fancy by kicking the dry and silky leaves before him in billows, while the soughing of the wind through the long, vibrant boughs and slender twigs of the beech forest seemed to put the world into the wailing minor key of his own despair.
@@ -1192,7 +1192,7 @@ Toward evening Ralph strolled through the Squire’s cornfield toward the woods.
 What a fascination there is in a path come upon suddenly without a knowledge of its termination! Here was one running in easy, irregular curves through the wood, now turning gently to the right in order to avoid a stump, now swaying suddenly to the left to gain an easier descent at a steep place, and now turning wantonly to the one side or the other, as if from very caprice in the man who by idle steps unconsciously marked the line of the footpath at first. Ralph could not resist the impulse﻿—who could?﻿—to follow the path and find out its destination, and following it he came presently into a lonesome hollow, where a brook gurgled among the heaps of bare limestone rocks that filled its bed. Following the path still, he came upon a queer little cabin built of round logs, in the midst of a small garden-patch enclosed by a brush fence. The stick chimney, daubed with clay and topped with a barrel open at both ends, made this a typical cabin.
 
 ===Chinese===
-傍晚时分，拉尔夫信步穿过乡绅家的玉米地，朝树林走去。与汉娜同路的那段记忆沉沉压在年轻老师的心上；玉米秆那副可怜相反倒给人安慰——披散的叶子像扯烂的旗子挂着，在渐起的风里飒啦啦地响得不成调子。拉尔夫漫无目的地走着，顺着一行行玉米秆先走这边、又走那边，走出一条之字线，每一两分钟拐一个直角。最后他走进一片以山毛榉为主的树林。他把面前干燥柔滑的落叶踢成一浪一浪，让忧郁的幻想得了些快意；风穿过山毛榉林那长长颤动的枝干和纤细的枝梢，发出呜呜的声响，仿佛把整个世界都调成了他自己绝望的那支哀婉小调。
+傍晚时分，拉尔夫信步穿过治安官家的玉米地，朝树林走去。与汉娜同路的那段记忆沉沉压在年轻老师的心上；玉米秆那副可怜相反倒给人安慰——披散的叶子像扯烂的旗子挂着，在渐起的风里飒啦啦地响得不成调子。拉尔夫漫无目的地走着，顺着一行行玉米秆先走这边、又走那边，走出一条之字线，每一两分钟拐一个直角。最后他走进一片以山毛榉为主的树林。他把面前干燥柔滑的落叶踢成一浪一浪，让忧郁的幻想得了些快意；风穿过山毛榉林那长长颤动的枝干和纤细的枝梢，发出呜呜的声响，仿佛把整个世界都调成了他自己绝望的那支哀婉小调。
 
 一条小路突兀地出现在眼前，又不知通向哪里——这里头自有一种叫人着迷的劲儿！眼前这一条，就在林子里画着舒展而不规则的曲线：一会儿为绕开一个树桩轻轻右转，一会儿为在陡处寻个好下脚又猛地左摆，一会儿又任性地歪向这一边或那一边，仿佛当初那个闲步踏出这条路来的人，走的每一步都由着性子。拉尔夫忍不住想顺着这条路走到头，看看它通到哪里——谁能忍得住呢？——走着走着，他来到一处冷清的洼地，一条小溪在塞满河床的成堆裸露石灰岩间汩汩作响。再顺着路走，他撞见一座古怪的小圆木屋，坐落在灌木篱笆围起来的一小片园地当中。枝条搭的烟囱抹着泥，顶上安一只两头打通的木桶——这就成了一座再典型不过的小木屋。
 
@@ -1234,7 +1234,7 @@ Here the old basket-maker lifted his head from his work, and said: “Pshaw! tha
 Ralph shivered a little. The horse with the white forefoot and white nose galloped before his eyes again.
 
 ===Chinese===
-「自私！俺可不自私！」这嗓门让拉尔夫都打了个哆嗦。「你爹是个倒霉的英国佬。一八一二年打仗那阵，俺跟红袄子兵交过手，就是那天夜里在伦迪巷（Lundy’s Lane），叫一个该死的红袄子一刺刀正正戳穿了这条腿，废了；可俺的战友结果了他，想起这事心里总算舒坦。俺不喜欢你爹，就因为他是英国佬。可他要真死在咱这块自由的土地上，身边连个给他递口水的人都没有，那俺往后坐在七月四日烧烤会的主席台上、举着这条木腿好让小伙子们喝彩的时候，脸往哪儿搁？俺这辈子干过的顶自私的事，就是这一件。照俺的说法，咱们人人自私。」
+「自私！俺就是自私！」这嗓门让拉尔夫都打了个哆嗦。「你爹是个倒霉的英国佬。一八一二年打仗那阵，俺跟红袄子兵交过手，就是那天夜里在伦迪巷（Lundy’s Lane），叫一个该死的红袄子一刺刀正正戳穿了这条腿，废了；可俺的战友结果了他，想起这事心里总算舒坦。俺不喜欢你爹，就因为他是英国佬。可他要真死在咱这块自由的土地上，身边连个给他递口水的人都没有，那俺往后坐在七月四日烧烤会的主席台上、举着这条木腿好让小伙子们喝彩的时候，脸往哪儿搁？俺这辈子干过的顶自私的事，就是这一件。照俺的说法，咱们人人自私。」
 
 「那天夜里你收留我的时候，你可不自私，你知道的。」肖基的脸上放光，满是感激。
 
@@ -1264,7 +1264,7 @@ Ralph shivered a little. The horse with the white forefoot and white nose gallop
 ===Chinese===
 「可你收留我的时候就是不自私。」肖基咬定这一点，寸步不让。
 
-「自私，俺就是自私，你这小白毛傻小子！俺收留你可不是因为俺心善，一点也不是。俺恨透了管贫民院的比尔·琼斯，俺也知道他跟皮特早晚会把你卖身给他们那一伙里的什么人，俺不想这个世上再多养出几个贼来；所以那天夜里，你娘——可怜的瞎子！——由你牵着，一路摸到俺这儿来，说：『皮尔逊先生，你是我仅有的朋友了，求你救救我的孩子。』你瞧，俺收留你的时候，自私得不能再自私了。你娘哭，把俺也哭得掉泪。照俺的说法，咱们事事都自私。咱们可不就是这么回事嘛，霍金斯小姐；只是有时候俺几乎要当你真是个大善人——要不是俺知道咱们人人自私的话。」
+「自私，俺就是自私，你这小白毛傻小子！俺收留你可不是因为俺心善，一点也不是。俺恨透了管济贫院的比尔·琼斯，俺也知道他跟皮特早晚会把你卖身给他们那一伙里的什么人，俺不想这个世上再多养出几个贼来；所以那天夜里，你娘——可怜的瞎子！——由你牵着，一路摸到俺这儿来，说：『皮尔逊先生，你是我仅有的朋友了，求你救救我的孩子。』你瞧，俺收留你的时候，自私得不能再自私了。你娘哭，把俺也哭得掉泪。照俺的说法，咱们事事都自私。咱们可不就是这么回事嘛，霍金斯小姐；只是有时候俺几乎要当你真是个大善人——要不是俺知道咱们人人自私的话。」
 
 ## XII The Hardshell Preacher / 十二 硬壳派传道人
 
@@ -1336,7 +1336,7 @@ In reporting a single specimen passage of Mr. Bosaw’s sermon, I shall not take
 Alas! Hartsook found no spiritual edification there, and he was in no mood to be amused. And so, while the sermon drew on through two dreary hours, he forgot the preacher in noticing a bright green lizard which, having taken up its winter quarters behind the tin candlestick that hung just back of the preacher’s head, had been deceived by the genial warmth coming from the great box-stove, and now ran out two or three feet from his shelter, looking down upon the red-nosed preacher in a most confidential and amusing manner. Sometimes he would retreat behind the candlestick, which was not twelve inches from the preacher’s head, and then rush out again. At each reappearance Betsey Short would stuff her handkerchief into her mouth and shake in a most distressing way. Shocky wondered what the lizard was winking at the preacher about. And Miss Martha thought that it reminded her of a lizard that she see at the East, the time she was to Bosting, in a jar of alcohol in the Natural History Rooms. The Squire was not disappointed in his anticipation that Mr. Bosaw would attack his denomination with some fury. In fact, the old preacher outdid himself in his violent indignation at “these people that follow Campbell-ah, that thinks-ah that obejience-ah will save ’em-ah and that belongs-ah to temp’rince societies-ah and Sunday-schools-ah, and them air things-ah, that’s not ortherized in the Bible-ah, but comes of the devil-ah, and takes folks as belongs to ’em to hell-ah.”
 
 ===Chinese===
-唉！哈特索克在那儿没寻着半点灵性的造就，他也没兴致发笑。于是，讲道在两个凄闷的钟头里往前磨，他把传道人忘在了脑后，只顾端详一只翠绿的小蜥蜴。这蜥蜴把过冬的窝安在传道人脑袋正后上方挂着的白铁烛台后头，让大铁炉子透出来的暖意骗了，如今从藏身处跑出两三英尺，居高临下地望着那个红鼻子传道人，那副推心置腹的滑稽相就别提了。它时而缩回烛台后头——那儿离传道人的脑袋不到一英尺——时而又冲出来。它每冒一回头，贝琪·肖特就把手绢往嘴里一塞，抖得死去活来。肖基纳闷，蜥蜴朝传道人眨巴眼是为个啥。玛莎小姐则想起来了，这叫她想起她在东部见过的一只蜥蜴——就是她上波士顿去的那回，在自然史陈列馆一瓶酒精里泡着的那只。治安官没白指望：博索先生果然要朝着他的教派轰一通。果然，老传道人抡圆了怒火，痛骂「那些跟从坎伯尔啊的人，那些以为啊顺从啊能救他们啊、加入了啊戒酒会啊和主日学啊还有这些个名堂啊的人，这些名堂啊圣经里没有啊，不是圣经啊授权的啊，是从魔鬼那儿来的啊，把属于它们的人统统带进地狱啊」，这一回真是超水平发挥。
+唉！哈茨克在那儿没寻着半点灵性的造就，他也没兴致发笑。于是，讲道在两个凄闷的钟头里往前磨，他把传道人忘在了脑后，只顾端详一只翠绿的小蜥蜴。这蜥蜴把过冬的窝安在传道人脑袋正后上方挂着的白铁烛台后头，让大铁炉子透出来的暖意骗了，如今从藏身处跑出两三英尺，居高临下地望着那个红鼻子传道人，那副推心置腹的滑稽相就别提了。它时而缩回烛台后头——那儿离传道人的脑袋不到一英尺——时而又冲出来。它每冒一回头，贝琪·肖特就把手绢往嘴里一塞，抖得死去活来。肖基纳闷，蜥蜴朝传道人眨巴眼是为个啥。玛莎小姐则想起来了，这叫她想起她在东部见过的一只蜥蜴——就是她上波士顿去的那回，在自然史陈列馆一瓶酒精里泡着的那只。治安官没白指望：博索先生果然要朝着他的教派轰一通。果然，老传道人抡圆了怒火，痛骂「那些跟从坎伯尔啊的人，那些以为啊顺从啊能救他们啊、加入了啊戒酒会啊和主日学啊还有这些个名堂啊的人，这些名堂啊圣经里没有啊，不是圣经啊授权的啊，是从魔鬼那儿来的啊，把属于它们的人统统带进地狱啊」，这一回真是超水平发挥。
 
 ===Original===
 As they came out the door Ralph rallied enough to remark: “He did attack your people, Squire.”
@@ -1372,11 +1372,11 @@ And all that day things looked black. Ralph’s countenance was cold and hard as
 School was dismissed, and Ralph, instead of returning to the Squire’s, set out for the village of Clifty, a few miles away. No one knew what he went for, and some suggested that he had “sloped.”
 
 ===Chinese===
-学校星期一傍晚照常放了学。男孩子们成堆成堆地嘀咕了一整天。全亏那位瘦削而果决的年轻老师眼里养着一条斗牛犬，才压住了那场越涌越高的风浪。一个在家里失了道义撑腰的老师，是管不长久一所学校的。拉尔夫在学区里的人缘算是丢尽了，糟糕的是他掐不准这股阴风打哪一面来——只有一条拿得稳：里头有斯莫尔的手脚。连汉娜也怠慢了他——星期一早上，他去明斯家领那点儿该他的束脩的时候。
+学校星期一傍晚照常放了学。男孩子们成堆成堆地嘀咕了一整天。全亏那位瘦削而果决的年轻老师眼里养着一条斗牛犬，才压住了那场越涌越高的风浪。一个在家里失了道义撑腰的老师，是管不长久一所学校的。拉尔夫在学区里的人缘算是丢尽了，糟糕的是他掐不准这股阴风打哪一面来——只有一条拿得稳：里头有斯莫尔的手脚。连汉娜也怠慢了他——星期一早上，他去米恩斯家领那点儿该他的束脩的时候。
 
 他原等着他们来求圣诞节的假。这种假要从老师的工时里扣，而孩子们照老规矩，谁不肯放假，圣诞节和元旦一大早就把他「关在校门外」，撵他走。拉尔夫原打算只要开口就放假，可没人开口。汉克·班塔是这回哗变的主谋，他还设法把闷声不响的巴德——他今早也在场——拉了进去。凭良心说，巴德主张先礼后兵，先走个请求的过场再使非常手段，可被大伙儿压了下去。他郑重其事地发表意见说：老师精得很，横竖他们总有法子输；可只要老师别瘦成那副样子——瘦得叫他觉得像在打一个小娃娃——给两个铜子儿他也肯揍老师一顿。
 
-那一整天，天色都是黑的。拉尔夫的脸又冷又硬，像石头，肖基坐在位子上直打哆嗦。贝特西·肖特比平时嗤嗤笑得更勤了。就是闹一场暴动、出一桩人命，在她看来也不过是个乐子。
+那一整天，天色都是黑的。拉尔夫的脸又冷又硬，像石头，肖基坐在位子上直打哆嗦。贝琪·肖特比平时嗤嗤笑得更勤了。就是闹一场暴动、出一桩人命，在她看来也不过是个乐子。
 
 放了学，拉尔夫没回治安官家，却动身往几英里外的克利夫蒂村子去了。没人知道他去干什么，有人说他「溜之大吉」了。
 
@@ -1436,7 +1436,7 @@ Ralph’s voice was now heard, demanding that the door be opened.
 ===Chinese===
 有些家长也「碰巧」打这儿过，停下来看热闹，拿得准老师要是硬闯，巴德准揍他。斯莫尔呢，兴许是出诊去，在门前勒住了马。还是没有拉尔夫。差五分钟九点。这时有话传开了，说头天傍晚有人瞧见他去了克利夫蒂，一直没回来——其实拉尔夫回来了，在霍金斯治安官家过的夜。
 
-「老师来啦！」贝特西·肖特喊道——她站在外头道上，一会儿发抖，一会儿傻笑。只见拉尔夫这时从校舍旁的熬糖棚里钻出来，手里拿着一块木板。
+「老师来啦！」贝琪·肖特喊道——她站在外头道上，一会儿发抖，一会儿傻笑。只见拉尔夫这时从校舍旁的熬糖棚里钻出来，手里拿着一块木板。
 
 「嗬！嗬！」汉克笑道，「他想着把俺们熏出去呢。俺看他得发现俺们早有防备。」男孩们早把火压下去了，炉膛里如今只剩山核桃的热炭。
 
@@ -1462,7 +1462,7 @@ Mr. Pete Jones shouted “Gunpowder!” and set off down the road to be out of t
 
 「那招不顶用，」外头的皮特·琼斯笑道。他看明白了：没有烟。连巴德也开始指望拉尔夫这一回栽个跟头。老师这时已经骑在校舍的屋脊上。他从兜里掏出一个纸包，不慌不忙，把里头的东西顺着烟囱倒了下去。
 
-皮特·琼斯先生喊了一声「火药！」，撒腿顺大路跑开，躲爆炸去了。斯莫尔医生呢，大概是想起了他的病人没准要在他干坐着的当口咽气，也上马走了。
+皮特·琼斯先生喊了一声「火药！」，撒腿顺大路跑开，躲爆炸去了。斯莫尔大夫呢，大概是想起了他的病人没准要在他干坐着的当口咽气，也上马走了。
 
 ===Original===
 But Ralph emptied the paper, and laid the board over the chimney. What a row there was inside! The benches that were braced against the door were thrown down, and Hank Banta rushed out, rubbing his eyes, coughing frantically, and sure that he had been blown up. All the rest followed, Bud bringing up the rear sulkily, but coughing and sneezing for dear life. Such a smell of sulphur as came from that schoolhouse!
@@ -1486,7 +1486,7 @@ And Betsey giggled.
 ===Chinese===
 可拉尔夫把纸包倒净，拿木板往烟囱口上一盖。屋里那阵好乱！顶着门的条凳全被掀翻，汉克·班塔头一个冲出来，揉着眼、没命地咳嗽，一口咬定自己已经被炸上了天。其余的跟着一涌而出，巴德闷闷地殿后，却也拼了命地咳嗽打喷嚏。那校屋里冒出来的，好一股硫磺味儿！
 
-贝特西只得倚着栅栏，才笑得下去。
+贝琪只得倚着栅栏，才笑得下去。
 
 人一出来齐，拉尔夫掀掉烟囱上的木板，跳下地，走进校舍，打开了窗。学生们很快跟了进去，一切归于安静。
 
@@ -1500,7 +1500,7 @@ And Betsey giggled.
 
 米兰迪把她说不出口的爱，都望在了眼睛里。
 
-贝特西嗤嗤地笑。
+贝琪嗤嗤地笑。
 
 ## XIV A Crisis with Bud / 十四 与巴德的一场危机
 
@@ -1538,7 +1538,7 @@ The little poet came back and stood before him.
 ===Chinese===
 老师站起身，把手搁在肖基头上。是同病相怜，叫肖基这几句话噎得他这么厉害？还是他道出的那些奇思异想？还是想起肖基是汉娜的弟弟——汉娜如今离他那么、那么远！反正，肖基仰起脸来找他赖以为生的那点笑意时，看见老师那张本已硬得像石头似的脸松开了，还觉出手背上恰恰一滴热泪。
 
-「兴许上帝把您也忘了，」肖基半是自言自语地说。「您顶好离弗拉特克里克远远的。您瞧，这旮旯的人，上帝谁都忘。因为差不多谁也都把上帝忘了，除了博索先生；可俺寻思，像他那号人记着，上帝才不稀罕呢。反正俺要是上帝，俺就不稀罕，您知道吧。俺纳闷，人要是叫上帝忘了，往后会变成啥样？」肖基见老师又坐了回去，正呆呆望着炉火，便慢慢挪出了门。
+「兴许上帝把您也忘了，」肖基半是自言自语地说。「您顶好离弗拉特溪远远的。您瞧，这旮旯的人，上帝谁都忘。因为差不多谁也都把上帝忘了，除了博索先生；可俺寻思，像他那号人记着，上帝才不稀罕呢。反正俺要是上帝，俺就不稀罕，您知道吧。俺纳闷，人要是叫上帝忘了，往后会变成啥样？」肖基见老师又坐了回去，正呆呆望着炉火，便慢慢挪出了门。
 
 「肖基！」老师喊道。
 
@@ -1556,7 +1556,7 @@ It was after twelve o’clock on that Christmas day when Ralph put his head out 
 ===Chinese===
 「肖基，你可别想着上帝把你忘了。上帝到头来总会把事情理顺的。」可拉尔夫自己的信心正软弱，这话在他自己听来空洞又虚伪。上帝果真会把事情理顺吗？
 
-他坐着出了半天神，想叫自己信服他刚才对肖基说的那句话——上帝到头来果真会把事情理顺。要是巴德娶了汉娜，一切还会理顺吗？要是他背着洗不清的黑嫌疑被赶出弗拉特克里克，一切还会理顺吗？上帝管不管这些事？到底有没有上帝？还是疑心与信心那场老仗。等拉尔夫抬起头来，肖基已经走了。
+他坐着出了半天神，想叫自己信服他刚才对肖基说的那句话——上帝到头来果真会把事情理顺。要是巴德娶了汉娜，一切还会理顺吗？要是他背着洗不清的黑嫌疑被赶出弗拉特溪，一切还会理顺吗？上帝管不管这些事？到底有没有上帝？还是疑心与信心那场老仗。等拉尔夫抬起头来，肖基已经走了。
 
 接下来的一个钟头，拉尔夫打了他自己的那场哈米吉多顿老仗。我不去描写它。你会用你自己的法子去打，没有两场是一样的。要紧的是结局。你若像他那样收场——疑云散尽，对上帝的信靠得胜——那这场仗究竟摆出个什么阵势，都无关紧要了。自从雅各成了以色列，这样的较量就再没有两场相同，只有一点相同：不是得胜，就是败北。
 
@@ -1618,7 +1618,7 @@ The master took off his coat and showed his slender arms. Bud laid his off, and 
 
 「这我知道。」
 
-「哼，你真是俺这辈子见过的最有种的家伙。你要是光离俺的地界远点儿，俺一根汗毛也不碰你。可天底下随便哪个活人想横刀夺爱，俺不把他往死里揍个半死，就不算完。你瞧，俺早想跳出弗拉特克里克这道辙了。俺们弗拉特克里克这一带的，都是下等坯子。俺跟自个儿说，俺要争口气，活出个人样来，别学皮特·琼斯，别学俺爹，也别学这一带别的二流子、窝囊废。你一来，俺就说：来了一个能帮俺的。可你倒好，拿你的书本学问、城里做派干了啥？一上来就抢俺挑定的姑娘——俺挑她，就为着寻思她不是弗拉特克里克土生土长的，兴许能拉着一个爷们儿往上走！这下你明白了，谁想截俺的道，俺就凭这双胳膊，给他一顿顶顶结实的揍。」
+「哼，你真是俺这辈子见过的最有种的家伙。你要是光离俺的地界远点儿，俺一根汗毛也不碰你。可天底下随便哪个活人想横刀夺爱，俺不把他往死里揍个半死，就不算完。你瞧，俺早想跳出弗拉特溪这道辙了。俺们弗拉特溪这一带的，都是下等坯子。俺跟自个儿说，俺要争口气，活出个人样来，别学皮特·琼斯，别学俺爹，也别学这一带别的二流子、窝囊废。你一来，俺就说：来了一个能帮俺的。可你倒好，拿你的书本学问、城里做派干了啥？一上来就抢俺挑定的姑娘——俺挑她，就为着寻思她不是弗拉特溪土生土长的，兴许能拉着一个爷们儿往上走！这下你明白了，谁想截俺的道，俺就凭这双胳膊，给他一顿顶顶结实的揍。」
 
 ===Original===
 “But I haven’t tried to cut you out.”
@@ -1662,7 +1662,7 @@ Ralph grew red.
 
 「米兰迪说，你追的是汉娜。」拉尔夫说，一面恍恍惚惚地想把头绪拢起来。
 
-「米兰迪！我的老天爷！你信了米兰迪！好嘛！你听好了，哈茨克先生，你要是敢说俺妹妹撒谎，俺就揍得你那张皮连糠都兜不住。可是*俺*说句天知地知、你知俺知的话——明斯家米兰迪说的话，你可一句也别当真。她跟俺娘犯着傻，铁了心要把你勾到手。汉娜！哼，她是个顶好顶好的姑娘，你要她，俺让给你。俺对她压根儿没起过那个念头。可上礼拜四礼拜五俺没上学，在家剥玉米，预备礼拜六上磨坊。俺打治安官家门口过，瞅见你跟一个姑娘说话——那可是个真正的姑娘，你懂」——说到这儿巴德迟疑了，一脸傻相——「俺当时火冒三丈。」
+「米兰迪！我的老天爷！你信了米兰迪！好嘛！你听好了，哈茨克先生，你要是敢说俺妹妹撒谎，俺就揍得你那张皮连糠都兜不住。可是*俺*说句天知地知、你知俺知的话——米恩斯家米兰迪说的话，你可一句也别当真。她跟俺娘犯着傻，铁了心要把你勾到手。汉娜！哼，她是个顶好顶好的姑娘，你要她，俺让给你。俺对她压根儿没起过那个念头。可上礼拜四礼拜五俺没上学，在家剥玉米，预备礼拜六上磨坊。俺打治安官家门口过，瞅见你跟一个姑娘说话——那可是个真正的姑娘，你懂」——说到这儿巴德迟疑了，一脸傻相——「俺当时火冒三丈。」
 
 ===Original===
 Bud put on his coat.
@@ -1678,7 +1678,7 @@ The bright flame on the forestick, which Ralph had been watching, flickered and 
 
 拉尔夫穿上了上衣。
 
-于是两人握了握手，巴德出去了。拉尔夫坐着望炉火。如今再没有什么良心上的拦阻，拦着他去求汉娜了。搭在粗石柴架上的那根干柴，轰地蹿起火苗。拉尔夫·哈茨克心里那点闷着的希望，也这么轰了一下。他要是能赢得汉娜，汉娜就是他的。可是他又慢慢想起，自己在弗拉特克里克已经没了立足的地。旁证都朝着他来。汉娜显然也信了几分。斯莫尔还往外撒了些什么别的石头子儿，他不得而知。斯莫尔会不会去赢汉娜的心，赢了再随手丢掉，像他对付别人那样？至少，要叫这个帮工姑娘的心背离拉尔夫，他是不惜力气的。
+于是两人握了握手，巴德出去了。拉尔夫坐着望炉火。如今再没有什么良心上的拦阻，拦着他去求汉娜了。搭在粗石柴架上的那根干柴，轰地蹿起火苗。拉尔夫·哈茨克心里那点闷着的希望，也这么轰了一下。他要是能赢得汉娜，汉娜就是他的。可是他又慢慢想起，自己在弗拉特溪已经没了立足的地。旁证都朝着他来。汉娜显然也信了几分。斯莫尔还往外撒了些什么别的石头子儿，他不得而知。斯莫尔会不会去赢汉娜的心，赢了再随手丢掉，像他对付别人那样？至少，要叫这个抵债姑娘的心背离拉尔夫，他是不惜力气的。
 
 拉尔夫一直望着的那根柴上的亮火苗，摇了摇，暗下去了。
 
@@ -1716,7 +1716,7 @@ Ralph said that he did not belong to any church, and he was afraid he couldn’t
 “You see,” said Bud, “I wanted to git out of this low-lived, Flat Crick way of livin’. We’re a hard set down here, Mr. Hartsook. And I’m gittin’ to be one of the hardest of ’em. But I never could git no good out of Bosaw with his whisky and meanness. And I went to the Mount Tabor church concert. I heard a man discussin’ baptism, and regeneration, and so on. That didn’t seem no cure for me, I went to a revival over at Clifty. Well, ’twarn’t no use. First night they was a man that spoke about Jesus Christ in sech a way that I wanted to foller him everywhere. But I didn’t feel fit. Next night I come back with my mind made up that I’d try Jesus Christ, and see ef he’d have me. But laws! they was a big man that night that preached hell. Not that I don’t believe they’s a hell. They’s plenty not a thousand miles away as deserves it, and I don’t know as I’m too good for it myself. But he pitched it at us, and stuck it in our faces in sech a way that I got mad. And I says, Well, ef God sends me to hell he can’t make me holler ’nough nohow. You see my dander was up. And when my dander’s up, I wouldn’t gin up fer the devil his-self. The preacher was so insultin’ with his way of doin’ it. He seemed to be kind of glad that we was to be damned, and he preached somethin’ like some folks swears. It didn’t sound a bit like the Christ the little man preached about the night afore. So what does me and a lot of fellers do but slip out and cut off the big preacher’s stirrups, and hang ’em on to the rider of the fence, and then set his hoss loose! And from that day, sometimes I did, and sometimes I didn’t, want to be better. And today it seemed to me that you must know somethin’ as would help me.”
 
 ===Chinese===
-「你瞧，」巴德说，「俺想跳出这种下三滥的弗拉特溪活法。俺们这一带的人都是些硬茬儿，哈特索克先生，而俺眼看要变成硬茬儿里最硬的一个。可俺从博索和他的威士忌跟那下三滥的做派里，从来榨不出半点儿好处。俺去听过他泊山教堂的礼拜。俺听一个人讨论洗礼呀、重生呀这一套。那玩意儿治不了俺的病。俺又到克利夫蒂那边赶了一场奋兴布道会。嘿，也没用。头天晚上有个人讲耶稣基督，讲得俺恨不得跟着他走遍天涯。可俺觉得自己不配。第二天晚上俺又去了，拿定了主意要试一试耶稣基督，看祂肯不肯要俺。可是老天爷！那晚来了个大人物，讲地狱。倒不是俺不信有地狱。离俺不出一千英里远的地方，有的是该下地狱的，俺也不知道俺自己是不是就金贵得下不去。可他把那话朝俺们劈头砸过来，往俺们脸上戳，戳得俺火冒三丈。俺就说：哼，上帝要是送俺下地狱，他也休想叫俺喊一声饶。你瞧，俺的火气上来了。俺火一上来，就是魔鬼本尊来了俺也不让。那传道人干这事的手法太气人。他好像巴不得俺们下地狱似的，讲起道来跟有些人骂街一个样。听着一点儿也不像头天晚上那小个子讲的基督。于是你猜俺跟一帮伙计干了啥？俺们溜了出去，把那大个子传道人的马镫割了下来，挂到栅栏顶上那根横杆上，再把他的马撒了缰！打那天起，俺有时想学好，有时又不想了。今天俺寻思，你肚里准是有点儿什么，能帮得了俺。」
+「你瞧，」巴德说，「俺想跳出这种下三滥的弗拉特溪活法。俺们这一带的人都是些硬茬儿，哈茨克先生，而俺眼看要变成硬茬儿里最硬的一个。可俺从博索和他的威士忌跟那下三滥的做派里，从来榨不出半点儿好处。俺去听过他泊山教堂的礼拜。俺听一个人讨论洗礼呀、重生呀这一套。那玩意儿治不了俺的病。俺又到克利夫蒂那边赶了一场奋兴布道会。嘿，也没用。头天晚上有个人讲耶稣基督，讲得俺恨不得跟着他走遍天涯。可俺觉得自己不配。第二天晚上俺又去了，拿定了主意要试一试耶稣基督，看祂肯不肯要俺。可是老天爷！那晚来了个大人物，讲地狱。倒不是俺不信有地狱。离俺不出一千英里远的地方，有的是该下地狱的，俺也不知道俺自己是不是就金贵得下不去。可他把那话朝俺们劈头砸过来，往俺们脸上戳，戳得俺火冒三丈。俺就说：哼，上帝要是送俺下地狱，他也休想叫俺喊一声饶。你瞧，俺的火气上来了。俺火一上来，就是魔鬼本尊来了俺也不让。那传道人干这事的手法太气人。他好像巴不得俺们下地狱似的，讲起道来跟有些人骂街一个样。听着一点儿也不像头天晚上那小个子讲的基督。于是你猜俺跟一帮伙计干了啥？俺们溜了出去，把那大个子传道人的马镫割了下来，挂到栅栏顶上那根横杆上，再把他的马撒了缰！打那天起，俺有时想学好，有时又不想了。今天俺寻思，你肚里准是有点儿什么，能帮得了俺。」
 
 ===Original===
 Nothing is worse than a religious experience kept ready to be exposed to the gaze of everybody, whether the time is appropriate or not. But never was a religious experience more appropriate than the account which Ralph gave to Bud of his Struggle in the Dark. The confession of his weakness and wicked selfishness was a great comfort to Bud.
@@ -1802,7 +1802,7 @@ Bud started at mention of the name.
 
 恐怕这个教会理论不会被人视为正统。它是拉尔夫的理论，我把它记下来，甘冒把他也牵连受责的风险。
 
-不过在巴德和拉尔德之前的年代，也早有人在应该做基督徒工夫的时候，去高谈教会组织。因为他们俩都把悬在老编篮匠头上的危险忘了个干净，直到肖基哭着冲进校舍。确实，那可怜的、神经质的小身板儿，眼看就要抽搐起来了。
+不过在巴德和拉尔夫之前的年代，也早有人在应该做基督徒工夫的时候，去高谈教会组织。因为他们俩都把悬在老编篮匠头上的危险忘了个干净，直到肖基哭着冲进校舍。确实，那可怜的、神经质的小身板儿，眼看就要抽搐起来了。
 
 「霍金斯小姐——」
 
@@ -1824,7 +1824,7 @@ The old basket-maker was the most unpopular man in Flat Creek district. He had t
 
 这位老编篮匠是弗拉特溪学区最不得人心的人。他有两大毛病。一是每隔三个月，总要到克利夫蒂去「放纵一回」。二是他讲真话讲得毫无顾忌。一个惯说直话的人，在弗拉特溪招人嫌的程度，不亚于在帝国、公社或共和国治下的法国，也几乎不亚于在美国任何文雅社区。住在玻璃房子里的人，最怕的就是扔石头的人。而老编篮匠无亲无故，正是个好替罪羊。把他赶走，皮特·琼斯既除掉了一个危险的邻居，又能把众人的注意从自己身上引开。编篮匠眼下的罪名是：他偏偏看见了太多不该看见的事。
 
-「哈特索克先生，」上了大路，巴德说，「你顶好径直回治安官家去。因为要是这道闪电再劈第二回，可就要劈到你跟前了。你可别让人瞧见跟俺们在一块儿。你是打哪边来的，肖基？」
+「哈茨克先生，」上了大路，巴德说，「你顶好径直回治安官家去。因为要是这道闪电再劈第二回，可就要劈到你跟前了。你可别让人瞧见跟俺们在一块儿。你是打哪边来的，肖基？」
 
 ===Original===
 “Why, I tried to come down the holler, but I met Jones right by the big road, and he sweared at me and said he’d kill me ef I didn’t go back and stay. And so I went back to the house and then slipped out through the graveyard. You see I was bound to come ef I got skinned. For Mr. Pearson’s, stuck to me and I mean to stick to him, you see.”
@@ -1838,7 +1838,7 @@ Bud led Shocky through the graveyard. But when they reached the forest path from
 
 巴德领着肖基穿过墓地。可走到从墓地伸出去的林间小径时，他寻思着，照他自己的说法，还是别过早「亮出底牌」为好。
 
-「听我说，肖基，」他说，「你先跑到前头去，告诉那老头儿，俺要他马上到岩中泉（Spring-in-rock）底下见俺。俺就跟在你后头不远。要是有人想欺负你，你就放开嗓子嚎一嗓子，俺立马就到。」
+「听我说，肖基，」他说，「你先跑到前头去，告诉那老头儿，俺要他马上到石中泉（Spring-in-rock）底下见俺。俺就跟在你后头不远。要是有人想欺负你，你就放开嗓子嚎一嗓子，俺立马就到。」
 
 ===Original===
 When Ralph left the schoolhouse he felt mean. There were Bud and Shocky gone on an errand of mercy, and he, the truant member of the Church of the Best Licks, was not with them. The more he thought of it the more he seemed to be a coward, and the more he despised himself; so, yielding as usual to the first brave impulse, he leaped nimbly over the fence and started briskly through the forest in a direction intersecting the path on which were Bud and Shocky. He came in sight just in time to see the first conflict of the Church in the Wilderness with her foes.
@@ -1894,7 +1894,7 @@ While Ralph examined Bud’s disabled left arm Pete picked himself up slowly, an
 Gideon did not feel any more honest pleasure in chastising the Midianites than did Bud in sending Pete Jones away purty consid’able shuck up like.
 
 ===Chinese===
-「不碍事；俺那一阵子，可是替*祂*出了俺最卖力气的劲儿，哈特索克先生。」拉尔夫想到这话，微微打了个寒噤；不过，既然把琼斯打倒本来就是应该的，巴德「甘心乐意，像是给主做的」去干，又何尝不可呢？
+「不碍事；俺那一阵子，可是替*祂*出了俺最卖力气的劲儿，哈茨克先生。」拉尔夫想到这话，微微打了个寒噤；不过，既然把琼斯打倒本来就是应该的，巴德「甘心乐意，像是给主做的」去干，又何尝不可呢？
 
 基甸惩治米甸人时感到的那种问心无愧的快意，比起巴德送走那个震得相当够呛的皮特·琼斯时感到的，也高不到哪里去。
 
@@ -1912,7 +1912,7 @@ Mrs. Pearson sat wringing her hands and looking appealingly at Martha Hawkins, w
 ===Chinese===
 肖基一看见皮特·琼斯终于栽倒，脚底下早就飞了起来，把事情从头到尾讲给霍金斯小姐那又惊又羡的耳朵听——可惜小姐想不起东部有一件堪与此相比的事；讲给那位害风湿的老太太那吓得慌慌的耳朵听——她拿得准，她家老头子那张嘴和那股倔劲儿，迟早要了他的命；又讲给那老兵愤愤的耳朵听——他正一瘸一拐、哨兵似的在小屋前来回踱步，给自己站岗。
 
-「不，俺不走，」他对拉尔夫和巴德说。「你瞧，俺就是不走。温菲尔德·斯科特将军（Winfield Scott）要是知道，当年在伦迪巷（Lundy’s Lane）打过仗的人，竟为一伙毛贼缩了阵、退了兵、撒腿跑了，会怎么说？不，先生；俺跟这支老燧发枪，活着在一起，死了也在一起。哪号狗东西头一个敢进沟，俺就先给他一枪膛管够的铅砂。这儿再来一回伦迪巷。你呢，哈茨克先生，可以给斯科特捎话：当年在伦迪巷跟着他打过仗的老皮尔逊，在印第安纳州胡普尔县石头溪（Rocky Branch）沟里，打着贼，战死了。」
+「不，俺不走，」他对拉尔夫和巴德说。「你瞧，俺就是不走。温菲尔德·斯科特将军（Winfield Scott）要是知道，当年在伦迪巷（Lundy’s Lane）打过仗的人，竟为一伙毛贼缩了阵、退了兵、撒腿跑了，会怎么说？不，先生；俺跟这支老燧发枪，活着在一起，死了也在一起。哪号狗东西头一个敢进沟，俺就先给他一枪膛管够的铅砂。这儿再来一回伦迪巷。你呢，哈茨克先生，可以给斯科特捎话：当年在伦迪巷跟着他打过仗的老皮尔逊，在印第安纳州胡波尔县石头溪（Rocky Branch）沟里，打着贼，战死了。」
 
 老人越走越快，把那条木头腿使唤到十足十的地步，仿佛胜负全看他巡逻这一趟的火气够不够旺。
 
@@ -2050,15 +2050,15 @@ Miss Martha beamed on Bud to his evident delight, for he carried his painful arm
 ===Chinese===
 「嗯，有；俺兄弟在杰克逊县那边。俺兴许可以投他去。」
 
-「这么着，」巴德说，「您就先下到石中泉（Spring-in-rock）去待着。那伙人到半夜也来不了。俺九点钟套菊花青小马来接您，把您放在七叶树溪（Buckeye Run）的大路口。那儿早上五点来钟过邮车，您就搭上，去杰克逊县避避风头，等俺们要您回来照面敌人、冲某些人发誓对证的时候，俺们再来接您。」
+「这么着，」巴德说，「您就先下到石中泉（Spring-in-rock）去待着。那伙人到半夜也来不了。俺九点钟套沙毛马驹来接您，把您放在七叶树溪（Buckeye Run）的大路口。那儿早上五点来钟过邮车，您就搭上，去杰克逊县避避风头，等俺们要您回来照面敌人、冲某些人发誓对证的时候，俺们再来接您。」
 
 「可不是，」老人声音发哽地说。「俺寻思，温菲尔德·斯科特将军也不会不赞成这么一路调度。」
 
 玛莎小姐朝巴德满脸放光，巴德那份得意就别提了——他吊着那条疼胳膊，陪她走了一截回家的路。拉尔夫注意到，汉娜望的是*他*，那一眼里翻腾着好些互相打架的情绪。她转身往家去时，他从她脸上读出了倾慕、感激，还有疑虑。
 
-「那么，再会了，老婆子，」皮尔逊说着，拾起那一小手帕包的家当，动身上他的藏身处去；「再会了。俺从来没想过俺会撇下你；要不是那支老燧发枪锈住了，俺就守在这儿，死也死在这老屋旁边。可俺寻思，莽撞不得。」21 肖基望着他踩着石头一瘸一拐地走远，比先前更拿得准：弗拉特克里克这边的种种，上帝已经忘了个一干二净。第二天，他一本正经地把这个意见向老师说了。
+「那么，再会了，老婆子，」皮尔逊说着，拾起那一小手帕包的家当，动身上他的藏身处去；「再会了。俺从来没想过俺会撇下你；要不是那支老燧发枪锈住了，俺就守在这儿，死也死在这老屋旁边。可俺寻思，莽撞不得。」21 肖基望着他踩着石头一瘸一拐地走远，比先前更拿得准：弗拉特溪这边的种种，上帝已经忘了个一干二净。第二天，他一本正经地把这个意见向老师说了。
 
-## XVIII Odds and Ends / 零零碎碎
+## XVIII Odds and Ends / 十八 零零碎碎
 
 ===Original===
 The Spring-in-rock, or, as it was sometimes, by a curious perversion, called, the “rock-in-spring,” was a spring running out of a cave-like fissure in a high limestone cliff. Here the old man sheltered himself on that dreary Christmas evening, until Bud brought his roan colt to the top of the cliff above, and he and Ralph helped the old man up the cliff and into the saddle. Ralph went back to bed, but Bud, who was only too eager to put in his best licks, walked by the side of old John Pearson the six miles over to Buckeye Run, and at last, after eleven o’clock, he deposited him in a hollow sycamore by the road, there to wait the coming of the mail-wagon that would carry him into Jackson County.
@@ -2078,7 +2078,7 @@ By the time Bud returned his arm was very painful, and the next day he went unde
 ===Chinese===
 不知是因为皮特·琼斯挨的那一下够呛、弄得他的党羽泄了气，还是因为老头儿的出逃走漏了风声，那伙暴民没凑起多大的阵仗，涂柏油的事无限期推了下去——因为他们聚到一块儿的时候，不知怎么都听说了：装木腿的那位把他们全都甩在了后头。可一位忠心的受害者脱了身，并没有让人们对下一位心软半分。
 
-巴德回来时胳膊已疼得厉害，第二天便去找斯莫尔医生诊治复位。不管巴德对皮特·琼斯有几分疑心，他却没染上拉尔夫对这位沉默的年轻医生的那种畏惧。而斯莫尔要是还钦佩什么，那就是体力和胆气。斯莫尔想把巴德拉到自己一边，最不愿见到的就是他当拉尔夫的卫士。于是这位沉默、冷静、手艺高明的医生，动起手来给巴德·米恩斯留个好印象。
+巴德回来时胳膊已疼得厉害，第二天便去找斯莫尔大夫诊治复位。不管巴德对皮特·琼斯有几分疑心，他却没染上拉尔夫对这位沉默的年轻医生的那种畏惧。而斯莫尔要是还钦佩什么，那就是体力和胆气。斯莫尔想把巴德拉到自己一边，最不愿见到的就是他当拉尔夫的卫士。于是这位沉默、冷静、手艺高明的医生，动起手来给巴德·米恩斯留个好印象。
 
 ===Original===
 Other influences were at work upon him also. Mrs. Means volleyed and thundered in her usual style about his “takin’ up with a one-legged thief, and runnin’ arter that master that was a mighty suspicious kind of a customer, akordin’ to her tell. She’d allers said so. Ef she’d a been consulted he wouldn’t a been hired. He warn’t fit company fer nobody.”
@@ -2122,7 +2122,7 @@ As he went out in the dusk, he met Hannah in the lane.
 
 他趁暮色出门时，在小巷里遇见了汉娜。
 
-## XIX Face to Face / 面对面
+## XIX Face to Face / 十九 面对面
 
 ===Original===
 In the lane, in the dark, under the shadow of the barn, Ralph met Hannah carrying her bucket of milk (they have no pails in Indiana).22 He could see only the white foam on the milk, and Hannah’s white face. Perhaps it was well that he could not see how white Hannah’s face was at that moment when a sudden trembling made her set down the heavy bucket. At first neither spoke. The recollection of all the joy of that walk together in the night came upon them both. And a great sense of loss made the night seem supernaturally dark to Ralph. Nor was it any lighter in the hopeless heart of the bound girl. The presence of Ralph did not now, as before, make the darkness of her life light.
@@ -2130,7 +2130,7 @@ In the lane, in the dark, under the shadow of the barn, Ralph met Hannah carryin
 “Hannah﻿—” said Ralph presently, and stopped. For he could not finish the sentence. With a rush there came upon him a consciousness of the suspicions that filled Hannah’s mind. And with it there came a feeling of guilt. He saw himself from her standpoint, and felt a remorse almost as keen as it could have been had he been a criminal. And this sudden and morbid sense of his guilt as it appeared to Hannah paralyzed him. But when Hannah lifted her bucket with her hand, and the world with her heavy heart, and essayed to pass him, Ralph rallied and said:
 
 ===Chinese===
-在小巷里，黑暗中，谷仓的影子底下，拉尔夫迎面碰上了提着奶桶的汉娜（印第安纳那地方不兴说「提桶」）。22 他只看得见奶面上的白沫，和汉娜那张苍白的脸。她忽然一阵发颤，放下了沉重的奶桶——幸而他看不清那一刻汉娜的脸色有多白。起初两人都没作声。那一夜同路而行的种种欢愉，一齐涌上两人的心头。而一种巨大的失落感，让拉尔夫觉得这黑夜黑得超乎自然。在这位契约帮工的姑娘那颗绝望的心里，夜色也不见得亮些。拉尔夫的到来，已不像从前那样，能让她生活的黑暗透进光来。
+在小巷里，黑暗中，谷仓的影子底下，拉尔夫迎面碰上了提着奶桶的汉娜（印第安纳那地方不兴说「提桶」）。22 他只看得见奶面上的白沫，和汉娜那张苍白的脸。她忽然一阵发颤，放下了沉重的奶桶——幸而他看不清那一刻汉娜的脸色有多白。起初两人都没作声。那一夜同路而行的种种欢愉，一齐涌上两人的心头。而一种巨大的失落感，让拉尔夫觉得这黑夜黑得超乎自然。在这位抵债姑娘那颗绝望的心里，夜色也不见得亮些。拉尔夫的到来，已不像从前那样，能让她生活的黑暗透进光来。
 
 「汉娜——」拉尔夫终于开了口，又停住了。这句话他没法说下去。汉娜心里满装的疑团，猛地涌上他的心头。随之而来的是一种负疚之感。他站到她的立场看自己，心里泛起一种几近罪人的痛悔。这种突然袭来的、病态的自我罪责感，让他说不出话来。可当汉娜一手提起奶桶、一颗沉重的心提起整个世界，想要从他身边走过去时，拉尔夫定了定神，说：
 
@@ -2212,13 +2212,13 @@ As Ralph walked away he tried to comfort himself by calling to his aid the bulld
 And it was a good thing for Ralph that the danger hanging over Shocky made immediate action necessary.
 
 ===Chinese===
-而斯莫尔医生——他方才正在谷仓里安顿他的马——走了出来，悄悄进了屋，那副模样，就好像没有竖着耳朵把这场谈话一字不漏地听进去似的。
+而斯莫尔大夫——他方才正在谷仓里安顿他的马——走了出来，悄悄进了屋，那副模样，就好像没有竖着耳朵把这场谈话一字不漏地听进去似的。
 
 拉尔夫走开时，试着唤起自己性格里那条斗牛犬来宽慰自己。可不知怎么，这回不管用了。斗牛犬不就是一位坚忍的哲人么？坚忍自有它的价值，可拉尔夫已经走到了坚忍无济于事的境地。坚忍失效之时，那位救助者的音容——他的忧患、他勇敢而得胜的坚忍——浮上心头。幸福尽可以从生活里消失，但在基督生命之光的照耀下，幸福本来也不过是件小东西。女人的爱也许与他无缘，可还有远为珍贵、远为圣洁的东西留了下来：上帝之爱。英雄式地活着，仍然可能。做工、受苦、坚忍，都还在。能为上帝做工、为上帝坚忍的人，无疑仍握着人生最好的那一份。就像那些骑士，唯有忘掉自己才寻得圣杯；哈茨克把幸福从账上勾销，反倒寻得了至纯的幸福——一种灵魂战胜人生忧患的胜利之感。懂得这种胜利的人，几乎用不着靠将来幸福的指望来给自己打气。勇敢地扛起自己的忧愁与劳作，这本身就是实实在在的天堂。
 
 而悬在肖基头上的危险逼得人不得不立刻行动，这对拉尔夫倒是一件好事。
 
-## XX God Remembers Shocky / 上帝记着肖基
+## XX God Remembers Shocky / 二十 上帝记着肖基
 
 ===Original===
 At four o’clock the next morning, in the midst of a driving snow, Ralph went timidly up the lane toward the homely castle of the Meanses. He went timidly, for he was afraid of Bull. But he found Bud waiting for him, with the roan colt bridled and saddled. The roan colt was really a large three-year-old, full of the finest sort of animal life, and having, as Bud declared, “a mighty sight of hoss sense fer his age.” He seemed to understand at once that there was something extraordinary on hand when he was brought out of his comfortable quarters at four in the morning in the midst of a snowstorm. Bud was sure that the roan colt felt his responsibility.
@@ -2262,7 +2262,7 @@ Miss Martha came out to meet Ralph when she heard the feet of the roan before th
 “O Mr. Hartsook! is that you? What a storm. This is jest the way it snows at the East. Shocky’s all ready. He didn’t know a thing about it tell I waked him this morning. Ever since that he’s been saying that God hasn’t forgot, after all. It’s made me cry more’n once.” And Shocky kissed Mrs. Pearson, and told her that when he got away from Flat Creek he’d tell God all about it, and God would bring Mr. Pearson back again. And then Martha Hawkins lifted the frail little form, bundled in shawls, in her arms, and brought him out into the storm; and before she handed him up he embraced her, and said: “O Miss Hawkins! God ha’n’t forgot me, after all. Tell Hanner that He ha’n’t forgot. I’m going to ask him to git her away from Means’s and mother out of the poorhouse. I’ll ask him just as soon as I get to Lewisburg.”
 
 ===Chinese===
-「哎哟，哈茨克先生！真是你呀？好大的雪。东部下雪就是这样的。肖基都收拾好啦。今儿早上我叫醒他，他才知道这事儿。打那会儿起，他就一直念叨，说上帝到底没有忘掉。听得我都不知哭了几回。」肖基亲了亲皮尔逊太太（Mrs. Pearson），对她说，等他离开了弗拉特溪（Flat Creek），他要把这一切都告诉上帝，上帝会把皮尔逊先生带回来的。随后玛莎·霍金斯抱起裹在披肩里那瘦弱的小身子，把他抱进风雪里；交上马背之前，他搂住她，说：「哦，霍金斯小姐！上帝到底没有忘掉我。你告诉汉娜，他没有忘掉。我要去求他把汉娜从米恩斯家弄出来，把妈妈救出贫民院。我一到刘易斯堡（Lewisburg）就求他。」
+「哎哟，哈茨克先生！真是你呀？好大的雪。东部下雪就是这样的。肖基都收拾好啦。今儿早上我叫醒他，他才知道这事儿。打那会儿起，他就一直念叨，说上帝到底没有忘掉。听得我都不知哭了几回。」肖基亲了亲皮尔逊太太（Mrs. Pearson），对她说，等他离开了弗拉特溪（Flat Creek），他要把这一切都告诉上帝，上帝会把皮尔逊先生带回来的。随后玛莎·霍金斯抱起裹在披肩里那瘦弱的小身子，把他抱进风雪里；交上马背之前，他搂住她，说：「哦，霍金斯小姐！上帝到底没有忘掉我。你告诉汉娜，他没有忘掉。我要去求他把汉娜从米恩斯家弄出来，把妈妈救出济贫院。我一到刘易斯堡（Lewisburg）就求他。」
 
 ===Original===
 Ralph lifted the trembling form into his arms, and the little fellow only looked up in the face of the master and said: “You see, Mr. Hartsook, I thought God had forgot. But he ha’n’t.”
@@ -2298,11 +2298,11 @@ Ralph had dreaded this question. He did not answer it, but asked Shocky to chang
 Ralph had great difficulty in quieting him. He told him that if he went in there Bill Jones might claim that he was a runaway and belonged there. And poor Shocky only shivered and said he was cold. A minute later, Ralph found that he was shaking with a chill, and a horrible dread came over him. What if Shocky should die? It was only a minute’s work to get down, take the warm horse-blanket from under the saddle, and wrap it about the boy, then to strip off his own overcoat and add that to it. It was now daylight, and finding, after he had mounted, that Shocky continued to shiver, he put the roan to his best speed for the rest of the way, trotting up and down the slippery hills, and galloping away on the level ground. How bravely the roan laid himself to his work, making the fence-corners fly past in a long procession! But poor little Shocky was too cold to notice them, and Ralph shuddered lest Shocky should never be warm again, and spoke to the roan, and the roan stretched out his head, and dropped one ear back to hear the first word of command, and stretched the other forward to listen for danger, and then flew with a splendid speed down the road, past the patches of blackberry briars, past the elderberry bushes, past the familiar red-haw tree in the fence-corner, over the bridge without regard to the threat of a five-dollar fine, and at last up the long lane into the village, where the smoke from the chimneys was caught and whirled round with the snow.
 
 ===Chinese===
-「那是贫民院吗？」他屏着气说。「我妈妈就在那里面？你*千万*不能带我进去一趟，让我就亲她一下吗？你知道的，她眼神不济。我亲她一下，她心里就会好受多了。我要告诉她，上帝没有忘掉。」他已经直起身子，一把抓住了拉尔夫的外衣。
+「那是济贫院吗？」他屏着气说。「我妈妈就在那里面？你*千万*不能带我进去一趟，让我就亲她一下吗？你知道的，她眼神不济。我亲她一下，她心里就会好受多了。我要告诉她，上帝没有忘掉。」他已经直起身子，一把抓住了拉尔夫的外衣。
 
 拉尔夫费了好大的劲才让他安静下来。他告诉肖基，要是进了那里面，比尔·琼斯（Bill Jones）说不定会一口咬定他是个逃出来的、本来就该归那儿管的孩子。可怜的肖基只是打颤，说他冷。一分钟后，拉尔夫发现他冷得浑身发抖，一阵可怕的惊惧攫住了自己。万一肖基死掉怎么办？下马、抽出鞍下那床暖和的马毯裹在孩子身上、再脱下自己的大衣加上去，前后不过一分钟的工夫。天已大亮。上马之后见肖基还在发抖，他便让沙毛马撒开全速跑完剩下的路：滑溜溜的坡道上上下下地小跑，平地上便放开四蹄飞奔。沙毛马多么勇猛地扑在自己的活计上，一长串篱笆拐角从身边飞掠而过！可可怜的小肖基冷得顾不上看这些。拉尔夫心里发怵，生怕肖基再也暖和不过来，便吆喝了一声；沙毛马把头一伸，一只耳朵向后收着，听主人的第一声号令，另一只向前竖着，防备危险，随即以一种漂亮的极速沿路飞驰——掠过一丛丛黑莓刺棵，掠过一蓬蓬接骨木，掠过篱笆拐角那棵熟悉的红山楂树，冲过那座全不管五块钱罚金威吓的桥，最后跑上长长的巷道进了村子。村里烟囱里冒出的烟，正被风卷进雪里，和雪片一同打着旋。
 
-## XXI Miss Nancy Sawyer / 南希·索耶小姐
+## XXI Miss Nancy Sawyer / 二十一 南希·索耶小姐
 
 ===Original===
 In a little old cottage in Lewisburg, on one of the streets which was never traveled except by a solitary cow seeking pasture or a countryman bringing wood to some one of the half-dozen families living in it, and which in summer was decked with a profusion of the yellow and white blossoms of the dog-fennel﻿—in this unfrequented street, so generously and unnecessarily broad, lived Miss Nancy Sawyer and her younger sister Semantha. Miss Nancy was a providence, one of those old maids that are benedictions to the whole town; one of those in whom the mother-love, wanting the natural objects on which to spend itself, overflows all bounds and lavishes itself on every needy thing, and grows richer and more abundant with the spending, a fountain of inexhaustible blessing. There is no nobler life possible to anyone than to an unmarried woman. The more shame that some choose a selfish one, and thus turn to gall all the affection with which they are endowed. Miss Nancy Sawyer had been Ralph’s Sunday-school teacher, and it was precious little, so far as information went, that he learned from her; for she never could conceive of Jerusalem as a place in any essential regard very different from Lewisburg, where she had spent her life. But Ralph learned from her what most Sunday-school teachers fail to teach, the great lesson of Christianity, by the side of which all antiquities and geographies and chronologies and exegetics and other niceties are as nothing.
@@ -2342,19 +2342,19 @@ Shocky was brought in. The chill shook him now by fits only, for a fever had spo
 
 「我是肖基，一个小男孩，上帝先把我忘了，后来又想起我来了。」
 
-## XXII Pancakes / 煎饼
+## XXII Pancakes / 二十二 煎饼
 
 ===Original===
 Half an hour later, Ralph, having seen Miss Nancy Sawyer’s machinery of warm baths and simple remedies safely in operation, and having seen the roan colt comfortably stabled, and rewarded for his faithfulness by a bountiful supply of the best hay and the promise of oats when he was cool﻿—half an hour later Ralph was doing the most ample, satisfactory, and amazing justice to his Aunt Matilda’s hot buckwheat-cakes and warm coffee. And after his life in Flat Creek, Aunt Matilda’s house did look like paradise. How white the tablecloth, how bright the coffeepot, how clean the woodwork, how glistening the brass doorknobs, how spotless everything that came under the sovereign sway of Mrs. Matilda White! For in every Indiana village as large as Lewisburg, there are generally a half-dozen women who are admitted to be the best housekeepers. All others are only imitators. And the strife is between these for the preeminence. It is at least safe to say that no other in Lewisburg stood so high as an enemy to dirt, and as a “rat, roach, and mouse exterminator,” as did Mrs. Matilda White, the wife of Ralph’s maternal uncle, Robert White, Esq., a lawyer in successful practice. Of course no member of Mrs. White’s family ever stayed at home longer than was necessary. Her husband found his office﻿—which he kept in as bad a state as possible in order to maintain an equilibrium in his life﻿—much more comfortable than the stiffly clean house at home. From the time that Ralph had come to live as a chore-boy at his uncle’s, he had ever crossed the threshold of Aunt Matilda’s temple of cleanliness with a horrible sense of awe. And Walter Johnson, her son by a former marriage, had﻿—poor, weak-willed fellow!﻿—been driven into bad company and bad habits by the wretchedness of extreme civilization. And yet he showed the hereditary trait, for all the genius which Mrs. White consecrated to the glorious work of making her house too neat to be habitable, her son Walter gave to tying exquisite knots in his colored cravats and combing his oiled locks so as to look like a dandy barber. And she had no other children. The kind Providence that watches over the destiny of children takes care that very few of them are lodged in these terribly clean houses.
 
 ===Chinese===
-半小时后，拉尔夫眼看南希·索耶小姐那套温水浴和简单药剂的全套机器都已稳妥运转，又眼看沙毛马驹舒舒服服进了棚，忠心得了犒赏——上好的干草管够，等汗凉了还有燕麦——半小时后，拉尔夫正对玛蒂尔达舅母的热荞麦煎饼和热咖啡，进行着最充分的、最叫人满意的、也最惊人的公正对待。在弗拉特溪过了那些日子之后，玛蒂尔达舅母的家看上去真的像天堂。桌布多白，咖啡壶多亮，木器多干净，黄铜门把手多锃光，一切落在玛蒂尔达·怀特太太（Mrs. Matilda White）治下的东西都一尘不染！因为在刘易斯堡这样规模的印第安纳村镇里，公认的最佳持家好手通常总有那么五六位，其余的都只是模仿者，争雄也在她们几个之间。至少可以保险地说：作为污垢的仇敌、作为「大老鼠小耗子蟑螂歼灭者」，刘易斯堡没有谁的地位高得过玛蒂尔达·怀特太太——拉尔夫的舅舅罗伯特·怀特先生（Robert White, Esq.）的太太，一位开业兴隆的律师。当然，怀特太太家里没有一个人在家多待得超过必要的时分。她丈夫觉得自己的事务所舒服得多——他把那儿故意弄得尽可能的乱，好让自己的人生维持一点平衡。打从拉尔夫到他舅舅家当杂工住下起，每次跨进玛蒂尔达舅母这座洁净的殿堂，他心里都怀着一种可怕的敬畏。而沃尔特·约翰逊（Walter Johnson），她前次婚姻带来的儿子——可怜的意志薄弱的人！——已经被这种极端文明的悲惨逼进了坏朋友和坏习惯里。不过他也露了家风：怀特太太把全部天才奉献给「把家收拾得干净得没法住人」这项光荣事业，她儿子沃尔特则把他的天才用来在花领巾上打精致的结，把抹了油的头发梳出理发店花花公子的模样。她没有别的孩子。看顾儿童命运的仁慈天意，总是留意着，极少让哪个孩子被安置在这类干净得可怕的宅子里。
+半小时后，拉尔夫眼看南希·索耶小姐那套温水浴和简单药剂的全套机器都已稳妥运转，又眼看沙毛马驹舒舒服服进了棚，忠心得了犒赏——上好的干草管够，等汗凉了还有燕麦——半小时后，拉尔夫正对玛蒂尔达婶母的热荞麦煎饼和热咖啡，进行着最充分的、最叫人满意的、也最惊人的公正对待。在弗拉特溪过了那些日子之后，玛蒂尔达婶母的家看上去真的像天堂。桌布多白，咖啡壶多亮，木器多干净，黄铜门把手多锃光，一切落在玛蒂尔达·怀特太太（Mrs. Matilda White）治下的东西都一尘不染！因为在刘易斯堡这样规模的印第安纳村镇里，公认的最佳持家好手通常总有那么五六位，其余的都只是模仿者，争雄也在她们几个之间。至少可以保险地说：作为污垢的仇敌、作为「大老鼠小耗子蟑螂歼灭者」，刘易斯堡没有谁的地位高得过玛蒂尔达·怀特太太——拉尔夫的舅舅罗伯特·怀特先生（Robert White, Esq.）的太太，一位开业兴隆的律师。当然，怀特太太家里没有一个人在家多待得超过必要的时分。她丈夫觉得自己的事务所舒服得多——他把那儿故意弄得尽可能的乱，好让自己的人生维持一点平衡。打从拉尔夫到他舅舅家当杂工住下起，每次跨进玛蒂尔达婶母这座洁净的殿堂，他心里都怀着一种可怕的敬畏。而沃尔特·约翰逊（Walter Johnson），她前次婚姻带来的儿子——可怜的意志薄弱的人！——已经被这种极端文明的悲惨逼进了坏朋友和坏习惯里。不过他也露了家风：怀特太太把全部天才奉献给「把家收拾得干净得没法住人」这项光荣事业，她儿子沃尔特则把他的天才用来在花领巾上打精致的结，把抹了油的头发梳出理发店花花公子的模样。她没有别的孩子。看顾儿童命运的仁慈天意，总是留意着，极少让哪个孩子被安置在这类干净得可怕的宅子里。
 
 ===Original===
 But Walter was not at the table, and Ralph had so much anxiety lest his absence should be significant of evil, that he did not venture to inquire after him as he sat there between Mr. and Mrs. White disposing of Aunt Matilda’s cakes with an appetite only justified by his long morning’s ride and the excellence of the brown cakes, the golden honey, and the coffee, enriched, as Aunt Matilda’s always was, with the most generous cream. Aunt Matilda was so absorbed in telling of the doings of the Dorcas Society that she entirely forgot to be surprised at the early hour of Ralph’s arrival. When she had described the number of the garments finished to be sent to the Five Points Mission, or the Home for the Friendless, or the South Sea Islands, I forget which, Ralph thought he saw his chance, while Aunt Matilda was in a benevolent mood, to broach a plan he had been revolving for some time. But when he looked at Aunt Matilda’s immaculate﻿—horribly immaculate﻿—housekeeping, his heart failed him, and he would have said nothing had she not inadvertently opened the door herself.
 
 ===Chinese===
-可沃尔特不在席上。拉尔夫生怕这缺席是不祥之兆，焦虑得很，坐在怀特先生和怀特太太中间，把玛蒂尔达舅母的煎饼一扫而光，也不敢问起他——这副好胃口，全亏清晨那一路长骑，也全亏那焦黄的煎饼、金黄的蜂蜜和咖啡实在出色，而且玛蒂尔达舅母的咖啡向来慷慨地兑足了奶油。玛蒂尔达舅母正专心致志地讲多加会（Dorcas Society，妇女慈善缝纫会）的事迹，把拉尔夫到得这么早这件事忘了个干净，压根没想到该惊讶一下。等她数说完缝好待寄的衣裳——是要寄给五点区布道会（Five Points Mission），还是「无亲者之家」，还是南太平洋诸岛，我忘了是哪一处——拉尔夫觉得机会来了，趁舅母心情慈善，好提出那个盘算已久的主意。可是一看玛蒂尔达舅母那纤尘不染——干净得吓人——的家政，他又胆怯了；若不是她自己不留神把门打开，他本来一个字也不会提的。
+可沃尔特不在席上。拉尔夫生怕这缺席是不祥之兆，焦虑得很，坐在怀特先生和怀特太太中间，把玛蒂尔达婶母的煎饼一扫而光，也不敢问起他——这副好胃口，全亏清晨那一路长骑，也全亏那焦黄的煎饼、金黄的蜂蜜和咖啡实在出色，而且玛蒂尔达婶母的咖啡向来慷慨地兑足了奶油。玛蒂尔达婶母正专心致志地讲多加会（Dorcas Society，妇女慈善缝纫会）的事迹，把拉尔夫到得这么早这件事忘了个干净，压根没想到该惊讶一下。等她数说完缝好待寄的衣裳——是要寄给五点区布道会（Five Points Mission），还是「无亲者之家」，还是南太平洋诸岛，我忘了是哪一处——拉尔夫觉得机会来了，趁舅母心情慈善，好提出那个盘算已久的主意。可是一看玛蒂尔达婶母那纤尘不染——干净得吓人——的家政，他又胆怯了；若不是她自己不留神把门打开，他本来一个字也不会提的。
 
 ===Original===
 “How did you get here so early, Ralph?” and Aunt Matilda’s face was shadowed with a coming rebuke.
@@ -2362,9 +2362,9 @@ But Walter was not at the table, and Ralph had so much anxiety lest his absence 
 “By early rising,” said Ralph. But, seeing the gathering frown on his aunt’s brow, he hastened to tell the story of Shocky as well as he could. Mrs. White did not give way to any impulse toward sympathy until she learned that Shocky was safely housed with Miss Nancy Sawyer.
 
 ===Chinese===
-「你怎么到得这么早，拉尔夫？」玛蒂尔达舅母的脸上罩起了一层即将发作的责备。
+「你怎么到得这么早，拉尔夫？」玛蒂尔达婶母的脸上罩起了一层即将发作的责备。
 
-「起得早呗。」拉尔夫说。但一见舅母眉间聚拢的阴云，他赶紧把肖基的事尽可能讲了一遍。直到听说肖基已在南希·索耶小姐家安然住下，怀特太太才让同情心动了那么一动。
+「起得早呗。」拉尔夫说。但一见婶母眉间聚拢的阴云，他赶紧把肖基的事尽可能讲了一遍。直到听说肖基已在南希·索耶小姐家安然住下，怀特太太才让同情心动了那么一动。
 
 ===Original===
 “Yes, Sister Sawyer has no family cares,” she said by way of smoothing her slightly ruffled complacency, “she has no family cares, and she can do those things. Sometimes I think she lets people impose on her and keep her away from the means of grace, and I spoke to our new preacher about it the last time he was here, and asked him to speak to Sister Sawyer about staying away from the ordinances to wait on everybody, but he is a queer man, and he only said that he supposed Sister Sawyer neglected the inferior ordinances that she might attend to higher ones. But I don’t see any sense in a minister of the gospel calling prayer-meeting a lower ordinance than feeding catnip-tea to Mrs. Brown’s last baby. But hasn’t this little boy﻿—Shocking, or what do you call him?﻿—got any mother?”
@@ -2374,7 +2374,7 @@ But Walter was not at the table, and Ralph had so much anxiety lest his absence 
 ===Chinese===
 「是啊，索耶姐妹没有家累，」她说这话，好把自己那点被搅乱的得意抚平，「她没有家累，才做得来那些事。有时候我倒觉得，她是由着人家欺负，把蒙恩的法子都耽搁了；上回我们那位新牧师来，我还跟他说起这事，请他去劝劝索耶姐妹，别为了伺候这个伺候那个，把圣礼都撇下了。可他是个怪人，只说了一句：他料想索耶姐妹疏忽了较低的圣礼，正是为了照管更高的。可我不明白，一个传福音的牧师，把祷告会说成比给布朗太太新生的娃娃喂猫薄荷茶还低一等的圣礼，这有什么道理。不过——这个小男孩——叫肖克，还是怎么称呼来着？——他没有母亲吗？」
 
-「有的，」拉尔夫说，「我正要说的就是这个。」于是他讲肖基多么急着要见他那半瞎的母亲，讲到最后，竟斗胆建议：可否请肖基的母亲到玛蒂尔达舅母家过了礼拜天。
+「有的，」拉尔夫说，「我正要说的就是这个。」于是他讲肖基多么急着要见他那半瞎的母亲，讲到最后，竟斗胆建议：可否请肖基的母亲到玛蒂尔达婶母家过了礼拜天。
 
 ===Original===
 “Bless my stars!” said that astounded saint, “fetch a pauper here? What crazy notions you have got! Fetch her here out of the poorhouse? Why, she wouldn’t be fit to sleep in my﻿—” here Aunt Matilda choked. The bare thought of having a pauper in her billowy beds, whose snowy whiteness was frightful to any ordinary mortal, the bare thought of the contagion of the poorhouse taking possession of one of her beds, smothered her. “And then you know sore eyes are very catching.”
@@ -2384,11 +2384,11 @@ Ralph boiled a little. “Aunt Matilda, do you think Dorcas was afraid of sore e
 It was a center shot, and the lawyer-uncle, lawyerlike, enjoyed a good hit. And he enjoyed a hit at his wife best of all, for he never ventured on one himself. But Aunt Matilda felt that a direct reply was impossible. She was not a lawyer but a woman, and so dodged the question by making a countercharge.
 
 ===Chinese===
-「我的老天爷！」这位惊呆了的圣徒叫起来，「把一个穷人弄到这儿来？你都起了些什么疯念头！把她从贫民院里接出来弄到这儿？哎呀，她怎么配睡在我的——」玛蒂尔达舅母说到这儿噎住了。一想到她那波涛般层叠的被褥里要躺一个贫民——那雪一样的白，寻常凡人看了都心惊——一想到贫民院的「传染」要占据她的一张床，她就透不过气来。「再说你知道的，眼疾是顶容易过人的。」
+「我的老天爷！」这位惊呆了的圣徒叫起来，「把一个穷人弄到这儿来？你都起了些什么疯念头！把她从济贫院里接出来弄到这儿？哎呀，她怎么配睡在我的——」玛蒂尔达婶母说到这儿噎住了。一想到她那波涛般层叠的被褥里要躺一个贫民——那雪一样的白，寻常凡人看了都心惊——一想到济贫院的「传染」要占据她的一张床，她就透不过气来。「再说你知道的，眼疾是顶容易过人的。」
 
-拉尔夫有点冒火。「玛蒂尔达舅母，您当多加还怕眼疾不成？」
+拉尔夫有点冒火。「玛蒂尔达婶母，您当多加还怕眼疾不成？」
 
-这一箭正中靶心。当律师的舅舅一副律师做派，很欣赏这一记好球。而打在太太身上的好球他看得最过瘾，因为他自己从来不敢来这么一下。可玛蒂尔达舅母觉得正面回答是不可能的了。她不是律师，是女人，于是闪开问题，反控一手。
+这一箭正中靶心。当律师的叔叔一副律师做派，很欣赏这一记好球。而打在太太身上的好球他看得最过瘾，因为他自己从来不敢来这么一下。可玛蒂尔达婶母觉得正面回答是不可能的了。她不是律师，是女人，于是闪开问题，反控一手。
 
 ===Original===
 “It seems to me, Ralph, that you have picked up some very low associates. And you go around at night, I am told. You get over here by daylight, and I hear that you have made common cause with a lame soldier who acts as a spy for thieves, and that your running about of night is likely to get you into trouble.”
@@ -2402,7 +2402,7 @@ Ralph was hit this time. “I suppose,” he said, “that you’ve been listeni
 
 这回轮到拉尔夫挨了一下。「我看，」他说，「您这是听了亨利·斯莫尔的什么谎话了吧。」
 
-「哎呀，拉尔夫，看你说的！最糟糕的征兆，就是你竟毁谤斯莫尔医生这样的人——全县最模范的基督徒青年。他还是你的至交呢：上礼拜他来这儿，一句你的坏话没说，提起你身陷麻烦，还一脸的难过。是不是，怀特先生？」
+「哎呀，拉尔夫，看你说的！最糟糕的征兆，就是你竟毁谤斯莫尔大夫这样的人——全县最模范的基督徒青年。他还是你的至交呢：上礼拜他来这儿，一句你的坏话没说，提起你身陷麻烦，还一脸的难过。是不是，怀特先生？」
 
 ===Original===
 Mr. White, as in duty bound, said yes, but he said yes in a cool, lawyerlike way, which showed that he did not take quite so much stock in Dr. Small as his wife did. This was a comfort to Ralph, who sat picturing to himself the silent flattery which Dr. Small’s eyes paid to his Aunt Matilda, and the quiet expression of pain that would flit across his face when Ralph’s name was mentioned. And never until that moment had Hartsook understood how masterful Small’s artifices were. He had managed to elevate himself in Mrs. White’s estimation and to destroy Ralph at the same time, and had managed to do both by a contraction of the eyebrows!
@@ -2412,9 +2412,9 @@ But the silence was growing painful and Ralph thought to break it and turn the c
 “Where is Walter?”
 
 ===Chinese===
-怀特先生照着本分说了声是，不过那声「是」说得又冷静又像律师，听得出他对斯莫尔医生的信心并不像太太那么足。这让拉尔夫得了点安慰。他坐在那儿，心里描画着斯莫尔医生的眼睛怎样向玛蒂尔达舅母默默献媚，描画着一提到拉尔夫的名字、他脸上便掠过的那一丝沉痛。直到那一刻，哈茨克才明白斯莫尔的手法何等老辣：他设法在怀特太太的估价里抬高自己，同时又毁掉拉尔夫——而且两件事一并办成，全凭眉毛一皱！
+怀特先生照着本分说了声是，不过那声「是」说得又冷静又像律师，听得出他对斯莫尔大夫的信心并不像太太那么足。这让拉尔夫得了点安慰。他坐在那儿，心里描画着斯莫尔大夫的眼睛怎样向玛蒂尔达婶母默默献媚，描画着一提到拉尔夫的名字、他脸上便掠过的那一丝沉痛。直到那一刻，哈茨克才明白斯莫尔的手法何等老辣：他设法在怀特太太的估价里抬高自己，同时又毁掉拉尔夫——而且两件事一并办成，全凭眉毛一皱！
 
-可沉默越来越叫人难受，拉尔夫想打破它，把话头从自己身上引开，便问起居特太太的儿子。
+可沉默越来越叫人难受，拉尔夫想打破它，把话头从自己身上引开，便问起怀特太太的儿子。
 
 「沃尔特呢？」
 
@@ -2426,11 +2426,11 @@ But Ralph heard no more. The buckwheat-cakes had lost their flavor. He remembere
 “I declare,” said Mrs. White, descending suddenly from her high moral standpoint, “I declare that boy has stepped right on the threshold of the back door,” and she stuffed her white handkerchief into her pocket, and took down the floor-cloth to wipe off the imperceptible blemish left by Ralph’s boot-heels. And Mr. White followed his nephew to the stable to request that he would be a little careful what he did about anybody in the poorhouse, as any trouble with the Joneses might defeat Mr. White’s nomination to the judgeship of the Court of Common Pleas.
 
 ===Chinese===
-「哦！沃尔特挺好。他三个礼拜前下克利夫蒂去了，跟亨利·斯莫尔学医。他好像跟医生处得很好，那医生又是那么优秀的人，你知道的；我满心指望沃利跟亨利结交之后，能被引着看清自己路子上的错处。我想他要不是听了那些不利的传闻，本来会去看你的。我希望，拉尔夫，你也跟斯莫尔医生交个朋友。看在你可怜的、去世的母亲份上」——说到这里，玛蒂尔达舅母努力做出一点感情——「看在你可怜的去世的母亲份上——」
+「哦！沃尔特挺好。他三个礼拜前下克利夫蒂去了，跟亨利·斯莫尔学医。他好像跟医生处得很好，那医生又是那么优秀的人，你知道的；我满心指望沃利跟亨利结交之后，能被引着看清自己路子上的错处。我想他要不是听了那些不利的传闻，本来会去看你的。我希望，拉尔夫，你也跟斯莫尔大夫交个朋友。看在你可怜的、去世的母亲份上」——说到这里，玛蒂尔达婶母努力做出一点感情——「看在你可怜的去世的母亲份上——」
 
-可拉尔夫一个字也没再听进去。荞麦煎饼已经没了滋味。他想起马驹还没吃上燕麦。于是，正当玛蒂尔达舅母动情地提到他母亲、而他自己又偏偏是个死不回头的堕落者的当口，拉尔夫·哈茨克猛地从桌边站起，戴上帽子，出门朝马棚去了。
+可拉尔夫一个字也没再听进去。荞麦煎饼已经没了滋味。他想起马驹还没吃上燕麦。于是，正当玛蒂尔达婶母动情地提到他母亲、而他自己又偏偏是个死不回头的堕落者的当口，拉尔夫·哈茨克猛地从桌边站起，戴上帽子，出门朝马棚去了。
 
-「我说，」怀特太太说，忽然从她那崇高的道德高地跌落下来，「我说，那孩子踩在后门的门槛上了。」说着把白手绢塞回口袋，取下抹地布，去擦拉尔夫靴跟留下的那一点肉眼看不见的污迹。怀特先生则跟着外甥来到马棚，请他凡事关涉贫民院里的人时稍微留点神——因为跟琼斯家闹出任何纠纷，都可能坏了怀特先生获提名当普通诉讼法院法官的前程。
+「我说，」怀特太太说，忽然从她那崇高的道德高地跌落下来，「我说，那孩子踩在后门的门槛上了。」说着把白手绢塞回口袋，取下抹地布，去擦拉尔夫靴跟留下的那一点肉眼看不见的污迹。怀特先生则跟着侄儿来到马棚，请他凡事关涉济贫院里的人时稍微留点神——因为跟琼斯家闹出任何纠纷，都可能坏了怀特先生获提名当普通诉讼法院法官的前程。
 
 ## XXIII A Charitable Institution / 二十三 一所慈善机构
 
@@ -2442,11 +2442,11 @@ Ralph was delighted, so delighted that he came near kissing good Miss Nancy Sawy
 But he did not go to the poorhouse immediately. He waited until he saw Bill Jones, the Superintendent of the Poorhouse, and Pete Jones, the County Commissioner, who was still somewhat shuck up, ride up to the courthouse. Then he drove out of the village, and presently hitched his horse to the poorhouse fence, and took a survey of the outside. Forty hogs, nearly ready for slaughter, wallowed in a pen in front of the forlorn and dilapidated house; for though the commissioners allowed a claim for repairs at every meeting, the repairs were never made, and it would not do to scrutinize Mr. Jones’s bills too closely, unless you gave up all hope of renomination to office. One curious effect of political aspirations in Hoopole County, was to shut the eyes that they could not see, to close the ears that they could not hear, and to destroy the sense of smell. But Ralph, not being a politician, smelled the hog-pen without and the stench within, and saw everywhere the transparent fraud, and heard the echo of Jones’s cruelty.
 
 ===Chinese===
-拉尔夫回到南希·索耶小姐家，肖基正靠坐在床上，跟南希小姐和塞曼莎小姐说话。他的两颊叫烧热和讲故事的兴奋熏得微红；她们两家的脸颊，都叫泪水打湿了。「拉尔夫，」南希小姐把他拉进厨房，悄悄说，「我要你去雇一辆单马马车，要不一副雪橇，这就上济贫院，把那孩子的娘接过来。明天见那孩子躺进他娘怀里，比我这辈子听过的哪篇布道都养人。老太太嘛，咱们留她过个礼拜天。」
+拉尔夫回到南希·索耶小姐家，肖基正靠坐在床上，跟南希小姐和瑟曼莎小姐说话。他的两颊叫烧热和讲故事的兴奋熏得微红；她们俩的脸颊，都叫泪水打湿了。「拉尔夫，」南希小姐把他拉进厨房，悄悄说，「我要你去雇一辆单马马车，要不一副雪橇，这就上济贫院，把那孩子的娘接过来。明天见那孩子躺进他娘怀里，比我这辈子听过的哪篇布道都养人。老太太嘛，咱们留她过个礼拜天。」
 
 拉尔夫高兴极了，高兴得差点亲了亲好心的南希·索耶小姐——她那张平平常常的脸，叫这番慷慨照得容光焕发。
 
-可他没有立刻上济贫院去。他一直等到看见济贫院监正比尔·琼斯和县委员皮特·琼斯——后一位还有些惊魂未定——骑马往法院去了，才驾车出村，不多时把马拴在济贫院栅栏上，先把外头打量了一遍。四十口快到出栏宰杀的肥猪，在那座破败凄凉的房子前头的猪圈里打滚；因为虽说委员们每回开会都准一笔修缮的账，修缮却从来不见做，而琼斯先生的账单是不便细看的——除非你把再获提名的指望断得干干净净。在胡普尔县，政治抱负有一桩奇效：叫人闭上眼，好看不见；堵上耳，好听不见；末了把鼻子也废了。拉尔夫不是政客，便闻见了外头的猪圈和屋里的恶臭，看穿了处处明摆着的欺冒，也听见了琼斯残酷行径的回声。
+可他没有立刻上济贫院去。他一直等到看见济贫院监正比尔·琼斯和县委员皮特·琼斯——后一位还有些惊魂未定——骑马往法院去了，才驾车出村，不多时把马拴在济贫院栅栏上，先把外头打量了一遍。四十口快到出栏宰杀的肥猪，在那座破败凄凉的房子前头的猪圈里打滚；因为虽说委员们每回开会都准一笔修缮的账，修缮却从来不见做，而琼斯先生的账单是不便细看的——除非你把再获提名的指望断得干干净净。在胡波尔县，政治抱负有一桩奇效：叫人闭上眼，好看不见；堵上耳，好听不见；末了把鼻子也废了。拉尔夫不是政客，便闻见了外头的猪圈和屋里的恶臭，看穿了处处明摆着的欺冒，也听见了琼斯残酷行径的回声。
 
 ===Original===
 A weak-eyed girl admitted him, and as he did not wish to make his business known at once, he affected a sort of idle interest in the place, and asked to be allowed to look round. The weak-eyed girl watched him. He found that all the women with children, twenty persons in all, were obliged to sleep in one room, which, owing to the hill-slope, was partly under ground, and which had but half a window for light, and no ventilation, except the chance draft from the door. Jones had declared that the women with children must stay there—“he warn’t goin’ to have brats a-runnin’ over the whole house.” Here were vicious women and good women, with their children, crowded like chickens in a coop for market. And there were, as usual in such places, helpless, idiotic women with illegitimate children. Of course this room was the scene of perpetual quarreling and occasional fighting.
@@ -2592,7 +2592,7 @@ And Shocky slept in his mother’s arms and prayed God not to forget Hannah, whi
 The Sunday that Ralph spent in Lewisburg, the Sunday that Shocky spent in an earthly paradise, the Sunday that Mrs. Thomson spent with Shocky instead of old Mowley, the Sunday that Miss Nancy thought was “just like heaven,” was also an eventful Sunday with Bud Means. He had long adored Miss Martha in his secret heart, but, like many other giants, while brave enough to face and fight dragons, he was a coward in the presence of the woman that he loved. Let us honor him for it. The man who loves a woman truly, reverences her profoundly and feels abashed in her presence. The man who is never abashed in the presence of womanhood, the man who tells his love without a tremor, is a shallow egotist. Bud’s nature was not fine. But it was deep, true, and manly. To him Martha Hawkins was the chief of women. What was he that he should aspire to possess her? And yet on that Sunday, with his crippled arm carefully bound up, with his cleanest shirt, and with his heavy boots freshly oiled with the fat of the raccoon, he started hopefully through fields white with snow to the house of Squire Hawkins. When he started his spirits were high, but they descended exactly in proportion to his proximity to the object of his love. He thought himself not dressed well enough He wished his shoulders were not so square, and his arms not so stout. He wished that he had book-larnin’ enough to court in nice, big words. And so, by recounting his own deficiencies, he succeeded in making himself feel weak, and awkward, and generally good-for-nothing, by the time he walked up between the rows of dead hollyhocks to the Squire’s front door, to tap at which took all his remaining strength.
 
 ===Chinese===
-拉尔夫在刘易斯堡度过的那个星期天，肖基在人间的乐园里度过的那个星期天，汤姆森太太没有去陪老莫利、倒陪了肖基的那个星期天，南希小姐觉得「简直像天堂」的那个星期天，对巴德·明斯来说，也是个多事的星期天。他心里暗暗倾慕玛莎小姐已经很久了，可是同许多别的大个子一样，当面斗恶龙他有的是胆量，到了心爱的女人跟前，却成了个懦夫。为这一点，我们倒该敬他。真爱一个女人的男人，必深深敬重她，在她面前自惭形秽。在女人面前从不害臊的男人、表白爱情时毫不动心的男人，是个浅薄的自我主义者。巴德的天性算不得精致，却深厚、真挚、有男子气。在他眼里，玛莎·霍金斯是女子中的头一份。他算老几，配痴心妄想得到她？然而就在那个星期天，他吊着那条仔细包扎好的伤胳膊，穿着身上最干净的一件衬衫，笨重的靴子新抹了浣熊油，满怀希望地踏着一片雪白的田野，朝霍金斯治安官家出发了。动身时他兴致很高，可那兴致偏偏按着他离爱情对象的远近，成比例地往下降。他嫌自己穿得不够体面。他恨不得肩膀别这么方，胳膊别这么粗。他恨自己没有足够的书本学问，好拿漂亮的大字眼儿谈恋爱。就这样，他把自个儿的短处一件一件数下来，成功地数到走上夹在两排枯蜀葵之间的过道、来到治安官家大门跟前时，已经觉得自己虚弱、笨拙、百无一用——敲一敲那扇门，用尽了他剩下的全部力气。
+拉尔夫在刘易斯堡度过的那个星期天，肖基在人间的乐园里度过的那个星期天，汤姆森太太没有去陪老莫利、倒陪了肖基的那个星期天，南希小姐觉得「简直像天堂」的那个星期天，对巴德·米恩斯来说，也是个多事的星期天。他心里暗暗倾慕玛莎小姐已经很久了，可是同许多别的大个子一样，当面斗恶龙他有的是胆量，到了心爱的女人跟前，却成了个懦夫。为这一点，我们倒该敬他。真爱一个女人的男人，必深深敬重她，在她面前自惭形秽。在女人面前从不害臊的男人、表白爱情时毫不动心的男人，是个浅薄的自我主义者。巴德的天性算不得精致，却深厚、真挚、有男子气。在他眼里，玛莎·霍金斯是女子中的头一份。他算老几，配痴心妄想得到她？然而就在那个星期天，他吊着那条仔细包扎好的伤胳膊，穿着身上最干净的一件衬衫，笨重的靴子新抹了浣熊油，满怀希望地踏着一片雪白的田野，朝霍金斯治安官家出发了。动身时他兴致很高，可那兴致偏偏按着他离爱情对象的远近，成比例地往下降。他嫌自己穿得不够体面。他恨不得肩膀别这么方，胳膊别这么粗。他恨自己没有足够的书本学问，好拿漂亮的大字眼儿谈恋爱。就这样，他把自个儿的短处一件一件数下来，成功地数到走上夹在两排枯蜀葵之间的过道、来到治安官家大门跟前时，已经觉得自己虚弱、笨拙、百无一用——敲一敲那扇门，用尽了他剩下的全部力气。
 
 ===Original===
 Miss Martha received her perspiring lover most graciously, but this only convinced Bud more than ever that she was a superior being. If she had slighted him a bit, so as to awaken his combativeness, his bashfulness might have disappeared.
@@ -2668,7 +2668,7 @@ Hard as it is for a bashful man to talk, it is still more difficult for him to c
 
 「你瞧，霍金斯小姐，」他开了口，苦楚里忘了靴子也忘了拳头，「俺寻思俺今儿个该过来一趟，还有」——可说到这儿，他的心彻底泄了气——「还有——见——你。」
 
-「见到你我很高兴，明斯先生。」
+「见到你我很高兴，米恩斯先生。」
 
 「俺还想告诉你」——玛莎拿准这回要来了，因为巴德一片死心眼儿的认真——「俺就是想告诉你，要是俺知道咋把话说囫囵了就好」——到这儿巴德又怯了场，不敢照原来的意思把这句话收尾——「俺寻思你兴许乐意知道——或者说，俺想告诉你——那个——那个俺——那个俺们——俺们大伙儿——觉着——那个——俺——俺们礼拜二晚上要办一场拼字学校。」
 
@@ -2724,7 +2724,7 @@ It seemed to Bud, as he walked home mortified, disgraced, disappointed, hopeless
 
 巴德一路回家，又臊又丢脸，又失望又绝望，只觉得整个世界都沉进了一座绝望的漩涡里。
 
-「早该想到喽，」他自言自语，「像玛莎这么伶俐的姑娘，咋会要俺这么个大个子笨蛋，连两个音节的词都拼不来。还试个啥劲？弗拉特克里克人天生就是弗拉特克里克人，咋也变不成别的，就跟中国猪变不成巴克夏猪一个理。」
+「早该想到喽，」他自言自语，「像玛莎这么伶俐的姑娘，咋会要俺这么个大个子笨蛋，连两个音节的词都拼不来。还试个啥劲？弗拉特溪人天生就是弗拉特溪人，咋也变不成别的，就跟中国猪变不成巴克夏猪一个理。」
 
 ## XXVII A Loss and a Gain / 二十七 一失一得
 
@@ -2734,9 +2734,9 @@ Dr. Small, silent, attentive, assiduous Dr. Small, set himself to work to bind u
 To be thus deserted in his darkest hour by his only friend was the bitterest ingredient in Ralph’s cup. In vain he sought an interview. Bud always eluded him. While by all the faces about him Ralph learned that the storm was getting nearer and nearer to himself. It might delay. If it had been Pete Jones alone, it might blow over. But Ralph felt sure that the relentless hand of Dr. Small was present in all his troubles. And he had only to look into Small’s eye to know how inextinguishable was a malignity that burned so steadily and so quietly.
 
 ===Chinese===
-斯莫尔医生——沉默、周到、勤勉的斯莫尔医生——着手医治巴德·明斯那颗受了伤的心，就像他先前接好那条断胳膊一样。他那一双漂亮眼睛里的谀意，艳羡地盯着巴德的筋肉骨，连巴德最不经意的一句话也郑重其事地听着——这份抬举，年轻的弗拉特克里克大力士并非无动于衷。至少在表面上，皮特·琼斯已无意对巴德寻仇。这是敬畏筋肉呢，还是斯莫尔的力量使然？无论如何，皮特·琼斯和他那一伙浓缩提炼过的怨毒，如今正备好了要一股脑儿泼到哈茨克头上。拉尔夫发觉自己陷于绝境，连巴德的支持也失掉了——巴德那些向好之心，似乎一下子全垮了。世上多少有教养、境遇优渥的人，受的挫还不如这重，也就此自暴自弃了。事实是，巴德退了学，躲着拉尔夫，似乎比以往更受斯莫尔医生的摆布，还跟沃尔特·约翰逊成了密友——约翰逊是斯莫尔的学生，玛蒂尔达·怀特太太的儿子。这两人凑成古怪的一对：巴德下巴坚毅，沉默而谨慎；沃尔特·约翰逊下巴绵软，系着讲究的领结，浑身上下一股纨绔气。
+斯莫尔大夫——沉默、周到、勤勉的斯莫尔大夫——着手医治巴德·米恩斯那颗受了伤的心，就像他先前接好那条断胳膊一样。他那一双漂亮眼睛里的谀意，艳羡地盯着巴德的筋肉，连巴德最不经意的一句话也郑重其事地听着——这份抬举，年轻的弗拉特溪大力士并非无动于衷。至少在表面上，皮特·琼斯已无意对巴德寻仇。这是敬畏筋肉呢，还是斯莫尔的力量使然？无论如何，皮特·琼斯和他那一伙浓缩提炼过的怨毒，如今正备好了要一股脑儿泼到哈茨克头上。拉尔夫发觉自己陷于绝境，连巴德的支持也失掉了——巴德那些向好之心，似乎一下子全垮了。世上多少有教养、境遇优渥的人，受的挫还不如这重，也就此自暴自弃了。事实是，巴德退了学，躲着拉尔夫，似乎比以往更受斯莫尔大夫的摆布，还跟沃尔特·约翰逊成了密友——约翰逊是斯莫尔的学生，玛蒂尔达·怀特太太的儿子。这两人凑成古怪的一对：巴德下巴坚毅，沉默而谨慎；沃尔特·约翰逊下巴绵软，系着讲究的领结，浑身上下一股纨绔气。
 
-在自己最黑暗的时辰被唯一的朋友这样抛下，是拉尔夫那杯苦酒里最苦的一味。他屡次求见，全是白费——巴德总是躲着他。与此同时，从周围一张张脸上，拉尔夫看出风暴正一步步朝自己逼近。也许还会拖延些时日。倘若只有皮特·琼斯一个人，兴许也就烟消云散了。可拉尔夫确信，他的一切祸事背后都有斯莫尔医生那只冷酷的手。他只消望进斯莫尔的眼睛，便知道一种烧得这样平稳、这样安静的恶意，是浇不灭的。
+在自己最黑暗的时辰被唯一的朋友这样抛下，是拉尔夫那杯苦酒里最苦的一味。他屡次求见，全是白费——巴德总是躲着他。与此同时，从周围一张张脸上，拉尔夫看出风暴正一步步朝自己逼近。也许还会拖延些时日。倘若只有皮特·琼斯一个人，兴许也就烟消云散了。可拉尔夫确信，他的一切祸事背后都有斯莫尔大夫那只冷酷的手。他只消望进斯莫尔的眼睛，便知道一种烧得这样平稳、这样安静的恶意，是浇不灭的。
 
 ===Original===
 But there is no cup of unmixed bitterness. With an innocent man there is no night so dark that some star does not shine. Ralph had one strong sheet-anchor. On his return from Lewisburg on Monday Bud had handed him a note, written on common blue foolscap, in round, old-fashioned hand. It ran:
@@ -2770,7 +2770,7 @@ His course from school on the evening that something happened lay through the su
 ===Chinese===
 拉尔夫回弗拉特溪大约十天之后，事情到了摊牌的关头。
 
-危机真来的时候，这位教书先生倒先松了口气。他一直凭着一股意志力，把弗拉特溪的娃娃们踩在脚底下。这种「心力」的消耗最磨人。在俄亥俄河上赛船，轮机员有时派块头最大的司炉去压住安全阀，那汉子便双手吊在杠杆上死死坠着。拉尔夫觉得自己正是这么吊着安全阀的人，而且坠得筋疲力尽，索性炸一下反倒痛快。人人都把他当贼看，他有点儿腻了。想到他住过的那些人家门上又添了新门闩，心里也不痛快。如今肖基走了，巴德跟他翻了脸，玛蒂尔达大婶疑他，连那个可怜、软弱、精细过人的沃尔特·约翰逊都不肯跟他来往，他真觉得自己成了法外之徒。要不是还有一件事，他早远走得克萨斯，或是上加利福尼亚的新金矿去了。那封写在蓝色大页纸上的信，叫他心里存着一点暖和气。
+危机真来的时候，这位教书先生倒先松了口气。他一直凭着一股意志力，把弗拉特溪的娃娃们踩在脚底下。这种「心力」的消耗最磨人。在俄亥俄河上赛船，轮机员有时派块头最大的司炉去压住安全阀，那汉子便双手吊在杠杆上死死坠着。拉尔夫觉得自己正是这么吊着安全阀的人，而且坠得筋疲力尽，索性炸一下反倒痛快。人人都把他当贼看，他有点儿腻了。想到他住过的那些人家门上又添了新门闩，心里也不痛快。如今肖基走了，巴德跟他翻了脸，玛蒂尔达婶母疑他，连那个可怜、软弱、精细过人的沃尔特·约翰逊都不肯跟他来往，他真觉得自己成了法外之徒。要不是还有一件事，他早远走得克萨斯，或是上加利福尼亚的新金矿去了。那封写在蓝色大页纸上的信，叫他心里存着一点暖和气。
 
 出事那天傍晚，他从学校回来走的路要穿过熬糖林。在糖枫黑黢黢的树干之间——一根根庄严肃穆的高柱——他把这桩案子掂量来掂量去。留下，还是逃走？疲惫的神经再也绷不住眼下这根弦了。
 
@@ -2806,7 +2806,7 @@ Once run from a danger, and panic is apt to ensue. The forest, the stalk-fields,
 
 他的第一个冲动是留下打一架。可他的神经撑不起这么莽撞的决心。他仿佛看见每根枫树干后头都站着一个人。夜色来得飞快，他知道，晚饭时不在寄宿的人家露面，免不了要招疑。一刻也耽搁不得。他动身了。
 
-从危险跟前跑开一遭，恐慌便会接踵而至。他一路穿过的树林、割过茬的田地、黑黢黢的山沟，仿佛都塞满了骇人的东西。斯莫尔和琼斯这两个人的底细，他太清楚了：每一条逃跑的路，都会被人仔细把住口子。如此一来别无他法，只有抄最近的路，奔那老约会地去——岩中泉。
+从危险跟前跑开一遭，恐慌便会接踵而至。他一路穿过的树林、割过茬的田地、黑黢黢的山沟，仿佛都塞满了骇人的东西。斯莫尔和琼斯这两个人的底细，他太清楚了：每一条逃跑的路，都会被人仔细把住口子。如此一来别无他法，只有抄最近的路，奔那老约会地去——石中泉。
 
 ===Original===
 Here he sat and shook with terror. Angry with himself, he inly denounced himself for a coward. But the effect was really a physical one. The chill and panic now were the reaction from the previous strain.
@@ -2822,7 +2822,7 @@ This hint was not lost on Ralph, who speedily changed his quarters by climbing u
 
 因为，当天刚擦黑、追兵的人声传进他耳朵时，拉尔夫反倒不抖了；暖血流回到四肢，自控力也在正需要的时候回来了。他在身边拢了一些石头，那是手边仅有的兵器。暴徒们在崖上。可他觉得，崖下沟床里有脚步声。若是真的，他那藏身处准是被人猜着了。
 
-「喂，汉克！」巴德在崖顶朝沟下什么人喊道，「可别忘了瞧瞧岩中泉——我瞅着他就在那儿。」
+「喂，汉克！」巴德在崖顶朝沟下什么人喊道，「可别忘了瞧瞧石中泉——我瞅着他就在那儿。」
 
 这个暗号拉尔夫听进去了，赶紧挪窝，攀上泉水上方一处背静的、架子似的岩台。他爬得正是时候，皮特·琼斯和汉克·班塔随即就在泉水四下里搜寻起来，而他拎着一块二十磅重的石头悬在他们头顶，只等他们起意往岩台上瞧，就撒手砸下去。
 
@@ -2840,7 +2840,7 @@ Long before he reached Clifty his mind was made up not to flee another mile. He 
 
 离克利夫蒂还远，他已拿定主意，再逃一步也不逃了。他去敲安德伍德治安官的门。可安德伍德治安官兼着行医，出诊去了。他去敲杜利特尔治安官的门。可杜利特尔治安官去了刘易斯堡。他眼看要放弃向官府自首的指望时，迎面遇上了霍金斯治安官——他是躲到克利夫蒂来的，免得为邻居们那些他又无力阻止的坏事担干系。
 
-「是哈特索克先生吗？」
+「是哈茨克先生吗？」
 
 「是我。我要你逮捕我，就在克利夫蒂这儿审我。」
 
@@ -2964,7 +2964,7 @@ Hannah was now brought on the stand. She was greatly agitated, and answered with
 Bronson now informed the court that this little trick of having the old soldier happen in, in the flick of time, wouldn’t save the prisoner at the bar from the just punishment which an outraged law visited upon such crimes as his. He regretted that his duty as a public prosecutor caused it to fall to his lot to marshal the evidence that was to blight the prospects and blast the character, and annihilate forever, so able and promising a young man, but that the law knew no difference between the educated and the uneducated, and that for his part he thought Hartsook a most dangerous foe to the peace of society. The evidence already given fastened suspicion upon him. The prisoner had not yet been able to break its force at all. The prisoner had not even dared to try to explain to a young lady the reason for his being out at night. He would now conclude by giving the last touch to the dark evidence that would sink the once fair name of Ralph Hartsook in a hundred fathoms of infamy. He would ask that Henry Banta be called.
 
 ===Chinese===
-布朗森这时禀告法庭：叫那老老兵恰恰赶在这个节骨眼上撞进来，这点小把戏救不了被告，救不了他逃脱被触犯的法律为这一类罪行所加的应得之罚。他说他深感遗憾：他身为公诉检察官的职分，竟派到他头上，来摆布这班证据——去摧折这么一个能干有为的年轻人的前程，炸毁他的名声，把他永远毁掉。只是法律不问受教育的和没受教育的；而且就他而论，他认为哈茨克是社会上太平的一个顶危险的仇敌。已有的证据把嫌疑钉在了他身上。被告至今全然没能撼动这些证据的分量。被告甚至不敢试它一试——连向一位年轻小姐解释解释他夜里在外的缘由都不敢。他现在就要收尾了，给这黑色的证据补上最后一笔，把拉尔夫·哈茨克那一度清白的名声，沉进一百英寻的耻辱里。他请求传亨利·班塔。
+布朗森这时禀告法庭：叫那老兵恰恰赶在这个节骨眼上撞进来，这点小把戏救不了被告，救不了他逃脱被触犯的法律为这一类罪行所加的应得之罚。他说他深感遗憾：他身为公诉检察官的职分，竟派到他头上，来摆布这班证据——去摧折这么一个能干有为的年轻人的前程，炸毁他的名声，把他永远毁掉。只是法律不问受教育的和没受教育的；而且就他而论，他认为哈茨克是社会上太平的一个顶危险的仇敌。已有的证据把嫌疑钉在了他身上。被告至今全然没能撼动这些证据的分量。被告甚至不敢试它一试——连向一位年轻小姐解释解释他夜里在外的缘由都不敢。他现在就要收尾了，给这黑色的证据补上最后一笔，把拉尔夫·哈茨克那一度清白的名声，沉进一百英寻的耻辱里。他请求传亨利·班塔。
 
 ===Original===
 Hank came forward sheepishly, and was sworn. Lived about a hundred yards from the house that was robbed. He seen ole man Pearson and the master and one other feller that he didn’t know come away from there together about one o’clock. He heerd the horses kickin’, and went out to the stable to see about them. He seed two men come out of Schroeder’s back door and meet one man standing at the gate. When they got closter he knowed Pearson by his wooden leg and the master by his hat. On cross-examination he was a little confused when asked why he hadn’t told of it before, but said that he was afraid to say much, bekase the folks was a-talkin’ about hanging the master, and he didn’t want no lynchin’.
@@ -3044,7 +3044,7 @@ In order to explain Walter Johnson’s testimony and his state of mind, I must c
 “He don’t scare you?” There was just a touch of ridicule in Bud’s voice. He knew Walter, and he had not counted amiss when he used this little goad to prick a skin so sensitive. “Brother Sodom” was the nickname given by scoffers to the preacher—Mr. Soden—whose manner of preaching had so aroused Bud’s combativeness, and whose saddle-stirrups Bud had helped to amputate. For reasons of his own, Bud thought best to subject young Johnson to the heat of Mr. Soden’s furnace.
 
 ===Chinese===
-要解释沃尔特·约翰逊的证词和他的心境，我得把读者往回带将近一个礼拜。地点是斯莫尔医生的诊所。那天晚上，巴德和沃尔特·约翰逊正谈着体己话，从同伴嘴里套出来的东西，比那位精巧而软弱的年轻人原本打算吐露的还多。他心惊胆战地四下张望。
+要解释沃尔特·约翰逊的证词和他的心境，我得把读者往回带将近一个礼拜。地点是斯莫尔大夫的诊所。那天晚上，巴德和沃尔特·约翰逊正谈着体己话，从同伴嘴里套出来的东西，比那位精巧而软弱的年轻人原本打算吐露的还多。他心惊胆战地四下张望。
 
 「你瞧，」沃尔特说，「要是斯莫尔知道我把这个告诉了你，哪天夜里就会有人赏我一颗枪子儿。可等你入了会，就没事了。有时候我真想退出来。不过你也知道，斯莫尔是这么一号人：他能看穿你，能隔着门看人。」说到这里他打了个寒噤，声音低成了耳语。巴德却镇定得很；想来正是巴德这份沉着的镇定，才叫见个影子就哆嗦的沃尔特跑来向他讨同情，把一桩亏心事的秘密倒了出来。
 
@@ -3076,7 +3076,7 @@ Bud had not counted amiss when he thought that Mr. Soden’s preaching would be 
 And now let us return to the trial, where Ralph sits waiting the testimony of Walter Johnson, which is to prove his statement false.
 
 ===Chinese===
-巴德料定索登先生的讲道准能挑动沃尔特这么个胆小鬼，果然一点没算错。印象深到这般地步，约翰逊竟恳求巴德陪他回诊所去。他觉得难受，生怕自己活不到天亮。他非要巴德陪他一整夜不可。这个嘛，明斯满口答应，到早晨，吓破了胆的沃尔特该说的，他已经全听完了。
+巴德料定索登先生的讲道准能挑动沃尔特这么个胆小鬼，果然一点没算错。印象深到这般地步，约翰逊竟恳求巴德陪他回诊所去。他觉得难受，生怕自己活不到天亮。他非要巴德陪他一整夜不可。这个嘛，米恩斯满口答应，到早晨，吓破了胆的沃尔特该说的，他已经全听完了。
 
 现在让我们回到法庭上去吧——拉尔夫正坐在那里，等着沃尔特·约翰逊的证词，等着它来证明他的话是假话。
 
@@ -3116,7 +3116,7 @@ The fainting of a person in a crowd is a signal for everybody else to make fools
 
 「失盗那天夜里」——沃尔特的嗓音有气无力，可他像是正从斯莫尔的眼睛里照着念他的答话——「失盗那天夜里，斯莫尔大夫是……在……之前回的家——」说到这里，证人住了口，又抖又颤起来。因为巴德瞧出了斯莫尔目光的效验，把他那大块头往斯莫尔面前一杵，把眼睛钉住沃尔特，那一眼说的正是：「讲真话，不然进感化院。」
 
-「俺不能，俺不能。哦上帝！俺可怎么办哪？」证人喊出来，回答的是巴德那一眼。因为在他听来，巴德分明开了口。在众人和国堂看来，这番激动没头没脑。霍金斯治安官的假发歪了，玻璃眼睛朝鼻子斗了进去，他费了好大的劲才没让假牙掉出来。激动紧得叫人发疼。拉尔夫站起身，望着证人，只觉得巴德和斯莫尔大夫——他的好天使和他的恶魔——不知怎么正在玩一场怕人的赌局，赌注就是他。人群前仰后合地晃，却鸦雀无声，单等着证人的一丝气音。他双手捂脸，哆嗦着站了一小会儿，随即晕倒了。
+「俺不能，俺不能。哦上帝！俺可怎么办哪？」证人喊出来，回答的是巴德那一眼。因为在他听来，巴德分明开了口。在众人和法庭看来，这番激动没头没脑。霍金斯治安官的假发歪了，玻璃眼睛朝鼻子斗了进去，他费了好大的劲才没让假牙掉出来。激动紧得叫人发疼。拉尔夫站起身，望着证人，只觉得巴德和斯莫尔大夫——他的好天使和他的恶魔——不知怎么正在玩一场怕人的赌局，赌注就是他。人群前仰后合地晃，却鸦雀无声，单等着证人的一丝气音。他双手捂脸，哆嗦着站了一小会儿，随即晕倒了。
 
 人群里有人晕倒，便是其余所有人出洋相的号令。众人一窝蜂朝晕倒的涌过去，喊水的喊水。人人央求别人开窗，人人巴望别人退后给他透风。可谁也不开窗，谁也不退后。屋里唯一彻底冷静的人是斯莫尔。他带着一副行家威严的安闲气派挤上前，搭病人的脉，向法庭报告说，他看这是一阵急发热，带谵妄的。沃尔特缓过来后，斯莫尔大夫本要把他弄走，拉尔夫却坚持他的证词非听不可。斯莫尔托着看护病人的名义，寸步不离他。沃尔特便又从头讲起那套老话——斯莫尔大夫十一点之前就回了诊室——这时巴德绕到大夫背后，把眼睛钉住证人，还是那副意味深长的一眼，沃尔特眼前晃着感化院的影子，卡住了，结巴起来，眼看又要晕。
 
@@ -3152,7 +3152,7 @@ Dr. Small, giving Walter one friendly, appealing look, moved back by the door, a
 ===Chinese===
 「请法庭容禀」——说话的是拉尔夫——「我信这场审判里，我押上的赌注不比谁少。那位证人分明是受了吓。可吓他的不是米恩斯先生。我请求把斯莫尔大夫挪出证人的视线。」
 
-「真是位了不起的请求啊。」这是斯莫尔那张和气脸面说的话；他嘴唇没开。
+「真是个了不起的请求啊。」这是斯莫尔那张和气脸面说的话；他嘴唇没开。
 
 「这也不过是公道，」霍金斯治安官扶着假发说，「凡是众人可能疑心搅扰证人在这件事上说实话的东西，都该替他撤掉。」
 
@@ -3356,7 +3356,7 @@ Nothing can be more demoralizing in the long run than lynch law. And yet lynch l
 He waived a preliminary examination the next day; his father went his bail, and he forfeited bail and disappeared from the county and from the horizon of my story. Two reports concerning Small have been in circulation—one that he was running a faro-bank in San Francisco, the other that he was curing consumption in New York by some quack process. If this latter were true, it would leave it an open question whether Ralph did well to save him from the gallows. Pete Jones and Bill, as usually happens to the rougher villains, went to prison, and when their terms had expired moved to Pike County, Missouri.
 
 ===Chinese===
-长而久之，没有什么比私刑更能败坏人心。然而私刑往往发端于一阵慷慨的义愤——不肯叫横行的恶人靠腐败而怯懦的法庭逃之夭夭。但它更多的时候生于恐惧。拉尔夫无罪开释之后，夜幕渐渐合拢，这两种动机一齐激动着克利夫蒂一带的百姓。他们义愤填膺，因为拉尔夫竟成了这样一场阴谋的牺牲品；他们也惊惶不安，因为斯莫尔那样一伙人对地方暗藏着危险。可以肯定的是，这危险的全部分量，他们还不曾掂出。而斯莫尔对付一个陪审团能干出什么，皮特·琼斯对付一个县治安官又能干出什么，都还是个问题。至于暴民是怎么聚起来的，我就不耽搁读者细讲了。谁也说不上这类事情是怎么闹起来的。它的起因跟地震一样没法解释。反正，那天夜里，绳子两次套上斯莫尔的脖子，两次都全亏拉尔夫的胆气与手腕才救下他来——拉尔夫可是领教过私刑会多么不公。至于斯莫尔，人家预备吊他时他不发抖，得救时也不见宽慰，悔意或感恩的最淡淡一阵红晕，更是一丝也没有。他自始至终举止安详，一派绅士风度，真不愧是位令人叹服的反派。
+长而久之，没有什么比私刑更能败坏人心。然而私刑往往发端于一阵慷慨的义愤——不肯叫横行的恶人靠腐败而怯懦的法庭逃之夭夭。但它更多的时候生于恐惧。拉尔夫无罪开释之后，夜幕渐渐合拢，这两种动机一齐激动着克利夫蒂一带的百姓。他们义愤填膺，因为拉尔夫竟成了这样一场阴谋的牺牲品；他们也惊惶不安，因为斯莫尔那样一伙人对地方暗藏着危险。可以肯定的是，这危险的全部分量，他们还不曾掂出。而斯莫尔对付一个陪审团能干出什么，皮特·琼斯对付一个县警长又能干出什么，都还是个问题。至于暴民是怎么聚起来的，我就不耽搁读者细讲了。谁也说不上这类事情是怎么闹起来的。它的起因跟地震一样没法解释。反正，那天夜里，绳子两次套上斯莫尔的脖子，两次都全亏拉尔夫的胆气与手腕才救下他来——拉尔夫可是领教过私刑会多么不公。至于斯莫尔，人家预备吊他时他不发抖，得救时也不见宽慰，悔意或感恩的最淡淡一阵红晕，更是一丝也没有。他自始至终举止安详，一派绅士风度，真不愧是位令人叹服的反派。
 
 第二天他放弃了预审；他父亲替他具了保，他随即弃保潜逃，从此在本县消失，也从我这故事的地平线上消失。关于斯莫尔，后来流传着两种说法：一说他在旧金山开法罗赌场，一说他在纽约拿什么江湖方子治痨病。倘若后一说属实，那么拉尔夫当初救他不上绞架究竟对不对，倒成了一桩悬案。皮特·琼斯和比尔这对粗坯恶棍，照例的结局是进了监狱，刑满之后迁往密苏里州派克县。
 
@@ -3368,25 +3368,25 @@ But it is about Hannah that you wish to hear, and that I wish to tell. She went 
 “No, no!” And with that she hastened on, afraid that Bud would offer to hitch up the roan colt. And she did not want to add to his domestic unhappiness by compromising him in that way.
 
 ===Chinese===
-可你想听的是汉娜，我想讲的也是汉娜。她出了法庭就径直回弗拉特克里克，爬上自己的小间，把全部家当打进一只手帕里——无非几件传家的旧物——就永远背过身去，不再理明斯家的门。在大门口她遇上那老婆子，老婆子对着姑娘的脸挥拳头，临别祝祷道：「你这个贱骨头、没良心的东西，滚吧。甩了你，俺才清净！」在谷仓边她遇见巴德，巴德同她道别时嗓音有点发哑，她眼里也闪着泪光。巴德是患难里的朋友，这样的朋友，离开时总免不了心头一痛。
+可你想听的是汉娜，我想讲的也是汉娜。她出了法庭就径直回弗拉特溪，爬上自己的小间，把全部家当打进一只手帕里——无非几件传家的旧物——就永远背过身去，不再理米恩斯家的门。在大门口她遇上那老婆子，老婆子对着姑娘的脸挥拳头，临别祝祷道：「你这个贱骨头、没良心的东西，滚吧。甩了你，俺才清净！」在谷仓边她遇见巴德，巴德同她道别时嗓音有点发哑，她眼里也闪着泪光。巴德是患难里的朋友，这样的朋友，离开时总免不了心头一痛。
 
 「你要上哪儿去？俺能不能——」
 
-「不用，不用！」她说着赶紧往前赶，生怕巴德提出去套那匹菊花青小马。她也不愿那样连累他，再添上他家里那本难念的经。
+「不用，不用！」她说着赶紧往前赶，生怕巴德提出去套那匹沙毛马驹。她也不愿那样连累他，再添上他家里那本难念的经。
 
 ===Original===
 It was dusk and was raining when she left. The hours were long, the road was lonely, and after the revelations of that day it did not seem wholly safe. But from the moment that she found herself free, her heart had been ready to break with an impatient homesickness. What though there might be robbers in the woods? What though there were ten rough miles to travel? What though the rain was in her face? What though she had not tasted food since the morning of that exciting day? Flat Creek and bondage were behind; freedom, mother, Shocky, and home were before her, and her feet grew lighter with the thought. And if she needed any other joy, it was to know that the master was clear. And he would come? And so she traversed the weary distance, and so she inquired and found the house, the beautiful, homely old house of beautiful, homely old Nancy Sawyer, and knocked, and was admitted, and fell down, faint and weary, at her blind mother’s feet, and laid her tired head in her mother’s lap and wept and wept like a child, and said, “O mother! I’m free! I’m free!” while the mother’s tears baptized her face, and the mother’s trembling fingers combed out her tresses. And Shocky stood by her and cried: “I knowed God wouldn’t forget you, Hanner!”
 
 ===Chinese===
-她动身的时候，天已擦黑，又下着雨。钟点漫长，道路冷清，而且经过白天那番揭发，这一路也不见得全然安稳。可从她发觉自己自由了的那一刻起，她的心早被一股按捺不住的乡愁涨得要破了。树林里兴许藏着劫匪，那又怎样？还有十英里难走的路，那又怎样？雨点打着脸，那又怎样？从那个叫人心头发热的早晨起粒米未进，那又怎样？弗拉特克里克和苦役在身后；自由、母亲、肖基、家在前头——想到这里，她的脚步越来越轻。倘若她还缺别的欢喜，那就是知道老师洗清了冤屈。而他也会来的，不是吗？就这样，她走完了那段累人的长路；就这样，她一路打听，找到了那座房子——美丽而家常的老南希·索耶那座美丽而家常的老房子——敲了门，被让了进去，晕晕乎乎、筋疲力尽地跌在她瞎眼母亲的脚边，把疲倦的头枕上母亲的膝头，孩子似的哭了又哭，说：「噢，妈！我自由了！我自由了！」母亲的眼泪洒在她脸上，母亲颤抖的手指替她梳开长发。肖基站在她身旁喊：「俺就知道上帝不会忘了你，汉娜！」
+她动身的时候，天已擦黑，又下着雨。钟点漫长，道路冷清，而且经过白天那番揭发，这一路也不见得全然安稳。可从她发觉自己自由了的那一刻起，她的心早被一股按捺不住的乡愁涨得要破了。树林里兴许藏着劫匪，那又怎样？还有十英里难走的路，那又怎样？雨点打着脸，那又怎样？从那个叫人心头发热的早晨起粒米未进，那又怎样？弗拉特溪和苦役在身后；自由、母亲、肖基、家在前头——想到这里，她的脚步越来越轻。倘若她还缺别的欢喜，那就是知道老师洗清了冤屈。而他也会来的，不是吗？就这样，她走完了那段累人的长路；就这样，她一路打听，找到了那座房子——美丽而家常的老南希·索耶那座美丽而家常的老房子——敲了门，被让了进去，晕晕乎乎、筋疲力尽地跌在她瞎眼母亲的脚边，把疲倦的头枕上母亲的膝头，孩子似的哭了又哭，说：「噢，妈！我自由了！我自由了！」母亲的眼泪洒在她脸上，母亲颤抖的手指替她梳开长发。肖基站在她身旁喊：「俺就知道上帝不会忘了你，汉娜！」
 
 ===Original===
 Hannah was ready now to do anything by which she could support her mother and Shocky. She was strong, and inured to toil. She was willing and cheerful, and she would gladly have gone to service if by that means she could have supported the family. And, for that matter her mother was already able nearly to support herself by her knitting. But Hannah had been carefully educated when young, and at that moment the old public schools were being organized into a graded school, and the good minister, who shall be nameless, because he is, perhaps, still living in Indiana, and who in Methodist parlance was called “the preacher-in-charge of Lewisburg Station”—this good minister and Miss Nancy Sawyer got Hannah a place as teacher in the primary department. And then a little house with four rooms was rented, and a little, a very little furniture was put into it, and the old sweet home was established again. The father was gone, never to come back again. But the rest were here. And somehow Hannah kept waiting for somebody else to come.
 
 ===Chinese===
-如今汉娜什么都肯干，只要能养活母亲和肖基。她身子骨结实，苦活惯了的；她勤快又爽利，只要能撑起这个家，去帮佣也甘心。说到这个，她母亲靠织毛线，也已经差不多能自给了。但汉娜幼年受过正经的教育，又恰逢那时旧的公立学堂正改组分等学校，那位好心牧师——姑隐其名，因为他兴许还活在印第安纳；按美以美会的行话，他叫做「刘易斯堡堂会的驻任牧师」——这位好牧师同南希·索耶小姐一道，给汉娜在初级部谋了个教席。随后租下一座四间房的小屋，置办了一点点、真真一点点家具，那个甜甜蜜蜜的老家又立起来了。父亲去了，再也不会回来。其余的人都在。而不知怎么，汉娜总在等着另一个人来。
+如今汉娜什么都肯干，只要能养活母亲和肖基。她身子骨结实，苦活惯了的；她勤快又爽利，只要能撑起这个家，去帮佣也甘心。说到这个，她母亲靠织毛线，也已经差不多能自给了。但汉娜幼年受过正经的教育，又恰逢那时旧的公立学堂正改组分等学校，那位好心牧师——姑隐其名，因为他兴许还活在印第安纳；按卫理公会的行话，他叫做「刘易斯堡堂会的驻任牧师」——这位好牧师同南希·索耶小姐一道，给汉娜在初级部谋了个教席。随后租下一座四间房的小屋，置办了一点点、真真一点点家具，那个甜甜蜜蜜的老家又立起来了。父亲去了，再也不会回来。其余的人都在。而不知怎么，汉娜总在等着另一个人来。
 
-## XXXIII Into the Light / 走进光亮里
+## XXXIII Into the Light / 三十三 走进光亮里
 
 ===Original===
 For two weeks longer Ralph taught at the Flat Creek schoolhouse. He was everybody’s hero. And he was Bud’s idol. He did what he could to get Bud and Martha together, and though Bud always “saw her safe home” after this, and called on her every Sunday evening, yet, to save his life, he could not forget his big fists and his big feet long enough to say what he most wanted to say, and what Martha most wanted him to say.
@@ -3424,9 +3424,9 @@ And Ralph sat down by the fire, and talked of his school and her school, and eve
 
 随后她在炉火边坐下，想做点针线，想装出若无其事的样子，想真的若无其事，想不去盼任何人来，想让心安分下来。全都是徒劳。门上轻轻一叩，就让她的脉搏一分钟多跳了二十下，脸上烧了起来。而哈茨克在汉娜面前，头一回发窘了。因为这个受尽压榨的姑娘，两星期之间，已绽放成一个丰盈成熟的女人。
 
-拉尔夫在炉火边坐下，谈起他的学校、她的学校，什么都谈，唯独不谈他最想谈的。随后话头又漂回弗拉特溪，漂到穿过牧场的那一路，漂到那棵羽叶槭树下，漂到小巷里那番叫人难受的谈话。汉娜求他原谅，拉尔夫笑道，她哪里有什么错处。她夸他对肖基的好，他便把她的那张小字条从——不行，我答应过不告诉你们他把字条收在哪儿的。她红了脸；他讲那张字条怎样支撑了他，讲他顺着克利夫蒂溪（Clifty Creek）的河床奔逃时，她那张苍白的脸怎样给他壮着胆。他坐得挨近了些，好让她看看他贴胸揣着的字条——坏了，我说出来了！还有——可我不能再往下讲了。一场情爱场面，本身再美，也是经不起转述的。所以我就在这儿留一小段空白，随你们自己去填补。……不知怎么的——他们自己也始终不明白是怎么会的——从那以后，两人谈的不再是过去，而是将来，是把两条命规划成一条命。还有……等南希小姐和汤姆森太太晚上稍晚些回来时，拉尔夫正站在壁炉台旁，可肖基注意到，他的椅子紧挨着汉娜的。好心的南希·索耶小姐朝汉娜脸上望了望，心里欢喜。
+拉尔夫在炉火边坐下，谈起他的学校、她的学校，什么都谈，唯独不谈他最想谈的。随后话头又漂回弗拉特溪，漂到穿过牧场的那一路，漂到那棵梣叶槭树下，漂到小巷里那番叫人难受的谈话。汉娜求他原谅，拉尔夫笑道，她哪里有什么错处。她夸他对肖基的好，他便把她的那张小字条从——不行，我答应过不告诉你们他把字条收在哪儿的。她红了脸；他讲那张字条怎样支撑了他，讲他顺着克利夫蒂溪（Clifty Creek）的河床奔逃时，她那张苍白的脸怎样给他壮着胆。他坐得挨近了些，好让她看看他贴胸揣着的字条——坏了，我说出来了！还有——可我不能再往下讲了。一场情爱场面，本身再美，也是经不起转述的。所以我就在这儿留一小段空白，随你们自己去填补。……不知怎么的——他们自己也始终不明白是怎么会的——从那以后，两人谈的不再是过去，而是将来，是把两条命规划成一条命。还有……等南希小姐和汤姆森太太晚上稍晚些回来时，拉尔夫正站在壁炉台旁，可肖基注意到，他的椅子紧挨着汉娜的。好心的南希·索耶小姐朝汉娜脸上望了望，心里欢喜。
 
-## XXXIV “How It Came Out” / 「结局如何」
+## XXXIV “How It Came Out” / 三十四 「结局如何」
 
 ===Original===
 We are all children in reading stories. We want more than all else to know how it all came out at the end, and, if our taste is not perverted, we like it to come out well. For my part, ever since I began to write this story, I have been anxious to know how it was going to come out.
@@ -3444,7 +3444,7 @@ Well, there were very few invited. It took place at ten in the morning. The “p
 And after Ralph and Hannah were married﻿—there was no trip, Ralph only changed his boarding-place and became head of the house at Mrs. Thomson’s thereafter﻿—after it was all over, Bud came to Mr. Hartsook, and, snickering just a little, said as how as him and Martha had fixed it all up, and now they wanted to ax his advice; and Martha proud but blushing, came up and nodded assent. Bud said as how as he hadn’t got no book-larnin’ nor nothin’, and as how as he wanted to be somethin’, and put in his best licks fer Him, you know. And that Marthy, she was of the same way of thinkin’, and that was a blessin’. And the Squire was a-goin’ to marry agin’, and Marthy would ruther vacate. And his mother and Mirandy was sech as he wouldn’t take no wife to. And he thought as how Mr. Hartsook might think of some way or some place where he and Marthy mout make a livin’ fer the present, and put in their best licks fer Him, you know.
 
 ===Chinese===
-拉尔夫和汉娜完婚之后——没有外出旅行，拉尔夫只是换了个搭伙的地方，从此做了汤姆森太太家的当家人——一切落定之后，巴德来到哈茨克先生跟前，嘿嘿憨笑了两声，说他和玛莎已经把事儿全都定妥了，如今想求他指点指点；玛莎又骄傲又脸红，走上前来点了点头。巴德说，他没啥书本学问，啥也不是，可他想做个有出息的人，想为他老人家卖尽力气，你懂的。玛莎呢，她想的是同一条道儿，这是天大的福气。乡绅又要续弦了，玛莎情愿腾屋子。他娘和米兰迪那种人，他可不能把媳妇往那家里领。他想，哈茨克先生兴许能想出个什么法子、寻个什么地方，让他和玛莎眼下能谋个生计，好为他老人家卖尽力气，你懂的。
+拉尔夫和汉娜完婚之后——没有外出旅行，拉尔夫只是换了个搭伙的地方，从此做了汤姆森太太家的当家人——一切落定之后，巴德来到哈茨克先生跟前，嘿嘿憨笑了两声，说他和玛莎已经把事儿全都定妥了，如今想求他指点指点；玛莎又骄傲又脸红，走上前来点了点头。巴德说，他没啥书本学问，啥也不是，可他想做个有出息的人，想为他老人家卖尽力气，你懂的。玛莎呢，她想的是同一条道儿，这是天大的福气。治安官又要续弦了，玛莎情愿腾屋子。他娘和米兰迪那种人，他可不能把媳妇往那家里领。他想，哈茨克先生兴许能想出个什么法子、寻个什么地方，让他和玛莎眼下能谋个生计，好为他老人家卖尽力气，你懂的。
 
 ===Original===
 Ralph thought a moment. He was about to make an allusion to Hercules and the Augean stables, but he remembered that Bud would not understand it, though it might remind Martha of something she had seen at the East, the time she was to Bosting.
@@ -3460,7 +3460,7 @@ And so Hercules cleaned the Augean stables.
 ===Chinese===
 拉尔夫想了一会儿。他正想引用赫拉克勒斯（Hercules）清扫奥吉亚斯牛圈（Augean stables）的典故，转念想起巴德听不懂，虽然这话没准儿能让玛莎想起她在东部、她去波士顿（Bosting）那阵子见过的什么场面。
 
-「巴德，我的好朋友，」拉尔夫说，「要你带着一位新媳妇——」说到这里，巴德爱慕地望了望玛莎——「去贫民院，这话是有点难出口。可我不知道还有哪个地方，能像主管那个院子一样，让你为基督做这么多好事。而且这份差事我能替你谋来。新上任的委员们正要找这样一个人。」
+「巴德，我的好朋友，」拉尔夫说，「要你带着一位新媳妇——」说到这里，巴德爱慕地望了望玛莎——「去济贫院，这话是有点难出口。可我不知道还有哪个地方，能像主管那个院子一样，让你为基督做这么多好事。而且这份差事我能替你谋来。新上任的委员们正要找这样一个人。」
 
 「你说咋样，玛莎？」巴德说。
 
@@ -3480,7 +3480,7 @@ P.S.﻿—A copy of the Lewisburg *Jeffersonian* came into my hands today, and I
 
 ---
 
-又及——今天一份刘易斯堡《杰斐逊报》（*Jeffersonian*）到了我手里，我从报上得知，拉尔夫·哈茨克如今是刘易斯堡学堂的校长。不过，我倒是花了好一阵子才认出来，本县治安官伊斯拉尔·W·米恩斯（Israel W. Means）先生，不是别人，正是我的老朋友巴德——「最尽力教会」（the Church of the Best Licks）的巴德。看到他的名字时我那份纳闷，几乎赶上看城里报纸那篇 W·J·汤姆森（W. J. Thomson）教授写的《论贫民院》时一样。若不是知道肖基素来把闲暇功夫都用来让弃儿们感到上帝没有忘掉，我是认不出执笔人来就是肖基的。
+又及——今天一份刘易斯堡《杰斐逊报》（*Jeffersonian*）到了我手里，我从报上得知，拉尔夫·哈茨克如今是刘易斯堡学堂的校长。不过，我倒是花了好一阵子才认出来，本县警长伊斯拉尔·W·米恩斯（Israel W. Means）先生，不是别人，正是我的老朋友巴德——「最卖力气的教会」的巴德。看到他的名字时我那份纳闷，几乎赶上看城里报纸那篇 W·J·汤姆森（W. J. Thomson）教授写的《论济贫院》时一样。若不是知道肖基素来把闲暇功夫都用来让弃儿们感到上帝没有忘掉，我是认不出执笔人来就是肖基的。
 
 ## Endnotes / 尾注
 
@@ -3552,11 +3552,11 @@ P.S.﻿—A copy of the Lewisburg *Jeffersonian* came into my hands today, and I
  Halliwell and Wright give “dogon” as a noun, and mark it Anglo-Norman, but they apparently know it only from Jamieson and the supplement to Jamieson, where “dogguin” is cited from Cotgrave as meaning “a filthie old curre,” and “doguin” from Roquefort, defined by “brutal, currish” [hargneux]. A word with the same orthography, “doguin,” is still used in French for puppy. It is of course a question whether the noun “dogon” and its French antecedents are connected with the American verb “dog-on.” It is easy to conceive that such an epithet as “dogon” might get itself mixed up with the word dog, and so become an imprecation. For instance, a servant in the family of a friend of mine in Indiana, wishing to resign her place before the return of some daughters of the house whom she had never seen, announced that she was going to leave “before them dog-on girls got home.” Here the word might have been the old epithet, or an abbreviated participle. “Dogged” is apparently a corruption of dog-on in the phrase “I’ll be dogged.” I prefer “dog-on” to “dogone,” because in the dialect the sense of setting a dog on is frequently present to the speaker, though far enough away from the primitive sense of the word, perhaps. ↩︎
 
 ===Chinese===
- 「Ay, there was Ruth when she was na wanted, but Ezra, dagont it looked as if Ezra had jumped clean out o' the Bible!」（是啊，不该来的露丝倒来了；可伊斯拉——天杀的，瞧那样子，伊斯拉简直是从《圣经》里整个儿跳出来的！）」
+ 「Ay, there was Ruth when she was na wanted, but Ezra, dagont it looked as if Ezra had jumped clean out o' the Bible!」（是啊，不该来的露丝倒来了；可伊斯拉——天杀的，瞧那样子，伊斯拉简直是从《圣经》里整个儿跳出来的！）
 
  说来奇怪，这个词作动词，在贾米森的苏格兰方言词典里竟寻不见，不过贾米森收了「dugon」作名词。在贾米森词典的补编里，它作「dogon」出现，仍是名词，还有个古复数「dogonis」，释作「一个蔑称」。贾米森引的例证出自霍格的《冬日故事集》卷一第 292 页，如下：
 
- 「What wad my father say if I were to marry a man that loot himsel' be thrashed by Tommy Potts, a great supple wi' a back nae stiffer than a willy brand? … When one comes to close quarters wi' him he's but a dugon.」（俺要是嫁了个任凭汤米·波茨揍、腰杆比柳条还软的大个子，俺爹会怎么说？……真跟他交起手来，他不过是个天杀货。）」
+ 「What wad my father say if I were to marry a man that loot himsel' be thrashed by Tommy Potts, a great supple wi' a back nae stiffer than a willy brand? … When one comes to close quarters wi' him he's but a dugon.」（俺要是嫁了个任凭汤米·波茨揍、腰杆比柳条还软的大个子，俺爹会怎么说？……真跟他交起手来，他不过是个天杀货。）
 
  哈利韦尔和赖特也收「dogon」作名词，标为盎格鲁-诺曼语源，不过他们显然只是从贾米森和贾米森补编里知道这个词——补编里从科特格雷夫引了「dogguin」，释为「a filthie old curre」（一条脏兮兮的老恶狗），又从罗克福尔引「doguin」，界说作「brutal, currish」〔凶横、狗性〕。同拼法的「doguin」，法文至今还当「小狗」用。名词「dogon」连同它的法文前身，同美语动词「dog-on」有没有渊源，当然是另一回事。不难设想：「dogon」这样一个骂名，满可以同 dog 这个词搅到一处，就此变成一句咒骂。譬如，印第安纳我一位朋友家里有个女仆，想在从未谋面的几位宅里小姐回来之前辞工，便宣称她要走，「before them dog-on girls got home」（趁那伙天杀的丫头还没回家）。这里的词，兴许还是那个老骂名，兴许是个缩略的分词。「Dogged」在「I'll be dogged」一语里，显然是 dog-on 的讹变。我取「dog-on」不取「dogone」，因为在这方言里，放狗咬人的那层意思，说话人心里常是有的——尽管离这个词的原始词义，或许已经很远了。 ↩︎
 
@@ -3584,7 +3584,7 @@ P.S.﻿—A copy of the Lewisburg *Jeffersonian* came into my hands today, and I
 
  She gimme a kick and sent me home.（她踹了俺一脚，打发俺回家。）」
 
- 战前弗吉尼亚的部分地区，「husk」或「hus'」指的却是玉米芯。「I smack you over wid a cawn-hus'」（俺拿玉米芯劈你）这样的恐吓，我常听一个黑人男孩对另一个喊。「Cob」是英国方言里「穗」的意思，我听说加拿大有人拿「a cob of corn」指一穗印第安玉米。就在写这条注的时候，「a cob of Indian corn」——意即一穗——还出现在皇家地理学会最近一次会议上一位名流演讲的报道里。有位女士告诉我，她在一本英国旅行家的书里读到过一句妙语：「美国人非常爱吃那种叫做 cob 的嫩谷物。」这些玉米词，都是经过一场混战才各得其位的。在弗吉尼亚最早的移民那里，to "shell" corn 是把玉米从苞壳里剥出来，那层壳，想必就叫 shell。类推的榜样，是剥豆。 ↩︎
+ 战前弗吉尼亚的部分地区，「husk」或「hus'」指的却是玉米芯。「I smack you over wid a cawn-hus'」（俺拿玉米芯劈你）这样的恐吓，我常听一个黑人男孩对另一个喊。「Cob」是英国方言里「穗」的意思，我听说加拿大有人拿「a cob of corn」指一穗印第安玉米。就在写这条注的时候，「a cob of Indian corn」——意即一穗——还出现在皇家地理学会最近一次会议上一位名流演讲的报道里。有位女士告诉我，她在一本英国旅行家的书里读到过一句妙语：「美国人非常爱吃那种叫做 cob 的嫩谷物。」这些玉米词，都是经过一场混战才各得其位的。在弗吉尼亚最早的移民那里，to 「shell」 corn 是把玉米从苞壳里剥出来，那层壳，想必就叫 shell。类推的榜样，是剥豆。 ↩︎
 
 ===Original===
 10. This word “plunder” is probably from Pennsylvania, as it is exactly equivalent to the German word *plunder*, in the sense of household effects, the original meaning of the word in German. Any kind of baggage may be called “plunder,” but the most accepted sense is household goods. It is quite seriously used. I have seen bills of lading on the Western waters certifying that A. B. had shipped “1 lot of plunder;” that is, household goods. It is here used figuratively for goods in general. ↩︎
@@ -3620,7 +3620,7 @@ P.S.﻿—A copy of the Lewisburg *Jeffersonian* came into my hands today, and I
 
  And fell in the fire（一头栽进火里）
 
- And kicked up a chunk.」（蹬起来一根柴头。）」
+ And kicked up a chunk.」（蹬起来一根柴头。）
 
  ↩︎
 
@@ -3694,6 +3694,6 @@ P.S.﻿—A copy of the Lewisburg *Jeffersonian* came into my hands today, and I
 28. Written in 1871. ↩︎
 
 ===Chinese===
-27. 「bagonet」这个形态不见于各种词汇表，但当年确是这么说的。《世纪词典》收了「bagnet」，哈利韦尔和赖特都收了「baginet」——*g* 看来是软音，不过两人在分辨古籍转录与方言拼音这一点上，都不很清楚。我倒觉得，这个「bagonet」作为「bayonet」（刺刀）的讹变是不可能的，它倒是提示：这个词 另有渊源，未必是从「巴约讷」（Bayonne）来的那个悬而未决的说法。 ↩︎
+27. 「bagonet」这个形态不见于各种词汇表，但当年确是这么说的。《世纪词典》收了「bagnet」，哈利韦尔和赖特都收了「baginet」——*g* 看来是软音，不过两人在分辨古籍转录与方言拼音这一点上，都不很清楚。我倒觉得，这个「bagonet」作为「bayonet」（刺刀）的讹变是不可能的，它倒是提示：这个词另有渊源，未必是从「巴约讷」（Bayonne）来的那个悬而未决的说法。 ↩︎
 
 28. 写于 1871 年。 ↩︎

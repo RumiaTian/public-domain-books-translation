@@ -326,7 +326,8 @@ This work gave him such a broad knowledge of the practical side of the law that 
 By reason of what I saw and heard in my early life, I came to have a good working knowledge of the practical side of government. I understood that it consisted of restraints which the people had imposed upon themselves in order to promote the common welfare.
 
 ===Chinese===
-父亲有时也做治安法官，且一直持有公证人（notary public）的委任状。这样，他可以受理契据的公证署认——契据他本会起草——可以为领恤文书作必要的宣誓鉴证——替老兵填这类文书他通常是分文不取——也可以为其他文书录取誓词。
+
+父亲有时也做治安法官，且一直持有公证人（notary public）的委任状。这样，他可以受理契据的公证认证——契据他本会起草——可以为领恤文书作必要的宣誓鉴证——替老兵填这类文书他通常是分文不取——也可以为其他文书录取誓词。
 
 我少年时，他还总是经手镇上各式各样的公务，为一桩桩事被一再选任。他做事不惮烦，细密而准确，阅历又深，本地律师都知道，难办的案子交他送达文书、具报回呈，结果是站得住法庭的。
 

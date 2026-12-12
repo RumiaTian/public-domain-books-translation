@@ -32,6 +32,7 @@ Here there was nothing to fight, nothing to challenge the mind, to tear the livi
 Nothing ever moved in on the Solar System. He could wear the pin-set forever and be nothing more than a sort of telepathic astronomer, a man who could feel the hot, warm protection of the Sun throbbing and burning against his living mind.
 
 ===Chinese===
+
 这时针感仪的热度上来了。他感觉到自己四周那一格一格的空间，觉出自己置身于一张浩瀚网格的中心——一张立体的网格，其中空无一物。在那片虚无之中，他能感觉到太空本身那空洞、隐隐作痛的恐怖，能感到他的心灵每遇上最微弱的一丝惰性尘埃时那种可怕的焦灼。
 
 他放松下来，太阳那令人安心的坚实、熟悉的行星与月球那钟表般的运转，一齐涌进他的感知。我们自己的太阳系迷人而又简单，像一座古老的布谷鸟钟，满是熟悉的滴答声和安神的声响。火星那些古怪的小卫星像发疯的老鼠绕着行星打转，可它们一板一眼的规律本身就担保着一切安好。在黄道平面远远的上方，他能感觉到大约半吨尘埃漂在人类航路之外。
@@ -39,8 +40,6 @@ Nothing ever moved in on the Solar System. He could wear the pin-set forever and
 在这里，没有需要搏斗的东西，没有能向心灵挑战、能把活的灵魂连根从身体里撕扯出来的东西——撕出来时根须上还滴着如血一般真切的秽气。
 
 从来没有什么东西侵近过太阳系。他可以永远戴着针感仪，充其量不过是一个心灵感应式的天文学家，一个能感到太阳炽热温暖的护卫在他活着的心灵上搏动、灼烧的人。
-
----
 
 ===Original===
 Woodley came in.
@@ -94,15 +93,14 @@ Woodley sat down and lit an ancient pipe. He was burning something called tobacc
 “Don’t worry about them. They’re not human. Let them take care of themselves. I’ve seen more pinlighters go crazy from monkeying around with Partners than I have ever seen caught by the Rats. How many do you actually know of them that got grabbed by Rats?”
 
 ===Chinese===
+
 伍德利坐下，点起一支古老的烟斗。他在里面烧一种叫烟草的东西。这习惯有点脏，却让他显得十分潇洒、富于冒险气概。
 
-“听我说，小子。你用不着为那种事操心。针光术一直在进步。搭档们也一直在进步。我见过他们在四千六百万英里开外、于一毫秒半之内同时针灭两只鼠。想当年人们只能自己设法操作针感仪，人脑点亮一记针光最少也得四百毫秒，我们就总有来不及抢在鼠前头点亮、保不住面化航行的船的危险。搭档们把这一切都改变了。他们一旦发动起来，比鼠还快。而且永远会比鼠快。我知道，让一个搭档分享你的心灵，不是件容易事——”
+“听我说，小子。你用不着为那种事操心。针光术一直在进步。搭档们也一直在进步。我见过他们在一毫秒半之内同时针灭相距四千六百万英里的两只鼠。想当年人们只能自己设法操作针感仪，人脑点亮一记针光最少也得四百毫秒，我们就总有来不及抢在鼠前头点亮、保不住面化航行的船的危险。搭档们把这一切都改变了。他们一旦发动起来，比鼠还快。而且永远会比鼠快。我知道，让一个搭档分享你的心灵，不是件容易事——”
 
 “这对他们也不容易，”安德希尔说。
 
 “别替他们操心。他们不是人。让他们自己顾自己。我见过的针光员里，因为跟搭档瞎折腾而发疯的，比被鼠逮走的还多。你自己数数，真被鼠抓住的，你认识几个？”
-
----
 
 ===Original===
 Underhill looked down at his fingers, which shone green and purple in the vivid light thrown by the tuned-in pin-set, and counted ships. The thumb for the *Andromeda*, lost with crew and passengers, the index finger and the middle finger for *Release Ships* 43 and 56, found with their pin-sets burned out and every man, woman, and child on board dead or insane. The ring finger, the little finger, and the thumb of the other hand were the first three battleships to be lost to the Rats—lost as people realized that there was something out there *underneath space itself* which was alive, capricious and malevolent.
@@ -138,13 +136,12 @@ At one moment, he would be sitting in the Fighting Room, the pin-set ready and t
 Somewhere in this outer space, a gruesome death awaited, death and horror of a kind which Man had never encountered until he reached out for interstellar space itself. Apparently the light of the suns kept the Dragons away.
 
 ===Chinese===
+
 然而就在那一瞬之间，一艘四万吨的船挣脱地球升空，不知怎么就隐进了二维里，随后在半光年或五十光年之外现身。
 
-前一刻，他还坐在战斗舱（Fighting Room）里，针感仪就绪，熟悉的太阳系在他脑袋里滴答运转。一秒钟，或者一年（主观上究竟有多久，他从来分辨不出），那道古怪的小闪光穿过他，然后他便脱开了缰，置身上外层——群星之间那可怖的旷野；在那里，恒星就他心灵感应的心智而言像一颗颗丘疹，行星则远得无法感知、无法读取。
+前一刻，他还坐在战斗舱（Fighting Room）里，针感仪就绪，熟悉的太阳系在他脑袋里滴答运转。一秒钟，或者一年（主观上究竟有多久，他从来分辨不出），那道古怪的小闪光穿过他，然后他便脱开了缰，置身上外层——群星之间那可怖的旷野；在那里，恒星在他心灵感应的意识里宛如一颗颗丘疹，行星则远得无法感知、无法读取。
 
-在这片外层太空的某处，一场阴森可怖的死亡在等候着，那是人类直到亲手伸向星际太空之前从未遭遇过的死亡与恐怖。据说太阳们的光能让龙（Dragons）却步。
-
----
+在这片外层太空的某处，一场阴森可怖的死亡在等候着，那是人类直到亲手伸向星际太空之前从未遭遇过的死亡与恐怖。看来，各颗太阳的光芒能让龙（Dragons）却步。
 
 ===Original===
 Dragons. That was what people called them. To ordinary people, there was nothing, nothing except the shiver of planoforming and the hammer blow of sudden death or the dark spastic note of lunacy descending into their minds.
@@ -158,6 +155,7 @@ It took a surviving ship to bring back the news—a ship in which, by sheer chan
 From then on, it was easy—almost.
 
 ===Chinese===
+
 龙。人们就这么叫它们。在普通人看来，什么也没有，什么都没有，只有面化航行时的那阵战栗，只有猝死的锤击，或者疯狂那黑暗痉挛的音调坠入他们的心智。
 
 可对心灵感应者来说，它们是龙。
@@ -167,8 +165,6 @@ From then on, it was easy—almost.
 这消息得靠一艘侥幸生还的船才带得回来——在那艘船上，纯属巧合，一位心灵感应者恰好备好了一道光束，把它照向那无辜的尘埃；于是在他心灵的图景之中，龙彻底消散于无，而船上其他乘客——他们并无心灵感应——照旧赶路，浑然不知自己近在眉睫的死亡刚刚被挡了回去。
 
 从那以后，事情就简单了——差不多算是简单了。
-
----
 
 ===Original===
 Planoforming ships always carried telepaths. Telepaths had their sensitiveness enlarged to an immense range by the pin-sets, which were telepathic amplifiers adapted to the mammal mind. The pin-sets in turn were electronically geared into small dirigible light bombs. Light did it.
@@ -218,13 +214,12 @@ The odds kept coming down in mankind’s favor, yet ships were being lost.
 It became so bad that people didn’t even want to find the ships because the rescuers knew what they would see. It was sad to bring back to Earth three hundred bodies ready for burial and two hundred or three hundred lunatics, damaged beyond repair, to be wakened, and fed, and cleaned, and put to sleep, wakened and fed again until their lives were ended.
 
 ===Chinese===
-针光术就是引爆超亮度的微型光核炸弹，把几盎司镁同位素转化为纯粹的可光辉芒。
+
+针光术就是引爆超亮度的微型光核炸弹，把几盎司镁同位素转化为纯粹的可见辉芒。
 
 胜算不断朝人类这边倾斜，然而船仍在损失。
 
 局面糟到人们连找都不想去找那些船了，因为救援者知道将会看到什么。把三百具待葬的尸体运回地球，再加上两三百个疯子——他们已被毁得无法修复，要被弄醒，喂食，擦洗，哄睡，再弄醒，再喂食，直到他们的生命走到尽头——这是件悲哀的事。
-
----
 
 ===Original===
 Telepaths tried to reach into the minds of the psychotics who had been damaged by the Dragons, but they found nothing there beyond vivid spouting columns of fiery terror bursting from the primordial id itself, the volcanic source of life.

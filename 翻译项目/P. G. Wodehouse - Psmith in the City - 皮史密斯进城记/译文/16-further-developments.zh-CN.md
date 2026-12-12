@@ -22,8 +22,9 @@ The suddenness of the move gave them just the start they needed. Mike looked ove
 They reached the road in this order.
 
 ===Chinese===
+
 他一个箭步蹿到普史密斯身边。
-「此地不宜久留，」后者悲哀地说。「我看，三十六计。走。」
+“此地不宜久留，”后者悲哀地说。“我看，三十六计。走。”
 两人同时朝人群最薄的地方猛冲。围住迈克和比尔的圈子，因为比尔盟友的介入已然散了，他们奔去的那个方向只站着两个人。那两位显然已拿定主意，中立为上策，没有一点阻拦的意思。普史密斯和迈克从缺口里冲锋而过，直奔马路。
 这一招的突然，恰好给了他们所需的先手。迈克回头一望。人群一个不落，似乎全追上来了。比尔从酒馆老板身下被挖掘出土，领跑全场。稳稳落后一个身位的是一支三人小队，再往后，其余的人抱作一团。
 他们便以这个次序抵达了马路。
@@ -48,11 +49,12 @@ There is no more unfailing corrective to a scene of strife than the “What’s 
 “He ’it me,” said the long youth, dabbing at his face with a handkerchief and pointing an accusing finger at Psmith, who regarded him through his eyeglass with a look in which pity and censure were nicely blended.
 
 ===Chinese===
-另外两个一左一右，同时扑向普史密斯。扑的时候，左边那个被还纠缠在一起的迈克和比尔绊倒，普史密斯便腾出手来招呼另一个。那是个瘦长条的小伙子，显眼的特征是一只长鼻子和一件淡黄马甲。普史密斯左拳打在前者上，右拳打在后者上。长小伙子发出一声咕噜，撞上了比尔——比尔刚从迈克手里挣脱，踉跄着站起来。比尔在马路上同迈克会谈期间，眼睛上又领了第二拳，正自神志不清，把对方错认作敌人，抡拳便往他下巴一带招呼。刚把他打翻，一个威严的公家人嗓音发话了：「喂，这是怎么档子事？」
-天下对一场混战最灵验的矫正剂，莫过于伦敦警察的那句「这是怎么档子事」。比尔放弃了踩踏卧倒者的打算，后者坐起身，眨眨眼，不作声了。
-「这是怎么档子事？」警察又问。普史密斯把帽子扶正到应有的角度，负责起了说明工作。
-「一幕令人痛心的场面，警官，」他说。「一场肆无忌惮的斗殴，唉，这类事在我们伦敦街头实在太常见了。这两位，说不定原本是至交好友，为了一点小事——多半琐碎极了——闹翻了，于是如何？他们斗殴。他们——」
-「他打了我。」长小伙子说，一面用手帕按着脸，一面向普史密斯伸出一根控诉的手指。普史密斯隔着单片眼镜看他，那眼神里怜悯与责备调配得恰到好处。
+
+另外两个一左一右，同时扑向普史密斯。扑的时候，左边那个被还纠缠在一起的迈克和比尔绊倒，普史密斯便腾出手来招呼另一个。那是个瘦长条的小伙子，显眼的特征是一只长鼻子和一件淡黄马甲。普史密斯左拳打在前者上，右拳打在后者上。长小伙子发出一声咕噜，撞上了比尔——比尔刚从迈克手里挣脱，踉跄着站起来。比尔在马路上同迈克会谈期间，眼睛上又领了第二拳，正自神志不清，把对方错认作敌人，抡拳便往他下巴一带招呼。刚把他打翻，一个威严的公家人嗓音发话了：“喂，这是怎么档子事？”
+天下对一场混战最灵验的矫正剂，莫过于伦敦警察的那句“这是怎么档子事”。比尔放弃了踩踏卧倒者的打算，后者坐起身，眨眨眼，不作声了。
+“这是怎么档子事？”警察又问。普史密斯把帽子扶正到应有的角度，负责起了说明工作。
+“一幕令人痛心的场面，警官，”他说。“一场肆无忌惮的斗殴，唉，这类事在我们伦敦街头实在太常见了。这两位，说不定原本是至交好友，为了一点小事——多半琐碎极了——闹翻了，于是如何？他们斗殴。他们——”
+“他打了我。”长小伙子说，一面用手帕按着脸，一面向普史密斯伸出一根控诉的手指。普史密斯隔着单片眼镜看他，那眼神里怜悯与责备调配得恰到好处。
 
 ===Original===
 Bill, meanwhile, circling round restlessly, in the apparent hope of getting past the Law and having another encounter with Mike, expressed himself in a stream of language which drew stern reproof from the shocked constable.
@@ -62,11 +64,12 @@ The constable seemed to notice Psmith for the first time. He turned and stared a
 “And what might *you* have been up to?” he inquired coldly. “This man says you hit him.”
 
 ===Chinese===
+
 比尔呢，这边不得其门，只好绕着圈乱转，看那意思，指望绕过法律，同迈克再续前缘，嘴里滔滔不绝的一串话，惹得那位震惊的警察严厉训斥。
-「你呀，开溜，」蓝衣人总结道。「就这么着。你呀，开溜。」
-「我也是这个意见，」普史密斯好意地说。「警官的话，句句为你着想。这位先生有眼光，有见识，深知什么对你最好。他的忠告是金玉良言，理应遵从。」
+“你呀，开溜，”蓝衣人总结道。“就这么着。你呀，开溜。”
+“我也是这个意见，”普史密斯好意地说。“警官的话，句句为你着想。这位先生有眼光，有见识，深知什么对你最好。他的忠告是金玉良言，理应遵从。”
 警察似乎这才头一回注意到普史密斯。他转过身来，盯着他看。普史密斯的颂扬没有起软化作用。他的眼神满是狐疑。
-「那么『你』又干了些什么呢？」他冷冷地诘问。「这人说是你打的。」
+“那么‘你’又干了些什么呢？”他冷冷地诘问。“这人说是你打的。”
 
 ===Original===
 Psmith waved the matter aside.
@@ -76,10 +79,11 @@ The policeman stood silent, weighing matters in the balance. He produced a noteb
 He took two half-crowns from his pocket, and began to clink them meditatively together. A slight softening of the frigidity of the constable’s manner became noticeable. There was a milder beam in the eyes which gazed into Psmith’s.
 
 ===Chinese===
+
 普史密斯把这事挥到一边。
-「纯属自卫，」他说，「纯属自卫。有血性的人还有别的做法吗？轻轻一点，挫一挫来犯的锋芒而已。」
+“纯属自卫，”他说，“纯属自卫。有血性的人还有别的做法吗？轻轻一点，挫一挫来犯的锋芒而已。”
 警察默立着，心里权衡。他掏出一个笔记本，咬着铅笔头。然后他传电车的售票员作证。
-「聪明而可嘉的一步，」普史密斯赞许地说。「这条言辞朴讷、一身正气的汉子，会把他亲眼所见原原本本讲给我们听。讲完之后——因为据我揣想，这辆电车，虽说我于电车的习性所知寥寥，今天总还要开到什么地方去——我建议我们各奔东西，各自前进。」
+“聪明而可嘉的一步，”普史密斯赞许地说。“这条言辞朴讷、一身正气的汉子，会把他亲眼所见原原本本讲给我们听。讲完之后——因为据我揣想，这辆电车，虽说我于电车的习性所知寥寥，今天总还要开到什么地方去——我建议我们各奔东西，各自前进。”
 他从口袋里摸出两枚半克朗，若有所思地把它们碰得叮当响。警察态度的冷淡，出现了可察觉的些微软化。望着普史密斯的眼睛里，有了一道温和些的光。
 
 ===Original===
@@ -89,10 +93,11 @@ The conductor deposed that he had bin on the point of pushing on, seeing as how 
 “Thank you, sir.” There was a musical clinking. “Now then, all of you, you ’op it. You’re all bin poking your noses in ’ere long enough. Pop off. Get on with that tram, conductor.” Psmith and Mike settled themselves in a seat on the roof. When the conductor came along, Psmith gave him half a crown, and asked after his wife and the little ones at home. The conductor thanked goodness that he was a bachelor, punched the tickets, and retired.
 
 ===Chinese===
+
 售票员看在眼里，似乎也不全然无动于衷。
 售票员作证说，他本来正要开车来着，寻思着也耗得够久的了，就瞧见两位先生——戴单片眼镜的高个儿（普史密斯鞠了一躬）和另一位——顺着马路朝他这边撒腿飞奔，后头那帮小子撵得欢实。他又补充说，两位先生赶到电车跟前上了车，就叫那帮小子给围上了。再往后呢，他总结道，喏，就小打小闹了一场，事情就是这么档子事。
-「说得又清楚又漂亮，」普史密斯说。「事情就是这么档子事。杰克逊同志，我看我们可以清清白白地退出法庭了。我们赢了。——呃——警官，我们给您添了不少麻烦。可否——？」
-「多谢您了，先生。」响起一声悦耳的叮当。「好了，你们大伙儿，都开溜。你们在这儿的鼻子也伸得够久了。走吧。售票员，开车。」普史密斯和迈克在车顶上寻了个座。售票员过来时，普史密斯给了他半克朗，又问候了他家里的太太和小的们。售票员感谢老天自己是个光棍，在票上打了孔，退了下去。
+“说得又清楚又漂亮，”普史密斯说。“事情就是这么档子事。杰克逊同志，我看我们可以清清白白地退出法庭了。我们赢了。——呃——警官，我们给您添了不少麻烦。可否——？”
+“多谢您了，先生。”响起一声悦耳的叮当。“好了，你们大伙儿，都开溜。你们在这儿的鼻子也伸得够久了。走吧。售票员，开车。”普史密斯和迈克在车顶上寻了个座。售票员过来时，普史密斯给了他半克朗，又问候了他家里的太太和小的们。售票员感谢老天自己是个光棍，在票上打了孔，退了下去。
 
 ===Original===
 “Subject for a historical picture,” said Psmith. “Wounded leaving the field after the Battle of Clapham Common. How are your injuries, Comrade Jackson?”
@@ -102,8 +107,9 @@ The conductor deposed that he had bin on the point of pushing on, seeing as how 
 “He thinks of everything,” said Psmith, admiringly. “You have touched the spot with an unerring finger. Let us descend. I observe in the distance a cab. That looks to me more the sort of thing we want. Let us go and parley with the driver.”
 
 ===Chinese===
-「历史画的题材，」普史密斯说。「克拉珀姆公地之战后，伤兵撤离战场。你的伤势如何，杰克逊同志？」
-「我的背疼得冒火，」迈克说。「耳朵也叫那家伙打的这一下，疼得很。你怎么样？」
-「肉体上，」普史密斯说，「没事。精神上，事大了。你意识到没有，杰克逊同志，发生了什么事情？我在乘电车。我，普史密斯，花一便士买了一张电车票。这话要是传到各家俱乐部里去！我告诉你，杰克逊同志，我的生涯中从来不曾发生过这样的危机。」
-「你随时可以下去，你知道。」迈克说。
-「他什么都想得到，」普史密斯叹服地说。「你一指头正按在痛处。我们下去吧。我望见远处有一辆马车。那个在我看来，才更像我们要的东西。走，去同车夫谈谈。」
+
+“历史画的题材，”普史密斯说。“克拉珀姆公地之战后，伤兵撤离战场。你的伤势如何，杰克逊同志？”
+“我的背疼得冒火，”迈克说。“耳朵也叫那家伙打的这一下，疼得很。你怎么样？”
+“肉体上，”普史密斯说，“没事。精神上，事大了。你意识到没有，杰克逊同志，发生了什么事情？我在乘电车。我，普史密斯，花一便士买了一张电车票。这话要是传到各家俱乐部里去！我告诉你，杰克逊同志，我的生涯中从来不曾发生过这样的危机。”
+“你随时可以下去，你知道。”迈克说。
+“他什么都想得到，”普史密斯叹服地说。“你一指头正按在痛处。我们下去吧。我望见远处有一辆马车。那个在我看来，才更像我们要的东西。走，去同车夫谈谈。”

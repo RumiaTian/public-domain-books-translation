@@ -22,7 +22,8 @@ She turned, in a petulant dismissal of Jimmy, to her companions. She was wasting
 Doris Oliver was looking at Helen with her black eyebrows arched over her childish face in an expression of querulous languor. Her elbows were on the table, and her pale hands drooped towards each other like two lilies which had been communing on their stalks, but had fallen asleep. Doris was a wily elf, Helen thought. Helen wondered whether a girl ought to wear her hair like that. It was as smooth as an Indian carving in ebony, and so coaxed down to her thin cheeks that it left only a white triangle of forehead, and was coiled into neat bosses over her ears. Could there be a prim wanton? Doris looked like it, fastidious but hungry. A pallid little Quakeress with florid lips.
 
 ===Chinese===
-海伦·丹尼（Helen Denny）在餐室的另一头，一面望着门，一面禁不住让目光时而懒懒地溜向那位音乐家。她认得那张脸上流露的俗气，可那是一张男人的脸。那张傲慢的嘴，绝不会因一声温柔的恳求便软化服输，除非出于屈尊俯就。而屈尊俯就自有滋味，尤其对那些自己也惯于摆出骄傲与冷漠、以此胁迫旁人的人。他那双阴沉的眼睛专横，带着偷猎的贼气。他知道她一直在看他。那张宽脸盘的线条，像獒犬的一样分明。他是个野人，可野人自有野人的路数。吉米（Jimmy）还没有来。时候不早了。那个呆子会记得他们今晚在哪儿吗？吉米是个怪人。看不出他到底是像孩子一样单纯，还是像罪恶一样老到，因此提不起多大的兴致。不，不是老到；这么说不公平。她喜欢他那种安静的随意。那看上去很像智慧。吉米是靠得住的。可他的克制叫人心痒难熬。克制，原是随意身上一种令人费解的品性。
+
+海伦·丹尼（Helen Denny）在餐厅的另一头，一面望着门，一面禁不住让目光时而懒懒地溜向那位音乐家。她认得那张脸上流露的俗气，可那是一张男人的脸。那张傲慢的嘴，绝不会因一声温柔的恳求便软化服输，除非出于屈尊俯就。而屈尊俯就自有滋味，尤其对那些自己也惯于摆出骄傲与冷漠、以此胁迫旁人的人。他那双阴沉的眼睛专横，带着偷猎的贼气。他知道她一直在看他。那张宽脸盘的线条，像獒犬的一样分明。他是个野人，可野人自有野人的路数。吉米（Jimmy）还没有来。时候不早了。那个呆子会记得他们今晚在哪儿吗？吉米是个怪人。看不出他到底是像孩子一样单纯，还是像罪恶一样老到，因此提不起多大的兴致。不，不是老到；这么说不公平。她喜欢他那种安静的随意。那看上去很像智慧。吉米是靠得住的。可他的克制叫人心痒难熬。克制，原是随意身上一种令人费解的品性。
 
 她赌气似的把吉米撇开，转向同伴们。她这是在白白浪费这个晚上。他在哪儿都无关紧要。他掖藏得太多。他永远不会被生活触动。多半他还在办公室里恪尽职守，确保那些烦扰他的事情各走各的正路。你永远说不清他心里装着什么。他只是一副仿佛知道的样子。朋友说出一句妙语，他惯常的回应是快活地呵呵一笑。也许过了几个钟头，他会就那句话对她发一点议论。可到了那时，他的话纵然惊人，也为时已晚，白白糟蹋了。吉姆要么全不在意旁人的看法，要么就是没有察觉，人们原是好奇而好挑剔的。这样一个男人究竟属哪一种，不容易看清：每当朋友们被某件激起了兴致的事情聚到一处，他的眼睛却往往望着别处、望着远处；那时他若开口，那口气也是一个脾气虽好、心里另有所思的人。他若真有更好的东西，那是什么？她但愿自己知道。
 
@@ -38,13 +39,14 @@ Doris Oliver was looking at Helen with her black eyebrows arched over her childi
 A plump young man sitting next to Doris, whose happy grin, which never left him, suggested that he was cherishing a ridiculous world because it was so amusing, leaned forward eagerly, as though he were going to add a jocund comment, but he saw that Helen’s attention had wandered. He checked himself, with his mouth a little open. His good teeth, and his fair hair which stood upright as if in constant astonishment, made it right for him to smile with his mouth a little open in cheerful interest. He thought, as he appreciated Helen, that Jim Colet must be a cool customer. Helen distinguished their table. She was the picture of the place. That is, if you liked ’em heroic. Too classical for him. She might be warm, but not cosy. A little haughty, except with those she acknowledged. He did not think she had accepted him. It was hard to learn that from a woman whose profile was like﻿—it would have been like Brynhild’s, only she was too quick for a Teutonic goddess. She was wasted on a chap whose game was bales and casks and all that. Such a fellow could do nothing with a bosom which was meant for privileged joy. Beside her, Doris was a peevish child. All the same it would not be pleasant to annoy Helen. Those little lines were not at the corners of her mouth for nothing. Things had fallen a bit flat this evening. He must talk.
 
 ===Chinese===
+
 「今天下午我看见吉米了。」
 
 「是吗？他说什么了？我有一个礼拜没见着他了。」
 
 「哦，他可没看见我。吉米从来谁也看不见。」多丽丝拨弄着她那串清透的水晶项链，用一只倦怠的手晃着它。「我去萨弗伦山（Saffron Hill）听『第十二弥撒』（Twelfth Mass）来着。他站在勒德盖特圆环（Ludgate Circus），那样子，仿佛刚同他的造物主谈过一场话，而且谈得不满意。随后一辆公共汽车插了进来。他就不见了。兴许给一辆烈焰腾腾的汽车接引升天了。无影无踪。」
 
-多丽丝身旁坐着一位胖乎乎的年轻人，脸上那副快活的龇牙笑从不退场，仿佛在说：这个世界荒唐，可荒唐得实在有趣，因此要倍加疼爱。他急切地探身向前，像要凑一句妙语，却看见海伦的注意力已经飘远了。他刹住自己，嘴微微张着。一口好牙，一头浅发根根直竖，仿佛时刻处在惊愕之中——有了这两样，他嘴微张、兴冲冲微笑的样子便显得恰到好处。他一边打量海伦，一边想，吉姆·科利特（Jim Colet）准是个沉得住气的主儿。海伦给他们这张桌子撑足了体面。她是这地方的一幅画。当然，前提是你喜欢英雌气的那一型。对他来说太古典了。她或许是热烈的，却不清暖可人。有点倨傲，只对她认可的人才不这样。他可不认为她已经接纳了自己。这层意思很难从这样一个女人身上领教：她的侧影像——本该像布伦希尔德（Brynhild），只是对一位条顿女神来说，她太迅捷了。她跟了一个做大包货桶那类买卖的家伙，真是白掷了。这样一个男人，对一副生来只配承领特权之乐的胸脯，是无能为力的。在她旁边，多丽丝成了个动辄撒气的孩子。话虽如此，惹恼海伦总不会愉快。她嘴角那几道细纹，可不是无缘无故生出来的。今晚的局面有点冷。他得说话。
+多丽丝身旁坐着一位胖乎乎的年轻人，脸上那副快活的龇牙笑从不退场，仿佛在说：这个世界荒唐，可荒唐得实在有趣，因此要倍加疼爱。他急切地探身向前，像要凑一句妙语，却看见海伦的注意力已经飘远了。他刹住自己，嘴微微张着。一口好牙，一头浅发根根直竖，仿佛时刻处在惊愕之中——有了这两样，他嘴微张、兴冲冲微笑的样子便显得恰到好处。他一边打量海伦，一边想，吉姆·科利特（Jim Colet）准是个沉得住气的主儿。海伦给他们这张桌子撑足了体面。她是这地方的一幅画。当然，前提是你喜欢英雌气的那一型。对他来说太古典了。她或许是热烈的，却不温存可人。有点倨傲，只对她认可的人才不这样。他可不认为她已经接纳了自己。这层意思很难从这样一个女人身上领教：她的侧影像——本该像布伦希尔德（Brynhild），只是对一位条顿女神来说，她太迅捷了。她跟了一个做大包货桶那类买卖的家伙，真是白掷了。这样一个男人，对一副生来只配承领特权之乐的胸脯，是无能为力的。在她旁边，多丽丝成了个动辄撒气的孩子。话虽如此，惹恼海伦总不会愉快。她嘴角那几道细纹，可不是无缘无故生出来的。今晚的局面有点冷。他得说话。
 
 ===Original===
 “I say, Doris,” he said, “I’ve been reading that book of new poems you lent me. Many thanks. But what’s it about?”
@@ -58,9 +60,10 @@ His grin broadened. “All I can say is, my dear, give me the old songs, though 
 “Well, I couldn’t get them out of footnotes and the poetry all in one stride, could I? But Doris, they were very clever and insulting poems, I think. Sing a song of mockery. Is that the latest? But it was a surprising little book, though it smelt like the dissection of bad innards.”
 
 ===Chinese===
+
 「我说，多丽丝，」他说，「你借我的那本新诗集，我读了。多谢。可它写的是什么？」
 
-多丽丝正晃着她的珠链。「借你的时候就想着你会不会问这个，不过我本该知道你准会问。你该上生物学那儿换点零钱。」
+多丽丝正晃着她的珠链。「借你的时候就想着你会不会问这个，不过我本该知道你准会问。你该从生物学里换换口味。」
 
 他的笑口咧得更大了。「我只能说，亲爱的，还是给我老歌吧，尽管我唱不来，要是新歌就是那副样子。诗歌要精神分析的脚注和黑人神话干什么？」
 
@@ -80,6 +83,7 @@ There was a quiet chuckle above him.
 Jimmy blinked obediently towards the princess, but saw no distinguishing back in that direction. The Russian dancers, entertained by a newspaper proprietor, were very engaging. The long room, with its vistas deepening into a sort of maroon haze, was warm and chromatic, and sparkling with eager noises at the level of the table lights. Everybody seemed to be enjoying it. He looked at Helen with some concern, but she was talking calmly to Doris. The biologist was relating a story happily to a girl Colet did not know. Plenty of cheerful common sense about that scientist. A healthy boy. A waiter came, performed some legerdemain at the table swiftly but noiselessly, bent over him in confidential and unexpected solicitation, and left him. He could hear only fragments of the conversation.
 
 ===Chinese===
+
 他头顶上响起一声轻轻的笑。
 
 「你好啊，吉姆。我们一直等你呢。来吧。也就刚到汤，午夜之前别指望再往前挪多少。」
@@ -88,7 +92,7 @@ Jimmy blinked obediently towards the princess, but saw no distinguishing back in
 
 「所以侍者们才没有工夫。」那位轻快的年轻人接着说。「坐吧，让苏弗雷塔给你提提神。瞧奥尔加公主（Princess Olga）。那边还有满满一桌俄国舞蹈家。满屋子都是冷盘。」
 
-吉米乖乖地朝公主那边眨了眨眼，却在那个方向没看出什么出众的背影。那桌由一位报业老板做东的俄国舞蹈家，很是惹眼。长长的餐室，景深一道道沉入一种褐紫红的薄霭，暖融融、五彩缤纷，桌面灯的高度上浮动着热切的声响，晶莹闪烁。人人似乎都乐在其中。他略带关切地看了看海伦，好在她正平静地同多丽丝说话。生物学家正眉飞色舞地给一位科利特不认识的姑娘讲故事。那位科学家浑身是快活的常识。一个健康的孩子。一名侍者走来，在桌旁迅捷而无息地变了一套戏法，又朝他俯下身，用一种推心置腹却出人意料的殷切低语，随即走开。谈话他只听得见零星片段。
+吉米乖乖地朝公主那边眨了眨眼，却在那个方向没看出什么出众的背影。那桌由一位报业老板做东的俄国舞蹈家，很是惹眼。长长的餐厅，景深一道道沉入一种褐紫红的薄霭，暖融融、五彩缤纷，桌面灯的高度上浮动着热切的声响，晶莹闪烁。人人似乎都乐在其中。他略带关切地看了看海伦，好在她正平静地同多丽丝说话。生物学家正眉飞色舞地给一位科利特不认识的姑娘讲故事。那位科学家浑身是快活的常识。一个健康的孩子。一名侍者走来，在桌旁迅捷而无息地变了一套戏法，又朝他俯下身，用一种推心置腹却出人意料的殷切低语，随即走开。谈话他只听得见零星片段。
 
 ===Original===
 “Got no time for him. When I open that man’s books, only a little lymph comes out,” said the biologist.
@@ -310,10 +314,11 @@ He did not sit down. He stood with an elbow on the mantelpiece, and examined a T
 “Why, aren’t you going to stay?” She looked down, and paused. “You’ve only just come,” she said very quietly. He did not answer, and she said more. He vaguely wondered whether he rightly understood her. The courage of this woman! He dared not look at her. His own sensations were baffling, but somehow he remained rigidly outside himself, so that his body could not act, as though he were afraid, not of her, but of coming too close to himself. There was something more important. She took a step back, and her arm, which had been raised towards him, fell to her side, as though she had forgotten it was raised. He had no sense.
 
 ===Chinese===
+
 他们上楼进了她的寓所。她就在那儿，冷静、聪明、奢华，身前身后围着她的书和画，是伦敦所能给一个男人的一切里最好的。而他站在这儿，像一头灰色的长耳朵牲口，两不相入。她用一个克制的小手势迎他，有那么一秒钟，坦然而亲密地接住他的目光。他们尽可算这座城里仅有的两个人。他确信，她的眼睛能同那尊罗汉（Lohan）安详地对视，哪怕佛陀（Buddha）的这位弟子血肉俱全地立在面前。那倒够那罗汉忙一阵子的。
 
 他没有坐下。他撑着一只手肘立在壁炉架前，端详一尊塔纳格拉（Tanagra）小陶俑。它活脱是缩小了几号的海伦。
 
 「来了，吉姆。你的烟斗呢？」她抬起一条手臂——这条手臂若装在希腊大理石像上，准会叫他心醉——按了按他的肩。他注意到她白皙的手上的绿松石。他沉进椅子里。她坐在椅子扶手上，她说了什么，他没有听进，因为她的声音远得像一件刚刚记起的事。身边那条大腿丰满的曲线，非但不像雕像的曲线那样叫他餍足，反而搅得他方寸大乱，那切近使他焦虑。这是危险的；而她说过，『把他们打发掉』。这句话他忘不掉。他不愿亵渎生活。这里没有情谊。他站起来，迎住她的目光。她正怀着迷人的惶惑，耐心地注视他。
 
-「怎么，你不留下了？」她垂下眼，顿了顿。「你才刚来。」她极轻地说。他没有回答，她又说了几句。他模糊地疑心，自己是否真听懂了她。这个女人的胆量！他不敢看她。他自己的感觉纷乱难解，可不知怎的，他始终僵僵地置身己外，叫他的身体动弹不得，仿佛他怕的不是她，而是离自己太近。还有更要紧的事。她退后一步，那条朝他抬起的手臂垂落到身侧，仿佛忘了它曾经抬起。他毫无知觉。
+「怎么，你不留下了？」她垂下眼，顿了顿。「你才刚来。」她极轻地说。他没有回答，她又说了几句。他模糊地疑心，自己是否真听懂了她。这个女人的胆量！他不敢看她。他自己的感觉纷乱难解，可不知怎的，他始终僵僵地置身己外，叫他的身体动弹不得，仿佛他怕的不是她，而是离自己太近。还有更要紧的事。她退后一步，那条朝他抬起的手臂垂落到身侧，仿佛忘了它曾经抬起。他真是不开窍。

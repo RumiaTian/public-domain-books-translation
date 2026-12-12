@@ -10,7 +10,7 @@ Mr. Andrew Lumley had died suddenly in the night of heart failure, and the news
 ===Chinese===
 第二天早晨，我在《泰晤士报》（*The Times*）上读到那条消息，我想我并不感到意外。
 
-安德鲁·拉姆利先生于夜间因心力衰竭猝然辞世，而各报这才如梦初醒，发觉我们竟在不知不觉中款待过一位伟人。报上有一篇近两栏长的「社论体」讣闻。他比我以为的还要年长——已近七十——而《泰晤士报》称他为这样一个人：本可在公共生活中随心所欲、成就任何事业，却偏要把本该奉献给国家的，给了寥寥一小圈子朋友。我读到他的机敏与博学、他那令人惊叹的鉴赏力、他的社交天赋和他的个人魅力。据这位作者所言，他是那种有教养的雅士中最完美的典范，是一位贝克福德（Beckford），财富更胜贝克福德，却毫无他的荒唐之处。报上暗示他做过大量不事声张的私人慈善，并表达了某种期望，盼他的收藏至少有一部分能归诸国家。
+安德鲁·拉姆利先生于夜间因心力衰竭猝然辞世，而各报这才如梦初醒，发觉我们竟在不知不觉中款待过一位伟人。报上有一篇近两栏长的“社论体”讣闻。他比我以为的还要年长——已近七十——而《泰晤士报》称他为这样一个人：本可在公共生活中随心所欲、成就任何事业，却偏要把本该奉献给国家的，给了寥寥一小圈子朋友。我读到他的机敏与博学、他那令人惊叹的鉴赏力、他的社交天赋和他的个人魅力。据这位作者所言，他是那种有教养的雅士中最完美的典范，是一位贝克福德（Beckford），财富更胜贝克福德，却毫无他的荒唐之处。报上暗示他做过大量不事声张的私人慈善，并表达了某种期望，盼他的收藏至少有一部分能归诸国家。
 
 ===Original===
 The halfpenny papers said the same thing in their own way. One declared he reminded it of Atticus, another of Maecenas, another of Lord Houghton. There must have been a great run on biographical dictionaries in the various offices. Chapman’s own particular rag said that, although this kind of philanthropist was a dilettante and a back-number, yet Mr. Lumley was a good specimen of the class and had been a true friend to the poor. I thought Chapman would have a fit when he read this. After that he took in the *Morning Post*.
@@ -45,16 +45,13 @@ The device was successful. Calling at Portman Square a few days later I learned 
 此事颇费了一番周折，因为我们不能径直把拉姆利的死讯告诉他，否则便等于泄露了我们知道二人之间的关联。我们只能迂回行事。我让费利克斯设法把这条死讯拍发出去，并经特别安排登在一份俄国报纸上，让查尔斯非看见不可。
 
 这条计策奏了效。几天后我去波特曼广场（Portman Square）拜访，从埃塞尔·皮特-赫伦（Ethel Pitt-Heron）那张焕发光彩的脸上，我便得知她的烦恼已经过去了。当天傍晚，汤米发来的一份电报告知我，那两位浪迹天涯的人要回来了。
-
----
-
 ===Original===
 It was the year of the Chilean Arbitration, in which I held a junior brief for the British Government, and that and the late sitting of Parliament kept me in London after the end of the term. I had had a bad reaction from the excitements of the summer, and in these days I was feeling pretty well hipped and overdone. On a hot August afternoon I met Tommy again.
 
 The sun was shining through my Temple chambers, much as it had done when he started. So far as I remember the West Ham brief which had aroused his contempt was still adorning my table. I was very hot and cross and fagged, for I had been engaged in the beastly job of comparing half a dozen maps of a despicable little bit of South American frontier.
 
 ===Chinese===
-那一年正值智利仲裁案（the Chilean Arbitration），我作为英国政府一方的初级律师参与其事，加之议会会期拖长，使得我在学期结束后仍留在伦敦。那个夏天一连串的紧张刺激过后，我陷入了一种糟糕的倦怠反应，那些日子里我只觉烦闷不堪、疲惫至极。在一个炎热的八月午后，我又见到了汤米。
+那一年正值智利仲裁案（the Chilean Arbitration），我作为英国政府一方的初级律师参与其事，加之议会会期拖长，使得我在庭期结束后仍留在伦敦。那个夏天一连串的紧张刺激过后，我陷入了一种糟糕的倦怠反应，那些日子里我只觉烦闷不堪、疲惫至极。在一个炎热的八月午后，我又见到了汤米。
 
 阳光透进我在律师学院区（the Temple）的事务所，一如他动身那日。倘若我没记错，那份曾惹他鄙夷的西汉姆（West Ham）案卷宗，仍堂而皇之地摊在我的桌上。我又热又烦、精疲力竭，因为方才我一直在一桩讨厌的差事里——比对着半打关于南美洲一小段可鄙边境线的地图。
 
@@ -70,11 +67,11 @@ Suddenly the door opened, and Tommy, lean and sunburnt, stalked in.
 ===Chinese===
 忽然门开了，汤米迈步走了进来，瘦削，黝黑。
 
-「还在干这老一套苦差，」握过手后他嚷道。「像你这种人，倒让我领教了『永恒』（Eternity）的含义。」
+“还在干这老一套苦差，”握过手后他嚷道。“像你这种人，倒让我领教了‘永恒’（Eternity）的含义。”
 
-「还是那波澜不惊的久坐生涯，」我答道。「除了我的收费价目在涨，什么也不曾发生。我猜，要直到列车员来查票那天，才会有点什么事。我不久就要发福了。」
+“还是那波澜不惊的久坐生涯，”我答道。“除了我的收费价目在涨，什么也不曾发生。我猜，要直到列车员来查票那天，才会有点什么事。我不久就要发福了。”
 
-「我已经看出来了，老兄。你该来点刺激提提神，否则要落下肝病的。来一点惊险刺激，于你大有裨益。」
+“我已经看出来了，老兄。你该来点刺激提提神，否则要落下肝病的。来一点惊险刺激，于你大有裨益。”
 
 ===Original===
 “And you?” I asked. “I congratulate you on your success. I hear you have retrieved Pitt-Heron for his mourning family.”
@@ -84,11 +81,11 @@ Tommy’s laughing eyes grew solemn.
 “I have had the time of my life,” he said. “It was like a chapter out of the Arabian Nights with a dash of Fenimore Cooper. I feel as if I had lived years since I left England in May. While you have been sitting among your musty papers we have been riding like moss-troopers and seeing men die. Come and dine tonight and hear about our adventures. I can’t tell you the full story, for I don’t know it, but there is enough to curl your hair.”
 
 ===Chinese===
-「那你呢？」我问。「恭喜你大功告成。我听说你已把皮特-赫伦找回来，交还了他那望眼欲穿的家人。」
+“那你呢？”我问。“恭喜你大功告成。我听说你已把皮特-赫伦找回来，交还了他那望眼欲穿的家人。”
 
 汤米那双含笑的眼睛，忽地庄重起来。
 
-「我这一趟，真是不虚此生，」他说。「简直像《天方夜谭》（Arabian Nights）里的一章，又掺了几分芬尼莫尔·库珀（Fenimore Cooper）的滋味。自五月离英至今，我觉得自己仿佛多活了好些年。当你坐在发霉的故纸堆里时，我们却像边境马贼（moss-troopers）一般纵马驰骋，亲眼看着人死去。今晚来吃饭，听听我们的历险吧。完整的故事我讲不了，因为我也不知道，但光是那一点，就够你头发倒竖的了。」
+“我这一趟，真是不虚此生，”他说。“简直像《天方夜谭》（Arabian Nights）里的一章，又掺了几分芬尼莫尔·库珀（Fenimore Cooper）的滋味。自五月离英至今，我觉得自己仿佛多活了好些年。当你坐在发霉的故纸堆里时，我们却像边境马贼（moss-troopers）一般纵马驰骋，亲眼看着人死去。今晚来吃饭，听听我们的历险吧。完整的故事我讲不了，因为我也不知道，但光是那一点，就够你头发倒竖的了。”
 
 ===Original===
 Then I achieved my first and last score at the expense of Tommy Deloraine.
@@ -98,4 +95,4 @@ Then I achieved my first and last score at the expense of Tommy Deloraine.
 ===Chinese===
 于是，我头一回、也是末一回，在汤米·德洛兰身上占了一次上风。
 
-「不，」我说，「该你跟我吃饭，由*我*来讲完整的故事。关于这件事的全部文书，都搁在那边我的保险柜里。」
+“不，”我说，“该你跟我吃饭，由*我*来讲完整的故事。关于这件事的全部文书，都搁在那边我的保险柜里。”

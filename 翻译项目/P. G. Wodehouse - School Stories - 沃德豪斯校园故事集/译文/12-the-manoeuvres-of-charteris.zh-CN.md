@@ -632,6 +632,7 @@ Ten minutes later he returned, beaming.
 “Ah, but mark the sequel. When he had finished, I said that I was sorry I had mistaken the rules, but I had thought that a chap was allowed to go into Stapleton if he got leave from a master. ‘But you said that Mr. Merevale did not give you leave,’ said he. ‘Friend of my youth,’ I replied courteously, ‘you are perfectly correct. As always. Mr. Merevale did not give me leave, but,’ I added suavely, ‘Mr. Dacre did.’ And I came away, chanting hymns of triumph in a mellow baritone, and leaving him in a dead faint on the sofa. And the Bargee, who was present during the conflict, swiftly and silently vanished away, his morale considerably shattered. And that, my gentle Welch,” concluded Charteris cheerfully, “put me one up. So pass the biscuits, and let us rejoice if we never rejoice again.”
 
 ===Chinese===
+
 十分钟后他回来了，满面春风。
 
 「怎么样，」韦尔奇问，「他给了你什么？」
@@ -644,7 +645,7 @@ Ten minutes later he returned, beaming.
 
 「我料到了。」
 
-「啊，且看续集。他训完之后，我说，很抱歉我误解了规章，我原以为，只要求得任何一位老师的许可，便可进入斯特普尔顿。『可你方才说，梅雷维尔先生并未准你。』他说。『我年轻时的朋友，』我彬彬有礼地答道，『您完全正确。一如既往地正确。梅雷维尔先生确实未曾准我，不过，』我从容地补上一句，『达克（Dacre）先生准了。』说罢我扬长而去，一路以圆润的男中音高唱凯歌，留他昏死于沙发上。至于那位驳船夫，整场交锋中始终在场，旋即悄无声息地迅速蒸发，士气崩了个粉碎。就这样，我温柔的韦尔奇，」查特里斯喜气洋洋地作结，「我赢下一局。所以，把饼干递过来，纵使今生再无欢庆，此刻且容我们欢庆一场。」
+「啊，且看续集。他训完之后，我说，很抱歉我误解了规章，我原以为，只要求得任何一位老师的许可，便可进入斯特普尔顿。『可你方才说，梅雷维尔先生并未准你。』他说。『我年轻时的朋友，』我彬彬有礼地答道，『您完全正确。一如既往地正确。梅雷维尔先生确实未曾准我，不过，』我从容地补上一句，『戴克（Dacre）先生准了。』说罢我扬长而去，一路以圆润的男中音高唱凯歌，留他昏死于沙发上。至于那位驳船夫，整场交锋中始终在场，旋即悄无声息地迅速蒸发，士气崩了个粉碎。就这样，我温柔的韦尔奇，」查特里斯喜气洋洋地作结，「我赢下一局。所以，把饼干递过来，纵使今生再无欢庆，此刻且容我们欢庆一场。」
 
 ### III / 三
 
@@ -728,7 +729,8 @@ Charteris looked puzzled.
 “Would you mind explaining that remark?” he said. “Slowly.”
 
 ===Chinese===
-「不，可我说真的，」他哀声道，「但求你正经对待。这事当真越来越严重了。要是今年达克家（Dacre's）又把奖杯抱走，那就是四连冠了。」
+
+「不，可我说真的，」他哀声道，「但求你正经对待。这事当真越来越严重了。要是今年戴克家（Dacre's）又把奖杯抱走，那就是四连冠了。」
 
 「非也，」查特里斯说，俨然那位足智多谋、机变无穷的水手；「非也，差之远矣。顶多三连冠。」
 
@@ -798,6 +800,7 @@ He protested.
 “But look at Dacre’s scrum. There’s Prescott, to start with. He’s worth any two of our men put together. Then they’ve got Carter, Smith, and Hemming out of the first, and Reeve-Jones out of the second. And their outsides aren’t so very bad, if you come to think of it. Bannister’s in the first, and the other three-quarters are all good. And they’ve got both the second halves. You’ll have practically to look after both of them now that Tony’s crocked. And Baddeley has come on a lot this term.”
 
 ===Chinese===
+
 「穿上。」宝贝儿声色不动。
 
 「你是头畜生，宝贝儿。我不想去跑步。我上了岁数，禁不起剧烈运动了。」
@@ -806,7 +809,7 @@ He protested.
 
 「我看不出有什么可慌的。想想咱们的后锋线上坐着三位一线队的，后卫又是二线队的班底，怎么也亏不了。」
 
-「可你瞧瞧达克家的争球阵。头一个就是普雷斯科特。咱们随便哪两个捆一块儿也不顶他一个。再者，他们还有一线队的卡特（Carter）、史密斯（Smith）、赫明（Hemming），外加二线队的里夫-琼斯（Reeve-Jones）。他们的外锋，细想起来，也不算含糊。班尼斯特在一线队，另外几位后锋个个能打。他们的传锋还都是二线队里的尖子。托尼一伤，你实际上得独力照看他们俩。还有巴德利（Baddeley），这学期大进一步。」
+「可你瞧瞧戴克家的争球阵。头一个就是普雷斯科特。咱们随便哪两个捆一块儿也不顶他一个。再者，他们还有一线队的卡特（Carter）、史密斯（Smith）、赫明（Hemming），外加二线队的里夫-琼斯（Reeve-Jones）。他们的外锋，细想起来，也不算含糊。班尼斯特在一线队，另外几位后锋个个能打。他们的传锋还都是二线队里的尖子。托尼一伤，你实际上得独力照看他们俩。还有巴德利（Baddeley），这学期大进一步。」
 
 ===Original===
 “Babe,” said Charteris, “you have reason. I will turn over a new leaf. I *will* be good. Give me my things and I’ll come for a run. Only please don’t let it be anything over twenty miles.”
@@ -1166,6 +1169,7 @@ The man replied by glaring in a simple and unaffected manner.
 The man said something objurgatory under his breath, but forbore to continue the discussion. He was wondering, as Charteris had expected that he would, whether the latter had really got leave or not. It was a difficult problem.
 
 ===Chinese===
+
 隔了片刻他才认出查特里斯，后者则趁此间隙定下了行动方针。倘若他试图遮掩，无论何种形式，那人都会意识到——单就此次而言——用一个贴切而不登大雅之堂的说法，他占了上风，随后便有麻烦。反之，只要厚着脸皮硬顶，便尚有一线生机，令那人相信此事另有隐情，相信自己那天确乎循某种神秘途径，获得了前往拉顿的许可。毕竟此公于校规所知无几，而上回擒凶惨败的记忆，也足以令他对再充业余警探三思——尤其是在查特里斯身上。
 
 于是他亲切地莞尔一笑，并表达了祝愿那位先生体魄强健之意。
@@ -1180,7 +1184,7 @@ The man said something objurgatory under his breath, but forbore to continue the
 
 「你越界了。」
 
-「这话您先前已道过一遍了。发表轻率言论之前，您还宜稍事查证。否则，天晓得会生出什么事端。也许，达克先生已然准了敝人的假呢。」
+「这话您先前已道过一遍了。发表轻率言论之前，您还宜稍事查证。否则，天晓得会生出什么事端。也许，戴克先生已然准了敝人的假呢。」
 
 那人压着嗓子咒骂了一句，却按捺住未将辩论进行下去。正如查特里斯所预期的，他正在心中盘算：后者究竟请没请到假。这是一道难题。
 
@@ -1320,7 +1324,8 @@ His legs had had time to grow stiff again. For the first few strides running was
 “Be quick,” she said, “it’s just in sight.”
 
 ===Chinese===
-她多半还要把这道题追究下去，然而恰在此时，传来一声汽笛。接着又一声，这回近些了。继而一阵隐隐的轰隆，声势稳步壮大。查特里尔回首。铁道傍着大路延伸。透过树影，他望得见一列火车的烟。已然很近，且每一分钟都在更近，而他距车站大门，尚足足一百五十码。
+
+她多半还要把这道题追究下去，然而恰在此时，传来一声汽笛。接着又一声，这回近些了。继而一阵隐隐的轰隆，声势稳步壮大。查特里斯回首。铁道傍着大路延伸。透过树影，他望得见一列火车的烟。已然很近，且每一分钟都在更近，而他距车站大门，尚足足一百五十码。
 
 「我说，」他嚷道。「我的天，我的火车来了。我得狂奔了。再会。你只管笔直向前。」
 
@@ -1560,11 +1565,12 @@ The Babe briefly explained the situation.
 “Nay, dry the starting tear,” said Charteris cheerfully. “In the first place, I shouldn’t get kept in on a Thursday anyhow. I should be shoved into extra on Saturday. Also, I shrewdly conveyed to the Bargee the impression that I was at Rutton by special permission.”
 
 ===Chinese===
+
 「可你们方才在说什么呢，宝贝儿？」托尼说。「谁要被告发，又由谁去告发？」
 
 宝贝儿简要说明了局势。
 
-「那人若是，」他说，「告发了查特里斯，他明天便可能被抓进去，那我们对达克家，两名传锋便齐齐缺席了。查特里斯，你这般闯到禁区里游荡，真是愚不可及。」
+「那人若是，」他说，「告发了查特里斯，他明天便可能被抓进去，那我们对戴克家，两名传锋便齐齐缺席了。查特里斯，你这般闯到禁区里游荡，真是愚不可及。」
 
 「罢了，拭去方才夺眶的泪吧。」查特里斯喜气洋洋地说。「其一，无论如何，周四轮不到我被关。我会被塞进周六的加课。其二，我已巧妙地向那位驳船夫传输了如下印象：敝人此番身在拉顿，系持有特别许可。」
 
@@ -1608,9 +1614,10 @@ The final House-match was always a warmish game. The rivalry between the various
 This year, to add a sort of finishing touch, there was just a little ill-feeling between Dacre’s and Merevale’s. The cause of it was the Babe. Until the beginning of the term he had been a day boy. Then the news began to circulate that he was going to become a boarder, either at Dacre’s or at Merevale’s. He chose the latter, and Dacre’s felt slightly aggrieved. Some of the less sportsmanlike members of the House had proposed that a protest should be made against his being allowed to play, but, fortunately for the credit of Dacre’s, Prescott, the captain of the House Fifteen, had put his foot down with an emphatic bang at the suggestion. As he sagely pointed out, there were some things which were bad form, and this was one of them. If the team wanted to express their disapproval, said he, let them do it on the field by tackling their very hardest. He personally was going to do his best, and he advised them to do the same.
 
 ===Chinese===
+
 宿舍决赛，历来是场火气偏旺的比赛。各宿舍之间的竞争素称激烈，橄榄球杯尤为人人殊死相争。加之此赛乃全季压轴，两队心里多少存着这么一层想法：当真碰巧废掉对方一两个，也无伤大雅。那位负伤的运动健将，此后六个月都用不着为校际比赛效力。此项哲理思考的结果是，扑搂的尺度略带火气，推挡的动作也用足了力气。
 
-今年更添一笔点睛：达克家与梅雷维尔家之间，恰好积着一点小小的宿怨。祸端正是宝贝儿。直到学期之初，他还是个走读生。随后风声渐起，说他将转为寄宿生，达克家与梅雷维尔家二择其一。他择了后者，达克家便觉稍受委屈。宿舍中几位运动家风度稍逊的成员提议抗议，反对许他上场；所幸为了达克家的令誉，宿舍十五人队队长普雷斯科特对这项动议斩钉截铁，一脚踏毙。正如他睿智指出的：有些事有失风度，此正其一。他说，球队若欲表达不满，大可在场上以最狠的扑搂表达。他个人必将竭尽全力，并建议众人一体效法。
+今年更添一笔点睛：戴克家与梅雷维尔家之间，恰好积着一点小小的宿怨。祸端正是宝贝儿。直到学期之初，他还是个走读生。随后风声渐起，说他将转为寄宿生，戴克家与梅雷维尔家二择其一。他择了后者，戴克家便觉稍受委屈。宿舍中几位运动家风度稍逊的成员提议抗议，反对许他上场；所幸为了戴克家的令誉，宿舍十五人队队长普雷斯科特对这项动议斩钉截铁，一脚踏毙。正如他睿智指出的：有些事有失风度，此正其一。他说，球队若欲表达不满，大可在场上以最狠的扑搂表达。他个人必将竭尽全力，并建议众人一体效法。
 
 ===Original===
 The rumour of this bad blood had got about the School in some mysterious manner, and when Swift, Merevale’s only First Fifteen forward, kicked off up the hill, a large crowd was lining the ropes. It was evident from the outset that it would be a good game.
@@ -1620,11 +1627,12 @@ Dacre’s were the better side﻿—as a team. They had no really weak spot. But
 At first Dacre’s pressed. Their pack was unusually heavy for a House-team, and they made full use of it. They took the ball down the field in short rushes till they were in Merevale’s twenty-five. Then they began to heel, and, if things had been more or less exciting for the Merevalians before, they became doubly so now. The ground was dry, and so was the ball, and the game consequently waxed fast. Time after time the ball went along Dacre’s three-quarter line, only to end by finding itself hurled, with the wing who was carrying it, into touch. Occasionally the centres, instead of feeding their wings, would try to dodge through themselves. And that was where the Babe came in. He was admittedly the best tackler in the School, but on this occasion he excelled himself. His man never had a chance of getting past. At last a lofty kick into touch over the heads of the spectators gave the players a few seconds’ rest.
 
 ===Chinese===
+
 这场宿怨的风声，以某种神秘的方式传遍了全校。当梅雷维尔家硕果仅存的一线队前锋斯威夫特（Swift）朝坡上开球时，黑压压一群人已沿围绳站成两道人墙。从一开始便看得分明：这将是一场好球。
 
-达克家更强——作为一个整体。他们没有真正的软肋。但梅雷维尔家强得异乎寻常的后锋线，多少补足了争球的劣势。而宝贝儿坐镇中路这一事实，本身就价值连城。
+戴克家更强——作为一个整体。他们没有真正的软肋。但梅雷维尔家强得异乎寻常的后锋线，多少补足了争球的劣势。而宝贝儿坐镇中路这一事实，本身就价值连城。
 
-开局达克家猛攻。他们的前锋群以宿舍队而论重得反常，而且把这份分量使到了十足。他们一阵短冲接一阵短冲，把球压过中场，直压进梅雷维尔家的二十五码线。随后他们开始勾球出堆，而如果说此前梅雷维尔人的处境已然够刺激，此刻便加倍刺激了。场地是干的，球也是干的，比赛于是越打越快。一次复一次，球沿着达克家的后锋线传递，结局却总是连人带球，与携球的边锋一齐被甩出边线。中路后锋偶尔不喂边锋，想自家闪身钻营。而这正是宝贝儿的用武之地。他是公认的全校扑搂第一人，此日更是超水平发挥。他对位之人从无一丝越关而过的机会。终于，一记越看客头顶高高踢出边线的球，给了球员们几秒钟的喘息。
+开局戴克家猛攻。他们的前锋群以宿舍队而论重得反常，而且把这份分量使到了十足。他们一阵短冲接一阵短冲，把球压过中场，直压进梅雷维尔家的二十五码线。随后他们开始勾球出堆，而如果说此前梅雷维尔人的处境已然够刺激，此刻便加倍刺激了。场地是干的，球也是干的，比赛于是越打越快。一次复一次，球沿着戴克家的后锋线传递，结局却总是连人带球，与携球的边锋一齐被甩出边线。中路后锋偶尔不喂边锋，想自家闪身钻营。而这正是宝贝儿的用武之地。他是公认的全校扑搂第一人，此日更是超水平发挥。他对位之人从无一丝越关而过的机会。终于，一记越看客头顶高高踢出边线的球，给了球员们几秒钟的喘息。
 
 ===Original===
 The Babe went up to Charteris.
@@ -1648,7 +1656,8 @@ The Babe went up to Charteris.
 For forwards playing against a pack much heavier than themselves, it is easier to talk about letting the ball out than to do it. The first half dozen times that Merevale’s scrum tried to heel they were shoved off their feet, and it was on the enemy’s side that the ball went out. But the seventh attempt succeeded. Out it came, cleanly and speedily. Daintree, who was playing instead of Tony, switched it across to Charteris. Charteris dodged the half who was marking him, and ran. Heeling and passing in one’s own twenty-five is like smoking﻿—an excellent practice if indulged in in moderation. On this occasion it answered perfectly. Charteris ran to the halfway line, and handed the ball on to the Babe. The Babe was tackled from behind, and passed to Thomson. Thomson dodged his man, and passed to Welch on the wing. Welch was the fastest sprinter in the School. It was a pleasure﻿—if you did not happen to be one of the opposing side﻿—to see him race down the touchline. He was off like an arrow. Dacre’s back made a futile attempt to get at him. Welch could have given the back fifteen yards in a hundred. He ran round him, and, amidst terrific applause from the Merevale’s-supporting section of the audience, scored between the posts. The Babe took the kick and converted without difficulty. Five minutes afterwards the whistle blew for halftime.
 
 ===Chinese===
-对于迎战一堵远重于己的前锋墙的前锋们而言，把球放出来这种事，说易行难。头几次，梅雷维尔家的争球堆想勾球出堆，都被推得人仰马翻，球从敌方一侧出了堆。但第七次尝试功成。球干净利落、迅捷无比地出来了。顶替托尼出战的丹特里（Daintree）将球横传查特里斯。查特里斯闪开盯防他的传锋，撒腿飞奔。在自家二十五码线内勾球传球，好比抽烟——适度为之，实为美德。此番它成效卓著。查特里斯直奔中线，将球递与宝贝儿。宝贝儿自背后遭人扑住，顺势传给汤姆森。汤姆森晃开盯防，传与边路上的韦尔奇。韦尔奇是全校冲刺第一快手。看他沿边线一路飞驰，堪称一桩眼福——只要你恰巧不属敌方阵营。他离弦之箭般蹿出。达克家的后卫作了徒劳的一拦。百码赛里，韦尔奇让那后卫十五码绰绰有余。他绕过对方，在观众席上梅雷维尔阵营山呼海啸的喝彩中，于两门柱之间达阵得分。宝贝儿主罚附加射门，轻松命中。五分钟后，半场哨响。
+
+对于迎战一堵远重于己的前锋墙的前锋们而言，把球放出来这种事，说易行难。头几次，梅雷维尔家的争球堆想勾球出堆，都被推得人仰马翻，球从敌方一侧出了堆。但第七次尝试功成。球干净利落、迅捷无比地出来了。顶替托尼出战的丹特里（Daintree）将球横传查特里斯。查特里斯闪开盯防他的传锋，撒腿飞奔。在自家二十五码线内勾球传球，好比抽烟——适度为之，实为美德。此番它成效卓著。查特里斯直奔中线，将球递与宝贝儿。宝贝儿自背后遭人扑住，顺势传给汤姆森。汤姆森晃开盯防，传与边路上的韦尔奇。韦尔奇是全校冲刺第一快手。看他沿边线一路飞驰，堪称一桩眼福——只要你恰巧不属敌方阵营。他离弦之箭般蹿出。戴克家的后卫作了徒劳的一拦。百码赛里，韦尔奇让那后卫十五码绰绰有余。他绕过对方，在观众席上梅雷维尔阵营山呼海啸的喝彩中，于两门柱之间达阵得分。宝贝儿主罚附加射门，轻松命中。五分钟后，半场哨响。
 
 ===Original===
 The remainder of the game does not call for detailed description. Dacre’s pressed nearly the whole of the last half hour, but twice more the ball came out and went down Merevale’s three-quarter line. Once it was the Babe who scored with a run from his own goal-line, and once Charteris, who got in from halfway, dodging through the whole team. The last ten minutes of the game was marked by a slight excess of energy on both sides. Dacre’s forwards were in a decidedly bad temper, and fought like tigers to break through, and Merevale’s played up to them with spirit. The Babe seemed continually to be precipitating himself at the feet of rushing forwards, and Charteris felt as if at least a dozen bones were broken in various portions of his anatomy. The game ended on Merevale’s line, but they had won the match and the cup by two goals and a try to nothing.
@@ -1656,7 +1665,8 @@ The remainder of the game does not call for detailed description. Dacre’s pres
 Charteris limped off the field, cheerful but damaged. He ached all over, and there was a large bruise on his left cheekbone. He and Babe were going to the House, when they were aware that the Headmaster was beckoning to them.
 
 ===Chinese===
-余下的赛程，无须赘述。最后半小时，达克家几乎始终压场，然而又有两回，球出堆后沿梅雷维尔家的后锋线一路传下。一回，宝贝儿自自家达阵线长途奔袭得分；一回，查特里斯从中线出发，闪过全队杀入阵地。末尾十分钟，双方都略见能量过剩。达克家的前锋们火气十足，如猛虎般死命凿阵，梅雷维尔家亦斗志昂扬，奉陪到底。宝贝儿似乎无时无刻不在朝猛冲而来的前锋脚下扑去，查特里斯则自觉周身各处至少断了一打骨头。终场时战火正烧在梅雷维尔家的防线上，但他们已凭两球一达阵对零分，赢得了比赛与奖杯。
+
+余下的赛程，无须赘述。最后半小时，戴克家几乎始终压场，然而又有两回，球出堆后沿梅雷维尔家的后锋线一路传下。一回，宝贝儿自自家达阵线长途奔袭得分；一回，查特里斯从中线出发，闪过全队杀入阵地。末尾十分钟，双方都略见能量过剩。戴克家的前锋们火气十足，如猛虎般死命凿阵，梅雷维尔家亦斗志昂扬，奉陪到底。宝贝儿似乎无时无刻不在朝猛冲而来的前锋脚下扑去，查特里斯则自觉周身各处至少断了一打骨头。终场时战火正烧在梅雷维尔家的防线上，但他们已凭两球一达阵对零分，赢得了比赛与奖杯。
 
 查特里斯一瘸一拐地退场，兴致高昂，遍体鳞伤。他周身作痛，左颧骨上一大块淤青。他与宝贝儿正欲走回宿舍，忽觉校长在向他们招手。
 

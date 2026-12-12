@@ -106,7 +106,7 @@ Where a crack opens out to such a width as to be navigable.
 一片冰，或平整或成丘，其边界在视野之内。包括碎冰与大冰原之间的一切尺寸。"轻浮冰"（light-floes）厚在一至二英尺之间（更薄的为"新冰"）。厚逾二英尺者称"重浮冰"（heavy floes），一般成丘，在南极至少是覆着相当深的积雪。
 一片冰，其广阔以致从桅顶也望不见边界。
 包括使平整的新冰碎裂、垒起为——
-对大卫所谓"老冰"（old pack）、"绞合冰"（screwed pack），德国学者所谓*Scholleneis*的各种形态，这是最贴切的术语。与新冰相对，其构造已不再呈纤维状，而变为斑驳或多孔；一定比例的盐分排走，冰几乎变为半透明。
+对戴维所谓"老冰"（old pack）、"绞合冰"（screwed pack），德国学者所谓*Scholleneis*的各种形态，这是最贴切的术语。与新冰相对，其构造已不再呈纤维状，而变为斑驳或多孔；一定比例的盐分排走，冰几乎变为半透明。
 一个常在宽泛意义上使用的术语，泛指海冰的任何区域，无论其形态与分布如何。法语术语是*banquise de derive*。
 较上述为窄的用法，包括成丘的浮冰、密积的新冰区域与轻浮冰。倘若构成浮冰群的浮冰相互接触，浮冰群便是"密"（close）或"紧"（tight）；大体互不相触则为"疏"（open）。两种情形都妨碍航行，却未必阻断航行；与此相反的是——
 疏敞的开冰，水面的面积超过冰面。流冰一般处于涌浪的波及之内，是浮冰群解体过程中的一个阶段；浮冰的块径远小于后者。（斯科比以流冰一词指介于浮冰与碎冰之间的冰块，这一用法如今已全然消亡。）南极或北极浮冰群通常有一圈流冰的镶边。
@@ -139,7 +139,7 @@ As an instance of the value of a knowledge of Antarctic weather conditions, it m
 
 作者：L. D. A. 赫西，理学士（伦敦），皇家要塞炮兵上尉。
 探险队的气象成果，一经恰当整理，并与南半球其他台站的成果相互印证，将具有极高的价值——无论对气象科学本身，还是对其实用与经济的应用而言。
-南美洲的关系或许比任何国家都更密切，但澳大利亚、新西兰和南非无不受到南极天气状况的影响。眼下进行的研究表明：两个半球的气象相互依存的程度，超出了以往的想象；世界上某一处的气象扰动，或或多或少遥远地、会让全世界都感觉到它的存在。
+南美洲的关系或许比任何国家都更密切，但澳大利亚、新西兰和南非无不受到南极天气状况的影响。眼下进行的研究表明：两个半球的气象相互依存的程度，超出了以往的想象；世界上某一处的气象扰动，或多或少、或许遥远地会让全世界都感觉到它的存在。
 
 显而易见，世界上任何地区的天气状况的完备知识——它当然意味着正确预报的能力——除非各地天气状况尽在掌握，否则绝无可能。这便使纯科学性的极地探险成为如此迫切的需要：因为我们对北极与南极气象的知识极为贫乏，且在某种程度上缺乏系统。所需要的是一串横贯南极大陆、配备精良仪器与训练有素的观测员的观测站链。一系列考察船可以在巡航南极海域时以它们自己的观测补充其间。即便只为惠及那些仰赖天气的农民、水手与其他人，这样做也是值得的。
 
@@ -298,7 +298,7 @@ The industry is prosperous, and the products always find a ready market. In this
 ===Chinese===
 
 作者：罗伯特·S. 克拉克（Robert S. Clark），文学硕士、理学士，皇家海军后备队中尉。
-现代捕鲸方法于1904年传入亚南极海域，次年即在南非乔治亚岛开始作业。初试如此成功，数家公司相继成立，渔场扩展到南设得兰群岛、南奥克尼群岛，并沿格雷厄姆地的西岸南下远至南纬67度。这一区域位于福克兰群岛属地之内，受英国政府管辖；其地理位置为这一产业的成功经营提供了得天独厚的机会——足够多的安全锚地与相距遥远、立有岸站的岛屿。福克兰群岛属地大致位于南纬50度至65度、西经25度至70度之间，包括福克兰群岛、南乔治亚岛、南桑威奇群岛、南奥克尼群岛、南设得兰群岛以及格雷厄姆地的一部分。
+现代捕鲸方法于1904年传入亚南极海域，次年即在南乔治亚岛开始作业。初试如此成功，数家公司相继成立，渔场扩展到南设得兰群岛、南奥克尼群岛，并沿格雷厄姆地的西岸南下远至南纬67度。这一区域位于福克兰群岛属地之内，受英国政府管辖；其地理位置为这一产业的成功经营提供了得天独厚的机会——足够多的安全锚地与相距遥远、立有岸站的岛屿。福克兰群岛属地大致位于南纬50度至65度、西经25度至70度之间，包括福克兰群岛、南乔治亚岛、南桑威奇群岛、南奥克尼群岛、南设得兰群岛以及格雷厄姆地的一部分。
 
 这一产业兴旺发达，产品向来供不应求。仅在这一亚南极区域，产出便使世界的供应翻了一倍以上。福克兰群岛属地的总产值，1913年达1,252,432英镑，1914年达1,300,978英镑，1915年达1,333,401英镑，1916年达1,774,570英镑。这主要来自鲸油及其副产品鸟粪肥的销售；每个总数代表着一季数千头鲸的捕获。1916年，这一区域捕获的鲸为11,860头，其中南乔治亚岛一地即占6,000头。鲸油——如今捕鲸业经济价值最高的产品——分为四个等级（有些公司另加一等）：0号、I号、II号、III号、IV号；1913年每吨净重（连桶计，一吨合六桶）售价分别为24英镑、22英镑、20英镑、18英镑。1919年的价格已涨至
 
@@ -360,6 +360,8 @@ In the immediate northern areas﻿—in the region from latitude 50° S.
 福克兰区域各捕鲸站捕获的鲸，大体限于三个物种——蓝鲸（*Balaenoptera musculus*）、长须鲸（*Balaenoptera physalis*）和座头鲸（*Megaptera nodosa*）；抹香鲸（*Physeter catodon*）与露脊鲸（*Balaena glacialis*）只是偶或、罕见的捕获；塞鲸（*Balaenoptera borealis*）于1913年出现在南乔治亚岛的捕获之中，如今在福克兰群岛的捕获里已占很大百分比。南乔治亚岛捕鲸的早年，直至1910-11渔季，座头鲸几乎构成捕获的全部。1912-13年，南乔治亚岛与南设得兰群岛捕获中三种鳁鲸的百分比如下：
 座头鲸38％，长须鲸36％，蓝鲸20％。近年来百分比大为改观，蓝鲸与长须鲸占优，座头鲸迅速减少。1915年，南乔治亚捕鲸公司（利思的萨尔维森公司，Messrs. Salvesen）捕获1,085头鲸，其中座头鲸15％、长须鲸25％、蓝鲸58％，露脊鲸2头。同年南设得兰群岛三家公司捕获1,512头鲸，百分比为座头鲸12％、长须鲸42％、蓝鲸45％。1919年，南方捕鲸猎海豹公司（在斯特罗姆内斯，南乔治亚岛）捕获529头鲸，其中座头鲸2％、长须鲸51％、蓝鲸45％。这些捕获并不代表总渔获，却足以可靠地显示各物种受影响的程度。座头鲸数目的减少极为醒目；即便把捕获更大、更值钱的蓝鲸与长须鲸的渔具可能加大这一因素算进去，证据也足以坐实人们的忧惧：座头鲸的种群正濒于灭绝。
 
+在紧邻的北方区域——从南纬50度
+
 ===Original===
 
 northward to the equator, which is regarded as next in importance quantitatively to the sub-Antarctic, though nothing like being so productive, the captures are useful for a comparative study in distribution. At Saldanha Bay, Cape Colony, in 1912, 131 whales were captured and the percentages were as follows: 35 percent humpback, 13 percent fin whale, 4 percent blue whale, 46 percent sei whale, while nearer the equator, at Port Alexander, the total capture was 322 whales, and the percentages gave 98 percent humpback, and only 2 captures each of fin and sei whales. In 1914, at South Africa (chiefly Saldanha Bay and Durban), out of a total of 839 whales 60 percent were humpback, 25 percent fin whales, and 13 percent blue whales. In 1916, out of a total of 853 whales 10 percent were humpback, 13 percent fin whales, 6 percent blue whales, 68 percent sperm whales, and 1 percent sei whales. In Chilean waters, in 1916, a total of 327 whales gave 31 percent humpbacks, 24 percent fin whales, 26 percent blue whales, 12 percent sperm whales, and 5 right whales. There seems then to be a definite interrelation between the two areas. The same species of whales are captured, and the periods of capture alternate with perfect regularity, the fishing season occurring from the end of November to April in the sub-Antarctic and from May to November in the subtropics. A few of the companies, however, carry on operations to a limited extent at South Georgia and at the Falkland islands during the southern winter, but the fishing is by no means a profitable undertaking, though proving the presence of whales in this area during the winter months.
@@ -370,7 +372,7 @@ In the Antarctic, during the summer months, there is present in the sea an abund
 
 ===Chinese===
 
-在紧邻的北方区域——南纬50度以北直至赤道的区域——捕获在数量上被认为仅次于亚南极，但远不及它丰饶；捕获情况对分布的比较研究颇有用处。1912年在开普殖民地的萨尔达尼亚湾（Saldanha Bay）捕获131头鲸，百分比如下：座头鲸35％、长须鲸13％、蓝鲸4％、塞鲸46％；而在更近赤道处，亚历山大港（Port Alexander）总捕获322头鲸，百分比为座头鲸98％，长须鲸与塞鲸各仅2头。1914年，南非（主要为萨尔达尼亚湾与德班）在总数839头鲸中，座头鲸占60％、长须鲸25％、蓝鲸13％。1916年，总数853头鲸中，座头鲸占10％、长须鲸13％、蓝鲸6％、抹香鲸68％、塞鲸1％。智利水域，1916年，总数327头鲸中座头鲸占31％、长须鲸24％、蓝鲸26％、抹香鲸12％，露脊鲸5头。可见两个区域之间存在确定的相互关系。捕获的是同样的物种，捕获的时期以完美的规律相互交替：渔季在亚南极是十一月末至四月，在亚热带是五月至十一月。不过有几家公司南极冬季在南乔治亚岛和福克兰群岛有限经营；捕鲸绝非有利可图的事业，只是证明了冬季数月这一区域有鲸存在。
+向北直至赤道的区域——捕获在数量上被认为仅次于亚南极，但远不及它丰饶；捕获情况对分布的比较研究颇有用处。1912年在开普殖民地的萨尔达尼亚湾（Saldanha Bay）捕获131头鲸，百分比如下：座头鲸35％、长须鲸13％、蓝鲸4％、塞鲸46％；而在更近赤道处，亚历山大港（Port Alexander）总捕获322头鲸，百分比为座头鲸98％，长须鲸与塞鲸各仅2头。1914年，南非（主要为萨尔达尼亚湾与德班）在总数839头鲸中，座头鲸占60％、长须鲸25％、蓝鲸13％。1916年，总数853头鲸中，座头鲸占10％、长须鲸13％、蓝鲸6％、抹香鲸68％、塞鲸1％。智利水域，1916年，总数327头鲸中座头鲸占31％、长须鲸24％、蓝鲸26％、抹香鲸12％，露脊鲸5头。可见两个区域之间存在确定的相互关系。捕获的是同样的物种，捕获的时期以完美的规律相互交替：渔季在亚南极是十一月末至四月，在亚热带是五月至十一月。不过有几家公司南极冬季在南乔治亚岛和福克兰群岛有限经营；捕鲸绝非有利可图的事业，只是证明了冬季数月这一区域有鲸存在。
 
 鲸的迁徙受两个原因支配：
 （一）食物供应的分布；
@@ -466,7 +468,9 @@ With the exception of several schools of porpoises very few whales were seen dur
 
 ===Chinese===
 
-（*Lagenorhynchus* 斑纹海豚属）须鲸类的再分，只在鲸须板大小的等级之差。这些鲸有肌力惊人的舌，把水压过鲸须板，靠一道过滤的工序留住小的食物生物。须鲸类的食物大半是浮游生物中的小甲壳动物，但有些鲸（座头鲸、长须鲸、塞鲸）也食鱼。1914年12月在南乔治亚岛查验的胃，属于三个物种：座头鲸、长须鲸与蓝鲸，全都装有小甲壳动物——*Euphausiae*磷虾，混着*amphipods*端足类。齿鲸类——抹香鲸与瓶鼻鲸——以乌贼为食，这是人所共知的；威德尔海有丰足的这一类食物，由企鹅与海豹的胃得到证明。帝企鹅（查验过数百只）无一例外装有头足类的"喙"；威德尔海豹腹中则常见大条半消化的乌贼。鳁鲸类有背鳍，露脊鲸则无。背鳍连同其他特征—— notably 动物的体型——是便捷的识别标志；但偶尔也令人困惑，因为有些物种的背鳍形状多变。
+（*Lagenorhynchus* 斑纹海豚属）
+
+须鲸类的再分，只在鲸须板大小的等级之差。这些鲸有肌力惊人的舌，把水压过鲸须板，靠一道过滤的工序留住小的食物生物。须鲸类的食物大半是浮游生物中的小甲壳动物，但有些鲸（座头鲸、长须鲸、塞鲸）也食鱼。1914年12月在南乔治亚岛查验的胃，属于三个物种：座头鲸、长须鲸与蓝鲸，全都装有小甲壳动物——*Euphausiae*磷虾，混着*amphipods*端足类。齿鲸类——抹香鲸与瓶鼻鲸——以乌贼为食，这是人所共知的；威德尔海有丰足的这一类食物，由企鹅与海豹的胃得到证明。帝企鹅（查验过数百只）无一例外装有头足类的"喙"；威德尔海豹腹中则常见大条半消化的乌贼。鳁鲸类有背鳍，露脊鲸则无。背鳍连同其他特征——尤其是动物的体型——是便捷的识别标志；但偶尔也令人困惑，因为有些物种的背鳍形状多变。
 
 除几群鼠海豚之外，南下航程中鲸所见寥寥。直到接近福克兰区域，它们才成群出现。1914年10月28、29日，在南纬38°01′、西经55°03′与南纬40°35′、西经53°11′，望见四小群长须鲸和几头座头鲸；*Globicephalus melas*领航鲸只见到一次，在南纬45°17′、西经48°58′，1914年10月31日。在南乔治亚岛，1914年12月各站捕获的鲸为蓝鲸、长须鲸和座头鲸（按捕获数依次排列）。1914-15渔季（十二月至三月）里，在我们所经的区域——南乔治亚岛至南桑威奇群岛、沿科茨地直至威德尔海顶端——鲸的记录绝不算多。能确指为座头鲸的记录只有两条，都在南桑威奇群岛近旁。浮冰群于南纬59°55′、西经18°28′处进入。
 

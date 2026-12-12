@@ -83,7 +83,7 @@ She was excited, troubled and amused﻿—and, indeed, the passing of those lett
 ===Original===
 So the young Poins cocked his bonnet more jauntily, and, setting out up river to Hampton, changed his scarlet clothes for a grey coat and puritan hose, and in the dark did his errand very well. He carried a large poke in which he put the larded capons and the round loaves that the cook sold to him. Later, following a reed path along the river, he came swiftly down to Isleworth with his bag on a cord and, in the darkness from beneath the walls, he slung bag and cord in at Katharine Howard’s open window. For several times this happened before the Lady Mary’s court was moved to Hampton. At first, Katharine had her tremors to put up with﻿—and it was only when, each evening, with a thump and swish, the bag, sweeping out of the darkness, sped across her floor﻿—it was only then that Katharine’s heart ceased from pulsing with a flutter. All the while the letters were out of her own hands she moved on tiptoe, as if she were a hunter intent on surprising a coy quarry. Nevertheless, it was impossible for her to believe that this was a dangerous game; it was impossible to believe that the heavy, unsuspicious and benevolent man who tried clumsily to gain his daughter’s love with bribes of cakes and kerchiefs﻿—that this man could be roused to order her to her death because she conveyed from one place to another a ball of paper. It was more like a game of passing a ring from hand to hand behind the players’ backs, for kisses for forfeits if the ring were caught. Nevertheless, this was treason-felony; yet it was furthering the dear cause of the saints.
 ===Chinese===
-于是小普因斯把帽子歪戴得愈发神气，沿河溯流而上去汉普顿时，脱下猩红号衣，换上灰色外衣和清教徒式的素净裤袜，趁黑把差使办得妥妥帖帖。他挎一只大布袋，把厨子卖给他的腌肥阉鸡和圆面包一一装进去。随后，他顺着河边的芦苇小径，飞快地下到艾尔斯沃思（Isleworth），袋子拴在绳上，在墙根的黑暗里，连袋带绳甩进凯瑟琳·霍华德敞开的窗口。这样的事，在玛丽公主的内廷迁往汉普顿之前，前后发生了好几回。起初，凯瑟琳还得忍受阵阵惊悸——每天傍晚，那袋子噗地带着风声从黑暗里飞来，掠过她的地板——唯有到那时，她那颗扑腾乱跳的心才安定下来。只要书信不在她自己手里，她便踮着脚尖走路，像个一心要惊起胆小猎物的猎人。然而，她无论如何无法相信这是场凶险的赌博；无法相信这个迟钝、不疑心而又仁厚的男人——他只会笨拙地拿糕点和头巾当贿赂，去博取女儿的爱心——这样一个男人，竟会被激起性子，下令处死她，只因为她把一团纸从一个地方传到了另一个地方。这更像玩家们背着手传来传去的戒指游戏，戒指被抓到，便罚一个吻。然而，这可是叛国重罪；可它又推进着圣徒们那可贵的事业。
+于是小普因斯把帽子歪戴得愈发神气，沿河溯流而上去汉普顿时，脱下猩红号衣，换上灰色外衣和清教徒式的素净裤袜，趁黑把差使办得妥妥帖帖。他挎一只大布袋，把厨子卖给他的腌肥阉鸡和圆面包一一装进去。随后，他顺着河边的芦苇小径，飞快地下到艾尔沃思（Isleworth），袋子拴在绳上，在墙根的黑暗里，连袋带绳甩进凯瑟琳·霍华德敞开的窗口。这样的事，在玛丽公主的内廷迁往汉普顿之前，前后发生了好几回。起初，凯瑟琳还得忍受阵阵惊悸——每天傍晚，那袋子噗地带着风声从黑暗里飞来，掠过她的地板——唯有到那时，她那颗扑腾乱跳的心才安定下来。只要书信不在她自己手里，她便踮着脚尖走路，像个一心要惊起胆小猎物的猎人。然而，她无论如何无法相信这是场凶险的赌博；无法相信这个迟钝、不疑心而又仁厚的男人——他只会笨拙地拿糕点和头巾当贿赂，去博取女儿的爱心——这样一个男人，竟会被激起性子，下令处死她，只因为她把一团纸从一个地方传到了另一个地方。这更像玩家们背着手传来传去的戒指游戏，戒指被抓到，便罚一个吻。然而，这可是叛国重罪；可它又推进着圣徒们那可贵的事业。
 
 ===Original===
 It was on the day on which her uncle Norfolk had sent for her that the King had his interview with the heretical Dr. Barnes﻿—nicknamed Antoninus Anglicanus.
@@ -94,7 +94,7 @@ The Lady Mary and Katharine Howard and her maid, Margot, were set in a tiny clos
 
 “Now goodly goodman Doctor, thou hast spoken certain words at Paul’s Cross. They touched on Justification; thou shalt justify them to me now.” There came a sound of a man who cleared his throat﻿—and then again the heavy voice:
 ===Chinese===
-就在她叔祖诺福克公爵派人传见她的那一天，国王与那个异端巴恩斯博士——诨名 Antoninus Anglicanus〔拉丁语，意为英格兰的安东尼努斯〕——会了面。
+就在她叔祖诺福克公爵派人传见她的那一天，国王与那个异端巴恩斯博士——诨名安东尼努斯·安格利卡努斯（Antoninus Anglicanus）〔拉丁语，意为英格兰的安东尼努斯〕——会了面。
 
 玛丽公主、凯瑟琳·霍华德连同她的侍女玛戈，被安置在一间小小的密室里；墙上开着一个洞龛，原是设国王忏悔师之位的地方。她们经过时，国王本人的寝宫空着，两屋之间的门便这样虚掩上。一阵人声骤起，温彻斯特主教本人疾步进了她们的密室。一见她们，他扬起两道黑眉，满意地搓着那双瘦手。
 
@@ -281,7 +281,7 @@ He touched her benevolently upon the cheek.
 
 “怎么讲？”
 
-“哦，教皇陛下心里再明白不过，”凯瑟琳说。“您本来差一点就能把克伦威尔扳倒了。”
+“哦，主教圣座心里再明白不过，”凯瑟琳说。“您本来差一点就能把克伦威尔扳倒了。”
 
 ===Original===
 His eyes flashed, and he swallowed with a bitter delight.
@@ -306,7 +306,7 @@ Gardiner shook himself like a dog that is newly out of the water.
 
 加德纳抖了抖身子，像一条刚从水里爬出来的狗。
 
-“霍华德夫人，”他说，“您的气焰未免太高。我看得分明，国王句句都只说给您一个人的耳朵。他的欲情，言语载不动，廉耻拦不住。”
+“霍华德小姐，”他说，“您的气焰未免太高。我看得分明，国王句句都只说给您一个人的耳朵。他的欲情，言语载不动，廉耻拦不住。”
 
 ===Original===
 The Lady Mary was almost out of the room, and he came close enough to speak in Katharine’s ears.
@@ -372,7 +372,7 @@ Gardiner swallowed in his throat, winked his eyes, and muttered:
 
 “Why, so you do what we will, it matters little in what spirit you shall do it.”
 ===Chinese===
-“霍华德夫人，您可真放肆。”
+“霍华德小姐，您可真放肆。”
 
 “嗐，愿上帝开导大人，”她说。“我瞧着哪里值得几分敬重，便敬重几分。您看见了，我与国王交好——所以，请您高抬贵手，放过我表兄。正因为我和这位国王交好——他是豺狼堆里的一个男人——我要恳求我的女主草拟一封信，替这位国王省下几分烦难。可您若拿我表兄来要挟我，或拿我去要挟我表兄，我便要把同国王的交情用来对付您，一如用来对付旁的任何人。”
 
@@ -429,7 +429,7 @@ Katharine brushed past her words with:
 
 “迦太基必须毁灭，哦，加图，”玛丽公主讥诮道。“您可真专断。”
 
-“上帝把我造是什么样，我就是什么样，”凯瑟琳答道。“我站在上帝的教会一边。……”她心头猛地一阵不耐。“明明有一件大事要做，这个人、那个人却像狗一般龇牙，各图各的私利。”
+“上帝把我造成什么样，我就是什么样，”凯瑟琳答道。“我站在上帝的教会一边。……”她心头猛地一阵不耐。“明明有一件大事要做，这个人、那个人却像狗一般龇牙，各图各的私利。”
 
 “哦，啦，啦，”玛丽公主笑了。
 
@@ -490,7 +490,7 @@ Katharine cast back the purple hood from over her forehead, she brushed her hand
 ===Chinese===
 “可我求您在此地给我们太平，好教国王得以向许多他深负亏欠的人弥补。您难道看不出国王的心正倾向上帝的教会？您难道看不出。……”
 
-“我看得清清楚楚：这一番好住处，我少不得要谢你，”玛丽答道。“若不是我父王想图个清闲、同你说话，他绝不会把我从艾尔斯沃思那口井边接出来。”
+“我看得清清楚楚：这一番好住处，我少不得要谢你，”玛丽答道。“若不是我父王想图个清闲、同你说话，他绝不会把我从艾尔沃思那口井边接出来。”
 
 凯瑟琳双唇因灼怒而张开，可不等她出声，这刻薄的姑娘已经平静地说：
 
@@ -530,6 +530,8 @@ The Lady Mary raised her eyebrows and snickered ironically.
 
 “Good wench,” Mary answered, “let us say for the sake of peace that thou art honest.﻿ ﻿… Yet I have sworn by other gods than thine that never will I do aught that shall be of aid, comfort or succour to my father’s cause.”
 ===Chinese===
+凯瑟琳垂下头，沉吟了片刻。
+
 “不，上帝在上，”她恳切地说，“我想您看错了我。我想我不是您料想的那种人。我想我确实不曾营谋一己的私图。”
 
 玛丽公主扬起眉，讥诮地嗤笑了一声。
@@ -537,8 +539,6 @@ The Lady Mary raised her eyebrows and snickered ironically.
 “可有一件事我万分确信，”凯瑟琳说。她说得更恳切了，几乎是哀求：“倘若我认定自己已长成一个营私之人——凭那把阿勒克特里翁（Alectryon）变成公鸡的玛尔斯，凭那把阿拉喀涅（Arachne）变成蜘蛛的帕拉斯·雅典娜（Pallas Athene）起誓——倘若我变了质，我必自行离开此地。可这里有一件我做得来的事。您若肯助我做成，我便留下。您若不肯，我便走。”
 
 “好丫头，”玛丽答道，“为了太平起见，就算你心术端正。……可我发的誓，奉的是别的神，不是你那几位：但凡于我父王之业有补益、有宽慰、有救助的事，我一概不做。”
-
-“收回您的誓言！”凯瑟琳喊道。
 
 ===Original===
 “Take back your oaths!” Katharine cried.
@@ -551,6 +551,8 @@ The Lady Mary raised her eyebrows and snickered ironically.
 
 “Now hold thy peace,” Mary said, between anger and irony. “Here is a matter of a farthing or two. Be the letter written, and kiss upon it.”
 ===Chinese===
+“收回您的誓言！”凯瑟琳喊道。
+
 “为你才肯么！”玛丽说。“丫头，你给我带过吃食：书信的事上，你也服侍过我。再寻一个这样服侍我的人，须得大费周章。可是，凭玛尔斯、帕拉斯和满天星宿的众神祇，你就是堕入地狱的烈焰，我也断不收回一句誓言。”
 
 “哦，疯狂，”凯瑟琳失声喊道。“哦，诸神欲毁之人的癫狂啊。”此前她已三次勒住怒火：此刻她伸出双手，摆出那惯常的哀怜而绝望的姿势。她的眼睛直望着前方，双膝缓缓屈下，灰裙的褶裥在地板上向她周身弯拢。
@@ -558,8 +560,6 @@ The Lady Mary raised her eyebrows and snickered ironically.
 “我在这里向您恳求，您却拿国王的爱来讥诮我。我在这里与您披肝沥胆，您却百般嘲弄。上帝救我！”她喉咙里哽了一下，呜咽道。“此刻，安宁、太平与上帝的祝福，正呈给这片国土。此刻，一省之地，正待奉还给天主之母和天上亲爱的众军。此刻，我们本可把迷途的国王领回正道，把有罪的人领回他的上帝面前。可您，为着自己那一包私怨。……”
 
 “好了，闭上嘴吧，”玛丽说，半是恼怒，半是讥诮。“不过一两个法新的小事。信照写，写完亲一记作数。”
-
-凯瑟琳在情感的震颤中强自镇定，玛丽公主干巴巴地说：
 
 ===Original===
 Katharine stayed herself in the tremor of her emotions, and the Lady Mary said drily:
@@ -572,6 +572,8 @@ Katharine stayed herself in the tremor of her emotions, and the Lady Mary said d
 
 “That were to write thyself,” Katharine said.
 ===Chinese===
+凯瑟琳在情感的震颤中强自镇定，玛丽公主干巴巴地说：
+
 “信是要写的。可落笔的须是你。我发过誓：凡是能给这国王宽解的事，我一概不为。”
 
 “可由我执笔。……”凯瑟琳开口道。
@@ -579,8 +581,6 @@ Katharine stayed herself in the tremor of her emotions, and the Lady Mary said d
 “由你来写，”玛丽粗暴地打断她。“你若要让这国王安分一个时期，好教克伦威尔倒台，那我和你正是一条心。因为这国王最会支吾迁延，若没有这恶棍在背后撑着，十年前我早把他扳倒了。所以，由你来写，我在字句下副署。”
 
 “那等于是您亲笔了，”凯瑟琳说。
-
-“好丫头，”玛丽公主说。“我做你的奴仆：不过，能到手几分便收几分吧。”
 
 ===Original===
 “Good wench,” the Lady Mary said. “I am thy slave: but take what thou canst get.”
@@ -591,13 +591,13 @@ Towards six of the next day young Poins clambered in at Katharine Howard’s win
 
 Going jauntily along the Hampton Street, he had been filled, that afternoon, with visions of advancement. Drifts of rain hid the osiers across the river and made the mud ooze in over the laces of his shoes. The tall white and black house, where the Emperor’s ambassador had his lodgings, leaned in all its newness over the path, and the water from its gutters fell right into the river, making a bridge above a passer’s head. The little cookshop, with its feet, as it were, in the water, made a small hut nestling down beneath the shadow of the great house. It was much used by Chapuys’ grooms, trencher boys and javelin men, because the cook was a Fleming, and had a comfortable hand in stewing eels.
 ===Chinese===
+“好丫头，”玛丽公主说。“我做你的奴仆：不过，能到手几分便收几分吧。”
+
 次日将近六点，小普因斯从凯瑟琳·霍华德的窗口爬了进来，站在西西莉·埃利奥特和她的老骑士中间，脸色发白，浑身雨淋，牙齿捉对儿打战。
 
 “信，”他说。“他们把您的信截走了。我的前程完了！”说完他扑倒在地板上。
 
 那天下午，他一路神气活现地走在汉普顿街上，满脑子都是高升的幻梦。一阵阵雨幕遮没了河对岸的柳丛，泥浆从鞋带上漫进来。皇帝大使下榻的那座高大的黑白两色楼房，通身簇新，俯临在小径上方，檐槽的水直落河中，在过路人头顶上架起一道水桥。那家小吃食铺仿佛双脚踏在水里，像间小屋，蜷伏在大宅的阴影底下。查普伊斯的马夫、端盘侍童和持矛侍从常来照顾生意，因为掌勺的厨子是个法兰德斯人，炖起鳗鱼来，有一手叫人舒坦的好功夫。
-
-内德·普因斯一路走去，少不得经过大使的宅子；可幽暗的拱门底下正立着四个避雨的人，灰斗篷直垂到脚面。他们踩着通向游船码头的砖道，小心翼翼地走过来，在这少年面前站定：三个并作一排，一个稍稍偏在一旁。他几乎没有看他们一眼，因为他心里正盘算着：“今天下午我要对玛戈妹妹说：‘我为你的那些大人物送了十五封信。我送得又机密又麻利。如今，凭老天，我要升掌旗官了。’”他已经预想好了妹妹劝他耐心、他自己跺着脚赌咒必须立刻升迁的光景。
 
 ===Original===
 Ned Poins must pass the ambassador’s house in his walk, but in under the dark archway there stood four men sheltering, in grey cloaks that reached to their feet. Stepping gingerly on the brick causeway that led down to the barge-steps, they came and stood before the young man, three being in a line together and one a little to the side. He hardly looked at them because he was thinking: “This afternoon I will say to my sister Margot: ‘Fifteen letters I have carried for thy great persons. I have carried them with secrecy and speed. Now, by Cock, I will be advanced to ancient.’ ” He had imagined his sister pleading with him to be patient, and himself stamping with his foot and swearing that he would be advanced instantly.
@@ -606,11 +606,11 @@ The solitary one of the four men barred his way, and said:
 
 “No further! You go back with us!”
 ===Chinese===
+内德·普因斯一路走去，少不得经过大使的宅子；可幽暗的拱门底下正立着四个避雨的人，灰斗篷直垂到脚面。他们踩着通向游船码头的砖道，小心翼翼地走过来，在这少年面前站定：三个并作一排，一个稍稍偏在一旁。他几乎没有看他们一眼，因为他心里正盘算着：“今天下午我要对玛戈姐姐说：‘我为你的那些大人物送了十五封信。我送得又机密又麻利。如今，凭老天，我要升掌旗官了。’”他已经预想好了姐姐劝他耐心、他自己跺着脚赌咒必须立刻升迁的光景。
+
 那四人中独站一旁的一个拦住去路，说：
 
 “走不得再远了！你跟我们回去！”
-
-普因斯把披风向肩后一甩，手按剑柄。
 
 ===Original===
 Poins swung his cape back and touched his sword-hilt.
@@ -623,6 +623,8 @@ The other loosened his cloak which had covered him up to the nose. He showed a m
 
 “Nick Throckmorton,” Poins answered, “I will slit thy weazand! I am on a greater errand than thine.”
 ===Chinese===
+普因斯把披风向肩后一甩，手按剑柄。
+
 “你敢拦我，管叫你脖颈吃绞索、拉得老长，”他说。
 
 对方解开一直掩到鼻端的斗篷，露出一张含讥带诮的嘴、一部让狂风吹向一边的火红长须，又亮出胸前的御玺大臣狮纹徽记。
@@ -630,8 +632,6 @@ The other loosened his cloak which had covered him up to the nose. He showed a m
 “你若不肯走，就被人抬着走！”他说。
 
 “尼克·斯罗克莫顿，”普因斯回声道，“我要割断你的咽喉！我身负的差使比你的大。”
-
-他心里笃定得很：他这是在替国王陛下送信。另外三人飞快地朝他下手，一条湿斗篷啪地罩上他的头。等他的眼睛重新看得见河水和泥泞的小路，他的双肘早已被反绑在背后。斯罗克莫顿讥诮地一咧嘴，他们押着他在泥里深一脚浅一脚。雨不停地下；他的披风也没了。这时，一阵巨大的恐惧钻进他单纯的头脑。那念头在脑子里转个不住：
 
 ===Original===
 It was strong in his mind that he was bearing a letter for the King’s Highness. The other three laid hands swiftly upon him, and a wet cloak flapped over his head. They had his elbows bound together behind his back before his eyes again had the river and the muddy path to look upon. Throckmorton grinned sardonically, and they forced him along in the mud. The rain fell down; his cloak was gone. And then a great dread entered into his simple mind. It kept running through his head:
@@ -642,13 +642,13 @@ Privy Seal stood before the fire; his eyes lifted a little but he said nothing a
 
 “Here is the great secret,” he said. “I took it even in the gates of Chapuys.”
 ===Chinese===
+他心里笃定得很：他这是在替国王陛下送信。另外三人飞快地朝他下手，一条湿斗篷啪地罩上他的头。等他的眼睛重新看得见河水和泥泞的小路，他的双肘早已被反绑在背后。斯罗克莫顿讥诮地一咧嘴，他们押着他在泥里深一脚浅一脚。雨不停地下；他的披风也没了。这时，一阵巨大的恐惧钻进他单纯的头脑。那念头在脑子里转个不住：
+
 “我是在给国王送信——我是在给国王送信！”可他那团乱麻似的脑子，再也驮不动别的念头，直到他被松了绑，扔进御玺大臣本人的房间。他们下手极粗，他踉跄着退到墙根，大口喘气，又怒又怕地哭了出来。
 
 御玺大臣立在炉火前；眼睛略抬了抬，却一言不发。斯罗克莫顿从颈间链子上取下一柄匕首，把布袋从少年腰间割下。他面上仍挂着讥诮的笑，把袋子搁进御玺大臣肥厚的手里。
 
 “天大的机密在这里了，”他说。“我就在查普伊斯的家门口把它截了下来。”
-
-御玺大臣微微一震，喊出一声“啊！”那少年想要说话，可他连喊都不敢喊；他双眼凸出眼眶，喘气一口接一口，浑身发颤。御玺大臣在炉边的大椅里坐下，沉吟了片刻。随后他缓缓抽出那团皱纸。到了这一步，玛丽公主终于全然落进他的掌心；到了这一步，在最后关头，他终于又得着一个新机会，可以向国王显一显自己的警觉、自己的权势，以及自己对这王国的安危何等要紧。他本来已经开始绝望；温彻斯特当夜就要去听国王的忏悔了。而此刻，他们全在他手里。……
 
 ===Original===
 Privy Seal started a little and cried, “Ah!” The boy would have spoken, but he feared even to cry out; his eyes were starting from his head, and his breath came in great gusts that shook him. Privy Seal sat down in a large chair by the fire and considered for a moment. Then he slowly drew out the crumpled ball of paper. Here at last he held the Lady Mary utterly in his power; here at last, at the eleventh hour, he had a new opportunity to show to the King his vigilance, his power, and how necessary he was to the safety of the realm. He had been beginning to despair; Winchester was to confess the King that night. Now he held them.﻿ ﻿…
@@ -659,13 +659,13 @@ Cromwell said, “Ah!” He had pulled the paper apart, smoothed it across his k
 
 In the warmth faint lines became visible on the paper; they darkened and darkened beneath his intent eyes. Behind his back Throckmorton, with his immense beard and sardonic eyes, rubbed his hands and smiled. Privy Seal’s fingers trembled, but he gave no further sign.
 ===Chinese===
+御玺大臣微微一震，喊出一声“啊！”那少年想要说话，可他连喊都不敢喊；他双眼凸出眼眶，喘气一口接一口，浑身发颤。御玺大臣在炉边的大椅里坐下，沉吟了片刻。随后他缓缓抽出那团皱纸。到了这一步，玛丽公主终于全然落进他的掌心；到了这一步，在最后关头，他终于又得着一个新机会，可以向国王显一显自己的警觉、自己的权势，以及自己对这王国的安危何等要紧。他本来已经开始绝望；温彻斯特当夜就要去听国王的忏悔了。而此刻，他们全在他手里。……
+
 “我办事勤谨，”斯罗克莫顿说。“我早让人把玛丽公主安置在那间屋里——天花板的玫瑰饰旁开着一个窥孔。这封信是怎样写下的，我都看在眼里。”
 
 克伦威尔说了声“啊！”。他已把纸摊开，在膝头抚平，细细端详。随后他把纸凑近炉火——区区一张白纸，可难不倒御玺大臣。这至多是孩童的把戏。
 
 热气一熏，纸上显出淡淡的字迹；在他专注的目光底下，颜色越烘越深。他背后，斯罗克莫顿搓着手直笑，一部浓髯，满眼讥诮。御玺大臣的手指发起颤来，却不露别的形迹。
-
-他突然喊出声：“什么！”接着又是一声：“两个女人！都是。……”
 
 ===Original===
 Suddenly he cried, “What!” and then, “Both women! both.﻿ ﻿…”
@@ -676,13 +676,13 @@ He fell back in the chair, and the sudden quaver of his face, the deep breath th
 
 The rain hurled itself with a great rustling against the casement. Though it was so early, it was already nearly dark. Cromwell sat up suddenly and pointed at the boy.
 ===Chinese===
+他突然喊出声：“什么！”接着又是一声：“两个女人！都是。……”
+
 他仰面倒回椅中，脸上骤然一颤，又深深吸进一口气，透出他巨大的欢喜。
 
 “我心中的上帝啊！两个女人！”他又说了一遍。
 
 雨挟着大片簌簌之声扑向窗扉。天时虽早，天色却已近乎昏黑。克伦威尔猛然坐直，手指着那少年。
-
-“把那耗子带走！”他说。“给他戴上镣铐，你再回这里来。”
 
 ===Original===
 “Take that rat away!” he said. “Set him in irons, and come back here.”
@@ -693,13 +693,13 @@ Throckmorton caught the quivering boy by the ear and led him out at the door. He
 
 Poins stood for a moment, wavering on his feet. He slipped miserably in the mud of the park, and suddenly he ran. His grey, straining form disappeared round the end of the dark buildings, and then Throckmorton waved a hand at the grey sky and laughed noiselessly. Thomas Cromwell was making notes in his tablets when his spy reentered the room, with the raindrops glistening in his beard.
 ===Chinese===
+“把那耗子带走！”他说。“给他戴上镣铐，你再回这里来。”
+
 斯罗克莫顿揪住打颤少年的耳朵，把他带出门去。他领他走下一道开在帘幔后的小楼梯，在梯脚拉开一扇沉重的小门。他手里仍握着匕首，割断了捆绑普因斯双肘的绳子，随即陡然一阵麻利，狞笑着狠狠踹了他一脚。
 
 “滚回你女主子那儿去，”他说。
 
 普因斯站了一会儿，脚下直晃。他可怜巴巴地在园子的泥地里打滑，忽然撒腿跑了起来。他那灰色的、拼命奔逃的身影绕过黑魆魆的建筑尽头不见了，斯罗克莫顿这才朝灰色的天空挥一挥手，无声地笑了。托马斯·克伦威尔正在记事板上写着记事，他的密探重新进屋来，髯须上雨珠闪亮。
-
-“这几条记事给你，”克伦威尔说。他浑身带着一股迅疾而炽烈的劲头，霍地立起。“我已赏了你五处田庄。现在我这就去见国王。”
 
 ===Original===
 “Here are some notes for you,” Cromwell said. He rose to his feet with a swift and intense energy. “I have given you five farms. Now I go to the King.”
@@ -712,6 +712,8 @@ Throckmorton spoke gently.
 
 “Sir,” Throckmorton urged, “consider that the King is much affected to this lady. Consider that this letter contains nothing that is treasonable; rather it urges peace upon the King’s enemies.”
 ===Chinese===
+“这几条记事给你，”克伦威尔说。他浑身带着一股迅疾而炽烈的劲头，霍地立起。“我已赏了你五处田庄。现在我这就去见国王。”
+
 斯罗克莫顿放软了声气。
 
 “您太心急了，”他说。“这时候就去见国王陛下，还早。咱们兴许还能再掘出许多来。”
@@ -719,8 +721,6 @@ Throckmorton spoke gently.
 “已经迟了，”克伦威尔说。
 
 “爵爷，”斯罗克莫顿进言道，“您想想，国王对这位贵妇迷恋得很。您想想，这封信里没有一句叛国的话；反倒是在劝国王的敌人息兵。”
-
-“是啊，”克伦威尔说，“可它终究是暗地里写给国王的敌人的。”
 
 ===Original===
 “Aye,” said Cromwell; “but it is written covertly to the King’s enemies.”
@@ -733,15 +733,15 @@ Throckmorton spoke gently.
 
 He paused and appeared to reflect.
 ===Chinese===
-“这确实算得叛国，”斯罗克莫顿说，“可千真万确，玛丽公主写过的信，罪过多比这重。把押在牢里的这小子提来一审，再把这位凯瑟琳贵妇下到狱里——嗐，咱们给她上拇指夹！——凭牢狱加刑具，管教她亲笔另招一份口供。到那时，您再去找国王陛下不迟。”
+“是啊，”克伦威尔说，“可它终究是暗地里写给国王的敌人的。”
+
+“这确实算得叛国，”斯罗克莫顿说，“可千真万确，玛丽公主写过的信，罪过比这重得多。把押在牢里的这小子提来一审，再把这位凯瑟琳贵妇下到狱里——嗐，咱们给她上拇指夹！——凭牢狱加刑具，管教她亲笔另招一份口供。到那时，您再去找国王陛下不迟。”
 
 “尼克·斯罗克莫顿，”克伦威尔说，“今夜国王的耳朵归温彻斯特。……”
 
 “爵爷，”斯罗克莫顿答道，平静的嗓音里一丝颤动泄露了他的急切，“求您把我的话放在心上掂量掂量。温彻斯特眼下占着国王的耳朵；可我能替您弄来书信，叫这两位贵妇亲手揭出温彻斯特——揭出那个我们心里有数的叛贼。您听我说。……”他顿住，让那双狡黠的眼睛在主人脸上溜了一遍。“这事且搁上一个钟头。您瞧着：您来签一道手令，把这位凯瑟琳贵妇拿问。”
 
 他顿了顿，像是思量。
-
-“一个钟头之内，她准到这里。请许我动用拇指夹。……”
 
 ===Original===
 “In an hour she shall be here. Give me leave to use my thumbscrews.﻿ ﻿…”
@@ -754,6 +754,8 @@ Cromwell said, “Well, well!”
 
 “There we have forty minutes,” Throckmorton said. He licked his lips and held his long beard in his hand carefully, as if it had been a bird. “But give me ten minutes to do my will upon this lady’s body, and ten to write down what she shall confess. Then, if it take your lordship ten minutes to dress yourself finely, you shall have still ten in which you shall show the King how his Winchester is traitor to him.”
 ===Chinese===
+“一个钟头之内，她准到这里。请许我动用拇指夹。……”
+
 “是啊，可温彻斯特那边呢，”克伦威尔说。
 
 “嗐，”斯罗克莫顿胸有成竹地答道，“一个钟头之后，温彻斯特也一样会同国王待在国王的御用礼拜堂里。须得行一通祈祷；那占去十分钟。接着是加德纳在国王面前数说大人；又十分钟。再者，温彻斯特是个懦夫，就算他真敢开这个口，从进谗走到向国王乞请大人的首级那一地步，还得再破费两个十分钟。可他万万不敢。”
@@ -761,8 +763,6 @@ Cromwell said, “Well, well!”
 克伦威尔说：“唔，好，好！”
 
 “这样我们手头就有四十分钟，”斯罗克莫顿说。他舔了舔嘴唇，小心翼翼地把长髯托在手里，像捧着一只鸟。“但请给我十分钟，让我在这位贵妇身上行我的手段；再给十分钟，录下她的口供。然后，大人若用十分钟把自己穿戴体面，您还整整剩下十分钟，正好向国王揭明：他的温彻斯特是怎样一个叛贼。”
-
-克伦威尔沉吟了一分钟；两片嘴唇小心地一上一下互相挪动。
 
 ===Original===
 Cromwell considered for a minute; his lips twitched cautiously the one above the other.
@@ -775,6 +775,8 @@ Cromwell considered again.
 
 “You are very certain,” he said; and then:
 ===Chinese===
+克伦威尔沉吟了一分钟；两片嘴唇小心地一上一下互相挪动。
+
 “这是件天大的事，”他说。他又顿了顿。“万一这贵妇不招呢！而国王宠爱她，这是千真万确的。”
 
 “给我十分钟同她相处，”密探答道。
@@ -782,8 +784,6 @@ Cromwell considered again.
 克伦威尔又沉吟起来。
 
 “你很有把握，”他说；接着又道：
-
-“你肯拿你自己的脑袋押上么？”
 
 ===Original===
 “Wilt thou stake thy head upon it?”

@@ -24,7 +24,8 @@ For Vivienne, my wife in wonder.
 > There’s another man within me that’s angry with me.
 
 ===Chinese===
-> 我内心另有一个人在向我发怒。（罗伯特·勃朗宁《巴拉塞尔士》）
+
+> 我内心另有一个人在向我发怒。
 
 ## Part I / 第一部
 
@@ -366,7 +367,8 @@ He came close to her and put his hands upon her arms and pulled her close to him
 A splash of water from an overfull pail interrupted her. Footsteps sounded almost at the threshold of the door. “You must invent things,” she said. “What more is there? I must have forgotten﻿—”
 
 ===Chinese===
-他凑近她，两手抓住她的胳膊，把她往自己跟前带。“听我说，”他说，“我有危险。我宁可杀了那个老太婆——管她是谁——也不愿在肖勒姆让人嚼舌头。我是个懦夫，你明白吗，杀了她，总比杀那个追来的人容易。这一回，你肯让我藏起来了吧？”他一松手，她便挣开身子。“总还有别的法子，”她说。忽然她飞快地讲起来：“你是我哥哥，明白吗？上礼拜你听说他快不行了，不放心我一个人，便赶了来。”说完她微微做了个怪相，像被什么怪口味到似的。
+
+他凑近她，两手抓住她的胳膊，把她往自己跟前带。“听我说，”他说，“我有危险。我宁可杀了那个老太婆——管她是谁——也不愿在肖勒姆让人嚼舌头。我是个懦夫，你明白吗，杀了她，总比杀那个追来的人容易。这一回，你肯让我藏起来了吧？”他一松手，她便挣开身子。“总还有别的法子，”她说。忽然她飞快地讲起来：“你是我哥哥，明白吗？上礼拜你听说他快不行了，不放心我一个人，便赶了来。”说完她微微做了个怪相，像尝到了什么坏味道似的。
 
 一只漫出桶沿的水桶泼出一串水声，打断了她。脚步声几乎已经响在门槛上。“你得跟着编，”她说，“还有什么？我准是漏了什么——”
 
@@ -468,9 +470,10 @@ Mrs. Butler had left the door open and through it he could see clearly in sunli
 “They’ll be fetching him,” she said, “at eleven,” and her simple sentence cleared away the last illusion of isolation. Time was here in the cottage. Clocks ticked and hands went round as everywhere else in the world. He had a sense of time rushing past him, rushing like a Gadarene swine to destruction. Time squeaked at him as it passed at an increasing pace down a steep slope. Poets had told him over and over again that life was short. Now for the first time he knew it as a vital fact. He longed for peace and beauty, and the minutes were flying by, and he was still a fugitive, with mind muddled, obscured by fear of death.
 
 ===Chinese===
+
 “这葬礼几点办？”安德鲁斯问道，突兀而近乎粗鲁地转过身去，把后背留给巴特勒夫人。他清清楚楚地觉出，背后的她惊讶地抬起头来，正用精明的眼光把他掂量。他发现姑娘已经走到门口，便跟了过去，心里一松——巴特勒夫人的好奇心也好，她那又甜美又发潮的嗓音也好，能撇下一会儿是一会儿。“这葬礼几点办？”他又问了一遍。
 
-“他们来接他，”她说，“十一点钟。”她这句简简单单的话，扫除了与世隔绝的最后一点幻象。时间就在这小屋里。钟在嘀嗒，针在盘上转，同世上任何地方没有两样。他觉出时间正从身边飞驰而过，像格拉森的猪群（典出《圣经》，附魔的猪群冲崖投海）争先恐后地冲向毁灭。时间顺着陡坡越溜越快，一路尖啸着从他身旁擦过。诗人们翻来覆去地告诉他，人生苦短；直到此刻他才头一遭把它当成一条性命攸关的事实。他渴望安宁与美，分钟却在飞逝，而他依旧是个亡命者，脑子里一团糨糊，被对死亡的恐惧蒙蔽着。
+“他们来接他，”她说，“十一点钟。”她这句简简单单的话，扫除了与世隔绝的最后一点幻象。时间就在这小屋里。钟在嘀嗒，针在盘上转，同世上任何地方没有两样。他觉出时间正从身边飞驰而过，像格拉森的猪群（Gadarene swine）争先恐后地冲向毁灭。时间顺着陡坡越溜越快，一路尖啸着从他身旁擦过。诗人们翻来覆去地告诉他，人生苦短；直到此刻他才头一遭把它当成一条性命攸关的事实。他渴望安宁与美，分钟却在飞逝，而他依旧是个亡命者，脑子里一团糨糊，被对死亡的恐惧蒙蔽着。
 
 ===Original===
 “Shall we be alone?” he asked, his voice a mixture of longing and apprehension.
@@ -848,7 +851,8 @@ He took no notice of what she said. “I’ll tell you,” he said, “a reason 
 He turned his back on her. “I’m not making love to you. It wasn’t you. It was just the place. I slept here and I hadn’t slept before for three days.” He waited with shoulders a little hunched for her laughter.
 
 ===Chinese===
-他绝望地摆了摆手，她当作是回绝。“我们对自己那一类人也会厌倦，”他说，“那粗鲁，那多毛——你不懂。有时候我付钱给街上的女人，只为跟她们说说话，可她们跟你见过的其余女人没什么两样。她们不明白，我不要她们的身体。”
+
+他绝望地摆了摆手，她当作是回绝。“我们对自己那一类人也会厌倦，”他说，“那粗鲁，那多毛——你不懂。有时候我付钱给街上的女人，只为跟她们说说话，可她们跟你们其余的女人没什么两样。她们不明白，我不要她们的身体。”
 
 “我们该怎么想，还不是你们教出来的，”她打断他，一丝淡淡的苦涩打破了她心境的平和。
 
@@ -1228,6 +1232,7 @@ He looked at her again with that impression of amazement slowly welling up from 
 “One of the Gentlemen,” she said, and waited.
 
 ===Chinese===
+
 “你冷了，”伊丽莎白说。“到火边来。”他看了她片刻，仿佛惊异于她的友善，随后走到火前，任热气与火光把他的手染成赤金色。“你们为什么不能放过他？”她问。“他值得这些周折和风险吗？”
 
 卡莱昂的眼睛从深深的眼窝里谨慎地窥视，仿佛在掂量，能让这位安详的陌生人明白到什么地步。“我跟他很熟，”他迟疑地说。“我们原是朋友。他也一定很熟我。如今我恨他。我拿得准，这是恨。”
@@ -1236,7 +1241,7 @@ He looked at her again with that impression of amazement slowly welling up from 
 
 他再度望着她，那份惊异又从一处幽暗深藏的源头里慢慢涌上来。“你的声音很美，”他说。“简直像你随时预备给随便哪个陌生人奏乐。你知道我是谁吗？”他问。
 
-“那班『绅士』（the Gentlemen）里的一位，”她说，等着下文。
+“那班‘绅士’（the Gentlemen）里的一位，”她说，等着下文。
 
 ===Original===
 “So was the man who was here last night. We were friends. I told him things I would not tell anyone now—what things I loved and why. And after three years with us he betrayed us to the law.”
@@ -1246,7 +1251,8 @@ He looked at her again with that impression of amazement slowly welling up from 
 “Someone must have done,” he said. “Six men are in gaol on a charge of murder. There was a fight and a gauger was shot, poor devil. Four of us escaped; the two men who are with me, and Andrews, who has done his best to avoid us. And when did he escape? Before we were surprised. I’m certain of that. Why is he afraid of meeting me? I know he is.” His eyes, having taken a sad, suspicious gaze at the world, seemed to hide themselves yet deeper in his skull. “You will not understand,” he said, “how he has spoilt everything. It was a rough life, but there seemed something fine in it—adventure, courage, high stakes. Now we are a lot of gaol-birds, murderers. Doesn’t it seem mean to you,” he cried suddenly, “that a man should be shot dead over a case of spirits? What a dull, dirty game it makes it all appear.”
 
 ===Chinese===
-“昨夜来的那个人也是。我们原是朋友。我告诉过他一些如今我对谁也不会讲的事——我爱些什么，为什么爱。跟我们混了三年，他把我出卖给了法律。”
+
+“昨夜来的那个人也是。我们原是朋友。我告诉过他一些如今我对谁也不会讲的事——我爱些什么，为什么爱。跟我们混了三年，他把我们出卖给了法律。”
 
 “你拿得准是这个缘故？”
 
@@ -1460,13 +1466,14 @@ He watched her in amazement. All his sentimental melodramatic instincts rose up 
 She sat down and leaning her chin on her hand watched him with a friendly amusement.
 
 ===Chinese===
+
 他惊愕地望着她。他一身感伤的、情节剧式的本能全都涌了上来，要抓住这个机会大做文章。哦，天赐的解脱啊，他想，踉跄着扑上前去，跪倒在她的脚边，哭，说“我累垮了。一个被追捕的人，被比死亡更可怕的东西追捕着。”他能听见自己的嗓音在这句台词上碎裂。可就在他正要听命于那些本能的时候，另一个冷硬的、爱挑剔的自我却开了口，清晰得出乎意料。“你这傻瓜，那一套她一眼就看穿。你就没有一点感激，肯说句实话？”可那样一来，他分辩道，我就再没有指望得到安慰了。然而他一望她，批评者便赢了。他站在原地，两手背在身后，头微微低着，一双眼睛却紧张地、怒冲冲地盯住她，等头一丝轻蔑的迹象。
 
 “句句是真，”他说。
 
 “讲吧，”她又说一遍。
 
-“我的故事引不起你的兴趣，”他推托着，枉想借此躲开更多的羞辱。
+“我的故事引不起你的兴趣，”他推托着，妄想借此躲开更多的羞辱。
 
 她坐下来，下巴支在手上，带着友善的兴味望着他。
 
@@ -1608,13 +1615,14 @@ Andrews looked round at her. “Do you mean that?” he asked.
 “No, but the spirit?” he burst out, wilfully misunderstanding her words, seeing her body as a fragile and beautiful casing, which just succeeded in enclosing her lightly poised spirit that spoke in turn with mockery, friendship, sorrow, laughter and always with a pervading undertone of peace.
 
 ===Chinese===
+
 他站在那儿可耻地犹豫着，决心的力气已在他那句话里用尽了。“你不必走，”她说。“你并没有害着我。”见她这句不起劲的话没能打动他，她又勉强添了一句：“我不想让你走。”
 
 安德鲁斯回头望着她。“这话是当真的？”他问。
 
 “哦，可不是为你这迷人的本人，”她说，温和地打趣。“不过是一个人待腻了。如今连那具身子也不在我这儿了。”
 
-“那么，灵魂呢？”他冲口而出，一厢情愿地曲解了她的话：他把她的身体看作一只脆弱而美丽的外壳，勉强罩得住她那轻轻悬着的灵魂——那灵魂时而揶揄，时而亲善，时而悲哀，时而欢笑，而始终有一缕安宁漫在底下，作它的底音。
+“不——可灵魂呢？”他冲口而出，一厢情愿地曲解了她的话：他把她的身体看作一只脆弱而美丽的外壳，勉强罩得住她那轻轻悬着的灵魂——那灵魂时而揶揄，时而亲善，时而悲哀，时而欢笑，而始终有一缕安宁漫在底下，作它的底音。
 
 ===Original===
 She did not understand. “I don’t know where that is,” she said. “It will keep me safe anyway. I’ve said he was jealous, didn’t I? If you were drunk and full of lust,” she added with an outspokenness which startled Andrews, “I should be safe.”
@@ -1650,6 +1658,7 @@ He leant forward towards her, watching her face intently as though he were unwil
 She smiled. “You are very interested in him,” she said. “He was one of my mother’s lodgers. He worked at Shoreham with the Customs, a clerk in the office. That didn’t make him popular in this neighbourhood, where, as you must know, everyone has a cellar and everyone is at the beck and call of the Gentlemen. He was an outcast, the more so as he lived out here away from his own kind in the town. That puzzled me for a long time. He never knew anyone, partly from choice, partly from necessity. The strange thing was that he was able suddenly to retire with enough money to live on for the rest of his life.
 
 ===Chinese===
+
 “我的故事没什么意思，”伊丽莎白说。“我一直住在这儿。到过最远的地方，也不过是去肖勒姆上学。”
 
 “那个人——死了的那个呢？”安德鲁斯问，心头又掠过那阵没来由的嫉妒刺痛。
@@ -1658,7 +1667,7 @@ She smiled. “You are very interested in him,” she said. “He was one of my 
 
 “那个人呢？”安德鲁斯又追问一遍，带着一种孩子气的执拗专注。
 
-她微微一笑。“你对他倒很感兴趣，”她说。“他是我母亲的房客之一。他在肖勒姆的缉私局做事，是局里的一个文书。在这一带，这可不叫他讨人喜欢——你总知道，这儿家家都有一口地窖，人人都听凭『绅士』（the Gentlemen）们的召唤差遣。他是个孤立于人群之外的人，又住在这野外，同镇上他那一类人隔得远远的，就愈发如此。这叫我纳闷了好久。他什么人也不结识，一半出于自愿，一半出于无奈。怪就怪在，他忽然就能退了职，攒下的钱尽够他下半辈子吃喝。
+她微微一笑。“你对他倒很感兴趣，”她说。“他是我母亲的房客之一。他在肖勒姆的缉私局做事，是局里的一个文书。在这一带，这可不叫他讨人喜欢——你总知道，这儿家家都有一口地窖，人人都听凭‘绅士’（the Gentlemen）们的召唤差遣。他是个孤立于人群之外的人，又住在这野外，同镇上他那一类人隔得远远的，就愈发如此。这叫我纳闷了好久。他什么人也不结识，一半出于自愿，一半出于无奈。怪就怪在，他忽然就能退了职，攒下的钱尽够他下半辈子吃喝。
 
 ===Original===
 “I remember the day. I was about ten years old. We lived a very close life, you know, in this cottage. This was our only living room. Above here are two rooms,” and she pointed to a small door on the left of the fireplace. “My mother and I slept in one, and Mr. Jennings—that was the name we knew him by—in another. He would be in to breakfast and supper and we ate with him down here. But after supper, because he was a quiet, brooding man who did not seem to care for company, we would take any work we had to do upstairs to our bedroom. I don’t know what he did all by himself but think and perhaps sleep in a chair by the fire, but sometimes I would wake in the very middle of the night and hear him going to his room. Perhaps he was one of those poor people who find it hard to sleep. You saw his face. Don’t you think there was something sleepless about it?”
@@ -1746,7 +1755,8 @@ Andrews knelt up on the floor with clenched fists. He was filled with a childish
 “He told me then, sure in the Lord’s approval, how he had earned the money on which he had retired. All the time that he was a clerk in the Customs he was in receipt of an income from certain seamen, who had not the courage to become regular smugglers. They would declare about three quarters of the amount of spirit they carried, and Mr. Jennings would check their cargo and turn a blind eye on what they had not declared. Can’t you imagine him,” she said with a laugh, “picking his way delicately among the cases of spirit, noting carefully a certain proportion? But unlike the unjust steward for a hundred barrels he would write seventy-five, and if that particular captain’s payments to him were in arrears, he would even put down the full hundred as a warning. Then he would go home and open the Bible at random and read perhaps some terrifying prophecy of hell fire and be in a panic for hours. But after he had heard the parable of the unjust steward, he never asked me to read the Bible to him again and I never saw him open the Book. He was comforted and perhaps he feared to find a contradictory passage. He was cunning, I suppose, and wicked in his way, but he had a childish heart.”
 
 ===Chinese===
-“后来我才知道，”伊丽莎白平静地说，声音低落下来，像凉凉的指尖按上一只滚烫作痛的额头。“他瞒骗了他的东家，如此而已。有一天，我照例随手翻开圣经念起来，念到的是不义管家的比喻。我虽然眼睛看着书页，没看他，却觉出他听得异乎寻常地专注。念到管家把欠他主人债的一个个叫来，问头一个说：你欠我主人多少；那人说：一百桶油；管家说：拿你的账，快坐下写五十——念到那里，詹宁斯先生——我从没叫过他别的——像是诧异，倒抽了一口气。我抬起头。他直瞪着我，又是怕又是疑。‘书上那里就是这样写的，’他问，‘还是你编造的？’‘我怎么能编造？’我说。‘人们闲话多着呢，’他答道，‘念下去。’他在椅子里微微前倾，竖起耳朵听。待我念到‘主人就夸奖这不义的管家，因为他做事聪明’，他又打断了我。‘听见没有？’他说，舒出一口气，又满足，又宽慰。他眯起眼盯了我一会儿。‘我一直在愁，’他终于说，‘这下愁到头了。主已经夸奖我了。
+
+“后来我才知道，”伊丽莎白平静地说，声音低落下来，像凉凉的指尖按上一只滚烫作痛的额头。“他瞒骗了他的东家，如此而已。有一天，我照例随手翻开圣经念起来，念到的是不义管家的比喻。我虽然眼睛看着书页，没看他，却觉出他听得异乎寻常地专注。念到管家把欠他主人债的一个个叫来，问头一个说：你欠我主人多少；那人说：一百桶油；管家说：拿你的账，快坐下写五十——念到那里，詹宁斯先生——我从没叫过他别的——像是诧异，倒抽了一口气。我抬起头。他直瞪着我，又是怕又是疑。‘书上那里就是这样写的，’他问，‘还是你编造的？’‘我怎么能编造？’我说。‘人们闲话多着呢，’他答道，‘念下去。’他在椅子里微微前倾，竖起耳朵听。待我念到‘主人就夸奖这不义的管家，因为他做事聪明’，他又打断了我。‘听见没有？’他说，舒出一口气，又满足，又宽慰。他眯起眼盯了我一会儿。‘我一直在愁，’他终于说，‘这下愁到头了。主已经夸奖我了。’
 
 “我说，‘可你又不是那个不义的管家。’又带着一点自命不凡补了一句，‘再说这不过是个比喻。’
 
@@ -1964,9 +1974,10 @@ Andrews woke to a surge of gold light. He lay for a little in unconsciousness of
 He got up and shook himself hopelessly, like a rumpled dog just escaped from a pond who knows his master intends to drive him back into the water many times more. I will go to Lewes, he thought, but I will leave again before the Assizes open. He tried to calculate what day of the month it was. He had dated his letter to the Shoreham Customs, he knew, on the third of February and a week passed before the betrayal was made absolute. On the night of the tenth they had tried to run a cargo, for the last time. Then this was the fourth day of his flight, and only a few days before the Assizes opened. He must not wait in Lewes long. Too many local people would come in to watch the smugglers’ fate—or triumph, as likely as not, with a local jury to try them. Every man is against me, he thought. None are on my side save outcasts and the hoard of strangers who will come from London. Judge, counsel, officers. Must I always stand alone on one side? And his heart protested against the necessity which drove him from his present shelter.
 
 ===Chinese===
+
 安德鲁斯（Andrews）醒来时，一片金色的光正涌在眼前。他躺了片刻，除了温暖，对一切都还浑然不觉。在心神之外很远的地方，有些恼人的事实像一窝小鼠，窸窸窣窣地啃啮着。可他把它们拨在一旁，两眼盯住那道凝止的金色光波，把自己催眠得心里一片空茫。然而那些小鼠必定还在啃个不停，因为现实忽然间排山倒海地闯进了他的意识。我就要离开这里了，他想，我答应过要走；他把刘易斯（Lewes）想成一个阴森可怖的仇敌，埋伏在半路等着绊他一跤，好把他重新掼回死亡里去。可我只消到刘易斯走一遭就够了，他对自己说。我答应的不过如此。这样一想，他便琢磨，能否索性把这承诺整个儿毁掉——他管这叫“规避”。可那样我就再也不能回来了，他说；在他看来，永远失去伊丽莎白（Elizabeth）——不如说，永远失去她的声音，那把他裹在安宁里的声音——是一种无从承受、不可思议的损失。
 
-他站起来，绝望地抖了抖身子，像一只湿毛乱糟糟、刚从池塘里爬出来的狗，它知道主人还打算一次又一次把它赶回水里去。我会去刘易斯，他想，但巡回法庭（the Assizes）开庭之前，我就会再离开。他竭力盘算今天是这个月的几号。他知道，他写给肖勒姆（Shoreham）海关的那封信，落款是二月三日；此后又过了七天，背叛才真正成为定局。十日那夜，他们试着走私一批货（run a cargo）——那是最后一回。这么算来，今天是他出逃的第四天，离开庭不过几天了。他在刘易斯不能久待。到时会有太多本地人拥进城来，看走私者们的下场——或者说得一样可能，看他们的得胜，因为审他们的将是本地陪审团。人人都与我为敌，他想。站在我一边的，除了弃儿和将从伦敦涌来的成群外乡人，再没有谁。法官，辩护律师，缉私官员。难道我永远得孤零零地站在一边？他的心抗议着这番不得已——正是它把他从眼下的庇身之所赶出去。
+他站起来，绝望地抖了抖身子，像一只湿毛乱糟糟、刚从池塘里爬出来的狗，它知道主人还打算一次又一次把它赶回水里去。我会去刘易斯，他想，但巡回法庭（the Assizes）开庭之前，我就会再离开。他竭力盘算今天是这个月的几号。他知道，他写给肖勒姆（Shoreham）缉私局的那封信，落款是二月三日；此后又过了七天，背叛才真正成为定局。十日那夜，他们试着走私一批货（run a cargo）——那是最后一回。这么算来，今天是他出逃的第四天，离开庭不过几天了。他在刘易斯不能久待。到时会有太多本地人拥进城来，看走私者们的下场——或者说得一样可能，看他们的得胜，因为审他们的将是本地陪审团。人人都与我为敌，他想。站在我一边的，除了弃儿和将从伦敦涌来的成群外乡人，再没有谁。法官，辩护律师，缉私官员。难道我永远得孤零零地站在一边？他的心抗议着这番不得已——正是它把他从眼下的庇身之所赶出去。
 
 ===Original===
 The room where Elizabeth and he had told their stories the previous night was empty. He looked round for some scrap of paper on which he could write his gratitude, but there was none, nor had he any pen or ink. He did not dare to go up to where she slept, feeling that if he saw her face again he could not leave her. And yet to go without a word or sign seemed impossible. He felt in his pockets. They were empty, save for some ancient crumbs, hard as shot, and his knife. He stared at his knife hesitatingly. His heart told him to leave it as a gift which might help her, a sign that he was grateful; his mind told him that very soon in Lewes he would need it. He opened the blade and stroked it. It was clean and sharp and on it, very roughly engraved, a schoolboy’s first experiment with acids, was his name. It’s my only weapon, he thought. It’s of more use to me than to her. What could she use it for but toasting and cutting bread? I shall be defenceless without it. Leave it for that very reason, his heart appealed. A sacrifice. But to his fingers running along the blade it was so comfortingly sharp.
@@ -2038,7 +2049,8 @@ His shoulder falling from force of habit into a self-pitying droop, Andrews move
 Andrews, to his own surprise, smote the wall against which he stood with his fist and said aloud with a crazy fury, “You damned lechers,” walked on weeping with anger and loneliness. “I’ll be drunk if I can’t be content in any other way,” he thought. “I’ve still enough money for that, thank God.”
 
 ===Chinese===
-影子已经罩住全城，城堡再也望不见了，只剩一个模糊的隆起，或是一道耸起的肩。他开始顺一条小径下山，这条路在银色光里看着近，走起来却长。走到城头第一批七零八落的房屋时，夜色已经四合，各处点破它的，是油灯黄的闪焰；灯芯越燃越长，顶上翘起一撮撮污暗的烟塔。他小心翼翼地摸进大道（the High Street），在一家门洞的阴影里站了片刻，在心里探摸各家客栈的方位。街上行人寥寥，这条街像一艘熟睡大船的甲板，船头船尾各点着一盏灯，两侧则骤然跌进黑色的海。他对面，两座老屋癫狂地彼此倾靠，几乎在一条窄巷上空碰着——巷子叫基里街（Keerie Street），乱糟糟地扎进夜里：几块横七竖八、方方长长的客栈招牌，六英尺陡峭的鹅卵石坡，再往前便是空无。再往外，是他望不见的纽黑文（Newhaven），是英吉利海峡，是法兰西。即便在那里，也没有他的完全自由。沿海一带尽是些干瘦的小个子，斜眼，腕硬，对英国钱币的门道一清二楚——念起钱名来却音都念不正——他们认得他的脸，认卡莱昂的脸更熟。
+
+影子已经罩住全城，城堡再也望不见了，只剩一个模糊的隆起，或是一道耸起的肩。他开始顺一条小径下山，这条路在银色光里看着近，走起来却长。走到城头第一批七零八落的房屋时，夜色已经四合，各处点破它的，是油灯黄的闪焰；灯芯越燃越长，顶上翘起一撮撮污暗的烟塔。他小心翼翼地摸进大街（the High Street），在一家门洞的阴影里站了片刻，在心里探摸各家客栈的方位。街上行人寥寥，这条街像一艘熟睡大船的甲板，船头船尾各点着一盏灯，两侧则骤然跌进黑色的海。他对面，两座老屋癫狂地彼此倾靠，几乎在一条窄巷上空碰着——巷子叫基里街（Keerie Street），乱糟糟地扎进夜里：几块横七竖八、方方长长的客栈招牌，六英尺陡峭的鹅卵石坡，再往前便是空无。再往外，是他望不见的纽黑文（Newhaven），是英吉利海峡，是法兰西。即便在那里，也没有他的完全自由。沿海一带尽是些干瘦的小个子，斜眼，腕硬，对英国钱币的门道一清二楚——念起钱名来却音都念不正——他们认得他的脸，认卡莱昂的脸更熟。
 
 肩膀出于习惯又垮成那副自怜的耷拉相，安德鲁斯沿街继续往下走。三三两两还有铺子没打烊，亮着灯的橱窗里，白胡子老头儿们凑着账本细看，眼角边挤出一圈圈满足的细纹。安德鲁斯从来没有觉得这样孤单，在学校里没有过，在走私者们那层遮不严的轻蔑底下也没有过。他走过去。一个门洞里轻轻说话的两个声音让他停了脚。说话的人看不见。“今晚来吧。”“我去吗？我不该去的。”“我爱你，爱你，爱你。”
 
@@ -2194,11 +2206,12 @@ Mr. Farne’s laugh suddenly ceased. He stared at the scrap of paper in front of
 A tall loose-jointed man with a scrubby beard began to clear a circle on a table. “Look, folks,” he said, “here’s an artist. He’s going to draw us a woman, a peach of a woman.”
 
 ===Chinese===
+
 “女人引不起我的兴趣，”法恩先生冷冷地说。
 
 “有一位就引得动你。”安德鲁斯用一本正经的忧郁眼睛盯着他。“你可曾见过一位圣女，四周环绕着白鸟？可她又是个你知道的女人，能给男人快活。只是她太好了，不配受那个。你不许笑。我是当真的。我管她叫格蕾特尔（Gretel）。我不信天底下会有哪个男人碰得了她。”
 
-“您真是位非常古怪的年轻人，”法恩先生不以为然地说。安德鲁斯引来了注意。人们在盯着他们瞧。几个月人往跟前挤，一个胖女人开始又尖又长地笑个不停。
+“您真是位非常古怪的年轻人，”法恩先生不以为然地说。安德鲁斯引来了注意。人们在盯着他们瞧。几个人往跟前挤，一个胖女人开始又尖又长地笑个不停。
 
 “你不信我，”安德鲁斯说。“见了她你就信了。不过我可以画给你看。把铅笔和纸给我，我画她。”
 
@@ -2300,13 +2313,14 @@ He found himself walking down the High Street, held upright by a steady arm. Out
 “The Assizes,” said Mr. Farne. They stayed for a moment outside a square building above the window of which a fat female justice held the inevitable scales. “Here,” Mr. Farne said, “is where your friends the smugglers will be dealt with.”
 
 ===Chinese===
+
 “没有，该死的。少管我的闲事。”安德鲁斯睁开眼睛，冲法恩先生皱眉瞪眼；后者一脸惶惑地站着，望着他。
 
 “我没有恶意，”法恩先生说。“肯同我一道用饭吗，押沙龙先生？”
 
 安德鲁斯不由自主地笑了。这上了当的傻瓜当真信了，他想，当真信我叫押沙龙。“我去，”他说，“只要你不介意搀着我一条胳膊，我的腿软。一饿上来我就这样。”
 
-他发觉自己正被一条稳当的胳膊架直了身子，沿着大道往下走。一家酒馆门外，三个穿红马甲的鲍街探员（Bow-street runners）带着居高临下的轻蔑，目送他们走过。“这镇上到处都是红胸脯的知更鸟，”他扮了个鬼脸说。
+他发觉自己正被一条稳当的胳膊架直了身子，沿着大街往下走。一家酒馆门外，三个穿红马甲的鲍街探员（Bow-street runners）带着居高临下的轻蔑，目送他们走过。“这镇上到处都是红胸脯的知更鸟，”他扮了个鬼脸说。
 
 “为了巡回法庭，”法恩先生说。他们在一座四方房子外稍停了片刻，窗子上方，一尊肥胖的女性正义像捧着那杆少不了的天平。“这儿，”法恩先生说，“就是要发落你那些朋友——走私者——的地方。”
 
@@ -2322,13 +2336,14 @@ Andrews shook off his arm and turned to face him. “What in hell do you mean,�
 Andrews looked down at his muddy clothes. “Drunk and dirty,” he said, and added with a laugh a little self-consciously forlorn, “and damnably hungry.”
 
 ===Chinese===
+
 安德鲁斯甩开他的胳膊，转过身来面对他。“你究竟是什么意思，”他说，“我的朋友？他们才不是我的什么朋友。”
 
 “不过是个比喻罢了，”法恩先生辩白道。
 
 “为了我起见，随你把他们全绞了，”安德鲁斯嚷道。疑心让他一时清醒了大半。
 
-“我们也正指望如此，”法恩先生温声说。他伸出胳膊搂住安德鲁斯的肩。“我就住在对面『白鹿』（the White Hart）客栈，”他说。“肯赏光同我到那儿用饭吗？”
+“我们也正指望如此，”法恩先生温声说。他伸出胳膊搂住安德鲁斯的肩。“我就住在对面「白鹿」（the White Hart）客栈，”他说。“肯赏光同我到那儿用饭吗？”
 
 安德鲁斯低头看看自己一身泥污的衣裳。“又醉又脏，”他说，又笑着添了一句，那笑里带着点自觉寒酸的意味，“还饿得要死。”
 
@@ -2920,7 +2935,8 @@ She shrugged her shoulders, grimaced at him and passed through the door. Shadows
 “Tomorrow we face the guns.” He was doing for a wrong reason what he had refused to do for a right. He had turned a deaf ear to what his heart, supported by the critic within, had asked of him, but he had capitulated at the first hungry wail his dirty, lusting body had uttered. His body had feared death and shrunk from danger. “If you had conquered that fear,” the reproachful critic murmured, “when Elizabeth spoke, I would have upheld you. Now your body has chosen and your body shall stand alone.”
 
 ===Chinese===
-“除非法庭开得太晚。天大的事也休想叫我为你们熬着不睡。”她打了个哈欠。“我这样真坏。亨利知道了会气疯的，”她低声说，脸上浮起一丝极淡的逗趣笑意。“可我闷得要死。跟一个男人同居三年是个错误。他几乎把我当他的太太了，对我守起贞节，克己禁欲。这个我受不了。晚安。”她伸出手来，他却不理。“我已经把她买下了，”他想，“何必还讲客气？我握过更好的手。”
+
+“除非法庭开得太晚。天大的事也休想叫我为你熬着不睡。”她打了个哈欠。“我这样真坏。亨利知道了会气疯的，”她低声说，脸上浮起一丝极淡的逗趣笑意。“可我闷得要死。跟一个男人同居三年是个错误。他几乎把我当他的太太了，对我守起贞节，克己禁欲。这个我受不了。晚安。”她伸出手来，他却不理。“我已经把她买下了，”他想，“何必还讲客气？我握过更好的手。”
 
 “晚安，”他说。
 
@@ -2943,7 +2959,7 @@ About an hour later a gang of men appeared with brooms and attempted the impossi
 
 此后好几个钟头，街上不见人影。一只瘦削的灰猫沿着街沟踮脚而行，一副庄重而落寞的神气；一条狗从岔路口小跑而来，任雨下着，尾巴照样翘得笔直。猫跳上一座房子的三级台阶，弓起背，毛乍起来，哈哈地喷着挑战的气；那狗则伏得低低的，短促而尖利地一阵阵吠，与其说当真动怒，不如说自娱自乐。「白鹿」的窗帘又一次卷起，还是那个年轻人朝外望，全神贯注地看这场余兴戏。他衣冠齐整，眼睛却熬得发直，像是彻夜没能合眼。猫忽然意识到自己成了两个雄性生灵的观赏对象，一跳上了栏杆，消失不见。狗和人都悻悻然望着她刚才立过的台阶，兴味索然。
 
-约莫一个钟头后，来了一伙拿扫帚的人，着手去干那件办不到的差事——把街道打扫干净，恭候法官大驾。爱德华·帕金爵士（Sir Edward Parkin）是个讲究到极点的人，上一次巡回审（the Assizes）时，市长已经领教过惹他不快的难堪后果。人们擦了又刷，落下的雨偏又把辛劳冲刷一空；这时圣安妮教堂（St. Anne’s）的钟敲了七点，大街便自动地活了过来。一辆送奶车辘辘驶过街道，窗帘噼啪卷起，烹食的香气横过街面，女佣们走出门来，把一桶桶水泼在台阶上。天色渐亮，人行道上渐渐聚起一小簇一小簇的人，他们背朝巡回法庭，引颈朝街那头张望。他们在等法官。
+约莫一个钟头后，来了一伙拿扫帚的人，着手去干那件办不到的差事——把街道打扫干净，恭候法官大驾。爱德华·帕金爵士（Sir Edward Parkin）是个讲究到极点的人，上一次巡回法庭（the Assizes）开庭时，市长已经领教过惹他不快的难堪后果。人们擦了又刷，落下的雨偏又把辛劳冲刷一空；这时圣安妮教堂（St. Anne’s）的钟敲了七点，大街便自动地活了过来。一辆送奶车辘辘驶过街道，窗帘噼啪卷起，烹食的香气横过街面，女佣们走出门来，把一桶桶水泼在台阶上。天色渐亮，人行道上渐渐聚起一小簇一小簇的人，他们背朝巡回法庭，引颈朝街那头张望。他们在等法官。
 
 ===Original===
 
@@ -3027,7 +3043,7 @@ The panel was then called over. There was a challenge by the Crown to the name o
 
 提审书记官（Clerk of the Arraigns）在审判席下起身，用腻烦透顶的声调告知被告席上的六个人：他们即将听到唱名、并将一一到庭的善良人们，将行于他们与国王之间，就他们各自生死一案受审；倘若他们想对这些人或其中任何人提出回避，必须在那人上前按圣经宣誓之时、宣誓之前提出，届时自当听取。说罢他又坐下，闭上眼睛，显然睡着了。帕金法官摩挲着双手，目光落在旁听席上——那里坐着好几位年轻女子。
 
-随后唱呼候选陪审员名单。控方对索斯奥弗（Southover）一位客栈老板的名字提出了回避，接着陪审员们宣誓完毕，法庭重又陷入它的惰性之中。之后，提审书记官从瞌睡里醒转，就控告诸被告的起诉状和验尸研讯（Coroner’s inquisition）向陪审团作了交代。帕金法官微微叹了口气——不得不把注意力从自己那双手上移开——命证人退庭。一名警官拽了拽安德鲁斯的衣袖，把他领进一间小屋，门上贴着一张大标签，字迹粗俗醒目：“仅限男性证人”。屋子正中摆着一张又大又亮的红桃花心木桌子，此刻堆满了帽子、外衣和手杖。沿四壁一圈窄木凳，挤得满满的人，全用带着敌意的好奇盯着他。没有一个人挪动身子凑近些，给他腾出个坐处。安德鲁斯走到屋子尽头，倚着窗，用眼角余光提防着屋里的同伴。屋子一侧整个让给了穿蓝色制服的缉私局（the revenue）的人。他们高声议论他的相貌，议论得他满脸涨得通红。
+随后唱呼候选陪审员名单。控方对索斯欧弗（Southover）一位客栈老板的名字提出了回避，接着陪审员们宣誓完毕，法庭重又陷入它的惰性之中。之后，提审书记官从瞌睡里醒转，就控告诸被告的起诉状和验尸研讯（Coroner’s inquisition）向陪审团作了交代。帕金法官微微叹了口气——不得不把注意力从自己那双手上移开——命证人退庭。一名警官拽了拽安德鲁斯的衣袖，把他领进一间小屋，门上贴着一张大标签，字迹粗俗醒目：“仅限男性证人”。屋子正中摆着一张又大又亮的红桃花心木桌子，此刻堆满了帽子、外衣和手杖。沿四壁一圈窄木凳，挤得满满的人，全用带着敌意的好奇盯着他。没有一个人挪动身子凑近些，给他腾出个坐处。安德鲁斯走到屋子尽头，倚着窗，用眼角余光提防着屋里的同伴。屋子一侧整个让给了穿蓝色制服的缉私局（the revenue）的人。他们高声议论他的相貌，议论得他满脸涨得通红。
 
 ===Original===
 
@@ -3133,9 +3149,9 @@ The Clerk of the Arraigns sat down and without a moment’s interval apparently 
 
 ===Chinese===
 
-“先生们，被告们被控的罪行是极其重大的罪行：一个人的死亡。”他是在把言词掷向一堵成见的墙。他心里非常清楚，在他们眼里，死的不是一个人，只死了一个缉私税吏——一个当今的税吏（publican，如福音书里人所不齿的税吏）罢了。要让他们相信那条人命有什么价值，是白费力气。他若想让陪审团定罪，唯一的法子就是不留给他们任何开脱的口子。
+“先生们，被告们被控的罪行是极其重大的罪行：一个人的死亡。”他是在把言词掷向一堵成见的墙。他心里非常清楚，在他们眼里，死的不是一个人，只死了一个缉私税吏——一个当今的税吏（publican）罢了。要让他们相信那条人命有什么价值，是白费力气。他若想让陪审团定罪，唯一的法子就是不留给他们任何开脱的口子。
 
-“被害人爱德华·雷克索尔（Edward Rexall）系东萨塞克斯（East Sussex）郡缉私官员，驻扎肖勒姆（Shoreham）。二月十日夜里，他的上司托马斯·希利亚德先生（Mr. Thomas Hilliard）依据某项情报，率雷克索尔及另外十人前往肖勒姆以东三英里海岸的一处地点。官员们随即藏身于该处沿岸的沙丘之后。当时是凌晨十二点一刻。一点刚过，海面上出现一盏红灯，显然悬在一艘小型双桅小帆船（lugger）的桅上。希利亚德先生随即点亮了一盏从驮马背上搜出的提灯。七分钟后，一条小船在沙滩上搁了浅。船上有十个人，我们希望能向你们证明，其中六人就是如今坐在被告席上的人。他们正要卸下若干酒桶，海滩的寂静和朋友们没有露面，显然引起了他们的疑心，他们便匆匆忙忙重新上船。希利亚德先生这时现身，喝令他们投降。走私者们于是四散奔逃，沿岸乱跑。然而希利亚德先生早已布好手下人的位置，得以把走私者重新驱赶到一处；倘若不是走私者率先开火，他们无疑能把这伙人一网打尽。随后一阵短暂的混乱中，三个走私者乘船逃脱。但有六人被擒，这时才发现爱德华·雷克索尔已被枪杀。从这场搏斗的开始到结束，缉私官员一枪未发；倘若诸位对这一点心存疑问，我准备举出证据，证明从雷克索尔体内取出的子弹是走私者们使用的那种型号，而不是配发给国王陛下属下官员的那种型号。控方无须证明被告席上哪一个人开了那致命的一枪。甚至无须证明那一枪出自这些被告之一、而非出自逃脱者之一。那一枪是一名走私者开的，无论此人此刻是站在被告席上，还是正在百里之外逃命；而参与抗拒国王陛下官员的这伙人中的每一个人，都同亲手开枪打死雷克索尔的人一样犯了谋杀罪。先生们，凶杀案发生在能够让我们传出目击证人的情况之下，这种情形是少有的。因此，本案对诸位来说是一桩异乎寻常简单易断的案子。我已经把主要事实向诸位陈述了，现在我的职责就是以确凿的证据把它们一一确立。凡我不相信会在证据中出现的情形，我一概未曾陈述。倘若诸位心中起疑——起的是真诚的疑，与诸位对被告的个人了解毫不相干的疑——那么你们凭良心有责任把疑点归于被告有利的一面；但倘若本案得到了清楚而令人信服的确立，那么你们同样受着在上帝面前所立誓言的约束，必须作出符合社会福祉与正义要求的裁决。”
+“被害人爱德华·雷克索尔（Edward Rexall）系东萨塞克斯（East Sussex）郡缉私官员，驻扎肖勒姆（Shoreham）。二月十日夜里，他的上司托马斯·希利亚德先生（Mr. Thomas Hilliard）依据某项情报，率雷克索尔及另外十人前往肖勒姆以东三英里海岸的一处地点。官员们随即藏身于该处沿岸的沙丘之后。当时是凌晨十二点一刻。一点刚过，海面上出现一盏红灯，显然悬在一艘小型双桅小帆船（lugger）的桅上。希利亚德先生随即点亮了一盏从驮马背上搜出的提灯。七分钟后，一条小船在沙滩上搁了浅。船上有十个人，我们希望能向你们证明，其中六人就是如今坐在被告席上的人。他们正要卸下若干酒桶，海滩的寂静和朋友们没有露面，显然引起了他们的疑心，他们便匆匆忙忙重新上船。希利亚德先生这时现身，喝令他们投降。走私者们于是四散奔逃，沿岸乱跑。然而希利亚德先生早已布好手下人的位置，得以把走私者重新驱赶到一处；倘若不是走私者率先开火，他们无疑能把这伙人一网打尽。随后一阵短暂的混乱中，三个走私者乘船逃脱。但有六人被擒，这时才发现爱德华·雷克索尔已被枪杀。从这场搏斗的开始到结束，缉私官员一枪未发；倘若诸位对这一点心存疑问，我准备举出证据，证明从雷克索尔体内取出的子弹是走私者们使用的那种型号，而不是配发给国王陛下属下官员的那种型号。控方无须证明被告席上哪一个人开了那致命的一枪。甚至无须证明那一枪出自这些被告之一、而非出自逃脱者之一。那一枪是一名走私者开的，无论此人此刻是站在被告席上，还是正在一百英里之外逃命；而参与抗拒国王陛下官员的这伙人中的每一个人，都同亲手开枪打死雷克索尔的人一样犯了谋杀罪。先生们，凶杀案发生在能够让我们传出目击证人的情况之下，这种情形是少有的。因此，本案对诸位来说是一桩异乎寻常简单易断的案子。我已经把主要事实向诸位陈述了，现在我的职责就是以确凿的证据把它们一一确立。凡我不相信会在证据中出现的情形，我一概未曾陈述。倘若诸位心中起疑——起的是真诚的疑，与诸位对被告的个人了解毫不相干的疑——那么你们凭良心有责任把疑点归于被告有利的一面；但倘若本案得到了清楚而令人信服的确立，那么你们同样受着在上帝面前所立誓言的约束，必须作出符合社会福祉与正义要求的裁决。”
 
 ===Original===
 
@@ -3531,7 +3547,7 @@ He allowed himself to be pushed forward into the witness box, murmured without n
 
 他听凭人家把他推挤进证人席，嘴里含含糊糊把那套熟悉的话念了一遍——“全部真相……此外绝无半句虚言”——心不在焉，眼睛仍旧不敢抬。他怕被告们脸上那股怒气和惊愕。每一张脸会是什么样子，他太清楚了：德鲁斯（Druce）会怎样捻着下嘴唇，黑克（Hake）会怎样扯着自己胡子上的某一撮。他们彼此会咬着耳朵说些什么，他也知道，就像亲耳听见一样。我跟他们同吃同住同睡了三年，难道不是吗，他想。他不敢朝旁听席看。那里会坐着年轻可爱、惹人渴望的女子，会带着轻蔑打量他——“告密的，叛徒，犹大。”贼窝里连一点义气都没有。而且他怕，怕得要死。万一他一抬眼，看见卡莱昂（Carlyon）就在那儿呢——那张猿人似的脸，他曾见它为一个理想容光焕发；那三年苦难里他几乎当作神明来敬奉的脸，如今盛满了憎恶。这并非不可想象。这正是卡莱昂顶喜欢的那种堂吉诃德式的、浪漫的、傻气的事——为了伙伴们，自愿把脖子伸进绞索。
 
-“你是弗朗西斯·安德鲁斯吗？”说话的是亨利·梅里曼爵士，可这个问题落在证人身上，像一纸控状，又像脸上又挨了一掌。他周身的血涌上来迎受它。伊丽莎白曾对他说：“去刘易斯，去巡回审，把证词说出来，你就表明了比他们更有勇气。”你到这儿来是贪图她的身子，内心的批评者低声说；他却做了一个满法庭的人都看得见的手势，弃绝了那个动机，那笔报酬。“不，”他嘴唇翕动，低声说，“是为了伊丽莎白。”她名字的声音给了他勇气。像一支号角，由一个苍白的、勇敢的灵魂在很远的地方吹响。他抬起了眼睛。
+“你是弗朗西斯·安德鲁斯吗？”说话的是亨利·梅里曼爵士，可这个问题落在证人身上，像一纸控状，又像脸上又挨了一掌。他周身的血涌上来迎受它。伊丽莎白曾对他说：“去刘易斯，去巡回法庭，把证词说出来，你就表明了比他们更有勇气。”你到这儿来是贪图她的身子，内心的批评者低声说；他却做了一个满法庭的人都看得见的手势，弃绝了那个动机，那笔报酬。“不，”他嘴唇翕动，低声说，“是为了伊丽莎白。”她名字的声音给了他勇气。像一支号角，由一个苍白的、勇敢的灵魂在很远的地方吹响。他抬起了眼睛。
 
 ===Original===
 
@@ -3565,7 +3581,7 @@ Mr. Farne smiled triumphantly along the table at Mr. Braddock and Mr. Braddock s
 
 ===Chinese===
 
-“在 *好机遇号*（the *Good Chance*）船上。”
+“在「好机遇号」（*Good Chance*）船上。”
 
 “你在船上干什么？”
 
@@ -3733,7 +3749,7 @@ He smiled a little maliciously at Sir Henry and began his cross-examination.
 
 他朝亨利爵士略带恶意地一笑，开始盘问。
 
-“你同 *好机遇号* 的船员们厮混了多久？”
+“你同「好机遇号」的船员们厮混了多久？”
 
 “三年。”
 
@@ -3809,7 +3825,7 @@ Andrews narrowed his eyes and answered not to counsel but to the men in the dock
 
 ===Chinese===
 
-“你在 *好机遇号* 上待了三年，另外可有什么缘由？”
+“你在「好机遇号」上待了三年，另外可有什么缘由？”
 
 “有。为了同卡莱昂的交情。”
 
@@ -4471,7 +4487,7 @@ There was no reply.
 
 “他若有意，大人，本可以延请律师。”
 
-“这实在叫人为难。案子已经拖得够久了。我不容再耽搁。这一季巡回审的案子本来就多。”
+“这实在叫人为难。案子已经拖得够久了。我不容再耽搁。这一季巡回法庭的案子本来就多。”
 
 ===Original===
 
@@ -4595,7 +4611,7 @@ There was a brief nodding of heads and the foreman intimated that they wished to
 
 “陪审团的先生们，时候不早了，但按英格兰的法律，案子不审结，我不能放你们回去。我不得不把你们留在一处，当然，会为你们安排妥当的住处。不过就我个人而言，我很愿意在散伙之前把案子审完。这般辛苦我惯于承受，也乐于承受。请陪审长（foreman）同众位弟兄商议，把大家的意愿收拢来。”
 
-几颗脑袋匆匆点了几点，陪审长表示他们愿意把案子审完。爱德华·帕金爵士朝椅背一靠，满满地吸了一大撮鼻烟，颇自得地把白手抚了抚，开始他的总结陈词。警官不耐烦地叹了口气，把耳朵从门上挪开。往年的巡回审上，帕金法官那份一丝不苟、锱铢必较所带来的酷烈无聊，他是领教过的。他只是偶尔把耳朵贴一贴门，探一探法官训示的进度。
+几颗脑袋匆匆点了几点，陪审长表示他们愿意把案子审完。爱德华·帕金爵士朝椅背一靠，满满地吸了一大撮鼻烟，颇自得地把白手抚了抚，开始他的总结陈词。警官不耐烦地叹了口气，把耳朵从门上挪开。往年的巡回法庭上，帕金法官那份一丝不苟、锱铢必较所带来的酷烈无聊，他是领教过的。他只是偶尔把耳朵贴一贴门，探一探法官训示的进度。
 
 ===Original===
 
@@ -4619,7 +4635,7 @@ The officer drooped like an undignified and top heavy flower. The candles in the
 
 “还剩下尸首一项，先生们；在这一项上，五名被告采取了一条出人意料的路线。他们指控同伙中有一人犯了这桩凶杀，作为同雷克索尔官员一连串口角的顶点。他们把控方证据的一部分拿来作了自家辩护之用。医学证据对雷克索尔的死因不容置疑，从他体内找到的子弹，同这些人持有的子弹同类。这名被告没有提出任何证据为自己辩护，但直到审判的后期，他都没有律师代理，他的神智状态如何，你们自可裁断。我要向你们指出：证明有罪，是控方的责任。被告的陈述不算证据，而控方也从未试图单独证明蒂姆斯一人有罪。就这一点而论，他同他的同伙必须一体裁断……”
 
-“过去的事与你们无干，证人安德鲁斯关于 *好机遇号* 船上犯罪生涯的证词，不得纳入考虑。你们不可就被告们的恶行劣迹审断他们，也不可就辩方若干证人所称道的善行美德审断他们——你们要审断的只是：他们是否犯了被控之罪。有人陈述说，他们是慈父，是好丈夫，是好儿子；但纵然他们是天使，只要关于罪行的证据清楚而可信，你们依职责也必须相应作出裁决……”
+“过去的事与你们无干，证人安德鲁斯关于「好机遇号」船上犯罪生涯的证词，不得纳入考虑。你们不可就被告们的恶行劣迹审断他们，也不可就辩方若干证人所称道的善行美德审断他们——你们要审断的只是：他们是否犯了被控之罪。有人陈述说，他们是慈父，是好丈夫，是好儿子；但纵然他们是天使，只要关于罪行的证据清楚而可信，你们依职责也必须相应作出裁决……”
 
 “曾有一名被告试图以威胁左右你们的裁决，此计甚为失当。我可以向你们保证，先生们：无论你们作出何种裁决，你们都将得到法律全力的保护……”
 
@@ -4693,7 +4709,7 @@ Escorted by way of a back door and a succession of dirty lanes Andrews reached t
 
 ===Chinese===
 
-“我已吩咐了捕快（runners），”亨利爵士说。“他们会送你回旅馆。另有两人驻在那里，随时陪你穿行全镇。我要是你，明早就搭头一班马车去伦敦。”法恩先生把安德鲁斯拨到一旁，两人走远了。
+“我已吩咐了警员（runners），”亨利爵士说。“他们会送你回旅馆。另有两人驻在那里，随时陪你穿行全镇。我要是你，明早就搭头一班马车去伦敦。”法恩先生把安德鲁斯拨到一旁，两人走远了。
 
 安德鲁斯转向那警官。“你瞧，”他说，“这就是他们的良心。我为他们尽了力，不是吗？我把命都押上了，可他们管吗？”
 
@@ -4725,11 +4741,12 @@ Andrews pressed himself still harder against the wall, and Cockney Harry sidled 
 “There are runners in this hotel,” Andrews also lowered his voice. “What do you want?”
 
 ===Chinese===
-就在这时，他听见有人小心翼翼地拧动门把手。星星、伊丽莎白、露西，他全忘了，只剩自身的安危。他一个大步跨到点着的那盏油灯跟前，把它捻灭。屋里还是太亮——至少他那颗咚咚狂跳的神经觉得如此——月光从窗口泼了进来。躲到门后已经来不及，安德鲁斯便把脊背贴上墙，咒骂自己手上没个家伙。他竟把刀丢在了小屋里，真是多愁善感的傻子。那两个本该看守他的捕快（runners）哪儿去了？他纳闷，八成在床上醉着。他着了魔似的盯着门把手看。那是白大理石的，月亮浪头的峰尖扫过它，泛着一层骗人的清晰光泽。把手又一次悄没声儿地转起来，转得叫人吃惊，随后像抛出的球一样向外飞去。外面的走廊里点着一盏油灯，灯光给伦敦佬哈里（Cockney Harry）的脑袋罩上了一圈嘲弄似的光环；他站在门口，脸朝前探着，左右摆动，活像一条蛇的头。
+
+就在这时，他听见有人小心翼翼地拧动门把手。星星、伊丽莎白、露西，他全忘了，只剩自身的安危。他一个大步跨到点着的那盏油灯跟前，把它捻灭。屋里还是太亮——至少他那颗咚咚狂跳的神经觉得如此——月光从窗口泼了进来。躲到门后已经来不及，安德鲁斯便把脊背贴上墙，咒骂自己手上没个家伙。他竟把刀丢在了小屋里，真是多愁善感的傻子。那两个本该看守他的警员（runners）哪儿去了？他纳闷，八成在床上醉着。他着了魔似的盯着门把手看。那是白大理石的，月亮浪头的峰尖扫过它，泛着一层骗人的清晰光泽。把手又一次悄没声儿地转起来，转得叫人吃惊，随后像抛出的球一样向外飞去。外面的走廊里点着一盏油灯，灯光给伦敦佬哈里（Cockney Harry）的脑袋罩上了一圈嘲弄似的光环；他站在门口，脸朝前探着，左右摆动，活像一条蛇的头。
 
 安德鲁斯把自己往墙上贴得更紧，伦敦佬哈里侧着身子溜进屋来。他似乎明白走廊的灯光让自己吃亏，随手把身后的门带上了。“安德鲁斯，”他低声唤。他的眼睛还没适应黑暗，那份寂静叫他心里发毛。他也把背贴上墙，正对着安德鲁斯站的地方，好像怕人偷袭。随后他看见了安德鲁斯。“原来你在这儿，”他说。安德鲁斯攥紧双拳，防备对方冷不丁扑上来，可那走私者看出了他的动作，就着月光一晃刀子，算是警告。“待在原地别动，”他低声说。
 
-“这家客栈里有捕快，”安德鲁斯也压低了嗓音。“你要干什么？”
+“这家客栈里有警员，”安德鲁斯也压低了嗓音。“你要干什么？”
 
 ===Original===
 “I’m not afeared of the runners now,” the man said. “But look ’ere,” he added plaintively, “why d’you want to quarrel? I’m ’ere to do you a service, strite I am.”
@@ -4741,7 +4758,8 @@ Andrews pressed himself still harder against the wall, and Cockney Harry sidled 
 “It wasn’t for love of that face of yours,” Andrews said. His fists remained clenched against any sudden attack.
 
 ===Chinese===
-“如今这帮捕快我可不怕了，”那人说。“可是你瞧，”他委屈巴巴地补了一句，“你干吗要跟我呛？我是来给你办事的，真格的。”
+
+“如今这帮警员我可不怕了，”那人说。“可是你瞧，”他委屈巴巴地补了一句，“你干吗要跟我呛？我是来给你办事的，真格的。”
 
 “给我办事？”安德鲁斯重复道。“你忘了我是谁了？”
 
@@ -4846,9 +4864,10 @@ He felt his flesh rising to her whisper.
 “Will you ever get a chance like this again?” she murmured with an air of unfeigned carelessness. “You know what you are missing, don’t you?”
 
 ===Chinese===
+
 “你在哪儿？”她说。“黑地里我看不见。过来。”
 
-“我只是来告诉……”他说着，迟疑了。他的心开了口——伊丽莎白面对卡莱昂、卡莱昂把杯盏举到她唇边的那个形象给了它勇气；可他的身体把他剩下的话拦腰截断，因为他的手上还留着她身体的触感。
+“我只是来告诉……”他说着，迟疑了。他的心开了口——伊丽莎白面对卡莱昂、将他的杯盏举到唇边的那个形象给了它勇气；可他的身体把他剩下的话拦腰截断，因为他的手上还留着她身体的触感。
 
 “告诉人家你又要走了？”她问。“傻子。”
 
@@ -5070,7 +5089,8 @@ Still walking swiftly in the direction of Hassocks he swore silently that he wou
 And yet how different it would have been if Carlyon had been his father. It did not seem odd to him so to think of the man who was seeking to kill him. Carlyon would have satisfied his mother’s heart, and he himself would have been born with will and backbone. He remembered his first meeting with Carlyon.
 
 ===Chinese===
-他站起身，带着几分舞台腔张开双臂，仿佛要把勇气招引到自己心口；可是来的只有一阵清早寒风的扫掠。他继续往前走。他为什么不能像露西说的那样，杀了良心求个心安？既然给了他这些向往——尽管被感伤泡软了、磨糊了——为什么却不给他实现它们的筋骨？他想，他是母亲的孩子。母亲的心曾被缥缈的浪漫渴望困住。他父亲若想要什么而别无他法可得，便有本事把自己扮成一种粗豪爽利的好人——伊丽莎白时代老派的一条「海狗」。他出身德雷克（Drake）的郡，说的是德雷克的乡音。大海甚至给了他几分德雷克的面相与气派：那肤色，那皱纹，那咄咄逼人的胡须，大嗓门，大笑声——没见过他阴沉模样的人，管这叫「自有一套服人的气派」。愤怒、自怜，还有几分爱的泪水，刺得安德鲁斯眼睛发酸。倘若我能替你向死人复仇，他想。难道就没有办法伤害死人么？可他知道，那颗愚蠢的感伤的心，并不会想要复仇。甚至有没有可能让死者欢喜呢，他纳闷着；一个念头应声而至——快得在他迷信的心里俨然是一个超自然的回答——「不要步你父亲的后尘去毁掉一个女人。」
+
+他站起身，带着几分舞台腔张开双臂，仿佛要把勇气招引到自己心口；可是来的只有一阵清早寒风的扫掠。他继续往前走。他为什么不能像露西说的那样，杀了良心求个心安？既然给了他这些向往——尽管被感伤泡软了、磨糊了——为什么却不给他实现它们的筋骨？他想，他是母亲的孩子。母亲的心曾被缥缈的浪漫渴望困住。他父亲若想要什么而别无他法可得，便有本事把自己扮成一种粗豪爽利的好人——伊丽莎白时代老派的一条“海狗”。他出身德雷克（Drake）的郡，说的是德雷克的乡音。大海甚至给了他几分德雷克的面相与气派：那肤色，那皱纹，那咄咄逼人的胡须，大嗓门，大笑声——没见过他阴沉模样的人，管这叫“自有一套服人的气派”。愤怒、自怜，还有几分爱的泪水，刺得安德鲁斯眼睛发酸。倘若我能替你向死人复仇，他想。难道就没有办法伤害死人么？可他知道，那颗愚蠢的感伤的心，并不会想要复仇。甚至有没有可能让死者欢喜呢，他纳闷着；一个念头应声而至——快得在他迷信的心里俨然是一个超自然的回答——“不要步你父亲的后尘去毁掉一个女人。”
 
 他仍旧朝哈索克斯（Hassocks）的方向疾走，心里默誓决不那样做。“我只是去警告她，”他说，“然后就走。”他觉得，只有不再见她，才能防止她被毁。
 
@@ -5153,7 +5173,8 @@ The stranger laughed. “Not in the least. I imagine that he’d be a particular
 “And now,” Carlyon asked, “what do you want to do?” He suddenly made a twisted embarrassed motion with his hands. “Your father left me everything.” He added quickly, turning a little away, “Of course you have only to ask. You can have anything but the ship.” His voice dropped on the last word to the same hushed note which he had used in speaking of the sunset. His voice was extraordinarily musical, even in the shortest, most careless sentence. It had a concentration, a clear purity suggesting depth and tautness, which utterly unlike in timbre, yet suggested the note of a violin. Andrews listened to it with a kind of hunger.
 
 ===Chinese===
-陌生人笑了。“一点儿也不会。我想他在岸上准是个顶讨人嫌的角色。不过他是个了不起的海员。让我自我介绍吧——我叫卡莱昂，是‘好机遇号’（*the Good Chance*）的船长兼船主，你父亲的船。”他伸出手来。安德鲁斯握了。那一握坚实、短促而干脆。
+
+陌生人笑了。“一点儿也不会。我想他在岸上准是个顶讨人嫌的角色。不过他是个了不起的海员。让我自我介绍吧——我叫卡莱昂，是「好机遇号」（*Good Chance*）的船长兼船主，你父亲的船。”他伸出手来。安德鲁斯握了。那一握坚实、短促而干脆。
 
 “他是怎么死的？”他问。
 
@@ -5340,8 +5361,9 @@ He shook his head. “I can’t. I could only compare your bodies, and I can’t
 “Not love,” he said.
 
 ===Chinese===
+
 “可我想知道。”
-他摇了摇头。“我没法比。我只比得了你们的身子，你的身子我可不能替你去看。”
+他摇了摇头。“我没法比。我只比得了你们的身子，可因为是你，我看不见你的身子。”
 “我总归跟别的女人一样吧？”她忧伤地问。
 “不，”他说，声音陡然高涨，满怀热忱。“跟任何女人都不一样。”
 “我明白了，”她的声音又冷了下来。“好吧，再讲讲你的那些背叛。你爱过这个女人，怎么就算背叛了我？我猜，你就是那种常常干这种事的男人。”
@@ -5454,8 +5476,9 @@ He looked up at her with angry resentment. Her eyes were glowing, but he noticed
 “There is no danger,” she said. “We go on.”
 
 ===Chinese===
+
 “你是说，他是这帮人的朋友？”安德鲁斯问。“他要是听见枪声，总该会打发人去肖勒姆（Shoreham）吧？”
-“你一直在海上过活，是不是？”伊丽莎白说。“你不了解这块边缘地带：离海岸不够近——近到有人巡逻；又不够远——远到同走私者断了往来。在这儿，我们就攥在『绅士』（the Gentlemen）们的手心里。”她出其不意地拍起手来。“说到底，这多好玩啊，”她说。
+“你一直在海上过活，是不是？”伊丽莎白说。“你不了解这块边缘地带：离海岸不够近——近到有人巡逻；又不够远——远到同走私者断了往来。在这儿，我们就攥在‘绅士’（the Gentlemen）们的手心里。”她出其不意地拍起手来。“说到底，这多好玩啊，”她说。
 “好玩，”他嚷道。“你不明白，这意味着有人要死吗？”
 “你太怕死了，”她说。
 “我怕的是灭绝，”安德鲁斯说，一只手搭在枪筒上，那让他觉得踏实。“我有的只有我自己。我怕失掉的就是这个。”
@@ -5738,11 +5761,12 @@ Andrews took a step forward. “Carlyon,” he whispered, his voice dry with anx
 Elizabeth’s voice, the triumph gone, recalled his thoughts. “I’m sorry,” she said. He looked up and seeing her standing there so soon robbed of the exhilaration of her news a pity and tenderness quite alien to desire filled him. He wanted to touch her, but only as one would touch a child who was sad at some pleasure taken away. What after all was his friendship for Carlyon compared with this? Love Carlyon who dared to threaten this﻿—child? Hate him rather.
 
 ===Chinese===
+
 “可我不明白。他们不是放出来了吗？怎么又逃起来了？”
 “啊，妙就妙在这里。有了新的证据。谋杀的案子不能再审他们第二次，走私可是另一回事。”伊丽莎白想必也是害怕过来的，她带着如释重负的兴奋，话语一层压着一层。“他们找到了他们的船。”
 安德鲁斯向前跨了一步。“卡莱昂，”他低声说，嗓音干得发焦——那是一种疯狂的、不讲道理的、为卡莱昂安危攥着的焦灼。
 “他们很快就会逮住他。”她那份轻轻松松、漫不经心的笃定，刺得他难受。
-“*好机遇号*（the *Good Chance*），”他轻声说。“他爱那条船。如今我把船从他手里夺走了。”他沉默了片刻，描摹着卡莱昂，想象他听到这消息会是什么样子。不会流泪，也不会放声哀恸。这一点他知道。他看得见那有点儿过分突出的下巴猛地向上一扬，那又低又朝后削的额头困惑地拧起，脑子却在搜寻补救这场惨重损失的法子。接着，他知道，会来的是怒火，是复仇的念头——卡莱昂会管它叫惩罚。
+“「好机遇号」（*Good Chance*），”他轻声说。“他爱那条船。如今我把船从他手里夺走了。”他沉默了片刻，描摹着卡莱昂，想象他听到这消息会是什么样子。不会流泪，也不会放声哀恸。这一点他知道。他看得见那有点儿过分突出的下巴猛地向上一扬，那又低又朝后削的额头困惑地拧起，脑子却在搜寻补救这场惨重损失的法子。接着，他知道，会来的是怒火，是复仇的念头——卡莱昂会管它叫惩罚。
 伊丽莎白的声音把他的思绪唤了回来，那股胜利的劲儿已经没了。“对不起，”她说。他抬起头来，见她站在那里，消息带来的欢欣去得这样快，一股与欲望全然无关的怜惜与温柔涌遍他全身。他想碰碰她，可只是像人们碰一个被夺走了什么乐子的、伤心的小孩那样。说到底，他对卡莱昂的友谊，同这个比起来算得了什么？爱卡莱昂吗——他竟敢威胁这样一个孩子？恨他才是。
 
 ===Original===
@@ -5937,21 +5961,23 @@ Leave her alone. Why, that, naturally, was the logical conclusion; it was only t
 He heard a movement as though the farmer were about to shut the window and played his last card. “There’s a reward out for these men,” he said and added quickly, “They are on the run. They’ve lost their ship.”
 
 ===Chinese===
+
 安德鲁斯沉不住气动了怒，实在失策。“你个该死的撒谎精，”他喊道。
 
 上面的人动了动，带着一股睡意未消的躁火。“喂，”他嚷道，“快滚开。搅人家吃晚饭。你怎么不自个儿去帮她？”
 
-这一问正扎在安德鲁斯不安的良心上。是啊，为什么呢？这回声里带着绝望的悲恸。她信过我，他想，可随即记起她最后的样子——她催着他匆匆奔下通往水井的小路——他又疑惑起来。他又听见那一声隐约回响的‘快了’，是哀恳，不错，却并不相信。她急着把我打发走，急得要命，他想。直到此刻，恐惧一直没给他留出思索的余地。蜡烛没熄、门还大敞，他曾为此恼火她的不小心。这会儿他才头一回对那不小心起了疑。他猛地害怕起自己的思路正引向的那个结论，赶紧打断了它。“您自己不肯出力，”他哀求道，“那至少借我一匹马。我骑进镇里，把缉私官员叫来。”
+这一问正扎在安德鲁斯不安的良心上。是啊，为什么呢？这回声里带着绝望的悲恸。她信过我，他想，可随即记起她最后的样子——她催着他匆匆奔下通往水井的小路——他又疑惑起来。他又听见那一声隐约回响的“很快”，是哀恳，不错，却并不相信。她急着把我打发走，急得要命，他想。直到此刻，恐惧一直没给他留出思索的余地。蜡烛没熄、门还大敞，他曾为此恼火她的不小心。这会儿他才头一回对那不小心起了疑。他猛地害怕起自己的思路正引向的那个结论，赶紧打断了它。“您自己不肯出力，”他哀求道，“那至少借我一匹马。我骑进镇里，把缉私官员叫来。”
 
 “哼，那可真是顺理成章，是不是？”懒洋洋的声音讥诮他。“马借出去，我几时能再见着，呃？你怎么不自个儿去帮她？”
 
 “我不过一个人，手里又没家伙。”
 
-“那凭什么要我为了那臭婊子吃枪子儿？”那人顶了回来，满腹委屈。“别去管她。他们不会伤她。一伙和气人——『绅士』嘛。”
+“那凭什么要我为了那臭婊子吃枪子儿？”那人顶了回来，满腹委屈。“别去管她。他们不会伤她。一伙和气人——‘绅士’嘛。”
 
-别去管她。可不是，这自然是最合乎逻辑的结论；只是这盲目、躁动、永不餍足的爱，才逼得他走上一条更大胆的路。别去管她——灵光一闪之间，他明白了：这正是她有意留给他去做的事。她看见了乔走来，便把他打发走了。她那份不耐烦、那声低语‘快了’里的不信，缘由都在这里。他记起她对他说过的话：“我本没有权利让你去冒险。”一个念头像鞭子的皮条一样抽上他的脸——她把赌注押在了我的怯懦上。而她押对了，对了，对了。她的牺牲交在他手里，稳稳当当。可同时，想起那声‘快了’，他又明白她毕竟盼过他回来，哪怕盼得多么微弱；但她盼的是他自己甘愿回来，以情人的身份，自愿去担那份危险。他攥紧双手，朝上面的人说：“我现在就回去。”话出了口，他的身子还在为自己这句话惊惶退缩。
+别去管她。可不是，这自然是最合乎逻辑的结论；只是这盲目、躁动、永不餍足的爱，才逼得他走上一条更大胆的路。别去管她——灵光一闪之间，他明白了：这正是她有意留给他去做的事。她看见了乔走来，便把他打发走了。她那份不耐烦、那声低语“很快”里的不信，缘由都在这里。他记起她对他说过的话：“我本没有权利让你去冒险。”一个念头像鞭子的皮条一样抽上他的脸——她把赌注押在了我的怯懦上。而她押对了，对了，对了。她的牺牲交在他手里，稳稳当当。可同时，想起那声“很快”，他又明白她毕竟盼过他回来，哪怕盼得多么微弱；但她盼的是他自己甘愿回来，以情人的身份，自愿去担那份危险。他攥紧双手，朝上面的人说：“我现在就回去。”话出了口，他的身子还在为自己这句话惊惶退缩。
 
 他听见一阵响动，像是农夫就要关窗，便打出了他最后一张牌。“这伙人身上悬着赏格呢，”他说，随即又赶忙补上一句：“他们正通缉在逃。船已经丢了。”
+
 ===Original===
 The voice, less sluggish now, said, “Money’s not worth a skin.”
 
@@ -6152,11 +6178,12 @@ Dropping his hands but with eyes lowered so that he should not see her face he k
 His own knife. He had left it to guard her and with it she had taken her life. What depth of terror and disillusionment must have led her to that sacrifice. He thought of her frightened, despairing, afraid of betraying him. She had whispered “soon” in unbelief, but she must have hoped, until it was too late for hope and she knew that he would not return.
 
 ===Chinese===
+
 他同爱人的尸身单独在一起了，却不敢把手从脸上放下来。倘若他们再多相处一些时日，他或许会渐渐相信不朽，相信复活；可如今心与脑一齐否认了这种可能。春、夏、冬可以在绵绵的世纪里来了又去，但他们各人的身体却再不会相遇。他才刚刚开始听见她的声音，才刚刚触到她的身体，而从今往后，听也听不成了，触也触不成了。他此刻才知道一秒钟可以爬得多么慢；而想到空茫岁月的流逝，他已经承受不住。
 
 他放下手，垂着眼，免得看见她的脸，跪在伊丽莎白的椅边。“你知道吗，”他低声问，“杀死你的人，是我。”因为他身上可还有哪一点不是父亲的呢？父亲就是他的肉欲，他的怯懦也出自父亲的手笔。他会查明白的。他有了一个计划，却不敢把它想得太细，唯恐父亲惧怕败亡，作最后一搏，重新占了上风。
 
-他自己那把刀。他留下它保护她，她却用它结果了自己的性命。她必是坠入了何等深的恐怖、何等深的幻灭，才会走到那一步，作出那样的牺牲。他想见她惊惶的样子，绝望，又怕连累了他。她低声说过那声‘快了’，声音里并没有信；但她必定还是盼过他的，直到盼也来不及了，直到她明白他不会回来了。
+他自己那把刀。他留下它保护她，她却用它结果了自己的性命。她必是坠入了何等深的恐怖、何等深的幻灭，才会走到那一步，作出那样的牺牲。他想见她惊惶的样子，绝望，又怕连累了他。她低声说过那声“很快”，声音里并没有信；但她必定还是盼过他的，直到盼也来不及了，直到她明白他不会回来了。
 
 ===Original===
 He lifted her hand and put it on his mouth. “Why were you so wise?” he whispered. “My love, my love, if you had waited Carlyon would have come.” Spring, summer, autumn, winter. “Did you think I loved you so little that I could go on forever and ever without you?” He began to weep not freely but with dry, lacerating, interrupted sobs which left him breathless and exhausted. His brain felt wearied out and yet he could not rest. Sights and sounds, disconnected, many of them meaningless, trod on each other’s heels, trampled across his brain till it felt aching and bleeding. A sprig of blackberries in a muddy lane, a shrill voice talking, talking in a crowded bar, a man with scrubby beard, a wheel that turned endlessly with gathering speed, a shock of stars that plunged across a great dark gap of space, voices raised in shouts, the whistle of wind in spars, the sound of water, a red face plunged at him shrieking questions, and then silence, a white face lit by candles, and darkness and an aching heart.
@@ -6228,10 +6255,11 @@ Andrews did not look back upon the cottage. Regret had gone, even remembrance of
 It was the men around him who seemed overweighted with a kind of despair for the dead. They walked heavily and nervously, forgetting the prisoner in their horror of his act. They did not know how close they were treading to another deed. Aware of his safe presence in their midst they kept their eyes away from him in a kind of shame that any man could be so callous. To Andrews’s sense now there were two stars or it might be two yellow candles in the night around him. One was the sole companion of the moon, the other glimmered more brightly still in the belt of the old officer in front of him and bore his own name. Slowly his hand stole out unnoticed on an errand of supreme importance, for between the two candles there was a white set face that regarded him without pity and without disapproval, with wisdom and with sanity.
 
 ===Chinese===
+
 “我跟你们安静地走，”安德鲁斯说。“不是我派人去请你们来的吗？”他们困惑、狐疑、全然不能理解地望着他，却没有一个人来捆他的手。
 
-“再没有什么可停留的了，”安德鲁斯说罢，向门口走去。他们跟在他身后，倒像他才是他们的头儿，到了门外又一言不发地在他四周围拢起来。夜已经很黑，但月亮像陆地环抱的湖上的一条船，正航行在云间一道深蓝的隙缝里，把淡淡的光洒在他们皱巴巴的威仪上。一颗星与她作伴。
+“再没有什么可停留的了，”安德鲁斯说罢，向门口走去。他们跟在他身后，倒像他才是他们的头儿，到了门外又一言不发地在他四周围拢起来。夜已经很黑，但月亮像陆地环抱的湖上的一条船，正航行在云间一道深蓝的隙缝里，把淡淡的光洒在云朵褶皱般的华彩上。一颗星与她作伴。
 
 安德鲁斯没有回头看那座小屋。悔恨已经去了，连抛在那里的那具不具风姿的身体，也不再记起。连他自己都吃惊的是，他感到幸福而安宁，因为父亲已经被杀死了，而仍有一个自我存留了下来——一个不知肉欲、不知渎神、也不知怯懦的自我，只知道安宁，和对那正在他四周愈来愈深的黑暗的好奇。你向来是对的，他说，怀着盼望——还不是信仰——盼着这夜里有什么会听见他：第四次终于带来了安宁。父亲的魂灵原是个执拗的鬼，但如今终于给镇住了，他不必再被撕裂成两半，一边是那魂灵，一边是那个惯于出声的、冷峻而不肯休歇的批评者。我就是那批评者，他说，带着一种发现的快意与振奋。
 
-倒是他四周的这些人，像被一种为死者而生的绝望压得抬不起头。他们脚步沉重而神经紧张，被这桩行径的恐怖攫住，把囚犯都忘了。他们不知道，自己离另一桩行径已何等切近。他们觉察到他安安稳稳就在自己中间，都把眼睛从他身上挪开，怀着一种羞耻：世上竟有人能这样冷酷。此刻在安德鲁斯的感觉里，围绕他的夜色中有两颗星，或者毋宁说两支黄蜡烛。一颗是月亮唯一的侣伴，另一支在他前面那老军官的腰带扣上闪烁得更亮，上面刻着他自己的名字。他的手慢慢地、不为人察觉地伸了出去，去办一桩至高无上的差事，因为在那两支烛光之间，有一张苍白而凝定的脸，正望着他，没有怜悯，也没有非难，有的是智慧，与清明。
+倒是他四周的这些人，像被一种为死者而生的绝望压得抬不起头。他们脚步沉重而神经紧张，被这桩行径的恐怖攫住，把囚犯都忘了。他们不知道，自己离另一桩行径已何等切近。他们觉察到他安安稳稳就在自己中间，都把眼睛从他身上挪开，怀着一种羞耻：世上竟有人能这样冷酷。此刻在安德鲁斯的感觉里，围绕他的夜色中有两颗星，或者毋宁说两支黄蜡烛。一颗是月亮唯一的侣伴，另一支在他前面那位年长的缉私官员的腰带间闪烁得更亮，上面刻着他自己的名字。他的手慢慢地、不为人察觉地伸了出去，去办一桩至高无上的差事，因为在那两支烛光之间，有一张苍白而凝定的脸，正望着他，没有怜悯，也没有非难，有的是智慧，与清明。

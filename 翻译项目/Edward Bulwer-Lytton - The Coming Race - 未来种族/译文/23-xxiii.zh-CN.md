@@ -136,7 +136,8 @@ We then went through vast storehouses filled with grains and fruits. I may here 
 After this conversation I sought to return to the subject which continued to weigh on my heart﻿—viz., the chances of escape from Zee. But my host politely declined to renew that topic, and summoned our air-boat. On our way back we were met by Zee, who, having found us gone, on her return from the College of Sages, had unfurled her wings and flown in search of us.
 
 ===Chinese===
-“不；那样的话，我们便把他看作一个心智失常的不幸之人，由国家出资安置在一座公共建筑里，凡能减轻其苦痛的舒适与奢华，无不丰厚地施于其身。可是一个安不愿被人当作失了心神，因此这类事例如此罕见，以至于我所说的那座公共建筑如今已是一座人去楼倾的废墟，它最后的居客，还是我记得幼年时见过的一个安。他似乎并不自觉丧失了理性，还写格劳布（glaubs）（即诗）。我说到所需之时，指的是那样一些欲求——一个欲望大于财力的安，有时会怀有它们——要名贵的鸣禽啦，要更大的宅子啦，要乡间的园圃啦；而满足这类欲求的明白法子，便是向他买些他出售的东西。因此，像我这样极富的安-纳，便不得不买下许许多多用不着的东西，在原可拣小处安身之际，去过铺张的大排场。譬如，我城中那座宅子之大，便是内子乃至我自己的一个大烦恼；可我不得不让它大得这般累赘，因为作为本社群最富的安，我受命接待其他社群来访的客人——他们每年两度成群结队而来，其时有定期的游乐盛会，散居在弗里尔-雅人诸邦的亲眷们，也在这时欣然团聚一场。这般规模的款待不合我的口味，因此倘若我少富一些，本会更快乐些。但在我们称之为人生的这段短暂时光里，人人都得承受分派给自己的命分。毕竟，多一百年或少一百年，比起我们此后要经历的悠悠万世，又算得了什么？所幸我有一个儿子喜欢巨富。那是通例中罕见的例外，我承认连我自己也不能理解。”
+
+“不；那样的话，我们便把他看作一个心智失常的不幸之人，由国家出资安置在一座公共建筑里，凡能减轻其苦痛的舒适与奢华，无不丰厚地施于其身。可是一个安不愿被人当作失了心神，因此这类事例如此罕见，以至于我所说的那座公共建筑如今已是一座人去楼倾的废墟，它最后的居客，还是我记得幼年时见过的一个安。他似乎并不自觉丧失了理性，还写格劳布斯（glaubs）（即诗）。我说到所需之时，指的是那样一些欲求——一个欲望大于财力的安，有时会怀有它们——要名贵的鸣禽啦，要更大的宅子啦，要乡间的园圃啦；而满足这类欲求的明白法子，便是向他买些他出售的东西。因此，像我这样极富的安-纳，便不得不买下许许多多用不着的东西，在原可拣小处安身之际，去过铺张的大排场。譬如，我城中那座宅子之大，便是内子乃至我自己的一个大烦恼；可我不得不让它大得这般累赘，因为作为本社群最富的安，我受命接待其他社群来访的客人——他们每年两度成群结队而来，其时有定期的游乐盛会，散居在弗里尔-雅人诸邦的亲眷们，也在这时欣然团聚一场。这般规模的款待不合我的口味，因此倘若我少富一些，本会更快乐些。但在我们称之为人生的这段短暂时光里，人人都得承受分派给自己的命分。毕竟，多一百年或少一百年，比起我们此后要经历的悠悠万世，又算得了什么？所幸我有一个儿子喜欢巨富。那是通例中罕见的例外，我承认连我自己也不能理解。”
 
 这番谈话之后，我试图回到那件仍压在我心头的话题上——也就是脱身于琪的希望。但主人客气地谢绝重提此事，唤来了我们的飞舟。归途中，琪迎面而来——她从贤哲学院回来，发现我们已走，便展开双翼，飞出来寻我们。
 
@@ -166,9 +167,10 @@ He answered mildly, “Zee, the *Tish* was in no danger and it is my belief that
 Never did man feel in so false a position as I did. These words were spoken loud in the hearing of Zee’s father﻿—in the hearing of the child who steered. I blushed with shame for them, and for her, and could not help replying angrily: “Zee, either you mock me, which, as your father’s guest, misbecomes you, or the words you utter are improper for a maiden *Gy* to address even to an *An* of her own race, if he has not wooed her with the consent of her parents. How much more improper to address them to a *Tish*, who has never presumed to solicit your affections, and who can never regard you with other sentiments than those of reverence and awe!”
 
 ===Chinese===
+
 “我宁愿由我来承当照料他的责任。哦，我心上的人，正是想着你的危险，我才初次觉出我有多么爱你！”
 
-从来没有人像我这样处境尴尬。这些话是朗声说出的，琪的父亲听得见——掌舵的孩子也听得见。我为这些话、也为她羞红了脸，忍不住愤然答道：“琪，你若非在戏弄我——这于你父亲的客人有失体统——便是说了少女姬不该出口的话，即便对本族的一个安，若非经她父母允准而向他求爱在先，这些话也不该出口。何况是对一个蒂什说的——他从未敢妄想乞求你的情爱，而且他对你，除了敬仰与畏服之外，永远不可能怀有别的情愫！”
+从来没有人像我这样处境尴尬。这些话是朗声说出的，琪的父亲听得见——掌舵的孩子也听得见。我为这些话、也为她羞红了脸，忍不住愤然答道：“琪，你若非在戏弄我——这于你父亲的客人有失体统——便是说了少女姬不该出口的话，即便对本族的一个安，若非他经她父母允准而向她求爱在先，这些话也不该出口。何况是对一个蒂什说的——他从未敢妄想乞求你的情爱，而且他对你，除了敬仰与畏服之外，永远不可能怀有别的情愫！”
 
 ===Original===
 Aph-Lin made me a covert sing of approbation, but said nothing.

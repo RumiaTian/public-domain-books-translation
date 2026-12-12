@@ -40,11 +40,12 @@ The messenger gave the code number of the Galaxy and the coordinates of the worl
 “Ah, yes,” said Naron. “I know the world.” And in flowing script, he noted it in the first book and transferred its name into the second—using, as was customary, the name by which the planet was known to the largest fraction of its populace. He wrote: Earth.
 
 ===Chinese===
+
 「好极了。好极了。如今它们涌现得越来越快了。几乎没有什么年头不冒出一个新的。这一回又是谁？」
 
-信使报出了那个星系的编号，以及其中那颗世界的坐标。
+信使报出了那个星系的编号，以及其中那个世界的坐标。
 
-「啊，不错，」纳伦说，「我知道那颗世界。」他用工整流畅的笔迹把它记入头一本册子，又把它的名字誊抄到第二本里——按照惯例，用的是这颗星球上绝大多数居民对它的称呼。他写下的是：地球。
+「啊，不错，」纳伦说，「我知道那个世界。」他用工整流畅的笔迹把它记入头一本册子，又把它的名字誊抄到第二本里——按照惯例，用的是这颗星球上绝大多数居民对它的称呼。他写下的是：地球。
 
 ===Original===
 He said, “These new creatures have set a record. No other group has passed from intelligence to maturity so quickly. No mistake, I hope.”

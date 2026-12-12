@@ -10,11 +10,12 @@ The voice was a treble voice. This surprised O’Hara. It looked very much as if
 Before the threat could be put into execution, O’Hara, who had been fumbling all this while in his pocket for a match, found one loose, and struck a light. The features of the owner of the arm﻿—he was still holding it﻿—were lit up for a moment.
 
 ===Chinese===
+
 「嗷！」被擒者嗓音绝不含糊地叫道，「撒手，你这蠢驴，弄疼我了。」
 
-那是一副童声高音。这让奥哈拉（O’Hara）吃了一惊。看样子他八成是捉错了鸟儿。从手里攥着的那条胳膊的尺寸判断，他的俘虏年纪尚幼。
+那是一副童声高音。这让奥哈拉（O』Hara）吃了一惊。看样子他八成是捉错了鸟儿。从手里攥着的那条胳膊的尺寸判断，他的俘虏年纪尚幼。
 
-「撒手啊，哈维（Harvey），你这个呆子。我要踢人了。」
+「撒手啊，哈维，你这个呆子。我要踢人了。」
 
 威胁还没来得及付诸实行，奥哈拉——他这一路一直在口袋里摸索火柴——摸到了一根散装的，划亮了火。那条胳膊的主人的五官——他还攥着那条胳膊呢——被照亮了一瞬。
 
@@ -36,7 +37,8 @@ Renford, however, continued to pursue the topic of his arm, and the effect that 
 At this point a soft yellow light lit up the more immediate neighbourhood. Harvey had brought a bicycle lamp into action.
 
 ===Chinese===
-「咦，这不是小伦福德（Renford）吗！」他叫道，「你们到这儿底下干什么来了？」
+
+「咦，这不是小伦福德吗！」他叫道，「你们到这儿底下干什么来了？」
 
 伦福德却继续揪住他胳膊这个话题不放，细究那位爱尔兰人老虎钳般的手劲在上面造成的效果。
 
@@ -138,13 +140,14 @@ At this point a soft yellow light lit up the more immediate neighbourhood. Harve
 “Cats-s-s﻿—s!!” said O’Hara. He had a sort of idea that that was the right thing to say to any animal that could chase and bite.
 
 ===Chinese===
+
 「你们在这儿底下见过人吗？」奥哈拉问。
 
 「见过一回，」伦福德说，「有半打家伙下来过一回，赶上我们正喂雪貂。我们等他们进得深了，就悄悄溜了出去。他们没瞧见我们。」
 
 「看清他们是谁了吗？」
 
-「没有。太黑了。它们在这儿呢。这破地方够古怪的吧？当心椅子磕了胫骨。开灯，哈维。瞧，它们是不是*宝贝蛋*？还特别温驯。它们跟我们熟得很。也知道要开饭了。喂，奈杰尔爵士（Sir Nigel）！这位就是奈杰尔爵士。《白衣伙伴》（‘White Company’）里出来的，你知道的。别让它咬了手指头。这另一只是夏洛克·福尔摩斯（Sherlock Holmes）。」
+「没有。太黑了。它们在这儿呢。这破地方够古怪的吧？当心椅子磕了胫骨。开灯，哈维。瞧，它们是不是*宝贝蛋*？还特别温驯。它们跟我们熟得很。也知道要开饭了。喂，奈杰尔爵士（Sir Nigel）！这位就是奈杰尔爵士。《白衣伙伴》（*The White Company*）里出来的，你知道的。别让它咬了手指头。这另一只是夏洛克·福尔摩斯（Sherlock Holmes）。」
 
 「猫咪——咪！！」奥哈拉说。他模模糊糊地觉得，对任何能追能咬的动物，说这句准没错。
 
@@ -186,9 +189,10 @@ Harvey went more deeply into the question.
 “Not all night?” asked Harvey. He had a great respect for O’Hara, whose reputation in the school for out-of-the-way doings was considerable. In the bright lexicon of O’Hara he believed there to be no such word as “impossible.”
 
 ===Chinese===
+
 「你凭什么认为他们在这底下碰头？」他问。
 
-「俺昨儿晚上看见几个家伙从这儿溜出去。你们也说在这儿见过他们。他们要不是联盟（the League）开会，跑这底下来能有什么图头。俺想不出一个小子还能在这儿干什么别的。」
+「俺昨儿晚上看见几个家伙从这儿溜出去。你们也说在这儿见过他们。他们要不是联盟开会，跑这底下来能有什么图头。俺想不出一个小子还能在这儿干什么别的。」
 
 「兴许是养雪貂呢。」伦福德试探着说。
 
@@ -236,9 +240,10 @@ O’Hara waited where he was till six struck from the clock-tower, followed by t
 It was a pity, as it happened, that O’Hara left the vault when he did. Five minutes after he had gone, six shadowy forms made their way silently and in single file through the doorway of the vault, which they closed carefully behind them. The fact that it was after lockup was of small consequence. A good deal of latitude in that way was allowed at Wrykyn. It was the custom to go out, after the bell had sounded, to visit the gymnasium. In the winter and Easter terms, the gymnasium became a sort of social club. People went there with a very small intention of doing gymnastics. They went to lounge about, talking to cronies, in front of the two huge stoves which warmed the place. Occasionally, as a concession to the look of the thing, they would do an easy exercise or two on the horse or parallels, but, for the most part, they preferred the role of spectator. There was plenty to see. In one corner O’Hara and Moriarty would be sparring their nightly six rounds (in two batches of three rounds each). In another, Drummond, who was going up to Aldershot as a featherweight, would be putting in a little practice with the instructor. On the apparatus, the members of the gymnastic six, including the two experts who were to carry the school colours to Aldershot in the spring, would be performing their usual marvels. It was worth dropping into the gymnasium of an evening. In no other place in the school were so many sights to be seen.
 
 ===Chinese===
-奥哈拉在原地守到钟楼敲响六点，接着锁门的钟声响起。然后他小心翼翼地穿过椅子的丛林，小腿时不时磕在椅腿外翻处，推开那扇门，走进露天里。比起地窖供应的那款空气，外头的新鲜空气闻来分外清爽宜人。随后他跑往体育馆去会莫里亚蒂（Moriarty），心下对自己迄今侦探努力的一无所获颇感丧气。到目前为止单说辛苦，他拿得出手的成果只有衣裳上一层厚灰和一条脏领子，但他斗志满满。持久战他打得起。
 
-可惜的是，奥哈拉偏偏挑那个时候离开了地窖。他走后五分钟，六条黑影排成一路纵队，悄无声息地穿过地窖的门洞，又小心地随手把门关上。此时已过锁门时刻，这一点无关紧要。在里金（Wrykyn），这方面得到的宽纵着实不小。钟声敲过之后再出门去体育馆，是这里的惯例。冬天学期和复活节学期，体育馆便俨然成了一个社交俱乐部。人们去那儿，练体操的心思极小。他们是去闲逛的，在给这地方供暖的两只大炉子跟前跟好友闲聊。偶尔，为了照顾一下场面，他们也会在木马或双杠上做一两个轻松的动作，但多数时候，他们更乐意当看客。可看的东西有的是。一角，是奥哈拉和莫里亚蒂每晚照例的六回合对练（分两场，每场三回合）。另一角，是以羽量级身份即将赴奥尔德肖特（Aldershot）的德拉蒙德（Drummond），正跟教练加练一阵。器械上，体操六人队的队员们——包括来年春天要为学校把校队荣誉扛到奥尔德肖特去的那两位高手——正照常施展他们的绝活。傍晚时分到体育馆串个门，值。全校再没有哪个地方，能看到这么多名堂。
+奥哈拉在原地守到钟楼敲响六点，接着锁门的钟声响起。然后他小心翼翼地穿过椅子的丛林，小腿时不时磕在椅腿外翻处，推开那扇门，走进露天里。比起地窖供应的那款空气，外头的新鲜空气闻来分外清爽宜人。随后他跑往体育馆去会莫里亚蒂，心下对自己迄今侦探努力的一无所获颇感丧气。到目前为止单说辛苦，他拿得出手的成果只有衣裳上一层厚灰和一条脏领子，但他斗志满满。持久战他打得起。
+
+可惜的是，奥哈拉偏偏挑那个时候离开了地窖。他走后五分钟，六条黑影排成一路纵队，悄无声息地穿过地窖的门洞，又小心地随手把门关上。此时已过锁门时刻，这一点无关紧要。在里金，这方面得到的宽纵着实不小。钟声敲过之后再出门去体育馆，是这里的惯例。冬天学期和复活节学期，体育馆便俨然成了一个社交俱乐部。人们去那儿，练体操的心思极小。他们是去闲逛的，在给这地方供暖的两只大炉子跟前跟好友闲聊。偶尔，为了照顾一下场面，他们也会在木马或双杠上做一两个轻松的动作，但多数时候，他们更乐意当看客。可看的东西有的是。一角，是奥哈拉和莫里亚蒂每晚照例的六回合对练（分两场，每场三回合）。另一角，是以羽量级身份即将赴奥尔德肖特的德拉蒙德，正跟教练加练一阵。器械上，体操六人队的队员们——包括来年春天要为学校把校队荣誉扛到奥尔德肖特去的那两位高手——正照常施展他们的绝活。傍晚时分到体育馆串个门，值。全校再没有哪个地方，能看到这么多名堂。
 
 ===Original===
 When you were surfeited with sightseeing, you went off to your house. And this was where the peculiar beauty of the gymnasium system came in. You went up to any master who happened to be there﻿—there was always one at least﻿—and observed in suave accents, “Please, sir, can I have a paper?” Whereupon, he, taking a scrap of paper, would write upon it, “J. O. Jones (or A. B. Smith or C. D. Robinson) left gymnasium at such-and-such a time.” And, by presenting this to the menial who opened the door to you at your house, you went in rejoicing, and all was peace.

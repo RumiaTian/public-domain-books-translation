@@ -8,7 +8,8 @@ The manuscript is in pencil in a stout little note book (twopence), and there it
 The lady she had grown into, the “owner of the copyright” already referred to, gives me a few particulars of this child she used to be, and is evidently a little scared by her. We should probably all be a little scared (though proud) if that portrait was dumped down in front of us as ours, and we were asked to explain why we once thought so much of ourselves as that.
 
 ===Chinese===
-「版权所有者」担保，《年轻访客》（The Young Visiters）是一位九岁女作家独立完成的小说创作。不过「努力」二字用在这里未免荒唐，只要端详一下这孩子本人那张得意洋洋的小脸，你便明白了。这可不是那种非得挑灯夜战、燃尽灯油的作家画像（事实上有书面证据表明，她每天傍晚六点就被押送上床）：这幅面孔自有一种举重若轻的气派，那份怡然自得，在严苛的人看来或许要称之为自鸣得意。这样一张脸，炮制一部杰作全不费吹灰之力。它多半恰恰是她写完一章时的神情。真正动笔的时候，我想那表情要更庄重些，牙齿紧紧咬着舌头；待写到她那爱情章节临近时，脸上便泛起一种不虔的狂喜。写作为业的同行们不难看出，她从头到尾都在盼着这一章呢。
+
+「版权所有者」担保，《年轻访客》（The Young Visiters）是一位九岁女作家独立完成的小说创作。不过「努力」二字用在这里未免荒唐，只要端详一下这孩子本人那张得意洋洋的小脸，你便明白了。这可不是那种非得挑灯夜战、燃尽灯油的作家画像（事实上有书面证据表明，她每天傍晚六点就被押送上床）：这幅面孔自有一种举重若轻的气派，那份怡然自得，在严苛的人看来或许要称之为自鸣得意。这样一张脸，炮制一部杰作全不费吹灰之力。它多半恰恰是她写完一章时的神情。真正动笔的时候，我想那表情要更庄重些，牙齿紧紧咬着舌头；待写到她那爱情章节临近时，脸上便泛起一种近乎渎神的狂喜。写作为业的同行们不难看出，她从头到尾都在盼着这一章呢。
 
 手稿是用铅笔写在一本结实的小笔记本上的（两便士一本），就这样在那儿躺了许多年，因为女作家写它时虽是九岁，如今已是成年妇人。它仿佛裹在熏衣草里，在那本矮墩墩的笔记本中静静安卧，等着哪位出版人打马经过，将它搭救出来；如今他总算来了，而且一点也不担心它在这个年头会显得「维多利亚」。其实，倘若书中对上流生活的描摹是准确的（这一点我们无从怀疑，女作家对自己的事实似乎向来笃定得很），那么那个年头的排场还真叫人吃惊。连堂堂的历史大人物都随和洒脱，比如爱德华国王（King Edward），我们笔下大约再没有比这更有人味的画像了：他「相当奢华」地出席朝会，头戴「一顶小巧而贵重的王冠」，随后便溜出去大嚼冰品。尤其看来，我们把维多利亚时代的年轻小姐想成比今日姑娘更羞怯畏缩，这可错得离奇。本书中的埃塞尔是个迷人的角色，但凡有几条汉子在场，她便能玩得尽兴；只是如今她再也难这样快快活活地一路招摇，而不惹好事之徒侧目了。「女伴监护」这个词，大概是女作家不曾听过的为数不多的体面字眼之一。
 
@@ -22,9 +23,10 @@ Except for the smirk on her face, all I can learn of her now is that she was one
 “Sometimes visitors came to the house.” Nothing much in that to us, but how consummately this child must have studied them; if you consider what she knew of them before the “viacle” arrived to take them back to the station you will never dare to spend another weekend in a house where there may be a novelist of nine years. I am sure that when you left your bedroom this child stole in, examined everything and summed you up. She was particularly curious about the articles on your dressing-table, including the little box containing a reddish powder, and she never desisted from watching you till she caught you dabbing it on your cheeks. This powder, which she spells “ruge,” went a little to her head, and it accompanies Ethel on her travels with superb effect. For instance, she is careful to put it on to be proposed to; and again its first appearance is excused in words that should henceforth be serviceable in every boudoir. “I shall put some red ruge on my face said Ethel becouse I am very pale owing to the drains in this house.”
 
 ===Chinese===
-除了她脸上那副得意相，我如今所能打听到的是：她是一个乡下小家庭的孩子，兄妹几个自编游戏，躲避家庭女教师，任世上其他一切去它的。凡是到手的东西她一概都读，包括——上下文足以证明——那个年代的成人小说。「我酷爱写作，常祷告天公变坏，这样就不必出门，可以留在家里写。」她母亲习惯在床上用早茶；有时家中来了客人，谈起上流社会的种种：提到一些叫汉普顿宫（Hampton Court）、欢乐剧院（Gaiety Theatre）和「水晶」宫（“Crystale” Palace）的地方。如今记得的差不多就这些了，可对一个心火熊熊的孩子来说已经足够。她吮了一会儿大拇指（这是我的猜测），便坐下来写她那惊人的故事了。
 
-「她母亲习惯在床上用早茶。」许多作家想必都有过类似的经历，但直到这位少女出现，谁也没发掘出其中的妙处。这事让她激动不已；于是床上用茶终于在小说里得到了它应有的位置。「第二天索尔蒂纳先生醒得相当早，发现男仆霍勒斯端着一杯茶走进来，心中大喜。哦多谢你了老兄，索尔蒂纳先生在那张昂贵的床里翻了个身说。克拉克先生快洗完澡了，老爷，霍勒斯通报道，您若有此意，我十分乐意为您放水。呃好，那就有劳了，索尔蒂纳先生说，觉得正合心意。」索尔蒂纳先生巧妙地按捺住情感，可一等到独处，便冲到埃塞尔门口：「哎我说，索尔蒂纳先生兴奋地说，我在床上喝了茶啦。」
+除了她脸上那副得意相，我如今所能打听到的是：她是一个乡下小家庭的孩子，兄妹几个自编游戏，躲避家庭女教师，任世上其他一切去它的。凡是到手的东西她一概都读，包括——上下文足以证明——那个年代的成人小说。「我酷爱写作，常祷告天公变坏，这样就不必出门，可以留在家里写。」她母亲习惯在床上用早茶；有时家中来了客人，谈起上流社会的种种：提到一些叫汉普顿宫（Hampton Court）、欢乐剧院（Gaiety Theatre）和「水晶」宫（「Crystale」 Palace）的地方。如今记得的差不多就这些了，可对一个心火熊熊的孩子来说已经足够。她吮了一会儿大拇指（这是我的猜测），便坐下来写她那惊人的故事了。
+
+「她母亲习惯在床上用早茶。」许多作家想必都有过类似的经历，但直到这位少女出现，谁也没发掘出其中的妙处。这事让她激动不已；于是床上用茶终于在小说里得到了它应有的位置。「第二天索尔蒂纳先生醒得相当早，发现男仆霍勒斯（Horace）端着一杯茶走进来，心中大喜。哦多谢你了老兄，索尔蒂纳先生在那张昂贵的床里翻了个身说。克拉克先生快洗完澡了，老爷，霍勒斯通报道，您若有此意，我十分乐意为您放水。呃好，那就有劳了，索尔蒂纳先生说，觉得这主意不错。」索尔蒂纳先生巧妙地按捺住情感，可一等到独处，便冲到埃塞尔门口：「哎我说，索尔蒂纳先生兴奋地说，我在床上喝了茶啦。」
 
 「有时家中来了客人。」在我们听来平平无奇，可这孩子准是把他们琢磨了个透；只要想想，在那辆「车子」开来送他们回车站之前，她已经对他们了如指掌，你就再也不敢在哪座宅子里度周末了——万一那儿藏着一位九岁的小说家的话。我敢肯定，你一离开卧室，这孩子便溜进去，把一切查个遍，给你下个断语。她对梳妆台上的物件尤其好奇，包括那盛着淡红色粉末的小盒，而且她会盯住你不放，直到撞见你往脸颊上拍它为止。这种她拼作「胭脂」（ruge）的粉，叫她有点上头，此后便随着埃塞尔走南闯北，效果绝佳。比如，接受求婚时她不忘先扑上它；还有，它头一回登场时，埃塞尔用了一番从此该在每间闺房里派上用场的话来作解释：「我要往脸上抹点红胭脂，埃塞尔说，因为这宅子的排水沟害得我脸色好苍白。」
 
@@ -64,9 +66,10 @@ Ethel was married in the Abbey. Her wedding dress was “a rich satin with a hum
 Poor Mr. Salteena. He was at the wedding, dressed in black and crying into his handkerchief. However he recovered to an extent and married Another and had ten children, “five of each,” none of them of course equal to Ethel’s children, of whom in a remarkably short time there were seven, which the authoress evidently considers to be the right “idear.”
 
 ===Chinese===
+
 「我的这一章就写到这里。」女作家说；我们尽可以想见她心满意足地写下这句，慢条斯理地把舌头缩了回去。
 
-埃塞尔是在大教堂里成的婚。她的婚纱是「一袭华贵的缎子，纯白底子上凸起金花图案，裙裾长长，缀着喇叭百合的花边」。「你穿上准是个迷人的景观，我的达令，他们离开店铺时，伯纳德喘着气说」，而她也确实如此，这一点我毫不怀疑。她收到许多讨人喜欢的贺礼，最贴心的一份来自她父亲，他「开出一张两英镑的支票，还答应等小牛生下来了，就给她送一头可爱的小牛犊」。这或许是全书最俏的一笔，我们人人都该向那颗想出它来的天真出神的心灵脱帽致敬。
+埃塞尔是在大教堂里成的婚。她的婚纱是「一袭华贵的缎子，纯白底子上凸起金花图案，裙裾长长，缀着马蹄莲的花边」。「你穿上准是个迷人的景观，我的达令，他们离开店铺时，伯纳德喘着气说」，而她也确实如此，这一点我毫不怀疑。她收到许多讨人喜欢的贺礼，最贴心的一份来自她父亲，他「开出一张两英镑的支票，还答应等小牛生下来了，就给她送一头可爱的小牛犊」。这或许是全书最俏的一笔，我们人人都该向那颗想出它来的天真出神的心灵脱帽致敬。
 
 可怜的索尔蒂纳先生。他出席了婚礼，一身黑衣，伏在手帕上哭泣。不过他多少恢复了过来，另娶了一位太太，生了十个孩子，「男女各半」，当然没有一个比得上埃塞尔的孩子——没过多久埃塞尔就有了七个，女作家显然认为这才是正确的「主意」。
 
@@ -76,6 +79,7 @@ It seems to me to be a remarkable work for a child, remarkable even in its lengt
 J. M. Barrie.
 
 ===Chinese===
+
 在我看来，就一个孩子而言，这是一部了不起的作品，其篇幅之长、首尾之完整也足称奇，因为孩子动笔写书，往往半途而废，就像小猫跳跃时的有始无终。这份铅笔手稿系照原样忠实刊印，未增删一字。只是原著每章都是长长一段，为方便读者起见，才作了分段。
 
-J. M. 巴里（J. M. Barrie）
+詹姆斯·马修·巴里（J. M. Barrie）

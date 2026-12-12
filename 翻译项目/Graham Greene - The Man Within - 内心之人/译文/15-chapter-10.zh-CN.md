@@ -113,8 +113,9 @@ He shook his head. “I can’t. I could only compare your bodies, and I can’t
 “Not love,” he said.
 
 ===Chinese===
+
 “可我想知道。”
-他摇了摇头。“我没法比。我只比得了你们的身子，你的身子我可不能替你去看。”
+他摇了摇头。“我没法比。我只比得了你们的身子，可因为是你，我看不见你的身子。”
 “我总归跟别的女人一样吧？”她忧伤地问。
 “不，”他说，声音陡然高涨，满怀热忱。“跟任何女人都不一样。”
 “我明白了，”她的声音又冷了下来。“好吧，再讲讲你的那些背叛。你爱过这个女人，怎么就算背叛了我？我猜，你就是那种常常干这种事的男人。”
@@ -227,8 +228,9 @@ He looked up at her with angry resentment. Her eyes were glowing, but he noticed
 “There is no danger,” she said. “We go on.”
 
 ===Chinese===
+
 “你是说，他是这帮人的朋友？”安德鲁斯问。“他要是听见枪声，总该会打发人去肖勒姆（Shoreham）吧？”
-“你一直在海上过活，是不是？”伊丽莎白说。“你不了解这块边缘地带：离海岸不够近——近到有人巡逻；又不够远——远到同走私者断了往来。在这儿，我们就攥在『绅士』（the Gentlemen）们的手心里。”她出其不意地拍起手来。“说到底，这多好玩啊，”她说。
+“你一直在海上过活，是不是？”伊丽莎白说。“你不了解这块边缘地带：离海岸不够近——近到有人巡逻；又不够远——远到同走私者断了往来。在这儿，我们就攥在‘绅士’（the Gentlemen）们的手心里。”她出其不意地拍起手来。“说到底，这多好玩啊，”她说。
 “好玩，”他嚷道。“你不明白，这意味着有人要死吗？”
 “你太怕死了，”她说。
 “我怕的是灭绝，”安德鲁斯说，一只手搭在枪筒上，那让他觉得踏实。“我有的只有我自己。我怕失掉的就是这个。”
@@ -511,11 +513,12 @@ Andrews took a step forward. “Carlyon,” he whispered, his voice dry with anx
 Elizabeth’s voice, the triumph gone, recalled his thoughts. “I’m sorry,” she said. He looked up and seeing her standing there so soon robbed of the exhilaration of her news a pity and tenderness quite alien to desire filled him. He wanted to touch her, but only as one would touch a child who was sad at some pleasure taken away. What after all was his friendship for Carlyon compared with this? Love Carlyon who dared to threaten this﻿—child? Hate him rather.
 
 ===Chinese===
+
 “可我不明白。他们不是放出来了吗？怎么又逃起来了？”
 “啊，妙就妙在这里。有了新的证据。谋杀的案子不能再审他们第二次，走私可是另一回事。”伊丽莎白想必也是害怕过来的，她带着如释重负的兴奋，话语一层压着一层。“他们找到了他们的船。”
 安德鲁斯向前跨了一步。“卡莱昂，”他低声说，嗓音干得发焦——那是一种疯狂的、不讲道理的、为卡莱昂安危攥着的焦灼。
 “他们很快就会逮住他。”她那份轻轻松松、漫不经心的笃定，刺得他难受。
-“*好机遇号*（the *Good Chance*），”他轻声说。“他爱那条船。如今我把船从他手里夺走了。”他沉默了片刻，描摹着卡莱昂，想象他听到这消息会是什么样子。不会流泪，也不会放声哀恸。这一点他知道。他看得见那有点儿过分突出的下巴猛地向上一扬，那又低又朝后削的额头困惑地拧起，脑子却在搜寻补救这场惨重损失的法子。接着，他知道，会来的是怒火，是复仇的念头——卡莱昂会管它叫惩罚。
+“「好机遇号」（*Good Chance*），”他轻声说。“他爱那条船。如今我把船从他手里夺走了。”他沉默了片刻，描摹着卡莱昂，想象他听到这消息会是什么样子。不会流泪，也不会放声哀恸。这一点他知道。他看得见那有点儿过分突出的下巴猛地向上一扬，那又低又朝后削的额头困惑地拧起，脑子却在搜寻补救这场惨重损失的法子。接着，他知道，会来的是怒火，是复仇的念头——卡莱昂会管它叫惩罚。
 伊丽莎白的声音把他的思绪唤了回来，那股胜利的劲儿已经没了。“对不起，”她说。他抬起头来，见她站在那里，消息带来的欢欣去得这样快，一股与欲望全然无关的怜惜与温柔涌遍他全身。他想碰碰她，可只是像人们碰一个被夺走了什么乐子的、伤心的小孩那样。说到底，他对卡莱昂的友谊，同这个比起来算得了什么？爱卡莱昂吗——他竟敢威胁这样一个孩子？恨他才是。
 
 ===Original===

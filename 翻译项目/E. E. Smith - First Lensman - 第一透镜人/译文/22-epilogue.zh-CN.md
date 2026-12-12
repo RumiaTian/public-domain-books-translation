@@ -124,7 +124,8 @@ Samms made no reply to this sally, for something was happening. The fact that th
 Hastily brushing the kitten aside, and beginning profuse apologies both for his awkwardness and for the presence of the cat﻿—he had never done such a thing before and he would drown him forthwith﻿—the barber applied a styptic pencil and recollection hit Samms a pile-driver blow.
 
 ===Chinese===
-理发师慌忙把小猫拂到一边，滔滔不绝地道歉起来——既为自己的失手，也为店里竟有一只猫——他从来没出过这种事，他马上就把这猫淹死——接着他敷上收涩药，而记忆如打桩机一般，重重击在萨姆斯心头。
+
+理发师慌忙把小猫拂到一边，滔滔不绝地道歉起来——既为自己的失手，也为店里竟有一只猫——他从来没出过这种事，他马上就把这猫淹死——接着他涂上止血笔，而记忆如打桩机一般，重重击在萨姆斯心头。
 
 ===Original===
 “Well, I’m a﻿ ﻿… !” He voiced three highly un-Samms-like, highly specific expletives which, as Mentor had foretold so long before, were both self-derogatory and profane. Then, as full realization dawned, he bit a word squarely in two.

@@ -60,7 +60,7 @@ As everyone knows, or at least as all intelligent people know, the special depar
 “Or in fencing,” I echoed.
 
 ===Chinese===
-"他就可以给药让他那位私人秘书。"我说。
+"他就可以给他的私人秘书服药。"我说。
 
 "便赚到——翻倍的时间。再想想，比方说，你要赶完一本书。"
 
@@ -338,7 +338,7 @@ And out by the window we went.
 Assuredly of all the strange experiences that I have ever had, or imagined, or read of other people having or imagining, that little raid I made with Gibberne on the Folkestone Leas, under the influence of the New Accelerator, was the strangest and maddest of all. We went out by his gate into the road, and there we made a minute examination of the statuesque passing traffic. The tops of the wheels and some of the legs of the horses of this charabanc, the end of the whiplash and the lower jaw of the conductor﻿—who was just beginning to yawn﻿—were perceptibly in motion, but all the rest of the lumbering conveyance seemed still. And quite noiseless except for a faint rattling that came from one man’s throat. And as parts of this frozen edifice there were a driver, you know, and a conductor, and eleven people! The effect as we walked about the thing began by being madly queer and ended by being﻿—disagreeable. There they were, people like ourselves and yet not like ourselves, frozen in careless attitudes, caught in mid-gesture. A girl and a man smiled at one another, a leering smile that threatened to last forevermore; a woman in a floppy capelline rested her arm on the rail and stared at Gibberne’s house with the unwinking stare of eternity; a man stroked his moustache like a figure of wax, and another stretched a tiresome stiff hand with extended fingers towards his loosened hat. We stared at them, we laughed at them, we made faces at them, and then a sort of disgust of them came upon us, and we turned away and walked round in front of the cyclist towards the Leas.
 
 ===Chinese===
-"天知道！"他答道，"我上回服了它，便上床睡过去了。我跟你讲，我当时可吓坏了。我想，那回大约维持了几分钟——可感觉像过了好几个钟头。不过过上一阵，它便会相当突然地慢下来，我相信。
+"天知道！"他答道，"我上回服了它，便上床睡过去了。我跟你讲，我当时可吓坏了。我想，那回大约维持了几分钟——可感觉像过了好几个钟头。不过过上一阵，它便会相当突然地慢下来，我相信。"
 
 我颇有些得意地注意到，我并不觉得害怕——想必是因为有我们两个人。"我们何不出去走走？"我问。
 
@@ -438,7 +438,7 @@ That was the saving of us. Unless it was for one corpulent old gentleman in a ba
 ===Chinese===
 整个世界又重新活了过来，跑得跟我们一样快——或者说，我们不再比世间其余的一切更快了。就像火车进站时减速那样。一切都好像打了一两秒的旋，我有一种一闪而过的恶心感，仅此而已。至于那只小狗——当吉伯恩手臂的力道耗尽，它似乎在空中悬了片刻，随即以飞快的加速度落下，正正穿过一位女士的阳伞！
 
-正是这一下救了我们。除了一位坐在轮椅里的胖老先生——他瞧见我们确实吃了一惊，过后又不时用一种满腹狐疑的目光打量我们，最后，我相信他还就我们的事对他的看护嘟囔了些什么——除此之外，我怕没有第二个人留意到我们这一群人之间突然冒出来的我们俩。扑通！我们准是突然现身的。我们身上的烟气几乎立刻就停了，尽管我身下的草地还是烫得叫人难受。所有人的注意力——就连那个游乐协会乐队也包括在内，这一次，是有史以来唯一一次，它走了调——都被一桩奇事攫住了，还有这件事引出的更加匪夷所思的一片尖叫与骚动：一只受人宠爱、营养过剩、安安静静地睡在奏乐台东边的哈巴狗，竟忽然之间从天而降，穿过奏乐台西边一位女士的阳伞——还因为穿越空气的速度太快而略带焦糊。况且如今这等荒唐年月，人人都变着法儿要让自己尽量通灵、尽量犯傻、尽量迷信！人们站起来，你踩着我我踩着你，椅子被掀翻，利斯的警察撒腿就跑。这件事末了是怎么收场的，我不得而知——我们当时正急于脱身，又想躲开轮椅里那位老先生的目光，顾不上去细细打听。等到我们身上的热气退得差不多，从眩晕、恶心和神志的混乱中缓过劲来，我们便站起身，绕开人群，沿着大都会酒店（Metropole）下方的路，朝吉伯恩家方向折了回去。可在一片喧嚣之中，我十分清楚地听见那位原本坐在被砸穿阳伞的女士身旁的先生，正气急败坏地对一位帽子上写着"稽查"二字的看椅人发狠话："这狗不是你扔的，"他说，"那又是谁扔的？"
+正是这一下救了我们。除了一位坐在轮椅里的胖老先生——他瞧见我们确实吃了一惊，过后又不时用一种满腹狐疑的目光打量我们，最后，我相信他还就我们的事对他的看护嘟囔了些什么——除此之外，我怕没有第二个人留意到人群中突然冒出来的我们俩。扑通！我们准是突然现身的。我们身上的烟气几乎立刻就停了，尽管我身下的草地还是烫得叫人难受。所有人的注意力——就连那个游乐协会乐队也包括在内，这一次，是有史以来唯一一次，它走了调——都被一桩奇事攫住了，还有这件事引出的更加匪夷所思的一片尖叫与骚动：一只受人宠爱、营养过剩、安安静静地睡在奏乐台东边的哈巴狗，竟忽然之间从天而降，穿过奏乐台西边一位女士的阳伞——还因为穿越空气的速度太快而略带焦糊。况且如今这等荒唐年月，人人都变着法儿要让自己尽量通灵、尽量犯傻、尽量迷信！人们站起来，你踩着我我踩着你，椅子被掀翻，利斯的警察撒腿就跑。这件事末了是怎么收场的，我不得而知——我们当时正急于脱身，又想躲开轮椅里那位老先生的目光，顾不上去细细打听。等到我们身上的热气退得差不多，从眩晕、恶心和神志的混乱中缓过劲来，我们便站起身，绕开人群，沿着大都会酒店（Metropole）下方的路，朝吉伯恩家方向折了回去。可在一片喧嚣之中，我十分清楚地听见那位原本坐在被砸穿阳伞的女士身旁的先生，正气急败坏地对一位帽子上写着"稽查"二字的看椅人发狠话："这狗不是你扔的，"他说，"那又是谁扔的？"
 
 ===Original===
 The sudden return of movement and familiar noises, and our natural anxiety about ourselves (our clothes were still dreadfully hot, and the fronts of the thighs of Gibberne’s white trousers were scorched a drabbish brown), prevented the minute observations I should have liked to make on all these things. Indeed, I really made no observations of any scientific value on that return. The bee, of course, had gone. I looked for that cyclist, but he was already out of sight as we came into the Upper Sandgate Road or hidden from us by traffic; the charabanc, however, with its people now all alive and stirring, was clattering along at a spanking pace almost abreast of the nearer church.

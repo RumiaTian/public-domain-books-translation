@@ -1,5 +1,3 @@
-## Book IV The One Part / 第四部 其中之一
-
 ## I Whitehall / 白厅
 
 ===Original===
@@ -26,8 +24,6 @@ They were in the King’s private closet. It was late autumn and chilly. A fire 
 
 两人正在国王的私人密室里。时值深秋，天气清寒。宽大的炉膛里燃着火，屋里却气闷得很。叫人感觉得到，这屋里还有几条狗。
 
----
-
 ===Original===
 
 Charles crossed his legs and went on speaking.
@@ -47,8 +43,6 @@ Charles crossed his legs and went on speaking.
 “约克公爵（Duke of York）还是好生思量为妙，”罗克斯海斯说。“同信天主教的埃斯特的玛丽（Mary of Este）结亲，只会叫他更加不得人心。”
 
 “我也这么想。下一步，下议院就要要求把他排除出王位继承之列了。这事我看得分明。他太不明智。……他原本还是个顶呱呱的海军统帅呢，”他又叹一口气，补上一句。“上帝的真言！那其实算不得什么。只要他表面上肯遵着《宣誓法案》行事，私底下爱做天主教徒就随他做去。可他偏不依，索性连职衔也辞了。如今他满腹懊恼、性子暴躁，搅得人人不得安宁，惹得个个同他作对。我那些金玉良言他一概不听，一味走他那条蠢路。我知道，下议院迟早要要求褫夺他的继承权。到了那一步，可怎么办呢？”
-
----
 
 ===Original===
 
@@ -70,8 +64,6 @@ Roxhythe knew that on this one point his master was likely to remain adamant. He
 
 “那么陛下自会巧妙地绕开下议院，”罗克斯海斯微笑道。
 
----
-
 ===Original===
 
 “But what unpleasantness! What fatigue!” said Charles. “I was not born for this strenuous life.” He shut his eyes wearily. Then he opened them again. “David, I am satiated with Ashley.”
@@ -91,8 +83,6 @@ Roxhythe laughed softly.
 罗克斯海斯低低地笑了。
 
 “您这是迟早的事，陛下。他本是条闷狗。”
-
----
 
 ===Original===
 
@@ -118,8 +108,6 @@ Roxhythe laughed softly.
 
 “那么我心里已另有了一个人选。”查理带着探询的神气望着他。
 
----
-
 ===Original===
 
 “I might guess his name, Sir,” drawled the favourite.
@@ -139,8 +127,6 @@ Charles nodded.
 “也许未必。他可是约克郡（Yorkshire）人氏？”
 
 查理点了点头。
-
----
 
 ===Original===
 
@@ -165,8 +151,6 @@ Charles nodded.
 “旁人也会这么想。”
 
 “达维，你怎么偏要老是扮那扫兴的悲观派？你存心叫我灰心！”
-
----
 
 ===Original===
 
@@ -196,8 +180,6 @@ Charles stirred uneasily.
 
 “咦，大卫，这么说你倒是向往起那条又直又窄的正路来了？”
 
----
-
 ===Original===
 
 Roxhythe stood silent, gazing out of the window. There was a hint of bitterness in the cool eyes; even a little sadness.
@@ -217,8 +199,6 @@ Roxhythe smiled.
 “怎么了，达维？”他柔声问。
 
 罗克斯海斯微微一笑。
-
----
 
 ===Original===
 
@@ -240,8 +220,6 @@ Roxhythe smiled.
 
 “达维，我没有害她！这你总该看得出？《多佛尔条约》（the Treaty of Dover）你不喜欢，可它到底招来了什么祸殃？”
 
----
-
 ===Original===
 
 Roxhythe shrugged.
@@ -261,8 +239,6 @@ Roxhythe continued, in that same level, passionless voice.
 查理咬住厚厚的下唇。
 
 罗克斯海斯用同样平直、不带激情的声调继续说道。
-
----
 
 ===Original===
 
@@ -284,8 +260,6 @@ The smile crossed Roxhythe’s lips again.
 
 “直到我想起陛下。”
 
----
-
 ===Original===
 
 The King flung out his hand.
@@ -305,8 +279,6 @@ Charles’ hand was on his shoulder.
 “然后我就明白，倘使再叫我选一回，我仍旧要追随您。”他回到国王的椅前，屈膝跪下。“别为这个难过，陛下。这些不过是些无聊的憾意，连憾都算不上。我是您的人，直到我死，或者直到我倒下。”
 
 查理的手落在他肩上。
-
----
 
 ===Original===
 
@@ -328,8 +300,6 @@ Charles’ hand was on his shoulder.
 
 “我可不这么想，陛下。我今天变成悲观派了。恳请您恕罪。”
 
----
-
 ===Original===
 
 Charles pressed his shoulder. He was troubled.
@@ -350,8 +320,6 @@ My lord rose, shaking back the heavy curls of his peruke.
 
 “我也没有，陛下。是秋寒的湿气钻进了骨头。忘掉它吧！该走哪条路，我早已选定，并无遗憾。拿全世界来换，我也不肯失掉陛下的友谊。”
 
----
-
 ===Original===
 
 Charles was still troubled.
@@ -371,8 +339,6 @@ Charles was still troubled.
 “从前我以为君与国原是同一条路。后来两路分了岔，我便跟了您。选择摆在国王与国家之间。”
 
 “那时可曾有过一番挣扎？”
-
----
 
 ===Original===
 
@@ -398,8 +364,6 @@ Roxhythe hesitated.
 
 “还有朋友呢？”
 
----
-
 ===Original===
 
 “Say rather popularity, Sir.”
@@ -424,8 +388,6 @@ Roxhythe was silent for a moment.
 
 “都是谁？”
 
----
-
 ===Original===
 
 “My fair cousin Frances, and my secretary.”
@@ -446,8 +408,6 @@ Charles nodded slowly.
 
 查理缓缓点头。
 
----
-
 ===Original===
 
 “You sacrificed much for me, eh, David?”
@@ -467,8 +427,6 @@ Roxhythe’s egotism leapt to the fore.
 “不。我赢得了一切。我什么都有了。朋友？呸！一个名目罢了。毫无疑问，楼下那帮趋奉之徒，”他轻蔑地一挥手，“巴不得拿这个字眼来称呼我。”
 
 “可你方才说你只有一个？”
-
----
 
 ===Original===
 
@@ -494,8 +452,6 @@ Charles smiled irrepressibly.
 
 查理忍俊不禁。
 
----
-
 ===Original===
 
 “Why, I do not think that many men trust me,” he said. “But all men love me.”
@@ -516,8 +472,6 @@ Roxhythe swept a bow.
 
 “不错，你是罗克斯海斯，这一点兴许还要好些。*Mordieu*——我的老天！大罗克斯海斯！对了，大卫，听说杰里米咖啡馆里出过一桩事，究竟是怎么一回事？”
 
----
-
 ===Original===
 
 Roxhythe sat down. He drew out his comfit-box.
@@ -536,13 +490,11 @@ The King chuckled.
 
 “不错，确实有趣，”他承认。
 
-“讲讲你的版本。昨天塞德利（Sedley）讲给我听过一遍，可我宁肯从你亲嘴里听。”
+“讲讲你的版本。昨天塞德利（Sedley）讲给我听过一遍，可我宁肯听你亲口讲。”
 
 “塞德利怎么说的？开头出了什么事，我自己也说不清。”
 
 国王吃吃地笑。
-
----
 
 ===Original===
 
@@ -551,8 +503,6 @@ The King chuckled.
 ===Chinese===
 
 “哦，塞德利满肚子都是这段故事！他告诉我，你那位年轻秘书礼拜四在杰里米咖啡馆同福蒂斯丘（Fortescue）赌起了钱。塞德利把两人醉后的德性描画了一番。跟着福蒂斯丘出言讥诮大罗克斯海斯，众人还没回过神来，他的脸上已经淌满了酒，小达特（Dart）半个身子探过桌面，一副狞厉的狂怒。讲到这儿塞德利自己先笑倒了，不过我听得出来，那两只小斗鸡是给人生生拽开的，达特唾沫横飞地连声讨战。看光景在座旁人看了这场面大为受用，一时间满堂大哗。福蒂斯丘——塞德利告诉我，他两条腿已经站不大稳——打着嗝儿吐出了*他那份*战书，请迪格比（Digby）给他做决斗助手。难处却在于谁也不肯卷进一场同罗克斯海斯勋爵大人作对的争吵。于是又是一阵大哗。达特请弗莱彻（Fletcher）替他出手。弗莱彻自忖还是别蹚两个孩子这摊浑水为妙。旁人也作如是想。于是我们这位小达特索性放话，要同满屋子的人挨个儿打过去，福蒂斯丘则灌下更多的勃艮第葡萄酒定神。据塞德利说，这时满屋子已是一片哄然，多数人在争辩该如何收场。然后——塞德利讲到这儿最来神——门开了。踱进来这场轩然大波浑然不觉的祸根：罗克斯海斯勋爵。他慵懒得分外得体；他想知道这满堂喧哗缘何而起。六个人抢着向他解释。爵爷兴致盎然地环视四周。弗莱彻告诉他，没人肯给这两个孩子做助手。爵爷深为痛心。他望向福蒂斯丘。‘你得道歉，’他说。‘不，’——嗝——‘我——我死也不干！’‘那么你得道歉，’爵爷说着，转向他的秘书。达特醉得还没有那么深。‘绝不！’他说。‘那么我来道歉，’爵爷道。‘诸位先生，恕罪则个，是我惹出了这许多麻烦。’说到这儿塞德利已经语无伦次。余下的讲给我听吧，罗克斯海斯。”
-
----
 
 ===Original===
 
@@ -565,8 +515,6 @@ Roxhythe touched his lips with his handkerchief.
 罗克斯海斯用手帕按了按嘴唇。
 
 “我家小克里斯威武得很。他冷笑一声。‘倘若往人脸上泼一杯酒还嫌不够，’他说，随即将话头优雅地悬了一悬。福蒂斯丘接了茬。‘不——见鬼——’他说，‘我要跟你打！’克里斯一躬身。我隐隐约约疑心他在学我的做派。‘我放心了，’他说。‘弗莱彻先生，我再问一遍：您肯做我的助手么？’弗莱彻点了头。‘那谁给福蒂斯丘做助手？’那个促狭鬼塞德利问。众人顿时神色尴尬，脚底下蹭来蹭去。我觉得该是添一点轻快调子的时候了。我向扒着桌子才站得住的福蒂斯丘端端正正行了个礼。‘先生，’我说，‘能为您做助手，不胜荣幸。’他已经到了彬彬有礼的酒段。他还了我一礼，总算没有栽倒。‘先生，’他说，‘多谢。你——你是位——绅——绅士！’
-
----
 
 ===Original===
 
@@ -583,8 +531,6 @@ Roxhythe touched his lips with his handkerchief.
 “事情到那儿才算真的了结。我还指望有一场好玩的决斗呢，可见有人把福蒂斯丘着着实实训诫了一番。反正第二天他就登门来见我，酒壮的胆气已被敲打得干干净净。上帝的真言，他臊得无地自容！他是来赔礼道歉的！他说他当时全然不知自己讲了些什么，求我宽宥。跟着他脸涨得通红，说事已至此，不敢劳动我做他的决斗助手。于是我差人去请克里斯。福蒂斯丘满心还是要打，我叫他们握了手。就这么回事。我的名声如今稳当了。”他微微一笑。
 
 “难怪满城都拿它当谈资！”查理嚷道。“上帝的血，我真恨不能当时在场！”跟着他神色一沉。过了一会儿他说：“罗克斯海斯，这场荷兰战争，我的百姓眼看着越来越厌恶了。”
-
----
 
 ===Original===
 
@@ -605,8 +551,6 @@ Roxhythe was amused.
 “自然不是。我笑的是话题转得太陡。再说，百姓不喜欢这场仗，您这是才发觉么？”
 
 “不是。百姓的火气一天旺过一天。更要紧的是，下议院也热起来了。我想我总得歇一口气。”
-
----
 
 ===Original===
 

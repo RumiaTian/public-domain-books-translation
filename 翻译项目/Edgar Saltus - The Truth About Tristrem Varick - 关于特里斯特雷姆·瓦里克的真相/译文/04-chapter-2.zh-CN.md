@@ -158,13 +158,13 @@ As he walked down Irving Place he fell to wondering who it was that he had heard
 
 Tristrem had reached the house in Waverley Place. He let himself in with a latchkey, and went to his room. There he sat a while, companioned only by his thoughts. Before he fell asleep, his patriotism was riveted. A land that could produce such a specimen of girlhood outvalued Europe, Asia, and Africa combined﻿—aye, a thousand times﻿—and topped and exceeded creation.
 ===Chinese===
-“O Magali, ma bien aimée（哦，玛加丽，我心爱的人，）
+「O Magali, ma bien aimée（哦，玛加丽，我心爱的人，）
 					
 
 					Fuyons tous deux sous la ramée（让我们俩双双逃到树荫下，）
 					
 
-					Au fond du bois silencieux﻿ ﻿…”（躲进幽静树林的深处……）
+					Au fond du bois silencieux﻿ ﻿…」（躲进幽静树林的深处……）
 
 一曲唱罢，特里斯特雷姆猛然一惊。最早的几个音符曾叫热血在他血管里奔涌，从指尖一路震颤到脊髓的末梢；随后一种酣沉的倦意将他裹住，他便不再听了；直到拉里坦小姐重新从钢琴前站起身，他才意识到自己方才根本不曾听。他原本坐在餐室入口近旁，待掌声再度响起，他便走出去到了门厅里，找到大衣和帽子，离开了这座宅子。
 

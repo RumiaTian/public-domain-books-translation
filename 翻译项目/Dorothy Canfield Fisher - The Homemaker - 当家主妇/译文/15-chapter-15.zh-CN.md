@@ -124,8 +124,6 @@ Mother held it so (Helen went through the pantomime), she brought it down with a
 
 妈妈是这么握的（海伦把这出哑剧比划了一遍），手腕轻轻一抖、往下一带，*这样*，然后呢。……“哦，好哇！好哇！我知道了！”她喊起来，蹦个不停。“*我*知道了。磕完以后她把它翻过来，裂口朝上，然后往开里*撬*。再给我一只蛋。”
 
----
-
 ===Original===
 
 Well, it certainly was a far cry from those early fumbling days, wasn’t it, to now, when both she and Father could crack and separate an egg with their eyes shut and one hand tied behind their backs, so to speak; when they thought nothing of turning out in a Saturday morning a batch of bread, two pies, and enough cookies to last them a week. They didn’t even talk about their cooking much any more, just decided what they were going to make and went ahead and made it, visiting together as they worked like a couple of magpies chattering.
@@ -146,8 +144,6 @@ Father often told her poetry as she stepped to and fro; the kitchen seemed to he
 
 > “如今，通往提尔纳诺（Tir na n’Og）的路，千条万条，条条奔行，”
 
----
-
 ===Original===
 
 > “Keen as are the arrows
@@ -162,8 +158,6 @@ Father often told her poetry as she stepped to and fro; the kitchen seemed to he
 
  一般锐利。”
 
----
-
 ===Original===
 
 > “Waken, lords and ladies gay!
@@ -177,8 +171,6 @@ Father often told her poetry as she stepped to and fro; the kitchen seemed to he
  
 
  快快到绿林里去吧！”
-
----
 
 ===Original===
 
@@ -380,8 +372,6 @@ And on Saturday nights, as he reached for some book to take to bed with him, Les
 
  朴素信条，无论忙碌还是安歇，
 
----
-
 ===Original===
 
 > But for those obstinate questionings
@@ -445,7 +435,7 @@ And on Saturday nights, as he reached for some book to take to bed with him, Les
 
 ===Chinese===
 
-> “而是为了那些执拗的诘问，
+> 而是为了那些执拗的诘问，
  
 
  对感官与身外之物的诘问，

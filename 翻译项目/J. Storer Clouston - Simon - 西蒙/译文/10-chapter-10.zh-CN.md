@@ -34,7 +34,7 @@ Sir Reginald turned to his wife.
 “No,” she said significantly. “I suppose congratulations would be more appropriate.”
 
 ===Chinese===
-“那是「沉默的西蒙」（Silent Simon）的兄弟呀！”雷金纳德爵士嚷道。“他死在哪儿？”
+“那是‘沉默的西蒙’（Silent Simon）的兄弟呀！”雷金纳德爵士嚷道。“他死在哪儿？”
 
 “报上说是纽约。”
 

@@ -50,7 +50,8 @@ I had been considerably worried at the time we were being searched, for fear tha
 The Amtorian day consists of 26 hours, 56 minutes, 4 seconds of earth time, which the Amtorians divide into twenty equal periods called *te*, which, for clarity, I shall translate into its nearest earthly equivalent, hour, although it contains 80.895 earth minutes. On shipboard, the hours are sounded by a trumpeter, there being a distinguishing bar of music for each hour of the day. The first hour, or one o’clock, corresponds to mean sunrise. It is then that the prisoners are awakened and given food; forty minutes later they start work, which continues until the tenth hour, with a short recess for food in the middle of the day. Occasionally we were allowed to quit work at the ninth and even the eighth hour, according to the caprices of our masters.
 
 ===Chinese===
-阿姆托的一天合地球时间二十六小时五十六分四秒，阿姆托人将它均分为二十个相等的时段，称 *te*——为明白起见，我权且译作它最相近的地球对应词「时辰」，虽说一个 *te* 实含 80.895 地球分钟。船上由一名号手报时，一日之中每个时辰都有一段各不相同的乐句。头一个时辰，也就是一点钟，约合平均日出之时。囚犯们便在此时被唤醒、领饭食；四十分钟后开始做工，一直做到第十个时辰，正午略歇片刻用饭。偶尔我们也蒙恩准在第九、乃至第八个时辰便收工——全凭主子们一时的高兴。
+
+阿姆托的一天合地球时间二十六小时五十六分四秒，阿姆托人将它均分为二十个相等的时段，称作泰（te）——为明白起见，我权且译作它最相近的地球对应词「时辰」，虽说一个「泰」实含 80.895 地球分钟。船上由一名号手报时，一日之中每个时辰都有一段各不相同的乐句。头一个时辰，也就是一点钟，约合平均日出之时。囚犯们便在此时被唤醒、领饭食；四十分钟后开始做工，一直做到第十个时辰，正午略歇片刻用饭。偶尔我们也蒙恩准在第九、乃至第八个时辰便收工——全凭主子们一时的高兴。
 
 ===Original===
 On this day the Soldiers of Liberty congregated during the midday rest period, and, my mind being definitely determined on immediate action, I passed the word around that we would strike during the afternoon at the moment the trumpeter sounded the seventh hour. As many of us as were working aft near the armory were to make a dash for it with Kiron, who would unlock it in the event that it were locked. The remainder were to attack the soldiers nearest them with anything that they could use as weapons, or with their bare hands if they had no weapons, and take the soldiers’ pistols and swords from them. Five of us were to account for the officers. Half of our number was to constantly shout our battle cry, “For liberty!” The other half was instructed to urge the remaining prisoners and the soldiers to join us.
@@ -147,8 +148,9 @@ As I made my way toward the main deck, I collected as many of the original band 
 I mounted the breech of one of the guns, and, surrounded by my faithful band, I announced that the Soldiers of Liberty had taken over the ship, that those who wished to accompany us must obey the *vookor* of the band; the others would be put ashore.
 
 ===Chinese===
+
 我朝主甲板走去，一路收拢所遇见的「自由之兵」旧部，待到目的地，已将他们大半聚在身边。我在哗变者中寻到了那个号手——他不知不觉吹响了起事的信号——便命他吹响召集全员到主甲板集合的号音。这号声会不会被人听从，我并不知晓；可训练有素之人纪律的习惯是如此之强，号声一响，众人便立时从船的各处涌上甲板。
-我登上一门炮的炮尾，在忠心耿耿的旧部簇拥之下，宣布「自由之兵」已接管此船；愿随我们同行者，须听本帮 *vookor* 之命；其余的人将被送上岸。
+我登上一门炮的炮尾，在忠心耿耿的旧部簇拥之下，宣布「自由之兵」已接管此船；愿随我们同行者，须听本帮乌科尔之命；其余的人将被送上岸。
 
 ===Original===
 “Who is *vookor*?” demanded a soldier whom I recognized as one of those who had been most violent in the attack upon the officers.
@@ -158,10 +160,11 @@ I mounted the breech of one of the guns, and, surrounded by my faithful band, I 
 From the throats of all my original band and from a hundred new recruits rose a cheer of approval, but there were many who remained silent or spoke in grumbling undertones to those nearest them. Among these was Kodj, the soldier who had objected to my leadership, and I saw that already a faction was gathering about him.
 
 ===Chinese===
-「谁是 *vookor*？」一个兵丁质问——我认出他，他是攻击军官时最凶的一个。
+
+「谁是乌科尔？」一个兵丁质问——我认出他，他是攻击军官时最凶的一个。
 「是我。」我答。
-「*vookor* 该是我们自己人。」他咬牙道。
-「哗变是卡森谋划、并一手带向成功的，」基隆高喊，「卡森便是 *vookor*。」
+「乌科尔该是我们自己人。」他咬牙道。
+「哗变是卡森谋划、并一手带向成功的，」基隆高喊，「卡森便是乌科尔。」
 从我所有旧部、从百来个新归附者喉咙里爆出一阵叫好，可沉默不语、只低声向身边人嘀咕抱怨的，也大有人在。柯季（Kodj）便是其中之一——就是那个反对我统领的兵丁，我见他身边已在聚拢一伙人。
 
 ===Original===
@@ -170,9 +173,10 @@ From the throats of all my original band and from a hundred new recruits rose a 
 Zog, who had edged closer to him as he spoke, seized him by the throat with one of his huge hands and with the other tore the belt from about his hips. “You take orders from the new *vookor* or you go overboard,” he growled, as he released the man and handed his weapons to Kiron.
 
 ===Chinese===
+
 「有件事是必须的，」我说，「所有人立即各归其位，因为不管谁指挥，船总得有人驾驭。首领之事若有异议，往后自可再议。眼下，由我指挥；卡姆洛特、甘福尔、基隆、佐格、霍南是我的副手；他们与我一同统辖此船。所有兵器须立即交到军械库的基隆处，唯由他正式派定值更之人方可佩带。」
 「谁也别想缴我的械。」柯季咋呼道，「我与任何人一样有资格带家伙。如今我们都是自由人。我不听任何人的号令。」
-佐格边说边挨近了他，一只大手掐住他的喉咙，另一只手把他腰里的皮带扯了下来。「你听新 *vookor* 的号令，不然就滚下海去，」他咬牙说完，松开那人，把他的兵器递给了基隆。
+佐格边说边挨近了他，一只大手掐住他的喉咙，另一只手把他腰里的皮带扯了下来。「你听新乌科尔的号令，不然就滚下海去，」他咬牙说完，松开那人，把他的兵器递给了基隆。
 
 ===Original===
 For a moment there was silence, and there was a tenseness in the situation that boded ill; then someone laughed and cried, “No one is going to disarm me,” mimicking Kodj. That brought a general laugh, and I knew that for the time being the danger was over. Kiron, sensing that the moment was ripe, ordered the men to come to the armory and turn in their weapons, and the remainder of the original band herded them aft in his wake.
@@ -221,8 +225,9 @@ After Kamlot and Gamfor had departed to carry out my orders, I returned to the c
 As the eleventh hour approached, I noticed little groups of men congregated in different parts of the ship, evidently discussing the information that the Soldiers of Liberty had spread among them. One group, larger than the others, was being violently harangued by a loud-mouthed orator whom I recognized as Kodj. It had been apparent from the first that the fellow was a trouble maker. Just how much influence he had, I did not know; but I felt that whatever it was, it would be used against me. I hoped to be rid of him after we had taken the *Sovong*.
 
 ===Chinese===
-卡姆洛特与甘福尔去执行我的命令之后，我回到海图室。『索法尔号』加速前行，正慢慢追上『索翁号』，只是这追近的速度不至于引人疑为追击。我确信『索翁号』对其姊妹船上发生的一切一无所知，因为阿姆托人尚不谙无线电通讯，而『索法尔号』的军官们也来不及向『索翁号』上的同僚发信号——哗变起得那样突然，了结得又那样迅速。
-第十一时辰将至，我注意到船的各处聚着一小堆一小堆的人，显然在议论「自由之兵」散布开去的消息。其中一群人比别群都大，正被一个大嗓门的演说家煽动着——我认出是柯季。从一开头便看得出，此人是生事的祸根。他有多大影响力，我不知；可我觉得，无论多大，都必将用来与我为难。我盼着拿下『索翁号』之后能甩掉他。
+
+卡姆洛特与甘福尔去执行我的命令之后，我回到海图室。「索法尔号」加速前行，正慢慢追上「索翁号」，只是这追近的速度不至于引人疑为追击。我确信「索翁号」对其姊妹船上发生的一切一无所知，因为阿姆托人尚不谙无线电通讯，而「索法尔号」的军官们也来不及向「索翁号」上的同僚发信号——哗变起得那样突然，了结得又那样迅速。
+第十一时辰将至，我注意到船的各处聚着一小堆一小堆的人，显然在议论「自由之兵」散布开去的消息。其中一群人比别群都大，正被一个大嗓门的演说家煽动着——我认出是柯季。从一开头便看得出，此人是生事的祸根。他有多大影响力，我不知；可我觉得，无论多大，都必将用来与我为难。我盼着拿下「索翁号」之后能甩掉他。
 
 ===Original===
 The men congregated rapidly as the trumpeter sounded the hour, and I came down the companionway to address them. I stood just above them, on one of the lower steps, where I could overlook them and be seen by all. Most of them were quiet and appeared attentive. There was one small group muttering and whispering—Kodj was its center.

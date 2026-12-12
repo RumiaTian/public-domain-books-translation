@@ -30,7 +30,7 @@ Louis replied: “Books I was told at the American legation I would need.”
 
 路易斯答道：「是在美国公使馆人家吩咐我要用的书。」
 
-「啊，好，给我瞧瞧。」他接过书，挑出一部大部头的画法几何（Descriptive Geometry），翻起页来。「你瞧：这道题带着五个例外或特例；这条定理，三个特例；另一条九个，如此一路下去，一整列的例外与特例。我建议你把这本书搁进字纸篓；我们在这儿用不着它；*因为在这里，我们的证明要广博到不容**任何例外**！*
+「啊，好，给我瞧瞧。」他接过书，挑出一部大部头的画法几何（Descriptive Geometry），翻起页来。「你瞧：这道题带着五个例外或特例；这条定理，三个特例；另一条九个，如此一路下去，一整列的例外与特例。我建议你把这本书搁进字纸篓；我们在这儿用不着它；*因为在这里，我们的证明要广博到不容**任何例外**！*」
 
 ===Original===
 At these amazing words Louis stood as one whose body had turned to hot stone, while his brain was raging. Instantly the words had flashed, there arose a vision and a fixed resolve; an instantaneous inquiry and an instant answer. The inquiry: If this can be done in Mathematics, why not in Architecture? The instant answer: It can, and it shall be! *no one has﻿—I will!* It may mean a long struggle; longer and harder than the tramp through the forest of Brown’s Tract. It may be years from now, before I find what I seek, but I shall find it, if otherwhere and otherwise, with or without guide other than my *flair*, my will and my apprehension. It shall be done! I shall live for that!﻿—no one, no thing, no thousand shall deter me. The world of men, of thoughts, of things, shall be mine. Firmly I believe that if I can but interpret it, that world is filled with evidence. I shall explore that world to seek, to find. I shall weigh that world in a balance. I shall question it, I shall examine and cross-examine, I shall finally interpret﻿—I shall not be withheld, I shall prevail!
@@ -78,7 +78,7 @@ For Louis all this was exhilarating. He soon felt he was making sure headway. Hi
 Swiftly fled the days; thus moved the work; nightly Louis sat in his room on the seventh, at his small desk, a candle at each side, black coffee and wet towel as aids. He codified the Clopet notes, arranged his French vocabulary, read history by the hour, for he knew this latter would be highly important; and so it went day and night﻿—work, work, work. About midway in the game Louis’s brain seemed to be overcome by a fog. Everything was blurred as in a mist, his memory lost its grip. His knowledge of athletics told him he had overtrained and run stale. A three days’ change of scene and complete diversion put him right; memory returned, the mist lifted; after that, no trouble.
 
 ===Chinese===
-日子飞也似的逝去；功课就这样推进；每夜路易斯坐在七层的房间里，伏在他那张小书桌前，两侧各燃一支蜡烛，以黑咖啡和湿毛巾为辅佐。他把克洛佩的笔记整理成编，编排法语词汇，一小时内一小时地读史，因为他知道后者将至关重要；就这样日以继夜——用功，用功，用功。大约进行到中途，路易斯的脑子似乎被一场大雾笼罩了。一切像隔着雾似的模糊起来，记性失了把握。他的体育知识告诉他：他训练过度、疲钝了。三天换换环境、彻底的分神散心便把他调理过来；记忆回来了，雾散了；此后再无麻烦。
+日子飞也似的逝去；功课就这样推进；每夜路易斯坐在七层的房间里，伏在他那张小书桌前，两侧各燃一支蜡烛，以黑咖啡和湿毛巾为辅佐。他把克洛佩的笔记整理成编，编排法语词汇，一小时接一小时地读史，因为他知道后者将至关重要；就这样日以继夜——用功，用功，用功。大约进行到中途，路易斯的脑子似乎被一场大雾笼罩了。一切像隔着雾似的模糊起来，记性失了把握。他的体育知识告诉他：他训练过度、疲钝了。三天换换环境、彻底的分神散心便把他调理过来；记忆回来了，雾散了；此后再无麻烦。
 
 ===Original===
 The great day of the Examinations was now near at hand. Louis’s French tutor had cautioned him to be careful not to use slang when addressing the professors; and Monsieur Clopet had said in open class, “I don’t know as to the rest of you, but there is one among you who will pass brilliantly in his mathematics, and he is an American.”
@@ -200,8 +200,6 @@ Now was he in that veritable dreamed-of Presence. Here was that great and glorio
 ===Chinese===
 > 「有一个孩子天天向前走去。」
 
----
-
 ===Original===
 Louis saw Florence and does not know how he came to break the golden chains that bound him there, a too willing captive. It needed full six weeks to part a net that seemed but of gossamer; or was it the fragrance of Lotus Land?
 
@@ -221,8 +219,6 @@ He went back to his old quarters on the seventh, with its northward spreading vi
 
 ===Chinese===
 他回到了七层的老住处，带着那向北铺展的视野。每夜他在书桌前久坐，两侧各燃一支蜡烛，缓缓地摩挲他的史书，劝诱往昔的诸民族上前相迎，直到他们仿佛与他同处一个时代，他也与他们同处一个时代——处在一个戏剧性的流动的当下，一场大观，诸种族与诸民族的巡游行列；他们各自的功业，仿佛从他们各自的思想中流出；而他们的思想与功业，随着他自身向他们趋近，仿佛聚结成人类的一场群体运动，负荷着单一思想的重量。那思想是什么？他不知道。他看不见。但他知道它在那里，他能在诸世纪的大气深处感到它——一个单一的、无时不在的思想，自太初以来便是往昔之人的指路星（Lodestar）。就这样，一个影像渐渐显出轮廓：人，是一个浩大的人格，其中汇聚着一切的伟力、诸种族的一切思想、诸文明的一切兴衰——一个仿佛沉稳而无声地跨越深处、行进到现代的临在，朦胧而真实，随历书一页一页的翻动而前行。这被他召唤出来的奇怪临在，路易斯驱之不去；它仿佛浩大，就在万象之幕的紧后方蠢动。他说，总有一天，他要找到这幻影的下落，与它真实相会；因为在那里面，他说，藏着人们称作真理的那个秘密。就这样，历史对路易斯成了一出动着的大戏，而他是唯一的看客。也正是在这个意义上，他研习建筑的历史——不只是作为此时此地、彼时彼地的一处处凝定，而是作为一场永不终止的连续倾泻，出自人类想象力的无限丰饶，由人变化不息的需求所唤起。这些，是最深沉的静观时辰，他的自我教育由此发端。
-
----
 
 ===Original===
 The Atelier Vaudremer gave on a courtyard, reached by a passageway leading from the Rue de Bac, about a mile west of where Louis lived. It was at the ground level, a rough affair, like a carpenter’s shop, large enough to accommodate about twenty young ruffians. Here it was the work was done amid a cross fire of insults, and it was also here that Monsieur Emil Vaudremer came to make his “criticisms.” He was one of the dark Frenchmen, of medium size, who carried a fine air of native distinction; a man toward whom one’s heart instantly went out in respectful esteem bordering on pride and affection. His personality was calm, deliberate yet magnetic, a sustained, quiet dignity bespeaking a finished product. His “criticisms” were, therefore, just what one might expect them to be, clear, clean-cut, constructive, and personal to each student, in each case, with that peculiar sympathy with the young which comes from remembrance of one’s own youth. Always, however, he was disciplinarian, and one felt the steady pressure. Louis thought the exigent condition that one hold to the original sketch in its essentials, to be discipline, of an inspired sort, in that it held one firmly to a thesis.

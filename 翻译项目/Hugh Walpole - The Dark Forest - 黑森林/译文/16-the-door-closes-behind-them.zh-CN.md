@@ -9,7 +9,7 @@
 ===Chinese===
 *特伦查德的日记。8 月 14 日，星期六。……*
 
-> T——上尉（Captain T———）今天下午四点半去世了。这对我是一大震动。他那么年轻，那么健壮。人人都说他前程远大。他在米特沃同我们一起吃过几顿饭，他的活力一直吸引着我——一种被约束着、被操练得指向某个明确目标的活力。他本可能成为一个了不起的人物。……我想，他腹部的伤并不怎么疼。到最后，他平静得出奇。说来奇怪：在国内，死亡是那么可怕，有它冗长的仪礼、成群的亲属、慢慢的凋零——而在这里，我见过的死亡，十之八九都是安宁的，甚至是快乐的。这是最实在的实情，凡在这里工作过的人都能作证。一次又一次，我看见那种惊讶的、近乎吃惊的兴味一闪而过；一次又一次，我觉察到——在眼睛*后面*，而不是*在*眼睛里面——那种神情，就像一个人面对新环境、一片好风景或一桩突然的消息时又惊又喜的样子。这不能拿来为宗教、为任何信条或教义作论证；我只想说，这里就是如此：死亡似乎是幸福的，是一桩崭新的、出乎意料的事情的开端。……我相信，就连谢苗诺夫这样死硬的愤世者，也会支持我这个说法。年轻的 T——上尉咽气时，只有我和谢苗诺夫守在他身边。谢苗诺夫喜欢这个人，为救他尽了全力。可此刻他被他的死吸引住了——全神*贯注*，仿佛要从那具骤然显得如此空洞、如此无意义的躯壳里，把这个秘密硬撕出来。
+> T——上尉（Captain T———）今天下午四点半去世了。这对我是一大震动。他那么年轻，那么健壮。人人都说他前程远大。他在米托沃同我们一起吃过几顿饭，他的活力一直吸引着我——一种被约束着、被操练得指向某个明确目标的活力。他本可能成为一个了不起的人物。……我想，他腹部的伤并不怎么疼。到最后，他平静得出奇。说来奇怪：在国内，死亡是那么可怕，有它冗长的仪礼、成群的亲属、慢慢的凋零——而在这里，我见过的死亡，十之八九都是安宁的，甚至是快乐的。这是最实在的实情，凡在这里工作过的人都能作证。一次又一次，我看见那种惊讶的、近乎吃惊的兴味一闪而过；一次又一次，我觉察到——在眼睛*后面*，而不是*在*眼睛里面——那种神情，就像一个人面对新环境、一片好风景或一桩突然的消息时又惊又喜的样子。这不能拿来为宗教、为任何信条或教义作论证；我只想说，这里就是如此：死亡似乎是幸福的，是一桩崭新的、出乎意料的事情的开端。……我相信，就连谢苗诺夫这样死硬的愤世者，也会支持我这个说法。年轻的 T——上尉咽气时，只有我和谢苗诺夫守在他身边。谢苗诺夫喜欢这个人，为救他尽了全力。可此刻他被他的死吸引住了——全神*贯注*，仿佛要从那具骤然显得如此空洞、如此无意义的躯壳里，把这个秘密硬撕出来。
 > 「唉，他走得快活，我很欣慰。」他对我说。随后他站在那里，好奇地打量我。我也回望他。我们俩谁也没有再说什么。我正在发现的这些，我想，都不过是些老生常谈。唯一要紧的是：这场战争里，大约有一千万人正像我一样，各自发现着这些道理。谁能说这会意味着什么？我在这里没有见过异象，也没有遇见过见过异象的人，可有些确凿无疑的事实——不是轻易就能打发掉的东西。
 
 ===Original===
@@ -18,7 +18,7 @@
 
 ===Chinese===
 > *8 月 15 日，星期日。*这里的情形相当不妙。奥地利人攻下了武拉奇。左右两翼，他们都在推进。他们随时可能抵达这里。俄国士兵的壮伟，实在非任何赞颂所能穷尽。我不知道法国和英国的人们可曾意识到：过去三个月里，他在这里是以一发子弹对十发子弹在作战。他站在战壕里，几乎手无寸铁地面对一个资源仿佛无穷无尽的敌人——可什么也不能让他后退。无论德国人可能取得怎样的进展，我看见俄国一次又一次地回来。我发自灵魂最深处地、而且更要紧的是，凭着我在这里亲眼所见的冷静见证相信：她新精神中诞生的那股冲力，没有任何东西能够阻挡。这场战争，对她而言是一部世界历史的开端。
-> 克雷洛夫今天下午说，他认为我们该离开此地，把大车弄出来，往后撤。可我们怎么能走？此时此刻，我们怎么能走？我们眼下正处在一个最要紧的岔路口——多退十二俄里回米特沃，对许多伤员也许就是生死之别，而师里的医生们，克雷洛夫自己也承认，早已忙得脱不开身。我们实在丢不下他们。……这里一直有些乱。似乎找不到一个负责的人来给我们下命令。我想，马克西莫夫上校（Colonel Maximoff）把我们忘了。不管怎样，我想我们必须在这里再坚守一天一夜。也许明天就能走。……
+> 克雷洛夫今天下午说，他认为我们该离开此地，把大车弄出来，往后撤。可我们怎么能走？此时此刻，我们怎么能走？我们眼下正处在一个最要紧的岔路口——多退十二俄里回米托沃，对许多伤员也许就是生死之别，而师里的医生们，克雷洛夫自己也承认，早已忙得脱不开身。我们实在丢不下他们。……这里一直有些乱。似乎找不到一个负责的人来给我们下命令。我想，马克西莫夫上校把我们忘了。不管怎样，我想我们必须在这里再坚守一天一夜。也许明天就能走。……
 
 ===Original===
 > I had a queer experience this afternoon. I don’t want to make too much of it but here it is. I went up to my room this afternoon at five to get some sleep, as I’m on duty tonight. I lay down and shut my eyes and then, of course, as I always do, immediately saw Marie Ivanovna. I know quite clearly that this present relationship to her cannot continue for long or I shall be off my head. I can see myself quite clearly as though I were outside myself, and I know that I’m madder now than I was a week ago. For instance in this business of Marie Ivanovna, I knew then that my seeing her was an illusion﻿—now I am not quite sure. I knew a week ago that I saw her because she is so much in my thoughts, because of the intolerable heat, because of the Flies and the Forest, because of Semyonov. I am not sure now whether it is not *her* wish that I should see her. She comes as she came on those last days before she left me﻿—with all the kindness in her eyes that no other human being has ever given me before, nor will ever give me again. Today I looked and was not sure whether she were gone or no. I was not sure of several things in the room and as I lay there I said to myself, “Is that really a looking-glass or no?” “If I tried could I touch it or would it fade from under my hand?” The room was intolerably close and there was a fly who persecuted me. As I lay there he came and settled on my hand. He waited, watching me with his wicked sneering eyes, then he crept forward, and waited again, rubbing his legs one against the other. Then very slyly, laughing to himself, he began to tickle me. I slashed with my hand at him, he flew into the air, sneering, then with a little *ping* settled on the back of my neck. I vowed that I would not mind him; I lay still. He began then to crawl very slowly forward towards my chin, and it was as though he were dragging spidery strands of nerves through my body, fitting them all on to stiff, tight wires. He reached my chin, and then again, sneering up into my eyes, he began to tickle. I thought once more that I had him, but once again he was in the air. Then, after waiting until I had almost sunk back into sleep, he did the worst thing that a fly can do, began, very slowly, to crawl down the inside of my pince-nez (I had been trying to read). He got between the glass and my eyelash and moved very faintly with his damnable legs. Then my patience went﻿—I did what during these last days I have vowed not to do, lost my control, jumped from my bed, and cursed with rage.﻿ ﻿…
@@ -57,14 +57,14 @@
 > Meanwhile, for the good of my health, I’m figuring very clearly to myself all the physical features of this place. It’s a long white house, two-storied. The front door has broken glass over it and there’s a litter of tumbled bricks on the top step. After you’ve gone through the front door you come into the hall where the wounded are as thick as flies. You go through the hall and turn to the left. There’s a pantry place on your right all full of flies and when you open the door they unsettle with a great buzz and shift into all sorts of shapes and patterns. Next to them is our sitting-room, the horrid place always dirty and stifling. Then there’s the operating-room, then another room for beds, then the kitchen. Outside to the right there’s the garden, dry now with the heat, and the orchard smells of the men they’ve buried in it. To the left, after a little clearing, there’s the forest always green and glittering. The men are in the trenches now, the new ones that were made last week, so I suppose that we shall be in the thick of it very shortly. That battery at the edge of the hill has been banging away all the morning. What else is there? There’s an old pump just outside the sitting-room window. There’s a litter of dirty paper and refuse there, too, that the flies gather round. There’s an old barn away to the right where some horses are and two cows. I have to keep my mind on these things because I know they’re real. You can touch them with your hands and they’ll still be there even if you go away﻿—they won’t walk with you as you move. So I must fasten on to these things about which there can’t be any doubt. In the same way I like to remember that book in the sitting-room﻿—Mr. Glass who lectured on “Fools,” the Ruysdael, and the Normal Pupils who acted *Othello*. They’re real enough and are probably somewhere now quietly studying, or teaching, or sleeping﻿—I envy them.﻿ ﻿…
 
 ===Chinese===
-> *8 月 16 日，星期一。*……主啊！这没完没了的包扎，清洗污秽的伤口，削去烂肉参差的边缘，闻着、吸着、咽下血、灰与污垢——我实在厌倦透了。这些可怜的人！他们的勇敢不是我这支笔写得出的。这些天他们来的时候，眼睛发怔，耳朵震聋。炮声的确从昨天下午起就没有停过。据说奥地利人正竭尽全力，要突破到河边、渡过河去。我们在尽力阻拦他们，可我们能做什么呢？根本**没有弹药**！这里的军官们绝望得几乎要哭出来，士兵们心里明白，却照样往前去，带着他们的快活、他们的服从、他们温和的善良——走进那座绿色的地狱去遭屠戮，倘若走运，再从里面出来时，也已肢体残缺、扭曲变形，眼里盛满恐怖。我想，这件事怪不得任何人。在日报上写文章多么容易：德国人备战了而我们没有，过上一两个月，一切都会好起来。……一两个月！这话对我们这些困在这片森林里的人说说看，听听我们怎么笑！……
+> *8 月 16 日，星期一。*……主啊！这没完没了的包扎，清洗污秽的伤口，削去烂肉参差的边缘，闻着、吸着、咽下血、灰与污垢——我实在厌倦透了。这些可怜的人！他们的勇敢不是我这支笔写得出的。这些天他们来的时候，眼睛发怔，耳朵震聋。炮声的确从昨天下午起就没有停过。据说奥地利人正竭尽全力，要突破到河边、渡过河去。我们在尽力阻拦他们，可我们能做什么呢？根本*没有弹药*！这里的军官们绝望得几乎要哭出来，士兵们心里明白，却照样往前去，带着他们的快活、他们的服从、他们温和的善良——走进那座绿色的地狱去遭屠戮，倘若走运，再从里面出来时，也已肢体残缺、扭曲变形，眼里盛满恐怖。我想，这件事怪不得任何人。在日报上写文章多么容易：德国人备战了而我们没有，过上一两个月，一切都会好起来。……一两个月！这话对我们这些困在这片森林里的人说说看，听听我们怎么笑！……
 > 同时，为了我这身体起见，我正在心里清清楚楚地勾画这地方的一切形貌。这是一幢长长的白房子，两层。前门上方玻璃已经破碎，最上面一级台阶上散落着一堆塌落的砖块。穿过前门便是门厅，伤员在里面多得像苍蝇。穿过门厅向左拐。右手边有一间像是食品储藏室的小屋，满是苍蝇，一开门它们便嗡的一声大乱，变换出种种阵形与花样。挨着它的，是我们的起居室，那讨厌的屋子，总是又脏又闷。再过去是手术室，然后是另一间摆床铺的屋子，然后是厨房。外面右手边是花园，如今被暑气烤得干透，果园里散着一股埋在里头的那些人的气味。左手边，隔着一小片林间空地，就是那森林，永远苍翠、永远闪光。士兵们如今都在战壕里，就是上星期新挖的那些，所以我想，不久我们就会身处炮火的最中心。山脚边的那支炮队一上午都轰轰地打。还有什么？起居室窗外有一台旧水泵。那里还有一堆脏纸和垃圾，苍蝇围聚其上。右手边远处有一座旧谷仓，里面养着几匹马和两头奶牛。我必须把心思钉在这些东西上，因为我知道它们是真实的。你能用手摸到它们；哪怕你走开，它们也还待在原地——不会随着你的脚步跟你一起走。所以我必须紧紧抓住这些无可怀疑的东西。同样，我也乐意想起起居室里的那本书——讲「痴人」的格拉斯先生、雷斯达尔的画、演过《奥赛罗》的师范生们。他们够真实的了，此刻多半正在什么地方安安静静地读书、教书，或者睡觉——我羡慕他们。……
 
 ===Original===
 > A thing that happened this morning disturbed us all. Four soldiers came out of the Forest quite mad. They seemed rational enough at first and said that they’d been sent out of the first line trenches with contusion﻿—one of them had a bleeding finger, but the others were untouched. Then one of them, a middle-aged man with a black beard, began quite gravely to tell us that the Forest was moving. They had seen it with their own eyes. They had watched all the trees march slowly forward like columns of soldiers and soon the whole Forest would move and would crush everyone in it. It was all very well fighting Austrians, but whole forests was more than anyone could expect of them. Then suddenly one of them cried out, pointing with his finger: “See, Your Honour﻿—there it comes!﻿ ﻿… Ah! let us run! let us run!” One of them began to cry. It was very disagreeable. I saw Andrey Vassilievitch who was present glance anxiously through the window at the Forest and then gravely check himself and look at me nervously to see whether I had noticed. The men afterwards fell into a strange kind of apathy. We sent them off to Mittövo in the afternoon.
 
 ===Chinese===
-> 今天上午发生的一件事，让我们大家都不安。四个士兵从森林里出来，完全疯了。起初他们似乎还够清醒，说自己是因震伤从一线战壕里撤下来的——其中一个手指流着血，其余的人却毫发无损。接着，其中一个蓄黑胡子的中年人，一本正经地告诉我们：森林在移动。他们亲眼看见了。他们眼看着所有的树像一列列士兵似的缓缓前进，很快，整座森林就要动起来，把里面的每一个人都压垮。打奥地利人嘛好说，可要打整片森林，这就超出对任何人的合理指望了。随后，其中一个突然伸手指着外面叫喊起来：「长官您看——它来了！……啊！快跑吧！快跑吧！」有一个哭了起来。那场面叫人极不舒服。我看见在场的安德烈·瓦西里耶维奇焦急地朝窗外的森林望了一眼，随即又郑重地克制住自己，紧张地看我，想瞧我注意到了没有。后来，这几个人陷入一种奇怪的木然。下午，我们把他们送往米特沃去了。
+> 今天上午发生的一件事，让我们大家都不安。四个士兵从森林里出来，完全疯了。起初他们似乎还够清醒，说自己是因震伤从一线战壕里撤下来的——其中一个手指流着血，其余的人却毫发无损。接着，其中一个蓄黑胡子的中年人，一本正经地告诉我们：森林在移动。他们亲眼看见了。他们眼看着所有的树像一列列士兵似的缓缓前进，很快，整座森林就要动起来，把里面的每一个人都压垮。打奥地利人嘛好说，可要打整片森林，这就超出对任何人的合理指望了。随后，其中一个突然伸手指着外面叫喊起来：「长官您看——它来了！……啊！快跑吧！快跑吧！」有一个哭了起来。那场面叫人极不舒服。我看见在场的安德烈·瓦西里耶维奇焦急地朝窗外的森林望了一眼，随即又郑重地克制住自己，紧张地看我，想瞧我注意到了没有。后来，这几个人陷入一种奇怪的木然。下午，我们把他们送往米托沃去了。
 
 ===Original===
 > I want now to remember as exactly as possible a strange conversation I had this evening with Semyonov. I came up when it was getting dusk to the bedroom. One of the Austrian batteries was spitting away over the hill but we were not replying. Everything this afternoon has looked as though they were preparing for a heavy attack. Our little window was open and the sky beyond was a sort of very pale green, and against this you could see a flush of colour rising and falling like the opening and shutting of a door. Everything quite silent except the Austrian cannon and a soldier, delirious, downstairs, singing.
@@ -87,7 +87,7 @@
 > （我现在想尽量把我们的谈话一字一句复述出来。）
 > 「克雷洛夫又来过了。」我说。「他告诉尼基京，我们今晚就该走。尼基京问他师里大车够不够，克雷洛夫承认差得远。他承认，倘若这地方能支撑到明晚，情形会大不相同——尽管如此，他还是劝我们走。」
 > 「等到有人下命令叫我们走，我们再走。」谢苗诺夫说。「这也许关系到一百来个人。万一他们真朝这地方开炮，我们来得及用大车把伤员运走。」
-> 「要是大车已经回米特沃去了呢？」
+> 「要是大车已经回米托沃去了呢？」
 > 「那就只好等它们回来。」他答道。
 
 ===Original===
@@ -193,7 +193,7 @@
 ===Chinese===
 > 他给了我最后一句：
 > 「不过，我依旧不会把她让给你。」他说。
-> 我再下楼时，只见一片混乱与喧闹。首先，小小的安德烈·瓦西里耶维奇正同尼基京大声争吵。他俄语说得飞快，我没弄清他抱怨的是什么。只见他那小小的身躯耸起一场勃然大怒，胖乎乎的双手比划个不停，那双眼睛又焦灼又自负，一面还要竭力照看好自己的体面——这光景有几分滑稽。尼基京向我解释，他一直在劝安德烈·瓦西里耶维奇随大车回米特沃去。「用不着我们全都留下。」他说，「那只是白白多担风险——再说，总得有个人押车。」
+> 我再下楼时，只见一片混乱与喧闹。首先，小小的安德烈·瓦西里耶维奇正同尼基京大声争吵。他俄语说得飞快，我没弄清他抱怨的是什么。只见他那小小的身躯耸起一场勃然大怒，胖乎乎的双手比划个不停，那双眼睛又焦灼又自负，一面还要竭力照看好自己的体面——这光景有几分滑稽。尼基京向我解释，他一直在劝安德烈·瓦西里耶维奇随大车回米托沃去。「用不着我们全都留下。」他说，「那只是白白多担风险——再说，总得有个人押车。」
 > 「不是有费奥多尔·康斯坦丁诺维奇（Feodor Constantinovitch）么。」安德烈说，点了一位药剂医士的名，气得结结巴巴。「他、他也够负责的了。」随后，眼见自己闹得有点不成体统，他便摆出一副端庄严正的愠色，末了撂下一句他不走，昂首阔步地去了。
 > 此外还有许许多多纷扰：人们进进出出，一名炮队军官浑身尘土、衣冠不整地露了一面；伤员们照旧昏沉着或昏迷着，用呆滞的眼睛望着渐浓的暮色，在睡梦里激动地说着话。谢苗诺夫叫我去手术室帮忙。接下来的两个钟头里，他做了两台截肢手术，冷静沉着得令人赞叹。做第二台时，那条手臂脱落进盆里，躺在污秽的破布中间，脏白的手指弯曲着，指甲灰暗无光——我突然感到一阵剧烈的恶心。
 > 一名卫生员接替了我，我便走进森林的凉意里。此时，银色的星阵已在枝柯上方摇曳，一轮满月，红而冷，正从山那边升起。过了一阵，我觉得好些了，见一时用不着我，便写下了这篇日记。
@@ -253,7 +253,7 @@
 
 ===Chinese===
 > 许多波尔切斯特岁月里早已忘却的情景回来了。我看见早先那个身影时的清晰程度，着实让我吃惊——那个笨手笨脚、漫不经心的丑男孩，懒洋洋地听别人谈计划，躲在对美的一种模糊的爱恋和一份闲散的想象底下逃避生活；后来是那个男人，依旧笨拙依旧丑，因自知而敏感，因自轻自贱而蹉跎时日——那自轻自贱麻痹了一切努力——却仍旧指望那份闲散的对美的爱恋，能把他拽到某种超乎众人的境地，一味抱怨生活，却从不想法子胜过它；再后来，是战争初起时来到俄国的那个男人，依然以自我为中心，一味沉溺于怯懦的自我剖析，但对新的环境、新的气质、新的机缘，毕竟有了几分回应。然后是这个男人：自觉终于卸掉了前几年那些恼人的累赘，放开自己，堕入爱河，顶礼膜拜，做了几天奇妙的好梦——随后，生平第一次，开始战斗。
-> 我把这一级级台阶看得那样清楚，看见每一个细小的念头、每一个细小的举动、每一次错失或抓住的细小机缘，如何层层累积，直到四个钟头前那惊心动魄的一刻。我仿佛是把波尔切斯特驮在背上，带进了这场战争，而且我看得分明：我们每一个人——玛丽、谢苗诺夫、尼基京、德沃德，我们每一个人——都把*各自的*私史和旧景驮在了*各自的*背上。我相信，战争不是由炮弹和子弹组成的，不是由德国人的溃败与胜利、俄国人的凯旋与弃守、英国人和法国人在海上陆地的战事组成的，也不是由硝烟、创伤和血组成的，而是由亿万个往日的念头、往日的情景组成的：小城乡镇的街道，孤寂的丘冈，幽暗避风的谷地，海的辽阔空阔，纽约、伦敦、柏林的熙攘车马；是的，还有比这些更细小的东西：小小的口角，圣诞节的舞会，夜里的散步，赴宴前的更衣，清晨的醒来，与老友的重逢，疾病，剧院，礼拜，娼妓，贫民窟，板球比赛，孩子们，坐一趟电车，暑天早晨洗个澡，朋友一句突兀的逆耳真话，对上帝的刹那意识。……
+> 我把这一级级台阶看得那样清楚，看见每一个细小的念头、每一个细小的举动、每一次错失或抓住的细小机缘，如何层层累积，直到四个钟头前那惊心动魄的一刻。我仿佛是把波尔切斯特驮在背上，带进了这场战争，而且我看得分明：我们每一个人——玛丽、谢苗诺夫、尼基京、德沃德，我们每一个人——都把*各自的*私史和旧景驮在了*各自的*背上。我相信，战争不是由炮弹和子弹组成的，不是由德国人的溃败与胜利、俄国人的凯旋与弃守、英国人和法国人在海上陆地的战事组成的，也不是由硝烟、创伤和血组成的，而是由亿万个往日的念头、往日的情景组成的：小城乡镇的街道，孤寂的丘冈，幽暗避风的谷地，海的辽阔无垠，纽约、伦敦、柏林的熙攘车马；是的，还有比这些更细小的东西：小小的口角，圣诞节的舞会，夜里的散步，赴宴前的更衣，清晨的醒来，与老友的重逢，疾病，剧院，礼拜，娼妓，贫民窟，板球比赛，孩子们，坐一趟电车，暑天早晨洗个澡，朋友一句突兀的逆耳真话，对上帝的刹那意识。……
 > 还有死亡。……此刻它在我眼里多么清澈！这几个星期里，我一直在琢磨它，追索着死亡这个念头。是这个么？是那个么？是疼痛么？是恐怖么？我怕过它，比如在森林里看见那些尸体的时候，或在尼日涅夫站在雨里的时候。我笑过它，比如随卫生员们出去的那一回。我咒过它，比如玛丽·伊万诺夫娜死去的时候。我也求过它，就像昨夜那样——而每当我离它越来越近，总把它想象成某种高妙的寓意形象，某种可怖的、骇人的、毁天灭地的东西。……可当我自以为终于与它面对面时，我看见的，不过是人与自己面对面罢了。
 
 ===Original===
@@ -264,7 +264,7 @@
 
 ===Chinese===
 > 我写了四个钟头，大车却毫无踪影。……我把一切都照着记忆写下来，因为这些事此刻在我心里这样清晰，可我知道，过后它们就会被改写、被扭曲。
-> 我困倦了。我看见了波尔切斯特的大街，罗泽兰的加思（Garth in Roselands），克林顿（Clinton），特鲁克斯（Truxe），还有最亲爱的拉菲尔（Rafiel）。我走下那座高高的白山冈，深深走进谷地，再沿溪边的路走——房子从那里开始：右边是那座丑陋的卫斯理宗礼拜堂，左边是「以便以谢别墅」，然后是带园子的村舍，然后是小街、邮局、肉铺、路的拐弯处，蓦地——那海湾，渔船泊在锚地，再往外便是海。……英格兰和俄罗斯！为了她们坚强而彼此信赖的联合，我想，我愿献出我的每一滴血、我的每一次心跳。我躺在那里，仿佛看见一边是拉菲尔深绿的巷陌，另一边是彼得格勒闪光的运河、小小的木屋、鞋匠和成团簇拥的树；一边是特鲁克斯之外的海岸，另一边是莫斯科之外积雪的辽阔平原；一边是波尔切斯特的大教堂，另一边是克里姆林宫——她们养育着各自的儿女，直到第一百代，为了同样的希望、同样的信念、同样的渴望。
+> 我困倦了。我看见了波尔切斯特的大街，罗泽兰（Roselands）的加斯，克林顿（Clinton），特鲁克斯（Truxe），还有最亲爱的拉菲尔（Rafiel）。我走下那座高高的白山冈，深深走进谷地，再沿溪边的路走——房子从那里开始：右边是那座丑陋的卫斯理宗礼拜堂，左边是「以便以谢别墅」，然后是带园子的村舍，然后是小街、邮局、肉铺、路的拐弯处，蓦地——那海湾，渔船泊在锚地，再往外便是海。……英格兰和俄罗斯！为了她们坚强而彼此信赖的联合，我想，我愿献出我的每一滴血、我的每一次心跳。我躺在那里，仿佛看见一边是拉菲尔深绿的巷陌，另一边是彼得格勒闪光的运河、小小的木屋、鞋匠和成团簇拥的树；一边是特鲁克斯之外的海岸，另一边是莫斯科之外积雪的辽阔平原；一边是波尔切斯特的大教堂，另一边是克里姆林宫——她们养育着各自的儿女，直到第一百代，为了同样的希望、同样的信念、同样的渴望。
 > 我在太阳底下睡着了，做了几个快乐的梦。
 > 我把最后这几页重读了一遍，发现里面有些相当漂亮的话——什么「献出每一滴血」等等等等。当然，我不是那种人。像我同德沃德这样的人——他在许多方面同我相像，虽然比我坚强，也不在乎别人怎么看他——都太爱剖析、太苛于自省，不会为谁献出多少血；就算献了，那血也值不了多少。
 
@@ -291,7 +291,7 @@ It was a very dark night, but the sky was simply on fire with searchlights and r
 ===Chinese===
 这些就是特伦查德日记里的最后几行字。日记占了第二本练习本大约一半的篇幅。最后几页的笔迹，比前面几页清楚得多，也稳当得多。
 现在，我要把我的记述写得尽量简短。
-8 月 16 日下午，我们都在米特沃，为我们的朋友们焦急万分。莫洛佐夫惊慌得厉害。下午四点钟左右，随大车来的卫生员们告诉我们，我们那座白房子左近地带随时可能遭到猛攻。大车要尽快赶回去，把所有人接走。五点钟左右，大车在莫洛佐夫和戈加的押送下出发了，两人兴奋得快要炸开。我知道，它们最早也要到九点钟才能再回到我们这里，可我实在心神不宁，七点钟光景便走到那座十字架跟前守望。
+8 月 16 日下午，我们都在米托沃，为我们的朋友们焦急万分。莫洛佐夫惊慌得厉害。下午四点钟左右，随大车来的卫生员们告诉我们，我们那座白房子左近地带随时可能遭到猛攻。大车要尽快赶回去，把所有人接走。五点钟左右，大车在莫洛佐夫和戈加的押送下出发了，两人兴奋得快要炸开。我知道，它们最早也要到九点钟才能再回到我们这里，可我实在心神不宁，七点钟光景便走到那座十字架跟前守望。
 那是个非常黑的黑夜，可天空简直烧成了一片：探照灯和信号弹交相辉映，在森林背后煞是壮观，又倒映在河面上。炮击连绵不绝，却听不出远近。到八点半左右，我终于按捺不住这不明就里的煎熬，便下山朝桥头走去。我在那里待了不到十分钟，刚刚望见一发炮弹在对面林子高处炸开，腾起一片壮丽的火光，我们的大车忽然从黑暗里辘辘地冲了上来。我立刻觉出事情不对。马被赶得飞奔，尽管照我想来，此刻已无须这样急。半明半暗里我刚辨认出谢苗诺夫，他就朝我喊了句什么。一辆大车驶过时，我一把抓住了它，险些把戈加撞翻。
 
 ===Original===
@@ -315,7 +315,7 @@ I touched him on the arm and he started, as though he had been very far away.
 “How did Trenchard die?”
 
 ===Chinese===
-随后而来的是一场噩梦，其中的情形我几乎记不得了。据说下午四点钟左右，奥军发起了一次猛攻。七点钟上下，我们的人后撤了、溃散了。他们被一步步压回河边。这时，莫斯科团（Moskovsky Polk）从米特沃出发，发起一场壮丽的反冲锋，把另一个溃散的师重新聚拢起来，终于把奥地利人一直赶回了他们原先的战壕。从九点到十二点，我们身处漩涡的中心。午夜过后，四下又归于沉寂。我们的种种经历，我就不细说了，它们并不全合我眼下的用意。
+随后而来的是一场噩梦，其中的情形我几乎记不得了。据说下午四点钟左右，奥军发起了一次猛攻。七点钟上下，我们的人后撤了、溃散了。他们被一步步压回河边。这时，莫斯科团从米托沃出发，发起一场壮丽的反冲锋，把另一个溃散的师重新聚拢起来，终于把奥地利人一直赶回了他们原先的战壕。从九点到十二点，我们身处漩涡的中心。午夜过后，四下又归于沉寂。我们的种种经历，我就不细说了，它们并不全合我眼下的用意。
 凌晨一点半左右，我看见尼基京站在花园里，望着面前的河对岸，河面上正开始泛起一线极淡的曙色。……
 我碰了碰他的手臂，他一惊，仿佛方才神游到了很远的地方。
 「特伦查德是怎么死的？」
@@ -342,7 +342,7 @@ We were both silent for a long time. Nikitin only once again. “Andrey!﻿ �
 「先生微笑着，望了望谢苗诺夫，轻轻叹了一口气，死了。
 「此刻，我还能听见谢苗诺夫嗓音里的调子。那里面，讥诮、苦涩与温存混在一起，何等奇怪——正是那种格外属于他的、带着几分可鄙的居高临下的温存。
 「那以后，我们没时间久留。我们奇迹般地把大车撤了出来，一个人也没损失。谢苗诺夫的自制与沉着，了不起极了。……」
-我们俩沉默了很久。尼基京后来只又开了一次口。「安德烈！……我的上帝，我会多么想他啊！」他说——而我，深知他曾多少次咒骂这个小个子男人、厌烦他的纠缠，此刻全然懂得了他。「我失去的，比安德烈多得多——多得多。」他说。「我曾经同您谈过一次，伊万·安德烈耶维奇。您会明白的：如今我身边再没有一个人，能把她带到我面前来了。我想，她决不会独自一人来找我。我从来不像他那样需要她。再没有梦了。……」
+我们俩沉默了很久。尼基京后来只又开了一次口。「安德烈！……我的上帝，我会多么想他啊！」他说——而我，深知他曾多少次咒骂这个小个子男人、厌烦他的纠缠，此刻全然懂得了他。「我失去的，远不止安德烈一个人——远不止。」他说。「我曾经同您谈过一次，伊万·安德烈耶维奇。您会明白的：如今我身边再没有一个人，能把她带到我面前来了。我想，她决不会独自一人来找我。我从来不像他那样需要她。再没有梦了。……」
 
 ===Original===
 We were interrupted by Semyonov, who, carrying a lantern, passed us. He saw us and turned back.
@@ -363,5 +363,5 @@ He gave us a careless nod and vanished into the darkness.
 
 ===Chinese===
 「一个也没有。」
-就在他转身之前，我的目光遇上了他的目光。在我眼里，他像一个正凭着全部自制力，强迫自己去迎受一场无可估量的毁灭性丧失迎头撞击的人。
+就在他转身之前，我的目光遇上了他的目光。在我眼里，他像一个正凭着全部自制力，强迫自己去迎受一场无可估量的毁灭性丧失的人。
 他朝我们随意点了点头，消失在黑暗里。

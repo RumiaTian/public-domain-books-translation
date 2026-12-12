@@ -51,7 +51,7 @@ I attempted to explain the force of gravity to him, and by the means of the drop
 “Your own illustration,” he said finally, “proves the falsity of your theory.” He dropped a fruit from his hand to the ground. “See,” he said, “without support even this tiny fruit falls until it strikes something that stops it. If Pellucidar were not supported upon the flaming sea it too would fall as the fruit falls﻿—you have proven it yourself!” He had me, that time﻿—you could see it in his eye.
 ===Chinese===
 「你住在佩卢西达尔的底面，走路永远头朝下？」他讥讽道，「我的朋友，我若信了这个，那才真是疯了。」
-我试着向他解释重力的作用，又借丢下的果子作演示，说明无论如何物体都不可能跌离地球。他听得那样专注，我还以为自己打动了它，启动了一串终将引他部分领悟真相的思路。可我错了。
+我试着向他解释重力的作用，又借丢下的果子作演示，说明无论如何物体都不可能跌离地球。他听得那样专注，我还以为自己打动了他，启动了一串终将引他部分领悟真相的思路。可我错了。
 「你自己举的例子，」他末了说道，「恰恰证明你的理论站不住。」他让一枚果子从手中落到地上。「瞧，」他说，「失去了支撑，连这小小的果子也要一直往下掉，直到撞上什么挡住它的东西。倘若佩卢西达尔不是浮在燃烧之海上面，它也会像果子一样坠落——这是你自己证明的！」这一回可让他问住了我——你从他眼色里就看得出来。
 
 ===Original===
@@ -78,7 +78,7 @@ Ja asked me what Sheol was, and when I explained, as best I could, he said, “Y
 As we talked we had been walking up the canyon down which I had come to the great ocean and the sithic. Ja did his best to dissuade me from returning to Phutra, but when he saw that I was determined to do so, he consented to guide me to a point from which I could see the plain where lay the city. To my surprise the distance was but short from the beach where I had again met Ja. It was evident that I had spent much time following the windings of a tortuous canyon, while just beyond the ridge lay the city of Phutra near to which I must have come several times.
 ===Chinese===
 「我别无他路，雅，」我说，「不过我大可以向你保证：与其去富特拉，我倒宁愿跟着佩里下希奥耳（Sheol）。好在佩里虔诚得很，要我到前一个地方去救他，这可能性实在小得很。」
-雅问我希奥耳是什么，我尽力解释了一番，他说：「你说的是莫洛普阿兹（Molop Az），托着佩卢西达尔的那片燃烧之海。凡是埋进土里的死者都往那里去，被住在那里的个小妖一块一块地搬下莫洛普阿兹。这个我们知道，因为坟墓扒开时，我们发现尸身总被搬走了一部分或者整个没了。所以我们阿诺罗克人把死者安放在高树上，让飞鸟去找他们，一口一口把他们衔到可怖之影之地（Land of Awful Shadow）上方的死亡世界去。要是杀了仇敌，我们就把他的尸身埋进土里，好叫他下莫洛普阿兹。」
+雅问我希奥耳是什么，我尽力解释了一番，他说：「你说的是莫洛普阿兹（Molop Az），托着佩卢西达尔的那片燃烧之海。凡是埋进土里的死者都往那里去，被住在那里的小妖一块一块地搬下莫洛普阿兹。这个我们知道，因为坟墓扒开时，我们发现尸身总被搬走了一部分或者整个没了。所以我们阿诺罗克人把死者安放在高树上，让飞鸟去找他们，一口一口把他们衔到可怖之影之地（Land of Awful Shadow）上方的死亡世界去。要是杀了仇敌，我们就把他的尸身埋进土里，好叫他下莫洛普阿兹。」
 我们说着话，已沿着峡谷往上走——我先前正是从这条峡谷下到大洋和那只西西克（*sithic*）那里去的。雅竭力劝我别回富特拉，但见我心意已决，便答应把我送到一处能望见那座城所在平原的地方。令我吃惊的是，从我再遇雅的沙滩到那里路途很短。显然，我先前尽在曲折峡谷的弯道里兜圈子，费去许多时光，而山脊那一面便是富特拉城，我必定几次三番走到离它很近的地方了。
 
 ===Original===
@@ -124,7 +124,7 @@ I hadn’t heard of anything of that nature, but I thought best not to admit it.
 ===Chinese===
 「你说你自愿回到富特拉，是因为自以为这里比别处强——你可知道，我们博学之士们不断忙着种种了不起的科学研究，下一个被选中交出性命的，说不定就是你？」
 这一类事情我从未听说过，但我想还是不认账为妙。
-「我在这里能有什么危险，」我说，「总不至于大过赤身露体、手无寸铁地闯荡佩卢西达尔的蛮荒丛林或孤寂平原吧。我想，我能回到富特拉已属万幸；实情是我险些死在一头巨大*西西克*的腭间。不，我敢肯定，在这班统治富特拉的智慧生物手中我更安全。至少在我自己的世界里情形如此：在那里，如我这般的人类君临一切，较高的人种对入界的外乡人一概给予保护和款待；我在此地既是外乡人，自然以为会受到同等的礼遇。」
+「我在这里能有什么危险，」我说，「总不至于大过赤身裸体、手无寸铁地闯荡佩卢西达尔的蛮荒丛林或孤寂平原吧。我想，我能回到富特拉已属万幸；实情是我险些死在一头巨大*西西克*的腭间。不，我敢肯定，在这班统治富特拉的智慧生物手中我更安全。至少在我自己的世界里情形如此：在那里，如我这般的人类君临一切，较高的人种对入界的外乡人一概给予保护和款待；我在此地既是外乡人，自然以为会受到同等的礼遇。」
 
 ===Original===
 The Mahar looked at me in silence for some time after I ceased speaking and the Sagoth had translated my words to his master. The creature seemed deep in thought. Presently he communicated some message to the Sagoth. The latter turned, and motioning me to follow him, left the presence of the reptile. Behind and on either side of me marched the balance of the guard.

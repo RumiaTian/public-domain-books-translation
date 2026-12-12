@@ -168,8 +168,6 @@ He looked at his watch. It was ten minutes to nine. It was hard to say where Car
 ===Chinese===
 他看了看表。九点差十分。卡特·蒂普顿此刻人在哪里，很难说；他的贴身男仆多半知道。卡伦把电话指给他，他开始拨一通叫人电话。
 
----
-
 ===Original===
 It was eleven o’clock before he backed his car into the Fleming garage, and the rain had turned to a wet, sticky snow. All the Fleming cars were in, but Rand left the garage doors open. He also left his hat and coat in the car.
 

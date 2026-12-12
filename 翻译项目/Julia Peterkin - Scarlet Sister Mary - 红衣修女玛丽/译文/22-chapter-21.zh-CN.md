@@ -1,4 +1,4 @@
-## XXI / 二十一
+## XXI / 第二十一章
 
 ===Original===
 As the years passed life seemed to divide most of the people Mary knew into two groups: men and women; and the women were all her rivals and competitors, except Maum Hannah. Even her oldest girl child, Seraphine, was pitted against her for the first place in the heart of Budda Ben, although maybe Budda Ben could hardly be counted a man. Certainly Maum Hannah was so old she could hardly be counted a woman. For she lived in another world, seeking only the love of God and Jesus, craving only to do what was pleasing in Their sight. To her, human men were no more than children who needed to be fed and encouraged and warned and pitied.

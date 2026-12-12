@@ -156,8 +156,6 @@ Hanbury told me later that, when we returned, Mansel was rather pale, but I look
 
 *在水槽（the gutter）的尽头，我们发现了一片小小的湖。*
 
----
-
 ===Original===
 
 Now, whilst we were drawing water, we had never gone down to see the pool we had made, and, though we all remembered the sodden condition of the ground on the day I was taken by Ellis, that was nothing to go by, for then no water had been drawn for eighteen or twenty hours. We had, therefore, the bare fact before us that the enemy was making for the first time a truly formidable effort to empty the well﻿—a feat which we had accomplished in less than three days. How long they had been at work, how much water they had drawn, how the results of their labour were comparing with those of ours we could not so much as guess: *but what six men had done eight men could do*; and this indisputable verity, sternly illustrated by the lake at the foot of the combe, bade fair to sap the resolution from which our endeavours sprang.
@@ -262,9 +260,9 @@ Then he told us to mind how we went at the head of the ramp, as well as at the m
 
 吃着饭，他把一旦遇袭该怎么办的路数，勾画了一个大概。
 
-「歇班的那一个睡在囚井里。真有袭击，泰斯特保管把他叫醒。他一醒，便退上壁垒——自然，带着泰斯特——关上边门。他守壁垒，其余的人守坑道。这样一来，敌人便夹在两股火力的中间；只要开枪开得不早，这一仗便是唾手可得。」
+「歇班的那一个睡在囚井里。真有袭击，泰斯特保管把他叫醒。他一醒，便退上坡道——自然，带着泰斯特——关上边门。他守坡道，其余的人守坑道。这样一来，敌人便夹在两股火力的中间；只要开枪开得不早，这一仗便是唾手可得。」
 
-随后他嘱咐我们：在壁垒顶上走，同在坑道口走一样，都要留神脚下，因为他拿几袋土垒起了两座胸墙。
+随后他嘱咐我们：在坡道顶上走，同在坑道口走一样，都要留神脚下，因为他拿几袋土垒起了两座胸墙。
 
 「嗳呀，你哪儿算歇过，」汉伯里嚷道。
 
@@ -332,7 +330,7 @@ For no reason that I can offer, the half hour that followed seems for me to stan
 
 可汉伯里——因为曼塞尔在歇班——一刻也不耽搁。奉他的示下，我们立时退回五码，从左边的墙上另开一条新坑道。
 
-说不出个道理来，随后那半个钟头，在那一整段劳苦愁烦的岁月里，于我竟独自凸立出来；我记得清清楚楚：掘进工每抡一镐时的那一声喘，汗的气味，探照灯的强光，连左边墙上一根撑木上的一个记号，都历历在目。右边，我们白费气力挣来的那五码，不断地嘲弄我们，像诗篇作者的巴珊公牛（the bulls of Bashan），张着嘴瞪视我们；左边，我们那条又长又齐整的坑道，仿佛鬼使神差，要通到另一个世界里去。我看得见汉伯里端着罗盘，听得见他咒骂，因为汗正滴在罗盘面上；抡镐的贝尔落了一空，我记得自己夺过镐来，也落了空。
+说不出个道理来，随后那半个钟头，在那一整段劳苦愁烦的岁月里，于我竟独自凸立出来；我记得清清楚楚：掘进工每抡一镐时的那一声喘，汗的气味，探照灯的强光，连左边墙上一根撑木上的一个记号，都历历在目。右边，我们白费气力挣来的那五码，不断地嘲弄我们，像诗篇作者的巴珊公牛（the bulls of Bashan），张着嘴瞪视我们；左边，我们那条又长又齐整的画廊，仿佛鬼使神差，要通到另一个世界里去。我看得见汉伯里端着罗盘，听得见他咒骂，因为汗正滴在罗盘面上；抡镐的贝尔落了一空，我记得自己夺过镐来，也落了空。
 
 ===Original===
 
@@ -480,7 +478,7 @@ I knew that my strength was failing, and tried to conceal the fact. I fancy the 
 
 我们开始垮了。
 
-我知道自己的力气在漏，竭力遮掩。我想旁人也在遮掩；因为一个人倒下，我们的事业便到了头。骆驼的背早已压断：再添一根稻草，连曼塞尔也驮不动。
+我知道自己的力气在漏，竭力遮掩。我想旁人也在遮掩；因为一个人倒下，我们的事业便到了头。骆驼的背早就该压断了：再添一根稻草，连曼塞尔也驮不动。
 
 ===Original===
 
@@ -498,7 +496,7 @@ I think the hour that followed was the worst I have ever spent. I was so sick an
 
 七点半我去叫他；他举起两只帆布装备袋给我看。
 
-「盗贼的至爱（The Burglar's Delight），」他说，笑了一半。
+「盗贼的至爱（The Burglar's Delight），」他说，半开玩笑地说。
 
 我想回他一个笑，躺下了——却不是为了睡。这便是顶可靠的兆头：大限已近；因为它说明，肉体已经起来反抗这番苦役了。
 
@@ -518,7 +516,7 @@ At half past ten that night our new shaft was two yards deep. Mansel, Hanbury an
 
 汉伯里一瘸一拐走进地牢、我能回去顶他的班时，我真是感激不尽。
 
-我们那条新坑道，是在补全字母 E 最上头的一横：那一竖是第二条坑道，最底下那一横，是最初那条坑道的末五码。可是，因为探了这许多路，工程已是一副不成形状的模样，倒像把干它时的那股狂乱照出了模样。顶板和两壁歪歪扭扭，木料全都支得别扭：木匠的活计如今只配交给巫师；要把这样不规矩的洞子稳稳撑住、挡住，几乎办不到。
+我们如今掘的那条画廊，是在补全字母 E 最上头的一横：那一竖是第二条坑道，最底下那一横，是最初那条坑道的末五码。可是，因为探了这许多路，工程已是一副不成形状的模样，倒像把干它时的那股狂乱照出了模样。顶板和两壁歪歪扭扭，木料全都支得别扭：木匠的活计如今只配交给巫师；要把这样不规矩的洞子稳稳撑住、挡住，几乎办不到。
 
 那晚十点半，新坑道进了两码。曼塞尔、汉伯里和我三个人在干活，因为贝尔刚去叫罗利顶班。四下里静悄悄：曼塞尔停下来呷一口酒，汉伯里在往一根木料上画铅笔线，预备下锯；抡镐的我，正在剔出一粒钻进眼睛的土屑。
 
@@ -569,8 +567,6 @@ What it was I could not imagine, and was just beginning to think that our calcul
 这到底是什么，我想不出来；正开始疑心我们的测算竟把我们带到了井的上头，曼塞尔忽然哽咽一声，一手抓住了我们每人一条胳膊。
 
 「*我的天，我听出来了，*」他喊道，「*前头就是石室。* **他们正在锉铁条。**」
-
----
 
 ===Original===
 

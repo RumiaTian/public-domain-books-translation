@@ -104,7 +104,7 @@ And the old gentleman ran on with some anecdote of the dear dead days in which h
 Mr. Van Norden had taken the ruby in his hand and held it off at arm’s length, and then between two fingers, to the light, that he might the better judge of its beauty. But at the mention of the bonnet-pin he turned to look:
 “Surely, Tristrem, you would not give her that; it’s an opal.”
 ===Chinese===
-「看！」等祖父把胸针交到他手里保管，特里斯特雷姆终于说道。「看！我也有东西给她。」说着他取出一颗尚未镶嵌的红宝石，像一凝块的血。「我要把它镶成戒指，」他解释道，「不过这颗也许可以做帽针；」随后他又拿出一颗绿石头，蒙着一层白翳，中心有一团摇曳的火焰。
+「看！」等祖父把胸针交到他手里保管，特里斯特雷姆终于说道。「看！我也有东西给她。」说着他取出一颗尚未镶嵌的红宝石，像一块凝血。「我要把它镶成戒指，」他解释道，「不过这颗也许可以做帽针；」随后他又拿出一颗绿石头，蒙着一层白翳，中心有一团摇曳的火焰。
 范诺登先生（Mr. Van Norden）把红宝石拿在手里，先伸直手臂远远端详，又用两根指头捏着凑到光前，好把它的美品评得更准。可一听到帽针二字，他转过脸来看：
 「特里斯特雷姆，你总不至于要把这个给她吧；这是颗欧泊（opal）。」
 

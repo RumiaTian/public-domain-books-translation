@@ -184,13 +184,14 @@ Robin shrugged that aside. “I hold to my opinion. But if he suspects﻿—why,
 “It’s a comfortable belief, child. Give you joy of it. I dine with him tomorrow. Be sure, I step warily.”
 
 ===Chinese===
+
 「我看更想揍你一顿。你准是疯了！」
 
 她看出他正窝着一腔火，赶紧设法岔开。「我这次脱身，还得谢谢安东尼爵士。你对此有何高见？」
 
 「你是认为，他掌握了你的秘密？那你先前必定失检得厉害！」
 
-「一丝一毫也没有。我发誓，我没给过他半点起疑的因头。除非——」她皱着眉顿住了。「也就是在威奇恩德（Wych End）同他一起住过的那一小段。仅此而已。」
+「一丝一毫也没有。我发誓，我没给过他半点起疑的因头。除非——」她皱着眉顿住了。「也就是去威奇恩德（Wych End）同他小住的那一小茬。仅此而已。」
 
 罗宾耸耸肩，把这话撇在一边。「我坚持我的看法。不过他若是起了疑——咦，看来他倒有意守口如瓶。」
 
@@ -288,11 +289,12 @@ The stranger tried to break away. “Nothing, sir, I assure you! A matter for my
 The stranger disclaimed quickly, shooting a swift, scared glance up and down the road. Markham’s suspicions grew, and he drew a bow at a venture. “I believe you’re some damned Jacobite, skulking in hiding,” he said.
 
 ===Chinese===
+
 马卡姆先生顿了顿，把来人从头到脚更仔细地打量了一遍。这人周身透着一股神秘气，还隐隐带着些紧张的意味。倘若此公是勋爵大人旧日的同伙，那么从他身上探出些分量不轻的东西来，大有可能。「我是巴勒姆勋爵的朋友。」马卡姆用一种存心叫人放心的口吻说。「赏个脸，随我上我的寓所走一遭吧。」
 
 那生客仿佛整个人往里一缩；他慌忙辞谢了这份抬举：他要见的是勋爵大人本人，旁人一概不干。
 
-马卡姆先生的疑心彻底被勾了起来。他一把攥住生客的胳膊肘，撇开那套哄劝的调子，恶声恶气地说：——「是啊，你急得恨不能马上脱身，是不是？倒说说，你们这号人有什么话要对巴勒姆勋爵讲，竟不能叫旁人听见？」
+马卡姆先生的疑心彻底被勾了起来。他一把攥住生客的胳膊肘，撇开那套哄劝的调子，恶声恶气地说：「是啊，你急得恨不能马上脱身，是不是？倒说说，你们这号人有什么话要对巴勒姆勋爵讲，竟不能叫旁人听见？」
 
 生客挣扎着想脱身。「没什么，先生，我向您保证！是一桩只入勋爵大人私耳的事！求您别扣住我。」
 
@@ -314,7 +316,8 @@ The protestations died away; the stranger went sullenly beside Mr. Markham unti
 “Ask him!” the man replied. “I’m ready to sell his lordship what I hold, but if you, who say you’re a friend of his, are fool enough to give me up, I’ll disclose all I know, and then where will his fine lordship be?”
 
 ===Chinese===
-生客几不可察地一悸，又重新挣了一挣。马卡姆把攥着的那条胳膊攥得更紧，拽着生客沿广场走去。生客惊惶地尖着嗓子抗议；他慷慨激昂地赌咒发誓，说自己绝非詹姆士党人，马卡姆先生却全然不为所动。马卡姆说：——「你若真有关于巴勒姆勋爵的情报要卖，那你走你的，与我无干。若没有——哼，咱们就瞧瞧法律能从你嘴里掏出些什么！」
+
+生客几不可察地一悸，又重新挣了一挣。马卡姆把攥着的那条胳膊攥得更紧，拽着生客沿广场走去。生客惊惶地尖着嗓子抗议；他慷慨激昂地赌咒发誓，说自己绝非詹姆士党人，马卡姆先生却全然不为所动。马卡姆说：「你若真有关于巴勒姆勋爵的情报要卖，那你走你的，与我无干。若没有——哼，咱们就瞧瞧法律能从你嘴里掏出些什么！」
 
 抗议声渐渐息了；生客闷闷地走在马卡姆先生身边，一直走到马卡姆寄宿的宅子跟前。他被引进主人的屋里，被吩咐坐下。两人隔着桌子对面而坐，生客两手捧着他那顶破帽子，眼睛不时朝门口偷偷瞟去。
 
@@ -366,9 +369,10 @@ The stranger said evasively that it had fallen into his hands. He saw no reason 
 The stranger answered in some alarm that of a certainty he could prove nothing, since he could not, for obvious reasons, come into the open. Mr. Markham’s dissatisfaction grew. “I don’t see what use this is. I believe I’d better give you up.”
 
 ===Chinese===
+
 生客先还想虚张声势、百般抵赖，可他心里存着几分怕，那是明摆着的。马卡姆先生耐着性子由他闹了一阵，末了站起身来，意味深长地吐出一句要唤他的仆人来。虚声恫吓顿时变成了哼哼哀告；生客终于从贴身口袋里掏出一封折好的信，马卡姆先生相当急切地一把抢了过去。
 
-信上是五六行字迹娟秀的话，抬头不是别人，正是乔治·默里勋爵（Lord George Murray），内容是拉拢两位绅士投身叛乱的若干指望，两人的姓名只以一个首字母暗示；他终于读到了落款。科尔尼（Colney）这个名字没让马卡姆先生得出任何头绪，生客却绷着脸说：——「这就是我那天瞧见出门兜风的那人的名字。那个自称巴勒姆勋爵的。」
+信上是五六行字迹娟秀的话，抬头不是别人，正是乔治·默里勋爵（Lord George Murray），内容是拉拢两位绅士投身叛乱的若干指望，两人的姓名只以一个首字母暗示；他终于读到了落款。科尔尼（Colney）这个名字没让马卡姆先生得出任何头绪，生客却绷着脸说：「这就是我那天瞧见出门兜风的那人的名字。那个自称巴勒姆勋爵的。」
 
 「这封信怎么落到你手里的？」
 

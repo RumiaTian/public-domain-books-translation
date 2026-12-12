@@ -23,9 +23,6 @@ The man’s face worked.
 那汉子脸上的肉直抽动。
 
 “夫人——我家爵爷——”他哽住了。
-
----
-
 ===Original===
 
 Lady Frances drew nearer.
@@ -41,9 +38,6 @@ Lady Frances drew nearer.
 “快说，约翰！什么——出了什么事？”
 
 “他——不行了！”约翰的声音直发颤。“他——想见您。”
-
----
-
 ===Original===
 
 All the colour ebbed slowly from her face.
@@ -63,9 +57,6 @@ All the colour ebbed slowly from her face.
 “他昨儿夜里——中了枪——了。”约翰垂着头。“我说不出口，夫人。他要您去一趟。”
 
 “中枪！哦，天哪，这么说，咱们昨儿听见的就是这一声！好，好，我立刻就来！且等我片刻！”她转身飞奔上楼去了。
-
----
-
 ===Original===
 
 In three minutes she was back again, seated in the coach. She had commanded John to sit with her. Her eyes were wide.
@@ -93,9 +84,6 @@ John brushed his hand across his eyes.
 约翰抬手在眼前抹了一把。
 
 “那——是爵爷——不肯，夫人，”他淡淡地说。
-
----
-
 ===Original===
 
 Lady Frances burst into tears.
@@ -115,9 +103,6 @@ Lady Frances wept.
 “伯内斯特（Burnest）大夫守了他一整夜，夫人。已经——回天乏术了。”
 
 弗朗西丝夫人垂泪不已。
-
----
-
 ===Original===
 
 Outside the door of my lord’s room she met the surgeon. Eagerly she caught at his arm.
@@ -137,9 +122,6 @@ Burnest took her hand.
 伯内斯特握住她的手。
 
 “求您镇定些，弗朗西丝夫人。子弹打在了要害上。可别叫爵爷难过！”
-
----
-
 ===Original===
 
 She wiped her eyes.
@@ -167,9 +149,6 @@ Burnest opened the door for her.
 “我自然不会。”
 
 伯内斯特替她开了门。
-
----
-
 ===Original===
 
 My lord lay in bed, raised slightly on pillows. He was wrapped in an elegant bed-gown, and he wore his wig. His eyes were closed, but he opened them as Frances entered.
@@ -193,9 +172,6 @@ She bent over him.
 她俯下身去。
 
 “亲爱的、促狭的罗克斯海斯！”她不由自主，泪珠悄悄滚下了面颊。
-
----
-
 ===Original===
 
 Up went his brows.
@@ -215,9 +191,6 @@ Up went his brows.
 “既然你不能替自己哭一场，大卫（David）……”她低声说，拂去了泪珠。
 
 “哭？我？”那微弱的声音透着不屑。“我再满意不过了。”
-
----
-
 ===Original===
 
 John put a chair for her ladyship. Frances sat down.
@@ -241,9 +214,6 @@ Roxhythe allowed her to take his hand. He was staring before him.
 “是谁，大卫？”弗朗西丝夫人对自己竟这般镇定，也自诧异。
 
 “特伦查德（Trenchard）。他当……我要出卖他。……真是个明白人。”罗克斯海斯忽然低低一笑。“是我叫他……开枪的。他……愣住了……愣得他——”他猛地收声，咳了起来。
-
----
-
 ===Original===
 
 Burnest was at his side in a moment. The handkerchief that came away from my lord’s lips was stained red.
@@ -259,9 +229,6 @@ Burnest was at his side in a moment. The handkerchief that came away from my lor
 “先生，求您安静些。”
 
 “那自然。你们要……把这条命……拖长。不巧……我想……把它了结。”
-
----
-
 ===Original===
 
 “Sir﻿—”
@@ -281,9 +248,6 @@ Roxhythe took the restorative. His eyes closed.
 “您一向执拗得很，先生。”伯内斯特含着笑，把一匙药送到他唇边。
 
 罗克斯海斯咽下了那口强心的药。他阖上了眼睛。
-
----
-
 ===Original===
 
 For a long time there was absolute silence. My lord lay in a kind of stupor. Presently a deep furrow appeared between his brows. He began to speak, muttering.
@@ -296,12 +260,9 @@ For a long time there was absolute silence. My lord lay in a kind of stupor. Pre
 
 好半天，四下里静得没有一丝声息。爵爷躺着，昏昏沉沉。不多时，他眉宇间拧起一道深深的竖纹。他喃喃地说起话来。
 
-“……徒劳的……悔恨！……我没有，先生。这里头……从来……没有那回事。您要是……这么想……芬妮……那您就不……认得我。我永远是罗克斯海斯。罗克斯海斯……C. R.……拴在一处。……陛下，我这一……辈子。……”他的声音渐低渐哑。他不安地辗转；那只手烫得厉害。
+“……徒劳的……悔恨！……我没有，先生。这里头……从来……没有那回事。你要是……这么想……芬妮……那你就不……认得我。我永远是罗克斯海斯。罗克斯海斯……C. R.……拴在一处。……陛下，我这一……辈子。……”他的声音渐低渐哑。他不安地辗转；那只手烫得厉害。
 
 “我亲爱的……圣艾尼昂（Saint-Aignan）！……一位做……手套的师傅。蓝的……缠作一处。科尔贝（Colbert）……告诉您了么，夫人？”他睁开了眼睛，眼里闪着一种奇异的、灼灼发烧的光。“等……您……去了……什么都不相干了。更好的一条路。蠢材！……蠢材！……有谁……说过这么一句。更好的一条路！……永远是您……忠实的……仆人，陛下。”他挣扎着用手肘撑起身子。“今天是……克伦威尔（Cromwell）的幸运日！咱们……哪还能……指望打赢？拿出勇气来，陛下！这不是……终局！”
-
----
-
 ===Original===
 
 Burnest put him back on his pillows.
@@ -329,9 +290,6 @@ John put it into his hands, weeping. Burnest measured out a spoonful. The mixtur
 “把那只瓶子递给我！”
 
 约翰哭着递到他手里。伯内斯特量出一匙。药汁从爵爷微启的唇间涓涓淌下。弗朗西丝默默看着，心里如煎。
-
----
-
 ===Original===
 
 The brown eyes opened.
@@ -351,9 +309,6 @@ The brown eyes opened.
 “爵爷，求您千万别说话了！”
 
 “你……多事了，伯内斯特。”那双眼睛傲气凛然。
-
----
-
 ===Original===
 
 “I am sorry, sir. I am responsible for you, you see.”
@@ -373,9 +328,6 @@ Lady Frances laid her hand on the surgeon’s.
 “除了罗克斯海斯自己，谁也对……罗克斯海斯……负不了责。劳您……退下。”
 
 弗朗西丝夫人把手搭在外科大夫的手上。
-
----
-
 ===Original===
 
 “Mr. Burnest, let him have his way. You cannot help now.”
@@ -399,9 +351,6 @@ Burnest shrugged and walked away.
 “您这是惹他激动。求您了，退后些吧！”
 
 伯内斯特耸耸肩，走开了。
-
----
-
 ===Original===
 
 “Another﻿ ﻿… of those﻿ ﻿… who dislike me. I have﻿ ﻿… inspired﻿ ﻿… great love, or great﻿ ﻿… hatred﻿ ﻿… never a﻿ ﻿… lukewarm﻿ ﻿… liking, I thank God!”
@@ -421,9 +370,6 @@ Frances stroked his hand.
 “一点不错，你就是罗克斯海斯。”她含笑道。
 
 “永远如此。他们……巴不得……看我……栽下去。我若还活着，本要让他们瞧瞧，罗克斯海斯……能独自……站得住！可这样……更好。我……就要……去我的主上那儿了。”他的眼睛又合上了。约莫十分钟过后，眼睛重新睁开。那目光却看不见弗朗西丝夫人。
-
----
-
 ===Original===
 
 “It is﻿ ﻿… no laughing matter, Sir!﻿ ﻿… I am﻿ ﻿… too old to be﻿ ﻿… ordered﻿ ﻿… by petty princelings﻿ ﻿… Thank God﻿ ﻿… for Whitehall﻿ ﻿… and my﻿ ﻿… own master. Curse﻿ ﻿… the dolt! Why﻿ ﻿… must he sit﻿ ﻿… in your place?﻿ ﻿… So you will leave﻿ ﻿… me, Chris? After all these﻿ ﻿… years. Did you bring my mask?﻿ ﻿… You know me﻿ ﻿… very well﻿ ﻿… don’t you? You will﻿ ﻿… not stay with me? You make too much﻿ ﻿… out of﻿ ﻿… too little. I regret﻿ ﻿… nothing.﻿ ﻿… The better﻿ ﻿… part﻿ ﻿… the better﻿ ﻿… part.﻿ ﻿… *Cor﻿ ﻿… dieu!* I would choose the same﻿ ﻿… the same.﻿ ﻿…” The brown eyes were frowning. “Why﻿ ﻿… must you sit﻿ ﻿… in his place? Memories﻿ ﻿… only﻿ ﻿… memories.﻿ ﻿… What if I did﻿ ﻿… lose all? The﻿ ﻿… one friend﻿ ﻿… the one friend.﻿ ﻿… Nothing matters﻿ ﻿… save your pleasure, Sir. I am﻿ ﻿… busied with﻿ ﻿… your affairs.” Suddenly he laughed. “They﻿ ﻿… remind me of﻿ ﻿… cabbages!﻿ ﻿… a fruitful topic!” He drew his hand away, passing it across his eyes. “You remember﻿ ﻿… the green hangings﻿ ﻿… don’t you, Chris?” His hand fell away. He looked at Lady Frances’ bowed head. “I﻿ ﻿… have been﻿ ﻿… dreaming. I thought Chris was﻿ ﻿… here. Fanny?”
@@ -439,9 +385,6 @@ Roxhythe was smiling now.
 “哎，亲爱的大卫？”弗朗西丝夫人极力咽住涌到唇边的呜咽。
 
 罗克斯海斯这会儿含着笑。
-
----
-
 ===Original===
 
 “You﻿ ﻿… remember how Chris﻿ ﻿… laughed? It always﻿ ﻿… pleased me. He laughed﻿ ﻿… because I objected﻿ ﻿… to the green﻿ ﻿… hangings. They are gone﻿ ﻿… now. I had them﻿ ﻿… changed. It is﻿ ﻿… eight years. A﻿ ﻿… long time, my﻿ ﻿… dear.”
@@ -461,9 +404,6 @@ Roxhythe was smiling now.
 “那自然。你……从来没能……真正……撇清我……是不是？”
 
 “我永远是——你的朋友，大卫。咱们彼此心里明白。”
-
----
-
 ===Original===
 
 The smile grew.
@@ -487,9 +427,6 @@ The smile grew.
 “*Vraiment*——真的，我就是个磨人精。别让贾斯珀（Jasper）插手……蒙茅斯那头的事！”
 
 “我不会的。”
-
----
-
 ===Original===
 
 “I﻿ ﻿… ought to send﻿ ﻿… some farewell﻿ ﻿… messages. I always﻿ ﻿… disliked﻿ ﻿… the heroic pose﻿ ﻿… off the stage. Do you﻿ ﻿… remember Crewe?”
@@ -513,9 +450,6 @@ The smile grew.
 “我知道你疼过他，亲爱的。我一直都知道。我要是说过什么狠话，实在抱歉得很！”
 
 “我亲爱的……按你的见识……你说得……不差。你……是没法……明白的。”
-
----
-
 ===Original===
 
 She shook her head.
@@ -539,9 +473,6 @@ She shook her head.
 “明白得很，大卫。”
 
 “这正是你……顶迷人的地方。什么……时辰了？”
-
----
-
 ===Original===
 
 She glanced at the clock.
@@ -565,9 +496,6 @@ She glanced at the clock.
 “就是从天涯海角我也会赶来的，大卫。”
 
 “幸好……你离得……近些。要不然，让你……受那样……一路的奔波，我实在……过意不去。屋里……真黑。把帷幔……再拉开些！不……碍事。……”耳语声止了。
-
----
-
 ===Original===
 
 Burnest tiptoed to the bed.
@@ -591,9 +519,6 @@ John crept up to the bed and knelt beside it, his head buried in the coverlet. L
 约翰挨到床前跪了下去，脸埋在被衾里。弗朗西丝夫人把手放在他肩上。
 
 “别伤心，约翰。”她怜惜地说。“你是知道的，他不乐意人这样。”
-
----
-
 ===Original===
 
 Only a strangled sob answered her. Roxhythe moved his hand.
@@ -621,9 +546,6 @@ John carried the hand to his lips, smothering it with kisses.
 “嘘！”罗克斯海斯有气无力地捏了捏他的手指。“芬妮，往后……照应……着他些。”
 
 “我答应你。”
-
----
-
 ===Original===
 
 There was a long, long silence. Nothing broke it save the laboured breathing. John was quiet now, clasping my lord’s hand. Lady Fanny sat very still.
@@ -639,9 +561,6 @@ Half an hour crept by; yet another. Somewhere outside a clock chimed mournfully.
 外科大夫在壁炉那头，怔怔望着红红的余烬。他一动也不动。
 
 半个钟头挨过去了，又是一个。外头什么地方，一口钟哀哀地报着时辰。
-
----
-
 ===Original===
 
 My lord’s eyes opened. There was a faraway look in them not of this world.

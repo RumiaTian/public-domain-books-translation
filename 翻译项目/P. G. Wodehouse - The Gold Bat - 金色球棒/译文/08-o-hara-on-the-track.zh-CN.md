@@ -1,4 +1,4 @@
-## VIII O’Hara on the Track / 八、奥哈拉循迹追查
+## VIII O’Hara on the Track / 第八章 奥哈拉循迹追查
 
 ===Original===
 Tuesday mornings at Wrykyn were devoted—up to the quarter to eleven interval—to the study of mathematics. That is to say, instead of going to their form-rooms, the various forms visited the out-of-the-way nooks and dens at the top of the buildings where the mathematical masters were wont to lurk, and spent a pleasant two hours there playing round games or reading fiction under the desk. Mathematics being one of the few branches of school learning which are of any use in after life, nobody ever dreamed of doing any work in that direction, least of all O’Hara. It was a theory of O’Hara’s that he came to school to enjoy himself. To have done any work during a mathematics lesson would have struck him as a positive waste of time, especially as he was in Mr. Banks’ class. Mr. Banks was a master who simply cried out to be ragged. Everything he did and said seemed to invite the members of his class to amuse themselves, and they amused themselves accordingly. One of the advantages of being under him was that it was possible to predict to a nicety the moment when one would be sent out of the room. This was found very convenient.
@@ -10,13 +10,14 @@ In one corner of the room stood a gigantic globe. The problem—how did it get i
 Moriarty had arranged with O’Hara to set the globe rolling at ten sharp on this particular morning. O’Hara would then so arrange matters with Mr. Banks that they could meet in the passage at that hour, when O’Hara wished to impart to his friend his information concerning the League.
 
 ===Chinese===
-在里金（Wrykyn），星期二上午——直到十点三刻课间休息为止——都奉献给了数学。也就是说，各个班级不去本班教室，而是去登门拜访教学楼顶上那些犄角旮旯——数学教员们惯常潜伏的巢穴——在那儿愉快地消磨两个钟头，或者玩团体游戏，或者在课桌底下看小说。数学既是学校功课中少数几门日后人生还用得着的学问，自然谁也做梦想不到要往那个方向用功，奥哈拉（O’Hara）更是想都不想。奥哈拉有一个理论：他上学校是来享乐的。要在数学课上做功课，在他看来简直是明摆着糟蹋光阴，何况他还在班克斯先生（Mr. Banks）的班上。班克斯先生是那种天生招人捉弄的教员。他的一举一动、一言一语，仿佛都在邀请班上同学自寻其乐，同学们也就当仁不让。在他门下读书的好处之一，是可以分毫不差地预料自己什么时候会被轰出教室。这一点大家觉得非常方便。
 
-奥哈拉的盟友莫里亚蒂（Moriarty），上数学课照例归摩根先生（Mr. Morgan）管教，他的教室正对着班克斯先生的。在摩根先生手下，寻常情形下，单凭一上午功课的正常损耗，还不容易掐算出自己哪一刻被逐出教室，但有一个特定动作永远可靠，必定能收到预期的效果。
+在里金，星期二上午——直到十点三刻课间休息为止——都奉献给了数学。也就是说，各个班级不去本班教室，而是去登门拜访教学楼顶上那些犄角旮旯——数学教员们惯常潜伏的巢穴——在那儿愉快地消磨两个钟头，或者玩团体游戏，或者在课桌底下看小说。数学既是学校功课中少数几门日后人生还用得着的学问，自然谁也做梦想不到要往那个方向用功，奥哈拉（O』Hara）更是想都不想。奥哈拉有一个理论：他上学校是来享乐的。要在数学课上做功课，在他看来简直是明摆着糟蹋光阴，何况他还在班克斯先生（Mr. Banks）的班上。班克斯先生是那种天生招人捉弄的教员。他的一举一动、一言一语，仿佛都在邀请班上同学自寻其乐，同学们也就当仁不让。在他门下读书的好处之一，是可以分毫不差地预料自己什么时候会被轰出教室。这一点大家觉得非常方便。
+
+奥哈拉的盟友莫里亚蒂，上数学课照例归摩根先生（Mr. Morgan）管教，他的教室正对着班克斯先生的。在摩根先生手下，寻常情形下，单凭一上午功课的正常损耗，还不容易掐算出自己哪一刻被逐出教室，但有一个特定动作永远可靠，必定能收到预期的效果。
 
 教室一角立着一个硕大无朋的地球仪。它是怎么进到屋里来的——这个难题耗费了一代又一代里金人的心血。它太大了，绝不可能从门里进来。有人认为整座教学楼是绕着它盖起来的，也有人认为它尚在幼年就被安置在屋里，后来才长大的。把这个问题拿去请教摩根先生，十次有六次意味着立刻离开教室。但若要此事万无一失，还须双手抓紧地球仪，推着它绕轴旋转。这一招向来灵验。摩根先生会从讲台上直冲下来，慷慨激昂地把肇事者训斥一番，随即毫不拖泥带水地勒令他滚蛋。
 
-莫里亚蒂已经和奥哈拉约好，就在这天上午十点整把地球仪转起来。奥哈拉届时再和班克斯先生把事情安排妥当，好让两人能在那个钟点到走廊上碰头——奥哈拉有关于联盟（the League）的消息要透露给朋友。
+莫里亚蒂已经和奥哈拉约好，就在这天上午十点整把地球仪转起来。奥哈拉届时再和班克斯先生把事情安排妥当，好让两人能在那个钟点到走廊上碰头——奥哈拉有关于联盟的消息要透露给朋友。
 
 ===Original===
 O’Hara promised to be at the trysting-place at the hour mentioned.
@@ -168,13 +169,14 @@ There was a large cupboard in the passage, the top of which made a very comforta
 O’Hara related what he had learned from Trevor that morning.
 
 ===Chinese===
+
 楼塔那边越过砾石场地传来悦耳的钟乐。学院大钟开始敲十点。他刚进走廊、带上门，对面教室里便响起一声仿佛丧亲孤魂的咆哮，紧跟着一串字句，其中唯一听得清的是一个名词——「地球仪」，下一刻房门开处，莫里亚蒂走了出来。十点的最后一响正从大钟里嗡嗡传出。
 
 走廊里有一口大橱柜，柜顶是个很舒服的座位。两人爬上去，开始谈正事。
 
 「你到底要告诉俺什么呀？」莫里亚蒂问。
 
-奥哈拉把当天早晨从特雷弗（Trevor）那里听来的消息讲了一遍。
+奥哈拉把当天早晨从特雷弗那里听来的消息讲了一遍。
 
 ===Original===
 “An’ do ye know,” said Moriarty, when he had finished, “I half suspected, when I heard that Mill’s study had been ragged, that it might be the League that had done it. If ye remember, it was what they enjoyed doing, breaking up a man’s happy home. They did it frequently.”
@@ -188,7 +190,8 @@ O’Hara related what he had learned from Trevor that morning.
 “We must catch ’em,” said Moriarty. Like O’Hara, he revelled in the prospect of a disturbance. O’Hara and he were going up to Aldershot at the end of the term, to try and bring back the light and middleweight medals respectively. Moriarty had won the lightweight in the previous year, but, by reason of putting on a stone since the competition, was now no longer eligible for that class. O’Hara had not been up before, but the Wrykyn instructor, a good judge of pugilistic form, was of opinion that he ought to stand an excellent chance. As the prizefighter in *Rodney Stone* says, “When you get a good Irishman, you can’t better ’em, but they’re dreadful ’asty.” O’Hara was attending the gymnasium every night, in order to learn to curb his “dreadful ’astiness,” and acquire skill in its place.
 
 ===Chinese===
-「你晓得不，」他讲完后莫里亚蒂说，「俺一听说米尔（Mill）的书房被人抄了，就猜到八成是联盟干的。你要是还记得，拆散人家的安乐窝正是他们最爱干的赏心乐事。他们常干这个。」
+
+「你晓得不，」他讲完后莫里亚蒂说，「俺一听说米尔的书房被人抄了，就猜到八成是联盟干的。你要是还记得，拆散人家的安乐窝正是他们最爱干的赏心乐事。他们常干这个。」
 
 「可俺实在想不通他们干吗对特雷弗下手。」
 
@@ -228,9 +231,10 @@ It seemed hours before anything happened. He was, indeed, almost giving up the t
 O’Hara could hear them groping their way past him. He waited no longer. It is difficult to tell where sound comes from in the dark. He plunged forward at a venture. His hand, swinging round in a semicircle, met something which felt like a shoulder. He slipped his grasp down to the arm, and clutched it with all the force at his disposal.
 
 ===Chinese===
-一连三个下午，奥哈拉和莫里亚蒂把丘原梳了个遍，回回空手而归。第四天，快到锁门时分，奥哈拉在戴氏宿舍（Day’s）的格雷格森（Gregson）那儿喝过茶，正要去体育馆赴与莫里亚蒂的拳击之约，忽然有人飞快地从他身边跑过，朝寄宿宿舍的方向去了。天几乎黑透了——白昼还短着呢——他没认出那个奔跑的人。可那人究竟是从哪儿冒出来的，倒叫他有点纳闷。奥哈拉走得离学院大楼的墙根很近，那人正是从墙和他之间穿过去的。而他竟没听见脚步声。随即他明白了，只觉脉搏一紧：他踩上线索了。楼底下有一个大地窖般的地下室，用作储藏椅子的库房，除了颁奖日或类似场合要用椅子，从不开启。照理其余时候都该上着锁，实际从来没锁过。那扇门就在他站的地方旁边。他正站在那儿，又有六条影影绰绰的人影结成一簇，从他身边飞掠而过，其中一个几乎擦着他的身子。有一瞬他想拦住那人，但还是决定不拦。他等得起。
 
-第二天下午，一下课他就溜进了地下室。地窖里漆黑如沥青。他在门边占了个位置。
+一连三个下午，奥哈拉和莫里亚蒂把丘原梳了个遍，回回空手而归。第四天，快到锁门时分，奥哈拉在戴氏宿舍（Day』s）的格雷格森（Gregson）那儿喝过茶，正要去体育馆赴与莫里亚蒂的拳击之约，忽然有人飞快地从他身边跑过，朝寄宿宿舍的方向去了。天几乎黑透了——白昼还短着呢——他没认出那个奔跑的人。可那人究竟是从哪儿冒出来的，倒叫他有点纳闷。奥哈拉走得离学院大楼的墙根很近，那人正是从墙和他之间穿过去的。而他竟没听见脚步声。随即他明白了，只觉脉搏一紧：他踩上线索了。楼底下有一个大地窖，用作储藏椅子的库房，除了颁奖日或类似场合要用椅子，从不开启。照理其余时候都该上着锁，实际从来没锁过。那扇门就在他站的地方旁边。他正站在那儿，又有六条影影绰绰的人影结成一簇，从他身边飞掠而过，其中一个几乎擦着他的身子。有一瞬他想拦住那人，但还是决定不拦。他等得起。
+
+第二天下午，一下课他就溜进了地窖。里面漆黑如沥青。他在门边占了个位置。
 
 仿佛过了几个钟头也没动静。他确实都快要认栽放弃这桩买卖了，忽有一线亮光刺破他面前的黑暗，一个人影从门里闪了进来。紧接着第二条人影影影绰绰地出现，随后光又被关上了。
 

@@ -40,7 +40,7 @@ Joviality radiated from him: it was infectious. The children felt that some happ
 >
 > 哦，给俺点*工夫*把那家伙放倒。
 >
-> 你是个腌臜的黑名单贩子，刚从纽约回来，
+> 你是个腌臜的黑球船水手，刚从纽约回来，
 >
 > 哟嗬！把那家伙放倒，
 >

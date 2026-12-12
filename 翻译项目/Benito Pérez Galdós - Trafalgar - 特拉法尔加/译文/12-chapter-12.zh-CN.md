@@ -1,4 +1,4 @@
-## XII
+## XII / 第十二章
 
 ===Original===
 When the mind had sufficiently recovered from the shock and excitement of battle, and had time to turn from “the pity of it” and the chill of terror left by the sight of that terrific struggle, those who were left alive could see the hapless vessel in all its majesty of horror. Till now we had thought of nothing but self-defence, but when the firing ceased we could turn our attention to the dilapidated state of the ship, which let in the water at a hundred leaks and was beginning to sink, threatening to bury us all, living and dead, at the bottom of the sea. The English had scarcely taken possession when a shout arose from our sailors, as from one man:
@@ -8,7 +8,8 @@ When the mind had sufficiently recovered from the shock and excitement of battle
 All who were able flew to the pumps and labored hard at them; but these ineffectual machines turned out much less water than poured in. Suddenly a shriek even more appalling than any we had heard before filled us with horror. I have said that the wounded had been carried down into the hold which, being below the water line, was secure from the inroads of the cannon shot. But the water was fast gaining there, and some sailors came scrambling up the hatchways exclaiming that the wounded were being drowned. The greater part of the crew hesitated between continuing to pump and running down to rescue the hapless wretches; and God knows what would have happened if an English crew had not come to our assistance. They not only carried up the wounded to the second and third deck but they lent a hand at the pumps and their carpenters set to work to stop the leaks in the ship’s sides.
 
 ===Chinese===
-等心神从战斗带来的震动与激荡中稍稍恢复，有了余裕从「可怜可叹」的痛惜、从目睹那场可怕厮杀后残留的恐惧寒栗中转过念头，劫后余生的人们才得以看清这条不幸战舰骇人惨象的全貌。直到此刻，我们心心念念的只有自保；待到炮声止息，我们才顾得上留意这船破败的光景：上百处漏洞往里灌水，船身已经开始下沉，威胁着要把我们所有人，不分死者生者，一股脑儿埋进海底。英国人刚刚接管完毕，我们的水手中间便爆出一声呐喊，万众一口：
+
+等心神从战斗带来的震动与激荡中稍稍恢复，有了余裕从“可怜可叹”的痛惜、从目睹那场可怕厮杀后残留的恐惧寒栗中转过念头，劫后余生的人们才得以看清这条不幸战舰骇人惨象的全貌。直到此刻，我们心心念念的只有自保；待到炮声止息，我们才顾得上留意这船破败的光景：上百处漏洞往里灌水，船身已经开始下沉，威胁着要把我们所有人，不分死者生者，一股脑儿埋进海底。英国人刚刚接管完毕，我们的水手中间便爆出一声呐喊，万众一口：
 
 “快去水泵！”
 
@@ -122,7 +123,8 @@ My master could not control his emotion and as, at his advanced age, presence of
 And his fortitude holding out no better than my master’s he made no attempt to conceal his anguish of grief; he covered his face with his hands and wept with the pathetic frankness of incontrollable sorrow for his leader, his guardian, and his friend.
 
 ===Chinese===
-我主人再也把持不住自己的感情；他年事已高，逢此骇人时刻，心神本就难以镇定，想起那些殒命的旧友，竟流下几滴眼泪，受了一回小小的屈辱。眼泪于高贵的灵魂并非有失体面；相反，与坚毅的品性相配，倒显出细腻情感的美妙浸润。我主人的泪是男子汉的泪，是在尽完水职责分之后洒下的；可他急急从这阵悲恸的发作中挣脱出来，一心想回敬英国人一记同等分量的痛楚，好还报他加给自己的苦楚，便说道：
+
+我主人再也把持不住自己的感情；他年事已高，逢此骇人时刻，心神本就难以镇定，想起那些殒命的旧友，竟流下几滴眼泪，受了一回小小的屈辱。眼泪于高贵的灵魂并非有失体面；相反，与坚毅的品性相配，倒显出细腻情感的美妙浸润。我主人的泪是男子汉的泪，是在尽完水手职分之后洒下的；可他急急从这阵悲恸的发作中挣脱出来，一心想回敬英国人一记同等分量的痛楚，好还报他加给自己的苦楚，便说道：
 
 “你们想必也吃了亏，折了几位显赫的人物吧？”
 
@@ -226,9 +228,10 @@ Don Alonzo did not heed me, and if I may trust my memory he merely said without 
 My master looked at the sea, at the boats, at the men who were blindly and desperately leaping overboard; I looked anxiously for Marcial and called him as loudly as I could shout. At the same time I seemed to lose all consciousness of where I was and what was happening. I turned giddy and I could see nothing. To tell how I was saved from death I can only trust to the vaguest recollections, like the memory of a dream, for in fact I fairly swooned with terror. A sailor, as I fancy, came up to Don Alonso while I was speaking to him; in his strong arms I felt myself lifted up and when I somewhat recovered my wits I found myself in one of the boats, propped up against my master’s knees, while he held my head in his hands with fatherly care and kindness. Marcial held the tiller and the boat was crowded with men.
 
 ===Chinese===
+
 乌里亚尔特和希斯内罗斯上了英国舰长的小艇；他们劝我主人同行，他却执意不肯，说自己要最后一个离开这艘下沉的船。我得承认，这叫我心里着实不安：那股起初给我壮胆的血性爱国热忱，到这时早已蒸发干净，我一心只想逃命，而待在一条正往下沉的船上，显然不是通向这个可嘉目标的最佳办法。我的害怕也并非无凭：人员还没撤下一半，一声低沉的惊惶吼啸便滚遍了全船。
 
-“船要沉了——小艇，快上小艇！”有人喊道；众人一窝蜂涌向船舷，个个急切地张望小艇归来。一切工作与秩序尽数撂下，伤员被忘了个干净；几个已被抬上甲板的伤号，发着癔症似的拖着身子挪到舷边，找空子要往海里跳。舱口里传上来一声凄厉的尖叫——我此刻落笔，仿佛还能听见它——它冻住了我血管里的血，令我毛发倒竖。那声音来自最底层甲板上的可怜人：他们已觉出大水涨上来要淹死他们了，徒声呼救——向天主还是向人——谁说得清！向人呼救确实是徒然，因为人人自顾不暇。他们疯狂地跳进小艇，黑暗中的这场混乱更碍了事。只有一个人，身处危险之中全然镇定，仍留在大舱里，对周遭发生的一切置若罔闻，来回踱步，沉入深思，仿佛脚下踏的船板并未正急速沉入脚下的深渊。这就是我的主人。我跑过去，要把他从恍惚中唤醒。“先生，”我喊道，“我们要淹死了！”
+“船要沉了——小艇，快上小艇！”有人喊道；众人一窝蜂涌向船舷，个个急切地张望小艇归来。一切工作与秩序尽数撂下，伤员被忘了个干净；几个已被抬上甲板的伤号，发着癔症似的拖着身子挪到舷边，找空子要往海里跳。舱口里传上来一声凄厉的尖叫——我此刻落笔，仿佛还能听见它——它冻住了我血管里的血，令我毛发倒竖。那声音来自最底层甲板上的可怜人：他们已觉出大水涨上来要淹死他们了，徒劳呼救——向天主还是向人——谁说得清！向人呼救确实是徒然，因为人人自顾不暇。他们疯狂地跳进小艇，黑暗中的这场混乱更碍了事。只有一个人，身处危险之中全然镇定，仍留在大舱里，对周遭发生的一切置若罔闻，来回踱步，沉入深思，仿佛脚下踏的船板并未正急速沉入脚下的深渊。这就是我的主人。我跑过去，要把他从恍惚中唤醒。“先生，”我喊道，“我们要淹死了！”
 
 堂阿隆索没有理会我；如果我的记忆靠得住，他只头也不回地说了一句：
 

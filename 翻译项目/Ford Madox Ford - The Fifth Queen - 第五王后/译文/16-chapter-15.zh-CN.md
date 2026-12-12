@@ -8,7 +8,7 @@ It was quiet and warm in the long and light aisles: there was a faint smell of s
 The old knight was flustered because it was many days since the King had deigned to come in the morning, and there were many beasts to show him. In his steel armour, from which his old head stood out benign and silvery, he strutted stiffly from cage to cage, talking softly to his horses and cursing at the harnessers. Cicely Elliott sat on a high stool from which she could look out of window and gibed at him as he passed.
 
 ===Chinese===
-这马厩号称国王厩苑中最壮丽的所在：曾三度拆毁，又三度照画家荷尔拜因（Holbein）的设计重建。厩屋合成方庭的三面：第四面通向一片大围场，属御苑的一部，马匹在其中奔腾，母马领着马驹驰逐。那天早晨，乳白云间透出一抹日光：灰衣马童胸前绣着双玫瑰，正在大四方场上铺沙——四场夹在厩屋之间，围着白色栅栏，战马便在场中受驾驭调教。厩屋两翼各长四分之一英里，灰色石砌，顶上苫着灯心草——草料取自沿河连绵的大草滩——顺着每面山墙耸起一簇簇奇峰，状如灌木。右侧是母马、贵妇们骑用的乘用小马和马鞍房；左侧是驮兽、神父们骑的骡子和安放马饰的位置；正中，在储放草料的巨大谷仓两侧，是国王亲自骑乘或垂青的快步马与种马的厩位；这类巨兽共有两百匹：每匹各居厩舍中的一具笼子——因为许多巨兽撕人，也互相撕咬。每具笼门上写着马名，如布莱恩爵士、博尔斯爵士或老利奥——还有各马降生时对应的星座符号、由此推得的宜骑与凶险的月份，以及能防女巫、男巫或邪祟对巨兽施咒的五角符。马衣与厩甲涂着油脂防锈，用滑轮悬在各厩位前；磨亮的护颈甲自墙面一路伸出，长长一列，在门道上方起伏蜿蜒，直伸到远处；末端悬着额上带闪亮尖刺的面甲，眼孔雕空，鼻孔之处留白，望去宛如一列独角兽头骨排成的拱廊。
+这马厩号称国王厩苑中最壮丽的所在：曾三度拆毁，又三度照画家荷尔拜因（Holbein）的设计重建。厩屋合成方庭的三面：第四面通向一片大围场，属御苑的一部，马匹在其中奔腾，母马领着马驹驰逐。那天早晨，乳白云间透出一抹日光：灰衣马童胸前绣着双玫瑰，正在大四方场上铺沙——四方场夹在厩屋之间，围着白色栅栏，战马便在场中受驾驭调教。厩屋两翼各长四分之一英里，灰色石砌，顶上苫着灯心草——草料取自沿河连绵的大草滩——顺着每面山墙耸起一簇簇奇峰，状如灌木。右侧是母马、贵妇们骑用的乘用小马和马鞍房；左侧是驮兽、神父们骑的骡子和安放马饰的位置；正中，在储放草料的巨大谷仓两侧，是国王亲自骑乘或垂青的快步马与种马的厩位；这类巨兽共有两百匹：每匹各居厩舍中的一具笼子——因为许多巨兽撕人，也互相撕咬。每具笼门上写着马名，如布莱恩爵士、博尔斯爵士或老利奥——还有各马降生时对应的星座符号、由此推得的宜骑与凶险的月份，以及能防女巫、男巫或邪祟对巨兽施咒的五角符。马衣与厩甲涂着油脂防锈，用滑轮悬在各厩位前；磨亮的护颈甲自墙面一路伸出，长长一列，在门道上方起伏蜿蜒，直伸到远处；末端悬着额上带闪亮尖刺的面甲，眼孔雕空，鼻孔之处留白，望去宛如一列独角兽头骨排成的拱廊。
 
 漫长而明亮的通道里温暖而宁静：微微有一股马厩的鹿角粉气味，还有豆子被从容咀嚼的声响。远处的厩间不时传来一阵轰响——那是御玺大臣前一日进献国王的两匹未经调教的种马，正在各自的笼厩里踢踹滑门的大木横闩。
 
@@ -352,7 +352,7 @@ He leant back upon his rail. His round and boding eyes avoided her face.
 
 他向后倚在栏杆上。他那双圆而含着凶兆的眼睛避开了她的脸。
 
-“你们俩合夥毁了我的早晨，”他咕哝道。先是老罗奇福德不中用。一个人看看自己的马儿奔跑，难道就非得想起衰朽与死亡不成？他要这个做什么？“嗳呀，我请你来是要说些愉快的闲话，”他末了说。
+“你们俩合伙毁了我的早晨，”他咕哝道。先是老罗奇福德不中用。一个人看看自己的马儿奔跑，难道就非得想起衰朽与死亡不成？他要这个做什么？“嗳呀，我请你来是要说些愉快的闲话，”他末了说。
 
 ===Original===
 She pleaded: “Sir, I knew not that Pole was a traitor. Before God, I would now that he were caught up. But assuredly a way could be found with the Bishop of Rome.﻿ ﻿…”

@@ -64,8 +64,6 @@ Softly, but not too softly for Disbro’s excellent ears. Disbro chuckled.
 
 “那一段我会，”普兰特简短地说，“沃尔弗拉姆献给金星的颂歌，出自《汤豪舍》（*Tannhauser*）。”
 
----
-
 ===Original===
 It had started him thinking again. Gwen had played it so often on her violin. Played it and sung it. Those were the days he hadn’t known she was married, down in her red-and-gold apartment in the Artists Quarter. He’d been sculpting her﻿—she’d had the second best figure he ever saw. Then he found out about her husband, for the husband burst in upon them. The husband had tried to kill Planter, but Planter had killed the husband. And Gwen had sworn his life away.
 “Check elapsed time,” Disbro bade him.
@@ -122,8 +120,6 @@ Planter hadn’t thought about it lately. But suddenly he knew that he did want 
 普兰特近来没想过这个。可他忽然明白，自己确实想活。他家是出了名的长寿人家。祖父活到一百零七岁，还自称记得第二次世界大战结束的情形。
 
 “还有六天可以琢磨，”迪斯布罗正说着，“然后我们就试一把。活着落地，我们便笑。试的时候死了，也就什么都不用操心了。浮上这儿来，行吗？接你的班。我要小睡一会儿。”
-
----
 
 ===Original===
 Through choking steam, white and ever-swirling, drove the silvery cigar that was the ninth rocket ship to attempt to voyage across space. From its snout blossomed sudden flame, blue and red and blue again﻿—rocket counterblasts that were designed to act as brakes. They worked, somewhat. The speed cut from bullet-rate to falling-rate. From falling-rate to flying-rate. Then, of a sudden, partial clarity around it. Within an upper envelope of blinding vapors, Venus had a thinner atmosphere, partially transparent. Below showed a surface of fluffy greens, all sorts of greens﻿—lettuce, apple, olive, emerald, spinach, sea greens. Vegetation, plainly, and lots of it. The ship, steadying in its plunge like a skilled diver, nosed across toward a wet, slate-dark patch that must be open ground. From the stern, where rocket tubes had ceased blazing, broke out a massive expanse of fabric﻿—a parachute. Another and another. Down floated the craft, thudding, at last, upon its resting place.
@@ -191,8 +187,6 @@ Planter clapped Max on the big shoulder. “It’ll be all right,” he reassure
 
 普兰特拍拍马克斯宽大的肩膀。“没事的，”他安抚这大个子，“给我拿把扳手来，行吗？紧管套用的那把长柄的就成。”
 
----
-
 ===Original===
 He scrambled up along the levers, which made a ladder of sorts. The hatch to the engines had to be loosened with the wrench. Beyond, as Max had sagely warned him, it was stiflingly hot. He avoided gleaming, sweltering tubes and housings, scrambling to where a four-foot circle of nuts showed in the bulkheading. This would be the plate that closed the central stern, among the rear rocket-jets. He began to loosen one.
 “Stop that, you fool!” It was Disbro, who had climbed after him and was watching. “Who knows about this lower atmosphere of Venus?”
@@ -259,8 +253,6 @@ Max, beside him, gave a sort of gurgling bellow of surprise and fear.
 
 “呃——！什么东西抓住迪斯布罗先生了！”
 
----
-
 ===Original===
 For once, Max was being articulate. For once, Disbro was being silent.
 Glancing down, Planter saw the slender, elegant figure writhed close against the metal hull, clutching with both hands the grab-iron. Disbro stared groundwards, and what could be seen of his face was as white as a wood-boring grub. One of his legs was drawn up, knee bracing upon the plates, the other stretched out grotesquely, as if to point a toe at something in the muck.
@@ -290,7 +282,7 @@ Planter seemed to be thinking in two compartments. One set of thoughts dictated 
 Cut free! That was it. He had a knife, in the side pocket of his coveralls.
 
 ===Chinese===
-它当即撒开迪斯布罗，狂乱地挥舞起来。光亮的体表上进出血来——金星的血是红的，普兰特心念一动，正如金星的草木是绿的。迪斯布罗发出一声哽咽的咕噜，也许是道谢，也许是松了口气，也许是又在攒劲。片刻之后，他已像猴子般攀上了普兰特的绳索。
+它当即撒开迪斯布罗，狂乱地挥舞起来。光亮的体表上迸出血来——金星的血是红的，普兰特心念一动，正如金星的草木是绿的。迪斯布罗发出一声哽咽的咕噜，也许是道谢，也许是松了口气，也许是又在攒劲。片刻之后，他已像猴子般攀上了普兰特的绳索。
 
 可普兰特没跟上去。他打伤的那条肢体正缩回视线之外，像虫子钻回洞里；但又有两条一模一样的，已经咬住了他的脚和膝盖。
 
@@ -341,8 +333,6 @@ Words that Planter understood!
 普兰特竟听得懂这些话！
 
 “你这蠢货，”持弩的姑娘说，“你这下三滥的蠢货。”
-
----
 
 ===Original===
 Disbro, barely able to stir for shock and weariness, climbed only a few hand’s breadths out of danger before he must stop and wheeze for breath. At last he could make himself heard:
@@ -437,8 +427,6 @@ Rain began to fall, fat drops the size of marbles.
 
 “没有姑娘，”马克斯说，“可我看见了。”
 
----
-
 ===Original===
 The rain that drove Disbro and Max back into their shelter filtered through layers of leafage, beginning to wash the mud from Planter’s clothing. He stared again at his rescuer.
 “I seem to have understood what you said,” he managed at last.
@@ -523,8 +511,6 @@ Planter, following, peered with wonder and caution. He saw a body larger than hi
 
 “快点，”她隔着玫瑰色的肩膀朝普兰特厉声说，“把缴获带上。他总有同伙，可不能叫他们撞见我们。”
 
----
-
 ===Original===
 Her tone was still reminiscent of Disbro speaking to Max. Planter’s ravenous curiosity was at last completely overridden. “Young lady,” he said flatly. “I’m not prepared to endure any more﻿—”
 She suddenly screamed, not like a warrior but like any girl who is mortally frightened.
@@ -587,8 +573,6 @@ Planter’s heart warmed to her. “Thanks for your kind words,” he smiled bac
 普兰特的心朝她暖了过来。“多谢你吉言，”他回以微笑，“不过我干的，是个男人都会干。”
 
 “男人全是奴隶，”她一句话惊得他一怔，“等我带你回巢窟（the Nest），你准叫其他女武士们大开眼界。”
-
----
 
 ===Original===
 Disbro, standing on the glass port-pane that was now floor for the control-room, labored and cursed at his keyboard. He pressed one, two, an octave. The nosed-over ship stirred, but did not rise.
@@ -692,8 +676,6 @@ To the Venusian chief he said: “I think I’ll muscle in on your territory.”
 
 对那金星人头领，他说：“我看，我要到你们的地盘上插一脚。”
 
----
-
 ===Original===
 Mara, the crossbow-girl, brought Planter to the place she called the Nest.
 It was hollowed out in the thickest part of the towering jungle, as a rabbit’s form is hollowed among tall grasses. The floor was of plaited and pressed withes, supported on stumps and roots of many tall growths. Rounding upward and outward from this were walls, also of wooden poles and twigs, woven into the growing tangle. The roof was similarly made, but strengthened and waterproofed with earth, dried and baked by some sort of intense heat.
@@ -751,8 +733,6 @@ True enough, Planter was dark of complexion, with black curls and ruddy tan jaws
 
 “地球？”她复述了一遍，“你从那儿来？咦，我们大伙儿也都是啊。”
 
----
-
 ===Original===
 Down a trail went a patrol of Skygors. Among them, not much under them in size, tramped Max. His broad shoulders bore a great burden of supplies from the ship. At the head of the procession, next to the chief, walked Disbro.
 As someone else was saying to Planter at almost the same moment, the chief Skygor boomed to Disbro: “You are not like men we know.”
@@ -776,8 +756,6 @@ Disbro understood only part, and took exception to that. “I’m no slave of yo
 “不。是对等的人。我们早就需要对等的男人，好去宰了那些野姑娘。”
 
 “你瞧见了吧，迪斯布罗先生？”马克斯在后头搭腔。
-
----
 
 ===Original===
 David Planter was embarrassed.
@@ -918,6 +896,8 @@ Mara studied the massed logs that made a rough raft. “Skygor work. And eke the
 
 玛拉端详着那堆拼成粗陋木筏的圆木。“斯凯戈的手笔。还有你飞船上捆的那圈铁丝绳。”
 
+“他们叫斯凯戈抓走了？抓去当奴隶？”普兰特又爬了下来。他的手摸向腰间的斯凯戈手枪，脸色紧绷发白。“我要把他们救回来。你说的那座沼泽城在哪儿？”
+
 ===Original===
 She pointed. “Not far. But the way is perilous. The trails throng with Skygors, and there is the spell.”
 “That sounds like some old superstition,” snorted Planter. “I’m not afraid of Skygors. I killed two today.”
@@ -980,8 +960,6 @@ Just beyond them the branches thinned out over a great open space in the jungle.
 她起身，两人再度上路。又走了一程，她再次停住，抬手一指。
 
 就在前方，枝叶稀疏下去，露出丛林间一大片空旷。铺天盖地的白雾穹顶下，横陈着斯凯戈的沼泽城。
-
----
 
 ===Original===
 Planter, gazing in wonder at the strange city, thought of old Venice, or of a beaver colony in a diked pond. Before and beneath him was a quiet greeny-clear body of water. Around its rim grew shrubs, bushes and huge reeds, their roots clasping the great facing of white rock which apparently paved the banks and bottom of the pool. In the water itself, poking above the surface in little pointed clusters and plainly visible where they extended beneath, were the houses of the Skygors.
@@ -1076,8 +1054,6 @@ Meanwhile, he was falling, through branches and leafage, to splash clumsily into
 
 紧接着他正往下坠，穿过枝叶，笨重地扑通落进泥潭水里。噪声戛然而止。斯凯戈围了上来，蹼手牢牢抓住他，而他早已被榨干，只庆幸那一片安静，无力反抗。
 
----
-
 ===Original===
 He may have fainted. Later on, he could not be sure. But his next clear memory was of lying in one of the inflated paddle-boats, in which sat Skygors with weapons. There also sat Disbro, watching him intently.
 “Disbro!” muttered Planter. “They got you, too?”
@@ -1092,7 +1068,7 @@ Planter studied Disbro. “Easy does it,” he said softly. “Better not act as
 
 “迪斯布罗！”普兰特咕哝，“你也叫他们逮了？”
 
-“不，可没‘也把你逮了’，”迪斯布罗学着他腔调，“我跟他们搭伙了，明白吗？”
+“不，可没‘也把我逮了’，”迪斯布罗学着他腔调，“我跟他们搭伙了，明白吗？”
 
 普兰特坐起来，两只斯凯戈把武器抽出一半，警告他。“我还当你被俘了，”他含含糊糊地说。
 
@@ -1121,6 +1097,8 @@ Inside, he found himself in a large bare room with dry, roughcast walls. Disbro 
 
 船把他们送到一座巨大圆筒建筑水线处的一个门洞前。迪斯布罗同他的新朋友们大摇大摆走了进去。一名卫兵用枪管捅捅普兰特，叫他跟上。普兰特依言而行，回头望见另一艘船，马克斯坐在上头，还带着他扛的那一大堆行李。几只斯凯戈跟马克斯同船，分明相处得不错。马克斯也看见了普兰特，脸抽动着皱起来，像在费劲地想理出个道理。
 
+进了门，他发现自己在一间大而空荡的屋子里，墙面干燥粗糙。迪斯布罗等在那里，身边一只斯凯戈，那一身繁复的锁子甲表明他是个军官。
+
 ===Original===
 “Disbro,” boomed this individual cordially, “You say this is your enemy? What shall be done to him?”
 “I leave that to you, Phra,” answered Disbro, with the grand manner of bestowing gifts. “You have your own ways of handling such problems. I am content.”
@@ -1131,8 +1109,6 @@ Like Mara and the other crossbow-girls, this man was blond, but the resemblance 
 “Below with him! Put him to the spring mill!”
 
 ===Chinese===
-进了门，他发现自己在一间大而空荡的屋子里，墙面干燥粗糙。迪斯布罗等在那里，身边一只斯凯戈，那一身繁复的锁子甲表明他是个军官。
-
 “迪斯布罗，”这位热络地轰鸣道，“你说这是你的仇人？该怎么发落他？”
 
 “这就交给你了，弗拉（Phra），”迪斯布罗答道，摆出赏赐礼物般的大方派头。“这类难题，你们自有办法。我没有意见。”
@@ -1252,8 +1228,6 @@ Planter went to the kettles for another helping of stew, and ate more slowly. �
 
 “还是少说为妙，”格兰菲尔凑近了低语。“这种话交不上几个朋友。”
 
----
-
 ===Original===
 Planter changed the subject, asking various questions about Venus. His companions eyed him strangely as he displayed his ignorance, but made cheerful answer.
 The noise that had overwhelmed him was a vibrating metal instrument, they said. Their description made it sound like an organ of sorts. As he had surmised, it was always in some sort of operation, and could be turned on full force if need be. The Skygors, with senses meant to endure great noises, were not hurt by such a din, but human ears would be tortured if not quickly closed. “Our labors give the instrument power,” informed Glanfil, rather proudly.
@@ -1328,8 +1302,6 @@ Again Disbro waved the words away. “Why should I? I’ll run them, too. Look, 
 “你到底打的什么主意？”普兰特追问。
 
 “我就是法律，”迪斯布罗敲敲胸口。“眼下我跟斯凯戈搭伙。回头兴许把它们也报销了。可不管怎么着，我是第一个登上金星的远征队的指挥官。我有权以我自己的名义占领它。”他站起身，嗓音清亮而傲然地扬起来。“占领，跟哥伦布一样！不是一个大陆——是一整个世界！”
-
----
 
 ===Original===
 Planter, leaning forward on his stool, clutched the edge of the table so strongly that his knuckles whitened.
@@ -1481,8 +1453,6 @@ Now he knew why he had been told, with such a voice of doom, to jump into the wa
 
 这下他明白了，为什么它们要用那样一种宣判死刑的口气，叫他自己跳进水里。
 
----
-
 ===Original===
 Planter’s blood was still up because of that brisk battle with Disbro. He was young, strong, in gilt-edge condition. His new impulse was to keep on fighting, against the thing which had the size, the intention, and apparently the appetite, to engulf him.
 The huge swimmer was a Skygor, of tremendous size. Logic in the back of Planter’s head bade him not to be amazed; on this damp, fecund world, monsters of such sort were not too unthinkable. As it broke surface, he heard a hubbub like many steam sirens. The smaller Skygors, on housetops and bridges, were all chanting some sort of ear-bursting litany, waving their flippers in unison. Plainly they worshiped this giant of their race. He, Planter, was a gift﻿—a sacrifice.
@@ -1505,6 +1475,8 @@ But then it gasped, wriggled. The paw opened, the knife fell. Planter managed to
 
 可紧接着它倒抽一口气，扭动起来。爪子一松，刀落了。普兰特赶在刀入水前一把抄住。片刻后他看清了缘由——一双人类的大手从后面扣住了那条黏滑的喉咙。那斯凯戈挣扎着，被拖回窗内不见了。原处露出马克斯那张平实憨直的脸。
 
+“呃！”马克斯咕噜一声，“你遇上麻烦啦，普兰特先生？”
+
 ===Original===
 He put out a hand to help. At the same moment a monstrous flipper struck at Planter, driving him deep under water.
 He filled his lungs with air at the last moment, spun and tried to kick away. His enemy had its hooked claws in his clothing and was drawing him toward the dark cavern of its mouth. Planter struck with the knife he had snatched, and buried the blade in the slimy-green lower lip of the creature. It let go, and a cloud of blood﻿—red as the blood of Earth’s creatures﻿—suddenly obscured the water, so that Planter could attempt another escape.
@@ -1515,8 +1487,6 @@ Coarsely built Max might have been. Stupid he undoubtedly was. Cowardly and clum
 He had time for no more, for he, too, submerged. Planter clasped his knife in his teeth, and turned in the water. He could not desert that plucky rescuer.
 
 ===Chinese===
-“呃！”马克斯咕噜一声，“你遇上麻烦啦，普兰特先生？”
-
 他伸手来拉。就在同一瞬，一只巨大的蹼掌拍向普兰特，把他深深拍进水里。
 
 他在最后一刻吸满一肺空气，一个翻身想蹬开。敌人的钩爪已抠进他的衣裳，把他朝那张暗窟窿似的嘴拖去。普兰特抡起抢来的刀，一刀扎进那东西黏绿的下唇。它撒了爪，一团血——红得和地球生灵的血一样——霎时染浑了水，普兰特这才得了个再逃的机会。
@@ -1577,9 +1547,7 @@ Max laughed, very cheerfully. “What a wallop that sea-elephant has! I guess it
 
 “怎么——回事——”普兰特只能气若游丝。
 
-马克斯笑得畅快极了。“那头海象的拳可真够劲！我看它把我的脑子打进原形了。当年在地球上，也是一记重拳把我打回了糊涂。这么着，顺理成章——”
-
-是啊，顺理成章。……马克斯不再是一副大汉身子里那个混沌痴傻的孩子了。
+马克斯笑得畅快极了。“那头海象的拳可真够劲！我看它把我的神志打回来了。当年在地球上，是一记重拳把我打糊涂的。这么着，顺理成章——”
 
 ===Original===
 Yes, logical.﻿ ﻿… Max was no longer a dim, stupid child in a big man’s body.
@@ -1591,6 +1559,8 @@ She sprang across the prostrate form of Planter. He managed to rise to an elbow,
 Pale fire flashed. The string hummed. At a scant five feet of distance she slammed a pen-missile full into the thing’s immense chest.
 
 ===Chinese===
+是啊，顺理成章。……马克斯不再是一副大汉身子里那个混沌痴傻的孩子了。
+
 普兰特觉出自己在垮。他的力气打光了。才一转身朝丛林去，他就一个趔趄栽倒，仰面翻了过去。
 
 整座水城的景象尽收眼底。斯凯戈成群结队地涌来抓他，挤上充气船，或者泅水。因为在它们前头，一个恶魔似的怪物正往外爬——就是他和马克斯躲闪至今的那具庞然怪胎。它用强壮而笨拙的双腿直立起来，眼睛四处剜探，搜寻猎物的踪迹。
@@ -1601,6 +1571,8 @@ Pale fire flashed. The string hummed. At a scant five feet of distance she slamm
 
 她跃过普兰特俯卧的身子。他撑起一边胳膊肘时，她正好抢在来势汹汹的死神跟前站定。它高高耸在她头顶，双爪扬起，要抓要碾。可她已举起了弩。
 
+苍白的火光一闪。弦声嗡鸣。隔着不过五英尺，她把一枚笔状弹丸整个轰进那东西宽阔的胸膛。
+
 ===Original===
 It staggered back from her, its face gone into a terrible oversize mask of awful pain. Those great legs, like dark, gnarled stumps, bowed and bent. It fell uncouthly, supported itself on spread hands. Planter could see the hole Mara had burned in it, a great red raw pit the size of a bushel basket. Then it was down, motionless. Dead.
 Max had helped Planter up. “Can you run?” he was demanding.
@@ -1610,8 +1582,6 @@ Max had helped Planter up. “Can you run?” he was demanding.
 Through the jungle to the water’s edge pressed other human figures, in Terrestrial overalls and helmets.
 
 ===Chinese===
-苍白的火光一闪。弦声嗡鸣。隔着不过五英尺，她把一枚笔状弹丸整个轰进那东西宽阔的胸膛。
-
 它踉跄后退，那张脸扭成一具痛苦得骇人的特大号面具。那两条像乌黑瘤桩的大腿弯了、折了。它难看地倒下去，用摊开的手撑了撑。普兰特看得见玛拉在它身上烧出的洞，一个红生生的大坑，有蒲式耳筐那么大。然后它倒了下去，不动了。死了。
 
 马克斯把普兰特扶起来。“还能跑吗？”他连声问。
@@ -1623,8 +1593,6 @@ Through the jungle to the water’s edge pressed other human figures, in Terrest
 “打斯凯戈！瞧，你的朋友们来了！”
 
 丛林里，穿地球连体服、戴地球头盔的人影正朝水边压来。
-
----
 
 ===Original===
 A slim, square-faced man in the neatest of overall costumes had grabbed Planter’s elbow. It was beginning to rain again. Thunder sounded, like Skygors grumbling high in the mist. “Quick!” said the square-faced man. “You’re Planter, aren’t you? And that other man﻿—but where’s Disbro.”
@@ -1680,7 +1648,7 @@ Then he saw that Mara, who had thought of saving his ears, was down at his feet.
 “I knew you would come back,” her lips formed words. “David Planter﻿—my David Planter﻿—”
 
 ===Chinese===
-它是什么时候来的，谁也说不上。忽然间它就在那儿了，用它把自己填满整个空间，仿佛是一件碾压一切的实体。
+它是什么时候来的，谁也说不上。忽然间它就在那儿了，以自身填满整个空间，仿佛是一件碾压一切的实体。
 
 普兰特耳朵半堵着，险些瘫倒。他浑身照旧每一根纤维都在共振，只是还挨得住。他看见马克斯打晃，却站住了。霍默森医生的人，方才几乎稳操胜券，此刻都倒了下去，在半疯的苦楚里翻滚挣扎。普兰特明白了——在他脑子里那个永远在诊断怪事的后厢里，即使在最险的关头也照常运转。
 
@@ -1692,19 +1660,17 @@ Then he saw that Mara, who had thought of saving his ears, was down at his feet.
 
 “我知道你会回来的，”她的唇形拼出话语。“戴维·普兰特——我的戴维·普兰特——”
 
-然后她一跃而起，端平了弩。
-
 ===Original===
 Then she was up, crossbow at the ready.
 Because back came the Skygors, a wave of them in boats and as swimmers. Sure of their victory through sound, they were going to mop up the attackers.
 Max had a rifle. He lifted it, but on inspiration Planter leaped at him and gestured for him to hold fire. From beside one of the fallen Terrestrials he caught a grenade thrower. It was a simple amplification of an ordinary rifle. Upon the muzzle fitted a metal device like a bottomless bottle, the neck clamping tight to the barrel. Into the spread body of the bottle could be slid a cylindrical grenade, the size and shape of a condensed-milk tin. The grenade was pierced with a hole, and the gun, if fired, would send its bullet through that hole, while the gases of the exploding powder operated to hurl the grenade far and forcefully and accurately.
 
 ===Chinese===
+然后她一跃而起，端平了弩。
+
 因为斯凯戈杀回来了，船上的、泅水的，一大浪。它们笃信声音带给它们胜利，要来收拾进攻者了。
 
 马克斯手里有支步枪。他举起来，普兰特灵机一动，扑过去打手势叫他先别开火。他从一名倒下的地球人身边抄起一具榴弹发射器。那不过是普通步枪的一件放大变体：枪口上套一个像无底瓶的金属件，瓶颈紧紧卡住枪管。瓶身张开的肚膛里可以滑进一枚圆筒榴弹，炼乳罐头的大小和形状。榴弹正中穿一个孔，枪一响，子弹正好穿过那个孔，而火药爆发的气体便把榴弹远远地、又猛又准地抛射出去。
-
----
 
 ===Original===
 Planter had never used one, but he had seen them used. A quick check showed him that the rifle’s magazine was full. From the belt of the fallen man he twitched a grenade, slipped it into place. He knelt, placed the rifle butt on the soggy mass of rotting vegetation that made up the shoreside jungle floor. By guess, he slanted his weapon about forty-five degrees forward. The foremost press of Skygors approached.
@@ -1743,6 +1709,8 @@ On the floor, above the basement where the slaves worked, he came face to face w
 
 船在那座普兰特头一回被拖去做奴隶的屋子边靠了岸。那屋子不是为防守造的，进攻者分成小队，在走廊和露天桥上四下扫荡。普兰特冲下楼梯，听见斯凯戈笔状弹丸的噗噗声，和枪火的噼啪你来我往。过了一阵，玛拉和别的姑娘们嚷嚷起来。她们也找到一条船，渡了过来。
 
+在奴隶们干活的地下室上面一层，他迎面撞上一只斯凯戈。那家伙哀求地举起双臂——有臂膀的生灵通用的投降姿势。“我不想打，”这一只告饶，“你是主人。”
+
 ===Original===
 “Then come downstairs,” snapped Planter. He clattered down, among the slaves. “Stop work!” he bawled, almost as loudly as a Skygor, and the men, bred to obey big voices, did so.
 “Outside!” was Planter’s next command. One or two moved to obey, others hung back.
@@ -1753,8 +1721,6 @@ Planter caught the green shoulders and shook the creature roughly. It was larger
 “You will drain the pool,” protested the Skygor.
 
 ===Chinese===
-在奴隶们干活的地下室上面一层，他迎面撞上一只斯凯戈。那家伙哀求地举起双臂——有臂膀的生灵通用的投降姿势。“我不想打，”这一只告饶，“你是主人。”
-
 “那就下楼来，”普兰特厉声说。他咚咚地冲下楼梯，走进奴隶中间。“停工！”他吼，嗓门不输斯凯戈，那些被大嗓门使唤惯了的男人便停了手。
 
 “出去！”是普兰特的下一道令。一两个动了动，其余的磨蹭着不动。
@@ -1769,10 +1735,6 @@ Planter caught the green shoulders and shook the creature roughly. It was larger
 
 “你要把潭放空的，”斯凯戈抗议。
 
-“我要的就是把潭放空，”普兰特说。
-
-“那么——”斯凯戈抓住第三根操纵杆，拉了下去。
-
 ===Original===
 “I want to drain the pool,” Planter said.
 “Then﻿—” The Skygor caught the third lever and pulled it down.
@@ -1783,6 +1745,10 @@ Planter hurried upstairs again. His prisoner kept at his heels.
 “Of course, I believe,” responded the Skygor.
 
 ===Chinese===
+“我要的就是把潭放空，”普兰特说。
+
+“那么——”斯凯戈抓住第三根操纵杆，拉了下去。
+
 普兰特又匆匆上楼。他的俘虏紧随脚跟。
 
 “你为什么帮我？”他问它。
@@ -1822,8 +1788,6 @@ Max brushed his hands together, as if to clear them of dust.
 马克斯两手互相搓了搓，像拍掉灰。
 
 “不知我想这么干多久了，”他说。“上楼看收官去吧。”
-
----
 
 ===Original===
 Out of the mud pool where once a snake-armed krau had pursued Planter, the combined strength of many arms was hoisting the bogged ship. Cables had been woven through pulley-blocks at the tops of the biggest and strongest poolside stems. Free men of Venus, once slaves, hauled on these cables in brief, concerted rhythms. Here and there in the rope-gangs toiled a Skygor, accepting defeat and companionship with the same mild grace. Women﻿—free women﻿—laughed and encouraged, and now and again threw themselves into the tugging labor that was a game, Max oversaw everything.

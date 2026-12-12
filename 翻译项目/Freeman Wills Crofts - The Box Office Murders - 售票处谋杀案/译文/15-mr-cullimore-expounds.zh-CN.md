@@ -1,4 +1,4 @@
-## XV Mr. Cullimore Expounds / 十五 卡利莫尔先生高谈阔论
+## XV Mr. Cullimore Expounds / XV 卡利莫尔先生高谈阔论
 
 ===Original===
 French was profoundly worried by the disappearance of Molly Moran. He could not get out of his mind the thought that if anything happened to her he was by no means free from responsibility. There could be no doubt that it was through him that she had incurred the suspicion of the gang, and he had led her to believe that she could confide in him with perfect safety. Bitterly he regretted his oversight in not having her shadowed so that her kidnapping would have been impossible. Again and again he cursed his mistake and again and again he swore to leave no stone unturned to save her, and if unhappily he failed in that, to bring her murderers to justice.
@@ -324,7 +324,7 @@ French grinned.
 ===Chinese===
 「莫蒂默爵士，您说苏格兰场惯于避而不答，我开始体会到这话的分量了，」卡利莫尔先生不动声色地说。「不过弗伦奇先生的论点我不大明白。弗伦奇先生，您说是姑娘们把方案泄了密。可我记得，她们并没有？」
 
-「不是直接的，长官。可那伙人怕她们说出去，就用杀人来保全自己。恰恰是杀人叫他们败了露。」
+「不是直接的，长官。可那伙人怕她们说出去，就用杀人来保全自己。恰恰是杀人叫他们败露了。」
 
 「哦，不错，我明白你的意思了。」卡利莫尔先生轻描淡写地把这一层撇开，转到一个新话题上。「我想，没办法估算这种伪造半克朗如今有多少枚在外面吧？」
 

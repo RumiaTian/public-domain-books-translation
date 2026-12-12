@@ -22,7 +22,7 @@ It was not difficult to see that the third member of the party, a girl of ninete
 
 三个人里的第二个，是一个看去约莫十七岁的少年——一个身材匀称、相貌英俊的高年级学生模样的孩子，他正一本正经地同时埋头于两件截然不同的事：一是消灭鸡蛋、咸肉和干吐司；二是研读一本拉丁文课本，那书被他撑开竖在面前，靠在一只老式的银调味架上。他机敏的目光在书本与盘子之间来回游移；时不时还低声自语上一两句。同伴们对他这吃与学合二为一的做派毫不理会：凭经验他们知道，他一向如此，总在早餐时分把前一天夜里从功课里偷来的工夫补上。
 
-不难看出，这桌上的第三个人——一个十九或二十岁的姑娘——是那少年的姐姐。两人都有一头浓密的棕发，只不过姑娘的发色偏深，里头还带着几分金色的光泽；两人都有一双灰眼睛，眼中掺着一抹蓝；两人都面色明艳红润；两人都无疑生得好看，而且极是健康。谁都不会怀疑，这两个孩子大半的日子都是在户外度过的：少年已然肌肉结实、筋骨强健；姑娘则看去像是同网球拍和高尔夫球杆打惯了交道的。同样，谁也不会犯这样的错误，以为这两个孩子是桌上那位男主人的血亲——他们与他之间，在容貌、肤色还是举止上，都没有半分相似之处。
+不难看出，这桌上的第三个人——一个十九或二十岁的姑娘——是那少年的姐姐。两人都有一头浓密的棕发，只不过姑娘的发色里还透着几分金色的光泽；两人都有一双灰眼睛，眼中掺着一抹蓝；两人都面色明艳红润；两人都无疑生得好看，而且极是健康。谁都不会怀疑，这两个孩子大半的日子都是在户外度过的：少年已然肌肉结实、筋骨强健；姑娘则看去像是同网球拍和高尔夫球杆打惯了交道的。同样，谁也不会犯这样的错误，以为这两个孩子是桌上那位男主人的血亲——他们与他之间，在容貌、肤色还是举止上，都没有半分相似之处。
 
 ===Original===
 While the boy learnt the last lines of his Latin, and the doctor turned over the newspaper, the girl read a letter—evidently, from the large sprawling handwriting, the missive of some girlish correspondent. She was deep in it when, from one of the turrets of the Cathedral, a bell began to ring. At that, she glanced at her brother.

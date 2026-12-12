@@ -44,7 +44,7 @@ We had not been very long in occupation of our respective dormitories, when I be
 
 我那迷信的软处，在可怜的汤姆面前从未有意遮掩；而他呢，反过来也最是毫不做作地讥笑我的怯怕。然而，这位怀疑者注定要受一番教训——你且往下听便是。
 
-我们各自住进自己的寝室没多久，我便开始抱怨夜里不安稳、睡不踏实。我平日原是个酣睡的人，也绝少做噩梦，故而对这桩烦恼尤为烦躁。可如今，命运不再让我享受往日的安宁，每夜都要"饱餐恐怖"。先是一连串恼人可怖的梦作个铺垫，随后那些烦扰便渐渐成了定形——同一个幻象，每一细节都不差分毫，每周至少（平均算来）要来造访我两夜。
+我们各自住进自己的寝室没多久，我便开始抱怨夜里不安稳、睡不踏实。我平日原是个酣睡的人，也绝少做噩梦，故而对这桩烦恼尤为烦躁。可如今，命运不再让我享受往日的安宁，每夜都要"饱餐恐怖"。先是一连串恼人可怖的梦作个铺垫，随后那些烦扰便渐渐成了定形——同一个幻象，每一细节都不差分毫，平均算来至少每隔一夜便要来造访我一次。
 
 ===Original===
 Now, this dream, nightmare, or infernal illusion﻿—which you please﻿—of which I was the miserable sport, was on this wise:﻿—
@@ -354,7 +354,7 @@ Tom stopped here, and wiped the perspiration from his face. I felt very queer. T
 ===Chinese===
 "那位歌者——我想他的光景与他歌中的主角相去不远——不多时便走得太远，再不能娱我的耳朵了；他的歌声既远，我自己也陷入了一阵不沉、不解乏的瞌睡。不知怎地，那支歌竟钻进了我的脑里，我便随着那位可敬的同乡的奇遇一路漫游：他从那'地下酒铺'出来，跌进一条河里，被人捞了上来，要由验尸陪审团来'过堂'；陪审团从一个'马医'那里听来他已'死得像门钉一般，如此而已'，便照此裁定；偏巧他这时又苏醒过来，于是尸体与验尸官之间爆发了一场怒气冲天的争执与一场恶战，这首俚谣便以应有的神气与谐趣收场。
 
-"我便拖着疲惫而单调的步子，在这首谣曲里一路跋涉，直至末一行；然后再da capo，从头再来；如此这般，在我不舒服的半睡半醒之中，持续了多久，我猜不出。然而末了我发现自己嘴里咕哝着：'死得像门钉一般，如此而已'；我内心深处似乎另有一个声音，极轻却极锐利地说道：'死了！死了！*死了*！愿主怜悯你的灵魂！'——一刹那间我完全清醒过来，从枕上直瞪着前方。
+"我便拖着疲惫而单调的步子，在这首谣曲里一路跋涉，直至末一行；然后再从头再来；如此这般，在我不舒服的半睡半醒之中，持续了多久，我猜不出。然而末了我发现自己嘴里咕哝着：'死得像门钉一般，如此而已'；我内心深处似乎另有一个声音，极轻却极锐利地说道：'死了！死了！*死了*！愿主怜悯你的灵魂！'——一刹那间我完全清醒过来，从枕上直瞪着前方。
 
 "这一下——迪克，你信不信？——我看见同一副可诅咒的身影，正正地站在我面前，以它那石像般、魔鬼般的面容凝视着我，离床边不出两码远。"
 
@@ -462,7 +462,7 @@ And she certainly did relate a very strange story, which so piqued my curiosity,
 ===Chinese===
 "这都是多少年前的事了？"我问。
 
-"哎呀，那我怎会晓得？"她答道。"可一定是好久好以前的事了；因为那管家已是个老妪，嘴里衔着烟斗，一颗牙也没剩，我妈新嫁的那年她已八十出头；听说那老法官死的时候，她还是个体态丰腴、穿戴齐整的妇人呢；再说，我妈本人如今离八十也不远了；那桩更叫这桩丧尽天良的老恶棍——愿上帝安他的灵魂——如此把一个小丫头活活吓出人世的事，据众人所信所想，更是如此。我妈说，那苦命的小东西，原是他自己的亲生女儿；因为据各方所说，他方方面面都是个老恶棍，又是爱尔兰有史以来最嗜判绞刑的法官。"
+"哎呀，那我怎会晓得？"她答道。"可一定是好久好以前的事了；因为那管家已是个老妪，嘴里衔着烟斗，一颗牙也没剩，我妈新嫁的那年她已八十出头；听说那老法官死的时候，她还是个体态丰腴、穿戴齐整的妇人呢；再说，我妈本人如今离八十也不远了；而最叫人觉得这丧尽天良的老恶棍——愿上帝安他的灵魂——如此把那小丫头活活吓出人世更显天理难容的，乃是众人心里大多认定并相信的一桩事。我妈说，那苦命的小东西，原是他自己的亲生女儿；因为据各方所说，他方方面面都是个老恶棍，又是爱尔兰有史以来最嗜判绞刑的法官。"
 
 "听你方才说在那间卧房里睡觉有危险，"我说，"想必也有那鬼在里头向旁人显过形的说法罢。"
 
@@ -484,7 +484,7 @@ When we had heard the strange tale I have *not* told you, we put one or two furt
 “Then afterwards, when the house was let out in lodgings, there was Micky Byrne that took the same room, with his wife and three little children; and sure I heard Mrs. Byrne myself telling how the children used to be lifted up in the bed at night, she could not see by what mains; and how they were starting and screeching every hour, just all as one as the housekeeper’s little girl that died, till at last one night poor Micky had a dhrop in him, the way he used now and again; and what do you think in the middle of the night he thought he heard a noise on the stairs, and being in liquor, nothing less id do him but out he must go himself to see what was wrong. Well, after that, all she ever heard of him was himself sayin’, ‘Oh, God!’ and a tumble that shook the very house; and there, sure enough, he was lying on the lower stairs, under the lobby, with his neck smashed double undher him, where he was flung over the banisters.”
 
 ===Chinese===
-我们既听了那段我*未曾*讲给你的奇事，便又就这所宅子——自那恶毒的老法官死后——所传承受的种种鬼魂作祟，再向她追问了一两句。
+我们既听了那段我*未曾*讲给你的奇事，便又就这所宅子——自那恶毒的老法官死后——所承受的种种鬼魂作祟，再向她追问了一两句。
 
 "在这里头，再没人得过福，"她告诉我们，"总有种种横祸、暴卒、短命的事。头一个租下它的，是一户人家——名字我忘了——总而言之，是两位年轻小姐和她们的父亲。父亲约莫六十岁，那样年纪，你再也见不到比他更壮健的绅士了。哎，他睡的便是那间倒霉的后卧房；上帝保佑我们免祸罢！果不其然，一天早晨，人发现他死在床上，半截身子探出床外，头黑如黑刺李，肿得像只布丁，垂在地板边上。人说是一阵急病。他是死得透透的了，所以*他*再不能说那是怎么一回事；可那些老辈人，都一口咬定，那无非是那老法官——上帝保佑我们！——把他的神志和性命一并吓出了窍。
 

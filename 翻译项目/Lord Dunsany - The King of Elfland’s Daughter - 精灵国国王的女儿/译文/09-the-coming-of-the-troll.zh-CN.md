@@ -10,7 +10,7 @@ When the troll came to the frontier of twilight he skipped nimbly through; yet h
 In our fields it was now May, and the buttercups stretched away before the troll, a world of yellow mingled with the brown of the budding grasses. When he saw so many buttercups shining there the wealth of Earth astonished him. And soon he was moving through them, yellowing his shins as he went.
 
 ===Chinese===
-在我们的田野里，此时正是五月，毛茛（buttercups）在巨怪眼前铺展开去，一片金黄之界，与那正抽芽的青草之棕色相交织。当他看见那么多毛茛在那里闪烁，人世间的富庶令他惊叹。不多时他便穿行其中，一路走去，把小腿都染成了黄色。
+在我们的田野里，此时正是五月，毛茛在巨怪眼前铺展开去，一片金黄之界，与那正抽芽的青草之棕色相交织。当他看见那么多毛茛在那里闪烁，人世间的富庶令他惊叹。不多时他便穿行其中，一路走去，把小腿都染成了黄色。
 
 ===Original===
 He had not gone far from Elfland when he met with a hare, who was lying in a comfortable arrangement of grass, in which he had intended to pass the time till he should have things to see to.
@@ -20,7 +20,7 @@ When the troll saw the hare he skipped nearer, and lay down before it in the but
 "Thing of these fields," repeated the troll, "where are the haunts of men?"
 
 ===Chinese===
-他离精灵国未远，便遇见了一只野兔（hare），那野兔正舒舒服服地卧在一片安排妥帖的草里，本打算在那里消磨时日，以待有该操办之事。
+他离精灵国未远，便遇见了一只野兔，那野兔正舒舒服服地卧在一片安排妥帖的草里，本打算在那里消磨时日，以待有该操办之事。
 
 巨怪看见野兔，便跳近前去，在毛茛丛中伏于它面前，向它打听通往人居的路。野兔却只管继续思索。
 
@@ -86,9 +86,9 @@ He had come back lately to those dewy fields from slinking by night along the bo
 "Are the haunts of men near here?" said the troll.
 
 ===Chinese===
-「好啊，无人之犬（Noman's Dog）。」巨怪说。原来精灵国中人是认得狐狸的，因常看见他影影绰绰地沿着他们的边境行走；这便是他们给他取的名字。
+「好啊，无人之犬。」巨怪说。原来精灵国中人是认得狐狸的，因常看见他影影绰绰地沿着他们的边境行走；这便是他们给他取的名字。
 
-「好啊，边境那边的东西（Thing-over-the-Border）。」狐狸终于答道。原来他懂得巨怪语（troll-talk）。
+「好啊，边境那边的东西。」狐狸终于答道。原来他懂得巨怪语。
 
 「人居离此近吗？」巨怪说。
 
@@ -128,7 +128,7 @@ The fox showed no respect or fear at the mention of that dread name, but slightl
 ===Chinese===
 狐狸听见那个可畏之名，面上全无敬意或惧色，只是微微动了动头与眼，以掩饰心中所感的敬畏。
 
-「若是一道口信，」他说，「他们的居处便在那边。」他用那又长又尖的鼻子朝厄尔（Erl）一指。
+「若是一道口信，」他说，「他们的居处便在那边。」他用那又长又尖的鼻子朝厄尔一指。
 
 「我到了那边，怎么知晓呢？」巨怪说。
 
@@ -174,7 +174,7 @@ He was not speaking troll-talk now, but the language of Elfland, that grander to
 ===Chinese===
 「你好。」那孩子说。
 
-「你好，人之子（Child of Men）。」巨怪说。
+「你好，人之子。」巨怪说。
 
 他此刻说的不是巨怪语，而是精灵国之语——那种更为宏大的语言，是他先前站在国王面前时所不得不说的话：因为他懂得精灵国之语，尽管这种语言从不在巨怪家中使用，巨怪们更喜欢他们的巨怪语。那时这种语言也为人所使用，因为彼时语言尚少，精灵与厄尔之民所用的是同一种。
 
@@ -222,7 +222,7 @@ The child thought for awhile. Other children had gone, and the elves always sent
 "Mother made a jam roll this morning," said the child. And she walked on gravely home. Had it not been for that chance jam roll she had gone to Elfland.
 
 ===Chinese===
-那孩子想了一会儿。别的孩子也曾去过，精灵们总会在他们原处换上一个调包儿（changeling），于是谁也不怎么觉得缺了谁，谁也不真正知晓。她想了一会儿精灵国的奇惑与野趣，又想起了自己的家。
+那孩子想了一会儿。别的孩子也曾去过，精灵们总会在他们原处换上一个调包儿，于是谁也不怎么觉得缺了谁，谁也不真正知晓。她想了一会儿精灵国的奇惑与野趣，又想起了自己的家。
 
 「呃——不想。」孩子说。
 
@@ -236,6 +236,6 @@ The child thought for awhile. Other children had gone, and the elves always sent
 Then he thought of his duty again, the roll of parchment and the Elf King's rune for his daughter. He had carried the parchment in his left hand when he ran, in his mouth when he somersaulted over the buttercups. Was the Princess here he thought? Or were there other haunts of men? As evening drew in he crept nearer and nearer the homes, to hear without being seen.
 
 ===Chinese===
-「果酱！」巨怪轻蔑地说，想起了精灵国的幽潭（tarns），那平铺在肃穆水面上的巨大莲叶，那高耸入精灵之光、矗立于碧绿深潭之上的硕大蓝莲：这孩子竟为了果酱将它们抛弃！
+「果酱！」巨怪轻蔑地说，想起了精灵国的幽潭，那平铺在肃穆水面上的巨大莲叶，那高耸入精灵之光、矗立于碧绿深潭之上的硕大蓝莲：这孩子竟为了果酱将它们抛弃！
 
-于是他又想起了自己的使命，那卷羊皮纸（parchment），以及精灵国王给他女儿的符文（rune）。他奔跑时把那羊皮纸攥在左手里，在毛茛上翻跟头时便衔在嘴里。公主莫非就在此处？他心想。抑或此外还有别的人居？暮色渐合之际，他一步一步地潜近那些人家，只为听个究竟，却不被人瞧见。
+于是他又想起了自己的使命，那卷羊皮纸，以及精灵国王给他女儿的符文。他奔跑时把那羊皮纸攥在左手里，在毛茛上翻跟头时便衔在嘴里。公主莫非就在此处？他心想。抑或此外还有别的人居？暮色渐合之际，他一步一步地潜近那些人家，只为听个究竟，却不被人瞧见。

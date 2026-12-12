@@ -96,8 +96,6 @@ He repeated this sentence as though he liked it very much. "Like butter over bre
 "再万一，哪只手脚麻利的甲壳动物钻进你的发条装置里呢——"
 "那可就是一道催我留下来的请帖了。"埃尔斯特德说，转过身背对着海，盯着那钢球。
 
----
-
 ===Original===
 They had swung Elstead overboard by eleven o'clock. The day was serenely bright and calm, with the horizon lost in haze. The electric glare in the little upper compartment beamed cheerfully three times. Then they let him down slowly to the surface of the water, and a sailor in the stern chains hung ready to cut the tackle that held the lead weights and the sphere together. The globe, which had looked so large on deck, looked the smallest thing conceivable under the stern of the ship. It rolled a little, and its two dark windows, which floated uppermost, seemed like eyes turned up in round wonderment at the people who crowded the rail. A voice wondered how Elstead liked the rolling. "Are you ready?" sang out the commander. "Ay, ay, sir!" "Then let her go!"
 The rope of the tackle tightened against the blade and was cut, and an eddy rolled over the globe in a grotesquely helpless fashion. Someone waved a handkerchief, someone else tried an ineffectual cheer, a middy was counting slowly, "Eight, nine, ten!" Another roll, then with a jerk and a splash the thing righted itself.
@@ -302,7 +300,7 @@ The sphere rushed up with even greater velocity than, when weighted with the lea
 关于他在深渊里那奇异的十二小时里的每一个细节，埃尔斯特德大概或早或晚都对"雷鸟号"（*Ptarmigan*）上的军官们讲过。他也确曾打算把这些写下来，可始终没动笔，因此我们不得不遗憾地从西蒙斯舰长（Commander Simmons）、韦布里奇、斯蒂文斯、林德利和其他人的回忆中，把他这故事彼此矛盾的残片拼凑起来。
 我们只能在支离破碎的一瞥里隐约看见这件事——那座庞大如鬼魅的建筑，那些膜拜吟唱着的人，长着变色龙似的黑头，衣衫微微发光；还有埃尔斯特德，他重新把灯开亮，徒劳地想让他们明白：拴住钢球的那根绳子必须割断。一分钟一分钟地溜了过去，埃尔斯特德看着表，骇然发觉自己只剩四个钟头的氧气了。然而为他而作的吟唱却毫无怜悯地继续着，仿佛是他渐近之死的进行曲。
 他究竟是怎么脱身的，他自己也不明白，但据钢球上挂下来的那段绳头判断，那是被祭坛的边缘磨断的。钢球猝然一滚，他从他们的世界里升了上去，宛如一个裹着真空的精灵，会从我们的大气层里一掠而过，回到它本来的太空。他从他们眼前消失之快，想必像一只氢气泡从我们空气里上升那般。在他们看来，这必定是一次奇异的升天。
-钢球往上冲的速度，比带着铅锤往下冲时还要快。它变得极其热。它是窗户朝上地往上冲，他记得那股气泡洪流在玻璃上翻腾起沫。每一瞬间他都盼着玻璃会爆开。然后忽然间，他脑袋里仿佛有个巨大的轮子被松了开来，那衬着软垫的舱室开始围着他旋转，他便晕了过去。他下一刻的记忆，是自己的舱房，和大夫的声音。
+钢球往上冲的速度，比带着铅锤往下冲时还要快。它变得极其热。它是窗户朝上地往上冲，他记得那股气泡洪流在玻璃上翻腾起沫。每一瞬间他都以为玻璃随时要爆开。然后忽然间，他脑袋里仿佛有个巨大的轮子被松了开来，那衬着软垫的舱室开始围着他旋转，他便晕了过去。他下一刻的记忆，是自己的舱房，和大夫的声音。
 
 ===Original===
 But that is the substance of the extraordinary story that Elstead related in fragments to the officers of the *Ptarmigan*. He promised to write it all down at a later date. His mind was chiefly occupied with the improvement of his apparatus, which was effected at Rio.

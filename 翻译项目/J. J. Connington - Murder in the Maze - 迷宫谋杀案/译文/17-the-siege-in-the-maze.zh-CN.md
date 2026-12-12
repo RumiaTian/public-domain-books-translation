@@ -190,8 +190,9 @@ Considerably mystified, Wendover followed Sir Clinton towards the river bank. Wh
 “My ferret!”
 Ardsley had gone over and inspected one of the bags. He rubbed his finger on the outside of one and then inspected the skin with interest. Then, suddenly, he laughed grimly:
 ===Chinese===
+
 他舔湿一根手指，举到空中。
-“再好不过。空气里正有一丝极轻的流动。东西都在船屋那边？”他转向警察，补了一句，“好。那咱们就过去。只是路上须离迷宫远远的；那畜生可能正藏在外层树篱后头，等咱们经过时好拿准星套咱们。”
+“再好不过。空气里正有一丝极轻的流动。东西都在船屋那边？”他转向警察，补了一句，“好。那咱们就过去。只是路上须离迷宫远远的；那家伙可能正藏在外层树篱后头，等咱们经过时好拿准星套咱们。”
 温多弗满腹狐疑，跟着克林顿爵士朝河岸走去。到了船屋左近，他愈发吃惊地发现，草地上躺着好些麻袋，显然装着什么材料。三把铁锹拢在一旁。克林顿爵士又一次举起润湿的手指，估量那阵微风的去向。随后，眼见同伴们一脸惊异，他指向那几只麻袋：
 “我的雪貂！”
 阿德斯利早走过去查验了其中一袋。他在袋外抹了一指头，随即饶有兴味地端详那根手指。忽然间，他冷冷地笑了：
@@ -322,9 +323,10 @@ Arthur dropped his rifle and went off to put his project into execution. After h
 “Not much family affection left in the Whistlefield circle, Squire. But can you wonder, after all. Friend Ernest wasn’t the sort of man who’d attract much liking at the best; and that boy was very keen on his sister, undoubtedly. I have a certain sympathy with his feelings. And I can tell you I’ve been on pins and needles for some time back lest young Hawkhurst should find out who the murderer really was and take the law into his own hands at once. He wouldn’t have been hanged, of course; that mental instability of his would have saved him. But it would have been a case for Broadmoor; and that’s not much better than the drop in his state. It’s a relief to get it all over as easily as we have done.”
 In a few minutes, Arthur came back with his report.
 ===Chinese===
+
 “这是个好办法。他到底也可能是装死；拿不准之前，我谁也不往迷宫里派，一步险不冒。你只要好好藏在枝叶里，横竖尽够安全。你要是发现他死了，也省得咱们干等。”
 阿瑟放下枪，去把他这计划付诸实施。他走后，克林顿爵士转向温多弗。
-“惠斯特菲尔德这一圈子里，骨肉之情所剩无几了，乡绅。可细想想，这又何足怪。欧内斯特朋友那个人，往好里说，也不是个招人喜欢的料；而那孩子疼他妹妹，这是无疑的。他的心情，我有几分同情。我还可以告诉你，先前好一阵子，我一直如坐针毡，就怕小霍克赫斯特查出凶手究竟是谁，当下动起私刑来。他当然不至于被判绞刑；他那精神上的失稳自会救下他。可那就得送去布罗德莫尔（Broadmoor）了；以他那状态，这也不比上绞架好多少。这桩事能像咱们这样轻易了结，真是一桩宽慰。”
+“惠斯特菲尔德这一圈子里，骨肉之情所剩无几了，乡绅。可细想想，这又何足怪。咱们这位欧内斯特朋友，往好里说，也不是个招人喜欢的料；而那孩子疼他妹妹，这是无疑的。他的心情，我有几分同情。我还可以告诉你，先前好一阵子，我一直如坐针毡，就怕小霍克赫斯特查出凶手究竟是谁，当下动起私刑来。他当然不至于被判绞刑；他那精神上的失稳自会救下他。可那就得送去布罗德莫尔（Broadmoor）了；以他那状态，这也不比上绞架好多少。这桩事能像咱们这样轻易了结，真是一桩宽慰。”
 不出几分钟，阿瑟回来复命。
 
 ===Original===

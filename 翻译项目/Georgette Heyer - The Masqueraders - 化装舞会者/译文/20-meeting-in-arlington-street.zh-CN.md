@@ -8,9 +8,10 @@ Sure the world was upside down. And who would have thought it of the large gentl
 Well, she had said him nay: that had been of instinct, because she loved him, and it was not in a lover’s part to take the selfish course. But the devil was in it the gentleman refused to take her nay. There seemed to be no counter for that; she perceived that she was doomed to become Lady Fanshawe. A slow smile played around the corners of her mouth. No use pretending it was not a role she had an ambition to play; not much use either to pretend she would escape from Sir Anthony, and hide herself abroad. It might be a difficult matter, she reflected, but honesty forced her to admit it was not the difficulty of it deterred her. If when the time came the sleepy gentleman still claimed her she would be his for the taking: there was, faith, a limit to altruism. But he should be granted a respite; he must have time to think it over carefully. Maybe he had fallen under a spell of her unconscious weaving, and might later achieve sanity again. Egad, he had a position to maintain in the world, and an old name to consider. He would thank her perhaps for her nay. A gloomy thought to take to bed with one.
 
 ===Chinese===
+
 普鲁登丝（Prudence）在候着开门迎她进屋的约翰（John）面前端出一副不动声色的面孔，却踮着脚尖溜过罗宾（Robin）卧房的门口，径自进了自己的房间，没有照例去他那里坐上一坐。她宁可等到明天早上再会她那位目光锐利的弟弟，那时她或许已能把自家心神拿捏住了。
 
-这世界准是颠倒过来了。再说，谁想得到那位高大的绅士会来这一手？她本以为自己再没什么可吃惊的了，可他这桩离奇的求婚偏来驱散这类念头。何况他是当真的：这一点毋庸置疑。她一面预备就寝，一面把这事细细思量了许久，心绪颇为不宁。那位先生临别的话萦绕不去；他说得斩钉截铁；她相信他绝非那种许了诺却不践约的男人。
+这世界准是颠倒过来了。再说，谁想得到那位大块头绅士会来这一手？她本以为自己再没什么可吃惊的了，可他这桩离奇的求婚偏来驱散这类念头。何况他是当真的：这一点毋庸置疑。她一面预备就寝，一面把这事细细思量了许久，心绪颇为不宁。那位先生临别的话萦绕不去；他说得斩钉截铁；她相信他绝非那种许了诺却不践约的男人。
 
 唉，她回绝了他：那是出于本能，因为她爱他，而恋人不该拣自私的一条路走。可恨的是，这位绅士竟不肯领受她的回绝。这一手似乎无解；她明白自己命里注定要做范肖夫人了。一缕慢悠悠的笑意在她嘴角漾开。不必硬装她对这角色无意扮演；也不必多装她会逃离安东尼·范肖爵士（Sir Anthony Fanshawe），遁迹海外。她思忖，那也许是桩难事，但诚实逼她承认，令她却步的并非事之艰难。倘若时辰一到，这位睡眼惺忪的绅士仍要她，那她便任他取去：老实说，利他之心也总有个限度。不过也该给他一段宽限；他总得有时间细想。也许他中了她在无意之间织就的魔咒，日后还能恢复清醒。天哪，他在世上自有身份要撑持，还有古老的姓氏要顾念。他说不定还要感激她的回绝呢。揣着这么个念头上床，可真够丧气的。
 
@@ -22,7 +23,8 @@ Robin forebore to wake her. Something had gone amiss; that was sure. He had awai
 There came soon a knock on the door into the street, and a few minutes later Sir Anthony Fanshawe was ushered into the room.
 
 ===Chinese===
-她睡得断断续续；晚间那场事在她梦里作祟，而每次转醒，一幅安稳生活的图景，还有一位高大绅士的爱情，便来煎熬她。长夜在清醒的思虑中挨过；直到灰蒙蒙的黎明她才睡着，日上三竿罗宾探头进来看她时，犹自酣睡未醒。
+
+她睡得断断续续；晚间那场事在她梦里作祟，而每次转醒，一幅安稳生活的图景，还有一位大块头绅士的爱情，便来煎熬她。长夜在清醒的思虑中挨过；直到灰蒙蒙的黎明她才睡着，日上三竿罗宾探头进来看她时，犹自酣睡未醒。
 
 罗宾不忍唤醒她。准是出了什么岔子；这没什么可疑的。昨夜他一直候着她回家，听见她蹑手蹑脚地打他门前溜回自己房里。这本身便说明了一切。罗宾推掉了陪洛斯托夫特夫人（Lady Lowestoft）驱车出门访友的邀约，坐下来静候姐姐醒来。
 
@@ -130,9 +132,10 @@ A quick frown flitted across the smoothness of Robin’s brow. He spoke the thou
 The door was opened again. “My Lord Barham!” announced a lackey, and my lord came in, all scented, and powdered, and patched.
 
 ===Chinese===
+
 「别为这个烦心。这件事也容我说上一句。无论结果如何，她都会嫁我，这一点她自己也清楚。我已说过，我会恭候巴勒姆继承权的定局；依我看，那不过是给自尊心一点抚慰。可我要她尽快脱出这场化装戏。我为此而来。」
 
-「我们这一家人，先生，向来彼此相扶。该由普鲁做决定，由我来支持她的决定。说实话，我多少与她所见相同。我相信老爷子能把他的事务料理妥帖。再说，我们同他绑在一条船上；这样的戏码我们演得太多，如今不能掉头不顾。」
+「我们这一家人，先生，向来彼此相扶。该由普鲁做决定，由我来支持她的决定。说实话，我多少与她所见相同。我相信老先生能把他的事务料理妥帖。再说，我们同他绑在一条船上；这样的戏码我们演得太多，如今不能掉头不顾。」
 
 「这我并不求你们。我只求容我也尽一份力。据我所知，你身处几分危险之中。我在某些圈子里有些影响；我想我能帮得上你。倘若我能为你求得赦免，梅里奥特（Merriot）一家便可以销声匿迹，寻一处安全的僻静之地，恭候巴勒姆继承权的定局。」
 
@@ -292,6 +295,7 @@ Sir Anthony preserved his calm. “I don’t think it. But I trust his lordship 
 His lordship signified with a gracious wave of his hand that he would spare Sir Anthony. “But do not try me too far!” he warned. “Like all men of great brain, I am choleric when pressed. You give me to understand that you do not consider that I﻿—I, Tremaine of Barham!﻿—can take care of my daughter!”
 
 ===Chinese===
+
 「我叹服我自己的克制。请承认我耐心绝大。你尽可以称之为容忍。我没有唤你出去决斗。我在克己！」
 
 「我总不能同我未来的岳父大人拔剑相对，所以还请您继续克己，先生。」
@@ -300,7 +304,7 @@ His lordship signified with a gracious wave of his hand that he would spare Sir 
 
 「这话，」罗宾老大不情愿地说，「倒真不是虚言。」
 
-安东尼爵士不动声色。「我不信。不过我信托庇勋爵大人肯饶我这条性命。」
+安东尼爵士不动声色。「我不信。不过我相信勋爵大人肯饶我这条性命。」
 
 勋爵大人宽厚地一挥手，示意他肯饶过安东尼爵士。「只是你休要欺人太甚！」他警告道。「一如所有脑力伟大之人，我受了逼迫便易动肝火。你这是要我知道，你不认为我——我，巴勒姆的特雷梅因！——照管不了我的女儿！」
 

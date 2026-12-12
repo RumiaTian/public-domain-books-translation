@@ -32,13 +32,13 @@ It was pacing, or rather, slinking, straight for Delcarte, who had now leveled h
 ===Chinese===
 泰勒和斯奈德都不由低低惊呼出声，又是错愕，又是惶恐。
 
-「那是什么，长官？」斯奈德问道。
+“那是什么，长官？”斯奈德问道。
 
 那家伙立起约有高个子男人齐腰的高度，身形颀长瘦削、蜿蜒柔韧，一身黄褐皮毛缀满黑条纹，喉部与腹部则是白色。论形体，它像一只猫——一只硕大无朋的猫，一只被夸张到极点的巨猫。它皱起竖毛的鼻吻，露出巨大的黄獠牙，双眼凶光毕露，那副尊容狰狞至极。
 
 它正一步步地、不如说正悄悄潜行着，径直朝德尔卡特逼近。后者已把步枪端平，对准了它。
 
-「那到底是什么，长官？」斯奈德又喃喃地问。这时，一本旧博物学书里一幅几近淡忘的图景蓦地浮上我的心头，我认出这头可怖的野兽正是古代亚细亚的虎（*Felis tigris*）——前几个世纪，它的标本还曾在西半球展出。
+“那到底是什么，长官？”斯奈德又喃喃地问。这时，一本旧博物学书里一幅几近淡忘的图景蓦地浮上我的心头，我认出这头可怖的野兽正是古代亚细亚的虎（*Felis tigris*）——前几个世纪，它的标本还曾在西半球展出。
 
 ===Original===
 Snider and Taylor were armed with rifles and revolvers, while I carried only a revolver. Seizing Snider’s rifle from his trembling hands, I called to Taylor to follow me, and together we ran forward, shouting, to attract the beast’s attention from Delcarte until we should all be quite close enough to attack with the greatest assurance of success.
@@ -72,7 +72,7 @@ One of our bullets, or one of the last that Delcarte fired, had penetrated the h
 
 高贵的德尔卡特没有后退半步。两百年的和平，并未抽干他勇武血统里的热血。他被那股兽性的狂暴压倒在身下，手里仍不停地打着枪，脸始终朝着他的敌手。哪怕就在我以为他已死去的那一瞬，我也禁不住感到一阵自豪的震颤——他是我的部下，我的同侪，一位世家出身的泛美绅士。而且他还印证了陆海军派的一个主要论点——泛美族类多少世代以来所须面对的凶险，顶多是高度文明社会里日常生活的偶发意外，那样的社会由一个组织完备、无所不能的政府倾先进科学之所能尽数护持；长此以往，唯有军事训练才能保全这个族类的个人勇气。
 
-我们奔向德尔卡特时，泰勒和我都注意到一桩怪事：压在他身上的那野兽似乎并没有撕咬他，而是悄没声息、一动不动地伏在猎物上。待我们赶到近前，枪口已抵住那畜生的脑袋，我才看明白这场厮杀为何戛然而止——*Felis tigris* 死了。
+我们奔向德尔卡特时，泰勒和我都注意到一桩怪事：压在他身上的那野兽似乎并没有撕咬他，而是悄没声息、一动不动地伏在猎物上。待我们赶到近前，枪口已抵住那畜生的脑袋，我才看明白这场厮杀为何戛然而止——那头虎（*Felis tigris*）死了。
 
 不知是我们俩的哪一发子弹，还是德尔卡特最后打出的哪一发，射穿了它的心脏；这畜生正是在前扑着把德尔卡特压倒在地的那一瞬断的气。
 
@@ -108,11 +108,11 @@ Sure enough, they all halted at the beach, pacing back and forth, uttering fiend
 ===Chinese===
 到了滩头，我们把鹿剥了皮，割下自估吃得完的分量的肉。正当我们再度登艇，打算继续上溯河道去取淡水和燃料时，不远处灌木丛里接连传来的阵阵尖叫又把我们惊住了。
 
-「又是一头 *Felis tigris*。」泰勒说。
+“又是一头虎（*Felis tigris*）。”泰勒说。
 
-「说不定是一打。」德尔卡特补了一句。话音未落，那群畜生便一头接一头蹿入眼帘——足足八头，个个成年，都是雄骏非凡的上品。
+“说不定是一打。”德尔卡特补了一句。话音未落，那群畜生便一头接一头蹿入眼帘——足足八头，个个成年，都是雄骏非凡的上品。
 
-它们一见我们，便如发狂的恶魔般直冲下来。我明白三支步枪对付不了它们，于是下令离岸驶开，只盼古人唤作「虎」的这东西不会泅水。
+它们一见我们，便如发狂的恶魔般直冲下来。我明白三支步枪对付不了它们，于是下令离岸驶开，只盼古人唤作“虎”的这东西不会泅水。
 
 果然，它们全都停在滩头，来回逡巡，发出凶戾的嘶叫，用最恶毒的目光死瞪着我们。
 
@@ -130,11 +130,11 @@ I shook my head. The thing was a puzzle to me. I knew that it was practically be
 ===Chinese===
 我们驾艇驶开不久，便听见内陆深处传来同类野兽的呼吼。它们像是在应和水边同伙的嘶叫。从声音分布之广、声势之壮来判断，我们断定邻近乡野间游荡的这类畜生必是为数极巨。
 
-「它们把居民都吃光了吧。」斯奈德喃喃道，不由打了个寒噤。
+“它们把居民都吃光了吧。”斯奈德喃喃道，不由打了个寒噤。
 
-「我想你说得对，」我表示赞同，「它们在人面前这般肆无忌惮、毫无惧色，要么说明它们压根儿不识得人，要么说明它们对人熟悉得很——人本就是它们最现成、最容易到手的天然猎物。」
+“我想你说得对，”我表示赞同，“它们在人面前这般肆无忌惮、毫无惧色，要么说明它们压根儿不识得人，要么说明它们对人熟悉得很——人本就是它们最现成、最容易到手的天然猎物。”
 
-「可它们究竟是从哪儿来的？」德尔卡特问，「难道是从亚洲一路跑到这儿来的？」
+“可它们究竟是从哪儿来的？”德尔卡特问，“难道是从亚洲一路跑到这儿来的？”
 
 我摇了摇头。这事于我是桩谜。我知道，设想虎群翻过丛山峻岭、渡过大江大河、横穿整个欧洲大陆，跑到离老巢这么远的地方来，几乎不合情理；而要说它们竟能渡过英吉利海峡，更是全然不可能。然而它们就在这里，而且数目可观。
 
@@ -148,7 +148,7 @@ The country was apparently infested by these huge Carnivora, for after three oth
 It was also equally impossible to obtain the necessary ingredients for our chemical fuel, and, as we had very little left aboard, we determined to step our folding mast and proceed under sail, hoarding our fuel supply for use in emergencies.
 
 ===Chinese===
-我们又沿塔马尔河上溯了几英里，灌满了水桶，随后上岸烹煮几块鹿排，吃上自「科尔德沃特号」弃我们而去之后落到我们头上的第一顿正经饭。可篝火才生起、肉才备好下锅，斯奈德便碰了碰我的手臂，指向两百来码外的一丛灌木——自离艇那一刻起，他的眼睛就没有停地在四野间逡巡。
+我们又沿塔马尔河上溯了几英里，灌满了水桶，随后上岸烹煮几块鹿排，吃上自*科尔德沃特号*弃我们而去之后落到我们头上的第一顿正经饭。可篝火才生起、肉才备好下锅，斯奈德便碰了碰我的手臂，指向两百来码外的一丛灌木——自离艇那一刻起，他的眼睛就没有停地在四野间逡巡。
 
 但见一头大虎的黄黑身影在枝叶掩映间半藏半露；正望着，那畜生便昂首阔步、威风凛凛地朝我们走来。紧跟着又出来一头，又一头。不必赘言，我们赶紧撤身逃回了汽艇。
 
@@ -166,11 +166,11 @@ Our first stopping place was the Isle of Wight. We entered the Solent about ten 
 Before landing, I had the men substitute soft bullets for the steel-jacketed projectiles with which their belts and magazines were filled. Thus equipped, we felt upon more even terms with the tigers, but there was no sign of the tigers, and I decided that they must be confined to the mainland.
 
 ===Chinese===
-可以说，向「虎国」（Tigerland）道别时我们毫无留恋——这是我们给古老的德文郡（Devon）重新起的名字。驾艇抢风驶出海峡之后，我们调转艇首朝东南行，绕过博尔特角（Bolt Head），再沿岸向多佛尔海峡和北海一路进发。
+可以说，向“虎国”（Tigerland）道别时我们毫无留恋——这是我们给古老的德文郡重新起的名字。驾艇抢风驶入海峡之后，我们调转艇首朝东南行，绕过博尔特角（Bolt Head），再沿岸向多佛尔海峡和北海一路进发。
 
-我打定主意要尽快抵达伦敦，好添置几件新衣裳，会会有教养的人，并从英格兰人的口中，探知自东方与西方「离异」以来这两个百年间的种种秘辛。
+我打定主意要尽快抵达伦敦，好添置几件新衣裳，会会有教养的人，并从英格兰人的口中，探知自东方与西方“离异”以来这两个百年间的种种秘辛。
 
-我们的头一站是怀特岛。一天上午十点钟光景，我们驶入索伦特海峡（Solent）。必须承认，临近岸边时，我的心直往下沉。地图上明明标着一座灯塔，却怎么也望不见。两岸皆无半点人居的迹象。我们沿着岛北岸搜寻人影，一无所获，最后在岛东端登了陆。新港（Newport）本该坐落在此处，如今却只有荒草、巨木和纠结丛生的野林恣意疯长，极目所望，不见一件人造之物。
+我们的头一站是怀特岛（Isle of Wight）。一天上午十点钟光景，我们驶入索伦特海峡（Solent）。必须承认，临近岸边时，我的心直往下沉。地图上明明标着一座灯塔，却怎么也望不见。两岸皆无半点人居的迹象。我们沿着岛北岸搜寻人影，一无所获，最后在岛东端登了陆。新港（Newport）本该坐落在此处，如今却只有荒草、巨木和纠结丛生的野林恣意疯长，极目所望，不见一件人造之物。
 
 登岸之前，我让部下把子弹带和弹匣里的钢壳弹都换成了软头弹。有这样一身装备，再面对虎时，我们心里才觉得略近平等。可岛上不见虎的半点踪影，我便断定它们必定只盘踞在大陆上。
 
@@ -224,7 +224,7 @@ I told him that we were from Pan-America, but he only shook his head and asked w
 
 见了我的手势、听了我的话，他们止住吼叫，在离我们几步远的地方站定。随后，一个走在众人前头、我看是该伙首领的人物，用低沉的嗓音答了话。那语言我们尚能听懂，却显然脱胎于英语，又被扭曲得厉害，我们费了好大的劲才解读出来。
 
-「你们是谁，」他问，「从哪个国家来？」
+“你们是谁，”他问，“从哪个国家来？”
 
 我告诉他，我们从泛美来，他只是摇头，问那是什么地方。他从没听说过这个名字，也没听说过大西洋——我告诉他，正是这片大洋隔开了他的国家和我的国家。
 
@@ -240,15 +240,15 @@ I told him that we were from Pan-America, but he only shook his head and asked w
 It was not until long after that the derivation of Grubitten occurred to me. Unquestionably it is a corruption of Great Britain, a name formerly given to the large island comprising England, Scotland and Wales. Subsequently we heard it pronounced Grabritin and Grubritten.
 
 ===Chinese===
-「已经两百年了，」我对他说，「两百年没有泛美人来过英格兰了。」
+“已经两百年了，”我对他说，“两百年没有泛美人来过英格兰了。”
 
-「英格兰？」他问，「英格兰是什么？」
+“英格兰？”他问，“英格兰是什么？”
 
-「怎么，这儿不就是英格兰的一部分么！」我失声喊道。
+“怎么，这儿不就是英格兰的一部分么！”我失声喊道。
 
-「这儿是格拉布列坦（Grubitten），」他一口咬定，「英格兰的事我一概不知，可我打一生下来就住在这儿。」
+“这儿是格拉布列坦（Grubitten），”他一口咬定，“英格兰的事我一概不知，可我打一生下来就住在这儿。”
 
-直到很久以后，我才想起「格拉布列坦」一词的来历。毫无疑问，它是「大不列颠」（Great Britain）的讹变——那原是对这座大岛的旧称，岛上包括英格兰、苏格兰和威尔士。后来我们还听人把这名字念成「格拉布列坦」（Grabritin）、「格拉布利坦」（Grubritten）等好几种读法。
+直到很久以后，我才想起“格拉布列坦”一词的来历。毫无疑问，它是“大不列颠”（Great Britain）的讹变——那原是对这座大岛的旧称，岛上包括英格兰、苏格兰和威尔士。后来我们还听人把这名字念成“格拉布列坦”（Grabritin）或“格拉布列坦”（Grubritten）等略有差异的读法。
 
 ===Original===
 I then asked the fellow if he could direct us to Ryde or Newport; but again he shook his head, and said that he never had heard of such countries. And when I asked him if there were any cities in this country he did not know what I meant, never having heard the word cities.
@@ -260,13 +260,13 @@ I explained my meaning as best I could by stating that by city I referred to a p
 The use of the word camp to describe a collection of habitations naturally suggested war to me, and my next question was as to whether the war was over, and who had been victorious.
 
 ===Chinese===
-接着我问这家伙，能不能指点我们去赖德（Ryde）或新港；他又摇头，说从没听说过这两个「国家」。我问他这个国家里有没有城市，他却不知我所指——「城市」这个词，他闻所未闻。
+接着我问这家伙，能不能指点我们去赖德（Ryde）或新港；他又摇头，说从没听说过这两个“国家”。我问他这个国家里有没有城市，他却不知我所指——“城市”这个词，他闻所未闻。
 
 我尽力把意思说明白：所谓城市，就是许多人同住在房屋里的一片地方。
 
-「哦，」他叫道，「你说的是『营地』呀！有，这儿有两座大营地——东营（East Camp）和西营（West Camp）。我们就是东营来的。」
+“哦，”他叫道，“你说的是‘营地’呀！有，这儿有两座大营地——东营（East Camp）和西营（West Camp）。我们就是东营来的。”
 
-拿「营地」一词来称呼一片聚居之所，自然令我想到了战争。我的下一个问题便是：仗打完了没有，谁打赢了。
+拿“营地”一词来称呼一片聚居之所，自然令我想到了战争。我的下一个问题便是：仗打完了没有，谁打赢了。
 
 ===Original===
 “No,” he replied to this question. “The war is not yet over. But it soon will be, and it will end, as it always does, with the Westenders running away. We, the Eastenders, are always victorious.”
@@ -280,13 +280,13 @@ He shook his head impatiently.
 It seemed incredible, and yet it was true. These people living at the very seat of the Great War knew nothing of it, though but two centuries had passed since, to our knowledge, it had been running in the height of its titanic frightfulness all about them, and to us upon the far side of the Atlantic still was a subject of keen interest.
 
 ===Chinese===
-「没有，」他答道，「仗还没打完。不过快了，而且结局向来一样——西营人抱头鼠窜。我们东营人百战百胜。」
+“没有，”他答道，“仗还没打完。不过快了，而且结局向来一样——西营人抱头鼠窜。我们东营人百战百胜。”
 
-「不，」我说。听得出，他讲的不过是他那小岛上的部落械斗。「我指的是那场大战（the Great War），同德国打的仗。它结束了没有——又是谁打赢了？」
+“不，”我说。听得出，他讲的不过是他那小岛上的部落械斗。“我指的是那场大战，同德国打的仗。它结束了没有——又是谁打赢了？”
 
 他不耐烦地摇了摇头。
 
-「你说的这些稀奇古怪的国家，」他说，「我一个都没有听说过。」
+“你说的这些稀奇古怪的国家，”他说，“我一个都没有听说过。”
 
 这简直令人难以置信，然而却是事实。这些人就住在当年大战的腹心之地，对那场战争却一无所知。据我们所知，不过两个世纪之前，那场惊天动地、惨绝人寰的浩劫还在他们四周打得正酣；而对我们这些住在大洋彼岸的人而言，它至今仍是让人津津乐道的话题。
 
@@ -302,11 +302,11 @@ Here was a lifelong inhabitant of the Isle of Wight who never had heard of eithe
 ===Chinese===
 眼前这位怀特岛上的终身居民，竟从没听说过德国或者英格兰！我猛地转向他，抛出了一个新问题。
 
-「大陆上住着些什么人？」我问，一面朝汉普郡（Hants）海岸的方向指了指。
+“大陆上住着些什么人？”我问，一面朝汉普郡（Hants）海岸的方向指了指。
 
-「那边没有人住。」他答道。
+“那边没有人住。”他答道。
 
-「据说很久以前，我的人就住在海对面的那片陆地上；可野兽把人吞噬得太多，到末了他们被赶到了这边，抱着圆木和浮木凫水渡过来的。打那以后，再没有人敢回去，因为那片可怕的地界里住着吓人的怪物。」
+“据说很久以前，我的人就住在海对面的那片陆地上；可野兽把人吞噬得太多，到末了他们被赶到了这边，抱着圆木和浮木凫水渡过来的。打那以后，再没有人敢回去，因为那片可怕的地界里住着吓人的怪物。”
 
 ===Original===
 “Do no other peoples ever come to your country in ships?” I asked.
@@ -318,13 +318,13 @@ Assured that we were inclined to friendliness, our new acquaintances led us to t
 Their weapons were most primitive, consisting of rude spears tipped with pieces of metal pounded roughly into shape. They had no literature, no religion, and recognized no law other than the law of might. They produced fire by striking a bit of flint and steel together, but for the most part they ate their food raw. Marriage is unknown among them, and while they have the word, mother, they did not know what I meant by “father.” The males fight for the favor of the females. They practice infanticide, and kill the aged and physically unfit.
 
 ===Chinese===
-「就没有别的族人坐船来过你们的地方吗？」我问。
+“就没有别的族人坐船来过你们的地方吗？”我问。
 
-「船」这个字他从未听过，也不知是何意思。但他向我保证，在我们来之前，他一直以为世上除了格拉布列坦人再无别的族人——所谓格拉布列坦人，便是古怀特岛上的东营人和西营人。
+“船”这个字他从未听过，也不知是何意思。但他向我保证，在我们来之前，他一直以为世上除了格拉布列坦人再无别的族人——所谓格拉布列坦人，便是古怀特岛上的东营人和西营人。
 
 确信我们心怀善意之后，这些新交便领我们去他们的村子——用他们的话说，营地。我们在那里见到大约一千口人，栖身在粗陋的棚舍里，靠狩猎的出产和近岸捞得的海货过活，因为他们没有船，对船也一无所知。
 
-他们的武器极为原始，不过是些粗陋的长矛，矛尖上装着大致敲打出形的金属片。他们没有文字，没有宗教，除了强权之法，不认任何法度。他们用燧石与铁片相击取火，但吃的东西大都生吞。婚姻于他们闻所未闻；「母亲」这个词他们有，却不知我说的「父亲」是什么意思。男人为争夺女人的欢心而厮斗。他们盛行杀婴，老人和身体不济的也要处死。
+他们的武器极为原始，不过是些粗陋的长矛，矛尖上装着大致敲打出形的金属片。他们没有文字，没有宗教，除了强权之法，不认任何法度。他们用燧石与铁片相击取火，但吃的东西大都生吞。婚姻于他们闻所未闻；“母亲”这个词他们有，却不知我说的“父亲”是什么意思。男人为争夺女人的欢心而厮斗。他们盛行杀婴，老人和身体不济的也要处死。
 
 ===Original===
 The family consists of the mother and the children, the men dwelling sometimes in one hut and sometimes in another. Owing to their bloody duels, they are always numerically inferior to the women, so there is shelter for them all.

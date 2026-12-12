@@ -47,7 +47,7 @@ The information, tolerably consoling, was placed before her by a young Jew who, 
 
 Leilah, repelled yet beguiled, succumbed. The Jew was retained and in a wretched inn her things were unpacked. At once a rain of days began, long, loveless days in which she tried to starve her thoughts into submission and bear the cross that had been brought.
 ===Chinese===
-与此同时，在洛杉矶被引错了方向的弗普兰克到了旧金山。他在那里得知，当天早晨最后一刻，有三名女子登上了开往萨摩亚的邮船；又得知这几名女子中居中的那个身影，投出的——或似乎投出的——正是蕾拉的侧影。于是他电召自己的游艇，扬帆追赶。不料酒生意外，邮船先他抵达萨摩亚。等弗普兰克赶到，船已开走。他继续追赶，驶入南方海域。在那里，误会终被揭穿，希望一时间弃他而去，他在墨尔本登岸，殊不知内华达那座刀法至为精妙的法院，正把他从妻子身上截除下去。
+与此同时，在洛杉矶被引错了方向的弗普兰克到了旧金山。他在那里得知，当天早晨最后一刻，有三名女子登上了开往萨摩亚的邮船；又得知这几名女子中居中的那个身影，投出的——或似乎投出的——正是蕾拉的侧影。于是他电召自己的游艇，扬帆追赶。不料陡生意外，邮船先他抵达萨摩亚。等弗普兰克赶到，船已开走。他继续追赶，驶入南方海域。在那里，误会终被揭穿，希望一时间弃他而去，他在墨尔本登岸，殊不知内华达那座刀法至为精妙的法院，正把他从妻子身上截除下去。
 
 在此等大事上，内华达的法律规定：手术双方之一须在本州居住满六个月。但在州府卡森城——这座硬是把新英格兰村庄的清教面貌叠加在马来港口的恶习之上的城市——蕾拉却得知，如此严苛的法令，并非为她这样的人生而设。
 

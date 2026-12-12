@@ -12,7 +12,7 @@ The ladies of the Legation, of course, responded to the invitation, and on the m
 After the ladies had duly looked at and commented upon the portrait, they repaired to one of the halls in connection with my studio, where a repast had been prepared by the orders of Her Majesty. Here, for the first and only time, while I was in the Palace, the young Empress sat down at the table with the foreign ladies, and acted as hostess, and very gracefully she filled her role.
 
 ===Chinese===
-公使馆的夫人们自然欣然应邀。十九日清晨，画像被装入那架华美的画框之中。皇太后决定先在正殿接见这些夫人，随后再请她们到我的画室里来看画像。因我仍要一直画到「那决定性的一刻」，便不曾上正殿去，只在自家画阁里迎候。夫人们前来观画之时，皇太后并未亲自陪同，而是派了皇后（the Young Empress）与众位公主到我画阁里来助我款待，并为这场合添一份应有的端严。这幅画像置于中国的陈设之中，又在作画时的同一种光线之下观看，所收的效果，自非任何别处所能及。这些夫人久闻此画——皇太后的头一幅画像——如今终得亲见，兴致之高自不待言；而此番破天荒之举的新奇，再加上入宫一游本身的意趣，已使她们先自心生好感。她们皆言对此画极感兴趣，称道其酷肖其人。皇后与宫中女眷对画像的称赏，几乎令我受宠若惊；太监们则说，他们从窗下经过时，画上之人栩栩如生，竟与皇太后亲临一般，令人顿生敬畏之心。
+公使馆的夫人们自然欣然应邀。十九日清晨，画像被装入那架华美的画框之中。皇太后决定先在宝座殿接见这些夫人，随后再请她们到我的画室里来看画像。因我仍要一直画到「那决定性的一刻」，便不曾上宝座殿去，只在自家画阁里迎候。夫人们前来观画之时，皇太后并未亲自陪同，而是派了皇后（the Young Empress）与众位公主到我画阁里来助我款待，并为这场合添一份应有的端严。这幅画像置于中国的陈设之中，又在作画时的同一种光线之下观看，所收的效果，自非任何别处所能及。这些夫人久闻此画——皇太后的头一幅画像——如今终得亲见，兴致之高自不待言；而此番破天荒之举的新奇，再加上入宫一游本身的意趣，已使她们先自心生好感。她们皆言对此画极感兴趣，称道其酷肖其人。皇后与宫中女眷对画像的称赏，几乎令我受宠若惊；太监们则说，他们从窗下经过时，画上之人栩栩如生，竟与皇太后亲临一般，令人顿生敬畏之心。
 
 夫人们依礼将画像细细看过、议论一番之后，便移步到我画阁相连的一间厅里——皇太后早命人在此备下筵席。在我居留宫中的那些日子里，唯有此番是头一遭，也是唯一的一遭，皇后与外国夫人同坐一席，充作主人款待宾客，举止之间，将这一主位承应得从容优雅。
 

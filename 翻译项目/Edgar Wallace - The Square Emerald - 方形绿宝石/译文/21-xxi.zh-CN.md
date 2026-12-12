@@ -1,4 +1,4 @@
-## XXI
+## XXI / 第二十一章
 
 ===Original===
 It was not often that Mrs. Donald Dawlish made a call at any hour of the day; the appearance in Berkeley Square of her big Rolls was something of an event. But at eleven o'clock at night﻿ ﻿…
@@ -12,9 +12,9 @@ The woman strode into the room, patting her mop of untidy white hair into place.
 "I am﻿—a little," said Jane, wondering what was coming next. Nothing short of a catastrophe could have brought Peter's mother in such circumstances.
 
 ===Chinese===
-唐纳德·达利什太太（Mrs. Donald Dawlish）白天出门做客的时候并不多；她那辆劳斯莱斯出现在伯克利广场上总算是件不大不小的事。但晚上十一点钟……
+唐纳德·道利什太太（Mrs. Donald Dawlish）白天出门做客的时候并不多；她那辆劳斯莱斯出现在伯克利广场上总算是件不大不小的事。但晚上十一点钟……
 
-"达利什太太？"当男仆进来禀报时，简（Jane）惊讶地问道。她已经有两年没见过这个女人了。事实上，达利什太太近来的态度一直是赤裸裸的敌意。"请她上来吧。"
+"道利什太太？"当男仆进来禀报时，简（Jane）惊讶地问道。她已经有两年没见过这个女人了。事实上，道利什太太近来的态度一直是赤裸裸的敌意。"请她上来吧。"
 
 那女人阔步走进房间，拍了拍她那一头蓬乱的白发。她穿着黑色衣服——这比任何鲜艳的颜色都更适合她——胸前别着一枚钻石星章，大得几乎过了头，不太像纯粹的装饰品。
 
@@ -38,13 +38,13 @@ Jane nodded.
 She met the grey eyes and stopped.
 
 ===Chinese===
-"我过去对你一直不错，简——过去，"她开口道，目光似乎在寻求认同；但简沉默不语。"那老头的遗嘱出了麻烦，大麻烦，"她接着说，"今晚我收到他律师的来信，要我提供各种各样的信息，而我一个字都不想给。遗嘱六年前就立过了，他们现在什么也做不了，可就是纠缠不休，我烦透了。他们也许是替彼得办事，但我表示怀疑。不过彼得可以让他们收手。"
+"我过去对你一直不错，简——过去，"她开口道，目光似乎在寻求认同；但简沉默不语。"那老头的遗嘱出了麻烦，大麻烦，"她接着说，"今晚我收到他律师的来信，要我提供各种各样的信息，而我一个字都不想给。遗嘱六年前已通过认证，他们现在什么也做不了，可就是纠缠不休，我烦透了。他们也许是替彼得办事，但我表示怀疑。不过彼得可以让他们收手。"
 
 这是简·雷瑟姆（Jane Raytham）第一次听说遗嘱出了问题，但她不可能对这个要求置之不理。
 
 "这事我一无所知，"她说，"彼得当然可以按自己的意愿行事。我影响不了他。"
 
-"你影响得了，"达利什太太斩钉截铁地说，"彼得发现了那个孩子的事；我想你知道吧？"
+"你影响得了，"道利什太太斩钉截铁地说，"彼得发现了那个孩子的事；我想你知道吧？"
 
 简点了点头。
 
@@ -70,7 +70,7 @@ Jane Raytham shrank back as if she had been struck.
 ===Chinese===
 "我也疯了一样要找到她，"简·雷瑟姆低声说。
 
-"你也想？"达利什太太真心感到意外，"我没想到你是那种会为——事情——操心的人。那好，这对我来说反而更好。我可以把孩子交给你。你告诉彼得，只要他让他的律师别再烦我，我就把孩子给你，还会给他一笔可观的生活费。"
+"你也想？"道利什太太真心感到意外，"我没想到你是那种会为——事情——操心的人。那好，这对我来说反而更好。我可以把孩子交给你。你告诉彼得，只要他让他的律师别再烦我，我就把孩子给你，还会给他一笔可观的生活费。"
 
 "你能把孩子交给我？你知道他在哪里？"简的声音发颤。
 
@@ -80,7 +80,7 @@ Jane Raytham shrank back as if she had been struck.
 
 "不是男孩？是女孩？你明明答应过我——"
 
-"谈什么承诺，谈什么八年前的事，都没有意义了，"玛格丽特·达利什（Margaret Dawlish）冷冷地说，"我说的是现在。是的，是个女孩。德鲁兹（Druze）把她交给了我的一个老仆人——玛莎（Martha）的仆人。"
+"谈什么承诺，谈什么八年前的事，都没有意义了，"玛格丽特·道利什（Margaret Dawlish）冷冷地说，"我说的是现在。是的，是个女孩。德鲁兹（Druze）把她交给了我的一个老仆人——玛莎（Martha）的仆人。"
 
 ===Original===
 Jane could only stare at her, speechless with amazement.
@@ -102,11 +102,11 @@ Jane passed her hands before her eyes, as though she were trying to sweep away t
 
 "你——你就是玛莎？"
 
-达利什太太点了点头。
+道利什太太点了点头。
 
 "玛莎·德鲁兹？"
 
-"玛莎·达利什。这个名字我受之无愧；就算是彼得也不能从我这里夺走。老达利什的妻子产后两周就死了，我在她死后两周嫁给了他。是安妮塔（Anita）逼他这么做的——你要想知道真相的话。她自己本来也想嫁给他，但贝里尼（Bellini）还活着。我是她最疼爱的妹妹，她一直希望我嫁个好人家。我不知道她跟我丈夫之间有过什么，我也不太在意，但她那时候还是个有吸引力的女人，在她放任自己之前；不管怎么说，她有足够的影响力让他娶了我。"
+"玛莎·道利什。这个名字我受之无愧；就算是彼得也不能从我这里夺走。老道利什的妻子因难产去世，两周后我就嫁给了他。是安妮塔（Anita）逼他这么做的——你要想知道真相的话。她自己本来也想嫁给他，但贝里尼（Bellini）还活着。我是她最疼爱的妹妹，她一直希望我嫁个好人家。我不知道她跟我丈夫之间有过什么，我也不太在意，但她那时候还是个有吸引力的女人，在她放任自己之前；不管怎么说，她有足够的影响力让他娶了我。"
 
 简用手在眼前晃了晃，仿佛想拂去遮住视线的薄雾。
 
@@ -126,13 +126,13 @@ The hard face of Mrs. Dawlish creased in a rare smile.
 "I have thought of it," said Jane in a low voice. "But I know Peter. And whether I have her, or he, she will be free to us both. We're going very swiftly down the slope, and the slope is getting steeper," she shook her head, "and God knows where we shall land at the bottom. I've been just as wicked as a woman can be. I'm a bigamist﻿—don't interrupt me, please﻿—I'm a bigamist, and my husband must know. I don't think it will worry him as much as it worries me, and in a way he'll be rather glad to get rid of me. But I can face all that if I have my baby! I'll do what I can," she went on quickly, recovering the lost balance, "if it doesn't hurt Peter﻿—I've hurt him enough. He is too good a man to be wounded any farther. I cannot see him tonight; I will write to him and ask if I may see him tomorrow, and then﻿—"
 
 ===Chinese===
-"不，彼得不是我儿子——我知道你要说这个。我坚持不让人告诉他。我觉得那样会削弱我的地位和权威。达利什先生是个随和的人，他同意了。但凡彼得有蚊子那么点脑子，他就根本不需要别人告诉他。他只要去看一眼自己的出生登记，再跟我的结婚证一比，就能知道你现在知道的一切。简，你能帮我对付他吗？不管给他多少生活费我都不在乎。"
+"不，彼得不是我儿子——我知道你要说这个。我坚持不让人告诉他。我觉得那样会削弱我的地位和权威。道利什先生是个随和的人，他同意了。但凡彼得有蚊子那么点脑子，他就根本不需要别人告诉他。他只要去看一眼自己的出生登记，再跟我的结婚证一比，就能知道你现在知道的一切。简，你能帮我对付他吗？不管给他多少生活费我都不在乎。"
 
 简无助地摇了摇头。
 
 "我不知道我能做什么。我现在脑子转不过来，只是——我想要那个孩子——我的女儿。"
 
-达利什太太那张冷硬的脸上难得露出一丝微笑。
+道利什太太那张冷硬的脸上难得露出一丝微笑。
 
 "就没有别人也想要她吗？"她意味深长地问，"彼得就没有权利？你大概没想过吧？"
 

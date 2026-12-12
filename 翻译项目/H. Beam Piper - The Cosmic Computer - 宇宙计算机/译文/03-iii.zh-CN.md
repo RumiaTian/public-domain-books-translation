@@ -58,11 +58,12 @@ He realized, suddenly, that his father had known, or suspected that all along. H
 There’d been a girl in his third-year biophysics class; he’d found out that she was a great-granddaughter of Force General Travis. It had taken him until his senior midterm vacation to wangle an invitation to the dome-house on Luna. After that, it had been easy. As soon as Foxx Travis had learned that one of his great-granddaughter’s guests was from Poictesme, he had insisted on talking to him.
 
 ===Chinese===
+
 “你还跟他谈过了？”
 
 “谈了。”
 
-三年级上生物物理课时，班里有位姑娘；他打听到，她是武装部队将军特拉维斯的曾孙女。一直挨到毕业学年的期中假，他才设法弄到一张去月球那座穹顶宅邸的请柬。打那以后，一切水到渠成。福克斯·特拉维斯一听说曾孙女的客人里有位普瓦特斯姆来的小伙子，便执意要跟他一谈。
+三年级上生物物理课时，班里有位姑娘；他打听到，她是第三武装部队司令特拉维斯的曾孙女。一直挨到毕业学年的期中假，他才设法弄到一张去月球那座穹顶宅邸的请柬。打那以后，一切水到渠成。福克斯·特拉维斯一听说曾孙女的客人里有位普瓦特斯姆来的小伙子，便执意要跟他一谈。
 
 ===Original===
 “What did he tell you?”
@@ -156,7 +157,8 @@ Just from letters. Wade Lucas was from Baldur; he’d gone off-planet as soon as
 “Why, I didn’t say a word﻿﻿﻿…”
 
 ===Chinese===
-“我一直就是这么劝她的。康恩，我注意到，库尔特·福齐开始盘算到伽马星系（Gamma System）要走多久的时候，你立刻接过话头，起劲地兜售起飞船来。你是不是想着，只要把他们引到那上头，就能让他们把默林撇到脑后？”
+
+“我一直就是这么劝她的。康恩，我注意到，库尔特·福齐开始盘算到伽马星系要走多久的时候，你立刻接过话头，起劲地兜售起飞船来。你是不是想着，只要把他们引到那上头，就能让他们把默林撇到脑后？”
 
 “福齐楼上办公室里那帮人？尼福尔海姆（Nifflheim）在上，才不会呢！他们找不着默林，到死不肯罢休。可飞船的事，我是当真的。我心里冒出了个念头。还是你给我的启发——你和克莱姆·扎雷夫。”
 
@@ -170,7 +172,8 @@ Just from letters. Wade Lucas was from Baldur; he’d gone off-planet as soon as
 Conn puffed slowly at the cigar. Why couldn’t they grow tobacco like this on Terra? Soil chemicals, he supposed; that wasn’t his subject.
 
 ===Chinese===
-“就在楼下发货场，上楼之前。你在谈军火弹药的买卖，每吨净赚两百索尔；克莱姆念叨起大丰收，那口气倒像丰收成灾比闹一场绿死病（Green Death）还要命。咱们要是有一条超空间飞船（hypership），想想看能干出什么名堂。霍斯（Hoth）、马勒博尔杰（Malebolge）或是伊尔敏苏尔（Irminsul）上的垦荒移民，肯为一支好步枪配一千发子弹掏多少钱？为保住自己的命又肯掏多少？——说到底是一码事。你可知道，在地球，十五毫升一小杯的普瓦特斯姆白兰地卖什么价？一索尔，还是联邦的硬通钱。我不否认，养一条超空间飞船的花费高得能下尼福尔海姆；可你瞧瞧那些不定期货船的船长们在斯托里森德付出的价钱，跟他们装到手的货色，中间差着多大一截。”
+
+“就在楼下发货场，上楼之前。你在谈军火弹药的买卖，每吨净赚两百索尔；克莱姆念叨起大丰收，那口气倒像丰收成灾比闹一场绿死病（Green Death）还要命。咱们要是有一条超空间飞船，想想看能干出什么名堂。霍斯（Hoth）、马勒博尔杰（Malebolge）或是伊尔敏苏尔（Irminsul）上的垦荒移民，肯为一支好步枪配一千发子弹掏多少钱？为保住自己的命又肯掏多少？——说到底是一码事。你可知道，在地球，十五毫升一小杯的普瓦特斯姆白兰地卖什么价？一索尔，还是联邦的硬通钱。我不否认，养一条超空间飞船的花费高得能下尼福尔海姆；可你瞧瞧那些不定期货船的船长们在斯托里森德付出的价钱，跟他们装到手的货色，中间差着多大一截。”
 
 “这笔账我端详了可不是一年两年了。咱们要是能有自己的几条船，这些种植园主或许就会去开垦新地，而不是一季一季地砍种植面积；这颗行星上说不定也能重新流通起值钱的钱。儿子，你这是个好点子。不过这里头也许有个门道，你还没想到。”
 
@@ -184,9 +187,10 @@ Conn puffed slowly at the cigar. Why couldn’t they grow tobacco like this on T
 “You know what it’ll cost? If you go ahead with it, I’m in it with you, make no mistake about that. But you and I will be the only two people on Poictesme who can be trusted with the truth. We’ll have to lie to everybody else, with every word we speak. We’ll have to lie to Flora, and we’ll have to lie to your mother. Your mother most of all. She believes in absolutes. Lying is absolutely wrong, no matter whom it helps; telling the truth is absolutely right, no matter how much damage it does or how many hearts it breaks. You think this is going to be worth a price like that?”
 
 ===Chinese===
+
 “这套计划单靠它本身的卖点推不动。这帮人绝不会为造超空间飞船动一根手指头。除了默林，他们对一切都断了指望。”
 
-“嗯，这办得到。我甚至能让他们相信，默林是一座太空站，就悬在科什切伊（Koshchei）近旁的轨道上。这个我有把握。”
+“嗯，这办得到。我甚至能让他们相信，默林是一座太空站，就悬在科什切伊近旁的轨道上。这个我有把握。”
 
 “你可知道这要付出什么代价？你若执意干下去，我跟你一起干，这一点你尽管放心。可从今往后，全普瓦特斯姆配知道真相的，就只有你我两个人。对其余所有人，我们开口说的每一个字都得是谎话。我们得骗弗洛拉，得骗你母亲。你母亲最难过关。她信的是绝对道理：说谎绝对不对，不管它帮了谁；讲真话绝对正确，哪怕它闯多大的祸、碎多少人的心。你觉得，这事值当付出这样的代价吗？”
 
@@ -198,11 +202,12 @@ His father took a cigar from his mouth. For a moment, he sat staring silently.
 “Great Ghu!” Rodney Maxwell turned. “I wonder how that sneaked up on me; I honestly never realized﻿﻿﻿… Yes, Conn. This is a cause worth lying for.” He looked at his watch. “We ought to be starting for Senta’s, but let’s take a few minutes and talk this over. How are you going to get it started?”
 
 ===Chinese===
+
 “那你呢？”他逼问了一句，随即抬手指向那条断壁残垣、满地狼藉的林荫大道。“看看吧。就当你从没见过这地方，这还是头一遭睁眼瞧它。然后再告诉我，值还是不值。”
 
 父亲从嘴上拿开雪茄。有那么一会儿，他坐在那里，默默凝视。
 
-“伟大的古！”罗德尼·麦克斯韦尔转过身来。“真想不到这破败是什么时候爬上我眼皮的；说实在的，我压根儿没察觉……没错，康恩。这是一桩值得为之撒谎的事业。”他看了看表。“咱们该动身去森塔餐馆（Senta’s）了，不过先花几分钟把这事合计合计。你打算怎么起头？”
+“伟大的古！”罗德尼·麦克斯韦尔转过身来。“真想不到这破败是什么时候爬上我眼皮的；说实在的，我压根儿没察觉……没错，康恩。这是一桩值得为之撒谎的事业。”他看了看表。“咱们该动身去森塔餐馆了，不过先花几分钟把这事合计合计。你打算怎么起头？”
 
 ===Original===
 “Well, convince them that I can find Merlin and that they can’t find it without me. I think I’ve done that already. Then convince them that we’ll have to have a ship to get to Koshchei, and﻿—”

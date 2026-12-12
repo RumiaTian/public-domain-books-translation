@@ -13,7 +13,7 @@ Marie, too, had improved. In face and figure beauty had developed. Her manner wa
 
 玛丽的嗓音响起来，清亮而流畅，把音符撒满整间屋子，让它们充盈其间，使空气都蓄满了旋律；继而，像一支歌队没入墓穴，它在一组组渐弱的和弦里沉下去，沉下去，缓缓地消散了。
 
-那 *segreto*（秘密）呀！幸福的秘密，如今比从前——比她在那位前首席女伶（ex-first lady）门下初攻这份乐谱那时——还要渺远了。可她的嗓音倒是长进了。它更饱满、更洪亮、更丰盈了。
+那 *segreto*（秘密）呀！幸福的秘密，如今比从前——比她在那位昔日首席女伶门下初攻这份乐谱那时——还要渺远了。可她的嗓音倒是长进了。它更饱满、更洪亮、更丰盈了。
 
 玛丽本人也长进了。面庞与身段都生出了美。她的举止更从容，眼神更凝重，笑容少了些。花苞绽放了。
 
@@ -23,9 +23,9 @@ In the process a year had gone. From high Norman downs she had watched the summe
 A year had gone. But there are years that count double. There are others so vast that in them you may have evolved a world, seen it glow and subside. The solitudes of space appal. The solitudes of the heart may be as endless as they. In those where Marie loitered a world had had its birth and subsidence, a world with gem-like hopes for stars, a world lighted by a sun so eager that its rays had made her blind. There had been aspirations, gorgeous and tangental as comets are. There had been the colorless ether of which dreams are made. For cosmic matter there was love. A year had gone. In it, these wonders had formed and fled.
 
 ===Chinese===
-在这过程里，一年过去了。她曾从诺曼底（Norman）的高地凝望夏日逝去。秋天在香榭丽舍（Elysian Fields）与她相遇。在那里，豺狼般的冬天逼近过来。寒冬第一口咬下，便是一次逃往勒阿弗尔（Havre）的奔波，随之是返回纽约。如今又是春天了。从阿伦德尔（Arundel）公寓敞开的窗子涌进来城市的嗡鸣，以及随之而来的、五月里那种种幽微的诱惑。
+在这过程里，一年过去了。她曾从诺曼底（Norman）的高地凝望夏日逝去。秋天在香榭丽舍（Elysian Fields）与她相遇。在那里，豺狼般的冬天逼近过来。寒冬第一口咬下，便是一次逃往勒阿弗尔（Havre）的奔波，随之是返回纽约。如今又是春天了。从阿伦德尔公寓敞开的窗子涌进来城市的嗡鸣，以及随之而来的、五月里那种种幽微的诱惑。
 
-一年过去了。可有些年份是要按双倍来算的。还有些年份如此浩瀚，在里头你简直可以演化出一个世界，眼看它发光、又眼看它沉寂。太空的寂寥令人胆寒。人心的寂寥，也可以与它一般无边无际。在玛丽所踯躅的寂寥里，便有一个世界诞生过、又沉寂过——一个以宝石般的希冀作星辰的世界，一个被一颗如此炽烈的太阳照亮的世界，那太阳的光芒烈得刺瞎了她的眼。那里有过种种渴望，绚烂而横逸，一如彗星。那里有过构成梦境的那种无色的以太。而作为这宇宙的质料的，是爱。一年过去了。在这些奇迹里，它们成形了，又遁走了。
+一年过去了。可有些年份是要按双倍来算的。还有些年份如此浩瀚，在里头你简直可以演化出一个世界，眼看它发光、又眼看它沉寂。太空的寂寥令人胆寒。人心的寂寥，也可以与它一般无边无际。在玛丽所踯躅的寂寥里，便有一个世界诞生过、又沉寂过——一个以宝石般的希冀作星辰的世界，一个被一颗如此炽烈的太阳照亮的世界，那太阳的光芒烈得刺瞎了她的眼。那里有过种种渴望，绚烂而横逸，一如彗星。那里有过构成梦境的那种无色的以太。而作为这宇宙的质料的，是爱。一年过去了。在这一年里，这些奇迹成形了，又遁走了。
 
 ===Original===
 Marie got from the piano. It had no secret to tell. But there was another which the year had revealed, a secret which, at first opaque and obscure, little by little had taken shape and changed from an impossibility into a monstrous fact. Marie had begun by disavowing it. She had disowned it, would have none of it. But disavowals cease. In certain conditions we get used to monsters. The soul makes itself at home with what it must. The monster to which Marie was accustoming herself was the knowledge that her lover had lied.
@@ -35,7 +35,7 @@ In departing with him from the den of the ex-first lady it was not merely with f
 ===Chinese===
 玛丽从钢琴前起身。它没有什么秘密可告诉她。然而这一年却揭示了另一个秘密——一个起初晦暗、模糊的秘密，渐渐地，它显出了轮廓，从一桩不可能之事，变成了一桩骇人的事实。玛丽起初是拒不承认的。她否认它、摈弃它、不愿与它有任何瓜葛。可否认终有尽头。在某些境况里，人是会习惯怪物的。灵魂总能在它不得不承受的东西里安顿下来。玛丽正在让自己习惯的那头怪物，便是——她明白她的情人撒了谎。
 
-当初随他从前首席女伶的巢穴出走时，她不仅是怀着信仰与信赖，更是怀着绝对的笃定：婚姻即便推迟，也不过是延宕；至多一星期、一个月，她便会成为他的妻子。
+当初随他从昔日首席女伶的巢穴出走时，她不仅是怀着信仰与信赖，更是怀着绝对的笃定：婚姻即便推迟，也不过是延宕；至多一星期、一个月，她便会成为他的妻子。
 
 ===Original===
 On the way she had stopped and wired to Gay Street, telling her father not to worry, that she had gone to be married, that she would write to him soon.
@@ -43,9 +43,9 @@ On the way she had stopped and wired to Gay Street, telling her father not to wo
 Whether he had worried she could only surmise. But soon she had written, enclosing a photograph of Loftus, one which she had colored, an excellent likeness that displayed his chiseled features, wonderful eyes and thin, black mustache with a perfection of precision that was lifelike. Above it she wrote: “Marie’s Husband.” It would please her father, she was sure, and in the letter she told him prettily, in a little, cajoling way which he loved, that while, for the moment, he must not know where she was, yet shortly she was planning to come and surprise him—to surprise him more than he could ever imagine, and show him that he could be very, very proud of her, but prouder still, much, much prouder of the man she had married.
 
 ===Chinese===
-半路上，她停了下来，给盖伊街（Gay Street）发了封电报，告诉父亲不必挂念，说她去结婚了，说很快就会写信给他。
+半路上，她停了下来，给盖伊街发了封电报，告诉父亲不必挂念，说她去结婚了，说很快就会写信给他。
 
-他究竟有没有挂念，她只能揣测。但她很快便写了信，信里附了一张洛夫特斯的照片——一张她亲手上了色的照片，一张极传神的肖像，把他那如雕如刻的五官、那双妙不可言的眼睛、那两撇细细的黑胡髭，精确到了栩栩如生的地步。她在照片上方写道：「玛丽的丈夫。」她确信这会令父亲欢喜；信里她又娇嗔地——用他素来所爱的小小哄骗口吻——告诉他，眼下他还不能知道她在何处，但不久她便打算回来给他一个惊喜——一个他万万想象不到的惊喜，让他晓得他可以为她、为她骄傲得不得了，但更要紧的是，为她所嫁的那个人骄傲得更加、更加不得了。
+他究竟有没有挂念，她只能揣测。但她很快便写了信，信里附了一张洛夫特斯的照片——一张她亲手上了色的照片，一张极传神的肖像，把他那如雕如刻的五官、那双妙不可言的眼睛、那两撇细细的黑胡髭，精确到了栩栩如生的地步。她在照片上方写道：「玛丽的丈夫。」她确信这会令父亲欢喜；信里她又娇嗔地——用他素来所爱的小小哄骗口吻——告诉他，眼下他还不能知道她在何处，但不久她便打算回来给他一个惊喜——一个他万万想象不到的惊喜，让他晓得他可以为她骄傲得不得了，但更要紧的是，为她所嫁的那个人骄傲得更加、更加不得了。
 
 ===Original===
 The plan, delightful to her, first the illness of her lover’s mother, then the lady’s absence from town, prevented her from at once effecting. Then, greatly to her uneasiness, she found that the plan must be yet further delayed. Mrs. Loftus had gone to her manor on the Hudson, where, her son declared, he could not take Marie “like that.” Financially it was stupid to rush things. Gradually his mother must be prepared. Moreover, as preparation could be decently managed only in town, to which she would not now return until autumn, it would be a good idea to run over to Europe.
@@ -53,7 +53,7 @@ The plan, delightful to her, first the illness of her lover’s mother, then the
 So spoke Royal Loftus. It was all false as an obituary. Financially he was entirely independent of his mother, who, at the time, was not at her manor, but just around the corner and never better in her life. But Marie, wholly infatuated, quite willing to believe that the moon was made of green cheese if only he took the trouble to so inform her, accepted it all for gospel.
 
 ===Chinese===
-这个计划令她满心欢喜，可先是她情人母亲的病、继而那位夫人离开了城里，使她无法立刻成行。随后，令她大为不安的是，她发现这计划还得再往后推。洛夫特斯太太已去了哈德逊河畔（Hudson）的庄园，据她儿子说，他没法「就这样」把玛丽带去。从钱财上讲，操之过急是愚蠢的。他母亲总得慢慢有所准备。况且，准备工作只有 在城里 才办得体面，而她如今不到秋天不会回城，所以，不如趁机到欧洲去转一圈。
+这个计划令她满心欢喜，可先是她情人母亲的病、继而那位夫人离开了城里，使她无法立刻成行。随后，令她大为不安的是，她发现这计划还得再往后推。洛夫特斯太太已去了哈德逊河畔（Hudson）的庄园，据她儿子说，他没法「就这样」把玛丽带去。从钱财上讲，操之过急是愚蠢的。他母亲总得慢慢有所准备。况且，准备工作只有在城里才办得体面，而她如今不到秋天不会回城，所以，不如趁机到欧洲去转一圈。
 
 罗伊尔·洛夫特斯便是这么说的。这一切，虚假得像一则讣告。钱财上，他对母亲完全独立；至于他母亲，当时并不在庄园，而就在街角附近，身体之好前所未有。可玛丽已痴迷到极点，只要他肯费心告诉她月亮是绿奶酪做的，她也欣然相信——她把这一切都奉为福音。
 
@@ -119,7 +119,7 @@ Loftus stared at her. He did not understand. Yet then, neither did she.
 
 「哎呀，」她接着说，「您不是跟我说过，他要娶一位肤色黝黑的 young lady（年轻女士）吗？」
 
-「是啊，」洛夫特斯一边说，一边摸索着一支烟，「可我也跟你说过，别用那个说法。要说 girl（姑娘），或者 young woman（年轻女子）。要想文绉绉的，就说 young gentlewoman（年轻淑女），可千万别说 young lady。不过你说得对。安南代尔本是要娶一位沃尔德伦小姐（Miss Waldron）的，可她甩了他，他便娶了别人。」
+「是啊，」洛夫特斯一边说，一边摸索着一支烟，「可我也跟你说过，别用那个说法。要说 girl（姑娘），或者 young woman（年轻女子）。要想文绉绉的，就说 young gentlewoman（年轻淑女），可千万别说 young lady。不过你说得对。安南代尔本是要娶一位沃尔德伦小姐的，可她甩了他，他便娶了别人。」
 
 ===Original===
 To Marie all this was inexplicable. She did not understand how a man thrown over by one girl could so speedily marry another. She did not understand, either, what Loftus could be doing with her. To her mind driving presupposed an intimacy which acquaintance might explain but did not excuse. The matter perplexed her, and not unnaturally. It is only through our own heart that it is possible to attempt to read the heart of another. In her heart Marie knew that nothing earthly could induce her to appear as intimate with a man as Loftus had with that woman. Yet, though she knew that, she knew also that many of her views, like many of her expressions, were not in tune with the tone of the set in which Loftus moved.

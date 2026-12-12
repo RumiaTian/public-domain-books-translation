@@ -6,9 +6,9 @@ The following day, happily, proved all that we could desire. The children were u
 My wife entered into the spirit of this little outing with a zest which gave me deep content. Her face indicated no regretful thoughts turning toward the Egypt of the city; her mother love was so strong that she was happy with the children. The robins, of which there seemed no end about the house, gave us a tuneful and hilarious sendoff; the grown people and children whom we met smiled and cheered, following us with envious eyes. Each of the children held a pole aloft, and Merton said that “the wagon looked as if our lima bean patch was off on a visit.”
 
 ===Chinese===
-第二天，真个天遂人愿，一切正如我们所盼。孩子们天一亮就起了床，小琼斯（Junior）也没过多久就来同我们会合。到八点钟，早饭和晨间的活计都已做完，午饭篮子装好了，赶集马车也停在了门口。琼斯先生（Mr. Jones）和和气气地应承下来，不时照看一眼宅子，看看一切是否如常。车上我只给妻子和我自己安了一个座位，因为年轻人认定，坐干草车到河边去，要比头等客厅车厢“更好玩”。
+第二天，真个天遂人愿，一切正如我们所盼。孩子们天一亮就起了床，小琼斯也没过多久就来同我们会合。到八点钟，早饭和晨间的活计都已做完，午饭篮子装好了，赶集马车也停在了门口。琼斯先生和和气气地应承下来，不时照看一眼宅子，看看一切是否如常。车上我只给妻子和我自己安了一个座位，因为年轻人认定，坐干草车到河边去，要比头等客厅车厢“更好玩”。
 
-妻子把这次小小出游的兴味领会得十足，那份兴致让我深感快慰。她脸上看不出丝毫回望城市——那座“埃及”——的怅惘；她的母爱如此深厚，同孩子们在一起便觉快乐。宅子四周的知更鸟似乎多得没有尽头，啭鸣欢腾地给我们送行；一路遇见的大人小孩都笑着欢呼，用艳羡的目光目送我们。每个孩子都高高举着一根钓竿，默顿（Merton）说，这车看上去“就像我们那片利马豆地出门做客去了”。
+妻子把这次小小出游的兴味领会得十足，那份兴致让我深感快慰。她脸上看不出丝毫回望城市——那座“埃及”——的怅惘；她的母爱如此深厚，同孩子们在一起便觉快乐。宅子四周的知更鸟似乎多得没有尽头，啭鸣欢腾地给我们送行；一路遇见的大人小孩都笑着欢呼，用艳羡的目光目送我们。每个孩子都高高举着一根钓竿，默顿说，这车看上去“就像我们那片利马豆地出门做客去了”。
 
 ===Original===
 In the village we increased our stock of lines and hooks, and bought a few corks for floats. We soon reached the mouth of the Moodna Creek, where stood a weather-beaten boathouse, with a stable adjoining, in which old Bay could enjoy himself in his quiet, prosaic way. A good-sized boat was hired, and, as the tide was in, we at first decided to go up the creek as far as possible and float down with the ebb. This, to the children, was like a voyage of discovery, and there was a general airing of geography, each little bay, point, and gulf receiving some noted name. At last we reached a deep, shaded pool, which was eventually dubbed “Bobsey’s Luck;” for he nearly fell into it in his eagerness to take off a minnow that had managed to fasten itself to his hook.
@@ -16,7 +16,7 @@ In the village we increased our stock of lines and hooks, and bought a few corks
 Merton and Junior, being more experienced anglers, went ashore to make some casts on the ripples and rapids of the stream above, and secured several fine “winfish.” The rest of us were content to take it easy in the shade and hook an occasional cat and sun fish. At last the younger children wanted variety, so I permitted them to land on the wooded bank, kindle a little fire, and roast some clams that we had bought at the boathouse. The smoke and the tempting odors lured Merton and Junior, who soon proved that boys’ appetites can always be depended upon.
 
 ===Chinese===
-在村子里，我们添置了几副钓线和鱼钩，又买了几只做浮子的软木塞。不多时就到了穆德纳溪（Moodna Creek）的溪口；那里立着一座饱经风霜的船屋，旁边连着马厩，好让老枣红马（old Bay）在里头照它那安安静静、平平常常的性子自得其乐。我们雇了一条不小的船；正赶上涨潮，起初大家决定尽量往溪的上游划，再趁退潮漂下来。在孩子们看来，这简直就是一场发现新大陆的航行，人人卖弄起地理学问来，每一处小湾、小岬、小汊都被安上某个响当当的名号。最后我们到了一泓荫翳的深潭，这潭后来得了个“鲍勃西的运气”（Bobsey’s Luck）的名号；因为他急着去摘一条死死咬在钩上的小鱼，险些一头栽进潭里。
+在村子里，我们添置了几副钓线和鱼钩，又买了几只做浮子的软木塞。不多时就到了穆德纳溪的溪口；那里立着一座饱经风霜的船屋，旁边连着马厩，好让老枣红马（old Bay）在里头照它那安安静静、平平常常的性子自得其乐。我们雇了一条不小的船；正赶上涨潮，起初大家决定尽量往溪的上游划，再趁退潮漂下来。在孩子们看来，这简直就是一场发现新大陆的航行，人人卖弄起地理学问来，每一处小湾、小岬、小汊都被安上某个响当当的名号。最后我们到了一泓荫翳的深潭，这潭后来得了个“鲍勃西的运气”（Bobsey’s Luck）的名号；因为他急着去摘一条死死咬在钩上的小鱼，险些一头栽进潭里。
 
 默顿和小琼斯是老练些的钓手，便上了岸，到上游波纹荡漾、水流湍急的地方甩了几竿，钓着了好几条上好的“白鲦”。我们其余的人安于在树荫下悠然自得，偶尔钓起一条鲇鱼或太阳鱼，也就心满意足。到后来，小些的孩子想换换花样，我便许他们登上林木葱茏的岸坡，生起一小堆火，烤几只在船屋买的蛤蜊吃。炊烟和馋人的香气把默顿和小琼斯也勾了过去；这两位随即证明，男孩子的胃口任何时候都靠得住。
 
@@ -32,7 +32,7 @@ They scrambled on board, and we started downstream, but soon came to shallow wat
 
 “喂，小家伙们，”我喊道，“咱们必须马上往回走，不然就得困在这儿，一直待到天快黑了。”
 
-他们连爬带跳地上了船，我们便顺流而下；可是不久水流湍急、波纹乍起，表明水浅了。转眼间，船就结结实实地搁了浅。我们用桨推了又推，全然白费，船纹丝不动。这时小琼斯坐了下来，不动声色地开始脱鞋褪袜。默顿一转眼也照办起来。事已至此别无他法，而且一刻也耽搁不得。两个孩子噗通噗通蹚进水里，给船减了载，又抓住船头的“painter”——就是系船的缆绳——使出全身力气往前拖。龙骨起先慢慢蹭着石子挪动，越走越顺，我们终于重新浮了起来。两个孩子纵身跳回船上时，迎来一片喝彩；我们随即继续下行，小心翼翼地避开浅滩和沙洲，来到普拉姆角（Plum Point）——我们打算在这里消磨这天余下的时光。这地方有一阵子鱼汛极佳，我们拉上来的太阳鱼和白鲈个头都相当可观。鲍勃西钓着的那条太阳鱼尤其大，单是这一条，就为他备下了一顿连他那副肚量也对付得了的晚饭。
+他们连爬带跳地上了船，我们便顺流而下；可是不久水流湍急、波纹乍起，表明水浅了。转眼间，船就结结实实地搁了浅。我们用桨推了又推，全然白费，船纹丝不动。这时小琼斯坐了下来，不动声色地开始脱鞋褪袜。默顿一转眼也照办起来。事已至此别无他法，而且一刻也耽搁不得。两个孩子噗通噗通蹚进水里，给船减了载，又抓住船头的“船头缆”（painter）——就是系船的缆绳——使出全身力气往前拖。龙骨起先慢慢蹭着石子挪动，越走越顺，我们终于重新浮了起来。两个孩子纵身跳回船上时，迎来一片喝彩；我们随即继续下行，小心翼翼地避开浅滩和沙洲，来到普拉姆角（Plum Point）——我们打算在这里消磨这天余下的时光。这地方有一阵子鱼汛极佳，我们拉上来的太阳鱼和白鲈个头都相当可观。鲍勃西钓着的那条太阳鱼尤其大，单是这一条，就为他备下了一顿连他那副肚量也对付得了的晚饭。
 
 ===Original===
 The day ended in unalloyed pleasure, and never had the old farmhouse looked so like home as when it greeted us again in the evening glow of the late spring sun. Merton and Junior divided the finny spoils to their satisfaction, while Winnie and I visited the chicken coops and found that there had been no mishaps during our absence. I told my boy that I would milk the cow while he cleaned the fish for supper, and when at last we sat down we formed a tired, hilarious, and hungry group. Surely, if fish were created to be eaten, our enjoyment of their browned sweetness must have rounded out their existence completely.
@@ -42,7 +42,7 @@ The day ended in unalloyed pleasure, and never had the old farmhouse looked so l
 “That is true,” I replied. “I find that I overlooked melons in making out my list of seeds. Indeed, I passed them over, I imagine, as a luxury that we could dispense with the first year.”
 
 ===Chinese===
-这一天在毫无杂质的欢乐中收了尾；当老农舍在暮春夕阳的余晖里再度迎候我们时，它从来没有显得这么像个家。默顿和小琼斯把那一堆鳞光闪闪的渔获分得两下称心，温妮（Winnie）则随我去看了鸡舍，见我们不在的这段工夫没出一点儿岔子。我对儿子说，他去收拾晚饭吃的鱼，我来挤牛奶；等末了大家坐下来，凑成的是又疲惫、又欢腾、又饥饿的一群。说真的，倘若鱼生来就是要给人吃的，那么我们品尝它们烤得焦黄的鲜美的这番享受，想必也把它们的鱼生成全得十全十美了。
+这一天在毫无杂质的欢乐中收了尾；当老农舍在暮春夕阳的余晖里再度迎候我们时，它从来没有显得这么像个家。默顿和小琼斯把那一堆鳞光闪闪的渔获分得两下称心，温妮则随我去看了鸡舍，见我们不在的这段工夫没出一点儿岔子。我对儿子说，他去收拾晚饭吃的鱼，我来挤牛奶；等末了大家坐下来，凑成的是又疲惫、又欢腾、又饥饿的一群。说真的，倘若鱼生来就是要给人吃的，那么我们品尝它们烤得焦黄的鲜美的这番享受，想必也把它们的鱼生成全得十全十美了。
 
 “哎呀，爸爸！”星期一早晨的早饭桌上，默顿嚷了起来，“咱们还没种香瓜和西瓜呢！”
 
@@ -76,6 +76,6 @@ This plan was carried out, and the melon seed came up in a very promising way.
 ===Chinese===
 “要我说，要是能腾出地方种瓜，玉米少种点儿也使得，”这是默顿出的主意。
 
-“我看这么办，”我接着说。“咱们早先的活计办得这样顺当，你们又帮得这样像样，这一回就由你们试着种瓜吧。今天上午赶车送你妈妈和小耗子（Mousie）到村里去，买些肉豆蔻香瓜（nutmeg muskmelon）和菲尼早熟西瓜（Phinney’s early watermelon）的种子。我在菜园向阳坡的早玉米里要上两行，每隔两穴拔掉一穴，在原处弄成又暖和又肥沃的好苗床，等你们一回来就把种子播下去。我不信玉米会给瓜藤遮太多荫；再说一等掰下嫩玉米棒子，我们就把秸秆砍掉。这样，同一块地就能收两茬。”
+“我看这么办，”我接着说。“咱们早先的活计办得这样顺当，你们又帮得这样像样，这一回就由你们试着种瓜吧。今天上午赶车送你妈妈和小耗子到村里去，买些肉豆蔻香瓜（nutmeg muskmelon）和菲尼早熟西瓜（Phinney’s early watermelon）的种子。我在菜园向阳坡的早玉米里要上两行，每隔两穴拔掉一穴，在原处弄成又暖和又肥沃的好苗床，等你们一回来就把种子播下去。我不信玉米会给瓜藤遮太多荫；再说一等掰下嫩玉米棒子，我们就把秸秆砍掉。这样，同一块地就能收两茬。”
 
 这个计划照办了，瓜种出苗的情形也十分喜人。

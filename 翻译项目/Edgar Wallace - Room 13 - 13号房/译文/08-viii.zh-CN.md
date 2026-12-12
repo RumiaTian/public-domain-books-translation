@@ -1,3 +1,5 @@
+## VIII / 第八章
+
 ===Original===
 He struck a layer of thick sand and turned a complete somersault. The wall of the tunnel caught and almost dislocated his arm, and he rebounded toward the whirling wheels. One wheel flicked him back against the wall, and he slid, his arms covering his face, the flint ballast of the road ripping his sleeves to ribbons…
 
@@ -32,7 +34,7 @@ A roadman at the exit of the tunnel nearly dropped with amazement as a grimy you
 "I fell out," said Johnny. "Can you tell me if there is anywhere I can hire a car?"
 
 ===Chinese===
-"我掉下来了，"约翰尼说。"你能告诉我附近哪儿能雇到车吗？"
+「我掉下来了，」约翰尼说。「你能告诉我附近哪儿能雇到车吗？」
 
 ===Original===
 The roadman was going off duty and was willing to act as guide. Johnny hobbled up the steep slopes of the railway cutting, and with the assistance of the interested workman, traversed a wide field to the road. And then came a blessed sportsman on his way back from Gatwick Races, and he was alone in his car.
@@ -46,7 +48,7 @@ At first he looked suspicious at the bruised and ragged figure that had held him
 
 ===Chinese===
 起初，他对这个拦车的伤痕累累、衣衫褴褛的家伙心存疑虑。但最后他还是猛地打开了旁边的车门。
-"上车吧，"他说。
+「上车吧，」他说。
 
 ===Original===
 To the railway worker Johnny had a few words to say.
@@ -54,7 +56,7 @@ To the railway worker Johnny had a few words to say.
 
 ===Chinese===
 约翰尼对铁路工人说了几句话。
-"给你五块，"他说。"两块是谢你帮忙，三块是封你的嘴。这事我不想被人知道，明白吗？实话跟你说，我那是'观酒色正浓'（指喝醉了）——《圣经》原话。"
+「给你五英镑，」他说。「两镑是谢你帮忙，三镑是封你的嘴。这事我不想被人知道，明白吗？实话跟你说，我那是『观酒色正浓』（指喝醉了）——《圣经》原话。」
 
 ===Original===
 Johnny had evidently touched a sympathetic chord.
@@ -62,13 +64,13 @@ Johnny had evidently touched a sympathetic chord.
 
 ===Chinese===
 约翰尼显然触动了对方的同情心。
-"你是说你喝高了？"那人说。"你放心好了。"
+「你是说你喝高了？」那人说。「你放心好了。」
 
 ===Original===
 The angel who drove him to London was not a talkative angel. Beyond expressing the wish that something drastic had happened to him before he went racing, and the advancement of his view that all racing was crooked and all jockeys thieves, he contributed little to the entertainment of his passenger, and the passenger was glad.
 
 ===Chinese===
-送他去伦敦的这位天使是个不爱说话的天使。除了表达了"希望去赛马之前自己也出点什么事"的愿望，以及宣扬了"所有赛马都是骗局，所有骑师都是贼"的观点之外，他对乘客的娱乐贡献甚少，而乘客也正乐得清静。
+送他去伦敦的这位天使是个不爱说话的天使。除了表达了「希望去赛马之前自己也出点什么事」的愿望，以及宣扬了「所有赛马都是骗局，所有骑师都是贼」的观点之外，他对乘客的娱乐贡献甚少，而乘客也正乐得清静。
 
 ===Original===
 At the first cab-rank they struck—it was in Sutton—Johnny insisting upon alighting.
@@ -80,7 +82,7 @@ At the first cab-rank they struck—it was in Sutton—Johnny insisting upon ali
 "I'll take you home if you like," said his gloomy benefactor.
 
 ===Chinese===
-"你要是愿意，我送你回家，"他那位阴郁的恩人说。
+「你要是愿意，我送你回家，」他那位阴郁的恩人说。
 
 ===Original===
 Gently the other declined.
@@ -92,25 +94,25 @@ Gently the other declined.
 "My name is Lawford," said the motorist in a sudden outburst of confidence. "I've got an idea I know your face. Haven't I seen you on the track?"
 
 ===Chinese===
-"我叫洛福德（Lawford），"驾车人突然来了兴致，吐露道。"我总觉得在哪儿见过你。我是不是在赛马场上见过你？"
+「我叫洛福德（Lawford），」驾车人突然来了兴致，吐露道。「我总觉得在哪儿见过你。我是不是在赛马场上见过你？」
 
 ===Original===
 "Not for some time," said Johnny.
 
 ===Chinese===
-"好久没去了，"约翰尼说。
+「好久没去了，」约翰尼说。
 
 ===Original===
 "Rather like a fellow I once met… well, introduced to… fellow named Gay or Gray… regular rascal. He got time."
 
 ===Chinese===
-"倒挺像我以前认识的一个家伙……嗯，有人介绍的……叫盖伊（Gay）还是格雷（Gray）……十足的无赖。他坐了牢。"
+「倒挺像我以前认识的一个家伙……嗯，有人介绍的……叫盖伊（Gay）还是格雷（Gray）……十足的无赖。他坐了牢。」
 
 ===Original===
 "Thanks," said Johnny, "that was I!" and the hitherto reticent Mr. Lawford became almost conversational in his apologies.
 
 ===Chinese===
-"谢谢，"约翰尼说，"那就是我！"于是这位一直沉默寡言的洛福德先生几乎变得健谈起来，连声道歉。
+「谢谢，」约翰尼说，「那就是我！」于是这位一直沉默寡言的洛福德先生几乎变得健谈起来，连声道歉。
 
 ===Original===
 The young man finished the journey in a Sutton taxi and reached Queen's Gate late in the afternoon.
@@ -128,7 +130,7 @@ Parker, who opened the door to him, asked no questions.
 "I have laid out another suit for you, sir," he returned to the study to say—the only oblique reference he made to his employer's disorder.
 
 ===Chinese===
-"先生，我给您备了另一套衣服，"他回到书房说——这是他对雇主这副狼狈模样唯一一次拐弯抹角的提及。
+「先生，我给您备了另一套衣服，」他回到书房说——这是他对雇主这副狼狈模样唯一一次拐弯抹角的提及。
 
 ===Original===
 As he lay in a hot bath, soaking the stiffness out of his limbs, Johnny examined his injuries. They were more or less superficial, but he had had a terribly narrow escape from death, and he was not wholly recovered from the violence of it. Emanuel had intended his destruction. The attempt did not surprise him. Men of Legge's type worked that way. He met them in Dartmoor. They would go to a killing without fire of rage or frenzy of despair. Once he had seen a convict select with deliberation and care a large jagged stone and drop it upon the head of a man working in the quarry below. Fortunately, a warder had seen the act, and his shout saved the intended victim from mutilation. The assailant had only one excuse. The man he had attacked had slighted him in some way.
@@ -140,7 +142,7 @@ As he lay in a hot bath, soaking the stiffness out of his limbs, Johnny examined
 In the hearts of these men lived a cold beast. Johnny often pictured it, an obscene shape with pale, lidless eyes and a straight slit of a mouth. He had seen the beast staring at him from a hundred distorted faces, had heard its voice, had seen its hatefulness expressed in actions that he shivered to recall. Something of the beast had saturated into his own soul.
 
 ===Chinese===
-这些人心里都住着一头冰冷的野兽。约翰尼常常想象它的样子：一个淫猥的形状，一双苍白无盖的眼睛，一道笔直的裂缝般的嘴巴。他曾在上百张扭曲的脸上看到这头野兽盯着他，听到过它的声音，看到过它的凶残在那些他一想起就打颤的行为中表露出来。这头野兽的某些东西已经渗入了他自己的灵魂。
+这些人心里都住着一头冰冷的野兽。约翰尼常常想象它的样子：一个丑陋恶心的怪物，一双苍白无眼睑的眼睛，一道笔直的裂缝般的嘴巴。他曾在上百张扭曲的脸上看到这头野兽盯着他，听到过它的声音，看到过它的凶残在那些他一想起就打颤的行为中表露出来。这头野兽的某些东西已经渗入了他自己的灵魂。
 
 ===Original===
 When he came from his bath, the masseur whom Parker had summoned was waiting, and for half an hour he groaned under the kneading hands.
@@ -152,7 +154,7 @@ When he came from his bath, the masseur whom Parker had summoned was waiting, an
 The evening newspaper that Parker procured contained no news of the "accident"—Emanuel was hardly likely to report the matter, even for his own protection. There were explanations he could offer—Johnny thought of several.
 
 ===Chinese===
-帕克弄来的晚报上没有关于这场"事故"的任何消息——伊曼纽尔不大可能报案，哪怕是为了保护自己。约翰尼想到了几种他可以给出的解释。
+帕克弄来的晚报上没有关于这场「事故」的任何消息——伊曼纽尔不大可能报案，哪怕是为了保护自己。约翰尼想到了几种他可以给出的解释。
 
 ===Original===
 Free from the hands of the masseur, he rested in his dressing-gown.
@@ -165,8 +167,8 @@ Free from the hands of the masseur, he rested in his dressing-gown.
 "A Mr. Reeder, sir."
 
 ===Chinese===
-"有人来过吗？"他问。
-"有位里德先生（Mr. Reeder），先生。"
+「有人来过吗？」他问。
+「有位里德先生（Mr. Reeder），先生。」
 
 ===Original===
 Johnny frowned.
@@ -174,13 +176,13 @@ Johnny frowned.
 
 ===Chinese===
 约翰尼皱起了眉头。
-"里德先生？"他重复道。"他有什么事？"
+「里德先生？」他重复道。「他有什么事？」
 
 ===Original===
 "I don't know, sir. He merely asked for you. A middle-aged man, with rather a sad face," said Parker. "I told him you were not at home, and that I would take any message for you, but he gave none."
 
 ===Chinese===
-"我不知道，先生。他只是要找您。一个中年人，面带愁容，"帕克说。"我告诉他您不在家，有什么话我可以转达，但他什么也没留。"
+「我不知道，先生。他只是要找您。一个中年人，面带愁容，」帕克说。「我告诉他您不在家，有什么话我可以转达，但他什么也没留。」
 
 ===Original===
 His employer made no reply. For some reason, the call of the mysterious Mr. Reeder worried him more than the memory of the tragic happening of that afternoon, more, for the moment, than the marriage of Marney Kane.

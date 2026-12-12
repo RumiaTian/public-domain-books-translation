@@ -82,13 +82,13 @@ At that Reuben burst out laughing and then hummed: “ ‘Go, flatterer, go, I
 ===Chinese===
 一听这话，鲁本放声大笑，接着还相当好听地哼唱起来：“‘去吧，谄媚的人，去吧，你的誓言我再也不信啦。’”
 
-“哦，你知道《吉普赛伯爵夫人》（Gypsy Countess）？真好！”凯思琳说。
+“哦，你知道《吉卜赛伯爵夫人》（Gypsy Countess）？真好！”凯思琳说。
 
 “老罗梅因大妈（Old Mother Romaine）会好多的歌。”他忽然正色道，“来吧，把衣裳递进来。”
 
 “你干脆脱了外套出来，我帮你穿戴。”弗朗西斯出了个主意。
 
-“顶好先把裙子递给我，套上我这两条腿，”鲁本说，“免得有人打这儿过，认出这个吉普赛小子。把那身绫罗绸缎递进来，珠宝要是有富余，也一并递来。”
+“顶好先把裙子递给我，套上我这两条腿，”鲁本说，“免得有人打这儿过，认出这个吉卜赛小子。把那身绫罗绸缎递进来，珠宝要是有富余，也一并递来。”
 
 ===Original===
 They pushed the blue serge skirt and jersey through the branches, which he held apart.
@@ -102,7 +102,7 @@ Nor were they. Thrusting the tin spoon and the pie plate and the discarded boots
 ===Chinese===
 他们把蓝哔叽裙和针织上衣从枝杈间递了进去，鲁本扒开枝条接着。
 
-“现在，递帽子。”他说着，伸手来拿。可那顶帽子对灌木丛的口子来说太大了，他只好从里头钻出来。他刚一露面，姑娘们就给他戴上那顶大灯芯草帽，帽顶上缠着一条蓝头巾；弗朗西斯和伯纳德一人抓住一条腿，给那两条腿套上棕色长袜和白沙地鞋。鲁本——那个从吉普赛营地跑出来的亮片孩子——就这样在新朋友中间站起身来，成了个有点局促、却也相当像样的小姑娘。
+“现在，递帽子。”他说着，伸手来拿。可那顶帽子对灌木丛的口子来说太大了，他只好从里头钻出来。他刚一露面，姑娘们就给他戴上那顶大灯芯草帽，帽顶上缠着一条蓝头巾；弗朗西斯和伯纳德一人抓住一条腿，给那两条腿套上棕色长袜和白沙地鞋。鲁本——那个从吉卜赛营地跑出来的亮片孩子——就这样在新朋友中间站起身来，成了个有点局促、却也相当像样的小姑娘。
 
 “好了，”他低头望着自己身上的哔叽裙子，古怪地笑了笑，“好了，这回用不了多大工夫啦。”
 
@@ -244,7 +244,7 @@ It was very, very quiet. Only now and then one fat drop of water would fall from
 ===Chinese===
 “*我*看也没人知道，”鲁本说，“因为两天前洞口塌开之前，压根儿就没有路能进来——那会儿我正想挖一棵荆豆根。”
 
-“你要是想藏身，我就藏在这儿。”伯纳德说。
+“要是你想藏身，换了我就藏在这儿。”伯纳德说。
 
 “我正是这么打算的。”鲁本说。
 
@@ -262,11 +262,11 @@ It was very, very quiet. Only now and then one fat drop of water would fall from
  Under the glassie, cool.﻿ ﻿…’ ”
 
 ===Chinese===
-> "'美丽的萨布丽娜，
+> “‘美丽的萨布丽娜，
 
  请听，就在你端坐之处，
 
- 在玻璃般清凉……'"
+ 在玻璃般清凉……’”
 
 ===Original===
 There was a splash and a swirl in the pool, and there was the Mermaid herself, sure enough. Their eyes had grown used to the dusk and they could see her quite plainly, could see too that she was holding out her arms to them and smiling so sweetly that it almost took their breath away.
@@ -338,7 +338,7 @@ She looked very kind, very friendly. But Francis thought of the Lorelei. Just so
 ===Chinese===
 “你是说，跟你一块儿下到海底去？”她问——
 
-> "'在海底，海蛇盘绕蜿蜒，
+> “‘在海底，海蛇盘绕蜿蜒，
 
  晾干鳞甲，泡在咸浪里晒太阳，
 
@@ -346,7 +346,7 @@ She looked very kind, very friendly. But Francis thought of the Lorelei. Just so
 
  睁着不阖的眼睛，
 
- 航呀，航呀，永永远远绕遍世界？'"
+ 航呀，航呀，永永远远绕遍世界？’”
 
 ===Original===
 “Well, it’s not exactly like that, really,” said the Mermaid; “but you’ll see soon enough.”
@@ -494,7 +494,7 @@ They hurried up, and they came on; and the gleaming soft light grew brighter and
 
 洞窟里靠一根根磷光照明，像柱子似的倚墙立着。水清澈而深绿，水道两旁尽是海葵和海星，形态最美，颜色最炫目。洞壁由深色的方块砌成，间或嵌着一块白色的长方，或是一蓝一红；洞顶是珍珠母的，在磷光柱淡金色的光辉里闪闪发亮。这一切美极了，光是游得这么漂亮、这么轻快的那份快活，就几乎把他们最后的恐惧一扫而空。最后这点恐惧，也在前头远处一个声音喊起来的时候飞散了：“快点，弗兰——来呀，梅维斯。”——那声音，是凯思琳的声音。
 
-他们加快脚步赶上去，一路向前；那闪烁的柔光越来越亮。它照亮了他们要走的整条路，铺出一条光辉的路，就像夏夜里月亮在海上铺出的那条。不一会儿他们就看见，这越来越亮的光，来自一扇横锁着水道的大门。五级台阶通向这扇门，凯思琳、鲁本、伯纳德和美人鱼正坐在门上等他们。只是她现在没有尾巴了。尾巴摊在大理石台阶上她的身旁，就像你脱下来的长袜那样摊着；一双白白的脚，从一条轻软如羽的红色海藻裙底下伸出来。
+他们加快速度游上去，一路向前；那闪烁的柔光越来越亮。它照亮了他们要走的整条路，铺出一条光辉的路，就像夏夜里月亮在海上铺出的那条。不一会儿他们就看见，这越来越亮的光，来自一扇横锁着水道的大门。五级台阶通向这扇门，凯思琳、鲁本、伯纳德和美人鱼正坐在门上等他们。只是她现在没有尾巴了。尾巴摊在大理石台阶上她的身旁，就像你脱下来的长袜那样摊着；一双白白的脚，从一条轻软如羽的红色海藻裙底下伸出来。
 
 ===Original===
 They could see it was seaweed though it was woven into a wonderful fabric. Bernard and Kathleen and the Spangled Boy had somehow got seaweed dresses too, and the Spangled Boy was no longer dressed as a girl; and looking down as they scrambled up the steps Mavis and Francis saw that they, too, wore seaweed suits﻿—“Very pretty, but how awkward to go home in,” Mavis thought.

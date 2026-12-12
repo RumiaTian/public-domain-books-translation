@@ -30,15 +30,12 @@ That breathed that comforting, melodic sigh,
 在幽暗的灵魂中升起，突然放声歌唱？
 
 是哪个奴隶的心倾泻出了这样的旋律，
-像《悄悄逃向耶稣》（Steal away to Jesus）？
-和着那曲调，
+像《悄悄逃向耶稣》（Steal away to Jesus）？和着那曲调，
 他的灵魂想必夜夜飘向自由，
 尽管他手上仍感觉得到锁链。
-是谁听见了伟大的《约旦河滚滚》（Jordan roll）？
-是谁仰望星空的眼睛
-看见了「马车低低荡来」（swing low）？
-又是谁
-叹息出那抚慰人心的、旋律般的叹息，
+是谁听见了伟大的《约旦河滚滚》（Jordan roll）？是谁仰望星空的眼睛
+看见了「马车低低荡来」（swing low）？又是谁
+吐出了那抚慰人心的、旋律般的叹息，
 「无人知晓我见的忧愁」（Nobody knows de trouble I see）？
 
 ===Original===
@@ -72,9 +69,8 @@ That helped make history when Time was young.
 
 那位伟大的德国大师在梦中
 听见创世之时在群星之间轰鸣的和声，
-也从未听过比《下去吧，摩西》
-（Go down, Moses）更高贵的主题。
-且听它的节拍，
+也从未听过比《下去吧，摩西》（Go down, Moses）
+更高贵的主题。且听它的节拍，
 它们怎样像雄壮的号角声
 搅动热血。奔赴英勇业绩的人们唱的
 就是这样的音符；在时间尚年轻时

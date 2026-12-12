@@ -8,7 +8,8 @@ The camp they had set up on top of the mesa was used, that night, only by Klem Z
 The next day they found the relay station which rebroadcast signals from the buried aerial﻿—or wouldn’t one say, sub-terrial?﻿—on top of the mesa. As Conn had expected, it was on top of a high butte three and a half miles to the south; it had been so skillfully camouflaged that none of the outlaw bands who roamed the Badlands had found it. After that, Force Command Duplicate was in communication with the rest of Poictesme.
 
 ===Chinese===
-在他们回到横向坑道通进去的下层之前，松井和他手下那帮人已经让发电厂运转了起来；通风机的风扇低声嗡鸣，不论按下哪一颗启动按钮，自动扶梯便开始移动。他们把水泵开了起来，把制氧机开了起来，把污水处理系统也开了起来。在通信中心查验完毕、中继站找到之前，他们放了一条电缆出去，接到降落在峡谷里的莱斯特·道斯号上，用她那套荧屏与无线电设备。赶在斯托里森德产权申报局关门之前，罗德尼·麦克斯韦尔已经把基地内部的录像画面传了过去，外加一段足以办成最终申报的描述。他们还收到了斯托里森德各家报纸的电传打印稿。头一篇报道登在《斯托里森德先驱卫报》的号外上，标题是**默林找到了**！那多半就是当初他们头一回见到人事档案机时抢先溜掉的那位记者。康恩不知道他那份差事还在不在。后来出的一个版次纠正了这一说法，却满是关于发现经过的夸张之谈。有没有默林且不论，武装部队司令部备用总部（Force Command Duplicate）总归是第三武装部队离开三星系统以来最大的一笔无主财产发现。
+
+在他们回到横向坑道通进去的下层之前，松井和他手下那帮人已经让动力站运转了起来；通风机的风扇低声嗡鸣，不论按下哪一颗启动按钮，自动扶梯便开始移动。他们把水泵开了起来，把制氧机开了起来，把污水处理系统也开了起来。在通信中心查验完毕、中继站找到之前，他们放了一条电缆出去，接到降落在峡谷里的莱斯特·道斯号上，用她那套荧屏与无线电设备。赶在斯托里森德产权申报局关门之前，罗德尼·麦克斯韦尔已经把基地内部的录像画面传了过去，外加一段足以办成最终申报的描述。他们还收到了斯托里森德各家报纸的电传打印稿。头一篇报道登在《斯托里森德先驱卫报》的号外上，标题是**默林找到了**！那多半就是当初他们头一回见到人事档案机时抢先溜掉的那位记者。康恩不知道他那份差事还在不在。后来出的一个版次纠正了这一说法，却满是关于发现经过的夸张之谈。有没有默林且不论，武装部队司令部备用总部（Force Command Duplicate）总归是第三武装部队离开三星系统以来最大的一笔无主财产发现。
 
 他们在平顶山顶上扎下的营地，那一夜只有克莱姆·扎雷夫的卫队使用。其余的人都待在里面，饿了就吃冷食，实在熬不住睁不开眼了，便和衣睡在成堆的毯子上，或者上到上面的兵营寝室里去歇息。
 
@@ -178,9 +179,10 @@ Public demands were growing that the Planetary Government do something about the
 And, of course, the market boom was still on. The newscasts were full of that, too. He had started worrying about *if* a bust came; now he was worrying about what would happen *when* it did. Another good reason for wanting to get to Koshchei and getting a hypership built; when the bust came, he and his father would want one, very badly.
 
 ===Chinese===
+
 克莱姆·扎雷夫的巡逻队开始撞上更大的匪帮——那是几股合并的结果。匪帮同勘探队交火，勘探队彼此之间也大打出手。这类消息有许多都上了新闻广播。有一仗，是两家正式注册领照的勘探公司打起来的，足足打了三天，伤亡名单相当可观。
 
-公众的呼声越来越高，要行星政府对局面采取些行动；政府则在琢磨该做什么，或者该怎么做。议会上响起了愤怒的质询。最后，政府从封存船列（Mothball Row）里拖出了两艘武装船——一艘与莱斯特·道斯号同型的武装货船，还有一艘大型突击运输舰——开始设法让它们重新服役。
+公众的呼声越来越高，要行星政府对局面采取些行动；政府则在琢磨该做什么，或者该怎么做。议会上响起了愤怒的质询。最后，政府从封存船列里拖出了两艘武装船——一艘与莱斯特·道斯号同型的武装货船，还有一艘大型突击运输舰——开始设法让它们重新服役。
 
 当然，市场景气还在继续。新闻广播里也满是这一套。他起初担心的是崩盘*会不会*来；如今他担心的是崩盘*来时*会发生什么。想到科什切伊去、把一艘超空间飞船造出来，这又是一个好理由：真到崩盘那天，他和父亲会极需一艘那样的船，非常非常需要。
 
@@ -210,7 +212,8 @@ He’d heard about that; somebody had launched a missile from the ground, and th
 That had been outlaws; they had been annihilated by something calling itself Seekers for Merlin, Ltd., whose stock was still skyrocketing on the Exchange. He mentioned that.
 
 ===Chinese===
-这事他已经听说了；有人从地面上发射了一枚导弹，狼人号用一枚反导弹把它在半路引爆。八成是哪家正经勘探公司，把 L. E. & S. 的船错当成海盗船了。
+
+这事他已经听说了；有人从地面上发射了一枚导弹，狼人号用一枚反制导弹把它在半路引爆。八成是哪家正经勘探公司，把 L. E. & S. 的船错当成海盗船了。
 
 “还有，前天魔鬼猪圈（Devil’s Pigpen）下面打了一仗。”
 

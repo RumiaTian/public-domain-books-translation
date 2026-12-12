@@ -46,11 +46,12 @@ Thou art made kindred with eternity,
  Thy face is set above the constellations;
 
 ===Chinese===
+
 你已与永恒结了亲缘，
 
  荣耀之女，慰藉之女；
 
- 你的脸高悬于诸星座之上；
+ 你的脸高悬于死亡的
 
 ===Original===
 Of Death! O love! be I made one with thee,
@@ -60,7 +61,8 @@ Of Death! O love! be I made one with thee,
  The world may perish and the light thereof!
 
 ===Chinese===
-死亡之属！啊爱！愿我与你也结为一体，
+
+诸星座之上！啊爱！愿我与你也结为一体，
 
  好让世界连同它的光，
 

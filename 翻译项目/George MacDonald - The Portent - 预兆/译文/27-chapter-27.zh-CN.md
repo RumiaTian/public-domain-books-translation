@@ -4,7 +4,8 @@
 Honest Wood joined us in the course of a week or two, and has continued in my service ever since. Nor was it long before Mrs. Blakesley was likewise added to our household, for she had been instantly dismissed from the countess’s service on the charge of complicity in Lady Alice’s abduction.
 
 ===Chinese===
-伍德在一两周之内便来与我们会合，自此一直在我门下效力。没过多久，布莱克斯利太太也加入了我们一家——她被指控同谋劫走爱丽丝小姐，当即遭伯爵夫人辞退。
+
+忠仆伍德在一两周之内便来与我们会合，自此一直在我门下效力。没过多久，布莱克斯利太太也加入了我们一家——她被指控同谋劫走爱丽丝小姐，当即遭伯爵夫人辞退。
 
 ===Original===
 We lived for some months in a cottage on a hillside, overlooking one of the loveliest of the Scotch lakes. Here I was once more tutor to my Alice. And a quick scholar she was, as ever. Nor, I trust, was I slow in my part. Her character became yet clearer to me, every day. I understood her better and better.

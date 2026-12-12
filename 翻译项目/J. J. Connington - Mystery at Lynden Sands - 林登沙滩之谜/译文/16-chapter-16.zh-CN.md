@@ -586,7 +586,8 @@ Under Sir Clinton’s sympathetic interrogation, she was soon able to tell them 
 “You can sleep quietly tonight,” he said. “There was nothing in this affair except tap-water. I saw the fellow filling it at the sink as I passed the window. I’d have stopped him then, but there were only two of us against three of them, and I had to wait till they were all in one room. I must say the hypodermic puzzled me. I couldn’t make out what they were after, unless it was more drugging. But there was nothing in the syringe. I saw him washing it out under the tap before he filled it. At the worst you may have a sore arm; but the only germs in the syringe were some that might be in tap-water. The whole affair was a piece of bluff from start to finish. But it’s no wonder it took you in. They must have staged it well. Be thankful it’s no worse, Mrs. Fleetwood.”
 
 ===Chinese===
-“今晚您可以安安稳稳睡一觉了，”他说。“这整件事里头，装的不过是自来水。我打窗前经过时，亲眼看见那家伙在水槽边灌针管。当时我就想出手拦他，可我们只有两个人，他们有三个，我只好等他们凑齐在同一间屋里。说实话，那支皮下注射器把我弄糊涂了。我猜不透他们图什么，除非是想再给她灌一回药。可针管里其实什么都没有。灌水之前，我看见他先在龙头底下把针管涮过。往最坏里说，您胳膊也许会疼一阵；可针管里仅有的细菌，不过是自来水里可能带着的那几样。这出戏从头到尾就是虚声恫吓。也难怪您上了当——这出戏他们必定排演得像模像样。谢天谢地没有更糟，弗利特伍德太太。”
+
+“今晚您可以安安稳稳睡一觉了，”他说。“这整件事里头，装的不过是自来水。我打窗前经过时，亲眼看见那家伙在水槽边灌针管。当时我就想出手拦他，可我们只有两个人，他们有三个，我只好等他们凑齐在同一间屋里。说实话，那支皮下注射器把我弄糊涂了。我猜不透他们图什么，除非是想再给您用一回药。可针管里其实什么都没有。灌水之前，我看见他先在龙头底下把针管涮过。往最坏里说，您胳膊也许会疼一阵；可针管里仅有的细菌，不过是自来水里可能带着的那几样。这出戏从头到尾就是虚声恫吓。也难怪您上了当——这出戏他们必定排演得像模像样。谢天谢地没有更糟，弗利特伍德太太。”
 
 ===Original===
 “Oh, I am! You don’t know what a relief it is, Sir Clinton. I meant to go off first thing tomorrow to the Pasteur Institute for treatment. I wasn’t very frightened, once I got out of the hands of these horrible men, because I knew I could be saved if I got treatment in time.”

@@ -44,11 +44,11 @@ The attorney who was retained for the defence﻿—not, however, through any wis
 
 可是犯罪的动机究竟是什么？这个问题后来膨胀得像一座金字塔，而在它受到认真审视之前很久，就已证实致韦尔登于死的那处伤，不可能是自己造成的。自杀论于是当即被弃。原先拥护它喊得最响的人，此刻转而断言特里斯特雷姆是疯子。把七百万拱手送人，还有比这更现成的疯癫证据吗？除此之外，还有不少人愿意作证，说在船上特里斯特雷姆的举止就是疯子的举止——再说，他不是一口咬定自己神智完全清楚吗？哪有疯子肯自认疯癫的？他当然是疯子。
 
-然而，一个由一位律师、一位门外汉和一位医生组成的委员会探访了特里斯特雷姆，宣布的结论恰恰相反。据他们的报告，他的神智健全得法律所允许的程度；而且，尽管那位可敬的委员会似乎并不曾疑心，说不定他还健全得略过一分。委员会的一位成员——那位门外汉——启程探访时，心里揣着不小的忐忑。事后谈起，他说自己从未有幸与比这位自首的杀人犯更温和、更有礼的人交谈过。
+然而，一个由一位律师、一位门外汉和一位医生组成的委员会探访了特里斯特雷姆，宣布的结论恰恰相反。据他们的报告，他的神智健全，完全合乎法律所允许的程度；而且，尽管那位可敬的委员会似乎并不曾疑心，说不定他还健全得略过一分。委员会的一位成员——那位门外汉——启程探访时，心里揣着不小的忐忑。事后谈起，他说自己从未有幸与比这位自首的杀人犯更温和、更有礼的人交谈过。
 
 然而动机依然无从捉摸。在这一节上，特里斯特雷姆竭尽全力地与所有人作对。他铁了心一言不发。
 
-受聘为他辩护的律师——但这并非特里斯特雷姆本人的意愿——怎么也摸不透他的当事人。「真是没法说，」他讲道；「他反复跟我说，他有罪，他神智健全，他对我的好意与同情感激不尽，*可他不希望被人辩护*。健全？他健全得同巴伐利亚国王一个样。谁听说过「坟墓」监狱（the Tombs，纽约市监狱的绰号）里哪个在押犯不想让人辩护的？这证据还不够吗？」
+受聘为他辩护的律师——但这并非特里斯特雷姆本人的意愿——怎么也摸不透他的当事人。「真是没法说，」他讲道；「他反复跟我说，他有罪，他神智健全，他对我的好意与同情感激不尽，*可他不希望被人辩护*。健全？他健全得同巴伐利亚国王一个样。谁听说过『坟墓』监狱（the Tombs，纽约市监狱的绰号）里哪个在押犯不想让人辩护的？这证据还不够吗？」
 
 ===Original===
 It was possible, of course, to impugn the testimony of the committee, but the attorney in this instance deemed it wiser to let it go for what it was worth, while showing that Tristrem, if sane at the time of the committee’s examination, was insane at the time the crime, if crime there were, was committed. It was his settled conviction that if Tristrem would only explain the motive, it would be of such a nature that the chances of acquittal would be in his favor. In this, presumably, he was correct. But, in default of any explanation, he determined that the only adoptable line of defence was the one already formulated; to wit, that in slaying Weldon his client was temporarily deranged.
@@ -69,7 +69,7 @@ Such is the truth about Tristrem Varick. In metropolitan drawing rooms it was no
 
 于是有一天，他也去了她那里。「你能救他。」他说。
 
-他这无异于向一尊雕像乞讨。他又去了一趟，结果还是一样。随后他第三次去见她，跪在地上，双手合十、颤抖着，用一种破碎发颤的声音，恳求她把他的孙儿从绞架上救下来。「上法庭来吧，」他哀求道；「只要你肯上法庭来！」
+他这无异于向一尊雕像乞讨。他又去了一趟，结果还是一样。随后他第三次去见她，跪在地上，双手合十、颤抖着，用一种破碎发颤的声音，恳求她把他的外孙从绞架上救下来。「上法庭来吧，」他哀求道；「只要你肯上法庭来！」
 
 「我会来的，」姑娘终于回答，「我来，看他受判。」
 

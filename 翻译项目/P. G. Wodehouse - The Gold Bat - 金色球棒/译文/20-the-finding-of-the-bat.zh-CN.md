@@ -1,4 +1,4 @@
-## XX The Finding of the Bat / 二十、球棒重见天日
+## XX The Finding of the Bat / 第二十章 球棒重见天日
 
 ===Original===
 Trevor waited till the headmaster had gone back to his library, gave him five minutes to settle down, and then went in.
@@ -98,6 +98,7 @@ Was this his beastly sarcasm? Trevor asked himself. But he came to the conclusio
 “You will understand that I am leaving this matter to you to be dealt with by you. I shall not require you to make any report to me. But if you should find tobacco in any boy’s room, you must punish him well, Trevor. Punish him well.”
 
 ===Chinese===
+
 「这事你自然毫不知情——」
 
 「不知道，先生。」
@@ -110,7 +111,7 @@ Was this his beastly sarcasm? Trevor asked himself. But he came to the conclusio
 
 「今晚吗，先生？」干这种乐子事，这钟点似乎太晚了。
 
-「今晚。不过回宿舍之前，先到西摩宿舍跑一趟，告诉弥尔顿（Milton）我要见他。还有，特雷弗。」
+「今晚。不过回宿舍之前，先到西摩宿舍跑一趟，告诉弥尔顿我要见他。还有，特雷弗。」
 
 「什么事，先生？」
 
@@ -152,6 +153,7 @@ Clowes became quite animated at the prospect of a real row.
 “That brings us to Dixon.”
 
 ===Chinese===
+
 「这下咱们可以看看他们柜子里的骷髅了，」他发表见解，「人人柜里都有一具骷髅，走到哪儿跟到哪儿。先上哪间书房？」
 
 「咱们？」特雷弗说。
@@ -160,7 +162,7 @@ Clowes became quite animated at the prospect of a real row.
 
 「我看不出这差事有什么可乐的，」特雷弗阴郁地说，「我个人最烦这种事。等咱们办完，宿舍里就没有一个我还搭腔的人了。」
 
-「除了我，亲爱的，」克劳斯说，「我永远不会抛弃你。求也没用，我绝不干这事。米考伯先生（Mr. Micawber）纵有千般不是，我*永远*不会抛弃米考伯先生。」
+「除了我，亲爱的，」克劳斯说，「我永远不会抛弃你。求也没用，我绝不干这事。米考伯先生纵有千般不是，我*永远*不会抛弃米考伯先生。」
 
 「你愿意来就来，」特雷弗说，「咱们按顺序查书房。级长们的就不用查了吧？」
 
@@ -198,7 +200,8 @@ Trevor cut into the conversation again.
 “It’s like this, Ruthven,” he said. “I’m awfully sorry, but the Old Man’s just told me to search the studies in case any of the fellows have got baccy.”
 
 ===Chinese===
-下一间书房是拉思文（Ruthven）的。这一事实多少收敛了克劳斯举止中的兴高采烈。一个人特别讨厌谁的时候，就会生出一种古怪的忌讳：不愿在那人面前显得兴头头的。总觉得对方也许会引为某种恭维，至少也会自己凑上来咧嘴而笑，那就可恨了。走进书房时，克劳斯和特雷弗一样面色沉重。
+
+下一间书房是拉思文的。这一事实多少收敛了克劳斯举止中的兴高采烈。一个人特别讨厌谁的时候，就会生出一种古怪的忌讳：不愿在那人面前显得兴头头的。总觉得对方也许会引为某种恭维，至少也会自己凑上来咧嘴而笑，那就可恨了。走进书房时，克劳斯和特雷弗一样面色沉重。
 
 拉思文的书房跟他本人一个样：打扮过头，华而不实。屋里泛滥着大批小瓷摆设，与其说是学生书房，不如说是一间客厅。
 

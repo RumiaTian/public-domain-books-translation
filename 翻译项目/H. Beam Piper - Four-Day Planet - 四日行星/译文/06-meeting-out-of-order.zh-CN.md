@@ -12,7 +12,7 @@ The business district was pretty well lighted, both from the ceiling and by the 
 
 这时候，我也该动身去猎手会堂（Hunters' Hall）了。胡利奥（Julio）和莱登太太（Mrs. Laden）正在吃晚饭，爸爸和比什（Bish）上编辑部的楼去了。我没叫车。猎手会堂离《时报》（*Times*）不过六个街区，在南边、朝着滨水区。我把那台靠谎话蒙来的电台挎在肩上，步行往城中心去。
 
-商业区照明相当不错，头顶的城市顶棚和各家店铺、餐馆都亮着灯。餐馆大多是露天的，只带着小小的厨房和储藏小屋。在其中一家的桌旁，我看见佩内明德号（*Peenemünde*）上的两名军士陪着两个姑娘，由此我知道这船一时半会儿还不会走。路过市政大楼（Municipal Building）时，我瞧见那里有些动静，车港四周聚着多得反常的警察。看来拉维克（Ravick）对降价会遭到什么反响心里没底，莫特·霍尔斯特克（Mort Hallstock）正把他的冲锋队动员起来，以备需要时给他撑腰。我用电台汇报了这一情况，爸爸焦躁地叮嘱我千万要置身事外、别惹祸上身。
+商业区照明相当不错，头顶的城市顶棚和各家店铺、餐馆都亮着灯。餐馆大多是露天的，只带着小小的厨房和储藏小屋。在其中一家的桌旁，我看见佩内明德号（*Peenemünde*）上的两名军士陪着两个姑娘，由此我知道这船一时半会儿还不会走。路过市政大楼（Municipal Building）时，我瞧见那里有些动静，车辆门廊四周聚着多得反常的警察。看来拉维克（Ravick）对降价会遭到什么反响心里没底，莫特·霍尔斯特克（Mort Hallstock）正把他的冲锋队动员起来，以备需要时给他撑腰。我用电台汇报了这一情况，爸爸焦躁地叮嘱我千万要置身事外、别惹祸上身。
 
 ===Original===
 Hunters’ Hall was a four-story building, fairly substantial as buildings that don’t have to support the roof go, with a landing stage on top and a vehicle park underneath. As I came up, I saw a lot of cars and jeeps and ships’ boats grounded in and around it, and a crowd of men, almost all of them in boat-clothes and wearing whiskers, including quite a few characters who had never been out in a hunter-ship in their lives but were members in the best of good standing of the Cooperative. I also saw a few of Hallstock’s uniformed thugs standing around with their thumbs in their gun belts or twirling their truncheons.
@@ -22,9 +22,9 @@ I took an escalator up to the second floor, which was one big room, with the esc
 I saw Tom Kivelson and his father and Oscar Fujisawa, and went over to join them. Joe Kivelson is just an outsize edition of his son, with a blond beard that’s had thirty-five years’ more growth. Oscar is skipper of the *Pequod*﻿—he wouldn’t have looked baffled if Bish Ware called him Captain Ahab﻿—and while his family name is Old Terran Japanese, he had blue eyes and red hair and beard. He was almost as big as Joe Kivelson.
 
 ===Chinese===
-猎手会堂是一座四层建筑，以无须承托城市顶棚的房屋而论，算是相当结实了，顶层有个起降台，底下有个停车场。我走近时，看见大批轿车、吉普和船载小艇停在楼里楼外，还有一大群汉子，几乎个个一身船上装束、满脸络腮胡，其中不乏这辈子从没上过猎怪船出过海、却在合作社（Cooperative）里挂着顶好信誉的会员角色。我还看见霍尔斯特克的几个制服打手站在四周，大拇指勾在枪带里，或是转着警棍。
+猎手会堂是一座四层建筑，以无须承托城市顶棚的房屋而论，算是相当结实了，顶层有个降落台，底下有个停车场。我走近时，看见大批轿车、吉普和船载小艇停在楼里楼外，还有一大群汉子，几乎个个一身船上装束、满脸络腮胡，其中不乏这辈子从没上过猎怪船出过海、却在合作社（Cooperative）里挂着顶好信誉的会员角色。我还看见霍尔斯特克的几个制服打手站在四周，大拇指勾在枪带里，或是转着警棍。
 
-我乘自动扶梯上了二楼。那是一整间大厅，扶梯和电梯都在后部。这是会员社交厅，装点着猎怪船的照片、模型和立体显像（solidigraph），有破纪录尺寸的怪兽宰割前拴缚在船侧的照片，有各船船员的合影，有怪兽长牙、晒干的砍杀兽（slasher）和戟鱼（halberd fish），还有一整颗怪兽头，长牙支棱着的嘴大张着。这里也聚着一大群人，有的在吧台，有的在游戏机前，也有的只是成群站着聊天。
+我乘自动扶梯上了二楼。那是一整间大厅，扶梯和电梯都在后部。这是交谊大厅，装点着猎怪船的照片、模型和立体显像（solidigraph），有破纪录尺寸的怪兽宰割前拴缚在船侧的照片，有各船船员的合影，有怪兽长牙、晒干的砍杀兽（slasher）和长戟鱼（halberd fish），还有一整颗怪兽头，长牙支棱着的嘴大张着。这里也聚着一大群人，有的在吧台，有的在游戏机前，也有的只是成群站着聊天。
 
 我看见了汤姆·基维尔森（Tom Kivelson）和他父亲，还有奥斯卡·藤泽（Oscar Fujisawa），便走过去加入他们。乔·基维尔森（Joe Kivelson）就是他儿子放大了一号的版本，一部金色的胡子多长了三十五个年头。奥斯卡是裴廓德号（*Pequod*）的船长——就算比什·韦尔（Bish Ware）当面叫他亚哈船长（Captain Ahab），他也不会露出半点困惑——他家姓氏虽是古特拉的日本姓，人却长着蓝眼睛、红头发红胡子。块头跟乔·基维尔森不相上下。
 
@@ -170,7 +170,7 @@ Belsher got up. Ravick started clapping his hands to indicate that applause was 
 
 「你说得一点儿不错，本来就不值得！」我正前方有人一字一顿、清清楚楚地说。
 
-「我非常抱歉，不得不把这个消息带给你们：卡普斯塔德化学产品有限公司（Kapstaad Chemical Products, Ltd.）再也付不起四十五厘索尔一磅的价钱了。这个价格将下调到三十五厘索尔。我要你们明白，卡普斯塔德化学公司愿意付给你们它所能付出的每一分钱，但行情已经不容许他们再照旧价付款了。三十五厘索尔是他们的绝对极限，再高就无法应付竞争——」
+「我非常抱歉，不得不把这个消息带给你们：卡普斯塔德化学制品公司（Kapstaad Chemical Products, Ltd.）再也付不起四十五厘索尔一磅的价钱了。这个价格将下调到三十五厘索尔。我要你们明白，卡普斯塔德化学公司愿意付给你们它所能付出的每一分钱，但行情已经不容许他们再照旧价付款了。三十五厘索尔是他们的绝对极限，再高就无法应付竞争——」
 
 「啊——省省吧，贝尔歇！」有人吼道。「屏幕上那一套鬼话我们都听过了。」
 
@@ -278,7 +278,7 @@ It was a good thing I did, because before we had gone ten feet, some character g
 
 我们开始从人群里犁出一条路，朝基维尔森父子和标枪号另外几名船员扎堆的地方推进。我把一卷四分之一索尔硬币塞进右拳，让奥斯卡走在头里。他块头比我大。
 
-亏得我这么做了，因为我们还没走出十英尺，就有个家伙横插到我们中间，从裤腿里抽出一截两英尺长、一英寸半粗的高压软管，朝奥斯卡的后脑勺抡去。我立刻用攥满钱的拳头照他耳后敲了一记，他应声倒地。奥斯卡准是后脑勺长了眼睛，转身抢在他撒手之前夺下软管，顺势敲了前面某人一下。又有人朝我们挤过来，我正要也赏他一记，那人却嚷道：「留神，沃尔特；我是自己人！」是塞萨里奥·维埃拉（Cesário Vieira），也是标枪号上的人；他跟琳达·基维尔森（Linda Kivelson）订了婚——乔的女儿、汤姆的妹妹，就是正在特拉上学的那位。
+亏得我这么做了，因为我们还没走出十英尺，就有个家伙横插到我们中间，从裤腿里抽出一截两英尺长、一英寸半粗的高压软管，朝奥斯卡的后脑勺抡去。我立刻用攥满钱的拳头照他耳后敲了一记，他应声倒地。奥斯卡准是后脑勺长了眼睛，转身抢在他撒手之前夺下软管，顺势敲了前面某人一下。又有人朝我们挤过来，我正要也赏他一记，那人却嚷道：「留神，沃尔特；我是自己人！」是塞萨里奥·维埃拉（Cesário Vieira），也是标枪号上的人；他跟琳达·基维尔森（Linda Kivelson）订了婚——乔的女儿、汤姆的姐姐，就是正在特拉上学的那位。
 
 ===Original===
 Then we had reached Tom and Joe Kivelson. Oscar grabbed Joe by the arm.
@@ -322,7 +322,7 @@ I gave a small mental howl myself when I thought of all the nice things I could 
 
 我用攥着十索尔硬币的右拳朝他下巴底下结结实实来了一记，把他打昏过去，同时觉得手心里纸卷破了，硬币散了一手。还没等我把它们塞进外衣口袋、再掏出另一卷，一个纠察抽出了枪。我干脆把满把硬币朝他掷了过去。他撒了手枪，双手捂脸，痛得直嚎。
 
-一想到那十索尔原本能置办多少好东西，我自己也在心里小小嚎了一声。乔·基维尔森的一名手下俯身捞起掉落的枪，用它开了两枪。接着我们大家一起把乔拥进一部电梯，挤在他身后；我转身启动电梯下行时，听得见街面上和顶层起降台都响起了警笛。会议室外的廊道里，拉维克用免费酒水雇来的那四五个雇佣打手正趴在地上抢硬币，从会议室追出来的其他人则被他们绊得跌跌撞撞。我真后悔没把照相机也带上。读者们准爱看这么一张照片。我举起电台，对着它说道：
+一想到那十索尔原本能置办多少好东西，我自己也在心里小小嚎了一声。乔·基维尔森的一名手下俯身捞起掉落的枪，用它开了两枪。接着我们大家一起把乔拥进一部电梯，挤在他身后；我转身启动电梯下行时，听得见街面上和顶层降落台都响起了警笛。会议室外的廊道里，拉维克用免费酒水雇来的那四五个雇佣打手正趴在地上抢硬币，从会议室追出来的其他人则被他们绊得跌跌撞撞。我真后悔没把照相机也带上。读者们准爱看这么一张照片。我举起电台，对着它说道：
 
 ===Original===
 “This is Walter Boyd, returning you now to the regular entertainment program.”

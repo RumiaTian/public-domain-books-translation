@@ -131,8 +131,6 @@ He took up the letter from the table, and his eyes ran over the written page.
 “Perfectly sure,” answered Dick immediately. “I can think of nothing I want to do less!”
 ===Chinese===
 “当真不愿。”迪克立刻答道，“天下的事，我想不出还有比这更不愿做的了！”
-
----
 			
 
 ===Original===

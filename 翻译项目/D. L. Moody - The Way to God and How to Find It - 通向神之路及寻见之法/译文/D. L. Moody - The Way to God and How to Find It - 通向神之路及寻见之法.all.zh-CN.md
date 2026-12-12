@@ -77,9 +77,10 @@ God’s love is not only unchangeable, but *unfailing*. In Isaiah 49:15–16 we 
 Now the strongest human love that we know of is a mother’s love. Many things will separate a man from his wife. A father may turn his back on his child; brothers and sisters may become inveterate enemies; husbands may desert their wives; wives, their husbands. But a mother’s love endures through all. In good repute, in bad repute, in the face of the world’s condemnation, a mother loves on, and hopes that her child may turn from his evil ways and repent. She remembers the infant smiles, the merry laugh of childhood, the promise of youth; and she can never be brought to think him unworthy. Death cannot quench a mother’s love; it is stronger than death.
 
 ===Chinese===
+
 要叫一个罪人相信神这永不改变的爱，实在很难。一个人远离了神，便以为神恨他。我们必须把罪与罪人分开来看。神爱罪人；但祂恨罪。祂恨罪，是因为罪损伤了人的生命。正因为神爱罪人，祂才恨罪。
 
-神的爱不仅不改变，而且是*不衰竭*的。以赛亚书 49:15–16 记着：「妇人焉能忘记她吃奶的婴孩，不怜恤她所生的儿子？即或有忘记的，我却不忘记你。看哪，我将你铭刻在我掌上。」
+神的爱不仅不改变，而且是*不衰竭*的。以赛亚书 49:15–16 记着：「妇人焉能忘记她吃奶的婴孩，不怜恤她所生的儿子？即或有忘记的，我却不忘记你。看哪，我将你铭刻在我掌上；你的墙垣常在我眼前。」
 
 我们所知人间最强的爱，是*母爱*。许多事能把夫妻分开；父亲也许背弃孩子；兄弟姐妹也许成为死敌；丈夫也许抛弃妻子；妻子也许抛弃丈夫。但母爱能熬过这一切。无论声名好坏，无论世人如何定罪，母亲照旧爱下去，盼着孩子终有一天改邪归正、悔悟回头。她记得婴孩时的笑、童年时的欢声、年少时的指望；她永不能被说服去认为他不配。死亡也熄不灭母爱；它比死亡更强。
 
@@ -139,7 +140,8 @@ If you ask me why God should love us, I cannot tell. I suppose it is because He 
 I can imagine some saying to themselves, “Yes, we believe that God loves us, if we love Him; we believe that God loves the pure and the holy.” Let me say, my friend, not only does God love the pure and the holy: He also loves the ungodly. “God commendeth His love toward us, in that, while we were yet sinners, Christ died for us” (Romans 5:8). God sent him to die for the sins of the whole world. If you belong to the world, then you have part and lot in this love that has been exhibited in the cross of Christ.
 
 ===Chinese===
-「因我们还软弱的时候，基督就按所定的日期为罪人死」（罗马书 5:6）。这还不足以叫你信祂爱你吗？祂若不爱你，便不会为你死。你的心竟硬到能够挺身抗拒祂的爱，践踏它、鄙弃它吗？你*能*这样；但这要付上你的危险。
+
+「因我们还软弱的时候，基督就按所定的日期为罪人死」（罗马书 5:6）。这还不足以叫你信祂爱你吗？祂若不爱你，便不会为你死。你的心竟硬到能够挺身抗拒祂的爱，践踏它、鄙弃它吗？你*能*这样；但这危险由你自己承担。
 
 我能想象有人心里说：「是啊，我们相信神爱我们——只要我们先爱祂；我们相信神爱那清洁圣洁的人。」容我说，朋友，神不仅爱那清洁圣洁的：祂也爱那不虔不敬的人。「惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了」（罗马书 5:8）。神差祂来，是为全世界的罪而死。你既属于这世界，便在这份借着基督十字架所显明的爱里有分。
 
@@ -296,15 +298,17 @@ You might just as well tell me that there is no such thing as wind, as tell me t
 There are a great many things that I cannot explain and cannot reason out, and yet that I believe. I heard a commercial traveler say that he had heard that the ministry and religion of Jesus Christ were matters of revelation and not of investigation. “When it pleased God to reveal His Son in Me,” says Paul (Galatians 1:15–16). There was a party of young men together, going up the country; and on their journey they made up their minds not to believe anything they could not reason out. An old man heard them; and presently he said, “I heard you say you would not believe anything you could not reason out.” “Yes,” they said, “that is so.” “Well,” he said, “coming down on the train today, I noticed some geese, some sheep, some swine, and some cattle all eating grass. Can you tell me by what process that same grass was turned into hair, feathers, bristles and wool? Do you believe it is a fact?” “Oh yes,” they said, “we cannot help believing that, though we fail to understand it.” “Well,” said the old man, “I cannot help believing in Jesus Christ.” And I cannot help believing in the regeneration of man, when I see men who have been reclaimed, when I see men who have been reformed. Have not some of the very worst men been regenerated—been picked up out of the pit, and had their feet set upon the Rock, and a new song put in their mouths? Their tongues were cursing and blaspheming; and now are occupied in praising God. Old things have passed away, and all things have become new. They are not reformed only, but **regenerated**—new men in Christ Jesus.
 
 ===Chinese===
+
 你说没有「人从灵而生」这回事，无异于告诉我没有风这回事。我感受过神的灵在我心里动工，正如我真真切切感受过风吹在我脸上一样。我推理不出来。有许多事我推理不出来，可我信。我向来推理不出创造。我能看见这个世界，却说不清神是怎样从无中造出它来的。可几乎人人都会承认，有一种创造的大能。
 
-有许多事我不能解释、推理不出来，可我信。我曾听一位旅行推销员说，他听说耶稣基督的职事与宗教，是启示的事，不是考查的事。「神既然乐意将祂儿子启示在我心里」（加拉太书 1:15–16）。有一伙年轻人结伴往乡间去；一路上他们打定主意，凡推理不出来的事概不相信。一位老人听见了；过了一会儿他说：「我听你们说，凡推理不出来的，你们都不信。」「是啊，」他们说，「是这样。」「好吧，」他说，「我今儿坐火车下来，看见一些鹅、一些羊、一些猪、一些牛，都在吃草。你们能告诉我，那同一片草是怎样变成毛、羽毛、鬃毛和羊毛的吗？你们信不信这是事实？」「哦，信啊，」他们说，「我们不能不信，虽然我们不懂。」「好，」老人说，「我也不能不信耶稣基督。」而我也不能不信人的重生——因为我看见过那些被挽回的人，看见过那些被改造的人。一些极坏的人，岂不也被重生了——被从坑里拉起来，他们的脚被立在磐石上，他们口里被放上新车？他们的舌头从前是咒骂亵渎的；如今则用来赞美神。旧事已过，都变成新的了。他们不只是被改造，更是**重生**了——在基督耶稣里的新人。
+有许多事我不能解释、推理不出来，可我信。我曾听一位旅行推销员说，他听说耶稣基督的职事与宗教，是启示的事，不是考查的事。「神既然乐意将祂儿子启示在我心里」（加拉太书 1:15–16）。有一伙年轻人结伴往乡间去；一路上他们打定主意，凡推理不出来的事概不相信。一位老人听见了；过了一会儿他说：「我听你们说，凡推理不出来的，你们都不信。」「是啊，」他们说，「是这样。」「好吧，」他说，「我今儿坐火车下来，看见一些鹅、一些羊、一些猪、一些牛，都在吃草。你们能告诉我，那同一片草是怎样变成毛、羽毛、鬃毛和羊毛的吗？你们信不信这是事实？」「哦，信啊，」他们说，「我们不能不信，虽然我们不懂。」「好，」老人说，「我也不能不信耶稣基督。」而我也不能不信人的重生——因为我看见过那些被挽回的人，看见过那些被改造的人。一些极坏的人，岂不也被重生了——被从坑里拉起来，他们的脚被立在磐石上，他们口里被放上新歌？他们的舌头从前是咒骂亵渎的；如今则用来赞美神。旧事已过，都变成新的了。他们不只是被改造，更是**重生**了——在基督耶稣里的新人。
 
 ===Original===
 Down there in the dark alleys of one of our great cities is a poor drunkard. I think if you want to get near hell, you should go to a poor drunkard’s home. Go to the house of that poor miserable drunkard. Is there anything more like hell on earth? See the want and distress that reign there. But hark! A footstep is heard at the door, and the children run and hide themselves. The patient wife waits to meet the man. He has been her torment. Many a time she has borne about the marks of his blows for weeks. Many a time that strong right hand has been brought down on her defenseless head. And now she waits expecting to hear his oaths and suffer his brutal treatment. He comes in and says to her: “I have been to the meeting; and I heard there that if I will I can be converted. I believe that God is able to save me.” Go down to that house again in a few weeks: and what a change! As you approach you hear someone singing. It is not the song of a reveller, but the strains of that good old hymn, “Rock of Ages.” The children are no longer afraid of the man, but cluster around his knee. His wife is near him, her face lit up with a happy glow. Is not that a picture of Regeneration? I can take you to many such homes, made happy by the regenerating power of the religion of Christ. What men want is the power to overcome temptation, the power to lead a right life.
 
 ===Chinese===
-我们某座大城的阴暗巷子里，有一个可怜的醉汉。我想，你若想靠近地狱，就该到可怜醉汉的家里去看看。到那可怜悲惨的醉汉的家里去。世上还有比这更像地狱的地方吗？看看那里笼罩着的穷困与愁苦。可是你听！门口传来一阵脚步声，孩子们一哄而散躲起来。那忍耐的妻子等着迎他。他是她的折磨。多少回，她身上带着他拳脚的青紫，一帯就是几个礼拜。多少回，那只强壮的右手落在她毫无防备的头上。如今她又等着，等着听他的咒骂、受他的粗暴。他进门来，对她说：「我去聚会了；我听见那里说，只要我愿意，就能悔改。我相信神能救我。」过几个礼拜再到那屋里去看：变样了！你还没走近就听见有人唱歌。那不是纵酒者的歌，而是那首老圣诗《万古磐石》（Rock of Ages）的旋律。孩子们不再怕这人，而是围在他膝前。他的妻子在他身旁，脸上泛着幸福的光。这岂不是重生的图画吗？我能带你去看许许多多这样的家——因基督之教的重生之能而变得快乐的家。人所要的，是胜过试探的能力，是过正直生活的能力。
+
+我们某座大城的阴暗巷子里，有一个可怜的醉汉。我想，你若想靠近地狱，就该到可怜醉汉的家里去看看。到那可怜悲惨的醉汉的家里去。世上还有比这更像地狱的地方吗？看看那里笼罩着的穷困与愁苦。可是你听！门口传来一阵脚步声，孩子们一哄而散躲起来。那忍耐的妻子等着迎他。他是她的折磨。多少回，她身上带着他拳脚的青紫，一带就是几个礼拜。多少回，那只强壮的右手落在她毫无防备的头上。如今她又等着，等着听他的咒骂、受他的粗暴。他进门来，对她说：「我去聚会了；我听见那里说，只要我愿意，就能悔改。我相信神能救我。」过几个礼拜再到那屋里去看：变样了！你还没走近就听见有人唱歌。那不是纵酒者的歌，而是那首老圣诗《万古磐石》（Rock of Ages）的旋律。孩子们不再怕这人，而是围在他膝前。他的妻子在他身旁，脸上泛着幸福的光。这岂不是重生的图画吗？我能带你去看许许多多这样的家——因基督之教的重生之能而变得快乐的家。人所要的，是胜过试探的能力，是过正直生活的能力。
 
 ===Original===
 The only way to get into the kingdom of God is to be “born” into it. The law of this country requires that the President should be born in the country. When foreigners come to our shores they have no right to complain against such a law, which forbids them from ever becoming Presidents. Now, has not God a right to make a law that all those who become heirs of eternal life must be “born” into His kingdom?
@@ -384,13 +388,15 @@ When I was in Belfast I knew a doctor who had a friend, a leading surgeon there;
 After the battle of Pittsburgh Landing I was in a hospital at Murfreesbro. In the middle of the night I was aroused and told that a man in one of the wards wanted to see me. I went to him and he called me “chaplain”—I was not the chaplain—and said he wanted me to help him die. And I said, “I would take you right up in my arms and carry you into the kingdom of God if I could; but I cannot do it: I cannot help you die!” And he said, “Who can?” I said, “The Lord Jesus Christ can—He came for that purpose.” He shook his head, and said, “He cannot save me; I have sinned all my life.” And I said, “But He came to save sinners.” I thought of his mother in the north, and I was sure that she was anxious that he should die in peace; so I resolved I would stay with him. I prayed two or three times, and repeated all the promises I could; for it was evident that in a few hours he would be gone. I said I wanted to read him a conversation that Christ had with a man who was anxious about his soul. I turned to the third chapter of John. His eyes were riveted on me; and when I came to the 14th and 15th verses—the passage before us—he caught up the words, “As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up; that whosoever believeth in Him should not perish, but have eternal life.” He stopped me and said, “Is that there?” I said “Yes.” He asked me to read it again; and I did so. He leant his elbows on the cot and clasping his hands together, said, “That’s good; won’t you read it again?” I read it the third time; and then went on with the rest of the chapter. When I had finished, his eyes were closed, his hands were folded, and there was a smile on his face. Oh, how it was lit up! What change had come over it! I saw his lips quivering, and leaning over him I heard in a faint whisper, “As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up; that whosoever believeth in Him should not perish, but have eternal life.” He opened his eyes and said, “That’s enough; don’t read any more.” He lingered a few hours, pillowing his head on those two verses; and then went up in one of Christ’s chariots, to take his seat in the kingdom of God.
 
 ===Chinese===
-匹兹堡 Landing 之役（即夏伊洛之役）之后，我在默弗里斯伯勒（Murfreesbro）的一所医院里。半夜里有人叫醒我，说有一个病房里的人要见我。我到他跟前，他唤我「牧师」——我并不是牧师——说他要我帮他死。我说：「要是我能，我恨不得把你一把抱起，抱进神的国里；可我做不到：我帮不了你死！」他说：「那谁能？」我说：「主耶稣基督能——祂正是为此而来。」他摇头，说：「祂救不了我；我作了一辈子的罪。」我说：「可祂正是来救罪人的。」我想到了他北方的母亲，我敢说她一定盼着他能安息；于是我决心陪着他。我祷告了两三次，又把记得的应许都背了一遍；因为显然再过几个钟头他就要去了。我说我想念一段给他听，是基督与一个为灵魂焦虑的人的对话。我翻到约翰福音第三章。他的眼直勾勾盯着我；当我念到 14、15 节——就是摆在我们面前这一段——他接过去念道：「摩西在旷野怎样举蛇，人子也必照样被举起来；叫一切信祂的都得永生。」他止住我，说：「这话在吗？」我说「在。」他要我再念一遍；我便再念。他以肘支在床上，双手紧握，说：「真好；你再念一遍好不好？」我念了第三遍；然后接着把这一章念完。念完时，他眼已闭，手已交叠，脸上带着笑。哎呀，那笑多么亮！那神情变得多么不一样！我看见他嘴唇在动，俯身过去，听见他用极轻的低语念：「摩西在旷野怎样举蛇，人子也必照样被举起来；叫一切信祂的都得永生。」他睁开眼说：「够了；别再念了。」他又撑了几个钟头，把头枕在那两节经文上；然后乘着基督的一辆战车升上去，在神的国里坐了他的位。
+
+匹兹堡登陆点之役（即夏伊洛之役）之后，我在默弗里斯伯勒（Murfreesbro）的一所医院里。半夜里有人叫醒我，说有一个病房里的人要见我。我到他跟前，他唤我「牧师」——我并不是牧师——说他要我帮他死。我说：「要是我能，我恨不得把你一把抱起，抱进神的国里；可我做不到：我帮不了你死！」他说：「那谁能？」我说：「主耶稣基督能——祂正是为此而来。」他摇头，说：「祂救不了我；我作了一辈子的罪。」我说：「可祂正是来救罪人的。」我想到了他北方的母亲，我敢说她一定盼着他能安息；于是我决心陪着他。我祷告了两三次，又把记得的应许都背了一遍；因为显然再过几个钟头他就要去了。我说我想念一段给他听，是基督与一个为灵魂焦虑的人的对话。我翻到约翰福音第三章。他的眼直勾勾盯着我；当我念到 14、15 节——就是摆在我们面前这一段——他接过去念道：「摩西在旷野怎样举蛇，人子也必照样被举起来；叫一切信祂的都得永生。」他止住我，说：「这话在吗？」我说「在。」他要我再念一遍；我便再念。他以肘支在床上，双手紧握，说：「真好；你再念一遍好不好？」我念了第三遍；然后接着把这一章念完。念完时，他眼已闭，手已交叠，脸上带着笑。哎呀，那笑多么亮！那神情变得多么不一样！我看见他嘴唇在动，俯身过去，听见他用极轻的低语念：「摩西在旷野怎样举蛇，人子也必照样被举起来；叫一切信祂的都得永生。」他睁开眼说：「够了；别再念了。」他又撑了几个钟头，把头枕在那两节经文上；然后乘着基督的一辆战车升上去，在神的国里坐了他的位。
 
 ===Original===
 Christ said to Nicodemus: “Except a man be born again, he cannot see the kingdom of God.” You may see many countries; but there is one country—the land of Beulah, which John Bunyan saw in vision—you shall never behold, unless you are born again—regenerated by Christ. You can look abroad and see many beautiful trees; but the tree of life, you shall never behold, unless your eyes are made clear by faith in the Saviour. You may see the beautiful rivers of the earth—you may ride upon their bosoms; but bear in mind that your eye will never rest upon the river which bursts out from the Throne of God and flows through the upper Kingdom, unless you are born again. God has said it; and not man. You will never see the kingdom of God except you are born again. You may see the kings and lords of the earth; but the King of kings and Lord of lords you will never see except you are born again. When you are in London you may go to the Tower and see the crown of England, which is worth thousands of dollars, and is guarded there by soldiers; but bear in mind that your eye will never rest upon the crown of life except you are born again.
 
 ===Chinese===
-基督对尼哥底母说：「人若不重生，就不能见神的国。」你可见许多国度；却有一处地方——那本仁·约翰（John Bunyan）在异象中所见的比拉之地（land of Beulah）——你永远见不着，除非你重生——为基督所重生。你可极目远眺，看见许多美丽的树；可生命树你永远见不着，除非你的眼借信救主而得明亮。你可见大地上美丽的江河——可在其上泛舟；但要记住，你的眼永远落不到那条从神宝座涌出、流过上界国度去的河上，除非你重生。这话是神说的；不是人说的。你若不重生，就永远见不到神的国。你可见地上的君王与贵族；可万王之王、万主之主，你若不重生就永远见不到。你在伦敦时可去伦敦塔看英格兰的王冠，那王冠值数千元，有士兵在那里把守；可要记住，生命的冠冕，你若不重生，眼就永远落不到它上面。
+
+基督对尼哥底母说：「人若不重生，就不能见神的国。」你可见许多国度；却有一处地方——约翰·班扬（John Bunyan）在异象中所见的比拉之地（land of Beulah）——你永远见不着，除非你重生——为基督所重生。你可极目远眺，看见许多美丽的树；可生命树你永远见不着，除非你的眼借信救主而得明亮。你可见大地上美丽的江河——可在其上泛舟；但要记住，你的眼永远落不到那条从神宝座涌出、流过上界国度去的河上，除非你重生。这话是神说的；不是人说的。你若不重生，就永远见不到神的国。你可见地上的君王与贵族；可万王之王、万主之主，你若不重生就永远见不到。你在伦敦时可去伦敦塔看英格兰的王冠，那王冠值数千元，有士兵在那里把守；可要记住，生命的冠冕，你若不重生，眼就永远落不到它上面。
 
 ===Original===
 You may hear the songs of Zion which are sung here; but one song—that of Moses and the Lamb—the uncircumcised ear shall never hear; its melody will only gladden the ear of those who have been born again. You may look upon the beautiful mansions of earth, but bear in mind the mansions which Christ has gone to prepare you shall never see unless you are born again. It is God who says it. You may see ten thousand beautiful things in this world; but the city that Abraham caught a glimpse of—and from that time became a pilgrim and sojourner—you shall never see unless you are born again (Hebrews 11:8, 10–16). You may often be invited to marriage feasts here; but you will never attend the marriage supper of the Lamb except you are born again. It is God who says it, dear friend. You may be looking on the face of your sainted mother tonight, and feel that she is praying for you; but the time will come when you shall never see her more unless you are born again.
@@ -634,9 +640,10 @@ Another may say, "I cannot see." Christ says, "I am the Light of the world" (Joh
 Another may say, "I do not think a man can be saved all at once." A person holding that view was in the Enquiry-room one night; and I drew his attention to Romans 6:23. "The wages of sin is death; but the *gift* of God is eternal life through Jesus Christ our Lord." How long does it take to accept a gift? There must be a moment when you have it not, and another when you have it﻿—a moment when it is another’s, and the next when it is yours. It does not take six months to get eternal life. It may however in some cases be like the mustard seed, very small at the commencement. Some people are converted so gradually that, like the morning light, it is impossible to tell when the dawn began; while, with others, it is like the flashing of a meteor, and the truth bursts upon them suddenly.
 
 ===Chinese===
+
 另一个人也许会说：「我看不见。」基督说：「我是世界的光」（约翰福音 8:12）。祂来，不仅要赐下光，更要「睁开瞎子的眼」（以赛亚书 42:7）。
 
-又有人也许会说：「我不信人能顷刻之间就得救。」一天夜里，有位持这看法的人在询道室里；我便把他的注意力引到罗马书 6:23。「因为罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生。」接受一份礼物要用多久？必有一刻你还没有它，又有另一刻你已经有了——前一刻它还是别人的，下一刻它就是你的了。得着永生，用不着六个月。只是有些情形下，它或许像一粒芥菜种，起先极小。有些人的归正是那样渐进，如同晨光，无法说清破晓始于何时；又有些人，却如同流星一闪，真理忽然之间照亮了他们。
+又有人也许会说：「我不信人能顷刻之间就得救。」一天夜里，有位持这看法的人在询道室里；我便把他的注意力引到罗马书 6:23。「因为罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生。」接受一份礼物要用多久？必有一刻你还没有它，又有另一刻你已经有了——前一刻它还是别人的，下一刻它就是你的了。得着永生，用不着六个月。只是有些情形下，它或许像一粒芥菜种，起先极小。有些人的归主是那样渐进，如同晨光，无法说清破晓始于何时；又有些人，却如同流星一闪，真理忽然之间照亮了他们。
 
 ===Original===
 I would not go across the street to prove when I was converted; but what is important is for me to know that I really have been.
@@ -732,7 +739,8 @@ Let those who fear that they will not hold out turn to the 24th verse of the Epi
 Then look at Isaiah 41:10: "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of My righteousness."
 
 ===Chinese===
-那怕自己不能坚持到底的人，当翻到犹大书第 24 节：「那能保守你们不失脚，叫你们无瑕无疵、欢欢喜喜站在他荣耀之前的我们的救主独一的神」
+
+那怕自己不能坚持到底的人，当翻到犹大书第 24 节：「那能保守你们不失脚，叫你们无瑕无疵、欢欢喜喜站在他荣耀之前的我们的救主独一的神。」
 
 再看以赛亚书 41:10：「你不要害怕，因为我与你同在；不要惊惶，因为我是你的神。我必坚固你，我必帮助你，我必用我公义的右手扶持你。」
 
@@ -840,7 +848,7 @@ I remember one night when the Bible was the driest and darkest book in the unive
 
 “Thou art **the Christ**, the Son of the living God.” / 「你是**基督**，是永生神的儿子。」
 
-> Matthew 16:1; John 6:69 / 马太福音 16:1；约翰福音 6:69
+> Matthew 16:1; John 6:69 / 马太福音 16:16；约翰福音 6:69（原书误作 16:1）
 
 ===Original===
 We meet with a certain class of Enquirers who do not believe in the Divinity of Christ. There are many passages that will give light on this subject.
@@ -866,7 +874,8 @@ And then, in Mark 14:60: “The high priest stood up in the midst, and asked Jes
 Now what brought me to believe in the Divinity of Christ was this: I did not know where to place Christ, or what to do with Him, if He were not divine. When I was a boy I thought that He was a good man like Moses, Joseph, or Abraham. I even thought that He was the best man who had ever lived on the earth. But I found that Christ had a higher claim. He claimed to be God-Man, to be divine; to have come from heaven. He said: “Before Abraham was I am” (John 8:58). I could not understand this; and I was driven to the conclusion﻿—and I challenge any candid man to deny the inference, or meet the argument﻿—that Jesus Christ is either an impostor or deceiver, or He is the God-Man﻿—God manifest in the flesh. And for these reasons. The first commandment is, “Thou shalt have no other gods before Me” (Exodus 20:2). Look at the millions throughout Christendom who worship Jesus Christ as God. If Christ be not God this is idolatry. We are all guilty of breaking the first commandment if Jesus Christ were mere man﻿—if He were a created being, and not what He claims to be.
 
 ===Chinese===
-马可福音 14:60 又记着：「大祭司站起来，问到中间，问耶稣说：你什么都不回答吗？这些人作见证告你的是什么呢？耶稣却不言语，一句话也不答。大祭司又问他说：你是那当称颂者的儿子基督不是？耶稣说：我是。你们必看见人子坐在那权能者的右边，驾着天上的云降临。大祭司就撕开衣服，说：我们何必再用见证人呢？你们已经听见他这僭妄的话了。你们的意见如何？他们都定他该死的罪。」
+
+马可福音 14:60 又记着：「大祭司起来站在中间，问耶稣说：你什么都不回答吗？这些人作见证告你的是什么呢？耶稣却不言语，一句话也不答。大祭司又问他说：你是那当称颂者的儿子基督不是？耶稣说：我是。你们必看见人子坐在那权能者的右边，驾着天上的云降临。大祭司就撕开衣服，说：我们何必再用见证人呢？你们已经听见他这僭妄的话了。你们的意见如何？他们都定他该死的罪。」
 
 至于叫我信服基督神性的，是这一点：基督若不是神，我就不知道该把祂摆在何处，也不知道该怎样对待祂。我年幼时，以为祂像摩西、约瑟、亚伯拉罕一样是个好人。我甚至以为祂是地上有史以来最好的人。可我发现基督有更高的宣告。祂宣告自己是神而人（God-Man），是神圣的，是从天上来的。祂说：「还没有亚伯拉罕，就有了我」（约翰福音 8:58）。我无法明白这话；便被推到了一个结论——我敢请任何坦白的人来否认这推论，或答覆这论证——耶稣基督要么是个骗子、是个欺哄人的，要么祂就是神而人——神在肉身显现。理由如下。第一条诫命是：「除了我以外，你不可有别的神」（出埃及记 20:2）。请看整个基督教界千千万万人敬拜耶稣基督为神。基督若不是神，这便是拜偶像。倘若耶稣基督不过是人——倘若祂只是受造之物，而不是祂自己所宣告的那位——我们便都犯了违背第一条诫命的罪。
 
@@ -896,9 +905,10 @@ Now notice: by the Jewish law if a man were a blasphemer he was to be put to dea
 The Jews put Christ to death because they said that He was not what He claimed to be. It was on that testimony He was put under oath. The high priest said: “I adjure Thee by the living God, that Thou tell us whether Thou be the Christ, the Son of God” (Matthew 26:63). And when the Jews came round Him and said, “How long dost Thou make us to doubt? If Thou be the Christ tell us plainly.” Jesus said, “I and My Father are one.” Then the Jews took up stones again to stone Him. (John 10:24﻿–﻿33). They said they did not want to hear more, for that was blasphemy. It was for declaring Himself to be the Son of God that He was condemned and put to death. (Matthew 26:63﻿–﻿66).
 
 ===Chinese===
+
 请留意：按犹太律法，人若亵渎，必被治死；倘若基督不过是人，这若不算亵渎，我就不知道哪里还能找到亵渎了。「不尊敬子的，就是不尊敬差子来的父。」基督若不是神，这便是彻头彻尾的亵渎。摩西、以利亚、以利沙，或任何别的人，若曾说「你们必须像尊敬神那样尊敬我」，又把自己与神并列，那便是彻头彻尾的亵渎。
 
-犹太人把基督处死，因为祂们说祂并不是祂自己所宣告的那位。正是为此祂被起誓质问。大祭司说：「我指着永生神叫你起誓告诉我们，你是神的儿子基督不是」（马太福音 26:63）。犹太人围着祂说：「你叫我们犹疑不定到几时呢？你若是基督，就明明地告诉我们。」耶稣说：「我与父原为一。」犹太人又拿起石头来要打祂（约翰福音 10:24–33）。祂们说不要再听了，因为那是亵渎。祂正是因宣告自己是神的儿子而被定罪、被处死（马太福音 26:63–66）。
+犹太人把基督处死，因为他们说祂并不是祂自己所宣告的那位。正是为此祂被起誓质问。大祭司说：「我指着永生神叫你起誓告诉我们，你是神的儿子基督不是」（马太福音 26:63）。犹太人围着祂说：「你叫我们犹疑不定到几时呢？你若是基督，就明明地告诉我们。」耶稣说：「我与父原为一。」犹太人又拿起石头来要打祂（约翰福音 10:24–33）。他们说不要再听了，因为那是亵渎。祂正是因宣告自己是神的儿子而被定罪、被处死（马太福音 26:63–66）。
 
 ===Original===
 Now if Jesus Christ were mere man the Jews did right, according to their law, in putting Him to death. In Leviticus 24:16, we read: “And he that blasphemeth the name of the Lord, he shall surely be put to death, and all the congregation shall certainly stone him: as well the stranger, as he that is born in the land, when he blasphemeth the name of the Lord, shall be put to death.”
@@ -1014,9 +1024,10 @@ In the 14th chapter of Acts we are told the heathen at Lystra came with garlands
 But if He is, as we believe, the only-begotten and well-beloved Son of God, let us yield to His claims upon us; let us rest on His all-atoning work, and go forth to serve Him all the days of our life.
 
 ===Chinese===
+
 使徒行传第 14 章告诉我们，路司得的异教徒拿着花圈，要向保罗和巴拿巴献祭，因为他们治好了一个瘫子；可这两位传道人撕开衣服，告诉这些路司得人，他们不过是人，不配受人敬拜；仿佛那是大罪一般。倘若耶稣基督只是个人，我们敬拜祂便都犯了大罪。
 
-可祂若正如我们所信，是神独生的、蒙爱的儿子，那么让我们顺服祂对我们所宣告的权；让我们安息于祂那全然赎罪之功上，尽我们一生的日子出去事奉祂。
+可祂若正如我们所信，是神独生的、蒙爱的儿子，那么让我们顺服祂对我们的主权要求；让我们安息于祂那全然赎罪之功上，尽我们一生的日子出去事奉祂。
 
 ## VI / VI
 
@@ -1160,9 +1171,10 @@ I remember preaching in one of our large cities, when a fine-looking man came up
 His burden became so heavy that it got to be insupportable. He handed me the money—950 dollars and some cents—and asked me to take it back to his employers. The next evening the two employers and myself met in a side room of the church. I laid the money down, and informed them it was from one of their employees. I told them the story, and said he wanted mercy from them, not justice. The tears trickled down the cheeks of these two men, and they said, “Forgive him! Yes, we will be glad to forgive him.” I went downstairs and brought him up. After he had confessed his guilt and been forgiven, we all got down on our knees and had a blessed prayer-meeting. God met us and blessed us there.
 
 ===Chinese===
+
 我记得在一座大城市讲道，散会时一个相貌体面的人走到我跟前。他心里极其痛苦。「实情是，」他说，「我是个亏空公款的人。我拿了属于我雇主的钱。我若不归还，怎能作基督徒呢？」「那笔钱你还在吗？」他告诉我，不全在了。他拿了约 $1,500，手头还剩约 $900。他说：「我能不能拿那笔钱去做生意，赚够了再还他们？」我告诉他，那是撒但的欺哄；他休想靠偷来的钱兴旺；他应当把所有的都归还，再去求他的雇主向他施怜悯、赦免他。「可他们要把我下在监里，」他说：「你不能帮帮我吗？」「不能，你必须先把钱还清，才能指望从神那里得着任何帮助。」「这太难了，」他说。「是的，这难；可最大的错误，是一开始作了那错事。」
 
-他的担子越来越重，重到他承受不住了。他把那笔钱——$950 零几角几分——交给我，请我送还他的雇主。第二天晚上，那两位雇主和我在教堂的一间侧室相会。我把钱放下，告诉他们这是他们一个雇员送来的。我把经过告诉他们，说他要的是他们的怜悯，而不是公道。泪珠顺着这两个人的面颊滚下来，他们说：「赦免他！是的，我们乐意赦免他。」我下楼把他领上来。他认了罪、得了赦免之后，我们大家都跪下来，有了一次有福的祷告会。神在那里遇见我们、赐福给我们。
+他的担子越来越重，重到他承受不住了。他把那笔钱——$950 零几角几分——交给我，请我送还他的雇主。第二天晚上，那两位雇主和我在教堂的一间偏室相会。我把钱放下，告诉他们这是他们一个雇员送来的。我把经过告诉他们，说他要的是他们的怜悯，而不是公道。泪珠顺着这两个人的面颊滚下来，他们说：「赦免他！是的，我们乐意赦免他。」我下楼把他领上来。他认了罪、得了赦免之后，我们大家都跪下来，有了一次有福的祷告会。神在那里遇见我们、赐福给我们。
 
 ===Original===
 There was a friend of mine who some time ago had come to Christ and wished to consecrate himself and his wealth to God. He had formerly had transactions with the government, and had taken advantage of them. This thing came up when he was converted, and his conscience troubled him. He said, “I want to consecrate my wealth, but it seems as if God will not take it.” He had a terrible struggle; his conscience kept rising up and smiting him. At last he drew a check for $1,500 and sent it to the United States Treasury. He told me he received such a blessing when he had done it. That was bringing forth “fruits meet for repentance.” I believe a great many men are crying to God for light; and they are not getting it because they are not honest.
@@ -1359,7 +1371,8 @@ Then there is another very striking passage. In Romans 8:9, Paul says: “Now, i
 But although you may be born again, it will require time to become a full-grown Christian. Justification is instantaneous; but sanctification is a lifework. We are to grow in wisdom. Peter says “Grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ” (2 Peter 3:18); and in the first chapter of his Second Epistle, “Add to your faith virtue; and to virtue knowledge; and to knowledge temperance; and to temperance patience; and to patience godliness; and to godliness brotherly kindness; and to brotherly kindness charity. For if these things be in you and abound they make you that ye shall neither be barren nor unfruitful in the knowledge of our Lord Jesus Christ.” So that we are to add grace to grace. A tree may be perfect in its first year of growth; but it does not attain its maturity. So with the Christian: he may be a true child of God, but not a matured Christian. The eighth of Romans is very important, and we should be very familiar with it. In the fourteenth verse the apostle says: “For as many as are led by the Spirit of God they are the sons of God.” Just as the soldier is led by his captain, the pupil by his teacher, or the traveller by his guide; so the Holy Spirit will be the guide of every true child of God.
 
 ===Chinese===
-此外还有一段非常发人深省的经文。罗马书 8:9，保罗说：「如果神的灵住在你们心里，你们就不属肉体，乃属圣灵了。人若没有基督的灵，就不是属基督的。」这话便该了结一切争论，即便一个人也许已经行过种种外面形式，而有人认为那些形式是构成教会成员所必需的。请读保罗的生平，再把你自己的放在旁边。你的生命若与他相似，便是你已经重生——你在基督耶稣里成了新造之物的明证。
+
+此外还有一段非常发人深省的经文。罗马书 8:9，保罗说：「人若没有基督的灵，就不是属基督的。」这话便该了结一切争论，即便一个人也许已经行过种种外面形式，而有人认为那些形式是构成教会成员所必需的。请读保罗的生平，再把你自己的放在旁边。你的生命若与他相似，便是你已经重生——你在基督耶稣里成了新造之物的明证。
 
 但你虽然已经重生，要长成一个完全长成的基督徒，仍需时日。称义是顷刻之间的事；成圣却是一生的功夫。我们当在智慧上有长进。彼得说：「要在我们主救主耶稣基督的恩典和知识上有长进」（彼得后书 3:18）；又在他的第二封书信第一章里说：「有了信心，又要加上德行；有了德行，又要加上知识；有了知识，又要加上节制；有了节制，又要加上忍耐；有了忍耐，又要加上虔敬；有了虔敬，又要加上爱弟兄的心；有了爱弟兄的心，又要加上爱众人的心。你们若充充足足地有这几样，就不至于在认识我们的主耶稣基督上闲懒不结果子了。」所以我们当恩上加恩。一棵树在生长的头一年也许已经完全；却未到成熟之时。基督徒也是这样：他也许已是神真正的儿女，却还不是长成的基督徒。罗马书第八章十分重要，我们当十分熟悉。第十四节，使徒说：「因为凡被神的灵引导的，都是神的儿子。」正如士兵被他的将帅引导，学生被他的老师引导，旅客被他的向导引导；照样，圣灵要作每一个神真儿女的向导。
 
@@ -1401,7 +1414,8 @@ Job lived in a darker day than we do; but we read in Job 19:25: “I *know* that
 The same confidence breathes through Paul’s last words to Timothy: “For the which cause I also suffer these things: nevertheless I am not ashamed; for I *know* whom I have believed, and am persuaded that He is able to keep that which I have committed unto Him against that day.” It is not a matter of doubt, but of knowledge. “I know.” “I am persuaded.” The word “Hope,” is not used in the Scripture to express doubt. It is used in regard to the second coming of Christ, or to the resurrection of the body. We do not say that we “hope” we are Christians. I do not say that I “hope” I am an American, or that I “hope” I am a married man. These are settled things. I may say that I “hope” to go back to my home, or I hope to attend such a meeting. I do not say that I “hope” to come to this country, for I am here. And so, if we are born of God we know it; and He will not leave us in darkness if we search the Scriptures.
 
 ===Chinese===
-这话里有当有的响亮气概。这便是你的确据。「我**知道**。」你想那称我为义的神，还会定我的罪吗？那简直是荒谬。神要这样救我们，叫人、天使、魔鬼都不能对任何人——或对祂自己——提出任何控告。祂要把这工做全。
+
+这话里有当有的响亮气概。这便是你的确据。「我**知道**。」你想那称我为义的神，还会定我的罪吗？那简直是荒谬。神要这样救我们，叫人、天使、魔鬼都不能对我们——或对祂自己——提出任何控告。祂要把这工做全。
 
 约伯所住的时代比我们更黑暗；但我们在约伯记 19:25 读到：「我*知道*我的救赎主活着，末了必站立在地上。」
 
@@ -1429,7 +1443,8 @@ Will God demand payment twice of the debt which Christ has paid for us? If Chris
 Isaiah tells us that, “He was wounded for our transgressions; He was bruised for our iniquities; the chastisement of our peace was upon Him: and with His stripes we are healed.” In Romans 4:25, we read: He “was delivered for our offences, and was raised again for our justification.” Let us believe, and get the benefit of His finished work.
 
 ===Chinese===
-有人说，直到你站在白色大宝座前，你才能知道自己得救了没有。哎，亲爱的朋友，你的生命若与基督一同藏在神里面，你就不会为你的罪受审判。我们也许会为赏赐受审判。这一点在那仆人的事上教导得清楚：那仆人受了五千银子，又带着另外五千来，说：『主啊，你交给我五千；看哪，我又赚了五千。』主人说：『好，你这又良善又忠心的仆人：你在不多的事上有忠心，我要把许多事派你管理；可以进来享受你主人的快乐。』（马太福音 25:20–21）。我们将照管家的职分受审。那是一件事；救恩——永生——却是另一件事。
+
+有人说，直到你站在白色大宝座前，你才能知道自己得救了没有。哎，亲爱的朋友，你的生命若与基督一同藏在神里面，你就不会为你的罪受审判。我们也许会为赏赐受审判。这一点在那仆人的事上教导得清楚：那仆人受了五千银子，又带着另外五千来，说：「主啊，你交给我五千；看哪，我又赚了五千。」主人说：「好，你这又良善又忠心的仆人：你在不多的事上有忠心，我要把许多事派你管理；可以进来享受你主人的快乐。」（马太福音 25:20–21）。我们将照管家的职分受审。那是一件事；救恩——永生——却是另一件事。
 
 基督既已替我们偿清了债，神还要向我们追讨两遍吗？基督既在自己的身体上担当了我的罪，我还要为这些罪交账吗？
 
@@ -1441,9 +1456,10 @@ Then again in John 10:9: “I am the door: by Me if any man enter in he shall be
 Now, a great many people want some token outside of God’s word. That habit always brings doubt. If I made a promise to meet a man at a certain hour and place tomorrow, and he were to ask me for my watch as a token of my sincerity, it would be a slur on my truthfulness. We must not question what God has said: He has made statement after statement, and multiplied figure upon figure. Christ says: “I am the door; by Me if any man enter in he shall be saved.” “I am the Good Shepherd, and know My sheep, and am known of Mine.” “I am the light of the world; he that followeth Me shall not walk in darkness, but shall have the light of life.” “I am the truth;” receive Me, and you will have the truth; for I am the embodiment of truth. Do you want to know the way? “I am the way:” follow Me, and I will lead you into the kingdom. Are you hungering after righteousness? “I am the Bread of life:” if you eat of Me you shall never hunger. “I am the Water of life:” if you drink of this water it shall be within you “a well of water springing up unto everlasting life.” “I am the resurrection and the life: he that believeth in Me, though he were dead, yet shall he live; and whosoever liveth and believeth in Me shall never die.” (John 11:2﻿–﻿26).
 
 ===Chinese===
+
 又在约翰福音 10:9：「我就是门，凡从我进来的，必然得救，并且出入得草吃。」这是应许。再到第二十七节：「我的羊听我的声音，我也认识他们，他们也跟着我。我又赐给他们永生，他们永不灭亡，谁也不能从我手里把他们夺去。我父把羊赐给我，他比万有都大，谁也不能从我父手里把他们夺去。」请想想这话！父、子、圣灵，都保证要保守我们。你看，这不仅是父，不仅是子，而是三位一体（Triune God）之神三个位格。
 
-如今，许多人要在神的话语之外另求一个凭据。这习惯总带来疑惑。我若应许某人在明日的某时某地相会，他却向我要我的手表作为我诚意的凭据，那便有辱我的诚实。我们不可质疑神所说的话：祂已经一项又一项地陈述，一个比方又一个比方地增加。基督说：「我就是门，凡从我进来的，必然得救。」「我是好牧人，我认识我的羊，我的羊也认识我。」「我是世界的光；跟从我的，就不在黑暗里走，必要得着生命的光。」「我就是真理」；接受我，你就有了真理；因为我是真理的化身。你想要知道道路吗？「我就是道路」；跟从我，我就领你进神的国。你饥渴慕义吗？「我是生命的粮」；你若吃我就永不饿。「我是生命的活水」；你若喝这水，它便在你里头「成为泉源，直涌到永生」。「复活在我，生命也在我；信我的人虽然死了，也必复活；凡活着信我的人必永远不死。」（约翰福音 11:2–26）。
+如今，许多人要在神的话语之外另求一个凭据。这习惯总带来疑惑。我若应许某人在明日的某时某地相会，他却向我要我的手表作为我诚意的凭据，那便有辱我的诚实。我们不可质疑神所说的话：祂已经一项又一项地陈述，一个比方又一个比方地增加。基督说：「我就是门，凡从我进来的，必然得救。」「我是好牧人，我认识我的羊，我的羊也认识我。」「我是世界的光；跟从我的，就不在黑暗里走，必要得着生命的光。」「我就是真理」；接受我，你就有了真理；因为我是真理的化身。你想要知道道路吗？「我就是道路」；跟从我，我就领你进神的国。你饥渴慕义吗？「我是生命的粮」；你若吃我就永不饿。「我是生命的活水」；你若喝这水，它便在你里头「成为泉源，直涌到永生」。「复活在我，生命也在我；信我的人虽然死了，也必复活；凡活着信我的人必永远不死。」（约翰福音 11:25–26；原书误作 11:2–26）。
 
 ===Original===
 Let me remind you where our doubts come from. A good many of God’s dear people never get beyond knowing themselves servants. He calls us “friends.” If you go into a house you will soon see the difference between the servant and the son. The son walks at perfect liberty all over the house; he is at home. But the servant takes a subordinate place. What we want is to get beyond servants. We ought to realize our standing with God as sons and daughters. He will not “un-child” His children. God has not only adopted us, but we are His by birth: we have been born into His kingdom. My little boy was as much mine when he was a day old as now that he is fourteen. He was *my son*; although it did not appear what he would be when he attained manhood. He is mine; although he may have to undergo probation under tutors and governors. The children of God are not perfect; but we are perfectly His children.
@@ -1617,7 +1633,8 @@ I remember hearing of a blind man who sat by the wayside with a lantern near him
 People say: “I want to know what is the truth.” Listen: “**I am the truth**,” says Christ. (John 14:5). If you want to know what the truth is, get acquainted with Christ. People also complain that they have not life. Many are trying to give themselves spiritual life. You may galvanize yourselves and put electricity into yourselves, so to speak; but the effect will not last very long. Christ alone is the author of life. If you would have real spiritual life, get to know Christ. Many try to stir up spiritual life by going to meetings. That may be well enough; but it will be of no use, unless they get into contact with the living Christ. Then their spiritual life will not be a spasmodic thing, but will be perpetual; flowing on and on, and bringing forth fruit to God.
 
 ===Chinese===
-人说：「我想知道真理是什么。」请听：「**我就是真理**，」基督说。（约翰福音 14:5）。你若想知道真理是什么，就去认识基督。也有人抱怨自己没有生命。许多人试图给自己制造属灵的生命。你可以说给自己通电、给自己打强心针；可那效果不会持久。唯有基督是生命的赐予者。你若想要真正的属灵生命，就要去认识基督。许多人试图借着参加聚会来激发属灵的生命。那固然不错；却毫无用处，除非他们与这位又活着的基督接触上。这样，他们的属灵生命便不会是断断续续的，而是恒久不息的；源源不断地涌流，并且结出果子归给神。
+
+人说：「我想知道真理是什么。」请听：「**我就是真理**，」基督说。（约翰福音 14:6；原书误作 14:5）。你若想知道真理是什么，就去认识基督。也有人抱怨自己没有生命。许多人试图给自己制造属灵的生命。你可以说给自己通电、给自己打强心针；可那效果不会持久。唯有基督是生命的赐予者。你若想要真正的属灵生命，就要去认识基督。许多人试图借着参加聚会来激发属灵的生命。那固然不错；却毫无用处，除非他们与这位又活着的基督接触上。这样，他们的属灵生命便不会是断断续续的，而是恒久不息的；源源不断地涌流，并且结出果子归给神。
 
 ===Original===
 Then Christ is our **Keeper**. A great many young disciples are afraid they will not hold out. “He that keepeth Israel shall neither slumber nor sleep.” (Psalm 121:4). It is the work of Christ to keep us; and if He keeps us there will be no danger of our falling. I suppose if Queen Victoria had to take care of the Crown of England, some thief might attempt to get access to it; but it is put away in the Tower of London, and guarded night and day by soldiers. The whole English army would, if necessary, be called out to protect it. And we have no strength in ourselves. We are no match for Satan; he has had six thousand years’ experience. But then we remember that the One who neither slumbers nor sleeps is our keeper. In Isaiah 41:10, we read, “Fear thou not, for I am with thee; be not dismayed, for I am thy God; I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of My righteousness.” In Jude also, verse 24, we are told that He is “able to keep us from falling.” “We have an Advocate with the Father, Jesus Christ the righteous.” (1 John 2:1).
@@ -1756,9 +1773,10 @@ I have never known a man and his wife backslide, without its proving utter ruin 
 I remember being engaged in conversation some years ago, till past midnight, with an old man. He had been for years wandering on the barren mountains of sin. That night he wanted to get back. We prayed, and prayed, and prayed, till light broke in upon him; and he went away rejoicing. The next night he sat in front of me when I was preaching, and I think that I never saw anyone look so sad and wretched in all my life. He followed me into the enquiry-room. “What is the trouble?” I asked. “Is your eye off the Saviour? Have your doubts come back?” “No; it is not that,” he said. “I did not go to business, but spent all this day in visiting my children. They are all married and in this city. I went from house to house, but there was not one but mocked me. It is the darkest day of my life. I have awoke up to what I have done. I have taken my children into the world; and now I cannot get them out.” The Lord had restored unto him the joy of His salvation; yet there was the bitter consequence of his transgression. You can run through your experience; and you can find just such instances repeated again and again. Many who came to your city years ago serving God, in their prosperity have forgotten Him: and where are their sons and daughters? Show me the father and mother who have deserted the Lord and gone back to the beggarly elements of the world; and I am mistaken if their children are not on the high road to ruin.
 
 ===Chinese===
+
 我从未见过一对夫妇退后，而不给他们的儿女带来彻底的毁灭。他们必把信仰当作笑柄，并讥诮父母：「你自己的恶必惩治你；你退后的事必责备你！」大卫岂不也经历了这事吗？请听他喊着说：「我儿押沙龙啊！我儿，我儿押沙龙啊！我恨不得替你死，押沙龙啊，我儿，我儿！」我想，使他如此痛苦的，是儿子的毁灭，而非儿子的死。
 
-我记得几年前，曾与一位老人交谈，直到过了半夜。他多年流荡在罪的无草之山上。那夜他想回来。我们祷告、祷告、再祷告，直到光射进他心里；他便欢欢喜喜地走了。第二天夜里，我讲道时他坐在我面前，我想我一生从未见过谁面容那么悲伤、那么凄惨。他随我进了询道室。「难处在哪里？」我问。「你的眼睛离开救主了吗？疑惑又回来了吗？」「不；不是这个，」他说。「我今天没有去做生意，却花了一整天去探望我的儿女。他们都成了家，住在这城里。我挨家挨户地走，却没有一家不讥诮我。这是我一生中最黑暗的一天。我如今醒悟到我所做的了。我把儿女带进了世界；如今我却无法把他们领出来。」主已将祂救恩之乐恢复给了他；然而他犯罪的苦果仍摆在那里。你可以追溯自己的经历；你能发现这样的实例一遍又一遍地重演。许多年前来到你们城里事奉神的人，在发达之时便忘记了祂：他们的儿女如今在哪里呢？你指给我看一对撇弃了主、回到世界中那懦弱无用的小学之父的父母；若他们的儿女不是正走在大步迈向毁灭的路上，便是我的判断错了。
+我记得几年前，曾与一位老人交谈，直到过了半夜。他多年流荡在罪的无草之山上。那夜他想回来。我们祷告、祷告、再祷告，直到光射进他心里；他便欢欢喜喜地走了。第二天夜里，我讲道时他坐在我面前，我想我一生从未见过谁面容那么悲伤、那么凄惨。他随我进了询道室。「难处在哪里？」我问。「你的眼睛离开救主了吗？疑惑又回来了吗？」「不；不是这个，」他说。「我今天没有去做生意，却花了一整天去探望我的儿女。他们都成了家，住在这城里。我挨家挨户地走，却没有一家不讥诮我。这是我一生中最黑暗的一天。我如今醒悟到我所做的了。我把儿女带进了世界；如今我却无法把他们领出来。」主已将祂救恩之乐恢复给了他；然而他犯罪的苦果仍摆在那里。你可以追溯自己的经历；你能发现这样的实例一遍又一遍地重演。许多年前来到你们城里事奉神的人，在发达之时便忘记了祂：他们的儿女如今在哪里呢？你指给我看一对撇弃了主、回到世俗那懦弱无用的小学里去的父母；若他们的儿女不是正走在大步迈向毁灭的路上，便是我的判断错了。
 
 ===Original===
 As we desire to be faithful we warn these backsliders. It is a sign of love to warn of danger. We may be looked upon as enemies for a while; but the truest friends are those who lift up the voice of warning. Israel had no truer friend than Moses. In Jeremiah God gave His people a weeping prophet to bring them back to Him; but they cast off God. They forgot the God who brought them out of Egypt, and who led them through the desert into the promised land. In their prosperity they forget Him and turned away. The Lord had told them what would happen. (Deuteronomy 28). And see what did happen. The king who made light of the word of God was taken captive by Nebuchadnezzar, and his children brought up in front of him and every one slain: his eyes were put out of his head; and he was bound in fetters of brass and cast into a dungeon in Babylon. (2 Kings 25:7). That is the way he reaped what he had sown. Surely it is an evil and a bitter thing to backslide, but the Lord would win you back with the message of His Work.

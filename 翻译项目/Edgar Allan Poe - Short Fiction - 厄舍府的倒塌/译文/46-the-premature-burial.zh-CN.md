@@ -11,9 +11,9 @@ To be buried while alive is, beyond question, the most terrific of these extreme
 
 有某些题材，趣味令人全副心神吸住，却太彻底地骇人，不合正当小说的用途。这些题材，纯粹的传奇家必须回避，倘若他不愿触怒或令人厌恶。它们只有当真理的严峻与庄严使之神圣、使之站得住时，才宜于处理。例如，读到别列津纳河大撤退、里斯本大地震、伦敦大瘟疫、圣巴托罗缪大屠杀、或加尔各答黑牢里一百二十三名囚徒窒息而死的记述，我们便为那最强烈的「快意的痛」而战栗。但在这些记述里，激动我们的是事实——是实在——是历史。作为杜撰，我们只应报以纯粹的憎恶。
 
-我已提到史册上比较显著的、比较庄严的几场浩劫；但在这些里，那 vivid 地打动想象的，是浩劫的规模，同它的性质不相上下。不必提醒读者：从人类苦难那冗长而诡异的目录里，我本可以选出许多个别的实例，其本质的苦楚远胜这些巨大的概括性的灾难。真正的悲惨——终极的悲哀——是特殊的，不是弥散的。苦痛的骇人极致由个体的人承受，从不由集体的人承受——为这一点，让我们感谢仁慈的上帝！
+我已提到史册上比较显著的、比较庄严的几场浩劫；但在这些里，那鲜明地打动想象的，是浩劫的规模，同它的性质不相上下。不必提醒读者：从人类苦难那冗长而诡异的目录里，我本可以选出许多个别的实例，其本质的苦楚远胜这些巨大的概括性的灾难。真正的悲惨——终极的悲哀——是特殊的，不是弥散的。苦痛的骇人极致由个体的人承受，从不由集体的人承受——为这一点，让我们感谢仁慈的上帝！
 
-活着被埋葬，无疑是从前落到纯然有死之人头上的这些极致里最可怕的极致。它曾屡屡、屡屡这样落到人们头上，凡思考的人几乎无从否认。划分生与死的界限，至多也是影影绰绰、含含糊糊。谁能说这一个在哪里终了，另一个在哪里开始？我们知道，有些病症发生生命的一切表显机能的全然止息，而这些止息却仅仅是所谓 proper 的悬停。它们只是那不可理解的机构里暂时的停顿。某一段时期过去，某种看不见的神秘原理重新使那魔法的翅翼和法术的轮轴转动起来。银绳并没有永远解开，金碗也没有不可挽回地打破。但这中间，灵魂在哪里？
+活着被埋葬，无疑是从前落到纯然有死之人头上的这些极致里最可怕的极致。它曾屡屡、屡屡这样落到人们头上，凡思考的人几乎无从否认。划分生与死的界限，至多也是影影绰绰、含含糊糊。谁能说这一个在哪里终了，另一个在哪里开始？我们知道，有些病症发生生命的一切表显机能的全然止息，而这些止息却仅仅是名副其实的悬停。它们只是那不可理解的机构里暂时的停顿。某一段时期过去，某种看不见的神秘原理重新使那魔法的翅翼和法术的轮轴转动起来。银绳并没有永远解开，金碗也没有不可挽回地打破。但这中间，灵魂在哪里？
 
 ===Original===
 
@@ -65,6 +65,8 @@ He was forthwith conveyed to the nearest hospital, and there pronounced to be st
 
 天气暖和，人们不顾体统，急忙把他葬进一座公墓。葬礼在星期四举行。随后的星期日，墓园里照例挤满凭吊的人，约在正午，一个农夫的宣告掀起强烈的骚动：他说坐在那军官的坟上时，分明觉出大地的骚动，仿佛有人在底下挣扎。起初那人的断言没受多少注意；但他显然的恐惧，和他坚持那套说法的死硬，终于对人群起了自然的效果。铁锹匆忙取来，那座掘得可耻地浅的坟，几分钟内便打开到里面人的头出现了。他那时看似死了；但他几乎直立在棺中，棺盖被他狂怒的挣扎部分地顶起。
 
+他随即被送到最近的医院，在那里被判定仍然活着，虽处于窒息状态。几小时后他苏醒，认出了相识的人，用断续的句子讲到他在坟里的苦痛。
+
 ===Original===
 
 From what he related, it was clear that he must have been conscious of life for more than an hour, while inhumed, before lapsing into insensibility. The grave was carelessly and loosely filled with an exceedingly porous soil; and thus some air was necessarily admitted. He heard the footsteps of the crowd overhead, and endeavored to make himself heard in turn. It was the tumult within the grounds of the cemetery, he said, which appeared to awaken him from a deep sleep, but no sooner was he awake than he became fully aware of the awful horrors of his position.
@@ -79,8 +81,6 @@ An incision of some extent had been actually made in the abdomen, when the fresh
 
 ===Chinese===
 
-他随即被送到最近的医院，在那里被判定仍然活着，虽处于窒息状态。几小时后他苏醒，认出了相识的人，用断续的句子讲到他在坟里的苦痛。
-
 从他所述，清楚得很：被埋的那一个多钟头里，他必定觉着自己是活的，然后才失去知觉。坟填得草率而松，土又极疏松；因此多少空气必然进了去。他听见头顶人群的脚步，竭力叫人家听见自己。他说，墓园里那阵纷乱似乎把他从沉睡中唤醒；但他一醒，便全然明白了自己的处境的可怕的恐怖。
 
 据记载，这位病人原先好好的，似乎终将痊愈，却成了医学实验的江湖把戏的牺牲品。电瓶用上了，他忽然死在那电击偶尔引起的一种销魂的发作里。
@@ -88,6 +88,8 @@ An incision of some extent had been actually made in the abdomen, when the fresh
 然而电瓶的提起，唤回我记忆里一桩人人皆知、非常奇特的案子，恰在这一类上：它的作用曾把一位伦敦的年轻律师救活过来，那人已被埋了两天。事情发生在1831年，凡有人谈论它的时候，都曾引起极深的轰动。
 
 病人爱德华·斯塔普尔顿先生死了，显然死于斑疹伤寒，带着若干反常的症状，曾引起他的医生们的好奇。在他表观的死亡之后，他的亲友们被请求允准剖尸查验，却拒绝答应。同这类拒绝发生时惯常的情形一样，执业医生们决意起出尸体，私下从容解剖。同伦敦充斥的盗尸帮里的几伙人办妥了安排；葬礼后的第三夜，那被当作尸体的东西从一座八英尺深的坟里起出来，安放在一家私立医院的解剖室里。
+
+腹部的一处切口当真已经切下，这时死者的新鲜未腐的外观提示了用电瓶一试。一个试验接着一个试验，惯常的效果随之而来，毫无可以称述之处，除了一两回痉挛的动作里带着比寻常更强的活人似的神气。
 
 ===Original===
 
@@ -101,13 +103,13 @@ It were an easy matter to multiply such histories as these﻿—but I forbear﻿
 
 ===Chinese===
 
-腹部的一处切口当真已经切下，这时死者的新鲜未腐的外观提示了用电瓶一试。一个试验接着一个试验，惯常的效果随之而来，毫无可以称述之处，除了一两回痉挛的动作里带着比寻常更强的活人似的神气。
-
 天色渐晚。白昼将破晓；终于觉得宜于立刻开始解剖。然而一个学生特别想试一试自己的一个理论，坚持把电瓶用到一条胸肌上去。一个粗粗的切口做成，一根电线匆忙接上，病人便以一种急促然而全然不痉挛的动作从台上坐起，走到地板中央，不安地环顾了几秒钟，然后——说了话。他说的话无从听懂，但话是说了；音节分得清楚。说完，他沉重地跌倒在地。
 
 好一阵子，人人被敬畏镇住——但事态的紧急很快把心神还给他们。看得见斯塔普尔顿先生活着，虽然在昏厥里。乙醚一施，他便复苏，迅速恢复健康，回到他的亲友的社会——不过关于他的复活，一点消息也不曾让他们知道，直到复发之虞不再可虑。他们的惊异——他们狂喜的骇异——可想而知。
 
 然而这事件最悸人的特质，藏在斯塔普尔顿先生自己的断言里。他宣称：没有任何一段时期他全然无知觉——从他被打上*死亡*烙印的那一刻，到他昏倒在医院的地上，他糊里糊涂地觉知着发生在自己身上的每一件事。「我还活着」——这便是他认出解剖室的位置之后，在绝境里竭力想说而不被领会的那句话。
+
+这样的历史要再编几件，本很容易——但我打住——因为，实在，确立活埋时有发生这个事实，并不需要它们。当我们想到，从案子的本性看，我们极少有机会把它们察觉，我们必须承认：它们可能*屡屡*发生而不被我们知晓。实在，几乎每一次坟墓因任何目的被大规模地掘动，总有骸骨以引起最可怕疑心的姿势被发现。
 
 ===Original===
 
@@ -115,9 +117,7 @@ Fearful indeed the suspicion﻿—but more fearful the doom! It may be asserted,
 
 ===Chinese===
 
-这样的历史要再编几件，本很容易——但我打住——因为，实在，确立活埋时有发生这个事实，并不需要它们。当我们想到，从案子的本性看，我们极少有机会把它们察觉，我们必须承认：它们可能*屡屡*发生而不被我们知晓。实在，几乎每一次坟墓因任何目的被大规模地掘动，总有骸骨以引起最可怕疑心的姿势被发现。
-
-那疑心实在可怕——但那命运更可怕！可以毫不迟疑地断言：没有哪件事像死于死前的活埋这样，可怕地适于唤起肉体与精神双重苦恼的极顶。肺腑难以忍受的压迫——湿土的窒息的毒气——殓衣的缠裹——狭窄的家宅僵硬的拥抱——绝对的黑夜的漆黑——像一片淹没一切的海的寂静——征服之虫那看不见然而 触手可及的在场——这些东西，加上对头顶的空气与青草的悬想，加上对亲爱的朋友们的记忆——倘若把我们的命运告知他们，他们便会飞来相救——加上这层意识：他们永远无从得知——我们无望的一份原是真死人的那一份——我说，这些考虑，把一种骇人的、无法忍受的恐怖送进还在悸动的心里，最大胆的想象也必然后退。人世间我们知道没有这样酷烈的事——阴间最底层的地域里我们也梦想不出一半这样丑恶的事。于是关于这题目的种种叙述都带着一种深刻的趣味；不过这趣味，借着题目本身的圣洁的敬畏，极其妥当而且极其特殊地系于我们对所述事情之真的信念。我此刻要讲的，是我自己的实知——我自己的确凿的亲身经验。
+那疑心实在可怕——但那命运更可怕！可以毫不迟疑地断言：没有哪件事像死于死前的活埋这样，可怕地适于唤起肉体与精神双重苦恼的极顶。肺腑难以忍受的压迫——湿土的窒息的毒气——殓衣的缠裹——狭窄的家宅僵硬的拥抱——绝对的黑夜的漆黑——像一片淹没一切的海的寂静——征服之虫那看不见然而触手可及的在场——这些东西，加上对头顶的空气与青草的悬想，加上对亲爱的朋友们的记忆——倘若把我们的命运告知他们，他们便会飞来相救——加上这层意识：他们永远无从得知——我们无望的一份原是真死人的那一份——我说，这些考虑，把一种骇人的、无法忍受的恐怖送进还在悸动的心里，最大胆的想象也必然后退。人世间我们知道没有这样酷烈的事——阴间最底层的地域里我们也梦想不出一半这样丑恶的事。于是关于这题目的种种叙述都带着一种深刻的趣味；不过这趣味，借着题目本身的圣洁的敬畏，极其妥当而且极其特殊地系于我们对所述事情之真的信念。我此刻要讲的，是我自己的实知——我自己的确凿的亲身经验。
 
 ===Original===
 
@@ -157,7 +157,7 @@ I sat erect. The darkness was total. I could not see the figure of him who had a
 
 在我忍受的一切里，没有肉体的痛苦，精神的苦恼却无穷无尽。我的幻想成了坟场气，我「谈蛆，谈墓，谈铭文」。我迷失在死亡的遐想里，活埋的观念持续占据我的头脑。我身受的那可怕的危难日夜缠着我。白天，冥想的煎熬过分；夜里，登峰造极。当狰狞的黑暗罩住大地，我便带着思想的每一种恐怖发抖——发抖，像灵车上的翎毛颤动。当自然再也忍受不住清醒，我是挣扎着才肯睡去——因为我一想到醒来时也许发现自己已是坟墓的住户，便寒颤。而当我终于沉入睡眠，也不过是立刻冲进一个幻影的世界；在那世界之上，张着巨大、乌黑、笼罩一切的翅，盘踞着、主宰着那唯一的坟墓的观念。
 
-从这样在梦里压迫我的无数阴郁的影象里，我只为记录挑出单独一个幻象。我梦见自己浸在一场比寻常更长、更深的强直性昏厥里。骤然一只冰手按上我的额头，一个急躁的、语不成声的嗓音在我耳边低低说：「起来！」
+从这样在梦里压迫我的无数阴郁的影像里，我只为记录挑出单独一个幻象。我梦见自己浸在一场比寻常更长、更深的强直性昏厥里。骤然一只冰手按上我的额头，一个急躁的、语不成声的嗓音在我耳边低低说：「起来！」
 
 我直挺挺坐起。黑暗是全然的。我看不见唤醒我的人的形状。我想不起我坠入恍惚的时刻，也想不起我躺着的地点。我仍旧一动不动，忙着收摄思想，那只冷手狠狠攥住我的手腕，性急地摇着，那语不成声的声音又说：
 
@@ -199,6 +199,10 @@ I endeavored to shriek; and my lips and my parched tongue moved convulsively tog
 
 一个时期到了——从前也屡屡到过——我发觉自己正从全然的无知觉里浮出，进入存在的最初的微弱的、不定的知觉。慢慢地——以一种乌龟的速度——心灵之日的淡淡的灰晓临近。一阵麻木的不安。一种对钝痛的冷淡的忍受。没有牵挂——没有希望——没有努力。然后，隔了长长的间歇，耳朵里一阵鸣响；然后，隔了更长的间歇，四肢上一阵刺麻；然后一段仿佛永恒的、快慰的静止，其间苏醒着的知觉挣扎着化为思想；然后短暂地重新沉入虚无；然后骤然的恢复。终于，一片眼睑的轻微的颤动，紧接着，一阵电击似的恐怖，致命而不定，把血一阵阵从太阳穴赶进心脏。此刻第一次真正的努力，要思想。此刻第一次尝试，要回忆。此刻一部分的、消逝着的成功。此刻记忆已经这样重掌它的统治，我总算有几分知道我的处境了。我觉得我不是从寻常的睡眠里醒来。我想起我害过强直性昏厥。而此刻，终于，像大洋的一涌，我战栗的精神被那唯一的狰狞的危难淹没了——被那唯一的幽灵似的、无往不在的观念。
 
+这念头占据我之后好几分钟，我一动不动。为什么？我鼓不起动的勇气。我不敢作那将叫我确知自己命运的努力——然而心里有什么东西低声向我*担保它准定如此*。绝望——别的哪一种悲惨也唤不出的绝望——单单绝望催着我，在长久的犹豫之后，掀开我沉重的眼睑。我掀开了。黑暗——全黑。我知道发作已经过去。我知道病的危急早已过了。我知道我此刻已完全恢复了视觉官能的运用——然而黑暗——全黑——那永世长存的夜的浓密的、十足的无光。
+
+我竭力尖叫；在尝试里我的嘴唇和焦干的舌头痉挛着碰在一起——但穴一样的肺里没有声音出来；肺被什么压顶的大山的重量压着，同心脏一道，每一次费力挣扎的吸气都喘着、悸着。
+
 ===Original===
 
 The movement of the jaws, in this effort to cry aloud, showed me that they were bound up, as is usual with the dead. I felt, too, that I lay upon some hard substance; and by something similar my sides were, also, closely compressed. So far, I had not ventured to stir any of my limbs﻿—but now I violently threw up my arms, which had been lying at length, with the wrists crossed. They struck a solid wooden substance, which extended above my person at an elevation of not more than six inches from my face. I could no longer doubt that I reposed within a coffin at last.
@@ -217,27 +221,9 @@ As this awful conviction forced itself, thus, into the innermost chambers of my 
 
 ===Chinese===
 
-这念头占据我之后好几分钟，我一动不动。为什么？我鼓不起动的勇气。我不敢作那将叫我确知自己命运的努力——然而心里有什么东西低声向我*担保它准定如此*。绝望——别的哪一种悲惨也唤不出的绝望——单单绝望催着我，在长久的犹豫之后，掀开我沉重的眼睑。我掀开了。黑暗——全黑。我知道发作已经过去。我知道病的危急早已过了。我知道我此刻已完全恢复了视觉官能的运用——然而黑暗——全黑——那永世长存的夜的浓密的、十足的无光。
-
-===Original===
-
-This adventure occurred near Richmond, in Virginia. Accompanied by a friend, I had proceeded, upon a gunning expedition, some miles down the banks of the James River. Night approached, and we were overtaken by a storm. The cabin of a small sloop lying at anchor in the stream, and laden with garden mould, afforded us the only available shelter. We made the best of it, and passed the night on board. I slept in one of the only two berths in the vessel﻿—and the berths of a sloop of sixty or twenty tons need scarcely be described. That which I occupied had no bedding of any kind. Its extreme width was eighteen inches. The distance of its bottom from the deck overhead was precisely the same. I found it a matter of exceeding difficulty to squeeze myself in. Nevertheless, I slept soundly, and the whole of my vision﻿—for it was no dream, and no nightmare﻿—arose naturally from the circumstances of my position﻿—from my ordinary bias of thought﻿—and from the difficulty, to which I have alluded, of collecting my senses, and especially of regaining my memory, for a long time after awaking from slumber. The men who shook me were the crew of the sloop, and some laborers engaged to unload it. From the load itself came the earthly smell. The bandage about the jaws was a silk handkerchief in which I had bound up my head, in default of my customary nightcap.
-
-The tortures endured, however, were indubitably quite equal for the time, to those of actual sepulture. They were fearfully﻿—they were inconceivably hideous; but out of Evil proceeded Good; for their very excess wrought in my spirit an inevitable revulsion. My soul acquired tone﻿—acquired temper. I went abroad. I took vigorous exercise. I breathed the free air of Heaven. I thought upon other subjects than Death. I discarded my medical books. *Buchan* I burned. I read no *Night Thoughts*﻿—no fustian about churchyards﻿—no bugaboo tales﻿—*such as this*. In short, I became a new man, and lived a man’s life. From that memorable night, I dismissed forever my charnel apprehensions, and with them vanished the cataleptic disorder, of which, perhaps, they had been less the consequence than the cause.
-
-===Chinese===
-
-我竭力尖叫；在尝试里我的嘴唇和焦干的舌头痉挛着碰在一起——但穴一样的肺里没有声音出来；肺被什么压顶的大山的重量压着，同心脏一道，每一次费力挣扎的吸气都喘着、悸着。
-
 要喊叫的这一努力里下巴的动作，叫我看出下巴是绑着的，同死人的惯例一样。我也觉得我躺在某种坚硬的东西上；我的两肋也被类似的东西紧紧夹住。到此为止，我不曾冒险动一动四肢——此刻我把直躺着、手腕交叉的两臂猛然举起来。它们撞上一副坚实的木头的东西，在我脸上不超过六英寸的高度上横在我的身躯上方。我不能再怀疑：我终于躺在棺材里了。
 
 此刻，在我无穷无尽的苦难中间，可爱的天使希望甜甜地来了——因为我想起我的种种预防。我扭动，痉挛地使劲撬那盖子：它不动。我摸手腕找钟绳：无从寻觅。此刻那安慰者永远飞走了，一种更严酷的绝望凯旋地君临；因为我忍不住察觉我那样细心备下的衬垫没有了——而此刻，湿土的强烈的特有气味，忽然冲进我的鼻孔。结论无可抗拒。我不在地窖里。我是在离家的时候——在陌生人中间——坠入了一次恍惚；几时，怎样，我记不起——是他们把我像狗一样埋了——钉进某一口寻常的棺材——塞得深深的，深深的，永远，塞进某一座寻常的无名的*坟*。
-
-===Original===
-
-There are moments when, even to the sober eye of Reason, the world of our sad Humanity may assume the semblance of a Hell﻿—but the imagination of man is no Carathis, to explore with impunity its every cavern. Alas! the grim legion of sepulchral terrors cannot be regarded as altogether fanciful﻿—but, like the Demons in whose company Afrasiab made his voyage down the Oxus, they must sleep, or they will devour us﻿—they must be suffered to slumber, or we perish.
-
-===Chinese===
 
 这可怕的信念这样强行挤进我灵魂最深的密室时，我再一次挣扎着要放声喊叫。这第二次努力我成功了。一声悠长、狂野、不断的惨叫，或曰痛楚的呼号，响彻地下的夜的国度。
 
@@ -249,8 +235,22 @@ There are moments when, even to the sober eye of Reason, the world of our sad Hu
 
 「你那样像山猫似的嚎，是什么意思？」第四个说；于是我被一群面目十分凶横的家伙毫无客套地抓住，摇了好几分钟。他们不曾把我从睡梦里唤醒——因为我喊叫时早已全醒——但他们把我的记忆完整地还给了我。
 
+===Original===
+
+This adventure occurred near Richmond, in Virginia. Accompanied by a friend, I had proceeded, upon a gunning expedition, some miles down the banks of the James River. Night approached, and we were overtaken by a storm. The cabin of a small sloop lying at anchor in the stream, and laden with garden mould, afforded us the only available shelter. We made the best of it, and passed the night on board. I slept in one of the only two berths in the vessel﻿—and the berths of a sloop of sixty or twenty tons need scarcely be described. That which I occupied had no bedding of any kind. Its extreme width was eighteen inches. The distance of its bottom from the deck overhead was precisely the same. I found it a matter of exceeding difficulty to squeeze myself in. Nevertheless, I slept soundly, and the whole of my vision﻿—for it was no dream, and no nightmare﻿—arose naturally from the circumstances of my position﻿—from my ordinary bias of thought﻿—and from the difficulty, to which I have alluded, of collecting my senses, and especially of regaining my memory, for a long time after awaking from slumber. The men who shook me were the crew of the sloop, and some laborers engaged to unload it. From the load itself came the earthly smell. The bandage about the jaws was a silk handkerchief in which I had bound up my head, in default of my customary nightcap.
+
+The tortures endured, however, were indubitably quite equal for the time, to those of actual sepulture. They were fearfully﻿—they were inconceivably hideous; but out of Evil proceeded Good; for their very excess wrought in my spirit an inevitable revulsion. My soul acquired tone﻿—acquired temper. I went abroad. I took vigorous exercise. I breathed the free air of Heaven. I thought upon other subjects than Death. I discarded my medical books. *Buchan* I burned. I read no *Night Thoughts*﻿—no fustian about churchyards﻿—no bugaboo tales﻿—*such as this*. In short, I became a new man, and lived a man’s life. From that memorable night, I dismissed forever my charnel apprehensions, and with them vanished the cataleptic disorder, of which, perhaps, they had been less the consequence than the cause.
+
+===Chinese===
+
 这场冒险发生在弗吉尼亚的里士满（Richmond）附近。我同一个朋友作了一次猎枪远足，沿詹姆斯河的河岸下行了几英里。夜色临头，我们被一场暴风雨赶上了。停泊在河心里的一只小单桅帆船的舱室——船上装着花园的土——给了我们唯一可用的庇护。我们将就着，在船上过了夜。我睡在船上仅有的两张铺之一里——六十或二十吨的单桅帆船的铺位几乎无须描述。我占的那一张没有任何铺盖。它的最大宽度是十八英寸。它的底到头顶甲板的距离恰恰相同。我发觉把自己塞进去极其困难。然而我睡得沉；我的整个幻象——因为它不是梦，也不是噩梦——自然是从我处境的情形里生出来的——从我思想的寻常偏向里——从我提到过的那种困难里：睡醒之后久久收摄感官、尤其重获记忆的困难。摇我的人是单桅船的水手，和几个雇来卸货的劳工。土腥气出自货物本身。绑着下巴的带子是一条绸手帕，我惯常的睡帽没有带，便拿它把头缠了。
 
 然而那所受的酷刑，就当时而言，确凿无疑地同真正的下葬不相上下。它们可怕——它们难以想象地丑恶；但恶里生出善来；因为它们的过分本身，在我的精神里造成一场不可避免的翻转。我的灵魂取得了调子——取得了坚韧。我出门去。我做剧烈的运动。我呼吸上天的自由的空气。我想死亡之外的题目。我把医学书丢开。*布坎氏医书*我烧了。我不再读*《夜思》*——不再读关于墓园的浮夸文章——不再读吓人的故事——*诸如这一篇*。总之，我成了一个新造的人，过着一个人的生活。从那值得纪念的夜里起，我永远打发了我的坟场气的忧虑；随它们一同消散的，还有那强直性的病症——它们与其说是它的后果，毋宁说是它的原因。
+
+===Original===
+
+There are moments when, even to the sober eye of Reason, the world of our sad Humanity may assume the semblance of a Hell﻿—but the imagination of man is no Carathis, to explore with impunity its every cavern. Alas! the grim legion of sepulchral terrors cannot be regarded as altogether fanciful﻿—but, like the Demons in whose company Afrasiab made his voyage down the Oxus, they must sleep, or they will devour us﻿—they must be suffered to slumber, or we perish.
+
+===Chinese===
 
 有些时刻，甚至对理性的清醒的眼睛，我们悲惨人性的世界也会显出地狱的模样——但人的想象不是卡拉西斯，可以把它的每一座洞穴安然探遍。唉！那坟墓恐怖的狰狞的军团，不能被看作全然的虚构——但，像阿弗拉西亚布借以顺阿姆河下行的那群魔同行一样，它们必须睡去，否则便会吞了我们——必须容它们打盹，否则我们便要灭亡。

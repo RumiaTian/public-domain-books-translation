@@ -40,10 +40,6 @@ and hatched the world, so likewise shall it be in the end: the Spirit of God sha
 
 于是孵出了这个世界；末日也将同样如此：上帝的灵将运行在活水的面上，收回亲吻，收回生机，将它们「去创造」，万有都将归于无形与空虚。这梦怎样神秘地开始，也将怎样神秘地终结，蜃景倾颓。一个魔法的瞬息，而后便是虚无。
 
----
-
-			
-
 ===Original===
 
 The strange modern people do not think so. The normal (abnormal) Western man of 1930 who swims abreast of the currents of his time, who accepts the typical teaching of his day and generation or who, learned or lewd, awarely or unawares, is influenced by it, probably does not think so. The Great Naturalistic Revolution of the past hundred years has not changed﻿—nor will the Great Relativity Revolution of the next hundred years succeed in changing﻿—the unchanged and unchangeable. Yet for some minds it has changed some large aspects of the changeable, and has given them a new conception, as “right” or as “wrong” as the conceptions from the caveman onwards that preceded it, of finite things: how these are likely, though not certain, to behave; what is their most feasible physical future. According to this conception, though the Transcendental may be there, It will not, cannot, intervene irregularly or arbitrarily in the ordered working of the given universe; in particular It will not, by miracle or deed magical, intervene in the even tenor of any finite entity, such as our own particular Milky Way or solar system or planet﻿—amongst other things to destroy it suddenly. Cannot and will not. The earth and its creatures will perish, as they arose, as part of the normal course of apparent physical nature; by so-styled natural ends, not miraculous.

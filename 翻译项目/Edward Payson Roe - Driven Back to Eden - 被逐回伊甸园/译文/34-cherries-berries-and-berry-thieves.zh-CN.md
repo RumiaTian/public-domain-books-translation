@@ -8,11 +8,11 @@ After supper I went over and asked Mr. Jones about these children, and he replie
 “Mr. Durham, steer clear of those people. You know there are certain varmints on a farm to which we give a wide berth and kill ’em when we can. Of course we can’t kill off this family, although a good contribution could be taken up any day to move ’em a hundred miles away. Still about everybody gives ’em a wide berth, and is civil to their faces. They’ll rob you more or less, and you might as well make up your mind to it, and let ’em alone.”
 
 ===Chinese===
-这一两晚之后，我们便领教了：即便躲在我们这处僻静的角落，也未能逃开城市生活的种种危险。温妮（Winnie）和鲍勃西（Bobsey）出去寻草莓游逛的时候，遇见了另外两个孩子，而且刚一结识，就幸运地把他们带到了家里。我一见那陌生姑娘，便认出她是梅莉茜·达格茨（Melissa Daggett）一类的乡下翻版；而那个同鲍勃西年纪相仿的小顽童，竟当着我的面毫无顾忌地满口脏话。我疑心这可怜的小野人嘴里也吐不出什么更好的语言。我和气然而坚决地告诉他们，不经我的许可，不许再踏进我们这个地方。
+这一两晚之后，我们便领教了：即便躲在我们这处僻静的角落，也未能逃开城市生活的种种危险。温妮和鲍勃西出去寻草莓游逛的时候，遇见了另外两个孩子，而且刚一结识，就幸运地把他们带到了家里。我一见那陌生姑娘，便认出她是梅莉茜·达格茨一类的乡下翻版；而那个同鲍勃西年纪相仿的小顽童，竟当着我的面毫无顾忌地满口脏话。我疑心这可怜的小野人嘴里也吐不出什么更好的语言。我和气然而坚决地告诉他们，不经我的许可，不许再踏进我们这个地方。
 
-晚饭后我过去问琼斯先生（Mr. Jones），这几个孩子是什么来路。他先朝四下里张望，确信没有旁人听见，才意味深长地答道：
+晚饭后我过去问琼斯先生，这几个孩子是什么来路。他先朝四下里张望，确信没有旁人听见，才意味深长地答道：
 
-“达勒姆先生（Mr. Durham），那路人你可得避而远之。你知道，农场上总有那么几种祸害，我们向来绕着走，能除掉的时候就除掉。这一家子我们当然没法除掉，虽说随便哪一天都募得起一笔可观的捐款，把他们送到一百英里以外去。话虽如此，差不多人人见了他们都绕道走，当面倒还客客气气。他们多少要偷你一点，你索性认了这件事，别去招惹他们。”
+“达勒姆先生，那路人你可得避而远之。你知道，农场上总有那么几种祸害，我们向来绕着走，能除掉的时候就除掉。这一家子我们当然没法除掉，虽说随便哪一天都募得起一笔可观的捐款，把他们送到一百英里以外去。话虽如此，差不多人人见了他们都绕道走，当面倒还客客气气。他们多少要偷你一点，你索性认了这件事，别去招惹他们。”
 
 ===Original===
 “Suppose I don’t let them alone?”
@@ -26,7 +26,7 @@ After supper I went over and asked Mr. Jones about these children, and he replie
 ===Chinese===
 “倘若我不随他们去呢？”
 
-“嗯——记着，这话只在你我之间说——这一带烧过谷仓。放火的人个个心安理得，可什么证据也抓不着。你的牛啊马啊，也说不定哪天突然就死了。你要是招了他们的恨，会出什么样的‘意外’，谁也说不准。”
+“嗯——记着，这话只在你我之间说——这一带烧过谷仓。谁放的火，大伙儿心里都有数，可什么证据也抓不着。你的牛啊马啊，也说不定哪天突然就死了。你要是招了他们的恨，会出什么样的‘意外’，谁也说不准。”
 
 “对这一家人，我可不能照你说的法子办，”我略想了想，说道，“依我看，这事两头都不对。一头，人们把他们当法外之徒看待，这本身就会把他们真逼成法外之徒；另一头，又听任他们勒索一种变相的买路钱，犯了事也逍遥法外。当然，我一定要让孩子离他们远远的；可只要有机会，我会对这一家表示善意；他们若来侵害我，我就尽力依法究办，一追到底。”
 
@@ -54,11 +54,11 @@ I had bought a number of old Mr. Jamison’s crates, had painted out his name an
 The corn and potatoes were becoming weedy again. This time I made use of a light plow, Merton leading old Bay as at first. Then, with our hoes, we gave the rows a final dressing out. By the time we had finished, some of our grass was fit to cut, the raspberries needed a careful picking over, and the cherries on one tree were ready for market. The children and robins had already feasted, but I was hungry for a check from New York.
 
 ===Chinese===
-这个季节顶要紧的农事，眼看就要到了。樱桃鼓胀得飞快；红醋栗渐渐泛红，已经被评定为“做馅饼很好了”；一天早晨，默顿（Merton）捧着一颗“高地耐寒”（Highland Hardy）品种的红树莓，冲进屋里来。我暗自欢喜：不久之后，博加特先生（Mr. Bogart）给我的就不光是指导，还会有别的进项了；因为尽管我们处处节俭，我的本钱却长年不断地往外流，我们一心巴望着时来运转。
+这个季节顶要紧的农事，眼看就要到了。樱桃鼓胀得飞快；红醋栗渐渐泛红，已经被评定为“做馅饼很好了”；一天早晨，默顿捧着一颗“海兰哈迪”品种的红树莓，冲进屋里来。我暗自欢喜：不久之后，博加特先生给我的就不光是指导，还会有别的进项了；因为尽管我们处处节俭，我的本钱却长年不断地往外流，我们一心巴望着时来运转。
 
-我买下了老贾姆森先生（Mr. Jamison）的几只板条箱，用油漆涂掉箱上他的名字，换上了我的。这时我写信给博加特先生，要一批最适合装运樱桃、红醋栗和树莓的包装。装樱桃用的，他寄来约莫一配克一只的篮子。这种篮子便宜得很，可以连篮带果一并出卖。装红醋栗的，寄来的是装有二十四只夸脱篮的板条箱。他信上说，这种箱子这一季还能装黑帽树莓（blackcaps），明年还能装草莓。红树莓用的则是全然不同的板条箱，里面盛着只装半品脱果子的小篮。这些包装寄来的数量有限，因为他说，只要拍个电报，当天就能再运一批来。
+我买下了老贾米森先生的几只板条箱，用油漆涂掉箱上他的名字，换上了我的。这时我写信给博加特先生，要一批最适合装运樱桃、红醋栗和树莓的包装。装樱桃用的，他寄来约莫一配克一只的篮子。这种篮子便宜得很，可以连篮带果一并出卖。装红醋栗的，寄来的是装有二十四只夸脱篮的板条箱。他信上说，这种箱子这一季还能装黑帽树莓，明年还能装草莓。红树莓用的则是全然不同的板条箱，里面盛着只装半品脱果子的小篮。这些包装寄来的数量有限，因为他说，只要拍个电报，当天就能再运一批来。
 
-玉米和马铃薯地里又长起草来。这一回我用的是轻犁，仍像当初那样，由默顿牵着老枣红马（old Bay）在前头走。随后我们又用锄头把垄间最后清理了一遍。活刚干完，我们的草场已有一部分可以开割，树莓需要细心拣摘一遍，有一棵树上的樱桃也可以应市了。孩子们和知更鸟早已大饱口福，我馋的却是一张从纽约寄来的支票。
+玉米和马铃薯地里又长起草来。这一回我用的是轻犁，仍像当初那样，由默顿牵着老枣红马在前头走。随后我们又用锄头把垄间最后清理了一遍。活刚干完，我们的草场已有一部分可以开割，树莓需要细心拣摘一遍，有一棵树上的樱桃也可以应市了。孩子们和知更鸟早已大饱口福，我馋的却是一张从纽约寄来的支票。
 
 ===Original===
 I had long since decided not to attempt to carry on haying alone at this critical season, but had hired a man, too aged to hold his own among the harvesters on the neighboring farms. Mr. Jones had said of him: “He’s a careful, trusty old fellow, who can do a good day’s work yet if you don’t hurry him. Most of your grass is in the meadow, some parts fit to cut before the others. Let the old man begin and mow what he can, every day. Then you won’t have to cure and get in a great lot of hay all at once, and perhaps, too, when your raspberries most need pickin’.”
@@ -72,7 +72,7 @@ On the last day of June we gathered a crate of early raspberries and eight baske
 
 于是，在六月末的几天里，老杰科克斯先生（Mr. Jacox）以适中的工钱应雇而来，到高处的旱地上挥镰开割。草由我摊开翻晒，干了便耙拢起来；凭着默顿搭手，加上运货马车上现凑的一个粗陋草架，干草渐渐运进了谷仓。这桩活只占去一天里的一部分；其余的时间，便用来料理园子和采摘果子。
 
-六月的最后一天，我们收了一箱早树莓、八篮樱桃。下午凉快下来的时候，这些果子装上了马车；我带着妻子和三个小的，赶到梅兹维尔码头（Maizeville Landing），把头一批货发给博加特先生。
+六月的最后一天，我们收了一箱早树莓、八篮樱桃。下午凉快下来的时候，这些果子装上了马车；我带着妻子和三个小的，赶到梅兹维尔码头，把头一批货发给博加特先生。
 
 ===Original===
 “We are ‘p’oducers,’ at last, as Bobsey said,” I cried, joyously. “And I trust that this small beginning will end in such big loads as will leave us no room for wife and children, but will eventually give them a carriage to ride in.”
@@ -82,7 +82,7 @@ Merton remained on guard to watch our precious ripening fruit.
 After our departure he began a vigilant patrol of the place, feeling much like a sentinel left on guard. About sundown, he told me, as he was passing through the raspberry field, he thought he caught a glimpse of an old straw hat dodging down behind the bushes. He bounded toward the spot, a moment later confronting three children with tin pails. The two younger proved to be Winnie’s objectionable acquaintances that I had told to keep off the place. The eldest was a boy, not far from Merton’s age, and had justly won the name of being the worst boy in the region. All were the children of the dangerous neighbor against whom Mr. Jones had warned me.
 
 ===Chinese===
-“咱们终于是‘生厂者’啦——这是鲍勃西的说法，”我喜滋滋地大声说。“我指望这个小小的开头，日后会变成满满当当的大车装载，挤得车上再腾不出妻子孩子的座位，到头来，却好给他们换一辆出行的马车来坐。”
+“咱们终于是‘生产者’啦——这是鲍勃西的说法，”我喜滋滋地大声说。“我指望这个小小的开头，日后会变成满满当当的大车装载，挤得车上再腾不出妻子孩子的座位，到头来，却好给他们换一辆出行的马车来坐。”
 
 默顿留下来守卫，看护我们那些宝贝似的、正在成熟的果子。
 
@@ -114,8 +114,8 @@ Fortunately, this ally was coming along the road toward our house, and he gave a
 The vagrants, apparently, had a wholesome fear of John Jones, junior, for, on hearing his voice, they beat a hurried retreat; but knowing that no one was at the house, and in the spirit of revengeful mischief, they took their flight in that direction. Seeing Mousie’s flowerbed, they ran and jumped upon that, breaking down half the plants, then dashed off through the coops, releasing the hens, and scattering the broods of chickens. Merton and Junior, who for a few moments had lost sight of the invaders in the thick raspberry bushes, were now in hot pursuit, and would have caught them again, had they not seen a man coming up the lane, accompanied by a big dog. Junior laid a hand on headlong Merton, whose blood was now at boiling heat, and said, “Stop.”
 
 ===Chinese===
-接着两人扭作一团。他的对手虽然更沉些，默顿自忖本来打得赢他，怎奈那两个小强盗像猫一样连抓带咬，一齐扑到他身上。眼见自己渐渐吃了亏，他出于本能，高声呼唤他那位忠实的朋友小琼斯（Junior）。
+接着两人扭作一团。他的对手虽然更沉些，默顿自忖本来打得赢他，怎奈那两个小强盗像猫一样连抓带咬，一齐扑到他身上。眼见自己渐渐吃了亏，他出于本能，高声呼唤他那位忠实的朋友小琼斯。
 
 幸好这位援军正沿着大路朝我们家走来，闻声高高地应了一声。
 
-显然，这伙流浪儿对约翰·琼斯家的小琼斯着实有些忌惮，一听见他的喊声，便仓皇后撤；可他们知道家里没有人，又存着报复捣乱的心，便朝那个方向逃去。一看见小耗子（Mousie）的花圃，他们就跑过去从上面一路践踏，踏坏了半畦花草；跟着又冲过鸡笼，放走了母鸡，惊得一群群小鸡四散奔逃。默顿和小琼斯方才在茂密的树莓丛里一时望不见这些入侵者的踪影，此刻已紧紧追了上来，眼看又要抓住他们，却见巷口走来一个男人，还带着一条大狗。小琼斯一把按住直往前冲的默顿——他的血此刻正烧得滚沸——说道：“站住。”
+显然，这伙流浪儿对约翰·琼斯家的小琼斯着实有些忌惮，一听见他的喊声，便仓皇后撤；可他们知道家里没有人，又存着报复捣乱的心，便朝那个方向逃去。一看见小耗子的花圃，他们就跑过去从上面一路践踏，踏坏了半畦花草；跟着又冲过鸡笼，放走了母鸡，惊得一群群小鸡四散奔逃。默顿和小琼斯方才在茂密的树莓丛里一时望不见这些入侵者的踪影，此刻已紧紧追了上来，眼看又要抓住他们，却见巷口走来一个男人，还带着一条大狗。小琼斯一把按住直往前冲的默顿——他的血此刻正烧得滚沸——说道：“站住。”

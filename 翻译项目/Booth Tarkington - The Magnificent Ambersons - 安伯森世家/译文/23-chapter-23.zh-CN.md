@@ -222,13 +222,12 @@ Another silence seemed blanker than those which had preceded it, and finally her
 “Good night.”
 
 ===Chinese===
+
 “我这就去睡了，”他说，“晚安。”
 
 又是一阵沉默，比先前哪一阵都显得更空茫；末了她终于出声——声音也是空茫的。
 
 “晚安。”
-
----
 
 ===Original===
 After he was in bed his thoughts became more tumultuous than ever; while among all the inchoate and fragmentary sketches of this dreadful day, now rising before him, the clearest was of his uncle collapsed in a big chair with a white tie dangling from his hand; and one conviction, following upon that picture, became definite in George’s mind: that his Uncle George Amberson was a hopeless dreamer from whom no help need be expected, an amiable imbecile lacking in normal impulses, and wholly useless in a struggle which required honour to be defended by a man of action.

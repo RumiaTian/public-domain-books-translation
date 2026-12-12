@@ -72,7 +72,7 @@ Whereat the young lady, who was pretty, looked appeased.
 
 猎人夸特梅因不安地环视满桌宾客；他似乎并不喜欢自己成为这么多好奇心的靶子。
 
-「女士们，先生们，」他终于开口，花白的头摇了摇，「很抱歉要让你们失望，我不能讲。事情是这样：应亨利爵士和古德船长之请，我已把所罗门王矿藏及其发现经过，原原本本写成了一篇平实的记事，那场奇险的全貌，诸位不久自可去读；但在那之前我一个字也不多说——倒不是有意辜负诸位的好奇，也不是拿架子，只因为这故事实在太不离奇了，我怕零零碎碎、匆匆忙忙地一讲，人家会把我归入我这一行里多得数不清的那类庸俗角色：那种人把没见过的事讲得眉飞色舞，甚至大讲特讲自己从没宰过的猛兽的奇闻，还不知羞耻。我想，与我共历奇险的伙伴亨利·柯蒂斯爵士和古德船长，会为我这话作证的。」
+「女士们，先生们，」他终于开口，花白的头摇了摇，「很抱歉要让你们失望，我不能讲。事情是这样：应亨利爵士和古德船长之请，我已把所罗门王矿藏及其发现经过，原原本本写成了一篇平实的记事，那场奇险的全貌，诸位不久自可去读；但在那之前我一个字也不多说——倒不是有意辜负诸位的好奇，也不是拿架子，只因为整个故事充满了太多离奇不可思议之处，我怕零零碎碎、匆匆忙忙地一讲，人家会把我归入我这一行里多得数不清的那类庸俗角色：那种人把没见过的事讲得眉飞色舞，甚至大讲特讲自己从没宰过的猛兽的奇闻，还不知羞耻。我想，与我共历奇险的伙伴亨利·柯蒂斯爵士和古德船长，会为我这话作证的。」
 
 「是啊，夸特梅因，我看你做得对。」亨利爵士说。「也正是出于同样的考虑，古德和我才闭口不言。我们不愿同——嗯，同另外那些大名鼎鼎的旅行家相提并论。」
 
@@ -100,7 +100,7 @@ The little man did as he was bid, took a sip of claret, and began:﻿—“About
 
 「好极了，夸特梅因！」亨利爵士说。「我们都乐意极了。开讲吧！先把杯子斟满。」
 
-小个子依言斟满了酒，抿了一口红葡萄酒，便讲了起来：——「大约十年前，我在非洲遥远的腹地打猎，在一个叫加特加拉（Gatgarra）的地方，离乔贝河（Chobe）不远。我带着四个土人仆役：一个赶车的和一个伏鲁普（voorlooper，前导），都是马塔贝莱兰（Matabeleland）人；一个名叫汉斯（Hans）的霍屯督人，从前给一个德兰士瓦布尔人当过奴隶；还有一个祖鲁猎手，随我出猎已五年，名叫马舒内（Mashune）。在加特加拉附近，我寻到一块很好的、园林般开阔的健沃乡野，虽是一年中的那个时节，草还算丰美；我就在那里扎了个小营，权作总部，从那儿四出搜寻猎物，尤其是大象。可是我运气不好，象牙收得极少。因此，当几个土人带来消息，说有一大群象正在约三十英里外的一条山谷里吃食时，我大为欢喜。起初我想连人带车整队赶去山谷，后来听说那里恶毒的采采蝇（tsetse）为患，便打消了主意——那种蝇对一切牲口都是必死无疑，只除了人、驴和野兽。于是我只好勉强决定，把车交给那两个马塔贝莱前导和车夫看管，只带着霍屯督人汉斯和马舒内，轻装进刺树丛生的乡野去走一趟。
+小个子依言斟满了酒，抿了一口红葡萄酒，便讲了起来：——「大约十年前，我在非洲遥远的腹地打猎，在一个叫加特加拉（Gatgarra）的地方，离乔贝河（Chobe）不远。我带着四个土人仆役：一个赶车的和一个前导（voorlooper），都是马塔贝莱兰（Matabeleland）人；一个名叫汉斯（Hans）的霍屯督人，从前给一个德兰士瓦布尔人当过奴隶；还有一个祖鲁猎手，随我出猎已五年，名叫马舒内（Mashune）。在加特加拉附近，我寻到一块很好的、园林般开阔的健沃乡野，虽是一年中的那个时节，草还算丰美；我就在那里扎了个小营，权作总部，从那儿四出搜寻猎物，尤其是大象。可是我运气不好，象牙收得极少。因此，当几个土人带来消息，说有一大群象正在约三十英里外的一条山谷里吃食时，我大为欢喜。起初我想连人带车整队赶去山谷，后来听说那里恶毒的采采蝇（tsetse）为患，便打消了主意——那种蝇对一切牲口都是必死无疑，只除了人、驴和野兽。于是我只好勉强决定，把车交给那两个马塔贝莱前导和车夫看管，只带着霍屯督人汉斯和马舒内，轻装进刺树丛生的乡野去走一趟。
 
 ===Original===
 “Accordingly on the following morning we started, and on the evening of the next day reached the spot where the elephants were reported to be. But here again we were met by ill luck. That the elephants had been there was evident enough, for their spoor was plentiful, and so were other traces of their presence in the shape of mimosa trees torn out of the ground, and placed topsy-turvy on their flat crowns, in order to enable the great beasts to feed on their sweet roots; but the elephants themselves were conspicuous by their absence. They had elected to move on. This being so, there was only one thing to do, and that was to move after them, which we did, and a pretty hunt they led us. For a fortnight or more we dodged about after those elephants, coming up with them on two occasions, and a splendid herd they were﻿—only, however, to lose them again. At length we came up with them a third time, and I managed to shoot one bull, and then they started off again, where it was useless to try and follow them. After this I gave it up in disgust, and we made the best of our way back to the camp, not in the sweetest of tempers, carrying the tusks of the elephant I had shot.
@@ -198,7 +198,7 @@ The little man did as he was bid, took a sip of claret, and began:﻿—“About
 
 『难道要我自己去么，你这蠢货？』我厉声说。
 
-『不，马库马赞，既然你的心像病中的女人一样馋这些怪东西，那我去，哪怕鬼魂把我吞了。』」
+『不，马库马赞，既然你的心像病中的女人一样馋这些怪东西，那我去，哪怕鬼魂把我吞了。』
 
 ===Original===
 “And accordingly he went, and soon returned with a large bundle of watercresses, of which I ate greedily.
@@ -274,7 +274,7 @@ The little man did as he was bid, took a sip of claret, and began:﻿—“About
 
 我虽虚弱成那样，却没法立刻听他的话。头一层，热病搅得我头痛欲裂；我又为霍屯督人汉斯的下落忧心如焚——也实在为我们自己的下落忧心：脚是烂的，肚子是空的，子弹只剩两发，却要走到四十英里外的巴曼瓦托去。再说，明知道有一头或几头饿狮在四下的黑暗里什么地方转悠，单是这一种感觉就够搅人的，任你见惯也不管用；它把人的心神吊得紧紧的，叫人睡不成。这些烦恼之外，我记得，我还猛然馋起烟斗来，馋得要命——只是眼下的情形，馋烟斗同馋月亮差不多。
 
-不过最后我还是坠入了不安的睡眠，梦里满是噩耗，密得像仙人掌满身的刺。其中有一个梦我记得：我把赤脚踩上了一条眼镜蛇，它竖起半身，冲着我耳朵嘶嘶地叫我的名字——『马库马赞』。说真的，那蛇嘶叫得这样锲而不舍，终于把我叫醒了。
+不过最后我还是坠入了不安的睡眠，梦里满是噩梦，密得像仙人掌满身的刺。其中有一个梦我记得：我把赤脚踩上了一条眼镜蛇，它竖起半身，冲着我耳朵嘶嘶地叫我的名字——『马库马赞』。说真的，那蛇嘶叫得这样锲而不舍，终于把我叫醒了。
 
 『马库马赞，南齐亚，南齐亚！（nanzia, nanzia，那儿，那儿！）』马舒内的声音对我昏沉的耳朵悄声道。我撑起身子，睁开眼，看见马舒内跪在我身旁，朝水那边指。顺着他伸直的手臂望过去，我一眼看见了叫我跳起来的景象——纵然在那些年月我也算个老猎人。离小围篱约二十步远，有一座大蚁冢；蚁冢顶上，站着一头大母狮厚重的身形，四脚并得颇拢，好腾出立足之地。她的头朝着围篱，朗朗月光里，我看见她低下头去舔爪子。
 
@@ -380,11 +380,11 @@ The little man did as he was bid, took a sip of claret, and began:﻿—“About
 
 『它逮住我了！』我丧胆狂呼。『瓜萨，马舒内，瓜萨！（Gwasa，刺，马舒内，刺！）』
 
-「那颗大脑袋往上一挑，我便出了洞，像海螺离了壳。可就在这当口，我瞥见马舒内魁伟的身影，高举着他的邦万（bangwan，宽刃刺矛）冲上前来。又过了四分之一秒，我已从角上跌落，听见矛头的击打，跟着是钢刃剖开血肉的那一声难以形容的响。我仰面摔倒，抬眼望去，只见英勇的马舒内已把刺矛捅进水牛的尸体一英尺开外，正转身要逃。
+「那颗大脑袋往上一挑，我便出了洞，像海螺离了壳。可就在这当口，我瞥见马舒内魁伟的身影，高举着他的邦万（bangwan，宽刃刺矛）冲上前来。又过了四分之一秒，我已从角上跌落，听见矛头的击打，跟着是钢刃剖开血肉的那一声难以形容的响。我仰面摔倒，抬眼望去，只见英勇的马舒内已把刺矛捅进水牛的身躯一英尺开外，正转身要逃。
 
 「唉！太迟了。那魔鬼似的畜生疯狂吼叫着，嘴里鼻孔里喷着血，已经扑到他身上，把他像根羽毛似的抛起，又在他倒下后连抵了两下。我挣扎着爬起来，怀着一丝援救的狂念，可是还没迈出一步，那水牛一声长长的哀鸣似的吼，滚倒在他那牺牲品的身旁，死了。
 
-「马舒内还有气，可只消看他一眼，我便知道他的时辰到了。水牛的角在他右肺上捅了个大洞，另添了几处别处的伤。
+「马舒内还有气，可只消看他一眼，我便知道他的时辰到了。水牛的角在他右肺上捅了个大洞，另添了几处别的伤。
 
 ===Original===
 “I knelt down beside him in the uttermost distress, and took his hand.

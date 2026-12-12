@@ -26,7 +26,7 @@ Sum tyme thereon to think may help perchance.”
 —Gawin Douglas.
 
 ===Chinese===
-1. 「哦你们（ye），我的同伴们（companions）和亲爱的朋友们，」他说，
+1. 「哦你们（ye），我的同伴们（companions）和亲爱的朋友们，」他说，「
 
 往昔经历的危难，我们并非无知，
 
@@ -46,7 +46,7 @@ Sum tyme thereon to think may help perchance.”
 
 把这凄惨的恐惧驱散、抛开。
 
-有时回想一番，或许不无助益。
+有时回想一番，或许不无助益。」
 
 ——加文·道格拉斯（Gawin Douglas）。
 

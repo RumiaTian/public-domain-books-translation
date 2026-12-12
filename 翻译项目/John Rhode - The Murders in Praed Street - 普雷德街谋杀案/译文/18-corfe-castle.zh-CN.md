@@ -13,7 +13,7 @@ But the Professor shook his head. “The danger may exist in London equally,” 
 「我保证对任何人只字不提。」哈罗德答道。
 「对任何人都不行。」教授加重语气重复道。「连汉斯莱特也不行，不管事情看上去多么急迫。我要离家一段时间；多久我说不准。我不愿让我的行踪为人所知，因为那很可能置我于相当的危险之中。」
 「您总不至于是独自一人去吧，先生！」哈罗德叫道。「您让我陪您去吧，何况您还说这趟出门有危险。」
-可教授摇了摇头。「这危险在伦敦同样可能存在。」他答道。「必须留一个我信得过的人在这里。否则的话，孩子，我巴不得带你同行。现在，仔细听好这些吩咐。一次离家不要时间太长，尤其在傍晚。我的信件统统拆开，尽你的能力处置。倘若其中混有一封性质惊人的信，就在《泰晤士报》（*The Times*）的人事广告栏登一则启事：「毒蛇已出击」，署名「克娄巴特拉」。到这里为止，你都听明白了吗？」
+可教授摇了摇头。「这危险在伦敦同样可能存在。」他答道。「必须留一个我信得过的人在这里。否则的话，孩子，我巴不得带你同行。现在，仔细听好这些吩咐。一次离家不要时间太长，尤其在傍晚。我的信件统统拆开，尽你的能力处置。倘若其中混有一封性质惊人的信，就在《泰晤士报》（*The Times*）的人事广告栏登一则启事：『毒蛇已出击』，署名『克娄巴特拉』。到这里为止，你都听明白了吗？」
 
 ===Original===
 “Yes, sir,” replied Harold simply, but gazing at his employer in bewilderment. There was something theatrical about these extraordinary precautions utterly foreign to the Professor’s usual methods of procedure.
@@ -27,7 +27,7 @@ In spite of several attempts upon Harold’s part, he could elicit no further in
 「很好。」教授接着说。「我若觉得有必要同你联络，会写信来。信的内容你尽可不理会。信可能用打字机打出，也可能是伪装的笔迹。你凭一点便可认出信出自我手：信封上的地址起初写的是韦斯特伯恩格罗夫。*Grove*（格罗夫）一词会被划掉，改写上正确的 *Terrace*（露台）。信封本身就传递了信息。倘若信的内容需要读——那只有发生意外变故时才会如此——信封上会贴一枚一便士半的邮票。反之，若是贴着一枚一便士和一枚半便士的邮票，你须立即从邮戳查明寄出它的邮局，赶到那里，等我去寻你。倘若信封上贴着三枚分开的半便士邮票，你就去找汉斯莱特探长，把我此刻对你说的话向他说明，说服他立刻随你赶往邮戳所指的地方。清楚了吗？」
 「完全清楚，先生。」哈罗德答道。「您若不介意，先生，我就把这套密码记下来。」
 「不行，不许做笔记！」教授命令道。「我有意把密码编得极简单，好让你记在脑子里。你必须认识到，我们的行动很可能正受人监视；说实话，就算听说已经被监视了相当时日，我也不会吃惊。现在，我要你做的下一件事，是把这段文字打几份出来，分送给各家通讯社。」
-他说话间递过一张纸片，哈罗德接了过来。上面写道：「普里斯特利博士以其科学著述闻名于英国公众，近日接获海底电报，恳请他赴澳大利亚数所大学发表系列演讲。普里斯特利博士刚完成新作《现代思想的若干侧面》（*Some Aspects of Modern Thought*）的手稿，已接受这一邀请。因急欲在年底前返回英格兰，他已匆匆取道南安普敦与勒阿弗尔（Havre）离开伦敦，以便在马赛（Marseilles）搭乘天体航运公司的邮轮「奥波尔托」号（*Oporto*）。他将乘「奥波尔托」号前往悉尼（Sydney）。」
+他说话间递过一张纸片，哈罗德接了过来。上面写道：「普里斯特利博士以其科学著述闻名于英国公众，近日接获海底电报，恳请他赴澳大利亚数所大学发表系列演讲。普里斯特利博士刚完成新作《现代思想的若干侧面》（*Some Aspects of Modern Thought*）的手稿，已接受这一邀请。因急欲在年底前返回英格兰，他已匆匆取道南安普敦与勒阿弗尔（Havre）离开伦敦，以便在马赛（Marseilles）搭乘天体航运公司的邮轮『奥波尔托』号（*Oporto*）。他将乘『奥波尔托』号前往悉尼（Sydney）。」
 哈罗德几番试探，也没能从教授嘴里问出更多的话来。他把那段文字打了出来，亲自跑遍了各家通讯社。回来时，他发现教授正在楼上忙着把一大批他多半再也穿不着的衣裳，往三四只大衣箱里装。
 
 ===Original===
@@ -129,7 +129,7 @@ He consumed his glass of gin at a gulp, and stood with his elbows on the counter
 “Aye, that’s it, sir. You can see the ruins of it still, they tell me. I haven’t been out that way since it happened. Used to lock himself up in this place of his, and fiddle about with all sorts of inflammable stuff. Bound to go up it was, and sure enough it did. Just after closing time one evening, Old George what lives way out towards Studland, comes knocking at my door and says the heath’s on fire. ‘Heath on fire!’ I say, ‘Why, it’s been raining for a week. What are you talking about?’ ‘ ’Tis that for sure!’ says old George. ‘You can see the flames up along my way.’ ‘Flames!’ I says, ‘It’s the stuff they gives you at the Red Bull over yonder that makes you see flames, and I don’t wonder at it!’ Well, he keeps on, and at last I goes half a mile or so up the road with him. Sure enough, there was a great pillar of flame coming up from the middle of the heath.
 ===Chinese===
 「我敢说猜不着。」教授干巴巴地说。「我从来就不善于猜。他是什么人？」
-「假释犯！」店主凑在柜台上，压低声音说。「您信不信，那个人刚刚因为在达特穆尔谋害了一位公爵蹲了十四年苦役，竟跟没事人似的走进了我的酒吧。哦，那位莫兰德森先生，可是个深藏不露的角色！除了警司，没有一个活人晓得半个字！」
+「假释犯！」店主凑在柜台上，压低声音说。「您信不信，那个人刚刚因为谋害了一位公爵在达特穆尔蹲了十四年苦役，竟跟没事人似的走进了我的酒吧。哦，那位莫兰德森先生，可是个深藏不露的角色！除了警司，没有一个活人晓得半个字！」
 「烧死了，是吗！」教授说。「哎呀，多可怕的结局。那是怎么发生的？」
 「谁也说不真确。」店主答道。「他一个人住在荒原上，在那边朝戈索恩（Goathorn）的方向。给自己盖了座水泥房子，警司说他管那地方叫个什么词儿，我记不清了。有个词儿，跟『茅房』差不离？」
 「也许是『实验室』？」教授提示道。
@@ -148,7 +148,7 @@ He consumed his glass of gin at a gulp, and stood with his elbows on the counter
 「那就无事可做了？」教授评道。
 「半点也没有。」店主斩钉截铁地答道。「您知道，我们当时不知道莫兰德森在里头。我们还当会发现他在外头提着桶往火上泼水呢。反正我们去了，走近时便闻见了那股恶臭。老天！我一时半会儿忘不了。就像口蹄疫闹起来的时候，那些土坑里烧牲口尸首的味儿。
 「警司迎上我们，借着火光瞧见他，我几乎是叫出声来。他黑得像个扫烟囱的，脸上的毛发全燎光了。他告诉我们，他进过那村舍——那房子烧得像座干草垛——可他哪儿也找不着莫兰德森。『我料想他在里头，』他指着那茅……实验……那个叫什么玩意儿的地方说。『周围有一股烧焦的人肉的可怕气味。』
-「他这话不假，那味儿直叫我恶心。可毫无办法。那地方方圆五十码之内，您休想靠得上去。我们一直等到快半夜，可就算火苗塌了下去，墙壁还烧得通红，我们还是毫无进展。警司守了一整夜，早晨找到了莫兰德森剩下的东西，也就那么可怜的一丁点儿。
+「他这话不假，那味儿直叫我恶心。可毫无办法。那地方方圆五十码之内，您休想靠得上去。我们一直等到快半夜，可就算火苗塌了下去，墙壁还烧得通红，我们还是毫无进展。警司守了一整夜，早晨找到了莫兰德森剩下的东西，也就那么可怜的一丁点儿。」
 
 ===Original===
 “Dear me, what a terrible thing!” exclaimed the Professor.

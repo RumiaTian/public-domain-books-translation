@@ -28,11 +28,10 @@ Jim thought not. In fact, he was certain that he would not, and Tony relapsed in
 “我看不出你还有什么办法，吉姆，”他说，“除非拉格比那位肯先收一镑充数。这事情糟糕透了。你想，令尊会不会看在比赛输赢只差一线的份上，照旧把钱给你？”
 
 
-吉姆认为不会。事实上他断定不会。托尼复归沉默，努力让另一个主意浮出水面。还没等他成功，查特里斯进来了。”
+吉姆认为不会。事实上他断定不会。托尼复归沉默，努力让另一个主意浮出水面。还没等他成功，查特里斯进来了。
 
 
 “吉姆，”他说，“谨致同情。胜负只差毫厘。不过我手里有比同情更实在的东西。我要坐下了。”
-
 
 ===Original===
 
@@ -158,7 +157,7 @@ At that moment the door swung violently open, with Merevale holding on to the ha
 “冒险不得。”
 
 
-正此时，房门猛地荡开，梅雷维尔抓着把手，随门而入。梅雷维尔极少敲书房的门，他这一怪癖大大有助于摧垮各间住户的神经系统——谁也拿不准什么时候停下功课、看闲书才保险。”
+正此时，房门猛地荡开，梅雷维尔抓着把手，随门而入。梅雷维尔极少敲书房的门，他这一怪癖大大有助于摧垮各间住户的神经系统——谁也拿不准什么时候停下功课、看闲书才保险。
 
 
 “啊，汤姆森，”他说，“我正找你。校长想在他的宿舍那边见你，如果你发力之后还撑得住的话。那场英里，胜负*实在*只差一线。我在学院场地上已许久没见过跑得更精彩的比赛了。你该相当累了吧，嗯？”
@@ -168,7 +167,6 @@ At that moment the door swung violently open, with Merevale holding on to the ha
 
 
 “在，我想是。”
-
 
 ===Original===
 
@@ -192,7 +190,7 @@ Jim took a seat, and he had just time to notice that his namesake, Mr. Thompson
 吉姆戴上帽子去了，梅雷维尔则安顿下来，要在托尼的书房消磨一晚——学期课业已毕、无须再维持晚自习的幌子时，他常这样。
 
 
-校长的管家帕克（Parker）把吉姆领到了驾前。”
+校长的管家帕克（Parker）把吉姆领到了驾前。
 
 
 “坐吧，汤姆森，”校长说。
@@ -202,7 +200,6 @@ Jim took a seat, and he had just time to notice that his namesake, Mr. Thompson
 
 
 “希望比赛没给你留下什么不适，汤姆森？”
-
 
 ===Original===
 
@@ -223,7 +220,7 @@ Jim ran over the sins which shot up in his mind like rockets as he heard these o
 
 ===Chinese===
 
-吉姆颇想说自己的“财声”（effects）毫无损失，但自觉这俏皮话过于精微，眼下这批听众领略不了，便只说没有不适。一阵颇为尴尬的沉默。随后校长咳了一声，说道：
+吉姆颇想说自己的“财物”（effects）毫无损失，但自觉这俏皮话过于精微，眼下这批听众领略不了，便只说没有不适。一阵颇为尴尬的沉默。随后校长咳了一声，说道：
 
 
 “汤姆森。”
@@ -236,7 +233,6 @@ Jim ran over the sins which shot up in his mind like rockets as he heard these o
 
 
 这些不祥字眼像冲天火箭般在吉姆脑中蹿起一桩桩罪过，他逐一检视，便知道必是休息亭的事了。因此，对校长的下一句，他多少有了防备。
-
 
 ===Original===
 
@@ -337,8 +333,7 @@ The Headmaster hesitated for a moment, and Mr. Thompson spoke. “That is so,�
 “我可以听听汤普森先生的证据吗，先生？”他问。
 
 
-“当然，汤姆森。”他朝汤普森先生的方向做了一个介于鞠躬与颔首之间的动作。”
-
+“当然，汤姆森。”他朝汤普森先生的方向做了一个介于鞠躬与颔首之间的动作。
 
 ===Original===
 
@@ -393,7 +388,7 @@ He felt the question was a mistake as he was uttering it. Your really injured in
 
 ===Chinese===
 
-这下吉姆惊醒了。会面之初那份镇定被击得粉碎。可怕的念头掠过脑海。他行窃入户时被瞧见了吗？无论如何，汤普森先生是怎么得知他的钱财困境的？”
+这下吉姆惊醒了。会面之初那份镇定被击得粉碎。可怕的念头掠过脑海。他行窃入户时被瞧见了吗？无论如何，汤普森先生是怎么得知他的钱财困境的？
 
 
 “您是说，这已经证实了，先生？”
@@ -406,7 +401,6 @@ He felt the question was a mistake as he was uttering it. Your really injured in
 
 
 话一出口他便觉得失策。真正蒙冤的无辜者，会请风火水土一切元素作证：自己是个百万富翁。可如今再演这出已经太迟。何况，他也实在想知道，汤普森先生是怎么探到他那柜中骷髅（skeleton in his cupboard）的。
-
 
 ===Original===
 
@@ -473,8 +467,7 @@ The Headmaster interrupted hurriedly. “It is a very unfortunate affair altoget
 “两镑对一个学生借给另一个学生来说，可不是小数目。”
 
 
-“不是借的，先生。是赌债。””
-
+“不是借的，先生。是赌债。”
 
 ===Original===
 
@@ -557,14 +550,13 @@ Mr. Thompson looked equally thoughtful. “The circumstances are certainly very
 
 ===Chinese===
 
-“晚安，先生，”吉姆说，再无一言地走了。紧随一英里的耗力与紧绷之后，这番打击让他恶心头晕。”
+“晚安，先生，”吉姆说，再无一言地走了。紧随一英里的耗力与紧绷之后，这番打击让他恶心头晕。
 
 
 他走后，校长面带忧色转向汤普森先生。“我对世事的把握，没有比这更确凿的，”他若有所思地说，“那孩子讲的是实话。他若有罪，不会是那种表现。这一点我很笃定。”
 
 
 汤普森先生同样深思。“种种情形确实疑云密布，”他应和着校长本人的措辞说，“但愿我能认为他清白，可我不得不承认，我不这么认为。我认为证据已是铁案。”
-
 
 ===Original===
 

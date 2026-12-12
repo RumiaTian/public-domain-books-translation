@@ -801,9 +801,6 @@ He motioned towards one of the great vats, and wine was brought to him, of which
 
 ===Chinese===
 “好，我重新讲起。”
-
----
-
 ===Original===
 Said Mongan:
 
@@ -975,9 +972,6 @@ There are some who say, however, that Fiachna the Black was killed in the year 6
 
 ===Chinese===
 “我们还是照着故事讲。”蒙根说。他又灌下几十大口酒，比先前愈发兴高采烈，随后重新开讲：
-
----
-
 ===Original===
 It happened on a day that Mongan had need of treasure. He had many presents to make, and he had not as much gold and silver and cattle as was proper for a king. He called his nobles together and discussed what was the best thing to be done, and it was arranged that he should visit the provincial kings and ask boons from them.
 
@@ -1460,7 +1454,7 @@ Duv Laca and the King of Leinster went apart then to speak together, and the eye
 “Light the yolk!” he cried.
 
 ===Chinese===
-“点亮蛋黄！”他叫道。
+“把这副轭放轻些！”他叫道。
 
 ===Original===
 “Until one year is up and out you are not to pass the night in any house that I am in.”
@@ -1553,9 +1547,6 @@ Then the attendants brought him wine, and he drank so joyously of that and so de
 
 ===Chinese===
 侍者随即奉上美酒。他喝得那样欢畅、那样深沉，旁观的人都担心他马上要炸开，把他们统统淹了。可他放声大笑，笑得酣畅淋漓，笑得金银铜的器皿应着笑声铮铮和鸣，笑得屋梁咯吱作响。
-
----
-
 ===Original===
 For (said he), Mongan loved Duv Laca of the White Hand better than he loved his life, better than he loved his honour. The kingdoms of the world did not weigh with him beside the string of her shoe. He would not look at a sunset if he could see her. He would not listen to a harp if he could hear her speak, for she was the delight of ages, the gem of time, and the wonder of the world till Doom.
 
@@ -1706,7 +1697,7 @@ When they reached Leinster the feast of Moy Lifé was being held, and they pushe
 A great and joyous concourse of people streamed about them. There were young men and young girls, and when these were not holding each other’s hands it was because their arms were round each other’s necks. There were old, lusty women going by, and when these were not talking together it was because their mouths were mutually filled with apples and meat-pies. There were young warriors with mantles of green and purple and red flying behind them on the breeze, and when these were not looking disdainfully on older soldiers it was because the older soldiers happened at the moment to be looking at them. There were old warriors with yard-long beards flying behind their shoulders llke wisps of hay, and when these were not nursing a broken arm or a cracked skull, it was because they were nursing wounds in their stomachs or their legs. There were troops of young women who giggled as long as their breaths lasted and beamed when it gave out. Bands of boys who whispered mysteriously together and pointed with their fingers in every direction at once, and would suddenly begin to run like a herd of stampeded horses. There were men with carts full of roasted meats. Women with little vats full of mead, and others carrying milk and beer. Folk of both sorts with towers swaying on their heads, and they dripping with honey. Children having baskets piled with red apples, and old women who peddled shellfish and boiled lobsters. There were people who sold twenty kinds of bread, with butter thrown in. Sellers of onions and cheese, and others who supplied spare bits of armour, odd scabbards, spear handles, breastplate-laces. People who cut your hair or told your fortune or gave you a hot bath in a pot. Others who put a shoe on your horse or a piece of embroidery on your mantle; and others, again, who took stains off your sword or dyed your fingernails or sold you a hound.
 
 ===Chinese===
-一股欢天喜地的人潮在他们身边涌流。有青年小伙，有妙龄姑娘——两人不手拉手的时候，必是胳膊互相搂着脖子。有精气神十足的老妇人走过——她们不交谈的时候，必是嘴里彼此塞满了苹果和肉饼。有年轻的武士，绿、紫、红的斗篷在风里朝身后翻飞——他们不睥睨老战士的时候，必是老战士们恰好在看他们。有老的武士，尺来长的大胡子像干草束似的在肩后飘——他们不抚着断臂、不捂着裂开的头骨时，必是在捂肚子上的或腿上的伤。有一队一队的少妇，气力不断便吃吃笑个不停，气力接不上，便改作满脸春风。有一帮一帮的男孩，神神秘秘地交头接耳，手指头同时往四面八方乱指，冷不丁撒腿就跑，像一群体惊的马。有推着车卖烤肉的汉子；有拎着小桶卖蜂蜜酒的妇人，还有提着牛奶和啤酒的；有男有女，头上顶着摇摇晃晃的高塔，那塔淌着蜜，直往下滴；有挎着一篮篮红苹果的孩童；有叫卖贝肉煮龙虾的老妪。有卖二十种面包的，黄油还白送；有卖葱头奶酪的；还有兜售零碎甲胄、单只刀鞘、枪杆、胸甲绳带的。有替你理发、替你算命、支起大锅给你洗热水澡的；有给马钉掌、往斗篷上绣花的；还有替宝剑除锈斑、给你染指甲、卖你一条猎犬的。
+一股欢天喜地的人潮在他们身边涌流。有青年小伙，有妙龄姑娘——两人不手拉手的时候，必是胳膊互相搂着脖子。有精气神十足的老妇人走过——她们不交谈的时候，必是嘴里彼此塞满了苹果和肉饼。有年轻的武士，绿、紫、红的斗篷在风里朝身后翻飞——他们不睥睨老战士的时候，必是老战士们恰好在看他们。有老的武士，尺来长的大胡子像干草束似的在肩后飘——他们不抚着断臂、不捂着裂开的头骨时，必是在捂肚子上的或腿上的伤。有一队一队的少妇，气力不断便吃吃笑个不停，气力接不上，便改作满脸春风。有一帮一帮的男孩，神神秘秘地交头接耳，手指头同时往四面八方乱指，冷不丁撒腿就跑，像一群受惊的马。有推着车卖烤肉的汉子；有拎着小桶卖蜂蜜酒的妇人，还有提着牛奶和啤酒的；有男有女，头上顶着摇摇晃晃的高塔，那塔淌着蜜，直往下滴；有挎着一篮篮红苹果的孩童；有叫卖贝肉煮龙虾的老妪。有卖二十种面包的，黄油还白送；有卖葱头奶酪的；还有兜售零碎甲胄、单只刀鞘、枪杆、胸甲绳带的。有替你理发、替你算命、支起大锅给你洗热水澡的；有给马钉掌、往斗篷上绣花的；还有替宝剑除锈斑、给你染指甲、卖你一条猎犬的。
 
 ===Original===
 It was a great and joyous gathering that was going to the feast.
@@ -2781,7 +2772,7 @@ Every few minutes he gave a great sigh as if he had eaten too much, and when Duv
 At the banquet which was then held he looked at her again, and every time he took a drink he toasted Ivell across the brim of his goblet, and in a little while she began to toast him back across the rim of her cup, for he was drinking ale, but she was drinking mead. Then he sent a messenger to her to say that it was a far better thing to be the wife of the King of Leinster than to be the wife of the son of the King of Connaught, for a king is better than a prince, and Ivell thought that this was as wise a thing as anybody had ever said. And then he sent a message to say that he loved her so much that he would certainly burst of love if it did not stop.
 
 ===Chinese===
-接着的华筵上，他又望她。每饮一口，便隔着酒盏的边沿向伊薇尔致意；不多时，她也隔着杯沿回敬起来——他饮的是麦酒，她饮的是蜜酒。随后他遣人传话给她，说做伦斯特王的妻子，远胜过做康诺特王之子的妻子，因为王比王子强；伊薇尔一听，觉得这话是天下人有史以来讲过的最智慧的话。接着他又传话说，他爱她爱得太厉害，再不住口，必定要为爱炸裂。
+接着的华筵上，他又望她。每饮一口，便隔着酒盏的边沿向伊薇尔致意；不多时，她也隔着杯沿回敬起来——他饮的是麦酒，她饮的是蜜酒。随后他遣人传话给她，说做伦斯特王的妻子，远胜过做康诺特王之子的妻子，因为王比王子强；伊薇尔一听，觉得这话是天下人有史以来讲过的最智慧的话。接着他又传话说，他爱她爱得太厉害，再不停下来，必定要为爱炸裂。
 
 ===Original===
 Mongan heard the whispering, and he told the hag that if she did what he advised she would certainly get either himself or the King of Leinster for a husband.
@@ -2932,7 +2923,7 @@ After that they all got drunk and merry, and soon there was a great snoring and 
 In the morning the servants came to waken the King of Leinster, and when they saw the face of the hag lying on the pillow beside the king, and her nose all covered with whiskers, and her big foot and little foot sticking away out at the end of the bed, they began to laugh, and poke one another in the stomachs and thump one another on the shoulders, so that the noise awakened the king, and he asked what was the matter with them at all. It was then he saw the hag lying beside him, and he gave a great screech and jumped out of the bed.
 
 ===Chinese===
-早晨，仆役们来唤醒伦斯特王。他们看见老妪的脸躺在王身边的枕头上，鼻子上覆满颊须，一只大脚一只小脚直挺挺戳在床尾，便哄然大笑，你捅我的肚子，我捶你的肩膀，闹得醒了王，他还问他们到底犯了什么病。这一问，他才看见老妪躺在身边，登时一声惨叫，蹦下了床。
+早晨，仆役们来唤醒伦斯特王。他们看见老妪的脸躺在王身边的枕头上，鼻子上覆满颊须，一只大脚一只小脚直挺挺戳在床尾，便哄然大笑，你捅我的肚子，我捶你的肩膀，闹醒了王，他还问他们到底犯了什么病。这一问，他才看见老妪躺在身边，登时一声惨叫，蹦下了床。
 
 ===Original===
 “Aren’t you the Hag of the Mill?” said he.
@@ -2951,9 +2942,6 @@ In the morning the servants came to waken the King of Leinster, and when they sa
 
 ===Chinese===
 “真希望我从没看见过你。”布兰杜夫说。
-
----
-
 ===Original===
 That was the end of the story, and when he had told it Mongan began to laugh uproariously and called for more wine. He drank this deeply, as though he was full of thirst and despair and a wild jollity, but when the Flame Lady began to weep he took her in his arms and caressed her, and said that she was the love of his heart and the one treasure of the world.
 
@@ -2971,9 +2959,6 @@ They came to Mongan’s palace at Moy Linney, and it was not until they reached 
 
 ===Chinese===
 他们回到蒙根在莫伊·林尼（Moy Linney）的王宫，直到进了宫门才发现，他们这一去竟是整整一年——原以为只离开了一夜。此后他们安宁恩爱地过活，故事至此完结。只是布罗蒂亚娜始终不知道，蒙根就是芬恩（Fionn）。
-
----
-
 ===Original===
 The abbot leaned forward.
 

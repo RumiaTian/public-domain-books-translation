@@ -122,8 +122,9 @@ The three bruised but otherwise healthy cadets climbed slowly down to the contro
 “Spaceman, this is the biggest hunk of luck we’ve had in the last two hours,” said Roger, taking one of the containers.
 
 ===Chinese===
+
 “那咱们出去瞧瞧，”汤姆说。
-三个学员除了青一块紫一块，别处倒都好端端的。他们慢慢爬下控制甲板，直奔厨房。汤姆在那里找到了六塑料罐火星水。
+三个学员除了青一块紫一块，别处倒都好端端的。他们慢慢爬下控制甲板，直奔厨房。汤姆在那里找到了六塑料罐火星汽水。
 “太空人作证，这是咱们两个钟头以来顶大的运气，”罗杰说着，抓起一罐。
 
 ===Original===
@@ -152,8 +153,9 @@ Roger shrugged his shoulders.
 “After we eat,” suggested Roger, “I think we ought to take a look around outside and try to set up an identification signal.”
 
 ===Chinese===
+
 罗杰耸了耸肩。
-“话虽如此，”阿斯特罗咧嘴笑道，“我可不能饿着肚子干等斯特朗！”他撕开一塑料包烤牛肉三明治，大嚼起来。汤姆量出三小杯火星水。
+“话虽如此，”阿斯特罗咧嘴笑道，“我可不能饿着肚子干等斯特朗！”他撕开一塑料包烤牛肉三明治，大嚼起来。汤姆量出三小杯火星汽水。
 “吃完以后，”罗杰提议，“我觉得该到外头四下看看，设法架起一个识别信号。”
 
 ===Original===
@@ -282,6 +284,7 @@ The three cadets stood transfixed as they gazed through the crystal port at the 
 “There’s a huge hole in the upper part of the ship’s hull. That sand will come in here by the ton and there’s nothing to stop it,” Tom answered Roger, but kept his eyes on the churning black cloud. Already, the first gusts of wind were lashing at the stricken *Lady Venus*.
 
 ===Chinese===
-“咱们最好下到动力甲板去，”汤姆说，“顺手多带几瓶氧气，以防万一。阿斯特罗，把剩下的火星水都带上；罗杰，你抓几罐吃食。咱们没准得困守很长时间。”
+
+“咱们最好下到动力甲板去，”汤姆说，“顺手多带几瓶氧气，以防万一。阿斯特罗，把剩下的火星汽水都带上；罗杰，你抓几罐吃食。咱们没准得困守很长时间。”
 “干吗要下到动力甲板去？”罗杰问。
 “船体上部破了个大洞。沙子会成吨成吨地灌进来，什么也拦不住，”汤姆答着罗杰，双眼却始终盯着那团翻腾的黑云。头几阵狂风，已经在抽打这条罹难的「金星夫人号」了。

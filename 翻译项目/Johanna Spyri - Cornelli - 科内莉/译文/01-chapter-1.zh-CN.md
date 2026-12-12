@@ -261,7 +261,7 @@ After a few days came the following answer:
 
 **弗雷德里克·赫尔穆特（Frederick Hellmut）**。
 
-当天晚上，厂长（Director）赫尔穆特正同女儿坐在客厅里，说起他的指望：他的一位表妹基蒂·多尔纳（Kitty Dorner）小姐，能在他去维也纳期间来伊勒溪住下。他还嘱咐科内莉，要她为这个前景感到高兴。
+当天晚上，赫尔穆特厂长（Director Hellmut）正同女儿坐在客厅里，说起他的指望：他的一位表妹基蒂·多尔纳（Kitty Dorner）小姐，能在他去维也纳期间来伊勒溪住下。他还嘱咐科内莉，要她为这个前景感到高兴。
 
 几天之后，来了如下回信：
 
@@ -299,7 +299,7 @@ With best regards,
 
 **基蒂·多尔纳**。
 
-“你表妹真的要来了，科内莉，我敢说你这下一定很高兴。”她父亲说。这封信他是吃晚饭时读的。“还有一位女士也要来。她们一到，一种崭新的快活日子就要为你开始了。”
+“你表姐真的要来了，科内莉，我敢说你这下一定很高兴。”她父亲说。这封信他是吃晚饭时读的。“还有一位女士也要来。她们一到，一种崭新的快活日子就要为你开始了。”
 
 ===Original===
 Cornelli, who had never before heard anything about this relation of her father’s, felt no joy at this news. She did not see anything pleasing in the prospect. On the contrary, it only meant a change in the household, which she did not in the least desire. She wanted everything to remain as it was. She had no other wish.
@@ -335,6 +335,8 @@ Cornelli, arriving at Martha’s house, shot up the stairs and into the little r
 
 于是孩子一阵风似的跑了；埃丝特从米娜小姐身边走过，默默地耸了耸肩。科内莉想要什么事的时候，收场总是这样。米娜小姐要是觉得某件事不该做，埃丝特准会恰巧赶来，说天底下再没有比这事更容易办的了。反过来，她要是觉得科内莉不该做某件事，米娜小姐总要上来帮着把事情办成。这里头的缘故再简单不过：她们俩谁都想当孩子跟前最得宠的那一个。
 
+科内莉一到玛莎家，就一口气奔上台阶，冲进小屋。她激动万分地嚷道：“你想呀，玛莎，有两个生人要上我们家来。是城里来的两位女士。爸爸说我该高兴；可我一点儿也不高兴，因为我压根儿不认识她们。玛莎，要是突然来了两个新人住到你家来，你会高兴吗？”
+
 ===Original===
 The child had to take a deep breath. She had been running fast and had spoken terribly quickly.
 
@@ -345,13 +347,13 @@ The child had to take a deep breath. She had been running fast and had spoken te
 “Writing is not easy for me,” answered Martha, “and you could do it so much better than I can. It is a long time since I have written anything.”
 
 ===Chinese===
-科内莉一到玛莎家，就一口气奔上台阶，冲进小屋。她激动万分地嚷道：“你想呀，玛莎，有两个生人要上我们家来。是城里来的两位女士。爸爸说我该高兴；可我一点儿也不高兴，因为我压根儿不认识她们。玛莎，要是突然来了两个新人住到你家来，你会高兴吗？”
-
 孩子不得不深深吸一口气。她跑得太快，话也说得急得不得了。
 
 “先坐到我身边来，科内莉，喘口气儿。”玛莎平静地说。“来的准是你父亲心爱的人，不然他不会叫你高兴。等你跟她们熟了，你准会觉得快活的。”
 
 “嗯，也许吧。可是你在写什么呀，玛莎？我从来没见过你写字。”孩子说，一下子来了兴致，心思猛地转了向。
+
+“写字对我来说可不容易。”玛莎回答，“你能写得比我好得多呢。我已经好久好久没写过什么了。”
 
 ===Original===
 “Just give it to me, Martha, and I’ll write for you if you will only tell me what.” Cornelli readily took hold of the pen and dipped it into the bottom of the inkstand.
@@ -363,13 +365,13 @@ The child had to take a deep breath. She had been running fast and had spoken te
 “Oh, I’ll write it so plainly that somebody is sure to come right away,” Cornelli replied, full of zeal. “But first of all, let us look at the little room! I am awfully anxious to see it.”
 
 ===Chinese===
-“写字对我来说可不容易。”玛莎回答，“你能写得比我好得多呢。我已经好久好久没写过什么了。”
-
 “交给我吧，玛莎，只要你告诉我要写什么，我就替你写。”科内莉痛快地拿起笔，往墨水瓶底蘸了蘸。
 
 “我说给你听，你照自己的意思写就成；我敢说你准写得比我强。”玛莎说，如释重负。她手里捏着笔坐了半天，怎么也找不出个开头。
 
 “你瞧，科内莉，”她开了腔，“近来我的活儿干得顺当，攒下的钱够买一张床了。这事我想了好久，因为桌子我早有了，还有两把椅子，外加一口旧衣柜。如今我把这些东西全摆进楼上那间小屋去了，这样夏天我就能收留个把客人。有时候城里会有身子娇弱的女士或者孩子到乡下来，我能把他们照料得好好的。我反正总在家，往常的活计也一点儿不耽误。你瞧，科内莉，我想把这事儿登到报上去，可我不知道该怎么写、怎么起头。”
+
+“哦，我准能写得清清楚楚，叫人一看就来。”科内莉劲头十足地回答。“不过先得去看看那间小屋！我急着要看呢。”
 
 ===Original===
 Martha was quite willing, so she led the way up a narrow stairway into the little chamber.
@@ -381,13 +383,13 @@ Martha was quite willing, so she led the way up a narrow stairway into the littl
 “Oh no, no, it was not much, but just enough for the bed and a little piece of material. I got the stuff very cheap, because it was a remnant. So you really do not think it is bad, child? Do you think that somebody would like to live here?” Martha was examining every object she had so carefully worked over.
 
 ===Chinese===
-“哦，我准能写得清清楚楚，叫人一看就来。”科内莉劲头十足地回答。“不过先得去看看那间小屋！我急着要看呢。”
-
 玛莎满口应承，便在前头领路，上一道窄窄的楼梯，进了那间小屋。
 
 “哎呀，多好哇，多漂亮！”科内莉赞叹着，满心欢喜地从一个角落跑到另一个角落。玛莎确实把屋子收拾得雅致极了，看上去赏心悦目。她在窗户四围挂上了缀着小蓝花的白色薄布帘子，同样的布还包了一口旧木箱，改成一具雅致的洗脸架。床和两把旧椅子也罩着同样的布；整间屋子喜气洋洋，招人喜欢。
 
 “哎呀，多好看！”科内莉赞叹了一遍又一遍。“你是怎么弄成的呀，玛莎？又哪来这么多钱？”
+
+“哦不，不，钱花得不多，刚够买床和一小块布。那布我买得特别便宜，因为是块零头布。孩子，这么说你真觉得它不赖？你看真会有人乐意住到这儿来吗？”玛莎把她精心拾掇过的每一件东西都端详了一遍。
 
 ===Original===
 “Yes, of course, Martha, you can believe me,” Cornelli replied reassuringly. “I should just love to come right away, if I did not live here already. But now I shall write, for I know exactly what I shall say.” Cornelli, running downstairs, dipped her pen into the ink and began to write.
@@ -399,13 +401,13 @@ Martha was quite willing, so she led the way up a narrow stairway into the littl
 Martha was thoroughly pleased. “You have said everything so clearly that one can easily understand it,” she remarked. “I could not have said it myself, you see, for it would have seemed like boasting. Now if I only knew where to send it for the paper. I do not know quite what address to write on it.”
 
 ===Chinese===
-“哦不，不，钱花得不多，刚够买床和一小块布。那布我买得特别便宜，因为是块零头布。孩子，这么说你真觉得它不赖？你看真会有人乐意住到这儿来吗？”玛莎把她精心拾掇过的每一件东西都端详了一遍。
-
 “当然啦，玛莎，你只管相信我。”科内莉宽慰她道。“要不是我已经住在这儿，我恨不得马上就搬过来呢。现在我可要写了，我知道该说什么。”科内莉跑下楼，把笔蘸了蘸墨水，动手写起来。
 
 “可别忘了说这儿是乡下，还得说出这地方的名字，人家才找得到我。”玛莎说，生怕自己给科内莉出了个大难题。
 
 “对，这个我也得写上。”科内莉说。写完结尾，她大声念道：“如有人想租一间好屋子，可到玛莎·沃尔夫（Martha Wolf）处。她会悉心照料身子娇弱的女士或孩子，包他们住得舒舒服服。屋里样样整洁，件件东西上都罩着漂亮的新蓝白花布。地点在乡下，伊勒溪，就在伊勒溪水边，离大铸铁厂很近。”
+
+玛莎十分满意。“你把一切都说得清清楚楚，人家一看就明白，”她说道。“你看，我自己可说不出这样的话来，不然听着就像在自夸了。现在我只要知道往哪儿寄给报馆就好了。我不太清楚上面该写个什么地址。”
 
 ===Original===
 “Oh, I know quite well what to do,” Cornelli reassured her friend, “I shall take it quickly to the post office. Sometimes when I have taken letters there, I have heard people say to the innkeeper: ‘This must be put in the paper.’ Then he took it and said: ‘I’ll look after it.’ Now I shall do the same. Just give it to me, Martha.”

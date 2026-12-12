@@ -87,8 +87,9 @@ He looked at the Colonel for support, but Colonel Westhanger found it convenient
 “Come, come, be sensible, Kate,” said the Colonel, patting her on the shoulder. “You have been a very good girl and we owe you almost everything we have. I am sure everyone agrees that you have been the brains of our﻿—er﻿—association. The only time when any of us have been caught is when we have gone out on a side line of our own. Now leave well alone.”
 
 ===Chinese===
+
 “我就是这个意思。”她又说了一遍，“衡量成败，不能看挣了多少钱。”
-“俺就是这么看的，”弗朗西斯·斯托克马尔瓮声瓮气地说，“多多少钱，就多多成功，不斯吗？”
+“我就是介么看的，”弗朗西斯·斯托克马尔瓮声瓮气地说，“多多少钱，就多多成功，不斯吗？”
 “坦白告诉你，”格雷戈里先生说，“我是为钱干这一行的，你叔叔也是。我们冒过许多险，有人栽过跟头，也有人，”他意味深长地说，“运气好。运气不坏的话，我还有三十年好活，所以我打算——”
 “安顿下来。”凯特讥诮地替他接上。
 “我打算金盆洗手。”

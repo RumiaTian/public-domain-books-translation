@@ -106,8 +106,6 @@ Thalia Drummond was nothing if not dutiful.
 
 塔莉娅·德拉蒙德其人，别的且不论，恪尽职守总归是头一条。
 
----
-
 ===Original===
 The house stood upon a little wharf, and was a picture of desolation and neglect. The stone foundation of the wharf was in decay, the parapet broken, the yard a wilderness of weed; rank grasses and nettles formed almost an impenetrable barrier to their progress after they had opened the gate which led from the mean east-end street in which the wharfage was cited.
 

@@ -42,7 +42,7 @@ Ask the right specialists and they would tell you why it was happening. One answ
 
 这谁不知道！问对了专家，他们会告诉你它长了多少、长得多快。一年一英亩，一月一条街，一周一个街区——专家们会冲你目光闪烁，深信这英亩、这街、这街区尽在掌控之中，毕竟他们能量得出它来。
 
-「一种纯粹的心理现象，罗斯先生。是钟摆朝更高市政紧凑度的一次摆动，一种向心聚拢，一种对相互依存之事实的成熟认知，从根本上说，是向前迈出的一步……」
+问对了专家，他们还会告诉你这究竟是为何发生的。一位专家给出一个答案，铁板钉钉保证彼此绝无雷同。「一种纯粹的心理现象，罗斯先生。是钟摆朝更高市政紧凑度的一次摆动，一种向心聚拢，一种对相互依存之事实的成熟认知，从根本上说，是向前迈出的一步……」
 
 「一种纯粹的生物现象，罗斯先生。出生率之所以下降，是由于我们的行星食谱在加工过程中流失了微量元素，造成生化缺乏。所幸局势已被及时认清，我提交给议会（the Chamber）的法案将提供……」
 
@@ -69,8 +69,6 @@ For Ross it might be his last day’s work at the Yards.
 交易钟当当敲响。一天的工作开始了。
 
 对罗斯来说，这可能是他在交易场的最后一个工作日。
-
----
 
 ===Original===
 He walked slowly from the ramp to the offices of the Oldham Trading Corporation. “Morning, Ross boy,” his breezy young boss greeted him. Charles Oldham IV’s father had always taken a paternal attitude toward his help, and Charles Oldham IV was not going to change anything that Daddy had done. He shook Ross’s hand at the door of the suite and apologized because they hadn’t been able to find a new secretary for him yet. They’d been looking for two weeks, but the three applicants they had been able to dredge up had all been hopeless. “It’s the damn Chamber,” said Charles Oldham IV, winsomely gesturing with his hands to show how helpless men of affairs were against the blundering interference of Government. “Damn labor shortage is nothing but a damn artificial scarcity crisis. Daddy saw it; he knew it was coming.”
@@ -416,7 +414,7 @@ The ready line was jammed when they got there. Ships from one or another of the 
 Protocols were uncertain. Traders argued about the first crack at the strangers and their goods. A dealer named Aalborg said the only fair system would be to give every trade there an equal opportunity to do business﻿—in alphabetical order. Everybody agreed that under no circumstances should the man from Leverett and Sons be allowed to trade﻿—everybody, except the man from Leverett and Sons. He pointed out that his firm was the logical choice because it had more and fresher experience in handling interstellar goods than any other﻿ ﻿…
 
 ===Chinese===
-信是他公司发来的。**雷达报告：发现自动驾驶之高速飞船。初测轨道显示源自星际。预计抵达交易场时间1500。未收到任何无线电讯息。不必我说你也当立即着手，全力办理。奥尔德姆。**
+信是他公司发来的。**雷达报告：发现自动驾驶之高速飞船。初测轨道显示源自星际。预计抵达交易场时间 1500。未收到任何无线电讯息。不必我说你也当立即着手，全力办理。奥尔德姆。**
 
 罗斯看向马尔科尼，对方的神色已经乱了。「我赌我知道你那封信说什么，」他开口道，嗓音里带着一丝不安的颤抖。
 
@@ -782,8 +780,6 @@ Staring straight ahead at the ship’s port Marconi echoed: “Yes. ‘The box.�
 
 马尔科尼直勾勾望着船的舷窗，重复道：「是啊。『箱子』。要是有别的办法——可是没有。」
 
----
-
 ===Original===
 His breezy young boss, Charles Oldham IV, was not pleased with what Ross had to report.
 
@@ -868,7 +864,7 @@ Decay.
 ===Chinese===
 他还认得谁？德拉菲尔德船长面色阴沉地坐在围栏里；温·弗雷利（Win Fraley），港上最抢手的拍卖师，正对着一张单子念念有词，嘴唇不住翕动。每家贸易公司都到了；小公司的头头们亲自到场，不敢把竞买的活儿假手于人。港务人员也来了不少，纯粹是为了十五年来头一艘长航船的那股兴奋劲，尽管早已过了营业时间。
 
-货照例装在密封箱里靠后墙码着。罗斯只能看出有几箱打着眼孔，因而想必装着活物。船上来的只有一个老小子；其余的想必都回船上去了。他没法照奥尔德姆的吩咐，从他们嘴里探出货物的底细了。唉，让奥尔德姆见鬼去；连这场拍卖也一起见鬼去，罗斯心想。他的阴郁并没有散去。
+货照例装在密封箱里靠后墙码着。罗斯只能看出有几箱打着眼孔，因而想必装着活物。星舰上下来的只有一个老小子；其余的想必都回船上去了。他没法照奥尔德姆的吩咐，从他们嘴里探出货物的底细了。唉，让奥尔德姆见鬼去；连这场拍卖也一起见鬼去，罗斯心想。他的阴郁并没有散去。
 
 拍卖有点虎头蛇尾。所有的骚动和忙乱，集中在丝绒围栏周围一小圈弧形里，与大厅后排那一排排积灰的空座形成刺眼的对照。换作两百年前，罗斯大概会更享受这场拍卖。可现在它只让他想起他已为一日一夜耿耿于怀的那件事：这颗行星正在慢慢空掉，那……
 
@@ -886,7 +882,7 @@ The auctioneer took a long, slow swallow of water, his eyes gleaming above the g
 
 德拉菲尔德船长看了看表，站起身。他敲了敲桌子。「根据贸易委员会（Trade Commission）规则及相关适用法规，」他拖着单调的腔调说，「现将若干货物付诸公开拍卖。收货人哈兰德贸易公司同意并承诺，出让『97-W号』托运货物中经海关当局估定约占该批货物总值百分之二十五的货物。本次拍卖之全部所得，将记作收货人就上述货物缴纳之消费税，该等所得即构成『97-W号』托运货物消费税之全额缴付。书记员予以记录；在场任何人如有异议，请即提出，谢谢。」他瞥了一眼手里的纸条。「我受托通知各位：哈兰德贸易公司已向书记员登记了对每件拍品五千盾的保护性出价。」大厅里起了一阵窸窣。五千盾是笔大钱。「你们的拍卖师，温·弗雷利。」德拉菲尔德船长说完，在第一排座位上坐下。
 
-拍卖师长长地、缓缓地灌了一口水，目光从杯口上方扫视观众，炯炯发亮。他戏剧性地把杯子抛给助手，啪地合掌，咧嘴一笑。「好啦，」他中气十足、和和气气地嚷道，「不用我说各位先生也明白，今晚有人要发财。谁知道呢——也许就是您？可舍不得花钱就赚不着钱，闲话少叙，这就开场。我这儿有，」他干脆利落地报出，「一号拍品。您不知道、我也不知道一号拍品里究竟是什么，可有一点我可以告诉您：人家要是不觉得它值点钱，绝不会把它送过两百三十一光年。咱们开门就得来个猛的，诸位，我的意思是拿一个大价钱开出个好彩头。毕竟，您在这儿花得越多，回头缴的税就越少。」他笑了。「预备好了吗？货单来了。一号拍品——」他的助手拍了拍排在最左头的一个纸箱。「——净重两百一十五克；十五立方厘米；内附微缩胶卷一卷。这倒让我想起，」他怀旧地说，『「天狼星四号」』那批货里有件差不多大小的东西。后来发现是玛丽简（Maryjane）种子，莱弗雷特先生靠玛丽简发了多大的财，想必不用我对在座各位多说；我打赌，打那以后我们每个人都一直抽着它呢。您说呢，莱弗雷特先生？您上一回干得不错——想不想出一万，给一号拍品来个开门红的大价？九千？有没有人出——？」
+拍卖师长长地、缓缓地灌了一口水，目光从杯口上方扫视观众，炯炯发亮。他戏剧性地把杯子抛给助手，啪地合掌，咧嘴一笑。「好啦，」他中气十足、和和气气地嚷道，「不用我说各位先生也明白，今晚有人要发财。谁知道呢——也许就是您？可舍不得花钱就赚不着钱，闲话少叙，这就开场。我这儿有，」他干脆利落地报出，「一号拍品。您不知道、我也不知道一号拍品里究竟是什么，可有一点我可以告诉您：人家要是不觉得它值点钱，绝不会把它送过两百三十一光年。咱们开门就得来个猛的，诸位，我的意思是拿一个大价钱开出个好彩头。毕竟，您在这儿花得越多，回头缴的税就越少。」他笑了。「预备好了吗？货单来了。一号拍品——」他的助手拍了拍排在最左头的一个纸箱。「——净重两百一十五克；十五立方厘米；内附微缩胶卷一卷。这倒让我想起，」他怀旧地说，「『天狼星四号』那批货里有件差不多大小的东西。后来发现是玛丽简（Maryjane）种子，莱弗雷特先生靠玛丽简发了多大的财，想必不用我对在座各位多说；我打赌，打那以后我们每个人都一直抽着它呢。您说呢，莱弗雷特先生？您上一回干得不错——想不想出一万，给一号拍品来个开门红的大价？九千？有没有人出——？」
 
 ===Original===
 One of the smaller traders, not working through a professional bidder, not even decently delegating the work to a junior, bid seventy-five hundred shields. Like the spokesmen for the other big traders, Ross sat on his hands during the early stages. Let the small fry give themselves a thrill and drop out. The big firms knew to a fraction of a shield how much the small ones could afford to bid on a blind purchase, and the easiest way to handle them was to let them spend their budgets in a hurry. Of course the small traders knew all this, and their strategy, when they could manage it, was to hold back as long as possible. It was a matter of sensing emotion rather than counting costs; of recognizing the fraction of a second in which a little fellow made up his mind to acquire an item and bidding him up﻿—of knowing when he’d gone his limit and letting him have it at a ruinous price. It was an art, and Ross, despising it, knew that he did it very, very well.
@@ -944,7 +940,7 @@ Delafield shrugged, suprisingly gentle. “You feel it too, Ross? I’m glad to 
 “Ready to face that if you become a purser? I can tell you that if you don’t like it here you won’t be happy on Sunward and you won’t like the moons. And you most especially and particularly won’t like being a purser. It’s the same job you’re doing now, but it pays less, offers you a six-by-eight cubicle to work and live in, and gives you nothing resembling a future to aim at. Now if you’ll excuse me I’d better get back inside. I’ve enjoyed our talk.”
 
 ===Chinese===
-「可不，罗斯。」他弹了弹那些绶带。「这里头的每一枚，都意味着我和我的人把某些人从困境里拖了出来，而他们之所以陷进去，是因为某人该死的蠢笨、反应迟钝或者记性出了差错。不；这话我收回。「忒提斯」号（the *Thetis*）是被撞破的，那是机械故障，其余的全是人为失误。这类事多得让我受不了了；我还想安享晚年呢。」
+「可不，罗斯。」他弹了弹那些绶带。「这里头的每一枚，都意味着我和我的人把某些人从困境里拖了出来，而他们之所以陷进去，是因为某人该死的蠢笨、反应迟钝或者记性出了差错。不；这话我收回。『忒提斯』号（the *Thetis*）是被撞破的，那是机械故障，其余的全是人为失误。这类事多得让我受不了了；我还想安享晚年呢。」
 
 「你要是当上事务长，准备好面对这些了吗？我可以告诉你：你在这儿不痛快，到了向阳星也不会快乐，到卫星上去你也不会喜欢。而你尤其、特别不会喜欢的，就是当事务长。那是你现在干的同一份工作，可它薪水更低，给你一个六英尺乘八英尺、又办公又睡觉的小格子间，还不给你任何称得上未来的东西好奔。失陪了，我最好回里面去。咱们这番交谈很愉快。」
 
@@ -1368,7 +1364,7 @@ Haarland’s view was anthropomorphic; the danger was not to the immense and unc
 ===Chinese===
 「为什么慢？」罗斯质问，「大船为什么不用超光速驱动？」
 
-哈兰德做了个苦脸。「这个问题反正迟早要答给你，」他说，「容我晚点再答吧。总之，这条船就是这么回事：一条真正的长航船的超光速侦察艇。长航船的下场，记录没有写；我猜拓殖者们把它拆了，当作建造家园的启动材料。侦察艇却幸免了。远征队长让它进了这外面的一条轨道，就此搁置。它零零星星被用过几次——我曾祖父还是个小娃娃的时候，我曾祖父的父亲一路跑到了 40 Eridani——但大体上一直搁置着。也只能这样，罗斯。一来，它对驾驶它的人危险。二来，它对——银河系危险。」
+哈兰德做了个苦脸。「这个问题反正迟早要答给你，」他说，「容我晚点再答吧。总之，这条船就是这么回事：一条真正的长航船的超光速侦察艇。长航船的下场，记录没有写；我猜拓殖者们把它拆了，当作建造家园的启动材料。侦察艇却幸免了。远征队长让它进了这外面的一条轨道，就此搁置。它零零星星被用过几次——我曾祖父还是个小娃娃的时候，我曾祖父的父亲一路跑到了波江座 40（40 Eridani）——但大体上一直搁置着。也只能这样，罗斯。一来，它对驾驶它的人危险。二来，它对——银河系危险。」
 
 哈兰德的观点是拟人化的；危险并不在于那浩瀚而无动于衷的银河系，而在于那自称为人类的一小片稀疏溃烂的生命。
 
@@ -1645,8 +1641,6 @@ Ross therefore had not the slightest comprehension of Haarland’s anxiety. He t
 因此，罗斯对哈兰德的焦虑没有丝毫体会。他照实说了。
 
 「但愿你是对的，」老人只说了这一句，「但愿你不会学到更糟的。」
-
----
 
 ===Original===
 The rest was work.
@@ -1942,7 +1936,7 @@ Abjectly: “Yes, sir. I’m sorry, sir.”
 He swept out with his retinue. Ross noted that some of the younger girls were crying and that the older men and women were glaring at him murderously.
 
 ===Chinese===
-「规矩！问到你在开口。」
+「规矩！问到你再开口。」
 
 卑顺地：「是，长官。对不起，长官。」
 
@@ -2118,7 +2112,7 @@ Helena’s weeping dried up instantly; she gave Ross one furious glance, and low
 ===Chinese===
 多贝尔曼大步流星地冲过来，罗斯看见了他的机会。「你这可太不负责任了，海伦娜。」他冷冷地说，背对着多贝尔曼，却完全意识到他在场。「要是初级二十三单元个个都像你这么不负责任，就会连累多贝尔曼先生。你不知道你有多走运，多贝尔曼先生对你这么好。」
 
-海伦娜的眼泪立刻干了；她狠狠瞪了罗斯一眼，在多贝尔曼面前垂下了眼睛。多贝尔曼朝罗斯赞许地点点头，随即踩进海伦娜中间；那是一场令人难忘的长篇训斥，可罗斯只听到一部分。他在看那只饭锅；它的构造简单到家，一圈电阻丝绕在陶瓷芯上。芯子裂了，电阻丝一头脱了出来；要是能把它接回去，裂了的芯子应该不碍什么事——反正丝上包着绝缘层。他抬起头张开嘴想说点什么，随即想起来，只站在那儿，一脸机灵的专注。
+海伦娜的眼泪立刻干了；她狠狠瞪了罗斯一眼，在多贝尔曼面前垂下了眼睛。多贝尔曼朝罗斯赞许地点点头，随即劈头盖脸地训起海伦娜来；那是一场令人难忘的长篇训斥，可罗斯只听到一部分。他在看那只饭锅；它的构造简单到家，一圈电阻丝绕在陶瓷芯上。芯子裂了，电阻丝一头脱了出来；要是能把它接回去，裂了的芯子应该不碍什么事——反正丝上包着绝缘层。他抬起头张开嘴想说点什么，随即想起来，只站在那儿，一脸机灵的专注。
 
 「——看样子你想回染缸去，」工头正说到收尾，「好啊，海伦娜，既然你想要，我们可以让你称心如意。这回还让你一个人去；日子难熬的时候，可没有罗斯帮你了。对吧，罗斯？」
 
@@ -2171,7 +2165,7 @@ Being Of Age meant much, much more than voting, Ross found out. For one thing, i
 
 It meant freedom.
 ===Chinese===
-从出生到青春期，你是婴幼儿；从青春期到杜伯曼（Dobermann）那个岁数，是初级员；此后的十年里你上学念书，学习那些你先前既没有必要、也没有权利知道的东西。
+从出生到青春期，你是婴幼儿；从青春期到多贝尔曼那个岁数，是初级员；此后的十年里你上学念书，学习那些你先前既没有必要、也没有权利知道的东西。
 
 然后你就成年了。
 
@@ -2188,9 +2182,9 @@ But then Dobermann’s raging came to an end forever. It was the night before Ho
 ===Chinese===
 仅仅是个开头，它就意味着可以支配任何数目的初级员或学者。罗斯在染缸工场里度过最后一个惩罚性劳动日的那天，一个乐呵呵的老者征用了全体人手，去他家前草坪栽种灌木——那可是足足十几英亩精心打理的园圃，也是罗斯在这颗丑陋行星上见过的最好看的景致。
 
-等他们回到染缸工场，黄染料和蓝染料早已煮得溢了出来，断裂的纱头缠坏了所有的纱管。杜伯曼大发雷霆——冲着初级员们。
+等他们回到染缸工场，黄染料和蓝染料早已煮得溢了出来，断裂的纱头缠坏了所有的纱管。多贝尔曼大发雷霆——冲着初级员们。
 
-不过，杜伯曼的雷霆之怒就此永远到头了。那是假日前夜，有一场好看的仪式：他收拾好自己的行装，准备把初级二十三单元移交给继任者。人人都洗刷得干干净净；虽然晚饭到熄灯之间，仪表上许有些许放任，每张床铺都整理得平平整整，一丝褶皱也不留。忐忑不安地等了半个钟头之后，杜伯曼——纯属多余地——喊了声「立正」，牧师带着他的老朽随从们走了进来。
+不过，多贝尔曼的雷霆之怒就此永远到头了。那是假日前夜，有一场好看的仪式：他收拾好自己的行装，准备把初级二十三单元移交给继任者。人人都洗刷得干干净净；虽然晚饭到熄灯之间，仪表上许有些许放任，每张床铺都整理得平平整整，一丝褶皱也不留。忐忑不安地等了半个钟头之后，多贝尔曼——纯属多余地——喊了声「立正」，牧师带着他的老朽随从们走了进来。
 
 ===Original===
 The rich mechanical voice boomed out from his breastplate: “Junior Dobermann, today you are a man!”
@@ -2201,9 +2195,9 @@ The retinue took three steps forward, and the minister boomed, “Beauty comes w
 
 And the chorus: “Old heads are wisest!” Ross, standing as straight as any of them, faked the words with his lips and tongue, and wondered how many repetitions had drilled those sentiments into Junior Unit Twenty-Three.
 ===Chinese===
-那醇厚的机械嗓音从他胸甲里轰隆隆地响出来：「初级员杜伯曼，今天你是个男人了！」
+那醇厚的机械嗓音从他胸甲里轰隆隆地响出来：「初级员多贝尔曼，今天你是个男人了！」
 
-杜伯曼垂首而立，沉默而满足。初级二十三单元应声齐诵：「再见，初级员杜伯曼！」
+多贝尔曼垂首而立，沉默而满足。初级二十三单元应声齐诵：「再见，初级员多贝尔曼！」
 
 随从们向前迈了三步，牧师轰然唱道：「美随年岁而来。年岁即是美！」
 
@@ -2218,11 +2212,11 @@ As soon as the elders had gone, the juniors flocked around Dobermann to wish him
 
 Ross promised himself: He can be good or bad, a blessing or a problem. But he won’t be *my* problem. I’m getting out of here tomorrow!
 ===Chinese===
-又有五段颂歌，五段应和，然后牧师和他那四位随行廷臣便站到了杜伯曼身旁。牧师费了力气，喘得厉害，探手到身后，从离得最近的随从手里接过一本书。他喘着气说：「学者杜伯曼，先父之言尽在书中。读之，学之。」
+又有五段颂歌，五段应和，然后牧师和他那四位随行廷臣便站到了多贝尔曼身旁。牧师费了力气，喘得厉害，探手到身后，从离得最近的随从手里接过一本书。他喘着气说：「学者多贝尔曼，先父之言尽在书中。读之，学之。」
 
-合唱队三呼：「先父之言即是法律。」随后牧师碰了碰杜伯曼的手，在庄严的沉默中离去了。
+合唱队三呼：「先父之言即是法律。」随后牧师碰了碰多贝尔曼的手，在庄严的沉默中离去了。
 
-老人们一走，初级员们便围拢到杜伯曼身边向他道贺。道喜声里有兴奋的笑声，也有一丝忐忑：杜伯曼纵有千般不是，好歹是个知根知底的人；而初级二十三单元的成员们，已经开始微微发怵地打量那个矮个子红头发的青年——从第二天起，他就要接替杜伯曼的职位了。
+老人们一走，初级员们便围拢到多贝尔曼身边向他道贺。道喜声里有兴奋的笑声，也有一丝忐忑：多贝尔曼纵有千般不是，好歹是个知根知底的人；而初级二十三单元的成员们，已经开始微微发怵地打量那个矮个子红头发的青年——从第二天起，他就要接替多贝尔曼的职位了。
 
 罗斯对自己许下诺言：他可以是好是坏，是福是祸。但他不会是*我的*祸。我明天就离开这儿！
 
@@ -2313,7 +2307,7 @@ Junior Twenty-Three reached a pitch of near-ecstasy marveling at the low, spacio
 
 Merry oldsters were everywhere in their cars and wheelchairs, gaily waving at the kids. Only one untoward incident marred their prevoting tour of inspection. A thickheaded young man mistakenly called out a cheerful: “Life and wisdom, ma’am!” to a beaming oldster.
 ===Chinese===
-抵达郊区中心的时候，罗斯的脚已经开始疼了。就他记忆所及，此处离太空港和他的星舰不过八九公里，至多十公里。沿公路朝郊区中心方向折返约三公里，再走右手边的岔路，然后就成了。
+抵达郊区中心的时候，罗斯的脚已经开始疼了。就他记忆所及，此处离太空港和他的星舰不过八九公里，至多十公里。沿来路从郊区中心折返约三公里，再走右手边的岔路，然后就成了。
 
 初级二十三单元对中心区那些低矮宽敞的建筑惊叹不已，几近如痴如醉。透过大幅通透的橱窗，他们望见购物中心里成英亩的食品和服装；露天汽车影院堪称建筑奇迹。市政中心差点把他们放倒——那里有「法律之下的平等正义」的雕像（一位仪态庄重的老妇人，下巴几乎碰着鼻子，拄着一根镶满宝石的拐杖），还有「公民美德」（坐在一辆机动轮椅里，配备紧急氧气帐、林德伯格-卡雷尔辅助血泵和一个人工肾脏）。
 
@@ -2545,7 +2539,7 @@ Crash! The rod came down again, and every muscle in Ross’s body convulsed. He 
 
 海伦娜吓得语无伦次，早已说不出话来。罗斯哑着嗓子说：「对不起，先生。我们——我们只是——」
 
-啪！电棍又落下来，罗斯全身的肌肉一阵痉挛。他无助地滚开去，老者紧追不舍。啪！「我们给你们假日，」老者轰隆隆地说，「而——」啪「——你们行事却像畜生。可怕呀！你们难道不知道，假日里游戏的自由——」啪「——是每个初级员最神圣的权利——」啪「——而上天会保佑你们——」啪「——假如你们胆敢滥用它！」
+啪！电棍又落下来，罗斯全身的肌肉一阵痉挛。他无助地滚开去，老者紧追不舍。啪！「我们给你们假日，」老者轰隆隆地说，「而——」啪「——你们行事却像畜生。可怕呀！你们难道不知道，假日里游戏的自由——」啪「——是每个初级员最神圣的权利——」啪「——那就求老天保佑你们吧——」啪「——假如你们胆敢滥用它！」
 
 ===Original===
 The wrenching punishment and the caressing voice stopped together. Ross lay blinking into the terrible silence that followed. He became conscious of Helena’s weeping, and forced his head to turn to look at her.
@@ -2895,7 +2889,7 @@ The young man put down the tray. Something in the way he looked at it prompted R
 
 年轻人放下托盘。他望着那份饭菜的神情促使罗斯向他发出邀请：「跟我一起吃点？我一个人吃不完。」
 
-「谢谢；那我就不客气了。我，呃，送完这趟本来就到了歇班的时候。」他把冒着热气的饮料倒进扣在壶口的杯子里，客气地推给罗斯，自己抱着壶嘴对嘴灌了一大口。「你是星际飞船上的？」他嘴里塞着三明治问。
+「谢谢；那我就不客气了。我，呃，送完这趟本来就到了歇班的时候。」他把冒着热气的饮料倒进扣在壶口的杯子里，客气地推给罗斯，自己抱着壶嘴对嘴灌了一大口。「你是星舰上的？」他嘴里塞着三明治问。
 
 ===Original===
 “Yes. I﻿—the captain, that is﻿—wants to contact an outfit called Cavallo Machine-Tool. You know where they are?”
@@ -3267,7 +3261,7 @@ Miss Cavallo dropped all traces of a smile. Her face was like flint as she stood
 
 卡瓦洛小姐脸上笑容的痕迹一扫而空。她站起来，指着窗户，脸像燧石一样。「年轻人，」她冷冰冰地说，「朝外头看看。那是卡瓦洛机床公司。它看着像我们要完蛋的样子吗？」
 
-「我知道，可是克莱德、塞尔纳斯一号、拉根斯世界——我至少能数出一打行星——都*没了*。您就没想过，下一个也许就是您？」
+「我知道，可是克莱德、瑟努斯一号、拉根斯世界——我至少能数出一打行星——都*没了*。您就没想过，下一个也许就是您？」
 
 ===Original===
 Miss Cavallo kept her voice level, but only with a visible effort.
@@ -3623,7 +3617,7 @@ The planet of the graybeard had gone to seed; nothing new, nothing not hallowed 
 
 His home, Halsey’s Planet, was rapidly, calmly, inevitably depopulating itself.
 ===Chinese===
-这当然说通了。罗斯郁郁地对自己说，这解释了一切——只除了一点：为什么在格姆瑟、克莱德、塞尔纳斯一号、拉根斯世界、天仓五二号、五车二那八颗行星，也许还有一百来颗别的行星上，F.T.L. 秘密显然陷入了同样深重甚至更糟的荒废。
+这当然说通了。罗斯郁郁地对自己说，这解释了一切——只除了一点：为什么在格姆瑟、克莱德、瑟努斯一号、拉根斯世界、鲸鱼座τ二、五车二那八颗行星，也许还有一百来颗别的行星上，F.T.L. 秘密显然陷入了同样深重甚至更糟的荒废。
 
 拉根斯世界整个没了，淹死在一片行星状星云里。
 
@@ -3800,7 +3794,7 @@ The rest of the courtroom scene was kaleidoscopic in Ross’s recollection. The 
 
 And they were hustled out as the judge, even more wrathful than before, turned to pronounce sentence on Helena.
 ===Chinese===
-法庭上的其余部分在罗斯的回忆里像万花筒。他唯一清楚记得的，是法官对他和伯尼宣读的声音：「——终身，只要全能的上帝以她无限的智慧容许你们一息尚存，即予放逐出阿佐尔及其所有盟邦世界，投入『「密涅瓦」轨道』上的囚船。」
+法庭上的其余部分在罗斯的回忆里像万花筒。他唯一清楚记得的，是法官对他和伯尼宣读的声音：「——终身，只要全能的上帝以她无限的智慧容许你们一息尚存，即予放逐出阿佐尔及其所有盟邦世界，投入『密涅瓦轨道』上的囚船。」
 
 他们被推了出去，而法官则转向海伦娜，比先前更加怒不可遏地准备宣判。
 
@@ -3813,7 +3807,7 @@ Ross and Bernie found themselves sharing a communal cell. They had all of five m
 
 It wasn’t so bad as it sounded. Their shiftmates were a couple of dozen ragged-looking wrecks, half-heartedly assembling a sort of meccano-toy wall out of sheets of perforated steel and clip-spring bolts. All the parts seemed well worn; some of the bolts hardly closed. It took Ross the better part of his first detail, whispering when the guards were looking the other way, to find out why. Their half of the prisoners were Construction; the other half was Demolition. What Construction in the morning put up, Demolition in the evening tore down. Neither side was anxious to set any speed records, and the guards without exception were too bored to care.
 ===Chinese===
-警卫厌恶地啐了一口。「现在送来的可真是一批好货色的残废，」她抱怨。「不像从前了。那时候送到这儿来的都是真正的男人。」她虎视眈眈地瞪着罗斯和伯尼，手里松松捏着他们的收押文书。「还都是叛国罪！」她又补一句。「从前干反国家的罪行是要有点胆量的。」她摇了摇头，随即发出一声嫌弃的响动，在收押文书上草草签了姓名缩写。她把文书递还给送他们上来的那位飞行员，飞行员咧嘴一笑，挥挥手走了。「行了，」警卫说，「来什么收什么吧。只能把你们俩派去建造队；苦活你们是扛不住的。管好自己别惹事，就这一条。0500 起床；0510 前吃完早饭；劳役干到 1950；晚饭加娱乐到 2005；然后熄灯。误一次集合，扣一顿饭。误两次，进惩罚分队。没人误得了第三次。」
+警卫厌恶地啐了一口。「现在送来的可真是一批好货色的残废，」她抱怨。「不像从前了。那时候送到这儿来的都是真正的男人。」她虎视眈眈地瞪着罗斯和伯尼，手里松松捏着他们的收押文书。「还都是叛国罪！」她又补一句。「从前干反国家的罪行是要有点胆量的。」她摇了摇头，随即发出一声嫌弃的响动，在收押文书上草草签了姓名缩写。她把文书递还给从阿佐尔把他们送上来的那位飞行员，飞行员咧嘴一笑，挥挥手走了。「行了，」警卫说，「来什么收什么吧。只能把你们俩派去建造队；苦活你们是扛不住的。管好自己别惹事，就这一条。0500 起床；0510 前吃完早饭；劳役干到 1950；晚饭加娱乐到 2005；然后熄灯。误一次集合，扣一顿饭。误两次，进惩罚分队。没人误得了第三次。」
 
 罗斯和伯尼发现两人合住一间集体囚室。他们满打满算有五分钟时间四下张望、认清门路；然后就被拉出去干了头一班劳役。
 
@@ -4049,7 +4043,7 @@ Up the aisle somebody was saying in a low, argumentative tone, “I saw the drum
 
 “We’ll all have to watch our steps. I hope they don’t do anything worse than getting quietly drunk in their quarters. Those foot-kissing orderlies’ll get a workout, but who cares what happens to an orderly?”
 ===Chinese===
-过道那头有人低声争辩着说：「那桶我亲眼看见的。标签自然是『达尔欣乳霜』（Dulsheen Creme），可这儿的警卫从来不在乎自己的鼻子够不够灵、灵得能不能招停一艘货船，我不信她们忽然就改了性。那是酒，我告诉你。五十升。」
+过道那头有人低声争辩着说：「那桶我亲眼看见的。标签自然是『达尔欣乳霜』（Dulsheen Creme），可这儿的警卫从来不在乎自己的鼻子是哑光还是油亮得能给货船打信号，我不信她们忽然就改了性。那是酒，我告诉你。五十升。」
 
 「老天！明天的宿醉。」
 
@@ -4307,15 +4301,15 @@ There was a punishing bump and his eyes flew open. Helena was looking at him apo
 Ross lied, “Of course, but I’m glad you had the practice. Where—uh, where are we?”
 
 ===Chinese===
-“抓稳了，”罗斯狠声说，“这种精细导航我不太在行。”他沿单一矢量小心翼翼地施加推力；星舰猛地一跳一颠。他又用另一矢量修正；远处的太阳以吓人的速度在观察屏里涨大。警报声急促狂响，自动切断装置把所有操纵恢复到中位。
+「抓稳了，」罗斯狠声说，「这种精细导航我不太在行。」他沿单一矢量小心翼翼地施加推力；星舰猛地一跳一颠。他又用另一矢量修正；远处的太阳以吓人的速度在观察屏里涨大。警报声急促狂响，自动切断装置把所有操纵恢复到中位。
 
-罗斯汗流浃背，从地板上爬起来，踉跄着回到仪表板前。海伦娜斟酌着说：“你干得*挺好*，罗斯，不过要是你想让*我*接手一小会儿——”
+罗斯汗流浃背，从地板上爬起来，踉跄着回到仪表板前。海伦娜斟酌着说：「你干得*挺好*，罗斯，不过要是你想让*我*接手一小会儿——」
 
 罗斯咽下自尊，退到一边。他瞪圆眼睛震惊地望了一眼——她居然连计算都不用！——随即抓住吊环，闭上眼睛等死。
 
-结结实实一声撞响，他眼睛猛地睁开。海伦娜满怀歉意地看着他。“换你肯定落得更漂亮，”她撒谎道，“不过反正我们下来了。”
+结结实实一声撞响，他眼睛猛地睁开。海伦娜满怀歉意地看着他。「换你肯定落得更漂亮，」她撒谎道，「不过反正我们下来了。」
 
-罗斯也撒谎：“那当然，不过很高兴你练了练手。我们——呃，我们在哪儿？”
+罗斯也撒谎：「那当然，不过很高兴你练了练手。我们——呃，我们在哪儿？」
 
 ===Original===
 Helena silently showed him the radar plot. Earth, it seemed, had a confusing multiplicity of continents; they were on one in the northern hemisphere, a large one as Earth’s continents went, and smack in the middle of it. It was night on their side of Earth just then; and, by the plot, a largish city was only a dozen or so miles away.
@@ -4339,21 +4333,21 @@ Ross said, “Oh.” He thought for a while and then said, “Well, let’s all 
 ===Chinese===
 海伦娜默默把雷达测绘图递给他看。地球的大陆似乎多得让人犯晕；他们落在北半球的一块大陆上——按地球大陆的标准算是大块的——而且正正落在大陆正中。此刻地球这一面正是夜里；从图上看，一座颇大的城市只在十几英里外。
 
-“好吧，”罗斯疲惫地说，“登陆队出发。海伦娜，你留在这儿，我和伯尼——”
+「好吧，」罗斯疲惫地说，「登陆队出发。海伦娜，你留在这儿，我和伯尼——」
 
-海伦娜干脆地说：“不。”
+海伦娜干脆地说：「不。」
 
-罗斯盯着她看了一会儿，耸耸肩。“行。那伯尼留下，我和——”
+罗斯盯着她看了一会儿，耸耸肩。「行。那伯尼留下，我和——」
 
-“我才不呢！”伯尼说。
+「我才不呢！」伯尼说。
 
-显然到了摊牌的时候。罗斯吼道：“这里到底谁是船长？”
+显然到了摊牌的时候。罗斯吼道：「这里到底谁是船长？」
 
-“你是，”海伦娜应声答道，“只要不用我一个人留在这儿。”
+「你是，」海伦娜应声答道，「只要不用我一个人留在这儿。」
 
-“就是，”伯尼说。
+「就是，」伯尼说。
 
-罗斯说：“哦。”他想了一会儿，然后说：“那好，咱们都去。”他们俩都觉得这主意妙极了。
+罗斯说：「哦。」他想了一会儿，然后说：「那好，咱们都去。」他们俩都觉得这主意妙极了。
 
 ===Original===
 Earth wasn’t a very unusual planet—lots of green sand and purple vegetation. Either the master star chart was wrong or the gravity meter was off; the former, strangely enough, gave Earth’s gravity as 1.000000 and the latter as 0.8952, a whopping ten percent discrepancy. Further, the principal inert gas in Earth’s atmosphere was, according to the master chart’s planetary supplement, nitrogen; and according to the ship’s instruments was indubitably neon. A terrific aurora polaris display constantly flickering in the northern sky bore that out.
@@ -4365,7 +4359,7 @@ He turned to smile at her and found she and Bernie were giggling.
 ===Chinese===
 地球这颗行星并不算多么出奇——满眼绿沙和紫色植被。要么是主星图错了，要么是重力计失灵；奇怪的是，前者给出的地球重力是 1.000000，后者是 0.8952，整整差了百分之十。再者，按主星图的行星附册，地球大气的主要惰性气体是氮；而按船上仪器，无可置疑是氖。北方天空里始终闪烁的壮丽极光证实了这一点。
 
-不过，当他们在陆地上空巡航时，星图与事实的出入并没让罗斯特别担心。星图有误罢了，或许是时过境迁。这里——按弗拉尼通过惠特克转述的说法——是人们知道那个公式的地方，是他的问题将得到解答的地方。这之后，他美滋滋地想，就动身回哈尔西行星，迎来一段说不清道不明的光辉前程，作为人类的救世主受人敬仰，而不是个整天推着货单打转的蹩脚交易场小职员。还有海伦娜，他缠绵地想……
+不过，当他们在陆地上大步前行时，星图与事实的出入并没让罗斯特别担心。星图有误罢了，或许是时过境迁。这里——按弗拉尼通过惠特克转述的说法——是人们知道那个公式的地方，是他的问题将得到解答的地方。这之后，他美滋滋地想，就动身回哈尔西行星，迎来一段说不清道不明的光辉前程，作为人类的救世主受人敬仰，而不是个整天推着货单打转的蹩脚交易场小职员。还有海伦娜，他缠绵地想……
 
 他转身想对她微笑，却发现她和伯尼正咯咯傻笑。
 
@@ -4379,11 +4373,11 @@ He turned to smile at her and found she and Bernie were giggling.
 Helena was looking not at Ross but over his shoulder. Bernie was making strangled noises and pointing.
 
 ===Chinese===
-“听着，你们两个！”罗斯船长吼道。“还没长记性吗？要是咱们傻乎乎地一路闲逛、心不在焉，那还探索个什么劲儿？你们知不知道，这地方可能跟阿佐尔一样危险，甚至更糟？”
+「听着，你们两个！」罗斯船长吼道。「还没长记性吗？要是咱们傻乎乎地一路闲逛、心不在焉，那还探索个什么劲儿？你们知不知道，这地方可能跟阿佐尔一样危险，甚至更糟？」
 
-“罗斯——”海伦娜说。
+「罗斯——」海伦娜说。
 
-“别打岔！咱们这个班子需要点纪律——收紧了。你们两个必须担起各自的责任。保持警惕！放亮眼睛！任何一件不寻常的东西都可能是夺命陷阱。当心——”
+「别打岔！咱们这个班子需要点纪律——收紧了。你们两个必须担起各自的责任。保持警惕！放亮眼睛！任何一件不寻常的东西都可能是夺命陷阱。当心——」
 
 海伦娜看的不是罗斯，而是他肩膀上方。伯尼发出哽住的怪声，直指个不停。
 
@@ -4395,11 +4389,11 @@ The light blinked out. When their eyes adjusted to the dimmer illumination of th
 Ross stupidly read aloud a sign on the truck: “Jones Floor-Cover Company. Finest Tile on Jones. Wall-to-Wall a Specialty. ‘Rugs Fit For a Jones.’”
 
 ===Chinese===
-罗斯转过身。身后立着一台机械怪物，勉强认得出是一辆重武装卡车，马达隐隐嗡鸣。一个人黑黢黢地从驾驶室探出身来，用一盏大功率探照灯把他们钉在原地。从那圈炫目的光里传来他的声音，又急又鬼祟。“我以为来的是两个女人一个男人，不过八成就是你们了。呃，瞧你们那几张脸！没错，就是你们。上车。快。”
+罗斯转过身。身后立着一台机械怪物，勉强认得出是一辆重武装卡车，马达隐隐嗡鸣。一个人黑黢黢地从驾驶室探出身来，用一盏大功率探照灯把他们钉在原地。从那圈炫目的光里传来他的声音，又急又鬼祟。「我以为来的是两个女人一个男人，不过八成就是你们了。呃，瞧你们那几张脸！没错，就是你们。上车。快。」
 
 灯光一闪而灭。等眼睛适应了星光和极光较暗的照明，他们看见卡车车厢一扇侧门敞开着。而且，这辆卡车似乎备得足足的细长炮管，其中一根正旋转过来对准他们。
 
-罗斯傻乎乎地大声念出车身上的一条标语：“琼斯铺地材料公司。琼斯星最好的瓷砖。满铺地毯乃本店专长。‘配得上琼斯的地毯。’”
+罗斯傻乎乎地大声念出车身上的一条标语：「琼斯铺地材料公司。琼斯星最好的瓷砖。满铺地毯乃本店专长。『配得上琼斯的地毯。』」
 
 ===Original===
 “Yeah,” the man said. “Yeah, yeah. Just don’t try to buy any. Get in, for Jones’ sake! If I’d of known you were half-wits I wouldn’t of taken this job for a million Joneses, cash. Get in!” His voice was hysterical and the gun covering them moved ominously. “If this is a frame—” he began to shrill.
@@ -4407,9 +4401,9 @@ Ross stupidly read aloud a sign on the truck: “Jones Floor-Cover Company. Fine
 “Get in,” Ross said shakily to the others. They climbed in and the door slammed violently and automatically. Helena began to cry in a preoccupied sort of way and Bernie began a long, mumbling inventory of his own mental weaknesses forever getting involved in this crackbrained, imbecilic, feebleminded …
 
 ===Chinese===
-“对，”那人说，“对，对。就是千万别想买。上车吧，看在琼斯的份上！我要早知道你们是半傻子，给一百万琼斯现钞我也不接这活儿。上车！”他的声音歇斯底里，对准他们的炮管不祥地晃了晃。“要是这是个圈套——”他尖声嚷了起来。
+「对，」那人说，「对，对。就是千万别想买。上车吧，看在琼斯的份上！我要早知道你们是半傻子，给一百万琼斯现钞我也不接这活儿。上车！」他的声音歇斯底里，对准他们的炮管不祥地晃了晃。「要是这是个圈套——」他尖声嚷了起来。
 
-“上车，”罗斯发着抖对另两人说。他们爬了进去，车门猛地自动砸上。海伦娜一副心不在焉的样子哭了起来，伯尼则开始嘀嘀咕咕，长篇清点起自己的智力缺陷，怎么会一而再、再而三地卷进这种发疯的、白痴的、弱智的……
+「上车，」罗斯发着抖对另两人说。他们爬了进去，车门猛地自动砸上。海伦娜一副心不在焉的样子哭了起来，伯尼则开始嘀嘀咕咕，长篇清点起自己的智力缺陷，怎么会一而再、再而三地卷进这种发疯的、白痴的、弱智的……
 
 ===Original===
 There were windows in the truck body and Ross turned from one to another. He saw the guns on the cab telescope into stubs, the stubs fold into the mounts, the mounts smoothly descend flush with the sheet metal. He saw the cursing driver manipulate a dozen levers as the car began to glide across the green sand, purple-dotted with vegetation. Finally, through the rear window, he saw three figures racing across the sand waving their arms, rapidly being left behind. All he could make out was that they seemed to be two women and a man.
@@ -4425,11 +4419,11 @@ They stared.
 ===Chinese===
 车厢上开着窗，罗斯从一扇转到另一扇。他看见驾驶室顶上的炮缩成短桩，短桩折进炮架，炮架平滑降下，与铁皮齐平。他看见骂骂咧咧的司机扳弄着十来根操纵杆，车子开始滑过绿沙地面，上面缀着紫色植被。最后，他从后窗看见三个人影挥着手臂在沙地上狂奔，很快被甩在后面。他唯一能看清的是：他们似乎是两个女人和一个男人。
 
-海伦娜轻声哀诉：“——我*才*不丑呢，就因为我们年轻、是外乡人，也不至于见人就侮辱人家呀——”
+海伦娜轻声哀诉：「——我*才*不丑呢，就因为我们年轻、是外乡人，也不至于见人就侮辱人家呀——」
 
-伯尼那边：“——肥头的、凸眼的、没眉毛的、淌口水的、缺心眼的——”
+伯尼那边：「——肥头的、凸眼的、没眉毛的、淌口水的、缺心眼的——」
 
-“闭嘴，”罗斯轻声说，“趁我还没把你们俩的脑袋撞到一块儿。”
+「闭嘴，」罗斯轻声说，「趁我还没把你们俩的脑袋撞到一块儿。」
 
 他们瞪住了。
 
@@ -4443,13 +4437,13 @@ They stared.
 Helena said stubbornly: “But he *shouldn’t*. We’re not. What if they just *think* we are because they all look alike and we don’t look like them?”
 
 ===Chinese===
-“谢谢。我们得动动脑子。我们现在陷在什么处境里？能怎么办？我在地球没有任何 F.T.L. 联络人，而且这家伙显然是接错了人。刚才我看见两个女人和一个男人——记得他怎么说的吗？——拼命想追上我们。他看来是某种罪犯。不然干吗开一辆伪装的炮车？干吗挂着铺地材料的招牌、‘就是千万别想买’？还有，琼斯似乎既是本地行政区划的名字，又是本地神明的名字，还是货币的名字。这很重要。这说明这里是个铁板一块的个人独裁——当然是琼斯本人，也可能是他的王朝。我们该采取什么行动？都来合计合计。海伦娜，你怎么看？”
+「谢谢。我们得动动脑子。我们现在陷在什么处境里？能怎么办？我在地球没有任何 F.T.L. 联络人，而且这家伙显然是接错了人。刚才我看见两个女人和一个男人——记得他怎么说的吗？——拼命想追上我们。他看来是某种罪犯。不然干吗开一辆伪装的炮车？干吗挂着铺地材料的招牌、『就是千万别想买』？还有，琼斯似乎既是本地行政区划的名字，又是本地神明的名字，还是货币的名字。这很重要。这说明这里是个铁板一块的个人独裁——当然是琼斯本人，也可能是他的王朝。我们该采取什么行动？都来合计合计。海伦娜，你怎么看？」
 
-“他不该说我们丑，”她撅着嘴说。“这难道*不*重要吗？”
+「他不该说我们丑，」她撅着嘴说。「这难道*不*重要吗？」
 
-“女人！”罗斯狠声说。“要是您肯把那点对虚荣心的小小冒犯忘掉，我们或许还能想出点办法。”
+「女人！」罗斯狠声说。「要是您肯把那点对虚荣心的小小冒犯忘掉，我们或许还能想出点办法。」
 
-海伦娜固执地说：“可他*就是*不该说。我们并不丑。要是他们只是*以为*我们丑呢——因为他们人人长得一个样，而我们长得不像他们？”
+海伦娜固执地说：「可他*就是*不该说。我们并不丑。要是他们只是*以为*我们丑呢——因为他们人人长得一个样，而我们长得不像他们？」
 
 ===Original===
 Ross collapsed. After a long pause during which he tried and almost failed to control his temper he said slowly: “Thank you, Helena. You’re wrong, of course, but it was a contribution. You see, you can’t build up such a wild, far-fetched theory from the few facts available.” His voice was beginning to choke with anger. “It isn’t reasonable and it isn’t really any help. In fact it’s the God-damndest stupidest imitation of reasoning I have ever—”
@@ -4459,11 +4453,11 @@ Ross collapsed. After a long pause during which he tried and almost failed to co
 “Fine,” Ross said bitterly. “We had a few clear minutes to think and now we find they were wasted by the crackpot dissertation of a female and my reasonable attempt to show her the elements of logical thinking.” He put his head in his hands and tried to ignore them, tried to reason it out. But the truck made a couple of sharp turns and jolted to a stop.
 
 ===Chinese===
-罗斯垮了。他强压怒火、几乎压不住，停顿了半晌才慢慢地说：“谢谢你，海伦娜。你当然错了，但也算个贡献。你瞧，凭现有的这点事实，可搭不出这么个疯狂的、牵强附会的理论。”他的声音开始被怒气噎住。“这不合情理，也实在于事无补。事实上，这是我这辈子见过的最他妈愚蠢的推理仿冒品，我——”
+罗斯垮了。他强压怒火、几乎压不住，停顿了半晌才慢慢地说：「谢谢你，海伦娜。你当然错了，但也算个贡献。你瞧，凭现有的这点事实，可搭不出这么个疯狂的、牵强附会的理论。」他的声音开始被怒气噎住。「这不合情理，也实在于事无补。事实上，这是我这辈子见过的最他妈愚蠢的推理仿冒品，我——」
 
-“城市，”伯纳德哑着嗓子说，一边指。颠簸的车程平稳了下来，窗外滑过绿色瓷砖的楼房和街灯。
+「城市，」伯纳德哑着嗓子说，一边指。颠簸的车程平稳了下来，窗外滑过绿色瓷砖的楼房和街灯。
 
-“好极了，”罗斯苦涩地说。“咱们本来有几分钟清醒时间可以思考，现在才发现，全被一个女人疯疯癫癫的长篇大论、以及我给她讲解逻辑思维入门的通情达理的尝试给浪费掉了。”他把头埋进手里，努力不去理他们，努力把事情理出个头绪。可卡车急转了两个弯，颠了一下，停住了。
+「好极了，」罗斯苦涩地说。「咱们本来有几分钟清醒时间可以思考，现在才发现，全被一个女人疯疯癫癫的长篇大论、以及我给她讲解逻辑思维入门的通情达理的尝试给浪费掉了。」他把头埋进手里，努力不去理他们，努力把事情理出个头绪。可卡车急转了两个弯，颠了一下，停住了。
 
 ===Original===
 The door opened and the voice of their driver said, again from behind a flashlight’s dazzling circle: “Out. Walk ahead of me.”
@@ -4471,7 +4465,7 @@ The door opened and the voice of their driver said, again from behind a flashlig
 They did, into a fair-sized, well-lighted room with eight people in it whom they studied in amazement. Every one of the eight was exactly the same height—six feet. Every one had straight red hair of exactly the same shade, sprouting from an identical hairline. Every one had precisely the same build—gangling but broad-shouldered. Their sixteen eyes were the identical blue under sixteen identical eyebrows. Head to toe, they were duplicates. One of them spoke—in exactly the same voice as the truckdriver’s.
 
 ===Chinese===
-车门打开，司机的声音又一次从手电炫目的光圈后面传来：“出来。走我前面。”
+车门打开，司机的声音又一次从手电炫目的光圈后面传来：「出来。走我前面。」
 
 他们照办，走进一间不小、灯光明亮的屋子，里面坐着八个人，他们惊奇地逐一打量。八个人身高分毫不差——六英尺。个个长着直直的红发，深浅一模一样，从同一模样的发际线里长出来。个个身形精确相同——瘦长却宽肩。十六只眼睛在十六条一模一样的眉毛底下，是同一种蓝色。从头到脚，他们互为复制品。其中一个开了口——嗓音跟那个卡车司机分毫不差。
 
@@ -4487,15 +4481,15 @@ They did, into a fair-sized, well-lighted room with eight people in it whom they
 “We can’t give it back. Look what we spent already. Anyway, Sam—” It sounded like “Sam” to Ross. “—anyway, Sam, look at some of the work you’ve done already. You can do it. I doubt if anybody else could, but you can.”
 
 ===Chinese===
-“这么说，你们想变成琼斯人，是吧？”他说。
+「这么说，你们想变成琼斯人，是吧？」他说。
 
-“绝对不可能。”
+「绝对不可能。」
 
-“可我们收了人家的钱。”
+「可我们收了人家的钱。」
 
-“退回去。修修补补的小改动，行，可你瞧瞧他们那副坯子！”
+「退回去。修修补补的小改动，行，可你瞧瞧他们那副坯子！」
 
-“退不了。瞧咱们都花掉多少了。再说，萨姆（Sam）——”罗斯听着像是“萨姆”。“——再说了，萨姆，瞧瞧你以前做成的那些活儿。你能行。换了别人我信不过，可你能行。”
+「退不了。瞧咱们都花掉多少了。再说，萨姆（Sam）——」罗斯听着像是「萨姆」。「——再说了，萨姆，瞧瞧你以前做成的那些活儿。你能行。换了别人我信不过，可你能行。」
 
 ===Original===
 Ross felt his eyes crossing, and gave up the effort of trying to tell which Jones was speaking to which. Even the clothing was nearly identical—purple pantaloons, scarlet jacket, black cummerbund sash, black shoes. Then he noticed that Third-from-the-left Jones—the one who seemed to be named Sam—wore a frilly shirt of white under the scarlet jacket. Only a lacy edge showed at the open collar; but where his was white, the others were all muted pastels of pink and green.
@@ -4515,17 +4509,17 @@ Ross hesitated. “Hold it!” he said sharply to Helena, already half out of he
 ===Chinese===
 罗斯感觉眼睛都快看斗鸡了，索性放弃分辨哪个琼斯在对哪个琼斯说话。连衣着都几乎一样——紫色灯笼裤，猩红上衣，黑色腰封，黑鞋。接着他注意到，左起第三位琼斯——那个似乎名叫萨姆的——猩红上衣里面穿的衬衫带褶边，是白色的。敞开的领口只露出一圈蕾丝边；他那圈是白的，其余人的全是粉色和绿色的柔和淡彩。
 
-萨姆冷冷地说：“我知道没别人干得了。换了任何人！这儿*还*有谁？”
+萨姆冷冷地说：「我知道没别人干得了。换了任何人！这儿*还*有谁？」
 
-一位领边黄绿色的琼斯抿了抿嘴唇。“唔，”他若有所思地说，“不是还有北区的蒂姆·琼斯嘛——”
+一位领边黄绿色的琼斯抿了抿嘴唇。「唔，」他若有所思地说，「不是还有北区的蒂姆·琼斯嘛——」
 
-“北区的蒂姆·琼斯，”萨姆学舌道。“他手上的活儿这会儿有八个正蹲着拘留营呢！石蜡，看在琼斯的份上——他整脸还在用石蜡！”
+「北区的蒂姆·琼斯，」萨姆学舌道。「他手上的活儿这会儿有八个正蹲着拘留营呢！石蜡，看在琼斯的份上——他整脸还在用石蜡！」
 
-“我知道，萨姆，可毕竟这几个人等着帮忙。你要是不肯给他们做，还能怎么办？”
+「我知道，萨姆，可毕竟这几个人等着帮忙。你要是不肯给他们做，还能怎么办？」
 
-萨姆阴郁地耸耸肩。“唉——”他说。然后他摇摇头，叹口气，走上前来打量这三个旅人。他一脸嫌恶地说：“脱。”
+萨姆阴郁地耸耸肩。「唉——」他说。然后他摇摇头，叹口气，走上前来打量这三个旅人。他一脸嫌恶地说：「脱。」
 
-罗斯迟疑了。“且慢！”他厉声冲海伦娜说——她已经脱掉了一半连体服。“先生，这里头怕是有误会。您能否解释一下，你们打算做什么？”
+罗斯迟疑了。「且慢！」他厉声冲海伦娜说——她已经脱掉了一半连体服。「先生，这里头怕是有误会。您能否解释一下，你们打算做什么？」
 
 ===Original===
 “The usual thing,” Sam said irritably. “Fix your hair, build up your frames, level you off at standard Jones height. The works. Though I must say,” he added bitterly, “I never saw such unpromising specimens in my life. How the Jones have you managed to stay out of trouble this long? Whose garrets have you been hiding in?”
@@ -4535,11 +4529,11 @@ Ross licked his lips. “You mean,” he said, “you want to make us look more 
 “*I* want!” Sam repeated in bafflement. Over his shoulder he roared, “Ben, what kind of creeps are you saddling me with?”
 
 ===Chinese===
-“常规那一套，”萨姆不耐烦地说。“修整头发，垫高骨架，把你们拉平到标准琼斯身高。全套。不过我得说，”他刻毒地补了一句，“我这辈子没见过这么没指望的坯子。你们他琼斯的到底是怎么躲了这么久没出事的？一直藏在谁家的阁楼里？”
+「常规那一套，」萨姆不耐烦地说。「修整头发，垫高骨架，把你们拉平到标准琼斯身高。全套。不过我得说，」他刻毒地补了一句，「我这辈子没见过这么没指望的坯子。你们他琼斯的到底是怎么躲了这么久没出事的？一直藏在谁家的阁楼里？」
 
-罗斯舔了舔嘴唇。“你是说，”他说，“你们想把我们弄得像你们这几位先生更接近些，是这么回事？”
+罗斯舔了舔嘴唇。「你是说，」他说，「你们想把我们弄得像你们这几位先生更接近些，是这么回事？」
 
-“*我*想！”萨姆困惑地重复道。他扭头吼道：“本（Ben），你给我拉来的是些什么货色？”
+「*我*想！」萨姆困惑地重复道。他扭头吼道：「本（Ben），你给我拉来的是些什么货色？」
 
 ===Original===
 Ben, looking worried, said, “Holy Jones, Sam, I don’t get it either. It was a perfectly normal deal. This guy came up to me in Jones’s Joint and made a pitch. He knew the setup all right, and he had the money with him. Six hundred Joneses, cold cash; and it wasn’t funny money, either.” His face clouded. “I did think, though,” he mentioned, “that he said two women and one man. But Paul Jones picked them up right at the rendezvous, so it must’ve been the right ones.”
@@ -4549,11 +4543,11 @@ He glowered suspiciously at Ross and the others. “Come to think of it,” he s
 One of the other Joneses said curtly, “Sit down.” Ross, Bernie, and Helena found chairs lined up against a wall; they sat. A different Jones rummaged in a stack of papers on a table; he handed something to each of them. “Relax,” he advised. Obediently the three spacefarers opened the magazines he gave them. When they were settled, most of the Joneses, after a whispered conference, went out. The one that was left said, “No talking. If we made a mistake, we’re sorry. Meanwhile, you do what you’re told.”
 
 ===Chinese===
-本一脸担忧，说：“神圣的琼斯啊，萨姆，我也搞不懂。本来是笔再正常不过的买卖。这家伙在琼斯酒馆凑过来跟我搭的线。他门儿清，钱也随身带着。六百琼斯，冷冰冰的现钞；还不是假票子。”他脸上阴云密布。“不过我确实记得，”他提了一句，“他说的是两个女人一个男人。可保罗·琼斯在接头地点一接就接到了人，所以肯定是接对了。”
+本一脸担忧，说：「神圣的琼斯啊，萨姆，我也搞不懂。本来是笔再正常不过的买卖。这家伙在琼斯酒馆凑过来跟我搭的线。他门儿清，钱也随身带着。六百琼斯，冷冰冰的现钞；还不是假票子。」他脸上阴云密布。「不过我确实记得，」他提了一句，「他说的是两个女人一个男人。可保罗·琼斯在接头地点一接就接到了人，所以肯定是接对了。」
 
-他又狐疑地瞪着罗斯等人。“这么一想，”他说，“也未必没接错。这么着，萨姆，你在这一动不动待上二十来分钟。”说完他匆匆出了屋。
+他又狐疑地瞪着罗斯等人。「这么一想，」他说，「也未必没接错。这么着，萨姆，你在这一动不动待上二十来分钟。」说完他匆匆出了屋。
 
-另一个琼斯简短地说：“坐。”罗斯、伯尼和海伦娜找到靠墙排成一列的椅子；他们坐下了。又一个琼斯在桌上一摞报刊里翻了翻；他递给他们每人一本什么。“放松，”他劝道。三个太空来客顺从地翻开他给的杂志。等他们安顿下来，大多数琼斯交头接耳商量了一阵，出去了。留下来的那个说：“不许说话。我们要是弄错了人，很抱歉。在此期间，你们听吩咐就是。”
+另一个琼斯简短地说：「坐。」罗斯、伯尼和海伦娜找到靠墙排成一列的椅子；他们坐下了。又一个琼斯在桌上一摞报刊里翻了翻；他递给他们每人一本什么。「放松，」他劝道。三个太空来客顺从地翻开他给的杂志。等他们安顿下来，大多数琼斯交头接耳商量了一阵，出去了。留下来的那个说：「不许说话。我们要是弄错了人，很抱歉。在此期间，你们听吩咐就是。」
 
 ===Original===
 Ross found that his magazine was called *By Jones*; it seemed to be a periodical devoted to entertaining news and gossip of sports, fashion, and culture. He stared at an article headed “Be Glad the People’s Police Are Watching **You**!,” but the words made little sense. He tried to think; but somehow he couldn’t find a point at which to grasp the flickering mass of impressions that were circling through his brain. Nothing seemed to make a great deal of sense any more; and Ross suddenly realized that he was very, very tired.
@@ -4577,11 +4571,11 @@ Helena did the talking. It wasn’t Ross’s idea, but when her heel crunched do
 He had to admit that her act was getting across with the audience. Long before she had finished reporting their meeting, their flight to Azor, the escape from *Minerva*, and the flight here, most of the Joneses had put their guns away, and all were showing signs of stupefaction. “—And then,” she finished, “we saw this truck, and that very good-looking man picked us up. And so we’re here on Earth; and, honest to goodness, that’s the exact truth.”
 
 ===Chinese===
-“好啊，你们这些人民警察（Peepeece）！”头一个琼斯咬牙低吼。“你们找到要找的东西了——现在想出去，试试啊！”
+「好啊，你们这些人民警察（Peepeece）！」头一个琼斯咬牙低吼。「你们找到要找的东西了——现在想出去，试试啊！」
 
 开口说话的是海伦娜。这不是罗斯的主意，可当她的鞋跟踩上他的脚背时，他惊得没能出声反对，而且从那以后，他再没找到机会插进半个字。
 
-他不得不承认，她的表演赢得了观众。远在她讲完他们如何相识、如何飞往阿佐尔、如何逃出「密涅瓦」号、又如何飞到这里之前，大多数琼斯已经把枪收了起来，而且个个面露呆若木鸡之色。“——然后呢，”她收尾道，“我们看见了这辆卡车，那位特别英俊的男人把我们接上了车。于是我们就到了地球；老天做证，千真万确，句句是实话。”
+他不得不承认，她的表演赢得了观众。远在她讲完他们如何相识、如何飞往阿佐尔、如何逃出「密涅瓦」号、又如何飞到这里之前，大多数琼斯已经把枪收了起来，而且个个面露呆若木鸡之色。「——然后呢，」她收尾道，「我们看见了这辆卡车，那位特别英俊的男人把我们接上了车。于是我们就到了地球；老天做证，千真万确，句句是实话。」
 
 ===Original===
 There was silence while the Joneses looked at each other. Then the plastic-surgeon-type Jones, Sam with the white shirt front, stepped forward. “Hold still, my dear,” he ordered. Helena bravely stood rigid while the surgeon raked searchingly through the roots of her hair, peered into her eyes, expertly traced the configuration of her ribs.
@@ -4597,17 +4591,17 @@ One of the female Joneses said shrilly, “We didn’t expect anything like this
 “Oh, for Jones’s sake, Ben,” Sam said disgustedly, “just look at them, will you? Do you think the police would take in a five-inch height deviation like that one—” he pointed to Bernie— “or a half-bald scarecrow like that?” Ross, stung, opened his mouth to object; but swiftly closed it again. Nobody was paying much attention to him, anyhow, except as Exhibit A.
 
 ===Chinese===
-琼斯们面面相觑，一片沉默。然后，那个整形医生模样的琼斯——白衬衫胸前的萨姆——走上前来。“别动，亲爱的，”他吩咐道。海伦娜勇敢地僵立着，任医生翻检她的发根、细看她的眼睛、内行地摸她肋骨的走向。
+琼斯们面面相觑，一片沉默。然后，那个整形医生模样的琼斯——白衬衫胸前的萨姆——走上前来。「别动，亲爱的，」他吩咐道。海伦娜勇敢地僵立着，任医生翻检她的发根、细看她的眼睛、内行地摸她肋骨的走向。
 
-他退后一步，心神不定。“有一点可以确定，”他告诉其他人，“他们不是人民警察。长着那样的骨头，绝无可能。他们根本混不进去。”
+他退后一步，心神不定。「有一点可以确定，」他告诉其他人，「他们不是人民警察。长着那样的骨头，绝无可能。他们根本混不进去。」
 
-本·琼斯捶着脑门呻吟。“我怎么老摊上这种事？”他质问道。
+本·琼斯捶着脑门呻吟。「我怎么老摊上这种事？」他质问道。
 
-一个女琼斯尖声说：“我们可没料到会出这种事。我们是老实本分、畏琼斯敬琼斯的琼斯人，而且——”
+一个女琼斯尖声说：「我们可没料到会出这种事。我们是老实本分、畏琼斯敬琼斯的琼斯人，而且——」
 
-“闭嘴！”本·琼斯吼道。“那另外两个呢，萨姆？他们也没问题？”
+「闭嘴！」本·琼斯吼道。「那另外两个呢，萨姆？他们也没问题？」
 
-“哦，看在琼斯的份上，本，”萨姆嫌恶地说，“你就瞧瞧他们，行不行？你以为警察会收下一个矮五英寸的——”他指指伯尼——“或者半秃的稻草人吗？”罗斯被刺痛了，张口想抗议；但很快又闭上了。反正也没人太把他当回事，除了当个甲号物证。
+「哦，看在琼斯的份上，本，」萨姆嫌恶地说，「你就瞧瞧他们，行不行？你以为警察会收下一个矮五英寸的——」他指指伯尼——「或者半秃的稻草人吗？」罗斯被刺痛了，张口想抗议；但很快又闭上了。反正也没人太把他当回事，除了当个甲号物证。
 
 ===Original===
 “So what do we do?” Ben demanded.
@@ -4615,9 +4609,9 @@ One of the female Joneses said shrilly, “We didn’t expect anything like this
 Sam shrugged. “The first thing we do,” he said wearily, “is to take care of our, uh, clients here. We get them out of the way, and then we decide what to do next.” He looked around at the other Joneses. “If you three will come this way,” he said, “we’ll finish up your job and get you back home. I needn’t remind you, of course, that if you should happen to mention anything you’ve seen here tonight to the Peepeece it would—” His voice was cut off by the closing door before Ross could catch the nature of the threat.
 
 ===Chinese===
-“那我们怎么办？”本问。
+「那我们怎么办？」本问。
 
-萨姆耸耸肩。“我们要做的第一件事，”他疲惫地说，“是把我们这几位，呃，客户安顿好。先把他们打发走，然后再决定下一步。”他环视其他琼斯人。“你们三位这边来，”他说，“我们把活儿收尾，送你们回家。当然，不用我提醒你们，要是你们碰巧向人民警察提起今晚在这儿看到的任何事，那就会——”没等罗斯听清威胁的性质，他的声音已被关上的门截断。
+萨姆耸耸肩。「我们要做的第一件事，」他疲惫地说，「是把我们这几位，呃，客户安顿好。先把他们打发走，然后再决定下一步。」他环视其他琼斯人。「你们三位这边来，」他说，「我们把活儿收尾，送你们回家。当然，不用我提醒你们，要是你们碰巧向人民警察提起今晚在这儿看到的任何事，那就会——」没等罗斯听清威胁的性质，他的声音已被关上的门截断。
 
 ===Original===
 Ben Jones stayed behind, scowling to himself. “You people got any Joneses?” he demanded abruptly.
@@ -4631,13 +4625,13 @@ Ben Jones growled deep in his throat. “Always it happens to me!” he complain
 Ben Jones swore to his god, whose name was Jones, but he stepped to the door and ordered food. When it came it was surprisingly good; each of the three, with their diverse backgrounds, found it delicious. While they were eating, Ben Jones sat watching them, refreshing himself from time to time with a greenish bubbling liquid out of a jug. He offered some to Ross; who clutched his throat as though he’d swallowed molten steel.
 
 ===Chinese===
-本·琼斯留在后面，独自皱着眉。“你们几位有琼斯吗？”他没头没脑地问。
+本·琼斯留在后面，独自皱着眉。「你们几位有琼斯吗？」他没头没脑地问。
 
-“你是说钱？一点也没有，”海伦娜老实说。罗斯差点一脚踹她。
+「你是说钱？一点也没有，」海伦娜老实说。罗斯差点一脚踹她。
 
-本·琼斯喉咙深处咕噜作响。“倒霉事全让我赶上了！”他抱怨道。“我猜还得管你们饭吧。”
+本·琼斯喉咙深处咕噜作响。「倒霉事全让我赶上了！」他抱怨道。「我猜还得管你们饭吧。」
 
-“那个，”海伦娜怯怯地说，“我们确实好久没吃东西了——”
+「那个，」海伦娜怯怯地说，「我们确实好久没吃东西了——」
 
 本·琼斯对着他的神——那神名叫琼斯——赌了句咒，但还是走到门口叫了饭。饭菜送来竟出奇地好；三人各怀着不同的口味来历，都觉得美味。他们吃饭时，本·琼斯坐在一旁看着，不时从一只坛子里舀点泛绿的冒泡液体提神。他请罗斯也来一点；罗斯一把掐住喉咙，仿佛吞了坨熔化的钢。
 
@@ -4653,15 +4647,15 @@ Ross said bewilderedly, “The planet Earth is fifty miles along the Pike?”
 “Not a planet,” Ben Jones said. “It’s an old city, kind of. Nobody lives there any more; the Peepeece don’t permit it. I’ve never been there, but they say it’s kind of, you know, different. Some of the buildings—” he seemed actually to be blushing— “are as much as fifteen, twenty stories high; and the walls aren’t even all green. Excuse me,” he added, looking at Helena.
 
 ===Chinese===
-本·琼斯狂笑得眼泪都出来了。“头一回尝琼斯汁（Jones’s Juice），嘿？一路烧到肚子里去了，是不是？”他抹抹眼睛，随即正色。“我看你们几个还算正派，”他承认道。“拿你们怎么办，我不知道。我不能带你们去地球，不能把你们留在这儿，也不能把你们扔到街上——人民警察十分钟内就能把你们弄进拘留营。”
+本·琼斯狂笑得眼泪都出来了。「头一回尝琼斯汁（Jones's Juice），嘿？一路烧到肚子里去了，是不是？」他抹抹眼睛，随即正色。「我看你们几个还算正派，」他承认道。「拿你们怎么办，我不知道。我不能带你们去地球，不能把你们留在这儿，也不能把你们扔到街上——人民警察十分钟内就能把你们弄进拘留营。」
 
-罗斯吃了一惊：“我们不是在地球吗？”
+罗斯吃了一惊：「我们不是在地球吗？」
 
-“可不是，”本·琼斯嫌恶地说。“没听见我说的话吗？你们在琼斯（星）上，在琼斯岔口和琼斯格拉德的正中间。不过话说回来，你们也已经够接近的了。地球嘛，在琼斯公路上过了琼斯格拉德再往外约五十英里，到小琼斯伯勒往右拐。”
+「才不是，」本·琼斯嫌恶地说。「没听见我说的话吗？你们在琼斯星上，在琼斯岔口和琼斯格拉德的正中间。不过话说回来，你们也已经够接近的了。地球嘛，在琼斯公路上过了琼斯格拉德再往外约五十英里，到小琼斯伯勒往右拐。」
 
-罗斯懵了：“地球这颗行星就在公路上五十英里外？”
+罗斯懵了：「地球这颗行星就在公路上五十英里外？」
 
-“不是行星，”本·琼斯说。“是座古城，算是吧。再没有人住在那儿了；人民警察不许。我没去过，可他们说那地方有点，怎么说呢，不一样。有些楼房——”他看上去竟真像是脸红了——“有十五层、二十层那么高；墙还不全是绿的。失敬了，”他望着海伦娜补了一句。
+「不是行星，」本·琼斯说。「是座古城，算是吧。再没有人住在那儿了；人民警察不许。我没去过，可他们说那地方有点，怎么说呢，不一样。有些楼房——」他看上去竟真像是脸红了——「有十五层、二十层那么高；墙还不全是绿的。失敬了，」他望着海伦娜补了一句。
 
 ===Original===
 Sam Jones returned and said to Ben, “It’s all right. All finished. Trivial alterations. Maybe they could have gone along for the rest of their lives on wigs and pads—but we don’t tell them that, do we? And anyway now they won’t worry. Healy Jones, the older man, for instance. Very bright fellow, but it seems he was working as a snathe-handler’s apprentice. Afraid to take the master’s test, afraid to change his line of work—might be noticed and questioned.” He heaved a tremendous sigh and poured himself a tremendous slug of the green fluid. Ben Jones gave Ross a cynical wink and shrug.
@@ -4669,9 +4663,9 @@ Sam Jones returned and said to Ben, “It’s all right. All finished. Trivial a
 “Look at my hand!” the surgeon exploded. It was shaking. He gulped the Jones Juice and poured himself another. “Nothing physical,” he said. “Neurosis. The subconscious coldly counting up my crimes and coldly imposing and executing sentence. I’m a surgeon, so my hand trembles.” He drank. “Jones is not mocked,” he said broodingly. “Jones is not mocked. Think those three are going to be happy? Think they’re going to be folded in Jones’s bosom just because they’re Joneses externally now? No. Watch them five years, ten years. Maybe they’ll sentence themselves to be hateful, vitriol-tempered lice and wonder why nobody loves them. Maybe they’ll sentence themselves to penal servitude and wonder why everybody pushes them around, why they haven’t the guts to hit back—Jones is not mocked,” he told the jug of green liquid, ignoring the others, and drank again.
 
 ===Chinese===
-萨姆·琼斯回来了，对本说：“都弄好了。全部完工。小修小改。本来嘛，他们靠假发和垫衬也能对付下半辈子——不过这事咱们不告诉他们，对吧？反正现在他们不用愁了。就说那个年纪大点的，希利·琼斯（Healy Jones）。非常聪明的家伙，可据说一直在当镰刀匠学徒，不敢去考师傅资格，不敢改行——怕被人注意、被人盘问。”他长叹一声，给自己倒了一大杯绿汁。本·琼斯朝罗斯讥诮地眨眨眼、耸耸肩。
+萨姆·琼斯回来了，对本说：「都弄好了。全部完工。小修小改。本来嘛，他们靠假发和垫衬也能对付下半辈子——不过这事咱们不告诉他们，对吧？反正现在他们不用愁了。就说那个年纪大点的，希利·琼斯（Healy Jones）。非常聪明的家伙，可据说一直在当镰刀匠学徒，不敢去考师傅资格，不敢改行——怕被人注意、被人盘问。」他长叹一声，给自己倒了一大杯绿汁。本·琼斯朝罗斯讥诮地眨眨眼、耸耸肩。
 
-“瞧我的手！”医生炸了。手在抖。他灌下那杯琼斯汁，又倒了一杯。“不是身体的事，”他说。“神经症。潜意识冷冷地清点我的罪，又冷冷地宣判、行刑。我是个外科医生，所以我的手发抖。”他喝了一口。“琼斯不受嘲弄，”他阴沉地说。“琼斯不受嘲弄。以为那三个会幸福？以为他们如今外表成了琼斯人，就会被搂进琼斯的怀抱？不会的。看着他们吧，五年，十年。也许他们会判自己去当可憎的、刻毒成性的虱子，然后纳闷为什么没人爱他们。也许他们会判自己去服苦役，然后纳闷为什么人人都作践他们、为什么他们没胆量还手——琼斯不受嘲弄，”他对着那坛绿液说，不理会旁人，又喝了一口。
+「瞧我的手！」医生炸了。手在抖。他灌下那杯琼斯汁，又倒了一杯。「不是身体的事，」他说。「神经症。潜意识冷冷地清点我的罪，又冷冷地宣判、行刑。我是个外科医生，所以我的手发抖。」他喝了一口。「琼斯不受嘲弄，」他阴沉地说。「琼斯不受嘲弄。以为那三个会幸福？以为他们如今外表成了琼斯人，就会被搂进琼斯的怀抱？不会的。看着他们吧，五年，十年。也许他们会判自己去当可憎的、刻毒成性的虱子，然后纳闷为什么没人爱他们。也许他们会判自己去服苦役，然后纳闷为什么人人都作践他们、为什么他们没胆量还手——琼斯不受嘲弄，」他对着那坛绿液说，不理会旁人，又喝了一口。
 
 ===Original===
 Ben Jones said softly to them, “Come on,” and led them into an adjoining room furnished with sleeping pads. He said apologetically, “The doctor’s nerves are shot tonight. Trouble is, he’s too Jonesfearing. Me, I can take it or leave it alone.” His laugh had a little too much bravado in it. “There’s a little bit of nonJones in the best of us, I always say—but not to the doctor. And not when he’s hitting the Jones juice.” He shrugged cynically and said, “What the hell? T equals L-sub-zero e to the minus-T-over-two-N.”
@@ -4685,13 +4679,13 @@ Ben Jones shoved him away. “What’s the matter with you, boy?”
 Ben Jones repeated the formula wonderingly.
 
 ===Chinese===
-本·琼斯轻声对他们说：“来吧，”领他们进了隔壁一间铺着睡垫的屋子。他抱歉地说：“医生今晚神经垮了。问题是，他太畏琼斯了。我嘛，信则有、不信则无。”他的笑声里虚张声势的味道重了点。“咱们最好的人骨子里也有一点点非琼斯，我常这么说——可不能让医生听见。更别提在他灌琼斯汁的时候说。”他愤世地耸耸肩，说：“管它呢？T 等于 L 零 e 的负 T 除以二 N 次方。”
+本·琼斯轻声对他们说：「来吧，」领他们进了隔壁一间铺着睡垫的屋子。他抱歉地说：「医生今晚神经垮了。问题是，他太畏琼斯了。我嘛，信则有、不信则无。」他的笑声里虚张声势的味道重了点。「咱们最好的人骨子里也有一点点非琼斯，我常这么说——可不能让医生听见。更别提在他灌琼斯汁的时候说。」他愤世地耸耸肩，说：「管它呢？T 等于 L 零 e 的负 T 除以二 N 次方。」
 
-罗斯一把揪住他的衬衫褶边。“再说一遍！”
+罗斯一把揪住他的衬衫褶边。「再说一遍！」
 
-本·琼斯把他推开。“你这小子怎么了？”
+本·琼斯把他推开。「你这小子怎么了？」
 
-“对不起。请您把那个公式再说一遍？您刚才说的？”看到“公式”这个词显然没引起反应，他赶紧改口。
+「对不起。请您把那个公式再说一遍？您刚才说的？」看到「公式」这个词显然没引起反应，他赶紧改口。
 
 本·琼斯莫名其妙地又把公式说了一遍。
 
@@ -4705,13 +4699,13 @@ Ben Jones repeated the formula wonderingly.
 “Why, what it means to anybody, pal. Right’s right, wrong’s wrong, Jones is in his Heaven, conform or else—it means morality, man. What else could it mean?”
 
 ===Chinese===
-“它是什么意思？”罗斯追问。“我追着这该死的东西跑遍了大半个银河系。”他匆匆把公式此前出现的经过对本·琼斯讲了一遍。
+「它是什么意思？」罗斯追问。「我追着这该死的东西跑遍了大半个银河系。」他匆匆把公式此前出现的经过对本·琼斯讲了一遍。
 
-“这个嘛，”本·琼斯说，“它是什么意思，说的就是什么意思呗。我是说，这不显然吗？”他端详他们的脸色，又没把握地补了一句：“不显然吗？”
+「这个嘛，」本·琼斯说，「它是什么意思，说的就是什么意思呗。我是说，这不显然吗？」他端详他们的脸色，又没把握地补了一句：「不显然吗？」
 
-“对*你*来说它是什么意思，本？”罗斯轻声问。
+「对*你*来说它是什么意思，本？」罗斯轻声问。
 
-“还能是什么，对谁都一样呗，老兄。对就是对，错就是错，琼斯在天上坐镇，随大流、不然就完蛋——它说的是道德啊，伙计。不然还能是什么意思？”
+「还能是什么，对谁都一样呗，老兄。对就是对，错就是错，琼斯在天上坐镇，随大流、不然就完蛋——它说的是道德啊，伙计。不然还能是什么意思？」
 
 ===Original===
 Ross then proceeded to make an unmannerly nuisance of himself. He grilled their involuntary host mercilessly, shrugging aside all attempted diversions of the talk into what they were going to do with the three visitors. He ignored protestations that Ben was no Jonesologist, Jones knew, and drilled in. By the time Ben Jones exploded, stamped out, and locked them in for the night, he had elicited the following:
@@ -4719,7 +4713,7 @@ Ross then proceeded to make an unmannerly nuisance of himself. He grilled their 
 Everybody knew the formula; they were taught it at their mother’s knee. It was recited antiphonally before and after Jones Meetings. Ben knew it was right, of course, and some day he was going to get right with Jones and live up to it, but not just yet, because if he didn’t make money in the prosthesis racket somebody else would. The formula was everywhere: on the lintels of public buildings, hanging in classrooms, and on the bedroom walls of the most Jonesfearing old ladies where they could see its comforting message last thing at night and first thing in the morning.
 
 ===Chinese===
-接着，罗斯开始不识相地缠人。他毫不留情地拷问这位不情愿的房东，把一切想把话题岔到“该拿你们三个访客怎么办”上的企图都拨到一边。本再三声明自己不是琼斯学家——琼斯知道——他也不理会，只管往深里钻。等到本·琼斯终于发作，一跺脚走出去，把他们锁在里面过夜时，他已经问出了以下情报：
+接着，罗斯开始不识相地缠人。他毫不留情地拷问这位不情愿的房东，把一切想把话题岔到「该拿你们三个访客怎么办」上的企图都拨到一边。本再三声明自己不是琼斯学家——琼斯知道——他也不理会，只管往深里钻。等到本·琼斯终于发作，一跺脚走出去，把他们锁在里面过夜时，他已经问出了以下情报：
 
 人人都知道这公式；在母亲膝下就有人教了。琼斯集会前后要一唱一和地背诵。本当然知道它是对的，而且总有一天他要跟琼斯把关系摆正、照着它做人，只是还不到时候，因为整形这行当他不去赚钱，自有别人去赚。公式到处都是：公共建筑的门楣上，教室里挂着，最畏琼斯的老太太们卧室墙上也挂着，好让她们夜里睡前看最后一眼、早晨醒来第一眼就看到它宽慰人心的话语。
 
@@ -4729,7 +4723,7 @@ From a book? Well yes, he guessed so; sure it was in the Book of Joneses, but wh
 After Ben Jones slammed out and the room darkened, Helena and Bernie exchanged comforting words from adjoining sleeping pads, to Ross’s intense displeasure. They fell asleep and at last he fell asleep still churning over the problem.
 
 ===Chinese===
-书上来的？嗯，是，他猜是；那当然载于《琼斯书》（Book of Joneses），可谁能说清是不是从那儿起源的。大多数人认为它就是自古“传下来”的。很久以前，打仗那阵子——什么仗？琼斯之战呗！反正，那场仗里反对公式的最后一批死硬分子被消灭了。不，那场仗他一无所知。不，不是他爷爷那时候，也不是他爷爷的爷爷那时候。那仗啊，老早老早了。也许地球那座老博物馆里有记录。是那座城，当然是城，不是什么他听都没听过的破行星！
+书上来的？嗯，是，他猜是；那当然载于《琼斯书》（Book of Joneses），可谁能说清是不是从那儿起源的。大多数人认为它就是自古「传下来」的。很久以前，打仗那阵子——什么仗？琼斯之战呗！反正，那场仗里反对公式的最后一批死硬分子被消灭了。不，那场仗他一无所知。不，不是他爷爷那时候，也不是他爷爷的爷爷那时候。那仗啊，老早老早了。也许地球那座老博物馆里有记录。是那座城，当然是城，不是什么他听都没听过的破行星！
 
 本·琼斯摔门出去、屋里一黑，海伦娜和伯尼便在相邻的睡垫上互道安慰，这让罗斯极不痛快。他们睡着了，他最后也睡着了，脑子里还在翻搅着那个问题。
 
@@ -4751,11 +4745,11 @@ And then apparently the speakers moved out of range. Ross was cold with sweat, a
 
 门锁着，但门外有一阵诱人的嗡嗡人语。他把耳朵贴上冰冷的钢板。偷听所得寥寥无几，却令人心惊。
 
-“——把他们做掉 *（听不清）* 找个什么地方 *（听不清）*。”
+「——把他们做掉 *（听不清）* 找个什么地方 *（听不清）*。」
 
-“——*（听不清）* 还没杀过人呢 *（听不清）* 整形行当。”
+「——*（听不清）* 还没杀过人呢 *（听不清）* 整形行当。」
 
-“——看在琼斯的份上，要么他们死，要么 *（听不清听不清）* 该害怕了 *（听不清）* 你到底是不是人民警察？”
+「——看在琼斯的份上，要么他们死，要么 *（听不清听不清）* 该害怕了 *（听不清）* 你到底是不是人民警察？」
 
 然后，说话的人显然走出了听力范围。罗斯浑身冷汗，胃里陷出一个反常的空洞，那是早饭永远填不满的。
 
@@ -4771,15 +4765,15 @@ Ross said, “How’d you like to break away from this?”
 Sam Jones mutely extended his hand. It trembled like a leaf. He said, “For his own inscrutable reason, Jones grants me steadiness of hand during an operation designed to frustrate his grand design. He then overwhelms me with a titanic thirst for oblivion to my shame.”
 
 ===Chinese===
-一个琼斯的嗓音艰难地哑声响起，他霍然转身：“听到什么好东西了吗，外乡人？”
+一个琼斯的嗓音艰难地哑声响起，他霍然转身：「听到什么好东西了吗，外乡人？」
 
-医生看上去狼狈极了，正坐起来，用布满血丝的眼睛打量他。“他们在商量杀我们，”他简短地说。
+医生看上去狼狈极了，正坐起来，用布满血丝的眼睛打量他。「他们在商量杀我们，」他简短地说。
 
-“他们其实算不上聪明，”萨姆·琼斯疲惫地说。“他们只是精明到足以把我缠住、逼得我不得不为他们干活——又足够‘大方’，源源不断地供给我那种绿玩意儿，而我偏偏没聪明到懂得节制。”
+「他们其实算不上聪明，」萨姆·琼斯疲惫地说。「他们只是精明到足以把我缠住、逼得我不得不为他们干活——又足够『大方』，源源不断地供给我那种绿玩意儿，而我偏偏没聪明到懂得节制。」
 
-罗斯说：“想不想摆脱这一切？”
+罗斯说：「想不想摆脱这一切？」
 
-萨姆·琼斯无言地伸出手。那手抖得像片树叶。他说：“出于他自己不可测度的理由，琼斯在一场旨在挫败他宏大设计的手术里，赐我这双手以平稳。随后又用一场山崩般的忘耻之渴把我淹没。”
+萨姆·琼斯无言地伸出手。那手抖得像片树叶。他说：「出于他自己不可测度的理由，琼斯在一场旨在挫败他宏大设计的手术里，赐我这双手以平稳。随后又用一场山崩般的忘耻之渴把我淹没。」
 
 ===Original===
 “There’s no design,” Ross said. “Or if there is, luckily this planet is a trifling part of it. I have never heard of such arrogant pip-squeakery in my life. You flyspecks in your shabby corner of the Galaxy think your own fouled-up mess is the pattern of universal life. You’re wrong! I’ve seen life elsewhere and I know it isn’t.”
@@ -4793,15 +4787,15 @@ He said, much more gently, “It’s nothing you have to fight. It’s something
 The doctor said faintly, “If I dared—”
 
 ===Chinese===
-“根本没有什么设计，”罗斯说。“就算有，幸而这颗行星只是其中微不足道的一小角。我这辈子从没听说过这般狂妄的小人物做派。你们这些缩在银河系寒酸角落里的蝇斑之辈，竟以为自己搞得一团糟的烂摊子就是宇宙生命的范本。你们错了！我在别处见过生活是什么样的，我知道不是这样。”
+「根本没有什么设计，」罗斯说。「就算有，幸而这颗行星只是其中微不足道的一小角。我这辈子从没听说过这般狂妄的小人物做派。你们这些缩在银河系寒酸角落里的蝇斑之辈，竟以为自己搞得一团糟的烂摊子就是宇宙生命的范本。你们错了！我在别处见过生活是什么样的，我知道不是这样。」
 
-医生用颤抖的手抹过眼睛。“琼斯不受嘲弄，”他哑声道。“T 等于 L 零 e 的负 T 除以二 N 次方。你斗不过*它*的，外乡人。你斗不过它。”
+医生用颤抖的手抹过眼睛。「琼斯不受嘲弄，」他哑声道。「T 等于 L 零 e 的负 T 除以二 N 次方。你斗不过*它*的，外乡人。你斗不过它。」
 
 罗斯意识到，他正掩着手无声地哭。
 
-他开口时温和得多了：“这不是你需要去斗的东西。这是你需要去理解的东西。”他把先前两次遭遇公式的经过讲给萨姆·琼斯听。医生抬起头，眼里满是惊奇。罗斯说：“您想不想获得自由，医生？摆脱发抖的手，摆脱负罪感，摆脱这些杀手？您想不想知道真相？”
+他开口时温和得多了：「这不是你需要去斗的东西。这是你需要去理解的东西。」他把先前两次遭遇公式的经过讲给萨姆·琼斯听。医生抬起头，眼里满是惊奇。罗斯说：「您想不想获得自由，医生？摆脱发抖的手，摆脱负罪感，摆脱这些杀手？您想不想知道真相？」
 
-医生虚弱地说：“要是我敢——”
+医生虚弱地说：「要是我敢——」
 
 ===Original===
 Ross pressed, “The museum in Earth city. Get me records, facts, anything about the War of the Joneses. If there’s any meaning to the formula it’ll have to lie in that. It seems there was a battle about its interpretation and we know who won. Let’s find out what the other side said. Get me in there.” He was thinking of the disgraceful war of fanaticism that had marred his own planet’s history. The doctor’s weak Jones jaw was firming up, though his eyes were still haunted. “Stall your killer friends, doctor,” Ross urged. “Tell them you can use us for experiments that’ll cut the cost of the operations. That ought to bring them around. And get me the facts!”
@@ -4809,9 +4803,9 @@ Ross pressed, “The museum in Earth city. Get me records, facts, anything about
 “To be free,” the doctor said wistfully. He said after a pause, “I’ll try. But—” And rapped a code series on the steel door.
 
 ===Chinese===
-罗斯趁热打铁：“地球城里的那座博物馆。帮我把记录弄来，事实，关于琼斯之战的一切。如果公式真有什么含义，必定藏在那里头。看来当年曾为它的解释打过一仗，而我们也知道谁赢了。咱们去查查失败的那一方说过什么。设法带我进去。”他想起玷污自己母星历史的那场可耻的狂热战争。医生那副软弱的琼斯下巴正渐渐硬起来，尽管眼中仍有惶惑。“拖住你那些杀手朋友，医生，”罗斯敦促道。“告诉他们可以拿我们做实验，能把手术的成本降下来。那话应该能稳住他们。然后把事实给我弄来！”
+罗斯趁热打铁：「地球城里的那座博物馆。帮我把记录弄来，事实，关于琼斯之战的一切。如果公式真有什么含义，必定藏在那里头。看来当年曾为它的解释打过一仗，而我们也知道谁赢了。咱们去查查失败的那一方说过什么。设法带我进去。」他想起玷污自己母星历史的那场可耻的狂热战争。医生那副软弱的琼斯下巴正渐渐硬起来，尽管眼中仍有惶惑。「拖住你那些杀手朋友，医生，」罗斯敦促道。「告诉他们可以拿我们做实验，能把手术的成本降下来。那话应该能稳住他们。然后把事实给我弄来！」
 
-“为了自由，”医生怅然道。停了停，他说：“我试试。可是——”随后在钢门上敲出一串暗号。
+「为了自由，」医生怅然道。停了停，他说：「我试试。可是——」随后在钢门上敲出一串暗号。
 
 ## XI / 十一
 
@@ -4823,9 +4817,9 @@ Ross said sullenly, “Okay, okay.” He glowered out of the car window and spat
 And what would Helena and Bernie be thinking now? He hadn’t had a chance to whisper to them; they’d been just waking when the doctor dragged him out. Ross put that problem out of his mind; there were problems enough right on hand.
 
 ===Chinese===
-医生带着虚弱的挑衅说：“你当我是谁？琼斯吗？我*不得不*把你的朋友们留下。让那帮流氓准我带上*你*，就已经够费劲的了。别忘了，我又不是什么奇迹工匠。”
+医生带着虚弱的挑衅说：「你当我是谁？琼斯吗？我*不得不*把你的朋友们留下。让那帮流氓准我带上*你*，就已经够费劲的了。别忘了，我又不是什么奇迹工匠。」
 
-罗斯闷闷地说：“行，行。”他怒视着车窗外，吐掉一根从嘴边须圈里松脱出来的红色发丝。假胡子的麻烦在于痒，比真货还难受，比罗斯经历过的任何折磨都难受。但至少罗斯在外表上、隔着老远，还算够格当一个琼斯人，经得起别人随意一瞥。
+罗斯闷闷地说：「行，行。」他怒视着车窗外，吐掉一根从嘴边须圈里松脱出来的红色发丝。假胡子的麻烦在于痒，比真货还难受，比罗斯经历过的任何折磨都难受。但至少罗斯在外表上、隔着老远，还算够格当一个琼斯人，经得起别人随意一瞥。
 
 海伦娜和伯尼这会儿会怎么想？他没来得及跟他们咬耳朵；医生把他拖出去时，他们才刚醒。罗斯把这个问题撇到脑后；眼前的问题已经够多了。
 
@@ -4846,20 +4840,20 @@ The doctor spat contemptuously out the window and roared past. Ross said, “Hey
 “Oh, relax,” said the doctor. “That’s just the Cultureniks. Nobody pays any attention to *them*.”
 
 ===Chinese===
-他小心翼翼地摸了摸红色假发，看戴正了没有。医生似乎一眼都没离开路面，却开口了：“别碰它。人民警察头一个找的就是那种人——一看就不确定自己头发还在不在脑袋上的人。它掉不下来。”
+他小心翼翼地摸了摸红色假发，看戴正了没有。医生似乎一眼都没离开路面，却开口了：「别碰它。人民警察头一个找的就是那种人——一看就不确定自己头发还在不在脑袋上的人。它掉不下来。」
 
-“嗯哼，”罗斯说。路面似乎越来越糟；他们已经好几英里没见过一户人家了。他们转过一道车辙纵横的弯，前面立着一块牌子。
+「嗯哼，」罗斯说。路面似乎越来越糟；他们已经好几英里没见过一户人家了。他们转过一道车辙纵横的弯，前面立着一块牌子。
 
 > 停！
 > 前方为禁区
 > 警告：此路已布雷
 > 禁止通行！请绕行
-> “越界者无需另行警告，就地枪决。”第 404–5 号法令
-> 人民文化与团结人民委员部。
+> 「越界者无需另行警告，就地枪决。」第 404–5 号法令
+> 文化与团结人民委员部。
 
-医生轻蔑地朝窗外啐了一口，轰着油门冲了过去。罗斯喊：“喂！”
+医生轻蔑地朝窗外啐了一口，轰着油门冲了过去。罗斯喊：「喂！」
 
-“哦，放轻松，”医生说。“那不过是文化佬（Cultureniks）的把戏。没人把他们*当回事*。”
+「哦，放轻松，」医生说。「那不过是文化佬（Cultureniks）的把戏。没人把他们*当回事*。」
 
 ===Original===
 Ross swallowed and sat as lightly as possible on the green leather cushion of the car. By the time they had gone a quarter of a mile, he began to feel a little reassured that the doctor knew what he was talking about. Then the doctor swerved sharply to miss a rusted hulk and almost skidded off the road. He swore and manhandled the wheel until they were back on the straightaway.
@@ -4875,13 +4869,13 @@ Ross squawked, “But you said—”
 ===Chinese===
 罗斯咽了口唾沫，在车的绿皮座椅上尽量坐得轻一点。开出四分之一英里后，他开始稍稍安心，觉得医生说的话有谱。紧接着医生猛打方向盘躲开一个锈蚀的残骸，差点滑出路去。他咒骂着死命扳方向盘，直到车子回到直道上。
 
-罗斯嘴唇发白，问：“那是什么？”
+罗斯嘴唇发白，问：「那是什么？」
 
-“汽车，”医生咕哝道。“压了地雷。蠢货！”
+「汽车，」医生咕哝道。「压了地雷。蠢货！」
 
-罗斯尖声叫起来：“可你刚才不是说——”
+罗斯尖声叫起来：「可你刚才不是说——」
 
-“闭嘴，”医生紧张地命令道。“那是几个礼拜前的事了；他们还没来得及布新雷。”顿了顿。“我希望。”
+「闭嘴，」医生紧张地命令道。「那是几个礼拜前的事了；他们还没来得及布新雷。」顿了顿。「我希望。」
 
 ===Original===
 The car roared on. Ross closed his eyes, limply abandoning himself to what was in store. But if it was bad to see what was going on, the roaring, swerving, jolting race was ten times worse with his eyes closed. He opened them again in time to see another sign flash past, gone before he could read it.
@@ -4897,13 +4891,13 @@ The car roared on. Ross closed his eyes, limply abandoning himself to what was i
 ===Chinese===
 车轰鸣着往前冲。罗斯闭上眼睛，软软地听天由命。可要是眼睁睁看着这一切已经够糟，那么闭上眼睛再经历这场轰鸣着、甩着尾、颠簸着的狂飙，还要糟上十倍。他又睁开眼，正好看见又一块牌子一闪而过，没等看清就没了。
 
-“那是什么？”他追问。
+「那是什么？」他追问。
 
-“有什么区别？”医生咕哝道。“想回去吗？”
+「有什么区别？」医生咕哝道。「想回去吗？」
 
-“呃，不想——”罗斯想了一会儿。“不过，咱们非得开这么快吗？”
+「呃，不想——」罗斯想了一会儿。「不过，咱们非得开这么快吗？」
 
-“想赶到那儿就得这样。十英里前咱们穿过了人民警察的一块雷达屏；这会儿他们准追上来了。”
+「想赶到那儿就得这样。十英里前咱们穿过了人民警察的一块雷达屏；这会儿他们准追上来了。」
 
 ===Original===
 “Oh, I see,” Ross said weakly. “Look, Doc, tell me one thing—why do they make this place so hard to get to?”
@@ -4919,17 +4913,17 @@ The car roared on. Ross closed his eyes, limply abandoning himself to what was i
 “Because they didn’t, that’s why. Shut up! Expect me to tell you why the Peepeece do anything? They don’t know themselves. It isn’t Jonesly to destroy, I guess.”
 
 ===Chinese===
-“哦，明白了，”罗斯有气无力地说。“我说，医生，告诉我一件事——他们干吗把这地方弄得这么难进？”
+「哦，明白了，」罗斯有气无力地说。「我说，医生，告诉我一件事——他们干吗把这地方弄得这么难进？」
 
-“禁忌区，”医生简短地说。“不许进。”
+「禁忌区，」医生简短地说。「不许进。」
 
-“为什么不许？”
+「为什么不许？」
 
-“因为就是不许。不想让人翻那些老记录。”
+「因为就是不许。不想让人翻那些老记录。」
 
-“那干吗不干脆把老记录放进安全的地方——或者干脆烧了拉倒？”
+「那干吗不干脆把老记录放进安全的地方——或者干脆烧了拉倒？」
 
-“因为他们没烧，就这么回事。闭嘴！你还指望我告诉你人民警察干事的理由？他们自己都不知道。破坏大概不符合琼斯之道。”
+「因为他们没烧，就这么回事。闭嘴！你还指望我告诉你人民警察干事的理由？他们自己都不知道。破坏大概不符合琼斯之道。」
 
 ===Original===
 Ross shut up. He leaned against the window, letting the air rush over his head. They were moving through forest, purplish squatty trees with long, rustling leaves. The sky overhead was crisp and cool looking; it was still early morning. Ross exhaled a long breath. Back on Halsey’s Planet he would be getting up about now, rising out of a soft, warm bed, taking his leisurely time about breakfast, climbing into a comfortable car to make his way to the spaceport where he was safe, respected, and at home … Damn Haarland!
@@ -4964,20 +4958,20 @@ Surprisingly, the doctor glanced at him and laughed with a note of respect. He t
 Ross found that he was able to smile. There was a point, he realized with astonishment, where courage came easily; it was the only thing left. He sat up straighter and breathed the air more deeply. Then it happened.
 
 ===Chinese===
-> “工人、农民、琼斯们，全体注意——”
-> “特此布告，昭告四方——”
-> “警告再三仍不退避——”
-> “**这个**送你们下地狱见阎王！”
+> 「工人、农民、琼斯们，全体注意——」
+> 「特此布告，昭告四方——」
+> 「警告再三仍不退避——」
+> 「**这个**送你们下地狱见阎王！」
 
-“趴下！”医生大吼，缩在座位里，单手操纵着横冲直撞的汽车。罗斯一惊，跟着照做，但在这之前他已看清“**这个**”是什么：一门架在最后一块牌子后面几码处的雷达自动速射炮。炮口发出断续的咆哮，金属弹雨噼里啪啦打在车的装甲侧板上。这一梭子打完，医生立刻又坐直了；显然只有一轮扫射可怕。“哈，哈，”他冲那些不在场的造炮人嘲弄道。“蹩脚的五十毫米炮，连罐头盒都打不穿！”
+「趴下！」医生大吼，缩在座位里，单手操纵着横冲直撞的汽车。罗斯一惊，跟着照做，但在这之前他已看清「**这个**」是什么：一门架在最后一块牌子后面几码处的雷达自动速射炮。炮口发出断续的咆哮，金属弹雨噼里啪啦打在车的装甲侧板上。这一梭子打完，医生立刻又坐直了；显然只有一轮扫射可怕。「哈，哈，」他冲那些不在场的造炮人嘲弄道。「蹩脚的五十毫米炮，连罐头盒都打不穿！」
 
 罗斯喘着气直起身，正好赶上看到这一串牌子的最后一块：
 
-> “奉人民民主艺术与科学委员会令，轻武器处。”
+> 「奉人民民主艺术与科学委员会令，轻武器处。」
 
-他没好气地说：“他们连首诗都写不规范。你注意到第一行和第三行的韵脚了吗？”
+他没好气地说：「他们连首诗都写不规范。你注意到第一行和第三行的韵脚了吗？」
 
-出乎意料，医生瞥了他一眼，笑声里带着几分敬意。他从方向盘上腾出一只手，拍拍罗斯的肩膀。“你迟早会成为一个像样的琼斯人，我的孩子，”他保证道。“别为这些玩意儿操心；我跟你说过这地方是禁区。这些东西不值得费神。”
+出乎意料，医生瞥了他一眼，笑声里带着几分敬意。他从方向盘上腾出一只手，拍拍罗斯的肩膀。「你迟早会成为一个像样的琼斯人，我的孩子，」他保证道。「别为这些玩意儿操心；我跟你说过这地方是禁区。这些东西不值得费神。」
 
 罗斯发现自己居然还笑得出来。他惊讶地意识到，有那么一个临界点，到了那里勇气唾手可得；因为那是仅剩的东西了。他坐得更直，更深地呼吸空气。接着，事情就来了。
 
@@ -5013,13 +5007,13 @@ The doctor fanned himself and blew. “That’s it,” he said, looking around c
 Ross said wearily, “Yes, mighty funny! Look, Doc, why don’t you sort of wander around by yourself for a while? That big thing up ahead is the museum you were talking about, isn’t it?”
 
 ===Chinese===
-“那玩意儿，”医生说，“就值得费神了。”他示意罗斯别出声，竖起耳朵。远处是不是有轰鸣声，像另一辆车沿着他们走过的路追来？罗斯不确定；但医生的表情让他信了。“人民警察，”他简短地说。“从这儿起就得靠腿了。他们不会追过这里；但咱们得躲开视线。过了这儿，他们要是看见我们，凭琼斯真会*开枪*！”
+「那玩意儿，」医生说，「就值得费神了。」他示意罗斯别出声，竖起耳朵。远处是不是有轰鸣声，像另一辆车沿着他们走过的路追来？罗斯不确定；但医生的表情让他信了。「人民警察，」他简短地说。「从这儿起就得靠腿了。他们不会追过这里；但咱们得躲开视线。过了这儿，他们要是看见我们，凭琼斯真会*开枪*！」
 
-罗斯难以置信地瞪着。“这就是地球？”他问。
+罗斯难以置信地瞪着。「这就是地球？」他问。
 
-医生给自己扇着风，喘着气。“就是这儿，”他说，一边好奇地四下张望。“听说过好多次了，可我从来没来过，”他解释道。“长得够怪的，是不是？”他用胳膊肘捅捅罗斯，指给他们身旁路上一座破碎的混凝土建筑。“瞧见那座收费站了吗？”他狡黠地耳语。“八个面！”
+医生给自己扇着风，喘着气。「就是这儿，」他说，一边好奇地四下张望。「听说过好多次了，可我从来没来过，」他解释道。「长得够怪的，是不是？」他用胳膊肘捅捅罗斯，指给他们身旁路上一座破碎的混凝土建筑。「瞧见那座收费站了吗？」他狡黠地耳语。「八个面！」
 
-罗斯疲惫地说：“是啊，怪透了！我说，医生，你何不自己一个人溜达一会儿？前面那座大家伙就是你说的那座博物馆，对吧？”
+罗斯疲惫地说：「是啊，怪透了！我说，医生，你何不自己一个人溜达一会儿？前面那座大家伙就是你说的那座博物馆，对吧？」
 
 ===Original===
 The doctor squinted. His eyes were unnaturally bright, and his breathing was fast, but he was making an attempt to seem casual in the presence of these manifold obscenities of design. He licked his lips. “Round pillars,” he marveled. “Why, yes, I think that’s the museum. You go on up there, like you say. I’ll, uh, sort of see what there is to see. Jones, yes!” He staggered off, staring from ribald curbing to scatological wall in an orgy of prurience.
@@ -5033,13 +5027,13 @@ On its moldering double doors was a large lead seal. He read: “Surplus Informa
 Ross invoked the forcer of the door. If *he* could do it …
 
 ===Chinese===
-医生眯起眼。他的眼睛亮得反常，呼吸急促，但面对这满目设计上的淫词秽形，他还是竭力装出一副若无其事的样子。他舔舔嘴唇。“圆柱子，”他惊叹道。“哎呀，没错，我看那就是博物馆。你照你说的自己上去吧。我呢，呃，随便转转，看看有什么可看的。琼斯啊，真是！”他摇摇晃晃地走开了，从下流的路缘石一路看到淫秽的墙面，沉溺在一场眼福的狂欢之中。
+医生眯起眼。他的眼睛亮得反常，呼吸急促，但面对这满目设计上的淫词秽形，他还是竭力装出一副若无其事的样子。他舔舔嘴唇。「圆柱子，」他惊叹道。「哎呀，没错，我看那就是博物馆。你照你说的自己上去吧。我呢，呃，随便转转，看看有什么可看的。琼斯啊，真是！」他摇摇晃晃地走开了，从下流的路缘石一路看到淫秽的墙面，沉溺在一场眼福的狂欢之中。
 
-罗斯叹了口气，穿过荒无人烟、杂草丛生的街道，走向那座石头建筑——它开裂的门楣上仅存一个词：“地球”（Earth）。这全不对头，他几乎可以肯定；地球*必须*是一颗行星，而不是一座城。可话又说回来……
+罗斯叹了口气，穿过荒无人烟、杂草丛生的街道，走向那座石头建筑——它开裂的门楣上仅存一个词：「地球」（Earth）。这全不对头，他几乎可以肯定；地球*必须*是一颗行星，而不是一座城。可话又说回来……
 
 博物馆里必定有答案。
 
-它霉朽的双扇门上贴着一大枚铅封。他念道：“冗余信息存放处。未经授权人员禁止入内。”但铅封已被人撬开过；一扇门吱呀作响地虚掩着。
+它霉朽的双扇门上贴着一大枚铅封。他念道：「冗余信息存放处。未经授权人员禁止入内。」但铅封已被人撬开过；一扇门吱呀作响地虚掩着。
 
 罗斯暗暗祈求那位撬门先行者的保佑。既然*他*能进去……
 
@@ -5061,7 +5055,7 @@ And then, prying into the museum, Ross found the era during which agreement had 
 
 一间屋一间屋探过去，他慢慢意识到，自己正在一层一层剥开历史。第一层是那条布满陷阱的路，漫不经心地设计出来，保证光凭好奇心就会知难而退。其实并没有真正拒绝入内，因为几乎不可能有人会想来看看这地方。
 
-再一层，是铅封和那些机关。更早的时期。曾经有人说过：“这段公案已了。这段历史已定。我们已达成一致。只有危险分子或轻浮的好事之徒，才会想去翻这些死灰。”
+再一层，是铅封和那些机关。更早的时期。曾经有人说过：「这段公案已了。这段历史已定。我们已达成一致。只有危险分子或轻浮的好事之徒，才会想去翻这些死灰。」
 
 再往里，翻检博物馆，罗斯找到了达成一致的那个年代——那时还需要坚持、论证、劝说。
 
@@ -5079,7 +5073,7 @@ Subdivisions of the open shelves held works on Geographical Jonesology (the dist
 Ross went looking for a lower layer of history and found it in a bale of crumbling pamphlets. “Comrades, We Must Now Proceed to Consolidate Our Victory”; “Ultra-Jonesism, an Infantile Political Disorder”; “On the Fallacy of ‘Jonesism in One Country.’ ” These Ross devoured. They added up to the tale of a savage political battle among the victors of a greater war. Clemency was advocated and condemned; extermination of the opposition was casually mentioned; the Cultural Faction and the Biological Faction had obviously been long locked in a death struggle. Across the face of each pamphlet stood a similar logotype: the formula. It was enigmatically mentioned in one pamphlet, which almost incomprehensibly advanced the claims of the Biological faction to supremacy among the Joneses United: “Let us never forget, comrades, that the initiation of the great struggle was not caused by our will or by the will of our sincere and valiant opponents, the Culturists. The inexorable law of nature, LT=LOe−T⁄2N, was the begetter of that holocaust from which our planet has emerged purified—”
 
 ===Chinese===
-罗斯去寻找更深一层的历史，在一捆破脆的小册子里找到了。《同志们，我们现在必须着手巩固我们的胜利》；《超琼斯主义：一种政治幼稚病》；《论“一国琼斯主义”之谬误》。这些罗斯都狼吞虎咽地读了。它们合起来讲的是一场更大战争的胜利者之间残酷的政治搏杀。有人鼓吹宽赦，有人痛斥宽赦；消灭反对派被轻描淡写地顺口提起；文化派与生物派显然早已陷入一场你死我活的缠斗。每本小册子的封面上都印着同一个标识：那个公式。有一本册子语焉不详地提到它，又近乎莫名其妙地鼓吹起生物派在联合琼斯人中的霸权：“同志们，让我们永远不要忘记，伟大斗争的发端，既非出于我们的意志，也非出于我们真诚而英勇的对手——文化派——的意志。自然界的无情节律，LT=LOe−T⁄2N，才是那场浩劫的始作俑者，我们的行星正是从那场浩劫中得到了净化——”
+罗斯去寻找更深一层的历史，在一捆破脆的小册子里找到了。《同志们，我们现在必须着手巩固我们的胜利》；《超琼斯主义：一种政治幼稚病》；《论「一国琼斯主义」之谬误》。这些罗斯都狼吞虎咽地读了。它们合起来讲的是一场更大战争的胜利者之间残酷的政治搏杀。有人鼓吹宽赦，有人痛斥宽赦；消灭反对派被轻描淡写地顺口提起；文化派与生物派显然早已陷入一场你死我活的缠斗。每本小册子的封面上都印着同一个标识：那个公式。有一本册子语焉不详地提到它，又近乎莫名其妙地鼓吹起生物派在联合琼斯人中的霸权：「同志们，让我们永远不要忘记，伟大斗争的发端，既非出于我们的意志，也非出于我们真诚而英勇的对手——文化派——的意志。自然界的无情节律，LT=LOe−T⁄2N，才是那场浩劫的始作俑者，我们的行星正是从那场浩劫中得到了净化——」
 
 ===Original===
 Was it now?
@@ -5109,9 +5103,9 @@ The simplest statement of the problem they found was in the paper-backed “Why 
 “How did the Joneses get that way? Many of you were too young when this long war began to be aware of the facts. Since then, wartime disruption of education and normal communications facilities has left you in the dark. This is the authoritative statement in simple language that explains why we fight.
 
 ===Chinese===
-“什么是琼斯人？”小册子自问自答道。“琼斯人不过是人，同你我一样。听到琼斯人超自然、杀不死的谣言，一笑置之即可。这些谣言之所以产生，是因为琼斯人与琼斯人之间出奇地相像。在遭遇战里一枪打穿一个琼斯人，却看见另一个站起来端着刺刀朝你扑来，这种经历令人胆寒；在混战之中，就好像死掉的琼斯人又爬起来进攻了。但事实并非如此。绝不让谣言不受驳斥地流传，也绝不漏报惯造谣言者。
+「什么是琼斯人？」小册子自问自答道。「琼斯人不过是人，同你我一样。听到琼斯人超自然、杀不死的谣言，一笑置之即可。这些谣言之所以产生，是因为琼斯人与琼斯人之间出奇地相像。在遭遇战里一枪打穿一个琼斯人，却看见另一个站起来端着刺刀朝你扑来，这种经历令人胆寒；在混战之中，就好像死掉的琼斯人又爬起来进攻了。但事实并非如此。绝不让谣言不受驳斥地流传，也绝不漏报惯造谣言者。
 
-“琼斯人怎么会变成这样？这场漫长的战争开始时，你们许多人年纪太小，还不知情。此后，战乱对教育和正常通讯设施的破坏，让你们一直蒙在鼓里。以下就是用浅显语言写成的权威声明，解释我们为何而战。
+「琼斯人怎么会变成这样？这场漫长的战争开始时，你们许多人年纪太小，还不知情。此后，战乱对教育和正常通讯设施的破坏，让你们一直蒙在鼓里。以下就是用浅显语言写成的权威声明，解释我们为何而战。
 
 ===Original===
 “This planet was colonized, presumably from the quasi-legendary planet Earth. (The famous Earth Archives Building, incidentally, is supposed to derive its puzzling name from this fact.) It is presumed that the number of colonists was originally small, probably in the hundreds. Though the number of human beings on the planet increased enormously as the generations passed, genetically the population remained small. The same ones (heredity units) were combined and reshuffled in varying combinations, but no new ones were added. Now, it is a law of genetics that in small populations, variations tend to smooth out and every member of the population tends to become like every other member. So-called unfixed genes are lost as the generations pass; the end product of this process would theoretically be a population in which every member had exactly the same genes as every other member. This is a practical impossibility, but the Joneses whom we fight are a tragic demonstration of the fact that the process need not be pushed to its ultimate extreme to dislocate the life of a planet and cause endless misery to its dwellers.
@@ -5119,9 +5113,9 @@ The simplest statement of the problem they found was in the paper-backed “Why 
 “From our very earliest records there have been Joneses. It is theorized that this gangling redheaded type was well represented aboard the original colonizing ship, but some experts believe one Jones type and the workings of chance would be sufficient to produce the unhappy situation of type-dominance.
 
 ===Chinese===
-“本行星是殖民开拓出来的，据信来自半传说的行星地球。（顺带一提，著名的地球档案馆那座建筑令人费解的名字，据说就源于这一事实。）可以推定，殖民者的数量起初很少，大约几百人。尽管世代更迭，行星上的人口大为增加，但从遗传学上说，这个种群始终很小。同样的那些遗传单位被翻来覆去地组合、再组合，却没有新的加入。而遗传学有一条定律：在小种群里，变异会趋于抹平，每个成员都趋于变得和其他成员一个样。所谓未固定的基因，随着世代流逝而丢失；这一过程的终点产物，在理论上是一个人人基因完全相同的种群。这在实际上不可能，但我们与之作战的琼斯人却悲惨地证明：这一过程不必推到终极极致，就足以搞乱一颗行星的生活，给它的居民带来无穷的苦难。
+「本行星是殖民开拓出来的，据信来自半传说的行星地球。（顺带一提，著名的地球档案馆那座建筑令人费解的名字，据说就源于这一事实。）可以推定，殖民者的数量起初很少，大约几百人。尽管世代更迭，行星上的人口大为增加，但从遗传学上说，这个种群始终很小。同样的那些遗传单位被翻来覆去地组合、再组合，却没有新的加入。而遗传学有一条定律：在小种群里，变异会趋于抹平，每个成员都趋于变得和其他成员一个样。所谓未固定的基因，随着世代流逝而丢失；这一过程的终点产物，在理论上是一个人人基因完全相同的种群。这在实际上不可能，但我们与之作战的琼斯人却悲惨地证明：这一过程不必推到终极极致，就足以搞乱一颗行星的生活，给它的居民带来无穷的苦难。
 
-“从我们最早的记录起，就有琼斯人。有一种理论认为，这种瘦长红发的类型在最初那艘殖民船上为数不少；但也有一些专家相信，只要有一个琼斯型，加上偶然性的作用，就足以造成这种类型占统治地位的不幸局面。
+「从我们最早的记录起，就有琼斯人。有一种理论认为，这种瘦长红发的类型在最初那艘殖民船上为数不少；但也有一些专家相信，只要有一个琼斯型，加上偶然性的作用，就足以造成这种类型占统治地位的不幸局面。
 
 ===Original===
 “Some twenty-five years ago Joneses were everywhere among us and not, as now, withdrawn to South Continent and organized into a ruthless aggressor nation. They made up about thirty percent of the population and had become a closely knit organization devoted to mutual help. They held the balance of political power in every election from the municipal to the planetary level and virtually monopolized production and finance. There were fanatics and rabble-rousers among them who readily exploited a rising tide of discontent over a series of curbing laws, finally pushed through by a planetary majority, united at last in self-defense against the rapacity and ruthless self-interest of the Joneses.
@@ -5129,9 +5123,9 @@ The simplest statement of the problem they found was in the paper-backed “Why 
 “The Joneses withdrew en masse to South Continent. Some sincerely wished them well; others scoffed at the secession as a sulky and childish gesture. Only a handful of citizens guessed the terrible truth, and were laughed at for their pains. Five years after their withdrawal the Joneses returned across the Vandemeer Peninsula and the war had begun.
 
 ===Chinese===
-“大约二十五年前，琼斯人还遍布我们中间，而不像现在这样退守南大陆、组织成一个冷酷的侵略国家。他们约占总人口的百分之三十，已结成一个致力于互助的紧密组织。从市政选举到全星选举，他们掌握着每一次选举的政治天平，实际上垄断了生产与金融。他们中间有狂热分子和煽动家，轻易地利用了民众对一系列限制法案日益高涨的不满——那些法案最终由全星多数通过，这多数人终于在自卫中团结起来，反抗琼斯人的贪婪与无情的自私。
+「大约二十五年前，琼斯人还遍布我们中间，而不像现在这样退守南大陆、组织成一个冷酷的侵略国家。他们约占总人口的百分之三十，已结成一个致力于互助的紧密组织。从市政选举到全星选举，他们掌握着每一次选举的政治天平，实际上垄断了生产与金融。他们中间有狂热分子和煽动家，轻易地利用了民众对一系列限制法案日益高涨的不满——那些法案最终由全星多数通过，这多数人终于在自卫中团结起来，反抗琼斯人的贪婪与无情的自私。
 
-“琼斯人集体迁往南大陆。有人真诚地祝他们好运；也有人嘲笑这场分离是赌气的孩子气举动。只有寥寥几个公民猜到了可怕的真相，还为此白白被人笑话。撤退五年之后，琼斯人越过范德米尔半岛打了回来，战争开始了。
+「琼斯人集体迁往南大陆。有人真诚地祝他们好运；也有人嘲笑这场分离是赌气的孩子气举动。只有寥寥几个公民猜到了可怕的真相，还为此白白被人笑话。撤退五年之后，琼斯人越过范德米尔半岛打了回来，战争开始了。
 
 ===Original===
 “A final word. There has been much loose talk among the troops about the slogan of the Joneses, which goes LT = L0e−T / 2N. Some uninformed people actually believe it is an invocation which gives the Joneses supernatural power and invulnerability. It is not. It is merely an ancient and well-known formula in genetics which quantitatively describes the loss of unfixed genes from a population. By mouthing this formula, the Joneses are simply expressing in a compact way their ruthless determination that all genes except theirs shall disappear from the planet and the Joneses alone survive. In the formula LT means the number of genes after the lapse of T years, L0 means the original number of genes, e means the base of the natural system of logarithms and N means number of generations.”
@@ -5139,9 +5133,9 @@ The simplest statement of the problem they found was in the paper-backed “Why 
 The surgeon said slowly and with wonder: “So *that* was my God!” He stretched out his hands before him. The fingers were rock-steady.
 
 ===Chinese===
-“最后说一句。军中流传着不少关于琼斯人口号的闲话，那口号是 LT = L0e−T / 2N。一些不明真相的人竟然相信，这是一句咒语，赋予琼斯人超自然的力量和刀枪不入之身。并非如此。它不过是遗传学里一个古老而著名的公式，定量地描述一个种群中未固定基因的流失。琼斯人把这句公式挂在嘴上，不过是把他们冷酷的决心压缩成一句话：除他们的基因外，一切基因都应从这颗行星上消失，唯有琼斯人存活。公式中，LT 表示经过 T 年后基因的数目，L0 表示基因的初始数目，e 表示自然对数系的底，N 表示世代数。”
+「最后说一句。军中流传着不少关于琼斯人口号的闲话，那口号是 LT = L0e−T / 2N。一些不明真相的人竟然相信，这是一句咒语，赋予琼斯人超自然的力量和刀枪不入之身。并非如此。它不过是遗传学里一个古老而著名的公式，定量地描述一个种群中未固定基因的流失。琼斯人把这句公式挂在嘴上，不过是把他们冷酷的决心压缩成一句话：除他们的基因外，一切基因都应从这颗行星上消失，唯有琼斯人存活。公式中，LT 表示经过 T 年后基因的数目，L0 表示基因的初始数目，e 表示自然对数系的底，N 表示世代数。」
 
-医生缓缓地、满怀惊叹地说：“原来*那*就是我的神！”他把双手伸到面前。手指稳如磐石。
+医生缓缓地、满怀惊叹地说：「原来*那*就是我的神！」他把双手伸到面前。手指稳如磐石。
 
 ===Original===
 Ross left him and paced the corridor uneasily. Fine. Now he knew. Lost genes in genetically small populations. On Halsey’s Planet, some fertility gene, no doubt. On Azor, a male-sex-linked gene that provides men with the backbone required to come out ahead in the incessant war of the genders? Bernie was a gutless character. Here, all too many genes determining somatotype. On the planets that had dropped out of communication, who knew? Scientific-thought genes? Sex-drive-determining genes?
@@ -5179,7 +5173,7 @@ The answer was: on their bellies. They trudged through the forest for hours, ski
 
 这么说。排除不可能的，剩下的无论多么难以置信，都是真相。那么，他的计算里确实有个错。而一劳永逸验证这一点的办法，就是回到星舰上去。
 
-罗斯转身回到藏书室。“医生，”他喊道，“咱们怎么出去？”
+罗斯转身回到藏书室。「医生，」他喊道，「咱们怎么出去？」
 
 答案是：用肚皮贴地。他们在森林里跋涉了几个钟头，绕着路走，每当可疑的声响警告附近可能有人，就躲起来。人民警察知道他们在林子里；这一点毫无疑问。而一走出禁忌区，他们就得匍匐爬行。
 
@@ -5199,21 +5193,19 @@ Ross nodded invisibly in the dark. He had a thought, and suppressed it. But it w
 No, there wasn’t any doubt of it. Things were definitely looking up!
 
 ===Chinese===
-过了天黑很久，罗斯和医生才带着一身划伤和酸痛，赶到琼斯公路畔的小村琼西村（Jonesie-on-the-Pike）。借着村里唯一一扇透着人气的窗户的光，医生看了罗斯一眼，吓了一跳，打了个寒战。“你在这儿等着，”他命令道。“躲到灌木底下去——你的胡子蹭掉了。”
+过了天黑很久，罗斯和医生才带着一身划伤和酸痛，赶到琼斯公路畔的小村琼西村（Jonesie-on-the-Pike）。借着村里唯一一扇透着人气的窗户的光，医生看了罗斯一眼，吓了一跳，打了个寒战。「你在这儿等着，」他命令道。「躲到灌木底下去——你的胡子蹭掉了。」
 
 罗斯看着医生敲门，被让了进去。接下来的谈话他听不见，但他看见医生的手伸进口袋，然后握住门口那个人影的手。这才是全银河通用的语言，罗斯明白；他只希望屋主是个诚实的人——也就是说，收了贿赂就真办事的人，而不是转头向人民警察告发他们。毫无疑问，他们的体貌特征早就广播出去了；进来那段路上一定布满了电视扫描器。
 
-门又开了，医生轻快地走出来。他大步走到街上，沿路走出十来步，等罗斯跟上来。“成了，”医生低声说。“半小时后有车来接咱们，就在前面四分之一英里左右的路上。走吧。”
+门又开了，医生轻快地走出来。他大步走到街上，沿路走出十来步，等罗斯跟上来。「成了，」医生低声说。「半小时后有车来接咱们，就在前面四分之一英里左右的路上。走吧。」
 
-“跟你说话的那个人怎么办？”罗斯问。“他不会告发我们吗？”
+「跟你说话的那个人怎么办？」罗斯问。「他不会告发我们吗？」
 
-医生轻笑。“我用私藏请他喝了口琼斯汁，”他说。“不会的，他谁也不会告发，至少醒过来之前不会。”
+医生轻笑。「我用私藏请他喝了口琼斯汁，」他说。「不会的，他谁也不会告发，至少醒过来之前不会。」
 
 罗斯在黑暗里点了点头，谁也看不见。他冒出一个念头，把它压了下去。可它不肯老实。他小心翼翼地再让它从潜意识里渗上来，翻来覆去从每个角度审视。
 
 不，毫无疑问。情况分明在好转！
-
----
 
 ===Original===
 Ben Jones roared, “Just what the hell do you think you’re doing, Doc?”
@@ -5227,15 +5219,15 @@ The doctor didn’t change his mild expression. He took a short, unhurried step 
 Ben Jones reeled back from the slap, his mouth open, hand to his face. “Hey!” he squawked.
 
 ===Chinese===
-本·琼斯吼道：“你到底他妈的在干什么，医生？”
+本·琼斯吼道：「你到底他妈的在干什么，医生？」
 
-医生把罗斯推进门，转身面对另一个琼斯。他温和地问：“什么？”
+医生把罗斯推进门，转身面对另一个琼斯。他温和地问：「什么？」
 
-“你听见了！”本·琼斯叫嚣道。“我放你带这一个出去，说不定就已经是错了。可我凭琼斯绝不容你把三个都带出这儿。你到底想搞什么名堂？”
+「你听见了！」本·琼斯叫嚣道。「我放你带这一个出去，说不定就已经是错了。可我凭琼斯绝不容你把三个都带出这儿。你到底想搞什么名堂？」
 
 医生脸上的温和纹丝不变。他从容不迫地向前迈了一小步。*啪。*
 
-本·琼斯被这一巴掌打得踉跄后退，张着嘴，手捂着脸。“喂！”他尖叫。
+本·琼斯被这一巴掌打得踉跄后退，张着嘴，手捂着脸。「喂！」他尖叫。
 
 ===Original===
 The doctor said levelly, “I’m telling you this just one time, Ben. *Don’t cross me.* You’ve got the guns, but I’ve got these.” He held up his spread hands. “You can shoot me, I won’t deny that. But you can’t make me do your dirty work for you. From now on things go my way—with these three people, with my own life, with the bootleg plastic surgery we do to keep you in armored cars. Or else there won’t *be* any plastic surgery.”
@@ -5249,15 +5241,15 @@ The other two Joneses in the room shuffled and looked uncomfortable. One of them
 The look that Ben Jones gave him was pure poison, but the man stood up to it, and in a minute Ben Jones looked away. “Sure,” he said distantly. “You go right ahead, Doc. We’ll talk this over again later on, when we’ve all had a chance to cool off.”
 
 ===Chinese===
-医生平声说：“这话我只跟你说一遍，本。*别跟我作对。*你们有枪，可我有这个。”他举起张开的双手。“你可以毙了我，这我不否认。可你没法逼我替你们干脏活。从今往后，事情得按我的方式办——对这三个人，对我自己的命，对咱们为让你坐上装甲车而偷偷干的那种黑市整形。不然的话，就*别想再有*什么整形了。”
+医生平声说：「这话我只跟你说一遍，本。*别跟我作对。*你们有枪，可我有这个。」他举起张开的双手。「你可以毙了我，这我不否认。可你没法逼我替你们干脏活。从今往后，事情得按我的方式办——对这三个人，对我自己的命，对咱们为让你坐上装甲车而偷偷干的那种黑市整形。不然的话，就*别想再有*什么整形了。」
 
-本·琼斯咽了口唾沫，罗斯看得出这人在天人交战。过了一会儿他说：“犯不上动气嘛，医生。咱们不是一直处得挺好？只是，也许你没意识到这三个有多危险——”
+本·琼斯咽了口唾沫，罗斯看得出这人在天人交战。过了一会儿他说：「犯不上动气嘛，医生。咱们不是一直处得挺好？只是，也许你没意识到这三个有多危险——」
 
-“闭嘴，”医生说。“对吧，伙计们？”
+「闭嘴，」医生说。「对吧，伙计们？」
 
-屋里另外两个琼斯挪着脚，面有难色。其中一个说：“别发火，本，可这事儿看起来还真像他说得对。你来之前我们跟医生小小谈了谈。账是算得通的，你不得不服。活是他干的；咱们就该让他也有点发言权。”
+屋里另外两个琼斯挪着脚，面有难色。其中一个说：「别发火，本，可这事儿看起来还真像他说得对。你来之前我们跟医生小小谈了谈。账是算得通的，你不得不服。活是他干的；咱们就该让他也有点发言权。」
 
-本·琼斯投给他的目光淬满了毒，可那人扛住了，一分钟后本·琼斯移开了眼。“行啊，”他冷冷地说。“你尽管去，医生。这事咱们回头再谈，等大家都有机会消消气。”
+本·琼斯投给他的目光淬满了毒，可那人扛住了，一分钟后本·琼斯移开了眼。「行啊，」他冷冷地说。「你尽管去，医生。这事咱们回头再谈，等大家都有机会消消气。」
 
 ===Original===
 The doctor nodded coldly and followed Ross out. Helena and Bernie, suitably Jonesified for the occasion, were already in the car; Ross and the doctor jumped in with them, and they drove away. Now that the strain was relaxed a bit the doctor was panting, but there was a grin on his lips. “Son-of-a-Jones,” he said happily, “I’ve been waiting five years for this day!”
@@ -5273,19 +5265,17 @@ Ross’s eyes widened. “Not even you, Doc?”
 “Sure,” said Ross confidently. “And Doc—welcome to our party.”
 
 ===Chinese===
-医生冷冷点头，跟着罗斯出去了。海伦娜和伯尼已按场合做了得体的琼斯化打扮，正在车里等着；罗斯和医生跳进去，车开走了。弦一松下来，医生便喘个不停，嘴角却挂着笑。“琼斯娘的，”他快活地说，“这一天我等了五年！”
+医生冷冷点头，跟着罗斯出去了。海伦娜和伯尼已按场合做了得体的琼斯化打扮，正在车里等着；罗斯和医生跳进去，车开走了。弦一松下来，医生便喘个不停，嘴角却挂着笑。「琼斯娘的，」他快活地说，「这一天我等了五年！」
 
-罗斯问：“没事吧？他们不会追来？”
+罗斯问：「没事吧？他们不会追来？」
 
-“不会，本·琼斯不会。他有自己的办事路数。不过，要是我们蠢到再回那儿去——趁我不在，他有机会跟其他人嘀咕过之后——那就是另一回事了。可我们不回去。”
+「不会，本·琼斯不会。他有自己的办事路数。不过，要是我们蠢到再回那儿去——趁我不在，他有机会跟其他人嘀咕过之后——那就是另一回事了。可我们不回去。」
 
-罗斯瞪大眼睛。“连你也不回去，医生？”
+罗斯瞪大眼睛。「连你也不回去，医生？」
 
-“尤其是我。”医生专心开车。过了一会儿：“要是我把你们送到接头点，从那儿你们找得到自己的船吗？”他问。
+「尤其是我。」医生专心开车。过了一会儿：「要是我把你们送到接头点，从那儿你们找得到自己的船吗？」他问。
 
-“找得到，”罗斯信心十足。“还有，医生——欢迎入伙。”
-
----
+「找得到，」罗斯信心十足。「还有，医生——欢迎入伙。」
 
 ===Original===
 Space had never looked better.
@@ -5303,7 +5293,7 @@ He threw his pencil across the room and swore. “I don’t get it,” he compla
 
 可他交叉核对星图后发现，它几乎朝着完全相反的方向去了，去了琼斯星。
 
-他把铅笔摔过整个舱房，咒骂起来。“我搞不懂，”他抱怨道。
+他把铅笔摔过整个舱房，咒骂起来。「我搞不懂，」他抱怨道。
 
 ===Original===
 “It’s probably broken, Ross,” Helena told him seriously. “You know how machines are. They’re *always* doing something funny just when you least expect it.”
@@ -5323,21 +5313,21 @@ Ross gritted his teeth and doggedly started all over again with the computations
 “My goodness, Ross don’t *yell* at me! There was that silly light flashing all the time. It was driving me out of my *mind*. Well, I knew *perfectly* well that I wasn’t going to get anywhere if it was going to act like *that*, so I just—”
 
 ===Chinese===
-“它多半是坏了吧，罗斯，”海伦娜一本正经地告诉他。“机器就是那样。*偏偏*在你最想不到的时候，干出点什么滑稽事来。”
+「它多半是坏了吧，罗斯，」海伦娜一本正经地告诉他。「机器就是那样。*偏偏*在你最想不到的时候，干出点什么滑稽事来。」
 
 罗斯把回嘴的话狠狠咬碎在牙关里。伯尼也贡献了他的只言片语，连萨姆·琼斯医生——他的种族连太空飞行的记忆都已失落——也提了一条建议。罗斯把他们统统骂了一遍，然后又腾出时间骂了操舵板、骂了星舰、骂了哈兰德、骂了韦斯利，最要命的是骂了他自己。
 
-海伦娜示威似的转过背去。她对伯尼说：“瞧罗斯那副样子，有时候你真会以为，全世界*就他一个人*摆弄过这玩意儿。天哪，我*早就知道*那块破板子*靠不住*！我自己不是也跟它打过一模一样的交道吗？”
+海伦娜示威似的转过背去。她对伯尼说：「瞧罗斯那副样子，有时候你真会以为，全世界*就他一个人*摆弄过这玩意儿。天哪，我*早就知道*那块破板子*靠不住*！我自己不是也跟它打过一模一样的交道吗？」
 
 罗斯咬紧牙关，倔着头把去地球的计算从头再来了一遍。然后，他慢慢地愣住了。
 
-“海伦娜，”他悄声说。“你打过什么交道？”
+「海伦娜，」他悄声说。「你打过什么交道？」
 
-“就是现在这个呀！你*不记得*了吗，罗斯？你和伯尼蹲班房、我不得不去救你们那回？”
+「就是现在这个呀！你*不记得*了吗，罗斯？你和伯尼蹲班房、我不得不去救你们那回？」
 
-“出了什么事？”罗斯喊道。
+「出了什么事？」罗斯喊道。
 
-“天哪，罗斯，别冲我*嚷嚷*！那个小灯一直闪呀闪的，快把我逼*疯*了。后来嘛，我*完全*明白，它要是老*那么*闹腾，我哪儿也到不了，所以我就——”
+「天哪，罗斯，别冲我*嚷嚷*！那个小灯一直闪呀闪的，快把我逼*疯*了。后来嘛，我*完全*明白，它要是老*那么*闹腾，我哪儿也到不了，所以我就——」
 
 ===Original===
 Ross, eyes glazed, robotlike, lifted the cover off the main Wesley unit. Down at the socket of the alarm signal, shorting out two delicately machined helices that were a basic part of the Wesley drive, wedged between an eccentric vernier screw and a curious crystalline lattice, was—the hairpin.
@@ -5359,17 +5349,17 @@ She got only icy stares. After a while she sulkily began setting up the Wesley b
 ===Chinese===
 罗斯目光发直，机器人似的掀开了韦斯利主机组的外盖。在警报信号的插座那儿，把韦斯利驱动基础部件的两只精密加工的螺旋线圈短接起来、楔在一颗偏心微调螺丝和一格古怪的晶格之间的，是——那只发夹。
 
-他把它拈出来，难以置信地瞪着。“手册上写着，‘任何低于 C-十二级的技术员，一律不得对韦斯利驱动装置的任何部分作任何改动。’她不喜欢警报响。于是她把它修好了。用一只发夹。”
+他把它拈出来，难以置信地瞪着。「手册上写着，『任何低于 C-十二级的技术员，一律不得对韦斯利驱动装置的任何部分作任何改动。』她不喜欢警报响。于是她把它修好了。用一只发夹。」
 
-海伦娜咯咯笑着向伯尼求援。“他是不是能笑*死人*？”她问。
+海伦娜咯咯笑着向伯尼求援。「他是不是能笑*死人*？」她问。
 
-罗斯双目无光，双手抽搐。“杀人，”他咕哝着，朝海伦娜逼近。“杀人，杀人，杀人——”
+罗斯双目无光，双手抽搐。「杀人，」他咕哝着，朝海伦娜逼近。「杀人，杀人，杀人——」
 
-“救命啊！”她尖叫。
+「救命啊！」她尖叫。
 
 两个男人借助琼斯医生药袋里的一针剂，总算把罗斯制住了。
 
-海伦娜眼泪汪汪，努力向其他人解释：“根本就*毫无*缘由嘛——”
+海伦娜眼泪汪汪，努力向其他人解释：「根本就*毫无*缘由嘛——」
 
 她只换来一片冰冷的瞪视。过了一会儿，她赌着气开始为跃迁地球设定韦斯利操舵板。
 
@@ -5387,11 +5377,11 @@ They smothered him with relieved protestations that they understood perfectly an
 ===Chinese===
 罗斯醒来，头脑清明，神志警觉。海伦娜和伯尼正忧心忡忡地望着他。
 
-他明白了，勉强说：“对不起，我失控了。我不是有意吓你们。当时眼前好像一黑——”
+他明白了，勉强说：「对不起，我失控了。我不是有意吓你们。当时眼前好像一黑——」
 
-他们如释重负地连声安慰，说他们完全理解，海伦娜再也不会把发夹插进韦斯利驱动里去了。哪怕船没有爆炸。哪怕她确曾把两个月人从「密涅瓦」号里救出来过。
+他们如释重负地连声安慰，说他们完全理解，海伦娜再也不会把发夹插进韦斯利驱动里去了。哪怕船没有爆炸。哪怕她确曾把两个男人从「密涅瓦」号里救出来过。
 
-“反正呢，”她快活地说，“我们离开地球了。至少，按星图的说法，那儿*应该*是地球。”
+「反正呢，」她快活地说，「我们到地球外头了。至少，按星图的说法，那儿*应该*是地球。」
 
 ===Original===
 He unkinked himself and studied the planet through a vision screen at its highest magnification. The apparent distance was one mile; nothing was hidden from him.
@@ -5409,15 +5399,15 @@ Ross frowned. “Of course. Do you think *these* people are savages? We’ll go 
 ===Chinese===
 他伸展了一下僵直的身子，把显像屏的放大倍率调到最高，研究那颗行星。表观距离一英里；什么都没法瞒过他。
 
-“天哪，”他叹服地说。“科学！这才让人明白，咱们以前是多落后的瞎摸乱撞。”
+「天哪，」他叹服地说。「科学！这才让人明白，咱们以前是多落后的瞎摸乱撞。」
 
 在那颗宜人的、缀着云朵的蓝绿色行星上，他们显然拥有它。科学！白色的巍峨城市，塔尖之间飞桥交织——还莫名其妙地装饰着一种像散热鳍片的东西。巨大的超流线型车辆懒洋洋地巡行在道路和天空。长长的浮筒相连的城市在海洋的胸脯上缓缓起伏。科学！
 
-罗斯虔敬地说：“我们到了。弗拉尼说得对。海伦娜，伯尼，医生——也许这里是我们所有人的母星，也许不是。但建造了那些城市的人*必定*知道全部答案。海伦娜，请你让我们降落好吗？”
+罗斯虔敬地说：「我们到了。弗拉尼说得对。海伦娜，伯尼，医生——也许这里是我们所有人的母星，也许不是。但建造了那些城市的人*必定*知道全部答案。海伦娜，请你让我们降落好吗？」
 
-“没问题，罗斯。要找座太空港吗？”
+「没问题，罗斯。要找座太空港吗？」
 
-罗斯皱起眉。“当然。你以为*这些*人是野蛮人？我们要堂堂正正地进去，把我们的问题摆给他们。再说，想想他们该有什么样的雷达网！就算想溜也绝对溜不过去。”
+罗斯皱起眉。「当然。你以为*这些*人是野蛮人？我们要堂堂正正地进去，把我们的问题摆给他们。再说，想想他们该有什么样的雷达网！就算想溜也绝对溜不过去。」
 
 ===Original===
 Helena casually fingered the controls; there was the sickening swoop characteristic of her ship-handling, several times repeated. As she jerked them wildly across the planet’s orbit she explained over her shoulder, “I had the darnedest time finding a really big spaceport on that little radar thing—oops!—but there’s a nice-looking one near that coastal city. Whee! That was close! There was one—sorry, Ross—on a big lake inland, but I didn’t like—Now everybody be very quiet. This is the hard part and I have to concentrate.”
@@ -5429,11 +5419,11 @@ Helena landed the ship with her usual timber-shivering crash. “Now,” she sai
 Ross dragged himself, bruised, from the floor. He had to agree. It was nice. The landing field, rimmed by gracious, light buildings (with the cooling fins), was dotted with great, silvery ships. They didn’t, Ross thought with a twinge of irritation, seem to be space vessels, though; leave it to Helena to get them down at some local airport! Still—the ships also, he noticed, were liberally studded with the fins. He peered at them with puzzlement and a rising sense of excitement. Certainly they had a function, and that function could only be some sort of energy receptor. Could it be—dared he imagine that it was the long-dreamed-of cosmic energy tap? What a bonus that would be to bring back with him! And what other marvels might this polished technology have to give them …
 
 ===Chinese===
-海伦娜漫不经心地拨弄操纵器；她开车特有的那种令人作呕的俯冲接连来了好几回。她拽着船在行星轨道上狂野地穿掠，一边扭头解释：“我在那个小小的雷达玩意儿上找一座真正的大太空港，费了好大的劲——哎呀！——不过那座海边城市附近有个挺好玩的。哇哦！好险！本来内陆一个大湖上有一个——对不住了，罗斯——可我不喜欢——好了，现在大家都安静。这段最难，我得专心。”
+海伦娜漫不经心地拨弄操纵器；她开车特有的那种令人作呕的俯冲接连来了好几回。她拽着船在行星轨道上狂野地穿掠，一边扭头解释：「我在那个小小的雷达玩意儿上找一座真正的大太空港，费了好大的劲——哎呀！——不过那座海边城市附近有个挺好玩的。哇哦！好险！本来内陆一个大湖上有一个——对不住了，罗斯——可我不喜欢——好了，现在大家都安静。这段最难，我得专心。」
 
 罗斯死死抓住扶手。
 
-海伦娜用她那惯常的震得龙骨发颤的坠地法把船落了地。“好了，”她利落地说，“咱们最好给它留点时间冷却。这地方*真*不错，是不是？”
+海伦娜用她那惯常的震得龙骨发颤的坠地法把船落了地。「好了，」她利落地说，「咱们最好给它留点时间冷却。这地方*真*不错，是不是？」
 
 罗斯带着一身淤青从地板上爬起来。他不得不承认。是不错。降落场四周环绕着优雅的浅色建筑（带散热鳍片），场内点缀着一艘艘巨大的银色飞船。可是，罗斯带着一丝恼火想道，那些似乎并不是宇宙飞船；海伦娜就是有本事把他们降到什么本地机场来！不过——他又注意到，那些船上也密密麻麻镶满了鳍片。他迷惑地眯眼细看，心里越来越兴奋。这些鳍片必定有功能，而那功能只能是某种能量接收器。难道是——他敢不敢想象，那就是人们梦想已久的宇宙能量汲取器？要是能带一个回去，那是多大的收获！而这套精湛的技术，还可能赠予他们什么样的奇迹……
 
@@ -5447,7 +5437,7 @@ Then he saw the faces of the passengers.
 He drew in his breath sharply. Godlike. Two men whose brows were cliffs of alabaster, whose chins were strong with the firmness of steady, flamelike wisdom. Two women whose calm, lovely features made the heart within him melt and course.
 
 ===Chinese===
-伯尼打断了他。他说：“嘿，罗斯。有人来了。”
+伯尼打断了他。他说：「嘿，罗斯。有人来了。」
 
 可就连伯尼的语气都带着敬畏。一辆气派非凡的车正穿过场地朝他们爬过来。它长长的、低低的、流线如子弹——也带着散热鳍片。多层银色金属板材与光亮的黑漆交相辉映。车的四周有一圈花边似的、重重叠叠的金属褶皱和皱痕，仿佛裙摆被碾得皱皱巴巴。罗斯叹为观止：这些人解决了多大的生产工艺难题啊，竟能用模具把那些形状冲压出来。
 
@@ -5471,13 +5461,13 @@ Good old doc staggered into the room, obviously loaded to the gills by a very en
 ===Chinese===
 那辆车在离船敞开的星闸十码处停下。车头喷起一道十英尺高的火花泉，闪遍彩虹七色。与此同时，一位神祇般的乘客碰了碰方向盘，响起一声甜美、尖利、不容抗拒的召唤，如同百件弦乐与铜管齐鸣。
 
-海伦娜低语：“他们要我们出去。罗斯——罗斯——我不敢面对*他们*！”她把脸埋进手里。
+海伦娜低语：「他们要我们出去。罗斯——罗斯——我不敢面对*他们*！」她把脸埋进手里。
 
-“稳住，”他郑重地说。“他们只是人。”
+「稳住，」他郑重地说。「他们只是人。」
 
-罗斯紧紧抓住这个信念；他几乎不敢让自己去想，哪怕一秒钟：这些人恐怕已经不再仅仅是人了。他哑着嗓子说：“我们需要他们的帮助。也许该先让琼斯医生出去。他年纪最大，也是唯一勉强能算科学家的人；他能跟他们谈。他在哪儿？”
+罗斯紧紧抓住这个信念；他几乎不敢让自己去想，哪怕一秒钟：这些人恐怕已经不再仅仅是人了。他哑着嗓子说：「我们需要他们的帮助。也许该先让琼斯医生出去。他年纪最大，也是唯一勉强能算科学家的人；他能跟他们谈。他在哪儿？」
 
-一个琼斯人的破锣嗓子响彻穹顶控制室：“谁要老医生啊，嗝？谁要好老医生啊？”
+一个琼斯人的破锣嗓子响彻穹顶控制室：「谁要老医生啊，嗝？谁要好老医生啊？」
 
 好老医生摇摇晃晃进了屋，显然是一场痛快的旧病复发灌到了嗓子眼。他唱了起来：
 
@@ -5503,23 +5493,23 @@ Ross closed the door on him and said, “We’ll leave him. He’ll be all right
 Unconsciously Ross and Helena drew closer together and joined hands. They walked together down the unfolding ramp and approached the vehicle.
 
 ===Chinese===
-> “琼斯纪七三二年，琼斯谷里有个琼斯，
+> 「琼斯纪七三二年，琼斯谷里有个琼斯，
 
 > 他溜达进琼斯城，要办一场琼斯主义集会。
 
 > 他把绅士淑女吓了个遍；他的讲话大逆不道；
 
-> 他大讲七边形的门，还有紫颜色的路缘石——”
+> 他大讲七边形的门，还有紫颜色的路缘石——」
 
-琼斯的眼睛对上了海伦娜。他脸红了。“‘的对不起，”他咕哝道。“不’原谅的粗鄙行为。一时‘忘了有女士在场。”
+琼斯的眼睛对上了海伦娜。他脸红了。「实在对不起，」他咕哝道。「不可原谅的粗鄙行为。一时忘了有女士在场。」
 
 那甜美的召唤又响了一遍。
 
-“振作起来，医生，”罗斯恳求道。“这里是地球。这里的人好像——非常先进。别给我们丢脸。求你了！”
+「振作起来，医生，」罗斯恳求道。「这里是地球。这里的人好像——非常先进。别给我们丢脸。求你了！」
 
-琼斯的脸白了，冒出汗来。“‘失陪，”他咕哝一声，又摇摇晃晃地出去了。
+琼斯的脸白了，冒出汗来。「失陪，」他咕哝一声，又摇摇晃晃地出去了。
 
-罗斯关上门把他隔在外面，说：“咱们把他留下。他会没事的；这儿出不了事。”他深吸一口气。“我们都出去，”他说。
+罗斯关上门把他隔在外面，说：「咱们把他留下。他会没事的；这儿出不了事。」他深吸一口气。「我们都出去，」他说。
 
 罗斯和海伦娜不知不觉靠到一起，牵起手。他们一同走下展开的舷梯，向那辆车走去。
 
@@ -5543,21 +5533,21 @@ They understood! He repeated the formula, slowly, and would have explained furth
 They were beyond mathematics! They had broken through into some mode of symbolic reasoning that must be as far beyond mathematics as math was beyond primitive languages!
 
 ===Chinese===
-一位恬淡可爱的女子细细打量他们，转向身旁的男人。她悦耳地说了一句：“呦塞比贝姆斯！”随即银铃般一笑。
+一位恬淡可爱的女子细细打量他们，转向身旁的男人。她悦耳地说了一句：「呦塞比贝姆斯！」随即银铃般一笑。
 
 恐慌攥住了罗斯好一会儿。一件他从未考虑过、却早该想到不可避免的事。当然了！这些人——比宇宙中其他所有人更古老、先进得不可比拟——早就演化出了自己的语言，脱离了通用语，或有意或自然地重建过，以承载他们思想的速度、精微与力量。
 
 不过，古老的语言也许只是弃置不用，并未失传。
 
-他郑重其事地、发着抖说：“地球的人们，我们是来自另一颗恒星的异乡人。我们仰仗你们的仁慈，乞求你们的慷慨。我们的问题可以用那条遗传学定律来概括：T 等于 L 零 e 的负 T 除以二 N 次方。当然——”
+他郑重其事地、发着抖说：「地球的人们，我们是来自另一颗恒星的异乡人。我们仰仗你们的仁慈，乞求你们的慷慨。我们的问题可以用那条遗传学定律来概括：T 等于 L 零 e 的负 T 除以二 N 次方。当然——」
 
 一个男人笑了起来。罗斯顿住了。
 
-那男人微笑道：“你说啥来着？”
+那男人微笑道：「你说啥来着？」
 
 他们听得懂！他把公式慢慢重复了一遍，还想进一步解释，但那男人打断了他。
 
-“数学，”那男人微笑道。“俺们早不用那玩意儿了。我有个实验室助理，兴许他有时候还用用。”
+「数学，」那男人微笑道。「俺们早不用那玩意儿了。我有个实验室助理，兴许他有时候还用用。」
 
 他们已经超越了数学！他们已经突破进某种符号推理的境界，那境界之于数学，必定就像数学之于原始语言一样遥远！
 
@@ -5571,11 +5561,11 @@ The man, the scientist, did something to a glittering control panel that was, li
 Too deep for him, Ross thought forlornly as the car swerved around and sped off. His eyes wandered over the control board and fixed on the largest of its dials, where a needle crawled around from a large forty to a large fifty and a red sixty, proportional to the velocity of the vehicle. Unable to concentrate because of the puzzling music, unable to converse, he wondered what the units of time and space were that gave readings of fifty and sixty for their very low rate of speed—hardly more than a brisk walk, when you noticed the slow passage of objects outside. But there seemed to be a whistle of wind that suggested high speed—perhaps an effect peculiar to the cooling-fin power system, however it worked. He tried to shout a question at the driver, but it didn’t get through. The driver smiled, patted his arm and returned to his driving.
 
 ===Chinese===
-“先生，”他急切地说，“您一定是位科学家。可否请您——”
+「先生，」他急切地说，「您一定是位科学家。可否请您——」
 
-“上车，”他微笑道。巨大的车门从车身上展开。读心术？问题还没说出口，就从他脑子里被摄走了？他默默朝海伦娜和伯尼比了个手势。如果罗斯对昏睡还有点判断力的话，琼斯那样待上几个小时不会出事。再说了，跟半神你可不能讨价还价。
+「上车，」他微笑道。巨大的车门从车身上展开。读心术？问题还没说出口，就从他脑子里被摄走了？他默默朝海伦娜和伯尼比了个手势。如果罗斯对昏睡还有点判断力的话，琼斯那样待上几个小时不会出事。再说了，跟半神你可不能讨价还价。
 
-那男人，那位科学家，在一个闪闪发光的控制板上做了点什么——那控制板真真切切比星舰上的韦斯利操舵板还复杂。噪音灌满了车厢——有那么一刻罗斯辨认出那是音乐。那是一种赤裸裸的简单音乐，骨架是三下重击加一声轰响，三下重击加一声轰响。接着是一段应答式的吟唱——一个清亮的男高音单调地发问：“这是你的车吗？”然后是齐声的雷霆大吼：“*不是！*”
+那男人，那位科学家，在一个闪闪发光的控制板上做了点什么——那控制板真真切切比星舰上的韦斯利操舵板还复杂。噪音灌满了车厢——有那么一刻罗斯辨认出那是音乐。那是一种赤裸裸的简单音乐，骨架是三下重击加一声轰响，三下重击加一声轰响。接着是一段应答式的吟唱——一个清亮的男高音单调地发问：「这是你的车吗？」然后是齐声的雷霆大吼：「*不是！*」
 
 太深奥了，我听不懂，车猛地调头飞驰而去时，罗斯凄凉地想。他的目光游过控制板，落在最大的一个表盘上：指针从醒目的 40 爬向醒目的 50 和红色的 60，与车速成正比。他被莫名其妙的音乐搅得无法集中精神，也无法交谈，只能纳闷：这么慢的速度——留意一下外面物体缓慢的掠过就知道，勉强只比快走快一点——是什么时间和空间单位会读出五十、六十来。可似乎又有风啸声暗示着高速——也许是散热鳍片动力系统特有的效应，不管它是什么原理。他试着朝司机喊了个问题，但没能传过去。司机笑了笑，拍拍他的手臂，继续开他的车。
 
@@ -5595,7 +5585,7 @@ The very brief flash of vision Ross was allowed told him, incredibly, that a veh
 
 就在这时，隔着安全岛，对面的车道上，撞车了。
 
-罗斯眼前闪过非常短暂的一瞥，难以置信地告诉他：有辆车试图逆行驶入车道，后果可想而知。他瞪圆眼睛，看着撞车的效应沿着迎面而来的车流一路荡下去。刹车的尖啸和金属的撕裂声，甚至盖过了那砰砰作响的音乐：“这是你的车吗？”“*不是！*”
+罗斯眼前闪过非常短暂的一瞥，难以置信地告诉他：有辆车试图逆行驶入车道，后果可想而知。他瞪圆眼睛，看着撞车的效应沿着迎面而来的车流一路荡下去。刹车的尖啸和金属的撕裂声，甚至盖过了那砰砰作响的音乐：「这是你的车吗？」「*不是！*」
 
 ===Original===
 Thereafter, as they drove, the opposing lane was motionless, but not silent. The piercing blasts of strings and trumpets rose to the heavens from each vehicle, as did the brilliant pyrotechnic jets. A call for help, Ross theorized. The music was beginning to make his head ache. It had been going on for at least ten minutes. Suddenly, blessedly, it changed. There was a great fanfare of trombones in major thirds that seemed to go on forever, but didn’t quite. At the end of forever, the same tenor chanted: “You got a Roadmeister?” and the chorus roared: “**Yes!**”
@@ -5615,21 +5605,21 @@ Ross suddenly realized that he knew what had caused those crumples and crinkles 
 “The commersh,” the driver yelled.
 
 ===Chinese===
-此后一路行驶，对面车道一动不动，却不安静。尖利的弦乐与号角声从每一辆车里冲天而起，还有绚烂的焰火喷流。求救信号，罗斯推测。音乐开始让他头疼了。它已经至少响了十分钟。突然，谢天谢地，它变了。一段长号以大三度齐鸣的华彩乐段，听上去要永远吹下去，但终究没有。在永远的尽头，还是那个男高音吟唱道：“你有罗德迈斯特吗？”合唱队吼道：“**有！**”
+此后一路行驶，对面车道一动不动，却不安静。尖利的弦乐与号角声从每一辆车里冲天而起，还有绚烂的焰火喷流。求救信号，罗斯推测。音乐开始让他头疼了。它已经至少响了十分钟。突然，谢天谢地，它变了。一段长号以大三度齐鸣的华彩乐段，听上去要永远吹下去，但终究没有。在永远的尽头，还是那个男高音吟唱道：「你有罗德迈斯特吗？」合唱队吼道：「**有！**」
 
 罗斯凄凉地意识到，这音乐里必定蕴含着价值与精微，是他粗钝的感官和未开化的审美底子把握不了的。但他只盼它停下来。它害得他把风景全错过了。罗德迈斯特主题大概重复到第十五遍时，它结束了；司机带着深深的满足，在控制板上按了点什么，把随后冒出来的一个声音在它只吐出一个音节之前就掐掉了。
 
-他转向罗斯，在突然变得刺耳的风啸声中大吼：“说-说-说个不停，”然后滑稽地耸了耸肩。
+他转向罗斯，在突然变得刺耳的风啸声中大吼：「说-说-说个不停，」然后滑稽地耸了耸肩。
 
 在他注意力离开道路的那一小会儿，他的车撞上了前车，猛地减速，被后车撞上，加速又撞上前车，然后归回原位。
 
 罗斯突然意识到，他知道这辆车四周那圈褶皱和皱痕是怎么来的了。
 
-“含蓄，”司机喊道。“间接。偷偷夹进去。”
+「含蓄，」司机喊道。「间接。偷偷夹进去。」
 
-“什么？”罗斯尖叫。
+「什么？」罗斯尖叫。
 
-“广告（commersh），”司机喊。
+「广告（commersh），」司机喊。
 
 ===Original===
 It meant nothing to Ross, and he felt miserable because it meant nothing. He studied the roadside unhappily and almost beamed when he saw a sign coming up. Not advertising, of course, he thought. Perhaps some austere reminder of a whole man’s duty to the race and himself, some noble phrase that summed up the wisdom of a great thinker …
@@ -5675,13 +5665,11 @@ Turmoil and magnificence! White pylons, natty belts of green, lacy bridges, the 
 It was loud with a melodious babble from speaker horns visible everywhere. The driver yelled cheerfully at Ross: “C’mon. Party.” He followed, dazed and baffled, assailed by sudden doubts and contradictions.
 
 ===Chinese===
-喧嚣与壮丽！白色的塔楼，整洁的绿带，花边般的桥梁，轰鸣的车流，蹦蹦跳跳的行人朝汽车挥手呼喊——是问候吗？听着像“苏瓦比！苏瓦比！巴萨巴萨！”商店人头攒动、流光溢彩，炫人眼目。罗斯一时闪念：在这儿怎么停车呢？随即就有了答案。一辆车刚驶离路缘，一百辆车立刻扑向那个空位，尖声播着它们甜美的讯息，喷着欢快的火花。他们这辆也是！它把另外两辆车顶开，哐当哐当两声撞响，停好了车，两只轮子越上路缘，上了人行道。
+喧嚣与壮丽！白色的塔楼，整洁的绿带，花边般的桥梁，轰鸣的车流，蹦蹦跳跳的行人朝汽车挥手呼喊——是问候吗？听着像「苏瓦比！苏瓦比！巴萨巴萨！」商店人头攒动、流光溢彩，炫人眼目。罗斯一时闪念：在这儿怎么停车呢？随即就有了答案。一辆车刚驶离路缘，一百辆车立刻扑向那个空位，尖声播着它们甜美的讯息，喷着欢快的火花。他们这辆也是！它把另外两辆车顶开，哐当哐当两声撞响，停好了车，两只轮子越上路缘，上了人行道。
 
-“苏瓦比巴萨！”司机们喊道，罗斯身旁的男人也欢快地跟着喊。车门打开，他们钻出来，汇入街头急促的节奏。
+「苏瓦比巴萨！」司机们喊道，罗斯身旁的男人也欢快地跟着喊。车门打开，他们钻出来，汇入街头急促的节奏。
 
-满街都是扬声喇叭，响着旋律婉转的絮语。司机兴冲冲地朝罗斯喊：“来吧。派对。”他晕头转向、满腹狐疑地跟着走，突然的怀疑与矛盾一齐袭来。
-
----
+满街都是扬声喇叭，响着旋律婉转的絮语。司机兴冲冲地朝罗斯喊：「来吧。派对。」他晕头转向、满腹狐疑地跟着走，突然的怀疑与矛盾一齐袭来。
 
 ===Original===
 It was a party, all right—twenty floors up a shimmering building in a large, handsome room whose principal decorative motif seemed to be cooling fins.
@@ -5695,7 +5683,7 @@ The vehicle driver, standing grandly at the head of a short flight of stairs lea
 
 大约二十对男女已经聚集在那里；他们一露面，众人便转身鼓掌。
 
-那位司机神气活现地站在通向厅堂的一小段楼梯顶端，宣布：“我按你们念给我那张纸条上的，弄来了这些火箭飞行员。直接从机场拉来的。二十分。怎么样？”
+那位司机神气活现地站在通向厅堂的一小段楼梯顶端，宣布：「我按你们念给我那张纸条上的，弄来了这些火箭飞行员。直接从机场拉来的。二十分。怎么样？」
 
 ===Original===
 A tall, graying man with a noble profile hurried up and beamed: “Good show, Joe. I knew we could count on you to try for the high-point combo. You was always a real sport. You got the fish?”
@@ -5719,25 +5707,25 @@ The profile said, “Just a minute, Buster. *Just* a minute. You ain’t from Ea
 “No,” Ross said. He furtively pinched himself. It hurt. Therefore he must be awake. Or crazy.
 
 ===Chinese===
-一个高个子、灰头发、侧影高贵的男人快步走来，笑容满面：“好样的，乔。我就知道能指望你去冲高分组合。你一向是个真玩家。鱼呢？”
+一个高个子、灰头发、侧影高贵的男人快步走来，笑容满面：「好样的，乔。我就知道能指望你去冲高分组合。你一向是个真玩家。鱼呢？」
 
-“当然带鱼了。”乔转向一位可爱的女士说：“埃尔娜（Elna），把鱼给他看看。”
+「当然带鱼了。」乔转向一位可爱的女士说：「埃尔娜（Elna），把鱼给他看看。」
 
 她解开包装，举起一条十磅重的旗鱼，一脸骄傲，罗斯、伯尼和海伦娜全看傻了。
 
-侧影接过鱼，捅了捅。“够真，乔。你干得漂亮。现在，只要这几位火箭飞行员没问题，你就没问题。那你就拿二十分，还有大奖。”
+侧影接过鱼，捅了捅。「够真，乔。你干得漂亮。现在，只要这几位火箭飞行员没问题，你就没问题。那你就拿二十分，还有大奖。」
 
-“你是火箭飞行员，对吧，小哥？”
+「你是火箭飞行员，对吧，小哥？」
 
-罗斯意识到这是在问他。他哑声道：“地球的人们，我们来自一颗遥远的恒星，为寻找——”
+罗斯意识到这是在问他。他哑声道：「地球的人们，我们来自一颗遥远的恒星，为寻找——」
 
-侧影说：“等一下，小哥。*先*等一下。你们不是地球来的？”
+侧影说：「等一下，小哥。*先*等一下。你们不是地球来的？」
 
-“我们来自一颗遥远的恒星，为寻找——”
+「我们来自一颗遥远的恒星，为寻找——」
 
-“说重点，小哥。你们不是地球来的火箭飞行员？一个都不是？”
+「说重点，小哥。你们不是地球来的火箭飞行员？一个都不是？」
 
-“不是，”罗斯说。他偷偷掐了自己一把。疼。那么他一定是醒着的。要么就是疯了。
+「不是，」罗斯说。他偷偷掐了自己一把。疼。那么他一定是醒着的。要么就是疯了。
 
 ===Original===
 The profile was sorrowfully addressing a downcast Joe. “You should of asked them, Joe. You really should of. Now you don’t even get the three points for the swordfish, because you went an’ tried for the combo. It reely is a pity. Din’t you ask them at all?”
@@ -5761,27 +5749,25 @@ A passing blonde, stacked, said to Ross: “Hel‑looo, baldy. Wanna see my oper
 “I figured something out,” he said grimly. “You made me lose.” He brought up a roundhouse right, and Ross saw the stars and heard the birdies.
 
 ===Chinese===
-侧影正悲伤地对垂头丧气的乔说话：“你该先问问他们的，乔。你真的该问。这下你连旗鱼的三分都拿不到了，因为你去冲了组合。真是太可惜了。你就一点没问过他们？”
+侧影正悲伤地对垂头丧气的乔说话：「你该先问问他们的，乔。你真的该问。这下你连旗鱼的三分都拿不到了，因为你去冲了组合。真是太可惜了。你就一点没问过他们？」
 
-乔涨红脸嚷道：“他确实说过什么来着，可我想着火箭飞行员就是火箭飞行员呗，他们又是从火箭里出来的。”他的下唇在发抖。他那组的两位女士都当众哭了起来。“我们尽力了，”乔说，接着放声大哭。罗斯又惊又厌，躲开了他。
+乔涨红脸嚷道：「他确实说过什么来着，可我想着火箭飞行员就是火箭飞行员呗，他们又是从火箭里出来的。」他的下唇在发抖。他那组的两位女士都当众哭了起来。「我们尽力了，」乔说，接着放声大哭。罗斯又惊又厌，躲开了他。
 
-侧影摇摇头，转身宣布：“由于一次不幸的失误，约瑟夫·马尔卡希博士——理学博士、哲学博士——的搜索组被取消了组合资格。他们只得了三分。好啦，各组都到齐了，谁的分数最高呀？”
+侧影摇摇头，转身宣布：「由于一次不幸的失误，约瑟夫·马尔卡希博士——理学博士、哲学博士——的搜索组被取消了组合资格。他们只得了三分。好啦，各组都到齐了，谁的分数最高呀？」
 
-“我十五分！我十五分！”一位绝色黑发女郎狂喜地尖叫。“博物馆的窨井盖，还有上个月的《唇读文摘》（Lipreaders Digest），还有警车上的方向盘！我十五分！”
+「我十五分！我十五分！」一位绝色黑发女郎狂喜地尖叫。「博物馆的窨井盖，还有上个月的《唇读文摘》（Lipreaders Digest），还有警车上的方向盘！我十五分！」
 
-众人围住她叽叽喳喳。罗斯机械地对侧影说：“地球的人，我们来自一颗遥远的恒星，为寻找——”
+众人围住她叽叽喳喳。罗斯机械地对侧影说：「地球的人，我们来自一颗遥远的恒星，为寻找——」
 
-“好啦，小哥，”侧影说。“好啦。真不巧。可你该早点告诉乔的。你们不用走。你和你朋友们喝一杯。多交际。玩开心点。我现在得去颁奖了。”他匆匆走开了。
+「好啦，小哥，」侧影说。「好啦。真不巧。可你该早点告诉乔的。你们不用走。你和你朋友们喝一杯。多交际。玩开心点。我现在得去颁奖了。」他匆匆走开了。
 
-一位路过的金发女郎，前凸后翘，对罗斯说：“哈——喽，小秃头。想看看我做的手术吗？”他刚要摇头，就觉出海伦娜的手指像铁钳一样扣住了他的手臂。金发女郎嗤了一声，径自走开了。
+一位路过的金发女郎，前凸后翘，对罗斯说：「哈——喽，小秃头。想看看我做的手术吗？」他刚要摇头，就觉出海伦娜的手指像铁钳一样扣住了他的手臂。金发女郎嗤了一声，径自走开了。
 
-“我来给她做做手术，”海伦娜说，接着又问：“罗斯，这些人到底*怎么回事*？他们一个个这么孩子气，连老人都是！”
+「我来给她做做手术，」海伦娜说，接着又问：「罗斯，这些人到底*怎么回事*？他们一个个这么孩子气，连老人都是！」
 
-“跟我来，”他说着，开始周旋于派对之中，身后跟着伯尼和一个明明白白吓坏了的海伦娜，他拉住人、当面盘问、提要求、连哄带劝。毫无用处。人们宽厚有趣地接待他，请他喝一杯，问他觉得最新一支广告里温吞吞的号角怎么样。没有一个人在乎他来自遥远的恒星，除了乔——乔阴沉沉地盯着他们转来转去，最后大摇大摆地走到罗斯跟前。
+「跟我来，」他说着，开始周旋于派对之中，身后跟着伯尼和一个明明白白吓坏了的海伦娜，他拉住人、当面盘问、提要求、连哄带劝。毫无用处。人们宽厚有趣地接待他，请他喝一杯，问他觉得最新一支广告里温吞吞的号角怎么样。没有一个人在乎他来自遥远的恒星，除了乔——乔阴沉沉地盯着他们转来转去，最后大摇大摆地走到罗斯跟前。
 
-“我琢磨明白了一件事，”他狠狠地说。“是你害我输的。”他抡起右拳一记大摆拳，罗斯眼冒金星，耳边鸟鸣。
-
----
+「我琢磨明白了一件事，」他狠狠地说。「是你害我输的。」他抡起右拳一记大摆拳，罗斯眼冒金星，耳边鸟鸣。
 
 ===Original===
 Bernie and Helena brought him to on the street. He found he had been walking for some five minutes with a blanked-out mind. They told him he had been saying over and over again, “Men of Earth, I come from a far-distant star.” It had got them ejected from the party.
@@ -5795,15 +5781,15 @@ Helena was crying with anger and frustration; she had also got a nasty scare whe
 So did Ross. He said, “Let’s just go into this restaurant. I know we have no money—don’t nag me please, Helena. We’ll order, eat, not pay, and get arrested.” He held up his hand at the protests. “I said, get arrested. The smartest thing we could do. Obviously somebody’s running this place—and it’s not the stoops we’ve seen. The quickest way I know of to get to whoever’s in charge is to get in trouble. And once they see us we can explain everything.”
 
 ===Chinese===
-伯尼和海伦娜在街上把他弄醒。他发现自己刚才大脑一片空白地走了约摸五分钟。他们告诉他，他一直在翻来覆去地说：“地球的人们，我来自一颗遥远的恒星。”就为这句，他们被撵出了派对。
+伯尼和海伦娜在街上把他弄醒。他发现自己刚才大脑一片空白地走了约摸五分钟。他们告诉他，他一直在翻来覆去地说：「地球的人们，我来自一颗遥远的恒星。」就为这句，他们被撵出了派对。
 
 海伦娜又气又急，哭了起来；还有一辆车忽然拐上人行道、差点把他们仨挤扁在楼墙上，也着实吓了她一跳。
 
-“而且，”她哀诉，“我饿了，我们不知道船在哪儿，我还得坐下歇歇——还有——去个地方。”
+「而且，」她哀诉，「我饿了，我们不知道船在哪儿，我还得坐下歇歇——还有——去个地方。」
 
-“我也是，”伯尼有气无力地说。
+「我也是，」伯尼有气无力地说。
 
-罗斯也是。他说：“咱们就进这家餐馆。我知道咱们没钱——请别唠叨我，海伦娜。咱们点菜、吃、不付账、被捕。”他抬手止住抗议。“我说了，被捕。这是咱们能干的最聪明的事。显然有人在掌管这个地方——而且不是咱们见过的那些笨蛋。我知道的见到管事人的最快办法，就是惹麻烦。等他们见了我们，咱们就能把一切解释清楚。”
+罗斯也是。他说：「咱们就进这家餐馆。我知道咱们没钱——请别唠叨我，海伦娜。咱们点菜、吃、不付账、被捕。」他抬手止住抗议。「我说了，被捕。这是咱们能干的最聪明的事。显然有人在掌管这个地方——而且不是咱们见过的那些笨蛋。我知道的见到管事人的最快办法，就是惹麻烦。等他们见了我们，咱们就能把一切解释清楚。」
 
 ===Original===
 It made sense to them. Unfortunately the first restaurant they tried was coin-operated—from the front door on. So were the second to seventh. Ross tried to talk Bernie into slugging a pedestrian so they could all be jugged for disturbing the peace, but failed.
@@ -5833,23 +5819,23 @@ The police arrived in five minutes or so. An excited elder man with many stripes
 
 海伦娜终于发现，女装店里有活人店员，想必是会反对有人捣乱的。他们昂首走进一家花里胡哨的店，每人从架子上扯下一条裙子，有条不紊地撕了个粉碎。
 
-一位女店员哆哆嗦嗦地走过来，颤声问：“你们干啥要这样呀？不喜欢那些裙子吗？”
+一位女店员哆哆嗦嗦地走过来，颤声问：「你们干啥要这样呀？不喜欢那些裙子吗？」
 
-“喜欢，非常喜欢，”海伦娜抱歉地开口。“可你瞧，事实是——”
+「喜欢，非常喜欢，」海伦娜抱歉地开口。「可你瞧，事实是——」
 
-“闭嘴！”罗斯对她说。他对女店员说：“不喜欢。我们讨厌它们。我们讨厌这儿每一条裙子。我们要把这店里的裙子全撕光。你干吗不报警？”
+「闭嘴！」罗斯对她说。他对女店员说：「不喜欢。我们讨厌它们。我们讨厌这儿每一条裙子。我们要把这店里的裙子全撕光。你干吗不报警？」
 
-“哦，”她茫茫然说。“好的，”随即消失在店铺后部。一分钟后她回来说：“他想问问你们叫什么名字。”
+「哦，」她茫茫然说。「好的，」随即消失在店铺后部。一分钟后她回来说：「他想问问你们叫什么名字。」
 
-“就说‘三个亡命的异乡人’，”罗斯告诉她。
+「就说『三个亡命的异乡人』，」罗斯告诉她。
 
-“哦。谢谢。”她又消失了。
+「哦。谢谢。」她又消失了。
 
-警察大约五分钟后到达。一个兴奋的上了年纪的男人，臂章上一道道条纹，激动地大步朝他们走来——他们正站在裙子的碎尸阵中。“人呢？”他质问。“瞧见他们长啥样没？”
+警察大约五分钟后到达。一个兴奋的上了年纪的男人，臂章上一道道条纹，激动地大步朝他们走来——他们正站在裙子的碎尸阵中。「人呢？」他质问。「瞧见他们长啥样没？」
 
-“就是我们。我们仨。这些裙子是我们撕的。您最好把它们带走当证物。”
+「就是我们。我们仨。这些裙子是我们撕的。您最好把它们带走当证物。」
 
-“哦，”警察说。“行。上车去吧。别耍花招，听见没？”
+「哦，」警察说。「行。上车去吧。别耍花招，听见没？」
 
 ===Original===
 They offered no funny business. In the wagon Ross expounded on his theme that there must be directing intelligences and that they must be at the top. Helena was horribly depressed because she had never been arrested before and Bernie was almost jaunty. Something about him suggested that he felt at home in a patrol wagon.
@@ -5887,31 +5873,31 @@ Bernie, with quiet pride, showed them a piece of paper that bore the interesting
 
 车停了，那位上了年纪的戴条纹者替他们打开车门。罗斯在繁忙的街上寻找任何像警察局的东西，一无所获。
 
-警察说：“好了，你们几个。走吧。别惹麻烦，不然我把你们关起来。”
+警察说：「好了，你们几个。走吧。别惹麻烦，不然我把你们关起来。」
 
-罗斯愤然大吼：“这是栽赃！你们无权放我们走。我们要求被捕、受审！”
+罗斯愤然大吼：「这是栽赃！你们无权放我们走。我们要求被捕、受审！」
 
-“耍小聪明的，”警察冷笑一声，爬上囚车开走了。
+「耍小聪明的，」警察冷笑一声，爬上囚车开走了。
 
-他们孤零零站在原地，人群在四周打着旋。“那场派对上有一盘三明治呢，”海伦娜怅然回想。“还有女洗手间。”她哭了起来。“要是你没摆那副高人一等的臭架子就好了，罗斯！我敢打赌，他们会随我们吃个痛快。”
+他们孤零零站在原地，人群在四周打着旋。「那场派对上有一盘三明治呢，」海伦娜怅然回想。「还有女洗手间。」她哭了起来。「要是你没摆那副高人一等的臭架子就好了，罗斯！我敢打赌，他们会随我们吃个痛快。」
 
-伯尼出人意料地说：“她说得对。看我的。”
+伯尼出人意料地说：「她说得对。看我的。」
 
-他拉住一个行人，说：“呃。”
+他拉住一个行人，说：「呃。」
 
-“啥事？”行人带着善意的兴趣问。
+「啥事？」行人带着善意的兴趣问。
 
-伯尼凝神屏气，说：“呃。我迷路了。我身无分文。我把钱钱全弄丢了。先生给我点钱钱好不好，求求你？”
+伯尼凝神屏气，说：「呃。我迷路了。我身无分文。我把钱钱全弄丢了。先生给我点钱钱好不好，求求你？」
 
-行人眉开眼笑地说：“那可真够倒霉的，伙计。要是我给你点钱，等你再有了钱，你会寄还给我吗？这儿有一张卡片，写着我的名字。”
+行人眉开眼笑地说：「那可真够倒霉的，伙计。要是我给你点钱，等你再有了钱，你会寄还给我吗？这儿有一张卡片，写着我的名字。」
 
-伯尼说：“一定，先生。我会把钱寄给你的。”
+伯尼说：「一定，先生。我会把钱寄给你的。」
 
-“那么，”行人说，“我就给你点钱，因为你会把它寄还给我。祝你好运，伙计。”
+「那么，」行人说，「我就给你点钱，因为你会把它寄还给我。祝你好运，伙计。」
 
 伯尼带着无声的骄傲，给他们看一张印着有趣字样的纸：二十美元。
 
-“吃饭去，”罗斯敬畏地说。
+「吃饭去，」罗斯敬畏地说。
 
 ===Original===
 A machine on a restaurant door changed the bill for a surprising heap of coins and they swaggered in, making beelines for the modest twin doors at the rear of the place. Close up the doors were not very modest, but after the initial shock Ross realized that there must be many on this planet who could not read at all. The washroom attendant, for instance, who collected the “dimes” and unlocked the booths. “Dime” seemed to be his total vocabulary.
@@ -5929,19 +5915,19 @@ Ross snorted.
 Helena went on doggedly, “—not *very* bright, but they certainly can tell when somebody’s brighter than they are. And naturally they don’t like it. Would you like it? It’s like a really old person talking to a really young person about nothing but age. But here when you’re bright you make everybody feel bad every time you open your mouth.”
 
 ===Chinese===
-餐馆门上一台机器把那张纸币换成惊人的一堆硬币，他们大摇大摆地进去，直奔店堂深处那两扇不起眼的对开门。走近了才发现，那两扇门可一点也不含蓄，不过在一惊之后，罗斯意识到，这颗行星上一定有许多人根本不识字。比如盥洗室的侍者，收“一毛（Dime）”硬币、开隔间门。“一毛”似乎就是他的全部词汇。
+餐馆门上一台机器把那张纸币换成惊人的一堆硬币，他们大摇大摆地进去，直奔店堂深处那两扇不起眼的对开门。走近了才发现，那两扇门可一点也不含蓄，不过在一惊之后，罗斯意识到，这颗行星上一定有许多人根本不识字。比如盥洗室的侍者，收「一毛（Dime）」硬币、开隔间门。「一毛」似乎就是他的全部词汇。
 
 比较起来，餐馆里的机器就算有智慧了。他们三个吃了又吃，吃了又吃。直到喝上咖啡，他们才想起萨姆·琼斯医生——这会儿他应该正在星舰上醒来，宿醉得要杀人。
 
 想起他，不等于想得出任何办法。
 
-“他有麻烦，”伯尼说。“*我们*也有麻烦。要紧的先来。”
+「他有麻烦，」伯尼说。「*我们*也有麻烦。要紧的先来。」
 
-“什么麻烦？”海伦娜朗声问。“你靠开口要就得了二十美元，我猜你还能要来更多。而且我觉得，咱们本来是不会被撵出那场派对的，要不是——呃——*咱们*自己吊儿郎当满场晃，说话一副无所不知的腔调。也许这里的人是不太聪明——”
+「什么麻烦？」海伦娜朗声问。「你靠开口要就得了二十美元，我猜你还能要来更多。而且我觉得，咱们本来是不会被撵出那场派对的，要不是——呃——*咱们*自己吊儿郎当满场晃，说话一副无所不知的腔调。也许这里的人是不太聪明——」
 
 罗斯嗤了一声。
 
-海伦娜执拗地说下去：“——是不*太*聪明，可人家肯定分得出来谁比他们聪明。他们自然不喜欢。换你喜欢吗？这就像一个真正的老人跟一个真正的年轻人翻来覆去只谈年纪。可是在这儿，只要你聪明，你一开口就让所有人都不自在。”
+海伦娜执拗地说下去：「——是不*太*聪明，可人家肯定分得出来谁比他们聪明。他们自然不喜欢。换你喜欢吗？这就像一个真正的老人跟一个真正的年轻人翻来覆去只谈年纪。可是在这儿，只要你聪明，你一开口就让所有人都不自在。」
 
 ===Original===
 “So,” Ross said impatiently, “we can go on begging and drifting. But that’s not what we’re here for. The answer is supposed to be on Earth. Obviously none of the people we’ve seen could possibly know anything about genetics. Obviously they can’t keep this machine civilization going without guidance. There must be people of normal intelligence around. In the government, is my guess.”
@@ -5959,19 +5945,19 @@ And later in the gents’ room, to Bernie: “You’d think the damn-fool machin
 The attendant moved creakily across the floor and said hopefully, “Dime?”
 
 ===Chinese===
-“所以，”罗斯不耐烦地说，“咱们可以一路乞讨、一路漂着。可那不是咱们来这儿的目的。答案应该就在地球上。显然，咱们见过的这些人里，没有一个可能懂遗传学。显然，没有指挥，他们维持不了这个机器文明。一定有智力正常的人在。在政府里，我猜。”
+「所以，」罗斯不耐烦地说，「咱们可以一路乞讨、一路漂着。可那不是咱们来这儿的目的。答案应该就在地球上。显然，咱们见过的这些人里，没有一个可能懂遗传学。显然，没有指挥，他们维持不了这个机器文明。一定有智力正常的人在。在政府里，我猜。」
 
-“不，”海伦娜说，但她不肯说为什么。她就是觉得不是。
+「不，」海伦娜说，但她不肯说为什么。她就是觉得不是。
 
 这场没有结论的辩论以他们重新回到大街上告终。伯尼似乎乐在其中，讨到了一百美元。罗斯不乐，讨来十一张一元纸币，还因为耍小聪明挨了几句要动粗的威胁。海伦娜一分钱没讨到，倒收了三份下流提议，罗斯气愤地把她撤出了流通。
 
-天黑时，他们找到一家全自动旅馆。罗斯想检查一下海伦娜的房间是否舒适安全，却在门槛上被一记天旋地转的电击顶了回来。“机械宾馆侦探，”他从地板上爬起来，嘟囔道。“嗯，”他没好气地对她说，“很安全。晚安。”
+天黑时，他们找到一家全自动旅馆。罗斯想检查一下海伦娜的房间是否舒适安全，却在门槛上被一记天旋地转的电击顶了回来。「机械宾馆侦探，」他从地板上爬起来，嘟囔道。「嗯，」他没好气地对她说，「很安全。晚安。」
 
-随后在男盥洗室里，他对伯尼说：“你总以为那台蠢驴机器能调一调，让一个居心完全无辜的人能去拜访一位女士——”
+随后在男盥洗室里，他对伯尼说：「你总以为那台蠢驴机器能调一调，让一个居心完全无辜的人能去拜访一位女士——」
 
-“能，”伯尼宽慰道，“能。我说，罗斯，老实讲，这个地球跟你原先料想的一模一样吗？”
+「能，」伯尼宽慰道，「能。我说，罗斯，老实讲，这个地球跟你原先料想的一模一样吗？」
 
-侍者嘎吱嘎吱地走过地板，满怀希望地说：“一毛？”
+侍者嘎吱嘎吱地走过地板，满怀希望地说：「一毛？」
 
 ## XIII / 十三
 
@@ -5999,19 +5985,19 @@ Ross realized he had overdone it and shoved Bernie at the phone. Bernie snorted 
 
 自动接线总机与自动查号台商量了一番，判定他们要找的是巴尔的摩火箭机场的港务长。
 
-电话接通了港务长，罗斯打听起那艘星舰。港务长问：“谁想打听啊，嗯？”
+电话接通了港务长，罗斯打听起那艘星舰。港务长问：「谁想打听啊，嗯？」
 
 罗斯意识到自己摆谱过了头，把伯尼推到电话前。伯尼哼哼唧唧、咕咕哝哝，最后总算说出他就是想知道知道。港务长立刻热络起来，说哦，当然，那艘长得逗的船，还在那儿好好的呢。
 
-“那船里的那个家伙呢？”
+「那船里的那个家伙呢？」
 
-“你说那个长得逗的家伙？他去了什么地方。”
+「你说那个长得逗的家伙？他去了什么地方。」
 
-“他去了什么地方？什么地方？”
+「他去了什么地方？什么地方？」
 
-“什么地方。他走掉了，大概。我没瞧见他走，先生。我事儿多着呢，可没工夫盯着每个跑来的傻瓜。”
+「什么地方。他走掉了，大概。我没瞧见他走，先生。我事儿多着呢，可没工夫盯着每个跑来的傻瓜。」
 
-“谢了，”伯尼按罗斯的示意，万念俱灰地说。
+「谢了，」伯尼按罗斯的示意，万念俱灰地说。
 
 ===Original===
 They walked the street, deep in thought. Helena sobbed, “Let’s *leave* him here, Ross. I don’t like this place.”
@@ -6025,17 +6011,15 @@ Bernie growled, “What’s the difference, Ross? He can get a snootful just as 
 Bernie stepped around two tussling men on the ground, ineffectually thumping each other over a chocolate-covered confection. “Yeah,” he said shortly.
 
 ===Chinese===
-他们沿街走着，心事重重。海伦娜抽泣道：“咱们把他*撂*在这儿吧，罗斯。我不喜欢这地方。”
+他们沿街走着，心事重重。海伦娜抽泣道：「咱们把他*撂*在这儿吧，罗斯。我不喜欢这地方。」
 
-“不行。”
+「不行。」
 
-伯尼咕哝：“有什么区别，罗斯？他在这儿灌个烂醉，跟在别的哪儿不是一样容易——”
+伯尼咕哝：「有什么区别，罗斯？他在这儿灌个烂醉，跟在别的哪儿不是一样容易——」
 
-“不行！不是医生的事，你还不明白吗？这里才是我们要找的地方。我们需要的全部答案都在这儿；我们必须拿到手。”
+「不行！不是医生的事，你还不明白吗？这里才是我们要找的地方。我们需要的全部答案都在这儿；我们必须拿到手。」
 
-伯尼绕过地上两个厮打的人——他们正为一块裹巧克力的甜点有气无力地互捶。“行吧，”他简短地说。
-
----
+伯尼绕过地上两个厮打的人——他们正为一块裹巧克力的甜点有气无力地互捶。「行吧，」他简短地说。
 
 ===Original===
 Helena said: “Isn’t that a silly way to put up a big sign like that?”
@@ -6065,9 +6049,9 @@ They retired and regrouped their forces.
 “Foolproof machines,” Ross said slowly. “And I mean really *fool* proof. Friends, I was wrong, I admit it; I thought that those buildings and cars were something super-special, and they turned out to be just silly gimcracks. But not this blue light thing. That boom *had* to fall.”
 
 ===Chinese===
-海伦娜说：“把这么大一块牌子那样吊起来，是不是挺傻的？”
+海伦娜说：「把这么大一块牌子那样吊起来，是不是挺傻的？」
 
-罗斯抬头一看。“我的天，”他说。一块巨大的金属招牌，上面的大字是：**买斯莫格**——**能抽的**，正被吊起到前方街对面。街上名义上已被挥红旗的、快活而心不在焉的人封了交通；一台移动式吊臂起重机在干活，而且干得明明白白不对劲。吊臂与垂直线的夹角大得远远超出了稳定范围；那条整整一个街区长的牌子，正把吊车过于轻巧的车身压得在履带上翘起来……
+罗斯抬头一看。「我的天，」他说。一块巨大的金属招牌，上面的大字是：**买斯莫格**——**能抽的**，正被吊起到前方街对面。街上名义上已被挥红旗的、快活而心不在焉的人封了交通；一台移动式吊臂起重机在干活，而且干得明明白白不对劲。吊臂与垂直线的夹角大得远远超出了稳定范围；那条整整一个街区长的牌子，正把吊车过于轻巧的车身压得在履带上翘起来……
 
 罗斯飞快估算了一下：等牌子倒下来——它必然要倒——大约两百个漫不经心走过警戒旗的人会在它底下。
 
@@ -6077,19 +6061,19 @@ They retired and regrouped their forces.
 
 蓝光熄灭了。
 
-海伦娜呛了一下，咳嗽着语无伦次：“可是罗斯，那*不可能*的，因为——”
+海伦娜呛了一下，咳嗽着语无伦次：「可是罗斯，那*不可能*的，因为——」
 
-罗斯说：“是他们！”
+罗斯说：「是他们！」
 
-“谁？”
+「谁？」
 
-他激动起来：“这一切背后的人！建造了城市、盖起了高楼、设计了机器的人。掌握着答案的人！来，伯尼。我一开口就惹这些人烦——我要你去问吊车司机刚才是怎么回事。”
+他激动起来：「这一切背后的人！建造了城市、盖起了高楼、设计了机器的人。掌握着答案的人！来，伯尼。我一开口就惹这些人烦——我要你去问吊车司机刚才是怎么回事。」
 
 吊车司机乐呵呵地解释说，没的事，就是出了点啥呗。没，没人干啥让它发生的。就是万一出了啥岔子用的，懂吧？
 
 他们退下来重整旗鼓。
 
-“防傻瓜的机器，”罗斯缓缓地说。“而且我说的可是真正的*防*傻瓜。朋友们，我错了，我承认；我原以为那些高楼和汽车是什么超级特别的东西，结果只是一堆愚蠢的小玩意儿。但这个蓝光不是。那吊臂*本来必倒无疑*。”
+「防傻瓜的机器，」罗斯缓缓地说。「而且我说的可是真正的*防*傻瓜。朋友们，我错了，我承认；我原以为那些高楼和汽车是什么超级特别的东西，结果只是一堆愚蠢的小玩意儿。但这个蓝光不是。那吊臂*本来必倒无疑*。」
 
 ===Original===
 Bernie shrugged rebelliously. “So what? So they’ve got some kinds of machines you don’t have on Halsey’s Planet?”
@@ -6111,13 +6095,13 @@ The party was a smasher. They all woke with headaches on Matson’s deep living 
 Ross seemed to have a hiatus in his memory.
 
 ===Chinese===
-伯尼不服气地耸耸肩。“那又怎样？他们有几样哈尔西行星没有的机器呗？”
+伯尼不服气地耸耸肩。「那又怎样？他们有几样哈尔西行星没有的机器呗？」
 
-“是另一个层次的机器，伯尼！相信我，那道蓝光离我听说过的任何安全装置，都像星舰离牛车一样远。等我们找到设计它们的人——”
+「是另一个层次的机器，伯尼！相信我，那道蓝光离我听说过的任何安全装置，都像星舰离牛车一样远。等我们找到设计它们的人——」
 
-“要是他们都死了呢？”
+「要是他们都死了呢？」
 
-罗斯一缩。他斩钉截铁地说：“我们会找到的。”他们重操乞讨旧业，有一天被派对上那位灰头发的侧影认了出来。他记不清他们究竟是谁、从哪儿来、在哪儿见过，却热情洋溢地请他们再赴一场派对。他说他叫亨纳里·马特森（Hennery Matson），一家航空公司老板。
+罗斯一缩。他斩钉截铁地说：「我们会找到的。」他们重操乞讨旧业，有一天被派对上那位灰头发的侧影认了出来。他记不清他们究竟是谁、从哪儿来、在哪儿见过，却热情洋溢地请他们再赴一场派对。他说他叫亨纳里·马特森（Hennery Matson），一家航空公司老板。
 
 罗斯打听事故和蓝光。马特森乐呵呵地说，他手下的飞行员是念叨过那类事儿，可他一点儿没往脑子里去。你从机场领这些飞机，明白吧，上头装着各式各样的小机件。来派对吧！
 
@@ -6125,7 +6109,7 @@ Ross seemed to have a hiatus in his memory.
 
 那场派对精彩绝伦。第二天，他们都头顶剧痛，醒在马特森家客厅的厚地毯上。
 
-“你表现得很好，罗斯，”海伦娜轻声安慰他。“没人会猜到你比这里的任何人聪明。一点乱子都没出。”
+「你表现得很好，罗斯，」海伦娜轻声安慰他。「没人会猜到你比这里的任何人聪明。一点乱子都没出。」
 
 罗斯的记忆里似乎有一段空白。
 
@@ -6143,15 +6127,13 @@ So they all went, and that disposed of another day.
 ===Chinese===
 随着时间过去，那段空白的重要性也淡了。人们纷纷涌向自动酒吧。它似乎由定时钟控制；清早不管你拨的是什么，它都无情地倒出一杯双份黑麦威士忌，加辣酱油和塔巴斯科辣酱，再扑通放进一颗颇像生鸡蛋的东西。还真管用！
 
-临近中午，酒吧内膛里咔哒一响。早就喝腻了这种“草原牡蛎”的客人们欢天喜地拨起马天尼和曼哈顿，这一天正经的豪饮开始了。
+临近中午，酒吧内膛里咔哒一响。早就喝腻了这种「草原牡蛎」的客人们欢天喜地拨起马天尼和曼哈顿，这一天正经的豪饮开始了。
 
 罗斯晕晕乎乎地想追溯酒吧的供应来源。那些镍管子通向天知道什么地方。某座巨大的发酵罐和蒸馏器的库站？靠爬行的收割巨兽喂进谷物和甘蔗？谷物和甘蔗的种子，是收割巨兽从庄稼里仔细挑出来的，留给犁地、耙地、播种、施肥、中耕的巨兽们？
 
-他的头又开始疼了。一位乐呵呵的马丁尼酒客——他在一家银行做事，一家*银行*！——吼道：“嘿，伙计们！我有个好主意！上*我*家去！”
+他的头又开始疼了。一位乐呵呵的马丁尼酒客——他在一家银行做事，一家*银行*！——吼道：「嘿，伙计们！我有个好主意！上*我*家去！」
 
 于是全体出动，又打发掉一天。
-
----
 
 ===Original===
 It blended into a dream of irresponsible childhood. When your clothes grew shabby you helped yourself to something that fit from your host of the moment’s wardrobe. When you grew tired of one host you switched to another. They seldom remembered you from day to day, and they never asked questions.
@@ -6203,31 +6185,31 @@ The attendant was watching dubiously as Bernie slammed out and Ross peered at hi
 ===Chinese===
 终于来了一个早晨，一切像开始时那样收场：躺在谁家客厅的地毯上，一阵头痛在两眼之间捶打。海伦娜在低声抽泣，那个耍小聪明的伯尼正拽他。
 
-“别烦我，”罗斯船长闭着眼睛下令。就不能让人家睡个安稳觉。话说回来，他当初干吗要把他们俩带上？真该把他们捡在哪儿就撂在哪儿，而不是带到地球这个地方来，让他们当一对耍小聪明的家伙，害得他每次一接近那些蓝光人、那些聪明人、那些掌握着答案的人，就被他们碍手碍脚——答案——答案——
+「别烦我，」罗斯船长闭着眼睛下令。就不能让人家睡个安稳觉。话说回来，他当初干吗要把他们俩带上？真该把他们捡在哪儿就撂在哪儿，而不是带到地球这个地方来，让他们当一对耍小聪明的家伙，害得他每次一接近那些蓝光人、那些聪明人、那些掌握着答案的人，就被他们碍手碍脚——答案——答案——
 
 他躺在那儿，努力回想问题是什么来着。
 
-“——*必须*把他弄出去，”海伦娜的声音带着一丝歇斯底里。
+「——*必须*把他弄出去，」海伦娜的声音带着一丝歇斯底里。
 
-“——回去找哈兰德那个家伙，”伯尼的声音同样紧绷。罗斯琢磨着捞到的这几截对话，没去理会两人对他说的话。哈兰德，他晕晕乎乎地想，*那个*耍小聪明的……
+「——回去找哈兰德那个家伙，」伯尼的声音同样紧绷。罗斯琢磨着捞到的这几截对话，没去理会两人对他说的话。哈兰德，他晕晕乎乎地想，*那个*耍小聪明的……
 
-伯尼已把他架了起来。“放手，”罗斯下令，可伯尼死不撒手。他跌跌撞撞地跟着走，发觉自己进了公寓的男盥洗室。那位一脸疲态的侍者不知从哪儿冒了出来，伯尼对他说了句什么。侍者在他的柜子里翻找，找出一样东西，伯尼把它投进了一杯冒着气泡的饮料。
+伯尼已把他架了起来。「放手，」罗斯下令，可伯尼死不撒手。他跌跌撞撞地跟着走，发觉自己进了公寓的男盥洗室。那位一脸疲态的侍者不知从哪儿冒了出来，伯尼对他说了句什么。侍者在他的柜子里翻找，找出一样东西，伯尼把它投进了一杯冒着气泡的饮料。
 
-罗斯狐疑地嗅了嗅。“这是啥？”他问。
+罗斯狐疑地嗅了嗅。「这是啥？」他问。
 
-“求你了，罗斯，喝了吧。它能让你醒酒。我们得离开这儿——我和海伦娜都快疯了。这样下去已经好几个星期了！”
+「求你了，罗斯，喝了吧。它能让你醒酒。我们得离开这儿——我和海伦娜都快疯了。这样下去已经好几个星期了！」
 
-“不嘛。还得找蓝光，”罗斯晃悠着，犟头犟脑地说。
+「不嘛。还得找蓝光，」罗斯晃悠着，犟头犟脑地说。
 
-“可你根本没在找，罗斯。你什么也没干，除了灌醉、昏死、醒来、再灌醉。来吧，把饮料喝了。”罗斯不耐烦地把它掼在地上。伯尼叹了口气。“好吧，罗斯，”他疲惫地说。“海伦娜会开船；我们要起飞了。”
+「可你根本没在找，罗斯。你什么也没干，除了灌醉、昏死、醒来、再灌醉。来吧，把饮料喝了。」罗斯不耐烦地把它掼在地上。伯尼叹了口气。「好吧，罗斯，」他疲惫地说。「海伦娜会开船；我们要起飞了。」
 
-“走你的。”
+「走你的。」
 
-“再见了，罗斯。我们要回哈尔西行星去，你来的地方。也许哈兰德能告诉我们该怎么办。”
+「再见了，罗斯。我们要回哈尔西行星去，你来的地方。也许哈兰德能告诉我们该怎么办。」
 
-“走你的。*那个*耍小聪明的！”罗斯讥诮道。
+「走你的。*那个*耍小聪明的！」罗斯讥诮道。
 
-伯尼摔门出去，罗斯对着镜子端详自己，侍者将信将疑地看着这一切。“一毛？”侍者用疲惫的声音问。罗斯给了他一枚，回去接着派对。
+伯尼摔门出去，罗斯对着镜子端详自己，侍者将信将疑地看着这一切。「一毛？」侍者用疲惫的声音问。罗斯给了他一枚，回去接着派对。
 
 ===Original===
 Somehow it was not much fun.
@@ -6245,9 +6227,9 @@ He was cold sober.
 ===Chinese===
 不知怎么，派对没什么意思了。
 
-他拖着脚回到酒吧边。那杯“锅炉工”喝着不太对味。他放下杯子，阴沉地环视房间。派对已经重新火热起来；海伦娜和伯尼不见了踪影。走就走吧……
+他拖着脚回到酒吧边。那杯「锅炉工」喝着不太对味。他放下杯子，阴沉地环视房间。派对已经重新火热起来；海伦娜和伯尼不见了踪影。走就走吧……
 
-他喝着，但只在自己提醒自己时才喝。这场派对变成了化装舞会；一个男人踉跄着出了屋，又哈哈大笑着摇晃回来。“瞧他呀！”一个女人尖叫。“他戴了顶女人的帽子！霍勒斯，你这人的点子可真是天下最怪！”
+他喝着，但只在自己提醒自己时才喝。这场派对变成了化装舞会；一个男人踉跄着出了屋，又哈哈大笑着摇晃回来。「瞧他呀！」一个女人尖叫。「他戴了顶女人的帽子！霍勒斯，你这人的点子可真是天下最怪！」
 
 罗斯阴着脸。他突然意识到，自己虽说不算清醒，却也不算醉了。那两个爱记仇的，非得走掉、搅了派对不可……
 
@@ -6269,7 +6251,7 @@ Of course, he told himself, something had been accomplished. Somebody had built 
 Where?
 
 ===Chinese===
-他找到一部电话。自动接线总机核对过自动查号台，替他接通了巴尔的摩火箭机场的港务长。港务长热心又体贴；罗斯告知是谁想打听时嗓音里的紧绷劲儿让对方一凛，港务长说：“哎呀，伙计，我要是知道准拦住他们。他们偷了你的船，是这么回事吧？这可是能逮捕的。你可以报警，兴许警察能管管——”
+他找到一部电话。自动接线总机核对过自动查号台，替他接通了巴尔的摩火箭机场的港务长。港务长热心又体贴；罗斯告知是谁想打听时嗓音里的紧绷劲儿让对方一凛，港务长说：「哎呀，伙计，我要是知道准拦住他们。他们偷了你的船，是这么回事吧？这可是能逮捕的。你可以报警，兴许警察能管管——」
 
 罗斯懒得解释。他挂了电话。
 
@@ -6293,7 +6275,7 @@ A migrant party was staggering down the street toward him, a score of persons go
 Ross looked at them with the distaste of the recently reformed. One of the voices raised in song caught his ear:
 
 ===Chinese===
-这个嘛，他多少掌握点信息。全是负面的。派对上来过的有军人、政客、实业家、神职人员、演艺明星，还有——老天保佑——科学家。而没有一个人有那份头脑，能比死记硬背地“绿灯 A 一闪就按三号按钮”多干点什么。没有一个人能回答那个威胁要终结人类对宇宙统治的问题；那些词是什么意思，他们根本听不懂。
+这个嘛，他多少掌握点信息。全是负面的。派对上来过的有军人、政客、实业家、神职人员、演艺明星，还有——老天保佑——科学家。而没有一个人有那份头脑，能比死记硬背地「绿灯 A 一闪就按三号按钮」多干点什么。没有一个人能回答那个威胁要终结人类对宇宙统治的问题；那些词是什么意思，他们根本听不懂。
 
 也许——罗斯逼自己正视——也许根本就没有答案。也许即便他找到了潜伏在这颗古老行星表面之下的智力，他们也不能、或者不肯告诉他想知道的东西。也许那些智力根本不存在。
 
@@ -6319,15 +6301,15 @@ They got rid of the rest of Doctor Sam Jones’s party, and Ross sobered the doc
 Ross filled him in, carefully explaining why Bernie and Helena had left him. Doc Jones filled Ross in. He didn’t have much to tell. He had come to in the ship, waited around until he got hungry, fallen into a conversation with a rocket pilot on the field—and that was how *his* round of parties had begun.
 
 ===Chinese===
-> “——把他的鼻子剪短、染成玫瑰色，吻了他秀美的夫人，
+> 「——把他的鼻子剪短、染成玫瑰色，吻了他秀美的夫人，
 
 > 扶她坐上棕色软垫、一把七条腿的椅子稳稳当当。
 
-> ‘凭琼斯，’他说，‘我的鞋是红的，我的大衣也是红的，
+> 『凭琼斯，』他说，『我的鞋是红的，我的大衣也是红的，
 
-> 纽扣九颗排成之字线，我要——’”
+> 纽扣九颗排成之字线，我要——』」
 
-“医生！”罗斯吼道。“琼斯医生！看在老天的份上，过来！”
+「医生！」罗斯吼道。「琼斯医生！看在老天的份上，过来！」
 
 他们打发掉萨姆·琼斯医生那一伙派对的其余人，罗斯在一家通宵餐馆里把他灌醒了酒。不难；医生的醒酒练习多的是。
 
@@ -6353,13 +6335,13 @@ They got into the program. It took the techniques of a doubler on an army chow l
 
 但他有个主意。
 
-“我知道听着有点荒唐，”他难为情地说。“可我觉得没准管用。是个广播节目。”
+「我知道听着有点荒唐，」他难为情地说。「可我觉得没准管用。是个广播节目。」
 
-“广播节目？”
+「广播节目？」
 
-“我说了听着荒唐嘛。那节目叫《啥在烦你》（What’s Biting You），有个伙计跟我讲起过。据说你可以带着任何问题、任何种类的问题上节目的评审台，他们保证替你解决。他们缴着某种保证金——细节我不太清楚，可那人向我担保，保证金只是走个形式；他们从没失手过。当然，”医生说完，听着自己的提议也带了点疑虑，“我不知道他们以前遇到过这种问题没有，不过——”
+「我说了听着荒唐嘛。那节目叫《啥在烦你》（What's Biting You），有个伙计跟我讲起过。据说你可以带着任何问题、任何种类的问题上节目的评审台，他们保证替你解决。他们缴着某种保证金——细节我不太清楚，可那人向我担保，保证金只是走个形式；他们从没失手过。当然，」医生说完，听着自己的提议也带了点疑虑，「我不知道他们以前遇到过这种问题没有，不过——」
 
-“行，”罗斯说。“咱们还有什么可输的？”
+「行，」罗斯说。「咱们还有什么可输的？」
 
 他们挤进了节目。这动用了军营伙食线上蹭双份的老油条技巧，外加相当分量的蛮力，但他们总算排到了演播厅队伍的最前头，把自己楔了进去。那个在观众席里来回踱步、挑选幸运儿上台的家伙差点被医生掐了脖子——但他们上了台。
 
@@ -6379,19 +6361,19 @@ The first person to go up before Smiley was a woman, clearly in her last month o
 “He’s gonna marry somebody else!” the announcer howled. “Hoddya like that, folks?” There was a tempest of boos. “Awright, now,” the announcer said, “you just sit there, honey, while I tell ol’ Uncle Smiley about this. Ya ready? Listen:
 
 ===Chinese===
-主题音乐在他们周围庄严地涌起，一支合唱队低吟：“《啥在烦你》——啊？”连唱三遍，“啊”字底下铙钹猛砸。
+主题音乐在他们周围庄严地涌起，一支合唱队低吟：「《啥在烦你》——啊？」连唱三遍，「啊」字底下铙钹猛砸。
 
 罗斯听着节目开场，暗骂自己竟被说服采用这种轻狂战术。可是他不得不承认，这节目是眼前唯一的可能性。中心角色是一个巨大的、咧嘴憨笑的纸糊人像，抽着斯莫格烟，朝观众喷着一圈圈烟。一位不知为何涂着黑脸的报幕员，负责采访那些来到纸糊人像——笑眯眯·斯莫格（Smiley Smog）——面前、心烦意乱的落魄人，并用一种打油诗把他们的难题念给笑眯眯听。回答也用打油诗送回来。
 
-头一个走到笑眯眯跟前的是个女人，明明白白怀了最后一月的身孕。报幕员向观众介绍了她，恳请大家为这位可怜的小姑娘真正响亮地喊一声好。“好嘞，宝贝儿，”他说。“你就走到这儿来，让斯莫格大叔替你解决烦恼。来吧，现在。啥在烦你呀？”
+头一个走到笑眯眯跟前的是个女人，明明白白怀了最后一月的身孕。报幕员向观众介绍了她，恳请大家为这位可怜的小姑娘真正响亮地喊一声好。「好嘞，宝贝儿，」他说。「你就走到这儿来，让斯莫格大叔替你解决烦恼。来吧，现在。啥在烦你呀？」
 
-“呃，”她抽泣着说，“就是，我快生娃娃了。”
+「呃，」她抽泣着说，「就是，我快生娃娃了。」
 
-“瞧瞧这算什么事儿！”报幕员尖叫。“她要生*娃娃*啦！大伙儿说，这算什么事儿？”观众歇斯底里地尖叫。“好嘞，宝贝儿，”报幕员说。“你要生娃娃了，那这有啥可烦的呢？”
+「瞧瞧这算什么事儿！」报幕员尖叫。「她要生*娃娃*啦！大伙儿说，这算什么事儿？」观众歇斯底里地尖叫。「好嘞，宝贝儿，」报幕员说。「你要生娃娃了，那这有啥可烦的呢？」
 
-“是我丈夫，”女人抽抽搭搭。“他不喜欢孩子。我们已经有了八个了，”她解释道。“杰克说，要是再添一个娃娃，他就走人，去娶别人。”
+「是我丈夫，」女人抽抽搭搭。「他不喜欢孩子。我们已经有了八个了，」她解释道。「杰克说，要是再添一个娃娃，他就走人，去娶别人。」
 
-“他要娶别人啦！”报幕员嚎道。“大伙儿说说，这算什么事儿？”一片暴风雨似的嘘声。“好嘞，现在，”报幕员说，“你就坐那儿，宝贝儿，我把这事说给斯莫格大叔听。准备好了吗？听着：”
+「他要娶别人啦！」报幕员嚎道。「大伙儿说说，这算什么事儿？」一片暴风雨似的嘘声。「好嘞，现在，」报幕员说，「你就坐那儿，宝贝儿，我把这事说给斯莫格大叔听。准备好了吗？听着：」
 
 ===Original===
 > “What’s bitin’ this lady is plain to see:
@@ -6413,21 +6395,21 @@ The grateful woman staggered away. Ross gave Doc a poisonous look.
 Ross went. What else was there to do?
 
 ===Chinese===
-> “这位女士烦啥一眼就明白：
+> 「这位女士烦啥一眼就明白：
 
-> 她的丈夫不想家里再添小孩！”
+> 她的丈夫不想家里再添小孩！」
 
 那巨大人像的头在一枚暗铰链上转过来，低头看那女人。从笑眯眯纸糊肚腹深处的一只嘶声喇叭里，一个疲惫的声音朗声道：
 
-> “要是再生一个你丈夫就发愁，
+> 「要是再生一个你丈夫就发愁，
 
-> 女士，跟他对着干：索性生对双胞到头！”
+> 女士，跟他对着干：索性生对双胞到头！」
 
-观众轰然叫好。报幕员不放心地问：“明白不？等你进了医院，你就跟护士说，你要带*两个*娃娃回家。明白？”
+观众轰然叫好。报幕员不放心地问：「明白不？等你进了医院，你就跟护士说，你要带*两个*娃娃回家。明白？」
 
 那女人感激涕零，摇摇晃晃走了。罗斯送给医生一个淬毒的眼神。
 
-“不然还能干什么？”医生压着嗓子嘶声说。“好吧，也许这招不灵——可总得试试！”他半站起来，一个趔趄撞在旁边那人身上——那人本来就正朝报幕员走。“上吧，罗斯，”医生狠狠地嘶声说，挡住了那个人。
+「不然还能干什么？」医生压着嗓子嘶声说。「好吧，也许这招不灵——可总得试试！」他半站起来，一个趔趄撞在旁边那人身上——那人本来就正朝报幕员走。「上吧，罗斯，」医生狠狠地嘶声说，挡住了那个人。
 
 罗斯上了。不然还能干什么？
 
@@ -6461,33 +6443,33 @@ The doctor sipped his coffee. “No,” he admitted. “I wonder—No, I don’t
 The doctor said rebelliously, “Maybe I’m wrong, Ross, but I don’t see that you’ve had any ideas than panned out much better.”
 
 ===Chinese===
-“烦我的，”报幕员还没来得及领他走过场，他就挑衅地开了口，“就是这么一件事：T 等于 L 零 e 的负 T 除以二 N 次方。”
+「烦我的，」报幕员还没来得及领他走过场，他就挑衅地开了口，「就是这么一件事：T 等于 L 零 e 的负 T 除以二 N 次方。」
 
-演播厅里死一般寂静。报幕员发着颤问：“伙——伙计，你再说一遍，那是啥？”
+演播厅里死一般寂静。报幕员发着颤问：「伙——伙计，你再说一遍，那是啥？」
 
-“我说的是，”罗斯坚定地重复，“L 下标 T 等于 L 零 e 的——”
+「我说的是，」罗斯坚定地重复，「L 下标 T 等于 L 零 e 的——」
 
-“慢着，伙计，”报幕员命令道。“*咱们*这节目可从来没上过那种玩意儿。你算老几，耍小聪明的？”
+「慢着，伙计，」报幕员命令道。「*咱们*这节目可从来没上过那种玩意儿。你算老几，耍小聪明的？」
 
 眼看要出暴力事件；条件都齐了。可斯莫格大叔救了场。
 
 纸糊人像朝罗斯喷出一连串晃眼的烟圈。从它模压成型的躯干里，那个疲惫的声音说：
 
-> “若要寻求贤明睿智的高见，
+> 「若要寻求贤明睿智的高见，
 
-> 价钱一毛，就在你的眼皮底下边。”
+> 价钱一毛，就在你的眼皮底下边。」
 
 他们在一片敌意的风暴中离开了演播厅。
 
-“没准咱们还能把违约金讨到手呢，”医生满怀希望地说。
+「没准咱们还能把违约金讨到手呢，」医生满怀希望地说。
 
-“没准咱们能讨来几个大包，”罗斯咆哮。“还有什么主意没有？”
+「没准咱们能讨来几个大包，」罗斯咆哮。「还有什么主意没有？」
 
-医生啜了口咖啡。“没了，”他承认。“我在想——不，我估计那不代表什么。”
+医生啜了口咖啡。「没了，」他承认。「我在想——不，我估计那不代表什么。」
 
-“那首顺口溜？它当然代表什么，医生。它代表我该去查查脑子，居然让你说动我搞了那么一场表演。”
+「那首顺口溜？它当然代表什么，医生。它代表我该去查查脑子，居然让你说动我搞了那么一场表演。」
 
-医生不服地说：“也许我错了，罗斯，可我没见你有过什么成效好多少的点子。”
+医生不服地说：「也许我错了，罗斯，可我没见你有过什么成效好多少的点子。」
 
 ===Original===
 Ross got up. “All right,” he admitted. “I’m sorry if I gave you a hard time. It’s all this coffee and all the liquor underneath it; I swear, if I ever get back to a civilized planet I’m going on a solid diet for a month.”
@@ -6511,25 +6493,25 @@ He looked at the men’s-room attendant, and at the ten-cent piece in his own ha
 The attendant’s face suddenly seemed to come to life. In a voice that was abruptly richer and deeper than before, the man said: “Yes. You had to find us yourself, you know.”
 
 ===Chinese===
-罗斯站起身。“好吧，”他承认。“要是让你难堪了，对不住。全怪这些咖啡和咖啡底下的那些酒；我发誓，只要能回到一颗文明行星，我就实打实吃一个月的固体饭。”
+罗斯站起身。「好吧，」他承认。「要是让你难堪了，对不住。全怪这些咖啡和咖啡底下的那些酒；我发誓，只要能回到一颗文明行星，我就实打实吃一个月的固体饭。」
 
-他们朝标着“男宾（Gents）”的房间走去，罗斯阴郁地沉默着，医生若有所思地沉默着。
+他们朝标着「男宾（Gents）」的房间走去，罗斯阴郁地沉默着，医生若有所思地沉默着。
 
-医生若有所思地说：“‘价钱一毛。’罗斯，那会不会是指报摊上能买到的一种报纸？”
+医生若有所思地说：「『价钱一毛。』罗斯，那会不会是指报摊上能买到的一种报纸？」
 
-“是啊，”罗斯烦躁地说。“听着，医生，别再想它了。总有办法把这事儿捋顺的；我会想出来的。咱们就只当那整场蠢驴广播节目没发生过。”侍者凭空出现，递给罗斯一条毛巾。
+「是啊，」罗斯烦躁地说。「听着，医生，别再想它了。总有办法把这事儿捋顺的；我会想出来的。咱们就只当那整场蠢驴广播节目没发生过。」侍者凭空出现，递给罗斯一条毛巾。
 
-“一毛？”他疲惫地说。
+「一毛？」他疲惫地说。
 
-罗斯心不在焉地在口袋里掏着。“真正让我犯愁的，医生，”他说，“是我知道附近什么地方一定有聪明人。他们正在干什么，我敢打赌我都知道。他们干的事跟我想干的一模一样：装得跟别人一样蠢，或者更蠢。我猜，”他说得来了劲，“只要咱们能对整颗行星做个统计分析，找出所有人里表面看着最蠢的那批，咱们就能——”
+罗斯心不在焉地在口袋里掏着。「真正让我犯愁的，医生，」他说，「是我知道附近什么地方一定有聪明人。他们正在干什么，我敢打赌我都知道。他们干的事跟我想干的一模一样：装得跟别人一样蠢，或者更蠢。我猜，」他说得来了劲，「只要咱们能对整颗行星做个统计分析，找出所有人里表面看着最蠢的那批，咱们就能——」
 
 他猛地一口气没接上来。眼睛瞪凸了。
 
 他看着那位男盥洗室的侍者，又看着自己手里那枚一毛硬币。
 
-“是你！”他呼吸急促地说。
+「是你！」他呼吸急促地说。
 
-侍者的脸仿佛突然活了过来。用一种陡然比先前浑厚深沉的嗓音，那人说：“是的。你知道的，你必须自己找到我们。”
+侍者的脸仿佛突然活了过来。用一种陡然比先前浑厚深沉的嗓音，那人说：「是的。你知道的，你必须自己找到我们。」
 
 ## XIV / 十四
 
@@ -6553,9 +6535,9 @@ They explained it patiently to Ross and the doctor.
 ===Chinese===
 他们有一个老家——一座名叫澳大利亚的巨大岛屿。他们用一辆小车把罗斯和琼斯医生载到那里；那车不长翅膀、不喷火箭，却能飞。
 
-他们住在地下，对“火箭”上瞪眼张望的乘客和机组人员隐身不见。（那不是火箭。是涡轮喷气机。可让孩子们以为自己坐上了火箭，他们会高兴，于是人们往炽热的喷流里加了铁屑，让尾迹火花四溅、蔚为壮观。）
+他们住在地下，对「火箭」上瞪眼张望的乘客和机组人员隐身不见。（那不是火箭。是涡轮喷气机。可让孩子们以为自己坐上了火箭，他们会高兴，于是人们往炽热的喷流里加了铁屑，让尾迹火花四溅、蔚为壮观。）
 
-他们出生在那里，在那里度过奇特的童年，学习心理动力学和远距传物之类的东西。到八个月大左右，他们觉得谈论“自我”和“意义的意义”很有趣味。到一岁半，一打婴儿能用三韵句闲聊。可到两岁，他们就带着一声愉快的怅叹，把这些玩具抛在了身后。只有做爱或合唱悼词这类场合，他们才会重新拾起它们。
+他们出生在那里，在那里度过奇特的童年，学习心理动力学和远距传物之类的东西。到八个月大左右，他们觉得谈论「自我」和「意义的意义」很有趣味。到一岁半，一打婴儿能用三韵句闲聊。可到两岁，他们就带着一声愉快的怅叹，把这些玩具抛在了身后。只有做爱或合唱悼词这类场合，他们才会重新拾起它们。
 
 那时，他们到了开始工作的年纪。
 
@@ -6577,13 +6559,13 @@ They explained it patiently to Ross and the doctor.
 “Is that the roster complete? No. There is the battle of the budget: No, not right now, not until the summer place is paid for. And more. The visits from the mothers-in-law, the quarterly tax payments, the country-club liaisons and the furtive knives behind the brownstone fronts and what becomes of fertility—they have all been charted. But these are superfluous. The ratio 390:144 points out the inevitable. As three hundred and ninety outweighs one hundred and forty-four, so the genes of the slovenly and heedless outweigh the thoughtful and slow to act.
 
 ===Chinese===
-“这个模式在二十世纪就已清楚地显形。拥挤的贫民窟里孩子闹成一团，孩子、孩子、到处是孩子。走一遍芝加哥南区的一条街，走出来的印象会让你发懵：全世界都怀孕了。再走一遍漂亮宜人的埃文斯顿，却发现这印象不对。住在埃文斯顿的是讲道理的人。他们等待，思考。既然讲道理，他们就储蓄、计划。既然讲道理，他们就求助于小器具、化学药剂或节欲。
+「这个模式在二十世纪就已清楚地显形。拥挤的贫民窟里孩子闹成一团，孩子、孩子、到处是孩子。走一遍芝加哥南区的一条街，走出来的印象会让你发懵：全世界都怀孕了。再走一遍漂亮宜人的埃文斯顿，却发现这印象不对。住在埃文斯顿的是讲道理的人。他们等待，思考。既然讲道理，他们就储蓄、计划。既然讲道理，他们就求助于小器具、化学药剂或节欲。
 
-“那个年代的一个女人，大约有三百九十次受孕的机会。在贫民窟和山乡，人们能沾多少是多少。可在大学周围，在受过良好教育、家境优裕者的街区，账是什么样的？
+「那个年代的一个女人，大约有三百九十次受孕的机会。在贫民窟和山乡，人们能沾多少是多少。可在大学周围，在受过良好教育、家境优裕者的街区，账是什么样的？
 
-“第一笔，教育，到二十岁。剩下二百九十九次机会。然后是大约五年的夫妻双薪：汽车、房贷、家具，两份薪水总比一份还得早。剩下二百三十四次机会。其中一些被抓住了：接下来也许会来一波生育潮。但在周期末尾再减去整整十年——那些年里生孩子已经太迟了：赶时髦太迟，给老大添个伴也太迟。我们从三百九十次机会开始。如今，大约剩下一百四十四次。
+「第一笔，教育，到二十岁。剩下二百九十九次机会。然后是大约五年的夫妻双薪：汽车、房贷、家具，两份薪水总比一份还得早。剩下二百三十四次机会。其中一些被抓住了：接下来也许会来一波生育潮。但在周期末尾再减去整整十年——那些年里生孩子已经太迟了：赶时髦太迟，给老大添个伴也太迟。我们从三百九十次机会开始。如今，大约剩下一百四十四次。
 
-“名册这就齐了吗？没有。还有预算之战：不，现在不行，得等避暑别墅付清了再说。还有更多。婆家人的来访，季度缴税，乡村俱乐部里的露水情缘，褐砂石宅邸门面后头暗藏的刀子，还有生育力落得个什么下场——这些全都绘制成图表了。但这些都是多余的。390:144 这个比值已点明了必然。三百九十压过一百四十四，正如邋遢莽撞之人的基因，压过深思熟虑、行动迟缓之人。
+「名册这就齐了吗？没有。还有预算之战：不，现在不行，得等避暑别墅付清了再说。还有更多。婆家人的来访，季度缴税，乡村俱乐部里的露水情缘，褐砂石宅邸门面后头暗藏的刀子，还有生育力落得个什么下场——这些全都绘制成图表了。但这些都是多余的。390:144 这个比值已点明了必然。三百九十压过一百四十四，正如邋遢莽撞之人的基因，压过深思熟虑、行动迟缓之人。
 
 ===Original===
 “We tampered with the inevitable.
@@ -6603,21 +6585,21 @@ Ross peered into the shifting shadows. “But,” he said, “you are the master
 “Let—ten—billion—children—die? We are not such monsters.”
 
 ===Chinese===
-“我们插手了这必然。
+「我们插手了这必然。
 
-“行星挤满了，爆开了。星舰出发了。强壮的、聪明的、敏捷的人乘船走了。留下两种人：强壮而不聪明的，聪明而不强壮的。
+「行星挤满了，爆开了。星舰出发了。强壮的、聪明的、敏捷的人乘船走了。留下两种人：强壮而不聪明的，聪明而不强壮的。
 
-“我们是这颗行星的囚徒。我们走不了。
+「我们是这颗行星的囚徒。我们走不了。
 
-“孩子们——外面那些没脑子的——走得了。可谁肯要他们呢？”
+「孩子们——外面那些没脑子的——走得了。可谁肯要他们呢？」
 
-罗斯凝视着浮动的暗影。“可是，”他说，“你们是这颗行星的主人——”
+罗斯凝视着浮动的暗影。「可是，」他说，「你们是这颗行星的主人——」
 
-“*主人？*我们是奴隶！只有在这生与死之地，我们才充分地活着。置身*他们*中间时，我们心不在焉，跟他们一样没脑子——我们也只好如此。我们每个人，要看守几十平方英里。我们的头脑巡行在那些不敢疏忽的陷阱之间，随时准备跳出来，扶正这些孩子将倾的积木墙，随时准备警告孩子：尖的东西割手，烫的东西灼人。那些蓝光——你以为是机器？那是*我们*！”
+「*主人？*我们是奴隶！只有在这生与死之地，我们才充分地活着。置身*他们*中间时，我们心不在焉，跟他们一样没脑子——我们也只好如此。我们每个人，要看守几十平方英里。我们的头脑巡行在那些不敢疏忽的陷阱之间，随时准备跳出来，扶正这些孩子将倾的积木墙，随时准备警告孩子：尖的东西割手，烫的东西灼人。那些蓝光——你以为是机器？那是*我们*！」
 
-“你们在折磨自己！”罗斯爆发了。“让他们死吧。”
+「你们在折磨自己！」罗斯爆发了。「让他们死吧。」
 
-“让——一百——亿——孩子——去死？我们不是那样的怪物。”
+「让——一百——亿——孩子——去死？我们不是那样的怪物。」
 
 ===Original===
 Ross was humbled before their tragedy. Diffidently he spoke of Halsey’s Planet, Ragansworld, Azor, Jones. He warmed to the task and was growing, he thought, eloquent when their smiles left him standing ashamed.
@@ -6637,17 +6619,17 @@ The voice corrected him: “You do. But you do not—yet—know that you do. Con
 ===Chinese===
 罗斯在他们的悲剧面前谦卑下来。他怯怯地讲起哈尔西行星、拉根斯世界、阿佐尔、琼斯星。他越讲越起劲，自觉正渐入雄辩之境，他们的微笑却让他羞愧地站在了原地。
 
-“我不明白，”他说，几乎要哭了。
+「我不明白，」他说，几乎要哭了。
 
-那声音纠正他：“你明白。只是你还不——还不——知道自己明白。想想这些事实：
+那声音纠正他：「你明白。只是你还不——还不——知道自己明白。想想这些事实：
 
-“你的行星。不育，缓慢地死去。
+「你的行星。不育，缓慢地死去。
 
-“你见过的那些行星。一颗不育，因为它被古人们禁锢；一颗不育，因为被强行灌输的母权习俗；一颗不育，因为一切差异的痕迹都被抹平了。
+「你见过的那些行星。一颗不育，因为它被古人们禁锢；一颗不育，因为被强行灌输的母权习俗；一颗不育，因为一切差异的痕迹都被抹平了。
 
-“地球。裂成一道无法治愈的二分——无脑之健康的不育，病态之智力的不育。
+「地球。裂成一道无法治愈的二分——无脑之健康的不育，病态之智力的不育。
 
-“于是人类，囚禁在一千支消过毒的试管里，彼此隔绝，死去。我们害怕战争，于是用一道时间之墙把各成员隔开。如今我们发现了更可怕的东西。要是墙裂了呢？”
+「于是人类，囚禁在一千支消过毒的试管里，彼此隔绝，死去。我们害怕战争，于是用一道时间之墙把各成员隔开。如今我们发现了更可怕的东西。要是墙裂了呢？」
 
 ===Original===
 “Crack the walls? How? Is it too late?”
@@ -6665,19 +6647,19 @@ Ross’s heart leaped. “As simple as that?”
 “Old blood runs thin. Thin blood runs cold. Cold blood dies. Let the walls crack.”
 
 ===Chinese===
-“让墙裂开？怎么裂？是不是太迟了？”
+「让墙裂开？怎么裂？是不是太迟了？」
 
 不知怎么，海伦娜的身影来到了他眼前。
 
-“是不是太迟了？”他们温柔地打趣。“你明明知道。怎么裂？也许你会去问她。”
+「是不是太迟了？」他们温柔地打趣。「你明明知道。怎么裂？也许你会去问她。」
 
 海伦娜的身影红了脸。
 
-罗斯的心一跳。“就这么简单？”
+罗斯的心一跳。「就这么简单？」
 
-“对你，是的。对别人，将有一生一生耗在车床和铣床之间的岁月，有在计算与修正弹道中熬瞎的眼睛，有勇敢者在恒星的心脏里尖叫着失联，有人在星系与星系之间搁浅，在饥饿与疼痛中呓语，最后的疯狂合拢下来。还会有殉道者去承受一切殉道中最糟的一种——也就是说，他们永远不会知道。他们将是不快活的商人和追股票的人，把生命在磨人的日常里磨成光滑而乏味的空白，好让勇敢者们得以走向群星。至于你——你已经看到了答案。
+「对你，是的。对别人，将有一生一生耗在车床和铣床之间的岁月，有在计算与修正弹道中熬瞎的眼睛，有勇敢者在恒星的心脏里尖叫着失联，有人在星系与星系之间搁浅，在饥饿与疼痛中呓语，最后的疯狂合拢下来。还会有殉道者去承受一切殉道中最糟的一种——也就是说，他们永远不会知道。他们将是不快活的商人和追股票的人，把生命在磨人的日常里磨成光滑而乏味的空白，好让勇敢者们得以走向群星。至于你——你已经看到了答案。
 
-“老血变稀。稀血变冷。冷血死去。让墙裂开吧。”
+「老血变稀。稀血变冷。冷血死去。让墙裂开吧。」
 
 ===Original===
 There was a murmuring in the shadows that Ross could not hear. Then the voice again, saying a sort of goodbye.
@@ -6693,11 +6675,11 @@ Ross peered hard into the shadows. But only the shadows were there, and then he 
 ===Chinese===
 暗影里有一阵罗斯听不见的低语。然后那声音再次响起，说着一种告别。
 
-“我们带孩子带出了大量经验，所以我们知道，不可以告诉他们太多。没有更多需要告诉你的了。你们现在就回去吧——”
+「我们带孩子带出了大量经验，所以我们知道，不可以告诉他们太多。没有更多需要告诉你的了。你们现在就回去吧——」
 
-罗斯壮着胆子打断。“可我们的船——被其他人开走了——”
+罗斯壮着胆子打断。「可我们的船——被其他人开走了——」
 
-又是那无声的笑。“船没被开远。你以为我们会把你们撂在这儿不管？”
+又是那无声的笑。「船没被开远。你以为我们会把你们撂在这儿不管？」
 
 罗斯使劲往暗影里看。可那里只剩暗影，随后他和琼斯已不在暗影之中。
 
@@ -6715,13 +6697,13 @@ Exultantly he set up the combinations for Halsey’s Planet on the Wesley board.
 Helena was beside him, proud and close, as he threw in the drive.
 
 ===Chinese===
-“罗斯！”海伦娜欢喜得歇斯底里。连伯尼都结结巴巴、难以置信地直摇头。“罗斯，亲爱的！我们以为——后来船表现得怪*极了*，然后它就降到了这儿，周围一个人也没有，我再也没法让它动——”
+「罗斯！」海伦娜欢喜得歇斯底里。连伯尼都结结巴巴、难以置信地直摇头。「罗斯，亲爱的！我们以为——后来船表现得怪*极了*，然后它就降到了这儿，周围一个人也没有，我再也没法让它动——」
 
-“它现在会动了，”罗斯保证道。它果然动了。他们封好船；他握住操纵器；他们悬在太空里，回望那颗只有一颗卫星的蓝绿色行星。
+「它现在会动了，」罗斯保证道。它果然动了。他们封好船；他握住操纵器；他们悬在太空里，回望那颗只有一颗卫星的蓝绿色行星。
 
-问题是有一些；但罗斯终结了问题。他说：“我们要回哈尔西行星去。哈兰德要一个答案。我们找到了；我们带给他。F.T.L. 家族把秘密守得太好了。行星之间没有战争——却有比战争更糟的停滞。哈兰德的答案是：他要当第一个 F.T.L. 商人。他会造 F.T.L. 船，还会漫不经心地让它们的秘密被人偷走。我们要用 F.T.L. 运输船架起银河的桥梁；还要给这些船塞满一银河的船员！以新基因换旧基因；以杂种优势换沉闷的衰败！
+问题是有一些；但罗斯终结了问题。他说：「我们要回哈尔西行星去。哈兰德要一个答案。我们找到了；我们带给他。F.T.L. 家族把秘密守得太好了。行星之间没有战争——却有比战争更糟的停滞。哈兰德的答案是：他要当第一个 F.T.L. 商人。他会造 F.T.L. 船，还会漫不经心地让它们的秘密被人偷走。我们要用 F.T.L. 运输船架起银河的桥梁；还要给这些船塞满一银河的船员！以新基因换旧基因；以杂种优势换沉闷的衰败！
 
-“你们看见了吗？”他的声音响亮铿锵；海伦娜望着他的眼睛里满是爱慕。“让琼斯配阿佐尔，哈尔西行星配地球。砸碎那条平滑的下滑曲线！杂交各品系，再回交培育。让人类在遗传上重新野起来，别再当关在消过毒的笼子里的兔子！”
+「你们看见了吗？」他的声音响亮铿锵；海伦娜望着他的眼睛里满是爱慕。「让琼斯配阿佐尔，哈尔西行星配地球。砸碎那条平滑的下滑曲线！杂交各品系，再回交培育。让人类在遗传上重新野起来，别再当关在消过毒的笼子里的兔子！」
 
 他欢欣鼓舞地在韦斯利操舵板上设定好去哈尔西行星的参数组合。
 

@@ -22,8 +22,6 @@ In one short week the boy saw more of town and its ways than in all the time tha
 
 短短一周之内，这孩子见到的城中风物与世情，比他先前在伦敦盘桓的全部时日加起来还要多。他结识了那些从前只闻其名的人物；渐渐惯于接待廷臣、政客与诗人——一个月前，他若是能亲眼见上这些人一面，准会喜不自胜。他的头脑是有些飘飘然了，却飘得不讨人厌。克里斯托弗身上从来没有半点纨绔浮夸气。
 
----
-
 ===Original===
 He learnt with amazement that Roxhythe was in disgrace at Court. He heard the tale through various sources and hardly credited it at first. Fashionable London hummed with the news. It appeared that Roxhythe had taken some liberty with the King, for which he had received not only a public rebuff but afterwards a cold shoulder. Christopher laughed at the tale. Ignorant of Court life he might be, but he was not so ignorant that he did not know of Roxhythe’s almost lifelong devotion to Charles. Never had my lord received a snub. Then came the rumour that Roxhythe deemed it advisable to leave England for a spell. This set Christopher’s brain to work. Perhaps the rebuff was a blind for spies. He determined to ask Roxhythe.
 
@@ -37,8 +35,6 @@ It was one morning as he sat writing in the library that he at last ventured to 
 表面看来，爵爷始终不动声色；克里斯托弗却竭力去揣想他内里真实的滋味。他不难想见那是何等难堪的屈辱，因而同罗克斯海斯提起此事时，心里多少有些发怵。
 
 一天上午，他正坐在书房里写字，终于壮起胆子把话头挑开。爵爷拿着几份文件走进屋来，搁在达特手边的书桌上，正要转身出去，克里斯托弗站起了身。
-
----
 
 ===Original===
 “May I—ask you—something, sir?”
@@ -62,8 +58,6 @@ Roxhythe sat down.
 
 “问吧，问什么都使得。”
 
----
-
 ===Original===
 Christopher took heart.
 
@@ -85,8 +79,6 @@ Christopher took heart.
 “正是，先生。起初我满心疑惑，后来略想了想。这是给密探看的障眼法？”
 
 “是耍给所有人的。我正想瞧瞧，你有没有这份机灵看得破它。”
-
----
 
 ===Original===
 Christopher flushed, and laughed.
@@ -130,8 +122,6 @@ Christopher’s eyes widened.
 
 “那是因为你还不识陛下为人，”罗克斯海斯说。
 
----
-
 ===Original===
 There the matter ended, but it left a great impression on Christopher’s mind. It was from that moment that his everlasting love for Roxhythe had birth.
 
@@ -154,8 +144,6 @@ Mr. Milward was a great traveller. He was even now on his way to the Hague, wher
 
 米尔沃德先生是个游历极广的人物。此刻他正要前往海牙（the Hague），打算在那边盘桓些时日，多久未定。他刚从意大利回来。总而言之，他有讲不完的见闻可供克里斯托弗消遣。说实在的，他是个非常可意的同伴，克里斯托弗也喜欢他。
 
----
-
 ===Original===
 Roxhythe returned next day from Middleburgh, where he had been visiting friends, to find his secretary full of his newfound acquaintance.
 
@@ -173,8 +161,6 @@ So it came about that Mr. Milward supped in my Lord Roxhythe’s private parlour
 “那就请他来赏光与我们共进晚餐，”罗克斯海斯好性儿地提议。
 
 于是乎，米尔沃德先生便在罗克斯海斯爵爷的私厅里用了一顿晚餐，而且吃得快活之至。
-
----
 
 ===Original===
 It seemed to Christopher that Roxhythe was not himself. He was, if possible, even more languid than usual, and once or twice he rested his head in his hand as though it ached intolerably. Taxed with it, he roused himself with an effort, denying that he was at all unwell.
@@ -194,8 +180,6 @@ Roxhythe laughed the idea to scorn, but he excused himself at an early hour, lea
 
 “罗克斯海斯勋爵一脸病容，”米尔沃德品评道，还老成持重地颔了颔首。
 
----
-
 ===Original===
 Christopher strove to conceal his anxiety.
 
@@ -208,13 +192,11 @@ Christopher was polite, but not enthusiastic.
 ===Chinese===
 克里斯托弗竭力掩住心中的忧急。
 
-“我们原打算明天骑马去贝亨（Bergen），”他说。“可我担心大人身子撑不住，坐不上马鞍。”
+“我们原打算明天骑马去贝亨（Bergen），”他说。“可我担心爵爷身子撑不住，坐不上马鞍。”
 
 “去贝亨？哎呀，要不是我那马掉了掌，我今天本已骑过去了！我本打算在这儿盘桓几天，可你们要是明天动身，那——！”他把后半句话悬在了半空。
 
 克里斯托弗不失礼貌，却谈不上热络。
-
----
 
 ===Original===
 Later he visited Roxhythe, and found him in bed. He stood looking at him, full of concern, until my lord begged him to be seated. He could never bear an unrestful companion.
@@ -233,8 +215,6 @@ Christopher sat down on the edge of the bed.
 “我看您明天是上不得马鞍了，先生，”他正色道。
 
 “你是个悲观派，”回答来得懒洋洋的。“你那位朋友米尔沃德呢？”
-
----
 
 ===Original===
 “’Tis of him that I wish to speak.” Christopher wrinkled his brow in perplexity. “He—he wants to ride with us tomorrow.”
@@ -274,8 +254,6 @@ Christopher rose reluctantly.
 
 克里斯托弗怏怏起身。
 
----
-
 ===Original===
 “There’s nothing I can do for you, sir?”
 
@@ -297,8 +275,6 @@ The hand moved away. Christopher looked straight into my lord’s eyes.
 “但凡能为您做的，先生，我什么都愿意！”
 
 那只手挪开了。克里斯托弗直直望进爵爷眼中。
-
----
 
 ===Original===
 “Then go to bed,” said that sleepy voice. “And Christopher!”
@@ -322,8 +298,6 @@ Outside the room Dart met Roxhythe’s servant.
 
 出了房门，达特遇见了罗克斯海斯的仆人。
 
----
-
 ===Original===
 “I fear his lordship is a sick man, John,” he said. “And he will not own it.”
 
@@ -332,13 +306,11 @@ The man looked at him curiously for a moment. Then he grunted.
 Rather to Christopher’s surprise he found Roxhythe already dressed next morning when he went to his room. My lord was in the act of fastening a diamond pin in his cravat when the tap fell on the door, and his glance as he met Christopher’s eyes in the mirror was one of pure amusement.
 
 ===Chinese===
-“我恐怕大人真是病了，约翰（John），”他说。“可他死活不肯认。”
+“我恐怕爵爷真是病了，约翰（John），”他说。“可他死活不肯认。”
 
 那人好奇地打量了他片刻，随后闷哼了一声。
 
 颇出乎克里斯托弗意料，第二天早晨他走进房间时，罗克斯海斯已然穿戴整齐。叩门声响起时，爵爷正往领巾上别一枚钻石别针，他从镜中迎上克里斯托弗目光的那一瞥，纯粹是一副忍俊不禁的神气。
-
----
 
 ===Original===
 “You thought to find me abed, my friend,” he remarked.
@@ -356,13 +328,11 @@ Rather to Christopher’s surprise he found Roxhythe already dressed next mornin
 
 “是啊，”克里斯托弗招认道。“可瞧您起来了，我很欢喜。您好些了么，先生？”
 
-“我还撑得住，”大人耸了耸肩。他把缎带结最后抚弄妥帖，转过身来。“好了，用早饭去——去会会那位和气的米尔沃德先生。”
+“我还撑得住，”爵爷耸了耸肩。他把缎带结最后抚弄妥帖，转过身来。“好了，用早饭去——去会会那位和气的米尔沃德先生。”
 
 “您其实宁愿他别跟我们同行？”克里斯托弗急忙问。
 
 “恰恰相反，”罗克斯海斯微笑道。
-
----
 
 ===Original===
 Thus it came about that Mr. Milward joined the little cavalcade and did much to beguile the tedium of the journey with his sparkling conversation. He had a fair knowledge of the country and he spoke Dutch perfectly, so Roxhythe, whose Dutch was fluent enough but hopelessly marred by his English accent, allowed him to parley with the landlords of the inns at which they halted.
@@ -376,9 +346,7 @@ Now and again Christopher glanced at his lordship with a worried eye. He saw how
 
 这是克里斯托弗头一回出国，一路骑行令他大为快活。每一样新鲜的景致与声响，他都如饥似渴地吞下去；什么都逃不过他的注意，眼睛忙个不迭。罗克斯海斯若有所思地端详着他。
 
-克里斯托弗不时忧心忡忡地瞟上一眼大人。他看得出爵爷怎样的气力不济，一举一动怎样的疲乏，但他揣度罗克斯海斯不愿他点破自己的不适，便缄口不言。
-
----
+克里斯托弗不时忧心忡忡地瞟上一眼爵爷。他看得出爵爷怎样的气力不济，一举一动怎样的疲乏，但他揣度罗克斯海斯不愿他点破自己的不适，便缄口不言。
 
 ===Original===
 For some time Roxhythe talked inanities to Mr. Milward. Christopher wished that he need not appear so foolish, and fretted. The lazy eyes never looked his way.
@@ -393,8 +361,6 @@ Christopher saw the half-veiled scorn on Milward’s face and fumed inwardly. Ro
 不多时，罗克斯海斯提起了他在宫中失宠的事。米尔沃德先生识趣得体，实在可嘉。罗克斯海斯解释道，他只得暂离白厅（Whitehall），待这阵风波平息再回去。他告诉米尔沃德先生，他急于赶往海牙，打算去拜访他那些旧友。米尔沃德先生顿时兴味盎然。想来是当年随王上流亡时结下的吧？罗克斯海斯沉思着点了点头，随即就这个话题滔滔不绝起来。
 
 克里斯托弗瞧见米尔沃德脸上那半掩的讥诮，心中暗暗恼火。罗克斯海斯却说个不停。
-
----
 
 ===Original===
 And so at length they arrived at Bergen-op-Zoom. Roxhythe was worn out and he excused himself from appearing at the supper-table.
@@ -413,8 +379,6 @@ My lord was seated before the fire, wrapped in a gorgeous dressing-gown. The rem
 爵爷裹着一袭华美的晨衣，坐在炉火前。吃剩的晚餐搁在他手边。
 
 “先生，您明天不能再骑马了，”克里斯托弗斩钉截铁地说。
-
----
 
 ===Original===
 The arched brows rose.
@@ -438,8 +402,6 @@ Christopher reddened.
 
 克里斯托弗涨红了脸。
 
----
-
 ===Original===
 “You think me impertinent, sir, but—”
 
@@ -461,8 +423,6 @@ My lord fingered his peruke, his eyes grown hard as steel.
 爵爷摩挲着他的假发，眼睛冷得像钢。
 
 “我明白了，您是非达目的不可，达特先生。您这是逼我提醒您一句：您在此地的本分，便是不问缘由地服从。”
-
----
 
 ===Original===
 Christopher had much ado to choke back his anger.
@@ -486,8 +446,6 @@ Christopher drew himself up.
 
 “您说得对，罗克斯海斯勋爵；不必再谈。您往后再见不着我这般多操心了。”
 
----
-
 ===Original===
 “It is outside your part,” agreed Roxhythe. He leant back in his chair, closing his eyes.
 
@@ -506,15 +464,11 @@ Christopher was very youthful; it was all he could do to refrain from slamming t
 
 克里斯托弗到底是年轻；出去时他使尽全身的劲，才没把门摔上。罗克斯海斯这般待他，他怒不可遏。他对自己说，先前骂爵爷难以忍受，骂得半点不差；要再把他哄转来，可没那么容易。
 
----
-
 ===Original===
 Relations were strained between them next morning. Christopher treated Roxhythe with punctilious politeness, and addressed all his conversation to Milward. Surreptitiously he watched my lord, and more than once he wondered whether he would last the journey. Roxhythe rode in silence, looking straight between his horse’s ears. They halted very few times upon the way, and dismounted not at all, so Christopher was not surprised when, at Gertruydenberg, which was their destination, Roxhythe, having dismounted, reeled, and would have fallen but for his prompt assistance. He helped him into the inn and gave him into John’s care. When he had arranged for the stabling of the horses, and changed his boots, he visited my lord in bed and spoke with ill-concealed triumph.
 
 ===Chinese===
 第二天早晨，两人的关系僵得很。克里斯托弗待罗克斯海斯礼数周全得一丝不苟，谈吐却一概只冲着米尔沃德去。他暗地里留意着爵爷，不止一回犯嘀咕：他撑不撑得完这趟路。罗克斯海斯一路无言，目光笔直地钉在马双耳之间。途中他们歇脚寥寥数次，一步也不曾下马，所以到了目的地赫尔特吕伊登贝赫（Gertruydenberg），罗克斯海斯一下马便打了个踉跄，若非克里斯托弗手快扶住，险些栽倒，他也并不意外。他搀他进了客栈，交托给约翰照看。安顿好马匹、换下靴子之后，他去看望卧床的爵爷，说话的调门里藏着掩饰不住的得意。
-
----
 
 ===Original===
 “Do you wish me to fetch an apothecary, sir, or shall you ride tomorrow?”
@@ -534,8 +488,6 @@ Milward awaited him downstairs.
 
 米尔沃德在楼下等着他。
 
----
-
 ===Original===
 “My lord is worse?”
 
@@ -550,7 +502,7 @@ Christopher shook his head.
 “Oh!” said Milward again. “I hope so too.”
 
 ===Chinese===
-“大人的病势重了？”
+“爵爷的病势重了？”
 
 克里斯托弗摇了摇头。
 
@@ -561,8 +513,6 @@ Christopher shook his head.
 “他嘱我转告，拆散了我们这一行人他深觉抱歉，但他指望在海牙的金鱼旅店与您再见。”
 
 “哦！”米尔沃德又应了一声。“我也如此指望。”
-
----
 
 ===Original===
 So Mr. Milward departed next day in solitary state, very loth to leave his travelling companions, but looking forward to seeing them at the Hague.
@@ -577,8 +527,6 @@ As he passed through the crowded coffee-room, he paused to survey the occupants.
 望着他纵马远去，克里斯托弗忽然觉得说不出的孤单。他悔不该同罗克斯海斯闹翻。他慢慢踱回屋里。
 
 穿过拥挤的咖啡室时，他停下脚步打量店里的客人。多半是些面貌呆板的市民，提不起他的兴致；只有角落里窗边坐着的两个人，引起了他的注意。两人在玩多米诺骨牌，起初克里斯托弗不过是出于无聊的好奇看上两眼，随后便细细端详起两人的脸来。他觉得靠窗那一个隐隐有些面熟。他搜肠刮肚地回想从前在哪儿见过此人，却一无所获。及至那人操一口漂亮的荷兰语唤过掌柜吩咐了几句，他便断定准是自己认错了人。
-
----
 
 ===Original===
 He went upstairs, feeling very depressed.
@@ -597,8 +545,6 @@ The man came forward, holding one of his master’s perukes in his hand. Roxhyth
 “约翰！”罗克斯海斯简短地吩咐他的仆人。
 
 那人走上前来，手里捧着主人的一顶假发。罗克斯海斯埋头在手头的事情上。
-
----
 
 ===Original===
 “I wish to be private with Mr. Dart.”
@@ -622,8 +568,6 @@ So he was restored to favour? Christopher drew up a chair, reflecting that if an
 
 这么说，他这是重邀青眼了？克里斯托弗拖过一把椅子，心想若论方才那场龃龉，谁最有气量表示宽宏，那也该是他自己。不过他渐渐摸熟了罗克斯海斯的做派，心中的忿懑已不似当初那般强烈。
 
----
-
 ===Original===
 For a few moments Roxhythe’s hand continued to travel to and fro across the parchment, but he was only a short while finishing. He pushed the paper away, and leaned back in his seat.
 
@@ -646,8 +590,6 @@ For a few moments Roxhythe’s hand continued to travel to and fro across the pa
 
 “动了，先生。上您这儿来之前，我刚送他上了路。”
 
----
-
 ===Original===
 “And you gave him my message?”
 
@@ -669,8 +611,6 @@ Roxhythe’s eyelids drooped suddenly. His mouth twitched.
 “我想顶好的法子是装作漠不关心，先生。”
 
 罗克斯海斯的眼皮倏地垂了下来。嘴角抽动了一下。
-
----
 
 ===Original===
 “Very good, Chris. What of the other guests?”
@@ -698,8 +638,6 @@ Suddenly Christopher started up.
 
 克里斯托弗霍地站了起来。
 
----
-
 ===Original===
 “Odd’s body! Of course I know!”
 
@@ -722,8 +660,6 @@ Christopher sat down again, laughing a little.
 
 克里斯托弗重新坐下，自己也好笑起来。
 
----
-
 ===Original===
 “I had forgotten you did not know! It was the day I—you engaged me. I had been to see Lord Ashley, and as I came out I met Mr. Hyde in the hall. I thought nothing of it at the time but I remarked his servant, outside. He was holding Mr. Hyde’s horse and ’tis he downstairs!”
 
@@ -741,8 +677,6 @@ Roxhythe nodded casually.
 “哎呀，先生，海德先生是约克公爵（Duke of York）的内兄！那人是密探！”
 
 罗克斯海斯漫不经心地点了点头。
-
----
 
 ===Original===
 “Is he of medium height with a bulbous nose and light eyebrows?”
@@ -766,8 +700,6 @@ Roxhythe nodded casually.
 
 “前几日，就在弗利辛根。”
 
----
-
 ===Original===
 Christopher stared at him, open-mouthed.
 
@@ -790,8 +722,6 @@ Christopher stared at him, open-mouthed.
 
 “论阴谋诡道，我是老手了，我的孩子，”罗克斯海斯说。“这么说，他是海德豢养的人？好。那么米尔沃德，多半是吃着法国人的饷。”
 
----
-
 ===Original===
 “Milward!” Up started Christopher again. “I—never—thought—of—that! Why—why what a dolt I am! Of course Milward is a spy! Why did you not tell me, sir? Warn me?”
 
@@ -810,11 +740,9 @@ Christopher stared at him, open-mouthed.
 
 “可我什么话都可能说漏了！您要是早告诉我，我自然处处提防。”
 
-“正是这话，”大人颔首。“论阴谋诡道，你还嫩着呢。”
+“正是这话，”爵爷颔首。“论阴谋诡道，你还嫩着呢。”
 
 “哦！”克里斯托弗有些发懵。他想了想。“这么说，病是您装出来的，先生？”
-
----
 
 ===Original===
 “To shake him off; ay.”
@@ -838,8 +766,6 @@ The ready colour rose to Christopher’s cheeks.
 
 “对不起，先生。可我并不知情。这一切您竟都料到了？”
 
----
-
 ===Original===
 “It was so obvious,” sighed his lordship.
 
@@ -848,13 +774,11 @@ The ready colour rose to Christopher’s cheeks.
 “No, I am going to expound.” My lord lifted up a quill, and surveyed it idly. “Tomorrow I keep my room; on Wednesday we travel by coach to Rotterdam. I am afraid I shall be ill again, Chris. You will be suitably perturbed, and you will fetch a certain Mynheer de Staal, an apothecary, and a friend of mine. He will give it out that I am suffering from a low fever and must not be disturbed. I shall make my escape by way of the window at night and proceed to de Staal’s house where I shall wait till morning. Then I shall ride to the Hague, leaving you and John to trick the spy into thinking me abed. De Staal will come every day; I can trust him. At the Hague, I shall stay at the Three Fishers, and, with the aid of your brother, gain access to the Prince, when I shall lay His Majesty’s proposition before him. That done, and the Prince his answer given, I return to Rotterdam, and recover from the fever. For the rest it is easy. We proceed to the Hague; we meet our friend Milward. Presently, behold! His Majesty has forgiven me! We return to London. I think the amiable Mr. Milward will be perplexed.”
 
 ===Chinese===
-“这不是明摆着的么，”大人叹道。
+“这不是明摆着的么，”爵爷叹道。
 
 “是么，先生？”克里斯托弗满心叹服地问。“如今又当如何？还是——还是我照旧蒙在鼓里？”他说得恭恭敬敬。
 
 “不，这回我要细细讲来。”爵爷拈起一支鹅毛笔，百无聊赖地端详着。“明天我闭门谢客；礼拜三我们乘马车去鹿特丹（Rotterdam）。只怕我又要病倒一场，克里斯。你呢，要恰到好处地慌乱一番，然后去请一位斯塔尔先生（Mynheer de Staal），一位药剂师，我的朋友。他自会放出话去，说我染了低热，任何人不得搅扰。夜里我翻窗脱身，去斯塔尔府上候到天明，再策马直奔海牙，留下你和约翰，把这密探哄得相信我仍卧在床上。斯塔尔每天来诊，这人靠得住。到了海牙，我落脚在三渔夫客栈（Three Fishers），再借你兄长之力，得以谒见亲王，把陛下的提议当面呈上。此事一了，亲王作了答复，我便回鹿特丹养病，热退病除。剩下的就容易了。我们启程去海牙，会着我们那位朋友米尔沃德。不多时——瞧啊！陛下宽恕了我！我们打道回伦敦。我想，那位和气的米尔沃德先生该犯糊涂了。”
-
----
 
 ===Original===
 Christopher’s eyes glowed.
@@ -889,8 +813,6 @@ Roxhythe’s lips curved haughtily.
 “不敢？”
 
 “我是罗克斯海斯。”
-
----
 
 ===Original===
 “Then you think they would not murder you?”

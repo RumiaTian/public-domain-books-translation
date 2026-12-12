@@ -32,7 +32,7 @@ Then the steward’s voice: “So it is; there’s not more than a couple of gal
 
 「我的天哪！」勒法尔格说。「*该死的*那个爱尔兰人！」
 
-「分下来每人顶多两小杯，」茶房说。
+「分下来每人顶多两个半杯，」茶房说。
 
 ===Original===
 “Maybe,” said Le Farge, “the quarter-boat’s better stocked; pull for her.”
@@ -150,8 +150,6 @@ The fight did not last long, and presently the quarter-boat sheered off, half of
 
 仗没打多久，不多时舷侧艇撇开了，艇上一半人头上带伤、淌着血——两个已经不省人事。
 
----
-
 ===Original===
 It was sundown on the following day. The longboat lay adrift. The last drop of water had been served out eight hours before.
 
@@ -173,8 +171,6 @@ Just as the sun touched the sea, Lestrange, rousing himself from a torpor into w
 时不时地，冷不防地，像是被同一股冲动驱使，他们会一齐吼出来：「我们没有。」可舷侧艇不信。把桶塞拔了、桶口朝外亮出那水桶的干，也是白搭，那些半疯的可怜虫认死了他们的同伙扣着不给那并不存在的水。
 
 太阳沾海的一刻，莱斯特兰奇从一阵沉昏里抬起神来，撑起身子朝舷外望。他望见舷侧艇漂在一链开外，沐在落日的全部光辉里，艇里那些幽灵望见他，伸出乌黑的舌头，无声地哀恳。
-
----
 
 ===Original===
 Of the night that followed it is almost impossible to speak. Thirst was nothing to what the scowbankers suffered from the torture of the whimpering appeal for water that came to them at intervals during the night.

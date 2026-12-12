@@ -144,7 +144,8 @@ She did; the very thought of it drove the blood from her face. Desperately she c
 Mr. Markham thought it well, since she struggled so, to extemporise a little. “When I leave this ball tonight,” he said, “this letter goes into a friend’s keeping. If anything were to happen to me it would be published at once, and if, in a week from now you and I are not on the road to Scotland I myself shall take it to the proper quarters. You will be sorry then that you would not lift a finger to save your father!”
 
 ===Chinese===
-马卡姆先生足足花了二十分钟，才叫她相信：她这样蛮不讲理，无异于亲手把她爸爸送上绞架。她又挣扎又哭泣；她嚷着要把这事原原本本告诉爸爸，爸爸会去找布特勋爵（Lord Bute）说项，一切都会太平。马卡姆先生说，布特勋爵纵然想帮汉弗莱爵士——这几乎不可能——也决计没有那份力道。汉弗莱爵士在这封信里写下了大逆不道的文字。莱蒂总该如何道那意味着什么吧？
+
+马卡姆先生足足花了二十分钟，才叫她相信：她这样蛮不讲理，无异于亲手把她爸爸送上绞架。她又挣扎又哭泣；她嚷着要把这事原原本本告诉爸爸，爸爸会去找布特勋爵（Lord Bute）说项，一切都会太平。马卡姆先生说，布特勋爵纵然想帮汉弗莱爵士——这几乎不可能——也决计没有那份力道。汉弗莱爵士在这封信里写下了大逆不道的文字。莱蒂总该知道那意味着什么吧？
 
 她知道；单是这念头一起，血色便从她脸上褪尽。她在心里拼命四处摸索，想寻出一处救兵。
 

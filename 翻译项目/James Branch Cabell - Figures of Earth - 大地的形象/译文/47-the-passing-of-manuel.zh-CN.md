@@ -196,8 +196,9 @@ Then the Count armed and departed from Storisende, riding on the black horse, in
 And thereafter Count Manuel was seen no more in Poictesme, nor did anyone ever know certainly whither he journeyed. There was a lad called Jurgen, the son of Coth of the Rocks, who came to Storisende in a frenzy of terror, very early the next morning, with a horrific tale of incredible events witnessed upon Upper Morven: but the child’s tale was not heeded, because everybody knew that Count Manuel was unconquerable, and﻿—having everything which men desire﻿—would never be leaving all these amenities of his own will, and certainly would never be taking part in any such dubious doings. Therefore little Jurgen was spanked, alike for staying out all night and for his wild lying: and they of Poictesme awaited the return of their great Dom Manuel; and not for a long while did they suspect that Manuel had departed homeward, after having succeeded in everything. Nor for a long while was the whole of little Jurgen’s story made public.
 
 ===Chinese===
+
 「慢着，恕我失礼，」曼努埃尔说，「不过在波伊捷斯，波伊捷斯伯爵在同行的任何人当中都走在头里。这话在你看来或许是件无关紧要的事，可如今我既承认我那些惯习的愚蠢、也同样承认它们的力量了，何况我平生一直走在头里。所以，朋友，你就骑马跟在我身后一点点，把这块裹尸布和这方面巾拿着，等我用得着它们。」
 
-于是伯爵披挂停当，骑上黑马，离开了斯托里森德：他身着镶珠嵌宝的盔甲，胸前擎着他的黑色盾牌，盾上錾着波伊捷斯的白银骏马和铭言『世界甘愿受欺』（Mundus vult decipi）。他身后，是骑白马的死神祖父，把伯爵的入殓衣裳打成整齐的一小包提着。他们朝着落日骑行，衬着那金黄的落日，两个人影都显出漆黑。
+于是伯爵披挂停当，骑上黑马，离开了斯托里森德：他身着镶珠嵌宝的盔甲，胸前擎着他的黑色盾牌，盾上錾着波伊捷斯的白银骏马和铭言「世界甘愿受欺」（Mundus vult decipi）。他身后，是骑白马的死神祖父，把伯爵的入殓衣裳打成整齐的一小包提着。他们朝着落日骑行，衬着那金黄的落日，两个人影都显出漆黑。
 
 从此以后，曼努埃尔伯爵再没有在波伊捷斯露过面，也不曾有人确切知道他去了哪里。有个名叫于尔根（Jurgen）的少年，是岩石的科斯（Coth of the Rocks）的儿子，第二天一大早惊骇若狂地跑到斯托里森德来，讲了一桩在上莫尔文（Upper Morven）亲眼所见的、骇人听闻的怪事：可是这孩子的话没有受到理会，因为人人都知道曼努埃尔伯爵是不可战胜的，而且——人所能欲望的他样样都有——绝不肯出于自愿撇下这一切清福，更绝不会去参与任何这样暧昧可疑的勾当。于是小于尔根挨了一顿打，既为着彻夜不归，也为着撒野谎：波伊捷斯的人们静候他们伟大的曼努埃尔大人归来；很久之后，他们才疑心到曼努埃尔原是在事事成功之后，动身回老家去了。也过了很久，小于尔根那故事的全貌才公之于世。

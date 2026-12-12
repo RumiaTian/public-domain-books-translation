@@ -25,7 +25,7 @@ It is now my pleasant duty to acknowledge assistance rendered, directly or indir
 为使本书对那些有意去山地攀行的人——无论在阿尔卑斯还是别处——多少有所助益，我们或许过分突出了自己的失误与挫败；无疑会有人指出：倘若书中确立的原则可靠，我们的实践必定糟糕透顶；倘若实践尚可，那些原则必定靠不住。我们并非无可指摘。我们的过失被摆出来，不是供人赞叹或仿效，而是供人引以为戒。
 这些阿尔卑斯攀行本是假日出游，也应当以假日出游来看待。它们只被称为运动，仅此而已。它们带给我的乐趣无法转授他人。再能干的笔杆子也未能、而且我认为永远不可能传达出阿尔卑斯之雄伟的真实概念。最伟大的作家笔下最细致入微的描写，也无非传递出全然错误的印象——读者凭空构想出种种景象，或许气象万千，却远逊于现实万万。我在描写上着墨甚少，而大量使用插图，寄望铅笔能在笔墨注定失败之处或许有所成。
 书中约五十幅图版由已故的詹姆斯·马奥尼先生绘于木版，这位画家依照我简略的备忘一丝不苟、忠实相随，又以生花妙笔赋予那些出色的设计以神采，我深为感激。他的画作大多可由其花押字辨认。其余画作中有二十幅出自赛勒斯·约翰逊先生之手。
-现在，我很愉快地向海内外的朋友与陌生人所给予的直接间接援助致谢。首先，感谢我的同伴们慷慨地将其日志与素描交我自由使用。我特别感谢 J·朗格里奇先生、T·F·米切尔先生和 W·卡特比尔先生，他们在我 1869 年考察费尔铁路时给予种种便利。皇家学会会员 T·G·邦尼教授与皇家学会会员罗伯特·H·斯科特先生给了我许多友善的提示和极有价值的批评；意大利的巴登先生、加斯塔尔迪教授和乔达诺先生也以各种方式相助；还有法国的
+现在，我很愉快地向海内外的朋友与陌生人所给予的直接间接援助致谢。首先，感谢我的同伴们慷慨地将其日志与素描交我自由使用。我特别感谢 J·朗格里奇先生、T·F·米切尔先生和 W·卡特比尔先生，他们在我 1869 年考察费尔铁路时给予种种便利。皇家学会会员 T·G·邦尼教授与皇家学会会员罗伯特·H·斯科特先生给了我许多友善的提示和极有价值的批评；意大利的巴登先生、加斯塔尔迪教授和焦尔达诺先生也以各种方式相助；还有法国的
 
 ===Original===
 
@@ -147,7 +147,7 @@ At Zermatt I wandered in many directions, but the weather was bad, and my work w
 
 从河谷东侧魏斯米斯峰（Weissmies）的山坡上——高出萨斯村五六千英尺——望去，那景致在阿尔卑斯山中或许堪称同类之最。三峰并峙的米沙贝尔群峰（Mischabel，瑞士最高的山地）全高一览无余：一万一千英尺的茂密森林、青翠牧场、嶙峋石峰与灿灿冰川。在我当时看来，从这一侧登顶是无望的。
 我沿谷下行至施塔尔登村，再循菲斯普山谷上到采尔马特（Zermatt），盘桓数日。五年前那场可怕地震的累累痕迹仍随处可见，圣尼古拉斯尤其如此：教堂房屋尽毁，居民惊恐万状。在此地以及菲斯普，大部分居民被迫在帐篷里住了数月。值得注意的是，那次约五十次震动，有些还非常剧烈，人命损失却几乎为零。
-在采尔马特我四处游走，天气恶劣，工作大受耽搁。有一天，我在赫尔尼附近素描良久，徒然想抓住诸峰在絮状云层之上探出几秒钟的形态，最后决定不照常路返回采尔马特，而是横越戈尔纳冰川（Gorner Glacier）去里费尔旅馆。先是一阵疾攀，越过特奥杜尔冰川边缘那些磨光的岩石与雪原，蹚过几条从冰川流下的溪水（当时因连日大雨而暴涨），接着第一道难关到了：一堵约三百英尺高的绝壁。我心想，只要能下得这崖，横过冰川应该容易；虽然在我这缺乏经验的眼里，上方和下方的冰似乎都单人无法通行。崖壁总体近乎垂直，但破碎得厉害，从一块岩体字形蹭到另一块下来并不太难。最后是一长条近乎光滑的石板，以约四十度的角度嵌在两壁直立的岩石之间。往下望去，除了冰什么也看不见。
+在采尔马特我四处游走，天气恶劣，工作大受耽搁。有一天，我在赫尔尼附近素描良久，徒然想抓住诸峰在絮状云层之上探出几秒钟的形态，最后决定不照常路返回采尔马特，而是横越戈尔纳冰川（Gorner Glacier）去里费尔旅馆。先是一阵疾攀，越过泰奥杜尔冰川边缘那些磨光的岩石与雪原，蹚过几条从冰川流下的溪水（当时因连日大雨而暴涨），接着第一道难关到了：一堵约三百英尺高的绝壁。我心想，只要能下得这崖，横过冰川应该容易；虽然在我这缺乏经验的眼里，上方和下方的冰似乎都单人无法通行。崖壁总体近乎垂直，但破碎得厉害，从一块岩体字形蹭到另一块下来并不太难。最后是一长条近乎光滑的石板，以约四十度的角度嵌在两壁直立的岩石之间。往下望去，除了冰什么也看不见。
 
 ===Original===
 
@@ -170,7 +170,7 @@ I descended the valley, diverging from the path at Randa to mount the slopes of 
 ===Chinese===
 
 冰川顺利过完，但里费尔2——当时还是座很小的房子——塞满了游客，容不下我。我不识下山的路，有人热心建议去山下牧人小屋找个人带路，否则林中必定迷路。到了小屋却找不到男人，采尔马特的灯火在树间闪烁，仿佛在说：「不必向导，径直下来吧，我给你引路。」于是我便穿林而下，直奔灯火而去。小径顷刻丢失，再也找不回来。我被松根绊倒，跌进杜鹃花丛，翻下岩石。夜漆黑一片，过了一阵，采尔马特的灯火也模糊了，或干脆熄灭。靠着一连串的滑跌与种种不太体面的腾挪，穿林的下行终于完成；但要到采尔马特，还得越过几条面目可怖的山涧。我摸索了几个钟头，几乎绝望；最后用穷举法总算发现了一座桥，约莫半夜，满身泥污与划伤，重新走进早晨离开的那家客栈。
-陷入窘境的不只游客。一两天后，在返回赫尔尼附近老地点的路上，我遇见一位胖胖的本堂神父（curé），他试图横越特奥杜尔山口，力气或底气不济，正被人背下山来：一捆瘫软的行囊、一幅滑稽的图景，驮在一个瘦长向导背上，农夫们抄手立在旁边，对教会的敬畏几乎压不住眼中的滑稽感。
+陷入窘境的不只游客。一两天后，在返回赫尔尼附近老地点的路上，我遇见一位胖胖的本堂神父（curé），他试图横越泰奥杜尔山口，力气或底气不济，正被人背下山来：一捆瘫软的行囊、一幅滑稽的图景，驮在一个瘦长向导背上，农夫们抄手立在旁边，对教会的敬畏几乎压不住眼中的滑稽感。
 我沿谷下行，在兰达离开正路，去登多姆峰3的山坡，为的是与魏斯峰（Weisshorn）当面相见。后者是瑞士最尊贵的山，从这个方向望去尤其壮丽。它的北侧有一片大雪原，哺育着在兰达即可望见一段的冰川，那冰川不止一次毁掉该村。从多姆峰方向——也就是正对面——看去，这条比斯冰川近乎垂直而下。其实并非如此，虽然它确实很陡。
 
 ===Original===
@@ -206,9 +206,9 @@ The next morning I passed the little lakes, which are the sources of the Po, on 
 
 ===Chinese===
 
-能弄到的只有砂糖纸，铅笔里含的硅似乎比石墨还多。不过素描*总算*画成了，山口5又一次被越过，这一回是独自一人。次日傍晚，比奥纳的老妇人又把那背信弃义的向导带来了。过了好几个钟头背包才讨回，我随即把肚里积攒的咒骂与责备一古脑泼了过去。
-次夜宿于库马约尔，再过一日越费雷山口到奥尔西埃，又一日越黑峰山口入夏蒙尼。6皇帝拿破仑同日抵达，冰海冰川（Mer de Glace）对游客关闭；但我沿着针峰平原一路攀绕，总算骗过了卫兵，赶在御驾一行离开时到达蒙唐韦；当天下午没能进到「花园」，倒差点在冰川的冰碛上撬塌大石砸断一条腿。
-出夏蒙尼我到日内瓦，再取道蒙塞尼山前往都灵及瓦勒度诸谷。抵达帕埃萨纳时，漫长疲惫的一天已到尽头。客栈已满，我又困乏，正要上床，几个村里的闲人进来唱起了歌。他们唱加里波第！领唱的男高音衣衫褴褛，浑身上下不值一先令，唱得表情与感情俱佳。其余人各守其位，节拍无可挑剔。我坐着听了几小时，如痴如醉；就寝之后许久，他们的歌声仍隐约可闻，间或衬着客栈里那姑娘的尖亮童声。
+能弄到的只有砂糖纸，铅笔里含的硅似乎比石墨还多。不过素描*总算*画成了，山口5又一次被越过，这一回是独自一人。次日傍晚，比奥纳的老妇人又把那背信弃义的向导带来了。过了好几个钟头背包才讨回，我随即把肚里积攒的咒骂与责备一股脑泼了过去。
+次夜宿于库尔马约，再过一日越费雷山口到奥尔西埃，又一日越黑峰山口入沙莫尼。6皇帝拿破仑同日抵达，冰海冰川（Mer de Glace）对游客关闭；但我沿着针峰平原一路攀绕，总算骗过了卫兵，赶在御驾一行离开时到达蒙唐韦；当天下午没能进到「花园」，倒差点在冰川的冰碛上撬塌大石砸断一条腿。
+出沙莫尼我到日内瓦，再取道蒙塞尼山前往都灵及瓦勒度诸谷。抵达帕埃萨纳时，漫长疲惫的一天已到尽头。客栈已满，我又困乏，正要上床，几个村里的闲人进来唱起了歌。他们唱加里波第！领唱的男高音衣衫褴褛，浑身上下不值一先令，唱得表情与感情俱佳。其余人各守其位，节拍无可挑剔。我坐着听了几小时，如痴如醉；就寝之后许久，他们的歌声仍隐约可闻，间或衬着客栈里那姑娘的尖亮童声。
 次晨我经过那些作为波河源头的小湖，取道入法。风雨大作，我误解了几个本地人的土话——其实人家指的正是正路——错过了小径，发现自己到了维索山（Monte Viso）的崖下。山脊与东侧群山相连处偶尔可见一道豁口，引我攀了上去；与一段陡得出奇的雪坡搏斗一场之后，我登上了峰顶。
 
 ===Original===
@@ -221,7 +221,7 @@ This was the end of the Alpine portion of my tour of 1860, on which I was introd
 ===Chinese===
 
 北面没有一丝云雾，那个方向刮来的狂风把人吹得连连踉跄；而在意大利一侧，山谷被浓云填满到一定高度；云在那里——感到风的影响之处——被削得平如桌面，道道山脊探出云海。
-我飞奔下到阿布里耶，穿过吉尔峡谷到蒙多芬。次日到了拉贝塞——路易斯河谷与迪朗斯河谷的交汇处，佩尔武峰（Mont Pelvoux）赫然在望；我信步走进一家小酒馆（cabaret），里面有位法国人正用早餐，几天前他刚与三位英国人及夏蒙尼向导米歇尔·克罗（Michel Croz）7试登那座山峰，未获成功；他就是让·雷诺（Jean Reynaud），一个不折不扣的好汉子。
+我飞奔下到阿布里耶，穿过吉尔峡谷到蒙多芬。次日到了拉贝塞——路易斯河谷与迪朗斯河谷的交汇处，佩尔武峰（Mont Pelvoux）赫然在望；我信步走进一家小酒馆（cabaret），里面有位法国人正用早餐，几天前他刚与三位英国人及沙莫尼向导米歇尔·克罗（Michel Croz）7试登那座山峰，未获成功；他就是让·雷诺（Jean Reynaud），一个不折不扣的好汉子。
 当晚我宿于布里扬松，本打算次日乘驿车去格勒诺布尔；但座位几天前就被订光，于是次日下午两点我出发徒步七十英里。天气又坏了；在拉乌塔尔山口顶上，我被迫躲进那座破败的小客舍。里面挤满了筑路工人，还有他们身上蒸腾的浊气。天气的严酷还胜过屋内的不可栖身：外头虽然难受，却雄浑；里头既难受，又寒酸。8冒雨续行，一路如注，夜色浓得只能摸索着下到拉格拉夫村，客栈里的人强留我住下。他们这样倒是我的运气：当夜多处有巨石自崖上砸落路面，力道之猛，在碎石路面上砸出一个个大坑。次晨五点半我重又上路，顶着连绵阴雨经布尔杜瓦桑到格勒诺布尔，晚七点刚过抵达。
 这便是我 1860 年之旅阿尔卑斯一段的终点：在这次旅程中我结识了群峰，也染上了山地攀行的痴癖，其如何发展，见以下各章。
 
@@ -272,7 +272,7 @@ At five on a lovely morning I shouldered my knapsack and started for Briançon.
 
 他们带了许多背夫背负柴薪，并在峰顶垒起一座大石堆，使他们登上的那座峰得名「金字塔峰」。
 1848 年，皮瑟先生从同一方向登山，但他的卢伊斯谷向导半途而止，任由这位勇敢的天文学家独自前行。14
-1860 年 8 月中旬，邦尼、霍克肖和马修斯三位先生偕同夏慕尼的米歇尔·克罗（Michel Croz），同样从同一方向试图登佩尔武峰。这几位先生在山上度过了数天数夜，遭遇恶劣天气，只登到 10,430 英尺的高度。
+1860 年 8 月中旬，邦尼、霍克肖和马修斯三位先生偕同沙莫尼的米歇尔·克罗（Michel Croz），同样从同一方向试图登佩尔武峰。这几位先生在山上度过了数天数夜，遭遇恶劣天气，只登到 10,430 英尺的高度。
 前章提过的让·雷诺（Jean Reynaud）先生当时随马修斯先生一行同行，他认为那次试登为时太晚。他说，通常*只有* 7 月的最后几天和 8 月的最初几天，15 天气才够好，可以攀登高山，并建议我们翌年届时去登这座山。这提议颇有诱惑力，雷诺诚恳而谦逊的态度更令人难以推却，尽管在马修斯先生一行失利之处，我们成功的机会看来甚微。
 1861 年 7 月初，我从阿弗尔给雷诺寄去毯子（被当作「违禁织物」课税）、绳索及其他远足所需之物，随即启程环游法国；可是四个星期后，在尼姆，我被暑热击垮——背阴处气温高达华氏 94 度——于是立刻乘夜车赶往格勒诺布尔。
 我在这座风光如画却污秽不堪的城里迷了路，16 离公共马车发车只剩半小时，既要赶晚饭又要占座位，这时听说有个英国人要见我，心里颇为不快。来者原来是朋友麦克唐纳，他向我透露，打算十天内去试登一座叫佩尔武峰的山；但听了我的计划后，他同意 8 月 3 日到拉贝塞露面。片刻之后，我已高坐在驿车的顶层座位上，前往布尔杜瓦桑，那辆破车走了将近八个小时才勉强调完不足三十英里的路。
@@ -497,7 +497,7 @@ It has been observed that it is improbable the French surveyors would have remai
 我们及时下到镇上，在那里逍遥了好几天；同土著们玩了许多局滚球，局局皆输。终于到了分手的时候，我向南朝维索山走去，麦克唐纳则去了布里扬松。
 我虽无意讳言攀登佩尔武峰颇为单调，但从其峰顶所见的景色却尽可放心推荐。看一眼地图便知，除维索山这一仅有的例外，它是眺望西阿尔卑斯位置最佳的相当高度的山峰。
 我们发现今称埃克兰峰的那座山是独立于佩尔武峰的另一座山——并非其最高点——这令我们满意，尽管也多少有些失望的意味。
-回到拉贝塞后，我们错把它认作从该地在佩尔武峰左侧所见的那座峰。两山颇为相似，这个错误或许情有可原。后者比韦特洪峰或维索峰高出许多，却没有名字；我们称之为「无名峰」（Pic Sans Nom）。
+回到拉贝塞后，我们错把它认作从该地在佩尔武峰左侧所见的那座峰。两山颇为相似，这个错误或许情有可原。后者比韦特洪峰或维索山高出许多，却没有名字；我们称之为「无名峰」（Pic Sans Nom）。
 有人指出，法国测绘人员既在金字塔峰上一连逗留数日，多半不会不去造访佩尔武峰更高而真正的峰顶。倘若他们去过，却未留下任何凭吊之物，那就奇怪了。
 
 ===Original===
@@ -538,7 +538,7 @@ The night of the 14th of August found me at St. Veran, a village made famous by
 ===Chinese===
 
 夜色晴好，我在旁边一个坑里安顿下来，一颗明亮的流星驶过足足六十度的无云夜空，身后曳出一道光痕，历数秒方消。它是一场壮丽奇观的前导。星辰成百地坠落；不因水汽而黯淡，它们闪烁得比我们这潮湿气候里的天狼星还要明亮。
-第二天早晨，我沿山谷上行察看维索山，随后返回阿布里耶斯，雇了一个邻村的人——是那位前港务长差人送来的；此人烟瘾极重，渴意与之成正比，烟斗从不离口，除非要腾出嘴来喝酒。我们一同返回谷中，睡在一个牧羊人的棚屋里，他的年俸几乎同朗费罗《海皮里昂》里说的那个牧人一样微薄；第二天早晨，由他作伴，我们登上了我 1860 年翻过的那个山口的顶上。我们想更接近大山的努力受挫。一道两壁陡峭的深凹口29 把我们与它隔开。去年山口皮埃蒙特一侧尚存的雪坡如今也不见了，我们无法下到下面的岩石上。不过两周之后，马修斯先生与杰科姆先生偕夏慕尼的克罗两兄弟，首次登上了此山。他们的试登是从*南面*进行的；这次攀登，从前被视为绝无可能之事，如今已成为本区最寻常、最受欢迎的远足之一。
+第二天早晨，我沿山谷上行察看维索山，随后返回阿布里耶斯，雇了一个邻村的人——是那位前港务长差人送来的；此人烟瘾极重，渴意与之成正比，烟斗从不离口，除非要腾出嘴来喝酒。我们一同返回谷中，睡在一个牧羊人的棚屋里，他的年俸几乎同朗费罗《海皮里昂》里说的那个牧人一样微薄；第二天早晨，由他作伴，我们登上了我 1860 年翻过的那个山口的顶上。我们想更接近大山的努力受挫。一道两壁陡峭的深凹口29 把我们与它隔开。去年山口皮埃蒙特一侧尚存的雪坡如今也不见了，我们无法下到下面的岩石上。不过两周之后，马修斯先生与杰科姆先生偕沙莫尼的克罗两兄弟，首次登上了此山。他们的试登是从*南面*进行的；这次攀登，从前被视为绝无可能之事，如今已成为本区最寻常、最受欢迎的远足之一。
 我们垂头丧气地返回阿布里耶斯。那牧羊人的靴子早已破烂，在陡峭的雪坡上一滑，表演了一套惊人而骇人的旋转动作，以比正常下撤更快的速度把他送到了谷底。他伤得不重，几根针、一点线便让他喜笑颜开——正好缝补磨破的衣裳。另一个伙计却觉得，拿白兰地给他擦伤口纯属暴殄天物——本可以用更寻常、更愉快的方式处置掉的。
 8 月 14 日夜，我到了圣韦朗——因内夫而闻名的一个村子，此外别无可述，只据说是欧洲最高的村庄。30 新教徒*如今*只占一个可怜的少数；据说 1861 年时是 120 名新教徒对 780 名天主教徒。
 
@@ -568,17 +568,14 @@ It was late before the lights of the great fortress came into sight; but unchall
 
 ## III The Mont Cenis﻿—The Fell Railway﻿—The Great Tunnel Through the Alps / 第三章 蒙塞尼山口——费尔铁路——穿越阿尔卑斯的大隧道
 ===Original===
-
 Guidebooks say that the pass of the Mont Cenis is dull. It is long, certainly, yet it has a fair proportion of picturesque points, and it is not easy to see how it can be dull to those who have eyes. In the days when it was a rude mountain-track, crossed by trains of mules, and when it was better known to smugglers than to tourists, it may have been somewhat dull; but when Napoleon’s road changed the rough path into one of the finest highways in Europe, mounting in grand curves and by uniform grades, and rendered the trot possible throughout the entire distance, the Mont Cenis became one of the most interesting passes in the Alps. The diligence service which was established was excellent, and there was little or nothing to be gained by travelling in a more expensive manner. The horses were changed as rapidly as on the best lines in the best period of coaching in England, and the diligences themselves were as comfortable as a “milord” could desire. The most exciting portion of the route was undoubtedly that between Lanslebourg and Susa. When the zigzags began, teams of mules were hooked on, and the driver and his helpers marched by their side with long whips, which they handled skilfully. Passengers dismounted, and stretched their legs by cutting the curves. The pace was slow but steady, and scarcely a halt was made during the rise of 2,000 feet. Crack! crack! went the whips as the corners of the zigzags were turned. Great commotion among the mules! They scrambled and went round with a rush, tossing their heads and making music with their bells. The summit was gained, the mules were detached and trotted back merrily, while we, with fresh horses, were dragged at the gallop over the plain to the other side. The little postilion seated on the leader smacked his whip lustily as he swept round the corners cut through the rock, and threw his head back, as the echoes returned, expectant of smiles and of future centimes.
 The air was keen and often chilly, but the summit was soon passed, and one quickly descended to warmth again. Once more there was a change. The horses, reduced in number to three, or perhaps two, were the sturdiest and most sure of foot, and they raced down with the precision of old stagers. Woe to the diligence if they stumbled! So thought the conductor, who screwed down the brakes as the corners were approached.
 
 ===Chinese===
-
 旅行指南说蒙塞尼山口乏味。它确实漫长，却不乏相当数量的如画之景；对长着眼睛的人来说它怎会乏味，实在难以理解。在它还是一条骡队往来的粗野山道、走私客比游客更熟悉它的年代，它或许有些乏味；但当拿破仑的路把这条坎坷小径变成欧洲最漂亮的大道之一——以雄伟的曲线、匀齐的坡度攀升，全程皆可小跑——蒙塞尼便成了阿尔卑斯最有趣的山口之一。所设的公共马车服务极佳，花更多的钱旅行几乎或全然得不到什么好处。换马之快，不亚于英国马车运输鼎盛时期最好的线路；马车本身也舒适得如「米尔老爷」所愿。全线最激动人心的一段，无疑在朗斯勒堡与苏萨之间。之字坡一开始，便加挂上骡队，车夫和助手们提着长鞭走在骡子旁边，鞭子使得娴熟。乘客下车，抄近路切过弯道以活动腿脚。速度虽慢却稳，攀升 2,000 英尺几乎不作停顿。啪！啪！转过之字弯的拐角时鞭声炸响。骡群大乱！它们连挤带冲地转过去，甩着脑袋，铃铛奏起乐来。到了顶，卸下骡子，它们欢快地小跑着回去；我们则换上新鲜马匹，被拖着飞驰过山那边的平原。坐在头马上的小马车夫掠过凿进岩石的弯角时，卖力地打响鞭，扬起头等着回声，指望着微笑和日后的赏钱。
 空气凛冽，常常寒凉，但山顶很快过去，人迅速重新下到温暖地带。又是一番变化。马减到三匹，或者两匹，都是最壮实、脚力最稳的，以老把式的精准向下疾驰。马若失蹄，马车遭殃！车务也这么想，一近弯道便把制动拧死。
 
 ===Original===
-
 The horses, held well in hand, leant inwards as the top-heavy vehicle, so suddenly checked, heeled almost over; but in another moment the brake was released, and again they swept down, urged onwards by whip, “hoi,” and “ha” of the driver.
 All this was changed. The Victor Emmanuel railway superseded a considerable portion of Napoleon’s road, and the Fell railway did the rest; and when the great tunnel of the Alps was opened for traffic, that brought about another change.
 The Fell railway, which was open about four years, was a line that well deserved attention. Forty years earlier, Mr. Charles Vignolles, the eminent engineer, and Mr. Ericsson, patented the idea which became an accomplished fact on the Mont Cenis. Nothing was done with it until Mr. Fell, the projector of the railway which bore his name, took it up; and to him much credit was due for bringing an admirable principle into operation.
@@ -586,7 +583,6 @@ The Fell railway followed the great Cenis road very closely, and diverged from i
 The railway itself was a marvel. For fifteen miles and three-quarters it had steeper gradients than one in fifteen. In some places it rose one foot in twelve and a half! An incline at this angle, starting from the base of the Nelson Column in Trafalgar Square, would reach the top of St. Paul’s Cathedral if it were placed at Temple Bar! A straight piece of railway constructed on such a gradient seems to go up a steep hill. One in eighty, or even one in a hundred, produces a very sensible diminution in the pace of a light train drawn by an ordinary locomotive; how, then, could a train be taken up an incline *six* times as steep?
 
 ===Chinese===
-
 马被紧紧勒住，身子向内倾，头重脚轻的车猛然一刹，几乎侧翻；但转瞬间制动松开，它们又在车夫的鞭子与「嗬」「哈」的吆喝声中向下疾冲。
 这一切如今都变了。维托里奥·埃马努埃莱铁路取代了拿破仑大道的一大部分，其余由费尔铁路接管；待到穿越阿尔卑斯的大隧道通车，又带来了再一次变革。
 费尔铁路运营了约四年，是一条颇值得留意的线路。四十年前，著名工程师查尔斯·维尼奥勒先生与埃里克森先生就为这一构想申请了专利，后来它在蒙塞尼变为现实。此后无人问津，直到以其姓氏为铁路命名的费尔先生把它接手；他把一条绝妙的原理付诸实施，功劳很大。
@@ -594,7 +590,6 @@ The railway itself was a marvel. For fifteen miles and three-quarters it had ste
 这条铁路本身就是个奇迹。有十五英里又四分之三长的路段，坡度比十五分之一还陡。有些地方每十二英尺半便爬升一英尺！这样角度的一道斜坡，若从特拉法加广场纳尔逊圆柱的柱脚起坡，放到坦普尔酒吧处，便可够到圣保罗大教堂的顶！在这种坡度上修一段直铁路，看上去就像在爬一座陡山。八十分之一甚至一百分之一的坡度，已能让普通机车牵引的轻快列车明显减速，那么列车怎么被拉上陡*六*倍的坡呢？
 
 ===Original===
-
 It was accomplished by means of a third rail placed midway between the two ordinary ones, and elevated above them.35 The engines were provided with two pairs of horizontal driving-wheels as well as with the ordinary coupled vertical ones, and the power of the machine was thus much increased. The horizontal wheels gripped the centre rail with great tenacity by being brought together, and were almost incapable of slipping, like the ordinary wheels when on even a moderate gradient.
 The third rail was the ordinary double-headed rail, and was laid horizontally. It was bolted down to wrought-iron chairs, three feet apart, which were fixed by common coach-screws to a longitudinal sleeper, laid across the usual transverse ones. The sleepers were attached to each other by fang-bolts. The dimensions of the different parts will be seen by reference to the annexed cross section:﻿—
 For some distance from St. Michel the gradients were not unusual, and a good pace was maintained. The first severe piece was about two miles up, where there was an incline of one in eighteen36 for more than half-a-mile. The line rose at one step one hundred and sixty-four feet. Thence to Modane the gradients were again moderate (for a railway) and the distance﻿—about ten miles and a half from St. Michel﻿—is accomplished without difficulty in an hour. Modane station was 1,128 feet above St. Michel, so that on this *easy* portion of the line there was an average rise of 110 feet per mile, which is equal to a gradient of one in forty-eight; an inclination sufficiently steep to bring an ordinary locomotive very nearly to a halt.
@@ -602,7 +597,6 @@ Just after passing Modane station there was one of the steepest inclines on the 
 Lanslebourg station, 25½ miles from, and 2,220 feet above, St.
 
 ===Chinese===
-
 办法是在两条常轨之间正中加铺第三条钢轨，并使其高出两轨。35机车除普通联动的立式动轮外，还装有两对水平驱动轮，机器的功率由此大增。水平轮彼此合拢，以极大的咬力钳住中央轨，几乎不可能打滑——普通车轮遇到哪怕中等坡度就会打滑。
 第三轨是普通的双头轨，水平放置，用螺栓固定在锻铁轨座上，轨座间距三英尺，以普通木螺钉固定在一根纵向轨枕上，纵枕架在寻常的横枕之上。枕木之间用爪状螺栓相连。各部件尺寸见附图横断面：——
 离圣米歇尔不远的一段坡度平常，车速保持得不错。第一段陡坡在约两英里处，那里有一段超过半英里长的十八分之一坡道36，线路一步便升了 164 英尺。此后到莫达讷坡度又缓下来（就铁路而言），这段路——距圣米歇尔约十英里半——一小时内从容走完。莫达讷站高出圣米歇尔 1,128 英尺，因此在这段*平缓*线路上平均每英里上升 110 英尺，合四十八分之一的坡度；这已足以让普通机车几乎停步。
@@ -610,19 +604,16 @@ Lanslebourg station, 25½ miles from, and 2,220 feet above, St.
 朗斯勒堡站距圣
 
 ===Original===
-
 Michel, was arrived at in two hours and a quarter from the latter place, and the railway then rose continuously to the summit of the Mont Cenis pass, accomplishing an ascent of 2,240 feet in six miles and a third of distance. It was curious and interesting to watch the ascent of the trains from Lanslebourg. The puffs of steam were seen rising above the trees, sometimes going in one direction, and sometimes in directly the contrary, occasionally concealed by covered ways﻿—for over two miles out of the six the line was enclosed by planked sides and a corrugated iron roof to keep out the snow﻿—and then coming out again into daylight. The zigzags of the old Cenis road are well known as one of the most remarkable pieces of road-engineering in the Alps. The railway followed them, and ran parallel to the road on the outside throughout the whole distance, with the exception of the turns at the corners, where it was carried a little farther out, to render the curves less sharp. Nevertheless they were sufficiently sharp (135 feet radius), and would have been impracticable without the centre rail.
 The run across the top of the pass, from the Summit station to the Grande Croix station﻿—a distance of about five miles﻿—was soon accomplished, and then the tremendous descent to Susa was commenced. This, as seen from the engine, was little less than terrific. A large part of this section was covered in,37 and the curves succeeded one another in a manner unknown on any other line. From the outside the line looked more like a monstrous serpent than a railway. Inside one could see but a few yards ahead, the curves were so sharp. On emerging into the open air, one looked down some three or four thousand feet of precipice and steep mountainside. The next moment the engine turned suddenly to the left, and driver and stoker had to grip firmly to avoid being left behind. The next, it turned as suddenly to the right; the next there was an accession or diminution of speed, from a change in the gradient. An ordinary engine, moving at fifty miles an hour, with a train behind it, is not usually very steady, but its motion is a trifle compared with that of a Fell engine when running downhill.
 The trains, however, ran smoothly, and this was partly due to the fact that each carriage was provided with a centre rail brake.
 
 ===Chinese===
-
 米歇尔 25.5 英里、高出 2,220 英尺，从圣米歇尔出发两小时一刻钟即达；此后铁路连续爬升到蒙塞尼山口顶部，在六英里又三分之一的距离内完成 2,240 英尺的攀升。在朗斯勒堡看列车攀升，好奇又有趣。团团蒸汽在树顶上升起，忽而朝这个方向，忽而朝正相反的方向，偶尔被廊道遮没——六英里中足有两英里多，线路两侧钉着木板、顶上盖着波纹铁皮以防积雪——随即又钻回日光里。老塞尼大道的之字弯素称阿尔卑斯道路工程最出色的手笔之一。铁路循之而行，全程与大道外侧平行，只在转弯处向外多让出一些，以缓和弯度。饶是如此，弯仍然够急（半径 135 英尺），没有中央轨根本无法通行。
 从山顶站到大战十字站横越山口顶部——约五英里——很快走完，接着便开始向苏萨的惊人下坡。从机车上看，这段路几乎称得上骇人。这一区段大半有顶盖，37弯道一个接一个，其密绝非任何其他线路所有。从外面看，这条线路与其说像铁路，不如说像一条巨蟒。里面朝前只能望见几码，弯实在急。一钻出露天，脚下便是三四千英尺的绝壁与陡峭的山坡。转瞬间机车猛然向左，司机和司炉得赶紧抓牢，免得被甩下。接着又猛然向右；再一瞬，坡度一变，车速或增或减。一台普通机车挂着列车以每小时五十英里行驶，通常也算不上平稳，但与费尔机车下坡时的动静相比，不过是小巫见大巫。
 不过列车跑得很稳，一部分原因在于每节车厢都装有中央轨制动。
 
 ===Original===
-
 The flat face A, and the corresponding one on the opposite side, were brought together against the two sides of the centre rail by the shaft B being turned, and they hold it as in a vice. This greatly diminished up-and-down motion, and rendered oscillation almost impossible. The steadiness of the train was still further maintained by pairs of flanged guide-wheels under each of the carriages, which, on straight pieces of line, barely touched the centre rail, but pressed upon it directly there was the least deviation towards either side.
 The steam was shut off, and the brakes were applied, a very few minutes after beginning the descent to Susa. The train might then have run down for the entire distance by their own weight. In practice, it was difficult to apply the proper amount of retardation; the brakes had frequently to be whistled off, and sometimes it was necessary to steam down against them. Ordinarily, they went down with the steam shut off, and with the centre rail brakes screwed up moderately; and when a train composed of two or three carriages and a luggage-van was running down at the maximum speed allowed (fifteen miles an hour), the brakes could pull it up dead within seventy yards. The engines were also provided with centre rail brakes, on a pattern somewhat different from those on the carriages, and the flat sides which press against the rails were renewed *every journey*. A single run from Lanslebourg to Susa made grooves into them about three-eighths of an inch in depth.
 The Fell railway was an experimental line, and as such it was a success. It reduced the time that was formerly occupied in passing from St. Michel to Susa by nearly one-half; it lessened expense and gave increased comfort to travellers. The gauge (3 feet 7⅜ inches) was a mistake, inasmuch as it lost time and caused trouble by the transference of the passengers, limited the power of the engines, and rendered the rolling stock unfit for general use, when the line was pulled up﻿—which, according to the terms of the concession that was granted to the promoters, was done when the great tunnel of the Alps was opened for traffic.
@@ -630,7 +621,6 @@ The Fell railway was an experimental line, and as such it was a success. It redu
 When M.
 
 ===Chinese===
-
 平面 A 与对面相应的平面，通过转动轴 B 而合拢，从两侧夹住中央轨，如老虎钳一般将其攥紧。这大大减少了上下颠簸，使摆动几乎不可能。列车之稳还进一步有赖于每节车厢下的成对带缘导向轮：在线路平直段它们几乎不碰中央轨，而车身稍向任何一侧偏移，便立即压了上去。
 下行苏萨的坡一开始，几分钟内蒸汽便被关闭，制动随即施上。此后列车便可全凭自重滑完全程。实践中难点在于施加恰好的迟滞力：常得鸣笛松闸，有时还须顶着制动放汽下行。通常的做法是关汽下行，中央轨制动适度拧紧；由两三节车厢加一辆行李车编成的列车以允许的最大速度（每小时十五英里）下冲时，制动能在 70 码之内把它煞得死停。机车也装有中央轨制动，型式与车厢上的略有不同，压轨的平面*每跑一趟*都换新。从朗斯勒堡到苏萨单程，便会在上面磨出约八分之三英寸深的槽。
 费尔铁路是一条试验线，而作为试验线它是成功的。它把原先从圣米歇尔到苏萨的耗时缩短近半，节省了费用，也让旅客更舒适。轨距（3 英尺 7⅜ 英寸）是个失策：转乘旅客既费时又添乱，限制了机车功率，还使全部车辆在线路拆除后不能移作他用——按照授予发起人的特许条款，穿越阿尔卑斯的大隧道一通车，这条线便拆了。
@@ -639,7 +629,6 @@ When M.
 当
 
 ===Original===
-
 Medail of Bardonnêche﻿—more than half a century ago﻿—pointed out that a shorter tunnel could be constructed beneath the Alps between his village and Modane than at any other place in the Sardinian States having a similar elevation above the level of the sea, neither he, nor any other person, had the least idea how the project could be executed.
 The first step was taken by the geologists Signor Sismonda and M. Elie de Beaumont. They predicted that calcareous schists and quartzite rocks would form a large proportion of the strata through which the tunnel would pass. It takes a miner one hour and a half to two hours to make an ordinary hole for blasting (28 inches deep) in calcareous schist, and not less than eight hours to make one 20 inches deep in quartzite.38 When would the tunnel have been finished if the ordinary processes had been alone employed?
 The ordinary processes were clearly unavailable. The tunnel would be of prodigious length, and would have to be constructed without shafts. At no place where a shaft would have been of any use would it have been possible to make one less than 1,000 feet deep! If one had been made about midway between the two ends, it would have been no less than 5,315 feet deep. “I estimate,” says M. Conte,39 “that the sinking of a shaft a mile in depth would occupy not less than forty years. I do not know that a depth of 1,000 feet has been hitherto passed.”40
@@ -647,7 +636,6 @@ The ordinary processes were clearly unavailable. The tunnel would be of prodigio
 “M. Colladon of Geneva suggested moving the tools of the machine of M. Maus by means of compressed air, but he neither pointed out the means of compressing the air, nor how it was to be applied as a motive power.”
 
 ===Chinese===
-
 巴尔多内切的梅代伊先生——在半个多世纪以前——指出，在撒丁王国境内海拔相当的各处中，从他村子到莫达讷之间穿越阿尔卑斯修一条隧道，比任何别处都短；但无论他本人还是任何别人，都全然不知这项工程该如何实现。
 第一步由地质学家西莫内达先生与埃利·德·博蒙先生迈出。他们预言，钙质片岩与石英岩将占隧道所穿地层的一大部分。在钙质片岩上打一个普通的爆破孔（28 英寸深），矿工需要一个半到两个小时；在石英岩上打一个 20 英寸深的孔，少不了八个小时。38倘若只用常规手段，隧道要到何年何月才能完工？
 常规手段显然行不通。隧道将长得惊人，而且必须不设竖井地修建。凡竖井能派上用场的地方，不可能打出一口浅于 1,000 英尺的井！若在两端正中打一口，深度不下 5,315 英尺。「我估计」，孔特先生说，39「打一口一英里深的竖井，所需时间不会少于四十年。据我所知，迄今还没有突破 1,000 英尺深度的先例。」40
@@ -655,7 +643,6 @@ The ordinary processes were clearly unavailable. The tunnel would be of prodigio
 「日内瓦的科拉东先生建议用压缩空气驱动莫斯先生的机器刀具，但他既没指出压缩空气的手段，也没说明如何把空气用作动力。」
 
 ===Original===
-
 “The government had constructed the railway from Turin to Genoa, and engineers were studying how to tug the trains up the incline at Busalla, which has a gradient of 1 in 29. MM. Grandis, Grattoni, and Sommeiller proposed to compress air by means of the *compresseur à choc* which is now used on the works of the Cenis tunnel, and to employ it for the traction of the trains.”
 “Mr. Bartlett, an English engineer on the Victor Emmanuel railway,41 had invented a machine for making holes for blasting, which was put in motion by steam. The machine was imperfect, and while experiments were being made with it (by means of compressed air), M. Sommeiller invented the boring-machine which is now used in the tunnel.”
 “The problem then appeared to be solved. The inventors joined themselves to M. Ranco﻿—who had taken part in their experiments on the Genoa railway﻿—and prepared a scheme, after having found out that they could compress air to a high pressure, that this air could be led from closed reservoirs and transmitted to great distances without a sensible diminution of its pressure, and that it could be employed to move the boring-machine which was intended to make the holes for blasting. A commission was appointed to examine the project, and its members satisfied themselves that the scheme was feasible. The Act of August 15, 1857, authorised the government to construct the section of the Victor Emmanuel railway between Susa and Modane, and MM. Grandis, Grattoni, and Sommeiller, were appointed to direct the works.”
@@ -663,7 +650,6 @@ The ordinary processes were clearly unavailable. The tunnel would be of prodigio
 “It is needless to insist on the importance of the tracing of the course of the tunnel. It was necessary﻿—1. To establish upon the mountain a sufficient number of marks in order to determine the vertical plane passing through the axis of the gallery; 2. To measure exactly the distance between the two mouths; 3. To determine the difference of level between the two mouths, in order to arrange the gradients of the tunnel. These delicate operations were entrusted to MM. Borelli and Copello. M.
 
 ===Chinese===
-
 「政府当时已建成都灵至热那亚的铁路，工程师们正在研究如何把列车拖上布萨拉那段二十九分之一的坡道。格朗迪斯、格拉托尼与索默耶勒三位先生提议用*冲击式压缩机*（compresseur à choc）压缩空气——就是如今塞尼隧道工程上所用的那种——用于列车牵引。」
 「维托里奥·埃马努埃莱铁路上的一位英国工程师巴特利特先生41曾发明一台蒸汽驱动的爆破钻孔机。机器尚不完善，在对它试验期间（借助压缩空气），索默耶勒先生发明了如今隧道中所用的凿岩机。」
 「问题至此似乎解决了。发明家们拉上兰科先生——他参加过他们在热那亚铁路上的试验——拟定了一个方案，此前他们已查明：空气可以压到很高的压强；这种空气能从密闭储气罐中引出，输送到很远的地方而压强无明显衰减；它可以驱动预定用来打爆破孔的凿岩机。一个委员会受命审查该项目，委员会成员确信方案可行。1857 年 8 月 15 日的法案授权政府修建维托里奥·埃马努埃莱铁路苏萨至莫达讷段，格朗迪斯、格拉托尼与索默耶勒三位先生受命主持工程。」
@@ -671,7 +657,6 @@ The ordinary processes were clearly unavailable. The tunnel would be of prodigio
 「隧道走向的定线何等重要，无须多加强调。必须：一、在山上设立足够数量的标点，以确定穿过导坑轴线的竖直面；二、精确量测两洞口间的距离；三、测定两洞口的高差，以安排隧道坡度。这些精细的操作交给了博雷利与科佩洛两位先生。格
 
 ===Original===
-
 Grandis undertook the control of the work.﻿ ﻿… In 1858 the triangulations and levellings were undertaken, and they were terminated at the end of the year.”
 On account of the peculiar situation of the ends of the tunnel, two small, connecting, curved tunnels had to be made. At first, “the construction of these terminal curves was naturally neglected for the establishment of the two false mouths in the direction of the general line.”
 If a single gradient had ruled throughout, rising from the French to the Italian side, it would have been reduced to 217 in 20,000; but although this would have been of the greatest advantage in working the line, it would have added one more difficulty to the construction of the tunnel. There were enough difficulties without adding another.”
@@ -681,73 +666,61 @@ The situations of the two mouths are essentially different from each other. That
 During four years the ordinary means of excavation were alone employed, and but 1,300 yards were driven.
 
 ===Chinese===
-
 迪斯先生负责这项工作的检核。……1858 年，三角测量与水准测量开始进行，年底全部完成。」
 由于隧道两端位置特殊，不得不修两条小型曲线连接隧道。起初，「为了先按总方向建两个假洞口，这些端部曲线的修筑自然被攞置了」。
-倘若采用单一坡度从法国一侧一路升向意大利一侧，坡度可压到二万分之一百一十七；这虽对运营极为有利，却给隧道施工再添一道难题。难处已然够多，不必再添。
+倘若采用单一坡度从法国一侧一路升向意大利一侧，坡度可压到二万分之二百一十七；这虽对运营极为有利，却给隧道施工再添一道难题。难处已然够多，不必再添。
 「此外，把隧道开成拱向显然使两端相遇的机会加倍，并在一定程度上排除了那两项最靠不住的操作——三角测量与水准测量——出错的可能。只要两条轴线方向一致，迟早必会相会；至于相会处偏北或偏南几码，无关紧要。」43
 1857 年隧道开工时，两端都没有供施工人员栖身的处所；很长时间里，工程师与工人皆须忍受种种匮乏。路要修，营房要建。住宅与店铺一间间添起来，如今光隧道工场的房屋，便在两端各自形成可观的村镇。44
 两个洞口的情形截然不同。巴尔多内切一端开在罗什莫勒谷的谷底；富尔诺一端则高出蒙塞尼大道 300 英尺。在后一端，废渣从洞口顺山坡直卸而下；渣堆（用挖工的话说）尽管确乎巨大，仍难叫人相信那就是从两英里半还多的隧道里挖出的全部石料。它作为废渣所能堆立的最大角度的标本倒很有趣：坡面角度几乎恰为 45°。
 有四年工夫只用了普通开挖手段，仅推进 1,300 码。
 
 ===Original===
-
 In this time the machines were being constructed which were destined to supersede a large part of the manual labour; at the beginning of 1861 they were sufficiently complete to be put to work, and in the summer of that year I went to Bardonnêche to see them in operation.45
 The clocks of Oulx had just struck twelve on the night of the 16th of August, as the diligence crawled into the village from Briançon, conveying a drunken driver, a still more intoxicated conducteur, and myself. The keeper of the inn at which we stopped declined to take me in, so I sought for repose in a neighbouring oatfield, and the next morning mightily astonished a native when I rose enveloped in my blanket bag. He looked aghast for a moment at the apparition which seemed to spring out of the ground, and then turning round in a nervous, twitching manner, dropped his spade and fairly bolted, followed by hearty shouts of laughter.
 Bardonnêche was about an hour distant. A strange banging noise could be heard a long way off, and a few minutes after my arrival, I stood in one of the shops by the side of the machine which was causing it, and by the side of M. Sommeiller, the inventor of the machine. They were experimenting with one of his *perforatrices*, and a new form of boring-rod, upon a huge block of rock which was already riddled by more than a hundred holes, varying from one inch to four and a half in diameter. The *perforatrice*﻿—a simple-looking cylinder fixed in a square frame, and connected with a few pipes and stopcocks﻿—was placed in a fresh position in front of the rock, and, at a sign from the engineer, was set in motion. A boring-rod darted out like a flash of lightning, chipped out several fragments at a blow, and withdrew as quickly as it had advanced. Bang, bang, it went again with the noise of a gong. In ten seconds the head of the borer had eaten itself a hole; in a minute it had all but disappeared; in twelve it had drilled a hole nearly a yard deep, as cleanly as a carpenter could in a piece of wood. The rod not only moved backwards and forwards, and advanced as the hole grew deeper, but turned gently round the whole time. A jet of water, projected with great force, cooled the chisel, and washed out the chips. More air was turned on, and the sound of the blows could no longer be distinguished one from another.
 
 ===Chinese===
-
 在此期间，注定要取代大部分人工的机器正在制造；1861 年初，机器已完备到可以投产，那年夏天我到巴尔多内切去看它们运转。45
 8 月 16 日夜，公共马车从布里扬松爬进乌尔克斯村时，村里的钟刚敲过十二点，车上载着喝醉的车夫、醉得更凶的售票员，还有我。我们落脚那家客栈的老板拒不肯收留我，我便到邻旁的燕麦田里寻了个安身之处，第二天早晨裹着毯子睡袋站起来时，把一个本地人吓了一大跳。他望着这个仿佛从地里冒出来的怪物，惊愕了片刻，随即神经质地抽搐着转过身，攞下铁锹撒腿就跑，身后爆起一阵开怀大笑。
 巴尔多内切约一小时路程。远远便能听见一种奇怪的砰砰声，到场几分钟之后，我便站在一间工棚里，在那台制造喧闹的机器旁边，在机器发明人索默耶勒先生身边。他们正在一块大岩石上试验他的一台*凿岩机*（perforatrice）和一种新式钎杆，那块岩石已被上百个孔钻得筛子似的，孔径从一英寸到四英寸半不等。那台*凿岩机*——一个装在方框里、连着几根管子和旋塞的、样子简单的圆筒——被移到岩石面前的新位置上，工程师一示意，便开动起来。钎杆闪电般射出，一击凿下数片碎石，又疾速缩回，与伸出时一样快。砰、砰，它敲锣也似地再度响起。十秒钟，钻头已为自己啃出一个孔；一分钟，它几乎没入不见；十二分钟，它钻出近一码深的孔，干净利落，如同木匠在木头上钻的一般。钎杆不仅前后冲打、随孔加深而推进，还始终缓缓旋转。一股劲射的水流为凿刃降温，把石屑冲出。再多送些气，打击声便再分辨不出彼此。
 
 ===Original===
-
 They made a continuous rattle, and the rate was increased from two hundred to no less than three hundred and forty strokes per minute, or about half as fast again as the motion of the piston-rod of an express locomotive when going sixty miles an hour.
 On approaching the tunnel-mouths, the pipes were seen which conducted the compressed air for the working of these boring-machines. They are eight inches in diameter, and are supported by pillars of masonry. As these pipes (B), outside the tunnel, were exposed to constant variations of temperature﻿—sometimes to as much as 54° F in a single day﻿—it has been necessary to guard against their expansion and contraction. They have been fixed accordingly at stated intervals by means of iron rods, the lower ends of which are carried through the masonry and bolted to plates on the outside. The intermediate pipes are carried on rollers (D) on the tops of the pillars, and between each of the fixed points there was one pipe having an enlarged mouth﻿—terminated by a cheek﻿—which received the end (A) of the ordinary pipe. A circular pipe of leather (C) was secured to the cheek by means of a metal washer, and, pressed down by the compressed air on the end of the ordinary pipe, made the joint sufficiently airtight, although it did not hinder the advance or the retreat of the pipe. In the tunnel itself, where the temperature was not subject to such fluctuations, these precautions were not necessary, and the pipes were carried along the walls, supported by brackets, as far as the end of the finished work. Through these pipes highly compressed air was conducted, and was delivered at the end of the “advanced gallery” where the boring-machines were at work, with only a slight diminution in its pressure, notwithstanding the escapes which occurred at the joints.
 On entering the tunnel one was struck by its size. The Italians, with a magnificent disregard of expense, or from regard to the future, constructed it with two pairs of rails, and with a footpath on each side. From the rails to the crown of the arch its height is just 20 feet, and its width is 26 feet 6 inches. It is almost everywhere lined with masonry; a small fraction only of the rock is left unsupported. Not observed, but nevertheless existing, is a covered way about 3 feet 4 inches high, and 4 feet wide, which is made in the floor of the tunnel between the rails.
 
 ===Chinese===
-
 声响连成一片，频率从每分钟二百击提高到不下三百四十击，约为特快机车以六十英里时速行驶时活塞杆运动频率的一倍半。
 走近洞口，便看到为驱动这些凿岩机而输送压缩空气的管道。管径八英寸，由砌柱支承。洞外的这些管道（B）昼夜经受温度变化——有时一天之内变化达 54°F 之多——因此必须防止其胀缩。它们按固定间距用铁杆锚固，铁杆下端穿过砌体，在背面用螺栓固定于铁板上。中间的管道搁在柱顶的滚轴（D）上，每两个固定点之间有一节带扩口的管子——端口带一面颊板——承住普通管子的管端（A）。一个皮革制的圆管（C）用金属垫圈固定在颊板上，被压缩空气压紧在普通管子的末端上，接头足够气密，却不妨碍管子的伸缩进退。隧道内部温度没有这样剧烈的波动，便无须这些预防措施，管道沿墙敷设，由托架支承，直达完工段尽头。高度压缩的空气经这些管道输送，在「前进导坑」尽头凿岩机工作处放出，压强仅有轻微下降——尽管接头处难免泄漏。
 一进隧道，人便为其规模所慎。意大利人以全不计开销的气派，或出于为将来打算，把它修成双线铁路、两侧各带一条人行道。从轨面到拱顶高恰 20 英尺，宽 26 英尺 6 英寸。几乎处处以砌体衬砌；仅一小部分岩石裸露无支。还有一条不惹眼却确实存在的暗道，高约 3 英尺 4 英寸、宽 4 英尺，做在隧道两轨之间的底板里。
 
 ===Original===
-
 It is in fact a tunnel within a tunnel. Originally its dimensions were less, and it was intended merely as a subway in which the pipes conveying the compressed air might be placed, and as a drain. It was found convenient to enlarge its size, and after that was done﻿—on at least one occasion﻿—it served a purpose for which it was not originally intended. On the 15th of September 1863, a sudden fall of rock occurred, which killed several miners and imprisoned about sixty others who were at work in the advanced gallery. They were greatly alarmed, and expected to be starved; but at last one of them remembered this subway, and they escaped by its means. After that occasion the miners, knowing they had this exit, troubled themselves very little about éboulements.
 During its construction, the temperature of the tunnel remained tolerably uniform throughout the year, although much higher in some parts than in others. On the occasion of my last visit in 1869, the exterior temperature was 63½° F in the shade; a mile from the entrance it was 65°, and the mouth looked like the sun on a misty November day. At two miles the thermometer showed 70°, the atmosphere had become foul, and the mouth was invisible. In two hundred and fifty paces more, it had risen to 75°, the tunnel was filled with dense clouds of smoke, the light of an ordinary miner’s lamp could not be perceived at the distance of five or six yards, and respiration was difficult, for the atmosphere was vile. This was at the end of the finished work. Hence air was drawn by the pumping-engines at the mouth, for it was hereabouts that all the foul vapours naturally accumulated. The great vault was no longer overhead, and the way was reduced to a drift eight or nine feet wide and scarcely as much high, encumbered with wagons filled with debris, between which and the walls one could barely pass. In a hundred feet or so, we emerged﻿—comparatively speaking﻿—into a blaze of light. Two hundred greasy, smoky, but still light-giving lamps, hung from the walls. Drops of water flashed past them like gems. Two hundred men toiled at the enlargement of the gallery﻿—bearded, grimy men, some on their backs, some on their sides, some working overhead, some half naked, some quite naked﻿—all tapping laboriously at their mining-rods, and all perspiring profusely. The temperature had risen to 81½°.
 
 ===Chinese===
-
 这实际上是隧道中的隧道。起初尺寸较小，本只打算作敷设压缩空气管道的地沟兼排水沟。后来发现扩大它颇为便利，扩大之后——至少有一次——它派上了原非所属的用场。1863 年 9 月 15 日，岩顶突然塌落，压死数名矿工，把正在前进导坑中作业的约六十人困在里面。众人惊恐万状，只道要饿死其中；终于有一人记起这条暗道，众人由此脱身。自那以后，矿工们知道有此退路，对塌方就不大放在心上了。
 施工期间，隧道温度全年相当恒定，虽然各处高低不一。我最后一次造访是在 1869 年，那天洞外荫处温度为 63½°F；入洞一英里处为 65°，洞口望去像雾天十一月的太阳。到两英里处，温度计示 70°，空气已变浊，洞口看不见了。再走二百五十步，温度升到 75°，隧道里浓烟弥漫，普通矿灯在五六码外便不可见，呼吸也感困难——空气坏透了。这是在完工段的尽头。空气由洞口的泵机往外抽，因为一切浊气自然聚积于此。头顶不再是巨大的拱券，坑道缩成八九英尺宽、高也不足此数的导坑，塞满装渣的斗车，车身与坑壁之间仅可侧身。再行百来英尺，我们——比较地说——豁然进入一片光海。两百盏油污乌黑却仍发亮的灯挂满坑壁。水珠掠过灯光，如宝石般闪烁。两百人在导坑扩挖中劳作——蓄须的、乌黑的人，有的仰卧，有的侧卧，有的在头顶作业，有的半裸，有的全裸——全都吃力地敲着矿钎，全都汗如雨下。温度已升至 81½°。
 
 ===Original===
-
 The multitude of the lights, the crowd of men, and the obscurity of the smoke, helped to make the tunnel look an immense size﻿—in fact, at this part, in its rough, unfinished condition, it was sometimes little less than 30 feet high and 35 feet wide. Not merely was rock removed at the top and sides, to be afterwards replaced by masonry, but it was occasionally excavated for an inverted arch, which was placed wherever it was necessary. The temperature was, as nearly as possible, the same at the roof of the gallery as it was on the floor; for jets of compressed air were let off above. The work of the masons would otherwise have been unendurable.
 There was a difference then of 18° F between the temperature outside the mouth and at the end of the finished work. In winter this difference was trebled or quadrupled. How much of the increase was due to the lights, men, and horses, and how much to the natural temperature of the rock? If the heat had increased in the tunnel, yard by yard, at the same rate as it does when *descending* into the earth, the temperature in its centre should have been about 90° higher than at its mouth. Although it was known that the rate of increase was much less than this, the actual rate was not known. I believe it is correct to say that not a single observation was made upon the natural temperature of *the rock* until after the advanced galleries met. Shortly after their junction was effected, at the end of 1870, Signor F. Giordano (Inspector of Italian Mines) directed his attention to the question, and found that the highest reading he could obtain (near the centre of the tunnel) was 85.1° F. The temperature of the *air* at the same part was slightly above 86°.
 About 2,000 feet on the French side of the tunnel were undergoing the processes of enlargement and completion in the summer of 1869. In some places portions of the advanced gallery remained untouched, and then one came to caverns, such as have been described above. This section was being completed faster than the advanced gallery was being driven. It was pleasant to get away from it farther into the bowels of the mountain; the heat became less, and the atmosphere more pure. The noise of the hammers died gradually away, and at last no sound could be heard, except of our own footsteps and of water running in the subway.
 
 ===Chinese===
-
 灯火之众、人员之多、烟雾之浊，都助着使隧道显得硕大无朋——事实上在这一段，毛坯未成的它有时高达近 30 英尺、宽 35 英尺。不仅顶部与两侧的岩石要凿去、随后以砌体取代，间或还为仰拱而开挖，凡必要处皆设仰拱。导坑顶与底板的温度几乎相同，因为上方放着压缩空气的射流；不然砌石工的活计断难忍受。
 洞口外与完工段尽头之间，温差为 18°F。冬季这一差别还要增至三倍或四倍。增量里有多少出自灯火、人和马匹，又有多少出自岩石的天然温度？倘若隧道内的热度按*向地心下降*时的速率逐码递增，隧道中心的温度应比洞口高约 90°。虽然人们知道实际速率远低于此，确切数字却无人知晓。我相信可以这样说：在前进导坑贯通之前，对*岩石*天然温度的观测一次也没有做过。两坑甫一贯通——1870 年底——意大利矿山督察焦尔达诺先生便注意到这个问题，发现他能测得的最高读数（在隧道中心附近）为 85.1°F。同一处*空气*的温度略高于 86°。
 1869 年夏天，隧道法国一侧约有 2,000 英尺正处于扩挖与收尾阶段。有些地方还留着前进导坑的原样，再往里便是上述那种洞窟。这一段的收尾比前进导坑的掘进还快。离开它深入山腹反倒惬意：热度渐减，空气渐清。锤声渐渐远去，末了除了自己的脚步声和暗道里的流水声，什么也听不见。
 
 ===Original===
-
 After a time the banging of the chisels could be distinguished which were at work on the front of the attack. Five hundred paces took us to them. The ponderous frame, technically called *l’affût*, supported nine of the machines known as *perforatrices*; each *perforatrice* propelled a boring-rod, and each boring-rod was striking the rock at the rate of 200 strokes per minute, with a force of 200 pounds.46 The terrific din that these 1,800 strokes per minute, given with such force, make in a rock-chamber that was only 8 ft. 3 in. high, and 9 ft. 2½ in. wide, can hardly be imagined; neither can an adequate idea be given of the admirable manner in which the machines accomplished their work. In spite of the noise and the cramped position in which the men necessarily toiled on account of the limited space, the work went steadily forward day and night. Each man knew his part. The foremen directed by signs rather than by words; the labourers guided the chisels; the workmen regulated the supply of air; the machinists were ready in case of accident; slim boys, with long-nosed cans, oiled the machinery. Order triumphed in the midst of apparent confusion. One saw the results of years of perfecting and of practice. Things were very different at the beginning, when everything was new both to the workmen and engineers.
 The best form of boring-rod for all kinds of rock, excepting such as are homogeneous, was hit upon in 1861, and it was always used afterwards.47 The head had the form of a Z. For homogeneous rock, the ordinary form of chisel was found best. Almost all the details of the machinery, the size of the gallery, the dimensions and number of the holes, and the manner of firing them, were changed since the beginning; the general principles alone remained unaltered. The system latterly adopted was as follows. A hole 4¾ inches in diameter was made to a depth of about a yard, towards the centre of the drift, but rather nearer to the floor than to the roof. Fifty to sixty holes, according to circumstances, of less diameter, but of about equal depth, were then driven into the remainder of the face. All the holes were then dried and cleaned by jets of compressed air, the *affût* was withdrawn behind strong iron-bound doors, and six of the small holes nearest to the large were charged and fired.
 
 ===Chinese===
-
 过了一阵，又听得见掌子头上叮当的凿声。五百步把我们带到那里。那副笨重的机架——行话叫*炮架*（l'affût）——上装着九台称为*凿岩机*（perforatrice）的机器；每台凿岩机驱动一根钎杆，每根钎杆以每分钟 200 击、200 磅的力敲打着岩石。46 每分钟 1,800 击、击击如此有力，在一间高仅 8 英尺 3 英寸、宽 9 英尺 2½ 英寸的岩室里发出的骇人喧嚣，几乎无法想象；同样难以言传的，是机器完成工作的出色方式。尽管噪声震耳、空间局迫使工人们不得不屈身劳作，工程仍日夜稳步推进。人人各知其职：工长以手势而非言语指挥；劳工掌钎；工人调节送风；机械工随时待命以防事故；瘦长的少年提着长嘴油壶为机器上油。秩序在表面的混乱中占了上风。这是多年改进与操练的成果。起初一切都不同——那时无论工人还是工程师，样样都是新的。
 1861 年偶然找到了适用于除均质岩外一切岩石的最佳钎杆型式，此后一直沿用。47其钻头呈 Z 形。对均质岩石，普通形式的凿刃最好。机械的几乎所有细节、导坑的尺寸、炮眼的口径与数目、以及点炮的方式，开工以来都改过；唯独总原理未动。后期采用的体系如下：先朝导坑中心、但略近底板处，打一个直径 4¾ 英寸、深约一码的孔。再视情形在余下的掌子面上打五十到六十个口径较小、深度相仿的孔。全部炮眼用压缩空气射流吹干洗净，*炮架*撤到包铁的坚门之后，最靠近大孔的六个小孔装药引爆。
 
 ===Original===
-
 The force of the explosion went in the direction of least resistance, which was towards the central hole, and a breach was made such as is indicated in the longitudinal section, given below, by the thick dotted line. The remaining holes were then charged and fired in sets of six or eight at a time, those nearest to the breach being exploded first. This system was found more economical than firing a larger number of shots at one time. The wagons were then advanced, and the debris was cleared away; the two pairs of rails at the sides, shown in the cross section, were for wagonets, whose contents were afterwards transferred to large wagons. The *affût* was then again advanced. These operations were repeated with unvarying regularity twice every day.
 The temperature at the working face of the advanced gallery was seldom higher than from 75° to 76°, and the atmosphere was as pure as could be desired, when the machines were at work.48 This, notwithstanding the presence of more than thirty men,49 and almost as many lamps, in a space about nine feet wide, eight high, and fifty long. The comparative lowness of the temperature was of course due to the expansion of the compressed air.
 At the distance of a hundred and sixty paces, the sound of the machines could not be distinguished, and the atmosphere again gradually deteriorated as we returned to the region which might, not improperly, be termed infernal. Once more we passed through the foul vapours and the army of miners, engaged on the work of enlargement. Laborious as the work of these men undoubtedly was, it was lighter and far less dangerous than that of our coal-cutters. The heat, although it seemed considerable to one coming from a lower temperature, was not excessive. The miners worked readily enough for their three francs a-day,50 and took to their labours cheerfully; very few skulkers were seen in the Mont Cenis tunnel. The following table shows how small was the risk to life.
@@ -756,7 +729,6 @@ Total. 36
 Nearly one-half of the fatal accidents arose from men being run over by wagons. This chiefly came from the impossibility of making the miners walk on the footways at the sides of the tunnel. They would walk on the rails.
 
 ===Chinese===
-
 爆炸之力朝阻力最小的方向即中央孔而去，炸出下图纵剖面中粗点线所示的缺口。其余炮眼随后每六至八个一批装药引爆，最靠近缺口者先炸。实践发现这比一次多眼齐放更为经济。随后斗车推进，碎渣清走；横断面中所示两侧的两对轻轨，是给小斗车用的，车中之渣再转入大斗车。然后*炮架*再度推进。这些作业以分毫不差的规律每天重复两次。
 机器开动时，前进导坑掌子面的温度很少高于 75° 至 76°，空气清新得无可挑剔。48这是在一个约九英尺宽、八英尺高、五十英尺长的空间里，容纳着三十多人49和几乎同样多的灯的情况下。温度相对不高，当然是压缩空气膨胀所致。
 走出一百六十步，机器之声便不可辨认，而当我们折返那一段不妨称作炼狱的区域，空气又逐渐败坏。我们再次穿过浊气与那支从事扩挖的矿工大军。这些人的活计无疑辛苦，却比我们英国的采煤工更轻省、远不及那么危险。对来自较低温度的人，那热度似乎不低，却并非难当。矿工们为一天三法郎50干得相当情愿，操起活计也欢畅；塞尼隧道里很少见到躲懒的人。下表说明生命的风险何其小。
@@ -765,47 +737,40 @@ Nearly one-half of the fatal accidents arose from men being run over by wagons. 
 致命事故几近一半，出自矿工被斗车碾压。这多半是因为无法叫矿工走隧道两侧的人行道——他们偏要走轨道。
 
 ===Original===
-
 The result was that they were not unfrequently killed, although the greatest precautions were taken with the wagons descending with debris. The total is insignificant when one considers the number of men engaged and the length of time over which it was spread, and it compares favourably with almost any other enterprise of similar magnitude.
 The wagons laden with debris ran down, on the French side, by their own weight, on account of the gradient, and so did the truck on which I descended with my guide﻿—the courteous engineer who directed the works. Fresh relays of miners were entering, and those whom they relieved were coming out with their arms around each others’ waists “in the manner of schoolboys and lovers.” The air seemed chilly, although it was a bright summer day; and our nostrils, for hours after leaving the tunnel, yielded such supplies of carbon as to suggest that the manufacture of compressed soot might have been profitably added to the already numerous industries of the works.
 In 1869 about four thousand men were now employed on the tunnel,51 and they completed ten to eleven feet every day. The average daily progress of the preceding five years was ten feet one inch. Each yard of progress cost latterly about £200. The total expenditure amounted to about £3,000,000 (£224 per yard). This sum, however, included the expense of the whole of the machinery and of the exterior works. The amount does not seem extravagant when we remember that for every yard of advance, never less﻿—and frequently more﻿—than seventy cubic yards of rock had to be excavated, and to be carried away (when the work was approaching completion) a distance of three miles; that about twenty-five cubic yards of masonry had to be built, the stone for which was conveyed twelve miles in a mountainous country; that all the machinery employed was constructed and invented expressly for the tunnel, and that the creation of two small towns was necessary.
 The strata which were pierced agreed very satisfactorily in their nature and in their thickness with the indications of the geologists.52 Remarkably little water was met with: the miner’s dreaded enemy seemed to fly before the engineer who utilised its power.
 
 ===Chinese===
-
 结果便是不时有人丧命，尽管对下放的渣车已采取最大防范。考虑到用工人数之多与事故摊开的时间之长，这个总数微不足道，与几乎任何同等规模的工程相比都很可观。
 法国一侧，满载废渣的斗车凭坡度自重下行；我同向导——主持工程的那位彬彬有礼的工程师——一起乘的平板车也一样。一队队换班的矿工正往里走，被换下来的勾肩搭背地出来，「一副小学生与恋人的做派」。洞外虽是晴夏，空气却似寒凉；离开隧道几个钟头后，我们鼻孔里掏出的碳足以叫人想到：压缩烟黑制造业，原本未尝不可添列于这工程本已繁多的行当之中。
 1869 年，隧道上用工约四千人，51每天完成十到十一英尺。此前五年日均进度为十英尺一英寸。后期每推进一码耗资约 200 镑。总支出约 3,000,000 镑（每码 224 镑）。但此数包括全部机械与外部工程的花费。想到每推进一码，须挖出并运走（工程临近完工时）三英里之遥、从不少于七十立方码（往往更多）的岩石；须砌约二十五立方码的砌体，其石料要在山地间运输十二英里；所用机械全部为隧道专门发明制造；还须创建两座小镇——这数目便不算奢靡。
 所穿地层在性质与厚度上都与地质学家的预言相符得令人满意。52遇到的水少得出奇：矿工闻之色变的仇敌，似乎在能利用其力量的工程师面前望风而逃。
 
 ===Original===
-
 I have not entered into a description of the manner in which this was accomplished, because it has been frequently done by others; but there was nothing more interesting in regard to the tunnel than the way in which the waste powers of nature were applied for the reduction of the difficulties of the undertaking. There was not a single steam-engine on the works; everything was done with compressed air, or by hydraulic power.
 Just one half of the tunnel was driven at the end of October 1866, after more than nine years of labour. The third quarter was finished by the end of 1868, and upon the 26th December 1870 the junction of the advanced galleries was successfully effected. The engineers shook hands through a hole made in the centre of the drifts, and then blew away the narrow wall which separated France from Italy.53
 Four weeks before this took place, the men who were employed in the advanced gallery on the French side heard distant rumbling sounds, and leaving off work, could distinctly hear their comrades firing blasts in the other gallery. At this time the two parties were about 400 feet distant from each other. As the interval which separated them lessened, so the excitement of the engineers became more and more intense. What if the two ends should *not* meet! At last the *calculated* length of the tunnel (12,220 metres) was excavated, but still the galleries did not meet! The two parties knew from the sounds of the shots that they were very close to each other, and they proceeded with the utmost caution. Several trying days of suspense passed before the happy moment arrived, and then it was discovered that there was an error of 44½ feet in the calculated length. This did not, however, cause any inconvenience. The work was pressed forward with increased assiduity, and on the 1st of September 1871 the masonry was completed, the rails were laid, and the tunnel was ready for use. It was formally opened on 17th September. The inaugural train of twenty carriages, drawn by two of the largest and most powerful locomotives ever built, conveying 500 gentlemen, who had assembled together by invitation from all parts of Europe, left Turin at 6:30 a.m. and after a run of three hours and three-quarters arrived at Bardonnêche. A brief halt was made here, and then the train proceeded through the tunnel to Fourneaux (Modane).
 
 ===Chinese===
-
 我不打算细述这是如何办到的，因为别人已屡屡写过；但就这条隧道而言，最有趣的莫过于自然界的废弃之力被用来消减工程困难的种种方式。工地上没有一台蒸汽机；一切皆以压缩空气或水力完成。
 1866 年 10 月底，经过九年多的劳作，隧道恰好掘完一半。第三个四分之一段于 1868 年底完成；1870 年 12 月 26 日，两条前进导坑胜利贯通。工程师们隔着导坑正中凿出的一个孔握了握手，随后炸开了那堵隔开法国与意大利的薄壁。53
 在此之前四周，法国一侧前进导坑里的工人听见了远处的闷响，停下手里的活，已能清晰听见同伙在对面导坑里放炮。此时两队相距约 400 英尺。间隔越缩越短，工程师们的心情也越来越紧张。万一两端*不*会合呢！终于，隧道*计算的*长度（12,220 米）掘完了，导坑却仍未贯通！双方从炮声知道彼此已极近，便加倍小心地推进。煎熬的悬念又过了好几天，幸福的时刻才到来——这才发现计算长度差了 44½ 英尺。不过这没有造成任何不便。工程愈发加紧推进，1871 年 9 月 1 日，砌体完工，钢轨铺就，隧道可以使用。9 月 17 日正式通车。首航列车二十节车厢，由两台历来建造的最大最有力的机车牵引，载着应欧洲各地之邀而来的五百位先生，上午 6 时 30 分驶离都灵，运行三小时三刻后抵达巴尔多内切。短暂停留后，列车穿过隧道驶向富尔诺（莫达讷）。
 
 ===Original===
-
 The passage through occupied twenty-two minutes. At Modane, a number of distinguished persons entered the train, whose length became increased to twenty-four carriages. This monster train started from Fourneaux to return to Bardonnêche at 12:30 p.m., drawn by two locomotives, and pushed behind by a third one. The return passage of the tunnel occupied forty-two minutes. At Bardonnêche a sumptuous banquet was given, to which about 700 persons sat down; and, after it was over, the company returned to Turin.
 From the first, very little inconvenience was experienced from the imperfect ventilation of the tunnel, and the temperature at its centre was by no means oppressive. In the shade at Bardonnêche, before the first run through was made, the thermometer registered 69° F. The maximum heat in my carriage when passing through was 78°, and a quick-acting mercurial maximum thermometer, which I fixed on the outside of the carriage, registered only 77.1°. The steep gradient on the French side reduced the pace of the train on the return journey, and the thermometer outside the carriage registered 82°. Inside, however, 78° was, as before, the maximum heat.
 ---
 It is difficult to apportion the credit of bringing this great work to a successful end amongst those who were engaged upon it. From the commencement to the termination Grattoni and Sommeiller were at the head of the enterprise, and upon them its chief responsibilities rested. They designed (sometimes separately, but more usually jointly) the whole of the machinery that was employed, and they gained the chief rewards. Grattoni lived to receive the highest honours. His friend and coadjutor Germain Sommeiller, exhausted by work, retired to his birthplace, St. Jeoire en Faucigny, to obtain a little rest. It was taken too late; he succumbed to his labours, and died at the comparatively early age of fifty-six years, on the 11th of July 1871. “If we may believe the companions of his youth,” said M. Conte, at the conclusion of the pamphlet from which I have already quoted, “Sommeiller cherished the idea, which we now realise, at the time he was studying at the University of Turin. This idea he never abandoned.” Englishmen ought to be amongst the first to recognise his boldness and perseverance, although they played no part in the execution of the tunnel.
 
 ===Chinese===
-
 穿越隧道用时二十二分钟。在莫达讷，一批显贵上车，列车加长到二十四节。这列巨龙般的列车于午后 12 时 30 分由富尔诺返回巴尔多内切，由两台机车牵引、第三台在后推助。回程穿越隧道用时四十二分钟。在巴尔多内切举行了盛大宴会，入席者约七百人；宴罢，一行人返回都灵。
 从一开始，隧道通风不足就几乎未引起什么不便，其中段的温度也绝难说闷热。首航之前，巴尔多内切荫下温度计示 69°F。穿越时我车厢内最高温为 78°；我装在车厢外的一支快录水银最高温度计仅示 77.1°。法国一侧的陡坡使回程车速降低，车厢外的温度计示 82°；车厢内最高温仍如前，为 78°。
 ---
 要把这项伟业成功的功劳在参与者之间恰当分派，殊为不易。自始至终，格拉托尼与索默耶勒执掌全局，主要责任落在他们身上。所用机械全部由他们（有时分头、更多时候合力）设计，主要酬赏也归了他们。格拉托尼活着享受了最高的荣誉。他的同僚杰曼·索默耶勒被工作拖垮，退居故里福西尼的圣瑞瓦尔小憩，为时已晚；他终于积劳成疾，1871 年 7 月 11 日去世，年仅五十六岁。「如果可以相信他青年时代伙伴的话」，孔特先生在我已引述过的那本小册子的结尾说，「索默耶勒在都灵大学求学之时，便怀有我们今日得见的这一构想。这个构想他从未放弃。」英国人虽然与隧道的施工无份，却应当最先称道他的胆识与坚毅。
 
 ===Original===
-
 It is the grandest conception of its kind; it must always be one of the highways of Europe; and it has become an important portion of the high road to India.
 Note upon the present Temperature of the Mont Cenis Tunnel.
 The *lowest* temperature observed at the centre of the Tunnel in 1892 was 62.6° F, on February 15, at 1 p.m. At the same time, the temperature at the North (or Modane) mouth was 23° F, and at the South (or Bardonnêche) mouth it was 35.6° F.
@@ -814,7 +779,6 @@ This information was supplied by Signor F. Cornetti (Strade Ferrate del Mediterr
 It would appear that the rock at the centre has cooled very considerably in the twenty-one years which have elapsed since the opening of the tunnel.
 
 ===Chinese===
-
 这是同类之中最宏伟的构想；它必永远作为欧洲的通衢之一；它已成为通往印度大道的重要一段。
 关于蒙塞尼隧道现今温度的附记。
 1892 年在隧道中心观测到的*最低*温度为 62.6°F，在 2 月 15 日下午 1 时。同时，北（莫达讷）洞口温度为 23°F，南（巴尔多内切）洞口为 35.6°F。
@@ -868,7 +832,7 @@ Most tourists obtain their first view of the mountain either from the Valley of 
 ===Chinese===
 
 它从不显得平庸；在这一点上，就它给予观者的印象而言，它在群山中几乎是独一无二的。阿尔卑斯山中它没有对手，世界上也少有。
-组成峰体的七八千英尺山体，有几条清晰的棱线，还有众多不甚分明的。55最连绵的一条通向东北；峰顶在其高端，名叫赫尔尼利的小峰（Hörnli）在其低端。另一条显著的棱线自峰顶降至名叫富尔格格拉特的棱线。这两条棱线之间的山坡，下文统称东坡。第三条，较其余两条略欠连贯，向西南而下；从布勒伊望见的山体，限于这条棱线与第二条棱线之间的部分。这一段不像第一、二棱线之间那样由一面大崖构成，而是碎成一系列巨大绝壁，缀着雪坡，划着雪槽。山的另一半朝着茨穆特冰川，就没法这样一言道尽：有看似绝壁而非绝壁者；有笔直如削者；有倾悬欲坠者；有冰川，有悬冰川；有把大片冰塔倾泻到更高峭壁上的冰川，碎冰随后重新冻结又成冰川；有被霜裂开、被雨水融雪冲刷成塔状与尖峰状的棱线；而处处是不停歇的动静之声，昭示着自开天辟地以来便在作用的那些成因仍在进行：把这庞然大物化为齑粉，使其削蚀不休。
+组成峰体的七八千英尺山体，有几条清晰的棱线，还有众多不甚分明的。55最连绵的一条通向东北；峰顶在其高端，名叫赫恩利的小峰（Hörnli）在其低端。另一条显著的棱线自峰顶降至名叫富尔格格拉特的棱线。这两条棱线之间的山坡，下文统称东坡。第三条，较其余两条略欠连贯，向西南而下；从布勒伊望见的山体，限于这条棱线与第二条棱线之间的部分。这一段不像第一、二棱线之间那样由一面大崖构成，而是碎成一系列巨大绝壁，缀着雪坡，划着雪槽。山的另一半朝着茨穆特冰川，就没法这样一言道尽：有看似绝壁而非绝壁者；有笔直如削者；有倾悬欲坠者；有冰川，有悬冰川；有把大片冰塔倾泻到更高峭壁上的冰川，碎冰随后重新冻结又成冰川；有被霜裂开、被雨水融雪冲刷成塔状与尖峰状的棱线；而处处是不停歇的动静之声，昭示着自开天辟地以来便在作用的那些成因仍在进行：把这庞然大物化为齑粉，使其削蚀不休。
 多数游客初见此山，或在采尔马特河谷，或在托尔南什河谷。从前一方向看，山基最窄，棱线与坡面都显得陡得吓人。
 
 ===Original===
@@ -894,7 +858,7 @@ Bennen was a guide who was beginning to be talked about. During the chief part o
 
 ===Chinese===
 
-这几位先生*不带向导*，力图强攻东坡57——即刚才所说那面溜光、不可行走的悬崖——来夺取这座堡垒。桑德巴克·帕克先生告诉我，他和他兄弟们沿着赫尔尼利与小峰之间的棱线，走到仰角显著变陡之处。这地方在瑞士杜福地图上标为 3,298 米（10,820 英尺）。他们随后不得不略偏左挪上山坡面，再折向右，又爬了约 700 英尺，尽量贴着棱线脊线走，偶尔稍向左偏——也就是更多地挪到山坡面上。兄弟们从采尔马特出发，没有露宿。云、大风与时间不足，使这几位胆气过人的先生未能再进。因此，他们的最高点在 12,000 英尺以下。
+这几位先生*不带向导*，力图强攻东坡57——即刚才所说那面溜光、不可行走的悬崖——来夺取这座堡垒。桑德巴克·帕克先生告诉我，他和他兄弟们沿着赫恩利与小峰之间的棱线，走到仰角显著变陡之处。这地方在瑞士杜福地图上标为 3,298 米（10,820 英尺）。他们随后不得不略偏左挪上山坡面，再折向右，又爬了约 700 英尺，尽量贴着棱线脊线走，偶尔稍向左偏——也就是更多地挪到山坡面上。兄弟们从采尔马特出发，没有露宿。云、大风与时间不足，使这几位胆气过人的先生未能再进。因此，他们的最高点在 12,000 英尺以下。
 第三次试登在 1860 年 8 月底，由沃恩·霍金斯先生58从托尔南什河谷一侧进行。他已把此行写成一篇生动记述，刊于《度假游客》，59廷德尔教授在投给阿尔卑斯文献的多篇文章里也屡次提到它。故此我从简。
 霍金斯先生 1859 年已偕向导 J·J·贝嫩（Bennen）踏勘过马特洪峰，认定西南棱线60可通峰顶。他雇了参加过最初几次尝试的让·雅克·卡雷尔，由贝嫩作伴（还有应邀同行的廷德尔教授），向小峰与大峰之间的坳口进发。61
 贝嫩是位开始有了名声的向导。他短暂生涯的大半在维利希——时为埃吉施峰顶旅店的店主——手下效力，由后者雇给游客。他经验虽浅，口碑已好；他那本证书册（此刻就在我手边）62表明雇主们对他极为推许。他相貌堂堂，举止温文有礼，技高而胆大，倘若再多几分谨慎，本可在向导中位居前列。
@@ -1011,7 +975,7 @@ The Matterhorn was not assailed again in 1861. I left Breuil with the conviction
 
 我站在顶上，为这意外的变故恼火，踌躇了好一阵；但「烟囱」显然被冲刷得比需要的更勤（它正是落石的天然通道），我终于转身，在同伴的协助下下来，同他一道返回布勒伊，约正午到达。
 卡雷尔叔侄没有露面。听说他们没有爬多高，69那位「同伙」图省事脱了鞋挂在腰间，却弄丢了一只，光着一只脚拴了根绳索下来。尽管如此，他们仍大胆地从狮子峡谷一路滑降，J·J·卡雷尔那只没鞋的脚用手帕裹着。
-1861 年再没有人冲击马特洪峰。我离开布勒伊时深信：单人组织对它的进攻收效甚微，它对向导们士气的影响就是这样大；并认定至少要两人同行，需要时彼此撑腰：于是我带着向导70翻过特奥杜尔山口离去，比先前更渴望登顶，并下定决心：可能的话，带一位同伴重来，围困此山，直到人山分出胜负。
+1861 年再没有人冲击马特洪峰。我离开布勒伊时深信：单人组织对它的进攻收效甚微，它对向导们士气的影响就是这样大；并认定至少要两人同行，需要时彼此撑腰：于是我带着向导70翻过泰奥杜尔山口离去，比先前更渴望登顶，并下定决心：可能的话，带一位同伴重来，围困此山，直到人山分出胜负。
 
 ## V Renewed Attempts to Ascend the Matterhorn / V 再度试登马特洪峰
 ===Original===
@@ -1306,115 +1270,96 @@ The next morning I visited the still smouldering ruins, and saw the homeless fam
 
 ## VI The Val Tournanche﻿—Direct Pass from Breuil to Zermatt (Breuiljoch)﻿—Zermatt﻿—Ascent of the Grand Tournalin / 第六章 托尔南什河谷——布勒伊直通采尔马特的山口（布勒伊约赫）——采尔马特——大图尔纳兰峰登顶
 ===Original===
-
 > “How like a winter hath my absence been
 
 From thee, the pleasure of a fleeting year!”
 
 ===Chinese===
-
 > 「我的离去何等像一段冬天，
 
 > 离开了你，这飞逝年华中的欢愉！」
 
 ===Original===
-
 I crossed the Channel on the 29th of July 1863, embarrassed by the possession of two ladders, each twelve feet long, which joined together like those used by firemen, and shut up like parallel rulers. My luggage was highly suggestive of housebreaking, for, besides these, there were several coils of rope, and numerous tools of suspicious appearance, and it was reluctantly admitted into France, but it passed through the customhouse with less trouble than I anticipated, after a timely expenditure of a few francs.
 I am not in love with the douane. It is the purgatory of travellers, where uncongenial spirits mingle together for a time, before they are separated into rich and poor. The douaniers look upon tourists as their natural enemies; see how eagerly they pounce upon the portmanteaux! One of them has discovered something! He has never seen its like before, and he holds it aloft in the face of its owner, with inquisitorial insolence. “But *what is* this?” The explanation is only half satisfactory. “But what is *this*?” says he, laying hold of a little box. “Powder.” “But that it is forbidden to carry of powder on the railway.” “Bah!” says another and older hand, “pass the effects of Monsieur;” and our countryman﻿—whose cheeks had begun to redden under the stares of his fellow-travellers﻿—is allowed to depart with his half-worn toothbrush, while the discomfited douanier gives a mighty shrug at the strange habits of those “whose insular position excludes them from the march of continental ideas.”
 My real troubles commenced at Susa. The officials there, more honest and more obtuse than the Frenchmen, declined at one and the same time to be bribed, or to pass my baggage until a satisfactory account of it was rendered; and, as they refused to believe the true explanation, I was puzzled what to say, but was presently relieved from the dilemma by one of the men, who was cleverer than his fellows, suggesting that I was going to Turin to exhibit in the streets; that I mounted the ladder and balanced myself on the end of it, then lighted my pipe and put the point of the baton in its bowl, and caused the baton to gyrate around my head. The rope was to keep back the spectators, and an Englishman in my company was the agent. “Monsieur is acrobat then?” “Yes, certainly.” “Pass the effects of Monsieur the acrobat!”
 These ladders were the source of endless trouble.
 
 ===Chinese===
-
 1863 年 7 月 29 日我渡过海峡，带着两副梯子——每副十二英尺长，像消防队员用的那样可以相接，又能像平行规那样折拢——颇为累赘。我的行李活脱脱是入室行窃的家当：除梯子外还有几捆绳子和无数形迹可疑的工具，法国勉强收留了它们；及时花掉几法郎之后，过海关竟比预想的省事。
 我并不喜欢海关。那是旅行者的炼狱，气味不投的众生在这里短暂混杂，随后被分成富人与穷人。关员们把游客看作天敌；看他们扑向皮箱的那股急劲！有一位发现了东西！他从没见过这玩意儿，把它高高举到物主面前，带着宗教裁判所式的傲慢。「可这*到底是什么*？」解释只让他半信半疑。「那这又是什么？」他抓住一只小盒子。「火药。」「可铁道上是禁止携带火药的。」「得了，」另一位老手说，「放这位先生的行李过去吧。」于是我们的同胞——在同行旅客的注视下面颊已经开始发红——带着他那半旧的牙刷获准离开，碰了钉子的关员则朝这些「因其岛国位置而被大陆思潮拒之门外」者的怪癖猛耸其肩。
 真正的麻烦在苏萨开始。那里的官员比法国人更清廉也更愚钝，既不肯受贿，又非要行李有个满意的交代才放行；他们不信真话，我一时不知说什么好，幸好队里一个比同僚机灵的替我解了围：他说我是要去都灵街头卖艺的——爬上梯子，在梯梢上立稳，然后点着烟斗，把手杖一头插进烟斗碗，让手杖绕着脑袋转。绳子是用来拦住观众的，同我一起的那位英国人是经纪人。「这么说先生是杂技演员？」「是，正是。」「放杂技演员先生的行李！」
 这两副梯子是无穷无尽的麻烦之源。
 
 ===Original===
-
 Let us pass over the doubts of the guardians of the Hôtel d’Europe (Trombetta), whether a person in the possession of such questionable articles should be admitted to their very respectable house, and get to Châtillon, at the entrance of the Val Tournanche. A mule was chartered to carry them, and, as they were too long to sling across its back, they were arranged lengthways, and one end projected over the animal’s head, while the other extended beyond its tail. A mule when going up or downhill always moves with a jerky action, and in consequence of this the ladders hit my mule severe blows between its ears and on its flanks. The beast, not knowing what strange creature it had on its back, naturally tossed its head and threw out its legs, and this, of course, only made the blows that it received more severe. At last it ran away, and would have perished by rolling down a precipice, if the men had not caught hold of its tail. The end of the matter was that a man had to follow the mule, holding the end of the ladders, which obliged him to move his arms up and down incessantly, and to bow to the hind quarters of the animal in a way that afforded more amusement to his comrades than it did to him.
 I was once more en route for the Matterhorn, for I had heard in the spring of 1863 the cause of the failure of Professor Tyndall, and learnt that the case was not so hopeless as it appeared to be at one time. I found that he arrived as far only as the northern end of “the shoulder.” The point at which he says,89 they “sat down with broken hopes, the summit within a stone’s-throw of us, but still defying us,” was not the notch or cleft at D (which is literally within a stone’s-throw of the summit), but another and more formidable cleft that intervenes between the northern end of “the shoulder” and the commencement of the final peak. It is marked E on the outline shown in Chapter IV. Carrel and all the men who had been with me knew of the existence of this cleft, and of the pinnacle which rose between it and the final peak; and we had frequently talked about the best manner of passing the place. On this we disagreed, but we were both of opinion that when we got to “the shoulder” it would be necessary to bear down gradually to the right or to the left, to avoid coming to the top of the notch.
 
 ===Chinese===
-
 欧罗巴旅馆（特龙贝塔）的掌柜们疑心这样携带可疑物品的人是否配进他们体面的客房，姑且不表；且说到托尔南什河谷口的夏蒂永。雇了一头骡子驮梯子；梯子太长，横搭在背上不行，只得纵向安放，一端探出牲口头前，一端拖过尾巴之后。骡子上下坡时动作总是一颠一颠，梯子便在骡子的耳间和肋侧狠狠敲打。这畜生不知背上驮的是什么怪物，自然又甩头又踢腿，这当然只会挨更重的打。它终于跑了，若不是伙计们抓住尾巴，它就滚下绝壁一命呜呼了。结局是只好派一个人跟在骡子后头，攞住梯子末端，手臂须得不停起落，还得朝牲口的后躯连连作揖，那姿态给同伴们添的乐子远比给他自己的多。
 我再一次上路奔马特洪峰而去：1863 年春我已听闻廷德尔教授失利的原因，知道局面并不像一度显得的那样无望。我查明他只到达了「肩部」的北端。他所说89他们「带着破碎的希望坐了下来，峰顶距我们不过一石之遥，却依旧傲然相抗」的那一点，并不是 D 处的凹口或裂隙（那才是真正距峰顶一石之遥），而是另一道更难对付的裂隙，横在「肩部」北端与终峰起点之间。它在第四章的轮廓图中标作 E。卡雷尔和所有随我上过山的人都知道这道裂隙，也知道裂隙与终峰之间耸起的那座石塔；我们常常商议过此处的最佳走法。这一点我们意见不一，但都认为：一到「肩部」，就必须逐渐向右或向左偏下去，免得走到凹口的顶上。
 
 ===Original===
-
 Tyndall’s party, after arriving at “the shoulder,” was led by his guides along the crest of the ridge, and, consequently, when they got to its northern end, they came to the top of the notch, instead of the bottom﻿—to the dismay of all but the Carrels. Dr. Tyndall’s words are, “The ridge was here split by a deep cleft which separated it from the final precipice, and the case became more hopeless as we came more near.” The Professor adds, “The mountain is 14,800 feet high, and 14,600 feet had been accomplished.” He greatly deceived himself; by the barometric measurements of Signor Giordano the notch is no less than 800 feet below the summit. The guide Walter (Dr. Tyndall says) said it was impossible to proceed, and the Carrels, appealed to for their opinion (this is their own account), gave as an answer, “We are porters, ask your guides.” Bennen, thus left to himself, “was finally forced to accept defeat.” Tyndall had nevertheless accomplished an advance of about 400 feet over one of the most difficult parts of the mountain.
 There are material discrepancies between the published narratives of Professor Tyndall90 and the verbal accounts of the Carrels. The former says the men had to be “urged on,” that “they pronounced flatly against the final precipice,” “they yielded so utterly,” and that Bennen said, in answer to a final appeal made to him, “ ‘What could I do, sir? not one of them would accompany me.’ It was the accurate truth.” Jean-Antoine Carrel says that when Professor Tyndall gave the order to turn *he* would have advanced to examine the route, as he did not think that farther progress was impossible, but he was stopped by the Professor, and was naturally obliged to follow the others.91 These disagreements may well be left to be settled by those who are concerned. Tyndall, Walter, and Bennen, now disappear from this history.92
 The Val Tournanche is one of the most charming valleys in the Italian Alps; it is a paradise to an artist, and if the space at my command were greater, I would willingly linger over its groves of chestnuts, its bright trickling rills and its roaring torrents, its upland unsuspected valleys and its noble cliffs. The path rises steeply from Châtillon, but it is well shaded, and the heat of the summer sun is tempered by cool air and spray which comes off the ice-cold streams.
 
 ===Chinese===
-
 廷德尔一行到达「肩部」之后，被向导们领着沿棱线脊走，于是到北端时走到了凹口的顶上而非底下——除卡雷尔叔侄外人人沮丧。廷德尔博士的原话是：「棱线在此被一道深裂隙劈开，把它与最后的绝壁隔断，越靠近，情形越显得无望。」教授补说：「山高 14,800 英尺，已完成 14,600 英尺。」他大大地误会了；按焦尔达诺先生的气压测量，凹口低于峰顶不下 800 英尺。（据廷德尔博士说）向导瓦尔特说无法前进，被征询意见的卡雷尔叔侄（这是他们自己的说法）答道：「我们是背夫，请问你们的向导。」贝嫩这样孤立无援，「终于被迫接受失败」。尽管如此，廷德尔仍在此山最难的地段之一推进了约 400 英尺。
 廷德尔教授公开发表的记述90与卡雷尔叔侄的口头说法之间存在实质分歧。前者说手下人须「再三催促」才肯走，说他们「断然否定那最后的绝壁」，说他们「彻底屈从」，还说贝嫩在最后一次恳求面前答道：「『我能有什么办法，先生？没有一个人肯陪我上去。』这是千真万确的实话。」让-安托万·卡雷尔则说，廷德尔教授下令折返时，*他*本想上前察看路线，因为他并不认为再前进已无可能，却被教授拦住，自然只得随众人而行。91这些分歧不妨留给当事者去澄清。廷德尔、瓦尔特与贝嫩，就此在本史中退场。92
 托尔南什河谷是意大利阿尔卑斯最迷人的河谷之一；对画家是天堂。倘若篇幅允许，我很愿在它的栗树林、明亮的涓流与咆哮的湍河、高地上出人意料的小谷与高贵的峭壁之间多流连一阵。小径从夏蒂永陡升，但浓荫覆蔽，冰寒溪水带来的清凉水雾，调和了夏日炎威。
 
 ===Original===
-
 93 One sees from the path, at several places on the right bank of the valley, groups of arches which have been built high up against the faces of the cliffs. Guidebooks repeat﻿—on whose authority I know not﻿—that they are the remains of a Roman aqueduct. They have the Roman boldness of conception, but the work has not the usual Roman solidity. The arches have always seemed to me to be the remains of an *unfinished* work, and I learn from Jean-Antoine Carrel that there are other groups of arches, which are not seen from the path, all having the same appearance. It may be questioned whether those seen near the village of Antey are Roman. Some of them are semicircular, whilst others are distinctly pointed. Here is one of the latter, which might pass for fourteenth-century work, or later;﻿—a two-centred arch, with mean voussoirs, and the masonry, in rough courses. These arches are well worth the attention of an archaeologist, but some difficulty will be found in approaching them closely.
 We sauntered up the valley, and got to Breuil when all were asleep. A halo round the moon promised watery weather, and we were not disappointed, for, on the next day (August 1), rain fell heavily, and when the clouds lifted for a time, we saw that new snow lay thickly over everything higher than 9,000 feet. J.-A. Carrel was ready and waiting (as I had determined to give the bold cragsman another chance); and he did not need to say that the Matterhorn would be impracticable for several days after all this new snow, even if the weather were to arrange itself at once. Our first day together was accordingly spent upon a neighbouring summit, the Cimes Blanches; a degraded mountain, well known for its fine panoramic view. It was little that we saw; for, in every direction except to the south, writhing masses of heavy clouds obscured everything; and to the south our view was intercepted by a peak higher than the Cimes Blanches, named the Grand Tournalin.94 But we got some innocent pleasure out of watching the gambolings of a number of goats, who became fast friends after we had given them some salt; in fact, too fast, and caused us no little annoyance when we were descending. “Carrel,” I said, as a number of stones whizzed by which they had dislodged, “this must be put a stop to.” “*Diable!*” he grunted, “it is very well to talk, but how will you do it?”
 
 ===Chinese===
-
 93 沿小径在河谷右岸几处地方，可见高抵崖面的成组拱券。旅行指南人云亦云——凭何权威我不得而知——说它们是一座罗马水道的遗迹。它们有罗马式的宏伟构想，工艺却没有罗马惯有的坚实。这些拱在我看来一直是一件*未竟*之业的遗迹；我从让-安托万·卡雷尔处得知，另还有几组拱券在小径上看不见，形貌全同。安泰村附近所见是否罗马遗物，未可轻断：有的是半圆拱，有的分明是尖拱。这里便是一座后者，尽可冒充十四世纪或更晚的手笔——双心拱，楔拱石平平，砌体粗放成层。这些拱值得考古学家一顾，只是走近细看颇不容易。
 我们沿谷信步而上，到布勒伊时众人已睡。月晕预示着多雨的天气，我们没有失望：次日（8 月 1 日）大雨倾盆，云开片刻，但见 9,000 英尺以上新雪厚覆。J.-A.卡雷尔整装待命（我已决意再给这位胆大的岩壁好手一次机会）；不必他说我也明白，这许多新雪之后，马特洪峰纵然天气立刻转好，几天之内也无从谈起。于是我们同游的第一天花在邻近一座峰顶——锡梅布朗什峰上；那是座没落之山，以绝佳全景著称。我们看到的很少：除南面外，沉重的云团翻滚，遮蔽一切；南面又被一座高于锡梅布朗什的山——大图尔纳兰峰（Grand Tournalin）94——挡住。但我们从一群山羊的嬉闹中得了些无邪的乐趣：喂过盐之后，它们跟我们成了挚友——实在是过从太密，下山时给我们添了不少烦。「卡雷尔，」山羊踢落的石块嗖嗖飞过时我说，「这可不能不管。」「*见鬼！*」他咕哝道，「说倒容易，你怎么管？」
 
 ===Original===
-
 I said that I would try; and sitting down, poured a little brandy into the hollow of my hand, and allured the nearest goat with deceitful gestures. It was one who had gobbled up the paper in which the salt had been carried﻿—an animal of enterprising character﻿—and it advanced fearlessly and licked up the brandy. I shall not easily forget its surprise. It stopped short, and coughed, and looked at me as much as to say, “Oh, you cheat!” and spat and ran away; stopping now and then to cough and spit again. We were not troubled any more by those goats.
 More snow fell during the night, and our attempt on the Matterhorn was postponed indefinitely. As there was nothing to be done at Breuil, I determined to make the tour of the mountain, and commenced by inventing a pass from Breuil to Zermatt,95 in place of the hackneyed Théodule. Anyone who looks at the map will see that the latter pass makes a considerable detour to the east, and, apparently, goes out of the way. I thought that it was possible to strike out a shorter route, both in distance and in time, and we set out on the 3rd of August, to carry out the idea. We followed the Théodule path for some time, but quitted it when it bore away to the east, and kept straight on until we struck the moraine of the Mont Cervin Glacier. Our track still continued in a straight line up the centre of the glacier to the foot of a tooth of rock, which juts prominently out of the ridge (Furgggrat) connecting the Matterhorn with the Théodulhorn. The head of the glacier was connected with this little peak by a steep bank of snow; but we were able to go straight up, and struck the Col at its lowest point, a little to the right (that is to say, to the east) of the above-mentioned peak. On the north there was a snow-slope corresponding to that on the other side. Half-an-hour took us to its base. We then bore away over the nearly level plateau of the Furgggletscher, making a straight track to the Hörnli, from whence we descended to Zermatt by one of the well-known paths. This pass has been dubbed the Breuiljoch by the Swiss surveyors. It is a few feet higher than the Théodule, and it may be recommended to those who are familiar with that pass, as it gives equally fine views, and is accessible at all times.
 
 ===Chinese===
-
 我说我来试试；便坐下，往手心里倒了点白兰地，用骗人的手势引最近的一只山羊。那是只把包盐的纸吞下肚的角色——生性进取——它毫无惧色地凑上来，把白兰地舔了。它那副惊愕我终生难忘：猛地煞住，咳嗽，望着我，那眼神分明在说「哦，你这骗子！」又是啐又是跑，一路走一路停下再咳再啐。那些山羊再没来纠缠我们。
-夜里又落了雪，我们进攻马特洪峰的计划无限期展期。布勒伊既无事可做，我决意环此山一周，先从发明一条布勒伊直达采尔马特的山口95做起，以代替走烂了的特奥杜尔山口。看一眼地图便知，后者向东兜了个不小的圈子，仿佛绕了远。我想有可能在路程与时间上都闯出一条更短的路，8 月 3 日我们出发付诸实行。沿特奥杜尔小径走了一程，到它折向东处离开，径直前进，直到踏上塞尔万冰川的冰碛。我们的路线仍取直线，沿冰川中轴上到一座岩齿脚下——那岩齿从连接马特洪峰与特奥杜尔峰的棱线（富尔格格拉特）上凸出。冰川尽头与这座小峰之间是一道陡雪坡相接；我们得以径直上攀，在这座上述岩峰略偏右（即偏东）处、于其最低点登上坳口。北面是与南侧相当的雪坡。半小时下到坡脚。随后斜越近乎平坦的富尔格冰川高原，直取赫尔尼利，再由几条熟路之一下到采尔马特。这个山口已被瑞士测绘人员命名为布勒伊约赫。它比特奥杜尔山口高几英尺，可推荐给熟习后者的人：景致同样壮美，且随时可通。
+夜里又落了雪，我们进攻马特洪峰的计划无限期展期。布勒伊既无事可做，我决意环此山一周，先从发明一条布勒伊直达采尔马特的山口95做起，以代替走烂了的泰奥杜尔山口。看一眼地图便知，后者向东兜了个不小的圈子，仿佛绕了远。我想有可能在路程与时间上都闯出一条更短的路，8 月 3 日我们出发付诸实行。沿泰奥杜尔小径走了一程，到它折向东处离开，径直前进，直到踏上塞尔万冰川的冰碛。我们的路线仍取直线，沿冰川中轴上到一座岩齿脚下——那岩齿从连接马特洪峰与泰奥杜尔峰的棱线（富尔格格拉特）上凸出。冰川尽头与这座小峰之间是一道陡雪坡相接；我们得以径直上攀，在这座上述岩峰略偏右（即偏东）处、于其最低点登上坳口。北面是与南侧相当的雪坡。半小时下到坡脚。随后斜越近乎平坦的富尔格冰川高原，直取赫恩利，再由几条熟路之一下到采尔马特。这个山口已被瑞士测绘人员命名为布勒伊约赫。它比泰奥杜尔山口高几英尺，可推荐给熟习后者的人：景致同样壮美，且随时可通。
 
 ===Original===
-
 But it will never be frequented like the Théodule, as the snow-slope at its summit, at certain times, will require the use of the axe. It took us six hours and a quarter to go from one place to the other.
 It is stated in one of the MS. notebooks of the late Principal J. D. Forbes, that this depression, now called the Breuiljoch, was formerly *the* pass between the Val Tournanche and Zermatt, and that it was abandoned for the Théodule in consequence of changes in the glaciers.96 The authority for the statement was not given. I presume it was from local tradition, but I readily credit it; for, before the time that the glaciers had shrunk to so great an extent, the steep snow-slopes above mentioned, in all probability, did not exist; and, very likely, the glaciers led by gentle gradients up to the summit; in which case this route would have formed the natural highway between the two places.97 It is far from impossible, if the glaciers continue to diminish, that the Théodule itself, the easiest and the most frequented of all the higher Alpine passes, may become somewhat difficult; and, if this should be the case, the prosperity of Zermatt may possibly suffer.98
 Carrel and I wandered out again in the afternoon, and went, first of all, to a favourite spot with tourists near the end of the Gorner Glacier (or, properly speaking, the Boden Glacier), to a little verdant flat﻿—studded with *Euphrasia officinalis*﻿—the delight of swarms of bees, who gather there the honey which afterwards appears at the table d’hôte.
 On our right the glacier-torrent thundered down the valley through a gorge with precipitous sides, not easily approached;99 for the turf at the top was slippery, and the rocks had everywhere been rounded by the glacier﻿—which formerly extended lower down. This gorge seems to have been made chiefly by the torrent, and to have been excavated subsequently to the retreat of the glacier. It seems so because not merely upon its walls are there the marks of running water, but even upon the rounded rocks at the top of its walls, at a height of seventy or eighty feet above the present level of the torrent, there are some of those queer concavities which rapid streams alone are known to produce on rocks.
 
 ===Chinese===
-
-但它永远不会像特奥杜尔那样人来人往，因为其顶部的雪坡在某些时节须用冰斧。我们从一个地方到另一个地方共花去六小时一刻。
-已故的 J·D·福布斯校长的手记本之一里说，这个今称布勒伊约赫的鞍部，从前*正是*托尔南什河谷与采尔马特之间的通道，后因冰川变迁才弃而改行特奥杜尔。96此说的出处未载。我揣想得自当地传闻，但我乐于相信：在冰川退缩到如此程度之前，上述陡雪坡多半并不存在；冰川很可能以平缓的坡度直上顶巅；若然，此路便是两地间的天然大道。97倘若冰川继续缩减，远非不可能的是：特奥杜尔山口本身——最高阿尔卑斯山口中最易走、最繁忙的一个——也会变得有些难行；若真如此，采尔马特的繁荣恐怕要受损。98
+但它永远不会像泰奥杜尔那样人来人往，因为其顶部的雪坡在某些时节须用冰斧。我们从一个地方到另一个地方共花去六小时一刻。
+已故的 J·D·福布斯校长的手记本之一里说，这个今称布勒伊约赫的鞍部，从前*正是*托尔南什河谷与采尔马特之间的通道，后因冰川变迁才弃而改行泰奥杜尔。96此说的出处未载。我揣想得自当地传闻，但我乐于相信：在冰川退缩到如此程度之前，上述陡雪坡多半并不存在；冰川很可能以平缓的坡度直上顶巅；若然，此路便是两地间的天然大道。97倘若冰川继续缩减，远非不可能的是：泰奥杜尔山口本身——最高阿尔卑斯山口中最易走、最繁忙的一个——也会变得有些难行；若真如此，采尔马特的繁荣恐怕要受损。98
 下午我与卡雷尔又出游，先去戈尔纳冰川（确切说是博登冰川）末端附近游客们钟爱的一处地方：一小片青翠平地——缀满小米草（Euphrasia officinalis）——是蜂群的天堂，它们在那里采的蜜，随后便上了旅店的餐桌。
 我们右手边，冰川急流经一道两壁陡峭、难以近前的峡谷轰然下谷；99因为岸顶草皮湿滑，岩石又被从前进抵更低处的冰川处处磨圆。这峡谷看来主要是急流所凿，成于冰川后退之后。如此判断，是因为不仅两壁上有流水擦痕，甚至在高出今水面七八十英尺的壁顶圆岩上，也有几种唯有急流才会在岩石上造就的奇异凹坑。
 
 ===Original===
-
 A little bridge, apparently frail, spans the torrent just above the entrance to this gorge, and from it one perceives, being fashioned in the rocks below, concavities similar to those to which reference has just been made. The torrent is seen hurrying forwards. Not everywhere. In some places the water strikes projecting angles, and, thrown back by them, remains almost stationary, eddying round and round: in others, obstructions fling it up in fountains, which play perpetually on the *under* surfaces of overhanging masses; and sometimes do so in such a way that the water not only works upon the under surfaces, but round the corner; that is to say, upon the surfaces which are *not* opposed to the general direction of the current. In all cases *concavities* are being produced. Projecting angles are rounded, it is true, and are more or less convex, but they are overlooked on account of the prevalence of concave forms.
 Cause and effect help each other here. The inequalities of the torrent’s bed and walls cause its eddyings, and the eddies fashion the concavities. The more profound the latter become, the more disturbance is caused in the water. The destruction of the rocks proceeds at an ever-increasing rate; for the larger the amount of surface that is exposed, the greater are the opportunities for the assaults of heat and cold.
 When water is in the form of glacier it has not the power of making concavities, such as these, in rocks, and of working upon surfaces which are not opposed to the direction of the current. Its nature is changed; it operates in a different way, and it leaves marks which are readily distinguished from those produced by torrent-action.
 The prevailing forms which result from glacier-action are more or less *convex*. Ultimately, all angles and almost all curves are obliterated, and large areas of flat surfaces are produced. This perfection of abrasion is rarely found, except in such localities as have sustained a grinding much more severe than that which has occurred in the Alps; and, generally speaking, the dictum of the veteran geologist Studer, quoted below, is undoubtedly true.
 
 ===Chinese===
-
 峡谷入口上方横跨急流的一座小桥看似纤弱，凭桥可见下方岩石上凿出的凹坑，与方才所说的相仿。急流奔忙前赶，但并非处处如此：有的地方水流撞上凸角，被掷回来，几乎原地打转，回旋不止；有的地方，障碍物把它抛成喷泉，永远浇在悬空岩体的*底*面上；有时浇得巧妙，水不仅作用于底面，还绕过拐角——也就是说，作用于*并不*迎着流向的那些面上。凡此种种，都在生出*凹坑*。凸角被磨圆，这是真的，多少呈凸形，但因凹形处处占优，凸形便被忽视了。
 因果在这里互相助长。急流河床与两壁的不平造成回旋，回旋又凿出凹坑；凹坑越深，水中扰动越烈。岩石的毁坏以不断加快的速率进行：暴露的表面越大，寒暑进攻的机会就越多。
 水一旦成冰为冰川，便不再能在岩石上凿出这样的凹坑，不再能作用于不迎着流向的面。它变了性，以另一种方式行事，留下的痕迹与急流的作用一望可辨。
-冰川作用造成的主导形体或多或少是*凸形*。最终，一切棱角、几乎一切曲面部被抹去，生成大片平整的面。这种磨蚀的极致少见，唯有经历过远比阿尔卑斯更严酷碾磨的地方才有；一般说来，下引老地质学家施图德尔的断语无疑是正确的。
+冰川作用造成的主导形体或多或少是*凸形*。最终，一切棱角、几乎一切曲面都被被抹去，生成大片平整的面。这种磨蚀的极致少见，唯有经历过远比阿尔卑斯更严酷碾磨的地方才有；一般说来，下引老地质学家施图德尔的断语无疑是正确的。
 
 ===Original===
-
 100 Not merely can the operations of extinct glaciers be traced in detail by means of the bosses of rock popularly termed *roches moutonnées*, but their effects in the aggregate, on a range of mountains or large district, can be recognised sometimes at a distance of fifteen or twenty miles from the incessant repetition of these convex forms.
 It will not be uninteresting to consider, for a few moments, the way in which they are produced by glaciers; but first of all let us look back to the time when they had no existence.
 § 1. If ever the surface of the earth was as true as if it had been turned out from a lathe, it was certainly not so when the great glaciers﻿—whose poor remnants we now see in the Alps﻿—began to stretch far away from the mountains on to the lowlands of Switzerland and on to the plain of Piedmont﻿—unless geology is a lie. If geological reasoning is not a delusion and a snare, age upon age had passed away before this took place. Rocks had crumbled into dust, and their particles had been rearranged; lightning had struck the peaks; frost had cleft their ridges; avalanches had swept their slopes; earthquakes had fissured the soil; and torrents had transported the debris far and wide﻿—had eaten into the clefts, had scored the slopes, and had deepened the fissures for an indefinite length of time. It was, therefore, not a brand new world upon which the glaciers commenced to work﻿—a globe which had been, as it were, just turned out of a mould. It was scarred and weather-beaten; there were upon it hills and dales innumerable, cracks and chasms, asperities and depressions, which heat and cold had penetrated, and water had still further deepened. The world was incalculably old when this modern glacial period began its operations; and, although it continued for a long time, the glaciers were unable to obliterate the effects of the older and greater powers. The *roches moutonnées* owe their peculiar form to the grinding of ice certainly, but they were blocked out anterior to the formation of the glaciers. They were, when the ice quitted them, to what they were before the glaciers began to work, very much like what an old worn coin is to one that is newly struck. The hollows were not much affected, but the eminences were ground down; the depressions of the modelling remained, and the parts in relief were taken away.
 
 ===Chinese===
-
 100 借着俗称*羊背岩*（roches moutonnées）的圆丘，不仅已消亡冰川的作用可循迹细考，就连它们在整个山脉或大区域上的总体效果，有时隔着十五二十英里，也能从这些凸形的不断重复中辨认出来。
 花几分钟想想它们由冰川造成的方式，不无趣味；但先让我们回望它们尚未存在的时代。
 § 1. 如果说地球表面曾经像车床上车出来的一样圆正，那么当大冰川——如今阿尔卑斯所见的不过是它们可怜的残余——开始从山地远远伸向瑞士低地、伸向皮埃蒙特平原之时，它必定不是如此——除非地质学是谎言。倘若地质推理不是欺人的圈套，在此之前已过去了无数个世代。岩石已风化为尘，尘粒已重新排列；雷电劈过峰顶；霜冻裂开山脊；雪崩扫过山坡；地震裂开大地；湍流把岩屑搬运到四面八方——侵蚀裂隙，刻画坡面，把裂缝加深到无穷岁月。所以冰川开始动手的并不是一个崭新的世界——不是一只仿佛刚出模子的球。它伤痕累累、饱经风霜；其上有无数丘壑、裂缝与深谷、糙处与洼处，寒暑早已侵入，流水更将其加深。这个现代冰期开始动手时，世界已老得无法计算；它虽延续了长久，冰川终究抹不掉更古老、更伟大的诸力的效果。*羊背岩*的独特形体固然出于冰的碾磨，但它们在冰川形成之前便已凿出坯形。冰离开它们时，它们之于冰川动工之前，恰似一枚磨旧的旧币之于新铸之币。洼处所受影响不大，隆起处却被磨平；塑形的洼陷保留下来，凸出的部分被削去了。
 
 ===Original===
-
 It requires some little effort to imagine what the rock forms were like before the glaciers of the glacial period began to operate upon them, but we cannot be far wrong in assuming that the forms were similar to those exhibited by weathered rocks at the present time.
 § 2. Glacier ice is plastic, and can be moulded by pressure to almost any form. Hence, if a glacier could remain perfectly stationary, it would be moulded, by means of its own weight, to the surface upon which it reposed. But glaciers move, and consequently the bottom of one is never completely moulded to its rock-bed. The pressure from the weight of the ice is opposed by the motion of the glacier, and the ice is urged past depressions before it has time to be moulded to them.
 For example, let Fig. 1 of the diagram represent a section of a portion of the bottom of a glacier which is beginning to work upon weathered rocks; G, G, indicating the glacier, and the arrow the direction in which the glacier is moving. The ice, after passing the eminences A, B, C, does not completely fill the hollows D, E, F.101
@@ -1424,7 +1369,6 @@ These things can be observed at the sides of most considerable glaciers, and par
 § 5. The immediate effect is, that the minor asperities of the rock suffer, and chiefly those which are opposed to the direction of motion of the glacier.
 
 ===Chinese===
-
 要想象冰期冰川动手之前岩石形体如何，须费些心思；但假定它们类似今日风化岩石的形状，当不致大错。
 § 2. 冰川冰具有塑性，可被压力塑成几乎任何形状。因此，倘若冰川能绝对静止，它必被自身重量塑合于所卧的表面之上。但冰川在动，故其底部永远不能完全贴合岩床。冰重所生的压力与冰川的运动相抗，冰还来不及塑入洼地，就被推过了洼地。
 譬如，设图中图 1 代表冰川底部一节的剖面，它正开始在风化岩石上工作；G、G 表示冰川，箭头指冰川运动的方向。冰越过隆起 A、B、C 之后，并未完全填满洼地 D、E、F。101
@@ -1434,7 +1378,6 @@ These things can be observed at the sides of most considerable glaciers, and par
 § 5. 直接的后果是，岩石上细小的糙处遭殃，尤其是那些迎着冰川运动方向的。
 
 ===Original===
-
 They may be actually crushed, or fragments which are already loose may be brushed or scraped away; in any case they disappear (Fig. 2).
 § 6. In consequence of this, the glacier becomes supported upon a larger area, and its power is exerted over a greater surface. It follows, also, that the amount, in depth, of the matter which is removed constantly diminishes, if the power that is employed continues to be the same.
 § 7. A long continuance of abrasion, from the friction of the ice and by the rasping of foreign matter contained in it, lowers the level of the rock eminences; but surfaces of fractures or depressions in the rock which are not opposed to the direction of the motion of the glacier remain unabraded, if they are perpendicular to the direction of the motion, or anything like perpendicular to it; and they will continue to exist (although becoming less and less) until the entire bed of the glacier (that is, the surface of the rocks) has been reduced, over large areas, nearly to a plane surface.
@@ -1444,7 +1387,6 @@ Such surfaces are common in Greenland, in close proximity to, and extending unde
 § 9. Striations are frequently produced on rocks by the passage of glaciers (see illustration). They are caused by foreign matter in the bottoms of the glaciers, fixed in the ice, or rolling or sliding between it and the rocks.
 
 ===Chinese===
-
 它们或被碾碎，或已松动的碎块被扫刮而去；总之消失不见（图 2）。
 § 6. 由此，冰川支承在更大的面积上，其力量作用于更广的表面。并可推知，若施力恒定，剥蚀物质在深度上的数量会不断递减。
 § 7. 冰的摩擦连同冰中所含杂质的刮磨，长此以往使岩石隆起处的标高降低；但岩石上不迎着冰川运动方向的断裂面或洼面——凡垂直或近乎垂直于运动方向者——不受磨损，将继续存在（尽管日益缩小），直到冰川的整个河床（即岩石表面）在大面积上被削平到近乎一个平面。
@@ -1454,7 +1396,6 @@ Such surfaces are common in Greenland, in close proximity to, and extending unde
 § 9. 冰川过境常在岩石上留下擦痕（见图版）。它们起因于冰川底部的杂质：或冻在冰中，或在冰与岩石之间滚滑。
 
 ===Original===
-
 This foreign matter is partly made up of fragments which have been removed from the rock-bed by the action of the glacier, and partly from rocks which have fallen on to the surface of the glacier, and which have subsequently tumbled into crevasses, or otherwise worked their way down.103
 Generally speaking, striations are common upon rocks which are only “*moutonnées*,” and are rarer, or entirely wanting, upon *roches nivelées*. They indicate a comparatively early and coarse stage of glacier-action.
 § 10. More or less water is always found flowing underneath glaciers. It is produced by ablation of the surface of the glacier, and by other causes. In the earlier stages of glacier action (§§ 2﻿–﻿7) it finds a free course amongst the depressions beneath the ice; but as the rocks become smoother and flatter it has more difficulty in discovering outlets, and must materially assist in reducing the friction of the ice upon the rocks, and in the production of highly-polished surfaces, by causing less violent and more uniform abrasion.
@@ -1462,7 +1403,6 @@ Such, it appears to me, are the ways in which glaciers work upon rocks, and prod
 1. The production of the peculiar rounded rock-forms which are termed *roches moutonnées*, is to be attributed to the extremely slow rate at which the bottoms of glaciers move, not less than to the plasticity of the ice. That the rate is *very* slow may be inferred from the fact, that the smallest fractures on rocks upon which glacier has worked for any length of time, have their *weather* and their *lee sides*. That is to say, before the ice is able to move in some cases over cavities only an eighth of an inch across, it is forced down into them, and strikes the little cliffs or slopes which are opposed to the direction of its motion at a lower level than it left those on the other side﻿—which latter ones remain sharp and unrounded. This can frequently be observed, even in most minute fractures, upon glaciated rocks which the ice has not long quitted.104 Fig. 5, represents an example; the arrow points out the direction in which the glacier has moved, B the weather, and A the lee side.
 
 ===Chinese===
-
 这些杂质，一部分是从岩床上被冰川剥下的碎块，一部分是落在冰川表面、随后坠入冰裂缝或以他法辗转而下的岩石。103
 一般而言，擦痕多见于仅仅「*羊背化*」的岩石上，在夷平岩上则罕见或全无。它们标志着一个相对早期、粗糙的冰川作用阶段。
 § 10. 冰川之下总有或多或少的水在流，由冰川表面消融及其他原因生成。在冰川作用的较早阶段（§§ 2–7），水在冰下洼地间通行无阻；待岩石愈磨愈平，它便越来越难觅出路，想必大有助于减少冰与岩石之间的摩擦，以其更温和、更均匀的磨蚀，促成高度磨光的面。
@@ -1470,7 +1410,6 @@ Such, it appears to me, are the ways in which glaciers work upon rocks, and prod
 1. 那种称为羊背岩的特异圆化岩形的生成，既应归功于冰的塑性，也同样应归功于冰川底部移动速率的极其缓慢。速率*极其*缓慢，可由这一事实推知：凡冰川经营有年的岩石，哪怕最细小的裂隙也有其*迎流面*与*背流面*。这就是说，在有些情况下，冰还来不及越过仅八分之一英寸宽的空腔，就被压了进去，以低于离开对侧时的高度，撞上迎着它运动方向的小崖或小坡——对侧那些则保持锐利未圆。这在冰不久前刚撤离的冰川遗迹岩上，连最细微的裂隙里也屡屡可见。104图 5 便是一例：箭头指冰川运动的方向，B 为迎流面，A 为背流面。
 
 ===Original===
-
 This affords a means of distinguishing glacier from water action in hand specimens of rock.105
 2. There is reason to believe that if glaciers were to move with rapidity, instead of with such extreme deliberation, angular surfaces would not be *rounded*, but flat surfaces would be produced from the beginning. That is to say, instead of turning out surfaces, such as are shown in the section, Fig. 3, after many centuries of work, glaciers might produce similar ones to Fig. 4, or even flatter, in the course of a few hours. The degree of flatness which would be produced would depend upon the rate of the motion and the bulk of the ice.
 Professor Steenstrup, of Copenhagen, read to me in 1867, from an unpublished MS. in his possession, a highly interesting account of some extraordinary effects which were produced in Iceland, in the year 1721, by glacier in rapid motion. It seems that in the neighbourhood of the mountain Kötlugja, in the extreme south of the island, large bodies of water formed underneath, or within, the glaciers (either on account of the interior heat of the earth, or from other causes), and at length acquired irresistible power, tore the glaciers from their moorings on the land, and swept or floated them over every obstacle into the sea. Prodigious masses of ice were thus borne for a distance of about ten miles over land in the space of a few hours; and their bulk was so enormous, that they covered the sea for seven miles from the shore, and remained aground in one hundred fathoms. The denudation of the land was upon a grand scale. All superficial accumulations were swept away, and the bedrock was exposed. It was described, in graphic language, how all irregularities and depressions were obliterated, and a smooth surface of several miles area was laid bare, and that this area had the appearance of having been “planed by a plane.”106
@@ -1478,7 +1417,6 @@ Admitting the possibility of exaggeration in this Icelandic narrative, there is 
 3. These results are not surprising when we remember that glaciers are always endeavouring to work in right lines.
 
 ===Chinese===
-
 这为在岩石手标本上区分冰川作用与流水作用提供了手段。105
 2. 有理由相信，倘若冰川移动迅速，而非如此极端从容，棱角面便不会被*磨圆*，而是从头就产生平面。也就是说，冰川无须许多世纪的工夫才做出剖面图 3 那样的面，而可能像图 4 那样、甚至更平的面在几小时内造成。平的程度取决于移动的速率与冰的体量。
 哥本哈根的斯滕斯特鲁普教授 1867 年向我诵读过他手中一部未刊手稿，其中讲到 1721 年冰岛冰川急速运动造成的若干异乎寻常的效果，极为有趣。在该岛极南的克特卢格亚山一带，大片水体在冰川底下或冰川内部形成（或因地内热，或因别故），终于积成不可抗拒之力，把冰川从陆地锚定处撕开，扫荡着或浮载着越过一切障碍直入海中。硕大无朋的冰体就这样在几个小时内被搬运约十英里；其体量之巨，使近海七英里的海面为之覆盖，并在一百英寻深处攞浅。陆地的剥蚀规模宏大：一切表积物荡然无存，基岩裸露。记述以生动的语言写道，一切起伏与洼陷尽被抹平，好几英里见方的平滑地面裸露出来，而且这片地面看去宛如「被刨子刨过」。106
@@ -1486,7 +1424,6 @@ Admitting the possibility of exaggeration in this Icelandic narrative, there is 
 3. 想到冰川总是在力求走直线，这些结果便不足为奇。
 
 ===Original===
-
 This is proved by the marks they leave, which Agassiz has well pointed out (see note 103) are always more or less *rectilinear*.
 This disposition to work in right lines, combined with inability to operate upon depressions (except to the limited extent already shown), points to the reason why it is that “ultimately all angles, and almost all curves, are obliterated, and large areas of flat surfaces are produced” (see earlier in this chapter).
 It should be observed that glaciated rocks, of the forms termed *moutonnées*, cannot possibly have been eroded to any great depth by glaciers during the modern107 glacial period.
@@ -1495,16 +1432,14 @@ The degree of flatness of glaciated rocks bears a direct relation to the amount 
 Weathered rocks, upon a small scale, do not take shapes such as are figured in this diagram, but rather such as those which are shown in Fig. 1. We do not find deep pits or troughs produced in rocks (whatever may be their nature or composition) by weathering or through any of the ordinary operations of nature. Still less do we find a large number of such pits or troughs close to one another. Therefore, when we see lee sides as at D and F, Fig.
 
 ===Chinese===
-
 冰川留下的痕迹证明了这一点；阿加西说得好（见注 103），它们总是多少呈*直线*。
-这种走直线的秉性，加上无力作用于洼地（除上文所示的有限程度），正说明了为什么「最终一切棱角、几乎一切曲面部被抹去，大片平面得以生成」（见本章前文）。
+这种走直线的秉性，加上无力作用于洼地（除上文所示的有限程度），正说明了为什么「最终一切棱角、几乎一切曲面都被被抹去，大片平面得以生成」（见本章前文）。
 应指出的是，凡属羊背化形体的冰川遗迹岩，不可能在现代107冰期中被冰川侵蚀到任何可观的深度。
 岩石受磨后的平整程度与所施之力的大小成正比。较早阶段（§§ 2–7）形体是圆的，较晚阶段是平的。羊背岩形体的圆浑证明破坏不多；其背流面则是同样有力的旁证。
 4. 因为，除非能证明它生成于冰退之后，冰川岩上哪怕*单个背流面*也告诉我们：我们看见的是冰川动工之前即已暴露于大气的面；而*成群的背流面*在几码范围内一个接一个地出现（在那些被臆断曾由冰川挖到极深的地方，常常见到它们这样出现），则确凿表明基岩整个表面至多只被削低了几码。
-小尺度的风化岩石并不取本图所示的形状，而更近于图 1 所示。我们不曾见到风化作用、或任何寻常自然力，在岩石上（无论其性质成分如何）造成深坑或深槽，更遑论大量此类坑槽彼此紧邻。所以，当我们看到如图 3 在 D 与 F 处的背流面（彼此相距或许不足十二英尺；如前所述，代表冰川动工前便已存在的洼地或裂隙的残余）时，可以断定其间的隆起 B、C 只被削低了几英尺；而且被剥去的岩石深度多半不超过从 D 到 F 所引直线的长度。
+小尺度的风化岩石并不取本图所示的形状，而更近于图 1 所示。我们不曾见到风化作用、或任何寻常自然力，在岩石上（无论其性质成分如何）造成深坑或深槽，更遑论大量此类坑槽彼此紧邻。所以，当我们看到如图
 
 ===Original===
-
 3 (separated, perhaps, from each other by a distance of less than a dozen feet; and representing, as it has been already stated, the remains of hollows or fractures which existed before the glacier began to work), it is certain that the eminences B C, between them, have been lowered only a few feet; and probable that the depth of the rock which has been removed does not exceed the length of a line drawn from D to F.
 The unworn lee sides to glaciated rocks have, therefore, a special value, as they afford indications (although imperfect ones) of the *amount* of excavation that has been performed by the glaciers which worked above and around them.
 5. In § 6 it was stated that the amount, *in depth*, of the matter which is removed constantly diminishes, if the power that is employed continues to be the same. That is to say, if a glacier 1,000 feet thick, moving down a valley at the rate of 300 feet per annum, is able to remove a depth of one inch from the whole of those portions of the surfaces that it touches, in the course of one year, the amount that it will remove in the course of the next (assuming that the depth of 1,000 feet is maintained, and the rate of motion is the same) will not be one inch, but will be something less; because the power employed will be distributed over a greater area. It does not, however, follow that the *bulk* of the matter which is removed will be less and less from the very beginning.
@@ -1514,6 +1449,7 @@ It is obvious, as the rocks which are being operated upon by the glacier become 
 
 ===Chinese===
 
+3 在 D 与 F 处的背流面（彼此相距或许不足十二英尺；如前所述，代表冰川动工前便已存在的洼地或裂隙的残余）时，可以断定其间的隆起 B、C 只被削低了几英尺；而且被剥去的岩石深度多半不超过从 D 到 F 所引直线的长度。
 因此，冰川岩上未磨的背流面具有特殊价值：它们（虽不完备地）指示了在它们上方与四周工作的冰川所完成的挖掘*数量*。
 5. § 6 已说过，若施力恒定，剥蚀物质在深度上的数量不断递减。这就是说，倘若一条厚 1,000 英尺的冰川以每年 300 英尺的速率沿谷下移，一年内能从它触及的全部表面上剥去一英寸厚，则来年（设厚度仍为 1,000 英尺、速率不变）剥去的将不是一英寸，而是略少；因为所施之力将分布到更大的面积上。但并不因此就说，剥蚀物质的*体量*从一开头就越来越小。
 然而毫无疑问，经过一定时间之后，剥蚀物质的体量会越来越小。
@@ -1521,7 +1457,6 @@ It is obvious, as the rocks which are being operated upon by the glacier become 
 显而易见，随着冰川经营的岩石越来越光滑，来自第一种来源的补给必然不断减少。
 
 ===Original===
-
 It is equally certain that when the rock-bed has lost many of its asperities, and the glacier﻿—so to speak﻿—fits more closely to it, the matter which falls from above has greater difficulty in getting between the ice and the rock-bed. Here are two ways of accounting for the fact that striations are rare or wanting upon *roches nivelées*, and it will now be perceived why it was said (§ 9) that striations “indicate a comparatively early and coarse stage of glacier action.”
 There remains to be considered the friction of the ice itself against the rock-bed. This, too, must diminish as the surfaces over which the glacier passes become smooth and flatter. The more thoroughly parallel the bottom of the glacier and the bedrock are to each other, the less friction will there be, and the less abrasion.
 There is therefore good reason to believe that not only is the depth of rock removed from any given place less and less year by year, but that the total amount of matter removed by the glacier constantly diminishes. Just as a smoothing-plane, that is set fine, will take shaving after shaving from a plank (each shaving being thinner than the last), and at length glides over the wood without producing any effect except a kind of rude polishing; so a glacier, passing over rocks, takes shaving after shaving (in the form of sand or mud), and at length glides on, and puts the finishing touches, by polishing, to the surfaces which it had formerly prepared by rasping and filing.
@@ -1529,7 +1464,6 @@ The calculations of the effects that have been produced by glacier agency, which
 6. If I were asked whether the action of glacier upon rocks should be considered as chiefly destructive or conservative, I should answer, without hesitation, principally as conservative.
 
 ===Chinese===
-
 同样可以断定，当岩床失去许多糙处、冰川——打个比方——贴得更合身时，从上方落下的物质便更难挤进冰与岩床之间。这便是夷平岩上擦痕罕见或缺无的两种解释；现在也就明白，何以 § 9 说擦痕「标志着一个相对早期、粗糙的冰川作用阶段」。
 还须考虑冰本身对岩床的摩擦。随着冰川所过表面愈发平滑、愈发平坦，这种摩擦也必递减。冰川底面与基岩彼此愈近平行，摩擦愈小，磨蚀愈少。
 因此很有理由相信：不仅任何一处岩石被剥去的深度逐年递减，冰川剥走的物质总量也在不断减少。正像调得精细的刨子从木板上刨下一片又一片刨花（一片比一片薄），最后滑过木头，只留下一层粗略的打磨；冰川越过岩石，也一片又一片地剥下刨花（化作砂与泥），最后滑行而过，对先前以锉以刮备好的表面，再以抛光收尾。
@@ -1537,7 +1471,6 @@ The calculations of the effects that have been produced by glacier agency, which
 6. 倘有人问我，冰川之于岩石应主要视为破坏性的还是保全性的，我将毫不犹豫地回答：主要是保全性的。
 
 ===Original===
-
 It is destructive, certainly, to a limited extent; but, like a mason who dresses a column that is to be afterwards polished, the glacier removes a small portion of the stone upon which it works, in order that the rest may be more effectually preserved. By obliterating the inequalities of the rock, and, consequently, by reducing the area of the surfaces which are exposed to the atmosphere to a minimum, the glacier, when it retires, leaves the rock in the best possible condition to withstand the attacks of heat, cold, and water.
 It has been pointed out, times without number (even by those who are in the habit of accusing glaciers of the most frightful destructiveness), that the polished surfaces which they leave behind them seem to be imperishable. All who know are agreed that centuries, nay, *thousands* of years, pass away, and still the *roches moutonnées* retain their form.
 In regard to the action of the glacier, when it is in full life and activity, all are not so agreed. But when one finds evidence that glaciers which existed through vast periods of time did nothing more than *round* preexisting weathered forms, *dress* rough and uneven surfaces, and did not even entirely destroy the destructive work of the older and greater powers: while those powers were at the same time *delving* into the rocks which the glaciers were not covering; were *not* reducing the area of exposed surfaces, but, on the contrary, were continually increasing them, and were hurling down vast masses, of which but a small portion fell on to the glaciers (but which small portion probably equalled or exceeded in bulk all that the glaciers were removing), the conclusion can hardly be avoided that glaciers, in their life as well as after their death, either considered upon their own account or in comparison with other powers, should be regarded as eminently conservative in their acts and in their intentions.
@@ -1545,7 +1478,6 @@ In regard to the action of the glacier, when it is in full life and activity, al
 We finished up the 3rd of August with a walk over the Findelen Glacier, and returned to Zermatt at a later hour than we intended, both very sleepy. This is noteworthy only on account of that which followed. We intended to cross the Col de Valpelline on the next day, and an early start was desirable.
 
 ===Chinese===
-
 它当然有限度地破坏；但它像修凿日后待磨光之柱的石匠，只从它经营的石头上削去一小部分，好让其余部分得到更有效的保全。冰川抹平岩石的不平，从而把暴露于大气的表面缩到最小，待它退去时，岩石便处于最能抵御寒暑与水攻的状态。
 人们已指出过无数次（连那些惯于指控冰川有骇人破坏力的人也指出过）：它们留下的磨光面似乎不朽。凡知情者都同意，几个世纪、乃至*几千*年过去，羊背岩依然保持其形。
 至于冰川全盛活跃时的作用，各家就不这么一致了。但当你发现证据表明：经历了漫长时期的冰川，所做的不过是*磨圆*既有的风化形体、*修整*粗糙不平的表面，甚至连更古老、更伟大的诸力的破坏工作都未能全废；而那些力同时在冰川未及覆盖的岩石上*掘进*；*不*在缩减暴露面，反而不断扩大它，把巨量岩体崩落下来，其中只有一小部分落在冰川上（但这小部分按体量计，很可能不亚于乃至超过冰川剥走的全部）——你便几乎无法回避这样的结论：冰川无论生前身后，无论就其自身还是与其他诸力相较，就其行为与意图而言，都应视为卓越的保全者。
@@ -1553,21 +1485,18 @@ We finished up the 3rd of August with a walk over the Findelen Glacier, and retu
 8 月 3 日这一天，我们以一次芬德伦冰川上的散步收尾，回到采尔马特时比原打算的晚，两人都困极了。此事之所以值得一提，全因后文之事。我们打算次日越瓦佩利讷山口，须得早起。
 
 ===Original===
-
 Monsieur Seiler, excellent man, knowing this, called us himself, and when he came to my door, I answered, “All right, Seiler, I will get up,” and immediately turned over to the other side, saying to myself, “First of all, ten minutes more sleep.” But Seiler waited and listened, and, suspecting the case, knocked again. “Herr Whymper, have you got a light?” Without thinking what the consequences might be, I answered, “No,” and then the worthy man actually forced the lock off his own door to give me one. By similar and equally friendly and disinterested acts, Monsieur Seiler acquired his enviable reputation.
 At 4 a.m. we left his Monte Rosa Hotel, and were soon pushing our way through the thickets of grey alder that skirt the path up the picturesque little valley which leads to the Z’Muttgletscher.108
 Nothing can seem or be more inaccessible than the Matterhorn upon this side, and even in cold blood one holds the breath when looking at its stupendous cliffs. There are few equal to them in size in the Alps, and there are none which can more truly be termed *precipices*. Greatest of them all is the immense north cliff﻿—that which bends over towards the Z’Muttgletscher. Stones which drop from the top of that amazing wall fall for about 1,500 feet before they touch anything; and those which roll down from above, and bound over it, fall to a much greater depth, and leap well nigh 1,000 feet beyond its base. This side of the mountain has always seemed sombre﻿—sad﻿—terrible. It is painfully suggestive of decay, ruin, and death; and it is now, alas! more than terrible by its associations.
 “There is no aspect of destruction about the Matterhorn cliffs,” says Professor Ruskin. Granted;﻿—when they are seen from afar. But approach, and sit down by the side of the Z’Muttgletscher, and you will hear that their piecemeal destruction is proceeding ceaselessly﻿—incessantly. You will *hear*, but, probably, you will not *see*; for even when the descending masses thunder as loudly as heavy guns, and the echoes roll back from the Ebihorn opposite, they will still be as pinpoints against the grand old face, so vast is its scale!
 
 ===Chinese===
-
-塞勒先生是位极好的人，知道我们要早起，便亲自来叫。他到我门口时，我应道：「好啦，塞勒，我这就起。」随即翻身朝里，心里说：「先再睡十分钟。」塞勒却守在门外听着，起了疑心，又敲门。「温珀先生，您有火吗？」我未及细想后果，答了声「没有」，这位忠厚人竟撬开他自己房间的锁来给我取火。凭着这类同样友好、同样无私的举动，塞勒先生赢得了人人称羡的名声。
+赛勒先生是位极好的人，知道我们要早起，便亲自来叫。他到我门口时，我应道：「好啦，赛勒，我这就起。」随即翻身朝里，心里说：「先再睡十分钟。」赛勒却守在门外听着，起了疑心，又敲门。「温珀先生，您有火吗？」我未及细想后果，答了声「没有」，这位忠厚人竟撬开他自己房间的锁来给我取火。凭着这类同样友好、同样无私的举动，赛勒先生赢得了人人称羡的名声。
 凌晨 4 时我们离开他的蒙特罗萨旅馆，不多时便拨开灰桤木丛，沿那条通往茨穆特冰川的如画小谷上行。108
 没有哪一面比这一侧的马特洪峰更显得、也确实更无法企及；纵然心境平和，看它那惊心动魄的绝壁也要屏住呼吸。论体量，阿尔卑斯能与这些崖壁并肩的寥寥无几；论配得上*绝壁*二字的，更无一处的确如它。其中之最，是那面向茨穆特冰川倾折而下的巨大北壁。从那惊人之墙的顶上落下的石块，要坠约 1,500 英尺才触及任何东西；从更高处滚下、越过墙顶弹出的石块，坠落更深，弹离墙脚几乎 1,000 英尺。山的这一面从来显得阴沉——凄怆——可怖。它令人痛心地联想到衰败、毁灭与死亡；如今，唉！又因种种往事而不止于可怖了。
 「马特洪峰的崖壁毫无毁灭的气象，」拉斯金教授说。同意——远观固然如此。但走近去，在茨穆特冰川旁坐下，你会听到它们正零敲碎打地、片刻不停地毁坏着。你会*听见*，却多半*看不见*；因为纵然坠落的岩体声如重炮，回声从对面的埃比峰滚荡回来，它们在那庄严古老的崖面上仍不过针尖大小——那面的尺度就是这样大！
 
 ===Original===
-
 If you would see the “aspects of destruction,” you must come still closer, and climb its cliffs and ridges, or mount to the plateau of the Matterhorngletscher, which is cut up and ploughed up by these missiles, and strewn on the surface with their smaller fragments. The larger masses, falling with tremendous velocity, plunge into the snow and are lost to sight.
 The Matterhorngletscher, too, sends down *its* avalanches, as if in rivalry with the rocks behind. Round the whole of its northern side it does not terminate in the usual manner by gentle slopes, but comes to a sudden end at the top of the steep rocks which lie betwixt it and the Z’Muttgletscher; and seldom does an hour pass without a huge slice breaking away, and falling with wild uproar on to the slopes below, where it is recompacted.
 The desolate, outside pines of the Z’Mutt forests, stripped of their bark, and blanched by the weather, are a fit foreground to a scene that can hardly be surpassed in solemn grandeur. It is a subject worthy of the pencil of a great painter, and one which would tax the powers of the very greatest.
@@ -1575,7 +1504,6 @@ Higher up the glacier the mountain is less savage in appearance, though scarcely
 Three years afterwards I was traversing the same spot with the guide Franz Biener, when all at once a puff of wind brought to us a very bad smell; and, on looking about, we discovered a dead chamois halfway up the southern cliffs of the Stockje. We clambered up, and found that it had been killed by a most uncommon and extraordinary accident.
 
 ===Chinese===
-
 要想看「毁灭的气象」，还须再走近些，攀上它的崖壁与棱线，或登上马特洪峰冰川的高原：那里被这些飞弹切犁得遍体伤痕，表面散布着细小碎块。较大的岩块以惊人的速度坠下，扎进雪里，无影无踪。
 马特洪峰冰川也送下*它自己的*雪崩，仿佛与身后岩石争胜。它的整个北侧不以寻常的和缓坡度收尾，而是在它与茨穆特冰川之间的陡岩顶上夏然而止；难得有一个钟头不崩下一大片，带着狂野的喧嚣落到下方坡面，在那里重新压合。
 茨穆特林缘那些剥了皮、被风霜漂白的孤松，恰好给这幅庄严壮丽无以复加的景象充当前景。这是配得上大画家画笔的题材，也是要考验最伟大者的功力的题材。
@@ -1583,126 +1511,106 @@ Three years afterwards I was traversing the same spot with the guide Franz Biene
 三年之后，我与向导弗朗茨·比纳重经此地，忽然一阵风送来一股恶臭；四下张望，我们发现施托克耶南崖半腰上有一头死羚。我们攀上去，发现它死于一场极其罕见、极其离奇的意外。
 
 ===Original===
-
 It had slipped on the upper rocks, had rolled over and over down a slope of debris, without being able to regain its feet, had fallen over a little patch of rocks that projected through the debris, and had caught the points of both horns on a tiny ledge, not an inch broad. It had just been able to touch the debris, where it led away down from the rocks, and had pawed and scratched until it could no longer touch. It had evidently been starved to death, and we found the poor beast almost swinging in the air, with its head thrown back and tongue protruding, looking to the sky as if imploring help.
 We had no such excitement as this in 1863, and crossed this easy pass to the chalets of Prerayen in a very leisurely fashion. From the summit to Prerayen let us descend in one step. The way has been described before; and those who wish for information about it should consult the description of Mr. Jacomb, the discoverer of the pass.110 Nor need we stop at Prerayen, except to remark that the owner of the chalets (who has sometimes been taken for a common herdsman) must not be judged by appearances. He is a man of substance, with many flocks and herds; and although, when approached politely, he is courteous, he can (and probably will) act as the *master* of Prerayen, if his position is *not* recognised, and with all the importance of a man who pays taxes to the extent of 500 francs per annum to his government.
 The hilltops were clouded when we rose from our hay on the 5th of August. We decided not to continue the tour of our mountain immediately, and returned over our track of the preceding day to the highest chalet on the left bank of the valley,111 with the intention of attacking the Dent d’Hérens (d’Erin) on the next morning. We were interested in this summit, more on account of the excellent view which it commanded of the southwest ridge and the terminal peak of the Matterhorn, than from any other reason.
 The Dent d’Hérens had not been ascended at this time, and we had diverged from our route on the 4th, and had scrambled some distance up the base of Mont Brulé, to see how far its southwestern slopes were assailable. We were divided in opinion as to the best way of approaching the peak.
 
 ===Chinese===
-
 它在上部岩石上失足，一路翻滚着跌下岩屑坡，来不及立起四蹄，摔过一片从岩屑中凸出的小石坪，两只角尖卡在一条不足一英寸宽的小岩檐上。它刚刚还能够到岩屑从石坪斜下去的地方，刨啊抓啊，直到再也够不着。它显然是饿死的：我们发现这可怜的畜生几乎悬在半空，头向后仰，舌头吐出，仰面朝天，仿佛哀求救援。
 1863 年我们没有这等惊心动魄，从从容容便越过这个好走的山口，到了普勒雷延的牧人小屋。从山口顶到普勒雷延，让我们一步带过。这条路前面描写过；想了解详情的应请教山口的发现者雅科姆先生的记述。110普勒雷延也无需停留，只消说一句：小屋的主人（有时被人当成寻常牧人）不可以貌取人。他是个有家底的人，牛羊成群；你以礼相待，他也谦和有礼；可若*不*认他这身份，他便能（而且多半会）摆出普勒雷延*主人*的架势，十足一个每年向政府纳税 500 法郎者的气派。
 8 月 5 日我们从干草堆里爬起来时，山顶皆云。我们决定不立即续行环山，沿前一天的路线折回，到河谷左岸最高的牧人小屋，111打算次日晨进攻当埃朗峰（丹德兰峰）。我们属意此峰，主要因为它对马特洪峰西南棱线与终峰的视野极佳，而非别故。
 当埃朗峰其时尚无人登顶；4 日那天我们已绕道在蒙布吕莱坡下攀了一段，察看它的西南坡究竟可攻到什么程度。接近峰顶的最佳路线，我们意见相左。
 
 ===Original===
-
 Carrel, true to his habit of sticking to rocks in preference to ice, counselled ascending by the long buttress of the Tête de Bella Cia (which descends towards the west, and forms the southern boundary of the last glacier that falls into the Glacier de Za-de-Zan), and thence traversing the heads of all the tributaries of the Za-de-Zan to the western and rocky ridge of the Dent. I, on the other hand, proposed to follow the Glacier de Za-de-Zan itself throughout its entire length, and from the plateau at its head (where my proposed route would cross Carrel’s) to make directly towards the summit, up the snow-covered glacier slope, instead of by the western ridge. The hunchback, who was accompanying us on these excursions, declared in favour of Carrel’s route, and it was accordingly adopted.
 The first part of the programme was successfully executed; and at 10:30 a.m. on the 6th of August, we were sitting astride the western ridge, at a height of about 12,500 feet, looking down upon the Tiefenmatten glacier. To all appearance another hour would place us on the summit; but in another hour we found that we were not destined to succeed. The ridge (like all of the principal rocky ridges of the great peaks upon which I have stood) had been completely shattered by frost, and was nothing more than a heap of piled-up fragments. It was always narrow, and where it was narrowest it was also the most unstable and the most difficult. On neither side could we ascend it by keeping a little below its crest﻿—on the side of the Tiefenmatten because it was too steep, and on both sides because the dislodgment of a single block would have disturbed the equilibrium of all those which were above. Forced, therefore, to keep to the very crest of the ridge, and unable to deviate a single step either to the right or to the left, we were compelled to trust ourselves upon unsteady masses, which trembled under our tread, which sometimes settled down, grating in a hollow and ominous manner, and which seemed as if a little shake would send the whole roaring down in one great avalanche.
 I followed my leader, who said not a word, and did not rebel until we came to a place where a block had to be surmounted which lay poised across the ridge.
 
 ===Chinese===
-
 卡雷尔素来宁岩勿冰，主张取贝拉恰山头（Tête de Bella Cia）那道长坡垄上山——它向西延伸，构成注入扎德藏冰川的最后一条冰川的南界——再横切扎德藏冰川各支流的上游，到当埃朗峰多岩的西棱。我则主张沿扎德藏冰川（Glacier de Za-de-Zan）本身走完全程，从其源头的高原（我拟的路线将在那里与卡雷尔的交叉）直接取道登顶，沿覆雪的冰川坡而上，不走西棱。随我们出游的驼背人宣称赞成卡雷尔的路线，于是照此实行。
 方案的前半段顺利完成；8 月 6 日上午 10 时 30 分，我们跨骑在西棱上，高约 12,500 英尺，俯瞰蒂芬马腾冰川。看样子再有一小时便可登顶；可再一小时后我们发现命里无份。这道棱线（同我登过的大峰所有主要岩棱一样）已被霜冻彻底震碎，不过一堆垒起来的碎块。它始终狭窄，最窄处也最不稳、最难走。两侧都不能稍低于棱脊行进——蒂芬马腾一侧是因为太陡，两侧都因为碰落一块石头便会打乱其上所有石块的平衡。于是只得走棱脊正顶，左右一步都偏不得，只能把身家性命托付给摇摇晃晃的岩块：它们在脚下发颤，有时沉陷下去，发出空洞而不祥的摩擦声，仿佛再稍一晃，整垛就会轰然雪崩而下。
 我跟着领路的人，他一言不发；直到来到一处——一块巨石横跨棱线、稳踞其上，须先翻过它——我才抗命。
 
 ===Original===
-
 Carrel could not climb it without assistance, or advance beyond it until I joined him above; and as he stepped off my back on to it, I felt it quiver and bear down upon me. I doubted the possibility of another man standing upon it without bringing it down. Then I rebelled. There was no honour to be gained by persevering, or dishonour in turning from a place which was dangerous on account of its excessive difficulty. So we returned to Prerayen, for there was too little time to allow us to re-ascend by the other route, which was subsequently shown to be the right way up the mountain.
 Four days afterwards a party of Englishmen (including my friends, W. E. Hall, Crauford Grove, and Reginald Macdonald), arrived in the Valpelline, and (unaware of our attempt) on the 12th, under the skilful guidance of Melchior Anderegg, made the first ascent of the Dent d’Hérens by the route which I had proposed. This is the only mountain in the Alps which I have essayed to ascend, that has not, sooner or later, fallen to me. Our failure was mortifying, but I am satisfied that we did wisely in returning, and that if we had persevered, by Carrel’s route, another Alpine accident would have been recorded.112
 On the 7th of August we crossed the Va Cornère pass,113 and had a good look at the mountain named the Grand Tournalin as we descended the Val de Chignana. This mountain was seen from so many points, and was so much higher than any peak in its immediate neighbourhood, that it was bound to give a very fine view; and (as the weather continued unfavourable for the Matterhorn) I arranged with Carrel to ascend it the next day, and despatched him direct to the village of Val Tournanche to make the necessary preparations, whilst I, with Meynet, made a shortcut to Breuil, at the back of Mont Panquero, by a little pass locally known as the Col de Fenêtre. I rejoined Carrel the same evening at Val Tournanche, and we started from that place at a little before 5 a.m. on the 8th, to attack the Tournalin.
 Meynet was left behind for that day, and most unwillingly did the hunchback part from us, and begged hard to be allowed to come. “Pay me nothing, only let me go with you;” “I shall want but a little bread and cheese, and I won’t eat much;” “I would much rather go with you than carry things down the valley.”
 
 ===Chinese===
-
 卡雷尔没人相助爬不上它，我不先上去他也过不去；当他从我背上跨上那块石头时，我觉出它一颤，向我压下来。再来一个人站上去而它不塌，我不敢指望。于是我抗命了。在因过分艰险而危险的地方硬撑，无荣可言；就此退回，亦无辱可指。我们便返回普勒雷延：时间太少，不容我们改走另一条路线重上——后来证明那才是登此山的正路。
 四天之后，一队英国人（包括我的朋友 W·E·霍尔、克劳福德·格罗夫与雷金纳德·麦克唐纳）来到瓦佩利讷，于 12 日在梅尔希奥·安德雷格的娴熟带领下，循我提议的路线首登当埃朗峰（他们并不知道我们的尝试）。这是在阿尔卑斯诸峰之中，我试图攀登过的山里唯一一座不曾或迟或早被我拿下的山。失利令人羞恼，但我确信撤回是明智的；倘若沿卡雷尔的路线硬闯，阿尔卑斯山难记录上又要添上一笔。112
 8 月 7 日我们越过瓦科尔内雷山口，113沿希尼尼亚纳河谷下行时，好好端详了大图尔纳兰峰。此山从那么多地点可见，又远高于紧邻诸峰，注定视野极佳；（马特洪峰那边天气仍不利）我便与卡雷尔约定次日登它，遣他径去托尔南什河谷村做准备，我则偕梅内抄近路，从庞克罗山背后经一道当地人称「窗口」的山口（Col de Fenêtre）回布勒伊。当晚我在托尔南什河谷村与卡雷尔会合，8 月 8 日晨 5 时前自该村出发，进攻图尔纳兰。
 那天梅内被留下；驼背人不胜依依，苦苦哀求同往。「不要工钱，只让我跟你们去；」「我只要一点面包奶酪，吃不了多少；」「跟你们走，总比往谷里背东西强。」
 
 ===Original===
-
 Such were his arguments, and I was really sorry that the rapidity of our movements obliged us to desert the good little man.
 Carrel led over the meadows on the south and east of the bluff upon which the village of Val Tournanche is built, and then by a zigzag path through a long and steep forest, making many shortcuts, which showed he had a thorough knowledge of the ground. After we came again into daylight, our route took us up one of those little, concealed, lateral valleys which are so numerous on the slopes bounding the Val Tournanche.
 This valley, the Combe de Ceneil, has a general easterly trend, and contains but one small cluster of houses (Ceneil). The Tournalin is situated at the head of the Combe, and nearly due east of the village of Val Tournanche, but from that place no part of the mountain is visible. After Ceneil is passed it comes into view, rising above a cirque of cliffs (streaked by several fine waterfalls), at the end of the Combe. To avoid these cliffs the path bends somewhat to the south, keeping throughout to the left bank of the valley, and at about 3,500 feet above Val Tournanche, and 1,500 feet above Ceneil and a mile or so to its east, arrives at the base of some moraines, which are remarkably large considering the dimensions of the glaciers which formed them. The ranges upon the western side of the Val Tournanche are seen to great advantage from this spot; but here the path ends and the way steepens.
 When we arrived at these moraines, we had a choice of two routes. One, continuing to the east, over the moraines themselves, the debris above them, and a large snow-bed still higher up, to a kind of col or depression to the *south* of the peak, whence an easy ridge led towards the summit. The other, over a shrunken glacier on our northeast (now, perhaps, not in existence), which led to a well-marked col on the *north* of the peak, whence a less easy ridge rose directly to the highest point. We followed the first named of these routes, and in a little more than half-an-hour stood upon the Col, which commanded a most glorious view of the southern side of Monte Rosa, and of the ranges to its east, and to the east of the Val d’Ayas.
 
 ===Chinese===
-
 他说的就是这些；我们行程迅疾，只得撇下这个善良的小个子，我心里着实过意不去。
 卡雷尔领路，先走托尔南什河谷村所踞断崖的南面与东面的草坡，再经一条长长的之字陡径穿过森林，抄了许多近道，足见他对地面了如指掌。重见天日之后，路线带我们上一条隐蔽的小侧谷——这种谷在托尔南什河谷两坡上比比皆是。
 这条谷名叫瑟内伊谷，大势向东，只有一小簇房舍（瑟内伊）。图尔纳兰峰雄踞谷首，在托尔南什河谷村近正东；但从村里望不见此山任何部分。过了瑟内伊，它便出现了，在谷尽头一带崖圈（挂着几条漂亮的瀑布）之上拔起。为避开这些崖，小径略折向南，全程取谷左岸，在高出托尔南什河谷村约 3,500 英尺、高出瑟内伊约 1,500 英尺、瑟内伊以东一英里左右处，到达几道冰碛脚下——就造成它们的冰川体量而言，这些冰碛大得出奇。从这里望托尔南什河谷西侧诸脉极为有利；但小径到此为止，路陡了起来。
 到冰碛时，我们有两条路可选。一条继续向东，越过冰碛本身、其上的岩屑、再往上一大片雪原，到峰*南*一侧的鞍状凹口，由一道平缓的棱线通向峰顶。另一条越过东北方面一条退缩的冰川（如今或已不存），通到峰*北*一侧清晰的坳口，由一道稍难的棱线径上最高点。我们取第一条，稍过半小时便站上坳口，从这里望罗莎峰南麓及东西两侧群山，景色壮丽无比。
 
 ===Original===
-
 Whilst we were resting at this point a large party of vagrant chamois arrived on the summit of the mountain from the northern side, some of whom﻿—by their statuesque position﻿—seemed to appreciate the grand panorama by which they were surrounded, while others amused themselves, like two-legged tourists, in rolling stones over the cliffs. The clatter of these falling fragments made us look up. The chamois were so numerous that we could not count them, and were clustered around the summit, totally unaware of our presence. They scattered in a panic, as if a shell had burst amongst them, when saluted by the cries of my excited comrade; and plunged wildly down in several directions, with unfaltering and unerring bounds, with such speed and with such grace that we were filled with admiration and respect for their mountaineering abilities.
 The ridge that led from the Col towards the summit was singularly easy, although well broken up by frost, and Carrel thought that it would not be difficult to arrange a path for mules out of the shattered blocks; but when we arrived on the summit we found ourselves separated from the very highest point by a cleft which had been concealed up to that time. Its southern side was nearly perpendicular, but it was only fourteen or fifteen feet deep. Carrel lowered me down, and afterwards descended on to the head of my axe, and subsequently on to my shoulders, with a cleverness which was almost as far removed from my awkwardness as his own efforts were from those of the chamois. A few easy steps then placed us on the highest point. It had not been ascended before, and we commemorated the event by building a huge cairn, which was seen for many a mile, and would have lasted for many a year, had it not been thrown down by the orders of the late Canon Carrel, on account of its interrupting the sweep of a camera which he took to the lower summit in 1868, in order to photograph the panorama. According to the Italian survey, the summit of the Grand Tournalin is 6,086 feet above the village of Val Tournanche, and 11,086 feet above the sea. Its ascent (including halts) occupied us only four hours.
 I recommend the ascent of the Tournalin to any person who has a day to spare in the Val Tournanche.
 
 ===Chinese===
-
 我们正在此歇息，一大群流浪的羚羊从北面来到峰顶；有的摆出雕像般的姿势，似在品味四周的宏阔全景，有的则像两条腿的游客一样，兴致勃勃地把石头往崖下滚。落石的脆响使我们抬头。羚羊多得数不清，簇拥在峰顶四周，全然不觉我们在场。我那位激动的同伴一声呼哨，它们如遭炮击，惊散四逃，朝着几个方向狂乱地扎下去，起落稳健、落点无误，其速其姿令我们对它们的登山本领满心敬佩。
 从坳口通往峰顶的棱线出奇好走，虽然被霜震得破碎；卡雷尔认为在碎石间辟一条骡路也不难。可到得顶上，才发现与最高点之间隔着一道此前遮掩着的裂隙。它南侧近乎垂直，不过十四五英尺深。卡雷尔把我放下去，随后踩上我的镐头，再踩上我的双肩下来——那份利落与我的笨拙之差，恰如他的功夫与羚羊之差。再几步轻松的攀爬，我们便站上了最高点。此前无人到过；我们垒起一座大石堆以为纪念，许多英里外都望得见，本可存续许多年，若非后来卡雷尔教士下令把它拆倒——1868 年他把照相机带到较低顶点拍全景，石堆碍着了镜头。据意大利测量，大图尔纳兰峰峰顶高出托尔南什河谷村 6,086 英尺，高出海面 11,086 英尺。登顶（含停留）只花了我们四小时。
 我愿向凡在托尔南什河谷有一日之闲的人推荐登图尔纳兰峰。
 
 ===Original===
-
 It should be remembered, however (if its ascent is made for the sake of the view), that these southern Pennine Alps seldom remain unclouded after midday, and, indeed, frequently not later than 10 or 11 a.m. Towards sunset the equilibrium of the atmosphere is restored, and the clouds very commonly disappear.
 I advise the ascent of this mountain not on account of its height, or from its accessibility or inaccessibility, but simply for the wide and splendid view which may be seen from its summit. Its position is superb, and the list of the peaks which can be seen from it includes almost the whole of the principal mountains of the Cottian, Dauphiné, Graian, Pennine, and Oberland groups. The view has, in the highest perfection, those elements of picturesqueness which are wanting in the purely panoramic views seen from higher summits. There are three principal sections, each with a central or dominating point, to which the eye is naturally drawn. All three alike are pictures in themselves; yet all are dissimilar. In the south, softened by the vapours of the Val d’Aoste, extends the long line of the Graians, with mountain after mountain 12,000 feet and upwards in height. It is not upon these, noble as some of them are, that the eye will rest, but upon the Viso, far off in the background. In the west and towards the north the range of Mont Blanc, and some of the greatest of the Central Pennine Alps (including the Grand Combin and the Dent Blanche), form the background, but they are overpowered by the grandeur of the ridges which culminate in the Matterhorn. Nor in the east and north, where pleasant grassy slopes lead downwards to the Val d’Ayas, nor upon the glaciers and snowfields above them, nor upon the Oberland in the background, will the eye long linger, when immediately in front, several miles away, but seeming close at hand, thrown out by the pure azure sky, there are the glittering crests of Monte Rosa.
 Those who would, but cannot, stand upon the highest Alps, may console themselves with the knowledge that they do not usually yield the views that make the strongest and most permanent impressions. Marvellous some of the panoramas seen from the greatest peaks undoubtedly are; but they are necessarily without those isolated and central points which are so valuable pictorially.
 
 ===Chinese===
-
 然而应记住（若为观景而登）：这些南部彭尼内诸峰午后很少无云，实在常常 10 或 11 时之前便已入云。日落前后大气恢复平衡，云又常常散尽。
 我荐此山，不为它的高度，不为易登或难登，只为峰顶所见宽阔壮丽的景致。其位置绝佳，自其上可见的山峰，几乎囊括科蒂安、多菲内、格雷晏、彭尼内与伯尔尼高地诸群的主峰。这景色以最高的完满，具备纯粹全景式高处所缺的种种画意。它分三个主要区段，各有一个中心或主宰点，目光自然被引过去。三段各自成画，又彼此各异。南面，经瓦尔多斯塔的水汽柔化，格雷晏诸脉的长线延伸而去，山外之山高达 12,000 英尺以上。目光歇息之处不在这些山——尽管有的足够高贵——而在远处背景上的维索山。西面偏北，勃朗峰山脉与中部彭尼内诸峰之最（含大康班峰与当布朗什峰）构成背景，却敌不过收束于马特洪峰的那些棱线的雄伟。东面与北面，宜人的草坡引向瓦尔德亚斯，坡上冰川雪原、背景中的伯尔尼高地，目光都不会久驻——因为正前方数英里之外（看似近在咫尺），衬着纯青的天空，罗莎峰（Monte Rosa）灿灿的群峰正在那里。
 那些想登最高阿尔卑斯诸峰而不能的人，可以自慰：最高的峰通常给不出最强烈、最持久的印象。从最高峰上所见的全景，有的确乎神妙；但它们必然缺少那些孤立而居中的视点——画面价值正在于此。
 
 ===Original===
-
 The eye roams over a multitude of objects (each, perhaps, grand individually), and, distracted by an embarrassment of riches, wanders from one to another, erasing by the contemplation of the next the effect that was produced by the last; and when those happy moments are over, which always fly with too great rapidity, the summit is left with an impression that is seldom durable, because it is usually vague.
 No views create such lasting impressions as those which are seen but for a moment, when a veil of mist is rent in twain, and a single spire or dome is disclosed. The peaks which are seen at these moments are not, perhaps, the greatest or the noblest, but the recollection of them outlives the memory of any panoramic view, because the picture, photographed by the eye, has time to dry, instead of being blurred, while yet wet, by contact with other impressions. The reverse is the case with the bird’s-eye panoramic views from the great peaks, which sometimes embrace a hundred miles in nearly every direction. The eye is confounded by the crowd of details, and is unable to distinguish the relative importance of the objects which are seen. It is almost as difficult to form a just estimate (with the eye) of the respective heights of a number of peaks from a very high summit, as it is from the bottom of a valley. I think that the grandest and the most satisfactory standpoints for viewing mountain scenery are those which are sufficiently elevated to give a feeling of depth, as well as of height, which are lofty enough to exhibit wide and varied views, but not so high as to sink everything to the level of the spectator. The view from the Grand Tournalin is a favourable example of this class of panoramic views.
 We descended from the summit by the northern route, and found it tolerably stiff clambering as far as the Col. Thence, down the glacier, the way was straightforward, and we joined the route taken on the ascent at the foot of the ridge leading towards the east. In the evening we returned to Breuil.
 There is an abrupt rise in the valley about two miles to the north of the village of Val Tournanche, and just above this step the torrent has eaten its way into its bed and formed an extraordinary chasm, which has long been known by the name Gouffre des Busserailles.
 
 ===Chinese===
-
 目光在一大堆景物上游移（每一件或许各自雄伟），为纷繁所扰，从一件荡到另一件，对下一件的注视抹去了上一件的效果；待到那些总是飞逝太快的幸福时刻过去，人从峰顶带走的印象难得经久，因为它通常含混。
 没有哪种景色比得上雾幕豁然裂开、露出孤塔或穹顶的那一瞬所给予的更长久。那一瞬所见的峰，未必最高贵，但对它们的记忆胜过任何全景，因为眼睛摄下的画面有时间晾干，不至于还湿润着就被别的印象蹭糊。大峰上的鸟瞰全景正相反，有时四面八方各抱百里。眼睛被纷繁的细节搅乱，分辨不出所见诸物的轻重。从极高的峰顶上（凭目力）估量一群峰的相对高度，几乎同从谷底向上望一样难。我以为，观山景最壮伟、最惬意的立足点，是那些高得足以给人深之感又给人高之感、足以展现宽阔多变之景、又不至于高到把万物压平到观者脚下的地方。大图尔纳兰峰上的景色正是这类全景中的佳例。
 我们取北路下山，到坳口一段攀得相当吃力。由此下冰川一路直截，在与上山路线相接处——东向棱线的坡脚——会合。傍晚回到布勒伊。
 托尔南什河谷村以北约两英里处，谷有一陡坎；恰在坎上，急流把河床咬出一道奇特的深渊，久已得名比瑟拉耶深渊（Gouffre des Busserailles）。
 
 ===Original===
-
 We lingered about this spot to listen to the thunder of the concealed water, and to watch its tumultuous boiling as it issued from the gloomy cleft, but our efforts to peer into the mysteries of the place were baffled. In November 1865, the intrepid Carrel induced two trusty comrades﻿—the Maquignaz’s of Val Tournanche﻿—to lower him by a rope into the chasm and over the cataract. The feat required iron nerves, and muscles and sinews of no ordinary kind; and its performance alone stamped Carrel as a man of dauntless courage. One of the Maquignaz’s subsequently descended in the same way, and these two men were so astonished at what they saw, that they forthwith set to work with hammer and chisel to make a way into this romantic gulf. In a few days they constructed a rough but convenient plank gallery into the centre of the *gouffre*, along its walls; and, on payment of a franc, anyone can now enter the Gouffre des Busserailles.
 I cannot, without a couple of sections and a plan, give an exact idea to the reader of this remarkable place. It corresponds in some of its features to the gorge figured in the illustration, but it exhibits in a much more notable manner the characteristic action and extraordinary power of running water. The length of the chasm or *gouffre* is about 320 feet, and from the top of its walls to the surface of the water is about 110 feet. At no part can the entire length or depth be seen at a glance; for, although the width at some places is 15 feet or more, the view is limited by the sinuosities of the walls. These are everywhere polished to a smooth, vitreous-in-appearance surface. In some places the torrent has wormed into the rock, and has left natural bridges. The most extraordinary features of the Gouffre des Busserailles, however, are the caverns (or *marmites* as they are termed), which the water has hollowed out of the heart of the rock. Carrel’s plank path leads into one of the greatest﻿—a grotto that is about 28 feet across at its largest diameter, and 15 or 16 feet high; roofed above by the living rock, and with the torrent roaring 50 feet or thereabouts below, at the bottom of a fissure. This cavern is lighted by candles, and talking in it can only be managed by signs.
 
 ===Chinese===
-
 我们在此流连，听隐没水声的雷鸣，看它从幽暗裂口涌出时沸腾的翻滚，但窥探此地奥秘的努力都落了空。1865 年 11 月，无畏的卡雷尔说动两位可靠的伙伴——托尔南什河谷的马基尼亚兹兄弟——用绳索把他吊下深渊、悬过瀑布。此举须有铁打的神经与非凡的筋骨；仅此一役，便足以奠定卡雷尔胆气绝人的名声。随后一位马基尼亚兹也依法而下；两人对所见惊异不已，随即抡起锤凿，为这道奇幻的深渊辟一条进去的路。几天工夫，他们沿两壁修好一条粗糙而便利的木板廊道，直通*深渊*中枢；付一法郎，如今谁都可以进比瑟拉耶深渊了。
 没有两张剖面和一张平面图，我无法让读者对这处奇地有确切的概念。它的某些特征与图版中那道峡谷相仿，但远为醒目地展示了流水特有的作用与惊人的伟力。深渊（gouffre）长约 320 英尺，自壁顶至水面约 110 英尺。任何一处都不能一眼看尽全长全深：有的地方宽达 15 英尺有余，视野却被两壁的曲折所限。两壁处处被抛磨成滑亮如玻璃的表面。有几处，急流钻进岩石，留下了天然的桥。比瑟拉耶深渊最不寻常的，还是水从岩石心里掏出的洞窟（称作 marmites〔锅穴〕）。卡雷尔的木板路引入其中最大者之一：一座最大直径约 28 英尺、高 15 至 16 英尺的洞府；顶上是整块的活岩，急流在下方约 50 英尺的一道裂缝底上咆哮。洞中靠蜡烛照明，说话只能靠手势。
 
 ===Original===
-
 I visited the interior of the *gouffre* in 1869, and my wonder at its caverns was increased by observing the hardness of the hornblende out of which they have been hollowed. Carrel chiselled off a large piece, which is now lying before me. It has a highly polished, glassy surface, and might be mistaken, for a moment, for ice-polished rock. But the water has found out the atoms which were least hard, and it is dotted all over by minute depressions, much as the face of one is who has suffered from smallpox. The edges of these little hollows are *rounded*, and the whole surfaces of the depressions are polished nearly, or quite, as highly as the general surface of the fragment.114 The water has eaten more deeply into some veins of steatite than in other places, and the presence of the steatite may possibly have had something to do with the formation of the *gouffre*.
 I arrived at Breuil again after an absence of six days, well satisfied with my tour of the Matterhorn, which had been rendered very pleasant by the willingness of my guides, and by the kindliness of the natives. But it must be admitted that the inhabitants of the Val Tournanche are behind the times. Their paths are as bad as, perhaps worse than, they were in the time of De Saussure, and their inns are much inferior to those on the Swiss side.115 If it were otherwise there would be nothing to prevent the valley becoming one of the most popular and frequented of all the valleys in the Alps. As it is, tourists who enter it seem to think only about how soon they can get out of it, and hence it is much less known than it deserves to be on account of its natural attractions.
 I believe that the great hindrance to the improvement of the paths in the Italian valleys generally is the widespread impression that the innkeepers would alone directly benefit by any amelioration of their condition. To a certain extent this view is correct; but inasmuch as the prosperity of the natives is connected with that of the innkeepers, the interests of both are pretty nearly identical. Until their paths are rendered less rough and swampy, I think the Italians must submit to see the golden harvest principally reaped in Switzerland and Savoy. At the same time, let the innkeepers look to the commissariat.
 
 ===Chinese===
-
 1869 年我进过深渊内部；见到凿成这些洞窟的角闪岩之坚硬，我的惊异更增。卡雷尔凿下一大块，此刻就摆在我面前。它有着高度抛光的玻璃般表面，一时会被误认作冰磨的岩石。但水找到了最不坚硬的微粒，它满布细小的凹点，好比出过天花的面孔上的麻子。这些小凹的边缘是*圆的*，凹面的抛光程度与整块岩石的一般表面几乎或完全相同。114水在某些皂石矿脉处蚀得比别处更深；皂石的存在或许与深渊的生成不无关系。
 阔别六天之后我重抵布勒伊，对这趟环马特洪峰之行十分满意：向导们尽心，土人友善，一路甚为愉快。但须承认，托尔南什河谷的居民落在时代后面。他们的路跟德索叙尔时代一样糟，也许更糟；旅店也远逊瑞士一侧。115若非如此，这条谷毫无理由不成阿尔卑斯最热闹、游客最多的谷之一。现状却是，进谷的游客似乎一心只想早点出去，于是此谷虽天资出众，声名却远逊于所值。
 我相信，意大利诸谷道路难以改良的一大障碍，是那种普遍的成见：路一改善，直接受益的只会是旅店老板。此见在某种程度上不错；但土人的兴旺既与旅店老板相连，两家的利益实相近。在他们的路变得不那么崎岖泥泞之前，我想意大利人只好眼看金黄的收成主要落进瑞士和萨伏伊的镰刀。同时，也请旅店老板们照管好伙食供应。
 
 ===Original===
-
 Their supplies are not unfrequently deficient in quantity, and, according to my experience, very often deplorable in quality.
 I will not venture to criticise in detail the dishes which are brought to table, since I am profoundly ignorant of their constitution. It is commonly said amongst Alpine tourists that goat flesh represents mutton, and mule does service for beef and chamois. I reserve my own opinion upon this point until it has been shown what becomes of all the dead mules. But I may say, I hope, without wounding the susceptibilities of my acquaintances among the Italian innkeepers, that it would tend to smoothen their intercourse with their guests if requests for solid food were less frequently regarded as criminal. The deprecating airs with which inquiries for really substantial food are sometimes received remind me of a Dauphiné innkeeper, who remarked that he had heard a good many tourists travel in Switzerland. “Yes,” I answered, “there are a good many.” “How many?” “Well,” I said, “I have seen a hundred or more sit down at a table d’hôte.” He lifted up his hands﻿—“Why,” said he, “they would want meat every day!” “Yes, that is not improbable.” “In that case,” he replied, “*I think we are better without them.*”
 
 ===Chinese===
-
 他们的供应数量常不足，质量依我的经验更往往糟得可叹。
 端上桌的菜肴，我不敢细评，因为对其构成实在无知。阿尔卑斯游客中流行的话是：山羊肉充当羊肉，骡肉顶替牛肉与羚羊肉。死骡子最终都去了哪里，有待查明之后，我再保留己见。但我想不至于开罪意大利旅店老板中的熟人：倘若对扎实食物的索求不那么经常被视同犯罪，他们与宾客的往来定会顺滑些。有时，问一声真正顶饱的食物所迎来那副告罪的神气，令我想起多菲内的一位旅店老板。他说起听过许多游客到瑞士旅行。「是呀，」我答，「不少呢。」「多少？」「唔，」我说，「我见过一百多人同桌吃包餐呢。」他双手一举——「哎呀，」他说，「那他们岂不是天天要吃肉！」「是，这不难料。」「那样的话，」他答道，「*我看我们没有他们反倒好些。*」
 
@@ -2094,7 +2002,7 @@ The situations of the principal summits can be perceived at a glance on the map 
 
 ===Chinese===
 
-有时单是有一个夏蒙尼背夫在场，造成的干燥就如此之烈，蒸发掉的不是五分之四而是全部。我一度苦于此现象无法对付，后来终于发现：夜里拿酒瓶当枕头枕着，蒸发便全然止住。
+有时单是有一个沙莫尼背夫在场，造成的干燥就如此之烈，蒸发掉的不是五分之四而是全部。我一度苦于此现象无法对付，后来终于发现：夜里拿酒瓶当枕头枕着，蒸发便全然止住。
 凌晨 4 时，我们成一路纵队越过冰川，向一道大山槽的脚下走去——山槽从邦皮埃尔冰川上坡通到连接埃克兰峰与罗什福利奥山（Roche Faurio）的棱线最低点——罗迪埃为我们送行至此，抱着他的衣包回拉贝拉尔去了。这道山槽（couloir）是塔克特先生发现并下降过的；这里且让我们把话头回到这位功底深厚的登山家的探险上。
 1862 年，他有幸从巴黎的陆军测绘局弄到一份当时尚未出版的法国地图第 189 图幅的手抄本，手执此图，他在多菲内中部阿尔卑斯纵横扫荡，不再为辨认山峰而为难——那正是 1861 年困扰麦克唐纳先生与我的难题；他并借此指明（指得极公道）：我们把埃克兰峰同另一座山——无名峰（Pic Sans Nom）——弄混了。我们铸成此错，一半因为对山地了解不全，一半因为土人的讹传；但算不得离谱，因为这个错综的群峰，除从极少数最高峰外，几乎无从纵览全貌。
 主峰各自的位置，在本章前文那幅图上一目了然，它是 189 图幅局部的复制。山脉主棱在此段大致南北走向。北端的罗什福利奥高出海面 3,716 米，合 12,192 英尺。它同埃克兰之间的最低点（埃克兰坳）为 11,000 英尺。棱线复又抬升，到埃克兰附近越过 13,000 英尺。而该山最高峰（13,462 英尺）却偏在主棱之东，稍离主棱。
@@ -2110,7 +2018,7 @@ The lowest depression on the main ridge to the south of the Aléfroide is the Co
 
 此后棱线又降，到唐普山口附近或许已低于 11,000 英尺；但紧在该山口顶之南，棱线上有一个经法国测量人员测定为 12,323 英尺的点。此峰无名。棱线继续向南增高，至法国人称为阿莱弗鲁瓦德峰处达到极盛。当地通称阿莱弗鲁瓦德。
 此山高度有些出入。145法国人给的最高点是 3,925 米（12,878 英尺）；但塔克特先生把一台精良经纬仪搬上佩尔武峰顶（他同意前人所定高度 12,973 英尺），测得阿莱弗鲁瓦德峰顶高出他的测站 4′；两点相距 12,467 英尺，折合高差 5 米，于阿莱弗鲁瓦德有利。我 1861 年在佩尔武峰顶望过此山，就分不清两者孰高；1864 年从埃克兰峰尖顶上（下文即将讲到）望去，它竟比佩尔武还高。因此我几乎不疑心塔克特先生所信为真：阿莱弗鲁瓦德高约 13,000 英尺，而非法国人所定的 12,878。
-佩尔武山在阿莱弗鲁瓦德以东、也离主棱；无名峰（12,845 英尺）则在两山之间。后者是多菲内诸峰中最雄伟者之一，但四面受群山遮掩，除远处外难得一见，见了又常与邻峰混淆。图上漏印了它的名字，但其位置即阿莱弗鲁瓦德与佩尔武两个词之间那片几乎被冰川环抱的大块岩石。
+佩尔武峰在阿莱弗鲁瓦德以东、也离主棱；无名峰（12,845 英尺）则在两山之间。后者是多菲内诸峰中最雄伟者之一，但四面受群山遮掩，除远处外难得一见，见了又常与邻峰混淆。图上漏印了它的名字，但其位置即阿莱弗鲁瓦德与佩尔武两个词之间那片几乎被冰川环抱的大块岩石。
 主棱上阿莱弗鲁瓦德以南的最低鞍部是塞莱山口，据塔克特先生测定高 10,834 英尺。棱线旋即又升，稍南与一道近于东西走向的棱线相接。法国人给这两条棱线交点上的山起了个怪名：红牛之脊！
 
 ===Original===
@@ -2233,7 +2141,7 @@ We had now the pleasure of walking over a plain that is known by the name of the
 ===Chinese===
 
 登上终峰我们花了八个半小时还多；据邦尼先生 1862 年的测量，这段高差不过 525 英尺。150这期间停留合计不足半小时，神经与肌肉自始至终绷到极处。可以想见，寻常冰川行路的条件，在我们已算舒坦的调剂；换个时候看着吓人的，此刻都成了鸡毛蒜皮。天色已晚，雪又松软，我们却把步子放得飞快，不到四十分钟就回到了埃克兰山口。行李片刻收拾停当——还须横越一条长冰川，赶在天黑前下完两道冰瀑；于是 5 时 35 分复又开拔，吃喝一概缓议，一阵冲刺，晚 7 时 45 分出清白冰川。151 8 时 45 分下完黑冰川的冰碛，恰在天光收尽之时。克罗与我稍稍在前，事后想来实为万幸：他们正要下冰川鼻时，整个倚在冰面上的冰碛剥落，轰然泻下。
-我们于是踏上名叫卡勒夫人牧场的旷原，满地卵石大小不一，细流急溪纵横交织。每个坑看着像石头，每块石头看着像坑，我们左跌右撞，直到四肢与脾气一齐疲乏。两位同伴都是近视眼，走得尤其叫苦；无怪撞见一块从佩尔武山侧崩落的、房子大的巨岩时——方方正正一块，毫无遮拦——穆尔欢声大叫：「哦，太妙了！正是我朝思暮想的。来一个彻头彻尾的即兴露营吧。」须知此时夜空正酝酿着雷电、大雨，以及诸般妙事。
+我们于是踏上名叫卡勒夫人牧场的旷原，满地卵石大小不一，细流急溪纵横交织。每个坑看着像石头，每块石头看着像坑，我们左跌右撞，直到四肢与脾气一齐疲乏。两位同伴都是近视眼，走得尤其叫苦；无怪撞见一块从佩尔武峰侧崩落的、房子大的巨岩时——方方正正一块，毫无遮拦——穆尔欢声大叫：「哦，太妙了！正是我朝思暮想的。来一个彻头彻尾的即兴露营吧。」须知此时夜空正酝酿着雷电、大雨，以及诸般妙事。
 
 ===Original===
 
@@ -2388,7 +2296,7 @@ On June 29 I crossed the Col du Galibier to St. Michel; on the 30th, the Col de
 ===Chinese===
 
 吃食尽管向客栈买，但千万别想在里头过夜。*睡觉*是睡不成的。161 若阿纳先生说过，杀虫粉的发明者是多菲内人。我完全相信。此人幼年童年，必定时常痛感此一发明之必要。
-6 月 29 日我翻加利比耶山口到圣米歇尔；30 日翻昂孔布尔山口到穆蒂耶；7 月 1 日翻邦奥姆山口到孔塔米讷；2 日取道贝尔维尤亭到夏慕尼，在那里与亚当斯-赖利先生会合，参加几桩早已计划好的远征。
+6 月 29 日我翻加利比耶山口到圣米歇尔；30 日翻昂孔布尔山口到穆蒂耶；7 月 1 日翻邦奥姆山口到孔塔米讷；2 日取道贝尔维尤亭到沙莫尼，在那里与亚当斯-赖利先生会合，参加几桩早已计划好的远征。
 
 ## XI Passage of the Col de Triolet, and First Ascents of Mont Dolent, Aiguille de Trélatête, and Aiguille d’Argentière. / XI 翻越特里奥莱山口，首登多朗峰、特雷拉泰特峰与阿让蒂埃尖峰
 ===Original===
@@ -2407,7 +2315,7 @@ In 1861, Sheet XXII of Dufour’s great Map of Switzerland appeared. It included
 
 1864 年，很少有人亲身知晓勃朗峰山链的描绘错谬到了何等地步。此前半个世纪里，数以千计的人环游过这条山链，其间至少有*一千*人站上过它的最高峰顶；但在这一切人等之中，竟没有一个能够、愿意或可望为这座直到晚近仍被奉为欧洲之最的大山测绘成图。
 许多人知道铸成大错者不少；勃朗峰本身除北面外，四面都被画得荒唐走样，这已是恶名远扬；但在我所说的那个年代，恐怕没有一个人知道：山链两端的高度测定误差不下千英尺；有些冰川被画成了实际体量的两倍；还有些山脊与山峦，纯属子虚乌有。
-我所说的年代，整条山链只有一处经过差强人意的测绘。干这件事的不是政府（人们多半会料是政府），而是一个私人——英国的德索绪尔——已故的 J·D·福布斯。1842 年，他「对夏慕尼冰海冰川及其支冰川作了专门测绘，随后数年间又经进一步观测加以扩充，把博松冰川也纳入其中」。由这次测绘产出的地图配得上它的作者；此后在该区域的探险者们，只在其中找出些无关痛痒的差池。
+我所说的年代，整条山链只有一处经过差强人意的测绘。干这件事的不是政府（人们多半会料是政府），而是一个私人——英国的德索绪尔——已故的 J·D·福布斯。1842 年，他「对沙莫尼冰海冰川及其支冰川作了专门测绘，随后数年间又经进一步观测加以扩充，把博松冰川也纳入其中」。由这次测绘产出的地图配得上它的作者；此后在该区域的探险者们，只在其中找出些无关痛痒的差池。
 福布斯测绘的那片地方，直到 1861 年都是黑暗王国里孤独的一点亮。多双手曾可嘉地试图照亮黑暗，却劳而无功，足见众多观测者各自为战、没有一个统一的头脑指挥，力气是怎样白白抛撒的。
 1861 年，迪富尔伟大的《瑞士地图》第 XXII 幅问世。它包括勃朗峰山链属于瑞士的那一段，这一段的绘制带着迪富尔独一无二的整套地图所特有的忠实与完备，令人赞叹。
 
@@ -2424,10 +2332,10 @@ At the time that Mr. Reilly was carrying on his survey, Captain Mieulet was exe
 
 山链其余部分（约占全链五分之四）依照前代地形学者的成果绘制，与瑞士测绘人员的成品两相对照，其拙劣愈发刺眼。
 完成这项测绘需要强有力的手，而合适的人选不久便出现了。
-1863 年，已在阿尔卑斯游历数年的亚当斯-赖利先生决意尝试测绘勃朗峰山链中未经测绘的部分。他置备了一台上好的经纬仪，从福布斯在夏慕尼谷测定的基线出发，测定的点位不下两百个。他的工作之精确，可以由此判断：转了许多道弯、把观测推进了五十英里之后，他的费雷山口「落在迪富尔将军为它指定的位置两百码之内」！
+1863 年，已在阿尔卑斯游历数年的亚当斯-赖利先生决意尝试测绘勃朗峰山链中未经测绘的部分。他置备了一台上好的经纬仪，从福布斯在沙莫尼谷测定的基线出发，测定的点位不下两百个。他的工作之精确，可以由此判断：转了许多道弯、把观测推进了五十英里之后，他的费雷山口「落在迪富尔将军为它指定的位置两百码之内」！
 1863 年冬与 1864 年春，赖利先生用新得的资料绘制了一幅全新的地图。三角测定的点位之间的空隙，他依照片和自各测站所绘的一套全景素描填补。这样产出的地图较既有诸图是一个明显的进步，而且是第一幅把诸巨峰摆在正确位置上的地图。
 这件非凡的工作使我看清赖利先生是个决心与毅力非凡的人。我不抱多大指望地邀他参加对马特洪峰的新一轮进攻。他满心接受我的计划，并报我以一个反提议：让我陪他作几次他筹划中的勃朗峰山链远征。这份不成文的契约形式如下：我助你遂愿，你帮我圆梦。我热切成交——便宜全在我这一边。
-赖利先生进行测绘之时，米勒莱上校正为法国大地图的延续主持另一项测绘；因为勃朗峰山链约一半（包括整个夏慕尼谷）新近重新归了法国。
+赖利先生进行测绘之时，米勒莱上校正为法国大地图的延续主持另一项测绘；因为勃朗峰山链约一半（包括整个沙莫尼谷）新近重新归了法国。
 
 ===Original===
 
@@ -2438,10 +2346,10 @@ The frontier-line follows the main ridge. Very little of it can be seen from the
 
 ===Chinese===
 
-米勒莱上中原奉命只测到国境为止；预定刊载其成果的图幅，按全图统一的比例尺——自然界的 1/80,000——雕版。但经向最高层陈情，说把测绘延展到库马约尔大有裨益，米勒莱上旋即奉命把观测继续到山链的南侧（即意大利一侧）。依他积累的资料，一幅 1/40,000 比例尺的专门图幅旋即雕成，奉已故陆军部长朗东元帅之命于 1865 年出版。162 这幅图绘制精湛，但只含山链的中段，完整的地图仍付阙如。
+米勒莱上尉原奉命只测到国境为止；预定刊载其成果的图幅，按全图统一的比例尺——自然界的 1/80,000——雕版。但经向最高层陈情，说把测绘延展到库尔马约大有裨益，米勒莱上尉旋即奉命把观测继续到山链的南侧（即意大利一侧）。依他积累的资料，一幅 1/40,000 比例尺的专门图幅旋即雕成，奉已故陆军部长朗东元帅之命于 1865 年出版。162 这幅图绘制精湛，但只含山链的中段，完整的地图仍付阙如。
 赖利先生把他的手绘地图赠给了英国阿尔卑斯俱乐部。俱乐部决意将其出版；但在交到雕版师手中之前，作者承担起仔细修订之责。为此他计划了多次登临此前视为不可企及的高点的远征，他邀我同行的正是其中几次。163 在转到这些远征（只作简述）之前，先用几段谈谈勃朗峰山链的地形，较为方便。164
 如今这条山链分属法国、瑞士、意大利。法国得了最大的一份，瑞士得了最肥沃的一段，意大利得了最陡的一面。它享有的名声不小，虽不全然名副其实。它既无伯尔尼高地（Oberland）之美，亦无多菲内之崇高。它凭阿尔卑斯最高峰顶这一头衔招徕俗众。若把这一条摘去，山链的海拔便无足称道。事实上，除去勃朗峰本身，组成山链的诸山比伯尔尼高地与奔宁中部的群山*更*不重要。下表提供了一个便捷的比较。165
-国境线循主棱而行。从夏慕尼谷里望不见它的多少；从村子本身只能看见两小条（合计不足三英里长），即从勃朗峰顶到古特圆丘一段，以及巴尔姆山口左近一段。
+国境线循主棱而行。从沙莫尼谷里望不见它的多少；从村子本身只能看见两小条（合计不足三英里长），即从勃朗峰顶到古特圆丘一段，以及巴尔姆山口左近一段。
 
 ===Original===
 
@@ -2454,7 +2362,7 @@ The finest, as well as the highest peak in the chain (after Mont Blanc itself), 
 ===Chinese===
 
 其余全被外围山脊和次要诸山遮蔽了。
-勃朗峰本身以米亚日两条冰川、布伦瓦与巨人冰川、韦尼谷和夏慕尼谷为界。一道长棱从峰顶向北北东延展，经莫迪峰至米迪尖峰。另一道棱向北西行，经驼背山肩至古特圆丘；随后分为两支：一支继续北西至古特尖峰，另一支（属山链主棱的一部分）向西至比奥纳赛尖峰。通常登勃朗峰的两条路线就夹在这两道主棱之间——一条从夏慕尼取道大穆莱山，另一条从比奥纳赛村取道古特尖峰与古特圆丘。167
+勃朗峰本身以米亚日两条冰川、布伦瓦与巨人冰川、韦尼谷和沙莫尼谷为界。一道长棱从峰顶向北北东延展，经莫迪峰至米迪尖峰。另一道棱向北西行，经驼背山肩至古特圆丘；随后分为两支：一支继续北西至古特尖峰，另一支（属山链主棱的一部分）向西至比奥纳赛尖峰。通常登勃朗峰的两条路线就夹在这两道主棱之间——一条从沙莫尼取道大穆莱山，另一条从比奥纳赛村取道古特尖峰与古特圆丘。167
 除这两条之外，勃朗峰还从几个方向被登上过；罗盘上大概没有一个方位不能登顶。但要说有谁会发现比已知路线更容易的新路，则毫无可能。
 我相信可以这样说：1864 年初，勃朗峰山链中被登上过的只有米迪尖峰与米亚日尖峰两座。168 这两座中，后者无足轻重；前者只是刚才所提某道山棱的一段，很难看作独立于勃朗峰之外的一座山。山链中真正的大峰都被视为不可登临；而且除韦尔特峰外，我相信从未有人向它们发起过进攻。
 山链中除勃朗峰本身之外最美也最高的，是大若拉斯山（Grandes Jorasses）。其次，毫无疑问，是韦尔特峰。实际高度紧随韦尔特之后的比奥纳赛尖峰应看作勃朗峰的一部分；同样，名为德鲁瓦峰的顶点只是终于韦尔特峰的那道山棱的一段。再往下一座够格算独立山的是特雷拉泰特峰（Aiguille de Trélatête），而且它是山链西南端最重要的峰（也是最高峰），遥遥领先。
@@ -2472,7 +2380,7 @@ Several spurs run out towards the southeast from the ridge at the head of the Gl
 
 然后是阿让蒂埃尖峰，它在东北端的地位与刚才所说的山在西南端相当。其余诸尖峰相形见绌；其中有些（如多朗峰）从低处看颇有可观、似有几分分量，可一到相当高度，便纷纷缩回本来的位置。
 韦尔特峰的顶本是这些山中做我朋友之事的最佳测站之一。它高峻，位置孤立而居高临下，是俯瞰山链繁复格局的绝佳之点；但他明智地绕开了它，选翻特里奥莱山口作我们的头一遭远足。169
-7 月 7 日夜，我们睡在库维尔克勒的一些大岩石下，温度计 26.5 华氏度；8 日晨 4 时半，取直路向雅尔丹之北，随后之字斜上以缓坡度，越过塔勒弗尔冰川的上坡，向特里奥莱尖峰脚下而去。克罗仍是我的向导；赖利由夏慕尼的米歇尔·帕约之一陪同；同地的亨利·夏尔莱作我们的背夫。
+7 月 7 日夜，我们睡在库维尔克勒的一些大岩石下，温度计 26.5 华氏度；8 日晨 4 时半，取直路向雅尔丹之北，随后之字斜上以缓坡度，越过塔勒弗尔冰川的上坡，向特里奥莱尖峰脚下而去。克罗仍是我的向导；赖利由沙莫尼的米歇尔·帕约之一陪同；同地的亨利·夏尔莱作我们的背夫。
 一路是中等坡度的起伏冰原，直到通往山口的拐角处，一条陡峭的支冰川由此下泻入塔勒弗尔盆地。有克罗与帕约这样的冰上好手，上这条支冰川不在话下；晨 7 时 50 分我们登上了这所谓的山口之顶，依米勒莱图高 12,162 英尺，高出库维尔克勒营地 4,530 英尺。
 下撤先走极陡却坚实的岩石，随后走特里奥莱冰川的一条支流。背隙裂缝170 层出不穷：横贯全冰川的不少于五道，每一道都得跳过去。没有一道在尺寸上比得上皮拉特山口那道惊世的裂谷，但加在一起远远过之。「我们的命，」赖利如是说，「被背隙裂缝折磨得不成样子。」
 特里奥莱冰川源头的山棱向东南伸出几道支脊，把冰川分成几个湾。
@@ -2501,7 +2409,7 @@ We went down to Courmayeur, and on the afternoon of July 10 started from that pl
 
 然后，仿佛框在特里奥莱尖峰的巨塔与更远的若拉斯山之间，躺着我平生所见最精致的一幅画，无一例外——勃朗峰整个山块，把它积雪的大头远远抬起，高出于支撑莫迪诸峰的一列纷乱的飞扶壁之上，左侧倚着普特勒峰和俯瞰布伦瓦的褴褛尖峰群。勃朗峰的这一侧面目并不新，但从这一点看，它的*姿态*无与伦比，尽得名手裁剪之妙。……视野之广，比勃朗峰本身之上所见更远为可爱。】173
 ---
-我们下到库马约尔，7 月 10 日下午从那里出发，到蒙絮峰上扎营，以备登特雷拉泰特峰；满心指望萦绕的雾会散去。它们不散；于是我们连同一大捆稻草，把自己安顿在米亚日冰川的冰碛上、孔巴尔湖上方一点，一个僻静牧人在一块大石板下挖出的可爱小坑里。我们在那里过了夜，又过了整个第二天，既不愿开溜，也不愿贸然进雾自讨苦吃。那是一段无聊的时光，我坐立不安。赖利给我上了一堂论忍耐之美德的课，自己却往安逸里一歪，埋头读起一本黄封皮的书。「忍耐，」我恶狠狠地对他说，「对有先令小说看的家伙们是现成的；可我一本也没有；我靴子指甲缝里的泥都抠干净了，脸也搓皮了；叫我干什么好？」「去研究米亚日冰川的冰碛。」他说。我去了，一个钟头后回来。「有什么新闻？」赖利支起胳膊喊。「少得很；那是道大冰碛，比我想的还大，一道棱外又一道棱，像座设防的营地；上面还有砌过、开过枪眼的墙，仿佛为了防守。」「再去试试。」他说着往背后一倒。
+我们下到库尔马约，7 月 10 日下午从那里出发，到蒙絮峰上扎营，以备登特雷拉泰特峰；满心指望萦绕的雾会散去。它们不散；于是我们连同一大捆稻草，把自己安顿在米亚日冰川的冰碛上、孔巴尔湖上方一点，一个僻静牧人在一块大石板下挖出的可爱小坑里。我们在那里过了夜，又过了整个第二天，既不愿开溜，也不愿贸然进雾自讨苦吃。那是一段无聊的时光，我坐立不安。赖利给我上了一堂论忍耐之美德的课，自己却往安逸里一歪，埋头读起一本黄封皮的书。「忍耐，」我恶狠狠地对他说，「对有先令小说看的家伙们是现成的；可我一本也没有；我靴子指甲缝里的泥都抠干净了，脸也搓皮了；叫我干什么好？」「去研究米亚日冰川的冰碛。」他说。我去了，一个钟头后回来。「有什么新闻？」赖利支起胳膊喊。「少得很；那是道大冰碛，比我想的还大，一道棱外又一道棱，像座设防的营地；上面还有砌过、开过枪眼的墙，仿佛为了防守。」「再去试试。」他说着往背后一倒。
 
 ===Original===
 
@@ -2574,7 +2482,7 @@ It happened in this way.﻿—Reilly had a notion that the ascent of the Aiguill
 这座大*冰海*之上及其末端之所以没有冰碛，是因为没有高出冰面的岩石。185 1867 年与 1872 年，我不止一次从其边缘小山的顶上，一眼望见内陆成百上千平方英里。没有一座峰或一道棱露出冰面，也没有一块岩石卧在冰上。这个乡野被冰川*完全*覆盖；极目所望，全是冰。
 于是有证据表明：相当面积的裸露岩面是大冰碛生成之必需；冰期并不必然产生大冰碛。冰碛并非以冰川*挖掘*出的物料筑成，倒是显示了冰川搬运与排布之力。186
 ---
-我们循原路下到孔巴尔湖，187 越塞涅山口到莫泰过夜；7 月 13 日冒一场凌厉的雷暴翻通迪山口到孔塔米讷，再翻沃扎山口到夏慕尼。此地只剩两日可作远足，我们决意用来再试阿让蒂埃尖峰——八天前我们曾在它手下惨败。
+我们循原路下到孔巴尔湖，187 越塞涅山口到莫泰过夜；7 月 13 日冒一场凌厉的雷暴翻通迪山口到孔塔米讷，再翻沃扎山口到沙莫尼。此地只剩两日可作远足，我们决意用来再试阿让蒂埃尖峰——八天前我们曾在它手下惨败。
 事情是这样的。赖利有个想法：从沙尔多内山口循通向峰顶的山棱，可以完成阿让蒂埃尖峰的登顶。于是 6 日晨六点半，我们已站在那道山口顶上。
 
 ===Original===
@@ -2588,7 +2496,7 @@ The axes of Croz and Couttet went to work once more, for the slope was about as 
 ===Chinese===
 
 188 一行人有我们的朋友穆尔及其向导阿尔默，赖利及其向导弗朗索瓦·库泰，我和米歇尔·克罗。到那时为止，天气一直安稳，路也好走；可一上山口顶，我们便撞进狂怒的风里。五分钟前还暖意融融——转眼已冻透。细雪卷上半空，钻进行头的每道缝，扎在皮肤上，痛得仿佛它不是冰冷而是烧红。牙齿不由自主地打颤——说话费力；呼吸瞬间冻结；吃东西倒胃口；坐下更不可能！
-我们望向我们的山。它的面目不鼓舞人。向上的那道棱带着一根根芒刺的雪刃，两侧列着微缩的尖峰栅栏，脚下垫着厚厚的雪床，以相当的角度一面泻向萨莱诺兹冰川，一面泻向沙尔多内冰川。无论何种情形，从这条路爬上去都是一桩硬活。审慎与舒适劝我们「算了」。谨慎压倒了血气。穆尔与阿尔默翻过沙尔多内山口去奥尔西耶尔，我们其余的人折返夏慕尼方向。
+我们望向我们的山。它的面目不鼓舞人。向上的那道棱带着一根根芒刺的雪刃，两侧列着微缩的尖峰栅栏，脚下垫着厚厚的雪床，以相当的角度一面泻向萨莱诺兹冰川，一面泻向沙尔多内冰川。无论何种情形，从这条路爬上去都是一桩硬活。审慎与舒适劝我们「算了」。谨慎压倒了血气。穆尔与阿尔默翻过沙尔多内山口去奥尔西耶尔，我们其余的人折返沙莫尼方向。
 但下到半途，我们忍不住停住，回望阿让蒂埃尖峰。天空无云；风一丝也感不到、一点也看不见；才早晨八点；而正当我们面前，看见冰川的另一条支流高高伸进山里——远在沙尔多内山口之上——一条小雪槽从它源头几乎直上峰顶。这分明是该走的路线。我们折回去，朝它进发。
 冰川陡，从冰川里拔起的雪沟更陡。砍了七百级台阶。随后雪槽变得*太*陡了。我们转上它左边的岩石，终于上了棱线，所在点高出山口约 1,500 英尺。向右转，沿棱而行；走在略低于棱顶的雪上，在萨莱诺兹一侧。随后又来了风；但谁也不想回头，我们离峰顶只剩 250 英尺了。
 克罗与库泰的冰镐再度开工，因为坡已陡到雪能躺住的极限。
@@ -2629,11 +2537,10 @@ We separated upon the level part of the Glacier d’Argentière, Reilly going wi
 ===Chinese===
 
 189
-我们在阿让蒂埃冰川的平缓段上分了手：赖利带着帕约和夏尔莱取道洛尼扬与拉庞当两处牧舍；我则随克罗沿冰川右岸下到阿让蒂埃村。晚 7 时我们走进那家简陋的客栈，十分钟后便听见炮声的回响——我们的伙伴们抵达夏慕尼时鸣的礼炮。190
+我们在阿让蒂埃冰川的平缓段上分了手：赖利带着帕约和夏尔莱取道洛尼扬与拉庞当两处牧舍；我则随克罗沿冰川右岸下到阿让蒂埃村。晚 7 时我们走进那家简陋的客栈，十分钟后便听见炮声的回响——我们的伙伴们抵达沙莫尼时鸣的礼炮。190
 
 ## XII The Moming Pass﻿—Zermatt / 第十二章 莫曼山口——采尔马特
 ===Original===
-
 > “A daring leader is a dangerous thing.”
 
 On July 10, Croz and I went to Sierre, in the Valais, via the Col de Balme, the Col de la Forclaz, and Martigny. The Swiss side of the Forclaz is not creditable to Switzerland. The path from Martigny to the summit has undergone successive improvements in these latter years, but mendicants permanently disfigure it.
@@ -2642,7 +2549,6 @@ From Sierre we went up the Val d’Anniviers to Zinal, to join our former compan
 He was awaiting us, and we immediately proceeded up the valley, and across the foot of the Zinal Glacier to the Arpitetta Alp, where a chalet was supposed to exist in which we might pass the night. We found it at length,193 but it was not equal to our expectations. It was not one of those fine timbered chalets, with huge overhanging eaves, covered with pious sentences carved in unintelligible characters.
 
 ===Chinese===
-
 > 「大胆的领队是件危险的东西。」
 
 7 月 10 日，克罗与我经巴尔姆山口、福尔克拉兹山口与马尔蒂尼前往瓦莱州的锡永。福尔克拉兹的瑞士一侧，瑞士拿不出体面。从马尔蒂尼到山顶的小径近年屡经改良，但乞儿们把它永久地毁了容。
@@ -2651,34 +2557,30 @@ He was awaiting us, and we immediately proceeded up the valley, and across the f
 他已在那里等我们；我们立即沿谷而上，越过齐纳尔冰川脚下，到阿尔皮泰塔高山牧场，据说那里有间牧屋可以过夜。我们好歹找到了，193却大失所望。它不是那种大木料、宽出檐、檐下刻满看不懂的敬神字句的漂亮牧屋。
 
 ===Original===
-
 It was a hovel, growing, as it were, out of the hillside; roofed with rough slabs of slaty stone; without a door or window; surrounded by quagmires of ordure, and dirt of every description.
 A foul native invited us to enter. The interior was dark; but, when our eyes became accustomed to the gloom, we saw that our palace was in plan about 15 by 20 feet. On one side it was scarcely five feet high, and on the other was nearly seven. Upon this side there was a raised platform, about six feet wide, littered with dirty straw and still dirtier sheepskins. This was the bedroom. The remainder of the width of the apartment was the parlour. The rest was the factory. Cheese was the article which was being fabricated, and the foul native was engaged in its manufacture. He was garnished behind with a regular cowherd’s one-legged stool, which gave him a queer, uncanny look when it was elevated in the air as he bent over into his tub; for the making of his cheese required him to blow into a tub about ten minutes at a time. He then squatted on his stool to gain breath, and took a few whiffs at a short pipe; after which he blew away more vigorously than before. We were told that this procedure was necessary. It appeared to us to be nasty. It accounts, perhaps, for the flavour possessed by certain Swiss cheeses.
 Big, black, and leaden-coloured clouds rolled up from Zinal, and met in combat on the Moming Glacier with others which descended from the Rothhorn. Down came the rain in torrents, and crash went the thunder. The herd-boys hurried under shelter, for the frightened cattle needed no driving, and tore spontaneously down the Alp as if running a steeplechase. Men, cows, pigs, sheep, and goats forgot their mutual animosities, and rushed to the only refuge on the mountain. The spell was broken which had bound the elements for some weeks past, and the cirque from the Weisshorn to Lo Besso was the theatre in which they spent their fury.
 A sullen morning succeeded an angry night. We were undecided in our council whether to advance or to return down the valley. Good seemed likely to overpower bad; so, at 5:40, we left the chalet en route for our pass [amidst the most encouraging assurances from all the people on the Alp that we need not distress ourselves about the weather, as it was not possible to get to the point at which we were aiming].
 
 ===Chinese===
-
 它是个窝棚，像从山坡上长出来的；顶上盖着粗石板；没有门也没有窗；四围是粪污与种种肮脏的泥沼。
 一个邋遢的土人请我们进去。屋内昏暗；待眼睛习惯了黑暗，才看清我们的宫殿约莫 15×20 英尺见方。一侧高不足五英尺，另一侧将近七英尺。高的一侧有个高台，约六英尺宽，乱堆着脏草与更脏的羊皮——这是卧室。余下的宽度是客厅；再剩下的便是作坊。正在制造的商品是奶酪，那土人正忙于此道。他屁股后面挂着一枚正宗牧牛人的独腿凳；他俯身到桶上时，凳子翘到半空，使他显出一副古怪邪气的模样——他的奶酪工序要求他每回往桶里吹上十来分钟的气。随后他蹲上凳子喘气，抽几口短烟斗，然后吹得比先前更起劲。据说此工序必不可少。在我们看来实在恶心。某些瑞士奶酪的风味，或许正由此而来。
 大团铅灰的黑云从齐纳尔方向滚上来，与罗特峰下来的云在莫曼冰川上空交锋。大雨瓢泼而下，雷声炸裂。牧童们赶忙躲避——受惊的牛群无须驱赶，自发地冲下牧场，如同跑越野障碍赛。人、牛、猪、羊、山羊尽释前嫌，一齐涌向山上唯一的避难所。束缚诸元素数周的符咒破除了，从魏斯峰到洛贝索的整个环谷，成了它们发泄怒火的剧场。
 一夜暴雨，换来一个阴沉的晨。队中会议进退未决。眼见天将转好；于是 5 时 40 分，我们离开牧屋踏上去山口的路〔阿尔皮泰塔牧场上众人齐声打气，叫我们不必为天气操心，因为我们绝无可能到得了目的地〕。
 
 ===Original===
-
 194
 Our course led us at first over ordinary mountain slopes, and then over a flat expanse of glacier. Before this was quitted, it was needful to determine the exact line which was to be taken. We were divided betwixt two opinions. I advocated that a course should be steered due south, and that the upper plateau of the Moming Glacier should be attained by making a great detour to our right. This was negatived without a division. Almer declared in favour of making for some rocks to the southwest of the Schallhorn, and attaining the upper plateau of the glacier by mounting them. Croz advised a middle course, up some very steep and broken glacier. Croz’s route seemed likely to turn out to be impracticable, because much step-cutting would be required upon it. Almer’s rocks did not look good; they were, possibly, unassailable. I thought both routes were bad, and declined to vote for either of them. Moore hesitated, Almer gave way, and Croz’s route was adopted.
 He did not go very far, however, before he found that he had undertaken too much, and after [glancing occasionally round at us, to see what we thought about it, suggested that it might, after all, be wiser to take to the rocks of the Schallhorn]. That is to say, he suggested the abandonment of his own and the adoption of Almer’s route. No one opposed the change of plan, and, in the absence of instructions to the contrary, he proceeded to cut steps across an ice-slope towards the rocks.
 Let the reader now cast his eye upon the map of the Valley of Zermatt, and he will see that when we quitted the slopes of the Arpitetta Alp, we took a southeasterly course over the Moming Glacier. We halted to settle the plan of attack shortly after we got upon the ice. The rocks of the Schallhorn, whose ascent Almer recommended, were then to our southeast. Croz’s proposed route was to the southwest of the rocks, and led up the southern side of very steep and broken glacier.195 The part he intended to traverse was, in a sense, undoubtedly practicable. He gave it up because it would have involved too much step-cutting. But the part of this glacier which intervened between his route and Almer’s rocks was, in the most complete sense of the word, impracticable. It passed over a continuation of the rocks, and was broken in half by them.
 
 ===Chinese===
-
-194 我们的路线起初走寻常的山坡，随后上一片平坦的冰原。离开冰原之前，须定下确切的走线。我们分成两派意见。我主张取正南，向右兜个大弯上莫曼冰川的高原。未经表决即遭否决。阿尔默主张奔沙尔峰西南的几处岩石，由那里上冰川高原。克罗则折中，取一条又陡又碎的冰川上行。克罗那条路看着多半走不通，因为要劈太多冰阶；阿尔默的岩石看着不佳，或许根本不可攀。我认为两条都不好，谁也不投。穆尔犹豫，阿尔默让步，克罗的路线遂获通过。
+194
+我们的路线起初走寻常的山坡，随后上一片平坦的冰原。离开冰原之前，须定下确切的走线。我们分成两派意见。我主张取正南，向右兜个大弯上莫曼冰川的高原。未经表决即遭否决。阿尔默主张奔沙尔峰西南的几处岩石，由那里上冰川高原。克罗则折中，取一条又陡又碎的冰川上行。克罗那条路看着多半走不通，因为要劈太多冰阶；阿尔默的岩石看着不佳，或许根本不可攀。我认为两条都不好，谁也不投。穆尔犹豫，阿尔默让步，克罗的路线遂获通过。
 然而他没走多远便发觉担子太重，〔不时回头瞟我们一眼，看看我们的意思，然后提议：到底还是取沙尔峰的岩石为妙〕。也就是说，他提议放弃自己的、改走阿尔默的路线。无人反对易帜；未接相反指令，他便动手在一道冰坡上劈阶，斜向岩石去。
 现在请读者看一眼采尔马特河谷地图：离开阿尔皮泰塔牧场坡地后，我们取东南向，越过莫曼冰川。上冰不久便停下商定进攻方案。阿尔默推荐的沙尔峰岩石当时在我们的东南。克罗拟走的路线在岩石的西南，沿一条又陡又碎的冰川南侧而上。195他打算横切的那一段，就某种意义说固然可行；他放弃它是因为要劈的冰阶太多。但介于他的路线与阿尔默的岩石之间的那段冰川，就这词的最完备意义而言是不可行的：它要越过岩石的延续部分，被从中剖成两半。
 
 ===Original===
-
 The upper portion was separated from the lower portion by a long slope of ice that had been built up from the debris of the glacier which had fallen from above. The foot of this slope was surrounded by immense quantities of the larger avalanche blocks. These we cautiously skirted, and when Croz halted they had been left far below, and we were halfway up the side of the great slope which led to the base of the ice-wall above.
 Across this ice-slope Croz now proceeded to cut. It was executing a flank movement in the face of an enemy by whom we might be attacked at any moment. The peril was obvious. It was a monstrous folly. It was foolhardiness. A retreat should have been sounded.196
 “I am not ashamed to confess,” wrote Moore in his Journal, “that during the whole time we were crossing this slope my heart was in my mouth, and I never felt relieved from such a load of care as when, after, I suppose, a passage of about twenty minutes, we got on to the rocks and were in safety.﻿ ﻿… I have never heard a positive oath come from Almer’s mouth, but the language in which he kept up a running commentary, more to himself than to me, as we went along, was stronger than I should have given him credit for using. His prominent feeling seemed to be one of *indignation* that we should be in such a position, and self-reproach at being a party to the proceeding; while the emphatic way in which, at intervals, he exclaimed, ‘Quick; be quick,’ sufficiently betokened his alarm.”
@@ -2686,7 +2588,6 @@ It was not necessary to admonish Croz to be quick. He was fully as alive to the 
 We got to the rocks in safety, and if they had been doubly as difficult as they were, we should still have been well content.
 
 ===Chinese===
-
 上下两段之间，隔着一道长长的冰坡——它由上方坠落的冰川碎屑堆积而成。坡脚堆围着巨量的雪崩大块。我们小心绕过它们；克罗停下时，它们已被抛在下方老远，我们已在那道通往上方冰壁脚下的大坡的半腰。
 克罗现在开始横切这道冰坡。这等于在随时可能开火的敌人面前侧翼行军。危险一望而知。这是天大的愚蠢，是莽撞。本该鸣金收兵。196
 「我不怕承认，」穆尔在日记里写道，「横穿这道坡的全部时间里，我的心都提到了嗓子眼；约莫二十分钟之后踏上岩石、脱离险境时，才卸下那副重担，那份轻松我从未有过。……我从没听阿尔默嘴里吐过一句正经的脏话，但一路上他自言自语式的连篇评述，比我料想他敢用的字眼更重。他的主情绪似乎是*愤懑*——愤懑我们竟落到这般境地，又自责成了此举的共谋；而他不时那声斩钉截铁的『快；快点』，足以见其惊惶。」
@@ -2694,46 +2595,40 @@ We got to the rocks in safety, and if they had been doubly as difficult as they 
 我们安全到了岩石上；纵使它们再难上一倍，我们也心满意足了。
 
 ===Original===
-
 We sat down and refreshed the inner man; keeping our eyes on the towering pinnacles of ice under which we had passed; but which, now, were almost beneath us. Without a preliminary warning sound, one of the largest﻿—as high as the Monument at London Bridge﻿—fell upon the slope below. The stately mass heeled over as if upon a hinge (holding together until it bent 30 degrees forwards), then it crushed out its base, and, rent into a thousand fragments, plunged vertically down upon the slope that we had crossed! Every atom of our track, that was in its course, was obliterated; all the new snow was swept away, and a broad sheet of smooth, glassy ice, showed the resistless force with which it had fallen.
 It was inexcusable to follow such a perilous path, but it is easy to understand why it was taken. To have retreated from the place where Croz suggested a change of plan, to have descended below the reach of danger, and to have mounted again by the route which Almer suggested, would have been equivalent to abandoning the excursion; for no one would have passed another night in the chalet on the Arpitetta Alp. “Many,” says Thucydides, “though seeing well the perils ahead, are forced along by fear of dishonour﻿—as the world calls it﻿—so that, vanquished by a mere word, they fall into irremediable calamities.” Such was nearly the case here. No one could say a word in justification of the course which was adopted; all were alive to the danger that was being encountered; yet a grave risk was deliberately﻿—although unwillingly﻿—incurred, in preference to admitting, by withdrawal from an untenable position, that an error of judgment had been committed.
 After a laborious trudge over many species of snow, and through many varieties of vapour﻿—from the quality of a Scotch mist to that of a London fog﻿—we at length stood on the depression between the Rothhorn and the Schallhorn.197 A steep wall of snow was upon the Zinal side of the summit; but what the descent was like on the other side we could not tell, for a billow of snow tossed over its crest by the western winds, suspended o’er Zermatt with motion arrested, resembling an ocean-wave frozen in the act of breaking, cut off the view.
 
 ===Chinese===
-
 我们坐下犒劳五脏，眼睛盯住方才从其下经过的那一排高耸的冰塔——此刻它们几乎已在我们脚下。毫无预兆的声响，最大的一座——同伦敦桥纪念碑一般高——砸到了下面的坡上。那庄严的庞然大物像装着铰链似的倾侧（拄到前弯 30 度才散架），随即压塌了自己的基座，碎作千块，直坠到我们方才横过的坡上！路线中当其道的一段被扫除净尽；新雪尽数刮走，一面宽阔平滑、光亮如镜的冰，显出它坠落时那不可抗拒之力。
 循这样一条险路而行无可原谅，但为何仍走它，却不难明白。倘若从克罗提议改道之处撤退，退到危险所不及之处再循阿尔默的路线上来，无异于放弃这次出行：谁也不肯在阿尔皮泰塔的牧屋里再过一夜。「许多人」，修昔底德说，「虽看清前面的危险，却被所谓耻辱——世人是这样称呼它的——逼着往前，以致败给一个字眼，坠入无可挽救的灾难。」此地情形正是如此。没有人能为所取的路线说一句开脱的话；人人都明白身临的危险；然而那重大的风险还是被甘愿地——尽管不情愿地——担了下来，只因为不肯从不守之地撤出、承认判断失误。
 踏过千般雪、穿过多样的雾——从苏格兰雾的成色到伦敦雾的成色——我们终于站上罗特峰与沙尔峰之间的鞍部。197顶上齐纳尔一侧是一道陡雪墙；另一侧的下坡什么样子却看不见：西风把一团雪浪抛上山顶，悬在采尔马特上空凝然不动，恰似一道在破浪一瞬被冻住的海浪，遮断了视线。
 
 ===Original===
-
 198
 Croz﻿—held hard in by the others, who kept down the Zinal side﻿—opened his shoulders, flogged down the foam, and cut away the cornice to its junction with the summit; then boldly leaped down, and called on us to follow him.
 It was well for us now that we had such a man as leader. An inferior or less daring guide, would have hesitated to enter upon the descent in a dense mist; and Croz himself would have done right to pause had he been less magnificent in physique. He acted, rather than said, “Where snow lies fast, there man can go; where ice exists, a way may be cut; it is a question of power; I have the power﻿—all you have to do is to follow me.” Truly, he did not spare himself, and could he have performed the feats upon the boards of a theatre that he did upon this occasion, he would have brought down the house with thunders of applause. Here is what Moore wrote in *his* Journal.
 [The descent bore a strong resemblance to the Col de Pilatte, but was very much steeper and altogether more difficult, which is saying a good deal. Croz was in his element, and selected his way with marvellous sagacity, while Almer had an equally honourable and, perhaps, more responsible post in the rear, which he kept with his usual steadiness.﻿ ﻿… One particular passage has impressed itself on my mind as one of the most nervous I have ever made. We had to pass along a crest of ice, a mere knife-edge﻿—on our left a broad crevasse, whose bottom was lost in blue haze, and on our right, at an angle of 70°, or more, a slope falling to a similar gulf below. Croz, as he went along the edge, chipped small notches in the ice, in which we placed our feet, with the toes well turned out, doing all we knew to preserve our balance. While stepping from one of these precarious footholds to another, I staggered for a moment. I had not really lost my footing; but the agonised tone in which Almer, who was behind me, on seeing me waver, exclaimed, “Slip not, sir!” gave us an even livelier impression than we already had of the insecurity of the position.﻿ ﻿… One huge chasm, whose upper edge was far above the lower one, could neither be leaped nor turned, and threatened to prove an insuperable barrier. But Croz showed himself equal to the emergency.
 
 ===Chinese===
-
-198 克罗——被走在齐纳尔一侧的众人死死拽住——张开肩膀，鞭散雪沫，一路把雪檐劈到与峰顶相接处，然后纵身跃下，唤我们跟上。
+198
+克罗——被走在齐纳尔一侧的众人死死拽住——张开肩膀，鞭散雪沫，一路把雪檐劈到与峰顶相接处，然后纵身跃下，唤我们跟上。
 此刻有这样的人领头，是我们的造化。换个次一等、少一分胆气的向导，进这浓雾中的下坡必得犹豫；便连克罗，若非体魄如此雄伟，停下来也不为过。他用行动而非言语说：「雪积得牢处，人便过得去；有冰在，便可劈出路来；这是个力气问题；我有这力气——你们只管跟上。」他确实不吝惜自己；他这回的功夫若在戏院的戏台上施展出来，满堂彩声定如雷动。穆尔在*他的*日记里是这样写的。
 〔下坡与皮拉特山口颇为相似，但陡得多、也难得多——这话分量不轻。克罗如鱼得水，选路的神妙令人叹服；阿尔默殿后，同样光荣而也许责任更重，以他一贯的沉稳恪守其位。……有一段特别的地方，铭刻在我的记忆里，是我平生最捉心吊胆的一段。我们须沿一道冰脊行走，薄如刀刃——左侧一道宽冰裂缝，底端消失在蓝色的雾里；右侧一道 70° 乃至更陡的坡，泻入同样深不可测的渊。克罗沿棱而行，在冰上凿出一个个小缺口，我们把脚放进去，脚趾极力外撇，使出浑身解数保住平衡。从这样一个悬乎的落脚点迈向下一个时，我晃了一晃。脚其实没有失稳；但身后阿尔默见我摇晃时那声痛苦的呼喊——「别滑，先生！」——给我们那本已十足的脚下虚浮之感，又添了三分。……有一道巨大的裂隙，上缘远高出下缘，跳不过也绕不过，眼看要成不可逾越的障碍。但克罗显出他当得起这危局。
 
 ===Original===
-
 Held up by the rest of the party, he cut a series of holes for the hands and feet, down and along the almost perpendicular wall of ice forming the upper side of the schrund. Down this slippery staircase we crept, with our faces to the wall, until a point was reached where the width of the chasm was not too great for us to drop across. Before we had done, we got quite accustomed to taking flying leaps over the schrunds.﻿ ﻿… To make a long story short; after a most desperate and exciting struggle, and as bad a piece of ice-work as it is possible to imagine, we emerged on to the upper plateau of the Hohlicht Glacier.]
 The glimpses which had been caught of the lower part of the Hohlicht Glacier were discouraging, so it was now determined to cross over the ridge between it and the Rothhorn Glacier. This was not done without a good deal of trouble. Again we rose to a height exceeding 12,000 feet. Eventually we took to the track of the despised Triftjoch, and descended by the well-known, but rough, path which leads to that pass; arriving at the Monte Rosa hotel at Zermatt at 7:20 p.m. We occupied nearly twelve hours of actual walking in coming from the chalet on the Arpitetta Alp (which was 2½ hours above Zinal), and we consequently found that the Moming pass was not the shortest route from Zinal to Zermatt, although it was the most direct.
 ---
 Two dozen guides﻿—good, bad, and indifferent; French, Swiss, and Italian﻿—can commonly be seen sitting on the wall on the front of the Monte Rosa hotel; waiting on their employers, and looking for employers; watching new arrivals, and speculating on the number of francs which may be extracted from their pockets. The Messieurs﻿—sometimes strangely and wonderfully dressed﻿—stand about in groups, or lean back in chairs, or lounge on the benches which are placed by the door. They wear extraordinary boots, and still more remarkable headdresses. Their peeled, blistered, and swollen faces are worth studying. Some, by the exercise of watchfulness and unremitting care, have been fortunate enough to acquire a fine raw sienna complexion. But most of them have not been so happy. They have been scorched on rocks, and roasted on glaciers. Their cheeks﻿—first puffed, then cracked﻿—have exuded a turpentine-like matter, which has coursed down their faces, and has dried in patches like the resin on the trunks of pines.
 
 ===Chinese===
-
 由全队托住，他在构成裂隙上壁的近乎垂直的冰墙上，凿出一串手脚之窝，向下、沿墙而进。我们面朝冰壁，从这道滑溜溜的阶梯上蹭下去，直到裂隙宽度降到可以跳落的地方。到后来，我们已经颇为惯于对着裂隙一跃而过。……长话短说：经过一场最玩命、最扣人的苦斗，蹚过一段想象得到的最糟的冰上活计，我们登上了霍赫利希特冰川的高原。〕
 霍赫利希特冰川下段惊鸿一瞥，所见令人气短，于是决定改翻它与罗特峰冰川之间的棱线。这也不是轻而易举。我们又升到 12,000 英尺以上。终于踏上受我们轻视的特里夫特山口的辙迹，循那条通往山口的熟而崎岖的小径而下；晚 7 时 20 分抵达采尔马特的蒙特罗萨旅馆。从阿尔皮泰塔牧屋（高出齐纳尔两小时半）到旅馆，实际步行近十二小时；于是我们发现：莫曼山口虽最直捷，却不是齐纳尔到采尔马特最短的路。
 ---
 两打向导——好的、坏的、不好不坏的；法国的、瑞士的、意大利的——照例坐在蒙特罗萨旅馆前脸的墙上；伺候着雇主，物色着雇主；打量新到的客人，估算能从他们口袋里採出几法郎。先生们——衣着有时怪诞得出奇——成群站着，或仰在椅子里，或倚在门边的长凳上。他们穿着非同寻常的靴子，头上戴着更非同寻常的行头。他们那剥了皮、起了疱、肿起的两脸，值得研究。有的靠时刻小心、不懈保养，幸运地挣得一身漂亮的原赭色。但多数没有这份福气。他们在岩石上烤过，在冰川上炙过。两颊——先是肿，后是裂——渗出松节油似的脂膏，淌了一脸，斑斑地干结，像松树干上的树脂。
 
 ===Original===
-
 They have removed it, and at the same time have pulled off large flakes of their skin. They have gone from bad to worse﻿—their case has become hopeless﻿—knives and scissors have been called into play; tenderly, and daintily, they have endeavoured to reduce their cheeks to one, uniform hue. It is not to be done. But they have gone on, fascinated, and at last have brought their unhappy countenances to a state of helpless and complete ruin. Their lips are cracked; their cheeks are swollen; their eyes are bloodshot; their noses are peeled and indescribable.
 Such are the pleasures of the mountaineer! Scornfully and derisively the last comer compares the sight with his own flaccid face and dainty hands; unconscious that he too, perhaps, will be numbered with those whom he now ridicules.
 There is a frankness of manner about these strangely-apparelled and queer-faced men, which does not remind one of drawing-room, or city life; and it is good to see﻿—in this clubroom of Zermatt﻿—those cold bodies, our too-frigid countrymen, regele together when brought into contact; and it is pleasant to witness the hearty welcome given to the newcomers by the host and his excellent wife.199
@@ -2741,7 +2636,6 @@ There is a frankness of manner about these strangely-apparelled and queer-faced 
 I left this agreeable society to seek letters at the post. They yielded disastrous intelligence, and my holiday was brought to an abrupt termination. I awaited the arrival of Reilly (who was convoying stores for the attack on the Matterhorn) only to inform him that our arrangements were upset; and then travelled home, day and night, as fast as express trains would carry me.
 
 ===Chinese===
-
 他们把脂膏抹去，同时也撕下大片大片的皮。于是每况愈下——病入膏肓——刀子剪子一齐上阵；小心翼翼、精细入微地想把两颊修成浑然一色。修不成。可他们入了迷，一味修下去，终于把那张不幸的脸修到不可救药、彻底崩坏。唇是裂的；颊是肿的；眼是红的；鼻是剥了皮的，其状不可名状。
 登山人的乐趣便是如此！最后来的人轻蔑地哂笑着，把眼前这些同自己松泡泡的脸蛋、娇嫩嫩的双手相比；浑然不觉或许不出几日，他也要厕身于此刻所嘲笑的这批人中间。
 这些衣着古怪、面目奇异的人身上有种直率的做派，令人想不起客厅或城市生活；在这座采尔马特的俱乐部里，看着我们那些冷血的同胞——平日过分冷淡的英国人——一经接触便打成一片，实在令人愉快；看店主和他贤惠的妻子199向新来者致以热诚的欢迎，也叫人欢喜。
@@ -2750,7 +2644,6 @@ I left this agreeable society to seek letters at the post. They yielded disastro
 
 ## XIII The First Ascent of the Grand Cornier / XIII 首登大科尔尼耶峰
 ===Original===
-
 > “Ye crags and peaks, I’m with you once again!
 
 …   ﻿ ﻿…   ﻿ ﻿…     Methinks I hear
@@ -2762,7 +2655,6 @@ And bid your tenant welcome to his home
 Again!”﻿ ﻿…
 
 ===Chinese===
-
 > 「峭壁与群峰啊，我又与你们同在！
 
 ……  ……  ……  我仿佛听见
@@ -2774,7 +2666,6 @@ Again!”﻿ ﻿…
 ！」……
 
 ===Original===
-
 Our career in 1864 had been one of unbroken success, but the great ascent upon which I had set my heart was not attempted, and, until it was accomplished, I was unsatisfied. Other things, too, influenced me to visit the Alps once more. I wished to travel elsewhere, in places where the responsibility of direction would rest with myself alone. It was well to know how far my judgment in the choice of routes could be relied upon.
 The journey of 1865 was chiefly undertaken, then, to find out to what extent I was capable to select a way over mountainous country. The programme which was drawn up for this journey was rather ambitious, since it included almost all of the great peaks which had not then been ascended; but it was neither lightly undertaken nor hastily executed. All pains were taken to secure success. Information was sought from those who could give it, and the defeats of others were studied, that their errors might be avoided. The results which followed came not so much, perhaps, from luck, as from forethought and careful calculation.
 For success does not, as a rule, come by chance, and when one fails there is a reason for it. But when any notable, or so-called brilliant thing is done, we are too apt to look upon the success alone, without considering how it was attained. Whilst, when men fail, we inquire why they have not succeeded. So failures are frequently more instructive than successes, and the disappointments of some become profitable to others.
@@ -2782,7 +2673,6 @@ Up to a certain point, the programme was completely and happily carried out. Not
 In the course of the past five seasons my early practices were revolutionised. My antipathy to snow was overcome, and my predilection for rocks was modified.
 
 ===Chinese===
-
 1864 年我们的战绩一路全胜，但我心仪的那次伟大登顶尚未尝试；一日不成，我一日不安。旁的事也促我再赴阿尔卑斯。我想去别处走走，到领路之责全在我一人肩上的地方去。弄清我择路的判断究竟靠得住几分，不无益处。
 于是，1865 年之行的主要目的，是考察我在山地择路的能力到底几许。为这趟旅行拟就的计划颇为雄心勃勃，因为它几乎包括当时尚未被登上过的全部巨峰；但它既非轻率承担，亦非仓促执行。为保成功，一切苦心都用尽了。向能提供情报的人打探消息，研究旁人的败绩，以求避免他们的错误。随之而来的成果，与其说来自运气，不如说来自深谋远算。
 成功照例不靠偶然；人一失败，必有缘由。可每逢一件显赫的、所谓辉煌的事做成了，我们太容易只看成功本身，不问它是怎样得来的；而人一失败，我们倒要追问何以不成。所以失败往往比成功更有教益，一些人的失望成了另一些人的进益。
@@ -2790,19 +2680,16 @@ In the course of the past five seasons my early practices were revolutionised. M
 过去五个季度，我早年的做法被彻底革新。我对雪的厌恶克服了，对岩石的偏爱也收敛了。
 
 ===Original===
-
 Like all those who are not mountaineers born, I was, at the first, extremely nervous upon steep snow. The snow seemed bound to slip, and all those who were upon it to go along with it. Snow of a certain quality is undoubtedly liable to slip when it is at a certain inclination.200 The exact states which are dangerous, or safe, it is not possible to describe in writing. That is only learnt by experience, and confidence upon snow is not really felt until one has gained experience. Confidence gradually came to me, and as it came so did my partiality for rocks diminish. For it was evident, to use a common expression, that it paid better to travel upon snow than over rocks. This applies to snow-beds pure and simple, or to snow which is lying over glacier; and in the selection of routes it has, latterly, always been my practice to look for the places where snow-slopes, or snow-covered glaciers, extend highest upon mountains.201
 It is comparatively seldom, however, that an ascent of a great mountain can be executed exclusively over snow and glacier. Ridges peep through which have to be surmounted. In my earlier scramblings I usually took to, or was taken upon, the summits (or arêtes) of the ridges, and a good many mountaineers habitually take to them on principle, as the natural and proper way. According to my experience, it is seldom well to do so when any other course is open. As I have already said, and presently shall repeat more particularly, the crests of all the main ridges of the great peaks of the Alps are shattered and cleft by frost; and it not unfrequently happens that a notch in a ridge, which appears perfectly insignificant from a distance, is found to be an insuperable barrier to farther progress; and a great detour, or a long descent, has to be made to avoid the obstacle. When committed to an arête one is tied, almost always, to a particular course, from which it is difficult to deviate. Much loss of time generally results if any serious obstruction occurs upon it.
 But it rarely happens that a great alpine peak is seen that is cut off abruptly, in all directions, from the surrounding snows and glaciers. In its gullies snow will cling, although its faces may be too steep for the formation of permanent snow-beds.
 
 ===Chinese===
-
 像所有非天生登山者一样，我起初在陡雪上紧张万分。雪仿佛注定要滑，雪上的人注定随它同去。某种质地的雪在某种坡度上确实易于滑坠。200 危险或安全的种种确切状态，无法用笔墨描述；唯有经验能教会人，而不到手熟，雪上的信心并非真信心。信心渐渐来到我身上，随着它而来的，是我对岩石偏爱的消退。因为用一句常言说，走雪显然比走岩划算。这适用于纯粹的雪层，或覆在冰川上的雪；在择路上，寻找雪坡或覆雪冰川在山上伸展最高之处，后来一直是我的做法。201
 然而，一条大山的登顶几乎全然取道冰雪，终究少见。山脊会探出头来，非翻不可。早年的攀行里，我通常走上（或被带上）山脊的顶（即刃脊）；不少登山者也惯于原则上走刃脊，视之为天然正道。依我的经验，但凡另有路线可走，走刃脊很少有好处。如我已说、稍后还要细说的：阿尔卑斯诸巨峰的主棱棱顶，无不遭霜冻碎裂剖开；山脊上一道远望毫不起眼的凹口，常被发现是再进不得的天堑；为绕开障碍，不是大迂回，便是长下撤。一上刃脊，人几乎总被锁死在一条特定的路线上，难以偏离；一旦遇着严重梗阻，往往误时多多。
 但是，一座阿尔卑斯巨峰四面临空、与周围的雪和冰川齐齐斩断，也不多见。它的沟槽里总挂着雪，哪怕崖面陡得存不住常年的雪层。
 
 ===Original===
-
 The merits of these snow-gullies (or couloirs) have been already pointed out,202 and it is hardly necessary to observe, after that which was just now said about snow, that ascents of snow-gullies (with proper precautions) are very much to be preferred to ascents of rocky arêtes.
 By following the glaciers, the snow-slopes above, and the couloirs rising from them, it is usually possible to get very close to the summits of the great peaks in the Alps. The final climb will, perhaps, necessarily be by a rocky arête. The less of it the better.
 It occasionally occurs that considerable mountain slopes, or faces, are destitute of snow-gullies. In that case it will, very likely, be best to adhere to the faces (or to the gullies or minor ridges upon them) rather than to take to the *great* ridges. Upon a face one can move to the right or to the left with more facility than upon the crest of a ridge; and when a difficulty is arrived at, it is, consequently, less troublesome to circumvent.
@@ -2811,16 +2698,14 @@ We inspected all of these mountains from neighbouring heights before entering up
 The 13th of June 1865 I spent in the Valley of Lauterbrunnen with the Rev. W. H.
 
 ===Chinese===
-
 这些雪沟（即雪槽）的好处已在前文指出；202 而鉴于方才关于雪的一番话，无须再说：登雪沟（加以适当防范）远胜于登岩石刃脊。
 沿冰川、再沿其上的雪坡、再沿由此拔起的雪槽走，通常能直抵阿尔卑斯诸巨峰的峰顶近旁。最后的攀登或许非走一道岩石刃脊不可。越少越好。
 偶尔也有相当大的山坡或崖面全无雪沟。那种情形下，多半以贴崖面（或面上沟槽、次级山脊）为上，而不取*大*山脊。在崖面上，人左右腾挪比在棱顶上便利；一旦遇到难点，绕行也就省事得多。
 选定 1865 年所取的路线时，我先找冰川与积雪伸进目标山（或待翻山脊）最高之处；再找积雪更上的沟槽；最后，凡可行，从沟槽源头改走崖面而非刃脊，完成登顶。大科尔尼耶峰（Grand Cornier，13,022）、当布朗什峰（14,318）、大若拉斯山（13,700）、韦尔特峰（13,540）、吕伊内特峰（12,727）和马特洪峰（14,780）的登顶，全是这么完成的；此外还有后文将提到的各次远足。出发前选定的路线，每一次都被不折不扣地遵循了。
 动手攀登之前，我们先从邻近高处把这每座山察看一遍。我向向导们讲解拟走的路线，（路线稍复杂时）还在纸上画出草图，以免误会。少数几次他们提了改动，每一次路线都经充分讨论。工作的*执行*归向导们，我很少干预或插手。
-1865 年 6 月 13 日，我与 W·H·霍克牧师及向导克里斯蒂安、乌尔里希·劳埃纳在劳特布龙嫩谷度过；14 日偕克里斯蒂安·阿尔默和约翰·滕勒翻彼得斯格拉特，前往瓦莱的图尔特曼（Tourtemagne）。滕勒就此结账辞去，因为米歇尔·克罗和弗朗茨·比纳正等着我。
+1865 年 6 月 13 日，我与 W·H·
 
 ===Original===
-
 Hawker and the guides Christian and Ulrich Lauener; and on the 14th crossed the Petersgrat with Christian Almer and Johann Tännler to Turtman (Tourtemagne) in the Valais. Tännler was then paid off, as Michel Croz and Franz Biener were awaiting me.
 It was not possible to find two leading guides who worked together more harmoniously than Croz and Almer. Biener’s part was subordinate to theirs, and he was added as a convenience rather than as a necessity. Croz spoke French alone; Almer little else than German. Biener spoke both languages, and was useful on that account; but he seldom went to the front, excepting during the early part of the day, when the work was easy, and he acted throughout more as a porter than as a guide.
 The importance of having a reserve of power on mountain expeditions cannot be too strongly insisted upon. We always had some in hand, and were never pressed, or overworked, so long as we were together. Come what might, we were ready for it. But by a series of chances, which I shall never cease to regret, I was first obliged to part with Croz, and then to dismiss the others; and so, deviating from the course that I had deliberately adopted, which was successful in practice because it was sound in principle, became fortuitously a member of an expedition that ended with the catastrophe which brings this book, and brought my scrambles amongst the Alps, to a close.203
@@ -2829,13 +2714,13 @@ On the 16th we left Zinal at 2:30 a.m., having been for a moment greatly surpri
 
 ===Chinese===
 
+霍克牧师及向导克里斯蒂安、乌尔里希·劳埃纳在劳特布龙嫩谷度过；14 日偕克里斯蒂安·阿尔默和约翰·滕勒翻彼得斯格拉特，前往瓦莱的图尔特曼（Tourtemagne）。滕勒就此结账辞去，因为米歇尔·克罗和弗朗茨·比纳正等着我。
 再找不出两个配合得比克罗与阿尔默更融洽的主力向导。比纳的角色居于从属，添他更多为方便而非必需。克罗只说法语；阿尔默除德语几不会别的。比纳两种语言都会，因此有用；但他很少打头，除非在每日早段活计轻松之时；他自始至终更像背夫而非向导。
 山地远足中留有余力之要紧，怎样强调都不为过。我们在一起时手头总有余力，从不窘迫，从不透支。无论来什么，我们都应付得了。但由于一连串我将终生引憾的变故，我先不得不与克罗分手，随后又辞退其他人；就这样，偏离了我深思熟虑并因原则可靠而实践有效的那条路线，机缘凑巧地加入了一场远征——它以一场灾难收场，为本书、也为我的阿尔卑斯攀行画上了句号。203
 6 月 15 日我们从图尔特曼到茨迈登，翻福尔切塔山口去齐纳尔。我们在山口顶上绕上左近的高处察看大科尔尼耶峰，我决定与它的北面不相为谋。
 16 日晨 2 时半离开齐纳尔——客栈登记簿上的一条记录叫我们惊愕了一小下204——沿齐纳尔冰川上攀，为便于观察，对山基远远绕行，渐渐兜到它的南面，方才望见一条上山的路。205 8 时半，我们登上大科尔尼耶峰与当布朗什峰之间向东泻下的冰川高原；从这里，路线一望即明。我们（如地图所示）向北横过冰川，驶向朝东下降的山脊；登上雪坡夺下该脊，循之直上峰顶——十二点半之前已站在顶上。
 
 ===Original===
-
 From first to last the route was almost entirely over snow.
 The ridges leading to the north and to the south from the summit of the Grand Cornier, exhibited in a most striking manner the extraordinary effects that may be produced by violent alternations of heat and cold. The southern one was hacked and split into the wildest forms; and the northern one was not less cleft and impracticable, and offered the droll piece of rock-carving which is represented in the illustration. Some small blocks actually tottered and fell before our eyes, and, starting others in their downward course, grew into a perfect avalanche, which descended with a solemn roar on to the glaciers beneath.
 It is natural that the great ridges should present the wildest forms﻿—not on account of their dimensions, but by reason of their positions. They are exposed to the fiercest heat of the sun, and are seldom in shadow as long as it is above the horizon. They are entirely unprotected, and are attacked by the strongest blasts and by the most intense cold. The most durable rocks are not proof against such assaults. These grand, apparently solid﻿—eternal﻿—mountains, seeming so firm, so immutable, are yet ever changing and crumbling into dust. These shattered ridges are evidence of their sufferings. Let me repeat that every principal ridge of every great peak in the Alps amongst those I have seen has been shattered in this way; and that every summit, amongst the rock-summits upon which I have stood, has been nothing but a piled-up heap of fragments.
@@ -2844,7 +2729,6 @@ The wear and tear does not cease even in winter, for these great ridges are neve
 The rockfalls which are continually occurring upon all rock mountains (such as are referred to in Chapter II and Chapter IV) are, of course, caused by these powers.
 
 ===Chinese===
-
 自始至终，路线几乎全在雪上。
 从大科尔尼耶峰顶通向南北的两道山脊，以最触目的方式展示了冷热剧变所能产生的惊人数果。南脊被劈砍碎裂成最狂野的形状；北脊的开裂与不可行不遑多让，还献上了插图中那件滑稽的岩石雕刻。几块小石头当真在我们眼前摇摇欲坠、翻身落下，又带动旁的石块同下，滚成一场不折不扣的雪崩，肃然轰鸣着泻向下面的冰川。
 大山脊呈现最狂野的形状是自然的——不为体量，而缘位置。它们暴露于太阳最烈的酷热，只要日头在地平线上，便少有荫蔽；它们毫无遮护，遭最强的狂风与最烈的严寒攻击。最耐久的岩石也经不起这样的攻伐。这些宏伟的、貌似坚实——万古不移——的大山，看似那样牢固、那样不可变易，却无时不在变化、碎为齑粉。这些碎裂的山脊便是它们受难的证词。容我再说一遍：我所见过的阿尔卑斯每一座巨峰的每一道主棱，无不这样碎裂；我站过的每一座岩石峰顶，无不是一堆垒起来的碎块。
@@ -2853,7 +2737,6 @@ The rockfalls which are continually occurring upon all rock mountains (such as a
 石山上层出不穷的落石（第二、第四章曾述及）当然正是这些力量的作为。
 
 ===Original===
-
 No one doubts it; but one never believes it so thoroughly as when the quarries are seen from which their materials have been hewn; and when the germs, so to speak, of these avalanches have been seen actually starting from above.
 These falls of rock take place from two causes. First, from the heat of the sun detaching small stones or rocks which have been arrested on ledges or slopes and bound together by snow or ice. I have seen such released many times when the sun has risen high; fall gently at first, gather strength, grow in volume, and at last rush down with a cloud trailing behind, like the dust after an express train. Secondly, from the freezing of the water which trickles, during the day, into the clefts, fissures, and crannies. This agency is naturally most active in the night, and then, or during very cold weather, the greatest falls take place.207
 When one has continually seen and heard these falls, it is easily understood why the glaciers are laden with moraines. The wonder is, not that they are sometimes so great, but that they are not always greater. Irrespective of lithological considerations, one knows that this debris cannot have been *excavated* by the glaciers. The moraines are *borne* by glaciers, but they are *born* from the ridges. They are generated by the sun, and delivered by the frost. “Fire,” it is well said in Plutarch’s life of Camillus, “is the most active thing in nature, and all generation is motion, or at least, with motion; all other parts of matter without warmth lie sluggish and dead, and crave the influence of heat as their life, and when that comes upon them, they immediately acquire some active or passive qualities.”208
@@ -2861,7 +2744,6 @@ If the Alps were granted a perfectly invariable temperature, if they were no lon
 When rocks are covered up by a sheet of glacier they do enjoy an almost invariable temperature. The extremes of summer and winter are unknown to rocks which are so covered up﻿—a range of a very few degrees is the most that is possible underneath the ice.209 There is, *then*, little or no disintegration from unequal expansion and contraction. Frost, *then*, does not penetrate into the heart of the rock, and cleave off vast masses.
 
 ===Chinese===
-
 无人怀疑这一点；但只有亲眼见过采出这些物料的采石场、亲眼见过这些雪崩的「胚芽」从上方真正启程，人才信得彻底。
 这些落石出自两个成因。其一，太阳的热量使被雪或冰黏结在岩檐坡面上的小石块松脱。我多次见过它们在日头升高时获释：起初轻轻坠落，渐渐蓄势增重，最后裹着一线尘云冲下，像特快列车身后的烟尘。其二，白昼渗进裂缝、罅隙和孔穴的水冻结。这一作用夜里自然最活跃；最大规模的落石便发生在那时，或严寒天气里。207
 屡见屡闻这些崩落之后，冰川何以满载冰碛，便不难理解了。可怪的不是它们有时那样大，而是它们何不更大。撇开岩石学不谈，谁都知道这些碎屑不可能是冰川*挖掘*出来的。冰碛由冰川*驮运*，却从山脊*降生*。太阳生它，霜冻娩它。「火，」普鲁塔克《卡米卢斯传》里的名言说得好，「是自然界最活跃之物；一切生成皆是运动，或至少随运动而来；物质中其他无温的部分，一律僵卧而死，唯乞热之为其生命；热一临到，它们便即刻获得某种或主动或被动的品性。」208
@@ -2869,7 +2751,6 @@ When rocks are covered up by a sheet of glacier they do enjoy an almost invariab
 岩石被一层冰川盖住时，确实享有一个几乎不变的气温。夏冬两季的极端，被覆盖的岩石一概不知——冰下可能有的温差，至多不出几度。209 于是，因胀缩不均而起的崩解微乎其微。于是，霜冻钻不进岩石的心脏，劈不下大块的体积。
 
 ===Original===
-
 The rocks, *then*, sustain grinding instead of cleaving. Atoms, *then*, come away instead of masses. Fissures and overhanging surfaces are bridged, for the ice cannot get at them;210 and after many centuries of grinding have been sustained, we still find numberless angular surfaces (in the lee sides) which were fashioned before the ice began to work.
 The points of difference which are so evident between the operations of heat, cold, and water, and those of glaciers upon rocks, are as follow. The former take advantage of cracks, fissures, joints, and soft places; the latter do not. The former can work *underneath* overhanging masses; the latter cannot. The effects produced by the former continually *increase*, because they continually expose fresh surfaces by forming new cracks, fissures, and holes. The effects which the latter produce constantly *diminish*, because the area of the surfaces operated upon becomes less and less, as they become smoother and flatter.
 What can one conclude, then, but that sun, frost, and water, have had infinitely more to do than glaciers with the fashioning of mountain-forms and valley-slopes? Who can refuse to believe that powers which are at work everywhere, which have been at work always, which are so incomparably active, capable, and enduring, must have produced greater effects than a solitary power which is always local in its influence, which has worked, *comparatively*, but for a short time, which is always slow and feeble in its operations, and which constantly diminishes in intensity?
@@ -2878,7 +2759,6 @@ Yet there are some who refuse to believe that sun, frost, and water have played 
 My reverie was interrupted by Croz observing that it was time to be off. Less than two hours sufficed to take us to the glacier plateau below (where we had left our baggage); three-quarters of an hour more placed us upon the depression between the Grand Cornier and the Dent Blanche (Col du Grand Cornier212); and at 6 p.m. we arrived at Abricolla. Croz and Biener hankered after milk, and descended to a village lower down the valley; but Almer and I stayed where we were, and passed a chilly night on some planks in a half-burnt chalet.213
 
 ===Chinese===
-
 于是，岩石受碾磨而非劈裂。于是，下来的是原子而非块体。裂缝与悬面被冰桥护住，因为冰够不着它们；210 历经许多世纪的碾磨，我们仍在（背流面）寻见无数棱角犹在的面孔——它们成形于冰开工之前。
 热、冷、水与冰川在岩石上的作为，其分别昭然若揭：前者钻裂缝、罅隙、节理和软处的空子；后者不钻。前者能在悬体*底下*作业；后者不能。前者的效果不断*增大*，因为它不断以新裂缝、新罅隙、新孔穴揭出新的表面。后者的效果不断*减小*，因为作业的表面积随着越磨越平滑而越来越小。
 除此之外还能得出什么结论呢？山的形状与谷的坡，日、霜与水所成就的，岂非远多于冰川？处处都在做工、从来都在做工、如此无与伦比地活跃、能干而持久的伟力，其成就岂能不超过那唯一的影响总限于一方、*比较地*只工作了短短一瞬、作业永远迟缓乏力、且强度不断衰减的力？
@@ -3054,7 +2934,7 @@ I gave it up for four reasons. 1.
 
 我们按时回到那间凄凉的牧屋，无饭无菜上床——口粮吃光了；人人一肚子闷气——简直可以说是恶气——唯一一致的是齐声欺负比纳。
 19 日晨 7 时，我们第三次出发去当埃朗山口。天气晴好，看着昨晚干下的种种蠢事，脾气渐渐都平了。比纳那条摇晃的路其实不算坏；坏在克罗，他从头一步就偏离正路，画出整整一个半圆，等我们叫停他时，我们正面对阿布里科拉——出发的地方。阿尔默开局极有分寸，只是走得太久，越过了正路。我拦下他们时（因为我们在向西南走），我们已经上了太白峰很高一段！最后那次方向是对的：我们实际已站在口顶，再走十码就该下坡了！不消说，倘若在恰当的时机——也就是雾一落下来的当口——看一眼罗盘，一切麻烦本可避免。事后再看，它只会在我们走*错*时告诉我们，别的用处甚微。
-自阿布里科拉步行六个半小时，我们抵达采尔马特，塞勒殷勤的接待使众人尽复旧欢。20 日我们翻特奥杜尔山口，自口顶岔上特奥杜尔峰（11,391）去察看我为登马特洪峰新拟的一条路线。续述我们的行止之前，须停一停，说明为何弃西南棱线的老路而另提新途。
+自阿布里科拉步行六个半小时，我们抵达采尔马特，赛勒殷勤的接待使众人尽复旧欢。20 日我们翻泰奥杜尔山口，自口顶岔上泰奥杜尔峰（11,391）去察看我为登马特洪峰新拟的一条路线。续述我们的行止之前，须停一停，说明为何弃西南棱线的老路而另提新途。
 马特洪峰可分为三段。221第一段朝茨穆特冰川，看去——实际上也——完全无从进击；第二段朝东，俨然不可企及的化身；第三段朝布勒伊，看着尚不算全然无望。我以往历次尝试皆取这最后一面。可以记得：循西南棱线试登此山的，不止我一个，还有霍金斯先生、廷德尔教授以及托尔南什河谷的猎手们。那么，为何放弃一条已被证明到某一点为止可行的路线呢？
 我放弃它，理由有四。1.
 
@@ -3067,7 +2947,7 @@ Several years passed away before I shook myself clear of my early and false impr
 ===Chinese===
 
 我日益不爱走岩棱，转而偏爱雪坡与岩面（见第十三章）。2. 因为我确信，气象上的意外（我们已数次败于它）还会一再发生222（见第五、七章）。3. 因为我查明东坡是个天大的欺人之相——它看去近乎垂直，实际角度几乎不到 40°。4. 因为我亲自观察到山体地层向西西南倾斜。这四条中的前两条，前文已说尽，无须再赘；后两条却必须补几句。先说为什么多数人对东坡陡度的印象夸张至此。
-从采尔马特望马特洪峰，是（近乎）从东北望。朝东的那面遂既非侧影亦非正脸，而是近乎两者之间，于是看着比实际为陡。到采尔马特的游客多数要上里费尔山或戈尔纳格拉特，从那两处看山自然愈发陡峻，因为东坡（即所能见的几乎全部）被更接近正面地看去。从里费尔旅馆看，坡面似有 70°。游客若继续南行、翻过特奥杜尔山口，在某一处恰在东坡正前方，那时它简直像是绝对的垂直。肯从侧面研究此坡、以纠正这些错误印象的人寥寥；多数人离开时对这一侧的险峻抱着大错而夸张的观念，只因他们从单一视点考虑了问题。
+从采尔马特望马特洪峰，是（近乎）从东北望。朝东的那面遂既非侧影亦非正脸，而是近乎两者之间，于是看着比实际为陡。到采尔马特的游客多数要上里费尔山或戈尔纳格拉特，从那两处看山自然愈发陡峻，因为东坡（即所能见的几乎全部）被更接近正面地看去。从里费尔旅馆看，坡面似有 70°。游客若继续南行、翻过泰奥杜尔山口，在某一处恰在东坡正前方，那时它简直像是绝对的垂直。肯从侧面研究此坡、以纠正这些错误印象的人寥寥；多数人离开时对这一侧的险峻抱着大错而夸张的观念，只因他们从单一视点考虑了问题。
 好几年过去，我才摆脱关于马特洪峰这一侧陡度的早期错误印象。首先我注意到，东坡上有些地方积雪终年不化。我说的不是雪槽里的雪，而是附图版画上可见的那些可观雪坡，约在坡面半腰。
 
 ===Original===
@@ -3128,7 +3008,7 @@ We started at 5:45 a.m. on June 21, and followed the route of the Breuiljoch230
 
 ===Chinese===
 
-面对他们明白的勉强，我暂且让步；我们登上特奥杜尔峰去察看一条替代路线——它大半在雪上，我指望它会比东坡更合他们的意。
+面对他们明白的勉强，我暂且让步；我们登上泰奥杜尔峰去察看一条替代路线——它大半在雪上，我指望它会比东坡更合他们的意。
 马特洪峰上有一道巨大的山槽，从塞尔万冰川直上东南棱线高处。229我提议先登到它的顶，再越过东南棱转入东坡。这将使我们与本章前图版画中东坡正中那道大雪坡的坡脚齐平。然后斜穿雪坡，目标是东北棱线上的雪——同一版画上离峰顶约半英寸处。余下的路程取山北面雪岩相间的破碎岩石。克罗一点即通，认为方案可行；细节议定，我们下到布勒伊。驼背吕克·梅内被召来，欣然复任其帐篷搬运夫的旧职；法夫尔的厨房随即忙碌起来，备办三日口粮——我打算用三天办这件事：第一夜宿在山槽顶端的岩石上；第二天冲顶并返回帐篷；第三天回布勒伊。
 6 月 21 日晨 5 时 45 分出发，循布勒伊约赫路线230走了三小时。山槽已在望中，我们直角折向它。越走近，它看着越顺眼。槽内雪颇多，角度显然很小，至少三分之一的路程似乎易如反掌。槽底雪上几处可疑的痕迹提示这里不乏落石；为稳妥计，我们偏到一侧，借崖壁掩护上行，停下来观望有没有东西下来。没有落石，我们便沿其右即北侧上，时而劈雪成阶，时而走岩石。上午 10 点前不久
 
@@ -3156,7 +3036,7 @@ We at once made a straight track for Mr. Morshead’s pass231 (which was the mo
 这样的慌乱，我在山边此前此后都未再见。
 这种跳弹把戏我是头一回见识。它当然起因于山槽拐了弯、落石转过弯之前已获高速。直槽里想必永远遇不到。规矩如前文所说（见第十章）：落石沿槽心而下，人走侧壁便可置身事外。
 登这道山槽趣味寥寥而风险绝大，我们万众一心地背它而去。于是问题来了：「怎么办？」我提议攀我们上方的岩石，表决的结果是不可能。我以为众人对；但不亲眼证实不甘心，亲自爬上去裁夺。几分钟我就被逼停：我的大军溃散了——只有那小驼背紧跟不舍，脸上掛着满脸笑，肩上扛着帐篷；克罗落后些，仍盯着他的先生；阿尔默在百英尺下的岩石上捧着脸坐着；比纳无影无踪。「下来，下来，」克罗喊道，「没用的。」我终于转身，信了他说的是实情。我的小计划就此泡汤，我们退回原方案。
-我们立刻取直线奔莫斯黑德山口231（这是去赫尔尼利最直的路，我们打算宿在那儿，为攻东坡养精蓄锐），12 时 30 分上了口顶。谁知意外受阻：那山口整个不见了！一道陡直的岩壁把我们同富尔格冰川隔开——冰川退缩得厉害，下去已不可能。最后这一小时，云不断从南面上来；此刻已围住我们，风也刮紧了。众人挤作一团，主张撇开此山。阿尔默问得率直有余、客气不足：「您为什么不去登一座*登得上去*的山呢？」「不可能，」比纳帮腔。「先生，」克罗说，「翻到那边去要损失三天，而且多半成不了。
+我们立刻取直线奔莫斯黑德山口231（这是去赫恩利最直的路，我们打算宿在那儿，为攻东坡养精蓄锐），12 时 30 分上了口顶。谁知意外受阻：那山口整个不见了！一道陡直的岩壁把我们同富尔格冰川隔开——冰川退缩得厉害，下去已不可能。最后这一小时，云不断从南面上来；此刻已围住我们，风也刮紧了。众人挤作一团，主张撇开此山。阿尔默问得率直有余、客气不足：「您为什么不去登一座*登得上去*的山呢？」「不可能，」比纳帮腔。「先生，」克罗说，「翻到那边去要损失三天，而且多半成不了。
 
 ===Original===
 
@@ -3165,8 +3045,8 @@ I cannot but regret that the counsels of the guides prevailed. If Croz had not u
 
 ===Chinese===
 
-您要登的是勃朗峰山脉诸峰，我相信登得成。可我要是在这儿耗掉这几天，就没法陪您登了：27 日我必须到夏蒙尼。」他的话有分量，说得我犹豫。往后的活计料想格外吃重，我正指望他那两条铁臂。雪落了下来；此事就此定局，我下令撤退。我们回到布勒伊，续至托尔南什河谷村过夜；次日经夏蒂永，再沿奥斯塔河谷到库马约尔。
-向导们的主意占了上风，我不能不引以为憾。倘若克罗没说那番好心话，他如今或许还活着。他按时在夏蒙尼与我们分手；但造化弄人，三周后我们又在采尔马特重逢；再过两天，他就在我们 6 月 21 日听他劝告而退的那座山上，在我眼前殒命。
+您要登的是勃朗峰山脉诸峰，我相信登得成。可我要是在这儿耗掉这几天，就没法陪您登了：27 日我必须到沙莫尼。」他的话有分量，说得我犹豫。往后的活计料想格外吃重，我正指望他那两条铁臂。雪落了下来；此事就此定局，我下令撤退。我们回到布勒伊，续至托尔南什河谷村过夜；次日经夏蒂永，再沿奥斯塔河谷到库尔马约。
+向导们的主意占了上风，我不能不引以为憾。倘若克罗没说那番好心话，他如今或许还活着。他按时在沙莫尼与我们分手；但造化弄人，三周后我们又在采尔马特重逢；再过两天，他就在我们 6 月 21 日听他劝告而退的那座山上，在我眼前殒命。
 
 ## XVI The Valley of Aosta, and Ascent of the Grandes Jorasses / XVI 奥斯塔谷，兼登大若拉斯山
 ===Original===
@@ -3766,9 +3646,9 @@ Had things gone as they ought, within six hours more we should have been at Cham
 > 「人乐于信其所愿。」
 
 近来，自由思想的登山家们养成了这样的习惯：从阿尔卑斯山的一面上去，从另一面下来，再把这条路称作山口。这思想混乱，可以看出是缺乏技术教育所致的思想散漫之果。正统的信徒憎恶这类异端，并满意地看到：天意常常罚这些贪心的人迷途夜宿。信众都知道，山口必须开*在*山*之间*，而非越其顶。他们的信条宣称：任何两山之间*必有*一口；他们相信，造出巨峰的目的——巨峰特别受命承担的职分——就是指引人当走的路。这才是正信，此外无他。
-6 月 26 日我们出发，想为严格正统的山口再添一个。我们的指望多于预期：想找出一条从库马约尔到夏蒙尼、比热昂山口更快的路——后者是当时所知翻越勃朗峰主脉最易、最快、最直的山口。317我对结果的疑虑，使我们赶在凌晨 12 时 40 分这个不寻常的时辰动身。4 时 30 分过普雷迪巴尔牧屋，随后一段循我们登多朗峰时踩出的辙迹，越过同名冰川（见第十一章）。8 时 1 刻到冰川源头，也是全程唯一陡坡的脚下。
+6 月 26 日我们出发，想为严格正统的山口再添一个。我们的指望多于预期：想找出一条从库尔马约到沙莫尼、比热昂山口更快的路——后者是当时所知翻越勃朗峰主脉最易、最快、最直的山口。317我对结果的疑虑，使我们赶在凌晨 12 时 40 分这个不寻常的时辰动身。4 时 30 分过普雷迪巴尔牧屋，随后一段循我们登多朗峰时踩出的辙迹，越过同名冰川（见第十一章）。8 时 1 刻到冰川源头，也是全程唯一陡坡的脚下。
 这是山口的至美典型。群山间有一道豁口，两侧各峙一峰（多朗峰与特里奥莱针峰）。一线窄雪通到两峰之间的最低点，豁口外的蓝天分明说：一到此地，你便开始下行。我们埋头赶路，10 时 15 分上了口顶。
-倘若诸事顺遂，再过六小时我们本该到了夏蒙尼。另一侧我们知道有一道山槽，与我们方才上来的这道遥相对应。它若雪满便万事大吉。偏偏满的是冰。
+倘若诸事顺遂，再过六小时我们本该到了沙莫尼。另一侧我们知道有一道山槽，与我们方才上来的这道遥相对应。它若雪满便万事大吉。偏偏满的是冰。
 
 ===Original===
 
@@ -3777,8 +3657,8 @@ Croz was tied up with our good Manilla rope, and the whole 200 feet were paid ou
 
 ===Chinese===
 
-领队的克罗翻到另一侧察看，回报说总能想法子下去；但从他斧声里我听得出那「想法子」是什么成色，便安下心来素描，笃定*我*这一小时内派不上用场。我所见的都画进了版画：一座尖锥般的针峰（无名），全脉最尖者之一，左侧衬着特里奥莱针峰；（大概是）原状花岗岩的古怪岩块，别扭地戳出雪外；一道巨大的雪檐垂着粗大的冰凌，不时崩落一枝，顺我们上来的坡面出溜而下。阿让蒂耶尔一侧我什么也看不见。
-克罗拴上我们那根上好的马尼拉麻绳；整根 200 英尺放尽之前，他的活计没有停过。两小时不歇的苦干之后，他得以把自己锚在右边的岩石上。随后他解绳，绳子收上来，比纳拴上绳尾，下去与同伴会合。我在阿尔默旁边这才有了立足之地，初次看到另一侧的景象。生平第一次，我俯瞰一道千英尺有余的坡，以约 50° 的角度斜立，从顶到底是一整面冰。没有岩石、没有峭壁截断它；任何东西掷下去，都一无拦阻地直泻到阿让蒂耶尔冰川的高度。那条高贵的冰川的整个盆地铺陈脚下，彼侧收束于阿让蒂耶尔针峰的棱线也尽收眼底。但我承认没心思看风景——实在无暇享受这种奢侈。我下完冰阶与众人会合，我们三人轻手轻脚收绳，接阿尔默下来。他的位置不令人羡慕，但他下得沉稳，仿佛一辈子都在 50° 冰坡上度过。程序重复：克罗再度上前，极为老练地借我们右侧崖壁上凸出的岩石。200 英尺绳又到了头，我们又一次挨个而下。从此点起，可以单靠岩石攀下约 300 英尺；随后岩石变成直壁，约下午 2 时 30 分，我们停下来吃饭——那是最后一块能坐的地方。
+领队的克罗翻到另一侧察看，回报说总能想法子下去；但从他斧声里我听得出那「想法子」是什么成色，便安下心来素描，笃定*我*这一小时内派不上用场。我所见的都画进了版画：一座尖锥般的针峰（无名），全脉最尖者之一，左侧衬着特里奥莱针峰；（大概是）原状花岗岩的古怪岩块，别扭地戳出雪外；一道巨大的雪檐垂着粗大的冰凌，不时崩落一枝，顺我们上来的坡面出溜而下。阿尔让蒂埃尔一侧我什么也看不见。
+克罗拴上我们那根上好的马尼拉麻绳；整根 200 英尺放尽之前，他的活计没有停过。两小时不歇的苦干之后，他得以把自己锚在右边的岩石上。随后他解绳，绳子收上来，比纳拴上绳尾，下去与同伴会合。我在阿尔默旁边这才有了立足之地，初次看到另一侧的景象。生平第一次，我俯瞰一道千英尺有余的坡，以约 50° 的角度斜立，从顶到底是一整面冰。没有岩石、没有峭壁截断它；任何东西掷下去，都一无拦阻地直泻到阿尔让蒂埃尔冰川的高度。那条高贵的冰川的整个盆地铺陈脚下，彼侧收束于阿尔让蒂埃尔峰的棱线也尽收眼底。但我承认没心思看风景——实在无暇享受这种奢侈。我下完冰阶与众人会合，我们三人轻手轻脚收绳，接阿尔默下来。他的位置不令人羡慕，但他下得沉稳，仿佛一辈子都在 50° 冰坡上度过。程序重复：克罗再度上前，极为老练地借我们右侧崖壁上凸出的岩石。200 英尺绳又到了头，我们又一次挨个而下。从此点起，可以单靠岩石攀下约 300 英尺；随后岩石变成直壁，约下午 2 时 30 分，我们停下来吃饭——那是最后一块能坐的地方。
 
 ===Original===
 
@@ -3815,7 +3695,7 @@ The Col Dolent is not likely to compete with the Col du Géant, and I would reco
 
 这样的事故实在太多；而其发生，照例可归因于表面不见危险而生的麻痹。
 我不相信按寻常方式用绳，能在冰坡上提供丝毫*真正的*保障；也不认为冰爪有什么益处。肯尼迪先生好意赠过我一副，其中一只已制版印出。它们是我所见这一族中最好的品种；但只有在全然用不着它们的地方（也就是绝无失足可能之处）穿在脚上，我才觉得自在；而在冰坡上，无论给什么我也不肯穿。人若没有冰里一个好台阶可站，这一切身外之助统统无用；有了那个台阶，靴子上几枚钉子之外，再无所求。
-阿尔默与比纳到了绳子的尽头；绳已保不了他们的安全，我们上前时他们便停工收绳。不多时，他们撞上一条雪带，恰在所寻雪桥的上方。坡度陡了；约莫三十英尺，我们面壁而下，用脚尖踢出台阶，双臂深深插进上面的孔里，权当梯级。此时我们正跨在最上一道裂隙上。不消说，雪质好极了；不然此举绝无可能。这一节很快过去，我们随即立在一大块菱形的冰体上，与阿让蒂耶尔冰川之间仍隔着一条巨大的冰裂缝。下裂隙唯一的桥在它的东端，我们只得折回去取道那里。过桥之后又劈了半小时；到下午 5 时 35 分，斧子们才罢工，我们终于能回头舒舒服服地看看那道耗去七个钟头的可畏坡面。319
+阿尔默与比纳到了绳子的尽头；绳已保不了他们的安全，我们上前时他们便停工收绳。不多时，他们撞上一条雪带，恰在所寻雪桥的上方。坡度陡了；约莫三十英尺，我们面壁而下，用脚尖踢出台阶，双臂深深插进上面的孔里，权当梯级。此时我们正跨在最上一道裂隙上。不消说，雪质好极了；不然此举绝无可能。这一节很快过去，我们随即立在一大块菱形的冰体上，与阿尔让蒂埃尔冰川之间仍隔着一条巨大的冰裂缝。下裂隙唯一的桥在它的东端，我们只得折回去取道那里。过桥之后又劈了半小时；到下午 5 时 35 分，斧子们才罢工，我们终于能回头舒舒服服地看看那道耗去七个钟头的可畏坡面。319
 多朗山口不像会与热昂山口争胜；我奉劝凡要翻它的人：备足时间，备足绳，备足向导的膂力。全程没有一处困难，唯有口顶两侧紧下方的陡坡除外。
 
 ===Original===
@@ -3824,7 +3704,7 @@ When we arrived upon the Glacier d’Argentière, our work was as good as over. 
 
 ===Chinese===
 
-踏上阿让蒂耶尔冰川，我们的活计便算完了。我们取直线奔洛尼昂牧屋，此后一路都是熟土。黄昏后不久，我们在莱蒂讷上了大道，晚 10 时抵夏蒙尼。辛劳得到了应得的犒赏：仙女们为我们送来香槟与专为信众保留的种种饮品；可我那份还没享用完，就在扶手椅里睡着了。我一觉酣睡到天亮，然后挪到床上，再睡。
+踏上阿尔让蒂埃尔冰川，我们的活计便算完了。我们取直线奔洛尼昂牧屋，此后一路都是熟土。黄昏后不久，我们在莱蒂讷上了大道，晚 10 时抵沙莫尼。辛劳得到了应得的犒赏：仙女们为我们送来香槟与专为信众保留的种种饮品；可我那份还没享用完，就在扶手椅里睡着了。我一觉酣睡到天亮，然后挪到床上，再睡。
 
 ## XVIII Ascent of the Aiguille Verte / 第十八章 韦尔特针峰登顶
 ===Original===
@@ -3845,10 +3725,10 @@ Our course led us over the old Mer de Glace﻿—the glacier made famous by De 
 
 > 朋友的成就而不带一丝嫉妒。」
 
-米歇尔·克罗此时与我们分手。他的新雇主还没到夏蒙尼，但克罗认为自己受信义约束必须等他；于是格林德瓦的克里斯蒂安·阿尔默成了我的首席向导。
+米歇尔·克罗此时与我们分手。他的新雇主还没到沙莫尼，但克罗认为自己受信义约束必须等他；于是格林德瓦的克里斯蒂安·阿尔默成了我的首席向导。
 阿尔默早年便显出登山的天分。还是个很年轻的小伙子时，他已是知名的猎羚好手，不久便长成一位功底全面的向导。读过威尔斯先生关于韦特霍恩峰首登的生动记述320的人当记得：他的队伍接近山顶时，望见两个生人沿一条稍不同的路线在爬，其中一个背上驮着一棵小冷杉——枝、叶俱全。威尔斯先生的向导们对这两个显然存心抢先登顶的生人极为恼火，扬言要揍他们；末了却给了他们一块巧克力，宣布他们是好汉。「和平的烟斗就此点上，两军之间一派安宁。」克里斯蒂安·阿尔默便是这两人之一。
 这是 1854 年。1858–59 年他首登了僧侣峰与艾格峰，前者偕波尔热斯博士，后者偕查尔斯·巴林顿先生。321此后他远近奔波，从多菲内到蒂罗尔。322除梅尔希奥·安德雷格外，兴许再没有哪位向导有他这般阅历，也没有谁像他这样从未失手；他众多的雇主异口同声：阿尔卑斯之间，找不出更忠实的心、更稳当的脚。
-重翻主脉回库马约尔之前，我们登了韦尔特针峰（Aiguille Verte）。1864 年我偕里利先生从四面八方察看过此山，形成看法：从南面上当比任何一侧都容易。28 日我们自夏蒙尼出发进击；少了克罗，多了一名背夫（此人稍后细说）；攞下我们的同伴好生丧气——我们要去攀他故乡诸针峰中最负盛名的一座，他却只能闲着踢脚跟。
+重翻主脉回库尔马约之前，我们登了韦尔特峰（Aiguille Verte）。1864 年我偕里利先生从四面八方察看过此山，形成看法：从南面上当比任何一侧都容易。28 日我们自沙莫尼出发进击；少了克罗，多了一名背夫（此人稍后细说）；攞下我们的同伴好生丧气——我们要去攀他故乡诸针峰中最负盛名的一座，他却只能闲着踢脚跟。
 路线带我们越过古老的冰海冰川——被德索叙尔与福布斯写得出名的冰川。
 
 ===Original===
@@ -3897,7 +3777,7 @@ We camped on the Couvercle (7,800) under a great rock, and at 3:15 the next morn
 
 在阿尔卑斯，连半满水的冰裂缝都难得一见。331
 其二，冰裂缝的合拢。冰川各部分运动的不均，使冰裂缝不断张开又合拢；这些裂缝的壁，无论在 12,000 英尺以上的高处，还是仅 5,000 英尺的低处，都会风化并或多或少掛上一层纯冰。高位区连搭着雪桥的窄缝也难免。仲夏的暖气钻入裂口，得雪水渗漏之助，把两壁从顶到底掛上釉。如此在裂缝两侧生成的表冰层，厚薄随情形大异——同一条裂缝里，可以从不足一英寸到一英尺有余。332裂缝合拢了；冰壁的表面彼此相贴；重新冻结，合而为一的薄膜便在冰川大体发白的躯体里现出纯冰的纹理。想到一条冰川里冰裂缝之数以万计、开合之无时或歇，便容易明白：构成冰川带状构造的纯冰纹理，很大一部分必须视为*愈合的裂缝所留的疤痕*。
-我们在库韦尔克勒（7,800）一块大岩下扎营，次晨 3 时 15 分出发奔我们的针峰，把帐篷与口粮留给背夫看守。两小时踏着爽脆的雪，把我们抬升 4,000 多英尺，距峰顶只余约 1,600 英尺。333从任何别的方向，都不能这样轻易地逼近此山。自此山势陡起。阿尔默刚经历过那场严酷的冰上苦役，天然偏爱岩石；可韦尔特针峰终峰下部的岩石并不诱人；他走啊走，寻找上岩的路，直到我们来到一道大雪槽面前——它从塔莱夫尔冰川直上韦尔特峰顶与勒德鲁瓦特山之间棱线的脊顶。
+我们在库韦尔克勒（7,800）一块大岩下扎营，次晨 3 时 15 分出发奔我们的针峰，把帐篷与口粮留给背夫看守。两小时踏着爽脆的雪，把我们抬升 4,000 多英尺，距峰顶只余约 1,600 英尺。333从任何别的方向，都不能这样轻易地逼近此山。自此山势陡起。阿尔默刚经历过那场严酷的冰上苦役，天然偏爱岩石；可韦尔特峰终峰下部的岩石并不诱人；他走啊走，寻找上岩的路，直到我们来到一道大雪槽面前——它从塔莱夫尔冰川直上韦尔特峰顶与勒德鲁瓦特山之间棱线的脊顶。
 
 ===Original===
 
@@ -3908,7 +3788,7 @@ At the top of the small gully we crossed over the intervening rocks into the lar
 
 ===Chinese===
 
-我本意正是取此路；但阿尔默指出，槽的下部收窄，一旦落石，我们的脑袋颇有挨砸之虞；于是我们继续偏向峰顶之东，到了另一道较小的山槽——与大槽并肩而上。5 时 30 分我们跨过护卫终峰的裂隙，几分钟后，峰顶与中间的全部路线尽收眼底。「哦！韦尔特针峰，」我的向导停下来说，「你死定了，你死定了。」译成明白话，就是他笃定我们能登上去。
+我本意正是取此路；但阿尔默指出，槽的下部收窄，一旦落石，我们的脑袋颇有挨砸之虞；于是我们继续偏向峰顶之东，到了另一道较小的山槽——与大槽并肩而上。5 时 30 分我们跨过护卫终峰的裂隙，几分钟后，峰顶与中间的全部路线尽收眼底。「哦！韦尔特峰，」我的向导停下来说，「你死定了，你死定了。」译成明白话，就是他笃定我们能登上去。
 阿尔默平时是个安静的人。攀登时他沉默寡言——这是他的一大美德。多话的人总是讨厌，在山坡上还可能危险，因为真正的攀登需要人的全副注意力。加之，健谈的人是拖累：他们常常口渴，而口渴的人是坠子。
 旅行指南教山地行走者含卵石，以防喉咙发干。卵石本身榨不出多少好处；但你无法一边含着它一边张着嘴，于是喉咙不干。闭嘴不吐卵石，效果一样——我想还好些：因为需要张口时，不必先咽石头。334而业余者、尤其是新手，偏*不肯*闭嘴。他们要「抢步速」，走得超出不开口喘气的限度；他们喘；喉干舌燥，大喝大汗；精疲力竭之后，便归罪于空气之干燥或稀薄（一切都推给空气）。所以，登山的人干活时守口如瓶，种种方面都划算。
 小槽尽头，我们越过间隔的岩石转进大槽，趁其中有雪一路而上。最后冰代替了雪，我们翻到它左边的岩石上。多可爱的岩石：花岗质，335带砂性，很咬得住靴钉。
@@ -3923,7 +3803,7 @@ Even upon this mountaintop it was impossible to forget the world, for some vile 
 
 9 时 45 分我们离开岩石，沿一道向穆安针峰方向下降的小雪棱完成登顶。10 时 15 分站上峰顶（13,540），胃口很好地吞下了面包和奶酪。
 纯粹全景之令人失望，前文已经说过。勃朗峰本身顶上的景色之不如意，更是众所周知。站上那个峰顶，你俯瞰欧洲其余的一切；没有什么可仰望——一切都在脚下，没有一个点可供目光安歇。置身其上的人，多少像个欲望尽偿的人——再无所求；他的处境必然索然。韦尔特峰顶上却没有这个缺憾。你看见山谷、村落、田野；看见山峦无尽地滚向远方，湖泊安卧在山间洼处；你听见羊铃的叮当穿过清冽的山气升上来，听见雪崩下谷的轰鸣：而高出于这一切之上的，是那巨大的白色穹丘，闪亮的冠顶高高在上；灿灿的冰川顺着承托它们的坡垄间而下；皎洁的积雪，离这不洁的尘世愈远，便愈发纯净。336
-即便在这山顶上，也忘不掉尘世：有个卑劣的家伙到「花园」去，吹号角制造可怕的声音。我们正声讨他，天气骤变：积云四合，我们火烧火燎地动身下山。还没下完峰顶的岩石，雪便大落起来；我们的辙迹被掩、屡屡丢失；处处又泞又滑，下山所费竟与上山相埒。下午 3 时 15 分重过裂隙，随即一路奔下库韦尔克勒，打算在那里大吃一顿；可刚绕过我们那块岩石，三人齐声一声嚎——背夫已把帐篷拆了，正卷起它要走。「站住！你干什么？」他答说本以为我们死了，至少也是丢了，正要去夏蒙尼向*向导总监*呈报他的高见。「把帐篷解开，把吃的拿出来。」这位可敬的朋友非但不动，反而在口袋里摸索。「把吃的拿出来！」我们吼了，耐心丧尽。
+即便在这山顶上，也忘不掉尘世：有个卑劣的家伙到「花园」去，吹号角制造可怕的声音。我们正声讨他，天气骤变：积云四合，我们火烧火燎地动身下山。还没下完峰顶的岩石，雪便大落起来；我们的辙迹被掩、屡屡丢失；处处又泞又滑，下山所费竟与上山相埒。下午 3 时 15 分重过裂隙，随即一路奔下库韦尔克勒，打算在那里大吃一顿；可刚绕过我们那块岩石，三人齐声一声嚎——背夫已把帐篷拆了，正卷起它要走。「站住！你干什么？」他答说本以为我们死了，至少也是丢了，正要去沙莫尼向*向导总监*呈报他的高见。「把帐篷解开，把吃的拿出来。」这位可敬的朋友非但不动，反而在口袋里摸索。「把吃的拿出来！」我们吼了，耐心丧尽。
 
 ===Original===
 
@@ -3934,10 +3814,10 @@ Poor Almer and Biener were accordingly chivied from pillar to post, from one inn
 
 ===Chinese===
 
-「在这儿呢，」我们那位可敬的朋友说，掏出一块脏面包，约莫半个便士面包卷大小。我们三人肃然凝视这块起绒的碎屑。这就不是玩笑了——他吃光了一切。羊肉、面包、奶酪、酒、鸡蛋、香肠——尽付其腹——无可挽回。埋怨无益，干等无用。我们身轻，走得快——背夫则里外皆负。我们全力赶路——他只能拖着步子小跑。他汗如雨下；羊肉与奶酪大滴大滴地渗出来——他把冰川涂了一路油。我们报了仇，衣裳也同时晾干了；可到蒙唐韦时，背夫已湿得同我们抵达库韦尔克勒时一般无二。我们在旅店略进饮食，8 时 1 刻重回夏蒙尼，一路有炮声与旅馆老板们其他种种满意的表示相迎。
+「在这儿呢，」我们那位可敬的朋友说，掏出一块脏面包，约莫半个便士面包卷大小。我们三人肃然凝视这块起绒的碎屑。这就不是玩笑了——他吃光了一切。羊肉、面包、奶酪、酒、鸡蛋、香肠——尽付其腹——无可挽回。埋怨无益，干等无用。我们身轻，走得快——背夫则里外皆负。我们全力赶路——他只能拖着步子小跑。他汗如雨下；羊肉与奶酪大滴大滴地渗出来——他把冰川涂了一路油。我们报了仇，衣裳也同时晾干了；可到蒙唐韦时，背夫已湿得同我们抵达库韦尔克勒时一般无二。我们在旅店略进饮食，8 时 1 刻重回沙莫尼，一路有炮声与旅馆老板们其他种种满意的表示相迎。
 照理说，此山屡攻不克而今登顶，对一帮主要靠游客糊口的人该是件快事；外来者成功后可望源源而来的法郎，也该压住任何嫉妒。337
-事实不然。夏蒙尼要维护它的权利。一个生人无视他们的规章，带进两名外国向导；更有甚者，侮上添罪——一个夏蒙尼向导也没雇。夏蒙尼要报仇！它要欺压外国向导；要说他们撒谎——说他们没登上去！证据何在？峰顶的旗子何在？
-于是可怜的阿尔默与比纳被从这店攞到那店，终而向我诉苦。采尔马特向导彼得·佩恩在我们归来那晚就预言会有这一出，但此事荒唐得叫人难以置信。我这才叫手下人再出去，自己也跟着去看热闹。夏蒙尼群情激奱。向导总监的办公室挤满了鼓噪的人。他们的头目——扎卡里·卡夏，知名向导，无甚过人之处，人也并不坏——正向众人演说。他遇到了对手。
+事实不然。沙莫尼要维护它的权利。一个生人无视他们的规章，带进两名外国向导；更有甚者，侮上添罪——一个沙莫尼向导也没雇。沙莫尼要报仇！它要欺压外国向导；要说他们撒谎——说他们没登上去！证据何在？峰顶的旗子何在？
+于是可怜的阿尔默与比纳被从这店攞到那店，终而向我诉苦。采尔马特向导彼得·佩恩在我们归来那晚就预言会有这一出，但此事荒唐得叫人难以置信。我这才叫手下人再出去，自己也跟着去看热闹。沙莫尼群情激奱。向导总监的办公室挤满了鼓噪的人。他们的头目——扎卡里·卡夏，知名向导，无甚过人之处，人也并不坏——正向众人演说。他遇到了对手。
 
 ===Original===
 
@@ -3949,13 +3829,12 @@ The weather arranged itself just as this storm in a teapot blew over, and we lef
 ===Chinese===
 
 我的朋友肯尼迪恰在场中，闻讯冲入战团，直面这位魁梧的向导，把他的荒唐话一句句塞回他嘴里。
-一场漂亮骚乱的材料都齐了；但这类事法国人比我们办得漂亮——三名宪兵下来，驱散了人群。向导们在三角帽前缩了，退进小酒馆，喝起小杯的苦艾酒和种种或多或少伤身的烈酒。在这些兴奋剂的作用下，他们想出一个复仇兼生财的主意：「你们说登上了韦尔特针峰。*我们*说不信。*我们*说：再登一回！带上我们仨，我们跟你赌两千法郎对一千，赌你们登不上去！」
-这个提议正式送达我处，我谢绝了，并劝肯尼迪下场去赢。但我认了一百法郎的股份，盘算着这笔投资收回百分之二百。唉！人的期望多么虚妄！扎卡里·卡夏被关了禁闭；肯尼迪一周后果真偕两名夏蒙尼向导与彼得·佩恩登上了此峰，赌局却不了了之。338
-茶壶里的这场风暴刚过，天气就转好了；我们立刻动身去蒙唐韦，要给夏蒙尼人指点一条翻勃朗峰山脉最易走的路，以回报他们三天来的殷勤。
+一场漂亮骚乱的材料都齐了；但这类事法国人比我们办得漂亮——三名宪兵下来，驱散了人群。向导们在三角帽前缩了，退进小酒馆，喝起小杯的苦艾酒和种种或多或少伤身的烈酒。在这些兴奋剂的作用下，他们想出一个复仇兼生财的主意：「你们说登上了韦尔特峰。*我们*说不信。*我们*说：再登一回！带上我们仨，我们跟你赌两千法郎对一千，赌你们登不上去！」
+这个提议正式送达我处，我谢绝了，并劝肯尼迪下场去赢。但我认了一百法郎的股份，盘算着这笔投资收回百分之二百。唉！人的期望多么虚妄！扎卡里·卡夏被关了禁闭；肯尼迪一周后果真偕两名沙莫尼向导与彼得·佩恩登上了此峰，赌局却不了了之。338
+茶壶里的这场风暴刚过，天气就转好了；我们立刻动身去蒙唐韦，要给沙莫尼人指点一条翻勃朗峰山脉最易走的路，以回报他们三天来的殷勤。
 
 ## XIX The First Passage of the Col de Talèfre / 第十九章 首渡塔莱夫尔山口
 ===Original===
-
 > “ ’Tis more by art than force of numerous strokes.”
 
 The person who discovered the Col du Géant must have been a shrewd mountaineer. The pass was in use before any other was known across the main chain of Mont Blanc, and down to the present time it remains the easiest and quickest route from Chamounix to Courmayeur, with the single exception of the pass that we crossed upon the 3rd of July 1865, for the first time, lying about midway between the Aiguille de Triolet and the Aiguille de Talèfre; which, for want of a better name, I called the Col de Talèfre.
@@ -3964,34 +3843,30 @@ In 1864, when prowling about with Mr. Reilly, I instinctively fixed upon a bent
 We set out from the Montanvert at 4 a.m. upon July 3, to see whether this opinion was correct, and it fortunately happened that the Rev. A. G. Girdlestone and a friend, with two Chamounix guides, left the inn at the same hour as ourselves, to cross the Col du Géant. We kept in company as far as our routes lay together, and at 9:35 we arrived at the top of our pass, having taken the route to the south of the Jardin. Description is unnecessary, as our track is laid down very clearly on the engraving at the head of this chapter, and upon the map.
 
 ===Chinese===
-
 > 「靠的是巧劲，而非无数次挥击的蛮力。」
 
-发现热昂山口的人必是位精明的登山家。此口通行之早，先于任何已知的勃朗峰主脉山口；直到今天，它仍是夏蒙尼到库马约尔最易最快的路——唯一的例外，是我们 1865 年 7 月 3 日首次跨越的那道山口：它位于特里奥莱针峰与塔莱夫尔针峰之间约当中处；因无更好的名字，我称之为塔莱夫尔山口。
-从花园或库韦尔克勒方向望塔莱夫尔冰川的上端，收住视野的那道棱线似乎不高。它被硕大无朋的大若拉斯山压住，又被几乎同样壮丽的韦尔特针峰压住。然而这道棱绝非可轻。其高度无一处低于 11,600 英尺。它全看不出这个高度。塔莱夫尔冰川以匀一的坡度抬升，眼睛被彻底骗过。
+发现热昂山口的人必是位精明的登山家。此口通行之早，先于任何已知的勃朗峰主脉山口；直到今天，它仍是沙莫尼到库尔马约最易最快的路——唯一的例外，是我们 1865 年 7 月 3 日首次跨越的那道山口：它位于特里奥莱针峰与塔莱夫尔针峰之间约当中处；因无更好的名字，我称之为塔莱夫尔山口。
+从花园或库韦尔克勒方向望塔莱夫尔冰川的上端，收住视野的那道棱线似乎不高。它被硕大无朋的大若拉斯山压住，又被几乎同样壮丽的韦尔特峰压住。然而这道棱绝非可轻。其高度无一处低于 11,600 英尺。它全看不出这个高度。塔莱夫尔冰川以匀一的坡度抬升，眼睛被彻底骗过。
 1864 年与里利先生徘徊此地时，我本能地相中一道拐弯的山槽，从冰川直上棱线最低处；待越过特里奥莱山口、见另一侧并无特殊困难之后，我便觉得：全脉之中，唯此一点，能给出一条比热昂山口更容易的通道。
-7 月 3 日晨 4 时，我们自蒙唐韦出发验证此见；恰巧 A·G·格德尔斯通牧师偕一位朋友、带两名夏蒙尼向导，与我们同一时辰离店去翻热昂山口。我们结伴行至路线分岔，9 时 35 分抵达我们的口顶——取的是花园以南的路。无须描写：我们的辙迹已清清楚楚绘在本章卷首的版画与地图上。
+7 月 3 日晨 4 时，我们自蒙唐韦出发验证此见；恰巧 A·G·格德尔斯通牧师偕一位朋友、带两名沙莫尼向导，与我们同一时辰离店去翻热昂山口。我们结伴行至路线分岔，9 时 35 分抵达我们的口顶——取的是花园以南的路。无须描写：我们的辙迹已清清楚楚绘在本章卷首的版画与地图上。
 
 ===Original===
-
 Much snow had fallen during the late bad weather, and as we reposed upon the top of our pass (which was about 11,650 feet above the level of the sea, and 600 feet higher than the Col du Géant), we saw that the descent of the rocks which intervened between us and the Glacier de Triolet would require some caution, for the sun’s rays poured down directly upon them, and the snow slipped away every now and then from ledge to ledge just as if it had been water﻿—in cascades not large enough to be imposing, although sufficient to knock us over if we got in their way. This little bit of cliff consequently took a longer time than it should have done, for when we heard the indescribable swishing, hissing sound which announced a coming fall, we of necessity huddled under the lee of the rocks until the snow ceased to shoot over us.
 We get to the level of the Glacier de Triolet without misadventure, then steered for its left bank to avoid the upper of its two formidable icefalls, and after descending the requisite distance by some old snow lying between the glacier and the cliffs which border it, crossed directly to the right bank over the level ice between the two icefalls.339 The right bank was gained without any trouble, and we found there numerous beds of hard snow (avalanche debris) down which we could run or glissade as fast as we liked.
 Glissading is a very pleasant employment when it is accomplished successfully, and I have never seen a place where it can be more safely indulged in than the snowy valley on the right bank of the Glacier de Triolet. In my dreams I glissade delightfully, but in practice I find that somehow the snow will not behave properly, and that my alpenstock *will* get between my legs. Then my legs go where my head should be, and I see the sky revolving at a rapid pace; the snow rises up and smites me, and runs away; and when it is at last overtaken it suddenly stops, and we come into violent collision. Those who are with me say that I tumble head over heels, and there may be some truth in what they say. Streaks of ice are apt to make the heels shoot away, and stray stones cause one to pitch headlong down. Somehow these things always seem to come in the way, so it is as well to glissade only when there is something soft to tumble into.
 
 ===Chinese===
-
 前番坏天气里落了许多雪；当我们歇在口顶（高出海面约 11,650 英尺，比热昂山口高 600 英尺）时，看见我们与特里奥莱冰川之间那段岩石的下坡须多加小心：阳光直泻其上，雪不时地从一道岩檐滑向另一道，活像流水——那一段段小瀑虽不够壮观，撞上我们却尽够把人放倒。于是这一小段崖壁耗去了比它该用的更多的时间：每当那无法形容的唰唰嘶嘶声预告一次滑落，我们便不得不缩进岩石背风处，等雪不再从头顶射过。
 我们安然降到特里奥莱冰川的高度，取左岸走以避开它两道可畏冰瀑的上道，沿冰川与其边崖之间的老雪降到必要的高度，再在两道冰瀑之间从平冰上直插右岸。339右岸轻易到手；那里有无数硬雪床（雪崩碎屑），我们可以随心或奔或滑，要多快有多快。
 滑降干得顺手时是件极惬意的差事；而我从未见过比特里奥莱冰川右岸那条雪谷更能放心滑降的地方。梦里我滑得飘飘欲仙；实际里我却发现雪总不肯好好配合，登山杖*偏*要钻到两腿之间。于是腿跑到了头该在的地方，只见天空飞速旋转；雪立起来打我，又跑开；等终于追上它，它猛地煞住，我们便轰然相撞。同行的人说我栽了个头朝下脚朝天——他们的话兴许有几分真。冰道最易让脚跟出溜，乱石又常叫人一头栽下去；这些东西总仿佛专程来挡道，所以滑降最好挑个摔倒有软处落脚的地方。
 
 ===Original===
-
 340
 Near the termination of the glacier we could not avoid traversing a portion of its abominable moraine, but at 1:30 p.m. we were clear of it, and threw ourselves upon some springy turf conscious that our day’s work was over. An hour afterwards we resumed the march, crossed the Doire torrent by a bridge a little below Gruetta, and at five o’clock entered Courmayeur, having occupied somewhat less than ten hours on the way. Mr. Girdlestone’s party came in, I believe, about four hours afterwards, so there was no doubt that we made a shorter pass than the Col du Géant; and we perhaps discovered a quicker way of getting from Chamounix to Courmayeur, or vice versa, than will be found elsewhere, so long as the chain of Mont Blanc remains in its present condition.341
 
 ===Chinese===
-
-340 冰川末端一带，那段可憎的冰碛绕不过去；但下午 1 时 30 分我们出了它，扑倒在一片有弹性的草皮上，深知当日的活计完了。一小时后续行，在格吕埃塔略下方过桥跨多伊雷急流，5 时进入库马约尔，全程所费不足十小时。格德尔斯通一行，我记得约在四小时后才到；毫无疑问，我们翻的山口比热昂山口短；而只要勃朗峰山脉还保持现状，我们找到的或许就是夏蒙尼与库马约尔之间往来最快的路，别处再无出其右者。341
+340
+冰川末端一带，那段可憎的冰碛绕不过去；但下午 1 时 30 分我们出了它，扑倒在一片有弹性的草皮上，深知当日的活计完了。一小时后续行，在格吕埃塔略下方过桥跨多伊雷急流，5 时进入库尔马约，全程所费不足十小时。格德尔斯通一行，我记得约在四小时后才到；毫无疑问，我们翻的山口比热昂山口短；而只要勃朗峰山脉还保持现状，我们找到的或许就是沙莫尼与库尔马约之间往来最快的路，别处再无出其右者。341
 
 ## XX The First Ascent of the Ruinette﻿—The Matterhorn / 第二十章 吕伊内特峰首登——马特洪峰
 ===Original===
@@ -4031,8 +3906,8 @@ Guides object to the use of the rope upon snow-covered glacier, because they are
 
 ===Chinese===
 
-我清楚记得第一次翻特奥杜尔山口——高阿尔卑斯最易走的冰川山口。我们带了绳，向导说用不着：冰裂缝他全知道。然而走了不到四分之一英里，他便从雪中陷进裂缝，深及脖颈。他是个大块头，独自几乎爬不出来；总之，有我搭手他喜出望外。重新站定后他说：「嗬，我压根不知道那儿有条缝！」此后他不再反对用绳；我心里也比先前踏实。此后我翻此口十八次，无一次不坚持结绳。
-向导们不愿在雪覆冰川上用绳，是怕同伴笑话；这兴许是更常见的原因。再举一段特奥杜尔的经历。到了冰沿，我要求结绳。向导（一位有名望的采尔马特人）说翻这口没人用绳。我不与之争，绳照上；我那位老兄老大不情愿，声言若撞见熟人，他要被笑个没完。没走多远，果见一队人迎面而来。「啊！」我那位叫道，「那不是里茨（他点出这位常年驻里费尔旅馆带人登罗莎峰的向导）！果真让我说着了，这回我算没个完了。」迎面的向导身后跟着一串傻鸟，谁也没结绳，自己脸上却蒙着面罩防起疱。擦肩而过之后我说：「待会儿里茨若打趣您，您就问他：脸上的皮一周就能长好，他防护得那样周到；命却只能丢一回，他怎么偏偏省了这道明摆着的防备？」这话给我的向导开了全新思路，此后同行的日子里，他再没反对过用绳。
+我清楚记得第一次翻泰奥杜尔山口——高阿尔卑斯最易走的冰川山口。我们带了绳，向导说用不着：冰裂缝他全知道。然而走了不到四分之一英里，他便从雪中陷进裂缝，深及脖颈。他是个大块头，独自几乎爬不出来；总之，有我搭手他喜出望外。重新站定后他说：「嗬，我压根不知道那儿有条缝！」此后他不再反对用绳；我心里也比先前踏实。此后我翻此口十八次，无一次不坚持结绳。
+向导们不愿在雪覆冰川上用绳，是怕同伴笑话；这兴许是更常见的原因。再举一段泰奥杜尔的经历。到了冰沿，我要求结绳。向导（一位有名望的采尔马特人）说翻这口没人用绳。我不与之争，绳照上；我那位老兄老大不情愿，声言若撞见熟人，他要被笑个没完。没走多远，果见一队人迎面而来。「啊！」我那位叫道，「那不是里茨（他点出这位常年驻里费尔旅馆带人登罗莎峰的向导）！果真让我说着了，这回我算没个完了。」迎面的向导身后跟着一串傻鸟，谁也没结绳，自己脸上却蒙着面罩防起疱。擦肩而过之后我说：「待会儿里茨若打趣您，您就问他：脸上的皮一周就能长好，他防护得那样周到；命却只能丢一回，他怎么偏偏省了这道明摆着的防备？」这话给我的向导开了全新思路，此后同行的日子里，他再没反对过用绳。
 
 ===Original===
 
@@ -4089,7 +3964,7 @@ The 8th was occupied with preparations. The weather was stormy; and black, rainy
 ===Chinese===
 
 村人说，他与另外三人 6 日已自行动身，取老路去试马特洪峰。他们走不成，我想——云正低低压着群山；我上到布勒伊，满心以为会撞见他们。果然不负所望。半路上我望见急流对岸一座牧屋旁聚着一群人，过去一看，那一队回来了。让-安托万与恺撒在，C·E·戈雷在，J.-J·马基尼亚兹在。他们一无所获。天气，他们说，可怕极了，他们几乎只到了狮子冰川。
-我向卡雷尔说明局面，提议由我们带上恺撒与另一人，9 日月夜翻特奥杜尔山口，10 日把帐篷支上东坡尽可能高处。他不肯弃老路，劝我再试一回。我允诺新路不成便试老路。这才说妥，他应了我的提议。我随即上到布勒伊，辞退了阿尔默与比纳——深以为憾：再没有哪两个人这样忠实、这样情愿地效力过。348次日他们翻山去了采尔马特。
+我向卡雷尔说明局面，提议由我们带上恺撒与另一人，9 日月夜翻泰奥杜尔山口，10 日把帐篷支上东坡尽可能高处。他不肯弃老路，劝我再试一回。我允诺新路不成便试老路。这才说妥，他应了我的提议。我随即上到布勒伊，辞退了阿尔默与比纳——深以为憾：再没有哪两个人这样忠实、这样情愿地效力过。348次日他们翻山去了采尔马特。
 8 日用于备办。风雨交加；黑压压的雨云蒙住群山。傍晚，一个年轻人从托尔南什河谷来报：有个英国人病倒在那里，病得厉害。履行我誓言的时候到了；349礼拜天（9 日）晨，我下谷去看视病人。路上迎面过来一位外国先生，带着骡子和几个驮行李的背夫。其中竟有让-安托万与恺撒，抬着几具气压表。「喂！」我说，「你们这是干什么？」他们解释说，那位外国人恰在他们要出发时到达，他们正给他的背夫搭手。「很好；去布勒伊等我；我们照约定午夜动身。」让-安托万随即说，11 日礼拜二以后他不能再来伺候：他受雇陪「一位显贵之家」游奥斯塔河谷。「恺撒呢？」「恺撒也是。」「先前怎么不说？」「因为，」他说，「先前没定死。这约是早就有的，只是*日子*没定。
 
 ===Original===
@@ -4103,7 +3978,7 @@ I went to the door, and with a telescope saw the party upon the lower slopes of 
 
 「礼拜五夜里送走你们之后回到托尔南什河谷，我收到一封信，定下了日子。」这回答无可指摘；可眼看要落得没向导，实在恼人。他们上谷，我下谷。
 病人自称好些了，虽然说完这一句的用劲便叫他晕倒在地板上。他急需药品，我又徒步赶去夏蒂永取。回到托尔南什河谷村时天已晚：风雨如狂，大雨如注。教堂门廊下一条人影擦身而过。「*什么人？*」「让-安托万。」「我以为你在布勒伊。」「不，先生：风雨一起来，我就知道今夜走不成，便下来在这儿睡。」「哈，卡雷尔！」我说，「这可真糟心。明天天气再不好，我们俩就什么都干不成了。我把向导都打发了，全指着你；如今你却要撇下我，去陪一队太太小姐。那种活计配不上*你*（他笑了，我猜是笑这句恭维）；就不能派别人顶替？」「不行，先生。对不住，话已许下。我很想陪您去，可我不能失约。」说话间已到客栈门口。「好吧，这不怪你。回头带恺撒来，喝杯酒。」他们来了；在托尔南什河谷村客栈里，我们坐到半夜，历数旧日的种种历险。
-10 日天气仍坏，我回到布勒伊。卡雷尔叔侄又在前述那座牧屋近旁盘桓，我同他们道了别。傍晚，病人爬上山来，好多了；但来客仅他一人。礼拜一的客流350因风雨不绝没有翻特奥杜尔山口。旅馆冷冷清清。我早早上了床，次日清晨被那病人唤醒，问我「听到消息没有」。「没有；什么消息？」「咳，」他说，「今天一早，一大帮向导出发去试马特洪峰，还带了一头驮给养的骡子！」
+10 日天气仍坏，我回到布勒伊。卡雷尔叔侄又在前述那座牧屋近旁盘桓，我同他们道了别。傍晚，病人爬上山来，好多了；但来客仅他一人。礼拜一的客流350因风雨不绝没有翻泰奥杜尔山口。旅馆冷冷清清。我早早上了床，次日清晨被那病人唤醒，问我「听到消息没有」。「没有；什么消息？」「咳，」他说，「今天一早，一大帮向导出发去试马特洪峰，还带了一头驮给养的骡子！」
 我走到门口，用望远镜望见山下部坡地上那一队人。店主法夫尔站在旁边。「这是怎么回事？」我问，「这队人的头儿是谁？」「卡雷尔。」「什么！让-安托万？」「对；让-安托万。」「恺撒也在吗？」「在，他在。」
 
 ===Original===
@@ -4127,9 +4002,9 @@ We descended to Zermatt, sought and engaged old Peter, and gave him permission t
 
 ===Chinese===
 
-我成了没有军队的将军；计划再好，无人执行。这倒不太叫我发愁：天气既然断了特奥杜尔的行旅，也就同样挡得住山上的人；而且我知道，天气一好，人手必至。
-礼拜二（11 日）正午，一大队人马自采尔马特方向出现，前头是一位轻捷的英国青年和老彼得·陶格瓦尔德的一个儿子。352我立刻趋前请问能否让出陶格瓦尔德。他说不能，他们明日还要折回采尔马特；但那年轻人无所携带，可帮我搬运。我们自然攀谈起来。我说了我的来历，得知这位英国青年是弗朗西斯·道格拉斯勋爵，353他新近的壮举——加贝尔峰登顶——久已令我惊叹称羡。他带来好消息：老彼得近来到过赫尔尼利之外，报称他看那一侧登马特洪峰有望。阿尔默已离开采尔马特，召不回了；我便决意去找老彼得。弗朗西斯·道格拉斯勋爵表达了登山的强烈愿望；不久议定他加入我的远征。
-法夫尔再也拦不住我们动身，还借了我们一个人。礼拜三（7 月 12 日）晨我们翻特奥杜尔山口，绕过上特奥杜尔冰川脚下，越过富尔格冰川，把帐篷、毯子、绳索等物寄存在施瓦茨湖的小礼拜堂里。354四人个个负重：我存在布勒伊的全部给养都背了过来。单是绳就有约 600 英尺，分三种：头一种马尼拉绳 200 英尺；第二种比头一种粗、多半也更结实，150 英尺；第三种比头一种轻而弱，200 英尺有余，是我旧日惯用的那种（粗窗绳）。
+我成了没有军队的将军；计划再好，无人执行。这倒不太叫我发愁：天气既然断了泰奥杜尔的行旅，也就同样挡得住山上的人；而且我知道，天气一好，人手必至。
+礼拜二（11 日）正午，一大队人马自采尔马特方向出现，前头是一位轻捷的英国青年和老彼得·陶格瓦尔德的一个儿子。352我立刻趋前请问能否让出陶格瓦尔德。他说不能，他们明日还要折回采尔马特；但那年轻人无所携带，可帮我搬运。我们自然攀谈起来。我说了我的来历，得知这位英国青年是弗朗西斯·道格拉斯勋爵，353他新近的壮举——加贝尔峰登顶——久已令我惊叹称羡。他带来好消息：老彼得近来到过赫恩利之外，报称他看那一侧登马特洪峰有望。阿尔默已离开采尔马特，召不回了；我便决意去找老彼得。弗朗西斯·道格拉斯勋爵表达了登山的强烈愿望；不久议定他加入我的远征。
+法夫尔再也拦不住我们动身，还借了我们一个人。礼拜三（7 月 12 日）晨我们翻泰奥杜尔山口，绕过上泰奥杜尔冰川脚下，越过富尔格冰川，把帐篷、毯子、绳索等物寄存在施瓦茨湖的小礼拜堂里。354四人个个负重：我存在布勒伊的全部给养都背了过来。单是绳就有约 600 英尺，分三种：头一种马尼拉绳 200 英尺；第二种比头一种粗、多半也更结实，150 英尺；第三种比头一种轻而弱，200 英尺有余，是我旧日惯用的那种（粗窗绳）。
 我们下到采尔马特，寻着并雇下老彼得，许他自选一名帮手。回到蒙特罗萨旅馆，坐在前脸墙上的，不是我的老*首席向导*米歇尔·克罗又是谁。我原以为他是随 B——先生来的
 
 ===Original===
@@ -4140,8 +4015,8 @@ So Croz and I became comrades once more; and as I threw myself on my bed and tri
 
 ===Chinese===
 
-B——先生来的，后来得知那位先生抱病到了夏蒙尼，又回了英国。克罗由此得脱，立刻被查尔斯·赫德森牧师雇下；他们同来采尔马特，与我们所图相同——就是试登马特洪峰！
-弗朗西斯·道格拉斯勋爵与我在蒙特罗萨进餐，刚毕，赫德森先生偕一位朋友走进餐厅。他们察看山势归来；闲人围问他们的打算。克罗所言得到证实：赫德森先生打算明日与我们同时出发。我们出室相商，一致认为两个独立的队同时上山、同指一目标，殊为不妥。于是邀赫德森先生入伙，他应允了。接纳他的朋友——哈多先生——之前，我谨慎地探问他在阿尔卑斯干过什么；赫德森先生的回答，我记得大意是：「哈多先生登勃朗峰比多数人快。」355他又提了几次我不知晓的行程，并补充答道：「我认为他跟我们去足够格。」哈多先生就此再无二问地被接纳；接着谈向导的事。赫德森认为克罗与老彼得足矣；此事交由两位当事人裁夺，他们并无异议。
+B——先生来的，后来得知那位先生抱病到了沙莫尼，又回了英国。克罗由此得脱，立刻被查尔斯·哈德森牧师雇下；他们同来采尔马特，与我们所图相同——就是试登马特洪峰！
+弗朗西斯·道格拉斯勋爵与我在蒙特罗萨进餐，刚毕，哈德森先生偕一位朋友走进餐厅。他们察看山势归来；闲人围问他们的打算。克罗所言得到证实：哈德森先生打算明日与我们同时出发。我们出室相商，一致认为两个独立的队同时上山、同指一目标，殊为不妥。于是邀哈德森先生入伙，他应允了。接纳他的朋友——哈多先生——之前，我谨慎地探问他在阿尔卑斯干过什么；哈德森先生的回答，我记得大意是：「哈多先生登勃朗峰比多数人快。」355他又提了几次我不知晓的行程，并补充答道：「我认为他跟我们去足够格。」哈多先生就此再无二问地被接纳；接着谈向导的事。哈德森认为克罗与老彼得足矣；此事交由两位当事人裁夺，他们并无异议。
 于是克罗与我再度成为同袍；我倒在床上欲睡时，不禁惊叹那一连串奇缘：先是将我们分开、又将我们聚拢的种种巧局。我想起那个使他错接 B——先生之约的误会；想起他不肯走我的路线；想起他劝我们把力气移向勃朗峰山脉；想起阿尔默与比纳的退场；卡雷尔的背弃；弗朗西斯·道格拉斯勋爵的到来；末了，我们在采尔马特的不期而遇。我思来想去，忍不住自问：「下一步还有什么？」这条致命的因果链上但凡少一环，我要讲的故事将多么不同！
 
 ## XXI The First Ascent of the Matterhorn / XXI 首登马特洪峰
@@ -4223,7 +4098,7 @@ We returned to the southern end of the ridge to build a cairn, and then paid hom
 ===Chinese===
 
 那面旗寒碜，也没有风把它展开，可四面都望见了。采尔马特望见了——里费尔望见了——托尔南什谷望见了。在布勒伊，守望的人们高喊：「胜利是我们的！」他们为卡雷尔喝「布拉沃」，为意大利呼「万岁」，赶忙张罗*过节*。次日，幻梦破灭。「一切都变了；探险者们回来时悲伤——颓丧——灰心——惶惑——阴郁。」「是真的，」人们说，「我们亲眼看见他们——他们朝我们扔石头！古老的传说*果然*不假——马特洪峰顶有精灵！」371
-我们回到棱的南端垒石堆，随后向景致致敬。372 那天是坏天气之前常见的那种绝顶安宁清澈的日子。大气纹丝不动，无云无雾。五十英里——不，一百英里——外的山，轮廓分明，宛如近在咫尺。它们的细节——山脊与危崖，积雪与冰川——以毫无瑕疵的清晰度挺立。认出那些旧日熟悉的面目时，往年快乐时日的愉快念头不招自来。诸峰无一隐藏——阿尔卑斯的每一座主峰都露了面。此刻我犹清晰看见——巨人们的内圈大环，背后是重重山脉、山链与山块。先来当布朗什峰，苍老而宏伟；加贝尔峰与尖峭的罗特峰；随后是无双的魏斯峰；高耸的米沙贝尔群峰，两侧是阿勒莱因峰、斯特拉尔峰与林普菲施峰；然后是罗莎峰——连同它众多的峰尖——利斯坎姆峰与布赖特峰。身后是芬斯特拉阿霍恩峰君临的伯尔尼高地；辛普朗与圣哥达诸群；迪斯格拉齐亚与奥特勒。朝南，我们俯瞰皮埃蒙特平原上的基瓦索，以及更远。维索峰——百里之遥——仿佛近在眉睫；滨海阿尔卑斯——一百三十英里外——无一丝雾霭。然后是我的初恋——佩尔武峰；埃克兰峰与梅耶峰；格拉延诸群；末了，在西面，于朗朗日光中升起的，是万王之王——勃朗峰。我们脚下万英尺，是采尔马特绿色的田畴，点缀着牧人小屋，蓝烟懒懒升起。另一侧八千英尺之下，是布勒伊的牧场。
+我们回到棱的南端垒石堆，随后向景致致敬。372 那天是坏天气之前常见的那种绝顶安宁清澈的日子。大气纹丝不动，无云无雾。五十英里——不，一百英里——外的山，轮廓分明，宛如近在咫尺。它们的细节——山脊与危崖，积雪与冰川——以毫无瑕疵的清晰度挺立。认出那些旧日熟悉的面目时，往年快乐时日的愉快念头不招自来。诸峰无一隐藏——阿尔卑斯的每一座主峰都露了面。此刻我犹清晰看见——巨人们的内圈大环，背后是重重山脉、山链与山块。先来当布朗什峰，苍老而宏伟；加贝尔峰与尖峭的罗特峰；随后是无双的魏斯峰；高耸的米沙贝尔群峰，两侧是阿拉林峰、施特拉尔峰与林普菲施峰；然后是罗莎峰——连同它众多的峰尖——利斯坎姆峰与布赖特峰。身后是芬斯特拉阿霍恩峰君临的伯尔尼高地；辛普朗与圣哥达诸群；迪斯格拉齐亚与奥特勒。朝南，我们俯瞰皮埃蒙特平原上的基瓦索，以及更远。维索山——百里之遥——仿佛近在眉睫；滨海阿尔卑斯——一百三十英里外——无一丝雾霭。然后是我的初恋——佩尔武峰；埃克兰峰与梅耶峰；格拉延诸群；末了，在西面，于朗朗日光中升起的，是万王之王——勃朗峰。我们脚下万英尺，是采尔马特绿色的田畴，点缀着牧人小屋，蓝烟懒懒升起。另一侧八千英尺之下，是布勒伊的牧场。
 
 ===Original===
 
@@ -4245,7 +4120,6 @@ It passed away too quickly, and we began to prepare for the descent.
 
 ## XXII Descent of the Matterhorn373 / 第二十二章 马特洪峰下撤373
 ===Original===
-
 Hudson and I again consulted as to the best and safest arrangement of the party. We agreed that it would be best for Croz to go first,374 and Hadow second; Hudson, who was almost equal to a born mountaineer in sureness of foot, wished to be third; Lord Francis Douglas was placed next, and old Peter, the strongest of the remainder, after him. I suggested to Hudson that we should attach a rope to the rocks on our arrival at the difficult bit, and hold it as we descended, as an additional protection. He approved the idea, but it was not definitely settled that it should be done. The party was being arranged in the above order whilst I was sketching the summit, and they had finished, and were waiting for me to be tied in line, when someone remembered that our names had not been left in a bottle. They requested me to write them down, and moved off while it was being done.
 A few minutes afterwards I tied myself to young Peter, ran down after the others, and caught them just as they were commencing the descent of the difficult part.375 Great care was being taken. Only one man was moving at a time; when he was firmly planted the next advanced, and so on. They had not, however, attached the additional rope to rocks, and nothing was said about it. The suggestion was not made for my own sake, and I am not sure that it even occurred to me again. For some little distance we two followed the others, detached from them, and should have continued so had not Lord Francis Douglas asked me, about 3 p.m., to tie on to old Peter, as he feared, he said, that Taugwalder would not be able to hold his ground if a slip occurred.
 ---
@@ -4254,62 +4128,52 @@ A few minutes later, a sharp-eyed lad ran into the Monte Rosa hotel, to Seiler, 
 Michel Croz had laid aside his axe, and in order to give Mr. Hadow greater security, was absolutely taking hold of his legs, and putting his feet, one by one, into their proper positions.376 So far as I know, no one was actually descending.
 
 ===Chinese===
-
-赫德森与我再次商议全队怎样安排最好、最安全。我们一致认为：最好由克罗打头，374哈多第二；赫德森脚下的稳当几乎不输天生的登山家，自愿居第三；弗朗西斯·道格拉斯勋爵排在其后，余下人中最壮的老彼得随他。我向赫德森提议，到那段难走的地方后，把一条绳拴在岩石上，下撤时拉着它，作双保险。他赞成这个主意，但没有明确议定照办。众人按上述次序排定队时我正在画峰顶；他们排完，等我结绳入列，这时有人想起还没把我们的名字留在瓶里。他们请我写下，写的时候便先动身了。
+哈德森与我再次商议全队怎样安排最好、最安全。我们一致认为：最好由克罗打头，374哈多第二；哈德森脚下的稳当几乎不输天生的登山家，自愿居第三；弗朗西斯·道格拉斯勋爵排在其后，余下人中最壮的老彼得随他。我向哈德森提议，到那段难走的地方后，把一条绳拴在岩石上，下撤时拉着它，作双保险。他赞成这个主意，但没有明确议定照办。众人按上述次序排定队时我正在画峰顶；他们排完，等我结绳入列，这时有人想起还没把我们的名字留在瓶里。他们请我写下，写的时候便先动身了。
 几分钟后我把自己拴上小彼得，追下去，恰在他们开始下那难走的一段时赶上。375大家极小心：一次只动一个人；他站稳了，下一个才上，如此依次。但他们没有把那条备用绳拴上岩石，此事也无人再提。这建议本非为我自己；我甚至不敢肯定自己后来又想起过它。有一小段，我们两个缀在他们后面，并不相连；若非弗朗西斯·道格拉斯勋爵在下午 3 时左右请我拴到老彼得身上——他说，怕一旦有人失足，陶格瓦尔德撑不住——本来还会这样走到底。
 ---
-几分钟后，一个眼尖的少年奔进蒙特罗萨旅馆找塞勒，说他看见一道雪崩从马特洪峰顶落到马特洪峰冰川上。孩子因编瞎话挨了训斥；然而他是对的——他所见的，是这样一幕。
+几分钟后，一个眼尖的少年奔进蒙特罗萨旅馆找赛勒，说他看见一道雪崩从马特洪峰顶落到马特洪峰冰川上。孩子因编瞎话挨了训斥；然而他是对的——他所见的，是这样一幕。
 ---
-米歇尔·克罗已收起斧子；为让哈多先生更稳当，他索性用手攞住他的双腿，把他的脚一双一双摆到该在的位置上。376据我所知，当时没有一个人在下。
+米歇尔·克罗已收起冰镐；为让哈多先生更稳当，他索性用手托住他的双腿，把他的脚一只一只摆到该在的位置上。376据我所知，当时没有一个人在下。
 
 ===Original===
-
 I cannot speak with certainty, because the two leading men were partially hidden from my sight by an intervening mass of rock, but it is my belief, from the movements of their shoulders, that Croz, having done as I have said, was in the act of turning round to go down a step or two himself; at this moment Mr. Hadow slipped, fell against him, and knocked him over. I heard one startled exclamation from Croz, then saw him and Mr. Hadow flying downwards; in another moment Hudson was dragged from his steps, and Lord F. Douglas immediately after him.377 All this was the work of a moment. Immediately we heard Croz’s exclamation, old Peter and I planted ourselves as firmly as the rocks would permit:378 the rope was taut between us, and the jerk came on us both as on one man. We held; but the rope broke midway between Taugwalder and Lord Francis Douglas. For a few seconds we saw our unfortunate companions sliding downwards on their backs, and spreading out their hands, endeavouring to save themselves. They passed from our sight uninjured, disappeared one by one, and fell from precipice to precipice on to the Matterhorngletscher below, a distance of nearly 4,000 feet in height. From the moment the rope broke it was impossible to help them.
 So perished our comrades! For the space of half-an-hour we remained on the spot without moving a single step. The two men, paralysed by terror, cried like infants, and trembled in such a manner as to threaten us with the fate of the others. Old Peter rent the air with exclamations of “Chamounix! Oh, what will Chamounix say?” He meant, Who would believe that Croz could fall? The young man did nothing but scream or sob, “We are lost! we are lost!” Fixed between the two, I could neither move up nor down. I begged young Peter to descend, but he dared not. Unless he did, we could not advance. Old Peter became alive to the danger, and swelled the cry, “We are lost! we are lost!” The father’s fear was natural﻿—he trembled for his son; the young man’s fear was cowardly﻿—he thought of self alone. At last old Peter summoned up courage, and changed his position to a rock to which he could fix the rope; the young man then descended, and we all stood together. Immediately we did so, I asked for the rope which had given way, and found, to my surprise﻿—indeed, to my horror﻿—that it was the weakest of the three ropes.
 
 ===Chinese===
-
-我不敢说死，因为前两人被中间一坨岩石半遮着，我看不全；但从他们肩部的动静，我相信：克罗如我所说做完这些，正转身要自己往下挪一两步；就在这一刻，哈多先生脚下一滑，撞在他身上，把他撞了下去。我听见克罗一声惊呼，随即看见他与哈多先生向下飞去；转瞬间赫德森被从台阶上拽走，弗·道格拉斯勋爵紧跟在他之后。377一切不过一瞬。克罗的惊呼一起，老彼得与我便在岩石允许的范围内死死扎住：378我们之间的绳绷紧了，那股冲力像打在一个人身上似的打在我们两个身上。我们撑住了；绳却在陶格瓦尔德与弗朗西斯·道格拉斯勋爵之间断作两截。有几秒钟，我们看见那几位不幸的同伴仰面向下滑，张开双手，竭力自救。他们从我们眼前消失时还完好，一个接一个没了踪影，从一道绝壁坠向另一道绝壁，落向下面的马特洪峰冰川——高差近 4,000 英尺。绳断的那一刻起，无人能救。
-我们的同伴就这样殒命！我们在原地站了半个钟头，一步未挪。两个陶格瓦尔德吓得瘫软，像婴孩一样哭，抖得叫我们也要步其后尘。老彼得哀声冲天：「夏蒙尼！哦，夏蒙尼会怎么说？」他的意思是：谁能相信克罗会坠亡？那年轻的只会尖叫、呜咽：「我们完了！我们完了！」我夾在两人当中，上不得，下不得。我求小彼得下去，他不敢。他不下去，我们就动不了。老彼得觉出险情，也放大了哭声：「我们完了！我们完了！」父亲的恐惧出于天性——他为儿子发抖；年轻人的恐惧是怯懦——他只想到自己。末了老彼得鼓起勇气，挪到一块能把绳固定的岩石上；年轻人这才下来，我们站到一处。刚一站定，我就要过那根断绳，一看——惊得、简直吓得我——竟是三根绳里最弱的那根。
+我不敢说死，因为前两人被中间一坨岩石半遮着，我看不全；但从他们肩部的动静，我相信：克罗如我所说做完这些，正转身要自己往下挪一两步；就在这一刻，哈多先生脚下一滑，撞在他身上，把他撞了下去。我听见克罗一声惊呼，随即看见他与哈多先生向下飞去；转瞬间哈德森被从台阶上拽走，弗·道格拉斯勋爵紧跟在他之后。377一切不过一瞬。克罗的惊呼一起，老彼得与我便在岩石允许的范围内死死扎住：378我们之间的绳绷紧了，那股冲力像打在一个人身上似的打在我们两个身上。我们撑住了；绳却在陶格瓦尔德与弗朗西斯·道格拉斯勋爵之间断作两截。有几秒钟，我们看见那几位不幸的同伴仰面向下滑，张开双手，竭力自救。他们从我们眼前消失时还完好，一个接一个没了踪影，从一道绝壁坠向另一道绝壁，落向下面的马特洪峰冰川——高差近 4,000 英尺。绳断的那一刻起，无人能救。
+我们的同伴就这样殒命！我们在原地站了半个钟头，一步未挪。两个陶格瓦尔德吓得瘫软，像婴孩一样哭，抖得叫我们也要步其后尘。老彼得哀声冲天：「沙莫尼！哦，沙莫尼会怎么说？」他的意思是：谁能相信克罗会坠亡？那年轻的只会尖叫、呜咽：「我们完了！我们完了！」我夾在两人当中，上不得，下不得。我求小彼得下去，他不敢。他不下去，我们就动不了。老彼得觉出险情，也放大了哭声：「我们完了！我们完了！」父亲的恐惧出于天性——他为儿子发抖；年轻人的恐惧是怯懦——他只想到自己。末了老彼得鼓起勇气，挪到一块能把绳固定的岩石上；年轻人这才下来，我们站到一处。刚一站定，我就要过那根断绳，一看——惊得、简直吓得我——竟是三根绳里最弱的那根。
 
 ===Original===
-
 It was not brought, and should not have been employed, for the purpose for which it was used. It was old rope, and, compared with the others, was feeble. It was intended as a reserve, in case we had to leave much rope behind, attached to rocks. I saw at once that a serious question was involved, and made him give me the end. It had broken in midair, and it did not appear to have sustained previous injury.
 For more than two hours afterwards I thought almost every moment that the next would be my last; for the Taugwalders, utterly unnerved, were not only incapable of giving assistance, but were in such a state that a slip might have been expected from them at any moment. After a time, we were able to do that which should have been done at first, and fixed rope to firm rocks, in addition to being tied together. These ropes were cut from time to time, and were left behind.379 Even with their assurance the men were afraid to proceed, and several times old Peter turned with ashy face and faltering limbs, and said, with terrible emphasis, “*I cannot!*”
 About 6 p.m. we arrived at the snow upon the ridge descending towards Zermatt, and all peril was over. We frequently looked, but in vain, for traces of our unfortunate companions; we bent over the ridge and cried to them, but no sound returned. Convinced at last that they were neither within sight nor hearing, we ceased from our useless efforts; and, too cast down for speech, silently gathered up our things, and the little effects of those who were lost, preparatory to continuing the descent. When, lo! a mighty arch appeared, rising above the Lyskamm, high into the sky. Pale, colourless, and noiseless, but perfectly sharp and defined, except where it was lost in the clouds, this unearthly apparition seemed like a vision from another world; and, almost appalled, we watched with amazement the gradual development of two vast crosses, one on either side. If the Taugwalders had not been the first to perceive it, I should have doubted my senses. They thought it had some connection with the accident, and I, after a while, that it might bear some relation to ourselves. But our movements had no effect upon it. The spectral forms remained motionless. It was a fearful and wonderful sight; unique in my experience, and impressive beyond description, coming at such a moment.380
 I was ready to leave, and waiting for the others.
 
 ===Chinese===
-
 它不是为此带来的，也不该派作这个用场。这是根旧绳，同另两根比气力单薄。它的本分是作备用，防备我们把许多绳拴在岩石上留在后面。我立刻看出此事非同小可，叫他交出绳头。断口在半空崩开，看不出先前受过伤。
 此后两个多小时，我几乎时时刻刻都觉得下一刻便是我最后一刻：陶格瓦尔德父子彻底垮了，不仅帮不上忙，而且那副样子随时可能自己失足。过了一阵，我们才做了起先就该做的事：除结绳外，又把绳固定在牢靠的岩石上。这些绳一段段砍断，留在了后面。379纵有这些保障，两人还是怕走；老彼得几次回过头来，面如死灰、四肢发颤，说得万分吃力：「*我不行！*」
 约下午 6 时，我们到了通往采尔马特下行的棱线雪上，一切险厄皆已过去。我们频频张望不幸同伴的踪迹，徒然；我们俯身向棱线外呼喊他们，没有回声。终于确信他们既不在望中也不在闻中，我们停止了无用的努力；悲得说不出话，默默收拾起自己的东西和遇难者的小件遗物，准备续行下撤。忽然——一座巨大的拱出现在利斯科姆峰上空，高高升入天际。苍白、无色、无声，却轮廓分明——唯没入云处除外——这超尘的异象恍如来自另一世界的幻影；我们几乎是骇然地、惊愕地望着它渐渐展开成两具巨十字，一左一右。若非陶格瓦尔德父子先看见，我简直要疑心自己的感官。他们以为它与这场横祸有某种关联；我过了一阵，也以为它或许与我们自身相关。可我们的动作对它毫无影响。那些幽灵般的形体一动不动。那景象可畏而奇妙；在我的经历中独一无二，又逢此时刻，其撼人笔墨难名。380
 我已整装待发，等着他们。
 
 ===Original===
-
 They had recovered their appetites and the use of their tongues. They spoke in patois, which I did not understand. At length the son said in French, “Monsieur.” “Yes.” “We are poor men; we have lost our Herr; we shall not get paid; we can ill afford this.”381 “Stop!” I said, interrupting him, “that is nonsense; I shall pay you, of course, just as if your Herr were here.” They talked together in their patois for a short time, and then the son spoke again. “We don’t wish you to pay us. We wish you to write in the hotel-book at Zermatt, and to your journals, that we have not been paid.” “What nonsense are you talking? I don’t understand you. What do you mean?” He proceeded﻿—“Why, next year there will be many travellers at Zermatt, and we shall get more *voyageurs*.”382
 Who would answer such a proposition? I made them no reply in words,383 but they knew very well the indignation that I felt. They filled the cup of bitterness to overflowing, and I tore down the cliff, madly and recklessly, in a way that caused them, more than once, to inquire if I wished to kill them. Night fell; and for an hour the descent was continued in the darkness. At half-past 9 a resting-place was found, and upon a wretched slab, barely large enough to hold the three, we passed six miserable hours. At daybreak the descent was resumed, and from the Hörnli ridge we ran down to the chalets of Buhl, and on to Zermatt. Seiler met me at his door, and followed in silence to my room. “What is the matter?” “The Taugwalders and I have returned.” He did not need more, and burst into tears; but lost no time in useless lamentations, and set to work to arouse the village. Ere long a score of men had started to ascend the Hohlicht heights, above Kalbermatt and Z’Mutt, which commanded the plateau of the Matterhorngletscher. They returned after six hours, and reported that they had seen the bodies lying motionless on the snow. This was on Saturday; and they proposed that we should leave on Sunday evening, so as to arrive upon the plateau at daybreak on Monday. Unwilling to lose the slightest chance, the Rev. J. McCormick and I resolved to start on Sunday morning. The Zermatt men, threatened with excommunication by their priests if they failed to attend the early mass, were unable to accompany us. To several of them, at least, this was a severe trial.
 
 ===Chinese===
-
 他们的胃口和舌头都回来了。他们说土话，我听不懂。末了那儿子用法语说：「先生。」「嗯。」「我们是穷人；我们的先生没了；工钱拿不到了；这我们受不了。」381「打住！」我打断他，「胡说；我当然照付，就当你们的先生还在。」他们用土话叽咕了一阵，那儿子又开口：「我们不要您付钱。我们要您在采尔马特的旅馆簿上、在您的报刊上写明：我们没拿到工钱。」「你胡扯什么？我听不懂。什么意思？」他于是道：「嗐，明年采尔马特游客多得很，我们的*客人*也会更多。」382
-这种话谁接得住？我没有用言语回答他们，383但他们非常清楚我心头的愤慨。苦难之杯被他们斟得漫了出来；我发疯似的、不管不顾地冲下崖壁，那架势不止一次叫他们发问：是不是想连他们也弄死。夜幕降临；摸黑又下了一个钟头。9 时半寻得一处歇脚地；在一块仅容三人的可怜石板上，我们捱过六个悲惨的钟头。破晓续降，从赫尔尼利棱线直奔布尔牧屋，再进采尔马特。塞勒在门口迎住我，默默跟我进房。「出什么事了？」「陶格瓦尔德父子与我回来了。」不须多说，他泪如泉涌；却不耽于无用的哀恸，立即着手唤起全村。不多时，二十来人已动身上霍赫利希特高地——卡尔伯马特与茨穆特上方、俯瞰马特洪峰冰川高原之处。他们六小时后返回，报称看见遗体一动不动躺在雪上。这天是礼拜六；他们提议我们礼拜天傍晚出发，礼拜一破晓到达高原。为不错过一丝机会，J·麦考密克牧师与我决意礼拜天早晨就走。采尔马特人被神父们以革出教门相胁、非望早弥撒不可，不能同往；至少对其中几位，这是严峻的考验。
+这种话谁接得住？我没有用言语回答他们，383但他们非常清楚我心头的愤慨。苦难之杯被他们斟得漫了出来；我发疯似的、不管不顾地冲下崖壁，那架势不止一次叫他们发问：是不是想连他们也弄死。夜幕降临；摸黑又下了一个钟头。9 时半寻得一处歇脚地；在一块仅容三人的可怜石板上，我们捱过六个悲惨的钟头。破晓续降，从赫恩利棱线直奔布尔牧屋，再进采尔马特。赛勒在门口迎住我，默默跟我进房。「出什么事了？」「陶格瓦尔德父子与我回来了。」不须多说，他泪如泉涌；却不耽于无用的哀恸，立即着手唤起全村。不多时，二十来人已动身上霍赫利希特高地——卡尔伯马特与茨穆特上方、俯瞰马特洪峰冰川高原之处。他们六小时后返回，报称看见遗体一动不动躺在雪上。这天是礼拜六；他们提议我们礼拜天傍晚出发，礼拜一破晓到达高原。为不错过一丝机会，J·麦考密克牧师与我决意礼拜天早晨就走。采尔马特人被神父们以革出教门相胁、非望早弥撒不可，不能同往；至少对其中几位，这是严峻的考验。
 
 ===Original===
-
 Peter Perrn declared with tears that nothing else would have prevented him from joining in the search for his old comrades. Englishmen came to our aid. The Rev. J. Robertson and Mr. J. Phillpotts offered themselves, and their guide Franz Andermatten;384 another Englishman lent us Joseph Marie and Alexandre Lochmatter. Frédéric Payot, and Jean Tairraz, of Chamounix, also volunteered.
 We started at 2 a.m. on Sunday the 16th, and followed the route that we had taken on the previous Thursday as far as the Hörnli. Thence we went down to the right of the ridge,385 and mounted through the seracs of the Matterhorngletscher. By 8:30 we had got to the plateau at the top of the glacier, and within sight of the corner in which we knew my companions must be.386 As we saw one weather-beaten man after another raise the telescope, turn deadly pale, and pass it on without a word to the next, we knew that all hope was gone. We approached. They had fallen below as they had fallen above﻿—Croz a little in advance, Hadow near him, and Hudson some distance behind; but of Lord Francis Douglas we could see nothing.387 We left them where they fell; buried in snow at the base of the grandest cliff of the most majestic mountain of the Alps.
 All those who had fallen had been tied with the Manilla, or with the second and equally strong rope, and, consequently, there had been only one link﻿—that between old Peter and Lord Francis Douglas﻿—where the weaker rope had been used. This had a very ugly look for Taugwalder, for it was not possible to suppose that the others would have sanctioned the employment of a rope so greatly inferior in strength when there were more than two hundred and fifty feet of the better qualities still remaining out of use.389 For the sake of the old guide (who bore a good reputation), and upon all other accounts, it was desirable that this matter should be cleared up; and after my examination before the court of inquiry which was instituted by the Government was over, I handed in a number of questions which were framed so as to afford old Peter an opportunity of exculpating himself from the grave suspicions which at once fell upon him. The questions, I was told, were put and answered; but the answers, although promised, have never reached me.
 
 ===Chinese===
-
-彼得·佩恩含泪宣称：若非此事，天大的事也拦不住他去找旧日同伴。英国人赶来相助。J·罗伯逊牧师与 J·菲尔波茨先生携其向导弗朗茨·安德马滕自告奋勇；384另一位英国人借给我们约瑟夫·马里与亚历山大·洛克马特。夏蒙尼的弗雷德里克·帕约与让·泰拉兹也自愿前来。
-礼拜天（16 日）凌晨 2 时出发，循上周四的老路到赫尔尼利。由此偏棱线右侧下行，385穿过马特洪峰冰川的冰塔群上攀。8 时 30 分已到冰川顶上的高原，望得见我们明知同伴必在的那处死角。386看着一个又一个饱经风霜的人举起望远镜、脸色霉时惨白、一言不发把镜子递给下一位，我们知道一切希望都没了。我们走近。他们坠落时的次序同在山上时一样——克罗略在前，哈多挨着他，赫德森落后一段；唯独弗朗西斯·道格拉斯勋爵，我们什么也看不见。387我们把他们留在坠落之处；埋在阿尔卑斯最雄伟之山最壮丽的绝壁脚下的雪里。
+彼得·佩恩含泪宣称：若非此事，天大的事也拦不住他去找旧日同伴。英国人赶来相助。J·罗伯逊牧师与 J·菲尔波茨先生携其向导弗朗茨·安德马滕自告奋勇；384另一位英国人借给我们约瑟夫·马里与亚历山大·洛克马特。沙莫尼的弗雷德里克·帕约与让·泰拉兹也自愿前来。
+礼拜天（16 日）凌晨 2 时出发，循上周四的老路到赫恩利。由此偏棱线右侧下行，385穿过马特洪峰冰川的冰塔群上攀。8 时 30 分已到冰川顶上的高原，望得见我们明知同伴必在的那处死角。386看着一个又一个饱经风霜的人举起望远镜、脸色霉时惨白、一言不发把镜子递给下一位，我们知道一切希望都没了。我们走近。他们坠落时的次序同在山上时一样——克罗略在前，哈多挨着他，哈德森落后一段；唯独弗朗西斯·道格拉斯勋爵，我们什么也看不见。387我们把他们留在坠落之处；埋在阿尔卑斯最雄伟之山最壮丽的绝壁脚下的雪里。
 遇难者结的都是马尼拉绳，或那第二条同样结实的绳；因此只有一环——老彼得与弗朗西斯·道格拉斯勋爵之间——用的是那根弱绳。这对陶格瓦尔德非常难堪：试想还有二百五十多英尺更好的绳闲置未用，谁也不能设想旁人会认可用一根强度远逊的绳。389为这位老向导（他素著令誉）着想，也为一切着想，此事亟须查明；政府设的调查庭问完我的话后，我递交了一串问题，措辞特意给老彼得一个洗清那些立刻落到他头上的重大疑点的机会。据说问题问了、也答了；但答复虽经允诺，至今没有到我手里。
 
 ===Original===
-
 390
 Meanwhile, the administration sent strict injunctions to recover the bodies, and upon the 19th of July, twenty-one men of Zermatt accomplished that sad and dangerous task.391 Of the body of Lord Francis Douglas they, too, saw nothing; it was probably still arrested on the rocks above.392 The remains of Hudson and Hadow were interred upon the north side of the Zermatt Church, in the presence of a reverent crowd of sympathising friends. The body of Michel Croz lies upon the other side, under a simpler tomb; whose inscription bears honourable testimony to his rectitude, to his courage, and to his devotion.393
 ---
@@ -4318,15 +4182,14 @@ So the traditional inaccessibility of the Matterhorn was vanquished, and was rep
 The play is over, and the curtain is about to fall. Before we part, a word upon the graver teachings of the mountains. See yonder height! ’Tis far away﻿—unbidden comes the word “Impossible!” “Not so,” says the mountaineer. “The way is long, I know; it’s difficult﻿—it may be﻿—dangerous. It’s possible, I’m sure; I’ll seek the way; take counsel of my brother mountaineers, and find how they have gained similar heights, and learned to avoid the dangers.” He starts (all slumbering down below); the path is slippery﻿—may be laborious, too.
 
 ===Chinese===
-
-390 与此同时，当局严令寻回遗体；7 月 19 日，二十一名采尔马特人完成了那件悲怆而危险的任务。391弗朗西斯·道格拉斯勋爵的遗体，他们也未曾见到；多半仍悬在上面某处岩石上。392赫德森与哈多的遗骸安葬于采尔马特教堂北侧，一群肃穆的吊唁友人在场。米歇尔·克罗的遗体葬在另一侧，坟茔更为简朴；碑文为他的人品、胆气与忠诚作证，字字可敬。393
+390
+与此同时，当局严令寻回遗体；7 月 19 日，二十一名采尔马特人完成了那件悲怆而危险的任务。391弗朗西斯·道格拉斯勋爵的遗体，他们也未曾见到；多半仍悬在上面某处岩石上。392哈德森与哈多的遗骸安葬于采尔马特教堂北侧，一群肃穆的吊唁友人在场。米歇尔·克罗的遗体葬在另一侧，坟茔更为简朴；碑文为他的人品、胆气与忠诚作证，字字可敬。393
 ---
-于是，马特洪峰那传统的「不可企及」被攻破了，代之而起的是更真实的传说。还会有别的人来试攀它高傲的崖壁；但对谁，它都不再是它之于早期探路者的那座山。还会有别人的脚踏上它的峰顶之雪；但谁也不会知道第一批凝望那奇妙全景的人的心情；而且我信托，谁也不会被迫讲述乐极生悲、笑变作哭的故事。它原是个顽强的对手：抗得久，下手狠；末了却败得出人意料地轻易；然而像一个不留情的仇敌——被征服而不曾被击垮——它实施了可怕的报复。或有那么一天，马特洪峰不复存在，只剩一堆不成形状的碎石，标示这座大山曾经的位置；因为它正一个原子又一个原子、一寸又一寸、一码又一码，向无可抵御的诸力屈服。那一天还很遥远；千百年后，未生的世代仍将仰望它可畏的绝壁，惊叹它独一无二的形体。无论他们的观念多高、期望多夸张，没有一个会失望而归！
+于是，马特洪峰那传统的「不可企及」被攻破了，代之而起的是更真实的传说。还会有别的人来试攀它高傲的崖壁；但对谁，它都不再是它之于早期探路者的那座山。还会有别人的脚踏上它的峰顶之雪；但谁也不会知道第一批凝望那奇妙全景的人的心情；而且我深信，谁也不会被迫讲述乐极生悲、笑变作哭的故事。它原是个顽强的对手：抗得久，下手狠；末了却败得出人意料地轻易；然而像一个不留情的仇敌——被征服而不曾被击垮——它实施了可怕的报复。或有那么一天，马特洪峰不复存在，只剩一堆不成形状的碎石，标示这座大山曾经的位置；因为它正一个原子又一个原子、一寸又一寸、一码又一码，向无可抵御的诸力屈服。那一天还很遥远；千百年后，未生的世代仍将仰望它可畏的绝壁，惊叹它独一无二的形体。无论他们的观念多高、期望多夸张，没有一个会失望而归！
 ---
 戏已演完，帷幕将落。分手之前，说几句山的较严肃的教益。看那高处！那么遥远——「不可能」三字不招自来。「不然，」登山者说，「路长，我知道；难——或许——也险。但可能，我确信；我去找路；向登山的同道讨教，看他们如何登上类似的高处、学会避开那些危险。」他出发了（山下众人尚在酣睡）；路滑——也许还苦。
 
 ===Original===
-
 Caution and perseverance gain the day﻿—the height is reached! and those beneath cry, “Incredible; ’tis superhuman!”
 We who go mountain-scrambling have constantly set before us the superiority of fixed purpose or perseverance to brute force. We know that each height, each step, must be gained by patient, laborious toil, and that wishing cannot take the place of working; we know the benefits of mutual aid; that many a difficulty must be encountered, and many an obstacle must be grappled with or turned, but we know that where there’s a will there’s a way: and we come back to our daily occupations better fitted to fight the battle of life, and to overcome the impediments which obstruct our paths, strengthened and cheered by the recollection of past labours, and by the memories of victories gained in other fields.
 I have not made myself either an advocate or an apologist for mountaineering, nor do I now intend to usurp the functions of a moralist; but my task would have been ill performed if it had been concluded without one reference to the more serious lessons of the mountaineer. We glory in the physical regeneration which is the product of our exertions; we exult over the grandeur of the scenes that are brought before our eyes, the splendours of sunrise and sunset, and the beauties of hill, dale, lake, wood, and waterfall; but we value more highly the development of manliness, and the evolution, under combat with difficulties, of those noble qualities of human nature﻿—courage, patience, endurance, and fortitude.
@@ -4335,7 +4198,6 @@ Some hold these virtues in less estimation, and assign base and contemptible mot
 > “Be thou chaste as ice, as pure as snow, thou shalt not escape calumny.”
 
 ===Chinese===
-
 谨慎加坚韧赢得这一天——高处到达了！山下的人喊：「难以置信；这不是人力！」
 我们这些攀行于山间的人，眼前时时摆着这样一个道理：定向与坚韧胜过蛮力。我们知道，每一高度、每一步，都须靠耐心辛苦的劳作去挣；愿望代替不了实干。我们懂得互助之益；知道困难须一个个面对、障碍须一个个扳倒或绕过；但我们更知道有志者事竟成。于是回到日常的营生时，我们更胜任人生的战斗，更能扫清挡路的一切——旧日劳苦的记忆、别处赢得的胜利的追怀，使我们更坚强，也更振奋。
 我既未自任登山的辩护士，也不想僭居道学家的位置；但若连一句登山者更严肃的功课都不提便收束全书，这差事便算办砸了。我们为劳作换来的体魄新生而自豪；为呈于眼前的壮丽景致、日出的辉煌与日落的绚烂、丘壑林泉之美而心醉；但我们更珍视男子气概的养成，珍视在同困难的搏斗中焕发出的人性的高贵品质——勇气、耐心、坚忍与刚毅。
@@ -4344,13 +4206,11 @@ Some hold these virtues in less estimation, and assign base and contemptible mot
 > 「你纵然冰清玉洁如冰雪，也逃不过诽谤。」
 
 ===Original===
-
 Others, again, who are not detractors, find mountaineering, as a sport, to be wholly unintelligible. It is not greatly to be wondered at﻿—we are not all constituted alike. Mountaineering is a pursuit essentially adapted to the young or vigorous, and not to the old or feeble. To the latter, toil may be no pleasure; and it is often said by such persons, “This man is making a toil of pleasure.” Let the motto on the titlepage be an answer, if an answer be required. Toil he must who goes mountaineering; but out of the toil comes strength (not merely muscular energy﻿—more than that), an awakening of all the faculties; and from the strength arises pleasure. Then, again, it is often asked, in tones which seem to imply that the answer must, at least, be doubtful, “But does it repay you?” Well, we cannot estimate our enjoyment as you measure your wine, or weigh your lead﻿—it is real, nevertheless. If I could blot out every reminiscence, or erase every memory, still I should say that my scrambles amongst the Alps have repaid me, for they have given me two of the best things a man can possess﻿—health and friends.
 The recollections of past pleasures cannot be effaced. Even now as I write they crowd up before me. First comes an endless series of pictures, magnificent in form, effect, and colour. I see the great peaks, with clouded tops, seeming to mount up forever and ever; I hear the music of the distant herds, the peasant’s yodel, and the solemn church-bells; and I scent the fragrant breath of the pines: and after these have passed away, another train of thoughts succeeds﻿—of those who have been upright, brave, and true; of kind hearts and bold deeds; and of courtesies received at stranger hands, trifles in themselves, but expressive of that good will towards men which is the essence of charity.
 Still, the last, sad memory hovers round, and sometimes drifts across like floating mist, cutting off sunshine, and chilling the remembrance of happier times. There have been joys too great to be described in words, and there have been griefs upon which I have not dared to dwell; and with these in mind I say, Climb if you will, but remember that courage and strength are nought without prudence, and that a momentary negligence may destroy the happiness of a lifetime. Do nothing in haste; look well to each step; and from the beginning think what may be the end.
 
 ===Chinese===
-
 另有一些人并非诋毁者，只是全然不懂登山作为一项运动。这不足怪——我们并非一个模子铸的。登山本质上宜于年轻力壮者，不宜老弱。对后者，劳苦未必是乐事；这类人常说：「这人把乐事干成了苦工。」若须作答，就让扉页上的箴言作答吧。去登山就必须劳苦；而劳苦生力量（不止是筋骨之力——远不止此），生百般官能的觉醒；力量又生出快乐。再者，人们常这样问，语气里仿佛答案至少该是存疑：「可它值吗？」唔，我们的快乐无法像量酒称铅那样度量和称量——但它是真的。哪怕抹去全部回忆、擦掉一切记忆，我仍要说：我的阿尔卑斯攀行是值的——它们给了我一个人所能有的两样最好的东西：健康与朋友。
 往日之乐无从抹除。此刻我落笔，它们仍纷至沓来。先来的是无穷无尽的一轴画卷，形体、光影、色彩俱壮丽。我看见巨峰顶着云，仿佛要永远向上、再向上；我听见远方牧群的音乐、山民的约德尔与庄严的教堂钟声；我嗅到松林的清芬。这些逝去后，又来一列思绪——想起那些正直、勇敢、赤诚的人；仁厚的心与胆大的行；还有素不相识的手所给的殷勤——本身区区小事，却流露着对人的一片善意，那是仁爱的本真。
 然而那最后、最悲的记忆仍在徘徊，时而像浮雾般飘过，遮断阳光，冷却更快乐时光的回忆。有过语言无法形容的大乐，也有过我不敢多想的大哀；念及这些，我说：要爬，就爬吧；但记住：无审慎，勇气与力量皆归于零；一瞬的疏忽可毁一生的幸福。勿仓促行事；看清每一步；从一开始，就想好结局可能如何。
@@ -4404,163 +4264,136 @@ Before coming to me Rebot had helped Nance out of the snow; he was lying nearly 
 
 ===Chinese===
 
-【埃塞克斯郡清福德镇的 R·B·希思科特先生，在试沿南线登马特洪峰时，于距峰顶不出 500 英尺处，不幸被充当了一回避雷针。可以一说的是，马特洪峰（如一切孤立的阿尔卑斯岩石峰顶一样）常遭雷击。乔达诺先生已在别处指出，他在峰顶发现过电放电的众多痕迹。】396
+【埃塞克斯郡清福德镇的 R·B·希思科特先生，在试沿南线登马特洪峰时，于距峰顶不出 500 英尺处，不幸被充当了一回避雷针。可以一说的是，马特洪峰（如一切孤立的阿尔卑斯岩石峰顶一样）常遭雷击。焦尔达诺先生已在别处指出，他在峰顶发现过电放电的众多痕迹。】396
 「1869 年 7 月 30 日，我偕彼得·佩恩、小彼得·陶格瓦尔德和约斯·马基尼亚开始登攀。大气清澈，风向偏南。离峰顶很近时，一声极其响亮的霹雳炸响，我们认为还是下去稳妥。我们按如下次序下撤：——陶格瓦尔德第一，我其次，然后佩恩，马基尼亚殿后。临近幸福坳397 时，我腿上挨了狠狠一记刺痛，起初以为是有石头砸落；但一声响亮的霹雳立时告诉了我那是什么。佩恩也说腿上挨了一下。片刻之后我右臂挨了一记，那东西像顺着臂跑，如同伽伐尼电池的一击。同时众人都惊叫起来，喊着遭雷击了。雷暴在我们附近盘桓了一小会儿，渐渐消散。到小屋后，我发现佩恩手臂上有一道长长的灼痕；次日早晨他的腿肿得很厉害，使不上力。第二天我们下到布勒伊，又翻山去了采尔马特。同一天我的手开始肿，此后约一个星期都很无力。马基尼亚脖子两侧肿得很厉害；按他自述，雷打在他背上和脖子两侧。陶格瓦尔德的腿也有些肿。雷声惊天动地——比我此生听过的都响。无风，无雨，四外一片雾。」
 
 ## C Subsequent History of the Matterhorn398 / C 马特洪峰后事记398
 ===Original===
-
 The Val Tournanche natives who started to facilitate the way up the southwest ridge of the Matterhorn for MM. Giordano and Sella, pitched their tent upon my third platform, at the foot of the Great Tower (12,992 feet), and enjoyed several days of bad weather under its shelter. On the first fine day (13th of July) they began their work, and about midday on the 14th got on to the “shoulder,” and arrived at the base of the final peak (the point where Bennen stopped on July 28, 1862). The counsels of the party were then divided. Two﻿—Jean-Antoine Carrel and Joseph Maquignaz﻿—wished to go on; the others were not eager about it. A discussion took place, and the result was they all commenced to descend, and whilst upon the “cravate” (13,524) they heard our cries from the summit.399 Upon the 15th they went down to Breuil and reported their ill-success to M. Giordano (see Chapter XXI). That gentleman was naturally much disappointed, and pressed the men to set out again.400 Said he, “Until now I have striven for the honour of making the first ascent﻿—fate has decided against me﻿—I am beaten. Patience! Now, if I go to any further expense, it will be on your account, for your honour, and for your interests. Will you start again to settle the question, or, at least, to let there be no more uncertainty?” The majority of the men (in fact the whole of them with the exception of Jean-Antoine) refused point-blank to have anything more to do with the mountain. Carrel, however, stepped forward, saying, “As for me, I have not given it up; if you (turning to the Abbé Gorret) or the others will come, I will start again immediately.” “Not I!” said one. “No more for me,” cried a second. “If you would give me a thousand francs I would not go back,” said a third. The Abbé Gorret alone volunteered. This plucky priest was concerned in the very first attempts upon the mountain,401 and is an enthusiastic mountaineer. Carrel and the Abbé would have set out by themselves had not J. B. Bich and J.-A. Meynet (two men in the employ of Favre the innkeeper) come forward at the last moment. M. Giordano also wished to accompany them, but the men knew the nature of the work they had to undertake, and positively declined to be accompanied by an amateur.
 These four men left Breuil at 6:30 a.m. on July 16, at 1 p.m. arrived at the third tent-platform, and there passed the night.
 
 ===Chinese===
-
-为给乔达诺与塞拉两位先生开辟马特洪峰西南山脊的登路，托尔南什谷的土著们把帐篷扎在我的第三平台上（大塔脚下，12,992 英尺），在它的荫蔽下享受了几天坏天气。第一个晴天（7 月 13 日）他们开工，14 日中午前后上了「肩部」，到达末峰脚下（即贝嫩 1862 年 7 月 28 日止步之处）。这时队伍的意见分裂了。两人——让-安托万·卡雷尔和约瑟夫·马基尼亚——想继续；其余的人不热心。一番争论之后，结果是全体开始下撤；行至「领结」（13,524）时，他们听见了我们发自峰顶的呼喊。399 15 日他们下到布勒伊，向乔达诺先生报告了失利（见第二十一章）。那位先生自然大失所望，力促众人再度出发。400 他说：「到现在为止，我为首登的荣誉而奋斗——命运判我败诉——我认输了。忍耐！如今我再破费，就为你们，为你们的荣誉、你们的利益。你们愿不愿再去一趟，把问题做个了断，或至少别再悬而未决？」多数人（其实是除让-安托万之外的所有人）斩钉截铁地拒绝再与此山发生任何关系。卡雷尔却挺身而出：「至于我，我没有放弃；你（转向戈雷神父）或者旁人肯来的话，我立刻再出发。」「我不去！」一个说。「我也不去了。」第二个喊。「给我一千法郎我也不回去。」第三个说。唯有戈雷神父自愿同行。这位有胆气的神父参与过对此山的最早几次进攻，401 是个热忱的登山者。若非 J·B·比什和 J.-A·梅内（客栈老板法夫尔雇的两个伙计）最后关头站出来，卡雷尔和神父本要只身上路。乔达诺先生也想随行，但人们清楚要干的活计的分量，断然拒绝带一个业余爱好者。
+为给焦尔达诺与塞拉两位先生开辟马特洪峰西南山脊的登路，托尔南什谷的土著们把帐篷扎在我的第三平台上（大塔脚下，12,992 英尺），在它的荫蔽下享受了几天坏天气。第一个晴天（7 月 13 日）他们开工，14 日中午前后上了「肩部」，到达末峰脚下（即贝嫩 1862 年 7 月 28 日止步之处）。这时队伍的意见分裂了。两人——让-安托万·卡雷尔和约瑟夫·马基尼亚——想继续；其余的人不热心。一番争论之后，结果是全体开始下撤；行至「领结」（13,524）时，他们听见了我们发自峰顶的呼喊。399 15 日他们下到布勒伊，向焦尔达诺先生报告了失利（见第二十一章）。那位先生自然大失所望，力促众人再度出发。400 他说：「到现在为止，我为首登的荣誉而奋斗——命运判我败诉——我认输了。忍耐！如今我再破费，就为你们，为你们的荣誉、你们的利益。你们愿不愿再去一趟，把问题做个了断，或至少别再悬而未决？」多数人（其实是除让-安托万之外的所有人）斩钉截铁地拒绝再与此山发生任何关系。卡雷尔却挺身而出：「至于我，我没有放弃；你（转向戈雷神父）或者旁人肯来的话，我立刻再出发。」「我不去！」一个说。「我也不去了。」第二个喊。「给我一千法郎我也不回去。」第三个说。唯有戈雷神父自愿同行。这位有胆气的神父参与过对此山的最早几次进攻，401 是个热忱的登山者。若非 J·B·比什和 J.-A·梅内（客栈老板法夫尔雇的两个伙计）最后关头站出来，卡雷尔和神父本要只身上路。焦尔达诺先生也想随行，但人们清楚要干的活计的分量，断然拒绝带一个业余爱好者。
 这四人 7 月 16 日晨 6 时半离开布勒伊，下午 1 时抵达第三帐篷平台，在那里过夜。
 
 ===Original===
-
 At daybreak on the 17th they continued the ascent by the route which had been taken before; passed successively the Great Tower, the Crête du Coq, the “cravate,” and the “shoulder,”402 and at 10 a.m. gained the point at the foot of the final peak from which the explorers had turned back on the 14th.403 They had then about 800 feet to accomplish, and, says the Abbé, “*nous allions entrer en pays inconnu, aucun n’étant jamais allé aussi loin*.”
 The passage of the cleft which stopped Bennen was accomplished, and then the party proceeded directly towards the summit, over rocks which for some distance were not particularly difficult. The steep cliffs down which we had hurled stones (on the 14th) then stopped their way, and Carrel led round to the left or Z’Mutt side. The work at this part was of the very greatest difficulty, and stones and icicles which fell rendered the position of the party very precarious;404 so much so that they preferred to turn up directly towards the summit, and climb by rocks that the Abbé termed “almost perpendicular.” He added, “This part occupied the most time, and gave us the greatest trouble.” At length they arrived at a fault in the rocks which formed a roughly horizontal gallery. They crept along this in the direction of a ridge that descended towards the northwest, or thereabouts, and when close to the ridge, found that they could not climb on to it; but they perceived that, by descending a gully with perpendicular sides, they could reach the ridge at a lower point. The bold Abbé was the heaviest and the strongest of the four, and he was sacrificed for the success of the expedition. He and Meynet remained behind, and lowered the others, one by one, into the gully. Carrel and Bich clambered up the other side, attained the ridge descending towards the northwest, shortly afterwards gained an “easy route,405 they galloped,” and in a few minutes reached the southern end of the summit-ridge.
 The time of their arrival does not appear to have been noticed. It was late in the day, I believe about 3 p.m. Carrel and his comrade only waited long enough to plant a flag by the side of the cairn that we had built three days previously, then descended at once, rejoined the others, and all four hurried down as fast as possible to the tent. They were so pressed for time that they could not eat! and it was 9 p.m.
 
 ===Chinese===
-
 17 日破晓，他们循先前的路线继续上攀；先后过了大塔、鸡冠岭、「领结」和「肩部」，402 上午 10 时登上了探险者们 14 日折返的末峰脚下那一点。403 剩下约 800 英尺要完成；神父说：「*我们即将进入未知之境，还从未有人走到这么远。*」
 挡住贝嫩的那道裂口通过了，随后一行径直向峰顶进发，走了一段不算特别难的岩石。我们（14 日）往下砸过石头的陡壁随后挡住去路，卡雷尔领着绕向左边即采尔马特冰川一侧。这一段的活计艰难至极，落下的石头与冰凌使全队的处境岌岌可危；404 以致他们宁愿直接朝峰顶转上，攀一段神父称作「几乎垂直」的岩石。他补充道：「这一段费时最多，给我们的麻烦最大。」终于他们到达岩石中的一道断层，形成一条大致水平的廊道。他们沿它朝一道大致向西北下降的山脊爬去，贴近山脊时发现爬不上去；但他们看出，顺一道两壁垂直的沟槽下降，可以在更低处接上山脊。四位中体最重、力最大的，是胆气过人的神父，他为远征的成功献了身：他与梅内留在上面，把其余的人一个一个吊下沟槽。卡雷尔和比什爬上对岸，登上向西北下降的山脊，不久踏上「好走的路，405 他们纵蹄疾驰」，几分钟便到了峰顶棱的南端。
 抵达的时刻似乎无人留意。那天天色已晚，我想约在下午 3 时。卡雷尔与同伴只来得及在我们三天前垒的石堆旁插上一面旗，随即下撤，与众人会合，四人火速赶回帐篷。时间紧得他们连饭都顾不上吃！夜里 9 时
 
 ===Original===
-
 before they arrived at their camp at the foot of the Great Tower. In descending they followed the gallery above mentioned throughout its entire length, and so avoided the very difficult rocks over which they had passed on the ascent. As they were traversing the length of the “shoulder” they witnessed the phenomenon to which I have already adverted in note 380.
 When Carrel and Bich were near the summit they saw our traces upon the Matterhorngletscher, and suspected that an accident had occurred; they did not, however, hear of the Matterhorn catastrophe until their return to Breuil, at 3 p.m. upon the 18th. The details of that sad event were in the mouths of all, and it was not unnaturally supposed, in the absence of correct information, that the accident was a proof that the northern side was frightfully dangerous. The safe return of the four Italians was regarded, on the other hand, as evidence that the Breuil route was the best. Those who were interested (either personally or otherwise) in the Val Tournanche made the most of the circumstances, and trumpeted the praises of the southern route. Some went farther, and instituted comparisons between the two routes to the disadvantage of the northern one, and were pleased to term our expedition on the 13﻿–﻿14th of July precipitate, and so forth. Considering the circumstances which caused us to leave the Val Tournanche on the 12th of July, these remarks were not in the best possible taste, but I have no feeling regarding them. There may be some, however, who may be interested in a comparison of the two routes, and for their sakes I will place the essential points in juxtaposition. We (that is the Taugwalders and myself) were absent from Zermatt 53 hours. Excluding halts and stoppages of one sort or another, the ascent and descent occupied us 23 hours. Zermatt is 5,315 feet above the level of the sea, and the Matterhorn is 14,780; we had therefore to ascend 9,465 feet. As far as the point marked 10,820 feet the way was known, so we had to find the way over only 3,960 feet. The members of our party (I now include all) were very unequal in ability, and none of us could for a moment be compared as cragsmen with Jean-Antoine Carrel.
 
 ===Chinese===
-
 他们才回到大塔脚下的营地。下撤全程循上述那条廊道，避开了上攀时走过的极难岩石。横切「肩部」全长时，他们目击了我在注 380 已提及的那种现象。
 卡雷尔和比什近峰顶时，望见我们在马特洪峰冰川上的足迹，疑心出了事故；但直到 18 日下午 3 时回到布勒伊，他们才听说马特洪峰惨祸。那件惨事的细节众口相传；在缺乏确切消息的情况下，人们不无自然地把事故当作北面凶险骇人的证明。四个意大利人的安然返回，则被视为布勒伊路线最优的证据。与托尔南什谷有利害关系的人们（或亲或疏）把这情势用到十足，把南线的赞歌吹得震天响。有人更进一步，把两条路线相提并论而抑北扬南，还乐于把我们 7 月 13 至 14 日的远征称作冒进云云。念及促使我们 7 月 12 日离开托尔南什谷的那些情由，这些话未免不大体面；但我对它们毫无芥蒂。不过，或许有人有兴趣比较两条路线；为他们起见，我把要点并列于此。我们（即陶格瓦尔德父子和表）离开采尔马特共 53 小时。除去种种停歇，上下共用 23 小时。采尔马特海拔 5,315 英尺，马特洪峰 14,780 英尺；故我们须爬升 9,465 英尺。到 10,820 英尺标高点为止路线已知，因此我们只须自寻 3,960 英尺的路。我们一行（这里把全体都算上）能力参差，而作为岩攀好手，我们中没有一个堪与让-安托万·卡雷尔相比片刻。
 
 ===Original===
-
 The four Italians who started from Breuil on the 16th of July were absent during 56½ hours, and as far as I can gather from the published account, and from conversation with the men, excluding halts, they took for the ascent and descent 23¾ hours. The hotel at Gioment is 6,890 feet above the sea, so they had to ascend 7,890 feet. As far as the end of the “shoulder” the way was known to Carrel, and he had to find the way over only about 800 feet. All four men were born mountaineers, good climbers, and they were led by the most expert cragsman I have seen. The weather in each instance was fine. It is seen, therefore, that these four nearly equally matched men took a *longer* time to ascend 1,500 feet *less* height than ourselves, although we had to find the way over more than four times as much untrodden ground as they. This alone would lead any mountaineer to suppose that their route must have been more difficult than ours.406 I know the greater part of the ground over which they passed, and from my knowledge, and from the account of Mr. Grove, I am sure that their route was not only more difficult, but that it was *much* more difficult, than ours.
 This was not the opinion in the Val Tournanche at the end of 1865, and the natives confidently reckoned that tourists would flock to their side in preference to the other. It was, I believe, the late Canon Carrel of Aosta (who always took great interest in such matters) who first proposed the construction of a cabane upon the southern side of the Matterhorn. The project was taken up with spirit, and funds for its execution were speedily provided﻿—principally by the members of the Italian Alpine Club, or by their friends. The indefatigable Carrel found a natural hole upon the ledge called the “cravate” (13,524), and this, in course of time, was turned, under his direction, into a respectable little hut. Its position is superb, and gives a view of the most magnificent character.
 Whilst this work was being carried out, my friend Mr. F. Craufurd Grove consulted me respecting the ascent of the Matterhorn. I recommended him to ascend by the northern route, and to place himself in the hands of Jean-Antoine Carrel. Mr. Grove found, however, that Carrel distinctly preferred the southern side, and they ascended accordingly by the Breuil route. Mr. Grove has been good enough to supply the following account of his expedition.
 
 ===Chinese===
-
 7 月 16 日从布勒伊出发的那四个意大利人，离开了 56 个半小时；据我从刊出的记述及与诸人的交谈中所能收集的，除去停歇，上下共用 23 又 3/4 小时。焦门旅馆海拔 6,890 英尺，故他们须爬升 7,890 英尺。到「肩部」尽头为止，路线为卡雷尔所熟知，他只须自寻约 800 英尺的路。四人生来就是山民，个个是好手，领头的又是我见过的最精的岩攀家。两次天气都好。由此可见：这四个实力几乎均等的人，爬升高度比我们*少* 1,500 英尺，用的时间却*更长*，尽管我们须自行开路的处女地四倍于他们。仅此一点，就足以使任何登山者推想：他们的路线必比我们的难。406 我走过他们所经地面的大半；凭我的了解，凭格罗夫先生的记述，我确信他们的路线不但更难，而且*远*比我们的难。
 1865 年底，托尔南什谷可不是这个意见；土著们满有把握地算计着，游人将蜂拥到他们这一边来。我相信，最先提议在马特洪峰南侧建登山小屋的，是奥斯塔那位已故的卡雷尔司铎（他对这类事向来热心）。计划被干劲十足地接手，经费很快筹齐——主要出自意大利阿尔卑斯俱乐部会员及其友人。不知疲倦的卡雷尔在名为「领结」的岩檐上（13,524）找到一个天然洞窟；日久天长，在他的督理下，它变成了一间像样的小屋。位置绝佳，景致壮丽无俦。
 这项工程进行之际，我的朋友 F·克劳弗德·格罗夫先生为登马特洪峰的事与我相商。我劝他走北线，把自己交到让-安托万·卡雷尔手里。然而格罗夫先生发现卡雷尔分明偏爱南侧，他们便取道布勒伊路线登了顶。格罗夫先生慨然提供了他远征的如下记述。
 
 ===Original===
-
 He carries on my description of the southern route from the highest point I attained on that side (a little below the “cravate”) to the summit, and thus renders complete my descriptions of the two sides.
 
 ===Chinese===
-
 他把我对南线的描述，从我在那一侧所到的最高点（「领结」下方不远处）接续到峰顶，从而使我对两侧的描述完备了。
 
 ===Original===
-
 > “In August 1867 I ascended the Matterhorn from Breuil, taking as guides three mountaineers of the Valtournanche﻿—J.-A. Carrel, J. Bich, and S. Meynet﻿—Carrel being the leader. At that time the Matterhorn had not been scaled since the famous expedition of the Italian guides mentioned above.
 > “Our route was identical with that which they followed in their descent when, as will be seen, they struck out on one part of the mountain a different line from that which they had taken in ascending. After gaining the Col du Lion, we climbed the southwestern or Breuil arête by the route which has been described in these pages, passing the night at the then unfinished hut constructed by the Italian Alpine Club on the ‘cravate.’ Starting from the hut at daylight, we reached at an early hour the summit of the ‘shoulder,’ and then traversed its arête to the final peak of the Matterhorn. The passage of this arête was perhaps the most enjoyable part of the whole expedition. The ridge, worn by slow irregular decay into monstrous and rugged battlements, and guarded on each side by tremendous precipices, is grand beyond all description, but does not, strange to say, present any remarkable difficulty to the climber, save that it is exceedingly trying to the head. Great care is of course necessary, but the scramble is by no means of so arduous a nature as entirely to absorb the attention; so that a fine climb, and rock scenery, of grandeur perhaps unparalleled in the Alps, can both be appreciated.
 > “It was near the end of this arête, close to the place where it abuts against the final peak, that Professor Tyndall’s party turned in 1862,407 arrested by a cleft in the ridge. From the point where they stopped the main tower of the Matterhorn rises in front of the climber, abrupt, magnificent, and apparently inaccessible. The summit is fully 750 feet in vertical height above this spot, and certainly, to my eye, appeared to be separated from me by a yet more considerable interval; for I remember, when at the end of the arête, looking upward at the crest of the mountain, and thinking that it must be a good 1,000 feet above me.
 > “When the Italian guides made their splendid ascent, they traversed the arête of the shoulder to the main peak, passed the cleft which has been mentioned (see Chapter VI), clambered on to the tremendous northwestern face of the mountain (described by Mr.
 
 ===Chinese===
-
 > 「1867 年 8 月，我从布勒伊登马特洪峰，向导是托尔南什谷的三位山民——J.-A·卡雷尔、J·比什和 S·梅内——卡雷尔领队。那时自上述意大利向导的著名远征之后，马特洪峰还无人再登。
 > 「我们的路线与他们下撤时所循的完全一致——届时将看到，他们在山的一处另辟了一条不同于上攀时的线路。上了狮子坳后，我们循本书前文描述过的路线攀西南即布勒伊刃脊，在意大利阿尔卑斯俱乐部建于『领结』上的那间当时尚未完工的小屋里过夜。天亮离开小屋，一大早便上了『肩部』之顶，随后沿其棱线直趋马特洪峰的末峰。过这道棱线，也许是全程最惬意的一段。这道山脊被缓慢而不规则的剥蚀磨成了狰狞嶙峋的雉堞，两侧都有骇人的绝壁护卫，雄伟得无从形容；然而说来奇怪，它并不给攀登者出什么特别的难题，只是对头脑的考验极大。当然须万分小心，但这一番攀行绝不至于艰剧到让人全神贯注无暇旁顾；于是一次漂亮的攀登，与在阿尔卑斯或许无与伦比的宏丽岩石景色，可以两下同赏。
 > 「正是在这道棱线的尽头、紧贴它抵住末峰之处，廷德尔教授一行 1862 年在此折返，407 被山脊上的一道裂口拦住。从他们止步之点，马特洪峰的主塔在攀登者面前拔起，突兀、壮丽、显然无从企及。峰顶在此点之上整整 750 英尺垂直高；而在我眼里，它与我相隔的仿佛还不止此数；因为我记得，立在棱线尽头仰望山脊的冠顶时，心想它总在我之上足足 1,000 英尺。
-> 「意大利向导们作那次壮举时，他们沿肩部的棱线走到主峰，通过了前述的那道裂口（见第六章），爬上大山骇人的西北面（温珀先生在第二十一章及注 371 中所述），随后力图横过这面坡，以便登上采尔马特冰川刃脊。408 这一面的通过被证明是困难与危险俱巨的活计。我离他们横过的地段很近处看过它，想象不出人类怎能爬过那么陡、那么奸诈的岩石。横到半途，他们发觉路线之难、落石之险俱已过分，便径直向山上转，指望寻一条稳当些的路。他们在一定程度上成功了：不久来到一道小小的岩檐，是岩石中一种断层造成的，在峰顶下方不远处横贯山的西北面。沿这条岩檐走过去，意大利人发现已贴近采尔马特刃脊，却仍隔着一道壁垒；要绕过它，须下到一道垂直的沟槽。卡雷尔和比什被吊了下去；另外两人留在顶上，以便同伴回程时把他们拽上来，否则他们便再也上不去了。没有再遇困难便登上采尔马特刃脊之后，卡雷尔和比什沿该脊攀上了峰顶。回程中，意大利人全程贴着这条岩檐横过西北面，沿西北面与南面之间一道粗砺的岩石棱线，下到肩部棱线抵住主峰之处。我 1867 年登临时，上攀与下撤都循这条路线。我觉得那道岩檐难走，有几处分明危险，不愿再踏上去一步；但可以断言，比起意大利人上攀路线所经的那些嶙峋而无情的风化岩坡，它既没有那样难，也没有那样步步惊心。
+> 「意大利向导们作那次壮举时，他们沿肩部的棱线走到主峰，通过了前述的那道裂口（见第六章），爬上大山骇人的西北面（
 
 ===Original===
-
 Whymper in Chapter XXI and note 371), and then endeavoured to cross this face so as to get on to the Z’Mutt arête.408 The passage of this slope proved a work of great difficulty and danger. I saw it from very near the place which they traversed, and was unable to conceive how any human creatures managed to crawl over rocks so steep and so treacherous. After they had got about halfway across, they found the difficulties of the route and the danger from falling stones so great, that they struck straight up the mountain, in the hope of finding some safer way. They were to a certain extent successful, for they came presently to a small ledge, caused by a sort of fault in the rock, running horizontally across the northwestern face of the mountain a little distance below the summit. Traversing this ledge, the Italians found themselves close to the Z’Mutt arête, but still separated from it by a barrier, to outflank which it was necessary to descend a perpendicular gully. Carrel and Bich were lowered down this, the other two men remaining at the top to haul up their companions on their return, as otherwise they could not have got up again. Passing on to the Z’Mutt arête without further difficulty, Carrel and Bich climbed by that ridge to the summit of the mountain. In returning, the Italians kept to the ledge for the whole distance across the northwestern face, and descended to the place where the arête of the shoulder abuts against the main peak by a sort of rough ridge of rocks between the northwestern and southern faces. When I ascended in 1867, we followed this route in the ascent and in the descent. I thought the ledge difficult, in some places decidedly dangerous, and should not care to set foot on it again; but assuredly it neither is so difficult nor so continuously dangerous as those gaunt and pitiless rock-slopes which the Italians crossed in their upward route.
 > “The credit of making the *Italian* ascent of the Matterhorn belongs undoubtedly to J.-A. Carrel and to the other mountaineers who accompanied him. Bennen led his party bravely and skilfully to a point some 750 feet below the top. From this point, however, good guide though he was, Bennen had to retire defeated; and it was reserved for the better mountain-craft of the Valtournanche guide to win the difficult way to the summit of the Matterhorn.”
 
 ===Chinese===
 
+温珀先生在第二十一章及注 371 中所述），随后力图横过这面坡，以便登上茨穆特刃脊。408 这一面的通过被证明是困难与危险俱巨的活计。我离他们横过的地段很近处看过它，想象不出人类怎能爬过那么陡、那么奸诈的岩石。横到半途，他们发觉路线之难、落石之险俱已过分，便径直向山上转，指望寻一条稳当些的路。他们在一定程度上成功了：不久来到一道小小的岩檐，是岩石中一种断层造成的，在峰顶下方不远处横贯山的西北面。沿这条岩檐走过去，意大利人发现已贴近茨穆特刃脊，却仍隔着一道壁垒；要绕过它，须下到一道垂直的沟槽。卡雷尔和比什被吊了下去；另外两人留在顶上，以便同伴回程时把他们拽上来，否则他们便再也上不去了。没有再遇困难便登上茨穆特刃脊之后，卡雷尔和比什沿该脊攀上了峰顶。回程中，意大利人全程贴着这条岩檐横过西北面，沿西北面与南面之间一道粗砺的岩石棱线，下到肩部棱线抵住主峰之处。我 1867 年登临时，上攀与下撤都循这条路线。我觉得那道岩檐难走，有几处分明危险，不愿再踏上去一步；但可以断言，比起意大利人上攀路线所经的那些嶙峋而无情的风化岩坡，它既没有那样难，也没有那样步步惊心。
 > 「马特洪峰*意大利*首登的荣誉，无疑属于 J.-A·卡雷尔和随行的几位山民。贝嫩勇敢而娴熟地把他的队伍带到了距顶约 750 英尺处；然而从那一点起，贝嫩纵是好向导，也只能败退收场；把通往马特洪峰之顶的艰难之路赢到手的，注定是托尔南什谷向导更高明的山艺。」
 
 ===Original===
-
 ---
 Mr. Craufurd Grove was the first traveller who ascended the Matterhorn after the accident, and the natives of Val Tournanche were, of course, greatly delighted that his ascent was made upon their side. Some of them, however, were by no means well pleased that J.-A. Carrel was so much regarded. They feared, perhaps, that he would acquire the monopoly of the mountain. Just a month after Mr. Grove’s ascent, six Valtournanchians set out to see whether they could not learn the route, and so come in for a share of the good things which were expected to arrive. They were three Maquignaz’s, Caesar Carrel (my old guide), J.-B. Carrel, and a daughter of the last named! They left Breuil at 5 a.m. on Sept. 12, and at 3 p.m. arrived at the hut, where they passed the night. At 7 a.m. the next day they started again (leaving J.-B. Carrel behind), and proceeded along the “shoulder” to the final peak; passed the cleft which had stopped Bennen, and clambered up the comparatively easy rocks on the other side until they arrived at the base of the last precipice, down which we had hurled stones on July 14, 1865. They (young woman and all) were then about 350 feet from the summit! Then, instead of turning to the left, as Carrel and Mr. Grove had done, Joseph and J.-Pierre Maquignaz paid attention to the cliff in front of them, and managed to find a means of passing up, by clefts, ledges, and gullies, to the summit. This was a shorter (and it appears to be an easier) route than that taken by Carrel and Grove, and it has been followed by nearly all those who have since then ascended the mountain from the side of Breuil.410 Subsequently, ropes were fixed over the most difficult portions of the final climb.
 In the meantime they had not been idle upon the other side. A hut was constructed upon the eastern face, at a height of 12,526 feet above the sea, near to the crest of the ridge which descends towards Zermatt (northeast ridge).411 The erection was undertaken by the Knubels, of St. Nicholas, at the expense of Monsieur Alex. Seiler and of the Swiss Alpine Club. This hut upon the east face is placed in an insecure position, and is now seldom used, as another hut or cabane has been built upon the Hörnli ridge,412 a few yards to the east of, and slightly lower down than the spot where Mr. Kennedy put up his cairn in 1862 (see Chapter V).
 
 ===Chinese===
-
 ---
 克劳弗德·格罗夫先生是事故之后第一位登顶的旅行者；他的登顶取了他们那边，托尔南什谷人自然乐不可支。不过有些人对 J.-A·卡雷尔之独受推崇颇不痛快。他们或许怕他垄断此山。格罗夫先生登顶后刚一个月，六个托尔南什人便出发了，看能不能把路线学会，好分一杯预期将到的羹。他们是马基尼亚家三个、凯撒·卡雷尔（我的老向导）、J.-B·卡雷尔，还有后者的一个女儿！9 月 12 日晨 5 时他们离开布勒伊，下午 3 时到小屋过夜。次日晨 7 时再度出发（把 J.-B·卡雷尔留在后面），沿「肩部」走到末峰；过了挡住贝嫩的裂口，爬上另一侧相对易走的岩石，直到最后一道峭壁脚下——1865 年 7 月 14 日我们往下砸石头的那道。他们（连姑娘带所有人）此刻距峰顶约 350 英尺！这时，约瑟夫和 J.-P·马基尼亚没有像卡雷尔和格罗夫先生那样向左转，而是琢磨起面前的峭壁，居然找到了一条借裂口、岩檐与沟槽直上峰顶的路。这比卡雷尔和格罗夫的路线短（看来也容易些）；此后凡从布勒伊一侧登山者，几乎都循它而行。410 后来，最后一段攀爬最难的几处都固定了绳索。
 与此同时，另一侧也没闲着。东面上建起一座小屋，海拔 12,526 英尺，靠近通向采尔马特（东北山脊）的岭顶。411 工程由圣尼古拉的克努贝尔家承建，经费出自亚历山大·赛勒先生与瑞士阿尔卑斯俱乐部。东面这座小屋位置不牢，如今已少有人用，因为赫恩利山脊上又建了一座小屋，412 在肯尼迪先生 1862 年垒石堆处以东几码、略低一点的地方（见第五章）。
 
 ===Original===
-
 The second ascent of the Matterhorn from the northern side was made by Mr. J. M. Elliot, on July 24﻿–﻿25, 1868, with the guides Joseph Marie Lochmatter and Peter Knubel. Since then very numerous ascents have been made both upon the Swiss and upon the Italian side. Down to the end of 1871 they were equally divided between the northern (or Zermatt) and the southern (or Breuil) route. Until that time, neither guides nor tourists had got clear of the idea that the Swiss route was more difficult and dangerous than the Italian one. In 1872 (the year following the publication of *Scrambles Amongst the Alps*) the Zermatt side found more favour, and it has continued to be the popular route to the present time. In Appendix E the ascents have been tabulated down to the first which was made in 1880;413 and, amongst the 194 which are enumerated, 136 were made on the Swiss side, against 23 on the Italian side. On nine other occasions persons crossed the mountains from Zermatt to Breuil, and upon twenty-two more traversed it from Breuil to Zermatt.
 Prof. Tyndall was the first to turn the summit of the Matterhorn into a pass (see Appendix E, ascent No. 7). He went up the Breuil side and came down upon Zermatt. A few days later Messrs. Hoiler and Thioly crossed the mountain in the reverse direction (No. 8).
 The first of the following ascents which calls for notice is that by Signor F. Giordano (No. 13). This gentleman came to Breuil several times after his visit in 1865, but he was always baffled by the weather. In July 1866, he got as high as the “cravate” with Jean-Antoine Carrel and other men, and was detained there *five days and nights unable to move either up or down*! At last, on Sept. 3﻿–﻿5, 1868, he was able to gratify his desire, and accomplished the feat of ascending the mountain upon one side and descending it upon the other. Signor Giordano spent a considerable time in examining the structure of the Matterhorn, and became benighted upon its eastern face in consequence. I am indebted to him for the valuable note and the accompanying section which follow the Table of Ascents.
 
 ===Chinese===
-
 马特洪峰北侧的第二次登顶由 J·M·埃利奥特先生完成，时在 1868 年 7 月 24 至 25 日，向导为约瑟夫·马里·洛赫马特和彼得·克努贝尔。此后，瑞士侧与意大利侧的登顶都数不胜数。到 1871 年底，两侧登顶数恰好持平。在那以前，向导和游人都没摆脱一个观念：瑞士路线比意大利路线更难、更险。1872 年（《阿尔卑斯攀行记》出版次年），采尔马特一侧渐得人心，并一直是热门路线至今。附录 E 把登顶列表至 1880 年的第一次；413 所列 194 次中，136 次在瑞士侧，意大利侧 23 次。另有 9 次有人从采尔马特横越到布勒伊，还有 22 次反向从布勒伊到采尔马特。
 把马特洪峰峰顶变成山口的第一人是廷德尔教授（见附录 E，登顶第 7 号）：他取布勒伊一侧上、采尔马特一侧下。几天后，霍伊勒与蒂奥利两位先生反向横越（第 8 号）。
-下述登顶中第一个值得一提的是 F·乔达诺先生（第 13 号）。1865 年之后这位先生几度重访布勒伊，却总为天气所困。1866 年 7 月，他偕让-安托万·卡雷尔等人上到「领结」，在那里被困*五个昼夜，进退不得*！终于，1868 年 9 月 3 至 5 日，他如愿以偿，完成了从一侧登顶、另一侧下山的壮举。乔达诺先生为考察马特洪峰的构造用了相当多的时间，因而还在东面遭遇了夜困。登顶表后那段宝贵的注释及所附剖面，正是得益于他。
+下述登顶中第一个值得一提的是 F·焦尔达诺先生（第 13 号）。1865 年之后这位先生几度重访布勒伊，却总为天气所困。1866 年 7 月，他偕让-安托万·卡雷尔等人上到「领结」，在那里被困*五个昼夜，进退不得*！终于，1868 年 9 月 3 至 5 日，他如愿以偿，完成了从一侧登顶、另一侧下山的壮举。焦尔达诺先生为考察马特洪峰的构造用了相当多的时间，因而还在东面遭遇了夜困。登顶表后那段宝贵的注释及所附剖面，正是得益于他。
 
 ===Original===
-
 414
 Questions having been frequently put to me respecting the immediate summit of the Matterhorn, and difficulties having been expressed as to recognition of the two views given in Chapter XXI (here and here), I made an ascent of the mountain in 1874, to photograph the summit, and to see what changes had occurred since our visit nine years before. The summits of most high mountains vary from time to time, and the Matterhorn is no exception to the general rule. It was sharper and narrower in 1874 than in 1865. Instead of being able “to run about,” every step had to be cut with the axe; and the immediate summit, instead of being a blunt and rounded eminence, was a little cone of snow which went to a sharp point. In consequence of a strong north wind which was blowing at the time, we had to work down upon the edge of the cliff overlooking Breuil, to get protection for the camera, and eventually we gained a position which gave a good view of the summit; but our ledge was so small that we could not venture to unrope, and Jean-Antoine had to squat down whilst I photographed over his head. The engraving shown earlier in this chapter has been made from the photograph which was taken on this occasion. The nearest of the lower peaks, on the left, is the summit of the Dent d’Hérens.
 Carrel and I stopped a second night at the cabane on the east face, and whilst there we had the insecurity of its position forcibly impressed upon us by seeing a huge block break away from the rock at its side, and go crashing down over the very route which is commonly pursued by tourists. The view from this hut extends from the Bietschorn on the north to the Grand Tournalin in the south, and includes the Mischabel group, the Allaleinhorn, Alphubel, Rimpfischhorn and Strahlhorn, Monte Rosa, the Lyskamm and the Breithorn. The uppermost 800 feet of the Matterhorn can be seen from the hut, but the rest of the intervening part of the mountain is not visible, being hidden by a small ridge which projects from the face.
 In 1879 two deaths occurred upon the Matterhorn, within a few hours of each other﻿—one in the hut on the “cravate,” and the second upon the eastern face. On August 12, Dr. C. Lüscher and Prof. H. Schiess started from Breuil at a very early hour, accompanied by the guides Joseph Marie Lochmatter, Joseph Brantschen, and P. Beytrison.
 
 ===Chinese===
-
 414
 屡有人向我问起马特洪峰的峰顶本身，也有人表示难以辨认第二十一章给出的两幅图（此处与此处）；于是 1874 年我作了一次登攀，去拍摄峰顶，看看距我们的造访九年之后有了什么变化。多数高山的峰顶随时而变，马特洪峰也不例外。1874 年的它比 1865 年更尖更窄。非但再不能「跑来走去」，每一步都得用镐砍出；近顶不再是圆钝的隆起，而是一座尖峭的小雪锥。由于当时刮着强劲的北风，我们不得不下到俯瞰布勒伊的崖边作业，好护住相机；最终夺得一个能看清峰顶的位置；但岩檐小得不敢解绳，让-安托万只好蹲下身子，让我从他头顶上拍摄。本章前文所附版画，便是依那次拍得的照片制成。左边最近的低峰，是埃朗峰之顶。
-卡雷尔和我在东面的小屋又宿了一夜；在那里，一块巨石从屋旁岩上崩落、恰恰砸过游人们常走的路线，轰然而下，使我们对该屋位置之不牢有了切肤的印象。从小屋望出去，北起比奇峰，南至大图尔纳兰峰，米沙贝尔群峰、阿勒莱因峰、阿尔普胡贝尔峰、林普菲施峰与斯特拉尔峰、罗莎峰、利斯坎姆峰与布赖特峰尽入眼底。马特洪峰最上 800 英尺从小屋可见，山的其余中段却看不见，被坡面探出的一道小脊遮住了。
+卡雷尔和我在东面的小屋又宿了一夜；在那里，一块巨石从屋旁岩上崩落、恰恰砸过游人们常走的路线，轰然而下，使我们对该屋位置之不牢有了切肤的印象。从小屋望出去，北起比奇峰，南至大图尔纳兰峰，米沙贝尔群峰、阿拉林峰、阿尔富贝尔峰、林普菲施峰与施特拉尔峰、罗莎峰、利斯坎姆峰与布赖特峰尽入眼底。马特洪峰最上 800 英尺从小屋可见，山的其余中段却看不见，被坡面探出的一道小脊遮住了。
 1879 年，马特洪峰上数小时之内接连发生两起死亡——一起在「领结」的小屋里，一起在东面。8 月 12 日，C·吕舍尔医生与 H·希斯教授在极早的时辰从布勒伊出发，由向导约瑟夫·马里·洛赫马特、约瑟夫·布兰特申和 P·拜特里松陪同。
 
 ===Original===
-
 They gained the hut on the “cravate” (13,524 feet) at 1:20 p.m., and stopped there for the night; and on the following day the party crossed the summit of the mountain, with the exception of Brantschen, who was left behind in the hut, some say only slightly ill, and others at the point of death. They sent back assistance to their sick comrade in a somewhat tardy fashion, and when the relief party arrived at the hut Brantschen was found dead. Dr. Lüscher and Prof. Schiess furnished an account of what happened to the Basel Section of the Swiss Alpine Club, and from this statement the following extracts are made.
 
 ===Chinese===
-
 下午 1 时 20 分他们抵达「领结」的小屋（13,524 英尺），在那里歇宿；次日一行越过了峰顶，只有布兰特申被留在小屋里——有人说他只是微恙，有人说他已危在旦夕。他们给病友送回援助，来得多少迟了些；救援队到小屋时，布兰特申已经死了。吕舍尔医生与希斯教授向瑞士阿尔卑斯俱乐部巴塞尔分会提交了一份经过报告；下列摘录即出自这份陈述。
 
 ===Original===
-
 > “When we reached the ‘cravate’ it was already 1 p.m. Lochmatter told us we had still four hours’ work to reach the top, and the question arose whether it would not be more prudent to spend the night in the Italian cabane.﻿ ﻿… In the course of the afternoon we remarked that Brantschen was unwell; Lochmatter kept on pressing him to eat and drink. We took no great heed of the matter, and looked on it as mountain-sickness, or the result of drinking too much water during the ascent. On my asking Brantschen when he had first felt unwell, he answered, since he had slept in the sun. We observed no spitting of blood on his part during the ascent; had we noticed anything of the kind we should naturally not have taken him with us. Up to 5 p.m. he was sitting on the doorstep, his gaze directed on Breuil. Later on, after he had lain down, he began to groan and to throw himself about, in the night also to rattle in the throat. Being asked where he felt pain, he answered, he felt pains all over. There was altogether not much to be got out of him either by us or by Lochmatter. He was, however, in no high state of fever, he was not hot to the touch, and his pulse was not unusually rapid. There was no remarkable coughing. My guide acted as cook, and succeeded with the small stock of wood in making tea several times, and towards morning chocolate also. This tea was the only restorative we could offer to the sick man, and he seemed to take it gladly. Towards morning he at last became quieter, his breathing more regular, and he left off groaning and crying out.
 > “On the morning of August 13 the guides had given a hope that Brantschen might recover sufficiently to accompany us; for this reason the start was delayed to 6 o’clock. But it became evident that this was impossible. And now no discussion took place, neither was there any interchange of plans between the guides and Brantschen. It appeared best to all of us to wrap up Brantschen well, to furnish him with the necessary provisions, and to hurry over quickly to Zermatt and send him help. Had we remained with him it would have been no benefit to Brantschen; and I am also convinced that he himself thought our course of action perfectly natural, otherwise he would have made some remonstrance, which he did not do. We bade him keep up his courage and wished him farewell, in the hope that he would by degrees entirely recover.
 
 ===Chinese===
-
 > 「我们到达『领结』时已是下午 1 点。洛赫马特告诉我们，到顶还有四个钟头的活；于是生出问题：在意大利小屋里过一夜岂不更稳妥。……午后我们察觉布兰特申不对劲；洛赫马特不断劝他吃点喝点。我们没太把这事故在心上，只当是高山反应，或是上攀时水喝多了的后果。我问布兰特申何时开始不适，他答说，自从在太阳底下睡过一觉之后。上攀途中我们未见他咯血；若有那种迹象，我们自然不会带他同行。到下午 5 点为止，他一直坐在门槛上，目光望着布勒伊。后来，躺下之后，他开始呻吟、翻滚，夜里还喉头作响。问他哪里疼，他说浑身都疼。无论我们还是洛赫马特，都问不出他多少话。但他并不发高烧，摸着不烫，脉也不特别快。没有显著的咳嗽。我的向导充作厨子，用那点存柴几次烧出了茶，快天亮时还烧出了巧克力。这茶是我们能给病人的唯一滋补，他似乎也乐意受用。快天亮时他终于安静了些，呼吸匀了些，不再呻吟喊叫了。
 > 「8 月 13 日早晨，向导们还存着布兰特申或将恢复、可以随行的指望；因此出发推迟到 6 点。但很快便明白这不可能了。这时双方没有争论，向导与布兰特申之间也未交换任何计划。我们都觉得最好的办法是：把布兰特申裹严实，留足必需的口粮，赶紧赶到采尔马特给他送救助。我们若留下陪他，于他并无益处；我也确信，他自己也认为我们的做法天经地义，否则他总会说句异议，而他并没有。我们嘱咐他鼓起勇气，与他道了别，指望他渐渐痊愈。
 
 ===Original===
-
 ﻿ ﻿… At 1:30 a.m. on August 14 we reached Zermatt. We had sent from the Swiss hut a message before us, and at 3 o’clock the relief party started over the Furgggletscher skirting the Matterhorn. It found Brantschen already dead and stiff; apparently a rupture of the heart or lungs had happened.”415
 
 ===Chinese===
-
 ……8 月 14 日凌晨 1 时 30 分我们抵达采尔马特。我们已先从瑞士小屋发去消息，3 点钟救援队出发，沿马特洪峰边缘取道富尔格冰川。他们发现布兰特申已经死去，僵了；看来是心脏或肺部破裂了。」415
 
 ===Original===
-
 At the time that this was taking place on the South side of the Matterhorn, Dr. William O. Moseley of Boston lost his life on the East Face. He left Zermatt at 10:30 p.m. on August 18, in company with Mr. A. E. Craven and the guides Peter Rubi and Christian Inabnit; and ascended the mountain by the usual northern route, without stopping at the hut. They reached the summit at 9 a.m. on the 14th, and had returned to within a short distance from the hut, when Dr. Moseley (who had found it irksome to be tied up, and had frequently wished to go unroped) untied himself from the rest, doing so entirely upon his own responsibility. A few minutes later the party had to cross a projecting piece of rock. Rubi went over first, and planted his axe in position to give firm footing to Dr. Moseley, who followed. But, unhappily, he declined assistance; placed his hand upon the rock, and endeavoured to vault over it. In doing so he slipped, lost hold of his axe, and fell with ever-accelerating velocity down the East Face for about 2,000 feet, and of course was killed on the spot. His body was recovered three days later and was interred under the south wall of the English Church at Zermatt. “*I was shocked to find,*” said a friend who examined his remains, “*that Dr. Moseley had hardly any nails in one of his boots.*”
 Many persons have talked at different times about the possibility of finding a way up the Matterhorn from the side of the Z’Mutt Glacier; but it was not until the year 1879 that a way was discovered. On September 2﻿–﻿3, Mr. A. F. Mummery with the guides Alexander Burgener, Petrus, and Kentinetta succeeded in gaining the summit by first going up the long snow-buttress which runs out from the mountain towards the northwest, and then up the rocks above. When nearing the top, they joined the routes taken by Carrel and Mr. Grove upon the first ascents which were made on the Italian side.416
 At the very time that Mr. Mummery was engaged in his expedition, Mr. W. Penhall with the guides Ferdinand Imseng and Louis Zurbrücken, was occupied on a similar enterprise, and also ascended the Matterhorn from the direction of the Stockhi. Mr. Penhall, however, at first took a course slightly more to the south than Mr. Mummery, though he, at last, like the others, got on to the main Z’Mutt arête, and completed the ascent by following a portion of the old Italian route.
 
 ===Chinese===
-
 马特洪峰南边发生这一切的同时，波士顿的威廉·O·莫斯利医生在东面丧生。8 月 18 日夜 10 时 30 分，他偕 A·E·克雷文先生及向导彼得·鲁比、克里斯蒂安·伊纳布尼特离开采尔马特，循惯常的北线登山，不在小屋停留。14 日晨 9 时他们登顶；回撤到离小屋不远处时，莫斯利医生（他一直嫌结组碍事，屡次想解绳）自行从队中解下，全然出自他本人的主意。几分钟后，全队须跨过一块凸出的岩石。鲁比先过去，把冰镐插好，给跟上的莫斯利医生一个稳固的立足点。不幸他谢绝了帮助；手按岩石，试图撑跳过去。这一跳滑了手，丢了镐，以不断加速的速度沿东面坠落约 2,000 英尺，自然当场殒命。遗体三日后寻获，葬于采尔马特英国教堂南墙下。「*我吃惊地发现，*」一位查验遗体的朋友说，「*莫斯利医生一只靴子上几乎没有钉子。*」
 不同时候总有人谈起从采尔马特冰川一侧找出一条上马特洪峰的路的可能性；但直到 1879 年才真找出一条。9 月 2 至 3 日，A·F·马默里先生偕向导亚历山大·布尔格纳、彼得鲁斯和肯蒂内塔，先取道自山体伸向西北的那道长雪脊而上，再取其上岩石，成功登顶。将近顶部时，他们接上了意大利侧首登时卡雷尔与格罗夫先生所走的路线。416
 马默里先生远征的当口，W·彭霍尔先生偕向导费迪南德·伊姆森与路易斯·楚尔布吕肯正忙于类似的事业，也从施托基方向登上了马特洪峰。彭霍尔先生起初取的线比马默里先生略偏南，但最后也同众人一样上了采尔马特主刃脊，循意大利旧路线的一段完成登顶。
 
 ===Original===
-
 417
 Three days afterwards (Sept. 5﻿–﻿6), Mr. J. Baumann followed in Mr. Mummery’s footsteps. “I found it,” he said, “an interesting rock-climb, presenting no extraordinary difficulties.﻿ ﻿… I am of opinion that this ascent by the Z’Mutt arête will in future become the favourite way of crossing the Matterhorn.”418 As yet, Mr. Baumann’s anticipation has not been realised.419
 In 1886, another life was lost on the East Face. Two friends, named Borckhardt and Davies, resolved to climb the mountain. We knew, said the latter, that it had been done by ladies and youths. “It was the regular thing to go up the Matterhorn, and we accordingly determined to make the ascent.”
@@ -4568,37 +4401,31 @@ Accompanied by Fridolin Kronig and Peter Aufdemblatten, they left Zermatt on Aug
 The entire story exceeds in horror and incredibility the abandonment of Brantschen, and is much too long to recount in these pages.420 An inquiry into this miserable business was held by the Valaisan authorities, and in an official Report upon it by Prof. F. O. Wolf, which was published at Sion, it is said “that the sole causes of the accident were the sudden changes in the weather; the insufficient number of guides; and the facts that neither Mr. Davies nor Mr. Borckhardt were fit to climb such a peak, were insufficiently clad, and badly provisioned.” A further cause might have been added, namely, the incapacity of the guides.
 
 ===Chinese===
-
 417
-三天之后（9 月 5 至 6 日），J·鲍曼先生继马默里先生的足迹而上。「我觉得，」他说，「这是一次有意思的岩攀，没有特别的难点。……依我看，取采尔马特刃脊登此山，日后将成为横越马特洪峰最受喜爱的走法。」418 迄今，鲍曼先生的预言尚未应验。419
+三天之后（9 月 5 至 6 日），J·鲍曼先生继马默里先生的足迹而上。「我觉得，」他说，「这是一次有意思的岩攀，没有特别的难点。……依我看，取茨穆特刃脊登此山，日后将成为横越马特洪峰最受喜爱的走法。」418 迄今，鲍曼先生的预言尚未应验。419
 1886 年，东面又失去一条生命。两位朋友，博克哈特与戴维斯，决意登此山。据后者说，我们知道女士和少年都上去过。「登马特洪峰是家常便饭，我们于是决定也登一次。」
 他们由弗里多林·克罗尼希和彼得·奥夫登布拉滕陪同，8 月 16 日在晴好天气中离开采尔马特；17 日晨 3 时从赫恩利山脊的小屋出发，约 9 时登顶。他们*上得*相对之快，多半因为紧跟在其他游人队伍的脚印后面。清晨天气变了，他们还在顶上时便落起雹子。晨 9 时 20 分开始下撤，此后*十个钟头*才下到不足 2,000 英尺，在东面旧小屋上方不远处困于夜色。山上一切足迹都被雹雪抹平。他们从 17 日傍晚 7 时到 18 日下午 1 时滞留原地，随后戴维斯先生和两名向导继续下撤，把博克哈特先生撂在山的露天坡面上，瘫作一团，濒临死亡！几小时后人们发现他已死去、僵直，半掩在新落的雪里。
 整个故事在恐怖与难以置信上超过了布兰特申的被弃，也太长，本书无法尽述。420 瓦莱当局对这件悲惨事作了调查；在 F·O·沃尔夫教授于锡永发表的官方报告里，说「事故的唯一原因是天气的突变、向导人数不足、以及戴维斯先生与博克哈特先生都不配攀这样的峰、衣着不足、给养恶劣」。其实还可添上一条：向导们的无能。
 
 ===Original===
-
 In 1890, there was yet another accident upon the East Face, which caused the loss of an entire party. A young man from Strasburg, Herr Goehrs, started from the hut on the Hörnli ridge at 3:30 a.m. on the 13th of September, with two young guides, Alois Graven and Joseph Brantschen. They were shortly followed by several other persons. About 9 a.m., both parties encountered high wind when a thousand feet or so below the summit, and decided to return. Very soon afterwards, Fridolin Burgener (one of the guides of the lower party) heard a clatter, and saw Herr Goehrs and his guides flying through the air within a hundred yards of him. The three fell until they were brought up on the Furgggletscher, and of course were killed outright. Though the cause of this accident is unknown, the probability is that these three very young men (who could not have had adequate mountaineering experience) were killed through one or more of them slipping upon the easiest side of the mountain. Since this last lamentable affair the Zermatt face of the Matterhorn has been free from disaster, but there still remain to be mentioned two catastrophes which have occurred upon the Italian side.
 ---
 When telegrams came in, at the beginning of September 1890, stating that Jean-Antoine Carrel had died from fatigue on the south side of the Matterhorn, those who knew the man scarcely credited the report. It was not likely that this tough and hardy mountaineer would die from fatigue anywhere, still less that he would succumb upon “his own mountain.” But it was true. Jean-Antoine perished from the combined effects of cold, hunger, and fatigue upon his own side of his own mountain, almost within sight of his own home. He started on the 23rd of August from Breuil, with an Italian gentleman and Charles Gorret (brother of the Abbé Gorret), with the intention of crossing the Matterhorn in one day. The weather at the time of their departure was the very best, and it changed in the course of the day to the very worst. They were shut up in the cabane at the foot of the Great Tower during the 24th, with scarcely any food, and on the 25th retreated to Breuil.
 
 ===Chinese===
-
 1890 年，东面又生一起事故，整队覆没。斯特拉斯堡青年格尔斯先生，9 月 13 日晨 3 时 30 分偕两名年轻向导阿洛伊斯·格拉文与约瑟夫·布兰特申，从赫恩利山脊的小屋出发。其后紧跟着另外几人。约晨 9 时，两队都在距峰顶千英尺左右处遭遇高空强风，决定折返。很快，弗里多林·布尔格纳（后一队的向导之一）听见一阵响动，见格尔斯先生及其向导在他百码之内从空中飞坠。三人直坠到富尔格冰川上才停住，自然当场殒命。事故原因虽不可知，但这三个非常年轻的人（不可能有足够的登山经验）多半是因为其中一个或几个在此山最易的一面上失足丧生。自这最后一件痛心事后，马特洪峰的采尔马特一面再无灾祸；但意大利一侧尚有两场大祸须表。
 ---
 1890 年 9 月初，电报传来让-安托万·卡雷尔死于马特洪峰南侧的消息，识得此人的，几乎不肯相信。这样一条铁打的山民，随便哪里也不像会死于劳顿，更别说倒在他「自己的山」上。可这是真的。让-安托万死于严寒、饥饿与疲劳的合力，死在他自己这座山的自己这一侧，几乎望得见自己的家门。8 月 23 日他携一位意大利先生和夏尔·戈雷（戈雷神父之弟）离开布勒伊，打算一天之内横越马特洪峰。出发时天气好到极处，当日却转为坏到极处。24 日他们被封在大塔脚下的小屋里，几乎没有任何吃食；25 日退回布勒伊。
 
 ===Original===
-
 Although Jean-Antoine (upon whom, as leading guide, the chief labour and responsibility naturally devolved) ultimately succeeded in getting his party safely off the mountain, he himself was so overcome by fatigue, cold, and want of food that he died on the spot.
 Jean-Antoine Carrel entered his sixty-second year in January 1890,421 and was in the field throughout the summer. On 21st August, having just returned from an ascent of Mont Blanc, he was engaged at Courmayeur by Signor Leone Sinigaglia, of Turin, for an ascent of the Matterhorn. He proceeded to the Val Tournanche, and on the 23rd set out with him and Charles Gorret, for the last time, to ascend his own mountain by his own route. A long and clear account of what happened was communicated by Signor Sinigaglia to the Italian Alpine Club, and from this the following relation is condensed:﻿—
 
 ===Chinese===
-
 让-安托万（作为领队，主要的劳苦与责任自然落在他身上）最终把全队安全带下了山，他自己却被疲劳、严寒与饥饿压垮，倒地身亡。
-让-安托万·卡雷尔 1890 年 1 月进入第六十二个年头，421 整个夏天都在山间。8 月 21 日，刚登完勃朗峰归来，他在库马约尔受都灵的莱奥内·西尼加利亚先生之聘，去登马特洪峰。他前往托尔南什谷，23 日偕后者与夏尔·戈雷最后一次出发，循自己的路线登自己的山。西尼加利亚先生向意大利阿尔卑斯俱乐部提供了一份详明的经过；下面的叙述即由此缩写：——
+让-安托万·卡雷尔 1890 年 1 月进入第六十二个年头，421 整个夏天都在山间。8 月 21 日，刚登完勃朗峰归来，他在库尔马约受都灵的莱奥内·西尼加利亚先生之聘，去登马特洪峰。他前往托尔南什谷，23 日偕后者与夏尔·戈雷最后一次出发，循自己的路线登自己的山。西尼加利亚先生向意大利阿尔卑斯俱乐部提供了一份详明的经过；下面的叙述即由此缩写：——
 
 ===Original===
-
 > “We started for the Cervin at 2:15 a.m. on the 23rd, in splendid weather, with the intention of descending the same night to the hut at the Hörnli on the Swiss side. We proceeded pretty well, but the glaze of ice on the rocks near the Col du Lion retarded our march somewhat, and when we arrived at the hut at the foot of the Great Tower, prudence counselled the postponement of the ascent until the next day, for the sky was becoming overcast. We decided upon this, and stopped.
 > “Here I ought to mention that both I and Gorret noticed with uneasiness that Carrel showed signs of fatigue upon leaving the Col du Lion. I attributed this to temporary weakness. As soon as we reached the hut he lay down and slept profoundly for two hours, and awoke much restored. In the meantime the weather was rapidly changing. Storm clouds coming from the direction of Mont Blanc hung over the Dent d’Hérens, but we regarded them as transitory, and trusted to the north wind, which was still continuing to blow. Meanwhile, three of the Maquignaz’s and Edward Bich, whom we found at the hut, returning from looking after the ropes, started downwards for Breuil, at parting wishing us a happy ascent, and holding out hopes of a splendid day for the morrow.
 > “But, after their departure, the weather grew worse very rapidly; the wind changed, and towards evening there broke upon us a most violent hurricane of hail and snow, accompanied by frequent flashes of lightning. The air was so charged with electricity that for two consecutive hours in the night one could see in the hut as in broad daylight. The storm continued to rage all night, and the day and night following, continuously, with incredible violence. The temperature in the hut fell to −3 degrees.
@@ -4606,7 +4433,6 @@ Jean-Antoine Carrel entered his sixty-second year in January 1890,421 and was in
 > “At 9 a.m. we left the hut.
 
 ===Chinese===
-
 > 「23 日晨 2 时 15 分，我们在绝佳的天气里向切尔维诺出发，打算当夜下到瑞士一侧赫恩利的小屋。我们走得颇顺，只是狮子坳附近岩石上的冰釉略阻了行程；抵达大塔脚下的小屋时，天色渐阴，审慎劝我们把登顶推迟到次日。我们依了，停下。
 > 「这里我该说一句：离了狮子坳，我与戈雷便不安地注意到卡雷尔露出疲态。我把它归于一时虚弱。一到小屋他便躺下，酣睡两个钟头，醒来精神大复。其间天气急剧转变。从勃朗峰方向来的雨云压在埃朗峰上；但我们当作一时的，仍旧信着还在刮的北风。其时，我们在小屋遇见的马基尼亚家三个与爱德华·比什——他们查看绳索归来——动身下布勒伊去了，临别祝我们登顶顺利，许我们明天一个大晴天。
 > 「但他们走后，天气迅速恶化；风向转了，入夜前后，一场冰雹与雪的狂飙劈头砸下，雷电频仍。空气中的电满得夜里接连两个钟头，小屋里亮得如同白昼。风暴整夜肆虐，其后一昼夜又连续不断，其烈难以置信。小屋里的温度降到零下 3 度。
@@ -4614,59 +4440,48 @@ Jean-Antoine Carrel entered his sixty-second year in January 1890,421 and was in
 > 「晨 9 时我们离开小屋。
 
 ===Original===
-
 I will not speak of the difficulties and dangers in descending the arête to the Col du Lion, which we reached at 2:30 p.m. The ropes were half frozen; the rocks were covered with a glaze of ice, and fresh snow hid all points of support. Some spots were really as bad as could be, and I owe much to the prudence and coolness of the two guides that we got over them without mishap.
 > “At the Col du Lion, where we hoped the wind would moderate, a dreadful hurricane recommenced, and in crossing the snowy passages we were nearly *suffocated* by the wind and snow which attacked us on all sides.422 Through the loss of a glove, Gorret, half an hour after leaving the hut, had already got a hand frostbitten. The cold was terrible here. Every moment we had to remove the ice from our eyes, and it was with the utmost difficulty that we could speak so as to understand one another.
 > “Nevertheless, Carrel continued to direct the descent in a most admirable manner, with a coolness, ability, and energy above all praise. I was delighted to see the change, and Gorret assisted him splendidly. This part of the descent presented unexpected difficulties, and at several points great dangers, the more so because the *tourmente* prevented Carrel from being sure of the right direction, in spite of his consummate knowledge of the Matterhorn. At 11 p.m. (or thereabouts﻿—it was impossible to look at our watches, as all our clothes were half frozen) we were still toiling down the rocks. The guides sometimes asked each other where they were; then we went forward again﻿—to stop, indeed would have been impossible. Carrel at last, by marvellous instinct, discovered the passage up which we had come, and in a sort of grotto we stopped a minute to take some brandy.
 > “While crossing some snow we saw Carrel slacken his pace, and then fall two or three times to the ground. Gorret asked him what was the matter, and he said ‘nothing,’ but he went on with difficulty. Attributing this to fatigue through the excessive toil, Gorret put himself at the head of the caravan, and Carrel, after the change, seemed better, and walked well, though with more circumspection than usual. From this place a short and steep passage takes one down to the pastures, where there is safety. Gorret descended first, and I after him. We were nearly at the bottom when I felt the rope pulled.
 
 ===Chinese===
-
 下到狮子坳一路的艰难危险我不说了；下午 2 时半到达。绳索半冻；岩石罩着冰釉，新雪掩尽一切支点。有几处实在坏到无以复加；全靠两位向导的镇定与冷静，我们才平安渡过。
 > 「在狮子坳，我们本指望风会转柔，一场骇人的飓风却又刮起；横越雪道时，我们几乎被四面围攻的风雪*憋死*。422 出发半小时后，戈雷丢了一只手套，一只手已经冻伤。这里冷得可怕。我们时时刻刻得除去眼上的冰；要说出叫彼此听得懂的话，难乎其难。
 > 「尽管如此，卡雷尔继续以令人叹服的方式指挥下撤，其镇定、干练与精力，颂扬不尽。我很欣慰地看到这转变；戈雷也出色地襄助他。下撤的这一段横生意外，有好几处大险，何况*风雪涡流*揽得卡雷尔尽管对马特洪峰烂熟于心，也拿不准方向。夜里 11 点（大约——我们的衣裳半冻，没法看表）我们还在岩石间挣扎下行。向导们偶尔互相问这是到了哪儿；然后又往前走——要停，其实是停不了的。卡雷尔终于凭着妙不可言的直觉，找到了我们上来的那条道；我们在一处岩龛里停了一分钟，喝了点白兰地。
 > 「过一片雪时，我们看见卡雷尔放慢了脚步，接着两三次跌倒在地。戈雷问他怎么了，他说『没什么』，却走得艰难。戈雷只当是过劳所致，便自己领到队前；换过之后卡雷尔似乎好些，走得也稳，只是比平时更见谨慎。从那里经一段短而陡的路段便下到牧场，那里就安全了。戈雷先下，我随其后。快到坡底时，我觉出绳被拽了拽。
 
 ===Original===
-
 We stopped, awkwardly placed as we were, and cried out to Carrel several times to come down, but we received no answer. Alarmed, we went up a little way, and heard him say, in a faint voice, ‘Come up and fetch me, I have no strength left.’
 > “We went up and found that he was lying with his stomach to the ground, holding on to a rock, in a semiconscious state, and unable to get up or to move a step. With extreme difficulty we carried him up to a safe place and asked him what was the matter. His only answer was, ‘I know no longer where I am.’ His hands were getting colder and colder, his speech weaker and more broken, and his body more still. We did all we could for him, putting with great difficulty the rest of the cognac into his mouth. He said something, and appeared to revive, but this did not last long. We tried rubbing him with snow, and shaking him, and calling to him continually; but he could only answer with moans.
 > “We tried to lift him, but it was impossible﻿—he was getting stiff. We stooped down, and asked in his ear if he wished to commend his soul to God. With a last effort he answered ‘Yes,’ and then fell on his back, dead, upon the snow.”
 
 ===Chinese===
-
 我们停住——姿势别扭已极——几次喊卡雷尔下来，没有应答。慌了，我们向上走了一小段，听见他微弱地说：『上来接我，我一点力气也没有了。』
 > 「我们上去，见他俯卧在地，抓着一块岩石，半昏迷，起不来，也挪不动一步。我们费了九牛二虎之力把他抬到安全处，问他怎么了。他唯一的回答是：『我已认不得自己在哪儿了。』他的手越来越冷，言语越来越弱、越来越断，身子越来越静。我们为他尽了全力，好不容易把剩下的白兰地灌进他嘴里。他说了句什么，似乎缓过来一点，但没有多久。我们试着用雪搓他、摇他、不停地唤他；他只能以呻吟作答。
 > 「我们想抬起他，办不到——他在僵。我们俯下身，在他耳边问，他可愿把灵魂托付给上帝。他竭尽最后的力气答了声『好』，随即仰面倒在雪上，死了。」
 
 ===Original===
-
 Such was the end of Jean-Antoine Carrel﻿—a man who was possessed with a pure and genuine love of mountains; a man of originality and resource, courage and determination, who delighted in exploration. His special qualities marked him out as a fit person to take part in new enterprises, and I preferred him to all others as a companion and assistant upon my journey amongst the Great Andes of the Equator. Going to a new country, on a new continent, he encountered much that was strange and unforeseen; yet when he turned his face homewards he had the satisfaction of knowing that he left no failures behind him.423 After parting at Guayaquil in 1880 we did not meet again. In his latter years, I am told, he showed signs of age, and from information which has been communicated to me it is clear that he had arrived at a time when it would have been prudent to retire﻿—if he could have done so. It was not in his nature to spare himself, and he worked to the very last. The manner of his death strikes a chord in hearts he never knew. He recognised to the fullest extent the duties of his position, and in the closing act of his life set a brilliant example of fidelity and devotion. For it cannot be doubted that, enfeebled as he was, he could have saved himself had he given his attention to self-preservation. He took a nobler course; and, accepting his responsibility, devoted his whole soul to the welfare of his comrades, until, utterly exhausted, he fell staggering on the snow. He was already dying. Life was flickering, yet the brave spirit said “It is *nothing*.” They placed him in the rear to ease his work. He was no longer able even to support himself; he dropped to the ground, and in a few minutes expired.424
 I very much regret to have to mention yet another tragedy, which occurred quite recently. On August 7, 1893, Andreas Seiler (one of the youngest members of the family of my old friend M. Alexandre Seiler) and Johann Biener of Zermatt lost their lives on the south side of the Matterhorn. Mr. Oscar Gysi, who was closely following them, has, at my request, furnished the following statement:﻿—
 
 ===Chinese===
-
 让-安托万·卡雷尔的人生结局便是如此——一个怀着纯粹而真切的山之爱的人；一个有创见、有急智、有胆量、有决断、以探索为乐的人。他的特质注定他是开创新业的合适人选；在我的赤道大安第斯之行中，我择他为伴为助，胜过一切他人。来到新的国度、新的大陆，他遭遇了许多陌生与不测；可当他踏上归途，他知道自己身后没有留下一次失败，并为此欣慰。423 1880 年我们在瓜亚基尔分手，再未相见。听说他晚年显了老态；据告知我的消息看，他显然已到了本宜引退的年纪——倘若他退得了。省惜自己不是他的天性，他一直干到最后一刻。他的死法，在他素不相识的人们心头拨响一根弦。他把自己职分上的责任认识到了十足，在生命的落幕处，为忠诚与奉献立下了光辉的榜样。因为无可怀疑：以他的孱弱，倘若把心思放在自保上，他本可以救下自己。他选了一条更高贵的路；担起责任，把全副灵魂交给同伴们的安危，直到力竭神耗，踉跄仆倒在雪上。他其实已在死去。生命摇曳如烛，那勇敢的魂灵却说「*没什么*」。他们让他殿后，好省他的力气。他连支撑自己都不能了；他跌倒在地，几分钟内气绝。424
 我还得沉痛地提及另一场悲剧，发生得相当近。1893 年 8 月 7 日，安德烈亚斯·赛勒（我老友亚历山大·赛勒先生家中最年轻的成员之一）与采尔马特的约翰·比纳，在马特洪峰南侧丧生。紧随其后的奥斯卡·吉西先生应我之请，提供了如下陈述：——
 
 ===Original===
-
 > “On August 7, shortly before 6 a.m., we left the Lac Noir Hotel, crossed the Furggjoch, and on the Italian side joined the ordinary route from Breuil for the Matterhorn. There were five of us﻿—Andreas Seiler, myself, and as guides Johann Biener (aged 24), Joseph Taugwalder (aged 27), and L. Moser of Taesch (aged 22). When about an hour below the Col du Lion we tied up﻿—Seiler insisting upon being roped to Biener, with whom he had been climbing all the summer. Biener and Seiler were in advance, but we kept well together. When we were considerably higher than the Tête du Lion, and within about thirty minutes of the hut at the foot of the Great Tower, we came to an almost perpendicular chimney, some twenty feet high, down which a stout knotted rope hung. Biener and Seiler passed up it. We followed, and on arriving at the top Moser took off his *sac* to tie up afresh the wood that he carried. Seiler and Biener were impatient to reach the hut, and wished to proceed without us; but Taugwalder and Moser asked them to wait. Their words were, however, useless. Moser, who had warned Seiler repeatedly during the last half-hour to be careful, and who did not like their overconfidence, prayed Seiler to let him tie himself to their rope. Seiler and Biener, however, only laughed at him for his concern, and started off. Moser finished tying up his wood, and we went on. The others were only five minutes ahead, and we had reached a difficult spot, and were standing in steps cut at the top of a small patch of ice, at an angle of 50°, and close to rock, when Moser called out, ‘Beware of stones.’ We pressed up close to the rock and listened, when the two” (Seiler and Biener) “shot past us. We were all three close together, and Moser could have touched them with his axe.﻿ ﻿… I see them still﻿—they were photographed in my mind. They were tied together. Seiler passed close to us, his back downwards, his head well bent up, as if he were preparing for a sudden shock. Biener flew far out against the blue sky, and the rope was stretched tightly between them.” They fell on to the Glacier du Lion, and when the bodies were recovered they were still tied together. “With both, the crown of the head was cut away as though it had been done by a sharp instrument.﻿ ﻿… Seiler’s watch was crushed, and his left boot was missing, although the foot was uninjured.
 
 ===Chinese===
-
 > 「8 月 7 日晨 6 时前不久，我们离开黑湖旅馆，翻过富尔格约赫，在意大利一侧接上布勒伊登马特洪峰的常路。我们一行五人——安德烈亚斯·赛勒、我，向导约翰·比纳（24 岁）、约瑟夫·陶格瓦尔德（27 岁）和塔施的 L·莫泽（22 岁）。离狮子坳还有约一个钟头时我们结组——赛勒坚持与比纳同绳，他整个夏天都与后者同攀。比纳和赛勒在前，我们全体靠得很紧。高过狮子头许多、离大塔脚下的小屋约三十分钟路程处，我们来到一道近乎垂直的烟囱，高约二十英尺，垂着一根粗大的打结绳。比纳和赛勒上去了。我们跟着上；到顶时莫泽卸下背包重新捆柴。赛勒和比纳急于赶向小屋，想撇下我们先走；陶格瓦尔德和莫泽请他们等一等。话是白说了。莫泽前半个钟头里已反复告诫赛勒当心，也不喜欢他们那种过分的自信，恳求赛勒让他系上他们的绳。赛勒和比纳却只笑他多虑，径自出发。莫泽捆好柴，我们继续走。他们只在前面五分钟；我们行至一处难点，站在一小片 50 度冰坡顶上砍出的台阶里、紧贴岩石，莫泽忽然喊：『当心石头。』我们贴紧岩石倾听，那两位」（赛勒与比纳）「从我们身旁射了过去。我们三个紧挨在一起，莫泽的镐几乎碰得着他们。……我至今看得见他们——他们烙在我脑子里了。他们系在一起。赛勒贴着我们滑过，背朝下，头竭力仰起，像在预备一场猛烈的冲撞。比纳远远飞向蓝天，绳子在他们之间绷得笔直。」他们摔在狮子冰川上；收殓遗体时，两人仍系在一起。「两人头顶的冠部都被削去，仿佛利刃所为。……赛勒的表砸碎了，左靴不见了，脚却完好。
 
 ===Original===
-
 How the accident happened will never be known, as no one saw them slip. I am inclined to think that Seiler was climbing at the same time as Biener, instead of waiting until he had found firm hold, and that the former slipped, jerking Biener off his feet. I am strengthened in this belief by the position of the two as I saw them fly past.”
 
 ===Chinese===
-
 事故的经过永远无人知晓，因为没人看见他们失足。我倾向于认为：赛勒与比纳同时在攀，而不是等后者抓牢再上；前者一滑，把比纳从脚上拽了下来。两人掠过我眼前时的姿势，更坚了我这个信念。」
 
 ===Original===
-
 Accidents of this nature, I apprehend, will recur, and may become more frequent than heretofore through the “facilitations,” the multiplication of cabanes, and increased vulgarisation of the mountain.
 ---
 Routes up the Matterhorn.
@@ -4676,7 +4491,6 @@ So long back as 1874 there was a strongly-marked track (amounting in some places
 In 1874, 1876, and in 1892, I revisited the tent-platform which was used on July 13﻿–﻿14, 1865. In the two former years the wall of stones which was built around the platform was still standing, and my initials were to be seen on the rock behind; but in 1892 I found it difficult to recognise the spot. By natural decay, the platform was nearly obliterated, and the inscribed rock had fallen down.
 
 ===Chinese===
-
 我料想，这类事故还会重演，而且随着种种「便利设施」、小屋的成倍增加和此山的日益大众化，也许会比从前更频。
 ---
 登马特洪峰诸路线。
@@ -4686,7 +4500,6 @@ In 1874, 1876, and in 1892, I revisited the tent-platform which was used on July
 1874、1876 与 1892 年，我重访过 1865 年 7 月 13 至 14 日用过的帐篷平台。前两年，环绕平台的石墙还立着，我刻在后头岩石上的姓名缩写还在；到 1892 年，那地方已难辨认。自然的剥蚀把平台几乎抹平，刻字的岩石也塌落了。
 
 ===Original===
-
 426
 On the southern side so much rock has broken away from the arête between the Col du Lion and the Great Tower that it is now possible to mount this ridge without passing through “the Chimney,” and I found at my last visit that the Chimney itself had partly disappeared.
 With the exception of deviations that arise through such causes, the route which is now usually followed on the southern (or Breuil) side, is (so far as the foot of the final peak) the same as that which was taken upon the ascents by Jean-Antoine Carrel and Bich in 1865, and by Mr. Craufurd Grove in 1867. On the final five or six hundred feet several variations have been tried, some of which have already been mentioned.427 I was informed by J. B. Bich in Oct. 1892, that there were at that time ropes fixed in no less than eight places upon this side of the mountain. The hut on the “cravate” still exists, and there is another at the foot of the Great Tower. A third one has been erected a few hundred feet below the base of the Great Tower, upon the position that was formerly occupied by my second tent-platform. A view of this cabane is given in my *Guide to the Valley of Zermatt and the Matterhorn*.
@@ -4697,7 +4510,6 @@ The line runs from the Jura-Simplon station at Viège (Visp) to the northern end
 The Abt system aims at the avoidance of heavy works.
 
 ===Chinese===
-
 426
 南侧，狮子坳与大塔之间的棱线剥落的岩石如此之多，如今不必穿「烟囱」也能上这道山脊了；我上次到时，发现烟囱本身已部分消失。
 除这类原因造成的改线外，如今南（布勒伊）一侧常走的路线（到末峰脚为止），与 1865 年让-安托万·卡雷尔同比什、1867 年克劳弗德·格罗夫先生登顶时所走的相同。最后五六百英尺，人们试过几种变线，其中一些上文已经提到。427 据 J·B·比什 1892 年 10 月相告，当时此山这一侧固定绳索的地方不少于八处。「领结」上的小屋仍在；大塔脚下另有一座。第三座建在大塔基部下方几百英尺处，正在我当年第二帐篷平台的位置。这座小屋的景观见我的《采尔马特谷与马特洪峰指南》。
@@ -4708,7 +4520,6 @@ The Abt system aims at the avoidance of heavy works.
 阿伯特系统旨在避免重型工程。
 
 ===Original===
-
 Where the ground is flat the line skims the surface, and where there is an abrupt rise in the floor of the valley there are steep gradients upon which a third, cogged rail (*crémaillère*) is laid. The line presents therefore a succession of moderate inclines and very rapid ones. In some places the railway rises as much as one foot in eight. The third rail is not used when the gradients are less than one in forty, and is laid over only five miles. It is composed of two plates of steel which are bolted together in such a manner that the cogs alternate. The engines have two mechanisms﻿—one for the ordinary rails and the other for the *crémaillère*. It is said that there are never less than four cogs or teeth biting at a time.429
 Though the railway itself does not mar the beauty of the valley, it has worked mischief. The screech of the locomotives is out of harmony with the surroundings. Our clientele is different, say the hotelkeepers. Many of the old habitués have been driven away. Omnibuses rumble through “the” street, and cripples whining for alms invade the space which was once the Clubroom of Zermatt.
 ---
@@ -4732,7 +4543,6 @@ Though the railway itself does not mar the beauty of the valley, it has worked m
 18. Peter Perrn.
 
 ===Chinese===
-
 地面平处，线路贴地而过；谷底骤升处，则设陡坡，加铺第三条齿轨（*crémaillère*）。因此这条线是一段段缓坡与一段段陡坡的连续。有几处铁路每 8 英尺爬升 1 英尺。坡度缓于 1 比 40 时不用齿轨；齿轨总共只铺五英里多。它由两块钢板以齿牙交错的方式栓合而成。机车有两套传动——一套走普通轨，一套走*齿轨*。据说同时咬合的齿从不少于四个。429
 铁路本身虽然无损山谷之美，却已造孽。机车的高声尖叫与环境不谐。住客换了一路人，客栈老板们说。许多老主顾被赶跑了。公共马车轰隆隆碾过「那条」街，讨饭的瘸子们侵占了昔日采尔马特「俱乐部室」的地盘。
 ---
@@ -4757,12 +4567,7 @@ Though the railway itself does not mar the beauty of the valley, it has worked m
 
 ## D Table of Attempts Made to Ascend the Matterhorn Previous to the First Ascent / 附录 D 首登之前历次冲击马特洪峰一览表
 ===Original===
-
-
-
 ===Chinese===
-
-（本节仅含标题，正文为表格，见原书版面。）
 
 ## E Ascents of the Matterhorn / 附录 E 马特洪峰历次登顶
 ===Original===
@@ -4783,7 +4588,7 @@ Le pic actuel n’est que le reste d’une puissante formation géologique ancie
 ===Chinese===
 
 马特洪峰（Matterhorn，或称蒙塞尔万）自底至顶皆由相当规则的成层岩石构成，诸层皆微微向东抬起，即朝向罗莎峰。这些岩石虽显然为沉积成因，却具有强烈的结晶结构，当是本区阿尔卑斯高度发育的强大变质作用所致。在构成塞尔万山的岩石系列中，可以作一个相当分明的区分：构成山体下部基座者，与构成峰体本身者。
-基座的岩石——见于托尔南什河谷、茨穆特谷、特奥杜尔山口等处——一般为滑石片岩、蛇纹片岩、绿泥片岩与角闪片岩，常与含石英结核的灰质片岩互层。这些褐色的灰质片岩随处与白云岩、角砾灰岩及页状石英岩互层。这一钙质—蛇纹岩质建造在四周分布极广。峰体则相反，全由滑石片麻岩构成，常为粗粒，有时与几层滑石片岩及石英片岩互层，但无灰岩层。在峰体西麓附近，片麻岩被块状花岗状似辉长岩（euphotide）取代，它似乎在那里形成一枚大透镜体，四面融入片麻岩本身。此外，塞尔万山的岩石处处展示着由这种或那种结构渐次过渡的极有教益的实例，皆是变质程度深浅不同的结果。
+基座的岩石——见于托尔南什河谷、茨穆特谷、泰奥杜尔山口等处——一般为滑石片岩、蛇纹片岩、绿泥片岩与角闪片岩，常与含石英结核的灰质片岩互层。这些褐色的灰质片岩随处与白云岩、角砾灰岩及页状石英岩互层。这一钙质—蛇纹岩质建造在四周分布极广。峰体则相反，全由滑石片麻岩构成，常为粗粒，有时与几层滑石片岩及石英片岩互层，但无灰岩层。在峰体西麓附近，片麻岩被块状花岗状似辉长岩（euphotide）取代，它似乎在那里形成一枚大透镜体，四面融入片麻岩本身。此外，塞尔万山的岩石处处展示着由这种或那种结构渐次过渡的极有教益的实例，皆是变质程度深浅不同的结果。
 今日的峰体不过是一套古老地质建造——或属三叠纪——的残余；其厚逾 3,500 米的地层，曾像一件大氅四面裹住罗莎峰的花岗状长英质巨块。正因峰体自其中拔起的诸谷深切，其详细研究反而异常便利，这可算得天独厚；它也由此成为解读周围许多山脉地质构造的钥匙。那里处处可见一个相当奇特的现象：一套强烈结晶、近乎花岗状的滑石质大建造，规则地覆于一套片岩质、含灰质的建造之上。这一地质构成，部分正是峰体尖峭形态与孤峰独立的原因——旅行者为之称奇者，正在于此。
 
 ===Original===
@@ -4983,16 +4788,10 @@ This is no doubt correct﻿—the Botzen pinnacles are mostly capped by boulders
 
 ## Maps / 地图
 ===Original===
-
-
-
 ===Chinese===
-
-（本节仅含标题，正文为地图，见原书版面。）
 
 ## Endnotes / 尾注
 ===Original===
-
 1. The author of *Travels in Alaska*. ↩︎
 2. The Riffel hotel (the starting-point for the ascent of Monte Rosa), a deservedly popular inn, is situated at a height of 3,100 feet above that village (8,400 above the sea), and commands a superb panoramic view. ↩︎
 3. The highest of the Mischabelhörner. ↩︎
@@ -5008,13 +4807,12 @@ This is no doubt correct﻿—the Botzen pinnacles are mostly capped by boulders
 13.
 
 ===Chinese===
-
 1. 《阿拉斯加游记》的作者。 ↩︎
 2. 里费尔旅馆（登罗莎峰的出发点），一家名副其实地受欢迎的旅店，高出采尔马特村 3,100 英尺（高出海面 8,400 英尺），观全景极佳。 ↩︎
 3. 米沙贝尔诸峰中的最高者。 ↩︎
 4. 圣伯纳德冬季气温常低于冰点 40°F。一月是他们最冷的月份。见多尔夫斯-奥塞《冰川研究资料》第六、七卷。 ↩︎
 5. 此山口通常叫瓦科尔内雷山口，又称格拉科尔内雷山口；后者我猜是「大科尔尼耶」的土话。见《峰、口、冰川》第二辑第一卷及本卷第六、二十章。 ↩︎
-6. 1860 年时，这村子的名字常写作 Chamounix 或 Chamouni；但查访之后我确信 Chamonix 是正式而正确的拼法。见我的《夏蒙尼与勃朗峰指南》第 79 页。 ↩︎
+6. 1860 年时，这村子的名字常写作 Chamounix 或 Chamouni；但查访之后我确信 Chamonix 是正式而正确的拼法。见我的《沙莫尼与勃朗峰指南》第 79 页。 ↩︎
 7. 我被派往路易斯河谷为此登顶作画。 ↩︎
 8. 后来此口顶上建起了一座像样的房子。旧的拱顶客舍是为当年取道此口赴罗马的朝圣者而设。——朱安纳《多菲内行旅指南》 ↩︎
 9. 见第九章地图与总图。 ↩︎
@@ -5024,7 +4822,6 @@ This is no doubt correct﻿—the Botzen pinnacles are mostly capped by boulders
 13.
 
 ===Original===
-
 “Faits pour servir à l’Histoire des Montagnes de l’Oisans,” by Elie de Beaumont, in the *Annales des Mines*; and *Norway and Its Glaciers; Followed by Excursions in the High Alps of Dauphiné*, by J. D. Forbes.
  The following works also treat more or less of the districts referred to in this chapter:﻿—*Outline Sketches in the High Alps of Dauphiné*, by Prof. T. G. Bonney; *Histoire des Hautes-Alpes*, by J. C. F. Ladoucette; *Itinéraire du Dauphiné*, by Adolphe Joanne (2nd part); *Tour du Monde*, 1860, edited by Ed. Charton; *The Israel of the Alps*, by Alexis Muston; *A Memoir of Felix Neff*, by W. S. Gilly. Engravings of Dauphiné scenery are to be found in *Voyages Pittoresques dans l’ancienne France*, by Ch. Nodier, J. Taylor, and A. de Cailleux, and in Lord Monson’s *Views in the Departments of the Isère and the High Alps*. ↩︎
 14. M. Puiseux took for guide a man named Pierre Bornéoud, of Claux in the Val Louise, who had accompanied Captain Durand in 1828. In 1861, the expedition of M. Puiseux was quite forgotten in the Val Louise. I am indebted to M. Puiseux for the above and other details. ↩︎
@@ -5035,7 +4832,6 @@ This is no doubt correct﻿—the Botzen pinnacles are mostly capped by boulders
 19. Their late préfet shall tell why. “The men and women dress in sheepskins﻿—which have been dried and scoured with salt, of which the feet are used as clasps, the fore feet going round the neck, and the hinder ones round the loins. Their arms are naked, and the men are only distinguished from the women by the former wearing wretched drawers, and the latter a sort of gown, which only covers them to just below the knees. They sleep without undressing upon straw, and have only sheepskins for coverings.﻿ ﻿…
 
 ===Chinese===
-
 「《瓦桑诸山史实资料》，埃利·德·博蒙，载《矿业年鉴》；及 J·D·福布斯《挪威及其冰川；附多菲内高阿尔卑斯纪行》。
 以下著作也多少论及本章所指的地区：——T·G·邦尼教授《多菲内高阿尔卑斯素描集》；J·C·F·拉杜塞特《上阿尔卑斯史》；阿道夫·朱安纳《多菲内行旅指南》（第二部）；《环球》1860 年，爱德华·沙尔东主编；阿历克西·穆斯东《阿尔卑斯的以色列》；W·S·吉利《费利克斯·内夫传》。多菲内风景版画见于诺迪耶、泰勒与德·卡耶合著《古法兰西画游记》，及蒙森勋爵《伊泽尔与上阿尔卑斯两省风光》。 ↩︎
 14. 普伊瑟先生向导是路易斯河谷克洛村一位名皮埃尔·博尔努的人，1828 年曾随迪朗上尉同行。1861 年，普伊瑟先生那次远征在路易斯河谷已被忘得一干二净。上述及其他细节皆普伊瑟先生所赐，谨此致谢。 ↩︎
@@ -5046,7 +4842,6 @@ This is no doubt correct﻿—the Botzen pinnacles are mostly capped by boulders
 19. 且听他们已故的省长怎么说。「男男女女都穿羊皮——用盐渍晒刮过的；皮子的四条腿当扣襻用，前腿绕颈，后腿绕腰。他们双臂裸露；男女之别只在男人穿一条可怜的短裤，女人穿一件只盖到膝下的袍子。他们和衣睡在干草上，盖的只有羊皮。……
 
 ===Original===
-
 The nature of their food, combined with their dirtiness, makes them exhale a strong odour from their bodies, which is smelt from afar, and which is almost insupportable to strangers.﻿ ﻿… They live in a most indifferent manner, or rather they linger in dreadful misery; their filthy and hideous countenances announce their slovenliness and their stink.” —﻿Ladoucette’s *Histoire des Hautes-Alpes*, pp. 656﻿–﻿7 ↩︎
 20. It became a regular business. “We find amongst the current accounts of the Bailiff of Embrun this singular article﻿—‘*Item, for persecuting the Vaudois, eight sols and thirty deniers of gold.*’ ” —﻿Muston, vol. I, p. 38 ↩︎
 21. On the 22nd of May 1393, eighty persons of the valleys of Freissinières and Argentière, and one hundred and fifty persons of the Val Louise, were burnt at Embrun. —﻿Muston, vol. I, p. 41 ↩︎
@@ -5057,7 +4852,6 @@ The nature of their food, combined with their dirtiness, makes them exhale a str
 26. This mountain is the culminating point of the group, and is named on the French map Pointe des Écrins. It is seen from the Val Christophe, and from that direction its ridges completely conceal Mont Pelvoux. But on the other side﻿—that is, from the direction of La Bessée or the Val Louise﻿—the reverse is the case: the Pelvoux completely conceals it.
 
 ===Chinese===
-
 他们的食物加上肮脏，使身体散出强烈的气味，远远便闻得到，外乡人几乎不能忍受。……他们活得极其将就，或者说在可怕的贫困中捱命；那肮脏丑陋的面容宣示着他们的邋遢与恶臭。」——拉杜塞特《上阿尔卑斯史》第 656–7 页 ↩︎
 20. 这成了一门正规的生意。「昂布兰财政官的流水账里有这样一条奇特的项目——『又，为迫害瓦勒度派，金币八苏零三十德尼埃尔。』」——穆斯东，第一卷第 38 页 ↩︎
 21. 1393 年 5 月 22 日，弗雷西尼埃尔与阿让蒂耶两谷八十人、路易斯河谷一百五十人，在昂布兰被烧死。——穆斯东，第一卷第 41 页 ↩︎
@@ -5068,21 +4862,18 @@ The nature of their food, combined with their dirtiness, makes them exhale a str
 26. 此山为群峰之极顶，法国地图上标名埃克兰峰尖。从克里托夫河谷望之，其棱线将佩尔武峰遮得严严实实；但在另一侧——即从拉贝塞或路易斯河谷方向——恰得其反：佩尔武峰把它完全遮住。
 
 ===Original===
-
 Unaware that this name was going to be applied to it, we gave the name Pic des Arcines, or des Écrins, to our summit, in accordance with the traditions of the natives. ↩︎
 27. “Un sarten homme aïe dous garçous; lou pus jouve dissec à soun païre:﻿—‘Moun païre, beila me la pourtiou d’ou ben que me reven.’ Et lou païre fec en chascu sa part. Et paou de tens après, lou cadet, quant aguec fachs sa pacoutilla, se mettec en routo et s’en anec dinc un païs eiloigna, ounte mangec tout ce qu’aïé enbe les fumelles. Et quant aguec tout fricassa l’y aguec dinc aqueou païs-acqui une grande famine, et coumensec à aver famp.”
  The above is a specimen of the patois of the neighbourhood of Gap; the following is that of Monêtier:﻿—
  “Un home avas dou bos. Lou plus giouve de isou disse à son pere:﻿—‘Moun pere, moun pere, douna-me soque me duou reveni de vatre be.’ Et lou pere lour faze ou portage de soun be. Paouc de giours apres, lou plus giouve deiquelou dou bos, apres aveira amassa tout so que aou lavie, sen ane diens un païs etrangie ben leigu, aount aous dissipe tout soun be diens la grande deipensa et en deibaucha. Apres qu’aou lague tout deipensa, larribe una grand famina diens iquaou païs ilai, et aou cheique diens lou besoign.”
 
 ===Chinese===
-
 因不知日后此名将归于它，我们依土人的传统，把自己的峰顶命名为皮克达西纳，即埃克兰。 ↩︎
 27. 「Un sarten homme aïe dous garçous; lou pus jouve dissec à soun païre:—『Moun païre, beila me la pourtiou d'ou ben que me reven.』 Et lou païre fec en chascu sa part. Et paou de tens après, lou cadet, quant aguec fachs sa pacoutilla, se mettec en routo et s'en anec dinc un païs eiloigna, ounte mangec tout ce qu'aïé enbe les fumelles. Et quant aguec tout fricassa l'y aguec dinc aqueou païs-acqui une grande famine, et coumensec à aver famp.」
  以上是加普附近土话的样品；以下是莫内蒂耶的：——
  「Un home avas dou bos. Lou plus giouve de isou disse à son pere:—『Moun pere, moun pere, douna-me soque me duou reveni de vatre be.』 Et lou pere lour faze ou portage de soun be. Paouc de giours apres, lou plus giouve deiquelou dou bos, apres aveira amassa tout so que aou lavie, sen ane diens un païs etrangie ben leigu, aount aous dissipe tout soun be diens la grande deipensa et en deibaucha. Apres qu'aou lague tout deipensa, larribe una grand famina diens iquaou païs ilai, et aou cheique diens lou besoign.」
 
 ===Original===
-
 —﻿Ladoucette’s *Histoire des Hautes-Alpes*, pp. 613, 618
  ↩︎
 28. See note 19. ↩︎
@@ -5102,7 +4893,6 @@ Unaware that this name was going to be applied to it, we gave the name Pic des A
 42. The summit is a few feet higher than M. Conte states, as the gradients were increased.
 
 ===Chinese===
-
 ——拉杜塞特《上阿尔卑斯史》，第 613、618 页
  ↩︎
 28. 见注 19。 ↩︎
@@ -5122,7 +4912,6 @@ Unaware that this name was going to be applied to it, we gave the name Pic des A
 42. 口顶比孔特先生所记高几英尺，因坡度后来加大。
 
 ===Original===
-
 The length of the tunnel also is slightly greater than that mentioned above. The *calculated* length was 13,364½ yards (12,220 metres). The *actual* length, excluding the small curved tunnels at its ends, is 13,379⅓ yards. Its total length, including the curved tunnels, is 14,051⅜ yards, or 8 miles all but 85 feet. ↩︎
 43. Conte. *Conférences faites à l’Ecole Impériale des Ponts et Chaussées.* 1864. ↩︎
 44. At Bardonnêche alone there were:﻿—1. Close to the tunnel-mouth﻿—lodgings for the miners, the principal storehouses, stables, forges for repairing the drills. 2. At Bardonnêche, half-a-mile distant from the mouth﻿—large barracks for the workmen; six other buildings for workmen; one house for other employees; repairing-shops for the machinery; storehouses; a foundry; the building containing the *compresseurs à choc*, and the reservoirs for feeding the same; a gasworks; a building containing an infirmary, washhouses, etc.; two buildings for *compresseurs à pompe*; one building for new reservoirs of compressed air; a cantine and a porter’s lodge. An enumeration of the buildings at Fourneaux (Modane) would be nearly a repetition of the above. ↩︎
@@ -5133,7 +4922,6 @@ The length of the tunnel also is slightly greater than that mentioned above. The
 49.
 
 ===Chinese===
-
 隧道的长度也略大于上文所述。其*计算*长度为13,364½码（12,220米）；不计两端小弯道隧道的*实际*长度为13,379⅓码；连同弯道隧道在内的总长为14,051⅜码，即8英里差85英尺。 ↩︎
 43. 孔特（Conte）。*《帝国桥梁道路学院讲演录》*（Conférences faites à l'Ecole Impériale des Ponts et Chaussées）。1864年。 ↩︎
 44. 仅巴尔东内什（Bardonnêche）一地就有：——1. 隧道洞口旁——矿工宿舍、主仓库、马厩、修理钢钎的铁匠工棚。2. 在距洞口半英里的巴尔东内什镇——工人住的大型营房；另有六栋工人房舍；一栋其他雇员住房；机械修理车间；仓库；一座铸工场；装有*冲击式压气机*（compresseurs à choc）的厂房及为其供水的蓄水池；一座煤气厂；一栋内设医务室、洗衣房等的建筑；两栋*泵式压气机*（compresseurs à pompe）厂房；一栋压缩空气新储气罐房；还有一间小卖部和一间门房。至于富尔诺（Fourneaux，即莫达讷）的建筑，若一一列举，几乎与上述内容重复。 ↩︎
@@ -5144,7 +4932,6 @@ The length of the tunnel also is slightly greater than that mentioned above. The
 49.
 
 ===Original===
-
 1 chef; 4 machinists; 2 master miners, who determined the direction of the holes; 8 labourers, who guided the boring-rods; 9 workmen, who looked after the *perforatrices*; 5 boys; 8 labourers; 2 workmen, who kept up communication with the exterior﻿—in all, 39 persons. ↩︎
 50. The workmen in the advanced gallery received five francs a-day, and a small bonus per metre if they exceeded a certain fixed distance. ↩︎
 51. On the French side they were employed as follows (subdivisions are omitted for the sake of brevity):﻿—
@@ -5389,7 +5176,6 @@ By manual labour.
 1861
 
 ===Chinese===
-
 1名工头；4名机械师；2名高级矿工，负责确定炮眼方向；8名劳工，负责导引钻杆；9名工人，照看*凿岩机*；5名童工；8名劳工；2名工人，负责与外界保持联络——共计39人。 ↩︎
 50. 前进导坑内的工人日薪五法郎，超出某个规定进尺时，每米另有小额奖金。 ↩︎
 51. 法国一侧的用工分布如下（为求简明，细目从略）：——
@@ -5493,97 +5279,97 @@ By manual labour.
 
 2.
  无烟煤质片岩
- ”
+ 〃
  128.00
- ”
+ 〃
  2,095.35
  1,967.35
 
 3.
  石英岩
- ”
+ 〃
  2,095.35
- ”
+ 〃
  2,476.75
  381.40
 
 4.
  硬石膏
- ”
+ 〃
  2,476.75
- ”
+ 〃
  2,696.90
  220.15
 
 5.
  致密石灰岩
- ”
+ 〃
  2,696.90
- ”
+ 〃
  2,780.20
  34.00
 
 6.
  滑石片岩
- ”
+ 〃
  2,730.90
- ”
+ 〃
  2,780.20
  49.30
 
 7.
  致密石灰岩
- ”
+ 〃
  2,780.20
- ”
+ 〃
  2,802.02
  21.82
 
 8.
  硬石膏
- ”
+ 〃
  2,802.02
- ”
+ 〃
  2,831.75
  29.73
 
 9.
  致密石灰岩
- ”
+ 〃
  2,831.75
- ”
+ 〃
  2,852.95
  21.20
 
 10.
  硬石膏
- ”
+ 〃
  2,852.95
- ”
+ 〃
  2,867.15
  14.20
 
 11.
  钙质片岩
- ”
+ 〃
  2,867.15
- ”
+ 〃
  3,264.00
  396.85
 
 12.
  硬石膏
- ”
+ 〃
  3,264.00
- ”
+ 〃
  3,334.45
  70.45
 
 13.
  钙质片岩
- ”
+ 〃
  3,334.45
- ”
+ 〃
  12,233.55
  8,899.10
 
@@ -5633,7 +5419,6 @@ By manual labour.
 1861
 
 ===Original===
-
 193.00
  243.00
 
@@ -5715,7 +5500,6 @@ Total advance at Bardonnêche
  12,233.55
 
 ===Chinese===
-
 193.00
  243.00
 
@@ -5730,7 +5514,7 @@ Total advance at Bardonnêche
 
 170.00
  6,355.25
- ”   ”
+ 〃   〃
  4,232.30
  170.00
  10,587.55
@@ -5738,7 +5522,7 @@ Total advance at Bardonnêche
 1862
 
 380.00
- ”   ”
+ 〃   〃
  380.00
 
 1863
@@ -5797,7 +5581,6 @@ Total advance at Bardonnêche
  12,233.55
 
 ===Original===
-
 ↩︎
 54. Sometimes spelt Breil. ↩︎
 55. See the Map of the Matterhorn and its Glaciers. ↩︎
@@ -5821,7 +5604,6 @@ Total advance at Bardonnêche
 73. *Mountaineering in 1861*, pp. 86﻿–﻿7. Tyndall and Bennen were mistaken in supposing that the mountain has two summits; it has only one. They seem to have been deceived by the appearance of that part of the southwest ridge which is called “the shoulder” (l’épaule), as seen from Breuil.
 
 ===Chinese===
-
 ↩︎
 54. 有时拼作布勒伊（Breil）。 ↩︎
 55. 见马特洪峰及其冰川地图。 ↩︎
@@ -5830,7 +5612,7 @@ Total advance at Bardonnêche
 58. 霍金斯先生（Mr. Hawkins）并不知道在他之前已有人尝试过，还把这次称作首登。 ↩︎
 59. 《麦克米伦杂志》（*Macmillan*），1861年。 ↩︎
 60. 这道山脊见于本章大幅雕版图的左侧；读者若参看这幅视图、解说性轮廓图以及地图，便能对本次及此后各次尝试所到达的地点形成一个大致的概念。 ↩︎
-61. 此后，这座小峰得名"狮首"（Tête du Lion）。那个豁口如今叫"狮口"（Col du Lion）；其脚下的冰川叫"狮冰川"（Glacier du Lion）；连接山口与冰川的槽沟叫"狮槽"（Couloir du Lion）。 ↩︎
+61. 此后，这座小峰得名「狮首」（Tête du Lion）。那个豁口如今叫「狮口」（Col du Lion）；其脚下的冰川叫「狮冰川」（Glacier du Lion）；连接山口与冰川的槽沟叫「狮槽」（Couloir du Lion）。 ↩︎
 62. 承图件所有者塔克特先生（Mr. F. Tuckett）慷慨借用。 ↩︎
 63. 见附录A。 ↩︎
 64. 此处的景致见本插图。 ↩︎
@@ -5842,10 +5624,9 @@ Total advance at Bardonnêche
 70. 这个人后来证明在较低处既肯干又有用，还自愿不要分文报酬，陪我多绕了很长一段路。 ↩︎
 71. 《阿尔卑斯杂志》（*Alpine Journal*），1863年，第82页。 ↩︎
 72. 见第四章。 ↩︎
-73. 《1861年登山记》（*Mountaineering in 1861*），第86–7页。廷德尔和贝嫩误以为此山有两个峰顶；其实只有一个。他们多半是被西南山脊上人称"肩部"（l'épaule）的那一段在布勒伊方向看去的模样骗过了。
+73. 《1861年登山记》（*Mountaineering in 1861*），第86–7页。廷德尔和贝嫩误以为此山有两个峰顶；其实只有一个。他们多半是被西南山脊上人称「肩部」（l'épaule）的那一段在布勒伊方向看去的模样骗过了。
 
 ===Original===
-
 Viewed from that place, its southern end has certainly, through foreshortening, the semblance of a peak; but when one regards it from the Col Théodule, or from any place in the same direction, the delusion is at once apparent. ↩︎
 74. The late Principal Forbes was similarly situated while crossing the same pass in 1842. He described the sounds as rustling, fizzing, and hissing. See his *Travels in the Alps of Savoy*, second ed., p. 323. Dr. R. Spence Watson experienced the same upon the upper part of the Aletsch Glacier in July 1863, and he spoke of the sounds as singing or hissing. See the *Athenaeum*, Sept. 12, 1863. The respective parties seem to have been highly electrified on each occasion. Forbes says that his fingers “yielded a fizzing sound”; and Watson says that his “hair stood on end in an uncomfortable but very amusing manner,” and that “the veil on the wide-awake of one of the party stood upright in the air!” ↩︎
 75. I have described this tent at length, as applications have often been made to me for information on the subject. I would strongly recommend any person who wishes to have one for long-continued use, to have it made under his own eye, and to be particularly careful to test the poles. My experience goes to show that poles which (when supported upon their extremities) will bear a dead weight of 100 lbs. suspended from their centres, will stand any wind to which they are likely to be submitted. ↩︎
@@ -5856,44 +5637,38 @@ Viewed from that place, its southern end has certainly, through foreshortening, 
 80. Those which I collected were as follow:﻿—*Myosotis alpestris*, Gm.; *Veronica alpina*, L.; *Linaria alpina*, Desf.
 
 ===Chinese===
-
 从那里望去，其南端因透视收缩，确实貌似一座尖峰；但若从泰奥杜尔山口或同一方向的任何地点观看，错觉便立刻显形。 ↩︎
-74. 已故的福布斯校长1842年横穿同一山口时也遇到过类似的情形。他把那些声响形容为窸窣声、嘶嘶声和啸声。见其《萨瓦阿尔卑斯游记》（*Travels in the Alps of Savoy*）第二版第323页。R. 斯宾塞·沃森博士（Dr. R. Spence Watson）1863年7月在阿莱奇冰川上游也有同样经历，他把那些声响说成歌声般或嘶嘶的声音。见《雅典娜神殿》杂志（*Athenaeum*），1863年9月12日号。看来两支队伍在那两回都带了很强的静电。福布斯说他的手指"发出嘶嘶声"；沃森则说他的"头发根根倒竖，那样子既难受又非常好笑"，还说"队中一人宽边软帽上的面纱在半空里笔直挺立！" ↩︎
+74. 已故的福布斯校长1842年横穿同一山口时也遇到过类似的情形。他把那些声响形容为窸窣声、嘶嘶声和啸声。见其《萨瓦阿尔卑斯游记》（*Travels in the Alps of Savoy*）第二版第323页。R. 斯宾塞·沃森博士（Dr. R. Spence Watson）1863年7月在阿莱奇冰川上游也有同样经历，他把那些声响说成歌声般或嘶嘶的声音。见《雅典娜神殿》杂志（*Athenaeum*），1863年9月12日号。看来两支队伍在那两回都带了很强的静电。福布斯说他的手指「发出嘶嘶声」；沃森则说他的「头发根根倒竖，那样子既难受又非常好笑」，还说「队中一人宽边软帽上的面纱在半空里笔直挺立！」 ↩︎
 75. 我之所以不厌其详地描述这顶帐篷，是因为常有人向我打听这方面的情况。我愿郑重建议想要一顶长期使用的帐篷的人，务必亲自盯着制作，并格外仔细地检验帐杆。凭我的经验，两端架起时中点能悬住100磅静重的帐杆，就能顶得住它可能遇到的任何风。 ↩︎
 76. 使用过这种帐篷的，有弗雷什菲尔德、穆尔和塔克诸位先生，在高加索；有霍克牧师（the Rev. W. H. Hawker），在科西嘉；有胡克爵士（Sir J. D. Hooker）和鲍尔先生（Mr. John Ball），在摩洛哥；有（今马丁·康威爵士）康威先生，在喜马拉雅山；还有我自己，在格陵兰和赤道安第斯大山。 ↩︎
-77. 第四章图版上马特洪峰轮廓线所注、附录地质剖面图所载、以及全书引用的诸高度，均取自乔达诺先生（Signor F. Giordano）1866年及1868年的气压（水银）测量。笔者仅对第二帐篷平台的高度斗胆提出异议，把它的高度定得比他的估算略低。 ↩︎
+77. 第四章图版上马特洪峰轮廓线所注、附录地质剖面图所载、以及全书引用的诸高度，均取自焦尔达诺先生（Signor F. Giordano）1866年及1868年的气压（水银）测量。笔者仅对第二帐篷平台的高度斗胆提出异议，把它的高度定得比他的估算略低。 ↩︎
 78. 在此期间攀登了罗莎峰。 ↩︎
 79. 他们并非以向导为业。 ↩︎
 80. 我采集到的植物如下：——*Myosotis alpestris*, Gm.；*Veronica alpina*, L.；*Linaria alpina*, Desf.
 
 ===Original===
-
 ; *Gentiana Bavarica*, L.; *Thlaspi rotundifolium*, Gaud.; *Silene acaulis* L. (?); *Potentilla* sp.; *Saxifraga* sp.; *Saxifraga muscoides*, Wulf. I am indebted for these names to Mr. William Carruthers of the British Museum. The plants ranged from about 10,500 to a little below 13,000 feet, and are the highest which I have seen anywhere in the Alps. Several times this number of species might be collected, I have no doubt, within these limits. Very few lichens are seen on the higher parts of this mountain; their rarity is due, doubtless, to the constant disintegration of the rocks, and the consequent exposure of fresh surfaces. *Silene acaulis* was the highest plant found by De Saussure on his travels in the Alps. He mentions (§ 2018) that he found a tuft “near the place where I slept on my return (from the ascent of Mont Blanc), about 1,780 toises (11,388 feet) above the level of the sea.”
  Mr. William Mathews and Mr. Charles Packe, who have botanised respectively for many years in the Alps and Pyrenees, have favoured me with the names of the highest plants that they have obtained upon their excursions. Their lists, although not extensive, are interesting as showing the extreme limits attained by some of the hardiest of Alpine plants. Those mentioned by Mr. Mathews are﻿—*Campanula cenisia*, L. (on the Grivola, 12,047 feet); *Saxifraga bryoides*, L. and *Androsace glacialis*, Steud. (summits of Mont Emilius, 11,677, and the Ruitor, 11,480); *Ranunculus glacialis*, L., *Armeria alpina*, and *Pyrethrum alpinum*, Willd. (Monte Viso, from 10,000 to 10,500 feet); *Thlaspi rotundifolium*, Gaud., and *Saxifraga biflora*, All. (Monte Viso, about 9,500 feet); and *Campanula rotundifolia* L. (?), *Artemisia spicata*, Jacq., *Aronicum Doronicum*, Rehb., and *Petrocallis Pyrenaica*, R. Br. (Col de Seylières, 9,247).
  Mr. Packe obtained, on or close to the summit of the Pic de Mulhahacen, Sierra Nevada, of Granada (11,600 to 11,700 feet), *Papaver alpinum*, L. (var. *Pyrenaicum*), *Artemisia Nevadensis* (used for giving the flavour to the Manzanilla sherry), *Viola Nevadensis*, Boiss., *Galium Pyrenaicum*, Gouan, *Trisetum glaciale*, Boiss., *Festuca Clementei*, Boiss., *Saxifraga Groenlandica*, L. (var. *Mista*), *Erigeron alpinum*, L. (var. *glaciale*) and *Arenaria tetraquetra*, L.
 
 ===Chinese===
-
-；*Gentiana Bavarica*, L.；*Thlaspi rotundifolium*, Gaud.；*Silene acaulis* L. (?)；*Potentilla* sp.；*Saxifraga* sp.；*Saxifraga muscoides*, Wulf. 这些名称承蒙大英博物馆的威廉·卡鲁瑟斯先生（Mr. William Carruthers）赐告。这些植物生长于约10,500英尺至略低于13,000英尺之间，是我在阿尔卑斯山区各处见过的最高者。我毫不怀疑，在此限度内本可采到数倍于此的物种。此山高处极少见到地衣；其稀少无疑缘于岩石不断崩解、新鲜岩面不断暴露。*Silene acaulis* 是德索叙尔在阿尔卑斯山旅行中所发现的最高植物。他提到（§2018），自己（自勃朗峰下山）在返程露宿之处附近采到一丛，"高出海面约1,780突阿斯（11,388英尺）"。
+；*Gentiana Bavarica*, L.；*Thlaspi rotundifolium*, Gaud.；*Silene acaulis* L. (?)；*Potentilla* sp.；*Saxifraga* sp.；*Saxifraga muscoides*, Wulf. 这些名称承蒙大英博物馆的威廉·卡鲁瑟斯先生（Mr. William Carruthers）赐告。这些植物生长于约10,500英尺至略低于13,000英尺之间，是我在阿尔卑斯山区各处见过的最高者。我毫不怀疑，在此限度内本可采到数倍于此的物种。此山高处极少见到地衣；其稀少无疑缘于岩石不断崩解、新鲜岩面不断暴露。*Silene acaulis* 是德索叙尔在阿尔卑斯山旅行中所发现的最高植物。他提到（§2018），自己（自勃朗峰下山）在返程露宿之处附近采到一丛，「高出海面约1,780突阿斯（11,388英尺）」。
  威廉·马修斯先生（Mr. William Mathews）与查尔斯·帕克先生（Mr. Charles Packe）分别多年在阿尔卑斯山和比利牛斯山采集植物，他们惠然提供了各自登山途中所获最高植物的名单。这些名单虽然不长，却颇有趣味，显示出一些最耐寒的高山植物所能达到的极限。马修斯先生列举的有——*Campanula cenisia*, L.（格里沃拉峰，12,047英尺）；*Saxifraga bryoides*, L. 与 *Androsace glacialis*, Steud.（埃米利乌斯山诸峰顶，11,677英尺，及吕伊托峰，11,480英尺）；*Ranunculus glacialis*, L.、*Armeria alpina* 与 *Pyrethrum alpinum*, Willd.（维索山，10,000至10,500英尺）；*Thlaspi rotundifolium*, Gaud. 与 *Saxifraga biflora*, All.（维索山，约9,500英尺）；以及 *Campanula rotundifolia* L. (?)、*Artemisia spicata*, Jacq.、*Aronicum Doronicum*, Rehb. 与 *Petrocallis Pyrenaica*, R. Br.（塞伊利埃山口，9,247英尺）。
  帕克先生在格拉纳达内华达山脉穆拉雅森峰（Pic de Mulhahacen）峰顶或其附近（11,600至11,700英尺）采得：*Papaver alpinum*, L.（变种 *Pyrenaicum*）、*Artemisia Nevadensis*（用来给曼萨尼利亚雪莉酒添香）、*Viola Nevadensis*, Boiss.、*Galium Pyrenaicum*, Gouan、*Trisetum glaciale*, Boiss.、*Festuca Clementei*, Boiss.、*Saxifraga Groenlandica*, L.（变种 *Mista*）、*Erigeron alpinum*, L.（变种 *glaciale*）与 *Arenaria tetraquetra*, L.
 
 ===Original===
-
 On the Picacho de Veleta (11,440 feet), and the Alcazaba (11,350), the same plants were obtained, with the exception of the first named. At 11,150 feet on these mountains he collected *Ptilotrichum purpureum*, *Lepidium stylatum*, and *Biscutella saxatilis*; and, at 10,000 feet, *Alyssum spicatum* and *Sideritis scordiodes*. Mr. Packe says the following plants occur at 9,000 to 10,000 feet in the Pyrenees:﻿—*Cerastium latifolium*, *Draba Wahlenbergii*, *Hutchinsia alpina*, *Linaria alpina*, *Oxyria reniformis*, *Ranunculus glacialis*, *Saxifraga nervosa*, *S. oppositifolia*, *S. Groenlandica*, *Statice Armeria*, *Veronica alpina*.
  Information on the botany of the Val Tournanche is contained in the little pamphlet by the Canon G. Carrel, entitled *La Vallée de Valtornenche en 1867*; and a list of the plants which have hitherto been collected on the glacier-surrounded ridge (Furgggrat) connecting the Matterhorn with the Col Théodule, will be found in Dollfus-Ausset’s *Matériaux pour l’étude des Glaciers*, vol. VIII, part first, 1868.
  In the section of *Illustrated Europe* upon Zermatt (published at Zurich by Orell Füssli & Co.), Herr F. O. Wolf states that he found several plants in flower on the *northern* side of the Matterhorn nearly as high as “the shoulder.” ↩︎
 81. I have already had occasion to mention the rapid changes which occur in the weather at considerable elevations in the Alps, and shall have to do so again in subsequent chapters. No one can regret more than myself the variable weather which afflicts that otherwise delightful chain of mountains, or the necessity of speaking about it. Its summits appear to enjoy more than their fair share of wind and tempests. Meteorological disturbances, it would seem, are by no means necessary accompaniments of high regions. There are some happy places which are said to be favoured with almost perpetual calm. Take the case of the Sierra Nevada of California, for example, which includes numerous summits from 13,000 to 15,000 feet. Mr. Whitney, of San Francisco, says (in his *Guide-Book to the Yosemite Valley, and the Adjacent Region*), “At high altitudes, all through the mountains, the weather during the summer is almost always the finest possible for travelling.
 
 ===Chinese===
-
 在贝莱塔峰（Picacho de Veleta，11,440英尺）与阿尔卡萨巴峰（Alcazaba，11,350英尺），除首举的一种外，采得了同样的植物。在这两座山11,150英尺处，他采得 *Ptilotrichum purpureum*、*Lepidium stylatum* 与 *Biscutella saxatilis*；在10,000英尺处，采得 *Alyssum spicatum* 与 *Sideritis scordiodes*。帕克先生说，下列植物见于比利牛斯山9,000至10,000英尺之间：——*Cerastium latifolium*、*Draba Wahlenbergii*、*Hutchinsia alpina*、*Linaria alpina*、*Oxyria reniformis*、*Ranunculus glacialis*、*Saxifraga nervosa*、*S. oppositifolia*、*S. Groenlandica*、*Statice Armeria*、*Veronica alpina*。
- 有关瓦尔图尔南克河谷植物学的资料，见于卡雷尔神父（the Canon G. Carrel）题作《1867年的瓦尔托尔嫩克河谷》（*La Vallée de Valtornenche en 1867*）的小册子；至于历来在连接马特洪峰与泰奥杜尔山口、四周皆为冰川的山脊（富尔格岭，Furgggrat）上采得的植物名录，则可见于多尔富斯-奥塞的《冰川研究资料》（*Matériaux pour l'étude des Glaciers*）第八卷第一分册，1868年。
- 在《图说欧洲》（*Illustrated Europe*）论采尔马特的一节（苏黎世奥雷尔·菲斯利公司出版）中，F. O. 沃尔夫先生（Herr F. O. Wolf）说，他在马特洪峰*北*坡差不多高达"肩部"的地方发现好几种植物开着花。 ↩︎
-81. 我此前已有机会提到阿尔卑斯山高处天气的骤变，以后各章中也还得再提。没有人比我更惋惜那折磨着这条本该令人愉悦的山脉的多变天气，也没有人比我更不愿意多谈它。这里的诸峰似乎占了超出应得份额的狂风与风暴。气象上的扰动看来绝非高地的必然伴生物。据说有些走运的地方几乎终年享有风平浪静。以加利福尼亚的内华达山脉为例，那里有许多13,000至15,000英尺的山峰。旧金山的惠特尼先生（Mr. Whitney）说（见其《约塞米蒂谷及邻近地区指南》*Guide-Book to the Yosemite Valley, and the Adjacent Region*）："整个夏天，高海拔山区的天气几乎总是好得不能再好，宜于出行。
+ 有关瓦尔图尔南克河谷植物学的资料，见于卡雷尔神父（the Canon G. Carrel）题作《1867年的托尔南什河谷》（*La Vallée de Valtornenche en 1867*）的小册子；至于历来在连接马特洪峰与泰奥杜尔山口、四周皆为冰川的山脊（富尔格岭，Furgggrat）上采得的植物名录，则可见于多尔富斯-奥塞的《冰川研究资料》（*Matériaux pour l'étude des Glaciers*）第八卷第一分册，1868年。
+ 在《图说欧洲》（*Illustrated Europe*）论采尔马特的一节（苏黎世奥雷尔·菲斯利公司出版）中，F. O. 沃尔夫先生（Herr F. O. Wolf）说，他在马特洪峰*北*坡差不多高达「肩部」的地方发现好几种植物开着花。 ↩︎
+81. 我此前已有机会提到阿尔卑斯山高处天气的骤变，以后各章中也还得再提。没有人比我更惋惜那折磨着这条本该令人愉悦的山脉的多变天气，也没有人比我更不愿意多谈它。这里的诸峰似乎占了超出应得份额的狂风与风暴。气象上的扰动看来绝非高地的必然伴生物。据说有些走运的地方几乎终年享有风平浪静。以加利福尼亚的内华达山脉为例，那里有许多13,000至15,000英尺的山峰。旧金山的惠特尼先生（Mr. Whitney）说（见其《约塞米蒂谷及邻近地区指南》*Guide-Book to the Yosemite Valley, and the Adjacent Region*）：「整个夏天，高海拔山区的天气几乎总是好得不能再好，宜于出行。
 
 ===Original===
-
 There are occasional storms in the high mountains; but, in ordinary seasons, these are quite rare, and one of the greatest drawbacks to the pleasure of travelling in the Alps, the uncertainty of the weather, is here almost entirely wanting.” It is probable that a more thorough acquaintance with that region will modify this opinion; for it must be admitted that it is very difficult to judge of the state of the atmosphere at great heights from the valleys, and it often occurs that a terrific storm is raging above when there is a dead calm below, at a distance perhaps of not more than three or four miles. A case of this kind is described in Chapter VII, and another may be mentioned here. At the very time that I was regarding the Dent Blanche from a height of 12,550 feet on the Matterhorn, Mr. T. S. Kennedy was engaged in making the first ascent of the former mountain. He described his ascent in a very picturesque paper in the *Alpine Journal* (1863). I learn from it that he experienced severe weather. “The wind roared over our ridge, making fearfully wild music among the desolate crags.﻿ ﻿… It rendered an ordinary voice inaudible,” and “nothing at a distance greater than fifty yards could be seen at all.﻿ ﻿… Thick mists and driving clouds of snow swept over and past us;” the thermometer fell to 20° F, and his companion’s hair became a mass of white icicles. Now, at this time, Mr. Kennedy was distant from me only four and a half miles. With me, and in my immediate neighbourhood, the air was perfectly calm, and the temperature was agreeably warm; even during the night it fell only two or three degrees below freezing-point. During most of the day the Dent Blanche was perfectly unclouded, though, for a time, light fleecy clouds were hovering about its upper 2,000 feet. Still no one would have supposed from appearances that my friend was experiencing a storm such as he has described. ↩︎
 82. See the engraving “Crags of the Matterhorn.” ↩︎
 83. A remarkable streak of snow (marked “cravate” in the outline of the Matterhorn, as seen from the Théodule) runs across the cliff at this part of the mountain. My highest point was somewhat higher than the lowest part of this snow, and was consequently nearly 13,500 feet above the sea. ↩︎
@@ -5901,29 +5676,25 @@ There are occasional storms in the high mountains; but, in ordinary seasons, the
 85.
 
 ===Chinese===
-
-高山上偶尔也有风暴；但在寻常季节里甚为罕见，而登山乐趣的最大障碍之一——天气的无常——在此几乎完全不存在。"待对该地区有了更透彻的了解，这一看法或许会被修正；因为必须承认，很难从山谷判断高空大气的状况，而且常常是山谷里一片死寂，仅仅三四英里之外的上方却正肆虐着一场可怕的风暴。第七章记述过这样一例，这里还可再举一例。就在我从马特洪峰12,550英尺高处眺望当布朗什峰的同一时刻，T. S. 肯尼迪先生正在首攀后一座山。他在《阿尔卑斯杂志》（1863年）上一篇文章里绘声绘色地描述了这次攀登，我从中得知他遭遇了恶劣天气。"狂风吼过我们的山脊，在荒凉的峭壁间奏出骇人的野乐。……它使寻常的说话声都无法听见"，"五十码以外的东西便什么也看不见。……浓雾和飞卷的雪云一阵阵从我们身上掠过"；温度计降到华氏20度，他同伴的头发结成了一大团白冰柱。而此时，肯尼迪先生离我不过四英里半。我这里以及我近旁，空气全然平静，气温和暖宜人；连夜间也只降到冰点以下两三度。白天大部分时间，当布朗什峰上毫无云影，只有一度有轻软的云缭绕在其上部2,000英尺上下。任谁也不会凭外表想到，我的朋友正经受着他所描述的那样一场风暴。 ↩︎
+高山上偶尔也有风暴；但在寻常季节里甚为罕见，而登山乐趣的最大障碍之一——天气的无常——在此几乎完全不存在。」待对该地区有了更透彻的了解，这一看法或许会被修正；因为必须承认，很难从山谷判断高空大气的状况，而且常常是山谷里一片死寂，仅仅三四英里之外的上方却正肆虐着一场可怕的风暴。第七章记述过这样一例，这里还可再举一例。就在我从马特洪峰12,550英尺高处眺望当布朗什峰的同一时刻，T. S. 肯尼迪先生正在首攀后一座山。他在《阿尔卑斯杂志》（1863年）上一篇文章里绘声绘色地描述了这次攀登，我从中得知他遭遇了恶劣天气。「狂风吼过我们的山脊，在荒凉的峭壁间奏出骇人的野乐。……它使寻常的说话声都无法听见」，「五十码以外的东西便什么也看不见。……浓雾和飞卷的雪云一阵阵从我们身上掠过」；温度计降到华氏20度，他同伴的头发结成了一大团白冰柱。而此时，肯尼迪先生离我不过四英里半。我这里以及我近旁，空气全然平静，气温和暖宜人；连夜间也只降到冰点以下两三度。白天大部分时间，当布朗什峰上毫无云影，只有一度有轻软的云缭绕在其上部2,000英尺上下。任谁也不会凭外表想到，我的朋友正经受着他所描述的那样一场风暴。 ↩︎
 82. 见版画《马特洪峰的峭壁》。 ↩︎
-83. 一道惹眼的积雪带（在从泰奥杜尔方向所见的马特洪峰轮廓图上标作"cravate"）横过山壁的这一部分。我到的最高点比这道积雪的最低处还略高一些，因而差不多在海面以上13,500英尺。 ↩︎
+83. 一道惹眼的积雪带（在从泰奥杜尔方向所见的马特洪峰轮廓图上标作「cravate」）横过山壁的这一部分。我到的最高点比这道积雪的最低处还略高一些，因而差不多在海面以上13,500英尺。 ↩︎
 84. 客店里一位好心的英国女士（J. H. 丹尼尔夫人，Mrs. J. H. Daniell）对我多方照拂。 ↩︎
 85.
 
 ===Original===
-
 As it seldom happens that one survives such a fall, it may be interesting to record what my sensations were during its occurrence. I was perfectly conscious of what was happening, and felt each blow; but, like a patient under chloroform, experienced no pain. Each blow was, naturally, more severe than that which preceded it, and I distinctly remember thinking “Well, if the next is harder still, that will be the end!” Like persons who have been rescued from drowning, I remember that the recollection of a multitude of things rushed through my head, many of them trivialities or absurdities, which had been forgotten long before; and, more remarkable, this bounding through space did not feel disagreeable. But I think that in no very great distance more, consciousness as well as sensation would have been lost, and upon that I base my belief, improbable as it seems, that death by a fall from a great height is as painless an end as can be experienced.
  The battering was very rough, yet no bones were broken. The most severe cuts were one of four inches long on the top of the head, and another of three inches on the right temple: this latter bled frightfully. There was a formidable-looking cut, of about the same size as the last, on the palm of the left hand, and every limb was grazed, or cut, more or less seriously. The tips of the ears were taken off, and a sharp rock cut a circular bit out of the side of the left boot, sock, and ankle, at one stroke. The loss of blood, although so great, did not seem to be permanently injurious. The only serious effect has been the reduction of a naturally retentive memory to a very commonplace one; and although my recollections of more distant occurrences remain unshaken, the events of that particular day would be clean gone but for the few notes which were written down before the accident. ↩︎
 86. An incident like this goes far to make one look favourably upon the *règlements* of Chamounix and other places. This could not have occurred at Chamounix, nor here, if there had been a *bureau des guides*. ↩︎
 87. This appeared to be the most difficult part of the mountain.
 
 ===Chinese===
-
-既然人很少能从这样一场坠落中生还，把坠落当时的感受记录下来，或许不无意味。我对正在发生的一切完全清醒，每一记撞击都有感觉；但像上了氯仿的病人一样，并不觉得疼。每一记撞击自然都比前一记更重，我清楚地记得自己想："唉，下一记要是更重，那就完了！"同溺水得救的人一样，我记得无数往事一齐涌上心头，其中许多是早已忘掉的琐事乃至荒唐事；更奇的是，这一路在空中弹跳并不叫人难受。不过我想，再坠落不远一段，知觉与感觉便都会消失；我据此相信——尽管听来难以置信——从高处坠落而死，是人所能经历的最不痛苦的结局。
+既然人很少能从这样一场坠落中生还，把坠落当时的感受记录下来，或许不无意味。我对正在发生的一切完全清醒，每一记撞击都有感觉；但像上了氯仿的病人一样，并不觉得疼。每一记撞击自然都比前一记更重，我清楚地记得自己想：「唉，下一记要是更重，那就完了！」同溺水得救的人一样，我记得无数往事一齐涌上心头，其中许多是早已忘掉的琐事乃至荒唐事；更奇的是，这一路在空中弹跳并不叫人难受。不过我想，再坠落不远一段，知觉与感觉便都会消失；我据此相信——尽管听来难以置信——从高处坠落而死，是人所能经历的最不痛苦的结局。
  那顿摔打固然狠，却没有断一根骨头。最重的伤口一处在头顶，长四英寸；另一处在右太阳穴，长三英寸：后一处血流得吓人。左手掌上还有一处样子吓人的口子，与前一处大小相仿；四肢处处都有轻重不一的擦伤割伤。两只耳朵的耳尖被削去，一块尖利的岩石一刀削掉左靴靴筒、袜子和脚踝上一小块圆的皮肉。失血虽如此之多，似乎并未留下永久性伤害。唯一的严重后果，是把我天生好使的记忆力降到了平平之辈；虽然对更远往事的记忆依然牢固，但若不是出事前写下的那几页笔记，那一天的事早就忘得精光。 ↩︎
-86. 这样一场事故，足以叫人以好感看待夏莫尼等地的*管理条例*（règlements）。倘若设有*向导事务所*（bureau des guides），这样的事在夏莫尼不会发生，在这里也不会。 ↩︎
+86. 这样一场事故，足以叫人以好感看待沙莫尼等地的*管理条例*（règlements）。倘若设有*向导事务所*（bureau des guides），这样的事在沙莫尼不会发生，在这里也不会。 ↩︎
 87. 这里似乎是山体上最困难的一段。
 
 ===Original===
-
 One was driven to keep to the edge of the ridge, or very near to it; and at the point where we turned back (which was almost as high as the *highest* part of the “cravate,” and perhaps 100 feet higher than my scramble on the 19th) there were smooth walls seven or eight feet high in every direction, which were impassable to a single man, and which could only be surmounted by the assistance of ladders, or by using one’s comrades as ladders. ↩︎
 88. Professor Tyndall describes this incident in the following words:﻿—“We had gathered up our traps, and bent to the work before us, when suddenly an explosion occurred overhead. We looked aloft and saw in midair a solid shot from the Matterhorn describing its proper parabola, and finally splitting into fragments as it smote one of the rocky towers in front. Down the shattered fragments came like a kind of spray, slightly wide of us, but still near enough to compel a sharp lookout. Two or three such explosions occurred, but we chose the back fin of the mountain for our track, and from this the falling stones were speedily deflected right or left.” —﻿*Saturday Review*, Aug. 8, 1863. Reprinted in *Macmillan’s Magazine*, April, 1869 ↩︎
 89. *Saturday Review*, August 8, 1863. ↩︎
@@ -5932,16 +5703,14 @@ One was driven to keep to the edge of the ridge, or very near to it; and at the 
  It is not so easy to understand how Dr.
 
 ===Chinese===
-
-人只能贴着山脊边缘或紧挨着边缘走；在我们折返的那一点（几乎与"领结雪带"的*最高*处齐平，或许比我19日那次攀爬高出100英尺），四面都是七八英尺高的光滑岩壁，单人无法通过，只有借助梯子，或者拿同伴当梯子，才翻得过去。 ↩︎
-88. 廷德尔教授以下面这些话描述这次变故：——"我们刚收拾好行装，正埋头赶路，头顶上突然一声爆炸。我们抬头望去，只见马特洪峰掷下的一枚实心'炮弹'正在半空划出它规整的抛物线，最后砸在前方一座岩石塔上碎裂开来。碎块如一阵喷洒般落下，略偏过我们，但仍近得叫人不得不严加提防。这样的爆炸发生了两三次，但我们选取山体背面那道鳍状脊为路线，落石很快便被引向左右两侧。"——《星期六评论》（*Saturday Review*），1863年8月8日；重刊于《麦克米伦杂志》（*Macmillan's Magazine*），1869年4月 ↩︎
+人只能贴着山脊边缘或紧挨着边缘走；在我们折返的那一点（几乎与「领结雪带」的*最高*处齐平，或许比我19日那次攀爬高出100英尺），四面都是七八英尺高的光滑岩壁，单人无法通过，只有借助梯子，或者拿同伴当梯子，才翻得过去。 ↩︎
+88. 廷德尔教授以下面这些话描述这次变故：——「我们刚收拾好行装，正埋头赶路，头顶上突然一声爆炸。我们抬头望去，只见马特洪峰掷下的一枚实心『炮弹』正在半空划出它规整的抛物线，最后砸在前方一座岩石塔上碎裂开来。碎块如一阵喷洒般落下，略偏过我们，但仍近得叫人不得不严加提防。这样的爆炸发生了两三次，但我们选取山体背面那道鳍状脊为路线，落石很快便被引向左右两侧。」——《星期六评论》（*Saturday Review*），1863年8月8日；重刊于《麦克米伦杂志》（*Macmillan's Magazine*），1869年4月 ↩︎
 89. 《星期六评论》，1863年8月8日。 ↩︎
 90. 《星期六评论》，1863年；及《麦克米伦杂志》，1869年。 ↩︎
 91. 我之所以细述此事，是因为人们深表不解：1865年卡雷尔怎能不费大劲就通过了1862年把那么强一支队伍挡回去的地方。廷德尔教授受挫的原因很简单：他的第二向导（瓦尔特，Walter）没有在需要时援助贝嫩，而卡雷尔叔侄*既已被雇为背夫，便不肯再充向导*。J.-A. 卡雷尔不仅在来到该处之前就知道它的存在，而且始终相信能够越过它、登上山顶；倘若他是队伍领队，我不怀疑他本可把廷德尔带上峰顶。可是，当（瑞士人、公认的领队）贝嫩需要援助而向他求助时，他——一个意大利人、一名背夫，还打算沿一条他视为自家独有的路线第一个登上此峰——又怎肯出手相助呢？
  至于廷德尔
 
 ===Original===
-
 Tyndall and Bennen overlooked the existence of this cleft, for it is seen over several points of the compass, and particularly well from the southern side of the Théodule pass. Still more difficult is it to explain how the Professor came to consider that he was only “a stone’s-throw” from the summit; for, when he got to the end of “the shoulder,” he must have been perfectly aware that the *whole height of the final peak was still above him*. ↩︎
 92. Dr. Tyndall ascended the Matterhorn in 1868. See Appendix E. ↩︎
 93. Information upon the Val Tournanche will be found in De Saussure’s *Voyages dans les Alpes*, vol. IV, pp. 379﻿–﻿81, 406﻿–﻿9; in Canon Carrel’s pamphlet, *La Vallée de Valtornenche en 1867*; and in King’s *Italian Valleys of the Alps*, pp. 220﻿–﻿1. ↩︎
@@ -5953,10 +5722,9 @@ Tyndall and Bennen overlooked the existence of this cleft, for it is seen over s
  In the *middle of August*, 1792, De Saussure appears to have taken mules from Breuil, over the Val Tournanche Glacier to the summit of the Théodule; and on a previous journey he did the same, also in the middle of August. He distinctly mentions (§ 2220) that the glacier was completely covered with snow, and that *no* crevasses were open. Of late years, the glacier has usually been very bare of snow in the month of August, and has had many open crevasses.
 
 ===Chinese===
-
-博士和贝嫩何以没有察觉这道裂隙，就不那么容易解释了，因为从好几个罗盘方位都能看到它，从泰奥杜尔山口的南侧看得尤其清楚。更难解释的是，教授何以会认定自己离峰顶只有"一掷之遥"；因为当他走到"肩部"尽头时，必定清清楚楚地知道*终峰的全部高度仍在自己头顶之上*。 ↩︎
+博士和贝嫩何以没有察觉这道裂隙，就不那么容易解释了，因为从好几个罗盘方位都能看到它，从泰奥杜尔山口的南侧看得尤其清楚。更难解释的是，教授何以会认定自己离峰顶只有「一掷之遥」；因为当他走到「肩部」尽头时，必定清清楚楚地知道*终峰的全部高度仍在自己头顶之上*。 ↩︎
 92. 廷德尔博士于1868年登上马特洪峰。见附录E。 ↩︎
-93. 有关瓦尔图尔南克河谷的资料，见德索叙尔《阿尔卑斯之旅》（*Voyages dans les Alpes*）第四卷第379–81、406–9页；卡雷尔神父的小册子《1867年的瓦尔托尔嫩克河谷》；以及金（King）的《阿尔卑斯的意大利山谷》（*Italian Valleys of the Alps*）第220–1页。 ↩︎
+93. 有关瓦尔图尔南克河谷的资料，见德索叙尔《阿尔卑斯之旅》（*Voyages dans les Alpes*）第四卷第379–81、406–9页；卡雷尔神父的小册子《1867年的托尔南什河谷》；以及金（King）的《阿尔卑斯的意大利山谷》（*Italian Valleys of the Alps*）第220–1页。 ↩︎
 94. 这座山我后面还要谈到，此处暂且略过。 ↩︎
 95. 见马特洪峰及其冰川地图。 ↩︎
 96. 是A. 亚当斯-赖利先生（Mr. A. Adams-Reilly）提请我注意这条注释的。 ↩︎
@@ -5965,7 +5733,6 @@ Tyndall and Bennen overlooked the existence of this cleft, for it is seen over s
  1792年*8月中旬*，德索叙尔似乎是赶着骡子从布勒伊出发，沿瓦尔图尔南克冰川登上泰奥杜尔山口的；此前一次旅行他也这样走，同样是在8月中旬。他明白写到（§2220），当时冰川全被雪覆盖，*没有*裂开的冰裂缝。而近年来，这条冰川8月间往往几乎无雪，敞开的冰裂缝甚多。
 
 ===Original===
-
 Since 1855, or thereabouts, Zermatt has become one of the most popular Alpine resorts, and it is still growing in favour. Fifty years ago, the Théodule pass, the Weissthor, and the Col d’Hérens were, I believe, the only routes taken from this place across the Pennine Alps. At the present time there are more than two dozen ways by which a tourist may arrive or depart. The summits of some of the Cols are more than 14,000 feet above the sea.
  Down to the middle of the century, the only inn at Zermatt was kept by the village doctor (Lauber). In 1852, Mons. Clemenz opened the Mont Cervin Hotel, and in 1855 M. Alexandre Seiler acquired and extended the original village inn (Monte Rosa Hotel). In 1867 he took over the Mont Cervin Hotel, and afterwards gradually made himself monarch of the place by his enterprise and geniality. The three principal hotels of Zermatt, as well as the Hotel on the Riffelberg (now termed the Riffelhaus), the larger establishment called the Riffel Alp Hotel, and the Hotel at the Lac Noir (Schwarzsee), are all under the control of his family.
  The opening of the railway from Visp to Zermatt has again caused a large accession of visitors, and in the height of the season the place is overcrowded. ↩︎
@@ -5977,19 +5744,17 @@ Since 1855, or thereabouts, Zermatt has become one of the most popular Alpine re
 103.
 
 ===Chinese===
-
 自1855年前后起，采尔马特已成为最受欢迎的阿尔卑斯胜地之一，而且至今声望日增。五十年前，据我所知，从这里出发翻越宾宁阿尔卑斯山的路线只有泰奥杜尔山口、维斯托山口（Weissthor）和埃朗山口（Col d'Hérens）三条。如今，游客由以进出此地的路径已超过二十条。其中一些山口的顶部高出海面14,000英尺有余。
- 直到本世纪中叶，采尔马特唯一的客栈由村里的医生（劳伯，Lauber）经营。1852年，克莱蒙先生（Mons. Clemenz）开设了塞尔万峰饭店（Mont Cervin Hotel）；1855年，亚历山大·塞勒先生（M. Alexandre Seiler）购入并扩建了村中原有的那家客栈（罗莎峰饭店）。1867年，他又接手塞尔万峰饭店，此后凭着经营魄力和和蔼性情，逐步成为此地的"君主"。采尔马特的三家主要饭店，连同里菲尔贝格山顶的饭店（今称"里菲尔宅"，Riffelhaus）、名为里菲尔阿尔卑饭店（Riffel Alp Hotel）的大旅馆，以及黑湖（Schwarzsee）畔的饭店，如今都归他家族管理。
+ 直到本世纪中叶，采尔马特唯一的客栈由村里的医生（劳伯，Lauber）经营。1852年，克莱蒙先生（Mons. Clemenz）开设了塞尔万峰饭店（Mont Cervin Hotel）；1855年，亚历山大·赛勒先生（M. Alexandre Seiler）购入并扩建了村中原有的那家客栈（罗莎峰饭店）。1867年，他又接手塞尔万峰饭店，此后凭着经营魄力和和蔼性情，逐步成为此地的「君主」。采尔马特的三家主要饭店，连同里菲尔贝格山顶的饭店（今称「里菲尔宅」，Riffelhaus）、名为里菲尔阿尔卑饭店（Riffel Alp Hotel）的大旅馆，以及黑湖（Schwarzsee）畔的饭店，如今都归他家族管理。
  维斯普至采尔马特铁路的通车，又带来一大批游客，旺季时此地人满为患。 ↩︎
 99. 这是1863年的情形。如今它已是一处正式的游览名胜。 ↩︎
-100. "最确凿的事实之一是：冰川的侵蚀作用有别于流水的侵蚀作用，前者造成凸起的'羊背状'岩石，后者则造成凹坑。"——B. 斯图德教授（Prof. B. Studer），《瑞士湖泊的成因》（*Origine des Lacs Suisses*） ↩︎
+100. 「最确凿的事实之一是：冰川的侵蚀作用有别于流水的侵蚀作用，前者造成凸起的『羊背状』岩石，后者则造成凹坑。」——B. 斯图德教授（Prof. B. Studer），《瑞士湖泊的成因》（*Origine des Lacs Suisses*） ↩︎
 101. 这幅轮廓图摹自一张风化的、未经冰川作用的岩石照片。 ↩︎
-102. "羊背石"（roches moutonnées）一语出自德索叙尔之手，他（§1061）说明了采用它的缘由：——"再远些，在尤维亚纳（Juviana）即昂维奥讷（Envionne）村后头，可以看到具有我称之为 *moutonnée*（羊背状）那种形状的岩石。……我用这个词称呼的那些小丘（montagnes），由一群浑圆的隆起（têtes arrondies）组成。……这些彼此紧挨、频频相接的圆丘（rondeurs），整体上给人以毛茸茸的羊皮、或那种同样叫作 *moutonnées* 的假发的观感。"
+102. 「羊背石」（roches moutonnées）一语出自德索叙尔之手，他（§1061）说明了采用它的缘由：——「再远些，在尤维亚纳（Juviana）即昂维奥讷（Envionne）村后头，可以看到具有我称之为 *moutonnée*（羊背状）那种形状的岩石。……我用这个词称呼的那些小丘（montagnes），由一群浑圆的隆起（têtes arrondies）组成。……这些彼此紧挨、频频相接的圆丘（rondeurs），整体上给人以毛茸茸的羊皮、或那种同样叫作 *moutonnées* 的假发的观感。」
  就德索叙尔的用法而言，这个词用得贴切；但用到受冰川作用更彻底、被削平的岩面上，便没有意义了。 ↩︎
 103.
 
 ===Original===
-
 “One who is familiar with the track of this mighty engine will recognise at once where the large boulders have hollowed out their deeper furrows, where small pebbles have drawn their finer marks, where the stones with angular edges have left their sharp scratches, where sand and gravel have rubbed and smoothed the rocky surface, and left it bright and polished.﻿ ﻿… These marks are not to be mistaken by anyone who has carefully observed them; the scratches, furrows, grooves, are always rectilinear, tending in the direction in which the glacier is moving, and most distinct on that side of the surface-inequalities facing the direction of the moving mass, while the lee side remains mostly untouched.
  “Here and there on the sides of the glacier it is possible to penetrate between the walls and the ice to a great depth, and even to follow such a gap to the very bottom of the valley; and everywhere do we find the surface of the ice fretted as I have described it, with stones of every size, from the pebble to the boulder, and also with sand and gravel of all sorts, from the coarsest grain to the finest, and these materials, more or less firmly set in the ice, form the grating surface with which, on its onward movement down the Alpine valleys, it leaves everywhere unmistakeable traces of its passage.” —﻿Agassiz, in *The Atlantic Monthly* ↩︎
 104. Glaciated rocks which have been exposed to the atmosphere for any length of time, lose, of course, all such delicate touches. ↩︎
@@ -5998,30 +5763,26 @@ Since 1855, or thereabouts, Zermatt has become one of the most popular Alpine re
  “At the commencement of the eruption a stream burst forth, consisting principally of half-melted snow and large masses of ice, which tumbled about in the sea like floating islands; while, simultaneously, another stream issued in a southeasterly direction, and inflicted great injury on the land.
 
 ===Chinese===
-
-熟悉这台巨型"机器"行进路径的人，一眼就能认出巨砾在哪里犁出了较深的沟槽，小卵石在哪里划出了较细的印痕，带棱角的石块在哪里留下了锋利的擦痕，沙砾又在哪里把岩石表面磨得光滑发亮。……凡仔细观察过这些痕迹的人都不会认错：擦痕、沟槽、刻槽总成直线，指向冰川运动的方向，在迎着运动岩体一侧的表面起伏处最为清晰，背流一侧则大多原封未动。
- 在冰川两侧，人可以钻进岩壁与冰体之间的缝隙深入很远，甚至能沿这样的缝隙一直走到谷底；无论何处，我们都看到冰的表面如我所述布满石块，大小从卵石到巨砾不等，还有各种沙砾，从最粗的颗粒到最细的粉末；这些或松或紧地嵌在冰里的物质构成了锉磨面，冰川便是带着它沿阿尔卑斯山谷下行，一路处处留下其经过的确凿痕迹。"——阿加西斯（Agassiz），载《大西洋月刊》（*The Atlantic Monthly*） ↩︎
+熟悉这台巨型「机器」行进路径的人，一眼就能认出巨砾在哪里犁出了较深的沟槽，小卵石在哪里划出了较细的印痕，带棱角的石块在哪里留下了锋利的擦痕，沙砾又在哪里把岩石表面磨得光滑发亮。……凡仔细观察过这些痕迹的人都不会认错：擦痕、沟槽、刻槽总成直线，指向冰川运动的方向，在迎着运动岩体一侧的表面起伏处最为清晰，背流一侧则大多原封未动。
+ 在冰川两侧，人可以钻进岩壁与冰体之间的缝隙深入很远，甚至能沿这样的缝隙一直走到谷底；无论何处，我们都看到冰的表面如我所述布满石块，大小从卵石到巨砾不等，还有各种沙砾，从最粗的颗粒到最细的粉末；这些或松或紧地嵌在冰里的物质构成了锉磨面，冰川便是带着它沿阿尔卑斯山谷下行，一路处处留下其经过的确凿痕迹。」——阿加西斯（Agassiz），载《大西洋月刊》（*The Atlantic Monthly*） ↩︎
 104. 凡在大气中暴露过一段时日的冰川作用岩石，自然会失去所有这类细微痕迹。 ↩︎
 105. 见第六章。 ↩︎
 106. 据我所知，斯滕斯特鲁普教授的那段记述，是他多年前游冰岛时从一部冰岛文原稿抄录的。乌普萨拉的派伊库尔教授蒙斯滕斯特鲁普教授出示原稿，在其著作《冰岛之夏》（*En Sommer i Island*，哥本哈根，1867年）中刊印了若干摘录。下面几段关于这一或许绝无仅有的事件的文字，即译自该书英译本。
- "喷发之初，涌出一股主要由半融的雪和大块冰组成的水流，巨大的冰块在海里翻滚，宛如漂浮的岛屿；与此同时，另一股水流朝东南方向涌出，给陆地带去重大损伤。
+ 「喷发之初，涌出一股主要由半融的雪和大块冰组成的水流，巨大的冰块在海里翻滚，宛如漂浮的岛屿；与此同时，另一股水流朝东南方向涌出，给陆地带去重大损伤。
 
 ===Original===
-
 The first of these two streams filled the sea with ice to such an extent that even from the highest mountains it was impossible to see open water till it was broken up by the action of the waves. It then drifted westward as far as Reykjanes, and up into the rivers along the coast, so that large icebergs were left standing in the bed of the river in the Ölfusá. The greater portion, however, of the ice that had been washed down from the glacier remained fixed aground at a distance of about seven miles from land, in a hundred fathoms water. It formed, moreover, a high ridge over the land from the sea as far as Hafrsey, a fjeld on Myrdalssandr.﻿ ﻿… A stream of similar terrific character broke out on the following day, and submerged the masses of ice that had been previously discharged into the sea, as far as the eye could reach. Further, it made its way through Kerlingar Valley, and dammed up the stream there. The deluge, or, more properly speaking, the ice, carried, moreover, immense masses of rock with it; and in the vicinity of Hjörleifshöfdi, a mountain on Myrdalssandr, a rock of twenty fathoms in height, entirely disappeared; not to speak of other instances. One can form some idea of the altitude of this barrier of ice, when it is mentioned that from Höfdabrekka farm, which lies high up on a fjeld of the same name, one could not see Hjörleifshöfdi opposite, which is a fell 640 feet in height; but in order to do so, had to clamber up a mountain slope east of Höfdabrekka, 1,200 feet high. The distance between Höfdabrekka and Hjörleifshöfdi is one (Danish) geographical mile, or the fifteenth part of a degree.” ↩︎
 107. Geologists begin to speak of glacial periods of a much more remote date than that to which I am referring. ↩︎
 108. The path on the right bank (southern side) of the valley is much more picturesque than that on the other side. For our route, see the maps of the Valley of Zermatt and the Valley of Valpelline. ↩︎
 109. Professor Ruskin’s view of “the Cervin from the northwest” (*Modern Painters*, vol. IV) is taken from the Stockje. The Col du Lion is the little depression on the ridge, close to the margin of the engraving, on the right-hand side; the third tent-platform was formed at the foot of the perpendicular cliff, on the ridge, exactly one-third way between the Col du Lion and the summit.
 
 ===Chinese===
-
-这两股水流中的头一股使海面布满浮冰，以致从最高的山上也望不见开阔的水面，直到海浪把它们打散。随后它向西漂到雷恰内斯（Reykjanes），并涌入沿岸的河汊，以致大块冰山滞立在厄尔富萨河（Ölfusá）的河床上。不过，从冰川冲刷下来的大部分浮冰，都搁浅在离岸约七英里、水深一百英寻处。此外，它还在从海边直到哈夫塞（Hafrsey，米达尔斯沙原上的一座山）之间的地面上堆起一道高冈。……次日又迸出一股同样骇人的水流，把先前泻入海中的冰块一直淹到目力尽头。它还冲开克林加尔谷地，把谷中的河水壅住。这场洪水，或者说得更确切些，这场冰潮，还裹挟了极大量的岩石；在米达尔斯沙原上的山霍伊莱夫斯霍迪（Hjörleifshöfdi）附近，一块高二十英寻的岩石整个不见了，其余更不必说。只消提一件事实，便可想见这道冰障之高：从地处同名山上高处的赫夫达布雷卡（Höfdabrekka）农场，本来看不见对面的霍伊莱夫斯霍迪——那是一座640英尺高的山；要看见它，得爬上赫夫达布雷卡东侧高1,200英尺的山坡。赫夫达布雷卡与霍伊莱夫斯霍迪之间的距离为一（丹麦）地理里，即一度的十五分之一。" ↩︎
+这两股水流中的头一股使海面布满浮冰，以致从最高的山上也望不见开阔的水面，直到海浪把它们打散。随后它向西漂到雷恰内斯（Reykjanes），并涌入沿岸的河汊，以致大块冰山滞立在厄尔富萨河（Ölfusá）的河床上。不过，从冰川冲刷下来的大部分浮冰，都搁浅在离岸约七英里、水深一百英寻处。此外，它还在从海边直到哈夫塞（Hafrsey，米达尔斯沙原上的一座山）之间的地面上堆起一道高冈。……次日又迸出一股同样骇人的水流，把先前泻入海中的冰块一直淹到目力尽头。它还冲开克林加尔谷地，把谷中的河水壅住。这场洪水，或者说得更确切些，这场冰潮，还裹挟了极大量的岩石；在米达尔斯沙原上的山霍伊莱夫斯霍迪（Hjörleifshöfdi）附近，一块高二十英寻的岩石整个不见了，其余更不必说。只消提一件事实，便可想见这道冰障之高：从地处同名山上高处的赫夫达布雷卡（Höfdabrekka）农场，本来看不见对面的霍伊莱夫斯霍迪——那是一座640英尺高的山；要看见它，得爬上赫夫达布雷卡东侧高1,200英尺的山坡。赫夫达布雷卡与霍伊莱夫斯霍迪之间的距离为一（丹麦）地理里，即一度的十五分之一。」 ↩︎
 107. 地质学家们已开始谈论年代比我此处所说久远得多的冰期。 ↩︎
 108. 河谷右岸（南侧）的小路比另一侧的景色优美得多。我们的路线见采尔马特河谷地图与瓦尔佩利纳河谷地图。 ↩︎
-109. 罗斯金教授的"自西北望塞尔万峰"一景（《近代画家》*Modern Painters* 第四卷），取景于斯托克耶（Stockje）。狮口是山脊上紧靠版画右侧边缘的小凹口；第三帐篷平台筑于山脊上垂直岩壁的脚下，恰在狮口与峰顶之间三分之一处。
+109. 罗斯金教授的「自西北望塞尔万峰」一景（《近代画家》*Modern Painters* 第四卷），取景于斯托克耶（Stockje）。狮口是山脊上紧靠版画右侧边缘的小凹口；第三帐篷平台筑于山脊上垂直岩壁的脚下，恰在狮口与峰顶之间三分之一处。
 
 ===Original===
-
 The battlemented portion of the ridge, a little higher up, is called the Crête du Coq; and the nearly horizontal portion of the ridge above it is “the shoulder.” ↩︎
 110. *Peaks, Passes, and Glaciers*﻿—second series, vol. I, pp. 318﻿–﻿38.
  The summit of the Col de Valpelline is about 11,650 feet above the sea. The pass is the easiest one in the Alps of this height, and (if the best route is followed) it may be crossed during fine weather, under favourable circumstances, without cutting a single step. If one does not take the best route, the pass, however, may become a difficult one. Much time and trouble will be saved by strictly adhering to the left bank (eastern side) of the Za-de-Zan (Zadesan) glacier. Mr. Jacomb followed the right bank.
@@ -6031,17 +5792,15 @@ The battlemented portion of the ridge, a little higher up, is called the Crête 
 112. In Chapter I it is stated that there was not a pass from Prerayen to Breuil in 1860, and this is correct. On July 8, 1868, my enterprising guide, Jean-Antoine Carrel, started from Breuil at 2 a.m. with a well-known comrade﻿—J. Baptiste Bich, of Val Tournanche﻿—to endeavour to make one. They went towards the glacier which descends from the Dent d’Hérens to the southeast, and on arriving at its base, ascended at first by some snow between it and the cliffs on its south, and afterwards took to the cliffs themselves. This glacier they called the glacier of Mont Albert, after the local name of the peak which on Mr. Reilly’s map of the Valpelline is called “Les Jumeaux.” On Mr.
 
 ===Chinese===
-
-山脊再往上略高处呈雉堞状的那一段，名叫"鸡冠岭"（Crête du Coq）；它上面近乎水平的那段山脊，便是"肩部"。 ↩︎
+山脊再往上略高处呈雉堞状的那一段，名叫「鸡冠岭」（Crête du Coq）；它上面近乎水平的那段山脊，便是「肩部」。 ↩︎
 110. 《峰、口与冰川》（*Peaks, Passes, and Glaciers*）——第二辑第一卷，第318–38页。
  瓦尔佩利纳山口的顶点高出海面约11,650英尺。这个山口是阿尔卑斯山同高中最易通行的一个，（若取最佳路线）天气晴好、条件顺利时，甚至无须砍一个台阶便可越过。若不取最佳路线，它倒也可能变得困难。严格沿扎德赞冰川（Za-de-Zan，即 Zadesan）左岸（东侧）行进，可省去许多时间与周折。雅科姆先生走的是右岸。
- 从山口顶点南偏东约三分之二英里处的一点望出去，景致极佳。该点在采尔马特河谷地图上标注为3,813米＝12,410英尺。它与山口之间由坡度十分和缓的雪覆冰川相连，从那里可以把比它低200英尺的白峰（Tête Blanche）看个通透。我于1866年登上此点，当属首登。在近期出版的瑞士测量地图上，它被标作"瓦尔佩利纳峰"（Tête de Valpelline）。 ↩︎
-111. 见瓦尔佩利纳河谷地图。牧人小屋标注为"la vielle"（老婆婆）。
+ 从山口顶点南偏东约三分之二英里处的一点望出去，景致极佳。该点在采尔马特河谷地图上标注为3,813米＝12,410英尺。它与山口之间由坡度十分和缓的雪覆冰川相连，从那里可以把比它低200英尺的白峰（Tête Blanche）看个通透。我于1866年登上此点，当属首登。在近期出版的瑞士测量地图上，它被标作「瓦尔佩利纳峰」（Tête de Valpelline）。 ↩︎
+111. 见瓦尔佩利纳河谷地图。牧人小屋标注为「la vielle」（老婆婆）。
  读者大概会注意到采尔马特河谷地图的这一部分与瓦尔佩利纳河谷地图之间的出入。后一幅是对的。前一幅依据瑞士政府地图绘制，该图在边界线瑞士一侧极为精确，但在意大利一侧并不自诩精确。 ↩︎
-112. 第一章曾说，1860年时从普拉赖恩到布勒伊没有一条通路，此说不误。1868年7月8日，我那位敢作敢为的向导让-安托万·卡雷尔，偕同一位赫赫有名的伙伴——瓦尔图尔南克河谷的巴蒂斯特·比什——凌晨2时自布勒伊出发，想试着开出一条来。他们朝当德朗峰向东南方流下的冰川走去，到冰川脚下后，先沿冰川与其南侧峭壁之间的雪坡上行，随后便登上峭壁本身。他们把这条冰川叫作蒙阿尔贝冰川，取的是那座山峰的当地名称——在赖利先生的瓦尔佩利纳地图上，此峰叫"Les Jumeaux"（双子峰）。在赖利
+112. 第一章曾说，1860年时从普拉赖恩到布勒伊没有一条通路，此说不误。1868年7月8日，我那位敢作敢为的向导让-安托万·卡雷尔，偕同一位赫赫有名的伙伴——瓦尔图尔南克河谷的巴蒂斯特·比什——凌晨2时自布勒伊出发，想试着开出一条来。他们朝埃朗峰向东南方流下的冰川走去，到冰川脚下后，先沿冰川与其南侧峭壁之间的雪坡上行，随后便登上峭壁本身。他们把这条冰川叫作蒙阿尔贝冰川，取的是那座山峰的当地名称——在赖利先生的瓦尔佩利纳地图上，此峰叫「Les Jumeaux」（双子峰）。在赖利
 
 ===Original===
-
 Reilly’s map the glacier is called “Glacier d’Erin.” They ascended the rocks to a considerable height, and then struck across the glacier, towards the north, to a small “rognon” (isolated patch of rocks) that is nearly in the centre of the glacier. They passed above this, and between it and the great seracs. Afterwards their route led them towards the Dent d’Hérens, and they arrived at the base of its final peak by mounting a couloir (gully filled with snow), and the rocks at the head of the glacier. They gained the summit of their pass at 1 p.m., and, descending by the glacier of Za-de-Zan, arrived at Prerayen at 6:30 p.m.
  As their route joins that taken by Messrs. Hall, Grove, and Macdonald, on their ascent of the Dent d’Hérens in 1863, it is evident that that mountain can be ascended from Breuil. Carrel considers that the route taken by himself and his comrade Bich can be improved upon; and, if so, it is possible that the ascent of the Dent d’Hérens can be made from Breuil in less time than from Prerayen. Breuil is very much to be preferred as a starting-point. On July 17﻿–﻿18, 1873, Mr. A. G. Puller, with J.-J., J.-P., and E. Maquignaz, and Louis Carrel, ascended the Dent d’Hérens by this route, and descended to Prerayen. ↩︎
 113. See Chapter I. The height of this pass, according to the late Canon Carrel, is 10,335 feet. ↩︎
@@ -6052,18 +5811,16 @@ Reilly’s map the glacier is called “Glacier d’Erin.” They ascended the r
 118. “There is, therefore, little hope of thus arriving at anything decisive as to the exact part which echoes take in the production of the rolling sound of thunder.” —﻿p.
 
 ===Chinese===
-
-的地图上，这条冰川标作"埃兰冰川"（Glacier d'Erin）。他们沿岩石登上相当的高度，然后向北横过冰川，走向几乎位于冰川中部的一小片孤立岩丘（"rognon"）。他们从它上方绕行，穿行于它与巨大的冰瀑之间。此后路线折向当德朗峰，他们沿一道雪槽（couloir，积满雪的槽沟）和冰川源头的岩石，登上终峰脚下。下午1时，他们抵达山口顶点，然后沿扎德赞冰川下撤，于下午6时30分到达普拉赖恩。
- 既然他们的路线与霍尔、格罗夫、麦克唐纳诸位先生1863年登当德朗峰的路线相衔接，可见此山可从布勒伊一侧攀登。卡雷尔认为，他与同伴比什走的这条路线还有改进余地；若果然如此，从布勒伊登当德朗峰，说不定会比从普拉赖恩出发更快。布勒伊是远为可取的出发点。1873年7月17–18日，A. G. 普勒先生偕马基尼亚兹家的J.-J.、J.-P.、E. 三人及路易·卡雷尔，正是取道此线登上当德朗峰，再下到普拉赖恩的。 ↩︎
+的地图上，这条冰川标作「埃兰冰川」（Glacier d'Erin）。他们沿岩石登上相当的高度，然后向北横过冰川，走向几乎位于冰川中部的一小片孤立岩丘（「rognon」）。他们从它上方绕行，穿行于它与巨大的冰瀑之间。此后路线折向埃朗峰，他们沿一道雪槽（couloir，积满雪的槽沟）和冰川源头的岩石，登上终峰脚下。下午1时，他们抵达山口顶点，然后沿扎德赞冰川下撤，于下午6时30分到达普拉赖恩。
+ 既然他们的路线与霍尔、格罗夫、麦克唐纳诸位先生1863年登埃朗峰的路线相衔接，可见此山可从布勒伊一侧攀登。卡雷尔认为，他与同伴比什走的这条路线还有改进余地；若果然如此，从布勒伊登埃朗峰，说不定会比从普拉赖恩出发更快。布勒伊是远为可取的出发点。1873年7月17–18日，A. G. 普勒先生偕马基尼亚兹家的J.-J.、J.-P.、E. 三人及路易·卡雷尔，正是取道此线登上埃朗峰，再下到普拉赖恩的。 ↩︎
 113. 见第一章。据已故卡雷尔神父的记载，此口高10,335英尺。 ↩︎
 114. 冰川作用岩石上的凹洼（凡非水流冲刷所致者）都多少带棱角。见第六章。 ↩︎
 115. 情形至今未改。1892年我发现，从瓦尔图尔南克村到乔门特的小路，并不比1863年好走。 ↩︎
 116. 此行的一份简讯刊于《雅典娜神殿》，1863年8月29日。 ↩︎
 117. 事故就发生在本图版所示地点近旁。新落的干雪十分作梗，像面粉一样灌进沿坡砍出的台阶里。于是前导的人尽量向前，把自己锚牢在岩石上。一根绳递到他那里，两端固定，其余人横过时便把它当扶手。我们并不单倚仗这根绳，还照常彼此结绳。第二根绳用作防滑的额外保障。 ↩︎
-118. "因此，想以此对回声在雷声轰鸣中所起的确切作用得出任何决定性结论，希望甚微。"——第
+118. 「因此，想以此对回声在雷声轰鸣中所起的确切作用得出任何决定性结论，希望甚微。」——第
 
 ===Original===
-
 165, English ed., translated by Col. Sabine: Longmans, 1855 ↩︎
 119. The same has seemed to me to be the case at all times when I have been close to the points of explosion. There has been always a distinct interval between the first explosion and the rolling sounds and secondary explosions which I have *believed* to be merely echoes; but it has never been possible (except in the above-mentioned case) to *identify* them as such.
  Others have observed the same. “The geologist, Professor Theobald, of Chur, who was in the Solferino storm, between the Tschiertscher and Urden Alp, in the electric clouds, says that the peals were short, like cannon shots, but of a clearer, more cracking tone, and that the rolling of the thunder was only heard farther on.” —﻿Berlepsch’s *Alps*, English ed., p. 133 ↩︎
@@ -6079,23 +5836,21 @@ Reilly’s map the glacier is called “Glacier d’Erin.” They ascended the r
 128.
 
 ===Chinese===
-
 165页，萨拜因上校（Col. Sabine）英译本：朗曼出版社，1855年 ↩︎
 119. 每当我身处爆炸点近旁时，情形似乎历来如此：第一次爆炸与滚滚声及次级爆炸之间总有明显的间隔，我一直*以为*后者只是回声；但（除上述一例外）从来无法*确证*它们是回声。
- 其他人也观察到同样的现象。"库尔（Chur）的地质学家特奥巴尔德教授（Professor Theobald）在索尔费里诺风暴中位于契尔彻山与乌尔登高山牧场之间的带电云里，他说雷声短促，像炮声，但音色更清脆、更爆裂，雷的轰鸣只在更远处才听得见。"——贝尔莱普希《阿尔卑斯山》（Berlepsch's *Alps*），英译本第133页 ↩︎
-120. 格莱舍尔先生（Mr. J. Glaisher）多次指出，气球上离地面有一定距离时，一切声音都以短促为特征。"那只是单独的一声；*没有回响，没有反射；*这是气球里一切声音的共同特点：一声清脆的响声，靠自身的振动延续片刻，转瞬即逝。"——《善言》（*Good Words*），1863年，第224页
- 我从格莱舍尔先生处得知，他"空中旅行"期间听到过的霹雳也不例外于这条通则；轰鸣的缺失更坚定了他的看法：伴随雷声的滚滚声是回声，而且*仅仅*是回声。 ↩︎
+ 其他人也观察到同样的现象。「库尔（Chur）的地质学家特奥巴尔德教授（Professor Theobald）在索尔费里诺风暴中位于契尔彻山与乌尔登高山牧场之间的带电云里，他说雷声短促，像炮声，但音色更清脆、更爆裂，雷的轰鸣只在更远处才听得见。」——贝尔莱普希《阿尔卑斯山》（Berlepsch's *Alps*），英译本第133页 ↩︎
+120. 格莱舍尔先生（Mr. J. Glaisher）多次指出，气球上离地面有一定距离时，一切声音都以短促为特征。「那只是单独的一声；*没有回响，没有反射；*这是气球里一切声音的共同特点：一声清脆的响声，靠自身的振动延续片刻，转瞬即逝。」——《善言》（*Good Words*），1863年，第224页
+ 我从格莱舍尔先生处得知，他「空中旅行」期间听到过的霹雳也不例外于这条通则；轰鸣的缺失更坚定了他的看法：伴随雷声的滚滚声是回声，而且*仅仅*是回声。 ↩︎
 121. 关于 R. B. 希思科特先生（Mr. R. B. Heathcote）1869年在马特洪峰上遭遇雷暴的经历，见附录B。 ↩︎
 122. 自那以后，竟有好几个人一连五六天陷于这种窘境！ ↩︎
 123. 我说的仅仅是晴朗白昼里发生的那种扰动。 ↩︎
 124. 岩石有时烫得几乎不敢下手。 ↩︎
 125. 对身在山上的人来说，云雾极具欺骗性。有时它们*仿佛*生成于*很远的地方*，好像周围一带的大气都在经历一场变化，实则它们就在紧挨着山体的地方生成。 ↩︎
 126. 本章所述各路线见总图及正文中的平面图。 ↩︎
-127. 克罗（Croz）生于夏莫尼河谷的勒图尔村（Le Tour），时为1830年4月22日；阿尔默（Almer）比他年长一两岁。 ↩︎
+127. 克罗（Croz）生于沙莫尼河谷的勒图尔村（Le Tour），时为1830年4月22日；阿尔默（Almer）比他年长一两岁。 ↩︎
 128.
 
 ===Original===
-
 The Pointe des Écrins is also seen from the top of the Col de Valloires, rising above the Col du Galibier. This is the lowest elevation from which I have seen the actual summit of the Écrins. ↩︎
 129. It should be observed that these mountains were included in the territory recently ceded to France. The Sardinian map above referred to was the old official map. The French survey alluded to afterwards is the survey in continuation of the great French official map. The sheet including the Aiguilles d’Arve was not then published. ↩︎
 130. These three Aiguilles have now been climbed, on several occasions. See the *Alpine Journal*, vol. VIII, pp. 57﻿–﻿79, 1876; and vol. IX, pp. 95, 96, 1878. ↩︎
@@ -6107,19 +5862,17 @@ The Pointe des Écrins is also seen from the top of the Col de Valloires, rising
 135. The ridge called La Meije runs from E.S.E. to W.N.W.
 
 ===Chinese===
-
 从瓦卢瓦雷斯山口（Col de Valloires）顶上也能望见埃克兰峰，它在加利比耶山口（Col du Galibier）之上拔起。这是我见过埃克兰峰真正峰顶的最低一处观看点。 ↩︎
 129. 应当指出，这些山划入了近期割让给法国的领土。上文提到的撒丁地图是旧的官方地图。后文提到的法国测量，是法国官方大地图的续测部分。包含阿尔夫诸峰（Aiguilles d'Arve）的那一幅图当时尚未出版。 ↩︎
 130. 这三座峰如今已数度被人登顶。见《阿尔卑斯杂志》第八卷第57–79页，1876年；及第九卷第95、96页，1878年。 ↩︎
-131. 1869年我住在洛塔雷山口（Col de Lautaret）的客舍时，一个中年农民前来搭话，问我要不要（付点钱）坐他的车往布里扬松方向去。他对我对他家乡的了解颇感好奇，最后问道："你到过拉索斯（La Sausse）吗？""到过。""那好，我告诉你，*你在那儿见到了世上头一等的人物*。""是啊，"我说，"他们确实够原始的。"可他是认真的，接着往下说——"是些真正勇敢的人"；还拍着膝盖加重语气："*看牛更是一等一的好手！*"
- 此后他便健谈起来。"我提出送你下山的时候，"他说，"你多半心想，我是个不值一个苏的穷鬼；可我告诉你，那是我的山！*我的*山！你在拉索斯望见的那座；那些牛是*我的*牛！拢共一百头。""哟，那你算有钱人了。""还算有钱吧。我在加利比耶山口还有一座山，在维尔纳夫（Villeneuve）又有一座。"他（外表虽是个普通农民）自认家产有四千英镑。 ↩︎
+131. 1869年我住在洛塔雷山口（Col de Lautaret）的客舍时，一个中年农民前来搭话，问我要不要（付点钱）坐他的车往布里扬松方向去。他对我对他家乡的了解颇感好奇，最后问道：「你到过拉索斯（La Sausse）吗？」「到过。」「那好，我告诉你，*你在那儿见到了世上头一等的人物*。」「是啊，」我说，「他们确实够原始的。」可他是认真的，接着往下说——「是些真正勇敢的人」；还拍着膝盖加重语气：「*看牛更是一等一的好手！*」
+ 此后他便健谈起来。「我提出送你下山的时候，」他说，「你多半心想，我是个不值一个苏的穷鬼；可我告诉你，那是我的山！*我的*山！你在拉索斯望见的那座；那些牛是*我的*牛！拢共一百头。」「哟，那你算有钱人了。」「还算有钱吧。我在加利比耶山口还有一座山，在维尔纳夫（Villeneuve）又有一座。」他（外表虽是个普通农民）自认家产有四千英镑。 ↩︎
 132. 我们看过法国政府测量局未出版图幅的摹绘图。 ↩︎
 133. 第八、九、十章中加方括号的段落，摘自 A. W. 穆尔先生（Mr. A. W. Moore）的日志。 ↩︎
 134. 再多讨论这些名称的混乱，既乏味又无益。只需说一句：我们能请教的所有权威，以及当地的土著，都把这些名称搅和得莫名其妙。 ↩︎
 135. 称作拉梅杰（La Meije）的山脊，走向为东南东至西北西。
 
 ===Original===
-
 , and is crowned by numerous aiguilles of tolerably equal elevation. Two of the highest are towards the eastern and western ends of the ridge, and are rather more than a mile apart. To the former the French surveyors assign a height of 12,730, and to the latter 13,080 feet.
  In 1869 I carefully examined the eastern end of the ridge from the top of the Col de Lautaret, and saw that the summit at that end could be ascended by following a long glacier which descends from it towards the N.E. into the Valley of Arsine. I thought that the *highest* summit might present difficulties, but was possibly accessible. Since then it has been ascended many times. See the *Alpine Journal*, vols. IX, pp. 121﻿–﻿136, 411﻿–﻿27; XII, pp. 391﻿–﻿406, 410, 460﻿–﻿62; XIV, pp. 163, 326, 375﻿–﻿6; XV, 542.
  Sheet 189 of the French map is inaccurate in the neighbourhood of the Meije, and particularly so on its northern side. The ridges and glaciers which are laid down upon it can scarcely be identified on the spot. ↩︎
@@ -6134,7 +5887,6 @@ The Pointe des Écrins is also seen from the top of the Col de Valloires, rising
 144.
 
 ===Chinese===
-
 ，脊顶耸立着许多高度大体相当的山尖（aiguilles）。最高的两座分别靠近山脊东西两端，相距略逾一英里。法国测量人员给前者定的高度是12,730英尺，后者为13,080英尺。
  1869年，我从洛塔雷山口顶上仔细观察了山脊东端，看出从那一端的峰顶出发，沿一条向东北流入阿尔辛河谷（Valley of Arsine）的长冰川下行，可以登上峰顶。我当时觉得*最高*的峰顶可能有难度，但或许可以通行。此后它已被多次攀登。见《阿尔卑斯杂志》第九卷第121–136、411–27页；第十二卷第391–406、410、460–62页；第十四卷第163、326、375–6页；第十五卷542页。
  法国地图第189幅在拉梅杰山附近不准确，北侧尤其如此。图上绘出的山脊和冰川，到现场几乎无从辨认。 ↩︎
@@ -6149,7 +5901,6 @@ The Pointe des Écrins is also seen from the top of the Col de Valloires, rising
 144.
 
 ===Original===
-
 *Alpine Journal*, December 1863. ↩︎
 145. It is shown in this engraving in Chapter II. It has several points nearly equally elevated, all of which seem to be accessible. One of them was ascended in 1870. ↩︎
 146. There are more than twenty peaks exceeding 12,000 feet, and thirty others exceeding 11,000 feet, within the district bounded by the rivers Romanche, Drac, and Durance. ↩︎
@@ -6166,7 +5917,6 @@ The Pointe des Écrins is also seen from the top of the Col de Valloires, rising
 156.
 
 ===Chinese===
-
 《阿尔卑斯杂志》，1863年12月。 ↩︎
 145. 它见于第二章的这幅雕版图。它有好几个高度几乎相等的尖顶，似乎都可以攀登，其中之一已于1870年登顶。 ↩︎
 146. 在罗曼什河、德拉克河与迪朗斯河所围的区域内，超过12,000英尺的山峰有二十余座，另有三十座超过11,000英尺。 ↩︎
@@ -6175,7 +5925,7 @@ The Pointe des Écrins is also seen from the top of the Col de Valloires, rising
 149. 我所注意到的最显著的例子，见第二十一章。 ↩︎
 150. 见《阿尔卑斯杂志》第一卷第73页。我们认为邦尼先生（Mr. Bonney）给终峰定的高度太小，本应再加200英尺。 ↩︎
 151. 白冰川（Glacier Blanc）在轮廓图字母E下方箭头所指的方向。 ↩︎
-152. 埃克兰峰的第二次攀登由一位名叫樊尚（Vincent）的法国先生完成，同行的是夏莫尼向导让·卡里耶（Jean Carrier）与亚历山大·图尔尼耶（Alexandre Tournier）。他们走的是我们的路线，但方向相反：即由西侧刃脊（arête）上，由东侧刃脊下。 ↩︎
+152. 埃克兰峰的第二次攀登由一位名叫樊尚（Vincent）的法国先生完成，同行的是沙莫尼向导让·卡里耶（Jean Carrier）与亚历山大·图尔尼耶（Alexandre Tournier）。他们走的是我们的路线，但方向相反：即由西侧刃脊（arête）上，由东侧刃脊下。 ↩︎
 153. 路线见第九章地图。 ↩︎
 154. 克洛（Claux）上游约半英里处，河谷有一道陡落，在那里（河床基岩太陡，碎屑存不住）可以看到*羊背石*（roches moutonnées）。在同一地点，艾勒弗鲁瓦德山溪（Aile Froide）经两壁陡立的峡谷成陡滩跌落，水流的旧日漩涡在崖壁高处仍可辨认。 ↩︎
 155. 从维尔德瓦卢瓦斯（Ville de Val Louise）到昂特雷格（Entraigues）的小路良好，浓荫蔽日。河谷（昂特雷格河谷）狭窄，两侧峭壁俊美，西端为一雄伟山块所封，那山块看上去比实际高得多。最高点（邦瓦万峰，Pic de Bonvoisin）为11,500英尺。在昂特雷格（5,284英尺）虽能种植土豆、豌豆和其他蔬菜，但牧人小屋（chalet）所处位置荒寒，晒不着太阳。
@@ -6183,7 +5933,6 @@ The Pointe des Écrins is also seen from the top of the Col de Valloires, rising
 156.
 
 ===Original===
-
 This, like many other names given to mountains and glaciers on sheet 189, is not a local name, or, at least, is not one that is in common use. ↩︎
 157. The height of Col de Sellar (or de Celar) is 10,073 feet (Forbes). I was told by peasants at Entraigues that sheep and goats can be easily taken across it. ↩︎
 158. See the map in Chapter IX. It is perhaps just possible, although improbable, that these little glaciers were united together at the time that the survey was made. Since then the glaciers of Dauphiné (as throughout the Alps generally) have shrunk very considerably. A notable diminution took place in their size in 1869, which was attributed by the natives to the very heavy rains of that year. ↩︎
@@ -6198,7 +5947,6 @@ This, like many other names given to mountains and glaciers on sheet 189, is not
 166. Some of these heights have no business to figure in a list of the principal peaks of the chain, being nothing more than teeth or pinnacles in ridges, or portions of higher mountains.
 
 ===Chinese===
-
 这个名字与第189图幅上的许多山名、冰川名一样，并非当地名称，至少不是通行的名称。 ↩︎
 157. 塞拉尔山口（Col de Sellar，或作 de Celar）高10,073英尺（福布斯测）。昂特雷格的农民告诉我，羊和山羊很容易赶过此口。 ↩︎
 158. 见第九章地图。这些小冰川在测量时或许——虽然不大可能——曾连成一体。此后多菲内的冰川（一如整个阿尔卑斯山区）已大幅退缩。1869年它们明显缩小，当地人把这归因于那年雨水极大。 ↩︎
@@ -6213,7 +5961,6 @@ This, like many other names given to mountains and glaciers on sheet 189, is not
 166. 这些高度中有几个，根本不该跻身勃朗峰山链主要山峰之列，它们不过是山脊上的齿峰、石柱，或是更高山体的局部。
 
 ===Original===
-
 Such, for example, are the Aiguilles du Géant, du Dru, and de Bionnassay. ↩︎
 167. These routes are laid down on the Map. ↩︎
 168. Besides Mont Blanc itself. ↩︎
@@ -6233,27 +5980,25 @@ Such, for example, are the Aiguilles du Géant, du Dru, and de Bionnassay. ↩�
 182. *Atlas of Physical Geography*, by Augustus Petermann and the Rev. T. Milner, M.A., F.R.G.S.
 
 ===Chinese===
-
 例如巨人峰（Aiguille du Géant）、德吕峰（du Dru）与比奥纳塞峰（de Bionnassay）即是。 ↩︎
 167. 这些路线都绘在地图上。 ↩︎
 168. 勃朗峰本身除外。 ↩︎
 169. 在此之前，我们曾试图攀登阿尔让蒂埃尔峰（Aiguille d'Argentière），在距峰顶一百英尺处被狂风击退。这次远行放在本章末尾叙述较为方便。 ↩︎
 170. 大冰裂缝。背隙裂缝（bergschrund）是裂缝，而又不止是裂缝。（见第十四章。） ↩︎
-171. 从库韦尔克勒（Couvercle）经特里奥莱山口（Col de Triolet）到普雷迪巴尔（Prè du Bar），实际步行用了八个半小时。若反向而行，耗时会长得多。这条路是当时已知夏莫尼与圣伯纳德之间最短的一条。但作为一个山口，我凭良心不能向任何人推荐它（见第十九章）；我也不愿再走一遍特里奥莱冰川左岸的冰碛（moraine），或蒙鲁日（Mont Rouge）的岩石。 ↩︎
+171. 从库韦尔克勒（Couvercle）经特里奥莱山口（Col de Triolet）到普雷迪巴尔（Prè du Bar），实际步行用了八个半小时。若反向而行，耗时会长得多。这条路是当时已知沙莫尼与圣伯纳德之间最短的一条。但作为一个山口，我凭良心不能向任何人推荐它（见第十九章）；我也不愿再走一遍特里奥莱冰川左岸的冰碛（moraine），或蒙鲁日（Mont Rouge）的岩石。 ↩︎
 172. 登多朗峰并返回普雷迪巴尔（含停留）用了不到十一个小时。 ↩︎
 173. 本章加方括号的段落摘自赖利先生的笔记。 ↩︎
-174. 据亚当斯-赖利先生的一幅写生绘制。营地就在地图上"Mont Suc"字样西北侧所绘积雪的正下方。 ↩︎
+174. 据亚当斯-赖利先生的一幅写生绘制。营地就在地图上「Mont Suc」字样西北侧所绘积雪的正下方。 ↩︎
 175. 这条冰川在图上名为勃朗峰冰川（Glacier du Mont Blanc）。 ↩︎
-176. "圆顶"（Calotte）指勃朗峰峰顶的雪穹。 ↩︎
+176. 「圆顶」（Calotte）指勃朗峰峰顶的雪穹。 ↩︎
 177. 圆顶冰川（Glacier du Dôme）。 ↩︎
 178. 此冰川没有名字。 ↩︎
-179. 冰碛一词的来历我不得而知。德索叙尔说（第一卷第380页，§536）："夏莫尼的农民把这些碎石堆叫作冰川的 moraine。"由此可以推想，此词原是夏莫尼一地特有的土名。 ↩︎
+179. 冰碛一词的来历我不得而知。德索叙尔说（第一卷第380页，§536）：「沙莫尼的农民把这些碎石堆叫作冰川的 moraine。」由此可以推想，此词原是沙莫尼一地特有的土名。 ↩︎
 180. 一例见第六章。更显著的例子还多得是。 ↩︎
 181. 由众多支流汇成、汇纳诸多不同流域的大冰川而只有小冰碛，这种情形并不常见。也就是说，如果各支流汇纳的流域为山脊所隔，或至少有岩岛出露于冰中，那么一条支流带来的较小冰碛，多半会被另一条支流带来的更大冰碛抵消。 ↩︎
 182. 奥古斯塔斯·彼得曼与米纳牧师（M.A., F.R.G.S.）的《自然地理图集》（*Atlas of Physical Geography*）。
 
 ===Original===
-
 The italics are not in the original. ↩︎
 183. “The stones that are found upon the upper extremities of glaciers are of the same nature as the mountains which rise above; but, as the ice carries them down into the valleys, they arrive between rocks of a totally different nature from their own.” —﻿De Saussure, § 536 ↩︎
 184. The Unter Théodul, Klein Matterhorn, Breithorn, Schwärze, Zwillinge, Grenz, and Monte Rosa Glaciers, are all feeders of the Gorner. The Z’Mutt receives the Tiefenmatten, Stock, and Schönbühl Glaciers only. ↩︎
@@ -6264,10 +6009,9 @@ The italics are not in the original. ↩︎
 187. The ascent of the Aiguille de Trélatête from our camp on Mont Suc (2½ hours above the Lac de Combal) and its descent to les Motets, occupied 9½ hours. After quitting the lake, the route led up the largest of the ravines on the S.E. side of Mont Suc, and then along the top of the gently-inclined snow-ridge which was at the summit of that buttress of the Trélatête. It then descended on to a branch of the Glacier d’Allée Blanche, through a gap in one of the minor ridges of Mont Suc. The course was then straight up this glacier (a little W. of N.), until the ridge was struck that descends from the summit of the Trélatête in the direction of Mont Blanc.
 
 ===Chinese===
-
 斜体为原书所无。 ↩︎
-183. "在冰川上端见到的石头，与耸立其上的山体性质相同；但冰体把它们带下山谷之后，它们便置身于与自身性质全然不同的岩石之间。"——德索叙尔，§536 ↩︎
-184. 下特奥杜尔冰川（Unter Théodul）、小马特洪冰川（Klein Matterhorn）、布赖特冰川、施瓦策冰川（Schwärze）、茨威灵冰川（Zwillinge）、格伦茨冰川（Grenz）与罗莎峰冰川，均为戈尔纳冰川（Gorner）的支流。兹穆特冰川（Z'Mutt）则只接纳蒂芬马滕（Tiefenmatten）、施托克（Stock）与舍恩比赫（Schönbühl）三条冰川。 ↩︎
+183. 「在冰川上端见到的石头，与耸立其上的山体性质相同；但冰体把它们带下山谷之后，它们便置身于与自身性质全然不同的岩石之间。」——德索叙尔，§536 ↩︎
+184. 下泰奥杜尔冰川（Unter Théodul）、小马特洪冰川（Klein Matterhorn）、布赖特冰川、施瓦策冰川（Schwärze）、茨威灵冰川（Zwillinge）、格伦茨冰川（Grenz）与罗莎峰冰川，均为戈尔纳冰川（Gorner）的支流。茨穆特冰川（Z'Mutt）则只接纳蒂芬马滕（Tiefenmatten）、施托克（Stock）与舍恩比赫（Schönbühl）三条冰川。 ↩︎
 185. 我指的是我在迪斯科湾（Disco Bay）附近见到的那部分。该地区也有冰碛，但那是巨大的*冰海冰川*当年伸得离海更近时形成的——那时它还把臂膀探进河谷，伸入如今横亘于海与冰川之间的那条陆地地带。 ↩︎
 186. 冰川作用过的岩石上的擦痕（striations），一流作者们一致认为，是由冰体钳持的外来物质、或在冰与岩床之间滚动的物质造成的（§9）。如果制造这些痕迹的工具的主要来源被切断，痕迹自然应当减少。
  格陵兰大*冰海冰川*附近擦痕之稀少，非常显眼。那里冰川作用堪称完美；但在我所指的地点，大片区域内，擦痕、沟纹与刻槽有时完全绝迹。冰退之后的风化，在我所说的那些地方并未达到可察觉的程度。
@@ -6275,7 +6019,6 @@ The italics are not in the original. ↩︎
 187. 从我们在蒙苏克山（Mont Suc）的营地（高于康巴尔湖 Lac de Combal 两小时半路程）登特雷拉泰特峰（Aiguille de Trélatête），再下到莱莫泰（les Motets），共用了九个半小时。离开湖后，路线先沿蒙苏克山东南侧最大的一道沟壑上行，然后沿雪坡平缓的山脊顶行进——那道山脊是特雷拉泰特峰的一道支脊——随后经蒙苏克山一条次级山脊的豁口，下到阿莱布朗什冰川（Glacier d'Allée Blanche）的一条支冰川。此后正对这条冰川向上（略偏西北），直到接上从特雷拉泰特峰顶朝勃朗峰方向延伸下来的那条山脊。
 
 ===Original===
-
 This was followed, and the highest (central) peak (12,900 feet) was arrived at by passing over the peak No. 3 (12,782). It is possible to descend from the highest point of this mountain on to the Glacier de Trélatête. I wished to adopt this course in 1864, but was outvoted.
  Mont Suc is a famous locality for crystals. We discovered several sparkling, fairy caves, encrusted with magnificent specimens, smoky and clear. As usual, the best were injured before they could be detached. ↩︎
 188. The Col du Chardonnet is about 11,000 or 11,100 feet above the level of the sea. ↩︎
@@ -6294,18 +6037,17 @@ This was followed, and the highest (central) peak (12,900 feet) was arrived at b
 199.
 
 ===Chinese===
-
 沿此山脊前行，翻过3号峰（12,782英尺），便到达最高（中央）的峰顶（12,900英尺）。从这山的最高点也可以下到特雷拉泰特冰川。1864年我想走这条路，但被否决了。
- 蒙苏克是著名的水晶产地。我们发现了好几处晶莹闪亮的"仙洞"，洞壁结满烟晶与透晶的绝美标本。照例，最好的晶体还没剥离下来就先损坏了。 ↩︎
+ 蒙苏克是著名的水晶产地。我们发现了好几处晶莹闪亮的「仙洞」，洞壁结满烟晶与透晶的绝美标本。照例，最好的晶体还没剥离下来就先损坏了。 ↩︎
 188. 沙尔多内山口（Col du Chardonnet）高出海面约11,000或11,100英尺。 ↩︎
 189. 令众多友人深为痛惜的是，安东尼·亚当斯-赖利先生（Mr. Anthony Adams-Reilly）于1885年4月15日在都柏林猝然去世，享年49岁。见《阿尔卑斯杂志》第十二卷第256–59页。 ↩︎
-190. 下洛尼昂牧屋（Châlet de Lognan）距夏莫尼步行两小时半。从那里到阿尔让蒂埃尔峰顶、再下到同名的村子，共用了十二个半小时。 ↩︎
+190. 下洛尼昂牧屋（Châlet de Lognan）距沙莫尼步行两小时半。从那里到阿尔让蒂埃尔峰顶、再下到同名的村子，共用了十二个半小时。 ↩︎
 191. 阿道弗斯·W·穆尔先生（C.B.）于1887年2月2日在蒙特卡洛去世，享年46岁；此前不久他刚受任印度部政务及机要秘书。见《阿尔卑斯杂志》第十三卷第258–261页。 ↩︎
 192. 齐纳尔山口（Col de Zinal）即特里夫特山口（Triftjoch），在特里夫特峰与上加贝尔峰（Ober Gabelhorn）之间；杜朗山口（Col Durand）在上加贝尔峰与当布朗什峰之间。
  我们从齐纳尔到采尔马特的路线，见采尔马特河谷地图。 ↩︎
 193. 在莫曼冰川（Glacier de Moming）上游高处、米尔顿岭（Crête de Milton）脚下。 ↩︎
 194. 穆尔的日志。 ↩︎
-195. 穿过术语上所谓"冰瀑"（icefall）之地。 ↩︎
+195. 穿过术语上所谓「冰瀑」（icefall）之地。 ↩︎
 196. 责任不在克罗。他的职责是出主意，而不是下指令。 ↩︎
 197. 山口顶点在迪富尔地图上标为3,793米，即12,444英尺。 ↩︎
 198. 这种雪檐在高高山脊的棱线上很常见，即将到达山顶或山脊顶点之前，务必用登山杖（alpenstock）*探一探*——也就是把它捅进去——查明有没有雪檐，方为稳妥。多少人因疏忽这一预防措施而险些丧命。
@@ -6313,7 +6055,6 @@ This was followed, and the highest (central) peak (12,900 feet) was arrived at b
 199.
 
 ===Original===
-
 The opportunity is taken here to introduce to the reader some of the mountaineers who might have been seen at Zermatt in 1860﻿–﻿65, and a few of the guides who are mentioned in the course of my story. A Key to this plate is given in the Appendix.
  The description is left unaltered, though it is, now, almost a picture of the past. Our good friend and host﻿—the “cordial and courteous” Seiler﻿—died on July 10, 1891, aged 72. ↩︎
 200. See Chapter VII and Chapter XI. ↩︎
@@ -6322,16 +6063,14 @@ The opportunity is taken here to introduce to the reader some of the mountaineer
 203. I engaged Croz for 1865 before I parted from him in 1864; but upon writing to him in the month of April to fix the dates of his engagement, I found that he had supposed he was free (in consequence of not having heard from me earlier), and had engaged himself to a Mr. B﻿—﻿— from the 27th of June. I endeavoured to hold him to his promise, but he considered himself unable to withdraw from his later obligation. His letters were honourable to him. The following extract from the last one he wrote to me is given as an interesting souvenir of a brave and upright man:﻿—
 
 ===Chinese===
-
 借此机会向读者介绍几位1860–65年间在采尔马特见得到的登山家，以及我的故事中提到的几位向导。此图版的人物对照表见附录。
- 这段描述一仍其旧，尽管如今它几乎已是往昔的图景。我们的好友兼东道主——"诚恳而彬彬有礼"的塞勒——已于1891年7月10日去世，享年72岁。 ↩︎
+ 这段描述一仍其旧，尽管如今它几乎已是往昔的图景。我们的好友兼东道主——「诚恳而彬彬有礼」的赛勒——已于1891年7月10日去世，享年72岁。 ↩︎
 200. 见第七章与第十一章。 ↩︎
 201. 见第八章。 ↩︎
 202. 见第十章。 ↩︎
 203. 早在1864年与克罗分手之前，我就已为1865年聘定了他；但4月间我写信与他确定受雇日期时，才发现他以为（因迟迟未收到我的音信）自己已获自由，从6月27日起受雇于一位 B——先生。我设法要他履行前约，但他觉得自己无法退出后约。他的来信是光明磊落的。这里摘录他给我的最后一封信中的一段，作为对一位勇敢正直者的纪念：——
 
 ===Original===
-
 ↩︎
 204. It was an entry describing an ascent of the Grand Cornier (which we supposed had never been ascended) from the very direction which we had just pronounced to be hopeless! It was especially startling, because Franz Biener was spoken of in the account as having been concerned in the ascent. On examining Biener it was found that he had made the excursion, and had supposed at the time he was upon his summit that it was the Grand Cornier. He saw afterwards that they had only ascended one of the several points upon the ridge running northwards from the Grand Cornier﻿—I believe, the Pigne de l’Allée (11,168 feet)!
  An attempt was made in 1878 to climb the northern side of the Grand Cornier, and it was found impracticable. See *Alpine Journal*, vol. IX, p. 106. ↩︎
@@ -6342,18 +6081,16 @@ The opportunity is taken here to introduce to the reader some of the mountaineer
 208. Tonson’s Ed. of 1758.
 
 ===Chinese===
-
 ↩︎
 204. 那是一条记述攀登大科尔尼耶峰的日记——走的正是我们刚刚断言毫无希望的那个方向！（我们原以为此峰从未被人登过。）尤其令人吃惊的是，记述中说及弗朗茨·比纳（Franz Biener）与闻其事。经查问，比纳确曾作过那次远行，而且当年站在他以为是峰顶的地方时，还当真以为那就是大科尔尼耶峰。后来他才明白，他们登上的只是从大科尔尼耶峰向北延伸的山脊上的好几个尖峰之一——我相信是阿莱尖峰（Pigne de l'Allée，11,168英尺）！
  1878年曾有人尝试从北壁攀登大科尔尼耶峰，发现不可行。见《阿尔卑斯杂志》第九卷第106页。 ↩︎
 205. 路线见采尔马特河谷地图。 ↩︎
-206. 我在1863年8月29日的《雅典娜神殿》上写过同样的意思。"霜冻的这种作用冬季并不停止，因为马特洪峰不可能被雪完全覆盖。较不陡峭的山冬季或可整个被雪盖住，即便实际高度并不增加，损耗至少也停了下来。……于是我们得出结论：虽然勃朗峰这类雪峰*可能*与日俱增，马特洪峰却必然降低。"这些话后来得到了证实。
- 1865年冬，多尔富斯-奥塞先生留在泰奥杜尔山口顶上观象台的人员记道：当年12月19、20、21、22、23、26、27诸日，近旁岩石上的雪部分融化；12月22日他们在日志中写道："*我们在马特洪峰上看到，岩石上的雪正在融化，并且有水从中流出。*"（Nous avons vu au Matterhorn que la neige se fondait sur roches et qu'il s'en écoulait de l'eau.）——《冰川研究资料》第八卷第一分册第246页，1868年；及第八卷第二分册第77页，1869年 ↩︎
+206. 我在1863年8月29日的《雅典娜神殿》上写过同样的意思。「霜冻的这种作用冬季并不停止，因为马特洪峰不可能被雪完全覆盖。较不陡峭的山冬季或可整个被雪盖住，即便实际高度并不增加，损耗至少也停了下来。……于是我们得出结论：虽然勃朗峰这类雪峰*可能*与日俱增，马特洪峰却必然降低。」这些话后来得到了证实。
+ 1865年冬，多尔富斯-奥塞先生留在泰奥杜尔山口顶上观象台的人员记道：当年12月19、20、21、22、23、26、27诸日，近旁岩石上的雪部分融化；12月22日他们在日志中写道：「*我们在马特洪峰上看到，岩石上的雪正在融化，并且有水从中流出。*」（Nous avons vu au Matterhorn que la neige se fondait sur roches et qu'il s'en écoulait de l'eau.）——《冰川研究资料》第八卷第一分册第246页，1868年；及第八卷第二分册第77页，1869年 ↩︎
 207. 1861–3年间，我在马特洪峰西南山脊上度过的七个夜晚（高度在海面以上11,844至12,992英尺不等），岩石都以阵雨和崩落的形式落个不停。 ↩︎
 208. 汤森1758年版。
 
 ===Original===
-
 Bacon may have had this passage in mind when he wrote, “It must not be thought that heat generates motion, or motion heat (though in some respects this be true), but that the very essence of heat, or the substantial self of heat, is motion and nothing else.” —﻿*Novum Organum*, book II. Devey’s Translation ↩︎
 209. Doubtless, *at the sides* of glacier-beds, the range of temperature is greater. But there is evidence that the winter cold does not penetrate to the innermost recesses of glacier-beds in the fact that streams continue to flow underneath the ice all the year round, winter as well as summer, in the Alps and (I was informed in Greenland) in Greenland. Experimental proof can be readily obtained that even in midsummer the bottom temperature is close to 32° F. ↩︎
 210. See Chapter VI, § 2. ↩︎
@@ -6368,12 +6105,11 @@ Bacon may have had this passage in mind when he wrote, “It must not be thought
 219. The ascent of the Dent Blanche is one of the hardest that I have made.
 
 ===Chinese===
-
-培根写下"切不可认为热产生运动、或运动产生热（虽然在某些方面确乎如此）；热的本质，或曰热的实体自身，就是运动，别无其他"这几句话时，心中想到的或许正是这段文字。——《新工具》（*Novum Organum*），第二卷。德维（Devey）译本 ↩︎
+培根写下「切不可认为热产生运动、或运动产生热（虽然在某些方面确乎如此）；热的本质，或曰热的实体自身，就是运动，别无其他」这几句话时，心中想到的或许正是这段文字。——《新工具》（*Novum Organum*），第二卷。德维（Devey）译本 ↩︎
 209. 无疑，在冰川河床的*两侧*，温度的变幅更大。但冬季的严寒并不能侵入冰川河床的最深处，证据是：在阿尔卑斯山（据我在格陵兰所闻，格陵兰亦然），冰下的溪流终年不歇，冬夏长流。即便在盛夏，冰川底部的温度也接近华氏32度，这一点不难用实验证明。 ↩︎
 210. 见第六章§2。 ↩︎
-211. 廷德尔教授《论阿尔卑斯山的构造》（"On the Conformation of the Alps"），《哲学杂志》（*Phil. Mag.*），1862年9月。 ↩︎
-212. 此口于1864年7月27日由霍恩比牧师（the Rev. J. J. Hornby）与菲尔波特先生（Mr. Philpott）在克里斯蒂安·劳埃纳（Christian Lauener）和约瑟夫·维安南（Joseph Viennin）陪同下首次穿越。见《阿尔卑斯杂志》第一卷第431页。此口在瑞士政府地图上现标作"当布朗什峰山口"（Col de la Dent Blanche）。我更愿意用原来的名字。 ↩︎
+211. 廷德尔教授《论阿尔卑斯山的构造》（「On the Conformation of the Alps」），《哲学杂志》（*Phil. Mag.*），1862年9月。 ↩︎
+212. 此口于1864年7月27日由霍恩比牧师（the Rev. J. J. Hornby）与菲尔波特先生（Mr. Philpott）在克里斯蒂安·劳埃纳（Christian Lauener）和约瑟夫·维安南（Joseph Viennin）陪同下首次穿越。见《阿尔卑斯杂志》第一卷第431页。此口在瑞士政府地图上现标作「当布朗什峰山口」（Col de la Dent Blanche）。我更愿意用原来的名字。 ↩︎
 213. 以下细节或许令登山者感兴趣。凌晨2时30分离开齐纳尔（5,505英尺）。由此到大科尔尼耶峰顶东南的高原平台，5小时25分。平台到峰顶，两个半小时。所循山脊的最后300英尺极其陡窄，挂着巨大的雪檐，垂下粗大的冰凌。我们只得从雪檐*底下*走，凿开冰凌开出路来。峰顶下到平台，1小时40分。遇大雪，夹有雷声。平台到大科尔尼耶山口顶（岩石好走），45分钟。从山口顶到向西延伸的冰川尽头，55分钟。由此到阿布里科拉（Abricolla，7,959英尺），15分钟。 ↩︎
 214. 我向导米歇尔·克罗的兄弟。 ↩︎
 215. 见注81。 ↩︎
@@ -6383,7 +6119,6 @@ Bacon may have had this passage in mind when he wrote, “It must not be thought
 219. 登当布朗什峰，是我经历过的最艰难的攀登之一。
 
 ===Original===
-
 There was nothing upon it so difficult as the last 500 feet of the Pointe des Écrins; but, on the other hand, there was hardly a step upon it which was positively easy. The whole of the face required actual climbing. There was, probably, very little difference in difficulty between the route we took in 1865, and that followed by Mr. Kennedy in 1862.
  The second ascent of the Dent Blanche was made by Mr. John Finlaison, with the guides Christian Lauener and Franz Zurfluh, in September 1864. See the *Alpine Journal*, vol. II, pp. 292﻿–﻿301, June 1866. ↩︎
 220. See Map of the Valley of Zermatt. The route taken upon June 19 is alone marked. ↩︎
@@ -6404,28 +6139,26 @@ There was nothing upon it so difficult as the last 500 feet of the Pointe des É
 235.
 
 ===Chinese===
-
 它上面没有哪一段难得像埃克兰峰最后500英尺那样；但另一方面，它上面也几乎没有一步是真正好走的。整面山壁都需要实打实的攀爬。我们1865年所走的路线，与肯尼迪先生1862年所循的路线，难度大概相差无几。
  当布朗什峰的第二次攀登由约翰·芬莱森先生（Mr. John Finlaison）偕向导克里斯蒂安·劳埃纳与弗朗茨·楚尔弗（Franz Zurfluh）于1864年9月完成。见《阿尔卑斯杂志》第二卷第292–301页，1866年6月。 ↩︎
 220. 见采尔马特河谷地图。仅标出了6月19日所走的路线。 ↩︎
 221. 见第四章。 ↩︎
 222. 旁人后来的经历更坚定了这一看法。 ↩︎
 223. 我宁可站在稳妥的一边。我的印象是，在恰好45度的坡面上，雪无法大量积聚。 ↩︎
-224. 关于此题，请读者参看附录中 F. 乔达诺先生提供的宝贵注释。 ↩︎
+224. 关于此题，请读者参看附录中 F. 焦尔达诺先生提供的宝贵注释。 ↩︎
 225. 见第四章与第五章。 ↩︎
 226. 风化的花岗岩是攀爬的上好岩石，其粗糙的质地使靴底铁钉咬得牢固。但如组成马特洪峰这一巨峰主体的变质片岩之类，岩石本身的质地便几乎毫无价值。 ↩︎
-227. 我这里只指狮口与大塔之间的那段山脊。这些话不适用于更高处的岩石（见第五章）；再往上，岩石重又坚固；更高处（在"肩部"上）又碎裂得厉害；而到了终峰，岩石再度坚固。 ↩︎
+227. 我这里只指狮口与大塔之间的那段山脊。这些话不适用于更高处的岩石（见第五章）；再往上，岩石重又坚固；更高处（在「肩部」上）又碎裂得厉害；而到了终峰，岩石再度坚固。 ↩︎
 228. 《阿尔卑斯山纪行》（*Travels Through the Alps*），第二版第317页。 ↩︎
 229. 其位置见第五章轮廓图右侧的字母F。并见马特洪峰及其冰川地图。 ↩︎
 230. 见第六章。 ↩︎
 231. 见注97。 ↩︎
 232. 许迪的《阿尔卑斯山自然素描》（Tschudi's *Sketches of Nature in the Alps*）。 ↩︎
-233. 金先生在其《阿尔卑斯的意大利山谷》中说："我所藏的那对角*长两英尺*，上面有八道年环。"可见（如果这些环确系年环）角的极限长度在相当年幼时便已达到。 ↩︎
+233. 金先生在其《阿尔卑斯的意大利山谷》中说：「我所藏的那对角*长两英尺*，上面有八道年环。」可见（如果这些环确系年环）角的极限长度在相当年幼时便已达到。 ↩︎
 234. 让·泰拉（Jean Tairraz）是已故阿尔伯特·史密斯那次著名的勃朗峰首登中的领队向导。 ↩︎
 235.
 
 ===Original===
-
 In the autumn of 1892, a young bouquetin (supposed to be about three months old) was captured alive near Mont Collon, and was subsequently bought by M. Joseph Seiler, who kept it in the garden of the Mont Cervin hotel, at Zermatt. This little animal roamed about freely, but did not display extraordinary agility. ↩︎
 236. “Cretinism may be looked upon as being the highest stage of Idiocy, although it differs from it, in having a vitiated state of the body, in conjunction with the loss of the faculties of the mind. Thus it is composed of two distinct elements﻿—the one, Idiocy, the other, bad habit of body.” —﻿Blackie, *On Crétinism*, p. 6 ↩︎
 237. It was stated a few years ago that one in twenty-five of the natives of the Canton Valais (which is chiefly occupied by the valley of the upper Rhône) were cretins. This would give about 3,500 to the canton. At the same time the Valley of Aosta contained about 2,000 cretins. ↩︎
@@ -6436,18 +6169,16 @@ In the autumn of 1892, a young bouquetin (supposed to be about three months old)
 242. Blackie says that “Dr. Mottard mentions the case of a so-called goitre well near St. Julien in Maurienne, the water of which encrusted the trees in the vicinity with lime, and the use of which produced goitre in a couple of months; and he mentions five young men who had voluntarily drunk its water, and produced goitre, in order to be free from military service.”
 
 ===Chinese===
-
-1892年秋，一头小野山羊（推测约三个月大）在蒙科隆峰（Mont Collon）附近被活捉，其后为约瑟夫·塞勒先生（M. Joseph Seiler）买下，养在采尔马特塞尔万峰饭店的花园里。这小家伙四处漫游，倒不见得格外敏捷。 ↩︎
-236. "克汀病可视为愚痴的最高阶段，尽管与之有别：它在心智机能丧失之外，还伴有身体的败坏状态。故由两个不同的要素构成——一是愚痴，二是身体的不良习态。"——布莱基《论克汀病》（Blackie, *On Crétinism*），第6页 ↩︎
+1892年秋，一头小野山羊（推测约三个月大）在蒙科隆峰（Mont Collon）附近被活捉，其后为约瑟夫·赛勒先生（M. Joseph Seiler）买下，养在采尔马特塞尔万峰饭店的花园里。这小家伙四处漫游，倒不见得格外敏捷。 ↩︎
+236. 「克汀病可视为愚痴的最高阶段，尽管与之有别：它在心智机能丧失之外，还伴有身体的败坏状态。故由两个不同的要素构成——一是愚痴，二是身体的不良习态。」——布莱基《论克汀病》（Blackie, *On Crétinism*），第6页 ↩︎
 237. 几年前有说法称，瓦莱州（上罗讷河谷几乎占其全境）每25个当地人中就有一个克汀患者，据此全州约有3,500人。同期奥斯塔河谷约有克汀患者2,000人。 ↩︎
 238. 《阿尔卑斯之旅》，§1033。 ↩︎
 239. 莫法特博士在1870年利物浦英国科学促进会年会上宣读了一篇这方面的论文，其中说到他已查明：在石炭纪地层区甲状腺肿盛行，而在新红砂岩上则不见此病。 ↩︎
 240. 布里扬松是甲状腺肿的地方病区，驻扎该要塞的士兵常暂时染患。沙布朗（布里扬松的一位医生）说，1857年驻防的第34步兵团中，不下二十分之一的士兵在驻防期间得了甲状腺肿。该团来自佩皮尼昂，那里此病并不常见。——《地方性甲状腺肿与克汀病》（*Goître et Crétinisme endemique*），巴黎，1864年，第56页 ↩︎
 241. 本段要义取自《意大利阿尔卑斯俱乐部通报》（*Bollettino del Club Alpino Italiano*），1869年第13期。 ↩︎
-242. 布莱基说："莫塔尔医生提到毛里延圣朱利安附近一口所谓的甲状腺肿井，井水使附近的树木结满石灰垢，饮用两月即生甲状腺肿；他还提到五个青年自愿喝那井水，喝出了甲状腺肿，为的是免服兵役。"
+242. 布莱基说：「莫塔尔医生提到毛里延圣朱利安附近一口所谓的甲状腺肿井，井水使附近的树木结满石灰垢，饮用两月即生甲状腺肿；他还提到五个青年自愿喝那井水，喝出了甲状腺肿，为的是免服兵役。」
 
 ===Original===
-
 Chabrand, in the pamphlet already quoted, says, “It is deplorable that young people who have a swelling of the thyroid gland (in the Briançonnais), far from endeavouring to get rid of it, occupy themselves only with making it bigger, in order to escape military service. Especially as the time of drawing for the conscription approaches, do they use every means supposed to be capable of producing goitre; drink much water, take ‘*courses*’ with burdens” (on their heads?) “and tighten the cravat above the swelling.﻿ ﻿… From 1842 to 1847 inclusive, 91 in 1,000 obtained exemption on account of goitre in the Department of the High Alps.” The same writer placed the number of goitrous persons in France at 450,000, and of cretins at 35,000 to 40,000. ↩︎
 243. “Goitrous persons, exempt from military service, remain in their native districts, marry, and thus cause the disease to become hereditary. If, on the contrary, they were drawn, and were sent into untainted departments (particularly those upon the seacoast), they would return perfectly cured at the expiration of their term of service. Further, if goitrous persons were not exempt, a greater number of healthy individuals would remain at home, would marry, and would become parents of sound and vigorous children.” —﻿Guy and Dagand ↩︎
 244. I am told (in 1893) that cretinism has diminished in the Valley of Aosta of late years, and that the opinion is still entertained that bad ventilation and want of air have much to do with the disease. ↩︎
@@ -6456,30 +6187,26 @@ Chabrand, in the pamphlet already quoted, says, “It is deplorable that young p
 247. Dr.
 
 ===Chinese===
-
-沙布朗在前引小册子里说："可叹的是，（布里扬松地区的）青年人甲状腺一有肿大，非但不设法消去，反而一心把它弄大，以求逃避兵役。尤其临近征兵抽签之时，他们用尽种种据信能造成甲状腺肿的手段：大量喝水，头顶重物'拉练'，还把领巾在肿块上方勒紧。……1842至1847年间，上阿尔卑斯省每千人中有91人因甲状腺肿免役。"同一位作者估计，法国的甲状腺肿患者为450,000人，克汀患者为35,000至40,000人。 ↩︎
-243. "患甲状腺肿者免服兵役，留在本土，娶妻生子，遂使此病成为遗传。反之，若他们应征入伍，被派往无此病的省份（尤其是滨海诸省），服役期满归来时必已痊愈。再者，若甲状腺肿患者不得免役，更多的健康人将留在家乡，成婚，生育健全而壮实的子女。"——居伊与达冈（Guy and Dagand） ↩︎
+沙布朗在前引小册子里说：「可叹的是，（布里扬松地区的）青年人甲状腺一有肿大，非但不设法消去，反而一心把它弄大，以求逃避兵役。尤其临近征兵抽签之时，他们用尽种种据信能造成甲状腺肿的手段：大量喝水，头顶重物『拉练』，还把领巾在肿块上方勒紧。……1842至1847年间，上阿尔卑斯省每千人中有91人因甲状腺肿免役。」同一位作者估计，法国的甲状腺肿患者为450,000人，克汀患者为35,000至40,000人。 ↩︎
+243. 「患甲状腺肿者免服兵役，留在本土，娶妻生子，遂使此病成为遗传。反之，若他们应征入伍，被派往无此病的省份（尤其是滨海诸省），服役期满归来时必已痊愈。再者，若甲状腺肿患者不得免役，更多的健康人将留在家乡，成婚，生育健全而壮实的子女。」——居伊与达冈（Guy and Dagand） ↩︎
 244. 听说（1893年）近年来奥斯塔河谷的克汀病已经减少，且人们依然认为，通风不良、缺乏空气与此病大有关系。 ↩︎
 245. 1869年有人对我讲过这样一个例子：奥斯塔河谷的一个小地产者，有妻室和几个健康的孩子，葡萄接连得了两个好年成。他把收成吃喝精光，不知积攒；随后两年里，生下两个克汀患儿。接着是几个平平的年成，他不得不省吃俭用，又生了几个孩子，个个健康。这对父母显然没有丝毫克汀病的痕迹。 ↩︎
 246. 见克里斯蒂森博士《论酗酒习惯的若干法医学关系》（*On Some of the Medico-Legal Relations of the Habit of Intemperance*），1861年；贾维斯博士《论精神失常的原因》（*On the Causes of Insanity*），1851年；以及《精神病事务委员会报告》。 ↩︎
 247. 布
 
 ===Original===
-
 Blackie gives the remarkable instance of “the island of Medwörth (Niederwörth), near Coblence, where the inhabitants hold no connection with those on shore, and consequently intermarry constantly with one another.” This island, according to Dr. Blackie, had no less than 40 cretins out of a population of 750. ↩︎
 248. The case of the Val Sesia is not strictly in point, since it is not a tributary of the Val d’Aoste, but it may be quoted to show the extent to which this migration goes on. Mr. King says, “The population of the whole Val Sesia being estimated at 35,000, it is evidently utterly unable to maintain a tithe of that number from its own resources. The necessary result is, a regular periodical migration of all the able-bodied and active males, for varying lengths of time, into different parts of Europe.﻿ ﻿… A large number of the towns of Italy and France, as Genoa, Milan, Turin, and even Paris, are supplied with an immense influx of skilled labourers and artificers from these Vals. Some idea of the extent of this migration may be formed from the fact, that 8,000 Val Sesians leave their homes annually, many of them for years.” —﻿*Italian Valleys of the Alps*, p. 373 ↩︎
 249. It may be mentioned, as a link in the evidence, that the Department of the Hautes-Alpes (which contains a prodigious number of cretins) has, according to Chipault, a larger proportion of deaf and dumb persons to its population than any other department of France, viz. 1 in 419. The Department of the Basses Pyrénées comes next, with 1 in 677. ↩︎
 250. “M. Rambuteau (Préfet of the Department of the Simplon, under the first Napoleon) and M. Fodéré assure us, that at the close of last century the number of cretins in the Canton Valais diminished to a very great degree. The former attributed this amelioration to the embankment of the Rhône, and the draining of the marshes; to the clearing of the land; and the consequent changes in the character of the inhabitants, who became more industrious and active, and less given to gluttony and drunkenness. The latter author rather imputed it to the opening of the great pass of the Simplon, and consequent more easy communication with other countries, the people being thus more incited to bestir themselves,” etc.; Blackie, p. 53.
 
 ===Chinese===
-
-莱基举过一个引人注目的例子："科布伦茨（Coblence）附近的梅德沃特岛（Niederwörth），岛上居民与岸上不相往来，因而彼此世代通婚。"据布莱基博士说，该岛750名居民中，克汀患者竟不下40人。 ↩︎
-248. 塞西亚河谷（Val Sesia）的例子并不完全切题，因为它并非奥斯塔河谷的支谷，但不妨引来显示这种移民的规模。金先生说："整个塞西亚河谷人口估计为35,000，显然根本无法靠自身资源养活十分之一。必然的结果是，全部壮健活跃的男子定期外迁，长短不等，散赴欧洲各地。……意大利和法国的许多城市，如热那亚、米兰、都灵、乃至巴黎，都仰赖这些山谷源源涌来的熟练工匠和手艺人。仅举一端，便可想见这种移民的规模：塞西亚河谷每年有8,000人离乡，许多人一去数年。"——《阿尔卑斯的意大利山谷》，第373页 ↩︎
+莱基举过一个引人注目的例子：「科布伦茨（Coblence）附近的梅德沃特岛（Niederwörth），岛上居民与岸上不相往来，因而彼此世代通婚。」据布莱基博士说，该岛750名居民中，克汀患者竟不下40人。 ↩︎
+248. 塞西亚河谷（Val Sesia）的例子并不完全切题，因为它并非奥斯塔河谷的支谷，但不妨引来显示这种移民的规模。金先生说：「整个塞西亚河谷人口估计为35,000，显然根本无法靠自身资源养活十分之一。必然的结果是，全部壮健活跃的男子定期外迁，长短不等，散赴欧洲各地。……意大利和法国的许多城市，如热那亚、米兰、都灵、乃至巴黎，都仰赖这些山谷源源涌来的熟练工匠和手艺人。仅举一端，便可想见这种移民的规模：塞西亚河谷每年有8,000人离乡，许多人一去数年。」——《阿尔卑斯的意大利山谷》，第373页 ↩︎
 249. 还可举一条佐证：据希波（Chipault）的资料，上阿尔卑斯省（克汀患者极多）聋哑人所占人口比例为法国诸省之冠，即419比1。下比利牛斯省次之，为677比1。 ↩︎
-250. "朗布托先生（第一拿破仑时代辛普朗省省长）与福代雷先生向我们保证，上世纪末瓦莱州的克汀患者已大为减少。前者把这一好转归因于罗讷河的筑堤与沼泽的排干、土地的垦辟，以及由此带来的居民习性的改变——他们变得更勤劳活跃，较少沉溺于饕餮酗酒。后者则宁可归因于辛普朗大道的开通，及随之而来的与他国往来的便利，人民由此更受激励而奋发自励"云云；布莱基，第53页。
+250. 「朗布托先生（第一拿破仑时代辛普朗省省长）与福代雷先生向我们保证，上世纪末瓦莱州的克汀患者已大为减少。前者把这一好转归因于罗讷河的筑堤与沼泽的排干、土地的垦辟，以及由此带来的居民习性的改变——他们变得更勤劳活跃，较少沉溺于饕餮酗酒。后者则宁可归因于辛普朗大道的开通，及随之而来的与他国往来的便利，人民由此更受激励而奋发自励」云云；布莱基，第53页。
 
 ===Original===
-
 This testimony, from authors who held totally different opinions as to the origin of cretinism, is strongly confirmatory of the conjecture last advanced. ↩︎
 251. “*Le crétinisme achevé est incurable; l’état physique et intellectuel des crétineux et des demi-crétins est susceptible d’amélioration par un traitement convenable, des soins et l’éducation; mais jamais on ne pourra faire d’eux des hommes complets sous le rapport physique, moral, et intellectuel.*” —﻿Guy and Dagand on *Crétinisme dans le Département de la Haute-Savoie* ↩︎
 252. Great expectations were raised some years ago by the reports of Dr. Guggenbühl, and by those of visitors to his establishment on the Abendberg, at Interlaken; but they have been disappointed, and the institution itself has been closed. ↩︎
@@ -6492,20 +6219,18 @@ This testimony, from authors who held totally different opinions as to the origi
 259.
 
 ===Chinese===
-
 这两位作者对克汀病的成因持截然不同的意见，其证词却有力地印证了刚才提出的那个猜想。 ↩︎
-251. "*完全的克汀病无药可治；半克汀与类克汀者的身体和智力状况，经适当治疗、照料与教育，尚可改善；但无论如何，永远无法使他们在体力、道德和智力上成为完备的人。*"（Le crétinisme achevé est incurable; l'état physique et intellectuel des crétineux et des demi-crétins est susceptible d'amélioration par un traitement convenable, des soins et l'éducation; mais jamais on ne pourra faire d'eux des hommes complets sous le rapport physique, moral, et intellectuel.）——居伊与达冈《上萨瓦省的克汀病》（*Crétinisme dans le Département de la Haute-Savoie*） ↩︎
+251. 「*完全的克汀病无药可治；半克汀与类克汀者的身体和智力状况，经适当治疗、照料与教育，尚可改善；但无论如何，永远无法使他们在体力、道德和智力上成为完备的人。*」（Le crétinisme achevé est incurable; l'état physique et intellectuel des crétineux et des demi-crétins est susceptible d'amélioration par un traitement convenable, des soins et l'éducation; mais jamais on ne pourra faire d'eux des hommes complets sous le rapport physique, moral, et intellectuel.）——居伊与达冈《上萨瓦省的克汀病》（*Crétinisme dans le Département de la Haute-Savoie*） ↩︎
 252. 几年前，古根比尔博士（Dr. Guggenbühl）的报告，以及造访他因特拉肯阿本德贝格山（Abendberg）疗养院的访客们的报道，曾令人寄予厚望；但希望落了空，那家机构本身也已关闭。 ↩︎
 253. 费用由某位不愿留名的善人承担。除这所机构外，奥斯塔还有一座属于圣莫里斯-拉扎尔骑士团（order of St. Maurice et Lazare）的医院，设有克汀患儿病床十二张。 ↩︎
-254. 应当说明，至少有一部分神职人员拒绝为最重的克汀患者证婚。不过我听人说，并非人人如此讲究；又有人告诉我，在奥斯塔河谷克汀患者*从不*合法成婚。我想实情大概是：有的神父谨慎，有的不谨慎。当地人在这件事上的说法如此互相矛盾，以致我去函已故的（奥斯塔的）卡雷尔神父请教。他就*普遍*习俗所作的回答足够明白：——"有些克汀人说话尚见几分灵性，能学会若干真理、以及履行社会义务所必需的一些知识，这类人有时确能成婚。至于智力极迟钝者，则不许其成婚，尽管他们尚能生育——这与其说合乎国法，毋宁说更近乎自然法。"（Il y a des crétins qui parlent avec une certaine intelligence, et qui sont capables d'apprendre quelques vérités et quelques notions nécessaires aux devoirs sociaux. Ceux-ci contractent quelquefois mariage. Quant à ceux qui ont l'intelligence très obtuse, on ne leur permet pas le mariage, quoiqu'ils puissent encore engendrer ce qui tient plus de la loi naturelle que de la loi civile.） ↩︎
+254. 应当说明，至少有一部分神职人员拒绝为最重的克汀患者证婚。不过我听人说，并非人人如此讲究；又有人告诉我，在奥斯塔河谷克汀患者*从不*合法成婚。我想实情大概是：有的神父谨慎，有的不谨慎。当地人在这件事上的说法如此互相矛盾，以致我去函已故的（奥斯塔的）卡雷尔神父请教。他就*普遍*习俗所作的回答足够明白：——「有些克汀人说话尚见几分灵性，能学会若干真理、以及履行社会义务所必需的一些知识，这类人有时确能成婚。至于智力极迟钝者，则不许其成婚，尽管他们尚能生育——这与其说合乎国法，毋宁说更近乎自然法。」（Il y a des crétins qui parlent avec une certaine intelligence, et qui sont capables d'apprendre quelques vérités et quelques notions nécessaires aux devoirs sociaux. Ceux-ci contractent quelquefois mariage. Quant à ceux qui ont l'intelligence très obtuse, on ne leur permet pas le mariage, quoiqu'ils puissent encore engendrer ce qui tient plus de la loi naturelle que de la loi civile.） ↩︎
 255. 关于克汀病的更多资料，见费吕斯（Ferrus）、尼埃普斯（Niepce）、法布尔（Fabre）、塞甘（Séguin）、尼斯特伦（Nystrom）、莫雷尔（Morel）等人的著作。 ↩︎
-256. 人口普查法案辩论中，约翰·卢伯克爵士动议加入"是否与嫡表亲结婚"字样。反对卢伯克爵士动议的人，应读一读希波的《论近亲通婚》（Chipault *Sur les Mariages Consanguines*：巴黎，1863年）。 ↩︎
+256. 人口普查法案辩论中，约翰·卢伯克爵士动议加入「是否与嫡表亲结婚」字样。反对卢伯克爵士动议的人，应读一读希波的《论近亲通婚》（Chipault *Sur les Mariages Consanguines*：巴黎，1863年）。 ↩︎
 257. 德索叙尔，§954、1030。 ↩︎
 258. 见总图。 ↩︎
 259.
 
 ===Original===
-
 I was indebted for this fact to the late Professor Gastaldi. ↩︎
 260. *Revue des Deux Mondes*. ↩︎
 261. *Essai sur les terrains superficiels de la Vallée du Po, extrait du Bulletin de la Société Géologique de France*, 1850. ↩︎
@@ -6516,18 +6241,16 @@ I was indebted for this fact to the late Professor Gastaldi. ↩︎
 266.
 
 ===Chinese===
-
 这一事实承蒙已故的加斯塔尔迪教授（Professor Gastaldi）见告。 ↩︎
 260. 《两世界杂志》（*Revue des Deux Mondes*）。 ↩︎
 261. 《波河谷地表沉积层试论，摘自法国地质学会会刊》（*Essai sur les terrains superficiels de la Vallée du Po, extrait du Bulletin de la Société Géologique de France*），1850年。 ↩︎
-262. 关于现存阿尔卑斯冰川的年均运动，见福布斯的《冰川理论散论》（*Occasional Papers on the Theory of Glaciers*）第193–95页，及《萨瓦阿尔卑斯游记》第二版第86–7页。前一书记述了一只背包坠入冰裂缝十年之后被发现的经过：发现处与失落处的水平距离为4,300英尺，即年均运动430英尺。后一书讲述了找回德索叙尔用过的梯子残骸的始末：那梯子44年间移动了约13,000英尺，即每年295英尺。福布斯说，这两个例子中，前一个的各项细节查证得比后一个确凿。应当指出，那只背包下行时经过了塔雷弗雷冰川（Glacier de Talèfre）著名的"冰瀑"，失落处与发现处的落差为1,145英尺；也就是说，它每前进四英尺便下降一英尺。这种急速的下降无疑加快了塔雷弗雷冰川的运动。另一方面，伊夫雷亚镇（Ivrea）高出海面768英尺（鲍尔测），而昂特雷沃（Entrèves，在勃朗峰脚下）为4,216英尺（米勒测）。可见曾一度覆盖这两处地面（相距约65英里）的冰川，其平均坡降几乎恰好是1比100。这样和缓的坡度则必然减缓冰川的运动。 ↩︎
+262. 关于现存阿尔卑斯冰川的年均运动，见福布斯的《冰川理论散论》（*Occasional Papers on the Theory of Glaciers*）第193–95页，及《萨瓦阿尔卑斯游记》第二版第86–7页。前一书记述了一只背包坠入冰裂缝十年之后被发现的经过：发现处与失落处的水平距离为4,300英尺，即年均运动430英尺。后一书讲述了找回德索叙尔用过的梯子残骸的始末：那梯子44年间移动了约13,000英尺，即每年295英尺。福布斯说，这两个例子中，前一个的各项细节查证得比后一个确凿。应当指出，那只背包下行时经过了塔雷弗雷冰川（Glacier de Talèfre）著名的「冰瀑」，失落处与发现处的落差为1,145英尺；也就是说，它每前进四英尺便下降一英尺。这种急速的下降无疑加快了塔雷弗雷冰川的运动。另一方面，伊夫雷亚镇（Ivrea）高出海面768英尺（鲍尔测），而昂特雷沃（Entrèves，在勃朗峰脚下）为4,216英尺（米勒测）。可见曾一度覆盖这两处地面（相距约65英里）的冰川，其平均坡降几乎恰好是1比100。这样和缓的坡度则必然减缓冰川的运动。 ↩︎
 263. 这还是说得保守了。冰川的厚度在河谷*口门*处便已超过2,000英尺，那里宽达5¼英里。在河谷本身之内，宽度较小，厚度看来远不止2,000英尺。 ↩︎
 264. 拉姆齐教授的论文刊于《地质学会季刊》（*Quarterly Journal Geol. Soc.*），1862年8月。其理论的萌芽见于他的《瑞士与北威尔士的古冰川》（*Old Glaciers of Switzerland and North Wales*），1860年，第86、107、109、110页。 ↩︎
 265. 1864年10月，与1865年4月。 ↩︎
 266.
 
 ===Original===
-
 I shall also occasionally refer to his *Physical Geology and Geography of Great Britain*, and to *Old Glaciers of Switzerland*, etc. ↩︎
 267. *Physical Geology and Geography of Great Britain*, p. 86. ↩︎
 268. *Proc. Geol. Soc.*, Aug. 1862, p. 200. ↩︎
@@ -6563,7 +6286,6 @@ I shall also occasionally refer to his *Physical Geology and Geography of Great 
 298.
 
 ===Chinese===
-
 我还将偶尔援引他的《大不列颠自然地质与地理》（*Physical Geology and Geography of Great Britain*）及《瑞士古冰川》（*Old Glaciers of Switzerland*）等。 ↩︎
 267. 《自然地质与地理》（*Physical Geology and Geography of Great Britain*），第86页。 ↩︎
 268. 《地质学会会刊》（*Proc. Geol. Soc.*），1862年8月，第200页。 ↩︎
@@ -6599,7 +6321,6 @@ I shall also occasionally refer to his *Physical Geology and Geography of Great 
 298.
 
 ===Original===
-
 See Chapter XI. ↩︎
 299. I am, of course, aware that there are glacial deposits in Great Britain, and elsewhere, in which sub-angular and scratched stones are largely in excess of those which are simply angular. The manner in which such deposits were formed is not yet clearly understood. ↩︎
 300. It has been already admitted (Chapter VI, § 5) that the minor asperities of rocks suffer, and may be actually crushed or scraped away. That this happens cannot be doubted, but this (comparatively speaking) speedily comes to an end. It is mere brushing of the surface preparatory to polishing. ↩︎
@@ -6612,20 +6333,18 @@ See Chapter XI. ↩︎
 307. In Greenland I have seen gneiss cracked away from quartz-veins in glaciated rocks, in this manner, to a depth of two inches and more. Where the same veins had been protected from the atmosphere, they were without the little trenches on each side. To the same effect see Geikie “On Modern Denudation,” *Trans. Geol. Soc.
 
 ===Chinese===
-
 见第十一章。 ↩︎
 299. 我当然知道，不列颠及其他地方有些冰碛沉积，其中次棱角状和带擦痕的石块远多于单纯棱角状的。这类沉积的形成方式，目前尚不甚明了。 ↩︎
 300. 第六章§5已经承认，岩石细小的凸起会受损，甚至可能被碾碎或刮去。这一点无可怀疑，但（相对而言）这很快就到了头。那不过是抛光之前对表面的刷磨。 ↩︎
 301. （阿奇博尔德爵士）拉姆齐教授于1891年12月9日去世；据我所知，他始终没有收回或修改关于湖盆成因的意见。 ↩︎
-302. 拉姆齐教授自称是指出这一关联的第一人。达纳教授把这话推得更远：——"还有一件大事，属于各大陆的漂碛纬度带，或许同出一源，那就是海岸上的峡湾河谷——又深又窄、海水灌入的水道，常向内陆伸入五十乃至一百英里。"——《地质学手册》（*Manual of Geology*），1867年，第541页 ↩︎
+302. 拉姆齐教授自称是指出这一关联的第一人。达纳教授把这话推得更远：——「还有一件大事，属于各大陆的漂碛纬度带，或许同出一源，那就是海岸上的峡湾河谷——又深又窄、海水灌入的水道，常向内陆伸入五十乃至一百英里。」——《地质学手册》（*Manual of Geology*），1867年，第541页 ↩︎
 303. 谁只要看一看马坦斯与加斯塔尔迪《地表沉积》（*Terrains Superficiels*）所附的那幅出色地图，立刻便能从冰碛的分布看出：奥斯塔大冰川*到达平原之后便四散铺开*。因此，任何因阻滞而生的*加厚*都无从谈起。不难证明，如今的冰川从狭束处进入开阔处（即河谷放宽之处）时，这种*铺开*是经常发生的。 ↩︎
 304. 如日内瓦湖、纳沙泰尔湖、图恩湖、楚格湖、卢塞恩湖、苏黎世湖、博登湖等湖的湖盆。 ↩︎
 305. 例如，见法夫尔教授关于日内瓦湖的评论，《哲学杂志》，1865年3月。 ↩︎
 306. 例如查尔斯·莱尔爵士。关于苏黎世湖等，见其《人类远古性》（*Antiquity of Man*）第三版第314–16页。 ↩︎
-307. 在格陵兰，我见过冰川作用岩石中的片麻岩这样从石英脉旁裂开，深达两英寸以上。同样的石英脉凡受大气庇护之处，两侧便没有那些小槽。同一效应另见格基"论现代剥蚀"（"On Modern Denudation"），《格拉斯哥地质学会会报》（*Trans. Geol. Soc.
+307. 在格陵兰，我见过冰川作用岩石中的片麻岩这样从石英脉旁裂开，深达两英寸以上。同样的石英脉凡受大气庇护之处，两侧便没有那些小槽。同一效应另见格基「论现代剥蚀」（「On Modern Denudation」），《格拉斯哥地质学会会报》（*Trans. Geol. Soc.
 
 ===Original===
-
 Glasgow*, 1868. ↩︎
 308. “In descending from the summit of the Weisshorn on the 19th of August last I found, near the flanks of one of its glaciers, *a portion of the ice completely roofing a hollow, over which it had been urged without being squeezed into it.*” —﻿Tyndall’s *Mountaineering in 1861*, p. 73. Dr. Tyndall’s testimony is especially valuable, because he is by no means prejudiced in favour of the views which I am supporting. ↩︎
 309. Sir Charles Lyell remarks with much force, in the 6th ed. of his *Elements*, p. 170, “Where opportunities are enjoyed of seeing part of a valley from which a glacier has retreated in historical times, no basin-shaped hollows are conspicuous. Dome-shaped protuberances, the *roches moutonnées*, before described, are frequent; but the converse of them, or cup-and-saucer-shaped cavities, are wanting.” The justness of these observations is undeniable. The perusal of Professor Ramsay’s papers would lead anyone personally unacquainted with glaciated rocks to conclude that the reverse was the case﻿—that saucer-shaped hollows were abundant, or, in other words, that concavities predominated. ↩︎
@@ -6636,18 +6355,16 @@ Glasgow*, 1868. ↩︎
 314. Professor Gastaldi had published the same fact more than twelve years before.
 
 ===Chinese===
-
 Glasgow*），1868年。 ↩︎
-308. "去年8月19日从魏斯峰下山时，我在它一条冰川的侧旁发现，*有一块冰完全架在一个空洞的顶上，它是被推过去盖住洞口的，而不是被挤进去的。*"——廷德尔《1861年登山记》（*Mountaineering in 1861*），第73页。廷德尔博士的证词尤其可贵，因为他绝无偏袒我所持观点之嫌。 ↩︎
-309. 查尔斯·莱尔爵士在其《地质学纲要》（*Elements*）第六版第170页很有力地指出："在有幸见到历史时期内冰川退出的部分河谷之处，不见显著的盆状凹地。前文描述过的穹状隆起——*羊背石*——比比皆是；与之相反的杯盘状凹坑却不见踪影。"这些观察的正确性无可否认。读一读拉姆齐教授的论文，凡不曾亲见冰川作用岩石的人都会得出相反的印象——以为盘状凹地比比皆是，换句话说，凹形占了上风。 ↩︎
-310. 我找不到比这更明白的话了：——"其中大多数位于冰川冰研磨而成的*岩石盆地*中。"这纯属断言；再看看证据。"有时，在岩层的褶曲中（加以岩层扭曲之后、冰期之前的剥蚀），地面较软的部分*可能*被掏挖成盆；但*或许*在更多情况下，它们由冰川冰在*特定区域*上更大的厚度与重量所致——而其所以如此，则出于种种*偶然*，如今往往难寻、甚或无从寻其线索。"——《地质学会会刊》，1862年，第188页 ↩︎
+308. 「去年8月19日从魏斯峰下山时，我在它一条冰川的侧旁发现，*有一块冰完全架在一个空洞的顶上，它是被推过去盖住洞口的，而不是被挤进去的。*」——廷德尔《1861年登山记》（*Mountaineering in 1861*），第73页。廷德尔博士的证词尤其可贵，因为他绝无偏袒我所持观点之嫌。 ↩︎
+309. 查尔斯·莱尔爵士在其《地质学纲要》（*Elements*）第六版第170页很有力地指出：「在有幸见到历史时期内冰川退出的部分河谷之处，不见显著的盆状凹地。前文描述过的穹状隆起——*羊背石*——比比皆是；与之相反的杯盘状凹坑却不见踪影。」这些观察的正确性无可否认。读一读拉姆齐教授的论文，凡不曾亲见冰川作用岩石的人都会得出相反的印象——以为盘状凹地比比皆是，换句话说，凹形占了上风。 ↩︎
+310. 我找不到比这更明白的话了：——「其中大多数位于冰川冰研磨而成的*岩石盆地*中。」这纯属断言；再看看证据。「有时，在岩层的褶曲中（加以岩层扭曲之后、冰期之前的剥蚀），地面较软的部分*可能*被掏挖成盆；但*或许*在更多情况下，它们由冰川冰在*特定区域*上更大的厚度与重量所致——而其所以如此，则出于种种*偶然*，如今往往难寻、甚或无从寻其线索。」——《地质学会会刊》，1862年，第188页 ↩︎
 311. 若干较重要的异议，见罗德里克·默奇森爵士《皇家地理学会会长演说》（1864年）；查尔斯·莱尔爵士的《人类远古性》与《地质学纲要》；斯图德教授的《瑞士湖泊的成因》；法夫尔教授，见《哲学杂志》1865年3月号；以及约翰·鲍尔先生，见《哲学杂志》1863年2月号。 ↩︎
 312. 居约教授注意到，在河谷收窄的地方，擦痕朝河口方向上扬。见加斯塔尔迪的《地表沉积》。 ↩︎
 313. 《哲学杂志》，1864年10月，第305–6页。 ↩︎
 314. 加斯塔尔迪教授早在十二年之前便已发表过同一事实。
 
 ===Original===
-
 “On voit au ravin du torrent de Boriana, qui descend de la tourbière de San-Giovanni, que le terrain glaciare eparpillé supporte la moraine superficielle, et se confond lui-même avec le diluvium Alpin qui repose inférieurement sur le pliocène marin.” —﻿*Terrains Superficiels*, 1850 ↩︎
 315. For route, see Map of the chain of Mont Blanc. ↩︎
 316. The ascent of the Grandes Jorasses was made to obtain a view of the upper part of the Aiguille Verte, and upon that account the westernmost summit (overlooking the Mer de Glace) was selected in preference to the highest one. Both summits are shown upon the accompanying engraving. That on the right is (as it appears to be) the highest. That upon its left is the one which we ascended, and is about 100 feet lower than the other. A couple of days after our ascent, Julien Grange, Henri Grati, Jos. Mar. Perrod, Alexis Clusaz, and Daniel Gex (all of Courmayeur), followed our traces to the summit in order to learn the way. As far as my observation extends, such things are seldom done by money-grasping or spiritless guides, and I have much pleasure in being able to mention their names. The highest point (13,799) was ascended on June 29﻿–﻿30, 1868, by Mr. Horace Walker, with the guides Julien Grange, Melchior Anderegg, and J. Jaun. ↩︎
@@ -6660,10 +6377,9 @@ Glasgow*），1868年。 ↩︎
 322.
 
 ===Chinese===
-
-"在博里亚纳山溪的冲沟里（该溪自圣乔瓦尼泥炭沼下泄），可见散布的冰川沉积承托着表碛，其自身又与下伏于海相上新统之上的阿尔卑斯洪积层融为一体。"（On voit au ravin du torrent de Boriana, qui descend de la tourbière de San-Giovanni, que le terrain glaciare eparpillé supporte la moraine superficielle, et se confond lui-même avec le diluvium Alpin qui repose inférieurement sur le pliocène marin.）——《地表沉积》（*Terrains Superficiels*），1850年 ↩︎
+「在博里亚纳山溪的冲沟里（该溪自圣乔瓦尼泥炭沼下泄），可见散布的冰川沉积承托着表碛，其自身又与下伏于海相上新统之上的阿尔卑斯洪积层融为一体。」（On voit au ravin du torrent de Boriana, qui descend de la tourbière de San-Giovanni, que le terrain glaciare eparpillé supporte la moraine superficielle, et se confond lui-même avec le diluvium Alpin qui repose inférieurement sur le pliocène marin.）——《地表沉积》（*Terrains Superficiels*），1850年 ↩︎
 315. 路线见勃朗峰山链地图。 ↩︎
-316. 登大若拉斯山是为了察看韦尔特峰的上部，因此选中了最西边那座俯临冰海冰川的峰顶，而舍了最高的一座。两座峰顶均见附图。右边那座（看上去也像是）最高；其左边那座便是我们登上的，比另一座约低100英尺。我们登顶两天后，库马约尔的朱利安·格朗热（Julien Grange）、亨利·格拉蒂（Henri Grati）、若瑟·马利·佩罗（Jos. Mar. Perrod）、亚历克西·克吕萨（Alexis Clusaz）与达尼埃尔·热克斯（Daniel Gex）循我们的脚印登上峰顶，为的是认路。据我所知，唯利是图或没骨气的向导很少做这种事，我很乐意在此记下他们的名字。最高点（13,799英尺）于1868年6月29–30日由霍勒斯·沃克先生（Mr. Horace Walker）偕向导朱利安·格朗热、梅尔希奥·安德雷格（Melchior Anderegg）与 J. 雍（J. Jaun）登临。 ↩︎
+316. 登大若拉斯山是为了察看韦尔特峰的上部，因此选中了最西边那座俯临冰海冰川的峰顶，而舍了最高的一座。两座峰顶均见附图。右边那座（看上去也像是）最高；其左边那座便是我们登上的，比另一座约低100英尺。我们登顶两天后，库尔马约的朱利安·格朗热（Julien Grange）、亨利·格拉蒂（Henri Grati）、若瑟·马利·佩罗（Jos. Mar. Perrod）、亚历克西·克吕萨（Alexis Clusaz）与达尼埃尔·热克斯（Daniel Gex）循我们的脚印登上峰顶，为的是认路。据我所知，唯利是图或没骨气的向导很少做这种事，我很乐意在此记下他们的名字。最高点（13,799英尺）于1868年6月29–30日由霍勒斯·沃克先生（Mr. Horace Walker）偕向导朱利安·格朗热、梅尔希奥·安德雷格（Melchior Anderegg）与 J. 雍（J. Jaun）登临。 ↩︎
 317. 在我看来，从意大利费雷河谷南侧的一道峡谷（在拉瓦谢村与普拉泽村之间、高出两村约3,000英尺处）望勃朗峰，是在意大利一侧任何地点所能得到的该山系最美的景致。 ↩︎
 318. 这句提醒并非无因而发。我见过一把锤子，锤头轻轻一敲就掉了下来，只因锤柄被一种别出心裁却全无用处的钉法钉穿了。 ↩︎
 319. 它在图上约占六分之一英寸。我估计它高1,200英尺。米勒上尉的三角测量把山口顶点定为海面以上11,624英尺；我想这略嫌偏高。
@@ -6673,7 +6389,6 @@ Glasgow*），1868年。 ↩︎
 322.
 
 ===Original===
-
 Most of his principal exploits are recorded in the publications of the Alpine Club. ↩︎
 323. Engraved, by permission, from a photograph by Mr. E. Edwards. ↩︎
 324. Admirably rendered in the accompanying drawing by Mr. Cyrus Johnson. The “ripple-marks” are seen in the next engraving in this chapter. ↩︎
@@ -6684,18 +6399,16 @@ Most of his principal exploits are recorded in the publications of the Alpine Cl
 328.
 
 ===Chinese===
-
 他的主要功业大都记载于阿尔卑斯俱乐部的出版物中。 ↩︎
 323. 承蒙许可，据爱德华兹先生（Mr. E. Edwards）的照片制版。 ↩︎
-324. 这段坡在赛勒斯·约翰逊先生（Mr. Cyrus Johnson）的附图中表现得惟妙惟肖。"波痕"见本章下一幅雕版图。 ↩︎
+324. 这段坡在赛勒斯·约翰逊先生（Mr. Cyrus Johnson）的附图中表现得惟妙惟肖。「波痕」见本章下一幅雕版图。 ↩︎
 325. 见阿加西斯，《大西洋月刊》，1863年12月；及 J. 鲍尔先生，《哲学杂志》1857年12月（增刊号）与1859年4月。 ↩︎
-326. 已故校长 J. D. 福布斯是第一个重视冰川带状构造的人。下面的定义辑自其《散论》（*Occasional Papers*）各页。"我无法比把它称作*带状构造*描述得更准确：它由细而薄的蓝色与蓝白色条带或层理构成，看似沿垂直方向贯穿冰体，或者不如说，正是这些条带彼此相叠，构成了冰的整个躯体。这些条带的方向与冰川的走向平行"（第3页）。"在冰川的某些部分，它比别处更为发育。……它穿透冰川的*厚度*，达于极深处，是其最内在构造的一个组成部分"（第5页）。"这些条带的宽度从不足一英寸的若干分之一到数英寸不等"（第8页）。"这一构造在于或多或少完全结晶的冰成平行层相间，常像大理石中的纹理一样整个变薄消失"（第19页）。
- 福布斯的"带状构造"常被其他纹理横着或竖着截断；在我看来，后者与前者的成因显然不同。迄今人们未曾把两者分辨清楚。观察者有时把这一种、有时把那一种、有时把两种都称作"带状构造"。我以为，把福布斯的那种称作"冰川的层状构造"，既方便又恰当。1867年，在北格陵兰雅各布港地区一处冰川的表面，我见到三组纹理以三个不同方向彼此交叉，在冰面上织成十字格或网纹花样。那肯定不是福布斯的构造。 ↩︎
+326. 已故校长 J. D. 福布斯是第一个重视冰川带状构造的人。下面的定义辑自其《散论》（*Occasional Papers*）各页。「我无法比把它称作*带状构造*描述得更准确：它由细而薄的蓝色与蓝白色条带或层理构成，看似沿垂直方向贯穿冰体，或者不如说，正是这些条带彼此相叠，构成了冰的整个躯体。这些条带的方向与冰川的走向平行」（第3页）。「在冰川的某些部分，它比别处更为发育。……它穿透冰川的*厚度*，达于极深处，是其最内在构造的一个组成部分」（第5页）。「这些条带的宽度从不足一英寸的若干分之一到数英寸不等」（第8页）。「这一构造在于或多或少完全结晶的冰成平行层相间，常像大理石中的纹理一样整个变薄消失」（第19页）。
+ 福布斯的「带状构造」常被其他纹理横着或竖着截断；在我看来，后者与前者的成因显然不同。迄今人们未曾把两者分辨清楚。观察者有时把这一种、有时把那一种、有时把两种都称作「带状构造」。我以为，把福布斯的那种称作「冰川的层状构造」，既方便又恰当。1867年，在北格陵兰雅各布港地区一处冰川的表面，我见到三组纹理以三个不同方向彼此交叉，在冰面上织成十字格或网纹花样。那肯定不是福布斯的构造。 ↩︎
 327. 这当然证明所有这些纹理的成因并不都在于层理；但并不能证明（如某些人似乎以为的那样）*所有*纹理都另有成因。 ↩︎
 328.
 
 ===Original===
-
 I believe that I have seen the planes of the original bedding still remaining parallel to the surface in some icebergs floating into Disco Bay, which had come from a glacier at least 20 miles long. If I am not mistaken, this is a most important and significant fact. ↩︎
 329. Sometimes, probably thickened by pressure. ↩︎
 330. I have often seen these veins in icebergs intersecting each other. Dr. Rink has shown this in an illustration in his *Grönland Geographisk og Statistisk*, vol. I, 1852. ↩︎
@@ -6711,7 +6424,6 @@ I believe that I have seen the planes of the original bedding still remaining pa
 339.
 
 ===Chinese===
-
 我相信，在漂进迪斯科湾的一些冰山上，我见过仍然与表面平行的原始层理面，那些冰山来自一条至少20英里长的冰川。如果我没有记错，这是一个极其重要而意味深长的事实。 ↩︎
 329. 有时大约是受压增厚所致。 ↩︎
 330. 我常在冰山上见到这些纹理彼此相交。林克博士在其《格陵兰地理与统计》（*Grönland Geographisk og Statistisk*）第一卷（1852年）的一幅插图里展示了这一点。 ↩︎
@@ -6721,27 +6433,24 @@ I believe that I have seen the planes of the original bedding still remaining pa
 334. 我听说过两位知名登山家，在一惊之下*把含在嘴里的水晶吞了下去*。所幸他们后来都咳了出来。 ↩︎
 335. 韦尔特峰最高处岩石的手标本与花岗岩无从分辨。那种岩石与多朗峰顶的几乎同质，大概是花岗片麻岩。 ↩︎
 336. 韦尔特峰的峰顶是一个雪穹，大得够跳一场四方舞。德鲁瓦峰（Les Droites）之高令我吃惊。米勒上尉定其峰顶为13,222英尺，但我认为它只比韦尔特峰本身略低一点。 ↩︎
-337. 夏莫尼的价目表现在把登此峰的收费定为每名向导4英镑。 ↩︎
+337. 沙莫尼的价目表现在把登此峰的收费定为每名向导4英镑。 ↩︎
 338. 应当说一句，宪警队长就此事向我们致以最客气的歉意，并请我们对为首闹事者提出控告。我们接受了歉意，谢绝了控告。无须赘言，米歇尔·克罗与这场示威无份。
  肯尼迪先生登韦尔特峰的经过，见《阿尔卑斯杂志》第三卷第68–75页。 ↩︎
 339.
 
 ===Original===
-
 Below the second icefall the glacier is completely covered up with moraine matter, and if the *left* bank is followed, one is compelled either to traverse this howling waste or to lose much time upon the tedious and somewhat difficult rocks of Mont Rouge. ↩︎
 340. In glissading an erect position should be maintained, and the point of the alpenstock allowed to trail over the snow. If it is necessary to stop, or to slacken speed, the point is pressed against the slope, as shown in the illustration. ↩︎
 341. Comparison of the Col de Triolet with the Col de Talèfre will show what a great difference in ease there may be between tracks which are nearly identical. For a distance of several miles these routes are scarcely more than half-a-mile apart. Nearly every step of the former is difficult, whilst the latter has no difficulty whatever. The route we adopted over the Col de Talèfre may perhaps be improved. It may be possible to go directly from the head of the Glacier de Triolet to its right bank, and, if so, at least thirty minutes might be saved.
  The following is a list of the so-called passes across the main ridge of the range of Mont Blanc, with the years in which the first passages were effected, so far as I know them:﻿—1. Col de Trélatête (1864), between Aig. du Glacier and Aigs. de Trélatête. 2. Col dit Infranchissable (1870), between the Aigs. de Trélatête and the Aig. de Miage. 3. Col de Miage, between Aig. de Miage and Aig. de Bionnassay. 4. Col du Dôme (1865), over the Dôme du Goûter. 5. Col du Mont Blanc (1868), over Mont Blanc. 6. Col de la Brenva (1865), between Mont Blanc and Mont Maudit. 7. Col de la Tour Ronde (1867), over la Tour Ronde. 8. Col du Géant, between la Tour Ronde and Aigs. Marbrées. 9. Col de Rochefort (1876), between the Aiguilles Marbrées and the Aig. du Géant. 10. Col des Grandes Jorasses (1874), between Mont Mallet and the Grandes Jorasses. 11. Col des Hirondelles (1873), between the Grandes and Petites Jorasses. 12. Col de Leschaux (1877), between the Aig. de l’Éboulement and the Aig. de Leschaux. 13. Col Pierre Joseph (1866), over Aig. de l’Éboulement. 14. Col de Talèfre (1865), between Aigs. Talèfre and Triolet. 15. Col de Triolet (1864), between Aigs. Talèfre and Triolet. 16. Col Dolent (1865), between Aig. de Triolet and Mont Dolent. 17. Col d’Argentière (1861), between Mont Dolent and la Tour Noire. 18.
 
 ===Chinese===
-
 在第二道冰瀑以下，冰川完全被冰碛物质盖住；若沿*左*岸走，人要么横穿这片呼啸的荒原，要么在蒙鲁日那些乏味而颇有难度的岩石上耗去许多时间。 ↩︎
 340. 滑降时应保持身体直立，让登山杖（alpenstock）的尖在雪面上拖行。若必须停下或放慢，便将杖尖抵住坡面，如插图所示。 ↩︎
 341. 把特里奥莱山口与塔雷弗雷山口比较一下，便知道几乎相同的两条路线在难易上可能有多大的差别。在好几英里的一段路上，这两条路线相距不过半英里。前者几乎步步艰难，后者却毫无难处。我们越塔雷弗雷山口所走的路线或许还能改进：也许可以从特里奥莱冰川的源头直接下到它的右岸；若果能如此，至少可省三十分钟。
- 以下是横越勃朗峰山系主山脊的那些所谓山口的清单，并附据我所知的首次穿越年份：——1. 特雷拉泰特山口（1864年），在冰川峰与特雷拉泰特诸峰之间。2. 所谓"不可越"山口（Col dit Infranchissable，1870年），在特雷拉泰特诸峰与米亚日峰之间。3. 米亚日山口（Col de Miage），在米亚日峰与比奥纳塞峰之间。4. 圆顶山口（Col du Dôme，1865年），越古特圆顶。5. 勃朗峰山口（Col du Mont Blanc，1868年），越勃朗峰本体。6. 布伦瓦山口（Col de la Brenva，1865年），在勃朗峰与莫迪峰之间。7. 圆塔山口（Col de la Tour Ronde，1867年），越圆塔峰。8. 巨人山口（Col du Géant），在圆塔峰与大理石诸峰之间。9. 罗什福尔山口（Col de Rochefort，1876年），在大理石诸峰与巨人峰之间。10. 大若拉斯山口（Col des Grandes Jorasses，1874年），在马莱峰与大若拉斯山之间。11. 燕子山口（Col des Hirondelles，1873年），在大若拉斯山与小若拉斯山之间。12. 莱绍山口（Col de Leschaux，1877年），在崩落峰与莱绍峰之间。13. 皮埃尔-约瑟夫山口（Col Pierre Joseph，1866年），越崩落峰。14. 塔雷弗雷山口（Col de Talèfre，1865年），在塔雷弗雷峰与特里奥莱峰之间。15. 特里奥莱山口（Col de Triolet，1864年），在塔雷弗雷峰与特里奥莱峰之间。16. 多朗山口（Col Dolent，1865年），在特里奥莱峰与多朗峰之间。17. 阿尔让蒂埃尔山口（Col d'Argentière，1861年），在多朗峰与黑塔峰之间。18.
+ 以下是横越勃朗峰山系主山脊的那些所谓山口的清单，并附据我所知的首次穿越年份：——1. 特雷拉泰特山口（1864年），在冰川峰与特雷拉泰特诸峰之间。2. 所谓「不可越」山口（Col dit Infranchissable，1870年），在特雷拉泰特诸峰与米亚日峰之间。3. 米亚日山口（Col de Miage），在米亚日峰与比奥纳塞峰之间。4. 圆顶山口（Col du Dôme，1865年），越古特圆顶。5. 勃朗峰山口（Col du Mont Blanc，1868年），越勃朗峰本体。6. 布伦瓦山口（Col de la Brenva，1865年），在勃朗峰与莫迪峰之间。7. 圆塔山口（Col de la Tour Ronde，1867年），越圆塔峰。8. 巨人山口（Col du Géant），在圆塔峰与大理石诸峰之间。9. 罗什福尔山口（Col de Rochefort，1876年），在大理石诸峰与巨人峰之间。10. 大若拉斯山口（Col des Grandes Jorasses，1874年），在马莱峰与大若拉斯山之间。11. 燕子山口（Col des Hirondelles，1873年），在大若拉斯山与小若拉斯山之间。12. 莱绍山口（Col de Leschaux，1877年），在崩落峰与莱绍峰之间。13. 皮埃尔-约瑟夫山口（Col Pierre Joseph，1866年），越崩落峰。14. 塔雷弗雷山口（Col de Talèfre，1865年），在塔雷弗雷峰与特里奥莱峰之间。15. 特里奥莱山口（Col de Triolet，1864年），在塔雷弗雷峰与特里奥莱峰之间。16. 多朗山口（Col Dolent，1865年），在特里奥莱峰与多朗峰之间。17. 阿尔让蒂埃尔山口（Col d'Argentière，1861年），在多朗峰与黑塔峰之间。18.
 
 ===Original===
-
 Col de la Tour Noire (1863), between the Tour Noire and the Aig. d’Argentière. 19. Col du Chardonnet (1863), between Aigs. d’Argentière and Chardonnet. 19. Col du Tour (earlier than 1846), between Aigs. du Chardonnet and du Tour. ↩︎
 342. For routes, see the Map of the Valley of Valpelline. ↩︎
 343. After crossing the Glacier de Breney, we ascended some debris, and then some cliffy ground, to the glacier which surrounds the peak upon the south; bore to the left (that is to the west) and went up the edge of the glacier; and lastly took to the arête of the ridge which descends towards the southwest, and followed it to the summit. ↩︎
@@ -6755,7 +6464,6 @@ Col de la Tour Noire (1863), between the Tour Noire and the Aig. d’Argentière
 351. The Italian Minister.
 
 ===Chinese===
-
 黑塔山口（Col de la Tour Noire，1863年），在黑塔峰与阿尔让蒂埃尔峰之间。19. 沙尔多内山口（Col du Chardonnet，1863年），在阿尔让蒂埃尔峰与沙尔多内峰之间。19. 图尔山口（Col du Tour，早于1846年），在沙尔多内峰与图尔峰之间。 ↩︎
 342. 各路线见瓦尔佩利纳河谷地图。 ↩︎
 343. 越过布雷内冰川（Glacier de Breney）后，我们先登上一些碎屑坡，再上一段峭壁地带，到达环绕该峰南侧的冰川；折向左（即向西），沿冰川边缘上行；最后登上那道向西南下降的山脊的刃脊（arête），循之直上峰顶。 ↩︎
@@ -6769,7 +6477,6 @@ Col de la Tour Noire (1863), between the Tour Noire and the Aig. d’Argentière
 351. 意大利大臣。
 
 ===Original===
-
 Signor Giordano had undertaken the business arrangements for Signor Sella. ↩︎
 352. Peter Taugwalder, the father, is called *old* Peter, to distinguish him from his eldest son, *young* Peter. In 1865 the father’s age was about 45. ↩︎
 353. Brother of the present Marquis of Queensberry. An account of his ascent of the Gabelhorn, on July 7, 1865 (the first made on the Zinal side) was found after his death amongst his papers, and was published in the *Alpine Journal*, vol. II, pp. 221﻿–﻿2. ↩︎
@@ -6780,32 +6487,28 @@ Signor Giordano had undertaken the business arrangements for Signor Sella. ↩�
  Charles Hudson, Vicar of Skillington in Lincolnshire, was considered by the mountaineering fraternity to be the best amateur of his time. He was the organiser and leader of the party of Englishmen who ascended Mont Blanc by the Aig. du Goûter, and descended by the Grands Mulets route, without guides, in 1855.
 
 ===Chinese===
-
-乔达诺先生已为塞拉先生承办了一应事务安排。 ↩︎
+焦尔达诺先生已为塞拉先生承办了一应事务安排。 ↩︎
 352. 为与其长子*小*彼得相区别，父亲彼得·陶格瓦尔德（Peter Taugwalder）被称为*老*彼得。1865年时父亲约四十五岁。 ↩︎
 353. 现任昆斯伯里侯爵之弟。他1865年7月7日登加贝尔峰的记述（首次自齐纳尔一侧所登）在他身后于其文件中发现，刊于《阿尔卑斯杂志》第二卷第221–2页。 ↩︎
 354. 此路线及后文各章提到的其他路线，见马特洪峰及其冰川地图。 ↩︎
-355. T. S. 肯尼迪先生在《阿尔卑斯杂志》第三卷第75–76页谈到这次攀登（我相信是在1865年7月7日）时说，哈多先生从大穆莱山屋到勃朗峰顶用了不到四个半小时，从峰顶下到夏莫尼用了五个小时。 ↩︎
+355. T. S. 肯尼迪先生在《阿尔卑斯杂志》第三卷第75–76页谈到这次攀登（我相信是在1865年7月7日）时说，哈多先生从大穆莱山屋到勃朗峰顶用了不到四个半小时，从峰顶下到沙莫尼用了五个小时。 ↩︎
 356. 两个年轻的陶格瓦尔德是应其父之请作为背夫（porter）带上的，背着足足三天的口粮，以防攀登比我们预想的更费周折。 ↩︎
-357. 记得几年前我同一位知名登山家聊起竞走，冒昧说了一句：日均三十英里的人可以算是好脚力了。"还过得去的脚力，"他说，"*过得去*的脚力。""那怎样才算*好*脚力呢？""好吧，"他答道，"我讲给你听。前些时候，一位朋友和我约好同去瑞士；不久他来信说，应当让我知道，有个年幼体弱的小伙子要随他同行，干不了大事，实际上，他一天最多不过走五十英里！""那位年幼体弱的小伙子后来怎样了？""他还活着。""你那位了不起的朋友是谁？""查尔斯·哈德森。"我有充分理由相信，所说的两位先生*确能*日行五十余英里；但他们是例外，算不得*好*的步行者。
+357. 记得几年前我同一位知名登山家聊起竞走，冒昧说了一句：日均三十英里的人可以算是好脚力了。「还过得去的脚力，」他说，「*过得去*的脚力。」「那怎样才算*好*脚力呢？」「好吧，」他答道，「我讲给你听。前些时候，一位朋友和我约好同去瑞士；不久他来信说，应当让我知道，有个年幼体弱的小伙子要随他同行，干不了大事，实际上，他一天最多不过走五十英里！」「那位年幼体弱的小伙子后来怎样了？」「他还活着。」「你那位了不起的朋友是谁？」「查尔斯·哈德森。」我有充分理由相信，所说的两位先生*确能*日行五十余英里；但他们是例外，算不得*好*的步行者。
  查尔斯·哈德森，林肯郡斯基灵顿的教区牧师，被登山界公认为他那个时代最好的业余登山家。1855年，正是他组织并率领一支英国人队伍，不经向导，由古特峰一侧登上勃朗峰，再循大穆莱路线下山。
 
 ===Original===
-
 His long practice made him surefooted, and in that respect he was not greatly inferior to a born mountaineer. I remember him as a well-made man of middle height and age, neither stout nor thin, with face pleasant﻿—though grave, and with quiet unassuming manners. Although an athletic man, he would have been overlooked in a crowd; and although he had done some of the greatest mountaineering feats which have been done, he was the last man to speak of his own doings. His friend Mr. Hadow was a young man of nineteen, who had the looks and manners of a greater age. He was a rapid walker, but 1865 was his first season in the Alps. Lord Francis Douglas was about the same age as Mr. Hadow. He had had the advantage of several seasons in the Alps. He was nimble as a deer, and was becoming an expert mountaineer. Just before our meeting he had ascended the Ober Gabelhorn (with old Peter Taugwalder and Jos. Viennin), and this gave me a high opinion of his powers; for I had examined that mountain all round, a few weeks before, and had declined its ascent on account of its apparent difficulty.
  My personal acquaintance with Mr. Hudson was very slight﻿—still I should have been content to have placed myself under his orders if he had chosen to claim the position to which he was entitled. Those who knew him will not be surprised to learn that, so far from doing this, he lost no opportunity of consulting the wishes and opinions of those around him. We deliberated together whenever there was occasion, and our authority was recognised by the others. Whatever responsibility there was devolved upon us. I recollect with satisfaction that there was no difference of opinion between us as to what should be done, and that the most perfect harmony existed between all of us so long as we were together. ↩︎
 358. Arrived at the chapel 7:30 a.m.; left it 8:20; halted to examine route 9:30; started again 10:25, and arrived at 11:20 at the cairn made by Mr. Kennedy in 1862 (see Chapter V), marked 3,298 metres upon the Map of the Matterhorn and its Glaciers. Stopped 10 min. here. From the Hörnli to this point we kept, when possible, to the crest of the ridge. The greater part of the way was excessively easy, but there were a few places where the axe had to be used. ↩︎
 359. Thus far the guides did not once go to the front. Hudson or I led, and when any cutting was required we did it ourselves.
 
 ===Chinese===
-
 长年的历练使他脚步稳当，在这方面他不比天生的山民差多少。我记得他是个身材匀称、中等身高与年纪的男子，不胖不瘦，面容愉快——尽管严肃，举止安静谦和。他虽是个运动健将，放进人堆里却不会显眼；他虽完成过一些最了不起的登山壮举，却最不肯谈论自己的作为。他的朋友哈多先生是个十九岁的青年，相貌举止都更显老成。他走路极快，但1865年才是他来阿尔卑斯的第一个季度。弗朗西斯·道格拉斯勋爵与哈多先生年纪相仿，却已有好几个阿尔卑斯季度的历练。他敏捷如鹿，正成为一名娴熟的登山者。就在我们会面之前，他登上了上加贝尔峰（偕老彼得·陶格瓦尔德与若瑟·维安南），这令我对他评价甚高；因为几周前我绕着那座山考察过，因其看上去太难而放弃了攀登。
  我与哈德森先生私交甚浅——但倘若他愿意主张他名分上的地位，我本也乐于听他调度。认识他的人听到下面这一点不会奇怪：他非但没有这样做，反而不错过任何机会征询周围人的意愿与意见。每逢有必要，我们便共同商议，其余的人都承认我们的权威。有什么责任，都落在我们两人肩上。我满意地记得，我们在该做什么上从无分歧，而且在相处的整个期间，我们之间始终融洽无间。 ↩︎
 358. 早晨7时30分抵小教堂；8时20分离开；9时30分停下察看路线；10时25分再启程，11时20分抵达肯尼迪先生1862年所筑石堆（见第五章），在马特洪峰及其冰川地图上标为3,298米。在此停留10分钟。从赫恩利到此处，只要可能我们便走山脊棱线。大半程容易之至，只有几处须用冰镐。 ↩︎
 359. 到此为止，向导们一次也没有走到前面。领路的是哈德森或我，凡须砍台阶，都由我们亲手来干。
 
 ===Original===
-
 This was done to spare the guides, and to show them that we were in earnest. The spot at which we camped was four hours’ walking from Zermatt, and is marked upon the map﻿—**camp** (1865). It was just upon a level with the Furgggrat, and its position is indicated upon the engraving in Chapter XV by a little circular white spot, in a line with the word **camp**. ↩︎
 360. It was originally intended to leave both of the young men behind. We found it difficult to divide the food, and so the new arrangement was made. ↩︎
 361. See Chapter XV. ↩︎
@@ -6814,8 +6517,7 @@ This was done to spare the guides, and to show them that we were in earnest. The
 364. Very few stones fell during the two days I was on the mountain, and none came near us. Others who have followed the same route have not been so fortunate; they may not, perhaps, have taken the same precautions. It is a noteworthy fact, that the lateral moraine of the left bank of the Furgggletscher is scarcely larger than that of the right bank, although the former receives all the debris that falls from the 4,000 feet of cliffs which form the eastern side of the Matterhorn, whilst the latter is fed by perfectly insignificant slopes. Neither of these moraines is large. This is strong evidence that stones do *not* fall to any great extent from the eastern face. The inward dip of the beds retains the detritus in place. Hence the eastern face appears, when one is upon it, to be undergoing more rapid disintegration than the other sides: in reality, the mantle of ruin spares the mountain from farther waste.
 
 ===Chinese===
-
-这是为了省向导的力气，也是让他们知道我们是认真的。我们扎营的地点距采尔马特步行四小时，地图上有标注——**营地**（1865）。它与富尔格岭（Furgggrat）恰好齐平，其位置在第十五章雕版图上以"**营地**"（camp）字样延长线上一个小小的白点标出。 ↩︎
+这是为了省向导的力气，也是让他们知道我们是认真的。我们扎营的地点距采尔马特步行四小时，地图上有标注——**营地**（1865）。它与富尔格岭（Furgggrat）恰好齐平，其位置在第十五章雕版图上以「**营地**」（camp）字样延长线上一个小小的白点标出。 ↩︎
 360. 原本打算把两位年轻人都留在下面。我们发现口粮难以分开，于是改定了这个新办法。 ↩︎
 361. 见第十五章。 ↩︎
 362. 路线见第十五章两幅轮廓图中下面的一幅。 ↩︎
@@ -6823,7 +6525,6 @@ This was done to spare the guides, and to show them that we were in earnest. The
 364. 我在山上的两天里，几乎没有石头坠落，也没有一块落近我们。沿同一路线后走的人便没有这样幸运；他们或许没有采取同样的预防措施。有个值得注意的事实：富尔格冰川左岸的侧碛几乎不比右岸的大，尽管前者承接着马特洪峰东侧4,000英尺峭壁上落下的一切碎屑，而后者不过由全然不起眼的坡面供养。这两道冰碛都不大。这是石头*并不*大量从东面山壁坠落的有力证据。岩层的内倾把碎屑拦在了原地。因此，置身东面山壁之上时，它似乎比其余几面崩解得更快：实际上，这层碎屑的外衣反倒使山体免于进一步的损耗。
 
 ===Original===
-
 Upon the southern side, rocks fall as they are rent off; “each day’s work is cleared away” every day; and hence the faces and ridges are left naked, and are exposed to fresh attacks. ↩︎
 365. The snow seen in the engraving in Chapter XV, half-an-inch below the summit, and a little to its right. ↩︎
 366. This part was less steeply inclined than the whole of the eastern face. ↩︎
@@ -6835,19 +6536,17 @@ Upon the southern side, rocks fall as they are rent off; “each day’s work is
  Whilst we were upon the southern end of the summit-ridge, we paid some attention to the portion of the mountain which intervened between ourselves and the Italian guides. It seemed as if there would not be the least chance for them if they should attempt to storm the final peak directly from the end of the “shoulder.” In that direction cliffs fell sheer down from the summit, and we were unable to see beyond a certain distance.
 
 ===Chinese===
-
-在南侧，岩石一裂开便坠落；"当天的活计当天清走"；因此山面与山脊总是光秃秃的，暴露在新的攻击之下。 ↩︎
+在南侧，岩石一裂开便坠落；「当天的活计当天清走」；因此山面与山脊总是光秃秃的，暴露在新的攻击之下。 ↩︎
 365. 那道雪见第十五章雕版图，在峰顶下方半英寸、略偏其右处。 ↩︎
 366. 这一段的坡度比整个东面山壁都平缓。 ↩︎
 367. 我没有留下所用时间的记录。想必用了一个半小时上下。 ↩︎
 368. 最高点靠近山脊两端。1865年时，北端略高于南端。早年间，卡雷尔与我常互相打趣说，有朝一日登上了顶，恐怕会被峰顶山脊上的一个豁口挡住，到不了那最高的地点——这豁口从泰奥杜尔和布勒伊都望得见（第五章轮廓图上标作D）。它在山下看十分显眼，可真到了峰顶，几乎注意不到它，毫不费力便可跨过。 ↩︎
-369. 我后来从 J.-A. 卡雷尔处得知，他们听见了我们最早的呼喊。那时他们正在西南山脊上、紧挨"领结雪带"处，比我们低*一千二百五十*英尺；直线距离约三分之一英里。 ↩︎
+369. 我后来从 J.-A. 卡雷尔处得知，他们听见了我们最早的呼喊。那时他们正在西南山脊上、紧挨「领结雪带」处，比我们低*一千二百五十*英尺；直线距离约三分之一英里。 ↩︎
 370. 我们出发时，那些人满有把握登得上去，便从帐篷里抽走了一根帐杆。我抗议说这是在招惹天罚；他们还是把杆子拿走了。 ↩︎
-371. 乔达诺先生对结果自然失望，想让众人再度出发。*除让-安托万外，他们全都拒绝。*7月16日，他带着另外三人重新出发，17日先沿西南山脊上行，随后翻到兹穆特即西北一侧，登上了峰顶。18日他回到布勒伊。
- 我们在峰顶山脊南端时，也留意了一下横在我们与意大利向导们之间的那段山体。倘若他们试图从"肩部"尽头正面强攻终峰，看来丝毫没有得手的可能。那个方向上，峭壁从峰顶笔直下坠，超过一定距离我们便什么也看不见了。
+371. 焦尔达诺先生对结果自然失望，想让众人再度出发。*除让-安托万外，他们全都拒绝。*7月16日，他带着另外三人重新出发，17日先沿西南山脊上行，随后翻到茨穆特即西北一侧，登上了峰顶。18日他回到布勒伊。
+ 我们在峰顶山脊南端时，也留意了一下横在我们与意大利向导们之间的那段山体。倘若他们试图从「肩部」尽头正面强攻终峰，看来丝毫没有得手的可能。那个方向上，峭壁从峰顶笔直下坠，超过一定距离我们便什么也看不见了。
 
 ===Original===
-
 There remained the route about which Carrel and I had often talked, namely, to ascend directly at first from the end of the “shoulder,” and afterwards to swerve to the left﻿—that is, to the Z’Mutt side﻿—and to complete the ascent from the northwest. When we were upon the summit we laughed at this idea. The part of the mountain that I have described earlier in this chapter was not easy, although its inclination was moderate. If that slope were made only ten degrees steeper, its difficulty would be greatly increased. To double its inclination would be to make it impracticable. The slope at the southern end of the summit-ridge, falling towards the northwest, was *much* steeper than that over which we passed, and we ridiculed the idea that any person should attempt to ascend in that direction, when the northern route was so easy. Nevertheless, the summit was reached by that route by the undaunted Carrel. From knowing the final slope over which he passed, and from the account of Mr. F. C. Grove﻿—who is the only traveller by whom it has been traversed﻿—I do not hesitate to term the ascent of Carrel and Bich in 1865 the most desperate piece of mountain-scrambling upon record. In 1869 I asked Carrel if he had ever done anything more difficult. His reply was, “Man cannot do anything much more difficult than that!” See Appendix C. ↩︎
 372. The summit-ridge was much shattered, although not so extensively as the southwest and northeast ridges. The highest rock, in 1865, was a block of micaschist, and the fragment I broke off it not only possesses, in a remarkable degree, the *character* of the peak, but mimics, in an astonishing manner, the details of its form. (See illustration in Chapter XXII.) ↩︎
 373. The substance of Chapter XXII appeared in a letter in the *Times*, August 8, 1865. A few paragraphs have now been added, and a few corrections have been made. The former will help to make clear that which was obscure in the original account, and the latter are, mostly, unimportant. ↩︎
@@ -6856,8 +6555,7 @@ There remained the route about which Carrel and I had often talked, namely, to a
 376. Not at all an unusual proceeding, even between born mountaineers. I wish to convey the impression that Croz was using all pains, rather than to indicate inability on the part of Mr. Hadow.
 
 ===Chinese===
-
-剩下的便是卡雷尔与我常常谈起的那条路线：先从"肩部"尽头径直上攀，随后向左——也就是兹穆特一侧——转折，从西北方向完成登顶。我们在峰顶时曾笑话这个念头。我在本章前面描述过的那段山体并不容易，尽管坡度缓和；那面坡若再陡上十度，难度便会大增；坡度若增加一倍，便根本无法通行。峰顶山脊南端朝西北落下的那面坡，比我们走过的地方*陡得多*；想到有人在北线如此易走之时偏要取道那边攀登，我们只觉得可笑。然而，无所畏惧的卡雷尔恰恰从那条路线登上了峰顶。凭我对他所越过的最后那面坡的了解，又凭 F. C. 格罗夫先生（他是唯一走过那段路的旅行者）的记述，我毫不犹豫地把卡雷尔与比什1865年的攀登称为有史以来最拼命的一次山地攀爬。1869年我问卡雷尔，可曾干过比这更难的事。他答道："人干不出比这难多少的事了！"见附录C。 ↩︎
+剩下的便是卡雷尔与我常常谈起的那条路线：先从「肩部」尽头径直上攀，随后向左——也就是茨穆特一侧——转折，从西北方向完成登顶。我们在峰顶时曾笑话这个念头。我在本章前面描述过的那段山体并不容易，尽管坡度缓和；那面坡若再陡上十度，难度便会大增；坡度若增加一倍，便根本无法通行。峰顶山脊南端朝西北落下的那面坡，比我们走过的地方*陡得多*；想到有人在北线如此易走之时偏要取道那边攀登，我们只觉得可笑。然而，无所畏惧的卡雷尔恰恰从那条路线登上了峰顶。凭我对他所越过的最后那面坡的了解，又凭 F. C. 格罗夫先生（他是唯一走过那段路的旅行者）的记述，我毫不犹豫地把卡雷尔与比什1865年的攀登称为有史以来最拼命的一次山地攀爬。1869年我问卡雷尔，可曾干过比这更难的事。他答道：「人干不出比这难多少的事了！」见附录C。 ↩︎
 372. 峰顶山脊破碎得厉害，虽不及西南、东北两道山脊之甚。1865年时最高的岩石是一块云母片岩；我从上面敲下的那块碎片，不仅出奇地具备此峰的*神韵*，连形态的细节也模仿得惟妙惟肖。（见第二十二章插图。） ↩︎
 373. 第二十二章的主体曾以书信形式刊于1865年8月8日的《泰晤士报》。现在增添了几段，并作了若干更正。前者有助于讲清原记述中含混之处，后者多半无关紧要。 ↩︎
 374. 倘若队中成员的本领更均衡些，克罗本应被安排在*最后*。 ↩︎
@@ -6865,7 +6563,6 @@ There remained the route about which Carrel and I had often talked, namely, to a
 376. 即便在天生的山民之间，这也绝非罕见的举动。我想给人留下的印象是：克罗竭尽了全力，而不是说哈多先生无能。
 
 ===Original===
-
 The insertion of the word “absolutely” makes the passage, perhaps, rather ambiguous. I retain it now, in order to offer the above explanation. ↩︎
 377. At the moment of the accident, Croz, Hadow, and Hudson, were close together. Between Hudson and Lord F. Douglas the rope was all but taut, and the same between all the others who were *above*. Croz was standing by the side of a rock which afforded good hold, and if he had been aware, or had suspected, that anything was about to occur, he might and would have gripped it, and would have prevented any mischief. He was taken totally by surprise. Mr. Hadow slipped off his feet on to his back, his feet struck Croz in the small of the back, and knocked him right over, head first. Croz’s axe was out of his reach, and without it he managed to get his head uppermost before he disappeared from our sight. If it had been in his hand I have no doubt that he would have stopped himself and Mr. Hadow.
  Mr. Hadow, at the moment of the slip, was not occupying a bad position. He could have moved either up or down, and could touch with his hand the rock of which I have spoken. Hudson was not so well placed, but he had liberty of motion. The rope was not taut from him to Hadow, and the two men fell ten or twelve feet before the jerk came upon him. Lord F. Douglas was not favourably placed, and could neither move up nor down. Old Peter was firmly planted, and stood just beneath a large rock which he hugged with both arms. I enter into these details to make it more apparent that the position occupied by the party at the moment of the accident was not by any means excessively trying. We were compelled to pass over the exact spot where the slip occurred, and we found﻿—even with shaken nerves﻿—that *it* was not a difficult place to pass. I have described the *slope generally* as difficult, and it is so undoubtedly to most persons; but it must be distinctly understood that Mr. Hadow slipped at a comparatively easy part. ↩︎
@@ -6874,8 +6571,7 @@ The insertion of the word “absolutely” makes the passage, perhaps, rather am
 380. See Frontispiece. I paid very little attention to this remarkable phenomenon, and was glad when it disappeared, as it distracted our attention.
 
 ===Chinese===
-
-如今看来，加进"绝对地"一词或许使这段话有些含混。我保留原词，正是为了给出上述解释。 ↩︎
+如今看来，加进「绝对地」一词或许使这段话有些含混。我保留原词，正是为了给出上述解释。 ↩︎
 377. 出事的一刻，克罗、哈多与哈德森彼此挨得很近。哈德森与弗朗西斯·道格拉斯勋爵之间的绳已近乎绷直，*上方*其余诸人之间也是如此。克罗站在一块抓握得牢的岩石旁；倘若他察觉或疑心要出事，他本可以也必定会抓住它，止住任何祸事。他全然措手不及。哈多先生双足打滑，仰面跌倒，双脚撞在克罗的后腰上，把他头朝下整个撞了下去。克罗的冰镐够不着；但没有它，他还是在从我们视线中消失之前挣成了头朝上。倘若镐在他手里，我不怀疑他本可以稳住自己与哈多先生。
  滑倒的一刻，哈多先生所处的位置并不算糟。他上下都能挪动，手能摸到我说的那块岩石。哈德森的位置差些，但行动自由。从他到哈多之间的绳并未绷紧，两人坠落了十来英尺，拽劲才传到他身上。弗朗西斯·道格拉斯勋爵的位置不好，上下都动不得。老彼得站得牢靠，正立在一块大岩石下面，双臂紧抱着它。我细说这些，是为了更清楚地表明：出事那一刻全队所处的位置绝不算特别凶险。我们后来不得不从滑倒发生的准确地点经过，发现——纵然心惊胆战——*那并不是一处难过的地方*。我把*这道坡整体*描述为艰难，对多数人也确实如此；但必须明白：哈多先生是在相对好走的一段滑倒的。 ↩︎
 378. 或者更准确地说，我们竭尽全力抓牢了。已经来不及变换位置。 ↩︎
@@ -6883,19 +6579,16 @@ The insertion of the word “absolutely” makes the passage, perhaps, rather am
 380. 见卷首图。对这一奇景我几乎无心细看；它分散我们的注意力，它一消失我反倒高兴。
 
 ===Original===
-
 Under ordinary circumstances I should have felt vexed afterwards at not having observed with greater precision an occurrence so rare and so wonderful. I can add very little about it to that which is said above. The sun was directly at our backs; that is to say, the fog-bow was opposite to the sun. The time was 6:30 p.m. The forms were at once tender and sharp; neutral in tone; were developed gradually, and disappeared suddenly. The mists were light (that is, not dense), and were dissipated in the course of the evening.
 
 Fog-bow.
 
 ===Chinese===
-
 换了寻常情形，事后我定会懊悔没有更精确地观察这样罕见而奇妙的一幕。关于它，我在上文之外几乎无可补充。太阳正在我们背后；也就是说，雾虹在太阳对面。时间是下午6时30分。那几个身影既柔和又锐利；色调中性；渐渐显形，又倏然隐去。薄雾很轻（即不浓），当晚便消散了。
 
 雾虹。
 
 ===Original===
-
 It has been suggested that the crosses are incorrectly figured in the Frontispiece, and that they were probably formed by the intersection of other circles or ellipses, as shown in the annexed diagram. I think this suggestion is very likely correct; but I have preferred to follow my original memorandum.
  In Parry’s *Narrative of an Attempt to Reach the North Pole*, 4to, 1828, there is, at pp. 99﻿–﻿100, an account of the occurrence of a phenomenon analogous to the above-mentioned one. “At half-past five p.m. we witnessed a very beautiful natural phenomenon. A broad white fog-bow first appeared opposite to the sun, as was very commonly the case,” etc. I follow Parry in using the term fog-bow.
  It may be observed that, upon the descent of the Italian guides (whose expedition is noticed in note 371, and again in the Appendix), upon July 17th, 1865, the phenomenon commonly termed the Brocken was observed. The following is the account given by the Abbé Amé Gorret in the *Feuille d’Aoste*, October 31, 1865:﻿—“Nous étions sur l’épaule” (the “shoulder”) “*quand nous remarquâmes un phénomène qui nous fit plaisir; le nuage était très-dense du côté de Valtornanche, c’était serein en Suisse; nous nous vîmes au milieu d’un cercle aux couleurs de l’arc-en-ciel; ce mirage nous formait à tous une couronne au milieu de laquelle nous voyions notre ombre.*” This occurred at about 6:30 to 7 p.m., and the Italians in mention were at about the same height as ourselves﻿—namely, 14,000 feet. ↩︎
@@ -6910,10 +6603,9 @@ It has been suggested that the crosses are incorrectly figured in the Frontispie
 389.
 
 ===Chinese===
-
 有人提出，卷首图中那些十字画得不对，它们或许是由别的圆或椭圆相交而成，如附图所示。我认为这个意见很可能对；但我宁愿遵循自己的原始备忘录。
- 在帕里的《北极探险纪事》（*Narrative of an Attempt to Reach the North Pole*，四开本，1828年）第99–100页，记有与上述类似的一次现象。"下午五点半，我们目睹了一幕极美的自然奇观。先是太阳对面出现一道宽阔的白色雾虹，这是常有的事"云云。"雾虹"一词即循帕里之例。
- 还可指出：1865年7月17日意大利向导们下山之时（其远行见注371及附录），有人看到了通常称作"布罗肯现象"的奇观。阿梅·戈雷神父在1865年10月31日《奥斯塔新闻报》（*Feuille d'Aoste*）上的记述如下：——"我们当时正在'肩部'（l'épaule）上，*忽然注意到一件令我们欣喜的现象：瓦尔托尔嫩克一侧云极浓，瑞士一侧却一片晴朗；我们看见自己置身于一个彩虹色的圆圈中央；这一幻景给我们每个人都戴上一顶王冠，王冠中央映着我们的影子。*"这大约发生在下午6时30分至7时之间；所说的意大利人所在高度与我们大致相同——即14,000英尺。 ↩︎
+ 在帕里的《北极探险纪事》（*Narrative of an Attempt to Reach the North Pole*，四开本，1828年）第99–100页，记有与上述类似的一次现象。「下午五点半，我们目睹了一幕极美的自然奇观。先是太阳对面出现一道宽阔的白色雾虹，这是常有的事」云云。「雾虹」一词即循帕里之例。
+ 还可指出：1865年7月17日意大利向导们下山之时（其远行见注371及附录），有人看到了通常称作「布罗肯现象」的奇观。阿梅·戈雷神父在1865年10月31日《奥斯塔新闻报》（*Feuille d『Aoste*）上的记述如下：——「我们当时正在』肩部'（l'épaule）上，*忽然注意到一件令我们欣喜的现象：托尔南什一侧云极浓，瑞士一侧却一片晴朗；我们看见自己置身于一个彩虹色的圆圈中央；这一幻景给我们每个人都戴上一顶王冠，王冠中央映着我们的影子。*」这大约发生在下午6时30分至7时之间；所说的意大利人所在高度与我们大致相同——即14,000英尺。 ↩︎
 381. 他们此前一直随弗·道格拉斯勋爵同行、受其雇用，故把他当作雇主，认为他对他们负有责任。 ↩︎
 382. 系照原始备忘录迻录。 ↩︎
 383. 此后只要我们还在一处，除非绝对必要，我也不与他们说话。 ↩︎
@@ -6925,7 +6617,6 @@ It has been suggested that the crosses are incorrectly figured in the Frontispie
 389.
 
 ===Original===
-
 I was one hundred feet or more from the others whilst they were being tied up, and am unable to throw any light on the matter. Croz and old Peter no doubt tied up the others. ↩︎
 390. This is not the only occasion upon which M. Clemenz (who presided over the inquiry) failed to give up answers that he promised. It is greatly to be regretted that he did not feel that the suppression of the truth was equally against the interests of travellers and of the guides. If the men were untrustworthy, the public should have been warned of the fact; but if they were blameless, why allow them to remain under unmerited suspicion?
  Old Peter Taugwalder laboured for a long time under an unjust accusation. Notwithstanding repeated denials, even his comrades and neighbours at Zermatt persisted in asserting or insinuating that he *cut* the rope which led from him to Lord Francis Douglas. In regard to this infamous charge, I say that he *could* not do so at the moment of the slip, and that the end of the rope in my possession shows that he did not do so beforehand. There remains, however, the suspicious fact that the rope which broke was the thinnest and weakest one that we had. It is suspicious, because it is unlikely that any of the four men in front would have selected an old and weak rope when there was abundance of new, and much stronger, rope to spare; and, on the other hand, because if Taugwalder thought that an accident was likely to happen, it was to his interest to have the weaker rope where it was placed.
@@ -6935,17 +6626,15 @@ I was one hundred feet or more from the others whilst they were being tied up, a
 393. At the instance of Mr. Alfred (now Mr.
 
 ===Chinese===
-
 他们被打结的时候，我离他们有一百多英尺，无法就此事提供任何线索。无疑是为众人打结的是克罗与老彼得。 ↩︎
 390. 克莱蒙先生（主持那次调查的人）答应交出的答复，不止一次没有兑现。他竟不觉得隐瞒真相同样有损旅行者与向导双方的利益，深为可惜。倘若那些人不可信任，本应公告周知；倘若他们清白无辜，又何必让他们长蒙不白之冤？
  老彼得·陶格瓦尔德曾在不实的罪名下苦熬了多年。尽管他一再否认，连他在采尔马特的同伴和邻居都坚持断言或影射：他*割断*了那根从他自己通到弗朗西斯·道格拉斯勋爵的绳。对这一卑劣的指控，我要说：滑倒的一瞬，他*不可能*下手；我手中所存的绳头表明，他事先也没有割。然而仍有一个可疑的事实：断掉的那根绳，是我们所有绳中最细最弱的一根。其可疑在于：前面四人中无论谁，在备有大量崭新且结实得多的绳索时，都不至于挑一根旧的弱绳；而另一方面，倘若陶格瓦尔德料到要出事，把弱绳放在那个位置对他有利。
  我乐于得知，他对所质问题的回答是令人满意的。他在关键时刻的作为，不仅作为一项力气的壮举堪称奇迹，而且时机拿捏得恰到好处，令人叹服。他后来离开采尔马特，在美国隐居了几年，最终回到故乡的河谷，1888年7月11日在黑湖（Schwarzsee）猝然去世。 ↩︎
-391. 他们走的是地图上标出的路线，下山时一度因一座冰塔的崩落而陷于大险。他们所承活的艰难，参看第六章便可想见。 ↩︎
+391. 他们走的是地图上标出的路线，下山时一度因一座冰塔的崩落而陷于大险。他们所承受的艰难，参看第六章便可想见。 ↩︎
 392. 这一队或后来的某一队发现了一只衣袖。此外再未发现任何痕迹。 ↩︎
 393. 这件事由阿尔弗雷德
 
 ===Original===
-
 Justice) Wills, a subscription list was opened for the benefit of the sisters of Michel Croz, who had been partly dependent upon his earnings. In a short time more than £280 were raised. This was considered sufficient, and the list was closed. The proceeds were invested in French Rentes (by Mr. William Mathews), at the recommendation of M. Dupui, at that time Maire of Chamounix. ↩︎
 394. See Chapter IV. ↩︎
 395. See Chapter VII. ↩︎
@@ -6967,34 +6656,26 @@ Justice) Wills, a subscription list was opened for the benefit of the sisters of
 
 ===Chinese===
 
-·威尔斯先生（即今威尔斯大法官）发起：为米歇尔·克罗的姐妹们开列了一份认捐单——她们的一部分生计原仰赖于他。不久便筹得280余英镑，众人认为已足，遂行截止。该款经当时夏莫尼镇长迪皮先生建议，由威廉·马修斯先生购置了法国公债。 ↩︎
+·威尔斯先生（即今威尔斯大法官）发起：为米歇尔·克罗的姐妹们开列了一份认捐单——她们的一部分生计原仰赖于他。不久便筹得280余英镑，众人认为已足，遂行截止。该款经当时沙莫尼镇长迪皮先生建议，由威廉·马修斯先生购置了法国公债。 ↩︎
 394. 见第四章。 ↩︎
 395. 见第七章。 ↩︎
 396. 马尔特-布伦《旅行纪年》（*Annales des Voyages*），1869年4月。 ↩︎
-397. 终峰上的一个地点，约在"肩部"与峰顶的正中途。 ↩︎
+397. 终峰上的一个地点，约在「肩部」与峰顶的正中途。 ↩︎
 398. 我们在这里接着讲述1865年7月11日从布勒伊出发的那些意大利人的行止。见第二十章。 ↩︎
 399. 以上种种细节是 J.-A. 卡雷尔向我讲述的。 ↩︎
 400. 下面的详情取自阿梅·戈雷神父的记述（刊于1865年10月《奥斯塔新闻报》），那些人返回时他正在布勒伊。 ↩︎
 401. 见附录D，尝试第1号。 ↩︎
-402. 这些名称，连同"大阶梯""狮口""狮首""烟囱"等等，都是卡雷尔和我依据岩壁与他物之间真实或假想的相似之处，给各处起的名字。有几个词出自笔者，但主要得归功于 J.-A. 卡雷尔的巧思。 ↩︎
+402. 这些名称，连同「大阶梯」「狮口」「狮首」「烟囱」等等，都是卡雷尔和我依据岩壁与他物之间真实或假想的相似之处，给各处起的名字。有几个词出自笔者，但主要得归功于 J.-A. 卡雷尔的巧思。 ↩︎
 403. 此点在第四章两幅轮廓图下面一幅上，以红色字母E标出。 ↩︎
 404. 我见过一百多英尺长的冰凌挂在马特洪峰峰顶附近的岩石上。 ↩︎
 405. 这是神父的原话。我想他的意思是*比较*容易。 ↩︎
 406. 一队人马的步速，取决于其中最弱的一员。 ↩︎
 407. 见第五章与第六章。 ↩︎
-408. 一道向兹穆特冰川下降的山脊。 ↩︎
+408. 一道向茨穆特冰川下降的山脊。 ↩︎
 409. 承蒙许可，据塞拉先生的照片制版。 ↩︎
-410. 只有约瑟夫与皮埃尔·马基尼亚兹二人继续上攀；其余的人已经受够，折返了。应当指出，在这些人在此之前，J.-A. 卡雷尔等人已把绳固定在从山下直到"肩部"的*所有*难点之上。这便解释了他们何以能在早年极难对付的地面上走得如此轻快。
- 那位年轻女子宣称，攀登（就她所到的高度而言）不过是小事一桩，或说了类似的话；倘若她试着在1862年之前到达同样的高度，看法大概会大不相同。 ↩︎
-411. 其位置在马特洪峰及其冰川地图上有标注（**Cab. S.A.C.**，瑞士阿尔卑斯俱乐部小屋）。《马特洪峰之登》中载有它的一幅视图。 ↩︎
-412. 赫恩利山脊上小屋的位置，在马特洪峰及其冰川地图上以"Cabane"（小屋）字样标出。 ↩︎
-413. 这份清单无法续到更晚的日期。登顶次数成倍增多，登顶者往往姓名不传。
- 1892年9月24日《日内瓦电讯报》称，此前一个星期天，峰顶上有游客二十三名，其中一位是王室亲王。 ↩︎
-414. 乔达诺先生全程携带水银气压计，频频读数。他的观测使我能定出历次登峰尝试所达的高度，以及全书反复提到的山上的各地点。1868年他在峰顶留下一支最低温度计。1869年7月，J.-A. 卡雷尔将其找回，读数仅为冰点以下华氏9度。人们以为它靠深厚的积雪覆盖免受了冬寒。这个解释很难令人满意。 ↩︎
-415. 上面几段摘自《阿尔卑斯杂志》第九卷第374–77页。对于主编附于其后的下面这段话，我完全赞同。"据此记述的事实，只能得出一个判断。面对希斯教授对布兰特申当夜状况的描述，他的种种辩解全然站不住脚。选取一条路线，使最近的救援（按队伍的脚程）相距由8小时变成19½小时，或许只是可悲的判断失误；但决意把病人独自留下，则显示出不可饶恕的凉薄。任何旅行者或向导，在没有丝毫必要压力的情况下，把一个病人留在海面以上13,000英尺、没有柴火的小屋里，让他挨过三十多个小时确凿无疑的孤绝，这永远是一件深可痛憾的事。
+410. 只有约瑟夫与皮埃尔·马基尼亚兹二人继续上攀；其余的人已经受够，折返了。应当指出，在他们到来之前，J.-A. 卡雷尔等人已把绳固定在从山下直到「肩部」的*所有*难点之上。这便解释了他们何以能在早年极难对付的地面上走得如此轻快。
 
 ===Original===
-
 The young woman declared that the ascent (as far as she went) was a trifle, or used words to that effect; if she had tried to get to the same height before 1862, she would probably have been of a different opinion. ↩︎
 411. This is marked on the Map of the Matterhorn and its Glaciers (**Cab. S.A.C.**). A view of it was given in *The Ascent of the Matterhorn*. ↩︎
 412. The position of the hut on the Hörnli ridge is marked by the word **Cabane** on the Map of the Matterhorn and its Glaciers. ↩︎
@@ -7005,19 +6686,15 @@ The young woman declared that the ascent (as far as she went) was a trifle, or u
 
 ===Chinese===
 
-毫无疑问，在这样的境况下抛下布兰特申，公然违背了一切有荣誉感的登山活动的第一条传统——正是凭借这条传统，队伍中的每一成员，无论向导还是登山者，在危险与困厄中都惯于指望同伴的支援。" ↩︎
-416. 马默里先生的描述见《阿尔卑斯杂志》第九卷第458–62页。 ↩︎
-417. 见《阿尔卑斯杂志》第九卷第449–58页。 ↩︎
-418. 《阿尔卑斯杂志》第九卷，第366页。 ↩︎
-419. 下面一段取自《阿尔卑斯杂志》第十三卷第399–400页。1887年8月3日，G. 拉默先生与 A. 洛里亚先生"不带向导，凌晨1时45分自斯托克耶小屋出发，尝试取彭霍尔路线登马特洪峰。他们到达离峰顶不远的一点，但午后1时因岩石结冰被迫折返。下午5时30分或6时，横越彭霍尔雪槽（couloir）时，他们被一场雪崩带落。洛里亚先生脑震荡，右腿踝部上方骨折，双脚冻伤，昏迷不醒。拉默先生踝伤严重，把朋友拖上一块岩石，脱下自己的外衣给他盖上，随后前去求援。斯托克耶小屋空无一人，他只得一路爬下到施塔费尔高山牧场，从那里向采尔马特发出音信。一支救援队上山，于8月4日上午7时30分左右赶到洛里亚先生身边。他仍昏迷不醒，谵妄之中已把自己的衣服剥光。"这场疯狂历险的详情，见《阿尔卑斯杂志》第十三卷第550–53页。 ↩︎
-420. 见《阿尔卑斯杂志》第十三卷第95–110页及第166–71页。 ↩︎
-421. 他的确切出生日期似已不可考。1829年1月17日，他在瓦尔托尔嫩克的圣安托万教堂受洗。 ↩︎
-422. 布勒伊的客栈老板佩拉尔多先生说，8月25日（下山的那天）全天都有一支救援队整装待发，只因风暴太烈而未能出发。 ↩︎
-423. 见《赤道大安第斯山纪行》（*Travels Amongst the Great Andes of the Equator*），1892年。 ↩︎
-424. 西尼加利亚先生在致友人的一封信里（承他允准引用）写道："我不试图向你诉说卡雷尔之死带给我的深切悲痛。他是在救了我之后坠落的，任何向导所能做的，都不会超过他所做的。"
+ 那位年轻女子宣称，攀登（就她所到的高度而言）不过是小事一桩，或说了类似的话；倘若她试着在1862年之前到达同样的高度，看法大概会大不相同。 ↩︎
+411. 其位置在马特洪峰及其冰川地图上有标注（**Cab. S.A.C.**，瑞士阿尔卑斯俱乐部小屋）。《马特洪峰之登》中载有它的一幅视图。 ↩︎
+412. 赫恩利山脊上小屋的位置，在马特洪峰及其冰川地图上以「Cabane」（小屋）字样标出。 ↩︎
+413. 这份清单无法续到更晚的日期。登顶次数成倍增多，登顶者往往姓名不传。
+ 1892年9月24日《日内瓦电讯报》称，此前一个星期天，峰顶上有游客二十三名，其中一位是王室亲王。 ↩︎
+414. 焦尔达诺先生全程携带水银气压计，频频读数。他的观测使我能定出历次登峰尝试所达的高度，以及全书反复提到的山上的各地点。1868年他在峰顶留下一支最低温度计。1869年7月，J.-A. 卡雷尔将其找回，读数仅为冰点以下华氏9度。人们以为它靠深厚的积雪覆盖免受了冬寒。这个解释很难令人满意。 ↩︎
+415. 上面几段摘自《阿尔卑斯杂志》第九卷第374–77页。对于主编附于其后的下面这段话，我完全赞同。「据此记述的事实，只能得出一个判断。面对希斯教授对布兰特申当夜状况的描述，他的种种辩解全然站不住脚。选取一条路线，使最近的救援（按队伍的脚程）相距由8小时变成19½小时，或许只是可悲的判断失误；但决意把病人独自留下，则显示出不可饶恕的凉薄。任何旅行者或向导，在没有丝毫必要压力的情况下，把一个病人留在海面以上13,000英尺、没有柴火的小屋里，让他挨过三十多个小时确凿无疑的孤绝，这永远是一件深可痛憾的事。
 
 ===Original===
-
 There can be no doubt that the desertion of Brantschen under such circumstances was a flagrant breach of the first tradition of all honourable mountaineering﻿—the tradition, by virtue of which every member of a party, guide or mountaineer, has been accustomed in danger or distress to count on the support of his comrades.” ↩︎
 416. Mr. Mummery’s description will be found in the *Alpine Journal*, vol. IX, pp. 458﻿–﻿62. ↩︎
 417. See *Alpine Journal*, vol. IX, pp. 449﻿–﻿58. ↩︎
@@ -7031,23 +6708,18 @@ There can be no doubt that the desertion of Brantschen under such circumstances 
 
 ===Chinese===
 
-沙尔勒·戈雷通过他的兄弟（神父）写信给我，说他完全赞同西尼加利亚先生的话，并补充道："只要能救他的命，我们情愿舍出自己的命。"
- 让-安托万死在"小阶梯"脚下。8月26日，他的遗体被抬到布勒伊，29日安葬于瓦尔托尔嫩克。1893年7月初，在他咽气之处立起一座铁十字架，费用由西尼加利亚先生承担，他还亲自偕沙尔勒·戈雷前去监督竖立。 ↩︎
-425. 1893年，东面山壁上的旧小屋积满了冰，无法使用。 ↩︎
-426. 小屋由弗朗茨·比纳及其儿子恢复。它比赫恩利山脊上的小屋高420英尺。 ↩︎
-427. 1887年7月，J. B. 马基尼亚兹、J. B. 佩吕凯与 J. 艾莫诺又发现了一条路线，它斜着攀上面对布勒伊的绝壁（precipice），比登终峰的其他路线更偏南偏东。 ↩︎
-428. 拟连通布宜诺斯艾利斯与瓦尔帕莱索的跨安第斯铁路，其上段拟采用阿布特*系统*（Système Abt）。 ↩︎
-429. 单程运行时间*无论上下*均为2小时40分。不过其中相当一部分耗在各站停靠上。上陡坡时，车速降至每小时四英里以下。*下坡*极为谨慎；在装*齿轨*（crémaillère）的区段，列车很少快过每小时三英里。 ↩︎
-430. 这次以及此后某次攀登虽只各记一天，我有理由相信，迄今所有的登顶都用了两天或更多天。 ↩︎
-431. "这种花岗岩质岩石主要见于狮口之下峰体的西麓，东侧则全然不见；在东侧，它似乎过渡为滑石片麻岩。"（Cette roche granitoïde paraît surtout à la base ouest du pic sous le col du Lion tandis qu'elle ne paraît pas du tout sur le flanc est où elle paraît passer au gneiss talqueux.） ↩︎
-432. "在周围多处地方，这一含钙岩带呈现出白云岩、喀格纽勒岩、石膏与石英岩的岩层与透镜体。"（En plusieurs localités des environs, cette zone calcarifère présente des bancs et des lentilles de dolomie, de cargueule de gypse et de quartzites.） ↩︎
-433. 见瓦尔佩利纳等处地图。 ↩︎
-434. 上文称作瓦尔佩利纳冰川的那条冰川，在瑞士政府地图上今名"扎德赞上冰川"（Haut Glacier de Za-de-Zan）。 ↩︎
-435. 在马特洪峰及其冰川地图上标注为**营地**（1866）。 ↩︎
-436. 探坑的位置约在白峰与今称瓦尔佩利纳峰之点（3,813米）的正中途。
+毫无疑问，在这样的境况下抛下布兰特申，公然违背了一切有荣誉感的登山活动的第一条传统——正是凭借这条传统，队伍中的每一成员，无论向导还是登山者，在危险与困厄中都惯于指望同伴的支援。」 ↩︎
+416. 马默里先生的描述见《阿尔卑斯杂志》第九卷第458–62页。 ↩︎
+417. 见《阿尔卑斯杂志》第九卷第449–58页。 ↩︎
+418. 《阿尔卑斯杂志》第九卷，第366页。 ↩︎
+419. 下面一段取自《阿尔卑斯杂志》第十三卷第399–400页。1887年8月3日，G. 拉默先生与 A. 洛里亚先生「不带向导，凌晨1时45分自斯托克耶小屋出发，尝试取彭霍尔路线登马特洪峰。他们到达离峰顶不远的一点，但午后1时因岩石结冰被迫折返。下午5时30分或6时，横越彭霍尔雪槽（couloir）时，他们被一场雪崩带落。洛里亚先生脑震荡，右腿踝部上方骨折，双脚冻伤，昏迷不醒。拉默先生踝伤严重，把朋友拖上一块岩石，脱下自己的外衣给他盖上，随后前去求援。斯托克耶小屋空无一人，他只得一路爬下到施塔费尔高山牧场，从那里向采尔马特发出音信。一支救援队上山，于8月4日上午7时30分左右赶到洛里亚先生身边。他仍昏迷不醒，谵妄之中已把自己的衣服剥光。」这场疯狂历险的详情，见《阿尔卑斯杂志》第十三卷第550–53页。 ↩︎
+420. 见《阿尔卑斯杂志》第十三卷第95–110页及第166–71页。 ↩︎
+421. 他的确切出生日期似已不可考。1829年1月17日，他在托尔南什的圣安托万教堂受洗。 ↩︎
+422. 布勒伊的客栈老板佩拉尔多先生说，8月25日（下山的那天）全天都有一支救援队整装待发，只因风暴太烈而未能出发。 ↩︎
+423. 见《赤道大安第斯山纪行》（*Travels Amongst the Great Andes of the Equator*），1892年。 ↩︎
+424. 西尼加利亚先生在致友人的一封信里（承他允准引用）写道：「我不试图向你诉说卡雷尔之死带给我的深切悲痛。他是在救了我之后坠落的，任何向导所能做的，都不会超过他所做的。」
 
 ===Original===
-
 Charles Gorret, through his brother the Abbé, wrote to me that he entirely endorsed what had been said by Signor Sinigaglia, and added, “We would have given our own lives to have saved his.”
  Jean-Antoine died at the foot of “the little staircase.” On the 26th of August his body was brought to Breuil, and upon the 29th it was interred at Valtournanche. At the beginning of July 1893 an iron cross was placed on the spot where he expired at the expense of Sig. Sinigaglia, who went in person along with Charles Gorret to superintend its erection. ↩︎
 425. In 1893, the old hut on the east face was full of ice, and could not be used. ↩︎
@@ -7064,31 +6736,28 @@ Charles Gorret, through his brother the Abbé, wrote to me that he entirely endo
 436. The pit was made about midway between the Tête Blanche and the point now called Tête de Valpelline (3,813 metres).
 
 ===Chinese===
-
-沙尔勒·戈雷通过他的兄弟（神父）写信给我，说他完全赞同西尼加利亚先生的话，并补充道："只要能救他的命，我们情愿舍出自己的命。"
- 让-安托万死在"小阶梯"脚下。8月26日，他的遗体被抬到布勒伊，29日安葬于瓦尔托尔嫩克。1893年7月初，在他咽气之处立起一座铁十字架，费用由西尼加利亚先生承担，他还亲自偕沙尔勒·戈雷前去监督竖立。 ↩︎
+沙尔勒·戈雷通过他的兄弟（神父）写信给我，说他完全赞同西尼加利亚先生的话，并补充道：「只要能救他的命，我们情愿舍出自己的命。」
+ 让-安托万死在「小阶梯」脚下。8月26日，他的遗体被抬到布勒伊，29日安葬于托尔南什。1893年7月初，在他咽气之处立起一座铁十字架，费用由西尼加利亚先生承担，他还亲自偕沙尔勒·戈雷前去监督竖立。 ↩︎
 425. 1893年，东面山壁上的旧小屋积满了冰，无法使用。 ↩︎
 426. 小屋由弗朗茨·比纳及其儿子恢复。它比赫恩利山脊上的小屋高420英尺。 ↩︎
 427. 1887年7月，J. B. 马基尼亚兹、J. B. 佩吕凯与 J. 艾莫诺又发现了一条路线，它斜着攀上面对布勒伊的绝壁，比登终峰的其他路线更偏南偏东。 ↩︎
 428. 拟连通布宜诺斯艾利斯与瓦尔帕莱索的跨安第斯铁路，其上段拟采用阿布特*系统*（Système Abt）。 ↩︎
 429. 单程运行时间*无论上下*均为2小时40分。不过其中相当一部分耗在各站停靠上。上陡坡时，车速降至每小时四英里以下。*下坡*极为谨慎；在装*齿轨*（crémaillère）的区段，列车很少快过每小时三英里。 ↩︎
 430. 这次以及此后某次攀登虽只各记一天，我有理由相信，迄今所有的登顶都用了两天或更多天。 ↩︎
-431. "这种花岗岩质岩石主要见于狮口之下峰体的西麓，东侧则全然不见；在东侧，它似乎过渡为滑石片麻岩。"（Cette roche granitoïde paraît surtout à la base ouest du pic sous le col du Lion tandis qu'elle ne paraît pas du tout sur le flanc est où elle paraît passer au gneiss talqueux.） ↩︎
-432. "在周围多处地方，这一含钙岩带呈现出白云岩、喀格纽勒岩、石膏与石英岩的岩层与透镜体。"（En plusieurs localités des environs, cette zone calcarifère présente des bancs et des lentilles de dolomie, de cargueule de gypse et de quartzites.） ↩︎
+431. 「这种花岗岩质岩石主要见于狮口之下峰体的西麓，东侧则全然不见；在东侧，它似乎过渡为滑石片麻岩。」（Cette roche granitoïde paraît surtout à la base ouest du pic sous le col du Lion tandis qu'elle ne paraît pas du tout sur le flanc est où elle paraît passer au gneiss talqueux.） ↩︎
+432. 「在周围多处地方，这一含钙岩带呈现出白云岩、喀格纽勒岩、石膏与石英岩的岩层与透镜体。」（En plusieurs localités des environs, cette zone calcarifère présente des bancs et des lentilles de dolomie, de cargueule de gypse et de quartzites.） ↩︎
 433. 见瓦尔佩利纳等处地图。 ↩︎
-434. 上文称作瓦尔佩利纳冰川的那条冰川，在瑞士政府地图上今名"扎德赞上冰川"（Haut Glacier de Za-de-Zan）。 ↩︎
+434. 上文称作瓦尔佩利纳冰川的那条冰川，在瑞士政府地图上今名「扎德赞上冰川」（Haut Glacier de Za-de-Zan）。 ↩︎
 435. 在马特洪峰及其冰川地图上标注为**营地**（1866）。 ↩︎
 436. 探坑的位置约在白峰与今称瓦尔佩利纳峰之点（3,813米）的正中途。
 
 ===Original===
-
 ↩︎
 437. See the section at the end of the volume, drawn to a scale of one inch to a foot from actual measurement. ↩︎
 438. Compared with the 11 inches of snow at the surface, that beneath seemed dirty. I hesitate, however, to term it dirty. We did not anywhere detect grit or sand. ↩︎
 439. They were 750 feet (by aneroid) above the road, and were not far from the village of Sachas. There were a dozen of about the size of those shown in the engraving, and also numerous stumps of other minor ones. There may have been more, and more considerable ones, farther behind. I was pressed for time, and could not proceed beyond the point shown in the illustration. I have thought the above imperfect account of these pinnacles worth recording, as I believe they have not been described or observed before. ↩︎
 
 ===Chinese===
-
 ↩︎
 437. 见卷末的剖面图，系按实际测量以一英寸比一英尺的比例绘制。 ↩︎
 438. 与表面的11英寸积雪相比，下面的雪显得脏。不过我不愿径直称之为脏。我们到处都未检出砂粒。 ↩︎

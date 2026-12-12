@@ -10,13 +10,13 @@ After we had carried in the things I interceded with Mr. Jones and then told the
 I had bought at Maizeville Landing such provisions, tools, etc., as I should need immediately. Therefore I did not worry because the fickle March sky was clouding up again with the promise of rain. A heavy downpour now with snow upon the ground would cause almost a flood, but I felt that we could shut the door and find the old house a very comfortable ark.
 
 ===Chinese===
-还没到码头，我就在四双胶靴上破费了一笔可观的数目，因为我知道，想把温妮（Winnie）和鲍勃西（Bobsey）关在屋里，纯属枉然。至于小耗子（Mousie），她就得安分些，等地面干爽暖和起来再说。
+还没到码头，我就在四双胶靴上破费了一笔可观的数目，因为我知道，想把温妮和鲍勃西关在屋里，纯属枉然。至于小耗子，她就得安分些，等地面干爽暖和起来再说。
 
 家什运回家、归置停当的经过，无须多费笔墨。我们十点刚过便回来了，只见温妮和鲍勃西把屋里可施展的本事都使尽了之后，得了许可，从前门口动起手来，拿着一把旧火铲和一块木板，一条通到井边的路差不多已经修成，两人一路往前走一路把雪堆起来，套鞋也就尽够顶事了。
 
-把东西搬进屋后，我替他们向琼斯先生（Mr. Jones）讨了个情，然后告诉两个男孩，准他们带上枪出去两三个钟头，但须答应这一天剩下的工夫里老老实实帮忙。
+把东西搬进屋后，我替他们向琼斯先生讨了个情，然后告诉两个男孩，准他们带上枪出去两三个钟头，但须答应这一天剩下的工夫里老老实实帮忙。
 
-眼下就要用的粮食、工具等物，我在梅兹维尔码头（Maizeville Landing）都置办齐了，因此三月的天气变得快、又阴上来像要落雨，我也不犯愁。这会儿地上积着雪，再来一场倾盆大雨，几乎要闹成水灾；可我心里想，只要把门一关，这座老房子便是一只顶舒服的方舟。
+眼下就要用的粮食、工具等物，我在梅兹维尔码头都置办齐了，因此三月的天气变得快、又阴上来像要落雨，我也不犯愁。这会儿地上积着雪，再来一场倾盆大雨，几乎要闹成水灾；可我心里想，只要把门一关，这座老房子便是一只顶舒服的方舟。
 
 ===Original===
 "A smart warm rain would be the best thing that could happen to yer," said Mr. Jones, as he helped me carry in furniture and put up beds; "it would take the snow off. Nat’rally you want to get out on the bare ground, for there’s allus a lot of clearin’ up to be done in the spring and old man Jamison was poorly last year and didn’t keep things up to the mark."
@@ -30,7 +30,7 @@ By this time everything had been brought in and either put in place or stowed ou
 "Now," I said, when we had finished, "carry out our agreement."
 
 ===Chinese===
-“下场又急又暖的雨，对你们可是再好不过的事，”琼斯先生帮着我往屋里搬家具、支床铺，嘴上说道，“雪一冲就没了。你自然巴不得早点儿上露地干活，开春总有收拾不完的一摊子，再说老贾米森（Jamison）去年身子不济，好多事情都没做到家。”
+“下场又急又暖的雨，对你们可是再好不过的事，”琼斯先生帮着我往屋里搬家具、支床铺，嘴上说道，“雪一冲就没了。你自然巴不得早点儿上露地干活，开春总有收拾不完的一摊子，再说老贾米森去年身子不济，好多事情都没做到家。”
 
 “不错，”我答道，“我巴望到屋外干活的劲头，就跟孩子们追兔子的劲头一样。我相信我会喜欢这活计，可问题不在这儿。我到乡下来，不像许多城里人那样，是为了消遣。我不怪他们；但愿我也有那份闲钱，种田只图好玩。我是来给妻子儿女谋生计的，恨不能马上动手。除了指教，我什么都不求你。我受的教养全是城里的，我那套务农的空论，说出来只怕你要发笑。不过跟你相处这半天，我已看得出你为人厚道、乐于邻里相帮，你要表示这份情，顶好的法子就是多给我些切实、地道、合乎常识的指点。可你不能摆架子，也不能对我性急。你精明归精明，城里的门道，我也能指给你几样。”
 
@@ -54,7 +54,7 @@ My wife was so absorbed in unpacking her china, kitchen utensils, and groceries 
 ===Chinese===
 琼斯先生朝我挤了挤眼，赶车去了。
 
-我们的约定是这么两条：第一，他和罗林斯先生（Mr. Rollins）——另一辆车的主人——工钱须在天黑前付清；第二，琼斯太太给我们备一顿饭，主菜得是一只锅派，用默顿（Merton）打来的那只兔子做，琼斯先生一点钟把东西一并送过来。
+我们的约定是这么两条：第一，他和罗林斯先生——另一辆车的主人——工钱须在天黑前付清；第二，琼斯太太给我们备一顿饭，主菜得是一只锅派，用默顿打来的那只兔子做，琼斯先生一点钟把东西一并送过来。
 
 我妻子一心开她的瓷器、厨具和杂货包裹，光阴溜走了也不觉得，到末了忽然失声叫道：“哎呀，都到开饭的时辰了！”
 
@@ -80,7 +80,7 @@ My wife was so absorbed in unpacking her china, kitchen utensils, and groceries 
 
 “爸爸有桩秘密——要给我们个意外，”小耗子嚷道；“我从他眼睛里看得出来。”
 
-“嗳，罗伯特（Robert），我知道你干的什么名堂。你请琼斯太太给我们备饭了。你可真够破费的，其实我自己随手弄点什么，也就将就过去了。”
+“嗳，罗伯特，我知道你干的什么名堂。你请琼斯太太给我们备饭了。你可真够破费的，其实我自己随手弄点什么，也就将就过去了。”
 
 “不；我精打细算得很呢，省下的是你的时间和气力，而省这两样，有时正是世上头一等的节省。小耗子说的倒更沾边儿。这顿饭是桩秘密，置办它的主要是自家人。”
 
@@ -132,7 +132,7 @@ Father and son soon appeared, well laden. Winnie and Bobsey came in ravenous fro
 The potpie was exulted over, and the secret of its existence explained. Even Junior laughed till the tears came as I described him, his father, and Merton, floundering through the deep snow after the rabbit, and we all congratulated Merton as the one who had provided our first country dinner.
 
 ===Chinese===
-这时小琼斯（Junior）和默顿回来了，一人拎着一只兔子。可我儿子一脸愁云，有点儿丧气地说：“我打枪瞄不准——回回都落空；都是我放了空枪之后，小琼斯才打中的。”
+这时小琼斯和默顿回来了，一人拎着一只兔子。可我儿子一脸愁云，有点儿丧气地说：“我打枪瞄不准——回回都落空；都是我放了空枪之后，小琼斯才打中的。”
 
 “嗐！”小琼斯嚷道；“默顿得跟大伙儿一样，学会又快又稳地瞄准。他就是太沉不住气。”
 

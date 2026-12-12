@@ -46,7 +46,7 @@ When he saw the four flat stones to which she prayed, bowed down before them in 
 
 于是她跪在那几枚大扁石之前，向它们祈祷，仿佛它们便是基督圣物。
 
-阿尔韦里克在这苍茫夜色中寻她，不知是哪一桩狂放的奇思将她带往了那里，却听见她的声音从草地上传来，正哼唱着那般献给圣物的祷词。
+阿尔韦里克在这苍茫夜色中寻她，不知是哪一桩狂放的奇思将她带往了哪里，却听见她的声音从草地上传来，正哼唱着那般献给圣物的祷词。
 
 他看见她匍匐在草中，向着她所祈祷的那四枚扁石叩拜，便说异教徒那些最幽暗的作为，也不过恶于此了。而她说：「我正在学习敬奉教士的圣物。」
 
@@ -60,7 +60,7 @@ And Alveric would not speak the words that should have been said, to turn aside 
 ===Chinese===
 原来厄尔之谷里人们所畏惧的种种事物之中，他们最畏的是异教之术，对于异教徒他们一无所知，只知其道幽暗。他便带着此地人们谈及异教徒时向来所带的那股怒气说话。而他的怒气直刺她的心，因为她原不过是为了取悦于他，才学习敬奉他的圣物，他却如此相待。
 
-阿尔韦里克也不肯说出那本该说出口的话，以化解怒气、抚慰于她；因为他愚拙地以为，凡涉及异教之乡（heathenesse）之事，凡男人皆不可退让。于是莉拉泽尔独自一人，满怀哀伤，回到她的塔楼。阿尔韦里克则留下来，将那四枚扁石远远掷开。
+阿尔韦里克也不肯说出那本该说出口的话，以化解怒气、抚慰于她；因为他愚拙地以为，凡涉及异教之乡之事，凡男人皆不可退让。于是莉拉泽尔独自一人，满怀哀伤，回到她的塔楼。阿尔韦里克则留下来，将那四枚扁石远远掷开。
 
 ===Original===
 And the swallows left, and unhappy days went by. And one day Alveric bade her worship the holy things of the Freer, and she had quite forgotten how. And he spoke again of the arts of heathenesse. The day was shining and the poplars golden and all the aspens red.
@@ -68,7 +68,7 @@ And the swallows left, and unhappy days went by. And one day Alveric bade her wo
 Then Lirazel went to her tower and opened the casket, that shone in the morning with the clear autumnal light, and took in her hand the rune of the King of Elfland, and carried it with her across the high vaulted hall, and came to another tower and climbed its steps to the nursery.
 
 ===Chinese===
-于是燕群去了，愁苦的日子一日日过去。一日阿尔韦里克命她敬奉教士的圣物，而她竟已将如何敬奉忘得一干二净。他便又说起那异教之乡之术。那一日天光明朗，白杨金黄，山楮尽赤。
+于是燕群去了，愁苦的日子一日日过去。一日阿尔韦里克命她敬奉教士的圣物，而她竟已将如何敬奉忘得一干二净。他便又说起那异教之乡之术。那一日天光明朗，白杨金黄，山杨尽赤。
 
 于是莉拉泽尔回到她的塔楼，打开那只匣子——那匣子在清晨澄澈的秋光之中熠熠生辉——将精灵国王的符文握在手中，携着它穿过那高高的拱顶大厅，来到另一座塔楼，攀其阶而上，到了育婴室。
 
@@ -76,7 +76,7 @@ Then Lirazel went to her tower and opened the casket, that shone in the morning 
 And there all day she stayed and played with her child, with the scroll still tight in her hand: and, merrily though she played at whiles, yet there were strange calms in her eyes, which Ziroonderel watched while she wondered. And when the sun was low and she had put the child to bed she sat beside him all solemn as she told him childish tales. And Ziroonderel, the wise witch, watched; and for all her wisdom only guessed how it would be, and knew not how to make it otherwise.
 
 ===Chinese===
-她整日待在那里与她的孩子嬉戏，那一卷羊皮纸仍紧紧握在手中：她虽不时嬉笑欢闹，眼中却有一种奇异的沉静——泽龙德尔（Ziroonderel）在一旁看着，心中暗暗称奇。日落时分，她将孩子安顿睡下，便坐在他身旁，一脸肃穆地给他讲些稚气的旧事。那聪慧的女巫泽龙德尔看着；凭她一切智慧，也只能猜到事情将如何，却不知如何使之另作他样。
+她整日待在那里与她的孩子嬉戏，那一卷羊皮纸仍紧紧握在手中：她虽不时嬉笑欢闹，眼中却有一种奇异的沉静——齐龙德尔泽尔在一旁看着，心中暗暗称奇。日落时分，她将孩子安顿睡下，便坐在他身旁，一脸肃穆地给他讲些稚气的旧事。那聪慧的女巫齐龙德尔泽尔看着；凭她一切智慧，也只能猜到事情将如何，却不知如何使之另作他样。
 
 ===Original===
 And before sunset Lirazel kissed the boy and unrolled the Elf King’s scroll. It was but a petulance that had made her take it from the coffer in which it lay, and the petulance might have passed and she might not have unrolled the scroll, only that it was there in her hand. Partly petulance, partly wonder, partly whims too idle to name, drew her eyes to the Elf King’s words in their coal-black curious characters.
@@ -100,13 +100,13 @@ No sooner had Lirazel read the rune on the scroll than fancies from Elfland bega
 And now came memories of her ageless childhood beside the tarns of Elfland, by the deep forest’s border, by those delirious lawns, or in the palace that may not be told of except only in song. She saw those things as clearly as we see small shells in water, looking through clear ice down to the floor of some sleeping lake, a little dimmed in that other region across the barrier of ice; so too her memories shone a little dimly from across the frontier of Elfland. Little queer sounds of elfin creatures came to her, scents swam from those miraculous flowers that glowed by the lawns she knew, faint sounds of enchanted songs blew over the border and reached her seated there, voices and melodies and memories came floating through the twilight, all Elfland was calling. Then measured and resonant, and strangely near, she heard her father’s voice.
 
 ===Chinese===
-此时她那无年无岁的童年记忆也涌了上来——那是在精灵国的山潭之畔，在幽深森林的边缘，在那些令人心醉神驰的草坪之上，或在那座除歌谣之外不许言说的宫殿之中。她把这些看得清清楚楚，正如我们透过清冰望向某座沉睡湖泊的湖底、能看见水中的小小贝壳一般——那冰之屏障另一侧的事物略略有些朦胧；同样，她的记忆从精灵国边境的另一侧辉耀过来，也略略有些昏暗。精灵之物的细小古怪的声息传到她耳中，奇异的香气从她所熟悉的草坪之畔那些灼灼生辉的奇迹之花间游来，附魔之歌的隐约声响越境而至，飘到端坐着的她身边——嗓音、旋律与记忆穿过暮霭飘来，整片精灵国都在呼唤。于是她听见了父亲的声音，沉稳、洪亮，又奇异地近。
+此时她那无年无岁的童年记忆也涌了上来——那是在精灵国的幽潭之畔，在幽深森林的边缘，在那些令人心醉神驰的草坪之上，或在那座除歌谣之外不许言说的宫殿之中。她把这些看得清清楚楚，正如我们透过清冰望向某座沉睡湖泊的湖底、能看见水中的小小贝壳一般——那冰之屏障另一侧的事物略略有些朦胧；同样，她的记忆从精灵国边境的另一侧辉耀过来，也略略有些昏暗。精灵之物的细小古怪的声息传到她耳中，奇异的香气从她所熟悉的草坪之畔那些灼灼生辉的奇迹之花间游来，附魔之歌的隐约声响越境而至，飘到端坐着的她身边——嗓音、旋律与记忆穿过暮霭飘来，整片精灵国都在呼唤。于是她听见了父亲的声音，沉稳、洪亮，又奇异地近。
 
 ===Original===
 She rose at once, and now Earth had lost on her the grip that it only has on material things, and a thing of dreams and fancy and fable and fantasy she drifted from the room; and Ziroonderel had no power to hold her with any spell, nor had she herself the power even to turn, even to look at her boy as she drifted away.
 
 ===Chinese===
-她应声而起，此刻人间已失去了对她那唯对物质之物才有的握持之力，她作为一个由梦、幻想、传说与奇思所成之物，飘然离开了房间；泽龙德尔并无任何咒术可以留住她，而她自己亦无力回首，无力在飘然而去之际望一眼她的孩子。
+她应声而起，此刻人间已失去了对她那唯对物质之物才有的握持之力，她作为一个由梦、幻想、传说与奇思所成之物，飘然离开了房间；齐龙德尔泽尔并无任何咒术可以留住她，而她自己亦无力回首，无力在飘然而去之际望一眼她的孩子。
 
 ===Original===
 And at that moment a wind came out of the northwest, and entered the woods and bared the golden branches, and danced on over the downs, and led a company of scarlet and golden leaves, that had dreaded this day but danced now it had come; and away with a riot of dancing and glory of colour, high in the light of the sun that had set from the sight of the fields, went wind and leaves together. With them went Lirazel.

@@ -70,9 +70,9 @@ The beginning of the things which make this tale occurred four days ago, when Ab
 Abdul, it is to be feared, was not a man of stereotyped respectability; though full of years and riches, he enjoyed no great reputation for honour. He drank wine whenever he could get it, he ate food during the days of Ramadan, scornful of the fact, when his appetite desired it, he was supposed to have the evil eye, and in his last moments he was attended by the notorious Achmet, who is well known here to be practised in Black Magic, and has been suspected of the much meaner crime of robbing the bodies of those lately dead. For in Egypt, while to despoil the bodies of ancient kings and priests is a privilege for which advanced and learned societies vie with each other, to rob the corpses of your contemporaries, is considered the deed of a dog. Mohamed who soon exchanged the throwing of dust in the air for the more natural mode of expressing chagrin, which is to gnaw the nails, told us in confidence that he suspected Achmet of having ascertained the secret of where his father’s money was, but it appeared that Achmet had as blank a face as anybody when his patient, who was striving to make some communication to him, went out into the great silence, and the suspicion that he knew where the money was, gave way, in the minds of those who were competent to form an estimate of his character, to a but dubious regret that he had just failed to learn that very important fact.
 
 ===Chinese===
-构成本篇故事诸事的发端，发生在四天前：村里最年长的人，阿卜杜勒·阿里（Abdul Ali），猝然离世，年事与赀财俱丰。这两样，有人以为怕都有些夸张，但他的亲属们众口一词地断言，他的岁数和英磅一样多，而且各是一百。这两个数字之浑圆妥帖无可辩驳，事情巧得不由人不信，他咽气不到二十四小时，这便成了定论。至于他的亲属，把这场迟早要来的丧亲之痛，从虔敬的顺受化作了茫然惶恐的，却是这一桩：那些英磅，一也找不见；连它们稍不如人意的替代品——钞票——也找不见。原来在旅游季之外，钞票在卢克索被视作点金石之一种不大靠得住的变体，虽说境遇合宜时确也能变出金子来。年高百岁的阿卜杜勒·阿里死了，他那一个世纪的金磅——它们原也和年金差不多——随他一同死了，而他的儿子穆罕默德（Mohamed），先前便因翘盼此事而享有一种名誉上的头衔，此刻大家却都觉得，他扬起的尘土，未免比一个名正言顺、情真意切的主丧者所该扬起的要多得多。
+构成本篇故事诸事的发端，发生在四天前：村里最年长的人，阿卜杜勒·阿里（Abdul Ali），猝然离世，年事与赀财俱丰。这两样，有人以为怕都有些夸张，但他的亲属们众口一词地断言，他的岁数和英镑一样多，而且各是一百。这两个数字之浑圆妥帖无可辩驳，事情巧得不由人不信，他咽气不到二十四小时，这便成了定论。至于他的亲属，把这场迟早要来的丧亲之痛，从虔敬的顺受化作了茫然惶恐的，却是这一桩：那些英镑，一枚也找不见；连它们稍不如人意的替代品——钞票——也找不见。原来在旅游季之外，钞票在卢克索被视作点金石之一种不大靠得住的变体，虽说境遇合宜时确也能变出金子来。年高百岁的阿卜杜勒·阿里死了，他那一个世纪的金镑——它们原也和年金差不多——随他一同死了，而他的儿子穆罕默德（Mohamed），先前便因翘盼此事而享有一种名誉上的头衔，此刻大家却都觉得，他扬起的尘土，未免比一个名正言顺、情真意切的主丧者所该扬起的要多得多。
 
-阿卜杜勒其人，恐怕说不上是那种规矩的体面人；他年高赀丰，却并无多大的令名。他弄得到酒便喝，斋月（Ramadan）里只要食指大动，便照吃不误，且不以此为意；据说他生着一对邪眼（the evil eye）；临终之际侍奉在侧的，又是声名狼藉的艾哈迈德（Achmet）——此人在本地以通晓黑巫术（Black Magic）著称，还因一桩远为下作的勾当而遭人疑心，那便是劫掠新亡者的尸身。因为在埃及，剥古代帝王与祭司之尸的敛衣，是各文明博学的学会竞相逐鹿的特权；而劫取同时代人的尸身，则被视作狗之所为。穆罕默德很快便把往空中抛尘土，换成了更自然的表达懊丧的方式——啃指甲。他私下里告诉我们，他疑心艾哈迈德已探知了他父亲钱财所在；然而眼见他病人奋力想对他交代些什么、却终于归于大寂的当儿，艾哈迈特的脸和别人一样地空白。于是那「他已知道钱财所在」的疑心，在那些有资格品评其为人者心中，便让位于一种颇可怀疑的惋惜——惋惜他刚刚错过了得知那桩紧要事实的机会。
+阿卜杜勒其人，恐怕说不上是那种规矩的体面人；他年高赀丰，却并无多大的令名。他弄得到酒便喝，斋月（Ramadan）里只要食指大动，便照吃不误，且不以此为意；据说他生着一对邪眼（the evil eye）；临终之际侍奉在侧的，又是声名狼藉的艾哈迈德（Achmet）——此人在本地以通晓黑巫术（Black Magic）著称，还因一桩远为下作的勾当而遭人疑心，那便是劫掠新亡者的尸身。因为在埃及，剥古代帝王与祭司之尸的敛衣，是各文明博学的学会竞相逐鹿的特权；而劫取同时代人的尸身，则被视作狗之所为。穆罕默德很快便把往空中抛尘土，换成了更自然的表达懊丧的方式——啃指甲。他私下里告诉我们，他疑心艾哈迈德已探知了他父亲钱财所在；然而眼见他病人奋力想对他交代些什么、却终于归于大寂的当儿，艾哈迈德的脸和别人一样地空白。于是那「他已知道钱财所在」的疑心，在那些有资格品评其为人者心中，便让位于一种颇可怀疑的惋惜——惋惜他刚刚错过了得知那桩紧要事实的机会。
 
 ===Original===
 So Abdul died and was buried, and we all went to the funeral feast at which we ate more roast meat than one naturally cares about at five in the afternoon on a June day, in consequence of which Weston and I, not requiring dinner, stopped at home after our return from the ride into the desert, and talked to Mohamed, Abdul’s son, and Hussein, Abdul’s youngest grandson, a boy of about twenty, who is also our valet, cook and housemaid, and they together woefully narrated of the money that had been and was not, and told us scandalous tales about Achmet concerning his weakness for cemeteries. They drank coffee and smoked, for though Hussein was our servant, we had been that day the guests of his father, and shortly after they had gone, up came Machmout.
@@ -102,11 +102,11 @@ Machmout squatted himself comfortably in the corner, and I gave him the piece of
 Immediately afterwards I heard the piping monotone of Machmout’s voice begin, and in a moment or two I went inside.
 
 ===Chinese===
-我们雇马赫穆特来做第二杂役才不过半月，但他来我们这里的头一个晚上，干完活便上楼来说：「我给你演白巫术；给我墨水。」接着便描述起我们伦敦宅子的前厅，说门口拴着两匹马，不久一男一女走出来，各给马喂了一块面包，便上了马。这事听来十分可信，于是趁下一班邮船，我写信请母亲把 6 月 12 日傍晚五点半（英国时间）她究竟在做何事、在何处一一记下。在埃及对应的时刻，马赫穆特正向我们描述、并告诉我们有一位「sitt」（女士）在某间屋里用茶，那屋子被他描绘得相当细致，而我正焦灼地等着她的回信。韦斯顿对所有这些现象的解释是：我心头浮着我所认识的某些人的某个画面，尽管我也许并不自觉——他说，是浮现在我的潜意识之我（subliminal self）之前的罢——而我对被催眠的马赫穆特作了一种无言的暗示。我的解释则是：根本没有解释。因为不论我怎样暗示，总不能叫我兄弟偏在马赫穆特说他正在外头骑马的当儿，当真出去骑马（倘若我们果然查明马赫穆特所见在时刻上分毫不差的话）。于是我宁可心存开阔，什么 都准备去信。然而说起马赫穆特最近这一回，韦斯顿的口吻便不怎么从容，也不怎么科学了；自那事发生以来，他几乎已不再劝我入心灵研究学会，好教我不再为虚妄的迷信所拘。
+我们雇马赫穆特来做第二杂役才不过半月，但他来我们这里的头一个晚上，干完活便上楼来说：「我给你演白巫术；给我墨水。」接着便描述起我们伦敦宅子的前厅，说门口拴着两匹马，不久一男一女走出来，各给马喂了一块面包，便上了马。这事听来十分可信，于是趁下一班邮船，我写信请母亲把 6 月 12 日傍晚五点半（英国时间）她究竟在做何事、在何处一一记下。在埃及对应的时刻，马赫穆特正向我们描述、并告诉我们有一位「sitt」（女士）在某间屋里用茶，那屋子被他描绘得相当细致，而我正焦灼地等着她的回信。韦斯顿对所有这些现象的解释是：我心头浮着我所认识的某些人的某个画面，尽管我也许并不自觉——他说，是浮现在我的潜意识之我（subliminal self）之前的罢——而我对被催眠的马赫穆特作了一种无言的暗示。我的解释则是：根本没有解释。因为不论我怎样暗示，总不能叫我兄弟偏在马赫穆特说他正在外头骑马的当儿，当真出去骑马（倘若我们果然查明马赫穆特所见在时刻上分毫不差的话）。于是我宁可心存开阔，什么都准备去信。然而说起马赫穆特最近这一回，韦斯顿的口吻便不怎么从容，也不怎么科学了；自那事发生以来，他几乎已不再劝我入心灵研究学会，好教我不再为虚妄的迷信所拘。
 
 马赫穆特若自有族人在场，便不肯施这一手，因为他说，他在这等状态之中，倘若屋里有一个懂黑巫术的人，或那人知晓他在修习白巫术，那便可请黑巫术所主之灵，去杀白巫术之灵，因黑巫术更为凶强，而二者本是仇雠。而白巫术之灵偶尔是个有力的盟友——它曾以我以为匪夷所思的方式护佑过马赫穆特——马赫穆特便极盼它能长留己身。好在英国人似乎不懂黑巫术，他和我们在一起便无碍。那与之一语便致死的黑巫术之灵，马赫穆特曾在凯尔奈克（Karnak）大道上见过一回，「在天与地之间、夜与昼之间，」他这样措辞。他说，要认出他来，可凭这几样：他的肤色比他的族人更浅；嘴里两边各生一颗长牙；他的双眼通体皆白，大如马眼。
 
-马赫穆特在角落里舒舒服服地蹲下，我把那块黑色美国布片递给他。他进入幻象初生的催眠状态尚需几分钟，我便踱到阳台上去纳凉。这是我们到此以来最热的一夜，太阳虽已落了三个钟头，温度计上仍将近 100 度。头顶的天该是幽暗如绒的深蓝，此刻却似蒙着一层灰；一阵一阵、一股一股的南风，预示着接下去要有三日叫人难耐的沙尘喀新风（khamsin）。左边街上去不多远，有一家小小的咖啡馆，门前的黑暗里，阿拉伯人坐着抽水烟，烟锅里的小小光点如萤火般忽明忽灭。屋里头传来某个舞女手中铜响板的叩击声，清脆而精准，衬在弦与管的伴乐那种哀号的风笛声之上——正是为阿拉伯人所喜、而为欧洲人所厌的那些动作的伴奏。东边的天色更淡、更亮，月亮将升，我正看着，那巨大的红边圆盘便切入了沙漠的天际线；说时迟那时快，带着一种古怪的应景，咖啡馆外的一个阿拉伯人忽地放声唱起那支奇妙的歌——
+马赫穆特在角落里舒舒服服地蹲下，我把那块黑色美国布片递给他。他进入幻象初生的催眠状态尚需几分钟，我便踱到阳台上去纳凉。这是我们到此以来最热的一夜，太阳虽已落了三个钟头，温度计上仍将近华氏 100 度。头顶的天该是幽暗如绒的深蓝，此刻却似蒙着一层灰；一阵一阵、一股一股的南风，预示着接下去要有三日叫人难耐的沙尘喀新风（khamsin）。左边街上去不多远，有一家小小的咖啡馆，门前的黑暗里，阿拉伯人坐着抽水烟，烟锅里的小小光点如萤火般忽明忽灭。屋里头传来某个舞女手中铜响板的叩击声，清脆而精准，衬在弦与管的伴乐那种哀号的风笛声之上——正是为阿拉伯人所喜、而为欧洲人所厌的那些动作的伴奏。东边的天色更淡、更亮，月亮将升，我正看着，那巨大的红边圆盘便切入了沙漠的天际线；说时迟那时快，带着一种古怪的应景，咖啡馆外的一个阿拉伯人忽地放声唱起那支奇妙的歌——
 
 > 「因思慕你，我难成眠，啊，满月。
  你宝座远在麦加（Mecca）之上，降临吧，我所爱，到我身边。」
@@ -201,7 +201,7 @@ Weston indulged in a laugh of scientific incredulity, and we set off.
 
 马赫穆特的头微微后仰，那只攥着布片的手举得略高于面孔。他一如既往地说得很慢，嗓音高亢而断续，和他平时的腔调全然两样。
 
-「坟的一边，」他尖声道，「有一棵柽柳，绿色的甲虫围着它作狂欢。另一边是一道土墙。四下里还有许多别的坟，可它们都睡着。这一座却是 那座坟，因为它是醒着的，而且湿润，不是沙的。」
+「坟的一边，」他尖声道，「有一棵柽柳，绿色的甲虫围着它作狂欢。另一边是一道土墙。四下里还有许多别的坟，可它们都睡着。这一座却是那座坟，因为它是醒着的，而且湿润，不是沙的。」
 
 「我料是如此，」韦斯顿说，「他说的是阿卜杜勒的坟。」
 
@@ -339,7 +339,7 @@ The only other point of interest lies in the two black cubes which we picked up,
 
 「我去报警察，」他说，「你留在这里，看着艾哈迈德别叫他爬出来。」
 
-但我断然不肯。我们用那绳子——他当夜已用过一回的——把棺木盖在尸身上，免得它被鹰啄去，然后捆住艾哈迈特的胳膊，把他押回了卢克索。
+但我断然不肯。我们用那绳子——他当夜已用过一回的——把棺木盖在尸身上，免得它被鹰啄去，然后捆住艾哈迈德的胳膊，把他押回了卢克索。
 
 第二天早上，穆罕默德来看我们。
 

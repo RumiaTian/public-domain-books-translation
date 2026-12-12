@@ -1,4 +1,4 @@
-## XVI / 十六
+## XVI / 第十六章
 
 ===Original===
 Mistress Cleone Finds There Is No Safety in Numbers
@@ -42,6 +42,7 @@ Jennifer rose.
 “I don’t think I do, but I am sure you underrate your dancing. Let us essay each other!”
 
 ===Chinese===
+
 马尔默斯托克夫人笑着招呼他。
 
 “晚上好，菲利普！把你爸爸带来了吗？”
@@ -69,8 +70,6 @@ Jennifer rose.
 “好吧，我跳——可是——哦，我好紧张！想必你的舞跳得那么好。”
 
 “我不觉得我跳得有多好，倒是你，肯定把你自己的舞艺估低了。咱们俩就互相试试看吧！”
-
----
 
 ===Original===
 From across the room Cleone saw them. She promptly looked away, but contrived, nevertheless, to keep an eye on their movements. She saw Philip presently lead Jenny to a chair and sit talking to her. Then he hailed a passing friend and presented him to Jennifer. Cleone watched him walk across the room to a knot of men. He returned to Jennifer with several of them. Unreasoning anger shook Cleone. Why did Philip care what happened to Jennifer? Why was he so assiduous in his attentions? She told herself she was an ill-natured cat, but she was still angry. From Jennifer Philip went to Ann Nutley.
@@ -186,6 +185,7 @@ His voice sent a thrill through her. Almost he was the Philip of Little Fittlede
 “Yes, Cleone. Before you sent me away I was honest with you. When I came back, no. I wished to see whether you wanted me as I was, or as I pretended to be. You foiled me. Now I am again honest with you. I say that I love you, and I want you to be my wife.”
 
 ===Chinese===
+
 克莱奥妮惊得倒抽一口气。无名的怒火撼住了她。菲利普竟敢从安·纳特利的笑靥边上径直过来向她求婚！她瞟了他一眼。他神情十分郑重。莫非他是在嘲弄她？她强逼着自己把话说得轻巧。
 
 “我很难相信您这话是当真的，先生！”
@@ -201,8 +201,6 @@ His voice sent a thrill through her. Almost he was the Philip of Little Fittlede
 “您又可曾对我坦白过一句，杰坦先生？”她尖刻地回敬。
 
 “坦白过，克莱奥妮。在你打发我走之前，我对你句句是实话。等我回来之后，就不是了。我想看看你要的是本来的我，还是我装出来的我。这一手让你识破了。如今我对你又一次句句是实话。我爱你，我要你做我的妻子。”
-
----
 
 ===Original===
 “You say that you love me. …” Cleone tapped her fan on her knee. “Perhaps you will continue to be honest with me, sir. Am I the only one you have loved?”
@@ -298,13 +296,14 @@ Philip looked straight into her eyes.
 “I can only give you my word, Cleone.”
 
 ===Chinese===
+
 菲利普走错了一步。
 
 “克莱奥妮，你总不至于在吃小珍妮的醋吧？”他叫道。
 
 她挺直了身子。
 
-“吃醋？我有什么权利吃醋？您于我不过陌路，杰坦先生！我承认，从前我一度——喜欢过您。打那以后您变了。您离家以来向一打又一打的漂亮女人献过殷勤，这一点您无法抵赖。这我并不怪您。您尽可以自行其是。我不能容忍的是：您在英格兰待了这些时日，让我看得明明白白，我对您而言不比安·纳特利重，也不比朱莉·德·马尔什朗重，您却还跑来向我求婚。“她耳畔轻颤的珍珠”，是不是？好美的句子，先生。这一刻我勾起了您的兴致。我可不觉得这是我的荣幸，杰坦先生。”
+“吃醋？我有什么权利吃醋？您于我不过陌路，杰坦先生！我承认，从前我一度——喜欢过您。打那以后您变了。您离家以来向二十来个漂亮女人献过殷勤，这一点您无法抵赖。这我并不怪您。您尽可以自行其是。我不能容忍的是：您在英格兰待了这些时日，让我看得明明白白，我对您而言不比安·纳特利重，也不比朱莉·德·马尔什朗重，您却还跑来向我求婚。‘她耳畔轻颤的珍珠’，是不是？好美的句子，先生。这一刻我勾起了您的兴致。我可不觉得这是我的荣幸，杰坦先生。”
 
 菲利普脂粉底下的脸都白了。
 
@@ -394,6 +393,7 @@ Sir Deryk was surprised, but he did not show it.
 “Why, of course, dearest! I know of a small withdrawing-room nearby. Take my arm, it’s stifling in here!” He led her across the room to where a heavy curtain hung, shutting off a small, dimly-lighted apartment.
 
 ===Chinese===
+
 詹姆斯·温顿——他从不远离她左右——走过来在她身边坐下。克莱奥妮机械地招呼了他一声，接着便顺着自己那条凄苦的思路想下去。透过愁云惨雾，她听见詹姆斯的声音。那声音怯生生的，又透着十万分急切。他说了些什么她半个字也没听进去，只隐隐觉得他这份执着恼人得很。渐渐的，有这么几个字滤进了她的脑子：
 
 “答应我，克莱奥妮！答应吧！哦，说声答应，克莱奥妮！”
@@ -423,8 +423,6 @@ Sir Deryk was surprised, but he did not show it.
 德里克爵士颇为意外，但他没有露出来。
 
 “哎呀，当然，最亲爱的！我知道近旁有间小小的休息室。挽住我的手臂，这儿闷死人啦！”他领着她穿过舞厅，走到一幅厚重帷幕跟前——帷幕后面隔出一个小小的、灯光幽暗的套间。
-
----
 
 ===Original===
 Meanwhile Philip had gone to Lady Malmerstoke’s side. He sat down, frowning gloomily.
@@ -534,6 +532,7 @@ Philip clasped his head.
 “But surely not two such—such contradictory things! I have never done so in my life!”
 
 ===Chinese===
+
 “可是，马尔默斯托克夫人——”
 
 “话虽如此，倒不是我不同情那孩子。”夫人毫不容情地接着说。“她自然是个傻瓜，可姑娘家哪个不是。我这把年纪的女人，是不会去细细追究一个男人过去的——咱们学乖了。克莱奥妮知道你同别的女人调过一打情。我的好孩子，她才没因为这个就把你看轻半分！”
@@ -548,7 +547,7 @@ Philip clasped his head.
 
 “*Mais*（可是）——”
 
-“别跟我讲法国话，孩子，我受不了这个！你如今总该如何道了：女人对男人说的话，没有一句是她心里的意思。”
+“别跟我讲法国话，孩子，我受不了这个！你如今总该知道了：女人对男人说的话，没有一句是她心里的意思。”
 
 “哦，别说了，别说了！马尔默斯托克夫人，你不明白！克莱奥妮真的为那些风流韵事看轻我！她气得很！”
 

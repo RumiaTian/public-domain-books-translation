@@ -218,8 +218,6 @@ The result from the old woman’s point of view was deplorable. She suddenly see
 
 在老太太这方面，后果是凄惨的。她仿佛骤然枯槁了下去，而迪格比——这个此前一直被她铁腕统治的人——惊愕地发现自己成了主人。这个教训他立刻就加以利用。她日夜受人监视，药物也与她隔绝。有药时，她是毒瘾的奴隶；无药时，她是迪格比的奴隶。他更喜欢后一种奴役。
 
----
-
 ===Original===
 Mr. Septimus Salter had not arrived when Jim had reached the office that morning, and he waited, for he had a great deal to say to the old man, whom he had not seen for the better part of the week.
 
@@ -324,7 +322,7 @@ Mendhlesohn shook his head.
 
 门德尔松摇了摇头。
 
-「严格说来，算是有。」他承认道。「几乎任何东西里都有毒，可我怀疑就算吃下一千颗这样的巧克力也吃不死人。我检出了溴化钾的痕迹、海阿辛（hyacin）的痕迹，还有另一种从印度大麻（*cannabis indica*）中蒸馏出来的药物。」
+「严格说来，算是有。」他承认道。「几乎任何东西里都有毒，可我怀疑就算吃下一千颗这样的巧克力也吃不死人。我检出了溴化钾的痕迹、东莨菪碱（hyacin）的痕迹，还有另一种从印度大麻（*cannabis indica*）中蒸馏出来的药物。」
 
 ===Original===
 “That is hashish, isn’t it?”

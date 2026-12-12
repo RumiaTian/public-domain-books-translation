@@ -143,7 +143,7 @@ Dr. Oberzohn resumed his book—a fascinating book that was all about the human 
 “*Ja*, Herr Doktor!”
 
 ===Chinese===
-「这就很好。」欧伯佐恩博士把这身行头从头到脚缓缓检视过去。「只是饰钮应当用珍珠——不是珐琅的。还有那表链 démodé——过时了，如今没人这样戴。俱乐部绅士派头，容不得外露的饰物。另外我想，还该有一撮小胡子……？」
+「这就很好。」欧伯佐恩博士把这身行头从头到脚缓缓检视过去。「只是饰钮应当用珍珠——不是珐琅的。还有那表链过时了（*démodé*），如今没人这样戴。俱乐部绅士派头，容不得外露的饰物。另外我想，还该有一撮小胡子……？」
 
 「*Ja*, Herr Doktor！」
 
@@ -188,8 +188,6 @@ Gurther bowed stiffly.
 格瑟僵硬地一躬身。
 
 「这道命令，我恳求已久了。」他说，又鞠一躬，退了出去。过了一阵，欧伯佐恩博士听见那辆小汽车嗡嗡的声响，一路颠簸打滑地碾过草地驶上大路。他重新拿起书来：这永恒的问题，着实迷人。
-
----
 
 ===Original===
 The Arts Ball at the Corinthian Hall was one of the events of the season, and the tickets, issued exclusively to the members of three clubs, were eagerly sought by society people who could not be remotely associated with any but the art of living.

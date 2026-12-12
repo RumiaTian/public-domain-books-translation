@@ -170,7 +170,7 @@ Don Diego nodded, and the other went on:
 
 「对维加家的人来说，这该是桩易事才对。随便哪位姑娘，都会以冠上这个姓氏为荣。」
 
-「我本指望娶洛丽塔·普利多 小姐（Señorita Lolita Pulido），她颇合我的心意。」
+「我本指望娶洛丽塔·普利多小姐（Señorita Lolita Pulido），她颇合我的心意。」
 
 「一位可敬的小姐！她父亲也同样遭受着不公的欺压。你两家若结了亲，便再没人敢对他抬手了。」
 

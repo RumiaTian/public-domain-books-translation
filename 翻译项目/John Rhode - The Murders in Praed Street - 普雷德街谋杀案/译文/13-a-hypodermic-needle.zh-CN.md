@@ -187,11 +187,11 @@ When they reached the office behind the shop, Whyland closed the door and sank w
 “And how did that person get in?” put in Whyland quickly. “That is, if both Waters and young Ted are telling the truth. Waters is a good man, and I haven’t the least reason to suspect him. But it’s just possible that he was dozing somewhere between eleven and twelve, and that Ted came home before he said he did. His father wouldn’t be surprised to see him, and he might have walked up behind him and jabbed the needle in. Then, when his father found out what he’d done, he got a bit of caustic potash from somewhere and clapped it on. I know there are lots of difficulties, but at least it’s possible. At all events, I can’t think of another alternative to the suicide theory.”
 “The case is extraordinarily puzzling,” said Mr. Ludgrove sympathetically. “If you feel disposed to discuss it, Inspector, I suggest that you do so in comfort over at my place. I can make you a cup of cocoa, or, if you prefer it, I can supply you with something stronger. I always kept a bottle of whiskey in reserve for poor Mr. Copperdock.”
 ===Chinese===
-卢德格罗夫先生点了点头，两人一同出了屋。怀兰检查了起居室的窗子。窗子关着闩着，不见丝毫强暴的痕迹。随后他们下楼把底层查看了一遍，没有发现任何异样。
+卢德格罗夫先生点了点头，两人一同出了屋。怀兰检查了起居室的窗子。窗子关着闩着，不见丝毫暴力破坏的痕迹。随后他们下楼把底层查看了一遍，没有发现任何异样。
 走进铺子后面的账房，怀兰关上门，疲惫地陷进一把椅子里。「怎么样，卢德格罗夫先生，您对此有何见解？」他说。
 「您同医生的谈话，我不由得听到了几句，」草药商答道。「恕我直言，我实在不明白，科珀多克先生若是想用皮下注射毒杀自己，为何偏偏选中自己的后背，除非他对腰椎穿刺存着某种含混的念头。然而换一方面说，别人拿针扎他，他总不至于毫不挣扎地由着来，而据我看来，挣扎的痕迹一点也没有。」
 「那个人又是怎么进来的呢？」怀兰立刻插话。「这是说，如果沃特斯和小特德说的都是实话。沃特斯是个可靠的人，我毫无理由怀疑他。但十一点到十二点之间，他恰有可能在什么地方打盹，而特德也许比他自己说的回来得早。他父亲见到他不会吃惊，他大可以从背后走上前去，一针扎了进去。随后，等他父亲明白出了什么事，他又不知从哪儿弄来一块苛性钾，赶紧敷了上去。我知道这里面困难重重，但至少是可能的。无论如何，除了自杀论，我想不出第二种解释。」
-「这案子离奇得叫人头疼，」卢德格罗夫先生同情地说。「探长，您若有意把它讨论个明白，我提议到敝店舒舒服服地谈。我可以给您冲一杯可可，您若愿意来点更凶的，我也能供应。我一直备着一瓶威士忌，是留给可怜的科珀多克先生的。」
+「这案子离奇得叫人头疼，」卢德格罗夫先生同情地说。「探长，您若有意把它讨论个明白，我提议到敝店舒舒服服地谈。我可以给您冲一杯可可，您若愿意来点更烈的，我也能供应。我一直备着一瓶威士忌，是留给可怜的科珀多克先生的。」
 
 ===Original===
 “Well, it’s very good of you, Mr. Ludgrove,” replied Whyland gratefully. “What’s the time? After two? I want to stay about here until it’s light. I’ll just tell Waters where I’m to be found in case he wants me. Then I shall be very glad to accept your kind hospitality.”

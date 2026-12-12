@@ -316,8 +316,6 @@ He answered with an impressive manner of his own, “Appreciate it! I’m the fe
 
 他也拿出一副郑重其事的派头答道：“领会！我正是那个顶领会的人！告诉你吧，法纳姆太太，斯蒂芬·纳普是个非常了不起的孩子。我拿一枚五分镍币跟你打赌，只要给他的机会对路，他将来会比这全城的任何人都有出息。”
 
----
-
 ===Original===
 As she walked home, Mattie thought how funny it was to hear a man going on like a mother, standing up for the least promising of the children!
 

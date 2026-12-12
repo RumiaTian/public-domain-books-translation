@@ -12,7 +12,7 @@ In Fanny’s drawing-room the next evening, at six minutes after eight, Loftus a
 Loftus moved forward to where Sylvia and Fanny sat. Fanny gave him a finger; Sylvia, a little distant nod. She was dressed in white. About her neck was a string of pearls. Fanny was in a frock of tender asparagus green fluttered with lace, very cool to the eye and cut rather low.
 
 ===Chinese===
-次日傍晚，八点零六分，洛夫特斯出现在范妮的客厅里。他虽算得准时，却已有人先到了。范妮与西尔维娅·沃尔德伦同坐在一张沙发上。另一张沙发上坐着沃尔德伦太太和梅兰希顿·奥尔（Melanchthon Orr）。安南代尔——他似乎瘦了一圈——正站在屋子正中。
+次日傍晚，八点零六分，洛夫特斯出现在范妮的客厅里。他虽算得准时，却已有人先到了。范妮与西尔维娅·沃尔德伦同坐在一张沙发上。另一张沙发上坐着沃尔德伦太太和梅兰希顿·奥尔。安南代尔——他似乎瘦了一圈——正站在屋子正中。
 
 「你怎么样？」洛夫特斯一进门，他便问。
 
@@ -46,7 +46,7 @@ For the time being the subject was abandoned, but presently when at table all we
 
 「你再见下一次，怕要等上一代人，」奥尔从屋子那一头喊过来。
 
-屋子尽头，哈里斯（Harris）现身了——他原是安南代尔的贴身男仆，如今已升任管家——一脸矜持而肃穆，默不作声地通报开饭。
+屋子尽头，哈里斯现身了——他原是安南代尔的贴身男仆，如今已升任管家——一脸矜持而肃穆，默不作声地通报开饭。
 
 这话题暂且搁下，可不久众人入席后，又续了上来。
 
@@ -248,7 +248,7 @@ Annandale strangled an oath. He glared at Fanny, glared at the man, glared at th
 ===Chinese===
 安南代尔伸手在额上抹了一把。他一点也不明白这都是怎么回事。忽然，酒意揭开了一幕——那些不知不觉间积攒下的事一齐涌了上来：范妮与洛夫特斯的种种、她日益疏远的冷淡、他无时不在的形影。这些事化作一幅幅画面，他看见了，看着看着便烧了起来。他当即从座上跃起——与其说是回应她，不如说是回应那些画面——朝一架陈设架（étagère）狠狠擂了一拳，带着酒意的狠毒嚷道：「我要毙了他！我要毙了罗伊尔·洛夫特斯这条狗！」
 
-「老爷恕罪。」从客厅侧门那儿，哈里斯现身了，手里端着一只托盘。「一串项链，老爷。掉在餐厅西尔维娅小姐座位底下的桌子下面。」
+「先生恕罪。」从客厅侧门那儿，哈里斯现身了，手里端着一只托盘。「一串项链，先生。掉在餐厅沃尔德伦小姐座位底下的桌子下面。」
 
 安南代尔把一句咒骂生生咽了回去。他瞪范妮，瞪那仆人，瞪那串珍珠，抓过珍珠塞进口袋，朝哈里斯挥了挥手，大步跨出屋子，上楼，又下楼，出了大门，把门砰地一带——那响声里既有连发的枪响，也有连篇的咒骂。
 
@@ -288,7 +288,7 @@ As the door closed the light revealed to Sylvia what Orr in the semi-obscurity o
 ===Chinese===
 这是十恶不赦的——他断定。
 
-他把手伸进口袋，指尖触到一串珍珠。这并非他要找的东西。况且他早把它们忘了。可既摸到了，他便觉得应当立刻送还。绕过公园，他拐进欧文广场（Irving Place），在西尔维娅门前按了铃。
+他把手伸进口袋，指尖触到一串珍珠。这并非他要找的东西。况且他早把它们忘了。可既摸到了，他便觉得应当立刻送还。绕过公园，他拐进欧文广场，在西尔维娅门前按了铃。
 
 那里，门没有像往常那样——即便是短暂的——迟一迟才开，而是一下子便开了。奥尔正从里头出来。再里面的门厅里，站着西尔维娅。奥尔看看安南代尔，不知他到底来干什么。可安南代尔擦身而过。奥尔继续往外走。安南代尔进了门厅。
 

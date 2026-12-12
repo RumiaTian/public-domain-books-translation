@@ -74,7 +74,8 @@ They chatted together until Job and Salters came home for supper. After they had
 There, in that peaceful habitation, they knelt down, and mingled their prayers together, as they had done in bygone days, when they had met by stealth in lonely swamps or silent forests.
 
 ===Chinese===
-众人一直叙谈到乔布（Job）和索尔特斯（Salters）回家吃晚饭。饭毕，丹尼尔大叔说：——
+
+众人一直叙谈到乔布（Job）和索尔特斯（Salters）回家吃晚饭。饭毕，丹尼尔大叔说：
 
 “咱们来祷告几句吧。”
 

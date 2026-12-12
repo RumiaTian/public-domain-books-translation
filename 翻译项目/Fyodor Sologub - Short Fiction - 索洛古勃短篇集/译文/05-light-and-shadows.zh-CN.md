@@ -5,8 +5,6 @@
 
 ===Chinese===
 
-光与影
-
 ### I / 一
 ===Original===
 

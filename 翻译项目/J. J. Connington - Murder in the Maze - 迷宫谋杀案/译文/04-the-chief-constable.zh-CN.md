@@ -118,7 +118,8 @@ Leaving one of the constables on guard over the corpse, the party made its way, 
 “I believe Shandon made part of his money there,” Stenness volunteered in confirmation.
 
 ===Chinese===
-留下一一名警员看守尸体，一行人在斯滕内斯引领下，走向迷宫的第二个中心。路上，温多弗又给斯滕内斯补充了几句。
+
+留下一名警员看守尸体，一行人在斯滕内斯引领下，走向迷宫的第二个中心。路上，温多弗又给斯滕内斯补充了几句。
 “德里菲尔德正巧在场，真是万幸，是不是？他很快就会把事情查个水落石出；这一点你尽管放心。他从前在南非供职；在那边警察界担任要职。后来为家事回国，顺势接了这儿的郡警察局长。论才干，这位置实在屈才，你知道的；不过好歹够他忙的。对了，在开普那会儿，他对罗杰·香农就略知一二。”
 “我相信，香农的一部分钱就是在那儿挣下的。”斯滕内斯主动补了一句，以作印证。
 
@@ -216,9 +217,10 @@ Then, as Stenness and Howard Torrance showed signs of joining in the search, the
 Again he appeared to be more interested in the hedge itself than in the roots where more darts might be hidden; and after a moment or two he went forward and seemed to peer closely into the greenery at one particular point. When he stepped back again, Howard moved forward in curiosity; and Sir Clinton made way for him. As he brought his eye to the position in which he had seen the Chief Constable’s, he looked into a concealed loophole. The twigs had been trimmed away to form a tunnel, the ends of which had been left covered with a thin screen of leafage; and a glance through the aperture showed that it bore directly on the chair in which Roger Shandon had been killed.
 
 ===Chinese===
+
 这时，斯滕内斯和霍华德·托伦斯露出要加入搜寻的架势，郡警察局长一抬手拦住了他们。
 “这活儿，我想还是留给当差的来干。”他的语气里带着几分不容分说。
-他又一次显得对树篱本身的兴趣，大过对可能还藏着飞镖的篱根；过了一两分钟，他走上前去，仿佛在贴近细看绿墙上的某一点。他退开之后，霍华德好奇地凑了上去；克林顿爵士给他让了位。等他把眼睛凑到方才郡警察局长那个位置上，他望进了一个暗藏的孔道。枝条被修剪掉，形成一条隧道，两端还留着一层薄薄的枝叶遮掩；从这个孔望进去，视线正对着罗杰·香农遇害时坐的那把椅子。
+他又一次显得对树篱本身的兴趣，大过对可能还藏着飞镖的篱根；过了一两分钟，他走上前去，仿佛在贴近细看绿墙上的某一点。他退开之后，霍华德好奇地凑了上去；克林顿爵士给他让了位。等他把眼睛凑到方才郡警察局长那个位置上，他望进了一个暗藏的暗孔。枝条被修剪掉，形成一条隧道，两端还留着一层薄薄的枝叶遮掩；从这个孔望进去，视线正对着罗杰·香农遇害时坐的那把椅子。
 
 ===Original===
 But already Sir Clinton seemed to have lost interest in the matter. He whistled; and the dog which had been left behind in Helen’s Bower came running to him.
@@ -227,8 +229,9 @@ He turned to his companions.
 “It’s a poor chance. Don’t blame the animal if it fails.”
 
 ===Chinese===
+
 可到了这时，克林顿爵士似乎已对这件事失去了兴致。他吹了声口哨；留在海伦亭的那条狗一路跑了过来。
-“闻一闻。”他把手 里还拿着的那半只铁盒朝狗递过去，请它嗅，“看看你能闻出个什么名堂。”
+“闻一闻。”他把手里还拿着的那半只铁盒朝狗递过去，请它嗅，“看看你能闻出个什么名堂。”
 他转向同伴们。
 “希望不大。它要是办不成，可别怪这畜生。”
 

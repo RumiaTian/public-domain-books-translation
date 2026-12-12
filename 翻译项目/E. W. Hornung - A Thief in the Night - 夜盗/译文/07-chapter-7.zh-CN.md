@@ -232,7 +232,7 @@ After this it required less courage to join the others in the inner room; and fo
 “I should judge,” observed the secretary, “that it’s for Mr. Maguire to say, or not to say, just as he darn pleases.”
 
 ===Chinese===
-「依我看，」秘书说，「该说、还是不该说，那是马圭尔先生的事，全看他老人家高兴。
+「依我看，」秘书说，「该说、还是不该说，那是马圭尔先生的事，全看他老人家高兴。」
 
 ===Original===
 But the celebrated Barney stood upon a Persian hearthrug, beaming upon us all in a triumph too delicious for immediate translation into words. The room was furnished as a study, and most artistically furnished, if you consider outlandish shapes in fumed oak artistic. There was nothing of the traditional prizefighter about Barney Maguire, except his vocabulary and his lower jaw. I had seen over his house already, and it was fitted and decorated throughout by a high-art firm which exhibits just such a room as that which was the scene of our *tragedietta*. The person in the sequins lay glistening like a landed salmon in a quaint chair of enormous nails and tapestry compact. The secretary leaned against an escritoire with huge hinges of beaten metal. The pugilist’s own background presented an elaborate scheme of oak and tiles, with inglenooks green from the joiner, and a china cupboard with leaded panes behind his bullet head. And his bloodshot eyes rolled with rich delight from the decanter and glasses on the octagonal table to another decanter in the quaintest and craftiest of revolving spirit tables.
@@ -244,7 +244,7 @@ But the celebrated Barney stood upon a Persian hearthrug, beaming upon us all in
 “Isn’t it bully?” asked the prizefighter, smiling on us each in turn, with his black and bloodshot eyes and his bloated lip. “To think that I’ve only to invent a trap to catch a crook, for a blamed crook to walk right into! You, Mr. Man,” and he nodded his great head at me, “you’ll recollect me telling you that I’d gotten one when you come in that night with the other sport? Say, pity he’s not with you now; he was a good boy, and I liked him a lot; but he wanted to know too much, and I guess he’d got to want. But I’m liable to tell you now, or else bu’st. See that decanter on the table?”
 
 ===Chinese===
-「妙不妙？」拳王问，用他那双乌黑充血的眼睛和那片肿嘴唇，挨个儿朝我们微笑。「想想看，我不过发明了一副逮毛贼的陷阱，就真有个该死的毛贼一头撞了进来！你，这位先生，」他朝我点动他那颗大脑袋，「你还记得吧，那天晚上你跟另一位好汉一块儿进来的时候，我告诉过你我有一副？可惜呀，他这会儿没跟你同来；他是个好小子，我很喜欢他；可他想知道的太多了，我猜他这一回是心想事成了。不过这会儿我憋不住要告诉你了，再憋就要憋炸。瞧见桌上那只酒瓶了吗？」
+「妙不妙？」拳王问，用他那双乌黑充血的眼睛和那片肿嘴唇，挨个儿朝我们微笑。「想想看，我不过发明了一副逮毛贼的陷阱，就真有个该死的毛贼一头撞了进来！你，这位先生，」他朝我点动他那颗大脑袋，「你还记得吧，那天晚上你跟另一位好汉一块儿进来的时候，我告诉过你我有一副？可惜呀，他这会儿没跟你同来；他是个好小子，我很喜欢他；可他想知道的太多了，我看他只好干馋着了。不过这会儿我憋不住要告诉你了，再憋就要憋炸。瞧见桌上那只酒瓶了吗？」
 
 ===Original===
 “I was just looking at it,” said the person in sequins. “You don’t know what a turn I’ve had, or you’d offer me a little something.”
@@ -682,7 +682,7 @@ I took out my watch and showed it to Raffles without a word. It was three o’cl
 “Not yet, Bunny, but I shall. It may not be wanted for a day or so, and after all it isn’t for you to give the explanation. It would be highly suspicious if you did.”
 
 ===Chinese===
-「你想出理由了吗——他们当你正是那样一个窃贼，凭什么要打电话给他们知道的你这样一个人？」
+「你想出理由了吗——他们当你正是那样一个窃贼，凭什么要打电话给他们知道的我这样一个人？」
 
 「还没有，邦尼，但我会想出来的。兴许一两天内还用不上；再说，这番解释毕竟不该由你来给。你一给，就疑云重重了。」
 
@@ -802,7 +802,7 @@ Old Raffles opened his own door to me. I cannot remember finding him fresher, mo
 ===Chinese===
 「这正是我们想不通的地方。」
 
-「告诉你吧，我一离开你们就想通了。他把*你*叫出去，自然是为了把你也偷了！」
+「告诉你吧，我一离开你就想通了。他把*你*叫出去，自然是为了把你也偷了！」
 
 ===Original===
 And Raffles stood smiling upon me in all his incomparable radiance and audacity.

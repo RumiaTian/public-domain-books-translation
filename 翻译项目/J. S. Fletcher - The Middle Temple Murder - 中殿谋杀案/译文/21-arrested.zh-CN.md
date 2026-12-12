@@ -228,6 +228,7 @@ Rathbury sat down at his desk, watching Spargo with rapt attention.
 
 “Ex-convict. He was sentenced, at Market Milcaster Quarter Sessions, in autumn, 1891, to ten years’ penal servitude, for embezzling the bank’s money, to the tune of over two hundred thousand pounds. Served his term at Dartmoor. Went to Australia as soon, or soon after, he came out. That’s who Marbury was﻿—Maitland. Dead﻿—certain!”
 ===Chinese===
+
 拉思伯里在书桌前坐下，目不转睛地注视着斯帕戈。
 
 “他是谁？”他问。
@@ -236,7 +237,7 @@ Rathbury sat down at his desk, watching Spargo with rapt attention.
 
 “服过刑的人！”
 
-“服过刑的人。1891年秋，他在马基特·米尔卡斯特季审法庭（Quarter Sessions）上被判处十年苦役，罪名是挪用银行款项，总数超过二十万镑。刑期在达特穆尔（Dartmoor）执行。他一出狱就去了澳大利亚，前后没隔多久。马伯里就是这么个人——就是梅特兰。死了——错不了！”
+“服过刑的人。1891年秋，他在马基特·米尔卡斯特季审法庭（Quarter Sessions）上被判处十年苦役，罪名是挪用银行款项，总数超过二十万镑。刑期在达特穆尔（Dartmoor）执行。他一出狱就去了澳大利亚，前后没隔多久。马伯里就是这么个人——就是梅特兰。铁板钉钉，绝错不了！”
 
 ===Original===
 Rathbury still stared at his caller.

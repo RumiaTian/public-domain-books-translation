@@ -38,12 +38,13 @@ Sergeant Cook, the six-foot proprietor of the shop, was examining a broken windo
 “Hullo!” said Dunstable, “what’s this? New idea for ventilation? Golly, massa, who frew dat brick?”
 “Done it at ar-parse six last night, he did,” said Sergeant Cook, “the red’eaded young scallywag. Ketch ’im﻿—I’ll give ’im﻿—”
 ===Chinese===
+
 库克店是镇上一家铺子，学校的人想吃点什么的时候，最爱光顾这里。
 “不知会不会撞见阿尔伯特。”
 林顿舔了舔那颗本该有牙的地方，说他盼着呢。
 他们到时，店主库克中士（Sergeant Cook）——六英尺的大个子——正对着一块打碎的玻璃察看，嘴里喃喃自语。
 “喂！”邓斯特布尔说，“这是什么？通风换气的新招？乖乖，老板儿，哪位扔滴砖头哇？”
-“昨晚六点半干的，这小子，”库克中士说，“红头发的下手的小流氓。逮住他——我非给他——”
+“昨晚六点半干的，这小子，”库克中士说，“红头发的小流氓。逮住他——我非给他——”
 
 ===Original===
 “Sounds like dear old Albert,” said Linton. “Who did it, sergeant?”

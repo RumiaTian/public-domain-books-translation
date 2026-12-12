@@ -16,7 +16,8 @@ When Arcot and his friends awoke, the machines were ready.
 “Beyond that, I’ll see you in about two weeks,” Arcot turned, and entered the ship.
 
 ===Chinese===
-“好了，爸爸，我们已有的各种机器，图纸你们全都有了。我预计两星期内回来。这期间，你们不妨造一批飞船，装上极厚的雷卢克斯（relux）壁——经得起射线轰击一阵子的壁——给它们配上你们已有的那种初级人工物质（artificial matter）机，同时继续推进计算方面的工作。塞特星（Thett）还会把别的机器投放到这里——或者月球上。他们多半会试图用射线扫射整个地球。他们射线的集中度，不足以推动这颗行星，也不足以让它骤然降温。但生命就是另一回事了——生命极为敏感，哪怕相当温和的射线，也很容易让它涣散。我看，不妨设起几座功率极强的射线护盾站，再利用海维赛德层（Heavyside Layer）把振动传遍地球四面八方。这个想法不难领会。如果你认为值得——或者更好，如果你能说服行星际防御委员会（Interplanetary Defense Commission）那些榆木脑袋的政客，让他们也相信值得——
+
+“好了，爸爸，我们已有的各种机器，图纸你们全都有了。我预计两星期内回来。这期间，你们不妨造一批飞船，装上极厚的雷卢克斯（relux）壁——经得起射线轰击一阵子的壁——给它们配上你们已有的那种初级人工物质（artificial matter）机，同时继续推进计算方面的工作。塞特星（Thett）还会把别的机器投放到这里——或者月球上。他们多半会试图用射线扫射整个地球。他们射线的集中度，不足以推动这颗行星，也不足以让它骤然降温。但生命就是另一回事了——生命极为敏感，哪怕相当温和的射线，也很容易让它涣散。我看，不妨设起几座功率极强的射线屏障站，再利用海维赛德层（Heavyside Layer）把振动传遍地球四面八方。这个想法不难领会。如果你认为值得——或者更好，如果你能说服行星际防御委员会（Interplanetary Defense Commission）那些榆木脑袋的政客，让他们也相信值得——
 
 “除此之外，大约两星期后见。”阿科特说完转身，登上飞船。
 
@@ -56,11 +57,12 @@ In the artificial matter control room, Arcot set to work, and developed a very c
 At once they returned to normal space, and darted down toward the now distant planet. They landed again near another city, one which was situated close to a range of mountains ideally suited to their purposes. They settled, while Zezdon Afthen sent out the message of friendship. He finally succeeded in getting some reaction, a sensation of scepticism, of distrust—but of interest. They needed friends, and only hoped that these were friends. Arcot pushed a little signal button, and Morey began his share of the play. From behind a low hill a slim, pointed form emerged, a beautifully streamlined ship, the lines obviously those of a Thessian, the windows streaming light, while the visible ionization about the hull proclaimed its molecular ray screen. Instantly Zezdon Afthen, who had carefully refrained from learning the full nature of their plans, felt the intense emotion of the discovery, called out to the others, while his thoughts were flashed to the Sirians below.
 
 ===Chinese===
+
 在人工物质控制室里，阿科特动手干了起来，在操作板上推演出长长一串相当可观的形态式，其构形方程占用了全部可用的形态控制器。
 
 “好了，”阿科特终于开口，“莫里，你留在这儿。我一发信号，你就在最近那道山岭背后造出那个东西，把它升起来，朝我们这边送过来。”
 
-他们随即回到常态空间，朝那颗已远在一方的行星疾掠而下，在另一座城市附近再度降落。那座城紧挨着一带山岭，正合他们的需要。停稳之后，泽兹登·阿夫森（Zezdon Afthen）便发出友善的意念。他终于得到了些许回应——一种将信将疑、心怀戒备的感觉，但其中也有兴趣。他们需要朋友，唯愿来者果真为友。阿科特按下一枚小小的信号钮，莫里便开演他那出戏。一座低丘背后，一个细长尖锐的形体显露出来：一艘流线型漂亮之极的飞船，那线条分明是塞特人的路数，舷窗灯光四泻，艇身四周肉眼可见的电离层昭示着它的分子射线护盾。泽兹登·阿夫森先前一直刻意不去探知他们计划的全部底细，此刻当即“发现”敌船，一股强烈的情绪激荡而起，他高呼同伴，同时把念头闪向下方的天狼星人（Sirian）。
+他们随即回到常态空间，朝那颗已远在一方的行星疾掠而下，在另一座城市附近再度降落。那座城紧挨着一带山岭，正合他们的需要。停稳之后，泽兹登·阿夫森（Zezdon Afthen）便发出友善的意念。他终于得到了些许回应——一种将信将疑、心怀戒备的感觉，但其中也有兴趣。他们需要朋友，唯愿来者果真为友。阿科特按下一枚小小的信号钮，莫里便开演他那出戏。一座低丘背后，一个细长尖锐的形体显露出来：一艘流线型漂亮之极的飞船，那线条分明是塞特人的路数，舷窗灯光四泻，艇身四周肉眼可见的电离层昭示着它的分子射线屏障。泽兹登·阿夫森先前一直刻意不去探知他们计划的全部底细，此刻当即“发现”敌船，一股强烈的情绪激荡而起，他高呼同伴，同时把念头闪向下方的天狼星人（Sirian）。
 
 ===Original===
 From the attacking ship, a body shot with tremendous speed, it flashed by, barely missing the *Ancient Mariner*, and buried itself in the hillside beyond. With a terrific explosion it burst, throwing the soil about in a tremendous crater. The *Ancient Mariner* spun about, turned toward the other ship, and let loose a tremendous bombardment of molecular and cosmic rays. A great flame of ionized air was the only result. A new ray reached out from the other ship, a fan-like spreading ray. It struck the *Ancient Mariner*, and did not harm it, though the hillside behind was suddenly withered and blackened, then smoking as the temperature rose.

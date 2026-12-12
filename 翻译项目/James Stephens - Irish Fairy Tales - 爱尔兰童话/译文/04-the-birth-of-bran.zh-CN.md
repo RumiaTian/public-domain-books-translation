@@ -26,8 +26,6 @@ Among the three hundred dogs which Fionn owned there were two to whom he gave an
 ===Chinese===
 芬恩养的狗有三百条，其中有两只他疼得格外深，日夜与它们相伴。这两只，就是布兰（Bran）和斯科兰（Sceólan）。可是芬恩为什么偏偏爱这两只狗、为什么永远不肯与它们分开——任谁猜上二十年，也猜不出个所以然来。
 
----
-
 ===Original===
 Fionn’s mother, Muirne, went to wide Allen of Leinster to visit her son, and she brought her young sister Tuiren with her. The mother and aunt of the great captain were well treated among the Fianna, first, because they were parents to Fionn, and second, because they were beautiful and noble women.
 

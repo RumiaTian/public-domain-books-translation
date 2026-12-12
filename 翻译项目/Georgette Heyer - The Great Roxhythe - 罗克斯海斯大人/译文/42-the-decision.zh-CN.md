@@ -19,9 +19,6 @@ He sat down beside her, trying to smile.
 “怎么样，亲爱的克里斯？”
 
 他在她身旁坐下，想勉强一笑。
-
----
-
 ===Original===
 
 “I have come to﻿—say farewell, Lady Fanny.”
@@ -41,9 +38,6 @@ She sat very still.
 “啊……荷兰。”
 
 “是的，荷兰。您明白，我是不能再留在伦敦的，对么？”
-
----
-
 ===Original===
 
 “I suppose so,” she sighed. “Poor Chris!”
@@ -62,7 +56,7 @@ She took both his hands.
 
 “我想也是，”她叹了口气。“可怜的克里斯！”
 
-“别——可怜我！我受不了。在英格兰，我没有安宁，也没有差事。我时时刻刻想着罗克斯海斯，只想见他一面——听听他的声音——握一握他的手——”。他止住话头，咬着嘴唇。“抱歉。我没有权利拿这等——傻话来烦您。”
+“别——可怜我！我受不了。在英格兰，我没有安宁，也没有差事。我时时刻刻想着罗克斯海斯，只想见他一面——听听他的声音——握一握他的手——”他止住话头，咬着嘴唇。“抱歉。我没有权利拿这等——傻话来烦您。”
 
 她把他两只手都握住了。
 
@@ -71,9 +65,6 @@ She took both his hands.
 “您真好，”克里斯托弗说。“您一直都这么好——我——啊，能对一个人倾诉，该有多好！”
 
 “我明白。你不回罗克斯海斯那里去了？”
-
----
-
 ===Original===
 
 “I cannot. You know what happened. You have heard all the tales concerning my lord. I should be acting falsely to all that I hold most sacred if I gave way to my longing to be with him.”
@@ -86,16 +77,13 @@ She stroked his hand gently.
 
 ===Chinese===
 
-“我不能。事情的原委您是知道的。那些关于大人的流言蜚语，您也都听遍了。倘若纵容自己那股想与他厮守的渴望，便是对我心中最神圣的一切背信弃义。”
+“我不能。事情的原委您是知道的。那些关于爵爷的流言蜚语，您也都听遍了。倘若纵容自己那股想与他厮守的渴望，便是对我心中最神圣的一切背信弃义。”
 
 她又叹了口气。
 
 “而他并不——像我这样把他放在心上。这本也是奢望不得的。芬妮夫人——我并不是——在抱怨，可是——我那样深切地爱过他！我那样信任他！他却骗了我。一切都——完了。我必须把这一切忘掉。我必须忘掉罗克斯海斯，忘掉他曾之于我的一切意义。我必须远远走开，到一个不至于时时被他牵动心绪的地方去。”
 
 她轻轻抚着他的手。
-
----
-
 ===Original===
 
 “So you are for Holland? Perhaps it is best after all. But I shall miss you sadly, Chris.”
@@ -119,9 +107,6 @@ She stroked his hand gently.
 “难！”他低声道。“这是——把我的心从胸膛里活活撕出来。我——”他歪着嘴苦笑了一下。“就把它留在——他那里吧。想必有一天，我总会重归安宁的。可这些美好的岁月我会永远记得——那时候我——何等幸福。对此我应当——心存感激——感激这份记忆。总有一天我能平静地回望这一切——只是眼下——我不敢容自己多想！”
 
 “可怜的孩子，我打心底里为你难过！可你说得对；这道深深、深深的创痛终会淡去——你只会记得那些幸福，并为曾经幸福而欢喜。你还会再幸福的。你还有你哥哥呢。”
-
----
-
 ===Original===
 
 “Yes. He﻿—doesn’t count, you know. I﻿—never cared for him greatly, and since I have been with﻿—Roxhythe﻿—he has had all my love. He has it still. There will never be another in his place. I’m a weak fool﻿—but﻿—oh, Lady Frances, I want him so much!”
@@ -140,10 +125,7 @@ She tugged at his bowed shoulders.
 
 “别这样，克里斯！啊，别这样！他不值得！哦，为什么，为什么他偏偏要把你擒进他的网里去？”
 
-“天晓得。我其实并不后悔。我生命里那么多美好的东西，都是拜他所赐。而如今——别的主子我都看不上了。你瞧，我总拿他们跟他比——他们根本不配比。罗克斯海斯是——我自己也说不清——无可比拟的。”
-
----
-
+“天晓得。我其实并不后悔。我生命里那么多美好的东西，都是拜他所赐。而如今——别的主子我都看不上了。您瞧，我总拿他们跟他比——他们根本不配比。罗克斯海斯是——我自己也说不清——无可比拟的。”
 ===Original===
 
 “He is just Roxhythe,” said Fanny sadly.
@@ -159,9 +141,6 @@ Christopher caught his breath in a half-sob, half laugh.
 克里斯托弗倒抽一口气，半是呜咽，半是轻笑。
 
 “‘我是罗克斯海斯。’……我还能听见他说这话——用那种柔柔的嗓音！那么倨傲！是啊，他就是罗克斯海斯。”他站起身，咬着嘴唇。“我后天动身，弗朗西丝夫人。您不至于——把我忘得一干二净吧？”
-
----
-
 ===Original===
 
 “Forget my Chris? Is it likely? One day you will come back. I am going to wait till then. You won’t forget me, I hope?”
@@ -177,9 +156,6 @@ He kissed her hands.
 他吻了她的双手。
 
 “那决不可能。您的——种种恩情，我永远不会忘。您许我给您写信的，是么？”
-
----
-
 ===Original===
 
 “You must write,” she said. “I should be so sad if you did not.”

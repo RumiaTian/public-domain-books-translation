@@ -1,4 +1,4 @@
-## II The Pearl-Diggers / 二 采珠人
+## II The Pearl-Diggers / 第二章 采珠人
 
 ===Original===
 Well, it took us quite a while to learn that Jibby Jones was not as stupid as he looks, and that when he looks stupidest and says the queerest things is when he is farthest from being stupid. That is when that old brain of his is working hardest. It took us a couple of weeks to learn that, and to get to liking Jibby the way we did, and I don’t know that Wampus ever did think, in the bottom of his heart, that Jibby was anything but stupid and lucky.
@@ -10,7 +10,7 @@ Well, it took us quite a while to learn that Jibby Jones was not as stupid as he
 And at first we did try to “string” old Jibby good and plenty. We told him things about our river that would not have fooled a mudcat or a carp. And when we told those things to Jibby, he would look at us through his spectacles in that serious way of his, and sometimes we were sure he believed the nonsense, and sometimes we were not so sure.
 
 ===Chinese===
-而且一开始我们确实使劲“忽悠”老吉比。我们跟他讲了一些关于我们这条河的事，那些事儿连一条泥鳅或者一条鲤鱼都骗不了。而当我们把那些事讲给吉比听的时候，他就会透过眼镜用他那副认真的样子看着我们，有时候我们确定他信了那些鬼话，有时候我们又不太确定。
+而且一开始我们确实使劲“忽悠”老吉比。我们跟他讲了一些关于我们这条河的事，那些事儿连一条泥鲶或者一条鲤鱼都骗不了。而当我们把那些事讲给吉比听的时候，他就会透过眼镜用他那副认真的样子看着我们，有时候我们确定他信了那些鬼话，有时候我们又不太确定。
 
 ===Original===
 One thing we told him was about getting mussel shells out of the river. That is quite a big business around Riverbank because there are so many pearl-button factories in Riverbank and they have to have shells to cut the buttons out of. The shells they use are mussel shells﻿—a sort of clam shell﻿—and hundreds of men dredge for the shells. Some of the men rake up the shells with long two-handled rakes and others drag for them with dull hooks strung on a long crossbar. The mussels sort of bite the hooks and hang on and the dredgers pull them up.
@@ -130,7 +130,7 @@ He stopped short and looked at Jibby’s nose.
 “Timid and tender,” said Tad. “When a mussel is bearing a pearl its shell is ten times as tender as a deer’s horns when they are in velvet. The least touch of anything hard hurts the mussel and makes it drop its pearl. That’s why the pearl-divers root them out with their noses.”
 
 ===Chinese===
-“又胆小又娇嫩，”塔德说。“蚌带着珍珠的时候，它的壳比鹿茸还嫩十倍十倍。稍微碰一下硬东西，蚌就会受伤，把珍珠掉出来。所以采珠人才用鼻子把它们拱出来。”
+“又胆小又娇嫩，”塔德说。“蚌带着珍珠的时候，它的壳比鹿茸还嫩十倍。稍微碰一下硬东西，蚌就会受伤，把珍珠掉出来。所以采珠人才用鼻子把它们拱出来。”
 
 ===Original===
 “Is that the way they do?” asked Jibby.
@@ -178,7 +178,7 @@ We were in the motorboat, back in Third Slough, fishing for bullhead catfish. Th
 Well, we knew there was not much use fishing just then. The river was too high and too low; too much both and too much neither. But we had come because Jibby had wanted to come. It was the last chance he would have to fish with us. The reason was that his father had decided they must leave Birch Island sooner than they had expected and go back to New York. And the reason of that was that Mr. Jones had been asked by a publisher to write a book about spending a summer on an island in the Mississippi and the publisher had suddenly decided he did not want that book. So Mr. Jones thought he could not afford to spend any more time on the island. The publisher had expected to send Mr. Jones a thousand dollars, but now he would not, and this was the last day we were apt to spend with Jibby, fishing together and things like that.
 
 ===Chinese===
-嗯，我们知道当时钓鱼也没多大用。河水既太高又太低；太多了又太少了。但因为我们来是因为吉比想来。这是他最后一次能跟我们一起钓鱼了。原因是他爸爸决定他们得比原计划早离开桦树岛，回纽约去。这是因为琼斯先生（Mr. Jones）被一个出版商约稿，要写一本关于在密西西比河一个岛上过夏天的书，但出版商突然变卦不想要那本书了。所以琼斯先生觉得他不能再在岛上待下去了。出版商原本打算给琼斯先生一千美元，但现在不会给了，这大概是我们跟吉比一起钓鱼、一起玩的最后一天了。
+嗯，我们知道当时钓鱼也没多大用。河水既太高又太低；太多了又太少了。但我们还是来了，因为吉比想来。这是他最后一次能跟我们一起钓鱼了。原因是他爸爸决定他们得比原计划早离开桦树岛，回纽约去。这是因为琼斯先生（Mr. Jones）被一个出版商约稿，要写一本关于在密西西比河一个岛上过夏天的书，但出版商突然变卦不想要那本书了。所以琼斯先生觉得他不能再在岛上待下去了。出版商原本打算给琼斯先生一千美元，但现在不会给了，这大概是我们跟吉比一起钓鱼、一起玩的最后一天了。
 
 ===Original===
 “How do they do,” Jibby asked Tad, “when they dive for mussels and root them out?”
@@ -292,7 +292,7 @@ Wampus got frightened. “We’d better get him out,” he said. “He’ll drow
 Tad was watching pretty close. “No, he’s all right,” he said, as well as he could for laughing. “As long as his head keeps bobbing that way, he is all right; watch him nose-digging for the great pearl mussels of the Mississippi! I hope a mussel don’t bite his nose off!”
 
 ===Chinese===
-塔德看得挺仔细。“不，他没事，”他一边笑一边说。“只要他的脑袋还那样晃动，他就没事；看他用鼻子挖密西西比河的大珍珠蚌呢！我可别让蚌把他的鼻子给咬下来！”
+塔德看得挺仔细。“不，他没事，”他一边笑一边说。“只要他的脑袋还那样晃动，他就没事；看他用鼻子挖密西西比河的大珍珠蚌呢！但愿蚌别把他的鼻子给咬下来！”
 
 ===Original===
 Just then Jibby started to come up. He wiggled and squirmed himself onto his knees and staggered to his feet. After he began to wiggle, we could see nothing but muddy water, and when he stood up his face and head were one mass of soft mud. It dripped from him and ran from him, but he just put his face over the side of the boat and opened his mouth and let a mussel shell fall inside.
@@ -364,7 +364,7 @@ We all stood up, then, and looked.
 Right there in the shell was the biggest, pinkest, glisteningest, roundest pearl I ever saw in my life! No, I’ll say it was twice as big as any pearl I ever saw!
 
 ===Chinese===
-就在蚌壳里面，是我这辈子见过的最大的、最粉的、最亮的、最圆的珍珠！不，我得说它比我见过的任何珍珠都大两倍！
+就在蚌壳里面，是我这辈子见过的最大的、最粉的、最亮的、最圆的珍珠！不，我得说它是我见过的任何珍珠的两倍大！
 
 ===Original===
 “A thousand dollars!” Tad cried. “That’s worth a thousand dollars if it is worth a cent! I know! My father buys them.”

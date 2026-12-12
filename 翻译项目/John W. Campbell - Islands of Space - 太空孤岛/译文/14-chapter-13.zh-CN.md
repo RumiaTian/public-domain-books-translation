@@ -56,7 +56,7 @@ Arcot dropped the ship swiftly until they were hovering a bare hundred feet over
 
 阿科特迅速降低飞船高度，直到他们悬停在湖面上方仅一百英尺处。一条小溪蜿蜒从山坡流下，另一条则引导清澈的溢流水远去。
 
-"我怀疑这个湖里有什么大家伙，"阿科特缓缓说道，若有所思。"不过，即便是小鱼也可能是致命的。我们还是稳妥起见，把所有生命形式——细菌也好，其他也好——统统清除。稍稍调高分子运动射线，充分扩散，就能解决问题。"
+"我觉得这个湖里不太可能有什么大家伙，"阿科特缓缓说道，若有所思。"不过，即便是小鱼也可能是致命的。我们还是稳妥起见，把所有生命形式——细菌也好，其他也好——统统清除。稍稍调高分子运动射线，充分扩散，就能解决问题。"
 
 ===Original===
 Since the molecular ray directed the motion of the molecules of matter, it prevented chemical reactions from taking place, even when greatly diffused; all the molecules tend to go in the same direction to such an extent that the delicate balance of chemical reactions that is life is upset. It is too delicate a thing to stand any power that upsets the reactions so violently. All things are killed instantly.
@@ -86,7 +86,7 @@ Arcot was carrying a load of food in a box. He had neutralized his weight until,
 ===Chinese===
 每个人都穿着动力服来协助搬运物资，因为这里的重力略高于地球。气压的差异小到几乎难以察觉；他们甚至将飞船内部的气压也做了相应调整。
 
-他们打算在这里停留一阵。能再次躺在温暖的阳光下真是惬意——惬意得让人几乎忘记了自己身处距离家园星球数万亿光年之遥的异星。头顶那颗温暖耀眼的恒星并非老家的太阳（Old Sol），这一点实在难以意识到。
+他们打算在这里停留一阵。能再次躺在温暖的阳光下真是惬意——惬意得让人几乎忘记了自己身处距离家园星球数万亿英里之遥的异星。头顶那颗温暖耀眼的恒星并非老家的太阳（Old Sol），这一点实在难以意识到。
 
 阿科特搬着一箱食物。他将自身重量中和，连人带物大约只有一百磅。这样做是为了让他能拖着一根软管走向水面，好用作水泵的进水管。
 
@@ -136,7 +136,7 @@ Arcot grabbed Morey's leg and turned his power down until he had a weight of fif
 
 "只要你赶紧把这该玩艺儿拆下来——或者在我脚上绑块铅锭，我就不窜了！"莫里一边回答，一边开始拆卸装置的绑带。
 
-"你最好先别动，"阿科特说，"你现在要是把它拆了，我们肯定得用'古代水手号'去追它。它会产生一个人类根本承受不了的加速度——大概五千个重力加速度，如果箭管能撑住的话。而且那上面装有隐形装置，你就会损失一套宝贵的隐形服。克制一下，小伙子，我去给你弄个新的控制旋钮。
+"你最好先别动，"阿科特说，"你现在要是把它拆了，我们肯定得用'古代水手号'去追它。它会产生一个人类根本承受不了的加速度——大概五千个重力加速度，如果电子管能撑住的话。而且那上面装有隐形装置，你就会损失一套宝贵的隐形服。克制一下，小伙子，我去给你弄个新的控制旋钮。
 
 "韦德，给这小子找块石头压着。最好绑在他脖子上，免得他忘了又飘进太空。在太空中找那么个小东西可麻烦了，我答应过他父亲，如果还剩点什么东西的话会把遗体带回去。"他松开了莫里，韦德递给他一块大石头。
 

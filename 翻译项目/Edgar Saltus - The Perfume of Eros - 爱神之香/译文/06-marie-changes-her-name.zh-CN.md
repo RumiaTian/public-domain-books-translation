@@ -5,7 +5,7 @@ Gay Street knew Marie no more. Twenty-second Street made her acquaintance. There
 These quarters, convenient for him, to her were temporary. She regarded them as a tent on the road to the slopes. Even in that light they were attractive. Though small, they were fastidiously furnished and formed what agents call a “bijou.” Loftus, who had whims which the girl thought poetic, preferred “aviary.” He preferred, too, that she should change her name. Durand seemed to him extremely plebeian. Mentally he cast about. Leroy suggested itself. It had in it an echo of France and also of old New York. As such it appealed to him and, therefore, to her. There and then Marie became known as Miss Leroy and, incidentally, very busy.
 
 ===Chinese===
-盖伊街再不识玛丽了。第二十二街与她结了识。在那里，阿伦德尔公寓——一幢就在格拉默西公园拐角处的公寓楼——洛夫特斯为她觅了下处。
+盖伊街再不识玛丽了。第二十二街（Twenty-second Street）与她结了识。在那里，阿伦德尔公寓（Arundel）——一幢就在格拉默西公园拐角处的公寓楼——洛夫特斯为她觅了下处。
 这处下处，于他方便，于她则只是暂栖。她把它看作通往那片斜坡路上的一顶帐篷。即便如此看，它也颇为动人。屋子虽小，陈设却考究至极，凑成中介人所称的「小珍品」。洛夫特斯有些怪念头，姑娘以为那是诗意，他倒更爱叫它「鸟舍」。他也更愿她改个名字。杜朗这姓在他看来太鄙俗。他心里盘算。勒鲁瓦（Leroy）自行浮现。它带有法国的回响，也带有旧纽约的回响。这样它合他意，因而也合她意。就在那儿、就在那时，玛丽以勒鲁瓦小姐之名行世，顺带也忙得不可开交。
 
 ===Original===
@@ -13,7 +13,7 @@ Every day Annette, Juliette and Marguerite had frocks for her to try on. There w
 In the flowers there were thorns, of course. Marie worried about many things, yet mainly because Mrs. Loftus had not yet “seen and learned to love her.” Against that, though, there were difficulties. At first Mrs. Loftus had a dreadful cold. Then she had gone out of town to recuperate. This was very unfortunate, but like the quarters, only temporary. Loftus assured her of that. What he said was gospel.
 
 ===Chinese===
-每天安奈特、朱丽叶特与玛格丽特都有衣裙送来给她试。与衣裙相配的帽子也有。内衣也要挑，那料子轻如月光，细布薄得能从一枚戒指中穿过。此外还有坦博里尼先生（Signor Tambourini），负责教她如何驾驭自己的嗓音；还有梅尼蒙当男爵（Baron Mesnilmontant），负责教她如何驾驭一匹马。她想出门时，只消打个电话，五分钟内门口便有一辆维多利亚式马车候着。那位曾搅得科恩先生不得安宁的花商，每隔一日便为她的起居室送花来。
+每天阿内特、朱丽叶特与玛格丽特都有衣裙送来给她试。与衣裙相配的帽子也有。内衣也要挑，那料子轻如月光，细布薄得能从一枚戒指中穿过。此外还有坦布里尼先生（Signor Tambourini），负责教她如何驾驭自己的嗓音；还有梅尼蒙当男爵（Baron Mesnilmontant），负责教她如何驾驭一匹马。她想出门时，只消打个电话，五分钟内门口便有一辆维多利亚式马车候着。那位曾搅得科恩先生不得安宁的花商，每隔一日便为她的起居室送花来。
 花中自有刺，这是自然。玛丽为许多事发愁，可主要还是因为洛夫特斯太太至今尚未「认识她、爱上她」。不过此事也有难处。起初洛夫特斯太太患了重感冒。随后她又出城养病去了。这实在不幸，可如同那下处一样，只是暂时的。洛夫特斯如此向她保证。他所说的话便是福音。
 
 ===Original===
@@ -69,7 +69,7 @@ The dinner, perfect in itself, was perfectly served. The appointments were super
 During the preliminary courses stocks were the sole topic. There was a boom on in the Street. Everybody was making money, including Marie, for whom Loftus had bought a few hundred A.O.T.
 
 ===Chinese===
-晚宴本身尽善尽美，侍应也无可挑剔。陈设上乘，餐桌令人悦目。洛夫特斯做事，要么不做，做便做得漂亮。玛丽身着帕坎（Paquin）的一袭新作——由安奈特从海外购来——观之赏心悦目。她右边坐着奥尔，左边是安南代尔。他们与洛夫特斯之间，另有六七位男士。众人皆端庄有礼、举止得体。除开没有女宾、以及另有一桩之外，毫无迹象表明他们不是在某个时髦的年轻已婚妇人家中。所说的话，没有一句不能在舞厅里高声嚷出。所含的暗示，没有一丝不是极为得体的。唯有在这一层上，这顿晚宴才与你在纽约上层圈子里可能赴的任何一场不同。
+晚宴本身尽善尽美，侍应也无可挑剔。陈设上乘，餐桌令人悦目。洛夫特斯做事，要么不做，做便做得漂亮。玛丽身着帕坎（Paquin）的一袭新作——由阿内特从海外购来——观之赏心悦目。她右边坐着奥尔，左边是安南代尔。他们与洛夫特斯之间，另有六七位男士。众人皆端庄有礼、举止得体。除开没有女宾、以及另有一桩之外，毫无迹象表明他们不是在某个时髦的年轻已婚妇人家中。所说的话，没有一句不能在舞厅里高声嚷出。所含的暗示，没有一丝不是极为得体的。唯有在这一层上，这顿晚宴才与你在纽约上层圈子里可能赴的任何一场不同。
 头几道菜上时，股票是唯一的话题。华尔街正逢涨潮。人人都在赚钱，玛丽也包括在内——洛夫特斯替她买了几百股 A.O.T.。
 
 ===Original===

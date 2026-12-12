@@ -50,7 +50,7 @@ It was unfortunate that Miriam never took to the house from the first. She did n
 
 「这儿有个地方，」波利先生说，「咱们可以摆几盆花。」
 
-「我不来，」米丽亚姆说。「米妮和她那盆麝香花，已经够我受的了。……
+「我不来，」米丽亚姆说。「米妮和她那盆麝香花，已经够我受的了。……」
 
 ===Original===
 They stayed for a week in a cheap boarding house before they moved in. They had bought some furniture in Stamton, mostly secondhand, but with new cheap cutlery and china and linen, and they had supplemented this from the Fishbourne shops. Miriam, relieved from the hilarious associations of home, developed a meagre and serious quality of her own, and went about with knitted brows pursuing some ideal of “ ’aving everything right.” Mr. Polly gave himself to the arrangement of the shop with a certain zest, and whistled a good deal until Miriam appeared and said that it went through her head. So soon as he had taken the shop he had filled the window with aggressive posters announcing in no measured terms that he was going to open, and now he was getting his stuff put out he was resolved to show Fishbourne what window dressing could do. He meant to give them boater straws, imitation Panamas, bathing dresses with novelties in stripes, light flannel shirts, summer ties, and ready-made flannel trousers for men, youths and boys. Incidentally he watched the small fishmonger over the way, and had a glimpse of the china dealer next door, and wondered if a friendly nod would be out of place. And on the first Sunday in this new life he and Miriam arrayed themselves with great care, he in his wedding-funeral hat and coat and she in her going-away dress, and went processionally to church, a more respectable looking couple you could hardly imagine, and looked about them.
@@ -400,7 +400,7 @@ Among other shopkeepers in the High Street there was Chuffles, the grocer, a sma
 ===Chinese===
 波利先生同全体同行同业的交往，迟早都被这一类不愉快的事件弄脏，到最后连一个朋友也没剩下，孤寂把连铺子门口都变得可怕。铺子在他四下里一家家破产，新面孔来了，新交情冒出来，可迟早总要生出龃龉——这些吃得太糟、住得太挤、烦闷苦恼的街坊们绷着的那股紧张劲儿，让龃龉不可避免。单说波利先生天天都得见他们、没法躲开他们这一条，就足以叫他们在他那颗烦躁活跃的心里几乎无法忍受。
 
-大街上别的店主当中，有杂货商查弗尔斯（Chuffles），一个毛茸茸、默不作声、一心一意的重婚小个子——因为一桩同他妻妹有瓜葛的丑闻，吃过街坊小青年们敲锅打盆的「粗野奏乐」，可他这人本身又乏味之至；还有第二家杂货商汤克斯（Tonks），一个老头，带着一个更老、极度衰弱的老婆，两口子都叫虔诚淹到了脖子。汤克斯破了产，铺面换了一家国民食品公司（National Provision Company）的分号，经理是个人精，活脱一只狐狸——只差不会吠。玩具糖果铺是个举止叫人反感的老妇人开的，街尾那爿小鱼铺也是。柏林毛线铺破了产，改成报铺，又落到一个害痨病的针线服饰商手里，最后落到一个文具商手里；街尾那三间铺子，在自行车修理兼贩卖商、留声机商、烟贩、六便士半廉价百货铺主、鞋匠、菜贩和一位活动电影窥景柜经营者的手里，在资不抵债的泥潭里进进出出地打滚——可他们谁也没给波利先生供应过友谊。
+大街上别的店主当中，有杂货商查弗尔斯（Chuffles），一个毛茸茸、默不作声、一心一意的重婚小个子——因为一桩同他妻妹有瓜葛的丑闻，吃过街坊小青年们敲锅打盆的「粗野奏乐」，可他这人本身又乏味之至；还有第二家杂货商汤克斯（Tonks），一个老头，带着一个更老、极度衰弱的老婆，两口子都叫虔诚淹到了脖子。汤克斯破了产，铺面换了一家国民食品公司（National Provision Company）的分号，经理是个人精，活脱一只狐狸——只除了他还会吠。玩具糖果铺是个举止叫人反感的老妇人开的，街尾那爿小鱼铺也是。柏林毛线铺破了产，改成报铺，又落到一个害痨病的针线服饰商手里，最后落到一个文具商手里；街尾那三间铺子，在自行车修理兼贩卖商、留声机商、烟贩、六便士半廉价百货铺主、鞋匠、菜贩和一位活动电影窥景柜经营者的手里，在资不抵债的泥潭里进进出出地打滚——可他们谁也没给波利先生供应过友谊。
 
 ===Original===
 These adventurers in commerce were all more or less distraught souls, driving without intelligible comment before the gale of fate. The two milkmen of Fishbourne were brothers who had quarrelled about their father’s will, and started in opposition to each other; one was stone deaf and no use to Mr. Polly, and the other was a sporting man with a natural dread of epithet who sided with Hinks. So it was all about him, on every hand it seemed were uncongenial people, uninteresting people, or people who conceived the deepest distrust and hostility towards him, a magic circle of suspicious, preoccupied and dehumanised humanity. So the poison in his system poisoned the world without.
@@ -608,7 +608,7 @@ Mr. Chuffles, the scandalous grocer, joined the throng about the principal comba
 “*’E* ought—*’e* ought (kik) pick them up,” protested Mr. Rusper.
 
 ===Chinese===
-他们两位的做派都极其恳切、极其讲理。他们巴望人人都把他们看作为着对正义的热爱和世界的永久福祉而行事的有担当、有智识的人士。他们觉得必须把这件事当作一桩深重的、关乎公众的大事来处理。他们想要解释、想要演说、想要昭示他们所做的每一件事的全盘必要性。波利先生深信，他这辈子从来没有比把脚插进那只卫生垃圾箱的一刻更绝对正确过；拉斯珀先生则认为，他朝波利先生头发的那一揪，是他别无光彩的一生中唯一一次无可挑剔的冲动。可他们心里都清楚：稍不小心，一个闪失越出了他们至今维持的这副高昂气性与无情尊严的边线，他们马上就会变得可笑。无论如何不能变得可笑——这一点他们看得分明。
+他们两位的做派都极其恳切、极其讲理。他们巴望人人都把他们看作为着对正义的热爱和世界的永久福祉而行事的有担当、有智识的人士。他们觉得必须把这件事当作一桩深重的、关乎公众的大事来处理。他们想要解释、想要演说、想要昭示他们所做的每一件事的全盘必要性。波利先生深信，他平生做过的任何事，都绝不如把脚插进那只卫生垃圾箱那一刻来得理直气壮；拉斯珀先生则认为，他朝波利先生头发的那一揪，是他别无光彩的一生中唯一一次无可挑剔的冲动。可他们心里都清楚：稍不小心，一个闪失越出了他们至今维持的这副高昂气性与无情尊严的边线，他们马上就会变得可笑。无论如何不能变得可笑——这一点他们看得分明。
 
 那个名声狼藉的杂货商查弗尔斯也凑到主战者四周的人群里，像弃儿该有的那样一声不吭，带着一副悲戚而愿效绵力的神情，扶起了波利先生的自行车。甘贝尔家夏季雇的跑街小童见样学样，把垃圾箱和提桶的体面一一恢复。
 
@@ -656,7 +656,7 @@ Mr. Chuffles, the scandalous grocer, joined the throng about the principal comba
 ===Chinese===
 「有人瞧见是怎么开始的吗？」温特谢德先生说。
 
-「*我*当时在铺子里。」拉斯珀太太冷不丁从门阶上开了口，一声女人嗓子突如其来的尖锐惊惶，穿透了那一小群男人和男孩。「要找证人的话，我想我还有条舌头。眼看自己的丈夫挨了打，我想我总还有权出个声。我丈夫走出去跟波利先生说话——他正在咱们的提桶家什中间跳车——他就立刻一头顶了他肚子——立刻——凶狠至极——顶了他。而且刚吃过午饭，他身子又远远说不上硬朗。我差点尖叫出来。不过拉斯珀当场就揪住了他，这话我得替拉斯珀说。……
+「*我*当时在铺子里。」拉斯珀太太冷不丁从门阶上开了口，一声女人嗓子突如其来的尖锐惊惶，穿透了那一小群男人和男孩。「要找证人的话，我想我还有条舌头。眼看自己的丈夫挨了打，我想我总还有权出个声。我丈夫走出去跟波利先生说话——他正在咱们的提桶家什中间跳车——他就立刻一头顶了他肚子——立刻——凶狠至极——顶了他。而且刚吃过午饭，他身子又远远说不上硬朗。我差点尖叫出来。不过拉斯珀当场就揪住了他，这话我得替拉斯珀说。……」
 
 「我走了。」波利先生突然说，挣脱了那英日合璧的擒拿，伸出双手要他的自行车。
 

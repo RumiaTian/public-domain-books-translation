@@ -22,8 +22,6 @@ My friend of the caubeen and naked shanks, then, commenced, and continued his re
 他的话我尚能转述，但他那一张机敏而富于神采的面孔所带来的妙处，却须由诸君自行想象；而更难复现的，或许是他那动听的土腔（brogue）所成的和谐——那腔调一如我们亲爱祖国之地的旋律，无论是留下一缕欢笑，还是留下一缕哀愁，都同样恰如其分；它能轻易地逗人发笑，也能同样轻易地撩拨人的心弦；它本身就是一曲民族的乐音——我只盼它永永远远——尽管为人所嘲弄、所轻鄙——永永远远不会像我们那失去的古竖琴之音一般，从此在我国的田野之上销声匿迹，无论是在欢迎与亲昵之时，还是在戏谑与悲戚之际，都能继续激荡爱尔兰男儿与爱尔兰女儿的心。
 于是，我这位头戴扁圆帽、光着小腿的朋友，便开了口，将他这段故事一段段讲下去，所用的字句，大致如下：
 
----
-
 ===Original===
 Av coorse ye often heerd talk of Billy Malowney, that lived by the bridge of Carrickadrum. “Leum-a-rinka” was the name they put on him, he was sich a beautiful dancer. An’ faix, it’s he was the rale sportin’ boy, every way﻿—killing the hares, and gaffing the salmons, an’ fightin’ the men, an’ funnin’ the women, and coortin’ the girls; an’ be the same token, there was not a colleen inside iv his jurisdiction but was breakin’ her heart wid the fair love iv him.
 Well, this was all pleasant enough, to be sure, while it lasted; but inhuman beings is born to misfortune, an’ Bill’s divarshin was not to last always. A young boy can’t be continially coortin’ and kissin’ the girls (an’ more’s the pity) without exposin’ himself to the most eminent parril; an’ so signs an’ what should happen Billy Malowney himself, but to fall in love at last wid little Molly Donovan, in Coolnamoe.
@@ -90,7 +88,7 @@ So away wid him, and the dhrums and fifes playing, an’ a dozen more unforthuna
 ===Chinese===
 哎，就在这副孩童似的醉态之中，他沿着大路一路「行军」，走得几乎跟字母 S 一样笔直，嘴里一边咒骂着姑娘，一边嚷着要再来点威士忌——您猜他撞见了谁？正撞上了威尔士「混成步兵团」的一位招募军士。
 那军士机灵得很，便凑上前去跟他搭起话来；没多大工夫，便已把他请进墨菲（Murphy）开的酒馆里坐着了，面前摆着一杯漂漂亮亮的潘趣酒，国王陛下赏下的饷钱，也妥妥帖帖、舒舒服服地揣进了他马裤口袋最底下那条褶子里。
-就这么着，他便被带走了——一路上鼓乐齐鸣，还有一打同样倒霉的穷光蛋刚刚跟他一道应了募——他一边跟军士握手，一边每时每刻都在赌咒发誓说再也不理女人了；直到他神志清醒过来时，老天，他已经走上通往都柏林的大路足足十里了，莫莉和那一切，全都抛在了身后。
+就这么着，他便被带走了——一路上鼓乐齐鸣，还有一打同样倒霉的穷光蛋刚刚跟他一道应了募——他一边跟军士握手，一边每时每刻都在赌咒发誓说再也不理女人了；直到他神志清醒过来时，老天，他已经走上通往都柏林的大路足足十英里了，莫莉和那一切，全都抛在了身后。
 
 ===Original===
 It id be no good tellin’ you iv the letters he wrote to her from the barracks there, nor how she was breaking her heart to go and see him just wanst before he’d go; but the father an’ mother would not allow iv it be no manes.
@@ -148,7 +146,7 @@ An’ sure enough the Frinch was overjoyed beyant all bounds, an’ small blame 
 At any rate, the news kem home how Billy Malowney was murdhered by the Frinch in furrin parts.
 
 ===Chinese===
-哎，比利·马洛尼大吼了一声，便像个滑动的东西一般，从战场上滚了开去（据远处观战的波拿巴和威灵顿公爵两人一致的看法），一路滚进了荣耀里去。
+哎，比利·马洛尼大吼了一声，便像颗圆球一般，从战场上滚了开去（据远处观战的波拿巴和威灵顿公爵两人一致的看法），一路滚进了荣耀里去。
 于是法国人自然欣喜若狂、无以复加——这倒也怪不得他们——而据说威灵顿公爵呢，自那以后便再也没像从前那样意气风发过。
 无论如何，比利·马洛尼在异国他乡被法国人杀害的消息，就这么传回了家乡。
 
@@ -159,7 +157,7 @@ It was nigh hand a year from the time whin the news iv Leum-a-rinka bein’ kill
 
 ===Chinese===
 哎，这一路下来，您尽管信，前来向漂亮的莫莉·多诺万求亲的小伙子可是从未断过的；可她不是这样推托、就是那样搪塞，总能一次又一次地把他们打发掉。虽说她爹娘做父母的，自然急着想把她体面地嫁出去，却也不愿违背她的心意硬把她许配了。
-就这样，她一时答应、一时又拖着，竟从这一个圣灰节（Shrove）挨到了下一个圣灰节，直挨到比利·马洛尼应募远赴海外服役之后，整整将近七年都过去了。
+就这样，她一时答应、一时又拖着，竟从这一个忏悔节（Shrove）挨到了下一个忏悔节，直挨到比利·马洛尼应募远赴海外服役之后，整整将近七年都过去了。
 「跳跃舞者莱姆」被法国人打死的消息传回家乡，至今也快满一年了；非但没能忘掉他，反倒随着四季更替，莫莉的脸色一日比一日苍白、神情一日比一日孤寂，邻里们都觉着她是要痨病上身了；待到利斯纳莫的集市日又转回来时，她便是这般光景。
 
 ===Original===

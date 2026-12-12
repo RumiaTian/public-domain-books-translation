@@ -32,19 +32,20 @@ Peter seemed not to receive the proposition favourably, and whispered something 
 “The farther together the better for the boy’s sake,” grumbled Peter, loud enough for Philammon﻿—perhaps for the old priest﻿—to overhear him.
 
 ===Chinese===
-他坐在台阶上，垫着自己的羊皮，像沙漠真正的孩子那样，浴在一团炽烈阳光里晒着——那阳光把黑色石材晒得烫手，赤手不敢触摸——一面望着燕子穿梭在塞拉匹斯神庙（Serapeium）的列柱间，一面想着自己从前多爱看它们在塞提斯（Scetis）那亲切的老幽谷里翻转盘旋、像鹰隼般上下捕食的空中之舞。一群带着官司、上诉、请愿书的市民，正从宗主教的接见室里出出进进。彼得（Peter）和会吏总在不远处的阴凉里等候抚慰弟兄会（parabolani）集结，一面低声恳切地谈着早晨的活计，谈话里时而可闻希帕蒂娅（Hypatia）和俄瑞斯忒斯（Orestes）的名字。
 
-一位老司铎走上前来，朝会吏总恭恭敬敬地鞠了一躬，请求派一名抚慰弟兄会成员相助。他那儿有一户水手人家，全家都染了热病，得立刻送进医院。
+他坐在台阶上，垫着自己的羊皮，像沙漠真正的孩子那样，浴在一团炽烈阳光里晒着——那阳光把黑色石材晒得烫手，赤手不敢触摸——一面望着燕子穿梭在塞拉匹斯神庙（Serapeium）的列柱间，一面想着自己从前多爱看它们在塞提斯（Scetis）那亲切的老幽谷里翻转盘旋、像鹰隼般上下捕食的空中之舞。一群带着官司、上诉、请愿书的市民，正从宗主教的接见室里出出进进。彼得（Peter）和会吏长在不远处的阴凉里等候抚慰弟兄会（parabolani）集结，一面低声恳切地谈着早晨的活计，谈话里时而可闻希帕蒂娅（Hypatia）和俄瑞斯忒斯（Orestes）的名字。
 
-会吏总瞟了他一眼，随口应了句「很好」，便又继续他们的话头。
+一位老司铎走上前来，朝会吏长恭恭敬敬地鞠了一躬，请求派一名抚慰弟兄会成员相助。他那儿有一户水手人家，全家都染了热病，得立刻送进医院。
+
+会吏长瞟了他一眼，随口应了句「很好」，便又继续他们的话头。
 
 司铎把腰弯得更低，陈说眼下急需救助。
 
 「真是奇了，」彼得对着塞拉匹斯神庙里的那些燕子说，「有些人竟在自己本堂区里拉不到足够的人脉，连最简单的善工都办不成，非得来麻烦宗主教大人。」
 
-老司铎含含糊糊地赔了几句不是，会吏总也不再屈尊看他第二眼，只说——「给他找个人，彼得弟兄。随便谁都成。那边那个小子——菲拉蒙——在那儿做什么？让他跟希拉克斯（Hieracas）师父去吧。」
+老司铎含含糊糊地赔了几句不是，会吏长也不再屈尊看他第二眼，只说——「给他找个人，彼得弟兄。随便谁都成。那边那个小子——菲拉蒙——在那儿做什么？让他跟希拉卡斯（Hieracas）师父去吧。」
 
-彼得似乎对这安排并不乐意，低声向会吏总嘀咕了几句……
+彼得似乎对这安排并不乐意，低声向会吏长嘀咕了几句……
 
 「不行。别人我都少不了。烦人的人，自有烦人的活该被伺候。来吧——弟兄们都到齐了；我们一同去。」
 
@@ -144,17 +145,18 @@ No answer.
 “Ah, there are a great many among them who have not much business where they are. Don’t say I said so. But many a rich man puts his name on the list of the guild just to get his exemption from taxes, and leaves the work to poor men like you. Rotten, rotten! my son, and you will find it out. The preachers, now﻿—people used to say﻿—I know Abbot Isidore did﻿—that I had as good a gift for expounding as any man in Pelusium; but since I came here, eleven years since, if you will believe it, I have never been asked to preach in my own parish church.”
 
 ===Chinese===
+
 菲拉蒙够机敏，看得出单凭断言并不等于有了凭证。可彼得那套「理当如此，故而如此」的论证，倒能省下不少麻烦……况且，他的消息来源想必也极可靠。于是菲拉蒙一路走下去，心头阴郁，自己也不知其故——他如今对希帕蒂娅已形成了新的看法：她是个可怕的女巫——一个梅莎琳娜（Messalina），她那窝巢里充斥着妖法邪仪与被毁的男人灵魂。可若她所能教的不过如此，她的门人拉斐尔那股刚毅，又是从何习得？倘若哲学真如他们所说的那样早已绝嗣，那么拉斐尔又算什么呢？
 
-正说着，彼得和其余的人拐进一条小巷，留下菲拉蒙与希拉克斯结伴同去办他们共同的差事。他们默默走了一段路，上了一条街又下一条街，直到菲拉蒙一时无话可说，便问他们要往哪儿去。
+正说着，彼得和其余的人拐进一条小巷，留下菲拉蒙与希拉卡斯结伴同去办他们共同的差事。他们默默走了一段路，上了一条街又下一条街，直到菲拉蒙一时无话可说，便问他们要往哪儿去。
 
-「无论如何，是往我所要去的地方。不成的，年轻人！我一个司铎，既已受了会吏总和读经员的气，便不要再受你的气了。」
+「无论如何，是往我所要去的地方。不成的，年轻人！我一个司铎，既已受了会吏长和读经员的气，便不要再受你的气了。」
 
 「我实在并无恶意。」
 
 「自然没有；你们这套都学得一样精，年纪小的从年纪大的那儿一学就会。嘴上比奶油还滑，其实是一把把利剑。」
 
-「你不是在抱怨会吏总和他那几位同伴吧？」菲拉蒙说——他对所属的这团体当然满怀着好斗的敬意。
+「你不是在抱怨会吏长和他那几位同伴吧？」菲拉蒙说——他对所属的这团体当然满怀着好斗的敬意。
 
 没有回答。
 
@@ -188,9 +190,10 @@ No answer.
 “Sent him a letter to say that if he dared to do such a thing again he should really be forced to expose him! So the fellow, taking courage, brought his money himself the next time; and all the world says that Cyril would have made him a bishop after all, if Abbot Isidore had not written to remonstrate.”
 
 ===Chinese===
+
 「您老说笑罢！」
 
-「我是个受过洗的人，这话千真万确。我知道为什么——我知道为什么：他们这儿怕伊西多的人。……也许是怕他们染上了那位圣者直言无忌的脾气——亚历山大城里的耳朵可娇贵呢。再说这一带也有些人，永远不肯饶恕他当年插手管的那桩事——马克（Marc）、佐西穆斯（Zosimus）、马丁尼安（Martinian）那三个恶棍，以及由此而来的一封信；还有另一封信，我们都知道的，论的是把强盗和放高利贷者的不义之财拿来充作教会的施舍之用。『区利罗从不忘记。』他对每一个帮过他忙的人都这么说。……他对每一个他以为害过他的人，也同样如此。所以如今我在此地当个卑微的司铎苦熬着，像彼得读经员这种家伙，却俯视我，把我看作他们的奴仆。可世道从来如此。从没有哪位主教——除了蒙福的奥古斯丁（Augustine）——但愿我当年听了院长的话，去希坡（Hippo）找他！——没有哪位主教，身边没有一批阿谀者和搬弄是非的人；而且通常那会吏总便是他们的头目，专候着主教一死，就跨过那些勤勤恳恳的本堂司铎的头顶，跳上主教的位子。可世道便是如此。最圆滑、最油嘴、最聒噪的那一个；能给慈善事业拉来最多钱的那一个，也不问钱的来路和手段；最能替主教分忧代劳、凡事逢迎、靠刺探偷听替主教省下亲眼看的眼力——这才是在亚历山大、在君士坦丁堡（Constantinople），便是在罗马（Rome）本地，能得意的人。你瞧；这一座大城，连同它全体司铎，统共只有七位执事；他们和会吏总便是这城、和我们的主子。他们和那彼得替区利罗打理一切，等区利罗把会吏总升作主教，他便会把彼得升作会吏总。……他们得了他们的赏，他们得了他们的赏；区利罗呢，要说起来，也得了他的。」
+「我是个受过洗的人，这话千真万确。我知道为什么——我知道为什么：他们这儿怕伊西多的人。……也许是怕他们染上了那位圣者直言无忌的脾气——亚历山大城里的耳朵可娇贵呢。再说这一带也有些人，永远不肯饶恕他当年插手管的那桩事——马克（Marc）、佐西穆斯（Zosimus）、马丁尼安（Martinian）那三个恶棍，以及由此而来的一封信；还有另一封信，我们都知道的，论的是把强盗和放高利贷者的不义之财拿来充作教会的施舍之用。『区利罗从不忘记。』他对每一个帮过他忙的人都这么说。……他对每一个他以为害过他的人，也同样如此。所以如今我在此地当个卑微的司铎苦熬着，像彼得读经员这种家伙，却俯视我，把我看作他们的奴仆。可世道从来如此。从没有哪位主教——除了蒙福的奥古斯丁（Augustine）——但愿我当年听了院长的话，去希波（Hippo）找他！——没有哪位主教，身边没有一批阿谀者和搬弄是非的人；而且通常那会吏长便是他们的头目，专候着主教一死，就跨过那些勤勤恳恳的本堂司铎的头顶，跳上主教的位子。可世道便是如此。最圆滑、最油嘴、最聒噪的那一个；能给慈善事业拉来最多钱的那一个，也不问钱的来路和手段；最能替主教分忧代劳、凡事逢迎、靠刺探偷听替主教省下亲眼看的眼力——这才是在亚历山大、在君士坦丁堡（Constantinople），便是在罗马（Rome）本地，能得意的人。你瞧；这一座大城，连同它全体司铎，统共只有七位执事；他们和会吏长便是这城、和我们的主子。他们和那彼得替区利罗打理一切，等区利罗把会吏长升作主教，他便会把彼得升作会吏长。……他们得了他们的赏，他们得了他们的赏；区利罗呢，要说起来，也得了他的。」
 
 「怎么说？」
 
@@ -236,6 +239,7 @@ The old man laughed bitterly.
 “Why, Valens sent his chief cook to stop Basil of Caesarea from opposing the Court doctrine.… I tell you, the great battle in these cases is to get votes from courts, or to get to court yourself. When I was young, the Council of Antioch had to make a law to keep bishops from running off to Constantinople to intrigue, under pretence of pleading the cause of the orphan and widow. But what’s the use of that, when every noisy and ambitious man shifts and shifts, from one see to another, till he settles himself close to Rome or Byzantium, and gets the emperor’s ear, and plays into the hands of his courtiers?”
 
 ===Chinese===
+
 「他必是不知那人的品性，」可怜的菲拉蒙说，竭力替他找托词。
 
 「整个三角洲都为此事传得沸沸扬扬。伊西多给他去信去了一封又一封。」
@@ -264,7 +268,7 @@ The old man laughed bitterly.
 
 「厨子？」
 
-「嘿，瓦伦斯（Valens）当年就派他的主厨去阻止凯撒利亚的巴西略（Basil of Caesarea）反对宫廷的教义。……我告诉你，这种场合最大的争斗，就是从宫廷拉选票，或是自己钻进宫廷去。我年轻那会儿，安提阿公会议（Council of Antioch）还不得不立一条规矩，禁止主教们借口为孤儿寡妇伸冤，跑到君士坦丁堡去营私舞弊。可那有什么用？那些聒噪而野心勃勃的人，从一个教区挪到另一个教区，直到挨近罗马或拜占庭（Byzantium），得了皇帝的耳朵，又与他的廷臣们沈瀣一气——这又有什么用？」
+「嘿，瓦伦斯（Valens）当年就派他的主厨去阻止凯撒利亚的巴西略（Basil of Caesarea）反对宫廷的教义。……我告诉你，这种场合最大的争斗，就是从宫廷拉选票，或是自己钻进宫廷去。我年轻那会儿，安提阿公会议（Council of Antioch）还不得不立一条规矩，禁止主教们借口为孤儿寡妇伸冤，跑到君士坦丁堡去营私舞弊。可那有什么用？那些聒噪而野心勃勃的人，从一个教区挪到另一个教区，直到挨近罗马或拜占庭（Byzantium），得了皇帝的耳朵，又与他的廷臣们沆瀣一气——这又有什么用？」
 
 ===Original===
 “Is it not written, ‘Speak not evil of dignities’?” said Philammon, in his most sanctimonious tone.
@@ -406,6 +410,7 @@ On that point, indeed, he obtained nothing but fresh invective; but when his com
 “Do so,” said Philammon, who, possessed with a new idea, wished for nothing more. And there the matter dropped for the time.
 
 ===Chinese===
+
 菲拉蒙默默走在老司铎身边，又是震惊又是作呕。……「我出来要看的，就是这个么——风中摇动的芦苇，穿细软衣服的人，那种只配待在王宫里的人！」为了这个，他竟离开了那亲爱的老劳拉，离开了童年那些单纯的欢乐与友谊，把自己投进了一个劳苦与试探的咆哮漩涡！这便是那大公教会和谐的力量与合一么——他自幼受教，那里面只有一主、一信、一灵。这便是那不可分的身体，「毫无玷污皱纹，全身都靠联络百节、各按各职、照着各体的功用彼此相助，便叫身体渐渐增长，在爱中建立自己」！这些耳熟能详的话从记忆中掠过，似乎在嘲弄眼前这卑劣而混乱的现实，他不禁战栗。他对那老人搅碎了他的美梦恼怒起来；他巴不得相信，他的抱怨不过是一个愤世嫉俗的老人的牢骚、一种出于自私的失意而添油加醋；然而，阿尔塞尼乌斯岂不曾警告过他？岂不曾一字一句地预言了，这少年将要遇见甚么——也正是他所已经遇见的？那么，圣保罗那伟大的理想，难道只是一个空洞而无法实现的梦？不！上帝的话决不落空；教会决不会错。错处决不在她身上，必在她的仇敌身上；并不如那老人所说，是在她过于兴旺，而是在她受奴役。于是，他与区利罗第一次会面时、从区利罗口中听见的那番话，便在他心里浮现出来，成了真正的解释。教会既被这世界的掌权者所压制、所捆绑，又怎能自由而健康地做工？而这些掌权者既受异教哲学和种种虚妄的人间智慧体系的威胁与蛊惑，又怎能不当他们所是的那些暴君和敌基督呢？俄瑞斯忒斯若是亚历山大教会之祸，那么希帕蒂娅便是俄瑞斯忒斯之祸。真正的罪咎落在她头上。她便是那祸根。谁去拔除它？……
 
 他为何不去？这事也许凶险；然而不论成与不成，必是光辉的。基督的道正缺伟大的榜样。他能不能——他年轻的心想到这里便剧烈地跳动——他能不能凭着一桩大胆、舍己、凭着信心的属天癫狂的伟大之举——如古时大卫出去迎那巨人一般——把自私而奢靡的灵魂唤醒，激发他们来一番高尚的效法；让那些殉道者——埃及的骄傲、荣耀、传家之宝——重新回到他们的心头，或许回到他们的生命里？于是一个又一个的形象在他想象中浮现：平凡的男子、柔弱的女子，他们胜过了试探与羞辱、酷刑与死亡，得以永远活在世人的口上，在天庭的贵族中坐席，额上殉道者的冠冕在一切永世里闪闪发光——他的心越跳越急，只盼有一个机会去冒险、去死。
@@ -425,8 +430,6 @@ On that point, indeed, he obtained nothing but fresh invective; but when his com
 「我定要把你的放肆禀明宗主教大人。」
 
 「请便，」菲拉蒙说——他被一个新念头攫住，正求之不得。这事便暂且搁下了。
-
----
 
 ===Original===
 “The presumption of the young in this generation is growing insufferable,” said Peter to his master that evening.

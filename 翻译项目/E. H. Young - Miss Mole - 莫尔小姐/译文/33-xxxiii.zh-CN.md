@@ -286,7 +286,7 @@ She had another proof of this in the information Ruth gave her, later, about Mr.
 
 “要是能带上你，我就更快活些。再过一两个月，也许咱们过河去，寻樱草花和紫罗兰去。”
 
-“复活节放假的时候？”
+“复活节假期里？”
 
 ===Original===
 “If we can,” Hannah said, wondering where she would be by that time.

@@ -21,7 +21,7 @@ It was vain trying to pump him; the old landlord of the "Three Nuns," for some r
 
 ===Chinese===
 我在一家客栈停下换马、用些饭食——其时已过五点——只见店主人是个硬朗的老汉，自称六十五岁，性情随和，话多而热忱，乐意陪客人闲话，无论什么题目，只消轻轻一敲，那话匣子便滔滔不绝地打开。
-我急于打听一些巴威克（Barwyke）的情形——那便是我所要去的田庄与宅邸的名字。因为那一带方圆数里之内并无客栈，我已写信给管事，托他尽力在那宅子里为我安顿一夜。
+我急于打听一些巴威克（Barwyke）的情形——那便是我所要去的田庄与宅邸的名字。因为那一带方圆数英里之内并无客栈，我已写信给管事，托他尽力在那宅子里为我安顿一夜。
 这位店主人——他在"三尼姑"（Three Nuns）这招牌之下招待过往行旅——却没有多少话可讲。老鲍斯乡绅（Squire Bowes）去世，至今已有二十余年；自那以后，除却园丁夫妇，再无人住过那座宅邸。
 "汤姆·温德索（Tom Wyndsour）跟我一般年纪；不过他个子略高些，身上的肉倒不及我多。"胖店主如是说。
 "可是听说那宅子有些传言，"我又道，"说是这些传言害得没人敢来租住？"
@@ -66,7 +66,7 @@ It was a sweet autumn evening, and my guide, a hardy old fellow, strode at a pac
 Among clumps of trees at the northern boundary of the demesne we lighted upon the little antique parish church. I was looking down upon it, from an eminence, and the park-wall interposed; but a little way down was a stile affording access to the road, and by this we approached the iron gate of the churchyard. I saw the church door open; the sexton was replacing his pick, shovel, and spade, with which he had just been digging a grave in the churchyard, in their little repository under the stone stair of the tower. He was a polite, shrewd little hunchback, who was very happy to show me over the church. Among the monuments was one that interested me; it was erected to commemorate the very Squire Bowes from whom my two old maids had inherited the house and estate of Barwyke. It spoke of him in terms of grandiloquent eulogy, and informed the Christian reader that he had died, in the bosom of the Church of England, at the age of seventy-one.
 
 ===Chinese===
-这些屋子虽阴沉压抑，倒也洁净得一尘不苟。我无可挑剔；只是这气氛未免叫人丧气。我吩咐了几句晚饭的事——这是件值得盼望的美事——便匆匆梳洗一番，请那位打着绑腿、红鼻子的朋友（汤姆·温德索）陪我同去；他的差事是这处产业的"管事"，亦即副管家。趁此时还有个把钟头的日头与暮色，我们便在园子里散步一圈。
+这些屋子虽阴沉压抑，倒也洁净得一尘不染。我无可挑剔；只是这气氛未免叫人丧气。我吩咐了几句晚饭的事——这是件值得盼望的美事——便匆匆梳洗一番，请那位打着绑腿、红鼻子的朋友（汤姆·温德索）陪我同去；他的差事是这处产业的"管事"，亦即副管家。趁此时还有个把钟头的日头与暮色，我们便在园子里散步一圈。
 那是个宜人的秋日黄昏，我的向导——一位硬朗的老汉——大步流星，我须得勉力方能跟上。
 在田庄北界的几丛树木之间，我们撞见了一座小巧古老的教区教堂。我从一个高地上俯瞰它，中间隔着园墙；但往下不远有一道踏阶可通到路上，我们便由此走到墓地的铁门前。我见教堂的门开着；司事正把鹤嘴锄、铲子和铁锹放回塔楼下石阶旁的小库里，他方才用这些家什在墓地里掘了一座坟。他是个彬彬有礼、精明伶俐的小驼背，极乐意领我参观教堂。诸般纪念碑之中，有一方引起了我的兴味；那是为纪念我的两位老姑娘所承继的巴威克宅邸与产业的原主——正是那位鲍斯乡绅——而立的。碑文以浮夸的颂词讲说他，并告知基督教读者：他在英国国教会的怀抱之中辞世，享年七十一岁。
 
@@ -121,7 +121,7 @@ We soon reached a point where he unlocked a wicket in the park wall, by which we
 "二十年来不曾进屋睡过？那正是乡绅去世前后的光景。"我又道。
 "是啊，先生；就在他去世后不久。"
 "今儿晚上吃饱喝足，舒舒服服地坐着，你可得给我把这事一五一十讲个明白，汤姆。"
-汤姆似乎并不喜欢我这句话邀；他一面埋头赶路，一面直视着前方，说道：
+汤姆似乎并不喜欢我这番邀约；他一面埋头赶路，一面直视着前方，说道：
 "您瞧，先生，这宅子一向太平，墙里墙外，巴威克整片林子一带，这十来年再没有什么搅扰过人；我家那老婆子，绝不许提这些事，她说还是——我也是——多一事不如少一事好。"
 他说到末了几句，声音压低了，意味深长地点了点头。
 不久我们走到一处，他打开园墙上的一扇小门，我们由此又回到了巴威克的庭地之内。
@@ -146,7 +146,7 @@ Tom, sitting near the door, set down his tumbler, and looked at me askance, whil
 
 ===Chinese===
 到了第二天夜里，我在巴威克的差事已告完成。从清晨到那时，我始终忙个不停，辛劳异常，竟无暇去细想方才所提的那桩奇事。不过，诸位且看我此刻重又坐在那张小晚饭桌前，已舒舒服服地用完了一顿饭。白日里天色闷热，我把一扇大窗推到最高。我便坐在窗边，手边放着掺水的白兰地，朝外望着那一片漆黑。那一夜没有月亮，宅子四周又簇拥着树木，逢着这样的夜晚，宅子一带的黑暗便深得近乎超乎自然。
-"汤姆，"我说——其时我给他斟的那壶热五味酒已开始发挥它暖人话头的作用——"你得告诉我，昨夜除你和尊夫人、还有我自己，宅子里还睡了谁？"
+"汤姆，"我说——其时我给他斟的那壶热潘趣酒已开始发挥它暖人话头的作用——"你得告诉我，昨夜除你和尊夫人、还有我自己，宅子里还睡了谁？"
 汤姆坐在门边，放下手中的大酒杯，斜着眼看我，足可叫你数到七下，却一言不发。
 "还有谁睡在这宅子里？"他极其从容地重复道，"一个活人也没有，先生；"他直勾勾地盯着我，分明仍在等着我往下说。
 
@@ -181,7 +181,7 @@ With some pressure and a little more punch, I induced Tom Wyndsour to explain hi
 "It was not wise, in any case, to graze the land on their own account. But they little knew all they had to contend with.
 
 ===Chinese===
-我又劝了几句，添了几杯五味酒，这才引得汤姆·温德索解开他那番含糊其词的暗示，把老乡绅去世之后所发生的种种，一一道来。
+我又劝了几句，添了几杯潘趣酒，这才引得汤姆·温德索解开他那番含糊其词的暗示，把老乡绅去世之后所发生的种种，一一道来。
 "巴威克的鲍斯乡绅没有立遗嘱就死了，这事您是知道的，"汤姆道，"四邻八舍都很惋惜；也就是说，先生，惋惜的程度，约莫跟乡邻们悼惜一位享了高寿、断不能再怪死神早敲了一个钟头门的老先生，差不了多少。乡绅人缘极好；从不发火，也不曾说过一句重话；连苍蝇也不肯伤害一只；正因如此，他身后所发生的事，才愈发叫人吃惊。
 "那几位女士一得到产业，头一件事便是买了牲口放进园子里去牧养。
 "无论如何，她们自己放牧总归不甚妥当。可她们哪里知道，自己要对付的是什么。

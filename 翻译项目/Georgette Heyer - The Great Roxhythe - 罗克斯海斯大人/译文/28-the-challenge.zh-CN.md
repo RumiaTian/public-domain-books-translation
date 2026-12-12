@@ -24,8 +24,6 @@ Crewe was standing by the fire. At my lord’s words he swung round.
 
 “说得好，”罗克斯海斯抚掌赞道。“可你这是小题大作，无中生有。就算是我迷住了克鲁夫人吧。我们逢场作戏，*bien sûr*——自然喽。如今我们讲好了，这出戏就此收场。至于她的好名声，多半受不着什么损伤。”
 
----
-
 ===Original===
 
 “No harm, you say? All the town will talk of this. How do I know that there is not more between you?”
@@ -45,8 +43,6 @@ The fine lips curled contemptuously.
 “说实在的，你把你妻子看得也忒高了！”罗克斯海斯说。随后他正色起来。“你这傻孩子，这么些时候你都在干什么来着？你说你一直窥视着我们？那好，以上帝之名，你为什么不动手？上天在上，换了是我，谁也别想偷走我妻子的心！”
 
 “既然偷得走，我也不要了！我不会费一丝力气把她从你手里夺回来，大人！她——她挣得了我的鄙夷！我的憎恨！”
-
----
 
 ===Original===
 
@@ -68,8 +64,6 @@ Crewe gripped a chair-back. His face was white with anger.
 
 克鲁死死攥住一个椅背。他气得满脸煞白。
 
----
-
 ===Original===
 
 “How dare you mock me? One would think that I was to blame for all this!”
@@ -84,13 +78,11 @@ Crewe gripped a chair-back. His face was white with anger.
 
 “你竟敢讥嘲我？倒好像这一切都是我的不是！”
 
-“千真万确，正是你的不是。你光是冷待那姑娘还不够，本该把她结结实实摇醒、把她带走。*Mordieu*——我的老天，正是你那副冷淡、你那副皱眉蹙额，把她推进了我的怀抱！”
+“千真万确，正是你的不是。你不该一味冷待那姑娘，本该把她结结实实摇醒，把她带走。*Mordieu*——我的老天，正是你那副冷淡、你那副皱眉蹙额，把她推进了我的怀抱！”
 
 “我以为她不至于——不屑于这一路的私情勾当！我——天哪，我什么没把她想过？如今我才发现，她同街上走动的最下贱的娼妇没有两样！”
 
 “啦啦！好大的火性！我开始可怜你太太了。”
-
----
 
 ===Original===
 
@@ -112,8 +104,6 @@ Roxhythe sighed with relief.
 
 “谢天谢地，总算听见句明白话！”
 
----
-
 ===Original===
 
 “Will you name your friends?”
@@ -133,8 +123,6 @@ Roxhythe looked him up and down.
 “哦。想要讨个了断？你想清楚，你这样只会糟蹋你太太的名声，这等糟蹋，我至今还未曾做过呢。”
 
 “这就不劳费心了，多谢。你到底肯不肯报出你的助手？”
-
----
 
 ===Original===
 
@@ -156,8 +144,6 @@ It seemed that Crewe was dumbfounded. He stared in amazement.
 
 “我亲爱的孩子，只要能叫你舒坦些，你爱叫我什么都使得。罗克斯海斯不同每一只在耳边嗡嗡的苍蝇开战。”
 
----
-
 ===Original===
 
 Crewe sent a chair spinning across the room.
@@ -177,8 +163,6 @@ Crewe sent a chair spinning across the room.
 “你若照这个调门闹下去，那多半免不了。我劝你镇定些。同罗克斯海斯交手，可不是小事一桩。”
 
 “我不怕！公理在我一边！”
-
----
 
 ===Original===
 
@@ -200,8 +184,6 @@ Crewe sent a chair spinning across the room.
 
 “那你就是个懦夫！懦夫！懦夫！普天下都会这么叫你！”
 
----
-
 ===Original===
 
 “All the world will laugh at you for your pains, Crewe. The world knows what manner of man I am.”
@@ -221,8 +203,6 @@ Crewe looked up into the mocking eyes. His hand fumbled in the breast of his coa
 “断然不是。只是我不杀婴孩。”
 
 克鲁抬头望进那双含讥带讽的眼睛。他的手在外衣前襟里摸索了一阵，抽了出来。拿一只绦带手套，照爵爷的脸上就是一下。
-
----
 
 ===Original===
 
@@ -244,8 +224,6 @@ Sir Henry fell back. A sob tore at his throat.
 
 亨利爵士踉跄后退。一声呜咽撕裂他的喉头。
 
----
-
 ===Original===
 
 “My God, are you made of stone? You’ll swallow that insult?”
@@ -265,8 +243,6 @@ My lord shrugged.
 “我已经告诉过你了；我不杀婴孩。”
 
 “遭瘟的，还要我再打你一下么？”
-
----
 
 ===Original===
 
@@ -288,8 +264,6 @@ Crewe’s hand clenched on the glove, twisting it round and round.
 
 “我的好孩子，不欠。我不曾糟蹋克鲁夫人的名声；我此刻还在拦着你，免得你自己去糟蹋它呢。”
 
----
-
 ===Original===
 
 “I will cry this shame against you! All London shall know how you refused to fight! were afraid to fight!”
@@ -309,8 +283,6 @@ Crewe stood still, seething with rage and impotence.
 克鲁僵在原地，一腔怒火与无力在胸中煎熬。
 
 “你为什么不肯跟我打？你有什么缘由？”
-
----
 
 ===Original===
 
@@ -332,8 +304,6 @@ Crewe stood still, seething with rage and impotence.
 
 “你想拿这样的托词搪塞我？你待我，就仿佛我毫无分量！仿佛你不曾毁掉我的幸福、玷污我的妻子！”
 
----
-
 ===Original===
 
 My lord rearranged his cravat.
@@ -353,8 +323,6 @@ The young man’s breath was coming short and quick. His hands trembled; his eye
 年轻人的呼吸变得又短又促。他两手发颤；一双眼睛在他苍白的脸上烧得乌黑。
 
 “别拿话讥我！你——你把我往我不敢想的事情上逼！我能当场宰了你，你这笑面的恶魔！”
-
----
 
 ===Original===
 
@@ -376,8 +344,6 @@ Crewe swung round on his heel. Up and down the room he paced, with white lips an
 
 “我再问一遍：你肯不肯报出你的助手？”
 
----
-
 ===Original===
 
 Roxhythe studied his reflection pensively.
@@ -397,8 +363,6 @@ Crewe was almost hysterical with rage. He tore at his sword, wrenching it from t
 克鲁怒得几乎歇斯底里。他扑向佩剑，猛力把它拽出鞘来。
 
 “你非打不可！你不肯按规矩来，那就现时现地！预备，大人！”
-
----
 
 ===Original===
 
@@ -420,8 +384,6 @@ Roxhythe snapped his fingers scornfully.
 
 罗克斯海斯轻蔑地打了个响指。
 
----
-
 ===Original===
 
 “So much for that pretty plaything! I do not fight you now or at any time. Body o’ me, am I to fight every young cockerel who fancies himself injured by me? Put up your sword and be thankful that I do not choose to take offence.”
@@ -441,8 +403,6 @@ There was a short struggle, a strangled oath from Crewe. Roxhythe had both the b
 “恶魔！恶魔！”亨利爵士气噎道，纵身朝他扑去。
 
 短促的一场扭打，克鲁迸出一声闷在喉头的咒骂。罗克斯海斯把那孩子的两只手腕一并攥进铁钳也似的掌握里。他看上去半点不曾用力，克鲁却挣脱不得。钳力无情地收紧。
-
----
 
 ===Original===
 
@@ -464,8 +424,6 @@ Sir Henry was silent, clenching his underlip hard between his teeth. The grip on
 
 “不够，不够！遭瘟的，放开我！我绝不容许随便哪个男人——向我妻子——献殷勤——还逍遥——法外！”
 
----
-
 ===Original===
 
 “I applaud you. But yours would be the punishment an I met you.”
@@ -485,8 +443,6 @@ Sir Henry was silent, clenching his underlip hard between his teeth. The grip on
 “不。”
 
 “看在上帝份上，就这一会儿，忘了你是罗克斯海斯吧！”
-
----
 
 ===Original===
 
@@ -508,8 +464,6 @@ Crewe struggled to be free of him.
 
 克鲁挣扎着要摆脱他。
 
----
-
 ===Original===
 
 “Then again I call you coward! I’ll never rest until I have met you!”
@@ -529,8 +483,6 @@ Crewe fell back. The marks of Roxhythe’s fingers were on his arms; dry sobs sh
 “你若再来纠缠，我就只好忍痛着人把你请出去了。我再说一遍：现在不打，往后任何时辰也不打。这是我最后一句话。”
 
 克鲁踉跄后退。他的臂上留着罗克斯海斯的指痕；干涩的呜咽震得他浑身发抖。他瘫倒进一张椅子，双手抱住了头。
-
----
 
 ===Original===
 
@@ -552,8 +504,6 @@ Lady Frances came up with Mr. Fletcher at her elbow. She smiled sweetly.
 
 弗朗西丝夫人由弗莱彻先生（Mr. Fletcher）陪着走了过来。她甜甜地一笑。
 
----
-
 ===Original===
 
 “Mrs. Carthew, may I present Mr. Fletcher?”
@@ -573,8 +523,6 @@ Madam was uncertain. Plainly she liked Roxhythe’s company. But her hostess was
 “肯赏光跳个舞么，夫人？”弗莱彻媚声媚气地问。
 
 夫人有些踌躇。分明她还愿意同罗克斯海斯作伴。可招待她的女主人已经把他的注意力占住了。
-
----
 
 ===Original===
 
@@ -596,8 +544,6 @@ Lady Frances sat down beside my lord.
 
 “我亲爱的芬妮，这话题还非追下去不可么？我不乐意细想自己的错处。”
 
----
-
 ===Original===
 
 “You admit that it was a mistake? David, I implore you, let it end here!”
@@ -617,8 +563,6 @@ Lady Frances sat down beside my lord.
 “那我真要谢天谢地。那姑娘自以为爱上了你。我祷告上天，但愿这只是痴想。我已经告诉过她，你是个什么样的人。”
 
 “哦？我是个什么样的人？”
-
----
 
 ===Original===
 
@@ -640,8 +584,6 @@ She disregarded him.
 
 “这话当真，罗克斯海斯？”
 
----
-
 ===Original===
 
 “As I live. I believe I must always have felt paternal towards her. It was a very mild intrigue.”
@@ -661,8 +603,6 @@ Lady Frances heaved a sigh of relief.
 “我怕来着——她当时那样心神激荡——你既说不是，我就信你。可是，哦，大卫，何苦呢？何苦要碎她那颗可怜、痴傻的小小心？除了她，别的女人还不够多么？那些深知你和你那套做派的女人？”
 
 “吸引我的，正是她那份甜美的天真，”罗克斯海斯说。
-
----
 
 ===Original===
 
@@ -684,8 +624,6 @@ Lady Frances heaved a sigh of relief.
 
 “断然不打。我为什么要打？”
 
----
-
 ===Original===
 
 “I know why you should not! ’Twere Lady Crewe’s ruin an you did.”
@@ -705,8 +643,6 @@ Lady Frances heaved a sigh of relief.
 “他没成？”
 
 “这还用问？我已经告诉他，现在不同他交手，往后任何时辰也不。”
-
----
 
 ===Original===
 
@@ -728,8 +664,6 @@ She touched his hand, smiling a little tremulously.
 
 “你还不算全坏，大卫。我相信你为这桩——错事，心里是懊悔的。”
 
----
-
 ===Original===
 
 “I regret it with all my heart. The child took me more seriously than I knew.”
@@ -750,8 +684,6 @@ Lady Frances dabbed surreptitiously at her eyes.
 
 “可怜的大卫！哎呀！按说我该生你的气。不知怎么，就是气不起来。下回你还是来向我献殷勤吧。那样咱们俩谁也不受伤。”
 
----
-
 ===Original===
 
 Roxhythe kissed her hand.
@@ -771,8 +703,6 @@ Frances looked up.
 弗朗西丝抬起眼睛。
 
 “她是谁？”
-
----
 
 ===Original===
 

@@ -43,7 +43,7 @@ Their technique consisted in waving their tails and moving their heads in a regu
 ===Chinese===
 到了栅栏跟前，萨戈思人以十足猿类的矫捷攀上陡壁；随后，傲慢的女王振翅升起，两只可怕的翼龙紧随两侧，降落在全场最大的那块巨石上——正对着竞技场为统治种族保留的那一面的正中央。她蹲踞在那里，一位最叫人厌恶、最乏味的女王；不过她对自己的美貌和神授君权，无疑同外层世界最骄傲的君主一样自信十足。
 接着乐声响起——无声的音乐！玛哈尔人没有听觉，所以尘世乐队的鼓、笛、号，在它们中间一概阙如。「乐队」由二三十名玛哈尔人组成。它开进场子中央，好让石头上的同类看得见，就在那里演奏了一刻钟到二十分钟。
-它们的技法是：挥动尾巴，摆动脑袋，按固定的次序做出一量一顿的动作，形成一种韵律——它显然悦玛哈尔人之目，一如我们自己器乐的韵律之悦耳。有时乐队步调一致地齐向一侧、或另一侧迈着量步，或退或又进——在我看来全都愚蠢透顶、莫名其妙；但第一曲终了，石上的玛哈尔人表现出我首次在这统治种族身上见到的热情迹象：它们上下扑打巨翅，用大尾巴抽击石座，抽得大地震动。随后乐队奏起另一曲，一切又静得坟场一般。这便是玛哈尔音乐的一大妙处——你若不喜欢正演奏的曲子，只消闭上眼睛。
+它们的技法是：挥动尾巴，摆动脑袋，按固定的次序做出有节律的动作，形成一种韵律——它显然悦玛哈尔人之目，一如我们自己器乐的韵律之悦耳。有时乐队步调一致地齐向一侧、或另一侧迈着齐整的步伐，或退或又进——在我看来全都愚蠢透顶、莫名其妙；但第一曲终了，石上的玛哈尔人表现出我首次在这统治种族身上见到的热情迹象：它们上下扑打巨翅，用大尾巴抽击石座，抽得大地震动。随后乐队奏起另一曲，一切又静得坟场一般。这便是玛哈尔音乐的一大妙处——你若不喜欢正演奏的曲子，只消闭上眼睛。
 
 ===Original===
 When the band had exhausted its repertory it took wing and settled upon the rocks above and behind the queen. Then the business of the day was on. A man and woman were pushed into the arena by a couple of Sagoth guardsmen. I leaned forward in my seat to scrutinize the female﻿—hoping against hope that she might prove to be another than Dian the Beautiful. Her back was toward me for a while, and the sight of the great mass of raven hair piled high upon her head filled me with alarm.
@@ -95,6 +95,6 @@ As the animal’s fierce clawing ceased, the bull raised his gory, sightless hea
 Forgetful of us, our guards joined in the general rush for the exits, many of which pierced the wall of the amphitheater behind us. Perry, Ghak, and I became separated in the chaos which reigned for a few moments after the beast cleared the wall of the arena, each intent upon saving his own hide.
 I ran to the right, passing several exits choked with the fear-mad mob that were battling to escape. One would have thought that an entire herd of *thags* was loose behind them, rather than a single blinded, dying beast; but such is the effect of panic upon a crowd.
 ===Chinese===
-老虎的狂抓一停，公牛便昂起血淋淋的瞎脑袋，一声可怕的吼叫，横冲过竞技场。它连蹦带跳直奔而来，冲向正对我们座位下面那段围墙；再一次猛跳中，偶然把它整个带过了栅栏，落进我们跟前奴隶和萨戈思人中间。巨兽左右挥舞血角，在它面前犁出一条宽阔的路，直冲我们的座位。它前面的奴隶和人猿拼死奔逃，乱作一团，只为躲开这头畜生临死挣扎的凶险——那样可怕的一次冲撞，也只能是临死的挣扎了。
+老虎的狂抓一停，公牛便昂起血淋淋的瞎脑袋，一声可怕的吼叫，横冲过竞技场。它连蹦带跳直奔而来，冲向正对我们座位下面那段围墙；在一次猛跳中，机缘巧合竟把它整个带过了栅栏，落进我们跟前奴隶和萨戈思人中间。巨兽左右挥舞血角，在它面前犁出一条宽阔的路，直冲我们的座位。它前面的奴隶和人猿拼死奔逃，乱作一团，只为躲开这头畜生临死挣扎的凶险——那样可怕的一次冲撞，也只能是临死的挣扎了。
 看守们把我们忘了个干净，加入夺路而逃的大乱——我们身后竞技场墙上开着一排出口。巨兽翻过围墙后那片刻的乱象里，佩里、格哈克和我被冲散了，各顾各的性命。
 我朝右边跑，经过几个出口，全都塞满了夺路狂奔的、吓疯的人群——谁都会以为他们身后放出了整整一群*塔格*，而不是一头瞎了眼、垂死的畜生；可恐慌之于人群，向来如此。

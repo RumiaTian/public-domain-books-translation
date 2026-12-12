@@ -43,6 +43,8 @@ Mrs. Meyrick had not failed to send Deronda a report of Mirah’s well-being in
 
 他往后要留神；比如在梅里克太太家的举止——他正要去那里，那是从卢布隆回来后的头一回拜访。因为米拉这样一个生灵，很难不在神色和言语里对她显出温存关切。
 
+梅里克太太没有忘记给德龙达写信，报告米拉在她们家的近况。
+
 ===Original===
 
 “We are getting fonder of her every day,” she had written. “At breakfast-time we all look toward the door with expectation to see her come in; and we watch her and listen to her as if she were a native from a new country. I have not heard a word from her lips that gives me a doubt about her. She is quite contented and full of gratitude. My daughters are learning from her, and they hope to get her other pupils; for she is anxious not to eat the bread of idleness, but to work, like my girls. Mab says our life has become like a fairy tale, and all she is afraid of is that Mirah will turn into a nightingale again and fly away from us. Her voice is just perfect: not loud and strong, but searching and melting, like the thoughts of what has been. That is the way old people like me feel a beautiful voice.”
@@ -59,7 +61,7 @@ After this, any criticism, whether of doctrine or practice, would have seemed to
 
 「我们一天比一天更喜欢她，」她信里写道。「早餐时分，我们全都眼巴巴望着门口，等她进来；我们看她、听她说话，像看一个从新国度来的土著。从她嘴里，我没听到一个叫我起疑的字。她十分知足，满怀感激。我的女儿们正跟她学习，还盼着替她多找学生；因为她不肯吃闲饭，急着做工，同我的姑娘们一样。梅布说我们家的日子变成了童话，她唯一怕的是米拉会变回一只夜莺，从我们身边飞走。她的嗓子完美极了：不响不烈，却穿透而柔化人心，像对往事的追忆。我们这样的老人，就是这样感受一副好嗓音的。」
 
-可梅里克太太没有细说那些须要她承认的事：艾米和梅布陪米拉去过犹太会堂（synagogue）之后，发觉犹太教信仰在米拉身上，不像在司各特笔下的丽贝卡身上那样与她们的心愿相容。出于对米拉的体贴，她们保持缄默——她的宗教于她是太 tender 的题目，碰不得；可过了一阵，颇具实干改革家气质的艾米憋不住问了：
+可梅里克太太没有细说那些须要她承认的事：艾米和梅布陪米拉去过犹太会堂之后，发觉犹太教信仰在米拉身上，不像在司各特笔下的丽贝卡身上那样与她们的心愿相容。出于对米拉的体贴，她们保持缄默——她的宗教于她是太敏感脆弱的题目，碰不得；可过了一阵，颇具实干改革家气质的艾米憋不住问了：
 
 「恕我冒昧，米拉，你*当真*觉得，女人坐在栏廊隔开的一边，是对的吗？」
 
@@ -93,7 +95,7 @@ Not only the Meyricks, whose various knowledge had been acquired by the irregula
 
 「也许是吧，小妈妈，」凯特说，「可我们情愿把您看贱些，也要您活着。」
 
-不仅梅里克家几个姑娘——她们驳杂的知识得自聪明姑娘通常被迫从事的零星搜求——连德龙达自己，凭他男子汉的全部教养，也被米拉这个显形惊醒了：他对现代犹太教（Judaism）和犹太人的内在历史几乎一无所知。上帝的选民向来被当作为了旁人才被选中的民族；他们的思想被当作某种（管它究竟是什么）本该完全是另一副样子的东西；德龙达同他的邻人一样，一向把犹太教看作一种古怪的化石形态，一个有教养的人尽可不学、留给专家的东西。可是米拉——她从一个父亲手下惊恐出逃，又渴念着另一个亲人——让他火光一闪地看见了那被忽略的现实：犹太教仍是在活人身上搏动的东西，对他们而言仍是世界唯一可以想见的衣裳；随后他同雨果爵士外出闲游时，便开始留意犹太会堂的外貌和关于犹太人的书目。这种新兴趣的觉醒——从「对一个自己漫不经心的题目，我们持有正确见解」这一假定，忽然变为对它的关切、并察觉我们的见解原是无知——是无聊的有效解药，可惜它开不进医生的处方；德龙达把它带在了身上，几个星期的闲逛便都好熬了。
+不仅梅里克家几个姑娘——她们驳杂的知识得自聪明姑娘通常被迫从事的零星搜求——连德龙达自己，凭他男子汉的全部教养，也被米拉这个显形惊醒了：他对现代犹太教和犹太人的内在历史几乎一无所知。上帝的选民向来被当作为了旁人才被选中的民族；他们的思想被当作某种（管它究竟是什么）本该完全是另一副样子的东西；德龙达同他的邻人一样，一向把犹太教看作一种古怪的化石形态，一个有教养的人尽可不学、留给专家的东西。可是米拉——她从一个父亲手下惊恐出逃，又渴念着另一个亲人——让他火光一闪地看见了那被忽略的现实：犹太教仍是在活人身上搏动的东西，对他们而言仍是世界唯一可以想见的衣裳；随后他同雨果爵士外出闲游时，便开始留意犹太会堂的外貌和关于犹太人的书目。这种新兴趣的觉醒——从「对一个自己漫不经心的题目，我们持有正确见解」这一假定，忽然变为对它的关切、并察觉我们的见解原是无知——是无聊的有效解药，可惜它开不进医生的处方；德龙达把它带在了身上，几个星期的闲逛便都好熬了。
 
 ===Original===
 
@@ -104,7 +106,7 @@ It happened that the very vividness of his impressions had often made him the mo
 
 正是在这次旅行中，他头一回走进一座犹太会堂——在法兰克福，他们一行在星期五歇脚。探寻他早先见过的犹太巷时，那些如画的老宅他记得很清楚；此刻他眼睛主要流连的，是那里的人的类型；他的心思忙着把他们同本种族的往昔阶段联系起来，拨动了那根历史同情的纤维——这纤维曾帮助他定下几样性情的特征，关心他前程的人值得知道。诚然，一个年轻人仪表堂堂、举止无僻、受过绅士教育、眼下又有进项，人们不惯于对他的思路和特殊趣味生出窥探的好奇。他尽可以作为一个讨人喜欢的聪明小伙子安顿下来，无须在这些科目上通过专门考试。往后，等他渐渐邋遢发福，他的特殊性才被看得清楚，届时只要它们不是十分可憎，就算天恩了。可谁想明白后事对德龙达的影响，就该多知道一点他二十五岁时的为人——比寻常交际里看得见的多一点。
 
-偏偏是他印象的鲜明，常使他在朋友们眼里更加难解，给他情感的表面含混添了一份责任。他早醒的感受性与沉思，长成了多方面的同情，这同情威胁着要妨碍任何持久的行动路线：他每拿起一桩对立——哪怕只在思想上——他便觉得自己像那个著名故事里的萨宾女战士——迎着他矛尖的，只有他自己的骨肉和他所爱的对象。他的想象已把自己磨成了「按事物在别人眼中的大概样子看事物」的习惯，以致强烈的党同伐异——除非针对眼下的压迫——在他已近于不诚。他丰沛而柔顺的同情，末了汇进了那条倾向于中和同情的反思分析之流。很少有人比他更少恶行；可他恨恶行也恨得温和，惯于不就抽象想它们，而把它们看作混合人性的、各有来历的一部分——追溯这来历，正他心智的癖好，带着理解与怜悯去追。
+偏偏是他印象的鲜明，常使他在朋友们眼里更加难解，给他情感的表面含混添了一份责任。他早醒的感受性与沉思，长成了多方面的同情，这同情威胁着要妨碍任何持久的行动路线：他每拿起一桩对立——哪怕只在思想上——他便觉得自己像那个著名故事里的萨宾战士——迎着他矛尖的，只有他自己的骨肉和他所爱的对象。他的想象已把自己磨成了「按事物在别人眼中的大概样子看事物」的习惯，以致强烈的党同伐异——除非针对眼下的压迫——在他已近于不诚。他丰沛而柔顺的同情，末了汇进了那条倾向于中和同情的反思分析之流。很少有人比他更少恶行；可他恨恶行也恨得温和，惯于不就抽象想它们，而把它们看作混合人性的、各有来历的一部分——追溯这来历，正是他心智的癖好，带着理解与怜悯去追。
 
 ===Original===
 
@@ -122,7 +124,7 @@ I have said that under his calm exterior he had a fervor which made him easily f
 
 ===Chinese===
 
-他把一部分毛病归在出身和教养上：教养没有对他提出过特殊的要求，也没有给过他任何固定的关系——除了一种暧昧可疑的关系；可他不向自己讳言：他已陷入一种沉思的麻木，离那种实践而有力量的情感生活——他若惯于宣讲什么，必宣称那是最好的生活，于他是唯一值得过的——越来越远。他需要一种办法，让情感及其繁衍的种种情绪——它们是人生的滋味——在一种 threatens 抹平一切差异的反思面前，保持结实与力量。把情绪的对象捣成齑粉，又让情绪活着而跃动，有点像造大炮的那道名谱——先备好一个圆孔，再用铁围住它；随便你做什么，圆孔务必抓牢。可是，我们意志所当完整保全的，同猫木乃伊的堆积、供在神龛里的昂贵的腐烂之间，又如何分辨？
+他把一部分毛病归在出身和教养上：教养没有对他提出过特殊的要求，也没有给过他任何固定的关系——除了一种暧昧可疑的关系；可他不向自己讳言：他已陷入一种沉思的麻木，离那种实践而有力量的情感生活——他若惯于宣讲什么，必宣称那是最好的生活，于他是唯一值得过的——越来越远。他需要一种办法，让情感及其繁衍的种种情绪——它们是人生的滋味——在一种威胁着要抹平一切差异的反思面前，保持结实与力量。把情绪的对象捣成齑粉，又让情绪活着而跃动，有点像造大炮的那道名谱——先备好一个圆孔，再用铁围住它；随便你做什么，圆孔务必抓牢。可是，我们意志所当完整保全的，同猫木乃伊的堆积、供在神龛里的昂贵的腐烂之间，又如何分辨？
 
 德龙达读法律或心不在焉地应付客套话时，心里常流的潜流大致如此。其间他没有以热忱和恒心专务过任何一桩职分。这算不得可敬的经历，不足奉为理想；但它是黎明前的一种挣扎，自族长以来，多少青年都熬过它，轻则碰伤，重则致残。
 
@@ -135,7 +137,7 @@ He happened to take his seat in a line with an elderly man from whom he was dist
 
 ===Chinese===
 
-走出犹太巷，在这温暖的晚空气里继续信步、想寻路去会堂的当口，这想象的搅动中和了一路几桩难看的小事给他的排斥之感。他拐进一家旧书店，打听会堂礼拜的确切时辰，一位早熟的犹太青年热心地为他指点——青年殷勤地领会了：他不要改革派的新堂，要正统派的老拉比学派；随后在书价上像纯种条顿人一样宰了他一刀，只是态度更和蔼，把一本无人问津的书说成「*不大弄得到*」。与此同时，对面柜台一个耳背而面色灰败的商人对着几张纸牌投出燧石般的目光——那牌显然兼营着宗教与生意的好处；一个从领到跟挂着长外套、手里拎袋、阔檐低帽扣在一枚自选的鼻子上、浑身晦暗的男人，用犹太土话朝他吆喝着什么——此人刚消失，另一个同样式样的晦暗男人又从书店背后的暗处钻出来，用同样的土话吆喝。总之，德龙达看见了几个模样古怪、并非全然无诈的以色列人，同那些心术相仿、模样同样古怪的基督徒几乎分辨不出。因为惦着米拉的亲人，他近来想起粗俗的犹太人就带着几分切身的警惕。可稍作比较，我们对犹太人及其他异见者——他们的生活拿不出同信条一致或可爱的样式——的反常之举所生的惊讶与憎恶，往往会减退；这天傍晚，德龙达察觉自己正堕入不公与可笑的夸大，便开始使用那剂纠偏的比较：他多付了一个银币，无损于他对希伯来人命运的兴趣，也无损于他找*拉比学派*会堂的心愿——日落时分他到了那里，随着一堂会众的男人们走了进去。
+走出犹太巷，在这温暖的晚空气里继续信步、想寻路去会堂的当口，这想象的搅动中和了一路几桩难看的小事给他的排斥之感。他拐进一家旧书店，打听会堂礼拜的确切时辰，一位早熟的犹太青年热心地为他指点——青年殷勤地领会了：他不要改革派的新堂，要正统派的老拉比学派；随后在书价上像纯种条顿人一样宰了他一刀，只是态度更和蔼，把一本无人问津的书说成「*不大弄得到*」。与此同时，对面柜台一个耳背而面色灰败的商人对着几张纸牌投出燧石般的目光——那牌显然兼营着宗教与生意的好处；一个从领到跟挂着长外套、手里拎袋、阔檐低帽扣在他那选民的鼻子上、浑身晦暗的男人，用犹太土话朝他吆喝着什么——此人刚消失，另一个同样式样的晦暗男人又从书店背后的暗处钻出来，用同样的土话吆喝。总之，德龙达看见了几个模样古怪、并非全然无诈的以色列人，同那些心术相仿、模样同样古怪的基督徒几乎分辨不出。因为惦着米拉的亲人，他近来想起粗俗的犹太人就带着几分切身的警惕。可稍作比较，我们对犹太人及其他异见者——他们的生活拿不出同信条一致或可爱的样式——的反常之举所生的惊讶与憎恶，往往会减退；这天傍晚，德龙达察觉自己正堕入不公与可笑的夸大，便开始使用那剂纠偏的比较：他多付了一个银币，无损于他对希伯来人命运的兴趣，也无损于他找*拉比学派*会堂的心愿——日落时分他到了那里，随着一堂会众的男人们走了进去。
 
 他碰巧同一个上了年纪的人坐成一排，隔着不近不远，好几次把那人当个值得注意的人物打量——他那把宽厚的白胡子和毡帽，框着一副轮廓极佳的侧脸，说它是意大利的也同说它是希伯来的一样容易。
 
@@ -158,7 +160,7 @@ The questioner looked at him dubiously still for an instant, then just lifted hi
 
 见过我们的圣殿和我们会众之乐的眼睛有福了；然而仅仅听人说起，就使我们的灵魂忧苦。见过调准每一种歌喉时那手指的眼睛有福了；然而仅仅听人说起，就使我们的灵魂忧苦。」
 
-可礼拜之声一停，一张张漠然的脸、一个个粗俗的身影在他面前移动时，一个冷冰冰的念头钻进他心里：方才怀有那番感情的，多半只有他一人；会众里或许只有他一个，觉得这场礼拜不只是一套枯燥的例行公事。这阵寒意来得及掠过，他已向好心的邻座点头致意，随人流往外走——这时他觉出一只手搭上自己的手臂；他带着这类突兀的攀附常会引起的不快转过身，看见那位白胡子邻座凑到近前，用德语对他说：「恕我冒昧，年轻的先生——请容我问一句——您的出身是什么——令堂的家族——她的闺名？」
+可礼拜之声一停，一张张漠然的脸、一个个粗俗的身影在他面前移动时，一个冷冰冰的念头钻进他心里：方才怀有那番感情的，多半只有他一人；会众里或许只有他一个，觉得这场礼拜不只是一套枯燥的例行公事。这阵寒意刚来得及掠过，他已向好心的邻座点头致意，随人流往外走——这时他觉出一只手搭上自己的手臂；他带着这类突兀的攀附常会引起的不快转过身，看见那位白胡子邻座凑到近前，用德语对他说：「恕我冒昧，年轻的先生——请容我问一句——您的出身是什么——令堂的家族——她的闺名？」
 
 德龙达心里腾起一股强烈的抗拒：他恨不得一把甩开臂上的手；可他设法把手抽脱了，冷冷地说：「我是英国人。」
 
@@ -212,7 +214,7 @@ She did not answer immediately, but meditated again, with her eyes fixed on the 
 
 「这该不会很可能吧，」德龙达说，心里但愿它更少些可能；随即不肯放过机会——「倘若今生再也见不到你母亲，你会很悲伤吗？」
 
-她没有立刻回答，又沉思起来，眼睛望着对面的墙。随后她把眼睛转向德龙达，坚定地说，像已经到达了确切的真理：「我要她知道，我一直爱她；她若活着，我要安慰她。她可能已经死了。倘若死了，我渴望知道她葬在哪里；想知道哥哥在不在世，好为她念卡迪什祷文（Kaddish）。可我会尽力不悲伤。这么多年来，我常常想到她已死去。她也会一直在我的心里陪着我，一向如此。我们永远不会真正分开。我想我从没有对不起她。我一直努力不做伤她心的事。只是，她见我不是个守教的犹太女子，或许会难过。」
+她没有立刻回答，又沉思起来，眼睛望着对面的墙。随后她把眼睛转向德龙达，坚定地说，像已经到达了确切的真理：「我要她知道，我一直爱她；她若活着，我要安慰她。她可能已经死了。倘若死了，我渴望知道她葬在哪里；想知道哥哥在不在世，好为她念卡迪什祷文。可我会尽力不悲伤。这么多年来，我常常想到她已死去。她也会一直在我的心里陪着我，一向如此。我们永远不会真正分开。我想我从没有对不起她。我一直努力不做伤她心的事。只是，她见我不是个守教的犹太女子，或许会难过。」
 
 「你怎么不是个守教的犹太女子？」德龙达问。
 
@@ -220,21 +222,7 @@ She did not answer immediately, but meditated again, with her eyes fixed on the 
 
 「《安提戈涅》，」德龙达说。
 
-「啊，您也知道。可我不信母亲会不许我爱我最好的朋友。她会感激他们。」说到这里米拉转向梅里克太太，忽然满面生辉：「哦，我们若真能像现在这样相逢相认，叫我说得出什么能安慰她——我会满怀至福，我的灵魂除了爱她再无他求！」
-
-「上帝祝福你，孩子！」梅里克太太说，这话不由自主地从她慈母心里逃了出来。可为了松一松这份紧张，她望着德龙达说：「奇怪的是，米拉把她母亲记得那样清楚，仿佛亲眼见着，对她哥哥却一点也想不起来——只除了累时被他抱过、坐在母亲膝上时他在身边的感觉。多半他难得在家。他那时已长大成人了。她哥哥对她全然是个陌生人，可惜。」
-
-「他是好人；我确信以斯拉是好人，」米拉急切地说。「他爱我的母亲——他会照顾她。我记得的不止这些。我记得母亲的声音有一次喊『以斯拉！』，然后他在远处应了一声『母亲！』」——这两个词米拉都稍稍换了嗓音，赋予它们亲爱的声调——「然后他走到我们跟前。我确信他是好人。我一直从这里得安慰。」
-
-这话既不能应和，也不能怀疑。梅里克太太和德龙达飞快地交换了一个眼色：关于这位哥哥，她的难受的疑心同他的一样。米拉却自顾自浸在回忆里，继续说：
-
-「你们说，别的我都记不清，偏嗓音记得最牢，这不是很奇怪吗？我想声音进入我们，比别的都深。我常想，天堂也许就是声音做的。」
-
-「就像你唱歌——对，」梅布说；她一直腼腆地沉默着，此刻照她在卡玛拉尔赞王子面前惯有的样子怯怯地开了口——「妈，求米拉唱吧。德龙达先生还没听过她呢。」
-
-「现在唱不会叫你为难吧？」德龙达说，带着他从未自觉过的、更恭谨的温柔。
-
-「哦，我愿意唱，」米拉说。「歇了这些天，嗓子回来了一点。」
+「啊，您也知道。可我不信母亲会不许我爱我最好的朋友。
 
 ===Original===
 
@@ -250,7 +238,36 @@ Perhaps her ease of manner was due to something more than the simplicity of her 
 
 ===Chinese===
 
-她的从容，也许不止出于天性的纯朴。她生涯的境遇使她把自己所做的一切都当作人家要她做的工作，其中容不得做作；她的做工早在自我意识诞生之前就开始了。
+她会感激他们。」说到这里米拉转向梅里克太太，忽然满面生辉：「哦，我们若真能像现在这样相逢相认，叫我说得出什么能安慰她——我会满怀至福，我的灵魂除了爱她再无他求！」
+
+「上帝祝福你，孩子！」梅里克太太说，这话不由自主地从她慈母心里逃了出来。可为了松一松这份紧张，她望着德龙达说：「奇怪的是，米拉把她母亲记得那样清楚，仿佛亲眼见着，对她哥哥却一点也想不起来——只除了累时被他抱过、坐在母亲膝上时他在身边的感觉。多半他难得在家。他那时已长大成人了。她哥哥对她全然是个陌生人，可惜。」
+
+「他是好人；我确信以斯拉是好人，」米拉急切地说。「他爱我的母亲——他会照顾她。我记得的不止这些。我记得母亲的声音有一次喊『以斯拉！』，然后他在远处应了一声『母亲！』」——这两个词米拉都稍稍换了嗓音，赋予它们亲爱的声调——「然后他走到我们跟前。我确信他是好人。我一直从这里得安慰。」
+
+这话既不能应和，也不能怀疑。梅里克太太和德龙达飞快地交换了一个眼色：关于这位哥哥，她的难受的疑心同他的一样。米拉却自顾自浸在回忆里，继续说：
+
+「你们说，别的我都记不清，偏嗓音记得最牢，这不是很奇怪吗？我想声音进入我们，比别的都深。我常想，天堂也许就是声音做的。」
+
+「就像你唱歌——对，」梅布说；她一直腼腆地沉默着，此刻照她在卡玛拉尔赞王子面前惯有的样子怯怯地开了口——「妈，求米拉唱吧。德龙达先生还没听过她呢。」
+
+「现在唱不会叫你为难吧？」德龙达说，带着他从未自觉过的、更恭谨的温柔。
+
+「哦，我愿意唱，」米拉说。「歇了这些天，嗓子回来了一点。」
+
+她的从容，也许不止出于天性的纯朴。
+
+===Original===
+
+The circumstances of her life made her think of everything she did as work demanded from her, in which affectation had nothing to do; and she had begun her work before self-consciousness was born.
+She immediately rose and went to the piano﻿—a somewhat worn instrument that seemed to get the better of its infirmities under the firm touch of her small fingers as she preluded. Deronda placed himself where he could see her while she sang; and she took everything as quietly as if she had been a child going to breakfast.
+Imagine her﻿—it is always good to imagine a human creature in whom bodily loveliness seems as properly one with the entire being as the bodily loveliness of those wondrous transparent orbs of life that we find in the sea﻿—imagine her with her dark hair brushed from her temples, but yet showing certain tiny rings there which had cunningly found their own way back, the mass of it hanging behind just to the nape of the little neck in curly fibres, such as renew themselves at their own will after being bathed into straightness like that of water-grasses. Then see the perfect cameo her profile makes, cut in a duskish shell, where by some happy fortune there pierced a gem-like darkness for the eye and eyebrow; the delicate nostrils defined enough to be ready for sensitive movements, the finished ear, the firm curves of the chin and neck, entering into the expression of a refinement which was not feebleness.
+She sang Beethoven’s “Per pietà non dirmi addio” with a subdued but searching pathos which had that essential of perfect singing, the making one oblivious of art or manner, and only possessing one with the song. It was the sort of voice that gives the impression of being meant like a bird’s wooing for an audience near and beloved. Deronda began by looking at her, but felt himself presently covering his eyes with his hand, wanting to seclude the melody in darkness; then he refrained from what might seem oddity, and was ready to meet the look of mute appeal which she turned toward him at the end.
+“I think I never enjoyed a song more than that,” he said, gratefully.
+“You like my singing? I am so glad,” she said, with a smile of delight. “It has been a great pain to me, because it failed in what it was wanted for. But now we think I can use it to get my bread. I have really been taught well. And now I have two pupils, that Miss Meyrick found for me.
+
+===Chinese===
+
+她生涯的境遇使她把自己所做的一切都当作人家要她做的工作，其中容不得做作；她的做工早在自我意识诞生之前就开始了。
 
 她随即起身走向钢琴——一件颇见磨损的乐器，可在她小小的手指坚定的触键下，仿佛把自己的老毛病全压了下去，任她引奏。德龙达拣了一个唱歌时看得见她的位置；而她把这一切做得安安静静，像个去吃早饭的孩子。
 
@@ -264,12 +281,21 @@ Perhaps her ease of manner was due to something more than the simplicity of her 
 
 ===Original===
 
-The circumstances of her life made her think of everything she did as work demanded from her, in which affectation had nothing to do; and she had begun her work before self-consciousness was born.
-She immediately rose and went to the piano﻿—a somewhat worn instrument that seemed to get the better of its infirmities under the firm touch of her small fingers as she preluded. Deronda placed himself where he could see her while she sang; and she took everything as quietly as if she had been a child going to breakfast.
-Imagine her﻿—it is always good to imagine a human creature in whom bodily loveliness seems as properly one with the entire being as the bodily loveliness of those wondrous transparent orbs of life that we find in the sea﻿—imagine her with her dark hair brushed from her temples, but yet showing certain tiny rings there which had cunningly found their own way back, the mass of it hanging behind just to the nape of the little neck in curly fibres, such as renew themselves at their own will after being bathed into straightness like that of water-grasses. Then see the perfect cameo her profile makes, cut in a duskish shell, where by some happy fortune there pierced a gem-like darkness for the eye and eyebrow; the delicate nostrils defined enough to be ready for sensitive movements, the finished ear, the firm curves of the chin and neck, entering into the expression of a refinement which was not feebleness.
-She sang Beethoven’s “Per pietà non dirmi addio” with a subdued but searching pathos which had that essential of perfect singing, the making one oblivious of art or manner, and only possessing one with the song. It was the sort of voice that gives the impression of being meant like a bird’s wooing for an audience near and beloved. Deronda began by looking at her, but felt himself presently covering his eyes with his hand, wanting to seclude the melody in darkness; then he refrained from what might seem oddity, and was ready to meet the look of mute appeal which she turned toward him at the end.
-“I think I never enjoyed a song more than that,” he said, gratefully.
-“You like my singing? I am so glad,” she said, with a smile of delight. “It has been a great pain to me, because it failed in what it was wanted for. But now we think I can use it to get my bread. I have really been taught well. And now I have two pupils, that Miss Meyrick found for me.
+They pay me nearly two crowns for their two lessons.”
+“I think I know some ladies who would find you many pupils after Christmas,” said Deronda. “You would not mind singing before anyone who wished to hear you?”
+“Oh no, I want to do something to get money. I could teach reading and speaking, Mrs. Meyrick thinks. But if no one would learn of me, that is difficult.” Mirah smiled with a touch of merriment he had not seen in her before. “I dare say I should find her poor﻿—I mean my mother. I should want to get money for her. And I can not always live on charity; though”﻿—here she turned so as to take all three of her companions in one glance﻿—“it is the sweetest charity in all the world.”
+“I should think you can get rich,” said Deronda, smiling. “Great ladies will perhaps like you to teach their daughters. We shall see. But now do sing again to us.”
+She went on willingly, singing with ready memory various things by Gordigiani and Schubert; then, when she had left the piano, Mab said, entreatingly, “Oh, Mirah, if you would not mind singing the little hymn.”
+“It is too childish,” said Mirah. “It is like lisping.”
+“What is the hymn?” said Deronda.
+“It is the Hebrew hymn she remembers her mother singing over her when she lay in her cot,” said Mrs. Meyrick.
+“I should like very much to hear it,” said Deronda, “if you think I am worthy to hear what is so sacred.”
+“I will sing it if you like,” said Mirah, “but I don’t sing real words﻿—only here and there a syllable like hers﻿—the rest is lisping. Do you know Hebrew? because if you do, my singing will seem childish nonsense.”
+Deronda shook his head. “It will be quite good Hebrew to me.”
+Mirah crossed her little feet and hands in her easiest attitude, and then lifted up her head at an angle which seemed to be directed to some invisible face bent over her, while she sang a little hymn of quaint melancholy intervals, with syllables that really seemed childish lisping to her audience; the voice in which she gave it forth had gathered even a sweeter, more cooing tenderness than was heard in her other songs.
+“If I were ever to know the real words, I should still go on in my old way with them,” said Mirah, when she had repeated the hymn several times.
+“Why not?” said Deronda. “The lisped syllables are very full of meaning.”
+“Yes, indeed,” said Mrs. Meyrick.
 
 ===Chinese===
 
@@ -305,21 +331,17 @@ She sang Beethoven’s “Per pietà non dirmi addio” with a subdued but searc
 
 ===Original===
 
-They pay me nearly two crowns for their two lessons.”
-“I think I know some ladies who would find you many pupils after Christmas,” said Deronda. “You would not mind singing before anyone who wished to hear you?”
-“Oh no, I want to do something to get money. I could teach reading and speaking, Mrs. Meyrick thinks. But if no one would learn of me, that is difficult.” Mirah smiled with a touch of merriment he had not seen in her before. “I dare say I should find her poor﻿—I mean my mother. I should want to get money for her. And I can not always live on charity; though”﻿—here she turned so as to take all three of her companions in one glance﻿—“it is the sweetest charity in all the world.”
-“I should think you can get rich,” said Deronda, smiling. “Great ladies will perhaps like you to teach their daughters. We shall see. But now do sing again to us.”
-She went on willingly, singing with ready memory various things by Gordigiani and Schubert; then, when she had left the piano, Mab said, entreatingly, “Oh, Mirah, if you would not mind singing the little hymn.”
-“It is too childish,” said Mirah. “It is like lisping.”
-“What is the hymn?” said Deronda.
-“It is the Hebrew hymn she remembers her mother singing over her when she lay in her cot,” said Mrs. Meyrick.
-“I should like very much to hear it,” said Deronda, “if you think I am worthy to hear what is so sacred.”
-“I will sing it if you like,” said Mirah, “but I don’t sing real words﻿—only here and there a syllable like hers﻿—the rest is lisping. Do you know Hebrew? because if you do, my singing will seem childish nonsense.”
-Deronda shook his head. “It will be quite good Hebrew to me.”
-Mirah crossed her little feet and hands in her easiest attitude, and then lifted up her head at an angle which seemed to be directed to some invisible face bent over her, while she sang a little hymn of quaint melancholy intervals, with syllables that really seemed childish lisping to her audience; the voice in which she gave it forth had gathered even a sweeter, more cooing tenderness than was heard in her other songs.
-“If I were ever to know the real words, I should still go on in my old way with them,” said Mirah, when she had repeated the hymn several times.
-“Why not?” said Deronda. “The lisped syllables are very full of meaning.”
-“Yes, indeed,” said Mrs. Meyrick.
+“A mother hears something of a lisp in her children’s talk to the very last. Their words are not just what everybody else says, though they may be spelled the same. If I were to live till my Hans got old, I should still see the boy in him. A mother’s love, I often say, is like a tree that has got all the wood in it, from the very first it made.”
+“Is not that the way with friendship, too?” said Deronda, smiling. “We must not let the mothers be too arrogant.”
+The little woman shook her head over her darning.
+“It is easier to find an old mother than an old friend. Friendships begin with liking or gratitude﻿—roots that can be pulled up. Mother’s love begins deeper down.”
+“Like what you were saying about the influence of voices,” said Deronda, looking at Mirah. “I don’t think your hymn would have had more expression for me if I had known the words. I went to the synagogue at Frankfort before I came home, and the service impressed me just as much as if I had followed the words﻿—perhaps more.”
+“Oh, was it great to you? Did it go to your heart?” said Mirah, eagerly. “I thought none but our people would feel that. I thought it was all shut away like a river in a deep valley, where only heaven saw﻿—I mean﻿—” she hesitated, feeling that she could not disentangle her thought from its imagery.
+“I understand,” said Deronda. “But there is not really such a separation﻿—deeper down, as Mrs. Meyrick says. Our religion is chiefly a Hebrew religion; and since Jews are men, their religious feelings must have much in common with those of other men﻿—just as their poetry, though in one sense peculiar, has a great deal in common with the poetry of other nations. Still it is to be expected that a Jew would feel the forms of his people’s religion more than one of another race﻿—and yet”﻿—here Deronda hesitated in his turn﻿—“that is perhaps not always so.”
+“Ah no,” said Mirah, sadly. “I have seen that. I have seen them mock. Is it not like mocking your parents?﻿—like rejoicing in your parents’ shame?”
+“Some minds naturally rebel against whatever they were brought up in, and like the opposite; they see the faults in what is nearest to them,” said Deronda apologetically.
+“But you are not like that,” said Mirah, looking at him with unconscious fixedness.
+“No, I think not,” said Deronda; “but you know I was not brought up as a Jew.”
 
 ===Chinese===
 
@@ -347,40 +369,6 @@ Mirah crossed her little feet and hands in her easiest attitude, and then lifted
 
 ===Original===
 
-“A mother hears something of a lisp in her children’s talk to the very last. Their words are not just what everybody else says, though they may be spelled the same. If I were to live till my Hans got old, I should still see the boy in him. A mother’s love, I often say, is like a tree that has got all the wood in it, from the very first it made.”
-“Is not that the way with friendship, too?” said Deronda, smiling. “We must not let the mothers be too arrogant.”
-The little woman shook her head over her darning.
-“It is easier to find an old mother than an old friend. Friendships begin with liking or gratitude﻿—roots that can be pulled up. Mother’s love begins deeper down.”
-“Like what you were saying about the influence of voices,” said Deronda, looking at Mirah. “I don’t think your hymn would have had more expression for me if I had known the words. I went to the synagogue at Frankfort before I came home, and the service impressed me just as much as if I had followed the words﻿—perhaps more.”
-“Oh, was it great to you? Did it go to your heart?” said Mirah, eagerly. “I thought none but our people would feel that. I thought it was all shut away like a river in a deep valley, where only heaven saw﻿—I mean﻿—” she hesitated, feeling that she could not disentangle her thought from its imagery.
-“I understand,” said Deronda. “But there is not really such a separation﻿—deeper down, as Mrs. Meyrick says. Our religion is chiefly a Hebrew religion; and since Jews are men, their religious feelings must have much in common with those of other men﻿—just as their poetry, though in one sense peculiar, has a great deal in common with the poetry of other nations. Still it is to be expected that a Jew would feel the forms of his people’s religion more than one of another race﻿—and yet”﻿—here Deronda hesitated in his turn﻿—“that is perhaps not always so.”
-“Ah no,” said Mirah, sadly. “I have seen that. I have seen them mock. Is it not like mocking your parents?﻿—like rejoicing in your parents’ shame?”
-“Some minds naturally rebel against whatever they were brought up in, and like the opposite; they see the faults in what is nearest to them,” said Deronda apologetically.
-“But you are not like that,” said Mirah, looking at him with unconscious fixedness.
-“No, I think not,” said Deronda; “but you know I was not brought up as a Jew.”
-
-===Chinese===
-
-「啊，我总是忘，」米拉说，脸上带着失望的忆起，微微红了。
-
-德龙达也觉出尴尬，一时冷了场；他用一句顽皮话收了尾：
-
-「无论从哪边看，我们都得彼此宽容；因为倘若人人都同所受的教导对着干，到头来还是一样彼此相异。」
-
-「可不是。我们就永远之字形走下去，」梅里克太太说。「拿『反着来』当规则拼凑信条，我看是心思软弱。不过人可以尊敬父母，不必事事照他们 的想法，正如不必照他们衣裳的剪裁。我父亲是苏格兰加尔文宗，我母亲是法国加尔文宗；我既不纯是苏格兰人，也不纯是法国人，也不是两个加尔文宗卷成一个，可我敬重我父母的在天之灵。」
-
-「可我即便改了信仰，也没法使自己不是犹太女子，」米拉执拗地说。
-
-「是的，亲爱的。可犹太男女若一代代改教，同基督徒再不分彼此，总有一天世上就见不着犹太人了，」梅里克太太说，把那个结局想得十分乐观。
-
-「哦，求您别这么说，」米拉说，眼泪涌了上来。「这是您说过的头一句不厚道的话。我不要那样。我永远不会同我母亲的人民分开。我是被迫从我父亲手下逃走的；可他若年老体衰、穷苦无依地回来，需要我，我能说『这不是我的父亲』吗？他有耻辱，我也得分担。上天给我的父亲是他，不是别人。我的民族也一样。我永远做犹太女子。基督徒好的时候我爱他们，像爱你们。可我永远 clinging 我的民族。我永远同他们一起礼拜。」
-
-米拉越说越被一种悲怆的激情攫住——炽热，而不狂暴。她紧紧交握着小手，恳求似地望着梅里克太太；在德龙达看来，她成了那种精神的化身——正是它，驱使人们在世代相传的天主教信仰之后，舍弃财富高位、冒死出亡，只为回到自己的人民中间，说一句「我是犹太人」。
-
-「米拉，米拉，好孩子，你误会我了！」梅里克太太惊慌地说。「上帝不容我要你做任何违背良心的事。
-
-===Original===
-
 “Ah, I am always forgetting,” said Mirah, with a look of disappointed recollection, and slightly blushing.
 Deronda also felt rather embarrassed, and there was an awkward pause, which he put an end to by saying playfully,
 “Whichever way we take it, we have to tolerate each other; for if we all went in opposition to our teaching, we must end in difference, just the same.”
@@ -390,6 +378,41 @@ Deronda also felt rather embarrassed, and there was an awkward pause, which he p
 “Oh, please not to say that,” said Mirah, the tears gathering. “It is the first unkind thing you ever said. I will not begin that. I will never separate myself from my mother’s people. I was forced to fly from my father; but if he came back in age and weakness and want, and needed me, should I say, ‘This is not my father’? If he had shame, I must share it. It was he who was given to me for my father, and not another. And so it is with my people. I will always be a Jewess. I will love Christians when they are good, like you. But I will always cling to my people. I will always worship with them.”
 As Mirah had gone on speaking she had become possessed with a sorrowful passion﻿—fervent, not violent. Holding her little hands tightly clasped and looking at Mrs. Meyrick with beseeching, she seemed to Deronda a personification of that spirit which impelled men after a long inheritance of professed Catholicism to leave wealth and high place and risk their lives in flight, that they might join their own people and say, “I am a Jew.”
 “Mirah, Mirah, my dear child, you mistake me!” said Mrs. Meyrick, alarmed. “God forbid I should want you to do anything against your conscience.
+
+===Chinese===
+
+「啊，我总是忘，」米拉说，脸上带着失望的忆起，微微红了。
+
+德龙达也觉出尴尬，一时冷了场；他用一句顽皮话收了尾：
+
+「无论从哪边看，我们都得彼此宽容；因为倘若人人都同所受的教导对着干，到头来还是一样彼此相异。」
+
+「可不是。我们就永远之字形走下去，」梅里克太太说。「拿『反着来』当规则拼凑信条，我看是心思软弱。不过人可以尊敬父母，不必事事照他们的想法，正如不必照他们衣裳的剪裁。我父亲是苏格兰加尔文宗，我母亲是法国加尔文宗；我既不纯是苏格兰人，也不纯是法国人，也不是两个加尔文宗卷成一个，可我敬重我父母的在天之灵。」
+
+「可我即便改了信仰，也没法使自己不是犹太女子，」米拉执拗地说。
+
+「是的，亲爱的。可犹太男女若一代代改教，同基督徒再不分彼此，总有一天世上就见不着犹太人了，」梅里克太太说，把那个结局想得十分乐观。
+
+「哦，求您别这么说，」米拉说，眼泪涌了上来。「这是您说过的头一句不厚道的话。我不要那样。我永远不会同我母亲的人民分开。我是被迫从我父亲手下逃走的；可他若年老体衰、穷苦无依地回来，需要我，我能说『这不是我的父亲』吗？他有耻辱，我也得分担。上天给我的父亲是他，不是别人。我的民族也一样。我永远做犹太女子。基督徒好的时候我爱他们，像爱你们。可我永远依附我的民族。我永远同他们一起礼拜。」
+
+米拉越说越被一种悲怆的激情攫住——炽热，而不狂暴。她紧紧交握着小手，恳求似地望着梅里克太太；在德龙达看来，她成了那种精神的化身——正是它，驱使人们在世代相传的天主教信仰之后，舍弃财富高位、冒死出亡，只为回到自己的人民中间，说一句「我是犹太人」。
+
+「米拉，米拉，好孩子，你误会我了！」梅里克太太惊慌地说。「上帝不容我要你做任何违背良心的事。
+
+===Original===
+
+I was only saying what might be if the world went on. But I had better have left the world alone, and not wanted to be over-wise. Forgive me, come! we will not try to take you from anybody you feel has more right to you.”
+“I would do anything else for you. I owe you my life,” said Mirah, not yet quite calm.
+“Hush, hush, now,” said Mrs. Meyrick. “I have been punished enough for wagging my tongue foolishly﻿—making an almanac for the Millennium, as my husband used to say.”
+“But everything in the world must come to an end some time. We must bear to think of that,” said Mab, unable to hold her peace on this point. She had already suffered from a bondage of tongue which threatened to become severe if Mirah were to be too much indulged in this inconvenient susceptibility to innocent remarks.
+Deronda smiled at the irregular, blonde face, brought into strange contrast by the side of Mirah’s﻿—smiled, Mab thought, rather sarcastically as he said, “That prospect of everything coming to an end will not guide us far in practice. Mirah’s feelings, she tells us, are concerned with what is.”
+Mab was confused and wished she had not spoken, since Mr. Deronda seemed to think that she had found fault with Mirah; but to have spoken once is a tyrannous reason for speaking again, and she said,
+“I only meant that we must have courage to hear things, else there is hardly anything we can talk about.” Mab felt herself unanswerable here, inclining to the opinion of Socrates: “What motive has a man to live, if not for the pleasure of discourse?”
+Deronda took his leave soon after, and when Mrs. Meyrick went outside with him to exchange a few words about Mirah, he said, “Hans is to share my chambers when he comes at Christmas.”
+“You have written to Rome about that?” said Mrs. Meyrick, her face lighting up. “How very good and thoughtful of you! You mentioned Mirah, then?”
+“Yes, I referred to her. I concluded he knew everything from you.”
+“I must confess my folly. I have not yet written a word about her. I have always been meaning to do it, and yet have ended my letter without saying a word. And I told the girls to leave it to me. However!﻿—Thank you a thousand times.”
+Deronda divined something of what was in the mother’s mind, and his divination reinforced a certain anxiety already present in him. His inward colloquy was not soothing.
 
 ===Chinese===
 
@@ -419,35 +442,6 @@ As Mirah had gone on speaking she had become possessed with a sorrowful passion�
 
 ===Original===
 
-I was only saying what might be if the world went on. But I had better have left the world alone, and not wanted to be over-wise. Forgive me, come! we will not try to take you from anybody you feel has more right to you.”
-“I would do anything else for you. I owe you my life,” said Mirah, not yet quite calm.
-“Hush, hush, now,” said Mrs. Meyrick. “I have been punished enough for wagging my tongue foolishly﻿—making an almanac for the Millennium, as my husband used to say.”
-“But everything in the world must come to an end some time. We must bear to think of that,” said Mab, unable to hold her peace on this point. She had already suffered from a bondage of tongue which threatened to become severe if Mirah were to be too much indulged in this inconvenient susceptibility to innocent remarks.
-Deronda smiled at the irregular, blonde face, brought into strange contrast by the side of Mirah’s﻿—smiled, Mab thought, rather sarcastically as he said, “That prospect of everything coming to an end will not guide us far in practice. Mirah’s feelings, she tells us, are concerned with what is.”
-Mab was confused and wished she had not spoken, since Mr. Deronda seemed to think that she had found fault with Mirah; but to have spoken once is a tyrannous reason for speaking again, and she said,
-“I only meant that we must have courage to hear things, else there is hardly anything we can talk about.” Mab felt herself unanswerable here, inclining to the opinion of Socrates: “What motive has a man to live, if not for the pleasure of discourse?”
-Deronda took his leave soon after, and when Mrs. Meyrick went outside with him to exchange a few words about Mirah, he said, “Hans is to share my chambers when he comes at Christmas.”
-“You have written to Rome about that?” said Mrs. Meyrick, her face lighting up. “How very good and thoughtful of you! You mentioned Mirah, then?”
-“Yes, I referred to her. I concluded he knew everything from you.”
-“I must confess my folly. I have not yet written a word about her. I have always been meaning to do it, and yet have ended my letter without saying a word. And I told the girls to leave it to me. However!﻿—Thank you a thousand times.”
-Deronda divined something of what was in the mother’s mind, and his divination reinforced a certain anxiety already present in him. His inward colloquy was not soothing.
-
-===Chinese===
-
-他对自己说：谁能见到这精妙的人儿而不觉得爱上她是可能的呢；可他天性全部的炽热都站在防备这一边。世上有一种人物，自觉悲剧，因为自己一头扎进显见的泥沼、还拖着另一个人，然后对诸神大呼小叫。德龙达的心强烈地反对效法他们。
-
-「如今缰绳在我手里，」他想，「我不撒手。我要尽量少去那里。」
-
-他在眼前看见理由一步步自己演完：他若以一个情人——她不爱的、她不会嫁的情人——的面目出现，还怎能做米拉的保护人、同受他托付的梅里克太太联合？而他若纵容自己心里爱情的胚芽，终要引到那个结局。米拉的天性经不起自我分裂；纵使爱情赢得了她的应允、嫁给一个异族异教的男人，她也绝不会幸福——那股强烈的先天偏向，仍要在她良心里以悔恨的名义作王。
-
-德龙达看着这些后果，就像看着任何可能毁坏我们已开了好头的工作的危险。救下这个识得愁苦的孩子，想到已把她的小脚放进有遮护的小径，是一种快乐。我们搭救的生灵，哪怕只是一只没养好的红雀，摔伤在路旁——我们是怎样看守它、围着它设栏，为它康复的征兆痴迷！我们的骄傲变得充满爱，我们的自我为了它的缘故变成非我而使我们趋于善良——当我们着手一项隐秘的工程、把一条生命从苦难里赎回，在我们的凯旋里寻找那隐秘的喜乐：「这一个因我而更好了。」
-
-「我与其伸指头给人咬掉，也不肯动手搅了她的安宁，」德龙达说。「我能结识梅里克一家这样的朋友安置她——慷慨而细巧、毫无居高临下的朋友——真是难得的运气，她依附于他们，不仅是安全，更是幸福。这份庇护若被搅散，再没有替代的。可我立了誓、样样安排停当，又有什么用，倘若那个搅局精汉斯一来，全给掀翻？」
-
-很少有比这更可能的了。
-
-===Original===
-
 He said to himself that no man could see this exquisite creature without feeling it possible to fall in love with her; but all the fervor of his nature was engaged on the side of precaution. There are personages who feel themselves tragic because they march into a palpable morass, dragging another with them, and then cry out against all the gods. Deronda’s mind was strongly set against imitating them.
 “I have my hands on the reins now,” he thought, “and I will not drop them. I shall go there as little as possible.”
 He saw the reasons acting themselves out before him. How could he be Mirah’s guardian and claim to unite with Mrs. Meyrick, to whose charge he had committed her, if he showed himself as a lover﻿—whom she did not love﻿—whom she would not marry? And if he encouraged any germ of lover’s feeling in himself it would lead up to that issue. Mirah’s was not a nature that would bear dividing against itself; and even if love won her consent to marry a man who was not of her race and religion, she would never be happy in acting against that strong native bias which would still reign in her conscience as remorse.
@@ -467,6 +461,8 @@ Few things were more likely.
 
 「我与其伸指头给人咬掉，也不肯动手搅了她的安宁，」德龙达说。「我能结识梅里克一家这样的朋友安置她——慷慨而细巧、毫无居高临下的朋友——真是难得的运气，她依附于他们，不仅是安全，更是幸福。这份庇护若被搅散，再没有替代的。可我立了誓、样样安排停当，又有什么用，倘若那个搅局精汉斯一来，全给掀翻？」
 
+很少有比这更可能的了。
+
 ===Original===
 
 Hans was made for mishaps: his very limbs seemed more breakable than other people’s﻿—his eyes more of a resort for uninvited flies and other irritating guests. But it was impossible to forbid Hans’s coming to London. He was intending to get a studio there and make it his chief home; and to propose that he should defer coming on some ostensible ground, concealing the real motive of winning time for Mirah’s position to become more confirmed and independent, was impracticable. Having no other resource Deronda tried to believe that both he and Mrs. Meyrick were foolishly troubling themselves about one of those endless things called probabilities, which never occur; but he did not quite succeed in his trying; on the contrary, he found himself going inwardly through a scene where on the first discovery of Hans’s inclination he gave him a very energetic warning﻿—suddenly checked, however, by the suspicion of personal feeling that his warmth might be creating in Hans. He could come to no result, but that the position was peculiar, and that he could make no further provision against dangers until they came nearer. To save an unhappy Jewess from drowning herself, would not have seemed a startling variation among police reports; but to discover in her so rare a creature as Mirah, was an exceptional event which might well bring exceptional consequences. Deronda would not let himself for a moment dwell on any supposition that the consequences might enter deeply into his own life. The image of Mirah had never yet had that penetrating radiation which would have been given to it by the idea of her loving him. When this sort of effluence is absent from the fancy (whether from the fact or not) a man may go far in devotedness without perturbation.
@@ -475,7 +471,7 @@ As to the search for Mirah’s mother and brother, Deronda took what she had sai
 
 ===Chinese===
 
-很少有比这更可能的了。汉斯天生招灾：他的四肢仿佛都比别人的易折——他的眼睛仿佛格外招没被邀请的苍蝇和别的讨厌客人。可要禁止汉斯来伦敦是不可能的。他打算在那里设一间画室，以伦敦为家；而提议他推迟动身、又不便明说真正动机——为米拉的地位赢得巩固和独立的时间——行不通。德龙达别无他法，只好试着相信：他和梅里克太太都在为那件叫作「概率」的没完没了的东西之一庸人自扰，而那种概率从来不发生；可他试得不很成功；相反，他发觉自己在心里过了一遍戏：汉斯的倾向一经察觉，他便给汉斯一顿极其有力的警告——随即又猛然收住，生怕自己的火气会在汉斯心里造成「掺杂私情」的疑心。他得不出结论，只得出：处境特殊，危险未近之前，他无从再设防。从警局简报里救一个不幸的犹太女子不坠河，算不得惊人的花絮；可在她身上发现米拉这样一位罕有的造物，便是一桩例外的事件，很可能带来例外的后果。德龙达不容自己有片刻停留在这种想法上：那后果可能深深进入他自己的生命。米拉的形象从不曾有过那种穿透的辐射——「她爱着他」这一念头本会给它添上的。当这种光辉不在想象中（无论事实如何），一个男人可以走得很远的奉献而不动声色。
+汉斯天生招灾：他的四肢仿佛都比别人的易折——他的眼睛仿佛格外招没被邀请的苍蝇和别的讨厌客人。可要禁止汉斯来伦敦是不可能的。他打算在那里设一间画室，以伦敦为家；而提议他推迟动身、又不便明说真正动机——为米拉的地位赢得巩固和独立的时间——行不通。德龙达别无他法，只好试着相信：他和梅里克太太都在为那件叫作「概率」的没完没了的东西之一庸人自扰，而那种概率从来不发生；可他试得不很成功；相反，他发觉自己在心里过了一遍戏：汉斯的倾向一经察觉，他便给汉斯一顿极其有力的警告——随即又猛然收住，生怕自己的火气会在汉斯心里造成「掺杂私情」的疑心。他得不出结论，只得出：处境特殊，危险未近之前，他无从再设防。从警局简报里救一个不幸的犹太女子不坠河，算不得惊人的花絮；可在她身上发现米拉这样一位罕有的造物，便是一桩例外的事件，很可能带来例外的后果。德龙达不容自己有片刻停留在这种想法上：那后果可能深深进入他自己的生命。米拉的形象从不曾有过那种穿透的辐射——「她爱着他」这一念头本会给它添上的。当这种光辉不在想象中（无论事实如何），一个男人可以走得很远的奉献而不动声色。
 
 至于寻找米拉的母亲和哥哥，德龙达把今天她的话当作推迟任何立即行动的依据。他在这份拖延的愿望里良心并不全然安稳，正如他不设法查明自己母亲的真相时良心也不安稳：两桩事里他都感到可能有一份对父母的未尽义务，可两桩事里也都有一种对可能的真相的压倒性憎厌，把它像一枚砝码投进了论证的天平。
 

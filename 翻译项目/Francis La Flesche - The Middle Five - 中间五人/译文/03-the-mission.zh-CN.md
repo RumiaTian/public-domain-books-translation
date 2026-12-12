@@ -64,13 +64,14 @@ Under Graybeard’s rooms was the schoolroom where we struggled with arithmetic,
 The dining-hall, where on my arrival I had taken fright and stampeded head foremost into the cellar, was in the middle of the first story. It was very large and held, beside the three long tables, a big stove in the middle between two large posts. I remember these posts very well, I kept close company with one of them, on my return from a runaway expedition; and it was on this occasion that I had my first love adventure﻿—but I must not anticipate.
 
 ===Chinese===
+
 阁楼底下是男生宿舍。床一张挨一张摆着，有几张宽得够睡三个男孩。屋子很大，正中立着一根柱子。这柱子我有理由记得清清楚楚：一天夜里我梦中起身，撒腿朝它全力撞去，闹出的动静把灰胡子和校监都惊醒了，两人手里举着蜡烛匆匆赶上楼来。这场壮举之后我躺了好几天，可从此再没有梦游跑过。
 
 宿舍再往下是客厅和灰胡子——我们的教师兼训导——的卧室。这名字不是他承袭来的，也不是他自己挑的；是男孩们给他起的，因为他的胡子是铁灰色，印第安人又从男孩们嘴里把它接了过去。夜里他在自己屋里，兴许能听见头顶宿舍里小天使们古怪的动静；事实上他也常上去，手里拎着戒尺，提醒大家：这种声响叫人没法睡觉。
 
 灰胡子的房间底下是教室，我们在那儿同算术、地理、历史和字母表搏斗，一直搏斗到《第五读本》。这屋子跟宿舍一般大，只是中间没有柱子。
 
-饭厅在二楼正中——就是我初来那天受了惊、一头冲进地窖的那间。屋子很大，除了三张长桌，中间两根大柱子之间还立着一只大火炉。这几根柱子我记得真真切切：我从逃学远征回来之后，同一根柱子亲近了好一阵；也正是那一回，我有了头一场恋爱奇遇——可我不能提前说破。
+饭厅在一层正中——就是我初来那天受了惊、一头冲进地窖的那间。屋子很大，除了三张长桌，中间两根大柱子之间还立着一只大火炉。这几根柱子我记得真真切切：我从逃学远征回来之后，同一根柱子亲近了好一阵；也正是那一回，我有了头一场恋爱奇遇——可我不能提前说破。
 
 ===Original===
 The rooms on the two stories above the dining-hall were occupied, one as playroom for the girls, the others by the various employees.

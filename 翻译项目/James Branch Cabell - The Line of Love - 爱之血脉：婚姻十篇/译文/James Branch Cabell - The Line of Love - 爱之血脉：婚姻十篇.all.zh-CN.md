@@ -14,18 +14,11 @@ don es jauzens.”
 ===Chinese===
 1293年4月30日——1323年5月1日
 
-（奥克语）
-“Pus vezem de novelh florir
-pratz, e vergiers reverdezir
-rius e fontanas esclarzir,
-ben deu quascus lo joy jauzir
-don es jauzens.”
-（意译）
-既然我们重又看见草地绽出新花，
-园圃重新转绿，
-江河与泉源重焕清光，
-那么每一个心怀喜悦的人，
-理应纵情享有他那份喜悦。
+「*Pus vezem de novelh florir*（奥克语：既然我们重又看见草地绽出新花，）
+*pratz, e vergiers reverdezir*（园圃重新转绿，）
+*rius e fontanas esclarzir,*（江河与泉源重焕清光，）
+*ben deu quascus lo joy jauzir*（那么每一个心怀喜悦的人，）
+*don es jauzens.*」（理应纵情享有他那份喜悦。）
 
 ===Original===
 It would in ordinary circumstances be my endeavor to tell you, first of all, just whom the following tale concerns. Yet to do this is not expedient, since any such attempt could not but revive the question as to whose son was Florian de Puysange?
@@ -43,7 +36,7 @@ All this was in Poictesme, whither the young vicomte had come a-wooing the oldes
 
 ### I / I
 
-Concerning Several Compacts / 论种种盟约
+#### Concerning Several Compacts / 论种种盟约
 
 ===Original===
 It is a tale which they narrate in Poictesme, telling how love began between Florian de Puysange and Adelaide de la Forêt. They tell also how young Florian had earlier fancied other women for one reason or another; but that this, he knew, was the great love of his life, and a love which would endure unchanged as long as his life lasted.
@@ -219,7 +212,7 @@ He had not remembered the place being thus, and it seemed to him the night had p
 
 ### II / II
 
-Of Young Persons in May / 五月里的年轻人
+#### Of Young Persons in May / 五月里的年轻人
 
 ===Original===
 The tale tells how Florian de Puysange came in the dawn through flowering gardens, and heard young people from afar, already about their maying. Two by two he saw them from afar as they went with romping and laughter into the tall woods behind Storisende to fetch back the Maypole with dubious old rites. And as they went they sang, as was customary, that song which Raimbaut de Vaqueiras made in the ancient time in honor of May’s ageless triumph.
@@ -301,7 +294,7 @@ Instead, it was of Adelaide that Florian thought: of the tall, impulsive, and ye
 
 ### III / III
 
-What Comes of Marrying Happily / 美满姻缘的下场
+#### What Comes of Marrying Happily / 美满姻缘的下场
 
 ===Original===
 The tale tells how Florian de Puysange found Adelaide in the company of two ladies who were unknown to him. One of these was very old, the other an imposing matron in middle life. The three were pleasantly shaded by young oak-trees; beyond was a tall hedge of clipped yew. The older women were at chess, while Adelaide bent her meek golden head to some of that fine needlework in which the girl delighted. And beside them rippled a small sunlit stream, which babbled and gurgled with silver flashes. Florian hastily noted these things as he ran laughing to his wife.
@@ -463,7 +456,7 @@ She patted him upon the shoulder. “Come, Florian, there is some sense in you, 
 ===Chinese===
 「可是，母亲，溪水当然是不会变的，」阿德莱德夫人表示同意，「溪水向来如此，除非下过大雨。这谁都知道，我看不出有什么特别可怪之处。至于你嘛，弗洛里安，倘若你非要讲究爱情乃不朽之事，」她添了一句，眼睛大大地一闪，「那我倒要让你知道，我守寡已经三年了。所以，这事未尝不可从长计议。」
 
-弗洛里安悲伤地望着她。在他看来，眼前这局面，与一个胖女人那叫人吃不消的卖弄风情报不成个搭配。「可是，夫人，您已不是从前那个人了。」
+弗洛里安悲伤地望着她。在他看来，眼前这局面，与一个胖女人那叫人吃不消的卖弄风情配不成个搭配。「可是，夫人，您已不是从前那个人了。」
 
 她拍了拍他的肩膀。「好了，弗洛里安，你到底还有几分见识。孩子，这样宽慰自己吧：倘若当年你像个男子汉似的守着妻子，而不是在墓园里游荡神思，我今天也还是这副模样，你便还同我拴在一处。你朋友为我们俩的安康举杯的时候，多半是心中有数的，因为你我本不般配，这你自己也看得出来。唉，母亲，这世上许多事情的结局都离奇古怪，可人上了年纪，就学会处变不惊、不再自乱阵脚了。我这个死而复生的旧情人，咱们该怎么发落呢？」
 
@@ -549,7 +542,7 @@ And feed on fantasies—”
 
 ### IV / IV
 
-Youth Solves It / 青春来解题
+#### Youth Solves It / 青春来解题
 
 ===Original===
 The tale tells how lightly and sweetly, and compassionately, too, then spoke young Sylvie de Nointel.
@@ -621,11 +614,8 @@ April 14, 1355﻿—October 23, 1356
 
 1355年4月14日——1356年10月23日
 
-（奥克语）
-“D’aquest segle flac, plen de marrimen
-						
-						S’amor s’en vai, son jot teinh mensongier.”
-意译：这孱弱的世代，满蓄忧惶——爱情既自去，它的轭，我且当作一场诳语。
+「*D’aquest segle flac, plen de marrimen*（奥克语：这孱弱的世代，满蓄忧惶——）
+*S’amor s’en vai, son jot teinh mensongier.*」（爱情既自去，它的欢乐，我且视作虚妄。）
 
 ===Original===
 So Florian married Sylvie, and made her, they relate, a fair husband, as husbands go. And children came to them, and then old age, and, lastly, that which comes to all.
@@ -655,13 +645,9 @@ Cette bonne ystoire n’est pas usée,
 ===Chinese===
 无论如何，下面这段——略作了些看来相宜的压缩与删节——便是《历险记》的末篇。故事讲的是弗洛里安与希尔薇的儿女；而它至少有一点好处，与老尼古拉在开篇处自诩的相同；因为他曾如此言之凿凿地宣称——却又带着一丝得意：
 
-（古法语）
-Cette bonne ystoire n’est pas usée,
-						
-						Ni guère de lieux jadis trouvée,
-						
-						Ni ècrite par clercz ne fut encore.
-意译：这段美好的故事未曾磨旧，/ 亦非旧日里随处可求，/ 更还不曾被书记官笔录于纸。
+*Cette bonne ystoire n’est pas usée,*（古法语：这段美好的故事未曾磨旧，）
+*Ni guère de lieux jadis trouvée,*（亦非旧日里随处可求，）
+*Ni ècrite par clercz ne fut encore.*（更还不曾被书记官笔录于纸。）
 
 ===Original===
 I
@@ -685,11 +671,11 @@ I
 “By Saint Vulfran, yes!” Adhelmar protested; “for the same Lady Venus was the fairest of women, as all learned clerks avow; and she is dead these many years, and now there is no woman left alive so beautiful as she﻿—saving one alone, and she will have none of me. And therefore,” he added, very slowly, “I sigh for desire of Dame Venus and for envy of the knight Tannhäuser.”
 
 ===Chinese===
-“我叹息，”他答道，“是伤怀这位维纳斯夫人已经死了。”
+「我叹息，」他答道，「是伤怀这位维纳斯夫人已经死了。」
 
-“说真的，”她说，对他那副阴沉面孔颇为诧异，“这可算不得什么了不得的大事。”
+「说真的，」她说，对他那副阴沉面孔颇为诧异，「这可算不得什么了不得的大事。」
 
-“凭圣伍尔弗兰起誓，正是了不得的大事！”阿代尔玛抗辩道；“因为这位维纳斯夫人是绝世的美人，凡有学问的书记官都这般作证；而她已死去多年，如今世上再没有一个活着的女人及得上她的美——只除了一位，而她偏不要我。所以，”他极慢地补上一句，“我为渴慕维纳斯夫人而叹息，为嫉羡骑士唐怀瑟而叹息。”
+「凭圣伍尔弗兰起誓，正是了不得的大事！」阿代尔玛抗辩道；「因为这位维纳斯夫人是绝世的美人，凡有学问的书记官都这般作证；而她已死去多年，如今世上再没有一个活着的女人及得上她的美——只除了一位，而她偏不要我。所以，」他极慢地补上一句，「我为渴慕维纳斯夫人而叹息，为嫉羡骑士唐怀瑟而叹息。」
 
 ===Original===
 Again Mélite laughed, but she forbore﻿—discreetly enough﻿—to question him concerning the lady who was of equal beauty with Dame Venus.
@@ -707,7 +693,7 @@ For the rest, Sir Adhelmar de Nointel was known as a valiant knight, who had won
 Now, as I have said, Adhelmar was cousin to Reinault, and, in consequence, to Reinault’s sister, the Demoiselle Mélite; and the latter Adhelmar loved, at least, as much as a cousin should. That was well known; and Reinault de Puysange had sworn very heartily that this was a great pity when he affianced her to Hugues d’Arques. Both Hugues and Adhelmar had loved Mélite since boyhood﻿—so far their claims ran equally. But while Adhelmar had busied himself in the acquisition of some scant fame and a vast number of scars, Hugues had sensibly inherited the fief of Arques, a snug property with fertile lands and a stout fortress. How, then, should Reinault hesitate between them?
 
 ===Chinese===
-除去这些不谈，阿代尔玛·德·努安泰尔爵士号称骁勇的骑士，在对英格兰人的战事中挣得过荣耀。他在皮桑日已下榻半月；这座城堡的主人雷诺大人（Sire Reinault，故子爵弗洛里安之子）是阿代尔玛的表亲：次日阿代尔玛便打算启程赴巴黎，法兰西国王——“倒霉的约翰”（Jehan the Luckless）——正在那里聚拢封臣，以抵御他的亲戚、英格兰的爱德华。
+除去这些不谈，阿代尔玛·德·努安泰尔爵士号称骁勇的骑士，在对英格兰人的战事中挣得过荣耀。他在皮桑日已下榻半月；这座城堡的主人雷诺大人（Sire Reinault，故子爵弗洛里安之子）是阿代尔玛的表亲：次日阿代尔玛便打算启程赴巴黎，法兰西国王——「倒霉的约翰」（Jehan the Luckless）——正在那里聚拢封臣，以抵御他的亲戚、英格兰的爱德华。
 
 前已说过，阿代尔玛是雷诺的表亲，因而也是雷诺之妹梅莉特小姐的表亲；而这一位，阿代尔玛爱她——至少，爱到一个表亲应有的分量。这是人尽皆知的事；所以雷诺·德·皮桑日把她许给于格·达尔克（Hugues d’Arques）的时候，曾痛心疾首地赌咒说这真是一大憾事。于格与阿代尔玛两人自幼便都爱着梅莉特——到此为止，两人资格相当。只是当阿代尔玛忙着挣取薄薄一点名声和满身伤疤的时候，于格却清醒务实地继承了达尔克的封地，一份膏腴遍野、坚堡矗立的可观产业。如此，雷诺在两人之间还有什么可犹豫的呢？
 
@@ -725,7 +711,7 @@ Adhelmar grinned, while the vicomte twitched his beard and wished Adhelmar at th
 
 于是，阔别五年重回皮桑日的阿代尔玛，发现梅莉特已经同于格订下婚约，钉是钉、铆是铆，稳稳当当。是雷诺告诉他的。阿代尔玛缩在角落里咕哝、咬了一阵指甲；随即短促地笑了一声。
 
-“我爱过梅莉特，”他说。“如今兴许还爱着。哈，圣伍尔弗兰！我为什么不该爱？一个男人为什么不该爱自己的表妹？”
+「我爱过梅莉特，」他说。「如今兴许还爱着。哈，圣伍尔弗兰！我为什么不该爱？一个男人为什么不该爱自己的表妹？」
 
 阿代尔玛咧嘴而笑，子爵则捻着胡子，直盼魔鬼把阿代尔玛收了去。
 
@@ -735,7 +721,7 @@ But the young knight stuck fast at Puysange, for all that, and he and Mélite we
 Today, the summer already stirring in the womb of the year, they sat, as I have said, in the hedged garden; and about them the birds piped and wrangled over their nest-building, and daffodils danced in spring’s honor with lively saltations, and overhead the sky was colored like a robin’s egg. It was very perilous weather for young folk. By reason of this, when he had ended his reading about the lady of the hollow hill, Sir Adhelmar sighed again, and stared at his companion with hungry eyes, wherein desire strained like a hound at the leash.
 
 ===Chinese===
-然而年轻的骑士照旧死赖在皮桑日不走，他和梅莉特朝夕相伴。他们每日结伙跳舞、猎鹿、垂钓，但最多的还是演练歌诗。因为阿代尔玛素来会作好歌。1
+然而年轻的骑士照旧死赖在皮桑日不走，他和梅莉特朝夕相伴。他们每日结伙跳舞、猎鹿、垂钓，但最多的还是演练歌诗。因为阿代尔玛素来会作好歌。
 
 这一天，夏日已在年光的母腹中躁动，如前所述，他们坐在围篱的园中；四周鸟雀啁啾，为筑巢吵嚷不休；黄水仙为敬奉春天婆娑起舞，跳得兴高采烈；头顶的天空，颜色恰似知更鸟的卵。对年轻人来说，这是凶险至极的天气。正因如此，读完那段空山之腹夫人的故事之后，阿代尔玛爵士又叹了口气，用一双饥渴的眼睛盯住身边人，那眼中欲望绷紧，恰似皮带扣紧的猎犬。
 
@@ -749,13 +735,13 @@ Whereupon Mélite, twisting her fingers idly and evincing a sudden interest in h
 “Holy Ouen!” scoffed Adhelmar; “these ladies, while well enough, I grant you, would seem to be callow howlets blinking about that Arabian Phoenix which Plinius tells of, in comparison with this Lady Venus that is dead!”
 
 ===Chinese===
-梅莉特说：“那么，这位维纳斯夫人真是美极了么？”
+梅莉特说：「那么，这位维纳斯夫人真是美极了么？」
 
 阿代尔玛发了个足够分量的誓，说是。
 
 于是梅莉特懒懒地绞着手指，忽然对自己的双脚大感兴趣，又问：这位维纳斯，是否比阿尔奈的埃尔芒加德夫人（Lady Ermengarde of Arnaye）或布里厄克的伊莎博夫人（Lady Ysabeau of Brieuc）更美。
 
-“圣乌安在上！”阿代尔玛讥诮道；“这几位夫人嘛，我承认，也还过得去，可比之这位已死的维纳斯夫人，她们不过是几只乳毛未褪的小猫头鹰，对着普林尼（Plinius）笔下的那只阿拉伯不死鸟瞎眨眼睛罢了！”
+「圣乌安在上！」阿代尔玛讥诮道；「这几位夫人嘛，我承认，也还过得去，可比之这位已死的维纳斯夫人，她们不过是几只乳毛未褪的小猫头鹰，对着普林尼（Plinius）笔下的那只阿拉伯不死鸟瞎眨眼睛罢了！」
 
 ===Original===
 “But how,” asked Mélite, “was this lady fashioned that you commend so highly?﻿—and how can you know of her beauty who have never seen her?”
@@ -767,13 +753,13 @@ Said Adhelmar: “I have read of her fairness in the chronicles of Messire Stace
 “Her eyes,” said Adhelmar, and his voice shook, and his hands, lifting a little, trembled﻿—“her eyes were large and very bright and of a color like that of the June sunlight falling upon deep waters. Her hair was of a curious gold color like the Fleece that the knight Jason sought, and it curled marvellously about her temples. For mouth she had but a small red wound; and her throat was a tower builded of ivory.”
 
 ===Chinese===
-“可是，”梅莉特问，“您如此盛赞的这位夫人，究竟生得如何？——您又从未见过她，怎么会知道她的美？”
+「可是，」梅莉特问，「您如此盛赞的这位夫人，究竟生得如何？——您又从未见过她，怎么会知道她的美？」
 
-阿代尔玛说：“她的美貌，我是在底比斯的斯塔斯大人（Messire Stace of Thebes）的编年史里读到的，还有达雷斯（Dares）的书——他做过她丈夫的主教。她生得十分标致，不高不矮，恰到好处；她比百合的任何一朵、枝头的任何一片雪都更白皙、更明艳、更可爱，只是两道眉毛不幸长在了一处。她有一双睁得大大的、美丽的眼睛，心思敏捷、灵台清明。她体态窈窕，神色端凝。她广被爱宠，自己也能深挚地去爱，只是她的心，易变——”
+阿代尔玛说：「她的美貌，我是在底比斯的斯塔斯大人（Messire Stace of Thebes）的编年史里读到的，还有达雷斯（Dares）的书——他做过她丈夫的主教。她生得十分标致，不高不矮，恰到好处；她比百合的任何一朵、枝头的任何一片雪都更白皙、更明艳、更可爱，只是两道眉毛不幸长在了一处。她有一双睁得大大的、美丽的眼睛，心思敏捷、灵台清明。她体态窈窕，神色端凝。她广被爱宠，自己也能深挚地去爱，只是她的心，易变——」
 
-“表哥，”梅莉特说着，微微红了脸，因为这幅画像实在像得太过了，“我看您讲的分明是个女人，不是什么异教的仙子。”
+「表哥，」梅莉特说着，微微红了脸，因为这幅画像实在像得太过了，「我看您讲的分明是个女人，不是什么异教的仙子。」
 
-“她的眼睛，”阿代尔玛说，声音发颤，抬起的手也在抖——“她的眼睛又大又亮，颜色像六月的日光泻在深水上。她的头发是一种奇异的金色，像骑士伊阿宋（Jason）寻取的金羊毛，在她鬓边卷得美妙已极。她的嘴，是一道小小的红伤；她的颈项，是一座象牙筑成的塔。”
+「她的眼睛，」阿代尔玛说，声音发颤，抬起的手也在抖——「她的眼睛又大又亮，颜色像六月的日光泻在深水上。她的头发是一种奇异的金色，像骑士伊阿宋（Jason）寻取的金羊毛，在她鬓边卷得美妙已极。她的嘴，是一道小小的红伤；她的颈项，是一座象牙筑成的塔。」
 
 ===Original===
 But now, still staring at her feet and glowing with the even complexion of a rose, (though not ill-pleased), the Demoiselle Mélite bade him desist and make her a song. Moreover, she added, beauty was but a fleeting thing, and she considered it of little importance; and then she laughed again.
@@ -827,11 +813,11 @@ Sang Adhelmar:
 ===Chinese===
 可这会儿，梅莉特小姐依旧盯着自己的脚，脸上泛起玫瑰般匀净的红晕（心里倒并非不喜），她叫他还是打住，给她作一支歌罢。况且她又说，美貌原是转瞬即逝的东西，她看它无足轻重；说罢她又笑了。
 
-阿代尔玛拿起搁在手边的琉特琴，拨弄了片刻，仿佛在盘算该押什么韵。随后，当他们坐在园中时，他为她们唱了起来。
+阿代尔玛拿起搁在手边的琉特琴，拨弄了片刻，仿佛在盘算该押什么韵。随后，当他们坐在园中时，他为她唱了起来。
 
 阿代尔玛唱道：
 
-“我徒然把赞颂
+「我徒然把赞颂
 						
 						织进苦吟的维勒莱，
 						
@@ -843,13 +829,17 @@ Sang Adhelmar:
 						
 						她雪白的身躯，与其中的风姿。
 
-“于是多少亦巧亦拙的诗行
+「于是多少亦巧亦拙的诗行
 						
 						尽数织成徒劳：
 						
-						声响验成空响；连她的名字——于我，它比火焰的光辉、比黎明、比爱的渴想、比绿松石串起的猫眼石更加辉煌——也嘲弄着言语。
+						声响验成空响；连她的名字——
+						于我，它比火焰的光辉、
+						比黎明、比爱的渴想、
+						比绿松石串起的猫眼石更加辉煌——
+						也嘲弄着言语。
 
-“所以，既无才力去赞颂
+「所以，既无才力去赞颂
 						
 						那属于她的、完美的肉身之美，
 						
@@ -863,7 +853,7 @@ Sang Adhelmar:
 						
 						我这些踉跄的曲调，
 						
-						它们是爱神精瘦而褴褛的信使。”
+						它们是爱神精瘦而褴褛的信使。」
 
 ===Original===
 When he had ended, Adhelmar cast aside the lute, and caught up both of Mélite’s hands, and strained them to his lips. There needed no wizard to read the message in his eyes.
@@ -873,7 +863,7 @@ Mélite sat silent for a moment. Presently, “Ah, cousin, cousin!” she sighed
 ===Chinese===
 唱罢，阿代尔玛把琉特琴撂在一边，抓起梅莉特的双手，紧紧压到自己唇上。无需术士，也读得出他眼中的讯息。
 
-梅莉特静坐了片刻。半晌，她叹道：“啊，表哥，表哥！我没法照您希望的那样爱您。唯有天主知道为什么，真心人，因为我敬您是个刚强的男子、身经百验的骑士、忠贞不渝的情人；可我不爱您。有许多女人会爱您的，阿代尔玛，因为世人称许您，您立过殊勋、作过好歌、为您的王上出过大力；然而”——她抽回双手，略带倦意地笑了笑——“然而我，可怜的姑娘，偏要去爱于格，虽然他一事无成。爱是件古怪的、没有道理的东西啊，表哥。”
+梅莉特静坐了片刻。半晌，她叹道：「啊，表哥，表哥！我没法照您希望的那样爱您。唯有天主知道为什么，真心人，因为我敬您是个刚强的男子、身经百验的骑士、忠贞不渝的情人；可我不爱您。有许多女人会爱您的，阿代尔玛，因为世人称许您，您立过殊勋、作过好歌、为您的王上出过大力；然而」——她抽回双手，略带倦意地笑了笑——「然而我，可怜的姑娘，偏要去爱于格，虽然他一事无成。爱是件古怪的、没有道理的东西啊，表哥。」
 
 ===Original===
 “But do you in truth love Hugues?” asked Adhelmar, in a harsh voice.
@@ -895,19 +885,19 @@ Hugues conceded that, perforce, he must wait, since a vow was sacred; and Adhelm
 The Sieur d’Arques rubbed his cheek ruefully. Then he and Mélite stood silent for a moment, and heard Adhelmar in the courtyard calling his men to ride forth; and Mélite laughed; and Hugues scowled.
 
 ===Chinese===
-“可你当真爱于格么？”阿代尔玛问，嗓音发涩。
+「可你当真爱于格么？」阿代尔玛问，嗓音发涩。
 
-“是的。”梅莉特说，声音极轻；随即红了脸，隐隐纳罕自己方才说的可是真话。接着，不知怎么，她的双臂竟搂住了阿代尔玛的脖颈，吻了他——纯粹出于怜悯，她自己对自己这样说；因为梅莉特心肠柔软，受不住他脸上那份痛楚。
+「是的。」梅莉特说，声音极轻；随即红了脸，隐隐纳罕自己方才说的可是真话。接着，不知怎么，她的双臂竟搂住了阿代尔玛的脖颈，吻了他——纯粹出于怜悯，她自己对自己这样说；因为梅莉特心肠柔软，受不住他脸上那份痛楚。
 
 这本也罢了。偏偏这时候，于格·达尔克从一条编枝凉径上蓦地转出来，撞见了他们，觉得二位的姿势颇不入眼。他朝两人压低了乌黑的眉毛。
 
-“阿代尔玛，”他终于开口，“这世界是个小地方。”
+「阿代尔玛，」他终于开口，「这世界是个小地方。」
 
-阿代尔玛站起身。“可不是，”他附和道，扭出一个歪斜的笑，“我看这世界小得容不下我们两个，于格。”
+阿代尔玛站起身。「可不是，」他附和道，扭出一个歪斜的笑，「我看这世界小得容不下我们两个，于格。」
 
-“我正是这个意思。”达尔克大人说。
+「我正是这个意思。」达尔克大人说。
 
-“只是，”阿代尔玛接着说，颇有些怅惘，“我的剑，此刻，于格，已经许给我王上的事业去了。我们中间还有些人指望救下法兰西——倘若我们的血还有点用处的话。一年之内，若天主愿意，我会再回皮桑日；在那之前，您只好等。”
+「只是，」阿代尔玛接着说，颇有些怅惘，「我的剑，此刻，于格，已经许给我王上的事业去了。我们中间还有些人指望救下法兰西——倘若我们的血还有点用处的话。一年之内，若天主愿意，我会再回皮桑日；在那之前，您只好等。」
 
 于格承认，他势必要等，因为誓约是神圣的；而阿代尔玛素来疑心于格天生的那点对厮杀的胃口未免娇气得可怜，闻言咧嘴一笑。随后，阿代尔玛带着一腔令人作呕的狂怒，一拳打在于格脸上，转身而去。
 
@@ -931,7 +921,7 @@ II
 
 一年过去了，阿代尔玛没有回来；其间战事频仍，于格渐渐觉得那骑士已死于非命，再不会回来同他决斗了。这个念头，他处之泰然。
 
-于是阿代尔玛被淡忘了一半，达尔克大人把心思转到别的事务上。他依旧是单身汉，因为雷诺认为，时局的沉重与婚钟的叮当实在格格不入。对法兰西人来说，那是严酷的年代：英格兰人左右开弓地劫掠、屠戮、洗城、暴饮纵酒，仿佛永无餍足；英格兰的爱德华已开始署名“法兰西之王”（*Rex Franciae*），而且颇有些借口可循。
+于是阿代尔玛被淡忘了一半，达尔克大人把心思转到别的事务上。他依旧是单身汉，因为雷诺认为，时局的沉重与婚钟的叮当实在格格不入。对法兰西人来说，那是严酷的年代：英格兰人左右开弓地劫掠、屠戮、洗城、暴饮纵酒，仿佛永无餍足；英格兰的爱德华已开始署名「法兰西之王」（*Rex Franciae*），而且颇有些借口可循。
 
 在诺曼底，人人各依本性行事。雷诺豪气地赌咒，加意修缮守备；于格眼见英格兰人处处得胜，便拉长了脸，疑心起来：天主的旨意既已昭然若此，基督徒违抗它，岂是本分？于是他开始写信，至于写给谁，阿尔克与皮桑日两处无人知晓——除了独眼的佩尔（One-eyed Peire），因为信是他递的。
 
@@ -955,7 +945,7 @@ III
 
 可在皮桑日，他听到了关于于格的一桩离奇事。雷诺——阿代尔玛见到他时正气得七窍生烟——在两人对坐进晚餐的时候讲了这段故事。
 
-事情是这样发生的（雷诺说）：阿诺·德·安德雷根元帅（Marshal Arnold d’Andreghen）——新从狱中逃脱，又经奥德利勋爵（Lord Audley）的狱政一番调理，脾气毫无改善——不知怎么听说了于格频频写的那些信；元帅不是读书人，见了这等行径不由皱眉，便即刻带着一队骑兵，在通往阿尔克的路上候着。就在阿代尔玛到来的前一天，独眼的信使佩尔骑进了他们中间；没过多一会儿，佩尔就被捆了个结实，手脚都不闲着，安德雷根正在读从他紧身衣里搜出的那封信。“把那送信的吊上那棵橡树，”安德雷根读完说，“不过旁边那根最粗的枝子，给你们那位写信的留着。因为凭基督的血、我们共同的救赎起誓！星期一我必吊死他！”
+事情是这样发生的（雷诺说）：阿诺·德·安德雷根元帅（Marshal Arnold d’Andreghen）——新从狱中逃脱，又经奥德利勋爵（Lord Audley）的狱政一番调理，脾气毫无改善——不知怎么听说了于格频频写的那些信；元帅不是读书人，见了这等行径不由皱眉，便即刻带着一队骑兵，在通往阿尔克的路上候着。就在阿代尔玛到来的前一天，独眼的信使佩尔骑进了他们中间；没过多一会儿，佩尔就被捆了个结实，手脚都不闲着，安德雷根正在读从他紧身衣里搜出的那封信。「把那送信的吊上那棵橡树，」安德雷根读完说，「不过旁边那根最粗的枝子，给你们那位写信的留着。因为凭基督的血、我们共同的救赎起誓！星期一我必吊死他！」
 
 ===Original===
 So Peire swung in the air ere long and stuck out a black tongue at the crows, who cawed and waited for supper; and presently they feasted while d’Andreghen rode to Arques, carrying a rope for Hugues.
@@ -977,11 +967,11 @@ Then with his company d’Andreghen rode to Arques. A herald declared to the men
 In anger having sworn by the Blood of Christ to hang Hugues d’Arques to a certain tree, d’Andreghen had no choice in calm but to abide by his oath. This day being the Sabbath, he deferred the matter; but the Marshal promised to see to it that when morning broke the Sieur d’Arques should dangle side by side with his messenger.
 
 ===Chinese===
-所以，当安德雷根发现于格写的那封信原来是呈给英格兰黑太子爱德华的——太子此时驻在波尔多（Bordeaux），被他 在普瓦捷俘获的法兰西国王，正囚在那里做他的阶下之囚——他丝毫不必惊讶；因为这位太子虽然对无赖并没有什么特别的偏爱，却深谙在王术需要时如何用一个无赖——正如他后来利用卡斯蒂利亚的佩德罗（Pedro the Castilian）一样，他此刻正打算利用于格，此人活像一只熟透的梨，只待落进爱德华太子的口中。“因为，”正如达尔克大人在信中指出的，“我生性倾向于偏袒你们勇敢的英格兰人，而且毫无疑问，仁慈的天主也是如此。我愿把阿尔克献给您；如此这般，您便可拿下诺曼底和法兰西的大半；我如此这般效劳，您也须如此这般酬报我。”
+所以，当安德雷根发现于格写的那封信原来是呈给英格兰黑太子爱德华的——太子此时驻在波尔多（Bordeaux），被他在普瓦捷俘获的法兰西国王，正囚在那里做他的阶下之囚——他丝毫不必惊讶；因为这位太子虽然对无赖并没有什么特别的偏爱，却深谙在王术需要时如何用一个无赖——正如他后来利用卡斯蒂利亚的佩德罗（Pedro the Castilian）一样，他此刻正打算利用于格，此人活像一只熟透的梨，只待落进爱德华太子的口中。「因为，」正如达尔克大人在信中指出的，「我生性倾向于偏袒你们勇敢的英格兰人，而且毫无疑问，仁慈的天主也是如此。我愿把阿尔克献给您；如此这般，您便可拿下诺曼底和法兰西的大半；我如此这般效劳，您也须如此这般酬报我。」
 
-安德雷根说：“天一亮我就吊死他；至于他的灵魂，如此这般，且由魔鬼去发落！”
+安德雷根说：「天一亮我就吊死他；至于他的灵魂，如此这般，且由魔鬼去发落！」
 
-随后安德雷根率队直趋阿尔克。一名传令官向当地众人宣明案情，唤于格出来，在那“空无一物”之上跳一回舞。达尔克大人像被逼进角落的猫，一口一口啐出咒骂，想要一战；可他的守军大半不愿为这等事由卖命：于是安德雷根擒了他，带走了。
+随后安德雷根率队直趋阿尔克。一名传令官向当地众人宣明案情，唤于格出来，在那「空无一物」之上跳一回舞。达尔克大人像被逼进角落的猫，一口一口啐出咒骂，想要一战；可他的守军大半不愿为这等事由卖命：于是安德雷根擒了他，带走了。
 
 盛怒之下既已凭基督的血起誓要把于格·达尔克吊上某棵树，安德雷根冷静下来也别无选择，只得信守誓言。这一天是安息日，他把事情推迟了；但元帅保证，天一亮，达尔克大人必将与他的信使并肩荡起来。
 
@@ -995,11 +985,11 @@ Again Reinault shrugged. “In the White Turret,” he said; then, with a short 
 For a moment Adhelmar stood with his jaws puffed out, as if in thought, and then he laughed like a wolf. Afterward he went to the White Turret, leaving Reinault smiling over his wine.
 
 ===Chinese===
-皮桑日子爵讲到这里为止。他收束叙述，干笑了一声。“依我看，咱们正好摆脱了他，阿代尔玛。圣马库在上！想不到我竟把那奸贼当过正人君子！您瞧，他要把法兰西卖了——听说他讨价还价，像个走乡串巷的货郎，为诺曼底的价钱磨了半天嘴皮。呸，这市侩，这该死三遍的犹太佬！”
+皮桑日子爵讲到这里为止。他收束叙述，干笑了一声。「依我看，咱们正好摆脱了他，阿代尔玛。圣马库在上！想不到我竟把那奸贼当过正人君子！您瞧，他要把法兰西卖了——听说他讨价还价，像个走乡串巷的货郎，为诺曼底的价钱磨了半天嘴皮。呸，这市侩，这该死三遍的犹太佬！」
 
-“梅莉特呢？”过了片刻，阿代尔玛问。
+「梅莉特呢？」过了片刻，阿代尔玛问。
 
-雷诺又耸了耸肩。“在白塔楼里。”他说；随即短促一笑：“‘哎呀天哪’（Oy Dieus），是啊！那姑娘为这个破落无赖嚎哭了一整天。她要我——我，王上的人，您想想！——冒着丢失领地的风险去救于格！我可向您声明，凭着至高至虔的坚信者圣尼古拉起誓，”雷诺赌咒道，“与其眼看这市侩逍遥法外，我宁可亲手拿钥匙替他锁死地狱的门！”
+雷诺又耸了耸肩。「在白塔楼里。」他说；随即短促一笑：「『哎呀天哪』（Oy Dieus），是啊！那姑娘为这个破落无赖嚎哭了一整天。她要我——我，王上的人，您想想！——冒着丢失领地的风险去救于格！我可向您声明，凭着至高至虔的坚信者圣尼古拉起誓，」雷诺赌咒道，「与其眼看这市侩逍遥法外，我宁可亲手拿钥匙替他锁死地狱的门！」
 
 阿代尔玛鼓着腮帮子立了片刻，仿佛在盘算，随即像狼一般笑起来。之后他便往白塔楼去了，留下雷诺对着酒微笑。
 
@@ -1019,7 +1009,7 @@ IV
 
 他发现梅莉特独自一人。她一身黑衣，金发拢在脸侧，像一幅厚重的面纱，正伏在里面为于格·达尔克的处境垂泪。
 
-“梅莉特！”阿代尔玛喊道；“梅莉特！”皮桑日小姐惊起而立，看见他立在门口，便朝他奔去，一双笨拙的小手像受惊的鸽子在她胸前扑动。她已被那一整天的争辩——同她哥哥关于荣誉、骑士信义诸如此类蠢事的争辩——弄得疲惫不堪，而在她的倦怠里，阿代尔玛俨然是力量的化身；无疑，他，如果还有人能，必能救出于格，把他从那铁面元帅的爪下安然带出。或许那一刻，她把阿代尔玛与达尔克大人之间的那段过节忘了个干净；但无论如何，我确信，她知道阿代尔玛什么也不会拒绝她。于是她朝他跑去，双颊晕出粉红，宛如初绽的五月花，她含着泪微笑。
+「梅莉特！」阿代尔玛喊道；「梅莉特！」皮桑日小姐惊起而立，看见他立在门口，便朝他奔去，一双笨拙的小手像受惊的鸽子在她胸前扑动。她已被那一整天的争辩——同她哥哥关于荣誉、骑士信义诸如此类蠢事的争辩——弄得疲惫不堪，而在她的倦怠里，阿代尔玛俨然是力量的化身；无疑，他，如果还有人能，必能救出于格，把他从那铁面元帅的爪下安然带出。或许那一刻，她把阿代尔玛与达尔克大人之间的那段过节忘了个干净；但无论如何，我确信，她知道阿代尔玛什么也不会拒绝她。于是她朝他跑去，双颊晕出绯红，宛如初绽的杨梅花，她含着泪微笑。
 
 ===Original===
 Oh, thought Adhelmar, were it not very easy to leave Hugues to the dog’s death he merits and to take this woman for my own? For I know that she loves me a little. And thinking of this, he kissed her, quietly, as one might comfort a sobbing child; afterward he held her in his arms for a moment, wondering vaguely at the pliant thickness of her hair and the sweet scent of it. Then he put her from him gently, and swore in his soul that Hugues must die, so that this woman might be Adhelmar’s.
@@ -1031,9 +1021,9 @@ Oh, thought Adhelmar, were it not very easy to leave Hugues to the dog’s death
 ===Chinese===
 哦，阿代尔玛想，把于格丢给他应得的那场狗死，把这女子据为己有，岂非易如反掌？因为我知道她多少有点爱我。想着这个，他吻了她，轻轻地，像人安慰一个抽泣的孩子；随后他把她搂在怀里片刻，隐隐惊异于她头发的柔顺浓密和它的甜香。然后他把她轻轻推开，在灵魂里发誓：于格必须死，好让这女子归于阿代尔玛。
 
-“您会救他的，是么？”梅莉特问，仰起脸来望他。她眼中有什么东西，令阿代尔玛默想了一会儿女人之爱的本性，随后粗声一笑，激烈地说起话来。
+「您会救他的，是么？」梅莉特问，仰起脸来望他。她眼中有什么东西，令阿代尔玛默想了一会儿女人之爱的本性，随后粗声一笑，激烈地说起话来。
 
-“是的！”阿代尔玛说。
+「是的！」阿代尔玛说。
 
 ===Original===
 He demanded how many of Hugues’ men were about. Some twenty of them had come to Puysange, Mélite said, in the hope that Reinault might aid them to save their master. She protested that her brother was a coward for not doing so; but Adhelmar, having his own opinion on this subject, and thinking in his heart that Hugues’ skin might easily be ripped off him without spilling a pint of honest blood, said, simply: “Twenty and twenty is twoscore. It is not a large armament, but it may serve.”
@@ -1043,7 +1033,7 @@ He told her his plan was to fall suddenly upon d’Andreghen and his men that ni
 So then Adhelmar left her. In the main hall he found the vicomte still sitting over his wine of Anjou.
 
 ===Chinese===
-他问于格手下还有多少人可用。梅莉特说，来了约莫二十个，到皮桑日来，指望雷诺帮他们救主人。她抗议说，她哥哥不肯出力，是个懦夫；但阿代尔玛对此自有看法，心里想着于格那张皮，不用洒一品脱正经血便能剥下来，只简单地说：“二十加二十，四十。算不得一支大军，但也尽够用了。”
+他问于格手下还有多少人可用。梅莉特说，来了约莫二十个，到皮桑日来，指望雷诺帮他们救主人。她抗议说，她哥哥不肯出力，是个懦夫；但阿代尔玛对此自有看法，心里想着于格那张皮，不用洒一品脱正经血便能剥下来，只简单地说：「二十加二十，四十。算不得一支大军，但也尽够用了。」
 
 他告诉她，他的计策是当夜突袭安德雷根一行，趁乱把于格劫走；此后，正如阿代尔玛指出的，于格大可扬帆去英格兰，任元帅在诺曼底咒骂命运女神，任法兰西国王在波尔多咬他的锁链，而于格在伦敦舒舒服服烤他的小腿。阿代尔玛承认这计策是个疯狂的计策，但又颇在理地补了一句：魔鬼赶车，也只好由它。他的信心那样坚定，笑声那样爽朗——他好歹笑出来了，虽然费了好一番功夫——梅莉特渐渐得了些安慰，便祝他前去，一路蒙天主保佑。
 
@@ -1061,15 +1051,15 @@ Reinault stared at him: a mastering wonder woke in Reinault’s face. “Ta, ta,
 “That, too,” said Adhelmar, “is likely enough, if I remain in France.”
 
 ===Chinese===
-“表哥，”阿代尔玛说，“我今夜必须骑马离开此地。”
+「表哥，」阿代尔玛说，「我今夜必须骑马离开此地。」
 
-雷诺瞪着他：一脸压不住的骇异在他脸上泛起。“啧、啧、啧！”他极轻地咂着舌。随后他跳起身，双手抓住阿代尔玛的臂膀。“不，不！”雷诺喊道。“不行，阿代尔玛，你可不能去试！那是死，孩子——必死无疑！那是要上绞架的，孩子！”子爵恳求道，因为别看他心肠硬，他是爱阿代尔玛的。
+雷诺瞪着他：一脸压不住的骇异在他脸上泛起。「啧、啧、啧！」他极轻地咂着舌。随后他跳起身，双手抓住阿代尔玛的臂膀。「不，不！」雷诺喊道。「不行，阿代尔玛，你可不能去试！那是死，孩子——必死无疑！那是要上绞架的，孩子！」子爵恳求道，因为别看他心肠硬，他是爱阿代尔玛的。
 
-“这倒很可能。”阿代尔玛承认。
+「这倒很可能。」阿代尔玛承认。
 
-“他们会绞死你，”雷诺又说：“安德雷根和维埃纳的太子伯爵（Count Dauphin of Vienna）绞死你，会像绞加略人犹大（Iscariot）一样眉开眼笑。”
+「他们会绞死你，」雷诺又说：「安德雷根和维埃纳的太子伯爵（Count Dauphin of Vienna）绞死你，会像绞加略人犹大（Iscariot）一样眉开眼笑。」
 
-“那也很有可能，”阿代尔玛说，“——假使我留在法兰西的话。”
+「那也很有可能，」阿代尔玛说，「——假使我留在法兰西的话。」
 
 ===Original===
 “Oy Dieus! will you flee to England, then?” the vicomte scoffed, bitterly. “Has King Edward not sworn to hang you these eight years past? Was it not you, then, cousin, who took Almerigo di Pavia, that Lombard knave whom he made governor of Calais﻿—was it not you, then, who delivered Edward’s loved Almerigo to Geoffrey de Chargny, who had him broken on the wheel? Eh, holy Maclou! but you will get hearty welcome and a chaplain and a rope in England.”
@@ -1081,13 +1071,13 @@ Adhelmar admitted that this was true. “Still,” said he, “I must ride hence
 “Yes,” said Adhelmar﻿—“for her.”
 
 ===Chinese===
-“‘哎呀天哪’！那么你要逃去英格兰？”子爵辛辣地讥诮道。“爱德华王发誓要绞死你，不是已经发了八年誓了么？当年拿下阿尔梅里戈·迪·帕维亚（Almerigo di Pavia）——他封作加来总督的那个伦巴第无赖——的，不就是您么，表哥？把爱德华的心肝阿尔梅里戈交到若弗鲁瓦·德·夏尔尼（Geoffrey de Chargny）手里、教他上了轮刑的，不也正是您么？呃，圣马库在上！您去英格兰，管保有一场热热闹闹的迎接，外带一位随行神父和一根绳子。”
+「『哎呀天哪』！那么你要逃去英格兰？」子爵辛辣地讥诮道。「爱德华王发誓要绞死你，不是已经发了八年誓了么？当年拿下阿尔梅里戈·迪·帕维亚（Almerigo di Pavia）——他封作加来总督的那个伦巴第无赖——的，不就是您么，表哥？把爱德华的心肝阿尔梅里戈交到若弗鲁瓦·德·夏尔尼（Geoffrey de Chargny）手里、教他上了轮刑的，不也正是您么？呃，圣马库在上！您去英格兰，管保有一场热热闹闹的迎接，外带一位随行神父和一根绳子。」
 
-阿代尔玛承认此话不假。“不过，”他说，“我今夜必须骑马离开此地。”
+阿代尔玛承认此话不假。「不过，」他说，「我今夜必须骑马离开此地。」
 
-“为了她？”雷诺问，拇指往上一戳。
+「为了她？」雷诺问，拇指往上一戳。
 
-“是的，”阿代尔玛说——“为了她。”
+「是的，」阿代尔玛说——「为了她。」
 
 ===Original===
 Reinault stared in his face for a while. “You are a fool, Adhelmar,” said he, at last, “but you are a brave man, and you love as becomes a chevalier. It is a great pity that a flibbertigibbet wench with a towhead should be the death of you. For my part, I am the King’s vassal; I shall not break faith with him; but you are my guest and my kinsman. For that reason I am going to bed, and I shall sleep very soundly. It is likely I shall hear nothing of the night’s doings﻿—*ohimé*, no! not if you murder d’Andreghen in the courtyard!” Reinault ended, and smiled, somewhat sadly.
@@ -1097,9 +1087,9 @@ Afterward he took Adhelmar’s hand and said: “Farewell, lord Adhelmar! O true
 He kissed Adhelmar on either cheek and left him. In those days men encountered death with very little ado.
 
 ===Chinese===
-雷诺盯着他的脸看了半晌。“你是个傻子，阿代尔玛，”他终于说，“可你是个勇士，你爱得像个真正的骑士。可惜呀，一个亚麻色头发的轻浮丫头，竟要送掉你的性命。至于我，我是王上的封臣；我不会对他负约；可你是我的客人，我的骨肉。为此，我就要去睡了，而且会睡得很沉。今夜的事，多半我什么也不会听见——‘唉’（*ohimé*），不会的！哪怕你们在院子里谋杀安德雷根！”雷诺说到这里收了尾，微微一笑，笑里带几分凄然。
+雷诺盯着他的脸看了半晌。「你是个傻子，阿代尔玛，」他终于说，「可你是个勇士，你爱得像个真正的骑士。可惜呀，一个亚麻色头发的轻浮丫头，竟要送掉你的性命。至于我，我是王上的封臣；我不会对他负约；可你是我的客人，我的骨肉。为此，我就要去睡了，而且会睡得很沉。今夜的事，多半我什么也不会听见——『唉』（*ohimé*），不会的！哪怕你们在院子里谋杀安德雷根！」雷诺说到这里收了尾，微微一笑，笑里带几分凄然。
 
-随后他握住阿代尔玛的手说：“别了，阿代尔玛爵爷！哦，真正的骑士，刚毅而豪勇！对仇敌可怖而无情，对朋友温良而纯直——别了！”
+随后他握住阿代尔玛的手说：「别了，阿代尔玛爵爷！哦，真正的骑士，刚毅而豪勇！对仇敌可怖而无情，对朋友温良而纯直——别了！」
 
 他吻了阿代尔玛的双颊，离他而去。在那个年代，人们同死亡打照面，是从容不过的。
 
@@ -1121,11 +1111,11 @@ Mélite sat before the mirror, and braided her hair, and sang to herself in a sw
 
 梅莉特在窗前听他们远去，听那行进的声息渐渐没入雨声温和的单调里。这湿漉漉的夜再没有泄漏什么，她转身回到房中。阿代尔玛匆忙间遗落的一只手套躺在地板上，梅莉特拾起来，闲闲地绞着。
 
-“不晓得——？”她说。
+「不晓得——？」她说。
 
 她点起四支蜡炬，摆在房中一面镜子前。梅莉特立在烛间，望着镜中。她显得又高又纤瘦，散开的长发沉沉地垂在她那张浅淡的丽脸两侧，像一袭斗篷裹住她黑衣的身子，映着黑裙，宛如熔金；她四周是高高的白烛，烛尖挑着一簇簇纹丝不动的金色火苗。梅莉特笑了——她的笑声清越高雅，带一点薄玻璃的鸣响——她把双臂举过头顶，像炉前的猫一样绷紧了伸展，又笑了一声。
 
-“说到底，”她说，“我才没有什么不晓得。”
+「说到底，」她说，「我才没有什么不晓得。」
 
 梅莉特坐到镜前，编着头发，用甜润的低声自歌自唱，一双深不可测的眼睛凝望着镜中的影像；十月之雨四下敲打着皮桑日，而阿代尔玛正纵马出城，去救那个不救便要上绞架的于格。
 
@@ -1177,47 +1167,47 @@ Sang Mélite:
 ===Chinese===
 梅莉特唱道：
 
-“柳树沙沙的叶，
+「柳树沙沙的叶，
 						
 						俯身望着我与你，
 						
 						世上再无别人瞧见，
 
-“只有鸟儿，它们蒙尘的外衣
+「只有鸟儿，它们蒙尘的外衣
 						
 						在绿荫里显出深色——它们颤动的歌喉
 						
 						把欢乐化作乐音，把爱化作歌吟。
 
-“把身子倚上树来，
+「把身子倚上树来，
 						
 						抬起你红红的唇迎着我，
 						
 						梅莉特，吻吧，无人瞧见！
 
-“且让我们笑这一晌：——是呀，
+「且让我们笑这一晌：——是呀，
 						
 						让爱与笑迎来那一天，
 						
 						那时笑与爱都要收起。
 
-“那时你会记得这棵柳树，
+「那时你会记得这棵柳树，
 						
 						记得此时此刻，记得我，
 						
 						梅莉特——你再也见不到的脸！
 
-“韶光去得多快，多快，
+「韶光去得多快，多快，
 						
 						老暮与死亡带着数不尽的灾殃
 						
 						逼近来，结局无人知晓，
 
-“把身子倚上树来，
+「把身子倚上树来，
 						
 						抬起你红红的唇迎着我，
 						
-						梅莉特，吻吧，无人瞧见！”
+						梅莉特，吻吧，无人瞧见！」
 
 ===Original===
 Mélite smiled as she sang; for this was a song that Adhelmar had made for her upon a May morning at Nointel, before he was a knight, when both were very young. So now she smiled to remember the making of the verses which she sang while the October rain was beating about Puysange.
@@ -1273,13 +1263,13 @@ Sang Adhelmar:
 						Recipe in coelum!”
 
 ===Chinese===
-“于格，”他说，“你带上这几个人骑到海边去；从那儿乘船去英格兰。”
+「于格，」他说，「你带上这几个人骑到海边去；从那儿乘船去英格兰。」
 
 于格的千恩万谢他一概不受；他调转马头，撇下于格，任他对着天空抽抽噎噎地道谢——那天空正朝他啐着一阵温热的、时紧时缓的雨。阿代尔玛重又驰回皮桑日，一路唱着歌。
 
 阿代尔玛唱道：
 
-“安德雷根在诺曼底
+「安德雷根在诺曼底
 						
 						出发去杀我的对头；
 						
@@ -1287,19 +1277,19 @@ Sang Adhelmar:
 						
 						主上帝已为我行了奇功；
 
-“因此，我这行将就死之人，
+「因此，我这行将就死之人，
 						
 						尽可呼喊、尽可哭祈：
 						
-						‘我心满足无遗！’
+						『我心满足无遗！』
 
-“Domine! Domine!——主啊！主啊！
+「Domine! Domine!——主啊！主啊！
 						
 						Gratias accipe!——请受我的感恩！
 						
 						Et meum animum——并将我的灵魂
 						
-						Recipe in coelum!——接入天庭！”
+						Recipe in coelum!——接入天庭！」
 
 ===Original===
 VI
@@ -1323,13 +1313,13 @@ VI
 
 到了皮桑日，阿代尔玛攀上白塔楼的阶梯——慢慢地，因为他此刻已极虚弱——就这样又来到梅莉特面前；她蜷在燃尽的残烛之间，四周是预告黎明的石板色微明。
 
-“他安全了。”阿代尔玛说。他告诉梅莉特，于格如何被救出、如何已上船去了英格兰；又说，只要她愿意，尽可即刻乘一艘渔船去追他。“因为元帅一来，皮桑日多半要有一场难看的差事，”阿代尔玛说，“而他是一定会来的。”
+「他安全了。」阿代尔玛说。他告诉梅莉特，于格如何被救出、如何已上船去了英格兰；又说，只要她愿意，尽可即刻乘一艘渔船去追他。「因为元帅一来，皮桑日多半要有一场难看的差事，」阿代尔玛说，「而他是一定会来的。」
 
-“可您如今怎么办呢，表哥？”梅莉特问。
+「可您如今怎么办呢，表哥？」梅莉特问。
 
-“圣乌安在上！”阿代尔玛说；“我横竖是死，那就死在法兰西，不死于英格兰那片冷地方。”
+「圣乌安在上！」阿代尔玛说；「我横竖是死，那就死在法兰西，不死于英格兰那片冷地方。」
 
-“死！”梅莉特叫道。“那么，您伤得这样重？”
+「死！」梅莉特叫道。「那么，您伤得这样重？」
 
 ===Original===
 He grinned like a death’s-head. “My injuries are not incurable,” said he, “yet must I die very quickly, for all that. The English King will hang me if I go thither, as he has sworn to do these eight years, because of that matter of Almerigo di Pavia: and if I stay in France, I must hang because of this night’s work.”
@@ -1339,11 +1329,11 @@ Mélite wept. “O God! O God!” she quavered, two or three times, like one hur
 “None,” said Adhelmar. He took both her hands in his, very tenderly. “Ah, my sweet,” said he, “must I, whose grave is already digged, waste breath upon this idle talk of kingdoms and the squabbling men who rule them? I have but a brief while to live, and I wish to forget that there is aught else in the world save you, and that I love you. Do not weep, Mélite! In a little time you will forget me and be happy with this Hugues whom you love; and I?﻿—ah, my sweet, I think that even in my grave I shall dream of you and of your great beauty and of the exceeding love that I bore you in the old days.”
 
 ===Chinese===
-他咧开嘴，笑得像个骷髅头。“我的伤并非医不得，”他说，“可尽管如此，我也很快就要死了。我去英格兰，英王会绞死我——为着阿尔梅里戈·迪·帕维亚那桩事，这誓他已发了八年；我留在法兰西，就为今夜这场活计，我也得上绞架。”
+他咧开嘴，笑得像个骷髅头。「我的伤并非医不得，」他说，「可尽管如此，我也很快就要死了。我去英格兰，英王会绞死我——为着阿尔梅里戈·迪·帕维亚那桩事，这誓他已发了八年；我留在法兰西，就为今夜这场活计，我也得上绞架。」
 
-梅莉特哭了。“哦，天主！哦，天主！”她颤声说，一连两三次，像喉咙里受了伤。“您这一切都是为了我！就没有法子救您了么，阿代尔玛？”她哀求道，一双惊惶的眼睛睁得大大的，像孩子的眼睛。
+梅莉特哭了。「哦，天主！哦，天主！」她颤声说，一连两三次，像喉咙里受了伤。「您这一切都是为了我！就没有法子救您了么，阿代尔玛？」她哀求道，一双惊惶的眼睛睁得大大的，像孩子的眼睛。
 
-“没有。”阿代尔玛说。他十分温柔地把她的双手握在自己手里。“啊，我亲爱的人，”他说，“坟墓既已替我掘好，我难道还要把气息浪费在这些关于王国、关于那班治国之争闹之人的空谈上么？我活不了多久了，我只想忘掉这世上除了你还有别的东西，只想忘掉除了我爱你还有别的事。别哭，梅莉特！过不多时，你就会忘了我，同你爱的这个于格快快活活过日子；至于我？——啊，亲爱的人，我想，纵然在坟墓里，我也会梦见你，梦见你的绝代容颜，梦见旧日里我对你的这份深爱。”
+「没有。」阿代尔玛说。他十分温柔地把她的双手握在自己手里。「啊，我亲爱的人，」他说，「坟墓既已替我掘好，我难道还要把气息浪费在这些关于王国、关于那班治国之争闹之人的空谈上么？我活不了多久了，我只想忘掉这世上除了你还有别的东西，只想忘掉除了我爱你还有别的事。别哭，梅莉特！过不多时，你就会忘了我，同你爱的这个于格快快活活过日子；至于我？——啊，亲爱的人，我想，纵然在坟墓里，我也会梦见你，梦见你的绝代容颜，梦见旧日里我对你的这份深爱。」
 
 ===Original===
 “Ah, no, I shall not ever forget, O true and faithful lover! And, indeed, indeed, Adhelmar, I would give my life right willingly that yours might be saved!”
@@ -1355,13 +1345,13 @@ She had almost forgotten Hugues. Her heart was sad as she thought of Adhelmar, w
 “No; ah, no!” Mélite whispered, and drew near to him. Adhelmar smiled, a little wistfully, for he did not believe that she spoke the truth; but it was good to feel her body close to his, even though he was dying, and he was content.
 
 ===Chinese===
-“啊，不，我永远不会忘，哦，真诚而忠贞的情人！而且真的，真的，阿代尔玛，只要能救您的命，我心甘情愿交出我自己的！”
+「啊，不，我永远不会忘，哦，真诚而忠贞的情人！而且真的，真的，阿代尔玛，只要能救您的命，我心甘情愿交出我自己的！」
 
 她几乎把于格忘掉了。她想着阿代尔玛——他为她要受一场羞辱的死——又想着她亲手抛掉的那份爱，心里悲苦。两相比较，达尔克大人的情意便显得颇为俗气寒碜；梅莉特开始思量，说到底，她对阿代尔玛的喜欢，也差不了多少。
 
-“亲爱的，”阿代尔玛说，“我岂不是把你认识到了骨髓里？你会把我忘个干净，因为你的心非常易变。啊，圣母！”阿代尔玛喊道，语声陡然一扬；“我怕死啊，因为无情的尘土会遮断你容颜的光辉，而你会忘记！”
+「亲爱的，」阿代尔玛说，「我岂不是把你认识到了骨髓里？你会把我忘个干净，因为你的心非常易变。啊，圣母！」阿代尔玛喊道，语声陡然一扬；「我怕死啊，因为无情的尘土会遮断你容颜的光辉，而你会忘记！」
 
-“不；啊，不！”梅莉特耳语着，向他偎近。阿代尔玛略带怅惘地笑了，因为他并不信她说的是真话；可即便在垂死之际，感到她的身子贴着自己的身子也是好的，他心满意足。
+「不；啊，不！」梅莉特耳语着，向他偎近。阿代尔玛略带怅惘地笑了，因为他并不信她说的是真话；可即便在垂死之际，感到她的身子贴着自己的身子也是好的，他心满意足。
 
 ===Original===
 But by this time the dawn had come completely, flooding the room with its first thin radiance, and Mélite saw the pallor of his face and so knew that he was wounded.
@@ -1375,11 +1365,11 @@ Mélite wept again, and cried, “Why had you not told me of this?”
 ===Chinese===
 可到这时天已大亮，最初的一线清辉漫进房来，梅莉特看见他脸上的死白，这才知道他受了伤。
 
-“真的，是的，”她盘问他之后，阿代尔玛说，“我的胸口整个儿劈穿了。”待她卸下他的甲胄，梅莉特见他胸膛上有一道大伤，血流得那样多，显然，不管安德雷根与英格兰的爱德华乐意不乐意，他都是必死无疑的了。
+「真的，是的，」她盘问他之后，阿代尔玛说，「我的胸口整个儿劈穿了。」待她卸下他的甲胄，梅莉特见他胸膛上有一道大伤，血流得那样多，显然，不管安德雷根与英格兰的爱德华乐意不乐意，他都是必死无疑的了。
 
-梅莉特又哭了，喊道：“您为什么不早告诉我？”
+梅莉特又哭了，喊道：「您为什么不早告诉我？」
 
-“好教您救我么，兴许？”阿代尔玛说。“啊，爱人，绞死难道是那样甜美的死法，教我在它和安安稳稳死在你怀里之间挑它么？说真的，能活我也不要活了；因为我已证实自己是王上的叛臣，叛臣该死，这是天经地义；而首要的是，我知道这一夜我所得到的，已是此生再好不过的东西，我活着还有什么可求？”
+「好教您救我么，兴许？」阿代尔玛说。「啊，爱人，绞死难道是那样甜美的死法，教我在它和安安稳稳死在你怀里之间挑它么？说真的，能活我也不要活了；因为我已证实自己是王上的叛臣，叛臣该死，这是天经地义；而首要的是，我知道这一夜我所得到的，已是此生再好不过的东西，我活着还有什么可求？」
 
 ===Original===
 Mélite bent over him; for as he spoke he had lain back in a tall carven chair by the east window. She was past speech. But now, for a moment, her lips clung to his, and her warm tears fell upon his face. What better death for a lover? thought Adhelmar.
@@ -1391,7 +1381,7 @@ But Mélite, clasping her arms about his neck, whispered into his ear the meanin
 ===Chinese===
 梅莉特俯下身去；因为说话间他已仰倒在东窗边一张高高的雕花椅里。她说不出话来。可就在这时，有一刻，她的唇贴住了他的唇，温热的泪落在他脸上。对一个情人，还有比这更好的死么？阿代尔玛想。
 
-可他还是低语了几句。“怜悯，永远是怜悯！”他倦倦地说。“梅莉特，我从你这里永远赢不到别的东西了。从前你吻过我，是因为不能爱我而怜我。如今你又吻我，是因为我活不成了而怜我。”
+可他还是低语了几句。「怜悯，永远是怜悯！」他倦倦地说。「梅莉特，我从你这里永远赢不到别的东西了。从前你吻过我，是因为不能爱我而怜我。如今你又吻我，是因为我活不成了而怜我。」
 
 可梅莉特搂住他的脖颈，把这最后一吻的含义悄悄吐进他耳中；听到那蜜也似的低语，他的气力一时间竟回来了，他挣扎着要起身。敞开的窗口里平射进来的阳光，正照满他那张欢欣无比的脸。梅莉特自觉高贵，因自己在最后一刻还能给他这般欢喜。
 
@@ -1403,7 +1393,7 @@ As Mélite, half frightened, drew back from him, he crept out of his chair and f
 Mélite stood looking downward, wondering vaguely when she would next know either joy or sorrow again. She was now conscious of no emotion whatever. It seemed to her she ought to be more greatly moved. So the new day found them.
 
 ===Chinese===
-“天主，天主！”阿代尔玛喊道，向着那正在他们脚下缓缓成形的、亲爱而熟稔的世界张开了双臂——如今在他眼里，这世界无限可亲；“全能的天主啊，发发慈悲，让我再多活一会儿吧！”
+「天主，天主！」阿代尔玛喊道，向着那正在他们脚下缓缓成形的、亲爱而熟稔的世界张开了双臂——如今在他眼里，这世界无限可亲；「全能的天主啊，发发慈悲，让我再多活一会儿吧！」
 
 梅莉特半是惊惶地从他面前退开，他从椅子里爬出来，面朝下扑在她脚边。随后他的双手朝她伸出去，抓挠着，继而颤抖，继而僵然不动了。
 
@@ -1541,7 +1531,7 @@ He nodded his head with extreme gravity; then reached for a cup of sack that Bar
 “Faith!” answered Sir John, finishing the sack and grinning in a somewhat ghastly fashion; “unless the Providence that watches over the fall of a sparrow hath an eye to the career of Sir John Falstaff, Knight, and so comes to my aid shortly, I must needs convert my last doublet into a mask, and turn highwayman in my shirt. I can take purses yet, ye Uzzite comforters, as gaily as I did at Gadshill, where that scurvy Poins, and he that is now King, and some twoscore other knaves did afterward assault me in the dark; yet I peppered some of them, I warrant you!”
 
 ===Chinese===
-「说真的！」约翰爵士答道，把酒干了，咧嘴一笑，那笑相颇为吓人；「除非那看顾麻雀坠地的天意，也肯照拂约翰·福斯塔夫骑士大人的前程，赶快来搭把手，我就只得把最后一件紧身衣改成面罩，单穿着衬衣去做剪径的买卖。我如今还能劫钱包呢，你们这些乌斯地来的「安慰者」，还能像当年在盖兹山那样痛快——就在那儿，那个下作的波因斯，还有如今做了国王的那一位，还有二十来个别的恶棍，事后在黑地里围攻我；可我也给几个人尝了辣味，我担保！」
+「说真的！」约翰爵士答道，把酒干了，咧嘴一笑，那笑相颇为吓人；「除非那看顾麻雀坠地的天意，也肯照拂约翰·福斯塔夫骑士大人的前程，赶快来搭把手，我就只得把最后一件紧身衣改成面罩，单穿着衬衣去做剪径的买卖。我如今还能劫钱包呢，你们这些乌斯地来的『安慰者』，还能像当年在盖兹山那样痛快——就在那儿，那个下作的波因斯，还有如今做了国王的那一位，还有二十来个别的恶棍，事后在黑地里围攻我；可我也给几个人尝了辣味，我担保！」
 
 ===Original===
 “You must be rid of me, then, master,” Bardolph interpolated. “I for one have no need of a hempen collar.”
@@ -1571,7 +1561,7 @@ The old knight drained this second cup, and unctuously sucked at and licked his 
 “Indeed, sir,” said Mistress Quickly, in perfect earnest, “your worship is as welcome to my pantry as the mice—a pox on ’em!—think themselves; you are heartily welcome. Ah, well, old Puss is dead; I had her of Goodman Quickly these ten years since;—but I had thought you looked for the lady who was here but now;—she was a roaring lion among the mice.”
 
 ===Chinese===
-「说真的，老爷，」快嘴桂嫂十分当真地说，「您光临我的食品柜，就跟那些老鼠——让瘟病缠了它们！——自个儿心里想的那么受欢迎；您是打心眼里受欢迎的。啊，对了，老「猫咪」死了；它是打桂掌柜手里跟了我十年的；——我方才还当您是在等先前在这儿的那位太太呢；——她在这群老鼠中间，可是一头吼叫的狮子。」
+「说真的，老爷，」快嘴桂嫂十分当真地说，「您光临我的食品柜，就跟那些老鼠——让瘟病缠了它们！——自个儿心里想的那么受欢迎；您是打心眼里受欢迎的。啊，对了，老『猫咪』死了；它是打桂掌柜手里跟了我十年的；——我方才还当您是在等先前在这儿的那位太太呢；——她在这群老鼠中间，可是一头吼叫的狮子。」
 
 ===Original===
 “What lady?” cried Sir John, with great animation. “Was it Flint the mercer’s wife, think you? Ah, she hath a liberal disposition, and will, without the aid of Prince Houssain’s carpet or the horse of Cambuscan, transfer the golden shining pieces from her husband’s coffers to mine.”
@@ -1595,7 +1585,7 @@ The old knight drained this second cup, and unctuously sucked at and licked his 
 But Mistress Quickly, who had been looking out of the window, said, “Come, but your worship must begin with unwashed hands, for old Madam Wish-for’t and her two country louts are even now at the door.”
 
 ===Chinese===
-可快嘴桂嫂一直望着窗外，这时说道：「喂，老爷这回怕是只好连手都不洗就开工了，「巴不得」老太太和她的两个乡下粗汉这会儿已经到了门口。」
+可快嘴桂嫂一直望着窗外，这时说道：「喂，老爷这回怕是只好连手都不洗就开工了，『巴不得』老太太和她的两个乡下粗汉这会儿已经到了门口。」
 
 ===Original===
 “Avaunt, minions!” cried the knight. “Avaunt! Conduct the lady hither, hostess; Bardolph, another cup of sack. We will ruffle it, lad, and go to France all gold, like Midas! Are mine eyes too red? I must look sad, you know, and sigh very pitifully. Ah, we will ruffle it! Another cup of sack, Bardolph;—I am a rogue if I have drunk today. And avaunt! vanish! for the lady comes.”
@@ -1961,7 +1951,7 @@ Sir John drew close to her and took her hands in his. He looked into her eyes fo
 “I know,” she murmured. Sylvia Vernon gazed up into his bloated old face with a proud tenderness that was half-regretful. A quavering came into her gentle voice. “And I thank you for your gift, my lover—O brave true lover, whose love I was not ever ashamed to own! Farewell, my dear; yet a little while, and I go to seek the boy and girl we know of.”
 
 ===Chinese===
-「我知道，」她低声道。西尔维娅·弗农仰望着他那虚肿的老脸，目光里是一种带着一半怅憾的高傲温柔。她那温和的嗓音起了颤。「我谢谢你的馈赠，我的爱人——啊，勇敢真挚的爱人，你的爱，我从不忘却承认它而羞愧！别了，亲爱的；再过些时日，我就要去寻我们都知道的那对少年和姑娘了。」
+「我知道，」她低声道。西尔维娅·弗农仰望着他那虚肿的老脸，目光里是一种带着一半怅憾的高傲温柔。她那温和的嗓音起了颤。「我谢谢你的馈赠，我的爱人——啊，勇敢真挚的爱人，你的爱，我从未以承认它为羞愧！别了，亲爱的；再过些时日，我就要去寻我们都知道的那对少年和姑娘了。」
 
 ===Original===
 “I shall not be long, madam,” said Sir John. “Speak a kind word for me in Heaven; for I shall have sore need of it.”
@@ -2103,13 +2093,15 @@ Among the folk that bear thee company.”
 
 「你忍看他的
 
-苦难，而笑着看一位女神之子——他辖土辽阔，论韬略
+苦难，而笑着看一位女神之子——
+
+他辖土辽阔，论韬略
 
 比朱庇特更强，比所罗门更智，
 
 却无力抵挡你的严酷么？
 
-西尔维娅啊，垂怜吧！也让爱神算得一个
+西尔维娅啊，垂怜吧！也让爱神成为
 
 陪在你身畔的人们中间的一个。」
 
@@ -2129,7 +2121,7 @@ Among the folk that bear thee company.”
 “Yet, by my honor,” he insisted to the fire; then added, apologetically—“if I had any, which, to speak plain, I have not—I am glad; it is a brave jest; and I did love her once.”
 
 ===Chinese===
-「然而，凭我的名誉，」他向炉火坚称；随即又道歉似的添了一句——「如果我还有名誉的话，说句老实话，我是没有了——我很高兴；这是个妙的玩笑；而我当年确实爱过她。」
+「然而，凭我的名誉，」他向炉火坚称；随即又道歉似的添了一句——「如果我还有名誉的话，说句老实话，我是没有了——我很高兴；这是个绝妙的玩笑；而我当年确实爱过她。」
 
 ===Original===
 Then the time-battered, bloat rogue picked out another paper, and read:
@@ -2277,14 +2269,9 @@ Thus is this quene in pleasaunce and in loye.”
 ===Chinese===
 1422年9月29日
 
-（中古英语，乔叟《特洛伊罗斯与克丽西达》）
-“Anoon her herte hath pitee of his wo,
-And with that pitee, love com in also;
-Thus is this quene in pleasaunce and in loye.”
-（意译）
-「她的心随即怜悯他的悲苦，
-而随着怜悯，爱也悄然潜入；
-这位王后便这样沉浸在欢愉与喜悦之中。」
+「*Anoon her herte hath pitee of his wo,*（中古英语，乔叟《特洛伊罗斯与克丽西达》：她的心随即怜悯他的悲苦，）
+*And with that pitee, love com in also;*（而随着怜悯，爱也悄然潜入；）
+*Thus is this quene in pleasaunce and in loye.*」（这位王后便这样沉浸在欢愉与喜悦之中。）
 
 ===Original===
 Meanwhile had old Dome Sylvia returned contentedly to the helpmate whom she had accepted under compulsion, and who had made her a fair husband, as husbands go. It is duly recorded, indeed, on their shared tomb, that their forty years of married life were of continuous felicity, and set a pattern to all Norfolk. The more prosaic verbal tradition is that Lady Vernon retained Sir Robert well in hand by pointing out, at judicious intervals, that she had only herself to blame for having married such a selfish person in preference to a hero of the age and an ornament of the loftiest circles.
@@ -2298,7 +2285,7 @@ I find, on consultation of the Allonby records, that Sylvia Vernon died of a qui
 
 ### I / I
 
-Gruntings at Aeaea / 埃埃亚岛上的哼哼声
+#### Gruntings at Aeaea / 埃埃亚岛上的哼哼声
 
 ===Original===
 It was on a clear September day that the Marquis of Falmouth set out for France. John of Bedford had summoned him posthaste when Henry V was stricken at Senlis with what bid fair to prove a mortal distemper; for the marquis was Bedford’s comrade-in-arms, veteran of Shrewsbury, Agincourt and other martial disputations, and the Duke-Regent suspected that, to hold France in case of the King’s death, he would presently need all the help he could muster.
@@ -2344,7 +2331,7 @@ Afterward Mistress Vernon turned on her heel and left Master Darke. In his fluen
 
 ### II / II
 
-Comes One with Moly / 携摩吕草者来
+#### Comes One with Moly / 携摩吕草者来
 
 ===Original===
 Adelais came into the walled garden of Winstead, aflame now with autumnal scarlet and gold. She seated herself upon a semicircular marble bench, and laughed for no apparent reason, and contentedly waited what Dame Luck might send.
@@ -2427,7 +2414,7 @@ Sweet Adelais.”
 古人的赞美便尽归你一身——
 你这美人，本该赢得
 所罗门的雅歌，
-只要那位睿智的犹地阿君王
+只要那位睿智的犹地亚君王
 曾一睹这天恩所赐
 人间至美之物。
 
@@ -2483,7 +2470,7 @@ Adelais laughed yet again and doubted if the disease were incurable. But Fulke d
 
 阿德莱丝又笑了，怀疑这病未必不可救治。可富尔克·达尔奈在她身旁坐下，条分缕析地论证：就他而言，此病永远无药可医。
 
-「因为，千真万确，」他说，「远在月亮尚未造出的年代就住着的古斯基泰人，惯用在耳后放血的法子治这病；可是小姐，令兄不许我沾任何刀子。又有医生埃利安断言，此病可用埃格尼亚草医治；可小姐，令兄不许我到田野里去找这种草。再说希腊——嗳，小姐，到了希腊，我这病轻易就能治好！因为希腊有那块留卡塔岩（Leucata Petra），情人从上一跃而下便可痊愈；有库齐科斯人的井，情人饮了井水便可痊愈；还有塞姆诺斯河，情人在河里洗个澡便可痊愈：可令兄不许我去希腊。小姐，您这位兄长实在狠心；整整漫长的七年哪，他把我圈在这里，像笼中的椋鸟。」
+「因为，千真万确，」他说，「远在月亮尚未造出的年代就住着的古斯基泰人，惯用在耳后放血的法子治这病；可是小姐，令兄不许我沾任何刀子。又有医生埃利安断言，此病可用埃格尼亚草医治；可小姐，令兄不许我到田野里去找这种草。再说希腊——嗳，小姐，到了希腊，我这病轻易就能治好！因为希腊有那块留卡塔岩（Leucata Petra），情人从上一跃而下便可痊愈；有库齐科斯人的井，情人饮了井水便可痊愈；还有塞勒姆诺斯河，情人在河里洗个澡便可痊愈：可令兄不许我去希腊。小姐，您这位兄长实在狠心；整整漫长的七年哪，他把我圈在这里，像笼中的椋鸟。」
 
 ===Original===
 And Fulke d’Arnaye shook his head at her reproachfully.
@@ -2626,7 +2613,7 @@ Sweet Adelais.”
 
 ### III / III
 
-Roger is Explicit / 罗杰把话挑明
+#### Roger is Explicit / 罗杰把话挑明
 
 ===Original===
 Into the midst of the Michaelmas festivities at Halvergate that night, burst a mud-splattered fellow in search of Sir Hugh Vernon. Roger Darke brought him to the knight. The fellow then related that he came from Simeon de Beck, the master of Castle Rising, with tidings that a strange boat, French-rigged, was hovering about the north coast. Let Sir Hugh have a care of his prisoner.
@@ -2759,7 +2746,7 @@ Sweet Adelais.”
 
 ### IV / IV
 
-Honor Brings a Padlock / 荣誉带来一把挂锁
+#### Honor Brings a Padlock / 荣誉带来一把挂锁
 
 ===Original===
 Adelais sprang to her feet. “A miracle!” she cried, her voice shaking. “Fulke, Fulke! to me, Fulke!”
@@ -2946,7 +2933,7 @@ Sweet Adelais”
 
 ### V / V
 
-“Thalatta!” / 「塔拉塔！」
+#### “Thalatta!” / 「塔拉塔！」
 
 ===Original===
 When they had crossed the Bure, they had come into the open country—a great plain, gray in the moonlight, that descended, hillock by hillock, toward the shores of the North Sea. On the right the dimpling lustre of tumbling waters stretched to a dubious skyline, unbroken save for the sail of the French boat, moored near the ruins of the old Roman station, Garianonum, and showing white against the unresting sea, like a naked arm; to the left the lights of Filby flashed their unblinking, cordial radiance.
@@ -3037,12 +3024,8 @@ Qui toi, François, crie et nomme meurtrière.”
 ===Chinese===
 1455年6月5日——1462年8月4日
 
-（古法语）
-“Fortune fuz par clercs jadis nominée,
-Qui toi, François, crie et nomme meurtrière.”
-（意译）
-「命运女神昔日曾被学子们如此命名；
-如今她向你，弗朗索瓦，高声呼号，指你是凶手。」
+「*Fortune fuz par clercs jadis nominée,*（古法语：命运女神昔日曾被学子们如此命名；）
+*Qui toi, François, crie et nomme meurtrière.*」（如今她向你，弗朗索瓦，高声呼号，指你是凶手。）
 
 ===Original===
 So it came about that Adelais went into France with the great-grandson of Tiburce d’Arnaye: and Fulke, they say, made her a very fair husband. But he had not, of course, much time for lovemaking.
@@ -3066,7 +3049,7 @@ Now you may learn how Noël d’Arnaye came to be immortalized by a legacy of tw
 
 ### I / I
 
-“Bon Bec de Paris” / 「巴黎巧嘴」
+#### “Bon Bec de Paris” / 「巴黎巧嘴」
 
 ===Original===
 There went about the Rue Saint Jacques a notable shaking of heads on the day that Catherine de Vaucelles was betrothed to François de Montcorbier.
@@ -3090,7 +3073,7 @@ This was on the day of the *Fête-Dieu*. It was on this day that Noël d’Arnay
 
 ### II / II
 
-“Deux estions, et n’avions qu’ung Cueur” / 「我们本是两个人，却只共一颗心」
+#### “Deux estions, et n’avions qu’ung Cueur” / 「我们本是两个人，却只共一颗心」
 
 ===Original===
 It verged upon nine in the evening—a late hour in those days—when François climbed the wall of Jehan de Vaucelles’ garden.
@@ -3328,13 +3311,13 @@ Fate grinned and went on with her weaving.
 
 ### III / III
 
-“Et Ysabeau, Qui Dit: Enné!” / 「还有伊莎博，她喊：哼！」
+#### “Et Ysabeau, Qui Dit: Enné!” / 「还有伊莎博，她喊：哼！」
 
 ===Original===
 Somewhat later François came down the deserted street, treading on air. It was a bland summer night, windless, moon-washed, odorous with garden-scents; the moon, nearing its full, was a silver egg set on end—(“Leda-hatched,” he termed it; “one may look for the advent of Queen Heleine ere dawn”); and the sky he likened to blue velvet studded with the gilt nailheads of a seraphic upholsterer. François was a poet, but a civic poet; then, as always, he pilfered his similes from shopwindows.
 
 ===Chinese===
-后来不多时，弗朗索瓦走下空无一人的长街，脚下像踩着云。这是一个温和的夏夜，无风，月光如洗，满溢着园圃的芬芳；月亮将近圆满，是一枚竖立着的银蛋——（「勒达（Leda）孵出来的，」他如此形容；「天亮之前，且等着海伦王后（Queen Heleine）光降吧」）；天空呢，他比作蓝丝绒，上头钉着某位天使级装潢匠的镀金圆钉。弗朗索瓦是个诗人，却是个市井诗人；那时一如往常，他的譬喻都是从铺面橱窗里顺手牵来的。
+后来不多时，弗朗索瓦走下空无一人的长街，脚下像踩着云。这是一个温和的夏夜，无风，月光如洗，满溢着园圃的芬芳；月亮将近圆满，是一枚竖立着的银蛋——（「勒达（Leda）孵出来的，」他如此形容；「天亮之前，且等着海莱娜王后（Queen Heleine）光降吧」）；天空呢，他比作蓝丝绒，上头钉着某位天使级装潢匠的镀金圆钉。弗朗索瓦是个诗人，却是个市井诗人；那时一如往常，他的譬喻都是从铺面橱窗里顺手牵来的。
 
 ===Original===
 But the heart of François was pure magnanimity, the heels of François were mercury, as he tripped past the church of Saint Benoit-le-Bétourné, stark snow and ink in the moonlight. Then with a jerk François paused.
@@ -3452,7 +3435,7 @@ Fate grinned and went on with her weaving.
 
 ### IV / IV
 
-“Necessité Faict Gens Mesprende” / 「困迫使人行差踏错」
+#### “Necessité Faict Gens Mesprende” / 「困迫使人行差踏错」
 
 ===Original===
 The Rue Saint Jacques had toothsome sauce for its breakfast. The quarter smacked stiff lips over the news, as it pictured François de Montcorbier dangling from Montfaucon. “Horrible!” said the Rue Saint Jacques, and drew a moral of suitably pious flavor.
@@ -3500,7 +3483,7 @@ The two young men were at Saint Pourçain-en-Bourbonnais, where René had kinsme
 ===Chinese===
 弗朗索瓦和勒内已经逃得无影无踪。「走了倒干净。」圣雅克街说。可蒙科尔比耶仍被传唤到夏特莱法院，为菲利普·塞尔莫瓦斯之死对簿公堂；因他缺席未到，随后被判驱逐出王国。
 
-两个年轻人躲在波旁奈的圣普尔桑（Saint Pourçain-en-Bourbonnais），勒内在那里有亲戚。弗朗索瓦化名德洛日（des Loges），在当地谋得一个教书先生的位子；可一听说塞尔莫瓦斯弥留之际为他洗清了全部分干系，弗朗索瓦便着手设法求得赦免。² 直到一月里，他才把赦免弄到手。
+两个年轻人躲在波旁奈的圣普尔桑（Saint Pourçain-en-Bourbonnais），勒内在那里有亲戚。弗朗索瓦化名德洛日（des Loges），在当地谋得一个教书先生的位子；可一听说塞尔莫瓦斯弥留之际为他洗清了全部干系，弗朗索瓦便着手设法求得赦免。 直到一月里，他才把赦免弄到手。
 
 ===Original===
 Meanwhile he had learned a deal of René’s way of living. “You are a thief,” François observed to Montigny the day the pardon came, “but you have played a kindly part by me. I think you are Dysmas, René, not Gestas. Heh, I throw no stones. You have stolen, but I have killed. Let us go to Paris, lad, and start afresh.”
@@ -3524,7 +3507,7 @@ Again Montigny grinned. “You think a great deal about blood nowadays,” he co
 
 ### V / V
 
-“Yeulx sans Pitié!” / 「无情的眼睛！」
+#### “Yeulx sans Pitié!” / 「无情的眼睛！」
 
 ===Original===
 There was a light crackling frost under foot the day that François came back to the Rue Saint Jacques. Upon this brisk, clear January day it was good to be home again, an excellent thing to be alive.
@@ -3584,7 +3567,7 @@ Yet he went to Jehan de Vaucelles’ home. “I will afford God one more chance 
 
 「滚！」神父怒喝；「滚，杀人犯！」
 
-弗朗索瓦的笑声，叫人不忍卒听。「我们活在怎样一个世道啊！」他嘻嘻笑道。「你把你的名字给了我，是我糟蹋了它？咦，神父大人，法利赛人大人，仔细着！Villon 在地道的法语里就是「流浪汉」（vagabond），给逐出家门的人做名字，再合适不过。上帝在上，我不久就要把这名字拖过法兰西的每一堆粪土。」
+弗朗索瓦的笑声，叫人不忍卒听。「我们活在怎样一个世道啊！」他嘻嘻笑道。「你把你的名字给了我，是我糟蹋了它？咦，神父大人，法利赛人大人，仔细着！*Villon* 在地道的法语里就是『流浪汉』（*vagabond*），给逐出家门的人做名字，再合适不过。上帝在上，我不久就要把这名字拖过法兰西的每一堆粪土。」
 
 可他还是去了让·德·沃塞勒家。「我且再给上帝一次机会，救一救我的灵魂。」弗朗索瓦说。
 
@@ -3632,7 +3615,7 @@ But the recruit raised a protesting hand. “No,” said he—“François Villo
 
 ### VI / VI
 
-“Volia l’Estat Divers d’entre Eulx” / 「这便是他们各自的下场」
+#### “Volia l’Estat Divers d’entre Eulx” / 「这便是他们各自的下场」
 
 ===Original===
 When the Dauphin came from Geneppe to be crowned King of France, there rode with him Noël d’Arnaye and Noël’s brother Raymond. And the longawaited news that Charles the Well-Served was at last servitor to Death, brought the exiled Louis posthaste to Paris, where the Rue Saint Jacques turned out full force to witness his triumphal entry. They expected, in those days, Saturnian doings of Louis XI, a recrudescence of the Golden Age; and when the new king began his reign by granting Noël a snug fief in Picardy, the Rue Saint Jacques applauded.
@@ -3906,10 +3889,7 @@ July 17, 1484
 ===Chinese===
 1484年7月17日
 
-（法语）
-“Et puis il se rencontre icy une avanture merveilleuse, c’est que le fils de Grand Turc ressemble à Cléonte, à peu de chose prés.”
-（意译）
-况且此处又恰巧遇上一桩奇妙的冒险：那土耳其大皇帝的公子，竟与克雷昂特生得相似，所差不过毫厘。
+「*Et puis il se rencontre icy une avanture merveilleuse, c’est que le fils de Grand Turc ressemble à Cléonte, à peu de chose prés.*」（法语：况且此处又恰巧遇上一桩奇妙的冒险：那土耳其大皇帝的公子，竟与克雷昂特生得相似，所差不过毫厘。）
 
 ===Original===
 Noël d’Arnaye and Catherine de Vaucelles were married in the September of 1462, and afterward withdrew to Noël’s fief in Picardy. There Noël built him a new Château d’Arnaye, and through the influence of Nicole Beaupertuys, the King’s mistress (who was rumored in court byways to have a tenderness for the handsome Noël), obtained large grants for its maintenance. Madame d’Arnaye, also, it is gratifying to record, appears to have lived in tolerable amity with Sieur Noël, and neither of them pried too closely into the other’s friendships.
@@ -3931,7 +3911,7 @@ But after the old King’s death came gusty times for Sieur Raymond. It is with 
 
 ### I / I
 
-Policy Tempered with Singing / 政略掺着歌声
+#### Policy Tempered with Singing / 政略掺着歌声
 
 ===Original===
 “And so,” said the Sieur d’Arnaye, as he laid down the letter, “we may look for the coming of Monsieur de Puysange tomorrow.”
@@ -4091,8 +4071,7 @@ So very lightly love runs into debt.”
 我名字的时候说——把我当作
 早已死在你往昔里的人——用一种
 半带玩笑的口吻，甜得像五月的
-朦胧预告，在画眉初啼时
-传进林间的风声——
+朦胧预告，在画眉初啼时传进林间的风声——
 『他从前爱过我。』随即你低吟起
 我那些半被遗忘的诗句，追悔那
 逝去的时光，当年我惯于
@@ -4138,11 +4117,11 @@ Sieur Raymond spread out his hands in a gesture of commiseration. “This is ver
 
 「嘘，」玛蒂埃特低语道。「他在追求我的侍女阿莉丝（Alys）。他常在窗下唱歌，我只当没瞧见。」
 
-雷蒙大人摊开双手，做了个悲天悯人的手势。「这事可真稀奇，」他说。「毫无疑问，楼下那位多情种子是出了什么不幸的差池。戈蒂亚尔队长（Captain Gotiard），」他扬声喊道，「请你去查明查明，是谁在花园里拿这些古怪的化名，唱给我们的好阿莉丝听？」
+雷蒙大人摊开双手，做了个悲天悯人的手势。「这事可真稀奇，」他说。「毫无疑问，楼下那位多情种子是出了什么不幸的差池。戈蒂亚尔队长（Captain Gotiard），」他扬声喊道，「请你去查明，是谁在花园里拿这些古怪的化名，唱给我们的好阿莉丝听？」
 
 ### II / II
 
-Age Glosses the Text of Youth / 老来为青春作注
+#### Age Glosses the Text of Youth / 老来为青春作注
 
 ===Original===
 Gotiard was not long in returning; he was followed by two men-at-arms, who held between them the discomfited minstrel. Envy alone could have described the lutanist as ill-favored; his close-fitting garb, wherein the brave reds of autumn were judiciously mingled, at once set off a well-knit form and enhanced the dark comeliness of features less French than Italian in cast. The young man now stood silent, his eyes mutely questioning the Sieur d’Arnaye.
@@ -4264,7 +4243,7 @@ Sieur Raymond concluded his inspection of the tapestry, and turned with a premon
 
 ### III / III
 
-Obdurate Love / 顽梗之爱
+#### Obdurate Love / 顽梗之爱
 
 ===Original===
 Matthiette sat brooding in her room, as the night wore on. She was pitifully frightened, numb. There was in the room, she dimly noted, a heavy silence that sobs had no power to shatter. Dimly, too, she seemed aware of a multitude of wide, incurious eyes which watched her from every corner, where panels snapped at times with sharp echoes. The night was well-nigh done when she arose.
@@ -4370,7 +4349,7 @@ Love, my lord?”
 
 ### IV / IV
 
-Raymond Psychopompos / 引魂者雷蒙
+#### Raymond Psychopompos / 引魂者雷蒙
 
 ===Original===
 Matthiette went to the hut’s door: her hands fell irresolutely upon the rough surface of it and lay still for a moment. Then with the noise of a hoarse groan the door swung inward, and the light guttered in a swirl of keen morning air, casting convulsive shadows upon her lifted countenance, and was extinguished. She held out her arms in a gesture that was half maternal. “Raoul!” she murmured.
@@ -4508,10 +4487,7 @@ October 6, 1519
 ===Chinese===
 1519年10月6日
 
-（中古英语）
-“Therefore, like as May month flowereth and flourisheth in many gardens, so in likewise let every man of worship flourish his heart in his world; first unto God, and next unto the joy of them that he promiseth his faith unto.”
-（意译）
-「因此，正如五月时节在诸多园圃中开花繁盛，同样，愿每一位有身份的君子，也在他的世间使心中花开繁盛：首先归于上帝，其次归于他誓言相许之人所应得的欢愉。」
+「*Therefore, like as May month flowereth and flourisheth in many gardens, so in likewise let every man of worship flourish his heart in his world; first unto God, and next unto the joy of them that he promiseth his faith unto.*」（中古英语：因此，正如五月时节在诸多园圃中开花繁盛，同样，愿每一位有身份的君子，也在他的世间使心中花开繁盛：首先归于上帝，其次归于他誓言相许之人所应得的欢愉。）
 
 ===Original===
 The quondam Raoul de Prison stood high in the graces of the Lady Regent of France, Anne de Beaujeu, who was, indeed, tolerably notorious for her partiality to well-built young men. Courtiers whispered more than there is any need here to rehearse. In any event, when in 1485 the daughter of Louis XI fitted out an expedition to press the Earl of Richmond’s claim to the English crown, de Puysange sailed from Havre as commander of the French fleet. He fought at Bosworth, not discreditably, and a year afterward, when England had for the most part accepted Henry VII, Matthiette rejoined her husband.
@@ -4533,7 +4509,7 @@ The following is from a manuscript of doubtful authenticity still to be seen at 
 
 ### I / I
 
-I Glimpse the Castle / 我窥见那城堡
+#### I Glimpse the Castle / 我窥见那城堡
 
 ===Original===
 “And so, dearie,” she ended, “you may seize the revenues of Allonby with unwashed hands.”
@@ -4639,7 +4615,7 @@ I no longer cast a cautious eye toward the whip (ah, familiar unkindly whip!) th
 
 ### II / II
 
-At the Ladder’s Foot / 梯脚之下
+#### At the Ladder’s Foot / 梯脚之下
 
 ===Original===
 I came to Tiverton Manor through a darkness black as the lining of Baalzebub’s oldest cloak. The storm had passed, but clouds yet hung heavy as featherbeds between mankind and the stars; as I crossed the bridge the swollen Exe was but dimly visible, though it roared beneath me, and shook the frail timbers hungrily. The bridge had long been unsafe: Monsieur de Puysange had planned one stronger and less hazardous than the former edifice, of which the arches yet remained, and this was now in the making, as diverse piles of unhewn lumber and stone attested: meanwhile, the roadway was a makeshift of half-rotten wood that even in this abating wind shook villainously. I stood for a moment and heard the waters lapping and splashing and laughing, as though they would hold it rare and desirable mirth to swallow and spew forth a powerful marquis, and grind his body among the battered timber and tree-boles and dead sheep swept from the hills, and at last vomit him into the sea, that a corpse, wide-eyed and livid, might bob up and down the beach, in quest of a quiet grave where the name of Allonby was scarcely known. The imagination was so vivid that it frightened me as I picked my way cat-footed through the dark.
@@ -4700,7 +4676,7 @@ She said only “You﻿—!” Then she desisted, incredulous laughter breaking 
 
 她说：「是你么，威尔·萨默斯？」
 
-「圣母般的小姐，」我答道，「猫头鹰还能同谁议事呢？两极相逢，本是一句古话。眼前您便可看到例证，好比美食家与鸵鸟碰头开会：只是这一回，智慧竟斗胆坐到了痴愚的上首。」
+「小姐，」我答道，「猫头鹰还能同谁议事呢？两极相逢，本是一句古话。眼前您便可看到例证，好比美食家与鸵鸟碰头开会：只是这一回，智慧竟斗胆坐到了痴愚的上首。」
 
 「那么，你方才是唱给蒂弗顿的猫头鹰听的？」她问。
 
@@ -4760,7 +4736,7 @@ The Lady Adeliza said: “Be bold. Be bold, and know that a woman loves once and
 
 ### III / III
 
-Night, and a Stormed Castle / 夜，与一座被攻破的城堡
+#### Night, and a Stormed Castle / 夜，与一座被攻破的城堡
 
 ===Original===
 I went forth into the woods that stand thick about Tiverton Manor, where I lay flat on my back among the fallen leaves, dreaming many dreams to myself﻿—dreams that were frolic songs of happiness, to which the papers in my jerkin rustled a reassuring chorus.
@@ -4960,7 +4936,7 @@ He said, “You will be secret?”
 
 「贝亚特丽丝（Beatris）发过誓守口如瓶。」
 
-「这意思是，她此刻已在去皮桑日先生那里的路上了。她是被胁迫的；她发现得太迟；再哭够一场、敬虔诚地表白一通，便足以证明她的清白。横竖是一回事。」我极其老成地眨了眨一只眼。
+「这意思是，她此刻已在去皮桑日先生那里的路上了。她是被胁迫的；她发现得太迟；再哭够一场、虔诚地表白一通，便足以证明她的清白。横竖是一回事。」我极其老成地眨了眨一只眼。
 
 「你这些玩笑真乏味，」我堂弟说，「走吧，阿德莉扎！」
 
@@ -5008,7 +4984,7 @@ Blaise, my lord marquis’ French servant, held three horses in the shadow, so c
 
 ### IV / IV
 
-All Ends in a Puff of Smoke / 万事终归一缕青烟
+#### All Ends in a Puff of Smoke / 万事终归一缕青烟
 
 ===Original===
 They rode leisurely enough along the winding highway that lay in the moonlight like a white ribbon in a peddler’s box; and staying as I did some hundred yards behind, they thought me no other than Blaise, being, indeed, too much engrossed with each other to regard the outer world very strictly. So we rode a matter of three miles in the whispering, moonlit woods, they prattling and laughing as though there were no such monster in all the universe as a thrifty-minded father, and I brooding upon many things beside my marquisate, and keeping an ear cocked backward for possible pursuit.
@@ -5252,16 +5228,10 @@ That sailed the sea for love of me.’”
 ===Chinese===
 1559年5月27日
 
-（英格兰边区古谣《少年贝肯》）
-“‘O welladay!’ said Beichan then,
-‘That I so soon have married thee!
-For it can be none but Susie Pie,
-That sailed the sea for love of me.’”
-（意译）
-「『唉，苦也！』贝肯当时说道，
-『我竟这样快便娶了你！
-因为渡海来爱我的人儿，
-除了苏茜·派，再无别个。』」
+「*‘O welladay!’ said Beichan then,*（英格兰边区古谣《少年贝肯》：『唉，苦也！』贝肯当时说道，）
+*‘That I so soon have married thee!*（『我竟这样快便娶了你！）
+*For it can be none but Susie Pie,*（因为渡海来爱我的人儿，）
+*That sailed the sea for love of me.’*（除了苏茜·派，再无别个。』）」
 
 ===Original===
 How Will Sommers encountered the Marchioness of Falmouth in the Cardinal’s house at Whitehall, and how in Windsor Forest that noble lady died with the fool’s arms about her, does not concern us here. That is matter for another tale.
@@ -5287,7 +5257,7 @@ Now we have to do with the tenth Marquis of Falmouth’s suit for the hand of La
 
 ### I / I
 
-Love, and Love’s Mimic / 爱与爱的拟态
+#### Love, and Love’s Mimic / 爱与爱的拟态
 
 ===Original===
 Her three lovers had praised her with many canzonets and sonnets on that May morning as they sat in the rose-garden at Longaville, and the sun-steeped leaves made a tempered aromatic shade about them. Afterward they had drawn grass-blades to decide who should accompany the Lady Ursula to the summer pavilion, that she might fetch her viol and sing them a song of love, and in the sylvan lottery chance had favored the Earl of Pevensey.
@@ -5418,7 +5388,7 @@ But Falmouth by this time appeared half regretful of his recent outburst, and so
 
 「您是冥顽不化了？」少年叹道。
 
-「比起您来，」侯爵狞笑着说，「磨盘底下那扇石也算得上鹅绒枕头了。」
+「比起我来，」侯爵狞笑着说，「磨盘底下那扇磨石也算得上鹅绒枕头了。」
 
 ===Original===
 “Yet﻿—yet the milk was sweet, my lord?” the boy suggested, with a faint answering smile.
@@ -5448,7 +5418,7 @@ The marquis’ jealousy when it slumbered slept with an open ear. “Let us join
 
 ### II / II
 
-Song-Guerdon / 歌之酬报
+#### Song-Guerdon / 歌之酬报
 
 ===Original===
 They went westward toward the summer pavilion. Presently the marquis blundered into the green gloom of the maze, laid out in the Italian fashion, and was extricated only by the superior knowledge of Master Mervale, who guided Falmouth skilfully and surely through manifold intricacies, to open daylight.
@@ -5542,11 +5512,10 @@ Seal the bargain with a kiss”
 早已了却此生的家伙也是这样，
 他们去的那地方，亚里士多德的幽灵
 正徒然渴念着一瓶美酒、
-一个少年和某个坦爽的希腊姑娘。
+青春和某个坦爽的希腊姑娘。
 
 「啊，我担保；——就连芝诺，
-倘若他知道还能有一次机会
-去活去爱，
+倘知还能有一次机会去活去爱，
 如今也不会再讲推理：
 因为，五月这欢乐的时光，
 说到底不过一场倏忽的嬉戏；——
@@ -5574,7 +5543,7 @@ When he had ended, the Earl of Pevensey laughed and looked up into the Lady Ursu
 
 ### III / III
 
-Falmouth Furens / 法尔茅斯之怒
+#### Falmouth Furens / 法尔茅斯之怒
 
 ===Original===
 The Marquis of Falmouth caught Master Mervale’s arm in a grip that made the boy wince. Lord Falmouth’s look was murderous, as he turned in the shadow of a white-lilac bush and spoke carefully through sharp breaths that shook his great body.
@@ -5686,7 +5655,7 @@ In mid-skip Master Mervale here desisted, his voice trailing into inarticulate v
 
 ### IV / IV
 
-Love Rises from un-Cytherean Waters / 爱自非库忒瑞亚之水中升起
+#### Love Rises from un-Cytherean Waters / 爱自非库忒拉之水中升起
 
 ===Original===
 “I have heard, Master Mervale,” said the marquis, gently, “that love is blind?”
@@ -5898,7 +5867,7 @@ June 1, 1593
 ===Chinese===
 1593 年 6 月 1 日
 
-「她是古往今来最可赞叹的一位贵妇：所以，博士先生，倘蒙您赏脸，容我们一睹那位绝世无双的夫人，我们必将感念您的大德。」
+「*She was the admirablest lady that ever lived: therefore, Master Doctor, if you will do us that favor, as to let us see that peerless dame, we should think ourselves much beholding unto you.*（英语，马洛《浮士德博士的悲剧》：她是古往今来最可赞叹的一位贵妇：所以，博士先生，倘蒙您赏脸，容我们一睹那位绝世无双的夫人，我们必将感念您的大德。）」
 
 ===Original===
 There was a double wedding some two weeks later in the chapel at Longaville: and each marriage appears to have been happy enough.
@@ -5924,7 +5893,7 @@ That is as it may have been: at all events, it is with this Lord Pevensey, at th
 
 ### I / I
 
-Of Greatness Intimately Viewed / 近观伟大
+#### Of Greatness Intimately Viewed / 近观伟大
 
 ===Original===
 “Ah, but they are beyond praise,” said Cynthia Allonby, enraptured, “and certainly you should have presented them to the Queen.”
@@ -6050,7 +6019,7 @@ Cynthia let him talk. She was just a little afraid of his self-confidence, and o
 
 ### II / II
 
-What Comes of Scribbling / 舞文弄墨的下场
+#### What Comes of Scribbling / 舞文弄墨的下场
 
 ===Original===
 Now when Pevensey had gone the room seemed darkened by the withdrawal of so much magnificence. Cynthia watched from the window as the tall earl rode away, with three handsomely clad retainers. Yes, George was very fine and admirable, no doubt of it: even so, there was relief in the reflection that for a month or two she was rid of him.
@@ -6334,7 +6303,7 @@ With buckles of the purest gold—”
 
 ### III / III
 
-Economics of Egeria / 埃格里娅的经济学
+#### Economics of Egeria / 埃格里娅的经济学
 
 ===Original===
 She sat quite still when Marlowe had gone.
@@ -6368,7 +6337,7 @@ But now the sun had set, and the room was growing quite dark. So Cynthia stood a
 
 ### IV / IV
 
-Treats Philosophically of Breakage / 以哲学论碎裂
+#### Treats Philosophically of Breakage / 以哲学论碎裂
 
 ===Original===
 The door opened. Stalwart young Captain Edward Musgrave came with a lighted candle, which he placed carefully upon the table in the room’s centre.
@@ -6492,23 +6461,15 @@ Then let us all ring fancy’s knell.”
 ===Chinese===
 1905 年——1919 年
 
-（英语，莎士比亚《威尼斯商人》）
-“Tell me where is fancy bred
-Or in the heart or in the head?
-How begot, how nourished?
+「*Tell me where is fancy bred*（英语，莎士比亚《威尼斯商人》：告诉我，这痴情生养于何方？）
+*Or in the heart or in the head?*（是在头脑里，还是在心房？）
+*How begot, how nourished?*（它如何孕育，又如何滋养？）
 ⋮
-Then let us all ring fancy’s knell.”
-（意译）
-告诉我，这痴情生养于何方？
-是在头脑里，还是在心房？
-它如何孕育，又如何滋养？
-⋮
-那么，且让我们众人一齐，
-为这痴情敲响丧钟。
+*Then let us all ring fancy’s knell.*（那么，且让我们众人一齐，为这痴情敲响丧钟。）」
 
 ### I / I
 
-Which Baulks at an Estranging Sea / 望隔绝之海而却步
+#### Which Baulks at an Estranging Sea / 望隔绝之海而却步
 
 ===Original===
 Here, then, let us end the lovers’ comedy, after a good precedent, with supper as the denouement. *Chacun ira souper: la comédie ne peut pas mieux finir.*
@@ -6536,7 +6497,7 @@ So I desist to follow the line of love across the Atlantic; and, for the while a
 
 ### II / II
 
-Which Defers to Various Illusions / 曲从种种幻念
+#### Which Defers to Various Illusions / 曲从种种幻念
 
 ===Original===
 I have bound up my gleanings from the fields of old years into a modest sheaf; and if it be so fortunate as to please you, my dear Mrs. Grundy—if it so come about that your ladyship be moved in time to desire another sheaf such as this—why, assuredly, my surprise will be untempered with obduracy. The legends of Allonby have been but lightly touched upon: and apart from the *Aventures d’Adhelmar*, Nicolas de Caen is thus far represented in English only by the *Roi Atnaury* (which, to be sure, is Nicolas’ masterpiece) and the mutilated *Dizain des Reines* and the fragmentary *Roman de Lusignan*.

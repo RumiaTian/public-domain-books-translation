@@ -7,6 +7,6 @@
 
 ===Chinese===
 
-1. *Quadri governativi*——字面意思为“政府画作”。 ↩︎
+1. “政府画作”（*Quadri governativi*，字面意思）。 ↩︎
 2. 指意大利。 ↩︎
 3. 社会主义报纸《前进报》（*Avanti*）中使用的说法。 ↩︎

@@ -160,8 +160,6 @@ And now no more of Perion.
 
 至于佩里翁，此处便不再多叙。
 
----
-
 ===Original===
 
 At the same hour young Melicent, wrapped all about with a flame-coloured veil and crowned with marjoram, was led by a spruce boy toward a threshold, over which Demetrios lifted her, while many people sang in a strange tongue. And then she paid her ransom.

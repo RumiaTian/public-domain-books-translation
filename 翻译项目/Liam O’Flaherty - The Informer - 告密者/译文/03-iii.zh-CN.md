@@ -232,7 +232,7 @@ He now remembered with pleasure that the reason for his going to the police-stat
 ===Chinese===
 「走吧吉波，下碧蒂家去，给咱们买点可卡因嗅嗅，」凯蒂柔声柔气地哀告着。「你手头阔着呢，是不是？我清楚得很，那帮美国水手身上都揣着好大一沓钱。咱们走着去吧。我快冻死了。」
 
-「不去，」吉波粗声粗气地咕哝道，「我要去那家寄宿所订个过夜的床位。」
+「不去，」吉波粗声粗气地咕哝道，「我要去那家寄宿舍订个过夜的床位。」
 
 他这才想起来，还觉得美滋滋的：他上警察局去，原本就是为了弄一张床位的钱。那何不去买张床位呢？倒是个甩开她的好由头。
 
@@ -322,7 +322,7 @@ At one moment he decided to go to the Dunboy Lodging House, pay for a bed and go
 
 可他怎么给自己弄一份不在场证明呢？他沿着这条路来回走了整整三趟，犹犹豫豫，眼睛盯着地面。他什么也想不出来。他的脑子老是岔到一些跟正事毫不相干的蠢事上去：全国大赛马（Grand National）的夺魁热门究竟是谁；滑稽演员约翰尼·格莱姆斯（Johnny Grimes）到底是自己在运河里淹死的，还是先被人谋害、再扔进去的——这两桩正是当时搅动着都柏林贫民窟的两大疑案。
 
-有一阵子他打定主意去邓博伊寄宿所（Dunboy Lodging House），付一张床位钱，倒头睡下。可这个念头立刻把他吓坏了。他们可能已经知道是他报的信。那么，说不定趁他睡熟，就会有人被派进他那间小格子房，拎一根灌了铅的棍子，在他睡梦里要了他的命。要不他们就会使出「轰叫花子」那一套，悄没声地扭断他的脖子，跟扭断一只兔子的脖子一样。他想象着寄宿所里那些窄窄的小木格间，想象着夜的寂静——只有四面惨凄凄的鼾声打破它，一大帮乱七八糟的陌生人在四面八方大声打着鼾，做着梦，哼哼唧唧，鼾着睡着——而「*他们*」正悄没声地逼近，来杀他。
+有一阵子他打定主意去邓博伊寄宿舍（Dunboy Lodging House），付一张床位钱，倒头睡下。可这个念头立刻把他吓坏了。他们可能已经知道是他报的信。那么，说不定趁他睡熟，就会有人被派进他那间小格子房，拎一根灌了铅的棍子，在他睡梦里要了他的命。要不他们就会使出「轰叫花子」那一套，悄没声地扭断他的脖子，跟扭断一只兔子的脖子一样。他想象着寄宿舍里那些窄窄的小木格间，想象着夜的寂静——只有四面惨凄凄的鼾声打破它，一大帮乱七八糟的陌生人在四面八方大声打着鼾，做着梦，哼哼唧唧，鼾着睡着——而「*他们*」正悄没声地逼近，来杀他。
 
 ===Original===
 He shuddered. Perspiration stood out on his forehead. Eagerly, with relief, he decided to keep in the open, where he could use his hands and his strength. If he were going to be murdered he would be murdered with his hands gripping a dead throat.

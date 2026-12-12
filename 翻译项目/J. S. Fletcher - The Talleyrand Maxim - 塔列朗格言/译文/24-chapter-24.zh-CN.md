@@ -16,7 +16,7 @@ Murgatroyd emerged from that ordeal very satisfactorily. Eldrick’s questions w
 “Evening, Mr. Murgatroyd,” he said cheerily. “We’ve come to see if you can give us a bit of information. You’ve had Mr. Eldrick, the lawyer, here today on the same business. You know—this affair of an old clerk of his—Parrawhite?”
 
 ===Chinese===
-“晚上好，默加特罗伊德先生，”他兴致颇高地招呼道。“我们来瞧瞧，您能不能给我们提供一点儿情况。今天白天，律师埃尔德里克先生为同一桩事到您这儿来过。您知道的——就是他手下那位老书记员的闲事——帕拉怀特？”
+“晚上好，默加特罗伊德先生，”他兴致颇高地招呼道。“我们来瞧瞧，您能不能给我们提供一点儿情况。今天白天，律师埃尔德里克先生为同一桩事到您这儿来过。您知道的——就是他手下那位老书记员的那桩事——帕拉怀特？”
 
 ===Original===
 “I told Mr. Eldrick all I know,” muttered Murgatroyd.
@@ -94,7 +94,7 @@ Murgatroyd fetched his wife to mind the shop, and took the callers into the parl
 “Ah!” said Prydale, with a glance at Byner, who had already told him of Parrawhite’s presence at the Green Man on the other side of the town, a good two miles away, at the hour which Murgatroyd mentioned. “Ah!—he was here in your shop at half-past eight on the evening of November 23rd last? Asking about a ticket to America?”
 
 ===Chinese===
-“啊！”普赖代尔说，眼风朝拜纳扫了一下——帕拉怀特当晚在镇子另一头、足足两英里外的‘绿人’酒馆露过面，这事拜纳早已告诉他了，时辰恰是默加特罗伊德所说的那一刻。“啊！——去年11月23日晚上八点半，他在您这铺子里？打听去美国的船票？”
+“啊！”普赖代尔说，眼风朝拜纳扫了一下——帕拉怀特当晚在镇子另一头、足足两英里外的“绿人”酒馆露过面，这事拜纳早已告诉他了，时辰恰是默加特罗伊德所说的那一刻。“啊！——去年11月23日晚上八点半，他在您这铺子里？打听去美国的船票？”
 
 ===Original===
 “New York,” muttered Murgatroyd.
@@ -334,7 +334,7 @@ Murgatroyd turned to a drawer and pulled out a book and some papers. “It’s s
 “Nothing of the sort!” answered Pratt scornfully. “Don’t be a fool! You’re all right. You listen to me. You write—straight off—to the Royal Atlantic. Tell ’em you had some inquiry made about a man named Parsons, who booked a passage with you for New York last November. Say that on looking up your books you found that you unaccountably forgot to send them the forms for him and his passage money. Make out a form for that date, and crumple it up—as if it had been left lying in a drawer. Enclose the money in it—here, I’ll give you ten pounds to cover it,” he went on, drawing a banknote from his purse. “Get it off at once—you’ve time now—plenty—to catch the night-mail at the General. And then, d’ye see, you’re all right. It’s only a case then—as far as you’re concerned—of forgetfulness. What’s that?—we all forget something in business, now and then. They’ll overlook that—when they get the money.”
 
 ===Chinese===
-“哪儿至于！”普拉特轻蔑地答道。“别犯傻！你没事的。听我说。你写信——立刻就写——给皇家大西洋。告诉他们，去年十一月里，有个名叫帕森斯的人在你这儿打过问讯，还在你手上订了一张去纽约的船票。就说你翻了翻簿子，发觉自己不知怎么竟忘了把他的票据连同船钱寄给他们。你照那个日子填一张票据出来，把它揉搓皱了——装出一副一直搁在抽屉里的样子。把钱包卷在里头——给，我给你十英镑，正好抵上，”他说着，从皮夹子里抽出一张钞票。“这就寄出去——眼下来得及——宽裕得很——赶得上邮政总局的夜班收寄。到那时，你明白么，你就没事了。往后就只是一桩——于你而言——忘性的事儿。怎么啦？——做生意的人，谁还不时忘个一星半点。他们不会计较的——钱一到手，就更不计较了。”
+“哪儿至于！”普拉特轻蔑地答道。“别犯傻！你没事的。听我说。你写信——立刻就写——给皇家大西洋。告诉他们，有人向你打听一个名叫帕森斯的人，此人去年十一月曾在你手上订过一张去纽约的船票。就说你翻了翻簿子，发觉自己不知怎么竟忘了把他的票据连同船钱寄给他们。你照那个日子填一张票据出来，把它揉搓皱了——装出一副一直搁在抽屉里的样子。把钱包卷在里头——给，我给你十英镑，正好抵上，”他说着，从皮夹子里抽出一张钞票。“这就寄出去——眼下来得及——宽裕得很——赶得上邮政总局的夜班收寄。到那时，你明白么，你就没事了。往后就只是一桩——于你而言——忘性的事儿。怎么啦？——做生意的人，谁还不时忘个一星半点。他们不会计较的——钱一到手，就更不计较了。”
 
 ===Original===
 “Aye, but you’re forgetting something now!” remarked Murgatroyd. “You’re forgetting this—no such passenger ever went! They’ll know that by their passenger lists.”

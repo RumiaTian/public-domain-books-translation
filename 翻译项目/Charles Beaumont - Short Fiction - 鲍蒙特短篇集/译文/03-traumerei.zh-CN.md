@@ -14,6 +14,7 @@ At the sound, Henry Ritchie’s hand jerked. Most of the martini sloshed out ove
 “All right, all *right*,” Mrs. Ritchie said. “You don’t have to make a production out of it.”
 
 ===Chinese===
+
 那声音一响，亨利·里奇（Henry Ritchie）的手猛地一抖。大半杯马提尼泼在了睡袍上。他跳起来，气急败坏地擦着污渍。“该死！”
 
 “汉克！”他妻子啪地合上书。
@@ -22,7 +23,7 @@ At the sound, Henry Ritchie’s hand jerked. Most of the martini sloshed out ove
 
 “——是个再正常不过的普通门铃。你只是太紧张了，亲爱的。”
 
-“不，”里奇先生说，“我*不是*『只是太紧张了，亲爱的』——七年来，每逢有人要进来，我就得听那报丧女妖的嚎叫。好了，我受够了。要么它滚——”
+“不，”里奇先生说，“我*不是*‘只是太紧张了，亲爱的’——七年来，每逢有人要进来，我就得听那报丧女妖的嚎叫。好了，我受够了。要么它滚——”
 
 “行，*行了*，”里奇太太说。“犯不着小题大做。”
 
@@ -40,13 +41,14 @@ Mr. Ritchie opened the door. “Max﻿—what the devil are you doing up at thi
 A large man, well built, in his forties, walked in, smiling. “I could ask you the same question,” he said, flinging his hat and scarf in the direction of a chair, “but I’m far too thoughtful.”
 
 ===Chinese===
+
 “怎么着？”
 
 “怎么着什么？”
 
 里奇先生沉重地叹了口气，瞪了妻子一眼，把剩下的马提尼搁在桌上，朝门口走去。他解开门链。
 
-“小的敢问，这位可是『半路居』的老爷？”
+“小的敢问，这位可是‘半路居’的老爷？”
 
 里奇先生打开门。“马克斯——这么晚了，你跑来干什么？”
 
@@ -92,7 +94,8 @@ Max Kaplan turned to face his hosts. He looked quite a bit older than usual: the
 “Never mind,” Mrs. Ritchie said. “Sit down. I’ve had a stomach full of this wake. If you two insist on sitting up until X-hour like a couple of ghouls, well, that’s your business. I’m going to bed. And to sleep.”
 
 ===Chinese===
-“见夫人赏脸发笑，不胜荣幸。”卡普兰顺着里奇先生的目光看去。“嘀嗒嘀嗒咚，老鼠抬头看时钟。……” 
+
+“见夫人赏脸发笑，不胜荣幸。”卡普兰顺着里奇先生的目光看去。“嘀嗒嘀嗒咚，老鼠抬头看时钟。……”
 
 “哦，闭嘴。”
 
@@ -116,7 +119,8 @@ Then Max Kaplan giggled. “Yeah, a real good sleep.”
 Mrs. Ritchie left the room.
 
 ===Chinese===
-“好一个奇女子，”卡普兰咕哝着，把马提尼喝干。“一副冷若冰霜的钢筋神经。”
+
+“好一个奇女子，”卡普兰咕哝着，把马提尼喝干。“一副冷硬如钢的神经。”
 
 里奇太太看了丈夫片刻。然后她说：“晚安，亲爱的。”朝门口走去。
 
@@ -125,8 +129,6 @@ Mrs. Ritchie left the room.
 这时马克斯·卡普兰吃吃笑了。“是啊，好好睡一觉。”
 
 里奇太太离开了房间。
-
----
 
 ===Original===
 The big man fumbled for a cigarette. He glanced at the clock. “Hank, for Chrissake﻿—”
@@ -168,13 +170,14 @@ Ritchie shrugged. “They’re hungry, Max. You forget, there hasn’t been an e
 “Well, get that accusatory look off your face. Murder and rape﻿—those are stiff raps to beat, pal.”
 
 ===Chinese===
+
 “一群讨厌的秃鹫。”
 
 里奇耸耸肩。“他们饿了，马克斯。你忘了，这个州两年多没处决过人了。他们饿了。”
 
-“于是一个可怜的傻孩子就得活活被电焦，好让他们过瘾。……” 
+“于是一个可怜的傻孩子就得活活被电焦，好让他们过瘾。……”
 
-“先等等。别上头。就是这个可怜的傻孩子，不久之前冷血地杀了乔治·桑德森（George Sanderson），还强奸了他的妻子。要是我没记错，你当时给他的定性是『残暴的凶手』。”
+“先等等。别上头。就是这个可怜的傻孩子，不久之前冷血地杀了乔治·桑德森（George Sanderson），还强奸了他的妻子。要是我没记错，你当时给他的定性是‘残暴的凶手’。”
 
 “那是报纸说的话。现在是你和我。”
 
@@ -220,11 +223,12 @@ Kaplan puffed on his cigarette nervously, kept his eyes on the clock. “He was 
 “He carrying the same line?”
 
 ===Chinese===
+
 卡普兰紧张地抽着烟，眼睛始终盯着挂钟。“我进去时他躺着，身子蜷得紧紧的。想睡觉。”
 
 “说下去。”
 
-“听见我进去，他醒了过来。『卡普兰先生，』他说，『您得让他们相信我，您得让他们明白——』他的眼睛一下子瞪得老大，还有——汉克，我怕。”
+“听见我进去，他醒了过来。‘卡普兰先生，’他说，‘您得让他们相信我，您得让他们明白——’他的眼睛一下子瞪得老大，还有——汉克，我怕。”
 
 “怕什么？”
 
@@ -246,11 +250,12 @@ Because, Ritchie remembered, you don’t exist, any of you, except in my mind. D
 Kaplan shook his head.
 
 ===Chinese===
-“是。可这回更邪乎，不知怎的更激烈了。……” 
+
+“是。可这回更邪乎，不知怎的更激烈了。……”
 
 里奇强忍着笑意。他记得，太记得了。记得再清楚不过。那套说辞疯透了，照常理足够让这孩子以精神失常论，免于一死，在疯人监区蹲个无期。可它疯得*过于*离谱，精神科医生们反而不买账。
 
-“他的话在我脑子里赶不走，”卡普兰说。他闭着眼。“『先生，告诉他们，告诉他们。你们要是杀了我，你们所有人就得死。你们的这整个世界都会死。……』”
+“他的话在我脑子里赶不走，”卡普兰说。他闭着眼。“‘先生，告诉他们，告诉他们。你们要是杀了我，你们所有人就得死。你们的这整个世界都会死。……’”
 
 因为——里奇记得——你们并不存在，你们谁都不存在，只存在于我的头脑里。你们不明白吗？我睡着了，这一切都是我的梦。你们，你们的妻子，你们的孩子，全是我梦的一部分——等你们杀了我，我就会醒来，那就是你们的末日。……
 
@@ -272,6 +277,7 @@ My home﻿ ﻿… a world of eternities, an eternity of worlds.﻿ ﻿… I 
 “So he’s odd! I never met a murderer that wasn’t!” Ritchie recalled the lean hairless face, the expressionless eyes, the slender youthful body that moved in strange hesitant jerks, the halting voice.
 
 ===Chinese===
+
 “得了，马克斯，振作点儿。你搞得像从没听过疯子说话似的。打元年起，就不断有人预言世界末日。”
 
 “当然，我知道。用不着居高临下地教育我。只是——这个疯子*到底*是谁？从他被抓那天起，咱们对他的了解就没多过一分。连名字都是咱们给编的。他是谁，从哪儿来，家在何处？”
@@ -283,8 +289,6 @@ My home﻿ ﻿… a world of eternities, an eternity of worlds.﻿ ﻿… I 
 “照这么说，他一点儿也不显得古怪，是吗？你是要告诉我这个？”
 
 “古怪是古怪！我见过的杀人犯没一个不古怪的！”里奇回想起那张瘦削无毛的脸，那双没有表情的眼睛，那具年轻纤瘦、动起来一顿一顿、迟疑古怪的身体，还有那口结结巴巴的嗓音。
-
----
 
 ===Original===
 The clock bonged the quarter hour. Fifteen to twelve. Max Kaplan wiped the perspiration from his forehead.
@@ -326,19 +330,18 @@ Ritchie was silent.
 “Have another drink, Max. You’re slipping.”
 
 ===Chinese===
+
 “好吧，就算他们是你潜意识的投射——还是叫什么鬼名堂来着——他们也是完整的，不是吗？有自己去的地方，有自己干的事，全凭自己？”
 
 里奇沉默了。
 
-“他们要去哪儿，在干什么？明白了吗？这孩子说，每一个梦，连我们的梦都算上，都会搭起自己的一整个世界——完完整整，有过去，还有——只要你睡得够久——未来。”
+“他们要去哪儿，在干什么？明白了吗？这孩子说，每一个梦，连我们的梦都算上，都会搭起自己的一整个世界——完完整整，有过去，还有——只要你还睡着——未来。”
 
 “胡扯！那*我们*呢，*我们*睡着做梦的时候算什么？还是说，我们失去知觉的那段时间，正是*他*起来活动的时候？别忘了，并不是所有人都在同一时刻睡觉——”
 
 “你没抓住要点，汉克。我说了它是完整的，不是吗？再说了，睡觉不也是这格局的一部分？”
 
 “再喝一杯吧，马克斯。你的口才滑坡了。”
-
----
 
 ===Original===
 “*What will you wake up to?*”
@@ -368,6 +371,7 @@ Ritchie was silent.
 “*In my world I committed a crime; it is the punishment of my world, this destiny.﻿ ﻿…*”
 
 ===Chinese===
+
 “*你为什么杀死乔治·桑德森？*”
 
 “*杀戮并承受惩罚，是我永恒的宿命。*”
@@ -375,8 +379,6 @@ Ritchie was silent.
 “*为什么？*为什么？”
 
 “*在我的世界里我犯了罪；这是我们世界的惩罚，这宿命。……*”
-
----
 
 ===Original===
 “Then try this on for size,” Ritchie said. “That kid’s frozen stiff with fear. Since he’s going to have to wake up no matter what, then why not sit back and enjoy it?”
@@ -416,13 +418,14 @@ Ritchie pulled at his drink.
 Kaplan stopped talking. The two men sat quietly watching the clock’s invisible progress. Then Ritchie leaped up and stalked over to the bar again. “Doggone you, Max,” he called. “You’re getting *me* fidgety now.”
 
 ===Chinese===
+
 里奇抿了口酒。
 
 “你肯定赶上过。”卡普兰目不转睛地盯着挂钟。快到午夜了。“那就好好回想。在那种梦里，你感到的快活——或者疼痛——是不是几乎跟真事儿一样真切？我记得有一回我梦见我老头子。他在地下室逮着我抽烟——那年我大概八九岁。他扒下我的裤子，抡起皮带追着我打。汉克——真疼，疼极了。实实在在的疼。”
 
 “那你想说什么？”
 
-“在梦里我拼命想躲开老头子。他追着我在地下室里满处跑。喏，那孩子也是一样——只不过他的梦鲜活一百倍，就这么点差别。他知道他会感觉到那把电椅，感觉到电流一记记炸进身体，感觉到死亡在喉咙里沸腾翻涌，跟他实实在在坐在那儿一模一样。……” 
+“在梦里我拼命想躲开老头子。他追着我在地下室里满处跑。喏，那孩子也是一样——只不过他的梦鲜活一百倍，就这么点差别。他知道他会感觉到那把电椅，感觉到电流一记记炸进身体，感觉到死亡在喉咙里沸腾翻涌，跟他实实在在坐在那儿一模一样。……”
 
 卡普兰不说了。两个人静静坐着，看挂钟无声地走。随后里奇跳起来，又大步走向吧台。“你这个害人精，马克斯，”他喊道，“这会儿连*我*都给你弄得心里发毛了。”
 
@@ -440,6 +443,7 @@ Ritchie fought away the sudden picture of steak, rare steak, with the blood sput
 The clock began to strike. Henry Ritchie and Max Kaplan stood very still.
 
 ===Chinese===
+
 “别哄我了，”卡普兰说。“你自己心里发毛也有些日子了。真不知道你这刑事律师是怎么混出来的——你撒谎连门都没入。”
 
 里奇没答话。他慢慢斟着酒。
@@ -451,8 +455,6 @@ The clock began to strike. Henry Ritchie and Max Kaplan stood very still.
 里奇用力驱散脑中陡然浮现的画面：牛排，半生的牛排，血沫噼啪直冒，在电炉上滋滋作响。
 
 挂钟开始报时。亨利·里奇和马克斯·卡普兰一动不动地站着。
-
----
 
 ===Original===
 He uncoiled. The dry pop of hardened joints jabbed wakefulness into him until finally the twenty-foot long shell lay straight upon the steaming rocks. He opened his eyes, all of them, one by one.
@@ -468,13 +470,14 @@ They took the prisoner to the precipice, lingered a moment to give him a view of
 He did not wake for a long time.
 
 ===Chinese===
+
 他舒展开蜷曲的身体。僵硬关节发出干巴巴的爆响，一下下把清醒扎进他的知觉，直到那条二十英尺长的甲壳终于在蒸腾的岩石上摊直。他睁开眼睛，把所有的眼睛一只一只睁开。
 
 越过咕嘟冒泡的水潭，在远处，在白石间歇泉的那一边，他看见他们来了。来了很多，迅疾无比，是生着许多臂许多腿的、蜿蜒滑行的巨物。
 
 他想动，但岩石已经长到了他身上，动不得。环顾四周，他能看见崖沿，也想起底下那千百个无底深渊。渐渐地，其余的一切成形了，他全都想了起来。
 
-他转向最大的那个生物。“是你们告诉他们的吗？”他知道这将是可怕的惩罚，比上一次更甚，比火刑更甚，远远更甚。手指开始撬开厚厚的甲壳，把它从他身上剥下来，把黏湿白嫩的软肉裸露给灼热与疼痛。“告诉他们，让他们明白，这不过是我做的一个梦——”
+他转向最大的那个生物。“你告诉他们了吗？”他知道这将是可怕的惩罚，比上一次更甚，比火刑更甚，远远更甚。手指开始撬开厚厚的甲壳，把它从他身上剥下来，把黏湿白嫩的软肉裸露给灼热与疼痛。“告诉他们，让他们明白，这不过是我做的一个梦——”
 
 他们把囚徒带到绝壁边上，停留了片刻，让他看一眼那令人晕眩的深处和底下远远的吮吸之物。然后，紧张的手把他向前推进了虚空。
 

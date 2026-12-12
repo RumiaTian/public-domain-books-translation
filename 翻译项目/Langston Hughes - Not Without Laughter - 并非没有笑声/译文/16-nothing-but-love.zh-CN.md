@@ -14,8 +14,6 @@ Sandy was getting to be too big a boy to sit in his grandmother’s lap and be r
 
 桑迪渐渐长大了，再不能像往年夏天那样坐到外婆膝头上，摇一摇便睡着；如今他坐在她身旁的小板凳上，累了就把脑袋靠在她腿上。要不然就平躺在门廊的地板上听着，仰脸望着星星。这天夜里，黑格讲起了爱。
 
----
-
 ===Original===
 “These young ones what’s comin’ up now, they calls us ole fogies, an' handkerchief heads, an' white folks' niggers ’cause we don’t get mad an' rar’ up in arms like they does ’cause things is kinder hard, but, honey, when you gets old, you knows they ain’t no sense in gettin’ mad an' sourin’ yo’ soul with hatin’ peoples. White folks is white folks, an' colored folks is colored, an' neither one of ’em is bad as t’other make out. For mighty nigh seventy years I been knowin’ both of ’em, an' I ain’t never had no room in ma heart to hate neither white nor colored. When you starts hatin’ people, you gets uglier than they is—an' I ain’t never had no time for ugliness, ’cause that’s where de devil comes in—in ugliness!
 

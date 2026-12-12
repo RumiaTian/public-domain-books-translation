@@ -69,7 +69,7 @@ When Mirabelle inspected the apartment she was enchanted. It fulfilled Joan’s 
 She seemed anxious to go, and Mirabelle was no less desirous of being alone.
 
 ===Chinese===
-「我叫人给你送杯茶上来，亲爱的。你在那家糟透了的厂子里熬过了可怕的一天，也该歇歇了。真不知你怎么受得了欧伯佐恩——虽说人家告诉我，他这人还挺不错。……
+「我叫人给你送杯茶上来，亲爱的。你在那家糟透了的厂子里熬过了可怕的一天，也该歇歇了。真不知你怎么受得了欧伯佐恩——虽说人家告诉我，他这人还挺不错。……」
 
 她一副急着脱身的样子，米拉贝尔也正巴不得独处。
 

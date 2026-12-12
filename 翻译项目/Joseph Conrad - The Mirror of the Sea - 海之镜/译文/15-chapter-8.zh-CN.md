@@ -10,19 +10,19 @@ The sailing and racing of yachts has developed a class of fore-and-aft sailors, 
 A fleet of fore-and-afters at anchor has its own slender graciousness. The setting of their sails resembles more than anything else the unfolding of a bird's wings; the facility of their evolutions is a pleasure to the eye. They are birds of the sea, whose swimming is like flying, and resembles more a natural function than the handling of man-invented appliances. The fore-and-aft rig in its simplicity and the beauty of its aspect under every angle of vision is, I believe, unapproachable. A schooner, yawl, or cutter in charge of a capable man seems to handle herself as if endowed with the power of reasoning and the gift of swift execution. One laughs with sheer pleasure at a smart piece of manoeuvring, as at a manifestation of a living creature's quick wit and graceful precision.
 
 ===Chinese===
-一支纵帆船队泊于锚地，自有一种纤秀的优雅。扬帆时酷似鸟翼舒展；灵动的旋回赏心悦目。它们是海上的飞鸟，游弋如同飞翔，与其说是操纵人造器具，不如说是一种天然本能。纵帆装之简洁、其在任何视角下的美感之隽永，我以为无可匹敌。一艘由能手操持的纵帆船、双桅小艇或单桅快艇，仿佛自行其是、通晓推理、行动迅捷。你看到一次漂亮的操舵会由衷大笑，如同目睹一个活物展露机敏与优雅的精确。
+一支纵帆船队泊于锚地，自有一种纤秀的优雅。扬帆时酷似鸟翼舒展；灵动的旋回赏心悦目。它们是海上的飞鸟，游弋如同飞翔，与其说是操纵人造器具，不如说是一种天然本能。纵帆装之简洁、其在任何视角下的美感之隽永，我以为无可匹敌。一艘由能手操持的纵帆船、双桅小艇或单桅纵帆船（cutter），仿佛自行其是、通晓推理、行动迅捷。你看到一次漂亮的操舵会由衷大笑，如同目睹一个活物展露机敏与优雅的精确。
 
 ===Original===
 Of those three varieties of fore-and-aft rig, the cutter—the racing rig *par excellence*—is of an appearance the most imposing, from the fact that practically all her canvas is in one piece. The enormous mainsail of a cutter, as she draws slowly past a point of land or the end of a jetty under your admiring gaze, invests her with an air of lofty and silent majesty. At anchor a schooner looks better; she has an aspect of greater efficiency and a better balance to the eye, with her two masts distributed over the hull with a swaggering rake aft. The yawl rig one comes in time to love. It is, I should think, the easiest of all to manage.
 
 ===Chinese===
-在这三种纵帆装中，单桅快艇——竞速帆装中的翘楚——外观最为壮观，原因是她的帆面几乎连成一体。当你以欣赏的目光注视一艘单桅快艇缓缓驶过一个岬角或防波堤的尽头时，那巨大的主帆赋予她一种高傲而静穆的庄严。泊于锚地时，纵帆船更好看；两根桅杆以潇洒的后倾角分布在船体上，给人以更高效、更均衡的视觉印象。双桅小艇则越处越爱。我想，它是所有类型中最容易操驾的。
+在这三种纵帆装中，单桅纵帆船——竞速帆装中的翘楚——外观最为壮观，原因是她的帆面几乎连成一体。当你以欣赏的目光注视一艘单桅纵帆船缓缓驶过一个岬角或防波堤的尽头时，那巨大的主帆赋予她一种高傲而静穆的庄严。泊于锚地时，纵帆船更好看；两根桅杆以潇洒的后倾角分布在船体上，给人以更高效、更均衡的视觉印象。双桅小艇则越处越爱。我想，它是所有类型中最容易操驾的。
 
 ===Original===
 For racing, a cutter; for a long pleasure voyage, a schooner; for cruising in home waters, the yawl; and the handling of them all is indeed a fine art. It requires not only the knowledge of the general principles of sailing, but a particular acquaintance with the character of the craft. All vessels are handled in the same way as far as theory goes, just as you may deal with all men on broad and rigid principles. But if you want that success in life which comes from the affection and confidence of your fellows, then with no two men, however similar they may appear in their nature, will you deal in the same way. There may be a rule of conduct; there is no rule of human fellowship. To deal with men is as fine an art as it is to deal with ships. Both men and ships live in an unstable element, are subject to subtle and powerful influences, and want to have their merits understood rather than their faults found out.
 
 ===Chinese===
-竞速用单桅快艇，长途休闲远航用纵帆船，近海水域巡航用双桅小艇——而操驾它们的确是一门精妙的艺术。这不仅需要掌握航行的一般原理，更须对每条船的性格有独特的了解。就理论而言，操驾所有船舶的方式都相同，正如你对所有人都可以秉持宽泛而刻板的原则。但若你想要从同僚的爱戴与信任中获得人生的成功，那么面对气质再相似的两个人，你也不能以同样的方式相处。行为可以有准则；人际交往却没有定法。与人打交道和与船打交道同为精妙的艺术。人与船都栖身于不稳定的元素之中，受微妙而强大的力量支配，它们期望自身的优点被理解，而非缺点被揭穿。
+竞速用单桅纵帆船，长途休闲远航用纵帆船，近海水域巡航用双桅小艇——而操驾它们的确是一门精妙的艺术。这不仅需要掌握航行的一般原理，更须对每条船的性格有独特的了解。就理论而言，操驾所有船舶的方式都相同，正如你对所有人都可以秉持宽泛而刻板的原则。但若你想要从同僚的爱戴与信任中获得人生的成功，那么面对气质再相似的两个人，你也不能以同样的方式相处。行为可以有准则；人际交往却没有定法。与人打交道和与船打交道同为精妙的艺术。人与船都栖身于不稳定的元素之中，受微妙而强大的力量支配，它们期望自身的优点被理解，而非缺点被揭穿。
 
 ===Original===
 It is not what your ship will *not* do that you want to know to get on terms of successful partnership with her; it is, rather, that you ought to have a precise knowledge of what she will do for you when called upon to put forth what is in her by a sympathetic touch. At first sight the difference does not seem great in either line of dealing with the difficult problem of limitations. But the difference is great. The difference lies in the spirit in which the problem is approached. After all, the art of handling ships is finer, perhaps, than the art of handling men.

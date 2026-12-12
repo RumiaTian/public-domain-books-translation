@@ -50,6 +50,7 @@ But she clung to him savagely. “No, you don’t, Georgie Minafer! You’ll kee
 “I won’t! You come back here! You’ll come upstairs and let them alone; that’s what you’ll do!” And with such passionate determination did she clutch and tug, never losing a grip of him somewhere, though George tried as much as he could, without hurting her, to wrench away—with such utter forgetfulness of her maiden dignity did she assault him, that she forced him, stumbling upward, to the landing.
 
 ===Chinese===
+
 乔治扭过头，越过肩膀狠狠瞪了她一眼。“你回你自己屋里去！”他说着便开始下楼；可范妮猜到了他的用意，抢先冲下楼梯，一把抓住他的胳膊，拦住他。
 
 “你不是要进*那屋*去吧？”她哑着嗓子悄声说。“你可不敢——”
@@ -60,7 +61,7 @@ But she clung to him savagely. “No, you don’t, Georgie Minafer! You’ll kee
 
 “你放开——”
 
-“偏不放！你回到这儿来！你得上楼去，别去搅和他们；你就得这么办！”她那样拼死拼活地又抓又拽，任凭乔治在不弄疼她的限度内怎样挣脱，身上总有一样被他攥在她手里不放；她全然忘了闺秀的体统，就这样朝他扑打过去，直逼得他跌跌撞撞地倒退上了平台。
+“偏不放！你回到这儿来！你得上楼去，别去搅和他们；你就得这么办！”她那样拼死拼活地又抓又拽，任凭乔治在不弄疼她的限度内怎样挣脱，身上总有一样被她攥在手里不放；她全然忘了闺秀的体统，就这样朝他扑打过去，直逼得他跌跌撞撞地倒退上了平台。
 
 ===Original===
 “Of all the ridiculous—” he began furiously; but she spared one hand from its grasp of his sleeve and clapped it over his mouth.
@@ -92,7 +93,8 @@ But Fanny went on, always taking care to keep her voice from getting too loud, i
 Fanny wrung her hands. “I did a terrible thing!” she lamented. “Now that it’s done and too late I know what it *was*! I didn’t have sense enough just to let things go on. I didn’t have any business to interfere, and I didn’t *mean* to interfere—I only wanted to talk, and let out a little! I did think you already knew everything I told you. I did! And I’d rather have cut my hand off than stir you up to doing what you *have* done! I was just suffering so that I wanted to let out a little—I didn’t mean any real harm. But now I *see* what’s happened—oh, I was a fool! I hadn’t any business interfering. Eugene never would have looked at me, anyhow, and, oh, why couldn’t I have seen that before! He never came here a single time in his life except on her account, never! and I might have let them alone, because he wouldn’t have looked at me even if he’d never seen Isabel. And they haven’t done any harm: she made Wilbur happy, and she was a true wife to him as long as he lived. It wasn’t a crime for her to care for Eugene all the time; she certainly never *told* him she did—and she gave me every chance in the world! She left us alone together every time she could—even since Wilbur died—but what was the use? And here I go, not doing myself a bit of good by it, and just”—Fanny wrung her hands again—“just ruining them!”
 
 ===Chinese===
-可范妮只顾说下去，尽管悲愤已极，却始终留意不让嗓门高得过了头。“你当我想到过，你会跑到约翰逊太太家去那样当众出丑？嗐，今天早上我见着她了！她不肯跟我说话，可我回来的路上碰见了乔治·安伯森舅舅，他把你在那边干的事统统告诉我了！还有，你当我想到过，你今天下午会在这儿对尤金做出那种事？嗐，那个我也知道了！我从前卧室临街的窗口往外看，看见他坐车来了，待了一会儿又走了，我就知道你到门口去过。他当然要为这事去找乔治·安伯森舅舅，所以乔治舅舅才来了。如今他只好把整件事原原本本告诉伊莎贝尔，你倒还要闯进去搅和——天知道要搅出什么来！你待在这儿，让她哥哥去告诉她；他总还知道体贴她！”
+
+可范妮只顾说下去，尽管悲愤已极，却始终留意不让嗓门高得过了头。“你当我想到过，你会跑到约翰逊太太家去那样当众出丑？嗐，今天早上我见着她了！她不肯跟我说话，可我回来的路上碰见了乔治·安伯森，他把你在那边干的事统统告诉我了！还有，你当我想到过，你今天下午会在这儿对尤金做出那种事？嗐，那个我也知道了！我从前卧室临街的窗口往外看，看见他坐车来了，待了一会儿又走了，我就知道你到门口去过。他当然要为这事去找乔治·安伯森，所以乔治才来了。如今他只好把整件事原原本本告诉伊莎贝尔，你倒还要闯进去搅和——天知道要搅出什么来！你待在这儿，让她哥哥去告诉她；他总还知道体贴她！”
 
 “我猜你觉得我不体贴！”乔治说，摆出挑战的架势；听了这话，范妮讥诮地冷笑一声。
 

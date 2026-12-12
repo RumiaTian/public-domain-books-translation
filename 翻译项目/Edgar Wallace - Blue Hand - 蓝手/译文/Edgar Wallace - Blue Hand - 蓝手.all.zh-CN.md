@@ -146,7 +146,7 @@ There was a moment of silence.
 "Only what?"
 
 ===Chinese===
-「所以你瞧，孩子，」他站起身，一只手搭在对方肩上，「哪怕出现奇迹，真让你找到了玛丽小姐，你也丝毫动不得格罗特太太或是她儿子的地位。这出戏里只有一个无足轻重的小角色，才有可能从乔纳森·丹顿的遗嘱里得到好处——而她，」他把声音压得低不可闻，「她已经追不回来了——追不回来了！」
+「所以你瞧，孩子，」他站起身，一只手搭在对方肩上，「哪怕出现奇迹，真让你找到了玛丽小姐，你也丝毫动不得格罗特太太或是她儿子的地位。这出戏里只有一个小小女角，才有可能从乔纳森·丹顿的遗嘱里得到好处——而她，」他把声音压得低不可闻，「她已经追不回来了——追不回来了！」
 
 一时静默。
 
@@ -999,8 +999,6 @@ The man nodded, and Digby went down the steps to the waiting electric brougham.
 
 那人点了点头，迪格比则走下台阶，坐进候着的电动布鲁厄姆轿车。
 
----
-
 ===Original===
 Eunice Weldon had packed her small wardrobe and the cab was waiting at the door. She had no regrets at leaving the stuffy untidy lodging which had been her home for two years, and her farewell to her dishevelled landlady, who seemed always to have dressed in a violent hurry, was soon over. She could not share Jim Steele’s dislike of her new employers. She was too young to regard a new job as anything but the beginning of an adventure which held all sorts of fascinating possibilities. She sighed as she realized that the little tea-table talks which had been so pleasant a feature of her life were now to come to an end, and yet﻿—surely he would make some effort to see her again?
 
@@ -1103,7 +1101,7 @@ The room would have been remarkable if it had been in a palace. The walls were p
 
 The girl opened one of the French windows and stepped on to the balcony which ran along to a square and larger balcony built above the porch of the house. This, she discovered, opened from a landing above the stairs.
 ===Chinese===
-这房间即便摆在宫殿里也足够出彩。四壁镶着织锦缎墙板，家具件件精美绝伦。一张小小的法式卧床，雕花描金，繁复考究，正招人安歇。床头两侧垂着丝绸帐幔，透过落地长窗，可以望见一座阳台，一箱箱繁花压枝，明艳喜人。脚下一整张蓝丝绒长毛地毯铺满全屋。她张着嘴环顾这新居的富丽堂皇。梳妆台是路易十五（Louis Quinze）式样的法国旧款，嵌着金饰，与之相配的大衣柜想必价值不菲。靠一扇窗摆着一张可爱的小书桌，还有一柜子满满的书，她躺在床上几乎伸手可及。
+这房间即便摆在宫殿里也足够出彩。四壁镶着织锦缎墙板，家具件件精美绝伦。一张小小的法式卧床，雕花描金，繁复考究，正招人安歇。床头两侧垂着丝绸帐幔，透过落地长窗，可以望见一座阳台，一箱箱繁花压枝，明艳喜人。脚下一整张蓝丝绒长毛地毯铺满全屋。她张着嘴环顾这新居的富丽堂皇。梳妆台是路易十五式（Louis Quinze）的法国旧款，嵌着金饰，与之相配的大衣柜想必价值不菲。靠一扇窗摆着一张可爱的小书桌，还有一柜子满满的书，她躺在床上几乎伸手可及。
 
 「您真的确定这房间是我的？」她又问了一遍。
 
@@ -2435,7 +2433,7 @@ It was not an unpleasant task he set himself, for Eunice exercised a growing fas
 He could strike at Jim through the girl, could befoul the soul that Jim Steele loved best in the world. That would be a noble revenge, he thought, as he sat, pen in hand, and heard her light footsteps pass up the stairs. But he must be patient and the game must be played cautiously. He must gain her confidence. That was essential, and the best way of securing this end, was to make no reference to these meetings, to give her the fullest opportunity for seeing Jim Steele and to avoid studiously any suggestion that he himself had an interest in her.
 
 ===Chinese===
-迪格比·格罗特书房的门虚掩着，他瞥见尤妮丝走进屋来，上楼回自己房间去了。那天下午，她在他心里已占据了不小的分量；他直骂自己不争气，竟在想要折服的人面前失了态，露出本性中丑恶的一面。但另有一桩事令他心绪难安。他一时糊涂，竟当着证人的面销毁了一份法律文书，把把柄拱手送进了她的掌心。他想，倘若母亲死了，遗嘱的问题闹了出来呢？倘若埃斯特雷梅达（Estremeda）把她抓到手，她在法庭上的证词，便可能毁掉母亲先前那份遗嘱的效力，把他本人送上老贝利法庭（Old Bailey）的被告席。
+迪格比·格罗特书房的门虚掩着，他瞥见尤妮斯走进屋来，上楼回自己房间去了。那天下午，她在他心里已占据了不小的分量；他直骂自己不争气，竟在想要折服的人面前失了态，露出本性中丑恶的一面。但另有一桩事令他心绪难安。他一时糊涂，竟当着证人的面销毁了一份法律文书，把把柄拱手送进了她的掌心。他想，倘若母亲死了，遗嘱的问题闹了出来呢？倘若埃斯特雷梅达（Estremeda）把她抓到手，她在法庭上的证词，便可能毁掉母亲先前那份遗嘱的效力，把他本人送上老贝利法庭（Old Bailey）的被告席。
 
 他有一条信条：大罪犯往往毁于小因由。一掷几十万镑的败家子，到头来却因区区一百镑宣告破产；那位把踪迹掩盖得天衣无缝、连世上最精明的警察也未能把他和那一连串罪行挂上钩的「十三匪帮」聪明组织者，也完全可能栽在一件出于狂怒与受挫虚荣的蠢事上，轻易被揪出来清算。于是他比以往任何时候都更打定主意，要让尤妮斯·韦尔登落入自己的掌握，好叫她那为祸的本事，趁她还不知道这本事能发挥出何等致命威力的时候，就被先行摧折。
 
@@ -2607,15 +2605,15 @@ Eunice came back to the room and sat down in a chair to try to straighten her ta
 Looking in the glass, Eunice saw that her face was pale, but inwardly she felt more thrilled than frightened, and she had also a sense of protection, for instinctively she knew that the woman of the Blue Hand was a friend. Should she go downstairs and tell Digby Groat? She shook her head at the thought. No, she would reserve this little mystery for Jim to unravel. With a duster, which she kept in one of the cupboards, she wiped the blue impression from the window and then sat down on the edge of her bed to puzzle out the intricate and baffling problem.
 
 ===Chinese===
-尤妮丝怔怔地盯着那只手印，此刻她好奇倒多过了惊慌。她重新打开窗子，小心翼翼地摸了摸那印记。印记是湿的，指尖沾了一层油腻的深蓝，往手帕上一擦就掉了。她再次步出阳台，顺着它一路走过去，来到通往楼梯平台的那扇门前。她试了试。门锁着。她凭倚栏杆，俯瞰整个广场。她看见一男一女边走边谈，笑声一路传上她耳边。在广场拐角，她看见一名戴盔的警察从街灯下走过；她心里盘算，那印记印上去的当口，此人必定恰恰就在宅子正前方。
+尤妮斯怔怔地盯着那只手印，此刻她好奇倒多过了惊慌。她重新打开窗子，小心翼翼地摸了摸那印记。印记是湿的，指尖沾了一层油腻的深蓝，往手帕上一擦就掉了。她再次步出阳台，顺着它一路走过去，来到通往楼梯平台的那扇门前。她试了试。门锁着。她凭倚栏杆，俯瞰整个广场。她看见一男一女边走边谈，笑声一路传上她耳边。在广场拐角，她看见一名戴盔的警察从街灯下走过；她心里盘算，那印记印上去的当口，此人必定恰恰就在宅子正前方。
 
-她正要退回房间，目光越过门廊往下扫时，忽然看见一个女人正走下宅前的台阶。她是谁？府里的仆人尤妮丝如今都已认全，她敢断定这女人是个生面孔。当然，她可能是迪格比·格罗特的朋友，也可能是护士的朋友；可她随后的举动实在太反常，尤妮丝由此确信：这就是在窗上留下印记的那个神秘客。原来到底是个女人——尤妮丝惊讶地想着，眼看那女人穿过广场，走向一辆等候着的大型豪华轿车。
+她正要退回房间，目光越过门廊往下扫时，忽然看见一个女人正走下宅前的台阶。她是谁？府里的仆人尤妮斯如今都已认全，她敢断定这女人是个生面孔。当然，她可能是迪格比·格罗特的朋友，也可能是护士的朋友；可她随后的举动实在太反常，尤妮斯由此确信：这就是在窗上留下印记的那个神秘客。原来到底是个女人——尤妮斯惊讶地想着，眼看那女人穿过广场，走向一辆等候着的大型豪华轿车。
 
 黑衣女人没向司机吩咐半句，径自上了车，车子随即驶动了。
 
-尤妮丝回到房里，在椅子上坐下，想理一理乱作一团的心绪。那只手是个警告——这一点她确信不疑。如今来客走的路径也清楚了：她必定是从前门进的宅子，经楼梯平台的门上了阳台，逃走时又顺手把门锁上了。
+尤妮斯回到房里，在椅子上坐下，想理一理乱作一团的心绪。那只手是个警告——这一点她确信不疑。如今来客走的路径也清楚了：她必定是从前门进的宅子，经楼梯平台的门上了阳台，逃走时又顺手把门锁上了。
 
-对着镜子，尤妮丝看见自己脸色发白，可内心与其说是害怕，不如说更觉刺激，而且还生出一种受着庇护之感，因为她本能地知道，「蓝手」的那个女人是友非敌。要不要下楼告诉迪格比·格罗特？想到这里她摇了摇头。不，这桩小小的谜，她要留给吉姆来解开。她用存放在小橱里的一块抹布，把窗上那蓝色印记擦了个干净，然后在床沿坐下，琢磨起这个错综复杂、令人无从下手的难题。
+对着镜子，尤妮斯看见自己脸色发白，可内心与其说是害怕，不如说更觉刺激，而且还生出一种受着庇护之感，因为她本能地知道，「蓝手」的那个女人是友非敌。要不要下楼告诉迪格比·格罗特？想到这里她摇了摇头。不，这桩小小的谜，她要留给吉姆来解开。她用存放在小橱里的一块抹布，把窗上那蓝色印记擦了个干净，然后在床沿坐下，琢磨起这个错综复杂、令人无从下手的难题。
 
 ===Original===
 Why had the woman chosen this method of warning her? Why not employ the mundane method of sending her a letter? Twice she had taken a risk to impress Eunice with the sense of danger, when the same warning might have been conveyed to her through the agency of the postman.
@@ -2627,11 +2625,11 @@ It was not by any means certain that the woman who had left the house was the my
 She went to bed, but it was a long time before sleep came to her. She dozed and woke and dozed again and at last decided to get up. She pulled aside the curtains to let in the morning light. The early traffic was rumbling through the street, and the clear fragrance of the unsullied air came coldly as she stood and shivered by the open window. She was hungry, as hungry as a healthy girl can be in that keen atmosphere, and she bethought herself of the box of chocolates which Digby had brought to her. She had taken one from its paper wrapping and it was between her teeth when she remembered with a start that the warning had come at the very moment she was about to eat a chocolate! She put it down again thoughtfully, and went back to bed to pass the time which must elapse before the servants were about and any kind of food procurable.
 
 ===Chinese===
-那女人为何偏偏挑中这种法子向她示警？为何不用寄信这种寻常手段？同样的警告，本可以托邮差之手送到；她却两番甘冒风险，只为让尤妮丝生出危险临身之感。
+那女人为何偏偏挑中这种法子向她示警？为何不用寄信这种寻常手段？同样的警告，本可以托邮差之手送到；她却两番甘冒风险，只为让尤妮斯生出危险临身之感。
 
-想到这里尤妮丝皱起了眉头，可随即她便明白过来：倘若真寄来一封匿名信，她准会把它撕掉，扔进字纸篓里。这几番午夜造访，正是要让这姑娘切切实实地体会到，来客为她悬心已到了何等急切的地步。
+想到这里尤妮斯皱起了眉头，可随即她便明白过来：倘若真寄来一封匿名信，她准会把它撕掉，扔进字纸篓里。这几番午夜造访，正是要让这姑娘切切实实地体会到，来客为她悬心已到了何等急切的地步。
 
-不过，那个离宅而去的女人，也未必就是那位神秘的来客。尤妮丝从没费心去打听迪格比·格罗特的为人，他的朋友她一个也不识得。那位黑衣女士很可能只是他的一位置之交；若把示警之事连同自己的所见一股脑儿告诉迪格比，弄不好会叫相关的每个人都难堪。
+不过，那个离宅而去的女人，也未必就是那位神秘的来客。尤妮斯从没费心去打听迪格比·格罗特的为人，他的朋友她一个也不识得。那位黑衣女士很可能只是他的一面之交；若把示警之事连同自己的所见一股脑儿告诉迪格比，弄不好会叫相关的每个人都难堪。
 
 她上了床，却久久不能成眠。打盹又醒，醒了又打盹，末了她索性决定起身。她拉开窗帘，放进清晨的天光。清早的车马在街上隆隆驶过；她立在敞开的窗前微微发抖，未受尘埃玷染的空气带着清冽的气息扑面而来。她饿了——在那样凛冽的晨气里，一个健康姑娘能饿到什么地步，她就饿到了什么地步——她想起了迪格比带给她的那盒巧克力。她已剥开纸包拈起一颗，正送到嘴边，猛然一惊：上一回那警告传来时，她恰恰正要吃一颗巧克力！她若有所思地把糖放回，重新躺回床上，消磨这段不得不等的光阴——等仆人们起身，等随便什么吃食弄得到手。
 
@@ -2643,7 +2641,7 @@ Jim Steele was about to leave his little flat in Featherdale Mansions that morni
 Jim Steele whistled. Hitherto he had regarded the Blue Hand as a convenient and accidental method which the unknown had chosen for his or her signature. Now, however, it obtained a new significance. The Blue Hand had been chosen deliberately and for some reason which must be known to one of the parties concerned. To Digby Groat? Jim shook his head. Somehow he knew for certain that the Blue Hand would be as much of a mystery to Digby Groat as it was to the girl and himself. He had no particular reason for thinking this. It was one of those immediate instincts which carry their own conviction. But who else was concerned? He determined to ask his partner that morning if the Blue Hand suggested anything to him.
 
 ===Chinese===
-那天早上，吉姆·斯蒂尔正要离开他在费瑟代尔公寓的小套间，在门口迎面碰上一个区信差，捧着一个大包裹和一封厚厚的信。他一眼认出尤妮斯的笔迹，便把包裹拿进书房。信写得仓促，通篇是道歉的话。尤妮丝把昨夜发生的事尽量简短地叙述了一遍。
+那天早上，吉姆·斯蒂尔正要离开他在费瑟代尔公寓的小套间，在门口迎面碰上一个区信差，捧着一个大包裹和一封厚厚的信。他一眼认出尤妮斯的笔迹，便把包裹拿进书房。信写得仓促，通篇是道歉的话。尤妮斯把昨夜发生的事尽量简短地叙述了一遍。
 
 > 「我想不出那盒巧克力同这事能有什么相干，可不知怎么，你对迪格比·格罗特的成见正一点点传给了我。我毫无理由疑心他对我不怀好意；寄上这盒糖，不过是遵照你的嘱咐，把一切不寻常的事都告诉你。我算不算个听话的姑娘！还有，求你了，吉姆，今晚带我出去吃饭吧。今晚是『我的休假日』，我很想同你从容地吃一顿饭，我简直等不及要聊聊蓝手的事了！这难道不是神秘得妙极了？今天下午我要设法补一补亏欠的觉，好让自己精神焕发、才思敏捷。」（她原还揶揄着添了一句「而且美丽」，又划掉了。）
 
@@ -2957,8 +2955,6 @@ The result from the old woman’s point of view was deplorable. She suddenly see
 
 在老太太这方面，后果是凄惨的。她仿佛骤然枯槁了下去，而迪格比——这个此前一直被她铁腕统治的人——惊愕地发现自己成了主人。这个教训他立刻就加以利用。她日夜受人监视，药物也与她隔绝。有药时，她是毒瘾的奴隶；无药时，她是迪格比的奴隶。他更喜欢后一种奴役。
 
----
-
 ===Original===
 Mr. Septimus Salter had not arrived when Jim had reached the office that morning, and he waited, for he had a great deal to say to the old man, whom he had not seen for the better part of the week.
 
@@ -3063,7 +3059,7 @@ Mendhlesohn shook his head.
 
 门德尔松摇了摇头。
 
-「严格说来，算是有。」他承认道。「几乎任何东西里都有毒，可我怀疑就算吃下一千颗这样的巧克力也吃不死人。我检出了溴化钾的痕迹、海阿辛（hyacin）的痕迹，还有另一种从印度大麻（*cannabis indica*）中蒸馏出来的药物。」
+「严格说来，算是有。」他承认道。「几乎任何东西里都有毒，可我怀疑就算吃下一千颗这样的巧克力也吃不死人。我检出了溴化钾的痕迹、东莨菪碱（hyacin）的痕迹，还有另一种从印度大麻（*cannabis indica*）中蒸馏出来的药物。」
 
 ===Original===
 “That is hashish, isn’t it?”
@@ -3674,9 +3670,9 @@ Eunice closed the door and pulled the curtains across. She was not tired enough 
 
 She finished the last account, and fixing a rubber band round them, rose and stretched herself, and then she heard a sound; a stealthy foot upon the stone of the balcony floor. There was no mistaking it. She had never heard it before on the occasion of the earlier visits. She switched out the light, drew back the curtains noiselessly and softly unlocked the French window. She listened. There it was again. She felt no fear, only the thrill of impending discovery. Suddenly she jerked open the window and stepped out, and for a time saw nothing, then as her eyes grew accustomed to the darkness, she saw something crouching against the wall.
 ===Chinese===
-当夜十二点，尤妮丝听见一辆汽车在宅子前面停了下来。她尚未就寝，便走上阳台，正赶上迪格比·格罗特拾级而上。
+当夜十二点，尤妮斯听见一辆汽车在宅子前面停了下来。她尚未就寝，便走上阳台，正赶上迪格比·格罗特拾级而上。
 
-尤妮丝关上门，拉拢窗帘。她还不困。那天下午，她一时糊涂，没抵住打盹的诱惑睡了一觉；为了消磨时光，她把从酒窖一只箱子里翻出的最后一捆账目搬上楼来，整个晚上都在忙着把它们誊列成表。
+尤妮斯关上门，拉拢窗帘。她还不困。那天下午，她一时糊涂，没抵住打盹的诱惑睡了一觉；为了消磨时光，她把从酒窖一只箱子里翻出的最后一捆账目搬上楼来，整个晚上都在忙着把它们誊列成表。
 
 她誊完最后一份账目，用橡皮筋把它们箍好，站起身来伸了个懒腰，就在这时，她听见一个声响：一只蹑手蹑脚的脚，踏在阳台的石板上。错不了。以前几次夜访，她可从未听到过这种声音。她关掉灯，无声地拉开窗帘，轻轻拧开落地窗的锁。她侧耳细听。那声音又响起来了。她并不害怕，只觉着一阵即将揭开谜底的战栗。她猛地推开窗子跨了出去，一时间什么也看不见，待到眼睛习惯了黑暗，才看见有什么东西蹲伏在墙根。
 
@@ -3695,7 +3691,7 @@ It was Jim Steele.
 
 半晌没有回音；随后那声音开口了：
 
-「实在抱歉，吓着你了，尤妮丝。」
+「实在抱歉，吓着你了，尤妮斯。」
 
 是吉姆·斯蒂尔。
 
@@ -3712,7 +3708,7 @@ She went back to her room with a wildly beating heart. She could have wept for v
 ===Chinese===
 「我看你还是走吧。」她冷冷地说。
 
-「让我解释一下，尤妮丝。」
+「让我解释一下，尤妮斯。」
 
 「我看没有必要解释什么了，」她说。「说真的，吉姆，你这么做太卑鄙了。」
 
@@ -3839,9 +3835,9 @@ She smiled.
 
 ===Chinese===
 「倘若您认为我的警告矫揉造作、毫无意义，我不会怪您，」过了一会儿她说，「可我总得设法让她收到这警告，而且要让她印象深刻。」
-「有件事我不明白，范恩太太，」吉姆说。「假如尤妮丝把这个警告告诉了迪格比·格罗特呢？」
+「有件事我不明白，范恩太太，」吉姆说。「假如尤妮斯把这个警告告诉了迪格比·格罗特呢？」
 她微微一笑。
-「他知道，」她平静地说，吉姆想起了实验室门上那只手。「不，他不是能明白这一切含义的人，」她说。「至于你的尤妮丝，」她唇边绽开一个炫目的小小笑容，「我不愿这孩子受到任何伤害。」
+「他知道，」她平静地说，吉姆想起了实验室门上那只手。「不，他不是能明白这一切含义的人，」她说。「至于你的尤妮斯，」她唇边绽开一个炫目的小小笑容，「我不愿这孩子受到任何伤害。」
 
 ===Original===
 “Have you any special reason for wishing to protect her?” asked Jim.
@@ -3862,7 +3858,7 @@ The question was so unexpected that Jim for once was not prepared with an answer
 ===Chinese===
 「是的，」吉姆说，「她也让我感兴趣。」
 「您爱她吗？」
-这一问来得太突然，吉姆这回竟没备好答案。他平日沉默寡言，此刻真到了可以开口的时候，反倒无法细说自己对尤妮丝的感情。
+这一问来得太突然，吉姆这回竟没备好答案。他平日沉默寡言，此刻真到了可以开口的时候，反倒无法细说自己对尤妮斯的感情。
 「倘若您不是真心爱她，」那女人说，「就不要伤害她，斯蒂尔先生。她是个非常年轻的姑娘，心性太好，不该沦为迪格比·格罗特打算让她充当的一时消遣。」
 
 ===Original===
@@ -3875,7 +3871,7 @@ He looked at the flushed and animated face and thought that next to Eunice she w
 「哦，是吗？」吉姆从牙缝里挤出一句。
 她点点头。
 「您前程远大，我希望您不要让一段此刻看似爱情的痴迷，毁掉那份前程。」
-他望着那张红润生动的脸，心想：除了尤妮丝，这是他平生所见最美的女人。
+他望着那张红润生动的脸，心想：除了尤妮斯，这是他平生所见最美的女人。
 
 ===Original===
 “I am almost at the end of my pursuit,” she went on, “and once we can bring Digby Groat and his mother to book, my work will be done.” She shook her head sadly. “I have no further hope, no further hope,” she said.
@@ -3921,7 +3917,7 @@ She said the last words deliberately and her beautiful hand rested for a second 
 他没有作答。他无法告诉她，他真正的搜寻对象并不是她，而是她死去的孩子。
 「您可知道，几个月来我天天都见到您，斯蒂尔先生？」她问。「我曾在火车上、地铁列车里坐在您身旁，甚至在地铁的升降电梯里与您并肩站过，」她说着，唇边掠过一丝若有若无的笑意。「我观察过您，研究过您，也喜欢上了您。」
 最后几个字，她说得郑重其事，那只美丽的手在他肩上停留了一瞬。
-「好好叩问一下您对尤妮丝的心意，」她说，「倘若您发现自己的感情是一场误会，请记住，这世上还能寻得许许多多幸福。」
+「好好叩问一下您对尤妮斯的心意，」她说，「倘若您发现自己的感情是一场误会，请记住，这世上还能寻得许许多多幸福。」
 
 ===Original===
 There was no mistaking her meaning.
@@ -3931,7 +3927,7 @@ Presently she said in a low voice:
 
 ===Chinese===
 她的意思一望便知。
-「我爱尤妮丝，」吉姆平静地说，搁在他肩上的那只手缩了回去，「我爱她，此生再不会这样爱任何别的女人。她是我全部梦想的起点和归宿。」他没有抬眼看那女人，却听得见她急促的呼吸。
+「我爱尤妮斯，」吉姆平静地说，搁在他肩上的那只手缩了回去，「我爱她，此生再不会这样爱任何别的女人。她是我全部梦想的起点和归宿。」他没有抬眼看那女人，却听得见她急促的呼吸。
 过了片刻，她低声开口：
 「我就怕是这样——我就怕是这样。」
 
@@ -3945,7 +3941,7 @@ She nodded.
 接着，吉姆——他的道德勇气从来无可置疑——站起身来，正视着她。
 「玛丽小姐，」他平静地说，「您已经不再指望找回自己的女儿了？」
 她点点头。
-「假如尤妮丝就是您的女儿呢？您肯把她交给我吗？」
+「假如尤妮斯就是您的女儿呢？您肯把她交给我吗？」
 
 ===Original===
 She raised her eyes to his.
@@ -3954,7 +3950,7 @@ She raised her eyes to his.
 
 ===Chinese===
 她抬眼望向他。
-「我会满怀感激地把她交给您，」她说，「因为这世上我唯一愿意让我心爱的姑娘下嫁的男人，就是您」——她摇了摇头。「可是，您也在追影逐幻，」她说。「尤妮丝不是我的女儿——我查过她的家世，此事毫无疑义。她是南非一位音乐家的女儿。」
+「我会满怀感激地把她交给您，」她说，「因为这世上我唯一愿意让我心爱的姑娘下嫁的男人，就是您」——她摇了摇头。「可是，您也在追影逐幻，」她说。「尤妮斯不是我的女儿——我查过她的家世，此事毫无疑义。她是南非一位音乐家的女儿。」
 「您见过她手腕上的疤吗？」他缓缓地问。这是他辨认身份的最后一线希望；见她摇头，他的心沉了下去。
 
 ===Original===
@@ -3998,7 +3994,7 @@ He was dying to ask her why, if she was so well off, she had taken up her reside
 
 ===Chinese===
 「那么现在结束了吗？」吉姆问。
-「还没有，」玛丽小姐说，嗓音陡然变得冷硬而决断。「不，我们面前还有一大摊子事要做呢，吉姆——」她说出这个称呼时带着几分赧然，见他红了脸，便孩子似的笑起来。「连尤妮丝也不会介意我叫你吉姆，」她说，「这名字多好听，容易记，还有个好处——它不是满大街猫儿狗儿都在叫的俗名字。」
+「还没有，」玛丽小姐说，嗓音陡然变得冷硬而决断。「不，我们面前还有一大摊子事要做呢，吉姆——」她说出这个称呼时带着几分赧然，见他红了脸，便孩子似的笑起来。「连尤妮斯也不会介意我叫你吉姆，」她说，「这名字多好听，容易记，还有个好处——它不是满大街猫儿狗儿都在叫的俗名字。」
 他憋着极想问她：既然日子这么宽裕，何苦搬到一间望得见铁路线的小公寓去住；而倘若真问出口，多半也只会得到一个不能令人满意的回答。
 
 ===Original===
@@ -4145,7 +4141,7 @@ Eunice smiled to herself and went in search of a book. She came back in time to 
 
 「我要你坐在这儿陪我，等护士回来。」她说。「你可以拿本书读，只是别坐立不安。」
 
-尤妮丝暗自一笑，去找书。她回来时，恰撞见格罗特老太太正往枕头底下藏什么东西。两人默默坐了一个钟头：老太太一双手搁在膝上摆弄着，头垂向前，深陷在思绪里；姑娘想读书，却读得万分吃力。吉姆的脸不住地插到她与书页之间，哪怕有个借口放下书她都高兴，什么岔开心思的事都欢迎。
+尤妮斯暗自一笑，去找书。她回来时，恰撞见格罗特老太太正往枕头底下藏什么东西。两人默默坐了一个钟头：老太太一双手搁在膝上摆弄着，头垂向前，深陷在思绪里；姑娘想读书，却读得万分吃力。吉姆的脸不住地插到她与书页之间，哪怕有个借口放下书她都高兴，什么岔开心思的事都欢迎。
 
 ===Original===
 It was Mrs. Groat who provided her with an escape from her ennui.
@@ -4161,7 +4157,7 @@ There was another long silence.
 
 「你手腕上那道疤是哪儿来的？」她抬起眼问。
 
-「不知道。」尤妮丝说。「打我还是吃奶的娃娃时就有了。我想准是烫的。」
+「不知道。」尤妮斯说。「打我还是吃奶的娃娃时就有了。我想准是烫的。」
 
 又是长长的沉默。
 
@@ -4183,7 +4179,7 @@ In sheer desperation, for the situation was getting on her nerves, Eunice said:
 
 又是一阵间歇，只听得格罗特老太太的椅子偶尔吱呀一响。
 
-这光景搅得人心烦意乱，尤妮丝实在没了奈何，只得开口道：
+这光景搅得人心烦意乱，尤妮斯实在没了奈何，只得开口道：
 
 「前几天我见到您一幅旧日的微型画像，格罗特老太太。」
 
@@ -4205,13 +4201,13 @@ Here Eunice could speak wholeheartedly and without evasion.
 
 「画的我？」她说，随即又道：「哦，对，我想起来了。怎么样？你觉得像不像我？」她没好声气地问。
 
-「我想多年前想必是像您的。细细看，能寻出几分相似来。」尤妮丝乖巧地说。
+「我想多年前想必是像您的。细细看，能寻出几分相似来。」尤妮斯乖巧地说。
 
 这回答似乎把简·格罗特逗乐了。她自有一副辛辣刻薄的幽默感——这一点，姑娘日后自会领教。
 
 「像我当年是那副模样的时候，嗯？」她说。「你觉得我漂亮不漂亮？」
 
-这话尤妮丝倒能全心全意地答，不必有半分含糊。
+这话尤妮斯倒能全心全意地答，不必有半分含糊。
 
 ===Original===
 “I think you were very beautiful,” she said warmly.
@@ -4233,7 +4229,7 @@ Eunice said nothing. She had not invited the confidence, nevertheless it fascina
 
 「我做姑娘家那会儿，」老太太接着说，「一家之长便是一家的暴君，活着就为使弄他那点权势。我父亲从我落地那一刻起就恨我，我也从会想事那一刻起就恨他。」
 
-尤妮丝没有作声。这番体己话原不是她招来的，可是听这女人揭开遮掩往事的帷幔，她却不由得心驰神往。她暗自揣想：究竟出过什么了不得的祸事，竟把微型画像上那位美人，变成了眼前这个面目冷硬、一脸邪气的老妇？
+尤妮斯没有作声。这番体己话原不是她招来的，可是听这女人揭开遮掩往事的帷幔，她却不由得心驰神往。她暗自揣想：究竟出过什么了不得的祸事，竟把微型画像上那位美人，变成了眼前这个面目冷硬、一脸邪气的老妇？
 
 ===Original===
 “Men would run after me, Miss Weldon,” she said with a curious complacence. “Men whose names are famous throughout the world.”
@@ -4251,7 +4247,7 @@ She chuckled to herself. She had had no intention of discussing her private affa
 
 「有过一个男人爱过我，」老太太悠悠地说，「可惜爱得不够深。他准是听到了什么风声，我猜想，因为他本来是要娶我的，后来却毁了约，娶了个马拉加来的、成天抿嘴傻笑的痴丫头。」
 
-她自顾自地低声笑了。她本无意同尤妮丝·韦尔登谈论自己的私事，可不知什么勾起了一连串回忆，话便顺了下来。再说，她早已把尤妮丝看作这家的半个自己人了。迪格比迟早会告诉她的，那么由她自己嘴里说出来，又何尝不可，她想。
+她自顾自地低声笑了。她本无意同尤妮斯·韦尔登谈论自己的私事，可不知什么勾起了一连串回忆，话便顺了下来。再说，她早已把尤妮斯看作这家的半个自己人了。迪格比迟早会告诉她的，那么由她自己嘴里说出来，又何尝不可，她想。
 
 ===Original===
 “He was a Marquis,” she went on, “a hard man, too, and he treated me badly. My father never forgave me after I came back, and never spoke another word in his life, although he lived for nearly twenty years.”
@@ -4269,13 +4265,13 @@ Digby Groat was actually the son of—the Marquis of Estremeda! In law he was no
 ===Chinese===
 「他是位侯爵，」她继续说，「也是个狠心人，待我很坏。我回来之后，我父亲至死没有宽恕我，往后再没同我说过一句话，尽管他又活了将近二十年。」
 
-「我回来之后」——尤妮丝心里琢磨。这么说，她当年是同这位侯爵走掉的？埃斯特雷梅达侯爵。后来他把她抛了，娶了那个马拉加来的「傻笑痴丫头」。这段旧事，渐渐在她眼前显出了眉目。
+「我回来之后」——尤妮斯心里琢磨。这么说，她当年是同这位侯爵走掉的？埃斯特雷梅达侯爵。后来他把她抛了，娶了那个马拉加来的「傻笑痴丫头」。这段旧事，渐渐在她眼前显出了眉目。
 
 「那姑娘后来怎么样了？」她轻声问。她几乎不敢开口，唯恐这位话匣子一开就收不住的女人就此打住。
 
 「她死了。」格罗特老太太说，脸上浮起一丝淡笑。「他说是我害死了她。我不过是把实情告诉了她。再说了，我原本也欠他一笔账。」她皱起了眉。「真不该还，」她喃喃道，「真不该还。有时候，她的鬼魂会进这间屋来，用她那双深黑的眼睛俯视着我，说是我害死了她！」她含混地咕哝了句什么，接着又拿那种自得的声气说：「她听说我的孩子是那个人的儿——」她猛地收住话头，四下里望了望。「我在胡说些什么呀？」她粗声说。
 
-尤妮丝屏住了呼吸。如今她知道这户古怪人家的秘密了！吉姆同她讲过一些端倪；讲过那个娶了格罗特老太太的小个子船务职员，老太太对其人鄙薄到了骨子里。那是丹顿老太爷写字间里的一名船务职员，老太爷出钱雇他娶下这位姑娘，好把她的丑事遮掩过去。
+尤妮斯屏住了呼吸。如今她知道这户古怪人家的秘密了！吉姆同她讲过一些端倪；讲过那个娶了格罗特老太太的小个子船务职员，老太太对其人鄙薄到了骨子里。那是丹顿老太爷写字间里的一名船务职员，老太爷出钱雇他娶下这位姑娘，好把她的丑事遮掩过去。
 
 迪格比·格罗特竟是——埃斯特雷梅达侯爵的儿子！就法律而言，他甚至算不上丹顿家那笔百万巨产的继承人！
 
@@ -4467,7 +4463,7 @@ For a second she glared at him wildly.
 
 她狂乱地瞪了他一秒钟。
 
-「蓝手，蓝手，」她喃喃念着，眼看便要瘫倒，幸而尤妮丝认出了这征兆，早抢到她身旁，用年轻有力的双臂将她扶住。
+「蓝手，蓝手，」她喃喃念着，眼看便要瘫倒，幸而尤妮斯认出了这征兆，早抢到她身旁，用年轻有力的双臂将她扶住。
 
 ## XXII / 二十二
 
@@ -4478,7 +4474,7 @@ Jim had been following him without success until Digby Groat had alighted at Pic
 
 He reached the ground floor in safety and hesitated. Should he go into the laboratory whither Digby was certain to come, or should he﻿—? A hurried footstep on the stairs above decided him: he slipped through the door leading to Digby’s study. Hiding-place there was none: he had observed the room when he had been in there a few days previously. He was safe so long as nobody came in and turned on the lights. Jim heard the footsteps pass the door, and pulled his soft felt hat farther over his eyes. The lower part of his face he had already concealed with a black silk handkerchief, and if the worst came to the worst, he could battle his way out and seek safety in flight. Nobody would recognize him in the old grey suit he wore, and the soft collarless shirt. It would not be a very noble end to the adventure, but it would be less ignominious than being exposed again to the scorn of Eunice.
 ===Chinese===
-门外黑黢黢的走廊里，一个男人正屏息凝神地听着。他整个晚上都在跟踪迪格比·格罗特，一路跟进了这所宅子。听见屋里脚步响动，他闪身躲进一条旁廊，静候时机。尤妮丝从廊口飞奔而过，吉姆·斯蒂尔觉得，该是自己行动的时候了。用不了几分钟，全家都会惊动起来，因为他料想老太太已经昏死过去。这么一大清早就闯进这座深宅大院，实在是铤而走险的疯狂之举，可他有一个特别的理由，非要查明那天夜里他亲眼看见塞进迪格比手里的那封信的内容不可。
+门外黑黢黢的走廊里，一个男人正屏息凝神地听着。他整个晚上都在跟踪迪格比·格罗特，一路跟进了这所宅子。听见屋里脚步响动，他闪身躲进一条旁廊，静候时机。尤妮斯从廊口飞奔而过，吉姆·斯蒂尔觉得，该是自己行动的时候了。用不了几分钟，全家都会惊动起来，因为他料想老太太已经昏死过去。这么早就闯进这座深宅大院，实在是铤而走险的疯狂之举，可他有一个特别的理由，非要查明那天夜里他亲眼看见塞进迪格比手里的那封信的内容不可。
 
 此前吉姆一路跟踪，却一无所获，直到迪格比·格罗特在皮卡迪利广场（Piccadilly Circus）下车，看那样子是要买份报纸。这时一个陌生人挨近了他，吉姆看见那只白色信封飞快地递了过去。他打定主意，非要见到那封信不可。
 
@@ -4495,7 +4491,7 @@ It was the voice of Eunice calling from the floor above, and Digby hurried out, 
 
 「格罗特先生，请快上来！」
 
-是尤妮丝在楼上唤人的声音。迪格比匆匆奔出，门也没关。他的身影刚一消失，吉姆就站了起来；他头一眼先看桌子。那封信还照迪格比撂下时的样子躺在那里，他一把塞进口袋。眨眼间他已出了房门，到了走廊里。杰克逊正站在楼梯脚下朝上望，一时没有看见吉姆；待到看清那张蒙着面巾的脸，他张口正要喊出警报，就在这一瞬间，吉姆挥拳连击两下，那人轰然倒地。
+是尤妮斯在楼上唤人的声音。迪格比匆匆奔出，门也没关。他的身影刚一消失，吉姆就站了起来；他头一眼先看桌子。那封信还照迪格比撂下时的样子躺在那里，他一把塞进口袋。眨眼间他已出了房门，到了走廊里。杰克逊正站在楼梯脚下朝上望，一时没有看见吉姆；待到看清那张蒙着面巾的脸，他张口正要喊出警报，就在这一瞬间，吉姆挥拳连击两下，那人轰然倒地。
 
 ===Original===
 “What is that?” said Digby’s voice, but Jim was out of the house, the door slammed behind him, and was racing along the sidewalk toward Berkeley Square, before Digby Groat knew what had happened. He slackened his pace, turned sharp to the right, so that he came back on his track, and stopped under a street light to read the letter.
@@ -4880,7 +4876,7 @@ Jim took both her hands in his and she experienced a moment of serene comfort. T
 ===Chinese===
 「吉姆！」
 
-尤妮丝张开双臂，奔跑着穿过草地，全然不顾此刻是大白天，也不顾公园里至少有一百个闲散游人在看着她。
+尤妮斯张开双臂，奔跑着穿过草地，全然不顾此刻是大白天，也不顾公园里至少有一百个闲散游人在看着她。
 
 吉姆握住她的双手，她体会到一刻安宁的慰藉。随后两人同时开了口；两人都在赔不是，各自抢着表白悔意，把对方的解释拦腰打断。
 
@@ -4911,7 +4907,7 @@ She had so much to tell him that she did not know where to begin.
 
 「见不着你的那些日子都死了，从日历上统统划掉。」吉姆说。
 
-「哦，趁我没忘，」尤妮丝说，「韦瑟韦尔太太（Mrs. Weatherwale）走了。」
+「哦，趁我没忘，」尤妮斯说，「韦瑟韦尔太太（Mrs. Weatherwale）走了。」
 
 「韦瑟韦尔太太！」他重复了一遍，一头雾水。
 
@@ -4974,7 +4970,7 @@ He nodded.
 
 两人信步穿过公园，朝蛇形湖（the Serpentine）走去，吉姆一反常态地心事重重。
 
-「尤妮丝，你知道吗，我有一种说不清道不明的感应，总觉得你当真和丹顿家的财产有着某种牵连。」
+「尤妮斯，你知道吗，我有一种说不清道不明的感应，总觉得你当真和丹顿家的财产有着某种牵连。」
 
 她笑了，把他的手臂挽得更紧。
 
@@ -4995,7 +4991,7 @@ Strolling along by the side of the Serpentine, they had reached the bridge near 
 ===Chinese===
 「这当然是个异想天开的念头，」他说，「而且我是在公然无视全部事实。我特意费了番工夫去查你的出生地。我在开普敦有个朋友，替我做了一番查证。」
 
-「尤妮丝·梅·韦尔登。」她笑了。「这么说，这个念头你可以丢开了，对吧？」她说。
+「尤妮斯·梅·韦尔登。」她笑了。「这么说，这个念头你可以丢开了，对吧？」她说。
 
 两人沿着蛇形湖信步走到军械库（the Magazine）旁那座桥边，正站着等一辆汽车驶过再穿马路，车里有个人抬帽示意。
 
@@ -5035,7 +5031,7 @@ To Jim, stretched in his big chair, she was a thing of sheer delight. He wanted 
 
 Across the line and supported by two stout poles, one of which stood in the courtyard of the flat, was a stretch of thin telegraph wires, and on these a small and adventurous urchin was pulling himself across hand-over-hand, to the joy of his companions seated on the opposite wall of the cutting.
 ===Chinese===
-对舒展身子坐进大安乐椅里的吉姆来说，她就是一件纯粹的赏心乐事。他别无所求，只想永远这样坐着，看她从一个房间轻盈地掠到另一个房间。她那清亮的嗓音听在耳中，像一剂甘美的麻醉药；哪怕她一遍又遍地唤他——她也确确实实一遍遍唤了——要他讲解挂在门厅里的这件那件古玩，这份痴迷也丝毫不曾打破。
+对舒展身子坐进大安乐椅里的吉姆来说，她就是一件纯粹的赏心乐事。他别无所求，只想永远这样坐着，看她从一个房间轻盈地掠到另一个房间。她那清亮的嗓音听在耳中，像一剂甘美的麻醉药；哪怕她一遍又一遍地唤他——她也确确实实一遍遍唤了——要他讲解挂在门厅里的这件那件古玩，这份痴迷也丝毫不曾打破。
 
 「样样都纤尘不染，」她端茶进来时说，「而且我敢肯定，那些铜器不是你擦亮的，那些瓷器也不是你洗净的。」
 
@@ -5060,7 +5056,7 @@ She laughed and dropped her head against his shoulder.
 
 又一列火车鸣笛掠过，沿下坡驶进尤斯顿（Euston）的列车都开得飞快。孩子的体重把电线压得下垂，他只得抬起两条腿，免得碰着车厢顶。
 
-「要是让警察逮住，」吉姆沉吟道，「会罚他一英镑，再赏他一顿桦条鞭。其实呀，该给他发一枚奖章才对。这些小家伙是未来的战士，尤妮丝，有朝一日他还会拿出这份临危不惧的胆气，挣来的维多利亚十字勋章，可比我挣我那枚硬气多了。」
+「要是让警察逮住，」吉姆沉吟道，「会罚他一英镑，再赏他一顿桦条鞭。其实呀，该给他发一枚奖章才对。这些小家伙是未来的战士，尤妮斯，有朝一日他还会拿出这份临危不惧的胆气，挣来的维多利亚十字勋章，可比我挣我那枚硬气多了。」
 
 她笑了，头往他肩上一靠。
 
@@ -5081,7 +5077,7 @@ The silence that followed was painful. Jim started three times to speak, but sto
 ===Chinese===
 「现在咱们喝茶吧，我该回去了。」姑娘说。
 
-茶杯刚举到唇边，门开了，一个女人走了进来。尤妮丝没有听见门把转动的声响，她察觉到有生人在场，头一个凭据便是那声「吉姆」。她抬起头。门口那个女人，无论以什么标准衡量都称得上美——她留意到这一点，心头蓦地一痛。岁月没有在那张脸上刻下皱纹、损其颜色，鬓间几缕灰发反倒更添了她的魅力。女人与姑娘对望了片刻，随后那位不速之客颔首一笑，说道：
+茶杯刚举到唇边，门开了，一个女人走了进来。尤妮斯没有听见门把转动的声响，她察觉到有生人在场，头一个凭据便是那声「吉姆」。她抬起头。门口那个女人，无论以什么标准衡量都称得上美——她留意到这一点，心头蓦地一痛。岁月没有在那张脸上刻下皱纹、损其颜色，鬓间几缕灰发反倒更添了她的魅力。女人与姑娘对望了片刻，随后那位不速之客颔首一笑，说道：
 
 「我改天再来。对不住。」说罢便退了出去，随手带上了门。
 
@@ -5108,7 +5104,7 @@ Jim swallowed something.
 
 「她管你叫『吉姆』。」姑娘又说了一遍。「你们交情很深？」
 
-「呃，算是挺深的。」吉姆声音发哑地说。「事情是这样的，尤妮丝——」
+「呃，算是挺深的。」吉姆声音发哑地说。「事情是这样的，尤妮斯——」
 
 「她怎么进来的？」姑娘皱眉问道。「她准是自己拿钥匙开的门。她有你公寓的钥匙？」
 
@@ -5131,11 +5127,11 @@ Jim gulped.
 
 「到底有没有，吉姆？」
 
-「有，她有。我解释不清，尤妮丝，可你得——」
+「有，她有。我解释不清，尤妮斯，可你得——」
 
 「我明白了。」她悄声说。「她很漂亮，是吧？」
 
-「是，她算得上漂亮。」吉姆可怜巴巴地承认道。「是这样，我们俩有生意上的往来，我时常不在家，她又急着用我的电话。你也知道，她自己那套公寓里没装电话，尤妮丝。」他有气无力地接着说。
+「是，她算得上漂亮。」吉姆可怜巴巴地承认道。「是这样，我们俩有生意上的往来，我时常不在家，她又急着用我的电话。你也知道，她自己那套公寓里没装电话，尤妮斯。」他有气无力地接着说。
 
 ===Original===
 "I see," said the girl, "and she calls you 'Jim'?"
@@ -5152,7 +5148,7 @@ He had done sufficient harm by his incoherent explanation and he offered no othe
 ===Chinese===
 「我明白了，」姑娘说，「她就这样管你叫『吉姆』？」
 
-「因为我们是要好的朋友嘛。」他慌乱地辩白。「真的，尤妮丝，我希望你别把这件事往歪处想。」
+「因为我们是要好的朋友嘛。」他慌乱地辩白。「真的，尤妮斯，我希望你别把这件事往歪处想。」
 
 她轻轻叹了口气。
 
@@ -5235,7 +5231,7 @@ He wasn't interested in Eunice Weldon's obvious parentage at that moment.
 
 「那这个她认不认？」玛丽小姐问。她把一份电报从桌上推给吉姆，他拿起来念道：
 
-> 「尤妮丝·梅·韦尔登殁于开普敦，终年十二个月零三天，葬于罗斯班克公墓（Rosebank Cemetery），墓穴编号 7963。」
+> 「尤妮斯·梅·韦尔登殁于开普敦，终年十二个月零三天，葬于罗斯班克公墓（Rosebank Cemetery），墓穴编号 7963。」
 
 ## XXV / 二十五
 
@@ -5255,7 +5251,7 @@ Jim leant his elbow on the table and rested his chin on his palm.
 ===Chinese===
 吉姆又把那份电报读了一遍，简直不敢相信自己的眼睛，也不敢相信自己的理解。
 
-「十二个月大的时候就下葬了，」他满腹狐疑地说，「可这太荒唐了。她就在这儿，活生生的；再说，我前些日子还碰见一个人，他认识韦尔登夫妇，还记得尤妮丝小时候的模样。根本不存在什么调包。」
+「十二个月大的时候就下葬了，」他满腹狐疑地说，「可这太荒唐了。她就在这儿，活生生的；再说，我前些日子还碰见一个人，他认识韦尔登夫妇，还记得尤妮斯小时候的模样。根本不存在什么调包。」
 
 「这事蹊跷，不是吗？」玛丽小姐轻声说着，把电报收进提包。「不过有一点非常重要。给我拍这份电报的人，是南非最靠得住的私家侦探之一。」
 
@@ -5263,7 +5259,7 @@ Jim leant his elbow on the table and rested his chin on his palm.
 
 吉姆把手肘支在桌上，用手掌托住下巴。
 
-「我得承认，这下我彻底糊涂了，」他说。「这么说，如果那女孩死了，显然是做父母的又领养了一个女孩，那女孩就是尤妮丝。问题是她打哪儿来，因为就她自己所知，从来没有什么领养一说。」
+「我得承认，这下我彻底糊涂了，」他说。「这么说，如果那女孩死了，显然是做父母的又领养了一个女孩，那女孩就是尤妮斯。问题是她打哪儿来，因为就她自己所知，从来没有什么领养一说。」
 
 ===Original===
 She nodded.
@@ -5385,7 +5381,7 @@ The old gentleman was alone; his wife and his eldest son, an officer, who was st
 “You’ll stay to dinner, of course,” he said.
 
 ===Chinese===
-吉姆拿定了主意。有南非这份异乎寻常的电报摆在眼前，他与尤妮丝之间那点误会已算不得什么了。倘若她真是玛丽小姐的女儿！这念头连带着一切后果，作为一种全新的可能猛地袭来，惊得他倒抽一口气——尽管他心里早掂量过这个念头。
+吉姆拿定了主意。有南非这份异乎寻常的电报摆在眼前，他与尤妮斯之间那点误会已算不得什么了。倘若她真是玛丽小姐的女儿！这念头连带着一切后果，作为一种全新的可能猛地袭来，惊得他倒抽一口气——尽管他心里早掂量过这个念头。
 
 他认定简·格罗特能交出这团谜的钥匙，可是他每一次想打听她过去的底细，都碰了壁——或是人们根本不知情，或是当年认识她的人个个讳莫如深。
 
@@ -5451,7 +5447,7 @@ It seemed as though he were in another world to that which he had left behind at
 ===Chinese===
 清晨六点，闹钟把吉姆从床上撵了起来，他睡眼惺忪，心里又难免犯悲观。可等脑子渐渐清醒，想到这一天的查访可能带来什么结果，他便怀着轻快了些的心情上路了。
 
-他赶上帕丁顿七点钟开出的火车，九点刚过便到了离韦瑟罗尔太太住处最近的车站。他没吃早饭，便把行程耽搁了半小时，等车站对面一家小客栈的女掌柜给他备下那顿——用她风趣的话说——英国人缺了就活不成的饭食：一碟鸡蛋煎咸肉。
+他赶上帕丁顿七点钟开出的火车，九点刚过便到了离韦瑟韦尔太太住处最近的车站。他没吃早饭，便把行程耽搁了半小时，等车站对面一家小客栈的女掌柜给他备下那顿——用她风趣的话说——英国人缺了就活不成的饭食：一碟鸡蛋煎咸肉。
 
 这里仿佛是另一个世界，同他留在帕丁顿的那个全然两样。树色更绿了几分，草场上丰茂的牧草是更鲜亮的翠玉色；头顶碧空高处，一只云雀放声啭鸣，叫人望不见踪影，地面上不知哪里又有一只应和着。披着鲜亮春毛的小小毛团，几乎是贴着他的脚边窜过白色的大路。他跨过一座斑驳的石桥，驻足俯望那条湍急的浅溪——溪水泛着白沫，翻着水泡，打着旋涡，一路奔向远方的海。
 
@@ -5465,7 +5461,7 @@ He shook the thought from him and climbed steadily to his destination.
 ===Chinese===
 当年凿琢这些粉白方石、垒砌扶壁上苔绿石块的老石匠们，早在魁梧的亨利王于威斯敏斯特发号施令的年代便已作古。这些石头眼看一个个时代流转而过；当年倚着桥栏、垂着眼听年轻情郎诉衷肠的姑娘们，也早已变成老妪、化作尘土，被人遗忘。
 
-吉姆叹了口气，重新迈开沉重的脚步。倘若尤妮丝……倘若能——那他这一生可就不够长了。
+吉姆叹了口气，重新迈开沉重的脚步。倘若尤妮斯……倘若能——那他这一生可就不够长了。
 
 他甩开这个念头，稳步朝目的地登去。
 
@@ -5477,9 +5473,9 @@ Jim strode out to what was to prove a pleasant walk through the glories of a Som
 “I don’t want to talk about Jane Groat,” she said decisively, when he broached the object of his visit. “I’ll never forgive that boy of hers for the trouble he gave me, apart from the insult. I gave up my work and had to hire a woman to take charge here and look after the boy—there’s my fare to London—”
 
 ===Chinese===
-希尔农场是一座小宅子，占地约三英亩，主要种着供应市场的菜蔬。韦瑟罗尔先生是没有的——吉姆在客栈里听说，此人已经死了十二年，不过老太太有个儿子，帮着料理农场。
+希尔农场是一座小宅子，占地约三英亩，主要种着供应市场的菜蔬。韦瑟韦尔先生是没有的——吉姆在客栈里听说，此人已经死了十二年，不过老太太有个儿子，帮着料理农场。
 
-吉姆大步出发，一路穿行萨默塞特乡间的锦绣风光，走着走着竟成了一次惬意的散步。到那里时，韦瑟罗尔太太正在制黄油。她有一片牧场、十二头奶牛——这是她后来告诉他的。
+吉姆大步出发，一路穿行萨默塞特乡间的锦绣风光，走着走着竟成了一次惬意的散步。到那里时，韦瑟韦尔太太正在制黄油。她有一片牧场、十二头奶牛——这是她后来告诉他的。
 
 他一说明来意，她便斩钉截铁地说：「我不想谈简·格罗特。她那个儿子给我添的那些麻烦，且不说他那份羞辱，我是永远不能原谅的。我撂下了自己的活计，还得雇个女人来照管这里、看顾那小子——还有我上伦敦的车钱呢——」
 
@@ -5495,7 +5491,7 @@ Jim strode out to what was to prove a pleasant walk through the glories of a Som
 She wiped her hands on her apron and led the way to the sunny little parlour.
 
 ===Chinese===
-「这些想必都可以安排妥当，韦瑟罗尔太太，」吉姆笑着说，「迪格比·格罗特先生肯定会赔给您的。」
+「这些想必都可以安排妥当，韦瑟韦尔太太，」吉姆笑着说，「迪格比·格罗特先生肯定会赔给您的。」
 
 「你是他的朋友？」她狐疑地问，「你要是的话——」
 
@@ -5525,7 +5521,7 @@ Mrs. Weatherwale shook her head.
 
 「我想了解一些简·格罗特年轻时的事，她当年都同哪些人来往，还有您对迪格比·格罗特知道多少？」
 
-韦瑟罗尔太太摇了摇头。
+韦瑟韦尔太太摇了摇头。
 
 ===Original===
 “I can’t tell you much about that, sir,” she said. “Her father was old Danton who owned Kennett Hall. You can see it from here”—she pointed across the country to a grey mass of buildings that showed above the hill-crest.
@@ -5619,7 +5615,7 @@ She took out a bundle of faded letters and fixing her large steel-rimmed spectac
 
 > 「今天我鞭打了迪格比。他把一挂爆竹拴在小猫脖子上，全点着了。那可怜的小东西只得弄死。」
 
-「迪格比就是这副德行，」韦瑟罗尔太太越过镜片望着他。「这儿没有一封信不说她为了这样那样的事不得不揍他。」她又往下念，半是念给自己听，吉姆听到了「娃娃」这个词。
+「迪格比就是这副德行，」韦瑟韦尔太太越过镜片望着他。「这儿没有一封信不说她为了这样那样的事不得不揍他。」她又往下念，半是念给自己听，吉姆听到了「娃娃」这个词。
 
 ===Original===
 “What baby was that?”
@@ -5661,7 +5657,7 @@ Jim dare not speak, and without encouragement Mrs. Weatherwale said:
 
 「是呀，就是玛丽·丹顿小姐那个可怜的小人儿——他对她也使过一桩狠毒的手段。」
 
-吉姆不敢作声；不必他催问，韦瑟罗尔太太便接着说：
+吉姆不敢作声；不必他催问，韦瑟韦尔太太便接着说：
 
 「听听这封，你要是想明白迪格比这个小恶魔是哪路货色。」
 
@@ -6045,7 +6041,7 @@ He went out and returned again in a few minutes with Eunice.
 
 「好惊人的锲而不舍！」迪格比低声说。「没准儿我能把她找出来。」
 
-他出去了一趟，几分钟后带着尤妮丝回来了。
+他出去了一趟，几分钟后带着尤妮斯回来了。
 
 ===Original===
 “The maid was quite misinformed,” he said urbanely. “Miss Weldon had not gone out.”
@@ -6149,8 +6145,6 @@ For two years he had been in negotiation with a land agent in San Paulo and had 
 
 两年来他一直在与圣保罗（San Paulo）的一个地产经纪接洽，一座庄园的购置实际上已经办得八九不离十。他手段隐秘，巧妙地把买主的身份遮掩得严严实实；在那座气派非凡的大牧场上，他打算过一种不算不惬意的生活。也许到不了亡命出逃那一步——果真如此，那牧场便是英国单调日子之外的一桩消遣。而他比以往任何时候都更打定了主意：尤妮斯·韦尔登务必要随他同行，好歹分享上他一年的生活。往后嘛——他耸了耸肩。女人先前也进入过他的生活，起初令他着迷，继而叫他生厌，末了从他眼界里消失得无影无踪。尤妮斯多半也是这个下场，虽说此刻他还无从细想这种可能。
 
----
-
 ===Original===
 The hours of the morning passed all too slowly for Jim Steele. The partner brothers had said that their “Mr. Harry” would arrive at one o’clock, and punctually at that hour Jim was waiting in the outer office.
 
@@ -6171,7 +6165,7 @@ Mr. Harry, whom he had thought of as a boy, was a grave man of fifty, and appare
 
 他原以为哈里先生是个年轻人，眼前却是一位神情严肃的五十岁男子，看样子是大合伙人兄弟里年纪较小的那位。
 
-「我们把巴特尔多号（Battledore）的航海日志找到了，」那位先生说，「只是日子我记不清了。」
+「我们把板羽球号（Battledore）的航海日志找到了，」那位先生说，「只是日子我记不清了。」
 
 ===Original===
 “June 21st,” said Jim.
@@ -6189,7 +6183,7 @@ For Jim it was a moment of intense drama. The partner was reading some prelimina
 
 航海日志摊开在大桌上；它一摆在这里，便给这间安静规整的办公室带来了一股传奇气息。
 
-「在这儿呢。」合伙人说。「巴特尔多号乘早潮于上午九时驶离蒂尔伯里（Tilbury）。风向东偏南，海面平静，天有薄雾。」他手指顺着日志一行行往下捋。「我想您要找的，就是这一条。」
+「在这儿呢。」合伙人说。「板羽球号乘早潮于上午九时驶离蒂尔伯里（Tilbury）。风向东偏南，海面平静，天有薄雾。」他手指顺着日志一行行往下捋。「我想您要找的，就是这一条。」
 
 对吉姆来说，这一刻紧张得如同大戏正酣。合伙人先念了几行例行记载，忽然念到了那一条——正是它，将彻底改变他爱之胜于生命的那个女人的命运。
 
@@ -6813,7 +6807,7 @@ Villa had guessed that.
 「多维尔有个人，报上提到他，你多半看见了，名叫马克西拉。巴西的一个阔咖啡园主。」
 「那个赌棍？」对方诧异道，迪格比点了点头。
 「我碰巧知道，马克西拉近来日子很不好过：一个礼拜里输掉了将近两千万法郎，而这还远不是他全部的亏空。他在埃克斯赌过，又在圣塞巴斯蒂安赌过，我看他的处境已经相当狼狈了。」
-「可他不至于破产，」比利亚摇着头说，「你说的是哪一位，我知道。嗐，他阔得跟克罗伊斯似的！你派我去勒阿弗尔那回，我见过他的游艇。好一条船，值二十五万呢。他在巴西有几百平方英里的咖啡园——
+「可他不至于破产，」比利亚摇着头说，「你说的是哪一位，我知道。嗐，他阔得跟克罗伊斯似的！你派我去勒阿弗尔那回，我见过他的游艇。好一条船，值二十五万呢。他在巴西有几百平方英里的咖啡园——」
 
 ===Original===
 “I know all about that,” said Digby impatiently. “The point is, that for the moment he is very short of money. Now, do not ask me any questions, Villa: accept my word.”
@@ -6861,7 +6855,7 @@ He had other preparations to make. Masters received an order to prepare two smal
 「明白了。」比利亚说。
 「无论如何，绝不能让马克西拉知道买主是我，」迪格比接着说，「你既可以说是自己买船——以一位阔气的古巴种植园主的身份——也可以说是替一位不露面的朋友买的。我一上船，自会安排法子稳住船长和船员。你今夜就动身去多维尔。」
 他还有别的准备要料理。马斯特斯接到的命令是收拾出两间小屋，置办床铺被褥；这道吩咐叫他大惊失色。
-「别跟我啰唆，」迪格比恼了，「去布里斯托尔，随便哪座城里都行，把床买好，用汽车运出来。花多少钱我不管。再买一方地毯，给地板铺上。」
+「别跟我啰唆，」迪格比恼了，「去布里斯托尔，随便哪座城里都行，把床买好，用汽车运出来。花多少钱我不管。再买一方地毯，给地板铺上。」他随手往那人手里抛去一沓钞票，马斯特斯一辈子没见过这么多钱，惊骇之下险些失手掉在地上。
 
 ## XXXI / 三十一
 
@@ -6874,7 +6868,7 @@ Digby nodded.
 
 ===Chinese===
 迪格比·格罗特乘车回到伦敦，赶回格罗夫纳广场时正好赶上晚饭。他匆匆用了一餐，便上楼回房换衣服。
-他经过尤妮丝住的房间，只见杰克逊正坐在门前一把椅子上。
+他经过尤妮斯住的房间，只见杰克逊正坐在门前一把椅子上。
 「她老实着呢，」那人咧嘴一笑，「窗户全上了窗板、加了挂锁，我也跟她讲明了：她要是不想我来『友好拜访』，就得放规矩些。」
 迪格比点了点头。
 「我母亲呢——那只小盒子你给她了？」
@@ -6942,8 +6936,6 @@ She had not the remotest idea that he was disposing of her property.
 她压根不知道他正在变卖她的产业。
 「就不能等明早再签吗？」她央求道，「我的手抖得厉害。」
 「现在就签。」他几乎是吼出来的。她从命了。
-
----
 
 ===Original===
 The Northern Land Syndicate was but one branch of a great finance corporation, and had been called into existence to acquire the Danton properties.
@@ -7161,7 +7153,7 @@ The frown cleared away from his face as he read the telegram for the second time
 
 > 「已以十一万二千镑购得皮亚里戈号（Pealigo）。船正开往埃文茅斯。我携船长乘机回来。九点赴格罗夫纳。」
 
-电报读到第二遍，他脸上的阴云散了；思忖之间，一抹微笑点亮了他那张蜡黄的脸。他想的是尤妮丝。眼下的处境，倒也并非全无补偿。
+电报读到第二遍，他脸上的阴云散了；思忖之间，一抹微笑点亮了他那张蜡黄的脸。他想的是尤妮斯。眼下的处境，倒也并非全无补偿。
 
 ## XXXII / 三十二
 
@@ -7409,7 +7401,7 @@ She saw something bright and glittering in his hand and terror took possession o
 She felt a sudden pricking sensation in her arm and tried to pull it away, but her arm was held as by a vice.
 
 ===Chinese===
-一分钟后，他出现在尤妮斯·韦尔登的房间里。「我要你。」他说。他眼里有一种阴狠的神色，吓得姑娘不由自主地朝后缩，那股恐惧她怎么也压制不住。「亲爱的，」他带着他那种笑容说道，「你用不着害怕，你的朋友们正在破门进宅，不出半个钟头你就自由了。我打算对你做的事，是让你陷入这样一种状态：在我脱身离开这座房子之前，你没法作证告发我。不，我不是要杀你，」他几乎笑了出来，「如果你头脑不够清醒，想不明白我为什么要走这一步，那你就是个傻子——而你并不是傻子，尤妮丝。」
+一分钟后，他出现在尤妮斯·韦尔登的房间里。「我要你。」他说。他眼里有一种阴狠的神色，吓得姑娘不由自主地朝后缩，那股恐惧她怎么也压制不住。「亲爱的，」他带着他那种笑容说道，「你用不着害怕，你的朋友们正在破门进宅，不出半个钟头你就自由了。我打算对你做的事，是让你陷入这样一种状态：在我脱身离开这座房子之前，你没法作证告发我。不，我不是要杀你，」他几乎笑了出来，「如果你头脑不够清醒，想不明白我为什么要走这一步，那你就是个傻子——而你并不是傻子，尤妮斯。」
 
 她看见他手里有一样亮闪闪的东西，恐惧顿时攫住了她。
 
@@ -7418,8 +7410,6 @@ She felt a sudden pricking sensation in her arm and tried to pull it away, but h
 「你要是敢弄出一点声响，」他把脸直逼到她面前，「你这辈子到最后一天都会后悔。」
 
 她感到胳膊上猝然一刺，想把胳膊抽回来，可它像被老虎钳夹住了似的，动弹不得。
-
----
 
 ===Original===
 “There. It wasn’t very painful, was it?”
@@ -7447,8 +7437,6 @@ She was walking toward him, her hand on the little puncture the needle had made,
 
 「再过几分钟我们就动身。」迪格比说，特意在「我们」两个字上加重了语气。
 
----
-
 ===Original===
 But even this she did not resent. She had fallen into a curious placid condition of mind which was characterized by the difficulty, amounting to an impossibility, of remembering what happened the previous minute. All she could do was to sit down on the edge of a chair, nursing her arm. She knew it hurt her, and yet she was conscious of no hurt. It was a curious impersonal sensation she had. To her, Digby Groat had no significance. He was a somebody whom she neither liked nor disliked. It was all very strange and pleasant.
 
@@ -7465,9 +7453,7 @@ He led her to the basement and through a door which communicated with a garage. 
 
 他领她下到地下室，穿过一扇与车库相通的门。那不是他停放自己汽车的车库——迪格比为何把车停在离家那么远的地方，吉姆常常百思不得其解。眼前唯一的车是一辆带篷的厢式货车，就是寻常商人送货用的那种。
 
-「上车。」迪格比说。尤妮丝带着一丝古怪的微笑照办了。
-
----
+「上车。」迪格比说。尤妮斯带着一丝古怪的微笑照办了。
 
 ===Original===
 She was under the influence of that admixture of morphine and hyacin, which destroyed all memory and will.
@@ -7487,8 +7473,6 @@ There was not the slightest suspicion of hurry on his part. He descended from hi
 
 他身上没有半点匆忙的影子。他从驾驶座上下来，关上库门落了锁，点起一支烟斗，然后爬上车，让小货车朝贝斯沃特路（Bayswater Road）方向开去。
 
----
-
 ===Original===
 He stopped only at the petrol station to take aboard a fair supply of spirit, and then he went on, still at a leisurely pace, passing through the outlying suburbs, until he came to the long road leading from Staines to Ascot. Here he stopped and got down.
 
@@ -7505,13 +7489,11 @@ She screwed up her face a little at the pain and again fondled her arm.
 
 他从口袋里掏出那只扁扁的小盒子，给玻璃管重新灌好药液，然后掀开车后的帆布帘朝里看。
 
-尤妮丝坐在车厢里，背抵着车帮，脑袋瞌睡似的一点一点。她抬起头来，一脸茫然。
+尤妮斯坐在车厢里，背抵着车帮，脑袋瞌睡似的一点一点。她抬起头来，一脸茫然。
 
 「不会疼的。」迪格比说。针头又一次扎进她的胳膊，活塞一推到底。
 
 疼得她微微皱起脸，又抚摸起自己的胳膊来。
-
----
 
 ===Original===
 “That hurt,” she said simply.
@@ -7539,8 +7521,6 @@ Digby nodded in a friendly way to the policeman.
 
 「走吧。」巡佐说，懒得费事往这辆厢式货车里瞧上一眼——车身漆着一家体面的伦敦家具商行的名号。
 
----
-
 ===Original===
 Digby breathed quickly. He must not risk another encounter. There would be a second barrier at the cross roads, where he intended turning. He must go back to London, he thought, the police would not stop a London-bound car. He turned into a secondary road and reached the main Bath road passing another barrier, where, as he had expected, the police did not challenge him, though they were holding up a string of vehicles going in the other direction. There were half a dozen places to which he could take her, but the safest was a garage he had hired at the back of a block of buildings in Paddington. The garage had been useful to the Thirteen, but had not been utilized for the greater part of a year, though he had sent Jackson frequently to superintend the cleaning.
 
@@ -7554,8 +7534,6 @@ Digby had one fad and it had served him well before. It was to be invaluable now
 雨点开始落下来时，他到了伦敦西部。样样都对他有利。车库所在的那条马厩巷空无一人，等隔壁车库的人好奇得走出来看是谁时，他早已打开库门把车倒了进去。
 
 迪格比有个癖好，从前就屡屡派上用场，如今更是要派上大用场了。多年以前他就坚持：每一座房子、每一个房间，哪怕只是间储藏室，装的锁都必须能被他的万能钥匙打开。
-
----
 
 ===Original===
 He half led, half lifted the girl from the car, and she sighed wearily, for she was stiff and tired.
@@ -7574,8 +7552,6 @@ Though it had not been dusted for the best part of a month, the room overlooking
 那间俯临马厩巷的房间虽说大半个月没掸过灰尘，却收拾得整洁，家具也算舒适。他先拉下厚重的遮帘，才在这个房间里点上煤气灯，然后给她号了号脉，看了看她的眼睛。
 
 「我看，你这状态就行了。」他微笑着说。「你必须在这儿等我回来。我去弄点吃的。」
-
----
 
 ===Original===
 “Yes,” she answered.
@@ -7599,8 +7575,6 @@ He had brought in cold meat, a loaf of bread, butter and cheese. He supplemented
 
 他买来了冷肉、一条面包、黄油和奶酪，又给这顿盛宴添了两杯水，是从小洗涤间里接来的。
 
----
-
 ===Original===
 Suddenly she put down her knife and fork.
 
@@ -7618,8 +7592,6 @@ The back room was a bedroom. He watched her whilst she unfastened her shoes and 
 这下更好，迪格比想。她这下该睡了。
 
 里间是间卧室。他看着她解开鞋子、松开裙腰，然后躺下。她叹了口气，翻了个身，还没等他绕到床的另一头看清她的脸，就已经睡熟了。
-
----
 
 ===Original===
 Digby Groat smoked for a long time over his simple meal. The girl was wholly in his power, but she could wait. A much more vital matter absorbed his attention. He himself had reached the possibility which he had long foreseen and provided against. It was not a pleasant situation, he thought, and found relief for his mind by concentrating his thoughts upon the lovely ranch in Brazil, on which, with average luck, he would spend the remainder of his days.
@@ -7669,8 +7641,6 @@ Lady Mary was silent for a long while, then:
 
 「我想，眼下这个时刻，我或许可以把关于蓝手的一些事讲给你们听。」她说。
 
----
-
 ===Original===
 
 “Will it assist us?” asked Jim, turning quickly.
@@ -7691,8 +7661,6 @@ There was a long silence which neither of the men broke.
 
 随后是长长的沉默，两个男人谁也没有打破。
 
----
-
 ===Original===
 
 “I was married at a very early age, as you know.” She nodded to Salter. “My father was a very poor nobleman with one daughter and no sons, and he found it not only difficult to keep up the mortgaged estates which he had inherited, but to make both ends meet even though he was living in the most modest way. Then he met Jonathan Danton’s father, and between the two they fixed up a marriage between myself and Jonathan. I never met him until a week before my wedding-day. He was a cold, hard man, very much like his father, just to a fault, proud and stiff-necked, and to his natural hardness of demeanour was added the fretfulness due to an affected heart, which eventually killed him.
@@ -7707,9 +7675,7 @@ There was a long silence which neither of the men broke.
 
 「我的婚姻生活并不幸福。我渴求的体恤，始终无人给我。以他偌大的家财，本可以让我过得快活，可从一开始他就似乎对我怀着猜疑；我常常想，他恨我，是因为我属于他素来口称鄙夷的那个阶层。女儿出世时，我以为他对我的态度总会有所转变，可非但没有，反倒每况愈下。
 
-「我见过他姐姐简·格罗特，也隐隐约约晓得她名声上沾着一桩丑闻。乔纳森从不谈这件事，但他父亲在世时厌恶简，不许她踏进自家门槛一步。乔纳森没有这层成见。他对她和那个西班牙人埃斯特雷梅达私奔出逃的事一无所知，其中情由我也是出于偶然才得知。
-
----
+「我见过他妹妹简·格罗特，也隐隐约约晓得她名声上沾着一桩丑闻。乔纳森从不谈这件事，但他父亲在世时厌恶简，不许她踏进自家门槛一步。乔纳森没有这层成见。他对她和那个西班牙人埃斯特雷梅达私奔出逃的事一无所知，其中情由我也是出于偶然才得知。
 
 ===Original===
 
@@ -7731,8 +7697,6 @@ There was a long silence which neither of the men broke.
 
 「『我吃一点点吗啡。』她答道，『别大惊小怪，玛丽。你要是有我这些烦心事，再拖着一个像我这样的小恶魔要照看，你也会吃药的！』
 
----
-
 ===Original===
 
 “But that was not her worst weakness, from my point of view. What that was I learnt after my husband sailed to America on business.
@@ -7748,8 +7712,6 @@ There was a long silence which neither of the men broke.
 「多萝西那时七八个月大，是个健壮漂亮、人见人爱的孩子，我丈夫以他那冷峻执拗的方式疼爱着她。一天早晨，我正梳妆，简走进我的房间，为来得这样早道歉，问我可愿陪她去买东西。她那副欢天喜地的模样，我便知道她又吞下了几粒那种小药丸；恰好那天上午我闲着无事，便应承下来。我们逛了好几家商店，最后到了克莱尼（Clayneys）——布朗普顿路上的那家大百货商场。我注意到简几乎没买什么东西，但这并未让我觉得反常，因为简的吝啬是出了名的，何况我想她手头也并不宽裕。我不认得克莱尼，从前从没进过那家店。鉴于后来的事态，这一交代必不可少。忽然，我们正穿过丝绸部，简一脸惊惶地转向我，压着嗓子对我说：『把这个藏到什么地方去。』
 
 「不等我出言劝阻，她已把一样东西塞进了我皮手筒的里头。那天天气严寒，我正带着那种枕头似的大皮手筒——那一年它风行一时。东西刚塞进去，就有人在我肩上轻轻一拍。我回头一看，是个外表体面的男子，他厉声说道：『麻烦你跟我到经理室走一趟。』
-
----
 
 ===Original===
 
@@ -7775,8 +7737,6 @@ There was a long silence which neither of the men broke.
 
 「『你必须去，你必须去；这会伤透乔纳森的心，何况若是我上了法庭，他倒要怪罪你。快。』她压低嗓音，飞快地说了下去。『我认得帕丁顿的治安法官，我这就去找他，把事情原原本本招认下来。明天你一过堂，就会被开释。玛丽，这件事你必须依我，你必须！』
 
----
-
 ===Original===
 
 “To cut a long story short, the manager came back and, summoning a policeman, gave me into custody. I neither denied my crime nor in any way implicated Jane. I found afterwards that she explained to the proprietor that she was a distant relation of mine and she had met me in the shop by accident. How can I depict the horror of that night spent in a police-court cell? In my folly I even thanked God that my name had not been given. The next morning I came before the magistrate, and did not doubt that Jane had kept her word. There was nobody in the court who knew me. I was brought up under the name of Madge Benson and the elderly man from Clayneys went into the witness-box and made his statement. He said that his firm had been losing considerable quantities through shoplifting, and that he had every reason to believe I was an old hand.
@@ -7796,8 +7756,6 @@ There was a long silence which neither of the men broke.
 「『近来这种事情实在太多了，』他说，『我要拿你做个儆戒。你将被投入监狱，服一个月苦役。』
 
 「法庭、法官、人群，一切人和物仿佛都淡出了；等我醒过神来，我已坐在一间牢房里，狱卒的妻子正往我牙缝里灌水。简出卖了我。她说会去找治安法官，那是撒谎；可她最重的罪孽，那时还没有犯下。
-
----
 
 ===Original===
 
@@ -7819,8 +7777,6 @@ There was a long silence which neither of the men broke.
 
 「我的手是蓝的。」玛丽小姐苦涩地说。「这只蓝手，从此成了这个女人一手造成的不公的象征。
 
----
-
 ===Original===
 
 “I did not reproach her. I was too depressed, too broken to taunt her with her meanness and treachery. But she promised eagerly that she would tell my husband the truth, and told me that the baby was being taken care of, and that she had sent it with her own maid to Margate. She would have kept the baby at her own house, she said, and probably with truth, but she feared the people, seeing the baby, would wonder where I was. If the baby was out of town, I too might be out of town.
@@ -7835,9 +7791,7 @@ There was a long silence which neither of the men broke.
 
 「接着便发生了那场可怕的意外，让我认定我的心肝宝贝惨遭横死。简·格罗特看出了这桩死亡带给她的好处。她用某种见不得人的手段探知了我丈夫遗嘱的条款，而那些条款我当时一无所知。多萝西一没，她便跑到他那里，说我因入店行窃被捕定了罪，又说本该由我守护的孩子被丢给一个漫不经心的女仆照管，已经死了。
 
-「这个打击要了乔纳森的命。他姐姐离开他之后，人们发现他死在书房里。出狱前一天，我收到简的一封便函，把发生的事直言不讳地告诉了我。她丝毫没有设法委婉地向我透露爱女夭亡的噩耗。整封信就是存心要在我身上激起那致命的效果，一如她的消息在可怜的乔纳森身上激起的一样。所幸我还有些钱，还有伦敦城里的那份产业——那是我丈夫一时慷慨赠予我的，我敢说他后来无时无刻不在懊悔。依我父亲的提议，我把这些折成了一家有限公司，股份由我父亲的律师持有，至今仍在他手里。
-
----
+「这个打击要了乔纳森的命。他妹妹离开他之后，人们发现他死在书房里。出狱前一天，我收到简的一封便函，把发生的事直言不讳地告诉了我。她丝毫没有设法委婉地向我透露爱女夭亡的噩耗。整封信就是存心要在我身上激起那致命的效果，一如她的消息在可怜的乔纳森身上激起的一样。所幸我还有些钱，还有伦敦城里的那份产业——那是我丈夫一时慷慨赠予我的，我敢说他后来无时无刻不在懊悔。依我父亲的提议，我把这些折成了一家有限公司，股份由我父亲的律师持有，至今仍在他手里。
 
 ===Original===
 
@@ -7871,8 +7825,6 @@ But where was she? She got off the bed, and, staggering across the room, she pul
 
 可她到底是在哪儿？她下了床，摇摇晃晃地穿过房间，把遮光帘拉到一旁。窗外是一排排灰扑扑的楼房背面。这么说，她还在伦敦。只有伦敦才拿得出这样的景致。她试着开门——门锁着，她转动把手时，听见外面传来脚步声。
 
----
-
 ===Original===
 “Good morning,” said Digby Groat, unlocking the door.
 
@@ -7894,8 +7846,6 @@ He was looking at her with a keen professional eye. The effect of the drug had n
 「就算我告诉你在哪儿，你也不会明白到哪儿去。」迪格比冷冷地说。「至于你为什么跟着我，理由应当是明摆着的。识相点儿，吃早饭吧。」
 
 他正用行家特有的锐利目光打量她。他注意到药力尚未消退，她多半不会给他添多大的乱子。
-
----
 
 ===Original===
 Her throat was parched and she was ravenously hungry. She sipped at the coffee he had made, and all the time her eyes did not leave his.
@@ -7919,8 +7869,6 @@ He smiled.
 
 「不大可能。」他讥诮地说，「你那位朋友斯蒂尔——」
 
----
-
 ===Original===
 “Is he there?” she cried eagerly, clasping her hands. “Oh, tell me, please.”
 
@@ -7938,8 +7886,6 @@ Digby saw the gesture and could almost read her thoughts. How lovely she was, he
 她这才开始明白自己的处境。迪格比逃走了，还把她一并带走。她怎么会跟他走呢？她想。他一定是给她下了药！而且——她记起了那支皮下注射针，不由自主地揉了揉胳膊。
 
 迪格比看见了这动作，几乎能读出她的心思。她多可爱啊，他暗想。天底下没有第二个女人，在经历了昨天那一切之后，还能像她这样，在清冷的早晨睁着一双明眸，容颜毫无瑕疵。他记得，清晨的光线一向待她宽厚。她那双温柔眼睛里的光亮未曾稍减，肌肤的莹澈也不见半点污损。她是一件叫人心喜的宝物，看着就叫人愉悦——就连他这个不轻易为单纯姿色所动的鉴美行家，也不能不觉得悦目。
-
----
 
 ===Original===
 “Eunice,” he said, “I am going to marry you.”
@@ -7959,8 +7905,6 @@ Digby saw the gesture and could almost read her thoughts. How lovely she was, he
 
 「我不嫁。」她坚定地答道，「随你怎么威吓，也改变不了我的心意。」
 
----
-
 ===Original===
 His eyes did not leave hers.
 
@@ -7979,8 +7923,6 @@ She made no reply, but he saw her colour change.
 
 「现在听清楚，亲爱的，咱们把话一次说完。我非娶你不可，这是板上钉钉的事。你要么答应成婚，要么承担后果——那后果是什么，你自己心里有数。」
 
----
-
 ===Original===
 She had risen to her feet and was looking down at him, and in her eyes was a contempt which would have wilted any other man than he.
 
@@ -7998,8 +7940,6 @@ She turned to leave the room, but he was at the door before her and pulled her a
 她转身要出房去，他却抢在她前头到了门口，猛地把她一条胳膊拽向自己。
 
 「你要是敢喊，」他说，「我就掐死你。」
-
----
 
 ===Original===
 She looked at him with contempt.
@@ -8022,8 +7962,6 @@ For the first time, he was afraid. She had touched him on a sensitive point—hi
 「我要是出了什么事，」她用几不可闻的声音说，「我就当着你的面自尽，用你的什么凶器。」她的声音渐渐低微下去，他望着她。
 
 他头一回害怕了。她触到了他的痛处——他自身的安危。她知道了。他望着药力催动下她脸上的血色忽隐忽现，心里纳闷：是谁把这念头灌进她脑子里去的？而她是干得出来的！这么一想，他冒汗了。她方才满可以就在这儿动手，那他就永远说不清自己没杀她了。
-
----
 
 ===Original===
 “Phew!” said Digby Groat, and wiped his forehead.
@@ -8067,8 +8005,6 @@ Digby nodded. Bronson was an army aviator who had left the service under a cloud
 
 「布朗森会在拉格比城外一块田野里等着。我吩咐他假装作了一次误降。」
 
----
-
 ===Original===
 “Good,” said Digby. “Now you understand that I shall be travelling north in the disguise of an old woman. A car must be waiting a mile short of the station and Fuentes must reach the line with a red hand-lamp and signal the train to stop. When it stops he can clear and by that time I shall be well away. I know Rugby well and this sketch-map will tell you everything.” He handed a sheet of paper to Villa. “The car must be waiting at the end of the lane marked ‘B’ on the plan—the house—is it in good condition?”
 
@@ -8079,15 +8015,13 @@ Digby nodded. Bronson was an army aviator who had left the service under a cloud
 “What about Bronson?”
 
 ===Chinese===
-「好，」迪格比说，「现在你要明白，我将扮成一个老太太北上车。一辆汽车必须在离车站还有一英里的地方候着，富恩特斯得提着红色手提信号灯到铁路边，打信号叫火车停下。车一停他就可以抽身走人，到那时我早已去得远了。拉格比这地方我很熟，这张草图会把一切都告诉你。」他把一页纸递给比利亚。「汽车必须停在图上标着『B』的那条小巷尽头——那座房子——状况还好吗？」
+「好，」迪格比说，「现在你要明白，我将扮成一个老太太北上。一辆汽车必须在离车站还有一英里的地方候着，富恩特斯得提着红色手提信号灯到铁路边，打信号叫火车停下。车一停他就可以抽身走人，到那时我早已去得远了。拉格比这地方我很熟，这张草图会把一切都告诉你。」他把一页纸递给比利亚。「汽车必须停在图上标着『B』的那条小巷尽头——那座房子——状况还好吗？」
 
 「那块地上倒有一座房子，」比利亚说，「不过是个快塌的破烂架子。」
 
 「再破也破不过肯尼特庄园，」迪格比说，「那正好太合适了。你可以把那姑娘在那儿扣一整夜，第二天早晨再把她带到肯尼特庄园来。我会到场接应。明天下午，就在日落之前，我们就做最后一次飞行，飞往海边。」
 
 「那布朗森怎么办？」
-
----
 
 ===Original===
 “Bronson will have to be settled with,” said Digby, “but you can leave that to me.”
@@ -8107,8 +8041,6 @@ He had his own views about Bronson which it was not expedient at the moment to d
 
 「这也留给我好了，」迪格比皱着眉说。「你何必这么好奇？我只告诉你一句：我打算把那辆车接上手，连夜赶路。」
 
----
-
 ===Original===
 “Why not take the girl by the car?” demanded the persistent Villa.
 
@@ -8127,8 +8059,6 @@ He had his own views about Bronson which it was not expedient at the moment to d
 
 「钱就在这儿，」迪格比拍拍腰间说，「你没有理由抱怨。要办的事还多着呢——咱们这场历险，最凶险的还在后头。」
 
----
-
 ===Original===
 For Eunice Weldon the worst was, for the moment, a splitting headache which made it an agony to lift her head from the pillow. She seemed to have passed through the day in a condition which was neither wakefulness nor sleep. She tried to remember what had happened and where she was, but the effort was so painful that she was content to lie with her throbbing head, glad that she was left alone. Several times the thought of Digby Groat came through her mind, but she was so inexplicably confused with Jim Steele that she could not separate the two personalities.
 
@@ -8142,8 +8072,6 @@ At last it became so unendurable that she groaned, and a voice near her—an anx
 她身在何处，既不知道，也不在乎。她躺着，安安静静——这就够使她满足了。有一回她觉出右臂上一阵尖锐的刺痛，不久想必又睡着了，醒来时头痛如锥刺火烙，仿佛有人正把烧红的钉子一根根钉进她的脑袋。
 
 终于痛得再难忍受，她呻吟出声，身旁响起一个声音——她觉得是个焦灼的声音——说道：
-
----
 
 ===Original===
 “Have you any pain?”
@@ -8171,8 +8099,6 @@ She swallowed a bitter draught and made a grimace of distaste.
 
 「真难喝。」她说。
 
----
-
 ===Original===
 “Don’t talk,” said the voice. Digby was seriously alarmed at the condition in which he found her when he had returned from a visit of reconnaissance. Her colour was bad, her breathing difficult and her pulse almost imperceptible. He had feared this, and yet he must continue his “treatment.”
 
@@ -8191,8 +8117,6 @@ Digby heaved a sigh of relief and went back to his work. It was very pleasant wo
 
 迪格比如释重负地舒了口气，回去干他的活计。这活计于他实在愉快：桌上摆满一小包一小包五千元面额的美国金币券——十三匪帮的款项他已顺利提了出来，统统换成了美国钱。他可不想到了巴西，手里攥着一沓因号码已被通报而无处兑现的英国钞票。
 
----
-
 ===Original===
 His work finished, he strapped the belt about his waist and proceeded leisurely to prepare for the journey. A grey wig changed the appearance of his face, but he was not relying upon that disguise. Locking the door, he stripped himself of his clothes and began to dress deliberately and carefully.
 
@@ -8206,8 +8130,6 @@ It was nearly eight o’clock that night when Eunice returned to consciousness. 
 那天夜里快八点钟，尤妮斯才回过神来。除了一种怎么也解不了的干渴，她倒没有别的苦楚。洗脸架上点着一盏小油灯，屋里光线昏暗；她从床边桌上那杯水里急切地喝了个痛快，随后头一眼惹她注目的，是搭在椅背上的一件银纱晚礼服，美丽极了。接着她看见枕头旁别着一张卡片。那灰色，同她和迪格比初识那阵子收到的不完全一样——迪格比在当地文具店里没能配到十足相像的颜色，可他把黑衣神秘女人传递警讯所用的那种印刷体笔迹，模仿得一丝不差。姑娘读着卡片上的信息，先是茫然不解，继而心口狂跳：有了这张卡片，她自觉安全有了着落。
 
 > 「穿上你在这里找得到的衣服。只要你毫不质疑地服从我，我就保你免遭一场不体面的下场。我会来叫你，但你绝不可同我说话。我们要到北边去，好逃脱迪格比·格罗特。」
-
----
 
 ===Original===
 The message was signed with a rough drawing of the Blue Hand.
@@ -8227,8 +8149,6 @@ She forgot her raging thirst, almost forgot her weakness, as with trembling hand
 
 「幸好吉姆看不见你这副模样，尤妮斯·韦尔登。」她自语道。一想到吉姆，她便如服了一剂补药，如受了一记鞭策。
 
----
-
 ===Original===
 Her man! How she had hurt him. She stopped suddenly in the act of brushing her hair. She remembered their last interview. Jim said she was the daughter of Lady Mary Danton! It couldn’t be true, and yet Jim had said it, and that gave it authority beyond question. She stared at her reflection, and then the effort of thought made her head whirl again and she sat down.
 
@@ -8239,15 +8159,13 @@ Her man! How she had hurt him. She stopped suddenly in the act of brushing her h
 The door opened but the visitor did not enter, and she saw, standing on the little landing, a woman in black, heavily veiled, who beckoned to her to follow. She rose unsteadily and moved towards her.
 
 ===Chinese===
-他的人！她伤他伤得多深啊。梳发的手蓦地停住了。她想起他们最后一次会面。吉姆说，她是玛丽·丹顿小姐的女儿！这不可能是真的，可这话是吉姆说的，便不容置疑地有了分量。她怔怔地望着镜中的自己，一番思索又搅得她头晕目眩，只得坐下来。
+她的男人！她伤他伤得多深啊。梳发的手蓦地停住了。她想起他们最后一次会面。吉姆说，她是玛丽·丹顿小姐的女儿！这不可能是真的，可这话是吉姆说的，便不容置疑地有了分量。她怔怔地望着镜中的自己，一番思索又搅得她头晕目眩，只得坐下来。
 
 「不能想，不能想，」她喃喃自语，可种种念头和疑虑、问题和猜测，还是一齐朝她涌来。玛丽·丹顿小姐是她的母亲！她就是到过吉姆公寓的那个女人。门上响起叩门声，她一惊。是迪格比·格罗特？是把她弄到这儿来的迪格比？
 
 「进来。」她有气无力地说。
 
 门开了，来人却没有进门。她看见小楼梯口站着个黑衣女人，罩着厚厚的面纱，正招手唤她跟上。她摇摇晃晃地站起身，朝她走去。
-
----
 
 ===Original===
 “Where are we going?” she asked, and then, “Thank you, thank you a thousand times, for all you are doing for me!”
@@ -8267,8 +8185,6 @@ It was a dark night; rain was falling heavily and the mews was deserted except f
 
 「不许问话。」她低声道，「你外套上有顶兜帽，拉起来罩住头。」
 
----
-
 ===Original===
 What did it mean? Eunice wondered.
 
@@ -8286,8 +8202,6 @@ Lady Mary, in her restlessness, had come to Euston to supplement the watch of th
 留心十一点四十五分北行班车的那两个人，见一个穿晚礼服的姑娘由一位服丧的妇人陪着，坐进一节包订的车厢，并不觉得有什么蹊跷。这班车很受那些临行前想看一场戏的伦敦游客欢迎；月台上守望的侦探，专打量每一个有女伴同行的男人，对这晚礼服姑娘和（在他们想来）她的母亲毫不在意。倘若她不是这身装束，他们或许还会看得更仔细些——迪格比·格罗特深谙人性，是个中高手。
 
 玛丽小姐心神不定，也赶到尤斯顿来补侦探们的守望不足；就在尤妮斯入座之前，她刚把一节节车厢连同车里的人挨个检视过一遍。
-
----
 
 ===Original===
 “Sit in the corner,” whispered the “woman,” “and do not look at the platform. I am afraid Groat will be on the lookout for me.”
@@ -8307,8 +8221,6 @@ The girl obeyed and Lady Mary, walking back, seeing the young girl in evening dr
 
 「如今条条大路都有人盯守，」玛丽小姐平静地说，「他们休想从陆路出伦敦。」
 
----
-
 ===Original===
 At the moment the train, with a shrill whistle, began to move slowly out of the station.
 
@@ -8326,8 +8238,6 @@ Eunice turned her head to the platform and then with a cry, started up.
 尤妮斯转头望向月台，随即一声惊呼，霍地站了起来。
 
 「哎呀，哎呀，」她失声狂喊，「那不是范恩太太——玛丽小姐吗！我的母亲！」
-
----
 
 ===Original===
 Another instant, and she was dragged back to her seat, and a hateful voice hissed in her ear:
@@ -8377,8 +8287,6 @@ Jim was sitting in his room, his head in his hands, when the telephone bell rang
 
 电话铃响的时候，吉姆正坐在自己房里，双手抱着头。他恹恹地起身去接电话。是玛丽小姐打来的。
 
----
-
 ===Original===
 
 “Eunice is on the northern train that has just left the station,” she said, speaking rapidly. “We are trying to stop it at Willesden, but I am afraid it will be impossible. Oh, for God’s sake do something, Jim!”
@@ -8399,8 +8307,6 @@ He dropped the receiver, threw open the door and ran downstairs. In that moment 
 
 他撂下听筒，一把推开门，冲下楼去。就在那一刻，他拿定了主意。他脑际电光石火般闪回一个晴朗的午后：那天尤妮斯依在他身旁，两人看着一个胆大包天的小男孩，攀着一条横跨铁道、连通两侧的电报线，把自己一点点荡过了线路。他一头扎进院子；翻上墙头时，他听见了火车在隧道里轰隆轰隆的声响。
 
----
-
 ===Original===
 
 It would be moving slowly because the gradient was a stiff one. From which tunnel would it emerge? There were two black openings and it might be from either. He must risk that, he thought, and reaching up for a telegraph wire, swung himself over the coping. The wires would be strong enough to hold a boy. Would they support him? He felt them sagging and heard an ominous creak from the post which was in the courtyard, but he must risk that too. Hand over hand he went, and presently he saw with consternation the gleam of a light from the farther tunnel. In frantic haste he pulled himself across. There was no time for caution. The engine, labouring heavily, had passed before he came above the line. Now he was over the white-topped carriages, and his legs were curled up to avoid contact with them. He let go and dropped on his foot. The movement of the carriage threw him down and he all but fell over the side, but gripping to a ventilator, he managed to scramble to his knees.
@@ -8416,8 +8322,6 @@ He realized, when they came out again into the open, that it was raining, and ra
 他刚跪起身，就看见了前方的危险：火车正驶进第二条隧道。他只来得及整个人平趴在车顶上，紧跟着就被满隧道的硫磺烟气熏得几乎窒息。他没上错车——这一点他趴在那儿喘着咳着也确信无疑——只是等司机开始提速，就得拿出全部的力气，才守得住身上这个位置。
 
 等火车再度冲出隧道、来到露天，他才发觉天上下着雨，而且下得很凶。不消几分钟他就湿了个透，可他咬紧牙关，死死抓住那险处不放。玛丽小姐能在威利斯登拦下这趟火车吗？等火车一阵风似的掠过那座枢纽站、车速一分钟快过一分钟时，答案便揭晓了。
-
----
 
 ===Original===
 
@@ -8435,8 +8339,6 @@ It seemed a century before there came from the darkness ahead a bewildering tang
 
 仿佛过了一整个世纪，前方黑暗里才乱纷纷地亮起一团红红绿绿的灯光。快到拉格比了，火车已经在减速。忽然，它异常急促地停了下来，吉姆一下被甩脱了抓握。他慌乱中猛抓最近的通风器，却抓了个空，咚的一声摔下陡峭的路堤，一连翻滚了好几滚……再一转眼，他扑通一声落进了水里。
 
----
-
 ===Original===
 
 The journey had been one of terror for Eunice Danton. She understood now the trick that had been played upon her. Digby Groat had known she would never leave willingly and had feared to use his dope lest her appearance betrayed him. He had guessed that in his disguise of the woman in black she would obey him instantly, and now she began to understand why he had chosen evening dress for her.
@@ -8452,8 +8354,6 @@ He had drawn the blinds of the carriage and was smoking a cigarette.
 「你要把我带到哪儿去？」她问。
 
 他已拉上车厢的遮帘，正抽着一支烟。
-
----
 
 ===Original===
 
@@ -8471,8 +8371,6 @@ There was only one carriage on the train which was not a corridor car, and Digby
 
 「这天气真够呛的。」他一边重新放下遮帘一边说。「好了，尤妮斯，做个明白事理的姑娘吧。比起嫁给我来，还有更糟的事会落到你头上呢。」
 
----
-
 ===Original===
 
 “I should like to know what they were,” said Eunice calmly. The effect of the drug had almost worn off and she was near to her normal self.
@@ -8488,8 +8386,6 @@ There was only one carriage on the train which was not a corridor car, and Digby
 「我早跟你说过，」迪格比朝天花板吐出一个烟圈，「要是你自己的想象力给不出一个更坏的选项，那你就是个少见的蠢丫头——可你并不蠢。」他顿了顿。突然，他换了腔调，把烟卷扔到地上，走过来在她身边坐下。「我要你，尤妮斯。」他说，声音发颤，眼睛像两颗炽燃的星。「你不明白我非要你不可？不明白你是我少不了的人？如今没有你，我活不下去。我宁可看着你死，我自己也陪着死，也不会把你交到吉姆·斯蒂尔手里，交到任何男人手里。」他的胳膊搂着她，脸凑得那么近，她能觉出他急促的呼吸扑在自己脸颊上。「你明白吗？」他压低声音说。「我宁可看着你死。这个选项，留给你自己细细掂量。」
 
 「还有比死更糟的事。」
-
----
 
 ===Original===
 
@@ -8507,8 +8403,6 @@ She feared him more now in his grotesque woman garb, with that smile of his play
 
 他这会儿一身怪诞的女人装束，薄唇上挂着那丝笑意，比先前他把她搂在怀里、滚烫的吻雨点般落满她一脸时，更叫她害怕。可怕的，是那双黑眼睛后面那颗头脑——那颗冷静、工于心计的头脑，把这场绑架筹划得如此周密，以致她做梦也没疑心自己中了圈套——吓住她的是这个。他眼下打的什么算盘？她暗自思忖。他要从拉格比脱身，又安排下了什么法子？他不会不知道，那儿的站务人员正在等着搜他。
 
----
-
 ===Original===
 
 Lady Mary had seen her and recognized her and would have telegraphed to the officials to search the train. The thought of Lady Mary started a new line of speculation. Her mother! That beautiful woman of whom she had been jealous. A smile dawned on her face, a smile of sheer joy and happiness, and Digby Groat, watching her, wondered what was the cause.
@@ -8524,8 +8418,6 @@ She puzzled him more than he puzzled her.
 她让他捉摸不透，胜过他让她捉摸不透。
 
 「你笑什么？」他好奇地问。她抬眼看他，笑容从脸上敛去。「你在想着到了拉格比就会有人来救你。」他打趣道。
-
----
 
 ===Original===
 
@@ -8546,8 +8438,6 @@ He looked at her.
 「别用那个，别用那个。」她哀求道。「求求你别那样。」
 
 他望着她。
-
----
 
 ===Original===
 
@@ -8597,8 +8487,6 @@ She breathed more freely when she saw the little black case dropped into the bag
 
 「快出来。」他咬牙切齿地说，「别忘了你答应过我。」
 
----
-
 ===Original===
 With difficulty she lowered herself in the darkness and his arm supported her as she dropped to the permanent way. Still clutching her arm, they stumbled and slid down the steep embankment and came presently to a field of high grass. Her shoes and stockings were sodden by the rain which was falling more heavily than ever, and she could scarcely keep her feet, but the hand that gripped her arm did not relax, nor did its owner hesitate. He seemed to know the way they were going, though to the girl it was impossible to see a yard before her.
 
@@ -8621,8 +8509,6 @@ Once Digby stopped and listened. He heard nothing but the patter of the rain and
 
 「我敢赌咒，方才明明听见有人在泥里吧唧吧唧地走。」迪格比说，「走吧，车就在那儿。」
 
----
-
 ===Original===
 She caught the faint glimmer of a light and immediately afterwards they left the rough and soggy fields and reached the hard road, where walking was something more of a pleasure.
 
@@ -8640,8 +8526,6 @@ The distance they had traversed was not far. They came from the side-lane on to 
 他们走的这段路并不远。从一条岔道上了大路，路旁停着一辆封闭式轿车，迪格比把她塞进车里，低声跟司机交代了几句，也跟着钻了进去。
 
 「呸，这该死的雨。」他说，随即又笑着补了一句：「倒也不该抱怨，它一向帮了我大忙。」
-
----
 
 ===Original===
 Suddenly there was a gleam of light in the car. He had switched on a small electric lamp.
@@ -8669,8 +8553,6 @@ He did not reply to this, but sat huddled in a corner of the car, as it ran alon
 
 他没接这话，只缩在车厢一角，任车子沿着漆黑的乡间公路疾驶。
 
----
-
 ===Original===
 They must have been travelling for a quarter of an hour when the car stopped before a small house and Digby jumped out. She would have followed him, but he stopped her.
 
@@ -8692,8 +8574,6 @@ He lifted her in his arms; it would have been foolish of her to have made resist
 「对我来说很有必要。」他打断她，「我可不想让你那双只穿长袜的脚印留在路边。」
 
 他把她拦腰抱起；她若反抗未免愚蠢，只得由他抱着，直到他在一条石头走廊里把她放下。这幢房子里透着一股潮湿发霉的气味。
-
----
 
 ===Original===
 “Is there a fire here?” He spoke over his shoulders to the chauffeur.
@@ -8717,8 +8597,6 @@ She was in a very little better case, but she did not trouble to think about her
 
 她的情形也只强得有限，可她顾不上想自己、想什么仪容。她冷得发抖，往炉火跟前挪了挪，把冻僵的双手伸向火苗。
 
----
-
 ===Original===
 Digby went out. She heard him still speaking in his low mumbling voice, but the man who replied was obviously not the chauffeur, though his voice seemed to have a faintly familiar ring. She wondered where she had heard it before, and after awhile she identified its possessor. It was the voice of the man whom she and Jim had met coming down the steps of the house in Grosvenor Square.
 
@@ -8737,8 +8615,6 @@ He pointed to a bed which was in the corner of the room.
 
 他指了指屋角的一张床。
 
----
-
 ===Original===
 “We have no towels, but if you care to forgo your night’s sleep, or sleep in blankets, you can use the sheets to dry yourself,” he said.
 
@@ -8756,8 +8632,6 @@ She made no reply to this, and waited until he had gone out of the room before s
 「我就喜欢你这副样子。」他赞叹道，「吸引我的，正是你这份胆气，你身上那股邪劲。你要是那种哭哭啼啼、动辄一惊一乍的小姐，我早就跟你了结了。正因为我要摧折你那份可恶的傲气，也因为你肯跟我较量一番，你才跟所有别的女人不同，比她们都高出一头。」
 
 她没有答话，等他出了屋，才去找法子闩门。看来看去，唯一的办法只有把椅子抵在门把底下。她照办了，随即飞快脱下湿衣，照迪格比出的主意，拿床单擦干了身子。
-
----
 
 ===Original===
 The windows were shuttered and barred. The room itself, except for the bed and the chair, was unfurnished and dilapidated. The paper was hanging in folds from the damp walls, and the under part of the grate was filled with the ashes of fires that had burnt years before, and the smell of decay almost nauseated her.
@@ -8784,8 +8658,6 @@ Her principal hope lay in her﻿—her mother. How difficult that word was to sa
 「什么也不要。」她答道，退回了屋里。没用了，没用了，她痛苦地想，只能等着看明天会带来什么。
 
 她最大的指望，落在她——她的母亲身上。这个词说出口有多难！而要把那个名字，同她在吉姆·斯蒂尔公寓里见到的那位雍容贵妇对上号，就更是难上加难——一提起那个名字，她眼前浮现的，是南非那位面容和善的女人，一个把母亲的本分尽到了十足的女人。
-
----
 
 ===Original===
 She lay down, not intending to sleep, but the warmth of the room and her own tiredness made her doze. It seemed she had not slept more than a few minutes when she woke to find Villa standing by her side with a huge cup of cocoa in his hand.
@@ -8837,8 +8709,6 @@ In the old days of the war, his comrades of the Scout Squadron used to tick off 
 
 「紧跟在我身边。」迪格比说。
 
----
-
 ===Original===
 “I will,” muttered Jim, and walked cautiously in the direction where he had heard the voice, but there was nobody in sight. The train, which had been stationary on the embankment above—he had forgotten the train—began to move, and in the rumble of its wheels, any sound might well be drowned.
 
@@ -8861,8 +8731,6 @@ He was a magnificent athlete and he had, too, the intangible gift of class, that
 
 他是顶呱呱的运动健将，还有一种无形的「上品」天赋——那种难以衡量的气质，正是它把伟大的赛马与寻常的良驹区分开来。这番奔跑一举两得：松开了抽紧的肌肉，暖和了冻透的身子，又让头脑清明起来。跑了不到十分钟，他就已经忘了：不过一个钟头之内，他先是在火车顶上险些摔个粉身碎骨，又差点闷死在池塘的烂泥深处。
 
----
-
 ===Original===
 On, on, without either slackening or increasing his pace, the same steady lop-lopping stride that had broken the heart of the Oxford crack when he had brought victory to the light-blue side at Queen’s Park.
 
@@ -8880,8 +8748,6 @@ He saw the house at last and went forward with greater caution, as he heard a ma
 它方才为什么停下？他纳闷着，放慢步子改成行走。也许是轮胎出了毛病。要不然，他们可能在哪座宅子歇过脚——迪格比·格罗特在全国各地有数不清的落脚点。
 
 他终于望见了那座宅子，正要加倍小心地上前，忽听得一个男人在问几点钟。
-
----
 
 ===Original===
 He did not recognize either Villa or Bronson, for though he had heard Villa speak, he had no very keen recollection of the fact. “What to do?” murmured Jim.
@@ -8905,8 +8771,6 @@ In a little while a low voice called:
 
 「布朗森！」吉姆心想，「这名字可得记牢！」
 
----
-
 ===Original===
 The man turned and walked quickly back to the house, and the two talked in a tone so low that not a syllable reached Jim.
 
@@ -8928,8 +8792,6 @@ At the risk of discovery he must hear more, and crept up to the house. There was
 「我才不睡。」那个被称做布朗森的人说，「我宁可整夜守着机器。反正我也睡不着。」
 
 「什么机器？」吉姆暗自纳闷，「这儿还有另一辆汽车？」
-
----
 
 ===Original===
 “Will the boss get there tonight?” asked Villa.
@@ -8953,8 +8815,6 @@ Both Villa and Bronson were smoking now and the fragrance of the former man’s 
 
 「她不会闹事吧，比利亚先生？」布朗森问。
 
----
-
 ===Original===
 “Trouble?” Villa laughed. “Not she. She’ll be frightened to death. I don’t suppose she’s ever been in an aeroplane before.”
 
@@ -8977,8 +8837,6 @@ Then you’re a bad man, thought Jim, to whom an aeroplane was a living, palpita
 
 那你可是个作孽的家伙，吉姆想——在他眼里，飞机是活生生、有脉搏的生命。这么说，尤妮斯就在这里，他们要用飞机把她运到什么地方去。他该怎么办？时间还够赶回拉格比报警，可是——
 
----
-
 ===Original===
 “Where is Fuentes?” asked Bronson. “Mr. G. said he would be here.”
 
@@ -8996,8 +8854,6 @@ Villa struck a match to start a new cigar and in its light Jim had a momentary g
 富恩特斯也在局中，他折回拉格比的打算就此泡汤。不过话说回来，那个警觉的富恩特斯先前竟放他过来了——虽说富恩特斯所在的位置，多半比他冒头出来的那截路更靠近拉格比。天黑里他们未必能用飞机把姑娘运走，可谁知道迪格比·格罗特留没留下什么吩咐，万一有人动手来救，该把她如何发落？他决定就在近处守候，明知希望渺茫，还是盼着能有个骑车的巡警经过。
 
 比利亚划了根火柴点新雪茄，火光一闪，吉姆把那两人瞄了一眼。布朗森穿着一身标准飞行装：皮上衣齐到胯部，两条腿裹在皮马裤和长筒靴里。他跟我个头相仿，吉姆想，一个主意在他脑子里渐渐成形。这场历险竟会这样收场！吉姆平生几乎从没这么兴奋过。
-
----
 
 ===Original===
 Presently Villa yawned.
@@ -9021,8 +8877,6 @@ To the north were the white lights of the railway sidings and workshops; to the 
 
 「你要敢出声，你这贼养的！」吉姆说，「我就把你的脸轰烂！听明白了没有？」
 
----
-
 ===Original===
 “Yes,” muttered the man, shivering with fright.
 
@@ -9039,13 +8893,11 @@ Jim’s left hand gripped his collar. The automatic pistol under his nose was al
 
 吉姆左手揪住他的衣领。顶在鼻子底下的自动手枪明摆着没跑，费利克斯·布朗森——这个生性多惧、唯独上天吓不倒的家伙——就此威风扫地，彻底降服。
 
-「那辆『巴士』在哪儿？」吉姆悄声问。
+「那架『巴士』在哪儿？」吉姆悄声问。
 
 「宅子后面的田野里。」那人用同样的低声答道，「你要干什么？你是谁？你是怎么过来的——」
 
 「少问这么多。」吉姆说，「前头带路——不走那边。」那人正要转身从宅子边上绕过去。
-
----
 
 ===Original===
 “I shall have to climb the fence if I don’t go that way,” said Bronson sullenly.
@@ -9064,8 +8916,6 @@ They walked across the field, and presently Jim saw a graceful outline against t
 两人穿过田野，不多时，吉姆望见黑暗的天幕上现出一个优美的轮廓。
 
 「现在，把你的衣裳脱了。」他不容分说。
-
----
 
 ===Original===
 “What do you mean?” demanded the startled Bronson. “I can’t undress here!”
@@ -9088,8 +8938,6 @@ In the darkness Bronson utilized an opportunity that he had already considered. 
 「别扔草地上。」吉姆说，「我正缺件干衣裳穿。」
 
 黑暗里，布朗森使出了他早已盘算好的一个机会。他的手悄悄摸向皮马裤的臀袋，还没等碰到目标，吉姆已经一把攥住，猛地把他拧了个转身——猫的能耐，吉姆身上可不止九条命这一样。
-
----
 
 ===Original===
 “Let me see that lethal weapon. Good,” said Jim, and flung his own to the grass. “I am afraid mine is slightly damaged, but I’ll swear that yours is in good trim. Now, off with those leggings and boots.”
@@ -9250,8 +9098,6 @@ Jim waited until the broad strap was buckled about the girl’s waist, and then 
 「给小姐把带子系上。」他顶着引擎的轰鸣喊道。比利亚点点头，爬进了机身——以他那样一副身量，动作敏捷得出奇。
 
 吉姆直等到那条宽皮带在姑娘腰间扣牢，这才把引擎放到全速。这地面起飞再理想不过，飞机平稳地掠过草地，一秒快似一秒。接着吉姆把杆轻轻一推，压下升降舵，姑娘突然发觉颠簸停了，一切能察觉的运动都终止了。侦察机已经腾空而起。
-
----
 
 ===Original===
 Eunice had never flown in an aeroplane before, and for a moment she forgot her perilous position in the fascination of her new and wonderful experience. The machine did not seem to leave the earth. Rather it appeared as though the earth suddenly receded from the aeroplane and was sinking slowly away from them. She had a wonderful feeling of exhilaration as the powerful Scout shot through the air at a hundred miles an hour, rising higher and higher as it circled above the field it had left, a manoeuvre which set Villa wondering, for Bronson should have known the way back to Kennett Hall without bothering to find his landmark.
@@ -9581,7 +9427,7 @@ She made no reply.
 
 「你们把吉姆带到哪儿去了？你们把他怎么了？」她问，一双睁大的眼睛直盯着他。此刻那里面已没有半分惧意。他曾对她说过，他在她身上看见了魔鬼。如今这魔鬼已全然醒了。
 
-「我们把你那位年轻朋友送到一个稳妥的地方去了。」迪格比说，「今天早上出了什么事，尤妮丝？」
+「我们把你那位年轻朋友送到一个稳妥的地方去了。」迪格比说，「今天早上出了什么事，尤妮斯？」
 
 她不作声。
 
@@ -9771,7 +9617,7 @@ An hour passed, and then the door was snapped open and Digby came in, followed b
 ===Chinese===
 一个钟头过去了，房门忽然啪地推开，迪格比走了进来，身后跟着一个人——一见来人，吉姆便咧嘴笑了。是布朗森，穿着吉姆的衣服，看上去滑稽可笑：那衣服比他的身量足足大了两号。
 
-「他们把你看穿了，是吧，布朗森！」他轻声笑道。「瞧，我如今成了原先的你，过不了多久也会有人把我看穿，然后今年之内某一天，我就要到达特穆尔去探望你，看看你混得怎么样。达特穆尔可是个好地方，监狱里最舒服的莫过于『B』区——中央供暖、煤气、热水管直通牢房，除了网球场，现代化便利设施一应俱全——」
+「他们发现你了，是吧，布朗森！」他轻声笑道。「瞧，我如今成了原先的你，过不了多久也会有人发现我，然后今年之内某一天，我就要到达特穆尔去探望你，看看你混得怎么样。达特穆尔可是个好地方，监狱里最舒服的莫过于『B』区——中央供暖、煤气、热水管直通牢房，除了网球场，现代化便利设施一应俱全——」
 
 「比利亚在哪儿？」迪格比问。
 
@@ -9883,7 +9729,7 @@ She did not reply.
 
 这人走后，迪格比去看他的第二号囚徒，只见她正在那间为「安全」起见把她关进去的屋子里来回踱步。
 
-「这趟空中旅行你还满意吗，尤妮丝？」他装出一副和颜悦色问道。
+「这趟空中旅行你还满意吗，尤妮斯？」他装出一副和颜悦色问道。
 
 她没有答话。
 
@@ -9979,7 +9825,7 @@ He turned to the girl, glaring at her.
 
 他转向姑娘，恶狠狠地瞪着她。
 
-「我们今夜就走，尤妮丝！今夜你我之间就把账算清！」
+「我们今夜就走，尤妮斯！今夜你我之间就把账算清！」
 
 ## XLIII / 四十三
 
@@ -10205,7 +10051,7 @@ Jim uttered a cry.
 
 「不亲手抓住迪格比·格罗特，我怕是再也睡不成了。你在报上看到的是什么来着？再给我讲一遍。他们是怎么认出那是比利亚的？」
 
-「凭他口袋里的一张收据。」索尔特答道。「看来比利亚多半是替迪格比·格罗特出面，从巴西赌徒马克西拉（Maxilla）手里买下了他的游艇「皮亚里戈号」——」
+「凭他口袋里的一张收据。」索尔特答道。「看来比利亚多半是替迪格比·格罗特出面，从巴西赌徒马克西拉（Maxilla）手里买下了他的游艇『皮亚里戈号』——」
 
 吉姆叫出了声。
 
@@ -10267,7 +10113,7 @@ The knowledge that Digby Groat would eventually be brought to justice did not co
 
 律师打电话的当口，吉姆匆匆吃了一餐。这一连串的奔忙拖垮了他，绝望沉甸甸地压在心头。
 
-即便明知迪格比·格罗特终有一天会被绳之以法，也不能给他丝毫安慰。只要尤妮丝能逃过这一劫，哪怕眼睁睁看着迪格比远走高飞，他也心甘情愿，绝不会抬一根手指去拦。就算那人脱身之际连姑娘的财产一并卷走，他也不会计较。可尤妮丝此刻正攥在那恶人手里，这个念头令他无法忍受。
+即便明知迪格比·格罗特终有一天会被绳之以法，也不能给他丝毫安慰。只要尤妮斯能逃过这一劫，哪怕眼睁睁看着迪格比远走高飞，他也心甘情愿，绝不会抬一根手指去拦。就算那人脱身之际连姑娘的财产一并卷走，他也不会计较。可尤妮斯此刻正攥在那恶人手里，这个念头令他无法忍受。
 
 ===Original===
 He was invited by the local police-sergeant to step across to the little lockup to interview the man Masters, who was under arrest, and as Mr. Salter had not finished telephoning, he crossed the village street and found the dour man in a condition of abject misery.
@@ -10343,8 +10189,6 @@ Jim smiled a little sadly.
 
 「这案子一直就压在我们大家鼻子底下，巡佐，我们这些人，瞎得比你还厉害呢！」
 
----
-
 ===Original===
 The threat of a renewed dose of the drug had been sufficient to make Eunice acquiescent. Resistance, she knew, was useless. Digby could easily overpower her for long enough to jab his devilish needle into her arm.
 
@@ -10357,7 +10201,7 @@ Time was pressing and it would be easier to make his escape if the girl did not 
 The propeller was ticking slowly round when they climbed into the fuselage.
 
 ===Chinese===
-再挨一针那种药的威胁，已足以叫尤妮丝屈服。她知道反抗是无用的：迪格比不费什么力气就能按住她，腾出工夫把那支魔鬼似的针头扎进她的胳膊。
+再挨一针那种药的威胁，已足以叫尤妮斯屈服。她知道反抗是无用的：迪格比不费什么力气就能按住她，腾出工夫把那支魔鬼似的针头扎进她的胳膊。
 
 起初她挣扎过，针尖头一下刺进去时她尖叫了一声。吉姆听见的就是那一声尖叫。
 
@@ -11091,7 +10935,7 @@ Her hopes sunk, but evidently he had something more to say.
 ===Chinese===
 「夫人，」他开口了，那口音简直难以描摹，「我是个穷水手，干着这份玩命的营生，一个月才挣两百个可怜的米尔雷伊斯。可是穷，再加上出身卑——」他顿了顿，用了个葡萄牙语词说「出身」——她大致猜出了意思——「这并不等于我没有心肝。」他猛捶自己的胸口。「我对伤害女性女人家，怀有一种天生的 *repugnancio*——嫌恶！」
 
-她正猜下面是什么：他是不是要开个价钱，把主人卖了她？若是这样，她乐于应承。可他接下来的话，把刚涌上她心头的希望又浇灭了。
+她正猜下面是什么：他是不是要开个价钱，把主人卖给她？若是这样，她乐于应承。可他接下来的话，把刚涌上她心头的希望又浇灭了。
 
 「我的朋友格罗特，」他说，「是我的主人。我必须服从他的命令。他说『去卡利奥』，或者去里约热内卢，我就得去。」
 
@@ -11247,7 +11091,7 @@ She felt herself slipping from consciousness; the very horror of his caresses fr
 
 她听见外间的门开了又关上，便倚着黄铜床柱支撑身子——她的勇气已经快到尽头。得睡一觉了，她想，可先得把外间的门锁好。门厅那扇门上有锁，这点她先前没留意。她刚出舱房门走了不到两步，一条胳膊便拦腰抱住了她，把她向后按去，一只手死死攥住她还握着枪的手腕。他一拧，把枪摔在地上，转眼间她已落在他怀里。
 
-「你当我走了」——他抱起仍在挣扎的她，把她抱回答厅。「我要看看你，」他喘息道，「看你的脸，你那双光彩夺目的眼睛，你那张美妙的嘴，尤妮斯。」他将嘴唇压上她的唇；一阵狂吻，密密地盖满她的脸颊、她的脖颈、她的眼睛。
+「你当我走了」——他抱起仍在挣扎的她，把她抱回大厅。「我要看看你，」他喘息道，「看你的脸，你那双光彩夺目的眼睛，你那张美妙的嘴，尤妮斯。」他将嘴唇压上她的唇；一阵狂吻，密密地盖满她的脸颊、她的脖颈、她的眼睛。
 
 她感到自己的意识正在溜走；他那爱抚本身令人毛骨悚然的恐怖，冻结并麻痹了她挣扎的意志。她只能呆望着近在咫尺的那双眼睛，像被毒蛇慑人的目光迷住了一般。
 
@@ -11540,8 +11384,6 @@ He waited, never doubting that he would learn it was some small merchant vessel.
 他等着，深信不疑对方会报出某条小商船的名号。耳机里呜地一响，接着：
 
 「*P*-*e*-*a*-*l*-*i*-*g*-*o*，」对方答道。
-
----
 
 ===Original===
 Digby had gone forward to see what the men were doing who were swung over the side. He was delighted to discover that they were painting out the word *Pealigo* and were substituting *Malaga*.

@@ -166,8 +166,9 @@ How Bently regained the Residency was a matter he was unable to explain except b
 He sent orders for the Raja’s retainers to appear at the Residency for an investigation, which eventually led to a thorough exploration of the temple. By another entrance the bottom of the abyss was gained, and sundry relics discovered there proved how the Raja had relieved himself of the undesirable presence of those who had interfered with his dubious proceedings.
 
 ===Chinese===
+
 稍一查看，本特利便确信王公与那名拉杰普特人都已无法再在人间为自己的叛逆作任何交代了；而他的呼喊无人回应，可见猛虎出乎意料地折返时，王公的扈从们早已脚底抹油、溜之大吉。如此一来，王公与那拉杰普特人便落得手无寸铁，独自面对这头猛兽。
 
 本特利究竟怎样回到官邸，除了凭本能之外他自己也说不清，但等他赶进院子时，天已大亮。于是他当机立断。
 
-他传令王公的扈从们到官邸受审，这场调查最终引向了对神庙的一次彻底勘查。众人经由另一入口下到了深渊底部，在那里发现的一些零碎遗物，恰好证实了王公是如何“摆脱”那些碍手碍脚、干扰其可疑勾当之人——他所用的，正是这种不留活口的方法。
+他传令王公的扈从们到官邸受审，这场调查最终引向了对神庙的一次彻底勘查。众人经由另一入口下到了深渊底部，在那里发现的一些零碎遗物，恰好证实了王公究竟是如何“摆脱”那些碍手碍脚、干扰其可疑勾当之人的。

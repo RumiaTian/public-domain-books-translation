@@ -40,8 +40,6 @@ So, as soon as they spaced out, there was a party. After that, they settled down
 
 于是，起航刚毕便开了一场酒会。酒会过后，他们安下心来，着手筹划亚巴顿之战（Battle of Abaddon）。
 
----
-
 ===Original===
 
 There was no Battle of Abaddon.
@@ -94,8 +92,6 @@ Dunnan had gone, but they knew whither, and where to find him. The conquest of M
 
 邓南走了，可他们知道他去了何方，也知道到哪里去找他。对马杜克的征服，已进入最后阶段。
 
----
-
 ===Original===
 
 Marduk was on the other side of the sun from Abaddon with ninety-five million miles﻿—close, but not inconveniently so, Trask thought﻿—to spare. Guatt Kirbey and the Mardukan astrogator who was helping him made it within a light-minute. The Mardukan thought that was fine; Kirbey didn’t. The last microjump was aimed at the Moon of Marduk, which was plainly visible in the telescopic screen. They came out within a light-second and a half, which Kirbey admitted was reasonably close. As soon as the screens cleared, they saw that they weren’t too late. The Moon of Marduk was under fire and firing back.
@@ -112,7 +108,7 @@ He waited ten seconds, and was about to start again, when the screen flickered. 
 
 对方一定有探测，他知道对方探到的是什么——十六处撕裂时空结构的畸变，十六艘飞船在正常连续体中骤然现身。他身旁的本特里克开着一方屏幕；屏幕还是一片乳白，他正对着一部无线手提话机讲话。
 
-「西蒙·本特里克，马杜克护国亲王，呼叫月球基地。」接着，他把自己的屏蔽频率组合慢慢重复了两遍。「回话，月球基地；我是护国亲王西蒙·本特里克。」
+「西蒙·本特里克，马杜克护国亲王，呼叫月球基地。」接着，他把自己的屏幕编码组合慢慢重复了两遍。「回话，月球基地；我是护国亲王西蒙·本特里克。」
 
 他等了十秒钟，正要重新呼叫，屏幕忽地一闪。出现在屏幕上的人佩戴着马杜克海军准将的徽记。他早该刮脸了，却咧着嘴笑得欢。本特里克叫着他的名字打招呼。
 
@@ -156,7 +152,7 @@ Dunnan’s ground-fighters would be in control of Malverton. By now, the odds we
 
 ===Chinese===
 
-可怜的掌柜米基尔。本特里克正说着：「我也但愿如此。」特拉斯克在心里附和。月球基地的这位准将还在往下讲：
+可怜的米基尔掌柜。本特里克正说着：「我也但愿如此。」特拉斯克在心里附和。月球基地的这位准将还在往下讲：
 
 「你走后不出一百个小时，我们又收拾了两艘叛变的马杜克王家海军（R.M.N.）舰只。」他一一报出舰名。「还收拾了邓南的一艘船，*「福尔图娜号」*。我们把马尔弗顿海军船厂轰上了天。南极海军基地他们还在用，但其中好大一块也被我们敲掉了。我们收拾了*「诚实霍里斯号」*。他们两度试图在我们这里登陆，折了两艘船。八百小时前，邓南舰队的其余五艘船同他们会合了。他们趁马尔弗顿转到背对我们的一侧时，在城里实施了登陆。马坎宣布，它们是从贸易星球前来投奔他的王家海军部队。我想地面上的民众把这套说辞囫囵吞下去了。他还宣布，他们的指挥官邓南上将，执掌了人民武装力量。」
 
@@ -180,8 +176,6 @@ The four that had been circling Moonbase broke orbit and started toward the reli
 
 「好吧，我们只好把我们所有的坏鸡蛋都收进一只篮子里了，」他说。「要设法在他们合流之后，尽快下手打击。」
 
----
-
 ===Original===
 
 The computers began chuckling again. The serving-robots were doing a rush business in hot coffee. Prince Bentrik’s son, sitting beside his father, had stopped being Ruthless Ravary the Demon of the Spaceways and was a very young officer going into his first space battle, more scared and at the same time happier than he had ever been in his short life. Captain Garravay of the *Vindex* was making signal to the other ships from Gimli: “*Royal Navy; smash the traitors first!*” He could understand and sympathize, even if he couldn’t approve of putting personal ahead of tactical considerations, and made a quick sealed-beam call to Harkaman to be prepared to plug any holes they left in formation if they broke away in search of vengeance. He also ordered the *Black Star* and the *Sun Goddess* to shepherd the lightly armed and troop-crammed Gilgamesh freighter out of danger. The two clumps of Dunnan-Makann ships were converging rapidly, and Alvyn Karffard was screaming into a phone to somebody to get more speed.
@@ -192,7 +186,7 @@ Another ship blew up somewhere, and then another. He heard somebody say, “Ther
 
 ===Chinese===
 
-计算机又咯咯作响起来。服务机器人的热咖啡生意应接不暇。本特里克亲王的儿子坐在父亲身旁，已经不再是『星航魔王无情拉瓦里』（Ruthless Ravary the Demon of the Spaceways），而是一个初上太空战阵的年轻军官，比他短短一生中任何时候都更害怕，也比任何时候都更快活。*「捍卫者号」*的加拉维船长正向吉姆利来的各舰发出信号：『王家海军——先砸烂叛徒！』他能够理解，也心存体谅，尽管他不赞成把私人恩怨摆在战术考量之前；他飞快地用密闭波束定向呼通哈卡曼，嘱咐他做好准备：一旦那些舰只脱离队形去寻仇，便补上它们留下的窟窿。他还下令*「黑星号」*和*「太阳女神号」*护住那艘轻装备、塞满兵员的吉尔伽美什货船，让它避开危险。邓南—马坎的两股舰群正在迅速靠拢，阿尔文·卡法德冲着话机向什么人嘶喊，要再挤出些速度来。
+计算机又咯咯作响起来。服务机器人的热咖啡生意应接不暇。本特里克亲王的儿子坐在父亲身旁，已经不再是「星航魔王无情拉瓦里」（Ruthless Ravary the Demon of the Spaceways），而是一个初上太空战阵的年轻军官，比他短短一生中任何时候都更害怕，也比任何时候都更快活。*「捍卫者号」*的加拉维船长正向吉姆利来的各舰发出信号：「王家海军——先砸烂叛徒！」他能够理解，也心存体谅，尽管他不赞成把私人恩怨摆在战术考量之前；他飞快地用密闭波束定向呼通哈卡曼，嘱咐他做好准备：一旦那些舰只脱离队形去寻仇，便补上它们留下的窟窿。他还下令*「黑星号」*和*「太阳女神号」*护住那艘轻装备、塞满兵员的吉尔伽美什货船，让它避开危险。邓南—马坎的两股舰群正在迅速靠拢，阿尔文·卡法德冲着话机向什么人嘶喊，要再挤出些速度来。
 
 相距一千英里时，导弹开始成群射出；四艘一群、五艘一群的两股敌舰，彼此等距，离盟军舰队也等距，各据一个正逐秒缩小的三角形的三个顶点。首批遭到拦截的导弹燃起火球，从各自一闪即灭的白色光种里扩展开来。战损显示板上一盏红灯闪起。一艘敌舰中了弹。*「弗拉维娅王后号」*的舰长出现在一方屏幕上，报告座舰遭重创。三艘漆着马杜克龙与行星徽记的战舰疯狂地互相盘旋纠缠，在屏幕上看来彼此相距不过略逾手枪射程；其中两艘朝第三艘猛轰，第三艘拼命还击。第三艘炸了，有人通过屏幕扬声器高喊：「报销一个叛徒！」
 

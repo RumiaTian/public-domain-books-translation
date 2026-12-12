@@ -7,6 +7,6 @@ Jimmy
 
 ===Chinese===
 
-III
+三
 
 吉米

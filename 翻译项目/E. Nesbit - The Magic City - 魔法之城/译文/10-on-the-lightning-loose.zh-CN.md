@@ -46,7 +46,7 @@ And before they went to bed he had told her all about everything.
 
 「在布鲁塞尔。那封电报还没到呢。」
 
-「时间这种事我搞不懂，」菲利普斩钉截铁地说，「永远也搞不懂。我说海伦，我正要去找「闪电自由号」（the Lightning Loose），驾着它来一场发现之旅，找露西去。」
+「时间这种事我搞不懂，」菲利普斩钉截铁地说，「永远也搞不懂。我说海伦，我正要去找『闪电自由号』（the Lightning Loose），驾着它来一场发现之旅，找露西去。」
 
 ===Original===
 “I don’t think you need,” she said; “I met a parrot on the island just before I met you and it was saying poetry to itself.”
@@ -576,7 +576,7 @@ The banquet was all that you can imagine of interesting and magnificent. And Phi
 ===Chinese===
 「坐方舟去吗？」诺亚先生问，一边把黄垫子卷起来当肘枕，倚在上面，「那我就太高兴了。」
 
-「我想，」菲利普说，「我们可以坐「闪电自由号」去。您知道，我还从来没驾驶过它呢。您觉得我*行*吗？」
+「我想，」菲利普说，「我们可以坐『闪电自由号』去。您知道，我还从来没驾驶过它呢。您觉得我*行*吗？」
 
 「您当然行。」诺亚先生说，「就算不行，露西也能教您。您那艘迷人的游艇，掌舵原理和方舟一模一样。而且在这片国土上，所有风向都是顺的。您会发现艇上给养一应俱全。我还可以补充一句：去下一件功绩的路上，大半程都能走水路——先是海，然后是河。」
 
@@ -688,7 +688,7 @@ Philip hurried out on deck, and by the light of the lamps from the cabin, gazed 
 
 「我们得退回去。」菲利普说，「我一点儿也不喜欢这样。」
 
-「不巧，」鹦鹉说，「没有掉头的余地，而且「闪电自由号」造出来就不是倒着开的。」
+「不巧，」鹦鹉说，「没有掉头的余地，而且『闪电自由号』造出来就不是倒着开的。」
 
 ===Original===
 “Oh, dear,” whispered Brenda, “I wish we hadn’t come. Dear little dogs ought to be taken comfortable care of and not be sent out on nasty ships that can’t turn back when it’s dangerous.”

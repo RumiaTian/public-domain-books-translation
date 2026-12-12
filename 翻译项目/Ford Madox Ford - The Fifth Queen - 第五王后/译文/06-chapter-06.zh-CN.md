@@ -73,7 +73,7 @@ She had felt very quickly that insults to this man would be a useless folly. He 
 
 他把这幅图景愈描愈大，仿佛那是一注只有他一人能给能收的贿赂。他语调里那种既谨慎又带教士气的东西，让她敏捷的直觉明白：他既在警告她，又在试探她，要看看她那桀骜的心性能把她带出多远。有一回他说：“王国之内必得安宁。时世实在险恶！”
 
-他继续试探她。凡与谁交谈，便要洞悉谁心底的秘密——这是他帝王术这一行的本分。
+她很快觉出，侮辱这个人纯属徒劳的蠢举。他甚至感觉不到受了辱；于是她垂下眼帘望着地面，听他说下去。
 
 
 ===Original===
@@ -88,6 +88,8 @@ Cromwell said, with a hidden and encouraging meaning, her cousin was not her onl
 “Aye, but your lordship is not so old a friend as he.”
 
 ===Chinese===
+他继续试探她。凡与谁交谈，便要洞悉谁心底的秘密——这是他帝王术这一行的本分。
+
 “那么，您那位俊俏的表兄呢？”他顿了一顿。国王已下旨要给他安插一个位置。“他去了加来可好？那边要动刀兵。”
 
 她心里明白得很，他是要探出她爱表兄爱到几分，便低声答道：“我要他留在此地。在这地方，他是我唯一的朋友。”
@@ -95,8 +97,6 @@ Cromwell said, with a hidden and encouraging meaning, her cousin was not her onl
 克伦威尔说，话里藏着一个暗中鼓舞的意味：她表兄并非她在那里唯一的朋友。
 
 “是了，可大人您终不如他那般旧交。”
-
-“不敢当。称我一声您忠心的仆人吧。”
 
 
 ===Original===
@@ -113,6 +113,8 @@ She looked at Cromwell and thanked him for the warning, “*quia spicula praevis
 “I would have you read it: *gaudia plus laetificant*,” he answered gravely.
 
 ===Chinese===
+“不敢当。称我一声您忠心的仆人吧。”
+
 “那便还有我叔祖呢。”
 
 “从诺福克那里您得不着什么朋友的益处。那是一只苦苹果，一根烂透了的、倚不得的木头。”
@@ -122,8 +124,6 @@ She looked at Cromwell and thanked him for the warning, “*quia spicula praevis
 她望着克伦威尔，为这一番告诫道谢：“*quia spicula praevisa minus laedunt*”〔预见的箭，伤人较轻〕。
 
 “我劝您把它续读下去：*gaudia plus laetificant*〔喜悦之事，更增欢愉〕。”他郑重地答道。
-
-一个手擎螺形号角的汉子突然在拱道下吹起号来，七声空洞而嗡嗡回荡的浊响，盖过了他的话音。水门那边应来一声清亮的呼哨。
 
 
 ===Original===
@@ -140,7 +140,7 @@ Cromwell’s face grew calm and contented; the King was sending to meet Anne of 
 “You know all men in the land,” she said, with fear and surprise.
 
 ===Chinese===
-克伦威尔驻足谛听；又一人上前吹了四声，再一人六声，再一人三声。每一回那呼哨都有应答。这些人吹的是大员们召唤自家游舫的信号，呼哨则表示船只整装待发、正泊在潮水道上。拱道之外的四方院里，顿时起了一片奔走、呼喝、备旗的忙乱。
+一个手擎螺形号角的汉子突然在拱道下吹起号来，七声空洞而嗡嗡回荡的浊响，盖过了他的话音。水门那边应来一声清亮的呼哨。克伦威尔驻足谛听；又一人上前吹了四声，再一人六声，再一人三声。每一回那呼哨都有应答。这些人吹的是大员们召唤自家游舫的信号，呼哨则表示船只整装待发、正泊在潮水道上。拱道之外的四方院里，顿时起了一片奔走、呼喝、备旗的忙乱。
 
 克伦威尔的脸色变得安详而满足；国王正遣人去迎克利维斯的安妮。
 
@@ -370,7 +370,7 @@ Udal muttered:
 
 她避开他责备的目光，道：
 
-“我父亲的家宅上月烧掉了；表兄卡尔佩珀就在下面的院子里。亲爱的尼克·阿德姆（Nick Ardham），带着他的琉特琴，已作为亡命之徒死在海外；费里斯爵士（Sir Ferris）在唐卡斯特（Doncaster）上了绞架——都是去年叛乱之后的事。愿一切善人祈求上帝降罚于他们！”
+“我父亲的家宅上月烧掉了；表兄卡尔佩珀就在下面的院子里。亲爱的尼克·阿德姆（Nick Ardham），带着他的鲁特琴，已作为亡命之徒死在海外；费里斯爵士（Sir Ferris）在唐卡斯特（Doncaster）上了绞架——都是去年叛乱之后的事。愿一切善人祈求上帝宽恕他们！”
 
 尤达尔喃喃道：
 

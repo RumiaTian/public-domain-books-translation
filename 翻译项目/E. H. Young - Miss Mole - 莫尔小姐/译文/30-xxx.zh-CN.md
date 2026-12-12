@@ -164,6 +164,6 @@ Robert Corder did not fail in his response. “There is no need for Ethel to dis
 “I should think it’s more than likely,” Hannah said. She glanced at the clock. “I must write a letter before I go to bed. I shall just have time to catch the post. Good night, Mr. Corder.” She hesitated and said, with the timidity he found very becoming in her, “I shall tell your daughters they must try to be as brave as you are,” but as she left the study, she was telling herself that one of his children was free and she must do what she could to secure liberty for the others.
 
 ===Chinese===
-罗伯特·科德果然不负所望地接了茬。“埃塞尔不必自寻苦恼，”他说，“这事交给我。明天我就去看斯宾塞-史密斯太太。我想，家家都有一本难念的经，往后她说不定也会推上几桩自己的。”
+罗伯特·科德果然不负所望地接了茬。“埃塞尔不必自寻苦恼，”他说，“这事交给我。明天我就去看斯宾塞-史密斯太太。我想，家家都有一本难念的经，往后她说不定也会摊上几桩自己的。”
 
 “依我看，多半免不了，”汉娜说。她瞥了一眼挂钟。“睡觉前我还得写一封信，赶邮班还来得及。晚安，科德先生。”她顿了顿，又带着那种他看她极顺眼的怯意说：“我会告诉您的两位小姐，叫她们也学一学您这样的勇敢。”可走出书房的时候，她心里正对自己念叨：他的孩子里，已经有一个得了自由，其余几个的自由，她必须尽力去成全。

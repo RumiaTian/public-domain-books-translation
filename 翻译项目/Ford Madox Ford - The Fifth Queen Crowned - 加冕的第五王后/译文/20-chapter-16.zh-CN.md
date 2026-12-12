@@ -1,4 +1,4 @@
-### III
+### III / 第三章
 
 ===Original===
 Down in the lower castle, the Archbishop was accustomed, when he undressed, to have with him neither priest nor page, but only, when he desired to converse of public matters﻿—as now he did﻿—his gentleman, Lascelles. He knelt above his kneeling-stool of black wood; he was telling his beads before a great crucifix with an ivory Son of God upon it. His chamber had bare white walls, his bed no curtains, and all the other furnishing of the room was a great black lectern whereto there was chained a huge Book of the Holy Writ that had his Preface. The tears were in his eyes as he muttered his prayers; he glanced upwards at the face of his Saviour, who looked down with a pallid, uncoloured face of ivory, the features shewing a great agony so that the mouth was opened. It was said that this image, that came from Italy, had had a face serene, before the Queen Katharine of Aragon had been put away. Then it had cried out once, and so remained ever lachrymose and in agony.

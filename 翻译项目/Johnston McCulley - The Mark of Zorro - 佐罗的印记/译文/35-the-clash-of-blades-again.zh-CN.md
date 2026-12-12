@@ -466,7 +466,7 @@ Captain Ramón could not force him to give way now. His blade seemed to be a sco
 
 猛然间，他把手枪抛上桌去，随即一个旋身，换了个方位，教那两人谁要想从角落里蹿出来夺枪，就得冒着肋间吃进一剑的险。就在那里，他扎稳脚跟，放手而战。
 
-这一下，拉蒙上尉再也逼得他不得半步。他手中剑仿佛化作了二十把，倏进倏出，只在上尉身上寻一处落点；佐罗先生急于了结这一场，好抽身离去。他知道天将破晓，唯恐哪个骑兵赶到宅子里来向总督复命。
+这一下，拉蒙上尉再也逼他退不得半步。他手中剑仿佛化作了二十把，倏进倏出，只在上尉身上寻一处落点；佐罗先生急于了结这一场，好抽身离去。他知道天将破晓，唯恐哪个骑兵赶到宅子里来向总督复命。
 
 ===Original===
 “Fight, insulter of girls!” he cried. “Fight, man who tells a falsehood to injure a noble family! Fight, coward and poltroon! Now death stares you in the face, and soon you’ll be claimed! Ha! I almost had you then! Fight, cur!”

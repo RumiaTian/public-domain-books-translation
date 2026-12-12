@@ -62,7 +62,7 @@ It was evident that the matter must be tested forthwith, and French decided that
 
 ===Chinese===
 
-此事显然必须立即查证。弗伦奇既已问过福格登先生，便决定再去走访莉齐·约翰斯顿提到过、当晚同样与会的兰开斯特医生夫妇。他们住在巴克兰路上，过了伯林家再行半英里。第二天一早，弗伦奇便登门造访。
+此事显然必须立即查证。弗伦奇既已问过福格登先生，便决定再去走访莉齐·约翰斯顿提到过、当晚同样与会的兰开斯特博士夫妇。他们住在巴克兰路上，过了伯林家再行半英里。第二天一早，弗伦奇便登门造访。
 
 ===Original===
 
@@ -70,7 +70,7 @@ Dr. Lancaster, he had learned from Daw, was a newcomer to the town, a young LL.
 
 ===Chinese===
 
-他从道口中得知，兰开斯特医生是新近迁来本镇的，一位年轻的法律博士（LL.D.），因健康垮了而被迫弃了律师生涯。他立刻接待了弗伦奇。
+他从道口中得知，兰开斯特博士是新近迁来本镇的，一位年轻的法律博士（LL.D.），因健康垮了而被迫弃了律师生涯。他立刻接待了弗伦奇。
 
 ===Original===
 
@@ -86,7 +86,7 @@ Dr. Lancaster, he had learned from Daw, was a newcomer to the town, a young LL.
 
 ===Chinese===
 
-「我只能替自己作保，」兰开斯特医生微笑道，「我自始至终都在，兰开斯特太太肯定也一样。不过我去把她请来，您亲自问她。」
+「我只能替自己作保，」兰开斯特博士微笑道，「我自始至终都在，兰开斯特太太肯定也一样。不过我去把她请来，您亲自问她。」
 
 ===Original===
 
@@ -158,7 +158,7 @@ Dr. Lancaster, he had learned from Daw, was a newcomer to the town, a young LL.
 
 ===Chinese===
 
-「好了，兰开斯特医生，再问最后一个问题。您能告诉我，伯林太太是几点进的客厅吗？」
+「好了，兰开斯特博士，再问最后一个问题。您能告诉我，伯林太太是几点进的客厅吗？」
 
 ===Original===
 

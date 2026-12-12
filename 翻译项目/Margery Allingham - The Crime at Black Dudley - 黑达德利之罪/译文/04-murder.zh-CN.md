@@ -22,7 +22,7 @@ Nobody thought of the dagger. It seemed to have vanished completely. Abbershaw h
 By common consent everyone went to bed early. A depression had settled over the spirits of the company, and it was well before midnight when once again the great candle-ring was let down from the ceiling and the hall left again in darkness.
 
 ===Chinese===
-怀亚特正竭力纾解宾客们心头的拘谨，再三向他们保证，他叔父这种心脏病发作本不是稀罕事，并请大家尽量把方才那桩意外忘掉。
+怀亚特正竭力纾解宾客们心头的拘谨，再三向他们保证，他姑父这种心脏病发作本不是稀罕事，并请大家尽量把方才那桩意外忘掉。
 
 谁也没再想起那把匕首。它似乎已经消失得无影无踪。阿伯肖犹豫了一下，拿不准该不该提上一句，但终究决定不提，便也加入了那场无精打采、时断时续的谈话。
 
@@ -138,7 +138,7 @@ The young doctor leant forward. “That’s not all by any means,” he said. �
 
 “还让聚会照常继续？”阿伯肖傻乎乎地重复了一遍。“荒唐！”
 
-年轻医生身子前倾。“这还远远不是全部，”他说，“我弄清他们的来意之后，自然指出您是资深前辈，理应先来请教您。这话似乎把他们两个都惹恼了。老惠特比——我看他紧张得很——端起好大的架子，扯了一通什么“‘执业’医学博士（Practising M.D.s）”的浑话；可真正把我逼进难堪境地的，还是那个外国人。他用他那副黏黏糊糊、令人作呕的嗓音指出，我在这宅子里是客，这样一点小小的请求几乎无从推拒。全是蛮不讲理的欺人之谈，又僵得叫人下不来台，但到头来我还是决定，指望您深明大义、肯替我撑腰，于是……”他顿住了。
+年轻医生身子前倾。“这还远远不是全部，”他说，“我弄清他们的来意之后，自然指出您是资深前辈，理应先来请教您。这话似乎把他们两个都惹恼了。老惠特比——我看他紧张得很——端起好大的架子，扯了一通什么‘执业’医学博士（Practising M.D.s）的浑话；可真正把我逼进难堪境地的，还是那个外国人。他用他那副黏黏糊糊、令人作呕的嗓音指出，我在这宅子里是客，这样一点小小的请求几乎无从推拒。全是蛮不讲理的欺人之谈，又僵得叫人下不来台，但到头来我还是决定，指望您深明大义、肯替我撑腰，于是……”他顿住了。
 
 ===Original===
 “Did you sign?” Abbershaw said quickly.

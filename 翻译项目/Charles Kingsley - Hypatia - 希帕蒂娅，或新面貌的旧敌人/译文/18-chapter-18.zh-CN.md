@@ -16,7 +16,8 @@ Suddenly the train of his thoughts was changed perforce:—
 “The princes won’t let me knock any of these donkey-riders on the head, and seeing other people do it only makes me envious. Give me the wine-jug—curse the girl! she has run upstairs!”
 
 ===Chinese===
-我们看不见菲拉蒙的时候，他的命运又把他抛回到他那班哥特老朋友中间，他正在寻觅人生慰藉中两样要紧之物——自由，与一个妹妹。前者他当下便寻得了：在一间大堂里，几个哥特人正歪歪斜斜地或倚或卧、开怀痛饮；他缩进最挨近的一个角落，站在那里，方才的恐惧与怒火一齐忘得干干净净——满心只剩下这一个崭新的、教他魂不守舍的念头——他妹妹也许就在这座宅子里！……他抵挡不住这等甜美的痴想，便暗自揣测起来：那群花枝招展的姑娘里，究竟哪一个是她呢？只这一瞬之间，她便比天上地下一切旁物都更亲、更伟大了。是那个金发圆脸的意大利女郎？那个眉眼凌厉、甜腻腻、长着鹰钩鼻的犹太女子？那个纤巧、黝黑、眼波斜瞟的科普特女子？都不是。她和自己是雅典人。那么，是那个高高个子、懒懒散散的希腊姑娘？她那一双惺忪的眼皮底下，一点钟里总要迸出一回闪电，泄露出她那连主人自己也未尝耕耘、甚至未尝觉察的思想与感情的深渊。是她么？还是那个貌似她姐姐的？抑或是再下一个？……再不然——莫非就是佩拉吉娅本人，那其中最美、也最有罪的一个？可怕的念头！他光是这么一想，脸便涨得通红：可为什么在他心底里，这一桩偏偏又是最最情愿的假设？他猛地想起船上一个姑娘的话——说他生得与佩拉吉娅相像。怪了，从前怎么竟从未记起！必是如此了！可这一个「必」字，又悬在怎样一根纤细的线上，全由东鳞西爪的暗示与揣度编成！他要清醒些！他要等一等；他要有耐心。一个妹妹尚未寻着，说不定正在吃苦，还谈什么耐心？不可能！
+
+我们看不见菲拉蒙的时候，他的命运又把他抛回到他那班哥特老朋友中间，他正在寻觅人生慰藉中两样要紧之物——自由，与一个姐姐。前者他当下便寻得了：在一间大堂里，几个哥特人正歪歪斜斜地或倚或卧、开怀痛饮；他缩进最挨近的一个角落，站在那里，方才的恐惧与怒火一齐忘得干干净净——满心只剩下这一个崭新的、教他魂不守舍的念头——他姐姐也许就在这座宅子里！……他抵挡不住这等甜美的痴想，便暗自揣测起来：那群花枝招展的姑娘里，究竟哪一个是她呢？只这一瞬之间，她便比天上地下一切旁物都更亲、更伟大了。是那个金发圆脸的意大利女郎？那个眉眼凌厉、甜腻腻、长着鹰钩鼻的犹太女子？那个纤巧、黝黑、眼波斜瞟的科普特女子？都不是。她和自己是雅典人。那么，是那个高高个子、懒懒散散的希腊姑娘？她那一双惺忪的眼皮底下，一点钟里总要迸出一回闪电，泄露出她那连主人自己也未尝耕耘、甚至未尝觉察的思想与感情的深渊。是她么？还是那个貌似她姐姐的？抑或是再下一个？……再不然——莫非就是佩拉吉娅本人，那其中最美、也最有罪的一个？可怕的念头！他光是这么一想，脸便涨得通红：可为什么在他心底里，这一桩偏偏又是最最情愿的假设？他猛地想起船上一个姑娘的话——说他生得与佩拉吉娅相像。怪了，从前怎么竟从未记起！必是如此了！可这一个「必」字，又悬在怎样一根纤细的线上，全由东鳞西爪的暗示与揣度编成！他要清醒些！他要等一等；他要有耐心。一个姐姐尚未寻着，说不定正在吃苦，还谈什么耐心？不可能！
 
 忽然间，他那一串心思被硬生生打断了——
 
@@ -86,9 +87,10 @@ They were but just in time. The four white blood-horses were plunging and rollin
 “The craven hound!” said the Amal, stopping short. “I won’t help him!” But in an instant Wulf rushed forward, and struck right and left; the monks recoiled, and Philammon, burning to prevent so shameful a scandal to the faith to which he still clung convulsively, sprang into the chariot and caught Orestes in his arms.
 
 ===Chinese===
+
 「带上鞭子。不必拔剑。那帮无赖不配。」阿玛尔一面吆喝，一面挥舞着手中那条足有十英尺长的沉重皮鞭沿过道冲去，一把推开大门；下一刹那便被涌进来的一拥稠密的人潮撞得倒退几步——又随即，随着这哥特人借着自己体重与臂膀合力劈开一条直路，人潮又如涌进来时一般迅速退去，他每一鞭下去便撂倒一个倒霉鬼，身后紧跟着那几位可怖的伙伴。
 
-他们来得正是时候。那四匹雪白的追血骏马正跌撞翻滚、彼此践踏；俄瑞斯忒斯在战车里东倒西歪，一道鲜血顺着脸往下淌，二十双野修士的手正朝他抓来。「又是修士！」菲拉蒙心想；他认出人群里有不止一张可憎的脸，正是那个要命的夜里在区利罗院子里见过的，一股凶悍的复仇之火顿时贯遍全身。
+他们来得正是时候。那四匹雪白的纯种骏马正跌撞翻滚、彼此践踏；俄瑞斯忒斯在战车里东倒西歪，一道鲜血顺着脸往下淌，二十双野修士的手正朝他抓来。「又是修士！」菲拉蒙心想；他认出人群里有不止一张可憎的脸，正是那个要命的夜里在区利罗院子里见过的，一股凶悍的复仇之火顿时贯遍全身。
 
 「饶命啊！」那可怜的总督惨叫——「我是基督徒！我起誓我是基督徒！是阿提库主教在君士坦丁堡为我施的洗！」
 
@@ -316,7 +318,8 @@ Philammon was silent—“Why not, indeed!”
 A long silence.
 
 ===Chinese===
-两人对坐在那里约莫半个时辰，彼此偷偷打量，也许各自在心里——多半也是徒然——揣度着对方脑中在想些什么。菲拉蒙虽满心装着妹妹，却也不禁留意到这位老战士那张刀疤累累、饱经风霜的脸上笼罩着深沉的悲凉。他们初见时他所察觉的那股冷峻，如今似乎已化为一缕化不开的忧悒。他嘴角与眼角的皱纹更深了、更刀刻一般了。紧锁的双眉与突出的上唇之间，仿佛有什么隐忍不发的愠怒在暗暗地焖烧。他默然枯坐了半个时辰，下巴支在双手上，双手又支在斧柄的头上，似在深思，又似在听里头杯盘相碰的叮当声，唇角挂着一丝无声的冷笑。
+
+两人对坐在那里约莫半个时辰，彼此偷偷打量，也许各自在心里——多半也是徒然——揣度着对方脑中在想些什么。菲拉蒙虽满心装着姐姐，却也不禁留意到这位老战士那张刀疤累累、饱经风霜的脸上笼罩着深沉的悲凉。他们初见时他所察觉的那股冷峻，如今似乎已化为一缕化不开的忧悒。他嘴角与眼角的皱纹更深了、更刀刻一般了。紧锁的双眉与突出的上唇之间，仿佛有什么隐忍不发的愠怒在暗暗地焖烧。他默然枯坐了半个时辰，下巴支在双手上，双手又支在斧柄的头上，似在深思，又似在听里头杯盘相碰的叮当声，唇角挂着一丝无声的冷笑。
 
 菲拉蒙敬他年高，又敬他这份庄严的悲郁，不便先开口。终于，里头一阵比平日更响的哄笑把他惊了一跳。
 
@@ -334,7 +337,7 @@ A long silence.
 
 「那么她怎么不能把里头那位罗马理发师治好呢？」
 
-菲拉默然——「是啊，为什么不能呢！」
+菲拉蒙默然——「是啊，为什么不能呢！」
 
 「你以为她能把谁治好这毛病么？」
 
@@ -374,6 +377,7 @@ Wulf sat silent for a few minutes, while Philammon’s thoughts reverted at once
 “And what if Pelagia herself were your sister?”
 
 ===Chinese===
+
 「她是一位了不起的女子。我从没见过这样的女子，我见过的也算多了。从前有一位女预言家，住在威悉河中一个岛上——人只要看见她，哪怕她一字未吐，便恨不得四肢着地爬到她脚前，说：『来，踩着我吧；我连给你擦脚都不配。』许多武士都当真这么做了。……也许我自己从前也做过。……而这一位竟与她奇异地相像。她倒可以做一位王子的妻子呢。」
 
 菲拉蒙一怔。是什么新的情绪，竟使他对这一念头满心愤懑？
@@ -390,9 +394,9 @@ Wulf sat silent for a few minutes, while Philammon’s thoughts reverted at once
 
 「无瑕如——」菲拉蒙本要说「蒙福童贞女」——却咽了回去。这话里头有伤心的回忆。
 
-沃尔夫默坐了几分钟，菲拉蒙的心思则早已一溜烟回到了那桩如今唯一令他觉得此生可恋的新志向上去。……去找他妹妹！这一个念头在短短几个时辰里便把少年催熟成了汉子。此前他不过是风中一叶，每一个新印象的傀儡；可如今，那个多月来用这样温柔缰绳牵着他走的「境遇」，已成了他不共戴天的仇敌；他全部的精力与心计，他那一点对人、对世道的认识，都倔强而精明地奋起，为这桩新事业而战。沃尔夫于他不再是令人称奇的现象，而是一件可用的利器。方才老人口中所漏出的对佩拉吉娅在此的不满，给了少年一线突如其来的希望，他便小心翼翼地暗示：有那么一些人，是很乐意把她弄走的。沃尔夫闻弦歌而知雅意，以一连串刨根问底的话作答；菲拉蒙见坦白比狡饰更见灵验，便把今早的始末、以及阿尔塞尼乌斯半吐半露的那桩秘密，一股脑儿对他说了。随后，沃尔夫沉吟着把这事翻来覆去想了足足五分钟，才开口答道——菲拉蒙听了，又是欢喜，又是惊骇，不由得一阵战栗——
+沃尔夫默坐了几分钟，菲拉蒙的心思则早已一溜烟回到了那桩如今唯一令他觉得此生可恋的新志向上去。……去找他姐姐！这一个念头在短短几个时辰里便把少年催熟成了汉子。此前他不过是风中一叶，每一个新印象的傀儡；可如今，那个多月来用这样温柔缰绳牵着他走的「境遇」，已成了他不共戴天的仇敌；他全部的精力与心计，他那一点对人、对世道的认识，都倔强而精明地奋起，为这桩新事业而战。沃尔夫于他不再是令人称奇的现象，而是一件可用的利器。方才老人口中所漏出的对佩拉吉娅在此的不满，给了少年一线突如其来的希望，他便小心翼翼地暗示：有那么一些人，是很乐意把她弄走的。沃尔夫闻弦歌而知雅意，以一连串刨根问底的话作答；菲拉蒙见坦白比狡饰更见灵验，便把今早的始末、以及阿尔塞尼乌斯半吐半露的那桩秘密，一股脑儿对他说了。随后，沃尔夫沉吟着把这事翻来覆去想了足足五分钟，才开口答道——菲拉蒙听了，又是欢喜，又是惊骇，不由得一阵战栗——
 
-「要是佩拉吉娅本人就是你妹妹，又当如何？」
+「要是佩拉吉娅本人就是你姐姐，又当如何？」
 
 ===Original===
 Philammon was bursting forth in some passionate answer, when the old man stopped him and went on slowly, looking him through and through—
@@ -496,6 +500,7 @@ Philammon said nothing, but sat utterly aghast at an outbreak so unlike Wulf’s
 There was a kindly tone in the voice, a kindly light in the eye, which made Philammon promise to obey. He glanced one look back through the gateway as he fled, and just saw a wild whirl of Goths and girls, spinning madly round the court in the world-old Teutonic waltz; while, high above their heads, in the uplifted arms of the mighty Amal, was tossing the beautiful figure of Pelagia, tearing the garland from her floating hair to pelt the dancers with its roses. And that might be his sister! He hid his face and fled, and the gate shut out the revellers from his eyes; and it is high time that it should shut them out from ours also.
 
 ===Chinese===
+
 随即他陡然扬起声，整张脸也燃烧起狂烈的兴奋——
 
 弓弦格格响，羽箭脱手，
@@ -522,7 +527,7 @@ There was a kindly tone in the voice, a kindly light in the eye, which made Phil
 
 「再来瞧我啊，孩子！——只瞧我一个。这老战士不会害你的！」
 
-声音里有一种慈蔼，眼里有一缕柔光，叫菲拉蒙答应了要听他的话。他逃出门洞时回头一望，恰恰瞥见哥特人与姑娘们一阵狂乱的旋涡，在院中跳着那支与天地同寿的条顿华尔兹，团团飞转；而在众人头顶之上，在力大无穷的阿玛尔高举的双臂之间，佩拉吉娅那美丽的身段正被抛上抛下；她一面把飘发上的花冠扯下来，用上面的玫瑰掷打那些舞着的人。而那，也许就是他的妹妹！他捂着脸逃了出去，大门把那群狂欢之徒挡在了他的视线之外；而我们也该把这扇门关上，把他们一并挡在我们的视线之外了。
+声音里有一种慈蔼，眼里有一缕柔光，叫菲拉蒙答应了要听他的话。他逃出门洞时回头一望，恰恰瞥见哥特人与姑娘们一阵狂乱的旋涡，在院中跳着那支与天地同寿的条顿华尔兹，团团飞转；而在众人头顶之上，在力大无穷的阿玛尔高举的双臂之间，佩拉吉娅那美丽的身段正被抛上抛下；她一面把飘发上的花冠扯下来，用上面的玫瑰掷打那些舞着的人。而那，也许就是他的姐姐！他捂着脸逃了出去，大门把那群狂欢之徒挡在了他的视线之外；而我们也该把这扇门关上，把他们一并挡在我们的视线之外了。
 
 ===Original===
 Some four hours more had passed. The revellers were sleeping off their wine, and the moon shining bright and cold across the court, when Wulf came out, carrying a heavy jar of wine, followed by Smid, a goblet in each hand.
@@ -662,15 +667,16 @@ Some four hours more had passed. The revellers were sleeping off their wine, and
 “The guards might join us. I will go down to the barracks and try them, if you choose, tomorrow. I am a boon-companion with a good many of them already. But after all, Prince Wulf—of course you are always right; we all know that—but what’s the use of marrying this Hypatia to the Amal?”
 
 ===Chinese===
+
 「噢，他心眼儿不坏；你不必替他担心。可那是什么诺言？」
 
 「在它被人讨还之前，我不说。我不能做那丢我本族、辱众神之血的人。可那醉醺醺的总督若还记得——那就让他记得去吧。更有甚者，今夜在此的那个修士小子——」
 
 「啊，那小子生得多结实，可惜白白糟蹋了！」
 
-「不止是疑心——倘若他所说属实，我也疑心更甚——佩拉吉娅便是他的妹妹。」
+「不止是疑心——倘若他所说属实，我也疑心更甚——佩拉吉娅便是他的姐姐。」
 
-「他妹妹！那又怎样？」
+「他姐姐！那又怎样？」
 
 「他自然想把她抢走，让她去做修女。」
 

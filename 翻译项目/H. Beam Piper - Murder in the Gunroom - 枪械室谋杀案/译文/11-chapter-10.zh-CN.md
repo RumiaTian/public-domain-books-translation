@@ -184,7 +184,7 @@ Rivers’s carved ivory cigarette-holder was lying beside the body, crushed at t
 Yet, apparently, Rivers had been unaware of his visitor’s murderous intentions, even while the rifle was being taken from the rack. Rand strolled back through the shop, looking about. Someone had been here with Rivers for some time; the dealer and another man had sat by the fire, drinking and smoking. On the low table was a fifth of Haig & Haig, a siphon, two glasses, a glass bowl containing water that had evidently melted from ice-cubes, and an ashtray. In the ashtray were a number of River’s cigarette butts, all holder-crimped, and a quantity of ash, some of it cigar-ash. There was no cigar-butt, and no band or cellophane wrapper.
 
 ===Chinese===
-然而，显而易见，直到步枪被人从架上取下那一刻，里弗斯都还未察觉来客的杀机。兰德在店堂里缓步往里踱，四下打量。有人同里弗斯在此处盘桓了不短的工夫；这位店主和另一个男人曾在炉边对坐，一边喝着一边抽着。矮桌上摆着一瓶海格海格（Haig & Haig）威士忌、一只苏打水虹吸瓶、两只杯子、一只盛着水的玻璃碗——那水显然是冰块化出来的——还有一只烟灰缸。烟灰缸里有一撮里弗斯的烟头，个个带着烟嘴夹出的印子；另有不少烟灰，其中有些是雪茄灰。雪茄头却没有，烟环和玻璃纸也没有。
+然而，显而易见，直到步枪被人从架上取下那一刻，里弗斯都还未察觉来客的杀机。兰德在店堂里缓步往里踱，四下打量。有人同里弗斯在此处盘桓了不短的工夫；这位店主和另一个男人曾在炉边对坐，一边喝着一边抽着。矮桌上摆着一瓶海格与海格（Haig & Haig）威士忌、一只苏打水虹吸瓶、两只杯子、一只盛着水的玻璃碗——那水显然是冰块化出来的——还有一只烟灰缸。烟灰缸里有一撮里弗斯的烟头，个个带着烟嘴夹出的印子；另有不少烟灰，其中有些是雪茄灰。雪茄头却没有，烟环和玻璃纸也没有。
 
 ===Original===
 The fire on the hearth had burned out and the ashes were cold. They were not all wood-ashes; a considerable amount of paper﻿—no, cardboard﻿—had been burned there also. Poking gently with the point of a sword he took from a rack, Rand discovered that what had been burned had been a number of cards, about six inches by four, one of which had, somehow, managed to escape the flames with nothing more than a charred edge. Improvising tweezers from a pipe-cleaner, he picked this up and looked at it. It had been typewritten:
@@ -228,7 +228,7 @@ Rand laid the card on the cocktail-table, along with the drinking equipment. At 
 Picking up the phone in an awkward, unnatural manner, he used a pencil from his pocket to dial a number with which he was familiar, a number that meant the same thing on any telephone exchange in the state.
 
 ===Chinese===
-他拿起诉筒，姿势别扭而生硬，又用口袋里的一支铅笔拨了个他烂熟于心的号码——一个在本州任何电话交换台上含义都相同的号码。
+他拿起话筒，姿势别扭而生硬，又用口袋里的一支铅笔拨了个他烂熟于心的号码——一个在本州任何电话交换台上含义都相同的号码。
 
 ===Original===
 “State Police, Corporal Kavaalen,” a voice singsonged out of the receiver.
@@ -534,7 +534,7 @@ Another flash lit the front of the shop. Rand nodded.
 “Well, let’s skip Fleming, for a minute,” McKenna suggested. “You think this butler, at the Fleming place, was robbing the collection. And you say he could’ve sold the stuff he stole to Rivers. Well, when the family gets you in to work on the collection, Jeeves, or whatever his name is, realizes that you’re going to spot what’s been going on, and will probably suspect him. He knows you’re no ordinary arms-expert; you’re an agency dick. So he gets scared. If you catch up with Rivers, Rivers’ll talk. So he comes over here, last night, and kills Rivers off before you can get to him. And while Rivers may not keep a record of the stuff he got from Jeeves, or whatever his name is﻿—”
 
 ===Chinese===
-「好吧，弗莱明的事先搁一搁，」麦肯纳提议，「你认为弗莱明家那个管家在偷收藏。你又说他偷的东西可能销给了里弗斯。这么着：等那家人把你请去料理收藏，那位吉夫斯（Jeeves）——不管他名姓为何——就明白你迟早看穿这出戏，多半还会疑到他头上。他知道你不是寻常的枪械专家；你是吃侦探饭的。于是他慌了神。你若追到里弗斯头上，里弗斯会开口。于是他昨晚摸到这儿，抢在你前头把里弗斯灭了口。而里弗斯从吉夫斯——不管他名姓为何——手里收下的货，兴许不入账，可是——
+「好吧，弗莱明的事先搁一搁，」麦肯纳提议，「你认为弗莱明家那个管家在偷收藏。你又说他偷的东西可能销给了里弗斯。这么着：等那家人把你请去料理收藏，那位吉夫斯（Jeeves）——不管他名姓为何——就明白你迟早看穿这出戏，多半还会疑到他头上。他知道你不是寻常的枪械专家；你是吃侦探饭的。于是他慌了神。你若追到里弗斯头上，里弗斯会开口。于是他昨晚摸到这儿，抢在你前头把里弗斯灭了口。而里弗斯从吉夫斯——不管他名姓为何——手里收下的货，兴许不入账，可是——」
 
 ===Original===
 “Walters,” Rand supplied.

@@ -72,7 +72,7 @@ Your loving nefew,
 John Cawler.
 
 ===Chinese===
-爱你的外甥，
+爱你的侄子，
 
 约翰·考勒（John Cawler）。
 
@@ -82,9 +82,9 @@ John Cawler.
 “You never know how many nephews people have,” said the indifferent Sneed.
 
 ===Chinese===
-“我还以为她只有一个外甥——汤姆？”
+“我还以为她只有一个侄子——汤姆？”
 
-“人家有几个外甥，你永远摸不清。”斯尼德漠然说道。
+“人家有几个侄子，你永远摸不清。”斯尼德漠然说道。
 
 ===Original===
 “But this speaks about Tom. It must be his brother?”

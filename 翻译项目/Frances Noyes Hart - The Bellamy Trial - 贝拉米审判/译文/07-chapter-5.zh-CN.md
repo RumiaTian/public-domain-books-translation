@@ -35,7 +35,7 @@
 
 “就在不多几个星期前，你们中随便哪一位，都会把她当作深深艳羡的对象。苏·艾夫斯，被疼爱的、被珍视的、被呵护的；苏·艾夫斯，安然快活地穿行于一个鲜花蓝天、片云全无的世界；苏·艾夫斯，幸运而被人深爱的，众神的宠儿。而如今她就坐在你们面前，诸位先生：被丈夫出卖，被每一条嚼舌的闲口玷污，被从孩子和家中撕走，被这个国家从最清高无瑕的大报到基督教世界最下流的小报的每一份报刊示众，被当着全世界烙上那一最黑暗、最可怕、最卑贱的印记——女杀人犯。
 
-“女杀人犯！这个姑娘，如此忠诚、如此慷慨、如此诚实，认识她的人都相信她比这劳碌尘世里的常人质地更精；如此骄傲、如此敏感、如此爱洁，爱她的人宁肯一千次看她躺进坟墓，也不忍她受这几十天来落在她头上的丑恶酷刑。她的这份遭遇算什么，诸位先生？她的命运算什么？是什么把她逼到了这个可怕的关口？轻浮？不忠？声名狼藉？鲁莽不慎？恶意？你们的妻子、你们的女儿、你们的母亲，也不能比她更干净地超然于任何污点与非议之外。
+“女杀人犯！这个姑娘，如此忠诚、如此慷慨、如此诚实，认识她的人都相信她比这劳碌尘世里的常人质地更精；如此骄傲、如此敏感、如此爱洁，爱她的人宁肯一千次看她躺进坟墓，也不忍她受这几天来落在她头上的丑恶酷刑。她的这份遭遇算什么，诸位先生？她的命运算什么？是什么把她逼到了这个可怕的关口？轻浮？不忠？声名狼藉？鲁莽不慎？恶意？你们的妻子、你们的女儿、你们的母亲，也不能比她更干净地超然于任何污点与非议之外。
 
 “这一类指控，在本庭上确曾有人提出过，但不是我，也不是针对她。这些罪愆，被控的是玛德琳·贝拉米——那个你们所有的怜悯都被唤去施与的姑娘。她死了。我也向你们为她的灵魂求一份怜悯，求你们在她招致死亡的糊涂与失贞上，量力施与一份宽忘。因为她若不去那间小屋会她的情人，死亡便索不到她。她之所以遇上死亡，是因为她在那里，孤身一人，无人护佑。她是死在窃贼手里、勒索者手里、旧情人手里还是新情人手里，证明之不在我的职权，裁断之也不在你们的职权。我的用意只是让你们看清：对苏珊·艾夫斯和斯蒂芬·贝拉米的指控是何等单薄——单薄到随便拼出半打人，都能立起一桩更硬的案子，就凭这一路为了抹黑她而被牵到你们面前的那些人。”
 
@@ -53,7 +53,7 @@
 
 “这桩针对她的案子是什么？我说针对她，是因为只要你们裁定艾夫斯太太无罪，针对斯蒂芬·贝拉米的案子便自动崩塌。本州并非主张罪行是他犯下的。依本州的说法，其所出示的证据表明，当晚他始终与艾夫斯太太在一起，而且是她的主意。倘若她与罪行毫无干系，那么她的同伴不可避免地也毫无干系。因此我再次把诸位的注意引向艾夫斯太太，再问一遍：针对她的案子究竟是什么？
 
-“是这个：你们被要求相信——你们中许多人的女儿都比苏珊·艾夫斯年长——相信这个姑娘，出身温良、教养温良、心地温良，在从来米·贝拉米的一个半醉的痴情追求者口中听得米米与她丈夫帕特里克·艾夫斯私通的消息之后，安安静静在家里吃了晚饭，离了餐桌，唤来贝拉米太太那位痴心的丈夫，约她在一条后巷相会，从丈夫书房的桌上弄到一把刀，随即跃跃出征，用杀人这条简单直捷的办法，除掉她在坦途上发现的障碍——请注意，是谋杀，预谋的、预念的、预置的谋杀。从苏珊·艾夫斯动身，到那声尖叫钉定的凶案时刻，中间大约过了一个半钟头。
+“是这个：你们被要求相信——你们中许多人的女儿都比苏珊·艾夫斯年长——相信这个姑娘，出身温良、教养温良、心地温良，在从米米·贝拉米的一个半醉的痴情追求者口中听得米米与她丈夫帕特里克·艾夫斯私通的消息之后，安安静静在家里吃了晚饭，离了餐桌，唤来贝拉米太太那位痴心的丈夫，约她在一条后巷相会，从丈夫书房的桌上弄到一把刀，随即跃跃出征，用杀人这条简单直捷的办法，除掉她在坦途上发现的障碍——请注意，是谋杀，预谋的、预念的、预置的谋杀。从苏珊·艾夫斯动身，到那声尖叫钉定的凶案时刻，中间大约过了一个半钟头。
 
 “这段时间里，想必一部分用来向贝拉米先生兜售她方案的妙处，一部分用来闲谈——时间总得有东西填满；刀起刀落，本不是长久的事。而贝拉米先生呢，据推测，被他崇拜的妻子之死逗得纵声大笑——索恩先生已经向诸位讲过那声笑了，我相信。
 
@@ -71,7 +71,7 @@
 
 “诸位也许纳闷他们这是干什么。才十点差几分，几乎谁都可能撞见他们，从而毁掉他们精心炮制的电影不在场证明；不过他们也许觉得，贝拉米宅是藏珍珠、商量事的好地方。他们此处的动机，我们还有些摸黑，但检察官无疑会把一切澄清得漂漂亮亮。十分钟后他们出来，仍旧一道，再度出发，想必是朝艾夫斯太太家的方向，好让那边人人看清他们双双同行——此时艾夫斯太太身上还带着刀和那件血衣。到了那里他们分手：艾夫斯太太进去稍稍收拾，然后给丹尼尔·艾夫斯太太送水果上楼；贝拉米先生呢，想必回自己家，安享一晚安枕。
 
-“早晨，艾夫斯太太起得够早，把浸透血污的衣物打进一只大箱子，交给救世军；她把箱子交给女仆转交司机，要了一副新手套，出发上早礼拜——这礼拜她从六岁的小不点起每个星期天都做，那时她眼睛大得撑满了小脸，头发齐腰，裙子齐膝，一双小白棉手套，若不是娃娃太大，娃娃戴正合适。检察官就撒下她，由她告诉上帝：昨夜她不得不杀了一个姑娘，因为这姑娘到头来很可能大大削减苏·艾夫斯的月进，闹得人不得安生。这一切在我们看来自然有点费解，但在上帝和检察官那里，想必一清二楚。
+“早晨，艾夫斯太太起得够早，把浸透血污的衣物打进一只大箱子，交给救世军；她把箱子交给女仆转交司机，要了一副新手套，出发上早礼拜——这礼拜她从六岁的小不点起每个星期天都做，那时她眼睛大得撑满了小脸，头发齐腰，裙子齐膝，一双小白棉手套，若不是娃娃太大，娃娃戴正合适。检察官就撇下她，由她告诉上帝：昨夜她不得不杀了一个姑娘，因为这姑娘到头来很可能大大削减苏·艾夫斯的月进，闹得人不得安生。这一切在我们看来自然有点费解，但在上帝和检察官那里，想必一清二楚。
 
 “我认为，这是对本州案情的一个公允而准确的陈述，尽管法尔先生无疑能——也一定会——把它修饰得可信得多，等他着手的时候。可扒光了皮，它就是这个东西；天下所有似是而非的推理、所有的法庭雄辩和做戏的本事，也不能使它减少一星半点的荒谬。他们的案子就是这样。”
 
@@ -203,7 +203,7 @@ Mrs. Platz, minute and meek, with straw-coloured hair and straw-coloured lashes
 
 “您怎么知道的？”
 
-“哦，我看他们是存心叫我知道，”阿道夫·普拉茨的妻子说，软软的嗓音驟然又硬又苦。“他为她那个疯魔劲儿，不像个正经的成年男人——真不像。我逮着他亲她两回——一回在配膳室，一回就在车库后头。他们是存心叫我逮着的。”
+“哦，我看他们是存心叫我知道，”阿道夫·普拉茨的妻子说，软软的嗓音骤然又硬又苦。“他为她那个疯魔劲儿，不像个正经的成年男人——真不像。我逮着他亲她两回——一回在配膳室，一回就在车库后头。他们是存心叫我逮着的。”
 
 “您发现这事之后做了什么？”
 
@@ -517,7 +517,7 @@ The colourless face burned suddenly, painfully. “Yes, sir, she was.”
 
 “好，正是。科迪埃小姐跟他在一起？”
 
-那张没有血色的脸驟然痛苦地烧红了。“在，先生，在。”
+那张没有血色的脸骤然痛苦地烧红了。“在，先生，在。”
 
 “后来这位丈夫又来信了吗，普拉茨太太？”
 
@@ -761,7 +761,7 @@ The proverbial dropped pin would have made a prodigious clatter in the silence t
 
 “问完了，谢谢您，谢太太，”兰伯特先生赶紧说。“交叉询问。”
 
-“没有问题，”法尔先生以质朴的热诚说。谢太太一脸受挫而余怒未消，迈着庄严的大步上前退场，留下满庭一片毫不掩饰的欢腾。人声嗡嗡之上，响起兰伯特先生驟然庄重的传唤。
+“没有问题，”法尔先生以质朴的热诚说。谢太太一脸受挫而余怒未消，迈着庄严的大步上前退场，留下满庭一片毫不掩饰的欢腾。人声嗡嗡之上，响起兰伯特先生骤然庄重的传唤。
 
 “贝拉米先生，请您上证人席，劳驾。”
 
@@ -839,7 +839,7 @@ Stephen Bellamy smiled with white lips. “ ‘Surprised’ is rather an inade
 
 “我想是六点差一点。我们七点差一刻开晚饭，我妻子晚饭前总要换装。”
 
-“离开前，您注意到法韦尔先生在同艾夫斯太太谈话？”
+“离开前，您注意到法威尔先生在同艾夫斯太太谈话？”
 
 “注意到了；我妻子还特意叫我看了他们在俱乐部台阶上谈得入神。”
 
@@ -851,17 +851,17 @@ Stephen Bellamy smiled with white lips. “ ‘Surprised’ is rather an inade
 
 “有；我说：‘那你可是净赚了，亲爱的’——”他猛地收住，橄榄色的脸白了一层，牙齿深深咬进嘴唇。“我说：‘那你可是净赚了，只是对苏有点狠。’”
 
-“您知道法韦尔先生对尊夫人的痴心？”
+“您知道法威尔先生对尊夫人的痴心？”
 
-斯蒂芬·贝拉米那双悲怆的眼睛后面，有谁微笑了一下——迷人、宽厚、讥诣——随即隐去。
+斯蒂芬·贝拉米那双悲怆的眼睛后面，有谁微笑了一下——迷人、宽厚、讥诮——随即隐去。
 
-“不可能不知道。法韦尔先生在这事上坦率到家，哪怕对那些巴不得他缄口的人。”
+“不可能不知道。法威尔先生在这事上坦率到家，哪怕对那些巴不得他缄口的人。”
 
 “尊夫人不曾设法遮掩？”
 
 “遮掩？哦，不。根本没有可遮掩的东西；他迷米米，人尽皆知。她还拿这个打趣，不过我想有时也叫她恼。”
 
-“她提过要离婚好嫁给法韦尔吗？”
+“她提过要离婚好嫁给法威尔吗？”
 
 “离婚？米米？”他两眼茫然地难以置信，迎住兰伯特先生探询的目光。片刻后他缓缓地、平平地说：“不，她从没提过离婚。”
 
@@ -913,7 +913,7 @@ He was pale enough now to gratify the most exigent reporter of emotions, but his
 
 “我尽力。只怕我对细节记性不特别好。米米在从俱乐部回家的路上说过，她答应了康罗伊夫妇，晚饭后去罗斯蒙特同他们会合看电影。去的人相当一大帮，我问他们要不要顺路来接她。她说不用；她安排好了在戏院门口同他们碰头，因为他们车里坐不下。我提议开车送她过去，她说别麻烦了，因为我还得走路回来——她要把车留下；可我告诉她我不怕走路，还想去村里买点烟丝、拿份报。
 
-“晚饭后我们一同去车库；自动起动器一直不大灵，我刚把它打着，米米就叫我看后轮胎瘪了一只。她问几点了，我告诉她八点差五分，她说换胎来不及了，可她要是抓紧，兴许还能攆上康罗伊家，叫他们捎她一段，哪怕挤一挤。他们家离我们只五分钟路。”
+“晚饭后我们一同去车库；自动起动器一直不大灵，我刚把它打着，米米就叫我看后轮胎瘪了一只。她问几点了，我告诉她八点差五分，她说换胎来不及了，可她要是抓紧，兴许还能撵上康罗伊家，叫他们捎她一段，哪怕挤一挤。他们家离我们只五分钟路。”
 
 ===Original===
 
@@ -1009,7 +1009,7 @@ Stephen Bellamy jerked back those wandering eyes. “I beg your pardon?”
 
 ===Chinese===
 
-“我方才说，我刚把外胎卸下来，就听见我家书房里的电话响了。我把家伙一掳，进屋去接，因为宅子里再没有别人。”
+“我方才说，我刚把外胎卸下来，就听见我家书房里的电话响了。我把家伙一撂，进屋去接，因为宅子里再没有别人。”
 
 “电话里是谁，贝拉米先生？”
 
@@ -1035,7 +1035,7 @@ Stephen Bellamy jerked back those wandering eyes. “I beg your pardon?”
 
 ===Chinese===
 
-“总之我打了过去，是内尔·康罗伊接的，她说没有，米米没来；还说反正他们叫她八点半再同他们会合，因为正片到那时才开。我说米米准是弄岔了——她多半直接去戏院了——什么的——随便什么——我记不得了。我只记得自己不知怎么挂了电话，站在那儿当真吓出了一身汗，琢磿下一步怎么办。我记得我抬手去松衣领，一摸，湿透了；苏的事忘了个精光。我满脑子只有：米米准出事了，她可能正需要我，而我不知道她在哪儿。然后我才想起苏叫我快点、说她能把一切讲明白。我冲进车库，疯子似的换新胎；前后不过八分钟就装好了，再花三四分钟赶到约好碰头的后路。限速什么的，我可没大理会。”
+“总之我打了过去，是内尔·康罗伊接的，她说没有，米米没来；还说反正他们叫她八点半再同他们会合，因为正片到那时才开。我说米米准是弄岔了——她多半直接去戏院了——什么的——随便什么——我记不得了。我只记得自己不知怎么挂了电话，站在那儿当真吓出了一身汗，琢磨下一步怎么办。我记得我抬手去松衣领，一摸，湿透了；苏的事忘了个精光。我满脑子只有：米米准出事了，她可能正需要我，而我不知道她在哪儿。然后我才想起苏叫我快点、说她能把一切讲明白。我冲进车库，疯子似的换新胎；前后不过八分钟就装好了，再花三四分钟赶到约好碰头的后路。限速什么的，我可没大理会。”
 
 “这条路究竟在哪儿，贝拉米先生？”
 
@@ -1061,7 +1061,7 @@ Stephen Bellamy jerked back those wandering eyes. “I beg your pardon?”
 
 ===Chinese===
 
-“不。我到时，艾夫斯太太已经在等我。我问她等了多久，她说一两分钟。我又问米米是不是出了事。她说：‘你什么意思——出事？’我说随便什么意外，还说自打她来电话我简直魂都没了，因为我给康罗伊家打过电话，发现她不在。苏说：‘这么说埃利奥特没说错！’她本来站在车旁说话，说到这句，飞快四下一望，跨进我旁边的座位。她说：‘眼下我不想叫人看见咱们俩。开车去河滨路吧。米米没受伤，斯蒂夫。她去果园庄见帕特了。’我惊得目瞪口呆，又因米米没受伤而那样地、无边无际地松了口气，竟放声大笑起来。听着荒唐，可是真的。我笑了，苏说：‘别笑，斯蒂夫；米米和帕特有私情——好几个星期了。他们不爱咱们——他们相爱。’我说：‘这是天大的混账谎话。谁告诉你的——埃利奥特·法韦尔？’”
+“不。我到时，艾夫斯太太已经在等我。我问她等了多久，她说一两分钟。我又问米米是不是出了事。她说：‘你什么意思——出事？’我说随便什么意外，还说自打她来电话我简直魂都没了，因为我给康罗伊家打过电话，发现她不在。苏说：‘这么说埃利奥特没说错！’她本来站在车旁说话，说到这句，飞快四下一望，跨进我旁边的座位。她说：‘眼下我不想叫人看见咱们俩。开车去河滨路吧。米米没受伤，斯蒂夫。她去果园庄见帕特了。’我惊得目瞪口呆，又因米米没受伤而那样地、无边无际地松了口气，竟放声大笑起来。听着荒唐，可是真的。我笑了，苏说：‘别笑，斯蒂夫；米米和帕特有私情——好几个星期了。他们不爱咱们——他们相爱。’我说：‘这是天大的混账谎话。谁告诉你的——埃利奥特·法威尔？’”
 
 “这番对话进行时，您在开车？”
 
@@ -1073,7 +1073,7 @@ Stephen Bellamy jerked back those wandering eyes. “I beg your pardon?”
 
 “凡是谈及贝拉米太太与艾夫斯先生关系的话，都要。”
 
-“好。她告诉我，可惜这不是谎话；几个星期以来，他们一直把果园庄的花匠小屋当幽会的地点，法韦尔甚至见过他们去那儿。我说法韦尔见过什么，于我分毫不重要——就算我亲眼所见我也不信。我问她法韦尔说这些时喝没喝酒，她说是——不喝就不会说了。我问她难道不知道埃利奥特·法韦尔对米米是个不折不扣的傻子，她说：‘哦，斯蒂芬，再傻也没有你傻——你连自己不想听的实话都不肯听。’我说：‘你要讲什么我都听。可是实话不是听来的——是信来的。我不信米米不爱我。’”
+“好。她告诉我，可惜这不是谎话；几个星期以来，他们一直把果园庄的花匠小屋当幽会的地点，法威尔甚至见过他们去那儿。我说法威尔见过什么，于我分毫不重要——就算我亲眼所见我也不信。我问她法威尔说这些时喝没喝酒，她说是——不喝就不会说了。我问她难道不知道埃利奥特·法威尔对米米是个不折不扣的傻子，她说：‘哦，斯蒂芬，再傻也没有你傻——你连自己不想听的实话都不肯听。’我说：‘你要讲什么我都听。可是实话不是听来的——是信来的。我不信米米不爱我。’”
 
 ===Original===
 
@@ -1147,7 +1147,7 @@ Stephen Bellamy jerked back those wandering eyes. “I beg your pardon?”
 
 “正是。那么可否请您把故事继续讲下去？”
 
-“回罗斯蒙特的一路我们几乎没说话。我记得苏问我们会不会赶在散场前到，我说‘多半会’。可实际上没赶上。九点五分我们到罗斯蒙特，戏院黑着。门前没有车，门也上了锁。我说：‘她多半到家了，’苏说：‘她要是不在家，我深更半夜上那儿去，瞧着未免太蹊跷。’我说：‘没人瞧见你；内莉回她母亲家了，奥尔西尼八点一刻去纽约了。’
+“回罗斯蒙特的一路我们几乎没说话。我记得苏问我们会不会赶在散场前到，我说‘多半会’。可实际上没赶上。约十点差五分我们到罗斯蒙特，戏院黑着。门前没有车，门也上了锁。我说：‘她多半到家了，’苏说：‘她要是不在家，我深更半夜上那儿去，瞧着未免太蹊跷。’我说：‘没人瞧见你；内莉回她母亲家了，奥尔西尼八点一刻去纽约了。’
 
 “从戏院到家只要三四分钟，我们刚要在门口拐进去，苏说：‘你错了；车房里有灯。’我飞快抬头，一点灯光的影子也没有。我笑道：‘别疑神疑鬼，苏；告诉你，我亲眼看见他赶火车去了。’我扶她下车。门厅里有盏灯亮着，我开门时喊了声‘米米！’没人应，我才想起是我出去时没关。我说：‘进来吧。她准在康罗伊家。我打电话叫她回来。’”
 
@@ -1159,7 +1159,7 @@ Stephen Bellamy jerked back those wandering eyes. “I beg your pardon?”
 
 “当真？”
 
-“当真——二十年前就死掉，赶她还没脱下短袜和发带、还没开始碎人心。埃利奥特·法韦尔、帕特里克·艾夫斯、斯蒂芬·贝拉米——连那个小巴司机瞧着都像中了魔。按理我该为她的死难过——可她实在没多大好处，对不对？”
+“当真——二十年前就死掉，赶她还没脱下短袜和发带、还没开始碎人心。埃利奥特·法威尔、帕特里克·艾夫斯、斯蒂芬·贝拉米——连那个小巴司机瞧着都像中了魔。按理我该为她的死难过——可她实在没多大好处，对不对？”
 
 “没多大好处。好处大的，一般都不怎么碎人心。”
 
@@ -1231,7 +1231,7 @@ The even voice hesitated﻿—was silent. Mr. Lambert moved forward energetical
 
 “贝拉米先生，”兰伯特先生喜气洋洋地问，“您方才讲到您进了自家宅子。随后发生了什么？”
 
-“我径直奔电话，打给康罗伊太太。是她本人接的，我说：‘内尔，让米米听一下电话好吗？’她说：‘咦，斯蒂夫，米米不在这儿。散场散得早，我们等了五分钟上下，确定她不在。我想她多半是决定不来了。’我说：‘是，她多半是决定不来了。’我便挂了。那股恐怖又攥住了我；我冷到骨头缝里。我说：‘她不在。我头一回就想对了——她出事了。’苏说：‘她当然不在。她去小屋了。’我说：‘可你说帕特没去。她绝不会为他等上两个钟头。要不咱们给达拉斯家打个电话，确认他在。’
+“我径直奔电话，打给康罗伊太太。是她本人接的，我说：‘内尔，让米米听一下电话好吗？’她说：‘咦，斯蒂夫，米米不在这儿。散场散得早，我们等了五分钟上下，确定她不在。我想她多半是决定不来了。’我说：‘是，她多半是决定不来了。’我便挂了。那股恐怖又攥住了我；我冷到骨头缝里。我说：‘她不在。我头一回就想对了——她出事了。’苏说：‘她当然不在。她去小屋了。’我说：‘可你说帕特没去。她绝不会为他等上两个钟头。要不咱们给达拉斯家打个电话，确认他在。’”
 
 那平稳的嗓音迟疑了——住了口。兰伯特先生精神抖擞地趋前。“这话艾夫斯太太怎么说？”
 
@@ -1347,7 +1347,7 @@ Mr. Farr arrived in the center of the arena where sat his victim, pale and pati
 
 ===Chinese===
 
-法尔先生一个突然的动作跃进场中央，来到他那坐着的、苍白而忍耐的猎物跟前——那动作突然得近乎一扑。在那段漫长而费力寻回的叙述里，他没有一次抬高嗓音。此刻，法庭重新充满他那金属的锿锵，慑人心魄。
+法尔先生一个突然的动作跃进场中央，来到他那坐着的、苍白而忍耐的猎物跟前——那动作突然得近乎一扑。在那段漫长而费力寻回的叙述里，他没有一次抬高嗓音。此刻，法庭重新充满他那金属的铿锵，慑人心魄。
 
 “贝拉米先生，您告诉过我们，车房里的工具是奥尔西尼的。别人也完全拿得到手，对吧？”
 
@@ -1385,7 +1385,7 @@ Mr. Farr arrived in the center of the arena where sat his victim, pale and pati
 
 “我知道还有一条路——是。我没意识到它短那么多。”
 
-“那么告诉您也无坊：它短约三英里。能把这条路给我们描述一下吗？”
+“那么告诉您也无妨：它短约三英里。能把这条路给我们描述一下吗？”
 
 ===Original===
 
@@ -1451,7 +1451,7 @@ Mr. Bellamy frowned faintly in concentration. “I beg your pardon?”
 
 “我再次请您免开附加与铺陈。对这个问题，‘没有’就够了。事实依旧成立，不是吗：这里有一条不显山露水的近道通果园庄，而您一直没觉得该讲给我们听？”
 
-斯蒂芬·贝拉米微微一笑——那优雅而讥诣的笑，超然得叫人发窘。“恐怕这个我也没法只答是或否——答哪个都有误导之嫌。那条路的存在，我忘了个一干二净。”
+斯蒂芬·贝拉米微微一笑——那优雅而讥诮的笑，超然得叫人发窘。“恐怕这个我也没法只答是或否——答哪个都有误导之嫌。那条路的存在，我忘了个一干二净。”
 
 “忘了个一干二净，是吗？艾夫斯太太也忘了吗？”
 
@@ -1535,7 +1535,7 @@ Judge Carver leaned forward abruptly, “Mr. Bellamy is entirely correct,” he
 
 “您会祝福着送她去情人那里？”
 
-那双望向检察官讥诣蓝眼的黑眼睛里，有什么闪了一下，又灭了。“我没有那样说，”斯蒂芬·贝拉米平平地说。
+那双望向检察官讥诮蓝眼的黑眼睛里，有什么闪了一下，又灭了。“我没有那样说，”斯蒂芬·贝拉米平平地说。
 
 卡弗法官猛地前倾。“贝拉米先生完全正确，”他严厉地说。“他绝没有说过那种话。”
 
@@ -1697,7 +1697,7 @@ Farr turned a hotly incredulous countenance to Judge Carver’s impassive one. �
 
 “您愿把这作为您在这个问题上的最终陈述？”
 
-“等等。”他驟然露出倦极之色，仿佛已跑了很远的路。“我告诉过您，自打发现米米没去电影院，一切就乱作一团。我尽力把它捋直。那是我们离开我家之后一阵——我是说十点以后——还没到她家的时候，我提出说不定她也有弄错的可能，帕特到底还是去会她了。苏说她不可能弄错，再说他们绝不敢那么晚还待在小屋——那跟看电影的说法对不上。我又提出，说不定她料对了，他们果真打算私奔，今晚兴许就私奔了。她说：‘斯蒂夫，你这话听着倒像巴不得他们私奔了。’我说：‘我求上帝保佑他们真私奔了。’她便说：‘我知道帕特没出去，不过等回了家，我给你个准信。’打灯号就是那时候她提的。”
+“等等。”他骤然露出倦极之色，仿佛已跑了很远的路。“我告诉过您，自打发现米米没去电影院，一切就乱作一团。我尽力把它捋直。那是我们离开我家之后一阵——我是说十点以后——还没到她家的时候，我提出说不定她也有弄错的可能，帕特到底还是去会她了。苏说她不可能弄错，再说他们绝不敢那么晚还待在小屋——那跟看电影的说法对不上。我又提出，说不定她料对了，他们果真打算私奔，今晚兴许就私奔了。她说：‘斯蒂夫，你这话听着倒像巴不得他们私奔了。’我说：‘我求上帝保佑他们真私奔了。’她便说：‘我知道帕特没出去，不过等回了家，我给你个准信。’打灯号就是那时候她提的。”
 
 “现在全都回想得清清楚楚了，是不是，贝拉米先生？”
 
@@ -1800,7 +1800,6 @@ For the first time the eyes fixed on the prosecutor wavered. “What?”
 “Yes.”
 
 ===Chinese===
-
 “我只是说，贝拉米先生无疑在讲实话，”法尔先生说，语气谦恭得危险。“您认为这话必然是讽刺？”
 
 “我认为您的腔调蛮横至极。我抗议——”
@@ -1853,6 +1852,39 @@ For the first time the eyes fixed on the prosecutor wavered. “What?”
 
 “您急切地想知道她的下落，不是吗？”
 
+“急切！”僵硬的嘴唇硬拧出一个极像微笑的东西。
+
+“可从十一点起，您再没走近您的宅子一步，去看看她回没回来、有没有被送回来？”
+
+“没有。”
+
+“没打电话给警方？”
+
+“我说了，早打过了。”
+
+“医院呢？”
+
+“也打过了。”
+
+“他们若有消息，往哪儿通知您？”
+
+“我宅里。”
+
+“您开着车在乡野里游荡，这消息——这攸关性命的消息——您怎么收？”
+
+“不知道。”
+
+“她是死是活，您难道不想知道？”
+
+“想。”
+
+“那为什么不回家？”
+
+“我说过了——不知道。”
+
+“这是您最好的答复？”
+
+“是。”
 ===Original===
 
 “Let’s see whether I can’t help you to a better one. Isn’t the reason that you didn’t go home or call up the police or the hospital because you knew perfectly well that any information that anyone in the world could give you would be superfluous?”
@@ -1902,44 +1934,9 @@ And there, incredibly, it was again, that streaked and stiffened gown with its o
 “These shoes?”
 
 ===Chinese===
-
-“急切！”僵硬的嘴唇硬拧出一个极像微笑的东西。
-
-“可从十一点起，您再没走近您的宅子一步，去看看她回没回来、有没有被送回来？”
-
-“没有。”
-
-“没打电话给警方？”
-
-“我说了，早打过了。”
-
-“医院呢？”
-
-“也打过了。”
-
-“他们若有消息，往哪儿通知您？”
-
-“我宅里。”
-
-“您开着车在乡野里游荡，这消息——这攸关性命的消息——您怎么收？”
-
-“不知道。”
-
-“她是死是活，您难道不想知道？”
-
-“想。”
-
-“那为什么不回家？”
-
-“我说过了——不知道。”
-
-“这是您最好的答复？”
-
-“是。”
-
 “看我来帮您找一个更好的。您不回家、不打电话给警方和医院，缘故是不是再简单不过：您清清楚楚地知道，世上任何人能带给您的消息都属多余？”
 
-斯蒂芬·贝拉米把倦眼死死对住那张离他不过几英寸的讥诣的脸。“对不起——我不明白您的意思。”
+斯蒂芬·贝拉米把倦眼死死对住那张离他不过几英寸的讥诮的脸。“对不起——我不明白您的意思。”
 
 “不明白？我再说清楚些。您不回家，缘故是不是简单得很：您知道您妻子正躺在三英里外一间没人住的小屋里，浸在血里，死得透透的？”
 
@@ -1982,7 +1979,6 @@ And there, incredibly, it was again, that streaked and stiffened gown with its o
 于是，不可思议地，它又来了：那条血痕斑斑、浆硬了的裙子，那曾经轻盈的褶边，悬在证人席上，就在斯蒂芬·贝拉米那只修长的手指够得着的地方。挨过头一阵痉挛之后，他一动不动坐着，平直的眉毛底下那双眼睛奇怪地睁大。“是。”
 
 “这双鞋呢？”
-
 ===Original===
 
 Lightly as butterflies they settled on the dark rim of the box, so small, so gay, so preposterous, shining silver, shining buckles. The man in the box bent those strange eyes on them. After a moment, his hand moved forward, slowly, hesitantly; the fingers touched their rusted silver, light as a caress, and curved about them, a shelter and a defense.
@@ -2126,10 +2122,9 @@ Dr. Barretti, looking much more like a distinguished diplomat than most disting
 There was no trace of accent in Dr. Barretti’s finely modulated voice, and only the neatest touch of humourous deprecation.
 
 ===Chinese===
-
 “再询问没有了，”兰伯特先生空洞地说，眼睛望着面前那张脸上精疲力竭的绝望。“问完了，贝拉米先生。”
 
-缓慢地，僵直地，仿佛四肢都叫酷刑拽脱了臼，斯蒂芬·贝拉米走下证人席的台阶，席上还掿着米米·贝拉米的蕾丝裙和银鞋。离他的椅子一英尺左右，他停了停，狂乱地四下张望，朝隔几个座位坐着的姑娘投去一个可怕的探问。她就坐在那里，纤秀而挺拔，颊上暖色，唇上鲜色，绽着那个欢快友好的笑——在她眼底安详的漠然背后，那笑永远候着。于是，痛苦地、小心地，斯蒂芬·贝拉米把僵硬的嘴唇拧起来迎它，随即扭过脸，坐下。连法庭对面的人都看得见他腮上的颤动：牙关咬紧，松开，又咬紧。
+缓慢地，僵直地，仿佛四肢都叫酷刑拽脱了臼，斯蒂芬·贝拉米走下证人席的台阶，席上还搁着米米·贝拉米的蕾丝裙和银鞋。离他的椅子一英尺左右，他停了停，狂乱地四下张望，朝隔几个座位坐着的姑娘投去一个可怕的探问。她就坐在那里，纤秀而挺拔，颊上暖色，唇上鲜色，绽着那个欢快友好的笑——在她眼底安详的漠然背后，那笑永远候着。于是，痛苦地、小心地，斯蒂芬·贝拉米把僵硬的嘴唇拧起来迎它，随即扭过脸，坐下。连法庭对面的人都看得见他腮上的颤动：牙关咬紧，松开，又咬紧。
 
 “法官阁下如无异议，”检察官正用他那副新的圆滑嗓音说，“我昨天提过的证人现已到庭。他仍在医嘱静养中，不过昨夜睡得格外好，完全可以出庭；事实上他急于出庭，因为按说该尽快送他去休养。他的证词用不了几分钟。”
 
@@ -2139,6 +2134,13 @@ There was no trace of accent in Dr. Barretti’s finely modulated voice, and on
 
 “加布里埃尔·巴雷蒂医生。”
 
+巴雷蒂医生看上去比多数杰出外交家更像杰出外交家，以一个新离病榻之人的谨慎登上证人席，在那把不舒服的椅子里坐得安安稳稳。修剪得很短的灰色小髭，一头油亮的灰发，一点不叫人不快的病院苍白，夹鼻眼镜——用最不显眼的黑绳挂着——后面一双炯亮的眼睛，钮孔里还小心藏着荣誉军团绶带的小小火焰——巴雷蒂医生全然不像一位家庭医生。他朝检察官转过身去，一副庄重而客气的关注神情。
+
+“巴雷蒂医生，您的职业是？”
+
+“我想，我可以不算过分地自称：指纹专家。”
+
+巴雷蒂医生那控制得极好的嗓音里没有一丝口音，只有最克制的一点自谦的谐趣。
 ===Original===
 
 “The greatest authority in the world today, aren’t you, Doctor?”
@@ -2192,53 +2194,6 @@ Mr. Farr frowned impatiently. “They were its foremost modern exponents as a m
 “Precisely. Now, Dr. Barretti, I ask you to identify these two photographs and to tell us what they represent.”
 
 ===Chinese===
-
-巴雷蒂医生看上去比多数杰出外交家更像杰出外交家，以一个新离病榻之人的谨慎登上证人席，在那把不舒服的椅子里坐得安安稳稳。修剪得很短的灰色小髭，一头油亮的灰发，一点不叫人不快的病院苍白，夹鼻眼镜——用最不显眼的黑绳挂着——后面一双烟亮的眼睛，钮孔里还小心藏着荣誉军团绶带的小小火焰——巴雷蒂医生全然不像一位家庭医生。他朝检察官转过身去，一副庄重而客气的关注神情。
-
-“巴雷蒂医生，您的职业是？”
-
-“我想，我可以不算过分地自称：指纹专家。”
-
-巴雷蒂医生那控制得极好的嗓音里没有一丝口音，只有最克制的一点自谦的谐趣。
-
-===Original===
-
-Dr. Barretti took the two huge cardboard squares with their sinister black splotches and inspected them gravely. The jury, abruptly and violently agog with interest, hunched rapidly forward to the edges of their chairs.
-
-From over Mr. Farr’s shoulder came an old, shaken voice﻿—the voice of Dudley Lambert, empty of its erstwhile resonance as a pricked drum: “One moment﻿—one moment! Do I understand that you are offering these in evidence?”
-
-“I don’t know whether you understand it or not,” remarked Mr. Farr irritably. “It’s certainly what I intend to do as soon as I get them marked for identification. Now, Dr. Barretti﻿—”
-
-“Your Honour, I object to this﻿—I object!”
-
-“On what grounds?” inquired Judge Carver somewhat peremptorily, his own eyes fixed with undisguised interest on the large squares.
-
-“On the grounds that this entire performance is utterly irregular. I was not told that the witness held back by the prosecutor was a fingerprint expert, nor that﻿—”
-
-“You did not make any inquiries to that effect,” the judge reminded him unsympathetically.
-
-“I consider the entire performance nothing more or less than a trap, Your Honour. I know nothing about this man. I know nothing about fingerprints. I am not a police-court lawyer, but a﻿—”
-
-“Do you desire further to qualify Dr. Barretti as an expert by cross-examination?” inquired His Honour with more than his usual hint of acerbity.
-
-“I do not, Your Honour; as I stated, I am totally unable to cross-examine on the subject.”
-
-“I am sure that Dr. Barretti will hold himself at your disposal until you have had the time to consult or produce fingerprint experts of your own,” said Judge Carver, bending inquiring eyes on that urbane gentleman and the restive prosecutor.
-
-“Oh, by all means,” said Mr. Farr. “One day﻿—two days﻿—three days﻿—we willingly waive cross-examination until my distinguished adversary is completely prepared. May I proceed, Your Honour?”
-
-“You may.”
-
-“They represent two greatly enlarged sets of fingerprints, enlarged some fifty to sixty times﻿—both the photographs and the initialled enlargements are in the lower left-hand corners﻿—by my photographer and myself.”
-
-“Both made at the same time?”
-
-“The photographs were made at the same time﻿—yes.”
-
-“No, no﻿—were the fingerprints themselves?”
-
-===Chinese===
-
 “当今世界最权威的权威，对吧，医生？”
 
 “由我本人这么说未免不当，先生，而且不同意我的，人数恐怕不会少。”
@@ -2288,7 +2243,76 @@ From over Mr. Farr’s shoulder came an old, shaken voice﻿—the voice of Dud
 “不比您抬高或压低嗓音，就改变了那是您的嗓音这一事实，妨害更大。”
 
 “正是。那么，巴雷蒂医生，请您辨认这两张照片，告诉我们它们是什么。”
+===Original===
 
+Dr. Barretti took the two huge cardboard squares with their sinister black splotches and inspected them gravely. The jury, abruptly and violently agog with interest, hunched rapidly forward to the edges of their chairs.
+
+From over Mr. Farr’s shoulder came an old, shaken voice﻿—the voice of Dudley Lambert, empty of its erstwhile resonance as a pricked drum: “One moment﻿—one moment! Do I understand that you are offering these in evidence?”
+
+“I don’t know whether you understand it or not,” remarked Mr. Farr irritably. “It’s certainly what I intend to do as soon as I get them marked for identification. Now, Dr. Barretti﻿—”
+
+“Your Honour, I object to this﻿—I object!”
+
+“On what grounds?” inquired Judge Carver somewhat peremptorily, his own eyes fixed with undisguised interest on the large squares.
+
+“On the grounds that this entire performance is utterly irregular. I was not told that the witness held back by the prosecutor was a fingerprint expert, nor that﻿—”
+
+“You did not make any inquiries to that effect,” the judge reminded him unsympathetically.
+
+“I consider the entire performance nothing more or less than a trap, Your Honour. I know nothing about this man. I know nothing about fingerprints. I am not a police-court lawyer, but a﻿—”
+
+“Do you desire further to qualify Dr. Barretti as an expert by cross-examination?” inquired His Honour with more than his usual hint of acerbity.
+
+“I do not, Your Honour; as I stated, I am totally unable to cross-examine on the subject.”
+
+“I am sure that Dr. Barretti will hold himself at your disposal until you have had the time to consult or produce fingerprint experts of your own,” said Judge Carver, bending inquiring eyes on that urbane gentleman and the restive prosecutor.
+
+“Oh, by all means,” said Mr. Farr. “One day﻿—two days﻿—three days﻿—we willingly waive cross-examination until my distinguished adversary is completely prepared. May I proceed, Your Honour?”
+
+“You may.”
+
+“They represent two greatly enlarged sets of fingerprints, enlarged some fifty to sixty times﻿—both the photographs and the initialled enlargements are in the lower left-hand corners﻿—by my photographer and myself.”
+
+“Both made at the same time?”
+
+“The photographs were made at the same time﻿—yes.”
+
+“No, no﻿—were the fingerprints themselves?”
+
+===Chinese===
+巴雷蒂医生接过两块巨大的纸板方片，上面布着不祥的黑渍，他郑重地检视。陪审团骤然狂热地竖起了耳朵，齐齐朝椅边前倾。
+
+法尔先生肩后响起一个苍老而震颤的嗓音——达德利·兰伯特的嗓音，空落落的，昔日那点共鸣早被戳破，如一面破鼓：“且慢——且慢！我是否可以理解为，您要把这些提交为证物？”
+
+“您理解不理解，我不知道，”法尔先生烦躁地说。“反正等我标完待查记号，我就是要提交。那么，巴雷蒂医生——”
+
+“法官阁下，我反对这个——我反对！”
+
+“凭什么？”卡弗法官颇为专断地问，他自己的眼睛也毫不掩饰地盯着那两块大方片。
+
+“凭这整场做派彻头彻尾不合规矩。没人告诉我检察官扣下的证人是指纹专家，也没人——”
+
+“你并没有就此打听过，”法官毫不体恤地提醒他。
+
+“我认为这整场做派不折不扣就是个圈套，法官阁下。此人我毫不知情。指纹我一窍不通。我不是治安法庭的律师，我是——”
+
+“你是否愿意通过交叉询问，就巴雷蒂医生的专家资格再行核验？”法官阁下问，尖酸得超出往常。
+
+“我不愿意，法官阁下；我说了，这个题目我完全盘问不动。”
+
+“我相信巴雷蒂医生会听候您的调遣，直到您有时间咨询或请出您自己的指纹专家，”卡弗法官说着，把探询的目光投向那位温文绅士和那位坐立不安的检察官。
+
+“哦，悉听尊便，”法尔先生说。“一天——两天——三天——我们乐意将交叉询问展期，直到我杰出的对手准备停当。我可以继续了吗，法官阁下？”
+
+“可以。”
+
+“这两张照片代表两组高度放大的指纹，放大五十到六十倍——照片和签了姓名缩写的放大件都在左下角——由我的摄影师和我本人制作。”
+
+“两组是同时制作的？”
+
+“照片是同时拍摄的——是。”
+
+“不不——我问的是指纹本身？”
 ===Original===
 
 “Oh, no, at quite different times. The set at the right is a photograph of official prints﻿—prints made especially for our file; the one at the left, sometimes known as a casual print, was obtained from a surface at another date entirely.”
@@ -2334,61 +2358,6 @@ Through the courtroom there ran a stir﻿—a murmur﻿—that strange soaring h
 “Will you tell us why it was possible to obtain so sharply defined a print from this lamp?”
 
 ===Chinese===
-
-巴雷蒂医生接过两块巨大的纸板方片，上面布着不祥的黑渍，他郑重地检视。陪审团驟然狂热地竖起了耳朵，齐齐朝椅边前倾。
-
-法尔先生肩后响起一个苍老而震颤的嗓音——达德利·兰伯特的嗓音，空落落的，昔日那点共鸣早被戳破，如一面破鼓：“且慢——且慢！我是否可以理解为，您要把这些提交为证物？”
-
-“您理解不理解，我不知道，”法尔先生烦躁地说。“反正等我标完待查记号，我就是要提交。那么，巴雷蒂医生——”
-
-“法官阁下，我反对这个——我反对！”
-
-“凭什么？”卡弗法官颇为专断地问，他自己的眼睛也毫不掩饰地盯着那两块大方片。
-
-“凭这整场做派彻头彻尾不合规矩。没人告诉我检察官扣下的证人是指纹专家，也没人——”
-
-“你并没有就此打听过，”法官毫不体恤地提醒他。
-
-“我认为这整场做派不折不扣就是个圈套，法官阁下。此人我毫不知情。指纹我一窍不通。我不是治安法庭的律师，我是——”
-
-“你是否愿意通过交叉询问，就巴雷蒂医生的专家资格再行核验？”法官阁下问，尖酸得超出往常。
-
-“我不愿意，法官阁下；我说了，这个题目我完全盘问不动。”
-
-“我相信巴雷蒂医生会听候您的调遣，直到您有时间咨询或请出您自己的指纹专家，”卡弗法官说着，把探询的目光投向那位温文绅士和那位坐立不安的检察官。
-
-“哦，悉听尊便，”法尔先生说。“一天——两天——三天——我们乐意将交叉询问展期，直到我杰出的对手准备停当。我可以继续了吗，法官阁下？”
-
-“可以。”
-
-“这两张照片代表两组高度放大的指纹，放大五十到六十倍——照片和签了姓名缩写的放大件都在左下角——由我的摄影师和我本人制作。”
-
-“两组是同时制作的？”
-
-“照片是同时拍摄的——是。”
-
-“不不——我问的是指纹本身？”
-
-===Original===
-
-“Certainly. The hand that clasped the lamp was apparently quite moist, either from natural conditions of temperature or from some emotion. It had clasped the base, which was about six inches in diameter before it swelled into the portion that served as reservoir, quite firmly. The surface of the lamp had been lacquered in order to obviate polishing, making an excellent retaining surface. Furthermore, the impression was developed within twenty-four hours of the time of the murder, and the surface was at no time tampered with. The kerosene that had flowed from it freely flowed away from the base, and, in any case, the prints were on the upper portion of the base. All these circumstances united in making it possible to obtain an unusually fine print.”
-
-“One that leaves not the remotest possibility of error in comparison and identification?”
-
-“Not the remotest.”
-
-“Whose hand made those two sets of impressions, Dr. Barretti?”
-
-“The hand in both cases,” said Dr. Barretti, gravely and pleasantly, “was that of Mrs. Patrick Ives.”
-
-After a long time Mr. Farr said softly, “That is all, Dr. Barretti. Cross-examine.”
-
-And as though it had travelled a great distance and were very tired, the old strange voice that Mr. Lambert had found in the courtroom that afternoon said wearily, “No questions now. Later, perhaps﻿—later﻿—not now.”
-
-The fifth day of the Bellamy trial was over.
-
-===Chinese===
-
 “哦，不，时间完全不同。右边一组是正式捺印的翻拍——专为我们档案捺取的；左边那枚，有时称偶得指纹，是从一个平面上、完全另一天取得的。”
 
 “印痕清晰？”
@@ -2430,7 +2399,25 @@ The fifth day of the Bellamy trial was over.
 “在一盏黄铜灯的表面上——在索恩家庄园果园庄那间花匠小屋里找到的那盏灯。”
 
 “可否告诉我们，为什么从这盏灯上能取得轮廓这样鲜明的指纹？”
+===Original===
 
+“Certainly. The hand that clasped the lamp was apparently quite moist, either from natural conditions of temperature or from some emotion. It had clasped the base, which was about six inches in diameter before it swelled into the portion that served as reservoir, quite firmly. The surface of the lamp had been lacquered in order to obviate polishing, making an excellent retaining surface. Furthermore, the impression was developed within twenty-four hours of the time of the murder, and the surface was at no time tampered with. The kerosene that had flowed from it freely flowed away from the base, and, in any case, the prints were on the upper portion of the base. All these circumstances united in making it possible to obtain an unusually fine print.”
+
+“One that leaves not the remotest possibility of error in comparison and identification?”
+
+“Not the remotest.”
+
+“Whose hand made those two sets of impressions, Dr. Barretti?”
+
+“The hand in both cases,” said Dr. Barretti, gravely and pleasantly, “was that of Mrs. Patrick Ives.”
+
+After a long time Mr. Farr said softly, “That is all, Dr. Barretti. Cross-examine.”
+
+And as though it had travelled a great distance and were very tired, the old strange voice that Mr. Lambert had found in the courtroom that afternoon said wearily, “No questions now. Later, perhaps﻿—later﻿—not now.”
+
+The fifth day of the Bellamy trial was over.
+
+===Chinese===
 “当然。握灯的那只手显然相当潮润，或是天热，或是某种情绪使然。它握住灯座——灯座在鼓起成储油腔之前直径约六英寸——握得相当实。灯面上为免擦拭上过漆，成了极好的留痕面。加之，印痕是在凶案后二十四小时之内显现的，其间表面未受任何搅动。溢出的煤油都朝背离灯座的方向流走；况且指纹位于灯座上部。这一切凑在一起，使取得一枚格外完好的指纹成为可能。”
 
 “一枚在比对与认定上连最远的一丝出错可能都不留的印痕？”

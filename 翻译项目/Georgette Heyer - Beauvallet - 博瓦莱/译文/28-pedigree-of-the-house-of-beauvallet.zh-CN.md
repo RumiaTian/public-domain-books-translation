@@ -4,7 +4,7 @@
 Pedigree of the House of Beauvallet for those readers who are interested in the fortunes of the descendants of **Simon the Coldheart**, 1st Baron Beauvallet.
 
 ===Chinese===
-博瓦莱家族族谱——为关注博瓦莱家首代男爵**「铁石心肠」西蒙**后裔际遇的读者而作。
+博瓦莱家族族谱——为关注博瓦莱家首代男爵**“铁石心肠”西蒙**后裔际遇的读者而作。
 
 ===Original===
 [1] b. 1385, out of wedlock. Son of Geoffrey, Earl of Malvallet and of Jehanne, a peasant. Fought at Shewsbury as Squire to Fulk, Earl of Montlice, and was Knighted 1403. Later acquired Barony of Beauvallet in Bedfordsiire. Was present at Battle of Agincourt, and accompanied Henry V on his Second Campaign to France. Captured Town and Castle of Belrémy. m. 1421, Margaret, Countess of Belrémy, and returned with her later to England. Domestic life somewhat Disturbed by Uncertain Temper of Margaret and Unruly Behavour of his heir, Geoffrey (q. v.). Was Greatly Addicted in Old Age to the Recounting of his Early Reminiscences, and derived Considerable Enjoyment from the Perusal of the Chronicles of his close friend Alan, Earl of Montlice. Was frequently heard to Deplore the Effeminacy of the Younger Generation. d. 1452, of the Stone, which he Suffered with Great Fortitude.
@@ -52,7 +52,7 @@ Pedigree of the House of Beauvallet for those readers who are interested in the 
 [3.3] Called the “Iron-Handed.” b. 1450. Reputed to favour his Grandfather. Early joined Henry, Earl of Richmond, in France, and afterwards accompanied him to England. Took a prominent part in the Battle of Bosworth, but was very Meagrely Rewarded for his services. To amend this Oversight on the part of Henry, he took as his 2nd Wife, Eleanor, heiress of James, Earl of Malvallet, his 1st Wife having died without issue. d. 1515, as the Result of a Fatal Fall in the Jousting Field, to which Sport, even in old age, he was Extremely Partial.
 
 ===Chinese===
-[3.3] 人称「铁手」。生于 1450 年。据传样貌酷肖其祖父。早岁赴法兰西投效里士满伯爵亨利，其后随他重返英格兰。于博斯沃思战役中功勋卓著，所得酬庸却甚微薄。为弥补亨利这边的这一疏忽，他续娶马尔瓦莱伯爵詹姆斯的继承人埃莉诺为第二任妻子——元配已故，身后无出。卒于 1515 年，缘于比武场上一场致命的坠马；对这项竞技，他纵至暮年仍酷嗜殊深。
+[3.3] 人称“铁手”。生于 1450 年。据传样貌酷肖其祖父。早岁赴法兰西投效里士满伯爵亨利，其后随他重返英格兰。于博斯沃思战役中功勋卓著，所得酬庸却甚微薄。为弥补亨利这边的这一疏忽，他续娶马尔瓦莱伯爵詹姆斯的继承人埃莉诺为第二任妻子——元配已故，身后无出。卒于 1515 年，缘于比武场上一场致命的坠马；对这项竞技，他纵至暮年仍酷嗜殊深。
 
 ===Original===
 [4.1]d. 1487. Became a Nun, in consequence of an Indiscretion.
@@ -70,7 +70,7 @@ Pedigree of the House of Beauvallet for those readers who are interested in the 
 [4.3] Called the “Good Baron.” b. 1490. Led a Life of Great Piety, and married, 1512, Joanna, daughter and co-heiress of Henry, Lord Alreston. Formed various plans for the Advancement of the Family, but these were Unhappily Frustrated. He ended his life on Tower Hill, 1539, as an outcome of a Misunderstanding with Henry VIII.
 
 ===Chinese===
-[4.3] 人称「好男爵」。生于 1490 年。度着极为虔敬的一生，1512 年迎娶亨利·阿尔雷斯顿勋爵之女兼共同继承人乔安娜。曾为家族的显达擘画种种方略，惜乎尽皆不幸受挫。他于 1539 年殒命塔丘，起因是与亨利八世的一场误会。
+[4.3] 人称“好男爵”。生于 1490 年。度着极为虔敬的一生，1512 年迎娶亨利·阿尔雷斯顿勋爵之女兼共同继承人乔安娜。曾为家族的显达擘画种种方略，惜乎尽皆不幸受挫。他于 1539 年殒命塔丘，起因是与亨利八世的一场误会。
 
 ===Original===
 [4.4] b. 1491. Died in Infancy, owing to Overtight Swaddling-Bands.
@@ -94,7 +94,7 @@ Pedigree of the House of Beauvallet for those readers who are interested in the 
 [5.3] b. 1516. Married when still a Child to a Gentleman of Respectable Lineage. Her Calmness of Temper and Philosophical Outlook were the Admiration of her Acquaintances. Upon hearing the News of her Father’s End she is Reported to have said: “There goes Joanna’s Mission. God’s Will be done.” Her brother’s Fate, as a Martyr to Science, induced her to remark that it might have been Foreseen from the First.
 
 ===Chinese===
-[5.3] 生于 1516 年。尚在稚龄便嫁与一位门第体面的绅士。其性情之恬静与达观之胸怀，为相识诸人所激赏。据传闻悉父亲死讯时，她曾言：「乔安娜的使命就此完结。愿上帝的旨意成就。」其兄殉身科学的命运，令她评说道，此事或许从一开始便可以预见。
+[5.3] 生于 1516 年。尚在稚龄便嫁与一位门第体面的绅士。其性情之恬静与达观之胸怀，为相识诸人所激赏。据传闻悉父亲死讯时，她曾言：“乔安娜的使命就此完结。愿上帝的旨意成就。”其兄殉身科学的命运，令她评说道，此事或许从一开始便可以预见。
 
 ===Original===
 [5.4] b. 1517. Upon the death of his Father he Prudently withdrew to the Continent, but returned on hearing of his Brother’s End, and by Careful Policy won back the confiscated Title and Estates. m. 1547, Adela, daughter of a Nobleman of Large Fortune, and managed to Survive the Reigns of Edward VI and Mary I. His Foresight led him secretly to Forsake the Old Religion during the latter years of Mary’s reign, and to open Tentative Communications with the Protestant Party. Owing to an Unfortunate Remark he fell into Disfavour under Elizabeth, but managed to reinstate himself by the Judicious Tender of a Handsome Present. He afterwards withdrew to his Estates, but his latter years were Disturbed by the Impetuous Conduct of his Younger Son, whose Daring Spirit, and Astonishing Exploits occasioned him Grave Misgivings. He passed away, 1580, in the arms of his heir, Gerard, who was said greatly to resemble him.

@@ -45,7 +45,8 @@ My Lord Barham, when he left Arlington Street, sauntered back to his lodgings in
 
 My lord came to his rooms in Half Moon Street to find that a visitor awaited him. My lord’s valet took his hat and cane, and murmured the name of Markham. My lord listened with a head gently inclined in interest, and went into his dining-room, smoothing a wrinkle from a satin sleeve.
 ===Chinese===
-这时，尊贵的查尔斯（The Honourable Charles）露面来请梅里奥特先生（Mr. Merriot），进一步的商谈便到此为止。普鲁登丝（Prudence）随贝尔福特先生（Mr. Belfort）去了。当天晚些时候，她在怀特俱乐部（White's）遇见安东尼爵士（Sir Anthony）。她一时有些窘迫，可范肖（Fanshawe）举止间自有什么，把那点窘迫驱散了。他陪她走回家去；倘若她还提心他会来一段情话绵绵，这份担忧也很快烟消云散。他果然如自己说过的那样，做她的极好的朋友。直到同他分手以后，她才意识到这位绅士的态度里占有欲何等强烈。他似乎认为她已然属于他了。她细细思量这个问题，得出的结论是：他这样想，或许不无道理。
+
+这时，尊敬的查尔斯（The Honourable Charles）露面来请梅里奥特先生（Mr. Merriot），进一步的商谈便到此为止。普鲁登丝（Prudence）随贝尔福特先生（Mr. Belfort）去了。当天晚些时候，她在怀特俱乐部（White's）遇见安东尼爵士（Sir Anthony）。她一时有些窘迫，可范肖（Fanshawe）举止间自有什么，把那点窘迫驱散了。他陪她走回家去；倘若她还提心他会来一段情话绵绵，这份担忧也很快烟消云散。他果然如自己说过的那样，做她的极好的朋友。直到同他分手以后，她才意识到这位绅士的态度里占有欲何等强烈。他似乎认为她已然属于他了。她细细思量这个问题，得出的结论是：他这样想，或许不无道理。
 
 巴勒姆勋爵（Lord Barham）离开阿灵顿街（Arlington Street）后，一路闲庭信步地踱回寓所，兴致极佳。安东尼爵士对这出化装把戏知道了个底朝天，他对此全无异议；同原定计划区区这样一点偏差，还不足以搅扰勋爵大人的心绪。那颗敏捷的头脑，正忙着把安东尼爵士嵌进勋爵大人的运筹妙局里去。他带着得意的微笑暗自盘算：那位万事不肯轻信的约翰（John），就该瞧瞧，连一个睡眼惺忪的大汉，也得如何随着他的笛声起舞。
 

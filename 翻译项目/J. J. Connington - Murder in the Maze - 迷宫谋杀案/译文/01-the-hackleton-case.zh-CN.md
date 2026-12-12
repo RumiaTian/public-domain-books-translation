@@ -76,9 +76,10 @@ The barrister nodded:
 “Constructive murder, simply. But that would be a trifle to Hackleton. He’d do anything for money.”
 
 ===Chinese===
+
 “那么你自认稳能拿下他？他自己心里有数吗？”
 “我料他有数。”
-“照我听到的种种，他这人讲起天良来，可没什么可夸口的。他是靠投机“棺材船”（超额投保、专等沉底的破船）起家的，对吧？我记得好像还不止一回跟保险公司闹过麻烦。”
+“照我听到的种种，他这人讲起天良来，可没什么可夸口的。他是靠投机‘棺材船’（超额投保、专等沉底的破船）起家的，对吧？我记得好像还不止一回跟保险公司闹过麻烦。”
 出庭律师点点头：
 “说白了，就是推定谋杀。可这对哈克尔顿不过是桩小事。为了钱，他什么都干得出来。”
 
@@ -310,9 +311,10 @@ The sound of the piano reasserted itself in the comparative silence which follow
 “It sounds like him. Since he had that attack of sleepy sickness he always fumbles a bit on his chords—doesn’t seem able to manage his fingers perfectly. That makes this din all the harder to bear.”
 
 ===Chinese===
+
 “我想，这是我那外甥在弹吧？”他质问道。
 “方才他还在花园里朝靶子掷飞镖，”斯滕内斯解释道，“不过我想，几分钟前他进屋了。”
-“听着就像他。自从害过那场嗜睡症，他按和弦总要打个磕绊——手指头好像总不能完全听使唤。这样一来，这片噪音就更叫人难以忍受了。”
+“听着就像他。自从害过那场嗜睡性脑炎，他按和弦总要打个磕绊——手指头好像总不能完全听使唤。这样一来，这片噪音就更叫人难以忍受了。”
 
 ===Original===
 Stenness refrained from any comment. Roger, after a pause, continued irritably.
@@ -339,7 +341,8 @@ In order to give his irritation time to cool down, Roger refrained from speaking
 “Must you hammer that piano for hours at a time, Arthur? I hate to interfere with your simple pleasures, of course; but the infernal din you make has had quite a long enough run. You’ve played ‘Frühlingsrauschen’ at least two dozen times today; and that’s just twenty-four times oftener than I want to hear it. You can cut it out of the bill, after this. In fact, you can leave the piano alone, once for all. I’m sick of hearing you play. You’re a nuisance to everyone, raising Pandemonium at all hours of the day. Find some quieter amusement, or clear out of the house.”
 
 ===Chinese===
-为了让火气有个冷却的工夫，罗杰没有立刻开口。他示意外甥坐下，自己则掏出雪茄匣，忙起的点烟的一应准备。雪茄燃得旺透了，他才转过身来。
+
+为了让火气有个冷却的工夫，罗杰没有立刻开口。他示意外甥坐下，自己则掏出雪茄烟盒，不慌不忙地做着点烟的一应准备。雪茄燃得旺透了，他才转过身来。
 “阿瑟，你就非得一连几个钟头地砸那架钢琴吗？我自然不愿干涉你这点简单的乐趣；可你弄出来的这片地狱般的喧闹，也叫得够久了。今天你把《春之喧响》足足弹了两打遍；而这恰好比我愿意听的遍数，多了二十四遍。往后，你就把这支曲子从节目单上划掉吧。不客气说，这架钢琴你从此就别碰了。听你弹琴，我听腻了。你就是满宅上下的祸害，一天到晚不管什么时辰，都闹得天翻地覆。要么找点安静些的消遣，要么就从这个家里滚出去。”
 
 ===Original===
@@ -461,5 +464,6 @@ He replaced the A.B.C. on its shelf and went up to his own room. First locking t
 “Nothing else? No, all the rest of the stuff is waiting for me in London.”
 
 ===Chinese===
-他把 A.B.C. 时刻表放回架上，上楼进了自己的房间。先锁上门，然后不慌不忙地动手，把剃刀和其他盥洗用品装进一只手提箱。装完之后，他环视了一遍房间。
+
+他把 A.B.C. 时刻表放回架上，上楼进了自己的房间。先锁上门，然后不慌不忙地动手，把剃刀和其他盥洗用品装进一只手提公文箱。装完之后，他环视了一遍房间。
 “还有别的吗？没有了，其余的东西，都在伦敦等着我呢。”

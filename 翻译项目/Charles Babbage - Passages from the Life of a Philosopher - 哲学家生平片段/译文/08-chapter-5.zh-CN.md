@@ -72,7 +72,7 @@ Having made various drawings, I now began to make models of some portions of the
 
 我考虑到，一台只执行孤立算术运算的机器，相比之下价值不大，除非它极易调定去做它的工作，而且它执行分派给它的任何任务时不仅准确，还须十分迅速。
 
-另一方面，差分法提供了一条普遍原理：一切数表都可以循有限的区段、按同一种划一的步骤算出来。再者，差分法只需要做加法的机械。不过，要保证印出的数表准确，就必须让计算机表的机器同时把表排成活字，或者供出一个模子，好浇铸数表的电铸版。
+另一方面，差分法提供了一条普遍原理：一切数表都可以循有限的区段、按同一种划一的步骤算出来。再者，差分法只需要做加法的机械。不过，要保证印出的数表准确，就必须让计算数表的机器同时把表排成活字，或者供出一个模子，好浇铸数表的电铸版。
 
 我开始勾画完成所需各项局部工序的安排。算术部分必须包含两个不同的过程——把一个数字加到另一个数字上的能力，以及必要时向高一位进十的能力。
 
@@ -195,10 +195,6 @@ An exact copy of this machine was made by Messrs. Donkin and Co., for the Englis
 这台机器的一具精确复制品由唐金公司为英国政府制成，现在萨默塞特府登记总监署使用。很可惜，这件英国工艺的样品没有送到国际博览会上展出。
 
 ### Explanation of the Difference Engine / 差分机原理解说
-
-### Explanation of the Difference Engine /
-
-### Explanation of the Difference Engine / 
 ===Original===
 
 Those who are only familiar with ordinary arithmetic may, by following out with the pen some of the examples which will be given, easily make themselves acquainted with the simple principles on which the Difference Engine acts.
@@ -260,7 +256,8 @@ Now the Table we have been considering is, in fact, merely a Table whose first d
 
 数。
 
-磅数							表。
+磅数
+							表。
 
 价。
 
@@ -268,15 +265,25 @@ Now the Table we have been considering is, in fact, merely a Table whose first d
 
 便士
 
-1							0							5
+1
+							0
+							5
 
-2							0							10
+2
+							0
+							10
 
-3							1							3
+3
+							1
+							3
 
-4							1							8
+4
+							1
+							8
 
-5							2							1
+5
+							2
+							1
 
 这张表有两种算法：——
 
@@ -362,17 +369,27 @@ If papa fail to inform him, let him go to mamma, who will not fail to find means
 
 ===Chinese===
 
-表。							一阶差。
+表。
+							一阶差。
 
-1							5							5
+1
+							5
+							5
 
-2							10							5
+2
+							10
+							5
 
-3							15							5
+3
+							15
+							5
 
-4							20							5
+4
+							20
+							5
 
-5							25
+5
+							25
 
 因此，任何一台能把一个数加到另一个数上、同时为下一步保留那个叫作一阶差的原数的机器，就能算出所有这一类表。
 
@@ -485,25 +502,48 @@ If the reader will take the trouble to calculate with his pencil the five groups
 
 ===Chinese===
 
-在肉价表那个例子里，显然，只要把同一个不变的差不断加到首项上，表就造成了。现在假设我们把弹子组各组的数目排成一列，像排各种重量的肉价那样。这一回不加分，而是用表里后一组的数字减去前一组的数字。过程如下：——
+在肉价表那个例子里，显然，只要把同一个不变的差不断加到首项上，表就造成了。现在假设我们把弹子组各组的数目排成一列，像排各种重量的肉价那样。这一回不加差，而是用表里后一组的数字减去前一组的数字。过程如下：——
 
-组的号数。							表。							一阶差。							二阶差。
+组的号数。
+							表。
+							一阶差。
+							二阶差。
 
-每组弹子数。							各组弹子数与下一组之差。
+每组弹子数。
+							各组弹子数与下一组之差。
 
-1							1							1							1
+1
+							1
+							1
+							1
 
-2							3							2							1
+2
+							3
+							2
+							1
 
-3							6							3							1
+3
+							6
+							3
+							1
 
-4							10							4							1
+4
+							10
+							4
+							1
 
-5							15							5							1
+5
+							15
+							5
+							1
 
-6							21							6
+6
+							21
+							6
 
-7							28							7
+7
+							28
+							7
 
 这样造出的第三列，惯常称为一阶差列。在眼前这个例子里，这一列显然代表自然数。而我们已知自然数的一阶差恒定、等于一。可见，表示弹子组的这串数的表，单靠加法就可以造到任意长——用 1 做表的首数，用 1 做一阶差，也用 1 做二阶差——这最后一项永远不变。
 
@@ -511,13 +551,17 @@ If the reader will take the trouble to calculate with his pencil the five groups
 
 比如，要求第五组的弹子数，这样做：——
 
-取组号							5
+取组号
+							5
 
-给这个数加 1，得							6
+给这个数加 1，得
+							6
 
-两数相乘							2)30
+两数相乘
+							2)30
 
-乘积除以 2							15
+乘积除以 2
+							15
 
 得出 15，即第 5 组的弹子数。
 
@@ -728,19 +772,41 @@ Divide by 2
 
 他自己的三角形数相加而成的这串新数是——
 
-号数。							表。							一阶差。							二阶差。							三阶差。
+号数。
+							表。
+							一阶差。
+							二阶差。
+							三阶差。
 
-1							1							3							3							1
+1
+							1
+							3
+							3
+							1
 
-2							4							6							4							1
+2
+							4
+							6
+							4
+							1
 
-3							10							10							5							1
+3
+							10
+							10
+							5
+							1
 
-4							20							15							6
+4
+							20
+							15
+							6
 
-5							35							21
+5
+							35
+							21
 
-6							56
+6
+							56
 
 他一眼就能看出：这张三角棱锥炮弹数表，只要接连加差就能任意延长，第三差是恒定的。
 
@@ -756,27 +822,36 @@ Divide by 2
 
 又，求任一三角形数的法则是：——
 
-取组号							5
+取组号
+							5
 
-给这个数加 1，得							6
+给这个数加 1，得
+							6
 
-两数相乘							2)30
+两数相乘
+							2)30
 
-乘积除以 2							15
+乘积除以 2
+							15
 
 此即第 5 组的弹子数。
 
 现在让我们对炮弹数表作一个大胆的猜想，试试这条法则：——
 
-取所求表数的那个数，设为							5
+取所求表数的那个数，设为
+							5
 
-给它加 1							6
+给它加 1
+							6
 
-再给这个数加 1							7
+再给这个数加 1
+							7
 
-三数连乘							2)210
+三数连乘
+							2)210
 
-除以 2							105
+除以 2
+							105
 
 ===Original===
 
@@ -817,11 +892,14 @@ Hence the importance of having machinery to calculate by differences, which, if 
 
 n
 
-给它加 1							n + 1
+给它加 1
+							n + 1
 
-给这个再加 1							n + 2
+给这个再加 1
+							n + 2
 
-三数连乘							n ×(n + 1) ×(n + 2)
+三数连乘
+							n ×(n + 1) ×(n + 2)
 
 除以 1 × 2 × 3。结果即所求的表数。
 
@@ -936,13 +1014,17 @@ Several such axes, with their figure wheels, might be placed around a system of 
 
 做加法的人自言自语：——
 
-4 加 8 得 12：							写 2 进一。
+4 加 8 得 12：
+							写 2 进一。
 
-进的 1 加 6 是 7，7 加 4 得 11：							写 1 进一。
+进的 1 加 6 是 7，7 加 4 得 11：
+							写 1 进一。
 
-进的 1 加 5 是 6，6 加 6 得 12：							写 2 进一。
+进的 1 加 5 是 6，6 加 6 得 12：
+							写 2 进一。
 
-进的 1 加 4 是 5，5 加 2 得 7：							写 7。
+进的 1 加 4 是 5，5 加 2 得 7：
+							写 7。
 
 好，一个数加另一个数所需时间的长短，主要看相加的位数多少。倘若我们能说出心智把两个数字加起来的平均时间，那么把任意多位数加到同位的另一个数上所需的时间，就等于那个平均时间乘以一个数的位数。
 
@@ -1074,44 +1156,73 @@ Record the carriages.
 
 步骤
 
-2							6							4							8
+2
+							6
+							4
+							8
 
-4							5							8							4
+4
+							5
+							8
+							4
 
-1 加个位 = 4							2							6							4							2
+1 加个位 = 4
+							2
+							6
+							4
+							2
 
 2 进位
 
 1
 
-2							6							5							2
+2
+							6
+							5
+							2
 
 3 加十位 = 8
 
 8
 
-2							6							3							2
+2
+							6
+							3
+							2
 
 4 进位
 
 1
 
-2							7							3							2
+2
+							7
+							3
+							2
 
 5 加百位 = 5
 
 5
 
-2							2							3							2
+2
+							2
+							3
+							2
 
 6 进位
 							1
 
-3							2							3							2
+3
+							2
+							3
+							2
 
-7 加千位 = 4							4
+7 加千位 = 4
+							4
 
-7							2							3							2
+7
+							2
+							3
+							2
 
 8 进 0。无进位。
 
@@ -1119,17 +1230,35 @@ Record the carriages.
 
 步骤
 
-2							6							4							8
+2
+							6
+							4
+							8
 
-4							5							6							4
+4
+							5
+							6
+							4
 
-1							6							1							0							2							每个数字同上方数字相加。
+1
+							6
+							1
+							0
+							2
+							每个数字同上方数字相加。
 
-1							1							1
+1
+							1
+							1
 
 记录各进位。
 
-2							7							2							1							2							把上面的进位加上。
+2
+							7
+							2
+							1
+							2
+							把上面的进位加上。
 
 ===Original===
 
@@ -1205,35 +1334,59 @@ The mechanical means I employed to make these carriages bears some slight analog
 
 步骤
 
-8							4							7							3
+8
+							4
+							7
+							3
 
-1							5							2							8
+1
+							5
+							2
+							8
 
 1 加全部数字
 
-9							9							9							1
+9
+							9
+							9
+							1
 
 2 进十位并预告下一位进位
 
 1
 
-9							9							0							1
+9
+							9
+							0
+							1
 
 3 进百位，同上
 
 1
 
-9							0							0							1
+9
+							0
+							0
+							1
 
 4 进千位，同上
 
 1
 
-0							0							0							0							1
+0
+							0
+							0
+							0
+							1
 
-5 进万位							1
+5 进万位
+							1
 
-1							0							0							0							1
+1
+							0
+							0
+							0
+							1
 
 在这个例子中，各进位只是相继地成为已知，其数目与相加的位数相当；因此，两个各五十位的数相加，单纯加法只要九秒，而可能的进位却要耗五十秒。
 
@@ -1256,8 +1409,6 @@ The process of simplifying this form of carriage occupied me, at intervals, duri
 简化这种形式的进位的过程，断断续续占去了我长长一系列年头。分析机对算术运算的机械执行，要求最为广泛。分析机所需同类部件之多，有的地方超过五万件，这使得每个部件哪怕最简单的改进都成了头等重要的事，尤其关系到造价的降低。
 
 ### Description of the Existing Portion of Difference Engine No. 1 / 第一台差分机现存部分描述
-
-### Description of the Existing Portion of Difference Engine No. 1 / 
 ===Original===
 
 That portion of Difference Engine, No. 1, which during the last twenty years has been in the museum of King’s College, at Somerset House, is represented in the woodcut opposite the title page.

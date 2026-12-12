@@ -9,9 +9,9 @@ Pleasured by the artfulness of his own sophistry, he procured a provision of *la
 ===Chinese===
 一天早晨，特里斯特雷姆发现切好的橙子旁边多了一张她的短简。简不长，可他读了一遍又一遍，结果不顾写简人的本意，竟把它读长了。简上告诉他，为避暑租下的那座小屋渐渐可以住人了。眼下各旅馆只有一家备好待客，还偏是最差的一家。不过再过两礼拜，其余的也要陆续开门；在此期间，倘若本周之内他愿意跑一趟，小屋里有一间房归他使用。
 
-“本周之内，”特里斯特雷姆自言自语道；“嗯——今天下午不也在本周之内么，今天下午我就去。”
+「本周之内，」特里斯特雷姆自言自语道；「嗯——今天下午不也在本周之内么，今天下午我就去。」
 
-他为自己诡辩的巧妙而得意，备下一批 *langues dorées*（金舌酥饼）——她爱吃的一样茶食，到蒂凡尼（Tiffany’s）取了按先前吩咐做好的红宝石蛋白石首饰一套，两点钟便登上了开往纽波特（Newport）的快车。
+他为自己诡辩的巧妙而得意，备下一批 *langues dorées*（金舌酥饼）——她爱吃的一样茶食，到蒂凡尼（Tiffany』s）取了按先前吩咐做好的红宝石与欧泊首饰，两点钟便登上了开往纽波特（Newport）的快车。
 
 ===Original===
 The train reached New London before Tristrem had so much as glanced at a volume which he held in his hand. He had little need of anything to occupy his thoughts. His mind was a scenario in which he followed the changes and convolutions of an entertainment more alluring than any that romancer or playwright could convey. He was in that mood which we all of us have experienced, in which life seems not only worth living, but a fountain of delight as well. Were ever fields more green or sky more fair? And such a promise as the future held! In his hearing was a choir of thrushes, and on his spirit had been thrown a mantle so subtle, yet of texture so insistent, that no thought not wholly pure could pierce the woof or find a vantage-ground therein. He was in that mood in which one feels an ascension of virtues, the companionship of unviolated illusions, the pomp and purple of worship, a communion with all that is best, a repulsion of all that is base﻿—that mood in which hymns mount unsummoned from the heart.
@@ -35,7 +35,7 @@ They had found seats on the porch. Tristrem explained his haste, apologizing for
 ===Chinese===
 车站上有个黑人，是辆马车的车夫，特里斯特雷姆便把自己托付给他。不多时，马车沿着贴海的马路辚辚驶过，在一座小小的别墅门前停住。游廊上坐着拉里坦太太，认出来客，她便迎下小径来，连声说着欢喜与欢迎。一眼便看得出，女儿的这个选择让她称心。
 
-“可我们没想到你会来，”她说。“薇奥拉告诉我，你星期六以前不会到。不过我真高兴你来了；这地方眼下还没有几个人。薇奥拉骑马去了。已经过七点了，对不对？她这会儿早该回来了。你怎么不捎个信来？我们会到车站接你的。”
+「可我们没想到你会来，」她说。「薇奥拉告诉我，你星期六以前不会到。不过我真高兴你来了；这地方眼下还没有几个人。薇奥拉骑马去了。已经过七点了，对不对？她这会儿早该回来了。你怎么不捎个信来？我们会到车站接你的。」
 
 两人在游廊上落了座。特里斯特雷姆解释了自己何以这样性急，并为忘记发电报道了歉。这份性急在拉里坦太太看来情有可原，随之而来的心不在焉也不难体谅。于是两人攀谈了一阵。特里斯特雷姆转达了他父亲的问候，也得知范诺登先生的信都已收到。甚至有话提到九月里完婚的可能。随后一个小小的计谋策划出来：晚饭马上就开——实际上只等薇奥拉回来。在这之前，特里斯特雷姆先回自己房里，拉里坦太太对他的到来只字不提，等通报开饭时，由一个仆人去敲他的门，那时他再露面，好让薇奥拉尝一尝货真价实的意外之喜。
 
@@ -61,13 +61,13 @@ Before the sentence was completed, Tristrem was at the gate. Hatless, with one h
 
 And as Tristrem reached to aid her with the burden, the girl’s eyes opened, “It’s nothing.” She raised her ungloved hand, “I﻿—” and swooned again.
 ===Chinese===
-“她只是晕过去了，”有人在说；“一分钟前还好好的。”
+「她只是晕过去了，」有人在说；「一分钟前还好好的。」
 
-这句话还没说完，特里斯特雷姆已到了门口。没戴帽子，一只手未脱手套，另一只手攥着断了的马鞭，骑装从下摆到腰身撕裂开来，满身尘土，披头散发，双眼紧闭，脸上带着致命剧痛的灰白与抽紧——薇奥拉·拉里坦由母亲拦腰扶着，躺倒在她母亲怀里。
+这句话还没说完，特里斯特雷姆已到了门口。没戴帽子，一只手未戴手套，另一只手攥着断了的马鞭，骑装从下摆到腰身撕裂开来，满身尘土，披头散发，双眼紧闭，脸上带着致命剧痛的灰白与抽紧——薇奥拉·拉里坦由母亲拦腰扶着，躺倒在她母亲怀里。
 
-“帮我扶她进屋去，”母亲呻吟道。随即发觉特里斯特雷姆在身旁，又添了一句：“她被摔下来了；我早知道会这样——我早知道——”
+「帮我扶她进屋去，」母亲呻吟道。随即发觉特里斯特雷姆在身旁，又添了一句：「她被摔下来了；我早知道会这样——我早知道——」
 
-特里斯特雷姆伸手去帮着接抱时，姑娘的眼睛睁开了。“没什么。”她抬起那只未戴手套的手，“我——”话音未落又晕了过去。
+特里斯特雷姆伸手去帮着接抱时，姑娘的眼睛睁开了。「没什么。」她抬起那只未戴手套的手，「我——」话音未落又晕了过去。
 
 ===Original===
 They bore her into a little sitting room, and laid her down. Mrs. Raritan followed, distraught with fright. In her helplessness, words came from her unsequenced and obscure. But soon she seemed to feel the need of action. One servant she despatched for a physician, from another a restorative was obtained. And Tristrem, meanwhile, knelt at the girl’s side, beating her hand with his. It had been scratched, he noticed, as by a briar, and under the nails were stains such as might come from plucking berries that are red.
@@ -80,7 +80,7 @@ As he tried to take from her the whip, that he might rub the hand that held it t
 
 他正想从她手里取下马鞭，好揉一揉那只握鞭的手，姑娘又醒转过来。晕厥不过片刻工夫，可在守着的人看来，已是无法计量的长久。她抽回被他握着的手，撑起身子望着他；她的嘴唇颤抖起来，眼睛里蓄满了泪。
 
-“我的心肝，”拉里坦太太抽泣道，“你摔坏了没有？告诉我。是怎么出的事？是马脱缰跑了么？哦，薇奥拉，我就知道要出事。你伤在哪儿了？马没有拖着你跑吧？”
+「我的心肝，」拉里坦太太抽泣道，「你摔坏了没有？告诉我。是怎么出的事？是马脱缰跑了么？哦，薇奥拉，我就知道要出事。你伤在哪儿了？马没有拖着你跑吧？」
 
 ===Original===
 The girl turned to her mother almost wonderingly. It seemed to Tristrem that she was not yet wholly herself.
@@ -91,7 +91,7 @@ Tristrem sought to raise her, but she motioned him back and caught her mother’
 ===Chinese===
 姑娘转向母亲，神情近乎诧异。在特里斯特雷姆看来，她还没有完全回过神来。
 
-“是的，”她答道；“不，我是说——不，它没有，是意外，它受惊了。千万扶我上楼去吧。”说完，她的头又垂落在靠垫上。
+「是的，」她答道；「不，我是说——不，它没有，是意外，它受惊了。千万扶我上楼去吧。」说完，她的头又垂落在靠垫上。
 
 特里斯特雷姆想扶她起来，她却打手势止住他，抓住母亲的手，借力站起身，让那条手臂揽住自己的腰，就这样被搀扶着走了出去。
 
@@ -104,9 +104,9 @@ Tristrem followed them to the hall. On the porch a man loitered, hat in hand; as
 ===Chinese===
 特里斯特雷姆跟到门厅。游廊上有个男人在盘桓，帽子拿在手里；特里斯特雷姆走近时，他若有所思地摩挲着帽檐。
 
-“约莫一个钟头前我就瞧见那匹马了，”他说，“我正要去卡斯韦尔家（Caswell’s）。”说完这话，他曲起胳膊朝后一指。“就在那下头，去海角（the Point）的路上，”他解释道，“路过哈扎德家（Hazard’s）时我朝横路上瞅了一眼——我管它叫路，其实走上一截就不过是条牛道，净是灌木什么的。可就在路那头我瞧见了那匹马。它安安静静地啃着草，乖得很。我没大留意，只当它是拴着的。唔，回头再来时我又瞅了一眼；它不在了，可我刚到拐弯就听见有人喊，我就停了车。一个男人跑过来跟我说：‘有位太太伤着了，能不能捎她一段？’‘在哪儿？’我说。‘那下头，’他说，‘哈扎德家后头；她被摔下来了。’我就调了头，可不，她真在那儿，靠着栅栏，晕晕乎乎的样子。我说：‘太太，您伤着没有？’她说：‘没有，’问我能不能把她送回家来，这时我才瞧见她的裙子撕破了。她上了车，我问她帽子哪儿去了，她说落在后头了，不过不要紧，她只想回家。往这儿赶的时候我把瞧见马的事跟她说了一遍，问那是不是怀特家（White’s）的马，她说：‘是，正是。’我本想问她是在哪儿摔的，可她像是要晕的样子，可不，刚到这儿她就晕过去了。我老说，女人们就不该让她们骑马，差点儿没摔断脖子；说不定就——”
+「约莫一个钟头前我就瞧见那匹马了，」他说，「我正要去卡斯韦尔家（Caswell』s）。」说完这话，他曲起胳膊朝后一指。「就在那下头，去海角（the Point）的路上，」他解释道，「路过哈扎德家（Hazard』s）时我朝横路上瞅了一眼——我管它叫路，其实走上一截就不过是条牛道，净是灌木什么的。可就在路那头我瞧见了那匹马。它安安静静地啃着草，乖得很。我没大留意，只当它是拴着的。唔，回头再来时我又瞅了一眼；它不在了，可我刚到拐弯就听见有人喊，我就停了车。一个男人跑过来跟我说：『有位女士伤着了，能不能捎她一段？』『在哪儿？』我说。『那下头，』他说，『哈扎德家后头；她被摔下来了。』我就调了头，可不，她真在那儿，靠着栅栏，晕晕乎乎的样子。我说：『小姐，您伤着没有？』她说：『没有，』问我能不能把她送回家来，这时我才瞧见她的裙子撕破了。她上了车，我问她帽子哪儿去了，她说落在后头了，不过不要紧，她只想回家。往这儿赶的时候我把瞧见马的事跟她说了一遍，问那是不是怀特家（White』s）的马，她说：『是，正是。』我本想问她是在哪儿摔的，可她像是要晕的样子，可不，刚到这儿她就晕过去了。我老说，女人们就不该让她们骑马，差点儿没摔断脖子；说不定就——」
 
-“您真是太好了，”特里斯特雷姆答道，“真是好极了。”
+「您真是太好了，」特里斯特雷姆答道，「真是好极了。」
 
 ===Original===
 During the entire scene he had not said a word. The spectacle of Viola fainting on the roadside, the fear that she might be maimed, the trouble at her pallor﻿—these things had tied his tongue; and even now, as he spoke, his voice was not assured, and a hand with which he fumbled in his waistcoat trembled so that the roll of bills which he drew out fell on the porch at his feet. He stooped and picked it up.
@@ -119,11 +119,11 @@ During the entire scene he had not said a word. The spectacle of Viola fainting 
 ===Chinese===
 方才那一场里，他一句话也没有说。薇奥拉晕倒在路边的景象，怕她落下残伤的惊恐，为她那灰白脸色的不安——这些把他的舌头都缚住了；直到此刻开口，他的嗓音也还不稳，那只伸进马甲口袋摸索的手抖得厉害，掏出的一卷钞票竟落在他脚边的游廊上。他弯腰拾了起来。
 
-“拉里坦太太要是在这儿，一定会像我一样谢您，”他接着说，“我想——”他正要奉上一点酬仪，那人却直往后缩。
+「拉里坦太太要是在这儿，一定会像我一样谢您，」他接着说，「我想——」他正要奉上一点酬仪，那人却直往后缩。
 
-“不用啦，这个我可不收钱。”
+「不用啦，这个我可不收钱。」
 
-“请您别见怪，”特里斯特雷姆答道，“我知道您不图这个。请问，您成家了么？”
+「请您别见怪，」特里斯特雷姆答道，「我知道您不图这个。请问，您成家了么？」
 
 ===Original===
 The man laughed.
@@ -138,13 +138,13 @@ As he left the porch, he looked back. “Here’s the doctor,” he said, and pa
 ===Chinese===
 那人笑了。
 
-“成了，我家有个小子，块头大得您一辈子也没见过。快满四岁了，足有一吨重。”
+「成了，我家有个小子，块头大得您一辈子也没见过。快满四岁了，足有一吨重。」
 
-“想请您赏个脸，帮个忙。让我送他一件小礼物吧。”
+「想请您赏个脸，帮个忙。让我送他一件小礼物吧。」
 
 可连这个那人也不肯应承。他连一句道谢都唯恐承受不起。好事既已做尽，他便只顾赶自己的路——这种人，非得到海边才能遇见，而一旦遇见，便像海风一样叫人神清气爽。
 
-他离开游廊时回头望了一眼。“医生来了，”他说，随即没入夜色。
+他离开游廊时回头望了一眼。「医生来了，」他说，随即没入夜色。
 
 ===Original===
 While the physician visited the patient, Tristrem paced the sitting room counting the minutes till he could have speech with him, himself. And when at last he heard the stairs creak, he was out in the hall, prepared to question and intercept. The physician was most reassuring. There was nothing at all the matter. By morning Miss Raritan would be up and about. She had had a shock, no doubt. She was upset, and a trifle nervous, but all she needed was a good night’s rest, with a chop and a glass of claret to help her to it. If sleep were elusive, then a bromide. But that was all. If she had been seventy a tumble like that might have done for her, but at nineteen! And the doctor left the house, reflecting that were not educated people the most timorous of all, the emoluments of his profession would be slight.
@@ -157,7 +157,7 @@ Whether or not Miss Raritan found the chop and claret sufficient, or whether she
 
 拉里坦小姐究竟觉得羊排和红酒够不够用，抑或还服了溴化物，史无明文。医生走后不一会儿，一个仆人传话给特里斯特雷姆，说拉里坦太太眼下离不开女儿，他若先用晚饭，拉里坦太太随后再来见他。感情的反差竟如此之大：十分钟前，单提一个吃字都叫他反胃，此刻特里斯特雷姆坐下来，狼吞虎咽。饭罢，他踱到游廊上。月亮还没有升起来，天空却已被别的世界的灯火照得璀璨。他面前是无穷，空气里有海藻的气息，远处，浪头跃起，向断崖摇尾乞怜。他正站着眺望这一切，那仆人又来了，带来拉里坦太太的歉意。女仆解释说，太太觉得此刻还不宜丢下拉里坦小姐，瓦里克先生可否原谅她今晚上不能奉陪？
 
-“稍等一下，”他答道，随即回房去。他找出那套首饰，拿到楼下。“把这些给拉里坦小姐带去，”他说，又在一张卡片上写了几句情话，连同小首饰一道交给女仆。“*La parlate d’amor*（爱的言语），”仆人领命去后，他低声念道。然后他又回房去，在窗前坐下，与星辰作伴。远处，涛声与退浪的哗响犹自可闻；楼下花园里，他不时瞥见一只萤火虫的微光，绕着一圈圈金线回旋；而他来时注意到的那座塔，已迷失在夜里。
+「稍等一下，」他答道，随即回房去。他找出那套首饰，拿到楼下。「把这些给拉里坦小姐带去，」他说，又在一张卡片上写了几句情话，连同小首饰一道交给女仆。「*La parlate d』amor*（爱的言语），」仆人领命去后，他低声念道。然后他又回房去，在窗前坐下，与星辰作伴。远处，涛声与退浪的哗响犹自可闻；楼下花园里，他不时瞥见一只萤火虫的微光，绕着一圈圈金线回旋；而他来时注意到的那座塔，已迷失在夜里。
 
 ===Original===
 It was in that direction, he told himself, that the accident must have occurred. And what was it, after all? As yet he had not fully understood. Had the horse stumbled, or had he bolted and thrown her? If he had only been there! And as his fancy evoked the possibilities of that ride, he saw a terrified brute tearing along a deserted road, carrying the exquisite girl straight to some sudden death, and, just when the end was imminent, his own muscles hardened into steel, he had him by the bit and, though dragged by the impetus, at last he held him, and she was safe. She was in his arms, her own about his neck, and were he a knight-errant and she some gracious princess, what sweeter guerdon could he claim?
@@ -183,8 +183,8 @@ He sat awhile, broken by the horror of the dream. The palms of his hands were no
 
 “Bah!” he muttered, “I am entertaining a procession of nightmares.” And in a few moments he was again asleep.
 ===Chinese===
-屋子正中——圆形的，正合塔的身份——摆着一只摇篮，摇篮里是个小男孩。特里斯特雷姆望着他时，他笑了；他知道，这是傍晚同他讲过话的那人的孩子。一只手压在枕头底下，另一只搭在被面上，手里握着薇奥拉的帽子。他俯身细看；握着帽子的手指又黑又大，再凑近些，他看出那不是个孩子，而是那人本人。他还来不及解释这重错觉，便听得脚步的疾奔与打门似的雷声。是她！他像一只受惊的老鼠般急转。旁边有道侧门，他从那里逃出，转眼便置身于一条仿佛没有尽头的走廊。那人显然已离开摇篮，赶在他前头，因为特里斯特雷姆看见前面不远他正在穿一件大衣。他在热病似的惊惶里想道，只要能拿那件大衣遮掩自己，就能悄没声地混出去，于是他跑上前去，恳求对换衣装；可等他跑到那人站过的地方，人已不在，从一堵死墙里消失了，而走廊那头，他听见她来了。他听得见她赤脚在石板上啪嗒啪嗒。哦，上帝，她要拿他怎么样？而逃路，一条也没有。他在她掌心里，同她一起被永远幽禁。他呼救，捶墙，她却越逼越近，比疾病更快，比死亡更骇人。他的指甲掐进肉里，他抬手想按住狂跳的心，随即她已扑到，把他掼倒在地，像恶汉掼倒他的情妇，她的膝盖压住他的双臂，他动弹不得，吓得发不出声，她口中的秽气直喷在他脸上。她的眼睛不再无光，它们像一对孪生的星在闪，而她还在笑，赤裸的胸脯随狂笑的痉挛起伏。“我是真理，”她大吼一声，又笑了。就在这时，特里斯特雷姆惊醒了，窒息、颤抖、精疲力竭，仿佛赛了一场跑，又输掉了。
+屋子正中——圆形的，正合塔的身份——摆着一只摇篮，摇篮里是个小男孩。特里斯特雷姆望着他时，他笑了；他知道，这是傍晚同他讲过话的那人的孩子。一只手压在枕头底下，另一只搭在被面上，手里握着薇奥拉的帽子。他俯身细看；握着帽子的手指又黑又大，再凑近些，他看出那不是个孩子，而是那人本人。他还来不及解释这重错觉，便听得脚步的疾奔与打门似的雷声。是她！他像一只受惊的老鼠般急转。旁边有道侧门，他从那里逃出，转眼便置身于一条仿佛没有尽头的走廊。那人显然已离开摇篮，赶在他前头，因为特里斯特雷姆看见前面不远他正在穿一件大衣。他在热病似的惊惶里想道，只要能拿那件大衣遮掩自己，就能悄没声地混出去，于是他跑上前去，恳求对换衣装；可等他跑到那人站过的地方，人已不在，从一堵死墙里消失了，而走廊那头，他听见她来了。他听得见她赤脚在石板上啪嗒啪嗒。哦，上帝，她要拿他怎么样？而逃路，一条也没有。他在她掌心里，同她一起被永远幽禁。他呼救，捶墙，她却越逼越近，比疾病更快，比死亡更骇人。他的指甲掐进肉里，他抬手想按住狂跳的心，随即她已扑到，把他掼倒在地，像恶汉掼倒他的情妇，她的膝盖压住他的双臂，他动弹不得，吓得发不出声，她口中的秽气直喷在他脸上。她的眼睛不再无光，它们像一对孪生的星在闪，而她还在笑，赤裸的胸脯随狂笑的痉挛起伏。「我是真理，」她大吼一声，又笑了。就在这时，特里斯特雷姆惊醒了，窒息、颤抖、精疲力竭，仿佛赛了一场跑，又输掉了。
 
-他坐了一阵，被梦的恐怖击垮了。手心还没干。但不久他又振作起来，走到门边；灯已熄尽；他把门重新关上，点起几支蜡烛，准备就寝。他本想读几页书，可他乏了，被这一天的种种情绪拖乏了，待到终于躺下，再起来吹灭蜡烛都要费一把力气。他在黑暗里躺了多久，一秒钟还是一个钟头，他事后回想不起；他觉得自己当即就迷糊过去了，可突然他一惊，从头到脚发着抖。他听见了薇奥拉的声音，绷到极限地拔起。“胆小鬼，”她这样叫了一声。随后万籁俱寂。他听了听，甚至走到门边，可整座宅子都裹在寂静里。
+他坐了一阵，被梦的恐怖击垮了。手心还没干。但不久他又振作起来，走到门边；灯已熄尽；他把门重新关上，点起几支蜡烛，准备就寝。他本想读几页书，可他乏了，被这一天的种种情绪拖乏了，待到终于躺下，再起来吹灭蜡烛都要费一把力气。他在黑暗里躺了多久，一秒钟还是一个钟头，他事后回想不起；他觉得自己当即就迷糊过去了，可突然他一惊，从头到脚发着抖。他听见了薇奥拉的声音，绷到极限地拔起。「胆小鬼，」她这样叫了一声。随后万籁俱寂。他听了听，甚至走到门边，可整座宅子都裹在寂静里。
 
-“呸！”他咕哝道，“我这是在连台搬演噩梦呢。”片刻之后，他又睡着了。
+「呸！」他咕哝道，「我这是在连台搬演噩梦呢。」片刻之后，他又睡着了。

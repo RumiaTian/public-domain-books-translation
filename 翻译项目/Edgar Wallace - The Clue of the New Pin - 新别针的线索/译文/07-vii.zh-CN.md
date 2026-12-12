@@ -28,13 +28,14 @@ It was a very ordinary pin, silvery bright and about an inch and a half in lengt
 When he got back to his flat Tab found the lights of the sitting-room blazing and Rex Lander, fully dressed, asleep on the settee.
 
 ===Chinese===
+
 “给我。”卡弗说。他用戴白手套的手拈起它，走到一盏灯的正底下。“我看它未必有什么意义，”他说，“不过我要把它留下。”他把别针小心地收进火柴盒——先前那把钥匙就搁在里头。“好了，塔布，”两人一同走出宅子、踏进明晃晃的日光里时，他的口气爽利了些——两个没刮胡子、一脸倦容的人——“这可是你一辈子难得碰上一回的大新闻，不过我们已经找到的任何线索，你写稿时都得笔下留情。”
 
 “我还不知道咱们找出过什么线索呢。”塔布说，“除非那枚别针算一条。”
 
 “连那个你也别提。”卡弗正色道。
 
-塔回到公寓，只见起居室里灯火通明，雷克斯·兰德衣服都没脱，在长椅上睡熟了。
+塔布回到公寓，只见起居室里灯火通明，雷克斯·兰德衣服都没脱，在长椅上睡熟了。
 
 ===Original===
 “I waited up till three,” yawned Rex. “Have they caught Walters or whoever it was?”

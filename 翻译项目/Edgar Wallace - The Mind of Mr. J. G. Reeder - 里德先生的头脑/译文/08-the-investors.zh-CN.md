@@ -420,7 +420,7 @@ Mr. Reeder watched him through the window, saw him cross the street and disappea
 
 他打开门，朝楼梯一指，那人灰溜溜地走了。
 
-里德先生隔着窗户目送他穿过马路，拐进刘易舍姆大道不见了，这才上楼进卧室，换上一件较新的长礼服和马甲，给双手套上一副布手套，出门办公去了。
+里德先生隔着窗户目送他穿过马路，拐进刘易舍姆大街不见了，这才上楼进卧室，换上一件较新的长礼服和马甲，给双手套上一副布手套，出门办公去了。
 
 ===Original===
 He did not expect to meet Mr. Mills again, never dreaming that the gentleman from Dartmoor was planning a “bust” which would bring them again into contact. For Mr. Reeder the incident was closed.
@@ -538,7 +538,7 @@ He was more fortunate in his call upon Bracher & Bracher, for Mr. Joseph Bracher
 
 “这不打紧。”里德先生温和地说，退身出去，随手带上了门。
 
-拜访布拉彻兄弟律师事务所，他的运气要好些：约瑟夫·布拉彻先生正好在行里——一位身材高挑、面色红润的绅士，纽扣眼里簪着一朵硕大的玫瑰。布拉彻与布拉彻律师事务所显然生意兴隆，外间办公室里坐着六个办事员，布拉彻先生的私人内室摆着张大双人写字台，是那种陈旧而舒适的做派。
+拜访布拉彻与布拉彻律师事务所，他的运气要好些：约瑟夫·布拉彻先生正好在行里——一位身材高挑、面色红润的绅士，纽扣眼里簪着一朵硕大的玫瑰。布拉彻与布拉彻律师事务所显然生意兴隆，外间办公室里坐着六个办事员，布拉彻先生的私人内室摆着张大双人写字台，是那种陈旧而舒适的做派。
 
 ===Original===
 “Sit down, Mr. Reeder,” said the lawyer, glancing at the card.

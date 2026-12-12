@@ -30,8 +30,6 @@ The Earl stood silent a minute, looking down on Styrbiorn, and the sleeping face
 
 “等天亮再说吧。”伯爵说。
 
----
-
 ===Original===
 When the morrow dawned and men were astir again, the Earl came to Styrbiorn and told him all. Styrbiorn said, “I could have saved thee thy journey, foster-father.”
 
@@ -48,7 +46,7 @@ Styrbiorn bade strike camp now. He brought his army by great journeys all that d
 
 斯蒂尔比约恩摇了摇头。“不。”他答道。
 
-斯蒂尔比约恩随即下令拔营。当天与次日，他率军兼程急行，向北穿过森林与高地，直到第二天傍晚，下到乌普萨拉以南菲里斯原野的平川上。他的舅父王，正率一支极盛的大军驻在那里。斯蒂尔比约恩勒住阵脚，把军队屯在王军对面的开阔草场上。斯蒂尔比约恩与王的两军人马如此之众，在场之人，谁也不曾在北方诸国见过这般盛大的兵聚。众人觉得天色已晚，不宜接战，两军便都在原野上扎了营。
+斯蒂尔比约恩随即下令拔营。当天与次日，他率军兼程急行，向北穿过森林与高地，直到第二天傍晚，下到乌普萨拉以南菲里斯原野的平川上。他的叔父王，正率一支极盛的大军驻在那里。斯蒂尔比约恩勒住阵脚，把军队屯在王军对面的开阔草场上。斯蒂尔比约恩与王的两军人马如此之众，在场之人，谁也不曾在北方诸国见过这般盛大的兵聚。众人觉得天色已晚，不宜接战，两军便都在原野上扎了营。
 
 ===Original===
 Now when it was high day men busked them for war, and Styrbiorn let cast his host into battle array and set up the banners, and his captains and lords of the Jomsburgers gave out the word and bade their men take heed to their places whereas each man was marshalled. Styrbiorn set up his banner and there were the men of his bodyguard arrayed, Bessi and Gunnstein and Ere-Skeggi to wit and Valdimar of Holmgarth and many more with their messmates and housecarles; and Biorn the Broadwickers’ Champion was there, for he was minded that in this fight as in others aforetime he should be not afar from Styrbiorn. There were also in the mid battle those Swedes that had taken Styrbiorn’s side at his landing, and over these was Earl Wolf now set in command. But on the right hand from the main battle was the battle of Bui, and there fared along with him Sigurd Cape his brother and a great host of the Jomsburgers and the Wendish levies and others from the east. And on the left had those sons of Strut-Harald place, Heming and Thorkell the High, lacking their eldest brother: for Sigvaldi had sneaked away under the cloak of darkness on Skaney-side. Yet was there not the tenth part even of his own men would go with him, but bade him go to the devil and went all under Heming and Thorkell. And that made great wonder, for Sigvaldi was commonly a man well followed and obeyed. And on the left went also the Danes, King Harald Gormson’s following, and their captains were Ivar of Weatherisle and Hiort the son of Sighvat and Einar the Red. But King Harald himself Styrbiorn would not suffer to depart from under his own hand, so that he went willy-nilly in the mid battle with Styrbiorn. Styrbiorn let make a shield-burg about King Harald.
@@ -58,9 +56,9 @@ Styrbiorn now said to Biorn his foster-brother, “I was never a talker, and now
 There was not a man in that army that lost a word of this, hearing indeed the voice of Biorn but gazing the while on their lord out of whose shadow he spoke: on the great stature of Styrbiorn towering above them, and on the great raven-wings shadowing like death. As Biorn ended, Styrbiorn reared his head yet higher and shouted in a great voice. “Your watchword for egging on one another to battle: Forth, forth, Styrbiorn’s men!”
 
 ===Chinese===
-日上中天，众人披挂备战。斯蒂尔比约恩下令把大军摆成阵势，竖起大纛，约姆斯堡人的众首领出令传话，命各人认清自己被编排的位置。斯蒂尔比约恩竖起帅旗，卫侍们的队伍阵列于旗下，有贝西、贡斯泰因、埃雷-斯凯吉、霍尔姆加德的瓦尔德马尔，还有许多别的头领，各带自己的同伴与家丁；宽滩勇士比约恩也在其中，因为他打定主意，这一战要像从前历次一样，不离斯蒂尔比约恩左右。中军里还有他登陆时归附到他旗下的那些瑞典人，如今派了沃尔夫伯爵统领。主力右翼是布伊的军阵，随他的有他兄弟西格德·卡普，以及约姆斯堡人的大军、文德兰兵员和东方各地的队伍。左翼则由斯特鲁特-哈拉尔的几个儿子担当——赫明与高个托尔克尔，独缺长子：因为西格瓦迪已在斯科讷海岸趁着夜色悄悄溜了。可就连他自己部下，肯跟他走的也不到十分之一，众人送他一句“见鬼去”，便都归到赫明与托尔克尔麾下。此事令人大为称奇，因为西格瓦迪平素是个部众乐于追随听命的人。左翼还有丹麦人，即哈拉尔·戈姆松王的部从，首领是风雨岛的伊瓦尔、西格瓦特之子希奥特、红衣埃纳尔。至于哈拉尔王本人，斯蒂尔比约恩绝不容他离开自己手边，他只好半推半就地随在中军斯蒂尔比约恩阵中。斯蒂尔比约恩命人环绕哈拉尔王筑起一道盾堡。
+日上中天，众人披挂备战。斯蒂尔比约恩下令把大军摆成阵势，竖起大纛，约姆斯堡人的众首领出令传话，命各人认清自己被编排的位置。斯蒂尔比约恩竖起帅旗，卫侍们的队伍阵列于旗下，有贝西、贡斯泰因、埃雷-斯凯吉、霍姆加德的瓦尔德马尔，还有许多别的头领，各带自己的同伴与家丁；阔湾勇士比约恩也在其中，因为他打定主意，这一战要像从前历次一样，不离斯蒂尔比约恩左右。中军里还有他登陆时归附到他旗下的那些瑞典人，如今派了沃尔夫伯爵统领。主力右翼是布伊的军阵，随他的有他兄弟西格德·卡普，以及约姆斯堡人的大军、文德兰兵员和东方各地的队伍。左翼则由斯特鲁特-哈拉尔的几个儿子担当——赫明与高个托尔克尔，独缺长子：因为西格瓦迪已在斯科讷海岸趁着夜色悄悄溜了。可就连他自己部下，肯跟他走的也不到十分之一，众人送他一句“见鬼去”，便都归到赫明与托尔克尔麾下。此事令人大为称奇，因为西格瓦迪平素是个部众乐于追随听命的人。左翼还有丹麦人，即哈拉尔·戈姆松王的部从，首领是风雨岛的伊瓦尔、西格瓦特之子希奥特、红衣埃纳尔。至于哈拉尔王本人，斯蒂尔比约恩绝不容他离开自己手边，他只好半推半就地随在中军斯蒂尔比约恩阵中。斯蒂尔比约恩命人环绕哈拉尔王筑起一道盾堡。
 
-这时斯蒂尔比约恩对义弟比约恩说：“我从来不是个会说话的人，如今须得你替我向他们讲：就这样说，就这样讲。”说着，他附在比约恩耳边，用急促结巴的话，教他该说什么。比约恩便当着大军的面，出列立在斯蒂尔比约恩身边，向众人喊道：“大力士斯蒂尔比约恩如此传话；他是实干之人，不是空谈之人，所以命我代为转达。斯蒂尔比约恩这样说：‘我要说的是：这一战，我绝不后退。我要么在此战胜埃里克王，要么就倒在此地。倘若命数许我活过这一战，那么行赏施惠之权便在我手里；因为那时瑞典王国的一切土地财货都握在我手中，任我分赏给有功于我的人。还有：我们扑上去越快，得胜的指望就越大，因为迁延是他们一边的战友。只要埃里克王还在阵上与我们相持，那些应他征召、正涌向乌普萨拉的人马就会追随他，在我们战至力竭之时，以生力军为他添翼；但我们若现在就把他一举击溃，那些人便会乖乖落到我们手中，归降于我。所以，让我们把头一阵砸得狠些，砸得他们前排的人掉头奔逃，那时他们便会自相践踏、层层相压。’”
+这时斯蒂尔比约恩对义弟比约恩说：“我从来不是个会说话的人，如今须得你替我向他们讲：就这样说，就这样讲。”说着，他附在比约恩耳边，用急促结巴的话，教他该说什么。比约恩便当着大军的面，出列立在斯蒂尔比约恩身边，向众人喊道：“强者斯蒂尔比约恩如此传话；他是实干之人，不是空谈之人，所以命我代为转达。斯蒂尔比约恩这样说：‘我要说的是：这一战，我绝不后退。我要么在此战胜埃里克王，要么就倒在此地。倘若命数许我活过这一战，那么行赏施惠之权便在我手里；因为那时瑞典王国的一切土地财货都握在我手中，任我分赏给有功于我的人。还有：我们扑上去越快，得胜的指望就越大，因为迁延是他们一边的战友。只要埃里克王还在阵上与我们相持，那些应他征召、正涌向乌普萨拉的人马就会追随他，在我们战至力竭之时，以生力军为他添翼；但我们若现在就把他一举击溃，那些人便会乖乖落到我们手中，归降于我。所以，让我们把头一阵砸得狠些，砸得他们前排的人掉头奔逃，那时他们便会自相践踏、层层相压。’”
 
 全军上下，没有一人漏听一个字：耳朵里听的是比约恩的声音，眼睛却望着他们主君——他是从他的影子里说话的：望着斯蒂尔比约恩高耸于众人之上的伟岸身躯，望着那对如死亡般投下阴影的巨大渡鸦之翼。比约恩话音刚落，斯蒂尔比约恩把头又昂起一分，纵声大喊：“你们互相催战奋进的口令便是：前进，前进，斯蒂尔比约恩的战士们！”
 
@@ -92,15 +90,13 @@ Queen Sigrid the Haughty, waiting in Upsala, liked ill of these delays. There wa
 ===Chinese===
 埃里克王由卫侍环卫，众人为王筑起盾堡。王卫队的统领是海尔吉。斯蒂尔比约恩两三次冲近他们，他们只道他要硬撼盾堡；但他每次都偏了开去，不曾对盾堡、也不曾对王本人动一件兵器。可是，傍晚将临，王发现自己纵有兵力之众，也压不回约姆斯堡人一步，仅能勉强撑住，而斯蒂尔比约恩仍如烈火般厮杀；王便放出了他的狂战士——黑安和他的族人，六人结伴齐上斯蒂尔比约恩，但愿合力能将他拿下，就此了结。
 
-比约恩看见他们从战团的挤压里冲杀过来，忙向斯蒂尔比约恩大喝示警。此时斯蒂尔比约恩正跨立在霍尔姆加德的瓦尔德马尔身上——他大腿被矛捅穿倒地，两名敌兵正要结果他——斯蒂尔比约恩击退那两人，大喊命部下救护瓦尔德马尔。就在斯蒂尔比约恩两手对付那两人的当口，黑安一伙六人朝他扑来，从两侧同时进攻。安生得高大魁伟。他肤色黝黑，黑发长到可以掖进后腰的腰带里。他与族人这时都已狂战士疯症上身：吼声如地狱亡魂出地狱的吼叫，冲锋时口淌涎水，牙齿咬着盾沿，双眼喷火，如野猫之目。头一个扑向斯蒂尔比约恩的是吉祖尔·阿恩利奥特松，安的幼弟，他抢在众人前头，挺矛直刺他的小腹——双手奋力的上挑一击，像农人叉草上垛。斯蒂尔比约恩侧身腾空跃起，那一矛刺空；他落回地面时，手中重盾的铁缘狠狠砸进安的脸——安此时已欺到他左侧，正要抡起又长又重的剑，给斯蒂尔比约恩一记大开大合的横扫。这一记盾缘下击之力如此之猛，竟切穿了护鼻，劈开面门，砸飞槽牙，把他两颚尽数击碎，安轰然倒地，登时毙命。同一个动作里，斯蒂尔比约恩抡起他的大战斧劈向吉祖尔——吉祖尔因矛势用老，正向前踉跄俯身。斧头轰然斩断锁骨，击碎他背上全部骨节，鲜血溅上半空，如碎浪的飞沫。这便是吉祖尔的致命伤。与此同时，比约恩也用长矛结果了另一名狂战士，只是这一矛捅进那人耳后，用力太猛，矛刃卡死在颅骨里，如斧头嵌进橡树桩，矛杆从銎口生生崩断。紧跟着，比约恩还来不及拔剑，又一名狂战士朝他扑来；斯蒂尔比约恩眼疾手快，一斧挥去，斧刃斩穿那人的锁子甲，自腰带以下把他像剖鲱鱼般剖开，肚肠流了一地。这时比约恩的剑也出鞘了。这一回合便如此收场：黑安与他的五名族人尽数横尸就地。斯蒂尔比约恩寸伤未挂，比约恩下巴上添了一道皮肉之伤。
+比约恩看见他们从战团的挤压里冲杀过来，忙向斯蒂尔比约恩大喝示警。此时斯蒂尔比约恩正跨立在霍姆加德的瓦尔德马尔身上——他大腿被矛捅穿倒地，两名敌兵正要结果他——斯蒂尔比约恩击退那两人，大喊命部下救护瓦尔德马尔。就在斯蒂尔比约恩两手对付那两人的当口，黑安一伙六人朝他扑来，从两侧同时进攻。安生得高大魁伟。他肤色黝黑，黑发长到可以掖进后腰的腰带里。他与族人这时都已狂战士疯症上身：吼声如地狱亡魂出地狱的吼叫，冲锋时口淌涎水，牙齿咬着盾沿，双眼喷火，如野猫之目。头一个扑向斯蒂尔比约恩的是吉祖尔·阿恩利奥特松，安的幼弟，他抢在众人前头，挺矛直刺他的小腹——双手奋力的上挑一击，像农人叉草上垛。斯蒂尔比约恩侧身腾空跃起，那一矛刺空；他落回地面时，手中重盾的铁缘狠狠砸进安的脸——安此时已欺到他左侧，正要抡起又长又重的剑，给斯蒂尔比约恩一记大开大合的横扫。这一记盾缘下击之力如此之猛，竟切穿了护鼻，劈开面门，砸飞槽牙，把他两颚尽数击碎，安轰然倒地，登时毙命。同一个动作里，斯蒂尔比约恩抡起他的大战斧劈向吉祖尔——吉祖尔因矛势用老，正向前踉跄俯身。斧头轰然斩断锁骨，击碎他背上全部骨节，鲜血溅上半空，如碎浪的飞沫。这便是吉祖尔的致命伤。与此同时，比约恩也用长矛结果了另一名狂战士，只是这一矛捅进那人耳后，用力太猛，矛刃卡死在颅骨里，如斧头嵌进橡树桩，矛杆从銎口生生崩断。紧跟着，比约恩还来不及拔剑，又一名狂战士朝他扑来；斯蒂尔比约恩眼疾手快，一斧挥去，斧刃斩穿那人的锁子甲，自腰带以下把他像剖鲱鱼般剖开，肚肠流了一地。这时比约恩的剑也出鞘了。这一回合便如此收场：黑安与他的五名族人尽数横尸就地。斯蒂尔比约恩寸伤未挂，比约恩下巴上添了一道皮肉之伤。
 
 天色黑了下来，敌我难辨。众人看出，这一日的战事，谁也称不上胜；两军多半都已战得精疲力竭，几乎举不起兵器。于是双方鸣号休战，各回营寨。
 
 当夜，埃里克王与大军同宿。他派人回乌普萨拉报信：战事尚未打完，一切尚好。他清点部伍，发现自己折损惨重；但他自忖，斯蒂尔比约恩的折损只会更多。众人就寝时士气仍盛，尽管这一整日的血战竟未见分晓，大出他们所料。因为晚饭时分有消息传来：王先前派往海尔辛兰征调生力军的斯科古尔-托斯蒂，已率一支可观的人马逼近。他们赶当日的战斗是来不及了，但在半夜时分赶到；王毫不怀疑，得了这批生力军，明日必胜。因为斯蒂尔比约恩那边，再也指不上什么生力军来填补损失了。
 
 高傲的西格丽德王后在乌普萨拉等着，对这番拖延大为不耐。乌普萨拉城里人满为患，多是妇人、孩童与老人；消息整天零星滴落，一时叫他们不合时宜地欢腾，一时又叫他们堕入恐惧；一整天里，伤兵不断带来这人如何英勇、那人如何阵亡的消息，妇女号哭之声不绝于耳。到傍晚，王后对这一切已然厌倦。当人们告诉她，王今夜不回城，明日还须再战时，她讥诮地一笑，一言不发。
-
----
 
 ===Original===
 The next day after were the like comings and goings in Upsala and the like suspense. And they that had looked for easy victory found soon enough there was like to be no such thing. Until afternoon there had been naught to see of the battle from near Upsala, for their fighting was all in the wide and open lower part of the vale, that was shut off from view by the steep slopes of Windbergsfell that stood on the left to one looking south down the river. The crest of the fell rose in cliffs of rock, red and rotten, and the loose scree lay on the fell-side like a trailing garment, covering all the slope down from the cliff-wall to the level flats below. But now the battle was come north into the higher stretch of the valley betwixt the fell and the river, and the Queen went forth and came to King Olaf’s howe, if haply she might avail from that point of vantage to descry somewhat of their doings in the ings of Fyriswater. She climbed the howe and stood there gazing southaway, even as she had gazed four years ago when she had stood there and looked on Styrbiorn trying his strength with Moldi. “I saw fetches then,” she said in herself: “I saw him as if read and battle-slain in the mead yonder. And I thought not this day should come when such a sight should be meat and drink to me.”
@@ -150,13 +146,11 @@ The King abode with his army. They had no time to take their tents and camp-gear
 
 “那一位呢？”
 
-“不像我希望的那样。”海尔吉答道，“不过他挨得我太近了；我赏了他一剑，砍在胯骨上，足够他记一辈子。”他笑了一声，双腿一软。王后抢上去抱住他。血从他嘴里涌出来。她听见他用哽咽的声音说：“黑安已经还了我的账，王后。”
+“不像我希望的那样。”海尔吉答道，“不过他挨得我太近了；我赏了他一剑，砍在胯骨上，足够他记一辈子。”他笑了一声，双腿一软。王后抢上去抱住他。血从他嘴里涌出来。她听见他用哽咽的声音说：“他已经还了我的账，王后。”
 
 众人把海尔吉抬进王的大厅。没到夜尽，他就死了。入夜之后，一个时辰接一个时辰，伤兵不断退回乌普萨拉，有的求医，有的待死。那一夜回来的，没有一个还能站得住、提得起枪剑；因为事已至此：王纵有兵员之众，纵有托斯蒂带来的增援，这一日的战事，还是他输了。他的人马拼尽全力、冒险死战，也不过勉强把斯蒂尔比约恩挡在乌普萨拉城外；倘若白昼再多一个时辰，多半就见了分晓，王的大军便全军覆没了。
 
 王仍与大军同在。他们且战且退，一步接一步，连帐篷营帐之物都不及带走。于是妇人老汉们夜里把饮食送到菲里斯原野上；战士们便枕着盾牌，露天过夜。
-
----
 
 ===Original===
 Styrbiorn and his host had use that night of the King’s baggage and war-booths. Styrbiorn had a wound from his fighting with Helgi, and there was not one of those lords of Jomsburg but had taken some hurt that day. Battle-weary they were, yet high of mettle and with hearts at ease, they and every man of their army, as they sat down for that second night in the highways of the battle. For they had fought at the beginning against heavy odds and had evened them at length, and the advantage of the day was theirs, only night parted them.
@@ -174,9 +168,7 @@ But all deemed that good, if Styrbiorn should pray to the Gods. So Styrbiorn did
 
 “我会祈的，义父。”他答道，“但我更愿我们把信靠放在自家的力气上。宁可等到打赢那天再谢神，也不愿事前先去磕头求告。”
 
-但众人都觉得，斯蒂尔比约恩若肯祈神，总是好事。于是斯蒂尔比约恩戴上那顶缀着渡鸦双翼的巨大铁盔，提着他那把寒光闪闪的赤铁巨剑，在烟腾腾的火光中站起身来。他向托壮大呼，唤着他的名号，喝道：“叫我明日得胜！”他呼喊之声，如战号轰鸣。从营盘这一翼到那一翼，人人听见，认得他的嗓音，便也各自在火堆之间向托尔高呼。王的营中听见了这阵呼喊，乌普萨拉城里也听见了。听见的人，心中没有一点安慰。
-
----
+但众人都觉得，斯蒂尔比约恩若肯祈神，总是好事。于是斯蒂尔比约恩戴上那顶缀着渡鸦双翼的巨大铁盔，提着他那把寒光闪闪的赤铁巨剑，在烟腾腾的火光中站起身来。他向托尔大呼，唤着他的名号，喝道：“叫我明日得胜！”他呼喊之声，如战号轰鸣。从营盘这一翼到那一翼，人人听见，认得他的嗓音，便也各自在火堆之间向托尔高呼。王的营中听见了这阵呼喊，乌普萨拉城里也听见了。听见的人，心中没有一点安慰。
 
 ===Original===
 About the middle night King Eric rose up and waked two or three of his bodyguard, bidding them go with him. The King took helm and shield and spear and fared now through the black night to Upsala and came to the temple. He bade his men bring torches and wait in the outer court of the temple, while he himself went in to the inner shrine where was the altar and holy place of Odin, and the ring and the twigs and the blood-bowls. It was black darkness there, made visible by the faint and fitful beams of the torches without. The King laid hand upon the ring and prayed. Nigh an hour he stood there a-praying, and he sware oath unto the All-Father that if He should vouchsafe to him victory in this battle, then would he after ten years give himself unto Odin. And the King prayed, and made new his oath, and looked for a sign. But there was naught but the blackness and the silence and the smell of blood, and from without the moan of women that wailed their dead, sleepless and uncomforted through all the bitter night. Then the King made an end of his prayers, and came again to his camp and fell on sleep until the morning.
@@ -199,8 +191,6 @@ The Queen went out into the garth, and so out and on to Upsala brink. Folk were 
 蓦地，正怔忡出神的王后，目光落在温德贝格山陡峭的峰脊上——山在左手约一里外，天幕衬出它的棱线——只见整道山脊仿佛腾起了烟，紧接着一阵轰隆，如雷滚过，把战场沉闷的咆哮整个淹没。王后站起身来。山脊此刻已全然隐没在一幅污棕色的烟幕之下。低吼涨成咆哮，一阵一阵，时起时伏，愈涨愈高。屋里的人觉得，连房屋的梁木都在震颤。一名侍女尖叫起来，喊道世界末日临头，拉格纳罗克开始了。孩童奥拉夫奔向母亲的裙边。西格丽德挺立不动，脸却白得如死。随后，四下里仿佛落下一阵古怪而不祥的寂静。接着，先前那种平稳的战声又起。可如今不那么平稳了。一点一点地，它又仿佛低弱下去，像战场被整个卷走了，又像死者已如此之众，活着的人再也撑不起那片战吼了。悬在山额上的那团云，淡了，亮了。
 
 王后走到院中，又走出院外，上了乌普萨拉高坡。坡上人潮涌动，一人说一样，谁也不知出了什么事。有人说，是整座山翻了，塌下来，砸在王的兵马和斯蒂尔比约恩的兵马上。菲里斯原野上空浮着雾，靠东边山坡一带最浓。什么也望不见。王后回到闺房，坐在自己的椅子里。她从身旁一口箱底取出一柄剑，出鞘横在膝上坐着。侍女们问她拿这剑意欲何为。她抿唇一笑。“这问题问得蠢。你们以为，我会活着落到斯蒂尔比约恩手里么？”
-
----
 
 ===Original===
 At sundown came that old man Thorgnyr riding into the King’s garth. They brought him in to the Queen where she sat waiting. “Speak quickly,” she said. “There is not a man come hither since that befell, and I know nothing. Must it be tomorrow too?”
@@ -255,8 +245,6 @@ Thorgnyr said nothing. The Queen stepped forward and he made way for her. She mu
 她望着他，双唇微张，默然片刻。然后说：“对他，只有一个结局。这话不假。可我想知道。”
 
 松格尼尔一言不发。王后举步向前，他侧身让路。她把大氅裹紧，步履轻捷而笃定，穿过院落，走进旷野。天光正在消隐。西南整片低空，塞满一道长长的、灰而无状的云堤。河的上游远处开着一扇水牛毛色的冷光天窗，更高处横着一大道深暗的血红，在那些滞暗无生气的色调中间，显得古怪而不祥。草场上一片死寂。尘雾散了，夜雾却开始从河上滚起。王后在渐浓的暮色里等着。她双眼发亮。三五成群的兵士从战场回来，经过她身边，见她那副骄矜而得胜的气概，纷纷向她行礼。夜合拢了，王还是没有回来。她这才转身进去。
-
----
 
 ===Original===
 Eric stood on Upsala brink. He bade him that could, to make a stave in praise of that victory. Then Thorvald Hialtison, a man of Iceland of great and noble kin that was then of the King’s bodyguard, sang this stave:

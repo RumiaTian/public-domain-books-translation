@@ -14,8 +14,6 @@ But where was she? She got off the bed, and, staggering across the room, she pul
 
 可她到底是在哪儿？她下了床，摇摇晃晃地穿过房间，把遮光帘拉到一旁。窗外是一排排灰扑扑的楼房背面。这么说，她还在伦敦。只有伦敦才拿得出这样的景致。她试着开门——门锁着，她转动把手时，听见外面传来脚步声。
 
----
-
 ===Original===
 “Good morning,” said Digby Groat, unlocking the door.
 
@@ -37,8 +35,6 @@ He was looking at her with a keen professional eye. The effect of the drug had n
 「就算我告诉你在哪儿，你也不会明白到哪儿去。」迪格比冷冷地说。「至于你为什么跟着我，理由应当是明摆着的。识相点儿，吃早饭吧。」
 
 他正用行家特有的锐利目光打量她。他注意到药力尚未消退，她多半不会给他添多大的乱子。
-
----
 
 ===Original===
 Her throat was parched and she was ravenously hungry. She sipped at the coffee he had made, and all the time her eyes did not leave his.
@@ -62,8 +58,6 @@ He smiled.
 
 「不大可能。」他讥诮地说，「你那位朋友斯蒂尔——」
 
----
-
 ===Original===
 “Is he there?” she cried eagerly, clasping her hands. “Oh, tell me, please.”
 
@@ -81,8 +75,6 @@ Digby saw the gesture and could almost read her thoughts. How lovely she was, he
 她这才开始明白自己的处境。迪格比逃走了，还把她一并带走。她怎么会跟他走呢？她想。他一定是给她下了药！而且——她记起了那支皮下注射针，不由自主地揉了揉胳膊。
 
 迪格比看见了这动作，几乎能读出她的心思。她多可爱啊，他暗想。天底下没有第二个女人，在经历了昨天那一切之后，还能像她这样，在清冷的早晨睁着一双明眸，容颜毫无瑕疵。他记得，清晨的光线一向待她宽厚。她那双温柔眼睛里的光亮未曾稍减，肌肤的莹澈也不见半点污损。她是一件叫人心喜的宝物，看着就叫人愉悦——就连他这个不轻易为单纯姿色所动的鉴美行家，也不能不觉得悦目。
-
----
 
 ===Original===
 “Eunice,” he said, “I am going to marry you.”
@@ -102,8 +94,6 @@ Digby saw the gesture and could almost read her thoughts. How lovely she was, he
 
 「我不嫁。」她坚定地答道，「随你怎么威吓，也改变不了我的心意。」
 
----
-
 ===Original===
 His eyes did not leave hers.
 
@@ -122,8 +112,6 @@ She made no reply, but he saw her colour change.
 
 「现在听清楚，亲爱的，咱们把话一次说完。我非娶你不可，这是板上钉钉的事。你要么答应成婚，要么承担后果——那后果是什么，你自己心里有数。」
 
----
-
 ===Original===
 She had risen to her feet and was looking down at him, and in her eyes was a contempt which would have wilted any other man than he.
 
@@ -141,8 +129,6 @@ She turned to leave the room, but he was at the door before her and pulled her a
 她转身要出房去，他却抢在她前头到了门口，猛地把她一条胳膊拽向自己。
 
 「你要是敢喊，」他说，「我就掐死你。」
-
----
 
 ===Original===
 She looked at him with contempt.
@@ -165,8 +151,6 @@ For the first time, he was afraid. She had touched him on a sensitive point—hi
 「我要是出了什么事，」她用几不可闻的声音说，「我就当着你的面自尽，用你的什么凶器。」她的声音渐渐低微下去，他望着她。
 
 他头一回害怕了。她触到了他的痛处——他自身的安危。她知道了。他望着药力催动下她脸上的血色忽隐忽现，心里纳闷：是谁把这念头灌进她脑子里去的？而她是干得出来的！这么一想，他冒汗了。她方才满可以就在这儿动手，那他就永远说不清自己没杀她了。
-
----
 
 ===Original===
 “Phew!” said Digby Groat, and wiped his forehead.

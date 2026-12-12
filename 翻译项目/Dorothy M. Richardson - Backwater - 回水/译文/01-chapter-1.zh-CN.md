@@ -104,8 +104,6 @@ The sisters brought the discussion to an end by offering twenty pounds a year in
 
 三姐妹把商谈引向结束：提出以每年二十镑（twenty pounds a year）作为米丽亚姆任职的酬劳，并定下了秋季学期开学的日子。
 
----
-
 ===Original===
 On the way to the front door they all looked into the principal schoolroom. Miriam saw a long wide dining-room table covered with brown American cloth. Shelves neatly crowded with books lined one wall from floor to ceiling. Opposite them at the far end of the room was a heavy grey marble mantelpiece, on which stood a heavy green marble clock frame. At its centre a gold-faced clock ticked softly. Opposite the windows were two shallow alcoves. In one stood a shrouded blackboard on an easel. The other held a piano with a high slender back. The prancing outward sweep of its lid gave Miriam the impression of an afternoon dress.
 
@@ -119,8 +117,6 @@ Miss Deborah drew up one of the Venetian blinds. They all crowded to the window 
 黛博拉小姐拉起一扇威尼斯式软百叶帘（Venetian blinds）。大家都拥到窗前，望向一座小花园——背后衬着树，沉在深深的荫翳里。更远处是更多的花园，和一座座旧砖小屋褐色的背面。矮墙把学校花园同两侧的花园隔开。
 
 “我们右边是一所聋哑学校，”珀恩小姐（Miss Perne）说；“另一边是一家波兰犹太人。”
-
----
 
 ===Original===
 “Mother, why *did* you pile it on?”
@@ -252,8 +248,6 @@ Miriam turned fiercely to the roadway on her left.
 
 米丽亚姆猛地转向她左边的马路。
 
----
-
 ===Original===
 She had missed the first swing forward of the vehicle and the first movements of the compact street.
 
@@ -267,8 +261,6 @@ Little rivulets played about her temples, feeling their way through her hair. Sh
 此刻马车以平稳匀称的小跑前行。她的脸浸在流动的微风里。
 
 一股股小小的溪流在她的鬓边嬉戏，在头发里摸索着路径。她摘下手套，目光不离流淌而过的马路。马车沿着长街一程一程走下去，米丽亚姆在一种安然被载着穿越空气、远离人群与难题的宁静感里，忘记了身边的同伴。前方，在这条长长车程的尽头，躺着三个星期的阳光，此刻正亮着，因为确知那之后横着的阴影……“低年级”……“四名寄宿生。”
-
----
 
 ===Original===
 They lumbered at last round a corner and out into a wide thoroughfare, drawing up outside a newly-built public house. Above it rose row upon row of upper windows sunk in masses of ornamental terra-cotta-coloured plaster. Branch roads, laid with tram lines led off in every direction. Miriam’s eyes followed a dull blue tram with a grubby white-painted seatless roof jingling busily off up a roadway where short trees stood all the way along in the small dim gardens of little grey houses. On the near corner of the road stood a wide white building, bulging into heavy domes against the sky. Across its side, large gilt letters standing far apart spelled out “Banbury Empire.”
@@ -288,8 +280,6 @@ Rows of shops reappeared and densely crowded pavements, and then more high strai
 
 一排排铺子重新出现，人行道熙熙攘攘，然后又是更多高而笔直的房子。
 
----
-
 ===Original===
 She roused herself at last from her puzzled contemplation and turned to glance at her mother. Mrs. Henderson was looking out ahead. The exhausted face was ready, Miriam saw, with its faintly questioning eyebrows and tightly-held lips, for emotional response. She turned away uneasily to the spellbound streets.
 
@@ -304,8 +294,6 @@ But she must do something, show some sign of companionship. She began humming so
 
 可她总得做点什么，表示一点相伴的意思。她开始轻轻哼唱。空气里满是喧嚣，她听不见自己的声音。房屋和铺子消失了。土褐色的砖墙在两侧缓缓掠过。一处货场。她加深了哼唱，把乐句的抑扬加重，好让声音穿过调车火车铿锵轰鸣的回响，传到同伴耳边。
 
----
-
 ===Original===
 The high brick walls were drawing away. The end of the long roadway was in sight. Its widening mouth offered no sign of escape from the disquieting strangeness. The open stretch of thoroughfare into which they emerged was fed by innumerable lanes of traffic. From the islands dotted over its surface towered huge lamp standards branching out thin arms. As they rattled noisily over the stone setts they jolted across several lines of tramway and wove their way through currents of traffic crossing each other in all directions.
 
@@ -315,8 +303,6 @@ The high brick walls were drawing away. The end of the long roadway was in sight
 高高的砖墙渐渐退去。长路的尽头已在望。它张开的大口并没有提供逃离这不安的怪异的出口。他们驶入的那段开阔大道，由数不清的车道车流汇灌而成。点缀在路面上的安全岛上，耸立着巨大的灯柱，伸出细细的臂。马车在石块路面上哐啷哐啷地驶过，颠簸着横穿几条电车轨道，在四面八方交错的车流里穿行。
 
 “不知我们要去哪儿——不知这是不是去皮卡迪利的马车，”米丽亚姆想着要不要说。隔着这片喧声喊话是不可能的。
-
----
 
 ===Original===
 The driver gathered up his horses and they clattered deafeningly over the last open stretch and turned into a smooth wide prospect.
@@ -343,8 +329,6 @@ Miriam sat back and drew a deep breath.
 远远前方，是一侧侧洁净明亮的石砌建筑侧影，是一团团柔柔簇拥的树冠，在澄澈的光里鲜绿。景致的尽头，空气像纯纯的染了藏红花色的珍珠母。
 
 米丽亚姆靠回椅背，深深吸了一口气。
-
----
 
 ===Original===
 “Well, chickie?”
@@ -472,8 +456,6 @@ She glanced to see whether her mother realised where they were.
 
 “看，我们到西区了，妈妈！哦，开学之前我才不去想班伯里公园呢！”
 
----
-
 ===Original===
 They drew up near the Maison Nouvelle.
 
@@ -568,8 +550,6 @@ Mrs. Henderson laughed wistfully.
 
 “哦，上里士满路（Upper Richmond Road）那段可怕的走路可不算——一直要到我们家的林荫道开始——”
 
----
-
 ===Original===
 Miriam fumbled with the fastening of the low wide gate as her mother passed on up the drive. She waited until the footsteps were muffled by the fullness of the may trees linking their middle branches over the bend in the drive. Then she looked steadily down the sunflecked asphalted avenue along which they had just come. The level sunlight streamed along the empty roadway and the shadows of the lime trees lay across the path and up the oak palings. Her eyes travelled up and down the boles of the trees, stopping at each little stunted tuft of greenery. She could no longer hear her mother’s footsteps. There was a scented coolness in the shady watered garden. Leaning gently with her breast against the upper bars of the gate she broke away from the sense of her newly-made engagement.
 
@@ -587,8 +567,6 @@ Harriett, in a long fawn canvas dress with a deep silk sash, was standing in the
 走到拐弯外那片敞亮的花园，她绕着中央的大花坛跑了一圈——坛里一丛小檗（berberus）和月桂荚蒾（laurestinus），围着一圈堇菜和蓝色半边莲，还有一大团一大团香气浓重的“熟樱桃”（cherry-ripe）。她两级一跨、悄然无声地登上浅台阶，到了深门廊的荫庇下。外门和前厅的门都敞着。她轻轻带上前厅的门，跑过铺砖的门厅，推开右手边的门。
 
 哈丽特穿着一条浅黄褐色帆布长裙、系一条深色丝腰带，正站在客厅地板正中，怀里抱一大盆香叶天竺葵。
-
----
 
 ===Original===
 “Hullo!” said Miriam.
@@ -840,7 +818,7 @@ Miriam flung after her with a yell and caught at her slender body. “I’ve a g
 
 “还有那亮堂堂（be-rilliant）的科拉德（Collard）高音，搁在花房（vatoire）里正合适。”
 
-“我记得同我谈科拉德高音的是伊芙（Eve）和我。”
+“我记得是伊芙（Eve）和我谈过科拉德高音。”
 
 “哼，我也在场来着。”
 

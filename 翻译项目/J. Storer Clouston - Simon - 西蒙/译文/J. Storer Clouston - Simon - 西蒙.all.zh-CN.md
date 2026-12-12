@@ -376,7 +376,7 @@ And yet, curiously enough, his one remark to a fellow clerk was not unlike the c
 
 然而说来也怪，他对一位同僚讲下的那句话，竟跟想象力丰富的玛丽·麦克莱恩（Mary MacLean）的评语相差无几。
 
-“老板今天神气有点儿反常。他那只眼睛里透着点儿可疑——倒像是觉得有人在盯他的梢。”
+“老板今天神气有点儿反常。他那眼神里透着点儿疑神疑鬼——倒像是觉得有人在盯他的梢。”
 
 ===Original===
 Mr. Rattar had been busy with the books for some twenty minutes when his head clerk returned.
@@ -646,7 +646,7 @@ He smiled humorously, stretched out his long legs and added:
 
 克罗玛蒂先生略显意外。
 
-“除了那位常任女士还能有谁？说真的，舍妹那一番好意调教，我不早已跟您说过了么。要把一个歇业的放牛郎改造成上等领主（laird），实在是桩苦差事。不过，如今我抽烟已经不吐痰了，这在通往切斯特菲尔德勋爵（Lord Chesterfield，一代礼仪典范）的路上，总算迈出了一步。”
+“除了那位常任女士还能有谁？说真的，家姐那一番好意调教，我不早已跟您说过了么。要把一个歇业的放牛郎改造成上等领主（laird），实在是桩苦差事。不过，如今我抽烟已经不吐痰了，这在通往切斯特菲尔德勋爵（Lord Chesterfield）的路上，总算迈出了一步。”
 
 他诙谐地一笑，伸出两条长腿，又补上一句：
 
@@ -666,7 +666,7 @@ Mr. Rattar nodded his approval.
 
 “自然不必，”他说。
 
-“我把汽车给停了，”他的访客接着说道，“如今改赶轻便马车（buggy）了——哦，得请它见谅，此地讲究叫双轮小马车（trap），况且拉车的还是匹顶俊的小母马。说实在的，人在这世上无论做什么，总能找出些安慰来。只是看在舍妹的分上，我这会儿不得不稍稍收起锋芒，未免觉得抱歉。女人家总爱讲些排场——至少凭我对她们那点浅浅的了解是这样。”
+“我把汽车给停了，”他的访客接着说道，“如今改赶轻便马车（buggy）了——哦，得请它见谅，此地讲究叫双轮小马车（trap），况且拉车的还是匹顶俊的小母马。说实在的，人在这世上无论做什么，总能找出些安慰来。只是看在家姐的分上，我这会儿不得不稍稍收起锋芒，未免觉得抱歉。女人家总爱讲些排场——至少凭我对她们那点浅浅的了解是这样。”
 
 ===Original===
 “Miss Cromarty doesn't complain, I hope?”
@@ -732,7 +732,7 @@ Through this speech Simon seemed to be looking at his visitor with an attention 
 “Well, why don't you marry?”
 
 ===Chinese===
-“是啊，”他的访客附和道，“既然这意味着总得牺牲点什么，或者什么人，追捕活人的把戏才算开得了场，那我想，清静日子也自有它的道理。不过就我个人而言，趁兴头还在的时候，追人总比猎松鸡过瘾得多。舍妹说，这正说明我还没真正安顿下来——管我叫‘又野又坏的单身汉’！”
+“是啊，”他的访客附和道，“既然这意味着总得牺牲点什么，或者什么人，追捕活人的把戏才算开得了场，那我想，清静日子也自有它的道理。不过就我个人而言，趁兴头还在的时候，追人总比猎松鸡过瘾得多。家姐说，这正说明我还没真正安顿下来——管我叫‘又野又坏的单身汉’！”
 
 这一番话从头到尾，西蒙望着访客的那份专注，几乎近于着迷；话音落时，他分明是略费了些力气，才开口问道：
 
@@ -1300,7 +1300,7 @@ She thought she had been in bed about an hour, though the time passed so slowly 
 Had the intruder come through or gone away? And could it only be the master, doing this curious thing, or was it someone—or something—else? Dreadful minutes passed, but there was not a sound of anyone moving in the back passage, or the kitchen, and then in the distance she could hear the grating noise of the front door being opened and the rush of wind that accompanied it. It was closed sharply in a moment and she could catch the sound of steps in the hall and the master’s voice making some remark. Another voice replied, gruff and muffled and indistinct, and then again the master spoke. Evidently the late caller had arrived, and a moment later she heard the library door shut, and it was plain that he and Mr. Rattar were closeted there.
 
 ===Chinese===
-她和厨娘同住一间寝室。屋子相当宽敞，摆着两张床，连同厨房和其他后屋一起，靠大厅尽头的一扇门，同宅子的前半截隔离开来。不出十分钟，厨娘便睡熟了。风声不住地呜呜呼啸，玛丽却能听见她粗重的鼾息，一颗高地人的心把她羡慕得不行。要是在她自己那道山谷里，人们准能懂得她此刻的心情；可在这儿，她不敢吐露，生怕招人笑话。那是一种多么飘忽而无以名状的感觉，一种第六感，警告她事态不妙；空气里头有**某种**东西。睁着眼躺的时间越久，她越确信有祸事在暗中酝酿；可它会是什么模样呢？这座安静体面的宅子，一切都进行得同往常分毫不差；凡是旁人会看作要紧的事，无一不照常运转。她留意到的那些小节，在有见识的人眼里，不过是可笑的琐屑罢了。这一点，她同他们一样清楚。
+她和厨娘同住一间寝室。屋子相当宽敞，摆着两张床，连同厨房和其他后屋一起，靠大厅尽头的一扇门，同宅子的前半截隔离开来。不出十分钟，厨娘便睡熟了。风声不住地呜呜呼啸，玛丽却能听见她粗重的鼾息，一颗高地人的心把她羡慕得不行。要是在她自己那道山谷里，人们准能懂得她此刻的心情；可在这儿，她不敢吐露，生怕招人笑话。那是一种多么飘忽而无以名状的感觉，一种第六感，警告她事态不妙；空气里头有*某种*东西。睁着眼躺的时间越久，她越确信有祸事在暗中酝酿；可它会是什么模样呢？这座安静体面的宅子，一切都进行得同往常分毫不差；凡是旁人会看作要紧的事，无一不照常运转。她留意到的那些小节，在有见识的人眼里，不过是可笑的琐屑罢了。这一点，她同他们一样清楚。
 
 她估摸自己上床约莫一个钟头了——虽说时间过得那样慢，兴许还不到——忽听得大厅通后屋的那扇门开了，声音轻缓，却分外清晰。那门像是敞着停了将近一分钟，仿佛有人立在那儿侧耳细听。她微微一动，床架咯吱一响；随即，那门又同开时一样轻缓地掩上了。
 
@@ -1436,7 +1436,7 @@ He smiled humorously.
 
 他诙谐地微微一笑。
 
-“这只玻璃眼珠子瞧不见你，除非我转过身去，所以你是不是在打趣我，我也无从知道。不过我方才还在跟老西蒙（Simon Rattar）说，天底下肯对我发生兴趣的女人，多半是位专收古董的女藏家；可你瞧着不像那种人，法蒙德小姐。”
+“这只玻璃眼珠瞧不见你，除非我转过身去，所以你是不是在打趣我，我也无从知道。不过我方才还在跟老西蒙（Simon Rattar）说，天底下肯对我发生兴趣的女人，多半是位专收古董的女藏家；可你瞧着不像那种人，法蒙德小姐。”
 
 ===Original===
 She said nothing for a moment, and then asked:
@@ -2380,7 +2380,7 @@ Sir Reginald turned to his wife.
 “No,” she said significantly. “I suppose congratulations would be more appropriate.”
 
 ===Chinese===
-“那是「沉默的西蒙」（Silent Simon）的兄弟呀！”雷金纳德爵士嚷道。“他死在哪儿？”
+“那是‘沉默的西蒙’（Silent Simon）的兄弟呀！”雷金纳德爵士嚷道。“他死在哪儿？”
 
 “报上说是纽约。”
 
@@ -2714,7 +2714,7 @@ He saw his sister only for a moment.
 ===Chinese===
 就算在那样的乡野——人烟散落，路途迢遥而多风，几乎寻不出一个可供闲话聚焦的村子——消息依然传得飞快。次日一早，内德·克罗玛蒂（Ned Cromarty）背了猎枪，朝某片猎鹬的沼泽出发，还没走完大路，便迎面遇上一个骑自行车的人。那人听到了一桩惊人的消息，特地停下来说给他听；转瞬之间，内德已经撒开两条长腿，拼命往城堡奔去。
 
-他只同妹妹会了匆匆一面。
+他只同姐姐会了匆匆一面。
 
 “莉莲（Lilian）！”他喊道，那嗓音让她猛一激灵，怔怔地望着他。“外头有个说法，雷金纳德爵士（Sir Reginald）昨夜叫人谋杀了。”
 
@@ -2736,7 +2736,7 @@ A few minutes later he was driving his mare headlong for his kinsman’s house. 
 
 “可这是怎么——是谁干的？”
 
-她哥哥摇了摇头。
+她弟弟摇了摇头。
 
 “不知道。他也说不上来。我的天，但愿这不是真的！我这就去看个究竟。”
 
@@ -3804,7 +3804,7 @@ Till he arrived at his own door, the laird of Stanesland was unconscious of a si
 
 内德留下他走了，瞧他脸上那副神情，演绎推理的功夫显然又操练起来了。
 
-斯坦斯兰（Stanesland）的领主（laird）一路驱车回家，直到自家门前，沿途竟没留意到任何一桩景致。一路上他两眼直勾勾地盯着半空。偶尔有一线亮光闪起，转瞬他又摇一摇头，那点光便随之熄灭。
+斯坦斯兰（Stanesland）的领主（laird）一路驱车回家，直到自家门前，沿途竟没留意到任何一桩景致。一路上他那只眼睛直勾勾地盯着半空。偶尔有一线亮光闪起，转瞬他又摇一摇头，那点光便随之熄灭。
 
 “这档子事，我他妈既摸不着个头，也摸不着个尾！”他一边下车一边自言自语。
 
@@ -5059,7 +5059,7 @@ Ned turned at the door and surveyed him with a cool and caustic eye.
 He was gone, and Simon Rattar was left frowning at the closed door behind him. The frown remained, but became now rather thoughtful than indignant. Then he sprang up and began to pace the floor, deliberately at first, and then more rapidly and with increasing agitation.
 
 ===Chinese===
-内德走到门口又回过身，用一双冷冷的、带着讥诮的眼睛把他打量了一番。
+内德走到门口又回过身，用冷冷的、带着讥诮的目光把他打量了一番。
 
 “这是空口说白话，”他说，“总得有点*动作*才成。”
 
@@ -5437,7 +5437,7 @@ It was scarcely more than a minute later when the whistle blew and they were off
 
 “没有，”麦卡利斯特先生说，“没见过。”
 
-“我自己也压根没瞧见他，”警司若有所思地说。“这就怪了——一个穿成那副模样的汉子，脸还裹得严严实实——况且还是咱俩谁也不认得的外乡人，就这么顺着站台走过来，钻进了那节隔间，我竟会没留意。我向来没有漏看人的习惯，罗比。”
+“我自己也压根没瞧见他，”警司若有所思地说。“说来也怪——一个穿成那副模样的汉子，脸还裹得严严实实——况且还是咱俩谁也不认得的外乡人，就这么顺着站台走过来，钻进了那节隔间，我竟会没留意。我向来没有漏看人的习惯，罗比。”
 
 ===Original===
 
@@ -5573,7 +5573,7 @@ About his own business he was perfectly frank. He had heard of the sporting poss
 
 ===Chinese===
 
-到了国王纹章酒店，卡林顿先生继续产生着良好的印象。他是个年轻人，看上去三十出头，中等偏上的个头，一张圆脸坦率和气、十分可亲，一头光滑的浅色头发，唇上一小撇修剪齐整的胡子，还架一副单眼镜——若非这副单眼镜为那张面孔平添了必不可少的气派，它未免要显得太一团和气了。他那身花呢西装剪裁入时，花色分明是运动一派，脚上罩着一双浅色鞋罩。总之，任谁也不会看错：他准是位有身份、有闲暇、又热心野外运动的绅士；他的举止也充分证实了这一点——那份闲适从容，实在近乎慵懒。
+到了国王纹章酒店，卡林顿先生依旧给人留下极好的印象。他是个年轻人，看上去三十出头，中等偏上的个头，一张圆脸坦率和气、十分可亲，一头光滑的浅色头发，唇上一小撇修剪齐整的胡子，还架一副单眼镜——若非这副单眼镜为那张面孔平添了必不可少的气派，它未免要显得太一团和气了。他那身花呢西装剪裁入时，花色分明是运动一派，脚上罩着一双浅色鞋罩。总之，任谁也不会看错：他准是位有身份、有闲暇、又热心野外运动的绅士；他的举止也充分证实了这一点——那份闲适从容，实在近乎慵懒。
 
 彼得金小姐（Miss Peterkin）是国王纹章酒店能干的女经理，起初未免觉得卡林顿先生有点太自视高人一等，用她自己的话说，有点“拿腔拿调”；可是同这位先生谈不上几分钟，她的顾虑便烟消云散。他那样客气，那样和颜悦色，见了什么都欢喜，她提什么都说好，不出十分钟，两人便成了莫逆之交。待卡林顿先生把行李安顿进他订下的卧室和专用起居室，又用过一顿便饭，她竟发现自己已经把他往自己的起居室里让了——每晚都有一小拨精选的妙人儿在那儿聚会。
 
@@ -5903,7 +5903,7 @@ Thought seemed to vanish during lunch, but when he had retired to his room again
 
 ===Chinese===
 
-归途一路他都浸在思绪里，直到迈进国王纹章酒店的门槛，才收回那副满不在乎的神气。跟彼得金小姐（Miss Peterkin）寒暄问好的时候，他依旧是那个随和含笑的时髦青年；可是等他关上自家用起居室的门，往炉火旁的安乐椅里一坐，便又沉入沉思，沉得竟要人来提醒：午餐的时辰早已过去了。
+归途一路他都浸在思绪里，直到迈进国王纹章酒店的门槛，才收回那副满不在乎的神气。跟彼得金小姐（Miss Peterkin）寒暄问好的时候，他依旧是那个随和含笑的时髦青年；可是等他关上专用起居室的门，往炉火旁的安乐椅里一坐，便又沉入沉思，沉得竟要人来提醒：午餐的时辰早已过去了。
 
 用午餐的当儿，那思绪似乎烟消云散；可待他回到自己房里，它又回来盘踞了半个钟头。半个钟头到头，他显然拿定了主意，霍地一跃而起，轻快地往女经理的房间去了。待到彼得金小姐蒙他引为心腹，这才明白：这一整桩难题，原来不过是明年季节该租一处猎场还是租一处渔场的问题罢了。
 
@@ -7757,7 +7757,7 @@ Ned seemed for a moment a trifle disconcerted. Then he said:
 
 “什么念头？”内德急急地问。
 
-“再简单不过：虽说设想个把人来，倒也 *未必* 说不通，可明摆在我眼前、叫我作难的，正是——动机！”
+“再简单不过：虽说设想个把人来，倒也*未必*说不通，可明摆在我眼前、叫我作难的，正是——动机！”
 
 ===Original===
 
@@ -7823,9 +7823,9 @@ They went up the stone stair and turned into Miss Cromarty’s boudoir. On her, 
 
 铜锣响了，内德站起身来。
 
-“这是用茶的号，”他说，“我一向在我妹妹房里用茶。上楼吧。”
+“这是用茶的号，”他说，“我一向在我姐姐房里用茶。上楼吧。”
 
-两人登上石梯，拐进克罗玛蒂小姐（Miss Cromarty）的闺房。卡林顿先生给她的头一眼印象显然极佳，一见便看得出来。她一向喜欢漂亮而殷勤的绅士，近来偏偏苦于身边缺这么一号人物；又苦于哥哥顽固透顶，不买汽车的决定说什么也不肯重新掂量；末了还苦于连个替她抱不平的人都没有。眼前这位浑身阔气、一身运动装束的卡林顿先生，她一眼便认作同道，加之她那张嘴连威风凛凛的领主也未必吓得住，当下便大倒起苦水来。两人方才正谈着本郡各处宅邸之间路途何等遥远。
+两人登上石梯，拐进克罗玛蒂小姐（Miss Cromarty）的闺房。卡林顿先生给她的头一眼印象显然极佳，一见便看得出来。她一向喜欢漂亮而殷勤的绅士，近来偏偏苦于身边缺这么一号人物；又苦于弟弟顽固透顶，不买汽车的决定说什么也不肯重新掂量；末了还苦于连个替她抱不平的人都没有。眼前这位浑身阔气、一身运动装束的卡林顿先生，她一眼便认作同道，加之她那张嘴连威风凛凛的领主也未必吓得住，当下便大倒起苦水来。两人方才正谈着本郡各处宅邸之间路途何等遥远。
 
 ===Original===
 
@@ -7841,7 +7841,7 @@ They went up the stone stair and turned into Miss Cromarty’s boudoir. On her, 
 
 “荒唐，”卡林顿先生一面动手拿蛋糕，一面随声附和。
 
-“您瞧瞧，我眼前这位哥哥明明得了一大笔财产，却连一辆小小的汽车都不肯给我买！”
+“您瞧瞧，我眼前这位弟弟明明得了一大笔财产，却连一辆小小的汽车都不肯给我买！”
 
 ===Original===
 
@@ -7885,7 +7885,7 @@ But at that moment Mr. Carrington coughed, evidently over a cake crumb, and fail
 
 ===Chinese===
 
-“莉莲（Lilian）！”她哥哥怒冲冲地咕哝道。
+“莉莲（Lilian）！”她弟弟怒冲冲地咕哝道。
 
 可偏偏这时，卡林顿先生叫一粒蛋糕屑呛着，咳了起来，那句劝没听进耳朵。
 
@@ -7901,7 +7901,7 @@ By this time Ned’s face was a thundercloud in which lightning was clearly immi
 
 ===Chinese===
 
-“是吗！”她冷笑一声，挑衅似的瞟了哥哥一眼。“我看他是打算把这笔钱糟蹋到什么伤风败俗、男女同席都提不得的名堂上去！反正就是这么一桩事，神神秘秘，连我也不肯告诉！”
+“是吗！”她冷笑一声，挑衅似的瞟了弟弟一眼。“我看他是打算把这笔钱糟蹋到什么伤风败俗、男女同席都提不得的名堂上去！反正就是这么一桩事，神神秘秘，连我也不肯告诉！”
 
 到这时，内德的脸已黑得像一团雷雨云，眼看电光就要迸出来；偏偏卡林顿先生的乖觉去得突然，这会儿回来得也同样突然。
 
@@ -8123,7 +8123,7 @@ But the moment she had gone he checked a strong expression with an effort.
 
 ===Chinese===
 
-便是熟人，也多半不会挑中斯坦斯兰（Stanesland）的内德·克罗玛蒂（Ned Cromarty）先生去当什么赫赫有名的演员；可倘若听见他兴冲冲地自报家门，说是利物浦（Liverpool）来的道金斯先生（Mr. Dawkins），又大骂苏格兰铁路公司把他的行李给弄丢了，他们没准就要改主意了。不错，店主听罢，眼神略略有些斜；待到他给侄女露易莎（Louisa）要房间，老板娘同女侍还交换了一个会心的微笑；可是被关在这么一家乡下小客栈里，对面又立着这么一位相貌骇人、嗓门洪亮的巨汉，敢当面盘问他话是真是假的人寥寥无几，道金斯先生的心平气静也就分毫未损。
+便是熟人，也多半不会挑中斯坦斯兰（Stanesland）的内德·克罗玛蒂（Ned Cromarty）先生去当什么赫赫有名的演员；可倘若听见他兴冲冲地自报家门，说是利物浦（Liverpool）来的道金斯先生（Mr. Dawkins），又大骂苏格兰铁路公司把他的行李给弄丢了，他们没准就要改主意了。不错，店主听罢，眼神略略有些斜；待到他给外甥女露易莎（Louisa）要房间，老板娘同女侍还交换了一个会心的微笑；可是被关在这么一家乡下小客栈里，对面又立着这么一位相貌骇人、嗓门洪亮的巨汉，敢当面盘问他话是真是假的人寥寥无几，道金斯先生的心平气静也就分毫未损。
 
 饭菜端上来，他便发话：“坐下就吃，露易莎！”跟着又转向女侍：“你不用在这儿伺候。要你的时候我会按铃。”
 
@@ -8402,8 +8402,6 @@ They talked on for a little longer, still sitting by the table, with her eyes no
 “这正是我要查个明白的，”内德狠狠地说，“雇卡林顿的是谁，他不费什么事就能猜到，因为请侦探这个主意是我提的，只是西蒙不肯上钩。可说我疑心你，他明知道那是造谣——我只能疑心，他是嫌这条命有点儿长了！”
 
 两人又聊了一阵，仍坐在桌旁，她的眼睛此刻一直笑盈盈地望进他的眼睛；到最后，他不得不使劲记起那位不在场又福星高照的男爵，那股乐子才开始退了潮。随后两人道了晚安，只剩他一个人对着炉火直勾勾地出神。
-
----
 
 ===Original===
 
@@ -8865,7 +8863,7 @@ Sir Malcolm gave a gasp of relief.
 ===Chinese===
 卡林顿的嗓音忽然恢复了平日的轻快调门。
 
-“恕罪，”他说，“这样冷不防一把揪住你。实在是关于凯尔代尔枪杀案，我非常想见你一面。”
+“恕罪，”他说，“这样冷不防一把揪住你。实在是关于凯尔代尔猎场的事，我非常想见你一面。”
 
 马尔科姆爵士如释重负，长长舒了口气。
 
@@ -9093,7 +9091,7 @@ Sir Malcolm looked extremely surprised, but obeyed.
 
 “坐下，马尔科姆爵士，”他说，“定定神，听我说几句话。”
 
-马尔科姆爵士一脸的惊愕莫明，但还是依言坐下了。
+马尔科姆爵士一脸的惊愕莫名，但还是依言坐下了。
 
 “我下面要说的话属于绝密，你必须向我保证，我告诉你的哪怕一个字也不得外传。”
 
@@ -9121,7 +9119,7 @@ It was Carrington’s turn to look disconcerted. Recovering himself he said with
 ===Chinese===
 马尔科姆爵士默不作声地盯了他几秒钟，随即放声大笑起来。
 
-“好蛋，先生！”他说，“好蛋！我要是没把这杯黑刺李金酒喝完，真该为你的健康干上一杯！”
+“妙极了，先生！”他说，“妙极了！我要是没把这杯黑刺李金酒喝完，真该为你的健康干上一杯！”
 
 这回轮到卡林顿张皇失措了。他定了定神，含笑说道：
 
@@ -9229,7 +9227,7 @@ The last of the baronet’s worries seemed to disappear.
 “Ah!” he said complacently. “Well, let them talk about me!”
 
 ===Chinese===
-“恐怕这个我拦不住——还得再让它们说上一阵子。”
+“恐怕这个我拦不住——还得再让他们说上一阵子。”
 
 男爵最后一点心事似乎烟消云散了。
 
@@ -9466,8 +9464,6 @@ Carrington reflected for a few moments longer and then seemed to dismiss the sub
 卡林顿又思索了片刻，随后似乎把这个话头搁下了。
 
 “对了，”他问道，“您还记得不记得，雷金纳德爵士（Sir Reginald）去世之前——比方说——一个月里，跟随便什么人有过什么为难、麻烦或是口角没有？我是说，佃户啦，往来的商家啦——或者他的律师？不着急，仔细想想。”
-
----
 
 ===Original===
 Carrington dismissed his car at Mr. Rattar’s office. When he was shown into the lawyer’s room, he exhibited a greater air of keenness than usual.
@@ -10707,7 +10703,7 @@ A steady breeze was now blowing and the trees were sighing continuously. The sky
 Backwards and forwards paced the lawyer, and backwards and forwards again, but for the space of nearly an hour from his first coming out, that was everything that happened; and then at last came a tapping of the bowl and more sparks flying abroad in the wind. The procession was resumed, Simon in front, the apelike form behind; but with a greater space between them this time as the night was clearer, and now they were heading for the house. The lawyer’s steps crunched lightly on the gravel again, the front door opened and closed, and Carrington was alone in the garden.
 
 ===Chinese===
-有一阵子，卡林顿惊愕得呆立在那里，如遭石化；随后，他极其小心、全然无声地从树间挪出来，上了草皮，立时趴伏下去，手脚着地。倘若有谁在场看见，那么在接下来的五分钟里，便会目睹一支缓缓行进的两名怪旅：前头一个敦实的汉子抽着烟斗，后面跟着个什么玩意儿，活像一头大猩猩，蹑手蹑脚地跟踪着他。这一行沿着林带边缘一路迤逦，几乎到了园门跟前；随即拐了个直角，沿着花园与大路之间那道围墙边的树行列进；待到了拉塔先生地界的另一角，又拐了一个直角。西蒙此刻已走在一条僻静的小径上，两侧都是灌木；他没有继续巡行，却在小径尽头转过身，又缓缓踱了回来。一见这情形，他身后那只猿猴便蹲进一株月桂树的影子里，守候起来。
+有一阵子，卡林顿惊愕得呆立在那里，如遭石化；随后，他极其小心、全然无声地从树间挪出来，上了草皮，立时趴伏下去，手脚着地。倘若有谁在场看见，那么在接下来的五分钟里，便会目睹一支由两人组成的古怪队列缓缓行进：前头一个敦实的汉子抽着烟斗，后面跟着个什么玩意儿，活像一头大猩猩，蹑手蹑脚地跟踪着他。这一行沿着林带边缘一路迤逦，几乎到了园门跟前；随即拐了个直角，沿着花园与大路之间那道围墙边的树行列进；待到了拉塔先生地界的另一角，又拐了一个直角。西蒙此刻已走在一条僻静的小径上，两侧都是灌木；他没有继续巡行，却在小径尽头转过身，又缓缓踱了回来。一见这情形，他身后那只猿猴便蹲进一株月桂树的影子里，守候起来。
 
 这时一阵劲风正稳定地吹着，树木叹息个不停。天空也同时放晴，星星越出来越多，多到灌木后那个人的眼睛能从径头到径尾一路追随那个走动的人。风吹得那斗烟烧得飞快，不多时一阵火星纷落，表明它正被磕空；过了一两分钟，又是一根火柴闪亮，第二斗烟隐隐地红了。
 
@@ -10787,7 +10783,7 @@ She said that he was, but this time the visitor exhibited neither surprise nor d
 “Oh, never indeed!” said she. “The master has never been a smoking gentleman. Quite against smoking he’s always been, sir.”
 
 ===Chinese===
-“早上好，玛丽，”他说，那派头把绅士的客气同老友的随和融治得恰到好处，“想必拉塔先生这会儿在事务所办公吧。”
+“早上好，玛丽，”他说，那派头把绅士的客气同老友的随和融洽得恰到好处，“想必拉塔先生这会儿在事务所办公吧。”
 
 她说正是。可这一回，这位来客既没露出惊讶，也没显出失望。
 
@@ -10795,7 +10791,7 @@ She said that he was, but this time the visitor exhibited neither surprise nor d
 
 “昨儿夜里主人又到园子里去了，先生！”她说。
 
-“当真？”卡林顿先生嚷道，“我的天哪，多古怪！这事咱们非得查一查不可；说实在的，我有了个主意，正要请你帮个忙。对了，问拉塔先生这么一句，听着未免有点怪——您在这宅子里，可曾见过烟斗或是烟丝的踪影？”
+“当真？”卡林顿先生嚷道，“我的天哪，多古怪！这事咱们非得查一查不可；说实在的，我有了个主意，正要请你帮个忙。对了，问起拉塔先生这么一句，听着未免有点怪——您在这宅子里，可曾见过烟斗或是烟丝的踪影？”
 
 “哎哟，从来没有过，真的！”她说，“主人生来就不是抽烟的绅士。他一向最反对抽烟了，先生。”
 
@@ -11049,7 +11045,7 @@ Bisset, the man, permitted a gleam of pleasure to illuminate his blunt features;
 
 血肉之躯的比塞，由不得让一丝得意照亮了他那张憨直的脸；哲学家比塞却相当矜持地提出了抗议。
 
-“这纯属原则问题，先生。照那样扣押行李，于法不合。我把话跟夫人说死了：她这么办，早晚要给传到郡法官（Sheriff）面前；这号事，我决计不能跟着张罗。我还进一步向夫人坦言了我对西蒙·拉塔的持平之论，明明白白告诉她：此人多半是打定主意要娶下这位小姐，好把整座庄园攥进自己手心；而那号把戏，正是黑心律师用来诓骗糊涂女人的手段。”
+“这纯属原则问题，先生。照那样扣押行李，于法不合。我把话跟夫人说死了：她这么办，早晚要给传到郡法官（Sheriff）面前；这号事，我决计不能跟着张罗。我还进一步向夫人坦言了我对西蒙·拉塔的持平之论，明明白白告诉她：此人多半是打定主意要娶她，好把整座庄园攥进自己手心；而那号把戏，正是黑心律师用来诓骗糊涂女人的手段。”
 
 ===Original===
 “You told Lady Cromarty that!” exclaimed Ned. “And what did she say?”
@@ -11107,7 +11103,7 @@ A little later he confessed:
 
 过了片刻，他招认道：
 
-“你可知道，西塞莉，我心里一直有桩发怵的事：生怕哪天真开了口求婚，我这颗玻璃眼珠子当场要掉出来！”
+“你可知道，西塞莉，我心里一直有桩发怵的事：生怕哪天真开了口求婚，我这颗玻璃眼珠当场要掉出来！”
 
 ===Original===
 The next event was the somewhat sudden entry of Lilian Cromarty, and that lady’s self control was never more severely tested or brilliantly vindicated. One startled glance, and then she was saying, briskly, and with the old bright smile:
@@ -11645,7 +11641,7 @@ He took the glass of whisky and water and as he raised it to his lips, that same
 “I did the last bit under the seat of the carriage,” grinned Rattar, “and when we got into the station I hopped out on the wrong side of the train. The way I paid my fare wasn’t bad either, considering I hadn’t half of the fare from London in my pocket when I started—or anything like it. However, the point is I got here and just as I’d come through the gates I had the luck to see both the maids going out. So the coast was clear.
 
 ===Chinese===
-“我动身南下、来投奔我兄弟西蒙（Simon）之前的种种历险，就不必劳烦诸位听了，反正你们都清楚得很，”犯人开口道，“大约一个月前的一个夜里，我摸到了这座宅子。”
+“我动身到这儿来投奔我兄弟西蒙（Simon）之前的种种历险，就不必劳烦诸位听了，反正你们都清楚得很，”犯人开口道，“大约一个月前的一个夜里，我摸到了这座宅子。”
 
 “你是怎么到这儿来的？”警司喝问。
 
@@ -11687,7 +11683,7 @@ He looked round the company, and Carrington answered:
 
 “‘西蒙，倘若这份章程叫你为难，出路倒是有一条。出路是什么，就请你自己掂量着说吧。’”
 
-“你们记着，这一招我原是满指望它成的。西蒙那人对体面啦、老规矩啦这些东西讲究到什么地步，我最清楚不过。你们就想想那画面吧：我们哥俩一同上街，相隔五码，穿戴得一般无二！街上的小顽童还不得乐疯了！我南下到这儿，就存了这一个念头，再无半点别的歹意，这个我可以赌咒！可惜呀，这主意想得入了迷，它的软肋反倒没顾上想。
+“你们记着，这一招我原是满指望它成的。西蒙那人对体面啦、老规矩啦这些东西讲究到什么地步，我最清楚不过。你们就想想那画面吧：我们哥俩一同上街，相隔五码，穿戴得一般无二！街上的小顽童还不得乐疯了！我大老远到这儿来，就存了这一个念头，再无半点别的歹意，这个我可以赌咒！可惜呀，这主意想得入了迷，它的软肋反倒没顾上想。
 
 ===Original===
 "Simon said not a word, but just looked at me—exactly as I've been looking at people since I took his place in society. And then he asked me if I was really very hard up.
@@ -11697,7 +11693,7 @@ He looked round the company, and Carrington answered:
 " "In that case you'll have a little difficulty in paying your board and lodging here, and still more in buying clothes. I tell you what I'll do," he said, "I'll buy a ticket back to London for you and leave it with the stationmaster, and that's every penny you'll ever get out of me!"
 
 ===Chinese===
-“西蒙一言不发，只管那么瞅着我——跟我顶了他的名分以来瞅人的模样，分毫不差。随后他问我，手头是不是当真紧得很。
+“西蒙一言不发，只管那么瞅着我——跟我顶了他的名分以来瞅人的模样，分毫不差。随后他问我，手头是不是当真紧得很。我像个傻瓜似的把实情一五一十都说了：口袋里统共不到五个先令，那是我在世上所有的钱。
 
 “他这才咧嘴一笑——那副笑模样，我眼前此刻还历历在目——他说：
 
@@ -11779,7 +11775,7 @@ The prisoner nodded.
 ===Chinese===
 犯人点了点头。
 
-“那是要有些胆量的，”他不无得意地说，“我也不索性瞒诸位——起先我总有一股子邪性的难受劲儿，老觉得背后有人盯着，专在嗅哪些地方瞧着不大对。可是，老天在上，像我那样把气沉到底，还有什么可愁的！谁会想到，星期三早晨踱进事务所、朝一帮职员闷哼两声的那位西蒙·拉塔，竟不是星期二早晨踱进去闷哼过的那一位？再者，我还有一桩天大的便宜：早年的门道我件件门儿清。西蒙是个守旧的人，什么都不肯变——连职员都不换一个，整套惯例，全在我指头上转。何况他那副做派本就一学就会，这又叫我捡了便宜。想来那一路的花招，我打娘胎里也承袭了几分。反正使起来毫不费力——那种瞪视、那份沉默、那几声闷哼，其余种种，无不如是。况且我脑子生来比西蒙好使，事务上手也快。你们真该见识见识，我是怎么哄得那个蠢驴马尔科姆·克罗玛蒂（Malcolm Cromarty）、法蒙德家的姑娘（the Farmond girl），还有这位带独眼的刽子手，把他们自家的底细、要办的勾当，一五一十全倒给我的——竟没一个疑心是在被我套话！你们记着，马尔科姆·克罗玛蒂和法蒙德家的姑娘，我这辈子此前连照面都没打过！不，顶难捱的还不曾在事务所，是那天夜里埋尸。”
+“那是要有些胆量的，”他不无得意地说，“我也不妨老实告诉诸位——起先我总有一股子邪性的难受劲儿，老觉得背后有人盯着，专在嗅哪些地方瞧着不大对。可是，老天在上，像我那样把气沉到底，还有什么可愁的！谁会想到，星期三早晨踱进事务所、朝一帮职员闷哼两声的那位西蒙·拉塔，竟不是星期二早晨踱进去闷哼过的那一位？再者，我还有一桩天大的便宜：早年的门道我件件门儿清。西蒙是个守旧的人，什么都不肯变——连职员都不换一个，整套惯例，全在我指头上转。何况他那副做派本就一学就会，这又叫我捡了便宜。想来那一路的花招，我打娘胎里也承袭了几分。反正使起来毫不费力——那种瞪视、那份沉默、那几声闷哼，其余种种，无不如是。况且我脑子生来比西蒙好使，事务上手也快。你们真该见识见识，我是怎么哄得那个蠢驴马尔科姆·克罗玛蒂（Malcolm Cromarty）、法蒙德家的姑娘，还有这位带独眼的刽子手，把他们自家的底细、要办的勾当，一五一十全倒给我的——竟没一个疑心是在被我套话！你们记着，马尔科姆·克罗玛蒂和法蒙德家的姑娘，我这辈子此前连照面都没打过！不，顶难捱的还不曾在事务所，是那天夜里埋尸。”
 
 ===Original===
 The boastful smile died off his lips and for a moment he shivered a little.
@@ -11927,7 +11923,7 @@ The prisoner stared at him with a wry face.
 
 犯人歪着脸，哭笑不得地盯住他。
 
-“你这魔鬼！”他咕哝一声，随即又颇为达观地补上一句：“说到底，与其戒烟，宁可怕绞。”说罢，他点着了烟斗。
+“你这魔鬼！”他咕哝一声，随即又颇为达观地补上一句：“说到底，与其戒烟，宁可上绞架。”说罢，他点着了烟斗。
 
 ===Original===
 "You want to know about old Cromarty," he resumed. "Well, I made my first bad break when I carried on a correspondence with him which Simon had begun, not knowing they had had a talk between whiles cancelling the whole thing. You know about it and about the letter Sir Reginald sent me after I'd written. Well, when I got that letter I admit it rattled me a bit. I've often wondered since whether he had really suspected anything or whether he would have sooner or later. Anyhow I got it into my head that the game was up if something didn't happen. And so it happened."
@@ -12085,7 +12081,7 @@ Carrington laughed and shook his head.
 ===Chinese===
 “那准是天意——错不了！”内德深信不疑地说。
 
-“我也倾向于这么看，”卡林顿附和道。“再者，他给马尔科姆爵士和法蒙德小姐出的主意，单为推进他往那两人身上栽赃的算盘，设计得也算够周全，结果却只落得两回都叫他揭了底，反倒把嫌疑引到了自己身上。可要说*真正*把他给卖了的那步防备，是登了那则寻戒指的广告。”
+“我也倾向于这么看，”卡林顿附和道。“再者，他给马尔科姆爵士和法蒙德小姐出的主意，单为推进他往那两人身上栽赃的算盘，设计得也算够周全，结果却只落得两回都被揭了底，反倒把嫌疑引到了自己身上。可要说*真正*把他给卖了的那步防备，是登了那则寻戒指的广告。”
 
 “我正纳闷这则广告是怎么坏的事呢，”内德说。
 
@@ -12103,7 +12099,7 @@ He ticked the items off on his fingers.
 ===Chinese===
 “这话我可真是头一回听说！”内德嚷道。
 
-“于我也是头一回，可它把我径直领到了拉塔家，同他家女仆结结实实交了一晚上的心。就是那回，我搜罗来那堆稀奇古怪的大杂烩消息——昨天我还犯嘀咕，不知该信它几分。条目在此，你自己掂量掂量：揣着下头这几件宝贝情报四处走的时候，我这颗脑袋是什么光景。”
+“于我也是头一回，可它把我径直领到了拉塔家，同他家女仆结结实实交了好一阵子心。就是那回，我搜罗来那堆稀奇古怪的大杂烩消息——昨天我还犯嘀咕，不知该信它几分。条目在此，你自己掂量掂量：揣着下头这几件宝贝情报四处走的时候，我这颗脑袋是什么光景。”
 
 他扳着指头，一条条点过去。
 

@@ -24,13 +24,13 @@ And this imposing figure with the square chin and the horn-rimmed spectacles whi
 The first emotion which any student of the Booklets would have felt on seeing his mentor in the flesh—apart from that natural awe which falls upon us when we behold the great—would probably have been surprise at finding him so young. Hamilton Beamish was still in the early thirties. But the brain of Genius ripens quickly: and those who had the privilege of acquaintance with Mr. Beamish at the beginning of his career say that he knew everything there was to be known—or behaved as if he did—at the age of ten.
 
 ===Chinese===
+
 至于屋顶上其余各物：那个又大又圆、瞧着像系留气球的家伙，是水塔；那个又小又长、瞧着像凉亭的家伙，是乔治·芬奇的户外睡廊；那些瞧着像盆栽灌木的，就是盆栽灌木；那个提着扫帚扫来扫去的微胖男人，是乔治的贴身男仆兼厨子兼大小杂务总管，马利特（Mullett）。
 
 而这尊气宇轩昂的人物——方方的下巴，一副角质架眼镜，随着他从通往楼梯的那扇门里走出来，镜片在阳光下熠熠生辉，宛如宝石——不是别人，正是大名鼎鼎的 J·汉密尔顿·比米什（J. Hamilton Beamish），著名的《比米什小册子》（Beamish Booklets）（“读它，让世界成为你的牡蛎”）的作者。这套小册子居功至伟，教会了合众国大众观察力、感知力、判断力、主动性、意志力、决断力、商业头脑、随机应变、组织才干、指挥能力、自信心、推进力、独创性——实际上，还有从养鸡场经营到写诗，几乎其余的一切本事。
 
 任何一个研读过小册子的人，倘若亲眼见到自己的导师，头一种涌起的情绪——撇开我们瞻仰伟人时难免的那种敬畏不谈——多半是吃惊：此人竟如此年轻。汉密尔顿·比米什才三十出头。然而天才的大脑成熟得快：凡在比米什先生事业发轫之初有幸结识他的人都可以作证，早在十岁那年，凡是这世上该知道的事他就已经无所不知——至少举手投足俨然如此。
 
----
 ===Original===
 Hamilton Beamish’s first act on reaching the roof of the Sheridan was to draw several deep breaths—through the nose, of course. Then, adjusting his glasses, he cast a flashing glance at Mullett: and, having inspected him for a moment, pursed his lips and shook his head.
 
@@ -7143,7 +7143,6 @@ Mullett retired, and Fanny, blowing a parting kiss from her pretty fingers, pass
 
 马利特退了回去。芬妮用漂亮的指尖飞了一个临别的吻，穿过那扇通楼梯的门走了。
 
----
 ===Original===
 
 It was perhaps five minutes later, while Mullett sat dreaming golden dreams in the kitchen and Sigsbee H. Waddington sat sipping his whisky-and-soda in the sitting-room, that a sudden tap on the French window caused the latter to give a convulsive leap and spill most of the liquid down the front of his waistcoat.
@@ -8636,6 +8635,7 @@ He had reached the lawn, when, as he stopped to light a cigarette to assist thou
 Hamilton Beamish stopped, looked and listened. A girl had emerged from a clump of rhododendrons, and was stealing softly round the lawn towards the dining-room window.
 
 ===Chinese===
+
 “那样也好。不过我仍旧觉得，只要能找到那位姑娘，我的方案才是理想方案。可惜你还没有一段见不得人的过去。”
 
 “我那段见不得人的过去，”乔治辛酸地说，“还全在我前头呢。”
@@ -8646,7 +8646,6 @@ Hamilton Beamish stopped, looked and listened. A girl had emerged from a clump o
 
 汉密尔顿·比米什止步、张望、侧耳倾听。一个姑娘已经从一丛杜鹃花后头钻了出来，正蹑手蹑脚绕过草坪，朝餐厅的窗户潜行过去。
 
----
 ===Original===
 Girlhood is the season of dreams. To Fanny Welch, musing over the position of affairs after Sigsbee H. Waddington had given her her final instructions, there had come a quaint, fantastic thought, creeping into her mind like a bee into a flower﻿—the thought that if she got to the house an hour earlier than the time he had mentioned, it might be possible for her to steal the necklace and keep it for herself.
 
@@ -8809,13 +8808,14 @@ Hamilton Beamish was regarding her keenly. That busy brain was never still, and 
 “I will put it more plainly. In a short while this girl will arrive, probably in company with my friend, who has gone to meet her at the station. You will be waiting outside here. At an appropriate moment you will rush into the room, hold out your arms to my friend and cry ‘George! George! Why did you desert me? You don’t belong to that girl there. You belong to me﻿—the woman you have wronged!’ ”
 
 ===Chinese===
+
 “那么，我能帮上什么忙呢？”
 
 “很简单。我只要你花上五分钟，扮演一下我朋友抛弃掉的那位受害人。”
 
 “我没听明白。”
 
-“我说得更明白些。再过片刻这位姑娘就要到了，多半由我那位朋友陪着——他去年站接她去了。你就在外头候着。到时候你冲进屋来，朝我朋友伸出双臂，喊道：‘乔治！乔治！你为什么抛弃我？你不属于那边那个姑娘。你属于我——属于你糟蹋过的女人！’”
+“我说得更明白些。再过片刻这位姑娘就要到了，多半由我那位朋友陪着——他去车站接她去了。你就在外头候着。到时候你冲进屋来，朝我朋友伸出双臂，喊道：‘乔治！乔治！你为什么抛弃我？你不属于那边那个姑娘。你属于我——属于你糟蹋过的女人！’”
 
 ===Original===
 “Not on your life!”
@@ -9656,8 +9656,6 @@ Mr. Beamish spoke a little dazedly. He blinked. Already the ferment had begun t
 “哦，明白，明白。”
 
 “那么，我们就此动身。梅必须立刻回纽约去，我陪她一道。你婚礼上的男傧相，另请高明吧。你这婚礼居然还办得起来，已经要算是天大的造化了。再见，乔治。走吧，亲爱的。”
-
----
 
 ===Original===
 
@@ -10863,6 +10861,7 @@ But it was not too late. If he went straight back to New York now and resumed hi
 “Good enough!” said Mr. Waddington to his immortal soul; and hobbled stiffly but light-heartedly to the boudoir.
 
 ===Chinese===
+
 西格斯比·H·沃丁顿在原地踉跄了一下。加拉格尔！正是这个名字。不是马尔卡希。不是加里蒂。不是墨菲。是加拉格尔！
 
 同他之前的许许多多好汉一样，西格斯比·沃丁顿对“记忆力”那副蠢头蠢脑的昏聩行径满腹愤懑。他明明点名要的是加拉格尔，记忆力凭什么端到他面前的尽是些不中用的马尔卡希、加里蒂和墨菲？纯然糟蹋他的光阴！
@@ -10870,8 +10869,6 @@ But it was not too late. If he went straight back to New York now and resumed hi
 然而为时尚不为晚。倘若他此刻径直返回纽约，重续旧日的搜寻，局面或许仍有可为。而且他看出，命运已经递给了他一个返回纽约的再好不过的托辞。值此危局，一串贵重的珍珠项链失窃，当务之急便是必须有一位头脑冷静、思虑清晰、深谙世故的人物搭下一班火车进城，把案情呈交警察总局（Police Headquarters）。
 
 “好得很！”沃丁顿先生对自己不朽的灵魂说道；随即拖着僵硬的双腿、心里却轻快无比地一瘸一拐朝闺房去了。
-
----
 
 ===Original===
 Voices reached his ears as he opened the door. They ceased as he entered, and Mrs. Waddington looked up peevishly.
@@ -11931,6 +11928,7 @@ Still silence. Mrs. Waddington was convinced. She crossed the threshold and sta
 It was the smell of soup.
 
 ===Chinese===
+
 回应她的唯有更深的沉默。沃丁顿夫人使出了终极一招。
 
 “我想把那张十美元钞票还给你。”
@@ -11938,8 +11936,6 @@ It was the smell of soup.
 仍是沉默。沃丁顿夫人这才信了。她跨过门槛，开始沿着墙壁摸索电灯开关。就在这时，有什么东西穿过悸动的黑暗向她袭来。
 
 那是汤的气味。
-
----
 
 ===Original===
 Mrs. Waddington stiffened like a pointing dog. Although when sitting in the vestibule of the Ritz-Carlton with Lord Hunstanton she had apparently been impervious to the fragrant scents which had so deeply affected his lordship, she was human. It was long past the hour at which she usually dined, and in the matter of sustenance she was a woman of regular habits. Already, while standing on the roof, she had been aware of certain pangs, and now she realised beyond all possibility of doubt that she was hungry. She quivered from head to foot. The smell of that soup seemed to call to the deeps of her being like the voice of an old, old love.
@@ -12069,11 +12065,12 @@ This sight gave her pause. In fact, to be accurate, it froze her stiff. Nor was 
 The instinct for self-preservation not only sharpens the wits, but at the same time dulls the moral sensibility. It was so with Mrs. Waddington now. Her quickened intelligence perceived in a flash that if she climbed in through the window outside which she was now standing she would be safe from scrutiny: and her blunted moral sense refused to consider the fact that such an action﻿—amounting, as it did, to what her policeman playmate had called breaking and entering﻿—would be most reprehensible. Besides, she had broken and entered one apartment already that night, and the appetite grows by what it feeds on. Some ten seconds later, therefore, Mrs. Waddington was once more groping through the darkness of somebody else’s dwelling-place.
 
 ===Chinese===
-沃丁顿夫人扑向防火梯之际，若说有什么方针或行动计划，那便只是一条笼统的愿望：等那位法律的代表停止喷嚏、睁开眼睛、开始环顾四周搜寻袭击者的时候，自己离他越远越好。
 
-她知道，防火梯这东西，只要一路走下去，终究能走到地面：于是她决定顺着这架梯子下到安全地带。直到下到第九层，她朝脚下一望，才发现这架防火梯的终点并不是她以为的某条后巷，而是一家餐馆灯火通明的露天场子，半数的桌子已经客满。
+沃丁顿夫人扑向防火梯之际，若说有什么方针或行动计划，那便只是一条笼统的愿望：等那位法律的代表停止喷嚏、睁开眼睛、开始环顾四周搜寻袭击者的时候，自己离他越远越好。她知道，防火梯这东西，只要一路走下去，终究能走到地面：于是她决定顺着这架梯子下到安全地带。直到下到第九层，她朝脚下一望，才发现这架防火梯的终点并不是她以为的某条后巷，而是一家餐馆灯火通明的露天场子，半数的桌子已经客满。
 
 这景象叫她踌躇了。说得准确些，是把她冻僵在原地。她的惊惶也并非没有道理。本编年史的读者诸君之中，但凡曾把胡椒扬上警察的脸、再顺着防火梯飘然遁走者，都明白防火梯这种东西，若论藏身之处，有个毛病：暴露在众目睽睽之下，叫人如芒在背。沃丁顿夫人暗想，那警察随时可能走到屋顶边缘向下张望；而要骗得他以为自己不过是一只垃圾桶或一瓶牛奶，她自知，凭她那点演技是万万办不到的。
+
+自保的本能非但能使头脑敏锐，同时也会让道德感变得迟钝。此刻的沃丁顿夫人正是如此。她那灵敏起来的头脑电光石火般看透：只要从她此刻站着的那扇窗外爬进去，便可免受审视之苦；而她那迟钝下去的道德感，则拒绝去想这样一个事实：此举既已够上她那位警察玩伴口中的“破窗侵入”，实在应当受到最严厉的责备。何况今天夜里她已经破窗闯过一套公寓了，而这类胃口，向来是越吃越大的。于是，不过十来秒钟之后，沃丁顿夫人再度在别人宅邸的黑暗中摸索起来了。
 
 ===Original===
 A well-defined scent of grease, damp towels and old cabbages told her that the room through which she was creeping was a kitchen: but the blackness was so uniform that she could see nothing of her surroundings. The only thing she was able to say definitely of this kitchen at the moment was that it contained a broom. This she knew because she had just stepped on the end of it and the handle had shot up and struck her very painfully on the forehead.
@@ -12085,13 +12082,14 @@ She had not intended to express any verbal comment on the incident, for those wh
 “Who are you?” said an unpleasant, guttural voice.
 
 ===Chinese===
-自保的本能非但能使头脑敏锐，同时也会让道德感变得迟钝。此刻的沃丁顿夫人正是如此。她那灵敏起来的头脑电光石火般看透：只要从她此刻站着的那扇窗外爬进去，便可免受审视之苦；而她那迟钝下去的道德感，则拒绝去想这样一个事实：此举既已够上她那位警察玩伴口中的“破窗侵入”，实在应当受到最严厉的责备。何况今天夜里她已经破窗闯过一套公寓了，而这类胃口，向来是越吃越大的。于是，不过十来秒钟之后，沃丁顿夫人再度在别人宅邸的黑暗中摸索起来了。
 
 一股油污、潮抹布和陈年圆白菜浓烈分明的气味告诉她，她正匍匐其中的这间屋子是间厨房：可黑暗均匀而纯粹，四周的物件她什么也看不见。此刻关于这间厨房，她唯一能够确切断言的，就是屋里有一把扫帚。这一点她之所以知道，是因为她刚刚踩上了帚梢，帚柄倏地弹起，结结实实敲在她脑门上，疼得钻心。
 
 “哎哟！”沃丁顿夫人叫出了声。
 
 她原不打算对这桩意外发表任何口头评论，因为深更半夜匍匐穿行于别人厨房的人，务须噤声戒备：可那猝然的剧痛太过尖利，她实在按捺不住。更叫她惊骇的是，她发现这声叫喊竟有了听众。黑暗中传来一阵怪响，好似拔瓶塞一般，接着有谁开了口。
+
+“你是谁？”一个令人不快的、粗嘎的嗓音说。
 
 ===Original===
 Mrs. Waddington stopped, paralysed. She would not, in the circumstances, have heard with any real pleasure the most musical of speech: but a soft, sympathetic utterance would undoubtedly have afflicted her with a shade less of anguish and alarm. This voice was the voice of one without human pity; a grating, malevolent voice; a voice that set Mrs. Waddington thinking quiveringly in headlines:
@@ -12103,13 +12101,14 @@ Mrs. Waddington stopped, paralysed. She would not, in the circumstances, have h
 “**Body Dismembered Beneath Sink.**”
 
 ===Chinese===
-“你是谁？”一个令人不快的、粗嘎的嗓音说。
 
 沃丁顿夫人钉在原地，动弹不得。处在此情此景，纵然是世间最悦耳的言语，她听着也决计谈不上愉快；不过一句轻柔的、满怀抚慰意味的话，无疑会让她的痛苦与惊惶稍稍减淡一分。而这嗓音里没有半点人间恻隐；它粗粝而刻毒；它叫沃丁顿夫人浑身发颤，脑子里打出的尽是新闻标题：
 
 “**社交名媛陈尸厨房。**”
 
 “你是谁？”
+
+“**尸身水槽之下遭肢解。**”
 
 ===Original===
 “Who are you?”
@@ -12123,7 +12122,6 @@ Mrs. Waddington gulped.
 “I am Mrs. Sigsbee H. Waddington,” she faltered. And it would have amazed Sigsbee H., had he heard her, to discover that it was possible for her to speak with such a winning meekness.
 
 ===Chinese===
-“**尸身水槽之下遭肢解。**”
 
 “你是谁？”
 
@@ -12132,6 +12130,8 @@ Mrs. Waddington gulped.
 “你是谁？”
 
 沃丁顿夫人喉咙里咯噔一声。
+
+“我是西格斯比·H·沃丁顿夫人，”她结结巴巴地说。西格斯比·H倘若听见，定会大为惊异：原来她也能用这般温婉驯顺的腔调说话。
 
 ===Original===
 “Who are you?”
@@ -12143,7 +12143,8 @@ Mrs. Waddington gulped.
 Annoyance began to compete with Mrs. Waddington’s terror. Deaf persons had always irritated her, for like so many women of an impatient and masterful turn of mind she was of opinion that they could hear perfectly well if they took the trouble. She raised her voice and answered with a certain stiffness.
 
 ===Chinese===
-“我是西格斯比·H·沃丁顿夫人，”她结结巴巴地说。西格斯比·H倘若听见，定会大为惊异：原来她也能用这般温婉驯顺的腔调说话。
+
+“你是谁？”
 
 “西格斯比·H·沃丁顿夫人，宅邸在东七十九街，还有长岛的亨普斯特德。我方才的行止显然有失常态，对此我不能不道歉，我……”
 
@@ -12287,13 +12288,12 @@ Mr. Biffen uttered an exclamation. He had apparently looked at his watch and be
 Mr. Biffen left the room. There followed a confused noise﻿—apparently from his bedroom, in which he seemed to be searching for something. Then the front door slammed, and quiet descended upon the apartment.
 
 ===Chinese===
+
 “那个回头再谈。”
 
 “遵命，先生。”
 
 比芬先生出了房。随之而来的是一阵杂沓的声响——似乎出自他的卧室，他像是在里头翻寻什么东西。接着前门砰然关上，整套公寓沉入了寂静。
-
----
 
 ===Original===
 Mrs. Waddington continued to crouch behind her chesterfield. There had been a moment, immediately after the departure of Mr. Biffen, when she had half risen with the intention of confronting her traitorous butler and informing him that he had ceased to be in her employment. But second thoughts had held her back. Gratifying as it would undoubtedly be to pop her head up over the back of the sofa and watch the man cower beneath her eye, the situation, she realised, was too complicated to permit such a procedure. She remained where she was, and whiled away the time by trying out methods to relieve the cramp from which her lower limbs had already begun to suffer.
@@ -13579,11 +13579,10 @@ That, at least, was how the girl impressed him in the first instant of their mee
 The girl continued to gape at him. She was small and pretty, with vivid black eyes and a mouth which, if it had not been hanging open at the moment like that of a fish, would have been remarkably attractive. Silence reigned in the sleeping-porch: and Mrs. Waddington, straining her ears outside, was beginning to think that George could not be in this lair and that a further vigil was before her, when suddenly voices began to speak. What they were saying, she was unable to hear, for the door was stoutly built: but beyond a doubt one of them was George’s. Mrs. Waddington crept away, well content. Her suspicions had been confirmed, and now it remained only to decide what it was best to do about it. She moved into the shadow of the water-tank, and there remained for a space in deep thought.
 
 ===Chinese===
+
 乔治打了个响亮的喷嚏——一撮绒毛钻进了他的鼻子——从床底下滚了出来：他笑呵呵地一骨碌爬起身，发现自己面对的，是一双暴突的眼睛，而眼睛的主人是个彻头彻尾的陌生人。
 至少，两人照面的头一瞬间，这姑娘给他的印象就是如此。然而渐渐地，他凝视着她，心头悄悄爬上一种确信：从前在某个地方、某个时候，他见过她。可是在哪儿？又是什么时候？
 姑娘继续呆呆地张着嘴瞪他。她个子小巧，眉眼可人，一双黑眼睛亮得有神，一张嘴若不是这会儿像鱼嘴似的张着，本该是千娇百媚的。睡廊里一片死寂：外头竖起耳朵的沃丁顿夫人开始觉得，乔治断不会藏在这处窝里，自己还得再熬一轮放哨的苦役——就在此时，人声忽然响了起来。说的是什么，她听不见，因为那门造得扎实：但其中一个人的声音，千真万确是乔治的。沃丁顿夫人蹑手蹑脚地退开了，心满意足。她的疑心得了证实，如今只剩下一件事：拿定主意该怎么办才最好。她挪进水塔的阴影里，在那儿深沉地思索了片刻。
-
----
 
 ===Original===
 Inside the sleeping-porch, the girl, her eyes fixed on George, had begun to shrink back. At about the third shrink she bumped into the wall, and the shock seemed to restore her power of speech.
@@ -13787,11 +13786,10 @@ George caught it as it fell.
 “And now, Mr. Finch,” said Mullett suavely, “I think we will say good night. My little girl here has had a tiring day and ought to be turning in.”
 
 ===Chinese===
+
 乔治一把接住落下来的项链。
 “多谢，”他说着，把项链塞进口袋。
 “那么，芬奇先生，”马利特和颜悦色地说，“我看咱们就道晚安了。我们家小丫头今天累了一整天，该歇息了。”
-
----
 
 ===Original===
 George hurried across the roof to his apartment. Whatever the risk of leaving the safety of the sleeping-porch, it must be ignored. It was imperative that he telephone to Molly and inform her of what had happened.
@@ -14098,13 +14096,11 @@ Not even the fact that the elevator was not running could check his exhilarated 
 “Beamish!” he cried. “Hey, Beamish!”
 
 ===Chinese===
+
 有那么一阵子，双脚得到休息的狂喜占据了他的身心，把其余一切都排遣出去。接着，一个念头冒了上来——这念头若在今天早些时候驾到，本可替他省下一大笔气力。他猛然想起：那个遍寻不着的警察，他是在汉密尔顿·比米什的公寓里遇见的。顺着这条思路推到合乎逻辑的结论便是：普天之下，能告诉他那人下落的，唯有汉密尔顿·比米什一人。
 任何补药，无论多么风行、广告做得多么铺天盖地，都产生不了这般立竿见影的还魂之效。沃丁顿先生服此灵药之前与之后的判若两人，简直近乎魔法。前一瞬间，他还仰躺在长椅上，一副油尽灯枯的姿态，任哪个旁观者看了都会确信：对落到这般枯竭颓丧地步的人，唯一的办法就是通知市政当局，把他跟本地的其余垃圾一道扫走，送进垃圾焚化炉。可这会儿，他像甩斗篷似的甩掉了绝望，从椅子上一跃而起——那位旁观者还没来得及喊出一声“好家伙”，他已穿过整个广场，直奔谢里丹公寓而去了。
 连电梯停开也没能拦住他兴冲冲的脚步。他像只松鼠似的，一路蹿上楼梯，来到汉密尔顿·比米什的门前。
 “比米什！”他嚷道。“喂，比米什！”
-
-
----
 
 ===Original===
 Up on the roof, Officer Garroway started as a warhorse at the sound of the bugle. He knew that voice. And, if it should seem remarkable that he should have remembered it after so many days, having been in conversation with it but once, the explanation is that Mr. Waddington’s voice had certain tonal qualities that rendered it individual and distinctive. You might mistake it for a squeaking file, but you could not mistake it for the voice of anybody but Sigsbee H. Waddington.
@@ -14506,7 +14502,8 @@ It had taken George some considerable time to establish connection with the Wadd
 A yeasty feeling of pleasure and goodwill towards his species filled him as he hung up the receiver. If Molly had started back to New York, he might expect to see her at any moment now. His heart swelled: and the fact that he was in the unfortunate position of being a fugitive from justice and the additional fact that the bloodhound of the Law most interested in his movements was probably somewhere very close at hand entirely escaped him. Abandoning the caution which should have been the first thought of one situated as he was, he burst into jovial song.
 
 ===Chinese===
-乔治费了好大的工夫，才同亨普斯特德的沃丁顿家宅接通了电话；可是等到接通，却只落得被告知：莫莉似乎不在宅子里。
+
+乔治费了好大的工夫，才同亨普斯特德的沃丁顿家宅接通了电话；可是等到接通，却只落得被告知：莫莉似乎不在宅子里。一个瑞典口音告诉他，她开着她的双座小汽车回来过，但在屋里待了一小会儿又开走了。
 “好极了！”乔治说。这时，他的报告人眼看又要退回她的母语去了。
 挂上听筒，一股发酵般翻腾的喜悦，外加一股善待世人的温情，充满了他全身。既然莫莉已经动身回纽约，他眼下随时都可能见到她。他的心胸为之鼓胀；至于自己正不幸沦为一名在逃之犯，以及那条对他的行踪最感兴趣的法律猎犬多半就在咫尺之间，这两桩事实，他全然忘在了脑后。处在他的境地，谨慎本该是头一件要紧事，他却把它抛到了九霄云外，纵声欢唱起来。
 
@@ -15005,12 +15002,11 @@ Mrs. Waddington’s eyes glistened. She put her arm through his.
 “George,” she said, “I have misjudged you. I could wish Molly no better husband.”
 
 ===Chinese===
+
 “讲给我听听。”
 “是这样，他要逮捕我，我就拿桌布罩住他的脑袋，然后结结实实喂了他两三记拳头，叫他撒了手。”
 沃丁顿夫人两眼放光。她挽住了他的胳膊。
 “乔治，”她说，“是我错看了你。莫莉能嫁的丈夫，再没有比你更好的了。”
-
----
 
 ===Original===
 Hamilton Beamish stood in the moonlight, swinging his dumbbells. Having done this for awhile, he embarked on a few simple setting-up exercises. He stood with his feet some six inches apart, his toes turned slightly out: then, placing his hands on his hips, thumbs back, bent slightly forward from the shoulders﻿—not from the hips. He retracted the lower abdomen, and, holding it retracted, leaned well over to the left side, contracting the muscles of the left side forcibly. He kept his legs straight all the time, his knees stiff. He reversed to right side, and repeated twenty times﻿—ten right, ten left. This exercise was done slowly and steadily, without jerking.

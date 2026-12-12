@@ -82,7 +82,8 @@ The Colonel, who was eyeing me sarcastically, had had his demitasse of café noi
 He took the largest he could find, and filled it, raised it with a bow, and drank it slowly. “Ah! ah! Bah! That is not it,” he exclaimed, with some disgust, filling it again. “You ought to have told *me* to order your Burgundy, and they would not have brought you that stuff.”
 
 ===Chinese===
-「这话什么意思，我自己也正在琢磨呢，」上校说，「而且我看我就要琢磨出来了。*我*这人，只要把线头的第一寸牢牢捏在大拇指和食指之间，那就没有追不下去的道理——一寸一寸、一点一点，顺着它东追西寻、上蹿下寻、兜兜转转，直到整条线索都缠上我的拇指，线尾连同它的秘密，牢牢捏在我的指头间。精明！狡猾赛过五只狐狸！警醒赛过一只黄鼠狼！*见鬼*！当年我若肯屈就那行当，当密探早发大财了。这儿酒好吗？」他朝我的酒瓶投来探询的一瞥。
+
+「这话什么意思，我自己也正在琢磨呢，」上校说，「而且我看我就要琢磨出来了。*我*这人，只要把线头的第一寸牢牢捏在大拇指和食指之间，那就没有追不下去的道理——一寸一寸、一点一点，顺着它东追西寻、上搜下寻、兜兜转转，直到整条线索都缠上我的拇指，线尾连同它的秘密，牢牢捏在我的指头间。精明！狡猾赛过五只狐狸！警醒赛过一只黄鼠狼！*见鬼*！当年我若肯屈就那行当，当密探早发大财了。这儿酒好吗？」他朝我的酒瓶投来探询的一瞥。
 
 「很好，」我说，「上校先生要尝一杯吗？」
 
@@ -144,7 +145,8 @@ As I walked slowly toward my inn, I met, in the shadow of a row of poplars, the 
 “Is he perfectly in his right mind?”
 
 ===Chinese===
-我朝自己的客栈慢慢走去，在一排杨树的阴影里，遇见了方才给我送勃艮第来的那个伙计。我心里正想着盖亚尔上校，便在那小火计走过时叫住了他。
+
+我朝自己的客栈慢慢走去，在一排杨树的阴影里，遇见了方才给我送勃艮第来的那个伙计。我心里正想着盖亚尔上校，便在那小伙计走过时叫住了他。
 
 「我记得你说过，盖亚尔上校有一回在美星旅馆住过一个星期。」
 

@@ -6,8 +6,9 @@ I taxied in close to shore and moored the ship to a buoy, while the men launched
 Perhaps the warmth of their greeting may have been enhanced by a desire to conceal their true feelings. We had been together constantly for months, warm friendships had sprung up between us, and tonight we were to separate with little likelihood that they and I should ever meet again. This was to be my last day on earth; after today I should be as dead to them as though three feet of earth covered my inanimate corpse.
 
 ===Chinese===
-离开塔扎纳（Tarzana）不过四个多小时，我便把飞船降落在荒凉的瓜达卢佩沿岸一处避风的小海湾里。我雇来运送人员、器材和补给的那艘墨西哥小轮船，正静静地停泊在小小的港湾中；岸上，等着我的一群劳工、机械师和助手们聚在一处，他们已怀着一腔赤诚，为这一天埋头苦干了数月之久。在他们中间，比众人高出一头的，是吉米·韦尔什（Jimmy Welsh）——他们当中唯一的美国人。
-我把飞船滑行到近岸，系泊在浮标上，工人们则放下一只小划艇，划过来接我。我离开还不到一个星期，其中大部分时间都耗在瓜伊马斯等塔扎纳那封预期中的信，可他们迎接我时那股热乎劲儿，倒像是在迎接一个死里逃生、失散多年的兄弟——只因瓜达卢佩对那些不得不驻守在她孤寂海岸上、哪怕只是短暂等候与大陆联络的人来说，是如此凄凉、荒僻、与世隔绝。
+
+离开塔扎纳（Tarzana）不过四个多小时，我便把飞机降落在荒凉的瓜达卢佩沿岸一处避风的小海湾里。我雇来运送人员、器材和补给的那艘墨西哥小轮船，正静静地停泊在小小的港湾中；岸上，等着我的一群劳工、机械师和助手们聚在一处，他们已怀着一腔赤诚，为这一天埋头苦干了数月之久。在他们中间，比众人高出一头的，是吉米·韦尔什（Jimmy Welsh）——他们当中唯一的美国人。
+我把飞机滑行到近岸，系泊在浮标上，工人们则放下一只小划艇，划过来接我。我离开还不到一个星期，其中大部分时间都耗在瓜伊马斯等塔扎纳那封预期中的信，可他们迎接我时那股热乎劲儿，倒像是在迎接一个死里逃生、失散多年的兄弟——只因瓜达卢佩对那些不得不驻守在她孤寂海岸上、哪怕只是短暂等候与大陆联络的人来说，是如此凄凉、荒僻、与世隔绝。
 或许他们问候的热情里，也掺着些想掩饰真实心境的成分。我们朝夕相处数月，彼此间结下了深厚的情谊，而今晚一别，他们与我很可能再无相见之日。这是我在地球上的最后一天；过了今天，对他们而言我便如同已死之人，仿佛三尺黄土已掩埋了我冰冷的尸骸。
 
 ===Original===
@@ -160,7 +161,8 @@ Our transit of the Moon required a little less than four minutes; I timed it car
 The nearest star, Alpha Centauri, is twenty-five and a half million million miles from earth. Write that on your typewriter﻿—25,500,000,000,000 miles. But why trifle with short distances like this? There was little likelihood that I should visit Alpha Centauri with all the wide range of space at my command and many more interesting places to go. I knew that I had ample room in which to wander, since science has calculated the diameter of space to be eighty-four thousand million light years, which, when one reflects that light travels at the rate of one hundred eighty-six thousand miles a second, should satisfy the wanderlust of the most inveterate roamer.
 
 ===Chinese===
-离地球最近的恒星，半人马座α星（Alpha Centauri），距地球二百五十五亿亿英里。这个数字打在打字机上便是——25,500,000,000,000 英里。可何必拿这样「短」的距离来凑趣呢？太空如此辽阔，可去之处如此之多，我跑到半人马座α星去的可能性微乎其微。我知道自己有充裕的空间可供游荡——科学已算出宇宙的直径为八百四十亿光年，而光每秒可行十八万六千英里，细想之下，这点空间应当足以满足最嗜漂泊的浪子的远游之欲了。
+
+离地球最近的恒星，半人马座α星（Alpha Centauri），距地球二十五万五千亿英里。这个数字打在打字机上便是——25,500,000,000,000 英里。可何必拿这样「短」的距离来凑趣呢？太空如此辽阔，可去之处如此之多，我跑到半人马座α星去的可能性微乎其微。我知道自己有充裕的空间可供游荡——科学已算出宇宙的直径为八百四十亿光年，而光每秒可行十八万六千英里，细想之下，这点空间应当足以满足最嗜漂泊的浪子的远游之欲了。
 
 ===Original===
 However, I was not greatly concerned with any of these distances, as I had food and water for only a year, during which time the torpedo might travel slightly more than three hundred fifteen million miles. Even if it reached our near neighbor, Alpha Centauri, I should not then be greatly interested in the event, as I should have been dead for over eighty thousand years. Such is the immensity of the universe!

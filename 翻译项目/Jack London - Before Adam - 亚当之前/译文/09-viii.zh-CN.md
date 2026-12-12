@@ -48,7 +48,7 @@ Progress was slow with us. We played through life, even the adults, much in the 
 
 有时老啃骨髓闹病，出不了洞。便由无毛人替他灌水。又过了些时候，无毛人把这差事交给了他儿子长唇（Long-Lip）。从那以后，哪怕啃骨髓病好了，长唇还继续为他送水。渐渐地，除非特殊情况，男人们索性一点水也不搬了，把这差事全丢给女人和大些的孩子。垂耳和我是独立的。我们只为自己带水，还常常嘲笑那些被从玩耍里叫去灌葫芦的小小运水工。
 
-我们的进步是缓慢的。我们一路玩过大人生，连成年人也玩得同孩子们没有两样，而且我们玩起来是别的任何动物都不曾玩过的。我们学到的那一丁点东西，通常都是在玩耍的当口学来的，靠的是我们的好奇和敏锐的兴致。说起来，我同族群住在一起的那些年里，族里唯一的大发明，就是葫芦的运用。起初我们只往葫芦里存水——学的是老啃骨髓。
+我们的进步是缓慢的。我们一路玩过一生，连成年人也玩得同孩子们没有两样，而且我们玩起来是别的任何动物都不曾玩过的。我们学到的那一丁点东西，通常都是在玩耍的当口学来的，靠的是我们的好奇和敏锐的兴致。说起来，我同族群住在一起的那些年里，族里唯一的大发明，就是葫芦的运用。起初我们只往葫芦里存水——学的是老啃骨髓。
 
 ===Original===
 But one day someone of the women—I do not know which one—filled a gourd with blackberries and carried it to her cave. In no time all the women were carrying berries and nuts and roots in the gourds. The idea, once started, had to go on. Another evolution of the carrying-receptacle was due to the women. Without doubt, some woman’s gourd was too small, or else she had forgotten her gourd; but be that as it may, she bent two great leaves together, pinning the seams with twigs, and carried home a bigger quantity of berries than could have been contained in the largest gourd.
@@ -76,7 +76,7 @@ But Lop-Ear and I strayed over to the hills one day. We would not have strayed h
 
 在我们洞穴以西很远的地方是一片大沼泽，南边则横着一道低矮的石山。那地方少有人去，原因有二：其一，那里没有我们吃的那类食物；其二，那些石山里尽是食肉野兽的巢穴。
 
-可是有一天，垂耳和我逛到了石山那边。要不是我们在逗弄一只老虎，我们也不会逛那么远。请别笑。那就是老虎老剑齿虎本尊。我们安全得很。清晨我们在林子里撞见了它，就从头顶枝条的安全里，冲它叽叽喳喳地倾泻我们的厌恶和憎恨。而且我们跟着它，从这枝到那枝、从这树到那树，一路在头顶上大吵大闹，警告全林的居民：老剑齿虎来了。
+可是有一天，垂耳和我逛到了石山那边。要不是我们在逗弄一只老虎，我们也不会逛那么远。请别笑。那就是老剑齿虎本尊。我们安全得很。清晨我们在林子里撞见了它，就从头顶枝条的安全里，冲它叽叽喳喳地倾泻我们的厌恶和憎恨。而且我们跟着它，从这枝到那枝、从这树到那树，一路在头顶上大吵大闹，警告全林的居民：老剑齿虎来了。
 
 ===Original===
 We spoiled his hunting for him, anyway. And we made him good and angry. He snarled at us and lashed his tail, and sometimes he paused and stared up at us quietly for a long time, as if debating in his mind some way by which he could get hold of us. But we only laughed and pelted him with twigs and the ends of branches.
@@ -116,7 +116,7 @@ We did not stare at each other longer than a moment. Keeping tight hold of our p
 ===Chinese===
 垂耳正同第二只小狗崽搏斗，冲我直皱眉，用各式各样的声响数落我是这样那样的蠢货、废物。这让我又臊又恼，激出了我的勇气。我一把抓住剩下那只的尾巴。它咬了我一口，随后我攥住了它的后颈。垂耳和我坐下来，把小狗崽们举起来端详，大笑。
 
-它们又咆哮又尖叫又哭。垂耳猛地一惊。他觉得听见了什么。我们恐惧地对视，明白了自己的处境有多险。天下最能把野兽激成狂怒恶魔的，就是动它们的崽子。而这两只吵翻了天的小狗崽，是野狗的崽。我们太熟悉野狗了：成群结队地跑，是食草动物的噩梦。我们看着它们尾随牛群和野牛群，拖倒牛犊、老弱的和病残的。我们自己也不止一次被它们追过。我见过族里的一个女人被它们追倒，恰恰在她够着树林庇护的那一刻被逮住。她要不是跑得力竭，本可以上树的。她试了，滑了一下，跌了回来。它们三下两除二就结果了她。
+它们又咆哮又尖叫又哭。垂耳猛地一惊。他觉得听见了什么。我们恐惧地对视，明白了自己的处境有多险。天下最能把野兽激成狂怒恶魔的，就是动它们的崽子。而这两只吵翻了天的小狗崽，是野狗的崽。我们太熟悉野狗了：成群结队地跑，是食草动物的噩梦。我们看着它们尾随牛群和野牛群，拖倒牛犊、老弱的和病残的。我们自己也不止一次被它们追过。我见过族里的一个女人被它们追倒，恰恰在她够着树林庇护的那一刻被逮住。她要不是跑得力竭，本可以上树的。她试了，滑了一下，跌了回来。它们转眼之间就结果了她。
 
 我们对望不过一瞬。我们紧紧攥着战利品，拔腿奔向树林。一上到一棵大树的安稳里，我们举起小狗崽又大笑起来。你瞧，不管出了什么事，这笑我们是非笑完不可的。
 

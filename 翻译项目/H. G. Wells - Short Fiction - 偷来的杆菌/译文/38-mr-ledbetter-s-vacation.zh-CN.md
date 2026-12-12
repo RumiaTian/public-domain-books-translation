@@ -60,7 +60,7 @@ A happy line that he had learnt from Wills's Mephistopheles came into his mind a
 And now for the window, to make the burglary complete! Must he dare do that? Its position above the front door defined it as a landing or passage, and there were no looking-glasses or any bedroom signs about it, or any other window on the first floor, to suggest the possibility of a sleeper within. For a time he listened under the ledge, then raised his eyes above the sill and peered in. Close at hand, on a pedestal, and a little startling at first, was a nearly life-size gesticulating bronze. He ducked, and after some time he peered again. Beyond was a broad landing, faintly gleaming; a flimsy fabric of bead curtain, very black and sharp, against a further window; a broad staircase, plunging into a gulf of darkness below; and another ascending to the second floor. He glanced behind him, but the stillness of the night was unbroken. "Crime," he whispered, "crime," and scrambled softly and swiftly over the sill into the house. His feet fell noiselessly on a mat of skin. He was a burglar indeed!
 
 ===Chinese===
-他蹲在那儿，脑子里冒出一句他跟威尔斯那出《梅菲斯托费勒斯》（Wills's Mephistopheles）里学来的妙词儿。"我觉得自个儿就像屋顶上的猫，"他悄声自语。这种感觉比他预期的还要痛快——这种冒险的亢奋。他为天下所有不曾尝过盗窃滋味的可怜男人感到惋惜。什么也没有发生。他十分安全。而且他正以最为勇敢的姿态行事！
+他蹲在那儿，脑子里冒出一句他从W·G·威尔斯剧作里的梅菲斯托费勒斯（Wills's Mephistopheles）那儿学来的妙词儿。"我觉得自个儿就像屋顶上的猫，"他悄声自语。这种感觉比他预期的还要痛快——这种冒险的亢奋。他为天下所有不曾尝过盗窃滋味的可怜男人感到惋惜。什么也没有发生。他十分安全。而且他正以最为勇敢的姿态行事！
 
 接下来，就剩那扇窗户了——这样才好让这场盗窃功德圆满！他非得连这个也敢做吗？那窗户在正门上方，由此可断定它是楼梯口或过道，它周围既无镜子，也无任何卧室的迹象，这一层也没有别的窗户，看不出里面可能有人睡觉。他在窗台下听了一会儿，然后把眼睛抬到窗台之上，朝里窥探。近在手边、立在一尊台座上的，是一座几乎与真人等高、手舞足蹈的铜像，乍见之下令人心里一惊。他赶紧一缩头，过了些时候再凑上去看。铜像之后是一片宽阔的楼梯平台，隐隐泛着微光；一副纤薄的珠帘，黑而锐利，衬着更远处的另一扇窗；一道宽宽的楼梯，向下扎进一片漆黑的深渊；另一道则通往再上一层。他回头瞥了一眼，但夜色里的寂静纹丝未改。"罪过，"他悄声说，"罪过。"随即又轻又快地翻过窗台，钻进了屋子。他的脚无声地落在一块皮制门垫上。他果真成了窃贼！
 
@@ -72,7 +72,7 @@ He peered about him, and suddenly the critical spirit arose again. Burglars did 
 ===Chinese===
 他猫着身子待了一会儿，竖起耳朵，瞪大眼睛。外面有一阵噼噼啪啪的窸窣声，一时间他对自己的这桩壮举悔之不迭。一声短促的"喵"、一声哈气、一阵冲入寂静的动静——是猫，叫他放了心。他的胆子壮了起来。他站直了身。看来人人都已就寝。原来入室盗窃竟是这样轻而易举——只要你起了这份心。他庆幸自己把它试了个究竟。他决意随手拿一件小小的战利品，借以证明自己对法律没有半分卑怯的恐惧，然后原路返回。
 
-他四下张望，忽然那股挑剔的劲头又上来了。窃贼所做的远不止这样一桩入门级别的入内：他们要进房间，他们要撬保险柜。好吧——他不怕。他撬不了保险柜，因为那对他的主人们是愚不可及的失礼。但他要进房间——他要上楼。不仅如此：他告诉自己，他现在稳如磐石；一所空屋子不会再比这更安静得叫人放心了。可他还是不得不攥紧双手，鼓足全部的决断，才极轻极轻地开始登上那段昏暗的楼梯，每迈一级都要停上好几秒。楼上是一个方形的平台，一扇门开着，另几扇关着；整座屋子静悄悄的。他立了一会儿，心想万一哪个睡着的人忽然醒了走出来，可怎么办。那扇开着的门里是一间月光照临的卧室，床单洁白，纹丝未动。他磨蹭了难熬的三分钟才爬进这个房间，拿了块肥皂当作赃物——他的战利品。他转身下楼，脚步比上楼时还要轻。这就像……一样容易——
+他四下张望，忽然那股挑剔的劲头又上来了。窃贼所做的远不止这样一桩入门级别的入内：他们要进房间，他们要撬保险柜。好吧——他不怕。他撬不了保险柜，因为那对他的主人们是愚不可及的失礼。但他要进房间——他要上楼。不仅如此：他告诉自己，他现在稳如磐石；一所空屋子不会再比这更安静得叫人放心了。可他还是不得不攥紧双手，鼓足全部的决断，才极轻极轻地开始登上那段昏暗的楼梯，每迈一级都要停上好几秒。楼上是一个方形的平台，一扇门开着，另几扇关着；整座屋子静悄悄的。他立了一会儿，心想万一哪个睡着的人忽然醒了走出来，可怎么办。那扇开着的门里是一间月光照临的卧室，床单洁白，纹丝未动。他磨蹭了难熬的三分钟才爬进这个房间，拿了块肥皂当作赃物——他的战利品。他转身下楼，脚步比上楼时还要轻。这简直易如——
 
 ===Original===
 Hist!…
@@ -158,7 +158,7 @@ He did not appear to require an answer, but proceeded at once to several very ob
 
 床围又在莱德贝特先生身后落下，他从四肢着地的姿势直起身来，举起了双手。"穿得像个牧师，"胖子说，"我敢赌咒，他还真就是！还是个小个子！你这个恶棍！今晚到底是什么邪灵附了你的身，把你支使到这儿来？到底是什么邪灵附了你的身，让你钻到了我床底下？"
 
-他似乎并不需要回答，径直就莱德贝特先生的外表发表了几句极为不堪的评论。他个子不算很大，但在莱德贝特先生看来颇为强壮：果然像他那双腿所许诺的那样粗壮；一张相当煞白的脸上，分布着小巧而颇为精致的五官，占据了相当可观的一块地盘；下巴倒是足足有好几层。他嗓音里还带着一种低语般的尾音。
+他似乎并不需要回答，径直就莱德贝特先生的外表发表了几句极为不堪的评论。他个子不算很大，但在莱德贝特先生看来颇为强壮：果然像他那双腿所许诺的那样粗壮；在一张面积颇大的惨白脸上，分布着小巧而颇为精致的五官；下巴倒是足足有好几层。他嗓音里还带着一种低语般的尾音。
 
 ===Original===
 "What the deuce, I say, possessed you to get under my bed?"
@@ -274,7 +274,7 @@ So soon as the issue was decided, the stout man made Mr. Ledbetter take off his 
 ===Chinese===
 胖子于是煞费周章地、始终把枪口对准莱德贝特先生的脑袋，让他站起来，搜他身上的凶器。"嗨，你这家伙还算窃贼呢！"他说，"你是个彻头彻尾的生手。你裤子后头连个放手枪的口袋都没有。得了，少来！闭嘴吧。"
 
-大势一去，胖子便命莱德贝特先生脱去上衣、卷起衬衫袖子，在一边耳朵抵着一支左轮枪的情况下，接着收拾行李——正是他的出现打断了这桩活计。在胖子看来，这显然是唯一可行的安排，因为若要他自己动手收拾，就得放下左轮枪。于是连桌上那些金币，也一概由莱德贝特先生经手。这场深夜的收拾很是古怪。胖子的用意，显然是把金币的重量尽可能不显眼地分散到他的全部行李里去。这笔重量绝非无足轻重。据莱德贝特先生说，黑色旅行袋里和桌上加起来，金币足有近 18,000 英镑。此外还有许多 5 英镑一卷的钞票。每一卷 25 英镑的金币卷，都由莱德贝特先生用纸包好。这些金币卷然后被整整齐齐地装进雪茄烟盒，再分散到一只旅行大箱、一只格拉德斯通手提包（Gladstone bag）和一只帽盒里。大约 600 英镑放进盥洗袋里一只烟丝罐里。10 英镑的金币外加若干 5 英镑钞票，被胖子揣进了自己兜里。他时不时斥责莱德贝特先生笨手笨脚，催他快点，又有好几回向莱德贝特先生的怀表打听时辰。
+大势一去，胖子便命莱德贝特先生脱去上衣、卷起衬衫袖子，在一边耳朵抵着一支左轮枪的情况下，接着收拾行李——正是他的出现打断了这桩活计。在胖子看来，这显然是唯一可行的安排，因为若要他自己动手收拾，就得放下左轮枪。于是连桌上那些金币，也一概由莱德贝特先生经手。这场深夜的收拾很是古怪。胖子的用意，显然是把金币的重量尽可能不显眼地分散到他的全部行李里去。这笔重量绝非无足轻重。据莱德贝特先生说，黑色旅行袋里和桌上加起来，金币足有近 18,000 英镑。此外还有许多卷成小卷的 5 英镑钞票。每一卷 25 英镑的金币卷，都由莱德贝特先生用纸包好。这些金币卷然后被整整齐齐地装进雪茄烟盒，再分散到一只旅行大箱、一只格拉德斯通手提包（Gladstone bag）和一只帽盒里。大约 600 英镑放进盥洗袋里一只烟丝罐里。10 英镑的金币外加若干 5 英镑钞票，被胖子揣进了自己兜里。他时不时斥责莱德贝特先生笨手笨脚，催他快点，又有好几回向莱德贝特先生的怀表打听时辰。
 
 ===Original===
 Mr. Ledbetter strapped the trunk and bag, and returned the stout man the keys. It was then ten minutes to twelve, and until the stroke of midnight the stout man made him sit on the Gladstone bag, while he sat at a reasonably safe distance on the trunk and held the revolver handy and waited. He appeared to be now in a less aggressive mood, and having watched Mr. Ledbetter for some time, he offered a few remarks.
@@ -350,9 +350,9 @@ They went out into the darkness of the garden with the trunk still bowing Mr. Le
 They made him wade to the boat, carrying the trunk, they pulled him aboard by the shoulders and hair, they called him no better name than "scoundrel" and "burglar" all that night. But they spoke in undertones so that the general public was happily unaware of his ignominy. They hauled him aboard a yacht manned by strange, unsympathetic Orientals, and partly they thrust him and partly he fell down a gangway into a noisome, dark place, where he was to remain many days—how many he does not know, because he lost count among other things when he was seasick. They fed him on biscuits and incomprehensible words; they gave him water to drink mixed with unwished-for rum. And there were cockroaches where they put him, night and day there were cockroaches, and in the nighttime there were rats. The Orientals emptied his pockets and took his watch—but Mr. Bingham, being appealed to, took that himself. And five or six times the five Lascars—if they were Lascars—and the Chinaman and the negro who constituted the crew, fished him out and took him aft to Bingham and his friend to play cribbage and euchre and three-handed whist, and to listen to their stories and boastings in an interested manner.
 
 ===Chinese===
-他们走进花园的黑暗里，大箱仍把莱德贝特先生的肩膀压得弯弯的。穿游艇装的男人拎着格拉德斯通手提包和一支手枪走在前头；其后是莱德贝特先生，活像个擎天的阿特拉斯（Atlas）；宾厄姆先生照旧拿着帽盒、外套和左轮枪走在最后。这房子属于那种花园一直延伸到崖边的那种。崖头有一道陡峭的木梯，通到沙滩上一顶隐约可见的浴帐。下头泊着一只拉上岸的小船，一个沉默寡言、黑脸膛的小个子男人站在船边。"容我解释几句，"莱德贝特先生说，"我可以向您保证——"有人踹了他一脚，他便不再做声了。
+他们走进花园的黑暗里，大箱仍把莱德贝特先生的肩膀压得弯弯的。穿游艇装的男人拎着格拉德斯通手提包和一支手枪走在前头；其后是莱德贝特先生，活像个擎天的阿特拉斯（Atlas）；宾厄姆先生照旧拿着帽盒、外套和左轮枪走在最后。这房子属于花园一直延伸到崖边的那种。崖头有一道陡峭的木梯，通到沙滩上一顶隐约可见的浴帐。下头泊着一只拉上岸的小船，一个沉默寡言、黑脸膛的小个子男人站在船边。"容我解释几句，"莱德贝特先生说，"我可以向您保证——"有人踹了他一脚，他便不再做声了。
 
-他们叫他扛着大箱涉水走到船边，又揪着他的肩和头发把他拽上船，那一整夜一直只拿"恶棍""窃贼"来称呼他。好在他们说话都压低了嗓子，所以一般旁人无从知晓他这份难堪。他们把他拖上游艇，艇上是一群古怪、毫无同情心的东方人；他们一半是推、一半是他自己滚，从舷门跌进一处恶臭熏天的暗处，他在那里一待就是许多天——多少天他也说不清，因为晕船之余，别的什么都顾不上数了。他们拿饼干和一些听不懂的话喂他；给他的水里还兑了他不想要的老姆酒。他被关的地方有蟑螂，昼夜都有蟑螂，到了夜里还有老鼠。那些东方人掏空了他的口袋，拿走了他的怀表——不过莱德贝特先生向宾厄姆先生求助之后，宾厄姆便把表收归了自己。那五个拉斯卡尔水手（Lascars）——若他们确是拉斯卡尔水手的话——外加一个中国人、一个黑人，组成了这条船的船员；他们有五六次把他捞出来，带到船尾去见宾厄姆和他的同伴，陪他们打克里比奇、尤克牌和三人惠斯特牌，还要装出兴致勃勃的样子听他们讲古、吹牛。
+他们叫他扛着大箱涉水走到船边，又揪着他的肩和头发把他拽上船，那一整夜一直只拿"恶棍""窃贼"来称呼他。好在他们说话都压低了嗓子，所以一般旁人无从知晓他这份难堪。他们把他拖上游艇，艇上是一群古怪、毫无同情心的东方人；他们一半是推、一半是他自己滚，从舷门跌进一处恶臭熏天的暗处，他在那里一待就是许多天——多少天他也说不清，因为晕船之余，别的什么都顾不上数了。他们拿饼干和一些听不懂的话喂他；给他的水里还兑了他不想要的朗姆酒。他被关的地方有蟑螂，昼夜都有蟑螂，到了夜里还有老鼠。那些东方人掏空了他的口袋，拿走了他的怀表——不过莱德贝特先生向宾厄姆先生求助之后，宾厄姆便把表收归了自己。那五个拉斯卡尔水手（Lascars）——若他们确是拉斯卡尔水手的话——外加一个中国人、一个黑人，组成了这条船的船员；他们有五六次把他捞出来，带到船尾去见宾厄姆和他的同伴，陪他们打克里比奇、尤克牌和三人惠斯特牌，还要装出兴致勃勃的样子听他们讲古、吹牛。
 
 ===Original===
 Then these principals would talk to him as men talk to those who have lived a life of crime. Explanations they would never permit, though they made it abundantly clear to him that he was the rummiest burglar they had ever set eyes on. They said as much again and again. The fair man was of a taciturn disposition and irascible at play; but Mr. Bingham, now that the evident anxiety of his departure from England was assuaged, displayed a vein of genial philosophy. He enlarged upon the mystery of space and time, and quoted Kant and Hegel—or, at least, he said he did. Several times Mr. Ledbetter got as far as: "My position under your bed, you know—," but then he always had to cut, or pass the whisky, or do some such intervening thing. After his third failure, the fair man got quite to look for this opening, and whenever Mr. Ledbetter began after that, he would roar with laughter and hit him violently on the back. "Same old start, same old story; good old burglar!" the fair-haired man would say.

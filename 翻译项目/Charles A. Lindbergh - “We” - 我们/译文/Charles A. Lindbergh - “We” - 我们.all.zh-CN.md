@@ -18,12 +18,14 @@ And to the Men Whose Confidence and Foresight Made Possible the Flight of the
 - Mr. E. Lansing Ray
 
 ===Chinese===
+
 谨以此书献给
 
 **我的母亲**
 
-并献给那些以信心与远见使"圣路易斯精神号"（Spirit of St. Louis）之飞行得以实现的人们：
+并献给那些以信心与远见促成此次飞行的赞助人——
 
+*“圣路易斯精神号”（Spirit of St. Louis）*
 - 哈里·H·奈特先生（Mr. Harry H. Knight）
 - 威廉·B·罗伯逊少校（Major William B. Robertson）
 - 艾伯特·邦德·兰伯特少校（Major Albert Bond Lambert）
@@ -57,7 +59,8 @@ So it was with Lindbergh, and all the praise awarded him, judged by the rigid st
 For he was needed and he came at the moment which seemed exactly preordained. He was needed by France and needed by America, and had his arrival been merely the triumph of a great adventure the influence of his act would have gone no further than have other great sporting and commercial achievements.
 
 ===Chinese===
-因为人们正需要他，而他恰似命中注定的时刻翩然而至。法国需要他，美国也需要他。倘若他的到来仅仅是一次伟大冒险的凯旋，那么他的壮举所产生的影响，也就不会比其他伟大的体育或商业成就走得更远。
+
+因为人们正需要他，而他恰在似乎早已注定的时刻翩然而至。法国需要他，美国也需要他。倘若他的到来仅仅是一次伟大冒险的凯旋，那么他的壮举所产生的影响，也就不会比其他伟大的体育或商业成就走得更远。
 
 ===Original===
 There have been moments here in France when all that my eye could reach or my intelligence fathom appeared dark and foreboding and yet, in spite of all, my soul would be warmed as by invisible sunshine. At such times when all human efforts had apparently failed, suddenly the affairs of nations seemed to be taken from out of the hands of men and directed by an unseen power on high.
@@ -75,7 +78,8 @@ Just before the Battle of the Marne I was standing on the Seine embankment.
 A great harvest moon was rising over the city near Notre Dame. It seemed to rest on the corner of a building. The French flag was blowing steadily across its face. In fleeting moments while this spectacle lasted people knelt on the quay in prayer. I inquired the meaning of these prayers. The answer was that there is a prophecy centuries old that the fate of France will finally be settled upon the fields where Attila's horde was halted and driven back and where many battles in defence of France have been won. And pointing up the Seine to the French flag outlined across the moon people cried, "See, see the sign in heaven. It means the victory of French arms. The prophecy of old is come true and France is once again to be saved on those chalky fields."
 
 ===Chinese===
-一轮巨大的丰收之月正从巴黎圣母院附近的城市上空升起，仿佛停驻在一座建筑的角上，法兰西三色旗平稳地飘展于月面之前。在这景象稍纵即逝的片刻间，人们跪在河岸码头上祈祷。我询问这些祈祷的含义。得到的回答是：有一个流传数百年之久的预言，说法兰西的命运终将在那片原野上尘埃落定——正是在那里，阿提拉的部落大军被遏止并被击退，也是在那里，法兰西赢得过许多场保卫国土的战役。人们指着塞纳河上游、映衬在月亮之上的三色旗高喊："看哪，看那天上的征兆。它意味着法国军队的胜利。古老的预言应验了，法兰西将再一次在那片白垩原野上得救。"
+
+一轮巨大的丰收之月正从巴黎圣母院附近的城市上空升起，仿佛停驻在一座建筑的角上，法兰西三色旗平稳地飘展于月面之前。在这景象稍纵即逝的片刻间，人们跪在河岸码头上祈祷。我询问这些祈祷的含义。得到的回答是：有一个流传数百年之久的预言，说法兰西的命运终将在那片原野上尘埃落定——正是在那里，阿提拉的部落大军被遏止并被击退，也是在那里，法兰西赢得过许多场保卫国土的战役。人们指着塞纳河上游、映衬在月亮之上的三色旗高喊：“看哪，看那天上的征兆。它意味着法国军队的胜利。古老的预言应验了，法兰西将再一次在那片白垩原野上得救。”
 
 ===Original===
 Now when this boy of ours came unheralded out of the air, and circling the Eiffel tower settled to rest as gently as a bird on the field at Le Bourget, I was seized with the same premonition as those French people on the quay that August night. I felt without knowing why, that his arrival was far more than a fine deed well accomplished, and there glowed within me the prescience of splendor yet to come. Lo! it did come and has gone on spreading its beneficence upon two sister nations which a now-conquered ocean joins.
@@ -87,13 +91,15 @@ Now when this boy of ours came unheralded out of the air, and circling the Eiffe
 For I feel with every fibre of my being that Lindbergh's landing here marks one of the supreme moments in the history of America and France, and the faith we have in the deciding power of spiritual things is strengthened by every circumstance of his journey, by all his acts after landing, and by the electrical thrill which ran like some religious emotion through a whole vast population. The *Spirit of St. Louis* was to the French people another sign come out of the sky—a sign which bore the promise that all would be well between them and us.
 
 ===Chinese===
-因为我以整个生命的每一根纤维感到，林德伯格在此地的降落标志着美国与法国历史上最崇高的时刻之一。他旅程中的每一个境遇、他降落之后的每一项举动，以及那种如宗教情感般传遍亿万民众的电击般的震颤，都在增强我们对精神力量之决定作用的信念。对法国人民来说，"圣路易斯精神号"（Spirit of St. Louis）是天空中传来的又一个征兆——一个承载着允诺的征兆：他们和我们之间一切都会好起来。
+
+因为我以整个生命的每一根纤维感到，林德伯格在此地的降落标志着美国与法国历史上最崇高的时刻之一。他旅程中的每一个境遇、他降落之后的每一项举动，以及那种如宗教情感般传遍亿万民众的电击般的震颤，都在增强我们对精神力量之决定作用的信念。对法国人民来说，“圣路易斯精神号”（Spirit of St. Louis）是天空中传来的又一个征兆——一个承载着允诺的征兆：他们和我们之间一切都会好起来。
 
 ===Original===
 What a happy inspiration it was to christen his ship with such a name! It brought as from on high a new spiritual message of peace and goodwill, and it was more than a coincidence that Lindbergh should drop from his ship his farewell message to Paris on that spot, in the Place de la Concorde, where once the Spirit of Saint Louis was invoked in tragic circumstances. The priest who stood there beside King Louis the Sixteenth as the guillotine fell, cried defiantly to the assembled mob: "The Spirit of Saint Louis ascends to the skies." With Lindbergh, *out* of the skies, the noble Spirit of Saint Louis came back to France.
 
 ===Chinese===
-为他的座机取这样一个名字，是何等幸福的灵感啊！它宛如自天际传来一道和平与善意的新精神讯息。林德伯格从机上向巴黎投下告别函的地点，恰是在协和广场（Place de la Concorde）——正是在那里，圣路易之灵曾在惨痛的境况中被呼唤。当年断头台落下时，站在路易十六身旁的教士向聚集的人群高呼："圣路易之灵升天了。"而随着林德伯格的到来，高贵的圣路易之灵又自天空*归*来，回到了法兰西。
+
+为他的座机取这样一个名字，是何等幸福的灵感啊！它宛如自天际传来一道和平与善意的新精神讯息。林德伯格从机上向巴黎投下告别函的地点，恰是在协和广场（Place de la Concorde）——正是在那里，圣路易之灵曾在惨痛的境况中被呼唤。当年断头台落下时，站在路易十六身旁的教士向聚集的人群高呼：“圣路易之灵升天了。”而随着林德伯格的到来，高贵的圣路易之灵又自天空*归*来，回到了法兰西。
 
 ===Original===
 France took Charles Lindbergh to her heart because of what he was and because of what she knew he represented. His little ship came to the meeting place of the greatest conference that has ever gathered between two nations, for under the shadow of its wings a hundred and fifty million Frenchmen and Americans have come together in generous accord. No diplomatic bag ever carried so stupendous a document as this all unaccredited messenger bore, and no visiting squadron ever delivered such a letter of thanks as he took up the Potomac in returning. Has any such Ambassador ever been known?
@@ -111,7 +117,8 @@ Lindbergh was not commissioned by our government any more than Lafayette was by 
 The way Lindbergh bore himself after getting here was but the continuation of his flight. He started with no purpose but to arrive. He remained with no desire but to serve. He sought nothing; he was offered all. No flaw marked any act or word, and he stood forth amidst clamor and crowds the very embodiment of fearless, kindly, cultivated, American youth—unspoiled, unspoilable. A nation which breeds such boys need never fear for its future. When a contract for one million dollars was sent him through his associates he cabled back to them, "You must remember this expedition was not organized to make money but to advance aviation." There is the measure of his spirit; the key to his intentions.
 
 ===Chinese===
-林德伯格抵达此地之后的举止风度，不过是他飞行历程的延续。他启程时，除抵达之外别无目的。他驻留时，除效力之外别无他求。他一无所求；人们却把一切都捧到他面前。他的每一举动、每一言辞都无可挑剔。在喧嚣与人群之中，他卓然而立，正是无畏、仁厚、有教养的美国青年的化身——未染尘俗，亦不可染尘俗。一个能养育出这样男孩的民族，永远无须为它的未来担忧。当合伙人把一份百万美元的合同送交给他们时，他回电称："你们必须记住，这次远征不是为了赚钱，而是为了推进航空事业。"这就是他精神的度量；这就是他志向的注脚。
+
+林德伯格抵达此地之后的举止风度，不过是他飞行历程的延续。他启程时，除抵达之外别无目的。他驻留时，除效力之外别无他求。他一无所求；人们却把一切都捧到他面前。他的每一举动、每一言辞都无可挑剔。在喧嚣与人群之中，他卓然而立，正是无畏、仁厚、有教养的美国青年的化身——未染尘俗，亦不可染尘俗。一个能养育出这样男孩的民族，永远无须为它的未来担忧。当一份百万美元的合同经由他的合伙人转交给他时，他回电给他们说：“你们必须记住，这次远征不是为了赚钱，而是为了推进航空事业。”这就是他精神的度量；这就是他志向的注脚。
 
 ===Original===
 Flying was his trade, his means of livelihood. But the love of it burned in him with fine passion, and now that his fame will give him a wider scope of usefulness, he has announced that he will devote himself wholeheartedly to the advancement of aeronautics.
@@ -143,7 +150,8 @@ June Sixteenth, 1927
 I was born in Detroit, Michigan, on February 4, 1902. My father was practicing law in Little Falls, Minnesota, at the time. When I was less than two months old my parents took me to their farm, on the western banks of the Mississippi River two miles south of Little Falls.
 
 ===Chinese===
-我于1902年2月4日出生在密歇根州底特律。当时我父亲在明尼苏达州利特尔福尔斯执业律师。我还不到两个月大时，父母便把我带到了他们的农场——位于密西西比河西岸、利特尔福尔斯以南两英里处。
+
+我于1902年2月4日出生在密歇根州底特律。当时我父亲在明尼苏达州利特尔福尔斯执律师业。我还不到两个月大时，父母便把我带到了他们的农场——位于密西西比河西岸、利特尔福尔斯以南两英里处。
 
 ===Original===
 My father, Charles A. Lindbergh, was born in Stockholm, Sweden, January 20, 1860, the son of Ola and Louisa Manson. His father (who changed his name to Lindbergh after reaching America) was a member of the Swedish Parliament and had at one time been Secretary to the King.
@@ -191,7 +199,8 @@ My mother was born in Detroit, Michigan, daughter of Charles and Evangeline Land
 My grandfather was constantly experimenting in his laboratory. He held a number of patents on incandescent grates and furnaces, in addition to several on gold and enamel inlays and other dental processes. He was one of the first to foresee the possibilities of porcelain in dentistry, and later became known as "the father of porcelain dental art."
 
 ===Chinese===
-我的外祖父不断在他的实验室里做试验。他拥有多项白炽炉栅与炉具的专利，此外还有几项关于黄金与珐琅嵌体及其他牙科工艺的专利。他是最早预见到陶瓷在牙科领域前景的人之一，后来被誉为"瓷牙工艺之父"。
+
+我的外祖父不断在他的实验室里做试验。他拥有多项白炽炉栅与炉具的专利，此外还有几项关于黄金与珐琅嵌体及其他牙科工艺的专利。他是最早预见到陶瓷在牙科领域前景的人之一，后来被誉为“瓷牙工艺之父”。
 
 ===Original===
 During the first four years of my life, I lived in our Minnesota home with the exception of a few trips to Detroit. Then my father was elected to Congress and thereafter I seldom spent more than a few months in the same place. Our winters were passed in Washington, and our summers in Minnesota, with intermediate visits to Detroit.
@@ -233,7 +242,8 @@ The long hours of study at college were very trying for me. I had spent most of 
 At Wisconsin my chief recreation consisted of shooting-matches with the rifle and pistol teams of rival Universities, and in running around on my motorcycle which I had ridden down from Minnesota when I entered the University.
 
 ===Chinese===
-在威斯康星，我主要的消遣是与各大学对手校的步枪队和手枪队进行射击比赛，以及骑着我的摩托车四处兜风——入学时我就是骑着它从明尼苏达一路下来的。
+
+在威斯康星，我主要的消遣是与对手大学的步枪队和手枪队进行射击比赛，以及骑着我的摩托车四处兜风——入学时我就是骑着它从明尼苏达一路下来的。
 
 ===Original===
 I had been raised with a gun on our Minnesota home, and found a place on the R.O.T.C. teams at the beginning of my freshman year at Wisconsin. From then on I spent every minute I could steal from my studies in the shooting gallery and on the range.
@@ -263,19 +273,22 @@ I remained at the University of Wisconsin long enough to finish the first half o
 The roads in Wisconsin in March, 1922, were not all surfaced and when, after leaving the well-paved highway, I had progressed only about four miles in as many hours, I put my motorcycle on the first farm wagon that passed and shipped it to Lincoln by rail at the next town.
 
 ===Chinese===
-1922年3月，威斯康星的道路并非全都铺了路面。在驶离铺设良好的公路之后，同样的小时数里我只前进了区区四英里左右，于是我把摩托车抬上迎面驶来的第一辆农用马车，在下一个镇子把它交由铁路运往林肯市。
+
+1922年3月，威斯康星的道路并非全都铺了路面。在驶离铺设良好的公路之后，四个小时里我只前进了区区四英里左右，于是我把摩托车抬上迎面驶来的第一辆农用马车，在下一个镇子把它交由铁路运往林肯市。
 
 ===Original===
 I arrived at Lincoln on the first of April. On April 9, 1922, I had my first flight as a passenger in a Lincoln Standard with Otto Timm, piloting.1
 
 ===Chinese===
-我于4月1日抵达林肯市。1922年4月9日，我以乘客身份登上一架"林肯·标准式"（Lincoln Standard）飞机，由奥托·蒂姆（Otto Timm）驾驶，完成了我的首次飞行。1
+
+我于4月1日抵达林肯市。1922年4月9日，我以乘客身份登上一架“林肯·标准式”（Lincoln Standard）飞机，由奥托·蒂姆（Otto Timm）驾驶，完成了我的首次飞行。1
 
 ===Original===
 I received my first instruction in the same plane a few days later under I. O. Biffle, who was known at the Nebraska Aircraft Corporation as the most "hard boiled" instructor the army ever had during the war.
 
 ===Chinese===
-几天后，我在这同一架飞机上接受启蒙训练，教官是I·O·比弗尔（I. O. Biffle）——在内布拉斯加飞机公司，人们都说他是大战期间军队里出过的最"铁面"的教官。
+
+几天后，我在这同一架飞机上接受启蒙训练，教官是I·O·比弗尔（I. O. Biffle）——在内布拉斯加飞机公司，人们都说他是大战期间军队里出过的最“铁面”的教官。
 
 ===Original===
 The next two months were spent in obtaining, in one way or another, my flying instruction, and in learning what I could around the factory, as there was no ground school in connection with the flying course at that time.
@@ -293,7 +306,8 @@ We did most of our flying in the early morning or late evening on account of the
 I believe that I got more than my share of rough weather flying, however, because my instructor, or "Biff" as we used to call him, had certain very definite views on life, one of which was that early morning was not made as a time for instructors to arise. So as I was the only student and Biff my only instructor, I did very little early morning flying.
 
 ===Chinese===
-不过我相信，我在恶劣天气里飞的时间要多于应占的份额，因为我的教官——我们常叫他"比夫"（Biff）——对人生有一些非常明确的见解，其中之一便是：清晨天生就不是教官起床的时间。由于我是唯一的学员，比夫又是唯一的教官，我清晨的飞行寥寥无几。
+
+不过我相信，我在恶劣天气里飞的时间要多于应占的份额，因为我的教官——我们常叫他“比夫”（Biff）——对人生有一些非常明确的见解，其中之一便是：清晨天生就不是教官起床的时间。由于我是唯一的学员，比夫又是唯一的教官，我清晨的飞行寥寥无几。
 
 ===Original===
 By the end of May I had received about eight hours of instruction which (in addition to the $500 cost of my flying course) had required about $150 for train fare and personal expenses.
@@ -317,13 +331,15 @@ Before I had entirely completed my flying course, the instruction plane was sold
 "Barnstorming" is the aviator's term for flying about from one town to another and taking anyone who is sufficiently "airminded" for a short flight over the country. In 1922 the fare usually charged was five dollars for a ride of from five to ten minutes.
 
 ===Chinese===
-"特技巡飞"是飞行员的行话，指从一个镇子飞到另一个镇子，载任何"航空意识"足够强的人上天兜一小圈。1922年，这种空中兜风的通常收费是五美元，飞行时间为五到十分钟。
+
+“特技巡飞”是飞行员的行话，指从一个镇子飞到另一个镇子，载任何“航空意识”足够强的人上天兜一小圈。1922年，这种空中兜风的通常收费是五美元，飞行时间为五到十分钟。
 
 ===Original===
 It was while I was flying with Bahl that I began to do a little "wing-walking." We would often attract a crowd to the pasture or stubble field from which we were operating, by flying low over town while I was standing on one of the wing tips.
 
 ===Chinese===
-正是在与巴尔同飞的那段日子，我开始做一些"机翼行走"（wing-walking）表演。我们常常低空掠过镇子上空，我则站在一侧翼尖上，以此把人群吸引到我们作业的那片牧场或收割后的茬地上来。
+
+正是在与巴尔同飞的那段日子，我开始做一些“机翼行走”（wing-walking）表演。我们常常低空掠过镇子上空，我则站在一侧翼尖上，以此把人群吸引到我们作业的那片牧场或收割后的茬地上来。
 
 ===Original===
 In June I returned to Lincoln and received a little more instruction, making a total of about eight hours.
@@ -365,7 +381,8 @@ My first chute opened quickly, and after floating down for a few seconds I cut i
 I remained in Lincoln for two weeks working in the Lincoln Standard factory for fifteen dollars a week. Then I received a wire from H. J. Lynch, who had purchased a Standard a few weeks before and taken it on a barnstorming trip into western Kansas. He was in need of a parachute jumper to fulfill a number of exhibition contracts in Kansas and Colorado, and wanted me to go with him in that capacity at a small fraction of its cost. Page offered me a new Harden Chute instead of my remaining flying instruction, and I took a train for Bird City, Kansas.
 
 ===Chinese===
-我在林肯市逗留了两周，在"林肯·标准式"工厂做工，周薪十五美元。随后我收到H·J·林奇（H. J. Lynch）发来的电报。他几周前买下一架"标准式"，带它去堪萨斯西部做特技巡飞了。他急需一名跳伞员去履行堪萨斯和科罗拉多的多场表演合同，想让我以这个身份随他同行，费用只收一个零头。佩奇提出送我一具新的哈登降落伞，以抵掉我尚未上完的飞行训练，于是我乘火车前往堪萨斯的伯德城（Bird City）。
+
+我在林肯市逗留了两周，在“林肯·标准式”工厂做工，周薪十五美元。随后我收到H·J·林奇（H. J. Lynch）发来的电报。他几周前买下一架“标准式”，带它去堪萨斯西部做特技巡飞了。他急需一名跳伞员去履行堪萨斯和科罗拉多的多场表演合同，想让我以这个身份随他同行，费用只收一个零头。佩奇提出送我一具新的哈登降落伞，以抵掉我尚未上完的飞行训练，于是我乘火车前往堪萨斯的伯德城（Bird City）。
 
 ===Original===
 Lynch and myself barnstormed over western Kansas and eastern Colorado giving a number of exhibitions from time to time, in which I usually made a jump and did a little wing-walking.
@@ -377,13 +394,15 @@ Lynch and myself barnstormed over western Kansas and eastern Colorado giving a n
 In the fall, together with "Banty" Rogers, a wheat rancher who owned the plane, we set out for Montana. Our course took us through a corner of Nebraska and then up through Wyoming along the Big Horn Mountains and over Custer's Battle Field. At one time in Wyoming we were forced to land, due to motor trouble, near a herd of buffalo, and while Lynch was working on the motor I started over towards the animals to get a picture. I had not considered that they might object to being photographed, and was within a hundred yards of them when an old bull looked up and stamped his foot. In a moment they were all in line facing me with lowered heads. I snapped a picture but lost no time in returning to the plane. Meanwhile Lynch had located our trouble and we took off.
 
 ===Chinese===
-秋天，我们与"班蒂"·罗杰斯（"Banty" Rogers）——拥有那架飞机的麦田农场主——一道启程前往蒙大拿。我们的航线穿过内布拉斯加的一角，继而沿大角山脉（Big Horn Mountains）北上穿越怀俄明，飞越卡斯特战场（Custer's Battle Field）。在怀俄明境内，一次发动机故障迫使我们降落在一群野牛附近。趁林奇检修发动机，我朝那群牲口走去，想拍张照片。我没料到它们会不愿意被拍照，走到离它们不到一百码时，一头老公牛抬起头，跺了跺蹄子。转眼间它们已排成一列，低着头面向我。我抢拍了一张，便毫不耽搁地返回飞机。此时林奇已找到了故障所在，我们随即起飞。
+
+秋天，我们与“班蒂”·罗杰斯（“Banty” Rogers）——拥有那架飞机的麦田农场主——一道启程前往蒙大拿。我们的航线穿过内布拉斯加的一角，继而沿大角山脉（Big Horn Mountains）北上穿越怀俄明，飞越卡斯特战场（Custer's Battle Field）。在怀俄明境内，一次发动机故障迫使我们降落在一群野牛附近。趁林奇检修发动机，我朝那群牲口走去，想拍张照片。我没料到它们会不愿意被拍照，走到离它们不到一百码时，一头老公牛抬起头，跺了跺蹄子。转眼间它们已排成一列，低着头面向我。我抢拍了一张，便毫不耽搁地返回飞机。此时林奇已找到了故障所在，我们随即起飞。
 
 ===Original===
 After we had been in Billings, Montana, about a week, Lynch traded ships with a pilot named Reese, who was flying a Standard belonging to Lloyd Lamb of Billings. Lynch and I stayed in Montana while Reese returned to Kansas with Rogers.
 
 ===Chinese===
-我们在蒙大拿的比林斯待了约一周后，林奇与一位名叫里斯（Reese）的飞行员互换了飞机——里斯驾驶的那架"标准式"属于比林斯的劳埃德·拉姆（Lloyd Lamb）。林奇和我留在蒙大拿，里斯则与罗杰斯返回堪萨斯。
+
+我们在蒙大拿的比林斯待了约一周后，林奇与一位名叫里斯（Reese）的飞行员互换了飞机——里斯驾驶的那架“标准式”属于比林斯的劳埃德·拉姆（Lloyd Lamb）。林奇和我留在蒙大拿，里斯则与罗杰斯返回堪萨斯。
 
 ===Original===
 We barnstormed Montana and northern Wyoming until mid-October including exhibitions at the Billings and Lewistown fairs.
@@ -499,7 +518,8 @@ Since I had first started flying at Lincoln, the year before, I had held an ambi
 Consequently when April arrived, I left Miami and went to Americus, Georgia, where the Government had auctioned off a large number of "Jennies," as we called certain wartime training planes. I bought one of these ships with a new Curtiss OX-5 motor and full equipment for five hundred dollars. They had cost the Government nearly twice as many thousands, but at the close of the war the surplus planes were sold for what they would bring and the training fields were abandoned. Americus, Georgia, was a typical example of this. The planes had been auctioned for as little as fifty dollars apiece the year before. A few days after I arrived, the last officer left the post and it took its place among the phantom airports of the war.
 
 ===Chinese===
-于是，四月一到，我便离开迈阿密，前往佐治亚州的阿梅里库斯（Americus）——政府曾在那里拍卖大批"珍妮"（Jenny），我们对某些战时教练机就是这样称呼的。我以五百美元买了一架这样的飞机，带着崭新的柯蒂斯 OX-5（Curtiss OX-5）发动机和全套装备。当年政府购置它们时每架花了近万美元，但战争一结束，剩余飞机便贱价抛售，训练机场也被废弃。佐治亚的阿梅里库斯正是这种情形的典型例证：一年前，这些飞机曾以每架区区五十美元的价钱拍卖出去。我到达几天后，最后一名军官撤离了驻地，这座机场也就此跻身于大战留下的幽灵机场之列。
+
+于是，四月一到，我便离开迈阿密，前往佐治亚州的阿梅里库斯（Americus）——政府曾在那里拍卖大批“珍妮”（Jenny），我们对某些战时教练机就是这样称呼的。我以五百美元买了一架这样的飞机，带着崭新的柯蒂斯 OX-5（Curtiss OX-5）发动机和全套装备。当年政府购置它们时每架耗资数千美元，但战争一结束，剩余飞机便贱价抛售，训练机场也被废弃。佐治亚的阿梅里库斯正是这种情形的典型例证：一年前，这些飞机曾以每架区区五十美元的价钱拍卖出去。我到达几天后，最后一名军官撤离了驻地，这座机场也就此跻身于大战留下的幽灵机场之列。
 
 ===Original===
 I lived alone on the post during the two weeks my plane was being assembled, sometimes sleeping in one of the twelve remaining hangars and sometimes in one of the barracks buildings. One afternoon a visiting plane arrived and Reese stepped out of the cockpit. I had not heard from him since we had traded planes in Montana, and he stayed with me on the post that night while we exchanged experiences of the previous year.
@@ -511,25 +531,29 @@ I lived alone on the post during the two weeks my plane was being assembled, som
 One of the interesting facts bearing on the life of aviators is that they rarely lose track of one another permanently. Distance means little to the pilot, and there is always someone dropping in from somewhere who knows all the various flyers in his section of the country, and who is willing to sit down and do a little "ground flying" with the local pilots. In this way intimate contact is continually established throughout the clan. ("Ground flying" is the term used to designate the exchange of flying experiences among airmen.)
 
 ===Chinese===
-关于飞行员的生活，有一个有趣的事实：他们彼此之间很少永久失去联系。对飞行员来说，距离算不了什么，总有人从某个地方顺道来访，他认识那一带所有的飞行员，也愿意坐下来与当地飞行员来一番"地面飞行"（ground flying，指飞行员之间交流飞行经历的行话）。整个飞行家族就这样始终保持着密切的联系。
+
+关于飞行员的生活，有一个有趣的事实：他们彼此之间很少永久失去联系。对飞行员来说，距离算不了什么，总有人从某个地方顺道来访，他认识那一带所有的飞行员，也愿意坐下来与当地飞行员来一番“地面飞行”（ground flying，指飞行员之间交流飞行经历的行话）。整个飞行家族就这样始终保持着密切的联系。
 
 ===Original===
 I had not soloed up to the time I bought my Jenny at Americus, although at that time the fact was strictly confidential.
 
 ===Chinese===
-直到在阿梅里库斯买下这架"珍妮"时，我还没有单飞过，不过这个事实在当时是严格保密的。
+
+直到在阿梅里库斯买下这架“珍妮”时，我还没有单飞过，不过这个事实在当时是严格保密的。
 
 ===Original===
 After my training at Lincoln I had not been able to furnish the required bond and, although I had done a little flying on cross country trips with Bahl and Lynch, I had never been up in a plane alone. Therefore when my Jenny was completely assembled and ready to fly I was undecided as to the best method of procedure. No one on the field knew that I had never soloed. I had not been in a plane for six months; but I did not have sufficient money to pay for more instruction, so one day I taxied to one end of the field, opened the throttle and started to take off. When the plane was about four feet off the ground, the right wing began to drop, so I decided that it was time to make a landing. I accomplished this on one wheel and one wing skid but without doing any damage to the ship. I noticed that the wind was blowing hard and suddenly decided that I would wait for calmer weather before making any more flights and taxied back to the hangar.
 
 ===Chinese===
-在林肯受训后，我一直交不起那笔必需的保证金；虽然跟巴尔和林奇在长途转场中飞过一些，我却从未独自驾机升过空。因此，当我的"珍妮"全部装配完毕、可以飞行时，我一时拿不准该怎样着手才最稳妥。机场上没有人知道我没单飞过。我已有六个月没碰过飞机，但又拿不出足够的钱付更多的训练费，于是有一天，我把飞机滑到机场一端，推开油门，开始起飞。飞机离地约四英尺时，右翼开始下坠，我便断定该降落了。我用一个机轮和一根翼橇完成了这次降落，飞机毫发无损。我注意到风刮得正紧，便突然决定等天气平静些再飞，于是滑回了机库。
+
+在林肯受训后，我一直交不起那笔必需的保证金；虽然跟巴尔和林奇在长途转场中飞过一些，我却从未独自驾机升过空。因此，当我的“珍妮”全部装配完毕、可以飞行时，我一时拿不准该怎样着手才最稳妥。机场上没有人知道我没单飞过。我已有六个月没碰过飞机，但又拿不出足够的钱付更多的训练费，于是有一天，我把飞机滑到机场一端，推开油门，开始起飞。飞机离地约四英尺时，右翼开始下坠，我便断定该降落了。我用一个机轮和一根翼橇完成了这次降落，飞机毫发无损。我注意到风刮得正紧，便突然决定等天气平静些再飞，于是滑回了机库。
 
 ===Original===
 A pilot who was waiting for delivery on one of the Jennies offered to give me a little dual instruction, and I flew around with him for thirty minutes and made several landings. At the end of this time he taxied up to the line and told me that I would have no trouble and was only a little rusty from not flying recently. He advised me to wait until evening when the air was smooth and then to make a few solo flights.
 
 ===Chinese===
-一位正等待提货"珍妮"的飞行员主动提出给我做一点双座带飞，我跟他飞了三十分钟，做了几次降落。结束后他把飞机滑回停机线，告诉我说我不会有问题，只是近来没飞、手生了些。他建议我等到傍晚气流平稳时再飞几个单飞起落。
+
+一位正等待提货“珍妮”的飞行员主动提出给我做一点双座带飞，我跟他飞了三十分钟，做了几次降落。结束后他把飞机滑回停机线，告诉我说我不会有问题，只是近来没飞、手生了些。他建议我等到傍晚气流平稳时再飞几个单飞起落。
 
 ===Original===
 When evening came I taxied out from the line, took one last look at the instruments and took off on my first solo.
@@ -571,7 +595,8 @@ The first hop was from Americus to Montgomery, Alabama, and passed over some fai
 I had been warned before leaving the field, that the airline course to Texas was over some of the "worst flying country in the south" and had been advised to take either a northern course directly to Minnesota or to follow the Gulf of Mexico. This advice served to create a desire to find out what the "worst flying country in the south" looked like. I had a great deal of confidence in my Jenny with its powerful OX-5 engine, and it seemed absurd to me at that time to detour by airplane. Consequently I laid my route in the most direct line possible to conform with my limited cruising range with forty gallons of fuel.
 
 ===Chinese===
-起飞离场前就有人告诫过我，通往得克萨斯的航线要飞越"南方最恶劣的飞行乡野"，并劝我或者取道北路直飞明尼苏达，或者沿着墨西哥湾绕行。这番劝告反倒勾起了我的好奇心，想看看"南方最恶劣的飞行乡野"究竟是什么模样。我对我的"珍妮"和它那台有力的 OX-5 发动机信心十足，况且在我看来，坐飞机还要绕道，未免可笑。于是我按最直接的直线规划航线，只要不超出四十加仑燃料所限的续航半径就行。
+
+起飞离场前就有人告诫过我，通往得克萨斯的航线要飞越“南方最恶劣的飞行乡野”，并劝我或者取道北路直飞明尼苏达，或者沿着墨西哥湾绕行。这番劝告反倒勾起了我的好奇心，想看看“南方最恶劣的飞行乡野”究竟是什么模样。我对我的“珍妮”和它那台有力的 OX-5 发动机信心十足，况且在我看来，坐飞机还要绕道，未免可笑。于是我按最直接的直线规划航线，只要不超出四十加仑燃料所限的续航半径就行。
 
 ===Original===
 The flight to Montgomery was uneventful. I landed at the army field there before noon, filled the fuel tanks and took off again for Meridian, Mississippi.
@@ -601,13 +626,15 @@ An amateur, on the other hand, has not overcome the strangeness of altitude, and
 There was no regular airport in Meridian in 1923, and a few fields available for a reasonably safe landing. After a half hour's search I decided on the largest pasture I could see, made the best kind of a short field landing I knew how by coming down just over the treetops, with the engine wide open, to the edge of the field, then cutting the gun and allowing the ship to slow down to its landing speed. This method brings the plane in with tremendous velocity and requires a much larger landing field than is necessary, but until the pilot has flown long enough to have the "feel" of his ship it is far safer to come in fast than too slow.
 
 ===Chinese===
-1923年的梅里迪安没有正规机场，只有几块可供较为安全降落的场地。搜寻半小时后，我选定了目力所及最大的一块牧场，用我所会的最稳妥的小场地降落法：开着全油门、贴着树梢下到场边，然后收油门，让飞机减速到降落速度。这种方法使飞机进场速度极大，需要的场地也比实际必要的大得多，但在飞行员尚未飞到足够时长、尚未摸透座机"脾性"之前，进场宁可偏快，也远比偏慢安全。
+
+1923年的梅里迪安没有正规机场，只有几块可供较为安全降落的场地。搜寻半小时后，我选定了目力所及最大的一块牧场，用我所会的最稳妥的小场地降落法：开着全油门、贴着树梢下到场边，然后收油门，让飞机减速到降落速度。这种方法使飞机进场速度极大，需要的场地也比实际必要的大得多，但在飞行员尚未飞到足够时长、尚未摸透座机“脾性”之前，进场宁可偏快，也远比偏慢安全。
 
 ===Original===
 It had been raining at Meridian and the field was a little soft, so that when my "Jenny" finally did settle to the ground it had a very short roll and there was still some clear ground in front.
 
 ===Chinese===
-梅里迪安此前一直在下雨，场地有些松软，因此我的"珍妮"最终触地后滑跑距离很短，前方还留着一截空地。
+
+梅里迪安此前一直在下雨，场地有些松软，因此我的“珍妮”最终触地后滑跑距离很短，前方还留着一截空地。
 
 ===Original===
 I taxied up to a fence corner alongside of a small house and proceeded to tie down for the night. I had gained considerable respect for the wind in Kansas and Nebraska, so after turning off the gasoline and letting the motor stop by running the carburetor dry, (a safety expedient to keep the ever-present person who stands directly under the propeller while he wiggles it up and down, from becoming an aeronautical fatality) I pushed the nose of the plane up to a fence and after blocking the wheels securely, tied each wing tip to a fence post and covered the motor and cockpit with a canvas in case of rain.
@@ -643,13 +670,15 @@ The next morning I telephoned for a gas truck to come out to the field and spent
 While I was working, one of the local inhabitants came up and volunteered the information that he had been a pilot during the war but had not flown since and "wouldn't mind takin' a ride again." I assured him that much as I would enjoy taking him up, flying was very expensive and that I did not have a large fund available to buy gasoline. I added that if he would pay operating costs, which would be five dollars for a short ride, I would be glad to accommodate him. He produced a five dollar bill and after warming up the motor I put him in the cockpit and taxied through the mud to the farthest corner of the field. This was to be my first passenger.
 
 ===Chinese===
-我干活时，一个当地人走上前来，主动告诉我他大战期间当过飞行员，此后再没飞过，"不介意再兜一趟风"。我向他保证，尽管我很乐意带他上天，可飞行开销很大，我手头并没有多少买汽油的余钱。我又说，如果他肯付飞行成本——短途兜一圈五美元——我很乐意效劳。他掏出一张五美元钞票，我暖机之后便把他让进座舱，驾着飞机碾过泥泞，滑到场地最远的角落。这将是我的第一位乘客。
+
+我干活时，一个当地人走上前来，主动告诉我他大战期间当过飞行员，此后再没飞过，“不介意再兜一趟风”。我向他保证，尽管我很乐意带他上天，可飞行开销很大，我手头并没有多少买汽油的余钱。我又说，如果他肯付飞行成本——短途兜一圈五美元——我很乐意效劳。他掏出一张五美元钞票，我暖机之后便把他让进座舱，驾着飞机碾过泥泞，滑到场地最远的角落。这将是我的第一位乘客。
 
 ===Original===
 The field was soft and the man was heavy; we stalled over the fence by three feet and the nearest tree by five. I found myself heading up a thickly wooded slope, which was sloping upward at least as fast as I was climbing in that direction and for three minutes my Jenny and the slope fought it out over the fifteen feet of air between them. Eventually, however, in the true Jenny style we skimmed over the hilltop and obtained a little reserve altitude. I had passed through one of those almost-but-not-quite accidents for which Jennies are so famous and which so greatly retarded the growth of commercial flying during the postwar period.
 
 ===Chinese===
-场地松软，这位先生又富态；我们越过栅栏时余量只有三英尺，越过最近的树只有五英尺。我发现自己正朝一道林木茂密的坡地冲去，而那道坡向上抬升的速度至少不亚于我爬升的速度，足足三分钟里，我的"珍妮"和那道山坡就在它们之间那十五英尺的空气中殊死较量。最终，凭着"珍妮"一贯的本色，我们擦着坡顶掠了过去，还挣得了一点备用高度。我闯过了那种"差点儿就出事"的事故——"珍妮"正因此闻名，而这种事故也大大拖累了战后商业飞行的发展。
+
+场地松软，这位先生又富态；我们越过栅栏时余量只有三英尺，越过最近的树只有五英尺。我发现自己正朝一道林木茂密的坡地冲去，而那道坡向上抬升的速度至少不亚于我爬升的速度，足足三分钟里，我的“珍妮”和那道山坡就在它们之间那十五英尺的空气中殊死较量。最终，凭着“珍妮”一贯的本色，我们擦着坡顶掠了过去，还挣得了一点备用高度。我闯过了那种“差点儿就出事”的事故——“珍妮”正因此闻名，而这种事故也大大拖累了战后商业飞行的发展。
 
 ===Original===
 I decided that my passenger was entitled to a good ride after that takeoff and kept him up chasing a buzzard for twenty minutes. After we landed he commented on the wonderful takeoff and how much he enjoyed flying low over the treetops; again assured me that he had flown a great deal in the war; and rushed off to tell his friends all about his first airplane ride.
@@ -679,13 +708,15 @@ I left Meridian and started in the direction of Texas, cutting across country wi
 A storm was approaching rapidly and I taxied back towards the fence corner at rather high speed. Suddenly I saw a ditch directly in front of me and an instant later heard the crash of splintering wood as the landing gear dropped down and the propeller came in contact with the ground. The tail of the plane rose up in the air, turned almost completely over, then settled back to about a forty-five degree angle. My first "crack-up"!
 
 ===Chinese===
-一场雷雨正迅速逼近，我以相当高的速度朝栅栏角滑回去。突然，我看到正前方横着一条沟，转瞬间便听到木片崩裂的巨响——起落架陷了下去，螺旋桨打到了地面。机尾猛地翘向空中，机身几乎完全立起，随后回落到约四十五度角。我的第一次"摔机"！
+
+一场雷雨正迅速逼近，我以相当高的速度朝栅栏角滑回去。突然，我看到正前方横着一条沟，转瞬间便听到木片崩裂的巨响——起落架陷了下去，螺旋桨打到了地面。机尾猛地翘向空中，机身几乎完全立起，随后回落到约四十五度角。我的第一次“摔机”！
 
 ===Original===
 I climbed out of the cockpit and surveyed the machine. Actually the only damage done was to the propeller, and although the wings and fuselage were covered with mud, no other part of the plane showed any marked signs of strain. I had taxied back about thirty feet east of the landing tracks and had struck the end of a grass-covered ditch. Had I been ten feet farther over, the accident would never have happened. The usual crowd was assembling, as the impact of the "prop" with the ground had been heard in all of the neighboring fields and an airplane was a rare sight in those parts.
 
 ===Chinese===
-我爬出座舱，检视飞机。实际上唯一损毁的只是螺旋桨，机翼和机身虽然糊满了泥，其余部件却没有明显的受力痕迹。我滑回时偏在降落轨迹以东约三十英尺，撞上了一条被荒草掩盖的沟的尽头。倘若再偏过十英尺，这场事故根本就不会发生。惯常的人群又聚拢过来，因为"螺旋桨"撞击地面的声音四邻八舍的田里都听得见，况且在那一带，飞机可是稀罕物。
+
+我爬出座舱，检视飞机。实际上唯一损毁的只是螺旋桨，机翼和机身虽然糊满了泥，其余部件却没有明显的受力痕迹。我滑回时偏在降落轨迹以东约三十英尺，撞上了一条被荒草掩盖的沟的尽头。倘若再偏过十英尺，这场事故根本就不会发生。惯常的人群又聚拢过来，因为“螺旋桨”撞击地面的声音四邻八舍的田里都听得见，况且在那一带，飞机可是稀罕物。
 
 ===Original===
 They informed me that I was halfway between Maben and Mathiston, Mississippi, and that I had flown one hundred and twenty-five miles north instead of west.
@@ -709,7 +740,8 @@ I wired Wyche at Americus to ship me one of the two propellers I had purchased b
 While waiting for the propeller I had extracted promises from half a dozen citizens to ride at five dollars each. This would about cover the cost of the "prop," as well as my expenses while waiting for it to arrive. When it did come I put it on the shaft between showers, with the assistance of most of Maben and Mathiston. I gave the plane a test flight and announced that I was ready to carry passengers when it was not raining too hard.
 
 ===Chinese===
-等螺旋桨的日子里，我说动了六位镇民，答应每人花五美元上天兜一圈。这大致够付"桨"钱，也够抵我候件期间的食宿开支。螺旋桨到货后，我趁着阵雨间歇，在马本和马西斯顿两镇大半人力协助下把它装上了轴。我试飞了一次，宣布只要雨不太大，随时可以载客。
+
+等螺旋桨的日子里，我说动了六位镇民，答应每人花五美元上天兜一圈。这大致够付“桨”钱，也够抵我候件期间的食宿开支。螺旋桨到货后，我趁着阵雨间歇，在马本和马西斯顿两镇大半人力协助下把它装上了轴。我试飞了一次，宣布只要雨不太大，随时可以载客。
 
 ===Original===
 The Mississippians who were so anxious to fly when the propeller was broken immediately started a contest in etiquette. Each and every one was quite willing to let someone else be first and it required psychology, diplomacy, and ridicule before the first passenger climbed into the cockpit. I taxied over to the far corner of the field, instructed my passenger how to hold the throttle back to keep the ship from taking off, and lifted the tail around in order to gain every available foot of space for the takeoff.
@@ -727,19 +759,22 @@ The first man was so audibly pleased with his ride that the others forgot their 
 That afternoon a group of whites chipped in fifty cents apiece to give one of the negroes a hop, provided, as they put it, I would do a few "flip flops" with him. The negro decided upon was perfectly willing and confident up to the time when he was instructed to get in; even then he gamely climbed into the cockpit, assuring all of his clan that he would wave his red bandana handkerchief over the side of the cockpit during the entire flight in order to show them that he was still unafraid.
 
 ===Chinese===
-那天下午，一群白人每人凑了五十美分，要送其中一个黑人上天兜一圈，条件是——按他们的说法——我得带他做几个"翻跟头"（flip flops）。被选中的那位黑人起先满口乐意、信心十足，直到叫他登机时也没露怯；他还硬着头皮爬进座舱，向全族老小保证，整个飞行途中他都会在座舱边挥舞他那块红印花大手帕，好让大家看见他依然毫不畏惧。
+
+那天下午，一群白人每人凑了五十美分，要送其中一个黑人上天兜一圈，条件是——按他们的说法——我得带他做几个“翻跟头”（flip flops）。被选中的那位黑人起先满口乐意、信心十足，直到叫他登机时也没露怯；他还硬着头皮爬进座舱，向全族老小保证，整个飞行途中他都会在座舱边挥舞他那块红印花大手帕，好让大家看见他依然毫不畏惧。
 
 ===Original===
 After reaching the corner of the field I instructed him, as I had the previous passengers, to hold the throttle back while I was lifting the tail around. When I climbed back in my cockpit I told him to let go and opened the throttle to take off. We had gone about fifty yards when it suddenly occurred to him that the ship was moving and that the handle he was to hold on to was not where it should be. He had apparently forgotten everything but that throttle, and with a death grip he hauled it back to the closed position. We had not gone far enough to prevent stopping before reaching the other end of the field and the only loss was the time required to taxi back over the rough ground to our starting point. Before taking off the next time, however, I gave very implicit instructions regarding that throttle.
 
 ===Chinese===
-到了场地角落，我像嘱咐前几位乘客那样，叫他在我抬尾转向时按住油门。等我回到自己的座舱，便叫他松手，推开油门起飞。我们前进了约五十码，他突然意识到飞机在动，而他要抓的那个把手不在该在的地方。显然他什么都忘了，只记得那根油门，于是使出攸关性命的死劲，把它拉回到了关闭位置。好在我们走得还不算远，来得及在抵达场地另一头之前停下，唯一损失的只是沿崎岖地面滑回起点的那点时间。不过，下一次起飞之前，我把关于那根油门的嘱咐说得再明白不过了。
+
+到了场地角落，我像嘱咐前几位乘客那样，叫他在我抬尾转向时按住油门。等我回到自己的座舱，便叫他松手，推开油门起飞。我们前进了约五十码，他突然意识到飞机在动，而他要抓的那个把手不在该在的地方。显然他什么都忘了，只记得那根油门，便拼命地死死把它拉回到了关闭位置。好在我们走得还不算远，来得及在抵达场地另一头之前停下，唯一损失的只是沿崎岖地面滑回起点的那点时间。不过，下一次起飞之前，我把关于那根油门的嘱咐说得再明白不过了。
 
 ===Original===
 I had promised to give this negro a stunt ride yet I had never had any instruction in aerobatics. I had, however, been in a plane with Bahl during two loops and one tailspin. I had also been carefully instructed in the art of looping by Reese who, forgetting that I was not flying a Hisso standard with twice the power of my Jenny, advised me that it was not necessary to dive excessively before a loop but rather to fly along with the motor full on until the plane gathered speed, then to start the loop from a level flying position.
 
 ===Chinese===
-我答应过给这位黑人做一次特技飞行，可我从未受过任何特技训练。不过，我随巴尔坐飞机经历过两个筋斗和一次螺旋俯冲，还得到过里斯的悉心指点，学过筋斗的门道——他忘了我开的不是功率比"珍妮"大一倍的"希索"标准式（Hisso standard），告诫我做筋斗前不必俯冲过猛，只需开着全油门平飞，待飞机攒足速度，再从平飞姿态进入筋斗。
+
+我答应过给这位黑人做一次特技飞行，可我从未受过任何特技训练。不过，我随巴尔坐飞机经历过两个筋斗和一次螺旋俯冲，还得到过里斯的悉心指点，学过筋斗的门道——他忘了我开的不是功率比“珍妮”大一倍的“希索”标准式（Hisso standard），告诫我做筋斗前不必俯冲过猛，只需开着全油门平飞，待飞机攒足速度，再从平飞姿态进入筋斗。
 
 ===Original===
 I climbed up to three thousand feet and started in to fulfill my agreement by doing a few airsplashes, steep spirals and dives. With the first deviation from straight flight my passenger had his head down on the floor of the cockpit but continued to wave the red handkerchief with one hand while he was holding on to everything available with the other, although he was held in securely with the safety belt.
@@ -757,7 +792,8 @@ Finally, remembering my ground instructions, I leveled the plane off and with wi
 The Negro meanwhile decided that the "flip flops" were over and poked his head over the side of the cockpit looking for mother earth. At that instant we whipped. The ship gathered speed as it slid backwards towards the ground, the air caught the tail surfaces, jerked them around past the heavier nose and we were in a vertical dive; again in full control, but with no red handkerchief waving over the cockpit. I tried another loop in the same manner but just before reaching the stalling point in the next one I kicked the ship over on one wing and evaded a whipstall. After the second failure I decided that there must be something wrong with my method of looping and gave up any further attempt for that afternoon. But it was not until we were almost touching the ground that the bandana again appeared above the cowling.
 
 ===Chinese===
-那名黑人此时断定"翻跟头"已经结束，把脑袋探出座舱舷边寻找大地母亲。就在那一瞬，我们甩坠了。飞机倒退着向地面滑落、越滑越快，气流兜住尾翼面，把它们猛地甩过较重的机头，我们随即进入了垂直俯冲；操纵又完全有效了，只是座舱上再也不见那块挥舞的红手帕。我以同样的方式又试了一个筋斗，但快到失速点时，我一脚把飞机蹬向一侧机翼，躲开了鞭式失速。两度失败之后，我认定自己做筋斗的方法必有差池，那天下午便放弃了进一步尝试。可是直到我们几乎要擦到地面，那块印花大手帕才重新出现在整流罩上方。
+
+那名黑人此时断定“翻跟头”已经结束，把脑袋探出座舱舷边寻找大地母亲。就在那一瞬，我们甩坠了。飞机倒退着向地面滑落、越滑越快，气流兜住尾翼面，把它们猛地甩过较重的机头，我们随即进入了垂直俯冲；操纵又完全有效了，只是座舱上再也不见那块挥舞的红手帕。我以同样的方式又试了一个筋斗，但快到失速点时，我一脚把飞机蹬向一侧机翼，躲开了鞭式失速。两度失败之后，我认定自己做筋斗的方法必有差池，那天下午便放弃了进一步尝试。可是直到我们几乎要擦到地面，那块印花大手帕才重新出现在整流罩上方。
 
 ===Original===
 I remained in Maben for two weeks carrying over sixty passengers in all or about three hundred dollars worth. People flocked in from all over the surrounding country, some travelling for fifteen miles in oxcarts just to see the plane fly.
@@ -775,7 +811,8 @@ One old negro woman came up and asked—
 "Boss! How much you all charge foah take me up to Heaben and leave me dah?"
 
 ===Chinese===
-"老板！你们要收多少钱，才肯把我带上天堂、把我撂在那儿呀？"
+
+“老板！你们要收多少钱，才肯把我带上天堂、把我撂在那儿呀？”
 
 ===Original===
 I could have carried many more passengers but it rained nearly every day and each flight rutted the field badly. When I landed it was necessary to pass over a soft spot between two hillsides, and before taking off I had to taxi back over this soft place on the way to the far corner of the field. During the last few days several men were required on each wing to push the plane through the mud to the hillside beyond. Another difficulty was that the old black wartime rubber shock absorber cord had deteriorated to such an extent that I replaced it with hemp rope and taxiing over the harder parts of the field was a very rough procedure, especially since the ground had been plowed in years gone by and allowed to grow sod without being harrowed.
@@ -873,7 +910,8 @@ Later in the evening after the ship was again securely staked to the ground and 
 The next morning I was again heading towards Texas against a strong westerly wind which retarded the speed of the Jenny so greatly that even with my double fuel capacity it was necessary to land at Farmerville, Louisiana, to replenish my supply. From there I flew to Texarkana and landed between the stumps of the 1923 airport.
 
 ===Chinese===
-第二天早晨，我再次朝得克萨斯飞去，顶着强劲的西风。顶风大大拖慢了"珍妮"的速度，以致尽管我备了双倍燃油，仍不得不在路易斯安那州的法默维尔（Farmerville）降落补给。从那里我飞到特克萨卡纳，降落在1923年那座机场的树桩之间。
+
+第二天早晨，我再次朝得克萨斯飞去，顶着强劲的西风。顶风大大拖慢了“珍妮”的速度，以致尽管我备了双倍燃油，仍不得不在路易斯安那州的法默维尔（Farmerville）降落补给。从那里我飞到特克萨卡纳，降落在1923年那座机场的树桩之间。
 
 ===Original===
 On the following morning I left Texarkana with a strong tail wind and after crossing the western end of the Ozark mountains, landed near a small town in north eastern Oklahoma where I took on a fresh supply of fuel and again headed north towards Lincoln, Nebraska.
@@ -903,13 +941,15 @@ I tied the corners of this hammock to the upper strut fittings and crawled into 
 When I arrived over Lincoln the next day I circled over the Lincoln Standard factory, and after landing on the old flying field south of town, waited for the car which was sent out to bring in visiting airmen.
 
 ===Chinese===
-第二天飞临林肯市上空时，我绕着"林肯·标准式"工厂盘旋了一圈，降落在城南的老飞行场，等候机场派来接飞行来客的汽车。
+
+第二天飞临林肯市上空时，我绕着“林肯·标准式”工厂盘旋了一圈，降落在城南的老飞行场，等候机场派来接飞行来客的汽车。
 
 ===Original===
 The remainder of the day was spent in "ground flying" with my friends in the factory. We had not been together for seven months and the usual exchange of experiences was necessary.
 
 ===Chinese===
-当天余下的时间都用来和厂里的朋友们"地面飞行"。我们已七个月未见，照例需要好好交换一番各自的经历。
+
+当天余下的时间都用来和厂里的朋友们“地面飞行”。我们已七个月未见，照例需要好好交换一番各自的经历。
 
 ===Original===
 I soon learned that Bud Gurney had made a parachute for himself and was intending to test it by the simple method of going up to an altitude of fifteen hundred or two thousand feet and cutting loose from the plane. If the chute opened it was successful.
@@ -927,7 +967,8 @@ After a great deal of persuasion I prevailed upon him to let me take him up in m
 The tanks had just been filled with fuel but I had unlimited confidence in my Jenny and we lashed the parachute and a sandbag on the right wing. Bud, who weighed one hundred and sixty-five pounds himself, climbed into the front cockpit and we started to take off with a total load of about six hundred pounds, to say nothing of the resistance of the parachute and sandbag which were directly in the slipstream from the propeller.
 
 ===Chinese===
-油箱刚刚加满，而我对我的"珍妮"怀有无穷的信心。我们把降落伞和沙袋捆在右翼上。巴德本人体重一百六十五磅，他爬进前座舱后，我们带着约六百磅的总载荷开始起飞——这还没算正处在螺旋桨滑流之中的降落伞和沙袋的阻力。
+
+油箱刚刚加满，而我对我的“珍妮”怀有无穷的信心。我们把降落伞和沙袋捆在右翼上。巴德本人体重一百六十五磅，他爬进前座舱后，我们带着约六百磅的总载荷开始起飞——这还没算正处在螺旋桨滑流之中的降落伞和沙袋的阻力。
 
 ===Original===
 Even with this load we cleared the nearest obstacle by a safe margin and finally attained an altitude of about two hundred feet. Then we were caught by a descending current of air which carried the plane down to within ten feet of the ground, and try as I would I could not get any higher. A wooded hill was directly in front, and to avoid striking the trees I turned down wind. A railroad trestle was then in front of us and we stalled over it by inches. For five minutes we dodged hills, trees, and houses. I signaled Bud to cut the sandbag, but when he started to climb out of the cockpit to reach it, the added resistance brought the plane down still lower. Then in front of us appeared a row of trees, much higher than the rest, which I knew it would not be possible to get over. We were then passing over a grain field and I cut the gun and landed down wind. The grain was high enough to keep the ship from rolling far and we unloaded the sandbag before taking off again. With the weight of the bag and its resistance gone, we had no trouble in getting out of the grain and back to the flying field.
@@ -981,7 +1022,8 @@ The next morning was overcast with local showers which were visible in every dir
 I found Shakopee covered by a cloudburst and in flying around waiting for the storm to pass so that I could land I got into a heavy shower near Savage. One of the cylinders cut out, and I was circling preparatory to landing in a clover field when two more stopped firing. I was flying at less than a two hundred foot altitude and loosing that rapidly. It was necessary to land immediately but the only choice of landing places lay between a swamp and high trees. I took the swamp and cut the throttle. When the wheels touched earth they rolled about twenty feet, sank into the spreader bar and we nosed over.
 
 ===Chinese===
-我发现沙科皮正被一场倾盆暴雨罩住，只得盘旋等候雨过天晴再行降落，却在萨维奇（Savage）附近闯进了一场大雨。一个汽缸熄了火，我正盘旋准备降落在一片三叶草地上，又有两个汽缸停止了工作。我的飞行高度不足二百英尺，而且还在急剧丧失。必须立即降落，可可供选择的落点不是沼泽便是大树。我选了沼泽，收了油门。机轮触地后滚了约二十英尺便陷了下去，撑杆插进地里，我们机头朝前翻了过去。
+
+我发现沙科皮正被一场倾盆暴雨罩住，只得盘旋等候雨过天晴再行降落，却在萨维奇（Savage）附近闯进了一场大雨。一个汽缸熄了火，我正盘旋准备降落在一片三叶草地上，又有两个汽缸停止了工作。我的飞行高度不足二百英尺，而且还在急剧丧失。必须立即降落，可选择的落点不是沼泽便是大树。我选了沼泽，收了油门。机轮触地后滚了约二十英尺便陷了下去，撑杆插进地里，我们机头朝前翻了过去。
 
 ===Original===
 The rudder did not quite touch the swamp grass and the plane stopped after passing through three-quarters of a semicircle, with the radiator cap and top wing resting on the ground. I was hanging on the safety belt but when I tried to open the clasp with one hand, holding on with the other to keep from falling out on my head, I found it to be jammed. After several futile attempts to open it I reverted to the two strap buckles at the end of the belt to release myself from the cockpit.
@@ -1017,7 +1059,8 @@ The farmer had seen the plane pass over in the rain and was on his way down towa
 Meanwhile it seems that two boys had seen me land, and when I did not emerge from the cockpit immediately, had run to Savage with the news that "an aviator had landed upside down in the swamp" and that they had "gone up and felt of his neck and that it was stiff and he was stone dead."
 
 ===Chinese===
-与此同时，似乎有两个男孩看见了我降落，见我没有立刻从座舱里出来，便一路跑到萨维奇报信，说"一个飞行员倒栽在沼泽里"，还说他们"上前摸过他的脖子，已经硬了，人死透了"。
+
+与此同时，似乎有两个男孩看见了我降落，见我没有立刻从座舱里出来，便一路跑到萨维奇报信，说“一个飞行员倒栽在沼泽里”，还说他们“上前摸过他的脖子，已经硬了，人死透了”。
 
 ===Original===
 I had flown over the town in the rain only a few minutes before, and as in those days it was not difficult for anyone to believe anything about an airplane, the town promptly locked its doors and came crawling and wading through the swamp. The older inhabitants followed the railroad track around its edge and by the time I returned with the farmer and a rope there were enough townspeople to solve my problem by carrying the ship back onto solid ground.
@@ -1047,7 +1090,8 @@ The next edition of one of the Minneapolis papers carried the following item whi
 After reading this and similar accounts of equally minor accidents of flight, it is little wonder that the average man would far rather watch someone else fly and read of the narrow escapes from death when some pilot has had a forced landing or a blowout, than to ride himself. Even in the postwar days of now obsolete equipment, nearly all of the serious accidents were caused by inexperienced pilots who were then allowed to fly or to attempt to fly—without license or restriction about anything they could coax into the air—and to carry anyone who might be beguiled into riding with them.
 
 ===Chinese===
-读过这篇以及诸如此类同样轻描淡写的事故报道，也就难怪普通人宁可看别人飞行、读飞行员迫降或爆胎时死里逃生的故事，也不肯亲自上天一试。即便在装备已然落伍的战后岁月，几乎全部重大事故也都是由那些当时被允许飞行或企图飞行的人造成的——他们无照无约束，凡能哄上天的东西都敢飞——还捎带任何可能被哄上飞机同乘的人。
+
+读过这篇以及诸如此类关于同样轻微飞行事故的报道，也就难怪普通人宁可看别人飞行、读飞行员迫降或爆胎时死里逃生的故事，也不肯亲自上天一试。即便在装备已然落伍的战后岁月，几乎全部重大事故也都是由那些当时被允许飞行或企图飞行的人造成的——他们无照无约束，凡能哄上天的东西都敢飞——还捎带任何可能被哄上飞机同乘的人。
 
 ===Original===
 My next move was to wire to Little Falls for a propeller which Wyche had expressed from Americus and two days later joined my father in his campaign at Marshall.
@@ -1071,7 +1115,8 @@ After the campaign was over I spent the remainder of the summer barnstorming thr
 We had been together constantly up to the start of my flying career and had both looked forward to flying around together. Consequently when the opportunity presented itself I wired her to meet me at Janesville.
 
 ===Chinese===
-在我开始飞行生涯之前，我们母子始终相伴，也都盼着能一起飞来飞去。因此机会一来，我便拍电报销她到简斯维尔与我会合。
+
+在我开始飞行生涯之前，我们母子始终相伴，也都盼着能一起飞来飞去。因此机会一来，我便拍电报请她到简斯维尔与我会合。
 
 ===Original===
 My mother enjoyed flying from the first and has made a number of flights with me; including a round trip between Chicago and St. Louis in the mail compartment of my plane.
@@ -1095,7 +1140,8 @@ One evening while I was waiting for chance passengers at a field in southern Min
 I had always wanted to fly modern and powerful planes. Ever since I had watched a group of fourteen De Havilands with their four hundred horsepower Liberty motors come into the field at Lincoln in my flying school days, I had longed to fly one of them. The Army offered the only opportunity, for there were no Liberty engines flying around barnstorming. Consequently at the hotel that night I wrote my letter to the Chief of Air Service, and a few days later when I received my next mail forwarded from Minneapolis, a letter from Washington with the enrollment blanks was included. The letter informed me that a candidate must be between twenty and twenty-seven years of age inclusive, unmarried, of good physical condition, and must have a high school education or its equivalent.
 
 ===Chinese===
-我一直渴望驾驶现代化的大功率飞机。早在飞行学校时代，我目睹十四架德·哈维兰（De Haviland）带着四百马力的"自由"式发动机飞进林肯机场，就渴望能驾一驾那样的飞机。只有军队提供这种机会，因为特技巡飞的行当里可没有装"自由"式发动机的飞机在飞。于是当晚在旅馆里，我给航空队长官写了信。几天后，下一批邮件从明尼阿波利斯转来，其中就有华盛顿寄来的附报名表的复函。信中告知：报考者须年在二十至二十七岁之间（含），未婚，体格良好，并须具有高中或同等学历。
+
+我一直渴望驾驶现代化的大功率飞机。早在飞行学校时代，我目睹十四架德·哈维兰（De Haviland）带着四百马力的“自由”式发动机飞进林肯机场，就渴望能驾一驾那样的飞机。只有军队提供这种机会，因为特技巡飞的行当里可没有装“自由”式发动机的飞机在飞。于是当晚在旅馆里，我给航空队长官写了信。几天后，下一批邮件从明尼阿波利斯转来，其中就有华盛顿寄来的附报名表的复函。信中告知：报考者须年在二十至二十七岁之间（含），未婚，体格良好，并须具有高中或同等学历。
 
 ===Original===
 I completed and returned the forms, and a short time later received another message authorizing me to appear before an examining board at Chanute Field, Rantoul, Illinois, in January, 1924.
@@ -1131,13 +1177,15 @@ A large number of my old friends were attending the races and soon after landing
 In the evening, after the races were over for the day, I carried a few passengers and looked over the different types of planes. I would have given the summer's barnstorming profits gladly in return for authority to fly some of the newer types, and I determined to let nothing interfere with my chance of being appointed a Flying Cadet in the Army. This appeared to be my only opportunity to fly planes which would roar up into the sky when they were pointed in that direction, instead of having to be wished up over low trees at the end of a landing field.
 
 ===Chinese===
-傍晚，当天赛程结束后，我载了几位乘客，顺便把各式飞机端详了个遍。只要获准驾驶几种新式飞机，我甘愿拿整个夏天特技巡飞的利润去换。我下定决心，绝不让任何事情妨碍我当上陆军飞行学员的机会。这似乎是我唯一的机会，去驾驶那种机头朝上便能咆哮着直冲云霄的飞机，而不用在降落场尽头对着低矮的树丛"祈祷着"蹭上天去。
+
+傍晚，当天赛程结束后，我载了几位乘客，顺便把各式飞机端详了个遍。只要获准驾驶几种新式飞机，我甘愿拿整个夏天特技巡飞的利润去换。我下定决心，绝不让任何事情妨碍我当上陆军飞行学员的机会。这似乎是我唯一的机会，去驾驶那种机头朝上便能咆哮着直冲云霄的飞机，而不用在降落场尽头对着低矮的树丛“祈祷着”蹭上天去。
 
 ===Original===
 When I went to St. Louis it was with the expectation of pressing on still farther south when the races were over, but with Bud's assistance I sold my Jenny to his friend, flying instruction included. Marvin Northrop who had flown a Standard down from Minneapolis had sold his ship in St. Louis also; together with a course in flying. Since it was necessary for him to return home immediately, I agreed to instruct his student while mine was learning on the Jenny.
 
 ===Chinese===
-来圣路易斯时，我本打算赛期一结束就继续南飞，但在巴德撮合下，我把"珍妮"连同一套飞行教学卖给了他的朋友。从明尼阿波利斯驾"标准式"南来的马文·诺思罗普（Marvin Northrop）也在圣路易斯卖掉了他的飞机，同样连带飞行课程。由于他必须立即返乡，我便答应替他带学员，而我自己的学员正好用那架"珍妮"练手。
+
+来圣路易斯时，我本打算赛期一结束就继续南飞，但在巴德撮合下，我把“珍妮”连同一套飞行教学卖给了他的朋友。从明尼阿波利斯驾“标准式”南来的马文·诺思罗普（Marvin Northrop）也在圣路易斯卖掉了他的飞机，同样连带飞行课程。由于他必须立即返乡，我便答应替他带学员，而我自己的学员正好用那架“珍妮”练手。
 
 ===Original===
 I had promised to carry Bud for his last jump, and towards evening on the final day of the races he packed his two chutes and tied them together with the only rope he could find. It was rather old but we decided that it would hold and if it did not the only consequence would be a little longer fall before the second chute opened.
@@ -1149,7 +1197,8 @@ I had promised to carry Bud for his last jump, and towards evening on the final 
 I coaxed the old Jenny up to seventeen hundred feet and as we passed to the windward of the field Bud cut loose. The first chute opened at once, but in opening, the strain on the old rope was too great and it snapped releasing the second chute which fell another two hundred feet before opening.
 
 ===Chinese===
-我把老"珍妮"好话说尽，哄到一千七百英尺，我们从场地的上风侧飞过时，巴德纵身脱钩。第一具伞应声张开，可就在张开的当口，旧绳子吃不住劲，绷断了，第二具伞脱开，又坠了二百英尺才张开。
+
+我把老“珍妮”好话说尽，哄到一千七百英尺，我们从场地的上风侧飞过时，巴德纵身脱钩。第一具伞应声张开，可就在张开的当口，旧绳子吃不住劲，绷断了，第二具伞脱开，又坠了二百英尺才张开。
 
 ===Original===
 Planes were circling all around the parachute and flying in every direction without apparent regard for one another. The air was kept in constant motion by their propellers, and the chute swung from side to side in the rough currents with the result that Bud broke an arm as he landed among the crowd on the side of a ditch. This was the only accident in which anyone was injured during the entire meet.
@@ -1169,7 +1218,8 @@ For the next few weeks I instructed my two students and made a short barnstormin
 When the period of instruction was completed I flew the old Jenny up to my student's home in Iowa and, after watching him make a few solo flights from his home field, I left on a train for Lincoln. My last sight of the old Jenny was as it passed two hundred feet over the station near the center of town—and my parting instruction had been to keep a safe gliding angle when over the city and under no circumstances to come below fifteen hundred feet.
 
 ===Chinese===
-教学期一结束，我就把那架老"珍妮"飞到艾奥瓦我学员的家，看着他自家的场子上作了几个单飞之后，我便乘火车去林肯市。我最后一眼看到那架老"珍妮"，是它从镇中心附近的车站上空两百英尺处掠过——而我临别的叮嘱是：在城市上空要保持安全的滑翔角，无论如何不得低于一千五百英尺。
+
+教学期一结束，我就把那架老“珍妮”飞到艾奥瓦我学员的家，看着他在自家的场子上作了几个单飞之后，我便乘火车去林肯市。我最后一眼看到那架老“珍妮”，是它从镇中心附近的车站上空两百英尺处掠过——而我临别的叮嘱是：在城市上空要保持安全的滑翔角，无论如何不得低于一千五百英尺。
 
 ===Original===
 I went to Lincoln to get an S.V.A., which is a two-place Italian pursuit plane, and fly it back to St. Louis. But on arriving I learned that it was in the old Pulitzer Field near Omaha and in questionable condition. It was reported that some cows had eaten all the fabric off the rudder. Cows and mules are fond of the fabric covering, and it is not uncommon to hear of a plane being completely stripped by these animals in a few minutes. On the other hand, I have left a machine unguarded in the same pasture with cattle for days without having them touch it. And during the two weeks I spent at Maben, Mississippi, there had been a number of mules in the same pasture with my ship yet they apparently never came near it.
@@ -1205,7 +1255,8 @@ I passed the month of December barnstorming in Illinois, and in January went to 
 On one occasion while at Lambert Field I had made a short flight into the Ozark foothills with Leon Klink, an automobile dealer who had bought a Canuck that fall and was just learning to fly it. After I returned from Chanute Field and was waiting for the results of my examinations, we decided to make a pleasure flight through the south, barnstorming only enough to make current expenses, if possible. Klink wanted to learn to fly, and at the same time take a vacation, while my only objective was to keep flying and at the same time be ready to enter the next class at Brooks Field which commenced in March, providing my examinations had been passed satisfactorily.
 
 ===Chinese===
-在兰伯特机场时，我曾与利昂·克林克（Leon Klink）作过一次短途飞行，飞到奥扎克山麓。克林克是个汽车商人，那年秋天买了一架"加拿大佬"式（Canuck），刚开始学飞。从沙努特机场回来等待考试结果期间，我们决定作一次穿越南方的逍遥飞行，如果可能，只接特技巡飞的活儿挣够日常开销。克林克想学飞行，同时度个假；而我唯一的目标是不间断地飞行，同时准备进布鲁克斯机场三月开课的下一期学员班——前提是我的考试顺利通过。
+
+在兰伯特机场时，我曾与利昂·克林克（Leon Klink）作过一次短途飞行，飞到奥扎克山麓。克林克是个汽车商人，那年秋天买了一架“加拿大佬”式（Canuck），刚开始学飞。从沙努特机场回来等待考试结果期间，我们决定作一次穿越南方的逍遥飞行，如果可能，只接特技巡飞的活儿挣够日常开销。克林克想学飞行，同时度个假；而我唯一的目标是不间断地飞行，同时准备进布鲁克斯机场三月开课的下一期学员班——前提是我的考试顺利通过。
 
 ===Original===
 Accordingly on the twenty-third of January we took off from Lambert Field in five below zero weather and headed for the Sunny South.
@@ -1223,7 +1274,8 @@ Our first stop was at Perryville, Missouri, where we visited with some of Klink'
 I picked out a hayfield a little further from town, which appeared to be a little more solid than the first, and landed. By that time it was too late to make another hop before dusk, and as even the new field was too soft to make it advisable to carry any passengers, we left the Canuck tied to a fence and went into Hickman for the night.
 
 ===Chinese===
-我挑了块离镇稍远的干草地，看上去比第一块结实些，降了下去。那时天色已晚，来不及在黄昏前再飞一趟；而新场地也还是太软，不宜载客，我们便把"加拿大佬"拴在栅栏上，进希克曼镇过夜。
+
+我挑了块离镇稍远的干草地，看上去比第一块结实些，降了下去。那时天色已晚，来不及在黄昏前再飞一趟；而新场地也还是太软，不宜载客，我们便把“加拿大佬”拴在栅栏上，进希克曼镇过夜。
 
 ===Original===
 The first effort to take off the following morning was unsuccessful, also the second. We could not gain a speed of over five miles an hour over the soft ground. Finally, with the assistance of several men pushing on each wing, we got the ship to the top of a gentle rise which gave us enough of a start to take off without serious difficulty. We stopped once in Tennessee for fuel; then at Friar Point, Mississippi, where we landed in an old cotton field and tied down for the night.
@@ -1235,13 +1287,15 @@ The first effort to take off the following morning was unsuccessful, also the se
 The Canuck had only one fuel tank with a capacity of twenty-three gallons or enough to last for two and a half hours. By leaving half an hour for locating a landing field, which was quite difficult at times, we had enough gasoline remaining for about one hundred and twenty-five miles in still air. If we were bucking a head wind it would be just that much less.
 
 ===Chinese===
-"加拿大佬"只有一个油箱，容量二十三加仑，够飞两个半小时。留出半小时寻找降落场地——这件事有时相当不易——剩下的汽油在无风时约够飞一百二十五英里。若是顶着逆风，航程便相应再打折扣。
+
+“加拿大佬”只有一个油箱，容量二十三加仑，够飞两个半小时。留出半小时寻找降落场地——这件事有时相当不易——剩下的汽油在无风时约够飞一百二十五英里。若是顶着逆风，航程便相应再打折扣。
 
 ===Original===
 We spent the night with one of the plantation hands near the field and the next day in seeing the country and carrying a handful of passengers. In the evening we visited a "hanted" house with a party of the younger residents but were unable to find any "hants."
 
 ===Chinese===
-我们在田边一名种植园雇工家里过了夜，第二天看看乡景、载上几名乘客。晚上，我们同当地一群年轻人去探访一栋"闹鬼"的房子，却连个鬼影子也没找着。
+
+我们在田边一名种植园雇工家里过了夜，第二天看看乡景、载上几名乘客。晚上，我们同当地一群年轻人去探访一栋“闹鬼”的房子，却连个鬼影子也没找着。
 
 ===Original===
 Our next stop was at Hollandale, then Vicksburg, where we landed in a little field six miles north of town by slipping in down the side of a small mountain and ground-looping before striking a stump. After a day seeing Vicksburg we flew to Clinton where the passenger trade was quite lively and another day passed making sightseeing flights.
@@ -1295,7 +1349,8 @@ When we were not working on the ship we made several trips to the old Spanish fo
 In all we spent about a week repairing the plane and when it was ready to fly once more I tested it with an Irving parachute borrowed from one of the officers of the station. That was the first service type of chute I had ever worn and I experienced the unique feeling of not caring particularly whether the ship held together during the tests or not. I put that Canuck through maneuvers which I would never have dreamed of doing with it before, yet with the confidence of absolute safety.
 
 ===Chinese===
-修这架飞机前后花了约一个星期。等它重新可以飞行时，我借了站上一名军官的一具欧文座式降落伞（Irving）作试验。那是我头一回穿上军用型降落伞，体验到一种奇特的心情：试飞中飞机散不散架，我并不特别在意。我让那架"加拿大佬"做遍了从前做梦也不敢对它做的机动，心里却怀着绝对的安全感。
+
+修这架飞机前后花了约一个星期。等它重新可以飞行时，我借了站上一名军官的一具欧文座式降落伞（Irving）作试验。那是我头一回穿上军用型降落伞，体验到一种奇特的心情：试飞中飞机散不散架，我并不特别在意。我让那架“加拿大佬”做遍了从前做梦也不敢对它做的机动，心里却怀着绝对的安全感。
 
 ===Original===
 The advent of the service parachute was a tremendous step forward in the advance of aviation. It gave the test pilot a safe means of escape in most cases when all else had failed. It permitted formations to fly closer in comparative safety and in short allowed flyers to learn more about their planes than ever before. All this contributed to the ever-increasing knowledge of practical flying which makes possible the safety of present air commerce.
@@ -1313,7 +1368,8 @@ The airplane parachute has developed with the rapidity of the planes themselves.
 The test flight over, we lashed a five gallon can of gasoline on each wing and followed along the Gulf of Mexico to Pascagoula, Mississippi. There was a small crack halfway down the back of the Canuck's gasoline tank and when the gas no longer oozed out through the crack we knew that the tank was half empty. By carrying the two gas cans we obtained an extra hour's cruising range, and when the main tank became low I would pour their contents into it through a short length of steam hose. In this way we expected to make longer flights between landing fields and partially make up for the time lost at Pensacola.
 
 ===Chinese===
-试验飞行结束后，我们在每侧机翼上各绑一只五加仑汽油桶，沿墨西哥湾飞往密西西比州帕斯卡古拉（Pascagoula）。"加拿大佬"油箱背面半腰有一道小裂缝，等汽油不再从裂缝里渗出来，我们就知道油箱用空一半了。带上这两只油桶，我们多出一小时的巡航里程；主油箱一少，我就用一截短蒸汽软管把桶里的油灌进去。这样我们指望在降落场之间飞更远的距离，多少补回在彭萨科拉损失的时间。
+
+试验飞行结束后，我们在每侧机翼上各绑一只五加仑汽油桶，沿墨西哥湾飞往密西西比州帕斯卡古拉（Pascagoula）。“加拿大佬”油箱背面半腰有一道小裂缝，等汽油不再从裂缝里渗出来，我们就知道油箱用空一半了。带上这两只油桶，我们多出一小时的巡航里程；主油箱一少，我就用一截短蒸汽软管把桶里的油灌进去。这样我们指望在降落场之间飞更远的距离，多少补回在彭萨科拉损失的时间。
 
 ===Original===
 From Pascagoula we went to New Orleans, landing in the race track north of the city. Then to Lake Charles and from there to Rice Field at Houston, Texas. At Rice Field we installed three fuel tanks under the top wing and center section, which gave us twenty-seven gallons extra capacity, or, in addition to the five gallon cans lashed on the wings, a cruising range of about four hundred miles.
@@ -1355,7 +1411,8 @@ We had no more trouble in attaining several hundred feet of altitude with the le
 Sometime later we came to the West Nueces River and, mistaking it for the Rio Grande, turned north. We had been cutting across country but had hardly flown long enough to have reached the Rio Grande. The Rio Grande was the only river, according to my map, with a railroad running along the northeast bank. We followed the West Nueces to Camp Wood where the rails ended. By that time I knew that the map was in error and we were on the wrong course, but as there was insufficient fuel remaining to warrant our cutting across the mountains to the west, we landed in a small sheep pasture near Barksdale. This pasture was not large enough for us both to take off together so I flew the ship over to Camp Wood alone and landed in the town square. With the wind blowing from the right direction, and by taking off under two telephone lines and over one road, the square afforded a long enough runway, provided the wind was blowing from the proper direction.
 
 ===Chinese===
-过了一阵，我们来到西纽埃西斯河（West Nueces River），错把它当成格兰德河（Rio Grande），便转向北飞。我们一路斜穿旷野，其实并没飞到足以抵达格兰德河的时间。按我的地图，格兰德河是唯一一条东北岸沿河铺着铁路的河。我们顺着西纽埃西斯河飞到坎普伍德（Camp Wood），铁轨到那里就到了头。那时我已明白地图有误、我们飞错了方向，但剩余的燃料不足以让我们冒险向西横穿群山，便降落在巴克斯代尔（Barksdale）附近一块小牧羊场上。这块牧场不够我们俩一起满载起飞，我便独自把飞机飞到坎普伍德，降落在镇广场上。只要风从对的方向吹，从两条电话线下方、一条道路上掠过起飞，这广场倒也提供了一条够长的跑道——当然，前提还是风得对向。
+
+过了一阵，我们来到西纽埃西斯河（West Nueces River），错把它当成格兰德河（Rio Grande），便转向北飞。我们一路斜穿旷野，其实并没飞到足以抵达格兰德河的时间。按我的地图，格兰德河是唯一一条东北岸沿河铺着铁路的河。我们顺着西纽埃西斯河飞到坎普伍德（Camp Wood），铁轨到那里就到了头。那时我已明白地图有误、我们飞错了方向，但剩余的燃料不足以让我们冒险向西横穿群山，便降落在巴克斯代尔（Barksdale）附近一块小牧羊场上。这块牧场不够我们俩一起满载起飞，我便独自把飞机飞到坎普伍德，降落在镇广场上。只要风从对的方向吹，从两条电话线下方穿出、越过一条道路起飞，这广场倒也提供了一条够长的跑道——当然，前提还是风得对向。
 
 ===Original===
 The next day conditions were ideal but Klink wanted to go to a dance that evening, and the day after, the wind was blowing from the opposite direction. Our remaining time was passing rapidly and we were both anxious to get to California before my return to Brooks Field. If we could get the plane to a larger field six miles south of Camp Wood we would have room to take off with a full load of gasoline.
@@ -1379,13 +1436,15 @@ The merchant and his son thought that an earthquake was in progress and came run
 The greatest damage to the plane was a broken propeller, although from that time on it always carried left rudder. We wired for a new propeller and a can of dope from Houston and in a few days were hedgehopping the mountain tops in true Canuck fashion on our way west.
 
 ===Chinese===
-飞机最大的损失是一支断掉的螺旋桨——虽然从那以后，它总是带着向左偏的方向舵。我们发电报到休斯敦要来新螺旋桨和一罐涂布油，几天之后，便以纯正的"加拿大佬"做派掠着山顶树梢，一路向西飞去。
+
+飞机最大的损失是一支断掉的螺旋桨——虽然从那以后，它总是带着向左偏的方向舵。我们发电报到休斯敦要来新螺旋桨和一罐涂布油，几天之后，便以纯正的“加拿大佬”做派掠着山顶树梢，一路向西飞去。
 
 ===Original===
 A Canuck, or JN-4C is nothing more or less than a Canadian Jenny and while it is lighter and performs a little better than a Jenny, it is subject to the same characteristic of being able to just miss most everything it passes over.
 
 ===Chinese===
-所谓"加拿大佬"，即JN-4C，说白了就是加拿大版"珍妮"。它比"珍妮"轻、性能略好，却同样有一样本事：从什么东西上空飞过，都总能差之毫厘地擦不着。
+
+所谓“加拿大佬”，即JN-4C，说白了就是加拿大版“珍妮”。它比“珍妮”轻、性能略好，却同样有一样本事：从什么东西上空飞过，都总能差之毫厘地擦不着。
 
 ===Original===
 We passed over the Rio Grande and cut through a corner of Mexico, then landed on one of the Army emergency fields at Pumpville and induced the section boss to sell us enough gasoline to continue our flight.
@@ -1397,13 +1456,15 @@ We passed over the Rio Grande and cut through a corner of Mexico, then landed on
 Dusk overtook us near Maxon, Texas, and we landed between the cactus and Spanish dagger west of the town, which consisted of a section house and three old box cars of the type used throughout the Southwest for housing the Mexican section hands.
 
 ===Chinese===
-暮色在得克萨斯州马克森（Maxon）附近追上了我们，我们降落在镇西的仙人掌与"西班牙匕首"刺丛之间。那镇子统共只有一栋工段房和三节旧棚车——就是西南各地用来安置墨西哥养路工的那种棚车。
+
+暮色在得克萨斯州马克森（Maxon）附近追上了我们，我们降落在镇西的仙人掌与“西班牙匕首”刺丛之间。那镇子统共只有一栋工段房和三节旧棚车——就是西南各地用来安置墨西哥养路工的那种棚车。
 
 ===Original===
 The section boss was living alone. He was soon to be relieved and stationed in some more populated locality. We spent the night with him and in the morning cleared a runway for the ship. Maxon was quite a distance above sea level and as the air was less dense, an airplane required a longer distance to take off in. There was a small mountain on the east end of the field and the land sloped upwards towards the west. We worked until midday cutting sagebrush and cactus. There was a light breeze from the west and the air was hot and rough. After using three-quarters of the runway the Canuck rose about four feet above the ground but stopped there, and when the end of the runway was passed the wings and landing gear scraped along on the sagebrush. As soon as we picked up a little extra flying speed, another clump of sagebrush would slow the ship down again until, after we had gone about two hundred yards, a large Spanish dagger plant passed through the front spar of the lower left wing. After being cut off by the internal brace wires, it remained firmly planted in the center of the outer bay. We landed immediately and found the plane to be undamaged except for a fourteen inch gap in the spar and a number of rips in the wing fabric.
 
 ===Chinese===
-工段长独自一人住着，不久就要换防，调往人烟稠密些的地方。我们在他那儿过了一夜，早晨为飞机清出一条跑道。马克森海拔相当高，空气稀薄，飞机起飞需要更长的滑跑。场地东头有座小山，地势向西抬升。我们砍山艾和仙人掌一直干到正午。西边吹着微风，空气又热又颠。跑道用掉四分之三时，"加拿大佬"离地约四英尺，却停在了那儿；跑完跑道尽头，机翼和起落架只好擦着山艾丛往前蹭。刚多攒起一点速度，又是一丛山艾把飞机拖慢；这样跑了约两百码后，一大棵"西班牙匕首"穿透了左下翼前梁。它的上半截被翼内张线削断，剩下的牢牢插在外侧翼段的正中。我们立刻降落查看，发现飞机除了翼梁上一道十四英寸的豁口和几处蒙皮撕裂外，并无大碍。
+
+工段长独自一人住着，不久就要换防，调往人烟稠密些的地方。我们在他那儿过了一夜，早晨为飞机清出一条跑道。马克森海拔相当高，空气稀薄，飞机起飞需要更长的滑跑。场地东头有座小山，地势向西抬升。我们砍山艾和仙人掌一直干到正午。西边吹着微风，空气又热又颠。跑道用掉四分之三时，“加拿大佬”离地约四英尺，却停在了那儿；跑完跑道尽头，机翼和起落架只好擦着山艾丛往前蹭。刚多攒起一点速度，又是一丛山艾把飞机拖慢；这样跑了约两百码后，一大棵“西班牙匕首”穿透了左下翼前梁。它的上半截被翼内张线削断，剩下的牢牢插在外侧翼段的正中。我们立刻降落查看，发现飞机除了翼梁上一道十四英寸的豁口和几处蒙皮撕裂外，并无大碍。
 
 ===Original===
 The engineer on a passing freight train had seen us go down and stopped long enough for Klink to climb on board. It was agreed that Klink would go to the nearest place where he could get the material to make repairs, while I remained with the plane. We were thirty-two miles from the nearest store and as the section boss was leaving that day for his new location, I walked a mile and a half to a ranch house, where I arranged for accommodations until we were ready to fly again.
@@ -1421,7 +1482,8 @@ Klink went all the way to El Paso before he could get any dope and wing fabric. 
 Klink returned with a can of pigmented dope, two lengths of crating board, some nails and screws, a can of glue, several balls of chalkline, and enough fabric to replace the torn wing covering. We borrowed a butcher knife, a needle and thread, and an axe from the rancher, and set in to make the Canuck airworthy once more. We hewed the crating down roughly to size, cut it into proper lengths with an old hacksaw blade from our toolkit, and finished it off with the butcher knife. In a short time we had constructed a second box splice similar to the one at Pensacola, but a few feet farther out on the spar.
 
 ===Chinese===
-克林克带回来一罐带颜料的涂布油、两块板条箱板材、一些钉子和螺钉、一罐胶水、几团粉线，还有足够更换破损翼面的一块蒙皮。我们向牧场主借了屠刀、针线和一把斧头，着手让"加拿大佬"重返蓝天。我们用斧头把板材大致劈成毛坯，用工具箱里那截旧钢锯条锯出合适的长度，再用屠刀削光。不多时，第二个箱形接梁便告成型，同彭萨科拉那个如出一辙，只是位置在翼梁上更靠外几英尺。
+
+克林克带回来一罐带颜料的涂布油、两块板条箱板材、一些钉子和螺钉、一罐胶水、几团粉线，还有足够更换破损翼面的一块蒙皮。我们向牧场主借了屠刀、针线和一把斧头，着手让“加拿大佬”重返蓝天。我们用斧头把板材大致劈成毛坯，用工具箱里那截旧钢锯条锯出合适的长度，再用屠刀削光。不多时，第二个箱形接梁便告成型，同彭萨科拉那个如出一辙，只是位置在翼梁上更靠外几英尺。
 
 ===Original===
 We had just enough dope to cover the splice, so the fabric in the outer bay was left undoped; and after we had sewed up the longer rents caused by the sagebrush, we were once more ready to take the air.
@@ -1433,7 +1495,8 @@ We had just enough dope to cover the splice, so the fabric in the outer bay was 
 It was too near the fifteenth of March to continue west, so we decided to take the Canuck back to San Antonio where we would finish off the repairs and Klink would continue on to California alone.
 
 ===Chinese===
-离三月十五日太近了，来不及再往西飞，我们便决定把"加拿大佬"飞回圣安东尼奥，在那里收完修理的尾工，然后克林克独自继续飞往加利福尼亚。
+
+离三月十五日太近了，来不及再往西飞，我们便决定把“加拿大佬”飞回圣安东尼奥，在那里收完修理的尾工，然后克林克独自继续飞往加利福尼亚。
 
 ## V Training at Brooks Field / 五 布鲁克斯机场的训练
 
@@ -1459,7 +1522,8 @@ By the time we had been in the barracks a few hours stories began circulating ar
 Rumors of "Benzine Boards" and "washouts," "academic work" and "eight-hour examinations," "one eightys" and "check pilots," "walls with ears" and "cadet etiquette"—these and a hundred other strange terms were condescendingly passed down to us by the old cadets of six months experience. Someone remarked that less than forty percent of us could expect to finish the primary training at Brooks and that probably half of those would be washed out at Kelly.
 
 ===Chinese===
-"汽油委员会"和"淘汰生"、"学业"和"八小时考试"、"一百八"和"考核飞行员"、"有耳朵的墙"和"学员礼法"——这些以及上百个陌生的字眼，被那批只有六个月资历的老学员居高临下地传授给我们。有人说到，能读完布鲁克斯初级训练的不足四成，而这些人里大概还有一半会在凯利被淘汰。
+
+“汽油委员会”和“淘汰生”、“学业”和“八小时考试”、“一百八”和“考核飞行员”、“有耳朵的墙”和“学员礼法”——这些以及上百个陌生的字眼，被那批只有六个月资历的老学员居高临下地传授给我们。有人说到，能读完布鲁克斯初级训练的不足四成，而这些人里大概还有一半会在凯利被淘汰。
 
 ===Original===
 By bed check that night we had already begun to feel the apprehension which is a part of a flying cadet's life from his first day at Brooks until he has received his pilot's wings at Kelly.
@@ -1477,7 +1541,8 @@ Our actual flying training was to begin on the first of April. Two weeks were re
 When we did have a few spare moments in the afternoon, they were usually spent in trying to "chizzle" a hop from one of the instructors on the line.
 
 ===Chinese===
-下午真有片刻闲暇时，多半都用来磨着停机线上的哪位教官，"蹭"一次飞行。
+
+下午真有片刻闲暇时，多半都用来磨着停机线上的哪位教官，“蹭”一次飞行。
 
 ===Original===
 Early one morning we were allowed to take the training ships out and push them to the line for the old cadets to fly. But when one of the planes nosed over after eight husky rookies heaved up on the hundred and fifty pound tail, it was decided to put us to work moving hydrogen cylinders for a balloon ascension.
@@ -1501,7 +1566,8 @@ The flying instruction was carried on from two stages or different sections of t
 In 1924, the Curtiss Jenny was still used by the Army for a training plane, although the 90 hp Curtiss OX-5 engines had been replaced by 150 hp Hispano-Suizas. The more modern types of planes for training were still in the experimental stage. The Jennies had been designed during the war and they were becoming obsolete, but it is doubtful whether a better training ship will ever be built, although undoubtedly the newest type is much safer. Jennies were underpowered; they were somewhat tricky and they splintered badly when they crashed hard; but when a cadet learned to fly one of them, well, he was just about capable of flying anything on wings with a reasonable degree of safety.
 
 ===Chinese===
-1924年，陆军仍用柯蒂斯"珍妮"作教练机，只是90马力的柯蒂斯 OX-5 发动机已换成了150马力的伊斯帕诺-苏莎（Hispano-Suiza）——也就是"希索"。更现代的教练机型仍处于试验阶段。"珍妮"是大战期间设计的，渐显老态，但要说还能造出更好的教练机，倒也未必；尽管最新式机型无疑安全得多。"珍妮"动力不足，脾气有点怪，摔得狠了便散成碎木片；可一个学员一旦学会了飞"珍妮"，那么，凡有翅膀的东西，他都差不多能带着几分安全把握飞起来了。
+
+1924年，陆军仍用柯蒂斯“珍妮”作教练机，只是90马力的柯蒂斯 OX-5 发动机已换成了150马力的伊斯帕诺-苏莎（Hispano-Suiza）——也就是“希索”。更现代的教练机型仍处于试验阶段。“珍妮”是大战期间设计的，渐显老态，但要说还能造出更好的教练机，倒也未必；尽管最新式机型无疑安全得多。“珍妮”动力不足，脾气有点怪，摔得狠了便散成碎木片；可一个学员一旦学会了飞“珍妮”，那么，凡有翅膀的东西，他都差不多能带着几分安全把握飞起来了。
 
 ===Original===
 I had been particularly fortunate in my assignment of an instructor. Sergeant Winston held the record for flying time in the army with about thirty-three hundred hours. He was an excellent pilot and knew how to instruct if he wanted to. When my turn came he asked me how much flying time I had had and after I told him about three hundred and twenty-five hours he turned the controls over to me with orders to take the ship around and land it. I had some difficulty in flying with my right hand. The wartime ships which I was accustomed to were built to be flown with the left, but after the Armistice it was decided to change the throttle over to the other side on the theory that the right hand was the natural one to fly with. After three landings, however, Sergeant Winston got out of the cockpit and told me to fly around for thirty minutes and try to get used to right handed piloting.
@@ -1519,7 +1585,8 @@ When we were not flying we were gathered around the stage house watching the pro
 A cadet is usually given about ten hours of dual instruction before he is allowed to solo. The instructor first takes him up and after flying around for a few minutes, allows the student to take hold of the controls to get an approximate idea of the amount and direction of movement necessary for gentle banks and turns. Then the instructor throws his hands up in the air in full view of the student—the signal that he has turned over entire control of the ship. The cadet is given the opportunity suddenly to realize that flying is not a simple operation of pulling the stick back to go up and pushing it forward to come down, but that an instinctive and synchronized movement of all controls is necessary even to keep the machine in level flight.
 
 ===Chinese===
-学员通常要接受约十小时的双座带飞才能获准单飞。教官先带他上天，飞几分钟后让学生握住操纵面，大致体会一下做柔和压坡度和转弯所需的动作量与方向。然后教官当着学生的面把双手高高举起——这是把飞机全部操纵权交出的信号。学员这才猛然认识到，飞行并非"带杆上升、推杆下降"的简单操作；哪怕只是让机器保持平飞，也需要全部操纵杆舵本能而协调的配合。
+
+学员通常要接受约十小时的双座带飞才能获准单飞。教官先带他上天，飞几分钟后让学生握住操纵面，大致体会一下做柔和压坡度和转弯所需的动作量与方向。然后教官当着学生的面把双手高高举起——这是把飞机全部操纵权交出的信号。学员这才猛然认识到，飞行并非“带杆上升、推杆下降”的简单操作；哪怕只是让机器保持平飞，也需要全部操纵杆舵本能而协调的配合。
 
 ===Original===
 For a moment after the pilot turns over the controls the plane keeps on a straight course, then the nose begins to lose its normal position on the horizon, a wing dips down, and a blast of air rushes in from one side of the cockpit. Carefully learned instructions are forgotten and the controls serve only to move the earth still farther from its proper position. All this time the instructor's hands are gripping the top of the cowling. The cadet realizes that it is up to himself in some manner to level the plane out into a normal flying position once more, not realizing for an instant that his instructor can operate the stick nearly as well with his knees as with his hand and that he has probably already saved the plane from falling into a spin several times.
@@ -1543,7 +1610,8 @@ At the end of ten hours, if the cadet is not capable of soloing he is in grave d
 At Brooks when an instructor came to the conclusion that one of his students would never master the art of flying quickly enough to keep up with the standard of the class, he turned the cadet over for a check hop with the stage commander who was always a pilot of long experience. Few cadets ever passed this check; if the stage commander believed that any cadet had been misjudged, however, he had authority to place him back on flying status for further instruction. If the commander concurred with the decision of the instructor, he recommended the cadet for a final check on headquarters stage with the chief check pilot. The decision of this officer was final and to be returned to flying after a flight with him was an occurrence seldom recorded in cadet history. After failing his final check flight a cadet was ordered to appear before a board of officers known as the "Benzine Board." If he was reporting for misconduct or academic deficiency there was still some slight hope of beating the board, but if it was for inability to fly, the decision of "washout" was a foregone conclusion.
 
 ===Chinese===
-在布鲁克斯，教官一旦断定某个学员永远无法足够快地掌握飞行技艺、跟上全班的进度，便把该学员移交阶段指挥官做考核飞行——阶段指挥官向来由资深飞行员担任。能通过这种考核的学员寥寥无几；但阶段指挥官若认为某个学员受了错判，有权让他恢复飞行身份继续受训。若指挥官认同教官的判断，便将该学员上报到总部阶段场地，由首席考核飞行员做最终考核。这位军官的裁定即是终审；跟他飞过一遭还能重返蓝天的，在学员史上几乎查无记载。最终考核飞行失利后，学员即奉命到军官委员会——即"汽油委员会"——面前报到。若是因行为不端或学业不佳而去，或许还有一线生机；若因不会飞行而去，"淘汰"的裁定便是板上钉钉。
+
+在布鲁克斯，教官一旦断定某个学员永远无法足够快地掌握飞行技艺、跟上全班的进度，便把该学员移交阶段指挥官做考核飞行——阶段指挥官向来由资深飞行员担任。能通过这种考核的学员寥寥无几；但阶段指挥官若认为某个学员受了错判，有权让他恢复飞行身份继续受训。若指挥官认同教官的判断，便将该学员上报到总部阶段场地，由首席考核飞行员做最终考核。这位军官的裁定即是终审；跟他飞过一遭还能重返蓝天的，在学员史上几乎查无记载。最终考核飞行失利后，学员即奉命到军官委员会——即“汽油委员会”——面前报到。若是因行为不端或学业不佳而去，或许还有一线生机；若因不会飞行而去，“淘汰”的裁定便是板上钉钉。
 
 ===Original===
 The washing out for our class commenced in earnest with the approach of solo flights and the returns from our examinations. I was fortunate enough to have passed them and my previous flying experience kept me from worrying on any other account during the first part of our training.
@@ -1561,13 +1629,15 @@ There was no disgrace in washing out. It simply meant in the majority of cases, 
 Our first "Benzine Board" met about a month after the start of school and reconvened more or less regularly from that time until we were ready to be graduated from the primary school and transferred to Kelly for instructions on service types of planes.
 
 ===Chinese===
-我们的第一届"汽油委员会"在开学约一个月后开庭，此后或多或少定期复会，直到我们即将从初级学校毕业、转往凯利学习现役机型为止。
+
+我们的第一届“汽油委员会”在开学约一个月后开庭，此后或多或少定期复会，直到我们即将从初级学校毕业、转往凯利学习现役机型为止。
 
 ===Original===
 With the washing out process our barracks became less congested. It was not unusual to see the fellows on both sides pack up and cheerfully depart for destinations in different corners of the United States. After a few weeks there would be one bunk standing where eight had been—this in some part of the barracks on which the decisions of the "Benzine Board" had fallen hardest. In another case an entire bay was washed out and left entirely vacant. We never knew who would be next to go, and we could only continue to plug along as best we could with our flying and study a little harder on our ground-school work while we waited for the almost weekly list of washouts to be published on our bulletin board. We were in the full swing of cadet life and under the constant apprehension which accompanies it.
 
 ===Chinese===
-随着淘汰的推进，营房不再拥挤。眼看左右铺的伙伴打好行囊、兴高采烈地奔赴合众国四面八方，已不是稀罕事。几个星期后，原先摆八张床的地方只剩一张——这是营房里"汽油委员会"裁决落得最狠的地段；还有一回，整整一个隔间的学员全体淘汰，留下一片空铺。我们永远不知道下一个走的是谁，只能照旧在飞行上埋头苦撑，地面课程的功课再加把劲，等着几乎每周一期张榜公布的淘汰名单。我们正处在学员生活的全盛节奏之中，也时时笼罩在与之相伴的忧惧之下。
+
+随着淘汰的推进，营房不再拥挤。眼看左右铺的伙伴打好行囊、兴高采烈地奔赴合众国四面八方，已不是稀罕事。几个星期后，原先摆八张床的地方只剩一张——这是营房里“汽油委员会”裁决落得最狠的地段；还有一回，整整一个隔间的学员全体淘汰，留下一片空铺。我们永远不知道下一个走的是谁，只能照旧在飞行上埋头苦撑，地面课程的功课再加把劲，等着几乎每周一期张榜公布的淘汰名单。我们正处在学员生活的全盛节奏之中，也时时笼罩在与之相伴的忧惧之下。
 
 ===Original===
 Along with our trials and worries went the fascination of flying together with the priceless goal before us of graduation with an Air Service commission. The wings of the service would be for those of us who were able to survive the rigid training and discipline of a year in the United States Army flying schools.
@@ -1579,7 +1649,8 @@ Along with our trials and worries went the fascination of flying together with t
 Always there was something new to look forward to. The start of actual flying; the first solo; learning various stunts and maneuvers; transitions from Jennies to faster and quicker ships; and finally our transfer to Kelly Field, the alma mater of Army fliers.
 
 ===Chinese===
-总有新的盼头：真正飞行的开始、首次单飞、学习种种特技与机动、从"珍妮"换飞更快更灵的飞机，以及最后转场到凯利机场——陆军飞行员的摇篮。
+
+总有新的盼头：真正飞行的开始、首次单飞、学习种种特技与机动、从“珍妮”换飞更快更灵的飞机，以及最后转场到凯利机场——陆军飞行员的摇篮。
 
 ===Original===
 The Army Air Service was an exacting instructor. There was no favoritism shown and no amount of politics could keep a cadet from being washed out if he fell down in flying. As a result, only a small percent of those entering Brooks ever graduate from Kelly. In our class of one hundred and four, thirty-three finished their primary training and only eighteen of us received our wings. This appears on the surface to be an unusually low number but as a result of the rigid requirements and careful instruction, our Air Corps schools rank among the best in the world today. They have an extremely low fatality list, not one man in our class being seriously injured.
@@ -1609,19 +1680,22 @@ The instructor would attempt to smooth out the rough points in his students' fly
 One of the first lessons was the "three sixty"—so named because its completion required a total change in direction of three hundred and sixty degrees. The cadet would take off and climb to eight hundred or a thousand feet. The higher he went the less difficulty he had in properly completing the maneuver. Then he would fly into the wind directly over a landing "T" in the center of the field. As the plane passed over the "T" he throttled his motor and made a quick bank either to the right or left depending upon his preliminary instructions. The object was to make a complete circle and land without using the motor, bringing the plane to a stop beside the "T."
 
 ===Chinese===
-最初的科目之一是"三百六"（three sixty）——因完成它需要方向总共改变三百六十度而得名。学员起飞后爬升到八百或一千英尺：飞得越高，规规矩矩完成这个机动就越容易。然后顶着风飞到机场中央的降落"T"字布正上方，飞机一越过"T"字便收油门，按预先的嘱咐向左或向右迅速压坡度。目标是转完一整圈、不用发动机便降下，并让飞机停在"T"字旁。
+
+最初的科目之一是“三百六”（three sixty）——因完成它需要方向总共改变三百六十度而得名。学员起飞后爬升到八百或一千英尺：飞得越高，规规矩矩完成这个机动就越容易。然后顶着风飞到机场中央的降落“T”字布正上方，飞机一越过“T”字便收油门，按预先的嘱咐向左或向右迅速压坡度。目标是转完一整圈、不用发动机便降下，并让飞机停在“T”字旁。
 
 ===Original===
 "One eightys" were the next requirement and they were probably the cause of more crashes than any other maneuver. They were started in the same manner as the "three sixty," but with the plane heading down wind and at only five hundred feet altitude. They required quick manipulation of controls and a steep bank into the field just before landing.
 
 ===Chinese===
-接下来是"一百八"（one eighty），它大概是酿成事故最多的机动。起步方式与"三百六"相同，只是飞机顺风进入，且高度只有五百英尺。它要求操纵敏捷，并在临落地前向场内压出陡峭的坡度。
+
+接下来是“一百八”（one eighty），它大概是酿成事故最多的机动。起步方式与“三百六”相同，只是飞机顺风进入，且高度只有五百英尺。它要求操纵敏捷，并在临落地前向场内压出陡峭的坡度。
 
 ===Original===
 Next came acrobatics. Loops, spins, barrel rolls, Jenny Immelmans, figure-eights, wing-overs, and reversements, every one of which each cadet had to master thoroughly during his course at Brooks.
 
 ===Chinese===
-再往下是特技：筋斗、螺旋、桶滚、"珍妮"式殷麦曼、8字飞行、跃升倒转和回转（reversement）——每一项，每个学员在布鲁克斯期间都必须练到烂熟。
+
+再往下是特技：筋斗、螺旋、桶滚、“珍妮”式殷麦曼、8字飞行、跃升倒转和回转（reversement）——每一项，每个学员在布鲁克斯期间都必须练到烂熟。
 
 ===Original===
 After the first few weeks had passed we became more or less accustomed to life in the cadet detachment, and found a little time now and then to look around the country and even spend a night in San Antonio. Our examinations were purposely given on Saturday morning so that we would not spend the weekend studying. It was well known that too much studying affected a cadet's flying and the school schedule was arranged with that in mind.
@@ -1645,13 +1719,15 @@ One of the fellows found a scorpion in his bed and each night for a week thereaf
 Another evening it was reported that three polecats had crawled into a culvert in front of the barracks. For an hour we attempted to smoke them out. When that failed the fire department was called and we washed them out. The smoke had evidently taken effect, however, and soon three dead polecats came floating out from the culvert. The next problem was how to make use of such possibilities. That question was worthy of a most careful consideration. After a survey of the barracks we found that our cadet first sergeant was in San Antonio. There was scarcely one of us who did not have some small score to settle with him so we took one of the pillows from his bed and after removing the pillow case, placed it behind one of the polecats. The desired results were then obtained by stepping on the back end of the cat, and after cautiously inserting the pillow back in its case, we replaced it on the first sergeant's bunk. The results were far above expectation. One by one the occupants of that bay arose and carried their cots outside, until by midnight, when our sergeant returned, there were only a half dozen bunks left including his own. By that time the odor had permeated through the other bedding and he was unable to locate the pillow as being the primary cause of offense. Any night for nearly two weeks thereafter our first sergeant and his cot might be located out behind the barracks, and the inspection of quarters, which was to have been held the following morning, was postponed indefinitely.
 
 ===Chinese===
-又一个傍晚，有人报告三只臭鼬钻进了营房前的涵洞。我们熏了一个钟头想把它们熏出来，未果，又喊来消防队用水冲。看来烟已经起了作用，不多时三只死臭鼬顺水漂出了涵洞。接下来的问题是：这样的好材料该如何利用。这个问题值得最审慎的研究。勘察一番营房后，我们发现学员上士去了圣安东尼奥。我们中间难得有谁不欠他点小账，于是我们从他床上取下一只枕头，褪去枕套，垫在其中一只臭鼬身后。朝那鼬的尾部一踩，想要的效果便得到了；再把枕头小心翼翼地塞回枕套，放回上士的铺上。效果远远超出预期。那个隔间的人一个接一个爬起来，搬着床到外面去住；到半夜我们那位上士归来时，全间只剩六张床，包括他自己的。此时臭气已浸透其余被褥，他实在查不出那只枕头才是罪魁祸首。此后近两个星期里的任何一夜，我们的一等军士和他的行军床都可能安置在营房后头；而原定次日上午举行的内务检查，则被无限期推迟了。
+
+又一个傍晚，有人报告三只臭鼬钻进了营房前的涵洞。我们熏了一个钟头想把它们熏出来，未果，又喊来消防队用水冲。看来烟已经起了作用，不多时三只死臭鼬顺水漂出了涵洞。接下来的问题是：这样的好材料该如何利用。这个问题值得最审慎的研究。勘察一番营房后，我们发现学员上士去了圣安东尼奥。我们中间难得有谁不欠他点小账，于是我们从他床上取下一只枕头，褪去枕套，垫在其中一只臭鼬身后。朝那鼬的尾部一踩，想要的效果便得到了；再把枕头小心翼翼地塞回枕套，放回上士的铺上。效果远远超出预期。那个隔间的人一个接一个爬起来，搬着床到外面去住；到半夜我们那位上士归来时，全间只剩六张床，包括他自己的。此时臭气已浸透其余被褥，他实在查不出那只枕头才是罪魁祸首。此后近两个星期里的任何一夜，我们的上士和他的行军床都可能安置在营房后头；而原定次日上午举行的内务检查，则被无限期推迟了。
 
 ===Original===
 During our last six weeks at Brooks, life became much less difficult. Most of us who had survived the check pilots and "Benzine Board" were reasonably sure of graduating and although our studies were just as exacting as ever, we were able to absorb them much more easily. Also we had passed our primary flying tests and were making cross country flights in TW-3's; and learning formation flying in Voughts. And finally we were given a few hours in De Havilands in preparation for the advanced training at Kelly.
 
 ===Chinese===
-在布鲁克斯的最后六个星期，日子好过多了。我们这些闯过考核飞行员和"汽油委员会"的人大多稳操毕业的胜券，功课虽一如既往地严苛，吸收起来却容易多了。初级飞行考试也已通过，我们驾驶 TW-3 做长途转场，用沃特式（Vought）学编队飞行。最后，我们还飞了几个小时德·哈维兰，为凯利的高级训练做准备。
+
+在布鲁克斯的最后六个星期，日子好过多了。我们这些闯过考核飞行员和“汽油委员会”的人大多稳操毕业的胜券，功课虽一如既往地严苛，吸收起来却容易多了。初级飞行考试也已通过，我们驾驶 TW-3 做长途转场，用沃特式（Vought）学编队飞行。最后，我们还飞了几个小时德·哈维兰，为凯利的高级训练做准备。
 
 ===Original===
 We were paired up for the cross country flights. One of us flew on the way out, while the second acted as observer. On the return flight we traded about, so that each achieved an equal amount of experience, both as an observer and as a pilot. These trips were usually laid out in a triangular course, and included landing at each corner of the triangle.
@@ -1683,13 +1759,15 @@ In September, 1924, we were transferred to Kelly. The time we had looked forward
 We were old cadets and felt the importance of our experience. We were no longer treated as rookies but as potential officers. Before leaving Brooks we had conformed with cadet traditions and allowed groups of the new class to gather around us while we gravely spoke of examinations, check pilots, "Benzine Boards," and "washouts." We thoroughly enjoyed the awe inspired by our seventy-five hours of flying experience.
 
 ===Chinese===
-我们是老学员了，深感自身资历的分量。人们不再把我们当新兵蛋子看待，而是当作预备军官。离开布鲁克斯之前，我们遵照学员传统，任由新一期的学员围拢过来，听我们正襟危坐地大谈考试、考核飞行员、"汽油委员会"（Benzine Board）和"淘汰生"。七十五个小时的飞行资历所唤起的敬畏，让我们受用至深。
+
+我们是老学员了，深感自身资历的分量。人们不再把我们当新兵蛋子看待，而是当作预备军官。离开布鲁克斯之前，我们遵照学员传统，任由新一期的学员围拢过来，听我们正襟危坐地大谈考试、考核飞行员、“汽油委员会”（Benzine Board）和“淘汰生”。七十五个小时的飞行资历所唤起的敬畏，让我们受用至深。
 
 ===Original===
 At Kelly our difficulties set in with renewed vigor. The De Havilands did not maneuver like the training Jennies, and we were required to fly as we had never flown before. If a cadet was not able to handle his ship in a maneuver which was at least equal to the standard, he was usually heading towards home within a week.
 
 ===Chinese===
-到了凯利，困难又气势汹汹地找上门来。德·哈维兰操纵起来不像"珍妮"教练机那样听话，要求我们拿出前所未有的飞法。哪个学员操纵飞机的动作达不到起码的标准，通常不出一星期就得卷铺盖回家。
+
+到了凯利，困难又气势汹汹地找上门来。德·哈维兰操纵起来不像“珍妮”教练机那样听话，要求我们拿出前所未有的飞法。哪个学员操纵飞机的动作达不到起码的标准，通常不出一星期就得卷铺盖回家。
 
 ===Original===
 We were allowed a few days to become accustomed to flying the new type of plane, then an instructor would go up with us to see if our progress had been satisfactory. If so we were sent to the next stage; if not we went up with a check pilot.
@@ -1701,7 +1779,8 @@ We were allowed a few days to become accustomed to flying the new type of plane,
 From landings we went to the "eight" stage, where were assigned two landmarks such as a tree and a haystack several hundred feet apart, and required to do figure-eights around them. Then came the spot landing stage, when we throttled our engine at about a thousand feet and were required to land in a large white circle without using our motor. On this stage we were graded on our takeoff, climb, approach, landing, roll, and distance from mark, and method of handling the ship. In fact at Kelly we were constantly under observation and our only method of relaxation while flying was when the sky was cloudy and we could get above the clouds.
 
 ===Chinese===
-降落之后是"8字"阶段：指定两个地标，比如一棵树和一座干草垛，相隔几百英尺，要求绕着它们飞8字。接着是定点降落阶段：在约一千英尺高度收油门，不得使用发动机，降落到一个大白圈里。这一阶段要给起飞、爬升、进场、接地、滑跑、离标记点的距离以及操纵飞机的方法逐项打分。事实上，在凯利我们时时处于监视之下，飞行中唯一的放松时刻，就是天有云、能爬到云层之上的时候。
+
+降落之后是“8字”阶段：指定两个地标，比如一棵树和一座干草垛，相隔几百英尺，要求绕着它们飞8字。接着是定点降落阶段：在约一千英尺高度收油门，不得使用发动机，降落到一个大白圈里。这一阶段要给起飞、爬升、进场、接地、滑跑、离标记点的距离以及操纵飞机的方法逐项打分。事实上，在凯利我们时时处于监视之下，飞行中唯一的放松时刻，就是天有云、能爬到云层之上的时候。
 
 ===Original===
 On one occasion we were flying with a low ceiling and the visibility was not very good. In fact it was an ideal day to do the things we were not supposed to. I was hedgehopping along over the country when I saw another DH playing around on my right. I flew over, and after chasing each other around for a while we proceeded to do chandelles, vertical banks, wing-overs, and everything else we could think of; all within a few feet of the ground as the clouds themselves were only about three hundred feet high. At last I decided to go up close to the other plane for a little low formation flying, but as I approached I saw that there were two men in the ship and that I had been breaking every rule ever established about low flying with an instructor watching me from another ship. I left that locality with wide open motor and for several days expected to be called on the carpet before the commanding officer on a washout offense. That instructor must have been a good sport, however, because I never heard from him and never was able to find out who he was.
@@ -1725,13 +1804,15 @@ It came out of a clear sky. I knew of a number of offenses I had committed but n
 When school was over I returned to the operations hut and requested an account of the alleged offense. It appeared that the propeller on my S.E.5 was cracked, and the spreader board broken on the landing gear. The crew chief had reported this together with a statement that there were corn stalks hanging on the landing gear, and as there was no corn growing on Kelly Field, that was a sure sign that I had landed away from the airdrome without reporting the fact. A washout offense. We drove to the pursuit stage and found conditions exactly as stated, except that the corn stalks turned out to be weeds, and it was decided that the damage had been caused by a stake left standing in the corner of Kelly Field where I had been landing, although I had not felt the ship strike anything. The cadet who flew the plane earlier in the morning was using the same part of the field and said that he felt it strike a bump on one of his takeoffs but did not believe any damage had been done. Who was flying the ship made little difference, however, because as long as he had not landed away from the airdrome without authority, the slight damage was of no consequence. I had come very close to the "Benzine Board" for an offense of which I knew nothing, but it was probably only the open-mindedness and sense of fair play of the operations officer that kept me from being washed out as a result.
 
 ===Chinese===
-放学后我回到作战室，要求说明所指违规的来龙去脉。原来是我那架 S.E.5 的螺旋桨裂了，起落架上的撑板断了。机械长上报时还附了一句：起落架上挂着玉米秆，而凯利机场不长玉米，这便确凿证明我曾擅自降落在机场之外且未报告——够得上淘汰级的违规。我们驱车赶到驱逐机阶段场地，发现情况与报告分毫不差，只是"玉米秆"原来是杂草；最后认定损伤是我降落地段——凯利机场一角——残留的一根木桩所致，尽管我并没觉得飞机撞过什么。清晨飞过这架飞机的学员用的是同一片场地，他说有一次起飞感到磕了一下，但以为没造成损伤。不过飞机是谁飞的并不重要：只要他没有未经批准在机场外降落，这点轻微损伤就无关紧要。我就这样为一件自己一无所知的违规险些闹到"汽油委员会"跟前，而最终没被淘汰，多半亏了那位作战军官的明达与公道。
+
+放学后我回到作战室，要求说明所指违规的来龙去脉。原来是我那架 S.E.5 的螺旋桨裂了，起落架上的撑板断了。机械长上报时还附了一句：起落架上挂着玉米秆，而凯利机场不长玉米，这便确凿证明我曾擅自降落在机场之外且未报告——够得上淘汰级的违规。我们驱车赶到驱逐机阶段场地，发现情况与报告分毫不差，只是“玉米秆”原来是杂草；最后认定损伤是我降落地段——凯利机场一角——残留的一根木桩所致，尽管我并没觉得飞机撞过什么。清晨飞过这架飞机的学员用的是同一片场地，他说有一次起飞感到磕了一下，但以为没造成损伤。不过飞机是谁飞的并不重要：只要他没有未经批准在机场外降落，这点轻微损伤就无关紧要。我就这样为一件自己一无所知的违规险些闹到“汽油委员会”跟前，而最终没被淘汰，多半亏了那位作战军官的明达与公道。
 
 ===Original===
 One day during the beginning of our term at Kelly, someone decided that the cadets should stand reveille. How it came about or who caused the decision was never known by the detachment, but there was a strong rumor circulated to the effect that our beloved Cadet Sergeant had not forgotten the episode of the polecats. It was an unheard of thing for the cadets of Kelly to stand formations. We had graduated from that when we left Brooks, and the thought of continuing it in our advanced status was, we concluded, degenerating to the morale of the detachment.
 
 ===Chinese===
-我们到凯利开学后不久的某一天，不知是谁决定学员应当出早操应起床号。这事如何发生、由谁促成，全队始终无人知晓，但坊间流传着一种言之凿凿的说法：我们敬爱的学员军士并没有忘记臭鼬事件。凯利的学员还要列队，这是闻所未闻的事。离开布鲁克斯时我们就已经"毕业"于列队了；大家断定，在进阶身份下继续出操，有损全队的士气。
+
+我们到凯利开学后不久的某一天，不知是谁决定学员应当出早操应起床号。这事如何发生、由谁促成，全队始终无人知晓，但坊间流传着一种言之凿凿的说法：我们敬爱的学员军士并没有忘记臭鼬事件。凯利的学员还要列队，这是闻所未闻的事。离开布鲁克斯时我们就已经“毕业”于列队了；大家断定，在进阶身份下继续出操，有损全队的士气。
 
 ===Original===
 Consequently, when our first sergeant himself delighted us with verbal visions of being tumbled out of bed at first call if we were not up at the blast of his whistle, we decided that if it were in the combined power of the detachment, the first call should not sound the next morning. We could not disobey an order; army training banishes even the remotest thought of that; but we might prevent that order from being given. The Cadet Captain and first sergeant were assigned to a private room together. The rest of us were given cots in the barracks. While supper was in progress that night the hands on the sergeant's alarm clock were so manipulated that the alarm would sound exactly one hour after the time set. At two o'clock the next morning a padlock was placed on the hasp outside of his door, and when first call blew a few hours later the cadet detachment slept soundly on.
@@ -1749,13 +1830,15 @@ From spot landings we passed to hurdles. Hurdles require the ship to be brought 
 One of the traditions at Kelly was that anyone knocking down the hurdle must treat the rest to a case of refreshments. It often happened that a pilot was so intent on getting over the hurdle string that he did not notice that his plane was in a stall, and about the time he was over the hurdle the bottom would fall out from under him and his plane would pancake into the ground. Almost every class had one or two minor crack-ups as a result of stalling over the hurdle string.
 
 ===Chinese===
-凯利的一条传统是：撞倒跳栏者必须请全队喝一箱饮料消暑。常见的情况是，飞行员一心盯着过栏线，没留意飞机已经失速，等他刚过跳栏，脚下便"塌了底"，飞机平拍在地面上。几乎每期都有一两起因过栏失速造成的小事故。
+
+凯利的一条传统是：撞倒跳栏者必须请全队喝一箱饮料消暑。常见的情况是，飞行员一心盯着过栏线，没留意飞机已经失速，等他刚过跳栏，脚下便“塌了底”，飞机平拍在地面上。几乎每期都有一两起因过栏失速造成的小事故。
 
 ===Original===
 The De Havilands were not considered safe for hard stunting and as a result we were only allowed to do wing-overs and split air turns. Diving in excess of one hundred and fifty miles per hour was also forbidden. Consequently only air work allowing us to be thoroughly accustomed to the plane was included in the flying schedule before our formation training began.
 
 ===Chinese===
-德·哈维兰被认为经不起剧烈特技，因此我们只获准做跃升倒转和分解转弯（split air turn），时速超过一百五十英里的俯冲也在禁止之列。所以在编队训练开始之前，课表上只安排了让我们充分熟悉机性能的空中练习。
+
+德·哈维兰被认为经不起剧烈特技，因此我们只获准做跃升倒转和分解转弯（split air turn），时速超过一百五十英里的俯冲也在禁止之列。所以在编队训练开始之前，课表上只安排了让我们充分熟悉飞机性能的空中练习。
 
 ===Original===
 The strange field landing training was one of the most interesting parts of our schooling. An instructor would lead a number of planes and land in some field we had never seen before. Then each cadet was required to land and take off after the instructor. Some of the fields were small and full of obstructions. Yet we had comparatively few even minor crack-ups. Later each cadet was given an opportunity to lead the rest and pick out a field for them to land in while the instructor trailed.
@@ -1839,7 +1922,8 @@ The Lewis guns were used while flying parallel with the target and were very eff
 After returning from Ellington Field we were given a few hours in each of the various types of service airplanes. The MB-3 and the S.E.5 scouts; the Martin Bombers with their twin Liberty engines; the TW-5 two-place transition planes; and the little Sperry messengers. In this way we obtained experience in each branch: pursuit, attack, observation and bombardment. Later we were given our choice of which we desired to specialize in. If our wishes corresponded with the judgment of the instructors we were assigned to that branch.
 
 ===Chinese===
-从埃灵顿机场回来后，我们得以在各种现役机型上各飞几个小时：MB-3 与 S.E.5 侦察机，装双"自由"式发动机的马丁轰炸机，TW-5 双座过渡教练机，还有小巧的斯佩里"信使"式（Sperry messenger）。这样我们便获得了各个兵种——驱逐、攻击、观测与轰炸——的亲身体验。随后让我们自选专精方向，若所选与教官们的判断相符，便被分到那个兵种。
+
+从埃灵顿机场回来后，我们得以在各种现役机型上各飞几个小时：MB-3 与 S.E.5 侦察机，装双“自由”式发动机的马丁轰炸机，TW-5 双座过渡教练机，还有小巧的斯佩里“信使”式（Sperry messenger）。这样我们便获得了各个兵种——驱逐、攻击、观测与轰炸——的亲身体验。随后让我们自选专精方向，若所选与教官们的判断相符，便被分到那个兵种。
 
 ===Original===
 Together with three other cadets and four student officers, I was sent to the pursuit stage, where we spent the few remaining weeks of our course, piloting the S.E.5 and the MB-3 single seaters.
@@ -1875,7 +1959,8 @@ We learned the use of Lufberry circles, cross over turns, and other formation ta
 In pursuit flying we came to have great confidence in our parachutes. The planes we were flying were kept in excellent condition and none ever failed, notwithstanding the fact that we placed them under every conceivable strain imaginable. But the knowledge that we did not have to concern ourselves about whether they did fall apart or not was an invaluable factor in building up our morale. Our formations were tighter, the combats faster, and our flying better as a result.
 
 ===Chinese===
-在驱逐机飞行中，我们对降落伞渐渐产生了极大的信任。我们驾驶的飞机保养得极好，尽管我们把它折腾到无以复加的地步，却从未有一架散架。而"不必担心它是否会散架"这份底气，是砥砺士气无可估量的因素。正因如此，我们的队形更密，空战更快，飞行也更出色。
+
+在驱逐机飞行中，我们对降落伞渐渐产生了极大的信任。我们驾驶的飞机保养得极好，尽管我们把它折腾到无以复加的地步，却从未有一架散架。而“不必担心它是否会散架”这份底气，是砥砺士气无可估量的因素。正因如此，我们的队形更密，空战更快，飞行也更出色。
 
 ===Original===
 We had a number of close calls but considering the amount of flying we had done, and that all of it was military flying, which cannot be ever compared to commercial traffic as far as safety is concerned, our accidents were remarkably few and none resulted seriously.
@@ -1923,31 +2008,36 @@ After our return from Galveston while we were practicing formation attack on two
 "A nine-ship S.E.5 formation, commanded by Lieut. Blackburn, was attacking a DH-4B, flown by Lieut. Maughan at about a 5,000 foot altitude and several hundred feet above the clouds. I was flying on the left of the top unit, Lieut. McAllister on my right, and Cadet Love leading. When we nosed down on the DH, I attacked from the left and Lieut. McAllister from the right. After Cadet Love pulled up, I continued to dive on the DH for a short time before pulling up to the left. I saw no other ship nearby. I passed above the DH and a moment later felt a slight jolt followed by a crash. My head was thrown forward against the cowling and my plane seemed to turn around and hang nearly motionless for an instant. I closed the throttle and saw an S.E.5 with Lieut. McAllister in the cockpit, a few feet on my left. He was apparently unhurt and getting ready to jump.
 
 ===Chinese===
-"由布莱克本中尉（Lieut. Blackburn）指挥的九机 S.E.5 编队，正在攻击一架由莫恩中尉（Lieut. Maughan）驾驶的 DH-4B，高度约5000英尺，在云层之上几百英尺。我在上层分队左侧，麦卡利斯特中尉（Lieut. McAllister）在我右侧，洛夫学员（Cadet Love）担任长机。我们向那架 DH 俯冲时，我从左翼攻击，麦卡利斯特中尉从右翼攻击。洛夫学员拉起后，我又对着 DH 继续俯冲了片刻，才向左侧拉起。我没有看见附近有别的飞机。我从那架 DH 上方掠过，片刻之后感到轻微一震，紧接着一声巨响。我的头向前撞在整流罩上，飞机仿佛打了个转，有一瞬几乎悬停不动。我关掉油门，看见一架 S.E.5 在我左侧几英尺外，座舱里是麦卡利斯特中尉。他显然没有受伤，正准备跳伞。
+
+“由布莱克本中尉（Lieut. Blackburn）指挥的九机 S.E.5 编队，正在攻击一架由莫恩中尉（Lieut. Maughan）驾驶的 DH-4B，高度约5000英尺，在云层之上几百英尺。我在上层分队左侧，麦卡利斯特中尉（Lieut. McAllister）在我右侧，洛夫学员（Cadet Love）担任长机。我们向那架 DH 俯冲时，我从左翼攻击，麦卡利斯特中尉从右翼攻击。洛夫学员拉起后，我又对着 DH 继续俯冲了片刻，才向左侧拉起。我没有看见附近有别的飞机。我从那架 DH 上方掠过，片刻之后感到轻微一震，紧接着一声巨响。我的头向前撞在整流罩上，飞机仿佛打了个转，有一瞬几乎悬停不动。我关掉油门，看见一架 S.E.5 在我左侧几英尺外，座舱里是麦卡利斯特中尉。他显然没有受伤，正准备跳伞。
 
 ===Original===
 "Our ships were locked together with the fuselages approximately parallel. My right wing was damaged and had folded back slightly, covering the forward right-hand corner of the cockpit. Then the ships started to mill around and the wires began whistling. The right wing commenced vibrating and striking my head at the bottom of each oscillation. I removed the rubber band safetying the belt, unbuckled it, climbed out past the trailing edge of the damaged wing, and with my feet on the cowling on the right side of the cockpit, which was then in a nearly vertical position, I jumped backwards as far from the ship as possible. I had no difficulty in locating the pull ring and experienced no sensation of falling. The wreckage was falling nearly straight down and for some time I fell in line with its path and only slightly to one side. Fearing the wreckage might fall on me, I did not pull the rip cord until I dropped several hundred feet and into the clouds. During this time I had turned one-half revolution and was falling flat and face downward. The parachute functioned perfectly; almost as soon as I pulled the rip cord the riser jerked on my shoulders, the leg straps tightened, my head went down, and the chute fully opened.
 
 ===Chinese===
-"两架飞机绞锁在一起，机身大体平行。我的右翼已经损坏，微微向后折翻，盖住了座舱右前角。接着两机开始打着旋下坠，张线发出啸叫。右翼开始震颤，每摆到最低点就磕一下我的头。我扯掉固定安全带的橡皮圈，解开带扣，从受损机翼后缘爬出，双脚蹬在座舱右侧的整流罩上——此时它已近乎垂直——拼命向后跃离飞机。我毫不费力就摸到了开伞环，也没有坠落的感觉。残骸几乎笔直下坠，有一阵我正落在它的轨迹上，仅稍稍偏在一侧。我生怕残骸砸到自己，直到坠落了几百英尺、钻进云层才拉的开伞绳。这段时间里我转了半圈，呈水平姿态脸朝下坠落。降落伞工作得完美无缺；开伞绳几乎刚一拉，吊带就猛地拽住我的双肩，腿带绷紧，头沉了下去，伞完全张开了。
+
+“两架飞机绞锁在一起，机身大体平行。我的右翼已经损坏，微微向后折翻，盖住了座舱右前角。接着两机开始打着旋下坠，张线发出啸叫。右翼开始震颤，每摆到最低点就磕一下我的头。我扯掉固定安全带的橡皮圈，解开带扣，从受损机翼后缘爬出，双脚蹬在座舱右侧的整流罩上——此时它已近乎垂直——拼命向后跃离飞机。我毫不费力就摸到了开伞环，也没有坠落的感觉。残骸几乎笔直下坠，有一阵我正落在它的轨迹上，仅稍稍偏在一侧。我生怕残骸砸到自己，直到坠落了几百英尺、钻进云层才拉的开伞绳。这段时间里我转了半圈，呈水平姿态脸朝下坠落。降落伞工作得完美无缺；开伞绳几乎刚一拉，吊带就猛地拽住我的双肩，腿带绷紧，头沉了下去，伞完全张开了。
 
 ===Original===
 "I saw Lieut. McAllister floating above me and the wrecked ships pass about 100 yards to one side, continuing to spin to the right and leaving a trail of lighter fragments along their path. I watched them until, still locked together, they crashed in the mesquite about 2,000 feet below and burst into flames several seconds after impact.
 
 ===Chinese===
-"我看见麦卡利斯特中尉飘在我上方，而那两架缠在一起的残骸从侧旁约100码处坠过，仍不停向右旋转，沿途撒下一串轻质碎片。我一直目送着它们，直到它们依旧绞锁着砸进下方约2000英尺处的牧豆树丛，触地几秒后轰然起火。
+
+“我看见麦卡利斯特中尉飘在我上方，而那两架缠在一起的残骸从侧旁约100码处坠过，仍不停向右旋转，沿途撒下一串轻质碎片。我一直目送着它们，直到它们依旧绞锁着砸进下方约2000英尺处的牧豆树丛，触地几秒后轰然起火。
 
 ===Original===
 "Next I turned my attention to locating a landing place. I was over mesquite and drifting in the general direction of a plowed field which I reached by slipping the chute. Shortly before striking the ground, I was drifting backwards, but was able to swing around in the harness just as I landed on the side of a ditch less than 100 feet from the edge of the mesquite. Although the impact of landing was too great for me to remain standing, I was not injured in any way. The parachute was still held open by the wind and did not collapse until I pulled in one group of shroud fines.
 
 ===Chinese===
-"接着我把注意力转到寻找落点上。我正处在牧豆树丛上空，正泛泛漂向一片犁过的田地，便操纵降落伞侧滑过去。快要触地时我在向后漂，但在落进一条水沟旁的一瞬间，我靠背带里的转身正对了过来，落点离牧豆树丛边缘不足100英尺。尽管接地冲力大得让我站不住，我却毫发无损。降落伞仍被风兜着，直到我收拢一组伞绳它才瘪塌下来。
+
+“接着我把注意力转到寻找落点上。我正处在牧豆树丛上空，正大致漂向一片犁过的田地，便操纵降落伞侧滑过去。快要触地时我在向后漂，但在落进一条水沟旁的一瞬间，我靠背带里的转身正对了过来，落点离牧豆树丛边缘不足100英尺。尽管接地冲力大得让我站不住，我却毫发无损。降落伞仍被风兜着，直到我收拢一组伞绳它才瘪塌下来。
 
 ===Original===
 "During my descent I lost my goggles, a vest pocket camera which fitted tightly in my hip pocket, and the rip cord of the parachute."
 
 ===Chinese===
-"下降途中，我丢掉了风镜、一台紧揣在后裤袋里的背心口袋相机，还有降落伞的开伞绳。"
+
+“下降途中，我丢掉了风镜、一台紧揣在后裤袋里的背心口袋相机，还有降落伞的开伞绳。”
 
 ===Original===
 During the descent all the other planes broke formation and arched around us. Every ship within sight proceeded at full speed to the spot and before long the air was full of machines. Several of the De Havilands landed in the plowing and within half an hour two planes with extra parachutes were sent to take us back to Kelly. About an hour after the crash we had two new S.E.5's and were back in the air again.
@@ -2007,25 +2097,29 @@ Stories often come out in the newspapers about parachutes that fail to open. Wha
 Altogether, about 57 lives have been saved by parachutes in government service. In every instance the jump took place because of fog, engine failure while flying over unfavorable country, collision of planes or other very definite emergencies. They say in the service that any flyer who jumps to save his life becomes a member of the "Caterpillar Club." This is because the parachute is made entirely of silk, and silk comes from caterpillars. All the 57 members of this club feel that their lives have been saved by the silkworm caterpillar!
 
 ===Chinese===
-总计起来，政府服役中的降落伞已拯救了约57条生命。每一次跳伞都事出有因：或因大雾，或因在险恶地域上空发动机失灵，或因飞机相撞，或因其他十分明确的紧急状况。军中相传，凡为保命而跳伞的飞行员，都自动成为"毛虫俱乐部"（Caterpillar Club）的会员。这是因为降落伞全用丝绸制成，而丝出于蚕。这个俱乐部的全体57名成员都觉得，救他们一命的是蚕宝宝！
+
+总计起来，政府服役中的降落伞已拯救了约57条生命。每一次跳伞都事出有因：或因大雾，或因在险恶地域上空发动机失灵，或因飞机相撞，或因其他十分明确的紧急状况。军中相传，凡为保命而跳伞的飞行员，都自动成为“毛虫俱乐部”（Caterpillar Club）的会员。这是因为降落伞全用丝绸制成，而丝出于蚕。这个俱乐部的全体57名成员都觉得，救他们一命的是蚕宝宝！
 
 ===Original===
 There is a saying in the service about the parachute: "If you need it and haven't got it, you'll never need it again!" That just about sums up its value to aviation.
 
 ===Chinese===
-军中有一句关于降落伞的俗话："你需要它时若没有，往后再也用不着了！"它对航空的价值，尽在这句话里。
+
+军中有一句关于降落伞的俗话：“你需要它时若没有，往后再也用不着了！”它对航空的价值，尽在这句话里。
 
 ===Original===
 For two of the last days we were on tactical maneuvers with the other branches. Half of our number were assigned to defend the bombers and observation planes while the other half attacked them. When we met, a lively combat ensued and the air would be full of pursuit planes in every conceivable position, each trying to get on the tail of an enemy plane without being first shot down itself.
 
 ===Chinese===
-最后两天里，我们与其它兵种进行战术演习。半数人被派去护卫轰炸机和观测机，另一半则扮演攻击方。两队相遇，一场酣战随之而起，满天都是姿态百出的驱逐机，每一架都想咬住敌机尾部，又不想自己先被击落。
+
+最后两天里，我们与其他兵种进行战术演习。半数人被派去护卫轰炸机和观测机，另一半则扮演攻击方。两队相遇，一场酣战随之而起，满天都是姿态百出的驱逐机，每一架都想咬住敌机尾部，又不想自己先被击落。
 
 ===Original===
 At night in the barracks we would argue about which side won the war, but whenever one of us would demonstrate to the enemy that he had been shot down in battle, another would interpose the claim that he had put the attacking ship out of commission several minutes previous to the combat.
 
 ===Chinese===
-夜里回到营房，我们会为哪一方打赢了这场"战争"争个不休；可每当有人向"敌方"证明他早在空战中被击落时，总会有另一位插话，声称早在交火前几分钟，他就已经把那架攻击机打得退出了战斗。
+
+夜里回到营房，我们会为哪一方打赢了这场“战争”争个不休；可每当有人向“敌方”证明他早在空战中被击落时，总会有另一位插话，声称早在交火前几分钟，他就已经把那架攻击机打得退出了战斗。
 
 ===Original===
 When graduation day arrived eighteen of us remained of the hundred and four cadets who started the course at Brooks a year before. We were presented with our wings and commissioned second lieutenants in the Air Service Reserve Corps. That night we gave a farewell dinner in San Antonio and for the last time assembled together.
@@ -2045,13 +2139,15 @@ The next day we departed from Kelly.
 I went by rail to St. Louis and took an OX-5 Standard out for a barnstorming trip in Illinois, Missouri and Iowa. The Post Office Department had just advertised a number of contract air mail routes for bid, one of which was between St. Louis and Chicago by way of Springfield, IL. I decided to barnstorm around the country until it was determined which bidder would be assigned the contract. The Robertson Aircraft Corp. had placed a bid and offered me the position of chief pilot if they were successful in getting the contract.
 
 ===Chinese===
-我乘火车去了圣路易斯，然后驾驶一架OX-5"标准"式（OX-5 Standard）出门，到伊利诺伊、密苏里和艾奥瓦一带作特技巡飞（barnstorming）。邮政部当时刚公告了一批对外招标的承包航邮航线，其中一条是圣路易斯经伊利诺伊州斯普林菲尔德至芝加哥。我决定先在全国各地巡飞卖艺，等合同归属确定再说。罗伯逊飞机公司（Robertson Aircraft Corp.）投了标，并提出若能中标，便聘我出任首席飞行员。
+
+我乘火车去了圣路易斯，然后驾驶一架OX-5“标准”式（OX-5 Standard）出门，到伊利诺伊、密苏里和艾奥瓦一带作特技巡飞（barnstorming）。邮政部当时刚公告了一批对外招标的承包航邮航线，其中一条是圣路易斯经伊利诺伊州斯普林菲尔德至芝加哥。我决定先在全国各地巡飞卖艺，等合同归属确定再说。罗伯逊飞机公司（Robertson Aircraft Corp.）投了标，并提出若能中标，便聘我出任首席飞行员。
 
 ===Original===
 After returning from Iowa I flew on several flying circus dates and made a few short cross country flights to nearby cities.
 
 ===Chinese===
-从艾奥瓦回来后，我又飞了几场"飞行马戏团"（flying circus）的场子，并到邻近城市作了数次短途越野飞行。
+
+从艾奥瓦回来后，我又飞了几场“飞行马戏团”（flying circus）的场子，并到邻近城市作了数次短途越野飞行。
 
 ===Original===
 On June second, while testing a commercial plane built at Lambert Field, I was forced to make a second emergency jump. I had flown the ship for a few minutes the previous week and on this occasion was testing it for various maneuvers. I had completed everything except tailspins, but when I attempted a right spin the plane refused even to start, so after a second attempt with the same result I gave that up and tried one to the left. The ship fell in easily and, when I reversed the controls after a half turn, came out at once. I then put it into a second left spin and held the controls in a spinning position during two complete turns. When I reversed them they had no apparent effect and using the engine was of no assistance. After trying for fifteen hundred feet to bring the ship out of the spin, I rolled over the right side of the cockpit and, since I had jumped only about three hundred and fifty feet above the ground, I pulled the rip cord as soon as the stabilizer had passed. The chute opened quickly but while it was functioning, I had fallen faster than the spinning ship. On its next revolution the plane was headed directly towards the chute. How close it passed will never be known, for the risers leading up from my harness were twisted and swung me around as the ship passed. However, less than twenty-five feet intervened between the wing and my parachute.
@@ -2063,25 +2159,29 @@ On June second, while testing a commercial plane built at Lambert Field, I was f
 I watched the plane crash in a grain field and turned my attention to landing. A strong wind was drifting me towards a row of high tension poles and it was necessary to partially collapse the chute in order to hasten the descent and land before striking the wires. I landed rather solidly in a potato patch and was dragged several feet and over a road before several men arrived and collapsed the chute. In addition to the strong wind and rough air, collapsing or "cutting" the chute so close to the ground had caused a very rapid descent, and my shoulder had been dislocated in landing.
 
 ===Chinese===
-我看着飞机坠毁在一片谷物田里，随即将注意力转向自己的着陆。大风正把我朝一排高压电线杆吹去，为了加快下降、在撞上电线之前落地，我不得不把伞局部收拢。我相当结实地砸在一片马铃薯地里，被拖出去好几英尺、越过一道马路，直到几个人赶来进行收伞。除了大风与颠簸气流之外，在如此低的高度收拢——"切"——降落伞造成了极快的下降，落地时我的肩膀脱了臼。
+
+我看着飞机坠毁在一片谷物田里，随即将注意力转向自己的着陆。大风正把我朝一排高压电线杆吹去，为了加快下降、在撞上电线之前落地，我不得不把伞局部收拢。我相当结实地砸在一片马铃薯地里，被拖出去好几英尺、越过一道马路，直到几个人赶来把伞收拢。除了大风与颠簸气流之外，在如此低的高度收拢——“切”——降落伞造成了极快的下降，落地时我的肩膀脱了臼。
 
 ===Original===
 In July I went on two weeks active duty at Richards Field, Missouri, where I instructed on Jennies and DH-4's. In August I flew a Curtiss Oriole to Nevada, Missouri, to carry passengers during the Missouri National Guard encampment.
 
 ===Chinese===
-七月，我到密苏里州理查兹机场（Richards Field）服了两周现役，在那里执教"珍妮"与DH-4。八月，我驾驶一架柯蒂斯"黄鹂"式（Curtiss Oriole）飞往密苏里州内华达城，在密苏里国民警卫队集训期间运送乘客。
+
+七月，我到密苏里州理查兹机场（Richards Field）服了两周现役，在那里执教“珍妮”与DH-4。八月，我驾驶一架柯蒂斯“黄鹂”式（Curtiss Oriole）飞往密苏里州内华达城，在密苏里国民警卫队集训期间运送乘客。
 
 ===Original===
 While at Nevada I received a proposition to fly in a circus in Colorado and, as there was no immediate prospect of starting work on the mail route, I accepted and when the encampment ended I flew the Oriole back to St. Louis and took a train west.
 
 ===Chinese===
-在内华达城期间，我接到一个去科罗拉多参加飞行马戏团表演的邀约；由于航邮航线一时还开不了工，我便应承下来。集训一结束，我就把"黄鹂"式飞回圣路易斯，然后乘火车西行。
+
+在内华达城期间，我接到一个去科罗拉多参加飞行马戏团表演的邀约；由于航邮航线一时还开不了工，我便应承下来。集训一结束，我就把“黄鹂”式飞回圣路易斯，然后乘火车西行。
 
 ===Original===
 On arriving at the field a few miles east of Denver, I discovered the plane I was to fly to be the same Lincoln Standard that Lynch and I had flown to Montana three years before. We did a little barnstorming along the eastern slope of the Rockies preliminary to the start of our flying circus. We had contracted to exhibit before a number of fairs in Colorado and there was nothing barred in the exhibitions. We put on everything the committee was willing to pay for. At the smaller places we used only one plane, but at the more important exhibitions two were required.
 
 ===Chinese===
-到达丹佛以东几英里的飞行场后，我发现要飞的那架飞机，正是三年前林奇和我飞去蒙大拿的那架"林肯·标准"式（Lincoln Standard）。在飞行马戏团开演之前，我们先沿落基山东坡做了些特技巡飞。我们承揽了科罗拉多多处集市博览会的表演，节目没有任何禁条——委员会肯出钱的项目我们全都上演。小地方只用一架飞机，较重要的演出则需要两架。
+
+到达丹佛以东几英里的飞行场后，我发现要飞的那架飞机，正是三年前林奇和我飞去蒙大拿的那架“林肯·标准”式（Lincoln Standard）。在飞行马戏团开演之前，我们先沿落基山东坡做了些特技巡飞。我们承揽了科罗拉多多处集市博览会的表演，节目没有任何禁条——委员会肯出钱的项目我们全都上演。小地方只用一架飞机，较重要的演出则需要两架。
 
 ===Original===
 We flew to the town where a fair was taking place about one day before we were to exhibit. In that way everything was in readiness for the circus and the next morning there was no delay in our performance.
@@ -2093,7 +2193,8 @@ We flew to the town where a fair was taking place about one day before we were t
 We started with wing-walking. The performer would climb out of the cockpit and walk along the entering edge of the wing to the outer bay strut, where he climbed up onto the top wing, and stood on his head as we passed the grandstand. After finishing his stunts on the wing he would go to the landing gear and from there to the center section, where he sat while the plane looped and did Jenny Immelmans. From the center section he went to the tail and then, unless it was an unusual occasion, the wing-walking exhibition was over.
 
 ===Chinese===
-开场是机翼行走（wing-walking）。表演者从座舱爬出，沿机翼前缘走到外侧翼段支柱处，再攀上上翼，在我们经过看台时倒立其上。翼上动作做完后，他就下到起落架，再到中央翼段，坐在那里随飞机翻筋斗、做"珍妮"式殷麦曼。从中央翼段他再移步机尾，此后——除非是特别场合——机翼行走表演便告结束。
+
+开场是机翼行走（wing-walking）。表演者从座舱爬出，沿机翼前缘走到外侧翼段支柱处，再攀上上翼，在我们经过看台时倒立其上。翼上动作做完后，他就下到起落架，再到中央翼段，坐在那里随飞机翻筋斗、做“珍妮”式殷麦曼。从中央翼段他再移步机尾，此后——除非是特别场合——机翼行走表演便告结束。
 
 ===Original===
 After wing-walking came the breakaway. This was accomplished by fastening a cable to the landing gear. The performer went out to the wing tip, fastened his harness to the loose end of the cable and to all appearances fell off the wing. No one on the ground could see the cable and a breakaway always produced quite a sensation. Iron loops were clamped along the cable for use in climbing back up.
@@ -2129,37 +2230,43 @@ When the plane reached an altitude of two or three thousand feet, a number of bo
 Our greatest difficulty in night flying lay in lighting the landing fields from which to operate. Sometimes a number of cars were on the field and I landed and took off across the beams of their headlights. Under such conditions the ground was well illuminated and landing very simple. On other occasions there would not be more than one car available and in one instance, on a dark night, I took off and landed by the light of a pocket flashlight which one of the men flashed constantly while I was in the air, to enable me to keep track of the landing field.
 
 ===Chinese===
-夜航最大的难处在于给作业用的降落场地照明。有时场地上停着好几辆汽车，我就横穿过它们的车头灯光束降落和起飞。在这种条件下，地面照得够亮，降落非常简单。另一些时候却只有一辆车可用；有一次在一个漆黑的夜里，我就靠一支手电筒的光起降——我在空中时，一个伙计不停地朝它挥手示意，好让我盯住那块降落场。
+
+夜航最大的难处在于给作业用的降落场地照明。有时场地上停着好几辆汽车，我就横穿过它们的车头灯光束降落和起飞。在这种条件下，地面照得够亮，降落非常简单。另一些时候却只有一辆车可用；有一次在一个漆黑的夜里，我就靠一支手电筒的光起降——我在空中时，一个伙计不停地闪动手电，好让我盯住那块降落场。
 
 ===Original===
 At one town in Colorado, we were booked for a fireworks exhibition to be given between darkness and midnight. We had been barnstorming during the day and on our way to this town we ran short of lubricating oil. By the time we had replenished our supply it was too late to get in before dark, and I had never landed at that town before. The owner of the plane, however, was sure that he could easily locate the landing field, even in darkness. He had been there many times and he knew that the field was "right next to the golf links."
 
 ===Chinese===
-在科罗拉多的一个镇子，我们约定在天黑至午夜之间演一场焰火。我们白天一直在巡飞卖艺，赶往该镇的途中润滑油又不够了。等添足润滑油，天黑前已赶不到，而我也从未在那个镇子降落过。不过机主满有把握，说哪怕摸黑也能轻松找到降落场。他去过许多次，知道那块场地"就在高尔夫球场旁边"。
+
+在科罗拉多的一个镇子，我们约定在天黑至午夜之间演一场焰火。我们白天一直在巡飞卖艺，赶往该镇的途中润滑油又不够了。等添足润滑油，天黑前已赶不到，而我也从未在那个镇子降落过。不过机主满有把握，说哪怕摸黑也能轻松找到降落场。他去过许多次，知道那块场地“就在高尔夫球场旁边”。
 
 ===Original===
 We arrived over the town and after circling a few times, I throttled the motor and shouted "Where's the field?"
 
 ===Chinese===
-我们飞临该镇上空，盘旋几圈后，我收小油门，喊道："场地在哪儿？"
+
+我们飞临该镇上空，盘旋几圈后，我收小油门，喊道：“场地在哪儿？”
 
 ===Original===
 The reply was immediate and full of confidence, "Right next the golf links."
 
 ===Chinese===
-回答脱口而出，信心十足："就在高尔夫球场旁边。"
+
+回答脱口而出，信心十足：“就在高尔夫球场旁边。”
 
 ===Original===
 "Well, where are the golf links?"
 
 ===Chinese===
-"那高尔夫球场在哪儿？"
+
+“那高尔夫球场在哪儿？”
 
 ===Original===
 "I don't know!"
 
 ===Chinese===
-"我不知道！"
+
+“我不知道！”
 
 ===Original===
 I was up against another of the very amusing but equally serious incidents in barnstorming life. We were over strange territory on a dark night and with a rapidly diminishing fuel supply. It was imperative to land within a very few minutes, yet it was not possible to tell one field from another, and even the line fences were not visible.
@@ -2213,7 +2320,8 @@ Locating a strange flying field by its position in relation to an equally strang
 In one instance, the story is told of a young pilot who had just learned to fly. He was taking the owner of his plane for a short flight and was demonstrating the various maneuvers he had learned. Finally he put the machine into a spin, but after several turns, discovered that he was not able to come out, and after trying vainly in every way he could remember hearing of from his instructor, he leaned forward in the cockpit and tensely informed his passenger that they were about to crash. Not realizing the seriousness of the situation, the owner replied, "What the —﻿—﻿— do you care, it's not your ship!"
 
 ===Chinese===
-有这样一个故事：讲的是一个刚学会飞行的年轻飞行员。他带着机主作短途飞行，向他演示自己学过的各种机动。最后他让飞机进入了螺旋，转了几圈后发现改不出来，又把从教官那里听来的各种办法徒劳地试了个遍，于是他俯身向前，紧张地通知乘客：他们就要坠机了。机主没有意识到情况的严重性，答道："你——的——关你什么事，这又不是你的飞机！"
+
+有这样一个故事：讲的是一个刚学会飞行的年轻飞行员。他带着机主作短途飞行，向他演示自己学过的各种机动。最后他让飞机进入了螺旋，转了几圈后发现改不出来，又把从教官那里听来的各种办法徒劳地试了个遍，于是他俯身向前，紧张地通知乘客：他们就要坠机了。机主没有意识到情况的严重性，答道：“关你他——的什么事，这又不是你的飞机！”
 
 ===Original===
 It was usually the case that a person inexperienced in the art of flying became quite disturbed over some trivial thing that was of little importance, yet was perfectly at home and enjoying life tremendously at a time when the pilot was straining every effort to avoid disaster.
@@ -2225,7 +2333,8 @@ It was usually the case that a person inexperienced in the art of flying became 
 People would argue indefinitely, trying to persuade one of us to overload the plane past its danger point by carrying more than two passengers at a time from a small field, and it was of no consequence to them whether the plane cleared the nearest trees by a safe margin, or stalled over the uppermost branches by inches. Explanations on our part were next to useless.
 
 ===Chinese===
-人们会无休止地争辩，劝我们中的某个人超载飞行——从小场地一次搭载两名以上乘客、把飞机压过危险限度；至于飞机是从最近的树梢上以安全裕度掠过，还是在树顶枝头之上几英寸处失速坠落，他们毫不在乎。我们这边的解释近乎徒劳。
+
+人们会无休止地争辩，劝我们中的某个人超载飞行——从小场地一次搭载两名以上乘客、把飞机压过危险限度；至于飞机是从最近的树梢上以安全裕度掠过，还是贴着最高树梢上方几英寸、险些失速地勉强掠过，他们毫不在乎。我们这边的解释近乎徒劳。
 
 ===Original===
 If we refused to overload the ship someone cited an example where a plane had carried several passengers at one time and it made no difference what kind of a machine it was, or how large an airport it was operating from. The fact that it carried more passengers than we did indicated that it was operated by a better pilot, and that our plane was not as safe to ride in.
@@ -2243,7 +2352,8 @@ We could struggle along close to the ground trying to get a little altitude and 
 The International Air Races were to be held, that year, at New York during the first part of October and, since our fair contracts were over by the last of September, we decided to enter in the "On to New York" competition, which was for civilian planes only, and was decided by points given for distance, speed, number of passengers carried, and the size of the engine used.
 
 ===Chinese===
-那一年的国际航空竞赛会（International Air Races）定于十月上旬在纽约举行；由于我们的集市演出合同到九月底全部结束，我们决定报名参加"飞向纽约"（On to New York）竞赛——该竞赛只限民用飞机，按飞行距离、速度、载客人数和所用发动机的大小计分定名次。
+
+那一年的国际航空竞赛会（International Air Races）定于十月上旬在纽约举行；由于我们的集市演出合同到九月底全部结束，我们决定报名参加“飞向纽约”（On to New York）竞赛——该竞赛只限民用飞机，按飞行距离、速度、载客人数和所用发动机的大小计分定名次。
 
 ===Original===
 We had our motor overhauled at Denver and expected to fly from there to San Francisco for the start. Some of the repair parts for the engine were delayed and we were several days late in leaving Denver. Even then it was only through night work and leaving a number of things undone that we got away. A fifty-gallon center section gasoline tank had been installed which, in addition to the regular fuselage tank, gave us a capacity of one hundred and seven gallons.
@@ -2333,7 +2443,8 @@ We overhauled the engine at Lincoln and worked over towards St. Louis, where we 
 At St. Louis we decided to tie up for the winter and I began instructing students for the Robertson Aircraft Corporation on OX-5 Standards. The Corporation had been awarded the air mail contract but actual operation was not to start until the next spring, so during the winter months I spent my time instructing and test flying in their commercial service.
 
 ===Chinese===
-在圣路易斯，我们决定歇业过冬，我开始为罗伯逊飞机公司执教学员，教他们飞OX-5"标准"式。公司已经拿下航邮合同，但实际运营要到次年春天才开始，于是整个冬季，我的时间都花在教学和为他们从事的商用飞行服务做试飞上。
+
+在圣路易斯，我们决定歇业过冬，我开始为罗伯逊飞机公司执教学员，教他们飞OX-5“标准”式。公司已经拿下航邮合同，但实际运营要到次年春天才开始，于是整个冬季，我的时间都花在教学和为他们从事的商用飞行服务做试飞上。
 
 ===Original===
 For the first time in my flying career I was to be in one plane longer than a few months, so in November, 1925, I enlisted in the 110th Observation Squadron of the 35th Division Missouri National Guard, and was commissioned a First Lieutenant soon afterward.
@@ -2417,7 +2528,8 @@ The advantages of air transportation are most apparent over long distances. The 
 The United States, through the efforts of the Post Office and the Department of Commerce, is being covered with a network of air mail routes, and it is only a matter of the public using this service before nearly every city in the country will be served by airlines.
 
 ===Chinese===
-在邮政局和商务部的努力下，一张航邮航线网正覆盖整个美国；只待公众使用这项服务，全国几乎每座城市就将由航线连通。
+
+在邮政部和商务部的努力下，一张航邮航线网正覆盖整个美国；只待公众使用这项服务，全国几乎每座城市就将由航线连通。
 
 ## VIII Two Emergency Jumps / 八 两次应急跳伞
 
@@ -2503,61 +2615,71 @@ Being caught in a fog at night was the cause of two of my forced jumps, the offi
 "I took off from Lambert-St. Louis Field at 4:25 p.m., September 16, 1926, and after an uneventful trip arrived at Springfield, IL, at 5:10 p.m., and Peoria, IL, at 5:55 p.m.
 
 ===Chinese===
-"我于1926年9月16日下午4点25分自兰伯特—圣路易斯机场起飞，一路无事，于下午5点10分抵达伊利诺伊州斯普林菲尔德，下午5点55分抵达伊利诺伊州皮奥里亚。
+
+“我于1926年9月16日下午4点25分自兰伯特—圣路易斯机场起飞，一路无事，于下午5点10分抵达伊利诺伊州斯普林菲尔德，下午5点55分抵达伊利诺伊州皮奥里亚。
 
 ===Original===
 "I left the Peoria Field at 6:10 p.m. There was a light ground haze, but the sky was practically clear with but scattered cumulus clouds. Darkness was encountered about 25 miles northeast of Peoria, and I took up a compass course, checking on the lights of the towns below until a low fog rolled in under me a few miles northeast of Marseilles and the Illinois River.
 
 ===Chinese===
-"我于下午6点10分离开皮奥里亚机场。地面薄雾轻笼，天空基本晴朗，只有零散的积云。约在皮奥里亚东北25英里处入夜，我转入罗盘航向，借着下方城镇的灯光核对位置，直到一团低雾在马赛利斯（Marseilles）和伊利诺伊河东北几英里处从我机下涌起。
+
+“我于下午6点10分离开皮奥里亚机场。地面薄雾轻笼，天空基本晴朗，只有零散的积云。约在皮奥里亚东北25英里处入夜，我转入罗盘航向，借着下方城镇的灯光核对位置，直到一团低雾在马赛利斯（Marseilles）和伊利诺伊河东北几英里处从我机下涌起。
 
 ===Original===
 "The fog extended from the ground up to about 600 feet, and, as I was unable to fly under it, I turned back and attempted to drop a flare and land. The flare did not function and I again headed for Maywood (Chicago's air mail port) hoping to find a break in the fog over the field. Examination disclosed that the cause of the flare failure was the short length of the release lever and that the flare might still be used by pulling out the release cable.
 
 ===Chinese===
-"雾从地面一直漫到约600英尺高。我无法从雾下飞过，便折返回来，试图投一枚照明弹后降落。照明弹没有点火，我只好再度朝梅伍德（芝加哥的航空邮政港）飞去，指望机场上空的雾有个豁口。检查发现，照明弹失灵的原因是释放杆过短，改用手拽释放钢索仍可将其使用。
+
+“雾从地面一直漫到约600英尺高。我无法从雾下飞过，便折返回来，试图投一枚照明弹后降落。照明弹没有点火，我只好再度朝梅伍德（芝加哥的航空邮政港）飞去，指望机场上空的雾有个豁口。检查发现，照明弹失灵的原因是释放杆过短，改用手拽释放钢索仍可将其使用。
 
 ===Original===
 "I continued on a compass course of 50 degrees until 7:15 p.m. when I saw a dull glow on top of the fog, indicating a town below. There were several of these light patches on the fog, visible only when looking away from the moon, and I knew them to be towns bordering Maywood. At no time, however, was I able to locate the exact position of the field, although I understand that the searchlights were directed upward and two barrels of gasoline burned in an endeavor to attract my attention. Several times I descended to the top of the fog, which was 800 to 900 feet high, according to my altimeter. The sky above was clear with the exception of scattered clouds, and the moon and stars were shining brightly. After circling around for 35 minutes I headed west to be sure of clearing Lake Michigan, and in an attempt to pick up one of the lights on the Transcontinental.
 
 ===Chinese===
-"我保持50度罗盘航向继续飞，到下午7点15分，看见雾顶泛出一团微光，表明下方有座城镇。雾面上这样的亮斑有好几处，只有背对月亮望去才看得见，我知道那是梅伍德周边的城镇。但我始终没能确定机场的确切位置——尽管听说地面把探照灯直指天空，还烧起两桶汽油，想引起我的注意。有好几次我下降到雾顶，按我的高度表，雾顶高800至900英尺。上面的天空除零散云外一派澄澈，月明星亮。盘旋35分钟后，我转向西飞，以确保避开密歇根湖，并试图找到横贯大陆航线上的一处灯光。
+
+“我保持50度罗盘航向继续飞，到下午7点15分，看见雾顶泛出一团微光，表明下方有座城镇。雾面上这样的亮斑有好几处，只有背对月亮望去才看得见，我知道那是梅伍德周边的城镇。但我始终没能确定机场的确切位置——尽管听说地面把探照灯直指天空，还烧起两桶汽油，想引起我的注意。有好几次我下降到雾顶，按我的高度表，雾顶高800至900英尺。上面的天空除零散云外一派澄澈，月明星亮。盘旋35分钟后，我转向西飞，以确保避开密歇根湖，并试图找到横贯大陆航线上的一处灯光。
 
 ===Original===
 "After flying west for fifteen minutes and seeing no break I turned southwest hoping to strike the edge of the fog south of the Illinois River. My engine stopped at 8:20 p.m., and I cut in the reserve. I was at that time only 1,500 feet high, and as the engine did not pick up as soon as I expected I shoved the flashlight in my belt and was about to release the parachute flare and jump when the engine finally took hold again. A second trial showed the main tank to be dry, and accordingly a maximum of twenty minutes' flying time left.
 
 ===Chinese===
-"向西飞了十五分钟仍不见豁口，我转向西南，指望在伊利诺伊河以南撞上雾的边缘。晚8点20分，发动机熄了火，我接通备用油箱。当时我只有1500英尺高，发动机却没有如我预期的那样迅速恢复，我把手电筒插进腰带，正要释放照明弹跳伞时，发动机终于又咬上了劲。再试一次，发现主油箱已经干了，至多还剩二十分钟的飞行时间。
+
+“向西飞了十五分钟仍不见豁口，我转向西南，指望在伊利诺伊河以南撞上雾的边缘。晚8点20分，发动机熄了火，我接通备用油箱。当时我只有1500英尺高，发动机却没有如我预期的那样迅速恢复，我把手电筒插进腰带，正要释放照明弹跳伞时，发动机终于又咬上了劲。再试一次，发现主油箱已经干了，至多还剩二十分钟的飞行时间。
 
 ===Original===
 "There were no openings in the fog and I decided to leave the ship as soon as the reserve tank was exhausted. I tried to get the mail pit open with the idea of throwing out the mail sacks, and then jumping, but was unable to open the front buckle. I knew that the risk of fire with no gasoline in the tanks was very slight and began to climb for altitude when I saw a light on the ground for several seconds. This was the first light I had seen for nearly two hours, and as almost enough gasoline for fifteen minutes' flying remained in the reserve, I glided down to 1,200 feet and pulled out the flare release cable as nearly as I could judge over the spot where the light had appeared. This time the flare functioned but only to illuminate the top of a solid bank of fog, into which it soon disappeared without showing any trace of the ground.
 
 ===Chinese===
-"雾里没有一丝空隙，我决意等备用油箱一耗尽就离机。我本想打开邮舱，把邮袋先抛出去再跳，却打不开前面的卡扣。我知道油箱空了以后起火的风险很小，便开始爬高，这时我看见地面上有一盏灯亮了几秒钟。这是近两个小时里我见到的第一盏灯；备用油箱里还剩差不多够飞十五分钟的汽油，我于是下滑到1200英尺，尽量对准那灯光出现过的地方，拉出了照明弹的释放钢索。这一回照明弹倒是燃了，却只照亮一团密实雾层的顶部，很快便隐入雾中，没有照出地面的半点踪影。
+
+“雾里没有一丝空隙，我决意等备用油箱一耗尽就离机。我本想打开邮舱，把邮袋先抛出去再跳，却打不开前面的卡扣。我知道油箱空了以后起火的风险很小，便开始爬高，这时我看见地面上有一盏灯亮了几秒钟。这是近两个小时里我见到的第一盏灯；备用油箱里还剩差不多够飞十五分钟的汽油，我于是下滑到1200英尺，尽量对准那灯光出现过的地方，拉出了照明弹的释放钢索。这一回照明弹倒是燃了，却只照亮一团密实雾层的顶部，很快便隐入雾中，没有照出地面的半点踪影。
 
 ===Original===
 "Seven minutes' gasoline remained in the gravity tank. Seeing the glow of a town through the fog I turned towards open country and nosed the plane up. At 5,000 feet the engine sputtered and died. I stepped up on the cowling and out over the right side of the cockpit, pulling the rip cord after about a 100-foot fall. The parachute, an Irving seat service type, functioned perfectly; I was falling head downward when the risers jerked me into an upright position and the chute opened. This time I saved the rip cord. I pulled the flashlight from my belt and was playing it down towards the top of the fog when I heard the plane's engine pick up. When I jumped it had practically stopped dead and I had neglected to cut the switches. Apparently when the ship nosed down an additional supply of gasoline drained to the carburetor. Soon she came into sight, about a quarter mile away and headed in the general direction of my parachute. I put the flashlight in a pocket of my flying suit preparatory to slipping the parachute out of the way if necessary. The plane was making a left spiral of about a mile diameter, and passed approximately 300 yards away from my chute, leaving me on the outside of the circle. I was undecided as to whether the plane or I was descending the more rapidly and glided my chute away from the spiral path of the ship as rapidly as I could. The ship passed completely out of sight, but reappeared in a few seconds, its rate of descent being about the same as that of the parachute. I counted the five spirals, each one a little further away than the last, before reaching the top of the fog bank.
 
 ===Chinese===
-"重力油箱里还剩七分钟的汽油。看见雾下透出一座城镇的光晕，我转向旷野，拉起机头。到5000英尺，发动机噗噗两声，停了。我蹬上整流罩，从座舱右侧翻出去，坠落约100英尺后拉开了开伞绳。这具欧文（Irving）座式军用降落伞工作得完美无缺；我正头朝下坠落，吊带猛地把我拽成直立，伞张开了。这一次我留住了开伞绳。我从腰带上拔出手电，正朝雾顶照下去，忽听飞机的发动机重新响了。跳伞时它实际上已经彻底停转，我却忘了切断电门。显然飞机一头俯下时，又有一股汽油流进了化油器。不多时它便映入眼帘，在约四分之一英里外，大体朝着我降落伞的方向飞来。我把手电揣进飞行服口袋，准备必要时把降落伞滑出它的航道。飞机正划着直径约一英里的左螺旋，从离我的伞约300码处掠过，把我留在了圈外。我一时拿不准是飞机降得快还是我降得快，便竭力操纵降落伞避开飞机的螺旋轨迹。飞机一度完全消失，几秒钟后又浮现出来，下降率与降落伞大体相当。在到达雾顶之前，我数完了它的五圈螺旋，一圈比一圈离我更远。
+
+“重力油箱里还剩七分钟的汽油。看见雾下透出一座城镇的光晕，我转向旷野，拉起机头。到5000英尺，发动机噗噗两声，停了。我蹬上整流罩，从座舱右侧翻出去，坠落约100英尺后拉开了开伞绳。这具欧文（Irving）座式军用降落伞工作得完美无缺；我正头朝下坠落，吊带猛地把我拽成直立，伞张开了。这一次我留住了开伞绳。我从腰带上拔出手电，正朝雾顶照下去，忽听飞机的发动机重新响了。跳伞时它实际上已经彻底停转，我却忘了切断电门。显然飞机一头俯下时，又有一股汽油流进了化油器。不多时它便映入眼帘，在约四分之一英里外，大体朝着我降落伞的方向飞来。我把手电揣进飞行服口袋，准备必要时把降落伞滑出它的航道。飞机正划着直径约一英里的左螺旋，从离我的伞约300码处掠过，把我留在了圈外。我一时拿不准是飞机降得快还是我降得快，便竭力操纵降落伞避开飞机的螺旋轨迹。飞机一度完全消失，几秒钟后又浮现出来，下降率与降落伞大体相当。在到达雾顶之前，我数完了它的五圈螺旋，一圈比一圈离我更远。
 
 ===Original===
 "When I settled into the fog I knew that the ground was within 1,000 feet and reached for the flashlight, but found it to be missing. I could see neither earth nor stars and had no idea what kind of territory was below. I crossed my legs to keep from straddling a branch or wire, guarded my face with my hands and waited. Presently I saw the outline of the ground and a moment later was down in a cornfield. The corn was over my head and the chute was lying on top of the corn stalks. I hurriedly packed it and started down a corn row. The ground visibility was about 100 yards. In a few minutes I came to a stubble field and some wagon tracks which I followed to a farmyard a quarter mile away. After reaching the farmyard I noticed auto headlights playing over the roadside. Thinking that someone might have located the wreck of the plane I walked over to the car. The occupants asked whether I had heard an airplane crash and it required some time to explain to them that I had been piloting the plane, and yet was searching for it myself. I had to display the parachute as evidence before they were thoroughly convinced. The farmer was sure, as were most others in a 3-mile radius, that the ship had just missed his house and crashed nearby. In fact, he could locate within a few rods the spot where he heard it hit the ground, and we spent an unsuccessful quarter hour hunting for the wreck in that vicinity before going to the farmhouse to arrange for a searching party and telephone St. Louis and Chicago.
 
 ===Chinese===
-"沉入雾中的那一刻，我知道地面就在1000英尺之内，伸手去掏手电，却发现手电不见了。我看不见大地也看不见星星，完全不知道下面是什么地形。我盘起双腿，免得跨坐在树枝或电线上，双手护住脸，等着。不多时，我看见了地面的轮廓，转眼便落进了一片玉米地。玉米高过头顶，降落伞摊在玉米秆上。我匆匆把伞收拢打包，顺着一条玉米垄走出去。地面能见度约100码。几分钟后，我走到一片茬地和几道车辙旁，循着车辙走到四分之一英里外的一处农院。到了农院，我注意到汽车前灯在路边扫来扫去。想着或许有人已经找到飞机残骸，我便朝那辆车走去。车上的人问我是否听见飞机坠毁，我费了好一番口舌才让他们明白：驾驶那架飞机的正是我，而我自己也正在找它。直到我把降落伞亮出来作证，他们才彻底信服。这位农夫——连同方圆3英里内的大多数人——都笃信飞机擦着他家房顶过去，就坠在附近。他甚至能在几杆地之内指出他听见飞机砸地的位置。我们在那一带徒劳地搜寻了一刻钟，才回农舍去组织搜寻队，并给圣路易斯和芝加哥挂电话。
+
+“沉入雾中的那一刻，我知道地面就在1000英尺之内，伸手去掏手电，却发现手电不见了。我看不见大地也看不见星星，完全不知道下面是什么地形。我盘起双腿，免得跨坐在树枝或电线上，双手护住脸，等着。不多时，我看见了地面的轮廓，转眼便落进了一片玉米地。玉米高过头顶，降落伞摊在玉米秆上。我匆匆把伞收拢打包，顺着一条玉米垄走出去。地面能见度约100码。几分钟后，我走到一片茬地和几道车辙旁，循着车辙走到四分之一英里外的一处农院。到了农院，我注意到汽车前灯在路边扫来扫去。想着或许有人已经找到飞机残骸，我便朝那辆车走去。车上的人问我是否听见飞机坠毁，我费了好一番口舌才让他们明白：驾驶那架飞机的正是我，而我自己也正在找它。直到我把降落伞亮出来作证，他们才彻底信服。这位农夫——连同方圆3英里内的大多数人——都笃信飞机擦着他家房顶过去，就坠在附近。他甚至能在几杆地之内指出他听见飞机砸地的位置。我们在那一带徒劳地搜寻了一刻钟，才回农舍去组织搜寻队，并给圣路易斯和芝加哥挂电话。
 
 ===Original===
 "I had just put in the long distance calls when the phone rang and we were notified that the plane had been found in a cornfield over two miles away. It took several minutes to reach the site of the crash, due to the necessity of slow driving through the fog, and a small crowd had already assembled when we arrived. The plane was wound up in a ball-shaped mass. It had narrowly missed one farmhouse and had hooked its left wing in a grain shock a quarter mile beyond. The ship had landed on the left wing and wheel and skidded along the ground for 80 yards, going through one fence before coming to rest in the edge of a cornfield about 100 yards short of a barn. The mail pit was laid open and one sack of mail was on the ground. The mail, however, was uninjured.
 
 ===Chinese===
-"长途电话刚挂通，铃就响了，有人通知说飞机已在两英里外的一片玉米地里找到。雾中只能缓行，赶了好几分钟才到坠机现场，我们抵达时已聚起一小群人。飞机绞成了一团球状残骸。它险险擦过一座农舍，左翼又钩在再过去四分之一英里处的一个禾捆堆上。飞机以左翼和机轮触地，贴着地面滑了80码，撞穿一道围栏，最后停在玉米地边上，离一座谷仓还差约100码。邮舱豁开，一袋邮件散在地上，但邮件本身安然无恙。
+
+“长途电话刚挂通，铃就响了，有人通知说飞机已在两英里外的一片玉米地里找到。雾中只能缓行，赶了好几分钟才到坠机现场，我们抵达时已聚起一小群人。飞机绞成了一团球状残骸。它险险擦过一座农舍，左翼又钩在再过去四分之一英里处的一个禾捆堆上。飞机以左翼和机轮触地，贴着地面滑了80码，撞穿一道围栏，最后停在玉米地边上，离一座谷仓还差约100码。邮舱豁开，一袋邮件散在地上，但邮件本身安然无恙。
 
 ===Original===
 "The sheriff from Ottawa arrived, and we took the mail to the Ottawa Post Office to be entrained at 3:30 a.m. for Chicago."
 
 ===Chinese===
-"渥太华（Ottawa）来的治安官到了，我们把邮件送进渥太华邮局，于凌晨3点30分转火车运往芝加哥。"
+
+“渥太华（Ottawa）来的治安官到了，我们把邮件送进渥太华邮局，于凌晨3点30分转火车运往芝加哥。”
 
 ===Original===
 When the wreck was inspected a few days later it was discovered that a mechanic had removed the 110 gallon gasoline tank to repair a leak and had replaced it with an 85 gallon tank without notifying anyone of the change. Consequently instead of being able to return to our field at Peoria, IL, and clear visibility, I ran out of fuel while still over the fog bank.
@@ -2581,7 +2703,8 @@ After circling in the vicinity of Peoria for 30 minutes, I decided to try and fi
 For the next half hour the flight northeast was at about 2,000 feet altitude and then at 600 feet. There were now numerous breaks in the clouds and occasionally ground lights could be seen from over 500 feet. After passing over the light of a small town a fairly clear space in the clouds was encountered. I pulled up to about 600 feet, released the parachute flare, whipped the ship around to get into the wind and under the flare which lit at once. Instead of floating down slowly, however, it dropped like a rock. I could see the ground for only an instant and then there was total darkness. Meantime the ship was in a steep bank, and being blinded by the intense light I had trouble righting it. An effort to find the ground with the wing lights was in vain as their glare was worse than useless in the haze.
 
 ===Chinese===
-此后半小时，东北航程先在约2000英尺高度、后在600英尺高度进行。这时云层出现了许多豁口，偶尔从500多英尺的高度也能看见地面灯光。飞过一座小镇的灯光之后，云中遇到了一片相当晴空。我拉起到约600英尺，放出照明弹，猛地掉头对风，钻到照明弹下方——它应声点亮。然而它并不缓缓飘降，而是像石头一样直坠而下。我只来得及看地面一眼，随即坠入一片漆黑。此时飞机正处于陡峭坡度中，我被强光晃得眼花，费了番周折才把它改平。想借翼灯找地面也是徒劳，它们的眩光在雾霭中非但无用，反而更糟。
+
+此后半小时，东北航程先在约2000英尺高度、后在600英尺高度进行。这时云层出现了许多豁口，偶尔从500多英尺的高度也能看见地面灯光。飞过一座小镇的灯光之后，云中遇到了一片相当晴朗的空隙。我拉起到约600英尺，放出照明弹，猛地掉头对风，钻到照明弹下方——它应声点亮。然而它并不缓缓飘降，而是像石头一样直坠而下。我只来得及看地面一眼，随即坠入一片漆黑。此时飞机正处于陡峭坡度中，我被强光晃得眼花，费了番周折才把它改平。想借翼灯找地面也是徒劳，它们的眩光在雾霭中非但无用，反而更糟。
 
 ===Original===
 When about ten minutes of gas remained in the pressure tank and still not the faintest outline of any object on the ground could be seen, I decided to leave the ship rather than attempt to land blindly. I turned back southwest toward less populated country and started climbing in an attempt to get over the clouds before jumping. The main tank went dry at 7:50 p.m. and the reserve twenty minutes later. The altimeter then registered approximately 14,000 feet, yet the top of the clouds was apparently several thousand feet higher. Rolling the stabilizer back, I cut out the switches, pulled the ship up into a stall and was about to go over the right side of the cockpit when the right wing began to drop. In this position the plane would gather speed and spiral to the right, possibly striking the parachute after its first turn. I returned to the controls, righted the plane and then dove over the left side of the cockpit while the air speed registered about 70 miles per hour and the altimeter 13,000 feet. The rip cord was pulled immediately after clearing the stabilizer. The Irving chute functioned perfectly. I left the ship head first and was falling in this position when the risers whipped me around into an upright position and the chute opened. The last I saw of the DH was as it disappeared into the clouds just after the chute opened. It was snowing and very cold. For the first minute or so the parachute descended smoothly and then commenced an excessive oscillation which continued for about five minutes and which could not be checked. The first indication of the nearness of the chute to the ground was a gradual darkening of the space below. The snow had turned to rain and, although the chute was thoroughly soaked, its oscillation had greatly decreased. I directed the beam from my 500 ft. spotlight downward, but the ground appeared so suddenly that I landed directly on top of a barbed wire fence without seeing it. The fence helped to break the fall and the barbs did not penetrate my heavy flying suit. The chute was blown over the fence and was held open for some time by the gusts of wind before collapsing.
@@ -2671,7 +2794,8 @@ Undoubtedly in a few years the United States will be covered with a network of p
 Transatlantic service is still in the future. Extensive research and careful study will be required before any regular schedule between America and Europe can be maintained. Multi-motored flying boats with stations along the route will eventually make transoceanic airlines practical but their development must be based on a solid foundation of experience and equipment.
 
 ===Chinese===
-跨大西洋航运尚在未来。要在美洲与欧洲之间维持任何定期班期，还需广泛的研究与审慎的筹划。多发动机飞船配上沿线航站，终将使跨洋航线成为现实，但其发展必须建立在经验与装备的坚实根基之上。
+
+跨大西洋航运尚在未来。要在美洲与欧洲之间维持任何定期班期，还需广泛的研究与审慎的筹划。多发动机水上飞机配上沿线航站，终将使跨洋航线成为现实，但其发展必须建立在经验与装备的坚实根基之上。
 
 ## IX San Diego–St. Louis–New York / 九 圣迭戈—圣路易斯—纽约
 
@@ -2709,7 +2833,8 @@ The reliability of the modern air-cooled radial engine is so great that the chan
 After careful investigation I decided that a single motored monoplane was, for my purpose, the type most suited to a long distance flight, and after two more trips to the east coast and several conferences in St. Louis, an order was placed with the Ryan Airlines of San Diego, California, on February 28, 1927, for a plane equipped with a Wright Whirlwind J5-C 200 hp radial air-cooled motor and Pioneer navigating instruments including the Earth Inductor Compass.
 
 ===Chinese===
-经过仔细调研，我认定就我的目的而言，单发动机单翼机是最适合远程飞行的机型。又两度赴东海岸、并在圣路易斯开了几次会之后，1927 年 2 月 28 日，我们向加利福尼亚州圣迭戈的瑞安航空公司（Ryan Airlines）下了订单，订购一架飞机，配装莱特"旋风"J-5C 200 马力气冷星型发动机（Wright Whirlwind J5-C）和包括地磁感应罗盘（Earth Inductor Compass）在内的先锋牌（Pioneer）导航仪表。
+
+经过仔细调研，我认定就我的目的而言，单发动机单翼机是最适合远程飞行的机型。又两度赴东海岸、并在圣路易斯开了几次会之后，1927 年 2 月 28 日，我们向加利福尼亚州圣迭戈的瑞安航空公司（Ryan Airlines）下了订单，订购一架飞机，配装莱特“旋风”J-5C 200 马力气冷星型发动机（Wright Whirlwind J5-C）和包括地磁感应罗盘（Earth Inductor Compass）在内的先锋牌（Pioneer）导航仪表。
 
 ===Original===
 I went to San Diego to place the order and remained in California during the entire construction of the plane.
@@ -2797,7 +2922,8 @@ The following is a list of the equipment carried on the flight:
 Near the end of April the factory work was completed and early one morning, the 46 ft. wing was taken out of the second floor of the factory onto the top of a freight car and then lowered to a waiting truck by means of a gasoline crane. A few days later the plane was completely assembled in its hangar, and on April 28th, or sixty days after the order had been placed, I gave the *Spirit of St. Louis* her test flight. The actual performance was above the theoretical. The plane was off the ground in six and one-eighth seconds, or in 165 feet, and was carrying over 400 lbs. in extra gas tanks and equipment. The high speed was 130 mph and the climb excellent.
 
 ===Chinese===
-四月底，工厂的活儿完工了。一天清晨，46 英尺长的机翼从工厂二楼吊出，放到一节棚车顶上，再用一台汽油起重机放落到等候的卡车上。几天后，飞机在机库里完成总装。4 月 28 日，即下单后的第六十天，我驾驶"圣路易斯精神号"（Spirit of St. Louis）进行了试飞。实际表现超出了理论值。飞机在六又八分之一秒内、也就是 165 英尺内离地，此时还载着 400 多磅的副油箱和装备。最高速度为每小时 130 英里，爬升性能极佳。
+
+四月底，工厂的活儿完工了。一天清晨，46 英尺长的机翼从工厂二楼吊出，放到一节棚车顶上，再用一台汽油起重机放落到等候的卡车上。几天后，飞机在机库里完成总装。4 月 28 日，即下单后的第六十天，我驾驶“圣路易斯精神号”（Spirit of St. Louis）进行了试飞。实际表现超出了理论值。飞机在六又八分之一秒内、也就是 165 英尺内离地，此时还载着 400 多磅的副油箱和装备。最高速度为每小时 130 英里，爬升性能极佳。
 
 ===Original===
 The load tests were made from the old Camp Kearney parade-grounds near San Diego. At daybreak, one foggy morning, I took off from the field at Dutch Flats and headed for the Army's three kilometer speed course along Coronado Strand. The visibility became extremely bad over San Diego harbor and I was forced to land at Rockwell Field, North Island, and wait for the fog to lift before running the speed tests. The sun soon dispelled the fog and I took the plane four times over the speed course at an average of 128 mph in a slight cross wind. I was carrying about 25 gals. of gasoline and over 400 lbs. of extra tanks and equipment. On the way to Camp Kearney I ran a number of tests on the relation of motor rpm to air speed, and by the time I reached the old parade-grounds' field I had collected quite a bit of valuable test data.
@@ -2809,7 +2935,8 @@ The load tests were made from the old Camp Kearney parade-grounds near San Diego
 I decided to run one more test before landing and had it about halfway completed when I allowed the data board to come too close to the window where a gust of air carried it out of the cockpit. I was flying over mesquite, over five miles from Camp Kearney, at about a 1,200-foot altitude at the time, and could only spiral around and watch the board flutter down into the top of a mesquite bush. There was a small clearing about 200 yards from the bush, in which it was possible to land a slow ship. I landed at Camp Kearney and sent for one of the cabin Hisso Standards used by the Ryan Airlines for their passenger service between San Diego and Los Angeles. When the Standard arrived I flew over and landed in the clearing near the lost board which was clearly visible from the air; but, after a fifteen minute search, I was unable to locate it from the ground in the thick mesquite. So I took off my coat and spread it over the top of another bush, then took the air again with the Standard to locate the board in relation to the coat.
 
 ===Chinese===
-我决定落地前再做一个测试，做到一半时，我让数据板离舷窗太近，一阵风把它卷出了座舱。当时我正飞在牧豆树丛上空，离卡尼营五英里多，高度约 1,200 英尺，只能盘旋着，看那张板子飘飘荡荡落进一丛牧豆树的树冠。离那丛树约 200 码处有一小片空地，可以让一架低速飞机降落。我在卡尼营落地，派人去取瑞安公司用于圣迭戈—洛杉矶客运业务的一架舱式"希索"标准机（cabin Hisso Standard）。标准机一到，我就飞过去降落在遗失的数据板附近的空地上——从空中看它清清楚楚；可在茂密的牧豆树丛里，我找了十五分钟也没能从地面找到它。于是我脱下外套，铺在另一丛树的顶上，再驾着标准机升空，以外套为参照来确定数据板的位置。
+
+我决定落地前再做一个测试，做到一半时，我让数据板离舷窗太近，一阵风把它卷出了座舱。当时我正飞在牧豆树丛上空，离卡尼营五英里多，高度约 1,200 英尺，只能盘旋着，看那张板子飘飘荡荡落进一丛牧豆树的树冠。离那丛树约 200 码处有一小片空地，可以让一架低速飞机降落。我在卡尼营落地，派人去取瑞安公司用于圣迭戈—洛杉矶客运业务的一架舱式“希索”标准机（cabin Hisso Standard）。标准机一到，我就飞过去降落在遗失的数据板附近的空地上——从空中看它清清楚楚；可在茂密的牧豆树丛里，我找了十五分钟也没能从地面找到它。于是我脱下外套，铺在另一丛树的顶上，再驾着标准机升空，以外套为参照来确定数据板的位置。
 
 ===Original===
 I had no difficulty in locating them both and found them to be about fifty yards apart. I landed again but could not locate the board, so moved my coat to the spot where I thought it should be and took off again. This time I had placed the coat within twenty feet of the data board, but it required several minutes' search in the thick mesquite to finally locate it.
@@ -2821,7 +2948,8 @@ I had no difficulty in locating them both and found them to be about fifty yards
 After I returned to Camp Kearney with the Standard, we made preparations for the weight tests of the *Spirit of St. Louis*.
 
 ===Chinese===
-我驾标准机回到卡尼营后，我们着手准备"圣路易斯精神号"的重量测试。
+
+我驾标准机回到卡尼营后，我们着手准备“圣路易斯精神号”的重量测试。
 
 ===Original===
 The tests were to be made starting with a light load and increasing the weight carried by about fifty gallons of fuel for each test up to three hundred gallons, which was to be the maximum load tested. The plane passed its tests easily and took off with three hundred gallons in twenty seconds or 1,026 feet, and made a maximum speed of 124 miles per hour. The tests were made in a quartering wind varying from two to nine miles per hour and at an elevation of about six hundred feet above sea level.
@@ -2955,7 +3083,8 @@ The field was a little soft due to the rain during the night and the heavily loa
 I turned slightly to the right to avoid some high trees on a hill directly ahead, but by the time I had gone a few hundred yards I had sufficient altitude to clear all obstructions and throttled the engine down to 1,750 rpm. I took up a compass course at once and soon reached Long Island Sound where the Curtiss Oriole with its photographer, which had been escorting me, turned back.
 
 ===Chinese===
-我稍稍右转，避开正前方一座山丘上的几棵大树；不过飞出几百码后，高度已足以越过一切障碍，我把发动机转速收到 1,750 转/分。我随即转入罗盘航向，很快到达长岛海峡（Long Island Sound），一直为我护航的那架载着摄影师的柯蒂斯"黄鹂"式在那里折返了。
+
+我稍稍右转，避开正前方一座山丘上的几棵大树；不过飞出几百码后，高度已足以越过一切障碍，我把发动机转速收到 1,750 转/分。我随即转入罗盘航向，很快到达长岛海峡（Long Island Sound），一直为我护航的那架载着摄影师的柯蒂斯“黄鹂”式在那里折返了。
 
 ===Original===
 The haze soon cleared and from Cape Cod through the southern half of Nova Scotia the weather and visibility were excellent. I was flying very low, sometimes as close as ten feet from the trees and water.
@@ -2991,7 +3120,8 @@ For many miles between Nova Scotia and Newfoundland the ocean was covered with c
 I had taken up a course for St. Johns, which is south of the great Circle from New York to Paris, so that there would be no question of the fact that I had passed Newfoundland in case I was forced down in the north Atlantic.
 
 ===Chinese===
-我取的是飞往圣约翰斯（St. Johns）的航向，它在纽约—巴黎大圆航线以南——这样，万一我被迫降落在北大西洋，"已飞过纽芬兰"这一事实便无可置疑。
+
+我取的是飞往圣约翰斯（St. Johns）的航向，它在纽约—巴黎大圆航线以南——这样，万一我被迫降落在北大西洋，“已飞过纽芬兰”这一事实便无可置疑。
 
 ===Original===
 I passed over numerous icebergs after leaving St. Johns, but saw no ships except near the coast.
@@ -3075,7 +3205,8 @@ During the day I saw a number of porpoises and a few birds but no ships, althoug
 The first indication of my approach to the European Coast was a small fishing boat which I first noticed a few miles ahead and slightly to the south of my course. There were several of these fishing boats grouped within a few miles of each other.
 
 ===Chinese===
-我逼近欧洲海岸的第一个迹象，是一条小小的渔船，最初出现在前方几英里、航线路偏南的地方。这样的渔船有好几条，彼此相距不过几英里，聚在一处。
+
+我逼近欧洲海岸的第一个迹象，是一条小小的渔船，最初出现在前方几英里、航线略偏南的地方。这样的渔船有好几条，彼此相距不过几英里，聚在一处。
 
 ===Original===
 I flew over the first boat without seeing any signs of life. As I circled over the second, however, a man's face appeared, looking out of the cabin window.
@@ -3087,7 +3218,8 @@ I flew over the first boat without seeing any signs of life. As I circled over t
 I have carried on short conversations with people on the ground by flying low with throttled engine, shouting a question, and receiving the answer by some signal. When I saw this fisherman I decided to try to get him to point towards land. I had no sooner made the decision than the futility of the effort became apparent. In all likelihood he could not speak English, and even if he could he would undoubtedly be far too astounded to answer. However, I circled again and closing the throttle as the plane passed within a few feet of the boat I shouted, "Which way is Ireland?" Of course the attempt was useless, and I continued on my course.
 
 ===Chinese===
-我以前曾用这样的办法与地上的人作过简短的交谈：收小油门低飞，喊出问题，再靠某种信号收到回答。见到这个渔夫时，我决定试试让他指一指陆地的方向。可这个念头刚起，其徒劳便显而易见了。十有八九他不会讲英语；即便会，也必定惊得目瞪口呆，无从答起。不过我还是又绕了一圈，当飞机在离船几英尺处掠过时，我收了油门，喊道："爱尔兰在哪个方向？"这番尝试当然毫无用处，我只好继续赶路。
+
+我以前曾用这样的办法与地上的人作过简短的交谈：收小油门低飞，喊出问题，再靠某种信号收到回答。见到这个渔夫时，我决定试试让他指一指陆地的方向。可这个念头刚起，其徒劳便显而易见了。十有八九他不会讲英语；即便会，也必定惊得目瞪口呆，无从答起。不过我还是又绕了一圈，当飞机在离船几英尺处掠过时，我收了油门，喊道：“爱尔兰在哪个方向？”这番尝试当然毫无用处，我只好继续赶路。
 
 ===Original===
 Less than an hour later a rugged and semi-mountainous coastline appeared to the northeast. I was flying less than two hundred feet from the water when I sighted it. The shore was fairly distinct and not over ten or fifteen miles away. A light haze coupled with numerous local storm areas had prevented my seeing it from a long distance.
@@ -3189,7 +3321,8 @@ For nearly half an hour I was unable to touch the ground, during which time I wa
 The French military flyers very resourcefully took the situation in hand. A number of them mingled with the crowd; then, at a given signal, they placed my helmet on an American correspondent and cried: "Here is Lindbergh." That helmet on an American was sufficient evidence. The correspondent immediately became the center of attraction, and while he was being taken protestingly to the Reception Committee via a rather devious route, I managed to get inside one of the hangars.
 
 ===Chinese===
-法国军方飞行员们机敏果断地控制了局面。他们中的几个人混入人群，然后按约定的信号，把我的飞行帽扣在一名美国记者头上，高喊："林德伯格在这里！"飞行帽扣在美国人头上，便是铁证。那位记者立刻成了万众瞩目的人物，正当他一路抗议着、被绕着弯儿送往接待委员会时，我设法钻进了一座机库。
+
+法国军方飞行员们机敏果断地控制了局面。他们中的几个人混入人群，然后按约定的信号，把我的飞行帽扣在一名美国记者头上，高喊：“林德伯格在这里！”飞行帽扣在美国人头上，便是铁证。那位记者立刻成了万众瞩目的人物，正当他一路抗议着、被绕着弯儿送往接待委员会时，我设法钻进了一座机库。
 
 ===Original===
 Meanwhile a second group of soldiers and police had surrounded the plane and soon placed it out of danger in another hangar.
@@ -3237,7 +3370,8 @@ My words to all those friends in Europe are inadequate, but my feelings of appre
 Conclusion
 
 ===Chinese===
-结论
+
+结语
 
 ===Original===
 When I was contemplating the flight to Paris I looked forward to making a short tour of Europe with especial regard to the various airports and aeronautical activities.
@@ -3249,25 +3383,29 @@ When I was contemplating the flight to Paris I looked forward to making a short 
 After I arrived, however, the necessity for returning to America in the near future became apparent and, after a consultation with Ambassador Houghton, who informed me that President Coolidge was sending the cruiser *Memphis* to Cherbourg for my return journey to America, I flew the *Spirit of St. Louis* to Gosport early one morning. There it was dismantled and crated, through the courtesy of the Royal Air Force which also placed a Woodcock pursuit plane at my disposal.
 
 ===Chinese===
-然而抵达之后，尽快返回美国的必要性日益明显。与霍顿大使（Ambassador Houghton）商议后——他告知我柯立芝总统正派"孟菲斯"号（Memphis）巡洋舰赴瑟堡接我回美——一天清晨，我驾驶"圣路易斯精神号"飞往戈斯波特（Gosport）。承蒙英国皇家空军（Royal Air Force）的善意，飞机在那里被拆卸装箱，他们还拨给我一架"丘鹬"式（Woodcock）驱逐机使用。
+
+然而抵达之后，尽快返回美国的必要性日益明显。与霍顿大使（Ambassador Houghton）商议后——他告知我柯立芝总统正派“孟菲斯”号（Memphis）巡洋舰赴瑟堡接我回美——一天清晨，我驾驶“圣路易斯精神号”飞往戈斯波特（Gosport）。承蒙英国皇家空军（Royal Air Force）的善意，飞机在那里被拆卸装箱，他们还拨给我一架“丘鹬”式（Woodcock）驱逐机使用。
 
 ===Original===
 I returned to London in the Woodcock and a few days later flew to Paris in another R.A.F. machine of the same type.
 
 ===Chinese===
-我驾着"丘鹬"式返回伦敦，几天后又驾驶皇家空军的另一架同型机飞往巴黎。
+
+我驾着“丘鹬”式返回伦敦，几天后又驾驶皇家空军的另一架同型机飞往巴黎。
 
 ===Original===
 I remained overnight in Paris, and early the next morning flew a French Breguet to Cherbourg where the cruiser *Memphis* was waiting.
 
 ===Chinese===
-我在巴黎过了一夜，次日一早驾驶一架法国布雷盖机（Breguet）飞往瑟堡，"孟菲斯"号巡洋舰正在那里等候。
+
+我在巴黎过了一夜，次日一早驾驶一架法国布雷盖机（Breguet）飞往瑟堡，“孟菲斯”号巡洋舰正在那里等候。
 
 ===Original===
 Admiral Burrage met me at the dock, and after going aboard the *Memphis* I became acquainted with Captain Lackey and the officers of the ship. During the trip across they extended every courtesy and did everything within their power to make the voyage a pleasant one.
 
 ===Chinese===
-伯拉奇海军上将（Admiral Burrage）到码头迎接我。登上"孟菲斯"号后，我结识了拉基舰长（Captain Lackey）和舰上的军官们。横渡大西洋的一路上，他们礼数周全，竭尽所能让这次航行愉快舒适。
+
+伯拉奇海军上将（Admiral Burrage）到码头迎接我。登上“孟菲斯”号后，我结识了拉基舰长（Captain Lackey）和舰上的军官们。横渡大西洋的一路上，他们礼数周全，竭尽所能让这次航行愉快舒适。
 
 ===Original===
 A description of my welcome back to the United States would, in itself, be sufficient to fill a larger volume than this. I am not an author by profession, and my pen could never express the gratitude which I feel towards the American people.
@@ -3325,25 +3463,29 @@ By Fitzhugh Green
 Charles A. Lindbergh was the "dark horse" of the New York to Paris flight; also he flew alone. These two facts, combined with the tragic disappearance of the French transatlantic fliers, Nungesser and Coli, shortly before he left New York, emphasized the suspense with which Paris awaited his arrival.
 
 ===Chinese===
-查尔斯·A·林德伯格是纽约—巴黎飞行中的一匹"黑马"，何况他是独自飞行。这两点，加上法国跨大西洋飞行员农热塞尔与科利在他离开纽约前不久悲剧性的失踪，更凸显了巴黎等待他到来时的那份悬念。
+
+查尔斯·A·林德伯格是纽约—巴黎飞行中的一匹“黑马”，何况他是独自飞行。这两点，加上法国跨大西洋飞行员农热塞尔与科利在他离开纽约前不久悲剧性的失踪，更凸显了巴黎等待他到来时的那份悬念。
 
 ===Original===
 He landed safely on a dark night about on schedule time. This was the culmination of what might be called the mechanical aspect of his success.
 
 ===Chinese===
-他在一个漆黑的夜晚安全着陆，时间几乎分毫不差。这可以称作他成功中"机械层面"的顶点。
+
+他在一个漆黑的夜晚安全着陆，时间几乎分毫不差。这可以称作他成功中“机械层面”的顶点。
 
 ===Original===
 In consequence of these unique but rather simple circumstances it was natural that there should follow a good deal of notoriety for the flier. Already the so-called "transatlantic Air Race" had received much advertising. Several planes had been grooming for the long flight; and there had been much speculation about the practicability of such an effort. Lindbergh's landing figuratively rang the bell as the winner came under the wire.
 
 ===Chinese===
-由于这些独特而又相当简单的情况，这位飞行员随之声名大噪，实属自然。所谓"跨大西洋飞行竞赛"早已广为宣传，好几架飞机都在为这次长途飞行厉兵秣马，关于此举是否可行的猜测也众说纷纭。林德伯格的降落，形象地说，便是赛马夺冠冲线时铃响的一刻。
+
+由于这些独特而又相当简单的情况，这位飞行员随之声名大噪，实属自然。所谓“跨大西洋飞行竞赛”早已广为宣传，好几架飞机都在为这次长途飞行厉兵秣马，关于此举是否可行的猜测也众说纷纭。林德伯格的降落，形象地说，便是赛马夺冠冲线时铃响的一刻。
 
 ===Original===
 The first man over was bound to be recognized as an audacious pioneer. Without regard for his character, creed or aspirations the world was going to come forward and say "Well done!"
 
 ===Chinese===
-第一个飞过去的人，注定会被公认为胆识过人的先驱。世界会走上前来道一声"干得好！"——全然不管他的品性、信仰或志向如何。
+
+第一个飞过去的人，注定会被公认为胆识过人的先驱。世界会走上前来道一声“干得好！”——全然不管他的品性、信仰或志向如何。
 
 ===Original===
 The first man to fly from New York to Paris was bound to be fêted and decorated. He would tell the story of his flight and there would be ephemeral discussion of its bearing on the future of aviation. Wild speculation about the world being on the brink of a great air age would follow.
@@ -3385,7 +3527,8 @@ The reason Lindbergh's story is different is that when his plane came to a halt 
 The phenomenon of Lindbergh took its start with his flight across the ocean; but in its entirety it was almost as distinct from that flight as though he had never flown at all.
 
 ===Chinese===
-"林德伯格现象"发端于他的越洋飞行；但就其全部而言，它与那次飞行几乎是两回事，仿佛他压根儿没有飞过一样。
+
+“林德伯格现象”发端于他的越洋飞行；但就其全部而言，它与那次飞行几乎是两回事，仿佛他压根儿没有飞过一样。
 
 ===Original===
 It is probable that in the three ensuing weeks Lindbergh loosed the greatest torrent of mass emotion ever witnessed in human history.
@@ -3397,19 +3540,22 @@ It is probable that in the three ensuing weeks Lindbergh loosed the greatest tor
 This narrative is a record of events, not an analysis. It therefore cannot pretend to explain the "phenomenon of Lindbergh." Whether it was his modesty or his looks or his refusal to be tempted by money or by fame that won him such a following we cannot say. Perhaps the world was ripe for a youth with a winning smile to flash across its horizon and by the brilliance of his achievement momentarily to dim the ugliness of routine business, politics and crime. Many said that his sudden meteor-like appearance from obscurity was an act of Providence.
 
 ===Chinese===
-这篇记叙是事件的实录，不是分析。因此它不敢妄称能解释"林德伯格现象"。究竟是他的谦逊、他的容貌，还是他不为金钱名位所动的品格，为他赢得了这样的拥戴，我们无从断言。也许这个世界正当其时，期待一个带着动人微笑的青年掠过它的天际，以他成就的光辉，一时遮蔽了日常商业、政治与罪行的丑陋。许多人说，他如流星般从无名之境骤然现身，乃是天意的安排。
+
+这篇记叙是事件的实录，不是分析。因此它不敢妄称能解释“林德伯格现象”。究竟是他的谦逊、他的容貌，还是他不为金钱名位所动的品格，为他赢得了这样的拥戴，我们无从断言。也许这个世界正当其时，期待一个带着动人微笑的青年掠过它的天际，以他成就的光辉，一时遮蔽了日常商业、政治与罪行的丑陋。许多人说，他如流星般从无名之境骤然现身，乃是天意的安排。
 
 ===Original===
 Whatever the reason for it all, the fact remains that there was a definite "phenomenon of Lindbergh" quite the like of which the world had never seen. This strange phenomenon is the opening fact of our simple narrative of events culled from a list far too long to include in the space allowed.
 
 ===Chinese===
-无论这一切缘何而起，事实终归是：确曾有过一种"林德伯格现象"，世界从未见过它的同类。这个奇特的现象，是我们这篇朴实记事的第一个事实——诸般事件采撷自一份长得远非篇幅所能容纳的清单。
+
+无论这一切缘何而起，事实终归是：确曾有过一种“林德伯格现象”，世界从未见过它的同类。这个奇特的现象，是我们这篇朴实记事的第一个事实——诸般事件采撷自一份长得远非篇幅所能容纳的清单。
 
 ===Original===
 All who followed press accounts of the flier's adventures after landing agree that his "meteor" did not glow in its full radiance at first. There was a faint but unmistakable artificiality in the news reports on this side of the Atlantic immediately following his arrival in Paris. To be sure, unstinted praise was poured on his courage and on the skill of his unprecedented flight. But the true Lindbergh had not yet impressed itself upon America.
 
 ===Chinese===
-凡是追踪过报刊对这位飞行员落地后种种经历报道的人，都承认他的"流星"起初并未放出全部光芒。他抵达巴黎之后，大西洋这一岸紧接着出现的新闻报道里，有一种虽淡薄却分明可辨的做作。不错，人们把毫不吝惜的赞颂倾倒在他的勇气和他史无前例的飞行技艺上，但真正的林德伯格，还没有烙进美国的人心。
+
+凡是追踪过报刊对这位飞行员落地后种种经历报道的人，都承认他的“流星”起初并未放出全部光芒。他抵达巴黎之后，大西洋这一岸紧接着出现的新闻报道里，有一种虽淡薄却分明可辨的做作。不错，人们把毫不吝惜的赞颂倾倒在他的勇气和他史无前例的飞行技艺上，但真正的林德伯格，还没有烙进美国的人心。
 
 ===Original===
 His personality caught the French at the very moment when their natural enthusiasm for his deed was at its height. It was like pushing a swing just when it has started downward.
@@ -3433,31 +3579,36 @@ He awakened near noon next day. After breakfast he went out on a balcony in resp
 We talked to one of the Diplomatic Corps who witnessed this first public appearance. He said: "The people kept on cheering and clapping and waving their hats or handkerchiefs; but I suddenly had a feeling they were applauding mechanically, as if their attention were rooted on something that fascinated them.
 
 ===Chinese===
-我们同一位目睹这首次公开露面的外交使团成员谈过。他说："人们不停地欢呼、鼓掌、挥舞帽子或手帕；可我突然有一种感觉：他们的喝彩是机械的，仿佛注意力扎根在某个令他们着迷的东西上。
+
+我们同一位目睹这首次公开露面的外交使团成员谈过。他说：“人们不停地欢呼、鼓掌、挥舞帽子或手帕；可我突然有一种感觉：他们的喝彩是机械的，仿佛注意力扎根在某个令他们着迷的东西上。
 
 ===Original===
 "I glanced up at Lindbergh to see if he were doing anything he shouldn't do. No, he was just smiling and his ruddy face was alight with appreciation.
 
 ===Chinese===
-"我抬眼看了看林德伯格，瞧他是不是有什么不得体的举动。没有，他只是微笑着，红润的脸上洋溢着感激的光彩。
+
+“我抬眼看了看林德伯格，瞧他是不是有什么不得体的举动。没有，他只是微笑着，红润的脸上洋溢着感激的光彩。
 
 ===Original===
 "I looked from Lindbergh to the crowd. Then I realized that something was going on right before my eyes that I couldn't see. Lindbergh's personality was reaching out and winning the French just as surely as his flight had reached out and found their city."
 
 ===Chinese===
-"我的目光从林德伯格移向人群。这时我才意识到，就在我眼前正进行着某种我看不见的东西。林德伯格的人格正在伸出手去赢得法国人，正如他的飞行曾经伸出手去、找到了他们的城市。"
+
+“我的目光从林德伯格移向人群。这时我才意识到，就在我眼前正进行着某种我看不见的东西。林德伯格的人格正在伸出手去赢得法国人，正如他的飞行曾经伸出手去、找到了他们的城市。”
 
 ===Original===
 That was the beginning of the "phenomenon of Lindbergh." It grew in a steady crescendo as the days passed. We saw it full force in Washington. We saw it reach incredible heights in New York.
 
 ===Chinese===
-那就是"林德伯格现象"的开端。随着日子一天天过去，它稳步增强，一浪高过一浪。我们在华盛顿看到了它全部的力量。我们在纽约看到它达到了难以置信的高度。
+
+那就是“林德伯格现象”的开端。随着日子一天天过去，它稳步增强，一浪高过一浪。我们在华盛顿看到了它全部的力量。我们在纽约看到它达到了难以置信的高度。
 
 ===Original===
 Procession of events fitted into and abetted development of the situation. There was the telephone conversation from Paris to his mother in Detroit four thousand miles away. *His mother*: the world rolled the two words around its collective tongue as might a wine connoisseur his nectar.
 
 ===Chinese===
-一连串事件环环相扣，推波助澜。有那通从巴黎打到四千英里外底特律、给他母亲的电话。「他的母亲」：世人把这两个字放在集体舌尖上细细品咂，好似品酒名家含啜玉液琼浆。
+
+一连串事件环环相扣，推波助澜。有那通从巴黎打到四千英里外底特律、给他母亲的电话。“他的母亲”：世人把这两个词放在集体舌尖上细细品咂，好似品酒名家含啜玉液琼浆。
 
 ===Original===
 He called on Madame Nungesser, another mother, whose equally brave son had disappeared but a few days before in the stormy wastes of the same ocean he had crossed. Their exchange was brief, but the whole world listened and wiped away a tear. In simple compassion Lindbergh told the mother not to give up hope. You have to know the boy to feel a fraction of the reassurance he must have conveyed.
@@ -3469,7 +3620,8 @@ He called on Madame Nungesser, another mother, whose equally brave son had disap
 He visited the blind and crippled veterans of the great war. He smiled at them; which was enough for those who could see, who in turn ransacked their expressive tongue to explain "*le joli Lindbergh*" to those who couldn't.
 
 ===Chinese===
-他看望了大战中失明和伤残的老兵。他对他们微笑；对看得见的人来说这已足够，他们又搜肠刮肚，用那富有表现力的法语向看不见的战友解释什么叫"漂亮的林德伯格"（le joli Lindbergh）。
+
+他看望了大战中失明和伤残的老兵。他对他们微笑；对看得见的人来说这已足够，他们又搜肠刮肚，用那富有表现力的法语向看不见的战友解释什么叫“漂亮的林德伯格”（le joli Lindbergh）。
 
 ===Original===
 He called on the President of the Republic. He was dressed in plain clothes but the meeting was full of affability on both sides, with Sheldon Whitehouse of the Embassy acting as interpreter. The President pinned the Cross of the Legion of Honor upon the lapel of the boy's borrowed suit and kissed him on both cheeks.
@@ -3493,25 +3645,29 @@ At the Aero Club of France he made his first speech. His precise laconic diction
 Ambassador Herrick's speech which followed emphasized the strengthened goodwill between France and America. "This young man from out of the west brings you better than anything else the spirit of America," he said. "His exploit shows you that the heart of the United States beats for France. It was needed at this moment that the love of these two great people should manifest itself, and it is this young boy who has brought that about. After his European trip is over he will go back to America and he will be able to tell them as no other man could that France really loves the people of the United States."
 
 ===Chinese===
-随后赫里克大使的演讲强调了法美之间增进的善意。"这位来自西部的青年，带给你们的是胜过一切的美国的精气神，"他说，"他的壮举告诉你们，美利坚合众国的心为法兰西而跳动。此刻正需要这两个伟大民族的爱得以彰显，而促成这一点的，正是这个大孩子。欧洲之行结束后，他将回到美国，并能以任何人都无法企及的方式告诉国人：法国真心热爱美国人民。"
+
+随后赫里克大使的演讲强调了法美之间增进的善意。“这位来自西部的青年，带给你们的是胜过一切的美国的精气神，”他说，“他的壮举告诉你们，美利坚合众国的心为法兰西而跳动。此刻正需要这两个伟大民族的爱得以彰显，而促成这一点的，正是这个大孩子。欧洲之行结束后，他将回到美国，并能以任何人都无法企及的方式告诉国人：法国真心热爱美国人民。”
 
 ===Original===
 Thus was the idea of "ambassadorship without portfolio" initiated. When press and people, and especially statesmen, began to see how the current strain between France and America was slackening as a result of Lindbergh's visit, the idea grew doubly strong.
 
 ===Chinese===
-"无任所大使"的观念由此发端。当报界与民众、尤其是政治家们开始看到，法美之间当下的紧张正因林德伯格的访问而缓和，这一观念便愈发深入人心。
+
+“无任所大使”的观念由此发端。当报界与民众、尤其是政治家们开始看到，法美之间当下的紧张正因林德伯格的访问而缓和，这一观念便愈发深入人心。
 
 ===Original===
 On the following day he went to a large luncheon of 600 Americans at the American Club. On Wednesday he visited the French Chamber of Deputies. There was no session in progress, yet most of the members present followed him to the reception room of the President's residence. Like ferment in wine, Lindbergh's personality was working hour by hour.
 
 ===Chinese===
-第二天，他出席了美洲俱乐部（American Club）600 名美国人的大型午宴。星期三，他参观了法国众议院。当时并未开会，但在场的多数议员仍跟随他来到议长官邸的接待厅。如酒中之酵，林德伯格的人格一小时一小时地发挥着作用。
+
+第二天，他出席了美国俱乐部（American Club）600 名美国人的大型午宴。星期三，他参观了法国众议院。当时并未开会，但在场的多数议员仍跟随他来到议长官邸的接待厅。如酒中之酵，林德伯格的人格一小时一小时地发挥着作用。
 
 ===Original===
 Here again the increased cordiality between France and America became the keynote of the interchange. The adored General Gouraud said: "It is not only two continents that you have united, but the hearts of all men everywhere in admiration of the simple courage of a man who does great things. … You and your youth belong to that glorious band of which M. Bleriot standing here beside you was one, and which has opened the great spaces. We greet you also in the name of those others of your countrymen who, in the Lafayette Escadrille, died here for France—who, like you, helped to frame that unalterable fraternity, that indissoluble friendship which unites our two peoples."
 
 ===Chinese===
-在这里，法美之间与日俱增的亲善再度成为交谈的主调。受人爱戴的古罗将军（General Gouraud）说："你连接起来的不只是两大洲，还有普天之下众人的心，他们钦佩一个人成就伟业时那份朴素的勇气。……你和你的青春，属于那支光荣的队伍——此刻站在你身边的布莱里奥先生（M. Bleriot）便是其中一员——正是这支队伍开辟了辽阔的天空。我们还以你另一些同胞的名义向你致意，他们在拉法耶特飞行中队（Lafayette Escadrille）中在此地为法兰西捐躯——他们和你一样，帮助铸就了那份不可更易的手足之情、联结我们两个民族的牢不可破的友谊。"
+
+在这里，法美之间与日俱增的亲善再度成为交谈的主调。受人爱戴的古罗将军（General Gouraud）说：“你连接起来的不只是两大洲，还有普天之下众人的心，他们钦佩一个人成就伟业时那份朴素的勇气。……你和你的青春，属于那支光荣的队伍——此刻站在你身边的布莱里奥先生（M. Bleriot）便是其中一员——正是这支队伍开辟了辽阔的天空。我们还以你另一些同胞的名义向你致意，他们在拉法耶特飞行中队（Lafayette Escadrille）中在此地为法兰西捐躯——他们和你一样，帮助铸就了那份不可更易的手足之情、联结我们两个民族的牢不可破的友谊。”
 
 ===Original===
 In like vein but with an eye to practicality Lindbergh replied:
@@ -3523,7 +3679,8 @@ In like vein but with an eye to practicality Lindbergh replied:
 "Gentlemen, 132 years ago Benjamin Franklin was asked: 'What good is your balloon? What will it accomplish?' He replied: 'What good is a new born child?' Less than twenty years ago when I was not far advanced from infancy M. Bleriot flew across the English Channel and was asked 'What good is your aeroplane? What will it accomplish?' Today those same skeptics might ask me what good has been my flight from New York to Paris. My answer is that I believe it is the forerunner of a great air service from America to France, America to Europe, to bring our peoples nearer together in understanding and in friendship than they have ever been."
 
 ===Chinese===
-"诸位，132 年前，本杰明·富兰克林（Benjamin Franklin）被人问起：'你的气球有什么用？它能成就什么？'他答道：'一个新生儿有什么用？'不到二十年前，当我离开襁褓还没有多久的时候，布莱里奥先生飞越了英吉利海峡，人们问他：'你的飞机有什么用？它能成就什么？'今天，还是那批怀疑派，或许要问我，从纽约到巴黎的这次飞行有什么用。我的回答是：我相信它是一场伟大空运的先声——从美国到法国、从美国到欧洲，让两国人民在理解与友谊中空前地接近。"
+
+“诸位，132 年前，本杰明·富兰克林（Benjamin Franklin）被人问起：‘你的气球有什么用？它能成就什么？’他答道：‘一个新生儿有什么用？’不到二十年前，当我离开襁褓还没有多久的时候，布莱里奥先生飞越了英吉利海峡，人们问他：‘你的飞机有什么用？它能成就什么？’今天，还是那批怀疑派，或许要问我，从纽约到巴黎的这次飞行有什么用。我的回答是：我相信它是一场伟大空运的先声——从美国到法国、从美国到欧洲，让两国人民在理解与友谊中空前地接近。”
 
 ===Original===
 The speaker's abrupt but unmistakable sincerity made a profound impression upon his hearers.
@@ -3535,7 +3692,8 @@ The speaker's abrupt but unmistakable sincerity made a profound impression upon 
 It is impossible to do justice to the full Paris visit. Yet it is not difficult even now to sense the ever-increasing aura of popularity and affection that surrounded Lindbergh wherever he went.
 
 ===Chinese===
-要对巴黎之行的全程作公允的记述是不可能的。然而即便在今天，也不难感受到那圈日益增涨的声望与爱戴的光环——林德伯格走到哪里，它便环绕到哪里。
+
+要对巴黎之行的全程作公允的记述是不可能的。然而即便在今天，也不难感受到那圈日益增长的声望与爱戴的光环——林德伯格走到哪里，它便环绕到哪里。
 
 ===Original===
 He lunched with Bleriot, the first man to fly across the English Channel, who presented him with a piece of the propeller of that famous plane of early days. He had a notable visit with Marshal Foch. He went to the Invalides surrounded by an admiring crowd. He went to the home of Marshal Joffre. He attended a formal lunch with Minister Briand.
@@ -3565,13 +3723,15 @@ At the City Hall, Lindbergh received the Gold Medal of the Municipality of Paris
 Ambassador Herrick then made one of his finest and most widely quoted speeches. "I am not a religious man," he said, "but I believe there are certain things that happen in life which can only be described as the interpretation of a Divine Act. I would not be surprised if this flight marks the beginning of a return of that sympathy and affection which lasted 150 years between France and America. Lindbergh brought you the spirit of America in a manner in which it could never be brought in a diplomatic sack."
 
 ===Chinese===
-接着，赫里克大使发表了他最精彩、被引用最广的演讲之一。"我不是个虔诚的教徒，"他说，"但我相信，人生中有些事情只能以上苍之意的解读来描述。如果这次飞行标志着法美之间延续了 150 年的那份同情与情谊开始回归，我不会感到意外。林德伯格以任何外交邮袋都无法装运的方式，把美国的精髓带到了你们面前。"
+
+接着，赫里克大使发表了他最精彩、被引用最广的演讲之一。“我不是个虔诚的教徒，”他说，“但我相信，人生中有些事情只能以上苍之意的解读来描述。如果这次飞行标志着法美之间延续了 150 年的那份同情与情谊开始回归，我不会感到意外。林德伯格以任何外交邮袋都无法装运的方式，把美国的精髓带到了你们面前。”
 
 ===Original===
 Next morning Lindbergh got up at daybreak and went to Le Bourget where he found a small black Nieuport 300 hp fighting plane awaiting him. To the delight of the French fliers as well as the populace he went aloft and began stunting with a skill and ease that stamped him once and for all an expert. Again he rose a peg in French esteem. Nor was this a studied performance any more than his modesty in bearing or his brevity in oratory were studied. It was only another integral part of the "phenomenon of Lindbergh."
 
 ===Chinese===
-次日清晨，林德伯格天一亮就起床，前往勒布尔热，发现一架黑色小纽波特（Nieuport）300 马力战斗机正等候着他。令法国飞行员和民众同样欣喜的是，他升空开始特技飞行，那份技艺与从容，一锤定音地证明了他是个行家。他在法国人心中的分量又添了一分。这不是一场刻意表演，正如他举止的谦逊、演讲的简短都非刻意一样。它只是"林德伯格现象"又一个不可分割的部分。
+
+次日清晨，林德伯格天一亮就起床，前往勒布尔热，发现一架黑色小纽波特（Nieuport）300 马力战斗机正等候着他。令法国飞行员和民众同样欣喜的是，他升空开始特技飞行，那份技艺与从容，一锤定音地证明了他是个行家。他在法国人心中的分量又添了一分。这不是一场刻意表演，正如他举止的谦逊、演讲的简短都非刻意一样。它只是“林德伯格现象”又一个不可分割的部分。
 
 ===Original===
 At noon there was a luncheon at the Ministry of War. Later he was received by the Senators at the Luxembourg Palace. A reception and official visits followed. In the evening he attended a gala performance at the Champs-Élysées Theatre.
@@ -3603,7 +3763,8 @@ The Belgian reception was one of quiet dignity. King Albert had given orders tha
 The flier landed at the Evere Flying Field near Brussels at exactly 3:15 p.m. The crowd that greeted him was never out of hand. Prime Minister Jasper came forward at once and said: "I am happy and proud, my Captain, to be the first man in the name of Belgium to extend to you our warmest felicitations for your great exploit, which not only draws nearer our two continents, but the hearts of our people as well."
 
 ===Chinese===
-这位飞行员于下午 3 点 15 分整降落在布鲁塞尔附近的埃韦尔飞行场（Evere Flying Field）。迎接他的人群始终秩序井然。贾斯珀首相（Prime Minister Jasper）随即上前说道："我十分高兴、也十分自豪，我的机长，得以第一个以比利时之名，向您最热烈地庆贺您的伟大壮举——它拉近的不只是我们两大洲，还有我们两国人民的心。"
+
+这位飞行员于下午 3 点 15 分整降落在布鲁塞尔附近的埃韦尔飞行场（Evere Flying Field）。迎接他的人群始终秩序井然。贾斯珀首相（Prime Minister Jasper）随即上前说道：“我十分高兴、也十分自豪，我的上尉，得以第一个以比利时之名，向您最热烈地庆贺您的伟大壮举——它拉近的不只是我们两大洲，还有我们两国人民的心。”
 
 ===Original===
 As Mr. Gibson, the new American Ambassador to Belgium, was in America at the time, his place was temporarily occupied by Mr. Dunn, Chargé d'Affaires. By him Lindbergh was presented to the Duke of Brabant, heir to the throne, who formally welcomed the visitor in the name of King Albert. Meanwhile the plane had been carefully wheeled upon a platform so that everyone might take a look at it.
@@ -3633,7 +3794,8 @@ Next morning, Lindbergh slept until nearly nine. Then he went out to the Evere A
 At noon came the civic reception at the Hotel de Ville. When Lindbergh arrived the square was lined with troops. Burgomaster Max, with the aldermen of Brussels, was there to meet him. There was also a welcoming delegation known as the Old Volunteers of the Great War, whose members, despite their fifty years or more, had rushed in 1914 to join the colors.
 
 ===Chinese===
-中午是在市政厅（Hotel de Ville）举行的市民接待。林德伯格到达时，广场上列队站满了军队。布鲁塞尔市长马克斯（Burgomaster Max）率众位市政委员在那里迎候。到场致迎的还有一个名为"大战老兵志愿团"的代表团，其成员虽已年过五十，1914 年当年却曾争先恐后地投身入伍。
+
+中午是在市政厅（Hotel de Ville）举行的市民接待。林德伯格到达时，广场上列队站满了军队。布鲁塞尔市长马克斯（Burgomaster Max）率众位市政委员在那里迎候。到场致迎的还有一个名为“大战老兵志愿团”的代表团，其成员虽已年过五十，1914 年当年却曾争先恐后地投身入伍。
 
 ===Original===
 Burgomaster Max made a speech in English, saying that the flight was a wonderful sporting performance. He added that because the nonstop flight from New York to Paris had appeared to be an undertaking beyond human forces, the victory was really a victory of humanity. He concluded by declaring with great feeling:
@@ -3645,31 +3807,36 @@ Burgomaster Max made a speech in English, saying that the flight was a wonderful
 "In your glory there is glory for all men. An apparently impossible task loomed before you. You surmounted it. It is helpful and encouraging for those who think we must never despair of human effort. You must have heard many times during these five days that in crossing the ocean with your *Spirit of St. Louis* you have done more than all the diplomats to bring closer together the different peoples. I repeat it myself. When a statement is being commonly used, a Burgomaster should not hesitate to express it again, as his function when he speaks is to reflect public opinion.
 
 ===Chinese===
-"你的荣光里，有全人类的荣光。一项显然不可能的任务曾横亘在你面前，你征服了它。这对那些认为我们绝不可对人类的努力感到绝望的人来说，是一种帮助和鼓舞。这五天里，你一定听人说过许多次：你驾驶'圣路易斯精神号'飞渡大洋，比所有外交官加在一起还更能使万国民众彼此接近。这话我也要再说一遍。一句话既然已成众口相传，市长就不应再犹豫于重复它，因为市长开口讲话，职责便是反映公意。
+
+“你的荣光里，有全人类的荣光。一项显然不可能的任务曾横亘在你面前，你征服了它。这对那些认为我们绝不可对人类的努力感到绝望的人来说，是一种帮助和鼓舞。这五天里，你一定听人说过许多次：你驾驶‘圣路易斯精神号’飞渡大洋，比所有外交官加在一起还更能使万国民众彼此接近。这话我也要再说一遍。一句话既然已成众口相传，市长就不应再犹豫于重复它，因为市长开口讲话，职责便是反映公意。
 
 ===Original===
 "In uniting by airway your young country with the old soil of Europe you have drawn nearer together these two continents and you have the right to claim the title of Citizen of the World. The way now open, others will follow you, as others tried in vain to precede you.
 
 ===Chinese===
-"你以空中航道把你年轻的祖国与欧洲的古老土地连成一体，使这两大洲更为接近，你有权要求'世界公民'的称号。道路如今已经打开，后来者必将追随你，正如先行者曾徒劳地想赶在你前面。
+
+“你以空中航道把你年轻的祖国与欧洲的古老土地连成一体，使这两大洲更为接近，你有权要求‘世界公民’的称号。道路如今已经打开，后来者必将追随你，正如先行者曾徒劳地想赶在你前面。
 
 ===Original===
 "I am thus certain, as we welcome you here, to express your own sentiments in mentioning with emotion the names of Nungesser and Coli who a few days ago, with an assurance as great as yours, started over the Atlantic but never reached their goal.
 
 ===Chinese===
-"因此我确信，在我们在场欢迎你的时候，怀着激动提及农热塞尔与科利的名字，正是道出你自己的心声——几天之前，他们怀着与你同样坚定的信心飞越大西洋而去，却永远没能抵达目的地。
+
+“因此我确信，在我们在场欢迎你的时候，怀着激动提及农热塞尔与科利的名字，正是道出你自己的心声——几天之前，他们怀着与你同样坚定的信心飞越大西洋而去，却永远没能抵达目的地。
 
 ===Original===
 "In you the symbol of daring and courage is impossible not to admire.
 
 ===Chinese===
-"在你身上，果敢与勇气的化身，令人无法不钦佩。
+
+“在你身上，果敢与勇气的化身，令人无法不钦佩。
 
 ===Original===
 "Heroes always consider what they have done as a simple matter. This is precisely because they are heroes. I salute in you, dear Captain Lindbergh, a noble son of your great nation which at an hour when civilization was in danger came to its help and with us conquered."
 
 ===Chinese===
-"英雄们总把自己做过的事看作平常事。这恰恰因为他们是英雄。我在你身上，亲爱的林德伯格机长，向你伟大国家的一位高贵之子致敬——在文明危殆的时刻，正是它挺身相助，与我们一同赢得了胜利。"
+
+“英雄们总把自己做过的事看作平常事。这恰恰因为他们是英雄。我在你身上，亲爱的林德伯格上尉，向你伟大国家的一位高贵之子致敬——在文明危殆的时刻，正是它挺身相助，与我们一同赢得了胜利。”
 
 ===Original===
 Lindbergh replied to this speech by saying that there were two things he looked forward to when he took off from New York—seeing France and Belgium:
@@ -3681,13 +3848,15 @@ Lindbergh replied to this speech by saying that there were two things he looked 
 "This afternoon I must leave," he went on, "I wish I could stay here weeks instead of hours. I certainly will never forget your welcome.
 
 ===Chinese===
-"今天下午我就必须动身了，"他接着说，"但愿我能在这里逗留几个星期，而不只是几个小时。你们的盛情，我永生难忘。
+
+“今天下午我就必须动身了，‘他接着说，’但愿我能在这里逗留几个星期，而不只是几个小时。你们的盛情，我永生难忘。
 
 ===Original===
 "Less than twenty-five years ago, the first flight was made in an airplane. It will not be many years before we have regular transatlantic service. I congratulate Belgium on her remarkable progress in aviation. You have a wonderful air force here. Aviation will be one of the great forces of the future to bring nations together."
 
 ===Chinese===
-"不到二十五年前，人类才完成了第一次飞机飞行。用不了多少年，我们就会有定期的跨大西洋航线。我祝贺比利时在航空事业上取得的非凡进步。你们这里有一支出色的空军。航空将成为未来联结各国的伟大力量之一。"
+
+“不到二十五年前，人类才完成了第一次飞机飞行。用不了多少年，我们就会有定期的跨大西洋航线。我祝贺比利时在航空事业上取得的非凡进步。你们这里有一支出色的空军。航空将成为未来联结各国的伟大力量之一。”
 
 ===Original===
 Then the Burgomaster took Lindbergh's hand and presented him with a little leather case containing a gold medal inscribed in English:
@@ -3699,13 +3868,15 @@ Then the Burgomaster took Lindbergh's hand and presented him with a little leath
 "To Captain Charles Lindbergh, the City of Brussels, May 29th, 1927."
 
 ===Chinese===
-"赠查尔斯·林德伯格机长，布鲁塞尔市，1927 年 5 月 29 日。"
+
+“赠查尔斯·林德伯格上尉，布鲁塞尔市，1927 年 5 月 29 日。”
 
 ===Original===
 Lindbergh left Brussels for London in the early afternoon. On his way over Belgium he paid a tribute to the American soldiers who sleep in the cemetery at Werington near Ghent. Cutting off his motor, he flew low over the field, but little above the rows of white crosses. He dropped a wreath of flowers, circled the cemetery twice, then headed out for England.
 
 ===Chinese===
-午后不久，林德伯格离开布鲁塞尔前往伦敦。飞越比利时途中，他向长眠于根特（Ghent）附近韦林顿（Werington）墓园中的美国士兵致意。他关闭发动机，低低掠过那片墓地，几乎擦着一排排白色十字架的顶端。他投下一束花圈，绕墓园盘旋两周，然后朝英格兰飞去。
+
+午后不久，林德伯格离开布鲁塞尔前往伦敦。飞越比利时途中，他向长眠于根特（Ghent）附近韦林顿（Werington）墓园中的美国士兵致意。他关闭发动机，低低掠过那片墓地，几乎擦着一排排白色十字架的顶端。他投下一个花圈，绕墓园盘旋两周，然后朝英格兰飞去。
 
 ===Original===
 In a sense this visit to Belgium was a surer test of the man than either of the other countries. His stay was very brief; his hosts neither spoke his tongue as did the English, nor had as natural a reservoir of emotion to draw upon as did the French. Yet Lindbergh's easy dignity, his simple bearing, and always his ready smile, were as quick to earn him the permanent friendship of King and Queen as to excite the adulation of the crowd.
@@ -3717,7 +3888,8 @@ In a sense this visit to Belgium was a surer test of the man than either of the 
 It was said everywhere of him when he left: "We hope he comes back some day." No traveller receives higher praise than that.
 
 ===Chinese===
-他离开时，处处听得人们对他说："我们盼着他有一天再来。"没有哪位旅行者能得到比这更高的赞誉了。
+
+他离开时，处处听得人们对他说：“我们盼着他有一天再来。”没有哪位旅行者能得到比这更高的赞誉了。
 
 ## III London / 三 伦敦
 
@@ -3767,13 +3939,15 @@ In the afternoon a Memorial Day service was held at St. Margaret's Church, Westm
 "In memory of England's unknown warrior from the American people."
 
 ===Chinese===
-"谨代表美国人民，纪念英格兰的无名战士。"
+
+“谨代表美国人民，纪念英格兰的无名战士。”
 
 ===Original===
 In the evening British newspaper men gave Lindbergh a dinner in the Abraham Lincoln room of the Savoy. On the speaker's table before the guest of honor were five sandwiches and a half gallon jar of water. The Chairman gravely announced: "Captain Lindbergh will now partake of his customary meal." After a round of laughing applause the real dinner began.
 
 ===Chinese===
-晚上，英国新闻界人士在萨伏伊饭店（Savoy）的亚伯拉罕·林肯厅设宴款待林德伯格。贵宾面前的主讲台上，摆着五块三明治和一罐半加仑装的水。主席一本正经地宣布："林德伯格机长现在将用他的惯例餐食。"在一阵会心的大笑鼓掌之后，正式的晚宴才开始。
+
+晚上，英国新闻界人士在萨伏伊饭店（Savoy）的亚伯拉罕·林肯厅设宴款待林德伯格。贵宾面前的主讲台上，摆着五块三明治和一罐半加仑装的水。主席一本正经地宣布：“林德伯格上尉现在将用他的惯例餐食。”在一阵会心的大笑鼓掌之后，正式的晚宴才开始。
 
 ===Original===
 Next morning was the 31st of May. On this day Lindbergh was received by the King of England. King George talked to him alone for some time about his flight, and by his conversation showed he understood a great deal about flying. Setting aside all precedent, he personally presented Lindbergh with the Royal Air Force Cross. The only other Americans who ever received this cross were the crew of the NC-4, the United States Navy plane, which crossed the Atlantic by way of the Azores.
@@ -3786,55 +3960,64 @@ Next morning was the 31st of May. On this day Lindbergh was received by the King
 After his conversation with the King, Lindbergh was presented to Queen Mary. From Buckingham Palace he went to York House to be received by the Prince of Wales. The Prince wanted to know what he was going to do in the future, to which Lindbergh promptly replied: "I am going to keep on flying."
 
 ===Chinese===
-与国王交谈后，林德伯格被引见给玛丽王后（Queen Mary）。离开白金汉宫（Buckingham Palace），他又前往约克府（York House）受威尔士亲王（Prince of Wales）接见。亲王想知道他今后打算做什么，林德伯格应声答道："我要继续飞下去。"
+
+与国王交谈后，林德伯格被引见给玛丽王后（Queen Mary）。离开白金汉宫（Buckingham Palace），他又前往约克府（York House）受威尔士亲王（Prince of Wales）接见。亲王想知道他今后打算做什么，林德伯格应声答道：“我要继续飞下去。”
 
 ===Original===
 He visited Prime Minister Baldwin at Number 10 Downing Street, the little house from which so big a slice of this world is being run. Mr. Baldwin took him out on the balcony to watch the colorful ceremony known as the Trooping of the Colors, which epitomizes the dignity and power of the British empire.
 
 ===Chinese===
-他到唐宁街 10 号拜会了鲍德温首相（Prime Minister Baldwin）——从这幢小房子里，掌管着这个世界好大一块。鲍德温先生带他走上阳台，观看名为"军旗敬礼分列式"（Trooping of the Colors）的绚丽典礼，那是大英帝国尊严与权势的缩影。
+
+他到唐宁街 10 号拜会了鲍德温首相（Prime Minister Baldwin）——从这幢小房子里，掌管着这个世界好大一块。鲍德温先生带他走上阳台，观看名为“军旗敬礼分列式”（Trooping of the Colors）的绚丽典礼，那是大英帝国尊严与权势的缩影。
 
 ===Original===
 At a luncheon given by the Air Council, Lindbergh was presented with the *Daily Mail*'s gold aviation cup, which was instituted many years ago by the late Lord Northcliffe. Here Sir Samuel Hoare was the principal speaker. After complimenting Lindbergh on his flight he continued:
 
 ===Chinese===
-在航空委员会（Air Council）举行的午宴上，林德伯格获赠《每日邮报》（Daily Mail）金质航空杯——此奖杯是已故的诺思克利夫勋爵（Lord Northcliffe）多年前设立的。席间萨缪尔·霍尔爵士是主宾演讲人。他对林德伯格的飞行称许一番之后，接着说道：
+
+在航空委员会（Air Council）举行的午宴上，林德伯格获赠《每日邮报》（Daily Mail）金质航空杯——此奖杯是已故的诺思克利夫勋爵（Lord Northcliffe）多年前设立的。席间萨缪尔·霍尔爵士是主讲人。他对林德伯格的飞行称许一番之后，接着说道：
 
 ===Original===
 "There are some foolish people—I am glad to think there are very few of them—who are asking you the question: 'Of what use to the world are these efforts and sacrifices? Of what use to the world is a flight like Captain Lindbergh's?' If I had time I should prove to them that from a technical point of view these long distant flights are of great value. They stimulate progress; they test reliability.
 
 ===Chinese===
-"有些愚蠢的人——我想令人欣慰的是这种人很少——会向你提出这样的问题：'这些努力和牺牲对世界有什么用？林德伯格机长这样的飞行对世界有什么用？'倘若时间允许，我当向他们证明：从技术角度看，这些远程飞行价值重大。它们刺激进步，检验可靠性。
+
+“有些愚蠢的人——我想令人欣慰的是这种人很少——会向你提出这样的问题：‘这些努力和牺牲对世界有什么用？林德伯格上尉这样的飞行对世界有什么用？’倘若时间允许，我当向他们证明：从技术角度看，这些远程飞行价值重大。它们刺激进步，检验可靠性。
 
 ===Original===
 "Is it not of value to the technical progress of aviation that a single air-cooled engine of 220 hp, consuming only 10 gallons of petrol an hour, should have travelled over 3,600 miles and been fit for another lap at the end of this?
 
 ===Chinese===
-"一台 220 马力的气冷发动机，每小时只烧 10 加仑汽油，飞了 3,600 英里还绰绰有余、到终点还能再飞一程——难道这对航空的技术进步没有价值吗？
+
+“一台 220 马力的气冷发动机，每小时只烧 10 加仑汽油，飞了 3,600 英里还绰绰有余、到终点还能再飞一程——难道这对航空的技术进步没有价值吗？
 
 ===Original===
 "Is not a long distance flight of this kind of great value as a test of aerial navigation? Flying through fogs and storms, Captain Lindbergh never seems to have deflected from his course. Surely this experience is not only a testimony of his great skill as a navigator but also a lesson in the study of navigation. But I set aside these technical justifications, for upon a flight of this kind the world at large rightly reaches its verdict upon broader grounds. The peoples of many countries are today applauding Captain Lindbergh's achievement not so much because some material gain will be obtained in this or that way, but because it is a fine example of nerve and endurance, of skill, courage, enterprise and adventure.
 
 ===Chinese===
-"这样的远程飞行，作为对空中导航的检验，难道不也是极有价值的吗？穿越浓雾与风暴，林德伯格机长似乎从未偏离过航线。这段经历当然不仅证明了他作为领航员的高超技艺，也是导航研究上生动的一课。不过这些技术上的道理且放一边，因为对这样一次飞行，世人自会站在更宽广的立场上作出公允的评判。今天，许多国家的人民为林德伯格机长的成就喝彩，与其说是因为可以由此获得这样那样的物质利益，不如说是因为它是胆魄与耐力、技艺、勇气、进取与冒险精神的一个杰出典范。
+
+“这样的远程飞行，作为对空中导航的检验，难道不也是极有价值的吗？穿越浓雾与风暴，林德伯格上尉似乎从未偏离过航线。这段经历当然不仅证明了他作为领航员的高超技艺，也是导航研究上生动的一课。不过这些技术上的道理且放一边，因为对这样一次飞行，世人自会站在更宽广的立场上作出公允的评判。今天，许多国家的人民为林德伯格上尉的成就喝彩，与其说是因为可以由此获得这样那样的物质利益，不如说是因为它是胆魄与耐力、技艺、勇气、进取与冒险精神的一个杰出典范。
 
 ===Original===
 "The more drab the world becomes the more gladly we welcome such fine achievements as his.
 
 ===Chinese===
-"世界越是变得单调灰暗，我们越是乐于迎来像他这样美好的成就。
+
+“世界越是变得单调灰暗，我们越是乐于迎来像他这样美好的成就。
 
 ===Original===
 "Today therefore I ask you to drink to the health of Captain Lindbergh as the pilot who has broken the world's record, and as a worthy representative of our close friends and war allies, the pilots of the United States of America. Still more, however, do I ask you to drink to his health as a young man who embodies the spirit of adventure and lights up the world with a flash of courage and daring, and, I am glad to say, of success."
 
 ===Chinese===
-"因此，今天我请大家为林德伯格机长的健康干杯——他是打破世界纪录的飞行员，是我们的密友与战争盟友、美利坚合众国飞行员们的当之无愧的代表。而更重要的是，我请诸位为这样一个青年人的健康干杯——他体现着冒险的精神，以一道勇气与胆识、并且我很高兴地说、还有成功的光芒，照亮了这个世界。"
+
+“因此，今天我请大家为林德伯格上尉的健康干杯——他是打破世界纪录的飞行员，是我们的密友与战争盟友、美利坚合众国飞行员们的当之无愧的代表。而更重要的是，我请诸位为这样一个青年人的健康干杯——他体现着冒险的精神，以一道勇气与胆识、并且我很高兴地说、还有成功的光芒，照亮了这个世界。”
 
 ===Original===
 In the late afternoon, at the invitation of Lord and Lady Astor, Lindbergh had tea at the House of Commons. That evening the Royal Air Club gave him a dinner at the Savoy. From there he went to a Swedish festival and at midnight attended the famous Derby Eve Ball at Albert Hall. He arrived with the Prince of Wales and as he entered the band struck up "Yankee Doodle." There he made his shortest speech of many short ones. It was simply: "I thank you for my reception tonight. It has been one of the greatest of my life."
 
 ===Chinese===
-傍晚时分，应阿斯特勋爵夫妇（Lord and Lady Astor）之邀，林德伯格在下议院（House of Commons）用了茶。当晚，皇家航空俱乐部在萨伏伊饭店为他设宴。宴后他又赶赴一个瑞典节的庆典，午夜时分出席了阿尔伯特大厅（Albert Hall）著名的德比前夜舞会。他与威尔士亲王同来，一进门，乐队便奏起了《扬基歌》（Yankee Doodle）。在那里，他作了许多简短讲话中最短的一篇，只有一句："感谢你们今晚对我的接待。这是我一生中最盛大的时刻之一。"
+
+傍晚时分，应阿斯特勋爵夫妇（Lord and Lady Astor）之邀，林德伯格在下议院（House of Commons）用了茶。当晚，皇家航空俱乐部在萨伏伊饭店为他设宴。宴后他又赶赴一个瑞典节的庆典，午夜时分出席了阿尔伯特大厅（Albert Hall）著名的德比前夜舞会。他与威尔士亲王同来，一进门，乐队便奏起了《扬基歌》（Yankee Doodle）。在那里，他作了许多简短讲话中最短的一篇，只有一句：“感谢你们今晚对我的接待。这是我一生中最盛大的时刻之一。”
 
 ===Original===
 On June 1st Lindbergh saw his first Derby. Three hundred thousand people had travelled to Epsom Downs to see this great traditional spectacle of horse racing. As the visiting flier was guest of Lord Lonsdale he sat in a box surrounded by royalty.
@@ -3852,13 +4035,15 @@ That evening was his last in England's capital. The combined American societies 
 "Perhaps before long, instead of a single flight, we can induce you to make a regular habit of it. The sooner air communications are established between the two English speaking nations, the better our relations will be. You came to us as a great aviator, but I know you leave as a real friend of England. I am not sure that the latter part of your trip has not been as important as your first.
 
 ===Chinese===
-"也许不久之后，我们就能劝得您把单次的飞行变成一项常规——两个英语民族之间的空中交通建立得越早，我们的关系就会越好。您以一位伟大飞行家的身份来到我们中间，但我知道，您离开时已是英格兰真正的朋友。我甚至觉得，您此行的后半段与前半段同样重要。
+
+“也许不久之后，我们就能劝得您把单次的飞行变成一项常规——两个英语民族之间的空中交通建立得越早，我们的关系就会越好。您以一位伟大飞行家的身份来到我们中间，但我知道，您离开时已是英格兰真正的朋友。我甚至觉得，您此行的后半段与前半段同样重要。
 
 ===Original===
 "It was a triumph of man over machinery, of man over the brute forces of nature. The flight was a tribute to the young men of the world—of the new generation which has sprung up since the war, determined to subdue the forces of nature—determined in the near future to make the air a great highway for intercourse between your people and ours."
 
 ===Chinese===
-"这是人对机器的胜利，是人对自然蛮力的胜利。这次飞行是献给全世界青年人的赞歌——献给大战之后成长起来的新一代，他们决心征服自然的力量，决心在不久的将来，使天空成为你们人民与我们人民之间交往的通衢大道。"
+
+“这是人对机器的胜利，是人对自然蛮力的胜利。这次飞行是献给全世界青年人的赞歌——献给大战之后成长起来的新一代，他们决心征服自然的力量，决心在不久的将来，使天空成为你们人民与我们人民之间交往的通衢大道。”
 
 ===Original===
 The day set for departure was misty. On arrival at Kinnerly Airdrome Lindbergh found conditions too difficult to fly to Paris. So there he remained that night as the guest of the Royal Air Force. But he had little sleep; for at 3:30 a messenger awakened him with word the weather was clearing.
@@ -3882,7 +4067,8 @@ In the afternoon he attended a ceremony at the Swedish Church in Paris and the n
 Just as he was ready to go, Costes and Rignot, the two French aviators who were leaving on their eastward trip in an effort to beat the nonstop record he had established, came over to say goodbye and he wished them Godspeed.
 
 ===Chinese===
-正要动身时，两位法国飞行员科斯特与里尼奥（Costes and Rignot）过来道别——他们即将启程东飞，力争打破他创下不着陆飞行纪录。他祝他们一路顺风。
+
+正要动身时，两位法国飞行员科斯特与里尼奥（Costes and Rignot）过来道别——他们即将启程东飞，力争打破他创下的不着陆飞行纪录。他祝他们一路顺风。
 
 ===Original===
 On the way to Cherbourg Lindbergh ran into wind, rain, hail and fog. He landed there at 11:35 amid what seemed to be the entire population of the port. He was cordially welcomed by the full staff of city officials. After lunch at the Mayor's château he was motored into the city proper, and at the Gare Maritime a plaque was unveiled commemorating the spot where he had first flown over France on his way to Le Bourget.
@@ -3894,7 +4080,8 @@ On the way to Cherbourg Lindbergh ran into wind, rain, hail and fog. He landed t
 To avoid pressure of the crowd he jumped upon a Cunard tender at the dock and reached the fast launch of Admiral Burrage which carried him to the U.S.S. *Memphis*, ordered by President Coolidge to bring the flier home.
 
 ===Chinese===
-为避开人群的挤压，他跳上码头一艘冠达公司（Cunard）的交通艇，登上伯拉奇海军上将的快艇，被送往美国军舰"孟菲斯"号——柯立芝总统已下令由它载这位飞行家返美。
+
+为避开人群的挤压，他跳上码头一艘冠达公司（Cunard）的交通艇，登上伯拉奇海军上将的快艇，被送往美国军舰“孟菲斯”号——柯立芝总统已下令由它载这位飞行家返美。
 
 ## IV Washington / 四 华盛顿
 
@@ -3914,7 +4101,8 @@ Lindbergh's victory was all victory; for it was not internecine, but that of our
 The striking part of it all was that a composite picture of past homecoming heroes wouldn't look any more like Charles Lindbergh did that day of his arrival in Washington than a hitching post looks like a green bay tree.
 
 ===Chinese===
-这一切中最惊人的是：把历代凯旋归来的英雄拼成一幅合成的画像，也不会比一根拴马桩更像繁茂的月桂树那样，更像抵达华盛顿那天的查尔斯·林德伯格。
+
+这一切中最惊人的是：把历代凯旋归来的英雄拼成一幅合成画像，它与抵达华盛顿那天的查尔斯·林德伯格之毫不相像，正如一根拴马桩之于一棵繁茂的月桂树。
 
 ===Original===
 Caesar was glum when he came back from Gaul; Napoleon grim; Paul Jones defiant; Peary blunt; Roosevelt abrupt; Dewey deferential; Wilson brooding; Pershing imposing. Lindbergh was none of these. He was a plain citizen dressed in the garments of an everyday man. He looked thoroughly pleased, just a little surprised, and about as full of health and spirits as any normal man of his age should be. If there was any wild emotion or bewilderment in the occasion it lay in the welcoming crowds, and not in the air pilot they were saluting.
@@ -3926,13 +4114,15 @@ Caesar was glum when he came back from Gaul; Napoleon grim; Paul Jones defiant; 
 The cruiser *Memphis*, on which Lindbergh travelled, passed through the Virginia Capes on her way to Washington a few minutes after five p.m. of the afternoon of June 10. Here Lindbergh got the first taste of what was to come.
 
 ===Chinese===
-载着林德伯格的"孟菲斯"号巡洋舰，于 6 月 10 日下午五点过几分驶过弗吉尼亚角（Virginia Capes），取道前往华盛顿。在这里，林德伯格初次尝到了即将到来的一切的滋味。
+
+载着林德伯格的“孟菲斯”号巡洋舰，于 6 月 10 日下午五点过几分驶过弗吉尼亚角（Virginia Capes），取道前往华盛顿。在这里，林德伯格初次尝到了即将到来的一切的滋味。
 
 ===Original===
 A convoy of four destroyers, two army blimps from Langley Field and forty airplanes of the Army, Navy and Marine Corps accompanied the vessel as she steamed up Chesapeake Bay. As the night fell they wheeled toward their various bases and were soon lost to view. They gave no salute; and, for all the casual observer might have noted, they were merely investigating this newcomer to their home waters. But they left an indelible impression upon those in the *Memphis* that the morrow was to be extraordinary.
 
 ===Chinese===
-四艘驱逐舰、两艘来自兰利机场（Langley Field）的陆军软式飞艇，以及四十架陆军、海军和海军陆战队的飞机，一路护送这艘军舰驶上切萨皮克湾（Chesapeake Bay）。夜幕降临时，它们转向各自的基地，很快没入暮色。它们没有行礼；在漫不经心的旁观者看来，它们不过是来查看一下闯入自家水域的这个新客。但它们给"孟菲斯"号上的人留下了不可磨灭的印象：明天将是不平凡的一天。
+
+四艘驱逐舰、两艘来自兰利机场（Langley Field）的陆军软式飞艇，以及四十架陆军、海军和海军陆战队的飞机，一路护送这艘军舰驶上切萨皮克湾（Chesapeake Bay）。夜幕降临时，它们转向各自的基地，很快没入暮色。它们没有行礼；在漫不经心的旁观者看来，它们不过是来查看一下闯入自家水域的这个新客。但它们给“孟菲斯”号上的人留下了不可磨灭的印象：明天将是不平凡的一天。
 
 ===Original===
 Saturday June 11, 1927, dawned hot and clear in Washington. It was evident early in the day that something far out of the city's peaceful summer routine was going to happen. Streets were being roped off. Special policemen were going to their posts. Airplanes flew about overhead. Citizens began gathering in little clumps up and down Pennsylvania Avenue, many seating themselves on fruit boxes and baskets as if for a long wait.
@@ -3944,25 +4134,29 @@ Saturday June 11, 1927, dawned hot and clear in Washington. It was evident early
 The din that greeted the *Memphis* off Alexandria, suburb of Washington, began the noisy welcome that lasted for several hours. Every roof top, window, old ship, wharf and factory floor was filled with those who simply had to see Lindbergh come home. Factory whistles, automobiles, church bells and fire sirens all joined in the pandemonium.
 
 ===Chinese===
-"孟菲斯"号驶经华盛顿近郊亚历山德里亚（Alexandria）时迎来的喧腾，拉开了持续数小时的喧闹欢迎的序幕。每一处屋顶、窗口、旧船、码头和厂房屋顶，都挤满了非要看林德伯格归家不可的人。工厂汽笛、汽车喇叭、教堂钟声和消防警笛，一齐汇入这片鼎沸。
+
+“孟菲斯”号驶经华盛顿近郊亚历山德里亚（Alexandria）时迎来的喧腾，拉开了持续数小时的喧闹欢迎的序幕。每一处屋顶、窗口、旧船、码头和厂房楼层，都挤满了非要看林德伯格归家不可的人。工厂汽笛、汽车喇叭、教堂钟声和消防警笛，一齐汇入这片鼎沸。
 
 ===Original===
 In the air were scores of aircraft. One large squadron of nearly fifty pursuit planes maneuvered in and out of the heavy vaporous clouds that hung over the river. Beneath them moved several flights of slower bombers. The giant dirigible airship, the U.S.S. *Los Angeles*, wound back and forth above the course of the oncoming *Memphis*.
 
 ===Chinese===
-空中有几十架飞机。一个由近五十架驱逐机组成的大型中队，在笼罩河面的浓密云霭间穿梭机动。它们下方，几队速度较慢的轰炸机列队而行。巨型硬式飞艇"洛杉矶"号（U.S.S. Los Angeles），在驶来的"孟菲斯"号航线上空往返巡曳。
+
+空中有几十架飞机。一个由近五十架驱逐机组成的大型中队，在笼罩河面的浓密云霭间穿梭机动。它们下方，几队速度较慢的轰炸机列队而行。巨型硬式飞艇“洛杉矶”号（U.S.S. Los Angeles），在驶来的“孟菲斯”号航线上空往返巡曳。
 
 ===Original===
 By eleven o'clock the saluting began. Vice Admiral Burrage, also returning on the *Memphis*, received his customary fifteen guns from the Navy yard. The President's salute of 21 guns was exchanged. Firing from the cruisers' battery and from the shore stations lent a fine rhythmic punctuation to the constantly increasing noise from other quarters.
 
 ===Chinese===
-到十一点，礼炮开始了。同乘"孟菲斯"号归来的伯拉奇海军中将（Vice Admiral Burrage）照例接受了海军造船厂的 15 响礼炮，总统的 21 响礼炮也互相应答。巡洋舰舰炮和岸上炮台的轰鸣，为四面八方不断增强的喧声添上了铿锵的节拍。
+
+到十一点，礼炮开始了。同乘“孟菲斯”号归来的伯拉奇海军中将（Vice Admiral Burrage）照例接受了海军造船厂的 15 响礼炮，总统的 21 响礼炮也互相应答。巡洋舰舰炮和岸上炮台的轰鸣，为四面八方不断增强的喧声添上了铿锵的节拍。
 
 ===Original===
 Just before noon the *Memphis* came alongside the Navy Yard dock and a gangplank was hoisted to her rail. On the shore were collected a notable group of cabinet officers and high officials. There were the Secretary of the Navy, Curtis D. Wilbur; the Secretary of War, Dwight F. Davis; Postmaster General Harry S. New; and former Secretary of State, Charles Evans Hughes. There were Admiral Edward W. Eberle, Chief of Naval Operations; Major General Mason W. Patrick and Rear Admiral William A. Moffett, heads of the Army and Navy air forces. There was Commander Richard E. Byrd who flew to the North Pole, and who later followed Lindbergh's trail to France.
 
 ===Chinese===
-临近正午，"孟菲斯"号靠上海军造船厂码头，一块跳板被吊上舷侧。岸上聚集着一群显赫的内阁成员和高级官员：海军部长柯蒂斯·D·威尔伯（Curtis D. Wilbur）、陆军部长德怀特·F·戴维斯（Dwight F. Davis）、邮政总长哈里·S·纽（Harry S. New），以及前国务卿查尔斯·埃文斯·休斯（Charles Evans Hughes）；有海军作战部长爱德华·W·埃伯利上将（Admiral Edward W. Eberle）、陆军与海军航空部队的首脑梅森·W·帕特里克少将（Major General Mason W. Patrick）和威廉·A·莫菲特海军少将（Rear Admiral William A. Moffett）；还有飞越北极、随后又循林德伯格的航迹飞往法国的理查德·E·伯德中校（Commander Richard E. Byrd）。
+
+临近正午，“孟菲斯”号靠上海军造船厂码头，一块跳板被吊上舷侧。岸上聚集着一群显赫的内阁成员和高级官员：海军部长柯蒂斯·D·威尔伯（Curtis D. Wilbur）、陆军部长德怀特·F·戴维斯（Dwight F. Davis）、邮政总长哈里·S·纽（Harry S. New），以及前国务卿查尔斯·埃文斯·休斯（Charles Evans Hughes）；有海军作战部长爱德华·W·埃伯利上将（Admiral Edward W. Eberle）、陆军与海军航空部队的首脑梅森·W·帕特里克少将（Major General Mason W. Patrick）和威廉·A·莫菲特海军少将（Rear Admiral William A. Moffett）；还有飞越北极、随后又循林德伯格的航迹飞往法国的理查德·E·伯德中校（Commander Richard E. Byrd）。
 
 ===Original===
 When the gangplank was in place Admiral Burrage came down it and a moment later returned with a lady on his arm. This lady was Mrs. Evangeline Lindbergh, the young pilot's mother.
@@ -3980,7 +4174,8 @@ Instantly a new burst of cheering went up; but many wept—they knew not just wh
 For a few minutes mother and son disappeared into a cabin aboard the *Memphis*. It was a nice touch; something more than the brass bands and cheering. And it somehow symbolized a great deal of what was being felt and said that hot morning in our country's great capital.
 
 ===Chinese===
-有那么几分钟，母子俩消失在"孟菲斯"号的一间舱房里。这是动人的一幕，有着铜管乐与欢呼之外更深的东西。它似乎象征着那个炎热的上午，在我们伟大首都里人们心中所感、口中所说的许多许多。
+
+有那么几分钟，母子俩消失在“孟菲斯”号的一间舱房里。这是动人的一幕，有着铜管乐与欢呼之外更深的东西。它似乎象征着那个炎热的上午，在我们伟大首都里人们心中所感、口中所说的许多许多。
 
 ===Original===
 Next came brief and a somewhat informal greeting by the dignitaries. In their glistening high silk hats they surrounded Lindbergh and for a bit shut him off from the pushing perspiring crowd still held at bay ashore by the bayonets of the marines.
@@ -3992,7 +4187,8 @@ Next came brief and a somewhat informal greeting by the dignitaries. In their gl
 Suddenly the crowd could hold its patience no longer. With one frantic push it broke through the ranks of "Devil Dogs" and swarmed down upon the moored vessel. Trouble was averted by the simple expedient of getting Lindbergh quickly into one of the waiting cars and starting for the Navy Yard gate.
 
 ===Chinese===
-人群突然再也无法按捺。一阵狂热的推挤，他们冲破了"魔鬼狗"们（Devil Dogs）的队列，涌向系泊的军舰。好在办法简单：人们迅速把林德伯格塞进一辆等候的汽车，朝海军造船厂大门驶去，这才避免了乱子。
+
+人群突然再也无法按捺。一阵狂热的推挤，他们冲破了“魔鬼狗”们（Devil Dogs）的队列，涌向系泊的军舰。好在办法简单：人们迅速把林德伯格塞进一辆等候的汽车，朝海军造船厂大门驶去，这才避免了乱子。
 
 ===Original===
 The parade escort had been lined up some hours ahead of time. Now it got under way toward the center of the city, leading the automobiles that carried the official party. Clattering hoofs of cavalrymen, blare of bands and a rolling cheer along the ranks of waiting thousands marked the progress of the young American flier who had so gloriously come home.
@@ -4034,145 +4230,169 @@ The President now moved to the front of the stand and waited for the applause to
 "My Fellow-Countrymen:
 
 ===Chinese===
-"我的同胞们：
+
+“我的同胞们：
 
 ===Original===
 "It was in America that the modern art of flying of heavier-than-air machines was first developed. As the experiments became successful, the airplane was devoted to practical purposes. It has been adapted to commerce in the transportation of passengers and mail and used for national defense by our land and sea forces.
 
 ===Chinese===
-"正是在美国，重于空气的飞行器的现代飞行技术最先发展起来。随着试验取得成功，飞机被用于实际用途：它在商业上承担乘客与邮件的运输，也被我们的陆海军用作国防力量。
+
+“正是在美国，重于空气的飞行器的现代飞行技术最先发展起来。随着试验取得成功，飞机被用于实际用途：它在商业上承担乘客与邮件的运输，也被我们的陆海军用作国防力量。
 
 ===Original===
 "Beginning with a limited flying radius, its length has been gradually extended. We have made many flying records. Our Army fliers have circumnavigated the globe. One of our Navy men started from California and flew far enough to have reached Hawaii, but being off his course, landed in the water. Another officer of the Navy has flown to the North Pole. Our own country has been traversed from shore to shore in a single flight.
 
 ===Chinese===
-"从有限的飞行半径起步，航程已逐渐延长。我们创造了许多飞行纪录。我们的陆军飞行员完成了环球飞行。我们的一位海军飞行员从加利福尼亚起飞，飞出的距离本已足够到达夏威夷，却因偏离航向落入了水中。另一位海军军官飞到了北极。我们自己的国家，已被一次飞行从海岸到海岸横贯。
+
+“从有限的飞行半径起步，航程已逐渐延长。我们创造了许多飞行纪录。我们的陆军飞行员完成了环球飞行。我们的一位海军飞行员从加利福尼亚起飞，飞出的距离本已足够到达夏威夷，却因偏离航向落入了水中。另一位海军军官飞到了北极。我们自己的国家，已被一次飞行从海岸到海岸横贯。
 
 ===Original===
 "It had been apparent for some time that the next great feat in the air would be a continuous flight from the mainland of America to the mainland of Europe. Two courageous Frenchmen made the reverse attempt and passed to a fate that is as yet unknown.
 
 ===Chinese===
-"一段时间以来人们已经明白，空中下一桩伟业，将是从美洲大陆到欧洲大陆的不间断飞行。两位勇敢的法国人作了相反方向的尝试，随后遭际如何，至今无人知晓。
+
+“一段时间以来人们已经明白，空中下一桩伟业，将是从美洲大陆到欧洲大陆的不间断飞行。两位勇敢的法国人作了相反方向的尝试，随后遭际如何，至今无人知晓。
 
 ===Original===
 "Others were speeding their preparations to make the trial, but it remained for an unknown youth to attempt the elements and win. It is the same story of valor and victory by a son of the people that shines through every page of American history.
 
 ===Chinese===
-"别的人也在加紧准备一试身手，但最终直面风浪并赢得胜利的，却是一位无名的青年。这正是人民的儿子以勇毅取胜的故事，它辉映着美国历史的每一页。
+
+“别的人也在加紧准备一试身手，但最终直面风浪并赢得胜利的，却是一位无名的青年。这正是人民的儿子以勇毅取胜的故事，它辉映着美国历史的每一页。
 
 ===Original===
 "Twenty-five years ago there was born in Detroit, Michigan, a boy representing the best traditions of this country, of a stock known for its deeds of adventure and exploration.
 
 ===Chinese===
-"二十五年前，密歇根州底特律诞生了一个男孩，他体现了这个国家最优秀的传统，出身于一个以冒险与开拓著称的族系。
+
+“二十五年前，密歇根州底特律诞生了一个男孩，他体现了这个国家最优秀的传统，出身于一个以冒险与开拓著称的族系。
 
 ===Original===
 "His father, moved with a desire for public service, was a member of Congress for several years. His mother, who dowered her son with her own modesty and charm, is with us today. Engaged in the vital profession of school-teaching, she has permitted neither money nor fame to interfere with her fidelity to her duties.
 
 ===Chinese===
-"他的父亲怀着公益之志，连任数年国会议员。他的母亲，把自己谦逊温婉的天性传给了儿子，今天也在我们中间。她从事着教书育人这一重要职业，从不容许金钱或名誉干扰她对职责的恪守。
+
+“他的父亲怀着公益之志，连任数年国会议员。他的母亲，把自己谦逊温婉的天性传给了儿子，今天也在我们中间。她从事着教书育人这一重要职业，从不容许金钱或名誉干扰她对职责的恪守。
 
 ===Original===
 "Too young to have enlisted in the World War, her son became a student at one of the big State universities. His interest in aviation led him to an Army aviation school, and in 1925 he was graduated as an airplane pilot. In November, 1926, he had reached the rank of Captain in the Officers' Reserve Corps.
 
 ===Chinese===
-"因年纪太轻未能参加世界大战，她的儿子进入了一所大型州立大学就读。对航空的兴趣把他引向一所陆军航空学校，1925 年他毕业成为飞机驾驶员。1926 年 11 月，他已获得军官预备队（Officers' Reserve Corps）的上尉军衔。
+
+“因年纪太轻未能参加世界大战，她的儿子进入了一所大型州立大学就读。对航空的兴趣把他引向一所陆军航空学校，1925 年他毕业成为飞机驾驶员。1926 年 11 月，他已获得军官预备队（Officers' Reserve Corps）的上尉军衔。
 
 ===Original===
 "Making his home in St. Louis, he had joined the 110th Observation Squadron of the Missouri National Guard. Some of his qualities noted by the Army officers who examined him for promotion, as shown by reports in the files of the Militia Bureau of the War Department, are as follows:
 
 ===Chinese===
-"他定居圣路易斯，加入了密苏里国民警卫队第 110 侦察中队。陆军军官在考核他晋升时记下的他的一些品质，据陆军部民兵局档案中的报告所载，如下：
+
+“他定居圣路易斯，加入了密苏里国民警卫队第 110 侦察中队。陆军军官在考核他晋升时记下的他的一些品质，据陆军部民兵局档案中的报告所载，如下：
 
 ===Original===
 " 'Intelligent,' 'industrious,' 'energetic,' 'dependable,' 'purposeful,' 'alert,' 'quick of reaction,' 'serious,' 'deliberate,' 'stable,' 'efficient,' 'frank,' 'modest,' 'congenial' 'a man of good moral habits and regular in all his business transactions.'
 
 ===Chinese===
-"'聪慧'、'勤勉'、'干练'、'可靠'、'有决断'、'机敏'、'反应迅捷'、'认真'、'沉稳'、'坚定'、'高效'、'坦率'、'谦逊'、'随和'，'品行端正，商事往来恪守规矩'。
+
+“‘聪慧’、‘勤勉’、‘干练’、‘可靠’、‘有决断’、‘机敏’、‘反应迅捷’、‘认真’、‘沉稳’、‘坚定’、‘高效’、‘坦率’、‘谦逊’、‘随和’，‘品行端正，商事往来恪守规矩’。
 
 ===Original===
 "One of the officers expressed his belief that the young man 'would successfully complete everything he undertakes.' This reads like a prophecy.
 
 ===Chinese===
-"其中一位军官表示相信，这个年轻人'担当之事必能善成'。这话读来竟像预言。
+
+“其中一位军官表示相信，这个年轻人‘担当之事必能善成’。这话读来竟像预言。
 
 ===Original===
 "Later he became connected with the United States Mail Service, where he exhibited marked ability, and from which he is now on leave of absence.
 
 ===Chinese===
-"后来他任职于美国航空邮政，表现出众，目前正告假在外。
+
+“后来他任职于美国航空邮政，表现出众，目前正告假在外。
 
 ===Original===
 "On a morning just three weeks ago yesterday this wholesome, earnest, fearless, courageous product of America rose into the air from Long Island in a monoplane christened the *Spirit of St. Louis* in honor of his home and that of his supporters.
 
 ===Chinese===
-"就在三周前的昨天早晨，这个健朗、诚挚、无畏、勇敢的美国之子，驾驶一架以他和他支持者的家园命名的单翼机——"圣路易斯精神号"——从长岛腾空而起。
+
+“就在三周前的昨天早晨，这个健朗、诚挚、无畏、勇敢的美国之子，驾驶一架以他和他支持者的家园命名的单翼机——‘圣路易斯精神号’——从长岛腾空而起。
 
 ===Original===
 "It was no haphazard adventure. After months of most careful preparation, supported by a valiant character, driven by an unconquerable will and inspired by the imagination and the spirit of his Viking ancestors, this reserve officer set wing across the dangerous stretches of the North Atlantic.
 
 ===Chinese===
-"这不是一次贸然的冒险。经过数月精心的准备，以英勇的品格为支撑，以不可征服的意志为动力，以他北欧先祖的想象力和精神为激励，这位预备役军官展翅飞越了北大西洋的险恶水域。
+
+“这不是一次贸然的冒险。经过数月精心的准备，以英勇的品格为支撑，以不可征服的意志为动力，以他北欧先祖的想象力和精神为激励，这位预备役军官展翅飞越了北大西洋的险恶水域。
 
 ===Original===
 "He was alone. His destination was Paris.
 
 ===Chinese===
-"他孑然一身。目的地是巴黎。
+
+“他孑然一身。目的地是巴黎。
 
 ===Original===
 "Thirty-three hours and thirty minutes later, in the evening of the second day, he landed at his destination on the French flying field at Le Bourget. He had traveled over 3,600 miles, and established a new and remarkable record. The execution of his project was a perfect exhibition of art.
 
 ===Chinese===
-"三十三小时三十分钟之后，第二天入夜时分，他在目的地法国勒布尔热机场降落。他飞了 3,600 多英里，创造了一项崭新而出色的纪录。整个计划的执行，是一场完美技艺的展示。
+
+“三十三小时三十分钟之后，第二天入夜时分，他在目的地法国勒布尔热机场降落。他飞了 3,600 多英里，创造了一项崭新而出色的纪录。整个计划的执行，是一场完美技艺的展示。
 
 ===Original===
 "This country will always remember the way in which he was received by the people of France, by their President and by their Government. It was the more remarkable because they were mourning the disappearance of their intrepid countrymen, who had tried to span the Atlantic on a western flight.
 
 ===Chinese===
-"这个国家将永远铭记法兰西人民、他们的总统和政府迎接他的方式。尤其难能可贵的是，当时他们正怀着悲痛，悼念那些尝试向西飞越大西洋而无故失踪的英勇同胞。
+
+“这个国家将永远铭记法兰西人民、他们的总统和政府迎接他的方式。尤其难能可贵的是，当时他们正怀着悲痛，悼念那些尝试向西飞越大西洋而无故失踪的英勇同胞。
 
 ===Original===
 "Our messenger of peace and goodwill had broken down another barrier of time and space and brought two great peoples into closer communion. In less than a day and a half he had crossed the ocean over which Columbus had traveled for sixty-nine days and the Pilgrim Fathers for sixty-six days on their way to the New World.
 
 ===Chinese===
-"我们的和平与亲善使者，又打破了一道时间与空间的屏障，使两个伟大的民族更加心意相通。不到一天半，他便渡过了那片大洋——当年哥伦布在上面航行了 69 天，清教徒移民先驱前往新大陆时走了 66 天。
+
+“我们的和平与亲善使者，又打破了一道时间与空间的屏障，使两个伟大的民族更加心意相通。不到一天半，他便渡过了那片大洋——当年哥伦布在上面航行了 69 天，清教徒移民先驱前往新大陆时走了 66 天。
 
 ===Original===
 "But, above all, in showering applause and honors upon this genial, modest American youth, with the naturalness, the simplicity and the poise of true greatness, France had the opportunity to show clearly her goodwill for America and our people.
 
 ===Chinese===
-"而最重要的是，法兰西把掌声与荣耀洒向这位开朗谦逊的美国青年——他有着真正伟人的自然、质朴与沉静——法兰西也由此得以清楚地表明它对美国和美国人民的善意。
+
+“而最重要的是，法兰西把掌声与荣耀洒向这位开朗谦逊的美国青年——他有着真正伟人的自然、质朴与沉静——法兰西也由此得以清楚地表明它对美国和美国人民的善意。
 
 ===Original===
 "With like acclaim and evidences of cordial friendship our Ambassador without portfolio was received by the rulers, the Governments and the peoples of England and Belgium. From other nations came hearty messages of admiration for him and for his country. For these manifold evidences of friendship we are profoundly grateful.
 
 ===Chinese===
-"我们的"无任所大使"在英格兰和比利时，同样受到君主、政府和人民的欢迎，收获了同样热忱的友谊。其他国家也纷纷发来诚挚的贺辞，赞美他、赞美他的国家。对这些情谊的种种明证，我们深怀感激。
+
+“我们的‘无任所大使’在英格兰和比利时，同样受到君主、政府和人民的欢迎，收获了同样热忱的友谊。其他国家也纷纷发来诚挚的贺辞，赞美他、赞美他的国家。对这些情谊的种种明证，我们深怀感激。
 
 ===Original===
 "The absence of self-acclaim, the refusal to become commercialized, which has marked the conduct of this sincere and genuine exemplar of fine and noble virtues, has endeared him to everyone. He has returned unspoiled.
 
 ===Chinese===
-"不自我夸耀，拒绝商业化——这位诚挚而纯良的美德典范一贯如此，也因此受到了所有人的爱戴。他归来时，初心未染。
+
+“不自我夸耀，拒绝商业化——这位诚挚而纯良的美德典范一贯如此，也因此受到了所有人的爱戴。他归来时，初心未染。
 
 ===Original===
 "Particularly has it been delightful to have him refer to his airplane as somehow possessing a personality and being equally entitled to credit with himself, for we are proud that in every particular this silent partner represented American genius and industry. I am told that more than 100 separate companies furnished materials, parts or service in its construction.
 
 ===Chinese===
-"尤其令人欣慰的是，他谈起自己的飞机时，仿佛它也有性情，与他自己同样功不可没。我们深感自豪的是，这位无言的搭档在每一处细节上都代表着美国的天才与工业。我得知，参与其制造的独立厂商超过 100 家，提供了材料、部件或服务。
+
+“尤其令人欣慰的是，他谈起自己的飞机时，仿佛它也有性情，与他自己同样功不可没。我们深感自豪的是，这位无言的搭档在每一处细节上都代表着美国的天才与工业。我得知，参与其制造的独立厂商超过 100 家，提供了材料、部件或服务。
 
 ===Original===
 "And now, my fellow-citizens, this young man has returned. He is here. He has brought his unsullied fame home. It is our great privilege to welcome back to his native land, on behalf of his own people, who have a deep affection for him and have been thrilled by his splendid achievement, a Colonel of the United States Officers' Reserve Corps, an illustrious citizen of our Republic, a conqueror of the air and strength for the ties which bind us to our sister nations across the sea.
 
 ===Chinese===
-"而此刻，我的同胞们，这个年轻人回来了。他就在这里。他把无损的荣光带回了家。他的同胞对他怀着深厚的感情，为他的辉煌成就而心潮激荡；我们荣幸地代表他们，欢迎这位美国军官预备队上校、我们共和国的杰出公民、天空的征服者、联结我们与海外姊妹民族情谊的加固者，回到祖国的土地。
+
+“而此刻，我的同胞们，这个年轻人回来了。他就在这里。他把无损的荣光带回了家。他的同胞对他怀着深厚的感情，为他的辉煌成就而心潮激荡；我们荣幸地代表他们，欢迎这位美国军官预备队上校、我们共和国的杰出公民、天空的征服者、联结我们与海外姊妹民族情谊的加固者，回到祖国的土地。
 
 ===Original===
 "And, as President of the United States, I bestow the Distinguished Flying Cross, as a symbol of appreciation for what he is and what he has done, upon Colonel Charles A. Lindbergh."
 
 ===Chinese===
-"并且，以合众国总统的身份，我将杰出飞行十字勋章（Distinguished Flying Cross）授予查尔斯·A·林德伯格上校，以表达对他其人其行的敬意。"
+
+“并且，以合众国总统的身份，我将杰出飞行十字勋章（Distinguished Flying Cross）授予查尔斯·A·林德伯格上校，以表达对他其人其行的敬意。”
 
 ===Original===
 Upon completing this address the President then conferred upon Lindbergh the Distinguished Flying Cross.
@@ -4190,19 +4410,22 @@ A new burst of cheering went up as the medal was being pinned on by the Presiden
 He said: "On the evening of May 21, I arrived at Le Bourget, France. I was in Paris for one week, in Belgium for a day and was in London and in England for several days. Everywhere I went, at every meeting I attended, I was requested to bring a message home to you. Always the message was the same.
 
 ===Chinese===
-他说："5 月 21 日晚，我抵达法国勒布尔热。我在巴黎待了一周，在比利时待了一天，又在伦敦和英格兰待了几天。我所到之处、所赴的每一次聚会，人们都托我带一个口信回家给你们。这口信始终是同一句。
+
+他说：“5 月 21 日晚，我抵达法国勒布尔热。我在巴黎待了一周，在比利时待了一天，又在伦敦和英格兰待了几天。我所到之处、所赴的每一次聚会，人们都托我带一个口信回家给你们。这口信始终是同一句。
 
 ===Original===
 " 'You have seen,' the message was, 'the affection of the people of France for the people of America demonstrated to you. When you return to America take back that message to the people of the United States from the people of France and of Europe.'
 
 ===Chinese===
-"'你已亲眼看到，'那口信说，'法兰西人民对美洲人民的感情。当你返回美国时，请把法兰西人民和欧洲人民的这一心声，带给合众国的人民。'
+
+“‘你已亲眼看到，’那口信说，‘法兰西人民对美国人民的感情。当你返回美国时，请把法兰西人民和欧洲人民的这一心声，带给合众国的人民。’
 
 ===Original===
 "I thank you."
 
 ===Chinese===
-"谢谢你们。"
+
+“谢谢你们。”
 
 ===Original===
 This is no place to dwell upon the minutiae of that great day. The picture must be sketched in with bold strokes and stippled background. But it is impossible to pass this one short speech of Lindbergh's and not cajole the reader to gather something of its significance. In a sentence it tells the story of the flight; it gives what the speaker considered his immediate and outstanding achievement; and it phrases that achievement in words so touching and so eloquent that France and America, half-estranged through wretched debt, rang with them for days.
@@ -4244,55 +4467,64 @@ President and Mrs. Coolidge entertained members of the Cabinet and their wives t
 It is one of the cruelties of social lionization that we search for the peculiarities of our specimen. In Lindbergh's case his peculiarity lay in the fact that neither by word, nor look, nor deed was he in any way grotesque. His eyes were clear, his smile quick; like a practised diplomat he eluded entangling discussion; and he had a ready reply for every intelligent inquiry put to him within his range of knowledge or experience.
 
 ===Chinese===
-社交界的追捧有一桩残酷之处：我们总要在自己的偶像身上搜寻怪癖。而林德伯格的"怪癖"恰恰在于：无论言语、神色还是举止，他没有任何怪诞之处。他目光澄澈，笑容轻快；像老练的外交官一样避开纠缠不清的争论；凡在其知识或阅历范围之内的明智提问，他都对答如流。
+
+社交界的追捧有一桩残酷之处：我们总要在自己的偶像身上搜寻怪癖。而林德伯格的“怪癖”恰恰在于：无论言语、神色还是举止，他没有任何怪诞之处。他目光澄澈，笑容轻快；像老练的外交官一样避开纠缠不清的争论；凡在其知识或阅历范围之内的明智提问，他都对答如流。
 
 ===Original===
 It is at risk of dampening the ardor of our narrative that we repeatedly point to this trait of simplicity that lies in Lindbergh. We do so because it was from close within the nucleus of this trait that there sprung the incredible emotional reaction towards his personality.
 
 ===Chinese===
-再三指出林德伯格这一质朴的品格，或许会使我们叙事的热度有所减损。我们仍要如此，因为正是从这一品格的核心深处，进发出了世人对他人格的那场难以置信的情感反应。
+
+再三指出林德伯格这一质朴的品格，或许会使我们叙事的热度有所减损。我们仍要如此，因为正是从这一品格的核心深处，迸发出了世人对他人格的那场难以置信的情感反应。
 
 ===Original===
 After the President's dinner Lindbergh attended a meeting of the National Press Club in the Washington Auditorium. This was his first public appearance "under roof" in America. Six thousand people risked imminent heat stroke by crowding into every seat and cranny of the building.
 
 ===Chinese===
-总统晚宴之后，林德伯格出席了国家新闻俱乐部（National Press Club）在华盛顿礼堂举行的集会。这是他在美国的第一次"室内"公开露面。六千人挤满了大厦的每个座位和角落，中暑晕倒的风险全然不顾。
+
+总统晚宴之后，林德伯格出席了国家新闻俱乐部（National Press Club）在华盛顿礼堂举行的集会。这是他在美国的第一次“室内”公开露面。六千人挤满了大厦的每个座位和角落，中暑晕倒的风险全然不顾。
 
 ===Original===
 The program opened with an address on behalf of the Press Club by Richard V. Oulahan. Because this address illuminated the feelings of the "Fourth Estate," proverbially cynical toward notoriety, we give it here in full:
 
 ===Chinese===
-活动以理查德·V·奥拉汉（Richard V. Oulahan）代表新闻俱乐部的致词开场。这篇致词道破了向来以冷眼看浮名的"第四等级"（Fourth Estate）的心声，故全文照录于此：
+
+活动以理查德·V·奥拉汉（Richard V. Oulahan）代表新闻俱乐部的致词开场。这篇致词道破了向来以冷眼看浮名的“第四等级”（Fourth Estate）的心声，故全文照录于此：
 
 ===Original===
 "In your journalistic flight of the past three weeks," said Mr. Oulahan, "you must have learned that much may be read between the lines of what is printed in newspapers. So even a novice in newspaperdom like yourself would have no trouble in reading between the lines of this journalistic expression an intimate note of sincere affection.
 
 ===Chinese===
-"在过去三个星期的新闻之旅中，"奥拉汉先生说，"您必定已经领教：报纸字里行间大有可读之物。所以，即便是您这样初入新闻界的新手，也不难从我这篇新闻界言辞的字里行间，读出一缕亲切而真挚的情谊。
+
+“在过去三个星期的新闻之旅中，‘奥拉汉先生说，’您必定已经领教：报纸字里行间大有可读之物。所以，即便是您这样初入新闻界的新手，也不难从我这篇新闻界言辞的字里行间，读出一缕亲切而真挚的情谊。
 
 ===Original===
 "We of the press rub elbows with all manner of mankind. We see much of good but we see much of self-seeking, of sordid motive, as we sit in the wings watching the world's procession pass across the stage. If it is true that through our contacts we are sprinkled with a coating of the dry dust of cynicism, that dust was blown away in a breath, as it were, when our professional brethren who greeted you overseas broadcast the news of your peerless exploit. To Americans it brought a spontaneous feeling of pride that you were of their nationality.
 
 ===Chinese===
-"我们新闻界与三教九流摩肩接踵。我们坐在侧幕，看人间的队列从舞台上次第走过，见过许多善，也见过许多自私自利与卑污的动机。如果说经年累月的接触真给我们撒了一身愤世的干尘，那么，当我们的同行在海外迎接您、拍发您那无与伦比的壮举的讯息时，那身尘土可谓一口气就被吹散了。它给美国人带来一种油然而生的自豪——您是他们中的一员。
+
+“我们新闻界与三教九流摩肩接踵。我们坐在侧幕，看人间的队列从舞台上次第走过，见过许多善，也见过许多自私自利与卑污的动机。如果说经年累月的接触真给我们撒了一身愤世的干尘，那么，当我们的同行在海外迎接您、拍发您那无与伦比的壮举的讯息时，那身尘土可谓一口气就被吹散了。它给美国人带来一种油然而生的自豪——您是他们中的一员。
 
 ===Original===
 "The whole world was carried off its feet by an accomplishment so daring, so masterful in execution, so superb in achievement, by the picture presented of that onrushing chariot of dauntless youth, flashing across uncharted heavens straight through the storm's barrage.
 
 ===Chinese===
-"如此大胆、执行得如此娴熟、成就得如此圆满的功业，加上那幅图景——无畏青春的战车隆隆向前，掠过未经测绘的天穹，径直穿透风暴的弹幕——整个世界都为之倾倒。
+
+“如此大胆、执行得如此娴熟、成就得如此圆满的功业，加上那幅图景——无畏青春的战车隆隆向前，掠过未经测绘的天穹，径直穿透风暴的弹幕——整个世界都为之倾倒。
 
 ===Original===
 "But if the press, with such an inspiration, performed its mission well, it found equal inspiration. It performed as fine a mission in chronicling the subsequent conduct of our young Ambassador of Good Will. His words and bearing dissipated vapors of misunderstanding. He personified, to a Europe amazed at the revelation, the real spirit of America.
 
 ===Chinese===
-"不过，新闻界纵然受此感召而克尽厥职，它同样获得了灵感。在记录我们这位年轻亲善大使随后言行的过程中，它完成了一样出色的使命。他的言谈与举止驱散了误会的阴霾。他向一个因这一启示而惊叹的欧洲，具象地展现了美国的真正精神。
+
+“不过，新闻界纵然受此感召而克尽厥职，它同样获得了灵感。在记录我们这位年轻亲善大使随后言行的过程中，它完成了一样出色的使命。他的言谈与举止驱散了误会的阴霾。他向一个因这一启示而惊叹的欧洲，具象地展现了美国的真正精神。
 
 ===Original===
 "The press should be proud then, if in telling the story of this later phase in the career of the American boy, it brought to the peoples of the world a new realization that clean living, clean thinking, fair play and sportsmanship, modesty of speech and manner, faith in a mother's prayers, have a front page news value intriguing imagination and inviting emulation, and are still potent as fundamentals of success."
 
 ===Chinese===
-"因此新闻界理应自豪：在讲述这位美国青年这段后续经历时，它让世界各国人民重新认识到——清白地生活、清朗地思想、公平竞争与运动家风度、言谈举止的谦逊、对一位母亲祈祷的信心——这些品质具有头版新闻的价值，足以激发想象、引人效法，并且依然是成功的根本要素。"
+
+“因此新闻界理应自豪：在讲述这位美国青年这段后续经历时，它让世界各国人民重新认识到——清白地生活、清朗地思想、公平竞争与运动家风度、言谈举止的谦逊、对一位母亲祈祷的信心——这些品质具有头版新闻的价值，足以激发想象、引人效法，并且依然是成功的根本要素。”
 
 ===Original===
 Postmaster General New then stepped forward and gave Lindbergh the first special air mail stamp. As he handed it to the flier he said:
@@ -4304,25 +4536,29 @@ Postmaster General New then stepped forward and gave Lindbergh the first special
 "It is as a pilot in the service of the Air Mail that I greet you. There is no public service devoted to the peace time of the public whose past and present are attended by the romance that are attached to the history of the Post Office Department of the United States.
 
 ===Chinese===
-"我谨以航邮服务一名驾驶员的身份向您致意。凡属服务公众太平年月的公共事业，没有哪一家的往昔与今朝，比得上美国邮政部的历史那样富于传奇色彩。
+
+“我是把您当作航邮部门的一名飞行员来向您致意的。凡属服务公众太平年月的公共事业，没有哪一家的往昔与今朝，比得上美国邮政部的历史那样富于传奇色彩。
 
 ===Original===
 "From the single couriers of the early days, who followed the uncertain trails through wood and fen on horseback and on foot, the picturesque riders of the pony express of a later day, who risked their lives at the hands of savage foes in the wilderness, the drivers who serve amid the rigors of the frozen North with dog teams and sleds, to those intrepid pilots who pierce the night with the air mail and of whom you are a worthy representative, the whole story is set in an atmosphere of most engaging romance.
 
 ===Chinese===
-"从早年单人信使跋涉于林莽沼泽间的迢迢驿路，到后来驿马快信（pony express）那些风采独具的骑手在荒野中把性命交到凶悍敌人手里，再到严寒北国驾着狗队与雪橇服役的车夫，直至如今以航邮穿破夜幕的那些无畏飞行员——而您正是他们当之无愧的代表——整个故事都浸润在最动人的传奇气氛之中。
+
+“从早年单人信使跋涉于林莽沼泽间的迢迢驿路，到后来驿马快信（pony express）那些风采独具的骑手在荒野中把性命交到凶悍敌人手里，再到严寒北国驾着狗队与雪橇服役的车夫，直至如今以航邮穿破夜幕的那些无畏飞行员——而您正是他们当之无愧的代表——整个故事都浸润在最动人的传奇气氛之中。
 
 ===Original===
 "It has no titles to bestow—no medal it can add to those that have been given in recognition of your splendid achievement. There is one thing, however, it can do that will everywhere be regarded as most appropriate. It has issued a stamp designed for special use with the air mail which bears your name and a representation of the other member of that very limited partnership in which you made your now famous journey across seas. It is the first time a stamp has been issued in honor of a man still living—a distinction which you have worthily won.
 
 ===Chinese===
-"它没有爵位可授——也拿不出一枚新的勋章，加于已为您的辉煌成就而颁授的诸枚之上。不过，有一件事它办得到，而且处处都会认为再合适不过：它发行了一枚航邮专用的特种邮票，票面印着您的大名，以及您那段名扬四海的旅程中那个成员极少的合伙事业里另一位合伙人的画像。为尚在人间的人发行纪念邮票，这是有史以来第一次——这一殊荣，您受之无愧。
+
+“它没有爵位可授——也拿不出一枚新的勋章，加于已为您的辉煌成就而颁授的诸枚之上。不过，有一件事它办得到，而且处处都会认为再合适不过：它发行了一枚航邮专用的特种邮票，票面印着您的大名，以及您那段名扬四海的旅程中那个成员极少的合伙事业里另一位合伙人的画像。为尚在人间的人发行纪念邮票，这是有史以来第一次——这一殊荣，您受之无愧。
 
 ===Original===
 "It is my great pleasure to be privileged to present to you, and to the mother who gave you to this service, the first two copies of this issue as the best evidence of the enduring regard of the Post Office Department of the United States."
 
 ===Chinese===
-"我深感荣幸，能将这一邮票的头两枚，敬赠给您，并赠予把您献给这项事业的母亲——这是美国邮政部持久敬意的最好证明。"
+
+“我深感荣幸，能将这一邮票的头两枚，敬赠给您，并赠予把您献给这项事业的母亲——这是美国邮政部持久敬意的最好证明。”
 
 ===Original===
 These speeches are quoted because better than almost any other capturable entity of those days they reflect the wide scope of the effect Lindbergh's success had on both governmental and business routine. Surely it is difficult to conceive of a military victor shaking so many foundations, no matter what the might of his mailed fist.
@@ -4340,31 +4576,36 @@ Secretary of State Kellogg next presented Lindbergh with a memorial volume consi
 "Colonel Charles A. Lindbergh," he slowly and ponderously began, staring hard at the object of his eulogy. "On May 20th and 21st, 1927, the world was electrified by the news of your nonstop flight from New York to Paris. It was a marvelous accomplishment requiring the highest courage, skill and self-reliance. Probably no act of a single individual in our day has ever aroused such universal enthusiasm and admiration. Your great deed is a milestone marking scientific advancement.
 
 ===Chinese===
-"查尔斯·A·林德伯格上校，"他缓缓地、字斟句酌地开了口，目光紧盯着他颂扬的对象，"1927 年 5 月 20 日与 21 日，全世界为您从纽约到巴黎的不着陆飞行的消息而震动。这是一项了不起的成就，需要极高的勇气、技艺与自信。我们这个时代，恐怕还没有哪个个人的行为，激起过如此普遍的热情与赞美。您的伟大功绩，是标示科学进步的一座里程碑。
+
+“查尔斯·A·林德伯格上校，‘他缓缓地、字斟句酌地开了口，目光紧盯着他颂扬的对象，’1927 年 5 月 20 日与 21 日，全世界为您从纽约到巴黎的不着陆飞行的消息而震动。这是一项了不起的成就，需要极高的勇气、技艺与自信。我们这个时代，恐怕还没有哪个个人的行为，激起过如此普遍的热情与赞美。您的伟大功绩，是标示科学进步的一座里程碑。
 
 ===Original===
 "You have been congratulated by Kings and Presidents. You have listened to the plaudits of thousands and thousands in Europe and you know the tributes which have been justly paid to you by millions more. You do not now realize the thousands who have expressed their congratulations in letters and telegrams. I have had printed in this little volume only the official telegrams which passed through the Department of State and I take pleasure in presenting to you this volume in commemoration of your epochal achievement.
 
 ===Chinese===
-"您已接受过国王们与总统们的道贺。您聆听过欧洲成千上万人的喝彩，也知道还有数百万人向您致以应得的敬意。您现在还体会不到，有多少人已用书信和电报表达了祝贺。这部小册子里，我只印下了经由国务院收发的官方电报。谨以此册奉赠，纪念您划时代的成就，深感荣幸。
+
+“您已接受过国王们与总统们的道贺。您聆听过欧洲成千上万人的喝彩，也知道还有数百万人向您致以应得的敬意。您现在还体会不到，有多少人已用书信和电报表达了祝贺。这部小册子里，我只印下了经由国务院收发的官方电报。谨以此册奉赠，纪念您划时代的成就，深感荣幸。
 
 ===Original===
 "Along the highway of human progress, as we look back over the last half century we marvel at the progress in science, the arts and invention. Truly this is a marvelous age and your daring feat will pass into the pages of history."
 
 ===Chinese===
-"沿着人类进步的大道回望过去半个世纪，我们惊叹于科学、艺术与发明的进步。这确实是一个奇迹般的时代，而您的壮举将载入史册。"
+
+“沿着人类进步的大道回望过去半个世纪，我们惊叹于科学、艺术与发明的进步。这确实是一个奇迹般的时代，而您的壮举将载入史册。”
 
 ===Original===
 Then came Dr. Charles G. Abbott, Acting Secretary of the Smithsonian Institute who informed Lindbergh that the Institute had decided to award him the Langley "Medal of Pioneers." This honor has in the past been bestowed upon a small but distinguished group such as Orville Wright, Glenn H. Curtiss and Gustave Eiffel. Thus was added to the tribute of press and state the commendation of one of the oldest and finest scientific bodies in the world.
 
 ===Chinese===
-接着是史密森学会（Smithsonian Institute）代理秘书长查尔斯·G·阿博特博士（Dr. Charles G. Abbott），他告知林德伯格，学会已决定授予他兰利"先驱者奖章"（Langley Medal of Pioneers）。这一荣誉过去只授予过一个人数不多却极显赫的群体，如奥维尔·莱特（Orville Wright）、格伦·H·柯蒂斯（Glenn H. Curtiss）和古斯塔夫·埃菲尔（Gustave Eiffel）。于是，在报界与国家的礼赞之上，又加上了全世界最古老、最优秀的科学机构之一的褒奖。
+
+接着是史密森学会（Smithsonian Institute）代理秘书长查尔斯·G·阿博特博士（Dr. Charles G. Abbott），他告知林德伯格，学会已决定授予他兰利“先驱者奖章”（Langley Medal of Pioneers）。这一荣誉过去只授予过一个人数不多却极显赫的群体，如奥维尔·莱特（Orville Wright）、格伦·H·柯蒂斯（Glenn H. Curtiss）和古斯塔夫·埃菲尔（Gustave Eiffel）。于是，在报界与国家的礼赞之上，又加上了全世界最古老、最优秀的科学机构之一的褒奖。
 
 ===Original===
 Followed next a medley of messages from special organizations. Greetings from cities touched by Lindbergh in his historic flight from San Diego to Paris were read. St. Louis sent a moving reminder that her people were "waiting for you now impatiently … waiting since that gray morning when you launched out over the clouds and the sea for Paris."
 
 ===Chinese===
-随后是各专门团体来函的大杂烩。林德伯格自圣迭戈至巴黎的历史性飞行所经各城，贺辞被一一宣读。圣路易斯发来一段动人的话，提醒他，她的人民"此刻正焦灼地等着您……自那个阴沉的早晨您穿云破海飞向巴黎时起，就一直在等着"。
+
+随后是各专门团体纷至沓来的贺函。林德伯格自圣迭戈至巴黎的历史性飞行所经各城，贺辞被一一宣读。圣路易斯发来一段动人的话，提醒他，她的人民“此刻正焦灼地等着您……自那个阴沉的早晨您穿云破海飞向巴黎时起，就一直在等着”。
 
 ===Original===
 There was one from the British Government, something almost without precedent when it is considered that its recipient was a private citizen on a private enterprise. The official bearer read:
@@ -4376,61 +4617,71 @@ There was one from the British Government, something almost without precedent wh
 "I have been desired by the British Government to express to Colonel Lindbergh on this occasion in behalf of all the people of Great Britain their warm congratulations on the safe return home after his historic flight across the Atlantic. The British people regard Colonel Lindbergh with special admiration and affection not only for his great courage and resource, but also for his equally great modesty in success and generosity in giving their due to other aviators who have gone before."
 
 ===Chinese===
-"我受英国政府之托，谨在此代表全体大不列颠人民，向林德伯格上校致以热烈的祝贺，祝贺他在历史性的跨越大西洋飞行之后平安归来。英国人民对林德伯格上校怀有特别的钦佩与爱戴，不仅因为他非凡的勇气与才智，也因为他成功之后同样非凡的谦逊，以及他对先行者们的慷慨——他总是把他们应得的荣誉归于他们。"
+
+“我受英国政府之托，谨在此代表全体大不列颠人民，向林德伯格上校致以热烈的祝贺，祝贺他在历史性的跨越大西洋飞行之后平安归来。英国人民对林德伯格上校怀有特别的钦佩与爱戴，不仅因为他非凡的勇气与才智，也因为他成功之后同样非凡的谦逊，以及他对先行者们的慷慨——他总是把他们应得的荣誉归于他们。”
 
 ===Original===
 At the end of this bewildering array of orations and gifts the speaker of the evening was announced. One has only to put oneself in Lindbergh's place after reading some of the eloquence listed above to admire the moral courage it took to face that huge audience and once more speak with directness and precision of the things nearest his heart—things often furthest from the burden of the discourse:
 
 ===Chinese===
-在这一连串令人目眩的演讲与赠礼的最后，当晚的主宾演讲人宣布登台。读过上面这些雄辩辞章的人，只要设身处地替林德伯格想一想，便会敬佩他直面那庞大听众、再次直截了当、条理分明地谈论他最关切之事所需的道义勇气——而那些事，往往离前面诸篇演说的宏旨最远：
+
+在这一连串令人目眩的演讲与赠礼的最后，宣布了当晚的主讲人登台。读过上面这些雄辩辞章的人，只要设身处地替林德伯格想一想，便会敬佩他直面那庞大听众、再次直截了当、条理分明地谈论他最关切之事所需的道义勇气——而那些事，往往离前面诸篇演说的宏旨最远：
 
 ===Original===
 "I want to express my appreciation of the reception I've met in America and the welcome I have received here tonight." It was plain the flier was going to cover another field than the infinitely delicate one he had touched earlier in the day. "When I landed at Le Bourget a few weeks ago, I landed with the expectancy and hope of being able to see Europe. It was the first time I had ever been abroad. I had seen a number of interesting things when I flew over Ireland and Southern England and France. I had only been gone from America two days or a little less, and I wasn't in any particular hurry to get back.
 
 ===Chinese===
-"我想表达我对在美国所受接待、以及今晚在此所受欢迎的谢意。"显然，这位飞行家要谈的是另一片天地，而非他白天触及的那片极为微妙的外交领域。"几个星期前我在勒布尔热降落时，心里怀着的是游历欧洲的期待与希望。那是我生平第一次出国。飞越爱尔兰、英格兰南部和法国时，我看到了许多有趣的东西。我离开美国不过两天或不到两天，并不急于回去。
+
+“我想表达我对在美国所受接待、以及今晚在此所受欢迎的谢意。‘显然，这位飞行家要谈的是另一片天地，而非他白天触及的那片极为微妙的外交领域。’几个星期前我在勒布尔热降落时，心里怀着的是游历欧洲的期待与希望。那是我生平第一次出国。飞越爱尔兰、英格兰南部和法国时，我看到了许多有趣的东西。我离开美国不过两天或不到两天，并不急于回去。
 
 ===Original===
 "But by the time I had been in France a week, Belgium a day and England two or three days—by that time I had opened several cables from America and talked with three Ambassadors and their attachés and found that it didn't make much difference whether I wanted to stay or not: and while I was informed that it was not necessarily an order to come back home, there was a battleship waiting for me.
 
 ===Chinese===
-"可等我在法国待了一周、比利时一天、英格兰两三天之后——那时我已经拆阅了美国发来的好几封电报，同三位大使及其随员谈过话，于是明白我想不想留下已无关紧要：虽然有人告诉我，那不一定是一道回国的命令，可有一艘战列舰正等着我。
+
+“可等我在法国待了一周、比利时一天、英格兰两三天之后——那时我已经拆阅了美国发来的好几封电报，同三位大使及其随员谈过话，于是明白我想不想留下已无关紧要：虽然有人告诉我，那不一定是一道回国的命令，可有一艘战列舰正等着我。
 
 ===Original===
 "The Ambassador said this wasn't an order, but advice," the aviator added.
 
 ===Chinese===
-"大使说这不是命令，是建议，"这位飞行家补充道。
+
+“大使说这不是命令，是建议，”这位飞行家补充道。
 
 ===Original===
 "So on June 4 I sailed on the *Memphis* from Cherbourg and this morning as I came up the Potomac I wasn't very sorry that I had listened to it.
 
 ===Chinese===
-"于是 6 月 4 日，我乘'孟菲斯'号从瑟堡启航。今天早晨溯波托马克河而上时，我不后悔听了那建议。
+
+“于是 6 月 4 日，我乘‘孟菲斯’号从瑟堡启航。今天早晨溯波托马克河而上时，我不后悔听了那建议。
 
 ===Original===
 "There were several things I saw in Europe that are of interest to American aviation. All Europe looks on our air mail service with reverence. There is nothing like it anywhere abroad.
 
 ===Chinese===
-"我在欧洲看到几件与美国航空息息相关的事。整个欧洲都敬重我们的航邮事业。国外任何地方都没有可与比肩者。
+
+“我在欧洲看到几件与美国航空息息相关的事。整个欧洲都敬重我们的航邮事业。国外任何地方都没有可与比肩者。
 
 ===Original===
 "But, whereas we have airlines, they have passenger lines. All Europe is covered with a network of lines carrying passengers between all the big cities. Now it is up to us to create and develop passenger lines that compare with our mail routes. For this we have natural advantages in the great distances here that lend themselves to rapid transportation by air. Moreover, we can make these long trips without the inconvenience of passing over international boundaries.
 
 ===Chinese===
-"不过，我们有航邮线，他们却有客运线。整个欧洲布满了在各大城市之间载客飞行的航线网。现在轮到我们创建并发展能与邮路媲美的客运航线了。在这方面我们有着天然优势：这里幅员辽阔，正适合航空快速运输。而且，我们作这些长途飞行，无须为跨越国界所扰。
+
+“不过，我们有航邮线，他们却有客运线。整个欧洲布满了在各大城市之间载客飞行的航线网。现在轮到我们创建并发展能与邮路媲美的客运航线了。在这方面我们有着天然优势：这里幅员辽阔，正适合航空快速运输。而且，我们作这些长途飞行，无须为跨越国界所扰。
 
 ===Original===
 "The question comes up, 'Why has Europe got ahead of us in commercial airlines?' The reason is, of course, that the Governments over there give subsidies. I don't think we want any subsidies over here. Of course, if we had them they would create passenger lines overnight, so to speak, but in the long run the airlines, the distance they covered and the routes would be controlled entirely by the subsidies.
 
 ===Chinese===
-"有人会问：'欧洲的商业航空为什么走在了我们前面？'原因当然在于那里的政府给补贴。我认为我们在这里不需要补贴。诚然，有了补贴，客运航线几乎一夜之间就能建立起来，但从长远看，航线、航程和路向，将完全受制于补贴。
+
+“有人会问：‘欧洲的商业航空为什么走在了我们前面？’原因当然在于那里的政府给补贴。我认为我们在这里不需要补贴。诚然，有了补贴，客运航线几乎一夜之间就能建立起来，但从长远看，航线、航程和路向，将完全受制于补贴。
 
 ===Original===
 "What we need now more than any other one thing is a series of airports in every city and town throughout the United States. Given these airports, in a very few years the nations of Europe would be looking toward our passenger lines as they now look at our mail routes."
 
 ===Chinese===
-"当前我们最需要的，莫过于在全美每个市镇建立起一系列机场。有了这些机场，不出几年，欧洲各国就会像如今仰望我们的邮路那样，仰望我们的客运航线。"
+
+“当前我们最需要的，莫过于在全美每个市镇建立起一系列机场。有了这些机场，不出几年，欧洲各国就会像如今仰望我们的邮路那样，仰望我们的客运航线。”
 
 ===Original===
 Sunday was another full day. Under able guidance of the Chief Executive, Lindbergh did the things every good American would expect him to do. And, as one who has seen the lad at close range, we can say that he did them gladly and with profound appreciation for the privilege of doing them. After you come to know him you find out that's the kind he is.
@@ -4448,19 +4699,22 @@ He went to church with President and Mrs. Coolidge. Accompanied by his mother he
 It was at this last ceremony that Lindbergh received the Cross of Honor. His response to the honor was brief and typically to the point. He declared that credit for his flight should "not go to the pilot alone but to American science and genius which had given years of study to the advancement of aeronautics."
 
 ===Chinese===
-正是在最后这个仪式上，林德伯格接受了荣誉十字勋章（Cross of Honor）。他对这一荣誉的答谢简短扼要，一如其人。他宣称，此番飞行的功劳"不应归飞行员一人，而应归于为航空进步付出多年研究的美国科学与天才"。
+
+正是在最后这个仪式上，林德伯格接受了荣誉十字勋章（Cross of Honor）。他对这一荣誉的答谢简短扼要，一如其人。他宣称，此番飞行的功劳“不应归飞行员一人，而应归于为航空进步付出多年研究的美国科学与天才”。
 
 ===Original===
 "Some things should be taken into consideration in connection with our flight that have not heretofore been given due weight. That is just what made this flight possible. It was not the act of a single pilot. It was the culmination of twenty years of aeronautical research and the assembling together of all that was practicable and best in American aviation. It represented American industry.
 
 ===Chinese===
-"关于我们这次飞行，有些事情应当考虑进去，它们此前并未得到应有的重视。恰恰是这些，才使这次飞行成为可能。这不是一个飞行员的单独作为。它是二十年航空研究的结晶，是美国航空中一切切实可用、出类拔萃之物的汇聚。它代表着美国的工业。
+
+“关于我们这次飞行，有些事情应当考虑进去，它们此前并未得到应有的重视。恰恰是这些，才使这次飞行成为可能。这不是一个飞行员的单独作为。它是二十年航空研究的结晶，是美国航空中一切切实可用、出类拔萃之物的汇聚。它代表着美国的工业。
 
 ===Original===
 "In addition to this consideration should be given the scientific researches that have been in progress for countless centuries. All of this should have consideration in apportioning credit for the flight. Credit should go not alone to the pilot, but to the other factors that I have briefly enumerated. I thank you."
 
 ===Chinese===
-"除此之外，还应当考虑那些已经进行了无数个世纪的科学研究。在分配这次飞行的功劳时，这一切都应计算在内。功劳不应只属于飞行员，也应属于我方才简要列举的其他各项因素。谢谢诸位。"
+
+“除此之外，还应当考虑那些已经进行了无数个世纪的科学研究。在分配这次飞行的功劳时，这一切都应计算在内。功劳不应只属于飞行员，也应属于我方才简要列举的其他各项因素。谢谢诸位。”
 
 ===Original===
 This was the day well worthy of what Lindbergh had done and what he stood for. And again, by the spiritual values it comprised, it struck the inspirational note which had dominated almost everything the lad has done or said from the moment of his landing at Le Bourget to the moment of this writing.
@@ -4486,7 +4740,8 @@ On Monday morning, June 13, Lindbergh rose at dawn and reached the Mayflower Hot
 He reached Bolling Field outside Washington at about 7:30 a.m. Here rose the only incident to mar his otherwise flawless happiness in the welcome he had received. His plane refused to "mote." It didn't actually rebel. But there was sufficient irregularity in its engine to discourage him from risking delay when New York City was almost every minute voicing its impatience that he hurry to the celebration awaiting him there. A pursuit plane was quickly obtained from an army field and he was soon in the air with his escort of more than a score of ships.
 
 ===Chinese===
-上午 7 点 30 分左右，他抵达华盛顿城外的博林机场（Bolling Field）。在他所受的近乎完美的欢迎接待中，唯一煞风景的小插曲就出在这里：他的飞机不肯"动弹"了。倒也没有真闹罢工，只是发动机的运转颇不规律，足以让他不敢冒险耽搁——纽约城几乎每分钟都在催促他，快去赴那场等着他的庆典。人们迅速从一处陆军机场调来一架驱逐机，他很快便升空了，身后跟着二十多架护航的飞机。
+
+上午 7 点 30 分左右，他抵达华盛顿城外的博林机场（Bolling Field）。在他所受的近乎完美的欢迎接待中，唯一煞风景的小插曲就出在这里：他的飞机不肯“动弹”了。倒也没有真闹罢工，只是发动机的运转颇不规律，足以让他不敢冒险耽搁——纽约城几乎每分钟都在催促他，快去赴那场等着他的庆典。人们迅速从一处陆军机场调来一架驱逐机，他很快便升空了，身后跟着二十多架护航的飞机。
 
 ===Original===
 The course of the group led them over Baltimore, Wilmington and Philadelphia. Eyewitnesses later reported that demonstrations took place at every one of these places as the air cavalcade went by. Of course those in the planes, thousands of feet in the air and deafened by the roar of their motors, heard nothing of the bells and whistles that saluted them as they passed.
@@ -4498,7 +4753,8 @@ The course of the group led them over Baltimore, Wilmington and Philadelphia. Ey
 Lindbergh arrived at Mitchel Field about noon. As he had flown in a land plane and was to be met in the lower harbor by the mayor's yacht, he had to make a quick change to an amphibian. This ship happened to be the *San Francisco* which had but recently returned from her "goodwill" flight to South America.
 
 ===Chinese===
-中午时分，林德伯格抵达米切尔机场（Mitchel Field）。由于他驾驶的是陆上飞机，而市长游艇将在下港迎接，他得赶紧换上一架水陆两栖机。这架飞机恰是"旧金山"号（San Francisco），它不久前刚完成赴南美的"亲善"飞行归来。
+
+中午时分，林德伯格抵达米切尔机场（Mitchel Field）。由于他驾驶的是陆上飞机，而市长游艇将在下港迎接，他得赶紧换上一架水陆两栖机。这架飞机恰是“旧金山”号（San Francisco），它不久前刚完成赴南美的“亲善”飞行归来。
 
 ===Original===
 She took off from dry land and a few minutes later volplaned down to the water just above the Narrows.
@@ -4522,13 +4778,15 @@ In the sparkling sunshine of a perfect June morning was gathered half a thousand
 A police launch swung up to the *San Francisco* and took Lindbergh aboard. He was brought to the *Macom*, yacht of the Mayor of New York, amid a deafening chorus of whistles. Indeed, so great was the din that conversation among the welcoming committees was quite impossible and remained so throughout the hour's voyage to the Battery.
 
 ===Chinese===
-一艘警察汽艇靠上"旧金山"号，把林德伯格接了过去。他被送到纽约市市长的游艇"梅科姆"号（Macom）上，震耳欲聋的汽笛声四起。的确，喧声之大，欢迎委员会成员间的交谈全然无从进行；前往巴特里（the Battery）的一小时航程中，始终如此。
+
+一艘警察汽艇靠上“旧金山”号，把林德伯格接了过去。他被送到纽约市市长的游艇“梅科姆”号（Macom）上，震耳欲聋的汽笛声四起。的确，喧声之大，欢迎委员会成员间的交谈全然无从进行；前往巴特里（the Battery）的一小时航程中，始终如此。
 
 ===Original===
 As the *Macom* moved forward the huge disorderly fleet of crowding vessels swung into rough column behind her. Massive ocean going tugs and fireboats clung close aboard to guard her from too curious craft who sought to wedge their way in toward the yacht for a better look at the bareheaded boy standing atop her pilot house.
 
 ===Chinese===
-"梅科姆"号前行时，那一大群拥挤杂乱的船只随即在它身后排成松散的纵队。远洋拖轮和消防船紧贴两旁护航，挡住那些太好奇的船只——它们总想挤到游艇近旁，好看清站在驾驶室顶上那个光着头的小伙子。
+
+“梅科姆”号前行时，那一大群拥挤杂乱的船只随即在它身后排成松散的纵队。远洋拖轮和消防船紧贴两旁护航，挡住那些太好奇的船只——它们总想挤到游艇近旁，好看清站在驾驶室顶上那个光着头的小伙子。
 
 ===Original===
 As in Washington, the air was well filled with planes. Their motors' roar lent a sort of solemn undertone to the shrieking chorus of whistles and sirens.
@@ -4540,13 +4798,15 @@ As in Washington, the air was well filled with planes. Their motors' roar lent a
 There was an interview below decks. It was not very successful. The whistles made too much noise and Lindbergh very properly refused to discuss his "feelings," which are meat and drink to the writing man.
 
 ===Chinese===
-甲板下进行了一场采访，不算太成功。汽笛吵得厉害，而林德伯格又一本正经地拒绝谈论自己的"感受"——那可是摇笔杆的人赖以为生的东西。
+
+甲板下进行了一场采访，不算太成功。汽笛吵得厉害，而林德伯格又一本正经地拒绝谈论自己的“感受”——那可是摇笔杆的人赖以为生的东西。
 
 ===Original===
 It was estimated that 300,000 people were massed in the vicinity of the Battery when the *Macom* hove alongside. Lining the streets clear to Central Park was a multitude that was variously estimated from 3,000,000 to 4,500,000. Scores of people were in their places before eight a.m. on upper Fifth Avenue. Lindbergh did not pass them until three p.m. Traffic was disrupted. Police control was strained to its utmost.
 
 ===Chinese===
-据估计，"梅科姆"号靠上巴特里时，那一带集结了 300,000 人。从街头一直排到中央公园（Central Park）的人海，各种估计从 300 万到 450 万不等。成群结队的人在上午八点以前就占好了第五大道上段的位置，直到下午三点林德伯格才从他们面前经过。交通瘫痪，警察的调度已绷到了极限。
+
+据估计，“梅科姆”号靠上巴特里时，那一带集结了 300,000 人。从街头一直排到中央公园（Central Park）的人海，各种估计从 300 万到 450 万不等。成群结队的人在上午八点以前就占好了第五大道上段的位置，直到下午三点林德伯格才从他们面前经过。交通瘫痪，警察的调度已绷到了极限。
 
 ===Original===
 As evidence of the almost unanimous turnout for the occasion, the Police Department of the City issued special instructions to all citizens about leaving their houses protected against thieves, something that hadn't been done for a generation.
@@ -4558,7 +4818,8 @@ As evidence of the almost unanimous turnout for the occasion, the Police Departm
 When the cavalcade with Lindbergh leading started up Broadway there came the famous New York "snow storm" consisting of a myriad paper bits and confetti streamers floating downward from the skyscrapers. Photographs do scant justice to the spectacle.
 
 ===Chinese===
-林德伯格领头的车队驶上百老汇时，著名的纽约"暴风雪"从天而降——无数纸屑与彩带从摩天大楼上纷纷飘落。照片根本不足以传达这一奇观。
+
+林德伯格领头的车队驶上百老汇时，著名的纽约“暴风雪”从天而降——无数纸屑与彩带从摩天大楼上纷纷飘落。照片根本不足以传达这一奇观。
 
 ===Original===
 At the City Hall Mayor Walker expressed the city's sentiments with a felicity that deserves their record here. He spoke more informally than most had spoken in Washington; by the same token he echoed through his easily forgivable eloquence much that the inarticulate thousands waiting without the lines would like to have said.
@@ -4576,61 +4837,71 @@ He struck right at the heart of things when he began:
 "Let me dispense with any unnecessary official side or function, Colonel, by telling you that if you have prepared yourself with any letters of introduction to New York City they are not necessary.
 
 ===Chinese===
-"上校，恕我免去一切不必要的官样礼节，直接告诉您：如果您备好了什么写给纽约市的介绍信，那大可不必了。
+
+“上校，恕我免去一切不必要的官样礼节，直接告诉您：如果您备好了什么写给纽约市的介绍信，那大可不必了。
 
 ===Original===
 "Everybody all over the world, in every language, has been telling you and the world about yourself. You have been told time after time where you were born, where you went to school, and that you have done the supernatural thing of an air flight from New York to Paris. I am satisfied that you have become convinced of it by this time.
 
 ===Chinese===
-"全世界的人，用各种语言，已经把您本人向您和世人介绍了个遍。您出生在哪里、在哪里上学、您完成了从纽约到巴黎这一超乎凡人的飞行——这些话您已听过一遍又一遍。我确信，这会儿您自己都已经信了。
+
+“全世界的人，用各种语言，已经把您本人向您和世人介绍了个遍。您出生在哪里、在哪里上学、您完成了从纽约到巴黎这一超乎凡人的飞行——这些话您已听过一遍又一遍。我确信，这会儿您自己都已经信了。
 
 ===Original===
 "And it is not my purpose to reiterate any of the wonderful things that have been so beautifully spoken and written about you and your triumphal ride across the ocean. But while it has become almost axiomatic, it sometimes seems prosaic to refer to you as a great diplomat, because after your superhuman adventure, by your modesty, by your grace, by your gentlemanly American conduct, you have left no doubt of that. But the one thing that occurs to me that has been overlooked in all the observations that have been made of you is that you are a great grammarian, and that you have given added significance and a deeper definition to the word 'we.'
 
 ===Chinese===
-"人们对您、对您跨越海洋的凯旋之行，已说过写说过那么多美妙的话，我不打算再重复了。称您为伟大的外交家几乎已成公理，有时甚至显得平淡无奇——因为在您的超人冒险之后，以您的谦逊、您的优雅、您绅士风度的美国做派，这一点已毋庸置疑。不过我想到，在人们对您的种种品评中，有一件事被忽略了：您还是一位伟大的语法学家，您给"我们"这个词增添了新的分量和更深切的定义。
+
+“人们对您、对您跨越海洋的凯旋之行，已说过、写过那么多美妙的话，我不打算再重复了。称您为伟大的外交家几乎已成公理，有时甚至显得平淡无奇——因为在您的超人冒险之后，以您的谦逊、您的优雅、您绅士风度的美国做派，这一点已毋庸置疑。不过我想到，在人们对您的种种品评中，有一件事被忽略了：您还是一位伟大的语法学家，您给‘我们’这个词增添了新的分量和更深切的定义。
 
 ===Original===
 "We have heard, and we are familiar with, the editorial 'we,' but not until you arrived in Paris did we learn of the aeronautical 'we.' Now you have given to the world a flying pronoun.
 
 ===Chinese===
-"社论王的那种"我们"，我们听过，也熟悉；可直到您抵达巴黎，我们才见识了航空的"我们"。如今，您献给世界一个会飞的代词。
+
+“社论里的那种‘我们’，我们听过，也熟悉；可直到您抵达巴黎，我们才见识了航空的‘我们’。如今，您献给世界一个会飞的代词。
 
 ===Original===
 "That 'we' that you used was perhaps the only word that would have suited the occasion and the great accomplishment that was yours. That all-inclusive word 'we' was quite right, because you were not all alone in the solitude of the sky and the sea, because every American heart, from the Atlantic to the Pacific, was beating for you. Every American, every soul throughout the world, was riding with you in spirit, urging you on and cheering you on to the great accomplishment that is yours.
 
 ===Chinese===
-"您所用的那个"我们"，也许是唯一配得上那个时刻、配得上您那桩伟大成就的词。那个无所不包的"我们"用得再对不过，因为在天空与大海的孤寂中，您并不孤单——从大西洋到太平洋，每一颗美国人的心都在为您跳动。每一个美国人、全世界的每一个灵魂，都在精神上与您同飞，激励您、鼓舞您，奔向属于您的伟大成就。
+
+“您所用的那个‘我们’，也许是唯一配得上那个时刻、配得上您那桩伟大成就的词。那个无所不包的‘我们’用得再对不过，因为在天空与大海的孤寂中，您并不孤单——从大西洋到太平洋，每一颗美国人的心都在为您跳动。每一个美国人、全世界的每一个灵魂，都在精神上与您同飞，激励您、鼓舞您，奔向属于您的伟大成就。
 
 ===Original===
 "That 'we' was a vindication of the courage, of the intelligence, of the confidence and the hopes of Nungesser and Coli, now only alive in the prayers and the hearts of the people of the entire world. That 'we' that you coined was well used, because it gave an added significance and additional emphasis to the greatest of any and all ranks, the word of faith, and turned the hearts of all the people of the civilized world to your glorious mother, whose spirit was your spirit, whose confidence was your confidence, and whose pride was your pride; the 'we' that includes all that has made the entire world stand and gasp at your great feat, and that 'we' also sent out to the world another message and brought happiness to the people of America, and admiration and additional popularity for America and Americans by all the peoples of the European countries.
 
 ===Chinese===
-"那个"我们"，是对农热塞尔与科利的勇气、智慧、信念与期望的正名——如今他们只活在全世界人民的祈祷与心中。您创造的这个词用得好极了：它为凌驾一切等级之上的那个词——信念——增添了分量与分量之外的重音；它把文明世界所有人的心，都引向了您光荣的母亲——她的精神就是您的精神，她的信心就是您的信心，她的骄傲就是您的骄傲。那个包容一切的"我们"，正是它令全世界为您的伟大功绩屏息惊叹；也正是那个"我们"，向世界发出了又一个讯息，给美国人民带来了幸福，也为美国和美国人赢得了欧洲各国人民的钦慕与亲近。
+
+“那个‘我们’，是对农热塞尔与科利的勇气、智慧、信念与期望的正名——如今他们只活在全世界人民的祈祷与心中。您创造的这个词用得好极了：它为凌驾一切等级之上的那个词——信念——增添了分量与分量之外的重音；它把文明世界所有人的心，都引向了您光荣的母亲——她的精神就是您的精神，她的信心就是您的信心，她的骄傲就是您的骄傲。那个包容一切的‘我们’，正是它令全世界为您的伟大功绩屏息惊叹；也正是那个‘我们’，向世界发出了又一个讯息，给美国人民带来了幸福，也为美国和美国人赢得了欧洲各国人民的钦慕与亲近。
 
 ===Original===
 "Colonel Lindbergh, on this very platform are the diplomatic corps, the diplomatic representatives of all the countries of the civilized world; but before you and around you are the peoples themselves of all the countries of the civilized world, foregathered in this city, the greatest cosmopolitan institution in all the world; the peoples who have come from the forty-eight States of the Union and from every country of the civilized world; and here today, as Chief Magistrate of this city, the world city, the gateway to America, the gateway through which peoples from the world have come in the search for liberty and freedom—and have found it—here today let it be written and let it be observed that the Chief Magistrate of this great city, the son of an immigrant, is here to welcome as the world's greatest hero, another son of an immigrant.
 
 ===Chinese===
-"林德伯格上校，就在这座台上，坐着外交使团、文明世界各国的外交代表；而在您面前、在您四周的，是文明世界各国的民众本身，他们汇聚在这座城市——全世界最大的世界主义都会；他们来自合众国的四十八个州、来自文明世界的每一个国家。今天，作为这座城市的行政长官——这座世界之城、美国的大门，世界各地的人民从这里前来追寻自由——并且找到了自由——今天，就在这里，请让它载入史册、请让它昭然可见：这座伟大城市的行政长官，一个移民之子，正在迎接作为世界最伟大英雄的另一个移民之子。
+
+“林德伯格上校，就在这座台上，坐着外交使团、文明世界各国的外交代表；而在您面前、在您四周的，是文明世界各国的民众本身，他们汇聚在这座城市——全世界最大的世界主义都会；他们来自合众国的四十八个州、来自文明世界的每一个国家。今天，作为这座城市的行政长官——这座世界之城、美国的大门，世界各地的人民从这里前来追寻自由——并且找到了自由——今天，就在这里，请让它载入史册、请让它昭然可见：这座伟大城市的行政长官，一个移民之子，正在迎接作为世界最伟大英雄的另一个移民之子。
 
 ===Original===
 "What more need I call to your attention, in view of the busy life that you have been leading and have the right to expect to lead? What more can we say as we foregather in the streets of this old city? And today, not by the words alone of the Mayor, or the beautifully written words of a scroll, as you stand here I am sure you hear something even more eloquent and glorious. You can hear the heartbeats of six millions of people that live in this the City of New York. And the story they tell is one of pride, is one of admiration for courage and intelligence; is one that has been born out of and is predicated upon the fact that as you went over the ocean you inscribed on the heavens themselves a beautiful rainbow of hope and courage and confidence in mankind.
 
 ===Chinese===
-"鉴于您一路奔忙、而且完全有权继续这样奔忙下去，我还需要向您多说什么呢？当我们相聚在这座老城的街头，我们还能说些什么呢？今天，不止是市长的言辞，也不止是卷轴上漂亮的文句——您站在这里，我相信您听见了更雄辩、更壮丽的声音。您听得见生活在纽约这座城里的六百万人的心跳。那心跳诉说的是自豪，是对勇气与智慧的钦佩；它源出于这样一个事实，也立足于这样一个事实——当您飞越大洋时，您在苍穹之上描绘出一道美丽的彩虹，那是希望、勇气与对人类的信心的彩虹。
+
+“鉴于您一路奔忙、而且完全有权继续这样奔忙下去，我还需要向您多说什么呢？当我们相聚在这座老城的街头，我们还能说些什么呢？今天，不止是市长的言辞，也不止是卷轴上漂亮的文句——您站在这里，我相信您听见了更雄辩、更壮丽的声音。您听得见生活在纽约这座城里的六百万人的心跳。那心跳诉说的是自豪，是对勇气与智慧的钦佩；它源出于这样一个事实，也立足于这样一个事实——当您飞越大洋时，您在苍穹之上描绘出一道美丽的彩虹，那是希望、勇气与对人类的信心的彩虹。
 
 ===Original===
 "Colonel Lindbergh, New York City is yours—I don't give it to you; you won it. New York not only wants me to tell you of the love and appreciation that it has for your great venture, but is deeply and profoundly grateful for the fact that again you have controverted all the old rules and made new ones of your own, and kind of cast aside temporarily even the weather prophets, and have given us a beautiful day.
 
 ===Chinese===
-"林德伯格上校，纽约城是您的了——不是我送给您，是您赢来的。纽约不仅要我把对您伟大壮举的热爱与敬意转告给您，还由衷地深深感激您：您又一次推翻了所有旧规则，自立了新规则，连天气预报员都被您暂时撇在了一边——您给了我们一个明媚的日子。
+
+“林德伯格上校，纽约城是您的了——不是我送给您，是您赢来的。纽约不仅要我把对您伟大壮举的热爱与敬意转告给您，还由衷地深深感激您：您又一次推翻了所有旧规则，自立了新规则，连天气预报员都被您暂时撇在了一边——您给了我们一个明媚的日子。
 
 ===Original===
 "So, just another word of the happiness, the distinction and the pride which the City of New York has today to find you outside this historical building, sitting side by side with your glorious mother, happy to find you both here, that we might have the opportunity and a closeup, to tell you that like the rest of the world—but because we are so much of the world, even with a little greater enthusiasm than you might find in any other place in the world—I congratulate you and welcome you into the world city, that you may look the world in the face."
 
 ===Chinese===
-"最后再说说纽约市今日的欢喜、荣光与自豪：在这座历史性的建筑之外，见您与您光荣的母亲并肩而坐，得见你们二位在此，我们何其欣慰——让我们有机会近距离地告诉您：和全世界一样——但正因为我们本身就是世界的重要一角，我们的热情甚至比您在世界任何别处所能见到的还要更胜一筹——我祝贺您，欢迎您来到这座世界之城，从此您可以坦然直面整个世界。"
+
+“最后再说说纽约市今日的欢喜、荣光与自豪：在这座历史性的建筑之外，见您与您光荣的母亲并肩而坐，得见你们二位在此，我们何其欣慰——让我们有机会近距离地告诉您：和全世界一样——但正因为我们本身就是世界的重要一角，我们的热情甚至比您在世界任何别处所能见到的还要更胜一筹——我祝贺您，欢迎您来到这座世界之城，从此您可以坦然直面整个世界。”
 
 ===Original===
 Mayor Walker pinned the Medal of Valor upon the lapel of Lindbergh's coat. Whereupon Lindbergh for the first time gave in some detail his sense of the size of the welcome he had received:
@@ -4642,25 +4913,29 @@ Mayor Walker pinned the Medal of Valor upon the lapel of Lindbergh's coat. Where
 "When I was preparing to leave New York, I was warned that if we landed at Le Bourget we might receive a rather demonstrative reception. After having an hour of Le Bourget I did not believe that anyone in New York had the slightest conception of what we did receive. Again, at Brussels and at London. At London thirteen hundred of the pride of Scotland Yard were lost in the crowd at Croydon as though they had been dropped in the middle of the ocean. With the exception of a few around the car and around the plane, I never saw more than two at any one time.
 
 ===Chinese===
-"我准备离开纽约时，有人提醒过我：假如我们在勒布尔热降落，可能会受到相当热烈的接待。在勒布尔热待了一个小时之后，我就不再相信纽约有谁能对实际场面有丝毫概念了。布鲁塞尔和伦敦，又是如此。在伦敦，一千三百名苏格兰场的精英在克罗伊登的人群里被冲得七零八落，就像掉进了大海中央。除了一小圈守在汽车和飞机旁的，我一次最多只见到过两名警察。
+
+“我准备离开纽约时，有人提醒过我：假如我们在勒布尔热降落，可能会受到相当热烈的接待。在勒布尔热待了一个小时之后，我就不再相信纽约有谁能对实际场面有丝毫概念了。布鲁塞尔和伦敦，又是如此。在伦敦，一千三百名苏格兰场的精英在克罗伊登的人群里被冲得七零八落，就像掉进了大海中央。除了一小圈守在汽车和飞机旁的，我一次最多只见到过两名警察。
 
 ===Original===
 "At Washington I received a marvelous reception. But at New York I believe that all four put together would be in about just the position of those London bobbies.
 
 ===Chinese===
-"在华盛顿，我受到了极盛大的接待。可在纽约，我想前四场加在一起，恐怕也就像那帮伦敦警察一样招架不住。
+
+“在华盛顿，我受到了极盛大的接待。可在纽约，我想前四场加在一起，恐怕也就像那帮伦敦警察一样招架不住。
 
 ===Original===
 "When I landed at Le Bourget I landed looking forward to the pleasure of seeing Europe and the British Isles. I learned to speak of Europe and the British Isles after I landed in London. I had been away from America a little less than two days. I had been very interested in the things I saw while passing over southern England and France, and I was not in any hurry to get back home.
 
 ===Chinese===
-"我在勒布尔热降落时，满心期待着游览欧洲与不列颠群岛的乐趣。到了伦敦我才学会把欧洲与不列颠群岛并称。那时我离开美国还不到两天，飞越英格兰南部和法国时看到的一切让我兴致盎然，一点也不急着回家。
+
+“我在勒布尔热降落时，满心期待着游览欧洲与不列颠群岛的乐趣。到了伦敦我才学会把欧洲与不列颠群岛并称。那时我离开美国还不到两天，飞越英格兰南部和法国时看到的一切让我兴致盎然，一点也不急着回家。
 
 ===Original===
 "By the time I had spent about a week in France and a short time in Belgium and England, and had opened a few cables from the United States, I found that I did not have much to say about how long I would stay over there."
 
 ===Chinese===
-"等我在法国待了约一周、在比利时和英格兰待了短短几天，又拆了几封美国来的电报之后，我发现自己对要在那边待多久，已经说不上有什么发言权了。"
+
+“等我在法国待了约一周、在比利时和英格兰待了短短几天，又拆了几封美国来的电报之后，我发现自己对要在那边待多久，已经说不上有什么发言权了。”
 
 ===Original===
 Lindbergh paused for the laughter to subside. This point always tickled people greatly.
@@ -4672,13 +4947,15 @@ Lindbergh paused for the laughter to subside. This point always tickled people g
 "So I left Europe and the British Isles with the regret that I had been unable to see either Europe or the British Isles. When I started up the Potomac from the *Memphis* I decided that I was not so sorry that I had taken the Ambassador's advice. After spending about an hour in New York I know I am not."
 
 ===Chinese===
-"就这样，我怀着未能好好看看欧洲、也未能好好看看不列颠群岛的遗憾，离开了欧洲和不列颠群岛。当'孟菲斯'号载着我溯波托马克河而上时，我已经觉得听了大使的劝告并不怎么后悔。在纽约待了大约一小时之后，我知道自己确实不后悔。"
+
+“就这样，我怀着未能好好看看欧洲、也未能好好看看不列颠群岛的遗憾，离开了欧洲和不列颠群岛。当‘孟菲斯’号载着我溯波托马克河而上时，我已经觉得听了大使的劝告并不怎么后悔。在纽约待了大约一小时之后，我知道自己确实不后悔。”
 
 ===Original===
 The parade now formed again and moved up Broadway, through Lafayette Street, to Ninth and over to Fifth. At Madison Square it halted at the Shaft of Eternal Light. The ceremony was touching and impressive. The tall shaft topped by a crystal star, imprisoning light everlasting, was a fitting memorial to the men who gave up their lives in the World War. Lindbergh here laid a wreath in their memory.
 
 ===Chinese===
-游行队伍重新集合，驶上百老汇，穿过拉法耶特街（Lafayette Street），到九街又折向五大道。在麦迪逊广场（Madison Square），队伍在"永恒之光碑"（Shaft of Eternal Light）前停下。仪式感人而隆重。高耸的碑柱顶着一颗水晶之星，锁住了永恒的光，是对世界大战中捐躯者恰如其分的纪念。林德伯格在此敬献花圈，追念亡者。
+
+游行队伍重新集合，驶上百老汇，穿过拉法耶特街（Lafayette Street），到九街又折向五大道。在麦迪逊广场（Madison Square），队伍在“永恒之光碑”（Shaft of Eternal Light）前停下。仪式感人而隆重。高耸的碑柱顶着一颗水晶之星，锁住了永恒的光，是对世界大战中捐躯者恰如其分的纪念。林德伯格在此敬献花圈，追念亡者。
 
 ===Original===
 Fifth Avenue had been packed with people since morning. It was now mid-afternoon. As in Washington a wave of cheering marked the progress of the car which held the city's guest of honor.
@@ -4702,7 +4979,8 @@ In Central Park the official city welcome ended amid a gathering estimated at ab
 Governor Smith of New York was waiting there with his staff on a specially built reviewing stand. He pinned on Lindbergh the State Medal of Honor: adding again to the ever lengthening list of honors. There was again an exchange of speeches met by salvos of applause. A sky writer wrote "Hail Lindy" high in the air. Policemen wrestled with swaying crowds. More than on the avenue it seemed as if the city were concentrated for a Lindbergh it would never forget.
 
 ===Chinese===
-纽约州州长史密斯（Governor Smith）率属员在特建的检阅台上等候。他把州荣誉勋章（State Medal of Honor）别上林德伯格的胸前，又一枚荣誉添进了那份越列越长的清单。又是几番演讲对答，掌声如连珠炮般响起。一架空中写字机在高空写出"致敬，林迪"（Hail Lindy）。警察在人潮的推涌中奋力支撑。比起大道上，此刻整座城市仿佛更是为一个林德伯格而凝神屏息——一个它永远不会忘记的林德伯格。
+
+纽约州州长史密斯（Governor Smith）率属员在特建的检阅台上等候。他把州荣誉勋章（State Medal of Honor）别上林德伯格的胸前，又一枚荣誉添进了那份越列越长的清单。又是几番演讲对答，掌声如连珠炮般响起。一架空中写字机在高空写出“致敬，林迪”（Hail Lindy）。警察在人潮的推涌中奋力支撑。比起大道上，此刻整座城市仿佛更是为一个林德伯格而凝神屏息——一个它永远不会忘记的林德伯格。
 
 ===Original===
 Near five the great demonstration came to an end. For a few hours the center of attraction could escape to the refuge that had been prepared for him and his mother in a private apartment. But this escape was qualified by the fact that it took a large guard to hold in check the many people who sought access to Lindbergh for one reason or another.
@@ -4732,49 +5010,57 @@ The City of New York gave Lindbergh a dinner of some 4,000 guests at the Hotel C
 "When a young man, slim and silent, can hop overnight to Paris and then in the morning telephone his greetings to his mother in Detroit; when millions throughout the length and breadth of this land and over sea through the mysterious waves, which have been taught to obey our command, can listen to the voice of the President of the United States according honors for that achievement, honors which are but a faint reflection of the affection and esteem cherished in the hearts of the countryman of the West who distinguished America by that flight, then indeed is the day that hath no bother; then is the most marvelous day that this old earth has ever known.
 
 ===Chinese===
-"当一个清瘦而沉默的青年能够一夜之间飞到巴黎，第二天早晨又能打电话向底特律的母亲问候；当这片土地上上下下、以及海外的大千民众，能够通过那些被教会服从人类意志的神秘电波，聆听合众国总统的声音、为那项成就授予荣誉——而这些荣誉不过是西部长者心底珍藏的敬爱之情的淡淡投影，正是那位西部之子以那次飞行使美国增辉——那么，这一天实在是再无烦忧的一天；那么，这就是苍茫大地所经历过的最不可思议的一天。
+
+“当一个清瘦而沉默的青年能够一夜之间飞到巴黎，第二天早晨又能打电话向底特律的母亲问候；当这片土地上上下下、以及海外的大千民众，能够通过那些被教会服从人类意志的神秘电波，聆听合众国总统的声音、为那项成就授予荣誉——而这些荣誉不过是西部同胞心底珍藏的敬爱之情的淡淡投影，正是那位西部之子以那次飞行使美国增辉——那么，这一天实在是再无烦忧的一天；那么，这就是苍茫大地所经历过的最不可思议的一天。
 
 ===Original===
 "We measure heroes as we do ships by their displacement. Colonel Lindbergh has displaced everything. His displacement is beyond all calculation. He fills all our thought; he has displaced politics, Governor Smith.
 
 ===Chinese===
-"我们衡量英雄，就像衡量船只，看它们的排水量。林德伯格上校排开了一切。他的排水量无法估量。他充盈了我们全部的思想；他连政治都排开了——我说的是您，史密斯州长。
+
+“我们衡量英雄，就像衡量船只，看它们的排水量。林德伯格上校排开了一切。他的排水量无法估量。他充盈了我们全部的思想；他连政治都排开了——我说的是您，史密斯州长。
 
 ===Original===
 "For the time being, he has lifted us into the freer and upper air that is his home. He has displaced everything that is petty; that is sordid; that is vulgar. What is money in the presence of Charles A. Lindbergh?
 
 ===Chinese===
-"眼下，他已把我们托举到他安身的、更自由的高空。他排开了一切琐碎的、卑污的、庸俗的东西。在查尔斯·A·林德伯格面前，金钱算得了什么？
+
+“眼下，他已把我们托举到他安身的、更自由的高空。他排开了一切琐碎的、卑污的、庸俗的东西。在查尔斯·A·林德伯格面前，金钱算得了什么？
 
 ===Original===
 "What is the pleasure of the idler in the presence of this supreme victor of intelligence and industry? He has driven the sensation mongers out of the temples of our thought. He has kindled anew the fires on the eight ancient altars of that temple. Where are the stories of crime, of divorce, of the triangles that are never equalateral? For the moment we have forgotten. This is the happiest day, the happiest day of all days for America, and as one mind she is now intent upon the noblest and the best. America is picturing to herself youth with the highest aims, with courage unsurpassed; science victorious. Last and not least, motherhood, with her loveliest crown.
 
 ===Chinese===
-"在这位智慧与勤勉的至高胜者面前，闲人的逸乐又算得了什么？他把耸人听闻的贩子赶出了我们思想的殿堂，又在那殿堂的八座古老祭坛上重新点燃了火焰。犯罪的新闻、离婚的花边、那些永远不等边的三角故事，都到哪里去了？此刻，我们已把它们忘却。这是最幸福的一天，是所有日子里美国最幸福的一天，她万众一心，正凝神于最高贵、最美好的事物。美国此刻在心中描绘的，是志向高远的青年，是无与伦比的勇气，是凯旋的科学；而最后同样重要的是——戴着最可爱冠冕的母性。
+
+“在这位智慧与勤勉的至高胜者面前，闲人的逸乐又算得了什么？他把耸人听闻的贩子赶出了我们思想的殿堂，又在那殿堂的八座古老祭坛上重新点燃了火焰。犯罪的新闻、离婚的花边、那些永远不等边的三角故事，都到哪里去了？此刻，我们已把它们忘却。这是最幸福的一天，是所有日子里美国最幸福的一天，她万众一心，正凝神于最高贵、最美好的事物。美国此刻在心中描绘的，是志向高远的青年，是无与伦比的勇气，是凯旋的科学；而最后同样重要的是——戴着最可爱冠冕的母性。
 
 ===Original===
 "We may have brought peoples together. This flight may have been the messenger of goodwill, but goodwill for its beneficent effects depends upon the character of those who cherish it.
 
 ===Chinese===
-"我们或许真的拉近了各国民众。这次飞行也许是一位亲善的使者，但亲善要结出善果，还取决于珍视它的人的品格。
+
+“我们或许真的拉近了各国民众。这次飞行也许是一位亲善的使者，但亲善要结出善果，还取决于珍视它的人的品格。
 
 ===Original===
 "We are all better men and women because of this exhibition in this flight of our young friend. Our boys and girls have before them a stirring, inspiring vision of real manhood. What a wonderful thing it is to live in a time when science and character join hands to lift up humanity with a vision of its own dignity.
 
 ===Chinese===
-"因为我们这位年轻朋友此次飞行中的表现，我们所有人都成了更好的男人和女人。我们的儿女眼前，有了一幅激荡人心、催人奋发的真正男子汉的图景。生活在一个科学与品格携手、以人自身尊严的愿景提升人类的时代，是多么美妙的事情。
+
+“因为我们这位年轻朋友此次飞行中的表现，我们所有人都成了更好的男人和女人。我们的儿女眼前，有了一幅激荡人心、催人奋发的真正男子汉的图景。生活在一个科学与品格携手、以人自身尊严的愿景提升人类的时代，是多么美妙的事情。
 
 ===Original===
 "There is again revealed to us, with a startling suddenness, the inexhaustible resources of our national wealth. From an unspoiled home, with its traditions of industry, of frugality and honor, steps swiftly into our gaze this young man, showing us the unmeasured treasures in our minds of American character.
 
 ===Chinese===
-"我们民族财富的取之不竭，又如此惊人地蓦然展现在我们眼前。这个青年从一座未染尘俗的家门里翩然走进我们的视野——那门户承袭着勤勉、节俭与荣誉的传统——他让我们看到了美式品格这座无可估量的心灵宝库。
+
+“我们民族财富的取之不竭，又如此惊人地蓦然展现在我们眼前。这个青年从一座未染尘俗的家门里翩然走进我们的视野——那门户承袭着勤勉、节俭与荣誉的传统——他让我们看到了美式品格这座无可估量的心灵宝库。
 
 ===Original===
 "America is fortunate in her heroes; her soul feeds upon their deeds; her imagination revels in their achievements. There are those who would rob them of something of their lustre, but no one can debunk Lindbergh, for there is no bunk about him. He represents to us, fellow-Americans, all that we wish—a young American at his best."
 
 ===Chinese===
-"美国有幸拥有自己的英雄；她的灵魂以英雄的作为为食粮；她的想象在英雄的成就中尽情驰骋。总有人想剥去英雄身上的几分光彩，但谁也无法"戳穿"林德伯格，因为他身上没有一丝虚妄可供戳穿。同胞们，他代表着我们全部的期望——一个处于最佳状态的美国青年。"
+
+“美国有幸拥有自己的英雄；她的灵魂以英雄的作为为食粮；她的想象在英雄的成就中尽情驰骋。总有人想剥去英雄身上的几分光彩，但谁也无法”戳穿“林德伯格，因为他身上没有一丝虚妄可供戳穿。同胞们，他代表着我们全部的期望——一个处于最佳状态的美国青年。”
 
 ===Original===
 Only by reducing this record to catalog form could it possibly be made to include a fully detailed description of Lindbergh's four amazing days in New York. Every night there was a banquet. Every day there was a festive lunch. Not hundreds, but thousands attended these entertainments; and at the speaker's table there always sat distinguished men whose names were household words among Americans.
@@ -4836,7 +5122,8 @@ By this time his mail had exceeded the wildest imagination. It was estimated tha
 "To the Press: As an air mail pilot I deeply appreciate the sentiment which actuated my countrymen to welcome me home by air mail, and regret only that I have no way in which to acknowledge individually every one of the tens of thousands of air mail greetings I have received, for my heart is in the air mail service, and I would like to help keep alive the air-consciousness of America which my good fortune may have helped to awaken."
 
 ===Chinese===
-"致新闻界：作为一名航邮飞行员，我深深感激同胞们以航空邮件欢迎我归国的这份情意。我唯一的遗憾是，收到的数以万计的航邮贺辞，我无法一一单独致谢。我的心在航邮事业之中，我的好运或许曾帮助唤醒美国的航空意识，我愿为让这种意识保持鲜活尽一份力。"
+
+“致新闻界：作为一名航邮飞行员，我深深感激同胞们以航空邮件欢迎我归国的这份情意。我唯一的遗憾是，收到的数以万计的航邮贺辞，我无法一一单独致谢。我的心在航邮事业之中，我的好运或许曾帮助唤醒美国的航空意识，我愿为让这种意识保持鲜活尽一份力。”
 
 ===Original===
 By this time statisticians began to get busy. One official association estimated that the tremendous increase of interest in flying developed by Lindbergh's feat caused publications in the United States to use 25,000 tons of newsprint in addition to their usual consumption.
@@ -4848,7 +5135,8 @@ By this time statisticians began to get busy. One official association estimated
 Roughly 5,000 poems were believed to have been written to commemorate the first New York to Paris flight. A town was named "Lindbergh." Scores of babies were reported christened after the flier. An enormous impetus was given the use of air mail.
 
 ===Chinese===
-据信约有 5,000 首诗歌为纪念这第一次纽约—巴黎飞行而作。一座小镇被命名为"林德伯格"。据报道，几十名婴儿以这位飞行家的名字受洗。航空邮件的使用获得了巨大的推动。
+
+据信约有 5,000 首诗歌为纪念这第一次纽约—巴黎飞行而作。一座小镇被命名为“林德伯格”。据报道，几十名婴儿以这位飞行家的名字受洗。航空邮件的使用获得了巨大的推动。
 
 ===Original===
 Inspired editorials were written in every part of the civilized world. The following from the *New York Times* suitably completes this very superficial record of the early Lindbergh welcome by mankind:
@@ -4860,13 +5148,15 @@ Inspired editorials were written in every part of the civilized world. The follo
 "Such a man is one in a host. In treating of the psychology of those who adore Lindbergh it must first be set down that he has the qualities of heart and head that all of us would like to possess. When he left Newfoundland behind, the dauntless fellow seemed to have a rendezvous with Death, but his point of view was that he had an engagement in Paris. Two gallant Frenchmen had lost their lives, it was believed, in an attempt to fly across the Atlantic to the United States. An American, unknown to fame, in whom no one but himself believed, made the passage smoothly, swiftly and surely, traveling alone and almost unheralded. From New York to Paris, without a hand to clasp or a face to look into, was a deed to lose one's head over. And that's what everybody in France, Belgium and England proceeded to do.
 
 ===Chinese===
-"这样的人万中无一。论及崇拜林德伯格者的心理，首先必须承认：他具备我们人人都渴望拥有的心智与品格。当他把纽芬兰抛在身后时，这个无畏的小伙子看似正与死神有约，可在他自己看来，那不过是巴黎有一场约会。两位英勇的法国人，据说已在飞越大西洋前往美国的尝试中丧生。而一个默默无闻、除自己之外无人看好的美国人，孤身一人、几乎无人预告地，平稳、迅捷而确切地渡过了大洋。从纽约到巴黎，一路没有一只可握的手、没有一张可凝视的脸，这样一件壮举足以让人为之神魂颠倒。法兰西、比利时和英格兰的每一个人，随即也都如此。
+
+“这样的人万中无一。论及崇拜林德伯格者的心理，首先必须承认：他具备我们人人都渴望拥有的心智与品格。当他把纽芬兰抛在身后时，这个无畏的小伙子看似正与死神有约，可在他自己看来，那不过是巴黎有一场约会。两位英勇的法国人，据说已在飞越大西洋前往美国的尝试中丧生。而一个默默无闻、除自己之外无人看好的美国人，孤身一人、几乎无人预告地，平稳、迅捷而确切地渡过了大洋。从纽约到巴黎，一路没有一只可握的手、没有一张可凝视的脸，这样一件壮举足以让人为之神魂颠倒。法兰西、比利时和英格兰的每一个人，随即也都如此。
 
 ===Original===
 "After all, the greater was behind—the young fellow's keeping his own head when millions hailed him as hero, when all the women lost their hearts to him, and when decorations were pinned on his coat by admiring Governments. Lindbergh had the world at his feet, and he blushed like a girl! A more modest bearing, a more unaffected presence, a manlier, kindlier, simpler character no idol of the multitude ever displayed. Never was America prouder of a son."
 
 ===Chinese===
-"说到底，更了不起的还在后头——当千百万人向他欢呼英雄、当所有的女子为他倾心、当仰慕他的各国政府把勋章别上他的衣襟时，这个年轻人竟守住了自己的方寸。全世界都拜倒在他脚下，而他竟像个姑娘似的脸红！更谦逊的举止、更质朴的风度、更刚毅、更仁厚、更单纯的品格，从未在任何一个大众偶像身上显露过。美国从未为一个儿子这般自豪。"
+
+“说到底，更了不起的还在后头——当千百万人向他欢呼英雄、当所有的女子为他倾心、当仰慕他的各国政府把勋章别上他的衣襟时，这个年轻人竟守住了自己的方寸。全世界都拜倒在他脚下，而他竟像个姑娘似的脸红！更谦逊的举止、更质朴的风度、更刚毅、更仁厚、更单纯的品格，从未在任何一个大众偶像身上显露过。美国从未为一个儿子这般自豪。”
 
 ## Endnotes / 尾注
 
@@ -4941,22 +5231,23 @@ Commercial air transport has developed rapidly during the last few years, until 
 48. Mother and son
 
 ===Chinese===
-1. 《我们》（"We"）
+
+1. 《我们》（“We”）
 2. 父与子
 3. 威斯康星州麦迪逊——中西部一所军校的教官与同学们
-4. "圣路易斯精神号"（Spirit of St. Louis）启运
+4. “圣路易斯精神号”（Spirit of St. Louis）启运
 5. 制造这架飞机的人们
 6. 密苏里州圣路易斯——纽约至巴黎不着陆飞行的出资人
 7. 飞机的机身骨架
 8. 研究飞行用导航图
 9. 飞机的仪表板
-10. 《我们》进行一次试飞
-11. 长岛柯蒂斯机场（Curtiss Field）——"圣路易斯精神号"的吉祥物帕齐（Patsy）
-12. 长岛柯蒂斯机场——警察护送"圣路易斯精神号"前往跑道准备起飞
+10. “我们”进行一次试飞
+11. 长岛柯蒂斯机场（Curtiss Field）——“圣路易斯精神号”的吉祥物帕齐（Patsy）
+12. 长岛柯蒂斯机场——警察护送“圣路易斯精神号”前往跑道准备起飞
 13. 长岛柯蒂斯机场——勒内·丰克上尉（Captain René Fonck）祝林德伯格好运
-14. 长岛柯蒂斯机场——起飞前的准备。"天气糟透了"
+14. 长岛柯蒂斯机场——起飞前的准备。“天气糟透了”
 15. 长岛柯蒂斯机场——踏上伟大冒险的前一刻
-16. "我并不一直使用潜望镜，而是可以从舷窗向外看"
+16. “我并不一直使用潜望镜，而是可以从舷窗向外看”
 17. 法国巴黎——布莱里奥先生（M. Bleriot）致意
 18. 法国巴黎——法国陆军部长保罗·潘勒韦（Paul Painlevé）致欢迎辞。右侧是美国大使迈伦·T·赫里克
 19. 法国巴黎——与杜梅尔格先生（M. Doumerque）及赫里克大使在一起
@@ -4966,12 +5257,12 @@ Commercial air transport has developed rapidly during the last few years, until 
 23. 英国伦敦——克罗伊登机场（Croyden Field）的欢迎场面，近五十万熙攘的人群聚集于此
 24. 比利时布鲁塞尔——官方欢迎仪式上与利奥波德王储（Crown Prince Leopold）在一起
 25. 英国伦敦——与威尔士亲王殿下及朗斯代尔勋爵（Lord Lonsdale，左）在德比舞会（Derby Ball）的皇家包厢中
-26. 英国伦敦——飞机降落时人群簇拥着"圣路易斯精神号"。一些搜集纪念品的人硬是从机翼上撕下了碎块
-27. 英国伦敦——"在克罗伊登机场，我躲到了俯瞰人群的瞭望塔顶上"
-28. 美国"孟菲斯"号（U.S.S. Memphis），作者乘之返美的旗舰
-29. 华盛顿哥伦比亚特区——走下"孟菲斯"号的舷梯，母亲随行在后
+26. 英国伦敦——飞机降落时人群簇拥着“圣路易斯精神号”。一些搜集纪念品的人硬是从机翼上撕下了碎块
+27. 英国伦敦——“在克罗伊登机场，我躲到了俯瞰人群的瞭望塔顶上”
+28. 美国“孟菲斯”号（U.S.S. Memphis），作者乘之返美的旗舰
+29. 华盛顿哥伦比亚特区——走下“孟菲斯”号的舷梯，母亲随行在后
 30. 华盛顿哥伦比亚特区——查尔斯·埃文斯·休斯（Charles Evans Hughes）授予美国国旗协会荣誉十字勋章
-31. 华盛顿哥伦比亚特区——在阿灵顿国家公墓（Arlington Cemetery）的"无名烈士墓"前
+31. 华盛顿哥伦比亚特区——在阿灵顿国家公墓（Arlington Cemetery）的“无名烈士墓”前
 32. 华盛顿哥伦比亚特区——在华盛顿纪念碑（Washington Monument）前发表演说。总统站在林德伯格上校右侧
 33. 自华盛顿纪念碑顶俯瞰
 34. 华盛顿哥伦比亚特区——在阿灵顿国家公墓
@@ -4983,9 +5274,9 @@ Commercial air transport has developed rapidly during the last few years, until 
 40. 纽约市——六月的暴雪（纸屑）
 41. 纽约市——游行队伍穿过中央公园（Central Park），逾400,000人聚集于此。人墙密不透风地夹道而立
 42. 纽约市——自附近摩天楼俯瞰中央公园中的游行
-43. 纽约市——在中央公园的仪式上致辞。纽约州州长史密斯立于"麦克风"后
+43. 纽约市——在中央公园的仪式上致辞。纽约州州长史密斯立于“麦克风”后
 44. 纽约布鲁克林——在展望公园（Prospect Park）的仪式上致辞
-45. 归来的"圣路易斯精神号"
+45. 归来的“圣路易斯精神号”
 46. 长岛米切尔机场（Mitchel Field）——飞往华盛顿之后
 47. 圣路易斯的欢迎——俯瞰华盛顿大道（Washington Avenue）
 48. 母与子

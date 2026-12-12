@@ -96,11 +96,12 @@ Robin’s eyes were bright and questioning. “Let’s have it from the start, J
 “Oh, he made nothing of that, sir! We was both muffled to the eyes, and Sir Anthony had his sword out. We waited in a bit of a spinney till the coach rounded a bend in the road. Sir Anthony, he said to me, ‘Take them in a charge.’ But there was no doing it his way. Leastways, not for me, and I thought I could ride, so I did. He had the roan under him: you’ll know the horse, sir. Great powerful quarters, and I’ll warrant you he can cover the ground. Sir Anthony was out of the spinney, and thundering straight down upon the coach before I could know what he would be at. ’Deed, and I thought myself he would spear the roan on the shaft of the coach!”
 
 ===Chinese===
+
 「是，少爷。您得知道，那两只秃鹫刚把普鲁小姐（Miss Prue）押进马车，我立马就动身去报勋爵大人了。喏，我认得一条穿田越野的近道，脚程抢得够快。我撞见安东尼爵士正骑马往这边来，便把事情原原本本倒给了他。」约翰微微一笑。「他不叫我去找勋爵大人；他说那是他自个儿的事。那样一个人，我可犯不着去招惹，罗宾少爷。他谋划的是：咱们去把马车拦下，平平安安救出普鲁小姐。他说他要带她去他妹妹那儿，而我呢，就在今夜把您接走，少爷。我也定要办到。」他添了一句，带着几分倔头倔脑。
 
 「那个先别管。」罗宾把它撇到一旁。「你是说，安东尼爵士谋划着拦截那辆马车，劫走一名官府拘押的人犯？」
 
-「哦，这个他压根没放在心上，少爷！咱俩都裹得只露出一双眼睛，安东尼爵士也拔剑在手。我们在一小片树林里候着，直等到马车拐过路上的弯道。安东尼爵士对我说：『冲上去收拾他们。』可要照他那个打法，办不来。至少我办不来；我寻思自己还会骑马，便自行其是了。他胯下骑着那匹菊花青马：少爷，那马您认得。一对后躯雄健有力，我敢担保它跑起来快得惊人。我还没弄清他要干什么，安东尼爵士已冲出树林，雷霆一般直扑那辆马车。说实话，连我自个儿都当他要把菊花青马扎死在车辕上呢！
+「哦，这个他压根没放在心上，少爷！咱俩都裹得只露出一双眼睛，安东尼爵士也拔剑在手。我们在一小片树林里候着，直等到马车拐过路上的弯道。安东尼爵士对我说：『冲上去收拾他们。』可要照他那个打法，办不来。至少我办不来；我寻思自己还会骑马，便自行其是了。他胯下骑着那匹菊花青马：少爷，那马您认得。一对后躯雄健有力，我敢担保它跑起来快得惊人。我还没弄清他要干什么，安东尼爵士已冲出树林，雷霆一般直扑那辆马车。说实话，连我自个儿都当他要把菊花青马扎死在车辕上呢！」
 
 ===Original===
 My lady blinked. It all seemed so very unlike the indolent Sir Anthony Fanshawe.
@@ -298,15 +299,16 @@ Robin straightened in his chair. “By what, sir?”
 “And why not?” my lord demanded. “I had an alibi for her﻿—I should have intervened in a manner quiet, and convincing. All the dignity of my proceeding has been upset; my son is forced to escape at night, and in secrecy; a hue and cry for the Merriots must of course arise, and I﻿—I must set all straight again! If I were not a man of infinite resource, and of resolution the most astounding, I might well cast up my hands, and abandon all. If I had not the patience of a saint I might be tempted to censure the whole of this affair as it deserves. But I say nothing. I bear all meekly. I am to set about the unravelling of a knot I had no hand in making. I have to adjust my plans to suit an entirely altered situation.” He stopped and took snuff.
 
 ===Chinese===
+
 勋爵大人充耳不闻。「我——巴勒姆的特雷梅因——为营救普鲁，备下了二十条精微巧妙的计策。如今我不必泄露它们了。它们已被愚蠢与自负搅了个底朝天！」
 
 罗宾在椅子上坐直了身子。「被什么搅了，先生？」
 
-「自负！」勋爵大人一字定谳。「此乃我深恶痛绝的一种恶习！你们自命不凡，以为无须我的襄助也能把这事办成。据我所知，我的女儿正像个野丫头，骑马满乡野乱跑，陪着她的男人，连我准许订婚的口谕都还没讨着。这份不成体统，惊得我哑口无言！尊贵的普鲁登丝·特雷梅因，竟像件行李似的被人一把掳走，偷送到一个我一无所知的女人宅里，仿佛她当真是个逃命的罪犯！」
+「自负！」勋爵大人一字定谳。「此乃我深恶痛绝的一种恶习！你们自命不凡，以为无须我的襄助也能把这事办成。据我所知，我的女儿正像个野丫头，骑马满乡野乱跑，陪着她的男人，连我准许订婚的口谕都还没讨着。这份不成体统，惊得我哑口无言！尊敬的普鲁登丝·特雷梅因，竟像件行李似的被人一把掳走，偷送到一个我一无所知的女人宅里，仿佛她当真是个逃命的罪犯！」
 
 「倒不如说，」罗宾说着，端详起自己一只大袖口上的系带，「她这会儿本可以安安稳稳躺在牢里。可怕呀，先生。」
 
-「又为什么不该？」勋爵大人反诘。「我为她备好了不在场的凭据——我本该以一种安安静静、令人信服的方式出面干预。我行事的全部体面都给搅乱了；我儿子被迫连夜出逃，还得偷偷摸摸；缉拿梅里奥特兄妹的风声自然要起来，而我——我还得把一切重新料理妥帖！我若不是个智计无穷无尽、决断冠绝当世的人，只怕早已两手一摊，弃之不管了。我若没有圣徒般的耐心，只怕要禁不住把这整桩事，按它应得的份量痛斥一番。但我什么也不说。我逆来顺受。如今我要着手解开一个乱结，而结这个结的并不是我。我得调整我的谋划，去迁就一个全然变样的局面。」说到这里，他停下，撮了一撮鼻烟。
+「又为什么不该？」勋爵大人反诘。「我为她备好了不在场的凭据——我本该以一种安安静静、令人信服的方式出面干预。我行事的全部体面都给搅乱了；我儿子被迫连夜出逃，还得偷偷摸摸；缉拿梅里奥特兄妹的风声自然要起来，而我——我还得把一切重新料理妥帖！我若不是个智计无穷无尽、决断冠绝当世的人，只怕早已两手一摊，弃之不管了。我若没有圣徒般的耐心，只怕要禁不住把这整桩事，按它应得的分量痛斥一番。但我什么也不说。我逆来顺受。如今我要着手解开一个乱结，而结这个结的并不是我。我得调整我的谋划，去迁就一个全然变样的局面。」说到这里，他停下，撮了一撮鼻烟。
 
 ===Original===
 My lady preserved her air of coaxing. But she felt shattered. “It is all very dreadful, Robert,” she agreed. “Give the *bon papa* a glass of Burgundy, Robin.”

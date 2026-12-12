@@ -62,7 +62,7 @@ In a while the pulse of industry began the slow feeble beat of revival, and the 
 
 ===Chinese===
 
-过了一些时候，工业的脉搏开始缓慢而微弱地搏动复苏，那中断了的想象力与意志的故事，又以深沉的复歌，在唤醒中的精力里重新唱起。花园城市连同它活生生的故事一同消失了。那个故事无法再讲第二遍；那份临在无法召回。它已随烈焰永逝。因此必须讲一个新的故事。除了新故事，别的也无从讲起。这座城再不会是从前的它了。它不可能是从前的它——如今的人也做不回从前的人了。正是这个新故事的临近令路易斯兴奋；他愿意静候时机。他如今只是间歇性地、短期地在这一位或那一位建筑师的事务所里做一做，直到把这一行几乎踏遍。这些人多半属于老一辈，他们那些可敬的老主顾念着旧日情分（Auld Lang Syne），死死跟定了他们。他们是一些家常做派、家常路数的人。路易斯觉得他们非常有人味儿，也喜欢听他们的行话——那是出师木匠的行话。他并不因为他们不是巴黎美术学院的*科班毕业生*（diplômés）而心存芥蒂。他倒喜欢他们本来的样子；他们那些古灵精怪的智慧，许多都粘在了他身上。他们是属于那个迟迟不肯谢幕的时代的人。在他们眼里，路易斯是个速度上的奇迹。他们中较年轻的一位确实——就是那个笑起来像山羊的——对合伙人说道：「那个爱尔兰*家伙*倒有点子！」
+过了一些时候，工业的脉搏开始缓慢而微弱地搏动复苏，那中断了的想象力与意志的故事，又以深沉的复歌，在唤醒中的精力里重新唱起。花园城市连同它活生生的故事一同消失了。那个故事无法再讲第二遍；那份临在无法召回。它已随烈焰永逝。因此必须讲一个新的故事。除了新故事，别的也无从讲起。这座城再不会是从前的它了。它不可能是从前的它——如今的人也做不回从前的人了。正是这个新故事的临近令路易斯兴奋；他愿意静候时机。他如今只是间歇性地、短期地在这一位或那一位建筑师的事务所里做一做，直到把这一行几乎踏遍。这些人多半属于老一辈，他们那些可敬的老主顾念着旧日情分（Auld Lang Syne），死死跟定了他们。他们是一些家常做派、家常路数的人。路易斯觉得他们非常有人味儿，也喜欢听他们的行话——那是出师木匠的行话。他并不因为他们不是巴黎美术学院的*科班毕业生*（diplômés）而心存芥蒂。他倒喜欢他们本来的样子；他们那些古灵精怪的智慧，许多都粘在了他身上。他们是属于那个迟迟不肯谢幕的时代的人。在他们眼里，路易斯是个速度上的奇迹。他们中较年轻的一位——就是那个笑起来像山羊的——确实对合伙人说道：「那个爱尔兰*家伙*倒有点子！」
 
 ===Original===
 
@@ -119,8 +119,6 @@ What Louis noted as uppermost in the scientific mind, was its honest search for 
 ===Chinese===
 
 路易斯在科学头脑里注意到的头等大事，是它对真理中之稳定的诚实求索。在此之前，他一直把自己的数学看作一门艺术；他追随得还不够远，还没把它看作一门科学。的确，他直到那时还把人的一切建设性努力都看作艺术，而这一看法，他是经由那个主理念的一贯展开而持守的。这一看法日后注定还要回来；经由科学自身的渠道回来。因为那立刻给路易斯留下印象、令他觉得既新鲜又攸关性命的东西，就是所谓的「科学方法」（The Scientific Method）。他在其中看见了一种求解之力——他长久徒劳寻求的那种。他通向一处眼界的钥匙，在科学的进路里成了形：循着它去抵达表象背后之物；一种不留情面的法门，以不懈的追索抵达真理。他如今手里有了他想要的器械。他还须学会以匠人的手艺来运用它。因为科学方法以精确的观察为基础，由此借助归纳推理体系，引出一个推断，立起一个假设，先暂且悬在「暂悬判断」（suspended judgment）里，待到进一步资料的集聚，把它提升到理论的尊位；而这个理论，倘若经得起更严格的检验，便会缓缓汇入那片井然而公认的知识疆域——我们满心相信那就是真理（Truth）。然而他也预见到：若没有想象力的灼灼光与热，科学走不快，也走不远。它天性刻板而无诗意——而路易斯早就注意到，这个领域里的自由精神，都是有远见的人——想象力的宗师，有勇气的人，大冒险家——心怀一个大写的、统御性理念的人。
-
----
 
 ===Original===
 
@@ -186,8 +184,6 @@ In Darwin he found much food. The Theory of Evolution seemed stupendous. Spencer
 
 在达尔文那里他找到了大量的食粮。演化论（Theory of Evolution）看来恢弘无比。斯宾塞的定义——从无组织的简单，经生长与分化的诸阶段，进到高度组织的复杂——似乎正合他自己的情形：因为他正是从一个简单而无组织的*仁善力量*（beneficent power）理念起步的，而且正开始看见从它里面生长出的巨大复杂性，看见它如何丰富着这一理念的意义，同时又执意索要进一步生长的空间与滋养，直到它抵达那种清澈的阶段——穿过清澈的深处，最初的理念得以重新看清，它太初的力量得以更充分地领悟。就这样，路易斯虽然还在雾里，却有了继续走下去的勇气。他一直在读那些思想成熟而有力、远超他年纪的人物的著作；但凡能抓住的，他都紧紧抓住不放。他感到一种正在路上的人的热情——那种感觉到自己目标真实存在的人的热情。
 
----
-
 ===Original===
 
 One day John Edelmann, who meanwhile had entered into partnership with a man named Johnson, who did school work, sent for Louis to come over that evening﻿—said he had something to say. And this was his story: That Adler had cut loose from Burling, set up independently, and, in collaboration with George A. Carpenter, a resourceful promoter, had put through the New Central Music Hall, now nearing completion, and had other work on hand. The time was early in 1879. John urged that this was Louis’s opportunity. That Adler had all the strong points, but was feeble in design and knew it. That he had talked the matter over several times with Adler, that Adler was cautiously and eagerly interested, but timid in making advances.
@@ -195,8 +191,6 @@ One day John Edelmann, who meanwhile had entered into partnership with a man nam
 ===Chinese===
 
 一天，约翰·埃德尔曼——他这时已与一位名叫约翰逊（Johnson）、做校舍营生的人合了伙——捎话叫路易斯当晚过去一趟，说他有话要讲。他讲的是这么一回事：阿德勒已同伯林分了手，自立了门户，又同一位精明强干的发起人乔治·A·卡彭特（George A. Carpenter）携手，把新中央音乐厅（New Central Music Hall）办成了——如今已近落成——手上还有别的工程。时间是 1879 年初。约翰力劝说，这正是路易斯的机会。阿德勒样样都强，唯独设计孱弱，而且自己心里有数。他说他同阿德勒把这件事反复谈过几回，阿德勒审慎而热切地动了心，只是不好意思先开这个口。
-
----
 
 ===Original===
 

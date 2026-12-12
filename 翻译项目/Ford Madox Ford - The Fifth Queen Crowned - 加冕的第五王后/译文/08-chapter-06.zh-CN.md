@@ -1,4 +1,4 @@
-### VI
+### VI / 第六章
 
 ===Original===
 In the underground cell, above the red and gold table that afternoon, Lascelles wrought at a fair copy of the King’s letter to the Pope, amended as it had been by Udal’s hand. The Archbishop had come into the room reading a book as he came from his prayers, and sate him down in his chair at the tablehead without glancing at his gentleman.
@@ -234,11 +234,10 @@ The Archbishop gazed at the table.
 And again Cranmer dropped his anguished eyes to the table.
 
 ===Chinese===
+
 「是，」大主教说，「可国王今日贬黜一个、明日贬黜另一个、直到一个不剩，他心里打的究竟是什么真主意，我又如何得知？」
 
 克兰默又一次把那双深陷痛苦的眼睛垂向了桌面。
-
----
 
 ===Original===
 In those days still—and he slept still worse since the King had bidden him write this letter to Rome—the Archbishop could not sleep on any night without startings and sweats and cryings out in his sleep. And he gave orders that, when he so cried out, the page at his bedside should wake him.
@@ -250,6 +249,7 @@ For then he was seeing the dreadful face of his great master, Privy Seal, when t
 Then the chamber had seemed to fill with an awful gloom and darkness; men showed only like shadows against the window lights; the constable of the Tower had come in with the warrants, and in that gloom the earth had appeared to tremble and quake beneath the Archbishop’s feet.
 
 ===Chinese===
+
 那些日子里，大主教依旧夜夜不得安睡——自国王命他写这封寄往罗马的信以来，睡得愈发坏了——每夜总免不了惊悸、盗汗，在睡梦里喊出声来。他因此吩咐下去：每当他这样喊叫，侍立榻旁的小侍童便须唤醒他。
 
 因为那时他便看见他那位可畏的主上、御玺大臣败亡之日的那张脸。克伦威尔当时正站在威斯敏斯特枢密院会议厅的一扇窗前，望着楼下的一座庭院。他身后络绎走进其余的枢密院诸勋——诺福克带着他那张蜡黄的脸，还有海军大臣（the High Admiral），以及许多别的人；人人各自在桌旁落座，头上却兀自戴着帽子。克伦威尔转过身来望见了，便带着冷硬的傲慢和饱含怨毒的双眼质问：他这位议长尚且未曾落座，他们怎敢冠戴俨然。于是，在那窗龛里，诺福克当胸扑上去，揪住他颈间圣乔治项章的链子，萨福克抓住他膝上的嘉德带；诺福克高声宣布：托马斯·克伦威尔已不再是这王国的御玺大臣，不再是那枢密院的议长，而是一个必死无疑的叛贼。霎时间，托马斯·克伦威尔那张可怕的脸上腾起那样的狂怒与绝望，克兰默的神志都为之晕眩。他看见诺福克与海军大臣在这盛怒面前踉跄后退；他看见托马斯·克伦威尔扯下帽子掼在地上；他听见他冲着诺福克那条黄狗的脸，嗥着、狺着吠出几个字眼——
@@ -257,8 +257,6 @@ Then the chamber had seemed to fill with an awful gloom and darkness; men showed
 「*拿你的性命打赌，你也不敢叫我叛贼！*」而诺福克羞惭地退了下去。
 
 随后，那间大厅仿佛注满了骇人的阴沉与黑暗；人影只映着窗光，恍如一道道鬼影；伦敦塔总管（the Constable of the Tower）拿着拘票走了进来，而在那片昏暗里，大地仿佛就在大主教的脚下战栗、震颤。
-
----
 
 ===Original===
 He crossed himself at the recollection, and, coming out of his stupor, saw that Lascelles was finishing his writings. And he was glad that he was here now and not there then.

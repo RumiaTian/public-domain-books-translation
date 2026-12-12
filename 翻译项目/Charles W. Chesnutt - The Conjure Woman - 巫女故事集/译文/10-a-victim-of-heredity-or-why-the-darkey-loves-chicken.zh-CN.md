@@ -423,7 +423,8 @@ Julius took a seat on the top step, and laying his ragged straw hat beside him, 
 “ ‘Dis yer mixtry;’ sez she, ‘ ’ll fetch yo’ niggers ap’tites back en make ’em eat dey rashuns en git dey strenk back ag’in. But you is use’ dat yuther mixtry so strong, en put dat goopher on so ha’d, dat I ’magine its got in dey blood, en I’s feared dey ain’ nobody ner nuffin kin eber take it all off’n ’em. So I ’spec’s you’ll hatter gib yo’ niggers chick’n at leas’ oncet a week ez long ez dey libs, ef you wanter git de wuk out’n ’em dat you oughter.
 
 ===Chinese===
-「『这瓶药，』她说，『会把黑奴们的胃口找回来，叫他们肯吃口粮、恢复力气。只是你把先前那瓶药使得太狠、那道咒下得太死，俺琢磨咒性已经进了他们的血；只怕天底下谁也、什么都不法子把它从他们身上除干净了。所以俺想，往后只要他们活着一天，你就得每星期至少给他们吃一回鸡，不然就别想从他们身上得到你该得的那份活计。
+
+「『这瓶药，』她说，『会把黑奴们的胃口找回来，叫他们肯吃口粮、恢复力气。只是你把先前那瓶药使得太狠、那道咒下得太死，俺琢磨咒性已经进了他们的血；只怕天底下谁也、什么都没法子把它从他们身上除干净了。所以俺想，往后只要他们活着一天，你就得每星期至少给他们吃一回鸡，不然就别想从他们身上得到你该得的那份活计。
 
 ===Original===
 “Dey wuz so many niggers on ole Mars Donal’s plantation,” continued Julius, “en dey got scattered roun’ so befo’ de wah en sence, dat dey ain’ ha’dly no cullu’d folks in No’f Ca’lina but w’at’s has got some er de blood er dem goophered niggers in dey vames. En so eber sence den, all de niggers in No’f Ca’lina has ter hab chick’n at leas’ oncet er week fer ter keep dey healt’ en strenk. En dat’s w’y cullu’ folks laks chick’n mo’d’n w’ite folks.”
@@ -437,9 +438,10 @@ Julius took a seat on the top step, and laying his ragged straw hat beside him, 
 “Yas’m” said Julius, “I wuz a-comin’ ter dat. De nex’ week atter de goopher wuz tuk off’n de niggers, Mars Tom come down ter Aun’ Peggy, en paid her back de money he borried. En he tol’ Aun’ Peggy he had made mo’ money buyin’ chick’ns en sellin’ ’em ter his Uncle Donal’ dan his daddy had lef’ ’im w’en he died, en he say he wuz gwine ter marry Miss ’Liza en buy a big plantation en a lot er niggers en hol’ up his head ’mongs’ de big w’ite folks des lak he oughter. En he tol’ Aun’ Peggy he wuz much bleedzd ter her, en ef she got ti’ed cunj’in’ en wanter res’ en lib easy, she could hab a cabin on his plantation en a stool by his kitchen fiah, en all de chick’n en wheat-bread she wanter eat, en all de terbacker she wanter smoke ez long ez she mought stay in dis worl’ er sin en sorrer.”
 
 ===Chinese===
+
 「汤姆和他的心上人后来怎样了？」我的妻子问。
 
-「是啊，太太，」朱利叶斯说，「俺正要讲到这儿。咒从黑奴们身上解掉之后过了几个星期，汤姆少爷来到佩姬大娘家，把借的钱都还清了。他告诉佩姬大娘，他这趟买鸡再卖给他的叔叔唐纳德，赚下的钱比他爹过世时留给他的还多；他说他要娶伊丽莎小姐，买一座大种植园，再置一批黑奴，从此抬起头来，在阔白人当中体体面面地做人，正像他理所应当的那样。他还向佩姬大娘道谢，说自己受了她天大的恩情；往后她若是巫术行倦了，想歇一歇、过几天安生日子，尽可以到他庄上来住——园里有她一座小屋，厨房炉火边有她一张凳子，鸡和白面面包随她想吃多少吃多少，烟叶随她想抽多少抽多少，只看她老人家愿意在这个罪孽与忧愁的世上再住多久，便住多久。」
+「是啊，太太，」朱利叶斯说，「俺正要讲到这儿。咒从黑奴们身上解掉之后的第二个星期，汤姆少爷来到佩姬大娘家，把借的钱都还清了。他告诉佩姬大娘，他这趟买鸡再卖给他的叔叔唐纳德，赚下的钱比他爹过世时留给他的还多；他说他要娶伊丽莎小姐，买一座大种植园，再置一批黑奴，从此抬起头来，在阔白人当中体体面面地做人，正像他理所应当的那样。他还向佩姬大娘道谢，说自己受了她天大的恩情；往后她若是巫术行倦了，想歇一歇、过几天安生日子，尽可以到他庄上来住——园里有她一座小屋，厨房炉火边有她一张凳子，鸡和白面面包随她想吃多少吃多少，烟叶随她想抽多少抽多少，只看她老人家愿意在这个罪孽与忧愁的世上再住多久，便住多久。」
 
 ===Original===
 I had occasion to visit the other end of the vineyard shortly after Julius had gone shambling down the yard toward the barn. I left word that the constable should be asked to wait until my return. I was detained longer than I expected, and when I came back I asked if the officer had arrived.

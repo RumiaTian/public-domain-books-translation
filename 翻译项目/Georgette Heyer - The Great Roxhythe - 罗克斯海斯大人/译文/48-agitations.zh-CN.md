@@ -275,9 +275,6 @@ Charles sat silent. Suddenly he rose.
 “说穿了，”查理道，“它会激起更多的嫌隙，而照你说，咱们要的正是嫌隙。”
 
 “那就召他回来吧，陛下。”
-
----
-
 ===Original===
 
 A fortnight later Monmouth was travelling round England, having arrived in London secretly, by night, and Essex had joined with Shaftesbury. Russell and Cavendish handed in their resignations, and back came the Duke of York to London, furious at Monmouth’s return. The Exclusion Bill came and went; the tide was turning in the King’s favour.

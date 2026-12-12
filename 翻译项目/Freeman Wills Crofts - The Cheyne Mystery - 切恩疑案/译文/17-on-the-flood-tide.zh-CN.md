@@ -10,7 +10,7 @@ French was astir betimes next morning, and over his coffee and rolls and honey h
 At the outset he was faced by the handicap of being a stranger in a strange land. If Antwerp had been an English port he would have known just where to get his information, but here he was unfamiliar with the ropes. He did not know if all sailings were published in any paper or available to the public at any office; moreover, his ignorance of both French and Flemish precluded his mixing with clerks or dock loafers from whom he might pick up information. Of course there were the Belgian police, but he did not wish to apply to them if he could carry out his job by himself.
 
 ===Chinese===
-一开头他就遇上一重障碍：人地生疏。安特卫普若是座英国港口，他准知道该上哪儿去打听；可在这里，个中门道他一概不熟。他不知道船期是否都登在什么报纸上，也不知道有什么办公处可供公众查询；再说，他法语、佛兰芒语一窍不通，也就没法混到职员或码头闲汉中间去捡消息。当然还有比利时警方，可只要自己办得成这差事，他并不想去求他们。
+一开头他就遇上一重障碍：人地生疏。安特卫普若是座英国港口，他准知道该上哪儿去打听；可在这里，个中门道他一概不熟。他不知道船期是否都登在什么报纸上，也不知道有什么办公处可供公众查询；再说，他法语、弗拉芒语一窍不通，也就没法混到职员或码头闲汉中间去捡消息。当然还有比利时警方，可只要自己办得成这差事，他并不想去求他们。
 
 ===Original===
 However, this part of his problem proved easier of solution than he had expected. Inquiries at the post office revealed the fact that there was a shipping agency in the Rue des Tanneurs, and soon he had reached the place, found a clerk who spoke English, and put his question.
@@ -88,7 +88,7 @@ His first glance told French that M. Lowenthal was a man to be watched. Seldom 
 “My name,” he began, “as you will have seen from my card, is French, and I carry out the business of a general agent in London. I am trying to obtain an interview with a friend, who has been staying here, off and on, for some time. I came on here from Brussels in the hope of seeing him, but he had just left. I was told that he had sailed with your ship, the *L’Escaut*, on Thursday afternoon, and if so I called to ask at which port I should be likely to get in touch with him. His name is Dangle.”
 
 ===Chinese===
-“我的姓名，”他开口道，“您从名片上想必已经看到，是弗伦奇，在伦敦做一般代理商的营生。我想见一位朋友一面，他断断续续在此地盘桓了些时日。我从布鲁塞尔赶来指望见他，不巧他刚走。听说他星期四下午搭贵行的船——莱斯考号（*L’Escaut*）——出海了；若是这样，我登门是想请问：到哪个港口最有希望同他取得联系？他的名字是丹格尔。”
+“我的姓名，”他开口道，“您从名片上想必已经看到，是弗伦奇，在伦敦做一般代理商的营生。我想见一位朋友一面，他断断续续在此地盘桓了些时日。我从布鲁塞尔赶来指望见他，不巧他刚走。听说他星期四下午搭贵行的船——*莱斯考*号（*L’Escaut*）——出海了；若是这样，我登门是想请问：到哪个港口最有希望同他取得联系？他的名字是丹格尔。”
 
 ===Original===
 While French spoke he watched the other narrowly, on his favorite theory that the involuntary replies to unexpected remarks﻿—starts, changes of expression, sudden pallors﻿—were more valuable than spoken answers.
@@ -172,7 +172,7 @@ The youth’s eyes had brightened at the suggestion of financial dealings, and F
 “The thing is this: I am joining my friend, M. Dangle, aboard the *L’Escaut* at the first opportunity. It was arranged between us that one of us should take with him a couple of dozen of champagne. I want to know whether he took the stuff, or whether I am to. Can you help me at all?”
 
 ===Chinese===
-“事情是这样：一有机会，我就要上莱斯考号去会我的朋友丹格尔先生。我们俩讲定了，由一个人带上两打香槟。我想知道，那批货究竟是他带了，还是该由我来带。你能不能帮个忙？”
+“事情是这样：一有机会，我就要上*莱斯考*号去会我的朋友丹格尔先生。我们俩讲定了，由一个人带上两打香槟。我想知道，那批货究竟是他带了，还是该由我来带。你能不能帮个忙？”
 
 ===Original===
 The clerk’s English, though fairly good, was not quite equal to such a strain, and French had to repeat himself less idiomatically. But the boy grasped his meaning at last, and then at once dashed his hopes by saying he had never heard of any M. Dangle.
@@ -214,13 +214,13 @@ The clerk shook his head. He had not known upon what business M. Charles had ca
 “Oh, well, it can’t be helped,” French declared. “I thought that perhaps when he was in with you last Wednesday you might have heard something about it. You don’t know what luggage he took aboard the *L’Escaut*?”
 
 ===Chinese===
-“唉，那也没法子，”弗伦奇说道。“我原想着，上星期三他在你们里间的当口，你们兴许听到过一句半句呢。他带上莱斯考号的行李是些什么，你也不知道么？”
+“唉，那也没法子，”弗伦奇说道。“我原想着，上星期三他在你们里间的当口，你们兴许听到过一句半句呢。他带上*莱斯考*号的行李是些什么，你也不知道么？”
 
 ===Original===
 The clerk had not been aware that M. Charles had embarked on the freighter, still less did he know of what his luggage had consisted. But as French talked on in his pleasant way, the following facts became apparent; first, that Dangle for some weeks past had been an occasional visitor at the shipping office; second, that on the previous Wednesday he had been closeted with the partners for the greater part of the day; third, that the *L’Escaut* had evidently sailed on an expedition of considerable importance and length, for a vast deal of stores had gone aboard her, about which both partners had shown very keen anxiety; fourthly, that not only had M. Merkel, the senior partner, himself sailed on her, but it was likely that he intended to be away some time as M. Lowenthal had moved into his room, and lastly, that the *L’Escaut* had come up from the firm’s yard during the Wednesday night and had anchored in the river off the Steen until she left about 3:00 p.m. on the Thursday.
 
 ===Chinese===
-夏尔先生登上了那艘货轮，小伙计先前并不知道；他带了些什么行李，就更无从知晓了。可是经弗伦奇一路亲切地闲谈，下面几桩事实渐渐显豁出来：第一，几个星期以来，丹格尔时不时到这航运事务所来走动；第二，上星期三那一整天，大半工夫他都同两位合伙人关在里间密谈；第三，莱斯考号这回显然是执行一趟相当紧要、也相当长远的远航，因为船上装了大量物料储备，两位合伙人对这些物料都挂心得紧；第四，不单是大合伙人默克尔先生本人随船出海了，而且看来他打算离家相当时日，因为洛温塔尔先生已经搬进了他的房间；末了，莱斯考号是星期三夜里从商行的船坞里开上来的，一直在斯滕堡外的河面上下锚，直到星期四下午 3:00 前后才离港。
+夏尔先生登上了那艘货轮，小伙计先前并不知道；他带了些什么行李，就更无从知晓了。可是经弗伦奇一路亲切地闲谈，下面几桩事实渐渐显豁出来：第一，几个星期以来，丹格尔时不时到这航运事务所来走动；第二，上星期三那一整天，大半工夫他都同两位合伙人关在里间密谈；第三，*莱斯考*号这回显然是执行一趟相当紧要、也相当长远的远航，因为船上装了大量物料储备，两位合伙人对这些物料都挂心得紧；第四，不单是大合伙人默克尔先生本人随船出海了，而且看来他打算离家相当时日，因为洛温塔尔先生已经搬进了他的房间；末了，*莱斯考*号是星期三夜里从商行的船坞里开上来的，一直在斯滕堡外的河面上下锚，直到星期四下午 3:00 前后才离港。
 
 ===Original===
 These admissions made it abundantly clear that French was once more on the right track, and he handed over his five francs with the feeling that he had made the cheapest bargain of his life.
@@ -244,7 +244,7 @@ He felt himself held up by the language difficulty. Up to the present he had had
 A trial convinced him that his fears were well founded, and he lost a solid hour in finding the Berlitz School and engaging a young linguist with a reputation for discretion. Then, accompanied by M. Jules Renard, he returned to the quays and set systematically to work. He began by inquiring where boats might be hired, and where there were steps at which ships’ boats might come alongside. Taking these in turn he asked had the boatmen taken a passenger out to the *L’Escaut* between 2:00 and 3:00 p.m. on the previous Thursday? Or had the loafer, stevedore, shunter, or constable, as the case might be, noticed if a boat had come ashore from the same vessel on the same date and at the same time?
 
 ===Chinese===
-试了那么一回，他便确信所虑不虚，于是足足耗掉一个钟头，寻到伯利茨语言学校（Berlitz School），雇下一位素有口风谨严之誉的年轻语言学者。此后，由朱尔·勒纳尔先生（M. Jules Renard）作陪，他回到码头，有条不紊地干了起来。他先打听哪里可以雇到小艇，哪里有供船板靠岸的台阶；然后挨处问过去：上星期四下午 2:00 到 3:00 之间，众位船夫可曾送一位乘客去莱斯考号？或者——视对方是闲汉、装卸工、调车工还是警察而定——可曾有人留意到，同一日期、同一时刻，有一条小艇从那艘船上回靠过岸？
+试了那么一回，他便确信所虑不虚，于是足足耗掉一个钟头，寻到伯利茨语言学校（Berlitz School），雇下一位素有口风谨严之誉的年轻语言学者。此后，由朱尔·勒纳尔先生（M. Jules Renard）作陪，他回到码头，有条不紊地干了起来。他先打听哪里可以雇到小艇，哪里有供船板靠岸的台阶；然后挨处问过去：上星期四下午 2:00 到 3:00 之间，众位船夫可曾送一位乘客去*莱斯考*号？或者——视对方是闲汉、装卸工、调车工还是警察而定——可曾有人留意到，同一日期、同一时刻，有一条小艇从那艘船上回靠过岸？
 
 ===Original===
 Though the work was easy it bade fair to be tedious, and therefore for more than one reason French felt a glow of satisfaction when at his fourth inquiry his question received an affirmative answer. A wizened old man, one of a small knot of longshoremen whom M. Renard addressed, separated himself from his companions and came forward. He said that he was a boatman, and that he had been hailed by a man﻿—an Englishman, he believed﻿—at the time stated, and had rowed him out to the ship.
@@ -286,7 +286,7 @@ This was unexpected but most welcome news, though as French thought over it, he 
 Half an hour later he struck oil for the second time. Another boatman, a little further along the quays, had also rowed a passenger out to the *L’Escaut*, and this one, it appeared, was Dangle. But though French kept working steadily away, he could hear nothing of Sime.
 
 ===Chinese===
-半个钟头后，他第二回凿出了油。码头再往前去些，另一个船夫也曾送一位乘客去莱斯考号，而这一位，据说正是丹格尔。可是任凭弗伦奇稳扎稳打一路查下去，赛姆却杳无音信。
+半个钟头后，他第二回凿出了油。码头再往前去些，另一个船夫也曾送一位乘客去*莱斯考*号，而这一位，据说正是丹格尔。可是任凭弗伦奇稳扎稳打一路查下去，赛姆却杳无音信。
 
 ===Original===
 In the end it was a suggestion of Renard’s that put him once more on the trail. The interpreter proved an intelligent youth, and when he had grasped the point at issue, he stopped and pointed to the river.
@@ -358,13 +358,13 @@ Half an hour later they had reached the Tête de Flandre﻿—the low-lying west
 It appeared that about 1:00 p.m. on the day in question, a strapping young boatman had noticed three strangers approaching from the direction of the Waes Station, a hundred yards or more distant. They consisted of a tall, clean-shaven man of something under middle age and two women, both young. One was tall and strongly made and dark as to hair and eyes, the other was slighter and with red gold hair. The smaller one seemed to be ill, and was stumbling along between the other two, each of whom supported her by an arm. None of the trio could speak French or Flemish, but they managed by signs to convey the information that they wanted to be put on board the *L’Escaut*, which was lying out in midstream. The man had rowed them out, and they had been received on board by an elderly gentleman with a dark beard.
 
 ===Chinese===
-据说在前面说的那个日子下午 1:00 前后，一个魁梧的年轻船夫注意到三个陌生人，打百码开外的韦斯车站方向走来。三人是一个高个子、脸刮得干干净净、年纪还没到中年的男人，和两个年轻女子：一个高挑结实，头发眼睛都黑；另一个纤瘦些，一头红金色头发。瘦小的那位像是病了，踉踉跄跄走在两人中间，一边一个架着她的胳膊。三人谁也不会说法语或佛兰芒语，只靠连比带划表明：要人送他们上停在河心的莱斯考号。船夫把他们划了出去，船上是一位黑胡子的上了年纪的绅士把他们接上去的。
+据说在前面说的那个日子下午 1:00 前后，一个魁梧的年轻船夫注意到三个陌生人，打百码开外的韦斯车站方向走来。三人是一个高个子、脸刮得干干净净、年纪还没到中年的男人，和两个年轻女子：一个高挑结实，头发眼睛都黑；另一个纤瘦些，一头红金色头发。瘦小的那位像是病了，踉踉跄跄走在两人中间，一边一个架着她的胳膊。三人谁也不会说法语或弗拉芒语，只靠连比带划表明：要人送他们上停在河心的*莱斯考*号。船夫把他们划了出去，船上是一位黑胡子的上了年纪的绅士把他们接上去的。
 
 ===Original===
 Further questions produced the information that the fair lady appeared to be seriously ill, though whether it was her mind or body that was affected, the boatman couldn’t be sure. She was able to walk, but would not do so unless urged on by the others. She had not spoken or taken any interest in the journey. She had not appeared even to look round her, but had sat gazing listlessly at nothing, with a vacant expression in her eyes. Her companions had had real difficulty in getting her up the short ladder on to the *L’Escaut*’s deck.
 
 ===Chinese===
-再三追问之下又问出：那位浅色头发的太太病得像是不轻，只是病在心上还是身上，船夫拿不准。她走得动，可若没人催促，便不肯挪步。一路上一言不发，对这趟行程全无兴致，甚至像是连四下里都不曾看一看，只呆坐着恹恹地望着虚空，眼里一片空茫。她的同伴们扶她攀上那段短短的舷梯、登上莱斯考号的甲板，着实费了一番手脚。
+再三追问之下又问出：那位浅色头发的太太病得像是不轻，只是病在心上还是身上，船夫拿不准。她走得动，可若没人催促，便不肯挪步。一路上一言不发，对这趟行程全无兴致，甚至像是连四下里都不曾看一看，只呆坐着恹恹地望着虚空，眼里一片空茫。她的同伴们扶她攀上那段短短的舷梯、登上*莱斯考*号的甲板，着实费了一番手脚。
 
 ===Original===
 The news was rather unexpected to French. About Joan Merrill it was both disconcerting and reassuring; the former because he could not see that the gang had anything but a sinister reason for inveigling the young girl aboard the ship﻿—probably she will fall overboard at night, he thought; the latter because she was at least still alive, or had been two days ago. It was quite evident that she was drugged, probably with morphine or something similar. It might, however, mean that while wishing Joan no harm, they were taking her with them on their expedition to insure her silence as to their movements.
@@ -430,19 +430,19 @@ Not a single word of this statement did French believe, but he saw that unless h
 French proceeded to question the junior partner with considerable thoroughness, but he could not shake his statement. The only additional facts he learned were that the *L’Escaut* was going to Casablanca on the order of the Moroccan Government to load up a cargo of agricultural samples for the Italian market, and that M. Merkel was accompanying it simply as a holiday trip.
 
 ===Chinese===
-弗伦奇接着又相当彻底地盘问了这位小合伙人一番，却始终没能动摇他的供词。他额外问出来的只有两件事：其一，莱斯考号是奉摩洛哥政府之命前往卡萨布兰卡，装运一船供应意大利市场的农产品样品；其二，默克尔先生随船同行，纯粹是当作一趟假日消游。
+弗伦奇接着又相当彻底地盘问了这位小合伙人一番，却始终没能动摇他的供词。他额外问出来的只有两件事：其一，*莱斯考*号是奉摩洛哥政府之命前往卡萨布兰卡，装运一船供应意大利市场的农产品样品；其二，默克尔先生随船同行，纯粹是当作一趟假日消游。
 
 ===Original===
 With this French had to be content, and he went to the post office, and got through on the long distance telephone to his chief at the Yard. To him he repeated the essentials of the tale, asking him to inquire from the Moroccan authorities as to the truth of their portion of it, as well as to endeavor to trace the *L’Escaut*.
 
 ===Chinese===
-事已至此，弗伦奇也只好满足。他去邮局接通了打给苏格兰场上司的长途电话，把这件事的要点向他复述了一遍，请他向摩洛哥当局查证其中摩方说法的真伪，同时设法追查莱斯考号的下落。
+事已至此，弗伦奇也只好满足。他去邮局接通了打给苏格兰场上司的长途电话，把这件事的要点向他复述了一遍，请他向摩洛哥当局查证其中摩方说法的真伪，同时设法追查*莱斯考*号的下落。
 
 ===Original===
 On leaving the post office, it occurred to him that communication with the *L’Escaut* should be possible by wireless, and he returned to the Rue des Tanneurs to ascertain this point. There he was told that just after he had left M. Lowenthal had received a telephone call, requiring his immediate presence in Holland, and he had with a great rush caught the afternoon express for the Dutch capital.
 
 ===Chinese===
-出了邮局，他忽然想到，同莱斯考号联系应该可以走无线电这条路，便又折回制革匠街来问个明白。到那里却听说，他前脚刚走，洛温塔尔先生后脚就接了一个电话，有事要他即刻赶赴荷兰，他便火急火燎地搭上午后开往荷兰首都的快车走了。
+出了邮局，他忽然想到，同*莱斯考*号联系应该可以走无线电这条路，便又折回制革匠街来问个明白。到那里却听说，他前脚刚走，洛温塔尔先生后脚就接了一个电话，有事要他即刻赶赴荷兰，他便火急火燎地搭上午后开往荷兰首都的快车走了。
 
 ===Original===
 “Skedaddled, by Jove!” said French to himself. “Guess that lets in the Belgian police.”

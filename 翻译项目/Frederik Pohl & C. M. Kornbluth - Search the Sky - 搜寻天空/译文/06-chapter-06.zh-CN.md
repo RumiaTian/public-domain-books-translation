@@ -9,7 +9,7 @@ Being Of Age meant much, much more than voting, Ross found out. For one thing, i
 
 It meant freedom.
 ===Chinese===
-从出生到青春期，你是婴幼儿；从青春期到杜伯曼（Dobermann）那个岁数，是初级员；此后的十年里你上学念书，学习那些你先前既没有必要、也没有权利知道的东西。
+从出生到青春期，你是婴幼儿；从青春期到多贝尔曼那个岁数，是初级员；此后的十年里你上学念书，学习那些你先前既没有必要、也没有权利知道的东西。
 
 然后你就成年了。
 
@@ -26,9 +26,9 @@ But then Dobermann’s raging came to an end forever. It was the night before Ho
 ===Chinese===
 仅仅是个开头，它就意味着可以支配任何数目的初级员或学者。罗斯在染缸工场里度过最后一个惩罚性劳动日的那天，一个乐呵呵的老者征用了全体人手，去他家前草坪栽种灌木——那可是足足十几英亩精心打理的园圃，也是罗斯在这颗丑陋行星上见过的最好看的景致。
 
-等他们回到染缸工场，黄染料和蓝染料早已煮得溢了出来，断裂的纱头缠坏了所有的纱管。杜伯曼大发雷霆——冲着初级员们。
+等他们回到染缸工场，黄染料和蓝染料早已煮得溢了出来，断裂的纱头缠坏了所有的纱管。多贝尔曼大发雷霆——冲着初级员们。
 
-不过，杜伯曼的雷霆之怒就此永远到头了。那是假日前夜，有一场好看的仪式：他收拾好自己的行装，准备把初级二十三单元移交给继任者。人人都洗刷得干干净净；虽然晚饭到熄灯之间，仪表上许有些许放任，每张床铺都整理得平平整整，一丝褶皱也不留。忐忑不安地等了半个钟头之后，杜伯曼——纯属多余地——喊了声「立正」，牧师带着他的老朽随从们走了进来。
+不过，多贝尔曼的雷霆之怒就此永远到头了。那是假日前夜，有一场好看的仪式：他收拾好自己的行装，准备把初级二十三单元移交给继任者。人人都洗刷得干干净净；虽然晚饭到熄灯之间，仪表上许有些许放任，每张床铺都整理得平平整整，一丝褶皱也不留。忐忑不安地等了半个钟头之后，多贝尔曼——纯属多余地——喊了声「立正」，牧师带着他的老朽随从们走了进来。
 
 ===Original===
 The rich mechanical voice boomed out from his breastplate: “Junior Dobermann, today you are a man!”
@@ -39,9 +39,9 @@ The retinue took three steps forward, and the minister boomed, “Beauty comes w
 
 And the chorus: “Old heads are wisest!” Ross, standing as straight as any of them, faked the words with his lips and tongue, and wondered how many repetitions had drilled those sentiments into Junior Unit Twenty-Three.
 ===Chinese===
-那醇厚的机械嗓音从他胸甲里轰隆隆地响出来：「初级员杜伯曼，今天你是个男人了！」
+那醇厚的机械嗓音从他胸甲里轰隆隆地响出来：「初级员多贝尔曼，今天你是个男人了！」
 
-杜伯曼垂首而立，沉默而满足。初级二十三单元应声齐诵：「再见，初级员杜伯曼！」
+多贝尔曼垂首而立，沉默而满足。初级二十三单元应声齐诵：「再见，初级员多贝尔曼！」
 
 随从们向前迈了三步，牧师轰然唱道：「美随年岁而来。年岁即是美！」
 
@@ -56,11 +56,11 @@ As soon as the elders had gone, the juniors flocked around Dobermann to wish him
 
 Ross promised himself: He can be good or bad, a blessing or a problem. But he won’t be *my* problem. I’m getting out of here tomorrow!
 ===Chinese===
-又有五段颂歌，五段应和，然后牧师和他那四位随行廷臣便站到了杜伯曼身旁。牧师费了力气，喘得厉害，探手到身后，从离得最近的随从手里接过一本书。他喘着气说：「学者杜伯曼，先父之言尽在书中。读之，学之。」
+又有五段颂歌，五段应和，然后牧师和他那四位随行廷臣便站到了多贝尔曼身旁。牧师费了力气，喘得厉害，探手到身后，从离得最近的随从手里接过一本书。他喘着气说：「学者多贝尔曼，先父之言尽在书中。读之，学之。」
 
-合唱队三呼：「先父之言即是法律。」随后牧师碰了碰杜伯曼的手，在庄严的沉默中离去了。
+合唱队三呼：「先父之言即是法律。」随后牧师碰了碰多贝尔曼的手，在庄严的沉默中离去了。
 
-老人们一走，初级员们便围拢到杜伯曼身边向他道贺。道喜声里有兴奋的笑声，也有一丝忐忑：杜伯曼纵有千般不是，好歹是个知根知底的人；而初级二十三单元的成员们，已经开始微微发怵地打量那个矮个子红头发的青年——从第二天起，他就要接替杜伯曼的职位了。
+老人们一走，初级员们便围拢到多贝尔曼身边向他道贺。道喜声里有兴奋的笑声，也有一丝忐忑：多贝尔曼纵有千般不是，好歹是个知根知底的人；而初级二十三单元的成员们，已经开始微微发怵地打量那个矮个子红头发的青年——从第二天起，他就要接替多贝尔曼的职位了。
 
 罗斯对自己许下诺言：他可以是好是坏，是福是祸。但他不会是*我的*祸。我明天就离开这儿！
 
@@ -151,7 +151,7 @@ Junior Twenty-Three reached a pitch of near-ecstasy marveling at the low, spacio
 
 Merry oldsters were everywhere in their cars and wheelchairs, gaily waving at the kids. Only one untoward incident marred their prevoting tour of inspection. A thickheaded young man mistakenly called out a cheerful: “Life and wisdom, ma’am!” to a beaming oldster.
 ===Chinese===
-抵达郊区中心的时候，罗斯的脚已经开始疼了。就他记忆所及，此处离太空港和他的星舰不过八九公里，至多十公里。沿公路朝郊区中心方向折返约三公里，再走右手边的岔路，然后就成了。
+抵达郊区中心的时候，罗斯的脚已经开始疼了。就他记忆所及，此处离太空港和他的星舰不过八九公里，至多十公里。沿来路从郊区中心折返约三公里，再走右手边的岔路，然后就成了。
 
 初级二十三单元对中心区那些低矮宽敞的建筑惊叹不已，几近如痴如醉。透过大幅通透的橱窗，他们望见购物中心里成英亩的食品和服装；露天汽车影院堪称建筑奇迹。市政中心差点把他们放倒——那里有「法律之下的平等正义」的雕像（一位仪态庄重的老妇人，下巴几乎碰着鼻子，拄着一根镶满宝石的拐杖），还有「公民美德」（坐在一辆机动轮椅里，配备紧急氧气帐、林德伯格-卡雷尔辅助血泵和一个人工肾脏）。
 
@@ -383,7 +383,7 @@ Crash! The rod came down again, and every muscle in Ross’s body convulsed. He 
 
 海伦娜吓得语无伦次，早已说不出话来。罗斯哑着嗓子说：「对不起，先生。我们——我们只是——」
 
-啪！电棍又落下来，罗斯全身的肌肉一阵痉挛。他无助地滚开去，老者紧追不舍。啪！「我们给你们假日，」老者轰隆隆地说，「而——」啪「——你们行事却像畜生。可怕呀！你们难道不知道，假日里游戏的自由——」啪「——是每个初级员最神圣的权利——」啪「——而上天会保佑你们——」啪「——假如你们胆敢滥用它！」
+啪！电棍又落下来，罗斯全身的肌肉一阵痉挛。他无助地滚开去，老者紧追不舍。啪！「我们给你们假日，」老者轰隆隆地说，「而——」啪「——你们行事却像畜生。可怕呀！你们难道不知道，假日里游戏的自由——」啪「——是每个初级员最神圣的权利——」啪「——那就求老天保佑你们吧——」啪「——假如你们胆敢滥用它！」
 
 ===Original===
 The wrenching punishment and the caressing voice stopped together. Ross lay blinking into the terrible silence that followed. He became conscious of Helena’s weeping, and forced his head to turn to look at her.

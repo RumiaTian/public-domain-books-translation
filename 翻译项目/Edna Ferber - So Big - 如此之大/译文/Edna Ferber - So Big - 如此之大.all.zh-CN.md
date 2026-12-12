@@ -70,7 +70,7 @@ When Selina DeJong had been Selina Peake she had lived in Chicago with her fathe
 These good ladies wasted their sympathy. Selina had a beautiful time. Except for three years, to recall which was to her like entering a sombre icy room on leaving a warm and glowing one, her life was free, interesting, varied. She made decisions usually devolving upon the adult mind. She selected clothes. She ruled her father. She read absorbedly books found in boardinghouse parlours, in hotels, in such public libraries as the times afforded. She was alone for hours a day, daily. Frequently her father, fearful of loneliness for her, brought her an armful of books and she had an orgy, dipping and swooping about among them in a sort of gourmand’s ecstasy of indecision. In this way, at fifteen, she knew the writings of Byron, Jane Austen, Dickens, Charlotte Brontë, Felicia Hemans. Not to speak of Mrs. E. D. E. N. Southworth, Bertha M. Clay, and that good fairy of the scullery, the *Fireside Companion*, in whose pages factory girls and dukes were brought together as inevitably as steak and onions. These last were, of course, the result of Selina’s mode of living, and were loaned her by kindhearted landladies, chambermaids, and waitresses all the way from California to New York.
 
 ===Chinese===
-这些好心的太太们白费了同情。塞莉娜的日子过得美极了。除了那三年——回想起来，就像从一间温暖明亮的屋子一头扎进一间阴冷彻骨的房间——她的生活自由、有趣、多姿多彩。她做的都是通常落到大人头上才做的决断。衣裳她自己挑。父亲归她管。她如饥似渴地读在公寓客厅里、旅馆里、还有当时仅有的几家公共图书馆里寻见的书。她每天独自待上好几个钟头，天天如此。父亲怕她孤单，常常抱回一大摞书，她便放开肚皮大嚼，在书堆里俯冲盘旋，像一位老饕面对满桌珍馐，喜得不知从哪一样下箸。就这样，十五岁上，她已读过了拜伦、简·奥斯丁、狄更斯、夏洛蒂·勃朗特（Charlotte Brontë）、费利西亚·赫曼斯（Felicia Hemans）的笔墨——更不消说E. D. E. N. 南斯沃思夫人（Mrs. E. D. E. N. Southworth）、伯莎·M. 克莱（Bertha M. Clay），还有厨房帮工的那位好仙女《炉边伴侣》（*Fireside Companion*）了——在那上头，工厂女工和公爵结起婚来，就像牛排配洋葱一样天经地义。这末一类书自然是塞莉娜那种活法的结果，从加利福尼亚到纽约，一路都是好心的房东太太、女侍和女店员借给她看的。
+这些好心的太太们白费了同情。塞莉娜的日子过得美极了。除了那三年——回想起来，就像从一间温暖明亮的屋子一头扎进一间阴冷彻骨的房间——她的生活自由、有趣、多姿多彩。她做的都是通常落到大人头上才做的决断。衣裳她自己挑。父亲归她管。她如饥似渴地读在公寓客厅里、旅馆里、还有当时仅有的几家公共图书馆里寻见的书。她每天独自待上好几个钟头，天天如此。父亲怕她孤单，常常抱回一大摞书，她便放开肚皮大嚼，在书堆里俯冲盘旋，像一位老饕面对满桌珍馐，喜得不知从哪一样下箸。就这样，十五岁上，她已读过了拜伦、简·奥斯丁、狄更斯、夏洛蒂·勃朗特（Charlotte Brontë）、费利西亚·赫曼斯（Felicia Hemans）的笔墨——更不消说E·D·E·N·南斯沃思夫人（Mrs. E. D. E. N. Southworth）、伯莎·M·克莱（Bertha M. Clay），还有厨房帮工的那位好仙女《炉边伴侣》（*Fireside Companion*）了——在那上头，工厂女工和公爵结起婚来，就像牛排配洋葱一样天经地义。这末一类书自然是塞莉娜那种活法的结果，从加利福尼亚到纽约，一路都是好心的房东太太、女侍和女店员借给她看的。
 
 ===Original===
 Her three dark years﻿—from nine to twelve﻿—were spent with her two maiden aunts, the Misses Sarah and Abbie Peake, in the dim, prim Vermont Peake house from which her father, the black sheep, had run away when a boy. After her mother’s death Simeon Peake had sent his little daughter back east in a fit of remorse and temporary helplessness on his part and a spurt of forgiveness and churchly charity on the part of his two sisters. The two women were incredibly drawn in the pattern of the New England spinster of fiction. Mitts, preserves, Bible, chilly best room, solemn and kittenless cat, order, little-girls-mustn’t. They smelled of apples﻿—of withered apples that have rotted at the core. Selina had once found such an apple in a corner of a disorderly school-desk, had sniffed it, regarded its wrinkled, sapless pink cheek, and had bitten into it adventuresomely, only to spit out the mouthful in an explosive and unladylike spray. It had been all black and mouldy at its heart.
@@ -698,7 +698,7 @@ Dusk was coming on. The lake mist came drifting across the prairie and hung, a p
 The Klaas Pools lived in a typical High Prairie house. They had passed a score like it in the dusk. These sturdy Holland-Americans had built here in Illinois after the pattern of the squat houses that dot the lowlands about Amsterdam, Haarlem, and Rotterdam. A row of pollards stood stiffly by the roadside. As they turned in at the yard Selina’s eye was caught by the glitter of glass. The house was many-windowed, the panes the size of pocket-handkerchiefs. Even in the dusk Selina thought she had never seen windows sparkle so. She did not then know that spotless windowpanes were a mark of social standing in High Prairie. Yard and dwelling had a geometrical neatness like that of a toy house in a set of playthings. The effect was marred by a clothesline hung with a dado of miscellaneous wash﻿—a pair of faded overalls, a shirt, socks, a man’s drawers carefully patched and now bellying grotesquely in the breeze like a comic tramp turned bacchanal. Selina was to know this frieze of nether garments as a daily decoration in the farm-wife’s yard.
 
 ===Chinese===
-克拉斯·普尔家住的是一座典型的高草原房子。暮色里，他们一路已经走过二十来座一模一样的。这些结结实实的荷兰裔美国人，照着阿姆斯特丹、哈勒姆（Haarlem）、鹿特丹（Rotterdam）四周低地上星星点点的那些低矮房子的式样，在伊利诺伊这儿盖起了自己的家。路边一排截头树直挺挺地立着。车子拐进院子时，一片玻璃的闪光攫住了塞莉娜的眼睛。这房子开着一扇扇窗，玻璃只有手帕大小。即便在暮色里，塞莉娜也觉得从没见过哪家的窗玻璃这样亮。她那时还不知道，一尘不染的窗玻璃，在高草原上是身分体面的标志。院子和住房有种几何图形般的齐整，像一套玩具里的小房子。只是这效果叫一根晾衣绳破了相：绳上垂着一圈五花八门的换洗衣裳，像给房子添了道墙裙——一条褪色的工装裤，一件衬衫，几双袜子，还有一条细心补缀过的男人衬裤，这会儿正在风里古里古怪地鼓着胀着，活像个改行当酒神的滑稽流浪汉。塞莉娜日后会知道，这条下身衣物缀成的横饰带，是农妇院子里天天张挂的装饰。
+克拉斯·普尔家住的是一座典型的高草原房子。暮色里，他们一路已经走过二十来座一模一样的。这些结结实实的荷兰裔美国人，照着阿姆斯特丹、哈勒姆（Haarlem）、鹿特丹（Rotterdam）四周低地上星星点点的那些低矮房子的式样，在伊利诺伊这儿盖起了自己的家。路边一排截头树直挺挺地立着。车子拐进院子时，一片玻璃的闪光攫住了塞莉娜的眼睛。这房子开着一扇扇窗，玻璃只有手帕大小。即便在暮色里，塞莉娜也觉得从没见过哪家的窗玻璃这样亮。她那时还不知道，一尘不染的窗玻璃，在高草原上是身份体面的标志。院子和住房有种几何图形般的齐整，像一套玩具里的小房子。只是这效果叫一根晾衣绳破了相：绳上垂着一圈五花八门的换洗衣裳，像给房子添了道墙裙——一条褪色的工装裤，一件衬衫，几双袜子，还有一条细心补缀过的男人衬裤，这会儿正在风里古里古怪地鼓着胀着，活像个改行当酒神的滑稽流浪汉。塞莉娜日后会知道，这条下身衣物缀成的横饰带，是农妇院子里天天张挂的装饰。
 
 ===Original===
 Peering down over the high wheel she waited for Klaas Pool to assist her in alighting. He seemed to have no such thought. Having jumped down, he was throwing empty crates and boxes out of the back of the wagon. So Selina, gathering her shawls and cloak about her, clambered down the side of the wheel and stood looking about her in the dim light, a very small figure in a very large world. Klaas had opened the barn door. Now he returned and slapped one of the horses smartly on the flank. The team trotted obediently off to the barn. He picked up her little hidebound trunk. She took her satchel. The yard was quite dark now. As Klaas Pool opened the kitchen door the red mouth that was the open draught in the kitchen stove grinned a toothy welcome at them.
@@ -848,7 +848,7 @@ Selina laughed delightedly. “Not really! Do come in. This is a good place, don
 Jakob Hoogendunk grunted and plodded across the room, the trunk lurching perilously above his bowlegged stride. He set it down with a final thump, wiped his nose with the back of his hand﻿—sign of a task completed﻿—and surveyed the trunk largely, as if he had made it. “Thank you, Mr. Hoogendunk,” said Selina, and put out her hand. “I’m Selina Peake. How”﻿—she couldn’t resist it﻿—“how did you leave Rip?”
 
 ===Chinese===
-雅各布·胡根敦克哼了一声，一路蹬蹬地趟过屋子，那口箱子在他罗圈腿的步子顶上摇摇欲坠。他把箱子咚的一声顿到底，用手背抹了抹鼻子——活计完工的记号——然后大大咧咧地打量那口箱子，仿佛它是他亲手做的。「谢谢您，胡根敦克先生。」塞莉娜说着，伸出手去。「我是塞莉娜·皮克。您来的时候——」她实在忍不住——「里普（Rip）他可好啊？」
+雅各布·胡根敦克哼了一声，一路蹬蹬地趟过屋子，那口箱子在他罗圈腿的步子顶上摇摇欲坠。他把箱子咚的一声顿到底，用手背抹了抹鼻子——活计完工的记号——然后大大咧咧地打量那口箱子，仿佛它是他亲手做的。「谢谢您，胡根敦克先生。」塞莉娜说着，伸出手去。「我是塞莉娜·皮克。您来的时候——」她实在忍不住——「瑞普（Rip）他可好啊？」
 
 ===Original===
 It was characteristic of her that in this grizzled hired man, twisted with rheumatism, reeking of mould and manure, she should see a direct descendant of those gnarled and bearded bowlers so mysteriously encountered by Rip Van Winkle on that fatal day in the Kaatskills. The name, too, appealed to her in its comic ugliness. So she laughed a soft little laugh; held out her hand. The man was not offended. He knew that people laughed when they were introduced. So he laughed, too, in a mixture of embarrassment and attempted ease, looking down at the small hand extended to him. He blinked at it curiously. He wiped his two hands down his thighs, hard; then shook his great grizzled head. “My hand is all muck. I ain’t washed up yet,” and lurched off, leaving Selina looking rather helplessly down at her own extended hand. His clatter on the wooden stairway sounded like cavalry on a frozen road.
@@ -1068,7 +1068,7 @@ Well. That meant nothing. *Woorden boek.* *Woorden b*﻿—Dimly the meaning of 
 Mrs. Pool glanced around. “School teacher he gave it to Roelf time he quit last year for spring planting. A word book. In it is more as a hundred thousand words, all different.”
 
 ===Chinese===
-普尔太太回头看了一眼。「去年开春下种他不念了，女教师就把这本给了鲁尔夫。一本词书。里头有十多万个词，个个都不一样。」
+普尔太太回头看了一眼。「去年开春下种他不念了，教书先生就把这本给了鲁尔夫。一本词书。里头有十多万个词，个个都不一样。」
 
 ===Original===
 Selina flung a good night over her shoulder and made for the stairway. He should have all her books. She would send to Chicago for books. She would spend her thirty dollars a month buying books for him. He had been reading the dictionary!
@@ -1214,7 +1214,7 @@ Selina had seen herself, dignified, yet gentle, instructing a roomful of Dutch c
 “Aggie Vander Sijde, parse this sentence: The ground is wet because it has rained.”
 
 ===Chinese===
-「阿琪·范德赛德（Aggie Vander Sijde），分析这个句子：The ground is wet because it has rained.——地湿了，因为下过雨。」
+「阿琪·范德赛德（Aggie Vander Sijde），分析这个句子：『The ground is wet because it has rained』——地湿了，因为下过雨。」
 
 ===Original===
 Miss Vander Sijde, eleven, arises with a switching of skirts and a tossing of pigtail. “ ‘Ground’ the subject; ‘is wet’ the predicate; ‘because’﻿ ﻿…”
@@ -1226,7 +1226,7 @@ Miss Vander Sijde, eleven, arises with a switching of skirts and a tossing of pi
 Selina is listening with school-teacherly expression indicative of encouragement and approval. “Jan Snip, parse this sentence: The flower will wither if it is picked.”
 
 ===Chinese===
-塞莉娜听着，一脸女教师的神情，透着鼓励与嘉许。「扬·斯尼普（Jan Snip），分析这个句子：The flower will wither if it is picked.——花儿要是摘了，就要枯的。」
+塞莉娜听着，一脸女教师的神情，透着鼓励与嘉许。「扬·斯尼普（Jan Snip），分析这个句子：『The flower will wither if it is picked』——花儿要是摘了，就要枯的。」
 
 ===Original===
 Brown lady’s cloth; ice-wool shawl; chalk in hand. Just a phase; a brief chapter in the adventure. Something to remember and look back on with a mingling of amusement and wonder. Things were going to happen. Such things, with life and life and life stretching ahead of her! In five years﻿—two﻿—even one, perhaps, who knows but that she might be lying on lacy pillows on just such a bleak winter morning, a satin coverlet over her, the morning light shaded by soft rose-coloured hangings. (Early influence of the *Fireside Companion*.)
@@ -1462,7 +1462,7 @@ Selina’s appearance had made quite a stir, of which she was entirely unaware. 
 In the midst of this drab assemblage there entered late and rustlingly a tall, slow-moving woman in a city-bought cloak and a bonnet quite unlike the vintage millinery of High Prairie. As she came down the aisle Selina thought she was like a full-sailed frigate. An ample woman, with a fine fair skin and a ripe red mouth; a high firm bosom and great thighs that moved rhythmically, slowly. She had thick, insolent eyelids. Her hands, as she turned the leaves of her hymn book, were smooth and white. As she entered there was a little rustle throughout the congregation; a craning of necks. Though she was bustled and flounced and panniered, you thought, curiously enough, of those lolling white-fleshed and unconventional ladies whom the sixteenth century painters were always portraying as having their toe nails cut with nothing on.
 
 ===Chinese===
-就在这一群灰扑扑的会众当中，进来一位迟到的、浑身窸窣作响的高个子女人，慢条斯理，披一件城里买来的斗篷，戴一顶跟高草原陈年旧式的帽子全然两样的女帽。她顺着过道款款走来时，塞莉娜觉得她像一艘满帆的三桅快船。一个丰腴的女人，皮肤白皙细洁，一张熟透的红嘴唇；胸脯高高挺实，两条大腿缓慢而有节奏地摆动。她生着厚厚的、傲慢的眼皮。她翻动圣歌集的那双手，又光滑又白。她一进门，全会众起了一阵小小的骚动；一齐伸长脖子。她分明穿着臀垫、荷叶边、裙撑，你却会奇怪地想起那些懒洋洋、白肉身、不拘礼法的仕女们——十六世纪的画家总爱画她们，脚趾甲修得干干净净，身上别的什么也不穿。
+就在这一群灰扑扑的会众当中，进来一位迟到的、浑身窸窣作响的高个子女人，慢条斯理，披一件城里买来的斗篷，戴一顶跟高草原陈年旧式的帽子全然两样的女帽。她顺着过道款款走来时，塞莉娜觉得她像一艘满帆的三桅快船。一个丰腴的女人，皮肤白皙细洁，一张熟透的红嘴唇；胸脯高高挺实，两条大腿缓慢而有节奏地摆动。她生着厚厚的、傲慢的眼皮。她翻动圣歌集的那双手，又光滑又白。她一进门，全会众起了一阵小小的骚动；一齐伸长脖子。她分明穿着臀垫、荷叶边、裙撑，你却会奇怪地想起那些懒洋洋、白肉身、不拘礼法的仕女们——十六世纪的画家总爱画她们光着身子让人修脚趾甲。
 
 ===Original===
 “Who’s that?” whispered Selina to Maartje.
@@ -1564,7 +1564,7 @@ When, with Maartje, she reached the church porch Pervus DeJong was unhitching th
 Selina﻿—and the whole congregation unashamedly watching﻿—could indeed see how he made with his head no. His whole body seemed set in negation﻿—the fine head, the broad patient shoulders, the muscular powerful legs in their ill-fitting Sunday blacks. He shook his head, gathered up the reins, and drove away, leaving the Widow Paarlenberg to carry off with such bravado as she could muster this public flouting in full sight of the Dutch Reformed congregation of High Prairie. It must be said that she actually achieved this feat with a rather magnificent composure. Her round pink face, as she turned away, was placid; her great cowlike eyes mild. Selina abandoned the pink porker simile for that of a great Persian cat, full-fed and treacherous, its claws all sheathed in velvet. The widow stepped agilely into her own neat phaeton with its sleek horse and was off down the hard snowless road, her head high.
 
 ===Chinese===
-塞莉娜——还有毫不加掩饰地围观着的全体会众——确实瞧见了他是怎么摇头的。他整个身子似乎都拗在一个「不」字上——那颗好看的头颅，那副宽厚坚忍的肩膀，那两条裹在不合身的黑色礼拜天裤子里虬筋盘结的腿。他摇了摇头，拢起缰绳，赶车走了，撇下帕伦贝格寡妇当着高草原荷兰归正会全体会众的面受这一场公开的挫辱，只得搜罗起全身的虚劲硬撑场面。必须说，这份功夫她还真使得相当雍容。她转身走开时，那张团团的粉红脸盘平平静静；那双母牛似的大眼睛温温和和。塞莉娜放弃了粉红猪崽的比方，换成一整天吃撑了的大波斯猫——奸刁叵测，爪子尽数收在天鹅绒鞘里。寡妇轻捷地登上自己那辆整洁的轻便四轮马车，驾着油光水滑的骏马，顺着坚硬的无雪道路驶去了，头昂得高高的。
+塞莉娜——还有毫不加掩饰地围观着的全体会众——确实瞧见了他是怎么摇头的。他整个身子似乎都拗在一个「不」字上——那颗好看的头颅，那副宽厚坚忍的肩膀，那两条裹在不合身的黑色礼拜天裤子里虬筋盘结的腿。他摇了摇头，拢起缰绳，赶车走了，撇下帕伦贝格寡妇当着高草原荷兰归正会全体会众的面受这一场公开的挫辱，只得搜罗起全身的虚劲硬撑场面。必须说，这份功夫她还真使得相当雍容。她转身走开时，那张团团的粉红脸盘平平静静；那双母牛似的大眼睛温温和和。塞莉娜放弃了粉红猪崽的比方，换成一只吃饱喝足的大波斯猫——奸刁叵测，爪子尽数收在天鹅绒鞘里。寡妇轻捷地登上自己那辆整洁的轻便四轮马车，驾着油光水滑的骏马，顺着坚硬的无雪道路驶去了，头昂得高高的。
 
 ===Original===
 “Well!” exclaimed Selina, feeling as though she had witnessed the first act of an exciting play. And breathed deeply. So, too, did the watching congregation, so that the widow could be said to have driven off in quite a gust.
@@ -1618,7 +1618,7 @@ Knowing well that the entire community was urging him toward this profitable mat
 The very first time that Pervus DeJong met Selina he had a chance to protect her. With such a start, the end was inevitable. Then, too, Selina had on the wine-coloured cashmere and was trying hard to keep the tears back in full view of the whole of High Prairie. Urged by Maartje (and rather fancying the idea) Selina had attended the great meeting and dance at Adam Ooms’s hall above the general store near the High Prairie station. Farmer families for miles around were there. The new church organ﻿—that time-hallowed pretext for sociability﻿—was the excuse for this gathering. There was a small admission charge. Adam Ooms had given them the hall. The three musicians were playing without fee. The women were to bring supper packed in boxes or baskets, these to be raffled off to the highest bidder whose privilege it then was to sup with the fair whose basket he had bought. Hot coffee could be had at so much the cup. All the proceeds were to be devoted to the organ. It was understood, of course, that there was to be no lively bidding against husbands. Each farm woman knew her own basket as she knew the countenance of her children, and each farmer, as that basket came up at auction, named a cautious sum which automatically made him the basket’s possessor. The larger freedom had not come to High Prairie in 1890. The baskets and boxes of the unwed women were to be the fought-for prizes. Maartje had packed her own basket at noon and had driven off at four with Klaas and the children. She was to serve on one of those bustling committees whose duties ranged from coffee making to dish washing. Klaas and Roelf were to be pressed into service. The pigtails would slide up and down the waxed floor of Ooms’s hall with other shrieking pigtails of the neighbourhood until the crowd began to arrive for the auction and supper. Jakob Hoogendunk would convey Selina to the festivities when his chores were done. Selina’s lunch basket was to be a separate and distinct affair, offered at auction with those of the Katrinas and Linas and Sophias of High Prairie. Not a little apprehensive, she was to pack this basket herself. Maartje, departing, had left copious but disjointed instructions.
 
 ===Chinese===
-珀维斯·德容头一回见到塞莉娜，就得了个保护她的机会。有这样一个开头，结局便注定了。何况那回塞莉娜正穿着那件酒红色开司米，正使足了劲把眼泪憋回去，而且是在高草原全体人马的眼皮子底下。是玛尔切撺掇她去的（她自己也有几分喜欢这主意）：高草原车站附近那家杂货铺楼上，亚当·奥姆斯（Adam Ooms）的厅堂里有一场大聚会兼舞会。方圆几英里的农家都到了。教堂新添的管风琴——那件年深日久、专供社交借用的名目——正是这次聚会的由头。入场收一点费。厅堂是亚当·奥姆斯捐的。三个乐师分文不取奏乐。女人们把晚饭装在盒子或篮子里带来，这些要拿出来竞卖，价高者得，谁买到哪位姑娘的篮子，谁便有福气同她共进晚餐。热咖啡论杯另算钱。全部收入都归到风琴名下。当然，大家心照不宣，跟人家做丈夫的不兴起劲地抬价。每个农妇认得自己的篮子，如同认得自己孩子的脸；每个农夫，轮到自家篮子上场，便报出一个谨慎的数目，顺理成章成了篮子的主人。更大程度的自由，在1890年还没有传到高草原。要争要抢的，是没出阁的姑娘们的篮子盒子。玛尔切晌午就把自己的篮子装好，四点钟带着克拉斯和孩子们先赶了过去。她要在那种忙忙乱乱的委员会里当差，职司从煮咖啡一路排到洗碗。克拉斯和鲁尔夫要被抓差。两个小辫子丫头要跟街坊四邻别的小辫子丫头一道，在奥姆斯厅堂打过蜡的地板上出溜出溜滑上滑下，直到竞卖和吃晚饭的人群开始进场。雅各布·胡根敦克做完牲口棚里的活计，就送塞莉娜去赴会。塞莉娜的午饭篮是单另的一件，要跟高草原的卡特里娜们、莉娜们、索菲娅们的一起竞卖。她不免有点儿提心吊胆，这只篮子得她亲手来装。玛尔切临走丢下一大堆颠三倒四的嘱咐。
+珀维斯·德容头一回见到塞莉娜，就得了个保护她的机会。有这样一个开头，结局便注定了。何况那回塞莉娜正穿着那件酒红色开司米，正使足了劲把眼泪憋回去，而且是在高草原全体人马的眼皮子底下。是玛尔切撺掇她去的（她自己也有几分喜欢这主意）：高草原车站附近那家杂货铺楼上，亚当·奥姆斯（Adam Ooms）的厅堂里有一场大聚会兼舞会。方圆几英里的农家都到了。教堂新添的管风琴——那件年深日久、专供社交借用的名目——正是这次聚会的由头。入场收一点费。厅堂是亚当·奥姆斯捐的。三个乐师分文不取奏乐。女人们把晚饭装在盒子或篮子里带来，这些要拿出来竞卖，价高者得，谁买到哪位姑娘的篮子，谁便有福气同她共进晚餐。热咖啡论杯另算钱。全部收入都归到风琴名下。当然，大家心照不宣，跟人家做丈夫的不兴起劲地抬价。每个农妇认得自己的篮子，如同认得自己孩子的脸；每个农夫，轮到自家篮子上场，便报出一个谨慎的数目，顺理成章成了篮子的主人。更大程度的自由，在1890年还没有传到高草原。要争要抢的，是没出阁的姑娘们的篮子盒子。玛尔切晌午就把自己的篮子装好，四点钟带着克拉斯和孩子们先赶了过去。她要在那种忙忙乱乱的委员会里当差，职司从煮咖啡一路排到洗碗。克拉斯和鲁尔夫要被抓差。两个小辫子丫头要跟街坊四邻别的小辫子丫头一道，在奥姆斯厅堂打过蜡的地板上出溜出溜滑上滑下，直到竞卖和吃晚饭的人群开始进场。雅各布·胡根敦克做完牲口棚里的活计，就送塞莉娜去赴会。塞莉娜的餐篮是单另的一件，要跟高草原的卡特里娜们、莉娜们、索菲娅们的一起竞卖。她不免有点儿提心吊胆，这只篮子得她亲手来装。玛尔切临走丢下一大堆颠三倒四的嘱咐。
 
 ===Original===
 “Ham﻿ ﻿… them big cookies in the crock﻿ ﻿… pickles﻿ ﻿… watch how you don’t spill﻿ ﻿… plum preserves﻿ ﻿…”
@@ -1792,7 +1792,7 @@ Adam Oom’s gavel (a wooden potato masher) crashed for silence. “Ladies!” [
 Look indeed. A great hamper, grown so plethoric that it could no longer wear its cover. Its contents bellied into a mound smoothly covered with a fine white cloth whose glistening surface proclaimed it damask. A Himalaya among hampers. You knew that under that snowy crust lay gold that was fowl done crisply, succulently; emeralds in the form of gherkins; rubies that melted into strawberry preserves; cakes frosted like diamonds; to say nothing of such semiprecious jewels as potato salad; cheeses; sour cream to be spread on rye bread and butter; coffee cakes; crullers.
 
 ===Chinese===
-可不是嘛，瞧吧。一只硕大无朋的提篮，塞得脑满肠肥，连盖子都合不拢了。内容物鼓成一座小山，上头平平整整苫一块细白桌布，布面亮泽莹然，自报家门：锦缎的货色。提篮中的喜马拉雅。你不用问也知道，那层雪白的地壳底下埋的是黄金——炸得酥脆多汁的禽肉；祖母液化身的小酸黄瓜；化作草莓酱的红宝石；糖霜莹亮如钻石的蛋糕；更不必说那些半宝石了：土豆沙拉，干酪，抹黄油黑麦面包的酸奶油，咖啡蛋糕，炸麻花。
+可不是嘛，瞧吧。一只硕大无朋的提篮，塞得脑满肠肥，连盖子都合不拢了。内容物鼓成一座小山，上头平平整整苫一块细白桌布，布面亮泽莹然，自报家门：锦缎的货色。提篮中的喜马拉雅。你不用问也知道，那层雪白的地壳底下埋的是黄金——炸得酥脆多汁的禽肉；祖母绿化身的小酸黄瓜；化作草莓酱的红宝石；糖霜莹亮如钻石的蛋糕；更不必说那些半宝石了：土豆沙拉，干酪，抹黄油黑麦面包的酸奶油，咖啡蛋糕，炸麻花。
 
 ===Original===
 Crash! “The Widow Paarlenberg’s basket, ladies﻿—*and* gents! The Widow Paarlenberg! I don’t know what’s in it. You don’t know what’s in it. We don’t have to know what’s in it. Who has eaten Widow Paarlenberg’s chicken once don’t have to know. Who has eaten Widow Paarlenberg’s cake once don’t have to know. What am I bid on Widow Paarlenberg’s basket! What am I bid! WhatmIbidwhatmIbidwhatmIbid!” [Crash!]
@@ -1996,7 +1996,7 @@ Art and human spitefulness struggled visibly for mastery in Adam Ooms’s face�
 “Five bits!” Barend DeRoo, of Low Prairie, in the lists. A strapping young Dutchman, the Brom Bones of the district. Aaltje Huff, in a fit of pique at his indifference, had married to spite him. Cornelia Vinke, belle of New Haarlem, was said to be languishing for love of him. He drove to the Haymarket with his load of produce and played cards all night on the wagon under the gas torches while the street girls of the neighbourhood assailed him in vain. Six feet three, his red face shone now like a harvest moon above the crowd. A merry, mischievous eye that laughed at Pervus DeJong and his dollar bid.
 
 ===Chinese===
-「一块六毛二分五！」巴伦德·德鲁（Barend DeRoo），低草原来的，入场应战。一条魁伟的荷兰青年汉子，本乡本土的布罗姆·博恩斯（Brom Bones）。阿尔特耶·赫夫（Aaltje Huff）赌气他无情，负气嫁了人来泄愤。新哈勒姆的美人儿科妮莉亚·芬克（Cornelia Vinke），据说正为他害相思。他赶上满车青菜去海马克特，整夜在瓦斯火把底下坐在马车上打牌，左近的站街姑娘们怎么撩也撩他不动。身高六英尺三，这会儿他那张红脸像一轮丰收的月亮，高高悬在人堆上头。一双快活促狭的眼睛，正笑话着珀维斯·德容和他那一块钱。
+「一块二毛五！」巴伦德·德鲁（Barend DeRoo），低草原来的，入场应战。一条魁伟的荷兰青年汉子，本乡本土的布罗姆·博恩斯（Brom Bones）。阿尔特耶·赫夫（Aaltje Huff）赌气他无情，负气嫁了人来泄愤。新哈勒姆的美人儿科妮莉亚·芬克（Cornelia Vinke），据说正为他害相思。他赶上满车青菜去海马克特，整夜在瓦斯火把底下坐在马车上打牌，左近的站街姑娘们怎么撩也撩他不动。身高六英尺三，这会儿他那张红脸像一轮丰收的月亮，高高悬在人堆上头。一双快活促狭的眼睛，正笑话着珀维斯·德容和他那一块钱。
 
 ===Original===
 “Dollar and a half!” A high clear voice﻿—a boy’s voice. Roelf.
@@ -2738,7 +2738,7 @@ Throughout the supper Selina had had thoughts which were so foolish and detached
 “Now I am married. I am Mrs. Pervus DeJong. That’s a pretty name. It would look quite distinguished on a calling card, very spidery and fine:
 
 ===Chinese===
-「如今我嫁人了。我是珀维斯·德容太太。这名字好听。印在名片上一定很气派，蛛丝一样的细花字：
+「如今我嫁人了。我是珀维斯·德容太太。这名字好听。印在名片上一定很气派，蛛丝一样的细花字：」
 
 ===Original===
 Mrs. Pervus DeJong
@@ -3003,7 +3003,7 @@ To Selina that seemed a shortsighted argument. But she was too newly married to 
 ===Original===
 The can of white paint and the brush actually did materialize. For weeks it was dangerous to sit, lean, or tread upon any paintable thing in the DeJong farmhouse without eliciting a cry of warning from Selina. She would actually have tried her hand at the outside of the house with a quart can and three-inch brush if Pervus hadn’t intervened. She hemmed dimity curtains, made slipcovers for the hideous parlour sofa and the ugliest of the chairs. Subscribed for a magazine called *House and Garden*. Together she and Roelf used to pore over this fascinating periodical. Terraces, lily-pools, leaded casements, cretonne, fireplaces, yew trees, pergolas, fountains﻿—they absorbed them all, exclaimed, admired, actually criticized. Selina was torn between an English cottage with timbered porch, bay window, stone flagging, and an Italian villa with a broad terrace on which she would stand in trailing white with a Russian wolfhound. If High Prairie had ever overheard one of these conversations between the farm woman who would always be a girl and the farm boy who had never been quite a child, it would have raised palms high in an “*Og heden!*” of horror. But High Prairie never heard, and wouldn’t have understood if it had. She did another strange thing: She placed the fine hand-carved oak chest Roelf had given her in a position so that her child should see it as soon as he opened his eyes in the morning. It was the most beautiful thing she possessed. She had, too, an incomplete set of old Dutch luster ware. It had belonged to Pervus’s mother, and to her mother before her. On Sunday nights Selina used this set for supper, though Pervus protested. And she always insisted that Dirk drink his milk out of one of the lovely jewel-like cups. Pervus thought this a piece of madness.
 ===Chinese===
-那一罐白漆和那把刷子，倒真置办来了。好几个礼拜里，在德容家的农舍，随便往哪件能刷之物上坐一坐、靠一靠、踩一踩，都免不了招来塞莉娜一声警告。若不是珀维斯拦着，她真能提着一夸脱的小漆罐、一柄三寸宽的刷子，试着给房子外墙也上一手。她给麻纱窗帘缝边，给客厅那张丑得吓人的沙发做套子，给最丑的几把椅子做椅套。订了一份名为《住宅与花园》（*House and Garden*）的杂志。她和鲁尔夫常常一起趴在这本迷人的刊物上一页页细看。露台、百合水池、铅条格窗、印花装饰布、壁炉、紫杉、藤架、喷泉——他们照单全收，啧啧惊叹，叹赏，居然还敢批评两句。塞莉娜左也为难，右也为难：一忽儿想要一座英式村舍，木构门廊、凸窗、石板铺地；一忽儿想要一座意大利别墅，带一片宽阔的露台，她好穿一身曳地的白裙立在台上，牵一条俄国猎狼犬。高草原若偷听到这些谈话——一个永远是姑娘的农妇和一个从来不大像个孩子的农家少年之间的谈话——准会高举双掌，惊骇欲绝地大叫一声「*Og heden!*（荷兰语：哎呀天哪！）」。可高草原从不曾听见；即便听见了，也不会懂。她还做了一桩怪事：她把鲁尔夫送她的那只雕工精美的橡木箱摆在一个位置上，好教孩子清晨一睁眼就能望见它。这是她拥有的最美的东西。她还收着一整套不全的老荷兰虹彩陶器，是珀维斯的母亲传下来的，再往上是他外祖母的。礼拜天晚上，塞莉娜便用这套陶器开晚饭，珀维斯还直嘟囔。她又总是执意要德克用那只可爱的、宝石似的杯子喝牛奶。珀维斯认为这简直是疯病发作。
+那一罐白漆和那把刷子，倒真置办来了。好几个礼拜里，在德容家的农舍，随便往哪件能刷之物上坐一坐、靠一靠、踩一踩，都免不了招来塞莉娜一声警告。若不是珀维斯拦着，她真能提着一夸脱的小漆罐、一柄三寸宽的刷子，试着给房子外墙也上一手。她给麻纱窗帘缝边，给客厅那张丑得吓人的沙发做套子，给最丑的几把椅子做椅套。订了一份名为《住宅与花园》（*House and Garden*）的杂志。她和鲁尔夫常常一起趴在这本迷人的刊物上一页页细看。露台、百合水池、铅条格窗、印花装饰布、壁炉、紫杉、藤架、喷泉——他们照单全收，啧啧惊叹，叹赏，居然还敢批评两句。塞莉娜左也为难，右也为难：一忽儿想要一座英式村舍，木构门廊、凸窗、石板铺地；一忽儿想要一座意大利别墅，带一片宽阔的露台，她好穿一身曳地的白裙立在台上，牵一条俄国猎狼犬。高草原若偷听到这些谈话——一个永远是姑娘的农妇和一个从来不大像个孩子的农家少年之间的谈话——准会高举双掌，惊骇欲绝地大叫一声「*Og heden!*（荷兰语：哎呀天哪！）」。可高草原从不曾听见；即便听见了，也不会懂。她还做了一桩怪事：她把鲁尔夫送她的那只雕工精美的橡木箱摆在一个位置上，好教孩子清晨一睁眼就能望见它。这是她拥有的最美的东西。她还收着一套不全的老荷兰虹彩陶器，是珀维斯的母亲传下来的，再往上是他外祖母的。礼拜天晚上，塞莉娜便用这套陶器开晚饭，珀维斯还直嘟囔。她又总是执意要德克用那只可爱的、宝石似的杯子喝牛奶。珀维斯认为这简直是疯病发作。
 
 ===Original===
 Selina was up daily at four. Dressing was a swift and mechanical covering of the body. Breakfast must be ready for Pervus and Jan when they came in from the barn. The house to clean, the chickens to tend, sewing, washing, ironing, cooking. She contrived ways of minimizing her steps, of lightening her labour. And she saw clearly how the little farm was mismanaged through lack of foresight, imagination, and﻿—she faced it squarely﻿—through stupidity. She was fond of this great, kindly, blundering, stubborn boy who was her husband. But she saw him with amazing clearness through the mists of her love. There was something prophetic about the way she began to absorb knowledge of the farm work, of vegetable culture, of marketing. Listening, seeing, she learned about soil, planting, weather, selling. The daily talk of the house and fields was of nothing else. About this little twenty-five-acre garden patch there was nothing of the majesty of the Iowa, Illinois, and Kansas grain farms, with their endless billows of wheat and corn, rye, alfalfa, and barley rolling away to the horizon. Everything was done in diminutive here. An acre of this. Two acres of that. A score of chickens. One cow. One horse. Two pigs. Here was all the drudgery of farm life with none of its bounteousness, fine sweep, or splendour. Selina sensed that every inch of soil should have been made to yield to the utmost. Yet there lay the west sixteen, useless during most of the year; reliable never. And there was no money to drain it or enrich it; no ready cash for the purchase of profitable neighbouring acreage. She did not know the term intensive farming, but this was what she meant. Artificial protection against the treacherous climate of the Great Lakes region was pitifully lacking in Pervus’s plans. Now it would be hot with the humid, withering, sticky heat of the district. The ground was teeming, smoking, and the green things seemed actually to be pushing their way out of the earth so that one could almost see them growing, as in some absurd optical illusion. Then, without warning, would come the icy Lake Michigan wind, nipping the tender shoots with fiendish fingers. There should have been hotbeds and coldframes, forcing-hills, hand-boxes. There were almost none.
@@ -3365,7 +3365,7 @@ He shook his head in slow Dutch opposition.
 ===Original===
 In the end she had her way, partly because Pervus was too occupied with his own endless work to oppose her; and partly because he was, in his undemonstrative way, still in love with his vivacious, nimble-witted, high-spirited wife, though to her frantic goadings and proddings he was as phlegmatically oblivious as an elephant to a pin prick. Year in, year out, he maintained his slow-plodding gait, content to do as his father had done before him; content to let the rest of High Prairie pass him on the road. He rarely showed temper. Selina often wished he would. Sometimes, in a sort of hysteria of hopelessness, she would rush at him, ruffle up his thick coarse hair, now beginning to be threaded with gray; shake his great impassive shoulders.
 ===Chinese===
-到头来她还是遂了愿，一半因为珀维斯自家没完没了的活计缠身，腾不出手来拦她；一半因为以他不露声色的方式，他仍旧爱着他这个活泼鲜灵、脑子伶俐、意气飞扬的妻子——虽说她连催带戳、急得发疯，他却浑然不觉，淡定得像大象挨了根针扎。年复一年，他保持着他那迟缓沉拖的步子，满足于照他父亲的老法子行事；满足于让高草原其余的人在路上一个个超过去。他难得动怒。塞莉娜倒常常巴望他动怒。有时，在一种绝望之极的癔症里，她会朝他扑过去，揉乱他一头浓密的粗发——那头发已开始夹起白丝了；摇撼他副宽阔而无动于衷的肩膀。
+到头来她还是遂了愿，一半因为珀维斯自家没完没了的活计缠身，腾不出手来拦她；一半因为以他不露声色的方式，他仍旧爱着他这个活泼鲜灵、脑子伶俐、意气飞扬的妻子——虽说她连催带戳、急得发疯，他却浑然不觉，淡定得像大象挨了根针扎。年复一年，他保持着他那迟缓沉拖的步子，满足于照他父亲的老法子行事；满足于让高草原其余的人在路上一个个超过去。他难得动怒。塞莉娜倒常常巴望他动怒。有时，在一种绝望之极的癔症里，她会朝他扑过去，揉乱他一头浓密的粗发——那头发已开始夹起白丝了；摇撼他那副宽阔而无动于衷的肩膀。
 
 ===Original===
 “Pervus! Pervus! if you’d only get mad﻿—real mad! Fly into a rage. Break things! Beat me! Sell the farm! Run away!” She didn’t mean it, of course. It was the vital and constructive force in her resenting his apathy, his acceptance of things as they were.
@@ -3485,7 +3485,7 @@ Selina’s heart was an engine pumping terror, hate, agony through her veins. Ha
 ===Original===
 “Oh, I did. It is. It could be. It﻿—Oh, what’s the use of talking like that now! Look at him! Don’t, Sobig! Don’t, baby. How hot his head is! Listen! Is that Jan with the doctor? No. No, it isn’t. Mustard plasters. Are you sure that’s the right thing?”
 ===Chinese===
-「哦，我是说过。它是。它本可以是的。它——哦，这会儿说这些还有什么用！看看他！别这样，「这么大」！别这样，宝贝。他脑袋多烫啊！听！是扬带着大夫回来了吗？不。不，不是。芥末膏。你敢肯定那东西对症吗？」
+「哦，我是说过。它是。它本可以是的。它——哦，这会儿说这些还有什么用！看看他！别这样，『这么大』！别这样，宝贝。他脑袋多烫啊！听！是扬带着大夫回来了吗？不。不，不是。芥末膏。你敢肯定那东西对症吗？」
 
 ===Original===
 It was before the day of the omnipresent farmhouse telephone and the farmhouse Ford. Jan’s trip to High Prairie village for the doctor and back to the farm meant a delay of hours. But within two days the boy was again about, rather pale, but otherwise seeming none the worse for his experience.
@@ -3767,7 +3767,7 @@ That sobered her. “Oh, nothing, Sobig. I didn’t know I was laughing. I was j
 ===Original===
 “Nothing. Mother said it was nothing.”
 ===Chinese===
-「没什么。我母亲当年就说，这没什么。」
+「没什么。妈妈说了，没什么。」
 
 ===Original===
 “Wisht I’d brought my slingshot.” The yellowhammer was perched on the fence by the roadside not ten feet away.
@@ -3882,7 +3882,7 @@ A pretended start, notable for its bad acting. “Oh, is it you, Mrs. DeJong! S
 ===Original===
 Women’s eyes, hostile, cold, peering.
 ===Chinese===
-女人们的眼睛，怀着的，冷冷的，窥探着。
+女人们的眼睛，怀着敌意的，冷冷的，窥探着。
 
 ===Original===
 Five o’clock. Six. The boy climbed over the wheel, filled a tin pail with water at a farmhouse well. They ate and drank as they rode along, for there was no time to lose. Bread and meat and pickles and pie. There were vegetables in the wagon, ripe for eating. There were other varieties that Selina might have cooked at home in preparation for this meal﻿—German celery root boiled tender and soaked in vinegar; red beets, pickled; onions; coleslaw; beans. They would have regarded these with an apathetic eye all too familiar with the sight of them. Selina knew now why the Pools’ table, in her schoolteacher days, had been so lacking in the green stuff she had craved. The thought of cooking the spinach which she had planted, weeded, spaded, tended, picked, washed, bunched, filled her with a nausea of distaste such as she might have experienced at the contemplation of cannibalism.
@@ -3957,7 +3957,7 @@ She drove along in the dark, a dowdy farm woman in shapeless garments; just a bu
 ===Original===
 “My father was wrong. He said that life was a great adventure﻿—a fine show. He said the more things that happen to you the richer you are, even if they’re not pleasant things. That’s living, he said. No matter what happens to you, good or bad, it’s just so much﻿—what was that word he used?﻿—so much﻿—oh, yes﻿—‘velvet.’ Just so much velvet. Well, it isn’t true. He had brains, and charm, and knowledge and he died in a gambling house, shot while looking on at someone else who was to have been killed.﻿ ﻿… Now we’re on the cobblestones. Will Dirk wake up? My little So Big.﻿ ﻿… No, he’s asleep. Asleep on a pile of potato sacks because his mother thought that life was a grand adventure﻿—a fine show﻿—and that you took it as it came. A lie! I’ve taken it as it came and made the best of it. That isn’t the way. You take the best, and make the most of it﻿ ﻿… Thirty-fifth Street, that was. Another hour and a half to reach the Haymarket.﻿ ﻿… I’m not afraid. After all, you just sell your vegetables for what you can get.﻿ ﻿… Well, it’s going to be different with him. I mustn’t call him Sobig any more. He doesn’t like it. Dirk. That’s a fine name. Dirk DeJong.﻿ ﻿… No drifting along for him. I’ll see that he starts with a plan, and follows it. He’ll have every chance. Every chance. Too late for me, now, but he’ll be different.﻿ ﻿… Twenty-second Street﻿ ﻿… Twelfth﻿ ﻿… Look at all the people!﻿ ﻿… I’m enjoying this. No use denying it. I’m enjoying this. Just as I enjoyed driving along with Klaas Pool that evening, years and years ago. Scared, but enjoying it. Perhaps I oughtn’t to be﻿—but that’s hypocritical and sneaking. Why not, if I really do enjoy it! I’ll wake him.﻿ ﻿… Dirk! Dirk, we’re almost there. Look at all the people, and the lights. We’re almost there.”
 ===Chinese===
-我父亲错了。他说人生是一场盛大的奇遇——一出好戏。他说临到你头上的事越多，你就越富有，哪怕不是愉快的事。这才叫活着，他说。不管临到你头上的是什么，好的坏的，都不过是那么些——他用的那个词是什么来着？——那么些——哦，对了——『白饶的外快』。不过是那么些白饶的外快。哼，这不是真的。他有头脑，有魅力，有见识，却死在一家赌场里，在旁观看时挨了枪——原本要杀的是另一个人。……这会儿上鹅卵石路了。德克会不会醒？我的小「这—么大」。……不，他睡着呢。睡在一堆土豆袋上，就因为他母亲当年以为人生是一场盛大的奇遇——一出好戏——以为来什么便受什么。谎话！我就是来什么受什么，还事事都往好里撑。那不是路子。要挑最好的拿，再把它使到尽……刚过去的是三十五街。到海马克特还有一个半钟头。……我不怕。说到底，蔬菜嘛，能卖几个钱就卖几个钱。……哼，到他这儿，一切都要换个样。我不能再叫他『这么大』了。他不喜欢。德克。这名字好听。德克·德容。……他可不能再这样随波逐流地漂。我要让他带着一套章法起步，并且贯彻到底。他要得到每一个机会。每一个机会。如今我这边是迟了，可他会不一样。……二十二街……十二街……瞧这一街的人！……我这是在乐呢。赖也没用。我这是在乐呢。就像多少多少年前那个傍晚，我坐在克拉斯·普尔的车上，一路乐着一样。怕，可还是乐。兴许我不该乐——可那是假惺惺，是偷偷摸摸。真乐，为什么不能乐！我去叫醒他。……德克！德克，咱们快到了。瞧这一街的人，这一街的灯。咱们快到了。
+「我父亲错了。他说人生是一场盛大的奇遇——一出好戏。他说临到你头上的事越多，你就越富有，哪怕不是愉快的事。这才叫活着，他说。不管临到你头上的是什么，好的坏的，都不过是那么些——他用的那个词是什么来着？——那么些——哦，对了——『白饶的外快』。不过是那么些白饶的外快。哼，这不是真的。他有头脑，有魅力，有见识，却死在一家赌场里，在旁观看时挨了枪——原本要杀的是另一个人。……这会儿上鹅卵石路了。德克会不会醒？我的小『这—么大』。……不，他睡着呢。睡在一堆土豆袋上，就因为他母亲当年以为人生是一场盛大的奇遇——一出好戏——以为来什么便受什么。谎话！我就是来什么受什么，还事事都往好里撑。那不是路子。要挑最好的拿，再把它使到尽……刚过去的是三十五街。到海马克特还有一个半钟头。……我不怕。说到底，蔬菜嘛，能卖几个钱就卖几个钱。……哼，到他这儿，一切都要换个样。我不能再叫他『这么大』了。他不喜欢。德克。这名字好听。德克·德容。……他可不能再这样随波逐流地漂。我要让他带着一套章法起步，并且贯彻到底。他要得到每一个机会。每一个机会。如今我这边是迟了，可他会不一样。……二十二街……十二街……瞧这一街的人！……我这是在乐呢。赖也没用。我这是在乐呢。就像多少多少年前那个傍晚，我坐在克拉斯·普尔的车上，一路乐着一样。怕，可还是乐。兴许我不该乐——可那是假惺惺，是偷偷摸摸。真乐，为什么不能乐！我去叫醒他。……德克！德克，咱们快到了。瞧这一街的人，这一街的灯。咱们快到了。」
 
 ===Original===
 The boy awoke, raised himself from his bed of sacking, looked about, blinked, sank back again and curled into a ball. “Don’t want to see the lights﻿ ﻿… people﻿ ﻿…”
@@ -4192,7 +4192,7 @@ The boy lay down, wriggling, laughing. “Like gypsies. Ain’t it, Mom?”
 ===Original===
 “ ‘Isn’t it,’ Dirk﻿—not ‘ain’t it.’ ” The school teacher.
 ===Chinese===
-「要说 isn’t it，德克——不是 ain’t it。」女教师的口气又冒出来了。
+「要说『isn’t it』（是吧），德克——不是『ain’t it』（不是嘛）。」女教师的口气又冒出来了。
 
 ===Original===
 She lay down beside him. The boy seemed terribly wide awake. “I liked the Mabel one best, didn’t you? She was the nicest, h’m?”
@@ -4390,7 +4390,7 @@ By nine o’clock trading began to fall off. In a panic Selina realized that the
 ===Original===
 “To another street, Sobig﻿—”
 ===Chinese===
-「去另一条街，这么大——」
+「去另一条街，『这么大』——」
 
 ===Original===
 “Dirk!”
@@ -4520,7 +4520,7 @@ As she gathered up the reins he stood again in his doorway, cool, remote, his un
 ===Original===
 The sun was very hot. She took the boy’s hat off, passed her tender work-calloused hand over the damp hair that clung to his forehead. “It’s been fun, hasn’t it?” she said. “Like an adventure. Look at all the kind people we’ve met. Mr. Spanknoebel, and Mr. Talcott﻿—”
 ===Chinese===
-太阳很毒。她摘下孩子的帽子，用她那双做活了生茧却依然温柔的手，抚过他黏在前额上的湿头发。「这一路挺好玩儿的，是不是？」她说。「像一场探险。瞧咱们一路遇见的这些好人。斯潘克诺贝尔先生，还有塔尔科特先生——」
+太阳很毒。她摘下孩子的帽子，用她那双做活生茧却依然温柔的手，抚过他黏在前额上的湿头发。「这一路挺好玩儿的，是不是？」她说。「像一场探险。瞧咱们一路遇见的这些好人。斯潘克诺贝尔先生，还有塔尔科特先生——」
 
 ===Original===
 “And Mabel.”
@@ -4575,7 +4575,7 @@ Prairie Avenue at last, turning in at Sixteenth Street. It was like calm after a
 ===Original===
 There were groceries near Eighteenth, and at the other cross-streets﻿—Twenty-second, Twenty-sixth, Thirty-first, Thirty-fifth. They were passing the great stone houses of Prairie Avenue of the ’90s. Turrets and towers, cornices and cupolas, humpbacked conservatories, porte-cochères, bow windows﻿—here lived Chicago’s rich that had made their riches in pork and wheat and dry goods; the selling of necessities to a city that clamoured for them.
 ===Chinese===
-十八街左近有几家杂货铺，其余各条横街上也有一——二十二街、二十六街、三十一街、三十五街。他们正走过九十年代草原大道的那些石头大宅。角楼与塔楼，飞檐与穹顶，驼了背的暖房，通车门廊，凸肚窗——芝加哥的有钱人住在这儿，他们的钱财置在猪肉、麦子和干货上；置在把日用品卖给一座为它们嚷破了口的城市上。
+十八街左近有几家杂货铺，其余各条横街上也都有——二十二街、二十六街、三十一街、三十五街。他们正走过九十年代草原大道的那些石头大宅。角楼与塔楼，飞檐与穹顶，驼了背的暖房，通车门廊，凸肚窗——芝加哥的有钱人住在这儿，他们的钱财置在猪肉、麦子和干货上；置在把日用品卖给一座为它们嚷破了口的城市上。
 
 ===Original===
 “Just like me,” Selina thought, humorously. Then another thought came to her. Her vegetables, canvas covered, were fresher than those in the nearby markets. Why not try to sell some of them here, in these big houses? In an hour she might earn a few dollars this way at retail prices slightly less than those asked by the grocers of the neighbourhood.
@@ -4585,7 +4585,7 @@ There were groceries near Eighteenth, and at the other cross-streets﻿—Twenty
 ===Original===
 She stopped her wagon in the middle of the block on Twenty-fourth Street. Agilely she stepped down the wheel, gave the reins to Dirk. The horses were no more minded to run than the wooden steeds on a carrousel. She filled a large market basket with the finest and freshest of her stock and with this on her arm looked up a moment at the house in front of which she had stopped. It was a four-story brownstone, with a hideous high stoop. Beneath the steps were a little vestibule and a door that was the tradesmen’s entrance. The kitchen entrance, she knew, was by way of the alley at the back, but this she would not take. Across the sidewalk, down a little flight of stone steps, into the vestibule under the porch. She looked at the bell﻿—a brass knob. You pulled it out, shoved it in, and there sounded a jangling down the dim hallway beyond. Simple enough. Her hand was on the bell. “Pull it!” said the desperate Selina. “I can’t! I can’t!” cried all the prim dim Vermont Peakes, in chorus. “All right. Starve to death and let them take the farm and Dirk, then.”
 ===Chinese===
-她在二十四街那段街的中段停了车。她手脚轻捷地顺着车轮跳下来，把缰绳交给德克。这两匹马要跑的意思，比旋转木马上的木头马多不出一丝一毫。她挑车上最好最新鲜的菜装满一只大提篮，挎在臂弯，抬眼端详了一忽儿她停在这座宅子。这是一座四层楼的褐石宅子，带一道丑得扎眼的高门阶。门阶底下有一小间门厅和一扇门，那是送货人进出的入口。厨房的门，她知道，得绕后头小巷进去，可她偏不走那个。横过人行道，走下一小截石阶，进了廊子底下的小门厅。她端详那只门铃——一个黄铜旋钮。你把它拔出来，再推进去，昏暗的门厅深处便叮零零响起一串。够简单的了。她的手已经搭上铃钮。「拉呀！」走投无路的塞莉娜说。「我不敢！我不敢！」那一族拘谨黯淡的佛蒙特皮克家（Vermont Peakes），齐声喊道。「那好。那就饿死去，让他们把农庄收走，把德克也收走，拉倒。」
+她在二十四街那段街的中段停了车。她手脚轻捷地顺着车轮跳下来，把缰绳交给德克。这两匹马要跑的意思，比旋转木马上的木头马多不出一丝一毫。她挑车上最好最新鲜的菜装满一只大提篮，挎在臂弯，抬眼端详了一忽儿她停在门前的这座宅子。这是一座四层楼的褐石宅子，带一道丑得扎眼的高门阶。门阶底下有一小间门厅和一扇门，那是送货人进出的入口。厨房的门，她知道，得绕后头小巷进去，可她偏不走那个。横过人行道，走下一小截石阶，进了廊子底下的小门厅。她端详那只门铃——一个黄铜旋钮。你把它拔出来，再推进去，昏暗的门厅深处便叮零零响起一串。够简单的了。她的手已经搭上铃钮。「拉呀！」走投无路的塞莉娜说。「我不敢！我不敢！」那一族拘谨黯淡的佛蒙特皮克家（Vermont Peakes），齐声喊道。「那好。那就饿死去，让他们把农庄收走，把德克也收走，拉倒。」
 
 ===Original===
 At that she pulled the knob hard. Jangle went the bell in the hall. Again. Again.
@@ -4926,7 +4926,7 @@ August Hempel laughed good humouredly. “That can be, Selina. That can be.” H
 ===Original===
 “You want to drain and tile. Plant high-grade stuff. You got to have a man on the place that knows what’s what, not this Rip Van Winkle we saw in the cabbage field. New horses. A wagon.” His eyes narrowed speculatively. Shrewd wrinkles radiated from their corners. “I betcha we’ll see the day when you truck farmers will run into town with your stuff in big automobile wagons that will get you there in under an hour. It’s bound to come. The horse is doomed, that’s chust what.” Then, abruptly, “I will get you the horses, a bargain, at the yards.” He took out a long flat check book. He began writing in it with a pen that he took from his pocket﻿—some sort of marvellous pen that seemed already filled with ink and that you unscrewed at the top and then screwed at the bottom. He squinted through his cigar smoke, the check book propped on his knee. He tore off the check with a clean rip. “For a starter,” he said. He held it out to Selina.
 ===Chinese===
-「你要排水，要铺瓦管。种上等货色。庄上得有个懂行的把式，不是咱们在卷心菜地里见着的那位瑞普·凡·温克尔。要添新马。要一辆车。」他的眼睛盘算着眯细了，眼角绽开一圈圈精明的皱纹。「我敢保，早晚有那一天，你们这些种菜的开着大汽车车，满载着货进城，不出一个钟头就到了。这一天躲不掉。马是命里注定了要完的，就是这么回事（chust，just 的德裔念法）。」跟着，话锋一转：「马我去替你置办，捡个便宜，场子里就有。」他掏出一本窄长的支票簿，又从口袋里摸出一支笔，就着簿子写起来——一种了不得的笔，仿佛肚里早灌好了墨水，顶上一拧便开、底下一拧便紧的那种。他眯缝着眼，隔着雪茄的烟雾看人，支票簿支在膝头。嚓的一声脆响，他把支票撕了下来。「先拿去起个头，」他说。说着递给塞莉娜。
+「你要排水，要铺瓦管。种上等货色。庄上得有个懂行的把式，不是咱们在卷心菜地里见着的那位瑞普·凡·温克尔。要添新马。要一辆车。」他的眼睛盘算着眯细了，眼角绽开一圈圈精明的皱纹。「我敢保，早晚有那一天，你们这些种菜的开着大汽车，满载着货进城，不出一个钟头就到了。这一天躲不掉。马是命里注定了要完的，就是这么回事（chust，just 的德裔念法）。」跟着，话锋一转：「马我去替你置办，捡个便宜，场子里就有。」他掏出一本窄长的支票簿，又从口袋里摸出一支笔，就着簿子写起来——一种了不得的笔，仿佛肚里早灌好了墨水，顶上一拧便开、底下一拧便紧的那种。他眯缝着眼，隔着雪茄的烟雾看人，支票簿支在膝头。嚓的一声脆响，他把支票撕了下来。「先拿去起个头，」他说。说着递给塞莉娜。
 ===Original===
 “There now!” exclaimed Julie, in triumphant satisfaction. That was more like it. Doing something.
 ===Chinese===
@@ -4966,7 +4966,7 @@ But﻿—“No,” Selina insisted. “Interest.”
 ===Original===
 Ten years later he was actually the controlling power in the Yards & Rangers’ Bank. And Selina had that original I.O.U. with its “Paid In Full. Aug Hempel,” carefully tucked away in the carved oak chest together with other keepsakes that she foolishly treasured﻿—ridiculous scraps that no one but she would have understood or valued﻿—a small school slate such as little children use (the one on which she had taught Pervus to figure and parse); a dried bunch of trilliums; a bustled and panniered wine-red cashmere dress, absurdly old-fashioned; a letter telling about the Infanta Eulalie of Spain, and signed Julie Hempel Arnold; a pair of men’s old side-boots with mud caked on them; a crude sketch, almost obliterated now, done on a torn scrap of brown paper and showing the Haymarket with the wagons vegetable-laden and the men gathered beneath the street-flares, and the patient farm horses﻿—Roelf’s childish sketch.
 ===Chinese===
-十年之后，他当真成了场栏与牧人银行（Yards & Rangers’ Bank）说一不二的掌权人。而塞莉娜把那张原始借据——上面添着「全数收讫。奥格·亨佩尔」——仔细收在雕花橡木箱里，同其他一些她痴心珍藏的念物放在一处——除她之外，谁也不懂、谁也不当玩意儿的一些可笑零碎——一块小孩子写字用的石板（她当年就在上面教珀维斯演算、析句）；一束干透了的延龄草；一条垫腰撑臀、酒红色的开司米裙，式样老得近乎可笑；一封信，讲西班牙欧拉利娅公主的事，落款朱莉·亨佩尔·阿诺德；一双男人的旧偏扣靴，泥块还硬结在上头；一幅粗拙的素描，如今几乎磨得看不清了，画在一片撕破的牛皮纸上——海马克特，满载菜蔬的马车，聚在街灯焰火底下的汉子们，还有那些任劳任怨的农家马——罗尔夫幼年时的手笔。
+十年之后，他当真成了场栏与牧人银行（Yards & Rangers’ Bank）说一不二的掌权人。而塞莉娜把那张原始借据——上面添着「全数收讫。奥格·亨佩尔」——仔细收在雕花橡木箱里，同其他一些她痴心珍藏的念物放在一处——除她之外，谁也不懂、谁也不当玩意儿的一些可笑零碎——一块小孩子写字用的石板（她当年就在上面教珀维斯演算、析句）；一束干透了的延龄草；一条垫腰撑臀、酒红色的开司米裙，式样老得近乎可笑；一封信，讲西班牙欧拉利娅公主的事，落款朱莉·亨佩尔·阿诺德；一双男人的旧偏扣靴，泥块还硬结在上头；一幅粗拙的素描，如今几乎磨得看不清了，画在一片撕破的牛皮纸上——海马克特，满载菜蔬的马车，聚在街灯焰火底下的汉子们，还有那些任劳任怨的农家马——鲁尔夫幼年时的手笔。
 ===Original===
 Among this rubbish she rummaged periodically in the years that followed. Indeed, twenty years later Dirk, coming upon her smoothing out the wrinkled yellow creases of the I.O.U. or shaking the camphor-laden folds of the wine-red cashmere, would say, “At it again! What a sentimental generation yours was, Mother. Pressed flowers! They went out with the attic, didn’t they? If the house caught fire you’d probably run for the junk in that chest. It isn’t worth two cents, the lot of it.”
 ===Chinese===
@@ -4982,7 +4982,7 @@ Among this rubbish she rummaged periodically in the years that followed. Indeed,
 ===Original===
 “No, but here’s one by Pool﻿—Roelf Pool﻿—signed. At a sale in New York last week one of his sketches﻿—not a finished thing at all﻿—just a rough drawing that he’d made of some figures in a group that went into the Doughboy statue﻿—brought one thous﻿—”
 ===Chinese===
-「没有，可这儿有一幅普尔的——罗尔夫·普尔——署了名的。上礼拜纽约一场拍卖，他的一幅素描——压根算不得完成之作——不过是给一座群像里几个人物起的稿子，后来那座群像做进了步兵雕像（Doughboy）——拍出了一千——」
+「没有，可这儿有一幅普尔的——鲁尔夫·普尔——署了名的。上礼拜纽约一场拍卖，他的一幅素描——压根算不得完成之作——不过是给一座群像里几个人物起的稿子，后来那座群像做进了步兵雕像（Doughboy）——拍出了一千——」
 ===Original===
 “Oh, well, that﻿—yes. But the rest of the stuff you’ve got there﻿—funny how people will treasure old stuff like that. Useless stuff. It isn’t even beautiful.”
 ===Chinese===
@@ -5100,7 +5100,7 @@ She tried now to explain the meaning of the figure Roelf had moulded so masterfu
 “What *dom* talk!” interrupted the late widow. “A river can’t see. Anybody knows that.”
 
 ===Chinese===
-「这是什么*dom*（荷兰语：傻）话！」新近守寡的普尔老太太打断她。「河又不会看。谁不知道这个。」
+「这是什么*dom*（荷兰语：傻）话！」昔日的帕伦贝格寡妇打断她。「河又不会看。谁不知道这个。」
 
 ===Original===
 At seventeen Dirk and Selina talked of the year to come. He was going to a university. But to what university? And what did he want to study? We-e-ll, hard to say. Kind of a general course, wasn’t there? Some languages﻿—little French or something﻿—and political economy, and some literature and maybe history.
@@ -5652,7 +5652,7 @@ He didn’t think he’d be home next week. One of the fellows he’d met at the
 “That’ll be lovely!” Selina exclaimed, after an almost unnoticeable moment of silence﻿—silence with panic in it. “I’ll try not to fuss and be worried like an old hen every minute of the time I think you’re on the water.﻿ ﻿… Now do go on, Sobig. First fruit with mayonnaise, h’m? What kind of soup?”
 
 ===Chinese===
-「那太好了！」塞莉娜叫道，此前有一段几乎察觉不到的沉默——藏着恐慌的沉默。「我会尽量不咋咋呼呼，不学老母鸡，一想到你在水上就一分钟一揪心。……接着讲呀，「这么大」。先上的水果浇蛋黄酱，嗯？汤是什么汤？」
+「那太好了！」塞莉娜叫道，此前有一段几乎察觉不到的沉默——藏着恐慌的沉默。「我会尽量不咋咋呼呼，不学老母鸡，一想到你在水上就一分钟一揪心。……接着讲呀，『这么大』。先上的水果浇蛋黄酱，嗯？汤是什么汤？」
 
 ===Original===
 He was not a naturally talkative person. There was nothing surly about his silence. It was a taciturn streak inherited from his Dutch ancestry. This time, though, he was more voluble than usual. “Paula﻿ ﻿…” came again and again into his conversation. “Paula﻿ ﻿… Paula﻿ ﻿…” and again “… Paula.” He did not seem conscious of the repetition, but Selina’s quick ear caught it.
@@ -5706,7 +5706,7 @@ He looked at his mother’s hands that were busy with some sewing. The stuff on 
 She put down her work hastily, yet quietly, so that the sudden rush of happy grateful tears in her eyes should not sully the pink satin ribbon. She was flushed, like a girl. “Do you, Sobig?” she said.
 
 ===Chinese===
-她赶忙放下针线，却放得轻轻的，生怕眼里猛然涌上的、快乐感激的泪珠弄脏了那截粉红缎带。她脸红了，像个小姑娘。「是吗，「这么大」？」她说。
+她赶忙放下针线，却放得轻轻的，生怕眼里猛然涌上的、快乐感激的泪珠弄脏了那截粉红缎带。她脸红了，像个小姑娘。「是吗，『这么大』？」她说。
 
 ===Original===
 After a moment she took up her sewing again. Her face looked young, eager, fresh, like the face of the girl who had found cabbages so beautiful that night when she bounced along the rutty Halsted road with Klaas Pool, many years ago. It came into her face, that look, when she was happy, exhilarated, excited. That was why those who loved her and brought that look into her face thought her beautiful, while those who did not love her never saw the look and consequently considered her a plain woman.
@@ -5862,7 +5862,7 @@ She took off the felt hat and tossed it over to the old couch by the window; smo
 “You know, Sobig, this is what they call a paying farm﻿—as vegetable farms go. We’re out of debt, the land’s in good shape, the crop promises well if we don’t have another rainy cold spring like last year’s. But no truck garden is going to make its owner rich these days, with labour so high and the market what it is, and the expense of hauling and all. Any truck farmer who comes out even thinks he’s come out ahead.”
 
 ===Chinese===
-「你是知道的，「这么大」，咱们这农场，人家管它叫赚钱的农场——在菜园行里来说。咱们的债还清了，地力养得好，只要别再碰上去年那样阴雨寒冷的春天，收成有望。可如今工钱这么贵，行市又是那样，加上运货的花销种种，哪个菜园也发不了财。做菜农的能不亏本，就觉得自己是赚了。」
+「你是知道的，『这么大』，咱们这农场，人家管它叫赚钱的农场——在菜园行里来说。咱们的债还清了，地力养得好，只要别再碰上去年那样阴雨寒冷的春天，收成有望。可如今工钱这么贵，行市又是那样，加上运货的花销种种，哪个菜园也发不了财。做菜农的能不亏本，就觉得自己是赚了。」
 
 ===Original===
 “I know it.” Rather miserably.
@@ -5904,7 +5904,7 @@ Selina laughed, flushed a little.
 The following autumn saw him a student of architecture at Cornell. He worked hard, studied even during his vacations. He would come home to the heat and humidity of the Illinois summers and spend hours each day in his own room that he had fitted up with a long work table and a drawing board. His T-square was at hand; two triangles﻿—a 45 and a 60; his compass; a pair of dividers. Selina sometimes stood behind him watching him as he carefully worked on the tracing paper. His contempt for the local architecture was now complete. Especially did he hold forth on the subject of the apartment-houses that were mushrooming on every street in Chicago from Hyde Park on the south to Evanston on the north. Chicago was very elegant in speaking of these; never called them “flats”; always apartments. In front of each of these (there were usually six to a building), was stuck a little glass-enclosed cubicle known as a sun-parlour. In these (sometimes you heard them spoken of, grandly, as solariums) Chicago dwellers took refuge from the leaden skies, the heavy lake atmosphere, the gray mist and fog and smoke that so frequently swathed the city in gloom. They were done in yellow or rose cretonnes. Silk lamp shades glowed therein, and flower-laden boxes. In these frank little boxes Chicago read its paper, sewed, played bridge, even ate its breakfast. It never pulled down the shades.
 
 ===Chinese===
-第二年秋天，他进了康奈尔学建筑。他功课拼命，连假期也用功。伊利诺伊的夏天又热又潮，他回了家，每天在自己房里一待几个钟头——屋里备了一张长工作台和一块绘图板。丁字尺在手边；两块三角板——一块 45 度的，一块 60 度的；圆规；一副分规。塞莉娜有时站在他身后，看他小心翼翼地在描图纸上画。他对本地建筑的鄙夷如今臻于完备。他尤其爱就公寓楼大发议论——那种楼在芝加哥条条街上雨后春笋般冒出来，南起城南的海德公园，北到城北的埃文斯顿。芝加哥人说起这些楼来口气十分文雅；从不叫它们「flats（普通楼房套间）」，一律称 apartments（公寓）。每套公寓（一栋楼通常六套）前面，都戳着一个玻璃小隔间，名曰日光廊。芝加哥的住户们躲进这里，躲避铅灰色的天、湖上湿重的空气、还有那常常把全城裹进阴晦里去的灰雾与烟。小间里张的是黄色或玫瑰色的印花装饰布。绸灯罩在里面发亮，还有鲜花满栽的箱子。芝加哥就在这些坦坦荡荡的小玻璃匣子里读报、做针线、打桥牌，甚至吃早饭。窗帘是从来不拉的。
+第二年秋天，他进了康奈尔学建筑。他功课拼命，连假期也用功。伊利诺伊的夏天又热又潮，他回了家，每天在自己房里一待几个钟头——屋里备了一张长工作台和一块绘图板。丁字尺在手边；两块三角板——一块 45 度的，一块 60 度的；圆规；一副分规。塞莉娜有时站在他身后，看他小心翼翼地在描图纸上画。他对本地建筑的鄙夷如今臻于完备。他尤其爱就公寓楼大发议论——那种楼在芝加哥条条街上雨后春笋般冒出来，南起城南的海德公园，北到城北的埃文斯顿。芝加哥人说起这些楼来口气十分文雅；从不叫它们「套间」（flats），一律称「公寓」（apartments）。每套公寓（一栋楼通常六套）前面，都戳着一个玻璃小隔间，名曰日光廊。芝加哥的住户们躲进这里（有时也能听见人们郑重其事地称它们为「日光室」〔solariums〕），躲避铅灰色的天、湖上湿重的空气、还有那常常把全城裹进阴晦里去的灰雾与烟。小间里张的是黄色或玫瑰色的印花装饰布。绸灯罩在里面发亮，还有鲜花满栽的箱子。芝加哥就在这些坦坦荡荡的小玻璃匣子里读报、做针线、打桥牌，甚至吃早饭。窗帘是从来不拉的。
 
 ===Original===
 “Terrible!” Dirk fumed. “Not only are they hideous in themselves, stuck on the front of those houses like three pairs of spectacles; but the lack of decent privacy! They do everything but bathe in ’em. Have they never heard the advice given people who live in glass houses!”
@@ -6216,7 +6216,7 @@ Dirk had not seen her in months. She telephoned him unexpectedly one Friday afte
 “Oh, good enough. There’s very little building going on, you know.”
 
 ===Chinese===
-「哦，还过得去。眼下载不了多少房子，你知道的。」
+「哦，还过得去。眼下盖不了多少房子，你知道的。」
 
 ===Original===
 “Will you come?”
@@ -6242,7 +6242,7 @@ Dirk had not seen her in months. She telephoned him unexpectedly one Friday afte
 “Run along!” said Selina, when he called her on the farm telephone. “It’ll do you good. You’ve been as grumpy as a gander for weeks. How about shirts? And you left one pair of flannel tennis pants out here last fall﻿—clean ones. Won’t you need﻿ ﻿…”
 
 ===Chinese===
-「快去吧！」他打电话到农场来时，塞莉娜说。「去了对你有好处。你这几个星期火气大得像只公鹅。衬衫怎么办？还有，去年秋天你有一条法兰绒网球裤落在这儿——倒是干净的。你不需要……
+「快去吧！」他打电话到农场来时，塞莉娜说。「去了对你有好处。你这几个星期火气大得像只公鹅。衬衫怎么办？还有，去年秋天你有一条法兰绒网球裤落在这儿——倒是干净的。你不需要……」
 
 ===Original===
 In town he lived in a large front room and alcove on the third floor of a handsome old-fashioned three-story-and-basement house in Deming Place. He used the front room as a living room, the alcove as a bedroom. He and Selina had furnished it together, discarding all of the room’s original belongings except the bed, a table, and one fat comfortable faded old armchair whose brocade surface hinted a past grandeur. When he had got his books ranged in open shelves along one wall, soft-shaded lamps on table and desk, the place looked more than livable; lived in. During the process of furnishing Selina got into the way of coming into town for a day or two to prowl the auction rooms and the secondhand stores. She had a genius for this sort of thing; hated the spick-and-span varnish and veneer of the new furniture to be got in the regular way.
@@ -6578,7 +6578,7 @@ After he had gone: “He likes you,” said Paula.
 “But it is important. He can help you a lot.”
 
 ===Chinese===
-「可它就是属实。他能帮你大忙。」
+「可它确实要紧。他能帮你大忙。」
 
 ===Original===
 “Help me how? I don’t want﻿—”
@@ -6716,7 +6716,7 @@ As he undressed that night in his rose and satin room he thought, “Now what’
 As he lay in the soft bed with the satin coverlet over him he thought, “Now what’s her lit‑tle game!”
 
 ===Chinese===
-他躺在软床上，身上盖着玫瑰缎床罩，心里想：「这会儿她又打的是什么小‑算盘！」
+他躺在软床上，身上盖着玫瑰缎床罩，心里想：「这会儿她又打的是什么小——算盘！」
 
 ===Original===
 He awoke at eight, enormously hungry. He wondered, uneasily, just how he was going to get his breakfast. She had said his breakfast would be brought him in his room. He stretched luxuriously, sprang up, turned on his bath water, bathed. When he emerged in dressing gown and slippers his breakfast tray had been brought him mysteriously and its contents lay appetizingly on a little portable table. There were flocks of small covered dishes and a charming individual coffee service. The morning papers, folded and virgin, lay next this. A little note from Paula: “Would you like to take a walk at about half-past nine? Stroll down to the stables. I want to show you my new horse.”
@@ -6964,7 +6964,7 @@ Paula had said, “Theodore, why don’t you take Dirk up to the Noon Club some 
 Dirk went in some trepidation. The great grilled elevator, as large as a room, whisked them up to the roof of the fortress of gold. The club lounge furnished his first disappointment. It looked like a Pullman smoker. The chairs were upholstered in black leather or red plush. The woodwork was shiny red imitation mahogany. The carpet was green. There were bright shining brass cuspidors in the hall near the cigar counter. The food was well cooked. Man’s food. Nine out of every ten of these men possessed millions. Whenever corned beef and cabbage appeared on the luncheon menu nine out of ten took it. These were not at all the American Big Business Man of the comic papers and of fiction﻿—that yellow, nervous, dyspeptic creature who lunches off milk and pie. They were divided into two definite types. The older men of between fifty and sixty were great high-coloured fellows of full habit. Many of them had had a physician’s warning of high blood pressure, hardening arteries, overworked heart, rebellious kidneys. So now they waxed cautious, taking time over their substantial lunches, smoking and talking. Their faces were impassive, their eyes shrewd, hard. Their talk was colloquial and frequently illiterate. They often said “was” for “were.” “Was you going to see Baldwin about that South American stuff or is he going to ship it through without?” Most of them had known little of play in their youth and now they played ponderously and a little sadly and yet eagerly as does one to whom the gift of leisure had come too late. On Saturday afternoon you saw them in imported heather green golf stockings and Scotch tweed suits making for the links or the lake. They ruined their palates and livers with strong cigars, thinking cigarette smoking undignified and pipes common. “Have a cigar!” was their greeting, their password, their open sesame. “Have a cigar.” Only a few were so rich, so assured as to smoke cheap light panatellas. Old Aug Hempel was one of these. Dirk noticed that when he made one of his rare visits to the Noon Club his entrance was met with a little stir, a deference. He was nearing seventy-five now; was still straight, strong, zestful of life; a magnificent old buccaneer among the pettier crew. His had been the direct and brutal method﻿—swish! swash! and his enemies walked the plank. The younger men eyed him with a certain amusement and respect.
 
 ===Chinese===
-德克去时心里颇有点打鼓。那部带格栅的大电梯，大得像间屋子，把他们径直送上黄金堡垒的顶楼。俱乐部的休息厅给了他头一个失望。它活像普尔曼火车的吸烟车厢（Pullman smoker）。椅子蒙的是黑皮或红长毛绒。木装是亮闪闪的红漆假红木。地毯是绿的。雪茄柜旁的过厅里摆着黄铜痰盂，锃光瓦亮。菜烧得好。男人的饭食。这些人十个有九个身家百万。午餐菜单上一出现咸牛肉煮卷心菜，十个有九个必点。他们同滑稽画报和小说里那个美国大企业家毫不相干——那种面黄、神经质、消化不良的家伙，午饭只吃牛奶和馅饼。他们分明是两类人。五六十岁上下的年长者，个个红光满面、体态丰硕。其中不少人得过医生的警告：血压高了，血管硬了，心脏过劳了，肾脏造反了。于是如今他们学得谨慎了，对着丰盛的午饭细嚼慢咽，抽烟，谈话。他们的脸不动声色，眼睛精明、冷酷。他们谈吐俚俗，还常常不合文法。他们爱把 were 说成 was。「Was you going to see Baldwin about that South American stuff or is he going to ship it through without?」（你到底打算去见鲍德温谈那批南美货，还是他不经接头就直接发运？）他们大多数人年轻时几乎没怎么玩过，如今玩起来沉甸甸的、有点伤怀，却又急切，就像闲暇这份礼物来得太迟的人那样。星期六下午，你看得见他们穿着进口的石南绿高尔夫长袜、苏格兰粗花呢衣裤，奔高尔夫球场或者湖边去。烈性雪茄毁了他们的味蕾和肝脏，他们却嫌抽纸烟有失身份、抽烟斗失之俗气。「来支雪茄！」是他们的见面礼，他们的口令，他们的芝麻开门。「来支雪茄。」只有寥寥几位，才阔气到、笃定到抽那种便宜清淡的小雪茄（panatellas）。老奥格·亨佩尔便是其一。德克注意到，他难得来一回午间俱乐部，一进门便激起一阵小小的骚动、一片敬意。他年近七十五了；腰板仍直，筋骨仍壮，对生活仍兴味盎然；在一群小喽罗中间，是位威风凛凛的老海盗。他的路数素来是直截了当、血淋淋的那一套——唰！嚓！他的对头便一个个走了跳板。年轻一辈看他，目光里带着几分好笑，也有几分敬重。
+德克去时心里颇有点打鼓。那部带格栅的大电梯，大得像间屋子，把他们径直送上黄金堡垒的顶楼。俱乐部的休息厅给了他头一个失望。它活像普尔曼火车的吸烟车厢（Pullman smoker）。椅子蒙的是黑皮或红长毛绒。木装是亮闪闪的红漆假红木。地毯是绿的。雪茄柜旁的过厅里摆着黄铜痰盂，锃光瓦亮。菜烧得好。男人的饭食。这些人十个有九个身家百万。午餐菜单上一出现咸牛肉煮卷心菜，十个有九个必点。他们同滑稽画报和小说里那个美国大企业家毫不相干——那种面黄、神经质、消化不良的家伙，午饭只吃牛奶和馅饼。他们分明是两类人。五六十岁上下的年长者，个个红光满面、体态丰硕。其中不少人得过医生的警告：血压高了，血管硬了，心脏过劳了，肾脏造反了。于是如今他们学得谨慎了，对着丰盛的午饭细嚼慢咽，抽烟，谈话。他们的脸不动声色，眼睛精明、冷酷。他们谈吐俚俗，还常常不合文法。他们爱把 were 说成 was。「你到底打算去见鲍德温谈那批南美货，还是他不经接头就直接发运？」（原文把 were 误作 was：Was you going to see Baldwin about that South American stuff or is he going to ship it through without?）他们大多数人年轻时几乎没怎么玩过，如今玩起来沉甸甸的、有点伤怀，却又急切，就像闲暇这份礼物来得太迟的人那样。星期六下午，你看得见他们穿着进口的石南绿高尔夫长袜、苏格兰粗花呢衣裤，奔高尔夫球场或者湖边去。烈性雪茄毁了他们的味蕾和肝脏，他们却嫌抽纸烟有失身份、抽烟斗失之俗气。「来支雪茄！」是他们的见面礼，他们的口令，他们的芝麻开门。「来支雪茄。」只有寥寥几位，才阔气到、笃定到抽那种便宜清淡的小雪茄（panatellas）。老奥格·亨佩尔便是其一。德克注意到，他难得来一回午间俱乐部，一进门便激起一阵小小的骚动、一片敬意。他年近七十五了；腰板仍直，筋骨仍壮，对生活仍兴味盎然；在一群小喽罗中间，是位威风凛凛的老海盗。他的路数素来是直截了当、血淋淋的那一套——唰！嚓！他的对头便一个个走了跳板。年轻一辈看他，目光里带着几分好笑，也有几分敬重。
 
 ===Original===
 These younger men whose ages ranged from twenty-eight to forty-five were disciples of the new system in business. They were graduates of universities. They had known luxury all their lives. They were the second or third generation. They used the word “psychology.” They practised restraint. They knew the power of suggestion. Where old Aug Hempel had flown the black flag they resorted to the periscope. Dirk learned that these men did not talk business during meal time except when they had met definitely for that purpose. They wasted a good deal of time, Dirk thought, and often, when they were supposed to be “in conference” or when their secretaries said primly that they were very busy and not to be disturbed until three, they were dozing off for a comfortable half hour in their private offices. They were the sons or grandsons of those bearded, rugged, and rather terrible old boys who, in 1835 or 1840, had come out of County Limerick or County Kilkenny or out of Scotland or the Rhineland to mold this new country in their strong hairy hands; those hands whose work had made possible the symphony orchestras, the yacht clubs, the golf clubs through which their descendants now found amusement and relaxation.
@@ -7168,7 +7168,7 @@ Dirk grinned. “Gosh!”
 “Live with you, you mean?” Pure mischievousness.
 
 ===Chinese===
-「您的意思是，跟您一起住？」纯属调皮。
+「你的意思是，跟你一起住？」纯属调皮。
 
 ===Original===
 “Oh, no. You wouldn’t like that,” hastily. “Besides, I’d never be there. At the office all day, and out somewhere in the evening.”
@@ -7180,7 +7180,7 @@ Dirk grinned. “Gosh!”
 “When do you do your reading, Dirk?”
 
 ===Chinese===
-「您如今什么时候读书呢，德克？」
+「你如今什么时候读书呢，德克？」
 
 ===Original===
 “Why﻿—uh﻿—”
@@ -7462,7 +7462,7 @@ They found Dirk fair game, resented Paula’s proprietorship. Susans and Janes a
 “A dirk’s a sort of sword, isn’t it, or poniard? Anyway, it sounds very keen and cruel and fatal﻿—Dirk.”
 
 ===Chinese===
-「dirk 不就是一柄短剑吗，还是匕首？反正，听着又锋利、又狠辣、又致命——德克。」
+「『德克』（dirk）不就是一柄短剑吗，还是匕首？反正，听着又锋利、又狠辣、又致命——德克。」
 
 ===Original===
 He would flush a little (one of his assets) and smile, and look at them, and say nothing. He found that to be all that was necessary.
@@ -7482,7 +7482,7 @@ He got on enormously.
 Between these girls and the girls that worked in his office there existed a similarity that struck and amused Dirk. He said, “Take a letter, Miss Roach,” to a slim young creature as exquisite as the girl with whom he had danced the day before; or ridden or played tennis or bridge. Their very clothes were faultless imitations. They even used the same perfume. He wondered, idly, how they did it. They were eighteen, nineteen, twenty, and their faces and bodies and desires and natural equipment made their presence in a business office a paradox, an absurdity. Yet they were capable, too, in a mechanical sort of way. Theirs were mechanical jobs. They answered telephones, pressed levers, clicked buttons, tapped typewriters, jotted down names. They were lovely creatures with the minds of fourteen-year-old children. Their hair was shining, perfectly undulated, as fine and glossy and tenderly curling as a young child’s. Their breasts were flat, their figures singularly sexless like that of a very young boy. They were wise with the wisdom of the serpent. They wore wonderful little sweaters and flat babyish collars and ridiculously sensible stockings and oxfords. Their legs were slim and sturdy. Their mouths were pouting, soft, pink, the lower lip a little curled back, petal-wise, like the moist mouth of a baby that has just finished nursing. Their eyes were wide apart, empty, knowledgeous. They managed their private affairs like generals. They were cool, remote, disdainful. They reduced their boys to desperation. They were brigands, desperadoes, pirates, taking all, giving little. They came, for the most part, from sordid homes, yet they knew, in some miraculous way, all the fine arts that Paula knew and practised. They were corsetless, pliant, bewildering, lovely, dangerous. They ate lunches that were horrible mixtures of cloying sweets and biting acids yet their skin was like velvet and cream. Their voices were thin, nasal, vulgar; their faces like those in a Greuze or a Fragonard. They said, with a twang that racked the listener, “I wouldn’t of went if I got an invite but he could of give me a ring, anyways. I called him right. I was sore.”
 
 ===Chinese===
-这些姑娘和在他办公室里做工的那些姑娘之间，存在着一种令德克吃惊又好笑的相似。他对一个纤细的年轻造物说「记一封信，罗奇小姐（Miss Roach）」——这造物同他前一天一起跳舞的那位姑娘一样精致；或者说，同他骑马出游、打网球、打桥牌的那些姑娘一样。她们的衣着本身就是毫无破绽的仿品。她们甚至用同一种香水。他懒懒地纳闷，她们是怎么做到的。她们十八岁、十九岁、二十岁，她们的脸蛋、身段、欲念和天生的本钱，使她们置身于商务写字楼里成了一桩悖论、一件荒唐事。然而她们也都能干，用一种机械的路数。她们的差事本就是机械的差事。她们接电话，压揿杆，摁按钮，敲打字机，记名字。她们是些长着十四岁孩童心智的可爱造物。她们的头发亮泽，波纹熨帖，像小小孩的头发那样纤细、光润、娇柔地打着卷。她们怀着蛇一般的狡慧。她们穿好看的小毛衣、扁平的孩子气衣领，配实惠得可笑的袜子和牛津鞋。她们的腿细瘦而结实。她们的嘴嘟着，柔软，粉红，下唇微微向后翻卷，像花瓣似的，像婴儿刚吃饱奶时湿润的小嘴。她们的两眼分得很开，空落落的，却又无所不晓。她们料理私事如同将军用兵。她们冷静、疏远、倨傲。她们把自己的男朋友逼到绝望。她们是土匪、亡命徒、海盗，尽取所有，绝少付出。她们多半出身腌臜人家，却以某种不可思议的方式，把宝拉所通晓并身体力行的那整套高雅艺术学了个全。她们不束胸衣，柔顺，令人迷乱，可爱，危险。她们吃的午餐是腻人的甜和扎口的酸混成的可怕之物，皮肤却像天鹅绒和奶油。她们的嗓音尖细、带鼻音、俗气；她们的脸却像格勒兹（Greuze）或弗拉戈纳尔（Fragonard）画中人的脸。她们用一种硌得听者牙酸的腔调说：「有人下请帖我也不会去的呀，可不管怎么说，他总可以给我打个电话嘛。我把他痛快骂了一顿。气死我了。」
+这些姑娘和在他办公室里做工的那些姑娘之间，存在着一种令德克吃惊又好笑的相似。他对一个纤细的年轻造物说「记一封信，罗奇小姐（Miss Roach）」——这造物同他前一天一起跳舞的那位姑娘一样精致；或者说，同他骑马出游、打网球、打桥牌的那些姑娘一样。她们的衣着本身就是毫无破绽的仿品。她们甚至用同一种香水。他懒懒地纳闷，她们是怎么做到的。她们十八岁、十九岁、二十岁，她们的脸蛋、身段、欲念和天生的本钱，使她们置身于商务写字楼里成了一桩悖论、一件荒唐事。然而她们也都能干，用一种机械的路数。她们的差事本就是机械的差事。她们接电话，压揿杆，摁按钮，敲打字机，记名字。她们是些长着十四岁孩童心智的可爱造物。她们的头发亮泽，波纹熨帖，像小小孩的头发那样纤细、光润、娇柔地打着卷。她们的胸部扁平，身段奇异地缺乏性别特征，活像个年幼的男孩。她们怀着蛇一般的狡慧。她们穿好看的小毛衣、扁平的孩子气衣领，配实惠得可笑的袜子和牛津鞋。她们的腿细瘦而结实。她们的嘴嘟着，柔软，粉红，下唇微微向后翻卷，像花瓣似的，像婴儿刚吃饱奶时湿润的小嘴。她们的两眼分得很开，空落落的，却又无所不晓。她们料理私事如同将军用兵。她们冷静、疏远、倨傲。她们把自己的男朋友逼到绝望。她们是土匪、亡命徒、海盗，尽取所有，绝少付出。她们多半出身腌臜人家，却以某种不可思议的方式，把宝拉所通晓并身体力行的那整套高雅艺术学了个全。她们不束胸衣，柔顺，令人迷乱，可爱，危险。她们吃的午餐是腻人的甜和扎口的酸混成的可怕之物，皮肤却像天鹅绒和奶油。她们的嗓音尖细、带鼻音、俗气；她们的脸却像格勒兹（Greuze）或弗拉戈纳尔（Fragonard）画中人的脸。她们用一种硌得听者牙酸的腔调说：「有人下请帖我也不会去的呀，可不管怎么说，他总可以给我打个电话嘛。我把他痛快骂了一顿。气死我了。」
 
 ===Original===
 “Yeh? Wha’d he say?”
@@ -8031,7 +8031,7 @@ The place was disorderly, comfortable, shabby. A battered grand piano stood in o
 “Oh,” said Dallas in that deep restful leisurely voice of hers, “there are always between twenty and thirty”﻿—she slapped a quick scarlet line on the board, rubbed it out at once﻿—“thousand people in and out of here every hour, just about. I like it. Friends around me while I’m slaving.”
 
 ===Chinese===
-「哦，」达拉斯用她那深沉、安逸、从容的嗓音说，「这儿每个钟头进进出出的，总有二十到三十——」她啪地往画板上甩上一道猩红，随即抹掉——「——千把人吧。我喜欢这样。我卖着苦力，朋友们围在身边。」
+「哦，」达拉斯用她那深沉、安逸、从容的嗓音说，「这儿每个钟头进进出出的，总有两三——」她啪地往画板上甩上一道猩红，随即抹掉——「——万人吧。我喜欢这样。我卖着苦力，朋友们围在身边。」
 
 ===Original===
 “Gosh!” he thought, “she’s﻿—I don’t know﻿—she’s﻿—”
@@ -8247,7 +8247,7 @@ Her dinner gown was very smart, but the pink ribbon strap of an undergarment sho
 “Some oysters?” he suggested. “They’re perfectly safe here. Or fruit cocktail? Then breast of guinea hen under glass and an artichoke﻿—”
 
 ===Chinese===
-「来点牡蛎？」他提议。「这儿的保管吃不出事。或者来个水果杯？然后是玻璃罩珍珠鸡胸，配一只朝鲜蓟——」
+「来点牡蛎？」他提议。「这儿的保管吃不出事。或者来个水果杯？然后是玻璃罩珍珠鸡胸，配一只洋蓟——」
 
 ===Original===
 She looked a little worried. “If you﻿—suppose you take that. Me, I’d like a steak and some potatoes au gratin and a salad with Russian﻿—”
@@ -8589,7 +8589,7 @@ Straight ahead the hut of the Adams Street L station in midair was a Venetian br
 They had sandwiches and coffee at an all-night one-arm lunch room because Dallas said her face was too dirty for a restaurant and she didn’t want to bother to wash it. She was more than ordinarily companionable that night; a little tired; less buoyant and independent than usual. This gave her a little air of helplessness﻿—of fatigue﻿—that aroused all his tenderness. Her smile gave him a warm rush of pure happiness﻿—until he saw her smile in exactly the same way at the pimply young man who lorded it over the shining nickel coffee container, as she told him that his coffee was grand.
 
 ===Chinese===
-他们在一家通宵营业的独臂午餐柜（one-arm lunch，立食柜台）吃了三明治、喝了咖啡，因为达拉斯说，她这张脸脏得进不得馆子，她又犯不着费事去洗。那天夜里她比往常更随和可亲；有点倦；不如平日那么轻快、那么自立。这给她添了一点可怜见的神气——一点乏力的神气——把他满腔的柔情都激起来了。她的微笑给了他一阵纯粹幸福的暖流——直到她朝那个满脸粉刺、对着一擦得锃亮的镍制咖啡罐称王称霸的年轻人，也分毫不差地这样一笑，夸他的咖啡好极了。
+他们在一家通宵营业的独臂午餐柜（one-arm lunch，立食柜台）吃了三明治、喝了咖啡，因为达拉斯说，她这张脸脏得进不得馆子，她又犯不着费事去洗。那天夜里她比往常更随和可亲；有点倦；不如平日那么轻快、那么自立。这给她添了一点可怜见的神气——一点乏力的神气——把他满腔的柔情都激起来了。她的微笑给了他一阵纯粹幸福的暖流——直到她朝那个满脸粉刺、对着一台擦得锃亮的镍制咖啡罐称王称霸的年轻人，也分毫不差地这样一笑，夸他的咖啡好极了。
 
 ## XIX / 第十九章
 
@@ -8723,7 +8723,7 @@ North Shore hostesses vied for the honour of entertaining these notables. Paula�
 “And guess,” trilled Paula, “guess who’s coming with him, Dirk! That wonderful Roelf Pool, the French sculptor! Goguet’s going to be my guest. Pool’s going to do a bust, you know, of young Quentin Roosevelt from a photograph that Mrs. Theodore Roosevelt﻿—”
 
 ===Chinese===
-「你猜，」宝拉莺声颤颤地说，「你猜这回跟他同来的是谁，德克！那位了不起的鲁尔夫·普尔，法兰西雕塑家！戈盖要做我的客人。普尔呢，要塑一座半身像，你知道吧，照着西奥多·罗斯福太太（Mrs. Theodore Roosevelt）的一张照片，塑年轻的昆廷·罗斯福（Quentin Roosevelt）的——」
+「你猜，」宝拉莺声颤颤地说，「你猜这回跟他同来的是谁，德克！那位了不起的鲁尔夫·普尔，法兰西雕塑家！戈盖要做我的客人。普尔呢，要塑一座半身像，你知道吧，照着西奥多·罗斯福太太（Mrs. Theodore Roosevelt）的一张照片，塑年轻的昆廷·罗斯福（Quentin Roosevelt）的——」
 
 ===Original===
 “What d’you mean﻿—French sculptor! He’s no more French than I am. He was born within a couple of miles of my mother’s farm. His people were Dutch truck farmers. His father lived in High Prairie until a year ago, when he died of a stroke.”
@@ -9039,7 +9039,7 @@ They had had tea in the farm sitting room and Dallas had made a little moaning o
 Selina made a circle with thumb and forefinger. The General groaned with envy and despair. He was very comfortable, the General. He partook largely of tea and cakes. He flattered Selina with his eyes. She actually dimpled, flushed, laughed like a girl. But it was to Roelf she turned; it was on Roelf that her eyes dwelt and rested. It was with him she walked when she was silent and the others talked. It was as though he were her one son, and had come home. Her face was radiant, beautiful.
 
 ===Chinese===
-塞莉娜用拇指和食指圈了个圆。将军羡慕得绝望，呻吟了一声。将军在这儿舒坦极了。他大大地享用了茶和糕点。他用眼睛奉承塞莉娜。她竟然笑了酒窝，红了脸，像个小姑娘似的笑出声来。可她的脸转向的，是鲁尔夫；她的目光栖止流连的，也是鲁尔夫。别人谈笑而她默然的时候，与她并肩同走的，也是他。仿佛他就是她那唯一的儿子，如今回家了。她的脸庞焕发着光，美丽极了。
+塞莉娜用拇指和食指圈了个圆。将军羡慕得绝望，呻吟了一声。将军在这儿舒坦极了。他大大地享用了茶和糕点。他用眼睛奉承塞莉娜。她竟然笑出了酒窝，红了脸，像个小姑娘似的笑出声来。可她的脸转向的，是鲁尔夫；她的目光栖止流连的，也是鲁尔夫。别人谈笑而她默然的时候，与她并肩同走的，也是他。仿佛他就是她那唯一的儿子，如今回家了。她的脸庞焕发着光，美丽极了。
 
 ===Original===
 Seated next to Dirk, Dallas said, in a low voice: “There, that’s what I mean. That’s what I mean when I say I want to do portraits. Not portraits of ladies with a string of pearls and one lily hand half hidden in the folds of a satin skirt. I mean character portraits of men and women who are really distinguished looking﻿—distinguishedly American, for example﻿—like your mother.”

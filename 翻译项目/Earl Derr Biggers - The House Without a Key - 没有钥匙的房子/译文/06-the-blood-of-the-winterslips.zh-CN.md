@@ -92,7 +92,7 @@ John Quincy took small part in the gaiety, for he still suffered from New Englan
 “I understand,” nodded the old lady. “It’s a fine delicacy, too. But rather rare, particularly out this way.”
 
 ===Chinese===
-「没穿，」约翰·昆西承认。他顿了顿，想找个说法。「有——有个人总不能当着一帮生人出洋相吧。」
+「没穿，」约翰·昆西承认。他顿了顿，想找个说法。「人——人总不能当着一帮生人出洋相吧。」
 
 「我懂，」老太太点点头。「这份细腻的顾忌也是桩好东西。只是相当难得，尤其是在这一带。」
 
@@ -234,19 +234,19 @@ John Quincy was not altogether pleased at the turn the conversation had taken. H
 “It was in the ’eighties, as I told you,” said the missionary. “I had a lonely station on Apiang, in the Gilbert group. One morning a brig anchored just beyond the reef, and a boat came ashore. Of course, I joined the procession of natives down to the beach to meet it. I saw few enough men of my own race.
 
 ===Chinese===
-「那是八十年代的事，我方才说了，」传教士说。「当年我在吉尔伯特群岛（Gilbert group）的阿皮昂岛上，独守着一处冷清的传教站。一天早晨，一艘双桅船在礁盘外抛了锚，一条小艇往岸上划来。我自然随着土人的行列下到滩头去迎接。能见到自己同种的人，在我可是稀罕事。
+「那是八十年代的事，我方才说了，」传教士说。「当年我在吉尔伯特群岛（Gilbert group）的阿皮昂岛上，独守着一处冷清的传教站。一天早晨，一艘双桅船在礁盘外抛了锚，一条小艇往岸上划来。我自然随着土人的行列下到滩头去迎接。能见到自己同种的人，在我可是稀罕事。」
 
 ===Original===
 “There was a ruffianly crew aboard, in charge of a dapper, rather handsome young white man. And I saw, even before they beached her, midway in the boat, a long pine box.
 
 ===Chinese===
-「艇上是伙凶悍的水手，领头的是个衣着利落、相当英俊的白人青年。还没等小艇抢上滩，我就看见了艇当腰那口长长的松木箱。
+「艇上是伙凶悍的水手，领头的是个衣着利落、相当英俊的白人青年。还没等小艇抢上滩，我就看见了艇当腰那口长长的松木箱。」
 
 ===Original===
 “The white man introduced himself. He said he was First Officer Winterslip, of the brig *Maid of Shiloh*. And when he mentioned the name of the ship, of course I knew at once. Knew her unsavory trade and history. He hurried on to say that their captain had died the day before, and they had brought him ashore to bury him on land. It had been the man’s last wish.
 
 ===Chinese===
-「那白人自报了家门。他说自己是双桅船希洛少女号（*Maid of Shiloh*）的大副温特斯利普。他一提船名，我当下就明白了。明白她那桩不干净的名声和来历。他紧接着说，他们的船长前一天死了，他们把他抬上岸来，要葬在陆地上。那是死者最后的遗愿。
+「那白人自报了家门。他说自己是双桅船希洛少女号（*Maid of Shiloh*）的大副温特斯利普。他一提船名，我当下就明白了。明白她那桩不干净的名声和来历。他紧接着说，他们的船长前一天死了，他们把他抬上岸来，要葬在陆地上。那是死者最后的遗愿。」
 
 ===Original===
 “Well.” The Reverend Mr. Upton stared at the distant shore line of Oahu. “I looked over at that rough pine box﻿—four Malay sailors were carrying it ashore. ‘So Tom Brade’s in there,’ I said. Young Winterslip nodded. ‘He’s in there, right enough,’ he answered. And I knew I was looking on at the final scene in the career of a famous character of the South Seas, a callous brute who knew no law, a pirate and adventurer, the master of the notorious *Maid of Shiloh*. Tom Brade, the blackbirder.”
@@ -264,13 +264,13 @@ John Quincy was not altogether pleased at the turn the conversation had taken. H
 The missionary smiled. “Ah, yes﻿—you come from Boston. A blackbirder, my boy, is a shipping-master who furnishes contract labor to the plantations at so much a head. It’s pretty well wiped out now, but in the ’eighties! A horrible business﻿—the curse of God was on it. Sometimes the laborers came willingly. Sometimes. But mostly they came at the point of a knife or the muzzle of a gun. A bloody, brutal business.
 
 ===Chinese===
-传教士微微一笑。「啊，是了——您是波士顿来的。所谓贩奴船员，我的孩子，就是按人头给种植园包送契约劳工的贩子。这行当如今差不多绝迹了，可在八十年代！可怕的营生——上帝的诅咒就压在它上头。有时候，劳工是自己甘愿来的。有时候是这样。可多半，是刀尖押着、枪口顶着押来的。血淋淋、狠巴巴的营生。
+传教士微微一笑。「啊，是了——您是波士顿来的。所谓贩奴船员，我的孩子，就是按人头给种植园包送契约劳工的贩子。这行当如今差不多绝迹了，可在八十年代！可怕的营生——上帝的诅咒就压在它上头。有时候，劳工是自己甘愿来的。有时候是这样。可多半，是刀尖押着、枪口顶着押来的。血淋淋、狠巴巴的营生。」
 
 ===Original===
 “Winterslip and his men went up the beach and began to dig a grave under a coconut palm. I followed. I offered to say a prayer. Winterslip laughed﻿—not much use, he said. But there on that bright morning under the palm I consigned to God the soul of a man who had so much to answer for. Winterslip agreed to come to my house for lunch. He told me that save for a recruiting agent who had remained aboard the brig, he was now the only white man on the ship.
 
 ===Chinese===
-「温特斯利普带着他的人走上滩头，在一棵椰子树下动手挖起墓穴。我跟了过去。我提出念一段祷文。温特斯利普笑了——他说，没多大用处。可就在那个天光明亮的早晨、那棵棕榈树下，我把一个罪债累累的灵魂，交托给了上帝。温特斯利普答应到我家来吃午饭。他告诉我，除了一个还留在双桅船上的招工贩子，此时船上就只剩他一个白人了。
+「温特斯利普带着他的人走上滩头，在一棵椰子树下动手挖起墓穴。我跟了过去。我提出念一段祷文。温特斯利普笑了——他说，没多大用处。可就在那个天光明亮的早晨、那棵棕榈树下，我把一个罪债累累的灵魂，交托给了上帝。温特斯利普答应到我家来吃午饭。他告诉我，除了一个还留在双桅船上的招工贩子，此时船上就只剩他一个白人了。」
 
 ===Original===
 “During lunch, I talked to him. He was so young﻿—I discovered this was his first trip. ‘It’s no trade for you,’ I told him. And after a time, he agreed with me. He said he had two hundred blacks under the hatches that he must deliver to a plantation over in the Kings-mill group, and that after he’d done that, he was through. ‘I’ll take the *Maid* back to Sydney, Dominie,’ he promised, ‘and turn her over. Then I’m *pau*. I’m going home to Honolulu.’”

@@ -396,7 +396,7 @@ About them reporters circled. The foreman was relating that they had been practi
 
 记者们围着他们打转。首席陪审员正在讲述：他们其实几乎一致主张定罪，可有一个人——第十二位——固执地坚持证据之薄弱，使他们最终随他投票无罪。
 
-「可他在哪儿？」首席陪审员打断自己的话问道，「第十二位陪审员在哪儿？迪朗（Durand）在哪儿？」
+「可他在哪儿？」首席陪审员打断自己的话问道，「第十二位陪审员在哪儿？杜朗在哪儿？」
 
 ===Original===
 Then only was it seen that he was still in the box, crouching there, his face ashen where it was not violet, a hand held to his side.
@@ -430,11 +430,11 @@ Slowly, laboriously, painfully at that, Durand from a pocket drew a picture.
 
 「他在说胡话，」那记者叫道。
 
-「我杀了他，」迪朗重复。
+「我杀了他，」杜朗重复。
 
 「杀了谁？又是为何？」皮科克略略俯身，不由自主被打动了，探问道。
 
-慢慢地、费力地、痛楚地，迪朗从一只口袋里掏出一张照片。
+慢慢地、费力地、痛楚地，杜朗从一只口袋里掏出一张照片。
 
 ===Original===
 “Curse him,” he muttered. “There he is. He disgraced my perle, my daughter Marie, but she wrote me where to find him and I did; I found him in the park and I shot him there, through the head, through the h-head,” he stammered and clutched at his heart.
@@ -448,7 +448,7 @@ Peacock wheeled. “Loftus,” he cried. Instantly to question further, he turne
 But even as he turned he saw that the trial was over. Spasmodically the man’s mouth had twitched, his head had fallen; before a higher court he had gone.
 
 ===Chinese===
-「该死的他，」他喃喃道，「就在这里。他辱了我的珍珠（perle）、我的女儿玛丽，可她写信告诉我去哪儿找他，我便找了；我在公园里找到他，我就在那里开枪打了他，打穿他的头，打穿他的——头，」他结巴着，一手抓向自己的心口。
+「诅咒他，」他喃喃道，「就在这里。他辱了我的珍珠（perle）、我的女儿玛丽，可她写信告诉我去哪儿找他，我便找了；我在公园里找到他，我就在那里开枪打了他，打穿他的头，打穿他的——头，」他结巴着，一手抓向自己的心口。
 
 照片从他手里滑落。奥尔挨得更近，俯身拾起，一看之下，愈发惊奇地瞪大了眼。那是一张上了色的照片，显示出他所认识的某人的面容——如雕如刻的五官、妙不可言的眼睛、两撇细细的黑胡髭。照片上方写着：「玛丽的丈夫。」
 

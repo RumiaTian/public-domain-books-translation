@@ -346,8 +346,6 @@ How simple everything was now! She could go to Kirk and, as she had said to Sybi
 露丝独自留在游廊上，思绪淌进一条惬意的河道。她此刻的心境里有点什么，连她自己都觉着好笑。她不知道世上可曾有人这样接过破产的凶信。可在她，这份心境又仿佛是唯一可能的。
 如今一切多么简单！她可以回到柯克身边，像她对西比尔说的那样，从头再来。横亘在两人之间的黄金壁垒消失了。一天的工夫，便把这一整年的愁苦抹了个干净。他们又回到了出发的地方，还添上那十二个月攒下的全部阅历，好扶着他们的小船，在新航程上绕开礁石。
 
----
-
 ===Original===
 
 She was roused from her dream by the sound of an automobile drawing up at the door. A voice that she recognised called her name. She went quickly down the steps.

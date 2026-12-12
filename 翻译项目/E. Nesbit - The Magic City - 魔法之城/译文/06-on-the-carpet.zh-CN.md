@@ -357,11 +357,11 @@ They turned to meet the calm gaze of Double-six.
 
 两人回头，迎上双六沉静的目光。
 
-「爵士，小姐，早餐要是用完了，」他说，「诺亚先生乐意在办公室见您。」
+「菲利普爵士，早餐要是用完了，」他说，「诺亚先生乐意在办公室见您。」
 
 「我也去吗？」露西抢在菲利普前头问，菲利普正要说：「我猜只有我？」
 
-「您要是愿意，也可以同来，小姐。」双六僵硬地鞠了一躬说。
+「您要是愿意，也可以同来，殿下。」双六僵硬地鞠了一躬说。
 
 ===Original===
 They found Mr. Noah very busy in a little room littered with papers; he was sitting at a table writing.
@@ -507,7 +507,7 @@ The floor of the room was covered by the carpet. It was loosely but difficultly 
 Philip sat down in the dark archway and gazed helplessly at the twisted strands of the carpet. After a moment of hesitation Lucy sat down too, clasped her arms round her knees, and she also gazed at the carpet. They had all the appearance of shipwrecked mariners looking out over a great sea and longing for a sail.
 
 ===Chinese===
-「好了，」诺亚先生说，「我就把你们交给它了。膳宿会在临时王宫（Provisional Palace）供应，就是你们昨晚睡的地方。全体公民一经请求，都有义务协助。晚饭一点开。上——早安！」
+「好了，」诺亚先生说，「我就把你们交给它了。膳宿会在临时王宫（Provisional Palace）供应，就是你们昨晚睡的地方。全体公民一经请求，都有义务协助。午饭一点开。*早*安！」
 
 菲利普在幽暗的拱道口坐下，一筹莫展地瞪着地毯上绞缠的绳股。露西迟疑了片刻，也坐下了，双臂抱着膝盖，同样瞪着那块地毯。两人那副样子，活像失事船只上的水手眺望着茫茫大海，盼着一点帆影。
 
@@ -623,7 +623,7 @@ But Lucy replied:
 “I shan’t then,” said Philip. But in the end he had to﻿—politely also.
 
 ===Chinese===
-他试了。他走回去，看着地毯那粗大的缆绳般的绳股。绳股望不到头，差事也寻不着个开头。露西就那么坐在那儿，像一朵白蜀葵。时间往前走，走着走着，就火烧眉毛地走到了晚饭点儿。
+他试了。他走回去，看着地毯那粗大的缆绳般的绳股。绳股望不到头，差事也寻不着个开头。露西就那么坐在那儿，像一朵白蜀葵。时间往前走，走着走着，就火烧眉毛地走到了午饭点儿。
 
 于是他回到露西跟前，说：
 
@@ -727,7 +727,7 @@ The news of Philip’s success spread like wildfire through the city, and the cr
 “Yes, indeed,” said Mr. Noah enthusiastically. “I must make him a baronet now. His title will grow grander with each deed. There’s an old prophecy that the person who finds out how to unravel the carpet must be the first to dance in the Hall of Public Amusements.
 
 ===Chinese===
-「可不是嘛，」诺亚先生兴冲冲地说，「如今我又得封他做从男爵了。他的头衔会随着一件件功绩越来越威风。有一条老预言说：找出拆开地毯法子的人，必须是头一个在公共娱乐厅里跳舞的人。
+「可不是嘛，」诺亚先生兴冲冲地说，「如今我又得封他做从男爵了。他的头衔会随着一件件功绩越来越威风。有一条老预言说：找出拆开地毯法子的人，必须是头一个在公共娱乐厅里跳舞的人。」
 
 ===Original===
 > “The clever one, the noble one,

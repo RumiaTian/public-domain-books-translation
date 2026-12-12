@@ -194,13 +194,14 @@ Peregrine heard only the sweet voice of Rose, without understanding the words to
 “Oh, Pepusch!” said Peregrine to himself, “no pure beam of love penetrates thy distempered mind.” In this Peregrine again meant something more than toys and sugarplums.
 
 ===Chinese===
+
 佩雷格林心里翻江倒海，一句“哦，公主！”不知怎么就脱口而出。姑娘惊惶地望着他，他却用最温柔、最忧郁的声调喊出一句：“我最亲爱的小姐！”罗泽红了脸，带着少女的羞怯说：“我父母叫我罗泽；求您也这样叫我吧，亲爱的蒂斯先生，因为我也是承您厚爱的孩子里的一个，我们全家都这样敬重您。”
 
 “罗泽！”佩雷格林心荡神驰地喊出声来。他恨不得一头拜倒在她脚下，好不容易才克制住了自己。
 
 罗泽接着讲述起来——手上还安安静静地做着活计——战乱怎样把她父母拖入了困顿，从那时起她又怎样住在邻村一位姨妈家里，直到几个星期前老太太去世，她才回了家。
 
-佩雷格林只听得见罗泽甜甜的嗓音，话本身倒没有听真切；直到莱默希特走进屋来、热诚地欢迎他，他才完全确信自己是醒着的。不久，主妇也带着孩子们进来了。人的心思和情感原本就交糅得古怪：这会儿佩雷格林纵然欢喜到了云端，却猛然想起，闷闷不乐的佩普施当初怎样指责过他送给自己一家的礼物。他特别欣慰地发现，孩子们没有一个因为他的礼物吃出病来；他们指着一只玻璃柜——玩具们正在里面闪闪发亮——脸上那份骄傲表明，他们把这些礼物当作了稀世的奇珍，当作兴许再不会重现的东西。蓟草精那天心情坏，实在是错怪了。
+佩雷格林只听得见罗泽甜甜的嗓音，话本身倒没有听真切；直到莱默希特走进屋来、热诚地欢迎他，他才完全确信自己是醒着的。不久，主妇也带着孩子们进来了。人的心思和情感原本就交糅得古怪：这会儿佩雷格林纵然欢喜到了云端，却猛然想起，闷闷不乐的佩普施当初怎样指责过他送给这一家的礼物。他特别欣慰地发现，孩子们没有一个因为他的礼物吃出病来；他们指着一只玻璃柜——玩具们正在里面闪闪发亮——脸上那份骄傲表明，他们把这些礼物当作了稀世的奇珍，当作兴许再不会重现的东西。蓟草精那天心情坏，实在是错怪了。
 
 “哦，佩普施！”佩雷格林自语道，“你那片病态的心境里，透不进一缕纯净的爱之光。”佩雷格林这话里指的，又不止是玩具和糖果了。
 
@@ -302,11 +303,12 @@ He caught up the little box, which held the magic glass, and was on the point of
 “Hold!” he cried; “hold, most respected friend; do not commit an absurdity. You would sooner annihilate a sun-moat than fling this little indestructible glass but a foot from you, while I am near. For the rest, though you were not aware of it, I was sitting, as usual, in the folds of your neckcloth, when you were at the honest bookbinder’s, and therefore heard and saw all that passed. Just so I have been a party to your present edifying soliloquy, and have learned several things from it. In the first place, you have shown the purity of your mind in all its glory, whence I infer that the decisive moment is fast approaching. Then too I have found that in regard to the microscopic glass, I was in a great error. Believe me, my honoured friend, although I have not the pleasure to be a man, as you are, but only a flea﻿—no simple one, indeed, but a graduate﻿—still I thoroughly understand human beings, amongst whom I so constantly live. Most frequently their actions appear to me very ridiculous, and even childish. Do not take it ill, my friend; I speak it only as Master Flea. You are right. It would be a bad thing, and could not possibly lead to any good, if a man were able to spy thus, without ceremony, into the brains of his neighbours; still to the careless, lively flea this quality of the microscopic glass is not in the least dangerous.
 
 ===Chinese===
+
 “怎么！”佩雷格林自语道，“一个人，竟去读自己弟兄们藏得最深的念头！这件凶多吉少的礼物，难道不会把流浪的犹太人（the Wandering Jew）那可怕的命运带给他吗？那人穿过人生最五光十色的人丛，如同穿过一片荒漠，没有欢乐，没有希望，没有痛苦，只有迟钝的冷漠——那冷漠，正是绝望的*caput mortuum*（死灰）。一次次重新信赖，又一次次被坑得最苦，其结局又怎能不是猜忌、仇恨、妒火、报复心在灵魂里牢牢筑巢，把人性中那点在仁慈与温和的信任里显形的根苗，毁得寸草不留？不，你那张友善的脸、你那套圆滑的话，骗不了我——你，你在心底最深处，也许正藏着一份我全不该受的恨：我仍要把你当朋友，我仍要尽力善待你，我仍要向你敞开我的灵魂，因为这使我快意；哪怕你果然骗了我，那一刻的苦涩，同逝梦的欢愉相比又算得了什么。就连那些真心待你好的真朋友——人心又是多么善变！一场不巧的境遇凑合，一阵由无常机缘生出的不合脾性，难道不会在最亲爱的朋友胸中酿出片刻的仇恨？那枚倒霉的镜片照出念头，猜忌立刻占了心头，我便在无端的怒火里把真朋友一把推开；这毒便这样越蚀越深，一路啃进生命的根，直到我跟一切都闹翻，连跟我自己也闹翻。不；要想同那位能看透人心的永恒之力平起平坐，那是彻头彻尾的渎神——他看得透人心，正因为他是人心的主宰。滚开，滚开，这倒霉的礼物！”
 
 他抓起那只装着魔镜的小盒子，正要使尽全身力气把它往地上摔去，跳蚤大师忽然立在了他的床罩上：他以显微的形体现身，一身闪闪发亮的鳞甲胸铠，一双擦得锃亮的金色长靴，瞧上去英武俊美极了。
 
-“住手！”他喊道，“住手，万分尊敬的朋友；别干荒唐事。只要我在近旁，您要摔的若是这枚小小的、坚不可摧的镜片，那还不如先毁掉一粒映日的浮尘来得容易。此外——虽然您没有觉察——您在忠厚的装订匠家的时候，我照例坐在您领结的褶子里，那里的所见所闻，我一概听了满耳、看了满眼。方才您这篇益人心性的独白，我也同样躬逢其盛，还从中学到了好几样东西。第一，您把您心灵的纯净焕然全然显了出来，由此我断定，那决定性的时刻已迫在眉睫。其次，我还发觉，在显微镜片这件事上，我原本大错特错。请相信我，尊敬的朋友：我虽无幸像您一样生而为人，只是一只跳蚤——诚然不是寻常的跳蚤，而是一位有学位的——可我常年生活在人类中间，对人是透彻了解的。他们的行止，在我眼里大多显得十分可笑，甚至孩子气。别见怪，我的朋友；这话我是以跳蚤大师的身份说的。您说得对：一个人倘若能这样毫不客气地窥探邻人的脑子，那准是件坏事，绝无半点好结果；可是对一只无忧无虑、活泼快活的跳蚤来说，显微镜片的这一特性，却丝毫也不危险。
+“住手！”他喊道，“住手，万分尊敬的朋友；别干荒唐事。只要我在近旁，您要摔的若是这枚小小的、坚不可摧的镜片，那还不如先毁掉一粒映日的浮尘来得容易。此外——虽然您没有觉察——您在忠厚的装订匠家的时候，我照例坐在您领结的褶子里，那里的所见所闻，我一概听了满耳、看了满眼。方才您这篇益人心性的独白，我也同样躬逢其盛，还从中学到了好几样东西。第一，您把您心灵的纯净焕然显露无遗，由此我断定，那决定性的时刻已迫在眉睫。其次，我还发觉，在显微镜片这件事上，我原本大错特错。请相信我，尊敬的朋友：我虽无幸像您一样生而为人，只是一只跳蚤——诚然不是寻常的跳蚤，而是一位有学位的——可我常年生活在人类中间，对人是透彻了解的。他们的行止，在我眼里大多显得十分可笑，甚至孩子气。别见怪，我的朋友；这话我是以跳蚤大师的身份说的。您说得对：一个人倘若能这样毫不客气地窥探邻人的脑子，那准是件坏事，绝无半点好结果；可是对一只无忧无虑、活泼快活的跳蚤来说，显微镜片的这一特性，却丝毫也不危险。
 
 ===Original===
 “Most honoured friend, and as fortune soon will have it, most happy friend﻿—you know that my people are of a reckless, merry disposition, and one might say that they consisted of mere youthful springalds. With this I can, for my part, boast of a peculiar sort of wisdom, which in general is wanting to you children of men﻿—that is, I never do anything out of season. To bite is the principal business of my life, but I always bite in the right time and right place; lay that to your heart, my worthy friend.
@@ -354,11 +356,12 @@ At length these words were pronounced by a solemn, hollow voice, that sounded cl
 “*The wonder is fulfilled, the moment is come.*”
 
 ===Chinese===
+
 “还有你们，解剖自然的狂徒们，这个不幸的人儿，竟落到了你们手里——你们竟在郁金香的花瓣里发现她！你们竟拿种种可憎的实验折磨她，凭着孩子气的狂妄，以为靠你们那点可怜的伎俩，就能促成唯有那沉睡的护符之力才能实现的事情。
 
-“还有你，跳蚤大师，就连你，也未曾蒙恩参透这重玄机，因为你清明的目光，当时还没有穿透地腹、望见那枚冻僵的红宝石（carbuncle）的道行。
+“还有你，跳蚤大师，就连你，也未曾蒙恩参透这重玄机，因为你清明的目光，当时还没有穿透地腹、望见那枚冻僵的贵榴石的道行。
 
-“如今，星辰以奇诡的运行彼此交错，可怖的星象，在人类短视的眼光里造出了种种奇妙而不可测的东西。然而仍旧没有一场星辰的交战能唤醒那枚红宝石，因为能够孕育它的那个人心，尚未降生——可是到末了——
+“如今，星辰以奇诡的运行彼此交错，可怖的星象，在人类短视的眼光里造出了种种奇妙而不可测的东西。然而仍旧没有一场星辰的交战能唤醒那枚贵榴石，因为能够孕育它的那个人心，尚未降生——可是到末了——
 
 “*奇事已成，时刻已至。*”
 
@@ -372,13 +375,14 @@ Peregrine now found himself on a splendid throne in the rich garments of an Indi
 Peregrine recognized himself; he felt that the carbuncle, rekindled into life, was glowing in his own breast.
 
 ===Chinese===
+
 一道亮闪闪的光在佩雷格林身边摇曳；他从迷乱中醒来——大为惊异——看见跳蚤大师正以显微之躯、却披着一袭华美的衣裳，两只前爪擎着一支熊熊的火把，在房间里上蹿下跳地忙着，嘴里啭出想象得出的最清越的调子。
 
 佩雷格林挣扎着要从睡眠里醒透，忽然间，千万道火光在房间里颤动，不消片刻，整个房间仿佛被一只单独的、炽燃的火球填满了。随后，一阵温煦芬芳的微风拂过那片野焰；野焰很快便熄成了一片最柔和的月光。
 
 佩雷格林发觉自己已端坐在一座华美的宝座上，一身印度君王的锦袍，头上戴着璀璨的宝冠，手里握着象征的莲花权作王笏。宝座矗立在一座大厅中央，大厅大得望不到边际；那一千根柱子，是根根直指苍穹的修长雪松。柱子之间，玫瑰和百般芬芳的花木从深色的叶丛里昂起头来，仿佛渴慕着那从雪松交缠的枝柯间闪现的纯净湛蓝——那湛蓝正以爱恋的目光俯瞰着它们。
 
-佩雷格林认出了自己；他感到，那枚重燃起生命的红宝石，正在他自己胸中灼灼放光。
+佩雷格林认出了自己；他感到，那枚重燃起生命的贵榴石，正在他自己胸中灼灼放光。
 
 ===Original===
 In the farthest background the Genius, Thetel, was labouring to rise into the air, but never was able to reach half the height of the cedars, and fell back again to earth. Here the odious Leech-Prince was crawling with abominable contortions, now blowing himself out, and then again extending himself, and groaning out, all the time, “Gamaheh! Still mine!”
@@ -390,13 +394,14 @@ Close upon the steps of the throne Dörtje Elverdink and George Pepusch seemed n
 Peregrine﻿—or, as we may now call him, King Sekakis﻿—flung back the regal mantle that covered his breast, and from within, the carbuncle shot forth dazzling beams, like Heaven’s fire, through the immense hall.
 
 ===Chinese===
+
 在最深远的殿堂尽头，精灵忒特尔正费力地往空中飞升，却怎么也够不到雪松的一半高，一次又一次跌回地上。这边，可憎的水蛭王子正以丑恶的扭曲之态爬行着，一会儿把自己鼓胀起来，一会儿又把自己抻长，嘴里一直呻吟着：“加玛赫！还是我的！”
 
 大厅正中，列文虎克和斯瓦默丹各自坐在一台巨型的显微镜上，做着顶凄苦的鬼脸，互相埋怨地喊道：“你瞧见了吧！这就是天宫图里那个点，那个你参不透含义的点。护符永远地失掉啦！”
 
 紧挨着宝座的台阶，多尔特耶·埃尔弗丁克和乔治·佩普施与其说睡着，不如说正陷在一场深深的昏迷里。
 
-佩雷格林——或者说，如今我们不妨称他塞卡基斯王——把遮住胸口的王袍猛地敞开，红宝石从里面迸射出耀眼的光芒，如天火一般，贯穿了整座浩大的厅堂。
+佩雷格林——或者说，如今我们不妨称他塞卡基斯王——把遮住胸口的王袍猛地敞开，贵榴石从里面迸射出耀眼的光芒，如天火一般，贯穿了整座浩大的厅堂。
 
 ===Original===
 The Genius Thetel again tried to rise, but he fell away with a hollow groan into innumerable colourless flocks, which, driven by the wind, were lost in the bushes.
@@ -408,11 +413,12 @@ But Dörtje Elverdink and George Pepusch﻿—or, as we should now call them, Pr
 Peregrine addressed them all with solemnity:
 
 ===Chinese===
+
 精灵忒特尔又一次试图飞升，却随着一声空洞的呻吟，散作无数灰白无色的絮团，被风一卷，没入了灌木丛中。
 
 水蛭王子发出最凄厉的惨叫，蜷缩起来，没入了地中；这时听得大地一声怒吼，仿佛她是不情愿地把那个可憎的逃亡者收进自己怀抱似的。列文虎克和斯瓦默丹则从显微镜上瘫陷进自己身子里；从两人的唉声叹气听得出来，他们正受着一场重罚。
 
-而多尔特耶·埃尔弗丁克和乔治·佩普施——或者说，如今我们该称他们为加玛赫公主和蓟草精泽赫里特——已从昏迷中醒来，跪在了王的面前。他们双眼低垂，仿佛受不住红宝石灼灼的光华。
+而多尔特耶·埃尔弗丁克和乔治·佩普施——或者说，如今我们该称他们为加玛赫公主和蓟草精泽赫里特——已从昏迷中醒来，跪在了王的面前。他们双眼低垂，仿佛受不住贵榴石灼灼的光华。
 
 佩雷格林向他们众人庄严地开口：
 
@@ -426,13 +432,14 @@ Peregrine addressed them all with solemnity:
 “Fools! For you the beams of the carbuncle no longer have hope or consolation.”
 
 ===Chinese===
+
 “你，本该以精灵忒特尔的身份去骗人；邪恶的魔鬼拿黏土和羽毛把你捏合而成，所以爱的光辉一照，便把你这空洞的幻影灭了，把你打回了你本来的虚无。
 
-“还有你，嗜血的夜的怪物，你被迫逃离红宝石之火，躲进了大地的怀抱。
+“还有你，嗜血的夜的怪物，你被迫逃离贵榴石之火，躲进了大地的怀抱。
 
 “至于你们，两个可怜的受骗者——不幸的斯瓦默丹，悲惨的列文虎克——你们的一生，是一场无休无止的谬误。你们想究诘自然，却不曾疑到她内在生命的真义。你们狂妄到想钻进她的工场、窥看她的秘密劳作，自以为可以不受惩罚地探看那深处的可畏玄机——那深处，本非人眼所能测。你们的心始终又冷又硬；真正的爱从来没有暖过你们的胸膛。你们自以为怀着虔敬的赞叹在读自然的神圣奇迹，可是你们偏要穷究那些奇迹的构造，一直究到它们最内的核心，这份虔敬之情便被你们亲手毁掉了；你们苦苦追求的那点知识，不过是一个幻影，它骗了你们，就像骗那些刨根问底、多管闲事的孩子一样。
 
-“蠢材们！红宝石的光芒，于你们再没有希望，再没有安慰。”
+“蠢材们！贵榴石的光芒，于你们再没有希望，再没有安慰。”
 
 ===Original===
 “Ha! ha! There is hope, there is consolation; the old one betakes herself to the old ones; there’s love! there’s truth! there’s tenderness! And the old one is now really a queen, and takes her little Swammerdam and her little Leeuwenhoek into her kingdom, and there they are princes, and wind gold thread and silver thread, and do many other useful things.”
@@ -444,13 +451,14 @@ During this the Princess Gamaheh and the Thistle, Zeherit, were still kneeling o
 “Yes, beloved pair, the error is past, which disturbed your lives. Come, dear ones, to my breast. The beam of the carbuncle will penetrate your hearts, and you will enjoy the blessedness of Heaven.”
 
 ===Chinese===
+
 “哈！哈！有希望，有安慰；老太婆这就照看老小孩儿们去啦；有爱！有真心！有温柔！老太婆如今当真做了女王，领着她的小斯瓦默丹和她的小列文虎克进了她的王国；在那儿他们是王子，缠金线，绕银线，还做许多别的有用的事。”
 
 说话的正是老阿莉娜，她忽然立在了两位显微镜学家中间，一身奇装，同歌剧中戈尔康达女王的行头几乎一模一样。这时列文虎克和斯瓦默丹已经缩得只有一拃来高；戈尔康达女王把她的一对小木偶安放进两只象牙摇篮，一边摇着哄着，一边给他们唱起来——摇篮曲，摇篮曲，我的宝宝，等等。
 
 这当口，加玛赫公主和蓟草精泽赫里特仍跪在宝座的台阶上。佩雷格林说道：
 
-“是啊，亲爱的一对，搅扰了你们生命的谬误过去了。到我这儿来吧，亲爱的，到我这胸前来。红宝石的光会穿透你们的心，你们将享有天国的至福。”
+“是啊，亲爱的一对，搅扰了你们生命的谬误过去了。到我这儿来吧，亲爱的，到我这胸前来。贵榴石的光会穿透你们的心，你们将享有天国的至福。”
 
 ===Original===
 With a cry of joy and hope, the lovers started up, and Peregrine pressed them strongly to his glowing heart. When he released them, they fell, transported, into each others arms; the corpse-like paleness had vanished from their brows, and the freshness of youth bloomed on their cheeks and sparkled in their eyes.
@@ -512,11 +520,12 @@ Rose too seemed to have a foreboding of the wonder; she bent over the poor peris
 “You are quite right,” said Master Flea, who suddenly appeared in his microscopic form on the top of the thistle, “You are quite right, my dear Mr. Peregrine. It is all as you have said, and I have lost my beloved forever.”
 
 ===Chinese===
-正疑惑间，园丁跑来嚷道：他实在不知道该怎么想才好，花园里出了桩怪事。整整一夜，他梦里全是盛放的*Cactus grandiflorus*，直到此刻才明白缘故。他们只管去看看好了！
+
+正疑惑间，园丁跑来嚷道：“他实在不知道该怎么想才好，花园里出了桩怪事。整整一夜，他梦里全是盛放的*Cactus grandiflorus*，直到此刻才明白缘故。他们只管去看看好了！”
 
 佩雷格林和罗泽走进花园。在一圃花丛中央，一株高高的蓟草拔地而起，凋萎的花朵在晨光下低垂着头；一株斑斓的郁金香缠绕在它身上，也已然遭受了一场草木之死。
 
-“哦，我的预感！”佩雷格林喊道，声音因悲伤而颤抖，“哦，我的预感！它没有骗我。红宝石的光芒把我点燃到至高的生命，却把死亡给了你，你这甜蜜的一对，被敌对之力那古怪的不谐和音联结在一起的一对。谜底揭开了：欲望得偿的至高一刻，也正是你们死亡的一刻。”
+“哦，我的预感！”佩雷格林喊道，声音因悲伤而颤抖，“哦，我的预感！它没有骗我。贵榴石的光芒把我点燃到至高的生命，却把死亡给了你，你这甜蜜的一对，被敌对之力那古怪的不谐和音联结在一起的一对。谜底揭开了：欲望得偿的至高一刻，也正是你们死亡的一刻。”
 
 罗泽似乎也对这桩奇事有了预感；她俯身对着那株可怜的、枯萎了的郁金香，洒下一长串泪水。
 

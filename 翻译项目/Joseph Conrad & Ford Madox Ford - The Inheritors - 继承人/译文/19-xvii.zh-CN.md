@@ -34,7 +34,7 @@ I expressed in my manner general contempt for Evans, and was taking my leave.
 “Oh, yes,” he answered; “but tell him to keep strictly to old Cal’s lines﻿—rub that into him. If he were to get drunk and run in some of his own tips it’d be awkward. People are expecting Cal’s stuff. Tell you what: you take him out to lunch, eh? Keep an eye on the supplies, and ram it into him that he’s got to stick to Cal’s line of argument.”
 
 ===Chinese===
-“哦，是的，”他答道，“不过要告诉他，严格照老卡尔的路线来——把这一点给他死死擦进去。他要是一喝醉，掺进几条他自己的独家消息，那可就难办了。大家盼的是卡尔的东西。这么着吧：你带他出去吃顿午饭，嗯？盯紧酒水，再给他狠狠敲进脑子里去：他必须紧扣卡尔的论证路线。”
+“哦，是的，”他答道，“不过要告诉他，严格照老卡尔的路线来——把这一点给他反复叮嘱透。他要是一喝醉，掺进几条他自己的独家消息，那可就难办了。大家盼的是卡尔的东西。这么着吧：你带他出去吃顿午饭，嗯？盯紧酒水，再给他狠狠敲进脑子里去：他必须紧扣卡尔的论证路线。”
 
 ===Original===
 “Soane’s as bad as ever, then?” I asked.
@@ -166,7 +166,7 @@ When I returned, Soane, from his sofa, said something that I did not catch﻿—
 “Oh, for God’s sake,” I answered, “don’t worry me. Have some more coffee and stick to Cal’s line of argument. That’s what Fox said. I’m not responsible.”
 
 ===Chinese===
-“哦，看在上帝份上，”我答道，“别来烦我。再喝点咖啡，紧扣卡尔的论证路线。这是福克斯说的。出了岔子概不负责。”
+“哦，看在上帝份上，”我答道，“别来烦我。再喝点咖啡，紧扣卡尔的论证路线。这是福克斯说的。出了岔子我可不负责。”
 
 ===Original===
 “Deuced queer,” Soane muttered. He began to scribble with a pencil. From the tone of his voice I knew that he had reached the precise stage at which something brilliant﻿—the real thing of its kind﻿—might be expected.
@@ -298,13 +298,13 @@ Soane had got hold of a couple of long-stalked glasses. They clinked together wh
 But that was precisely it﻿—it would “shake out some of the supporters,” and give Gurnard his patent excuse. Churchill, I knew, would stick to his line, the saner policy. But so many of the men who had stuck to Churchill would fall away now, and Gurnard, of course, would lead them to his own triumph.
 
 ===Chinese===
-可偏偏就是这个——它正要“抖落掉一批支持者”，正好给格纳德送上一个现成的借口。我知道，丘吉尔会守住他的路线，那更稳妥的政策。可是那么多一直拥附丘吉尔的人，如今要溃散了，而格纳德，当然，会率领他们去成就他自己的凯旋。
+可偏偏就是这个——它正要“抖落掉一批支持者”，正好给格纳德送上一个现成的借口。我知道，丘吉尔会守住他的路线，那更明智的政策。可是那么多一直拥附丘吉尔的人，如今要溃散了，而格纳德，当然，会率领他们去成就他自己的凯旋。
 
 ===Original===
 It was a criminal verdict. Callan had gone out as a commissioner﻿—with a good deal of drum-beating. And this was his report, this shriek. If it sounded across the housetops﻿—if I let it﻿—goodbye to the saner policy and to Churchill. It did not make any difference that Churchill’s *was* the saner policy, because there was no one in the nation sane enough to see it. They wanted purity in high places, and here was a definite, criminal indictment against de Mersch. And de Mersch would﻿—in a manner of speaking, have to be lynched, policy or no policy.
 
 ===Chinese===
-这是一纸刑事判词。卡伦当初是作为特派员出去的——一路锣鼓喧天。这便是他的报告，这一声尖啸。它若响彻各家的屋顶——若我放它响——那就永别了，更稳妥的政策，永别了，丘吉尔。丘吉尔的政策纵然真的更稳妥，也无济于事，因为全国再没有一个头脑够清醒的人看得见这一点。他们要的是高位的清白，而这里正好有一纸明白确凿的刑事控状，控的是德·默施。于是德·默施就——不妨这么说吧——非被私刑处死不可，还讲什么政策不政策。
+这是一纸刑事判词。卡伦当初是作为特派员出去的——一路锣鼓喧天。这便是他的报告，这一声尖啸。它若响彻各家的屋顶——若我放它响——那就永别了，更明智的政策，永别了，丘吉尔。丘吉尔的政策纵然真的更明智，也无济于事，因为全国再没有一个头脑够清醒的人看得见这一点。他们要的是高位的清白，而这里正好有一纸明白确凿的刑事控状，控的是德·默施。于是德·默施就——不妨这么说吧——非被私刑处死不可，还讲什么政策不政策。
 
 ===Original===
 She wanted this, and in all the earth she was the only desirable thing. If I thwarted her﻿—she would﻿ ﻿… what would she do now? I looked at Soane.
@@ -377,8 +377,6 @@ I understood that they were loading the carts for the newspaper mails. There was
 
 ===Chinese===
 我明白过来，他们是在往车上装报纸，好发邮班。还来得及叫他们停住。我霍地起身，疾步走向窗前。我正要喊他们别装了。我一把推开窗扉。
-
----
 
 ===Original===
 Of course, I did not stop them. The solution flashed on me with the breath of the raw air. It was ridiculously simple. If I thwarted her, well, she would respect me. But her business in life was the inheritance of the earth, and, however much she might respect me﻿—or by so much the more﻿—she would recognise that I was a force to deflect her from the right line﻿—“a disease for me,” she had said.

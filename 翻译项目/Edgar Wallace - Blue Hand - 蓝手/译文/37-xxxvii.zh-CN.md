@@ -28,8 +28,6 @@ Jim was sitting in his room, his head in his hands, when the telephone bell rang
 
 电话铃响的时候，吉姆正坐在自己房里，双手抱着头。他恹恹地起身去接电话。是玛丽小姐打来的。
 
----
-
 ===Original===
 
 “Eunice is on the northern train that has just left the station,” she said, speaking rapidly. “We are trying to stop it at Willesden, but I am afraid it will be impossible. Oh, for God’s sake do something, Jim!”
@@ -50,8 +48,6 @@ He dropped the receiver, threw open the door and ran downstairs. In that moment 
 
 他撂下听筒，一把推开门，冲下楼去。就在那一刻，他拿定了主意。他脑际电光石火般闪回一个晴朗的午后：那天尤妮斯依在他身旁，两人看着一个胆大包天的小男孩，攀着一条横跨铁道、连通两侧的电报线，把自己一点点荡过了线路。他一头扎进院子；翻上墙头时，他听见了火车在隧道里轰隆轰隆的声响。
 
----
-
 ===Original===
 
 It would be moving slowly because the gradient was a stiff one. From which tunnel would it emerge? There were two black openings and it might be from either. He must risk that, he thought, and reaching up for a telegraph wire, swung himself over the coping. The wires would be strong enough to hold a boy. Would they support him? He felt them sagging and heard an ominous creak from the post which was in the courtyard, but he must risk that too. Hand over hand he went, and presently he saw with consternation the gleam of a light from the farther tunnel. In frantic haste he pulled himself across. There was no time for caution. The engine, labouring heavily, had passed before he came above the line. Now he was over the white-topped carriages, and his legs were curled up to avoid contact with them. He let go and dropped on his foot. The movement of the carriage threw him down and he all but fell over the side, but gripping to a ventilator, he managed to scramble to his knees.
@@ -67,8 +63,6 @@ He realized, when they came out again into the open, that it was raining, and ra
 他刚跪起身，就看见了前方的危险：火车正驶进第二条隧道。他只来得及整个人平趴在车顶上，紧跟着就被满隧道的硫磺烟气熏得几乎窒息。他没上错车——这一点他趴在那儿喘着咳着也确信无疑——只是等司机开始提速，就得拿出全部的力气，才守得住身上这个位置。
 
 等火车再度冲出隧道、来到露天，他才发觉天上下着雨，而且下得很凶。不消几分钟他就湿了个透，可他咬紧牙关，死死抓住那险处不放。玛丽小姐能在威利斯登拦下这趟火车吗？等火车一阵风似的掠过那座枢纽站、车速一分钟快过一分钟时，答案便揭晓了。
-
----
 
 ===Original===
 
@@ -86,8 +80,6 @@ It seemed a century before there came from the darkness ahead a bewildering tang
 
 仿佛过了一整个世纪，前方黑暗里才乱纷纷地亮起一团红红绿绿的灯光。快到拉格比了，火车已经在减速。忽然，它异常急促地停了下来，吉姆一下被甩脱了抓握。他慌乱中猛抓最近的通风器，却抓了个空，咚的一声摔下陡峭的路堤，一连翻滚了好几滚……再一转眼，他扑通一声落进了水里。
 
----
-
 ===Original===
 
 The journey had been one of terror for Eunice Danton. She understood now the trick that had been played upon her. Digby Groat had known she would never leave willingly and had feared to use his dope lest her appearance betrayed him. He had guessed that in his disguise of the woman in black she would obey him instantly, and now she began to understand why he had chosen evening dress for her.
@@ -103,8 +95,6 @@ He had drawn the blinds of the carriage and was smoking a cigarette.
 「你要把我带到哪儿去？」她问。
 
 他已拉上车厢的遮帘，正抽着一支烟。
-
----
 
 ===Original===
 
@@ -122,8 +112,6 @@ There was only one carriage on the train which was not a corridor car, and Digby
 
 「这天气真够呛的。」他一边重新放下遮帘一边说。「好了，尤妮斯，做个明白事理的姑娘吧。比起嫁给我来，还有更糟的事会落到你头上呢。」
 
----
-
 ===Original===
 
 “I should like to know what they were,” said Eunice calmly. The effect of the drug had almost worn off and she was near to her normal self.
@@ -139,8 +127,6 @@ There was only one carriage on the train which was not a corridor car, and Digby
 「我早跟你说过，」迪格比朝天花板吐出一个烟圈，「要是你自己的想象力给不出一个更坏的选项，那你就是个少见的蠢丫头——可你并不蠢。」他顿了顿。突然，他换了腔调，把烟卷扔到地上，走过来在她身边坐下。「我要你，尤妮斯。」他说，声音发颤，眼睛像两颗炽燃的星。「你不明白我非要你不可？不明白你是我少不了的人？如今没有你，我活不下去。我宁可看着你死，我自己也陪着死，也不会把你交到吉姆·斯蒂尔手里，交到任何男人手里。」他的胳膊搂着她，脸凑得那么近，她能觉出他急促的呼吸扑在自己脸颊上。「你明白吗？」他压低声音说。「我宁可看着你死。这个选项，留给你自己细细掂量。」
 
 「还有比死更糟的事。」
-
----
 
 ===Original===
 
@@ -158,8 +144,6 @@ She feared him more now in his grotesque woman garb, with that smile of his play
 
 他这会儿一身怪诞的女人装束，薄唇上挂着那丝笑意，比先前他把她搂在怀里、滚烫的吻雨点般落满她一脸时，更叫她害怕。可怕的，是那双黑眼睛后面那颗头脑——那颗冷静、工于心计的头脑，把这场绑架筹划得如此周密，以致她做梦也没疑心自己中了圈套——吓住她的是这个。他眼下打的什么算盘？她暗自思忖。他要从拉格比脱身，又安排下了什么法子？他不会不知道，那儿的站务人员正在等着搜他。
 
----
-
 ===Original===
 
 Lady Mary had seen her and recognized her and would have telegraphed to the officials to search the train. The thought of Lady Mary started a new line of speculation. Her mother! That beautiful woman of whom she had been jealous. A smile dawned on her face, a smile of sheer joy and happiness, and Digby Groat, watching her, wondered what was the cause.
@@ -175,8 +159,6 @@ She puzzled him more than he puzzled her.
 她让他捉摸不透，胜过他让她捉摸不透。
 
 「你笑什么？」他好奇地问。她抬眼看他，笑容从脸上敛去。「你在想着到了拉格比就会有人来救你。」他打趣道。
-
----
 
 ===Original===
 
@@ -197,8 +179,6 @@ He looked at her.
 「别用那个，别用那个。」她哀求道。「求求你别那样。」
 
 他望着她。
-
----
 
 ===Original===
 

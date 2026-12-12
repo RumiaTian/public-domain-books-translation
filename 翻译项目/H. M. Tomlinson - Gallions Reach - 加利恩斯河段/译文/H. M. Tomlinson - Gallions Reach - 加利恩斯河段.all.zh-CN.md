@@ -228,7 +228,8 @@ Still, there Baal was. No escape. Serve the god, or be offered up. Only graduall
 He fingered one of the specifying labels. All the samples were labelled, though the marks on the tags were as mysterious as the stuff they indicated. They announced merely the names of ships, and seasons, and the cabalistic port-marks of consignors. The objects mostly were but mummied relics, odorous suggestions entirely foreign, so that they gave Jimmy’s room at Perriam’s, to a caller, an indefinable air, as though it were concerned with the subtle traffic of Oriental mysteries. But Colet himself did not know the origin of most of the samples which littered his desk, nor what form they had when alive in whichever far islands and coasts were their homes. He did not always know for what purposes they were used here. Some were in bottles, with names, like collars, about their necks. Others were in trays, in packets of blue paper, in bundles of sticks. They were but names and markets to Colet. They were good names, though: mace, turmeric, myrobalans, cinnamon, benzoin, lac, gambir, annatto. So were the names of the ships which brought over the stuff, names of eastern cities and countries, names out of the *Iliad*, names out of English literature. But he never saw even the ships. They, too, were but names. Nothing of all this was alive. There was not a whisper of the voyages of the ships, except a rare call from the river when he was working late, the city was quiet, and the wind was southwest and wet. That was a strange warning, the voice of a ship. He would never get used to it. When he heard it, he stopped and listened. It was like Kuan-yin. It did not belong to his world, and was disturbing as well as heartening. It would be impossible to continue amid the unrealities of the city, with its yet certain penalties for the misreading of its arbitrary symbols, without those warnings of a life and beauty beyond. The call of a ship at night, the strange smell of a sample, at times seemed to diminish Perriams to an unimportance which he half deplored; but there he was, one of its figures. It is bad to guess the relativity of one’s urgent and onerous duties. That begins a creeping paralysis.
 
 ===Chinese===
-然而，巴力终究在那里。无可逃遁。要么事奉这神，要么被献上祭坛。唯有渐渐地，观音——异己事物之中的一个慈惠而莹澈的象征——才从他思绪的燥热旋涡里透现出来。他若离开那个地方，还有什么是可做的？他初去那里时，父亲告诉他，他这辈子的前程成了。成了什么？那尊偶像一直垂着眼睛，望他的写字垫板。前几天那一带人人都说他运气多么好。他坐上那把交椅的时候，还在「船」酒馆（The Ship）请小伙子们喝过香槟。然而他从不觉得那当真是他的椅子，哪怕肚里灌了半瓶葡萄酒。这是怎么说？佩里亚姆是对的。某种隐秘的保留——连他自己也只有朦胧的知觉——警告他，他并不在自己的本分之地。从来就不曾在本分之地；总觉得自己只有一半在场，哪怕当年还是个城里的孩子。兴许是魂不守舍。可是商业这东西总有点蹊跷，仿佛它只要一个人的半边，而且是最坏、最精明的半边。然而它也有它的可乐之处。他面前那一摊热带物产的谜样样品的杂乱，不亚于一批好书散落开来。那气味，你可以嗅了又嗅。
+
+然而，巴力终究在那里。无可逃遁。要么事奉这神，要么被献上祭坛。唯有渐渐地，观音——异己事物之中的一个慈惠而莹澈的象征——才从他思绪的燥热漩涡里透现出来。他若离开那个地方，还有什么是可做的？他初去那里时，父亲告诉他，他这辈子的前程成了。成了什么？那尊偶像一直垂着眼睛，望他的写字垫板。前几天那一带人人都说他运气多么好。他坐上那把交椅的时候，还在「船」酒馆（The Ship）请小伙子们喝过香槟。然而他从不觉得那当真是他的椅子，哪怕肚里灌了半瓶葡萄酒。这是怎么说？佩里亚姆是对的。某种隐秘的保留——连他自己也只有朦胧的知觉——警告他，他并不在自己的本分之地。从来就不曾在本分之地；总觉得自己只有一半在场，哪怕当年还是个城里的孩子。兴许是魂不守舍。可是商业这东西总有点蹊跷，仿佛它只要一个人的半边，而且是最坏、最精明的半边。然而它也有它的可乐之处。他面前那一摊热带物产的谜样样品的杂乱，不亚于一批好书散落开来。那气味，你可以嗅了又嗅。
 
 他用手指拨弄着一张标明规格的标签。所有样品都挂着标签，虽然吊牌上的记号同它们所指的那些货物一样神秘。它们不过标着船名与时令，还有发货人那些符箓似的口岸标记。这些东西多半只是木乃伊式的残骸，气味全然陌生而引人悬想，于是它们给吉米在佩里亚姆的这间屋子，在来客眼里平添了一种说不出的气息，仿佛这屋子经营的是东方奥秘的精微交易。可科利特自己并不知道摊满他书桌的多数样品的来历，也不知道它们活着的时候、在以远方的岛屿和海岸为家的时候，是什么模样。他也并非总知道它们在这里派什么用场。有的装在瓶里，名字像项圈似的围在瓶颈上。有的盛在浅盘里，包在蓝纸包里，扎成一束束的枝条。对科利特，它们只是名字与市场。倒都是好名字：肉豆蔻衣、姜黄、诃子、肉桂、安息香、虫漆、黑儿茶、胭脂树红。把那些货运来的船，名字也是好的：东方城郭与国度的名字，《伊利亚特》（Iliad）里的名字，英国文学里的名字。可他连船也从未见过。它们也不过是名字。这一切没有一样是活的。船的航程连一丝声息也没有，只有偶尔一回，趁他熬夜办公、城市静了、风是潮润的西南风，从河上飘来的一声呼喊。那是一种奇特的警讯，一条船的声音。他永远不会习惯它。一听见，他便停下笔来听。它像观音。它不属于他的世界，扰人，又鼓舞人。若没有那些来自界外的生命与美的警讯，要在这座城市的种种虚幻之间撑下去——在那里，误读了它专横的符号，惩罚必定跟着来——是不可能的。夜里一条船的呼喊，一份样品的奇味，有时似乎把佩里亚姆缩到了无足轻重的地步，这叫他半带惆怅；可他就在那里，是它的一个人物。去揣想自己那些急迫而繁重的职守的相对性，是要不得的。那会启动一场悄悄蔓延的瘫痪。
 
@@ -356,6 +357,7 @@ Perplexing, with that thought of a nice girl in a green coat who had gone out of
 ---
 
 ===Chinese===
+
 「拦不住她呀。我离她就跟我现在离你这么近，真的。」
 
 「是啊。手一松撂下那只包，人就翻下去了。瞧着是个好姑娘。」
@@ -363,6 +365,8 @@ Perplexing, with that thought of a nice girl in a green coat who had gone out of
 「穿件绿外套。一句话也没说。」
 
 心里揣着那个穿绿外套的好姑娘——她就这样突然走出了四月——再要从勒德盖特圆环（Ludgate Circus）那边急匆匆赶回家去的热切人群中焦躁地挤过去，实在叫人发懵。他们对此一无所知。那股生命之流里，不过又破掉了一个泡。一段插曲罢了：一个姑娘，在旁人欢度半天假的时候，翻下桥去。在圆环旁的拐角，他觉出自己想喝一杯。非喝不可。他离开天光，走进铁路底下一座拱顶阴凉的地窖。里面灯已点亮。它又通向另一些低矮的洞穴，拱顶幽暗。酒桶贴墙排成行，桶的龙头下挂着小小的白桶。一位著名文人独自坐着——吉米认出了他，因为他比那幅人人熟悉、放诞夸张的漫画还要耐看——黑色披风从肩头垂下来，坐在一张圆桌边；在那团开阔的浑圆旁边，那桌子就像玩具屋里拿出的一件玩物。他膝上捧着一盏相比之下小得可怜的圆球般的酒，一脸孩子气的信赖和出神的极乐。男人们站着交谈，带着酒精释放出来的那种急促而推心置腹的亲热。柜台边一字排开几张高脚凳，凳面窄小。吉米登上紧挨着一个大块头的高脚凳；那人紧绷绷的下半身在他的底座上鼓成浑圆的一团。那大块头背过身去，正焦急地同另一个男人商量。吉米要了勃艮第葡萄酒（Burgundy）和一盘三明治。他一边望着墙上一幅描绘豪饮盛宴的画——画里一位仙女正从一只高脚酒杯里升起来，向两个穿燕尾服的男人推销一种名牌香槟——一边想着那个素不相识的绿衣姑娘。
+
+---
 
 ===Original===
 "Not me," he heard the hulk say earnestly at last to his friend. "Not me, Charley. I can't. I can't go back. I couldn't apologise to Harmsworth."
@@ -430,7 +434,8 @@ She turned, in a petulant dismissal of Jimmy, to her companions. She was wasting
 Doris Oliver was looking at Helen with her black eyebrows arched over her childish face in an expression of querulous languor. Her elbows were on the table, and her pale hands drooped towards each other like two lilies which had been communing on their stalks, but had fallen asleep. Doris was a wily elf, Helen thought. Helen wondered whether a girl ought to wear her hair like that. It was as smooth as an Indian carving in ebony, and so coaxed down to her thin cheeks that it left only a white triangle of forehead, and was coiled into neat bosses over her ears. Could there be a prim wanton? Doris looked like it, fastidious but hungry. A pallid little Quakeress with florid lips.
 
 ===Chinese===
-海伦·丹尼（Helen Denny）在餐室的另一头，一面望着门，一面禁不住让目光时而懒懒地溜向那位音乐家。她认得那张脸上流露的俗气，可那是一张男人的脸。那张傲慢的嘴，绝不会因一声温柔的恳求便软化服输，除非出于屈尊俯就。而屈尊俯就自有滋味，尤其对那些自己也惯于摆出骄傲与冷漠、以此胁迫旁人的人。他那双阴沉的眼睛专横，带着偷猎的贼气。他知道她一直在看他。那张宽脸盘的线条，像獒犬的一样分明。他是个野人，可野人自有野人的路数。吉米（Jimmy）还没有来。时候不早了。那个呆子会记得他们今晚在哪儿吗？吉米是个怪人。看不出他到底是像孩子一样单纯，还是像罪恶一样老到，因此提不起多大的兴致。不，不是老到；这么说不公平。她喜欢他那种安静的随意。那看上去很像智慧。吉米是靠得住的。可他的克制叫人心痒难熬。克制，原是随意身上一种令人费解的品性。
+
+海伦·丹尼（Helen Denny）在餐厅的另一头，一面望着门，一面禁不住让目光时而懒懒地溜向那位音乐家。她认得那张脸上流露的俗气，可那是一张男人的脸。那张傲慢的嘴，绝不会因一声温柔的恳求便软化服输，除非出于屈尊俯就。而屈尊俯就自有滋味，尤其对那些自己也惯于摆出骄傲与冷漠、以此胁迫旁人的人。他那双阴沉的眼睛专横，带着偷猎的贼气。他知道她一直在看他。那张宽脸盘的线条，像獒犬的一样分明。他是个野人，可野人自有野人的路数。吉米（Jimmy）还没有来。时候不早了。那个呆子会记得他们今晚在哪儿吗？吉米是个怪人。看不出他到底是像孩子一样单纯，还是像罪恶一样老到，因此提不起多大的兴致。不，不是老到；这么说不公平。她喜欢他那种安静的随意。那看上去很像智慧。吉米是靠得住的。可他的克制叫人心痒难熬。克制，原是随意身上一种令人费解的品性。
 
 她赌气似的把吉米撇开，转向同伴们。她这是在白白浪费这个晚上。他在哪儿都无关紧要。他掖藏得太多。他永远不会被生活触动。多半他还在办公室里恪尽职守，确保那些烦扰他的事情各走各的正路。你永远说不清他心里装着什么。他只是一副仿佛知道的样子。朋友说出一句妙语，他惯常的回应是快活地呵呵一笑。也许过了几个钟头，他会就那句话对她发一点议论。可到了那时，他的话纵然惊人，也为时已晚，白白糟蹋了。吉姆要么全不在意旁人的看法，要么就是没有察觉，人们原是好奇而好挑剔的。这样一个男人究竟属哪一种，不容易看清：每当朋友们被某件激起了兴致的事情聚到一处，他的眼睛却往往望着别处、望着远处；那时他若开口，那口气也是一个脾气虽好、心里另有所思的人。他若真有更好的东西，那是什么？她但愿自己知道。
 
@@ -446,13 +451,14 @@ Doris Oliver was looking at Helen with her black eyebrows arched over her childi
 A plump young man sitting next to Doris, whose happy grin, which never left him, suggested that he was cherishing a ridiculous world because it was so amusing, leaned forward eagerly, as though he were going to add a jocund comment, but he saw that Helen’s attention had wandered. He checked himself, with his mouth a little open. His good teeth, and his fair hair which stood upright as if in constant astonishment, made it right for him to smile with his mouth a little open in cheerful interest. He thought, as he appreciated Helen, that Jim Colet must be a cool customer. Helen distinguished their table. She was the picture of the place. That is, if you liked ’em heroic. Too classical for him. She might be warm, but not cosy. A little haughty, except with those she acknowledged. He did not think she had accepted him. It was hard to learn that from a woman whose profile was like﻿—it would have been like Brynhild’s, only she was too quick for a Teutonic goddess. She was wasted on a chap whose game was bales and casks and all that. Such a fellow could do nothing with a bosom which was meant for privileged joy. Beside her, Doris was a peevish child. All the same it would not be pleasant to annoy Helen. Those little lines were not at the corners of her mouth for nothing. Things had fallen a bit flat this evening. He must talk.
 
 ===Chinese===
+
 「今天下午我看见吉米了。」
 
 「是吗？他说什么了？我有一个礼拜没见着他了。」
 
 「哦，他可没看见我。吉米从来谁也看不见。」多丽丝拨弄着她那串清透的水晶项链，用一只倦怠的手晃着它。「我去萨弗伦山（Saffron Hill）听『第十二弥撒』（Twelfth Mass）来着。他站在勒德盖特圆环（Ludgate Circus），那样子，仿佛刚同他的造物主谈过一场话，而且谈得不满意。随后一辆公共汽车插了进来。他就不见了。兴许给一辆烈焰腾腾的汽车接引升天了。无影无踪。」
 
-多丽丝身旁坐着一位胖乎乎的年轻人，脸上那副快活的龇牙笑从不退场，仿佛在说：这个世界荒唐，可荒唐得实在有趣，因此要倍加疼爱。他急切地探身向前，像要凑一句妙语，却看见海伦的注意力已经飘远了。他刹住自己，嘴微微张着。一口好牙，一头浅发根根直竖，仿佛时刻处在惊愕之中——有了这两样，他嘴微张、兴冲冲微笑的样子便显得恰到好处。他一边打量海伦，一边想，吉姆·科利特（Jim Colet）准是个沉得住气的主儿。海伦给他们这张桌子撑足了体面。她是这地方的一幅画。当然，前提是你喜欢英雌气的那一型。对他来说太古典了。她或许是热烈的，却不清暖可人。有点倨傲，只对她认可的人才不这样。他可不认为她已经接纳了自己。这层意思很难从这样一个女人身上领教：她的侧影像——本该像布伦希尔德（Brynhild），只是对一位条顿女神来说，她太迅捷了。她跟了一个做大包货桶那类买卖的家伙，真是白掷了。这样一个男人，对一副生来只配承领特权之乐的胸脯，是无能为力的。在她旁边，多丽丝成了个动辄撒气的孩子。话虽如此，惹恼海伦总不会愉快。她嘴角那几道细纹，可不是无缘无故生出来的。今晚的局面有点冷。他得说话。
+多丽丝身旁坐着一位胖乎乎的年轻人，脸上那副快活的龇牙笑从不退场，仿佛在说：这个世界荒唐，可荒唐得实在有趣，因此要倍加疼爱。他急切地探身向前，像要凑一句妙语，却看见海伦的注意力已经飘远了。他刹住自己，嘴微微张着。一口好牙，一头浅发根根直竖，仿佛时刻处在惊愕之中——有了这两样，他嘴微张、兴冲冲微笑的样子便显得恰到好处。他一边打量海伦，一边想，吉姆·科利特（Jim Colet）准是个沉得住气的主儿。海伦给他们这张桌子撑足了体面。她是这地方的一幅画。当然，前提是你喜欢英雌气的那一型。对他来说太古典了。她或许是热烈的，却不温存可人。有点倨傲，只对她认可的人才不这样。他可不认为她已经接纳了自己。这层意思很难从这样一个女人身上领教：她的侧影像——本该像布伦希尔德（Brynhild），只是对一位条顿女神来说，她太迅捷了。她跟了一个做大包货桶那类买卖的家伙，真是白掷了。这样一个男人，对一副生来只配承领特权之乐的胸脯，是无能为力的。在她旁边，多丽丝成了个动辄撒气的孩子。话虽如此，惹恼海伦总不会愉快。她嘴角那几道细纹，可不是无缘无故生出来的。今晚的局面有点冷。他得说话。
 
 ===Original===
 “I say, Doris,” he said, “I’ve been reading that book of new poems you lent me. Many thanks. But what’s it about?”
@@ -466,9 +472,10 @@ His grin broadened. “All I can say is, my dear, give me the old songs, though 
 “Well, I couldn’t get them out of footnotes and the poetry all in one stride, could I? But Doris, they were very clever and insulting poems, I think. Sing a song of mockery. Is that the latest? But it was a surprising little book, though it smelt like the dissection of bad innards.”
 
 ===Chinese===
+
 「我说，多丽丝，」他说，「你借我的那本新诗集，我读了。多谢。可它写的是什么？」
 
-多丽丝正晃着她的珠链。「借你的时候就想着你会不会问这个，不过我本该知道你准会问。你该上生物学那儿换点零钱。」
+多丽丝正晃着她的珠链。「借你的时候就想着你会不会问这个，不过我本该知道你准会问。你该从生物学里换换口味。」
 
 他的笑口咧得更大了。「我只能说，亲爱的，还是给我老歌吧，尽管我唱不来，要是新歌就是那副样子。诗歌要精神分析的脚注和黑人神话干什么？」
 
@@ -488,6 +495,7 @@ There was a quiet chuckle above him.
 Jimmy blinked obediently towards the princess, but saw no distinguishing back in that direction. The Russian dancers, entertained by a newspaper proprietor, were very engaging. The long room, with its vistas deepening into a sort of maroon haze, was warm and chromatic, and sparkling with eager noises at the level of the table lights. Everybody seemed to be enjoying it. He looked at Helen with some concern, but she was talking calmly to Doris. The biologist was relating a story happily to a girl Colet did not know. Plenty of cheerful common sense about that scientist. A healthy boy. A waiter came, performed some legerdemain at the table swiftly but noiselessly, bent over him in confidential and unexpected solicitation, and left him. He could hear only fragments of the conversation.
 
 ===Chinese===
+
 他头顶上响起一声轻轻的笑。
 
 「你好啊，吉姆。我们一直等你呢。来吧。也就刚到汤，午夜之前别指望再往前挪多少。」
@@ -496,7 +504,7 @@ Jimmy blinked obediently towards the princess, but saw no distinguishing back in
 
 「所以侍者们才没有工夫。」那位轻快的年轻人接着说。「坐吧，让苏弗雷塔给你提提神。瞧奥尔加公主（Princess Olga）。那边还有满满一桌俄国舞蹈家。满屋子都是冷盘。」
 
-吉米乖乖地朝公主那边眨了眨眼，却在那个方向没看出什么出众的背影。那桌由一位报业老板做东的俄国舞蹈家，很是惹眼。长长的餐室，景深一道道沉入一种褐紫红的薄霭，暖融融、五彩缤纷，桌面灯的高度上浮动着热切的声响，晶莹闪烁。人人似乎都乐在其中。他略带关切地看了看海伦，好在她正平静地同多丽丝说话。生物学家正眉飞色舞地给一位科利特不认识的姑娘讲故事。那位科学家浑身是快活的常识。一个健康的孩子。一名侍者走来，在桌旁迅捷而无息地变了一套戏法，又朝他俯下身，用一种推心置腹却出人意料的殷切低语，随即走开。谈话他只听得见零星片段。
+吉米乖乖地朝公主那边眨了眨眼，却在那个方向没看出什么出众的背影。那桌由一位报业老板做东的俄国舞蹈家，很是惹眼。长长的餐厅，景深一道道沉入一种褐紫红的薄霭，暖融融、五彩缤纷，桌面灯的高度上浮动着热切的声响，晶莹闪烁。人人似乎都乐在其中。他略带关切地看了看海伦，好在她正平静地同多丽丝说话。生物学家正眉飞色舞地给一位科利特不认识的姑娘讲故事。那位科学家浑身是快活的常识。一个健康的孩子。一名侍者走来，在桌旁迅捷而无息地变了一套戏法，又朝他俯下身，用一种推心置腹却出人意料的殷切低语，随即走开。谈话他只听得见零星片段。
 
 ===Original===
 “Got no time for him. When I open that man’s books, only a little lymph comes out,” said the biologist.
@@ -718,13 +726,14 @@ He did not sit down. He stood with an elbow on the mantelpiece, and examined a T
 “Why, aren’t you going to stay?” She looked down, and paused. “You’ve only just come,” she said very quietly. He did not answer, and she said more. He vaguely wondered whether he rightly understood her. The courage of this woman! He dared not look at her. His own sensations were baffling, but somehow he remained rigidly outside himself, so that his body could not act, as though he were afraid, not of her, but of coming too close to himself. There was something more important. She took a step back, and her arm, which had been raised towards him, fell to her side, as though she had forgotten it was raised. He had no sense.
 
 ===Chinese===
+
 他们上楼进了她的寓所。她就在那儿，冷静、聪明、奢华，身前身后围着她的书和画，是伦敦所能给一个男人的一切里最好的。而他站在这儿，像一头灰色的长耳朵牲口，两不相入。她用一个克制的小手势迎他，有那么一秒钟，坦然而亲密地接住他的目光。他们尽可算这座城里仅有的两个人。他确信，她的眼睛能同那尊罗汉（Lohan）安详地对视，哪怕佛陀（Buddha）的这位弟子血肉俱全地立在面前。那倒够那罗汉忙一阵子的。
 
 他没有坐下。他撑着一只手肘立在壁炉架前，端详一尊塔纳格拉（Tanagra）小陶俑。它活脱是缩小了几号的海伦。
 
 「来了，吉姆。你的烟斗呢？」她抬起一条手臂——这条手臂若装在希腊大理石像上，准会叫他心醉——按了按他的肩。他注意到她白皙的手上的绿松石。他沉进椅子里。她坐在椅子扶手上，她说了什么，他没有听进，因为她的声音远得像一件刚刚记起的事。身边那条大腿丰满的曲线，非但不像雕像的曲线那样叫他餍足，反而搅得他方寸大乱，那切近使他焦虑。这是危险的；而她说过，『把他们打发掉』。这句话他忘不掉。他不愿亵渎生活。这里没有情谊。他站起来，迎住她的目光。她正怀着迷人的惶惑，耐心地注视他。
 
-「怎么，你不留下了？」她垂下眼，顿了顿。「你才刚来。」她极轻地说。他没有回答，她又说了几句。他模糊地疑心，自己是否真听懂了她。这个女人的胆量！他不敢看她。他自己的感觉纷乱难解，可不知怎的，他始终僵僵地置身己外，叫他的身体动弹不得，仿佛他怕的不是她，而是离自己太近。还有更要紧的事。她退后一步，那条朝他抬起的手臂垂落到身侧，仿佛忘了它曾经抬起。他毫无知觉。
+「怎么，你不留下了？」她垂下眼，顿了顿。「你才刚来。」她极轻地说。他没有回答，她又说了几句。他模糊地疑心，自己是否真听懂了她。这个女人的胆量！他不敢看她。他自己的感觉纷乱难解，可不知怎的，他始终僵僵地置身己外，叫他的身体动弹不得，仿佛他怕的不是她，而是离自己太近。还有更要紧的事。她退后一步，那条朝他抬起的手臂垂落到身侧，仿佛忘了它曾经抬起。他真是不开窍。
 
 ## V / 五
 
@@ -924,9 +933,10 @@ The talker glanced furtively at Jimmy beside him, who was gazing in evident abst
 The other fellow removed his pipe. “Police know?” he asked.
 
 ===Chinese===
-他拿不准自己在酒馆里想要什么。一个利落的酒馆伙计倒像是知道，便给他端了上来。那伙计斜视。那是种好斜视。它使这家伙显得客气。他在长凳上坐下，旁边是个粗汉，正用沉重的手捶着桌子，以强调一件不得不压着嗓子、却仍沙哑地讲给同伴听的事，那同伴闭着眼睛听，嘴里嘬着一支烟斗。
 
-「我问你。换了你，你会怎么办？」那瘦子没有睁眼。他郑重其事地点了点头。
+他拿不准自己在酒馆里想要什么。一个利落的酒馆伙计倒像是知道，便给他端了上来。那伙计斜视。那是种好斜视。它使这家伙显得客气。他在长凳上坐下，旁边是个粗汉，正用沉重的手捶着桌子，以强调一件不得不压着嗓子、却仍沙哑地讲给同伴听的事，那同伴闭着眼睛听，嘴里嘬着一支烟斗。「我问你。换了你，你会怎么办？」那瘦子没有睁眼。他郑重其事地点了点头。
+
+说话的人偷偷瞥了一眼身旁的吉米，吉米正明显出神地望着烟雾缭绕中的一只玻璃灯罩。这汉子没系领子，伸出一根手指，从紧勒的衬衫领口里松了松又粗又湿的脖子，不耐烦地难受地龇了龇牙。「那婆娘我真是受够了。实在受够了。可那一下总算堵住了她的嘴。就是这么回事，比尔（Bill）。明天早上我不露面了。」
 
 另一个家伙把烟斗从嘴里拿开。「警察知道吗？」他问。
 
@@ -952,9 +962,10 @@ Jimmy felt a change of thought. It went over him with a glow of pleasure. He smi
 The distraction grew still more pleasing, though Jimmy thought it might be better to go. Yet not too soon. He maintained his friendly smile, and took a drink.
 
 ===Chinese===
+
 「别慌，」他说，「我不知道你们在谈什么。」
 
-「慌！」大块头朝他朋友偏了偏头。「听见没有，比尔（Bill）？他问我慌不慌。」他毅然把脸转了回来。「络腮胡，别在这儿多待一刻。这家酒馆伤身。明白我的意思吗？你还有别的事要办，就办去。」
+「慌！」大块头朝他朋友偏了偏头。「听见没有，比尔？他问我慌不慌。」他毅然把脸转了回来。「络腮胡，别在这儿多待一刻。这家酒馆伤身。明白我的意思吗？你还有别的事要办，就办去。」
 
 这个排遣越来越叫他受用了，虽然吉米觉得也许还是走的好。可也别急着走。他保持着友好的微笑，喝了一口。
 
@@ -1298,9 +1309,10 @@ After they had solemnly considered the prospect of a world of intangibilities in
 “None of that, now. Of course it is. No good trying to pretend I don’t know the ace of trumps when there’s a name to it. Doctor, you can count money, which is treasure, and what more do you want?”
 
 ===Chinese===
+
 众人郑重其事地悬想了一阵那样一幅前景——一个无形之物的世界，名字与兆象在喑哑而眩晕的流变中互相易位，名字与含义在每一个旁观者眼里各不相同——随后贝内特开了口。
 
-「好好好，算你有理，大夫。我不争了。可是感谢上帝，有一样有名字的东西是实打实的——钱。这个你否认不了。你把这个留给我，其余那些词儿，随你们管它们叫什么，都归你。比寻常的租船合同更叫我心里痒痒的航程，只有书里写的那种，金银岛式的狂欢。那种航程，我会像头一回领到软枕的小舱童那样，欢天喜地签约上船。
+「好好好，算你有理，大夫。我不争了。可是感谢上帝，有一样有名字的东西是实打实的——钱。这个你否认不了。你把这个留给我，其余那些词儿，随你们管它们叫什么，都归你。比寻常的租船合同更叫我心里痒痒的航程，只有书里写的那种，金银岛式的狂欢。那种航程，我会像头一回领到软枕的小舱童那样，欢天喜地签约上船。」
 
 「可要是财宝同钱不是一回事呢……」船医开了腔。
 
@@ -1380,13 +1392,14 @@ Colet protested the simplicity of the task, if he could be trusted with it. His 
 “It’s very good of you. And I can’t make any return. Sure you’ve the time for it? My ship is at Woolwich buoys. There will be a launch at the dockhead in half an hour. That would put you aboard, if you care to go. Could you wait aboard for me? If you would tell Mr. Sinclair, the chief officer, that you are a friend of mine, and that I shall be aboard pretty soon after lunch—! My name is Hale.”
 
 ===Chinese===
+
 「不是素不相识。」吉米说。「我是说，我认得她。我也有一尊——曾经有过一尊——同这尊挺相像。看管好这么一件好东西，不费什么事。当然，要是帮得上忙的话。您的船离这儿远吗？」
 
 「那我真要感激不尽了，先生，实在话。汽船牵牛星号。可您果真能办到吗？这东西我到手才三天，在莱姆豪斯（Limehouse）一家当铺里。我实在抵抗不了它。如今又突然把我调上这条船，一时半会儿还见不着家呢。」
 
 科利特连声申说这差事再简单不过，只要肯放心交给他。他也没有多少要紧事要赶。
 
-「您真是太好了。我也无以为报。您真有这工夫吗？我的船泊在伍利奇（Woolwich）的浮筒。半小时后码头头上有一班交通艇。您若愿意，它就能送您上船。您能替我在船上等一等吗？麻烦您告诉大副辛克莱（Sinclair）先生，说您是我的朋友，说我午后不久便回船——！我姓黑尔（Hale）。」
+「您真是太好了。我也无以为报。您真有这工夫吗？我的船泊在伍利奇（Woolwich）的浮筒。半小时后码头头上有一班交通艇。您若愿意，它就能送您上船。您能替我在船上等一等吗？麻烦您告诉大副辛克莱尔（Sinclair）先生，说您是我的朋友，说我午后不久便回船——！我姓黑尔（Hale）。」
 
 ## VIII / 八
 
@@ -1650,11 +1663,12 @@ Jimmy had heard all this before. It was probably as constant at a ship’s mess-
 “Of course, when we were hairy savages, living on heather tops. Before we learned better manners. I say, Gillespie. Didn’t I ever tell you? There was a Scotchman, an Aberdonian, I sailed with once. He was an engineer, on his first voyage. I had to guess twice before I knew what it was he wished to tell me, but couldn’t pronounce properly. Well, we were coaling out East, and this fellow-countryman of yours was at a hatch with the Chinese Number One. They were rowing. Pidgin-English and your kind of English. You never heard such a shocking noise. The work was getting all balled up. Nothing to do with me, of course, but I strolled along to hear what the trouble was. The young engineer tried to tell me, but the Chink broke in. He was so jolly wild. He pointed at your countryman. ‘Look!’ he said. ‘No speakee English. No speakee Chinee. All same bloody Scotchman.’ ”
 
 ===Chinese===
+
 这一套吉米从前就听见过。在船员的餐桌上，它恐怕同熏鲱鱼一样是老常客。吉莱斯皮的脸阔大而叫人心安，那张脸的古铜色，衬得他的灰眼睛、衬得他一头卷曲粗硬的头发异样地苍白而显眼；他的背脊同那张桃花心木餐桌一样宽。辛克莱尔曾私下向科利特吐露，这位轮机长睡梦里也嗅得出机舱里一星半点的小毛病，还能凭直觉一路摸到那地方去。辛克莱尔此刻一面撕着面包，一面落落大方地招认：倘若苏格兰人会说英语，他也不至于那么强烈地反对他们。
 
 「伙计！我告诉你，不管怎么说，苏格兰话才是正宗的英语。」
 
-「当然喽，那是在我们还是浑身长毛的野人、住在石楠树梢上的时候。还没学会更体面的规矩。我说，吉莱斯皮。这个我没跟过你吗？从前我同船待过一个苏格兰人，阿伯丁（Aberdonian）来的。他是个轮机员，头一回出航。他有心要告诉我一件事，却咬不清字眼，我猜了两遍才明白是件什么事。是这样：我们在东方装煤，你这位同胞跟华人一号（Chinese Number One）在同一个舱口当班。他们吵起来了。洋泾浜英语对你那种英语。你从来没听见过那么难听的吵嚷。活儿眼看搅成了一团糟。当然与我无关，可我踱了过去，听听出了什么麻烦。年轻的轮机员想要向我说明，那中国佬插了嘴。他气得要命。他指着你的同胞。『瞧！』他说。『不会讲英语。不会讲中国话。统统一个样，他妈的苏格兰佬。』」
+「当然喽，那是在我们还是浑身长毛的野人、住在石楠树梢上的时候。还没学会更体面的规矩。我说，吉莱斯皮。这个我没跟你说过吗？从前我同船待过一个苏格兰人，阿伯丁（Aberdonian）来的。他是个轮机员，头一回出航。他有心要告诉我一件事，却咬不清字眼，我猜了两遍才明白是件什么事。是这样：我们在东方装煤，你这位同胞跟华人一号（Chinese Number One）在同一个舱口当班。他们吵起来了。洋泾浜英语对你那种英语。你从来没听见过那么难听的吵嚷。活儿眼看搅成了一团糟。当然与我无关，可我踱了过去，听听出了什么麻烦。年轻的轮机员想要向我说明，那中国佬插了嘴。他气得要命。他指着你的同胞。『瞧！』他说。『不会讲英语。不会讲中国话。统统一个样，他妈的苏格兰佬。』」
 
 ===Original===
 Sinclair went out of the room triumphant while Gillespie was considering a shot at him. The captain took no part in the discussion. “He’s a lively young man,” he remarked to the engineer. “You know, Gillespie, I’m told that I’m a Scot, or that I was.”
@@ -1886,13 +1900,14 @@ At the saloon mess-table the guardians of the ship were allusive about her welfa
 “I’ll see this man,” announced Hale, hastily rising while still the boding symptoms of another exemplary case were unfulfilled. Gillespie shook his paw in appreciative warning over sin.
 
 ===Chinese===
+
 在餐厅的餐桌上，这条船的诸位守护人正旁敲侧击地谈着她的安危。一股洋流的流向一直不顺；她落在估算船位之后七海里。天上的种种征象，引得众人毕恭毕敬地谈起阿拉伯湾（Arabian Gulf）的习性。有人简短地朝气压计指了一指；科利特一面再拿一块吐司，一面暗自忖度，它这一卦占得并不欢喜。高压汽缸犯上了从填料缝里漏气的毛病，喘个不停。「伙计，那可是白白作践力气。」还有，一名甲板水手病倒了。有人提说，多半是热病。
 
 「要不然，是鹿特丹（Rotterdam）沾来的，」辛克莱尔直白地点了一句。
 
 「哎，这股热是会把它逼出来的，」吉莱斯皮应道，一本正经得有滋有味。接着他从自己与罪恶长久厮熟攒下的库存里，亮出几桩骇人的实例。他又从容不迫地铺陈起一个个佐证的案例，离题离得津津有味。
 
-「我去看看这个人，」黑尔说着匆匆起身，这时另一桩示范病例的种种凶兆还没发落完。吉莱斯皮伸手握住他的爪子摇了摇，就着罪恶这桩事，一半赞许，一半儆戒。
+「我去看看这个人，」黑尔说着匆匆起身，这时另一桩示范病例的种种凶兆还没发落完。吉莱斯皮摇了摇自己那只大手，就着罪恶这桩事，一半赞许，一半儆戒。
 
 ===Original===
 Colet accompanied the captain on his way to the forecastle, and he noticed, because the master paused to inspect them, that the fore-hatches were laced over with cordage. The master disappeared within the dark aperture of the forecastle. Colet mounted the ladder to its deck. That was a noble outlook at the beginning of the day. It was dry and red-crusted, weather-stained, isolated as a vantage exposed to an immensity of light. It was solitude. It might have been as old as the sea itself, by the look of it. It was hoar with salt.
@@ -1932,11 +1947,12 @@ It was making her roll. But it was very agreeable. It shook off the weight of th
 Colet made a dramatic appeal to the listening and jealous gods to forget his childish indiscretion. It was only his ignorance. It was born of his trust in his company. He reposed in the faith that the *Altair* was a sound old dear.
 
 ===Chinese===
+
 横浪果真晃得她直摇。可这非常惬意。它抖落了暑热的分量。自打启航以来，这还是头一片配得上『活泼』二字的海面。眼看着甲板渐湿，在一个拐角被一大口欢腾的盐水兜头截住，倒像是动真格的了。喂，辛克莱尔！两人在机舱口遇上时，科利特说起这桩新鲜事。他轻描淡写地说着，抹去眼里的飞沫。辛克莱尔露出有趣的神色，可他的目光在别处。他们驻脚的当口，不得不抓住铁件稳住身子。出乎科利特意料，船的这些动作竟令人振奋。它们把他从一个老旧的思绪重心上挪移了出来。船体左右补偿的节律，是从容而坚实的勇气的量度。
 
 「我说不准，」科利特沉吟道，「可是有一回，就那么一回，我想我会乐意看看这一切不是儿戏的时候，是什么光景。」
 
-「儿戏？」水手嚷道。「儿戏？这话要是出自身人嘴里，我准得叫他别犯傻。」
+「儿戏？」水手嚷道。「儿戏？这话要是出自旁人嘴里，我准得叫他别犯傻。」
 
 科利特朝那些谛听着的、善妒的众神发去一通做戏般的呼吁，求他们忘掉他这孩子气的轻率。那不过是他的无知。那是打他对同船伙伴的信赖里生出来的。他安然信奉着：『牵牛星号』是条结实的老宝贝。
 
@@ -1952,7 +1968,8 @@ It was all right, though the draught which was upset by the rocking of the ship 
 Night fell; the day was abolished abruptly. There were brief up-glarings of a desperate sun taken by an insurrection of darkness. He was put down. The authority of day was overturned. The ship alone of all the world below held with startled emphasis the memory of a brightness extinguished. For a few moments there was the pale wraith of a deck, vertiginous in its slant, with its fixtures bleak and exposed; and then the only lights were the stars concentrated low in patch of southern sky. In the south, the stars were the lights of a city without a name where there could be no land. They could see the frenzied glittering of its lamps. For the show of that city behaved only as would an hallucination in a region that was enthralled by the powers of darkness. Now its level was below them, and now it soared towards the meridian.
 
 ===Chinese===
-辛克莱尔咧嘴一笑。「老头子早饭上咕哝的话，你怕是没听真切？」他捅了捅同伴的肋骨。「你有长进啦，我的小子。就是太自信了点儿，没别的。等你做了水手，听见谁像你方才那样讲话，你都要在胸口画个十字。」
+
+辛克莱尔咧嘴一笑。「老头子早饭上咕哝的话，你怕是没听真切？」他捅了捅同伴的肋骨。「你有长进啦，老弟。就是太自信了点儿，没别的。等你做了水手，听见谁像你方才那样讲话，你都要在胸口画个十字。」
 
 「这我信。船长早饭上说的是什么来着？」
 
@@ -3260,11 +3277,12 @@ The liner’s deck was a neat road, a disciplined promenade, and the seams of it
 A beneficence had come unexpectedly out of the blue, just as the apparitions of monsters had loomed beside the boat in the body of the sea, and as the hopeful lights of ships, in night watches, had declined into setting stars. But it had come. It enfolded them. They were in luck. Colet was tucked into a cabin, a luxurious place, not yet to be believed, but quite solid, for all that, and there he lay in the surrender of release, while yet his body was responsive to the soaring lightness of that boat. His body still had a ghostly apprehension of the swift lift and the descent. Couldn’t forget that. Never forget that; nor the swaying ridges of the great seas overshadowing them at dusk. Hale’s last words: “That’s all, Colet. Time to go.” And Wilson’s head at daybreak, watching; watching without a movement the march of the seas as if he knew all about them, but doubted the loyalty of their inferior nature. Nothing to do now but to snuff up the smell of cool linen again, and forget a book while listening to the soporific whirr of the electric fan. The surgeon would then come in, easy and bland.
 
 ===Chinese===
+
 班轮的甲板是一条整洁的路，一处规行矩步的散步场，刷洗过的木活的板缝伸展得又远又直，直得叫人难以相信，像平平淡淡的实情一样难以置信。甲板上还安着花园座椅。这层甲板的古怪之处，在于它过于结实、过于安稳。科利特只能把两只虚浮的脚扑塌扑塌地踩上去。在一块安稳的甲板上学走路，实在滑稽。那双脚还不晓得它是安稳的。
 
 「事务长，我动不了，」柯林斯（Collins）低声抱怨道，「我走不了路。」
 
-一份恩惠不期然从天而降，正如巨怪的幻影曾在海腹之中逼临小艇旁，正如夜更中有望的船火曾渐渐沉落成西沉的星。可它到底是来了。它把他们裹进怀里。他们交了好运。科利特被安顿进一间舱房，一处豪华所在，一时还叫人不敢相信，却又结结实实。他便躺在那里，在解脱之中彻底缴了械，而他的身体仍旧应和着那条小艇高扬的轻盈。他的身体还幽灵似的提防着那急骤的腾起与跌落。那是忘不掉的。永远忘不掉；也忘不掉黄昏时分覆在他们头顶的大海摇荡的峰脊。黑尔最后的话：「行了，科利特。该走了。」还有破晓时威尔逊的那颗头，望着；一动不动地望着海水的行军，仿佛他对海的底细一清二楚，却又拿不准它们那低劣的天性靠不靠得住。如今无事可做，只消重新去嗅凉爽被单的气息，一面听着电扇催眠的嗡鸣，一面把一本书读到忘却。随后船医就会进来，安闲而和悦。
+一份恩惠不期然从天而降，正如巨怪的幻影曾在海腹之中逼临小艇旁，正如夜更中有望的船火曾渐渐沉落成西沉的星。可它到底是来了。它把他们裹进怀里。他们交了好运。科利特被安顿进一间舱房，一处豪华所在，一时还叫人不敢相信，却又结结实实。他便躺在那里，在解脱之中彻底缴了械，而他的身体仍旧应和着那条小艇高扬的轻盈。他的身体还幽灵似的提防着那急骤的腾起与跌落。那是忘不掉的。永远忘不掉；也忘不掉黄昏时分覆在他们头顶的大海摇荡的峰脊。黑尔最后的话：「就这些了，科利特。该走了。」还有破晓时威尔逊的那颗头，望着；一动不动地望着海水的行军，仿佛他对海的底细一清二楚，却又拿不准它们那低劣的天性靠不靠得住。如今无事可做，只消重新去嗅凉爽被单的气息，一面听着电扇催眠的嗡鸣，一面把一本书读到忘却。随后船医就会进来，安闲而和悦。
 
 ===Original===
 “Morning, doctor. How’s the rest? How’s Lycett?”
@@ -3446,7 +3464,8 @@ The stranger swerved in his chair to inspect Colet. He frowned at him comically,
 “Well﻿ ﻿… I wonder whether we wouldn’t look twice at the scales, if we know what was in them? Though of all possible things the last I want is martyrdom. It’s too lonely.”
 
 ===Chinese===
-那生人在椅子里侧过身来打量科利特。他冲他滑稽地皱起眉头，而这番审视迎来的是一脸坦然的好兴致。这位生人比科利特大着几岁，面容刚硬却和善，一双眼睛此刻正善意地挪揄着他，唇上一撇小胡子，像是铁水浇铸出来的。他下巴上有道疤，科利特断定那多半是实打实挣来的。不过，那个下巴可不是轻易打得碎的。这个人也不是轻易折服得了的。
+
+那生人在椅子里侧过身来打量科利特。他冲他滑稽地皱起眉头，而这番审视迎来的是一脸坦然的好兴致。这位生人比科利特大着几岁，面容刚硬却和善，一双眼睛此刻正善意地揶揄着他，唇上一撇小胡子，像是铁水浇铸出来的。他下巴上有道疤，科利特断定那多半是实打实挣来的。不过，那个下巴可不是轻易打得碎的。这个人也不是轻易折服得了的。
 
 「我可不这么看。不过，要是你求的不多，也许你是对的。我找的是上秤用金衡计算的贵重金属；要是成色够，论吨算也行。找见的时候，我满怀爱意。找不见的时候，我一点儿也不快活。你那些玄想，就是搁上一顶殉道者的冠冕当砝码，也拨不动我的天平。」
 
@@ -3792,7 +3811,8 @@ Apparently his thought had been heard, for a genie in a blue tunic approached hi
 What at once was seen there, and nothing else, was a bowl of pale jade that appeared to give the silence a faint light, as though it were a lamp. It was honourably isolated and elevated, as though it were the significance of a poet. It was then that Colet noticed that the backs of his hands were not only moist with sweat, but a little hairy. He did not care to approach that luminous fragility; he looked about and saw by his side some shelves of books. They were as unusual as the bowl; perhaps they were even stranger, in that place. They were of European mathematics, philosophy, and theology, and though a chance collection of books on such subjects is placed, usually, where it will not be in the way, the names on the backs of those volumes betrayed a knowledge of the latest mental enterprises of the Occident which shook Colet’s confidence in the range of his own reading.
 
 ===Chinese===
-要找一位阿洛伊（Ah Loi）先生，到头来竟毫不费力。旅馆的人知道他。连人力车夫，被一问，也做出几乎叫人满意的了然神色。科利特疑心地打量他，心里揣摩：这是不是昨夜那位精灵，还在近旁流连，指望妖法再有长进。可这是他到马来亚（Malaya）的第一个早晨，槟城（Penang）之美，压倒了一切凡人的伎俩。它明净得仿佛这就是大地开天辟地最初的日光。清晨固然有一轮太阳以洪荒之力烘晒，但空气含着香气，而且闪闪发亮。他想，他们与苏门答腊（Sumatra）岛之间的那片蓝宝石色，终究比马可·波罗（Marco Polo）和古代航海家们的传说还要年轻。一艘中国帆船悬在那片蓝色里，是头一个来探这蓝色的。乘车穿过集市、再掠过更远处的灌木林时，他欢欣地自信：任何中国人的伎俩，他都应付得了。
+
+要找一位阿洛伊先生，到头来竟毫不费力。旅馆的人知道他。连人力车夫，被一问，也做出几乎叫人满意的了然神色。科利特疑心地打量他，心里揣摩：这是不是昨夜那位精灵，还在近旁流连，指望妖法再有长进。可这是他到马来亚（Malaya）的第一个早晨，槟城（Penang）之美，压倒了一切凡人的伎俩。它明净得仿佛这就是大地开天辟地最初的日光。清晨固然有一轮太阳以洪荒之力烘晒，但空气含着香气，而且闪闪发亮。他想，他们与苏门答腊（Sumatra）岛之间的那片蓝宝石色，终究比马可·波罗（Marco Polo）和古代航海家们的传说还要年轻。一艘中国帆船悬在那片蓝色里，是头一个来探这蓝色的。乘车穿过集市、再掠过更远处的灌木林时，他欢欣地自信：任何中国人的伎俩，他都应付得了。
 
 这一回，他的车夫认得路，转进一道大门，门旁蹲着一对瓷兽，不是龙，也不该是狗。园子后面是一座挺大的粉红色宅子，颇像一座庙。
 
@@ -4106,7 +4126,8 @@ This morning he was leaving with Norrie for the other side of the peninsula. Wha
 Norrie was damning his coolie for pausing to watch the procession. He wanted to get aboard; but it was unfair to expect a man to dodge a bit of luck like that. It isn’t a Malay morning every day of the year. Now if all cities were as Penang, then there would be no reason to regret Ithaca and the young days of Ulysses. Our birthright would be as plain as a sign given by the gods. To think this coast had been here always, waiting for whoever doubted the earth was planned for asphalt and regrets, while there he used to be, clanking his chains west of Aldgate Pump, dutiful as an old soldier grateful for the workhouse and skilly. Colet went up the gangway, and saw the leisurely smoke from the funnel of his small coasting steamer as though it were the beckoning of the original Argo.
 
 ===Chinese===
-今天早晨，他要同诺里动身去半岛另一边。此行会生出什么来，和出生一样无从猜测，因为马来亚之于他，就像一个跳房子的小姑娘身上种种尚未显形的可能，而诺里这个人，和扑克牌或不朽一样可疑可议。这简直等于刚刚来到世上。那天早晨槟城的活泼，是一场诞生的庆典，一个年年常新的生日，老大地的又做了一回小天使，重新再来试一把。他们的人力车不得不停下，让一队中国婚礼通过。这才是办事的样子。这些人不要一纸光秃秃的合法证书、盖一枚登记官的印，就连添娶第三房也不要。开道报喜的前队一身猩红，连帽子带人，气派得像奥林匹斯马戏班驾到。他们为乐师清路，乐师们穿淡蓝色长袍，弦乐一路哀婉着极乐。新娘——如果那真是新娘——是个大玩偶，瓷样的脸上一双深色的、催眠似的眼睛，一顶任性的冠冕把她的头牢牢定在脖子上，那身绿松石色的绸衣，对于心里贫穷的和穿家织粗布的人，是一声豪奢的召唤。
+
+今天早晨，他要同诺里动身去半岛另一边。此行会生出什么来，和出生一样无从猜测，因为马来亚之于他，就像一个跳房子的小姑娘身上种种尚未显形的可能，而诺里这个人，和扑克牌或不朽一样可疑可议。这简直等于刚刚来到世上。那天早晨槟城的活泼，是一场诞生的庆典，一个年年常新的生日，老大地又做了一回小天使，重新再来试一把。他们的人力车不得不停下，让一队中国婚礼通过。这才是办事的样子。这些人不要一纸光秃秃的合法证书、盖一枚登记官的印，就连添娶第三房也不要。开道报喜的前队一身猩红，连帽子带人，气派得像奥林匹斯马戏班驾到。他们为乐师清路，乐师们穿淡蓝色长袍，弦乐一路哀婉着极乐。新娘——如果那真是新娘——是个大玩偶，瓷样的脸上一双深色的、催眠似的眼睛，一顶任性的冠冕把她的头牢牢定在脖子上，那身绿松石色的绸衣，对于心里贫穷的和穿家织粗布的人，是一声豪奢的召唤。
 
 诺里正骂他的苦力，怪他停下来看迎亲的队伍。他要上船去；可是指望一个人躲开这样一场眼福，未免不近情理。一年之中，可不是天天都有一个马来人的早晨。倘若天下的城市都像槟城，那就没有理由再惋惜伊萨卡（Ithaca）和尤利西斯（Ulysses）的年轻岁月了。我们的长子名分就会像诸神给的记号一样一清二楚。想想吧，这片海岸原来一直在这儿，等着任何一个怀疑大地生来就该铺柏油、装悔恨的人；而那边，他从前竟日复一日待在奥德门水泵以西，当啷当啷地拖着锁链，像感激济贫院和稀粥的老兵一样尽职。科利特走上舷梯，望见他那只沿岸小汽船烟囱里悠闲的烟，仿佛那是最初的阿尔戈号（Argo）在向他招手。
 
@@ -4240,9 +4261,10 @@ Colet went outside. The island of Penang was already a place apart, and they wer
 There were a score of superior passengers at the saloon table. The table was full. Norrie insisted that Colet should sit beside him. He was to talk eagerly whenever the man on the other side showed the least sign of affability.
 
 ===Chinese===
+
 科利特走到舱外。槟城这座岛已经成了一个退远的去处，渔栅、舢板、汽船和中国帆船正一件件落在他们身后。那些古怪的物事意味着什么，他并不都清楚——那是人类的手在另一种自然秩序上留下的陌生印记——但他满意于它们都是友善的。马六甲海峡的水面是上方一片光的映像，那光铺陈得散漫无章，仿佛天上那位掌灯的闲得发慌，想看看那几扇久不启用的天上凸窗一旦打开，人间这座戏台会演成什么光景。诺里急着要绕到中国海沿岸去，可是为着他，沿着这一带海岸实在不必赶路。
 
-餐厅的餐桌上有二十来位上等乘客。桌子坐满了。诺里非要科利特坐在他身边不可。交待下来的是：另一边那位只要露出一星半点亲热的意思，都得由科利特热络地陪谈。
+餐厅的餐桌上有二十来位上等乘客。桌子坐满了。诺里非要科利特坐在他身边不可。交代下来的是：另一边那位只要露出一星半点亲热的意思，都得由科利特热络地陪谈。
 
 ===Original===
 “I can’t stand it. It isn’t natural. If that planter once begins with his insufferable rubber, I shall have to kill him with the water-bottle, or else sit with the Malays on deck and eat bananas and dried fish.”
@@ -4606,7 +4628,7 @@ Norrie addressed himself to the penghulu; the chief answered him with gentle exp
 
 「喂，你这是在给他们讲什么呢？玩的什么把戏？」
 
-「把戏？才不是呢，我的小子。是桩秘辛。我热爱秘辛，并且以应有的敬意待它。可惜你没接住头人（penghulu）刚才讲给我听的那套嗑儿。是个真事儿。这屋里所有的人都知道它是真的。」
+「把戏？才不是呢，老弟。是桩秘辛。我热爱秘辛，并且以应有的敬意待它。可惜你没接住头人（penghulu）刚才讲给我听的那套嗑儿。是个真事儿。这屋里所有的人都知道它是真的。」
 
 诺里转向头人说话；头人用温和而明晰的话回答他；诺里又转回科利特这边，凝重得如同深深的暗影和郁郁沉思的夜。马来人们悲戚而凑近地望着这两个旅人。
 
@@ -4624,7 +4646,7 @@ Norrie addressed himself to the penghulu; the chief answered him with gentle exp
 
 「可他们知道那是一只老虎，而且不止。它叼走了他们的水牛和鸡。随便哪只老虎都干得出这种事，可没过多久他们就犯起嘀咕，这一只是哪一路的老虎。天黑以后他们听得见它，因为它是个放肆的东西，惯于一夜一夜地在你正坐着的底下转悠。他们坐着，听它低吼。他们不忌惮老虎；不怎么忌惮；守本分、吃猪吃鹿的老虎，他们不忌惮。可是等好人统统关进了屋，那种比老虎更甚的东西，他们可实实在在厌恶。你在听吗？这些林中人正瞅着你呢。关于老虎，他们懂的比我们往后能懂的还多。你要是以为我在耍俏皮，那你还不认识我。咱们四周这片林子里的名堂，比这些人肯在这种时辰低声说出的还要多。譬如说，有一位女人，他们是知道的。她不过是一颗可爱的头颅，后头拖着一长截肠子，撞见她你就到了头；还有种种声音，出自永远见不到人的地方；还有这只老虎。
 
-「它只是叫人听见；他们从没见过它；只有它的爪印给人看见过，可爪印够分明的。而且，除非某个上了年纪的马来货贩子——一个苏门答腊来的家伙——在左近，从不曾听得见它低吼。起初他们丢了两头水牛，它竟有胆子就在这些人听得见的地方大快朵颐。可打那以后水牛学了乖，聚成了堆，它就不敢碰了。然后丢的是鸡。就是在那之后，天黑以后这所屋子底下听见了低吼，早晨又发现了虎迹。可是有一天，那货贩子出了村子走远之后，他们听得见它在那儿呕吐。过后总得有人打那地方经过，你简直不会相信，他看见了那家伙吐出来的东西上的鸡毛。
+「它只是叫人听见；他们从没见过它；只有它的爪印给人看见过，可爪印够分明的。而且，除非某个上了年纪的马来货贩子——一个苏门答腊来的家伙——在左近，从不曾听得见它低吼。起初他们丢了两头水牛，它竟有胆子就在这些人听得见的地方大快朵颐。可打那以后水牛学了乖，聚成了堆，它就不敢碰了。然后丢的是鸡。就是在那之后，天黑以后这所屋子底下听见了低吼，早晨又发现了虎迹。可是有一天，那货贩子出了村子走远之后，他们听得见他在那儿呕吐。过后总得有人打那地方经过，你简直不会相信，他看见了那家伙吐出来的东西上的鸡毛。
 
 ===Original===
 
@@ -4846,7 +4868,8 @@ It was queer to watch the feet of the trees. The firelight shaped them. They mov
 
 What was that? He must have been dreaming. Perhaps Norrie had called out. No; the hammock hadn’t moved. Norrie was the same as before. The shadow of the Chink was still like a loose heap of rags. He had not stirred. There was only night, and a hush as though something were lying in wait. Queer. He grinned himself into confidence. This was a rum situation; like being a child at midnight lost in the Tower dungeons.
 ===Chinese===
-寂静向外铺展开去，铺成无穷多少里格的虚无，深到永远无法搅动的地方。空气凉了下来，他把诺里裹了个严实。那个中国人摊开手脚躺在地上。他不过是梁木间一团松垮的破布。马来人们在自家棚屋里。火是活的。只有火是活的。吊床已经很久没有动过了。还好吗？反正诺里还是烫的。科利特重新落座，等着。
+
+寂静向外铺展开去，铺成无穷无尽里格的虚无，深到永远无法搅动的地方。空气凉了下来，他把诺里裹了个严实。那个中国人摊开手脚躺在地上。他不过是梁木间一团松垮的破布。马来人们在自家棚屋里。火是活的。只有火是活的。吊床已经很久没有动过了。还好吗？反正诺里还是烫的。科利特重新落座，等着。
 
 看着树的脚，滋味很怪。火光把它们塑了出来。它们在森林里进进出出。有时它们隐没了。它们退进林子深处去了。火里一块柴坍下去，火焰重新窜起，树的脚便在黑暗的裙裾边进进出出，跳一场无声而沉重的舞。……
 
@@ -4961,9 +4984,10 @@ The river was low, a shining network about reefs of smooth granite boulders. A b
 “No people there. Not the right sort. Nobody lives here. But long ago a prosperous lot of Chinese miners had this clearing. They did rather well, too.”
 
 ===Chinese===
+
 「你这一提，倒真有几分像。要不要我放几响爆竹，免得它们挤过来围住我们？」
 
-「不顶事。得有比我们想得出的更周章的法子。烟草在你背包里。你注意到那堆火多快就烧塌下去了吗？」
+「不顶事。得有比我们想得出的更周章的法子。烟草在你背包里。你注意到他们多快就把火生起来了吗？」
 
 「他们不怕林子里的人吗？」
 
@@ -5003,11 +5027,12 @@ The threshold of the cave was of dry sand strewn with fallen rock. The day, vent
 It was not easy to keep close to such erratic activity in the dark. Norrie, intently inspecting the floor at times, developed an insatiable curiosity and energy. He said little. He kept going. He might have forgotten that such a preferable enjoyment as daylight was now well behind them.
 
 ===Chinese===
+
 洞口一带是干沙，散落着崩坠的石块。天光壮着胆子往里探到力所能及的深处，隐约显出雕镂的柱子和一重重退远的廊道，到最末，那些形状便成了科利特愿意在那儿看见的东西。石山是空心的。它的深腔任性无常，入侵者惊动一块石头，便在望不见的高高耳堂和高高的穹顶里唤醒了回声。那尖锐的一响，把黑暗震成了漫天乱飞的微尘。千万只蝙蝠纷纷坠落，像夜被撕成了碎片在打旋。幽暗带着一阵尖叫的奔涌移动起来。不过诺里照直往前，仿佛毫无所觉，只是冲这些小兽的气味发作了一通。那股恶臭确实带着一股兽穴气；叫人忘不掉。
 
 「跟紧，」诺里说，「可要是把我跟丢了，就待在原地别动。」
 
-在黑暗里要紧跟住这么一种飘忽不定的活跃，可不容易。诺里时而专心察看地面，养成出一股不知餍足的好奇与精力。他话不多。他不停步。天光这样一种更可取的享受，如今已落在他们身后老远，这一点他兴许早忘了。
+在黑暗里要紧跟住这么一种飘忽不定的活跃，可不容易。诺里时而专心察看地面，生出一股不知餍足的好奇与精力。他话不多。他不停步。天光这样一种更可取的享受，如今已落在他们身后老远，这一点他兴许早忘了。
 
 ===Original===
 “Come here,” he said at last. He stood then, relaxed and indifferent, as though here they would turn back, and with his lamp illuminated black sand at his feet. He idly scraped the ground with his foot.
@@ -5219,7 +5244,7 @@ Then, with talk and food, his nervous energy flagged; would they excuse him? He 
 
 随后，话也说了，饭也吃了，他那股神经质的精力低了下去；能不能恕他失陪？他想他要歇息了。明早他还得早早动身。诺里领他到吊床边——对他那侧坏肩膀，吊床总比地板强——照料得细心周到，仿佛这位客人是一位执拗的王室遗孤。待帕塞尔先生安置停当，诺里站了一会儿，凝望夜色；然后他朝科利特转过身来，苦笑了一下。
 
-「这种事可得叫停了，」他压低声音说。「这儿的『汉图』（hantus，鬼怪）已经够多了。」
+「这种事可得叫停了，」他压低声音说。「这儿的『汉图』已经够多了。」
 
 ## XXXIII / 三十三
 
@@ -5227,7 +5252,8 @@ Then, with talk and food, his nervous energy flagged; would they excuse him? He 
 Mr. Parsell did not make an early start. He found their Malays and the situation of the camp too attractive. The awe of the Malays for this eager and energetic little man, who mystified them with his ease among their secrets, was manifest; no doubt they thought he was mad, and the favoured of God. He knew things which were hidden even from Tuan Norrie, and wizards should be carefully reconciled. Norrie watched the play about the hut of his men with amused concern.
 
 ===Chinese===
-帕塞尔（Parsell）先生没有一早动身。他发觉他们的马来人和这处营地的光景太有吸引力了。马来人对这个热切而精力充沛的小个子满怀敬畏——他在他们的种种秘密之间从容自若，令他们百思不解；毫无疑问，他们认定他是个疯子，又是上帝的宠儿。他知道一些连诺里老爷都瞒着的事，而对巫师，是得当小心笼络的。诺里瞧着自家伙计们棚屋周围上演的这出戏，又觉好笑，又不无牵挂。
+
+帕塞尔先生没有一早动身。他发觉他们的马来人和这处营地的光景太有吸引力了。马来人对这个热切而精力充沛的小个子满怀敬畏——他在他们的种种秘密之间从容自若，令他们百思不解；毫无疑问，他们认定他是个疯子，又是上帝的宠儿。他知道一些连诺里老爷都瞒着的事，而对巫师，是得小心笼络的。诺里瞧着自家伙计们棚屋周围上演的这出戏，又觉好笑，又不无牵挂。
 
 ===Original===
 “Colet, he knows more about those fellows than they know themselves. He has scared them. He isn’t aware of it, but he could order them to heel like dogs. I wish I could.”
@@ -5579,7 +5605,8 @@ He was examining the gun. “I don’t like to lose it, but I suppose it must go
 They had the maps spread out on the floor, and kneeled to them. Colet began to come down to some considerations which he had not supposed were in the journey. It looked a formidable distance, on the chart, and the greater length of it was supported by very few names. It would have been a different affair, Colet saw then, to do that with Norrie; who indeed, began to grow interested as he worked it out, as though he were projecting a new and spacious experience for himself. He lost himself in it. They were rolling up the charts, and putting them into rubber bags, when Mr. Parsell began to come their way. Norrie studied him deliberately.
 
 ===Chinese===
-他们把地图摊在地上，跪着俯看。科利特这才开始掂量起一些事情，是他原先不曾想见会在这趟旅程里的。在图上，那是一段令人生畏的路程，而且大半段路，撑得起名字的地方寥寥无几。科利特那时才看明白，这一路若是同诺里走，会是另一番光景；而诺里当真，在推演路线时渐渐起了兴致，仿佛在给自己筹划一场崭新而开阔的经历。他沉进里面去了。他们正把海图卷起、装进橡胶袋，帕塞尔先生朝他们这边走来了。诺里从容不迫地端详着他。
+
+他们把地图摊在地上，跪着俯看。科利特这才开始掂量起一些事情，是他原先不曾想见会在这趟旅程里的。在图上，那是一段令人生畏的路程，而且大半段路，撑得起名字的地方寥寥无几。科利特那时才看明白，这一路若是同诺里走，会是另一番光景；而诺里当真，在推演路线时渐渐起了兴致，仿佛在给自己筹划一场崭新而开阔的经历。他沉进里面去了。他们正把地图卷起、装进橡胶袋，帕塞尔先生朝他们这边走来了。诺里从容不迫地端详着他。
 
 ===Original===
 “Listen. Don’t let that man linger. Make him get along, short of breaking him. He’ll want to sit down and become a native. Bully him. Don’t forget. Bully him. Win his respect. It’s the only way to treat a great scientist who doesn’t know where he is. He’ll never listen to reason. Order him about till he cries. If you get down to the coast you know the people who know me.﻿ ﻿… Here, the men are waiting.”
@@ -5638,7 +5665,7 @@ Parsell, when half the day was done, showed no sign of distress. The ethnologist
 
 ===Chinese===
 
-穿过那一段了。什么也没有。看不见的时候犯不着操心，等看见了再说。把这一队人马摆弄出山、送到海边，说不定还是桩乐事；丢了锡矿，这是个顶诱人的补偿。这些马来人都是好样的。一拨靠得住的汉子。结结实实的小个子。紧贴在身后走的那个向导，那张脸拿去雕海盗船的船首像都使得；他一路拿眼睛盯住你的脚跟，叫你不敢松劲。马特（Mat）分明是条好汉。他那双眼睛看得见东西。他撑得住。还有一个可喜的迹象。马特来请教过他，态度极恭敬——处在这种地方，这倒叫人有点心里发毛——问的是当天要赶到的地点；马特没有去找『帕旺』（pawang）占问。也许他猜到了，就连『帕旺』，碰到该取哪个方向最好这样的细节，也会有点儿吃不准。
+穿过那一段了。什么也没有。看不见的时候犯不着操心，等看见了再说。把这一队人马摆弄出山、送到海边，说不定还是桩乐事；丢了锡矿，这是个顶诱人的补偿。这些马来人都是好样的。一拨靠得住的汉子。结结实实的小个子。紧贴在身后走的那个向导，那张脸拿去雕海盗船的船首像都使得；他一路拿眼睛盯住你的脚跟，叫你不敢松劲。马特（Mat）分明是条好汉。他那双眼睛看得见东西。他撑得住。还有一个可喜的迹象。马特来请教过他，态度极恭敬——处在这种地方，这倒叫人有点心里发毛——问的是当天要赶到的地点；马特没有去找『帕旺』占问。也许他猜到了，就连『帕旺』，碰到该取哪个方向最好这样的细节，也会有点儿吃不准。
 半天走下来，帕塞尔不见一点疲态。这位民族学家没有一副值得一提的身板，可他那股乐呵劲儿却暗示：要撑起一桩志业，精神未必就输给筋肉。戴上那顶大盔式遮阳帽，他瘦小的身量被荒唐地罩了个满顶——活像一根短细的茎上顶着一朵蘑菇。午后早些时候他们停下来进食，他正是一副轻快而自信的心境。
 
 ===Original===
@@ -5723,7 +5750,7 @@ The map, Colet saw, held with Mat’s opinion; the men very quickly made rafts o
 
 ===Chinese===
 
-他回到棚屋时，马特（Mat）正叼着他清晨那支烟四处溜达。隔了一段得体的工夫，科利特向这位马来人提起，自己去洗澡时遇上了一只老虎。马特听着这消息，摆出一副彬彬有礼的关切。这些老虎！真是不懂规矩。
+他回到棚屋时，马特正叼着他清晨那支烟四处溜达。隔了一段得体的工夫，科利特向这位马来人提起，自己去洗澡时遇上了一只老虎。马特听着这消息，摆出一副彬彬有礼的关切。这些老虎！真是不懂规矩。
 
 至于马特自己的规矩，眼下堪称尽善。他的谦恭与耐心——正因为他看着不像个可以放心招惹的人，又因为他神态的严峻，便无从招致无知之辈的轻慢——使得他即便在行军途中也卓然可观，尽管那时他青铜色的矫健身躯几乎赤裸。两人的目光相遇了，并没有什么特别的缘故，那马来人微微一笑。这就好了。科利特知道，在这桩事业里他并非孤身一人。
 
@@ -5869,9 +5896,10 @@ They rested for a time at that cool elevation. It was not often that they could 
 Colet was awed by the magnitude of that silent and unexplored prospect. They had that before them. They had that to work through; yet always beneath its surface. That was the roof they rarely saw of the purgatory through which they usually toiled in mire, in a twilight, with thorns and leeches and the dim and questionable. There was that much more of it, to the skyline. The crests of mountains floated in the heavens on invisible vapours, regions detached from the earth. A translated peak would diminish, would vanish, and then another would appear where nothing had been seen before. Colet wondered whether his little party was not only off the map, but whether a map could contain a revelation of what was not only infinite but protean. He felt it was like his cheek, and smiled to himself, viewing his rags and dirt, to chance heartbeats against that universe.
 
 ===Chinese===
+
 他们在这处清凉的高地上歇息了一阵。在巨树与藤蔓织成的密实迷宫里，他们难得寻到一眼眺望，连天空也难得望见。从某种意义上说，他们是在地底下赶路，而且是在黑暗里。从上面俯瞰时，这片丛林竟认不出来了。它的这一面，它的顶盖，是陌生的。从他们此刻站立的地方望去，它是一片暗色巨浪的汪洋，凝止在奔涌的半途。它像海；它没有边际。它渐渐淡进天际线里去。
 
-面对那片静默而未经勘探的景象之浩大，科利特心生敬畏。那就在他们眼前。那就是他们要一路穿过去的；然而始终在它的表面之下。那是他们难得一见的顶盖，盖着他们平日跋涉于其中的那座炼狱——在泥泞里，在昏暝里，伴着荆棘、蚂蟥，和那些幽暗可疑的东西。从那里一直到天际线，还有那么多、那么多。群山的峰顶驾着看不见的水汽浮在天上，是从大地上脱落开去的疆域。一座挪移了的峰会缩下去，会隐没，随后另一座峰会在前此空无一物的地方显现出来。科利特暗自纳闷，他这一小队人马岂止是走出了地图之外，恐怕一张地图也容不下对这片天地的昭示——它不仅无穷无尽，而且千形万状。他觉得它就像他自己的脸颊；瞧着自己一身褴褛、满身泥污，竟要拿自己的心跳去同那个宇宙碰一碰运气，他不由得暗自失笑。
+面对那片静默而未经勘探的景象之浩大，科利特心生敬畏。那就在他们眼前。那就是他们要一路穿过去的；然而始终在它的表面之下。那是他们难得一见的顶盖，盖着他们平日跋涉于其中的那座炼狱——在泥泞里，在昏暝里，伴着荆棘、蚂蟥，和那些幽暗可疑的东西。从那里一直到天际线，还有那么多、那么多。群山的峰顶驾着看不见的水汽浮在天上，是从大地上脱落开去的疆域。一座挪移了的峰会缩下去，会隐没，随后另一座峰会在前此空无一物的地方显现出来。科利特暗自纳闷，他这一小队人马岂止是走出了地图之外，恐怕一张地图也容不下对这片天地的昭示——它不仅无穷无尽，而且千形万状。他觉得自己真是好大的胆子，瞧着一身褴褛、满身泥污，竟敢拿自己的心跳去同那个宇宙碰一碰运气，不由得暗自失笑。
 
 ===Original===
 And what a space in which to search for Sakais, or for anybody! Where were those blessed people of the woods? He would have supposed they were but a legend, a theme for campfires, but that yesterday in the forest they had stumbled on three huts, the most remote and forlorn human habitations which he had ever seen. They stood in a narrow rift of the jungle, which frowned down on the transient and pathetic evidence of man. They were abandoned. He thought their builders must have fled in a horror they were no longer able to withstand. And who could wonder at it? The floor was cumbered with wet leaves and forest rubbish. The day descended that shaft in the forest as far as it could, but it rested on a wall, obliquely, little more than halfway down. Mr. Parsell was absorbed by the unexpected discovery, and was in no hurry to move on. Yet nothing was there but the memorials, the sodden leaves, and the coarse webs of spiders across the uprights.
@@ -5975,13 +6003,12 @@ You bet it is. Very well, then. But that old buffer would have to be found if th
 “Truly, Tuan, that is what I fear also.”
 
 ===Chinese===
+
 可不是嘛。那么，好吧。可那个老家伙非找到不可，哪怕他们在这儿待到椰子熟透。不过马特是对的。朝森林横冲直撞没有用处。群山毫不在意。它们要多少工夫有多少工夫。话虽如此，要是老帕塞尔日落前还回不了营地……最好还是别想它。
 
 「我看，他是自以为寻得着那些塞凯人。」
 
 「实话说，老爷，我所怕的也正是这个。」
-
----
 
 ===Original===
 No other sign of him. Time was getting on. Two o’clock now. Where was Mat?
@@ -6091,13 +6118,12 @@ His prison opened suddenly, and skeletons of fire were capering round him, arms 
 No. That was the rain. The floods were pouring down. Torrents of romping fire. The valley was going. The mountain was collapsing and running down. He was going with it.
 
 ===Chinese===
+
 一阵鼓声滚动，那是灾祸来临的沉沉轰鸣；随着鼓声，是白骨之物呜呜的喧噪。是人么？不，那里没有人。是『汉图』；它们夜里出来撒了一趟野。这山是空心的，嗡嗡作响。它们正开出山来，沿着他们的山谷上来，一支大军。那是它们的地盘。他被逮住了，背贴着墙。他朝喊声的方向睁大双眼，直望进那地窖般的漆黑里。它们如今已到了近旁，喃喃不休。但愿能看得见……
 
 他的牢狱忽然敞开了，一副副火的骷髅在他四周欢腾雀跃，臂膀挽着树木，把树木也一并带走。树木没有了重量。它们跳跃。它们没有了根。它们脚下飞快。树根从泥土里甩出来，在他近旁抽打，一条条火蛇。
 
 不。那是雨。山洪倾泻而下。一道道欢腾的火的急流。山谷在消逝。山正塌下来，往下奔流。他也随着它一同去了。
-
----
 
 ===Original===
 If you asked him, then he’d been out all night. Was this today or yesterday? There was no saying whether this was early morning or afternoon. The place had been deep under water. The earth and the trees were still talking about it. His watch had stopped. He would like to know what had happened. His clothes looked as though he’d slept in the bed of a river. He must have been wakened only just in time. He had better go slow. His knees were loose.

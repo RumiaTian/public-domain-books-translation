@@ -10,7 +10,7 @@ Afterwards as I sat up in bed and sipped my morning tea, I found myself trying t
 ===Chinese===
 就在三个月前的一个推心置腹的夜晚，莱昂内尔·华莱士（Lionel Wallace）把这道“墙上的门”（the Door in the Wall）的故事讲给我听。当时在我看来，就他而言，这是一个真实的故事。
 
-他讲述时那种直截了当、毫不做作的笃定，让我由不得他不信。可到了第二天早晨，在我自己的寓所里，我却在另一种气氛中醒来。我躺在床上回想他告诉我的一切，那些话一旦剥去了他那恳切迟缓嗓音的魅力，剥去了那一盏聚光、带罩的台灯，剥去了裹住他和我的幽暗氛围，以及那些悦目的明亮事物——我们共享的那顿晚餐的甜点、酒杯和台布，这些当时让我们仿佛置身一个与日常现实完全隔绝的明亮小天地——我便觉得这一切坦率地说简直难以置信。“他在故弄玄虚！”我说，接着又道，“他演得真像啊！……这倒不大像是我会指望他能做好的事，在他所有能做的事里。”
+他讲述时那种直截了当、毫不做作的笃定，让我不由得不信他。可到了第二天早晨，在我自己的寓所里，我却在另一种气氛中醒来。我躺在床上回想他告诉我的一切，那些话一旦剥去了他那恳切迟缓嗓音的魅力，剥去了那一盏聚光、带罩的台灯，剥去了裹住他和我的幽暗氛围，以及那些悦目的明亮事物——我们共享的那顿晚餐的甜点、酒杯和台布，这些当时让我们仿佛置身一个与日常现实完全隔绝的明亮小天地——我便觉得这一切坦率地说简直难以置信。“他在故弄玄虚！”我说，接着又道，“他演得真像啊！……这倒不大像是我会指望他能做好的事，在他所有能做的事里。”
 
 后来我坐起来喝茶时，又试着为我为何在他那些不可能的回忆中感到一种真实的味道而寻找解释：我猜想，它们或许是用了某种方式暗示、呈现、传达——我几乎不知道该用哪个词——那些除此之外就无法言说的经历。
 
@@ -48,7 +48,7 @@ To him at least the Door in the Wall was a real door, leading through a real wal
 ===Chinese===
 如今我有了线索，便觉得那件事明明白白地写在他脸上。我有一张照片，恰巧把那种超然出神的神情捕捉下来并强化了。这让我想起一位女子曾经说过的一句话——一位深爱过他的女子。“忽然之间，”她说，“他对你的兴趣就没了。他把你忘了。他对你毫不在乎——就在他眼皮底下……”
 
-然而他也并非总是兴味索然，只要把心思定在一件事上，华莱士便能成为一个极其成功的人。事实上，他这一路走来处处皆是成功。他早就把我远远甩在身后：他从我头顶上一飞冲天，在世上露了那般头角，那是我怎样也露不出的。他离世时离四十还差一年，如今人们都说，他若是活着，必已入阁，而且极可能进新内阁（the new Cabinet）。上学时他总是不费吹灰之力便胜过我——仿佛出于天性。我们几乎整个求学时代都一同在西肯辛顿（West Kensington）的圣阿塞尔斯坦学院（Saint Aethelstan’s College）度过。他进校时与我是同级，离校时却已远远凌驾于我之上，带着一身奖学金和出众的成绩。不过我想，我也算跑出了中游水平。而正是在学校里，我第一次听说了“墙上的门”——直到他死前一个月，我才再次听到它。
+然而他也并非总是兴味索然，只要把心思定在一件事上，华莱士便能成为一个极其成功的人。事实上，他这一路走来处处皆是成功。他早就把我远远甩在身后：他从我头顶上一飞冲天，在世上露了那般头角，那是我怎样也露不出的。他离世时离四十还差一年，如今人们都说，他若是活着，必已出任政府要职，而且极可能进入新内阁（the new Cabinet）。上学时他总是不费吹灰之力便胜过我——仿佛出于天性。我们几乎整个求学时代都一同在西肯辛顿（West Kensington）的圣阿塞尔斯坦学院（Saint Aethelstan’s College）度过。他进校时与我是同级，离校时却已远远凌驾于我之上，带着一身奖学金和出众的成绩。不过我想，我也算跑出了中游水平。而正是在学校里，我第一次听说了“墙上的门”——直到他死前一个月，我才再次听到它。
 
 至少对他而言，墙上的门是一道真实的门，穿过一道真实的墙，通往不朽的真实。这一点，我如今深信不疑。
 
@@ -74,7 +74,7 @@ As his memory of that childish experience ran, he did at the very first sight of
 I seem to see the figure of that little boy, drawn and repelled. And it was very clear in his mind, too, though why it should be so was never explained, that his father would be very angry if he went in through that door.
 
 ===Chinese===
-他想不起来是哪一次具体的疏忽让他得以脱身，也想不起来自己在西肯辛顿的那些街道上是怎么走的。这一切早已模糊在记忆里那些无法治愈的模糊之中。唯有那道白墙和那扇绿门，依然清晰可辨。
+他想不起来是哪一次具体的疏忽让他得以脱身，也想不起来自己在西肯辛顿的那些街道上是怎么走的。这一切早已消融在记忆里那些无法治愈的模糊之中。唯有那道白墙和那扇绿门，依然清晰可辨。
 
 照他对那段孩提经历的回忆，他第一眼看见那扇门时，便生出一种奇特的情感，一种吸引，一种想走到门前、推开它、走进去的渴望。与此同时，他又最清楚地意识到：屈从于这种吸引，要么是不明智，要么是不对——他分不清是哪一种。他坚持说有一件事很奇怪：他从一开始——除非记忆给他开了最离奇的玩笑——就知道那门没闩，他随时可以进去。
 
@@ -106,7 +106,7 @@ Wallace mused before he went on telling me. “You see,” he said, with the dou
 
 华莱士沉吟了一阵，才又往下讲。“你要知道，”他说，带着一个人讲到难以置信之事时那种迟疑的语调，“那里有两头大豹子……对，是有斑点的豹子。可我并不害怕。有一条又长又宽的小径，两边的花坛镶着大理石边，那两头毛茸茸、丝绒般的大兽就在那儿玩一只球。有一只抬头看了看我，朝我走来，似乎带着点好奇。它一直走到我跟前，把它柔软浑圆的耳朵轻轻地蹭了蹭我伸出的小手，呜呜地叫着。我跟你说，那是一座被施了魔法的花园。我知道的。至于它有多大？噢！它向四面八方远远地铺展开去。我相信远处还有山。天知道西肯辛顿一下子跑到哪儿去了。而且不知怎的，那感觉就像是回了家。
 
-“你要知道，门在身后一摆而合的那一瞬间，我就忘了那条落满七叶树叶的路，忘了路上的马车和送货的车子，忘了那种把我往家里的规矩与服从中拽的引力，忘了所有的犹豫和恐惧，忘了谨慎，忘了这一生里所有切身的现实。转眼之间，我变成了一个无比欢喜、惊奇幸福的小男孩——在另一个世界里。那是一个质地不同的世界，光线更暖、更透、更柔和，空气里有一缕清淡的喜悦，湛蓝的天空里飘着一缕缕被阳光点亮的云。在我面前，这条又长又宽的小径诱人地伸展着，两边是不生杂草的花坛，开满了无人看管却丰茂的花，还有那两头大豹子。我毫无惧色地把小手放在它们柔软的毛上，抚摸它们圆圆的耳朵、它们耳根敏感的角落，和它们玩耍，仿佛它们是在欢迎我回家。我心里有一种强烈的归家之感；过了一会儿，一位高挑、金发的姑娘在小径上出现，朝我走来，含笑对我说了声‘怎么啦？’，便把我抱起来，亲了亲我，又把我放下，牵着我的手往前走——这一切我毫不惊讶，只觉得恰如其分，令人愉悦，仿佛有人提醒了我一些以某种奇异方式被忽略了的快乐往事。我还记得，有几级宽阔的红台阶，从一簇簇飞燕草（delphinium）间显出来，我们拾级而上，走进一条林荫大道，夹道是些年代久远、浓荫蔽日的暗色大树。你要知道，这条大道两旁，在那些皲裂的红色树干之间，是一尊尊大理石的宝座和雕像，还有非常温驯友善的白鸽……”
+“你要知道，门在身后一摆而合的那一瞬间，我就忘了那条落满七叶树叶的路，忘了路上的马车和送货的车子，忘了那种把我往家里的规矩与服从中拽的引力，忘了所有的犹豫和恐惧，忘了谨慎，忘了这一生里所有切身的现实。转眼之间，我变成了一个无比欢喜、惊奇幸福的小男孩——在另一个世界里。那是一个质地不同的世界，光线更暖、更透、更柔和，空气里有一缕清淡的喜悦，湛蓝的天空里飘着一缕缕被阳光点亮的云。在我面前，这条又长又宽的小径诱人地伸展着，两边是不生杂草的花坛，开满了无人看管却丰茂的花，还有那两头大豹子。我毫无惧色地把小手放在它们柔软的毛上，抚摸它们圆圆的耳朵、它们耳根敏感的角落，和它们玩耍，仿佛它们是在欢迎我回家。我心里有一种强烈的归家之感；过了一会儿，一位高挑、金发的姑娘在小径上出现，朝我走来，含笑对我说了声‘怎么啦？’，便把我抱起来，亲了亲我，又把我放下，牵着我的手往前走——这一切我毫不惊讶，只觉得恰如其分，令人愉悦，仿佛有人提醒了我一些以某种奇异方式被忽略了的快乐往事。我还记得，有几级宽阔的红台阶，从一簇簇飞燕草（delphinium）间显出来，我们拾级而上，走进一条林荫大道，夹道是些年代久远、浓荫蔽日的暗色大树。你要知道，这条大道两旁，在那些皲裂的红色树干之间，是一张张大理石贵宾座和一尊尊雕像，还有非常温驯友善的白鸽……”
 
 ===Original===
 “Along this cool avenue my girl friend led me, looking down﻿—I recall the pleasant lines, the finely-modelled chin of her sweet kind face﻿—asking me questions in a soft, agreeable voice, and telling me things, pleasant things I know, though what they were I was never able to recall﻿ ﻿… Presently a little Capuchin monkey, very clean, with a fur of ruddy brown and kindly hazel eyes, came down a tree to us and ran beside me, looking up at me and grinning, and presently leapt to my shoulder. So we two went on our way in great happiness.”
@@ -116,7 +116,7 @@ He paused.
 “Go on,” I said.
 
 ===Chinese===
-“我那位女朋友伴着我沿这条凉爽的大道往前走，她低头看着我——我还记得她那张甜美慈爱的脸上好看的轮廓，那轮廓精致的下巴——她用柔和悦耳的声音问我话，也讲些事给我听，我知道她讲的尽是叫人高兴的事，可那些话到底是什么，我再也想不起来了……过了一会儿，一只小卷尾猴（Capuchin monkey），干干净净的，一身红棕色的毛，一双温和的淡褐色眼睛，从一棵树上下来，跑到我们身边，挨着我跑，一边仰头望着我，咧嘴笑，再过一会儿便跳上了我的肩头。我们俩就这样一路欢欢喜喜地往前走。”
+“那位少女朋友领着我沿这条凉爽的大道往前走，她低头看着我——我还记得她那张甜美慈爱的脸上好看的轮廓，那轮廓精致的下巴——她用柔和悦耳的声音问我话，也讲些事给我听，我知道她讲的尽是叫人高兴的事，可那些话到底是什么，我再也想不起来了……过了一会儿，一只小卷尾猴（Capuchin monkey），干干净净的，一身红棕色的毛，一双温和的淡褐色眼睛，从一棵树上下来，跑到我们身边，挨着我跑，一边仰头望着我，咧嘴笑，再过一会儿便跳上了我的肩头。我们俩就这样一路欢欢喜喜地往前走。”
 
 他停了一下。
 
@@ -196,7 +196,7 @@ He halted again, and remained for a time staring into the fire.
 “I tried to tell them, and my father gave me my first thrashing for telling lies. When afterwards I tried to tell my aunt, she punished me again for my wicked persistence. Then, as I said, everyone was forbidden to listen to me, to hear a word about it. Even my fairytale books were taken away from me for a time﻿—because I was too ‘imaginative.’ Eh? Yes, they did that! My father belonged to the old school﻿ ﻿… And my story was driven back upon myself. I whispered it to my pillow﻿—my pillow that was often damp and salt to my whispering lips with childish tears. And I added always to my official and less fervent prayers this one heartfelt request: ‘Please God I may dream of the garden. Oh! take me back to my garden!’ Take me back to my garden! I dreamt often of the garden. I may have added to it, I may have changed it; I do not know﻿ ﻿… All this, you understand, is an attempt to reconstruct from fragmentary memories a very early experience. Between that and the other consecutive memories of my boyhood there is a gulf. A time came when it seemed impossible I should ever speak of that wonder glimpse again.”
 
 ===Chinese===
-“我试着讲给他们听，父亲却因为我撒谎而给了我平生第一顿打。后来我再试着讲给姑母听，她又因为我顽固不化而惩罚了我一次。再后来，就像我说的，所有人都不许再听我讲，不许再听关于这件事的一个字。连我的童话书都被收走了一阵——因为我太‘富于想象’。嗯？是的，他们就这么干了！我父亲是老派做派……于是这个故事就被逼回了我自己心里。我对着枕头低声讲它——那只枕头常常被孩童的泪水浸得又湿又咸，沾在我低声诉说的嘴唇上。我还在那些例行公事、不算热切的祷告之外，加上这一句发自心底的祈求：‘上帝啊，求你让我梦见那座花园吧。噢！把我带回我的花园吧！’把我带回我的花园吧！我常常梦见那座花园。我也许给它添过些什么，也许改动过些什么；我不知道……这一切，你要明白，都是我试图从记忆的碎片里，重建一段极其久远的经历。在这段经历与我能连贯记得的别的童年记忆之间，隔着一条鸿沟。曾有一段日子，我仿佛再也不可能向人说起那一瞥奇景了。”
+“我试着讲给他们听，父亲却因为我撒谎而给了我平生第一顿打。后来我再试着讲给姑母听，她又因为我顽固不化而惩罚了我一次。再后来，就像我说的，所有人都不许再听我讲，不许再听关于这件事的一个字。连我的童话书都被收走了一阵——因为我太‘富于想象’。嗯？是的，他们就这么干了！我父亲是老派人……于是这个故事就被逼回了我自己心里。我对着枕头低声讲它——那只枕头常常被孩童的泪水浸得又湿又咸，沾在我低声诉说的嘴唇上。我还在那些例行公事、不算热切的祷告之外，加上这一句发自心底的祈求：‘上帝啊，求你让我梦见那座花园吧。噢！把我带回我的花园吧！’把我带回我的花园吧！我常常梦见那座花园。我也许给它添过些什么，也许改动过些什么；我不知道……这一切，你要明白，都是我试图从记忆的碎片里，重建一段极其久远的经历。在这段经历与我能连贯记得的别的童年记忆之间，隔着一条鸿沟。曾有一段日子，我仿佛再也不可能向人说起那一瞥奇景了。”
 
 ===Original===
 I asked an obvious question.

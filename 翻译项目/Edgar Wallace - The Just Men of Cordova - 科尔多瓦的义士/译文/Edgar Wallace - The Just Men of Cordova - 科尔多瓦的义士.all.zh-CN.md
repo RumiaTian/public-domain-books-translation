@@ -330,6 +330,7 @@ Poiccart nodded.
 
 “That same meteor,” he said. “At any rate, Essley, thanks to what practice he could steal from other practitioners in his own suburb﻿—somewhere in the neighbourhood of Forest Hill﻿—and what practice Napoleon’s recommendation gives him, seems to be fairly well off. He first attracted my attention﻿—”
 ===Chinese===
+
 「现身时有什么特别的情形吗？」
 
 「没有，平平常常。他似乎攀上了最新式的一位拿破仑。」
@@ -338,7 +339,8 @@ Poiccart nodded.
 
 波伊卡特点了点头。
 
-「正是那颗流星。」他说，「总之，埃斯利多亏从自家郊区——福雷斯特希尔一带——的同行那儿抢来的病人，再加上拿破仑引荐来的生意，日子过得相当宽裕。他最初引起我注意——」
+「正是那颗流星。」他说，「总之，埃斯利多亏从自家郊区——福里斯特山一带——的同行那儿抢来的病人，再加上拿破仑引荐来的生意，日子过得相当宽裕。他最初引起我注意——」
+
 ===Original===
 There came a tap at the door, and Manfred raised his finger warningly. He crossed the room and opened the door. The concierge stood outside, cap in hand; behind him and a little way down the stairs was a stranger﻿—obviously an Englishman.
 
@@ -915,11 +917,12 @@ For answer, Black held up the feather for the man to smell.
 ---
 
 ===Chinese===
+
 布莱克拔开瓶塞，把羽毛探进去蘸了蘸，抽出来凑到鼻子底下。
 「什么东西？」法恩克斯好奇地问。
 作为回答，布莱克举起羽毛让那人闻。
 「我什么也闻不见。」法恩克斯说。布莱克倏地把羽毛尖往下一倾，抹过对方的嘴唇。
-「这儿……」法恩克斯叫了一声，瘫软在地。
+「喂……」法恩克斯叫了一声，瘫软在地。
 ---
 
 ===Original===
@@ -1181,10 +1184,11 @@ Sergeant Gurden rose to depart. He had no influence, but some power. He understo
 Colonel Black accompanied him to the door.
 
 ===Chinese===
+
 「出于某种我参不透的奇特缘由，」上校继续说，「桑德福德先生竟容得这年轻人登门；那个嘛，恕我们不便深究。不过我希望您——嗯，希望您对费洛施展一下您的影响。」
 格登巡佐起身告辞。影响他谈不上，权力倒有一些。对方打的什么算盘，他约略懂了些，尤其当——
 「这年轻人若惹上麻烦，我愿意知道，」布莱克上校说着，伸出发硬的手掌，「我实在非常非常愿意知道。」
-「那个费洛，钻营的劲儿可真够大。」巡佐严厉地说。「他怎么结识上上等人的，我闹不明白，我敢说他早就变着法儿讨了人家的信任。我一贯讲，警察的立足之地在厨房；一看见警员待在客厅里，我就要犯疑心。这里头的腐化可不少——」他猛地收住话头，忽然想到自己此刻正坐在一间客厅里，而「腐化」这个词，又难听又不合时宜。
+「那个费洛，钻营的劲儿可真够大。」巡佐严厉地说。「他怎么结识上等人的，我闹不明白，我敢说他早就变着法儿讨了人家的信任。我一贯讲，警察的立足之地在厨房；一看见警员待在客厅里，我就要犯疑心。这里头的腐化可不少——」他猛地收住话头，忽然想到自己此刻正坐在一间客厅里，而「腐化」这个词，又难听又不合时宜。
 布莱克上校送他到门口。
 
 ===Original===
@@ -1399,8 +1403,9 @@ Black stroked his chin thoughtfully.
 Sir Isaac smiled slowly.
 
 ===Chinese===
+
 「那个警员？」
-「对；我想警员能摆平，巡佐自然也能摆平。」艾萨克·特兰伯爵士颇有几分拙劣讥诮的天才。
+「对；我想既然能摆平巡佐，警员自然也能摆平。」艾萨克·特兰伯爵士颇有几分拙劣讥诮的天才。
 布莱克若有所思地摸着下巴。
 「说来也怪，」他说，「这事我从没想过。我看可以试试。」他瞥了一眼怀表。「现在请你先行回避，」他说，「一点半我有个约会。」
 艾萨克爵士缓缓地笑了。
@@ -1615,13 +1620,14 @@ His voice was neither grieved nor indignant. Indeed, the tone he employed was a 
 
 “Now, I will hand you tonight, if you like, a couple of hundred pounds, and you shall use this just as you like to further your investigations. How does that strike you?”
 ===Chinese===
+
 「这么说吧，你尽管放手去查我的账，我求之不得。你知道，我们从欧洲大陆各地接收大量账户，也向客户们支付巨额款项——嗯，姑且这么说吧——那些做保证金投机的客户？」
 
 「你爱怎么说都行。」弗兰克说。
 
-「这么着，」布莱克说，「假设你去一趟巴黎——警员先生，你休个假不难——或者去外省，去大不列颠任何一座住着我们客户的大城，亲自见见他们，问问他们我们做得地道不地道。去盘问他们吧——我给你开一份名单。
+「这么着，」布莱克说，「假设你去一趟巴黎——警员先生，你休个假不难——或者去外省，去大不列颠任何一座住着我们客户的大城，亲自见见他们，问问他们我们做得地道不地道。去盘问他们吧——我给你开一份名单。」
 
-「我不想让你自掏腰包办这事，」他摊开两只大手，作出抗议的姿态，「我看你也没有多少闲钱，经得起那样一种游历的糟蹋。
+「我不想让你自掏腰包办这事，」他摊开两只大手，作出抗议的姿态，「我看你也没有多少闲钱，经得起那样一种游历的糟蹋。」
 
 「这样吧，只要你愿意，今晚我就先交给你两百来镑，这笔钱你随便怎么用，全看你查案的需要。你觉得这个提议如何？」
 
@@ -2075,6 +2081,7 @@ Black nodded.
 
 “There was,” said the baronet with a grin, “a high-spirited nephew, who ran away from home, and is believed to have been killed on a cattle-ranch in Texas. At any rate, Lord Verlond intends applying to the court to presume his death.”
 ===Chinese===
+
 「弗隆德嘛，亲爱的伙计，」从男爵说，「是这世上我万万不能开口借钱的人。」
 
 「他是个大富翁。」布莱克若有所思。
@@ -2083,7 +2090,7 @@ Black nodded.
 
 「没有继承人吗？」上校来了兴致。
 
-「有过一个。」从男爵咧嘴一笑，「一个血气方刚的侄子，从家里跑了，据信死在德克萨斯（Texas）的一座牧牛场上。反正弗隆德勋爵（Lord Verlond）打算向法院申请宣告他死亡。」
+「有过一个。」从男爵咧嘴一笑，「一个血气方刚的侄子，从家里跑了，据信死在得克萨斯（Texas）的一座牧牛场上。反正弗隆德勋爵（Lord Verlond）打算向法院申请宣告他死亡。」
 
 ===Original===
 “That was a blow for the old man,” said Black.
@@ -2096,15 +2103,16 @@ This statement seemed to amuse Sir Isaac. He leant back in his chair and laughed
 
 “Some interested people took the trouble to follow his movements. He went out to Texas and got on to a pretty bad ranch. Later, a man after his description was shot in a street fight; it was one of those little ranching towns that you see so graphically portrayed in cinema palaces.”
 ===Chinese===
+
 「这对老头儿是个打击。」布莱克说。
 
 这话似乎把艾萨克爵士逗乐了。他往椅背上一仰，大笑了好一阵。
 
-「打击！」他说，「亲爱的伙计，他恨那小子恨得比毒药还厉害。你瞧，弗隆德这一族的血脉——他是家族旁支的成员。那小子却是地地道道的嫡派弗隆德。老头儿恨的就是这个。我相信他把那孩子的小日子弄成了小地狱。他常在周末把那孩子叫到府上，好作践他，最后那孩子被逼急了，攒起全部零花钱，跑了。
+「打击！」他说，「亲爱的伙计，他恨那小子恨得比毒药还厉害。你瞧，弗隆德这一族的血脉——他是家族旁支的成员。那小子却是地地道道的嫡派弗隆德。老头儿恨的就是这个。我相信他把那孩子的小日子弄成了小地狱。他常在周末把那孩子叫到府上，好作践他，最后那孩子被逼急了，攒起全部零花钱，跑了。」
 
-「家族里的几个朋友追查到了他的下落；老头儿一步也没动身去找。朋友们在伦敦一家印刷所给他寻了几个月的活计。后来他出了国——拿一张移民船票，坐船去了美洲。
+「家族里的几个朋友追查到了他的下落；老头儿一步也没动身去找。朋友们在伦敦一家印刷所给他寻了几个月的活计。后来他出了国——拿一张移民船票，坐船去了美洲。」
 
-「有些好事的人不厌其烦地追踪他的行踪。他去了德克萨斯，进了一家糟糕透顶的牧场。后来，一个相貌同他对得上号的人在一场街斗中吃了枪子儿；就是那种小牧场镇——电影宫里演得活灵活现的地方。」
+「有些好事的人不厌其烦地追踪他的行踪。他去了得克萨斯，进了一家糟糕透顶的牧场。后来，一个相貌同他对得上号的人在一场街斗中吃了枪子儿；就是那种小牧场镇——电影宫里演得活灵活现的地方。」
 
 ===Original===
 “Who is the heir?” asked Black.
@@ -2411,7 +2419,8 @@ He was on his favourite hobby now, and Sir Isaac shifted uneasily, for the old m
 
 “Let us walk about a little,” said the girl.
 ===Chinese===
-「就在人捡到大多数不想结交的熟人的地方。」他说，「会员围场（members' enclosure）。不过赛马这行当如今体面得要命，艾基，真正一流的讨厌人物反倒难碰上了。
+
+「就在人捡到大多数不想结交的熟人的地方。」他说，「会员围场（members' enclosure）。不过赛马这行当如今体面得要命，艾基，真正一流的讨厌人物反倒难碰上了。」
 
 「上一回我去看赛马，你猜我瞧见了什么？茶室挤得水泄不通，门口都挤不进去；酒吧间空空荡荡。赛马这门行当完蛋了，艾基。」
 
@@ -2699,11 +2708,12 @@ Her father saw the pink in her cheeks and shook his head doubtingly.
 
 He nodded.
 ===Chinese===
+
 「他在哪儿？」她问。
 
 她父亲看见她颊上飞起的红晕，将信将疑地摇了摇头。
 
-「他在客厅里，老爷。」男仆说。
+「他在客厅里。」男仆说。
 
 「我这就下去，爸爸。」她转向父亲。
 
@@ -2842,9 +2852,10 @@ Essley had met him in the early days when Sandford was on friendly terms with Bl
 “Though I am not seeing eye to eye with our friend Black,” he wrote, “and we are for the moment at daggers drawn, I trust that this will not affect our relationships, the more so since I wish you to see my daughter.”
 
 ===Chinese===
+
 这就是法恩克斯的下场了。博士缓缓点头。是的，他完了。接下来呢？
 他从口袋里取出一封信。信封上是西奥多·桑德福德那手圆浑铺张的字。
-埃斯利早年限他打过交道，那时桑德福德同布莱克还交好。是那位金融家把他推荐给铁业巨头的，他给他治过五花八门的毛病。「我的郊区大夫」，桑德福德这样称呼他。
+埃斯利早年同他打过交道，那时桑德福德同布莱克还交好。是那位金融家把他推荐给铁业巨头的，他给他治过五花八门的毛病。「我的郊区大夫」，桑德福德这样称呼他。
 「虽然我同咱们那位朋友布莱克看法相左，」信上写道，「一时闹到了剑拔弩张的地步，但我相信这不会影响你我交情，更何况，我想请你看看我的女儿。」
 
 ===Original===
@@ -2866,7 +2877,8 @@ A shadow of annoyance passed over the other’s face.
 The ironmaster smiled sheepishly.
 
 ===Chinese===
-「可怜的法恩克斯这事，真是不妙。」这位说。「几个星期前他我还同桌吃饭来着。他跟没跟你说过，他碰见一个在澳大利亚认识你的人？」
+
+「可怜的法恩克斯这事，真是不妙。」这位说。「几个星期前他和我还同桌吃饭来着。他跟没跟你说过，他碰见一个在澳大利亚认识你的人？」
 一丝恼怒的阴影掠过对方的脸。
 「谈谈令嫒吧。」他生硬地说。「她怎么了？」
 铁业巨头讪讪一笑。
@@ -3929,11 +3941,12 @@ There were moments when he lived like a lord﻿—again he had his own standard�
 A fortunate man was he, never short of a copper for a half-pint of ale, thought no more of spending a shilling on a race than would you or I, was even suspected of taking his breakfast in bed, a veritable hallmark of luxury and affluence by all standards.
 
 ===Chinese===
+
 那时候，萨默斯镇（Somers Town）住着个矮个子，名叫雅各布斯（Jakobs）。
 此人颇有些来历，虽说是个「有点案底」的不幸人物。不过他的案底，还够不上一次「长判」。「毯子」（黑话：三个月劳役）他挨过数不清多少回，长判却从来没轮到过他。
 他一脸干瘪的小个子，一双锐利的黑眼睛，举止麻利，穿得干净利落，给人的印象仿佛正在歇班享清闲；可要论正经活计，雅各布斯的班是永远歇不完的。
 雅各布斯先生（Mr. Jakobs）当布莱克上校（Colonel Black）的年金食客已有好些年。在那段岁月里，威利·雅各布斯（Willie Jakobs）过的是绅士日子。也就是说，他按自己心中更合理想的那一套过活，而不理会阔人阶层普遍认可的那一套。
-他也有过着得像勋爵一般的时候——他的标准向来自成一套——只是这种时期难得一见，因为威利天生节制。但他确确实实过着绅士生活，这一点萨默斯镇全镇公认，因为他爱几点睡就几点睡，清早跟着当时在外头欢唱的云雀一同起身，或者干脆赖在床上读他心爱的报纸。
+他也有过得像勋爵一般的时候——他的标准向来自成一套——只是这种时期难得一见，因为威利天生节制。但他确确实实过着绅士生活，这一点萨默斯镇全镇公认，因为他爱几点睡就几点睡，清早跟着当时在外头欢唱的云雀一同起身，或者干脆赖在床上读他心爱的报纸。
 他是个有福气的人，喝半品脱啤酒的铜子儿从不短少，在赛马上押一先令同你我一样不当回事，甚至有人疑心他连早饭都在床上吃——无论按什么标准，这都是奢侈与富足的真凭实据。
 
 ===Original===
@@ -4532,7 +4545,8 @@ He laughed a little.
 
 “Well, you know, one is awfully confident on Monday and full of doubts on Tuesday. That is part of the game; the form of horses is not half as inconsistent as the form of owners. I shall probably meet a man this morning who will tell me that some horse is an absolute certainty for the last race of the day. He will hold me by the buttonhole and he will drum into me the fact that this is the most extraordinarily easy method of picking up money that was ever invented since racing started. When I meet him after the last race he will coolly inform me that he did not back that horse, but had some tip at the last moment from an obscure individual who knew the owner’s aunt’s sister. You mustn’t expect one to be consistent.
 ===Chinese===
-「林肯郡让磅赛（Lincolnshire Handicap），其实谁都不太当回事。」他说，「你瞧，赛季才开头，连赌客们押起钱来都没有几分把握。各马的底细人所知甚少，哪些马正在状态，几乎无从判断。我真心相信『复仇女神』（Nemesis）会赢——可一切都对它不利。
+
+「林肯郡让磅赛（Lincolnshire Handicap），其实谁都不太当回事。」他说，「你瞧，赛季才开头，连赌客们押起钱来都没有几分把握。各马的底细人所知甚少，哪些马正在状态，几乎无从判断。我真心相信『复仇女神』（Nemesis）会赢——可一切都对它不利。」
 
 「你瞧，林肯这场赛，」霍勒斯迟疑地接着说，「向来不是小母马赢的赛，何况它还是匹短跑马。我知道短跑马从前赢过，而且年年都有人信心十足地指望它再赢；可种种平均概率，都不站在『复仇女神』这样的马一边。」
 
@@ -4540,7 +4554,7 @@ He laughed a little.
 
 他笑了笑。
 
-「唉，你是知道的，人星期一信心百倍，星期二满腹疑云。这也是这一行的常事；马的状态反反复复，还抵不上马主状态的一半。今天上午我说不定就会碰上一位先生，告诉我某匹马在当天最后一场里是板上钉钉。他会揪住我的纽扣眼，向我死灌一通：这是自有赛马以来发明过的天下第一等容易的捡钱法子。等最后一场跑完我再碰见他，他会凉凉地通知我，那匹马他没押，临了倒是听了哪位无名氏的内线消息——那人认识马主姨妈的妹妹。你别指望人前后一致。
+「唉，你是知道的，人星期一信心百倍，星期二满腹疑云。这也是这一行的常事；马的状态反反复复，还抵不上马主状态的一半。今天上午我说不定就会碰上一位先生，告诉我某匹马在当天最后一场里是板上钉钉。他会揪住我的纽扣眼，向我死灌一通：这是自有赛马以来发明过的天下第一等容易的捡钱法子。等最后一场跑完我再碰见他，他会凉凉地通知我，那匹马他没押，临了倒是听了哪位无名氏的内线消息——那人认识马主姨妈的妹妹。你别指望人前后一致。」
 
 ===Original===
 “I still think Nemesis will win,” he went on, “but I am not so confident as I was. The most cocksure of students gets a little glum in the face of the examiner.”
@@ -4595,15 +4609,16 @@ He was not amused now. He had dropped like a cloak the assumption of that little
 
 Horace shook his head in bewilderment.
 ===Chinese===
+
 伯爵点点头。
 
 他此刻毫无玩笑的意思。那副佞笑的不快嘴脸，像斗篷一样从他身上褪了下去。霍勒斯头一回看出，这是个出奇端正好看的老头儿。嘴角的坚线端端正正，苍白的脸一静下来，竟带着几分哀愁。
 
-「是的，我怕赢不了。」他说。嗓音平平整整，不带他常年摆惯的那股刻薄的愤世味道。「这场比赛，对有些人关系重大。对我，倒无甚要紧。」他说着，嘴角微微一抽。「可是有些人，」他正色接着说，「这场比赛对他们，就是生死之别。」他忽然又回到平常那副突兀的做派。「呃？拿这个当耸人听闻的情节剧台词，够不够味，格雷沙姆先生？」
+「是的，我怕赢不了。」他说。嗓音平平整整，不带他常年摆惯的那股刻薄的愤世味道。
+
+「这场比赛，对有些人关系重大。对我，倒无甚要紧。」他说着，嘴角微微一抽。「可是有些人，」他正色接着说，「这场比赛对他们，就是生死之别。」他忽然又回到平常那副突兀的做派。「呃？拿这个当耸人听闻的情节剧台词，够不够味，格雷沙姆先生？」
 
 霍勒斯困惑地摇头。
-
-「我怕我完全没听懂，弗隆德勋爵。」
 
 ===Original===
 “I’m afraid I don’t follow you at all, Lord Verlond.”
@@ -4616,6 +4631,9 @@ The old man had puzzled him not a little. He bore, as Horace knew, a reputation 
 
 His treatment of his heir was, of course, inexcusable. The earl himself never excused it; he persistently avoided the subject, and it would be a bold man who would dare to raise so unpleasant a topic against the earl’s wishes.
 ===Chinese===
+
+「我怕我完全没听懂，弗隆德勋爵。」
+
 「那你可以换个法子跟着我。」伯爵干脆地说，「我的车到了。早安。」
 
 霍勒斯望着他走远，随后自往赛马场去。
@@ -4623,8 +4641,6 @@ His treatment of his heir was, of course, inexcusable. The earl himself never ex
 老头儿让他着实纳闷。此人名声在外，霍勒斯知道，虽说不上臭，至少惹人嫌。据说他长着伦敦最毒的一条舌头。可霍勒斯一路沿河岸走向赛场，细细想来，老头儿说过的话里，伤得着无辜之人的，其实寥寥。他的愤世多半对着本阶级放，他的狠辣最常落在声名狼藉的罪人身上。像艾萨克·特兰伯爵士那样的人，才尝得到他舌头的鞭子。
 
 他对自己继承人的那套做法，当然无可宽宥。伯爵自己也从不宽宥；他一味避开这个话题，谁敢违背伯爵的意思提起这桩不快，那人可得有好大的胆子。
-
-众所周知，他富得流油；霍勒斯·格雷沙姆也有理由庆幸，上苍偏偏也厚赏了他身外之财。否则他的前程就算不上光明。他本人豪富这一点，堵死了一切闲话（而这闲话本是免不了的）——说他觊觎玛丽女勋爵的家财。她究竟继承弗隆德的百万家产，还是两手空空地嫁给他，在他全然无关紧要。
 
 ===Original===
 He was known to be extraordinarily wealthy, and Horace Gresham had reason for congratulating himself that he had been specially blessed with this world’s goods. Otherwise his prospects would not have been of the brightest. That he was himself enormously rich precluded any suggestion (and the suggestion would have been inevitable) that he hunted Lady Mary’s fortune. It was a matter of supreme indifference to himself whether she inherited the Verlond millions or whether she came to him empty-handed.
@@ -4637,6 +4653,9 @@ Black looked up as the other entered. “Hullo, Ikey,” he said, “come and si
 
 Sir Isaac looked at the menu with some disfavour.
 ===Chinese===
+
+众所周知，他富得流油；霍勒斯·格雷沙姆也有理由庆幸，上苍偏偏也厚赏了他身外之财。否则他的前程就算不上光明。他本人豪富这一点，堵死了一切闲话（而这闲话本是免不了的）——说他觊觎玛丽女勋爵的家财。她究竟继承弗隆德的百万家产，还是两手空空地嫁给他，在他全然无关紧要。
+
 那天在林肯，另有一些人，看局势可没有这般哲人风度。
 
 艾萨克爵士径直驱车到了通往大教堂的那条山坡路上的宅子——布莱克（Black）租下了两天。抵达目的地时，他心情坏得很。布莱克正坐着吃午饭。
@@ -4644,8 +4663,6 @@ Sir Isaac looked at the menu with some disfavour.
 布莱克见人进来，抬头。「喂，艾基。」他说，「来坐下。」
 
 艾萨克爵士不大满意地看了看菜单。
-
-「谢了。」他没好气地说，「我在车上吃过了。我有话同你说。」
 
 ===Original===
 “Thanks,” he said shortly, “I’ve lunched on the train. I want to talk to you.”
@@ -4656,13 +4673,14 @@ Sir Isaac looked at the menu with some disfavour.
 
 “I know one thing you won’t be able to do,” said Black coolly, “and that is, come to me. I am in as great straits as you.”
 ===Chinese===
+
+「谢了。」他没好气地说，「我在车上吃过了。我有话同你说。」
+
 「说吧。」布莱克说着，又给自己添了一块炸肉排。他是位好食客——一个能在饭食里品出至味的人。
 
 「我说，布莱克。」艾萨克开口，「事情相当不妙。除非我那匹该死的马今天赢了，否则我真不知道上哪儿弄钱去。」
 
 「有一件事你准干不成。」布莱克冷冷地说，「就是来找我。我的窘迫，不输给你。」
-
-他推开盘子，从口袋里掏出雪茄匣。
 
 ===Original===
 He pushed back his plate and took a cigar-case from his pocket.
@@ -4673,13 +4691,14 @@ He pushed back his plate and took a cigar-case from his pocket.
 
 Black laughed softly.
 ===Chinese===
+
+他推开盘子，从口袋里掏出雪茄匣。
+
 「你这匹蒂姆博利诺，咱们能有指望赢多少？」
 
 「大约 25,000 镑。」艾萨克爵士愁眉苦脸地说，「这该死的畜生赢不赢，我没底。要是输了，正合我这运气。格雷沙姆那匹马，我心里发怵。」
 
 布莱克轻轻笑了。
-
-「这恐惧倒是新添的。」他说，「我记得从前没听你说过。」
 
 ===Original===
 “That’s a new fear of yours,” he said. “I don’t remember having heard it before.”
@@ -4690,13 +4709,14 @@ Black laughed softly.
 
 “Got at!” said the other impatiently. “The race will be run in three hours’ time! Where do you get your idea of racing from?” he asked irritably. “You can’t poison horses at three hours’ notice. You can’t even poison them at three days’ notice, unless you’ve got the trainer in with you. And trainers of that kind only live in novels.”
 ===Chinese===
+
+「这恐惧倒是新添的。」他说，「我记得从前没听你说过。」
+
 「这可不是好笑的事。」对方说，「我派了我的驯马师塔布斯（Tubbs）下去看它操练。它快得惊人。唯一的问题，是它撑不撑得住全程。」
 
 「就不能做做它的手脚？」布莱克问。
 
 「做手脚！」对方不耐烦地说，「三个钟头后就要开跑！你这套赛马的概念打哪儿来的？」他气冲冲地问，「三个钟头的预备，你毒不了马。三天的预备你也毒不了，除非驯马师是你一伙的。而那样的驯马师，只活在小说里。」
-
-布莱克正细心地剪着雪茄头。
 
 ===Original===
 Black was carefully cutting the end of his cigar.
@@ -4707,13 +4727,14 @@ He rang a bell. The servant came in.
 
 “Tell them to bring round the carriage,” he said. He looked at his watch. “I am not particularly keen on racing, but I think I shall enjoy this day in the open. It gives one a chance of thinking.”
 ===Chinese===
+
+布莱克正细心地剪着雪茄头。
+
 「这么说，你那马要是输了，咱们就只好上地狱镇的大街去挂牌了？」他寻思道，「我押它，押的是我的命。」这话他说得咬牙切齿，一字一板。
 
 他按铃。仆人进来。
 
-「叫他们把马车备过来。」他说。他看了看表。
-
-「我对赛马本没什么特别的兴致，不过我想，今天这趟野外消磨，我会喜欢的。这正给人一个动脑子的机会。」
+「叫他们把马车备过来。」他说。他看了看表。「我对赛马本没什么特别的兴致，不过我想，今天这趟野外消磨，我会喜欢的。这正给人一个动脑子的机会。」
 
 ## XII The Race / 十二 大赛马
 ===Original===
@@ -4743,7 +4764,8 @@ In the crowded paddock the horses engaged in the first race were walking round, 
 
 “They can’t all win,” replied the young man, laughing. “They’re not all intended to win, either. You see, a trainer may not be satisfied his horse is top-hole. He sends him out to have a feeler, so to speak, at the opposition. The fittest horse will probably win this race. The trainer who is running against him with no hope of success will discover how near to fitness his own beast is!”
 ===Chinese===
-「一群粗坯。」格雷沙姆打量着它们说。多数马还披着冬毛；多数马肥得离谱，根本不是赛马的架势。他在赛马卡上一匹匹勾着，有几匹当场就被他划掉，视同无物。他发现玛丽小姐正独自在围场里转悠。她招呼他的那副样子，就像落难的水手望见了一片帆。
+
+「一群粗坯。」格雷沙姆打量着它们说。多数马还披着冬毛；多数马肥得离谱，根本不是赛马的架势。他在赛马卡上一匹匹勾着，有几匹当场就被他划掉，视同无物。他发现玛丽女勋爵正独自在围场里转悠。她招呼他的那副样子，就像落难的水手望见了一片帆。
 
 「你来了我真高兴。」她说，「赛马的事我一窍不通。」她环顾围场。「给我讲讲吧。这些马真的都状态合格吗？」
 
@@ -4752,6 +4774,7 @@ In the crowded paddock the horses engaged in the first race were walking round, 
 「可状态不合格总不能取胜吧。」她讶然道。
 
 「它们本来就不可能都赢。」年轻人笑着答道，「何况也并非都打算赢。你瞧，练马师也许拿不准自己的马是不是顶呱呱，就放它出来，可以说是探一探对手的虚实。这一场多半是状态最好的马赢。那位明知无望取胜也来参赛的练马师，则可以摸清自己那头牲口离合格状态还差多远！」
+
 ===Original===
 “I want to find Timbolino,” she said, looking at her card. “That’s Sir Isaac’s, isn’t it?”
 
@@ -5025,13 +5048,15 @@ He elbowed his way along the top of the stand to where the white osprey on Lady 
 
 He shook his head. “No,” he replied, with unusual curtness.
 ===Chinese===
+
 霍勒斯领头登上郡看台的楼梯。说他对老人这个离奇的请求心绪不宁，还是客气的说法。他知道伯爵是个怪人；也听惯了江湖上说他是个恶人，虽然拿不出什么凭据。可哪怕在他最胡思乱想、最不厚道的时刻，他也从未想到这个老滑头——他心里就是这么叫他的——竟会要他把马收着跑。这简直匪夷所思。他记得弗隆德勋爵还当着一两场大赛的监察，而且是世上最威严的赛马俱乐部之一的会员。
 
-他在看台顶层一路挤过去，挤到玛丽小姐帽上那支白鹭羽饰露出的地方。
+他在看台顶层一路挤过去，挤到玛丽女勋爵帽上那支白鹭羽饰露出的地方。
 
 「你像是有心事。」他走到她身边时她说，「是叔叔搅扰你了？」
 
 他摇了摇头。「没有。」他答道，简短得异乎寻常。
+
 ===Original===
 “Has your horse developed a headache?” she asked banteringly.
 
@@ -5511,7 +5536,8 @@ She smiled, though somewhat uneasily. These shocks were often literal facts.
 
 There was a long pause, during which his eyes did not leave her face.
 ===Chinese===
-弗隆德勋爵坐在早餐桌前，面前摊着一份《泰晤士报》。在弗隆德宅邸，早餐从来不是用于交际的一餐。玛丽小姐穿着一身整洁的晨装，自顾自读着信件和报纸，并不指望同老人搭话。
+
+弗隆德勋爵坐在早餐桌前，面前摊着一份《泰晤士报》。在弗隆德宅邸，早餐从来不是用于交际的一餐。玛丽女勋爵穿着一身整洁的晨装，自顾自读着信件和报纸，并不指望同老人搭话。
 
 他望向她。他一脸沉思。她一向觉得，他静下来的时候那张脸相当耐看，而此刻，他那双严肃的眼睛正带着一种她不记得见过的神情注视着她。
 
@@ -5522,6 +5548,7 @@ There was a long pause, during which his eyes did not leave her face.
 「我想我挺得住。」她说。
 
 好一阵沉默，他的目光始终没有离开她的脸。
+
 ===Original===
 “Would you be startled to know that that young demon of a brother of yours is still alive?”
 
@@ -5533,7 +5560,8 @@ There was no need for the old man to ask exactly how she viewed the news. Her fa
 
 “It’s true enough,” said the old man moodily. “Very curious how things turn out. I thought the young beggar was dead, didn’t you?”
 ===Chinese===
-「倘若知道你那个小魔王弟弟还活着，你会吃惊吗？」
+
+「倘若知道你那个小魔王哥哥还活着，你会吃惊吗？」
 
 「还活着！」她惊呼一声，霍地站了起来。
 
@@ -5542,6 +5570,7 @@ There was no need for the old man to ask exactly how she viewed the news. Her fa
 「哦，这是真的吗？」她叫道。
 
 「千真万确。」老人闷闷不乐地说。「事情的演变真是奇怪得很。我还当那小无赖已经死了呢，你不也一样？」
+
 ===Original===
 “Oh, don’t talk like that, uncle, you don’t mean it.”
 
@@ -6201,6 +6230,7 @@ They exchanged glances.
 
 “Unless I am mistaken” said carefully, “this is the late Mr. Willie Jakobs.”
 ===Chinese===
+
 「行。」他说，「我去把手术台备好。」
 
 几分钟后，六条汉子抬进来那不省人事的伤者。那是一张两人都熟的脸。
@@ -6213,7 +6243,6 @@ They exchanged glances.
 
 「如果我没认错，」他斟酌着说，「这位就是已故的威利·雅各布斯先生。」
 
----
 ===Original===
 That evening May Sandford sat alone in her room reading. Her father, when he had come in to say goodbye to May before going to a directors’ dinner, had left her ostensibly studying an improving book, but the volume now lay unheeded at her side.
 
@@ -6675,6 +6704,7 @@ He was quite beside himself with grief, the girl thought.
 
 “I shall give evidence, of course, but I shall take great care to keep your name out of it. I think the poor man had very bad associates indeed,” he said frankly. “I had to discharge him for that reason. Nobody need know he ever came here,” he suggested. “It wouldn’t be pleasant for you to be dragged into a sordid case like this.”
 ===Chinese===
+
 消息当天下午传到梅·桑德福德（May Sandford）那里。惨案发生得太晚，晨报来不及报道；可从下午报纸的早版上，她读到了那人的可怕下场，心头一震。
 
 她从报上得知纯属偶然，因为正读着他的死讯时，布莱克来访了，一副刻意摆出来的激动不安。
@@ -6683,7 +6713,7 @@ He was quite beside himself with grief, the girl thought.
 
 姑娘心想，他简直是悲痛欲绝。
 
-「我当然要出面作证，不过我会十分小心，不让你的名字沾上边。我看这可怜人结交的伙伴实在不象话。」他坦率地说，「我正是为这个才辞退他的。他来过这儿的事，谁都不必知道。」他提议道，「把你卷进这样一桩肮脏案子里，可不是什么愉快的事。」
+「我当然要出面作证，不过我会十分小心，不让你的名字沾上边。我看这可怜人结交的伙伴实在不像话。」他坦率地说，「我正是为这个才辞退他的。他来过这儿的事，谁都不必知道。」他提议道，「把你卷进这样一桩肮脏案子里，可不是什么愉快的事。」
 
 ===Original===
 “Oh, no, no,” she said. “I don’t want to be mixed up in it at all. I’m awfully sorry, but I can’t see how my evidence would help.”
@@ -7084,9 +7114,10 @@ He turned out an old pocketbook and frowned when he saw its contents. It was a w
 It was dark before he had finished his preparations, but he made no attempt to light the room. His dress-suit was laid out in an adjoining room, his trunks stood packed.
 
 ===Chinese===
+
 一位对布莱克极有用的格登巡佐，突然被调到边远的分区去了，谁也不知道为什么。同他一起从熟识的巡段上消失的，还有一个有人见过同内阁大臣共进晚餐的年轻警员。
 很明显，这是叫人心神不宁的因由——然而奇怪的是，布莱克上校反倒兴冲冲的；只是他的兴冲冲里带着一股狠劲。他忙着销毁手边留存的文件——为数倒也不多。
-他翻出一本旧皮夹，看清里面的东西，皱起了眉。那是一张巴黎到马德里的卧铺车票，票面上的名字是埃斯利博士——一个疯狂的疏失，他说不定会惹出大祸。他把这张惹祸的纸烧掉，把纸灰捻碎，才扔进壁炉。
+他翻出一本旧皮夹，看清里面的东西，皱起了眉。那是一张巴黎到马德里的卧铺车票，票面上的名字是埃斯利博士——他暗自想，这是一个疯狂的疏失，说不定会惹出大祸。他把这张惹祸的纸烧掉，把纸灰捻碎，才扔进壁炉。
 一切准备停当时天已黑透，他却不打算点灯。他的晚礼服放在隔壁房间里，衣箱都已收拾停当。
 
 ===Original===
@@ -7241,10 +7272,11 @@ Sandford pouted thoughtfully.
 Colonel Black did not pursue the subject, nor did he encourage the other to go any further. He needed opportunity. For a time he had to sit patiently, joining in, with such scraps of speech as he could muster, the conversation that rippled about him.
 
 ===Chinese===
+
 「从某个角度讲，」长者打趣道，「你是个了不起的家伙。你要是肯通融一点，还会更成功。」
 「难道你还不算我成功？」
 桑德福德若有所思地噘起嘴。
-「算也不算。」他说。「你算不得全然成功。你瞧，你把你自己所谓的那种成功，来得太容易了。」
+「算也不算。」他说。「你算不得全然成功。你瞧，你赢得自己所谓的那种成功，来得太容易了。」
 布莱克上校没有接这个话头，也不想让对方再往下说。他需要的是时机。一时间，他只好耐着性子坐着，捡起只言片语，应付着身边流过的谈笑。
 
 ===Original===
@@ -7778,9 +7810,10 @@ Then two hands seized him, something cold and hard snapped on his wrists, and a 
 
 “You know me best as Constable Fellowe,” said the voice.
 ===Chinese===
+
 随即两只手抓住他，一样又冷又硬的东西咔哒扣上手腕，一个熟悉的声音说：
 
-「我是弗朗西斯·莱德伯勒勋爵，警察副总监，我以蓄意谋杀的罪名逮捕你。」
+「我是弗朗西斯·莱德伯勒勋爵，警察助理总监，我以蓄意谋杀的罪名逮捕你。」
 
 「莱德伯勒？」布莱克木然地重复。
 
@@ -7812,9 +7845,10 @@ The old earl turned fretfully.
 
 And he made a little grimace, for the wound in his shoulder was still painful.
 ===Chinese===
+
 「认识？」他咆哮道，「当然认识；他是我朋友里唯一被绞死的。」
 
-「您在哪儿认识他的？」这位满腹狐疑的警察副总监追问。
+「您在哪儿认识他的？」这位满腹狐疑的警察助理总监追问。
 
 「我从没认识过他，」老头儿冷冷地说，「是他认识了我。」
 

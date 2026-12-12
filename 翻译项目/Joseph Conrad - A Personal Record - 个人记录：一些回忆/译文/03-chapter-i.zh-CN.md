@@ -34,7 +34,7 @@ It was a fair enough question, but I did not answer him, and simply turned the p
 He lowered a tender gaze on his banjo and I went on looking through the porthole. The round opening framed in its brass rim a fragment of the quays, with a row of casks ranged on the frozen ground and the tail-end of a great cart. A red-nosed carter in a blouse and a woollen nightcap leaned against the wheel. An idle, strolling customhouse guard, belted over his blue capote, had the air of being depressed by exposure to the weather and the monotony of official existence. The background of grimy houses found a place in the picture framed by my porthole, across a wide stretch of paved quay, brown with frozen mud. The colouring was sombre, and the most conspicuous feature was a little café with curtained windows and a shabby front of white woodwork, corresponding with the squalor of these poorer quarters bordering the river. We had been shifted down there from another berth in the neighbourhood of the Opera House, where that same porthole gave me a view of quite another sort of café﻿—the best in the town, I believe, and the very one where the worthy Bovary and his wife, the romantic daughter of old Père Renault, had some refreshment after the memorable performance of an opera which was the tragic story of Lucia di Lammermoor in a setting of light music.
 
 ===Chinese===
-他朝班卓琴垂下温柔的目光，我则继续望着舷窗外。那镶着黄铜圈的圆孔，框住了一段码头的碎片：冻硬的地上一排酒桶，还有一辆大车的尾巴。一个鼻子通红的车夫，穿罩衫、戴绒线睡帽，倚着车轮。一个闲逛的海关警卫，蓝斗篷外束着腰带，一副被风吹日晒和公职生活的单调压得垂头丧气的神气。隔着一大片铺石码头——冻泥把它染成棕褐色——几排灰蒙蒙的房屋也在这幅舷窗框出的图画里占了一席。色调是晦暗的，最显眼的去处是一家小咖啡馆：窗上挂着帘子，白木门面寒酸破落，正与河岸这些贫苦街区的龌龊相称。我们是从歌剧院附近另一个泊位被挪到这边来的；在那边，同一扇舷窗给我看的是完全另一种咖啡馆——全城最好的，我相信——而且恰恰就是那一家：可敬的包法利和他的妻子、老雷诺爹的浪漫女儿，在那场令人难忘的歌剧演出之后进去用过点心——那出戏，是把《拉美莫尔的露琪亚》的悲惨故事安在轻音乐布景里演出来的。
+他朝班卓琴垂下温柔的目光，我则继续望着舷窗外。那镶着黄铜圈的圆孔，框住了一段码头的碎片：冻硬的地上一排酒桶，还有一辆大车的尾巴。一个鼻子通红的车夫，穿罩衫、戴绒线睡帽，倚着车轮。一个闲逛的海关警卫，蓝斗篷外束着腰带，一副被风吹日晒和公职生活的单调压得垂头丧气的神气。隔着一大片铺石码头——冻泥把它染成棕褐色——几排灰蒙蒙的房屋也在这幅舷窗框出的图画里占了一席。色调是晦暗的，最显眼的去处是一家小咖啡馆：窗上挂着帘子，白木门面寒酸破落，正与河岸这些贫苦街区的龌龊相称。我们是从歌剧院附近另一个泊位被挪到这边来的；在那边，同一扇舷窗给我看的是完全另一种咖啡馆——全城最好的，我相信——而且恰恰就是那一家：可敬的包法利和他的妻子、老雷诺爹的浪漫女儿，在那场令人难忘的歌剧演出之后进去用过点心——那出戏，是把《拉美莫尔的露琪亚》的悲惨故事安在轻快的配乐里演出来的。
 
 ===Original===
 I could recall no more the hallucination of the Eastern Archipelago which I certainly hoped to see again. The story of *Almayer’s Folly* got put away under the pillow for that day. I do not know that I had any occupation to keep me away from it; the truth of the matter is that on board that ship we were leading just then a contemplative life. I will not say anything of my privileged position. I was there “just to oblige,” as an actor of standing may take a small part in the benefit performance of a friend.
@@ -275,7 +275,7 @@ At that time there was an eight-hours’ drive, if not more, from the railway st
 Sure enough, as I was dining, served by a Hebrew waiter, in an enormous barn-like bedroom with a freshly painted floor, the door opened and, in a travelling costume of long boots, big sheepskin cap and a short coat girt with a leather belt, the Mr. V. S. (of noble extraction), a man of about thirty-five, appeared with an air of perplexity on his open and moustachioed countenance. I got up from the table and greeted him in Polish, with, I hope, the right shade of consideration demanded by his noble blood and his confidential position. His face cleared up in a wonderful way. It appeared that, notwithstanding my uncle’s earnest assurances, the good fellow had remained in doubt of our understanding each other. He imagined I would talk to him in some foreign language. I was told that his last words on getting into the sledge to come to meet me shaped an anxious exclamation:
 
 ===Chinese===
-果不其然，我正用着晚餐——伺候我的是位犹太侍者，在那间谷仓般的大卧室里，地板是新漆过的——门开了，V. S. 先生（贵族血统的那位）走进来：三十上下的年纪，长靴、大羊皮帽、束着皮腰带的短上衣这一身行路装束，那张开朗的、留着小胡子的脸上带着一点为难的神气。我从桌边起身，用波兰语向他致意——我希望，用的是他那贵族血统和心腹地位所要求的、恰当分寸的敬重。他的脸以一种奇妙的方式豁然开朗了。原来，尽管我舅舅一再郑重担保，这位好人始终拿不准我们能不能彼此听懂。他料想我会用某种外国语同他讲话。后来我听说，他上雪橇动身来接我时说的最后一句话，是一声忧心忡忡的感叹：
+果不其然，我正用着晚餐——伺候我的是位犹太侍者，在那间谷仓般的大卧室里，地板是新漆过的——门开了，V. S. 先生（贵族血统的那位）走进来：三十五岁上下的年纪，长靴、大羊皮帽、束着皮腰带的短上衣这一身行路装束，那张开朗的、留着小胡子的脸上带着一点为难的神气。我从桌边起身，用波兰语向他致意——我希望，用的是他那贵族血统和心腹地位所要求的、恰当分寸的敬重。他的脸以一种奇妙的方式豁然开朗了。原来，尽管我舅舅一再郑重担保，这位好人始终拿不准我们能不能彼此听懂。他料想我会用某种外国语同他讲话。后来我听说，他上雪橇动身来接我时说的最后一句话，是一声忧心忡忡的感叹：
 ===Original===
 “Well! Well! Here I am going, but God only knows how I am to make myself understood to our master’s nephew.”
 
@@ -298,7 +298,7 @@ We understood each other very well from the first. He took charge of me as if I 
 “He is the son of that Joseph that I suppose the Captain remembers. He who used to drive the Captain’s late grandmother of holy memory,” remarked V. S. busy tucking fur rugs about my feet.
 
 ===Chinese===
-「他就是那位约瑟夫的儿子——船长想必还记得——从前给船长那位已故的、愿她安息的祖母赶车的那位，」V. S. 说这话时，正忙着往我脚边掖毛毯。
+「他就是那位约瑟夫的儿子——船长想必还记得——从前给船长那位已故的、愿她安息的外祖母赶车的那位，」V. S. 说这话时，正忙着往我脚边掖毛毯。
 
 ===Original===
 I remembered perfectly the trusty Joseph who used to drive my grandmother. Why! he it was who let me hold the reins for the first time in my life and allowed me to play with the great four-in-hand whip outside the doors of the coach-house.

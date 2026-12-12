@@ -88,7 +88,7 @@ And then he swooned. When the dazed man recovered he found himself in a police c
 
 “东西不见了！”他狂乱地喊，“我就放在这儿——我的钥匙——跟那封信放在一起！”
 
-接着他便昏了过去。等这神志昏乱的人缓过来，他发现自己已在警察局的囚室里；当天晚些时候，他被两个警察架着，垂头丧气地站在治安法官面前，像在梦里一般，听着对自己的指控：致阿瑟·马林死亡，另有挪用 100,000 英镑巨款一项。
+接着他便昏了过去。等这神志昏乱的人缓过来，他发现自己已在警察局的囚室里；当天晚些时候，他被两个警察架着，垂头丧气地站在治安官面前，像在梦里一般，听着对自己的指控：致阿瑟·马林死亡，另有挪用 100,000 英镑巨款一项。
 
 ===Original===
 It was on the morning of the first remand that Mr. John G. Reeder, with some reluctance for he was suspicious of all Government departments, transferred himself from his own office on Lower Regent Street to a somewhat gloomy bureau on the top floor of the building which housed the Public Prosecutor. In making this change he advanced only one stipulation: that he should be connected by private telephone wire with his old bureau.
@@ -172,7 +172,7 @@ Mr. J. G. Reeder nodded sadly.
 ===Chinese===
 “我可看不出他有什么‘可怜’。他私藏了 100,000 英镑，还编了一套我平生读过的最站不住脚的鬼话——警方报告的副本就在这儿，您想看就看。马林手上的抓痕很蹊跷——另一只手上又发现了几道。深浅不像搏斗留下的。至于格林编的那套话——”
 
-约翰·G·里德先生悲哀地点点头。
+J. G. 里德先生悲哀地点点头。
 
 “那套话编得不高明。”他说，几乎带着惋惜，“如果我没记错，他的说法大致是：他被一个当年在达特穆尔一同服刑的人认了出来，那人写了封敲诈信，叫他要么掏钱、要么滚蛋。格林不愿再回犯罪的路上去，便把实情原原本本写给董事们，把那封信连同钥匙放进写字台抽屉，又给总出纳在桌上留了张条子，打算离开伦敦，到一个没人认识他的地方重新做人。”
 
@@ -324,7 +324,7 @@ He stopped only for a second outside the bank, which had long since ceased to be
 ===Chinese===
 尽管他这样轻描淡写地打发了这位警员的怪癖，那位诗人警察却一路占满了他的脑子，直到回到布罗克利路的家中，此后醒着的时光里也始终盘踞心头。
 
-早晨七点三刻，全世界仿佛只剩送奶工和吹口哨的报童，约翰·G·里德先生走进了费灵大道。
+早晨七点三刻，全世界仿佛只剩送奶工和吹口哨的报童，J. G. 里德先生走进了费灵大道。
 
 他在银行门外只停了一秒——那地方早已不再是本地人望而生畏的所在——便继续沿宽阔的大道走去。大道两侧各是一排漂亮的小楼——虽然彼此像一家人似的相像，却确乎漂亮；每座房子都有个小前院，有的简简单单铺成草地，有的装点着花坛。格林的房子在路的右手第十八座。他同一位厨娘兼管家住在这里；看得出园艺不是他的爱好，前院里的野草恣意疯长。
 
@@ -636,7 +636,7 @@ Constable Burnett’s face was a study.
 
 “我不知道您怎么猜着的，可事实如此。我要是做错了什么——”
 
-“谈恋爱永远谈不上错。”约翰·G·里德先生一本正经地说，“爱情是一种非常美妙的体验——我时常读到。”
+“谈恋爱永远谈不上错。”J. G. 里德先生一本正经地说，“爱情是一种非常美妙的体验——我时常读到。”
 
 ===Original===
 Miss Magda Grayne had dressed to go out for the afternoon and was putting on her hat, when she saw the queer man who had called so early that morning, walking up the tessellated path. Behind him she recognised a detective engaged in the case. The servant was out; nobody could be admitted except by herself. She walked quickly behind the dressing-table into the bay of the window and glanced up and down the road. Yes, there was the taxicab which usually accompanies such visitations, and, standing by the driver, another man, obviously a “busy.”
@@ -722,7 +722,7 @@ Mr. Reeder shook his head sadly.
 
 里德先生悲哀地摇了摇头。
 
-“我有那毛病。”他说，“这是天大的不幸，却是实情。我看样样东西都见着恶……枯萎的玫瑰、马蹄铁——连诗里也有。我有一副罪犯的头脑。可悲可叹！”
+“我生就这种怪癖。”他说，“这是天大的不幸，却是实情。我看样样东西都见着恶……枯萎的玫瑰、马蹄铁——连诗里也有。我有一副罪犯的头脑。可悲可叹！”
 
 ## The Treasure Hunt / 寻宝
 
@@ -1154,7 +1154,7 @@ The legend of Reeder’s fortune was accepted even by so intelligent a man as Ko
 Reeder’s face was pathetic in its sadness. His untidy sandy-grey hair seemed to be standing on end; the large ears, that stood out at right angles to his face, gave the illusion of quivering movement.
 
 ===Chinese===
-“在达特穆尔有的是工夫想，”J. G. 里德先生鼓励地喃喃道，“你都快成世界的思想家了，科尔。罗丹那件杰作你知道吗——一座栩栩如生、脉博跳动的美丽雕像——”
+“在达特穆尔有的是工夫想，”J. G. 里德先生鼓励地喃喃道，“你都快成世界的思想家了，科尔。罗丹那件杰作你知道吗——一座栩栩如生、脉搏跳动的美丽雕像——”
 
 “就这些。”卢·科尔起身，嘴角那丝笑意还在颤动，“兴许你会翻来覆去想这件事，过一两天，你就乐不起来了。”
 
@@ -1368,7 +1368,7 @@ Lew’s homicidal urge had undergone considerable modification. He had been expe
 
 就这样，卢·科尔搬进了迪安街一个意大利人家的顶层新窝，在这里，他有闲也有兴咀嚼自己的怨毒，重新谋划毁灭仇人。新谋划也是非有不可的：那些在德文郡牢房的寂静里显得天衣无缝的计划，如今处处透光。
 
-卢那股杀人冲动已大打折扣。他被人拿一位很高明的心理学家做过的实验摆弄过——尽管他从不这样看里德先生，老实说，连这个词什么意思他都稀里糊涂。可除了杀人还有别的法子能让里德疼，他的心思便一而再、再而三地落回那个美梦上：挖出这个奸诈侦探的藏宝。
+卢那股杀人冲动已大打折扣。一位很高明的心理学家在他身上做过一场实验——尽管他从不这样看里德先生，老实说，连这个词什么意思他都稀里糊涂。可除了杀人还有别的法子能让里德疼，他的心思便一而再、再而三地落回那个美梦上：挖出这个奸诈侦探的藏宝。
 
 ===Original===
 It was nearly a week later that Mr. Reeder invited himself into the Director’s private sanctum, and that great official listened spellbound while his subordinate offered his outrageous theory about Sir James Tithermite and his dead wife. When Mr. Reeder had finished, the Director pushed back his chair from the table.
@@ -1594,8 +1594,6 @@ At twelve o’clock that night Sir James Tithermite was discussing matters with 
 
 “你因蓄意谋杀你的妻子埃莉诺·玛丽·蒂瑟米特，被逮捕了。”
 
----
-
 ===Original===
 “The whole thing turned upon the question as to whether Lady Tithermite was a good or a bad sailor,” explained J. G. Reeder to his chief. “If she were a bad sailor, it was unlikely that she would be on the ship, even for five minutes, without calling for the stewardess. The stewardess did not see her ladyship, nor did anybody on board, for the simple reason that she was not on board! She was murdered within the grounds of the Manor; her body was buried beneath the hearthstone of the old lodge, and Sir James continued his journey by car to Dover, handing over his packages to a porter and telling him to take them to his cabin before he returned to put the car into the hotel garage. He had timed his arrival so that he passed on board with a crowd of passengers from the boat train, and nobody knew whether he was alone or whether he was accompanied, and, for the matter of that, nobody cared. The purser gave him his key, and he put the baggage, including his wife’s hat, into the cabin, paid the porter and dismissed him. Officially, Lady Tithermite was on board, for he surrendered her ticket to the collector and received her landing voucher. And then he discovered she had disappeared. The ship was searched, but of course the unfortunate lady was not found. As I remarked before—”
 
@@ -1720,7 +1718,7 @@ He had been plain Arthur Lomer when he was rescued from a London gutter and a ca
 ===Chinese===
 亚特以家乡为荣，怀着那种把“自家人”连缺点也涂得金光闪闪的豪兴，连加拿大皇家警察他都夸上了——这支部队平日里、在本地氛围中，本是他最最深恶痛绝的。
 
-亚特的“营生”——再难听的词他从来不用——以多伦多为根据地，那地方挨着布法罗和美国边界，有种种便利。他有一回在加拿大本土“营生”，可他那阵子的路子是抢劫——难免动手伤人的那种——于是站到了加拿大治安法官面前，而加拿大治安法官的权力大得吓人。亚特被判了五年，更可怕的还判了二十五鞭，用一种带九条皮梢的鞭子，条条都咬肉。从此他戒了暴力，专心经营他的剧团——亚特·洛默的剧团，从大西洋到太平洋，无人不知。
+亚特的“营生”——再难听的词他从来不用——以多伦多为根据地，那地方挨着布法罗和美国边界，有种种便利。他有一回在加拿大本土“营生”，可他那阵子的路子是抢劫——难免动手伤人的那种——于是站到了加拿大治安官面前，而加拿大治安官的权力大得吓人。亚特被判了五年，更可怕的还判了二十五鞭，用一种带九条皮梢的鞭子，条条都咬肉。从此他戒了暴力，专心经营他的剧团——亚特·洛默的剧团，从大西洋到太平洋，无人不知。
 
 想当年，他被从伦敦的阴沟和犯罪生涯里打捞出来、送去加拿大时，还只是个平平无奇的阿瑟·洛默（Arthur Lomer）——慈善当局以为加拿大正缺少年犯。凭着一身狡黠、出色的舞台调度和赚轻松钱的天赋，他给自己挣下了岛上的一栋平房、丘奇街的一套公寓、一辆六缸汽车，还有一口新英格兰口音——这口音到哪儿都蒙得过去，除了新英格兰。
 
@@ -2166,7 +2164,7 @@ Atmosphere has an insensible appeal to most people, and Bertie found himself imp
 ===Chinese===
 氛围对大多数人有一种潜移默化的魔力，伯蒂发觉自己既折服于此处的舒适，也惊异于这份意外周到的侍应：一位利落漂亮的女侍，一位稳重的中年管家，还有一位神情严肃、穿跟班号衣的年轻人——他进餐厅前脱掉了湿雨衣，还把靴子擦干了。
 
-“不，宅子不是我的：是我来英国时常住、常住必租的那一座，”洛默先生说。他从不撒小而无谓的谎，因为小而无谓的谎最容易穿帮。“管家詹金斯是我带来的人，贴身男仆也是；其余的人是随宅子一起雇的。”
+“不，宅子不是我的：是我来英国时总租的那一座，”洛默先生说。他从不撒小而无谓的谎，因为小而无谓的谎最容易穿帮。“管家詹金斯是我带来的人，贴身男仆也是；其余的人是随宅子一起雇的。”
 
 ===Original===
 After tea he showed Bertie up to his bedroom, and, opening a drawer of his bureau, took out a small steel box, fastened with two locks. These he unfastened and lifted out a shallow metal tray covered with a layer of cotton-wool.
@@ -2554,7 +2552,7 @@ There was a murmur of approval from the troupe.
 “The aeroplane’s gone back, I suppose?”
 
 ===Chinese===
-“得手！他好对付得很。”对方不屑地说，“好了，姑娘小伙们，撤，快撤！这小子写给银行经理的信在我手里，让经理……”他看了一眼信，引了一句……“‘请将所附支票兑成现款，交吾友亚瑟·洛默先生。’”
+“得手！他好对付得很。”对方不屑地说，“好了，姑娘小伙们，撤，快撤！这小子写给银行经理的信在我手里，让经理……”他看了一眼信，引了一句……“‘请将所附支票兑成现款，交吾友阿瑟·洛默先生。’”
 
 剧团里响起一片低低的赞许。
 
@@ -2573,8 +2571,6 @@ The man in the leather coat nodded.
 “回去了，”他说，“我只租了一个下午。”
 
 “好，你也回去吧。雷、阿尔，你们去巴黎，从勒阿弗尔上 C.P. 的船。斯利基，你把那部胡子刮了，从利物浦光明正大地走。保罗琳和阿姬去热那亚。下个月十四号，莱奥尼那儿碰头，货大家分！”
-
----
 
 ===Original===
 Two days later Mr. Art Lomer walked into the noble offices of the Northern Commercial Bank and sought an interview with the manager. That gentleman read the letter, examined the cheque and touched a bell.
@@ -2627,8 +2623,6 @@ Art hesitated no longer. He dashed past, thrusting the detective aside, and flew
 “这么快！”里德喃喃道，“而一个小时前，警察才把他从你郊外的地窖里抬出来！现代交通何其神妙！这一分钟还在马洛，下一分钟就到了巴黎，再下一分钟，咱们不妨说，就到了莫斯科。”
 
 亚特再不迟疑。他猛冲过去，一把搡开侦探，直扑大门。他气得那么厉害，以至等着他的那两个人费了天大的劲才给他手腕铐上手铐。
-
----
 
 ===Original===
 “Yes, sir,” said Mr. Reeder to his chief, “Art always travels with his troupe. The invisibility of the troupe was to me a matter for grave suspicion, and of course I’ve had the house under observation ever since Mr. Staffen disappeared. It is not my business, of course,” he said apologetically, “and really I should not have interfered. Only, as I have often explained to you, the curious workings of my mind—”
@@ -3430,7 +3424,7 @@ Mr. Reeder took the inspector up to the little room and showed him its contents.
 “But the jugs are empty,” interrupted the officer.
 
 ===Chinese===
-里德先生领着巡官上了那间小屋，指给他看屋里的东西。
+里德先生领着探长上了那间小屋，指给他看屋里的东西。
 
 “这漏斗通到电话间——”他开口说。
 
@@ -3454,8 +3448,6 @@ J. G. 里德先生划了根火柴，等火苗烧旺，把它探进罐里。离�
 
 “到暖房来吧，”里德先生说，“也请您别指望看见什么骇人的场面：电炉能把一颗钻石都分解回它本来的元素。”
 
----
-
 ===Original===
 Mr. Reeder went home that night in a state of mental perturbation, and for an hour paced the floor of his large study in Brockley Road.
 
@@ -3464,7 +3456,7 @@ Over and over in his mind he turned one vital problem: did he owe an apology to 
 ===Chinese===
 那天夜里，里德先生心神不宁地回了家，在布罗克利路他那间大书房里来回踱了一个钟头。
 
-有个重大的问题在他心里翻来覆去：自己对玛格丽特·贝尔曼说她是自己的妻子，这笔账该不该赔个不是？
+有个重大的问题在他心里翻来覆去：自己曾说玛格丽特·贝尔曼是他的妻子，这事该不该向她赔个不是？
 
 ## Sheer Melodrama / 纯粹的情节剧
 
@@ -3478,11 +3470,11 @@ Mr. Reeder discovered all about Tommy’s depot in his spare time, and reported 
 He left the inspector to make all the arrangements, and amongst those who learnt of the projected coup was a certain detective officer who made more money from questionable associations than he did from Government. This officer “blew” the raid to Tommy, and when Mr. Reeder and his bold men arrived at Golders Green, there was Tommy and three friends playing a quiet game of auction bridge, and the only Treasury notes discoverable were veritable old masters.
 
 ===Chinese===
-策划突袭汤米·芬纳洛（Tommy Fenalow）伪钞铺子、并把除行动队人员组成之外的一切细节都打理周详的，正是里德先生。汤米在戈尔德斯格林（Golders Green）设着一处仓库，受信任的主顾从四方前来，每一百英镑国库券收 7 英镑 10 先令，每一千英镑收 70 英镑。只有专家才分辨得出汤米的钞票同财政部授权印制的国库券有什么两样：棕、绿两色深浅无误，编号属于已发行序列，纸张也分毫不差。这些钞票在德国印制，每千张成本3英镑，汤米坐享的是百分之几千的利润。
+策划突袭汤米·芬纳洛（Tommy Fenalow）伪钞铺子、并把除行动队人员组成之外的一切细节都打理周详的，正是里德先生。汤米在戈尔德斯格林（Golders Green）设着一处仓库，受信任的主顾从四方前来，每一百英镑国库券收 7 英镑 10 先令，每一千英镑收 70 英镑。只有专家才分辨得出汤米的钞票同财政部授权印制的国库券有什么两样：棕、绿两色深浅无误，编号属于已发行序列，纸张也分毫不差。这些钞票在德国印制，每千张成本 3 英镑，汤米坐享的是百分之几千的利润。
 
 里德先生利用闲暇把汤米那处仓库的底细查了个通透，将此事呈报给他的上司——检察总长（Director of Public Prosecutions）。从白厅到苏格兰场（Scotland Yard）不过两分钟脚程，这消息传递得也恰恰只用了这点工夫。
 
-“带上格雷亚什（Greyash）探长，亲自督办这次突袭。”——这便是上司的指示。
+“带上格雷亚什探长（Inspector Greyash），亲自督办这次突袭。”——这便是上司的指示。
 
 具体安排他都交给了探长去办，而在风闻这次筹划中行动的人里，有一名警探，他从不清白的交际中捞到的钱比政府发给他的薪水还多。这位警探把突袭行动“漏”给了汤米。待里德先生带着他那些勇猛的部下赶到戈尔德斯格林，只见汤米正同三位朋友安安静静打着一局竞叫桥牌，而能搜出来的国库券，张张都是不折不扣的真旧票。
 
@@ -3544,7 +3536,7 @@ He was a general practitioner of crime, with a leaning towards specialisation in
 During Mr. Ras Las Punjabi’s brief rest in Poona, the police commissioner sahib, whose unromantic name was Smith, married a not very good-looking girl with a lot of money. Smith Sahib knew that beauty was only skin deep and that she had a kind heart, which is notoriously preferable to the garniture of coronets. It was honestly a love match. Her father owned jute mills in Calcutta, and on festive occasions, such as the Governor-General’s ball, she carried several lakhs of rupees on her person; but even rich people are loved for themselves alone.
 
 ===Chinese===
-拉斯·拉尔·旁遮普在印度警界享有盛名，公认为印度有史以来所出产的最聪明的土著罪犯。除了在浦那（Poona）监狱短期服刑一回，拉斯·拉尔从未见识过监狱的内部。他在土人圈子里的名望大到这般地步：那段短短的囹圄岁月里，有几座庙宇专门为他的早日脱难上香祈祷；众人一口咬定，若非警察总监萨希布（sahib，对欧洲老爷的尊称）狠狠作了些厉害的伪证，他根本不会被定罪——何况萨希布们本就官官相护，判他入狱的还是一位欧洲法官。
+拉斯·拉尔·旁遮普在印度警界享有盛名，公认为印度有史以来所出产的最聪明的土著罪犯。除了在浦那监狱（Poona Jail）短期服刑一回，拉斯·拉尔从未见识过监狱的内部。他在土人圈子里的名望大到这般地步：那段短短的囹圄岁月里，有几座庙宇专门为他的早日脱难上香祈祷；众人一口咬定，若非警察总监萨希布（sahib，对欧洲老爷的尊称）狠狠作了些厉害的伪证，他根本不会被定罪——何况萨希布们本就官官相护，判他入狱的还是一位欧洲法官。
 
 他是犯罪行当的全科通才，又偏重珠宝盗窃这一门专科。此人仪表堂皇，甚至堪称绅士气派：乌黑发亮的头发从侧边分开，在一侧眉梢卷起一道墨色的波浪。他的英语、印度斯坦语和泰米尔语都说得极好，法律知识只得皮毛（名片上印着一行字：“法学士考试落第”（Failed LL.B.）），对宝石这门学问却精通得很。
 
@@ -3572,7 +3564,7 @@ Released from prison, he decided that the moment was not ripe for a return to In
 Mr. Tommy Fenalow found means of getting in touch with the gentleman from the Orient whilst he was in Wormwood Scrubbs, and the handsome limousine that met Ras Lal at the gates of the Scrubbs when he came out of jail was both hired and occupied by Tommy, a keen business man, who had been offered by his German printer a new line of one-hundred-rupee notes that might easily develop into a most profitable sideline.
 
 ===Chinese===
-在沃姆伍德·斯克拉布斯（Wormwood Scrubbs）监狱的单人牢房里，搅得他神魂不宁的正是这个念头。印度会怎么看他？——他要沦为集市的笑柄，“三流庸才们的笑柄”——这是他自己的说法。于是他的仇恨自动转了向，从史密斯萨希布转到了 J. G. 里德先生身上。这仇恨真实得很，而且正因为这位里德萨希布其貌不扬、无足轻重，反倒恨得愈发真切——他把此人比作一头老母牛、一只鬼祟的黄鼠狼，还有种种更难翻译的东西。在六个月的拘押里，他筹划下一桩桩狠辣而认真的报复行动。
+在沃姆伍德·斯克拉布斯监狱（Wormwood Scrubbs）的单人牢房里，搅得他神魂不宁的正是这个念头。印度会怎么看他？——他要沦为集市的笑柄，“三流庸才们的笑柄”——这是他自己的说法。于是他的仇恨自动转了向，从史密斯萨希布转到了 J. G. 里德先生身上。这仇恨真实得很，而且正因为这位里德萨希布其貌不扬、无足轻重，反倒恨得愈发真切——他把此人比作一头老母牛、一只鬼祟的黄鼠狼，还有种种更难翻译的东西。在六个月的拘押里，他筹划下一桩桩狠辣而认真的报复行动。
 
 出狱之后，他断定回印度的时机尚未成熟。他要细细研究 J. G. 里德先生其人及其习性。好在他有的是钱，耗得起工夫，而且机缘凑巧，还能公私兼顾。
 
@@ -4374,7 +4366,7 @@ Pyne pulled a long face.
 “We’ve had Liski twice, but well organised perjury has saved him. The Assistant Commissioner doesn’t want him again till we get him with the blood on his hands, so to speak. He’s dangerous.”
 
 ===Chinese===
-检察总长公署里，对里德先生自保的本事倒无人怀疑。总探长派恩（Pyne）从苏格兰场过来报告，说玛丽卢同伦敦最危险的人物碰过头，副检察总长听了咧嘴直乐。
+检察总长公署里，对里德先生自保的本事倒无人怀疑。派恩总探长（Chief Inspector Pyne）从苏格兰场过来报告，说玛丽卢同伦敦最危险的人物碰过头，副检察总长听了咧嘴直乐。
 
 “不必——里德用不着保护。你们愿意，我可以转告他，不过这事他八成一清二楚。你们打算怎么处置利斯基那伙人？”
 
@@ -4456,7 +4448,7 @@ The greater part of a month passed before he showed any apparent interest in the
 One night Mr. Reeder came dreamily back to his well-ordered house in Brockley Road, and found waiting on his table a small flat box which had arrived, his housekeeper told him, by post that afternoon. The label was addressed in typewritten characters “John Reeder, Esq.” and the postmark was Central London.
 
 ===Chinese===
-大半个月过去，他才显出对本案的任何明显兴趣。他把零零碎碎的闲暇都花在兰贝斯（Lambeth）一带游荡，有一回还叫人瞧见在赫斯特公园（Hurst Park）赛马场的会员围场里——可他不理人，人也不理他。
+大半个月过去，他才显出对本案的任何明显兴趣。他把零零碎碎的闲暇都花在兰贝斯（Lambeth）一带游荡，有一回还叫人瞧见在赫斯特公园赛马场（Hurst Park）的会员围场里——可他不理人，人也不理他。
 
 一天夜里，里德先生恍恍惚惚地回到布罗克利路（Brockley Road）上他那井井有条的宅子，发现桌上正候着一只扁扁的小盒——女管家告诉他，是当天下午寄到的。标签上是打字机打的收件人：“约翰·里德先生台启”，邮戳是伦敦中区。
 
@@ -4758,7 +4750,7 @@ And now occurred the succession of incidents which at first had so puzzled Mr. L
 
 接下来接连发生的一串事，起初让利斯基先生大为摸不着头脑。他是个大忙人，几乎后悔没推迟启动他的行动计划。他在皮卡迪利（Piccadilly）大街上仿佛出于偶然地同里德先生迎面相逢，这才发现自己在一个环节上失了手。
 
-“早上好，利斯基。”里德先生说，语气近乎抱歉，“那次不愉快的龃龉，我很过意不去；但请相信，我毫无芥蒂。我也明白，十之八九你同我不所见略同，可我别无所愿，只盼同你和睦相处。”
+“早上好，利斯基。”里德先生说，语气近乎抱歉，“那次不愉快的龃龉，我很过意不去；但请相信，我毫无芥蒂。我也明白，十之八九你与我所见未必相同，可我别无所愿，只盼同你和睦相处。”
 
 ===Original===
 Liski looked at him sharply. The old man was getting scared, he thought. There was almost a tremble in his anxious voice when he put forward the olive branch.
@@ -4983,8 +4975,6 @@ It was at eleven o’clock that a patrolling police-constable fell over a groani
 “他闻出味儿来了。”莫·利斯基咬着牙说，把揣在兜里的那根短防身棍又塞了回去。
 
 十一点钟，一名巡逻警察被人行道上一具呻吟着的什么东西绊了个趔趄；手电照上那具一动不动的身形，他先看见一柄摩尔匕首的雕花柄，然后才认出那张痛得扭曲的脸——正是遭了毒手的莫·利斯基。
-
----
 
 ===Original===
 “I don’t quite understand how it all came about,” said Pyne thoughtfully. (He had been called into consultation from headquarters.) “Why are you so sure it was the Moor Rahbut?”
@@ -5394,7 +5384,7 @@ At a quarter-past nine Carlin arrived and was shown upstairs by the butler, who 
 ===Chinese===
 那天晚上别处发生的事，最好用证人席上的平实话来讲。同里德先生晤谈后，塞林顿勋爵带着一身发热的重感冒回了家；据其秘书证言，他本有意推迟与侄子约定的那次会面。电话打到了卡林先生的旅馆，人却不在。到九点为止，勋爵一直在料理他那一摊子慈善事业的事务，拉萨德先生在旁伺候。塞林顿勋爵在一间小书房里办公，书房由他的卧室开出。
 
-九点一刻，卡林到了，由管家引上楼去；这位管家后来证称，听见楼上有怒气冲冲的说话声。九点钟声敲响时，卡林先生下楼，被送出门；几分钟后，铃声响起来，唤塞林顿勋爵的贴身男仆上楼，伺候主人就寝。
+九点一刻，卡林到了，由管家引上楼去；这位管家后来证称，听见楼上有怒气冲冲的说话声。九点半钟声敲响时，卡林先生下楼，被送出门；几分钟后，铃声响起来，唤塞林顿勋爵的贴身男仆上楼，伺候主人就寝。
 
 ===Original===
 At half-past seven the next morning, the valet, who slept in an adjoining apartment, went into his master’s room to take him a cup of tea. He found his employer lying face downward on the floor; he was dead, and had been dead for some hours. There was no sign of wounds, and at first glance it looked as though this man of sixty had collapsed in the night. But there were circumstances which pointed to some unusual happening. In Lord Sellington’s bedroom was a small steel wall-safe, and the first thing the valet noticed was that this was open, papers were lying on the floor, and that in the grate was a heap of paper which, except for one corner, was entirely burnt.
@@ -5566,7 +5556,7 @@ Mr. Reeder pursed his lips and his melancholy face grew longer.
 
 里德先生点点头。
 
-“塞林顿烧遗嘱的时候，毒性可能已经发作了；他连那四张票据也一并烧了——那是卡林伪造的，一直被老人攥在手里，当威胁他的把柄。卡林也许已经知道伯父死了；我们下车的时候，他干真万确认出了探长，自以为伪造票据的逮捕临头，便开枪自尽了。”
+“塞林顿烧遗嘱的时候，毒性可能已经发作了；他连那四张票据也一并烧了——那是卡林伪造的，一直被老人攥在手里，当威胁他的把柄。卡林也许已经知道伯父死了；我们下车的时候，他千真万确认出了探长，自以为伪造票据的逮捕临头，便开枪自尽了。”
 
 里德先生抿起嘴唇，那张忧郁的脸拉得更长了。
 
@@ -5994,7 +5984,7 @@ Mr. Reeder watched him through the window, saw him cross the street and disappea
 
 他打开门，朝楼梯一指，那人灰溜溜地走了。
 
-里德先生隔着窗户目送他穿过马路，拐进刘易舍姆大道不见了，这才上楼进卧室，换上一件较新的长礼服和马甲，给双手套上一副布手套，出门办公去了。
+里德先生隔着窗户目送他穿过马路，拐进刘易舍姆大街不见了，这才上楼进卧室，换上一件较新的长礼服和马甲，给双手套上一副布手套，出门办公去了。
 
 ===Original===
 He did not expect to meet Mr. Mills again, never dreaming that the gentleman from Dartmoor was planning a “bust” which would bring them again into contact. For Mr. Reeder the incident was closed.
@@ -6112,7 +6102,7 @@ He was more fortunate in his call upon Bracher & Bracher, for Mr. Joseph Bracher
 
 “这不打紧。”里德先生温和地说，退身出去，随手带上了门。
 
-拜访布拉彻兄弟律师事务所，他的运气要好些：约瑟夫·布拉彻先生正好在行里——一位身材高挑、面色红润的绅士，纽扣眼里簪着一朵硕大的玫瑰。布拉彻与布拉彻律师事务所显然生意兴隆，外间办公室里坐着六个办事员，布拉彻先生的私人内室摆着张大双人写字台，是那种陈旧而舒适的做派。
+拜访布拉彻与布拉彻律师事务所，他的运气要好些：约瑟夫·布拉彻先生正好在行里——一位身材高挑、面色红润的绅士，纽扣眼里簪着一朵硕大的玫瑰。布拉彻与布拉彻律师事务所显然生意兴隆，外间办公室里坐着六个办事员，布拉彻先生的私人内室摆着张大双人写字台，是那种陈旧而舒适的做派。
 
 ===Original===
 “Sit down, Mr. Reeder,” said the lawyer, glancing at the card.

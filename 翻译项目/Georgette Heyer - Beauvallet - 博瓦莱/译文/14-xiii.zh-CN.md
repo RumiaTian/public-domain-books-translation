@@ -48,7 +48,7 @@ Don Diego, watchful in the background, was swift to interpose his presence, but 
 
 迭戈在一旁虎视眈眈，赶忙插身过来，却没讨到什么便宜。
 
-“啊，我婚礼上的良朋！”尼古拉斯爵士说道，态度极其温文。“您来得正是时候，先生。比阿特丽斯正在找您呢。我们可不能把您绊住。”
+“啊，我婚礼上的良朋！”尼古拉斯爵士说道，态度极其温文。“您来得正是时候，先生。贝阿特丽丝正在找您呢。我们可不能把您绊住。”
 
 “我母亲找我，先生？”迭戈说道，眼里怒瞪着不肯相信的神气。
 
@@ -114,7 +114,7 @@ His eyes were warm with amusement. “Let me hear your plot, little contriver.�
 
 “那您就别笑话我——强盗，”她回敬道。“唐·米格尔·德·托瓦尔就要进城来了，他是我娘家的舅父，我敢肯定他有心让我做他儿子米格尔的媳妇。”她煞有见识地点点头，抿紧了嘴唇。
 
-“她多么受人追捧啊！”尼古拉斯爵士惊叹道。“果然，非得有个强盗才赢得着她。
+“她多么受人追捧啊！”尼古拉斯爵士惊叹道。“果然，非得有个强盗才赢得着她。”
 
 ===Original===
 A dimple quivered. “Maybe, señor. Now I think it would not suit my good aunt to have me throw myself upon Don Miguel’s protection, for he has influence with the King, and he might well get an injunction to have me away from the Carvalhos. I think, Señor Nicholas, that if I were to talk roundabout a little they would be very glad to bear me away to Vasconosa, out of reach of Don Miguel. And there marry me, doubtless, but you will be at hand.”
@@ -144,7 +144,7 @@ Don Diego made what speed he could next day, when he offered Dominica his hand a
 
 “我这个表妹，死活不肯把亲事放在心上！”迭戈说。“倒乐意让那个法国浮浪子弟在她耳边灌甜言蜜语。您给我记着！”
 
-“她当然乐意，”比阿特丽斯附和道。“毫无疑问，那个人手段伶俐得很。你要是多几分他那样的品性，我的儿，你追她就能快些。”
+“她当然乐意，”贝阿特丽丝附和道。“毫无疑问，那个人手段伶俐得很。你要是多几分他那样的品性，我的儿，你追她就能快些。”
 
 第二天，迭戈能多快便多快地行动起来，向多米尼卡求了婚，把自己的心和手一并奉上，说得恳切热烈。她从这里面看到了机会，立刻一把抓住。迭戈被请把心和手都另投别处；他求得更急了，竟壮起胆子想强吻她。她一扭身挣脱他的掌握，登时大发雷霆，气冲冲地跑去找她姑母。
 
@@ -154,7 +154,7 @@ Doña Beatrice was confronted by Flaming Indignation in a charming form, and bli
 “Señora!” broke out Dominica, panting over it. “I have to complain of my cousin! I thought you had understood me very well when I told you that I had no mind to wed with him, yet today I am to be teased, it seems, by his demanding of my hand, and more beside! Ah, more indeed!” Her eyes flashed sparks, her tongue darted its rage. “Your son, señora, dares to lay hands on me! I am to be mauled like any kitchen-wench! I! I say it is not to be borne, señora, nor will I bear it. This is no way to go to work with me. You must learn, señora, and your son with you that I am not to be so entreated, no, not I! And if you will not learn, then my uncle of Tobar shall hear of it. What, am I﻿—Rada y Sylva!﻿—to have easy kisses thrust on me, hateful fondlings, unmannerly hugs? No, señora, no!” Her cheeks flew storm signals; she had her hands clenched hard at her sides.
 
 ===Chinese===
-比阿特丽斯面前，站着一位千娇百媚、怒焰腾腾的姑娘，她朝她眨了眨眼。
+贝阿特丽丝面前，站着一位千娇百媚、怒焰腾腾的姑娘，她朝她眨了眨眼。
 
 “夫人！”多米尼卡爆发了，连气都喘不匀。“我要告我表哥的状！我原以为，我告诉过您我不肯嫁他，您已经听得明明白白，谁知今天他竟来纠缠，向我求婚，还外加别的！啊，别的还多着呢！”她眼里火星直冒，舌头把怒火一道道甩出来。“您的儿子，夫人，竟敢对我动手动脚！我竟要像个灶下丫头似的任人作践！我！我说这忍无可忍，夫人，我也决不忍。这不是对付我的法子。您必须明白，夫人，连您那儿子也得明白，我不是任人这样摆布的，不，我不是！您若不肯明白，那我托瓦尔的舅父自有耳闻。什么，难道我——拉达-席尔瓦家的人！——就该让人把轻薄的吻硬塞过来，还有那些可憎的抚弄、无礼的搂抱？不，夫人，不！”她双颊升起风暴的信号，双手在身侧攥得死紧。
 
@@ -168,11 +168,11 @@ Real anger leaped up; my lady seemed to grow taller with it, a very goddess. “
 “Señora, be assured of this, that any bridegroom were less distasteful to me than your son!” said Dominica.
 
 ===Chinese===
-比阿特丽斯把手头读着的诗集搁到一旁，扇子却还在扇。她从倦怠的眼帘底下细细打量。“好啊，你这火气可不小，”她说。“可这一通发作，又有什么要紧？你若不喜欢迭戈的吻，我给你的主意是赶紧嫁给他，因为只要他还有半分像我儿子，凡是一开口就能讨到的东西，他很快就不稀罕了。”
+贝阿特丽丝把手头读着的诗集搁到一旁，扇子却还在扇。她从倦怠的眼帘底下细细打量。“好啊，你这火气可不小，”她说。“可这一通发作，又有什么要紧？你若不喜欢迭戈的吻，我给你的主意是赶紧嫁给他，因为只要他还有半分像我儿子，凡是一开口就能讨到的东西，他很快就不稀罕了。”
 
 真怒腾地升起；小姐仿佛因之长高了几分，俨然一尊女神。“这是侮辱我！下作话，夫人！不要脸的话！好啊，听说我舅父就要进城来了，来得正是时候！您以为，夫人，他会赞成您替我打的算盘么？您当真以为会么？”
 
-“我不以为，”比阿特丽斯耐着性子说。“我想他对你也自有几番小小的打算，亲爱的，不过请相信我，他的打算同我的只有一处不同：他要换一换你新郎的名字。”
+“我不以为，”贝阿特丽丝耐着性子说。“我想他对你也自有几番小小的打算，亲爱的，不过请相信我，他的打算同我的只有一处不同：他要换一换你新郎的名字。”
 
 “夫人，请您放明白些，随便哪一位新郎，都比您儿子不那么叫我厌恶！”多米尼卡说。
 
@@ -190,7 +190,7 @@ Real anger leaped up; my lady seemed to grow taller with it, a very goddess. “
 
 “吉斯骑士！”多米尼卡勃然喊道。“吉斯骑士与我什么相干？您别拿这话搪塞我，夫人！我要您一句痛快话：您肯不肯给我表哥另寻一位新娘？”
 
-“我还以为我们彼此更明白些呢，亲爱的，”比阿特丽斯抱怨道。“我当然不寻。”
+“我还以为我们彼此更明白些呢，亲爱的，”贝阿特丽丝抱怨道。“我当然不寻。”
 
 “那我托瓦尔的舅父就要听个分晓了，夫人。这是您逼我的。他若以为我甘心为卡瓦略家的利益效力，他自会知道并非如此。”
 
@@ -198,13 +198,13 @@ Real anger leaped up; my lady seemed to grow taller with it, a very goddess. “
 Doña Beatrice went on fanning herself; her smile broadened. “How foolish of you to warn me, my dear!” she remarked. “You should not let yourself be in such a passion. You show me your defences, which is quite ridiculous of you. I fear you will never win in a battle of wits with me. Now had you curbed your temper, my dear, you would have carried out this plan of yours in secret, and discomposed me sadly. I should certainly have respected you.” She picked up the book of poems again, and began to find her place in it. “Of course you will be away from Madrid by the time Tobar enters it.”
 
 ===Chinese===
-比阿特丽斯继续扇着扇子；笑容加深了。“你这样预先警告我，多傻呀，亲爱的！”她说。“你不该让自己发这么大的火。你把自己的守备亮给我看了，这实在可笑得很。恐怕你同我斗智，永远赢不了。倘若你压住了性子，亲爱的，你就会悄悄地施行你这个计划，叫我好生狼狈。那我一定还会敬重你。”她重新拿起那本诗集，找起方才读到的地方。“等托瓦尔进城的时候，你当然早已不在马德里了。”
+贝阿特丽丝继续扇着扇子；笑容加深了。“你这样预先警告我，多傻呀，亲爱的！”她说。“你不该让自己发这么大的火。你把自己的守备亮给我看了，这实在可笑得很。恐怕你同我斗智，永远赢不了。倘若你压住了性子，亲爱的，你就会悄悄地施行你这个计划，叫我好生狼狈。那我一定还会敬重你。”她重新拿起那本诗集，找起方才读到的地方。“等托瓦尔进城的时候，你当然早已不在马德里了。”
 
 ===Original===
 Dominica knew those sleepy eyes watched her still. There was no saying what Doña Beatrice suspected, what traps she might be laying. The girl let her eyes fall, bit her lips, moved a hand amongst the laces at her bosom as though she were agitated. Her wits against her aunt’s? She was very content to set them up for a battle; played her little comedy better even than she knew. “Aunt!” She pretended to seek for words, put her hands together as though she would clasp them, moved them apart again. Her eyes lifted; she tossed up her head. “And I will still find means to let him know how you use me!” she cried. “You may do as you please, señora, but you will not induce me to wed with Don Diego!” She judged that to be enough: there had been sufficient childish petulance in her voice to satisfy her aunt. She flung round on her heel, and ran out.
 
 ===Chinese===
-多米尼卡知道，那双惺忪的眼睛还在盯着她。比阿特丽斯究竟疑到了什么，又在布什么圈套，全无从捉摸。姑娘垂下眼帘，咬住嘴唇，一只手在胸前的花边间挪动，一副心绪不宁的样子。拿她的机心同姑母的对阵么？她巴不得摆开这一场仗；她这出小小的喜剧，演得比自己知道的还要好。“姑母！”她装作找不着话说，双手合拢作欲握状，又缓缓分开。眼睛抬起来；头一扬。“我还是会有法子，让他知道您是怎么待我的！”她喊道。“您爱怎么办就怎么办，夫人，可您休想劝我嫁给迭戈！”她估量这已经够了：声音里那股孩子气的赌气劲儿，足以让姑母称心。她脚跟一旋，跑了出去。
+多米尼卡知道，那双惺忪的眼睛还在盯着她。贝阿特丽丝究竟疑到了什么，又在布什么圈套，全无从捉摸。姑娘垂下眼帘，咬住嘴唇，一只手在胸前的花边间挪动，一副心绪不宁的样子。拿她的机心同姑母的对阵么？她巴不得摆开这一场仗；她这出小小的喜剧，演得比自己知道的还要好。“姑母！”她装作找不着话说，双手合拢作欲握状，又缓缓分开。眼睛抬起来；头一扬。“我还是会有法子，让他知道您是怎么待我的！”她喊道。“您爱怎么办就怎么办，夫人，可您休想劝我嫁给迭戈！”她估量这已经够了：声音里那股孩子气的赌气劲儿，足以让姑母称心。她脚跟一旋，跑了出去。
 
 ===Original===
 Doña Beatrice went on reading her poems. At dinner, some hours later, she spoke to her husband in a slow, lazy voice, and with a glance of amusement at Dominica. “I find, señor,” she said, “that these heats tax me too much. Madrid becomes insupportable.”
@@ -214,7 +214,7 @@ Don Rodriguez was all solicitude at once, wondering fussily what might be done t
 Don Diego looked sharply; Dominica kept her eyes down. She judged from her aunt’s faintly derisive tone that she had ascertained the date of Tobar’s arrival in Madrid. She could have wished it had been nearer, since every day Sir Nicholas spent in Madrid added to his danger. There could be no peace for her while he stayed. A grim fear stalked beside her; every day she dreaded to hear of his capture; every time she saw him his very carelessness brought her heart into her mouth. There was a price to be paid by the lady who was loved by Mad Nicholas.
 
 ===Chinese===
-比阿特丽斯继续读她的诗。几个钟头后用晚餐时，她慢吞吞、懒洋洋地对丈夫开了口，还朝多米尼卡投去有趣的一瞥。“我发现，先生，”她说，“这种种火气太耗我的心神。马德里叫人待不下去了。”
+贝阿特丽丝继续读她的诗。几个钟头后用晚餐时，她慢吞吞、懒洋洋地对丈夫开了口，还朝多米尼卡投去有趣的一瞥。“我发现，先生，”她说，“这种种火气太耗我的心神。马德里叫人待不下去了。”
 
 唐·罗德里格斯登时满心关切，急叨叨地琢磨着有什么法子能给夫人解乏。她打断了他的话。“我有个比您这些主意更简单的方子，先生。我要先你们一步去瓦斯科诺萨。”她顿了顿，把一碟糖点心拉到跟前。“今天是星期二，”她说。“就定在从今天算起的一个星期，如何？”
 
@@ -230,13 +230,13 @@ She wondered whether she dared tell him that she was to leave Madrid that next w
 Having got the information he wanted Sir Nicholas soon took his leave. There was some idle play between him and Doña Beatrice; Dominica had to bite her lip to keep from smiling. Sir Nicholas humoured Doña Beatrice to the top of her bent, whispered his audacities into her receptive ear, and showed his watchful lady very plainly that he knew well what way to use with her sex. But even as he devoutly kissed Doña Beatrice’s large white hand he shot a rueful, laughing look at Dominica, as though to deprecate her silent reproof.
 
 ===Chinese===
-当天晚上，他又来拜会比阿特丽斯。看来他同比阿特丽斯本有个约会；她借过他一部骑士传奇，他来还书，便留下同她讲起法语来。
+当天晚上，他又来拜会贝阿特丽丝。看来他同贝阿特丽丝本有个约会；她借过他一部骑士传奇，他来还书，便留下同她讲起法语来。
 
 他这份胆大包天简直没有边了，多米尼卡想。她退到窗边，见他把一句恭维话像下战书似的朝她抛来，便板起脸孔。她做出一副端严闺秀受了冒犯的模样；只有他才知道，她那责备的眼色，责的是他的鲁莽放肆，不是他的殷勤。
 
 她盘算着敢不敢告诉他，下个星期她就要离开马德里了。她正在心里搜罗一句听着足够无关痛痒的话，姑母却抢先替她说了出来。
 
-把想知道的弄到手之后，尼古拉斯爵士不久便起身告辞。他同比阿特丽斯之间还有一番信口的调笑；多米尼卡只得咬住嘴唇，才没有笑出来。尼古拉斯爵士把比阿特丽斯奉承到十二分，把那些胆大包天的悄悄话灌进她那只爱听的耳朵，也让他那位警惕的意中人看得明明白白：对付她们女人，他深谙门道。可就在他虔虔诚诚地吻着比阿特丽斯那只肥白的素手时，他朝多米尼卡这边抛来一个又抱歉又含笑的眼色，仿佛在告罪于她无言的嗔怪。
+把想知道的弄到手之后，尼古拉斯爵士不久便起身告辞。他同贝阿特丽丝之间还有一番信口的调笑；多米尼卡只得咬住嘴唇，才没有笑出来。尼古拉斯爵士把贝阿特丽丝奉承到十二分，把那些胆大包天的悄悄话灌进她那只爱听的耳朵，也让他那位警惕的意中人看得明明白白：对付她们女人，他深谙门道。可就在他虔虔诚诚地吻着贝阿特丽丝那只肥白的素手时，他朝多米尼卡这边抛来一个又抱歉又含笑的眼色，仿佛在告罪于她无言的嗔怪。
 
 ===Original===
 He came to take his leave of her; she was on tenterhooks at what his mad humour might prompt him to say or do, and curtsied very stiffly. She would not look at him as she held out her hand. It lay in his, held firmly, but he did not kiss it at once. His voice sounded, brimful of teasing mischief, “But how she is cold!” he said.
@@ -252,7 +252,7 @@ She tried to draw her hand away; she was near to boxing his ears.
 
 她想把手抽回来；差一点就要掴他的耳光。
 
-“我亲爱的骑士，你吓着我的侄女了，”比阿特丽斯说道，觉得有趣。“她不习惯你们法国派头。在西班牙，我们行事可不来这么孟浪。”
+“我亲爱的骑士，你吓着我的侄女了，”贝阿特丽丝说道，觉得有趣。“她不习惯你们法国派头。在西班牙，我们行事可不来这么孟浪。”
 
 “我把她吓着了么？她不肯看看我，照她会的那样，对我笑一笑么？”
 
@@ -272,7 +272,7 @@ He bent his head, and kissed her fingers. “Señorita, my heart is under your f
 
 他低下头，吻了吻她的手指。“小姐，我的心就踩在您的脚下。”
 
-“骑士，骑士，你可真是个轻薄鬼！”比阿特丽斯说。“方才我还当它踩在我脚下呢。”
+“骑士，骑士，你可真是个轻薄鬼！”贝阿特丽丝说。“方才我还当它踩在我脚下呢。”
 
 ===Original===
 Dominica got her hand free at last. Sir Nicholas turned to Doña Beatrice. “Ah, madame,” he said, “you are severe. But I have so many hearts.”
@@ -284,7 +284,7 @@ She laughed. “Ungallant, I protest! And is there ever a one among the many tha
 She raised her brows, willing to be entertained. “Ah? To whom this one?”
 
 ===Chinese===
-多米尼卡终于把手抽了回来。尼古拉斯爵士转向比阿特丽斯。“哎呀，夫人，”他说，“您太苛刻了。可我有的是心。”
+多米尼卡终于把手抽了回来。尼古拉斯爵士转向贝阿特丽丝。“哎呀，夫人，”他说，“您太苛刻了。可我有的是心。”
 
 她笑了。“对女人这样不客气，我要抗议！这许多颗里头，可有一颗能长久的么？噢，这些法国男人！”
 
@@ -318,7 +318,7 @@ But there was to be another traveller bound thitherwards of whom she knew nothin
 ===Chinese===
 姑母开始谈起即将成行的瓦斯科诺萨之旅。
 
-可还有一位旅客，也打定主意要往那边去，她对此一无所知。回到旭日客栈，尼古拉斯爵士把弄得到的地图都摊开，把沿途路程反反复复地琢磨。约书亚·迪莫克在旁看着，心里又有了点盼头，一边叠着衣裳，一边闷声闷气地对那件外衣说，这趟行程他们动身得越早越好。“可是，”他一面掸去一条马裤上的灰，一面说，“我不得不自问：*冒险号*要是不在那儿呢？将军不在船上，她能不能在西班牙水域保得平安，可就难说了。唉，症结就在这儿。”他觑着主人出神的侧影，叹了口气。“咱们可以在地图上做记号，这我认；也可以一段一段地念叨行程，这我也认；可是我认定——您给我记牢——咱们保不齐能有个好收场。哪怕贴我五十镑，我也宁愿安安稳稳待在家里。不用谁来告诉我，咱们准能到那个走私港。我斗胆说一句：任凭这些瞎了眼的西班牙人使绊子，那也办得到。可要是咱们到了那港口，却没有船等着，又如何？唉，那咱们就毁了。后半辈子就得在西班牙打发，而且也长不了，我敢打包票！一切都吊在*冒险号*身上，而*冒险号*出航还没有她的将军！唉，这整桩冒险大业，实在凶多吉少。”
+可还有一位旅客，也打定主意要往那边去，她对此一无所知。回到旭日客栈，尼古拉斯爵士把弄得到的地图都摊开，把沿途路程反反复复地琢磨。约书亚·迪莫克在旁看着，心里又有了点盼头，一边叠着衣裳，一边闷声闷气地对那件外衣说，这趟行程他们动身得越早越好。“可是，”他一面掸去一条马裤上的灰，一面说，“我不得不自问：冒险号要是不在那儿呢？将军不在船上，她能不能在西班牙水域保得平安，可就难说了。唉，症结就在这儿。”他觑着主人出神的侧影，叹了口气。“咱们可以在地图上做记号，这我认；也可以一段一段地念叨行程，这我也认；可是我认定——您给我记牢——咱们保不齐能有个好收场。哪怕贴我五十镑，我也宁愿安安稳稳待在家里。不用谁来告诉我，咱们准能到那个走私港。我斗胆说一句：任凭这些瞎了眼的西班牙人使绊子，那也办得到。可要是咱们到了那港口，却没有船等着，又如何？唉，那咱们就毁了。后半辈子就得在西班牙打发，而且也长不了，我敢打包票！一切都吊在冒险号身上，而冒险号出航还没有她的将军！唉，这整桩冒险大业，实在凶多吉少。”
 
 ===Original===
 Beauvallet looked up. “Peace, chewet! What ails you?”
@@ -334,7 +334,7 @@ Beauvallet looked up. “Peace, chewet! What ails you?”
 ===Chinese===
 博瓦莱抬起头来。“安静，小雀儿！你怎么啦？”
 
-“叫我心里不踏实的是这个，主人：您没法子得到音讯，知道*冒险号*到底在这些水域不在。”
+“叫我心里不踏实的是这个，主人：您没法子得到音讯，知道冒险号到底在这些水域不在。”
 
 “那么我的号令就这般时常有人不遵么？”
 

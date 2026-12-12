@@ -1063,7 +1063,7 @@ Dr. Ringwood agreed with a faint smile.
 ===Chinese===
 克林顿爵士站起身来，做了个手势，请医生安坐原处。
 
-“当然喽，医生，”他指出，“您这段叙述里有相当一部分，就像是“士兵的话”（What the Soldier Said）——那不是第一手证据。我们还须亲自从给您消息的人那里再采一遍：马克菲尔德医生，还有隔壁那位女仆。那不过是例行公事；自然，绝不意味着我们有半分不信。”
+“当然喽，医生，”他指出，“您这段叙述里有相当一部分，就像是‘士兵的话’（What the Soldier Said）——那不是第一手证据。我们还须亲自从给您消息的人那里再采一遍：马克菲尔德医生，还有隔壁那位女仆。那不过是例行公事；自然，绝不意味着我们有半分不信。”
 
 林伍德医生含着一丝浅笑表示同意。
 
@@ -1103,7 +1103,7 @@ Flamborough’s grin showed that the Chief Constable’s shot had gone home with
 
 弗拉姆伯勒咧嘴一笑，可见郡警察局长这一箭正中鹄的，却没伤着他的情面。
 
-“是，先生。”‘手枪*一支或多支*，未寻获。’我这就记下来。”
+“是，先生。‘手枪*一支或多支*，未寻获。’我这就记下来。”
 
 ===Original===
 He went down on hands and knees to examine the carpet.
@@ -2316,7 +2316,7 @@ He glanced over the telegram disparagingly.
 ===Chinese===
 他顿了片刻，又接着道：
 
-“他这帮忙的手脚倒是够快的。电报八点零五分交发，而此事见诸文字的，只有一条塞进*先驱报*（*Herald*）最后版面的简讯。我一路过来买了份报。坦白说，先生，我看这像是一场耍人的把戏。”
+“他这帮忙的手脚倒是够快的。电报八点零五分交发，而此事见诸文字的，只有一条塞进《先驱报》（*Herald*）最后版面的简讯。我一路过来买了份报。坦白说，先生，我看这像是一场耍人的把戏。”
 
 他又轻蔑地把电报扫了一眼。
 
@@ -2478,7 +2478,7 @@ He walked a short distance towards the house, with his eyes on the ground; then 
 
 “You can drive in, sir,” he reported. “The ground was hard last night, you remember; and there isn’t a sign of anything in the way of footmarks or wheel-prints to be seen there.”
 ===Chinese===
-车一停稳，弗拉姆伯勒探长便从后座跨了下来。
+克林顿爵士一把车停稳，弗拉姆伯勒探长便从后座跨了下来。
 
 “大门没上锁，”他走到门跟前，报告道。“请稍等片刻，先生，我先看看车道的地面。”
 
@@ -2869,7 +2869,7 @@ Fortunately the hands of the body were relaxed, and it was possible to remove th
 
 “她手上戴的这几枚戒指呢，”郡警察局长提议道。“看看能不能褪下来。内侧兴许刻着字；有些女人就好这一口。”
 
-所幸尸身的双手松驰，指环得以从指头上褪下。弗拉姆伯勒起身时手里有了三枚戒指，他把它们细细查验。
+所幸尸身的双手松弛，指环得以从指头上褪下。弗拉姆伯勒起身时手里有了三枚戒指，他把它们细细查验。
 
 ===Original===
 “You’re on the mark there, sir, right enough. Here’s her wedding-ring. It’s engraved ‘7–11–23’—that’ll be the date of her marriage, I suppose. Then on each side of the date are initials. ‘Y. S.’—that’s for Yvonne Silverdale, obviously; and ‘F. S.’—these’ll be her husband’s initials. Then there’s a diamond ring that she was using for a keeper. Let’s see. It’s got the same pairs of initials on each side of the date ‘4–10–23.’ That’ll be her engagement-ring, I expect. H’m! They don’t seem to have given themselves much time for second thoughts if the engagement lasted only a month and three days.”
@@ -3120,7 +3120,7 @@ Flamborough’s face showed his appreciation of the compliment implied in the wo
 ===Original===
 “I’ve drafted an advertisement—worded it very cautiously of course—asking Mr. Justice to favour us with some further information, if he has any in stock. That’s been sent off already; it’ll be in the *Evening Observer* tonight, and in both the morning papers tomorrow.”
 ===Chinese===
-“我拟了一则广告——措辞自然万分小心——恭请那位‘正义’如蒙不弃，手头若还存有消息，再赏告我们一些。已经发出去了；今晚见*晚间观察报*（*Evening Observer*），明天两份晨报也都登。”
+“我拟了一则广告——措辞自然万分小心——恭请那位‘正义’如蒙不弃，手头若还存有消息，再赏告我们一些。已经发出去了；今晚见《晚间观察报》（*Evening Observer*），明天两份晨报也都登。”
 
 ===Original===
 “Good! Though I shouldn’t get too optimistic over the results, if I were you, Inspector.”
@@ -3274,7 +3274,7 @@ He drew a sheet of paper towards him, scribbled on it for a moment or two, and t
 
 “Now, since in that table we’ve got every possible arrangement which theoretically could occur,” Sir Clinton continued, “the truth must lie somewhere within the four corners of it.”
 ===Chinese===
-他把一张纸拉到面前，涂写了一两分钟，然后推过桌面，递给探长。弗拉姆伯勒俯身读道：
+他把一张纸拉到面前，涂写了一两分钟，然后推过桌面，递给探长。弗拉姆伯勒俯身读道：【表：哈森丁 / 西尔弗代尔太太——1. 意外 / 意外；2. 自杀 / 自杀；3. 谋杀 / 谋杀；4. 意外 / 自杀；5. 自杀 / 意外；6. 意外 / 谋杀；7. 谋杀 / 意外；8. 自杀 / 谋杀；9. 谋杀 / 自杀】
 
 “如今，这张表里既然把理论上可能出现的排列一网打尽，”克林顿爵士接着说道，“真相必定就落在这张纸的四框之内。”
 
@@ -3894,7 +3894,7 @@ Flamborough produced the fly-in-amber holder as he spoke and laid it on the tabl
 ===Chinese===
 “那么这只烟嘴，会不会碰巧是他的？”
 
-弗拉姆伯勒斯说着话，掏出那只琥珀里嵌着苍蝇的烟嘴，放在桌上。与此同时，他瞟了一眼马克菲尔德的脸，吃惊地看见那上面的表情倏地一变：先是掠过一丝惊愕，随即又是一阵像是慌乱的神色；接着，几乎转眼之间，他便镇定下来，只有眼睛里还留着一抹淡淡的疑虑。
+弗拉姆伯勒说着话，掏出那只琥珀里嵌着苍蝇的烟嘴，放在桌上。与此同时，他瞟了一眼马克菲尔德的脸，吃惊地看见那上面的表情倏地一变：先是掠过一丝惊愕，随即又是一阵像是慌乱的神色；接着，几乎转眼之间，他便镇定下来，只有眼睛里还留着一抹淡淡的疑虑。
 
 “不，这不是年轻的哈森丁的烟嘴，”他答道。
 
@@ -4015,7 +4015,7 @@ Flamborough shot a glance at Markfield’s downcast face. It was pretty obvious 
 ===Chinese===
 弗拉姆伯勒飞快地瞥了一眼马克菲尔德阴沉下来的脸。此刻被包庇的是谁，已相当明显；探长也记起，方才问到西尔弗代尔家里的风波时，马克菲尔德是怎样闪转腾挪的。
 
-“把当时的情形原原本本讲给我们听，”弗拉姆伯勒斯鼓动着机械工。
+“把当时的情形原原本本讲给我们听，”弗拉姆伯勒鼓动着机械工。
 
 ===Original===
 “Dr. Silverdale came to me one morning with some bits of stuff in his hand—amber-looking, same as this holder. He told me he’d been manufacturing some new stuff—a condensate like Bakelite. He wanted me to see if it could be filed and turned and so on. I remember his showing me the fly, there. He’d put it into the stuff as a joke—a fly to prove that the thing was genuine amber, and take people in when he showed the stuff to them. The condensate stuff was in sticks, two of them, about six inches long by an inch thick, so he suggested that I’d better make two cigarette-holders and see if the thing would stand being worked on a lathe without splitting or cracking. So I made the two holders for him. I remember the trouble I had to steer clear of the fly while I was shaping the thing.”
@@ -4479,7 +4479,7 @@ Flamborough did not speak to Sir Clinton until they had put the length of a corr
 
 “I shan’t frighten him,” Flamborough assured him, as they approached Markfield’s room.
 ===Chinese===
-“我会拿这项分析的交接安排做由头。倒不是说明马克菲尔德的结果到手后，我会多看重，先生。他先前给我们的那番证词，在我心里落了个坏印象。人命案里，不该只为袒护朋友就含糊其词。没有这种事，我们的麻烦也够多了。”
+“我会拿这项分析的交接安排做由头。倒不是说马克菲尔德的结果到手后，我会多看重，先生。他先前给我们的那番证词，在我心里落了个坏印象。人命案里，不该只为袒护朋友就含糊其词。没有这种事，我们的麻烦也够多了。”
 
 “那么，对付他要讲点手法，探长，不然他也许要犯倔。他若拿‘我不记得了’之类做挡箭牌，您就从他嘴里问不出什么了。”克林顿爵士评道。
 
@@ -4492,7 +4492,7 @@ As they entered, Markfield looked up in surprise at seeing them once more.
 ===Chinese===
 两人进门时，马克菲尔德抬起头，惊讶地发现他们竟又来了。
 
-“我恰好想起，忘了安排把那些东西移交给你化验的事，”弗拉姆伯勒斯说着迎上前去。“自然是装在密封的罐子里；我想亲手交到你本人手上。我想，无论在这里还是在你府上，总归找得着你吧？”
+“我恰好想起，忘了安排把那些东西移交给你化验的事，”弗拉姆伯勒说着迎上前去。“自然是装在密封的罐子里；我想亲手交到你本人手上。我想，无论在这里还是在你府上，总归找得着你吧？”
 
 ===Original===
 “You’d better come here. My housekeeper’s away just now nursing some relation who’s down with flu, and my house is empty except when I happen to be at home myself. You’ll find me here between nine in the morning and six at night—except for lunchtime, of course. I generally clear out of here at six and dine down town.”
@@ -4611,9 +4611,9 @@ Inspector Flamborough closed his notebook and took his leave, followed by Sir Cl
 
 “There are two sexes, of course,” Sir Clinton admitted with equal gravity. “And inquisitiveness is supposed to be more strongly developed in the female than in the male. The next thing will be to consider whether Mr. Justice shouldn’t be rechristened Justitia. One ought to take all possibilities into account.”
 ===Chinese===
-“就是那位偷窥的汤姆（Peeping Tom），名字会不会其实叫托马西娜，”弗拉姆伯勒斯郑重其事地宣布道。
+“就是那位偷窥的汤姆（Peeping Tom），名字会不会其实叫托马西娜，”弗拉姆伯勒郑重其事地宣布道。
 
-“人分两种性别，这当然，”克林顿爵士以同样的郑重承认道。“而且据说，好奇心在女性身上，比在男性身上发达得更强。接下来就该考虑，那位‘正义’先生是不是该改名叫尤斯提提亚（Justitia）。一切可能性都该想到才是。”
+“人分两种性别，这当然，”克林顿爵士以同样的郑重承认道。“而且据说，好奇心在女性身上，比在男性身上发达得更强。接下来就该考虑，那位‘正义’是不是该改名叫尤斯提提亚（Justitia）。一切可能性都该想到才是。”
 
 ## VIII The Hassendean Journal / 八 哈森丁的日记
 
@@ -4848,7 +4848,7 @@ The Chief Constable turned back to the journal and skimmed over a number of the 
 
 “Yes. There’s a curious rising irritation through it all. It’s evident that she led him on, and then let him down, time after time.”
 ===Chinese===
-“有那么点泼妇的意思，”探长附和道。“我读那些东西时琢磨的是：她这股劲头是能一直保持在这水准上呢，还是不过昙花一现。倘若她是那种把仇怨当宝贝攒着的人。 ……”
+“有那么点泼妇的意思，”探长附和道。“我读那些东西时琢磨的是：她这股劲头是能一直保持在这水准上呢，还是不过昙花一现。倘若她是那种把仇怨当宝贝攒着的人……”
 
 “你是说，她可能是拼图里要紧的一块？无论如何，既然她在故事里有一角，我想我们总得设法把她掂量清楚。”
 
@@ -4985,7 +4985,7 @@ Flamborough seemed struck by an idea.
 
 “Oh, he’s a local light, is he?”
 ===Chinese===
-“说实在的，探长，那位‘正义’先生正替达德利·埃米亚斯·吉斯伯勒公司卖着大力气呢。”
+“说实在的，探长，那位‘正义’正替达德利·埃米亚斯·吉斯伯勒公司卖着大力气呢。”
 
 弗拉姆伯勒似乎被一个念头打中了。
 
@@ -5409,7 +5409,7 @@ Markfield considered for a moment.
 “Then she must have swallowed ten or twelve times the maximum dose,” Sir Clinton calculated, after a moment or two of mental arithmetic.
 He paused for a space, then turned again to Markfield.
 ===Chinese===
-“氢溴酸东莨菪碱的极量，书上载明为零点六毫克——按药衡制（apothecaries' weights）约合百分之一格令（grain，药衡单位）。”
+“氢溴酸东莨菪碱的极量，书上载明为零点六毫克——按药衡制（apothecaries’ weights）约合百分之一格令（grain，药衡单位）。”
 “那么她吞下的必定有极量的十倍乃至十二倍，”克林顿爵士心算了片刻，得出这个数。
 他顿了片刻，又转向马克菲尔德。
 
@@ -5478,7 +5478,7 @@ It was evident from Markfield’s expression that he was as much puzzled as the 
 Sir Clinton turned over the leaves idly, examining an entry here and there. The last one seemed to satisfy him, and he put an end to his inspection. Flamborough bent over the table and was mystified to find only the following entry on the exposed leaf:
 “By the way,” said Sir Clinton casually, “do you happen to have one of your own notebooks at hand—something with the same sort of thing in them?”
 ===Chinese===
-克林顿爵士懒懒地翻动纸页，这里那里察看一两笔。最后一条似乎让他满意了，他便不再检视。弗拉姆伯勒俯身桌上，见摊开的那页上仅有如下一条记录，不由大惑不解：
+克林顿爵士懒懒地翻动纸页，这里那里察看一两笔。最后一条似乎让他满意了，他便不再检视。弗拉姆伯勒俯身桌上，见摊开的那页上仅有如下一条记录，不由大惑不解：【钾碱球重量 = 50.7789 grs.（格令）；钾碱球 + CO₂ 重量 = 50.9825 grs.（格令）；CO₂ 重量 = 0.2046 grs.（格令）】
 “对了，”克林顿爵士漫不经心地说，“你手边可有你自己的一本笔记簿——上头记着同类名堂的那种？”
 
 ===Original===
@@ -5486,7 +5486,7 @@ Markfield, obviously puzzled, went over to a drawer and pulled out a notebook wh
 “Damned if I see what he’s driving at,” the Inspector said savagely to himself. “It’s Greek to me.”
 “A careless young fellow,” the Chief Constable pronounced acidly. “My eye caught three blunders in plain arithmetic as I glanced through these notes. There’s one on this page here,” he indicated the open book. “He seems to have been a very slapdash sort of person.”
 ===Chinese===
-马克菲尔德显然一头雾水，走到一只抽屉跟前，抽出一本笔记簿递给郡警察局长。克林顿爵士又把纸页溜了一遍，看样子是随手乱翻，随后把第二本摊开在第一本旁边。弗拉姆伯勒决意不放过丝毫，细看马克菲尔德那本摊开的一页，得到的犒赏如下：——
+马克菲尔德显然一头雾水，走到一只抽屉跟前，抽出一本笔记簿递给郡警察局长。克林顿爵士又把纸页溜了一遍，看样子是随手乱翻，随后把第二本摊开在第一本旁边。弗拉姆伯勒决意不放过丝毫，细看马克菲尔德那本摊开的一页，得到的犒赏如下：——【U型管重量 = 24.7792 gms.（克）；U型管 + H₂O 重量 = 24.9047 gms.（克）；H₂O 重量 = 0.1255 gms.（克）】
 “见鬼，我真看不出他这是打的什么主意，”探长狠狠地自语道。“对我简直如读天书。”
 “毛手毛脚的年轻人，”郡警察局长刻薄地下了断语。“我扫过这些记录，一眼就撞见三处初等算术的低级错误。这一页上就有一处，”他指了指摊开的那本簿子。“瞧这架势，他是个做事极其马虎草率的人。”
 
@@ -5494,7 +5494,7 @@ Markfield, obviously puzzled, went over to a drawer and pulled out a notebook wh
 “An unreliable young hound!” was Markfield’s slightly intensified description. “It was pure influence that kept him here for more than a week. Old Thornton, who put up most of the money for building this place, was interested in him—knew his father, I think—and so we had to keep the young pup here for fear of rasping old Thornton’s feelings. Otherwise. …”
 The gesture accompanying the aposiopesis expressed Markfield’s idea of the fate which would at once have befallen young Hassendean had his protector’s influence been withdrawn.
 ===Chinese===
-“一头靠不住的年轻畜生！”马克菲尔德的形容又加重了几分。“他能在这儿待过一个星期，全凭人情的力量。老索顿（Old Thornton）出的钱盖起了这座所的大半，对他青眼有加——我想是认得他父亲——于是我们只好把这小崽子留在所里，生怕惹老索顿不痛快。要不然。……
+“一头靠不住的年轻畜生！”马克菲尔德的形容又加重了几分。“他能在这儿待过一个星期，全凭人情的力量。老索顿（Old Thornton）出的钱盖起了这座所的大半，对他青眼有加——我想是认得他父亲——于是我们只好把这小崽子留在所里，生怕惹老索顿不痛快。要不然……”
 伴随这半截话的手势，已把马克菲尔德的心思表露无遗：倘若那层庇护的人情一朝撤去，小哈森丁立时会落得个怎样的下场。
 
 ===Original===
@@ -6111,8 +6111,7 @@ He rearranged the lettering, and the inspector read the complete message:
 
 他把字母重新排过，探长读出了完整的信文：
 
-> Who had access to hyoscine at the Croft-Thornton Institute. Justice.
-> （谁能接触到克罗夫特-索顿研究所的东莨菪碱。正义。）
+> Who had access to hyoscine at the Croft-Thornton Institute. Justice.（谁能接触到克罗夫特-索顿研究所的东莨菪碱。正义。）
 
 ===Original===
 “The chances of an anagram working out so sensibly as that are pretty small,” Sir Clinton said, with satisfaction. “It’s a few million to one that we’ve got the correct version. H’m! I don’t know that Mr. Justice has really given us much help this time, for the Croft-Thornton was an obvious source of the drug. Still, he’s doing his best, evidently; and he doesn’t mean to let us overlook even the obvious, this time. I’m prepared to bet that we get the key to this thing by the next post. Mr. Justice wouldn’t leave the matter to the mere chance of our working the thing out. Still it’s some satisfaction to feel that we’ve done without his assistance.”
@@ -6148,7 +6147,7 @@ He put his paper down on the table and Sir Clinton read the following:
 
 “您若把意外这一种从哈森丁一案里排除掉，”他接着说道，“这事便收进这几条界限之内了。”
 
-他把纸放在桌上，克林顿爵士读了如下内容：
+他把纸放在桌上，克林顿爵士读了如下内容：【表：哈森丁 / 西尔弗代尔太太——甲—自杀 / 自杀；乙—谋杀 / 谋杀；丙—自杀 / 意外；丁—谋杀 / 意外；戊—自杀 / 谋杀；己—谋杀 / 自杀】
 
 ===Original===
 “Now I think it’s possible to eliminate even further than that, sir, for this reason. There’s a third death—the maid’s at Heatherfield—which on the face of it is connected in some way with these others. I don’t see how you can cut the Heatherfield business away from the other two.”
@@ -6242,7 +6241,7 @@ He picked up his paper and read out the residual scheme, putting fresh identifyi
 
 “好啦，至少可能性收窄了些，”他宽慰地说道。“您起初摆出九种可能的解答——把想得出的组合一网打尽。如今只剩三种了。”
 
-他拿起那张纸，把剩下的方案念出来，给这三种情形另行标上了识别字母：
+他拿起那张纸，把剩下的方案念出来，给这三种情形另行标上了识别字母：【表：哈森丁 / 西尔弗代尔太太——X—自杀 / 意外；Y—谋杀 / 意外；Z—自杀 / 谋杀】
 
 ===Original===
 “You agree to that, sir?” Flamborough demanded.
@@ -6279,13 +6278,12 @@ He unfolded the sheet and glanced over the advertisement pages in search of a ma
 > 24. 8. 14.
 
 ===Chinese===
-> **Clinton**: Take the letters in the following order.
+> **Clinton**: Take the letters in the following order.（克林顿：按下列顺序取字母。）
 > 55. 16. 30. 17. 1. 9. 2. 4. 5. 10. 38. 39. 43. 31.
 > 18. 56. 32. 40. 6. 21. 26. 11. 3. 44. 45. 19. 12. 7.
 > 36. 33. 15. 46. 47. 20. 34. 37. 27. 48. 35. 28. 22.
 > 29. 41. 49. 23. 50. 53. 51. 13. 25. 54. 42. 52.
 > 24. 8. 14.
-> （克林顿：按下列顺序取字母。）
 
 ===Original===
 Now that was why he split up his letters into groups of five in the first advertisement—to make it easy for us to count. I really like this fellow more and more. A most thoughtful cove.”
@@ -6299,7 +6297,7 @@ Flamborough ploughed through the whole series and ended with the same solution a
 “Well, it’s pleasant to hit the mark,” the Chief Constable confessed. “By the way, you had better send someone down to the *Courier* and *Gazette* offices to pick up the originals of these advertisements. But I’m sure it’ll be just the same old telegram stunt; and the address which has to be given as a guarantee of good faith will be a fake one.”
 
 ===Chinese===
-这正是他头一则广告里把字母分成五个一组的原因——为的是让咱们数起来省事。这位老兄，我真是越看越喜欢。一个想得极其周到的家伙。”
+“这正是他头一则广告里把字母分成五个一组的原因——为的是让咱们数起来省事。这位老兄，我真是越看越喜欢。一个想得极其周到的家伙。”
 
 他把两则广告并排摆在桌上。
 
@@ -6363,7 +6361,7 @@ Sir Clinton’s gesture assured him that he had made himself sufficiently clear.
 “I have nothing to say against my brother-in-law, you follow me?” Renard went on. “It was a case of ‘Marry in haste and repent at leisure,’ as your English proverb says. They were unsuited to each other, but that was no fault of theirs. When they discovered each other—their real selves—it is clear that they decided to make the best of it. I had nothing to say. I was sorry that my sister had not found a husband more suited to her temperament; but I am not one who would make trouble by sympathising too much.”
 
 ===Chinese===
-“舍妹伊冯娜·勒纳尔，您是知道的，1923 年嫁给了西尔弗代尔先生。这桩姻缘我本不算称心，心里不大踏实，您明白吗？哦，西尔弗代尔先生本人并没有什么可指摘的！可我了解我妹妹，西尔弗代尔不是配她的合适人选：他太严肃，太一门心思扑在本行上。他缺少做伊冯娜丈夫所必需的那种天生快活的性情。早在成婚那一刻，我心里就已在犯嘀咕。两人脾性上本有合不来之处，您明白吗。……？”
+“舍妹伊冯娜·勒纳尔，您是知道的，1923 年嫁给了西尔弗代尔先生。这桩姻缘我本不算称心，心里不大踏实，您明白吗？哦，西尔弗代尔先生本人并没有什么可指摘的！可我了解我妹妹，西尔弗代尔不是配她的合适人选：他太严肃，太一门心思扑在本行上。他缺少做伊冯娜丈夫所必需的那种天生快活的性情。早在成婚那一刻，我心里就已在犯嘀咕。两人脾性上本有合不来之处，您明白吗……？”
 
 克林顿爵士做了个手势，向他示意：他的意思已经表达得够清楚了。
 
@@ -6847,7 +6845,7 @@ And young Hassendean, from all accounts, was hardly the lad to suicide by shooti
 
 他拿铅笔把那一行字划掉了。
 
-“这样一来，就只剩两种可能：
+“这样一来，就只剩两种可能：【表：哈森丁 / 西尔弗代尔太太——X—自杀 / 意外；Y—谋杀 / 意外】
 
 再说，照各方面的说法，年轻的哈森丁绝不是那种朝自己身上连开两枪自尽的愣小子——那对他太疼了。所以这事瞧着实在很像情形Y。比起我原先预想的，这到底是更快地逼到要害了。”
 
@@ -7979,7 +7977,7 @@ Flamborough seemed to feel that his action needed some justification, though Sir
 
 ===Chinese===
 
-“我还不敢说您已经握有对付他的完整案证，探长。至少眼下还不敢说。不过他这些麻烦是咎由自取；现在我料想，案子的进展要开始加快了。那位‘正义’先生就要征调他最后的预备队了。”
+“我还不敢说您已经握有对付他的完整案证，探长。至少眼下还不敢说。不过他这些麻烦是咎由自取；现在我料想，案子的进展要开始加快了。那位‘正义’就要征调他最后的预备队了。”
 
 虽然克林顿爵士并未要求，弗拉姆伯勒似乎仍觉得自己的举动需要几分辩白。
 
@@ -8293,7 +8291,7 @@ Before Flamborough could make any comment on this, Sir Clinton turned the interv
 
 “那么，随便谁都可能出示那张名片了？”
 
-“不，”艾维斯反驳他。“我的女娘认出了您本人。几个月前，她有一次在报上见过您的照片，从那以后便认得您了。”
+“不，”艾维斯反驳他。“我的女仆认出了您本人。几个月前，她有一次在报上见过您的照片，从那以后便认得您了。”
 
 “啊！原来如此！这位女仆您能带来么？她眼下没出城、或诸如此类的情形吧？”
 
@@ -8309,7 +8307,7 @@ Sir Clinton glanced at Flamborough and the Inspector retired from the room. In a
 
 “几分钟之内我就能把她带到，”艾维斯带着显而易见的把握回敬道。“此时此刻，她正在这栋楼里的什么地方等着我。”
 
-克林顿爵士朝弗拉姆伯勒斯了一眼，探长便退出房去。不多时他回来了，领进一位中年妇人；那妇人进门时，好奇地朝克林顿爵士打量了一眼。
+克林顿爵士朝弗拉姆伯勒瞥了一眼，探长便退出房去。不多时他回来了，领进一位中年妇人；那妇人进门时，好奇地朝克林顿爵士打量了一眼。
 
 “好了，马普尔，”艾维斯·迪普卡问道，“这儿的人你可认得谁？”
 
@@ -8579,7 +8577,7 @@ Sir Clinton nodded in assent.
 
 “那家伙图谋的显然是文件，先生。”
 
-“看来相当清楚，他指望从她的通信里抓到什么见不得人的东西。您要问我的话，探长，这位‘正义’先生在他自封的使命里，似乎无所忌惮。”
+“看来相当清楚，他指望从她的通信里抓到什么见不得人的东西。您要问我的话，探长，这位‘正义’在他自封的使命里，似乎无所忌惮。”
 
 ===Original===
 
@@ -8589,9 +8587,9 @@ Sir Clinton nodded in assent.
 
 ===Chinese===
 
-“我本来就相当有把握，这是他的手笔之一，先生。迪普卡那姑娘同西尔弗代尔利害与共，都盼着西尔弗代尔太太让路，这一点毋庸置疑。况且有些人往纸上落笔的东西，蠢得可以。‘正义’先生以为能在西尔弗代尔写给艾维斯·迪普卡的信里翻出些有用的东西，这大有可能。”
+“我本来就相当有把握，这是他的手笔之一，先生。迪普卡那姑娘同西尔弗代尔利害与共，都盼着西尔弗代尔太太让路，这一点毋庸置疑。况且有些人往纸上落笔的东西，蠢得可以。‘正义’以为能在西尔弗代尔写给艾维斯·迪普卡的信里翻出些有用的东西，这大有可能。”
 
-“无论如何，他分明翻到了些他认为值得带走的东西，”克林顿爵士指出。“我原有这么个预感：您一逮捕西尔弗代尔，事情就会开始加速。倘若‘正义’先生抓到了什么证据，我敢打赌，不久它就会落到咱们手里。”
+“无论如何，他分明翻到了些他认为值得带走的东西，”克林顿爵士指出。“我原有这么个预感：您一逮捕西尔弗代尔，事情就会开始加速。倘若‘正义’抓到了什么证据，我敢打赌，不久它就会落到咱们手里。”
 
 ===Original===
 
@@ -8635,7 +8633,7 @@ The Inspector let the point pass.
 
 探长把这一点放了过去。
 
-“这位‘正义’先生可能是谁，先生，您心里可有什么眉目？”
+“这位‘正义’可能是谁，先生，您心里可有什么眉目？”
 
 ===Original===
 
@@ -9339,7 +9337,7 @@ Markfield glanced at the clock.
 
 马克菲尔德瞥了一眼时钟。
 
-“我正做到实验一半，”他粗声粗气地说。“既然开了头，就得把它做下去。要是你们要待上好一阵子。我最好把东西搬到这儿来，这样一边跟你们说话，一边也好照看着。”
+“我正做到实验一半，”他粗声粗气地说。“既然开了头，就得把它做下去。要是你们要待上好一阵子，我最好把东西搬到这儿来，这样一边跟你们说话，一边也好照看着。”
 
 ===Original===
 
@@ -9433,7 +9431,7 @@ The Inspector listened to this with all his ears. Where had Sir Clinton fished u
 
 “看来在平房出事的那天夜里——就是西尔弗代尔太太殒命的那晚——彼得·沃利正沿着蜥蜴桥路朝城里走，”克林顿爵士开了腔。“你总记得，那晚有雾。他刚走过平房的大门，就注意到前头路边停着一辆汽车，车前灯亮着；而且他似乎还听见了人声。”
 
-探长竖起耳朵听着这一切。克林顿爵士这批显然至关重要的新情报，是从哪里钓出来的？随即，郡警察局长那句告诫在他脑中一闪而过，他立刻把脸上的神情绷成一付不动声色的面具。他瞟了一眼马克菲尔德，只见这位化学家虽然表面上漠不关心，故事的每个细节却一个不落。
+探长竖起耳朵听着这一切。克林顿爵士这批显然至关重要的新情报，是从哪里钓出来的？随即，郡警察局长那句告诫在他脑中一闪而过，他立刻把脸上的神情绷成一副不动声色的面具。他瞟了一眼马克菲尔德，只见这位化学家虽然表面上漠不关心，故事的每个细节却一个不落。
 
 “情况似乎是，”克林顿爵士继续道，“已故的沃利先生走近那辆车，发现前座上坐着一男一女。那姑娘看上去状态反常；沃利先生凭他那点有限的见识，推断她是喝醉了。沃利心想，那男人把车停了下来，是为了把她在座位上扶正，好让她显得不那么惹眼；可沃利刚从夜色里冒出来，那男人便重新发动汽车，缓缓从他身边驶过，朝平房开去。”
 
@@ -9801,7 +9799,7 @@ He hesitated for a moment, as though casting his mind back to these earlier time
 
 ===Chinese===
 
-“事情既然*已经*发生，我们两个人的盘算就都由我来打。显而易见，要紧的是别招人疑心。这就是说，人们哪怕随口也不能把我们的名字扯到一块儿。要做到这一点，办法就是尽量少在公开场合照面。我退出了各种活动，舞会不去了，话剧也辞了，摆出一副埋头工作的姿态。她则把自己张扬成个舞迷。这也正合她的心意。结果是：我们几乎从不在同一个房间里一同露面。谁做梦也不会把我们的名字联想到一起。我没送过她什么礼物。……”
+“事情既然*已经*发生，我们两个人的盘算就都由我来打。显而易见，要紧的是别招人疑心。这就是说，人们哪怕随口也不能把我们的名字扯到一块儿。要做到这一点，办法就是尽量少在公开场合照面。我退出了各种活动，舞会不去了，话剧也辞了，摆出一副埋头工作的姿态。她则把自己张扬成个舞迷。这也正合她的心意。结果是：我们几乎从不在同一个房间里一同露面。谁做梦也不会把我们的名字联想到一起。我没送过她什么礼物……”
 
 ===Original===
 
@@ -9875,7 +9873,7 @@ Markfield leaned over and gave the contents of his flask a gentle shake before c
 
 ===Chinese===
 
-“接着就是小哈森丁那条臭鱼。……他偏要自不量力，把整个计划搅了个稀烂，这该死的！出了什么事，我只能靠猜。他打听到了东莨菪碱的药性。克罗夫特-索顿研究所里有的是这东西。他准是偷了一些，那天夜里用来麻翻伊冯娜。不过，这么说未免扯得太快。我还是照我看来的情形，把发生的事讲给你们听。”
+“接着就是小哈森丁那条臭鱼……他偏要自不量力，把整个计划搅了个稀烂，这该死的！出了什么事，我只能靠猜。他打听到了东莨菪碱的药性。克罗夫特-索顿研究所里有的是这东西。他准是偷了一些，那天夜里用来麻翻伊冯娜。不过，这么说未免扯得太快。我还是照我看来的情形，把发生的事讲给你们听。”
 
 马克菲尔德顿了顿，探询地望了探长一眼。
 
@@ -9975,7 +9973,7 @@ He shrugged his shoulders to express what he seemed unable to put into words.
 
 ===Chinese===
 
-“到头来便是这么个结果：我用手帕把西尔弗代尔的烟嘴擦干净，抹去所有指纹；再把它丢在地板上，给你们各位添个消遣。它正是琥珀里的那只苍蝇——举世无双，一认便知。
+“到头来便是这么个结果：我用手帕把西尔弗代尔的烟嘴擦干净，抹去所有指纹；再把它丢在地板上，给你们各位添个消遣。它里头嵌着琥珀里的那只苍蝇——举世无双，一认便知。
 
 “然后我关了灯，重新翻出窗户，随手带上了窗，免得招引过路人。关窗时我垫着手帕捏搭扣，免得在那上头留下指纹。说实在的，走回汽车那一路，我觉得自己临场应付得漂亮极了。
 
@@ -10021,7 +10019,7 @@ He made a gesture as if using the tourniquet.
 
 “那之后我回了家，把那几封信毁了。然后我坐下来，做了这辈子最苦的一场思索。时间在那一刻对我是天大的事，因为我必须在有人发问之前，把一切安排得滴水不漏。
 
-“接着，两面手法的主意浮上了心头。何不顺着烟嘴那一着往下走，竭力把脏水泼向西尔弗代尔。洗刷自己，是他该操心的事。这就让我想到了匿名信。而且很显然，要想让警方把它们当回事，我就得先来个响亮的开场。这就想到把平房案的消息第一时间捅给警方。倘若这消息出自“正义”之手，那么他往后乐意寄去什么，警方都会正眼看待。于是我相中了发电报这个主意——最稳妥，也最快当。作为后手，顺理成章的一步是公开摆出站在西尔弗代尔一边的姿态，好叫你们想不到我跟那些匿名信有任何瓜葛。”
+“接着，两面手法的主意浮上了心头。何不顺着烟嘴那一着往下走，竭力把脏水泼向西尔弗代尔。洗刷自己，是他该操心的事。这就让我想到了匿名信。而且很显然，要想让警方把它们当回事，我就得先来个响亮的开场。这就想到把平房案的消息第一时间捅给警方。倘若这消息出自‘正义’之手，那么他往后乐意寄去什么，警方都会正眼看待。于是我相中了发电报这个主意——最稳妥，也最快当。作为后手，顺理成章的一步是公开摆出站在西尔弗代尔一边的姿态，好叫你们想不到我跟那些匿名信有任何瓜葛。”
 
 ===Original===
 
@@ -10171,7 +10169,7 @@ This is clearly the second half of the Hassendean business. Obviously Hassendean
 
 ===Chinese===
 
-这显然是哈森丁那桩事的下半场。显而易见，哈森丁事先把平房收拾停当，专为接纳西尔弗代尔太太。要么是她自愿同意前去；要么——这似乎更可能——是他在晚饭后给她下了药，未经她同意便把她弄到了那里。无论如何，这在他是有预谋的。显然他用药过了量，把她给害死了。他随后对尸体开枪，表明他想留下一个显豁的死因，好把注意力从毒药上整个引开，令其在尸检（P.M.，post-mortem）中被漏检。若果真如此，他多半还打算用汽车把尸体运往别处抛下——摆出她是自杀的模样。当然，那两枪也可能是失手所致，或是某个不知她已死的第三者所开。但从表面情形看，这不太可能。
+这显然是哈森丁那桩事的下半场。显而易见，哈森丁事先把平房收拾停当，专为接纳西尔弗代尔太太。要么是她自愿同意前去；要么——这似乎更可能——是他在晚饭后给她下了药，未经她同意便把她弄到了那里。无论如何，这在他是有预谋的。显然他用药过了量，把她给害死了。他随后对尸体开枪，表明他想留下一个显豁的死因，好把注意力从毒药上整个引开，令其在尸检（P.M.，post-mortem）中被漏检。若果真如此，他多半还打算用汽车把尸体运往别处抛下——摆出她是自杀的模样。当然，那一枪也可能是失手所致，或是某个不知她已死的第三者所开。但从表面情形看，这不太可能。
 
 ===Original===
 
@@ -10315,7 +10313,7 @@ As I expected, hyoscine was the poison. That fits in with Hassendean’s journal
 
 ===Chinese===
 
-不出我所料，毒物正是东莨菪碱。这与哈森丁的日记，同我先前所作的假设，都对得上。和克罗夫特-索顿的大多数人一样，哈森丁能接触到库房里的东莨菪碱。他用药剂量过大，起初让我颇费了些脑筋，不过我想这已弄清楚了。一切可得的证据都表明，哈森丁是个干活马虎、不讲精确的人。我从他的笔记本里发现，他用缩写*gr.*指“克”，而马克菲尔德用的却是*gm.*。多半是哈森丁在参考书里查东莨菪碱的常用剂量，查到它按药衡制（apothecaries' weights）标注为“⅟₁₀₀ gr.”（gr. 为“格令”grain 的缩写），便照原样抄了下来，却不曾注上一笔提醒自己：此处*gr.*意指“格令”而非“克”。待到称量他打算给西尔弗代尔太太服用的剂量时，他会把“⅟₁₀₀ gr.”读作*一克的百分之一*，因为实验室工作一律用公制，化学家从不用格令思考。于是，马虎大意的哈森丁自以为称的是常用剂量，实际取的却是0.01*克*东莨菪碱。（参考书载明，少至0.0002克的东莨菪碱便曾造成严重中毒。）一克合十五格令，他这个量便是常用剂量的十五倍，与尸身中检出的数量相当吻合。只要东莨菪碱抹去了她对那晚经过的记忆，他便没有任何理由要害死西尔弗代尔太太；而说他蓄意取她性命，看来也极不可能。
+不出我所料，毒物正是东莨菪碱。这与哈森丁的日记，同我先前所作的假设，都对得上。和克罗夫特-索顿的大多数人一样，哈森丁能接触到库房里的东莨菪碱。他用药剂量过大，起初让我颇费了些脑筋，不过我想这已弄清楚了。一切可得的证据都表明，哈森丁是个干活马虎、不讲精确的人。我从他的笔记本里发现，他用缩写*gr.*指“克”，而马克菲尔德用的却是*gm.*。多半是哈森丁在参考书里查东莨菪碱的常用剂量，查到它按药衡制（apothecaries’ weights）标注为“⅟₁₀₀ gr.”（gr. 为“格令”grain 的缩写），便照原样抄了下来，却不曾注上一笔提醒自己：此处*gr.*意指“格令”而非“克”。待到称量他打算给西尔弗代尔太太服用的剂量时，他会把“⅟₁₀₀ gr.”读作*一克的百分之一*，因为实验室工作一律用公制，化学家从不用格令思考。于是，马虎大意的哈森丁自以为称的是常用剂量，实际取的却是0.01*克*东莨菪碱。（参考书载明，少至0.0002克的东莨菪碱便曾造成严重中毒。）一克合十五格令，他这个量便是常用剂量的十五倍，与尸身中检出的数量相当吻合。只要东莨菪碱抹去了她对那晚经过的记忆，他便没有任何理由要害死西尔弗代尔太太；而说他蓄意取她性命，看来也极不可能。
 
 ===Original===
 
@@ -10459,7 +10457,7 @@ Flamborough has arrested Silverdale. Perhaps it’s a sound move, though not fro
 
 ===Chinese===
 
-弗拉姆伯勒把西尔弗代尔逮捕了。这或许是步高招，尽管在西尔弗代尔自己看来未必如此。我希望此举能逼出摊牌，好让我们从搅浑的水里捞出点什么。
+弗拉姆伯勒把西尔弗代尔逮捕了。这或许是步高招，尽管并非按弗拉姆伯勒自己的本意。我希望此举能逼出摊牌，好让我们从搅浑的水里捞出点什么。
 
 ===Original===
 

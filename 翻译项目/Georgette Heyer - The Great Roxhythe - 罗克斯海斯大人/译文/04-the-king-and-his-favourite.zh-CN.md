@@ -1,5 +1,3 @@
-## Book I The Ways Run Parallel / 第一部 并行之道
-
 ## I The King and His Favourite / I 国王与宠臣
 
 ===Original===
@@ -14,7 +12,7 @@ For no one did Charles cherish quite so warm a regard. He had never been heard t
 ===Chinese===
 白厅（Whitehall）一座宏丽的长廊里，一位身材高大的绅士正从这一群人踱到那一群人中间。这位绅士当真考究极了，周身点缀着恩宠的 1668 年风尚所要求的一切：各色绸缎、天鹅绒与褶裥花饰。他头上顶着浓密的长假发，深色的鬈发如流水般披垂，漫过胸膛，垂到肩下。羽饰高帽执在手中，不时还大大地挥舞一番，仿佛要给哪句俏皮话打个拍子；时而又手腕轻盈一挑，打开宝石镶面的蜜饯盒，仔细拣出一粒染色的蜜饯来。遇上相识的贵妇，他间或也深深一躬，但大半工夫仍用于周旋在场的廷臣之间——嘴角永远挂着一丝慵懒的笑，一双褐色的眼睛却百无聊赖、毫无表情。他的身量和宽阔的肩膀使他在这欢快的人潮中一眼可辨，凡想同他攀谈的人很快便寻见他立身之处，纷纷朝他凑过去。这位便是至尊显贵的罗克斯海斯侯爵（Marquis of Roxhythe），国王的宠臣、淑女们的心肝宝贝，多少张嘴都念着他的名字。
 
-勋爵大人青春年少虽已不再，论风度修养却无可再精进。他是完美的廷臣，将优雅与无礼熔于一身，比白金汉公爵（Duke of Buckingham）阁下还要高明几分。他的眉宇举世无双；气派全然法兰西风；妙语辛辣；衣着的剪裁更是妙不可言。即便在这穷奢极欲、豪奢无度的年月，人们也盛传他家财之富近乎神话。
+爵爷青春年少虽已不再，论风度修养却无可再精进。他是完美的廷臣，将优雅与无礼熔于一身，比白金汉公爵（Duke of Buckingham）阁下还要高明几分。他的眉宇举世无双；气派全然法兰西风；妙语辛辣；衣着的剪裁更是妙不可言。即便在这穷奢极欲、豪奢无度的年月，人们也盛传他家财之富近乎神话。
 
 凡此种种，已足以令他声名鹊起，可他还握着另一项本钱：那便是国王的垂听。
 
@@ -50,7 +48,7 @@ My Lord Roxhythe cast an appealing glance at Mrs. Chester, and rose.
 “Sweetheart,” retorted Roxhythe, audaciously, “I would stay by your side as I could, but seeing that I may not, how can I?”
 
 ===Chinese===
-陛下请勋爵大人即刻过去见他。
+陛下请爵爷即刻过去见他。
 
 查理私下里召宠臣前去本是常事，谁也不觉得可疑；连托马斯·基利格鲁爵士（Sir Thomas Killigrew）也不例外——此君嫉恨他的对头，原是毫无道理的。
 
@@ -150,7 +148,7 @@ Charles’ heavy face was overcast. His melancholy eyes, resting on the favourit
 ===Chinese===
 “绝无薄待，陛下，”他答得不假思索，“臣屡屡在您门前求告，都被挡了驾——只因陛下正为国务忙得不可开交。”
 
-“没人下过挡驾的令，大卫！老天在上，倒好像国事比你还紧要似的！”
+“没人下过挡驾的令，大卫！上帝的生命在上，倒好像国事比你还紧要似的！”
 
 “倒也难说不是，”罗克斯海斯笑着认了，“他们本要为我通传，可听说陛下正忙，我便拦下了。”
 
@@ -458,7 +456,7 @@ The King put out his hand quickly.
 ===Chinese===
 “我不逼你，大卫。我只是相求。”
 
-勋爵大人嘴角一动。
+爵爷嘴角一动。
 
 “陛下知道，您的事我没有驳过，”他说。
 
@@ -506,7 +504,7 @@ Outside he paused, and glanced down the corridor. There was no one in sight.
 ===Chinese===
 “是啊，”国王笑着承认，“可你身上有股该死的气人劲儿！”
 
-“这倒可能，”勋爵大人平和地表示赞同，随即退了出去。
+“这倒可能，”爵爷平和地表示赞同，随即退了出去。
 
 出了门他顿了顿，朝长廊那头望了望。四下无人。
 

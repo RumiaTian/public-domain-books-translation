@@ -310,7 +310,7 @@ Silence fell with a heavy thump in the car.
 “The M.E. says around ten to two,” McKenna said.
 
 ===Chinese===
-「法医说，两点差十分前后，」麦肯纳说。
+「法医说，大概在夜里十点到两点之间，」麦肯纳说。
 
 ===Original===
 “He could be wrong; them guys only guess, half the time,” Olsen argued. “And besides, Gresham had it in for Rivers. And that ain’t all, neither; he knew how to use a bayonet, too. I seen him, myself, during the war, showin’ the Home Guard how to do it, just the way Rivers was killed!” he produced triumphantly.
@@ -382,7 +382,7 @@ McKenna turned slowly in his seat, to face Olsen.
 “Ten to two, you say,” Rand considered. “Look. A couple of days ago, Rivers put out a new price-list to his regular customers. A lot of them, in different parts of the country, order by telephone, and some of them live in the West, where there’s a couple of hours’ time-difference. One of them, calling at, say, eight o’clock, local time, would get his call in at ten, Eastern Standard. If you checked the long-distance calls to Rivers’s number last night, now, you might get something.”
 
 ===Chinese===
-「两点差十分，你说的是，」兰德沉吟，「听我说。前两天，里弗斯给他那些老主顾发了一份新价目单。他们散在全国各地，好些个靠电话订货，有几个住在西部，那儿同这里差着两个钟头。比如说其中一位，当地时间八点打电话，打到这儿就是东部标准时间十点。你去查一查昨夜打到里弗斯号码上的长途电话，说不定能查出点东西。」
+「十点到两点，你说的是，」兰德沉吟，「听我说。前两天，里弗斯给他那些老主顾发了一份新价目单。他们散在全国各地，好些个靠电话订货，有几个住在西部，那儿同这里差着两个钟头。比如说其中一位，当地时间八点打电话，打到这儿就是东部标准时间十点。你去查一查昨夜打到里弗斯号码上的长途电话，说不定能查出点东西。」
 
 ===Original===
 “Yeah. And if he took a call after nine twenty-two, that would let Gresham out. Even Farnsworth could figure that out. Sure. I’ll check right away.”

@@ -26,14 +26,16 @@
 ===Original===
 Carma, in overalls, and strong as any man, stands behind the old brown mule, driving the wagon home. It bumps, and groans, and shakes as it crosses the railroad track. She, riding it easy. I leave the men around the stove to follow her with my eyes down the red dust road. Nigger woman driving a Georgia chariot down an old dust road. Dixie Pike is what they call it. Maybe she feels my gaze, perhaps she expects it. Anyway, she turns. The sun, which has been slanting over her shoulder, shoots primitive rockets into her mangrove-gloomed, yellow flower face. Hi! Yip! God has left the Moses-people for the nigger. “Gedap.” Using reins to slap the mule, she disappears in a cloudy rumble at some indefinite point along the road.
 ===Chinese===
-卡玛穿着工装裤，壮得赛过任何男人，站在那头老棕骡子身后，赶着大车回家。大车过铁轨时颠着、呻吟着、抖着。她稳稳地坐着。我撇下围着炉子的男人们，目光顺着红色的尘土路追她而去。黑鬼婆子赶着一辆佐治亚战车，走在一条破旧的尘土路上。迪克西大道，他们是这么叫它的。兴许她觉出了我的目光，兴许她正盼着。反正，她回过头来。一直在她肩头斜照的太阳，把一支支原始的焰火射进她那张蒙着红树幽影、开着黄花的脸。嗨！呀呼！上帝丢下了摩西的子民，奔黑人来了。“得儿驾。”她用缰绳抽了一下骡子，在一阵云雾似的轰响里，顺着大路上某个说不清的地点消失了。
+
+卡玛穿着工装裤，壮得赛过任何男人，站在那头老棕骡子身后，赶着大车回家。大车过铁轨时颠着、呻吟着、抖着。她稳稳地坐着。我撇下围着炉子的男人们，目光顺着红色的尘土路追她而去。黑鬼婆子赶着一辆佐治亚战车，走在一条破旧的尘土路上。迪克西大道，他们是这么叫它的。兴许她觉出了我的目光，兴许她正盼着。反正，她回过头来。一直在她肩头斜照的太阳，把一支支原始的焰火射进她那张蒙着红树幽影、开着黄花的脸。嗨！呀呼！上帝丢下了摩西的子民，奔黑人来了。「得儿驾。」她用缰绳抽了一下骡子，在一阵云雾似的轰响里，顺着大路上某个说不清的地点消失了。
 
 ===Original===
 (The sun is hammered to a band of gold. Pine-needles, like mazda, are brilliantly aglow. No rain has come to take the rustle from the falling sweet-gum leaves. Over in the forest, across the swamp, a sawmill blows its closing whistle. Smoke curls up. Marvelous web spun by the spider sawdust pile. Curls up and spreads itself pine-high above the branch, a single silver band along the eastern valley. A black boy﻿ ﻿… you are the most sleepiest man I ever seed, Sleeping Beauty﻿ ﻿… cradled on a gray mule, guided by the hollow sound of cowbells, heads for them through a rusty cotton field. From down the railroad track, the chug-chug of a gas engine announces that the repair gang is coming home. A girl in the yard of a whitewashed shack not much larger than the stack of worn ties piled before it, sings. Her voice is loud. Echoes, like rain, sweep the valley. Dusk takes the polish from the rails. Lights twinkle in scattered houses. From far away, a sad strong song. Pungent and composite, the smell of farmyards is the fragrance of the woman. She does not sing; her body is a song. She is in the forest, dancing. Torches flare﻿ ﻿… juju men, greegree, witch-doctors﻿ ﻿… torches go out﻿ ﻿… The Dixie Pike has grown from a goat path in Africa.
 *Night.*
 Foxie, the bitch, slicks back her ears and barks at the rising moon.)
 ===Chinese===
-（太阳被锻打成一条金带。松针像马自达灯，灼灼放光。没有雨水来带走枫香落叶的窸窣。那边的林子里，沼泽对面，一座锯木厂吹响收工的哨子。烟卷起来。锯末堆这只蜘蛛织出的奇妙罗网。卷起来，铺散到松树那么高，在东边的山谷上成为孤零零的一条银带。一个黑孩子……你真是我见过的顶顶瞌睡的人了，睡美人……伏在一头灰骡子背上，循着牛铃空洞的声响，穿过一片锈色的棉田朝牛群去。从铁路那头下来，一台汽油发动机突突地响着，宣告养路班收工回家。一个姑娘站在刷白的棚屋院子里唱着歌——那屋子比堆在跟前的旧枕木垛大不了多少。她的嗓门很大。回声像雨，扫过山谷。黄昏磨去了铁轨的光。零落的屋子里灯火眨眼。远处传来一支忧伤而雄浑的歌。农家庭院那股辛辣而混杂的气味，是女人的芬芳。她没有唱歌；她的身体就是一支歌。她在林子里，跳着舞。火把熊熊……巫公们，格里格里符咒，巫医……火把灭了……迪克西大道，是从非洲一条山羊小道长出来的。）
+
+（太阳被锻打成一条金带。松针像马自达灯，灼灼放光。没有雨水来带走枫香落叶的窸窣。那边的林子里，沼泽对面，一座锯木厂吹响收工的哨子。烟卷起来。锯末堆这只蜘蛛织出的奇妙罗网。卷起来，铺散到松树那么高，在东边的山谷上成为孤零零的一条银带。一个黑孩子……你真是我见过的顶顶瞌睡的人了，睡美人……伏在一头灰骡子背上，循着牛铃空洞的声响，穿过一片锈色的棉田朝牛群去。从铁路那头下来，一台汽油发动机突突地响着，宣告养路班收工回家。一个姑娘站在刷白的棚屋院子里唱着歌——那屋子比堆在跟前的旧枕木垛大不了多少。她的嗓门很大。回声像雨，扫过山谷。黄昏磨去了铁轨的光。零落的屋子里灯火眨眼。远处传来一支忧伤而雄浑的歌。农家庭院那股辛辣而混杂的气味，是女人的芬芳。她没有唱歌；她的身体就是一支歌。她在林子里，跳着舞。火把熊熊……巫公们，格里格里符咒，巫医……火把灭了……迪克西大道，是从非洲一条山羊小道长出来的。
 *夜。*
 母狗福克西抿平耳朵，冲着升起的月亮吠叫。）
 

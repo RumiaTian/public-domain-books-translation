@@ -32,31 +32,31 @@ The Thin Woman of Inis Magrath slept very late that morning, but when she did aw
 ===Chinese===
 那天早晨，伊尼斯马格拉的瘦女人一觉睡到很晚才醒，可一醒来，心头火急火燎，连早饭都等不得细吃。一放下饭碗，她就戴上软帽、披上披肩，穿过松林，朝戈特纳克洛卡莫拉的方向去了。不多时她到了那片石块累累的田里，走到东南角的大树前，捡起一块小石头，咚咚地敲起树干来。她敲得别有章法：先两下，再三下，再一下。洞里传上来一个声音。
 
-「请问是哪一位？」那声音问。
+“请问是哪一位？”那声音问。
 
-「伊尼斯马格拉的班纳·德罗伊德（Ban na Droid），你清楚得很。」她答道。
+“伊尼斯马格拉的班纳·德罗伊德（Ban na Droid），你清楚得很。”她答道。
 
-「我这就上来，贵妇人。」那声音说。转眼间，矮妖从洞里跳了出来。
+“我这就上来，贵妇人。”那声音说。转眼间，矮妖从洞里跳了出来。
 
-「谢默斯和布里吉德·贝格在哪儿？」瘦女人厉声问。
+“谢默斯和布里吉德·贝格在哪儿？”瘦女人厉声问。
 
-「我怎么知道他们在哪儿？」矮妖答道，「这会儿他们不正该在家里吗？」
+“我怎么知道他们在哪儿？”矮妖答道，“这会儿他们不正该在家里吗？”
 
-「要是他们在家里，我才不来这儿找。」她回道，「我认定人在你手里。」
+“要是他们在家里，我才不来这儿找。”她回道，“我认定人在你手里。”
 
-「那就搜我。」矮妖说着，敞开了马甲。
+“那就搜我。”矮妖说着，敞开了马甲。
 
-「他们就在下头你的小房子里，」瘦女人怒道，「你越早放他们上来，对你和你那五个兄弟就越有好处。」
+“他们就在下头你的小房子里，”瘦女人怒道，“你越早放他们上来，对你和你那五个兄弟就越有好处。”
 
-「贵妇人，」矮妖说，「您可以自己下到我们的小房子里瞧瞧。这话再公道没有了。」
+“贵妇人，”矮妖说，“您可以自己下到我们的小房子里瞧瞧。这话再公道没有了。”
 
-「我钻不下去，」她说，「我块头太大。」
+“我钻不下去，”她说，“我块头太大。”
 
-「您知道把自己变小的法子。」矮妖答道。
+“您知道把自己变小的法子。”矮妖答道。
 
-「可我要是变不回来呢？」瘦女人说，「到那时你和你的脏兄弟们还不是想怎么着就怎么着。你要是不放孩子们上来，」她接着说，「我就唤克罗根康盖尔的希神族来对付你。伊利安纳格拉斯（Oilean na Glas）的克卢里肯偷了女王的娃娃，落了个什么下场，你是知道的——落到你头上，只会更惨。今夜月亮升起前，孩子们要是还没回到我屋里，我就去找我娘家的人。这话你原样告诉你那五个丑兄弟。愿你康健。」她补了一句，大步走了。
+“可我要是变不回来呢？”瘦女人说，“到那时你和你的脏兄弟们还不是想怎么着就怎么着。你要是不放孩子们上来，”她接着说，“我就唤克罗根康盖尔的希神族来对付你。伊利安纳格拉斯（Oilean na Glas）的克卢里肯偷了女王的娃娃，落了个什么下场，你是知道的——落到你头上，只会更惨。今夜月亮升起前，孩子们要是还没回到我屋里，我就去找我娘家的人。这话你原样告诉你那五个丑兄弟。愿你康健。”她补了一句，大步走了。
 
-「愿您也康健，贵妇人。」矮妖说着，单腿立着，直到她走出了视线，才又滑进洞里去。
+“愿您也康健，贵妇人。”矮妖说着，单腿立着，直到她走出了视线，才又滑进洞里去。
 
 ===Original===
 When the Thin Woman was going back through the pine wood she saw Meehawl MacMurrachu travelling in the same direction and his brows were in a tangle of perplexity.
@@ -82,23 +82,23 @@ After a few minutes the Thin Woman spoke again.
 ===Chinese===
 瘦女人往回走，穿过松林时，瞧见米霍尔·麦克穆拉赫也朝这个方向走来，眉头拧着一团乱麻。
 
-「愿上帝与你同在，米霍尔·麦克穆拉赫。」她说。
+“愿上帝与你同在，米霍尔·麦克穆拉赫。”她说。
 
-「愿上帝和圣母与您同在，太太。」他答道，「我今天愁得很。」
+“愿上帝和圣母与您同在，太太。”他答道，“我今天愁得很。”
 
-「你怎么就不该愁呢？」瘦女人说。
+“你怎么就不该愁呢？”瘦女人说。
 
-「我来是想跟您当家的商量一件特别的事。」
+“我来是想跟您当家的商量一件特别的事。”
 
-「要论说话，米霍尔，你可来对门了。」
+“要论说话，米霍尔，你可来对门了。”
 
-「他可真是个了不起的人物，没错。」米霍尔说。
+“他可真是个了不起的人物，没错。”米霍尔说。
 
 过了几分钟，瘦女人又开口了。
 
-「打这儿我就闻得见他烟斗的味儿。你这会儿就进去吧，我在外头待一阵，你们俩说话的声音会叫我头疼。」
+“打这儿我就闻得见他烟斗的味儿。你这会儿就进去吧，我在外头待一阵，你们俩说话的声音会叫我头疼。”
 
-「您乐意怎么着就怎么着，太太。」她的同伴说着，走进了小屋。
+“您乐意怎么着就怎么着，太太。”她的同伴说着，走进了小屋。
 
 ===Original===
 Meehawl MacMurrachu had good reason to be perplexed. He was the father of one child only, and she was the most beautiful girl in the whole world. The pity of it was that no one at all knew she was beautiful, and she did not even know it herself. At times when she bathed in the eddy of a mountain stream and saw her reflection looking up from the placid water she thought that she looked very nice, and then a great sadness would come upon her, for what is the use of looking nice if there is no one to see one’s beauty? Beauty, also, is usefulness. The arts as well as the crafts, the graces equally with the utilities must stand up in the marketplace and be judged by the gombeen men.
@@ -122,7 +122,7 @@ Indeed, everything in her quiet world loved this girl: but very slowly there was
 One morning she lay among the long, warm grasses. She watched a bird who soared and sang for a little time, and then it sped swiftly away down the steep air and out of sight in the blue distance. Even when it was gone the song seemed to ring in her ears. It seemed to linger with her as a faint, sweet echo, coming fitfully, with little pauses as though a wind disturbed it, and careless, distant eddies. After a few moments she knew it was not a bird. No bird’s song had that consecutive melody, for their themes are as careless as their wings. She sat up and looked about her, but there was nothing in sight: the mountains sloped gently above her and away to the clear sky; around her the scattered clumps of heather were drowsing in the sunlight; far below she could see her father’s house, a little grey patch near some trees﻿—and then the music stopped and left her wondering.
 
 ===Chinese===
-一天早晨，她躺在长长的、暖烘烘的草里。她望着一头鸟儿，盘旋着唱了一会儿，随即顺着陡直的气流急掠而下，在碧蓝的远处没了影。鸟儿去了，歌声却还像在她耳边回响，像一缕淡淡的、甜甜的回音伴着她，断断续续，时时歇一歇，仿佛有风搅扰它，还有那漫不经心的、远远的旋涡。过了一会儿她明白过来，这不是鸟。没有哪只鸟的歌唱得出那样连绵的曲调，鸟的主题跟它们的翅膀一样漫不经心。她坐起身四下张望，什么也看不见：山峦在她头顶温柔地斜上去，融进晴空；四下里一丛丛石楠在阳光里打盹；远远的下方，她看得见父亲的屋子，树旁一小块灰斑——这时音乐停了，留下她怔怔地出神。
+一天早晨，她躺在长长的、暖烘烘的草里。她望着一只鸟儿，盘旋着唱了一会儿，随即顺着陡直的气流急掠而下，在碧蓝的远处没了影。鸟儿去了，歌声却还像在她耳边回响，像一缕淡淡的、甜甜的回音伴着她，断断续续，时时歇一歇，仿佛有风搅扰它，还有那漫不经心的、远远的旋涡。过了一会儿她明白过来，这不是鸟。没有哪只鸟的歌唱得出那样连绵的曲调，鸟的主题跟它们的翅膀一样漫不经心。她坐起身四下张望，什么也看不见：山峦在她头顶温柔地斜上去，融进晴空；四下里一丛丛石楠在阳光里打盹；远远的下方，她看得见父亲的屋子，树旁一小块灰斑——这时音乐停了，留下她怔怔地出神。
 
 ===Original===
 She could not find her goats anywhere although for a long time she searched. They came to her at last of their own accord from behind a fold in the hills, and they were more wildly excited than she had ever seen them before. Even the cows forsook their solemnity and broke into awkward gambols around her. As she walked home that evening a strange elation taught her feet to dance. Hither and thither she flitted in front of the beasts and behind them. Her feet tripped to a wayward measure. There was a tune in her ears and she danced to it, throwing her arms out and above her head and swaying and bending as she went. The full freedom of her body was hers now: the lightness and poise and certainty of her limbs delighted her, and the strength that did not tire delighted her also. The evening was full of peace and quietude, the mellow, dusky sunlight made a path for her feet, and everywhere through the wide fields birds were flashing and singing, and she sang with them a song that had no words and wanted none.
@@ -184,23 +184,23 @@ After a few moments of this silence he placed the reed to his lips and played a 
 ===Chinese===
 这样沉默了片刻，他把笛子举到唇边，吹了一支哀婉的小调，然后用一个古怪的嗓音对她说话——那声音像一阵风，从遥远的地方吹来。
 
-「你叫什么名字，牧羊女（Shepherd Girl）？」他说。
+“你叫什么名字，牧羊女（Shepherd Girl）？”他说。
 
-「卡蒂琳，英金·尼·麦克穆拉赫（Caitilin, Ingin Ni Murrachu）。」她低声说。
+“卡蒂琳，英金·尼·麦克穆拉赫（Caitilin, Ingin Ni Murrachu）。”她低声说。
 
-「麦克穆拉赫的女儿，」他说，「我来自一个很远的地方，那里有高山。在那地方跟着羊群走的男人和姑娘们都认得我、爱我，因为我是牧人之主（Master of the Shepherds）。阳光里我到他们当中去，他们就唱啊跳啊，欢喜得很；可在这个地方，没有人对我行过一点敬礼。牧人听见我的笛声在牧场上响，撒腿就跑；姑娘们见我在草地上跳舞，吓得尖叫。在这个陌生的国度，我非常孤单。你呢，虽然和着我的笛声跳了舞，也拿手挡住脸不看我，不行一点敬礼。」
+“麦克穆拉赫的女儿，”他说，“我来自一个很远的地方，那里有高山。在那地方跟着羊群走的男人和姑娘们都认得我、爱我，因为我是牧人之主（Master of the Shepherds）。阳光里我到他们当中去，他们就唱啊跳啊，欢喜得很；可在这个地方，没有人对我行过一点敬礼。牧人听见我的笛声在牧场上响，撒腿就跑；姑娘们见我在草地上跳舞，吓得尖叫。在这个陌生的国度，我非常孤单。你呢，虽然和着我的笛声跳了舞，也拿手挡住脸不看我，不行一点敬礼。”
 
-「只要是对的，您说什么我都照做。」她说。
+“只要是对的，您说什么我都照做。”她说。
 
-「你不该因为一件事是对的才去做，而该因为那是你的心愿。『对』是一个词，『错』是一个词，可太阳清早照耀，露水黄昏降落，从不想到这些毫无意思的词。蜜蜂飞向花朵，种子出门远游，快快活活。那是对吗，牧羊女？——也是错。我到你这里来，因为蜜蜂到花那里去——这是错！可我若不到你这里来，还能到谁那里去？没有对，也没有错，只有诸神的意愿。」
+“你不该因为一件事是对的才去做，而该因为那是你的心愿。‘对’是一个词，‘错’是一个词，可太阳清早照耀，露水黄昏降落，从不想到这些毫无意思的词。蜜蜂飞向花朵，种子出门远游，快快活活。那是对吗，牧羊女？——也是错。我到你这里来，因为蜜蜂到花那里去——这是错！可我若不到你这里来，还能到谁那里去？没有对，也没有错，只有诸神的意愿。”
 
-「我怕您。」姑娘说。
+“我怕您。”姑娘说。
 
-「你怕我，因为我的腿毛茸茸的，像山羊的腿。好好看看它们吧，姑娘，要知道它们当真是兽的腿，这样你就再不会害怕了。你难道不爱兽吗？你实在应该爱它们，因为它们或温顺或凶猛地向你渴慕，盼你的手落在它们头上，像我一样。我若不是生就这副模样，我就不会来找你，因为我用不着你。人既是一尊神，又是一头兽。他的头向往星辰，他的脚却安于田间的草丛；哪一天他抛弃了他脚下站立的那头兽，世上便不会再有男人，不会再有女人，不朽的诸神就会把这个世界像一口烟似地吹散。」
+“你怕我，因为我的腿毛茸茸的，像山羊的腿。好好看看它们吧，姑娘，要知道它们当真是兽的腿，这样你就再不会害怕了。你难道不爱兽吗？你实在应该爱它们，因为它们或温顺或凶猛地向你渴慕，盼你的手落在它们头上，像我一样。我若不是生就这副模样，我就不会来找你，因为我用不着你。人既是一尊神，又是一头兽。他的头向往星辰，他的脚却安于田间的草丛；哪一天他抛弃了他脚下站立的那头兽，世上便不会再有男人，不会再有女人，不朽的诸神就会把这个世界像一口烟似地吹散。”
 
-「我不知道您要我做什么。」姑娘说。
+“我不知道您要我做什么。”姑娘说。
 
-「我要你想要我。我要你忘掉对与错；要你像兽一样快活，像花儿鸟儿一样无忧无虑。要你活到你天性的深处，如同活到它的高处。高处确实有星星，它们要给你做额上的花环。可深处与高处一般高。深处深得奇妙，最深的深处最为丰饶。那里也有星星，比高天上的更亮。高处的名字叫智慧，深处的名字叫爱。你若不深深地、无所畏惧地扎下去，它们怎能相遇、怎能结果？智慧是灵魂，是灵魂的翅膀；爱是那头向下走的毛茸茸的兽。它英武地潜下去，潜到思想之下、智慧之外，再升起来，升得同它当初沉下去的一样高。智慧正直而洁净，爱却不洁而神圣。我歌颂那头兽，歌颂那场沉潜：歌颂大不洁在火中洗净自己：歌颂那不在尺度、坚冰或头脑里出生、而在脚、热血和狂怒的脉搏里出生的思想。生命的冠冕并不藏在太阳里：智慧的诸神把它深深埋下，埋在深思者找不着、善良者也找不着的地方：唯有快活的人、冒险的人、不管不顾一头扎下去的人，会把它捧回来给智者瞧，叫他们大吃一惊。万物都在光里给人看见——容易看见的东西，我们怎么珍视得了？可藏起来的珍宝，会因我们的寻找而愈加贵重：因我们的悲伤而愈加美丽：因我们的渴求而愈加高贵。跟我走吧，牧羊女，穿过田野去，我们无忧无虑、快快活活，让思想自己来找我们——找是思想的本分，它急着找到我们，比我们急着被找到还急。」
+“我要你想要我。我要你忘掉对与错；要你像兽一样快活，像花儿鸟儿一样无忧无虑。要你活到你天性的深处，如同活到它的高处。高处确实有星星，它们要给你做额上的花环。可深处与高处一般高。深处深得奇妙，最深的深处最为丰饶。那里也有星星，比高天上的更亮。高处的名字叫智慧，深处的名字叫爱。你若不深深地、无所畏惧地扎下去，它们怎能相遇、怎能结果？智慧是灵魂，是灵魂的翅膀；爱是那头向下走的毛茸茸的兽。它英武地潜下去，潜到思想之下、智慧之外，再升起来，升得同它当初沉下去的一样高。智慧正直而洁净，爱却不洁而神圣。我歌颂那头兽，歌颂那场沉潜：歌颂大不洁在火中洗净自己：歌颂那不在尺度、坚冰或头脑里出生、而在脚、热血和狂怒的脉搏里出生的思想。生命的冠冕并不藏在太阳里：智慧的诸神把它深深埋下，埋在深思者找不着、善良者也找不着的地方：唯有快活的人、冒险的人、不管不顾一头扎下去的人，会把它捧回来给智者瞧，叫他们大吃一惊。万物都在光里给人看见——容易看见的东西，我们怎么珍视得了？可藏起来的珍宝，会因我们的寻找而愈加贵重：因我们的悲伤而愈加美丽：因我们的渴求而愈加高贵。跟我走吧，牧羊女，穿过田野去，我们无忧无虑、快快活活，让思想自己来找我们——找是思想的本分，它急着找到我们，比我们急着被找到还急。”
 
 ===Original===
 So Caitilin Ni Murrachu arose and went with him through the fields, and she did not go with him because of love, nor because his words had been understood by her, but only because he was naked and unashamed.

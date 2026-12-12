@@ -190,7 +190,7 @@ The man behind him did not reply for some time, and then he asked with a hint of
 
 身后那人半晌没有作声，然后才带着几分愠色问道：
 
-“红圈（the Crimson Circle）到底是什么？”
+“红圈到底是什么？”
 
 “就是你。”这一句答话令人悚然心惊。
 
@@ -435,8 +435,8 @@ He did not mention their destination, but they could guess.
 ===Chinese===
 吉姆·比德莫尔沉默了片刻，他的儿子则忧心忡忡地望着他。
 “您干吗不出国避一避，父亲？”他问道。老人霍地转过身来冲着他。
-“出国，见鬼去吧！”他吼道，“要我躲开一个三流的黑手帮（Black Hand）匪帮？我倒要会一会他们——！”
-他没有点明要在哪儿会他们，但父子俩都猜得到。
+“出国，见鬼去吧！”他吼道，“要我躲开一个三流的黑手帮（Black Hand）匪帮？我倒要送他们去——！”
+他没有点明他们的去处，但两人都猜得到。
 
 ## III / 三
 
@@ -988,7 +988,7 @@ Never once did Thalia Drummond look back until she reached the shelter of the li
 
 ===Chinese===
 
-塔莉娅·德拉蒙德是个骗子
+“塔莉娅·德拉蒙德是个骗子”
 
 ===Original===
 
@@ -2432,7 +2432,7 @@ Some men live intensely and suffer intensely. Mr. Felix Marl was one of those w
 
 菲利克斯·马尔先生坐在自己卧室反锁的房门后面，正埋头干着一桩活计——这活计他干来，竟带着几分令人不快的熟稔。
 
-二十五年前，他蹲法国图卢兹（Toulouse）大监狱的时候，曾在狱中的靴匠铺里做活，摆弄靴子是每天的家常便饭。不假，当年他的营生是修补，不是销毁。今天，他手里一把剃刀般锋利的刀子，正把一双只上过三回脚的尖头漆皮鞋裁成碎片。皮子一条一条割下来，他便随手搁进火里。
+二十五年前，他蹲法国图卢兹大监狱的时候，曾在狱中的靴匠铺里做活，摆弄靴子是每天的家常便饭。不假，当年他的营生是修补，不是销毁。今天，他手里一把剃刀般锋利的刀子，正把一双只上过三回脚的尖头漆皮鞋裁成碎片。皮子一条一条割下来，他便随手搁进火里。
 
 有的人活得炽烈，也苦得炽烈。菲利克斯·马尔先生便是那一路人，能把万古的恐怖塞进一日之间尽数熬过。不知怎的，比德莫尔家宅园里那个脚印的事竟叫一家报纸抓到了，于是新的恐惧又添进了那团早已搅得这大个子又乱又瘫的恐惧里。他只穿着衬衫坐在那儿，汗珠子顺着脸往下淌——炉火烧得极旺，屋里热得过了头。
 
@@ -2782,7 +2782,7 @@ Parr did not even look at the address, but put the paper into his pocket.
 
 ===Chinese===
 
-“抱歉叨扰您。不过您也想得到，比德莫尔先生死后二十四小时之内到过那宅子的每一个人，都免不了要受一番盘问。红圈——”
+“抱歉叨扰您。不过您也想得到，比德莫尔先生遇害前后二十四小时之内到过那宅子的每一个人，都免不了要受一番盘问。红圈——”
 
 “红圈！”马尔先生倒抽一口冷气，侦探目光笔直地盯住了他。
 
@@ -2881,8 +2881,6 @@ Inspector Parr, however, did not come, nor did she see Jack Beardmore. She did n
 他来办的是什么事，她无从得知；但她身为布拉巴宗的私人秘书，独自占着一间小办公室，从眼角里觑见他在柜台前同一个出纳员说话，事后便如期通报了红圈。
 
 然而帕尔探长始终没有露面，杰克·比德莫尔她也无缘见到。她不愿对杰克多费心思。他可不是个叫人愉快的话题。
-
----
 
 ===Original===
 In moments of perturbation John Brabazon, the austere and stately president of Seller’s Bank, had a characteristic little trick. His white hands would stray to the hair, curly and thick at the back of his head. One curl he would twist about his forefinger for a moment, and then he would slowly bring the tips of his fingers across his bald dome until they rested on his forehead. In such moments, with his head bowed and his fingers resting on his brow, he had the appearance of being engaged in prayer.
@@ -3340,7 +3338,7 @@ Thalia played with her paper-knife. Presently she asked:
 
 “皇天在上，”塔莉娅·德拉蒙德一脸虔敬地说，“断断不容我插到两颗恩爱的心中间去。”
 
-“你也犯不着阴阳怪气。”麦克罗伊说，脸涨得更红了，“我把话撂明：这里头不许有卿卿我我那一套。这是正经过的买卖，你懂么？”
+“你也犯不着阴阳怪气。”麦克罗伊说，脸涨得更红了，“我把话撂明：这里头不许有卿卿我我那一套。这是正经买卖，你懂么？”
 
 塔莉娅摆弄着裁纸刀。过了片刻，她问：
 
@@ -3390,7 +3388,7 @@ Milly Macroy lingered.
 
 “喂，我说跟他订婚的那句话，你不会去学给那位先生听吧？”
 
-“布拉巴宗打铃了。”蜂音器一响，塔莉娅便起身拿起记事本，“不会的，这类事我一概不谈——反正我顶腻烦童话故事。”
+“布拉布打铃了。”蜂音器一响，塔莉娅便起身拿起记事本，“不会的，这类事我一概不谈——反正我顶腻烦童话故事。”
 
 ===Original===
 
@@ -3518,7 +3516,7 @@ He shook his head waggishly.
 
 ===Chinese===
 
-侍者恰在此时把茶端了上来，两人默然无声，直到他走开。
+侍者恰在此时把茶端了上来，一时间众人默然无声，直到他走开。
 
 “我这人说话直。”“弗拉什”·巴尼特说，“我这就告诉你，我管你叫什么。”
 
@@ -3543,7 +3541,7 @@ He spoke very correctly, but aspirated his “h’s” just a trifle heavily Tha
 
 “不，不是。”“弗拉什”·巴尼特承认道；好吃醋的麦克罗伊小姐凭种种迹象，已看出这姑娘正在把她的情人迷得神魂颠倒。“我请你来是谈正事的。在座的都是朋友，干的也是同一行老营生。我先把话挑明，我可不是你们那种吃了上顿没下顿的小毛贼。”
 
-他咬字吐音十分讲究，只是 h 这个音送得略重了些——这一点，塔莉娅当场便记下了。
+他咬字吐音十分讲究，只是“h”这个音送得略重了些——这一点，塔莉娅当场便记下了。
 
 “我背后有人，只要活儿够漂亮，要多少钱都能筹来。可你正在搅一块好场子，塔莉娅。”
 
@@ -3878,7 +3876,7 @@ Miss Drummond’s wages from the bank were exactly £4 a week.
 Mr. Marl Goes Out
 
 ===Chinese===
-马尔先生一去不返
+马尔先生外出
 
 ===Original===
 “So you’ve come, eh?” said Mr. Marl, rising to greet the girl. “My word, but you look smart! And you look lovely, my dear, too!”
@@ -3896,7 +3894,7 @@ He fumbled in the tail-pocket of his dress coat, produced a large gold case and 
 
 他双手握住她的两只手，领她走进那间金白两色的小客厅。
 
-“可爱！”他几乎压着嗓子又赞叹了一遍，“不瞒你说，带你上丽思卡尔顿大饭店（Ritz-Carlton），我心里还真有点发怵呢。你不介意我说话直吧？——来支烟？”
+“可爱！”他几乎压着嗓子又赞叹了一遍，“不瞒你说，带你上丽思卡尔顿大饭店，我心里还真有点发怵呢。你不介意我说话直吧？——来支烟？”
 
 他在燕尾服后摆的口袋里摸索了一阵，掏出一只大金烟盒，打开来。
 
@@ -3955,8 +3953,6 @@ He was a blonde, red-faced man with suspiciously brown hair, suspiciously even t
 “我可以用我的车送你回家。”他说。
 
 “我有自己的车，多谢。”姑娘说。马尔先生的眼睛睁圆了。起初他还沉稳地笑，笑着笑着便成了一阵哮喘似的发作，末了喘着气道：“嗬，你这个小妖精！”
-
----
 
 ===Original===
 The evening was an interesting one for Thalia, more interesting by reason of the fact that she caught a glimpse of Mr. “Flush” Barnet in the hall of the hotel as she passed through.
@@ -4087,8 +4083,6 @@ Slowly she nodded.
 她缓缓地点了点头。
 
 “是米尔斯手榴弹。”她轻声说，随即出了门，手里仍攥着那致命的蛋形物上的握杆。他跟到门边，在她身后砰地摔上门，然后颤颤巍巍地上了楼，进了自己的卧室。
-
----
 
 ===Original===
 “Flush” Barnet, standing in the shadow of a clothespress, heard the click of locks and the snap of a bolt as Mr. Marl entered his room.
@@ -4649,8 +4643,6 @@ He added a pious wish that Providence would deal hardly with him if he departed 
 
 “就这些，长官。钱我压根儿没见着。”
 
----
-
 ===Original===
 At seven o’clock, with a warrant in his pocket, and accompanied by two detectives, Inspector Parr made a call at the block of flats where Brabazon had his residence.
 
@@ -4778,7 +4770,7 @@ Parr muttered something under his breath.
 
 “你为什么要同她握手？”帕尔好奇地问。对方笑了。
 
-“这正是她让我感兴趣的原因。我想取得一个感应，而我得到的感应是：她的生活背后，潜藏着一股阴森邪恶的势力。那姑娘不是在单干。她的背后有一——”
+“这正是她让我感兴趣的原因。我想取得一个感应，而我得到的感应是：她的生活背后，潜藏着一股阴森邪恶的势力。那姑娘不是在单干。她的背后有——”
 
 “红圈？”帕尔接了一句，语气里带着一丝讥诮。
 
@@ -5372,8 +5364,6 @@ Thalia Drummond was nothing if not dutiful.
 
 塔莉娅·德拉蒙德其人，别的且不论，恪尽职守总归是头一条。
 
----
-
 ===Original===
 The house stood upon a little wharf, and was a picture of desolation and neglect. The stone foundation of the wharf was in decay, the parapet broken, the yard a wilderness of weed; rank grasses and nettles formed almost an impenetrable barrier to their progress after they had opened the gate which led from the mean east-end street in which the wharfage was cited.
 
@@ -5896,8 +5886,6 @@ At the moment of Froyant’s change of manner a great idea was formed in his min
 
 “好了，”帕尔和颜悦色地说，“我既已给过你道义上的声援，兴许你也肯把这番效劳回敬我一次。在警察总部，我可远不及你那样吃得开。走，一同去见见总监，把事情原原本本讲给他听。”
 
----
-
 ===Original===
 Derrick Yale’s office was silent and deserted. Ten minutes had passed since the drone of the elevator announced the departure of the three men. The silence was broken by a click, and slowly the doors in the big cupboard in the corner of Derrick Yale’s office were pushed open and Thalia Drummond came out. She closed the doors behind her and stood for a while contemplating the room, deep in thought. From her pocket she took a key, opened the door and, passing into the corridor, locked the door behind her.
 
@@ -6026,13 +6014,13 @@ The little lawyer smiled.
 
 “What charming people we all are when our lives are laid bare!” he said, and Mr. Froyant resented the implied censure, for it was his boast that his life was a book. He might have added in truth a bankbook.
 ===Chinese===
-“一个怪人。”他说，“一个在许多方面都了不得的人物。他曾是那个专对法国银行行骗的团伙中的一员。我想您原先并不知道吧？他的律师今天来见过我。看样子，一位马尔太太现身出来，要认领他的财产，还把全部底细和盘托出。他跟一个名叫利特曼（Lightman）的人在法国发了一注大财，直到东窗事发。马尔本来要被送上断头台，只因他倒戈作了国王的证人。至于利特曼，我记得是上了铡刀。”
+“一个怪人。”他说，“一个在许多方面都了不得的人物。他曾是那个专对法国银行行骗的团伙中的一员。我想您原先并不知道吧？他的律师今天来见过我。看样子，一位马尔太太现身出来，要认领他的财产，还把全部底细和盘托出。他跟一个名叫利特曼的人在法国发了一注大财，直到东窗事发。马尔本来要被送上断头台，只因他倒戈作了国王的证人。至于利特曼，我记得是上了铡刀。”
 
 “马尔先生当年准是位可爱的人物！”弗鲁瓦扬先生讥诮道。
 
 小个子律师微微一笑。
 
-“把一生的底细统统摊开来，咱们谁不是体面人物啊！”他说。弗鲁瓦扬先生对这话里含沙射影的责难老大不痛快，因为他向来夸口，自己的一生是本书。其实他满可以如实再补上一句——还是本银行存折。
+“把一生的底细统统摊开来，咱们谁不是体面人物啊！”他说。弗鲁瓦扬先生对这话里含沙射影的责难老大不痛快，因为他向来夸口，自己的一生是本摊开的书。其实他满可以如实再补上一句——还是本银行存折。
 
 ===Original===
 So Brabazon was a dealer in stolen notes and Marl a convicted murderer! Mr. Froyant wondered how Marl managed to escape from his term of imprisonment, which must have been a severe one, and he inwardly rejoiced that his business relationships with the deceased had not ended even more disastrously than they had.
@@ -6203,8 +6191,6 @@ It was a very smart Brabazon who stepped cautiously through the gates carrying h
 
 一个钟头之后，一个衣冠楚楚的布拉巴宗提着提包，小心翼翼地迈出了园门。刮掉眉毛带来的变化实在非同小可——当晚十一点，他从四下搜捕他的众多探员中一位身边走过时，竟没有被人认出来。
 
----
-
 ===Original===
 He had engaged a room in a small hotel near Euston Station, and went to bed. It was the first night of untroubled sleep he had enjoyed for over a week.
 
@@ -6257,7 +6243,7 @@ But here Inspector Parr did not inform him.
 
 他们走进警察局时，一个女人正从里面出来，面无人色的布拉巴宗竟没认出这位从前自己手下的女职员。他站在铁栅囚栏里，听任人家用逮捕令上冷冰冰的公文腔调，历数他的种种罪状。
 
-“你跟我说实话，布拉巴宗先生，”帕尔探长说，“就能省去自己许多麻烦。我知道你落脚在哪儿——尤斯顿路的布赖特旅馆（Bright’s Hotel）。你是昨天深夜到的，舱位是用‘汤姆森’（Thomson）的名字订的，去新西兰，搭“伊廷加”号（*Itinga*），定于明晨从维多利亚码头启航。”
+“你跟我说实话，布拉巴宗先生，”帕尔探长说，“就能省去自己许多麻烦。我知道你落脚在哪儿——尤斯顿路的布赖特旅馆（Bright’s Hotel）。你是昨天深夜到的，舱位是用‘汤姆森’（Thomson）的名字订的，去新西兰，搭‘伊廷加’号（Itinga），定于明晨从维多利亚码头启航。”
 
 “天哪！”布拉巴宗大惊失色，“你是怎么知道的？”
 
@@ -7261,8 +7247,6 @@ Inspector Parr hung up the receiver deliberately.
 
 “哼，他到底知道些什么？”他自言自语道。他讲这话的当口，德里克·耶尔那双锐利的眼睛始终没有离开探长的脸，此刻倏地闪过一道异样的光。
 
----
-
 ===Original===
 Thalia Drummond had finished her simple dinner and was engaged in the domestic task of darning a stocking. Her undomestic task, which was of greater urgency, was to prevent herself thinking of Jack Beardmore. There were times when the thought of him was an acute agony, and since such moments of quietness and solitude as these were favourable for such meditation, she had just put down her work and turned to something new for distraction, when the door bell rang.
 
@@ -8022,7 +8006,7 @@ The Commissioner opened a folder and selected from many documents a sheet of foo
 
 “这就是狱卒的书面陈述，”他说，“开头的套话我给你省了，他讲的是这么一番话。”总监说罢，扶正眼镜，缓缓念道：
 
-“犯人坐在自己床上。帕尔先生面对着他坐，耶尔先生背朝牢门站着——我进去的时候，牢门开着。我端进一只盛了半勺水的锡皮水勺，水是从专供饮水的龙头里接的。我记得，因为要应另一间牢房的摇铃，我把这把勺子搁下过一阵子。据我所知，这把勺子是不可能被人做了手脚的，虽说通往院子的那扇门确实开着。待我走进牢房，帕尔先生从我手里接过勺子，把它搁在门边的一格壁架上，还吩咐我不要打搅他们。”
+“犯人坐在自己床上。帕尔先生面对着他坐，耶尔先生背朝牢门站着——我进去的时候，牢门开着。我端进一只盛了半杯水的锡皮水杯，水是从专供饮水的龙头里接的。我记得，因为要应另一间牢房的摇铃，我把这只水杯搁下过一阵子。据我所知，这只水杯是不可能被人做了手脚的，虽说通往院子的那扇门确实开着。待我走进牢房，帕尔先生从我手里接过水杯，把它搁在门边的一格壁架上，还吩咐我不要打搅他们。”
 
 ===Original===
 
@@ -8639,7 +8623,7 @@ The inspector nodded.
 
 首相一时愕然。
 
-“很好，”他说，“那我就再补一句：虽说你享有过非同寻常的特权和机会，甚至几桩暴行发生的当口，你就人在现场，你却始终未能把罪犯罪之依法惩办。”
+“很好，”他说，“那我就再补一句：虽说你享有过非同寻常的特权和机会，甚至几桩暴行发生的当口，你就人在现场，你却始终未能把罪犯依法惩办。”
 
 探长点了点头。
 
@@ -9197,7 +9181,7 @@ She looked into the envelope. There were two crisp notes for a hundred pounds, a
 
 她回到寓所，一封信正等着她，同前一天晚上一模一样。就她而论，红圈的幕后主使倒是书信殷勤。她躲进自己房里避了人，撕开信封。
 
-你干得不错[信上写道]。我的指示，你一字不差地照办了。引荐给威林斯一事办得很妥帖，正如我答应过你的，毫无波折。我要你把这个人摸个透，探明他有什么小小的弱点。我尤其想弄清他的心思，以及内阁对我的提议的真实态度。你今天午餐穿的那身衣裳还不够好。置办行头，切勿吝惜花销。德里克·耶尔今天下午就要辞退你，但你不必为此烦心，因为你已无需再留在他办公室里。今晚你将同威林斯共进晚餐。他对女性魅力尤其把持不住。如有可能，让他邀你去他府上。他收藏了一批古剑，引以为豪。到那时，你便能摸清那座宅子的格局了。
+你干得不错（信上写道）。我的指示，你一字不差地照办了。引荐给威林斯一事办得很妥帖，正如我答应过你的，毫无波折。我要你把这个人摸个透，探明他有什么小小的弱点。我尤其想弄清他的心思，以及内阁对我的提议的真实态度。你今天午餐穿的那身衣裳还不够好。置办行头，切勿吝惜花销。德里克·耶尔今天下午就要辞退你，但你不必为此烦心，因为你已无需再留在他办公室里。今晚你将同威林斯共进晚餐。他对女性魅力尤其把持不住。如有可能，让他邀你去他府上。他收藏了一批古剑，引以为豪。到那时，你便能摸清那座宅子的格局了。
 
 她朝信封里看了看。里面是两张挺括的新钞，共一百镑；她把钱收进小手袋时，脸色十分凝重。
 
@@ -9475,7 +9459,7 @@ He quite expected that he would pass a sleepless night; his emotion and the stat
 
 她为什么那样急切，不让他看见里面装的照片？她对马尔竟就这样上心么？他皱着眉头想起：那个人死得那般蹊跷的当晚，她恰恰是同他一起消磨的。他起身把文件归拢到一处，抱进了卧室。他累到了极点，连探一探那张行刑照片所附谜团的好奇心都提不起来。一想到封套里那点阴森可怖的内容，他就不寒而栗；他把那包东西往梳妆台上一撂，微微做了个苦相，慢条斯理地宽起衣来。
 
-他满以为自己要彻夜无眠了；以他这份激动、这副心绪，这愁苦的一天似乎合该这样收场。然而青春纵有它的苦楚，也自有它天然的反弹。头一挨枕头，他就睡熟了。跟着便做起梦来。梦见塔莉娅·德拉蒙德；梦里，塔莉娅落在一个妖魔的掌控之中，那张脸像极了帕尔探长。他还梦见了马尔，一个奇形怪状、骇人的身影，不知怎么竟同帕尔探长的祖母纠缠到了一处——就是那位令他敬畏有加的‘妈妈’。
+他满以为自己要彻夜无眠了；以他这份激动、这副心绪，这愁苦的一天似乎合该这样收场。然而青春纵有它的苦楚，也自有它天然的反弹。头一挨枕头，他就睡熟了。跟着便做起梦来。梦见塔莉娅·德拉蒙德；梦里，塔莉娅落在一个妖魔的掌控之中，那张脸像极了帕尔探长。他还梦见了马尔，一个奇形怪状、骇人的身影，不知怎么竟同帕尔探长的祖母纠缠到了一处——就是那位令他敬畏有加的“妈妈”。
 
 ===Original===
 
@@ -10381,8 +10365,6 @@ It was the first time that Derrick Yale ever had reason to suspect that Mr. Par
 
 这是德里克·耶尔生平头一回，有理由疑心帕尔先生竟也有几分幽默感。
 
----
-
 ===Original===
 It was typical of that period of excitement, when the name of the Crimson Circle was on every tongue, that sensation should follow sensation. But probably no incident created so much excitement as that which, in scrawling headlines, greeted Derrick Yale as, sitting in bed sipping his tea, he read the newspaper the following morning!
 
@@ -10409,7 +10391,7 @@ Owing to the unusual importance of the prisoner, and the character of the offenc
 
 可是白纸黑字就摆在那里：官方正式承认，并且由政府以一种反常的仓促，通报给了清晨印行的各报。
 
-鉴于该犯身份非同小可，所控罪名的性质又极重大，狱方为看守她采取了非常的防范措施。通常巡查其牢房所在监区的巡班加了一倍，值班狱吏的察看也由每小时一次改为每半小时一次。这类察看望例并不逐间牢房查看，但今日凌晨三点，女看守——哈代（Hardy）太太——曾从观察孔张望，看见犯人还在里面。六点钟打开牢门时，德拉蒙德已经不见踪影。窗上的铁条完好无损，牢门也不曾被人动过手脚。
+鉴于该犯身份非同小可，所控罪名的性质又极重大，狱方为看守她采取了非常的防范措施。通常巡查其牢房所在监区的巡班加了一倍，值班狱吏的察看也由每小时一次改为每半小时一次。这类察看按惯例并不逐间牢房查看，但今日凌晨三点，女看守——哈代（Hardy）太太——曾从观察孔张望，看见犯人还在里面。六点钟打开牢门时，德拉蒙德已经不见踪影。窗上的铁条完好无损，牢门也不曾被人动过手脚。
 
 ===Original===
 A search of the prison grounds showed no trace of her footsteps, and it is almost impossible that she could have escaped over the wall. It is equally impossible that she could have left by the ordinary means, since it would have necessitated her passing through six separate doors, none of which had been forced, or through the gatekeeper’s lodge, which is occupied throughout the night.
@@ -10672,7 +10654,7 @@ Mother
 
 ===Chinese===
 
-‘妈妈’
+“妈妈”
 
 ===Original===
 
@@ -11020,7 +11002,7 @@ Detective-Inspector Parr chuckled.
 
 “瞧瞧他这一番经营何等高明！”帕尔赞叹道，“他挤进了私家侦探的头排座位，各类情报自然送上门来——对他这个红圈来说，件件都是无价之宝。他后来被延请进了警察总部——这是我的主意——在那里，最紧要的文件都落进了他的眼里。有些文件其实没有他想的那样要紧，但有一桩却救了比德莫尔先生的命：耶尔抢先经手了一张照片——照片上是他本人，摄于那场未遂处决开始前的几分钟。
 
-“好了，诸位，还有别的疑点要解开吗？有一个我来解开，尽管它恐怕算不得什么疑点。两天前我对耶尔说，大奸大恶之徒，通常都栽在荒唐的疏失上。耶尔竟有那份厚脸皮告诉我：他是在自己告辞之后又登门造访了威林斯先生的宅子，从仆人嘴里问到塔莉娅和威林斯去了哪里。单凭这一句，便足以定他的罪——因为那天早上以后，他根本不曾挨近威林斯的宅子，而他赶到那座乡间小宅，比仆人们到场至少早了一个钟头。”
+“好了，诸位，还有别的疑点要解开吗？有一个我来解开，尽管它恐怕算不得什么疑点。两天前我对耶尔说，大奸大恶之徒，通常都栽在荒唐的疏失上。耶尔竟有那份厚脸皮告诉我：他是在威林斯先生离开之后登门造访了他的宅子，从仆人嘴里问到塔莉娅和威林斯去了哪里。单凭这一句，便足以定他的罪——因为那天早上以后，他根本不曾挨近威林斯的宅子，而他赶到那座乡间小宅，比仆人们到场至少早了一个钟头。”
 
 ===Original===
 “The question that disturbs me for the moment,” said the Prime Minister, “is what reward we can give to your daughter, Mr. Parr? Your promotion is of course an easy matter to arrange, for there is an assistant-commissionership vacant at this moment; but I don’t exactly see what we can do for Miss Drummond, except of course to give her the monetary reward which is due for having brought about the capture of this dangerous criminal.”
@@ -11061,8 +11043,6 @@ She shook her head.
 她摇了摇头。
 
 “没有，”她说，“我也没告诉过他我愿意嫁给他。不过我早有一种预感，这样的事迟早会发生。”
-
----
 
 ===Original===
 Lightman, or Yale, as he was best known, was an exemplary prisoner. His only complaint against the authorities was that they would not let him smoke on his way to his execution.

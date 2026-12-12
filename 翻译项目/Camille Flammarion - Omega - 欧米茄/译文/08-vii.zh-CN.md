@@ -54,7 +54,8 @@ Catholic and Protestant churches, Jewish synagogues, Greek chapels, Mohammedan m
 Everywhere on the streets and on the boulevards the same silence reigned; not a sound disturbed the hush, nothing was sold, no paper was printed; aviators, aeroplanes, dirigible balloons were no more to be seen; the only vehicles passing were the hearses bearing to the crematories the first victims of the comet, already numerous. The days of July 13th and 14th had passed without incident, but with what anxiety the fateful night was awaited! Never, perhaps, had there been so magnificent a sunset, never a sky so pure! The orb of day seemed to go down in a sea of gold and purple; its red disc disappeared below the horizon, but the stars did not rise﻿—and night did not come! To the daylight succeeded a day of cometary and lunar splendor, illuminated by a dazzling light, recalling that of the aurora borealis, but more intense, emanating from an immense blazing focus, which had not been visible during the day because it had been below the horizon, but which would certainly have rivalled the Sun in brilliancy. Amid the universal plaint of nature, this luminous center rose in the west almost at the same time with the full moon, which climbed the sky with it like a sacrificial victim ascending the funeral pyre. The moon paled as it mounted higher, but the comet increased in brightness as the sun sank below the western horizon, and now, when the hour of night had come, it reigned supreme, a vaporous, scarlet sun, with flames of yellow and green, like immense extended wings. To the terrified spectator it seemed some enormous giant, taking sovereign possession of earth and sky.
 
 ===Chinese===
-街头和林荫大道上，到处都笼罩着同样的寂静；没有一丝声响搅扰这岑寂，没有东西出售，没有报纸付印；飞行家、飞行器、可驾驶气球一概绝迹；驶过的唯一车辆是灵车——它们把彗星的第一批牺牲者，已经为数众多的牺牲者，运往火葬场。7月13日和14日两天平安过去了，可人们是怀着怎样的焦灼等待那决定命运之夜啊！或许从未有过如此壮丽的日落，从未有过如此纯净的天空！白昼的巨轮仿佛沉入一片金紫之海；红色的圆盘消失在地平线下，星星却没有升起——黑夜没有降临！接替白昼的，是一天彗星的与月亮的辉光：被一片耀眼的光照亮，令人想起北极光，却更加强烈；那光发自一个巨大的燃烧焦点——白天它藏在地平线之下不曾露面，而论明亮，它本可与太阳一争高下。在大自然的普遍哀鸣中，这个光团在西方升起，几乎与满月同时；满月同它一起攀上天穹，像一名登上柴堆的祭品。月亮越升越高，越升越苍白；而太阳沉入西方地平线后，彗星却越来越亮。此刻夜之时刻已到，它君临一切：一轮朦胧的猩红的太阳，曳着黄绿相间的火焰，宛如两张铺开的巨翼。在惊恐的旁观者眼里，它像某个顶天立地的巨人，将大地与天空一并据为己有。
+
+街头和林荫大道上，到处都笼罩着同样的寂静；没有一丝声响搅扰这岑寂，没有东西出售，没有报纸付印；飞行家、飞机、可操纵气球一概绝迹；驶过的唯一车辆是灵车——它们把彗星的第一批牺牲者，已经为数众多的牺牲者，运往火葬场。7月13日和14日两天平安过去了，可人们是怀着怎样的焦灼等待那决定命运之夜啊！或许从未有过如此壮丽的日落，从未有过如此纯净的天空！白昼的巨轮仿佛沉入一片金紫之海；红色的圆盘消失在地平线下，星星却没有升起——黑夜没有降临！接替白昼的，是一天彗星的与月亮的辉光：被一片耀眼的光照亮，令人想起北极光，却更加强烈；那光发自一个巨大的燃烧焦点——白天它藏在地平线之下不曾露面，而论明亮，它本可与太阳一争高下。在大自然的普遍哀鸣中，这个光团在西方升起，几乎与满月同时；满月同它一起攀上天穹，像一名登上柴堆的祭品。月亮越升越高，越升越苍白；而太阳沉入西方地平线后，彗星却越来越亮。此刻夜之时刻已到，它君临一切：一轮朦胧的猩红的太阳，曳着黄绿相间的火焰，宛如两张铺开的巨翼。在惊恐的旁观者眼里，它像某个顶天立地的巨人，将大地与天空一并据为己有。
 
 ===Original===
 Already the cometary fringes had invaded the lunar orbit. At any moment they would reach the rarer limits of the Earth’s atmosphere, only two hundred kilometers away.
@@ -88,9 +89,10 @@ But the main body of the celestial army had passed, and a sort of rarefaction, o
 Scarcely a half hour had passed before people began to issue from their cellars, feeling again the joy of living, and recovering gradually from their apathy. Even before one had really begun to take any account of the fires which were still raging, notwithstanding the deluge or rain, the scream of the newsboy was heard in the hardly awakened streets. Everywhere, at Paris, Marseilles, Brussels, London, Vienna, Turin and Madrid, the same news was being shouted, and before caring for the fires which were spreading on every side, everyone bought the popular one-cent sheet, with its sixteen illustrated pages fresh from the press.
 
 ===Chinese===
+
 但这支天军的主力已经过去，大气中产生了一种稀薄、一种真空，也许是流星爆炸所致；因为突然之间，窗子纷纷震碎、向外炸开，房门自己敞开了。一阵狂风骤起，给大火更添凶焰。随后大雨倾盆而下——同时，也重新点燃了已然熄灭的生命希望，把人类从噩梦中唤醒。
 
-> “《二十五世纪》！教皇和全体主教死了！彗星落在罗马！来一份吧，先生？”
+> 「《二十五世纪》！教皇和全体主教死了！彗星落在罗马！来一份吧，先生？」
 
 不到半个钟头，人们就开始从地窖里走出来，重又感到生的欢喜，从麻木中渐渐复苏。甚至还没等人们真的清点仍在肆虐的火灾——尽管大雨滂沱——报童的尖嗓已在刚刚苏醒的街头响起。到处都是同一条新闻在高喊：巴黎、马赛、布鲁塞尔、伦敦、维也纳、都灵、马德里；人们在照看四周蔓延的火势之前，先买下了这份大众化的一分钱小报：十六版画页，油墨未干。
 
@@ -102,7 +104,8 @@ The newsboys drove a busy trade, for everyone was anxious to know the truth of t
 This is what had taken place. The American Hebrew, to whom we have already referred, and who, on the preceding Tuesday, had managed to make several millions by the reopening of the Paris and Chicago exchanges, had not for a moment yielded to despair, and, as in other days, the monasteries had accepted bequests made in view of the end of the world, so our indefatigable speculator had thought best to remain at his telephone, which he had caused to be taken down for the nonce into a vast subterranean gallery, hermetically closed. Controlling special wires uniting Paris with the principal cities of the world, he was in constant communication with them. The nucleus of the comet had contained within its mass of incandescent gas a certain number of solid uranolites, some of which measured several kilometers in diameter. One of these masses had struck the Earth not far from Rome, and the Roman correspondent had sent the following news by phonogram:
 
 ===Chinese===
-> “教皇和枢机们被砸死了！圣枢机团毁于彗星！号外！号外！”
+
+> 「教皇和枢机们被砸死了！圣枢机团毁于彗星！号外！号外！」
 
 报童们的生意红火极了，因为人人都急于知道这些消息的真相，争先恐后地买这份大众化的伟大社会党报纸。
 
@@ -116,7 +119,8 @@ The bolide had been seen in every city throughout Italy, through the showers of 
 Seated at his telephone, our speculator received his despatches and gave his orders, dictating sensational news to his journal, which was printed simultaneously in all the principal cities of the world. A quarter of an hour later these despatches appeared on the first page of the *Twenty-Fifth Century*, in New York, St. Petersburg and Melbourne, as also in the capitals nearer Paris; an hour after the first edition a second was announced.
 
 ===Chinese===
-> “圣彼得大教堂穹顶之下，枢机团全体枢机与教廷高级神职正举行隆重庆典。在基督世界这座最宏伟的圣殿里，庄严的午夜时分灯火辉煌，咏唱的修士团虔诚祝祷，祭坛上香雾氤氲，管风琴以雷鸣般的音浪灌满巨殿的每个角落；教皇端坐御座，眼看普天之下的信众匍匐足前；可就在他起身颁赐最后的祝福时，一团铁块——足有半座城那么大——挟着闪电之势从天而降，把聚集的人群砸进了深不可测的渊薮，一座名副其实的地狱之坑。整个意大利为之震动，雷声的轰鸣远闻于马赛。”
+
+> 「圣彼得大教堂穹顶之下，枢机团全体枢机与教廷高级神职正举行隆重庆典。在基督世界这座最宏伟的圣殿里，庄严的午夜时分灯火辉煌，咏唱的修士团虔诚祝祷，祭坛上香雾氤氲，管风琴以雷鸣般的音浪灌满巨殿的每个角落；教皇端坐御座，眼看普天之下的信众匍匐足前；可就在他起身颁赐最后的祝福时，一团铁块——足有半座城那么大——挟着闪电之势从天而降，把聚集的人群砸进了深不可测的渊薮，一座名副其实的地狱之坑。整个意大利为之震动，雷声的轰鸣远闻于马赛。」
 
 在意大利的每座城市，人们隔着流星雨和燃烧的大气，都看见了这颗火流星。它以明亮的红光照亮了大地，宛如一轮新的太阳；它的坠落紧跟着一声骇人的迸裂，仿佛天空当真被从头到脚劈开了。（这就是巴黎天文台那位年轻女计算员在露台上观测到的那颗火流星——尽管她满腔热忱，窒息的烟气还是把她从露台上赶了下来。）
 
@@ -132,11 +136,12 @@ And in this new edition there was a very closely written article, from the pen o
 The second had been followed by the fourth edition without any regard to a third. It told how a bolide, weighing ten thousand tons, or perhaps more, had fallen with the velocity above stated upon the solfatara of Pozzuoli, penetrating and breaking in the light and hollow crust of the ancient crater. The flames below had burst forth in a new volcano, which, with Vesuvius, illuminated the Elysian fields.
 
 ===Chinese===
-> “巴黎陷入火海！欧洲诸城尽毁！罗马化为灰烬！《二十五世纪》第二版，来一份！”
+
+> 「巴黎陷入火海！欧洲诸城尽毁！罗马化为灰烬！《二十五世纪》第二版，来一份！」
 
 在这一新版里，有一篇出自干练记者手笔、写得密密麻麻的文章，论述圣枢机团覆灭的种种后果。
 
-> “《二十五世纪》第四版！意大利出现新火山！那不勒斯革命！来一份吧，先生？”
+> 「《二十五世纪》第四版！意大利出现新火山！那不勒斯革命！来一份吧，先生？」
 
 第二版之后径直出了第四版，全然不管什么第三版。这一版报道说：一颗重达万吨甚至更重的火流星，以上述速度落在波佐利（Pozzuoli）的硫质喷气场上，穿透并击破了古火山口轻薄空心的外壳。地下的烈焰喷薄而出，化作一座新的火山，与维苏威（Vesuvius）一道，照亮了埃利西昂原野（Elysian fields）。
 
@@ -148,7 +153,8 @@ A fragment of the head of the comet had fallen into the Mediterranean to the wes
 Millions of copies of the journal of the famous speculator were distributed broadcast over the world during this night of July 14th, with accounts of the disaster, dictated by telephone from the office of its director, who had taken measures to monopolize every item of news. Everywhere these editions were eagerly read, even before the necessary precautions were taken to extinguish the conflagrations still raging. From the outset, the rain had afforded unexpected succor, yet the material losses were immense, notwithstanding the prevailing use of iron in building construction.
 
 ===Chinese===
-> “《二十五世纪》第六版！地中海出现新岛！英格兰的征服！”
+
+> 「《二十五世纪》第六版！地中海出现新岛！英格兰的征服！」
 
 彗星头部的一块碎片落进了罗马以西的地中海，形成一座不规则的海岛，长一千五百米，宽七百米，高约两百米。海水在它四周沸腾，巨浪扫荡着两岸。可巧附近有一位英国人，他的头一个念头，便是登上这座新形成的小岛的一处小湾，攀上一块岩石，把英国国旗插上岛的最高峰。
 
@@ -162,7 +168,8 @@ What miracle, it was easy enough to explain. In this latest edition, the *Twenty
 The crisis had passed. Little by little, men recovered their self-possession, rejoicing in the mere fact of living.
 
 ===Chinese===
-> “《二十五世纪》第十版！罗马的伟大奇迹！”
+
+> 「《二十五世纪》第十版！罗马的伟大奇迹！」
 
 什么奇迹？解释起来很容易。在这最新一版里，《二十五世纪》宣布：其驻罗马记者传播的那条谣言查无实据；火流星根本没有毁掉罗马，而是落在离城很远的地方。圣彼得大教堂与梵蒂冈奇迹般地安然无恙。但数亿份报纸在世界各国销售一空。这真是一记漂亮的生意经。
 

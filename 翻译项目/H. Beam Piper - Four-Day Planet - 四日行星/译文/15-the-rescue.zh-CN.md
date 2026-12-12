@@ -182,4 +182,4 @@ It was still tuned to the *Times*, and Mohandas Feinberg was sitting in front of
 
 「还有谁到了？」
 
-「『螺丝锥』带着他几个弟兄，这会儿就在时报社。斗牛犬号和砍杀者号（*Slasher*）也是前脚刚到。几条原先待在最西边、没去你们营地的那船，回来可有阵子了。我们正在这儿开会呢。我们要成立桑多尔港自警委员会（Vigilance Committee）和叛徒猎手合作社（Renegade Hunters' Cooperative）。」
+「『螺丝锥』带着他几个弟兄，这会儿就在《时报》。斗牛犬号和砍杀者号（*Slasher*）也是前脚刚到。几条原先待在最西边、没去你们营地的船，回来可有阵子了。我们正在这儿开会呢。我们要成立桑多尔港自警委员会（Vigilance Committee）和叛徒猎手合作社（Renegade Hunters' Cooperative）。」

@@ -1,4 +1,4 @@
-## XX / 第二十章
+## XX / 大卫与波托斯之比较
 
 ===Original===
 David and Porthos Compared
@@ -10,7 +10,7 @@ David and Porthos Compared
 But Mary spoilt it all, when I sent David back to her in the morning, by inquiring too curiously into his person and discovering that I had put his combinations on him with the buttons to the front. For this I wrote her the following insulting letter. When Mary does anything that specially annoys me I send her an insulting letter. I once had a photograph taken of David being hanged on a tree. I sent her that. You can't think of all the subtle ways of grieving her I have. No woman with the spirit of a crow would stand it.
 
 ===Chinese===
-但玛丽（Mary）把一切都搞砸了。早上我把大卫（David）送回给她时，她把孩子翻来覆去地检查，发现我把他的连体内衣的扣子扣到了前面。为此我给她写了下面这封侮辱性的信。每当玛丽做了什么特别惹恼我的事，我就给她写一封侮辱性的信。有一次我还拍了一张大卫被吊在树上的照片寄给她。你想不到我有一百种巧妙的方法让她伤心。连一个有着乌鸦脾气的女人都受不了。
+但玛丽（Mary）把一切都搞砸了。早上我把大卫（David）送回给她时，她把孩子翻来覆去地检查，发现我把他的连体内衣的扣子扣到了前面。为此我给她写了下面这封侮辱性的信。每当玛丽做了什么特别惹恼我的事，我就给她写一封侮辱性的信。有一次我还拍了一张大卫被吊在树上的照片寄给她。你想不到我有多少巧妙的方法让她伤心。连一个有着乌鸦脾气的女人都受不了。
 
 ===Original===
 "Dear Madam [I wrote], It has come to my knowledge that when you walk in the Gardens with the boy David you listen avidly for encomiums of him and of your fanciful dressing of him by passersby, storing them in your heart the while you make vain pretence to regard them not: wherefore lest you be swollen by these very small things I, who now know David both by day and by night, am minded to compare him and Porthos the one with the other, both in this matter and in other matters of graver account. And touching this matter of outward show, they are both very lordly, and neither of them likes it to be referred to, but they endure in different ways. For David says 'Oh, bother!' and even at times hits out, but Porthos droops his tail and lets them have their say. Yet is he extolled as beautiful and a darling ten times for the once that David is extolled.
@@ -52,7 +52,7 @@ But Mary spoilt it all, when I sent David back to her in the morning, by inquiri
 "And now to come to those qualities in which David excels over Porthos﻿—the first is that he is no snob but esteems the girl Irene (pretentiously called his nurse) more than any fine lady, and envies every ragged boy who can hit to leg. Whereas Porthos would have every class keep its place, and though fond of going down into the kitchen, always barks at the top of the stairs for a servile invitation before he graciously descends. Most of the servants in our street have had the loan of him to be photographed with, and I have but now seen him stalking off for that purpose with a proud little housemaid who is looking up to him as if he were a warrior for whom she had paid a shilling.
 
 ===Chinese===
-"现在来说说大卫胜过波托斯的那些品质——第一是他不势利，把姑娘艾琳（Irene）——她装模作样地自称是他的保姆——看得比任何贵妇人都重，而且羡慕每一个衣衫褴褛但会踢腿的孩子。而波托斯则要求每个阶级各安其位，虽然喜欢下到厨房去，但总要在楼梯顶上汪汪叫几声，非要人家毕恭毕敬地请他，他才肯纡尊降贵下去。我们那条街上的仆人们大多借过他去拍照，我刚才还看见他正趾高气扬地跟着一个骄傲的小女仆走了——她仰望着他，好像他是她花了一先令请来的一位英雄。
+"现在来说说大卫胜过波托斯的那些品质——第一是他不势利，把姑娘艾琳（Irene）——她装模作样地自称是他的保姆——看得比任何贵妇人都重，而且羡慕每一个衣衫褴褛但会打腿侧击球的孩子。而波托斯则要求每个阶级各安其位，虽然喜欢下到厨房去，但总要在楼梯顶上汪汪叫几声，非要人家毕恭毕敬地请他，他才肯纡尊降贵下去。我们那条街上的仆人们大多借过他去拍照，我刚才还看见他正趾高气扬地跟着一个骄傲的小女仆走了——她仰望着他，好像他是她花了一先令请来的一位英雄。
 
 ===Original===
 "Again, when David and Porthos are in their bath, praise is due to the one and must be withheld from the other. For David, as I have noticed, loves to splash in his bath and to slip back into it from the hands that would transfer him to a towel. But Porthos stands in his bath drooping abjectly like a shamed figure cut out of some limp material.

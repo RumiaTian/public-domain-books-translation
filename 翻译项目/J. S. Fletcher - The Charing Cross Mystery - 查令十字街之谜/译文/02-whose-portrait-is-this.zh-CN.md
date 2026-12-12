@@ -19,7 +19,7 @@ Hetherwick was glad to hear that the dead man was the girl’s grandfather. Cert
 
 听得死者是这位姑娘的祖父，海瑟维克心下稍安。这固然是近亲，可终究还算不上顶切身的那一种。他也觉察到，探长同样松了口气。
 
-“我们要打听的正是罗伯特·汉纳福德先生，”他说。“他是您祖父吗——就是塞利斯韦特（Sellithwaite）的前警司汉纳福德？正是——唉，我很抱歉，要向他通报坏消息——”
+“我们要打听的正是罗伯特·汉纳福德先生，”他说。“他是您祖父吗——就是塞利斯韦特（Sellithwaite）的前警司汉纳福德？正是——唉，我很抱歉，带来关于他的坏消息——”
 
 ===Original===
 He broke off, watching the girl keenly, as if he wanted to make sure that she would take the news quietly. And evidently reassured on that point, he suddenly went on definitely:
@@ -351,7 +351,7 @@ Matherfield sank his voice to a whisper as he spoke the last word. And Hetherwic
 
 说到最后一个词，马瑟菲尔德把声音压成了耳语。海瑟维克尽管对这消息早有准备，得了准信仍不免一震——这句话说得斩钉截铁，仿佛推开一扇窗，露出一片隐约迷蒙的远景。他回头瞥了一眼身后的门。
 
-“当然，里头那两位太太，总归是要告诉的，”马瑟菲尔德说，像是看透了他的心思。“不过事情是定准的了。我们的警医打一开始就疑心这个，还请了一位内政部的专家协助解剖——他们说，死者是中了某种药物——这些名堂我不懂——药是在他死前两三个小时服下去的，而一旦发作起来，其效简直迅如闪电。”
+“当然，里头那两位女士，总归是要告诉的，”马瑟菲尔德说，像是看透了他的心思。“不过事情是定准的了。我们的警医打一开始就疑心这个，还请了一位内政部的专家协助解剖——他们说，死者是中了某种药物——这些名堂我不懂——药是在他死前两三个小时服下去的，而一旦发作起来，其效简直迅如闪电。”
 
 ===Original===
 “Yes,” muttered Hetherwick thoughtfully. “Lightning-like effect﻿—good phrase. I can testify that it did that!”
@@ -365,4 +365,4 @@ Matherfield laid a hand on the door.
 
 马瑟菲尔德把一只手按在门上。
 
-“好了，”他说，“我最好把这事告诉两位太太。然后——还有些事，我要问问这位孙女。今天早上以前，我已经见过她——还有她姑母。我了解到，汉纳福德把这位姑娘一手抚养教育成人，她离开学校后一直同他住在塞利斯韦特，所以关于他，她比谁都清楚。我要尽量多问出些情况来。跟我一道进来吧。”
+“好了，”他说，“我最好把这事告诉两位女士。然后——还有些事，我要问问这位孙女。今天早上以前，我已经见过她——还有她姑母。我了解到，汉纳福德把这位姑娘一手抚养教育成人，她离开学校后一直同他住在塞利斯韦特，所以关于他，她比谁都清楚。我要尽量多问出些情况来。跟我一道进来吧。”

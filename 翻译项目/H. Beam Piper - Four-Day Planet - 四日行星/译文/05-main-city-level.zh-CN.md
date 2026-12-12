@@ -8,9 +8,9 @@ Tom hadn’t said anything after we left the stacks of wax and the men guarding 
 We got Murell’s stuff off the jeep, and I hunted around till I found a hand-lifter.
 
 ===Chinese===
-主城层（Main City Level）的顶棚高两百英尺；为了让空气自由流通、避免交通拥堵，除了那种每隔两百码一座的方形建筑，任何楼宇都不得高过一百五十英尺——那些方楼坐落在底层的地基上，一路向上延伸，把屋顶撑住。《时报》（*Times*）便拥有这样一座柱楼，整栋都归我们独用。一座按二十五万人规模修起来的城，住着两万人，彼此大可不必挤得太紧。自然，我们没有顶层起降台，不过除了四角的扶壁和实心的中央立柱，整个临街楼面四面敞通。
+主城层（Main City Level）的顶棚高两百英尺；为了让空气自由流通、避免交通拥堵，除了那种每隔两百码一座的方形建筑，任何楼宇都不得高过一百五十英尺——那些方楼坐落在底层的地基上，一路向上延伸，把屋顶撑住。《时报》（*Times*）便拥有这样一座柱楼，整栋都归我们独用。一座按二十五万人规模修起来的城，住着两万人，彼此大可不必挤得太紧。自然，我们没有顶层降落台，不过除了四角的扶壁和实心的中央立柱，整个临街楼面四面敞通。
 
-离开那几垛蜡和看守的人之后，汤姆（Tom）一直没说话。我们顺着一条车行竖井升上来，出口在百老汇（Broadway）大街过去几个街区的地方，他把吉普降下来，飘进一道拱门。跟往常一样，这地方堆满了杂物：还没腾出手修理或安装的设备、拿广告版面换来的各色货物，还有车辆——我们自己家的和别人家的。两个机修工正在其中一辆上敲敲打打。我不知第多少次下定决心，要把这里收拾出个名堂来。比如说，再过两三百个小时，等船统统回港、活计松下来，我就能雇几个好帮手。
+离开那几垛蜡和看守的人之后，汤姆（Tom）一直没说话。我们顺着一条车辆竖井升上来，出口在百老汇（Broadway）大街过去几个街区的地方，他把吉普降下来，飘进一道拱门。跟往常一样，这地方堆满了杂物：还没腾出手修理或安装的设备、拿广告版面换来的各色货物，还有车辆——我们自己家的和别人家的。两个机修工正在其中一辆上敲敲打打。我不知第多少次下定决心，要把这里收拾出个名堂来。比如说，再过两三百个小时，等船统统回港、活计松下来，我就能雇几个好帮手。
 
 我们把穆雷尔（Murell）的行李从吉普上卸下来，我四下翻找，总算寻着一台手提升举器。
 
@@ -117,8 +117,6 @@ Dad gave a rueful little laugh and looked at Bish.
 「他根本不知道我在录纯音频。他讲话的整段时间里，我都在拿支铅笔在小本子上涂鸦。」
 
 「合成代用品！」爸爸嗤了一声。「要拼出一个合成的脂蜡分子，就好比想用一把折刀加一把小钉锤造出一艘飞船来。」他猛吸了几口烟斗，随后告了个罪，回到自己的活计上去了。
-
----
 
 ===Original===
 Editing an audiovisual telecast is pretty much a one-man job. Bish wanted to know if he could be of assistance, but there was nothing either of us could do, except sit by and watch and listen. Dad handled the Belsher thing by making a film of himself playing off the recording, and interjecting sarcastic comments from time to time. When it went on the air, I thought, Ravick wasn’t going to like it. I would have to start wearing my pistol again. Then he made a tape on the landing of the *Peenemünde* and the arrival of Murell, who he said had met with a slight accident after leaving the ship. I took that over to Julio when Dad was finished, along with a tape on the announced tallow-wax price cut. Julio only grunted and pushed them aside. He was setting up the story of the fight in Martian Joe’s—a “local bar,” of course; nobody ever gets shot or stabbed or slashed or slugged in anything else. All the news *is* fit to print, sure, but you can’t give your advertisers and teleprinter customers any worse name than they have already. A paper has to use some judgment.
@@ -238,7 +236,7 @@ He looked at me for a few seconds.
 “You know what the trouble is, here? We have no government. No legal government, anyhow; no government under Federation law. We don’t even have a Federation Resident-Agent. Before the Fenris Company went broke, it was the government here; when the Space Navy evacuated the colonists, they evacuated the government along with them. The thousand who remained were all too busy keeping alive to worry about that. They didn’t even care when Fenris was reclassified from Class III, uninhabited but inhabitable, to Class II, inhabitable only in artificial environment, like Mercury or Titan. And when Mort Hallstock got hold of the town-meeting pseudo government they put together fifty years ago and turned it into a dictatorship, nobody realized what had happened till it was too late. Lynch law’s the only recourse we have.”
 
 ===Chinese===
-「你知道这儿的症结在哪儿吗？我们没有政府。不管怎么说，没有合法政府；没有一部依联邦法成立的政府。我们甚至连个联邦驻行星代理官（Resident-Agent）都没有。芬尼斯公司破产之前，它就是这里的政府；太空海军（Space Navy）撤走殖民者的时候，连政府也一并撤走了。留下来的那一千号人全都忙着保命，顾不上操心这个。芬尼斯从第三类行星——无人定居但宜于定居——改划成第二类——只能靠人工环境居住，跟水星或泰坦一样——的时候，他们连关心都懒得关心。等到莫特·霍尔斯特克攫取了五十年前大家拼凑起来的镇民大会式伪政府、把它变成独裁统治，谁都没觉察出了什么事，等觉察过来已经太迟了。私刑是我们仅剩的出路。」
+「你知道这儿的症结在哪儿吗？我们没有政府。不管怎么说，没有合法政府；没有一部依联邦法成立的政府。我们甚至连个联邦驻行星代理官（Resident-Agent）都没有。芬尼斯公司破产之前，它就是这里的政府；太空海军（Space Navy）撤走殖民者的时候，连政府也一并撤走了。留下来的那一千号人全都忙着保命，顾不上操心这个。芬尼斯从第三级行星——无人定居但宜于定居——改划成第二级——只能靠人工环境居住，跟水星或泰坦一样——的时候，他们连关心都懒得关心。等到莫特·霍尔斯特克攫取了五十年前大家拼凑起来的镇民大会式伪政府、把它变成独裁统治，谁都没觉察出了什么事，等觉察过来已经太迟了。私刑是我们仅剩的出路。」
 
 ===Original===
 “Ralph,” Bish told him, “if anything like that starts, Belsher and Hallstock and Ravick won’t be the only casualties. Between Ravick’s goons and Hallstock’s police, they have close to a hundred men. I won’t deny that they could be cleaned out, but it wouldn’t be a lynching. It would be a civil war.”

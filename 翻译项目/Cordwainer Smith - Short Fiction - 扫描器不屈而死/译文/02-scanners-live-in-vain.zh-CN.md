@@ -51,8 +51,9 @@ He interrupted: “What are lambtchots?”
 “I won’t tell you. You’ve got to wait,” she laughed, as she helped him sit down and spread his tasting dishes before him. He wanted to go back over the dinner first, sampling all the pretty things he had eaten, and savoring them this time with his now-living lips and tongue.
 
 ===Chinese===
-“这个嘛，”她斟酌着说，“有几段羊排（lambtchot），那可真是顶古怪的东西——”
-他打断：“什么是羊排？”
+
+“这个嘛，”她斟酌着说，“有几段羊排（lamb chops），那可真是顶古怪的东西——”
+他打断：“什么是羊排（lambtchot）？”
 “等你自己闻到再说。然后猜猜。我只告诉你这么多。那是一种几百上千年前的气味。他们是从古书里查到的。”
 “羊排是一种兽（Beast）吗？”
 “我不告诉你。你得等着。”她笑着，一面扶他坐下，把品尝碟在他面前一一摆开。他想先把那顿晚饭重温一遍，把吃过的每样精美东西都取样一遍，这一回用他重获生气的嘴唇和舌头细细品味。
@@ -87,7 +88,8 @@ A queer frightening, exciting smell came over the room. It seemed like nothing-i
 Martel did not hear her. All his boxes had swung over toward Alarm, some to Danger. He fought against the roar of his own mind, forcing his body into excess excitement. How easy it was to be a Scanner when you really stood outside your own body, haberman-fashion, and looked back into it with your eyes alone. Then you could manage the body, rule it coldy even in the enduring agony of Space. But to realize that you *were* a body, that this thing was ruling you, that the mind could kick the flesh and send it roaring off into panic! That was bad.
 
 ===Chinese===
-马特尔没有听见她的话。他所有的匣子都摆向“警报”，有几个到了“危险”。他对抗着自己心灵的咆哮，强逼身体陷入过度的激奋。当你真正以哈伯曼人的方式置身自己身体之外、只用眼睛回头审视它时，做扫描器是多么容易。那时你可以驾驭这具身体，冷峻地统治它，哪怕身处太空经久不退的苦痛之中。可是意识到你*就是*一具身体、是这东西在统治你、心灵竟能踢打肉体、把它轰进恐慌的咆哮！那就糟了。
+
+马特尔（Martel）没有听见她的话。他所有的匣子都摆向“警报”，有几个到了“危险”。他对抗着自己心灵的咆哮，强逼身体陷入过度的激奋。当你真正以哈伯曼人的方式置身自己身体之外、只用眼睛回头审视它时，做扫描器是多么容易。那时你可以驾驭这具身体，冷峻地统治它，哪怕身处太空经久不退的苦痛之中。可是意识到你*就是*一具身体、是这东西在统治你、心灵竟能踢打肉体，让它咆哮着冲进恐慌！那就糟了。
 
 ===Original===
 He tried to remember the days before he had gone into the Haberman Device, before he had been cut apart for the Up-and-Out. Had he always been subject to the rush of his emotions from his mind to his body, from his body back to his mind, confounding him so that he couldn’t Scan? But he hadn’t been a Scanner then.
@@ -123,9 +125,10 @@ With obstinate sorrow he demurred: “Luci, we’ve heard that all before. But d
 “ ‘Scanners work for more than pay. They are the strong guards of Mankind.’ Don’t you remember that?”
 
 ===Chinese===
+
 她的自尊严整而近乎本能：“可你是扫描器！”
 “我知道我是扫描器。可那又怎样？”
-她把这些话过了一遍，像一段讲过千遍、用来安自己心的套语：“你是勇者中的勇者，能者中的能者。全人类都最应向扫描器致敬，是他把人类的诸地联结在一起。扫描器是哈伯曼人的保护者。他们是上外层的裁判。他们让人们在人们极需死去的地方活下去。他们是人类中最受尊崇的人，连器主族首长们（Chiefs of the Instrumentality）都欣然向他们致敬！”
+她把这些话过了一遍，像一段讲过千遍、用来安自己心的套语：“你是勇者中的勇者，能者中的能者。全人类都最应向扫描器致敬，是他把人类的各个地球联结在一起。扫描器是哈伯曼人的保护者。他们是上外层的裁判。他们让人们在人们极需死去的地方活下去。他们是人类中最受尊崇的人，连器主族首长们（Chiefs of the Instrumentality）都欣然向他们致敬！”
 他带着执拗的悲哀反驳：“露西，这些话我们早就听过了。可它补偿得了我们吗——”
 “‘扫描器的奉献不止于报酬。他们是人类的坚强卫护。’你不记得了吗？”
 
@@ -212,9 +215,10 @@ Central Tie-in glowed white and austere far ahead. Martel peered. He saw no glar
 And yet Vomact had called. He had called an emergency higher than Space. There was no such thing. But Vomact had called it.
 
 ===Chinese===
+
 他转向露西。火气已从他嗓音里退了出去。她走到他身边。她吻他，揉乱他的头发。她能说的只有一句：
 “对不起。”
 她又吻了他一下，明白他的失望。“照顾好自己，亲爱的。我等你。”
 他扫描一番，钻进透明气衣（aircoat）。在窗前他停了停，挥了挥手。她喊道：“祝你好运！”气流拂过身边时，他自语道：“这是十一年来我头一回感觉到飞翔。天哪，能觉得自己活着的时候，飞是多么容易！”
-中央接线站在远处亮着白光，冷峻肃穆。马特尔眯眼张望。他看不到上外层方向进港船舰的强光，也看不到失控的太空之火（Space-fire）那颤动的闪光。四下安静，正是一轮休之夜该有的样子。
+中央接线站在远处亮着白光，冷峻肃穆。马特尔眯眼张望。他看不到上外层方向进港船舰的强光，也看不到失控的太空之火（Space-fire）那颤动的闪光。四下安静，正是休班之夜该有的样子。
 然而沃马克特来了电话。他宣告了一场比太空更高的紧急状态。天下本没有这种事。可沃马克特宣告了。

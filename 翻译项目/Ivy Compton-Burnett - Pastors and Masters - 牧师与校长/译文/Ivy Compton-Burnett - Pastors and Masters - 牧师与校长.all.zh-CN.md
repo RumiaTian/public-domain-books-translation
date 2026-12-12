@@ -496,13 +496,14 @@ On his way back through the hall Mr. Merry passed Mr. Herrick without a word. 
 There was a titter from the boys.
 
 ===Chinese===
+
 「那么学校总体的教学呢？日常的活计赫里克先生做得不多吧？」梅里先生心忖，在他得以脱身之前的那几分钟里，这一位可走得够远了。「当然，您另有几位先生帮衬着？」
 
 「来，我跟您说一件事，」梅里先生说，把问话人的手握着一上一下地颠着，眼前浮现着伯吉斯先生的形象。「您信赖我们。信赖我和我太太，还有我的好帮手们；最要紧的是，信赖您的孩子。我们中间有一位，您绝不会对他失望。这一点我可以向您担保。他是最后一位。也是头一位，不是吗？愿老天保佑他，没错。现在我还有一句话要说。我在这儿，是为了让孩子们快活。离家在外的小家伙们，需要有人让他们快活，您知道。有一位举世闻名的老师，对一个孩子是天大的事。我年轻时要有这么些就好了。可这还不是全部需要的东西。做母亲的明白这一点。」
 
 回来穿过门厅时，梅里先生与赫里克先生擦肩而过，一言不发。梅里先生那为他挣来面包的本事，两人之间是从不提起的。
 
-「唉，又来了一位，又走了一位，妈妈。又是一条夜里交臂而过的船。能不能成什么事，谁也说不上。再说多一个孩子身上出产的三分之一，也漫不出咱们的钱箱，对不对？」
+「唉，又来了一位，又走了一位，妈妈。又是一条夜里交臂而过的船。能不能成什么事，谁也说不上。再说多招一个孩子能分得的那三分之一进项，也漫不出咱们的钱箱，对不对？」
 
 孩子们又是一阵窃笑。
 
@@ -644,13 +645,14 @@ The two were Fellows and dons at Herrick’s college, and had meant romance for 
 “He has been explaining to me,” said Emily, “how I must die, unattended, while he has everybody kept alive for him. Nicholas has a wonderful gift for getting the best out of others. Think of Mr. Merry.”
 
 ===Chinese===
+
 威廉·马森（William Masson）是位年近老境的高大男人，四肢松散，衣着宽大，一张饱经风霜、颧骨突出的脸。他仿佛是种种不安适汇聚成安适的一个范例。
 
 他的同伴是个五十六岁上下、深肤色的小个子男人，一双眼睛深深陷在一张劳作的脸里。
 
 这两人都是赫里克所在学院的研究员和导师，年轻时彼此都把对方当作一段传奇。他们同赫里克一起在一位老导师的临终榻前守过夜——那位老先生的友朋都已先他而去了。
 
-「好了，好了，」赫里克说，「他到底是去了，那位老人家！有朝一日我们都会轮到他那个位置。幸好你们个个都比我年轻。我不必去想死的时候身边没有一个同类同辈的人。想到最后是我来照看你们，而不是你们来照看我，我不由得高兴。」
+「好了，好了，」赫里克说，「他到底是去了，那位老人家！有朝一日我们都会轮到他那个位置。幸好你们个个都比我年轻。我不必去想死的时候身边没有一个同类同辈的人。想到最后是我要仰仗你们，而不是你们仰仗我，我不由得高兴。」
 
 「他一直在给我讲解，」艾米丽说，「说我将来必定孤零零地死去，无人照料，而他却有本事让每个人都为他活着。尼古拉斯有一种奇妙的天才，能把别人身上最好的部分榨取出来。想想梅里先生吧。」
 
@@ -820,6 +822,7 @@ The two were Fellows and dons at Herrick’s college, and had meant romance for 
 “Just what Nicholas has been saying of him,” said Emily. “How beautiful they both are!”
 
 ===Chinese===
+
 「我的感觉正是这样，」邦珀斯说。
 
 「我也很中意我的小书，」赫里克接着说，握住妹妹的手，「也说不清为什么叫它小书，只因为它篇幅短罢了。短是真的短，这是实话；虽说我不明白我们为什么偏爱长书。一本书若是自成整体，长短又有什么要紧？」
@@ -828,7 +831,7 @@ The two were Fellows and dons at Herrick’s college, and had meant romance for 
 
 「我但愿……我也奇怪我们为什么总要把这些愿望说出口；可我但愿老克拉布活着看到你把书写出来，赫里克，」马森说。「他常说，你这个人只要肯下功夫，是会写出东西来的。」
 
-「尼古拉斯方才说的正是他。他们两个多美啊！」
+「尼古拉斯方才也是这么说他的，」艾米丽说。「他们两个多美啊！」
 
 ===Original===
 “I have been a long fool, idle through seventy years of a good life,” said Herrick. “But I don’t know that I can wish that about Crabbe. I feel as if I should not have written this book, apart from his death; as if it would not have shaped itself in my mind as I now feel it. Of course there is no connection. None at all. None. But it came to me, as I sat there, the whole thing, the whole book. There it was. I can’t explain it.”
@@ -1040,7 +1043,8 @@ Masson and Bumpus returned to the college, entered Masson’s rooms, and sat for
 “It is this that thirty years has brought us to,” said Bumpus.
 
 ===Chinese===
-「好了，威廉，」邦珀斯说，「我已经声明我写了一本书。你该如何道，你该演的角色是做出想谈谈它的样子。」
+
+「好了，威廉，」邦珀斯说，「我已经声明我写了一本书。你该知道，你该演的角色是做出想谈谈它的样子。」
 
 「要是你愿意跟我谈谈的话，」马森说。「我想只钻研科学的人，在这些事情上不够敏锐，怕是乏味得让人受不了。」
 
@@ -1250,9 +1254,10 @@ Miss Lydia looked at the table.
 “I do envy you for retiring,” said Emily. “Fancy, if Nicholas could give up the school!”
 
 ===Chinese===
+
 「你架子不小，彼得，」邦珀斯说。
 
-「唉，就一场告别讲道而言，这只是光明磊落、不弄虚虚，」艾米丽说。
+「唉，就一场告别讲道而言，这只是光明磊落、不弄虚作假，」艾米丽说。
 
 「我才不为它操心呢，」特蕾莎说。「要听它的人可从没为你操过心。」
 
@@ -1404,13 +1409,14 @@ Theresa rose and rang the bell.
 “Let me go for you, Aunt Lyddie,” said Francis.
 
 ===Chinese===
+
 「指望别人手脚麻利，这可有失你的身份，」邦珀斯说。「这么一个冷冰冰、自尊自大的东西。」
 
 「我就是冷冰冰、自尊自大，」特蕾莎说。
 
 「我忽然想到，」弗朗西斯说着，坐回椅子里，「我母亲从前正是这样。倘若她真能惹我恼、令我愁的话——她常自己去做那些我本想替她做的小事，惹得我又恼又愁。我常为这事跟她讲道理，可她从来不肯听道理。」
 
-「我得赶紧跑一趟邮局，」莉迪亚小姐说。「我不得不给我们的男人们都写了信，告诉他们星期四的男人班不开了。亲爱的灵魂们，他们该多失望；可我没办法，有办法我还不么。」
+「我得赶紧跑一趟邮局，」莉迪亚小姐说。「我不得不给我们的男人们都写了信，告诉他们星期四的男人班不开了。亲爱的灵魂们，他们该多失望；可我实在没办法，若有办法我真会办的。」
 
 「我替您去跑一趟吧，莉迪姑妈，」弗朗西斯说。
 
@@ -1492,6 +1498,7 @@ Mr. Fletcher’s eyes took on a look of grateful content, as the door shut on t
 “No,” said Emily. “He knows what a good brother I have in him. How I should have had to go on the streets, or even be a governess, without him.”
 
 ===Chinese===
+
 「那是他想到自己就要出风头、受推崇，先乐上了，」艾米丽说。「这个他比寻常人还贪得多。尼古拉斯有些地方是按很大的规格造的。我真心盼着这事能成。我怎么盼的，几乎没法跟你说。要是不成，他会垮得厉害。」
 
 「唉，为什么不成？」特蕾莎说。「我倒奇怪他以前没做过。」
@@ -1500,7 +1507,7 @@ Mr. Fletcher’s eyes took on a look of grateful content, as the door shut on t
 
 「你哥哥可知道他有你这么个好妹妹？」特蕾莎说。
 
-「不知道，」艾米丽说。「他知道的是他有他那么个好哥哥。没有他，我就得上街讨生活，去当家庭女教师都算好的。」
+「不知道，」艾米丽说。「他知道的是我有他那么个好哥哥。没有他，我就得上街讨生活，去当家庭女教师都算好的。」
 
 ===Original===
 “You had your own income, dear,” said Theresa.
@@ -1756,9 +1763,10 @@ Miss Lydia went to her desk, and stood with her knuckles on it, her eyes looking
 “My dear, he felt it more than we did,” said Mr. Fletcher to his wife. “And we have been a happy old pair without it. Though I don’t know why I should call myself old, except that I like to be coupled with you, my dear.”
 
 ===Chinese===
+
 「我们就受不住，是不是，特蕾莎？」弗莱彻先生说。「我怕我们是抱怨过的。我怕真是这样。」
 
-「你们多自命不凡！当然抱怨过，」艾米丽说。「不知莉迪亚会不会把这事故在嘴上。若真是，那笔钱她没丢可真是好事！我们就不得不佩服她了。」
+「你们多自命不凡！当然抱怨过，」艾米丽说。「不知莉迪亚会不会把这事挂在嘴上。若真是，那笔钱她没丢可真是好事！我们就不得不佩服她了。」
 
 「死的时候留下一屁股债不还，倒是个好主意，」特蕾莎说。
 
@@ -2216,7 +2224,8 @@ Mrs. Merry and Miss Basden were talking in easy tones, with a nervous unconscio
 “Poor Miss Herrick, to be forgotten!” said Mr. Burgess, advancing to Emily with his hands under his gown, and drawing Mr. Merry’s glance.
 
 ===Chinese===
-「看见尼古拉丁不像他自己时，别在意，」艾米丽说。「他真实的自己做不得。去跟巴斯登小姐握握手。也别跟伯吉斯先生打趣逗笑，仿佛他真年轻似的。」
+
+「看见尼古拉斯不像他自己时，别在意，」艾米丽说。「他真实的自己做不得。去跟巴斯登小姐握握手。也别跟伯吉斯先生打趣逗笑，仿佛他真年轻似的。」
 
 梅里太太和巴斯登小姐正语调闲适地交谈着，对自己说些什么，怀着一种紧张的浑然不觉。
 
@@ -2282,6 +2291,7 @@ Mr. Merry had not meant his words for the general ear, but had been more occupi
 “And how do they do at their books? John is a scatterbrain, I am afraid. I suppose these long holidays nowadays are a good thing?”
 
 ===Chinese===
+
 梅里先生本无意让这些话入众人之耳，只是一心系着促使他说这话的情感，顾不上出言谨慎。
 
 「好了，妈妈，没事的，妈妈。您只是一时撑过头了。就是这么回事。我们都知道是怎么回事。我们什么都不往心里去。」梅里先生用这话暗指梅里太太正在落泪。「就是因为您把我们照顾得太好了。就是这么回事。」
@@ -2290,7 +2300,7 @@ Mr. Merry had not meant his words for the general ear, but had been more occupi
 
 「啊，两个小家伙！我太太心里最疼他们。」
 
-「他们功课怎么样？我怕约翰是个没定性、爱忘事的孩子。如今这些长假想必是件好事吧？」
+「他们功课怎么样？我怕约翰（John）是个没定性、爱忘事的孩子。如今这些长假想必是件好事吧？」
 
 ===Original===
 “Ah, little John! Well, some boys haven’t the brains to scatter. And all work and no play, you know!”
@@ -2414,6 +2424,7 @@ Mr. Merry wrung Mr. Bentley’s hand.
 “We shall have to propitiate Mr. Bentley,” said Emily. “I am afraid it will not do, darling. Mr. Bentley isn’t so fond of your having Mr. Merry behind as you think.”
 
 ===Chinese===
+
 「我看见你尽兴了，」艾米丽说。「也看见你为学校骄傲了。真可爱。可梅里先生的心思运转，我追得太贴，顾不上尽兴。一颗伟大的心智在受刑，欣赏起来未免可怕。再说他也不是处处超水平。跟本特利先生谈起他的孩子们，他实在含糊得可以。」
 
 「哦，只对那一类人如此，」赫里克说。
@@ -2422,7 +2433,7 @@ Mr. Merry wrung Mr. Bentley’s hand.
 
 「有梅里在后面兜着，不妨事，」赫里克说。
 
-「我们得去安抚本特利先生，」艾米丽说。「恐怕不妨不了事，亲爱的。本特利先生可不像你想的那么乐意你背后有个梅里。」
+「我们得去安抚本特利先生，」艾米丽说。「恐怕不行，亲爱的。本特利先生可不像你想的那么乐意你背后有个梅里。」
 
 ===Original===
 “How will you do that?” said Bumpus. “By having Merry qualify?”
@@ -2994,6 +3005,7 @@ Delia went out of the room with the boy.
 “John, go after your sister, and come back at once, and tell me all about your brother, I must know if I am needed. I will put off my journey today.”
 
 ===Chinese===
+
 「哈里！约翰！立刻进来，告诉你们姐姐找她做什么。」
 
 「好了，你们有什么话，一清早就从学校跑回来？说来听听，好让你们赶紧回去。我不喜欢这样随手抓个理由就撂下正事。」
@@ -3002,7 +3014,7 @@ Delia went out of the room with the boy.
 
 迪莉娅带着孩子出了屋。
 
-「约翰，跟你姐姐去，马上回来，把弟弟的情形原原本本告诉我，我得知道用不用得着我。今天的出行我推迟了。」
+「约翰，跟你姐姐去，马上回来，把哥哥的情形原原本本告诉我，我得知道用不用得着我。今天的出行我推迟了。」
 
 ===Original===
 “You will not be needed. Harry did not even want you to be told.”
@@ -3104,7 +3116,8 @@ Delia turned to the door.
 “Then I imagine you were sure. Really, John, you talk as if you were not in your right mind. I suppose, after all, you are too stupid, and childish for your age to be told anything, even what it is not right that you should not know. Go away, then. Go away to your own concerns. I will not tell you, then.”
 
 ===Chinese===
-「约翰，」本特利先生喊道，「进屋来，听听哈里的消息。连自己弟弟的事都听不着，这不像话。我家里不容隐瞒，不容假借名目的私下勾连。啊！家庭裂痕就是这么来的。就是这么来的。」
+
+「约翰，」本特利先生喊道，「进屋来，听听哈里的消息。连自己哥哥的事都听不着，这不像话。我家里不容隐瞒，不容假借名目的私下勾连。啊！家庭裂痕就是这么来的。就是这么来的。」
 
 「您叫我了吗，爸爸？我刚上了楼。我不太确定。」
 
@@ -3112,7 +3125,7 @@ Delia turned to the door.
 
 「是的，爸爸。所以我才下来。」
 
-「那你我看你是确定的。说真的，约翰，你说起话来倒像神志不清。我算是明白了，你终究太蠢，又幼稚得超出年纪，什么事都不配告诉你，连那些不告诉你都不对的事也不配。那就走吧。找你自己的事去吧。那我不告诉你了。」
+「那我看你是确定的。说真的，约翰，你说起话来倒像神志不清。我算是明白了，你终究太蠢，又幼稚得超出年纪，什么事都不配告诉你，连那些不告诉你都不对的事也不配。那就走吧。找你自己的事去吧。那我不告诉你了。」
 
 ===Original===
 At this point the maid brought in a note of concern from Emily.
@@ -3494,13 +3507,14 @@ There was a silence.
 “Two books in the hand, and now one in the bush,” said Theresa.
 
 ===Chinese===
+
 「可我们两部书一部也听不上了吗？」马森说。
 
 「抱怨轮不到你，」艾米丽说。「迪基的书你就独占过一本，旁人可什么都没捞着。再说，别对天才的任性失去同情，谁也不该离天才太远。」
 
 「我们这样遮掩过去，脸皮未免太厚，」邦珀斯说。
 
-「是吗？」艾米丽说。「依我看，不要脸恰恰是作家们唯一没有的品性。我看你们还是走了更妥当更安全，免得我们把这些坐实了给你们听。彼得和方才威廉就差点把话说破。」
+「是吗？」艾米丽说。「依我看，不要脸恰恰是作家们唯一没有的品性。我看你们还是走了更妥当更安全，免得我们把这些坐实了给你们听。方才彼得和威廉就差点把话说破。」
 
 「到手的两本书，如今成了一只在林子里的，」特蕾莎说。
 
@@ -3582,11 +3596,12 @@ There was a silence.
 “Does William suspect anything about the books?” said Theresa.
 
 ===Chinese===
+
 「要是他们中间哪一个当真念了呢，」特蕾莎说。
 
 「哦，我就怕你往这上头想！念*它*！你把这事体会得多可怕！还有你那个邪门的念头，说那本书没准会自己读起自己来！我如今信教了，信我们不会受领担不起的担子。反正不该在我们生日这天。真要发生了，尼古拉斯、迪基、威廉和我，还有彼得——彼得知道吗？——就再也没法相见了。而我们谁也不认识谁了。」
 
-「彼得不知道，」特蕾莎斩钉截铁地说。「多亏你没出嫁，对你哥哥是天大的好事，亲爱的！可我常想，你们俩结了婚都会更快活。你哥哥也结过婚呢。」
+「彼得不知道，」特蕾莎斩钉截铁地说。「多亏你没出嫁，对你哥哥是天大的好事，亲爱的！可我常想，你们俩要是结了婚都会更快活。你哥哥结了婚也是。」
 
 「尼古拉斯和我结了婚更快活！你不动脑子，特蕾莎。妻子们不会动脑子。夫妻要把各自的过去全盘托出，不是吗？彼得想必有过一段可爱的过去。尼古拉斯做不到。他从没有过一段好过去，到了该婚娶的年纪也没有。如今更做不到。他都七十了。只能娶一位老太太。老太太又受不了学校的吵闹。那也实在占了梅里先生的便宜，老太太们零碎的额外需求太多了。」
 
@@ -3670,9 +3685,10 @@ There was a silence.
 “Oh, you see that, do you, Peter?”
 
 ===Chinese===
+
 「我不明白他要两种名声做什么，」特蕾莎说。「理查德不是这样的人。」
 
-「你待他这样真是美，」艾米丽说。「他为什么不该要两种名声？跟你说的这个一起过日子，你就不会问这话了。跟彼得一起过日子一定极其高尚化人。莉迪亚和彼得从路上过来了。又见彼得结伴于清白无辜的人，真好。我不能见他们，特蕾莎。我要回家把这些全写进日记。我记日记，因为我自认是那一类性格。我必须在遗嘱里写明，我死后将它销毁。以防有人读了它，拿去发表，还冒称是自己写的。除非我把它留给尼古拉斯，好歹让他也写过一本书。我希望他比我活得长。我本想自杀，只是如今我信了教，教不许人自杀。还有，我不是为了尼古拉斯才独身的。我在一本书里读到，女人不可能爱一个她不曾为之牺牲的男人。可书里的假话太多。太多了，我看。」
+「你待他这样真是美，」艾米丽说。「他为什么不该要两种名声？要是跟尼古拉斯一起过日子，你就不会问这话了。跟彼得一起过日子一定极其高尚化人。莉迪亚和彼得从路上过来了。又见彼得结伴于清白无辜的人，真好。我不能见他们，特蕾莎。我要回家把这些全写进日记。我记日记，因为我自认是那一类性格。我必须在遗嘱里写明，我死后将它销毁。以防有人读了它，拿去发表，还冒称是自己写的。除非我把它留给尼古拉斯，好歹让他也写过一本书。我希望他比我活得长。我本想自杀，只是如今我信了教，教不许人自杀。还有，我不是为了尼古拉斯才独身的。我在一本书里读到，女人不可能爱一个她不曾为之牺牲的男人。可书里的假话太多。太多了，我看。」
 
 「艾米丽抵得上一千个莉迪亚，」丈夫独自走进书房时，特蕾莎说。
 
@@ -3748,7 +3764,8 @@ Emily went back to her brother, and found him sitting by his fire, dreamy and un
 Miss Basden hurried across the hall to open the door for Emily, and Mr. Merry followed as if too cast down to take this natural office upon himself.
 
 ===Chinese===
-「巴斯登小姐，快来把这局面止住吧，行吗？妈妈这儿急得没了主张，谁都没想起来请！真希望这场晚宴沉到海底去。务必让她喘口气，巴斯登小姐，好吗？」
+
+「巴斯登小姐，快来把这局面止住吧，行吗？妈妈这儿已经急得没了主张，客人们连影儿都还没来呢！真希望这场晚宴沉到海底去。务必让她喘口气，巴斯登小姐，好吗？」
 
 「好，我会的，梅里先生。我自己也提早拾掇停当了，就为防这种失礼，」巴斯登小姐说，她带着一副疏远的神情——那得归功于她的盛装。
 
@@ -4012,13 +4029,14 @@ Mr. Fletcher looked at his women simply with solicitude. He had no thought that
 “Well, well, if we are as well as may be, as men and women, that is enough,” said Mr. Fletcher, implying that certain comparisons were not of a kind to be made.
 
 ===Chinese===
+
 「可我想，她正是配他的妻子？」迪莉娅说。
 
 「本特利小姐，」弗朗西斯欠身向前说，「她于他一直是一位天使。」
 
 「一位分量不小的天使，」特蕾莎说。
 
-「婶婶，倘若天使身上不可能有那种品性，那恐怕除彼得伯伯之外，我们谁也不敢说自己身上有半分天使气了，」弗朗西斯说。
+「特蕾莎伯母，倘若天使身上不可能有那种品性，那恐怕除彼得伯伯之外，我们谁也不敢说自己身上有半分天使气了，」弗朗西斯说。
 
 「唉，唉，我们身为男人女人，能怎样康健就怎样康健，也就够了，」弗莱彻先生说，暗示某些比较不属可作之类。
 
@@ -4122,6 +4140,7 @@ Theresa laughed.
 “Oh, I see. There is the usual kind of contempt in that sentimental exaltation of women.”
 
 ===Chinese===
+
 「哦，这个，我看很可能根本不出了。也许我已经转到了您话里暗含的看法，」赫里克说。
 
 「哦，这个，我或许不该那么说话。我的看法又算得了什么？不过我承认，我当时确实觉得意外：您竟把时间用来写一本随便哪位女士都写得出的书。我不是说哪位女士写得出一部您的书。您不会把我没那个意思的话当成那个意思吧？」
@@ -4130,7 +4149,7 @@ Theresa laughed.
 
 「唉，巴斯登小姐，在这些事上守旧，我认罪。我生性愿意把女性安置在一个属于她们自己的层面上，而当她们把历来视为更宜于男子的事务揽到自己身上时，我便看作是从那层面下来了。这或许就导致我话里暗含她们做那些事做得不那么好。可我向您保证，我对她们绝无半点不敬，恰恰相反。」
 
-「哦，我明白了。那种对女性的滥情式抬高里，藏着的老一套的轻蔑。」
+「哦，我明白了。那种对女性的滥情式抬高里，藏着的是老一套的轻蔑。」
 
 ===Original===
 “Miss Basden, believe me, it never has been so with me,” said Francis, earnestly.
@@ -4540,7 +4559,8 @@ Mr. Burgess noted Miss Basden’s expression, and relapsed into peace.
 “I hope no one has seen me talking to my undergraduates,” said Bumpus.
 
 ===Chinese===
-「进到头来也许够大的什么，」特蕾莎说。
+
+「奔着最终也许对我们够得上分量的事物去呗，」特蕾莎说。
 
 「想来，不自杀的人实在都算英雄，」伯吉斯先生说。
 
@@ -4606,6 +4626,7 @@ Mr. Merry hastened after his wife, as if fearing to break his impression.
 “Well, I have not much to boast of,” said Herrick, sitting down by the fire. “Seventy years old, and nothing before me, and nothing behind to count! Why, I could almost envy Merry, for being only fifty, and wanting nothing more than he has.”
 
 ===Chinese===
+
 「是啊，巴斯登小姐，」梅里先生说。「虽说您也并不怎么需要冲刺。」
 
 「可这正好给您个机会敲打我一下，梅里先生，」伯吉斯先生说着，踱回屋里来。
@@ -4614,7 +4635,7 @@ Mr. Merry hastened after his wife, as if fearing to break his impression.
 
 梅里先生赶忙跟上妻子，仿佛怕打断了自己的余兴。
 
-「唉，我可没什么可夸口的，」赫里克说着，在炉边坐下。「七十岁了，身前无一物，身后无可数！唉，我几乎要羡慕梅里了，他才五十，得到的又不多想要一分。」
+「唉，我可没什么可夸口的，」赫里克说着，在炉边坐下。「七十岁了，身前无一物，身后无可数！唉，我几乎要羡慕梅里了，他才五十，除现有的之外别无所求。」
 
 ===Original===
 “You should not talk about ‘almost envying’ Mr. Merry, as if he belonged to people like that,” said Emily. “And I don’t know about his not wanting more than he has. I don’t think he wants that much. And fifty isn’t such a good age as all that. And not much to boast of! With seventy years of safe life behind you, when most people have the risk of having so much less! And all the life in front of you, that people of seventy always have!”

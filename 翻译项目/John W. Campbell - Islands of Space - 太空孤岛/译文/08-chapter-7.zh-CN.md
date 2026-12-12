@@ -36,7 +36,7 @@ For a moment more, Morey looked puzzled—then he was laughing as hard as Arcot.
 "If we'd shot at it, we would have really done ourselves in! The ray beam would go around and hit us from behind!"
 
 ===Chinese===
-"我们飞船的光回到了我们身边，这是因为包围我们的空间具有强烈的曲率。在正常空间中，一束光需要数亿年才能绕宇宙一圈回到起点。理论上，我们可以通过数千年前离开银河系并绕空间曲率走完全程的光线，拍摄到银河系远古时期的样子。"
+"我们飞船的光回到了我们身边，这是因为包围我们的空间具有强烈的曲率。在正常空间中，一束光需要数亿年才能绕宇宙一圈回到起点。理论上，我们可以通过数百万年前离开银河系并绕空间曲率走完全程的光线，拍摄到银河系远古时期的样子。"
 
 "但我们的空间曲率如此之大，光只需要不到一秒就能完成这趟旅程。它绕了我们这个小宇宙一圈，又回来了。"
 
@@ -97,28 +97,6 @@ Indeed, it was so thoroughly something to do that the six hours had almost elaps
 事实上，这件事做得太投入了，以至于六小时几乎过完了他们才意识到。很快，他们又回到了控制室，绑好安全带。
 
 ===Original===
-"Great idea," said Wade, "provided you can find room in that case."
-
-"I think we can. We won't need to add anything but a few tuning devices, really, and they don't take a whale of a lot of power."
-
-Arcot pointed out the places where they could be put; also, he replaced some of the old induction coils with one of his new storage cells and got far higher efficiency from the tubes.
-
-But principally, it was something to do.
-
-Indeed, it was so thoroughly something to do that the six hours had almost elapsed before they realized it. In a very short time, they returned again to the control room and strapped themselves in.
-
-===Chinese===
-"好主意，"韦德说，"只要你能在那个外壳里找到空间的话。"
-
-"我想可以。我们实际上只需要加几个调谐装置，它们不需要太大的功率。"
-
-阿科特指出了可以安装的位置；此外，他用一个新型储能电池替换了旧的感应线圈，大大提高了电子管的效率。
-
-但最主要的是，有事可做了。
-
-事实上，这件事做得太投入了，以至于六小时几乎过完了他们才意识到。很快，他们又回到了控制室，绑好安全带。
-
-===Original===
 Arcot reached toward the little red switch that controlled the titanic energies of the huge coil below and pulled it back a quarter of the way.
 
 "There go the ghosts!" he said. The images had quickly disappeared, seemingly leaping away from them at terrific speed as the space in which the ship was enclosed opened out more and more and the curvature decreased. They were further away from themselves!
@@ -152,7 +130,7 @@ Morey floated over to the cameras and began to take pictures.
 "Not enough to make any difference," Arcot contradicted. "We're moving away from it in a straight line, and that thing is three quintillion miles away. We're not moving fast enough to cause any measurable contraction in a time exposure. As for having a steady platform, this ship weighs a quarter of a million tons and is held by gyroscopes. We won't shake it."
 
 ===Chinese===
-透过光金属墙壁和漆黑空旷的太空，他们的视野如此清晰，以至于完全丧失了距离感。它更像是他们宇宙的微缩模型——一个漂浮在他们身后不远处的小东西，纹丝不动，散发着微弱的光芒，一种无热的照明，使黑暗观测室中的一切都微微发亮。那是三亿颗恒星在三十万亿亿英里外的光芒！它看起来很小，是因为没有任何东西可以与之比较。
+透过光金属墙壁和漆黑空旷的太空，他们的视野如此清晰，以至于完全丧失了距离感。它更像是他们宇宙的微缩模型——一个漂浮在他们身后不远处的小东西，纹丝不动，散发着微弱的光芒，一种无热的照明，使黑暗观测室中的一切都微微发亮。那是三亿颗恒星在三百亿亿英里外的光芒！它看起来很小，是因为没有任何东西可以与之比较。
 
 那漂浮的小光盘真是美得惊人。
 
@@ -160,7 +138,7 @@ Morey floated over to the cameras and began to take pictures.
 
 "我想给它拍张彩色照片，"几分钟后他说，"但这需要通过反射望远镜直接拍摄，还要长时间曝光。我做不到；飞船在移动。"
 
-"移动速度不足以产生任何影响，"阿科特反驳道。"我们正在直线远离它，而那东西在三十万亿亿英里外。我们的速度不够快，长时间曝光不会产生可测量的收缩。至于稳定的平台——这艘船重二十五万吨，由陀螺仪固定。我们不会摇晃它。"
+"移动速度不足以产生任何影响，"阿科特反驳道。"我们正在直线远离它，而那东西在三百亿亿英里外。我们的速度不够快，长时间曝光不会产生可测量的收缩。至于稳定的平台——这艘船重二十五万吨，由陀螺仪固定。我们不会摇晃它。"
 
 ===Original===
 While Morey took the time exposure, Arcot looked at the enlarged image in the telectroscope and tried to make angular measurements from the individual stars. This he found impossible. Although he could spot Betelgeuse and Antares because of their tremendous radiation, they were too close together for measurements; the angle subtended was too small.
@@ -192,7 +170,7 @@ The nebulae ahead were still invisible to the naked eye except as points, but th
 Arcot dived for the control room, while Morey shut off the telectroscope and put the latest photographs in the file.
 
 ===Chinese===
-前方的星云用肉眼仍然只是光点，但远程望远镜最终揭示出其中一个明显比其他的更近。它似乎是一个年轻的岛宇宙（Island Universe），因为在中心旋涡中仍有大片气体和尘埃云，恒星将从中诞生——一个巨大的气体云，延伸数十亿英里。
+前方的星云用肉眼仍然只是光点，但远程望远镜最终揭示出其中一个明显比其他的更近。它似乎是一个年轻的岛宇宙（Island Universe），因为在中心旋涡中仍有大片气体和尘埃云，恒星将从中诞生——一个巨大的气体云，延伸一千万亿英里。
 
 "我们朝那个飞去？"当莫里完成观测时，阿科特终于问道。
 
@@ -236,7 +214,7 @@ He had just begun his preparations in the kitchen when suddenly the *Ancient Mar
 ===Chinese===
 十小时后，阿科特完成了隐身装置在太空服中的安装，这让他很失望。他测试了一下，然后寻找其他事情做，同时韦德和莫里在为自己的太空服做最后的收尾工作。
 
-莫里下来了，韦德完成后（又花了十五分钟），他接替了值班。
+莫里下来了，韦德又花了十五分钟完成自己的安装后，便去轮休了。
 
 阿科特去了图书室，莫里在下面工作。富勒上来找事做，想到了一个绝妙的主意——准备一顿饭。
 
@@ -274,7 +252,7 @@ There was a sudden crash and a fuse went out below—a fuse made of a silver bar
 
 "**宇宙射线！**"阿科特大喊。"**高浓度！**"
 
-他猛拍开关，沉重的光金属（relux）屏蔽板瞬间覆盖了飞船的每一扇窗户。
+他猛拍开关，沉重的反光金属（relux）屏蔽板瞬间覆盖了飞船的每一扇窗户。
 
 突然一声巨响，下方一根保险丝烧断了——那是一根两英尺粗的银条保险丝！刹那间，燃烧的火花火焰腾起又熄灭。飞船疯狂地翻腾着，在包围它的巨大宇宙力量中剧烈摇晃——那是产生宇宙中最高能量形式的力量！
 

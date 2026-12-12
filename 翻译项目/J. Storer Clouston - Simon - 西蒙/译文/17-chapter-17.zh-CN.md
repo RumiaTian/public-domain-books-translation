@@ -340,7 +340,7 @@ Ned turned at the door and surveyed him with a cool and caustic eye.
 He was gone, and Simon Rattar was left frowning at the closed door behind him. The frown remained, but became now rather thoughtful than indignant. Then he sprang up and began to pace the floor, deliberately at first, and then more rapidly and with increasing agitation.
 
 ===Chinese===
-内德走到门口又回过身，用一双冷冷的、带着讥诮的眼睛把他打量了一番。
+内德走到门口又回过身，用冷冷的、带着讥诮的目光把他打量了一番。
 
 “这是空口说白话，”他说，“总得有点*动作*才成。”
 

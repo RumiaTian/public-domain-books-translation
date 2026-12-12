@@ -20,8 +20,7 @@ To
 
 			他生前最钟爱的作品**。
 
-## Part
-				I
+## Part I / 第一部
 
 ## Part I / 第一部
 
@@ -255,7 +254,7 @@ Montlice flung back his head and laughed again.
 
 “了不得，那你算个什么东西，黄口小儿？”
 
-“我有朝一日想做个男子汉，大人，就像您一样。”西蒙答道。“这便是我的志向，少爷，所以我来投您麾下，谋一份差事。”
+“我有朝一日想做个男子汉，大人，就像您一样。”西蒙答道。“这便是我的志向，老爷，所以我来投您麾下，谋一份差事。”
 
 蒙利斯仰头又是一阵大笑。
 
@@ -333,7 +332,7 @@ Montlice snapped his fingers, jeering.
 
 “瞧来确实如此。”大人说。“那么，你想求我什么？”
 
-“我愿替您执枪牵马，做您的侍从（squire），少爷。”
+“我愿替您执枪牵马，做您的扈从（squire），老爷。”
 
 蒙利斯弹着响指，出言讥嘲。
 
@@ -357,9 +356,9 @@ The thick brows drew closer together and a little colour stole into Simon’s ch
 
 “不成，不成。个头忒小。今年几岁？”
 
-“十四，少爷。”
+“十四，老爷。”
 
-“敢情还是个奶娃娃！回去吧，娃娃；我不缺侍从。”
+“敢情还是个奶娃娃！回去吧，娃娃；我不缺扈从。”
 
 ===Original===
 Simon stood still.
@@ -409,7 +408,7 @@ My lord pursed his full lips.
 
 西蒙半是不耐烦地一耸肩。
 
-“我给自己取名博瓦莱（Beauvallet），少爷。”
+“我给自己取名博瓦莱（Beauvallet），老爷。”
 
 大人抿起饱满的嘴唇。
 
@@ -453,7 +452,7 @@ Montlice sank back again.
 
 “她是谁？还在世么？”
 
-“故去四年了，少爷。她叫让娜（Jehanne），原是马尔瓦莱府上的人。这不打紧。”
+“故去四年了，老爷。她叫让娜（Jehanne），原是马尔瓦莱府上的人。这不打紧。”
 
 蒙利斯又靠回椅背。
 
@@ -509,7 +508,7 @@ Alan leaned carelessly against the table.
 ===Chinese===
 “他有胆气。说吧，娃娃，你娘故去之后，这几年你在哪儿？”
 
-“在她兄弟家里，少爷，一个樵夫。”
+“在她兄弟家里，老爷，一个樵夫。”
 
 “嗯，后来呢？”
 
@@ -549,7 +548,7 @@ My lord puffed out his cheeks.
 “Ay, so is it. Ye like the harder task, babe?”
 
 ===Chinese===
-“倒还看得过眼，少爷。只是您我也见过，二位的为人也都听人说起过。”
+“倒还看得过眼，老爷。只是您我也见过，二位的为人也都听人说起过。”
 
 “凭圣体起誓，我竟这么中你的意？”
 
@@ -601,7 +600,7 @@ Simon glanced up.
 
 西蒙抬眼一瞥。
 
-“我成个什么人物，全凭自己的手挣来，少爷。我不讨人恩典。”
+“我成个什么人物，全凭自己的手挣来，老爷。我不讨人恩典。”
 
 ===Original===
 “Then I like thee the better for it. Shalt be page to my son till I find thee fitter occupation. And that to spite Malvallet, look you. Art satisfied?”
@@ -657,7 +656,7 @@ Blows he received a-many, whenever my lord chanced to be in an ill-humour, which
 But it was seldom that Simon fell foul of his peers. His very calmness of temper compelled respect, and for that he was every inch a man, men liked him and were eager to call him friend. Friendship he never courted, caring nothing for man’s opinion of himself, nor seemed he to have an ounce of affection in him, save it were for Fulk of Montlice, or Alan, whom he regarded with a mixture of contempt and liking. His father he saw a-many times, but it is doubtful whether Geoffrey of Malvallet noticed him. Once indeed at Bedford in the court of law, whither Simon had gone in Fulk’s wake to settle a dispute over some land between Montlice and Malvallet, Geoffrey, glancing idly around, surprised an intent stare from his enemy’s page, who sat with his chin in his hand, calmly and keenly scrutinising him. Geoffrey looked him over haughtily, but when his eyes met Simon’s and encountered that strangely disconcerting gleam he turned his head away quickly, a tinge of colour in his cheeks. Simon continued to survey him, not from any wish to annoy, but simply because he was interested, and wished to see what manner of man was his sire. He was not ill-pleased with what he saw, but neither was he enthusiastic. Geoffrey was a tall man, and slim, fastidious in his dress and appointments, soft-spoken, and proud—so said Montlice—as Lucifer himself. His close-cropped hair was grizzled now, but his eyes were like Simon’s in colour, and as deep set. His eyebrows were too thick and straight, but his mouth was gentle and full-lipped, which Simon’s was not, and his brow was not so rugged. He had one son, Geoffrey, who was just two years older than Simon, and whom Simon had never seen.
 
 ===Chinese===
-不过西蒙难得与同辈起冲突。他那份沉静的性子本身就令人折服；又因为他是个不折不扣的男子汉，人们都喜欢他，争着与他交朋友。他从不刻意求人结交，全不在乎旁人如何看他；他身上似乎也掏不出一钱感情，除非是给了蒙利斯的富尔克，或是艾伦——对后者，他是既看不上、又喜欢。亲生父亲他见过许多回，只是马尔瓦莱的杰弗里（Geoffrey of Malvallet）注意没注意到他，就很难说了。确实有一回，在贝德福德（Bedford）的法庭上——西蒙随富尔克前去，为的是了结蒙利斯家与马尔瓦莱家之间的一桩土地争端——杰弗里百无聊赖地环顾四周，冷不防迎面撞上仇家侍童一记专注的凝视：那少年手托下巴，正不动声色、锐利入骨地打量他。杰弗里傲然地上下端详他，可目光一对上西蒙的眼睛，撞见那道说不出的、令人心慌的光，便匆匆扭过头去，面颊上浮起一丝薄红。西蒙仍自打量着他，并非存心冒犯，只是出于好奇，想看看生身父亲究竟是怎样一个人。眼中所见他不讨厌，却也谈不上热切。杰弗里斯挑高个儿，衣着器用无不讲究，说话轻声细气，而那份傲慢——蒙利斯家的人都这么说——直逼路西法本人。他剪得极短的头发已见花白，眼睛的颜色却同西蒙一般，凹陷得一样深。眉毛过浓过直，嘴却生得温和、唇形饱满——这便不像西蒙了——额头也没有西蒙那样嶙峋。他有一个儿子，也叫杰弗里，只比西蒙年长两岁，西蒙却从未见过。
+不过西蒙难得与同辈起冲突。他那份沉静的性子本身就令人折服；又因为他是个不折不扣的男子汉，人们都喜欢他，争着与他交朋友。他从不刻意求人结交，全不在乎旁人如何看他；他身上似乎也掏不出一钱感情，除非是给了蒙利斯的富尔克，或是艾伦——对后者，他是既看不上、又喜欢。亲生父亲他见过许多回，只是马尔瓦莱的杰弗里（Geoffrey of Malvallet）注意没注意到他，就很难说了。确实有一回，在贝德福德（Bedford）的法庭上——西蒙随富尔克前去，为的是了结蒙利斯家与马尔瓦莱家之间的一桩土地争端——杰弗里百无聊赖地环顾四周，冷不防迎面撞上仇家侍童一记专注的凝视：那少年手托下巴，正不动声色、锐利入骨地打量他。杰弗里傲然地上下端详他，可目光一对上西蒙的眼睛，撞见那道说不出的、令人心慌的光，便匆匆扭过头去，面颊上浮起一丝薄红。西蒙仍自打量着他，并非存心冒犯，只是出于好奇，想看看生身父亲究竟是怎样一个人。眼中所见他不讨厌，却也谈不上热切。杰弗里身材修长瘦削，衣着器用无不讲究，说话轻声细气，而那份傲慢——蒙利斯家的人都这么说——直逼路西法本人。他剪得极短的头发已见花白，眼睛的颜色却同西蒙一般，凹陷得一样深。眉毛过浓过直，嘴却生得温和、唇形饱满——这便不像西蒙了——额头也没有西蒙那样嶙峋。他有一个儿子，也叫杰弗里，只比西蒙年长两岁，西蒙却从未见过。
 
 ===Original===
 Between Alan and Simon positions were very soon reversed. It was Alan who gave devoted love and obedience; Simon received, and could return naught but a tolerant protection. They played together often, but in every sport Simon was an easy victor save when the game was of a gentle kind. At bowls and closh Alan could beat him, but when they played at balloon ball, Alan ruefully declared that he was no match for Simon, who played with his naked hand and struck the great leather ball with such deadly accuracy and strength that Alan was fain to dodge it instead of returning it. At archery he was even less skilled, and Simon watched his efforts to bend the bow with a contemptuous, rather amused air, which incensed young Alan so that he shot his arrow still more wide of the mark than ever. Simon tried to teach him the sport of the quarterstaff, and wielded his own staff moderately enough, in deference to Alan’s tender years. But Alan, although he was not lacking in courage, disliked such rude and rough play, and would not engage with Simon. He liked to go out chasing or hawking, and he showed an aptitude for pretty and quick swordplay. Tourneys were not so much to his taste, and rather than enter into any of these pastimes would he sit at home, strumming upon his harp and weaving fanciful songs to his many ladyloves. He would paint, too, and make poesies, for all the world like some troubadour of a century ago. With the ladies he was ever a favourite, and by the time he was fifteen he was forever paying court to some dame or another, greatly to Simon’s disgust.
@@ -1021,7 +1020,7 @@ When his seventeenth birthday came Simon was already a man in build and cool sag
 Fulk knew him for a soldier born, and a leader of men. If a disturbance arose in the Earl’s vast household it was Simon who quenched it when the fussy, incompetent Marshal had failed, and the Steward threatened in vain. The guards, inactive and fractious, would quarrel among themselves, and, heated by too much sack, come to blows and noisy, perilous fights. It needed but for Simon to come upon them with his soft tread and his cold composure to cause the brawlers to fall apart, great men though they were, and stand sheepishly before him, answering his crisp, stern questions with a meekness they did not show to John the Marshal. Boy as he was, Simon could reduce the most drunken roysterer to a state of penitent humility. He had but to use that upward glance of his and all insubordination was at an end. This he very soon discovered, and came to use the disconcerting look more than ever. There was something compelling in his appearance, an elusive air of rulership and haughtiness, and a suggestion of a hidden force that was invincible. Montlice recognised this as the Malvallet in him, and chuckled to himself, watching. He set Simon to rule his guards, and observed his ruthless methods with amusement. He would not throw the garment of his protection about his squire, wondering how he would maintain his position alone. Simon wanted no protection and found no difficulty in maintaining his position. At first, when he interfered in some quarrel, he met with insolence and threatened blows. That lasted for a very little time. Men found that insolence moved him to an icy anger that was to be dreaded, and if it came to blows there would be broken ribs, or dislocated jaws for those whom Simon’s fist struck. Therefore it swiftly ceased to come to blows. If it was a question of judgment or arbitration men found Simon relentlessly, mercilessly just, and because of this justice, no complaints of him were carried to my Lord Fulk.
 
 ===Chinese===
-富尔克知道，他天生是个军人，天生是个人物的统领。伯爵偌大的府邸里但凡起了纷争，等那位琐碎而无能的纠仪长（Marshal）束手无策、总管（Steward）喝止又是白费口舌之后，平息事端的总是西蒙。卫士们游手好闲、脾气暴躁，常起内讧，灌多了萨克酒（sack）便动了拳脚，闹出喧哗而凶险的斗殴。只消西蒙迈着无声的脚步、带着那份冷冷的镇定一露面，斗殴的人——个个都是有头脸的人物——便立时散开，讪讪地垂手立在他面前，用一种对纠仪长约翰（John the Marshal）都未曾有过的恭顺，回答他一句句干脆严厉的问话。虽是少年身量，西蒙却能叫最撒酒疯的闹事者乖乖服软，悔过认错。他只消抬眼那么一瞥，一切犯上作乱便戛然而止。这一点他很快便发现了，从此那道令人心慌的目光用得比先前更勤。他的仪表自有一种慑人的力量，一种说不清道不明的统治者的倨傲之气，还隐隐透着一股深藏不露、无坚不摧的劲头。蒙利斯认出，这是他骨子里的马尔瓦莱血性，便在一旁瞧着，自己暗暗发笑。他派西蒙去统辖卫士，饶有兴味地观看那些铁腕手段。他不肯把自己庇护的外袍披到扈从身上，倒要看看这小子单枪匹马如何立足。西蒙本就不稀罕庇护，立足也毫无难处。起初他上前排解纠纷，得到的回敬是傲慢无礼，还有人扬言动武。可这情形没持续多久。人们发现，对他的无礼只会激起一场叫人心生畏惧的冰怒；真要动起手来，挨了西蒙拳头的，不是断了几根肋骨，就是下巴脱了臼。于是，动手的事很快便绝了迹。若是断是非、评曲直，人们又发现西蒙公正得不留情面、近乎冷酷；也正因这份公正，从没有人到富尔克大人跟前告他的状。
+富尔克知道，他天生是个军人，天生是个人物的统领。伯爵偌大的府邸里但凡起了纷争，等那位琐碎而无能的军务官（Marshal）束手无策、总管（Steward）喝止又是白费口舌之后，平息事端的总是西蒙。卫士们游手好闲、脾气暴躁，常起内讧，灌多了萨克酒（sack）便动了拳脚，闹出喧哗而凶险的斗殴。只消西蒙迈着无声的脚步、带着那份冷冷的镇定一露面，斗殴的人——个个都是有头脸的人物——便立时散开，讪讪地垂手立在他面前，用一种对军务官约翰（John the Marshal）都未曾有过的恭顺，回答他一句句干脆严厉的问话。虽是少年身量，西蒙却能叫最撒酒疯的闹事者乖乖服软，悔过认错。他只消抬眼那么一瞥，一切犯上作乱便戛然而止。这一点他很快便发现了，从此那道令人心慌的目光用得比先前更勤。他的仪表自有一种慑人的力量，一种说不清道不明的统治者的倨傲之气，还隐隐透着一股深藏不露、无坚不摧的劲头。蒙利斯认出，这是他骨子里的马尔瓦莱血性，便在一旁瞧着，自己暗暗发笑。他派西蒙去统辖卫士，饶有兴味地观看那些铁腕手段。他不肯把自己庇护的外袍披到扈从身上，倒要看看这小子单枪匹马如何立足。西蒙本就不稀罕庇护，立足也毫无难处。起初他上前排解纠纷，得到的回敬是傲慢无礼，还有人扬言动武。可这情形没持续多久。人们发现，对他的无礼只会激起一场叫人心生畏惧的冰怒；真要动起手来，挨了西蒙拳头的，不是断了几根肋骨，就是下巴脱了臼。于是，动手的事很快便绝了迹。若是断是非、评曲直，人们又发现西蒙公正得不留情面、近乎冷酷；也正因这份公正，从没有人到富尔克大人跟前告他的状。
 
 ===Original===
 With all his harshness and cold demeanour Simon was liked and trusted. The grumblers dwindled in number, for Simon had short shrift for any such. His code was a queer one, and men found his advice puzzling. But when they had slowly unravelled his line of thought they found it good, and this because it was his own code.
@@ -1141,7 +1140,7 @@ Fulk wheeled about.
 
 ===Chinese===
 
-等他终于回来时，信使已经离去，富尔克正在吼着叫他的侍从。还没踏进城堡的门槛，他就听见老爷在大厅里吼自己的名字。他不慌不忙地走了进去，只见富尔克立在盘旋楼梯脚下，白喊了半天；艾伦（Alan）坐在空壁炉旁的一张大椅子里，一脸惶惑，还带着几分紧张。
+等他终于回来时，信使已经离去，富尔克正在吼着叫他的扈从。还没踏进城堡的门槛，他就听见老爷在大厅里吼自己的名字。他不慌不忙地走了进去，只见富尔克立在盘旋楼梯脚下，白喊了半天；艾伦（Alan）坐在空壁炉旁的一张大椅子里，一脸惶惑，还带着几分紧张。
 
 “老爷唤我？”西蒙说着，踏着石地走上前去。
 
@@ -1481,7 +1480,7 @@ Geoffrey had arrived not twenty-four hours before Montlice, leading his men in p
 
 三天后，富尔克带着人马离开蒙利斯，踏上奔赴什鲁斯伯里的艰苦征程。一路大多崎岖难行，到周末总算抵达该城，比国王本人早到一天——国王正兼程赶去，要把自己的大军横插在扑来的霍茨波与亲王之间。
 
-行军途中，富尔克零零星星折了些人手，伤亡却不大，于是他破天荒来了句通达之论：软骨头若都在到什鲁斯伯里之前掉队，反倒再好不过。真刀真枪干起来之后，他那股烦躁劲儿去得无影无踪，脾气出奇地好，鼓舞士气时又有耐心，连西蒙都吃了一惊。他的豪兴极有感染力；那个令人疲竭的星期结束时，停在什鲁斯伯里城门前的，是一支士气轻盈的小小军队。他们受到盛大的欢迎，营盘安置得妥妥帖帖；进城不到一个钟头，威尔士亲王便遣人来请老爷即刻觐见。于是富尔克只带侍从一人出门，火速赶往亨利的宫廷。就在那里，趁富尔克尚未从觐见中出来，西蒙头一回遇见了他同父异母的兄长——马尔瓦莱的杰弗里（Geoffrey）。
+行军途中，富尔克零零星星折了些人手，伤亡却不大，于是他破天荒来了句通达之论：软骨头若都在到什鲁斯伯里之前掉队，反倒再好不过。真刀真枪干起来之后，他那股烦躁劲儿去得无影无踪，脾气出奇地好，鼓舞士气时又有耐心，连西蒙都吃了一惊。他的豪兴极有感染力；那个令人疲竭的星期结束时，停在什鲁斯伯里城门前的，是一支士气轻盈的小小军队。他们受到盛大的欢迎，营盘安置得妥妥帖帖；进城不到一个钟头，威尔士亲王便遣人来请老爷即刻觐见。于是富尔克只带扈从一人出门，火速赶往亨利的宫廷。就在那里，趁富尔克尚未从觐见中出来，西蒙头一回遇见了他同父异母的兄长——马尔瓦莱的杰弗里（Geoffrey）。
 
 杰弗里比蒙利斯的人早到不足二十四小时；父亲抱病在家，由他代领人马。西蒙一眼便认出了他——那副相貌同马尔瓦莱老爷实在太像了。
 
@@ -1561,7 +1560,7 @@ Simon turned his head.
 
 “那好，请你别再挡我的道，”马尔瓦莱答道。“我可不是孱弱之辈，先警告你一声。”他大步走开，留下西蒙望着他的背影，眼里闪着一丝奇怪的光，倒并非不怀善意。
 
-随后富尔克出来了，兴致好得少见，带着侍从回营——这回他让西蒙并辔而行，而不是落后几步跟着。
+随后富尔克出来了，兴致好得少见，带着扈从回营——这回他让西蒙并辔而行，而不是落后几步跟着。
 
 “凭我的忠信起誓，西蒙，”他劲头十足地说，“那孩子是个男子汉，有男子汉的头脑和胆魄！”
 
@@ -1661,8 +1660,6 @@ Fulk laughed.
 
 “看着像条汉子。”西蒙答道。随后他重又归于沉默，直到回到住处都不曾再开口。
 
----
-
 ===Original===
 
 A little after noon on the following day Simon sallied forth from his quarters and went afoot through the packed town towards the battlements. The streets were thronged with soldiers, both of high estate and low, so that Simon’s progress was necessarily slow. But at length he came to the battlements, on the east side of Shrewsbury, and entered into conversation with some of the men-at-arms stationed there. He was permitted, presently, to mount the battlements, and stood behind the parapet, looking out across the country. The breeze stirred his fair hair, and whipped his surcoat about his legs. He leaned his hands on the low wall; closely scanning the surrounding country. Thus he stood, motionless, until an officer came up to him.
@@ -1731,7 +1728,7 @@ Simon’s gaze did not waver.
 
 那人向前探身，又抬手遮起眼睛。
 
-“什么也没有，”他不安地说。“你有把握吗，侍从大人？”
+“什么也没有，”他不安地说。“你有把握吗，扈从大人？”
 
 西蒙的目光纹丝不移。
 
@@ -1887,7 +1884,7 @@ Fulk summoned his squire to him, and made all haste to the court, which they fou
 
 次日清晨他们刚刚起身，老爷的侍童便飞奔进来报信：珀西已现身城下，一望见王旗便收兵退去——有人说退向一处，有人说退向另一处。
 
-富尔克唤来侍从，火速赶往宫廷，只见里面挤满了各路将校。国王又召开了一次会议。富尔克终于回到西蒙身边时，双目燃着求战的渴望，嘴角挂着严峻的笑。
+富尔克唤来扈从，火速赶往宫廷，只见里面挤满了各路将校。国王又召开了一次会议。富尔克终于回到西蒙身边时，双目燃着求战的渴望，嘴角挂着严峻的笑。
 
 “我们要开出去迎战了，感谢上帝！”他对西蒙说。“格伦道尔没有来，国王要拿他的实力同珀西见个高下。斯塔福德（Stafford）统领前锋，国王亲领右翼，亲王领左翼。我们随亲王行动。马尔瓦莱也一道。马尔瓦莱是亲王的朋友，”他补了一句，“我先前不知道。西蒙，他的相貌真像你。”
 
@@ -1915,7 +1912,7 @@ There was a long, long wait, during which the horses stamped and fidgeted restle
 
 西蒙冷静地审视着地形，微微皱眉。山脚下有一片池塘，塘前长着一畦畦茂密的豌豆。叛军便藏在这重重障碍之后。
 
-一等就是很久很久。战马不停地刨蹄子、烦躁地扭动，士兵们交头接耳。随后王军阵中派出一名传令官，去同珀西谈判。又是一阵等待，传令官回来了，身后跟着一个全身披挂的人，骑着一匹骏马，侍从跟在马后。
+一等就是很久很久。战马不停地刨蹄子、烦躁地扭动，士兵们交头接耳。随后王军阵中派出一名传令官，去同珀西谈判。又是一阵等待，传令官回来了，身后跟着一个全身披挂的人，骑着一匹骏马，扈从跟在马后。
 
 “伍斯特，”富尔克说。“这么说，我们是要和谈了？”
 
@@ -2263,7 +2260,7 @@ Simon turned his head.
 
 “名分会由我自己挣来。我母亲自己选定了她的路，她若过得不幸福，至少我从未听闻。她已不在人世。这一切都算不得什么。”
 
-“你真是我见过最怪的少年！”马尔瓦莱嚷道。“这么说，你是蒙利斯的侍从？”
+“你真是我见过最怪的少年！”马尔瓦莱嚷道。“这么说，你是蒙利斯的扈从？”
 
 “是。总有一天，除了国王，我不会认任何人为主上；但眼下我效忠于蒙利斯。不知他此刻在不在此地，还是阵亡了？”他警觉地环顾四周，但暮色渐浓，望不见他的老爷，也认不出蒙利斯的人马。
 
@@ -2471,7 +2468,7 @@ Fulk growled.
 
 富尔克低吼一声。
 
-“小伤，小伤——嘿，你这笨手笨脚的蠢货，给我当心些！”医士一碰着他，他就吼了起来，“我瞧见你和马尔瓦莱（Malvallet）对上了，西蒙。是哪儿来的疯劲？”
+“小伤，小伤——嘿，你这笨手笨脚的蠢货，给我当心些！”医士一碰着他，他就吼了起来，“我瞧见你守在马尔瓦莱（Malvallet）身旁，西蒙。是哪儿来的疯劲？”
 
 “没有疯劲。”西蒙简短地说。他用没戴铁手套的那只手解下头盔，往桌上一扔。“大人，您何时离开战场的？”
 
@@ -2666,8 +2663,6 @@ Simon looked at him thoughtfully.
 西蒙若有所思地看着他。
 
 “并非如此。不过有一点，算我欠你的：只要我还住在你的屋檐下，我就不会称马尔瓦莱为朋友。”
-
----
 
 ===Original===
 They left Shrewsbury with the King, two days later, and went south with him until they had to branch off to reach Cambridge. Fulk’s losses had been few, and in place of Vincent was Simon, who proved himself to be so thoroughly equal to his task that Fulk remarked that Vincent’s death was more of a blessing than a curse.
@@ -3590,7 +3585,7 @@ The footsteps grew louder, and Roger came racing round the bend to his master’
 
 脚步声愈来愈响，罗杰转过弯道飞奔而来救主。他看清眼前的光景，蓦地顿住，怔怔地望着西蒙。
 
-“去把我鞍袋里的绳索取来，”西蒙镇定地吩咐，“快去，对谁也不许吐露半个字。”
+“去把你鞍袋里的绳索取来，”西蒙镇定地吩咐，“快去，对谁也不许吐露半个字。”
 
 ===Original===
 With another astonished glance at the weeping girl, Roger turned and ran back through the wood. When he reappeared it was with a coil of stout rope which was one of the things that Simon always carried with him in case he should come upon robbers on the road. He went with it to Simon, and between them they trussed the swearing, groaning man, deftly and securely.
@@ -3618,7 +3613,7 @@ Without the faintest hesitation Simon slit open one and spread out the crackling
 ===Chinese===
 西蒙全不理会，从囊中取出三四个纸包。每一包都封着火漆，他端详那印玺，双眼眯成两道细缝，朝脚下那人投去洞穿的一瞥。因为那印玺分明是已故国王理查二世（Richard the Second）的玺印——格伦道尔（Glyndourdy）正是为他而战，霍茨波也为之殒命。头一个纸包写给一位男爵，此人住在离蒙利斯不足十英里处，西蒙与他相熟。其余几包皆写给居于诺福克（Norfolk）或剑桥（Cambridge）一带的贵族。
 
-西蒙毫不犹豫，裁开其中一封，抖开簌簌作响的信笺。信写得体面堂皇，向克劳堡男爵（Baron of Crowburg）大人——蒙上帝恩宠的理查王的忠贞臣工——郑重担保：尽管篡位者亨利·博林布鲁克（Henry Bolingbroke），即所谓英格兰的亨利四世，散布国王薨逝的谎言，理查王实则尚在人间，新近遁入苏格兰（Scotland），不日即将现身，届时召天下忠义之士齐聚麾下，废黜恶魔博林布鲁克及其子蒙茅斯的亨利。凡此种种，写信人皆可作证，因他亲眼见过那位蒙福的国王，并与之亲口交谈——论知遇圣颜，谁又胜得过他？先王御宇之时，他正是寝宫侍臣（gentleman of the bedchamber）。大人若对这一真相仍存疑虑，只消细察这羊皮纸上的玺印，定能认出那正是理查国王的御玺。此类言语尚有许多，信末署名“塞尔”（Serle），落款日期在一个月前。署名之下另有一行涂鸦，西蒙细看，认出写的是“Richard R.”。
+西蒙毫不犹豫，裁开其中一封，抖开簌簌作响的信笺。信写得体面堂皇，向克劳堡男爵（Baron of Crowburg）大人——蒙上帝恩宠的理查王的忠贞臣工——郑重担保：尽管篡位者亨利·博林布鲁克（Henry Bolingbroke），即所谓英格兰的亨利四世，散布国王薨逝的谎言，理查王实则尚在人间，新近遁入苏格兰（Scotland），不日即将现身，届时召天下忠义之士齐聚麾下，废黜恶魔博林布鲁克及其子蒙茅斯的亨利。凡此种种，写信人皆可作证，因他亲眼见过那位蒙福的国王，并与之亲口交谈——论知遇圣颜，谁又胜得过他？先王御宇之时，他正是寝宫侍臣（gentleman of the bedchamber）。大人若对这一真相仍存疑虑，只消细察这羊皮纸上的玺印，定能认出那正是理查国王的御玺。此类言语尚有许多，信末署名“塞尔”（Serle），落款日期在一个月前。署名之下另有一行涂鸦，西蒙细看，认出写的是“理查王”（Richard R.）。
 
 ===Original===
 He folded the letter carefully, and together with the others put it back into the pouch, tucking the whole away into his own tunic. In his journeyings here and there some faint rumours had come to his ears of the late King’s being still alive, in Scotland, with a great force of French and Scots waiting to cross the border. He had paid no attention to the tale, thinking it but a fantastic belief of the common folk, but this letter warned him that there was more in it than that. He realised that he had surprised a pretty plot, and his eyes kindled a little at the knowledge. He turned and beckoned to Roger, who was trying to comfort the girl.
@@ -4756,7 +4751,7 @@ When Simon told Charles of Granmere what had befallen him, Granmere clapped him 
 
 “这个嘛，我自信还配得上这个称呼。”格雷曼说。
 
-“哦，配得上，”西蒙答道。“你，还有我同母异父的哥哥、马尔瓦莱的杰弗里（Geoffrey of Malvallet），还有蒙利斯大人。艾伦（Alan）也算一个吧，虽然他更情愿做我的奴仆。”
+“哦，配得上，”西蒙答道。“你，还有我同父异母的哥哥、马尔瓦莱的杰弗里（Geoffrey of Malvallet），还有蒙利斯大人。艾伦（Alan）也算一个吧，虽然他更情愿做我的奴仆。”
 
 “你的朋友不多。”格雷曼评道。
 
@@ -4776,7 +4771,7 @@ When Simon told Charles of Granmere what had befallen him, Granmere clapped him 
 
 “富尔克大人和我相安无事地同处了三年有余。我们两人之间若没有情谊，断不能如此。”
 
-“我看那可算不得情谊！”格雷曼说着笑了起来。“你这平步青云，他准有一番话说？”
+“可不是嘛，断不能如此！”格雷曼说着笑了起来。“你这平步青云，他准有一番话说？”
 
 ===Original===
 “He is like to say much,” Simon answered placidly. “He knows that I go mine own road.”
@@ -4840,7 +4835,7 @@ They arrived at the drawbridge and went over, saluted by some half-dozen men-at-
 Fulk came roaring.
 
 ===Chinese===
-一行人来到吊桥前，过桥而入，五六名持械卫士齐齐向他们敬礼，个个都向西蒙道了欢迎。他们就这样一路骑到城堡门前，在那里下马。一个小厮从楼上的窗口望见他们，登时把消息嚷了出去。艾伦（Alan）一阵风似的冲了出来，富尔克（Fulk）一瘸一拐地跟在后面。
+一行人来到吊桥前，过桥而入，五六名甲士齐齐向他们敬礼，个个都向西蒙道了欢迎。他们就这样一路骑到城堡门前，在那里下马。一个小厮从楼上的窗口望见他们，登时把消息嚷了出去。艾伦（Alan）一阵风似的冲了出来，富尔克（Fulk）一瘸一拐地跟在后面。
 
 “西蒙，西蒙，你还活着，平平安安！啊，感谢上帝！我们都不知道该怎么想才好！西蒙，我敢发誓，你长个儿了！”艾伦一头扑向西蒙，却被他轻轻拨开——西蒙举步向前，先去迎大人。
 
@@ -5188,8 +5183,6 @@ Fulk collected himself with an effort. He rolled out a huge oath, which seemed s
 
 “我不否认，他气过我不止一回两回，可谁斗得过一块冰？好了，好了，都进去用晚饭！今天于我，是一半欢喜一半愁的日子。”他撑起身子，重重地倚着西蒙的肩，领头走进居室，晚饭已在那里摆好了。
 
----
-
 ===Original===
 They rode out next day, Fulk and Granmere, Alan and Simon, to survey Simon’s lands. Not even Fulk’s swollen foot would induce him to remain behind. He was assisted into the saddle, groaning and cursing, by three of his varlets, and rode abreast with his cousin, while Alan and Simon fell in behind.
 
@@ -5294,7 +5287,7 @@ Then as they passed a group of loiterers on the road:
 
 “一个不带，大人，只带我那扈从罗杰，还有我的小侍童阿诺德（Arnold）。而且这也得您点头才成。”
 
-“两个成天魂牵梦萦只想跟着你的人，留在我这儿顶什么用，”富尔克哼道。“那你就把马尔科姆（Malcolm）也带去当扈从，好歹让罗杰有个争宠的对手。你可真精明，连我的持械卫士都不要？蒙利斯的人里挑一个做你的纠仪长（Marshal），不肯么？”
+“两个成天魂牵梦萦只想跟着你的人，留在我这儿顶什么用，”富尔克哼道。“那你就把马尔科姆（Malcolm）也带去当扈从，好歹让罗杰有个争宠的对手。你可真精明，连我的甲士都不要？蒙利斯的人里挑一个做你的纠仪长（Marshal），不肯么？”
 
 ===Original===
 “Nay, I will bring no strangers into Beauvallet. For the nonce I will make shift without a Marshal, but when I do better know my men, then will I promote some of them to rule under me.”
@@ -6258,7 +6251,7 @@ Within the castle all was quiet. Master Hubert had departed, wailing, and the ne
 
 他下令操练箭术，引来一片反感，一些被迫加入这桩营生的农夫大声嘀咕，说西蒙要把他们使唤得脱层皮。可等他亲自背着那张大弓来同他们一起射，众人便停了哀叹，转而叹服他的箭艺。待他宣布，谁的箭射得比他远，便赏谁一块封地，竞争顿时白热化；一天又一天，农奴们搭箭在弦，练得几乎能同正经弓箭手一较高下了。
 
-城堡之内一片安宁。休伯特老爷（Hubert）哀叹着离去，新总管悄然补位。活计充足，饭食丰盛，麦酒或葡萄酒各有一份像样的定量，闲暇时还有游艺消遣。不过短短时日，博瓦莱的人便在新规矩底下安顿下来，心满意足。
+城堡之内一片安宁。休伯特老爷（Hubert）哀叹着离去，新总管悄然补位。活计充足，饭食丰盛，麦酒或萨克酒各有一份像样的定量，闲暇时还有游艺消遣。不过短短时日，博瓦莱的人便在新规矩底下安顿下来，心满意足。
 
 ===Original===
 
@@ -6640,8 +6633,6 @@ Fulk grunted, but he knew Simon too well to argue any further.
 
 “等到那一天，我会告诉你。”西蒙许诺。
 
----
-
 ===Original===
 
 Alan remained at Beauvallet a week, and Simon was rather glad of his companionship. He organised a chase for Alan’s amusement, and hired mummers from a neighbouring town. But Alan was quite content to dispense with these forms of entertainment, and to please Simon he went with him to practise archery. When he came away from this tedious sport, he shot Simon a sidelong glance. Simon was aware of it, without seeing it.
@@ -6702,8 +6693,6 @@ Alan remained at Beauvallet a week, and Simon was rather glad of his companionsh
 
 “有饥饿。”西蒙说，就此结束了这场谈话。
 
----
-
 ===Original===
 
 When Alan had returned to Montlice, Simon set about reforming his men-at-arms, and archers, with so much success that within the space of six months he had a very fair army at his beck and call, composed of peasants’ sons, and some wandering soldiers. Walter of Santoy proved himself an admirable captain, so that Simon relaxed some of his vigilance, and turned his attention to the cultivation of his land. In Gountray he had full confidence, and Maurice would have worked himself to death to please his lord.
@@ -6714,7 +6703,7 @@ When word was brought of his coming, Simon went swiftly out to meet him, and kne
 
 ===Chinese===
 
-艾伦回到蒙利斯之后，西蒙着手整训他的甲士和弓箭手，成效卓著：不出六个月，一支颇为可观的军队已能随传随到，成员尽是农家子弟，外加一些漂泊四方的散兵。
+艾伦回到蒙利斯之后，西蒙着手整训他的甲士和弓箭手，成效卓著：不出六个月，一支颇为可观的军队已能随传随到，成员尽是农家子弟，外加一些漂泊四方的散兵。桑托伊的沃尔特证明自己是个极其出色的统领，西蒙便得以稍卸警惕，将精力转到封地农事的治理上。他对冈特雷深信不疑，而莫里斯为了让领主满意，纵使竭尽心力也心甘情愿。
 
 就这样，一年平静地流转过去，新年来临。此时西蒙已开始环顾四方，寻觅新的功业；一个阴湿的清晨，他的父亲马尔瓦莱的杰弗里（Geoffrey of Malvallet）前来拜访。
 
@@ -6827,8 +6816,6 @@ Simon seemed to consider. His eyes wandered to the window and stared out across 
 西蒙似在思量。他的目光游移到窗前，越过静谧的田野凝望出去，而后收回来望向他的父亲，微微一笑。
 
 “多半是要去的，大人。”他说。
-
----
 
 ===Original===
 
@@ -7108,8 +7095,6 @@ Simon brought his fist down upon the table between them.
 
 “我免不得弄疼了他，可他一滴眼泪也没掉。”
 
----
-
 ===Original===
 He rode to Malvallet a week later, and was royally entertained by his father. When he had gone again, Malvallet turned to his son Geoffrey who still remained at home.
 
@@ -7182,8 +7167,7 @@ Geoffrey laughed.
 
 “难——说啊。”马尔瓦莱又说了一遍。
 
-## Part
-				II
+## Part II / 第二部
 
 ## Part II / 第二部
 
@@ -7281,15 +7265,11 @@ Henry followed his look, echoed his laugh.
 
 “瞧我身边这一班人马！”他说。“我的武人，我的骑士，我的诗人。”
 
----
-
 ===Original===
 And as such they were known, close friends all three, and each one unlike the other. Clarence once named them Iron, Flame, and Silver, and marvelled at their friendship, but the King’s name for them was more apt. Simon was all a soldier, dauntless and cool, born to rule and to lead; Geoffrey, the Knight, had a hot courage, a courtier’s tongue, and an impetuous spirit; Alan, the Poet, was a dreamer, unfit for wars, yet partaking in them much as some troubador of a hundred years before, born to love, perhaps not greatly, but often and sweetly. He followed where Simon led, but Geoffrey would sometimes leap ahead with characteristic blindness, only to be dragged back by Simon’s inflexible will. They had been together now, this ill-assorted trio, for many years. Geoffrey and Alan had watched Simon’s gradual conquest of his lands with amused yet admiring eyes; they saw him rise to fame without feeling a spark of jealousy stir within them; they looked on Simon as master, but they thought him a child in everything that had to do with the heart. Time and again had they watched him with some fair lady, breathlessly waiting to observe a change in him. Each time disappointment came, for although he had met the greatest and most lovely ladies of the time not one of them had ever stirred the sleeping passion within him. He was not, as some strong men, timid of the gentler sex; in a maiden’s presence his tongue did not stumble, nor did his tanned cheeks flush. It was simply that he had no room for women in his life, and no liking for them in his heart.
 
 ===Chinese===
 他们就以这样的名号为人所知：三人交情亲密，性情却各不相同。克拉伦斯曾给他们起名叫‘铁’、‘焰’、‘银’，惊叹于他们的友谊；不过国王给他们起的名号更贴切。西蒙是纯粹的武人，无畏而冷静，天生就该统御、就该领兵；杰弗里——那位骑士——勇气炽烈，一条舌头是朝臣的舌头，一副性子是奔涌的性子；艾伦——那位诗人——是个梦想家，本不适合征战，却照样深深参战其中，活脱脱是一百年前的行吟诗人再世：天生为爱而生，或许爱得算不得深，却爱得殷勤，也爱得甜蜜。西蒙指向哪里，他便跟到哪里；杰弗里却常常带着他那一贯的莽撞一头抢到前头，末了还得被西蒙不可动摇的意志拖拽回来。这个不甚般配的三人组合，至今已相伴多年。杰弗里和艾伦饶有兴味而又满怀钦佩，眼看着西蒙一步步征服他自己的领地；眼看着他声名鹊起，心里却不起半星妒意；他们奉西蒙为主上，却也认定：但凡沾着心的事，他就是个孩子。多少回，他们屏息静气地盯着他陪伴某位贵妇人，等着瞧他在她面前生出一丝变化。每一回都以失望告终——虽则他见过当世最尊贵、最美丽的夫人小姐，却没有一个搅动过他心中那份沉睡的激情。他不像某些刚强的男儿那样畏惧女流；在少女面前，他的舌头不会打绊，晒黑的面颊也不会泛红。只可惜他的人生里没有留给女子的位置，他的心里也没有存下对她们的喜爱。
-
----
 
 ===Original===
 Cedric, the squire, plucked a blade of grass and began to suck it meditatively. His eyes were upon Simon’s broad shoulders, and he was wondering if his would ever match them in breadth or straightness. He sighed a little, for he was a slim youth, not square-set as was his lord, and without the iron muscle that had been Simon’s long before he had attained Cedric’s age. His eyes travelled down Simon’s tapering flanks, to the arched, spurred feet, and then up again to that stern, rugged face. He had not been told why they had tramped out of Alençon this afternoon, and he knew better than to ask, privileged though he was. He had followed Simon to this hill, silent all the way, for Simon was deep in thought. Cedric guessed that he was puzzling over some weighty problem, by the frown on his brow, and the grimness about his mouth. They had been stationary upon this hill for a long time now, and Cedric rather wished that his lord would say or do something to relieve the tedium, instead of gazing far away at the distant horizon.
@@ -8307,8 +8287,6 @@ Geoffrey nodded again and went out. Simon’s secretary entered from the inner t
 
 “好。等你备妥了，我再来看你，小子。”艾伦回头一笑，踱着步子回自己的营帐去了。
 
----
-
 ===Original===
 The night was very still and calm, the silence broken only within the camp where men moved stealthily about in preparation. The palisade had been undermined so that it would fall as soon as the supports were withdrawn. Away to the left Huntingdon was moving, with less stealth and more noise.
 
@@ -8575,9 +8553,9 @@ At last came Walter of Santoy, in green-and-russet, Beauvallet colours, riding a
 
 艾伦飞快地回头一瞥，兴冲冲地挥了挥剑，示意听见了；随即沿大街疾驰而去，直奔法军聚拢之处——他们已在那儿摆开了死守自家街巷的架势。
 
-西蒙默默看着他的士兵们从门洞奔涌而入，长矛放平，千百只脚踏地，齐整如一人。望着他们明亮的铠甲和严整的军容，他眼中精光一闪。他们的攻势里没有半点乱象；来得分迅疾而有序，个个都是好汉，装备精良。
+西蒙默默看着他的士兵们从门洞奔涌而入，长矛放平，千百只脚踏地，齐整如一人。望着他们明亮的铠甲和严整的军容，他眼中精光一闪。他们的攻势里没有半点乱象；来得迅疾而有序，个个都是好汉，装备精良。
 
-桑托伊的沃尔特终于到了，一身绿褐二色——那是博瓦莱的旗色——领着后卫队驰来，随行的甲士约有二十五骑。他们在城内勒马，听桑托伊一声令下，迅速散开守住吊桥。其中十一骑驰到西蒙立处，行礼，下马，牵定坐骑，候着随西蒙先入城的那班人马。一切如机械般运转，没有半点慌乱。
+桑托伊的沃尔特终于到了，一身绿褐二色——那是博瓦莱的旗色——领着后卫队驰来，随行的甲士约有三十骑。他们在城内勒马，听桑托伊一声令下，迅速散开守住吊桥。其中十一骑驰到西蒙立处，行礼，下马，牵定坐骑，候着随西蒙先入城的那班人马。一切如机械般运转，没有半点慌乱。
 
 ===Original===
 Then at last Simon moved. He turned, and called up the stairs of the gate-tower.
@@ -9105,7 +9083,7 @@ Simon shot him that rapier-glance, and despite his effrontery, the Frenchman inv
 
 法国人笑了。
 
-“哦——？”他优雅地举起玫瑰。“一个人对——姑且算他五十人？”
+“哦——？”他优雅地举起玫瑰。“一个人对——姑且算他一百人？”
 
 西蒙剑锋似的一眼射向他。任他脸皮再厚，法国人也不由自主地退了半步。
 
@@ -9249,9 +9227,9 @@ Simon looked down into the proud face that defied him so bravely.
 “Those six children, madame, my captain holds in safe custody,” he said. “Ye shall see them die.”
 
 ===Chinese===
-伯爵夫人僵坐不动，一双黑眸毫不退让地迎住西蒙。
+伯爵夫人僵坐不动，一双黑眸毫不退让地迎住西蒙。骑士手里的玫瑰落了地。他脸色灰败，说话的声音都发了虚。
 
-骑士手里的玫瑰落了地。他脸色灰败，说话的声音都发了虚。
+“英国老爷，英国老爷！哪有对贵妇动粗的道理。”
 
 “可母夜叉是要烧死的，”西蒙厉声道，“找不着毫发无伤的艾伦爵士，我就烧了这亚马逊悍女。”
 
@@ -9583,7 +9561,7 @@ Out came Malvallet, armour-clad but bareheaded, his dark eyes eager.
 
 ===Chinese===
 
-西蒙（Simon）策马穿过贝雷米（Belrémy）的街道，两旁尽是张目围观的市民与举手行礼的甲士；他身侧并辔而行的是一位蒙纱着氅的夫人，骑一匹白色驯马，端端正正立在鞍上。埃德蒙（Edmund）殿后，陪着另一位夫人，同样蒙着面纱，自始至终一言不发。一行人缓辔徐行，来到审判厅，在那里下了马。
+西蒙（Simon）策马穿过贝雷米（Belrémy）的街道，两旁尽是张目围观的市民与举手行礼的甲士；他身侧并辔而行的是一位蒙纱着氅的夫人，骑一匹白色驯马，端端正正坐在鞍上。埃德蒙（Edmund）殿后，陪着另一位夫人，同样蒙着面纱，自始至终一言不发。一行人缓辔徐行，来到审判厅，在那里下了马。
 
 马尔瓦莱（Malvallet）迎了出来，一身铠甲却未戴盔，一双黑眼睛热切得很。
 
@@ -10173,7 +10151,7 @@ Jeanne sat back on her heels, staring meditatively into the fire.
 
 “对孩子温柔？他不是扬言要杀那些孩子么！”
 
-“杰弗里爵士告诉我，不是的。他是西蒙大人同母异父的哥哥，他说，谁若苛待孩子，西蒙大人决不轻饶那人。”
+“杰弗里爵士告诉我，不是的。他是西蒙大人同父异母的哥哥，他说，谁若苛待孩子，西蒙大人决不轻饶那人。”
 
 “撒谎，撒谎！我告诉你，他残忍！残忍！”
 
@@ -11269,7 +11247,7 @@ The Lady Margaret sat with some of her ladies in her audience-chamber. A dark-ey
 
 玛格丽特夫人带着几名女官坐在觐见厅里。一个黑眼睛的小侍童坐在她脚边弹着小竖琴，让娜（Jeanne）坐在她身旁。玛格丽特闲适地向后倚着，衬着覆椅的毛皮，端的是一段华贵的身姿。屋子另一头立着几位绅士，正在交谈；弗勒里瓦尔骑士（the Chevalier de Fleurival）俯在表姐的椅背后，不时凑到她耳边低语。他打趣的话她全不在意，只是不时烦躁地一耸肩，蹙起眉头。
 
-“今天觉得冷么，亲爱的表姐。”骑士低声说。
+“你今天可真冷淡啊，亲爱的表姐。”骑士低声说。
 
 “我可没变，维克托（Victor）。”她没好气地答道。“你让我厌烦。”
 
@@ -11663,7 +11641,7 @@ Margaret pulled off her cap, revealing the dark braids bound round and round her
 
 玛格丽特低头端详一番，还蹦了个跳步。
 
-“我方才怎么说来着，这腿匀称不匀称？瞧我这小腿肚多俊！鞋子得塞点东西才合脚，此外便十全十美了。高领子正好遮住我的脖颈，这也好。依你们看，把头发剪了，是不是更稳妥？”
+“我方才怎么说来着，这腿匀称不匀称？瞧我这小腿肚多俊！鞋子得塞点东西才合脚，此外便十全十美了。高领子正好遮住我的脖颈，这也好。依你看，把头发剪了，是不是更稳妥？”
 
 “不行！”让娜倒抽一口气。“一千个不行！”
 
@@ -11909,7 +11887,7 @@ The Lady Margaret tramped blithely along the high road, a knapsack slung over he
 
 玛格丽特夫人（the Lady Margaret）兴冲冲地在大路上大步赶路，肩上挎着行囊，手里拄着一根手杖。让娜小姐（Mademoiselle Jeanne）在旁边步履沉重，又累又慌。她头上包着方巾，遮住鬈发，身上裹着斗篷。她也拄着一根手杖，只是玛格丽特夫人挥杖阔步、走得虎虎有劲，让娜的小脚却时时绊在石头上，整个身子都压在手杖上。
 
-“妹妹，”玛格丽特夫人说，“你猜咱们走了多少里格了？”
+“姐姐，”玛格丽特夫人说，“你猜咱们走了多少里格了？”
 
 “一百里格。”让娜深有感触地答道。
 
@@ -12139,7 +12117,7 @@ Presently the door was opened, and the landlord faced them, clad in a soiled lea
 
 不多时门开了，店主人出现在她们面前，一身污渍斑斑的皮紧身衣。
 
-“好先生，”玛格丽特把嗓音压得尽量低沉，开了口，“我和舍妹前往若兰索（Joulinceaulx）赶节庆。今晚可有空房？”
+“好先生，”玛格丽特把嗓音压得尽量低沉，开了口，“我和家姐前往若兰索（Joulinceaulx）赶节庆。今晚可有空房？”
 
 ===Original===
 “No,” said the landlord uncompromisingly, and would have shut the door, but that Margaret set her foot within.
@@ -12187,7 +12165,7 @@ As unobtrusively as possible the two girls slipped into their places in the tabl
 
 “那小娘们吃东西挑三拣四。”纠缠她的人开口道。“真是个娇小姐！”
 
-“我妹妹身子弱。”玛格丽特赶忙说。“她没什么胃口。”
+“我姐姐身子弱。”玛格丽特赶忙说。“她没什么胃口。”
 
 “这饭食够好的了。”店家低声咆哮。“你要是不对胃口——”
 
@@ -12209,11 +12187,11 @@ There was a guffaw of laughter.
 ===Chinese===
 “是，莱昂（Léon）。很好吃。”让娜细声细气地答道。
 
-“莫非你妹妹吃惯了精细烹调的肉食？”店主人冷笑道，总疑心这两位客人是在小看他的手艺。
+“莫非你姐姐吃惯了精细烹调的肉食？”店主人冷笑道，总疑心这两位客人是在小看他的手艺。
 
 玛格丽特点点头。
 
-“我妹妹是贝雷米的玛格丽特夫人的贴身侍女。”她大着胆子说，听得身旁的让娜倒抽一口气。
+“我姐姐是贝雷米的玛格丽特夫人的贴身侍女。”她大着胆子说，听得身旁的让娜倒抽一口气。
 
 桌边爆出一阵哄笑。
 
@@ -12347,7 +12325,7 @@ Certainly she looked it in her boy’s gear, though in reality she numbered twen
 
 “我——哦，我——十七岁。”她结结巴巴地说。
 
-“你那位俊俏的妹妹呢？”让娜对面的汉子问，隔着桌子探过身来，好色地凑近她的脸。
+“你那位俊俏的姐姐呢？”让娜对面的汉子问，隔着桌子探过身来，好色地凑近她的脸。
 
 ===Original===
 Jeanne shrank back, gripping her fingers together.
@@ -12365,9 +12343,9 @@ Jeanne gave a tiny cry, but Margaret was on her feet in a trice, dagger in hand.
 ===Chinese===
 让娜往后一缩，手指绞在一起。
 
-“十八岁。”玛格丽特答道。“先生，劳驾靠后坐。你碍着我妹妹了。”
+“十八岁。”玛格丽特答道。“先生，劳驾靠后坐。你碍着我姐姐了。”
 
-“你这放肆的小无赖！敢情你妹妹就金贵成这样，正经男人碰不得——”
+“你这放肆的小无赖！敢情你姐姐就金贵成这样，正经男人碰不得——”
 
 “算了，算了！”玛格丽特身旁的壮汉低吼。“姑娘累了。”
 
@@ -12415,7 +12393,7 @@ The landlord drew back muttering, for Ranaud was too formidable for his taste. T
 “I have no room. Hast eaten. Go now.”
 
 ===Chinese===
-“我这儿不许斗殴！”店主人嚷道。“出去吧，小少爷，带上你妹妹！瞧你那忸怩作态的做派，还有那拿腔拿调的舌头！”
+“我这儿不许斗殴！”店主人嚷道。“出去吧，小少爷，带上你姐姐！瞧你那忸怩作态的做派，还有那拿腔拿调的舌头！”
 
 拉诺的大拳砸在桌上，震得盘子直跳。
 
@@ -12493,7 +12471,7 @@ Margaret turned to the kindly giant.
 “I will,” she promised. “I thank you, sir.”
 
 ===Chinese===
-“哦，我并不多问！”他答道。“你们要走只管走，可我是个无主之人，一眼瞧着你便投了缘。带着妹妹独自在外乡闯荡，你的年纪还忒小了。”
+“哦，我并不多问！”他答道。“你们要走只管走，可我是个无主之人，一眼瞧着你便投了缘。带着姐姐独自在外乡闯荡，你的年纪还忒小了。”
 
 “你——愿意跟我们同行？”玛格丽特拿不准地问。
 
@@ -12817,7 +12795,7 @@ Ranaud nodded, his mouth being too full for speech. Margaret laid her hand on hi
 
 “那我倒要收你，”玛格丽特说。“你若愿意，就做我的贴身护卫。”
 
-“这事我得想想。”拉诺答道。“这位小姑娘不是你妹妹？”
+“这事我得想想。”拉诺答道。“这位小姑娘不是你姐姐？”
 
 “不是，是我亲爱的朋友。”
 
@@ -12889,7 +12867,7 @@ The man laughed.
 
 那人哈哈一笑。
 
-“是么？我家老爷兴许还是你的相好呢，小崽子？”
+“是么？我家老爷兴许还是你的朋友呢，小崽子？”
 
 “确是故交。”玛格丽特答道。“既然你们这般孤陋寡闻，那我自己进城堡去问。”她作势要往前走，那甲士却拦腰一挡。
 
@@ -13768,7 +13746,7 @@ Margaret put her gently from her.
 “What matter? I am the Lady Margaret of Belrémy, Lord Raoul.”
 
 ===Chinese===
-“再说，”拉乌尔笑道。“你那边那个好色汉子，当年想杀我。好。如今轮到我了。至于那丫头——”他耸耸肩。“你早弄没了我要她的兴致。放她走。”
+“再说，”拉乌尔笑道。“你那边那个粗鄙汉子，当年想杀我。好。如今轮到我了。至于那丫头——”他耸耸肩。“你早弄没了我要她的兴致。放她走。”
 
 “啊，不！”让娜扑到玛格丽特身上。“别这样，千万别！玛戈，玛戈！”
 
@@ -14153,7 +14131,7 @@ A low whistle of admiration came from Geoffrey.
 ===Chinese===
 “侍童莱昂？嗯，我记得。她是怎么设法用上他的通行证的？”
 
-“她——她扮作侍童。他给了——他的衣裳。还——还有她在通——通行证上添写了——‘连姊妹一名’，于是让娜——也一道去了。”
+“她——她扮作侍童。他给了——他的衣裳。还——还有她在通——通行证上添写了——‘及姐姐’，于是让娜——也一道去了。”
 
 杰弗里低低吹了声口哨，满心叹服。
 
@@ -14247,7 +14225,7 @@ The captain stared.
 “The﻿—the﻿—God’s life! If ye will follow me, milor’﻿—?”
 
 ===Chinese===
-“答我，”西蒙简截地问，“这五日之内，可曾有个小侍童带着他妹妹来过这座堡邸，指名求见费尔南老爷？”
+“答我，”西蒙简截地问，“这五日之内，可曾有个小侍童带着他姐姐来过这座堡邸，指名求见费尔南老爷？”
 
 “兴许有过，先生，小人不知。我手下的人——”
 
@@ -14271,7 +14249,7 @@ The man who had rebuffed Margaret stepped forward.
 ===Chinese===
 西蒙甲叶铿然地随他进了卫兵室，不多时，卫兵已在他面前列成一排。
 
-“近来可曾有个侍童带着妹妹来过这座堡邸？”队长发问。“一个要求见我家老爷的侍童？”
+“近来可曾有个侍童带着姐姐来过这座堡邸？”队长发问。“一个要求见我家老爷的侍童？”
 
 当初把玛格丽特拒之门外的那名卫兵跨前一步。
 
@@ -14446,8 +14424,6 @@ Over supper they discussed the situation, Geoffrey in agitation but Simon calmly
 “你倒真替玛格丽特夫人上心。”杰弗里说道，只是他忧心忡忡，既无心打趣，也无心揶揄西蒙。
 
 “她的下落，我须向国王交代。”西蒙没好气地说。
-
----
 
 ===Original===
 They rode next day into Raoul’s lands, but although King Henry’s warrant, which Simon bore with him, gained them fearful respect, they could discover nothing. Ranaud had been careful to eschew high-roads, and Raoul’s domain was large. The tracks seemed lost, so Simon branched off to the north, deserting the route to Vazincourt, and riding towards Raoul’s stronghold.
@@ -14705,7 +14681,7 @@ Simon attempted no explanation, but flung Margaret up on to his horse. She clutc
 
 身后已传来追兵将至的声息，西蒙和拉诺十指发狂般拽开了门闩。栅门向外荡开，他们发觉自己已踏上草地。右边正是桑托伊（Santoy），带着他的人马。他望见了他们，立即催马向前，一手牵着西蒙的马，一面高声喝令部下跟上。
 
-西蒙不费话解释，把玛格丽特一举托上马背。她攥住马鬃，横坐鞍上，双膝死死夹紧马腹。
+西蒙不费话解释，把玛格丽特一举托上马背。她攥住马鬃，跨坐鞍上，双膝死死夹紧马腹。
 
 ===Original===
 Geoffrey seized his own mount, and swung himself up, setting Jeanne on her feet before he did so.
@@ -15113,7 +15089,7 @@ So they clasped hands, and Fulk sat down again with all three about him. The Che
 
 杰弗里优雅地屈下一膝。
 
-“能这样，我高兴还来不及，大人，”他说。“为了西蒙和艾伦，我与你是同心的一体。”
+“能这样，我高兴还来不及，大人，”他说。“因为西蒙、艾伦与我是一体的。”
 
 于是两人执手相握，富尔克重新坐下，三人围在他身边。弗勒里瓦尔骑士早些时已碎步离去，桑托伊则带走了负伤而又惊魂未定的拉诺去寻外科医士，厅中便只剩了他们。富尔克鼓起腮帮，目光自豪地从艾伦移到西蒙，望着西蒙那一身光华夺目的铠甲，微微而笑。
 
@@ -15127,7 +15103,7 @@ Simon rose, and glanced from one to the other of them. For a moment he was silen
 ===Chinese===
 “喂，你这鎏金铠甲我早有耳闻，小子，可直到今日才头一回见你穿上它。你这纨绔子！告诉我，小狮子，方才你抱在怀里的那位夫人是谁？”
 
-西蒙站起身，目光在两人脸上逐一掠过。他静默了片刻，随即一缕微光般的笑意浮上他那双蓝绿的眼睛。
+西蒙站起身，目光在众人脸上逐一掠过。他静默了片刻，随即一缕微光般的笑意浮上他那双蓝绿的眼睛。
 
 “大人，那位夫人，便是有朝一日我要娶作妻子的，”他一字一顿地说。
 
@@ -15332,7 +15308,7 @@ Jeanne closed her eyes.
 
 让娜阖上了眼睛。
 
-“那真可怕，”她说。“拉乌尔——拉乌尔把玛戈搂在怀里。他——他吻她，她拼死挣扎。后来——后来，就在我以为全完了的时候，传来铠甲的铿锵之声，西蒙大人立在门口，杰弗里就在他身旁。哦，先生，我还当自己的眼睛骗了我！他们显得那么高大，一个通身黑灰，一个金绿交映！拉乌尔把我家夫人推开，可是已经迟了。”让娜猛地一挥手，煞有介事。“我看见博瓦莱大人浑身骤然一僵，他眼里亮起一道光，那样的光我从来不曾见过。他笑了——说真的，说真的，那一笑叫我心里直冒寒气。他在那里立了不过一霎，我还纳闷他要干什么。跟着，他像是猛扑出去！一眨眼他已到了我们跟前，一把将拉乌尔整个擒在臂中。他把拉乌尔反扳过膝头，扳得我只道拉乌尔的脊梁骨就要断了。他喝道”——让娜竭力学着西蒙的低吼——“‘*去死*吧，你这条狗！’跟着猛然一剑刺下，血花迸溅！那太可怕了，太可怕了！再往后就全是一片——一片迷雾。他们厮打起来，人人都在打，连玛戈也动了手，可断没有取胜之望，于是我们从身后的一扇门里逃出去，跑啊，跑啊，跑啊！最后寻到一道楼梯，直通城堡之外。拉乌尔的人紧紧追在脚后，我们跑过一座庭院，拉诺（Ranaud）一把拽开大门。随后寻着了马，就没命地逃出来了。”
+“那真可怕，”她说。“拉乌尔——拉乌尔把玛戈搂在怀里。他——他吻她，她拼死挣扎。后来——后来，就在我以为全完了的时候，传来铠甲的铿锵之声，西蒙大人立在门口，杰弗里就在他身旁。哦，先生，我还当自己的眼睛骗了我！他们显得那么高大，一个通身黑灰，一个金绿交映！拉乌尔把我家夫人推开，可是已经迟了。”让娜猛地一挥手，煞有介事。“我看见博瓦莱大人浑身骤然一僵，他眼里亮起一道光，那样的光我从来不曾见过。他笑了——说真的，说真的，那一笑叫我心里直冒寒气。他在那里立了不过一霎，我还纳闷他要干什么。跟着，他像是猛扑出去！一眨眼他已到了我们跟前，一把将拉乌尔整个擒在臂中。他把拉乌尔反扳过膝头，扳得我只道拉乌尔的脊梁骨就要断了。他喝道”——让娜竭力学着西蒙的低吼——“‘去死吧，你这条狗！’跟着猛然一匕刺下，血花迸溅！那太可怕了，太可怕了！再往后就全是一片——一片迷雾。他们厮打起来，人人都在打，连玛戈也动了手，可断没有取胜之望，于是我们从身后的一扇门里逃出去，跑啊，跑啊，跑啊！最后寻到一道楼梯，直通城堡之外。拉乌尔的人紧紧追在脚后，我们跑过一座庭院，拉诺（Ranaud）一把拽开大门。随后寻着了马，就没命地逃出来了。”
 
 ===Original===
 “Simon ran way?” Fulk asked incredulously.
@@ -15351,8 +15327,6 @@ Jeanne closed her eyes.
 “这可不像西蒙！”富尔克说。
 
 “这正像如今这个新的西蒙，”艾伦答道。
-
----
 
 ===Original===
 To Simon came a French page, bowing low.
@@ -15518,7 +15492,7 @@ Margaret paused, staring at her, wild-eyed.
 ===Chinese===
 玛格丽特踉跄起身，竭力按捺狂奔乱跳的脉搏。让娜走了过来，锐利地瞥她一眼。
 
-“让娜！”玛格丽特喊道。“*他*方才来过！他——他吻了我。哦，我多恨他！”她怒不可遏，在屋里踱来踱去，把自己越激越愤。
+“让娜！”玛格丽特喊道。“他方才来过！他——他吻了我。哦，我多恨他！”她怒不可遏，在屋里踱来踱去，把自己越激越愤。
 
 “听人说，恨与爱原是近亲，”让娜淡淡地说。
 
@@ -15540,7 +15514,7 @@ Margaret paused, staring at her, wild-eyed.
 “I﻿—I do not know﻿—I am distraught. It was his kiss, burning me! Shaming me! Ah, let me go!” She sprang up and away, rushing from the room straight into the arms of her cousin.
 
 ===Chinese===
-“我没有么？我没有么？哦，我这是怎么了，让娜？”让娜挨着夫人在地板上坐下，低声啜泣。
+“我没有么？我没有么？哦，我这是怎么了，让娜？”她挨着让娜跌坐在地板上，低声啜泣。
 
 “骄傲这东西，不到咽气不肯断，”让娜柔声说。“你在爱与恨之间，两头受着撕扯。”
 
@@ -15829,7 +15803,7 @@ Fulk grunted.
 “Brave words,” Fulk said. “Simon is not one to be worsted by a maid. What good would his death bring you? King Henry would fall upon thy land.”
 
 ===Chinese===
-“你还曾在他身边并肩作战呢——要是马尔瓦莱和夫人您说的是真话。那可不是恨做得出的事，夫人。”
+“你还曾在他身边并肩作战呢——要是马尔瓦莱和你的女官说的是真话。那可不是恨做得出的事，夫人。”
 
 “我那样做，是因为——因为我必须逃出去。不是为了救他！”
 
@@ -15896,7 +15870,7 @@ Simon laughed.
 ===Chinese===
 “您当着我的面，向来吝于夸奖，先生。”他温和地说。
 
-“背后也没少夸！”富尔克一口咬定。“再没有比你更不成器、更毛手毛脚、更浑头浑脑、更顽固不化的小子了！可惜当年竟没有人想着敲你脑袋，灌进点道理。”
+“背后也一样吝啬！”富尔克一口咬定。“再没有比你更不成器、更毛手毛脚、更浑头浑脑、更顽固不化的小子了！可惜当年竟没有人想着敲你脑袋，灌进点道理。”
 
 “有倒是有过一位，老爷，只是看来他失败了，尽管年少的我尽在他手里揉捏。”
 
@@ -16151,7 +16125,7 @@ Instantly Simon was on the alert, and the softness went out of his face.
 
 “可他先占了阵位。”艾伦不动声色地说。
 
-“您这是什么意思？”
+“你这是什么意思？”
 
 “咳，意思是他也在爱着玛格丽特夫人，虽然夫人不把他放在眼里。”
 
@@ -16464,7 +16438,7 @@ Jeanne pressed her back on to the cushions.
 
 让娜把她按回垫子上。
 
-“平安呢，*亲爱的*（chérie），千真万确。是他把你抱回来的。*小宝贝，小宝贝*（mignonne），我不会骗你的！”
+“平安呢，亲爱的（chérie），千真万确。是他把你抱回来的。小宝贝，小宝贝（mignonne），我不会骗你的！”
 
 ===Original===
 The strained muscles relaxed. Margaret lay still, eyes closed. Presently she opened them, and looked wistfully up at her lady.
@@ -16478,7 +16452,7 @@ The strained muscles relaxed. Margaret lay still, eyes closed. Presently she ope
 
 “我——我疯了，让娜，”她说，嘴唇簌簌直颤。“他——是死——是活——我——当真——满不在乎！我——我的头——晕得厉害！让娜！我——我——在哭！我这是——怎么了？”
 
-“是爱，*亲爱的*，”让娜低低说道，温柔地吻了吻她。
+“是爱，亲爱的，”让娜低低说道，温柔地吻了吻她。
 
 ## XVII / 第十七章
 
@@ -16488,7 +16462,7 @@ How He Left Belrémy, and How the Lady Margaret Dealt with Her Cousin
 
 ===Chinese===
 
-他如何离开贝雷米（Belrémy），玛格丽特夫人（the Lady Margaret）如何处置她的表弟
+他如何离开贝雷米，玛格丽特夫人如何处置她的表弟
 
 ===Original===
 
@@ -16655,7 +16629,7 @@ Jeanne entered softly, and came to her mistress, passing an arm about her waist.
 
 让娜悄没声儿地进来，走到女主人身旁，伸臂环住她的腰。两人这样静静站了一会儿，直到玛格丽特轻轻挣开。她的声音此刻已经平静，而且冷冷的。
 “让娜，叫人去请我表弟和他父亲来。”
-“是，*亲爱的*（chérie）。您打算怎么办？”
+“是，亲爱的（chérie）。您打算怎么办？”
 “请他们来，让娜，”玛格丽特柔声又说了一遍。
 
 ===Original===
@@ -16768,7 +16742,7 @@ The Chevalier shot one glance at Margaret’s rigid countenance, and laughed.
 他父亲抢上前去，一把抓住他的肩头。
 “看着我！是不是真的？”
 骑士朝玛格丽特铁板的面孔飞快瞟了一眼，忽然笑了。
-“你也太讲究这些虚体面了，*父亲大人*（mon père），”他满不在乎地说。
+“你也太讲究这些虚体面了，父亲大人（mon père），”他满不在乎地说。
 
 ===Original===
 
@@ -16830,7 +16804,7 @@ Jeanne threw her arms about Margaret.
 
 ===Chinese===
 
-“*亲爱的*，劳你请你的杰弗里到这里来见我，可好？”
+“亲爱的，劳你请你的杰弗里到这里来见我，可好？”
 让娜张开双臂搂住玛格丽特。
 “哦，玛戈，玛戈，这事办得漂亮！我立刻去叫杰弗里来！”她涨红着脸，欢天喜地地跑了出去。
 
@@ -16883,7 +16857,7 @@ Geoffrey recovered from his amazement with difficulty.
 
 ===Chinese===
 
-“进来，进来！”玛格丽特说着，迎上前来。“我看你这趟差事去了好半晌呢，*亲爱的*？”她眼里闪着一点笑意。
+“进来，进来！”玛格丽特说着，迎上前来。“我看你这趟差事去了好半晌呢，亲爱的？”她眼里闪着一点笑意。
 “那可不怪我，夫人，”让娜说。“实在是杰弗里爵士在——在——‘快些过来’这件事上——固执得很。”
 “这我毫不怀疑，”玛格丽特微笑着，望向马尔瓦莱。“先生，我请你前来，是要告诉你：我已将我的表弟逐出此地，为的是——是他派人去杀西蒙大人。我——我不能容这等——耻辱落在我的名头——所以——所以请你费心——让他四十八个钟头之内——务必离去，可好？我——我不愿——叫任何人知道——他离去的缘故。”
 杰弗里好不容易才从惊愕中缓过神来。
@@ -16937,7 +16911,7 @@ They left her then, her head held bravely and her lips smiling.
 ===Chinese===
 
 让娜握住她的双手。
-“啊，*亲爱的*，您也一定会得到幸福的！”
+“啊，亲爱的，您也一定会得到幸福的！”
 玛格丽特垂着头。
 “也许吧。我——我想我要——独自待上一会儿。”
 于是两人离开了她；她把头昂得高高的，依然勇敢，唇边含着笑。
@@ -17274,7 +17248,7 @@ The King’s jaw dropped. In blank astonishment he stared at Alan.
 
 “那个亚马逊悍女？那只母虎？艾伦，你打趣！”
 
-“不是，先生。千真万确。这情愫徐徐滋长，我全看在眼里；可西蒙直到亲眼看见我的夫人在拉乌尔的臂弯里，才认出自己的心。”
+“不是，先生。千真万确。这情愫徐徐滋长，我全看在眼里；可西蒙直到亲眼看见那位夫人在拉乌尔的臂弯里，才认出自己的心。”
 
 ===Original===
 
@@ -17476,11 +17450,11 @@ Margaret covered her ears with her hands.
 “Thou and thy hate! Talk for babes! Empty lies!”
 
 ===Chinese===
-“不许冲我嚷嚷！”她说。“真奇怪，您还乐意陪一个——一个贱货同坐！”
+“不许冲我嚷嚷！”她说。“真奇怪，您还乐意陪一个——一个小贱货同坐！”
 
 “我也奇怪呢，”富尔克咕哝道。“你和西蒙凑成一对，倒真是再般配不过。只怕还没等他腾出工夫调教你，你先就把他的眼珠子挠出来了。我年轻那会儿，姑娘们可比这温柔多了。”
 
-“富尔克英国老爷，我不明白您为何要把我的名字同那位大人的名字扯在一块——”
+“富尔克老爷，我不明白您为何要把我的名字同那位大人的名字扯在一块——”
 
 “够了，够了！你当我是来听你编排西蒙的那些傻话的？呸！我说，呸！”
 
@@ -17803,8 +17777,6 @@ Henry laughed.
 亨利大笑。
 
 “那我便高兴了，”他说着，挥手叫他退下。
-
----
 
 ===Original===
 
@@ -18252,7 +18224,7 @@ It was a long time before they left the pleasaunce, and then they went slowly, S
 ===Chinese===
 “不必，我要是真走遍天涯，你也只会躺在我的臂弯里，玛戈（Margot）。你再也休想从我身边逃开。”
 
-“你那有力的臂膀……！”她喃喃道。“就像你把我从拉乌尔（Raoul）的宫邸里劫出来时那样。严厉无情的征服者！西蒙，*我的主上与我的君侯*（mon maître et mon seigneur）！”
+“你那有力的臂膀……！”她喃喃道。“就像你把我从拉乌尔（Raoul）的宫邸里劫出来时那样。严厉无情的征服者！西蒙，我的主上与我的君侯（mon maître et mon seigneur）！”
 
 好久之后两人才离开游憩园，走得很慢：西蒙的手臂环着夫人的腰，她的头向后倚在他肩上，手握在他的掌心里。
 
@@ -18348,7 +18320,7 @@ Simon smiled.
 “My King hath made me lieutenant of the troops he leaves in Normandy, Margot. Thou wilt never be rid of me again, but when he returns from his campaign I will show him a gentle, docile English wife.”
 
 ===Chinese===
-“父亲大人既肯这样骂你，那他便是真心疼你了。”
+“老爷既肯这样骂你，那他便是真心疼你了。”
 
 “唉，他嘴里就没一句我的好话，只顾冲我吼，直到我回敬他说，他这名号起错了，该叫‘公牛’才是，不兴叫‘狮子’。真正的狮子只有一个。”她把他的手拉到自己颊边。“你的国王会让你留在我身边么？你不会再出征了吧？”
 
@@ -18372,7 +18344,7 @@ They had come now to the castle, and went into the great hall, hand in hand. Geo
 “So there thou art!” he roared. “First it is Geoffrey and his Jeanne, kissing and fondling until I am made sick by the sight of it, and now thee, thou good-for-naught, and Margaret, the graceless lass! Hadst thou no more sense than to thrust thy head into the halter, thou silly lad? Let me get hold on thy hand, I say!” He wrung it vigorously, his little blue eyes twinkling ferociously. “Always thou must conquer! I could weep when I think how none hath ever withstood thee! Small wonder is it that thou art a conceited coxcomb. Margot, thou rogue, come to me!” He embraced her noisily, shaking her to and fro. “What did I tell thee? Did I not say that my lion-cub would master thee? I warrant he will tame thy hot blood, saucy maid!” He rounded on Simon again, smiting him fondly on the shoulder. “Now I do say that if she sticks the dagger into thee, it will be but thy just deserts, lad! We will see what a slip of a girl may do to thee! Oh, thou art well-matched! A pair of fools, by my troth!”
 
 ===Chinese===
-“好啊，你总算来了！”他吼道。“先是杰弗力和他的让娜，又亲又搂，看得我大倒胃口；如今又添上你这没出息的玩意儿，还有玛格丽特这个没规没矩的丫头！你这傻小子，难道就不长点脑子，偏要把脑袋往笼头里钻？把手伸过来，听见没有！”他攥住那只手使劲摇撼，一双蓝色的小眼睛凶巴巴地直闪。“你偏是什么都要赢！一想到从没有人能挡得住你，我简直要落泪了！难怪你成了个自负的纨绔子（coxcomb）。玛戈，你这小淘气，过来我这边！”他咋咋呼呼地搂住她，前后直摇。“我当初怎么说的？我不是说过，我这只小狮子（lion-cub）早晚收服得了你？我担保，他准能驯服你那身火性子，辣丫头！”他又转过身来对着西蒙，亲热地在他肩上擂了一拳。“我说，往后她要是把匕首捅了你，那也是你罪有应得，小子！咱们走着瞧，看一个小丫头片子能把你怎么样！哦，你们俩真是天造地设！凭真心起誓（by my troth），一对傻瓜！”
+“好啊，你总算来了！”他吼道。“先是杰弗里和他的让娜，又亲又搂，看得我大倒胃口；如今又添上你这没出息的玩意儿，还有玛格丽特这个没规没矩的丫头！你这傻小子，难道就不长点脑子，偏要把脑袋往笼头里钻？把手伸过来，听见没有！”他攥住那只手使劲摇撼，一双蓝色的小眼睛凶巴巴地直闪。“你偏是什么都要赢！一想到从没有人能挡得住你，我简直要落泪了！难怪你成了个自负的纨绔子（coxcomb）。玛戈，你这小淘气，过来我这边！”他咋咋呼呼地搂住她，前后直摇。“我当初怎么说的？我不是说过，我这只小狮子（lion-cub）早晚收服得了你？我担保，他准能驯服你那身火性子，辣丫头！”他又转过身来对着西蒙，亲热地在他肩上擂了一拳。“我说，往后她要是把匕首捅了你，那也是你罪有应得，小子！咱们走着瞧，看一个小丫头片子能把你怎么样！哦，你们俩真是天造地设！凭真心起誓（by my troth），一对傻瓜！”
 
 ===Original===
 “Shouting and blustering again!” Margaret said severely. “Thy gout will plague thee more than ever, and that will be *thy* just deserts!”
@@ -18382,7 +18354,7 @@ Fulk laughed delightedly, never so pleased as when Margaret chided him.
 “Oh, she will school thee, Simon! Never was there so determined a lass! God’s Body, I never thought to get me a daughter so much after mine own heart!”
 
 ===Chinese===
-“又在大呼小叫、吹胡子瞪眼了！”玛格丽特正色道。“你的痛风会比你从前犯得更凶，那才是*你*罪有应得！”
+“又在大呼小叫、吹胡子瞪眼了！”玛格丽特正色道。“你的痛风会比你从前犯得更凶，那才是你罪有应得！”
 
 富尔克乐呵呵放声大笑——玛格丽特抢白他的时候，正是他最高兴的时候。
 

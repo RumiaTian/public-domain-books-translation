@@ -64,7 +64,7 @@ A creature of proverbial good-nature and exhaustless vitality, his extraordinary
 他心头掠过一阵兴味盎然的悸动：莫非罗迪追的竟是这头了不得的大人物？果真如此，这场追逐倒值得跟上一跟——对兰亚德来说，这出消遣因添了新奇这味佐料而愈见妙不可言，因为这一回，他破天荒要扮一个事不关己的看客了。
 雷米·德·莫尔比昂伯爵的名号，虽说《哥达贵族谱系年鉴》（*Almanach de Gotha*）里查无此人，在他这一代人的巴黎，却是念一声便能起风唤雨的。他自诩一身兼有三重名头：法国最其貌不扬的男人、最有钱的男人之一，外加最得人缘的男人。
 至于那副相貌，无论说美说丑，据说对女人向来百发百中；不少男人——恐怕正因如此——还以仿学他的尊容为荣。滑稽时事剧拿他打诨；塞姆（Sem）为他作漫画；福兰（Forain）在《费加罗报》（*Le Figaro*）每周一晨间那组无人能仿的漫画里，把他摹了个淋漓尽致：一望见那副又矮又壮的敦实身量，顶上一张胖乎乎、月亮似的圆脸——上蜡的髭须，女人气的眼睛，再加一抹永不缺席的嬉笑——人们便脱口而出：「德·莫尔比昂！」
-此公出了名的好脾气，精力用之不竭；他那异乎寻常的人缘，全拜他以同样异乎寻常的豪阔、去捧那门最新的高卢风尚——*le Sport*（体育运动）——所赐。巴黎的英式橄榄球队是他娇宠的得意门生；他是网球俱乐部的活跃会员；不但豢养一群汽车，还开着一家赫赫有名的赛马房；他纵马围猎，是猎场上一等一的好枪；他赞助航空与摩托艇竞速；蒙特卡洛赛季里押的满注，不输米哈伊尔大公（Grand Duke Michael）本人；而在王子公园（Parc aux Princes），他也随时乐意于清晨磨一磨决斗的细剑，或是焚上一撮无伤大雅的火药。
+此公出了名的好脾气，精力用之不竭；他那异乎寻常的人缘，全拜他以同样异乎寻常的豪阔、去捧那门最新的高卢风尚——体育运动（*le Sport*）——所赐。巴黎的英式橄榄球队是他娇宠的得意门生；他是网球俱乐部的活跃会员；不但豢养一群汽车，还开着一家赫赫有名的赛马房；他纵马围猎，是猎场上一等一的好枪；他赞助航空与摩托艇竞速；蒙特卡洛赛季里押的满注，不输米哈伊尔大公（Grand Duke Michael）本人；而在王子公园（Parc aux Princes），他也随时乐意于清晨磨一磨决斗的细剑，或是焚上一撮无伤大雅的火药。
 
 ===Original===
 But there were ugly whispers current with respect to the sources of his fabulous wealth. Lanyard, for one, wouldn’t have thought him the properest company or the best Parisian cicerone for an ailing American gentleman blessed with independent means and an attractive daughter.
@@ -166,7 +166,7 @@ Lanyard put down knife and fork, swallowed a final mouthful of Haut Brion, and l
 
 ===Chinese===
 兰亚德放下刀叉，咽下最后一口奥比良（Haut Brion）葡萄酒，用一只不知「紧张」二字为何物的手，点起一支香烟。
-「Garçon!」（侍者！）他轻声唤道，点了咖啡和雪茄，随后再来一杯利口酒。……
+「侍者！」（*Garçon!*）他轻声唤道，点了咖啡和雪茄，随后再来一杯利口酒。……
 「查明啦！」美国人嚷起来，「这么说，人已经抓着了，嗯？」
 「我可没这么说，」德·莫尔比昂笑道，「不过，谜团已不复存在——在某些圈子里。」
 「那么他是谁？」

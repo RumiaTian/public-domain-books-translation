@@ -26,6 +26,7 @@ So Philammon waited in a dark, dingy anteroom, luxuriously furnished with faded 
 In the meanwhile, Miriam, within, was listening, with a smile of grim delight, to a swarthy and weather-beaten young Jew.
 
 ===Chinese===
+
 那个小个子看门人把阿尔塞尼乌斯（Arsenius）的口信送到米利暗（Miriam）处之后，又跑回来寻菲拉蒙（Philammon）和他的养父；找不着二人，他一整晚在街上来回狂奔，弄得这一带的人都大大怀疑他是不是失了心疯。最后饥饿把他赶回家吃晚饭；席间他想借自己最爱干的勾当——打老婆——来宣泄那一腔激动的情绪。米利暗那两个叙利亚（Syrian）女奴听见她的尖叫赶来相救，劈头盖脸泼了他一桶水，把他赶出门外。他倒全不在乎，笑嘻嘻地把自己比作被赞提佩（Xantippe）降服的苏格拉底（Socrates）；又随遇而安地顺从了境遇，像只驯养的喜鹊似的，在巷口蹦来跳去足有两个时辰，对过路人滔滔不绝地抛出一连串轻佻的打趣——好几次险些叫人揍他一顿；直到最后，气喘吁吁赶回家的菲拉蒙一头撞进了他怀里。
 
 「嘘！跟我来！你的星运正旺。她在唤你。」
@@ -34,7 +35,7 @@ In the meanwhile, Miriam, within, was listening, with a smile of grim delight, t
 
 「米利暗本人。要守口如瓶。她要见你，要同你说话。至于阿尔塞尼乌斯的口信，她用一番话回了过去——那话不必由哲人之口再来转述。来吧；不过对她要好言相待——一位能叫群星在轨道上停住、能差遣第三层天之灵的术士娘娘，理当如此相待才是。」
 
-菲拉蒙跟着欧代蒙（Eudaimon）急步回家。希帕蒂娅（Hypatia）对他提防米利暗的告诫，他此刻哪还放在心上。……他岂不是正在寻觅一位胞妹么？
+菲拉蒙跟着欧代蒙（Eudaimon）急步回家。希帕蒂娅（Hypatia）对他提防米利暗的告诫，他此刻哪还放在心上。……他岂不是正在寻觅一位胞姐么？
 
 「好哇，你这坏东西，又回来了！」他们敲米利暗住处外门时，其中一个女奴嚷道。「这么晚了带年轻男人来此，你是什么意思？」
 
@@ -80,6 +81,7 @@ Miriam clapped her hands.
 And the Jew turned and went out, perhaps, in his simple fanaticism, the happiest man in Egypt at that moment.
 
 ===Chinese===
+
 「以色列的母啊，我知道万事全看我的脚程；我便日夜兼程，从奥斯提亚（Ostia）赶向塔兰托（Tarentum）：可那未受割礼之人的信使骑的马比我强；我便买通了一个奴隶，叫他弄瘸了那人的马，第二日便整整超出他一个驿站。谁知到了夜里，那非利士人（Philistine）竟又追了上来——有恶天使助他——我心里的怒火便翻腾不止。」
 
 「后来怎样呢，约拿达·巴尔-泽布达（Jonadab Bar-Zebudah）？」
@@ -102,7 +104,7 @@ And the Jew turned and went out, perhaps, in his simple fanaticism, the happiest
 
 「不撞我怎能到此。他们被交在我们手里，我们拦腰一撞，直撞个正着，他们便如法老（Pharaoh）和他的全军一样沉了下去。」
 
-「愿国的众仇敌都如此灭亡！」米利暗呼道。「那么你是说，十日之内，新的消息不可能再传到这里来了？」
+「愿我国的众仇敌都如此灭亡！」米利暗呼道。「那么你是说，十日之内，新的消息不可能再传到这里来了？」
 
 「不可能，」那人答道，「船长向我担保，因风已起，又有南来风暴的征兆。」
 
@@ -130,11 +132,12 @@ Philammon’s tale was soon told. The old woman listened, watching him intently 
 “You were a pretty boy,” went on the hag, apparently not hearing him. “If I had thought you were going to grow up as beautiful and as clever as you are, I would have bought you myself. The Goths were just marching, and Arsenius gave only eighteen gold pieces for you﻿—or twenty﻿—I am growing old, and forget everything, I think. But there would have been the expense of your education, and your sister cost me in training﻿—oh what sums? Not that she was not worth the money﻿—no, no, the darling!”
 
 ===Chinese===
+
 他穿过前厅出去，斜着眼瞟那两个女奴，又对菲拉蒙怒目而视；随即这少年被领到米利暗跟前。
 
 她像一条蛇似的盘踞在软榻上，膝上搁着一块蜡板，正忙着书写；身侧的软垫上闪闪发亮的是一堆华美的珠宝，她方才正像孩童摆弄玩具一般地抚摸把玩着它们。她有好几分钟没抬头；菲拉蒙虽心急如焚，却忍不住打量这间小屋，把它那肮脏的奢华、那混合着酒、食物与香料的浓浊气味，与希腊人家中明朗的雅致和洁净两相对照。墙边立着一座座橱柜和箱子，上面雕满了奇异的东方式花纹；角落里堆着一卷卷彩绘的羊皮卷；天花板上挂着一盏奇形怪状的灯，昏暗而惨厉的光落在一件物事上，叫那少年的血凉了一瞬——墙上挑出一个托架，托架上是一只金盘，盘上刻满神秘的符纹，正中立着一具婴孩头颅的木乃伊；这正是那些家神像（teraphim）之一——菲拉蒙知道，东方的术士们自称能从其中召出神谕般的回应。
 
-她终于抬起头来，用一种尖锐、嘶哑的嗓音说道：「噢，我漂亮的孩子，你找这可怜的、被通缉的老犹太妇人做什么？你可看上了她那些精巧的小玩意儿？是她有本事叫她那些奴仆鬼卒——那些鬼奴——从基督徒强盗手里替她保下来的。」
+她终于抬起头来，用一种尖锐、嘶哑的嗓音说道：「噢，我漂亮的孩子，你找这可怜的、被通缉的老犹太妇人做什么？你可看上了她那些精巧的小玩意儿？是她有本事叫她那些奴仆鬼卒从基督徒强盗手里替她保下来的。」
 
 菲拉蒙三言两语便把自己的来历说了。老妇人听着，一双灼灼的眼目不转睛地盯着他；随后慢吞吞地答道——
 
@@ -314,11 +317,12 @@ But little did Miriam think that at the same moment a brawny, clownish monk was 
 “So I, finding that the Jews had chartered this pirate-ship, went to the master thereof, and finding favour in his eyes, hired myself to row therein, being sure, from what I had overheard from the Jews, that she was destined to bring the news to Alexandria as quickly as possible. Therefore, fulfilling the work which his Holiness had entrusted to my incapacity, I embarked, and rowed continually among the rest; and being unskilled in such labour, received many curses and stripes in the cause of the Church﻿—the which I trust are laid to my account hereafter. Moreover, Satan entered into me, desiring to slay me, and almost tore me asunder, so that I vomited much, and loathed all manner of meat. Nevertheless, I rowed on valiantly, being such as I am, vomiting continually, till the heathens were moved with wonder, and forbore to beat me, giving me strong liquors in pity; wherefore I rowed all the more valiantly day and night, trusting that by my unworthiness the cause of the Catholic Church might be in some slight wise assisted.”
 
 ===Chinese===
+
 她这番话的收尾是不是落了俗套？也许并非如此；因为她说出最后一个字时，便从怀里掏出一枚挂在链子上、悬于颈间的残破护符——与她所觊觎的那枚一模一样——久久地、深情地凝视着它——亲吻它——为它落泪——对它说话——像母亲抱孩子似的把它搂在怀里轻摇——对着它哼起一支支摇篮曲的断片；于是她那张冷酷、枯槁的面容，渐渐变得柔和、纯洁、庄严起来；一时之间，升华到它久已失落的「本可成为」之境，升华到每一个灵魂降生此世时所带来的那个人格理想——那理想在每一个安睡的婴孩脸上，朦胧而潜在地闪耀着，尚未在漫长的人生悲剧中被划伤、被扭曲、被层层结痂掩盖。她是个术士、是淫媒、是贩奴的、是浸透了谎言、凶残与贪婪的人；然而那块一文不值的石头，却唤起了她心中某种真实的、属灵的、无形的、不可买卖的意念——在它面前，她一切财宝、一切野心，在她自己眼中、在上帝的众天使眼中，都一文不值。
 
 可米利暗做梦也想不到，就在此时此刻，一个五大三粗、蠢头蠢脑的修士正站在区利罗（Cyril）的私室里，蒙受在宗主教本尊面前饮一杯好酒的特殊恩荣，正向他和阿尔塞尼乌斯讲述下面这一段经历——
 
-「于是我发现犹太人包下了这艘海盗船，便去找那船长，蒙他青眼相看，应承下来在船上做桨手；因我从犹太人那里偷听来的话里断定，这船注定要以最快速度把消息带到亚历山大城。于是，我秉承圣座所托付给我这无能之辈的使命，上了船，与众桨手一同不停地划；我本不惯此等苦活，在教会的圣工上挨了许多咒骂和鞭子——但愿这些日后都记在我的账上、算作我的功德。再者，撒但（Satan）进入了我里面，想要杀我，几乎把我撕成两半，叫我大吐特吐，厌恶一切食物。然而我仍奋勇地划着，照我这副样子，一路吐个不停，直吐到那些异教徒都看傻了眼，不再打我，反动了恻隐之心，给我烈酒喝；于是我越发日夜奋勇地划，盼望借着我不配的辛劳，天主教会的圣业多少能得一点助力。」
+「于是我发现犹太人包下了这艘海盗船，便去找那船长，蒙他青眼相看，应承下来在船上做桨手；因我从犹太人那里偷听来的话里断定，这船注定要以最快速度把消息带到亚历山大城。于是，我秉承圣座所托付给我这无能之辈的使命，上了船，与众桨手一同不停地划；我本不惯此等苦活，在教会的圣工上挨了许多咒骂和鞭子——但愿这些日后都记在我的账上、算作我的功德。再者，撒但（Satan）进入了我里面，想要杀我，几乎把我撕成两半，叫我大吐特吐，厌恶一切食物。然而我仍奋勇地划着，照我这副样子，一路吐个不停，直吐到那些异教徒都看傻了眼，不再打我，反动了恻隐之心，给我烈酒喝；于是我越发日夜奋勇地划，盼望借着我不配的辛劳，大公教会的圣业多少能得一点助力。」
 
 ===Original===
 “And so it is,” quoth Cyril. “Why do you not sit down, man?”
@@ -356,6 +360,7 @@ Arsenius shook his head.
 “Good. After all, the existence of the Catholic Church in Alexandria depends on this struggle, and it is well to be wary. Be it so. It is well for me that I have you for an adviser.”
 
 ===Chinese===
+
 「果然如此，」区利罗说。「你为何不坐下？」
 
 「恕罪，」那修士说，作了一个可怜相；「坐下，正如一切属肉体的享乐一样，到末了总要生出厌足来的。」
@@ -388,7 +393,7 @@ Arsenius shook his head.
 
 「纵然知道，他也会对百姓隐瞒；而我们忽然煽动民众的机会，几乎仍是一样的。」
 
-「好。毕竟亚历山大城天主教会的存亡，全系于这一场争斗，不可不慎。就这样吧。我有你做谋主，实是大幸。」
+「好。毕竟亚历山大城大公教会的存亡，全系于这一场争斗，不可不慎。就这样吧。我有你做谋主，实是大幸。」
 
 ===Original===
 And thus Cyril, usually the most impatient and intractable of plotters, gave in, as wise men should, to a wiser man than himself, and made up his mind to keep the secret, and to command the monk to keep it also.
@@ -450,6 +455,7 @@ But Philammon’s whole soul was fixed on those words. “His bride elect!”.�
 Philammon’s blood rushed to his heart, and then back again to his brow, as he reeled with horror and shame.
 
 ===Chinese===
+
 「啊哈！姿态倒优美，只是不大合于礼数。你很快就会教会他的，是不是，秘书大人？如今说正事。把要我签字用印的条子递过来。给守备兵团（the Stationaries）长官的——」
 
 「在此，大人。」
@@ -478,7 +484,7 @@ Philammon’s blood rushed to his heart, and then back again to his brow, as he 
 
 「大人恐怕会得罪那哥特人。」
 
-「那哥特人见鬼去吧！亚历山大城的美女任他挑，他若喜欢，封他做彭塔波利斯（Pentapolis）伯爵都成。可我非要一场盛会不可；除了佩拉吉娅，没人能跳『出水维纳斯』（Venus Anadyomene）。」
+「那哥特人见鬼去吧！亚历山大城的美女任他挑，他若喜欢，封他做彭塔波利斯（Pentapolis）伯爵都成。可我非要一场盛会不可；除了佩拉吉娅，没人能跳『维纳斯·阿娜狄俄墨涅』（Venus Anadyomene，升海之维纳斯）。」
 
 菲拉蒙的血猛地涌上心头，又猛地倒涌回额角，他在恐惧与羞耻中几乎站立不住。
 
@@ -504,13 +510,14 @@ The door opened, and the guard appeared.
 And, without further ado, the hapless youth was collared, and led down a vaulted passage into the guardroom, amid the jeers of the guard, who seemed only to owe him a grudge for his yesterday’s prowess, and showed great alacrity in fitting him with a heavy set of irons; which done, he was thrust head foremost into a cell of the prison, locked in and left to his meditations.
 
 ===Chinese===
+
 「百姓见她重登舞台，定要欢喜得发狂的。那群畜生哪里想得到，我即便醉得像西勒诺斯（Silenus）一般，也仍在为他们筹谋取乐的法子。」
 
 「大人只为奴仆们的福祉而活。」
 
 「来，小子！这么一位佳人，须得一位俊俏的信使。你即刻到我手下当差，把这一封信送给佩拉吉娅。怎么？——你为何不来接？」
 
-「送给佩拉吉娅？」那少年喘着气。「送到戏院里？当众？跳『出水维纳斯』？」
+「送给佩拉吉娅？」那少年喘着气。「送到戏院里？当众？跳『维纳斯·阿娜狄俄墨涅』？」
 
 「对，蠢货！难道你昨夜到头来也喝醉了不成？」
 

@@ -89,9 +89,6 @@ And thus Julia grumbled on to the kitchen door and Louis did the chores. But his
 
 ===Chinese===
 朱莉娅就这样一路咕哝着到厨房门口去了，路易斯便去做杂活。可他的心不在活计上。朱莉娅讲那个故事，是带着嘲弄讲的。她似乎在故事里的什么地方留了一根刺，他感觉得到，却捉摸不透；他寻思着，这个彻头彻尾的爱尔兰女人朱莉娅的背后，兴许藏着些什么。她在一个看不见的力量的暗示之下拨响了他，使他震颤；他于是横下一条心，定要钻透她所讲的故事背后仿佛横陈着的那桩秘密。
-
-
----
 ===Original===
 Later on, say about the age of twelve, this same boy, to his own surprise, became aware that he had become interested in buildings; and over one building in particular he began to rave, as he detached it from the rest and placed it in his wonder-world. It stood at the northeast corner of Tremont and Boylston Streets. It was a Masonic Temple built of hewn granite, light gray in tone and joyous of aspect.
 
@@ -102,16 +99,13 @@ Later on, say about the age of twelve, this same boy, to his own surprise, becam
 Boston, as a conglomerate of buildings, had depressed Louis Sullivan continuously since he became engulfed in it. These structures uttered to him as in chorus a stifling negation, a vast No!﻿—to his yea-cry for the lighthearted. In their varied utterance, they were to him unanimous in that they denied the flowers of the field. Some were austere, some gave forth an offensive effluvium of respectability, some fronted the crowded street as though they had always been there and the streets had come later; some seemed to thank God that they were not as other buildings, while others sighed: “I am aweary, aweary.” Most of them were old and some very new; and individually they impressed Louis, in their special ways, as of an uncanny particularity. He seemed to feel them as physiognomies, as presences, sometimes even as personalities; thus the State House with its golden dome seemed to him a thin, mean, stingy old woman; while Park Street Church seemed to tower as a loyal guardian above its ancient graveyard, and as friendly monitor of the crowds below. And one day as they looked at Faneuil Hall, Grandpa said of it: “The Wild Ass of the City stamps above its head but cannot break its sleep.” This sounded thrilling and imaginary to Louis, like a wild thing out of Julia’s land of enchantment; but Grandpa said he got it out of a book and that its meaning was too deep for the boy﻿—that he was talking to himself.
 
 ===Chinese===
-作为一个建筑的集合体，波士顿自打路易斯·沙利文陷身其中以来，就一直叫他消沉。这些构筑物齐声向他发出一种令人窒息的否定，一声浩大的「不！」——否掉他为轻快生灵发出的那一声欢呼。它们的言辞尽管五花八门，在这一点上却众口一词：它们否定野地的花。有的严峻，有的散发出一股叫人反胃的体面气味，有的面对拥挤的街道摆出老资格的架子，仿佛它们自古便在此地，街道倒是后来的；有的似乎感谢上帝，庆幸自己不像别的房子；有的则叹息：「我倦了，倦了。」它们多半老旧，也有一些崭新；而每一座都以其独特的方式，给路易斯留下一种诡异的个殊之感。他仿佛把它们感受成一张张面相，一个个临场，有时甚至是人格：于是那金顶的州议会大厦（State House），在他眼里像一个瘦削、刻薄、小气的老太婆；而公园街教堂（Park Street Church）却像一位忠实的守护者，耸峙在它古老的墓园之上，又像下方人海的一位友善的班长。有一天，两人望着法纳尔大厅（Faneuil Hall），外祖父这样评说道：「城中的野驴在它头顶上跺蹄，却惊不破它的酣眠。」这话在路易斯听来惊心动魄、惝恍迷离，像朱莉娅的魔境里跑出来的一头野物；可外祖父说，他是从一本书里得来的，这话的意思对孩子太深了——说他是在自言自语。
+作为一个建筑的集合体，波士顿自打路易斯·沙利文陷身其中以来，就一直叫他消沉。这些构筑物齐声向他发出一种令人窒息的否定，一声浩大的「不！」——否掉他为轻快生灵发出的那一声欢呼。它们的言辞尽管五花八门，在这一点上却众口一词：它们否定野地的花。有的严峻，有的散发出一股叫人反胃的体面气味，有的面对拥挤的街道摆出老资格的架子，仿佛它们自古便在此地，街道倒是后来的；有的似乎感谢上帝，庆幸自己不像别的房子；有的则叹息：「我倦了，倦了。」它们多半老旧，也有一些崭新；而每一座都以其独特的方式，给路易斯留下一种诡异的个殊之感。他仿佛把它们感受成一张张面相，一个个临场，有时甚至是人格：于是那金顶的州议会大厦（State House），在他眼里像一个瘦削、刻薄、小气的老太婆；而公园街教堂（Park Street Church）却像一位忠实的守护者，耸峙在它古老的墓园之上，又像下方人海的一位友善的守望者。有一天，两人望着法纳尔大厅（Faneuil Hall），外祖父这样评说道：「城中的野驴在它头顶上跺蹄，却惊不破它的酣眠。」这话在路易斯听来惊心动魄、惝恍迷离，像朱莉娅的魔境里跑出来的一头野物；可外祖父说，他是从一本书里得来的，这话的意思对孩子太深了——说他是在自言自语。
 
 ===Original===
 Thus buildings had come to speak to Louis Sullivan in their many jargons. Some said vile things, some said prudent things, some said pompous things, but none said noble things. His history book told him that certain buildings were to be revered, but the buildings themselves did not tell him so, for he saw them with a fresh eye, an ignorant eye, an eye unprepared for sophistries, and a mind empty of dishonesty. Nevertheless, a vague sense of doleful community among buildings slowly suffused him. They began to appear within his consciousness as a separate world in their way; a world of separated things seemed, in unison, to pass on to him a message from an unseen power. Thus immersed, he returned again and again to his wonder-building, the single one that welcomed him, the solitary one that gave out a perfume of romance, that radiated joy, that seemed fresh and full of laughter. How it gleamed and glistened in the afternoon sunlight. How beautiful were its arches, how dainty its pinnacles; how graceful the tourelle on the corner, rising as if by itself, higher and higher, like a lily stem, to burst at last into a wondrous cluster of flowering pinnacles and a lovely, pointed finial. Thus Louis raved. It has been often said that love is blind! If Louis chose to liken this new idol of his heart unto a certain graceful elm tree, the pulchritudinous virgin of an earlier day, surely that was his affair, not ours; for he who says that love is blind may be himself the blind﻿—and love clairvoyant.
 
 ===Chinese===
 就这样，众建筑开始用它们五花八门的行话，对路易斯·沙利文说起话来。有的说下流话，有的说精明话，有的说浮夸话，却没有一座说高贵话。他的历史书告诉他，有些建筑当受敬畏；可这些建筑本身并没有对他这样说；因为他看它们，用的是一双新鲜的眼睛，一双无知的眼睛，一双未预备好接受诡辩的眼睛，和一颗不藏奸诈的心。尽管如此，一种众建筑之间悲戚的共同体之感，慢慢地浸透了他。它们开始在他的意识里显现为一个自成一格的世界；一个由彼此隔绝的事物组成的世界，似乎齐声向他递来一个出自无形力量的口信。他就这样浸在其中，一回又一回地回到他那座奇境之楼——唯一欢迎他的一座，唯一散发浪漫芬芳的一座；它焕发着欢乐，显得清新，满蕴笑声。午后的阳光里，它是何等熠熠生辉。它的拱何等美，它的尖顶何等精巧；转角上那座小塔楼（tourelle）何等优雅，仿佛自行拔地而起，愈升愈高，像一茎百合的花梗，终于迸发成一簇华美的开花尖塔，和一枚可爱的、挺秀的塔尖饰。路易斯就这样神魂颠倒。常言道，爱情是盲目的！倘若路易斯偏要把他心尖上这尊新偶像，比作某棵婀娜的榆树，比作早年间那位秀色动人的少女，那毕竟是他自家的事，与我们无干；因为说爱情盲目的人，自己说不定才是瞎子——而爱情却明察千里。
-
-
----
 ===Original===
 One day, on Commonwealth Avenue, as Louis was strolling, he saw a large man of dignified bearing, with beard, top hat, frock coat, come out of a nearby building, enter his carriage and signal the coachman to drive on. The dignity was unmistakable, all men of station in Boston were dignified; sometimes insistently so, but Louis wished to know who and what was behind the dignity. So he asked one of the workmen, who said:
 
@@ -165,9 +159,6 @@ How could a man make so beautiful a building out of his head? What a great man h
 「供得起；他说只要我愿意，他供我念到二十一岁。」
 
 「唔，要是这样，你说不定还有指望出头；不过老实说，我看你的脑子不是那块料。你眼睛里那种望得远远的出神劲儿，叫我觉得你务实不起来，可你*非*务实不可。我是个工头，这辈子也就到这步了；我给好些个『阿基提克』做过工；他们里头有些人挺务实，别的不敢恭维。还有些人马马虎虎算得上务实，书念得太多，讲究得吓人，不好相处。」这段独白的后半截，路易斯听得兴味寥寥，因为他主意已定了。他谢过工头；工头临别说：「嗐，说不准——兴许吧。」
-
-
----
 ===Original===
 Shortly before his father left Boston for Chicago, Louis confided to him his heart’s desire. The father seemed pleased, greatly pleased, that his son’s ambition was centering on something definite. He “allowed,” as they used to say in New England, that Architecture was a great art, the mother of all the arts, and its practice a noble profession, adding a word or two about Michelangelo. Then he offered a counter proposal that made Louis gasp. It was none other than this: That Louis was fond of the farm and the open, that he had shown himself a natural farmer with ready mastery of detail of common farming. Why not go further. After proper preparation he would send Louis to an agricultural college, he said, and thus Louis would be equipped as a *scientific farmer*. Louis was dazzled. The word *scientific* was electrical. Before him arose the woods, the fields, the cattle, the crops, the great grand open world as a narcotic phantom of delight. The father was eloquent concerning blooded stock, plant cross-fertilization, the chemistry of soils and fertilizers, underdrainage, and so forth; Louis wavered. He sat long in silence, on his father’s knee, lost to the world. Then he said: “**No:** *I have made up my mind.*”
 
@@ -179,9 +170,6 @@ And thus it was agreed that Louis should remain in Boston to complete his Genera
 
 ===Chinese===
 于是就这样讲定了：路易斯应留在波士顿完成他的普通学业（General Education）；此后进一所技术学校；而有朝一日——出国。
-
-
----
 ===Original===
 During the years preceding his decision, Louis, in practice, was essentially scatterbrained. His many and varied activities and preoccupations, physical, mental, emotional, his keen power of observation, his insatiable hunger for knowledge at first hand, his temperamental responses to externals, his fleeting mystic trances, his utterly childlike flashes of intuition, his welcoming of new worlds, opening upon him one after another, his perception that they must grow larger and larger, his imagination, unknown to him as such; all these things, impenetrable to him in their vast significance within the gigantic and diverse world of men and things and thoughts and acts, a world as yet sealed tight to him; all these things seemed to exist within him formless, aimless, a disconnected miscellany rich in impulse but devoid of order, of form, of intention.
 

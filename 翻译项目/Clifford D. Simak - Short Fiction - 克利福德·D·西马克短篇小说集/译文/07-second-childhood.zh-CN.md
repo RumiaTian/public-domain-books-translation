@@ -62,6 +62,7 @@ He stood silently, watching the faces of the members of the board. They are afra
 “And yet,” said Young, “my friends are gone.”
 
 ===Chinese===
+
 他默默站着，注视着委员会成员们的一张张面孔。他们害怕，他想。每一个人都害怕。害怕有朝一日他们也要面对我如今正面对的这件事。他们寻求过一个答案，可至今没有答案，只有那个可怜之至的基本答案——那个赤裸而根本的、我已经摆在他们面前的答案。
 
 「我的要求很简单，」他平静地告诉他们，「我请求获准终止生命。既然自杀在心理上已属不可能，我便请求本委员会指定一个代理监护人（next-friends）小组，去安排那些必要的、多少有点令人不快的事宜，促成我生命的终止。」
@@ -69,8 +70,6 @@ He stood silently, watching the faces of the members of the board. They are afra
 「如果我们这样做，」里格斯说，「就会毁掉我们已有的一切。只活五千年的生命谈不上任何意义。正如只活一百年的生命也谈不上意义一样。人类既然要永生，就必须真正永生。他不能妥协。」
 
 「然而，」扬说，「我的朋友们都不在了。」
-
----
 
 ===Original===
 He gestured at the papers Riggs held in his hands. “I have them listed there,” he said. “Their names and when and where and how they died. Take a look at them. More than two hundred names. People of my own generation and of the generations closely following mine. Their names and the photocopies of their death certificates.”
@@ -104,6 +103,7 @@ He leaned across the table and tapped the sheaf of papers with a lean, tense fin
 “They didn’t kill themselves,” he said. “They did not commit suicide. They just didn’t give a damn. They were tired of living﻿ ﻿… as I am tired of living. So they lived recklessly in every way. Perhaps there always was a secret hope that they would drown while drunk or their car would hit a tree or.﻿ ﻿…”
 
 ===Chinese===
+
 斯坦福仰头望着扬，说：「先生，我相信，当年解决那个问题的委员会，您也是成员之一。」
 
 安德鲁·扬点点头。「那是在第一波自杀潮之后。我记得很清楚。那花费了多年的工夫。我们不得不改变人类的观念，调整人性的某些侧面。我们不得不用教育和宣传去条件化人类的理性，灌输一套新的道德价值观。我认为我们干得很出色。也许太出色了。如今，一个人再也想不了蓄意自杀这件事，正如他想不到颠覆我们的政府一样。这个念头本身，这个词本身，就令人反感，本能地反感。诸位，三千年间，人是能走出很远一段路的。」
@@ -111,8 +111,6 @@ He leaned across the table and tapped the sheaf of papers with a lean, tense fin
 他隔着桌子俯过身，用一根瘦削而绷紧的手指敲了敲那沓文件。
 
 「他们没有自杀，」他说，「他们没有蓄意自戕。他们只是毫不在乎了。他们厌倦了活着……正如我厌倦了活着。于是他们在方方面面都活得鲁莽莽撞。或许心里始终暗暗存着一丝指望：盼着喝醉时淹死，盼着汽车撞上树，或者……」
-
----
 
 ===Original===
 He straightened up and faced them. “Gentlemen,” he said. “I am 5,786 years of age. I was born at Lancaster, Maine, on the planet Earth on September 21, 1968. I have served humankind well in those fifty-seven centuries. My record is there for you to see. Boards, commissions, legislative posts, diplomatic missions. No one can say that I have shirked my duty. I submit that I have paid any debt I owe humanity﻿ ﻿… even the well-intentioned debt for a chance at immortality.”
@@ -150,9 +148,8 @@ He made a savage gesture. “Gentlemen, I can recall my childhood much more vivi
 “He should have known,” argued Young. “I can remember my father, and I remember him much more intimately than I will remember you gentlemen once I leave this room.﻿ ﻿… I can remember my father telling me that, in his later years, he could recall things which happened in his childhood that had been forgotten all his younger years. And that, alone, should have tipped us off. The brain buries only the newer memories deeply﻿ ﻿… they are not available; they do not rise to bother one, because they are not sorted or oriented or correlated or whatever it is that the brain may do with them. But once they are all nicely docketed and filed, they pop up in an instant.”
 
 ===Chinese===
-「他本该想到这一层的，」扬争辩道，「我记得我的父亲，而且我对他的记忆，远比我一走出这间屋子后对诸位的记忆要亲密得多……我记得我父亲对我说过，他到了晚年，能回忆起童年时发生的事——那些他在年轻岁月里忘得干干净净的事。单凭这一点，我们就该有所警觉。大脑只是把较新的记忆埋得深……它们取不出来；它们不会浮上来搅扰人，因为它们还没有被分拣、定向、互相关联，或者随大脑怎么处置。可一旦它们被妥妥当当地登记归档，它们转眼间就会冒出来。」
 
----
+「他本该想到这一层的，」扬争辩道，「我记得我的父亲，而且我对他的记忆，远比我一走出这间屋子后对诸位的记忆要亲密得多……我记得我父亲对我说过，他到了晚年，能回忆起童年时发生的事——那些他在年轻岁月里忘得干干净净的事。单凭这一点，我们就该有所警觉。大脑只是把较新的记忆埋得深……它们取不出来；它们不会浮上来搅扰人，因为它们还没有被分拣、定向、互相关联，或者随大脑怎么处置。可一旦它们被妥妥当当地登记归档，它们转眼间就会冒出来。」
 
 ===Original===
 Riggs nodded agreement. “There’s a lag of a good many years in the brain’s bookkeeping. We will overcome it in time.”
@@ -184,6 +181,7 @@ Commissioner Stanford said, “We can ill afford to lose you, Ancestor.”
 Young sighed. “There is that damned attitude again. Immortality pays all debts. When a man is made immortal, he has received full compensation for everything that he may endure. I have lived longer than any man could be expected to live and still I am denied the dignity of old age. A man’s desires are few, and quickly sated, and yet he is expected to continue living with desires burned up and blown away to ash. He gets to a point where nothing has a value﻿ ﻿… even to a point where his own personal values are no more than shadows. Gentlemen, there was a time when I could not have committed murder﻿ ﻿… literally could not have forced myself to kill another man﻿ ﻿… but today I could, without a second thought. Disillusion and cynicism have crept in upon me and I have no conscience.”
 
 ===Chinese===
+
 「尽管如此，」扬告诉他们，「我仍希望你们对我的请愿书给予最认真的考虑。我觉得自己未必撑得住，等不到你们把答案解开的那一天。」
 
 里格斯声色俱厉地说：「你这是在要求我们把死亡合法化。」
@@ -193,8 +191,6 @@ Young sighed. “There is that damned attitude again. Immortality pays all debts
 斯坦福委员说：「老祖宗，我们实在损失不起您这样的人。」
 
 扬叹了口气。「又是那种该死的态度。永生偿清了一切债务。一个人被赋予永生之时，他可能承受的一切苦难都已得到全额的补偿。我活得比任何人被指望能活的年头都久，却至今仍被剥夺体面老去的尊严。人的欲望寥寥无几，而且很快便能餍足，可他却仍被指望继续活下去，哪怕欲望早已烧尽、随风散作灰烬。他会走到那一步：再没有任何东西具有价值……甚至走到那一步：他自己秉持的价值也不过是几道影子。诸位，曾有一个时期，我不可能犯下谋杀……是真真切切地不可能强迫自己去杀另一个人……可今天我下得了手，连眼睛都不必眨一下。幻灭与愤世已悄悄爬上我的心头，我已经没有良知了。」
-
----
 
 ===Original===
 “There are compensations,” Riggs said. “Your family.﻿ ﻿…”
@@ -224,6 +220,7 @@ Young sighed. “There is that damned attitude again. Immortality pays all debts
 “Or a million years from now,” Young told him bitterly and left, a tall, vigorous-looking man whose step was swift in anger where normally it was slow with weariness and despair.
 
 ===Chinese===
+
 「不管您承认不承认，」斯坦福说，「这都不止是个人问题。这是一个终有一天必须解决、以拯救整个种族的问题。」
 
 「这正是我要让你们明白的，」扬厉声道，「这是你们必须面对的问题。总有一天你们会解决它，可在那之前，你们必须为那些正面对着这个未解之题的人做出安排。」
@@ -231,8 +228,6 @@ Young sighed. “There is that damned attitude again. Immortality pays all debts
 「再等等吧，」里格斯主席劝道，「谁知道呢？也许今天，也许明天。」
 
 「也许要等到一百万年之后，」扬苦涩地丢下这句话，随即离席而去——一个高大、看上去精力充沛的男人，此刻盛怒之下步履如飞，而他平日的步子，却因疲惫与绝望而迟缓。
-
----
 
 ===Original===
 There was yet a chance, of course.
@@ -276,6 +271,7 @@ I grew up and I lost the thing I held.
 He sat and made his mind go hard and tried to analyze what it was he sought and there was no name for it. Except happiness. And happiness was a state of being, not a thing to regain and grasp.
 
 ===Chinese===
+
 他坐在石板露台的椅子上，感受着阳光洒落身上——光线透过枝条筛下来，枝头正萌动着春天初绽的嫩叶，如雾一般。
 
 还有另一条路，安德鲁·扬想。一条尚未成为人的路——一个小小的生灵，面前有许多种选择，有许多条路可走。而当然了，我选错了路。我选了人的路。可本来还有另一条路的。我知道一定有过。一条仙子的路——或者棕仙（brownie）的路，说不定还是皮克西小精（pixie）的路。如今听来这傻气又孩子气，可从前并不总是这样。
@@ -285,8 +281,6 @@ He sat and made his mind go hard and tried to analyze what it was he sought and 
 我长大了，于是丢掉了我捧在手里的东西。
 
 他坐在那儿，让自己的心思变得冷硬，试着分析他所寻求的究竟是什么，却发现它没有名字。除了「幸福」之外。而幸福是一种存在的状态，不是一件可以失而复得、重新攥住的东西。
-
----
 
 ===Original===
 But he could remember how it felt. With his eyes open in the present, he could remember the brightness of the day of the past, the clean-washed goodness of it, the wonder of the colors that were more brilliant than he ever since had seen﻿—as if it were the first second after Creation and the world was still shiningly new.
@@ -348,6 +342,7 @@ The man was very humble. “Of course, you must resent us sometimes. But we are 
 Andrew Young snorted. “Cut out that nonsense. Let’s hear what you have to say and get it over with.”
 
 ===Chinese===
+
 身后一脚踏碎了石子，他睁开眼，金色的叶子都不见了。
 
 「打扰了您，我很抱歉，老祖宗，」那人说，「我约的正是这个钟点，可要是我早知道，绝不会来惊动您。」
@@ -366,8 +361,6 @@ Andrew Young snorted. “Cut out that nonsense. Let’s hear what you have to sa
 
 安德鲁·扬哼了一声。「少来这套废话。说说你有什么事，说完赶紧了结。」
 
----
-
 ===Original===
 The technician was harassed and worried and very frankly puzzled. But he stayed respectful, for one always was respectful to an ancestor, whoever he might be. Today there were mighty few left who had been born into a mortal world.
 
@@ -382,6 +375,7 @@ The technician shifted uneasily. “But, sir, this﻿ ﻿… this.﻿ ﻿…
 “It’s a toy,” Young told him. “A very ancient toy. All children used to have them five thousand years ago. They took them to bed.”
 
 ===Chinese===
+
 技术员又窘又忧，还满心坦然的困惑。但他始终恭恭敬敬，因为对一位老祖宗——无论他究竟是谁——人总归是恭敬的。如今，出生在必死世界里的活人已经寥寥无几。
 
 倒不是安德鲁·扬看上去老。他看上去和所有成年人一样，是个二十出头、仪表堂堂的人。
@@ -393,8 +387,6 @@ The technician shifted uneasily. “But, sir, this﻿ ﻿… this.﻿ ﻿…
 「是，当然。一种灭绝了的地球动物亚种？」
 
 「这是玩具，」扬告诉他，「一种非常古老的玩具。五千年前所有的孩子都有它。他们带着它上床睡觉。」
-
----
 
 ===Original===
 The technician shuddered. “A deplorable custom. Primitive.”
@@ -468,6 +460,7 @@ The technician looked surprised and hurt. “No?”
 “I’ll explain it all to you,” Young told him airily. “It all is very simple.”
 
 ===Chinese===
+
 「对。你知道的。毛茬茬的。这样把脸蹭上去时才会扎得痒痒的。」
 
 「可凡是神志正常的人，谁会把脸往上蹭……」
@@ -485,8 +478,6 @@ The technician looked surprised and hurt. “No?”
 「纽扣？」技术员问，「纽扣是什么？」
 
 「这些我都会一一解释给你听，」扬轻描淡写地告诉他，「全都简单得很。」
-
----
 
 ===Original===
 It seemed, when Andrew Young came into the room, that Riggs and Stanford had been expecting him, had known that he was coming and had been waiting for him.
@@ -584,6 +575,7 @@ The two men sat and looked at one another and in each other’s eyes they saw a 
 “We must help,” said Riggs, “in every way we can and we must keep watch and we must be ready﻿ ﻿… but Andrew Young cannot know that we are helping or that we are watching him. We must anticipate the materials and tools and the aids that he may need.”
 
 ===Chinese===
+
 「那将是他的绊脚石，」斯坦福说，「那些陈旧、死去的记忆正是他必须战胜的东西。他必须除掉它们……不只是埋起来，而是永远、彻底地除掉它们。」
 
 「他还必须做得更多，」里格斯说，「他必须用童年时的眼光来替换那些记忆。他的头脑必须冲洗一遍，焕然一新，擦得干干净净、锃亮如初，重新做新的……好再活下一个五千年。」
@@ -591,8 +583,6 @@ The two men sat and looked at one another and in each other’s eyes they saw a 
 两人坐着，面面相觑，在彼此的眼里看见同一个念头——总有一天，他们俩，每一个人都孤身一人，也将面对安德鲁·扬面对的这个问题。
 
 「我们必须帮忙，」里格斯说，「以我们能想到的一切方式，我们必须守望，我们必须做好准备……但安德鲁·扬不能知道我们在帮他，不能知道我们在注视他。他可能需要的材料、工具和种种辅助，我们必须预先备好。」
-
----
 
 ===Original===
 Stanford started to speak, then hesitated, as if seeking in his mind for the proper words.
@@ -606,6 +596,7 @@ Riggs nodded. “Of course. That’s something we’ll have to work out carefull
 “If we can,” Stanford said.
 
 ===Chinese===
+
 斯坦福欲言又止，仿佛在心里搜寻合适的字眼。
 
 「是啊，」里格斯说，「你想说什么？」
@@ -615,8 +606,6 @@ Riggs nodded. “Of course. That’s something we’ll have to work out carefull
 里格斯点头。「当然。那件事我们得仔细筹划。」
 
 「如果我们筹划得出来，」斯坦福说。
-
----
 
 ===Original===
 The yellow button over here and the red one over there and the green one doesn’t fit, so I’ll throw it on the floor and just for the fun of it, I’ll put the pink one in my mouth and someone will find me with it and they’ll raise a ruckus because they will be afraid that I will swallow it.
@@ -702,6 +691,7 @@ What is what?
 What﻿—
 
 ===Chinese===
+
 他手脚并用地爬来爬去，把纽扣一颗颗捡起来，放进口袋。然后，把玛芬烤盘夹在腋下，重新爬上高脚椅，舒舒服服坐好，把盘里的纽扣分门别类。
 
 绿的放这个格子，黄的……哎哟，它滚到地板上去了。红的跟蓝的放一块儿，还有这一颗……这一颗……这一颗是什么颜色的？颜色？颜色是什么？
@@ -709,8 +699,6 @@ What﻿—
 什么是什么？
 
 什么——
-
----
 
 ===Original===
 “It’s almost time,” said Stanford, “and we are ready, as ready as we’ll ever be. We’ll move in when the time is right, but we can’t move in too soon. Better to be a little late than a little early. We have all the things we need. Special size diapers and﻿—”
@@ -728,6 +716,7 @@ Riggs chuckled softly. “Did he?”
 “We see there’s a supply of stuff, cookies and such-wise, left on a low shelf, where he can get at them. One of the robots cooks up some more substantial stuff on a regular schedule and leaves it where he can find it. We have to be careful. We can’t mess around too much. We can’t intrude on him. I have a feeling he’s almost reached an actual turning point. We can’t afford to upset things now that he’s come this far.”
 
 ===Chinese===
+
 「差不多了，」斯坦福说，「我们已准备就绪，能备的都备齐了。时机一到我们就介入，但不能太早。宁迟勿早。我们需要的东西全都有了。特大号的尿布，还有——」
 
 「老天爷，」里格斯失声道，「不会走到那一步吧？」
@@ -738,7 +727,7 @@ Riggs chuckled softly. “Did he?”
 
 「噢，可不是。那人回来的时候累得都快散架了。」
 
-「吃的呢？」我问里格斯。「他自己怎么解决吃饭？」
+「吃的呢？」里格斯问。「他自己怎么解决吃饭？」
 
 「我们留意让一批吃食——饼干之类——放在低架上，他够得着。一个机器人按固定时间做出些更顶饱的东西，放在他找得到的地方。我们得小心。不能折腾得太厉害。不能打扰他。我有一种感觉：他几乎已经走到了一个真正的转折点。他都走到这一步了，眼下可出不得岔子。」
 
@@ -764,6 +753,7 @@ Riggs chuckled softly. “Did he?”
 “That’s something I don’t want to think about,” Stanford said.
 
 ===Chinese===
+
 「仿生人（android）准备好了？」
 
 「差不多了，」斯坦福说。
@@ -784,8 +774,6 @@ Riggs chuckled softly. “Did he?”
 
 「那是我不愿去想的事，」斯坦福说。
 
----
-
 ===Original===
 He had lost his favorite teddy bear and gone to hunt it in the dusk that was filled with elusive fireflies and the hush of a world quieting down for the time of sleep. The grass was drenched with dew and he felt the cold wetness of it soaking through his shoes as he went from bush to hedge to flowerbed, looking for the missing toy.
 
@@ -798,17 +786,16 @@ He stayed cowering against the ground and tried to fight off the alien fear that
 There was a reason, he knew, why he should not be afraid﻿—a good reason born of a certain knowledge he no longer had. And that he should have such knowledge seemed unbelievable, for he was scarcely two years old.
 
 ===Chinese===
+
 他把心爱的泰迪熊丢了，便去暮色里寻找它——那暮色里满是捉摸不定的萤火虫，满是正渐渐安歇入睡的世界的静谧。草叶浸透了露水，他从一丛灌木走到一排树篱，又走到花圃，寻找那只丢失的玩具，感觉露水的湿冷渗进了鞋子。
 
 他必须找到那只可爱的小熊，他对自己说，因为那是陪他睡觉的那一只；他知道，要是找不回来，它就要孤零零地熬过一个凄惶无依的夜晚。但他始终不曾承认，哪怕在最深处的念头里也不曾承认：需要熊的是他，而不是熊需要他。
 
-一只高飞的蝙蝠倏地俯冲下来，他惊恐地一瞬——瞥见那掠空而来的可怖之物，一团正在合拢的暮色里的黑影——蹲伏到地面上，缩成一团，抵御那从黑夜里扑出来的突如其来的恐惧。惊惶的声响在他喉咙里咕嘟咕嘟直冒，此刻他眼中这座漆黑的大花园成了一个陌生之地，满是埋伏着、专等他经过的阴影。
+一只高飞的蝙蝠倏地俯冲下来，他在一瞬的惊恐中——瞥见那掠空而来的可怖之物，一团正在合拢的暮色里的黑影——蹲伏到地面上，缩成一团，抵御那从黑夜里扑出来的突如其来的恐惧。惊惶的声响在他喉咙里咕嘟咕嘟直冒，此刻他眼中这座漆黑的大花园成了一个陌生之地，满是埋伏着、专等他经过的阴影。
 
 他贴着地面缩着，努力抵挡那股陌生的恐惧——它在每一丛灌木后面低吼，在每一个幽暗的角落里狺狺狂吠。可就在恐惧漫过他全身的时候，他的头脑里仍有一个隐秘的角落知道：无需害怕。仿佛他脑子里那一小块地方还在对抗其余的一切，仿佛那一小片细胞也许知道：蝙蝠不过是一只会飞的蝙蝠，花园里的阴影不过是光的缺席。
 
 他知道，他不该害怕——这里有一个理由，一个由某种他已不再具备的知识生出的充分理由。而他居然曾拥有那样的知识，听起来简直难以置信，因为他才刚满两岁。
-
----
 
 ===Original===
 He tried to say it﻿—two years old.
@@ -884,13 +871,12 @@ Andrew Young hopped joyfully on both feet, arms held out﻿—happy and excited 
 He swung about with a pointing finger and the woman came swiftly across the floor, knelt and put her arms around him, held him close against her. His cheek against hers, he stared up at the Moon and it was a wondrous thing, a bright and golden thing, a wonder that was shining new and fresh.
 
 ===Chinese===
+
 安德鲁·扬欢天喜地地双脚直蹦，两条胳膊张开着——又开心，又兴奋，又满足。
 
 「妈妈！」他喊道，「妈妈……月亮！」
 
 他转过身去伸手指着，那女人快步穿过地板，跪下来张开双臂搂住他，把他紧紧贴在怀里。他的脸颊贴着她的脸颊，他仰望着月亮——那是一件奇妙的东西，一件明亮而金黄的东西，一份闪着崭新光泽的、新鲜的奇迹。
-
----
 
 ===Original===
 On the street outside, Stanford and Riggs stood looking up at the huge house that towered above the trees.

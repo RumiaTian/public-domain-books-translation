@@ -116,7 +116,8 @@ Five minutes served to convince him that the damage, if any, was mental rather t
 ---
 
 ===Chinese===
-「别算上我，」阿尔吉说。「往后一年，我都得忙着把脑袋靠在一块冰凉的石头上静养。休，你的这些朋友，我是打心眼里厌恶。……
+
+「别算上我，」阿尔吉说。「往后一年，我都得忙着把脑袋靠在一块冰凉的石头上静养。休，你的这些朋友，我是打心眼里厌恶。……」
 
 ---
 
@@ -292,9 +293,10 @@ Drummond drained his port and grinned gently.
 “Still giving tongue?” queried Darrell.
 
 ===Chinese===
+
 「妙极了！」阿尔吉喷着唾沫星子喊。「我动议，此次盛事用你的车。」
 
-「那可使不得，老伙计，」休大笑。「我的比你的快，我自己还要用呢。现在——接着说。眼见自家财产遭此恣意荼毒，你们惊骇莫名，纷纷下车，以密集队形浩浩荡荡开上车道。」
+「那可使不得，老伙计，」休大笑。「我的比你的快，我自己还要用呢。现在——接着说。眼见人家财产遭此恣意荼毒，你们惊骇莫名，纷纷下车，以密集队形浩浩荡荡开上车道。」
 
 「还接着唱？」达雷尔问。
 
@@ -680,11 +682,10 @@ From below Jerry Seymour’s voice came clearly.
 “Are you the pro-propri-tor, ole friend? Because there’s been﻿ ﻿… acchident.﻿ ﻿…”
 
 ===Chinese===
+
 楼下清晰地传来杰里·西摩的声音。
 
 「您就是这宅子的主、主、主人吧，老朋友？因为这儿出了……出了桩事、事故。……」
-
-他不再听下去，快步走向他推算的那间屋子——就是他先前望见窗帘上映出人影的那间。他一秒也不迟疑，猛地推门而入。床上躺着的，正是那位美国人；床边蹲着一个人，手里握着一支左轮手枪。……
 
 ===Original===
 He waited to hear no more, but walked quickly on to the room which he calculated was the one where he had seen the shadow on the blind. Without a second’s hesitation he flung the door open and walked in. There, lying in the bed, was the American, while crouched beside him, with a revolver in his hand, was a man.﻿ ﻿…
@@ -696,6 +697,8 @@ For a few seconds they watched one another in silence, and then the man straight
 Deliberately, almost casually, he raised his revolver, and then the unexpected happened. A jet of liquid ammonia struck him full in the face, and with a short laugh Hugh dropped his water-pistol in his pocket, and turned his attention to the bed. Wrapping the millionaire in a blanket, he picked him up, and, paying no more attention to the man gasping and choking in a corner, he raced for the back stairs.
 
 ===Chinese===
+
+他不再听下去，快步走向他推算的那间屋子——就是他先前望见窗帘上映出人影的那间。他一秒也不迟疑，猛地推门而入。床上躺着的，正是那位美国人；床边蹲着一个人，手里握着一支左轮手枪。……
 有几秒钟，双方无言地对视；随后那人直起了身。
 
 「是那个当兵的！」他狞声道。「你这小崽子！」

@@ -222,7 +222,7 @@ Off and on for nine years, ever since he had married Annjee, Jimboy and Harriett
 “I don’t know it,” Annjee replied, with a lump in her throat, and her eyes on the silhouette of his long, muscular, animal-hard body. She loved Jimboy too much, that’s what was the matter with her! She knew there was nothing between him and her young sister except the love of music, yet he might have dropped the guitar and left Harriett in the yard for a little while to come eat the nice cold slice of ham she had brought him. She hadn’t seen him all day long. When she went to work this morning, he was still in bed—and now the blues claimed him.
 
 ===Chinese===
-打从娶了安吉起，断断续续九年了，一到晚上吉姆博伊和哈丽雅特就这么一块儿唱歌。刚起头那会儿，哈丽雅特还是个梳着辫子的小丫头，每回她那好流浪的姐夫在斯坦顿落脚，总要拿教她唱歌当乐子：南方的老歌，时兴的拉格泰姆小调，还有他在南方那些又大又脏的城市里东零西碎拾来的成百上千种布鲁斯词儿。这孩子嗓子又亮又甜（黑人们管那叫女低音），又天生一副黑人特有的节奏感，没多久就唱得跟吉姆博伊一样好了。他还教了她帕斯马拉（parse me la），外加几种南方黑人舞蹈独有的步子，有时候爷儿俩一块儿走一遍巴克翼步舞，再加几步踢踏。这都是顶好玩的事儿，也是干干净净的乐子——除非有谁停下来细想，像白人那样，寻思有些布鲁斯唱词不但一语双关、简直一语三关，有些舞步还非得把胯骨明明白白地摆动起来。可哈丽雅特和吉姆博伊谁也不肯拿这种细想弄脏自己的脑子。这是音乐，是好锻炼——他们爱它。
+打从娶了安吉起，断断续续九年了，一到晚上吉姆博伊和哈丽雅特就这么一块儿唱歌。刚起头那会儿，哈丽雅特还是个梳着辫子的小丫头，每回她那好流浪的姐夫在斯坦顿落脚，总要拿教她唱歌当乐子：南方的老歌，时兴的拉格泰姆小调，还有他在南方那些又大又脏的城市里东零西碎拾来的成百上千种布鲁斯词儿。这孩子嗓子又亮又甜（黑人们管那叫女低音），又天生一副黑人特有的节奏感，没多久就唱得跟吉姆博伊一样好了。他还教了她帕斯马拉（parse me la），外加几种南方黑人舞蹈独有的步子，有时候俩人一块儿走一遍巴克翼步舞，再加几步踢踏。这都是顶好玩的事儿，也是干干净净的乐子——除非有谁停下来细想，像白人那样，寻思有些布鲁斯唱词不但一语双关、简直一语三关，有些舞步还非得把胯骨明明白白地摆动起来。可哈丽雅特和吉姆博伊谁也不肯拿这种细想弄脏自己的脑子。这是音乐，是好锻炼——他们爱它。
 
 “这支你晓得吧，安吉？”吉姆博伊问。他忽然客气起来，喊了妻子的名字——因为她带回来的吃食他忘了吃，说实在的，打她进家门起他就几乎没正眼瞧过她。这时他才朝黑暗里的她望过去：她独自坐在院里一把厨房椅上，离旁人远远的，背对着园子里一天天长高的玉米，丰满的身子安安稳稳坐成一团。他的手指轻得像一阵微风，柔柔地拂过琴弦，学那风穿过玉米长叶子时的沙沙声。厨房门口一方灯光斜斜投进院子，正落在他蓝色工装衬衫敞开的领口上方，那一片健康的橙黄色皮肤上。
 
@@ -336,7 +336,7 @@ So the ballad of the immortal engineer with another mama in the Promised Land ra
 
 “唱《凯西·琼斯》（Casey Jones）吧，”汤姆·约翰逊老头儿喊道。“那是俺的歌。”
 
-于是，那支唱不朽火车司机的歌谣——他上了应许之地，那里另有一位妈妈——当场在星光点点的黑夜里响亮唱开，人人都跟着进了副歌。
+于是，那支唱不朽火车司机的歌谣——他上了应许之地，那里另有一位相好——当场在星光点点的黑夜里响亮唱开，人人都跟着进了副歌。
 
 “嘿，弹呀，小子，”老头儿嚷嚷。“没人能弹得像你这样。”
 

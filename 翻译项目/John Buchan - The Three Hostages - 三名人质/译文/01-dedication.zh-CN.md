@@ -6,7 +6,8 @@ To
 
 ===Chinese===
 献给
-伊顿公学的一位年轻绅士
+伊顿公学的
+一位年轻绅士
 
 ===Original===
 **Honoured Sir,**

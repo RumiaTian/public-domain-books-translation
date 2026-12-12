@@ -20,7 +20,8 @@ It was queer to watch the feet of the trees. The firelight shaped them. They mov
 
 What was that? He must have been dreaming. Perhaps Norrie had called out. No; the hammock hadn’t moved. Norrie was the same as before. The shadow of the Chink was still like a loose heap of rags. He had not stirred. There was only night, and a hush as though something were lying in wait. Queer. He grinned himself into confidence. This was a rum situation; like being a child at midnight lost in the Tower dungeons.
 ===Chinese===
-寂静向外铺展开去，铺成无穷多少里格的虚无，深到永远无法搅动的地方。空气凉了下来，他把诺里裹了个严实。那个中国人摊开手脚躺在地上。他不过是梁木间一团松垮的破布。马来人们在自家棚屋里。火是活的。只有火是活的。吊床已经很久没有动过了。还好吗？反正诺里还是烫的。科利特重新落座，等着。
+
+寂静向外铺展开去，铺成无穷无尽里格的虚无，深到永远无法搅动的地方。空气凉了下来，他把诺里裹了个严实。那个中国人摊开手脚躺在地上。他不过是梁木间一团松垮的破布。马来人们在自家棚屋里。火是活的。只有火是活的。吊床已经很久没有动过了。还好吗？反正诺里还是烫的。科利特重新落座，等着。
 
 看着树的脚，滋味很怪。火光把它们塑了出来。它们在森林里进进出出。有时它们隐没了。它们退进林子深处去了。火里一块柴坍下去，火焰重新窜起，树的脚便在黑暗的裙裾边进进出出，跳一场无声而沉重的舞。……
 

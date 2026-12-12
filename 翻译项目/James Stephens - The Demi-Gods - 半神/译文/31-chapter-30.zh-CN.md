@@ -17,11 +17,11 @@ Mac Cann would have thrown himself on his enemy, but at that moment he caught si
 
 他盯住的是布里恩·奥布莱恩，一边盯，一边像狗一样毛都炸了起来。
 
-「正是这家伙本人，」他说，「偷我衣服的就是他。」
+“正是这家伙本人，”他说，“偷我衣服的就是他。”
 
 奥布莱恩眼睛朝上瞟了他一眼，没有动。
 
-「坐下，闭上你的嘴，」他说，「不然我把你的命也偷走。」
+“坐下，闭上你的嘴，”他说，“不然我把你的命也偷走。”
 
 麦克·坎恩本要朝仇人扑过去，可就在那一瞬他望见了艾琳·尼·库利，她的脸把那人从他脑子里赶了出去。
 
@@ -40,11 +40,11 @@ When he seated himself they were all silent, for, in face of everything, Mac Can
 ===Chinese===
 他直愣愣望着。
 
-「是你本人哪！」他说。
+“是你本人哪！”他说。
 
-「可不是我嘛，帕德里克（Padraig）。」
+“可不是我嘛，帕德里克（Padraig）。”
 
-「我猜你过一分钟就要走了，」他冷冷地说。
+“我猜你过一分钟就要走了，”他冷冷地说。
 
 他在草地上坐下，太平又恢复了。他坐在奥布莱恩旁边，毛驴还在深深地思索，两只后蹄的飞节抵着他们的肩胛。
 
@@ -67,13 +67,13 @@ His attention was on Eileen Ni Cooley.
 
 他的心思全在艾琳·尼·库利身上。
 
-「你是个了不起的女人，」他说，「浑身都是快活劲儿。」
+“你是个了不起的女人，”他说，“浑身都是快活劲儿。”
 
-「你乐意叫我什么都行，」艾琳答道。
+“你乐意叫我什么都行，”艾琳答道。
 
-「这一回你跟着的是两个男人里的哪一个，还是干脆两个一道走？」
+“这一回你跟着的是两个男人里的哪一个，还是干脆两个一道走？”
 
-「哪一个我都不要，帕德里克，可我怎么也甩不掉他们。他们不放我走自己的路，跟着我的胳膊肘行军了两天两夜，一路咒骂、一路踢打、一路吵闹，一步都不消停。」
+“哪一个我都不要，帕德里克，可我怎么也甩不掉他们。他们不放我走自己的路，跟着我的胳膊肘行军了两天两夜，一路咒骂、一路踢打、一路吵闹，一步都不消停。”
 
 ===Original===
 “They’re doing that!” said Patsy.
@@ -88,17 +88,17 @@ His attention was on Eileen Ni Cooley.
 
 “I was looking for you this time, Padraig.”
 ===Chinese===
-「他们竟这样！」帕齐说。
+“他们竟这样！”帕齐说。
 
-「他们就是这样，帕德里克。数奥布莱恩最凶，那一个不过是帮他，压根儿不把我放在心上。他们老是逮我，抱住我。……」
+“他们就是这样，帕德里克。数奥布莱恩最凶，那一个不过是帮他，压根儿不把我放在心上。他们老是逮我，抱住我。……”
 
-「唉！」帕齐说。
+“唉！”帕齐说。
 
-「我摆脱不了奥布莱恩，」她说，「我想着要是能找到你本人——」
+“我摆脱不了奥布莱恩，”她说，“我想着要是能找到你本人——”
 
-「你在找我？」
+“你在找我？”
 
-「这一回我就是在找你，帕德里克。」
+“这一回我就是在找你，帕德里克。”
 
 ===Original===
 “Aye!” said Patsy, and he turned a black eye on Brien O’Brien, and his eye looked like a little, hard ball of stone.
@@ -113,17 +113,17 @@ Patsy held him with that solid eye.
 
 Down went Brien O’Brien’s head and up went his heels; then he gave a mighty wriggle and started to come up, his hands threshing like the wings of a mill. As he came up they rolled, and now Mac Cann was below; but Brien O’Brien’s head had disturbed the donkey, and, without emerging from cogitation, the ass let his two heels fly at the enemy of thought behind him; Patsy saw for an instant the white flash of those little hoofs across his face, but Brien of the O’Brien nation took them full on his forehead and his brows crackled in like the shell of an egg; he relaxed, he sagged, he drooped and huddled limply to Patsy’s bosom, and for three seconds Mac Cann lay quietly beneath him, captured by astonishment.
 ===Chinese===
-「唉！」帕齐说，随即把一只乌黑的眼睛转向布里恩·奥布莱恩，那只眼睛像一颗又小又硬的石球。
+“唉！”帕齐说，随即把一只乌黑的眼睛转向布里恩·奥布莱恩，那只眼睛像一颗又小又硬的石球。
 
-「打今天起，就放你一个人清净了。」帕齐说。
+“打今天起，就放你一个人清净了。”帕齐说。
 
-「你自己当心！」布里恩·奥布莱恩吼道。「当心点，我的硬汉，不然你会在鬼魂堆里醒来。」
+“你自己当心！”布里恩·奥布莱恩吼道。“当心点，我的硬汉，不然你会在鬼魂堆里醒来。”
 
 帕齐拿那颗结实的眼睛钉住了他。
 
-「鬼魂！」他说着，猛然翻上布里恩·奥布莱恩的身子，左手抓他的喉咙，右拳攥得结结实实，恶狠狠地连戳带捣。
+“鬼魂！”他说着，猛然翻上布里恩·奥布莱恩的身子，左手抓他的喉咙，右拳攥得结结实实，恶狠狠地连戳带捣。
 
-布里恩·奥布莱恩的头栽了下去，脚跟翘了上来；接着他猛力一挣，开始往上翻，两只手像风车的翅膀一样扑打。他往上翻时两人滚作一团，这回麦克·坎恩压在了下面；可布里恩·奥布莱恩的脑袋搅扰了毛驴，那驴子没有从沉思里出来，扬起两只后蹄，朝身后那个思想的敌人踢去；帕齐有那么一瞬看见那两只小蹄子白光一闪掠过自己的脸，而奥布莱恩氏族的布里恩却结结实实挨在了脑门上，眉骨咔啦一声塌了进去，像一只蛋壳；他松了，塌了，垂了下来，软软地缩在帕齐的胸口；有三个秒钟，麦克·坎恩静静地躺在他底下，被惊愕俘获了。
+布里恩·奥布莱恩的头栽了下去，脚跟翘了上来；接着他猛力一挣，开始往上翻，两只手像风车的翅膀一样扑打。他往上翻时两人滚作一团，这回麦克·坎恩压在了下面；可布里恩·奥布莱恩的脑袋搅扰了毛驴，那驴子没有从沉思里出来，扬起两只后蹄，朝身后那个思想的敌人踢去；帕齐有那么一瞬看见那两只小蹄子白光一闪掠过自己的脸，而奥布莱恩氏族的布里恩却结结实实挨在了脑门上，眉骨咔啦一声塌了进去，像一只蛋壳；他松了，塌了，垂了下来，软软地缩在帕齐的胸口；有三秒钟，麦克·坎恩静静地躺在他底下，被惊愕俘获了。
 
 ===Original===
 The donkey had again related the infinity without to the eternity within, and his little hoofs were as peaceful as his mild eye.
@@ -160,7 +160,7 @@ The seraph Cuchulain was staring under Caeltia’s arm. He blew the golden curl 
 
 炽天使库丘林正从凯尔提亚的腋下张望。他把那绺金发从唇边吹开，发出一声笑，像银铃的叮当。
 
-「这一回拉达曼提斯又该说什么呢？」他说完，转身踏着轻快的步子沿路走远了。
+“这一回拉达曼提斯又该说什么呢？”他说完，转身踏着轻快的步子沿路走远了。
 
 ---
 
@@ -177,13 +177,13 @@ They laid Brien O’Brien in that hole.
 ===Chinese===
 麦克·坎恩端详着那具尸体。
 
-「咱们最好把这个人埋了。」他郁郁地说。
+“咱们最好把这个人埋了。”他郁郁地说。
 
 他从大篷车上取下一把短锹，在路边挖出一个坑。
 
 他们把布里恩·奥布莱恩放进那个坑里。
 
-「等一下，」麦克·坎恩说，「就这么打发他上路，不像样子。」
+“等一下，”麦克·坎恩说，“就这么打发他上路，不像样子。”
 
 ===Original===
 He pushed a hand into his pocket and pulled it out again with money in it.
@@ -197,7 +197,7 @@ They wrapped a newspaper about his face, and they threw the clay over Brien of t
 ===Chinese===
 他把一只手伸进口袋，再掏出来时手里有了钱。
 
-「他要走这么远的路，身边总得带点什么。」
+“他要走这么远的路，身边总得带点什么。”
 
 他抬起奥布莱恩攥紧的拳头，掰开它，放进一枚三便士银币；再把那只苍白的手指拢紧，同另一只手一起交叠在他胸前。
 

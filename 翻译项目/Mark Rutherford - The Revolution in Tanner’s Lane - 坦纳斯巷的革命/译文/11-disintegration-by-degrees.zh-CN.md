@@ -72,7 +72,7 @@ The Major, however, interposed, and said that it would perhaps be better if noth
 
 「当然，」少校答道。「一来，巴黎不像从前那么惬意了；伦敦也没什么吸引人之处；我们通盘想想，还是曼彻斯特可取。再者，往后这一年里头有许多事要办，而曼彻斯特正是办事的地方。等你们俱乐部下次聚会，自会听到原委。」
 
-「你们去过巴黎？」撒迦利亚太太说。「那地方不是邪恶性得很吗？」
+「你们去过巴黎？」撒迦利亚太太说。「那地方不是邪恶得很吗？」
 
 ===Original===
 "Well, that depends on what you call wicked."

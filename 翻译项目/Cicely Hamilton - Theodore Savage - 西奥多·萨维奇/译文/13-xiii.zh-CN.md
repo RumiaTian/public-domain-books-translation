@@ -8,13 +8,12 @@ Her conscience, in the matter of legal and religious observance, was not unduly 
 Theodore, being male, was not troubled by her abstract longings for the minor dignities of matrimony—and, expecting little from his married life, it could not bring him disillusion. Ada might have fancied that what stirred in her was love; he had always known himself moved by a physical instinct only. Thus of the pair he was the less to be pitied when the increased familiarity of their life in common brought its necessary trouble in the shape of friction—revealing the extent of their unlikeness and even, with time, their antagonism. One of the results of her vague but ever-present sense of grievance, her lasting homesickness for a world that had crumbled, was a lack of interest in the world as it was and a reluctance to adapt herself to an environment altogether hateful; hence, on Theodore's side, a justified annoyance at her continued want of resource and the burdensome stupidity which threw extra labour on himself.
 
 ===Chinese===
-他们迅速而平淡地安定下来，进入了婚姻状态，而这种状态并未给他们此前共同的生活带来任何立即的改变——除了一点。婚姻——没有戒指，没有先前的订婚仪式，没有婚礼庆典、蜜月旅行、乔迁新居和朋友们的评头论足——竟然出奇地简单，而恰恰因为这份简单，令人失望——至少对艾达（Ada）来说是如此。
+
+他们迅速而平淡地安定下来，进入了婚姻状态，而这种状态并未给他们此前共同的生活带来任何立即的改变——除了一点。婚姻——没有戒指，没有先前的订婚仪式，没有婚礼庆典、蜜月旅行、乔迁新居和朋友们的评头论足——竟然出奇地简单，而恰恰因为这份简单，令人失望——至少对艾达来说是如此。
 
 在遵守法律和宗教礼仪这方面，她的良心并不特别敏感，而她那些尚未成形的顾虑——关于他们的结合缺乏法律或宗教的认可——也很容易被丈夫的一番保证化解：在一个没有教堂或登记处的世界里，他们已经是尽可能真正地结了婚。比起证书或祝福，她更怀念的是婚礼的全套行头和伴随而来的排场，那一直被她视为人生巅峰的时刻；她的面纱、她的花束、她的伴娘团、她的重要性！……当她背靠树干坐着，百无聊赖地对斑驳的阳光或叶脉的纹理视而不见时，她会在失落的内心深处渴望那本该属于她的婚后居所——那间俗气的小客厅；将那不可能存在的华丽陈设与她遮风避雨的破旧屋顶作着对比。那间俗气、乏味、憋闷的小房间，她本该在那儿摆放结婚礼物、展示她的照片，并向朋友们炫耀新婚的荣耀……那才是她所理解的婚姻；被提升的重要性、为人妇的尊严的展示。然而现实却是一桩引不起任何嫉妒、激不起任何玩笑、除了当事人外无人在意的婚姻；身处一成不变的环境，一成不变的不适——身为在人群中长大的她，从中看不到多少美，也看不出任何意义；在频繁的孤独和她那热爱喧闹的灵魂所厌恶的寂静中度过；夜晚陪伴着一个疲惫的男人，而她做妻子的身份对他而言不过是肉体关系。
 
-身为男人，西奥多（Theodore）并不为她那些对婚姻细微尊严的抽象渴望所困扰——而且，他对自己的婚姻生活期望甚少，也就不会带来幻灭。艾达也许曾幻想心中涌动的是爱情；而他一直清楚自己不过是被身体本能所驱动。因此，当共同生活中日益增长的亲密不可避免地带来了摩擦——暴露出他们之间的巨大差异，甚至随着时间推移而产生的敌意时——在这对夫妻中，他是更不值得同情的那个。她那模糊却始终存在的不满感，她对那个已崩塌世界的持久乡愁，其结果之一便是对现实世界的兴趣匮乏，以及不愿适应一个完全可憎的环境；因此，从西奥多的角度来看，他有理由对她持续的无能和那增添他额外劳苦的沉重愚钝感到恼火。
-
-她是个彻底无助的女人；像城市里被分工塑造出来的专家一样无助。乡村对她来说，不过是可以坐着旅游大巴、在酒吧方便停靠的地方。一生都在人群中度过的她，是一个不完整、未发育的个体；她与人群一起上学，一起工作，分享人群的喧嚣和现成的娱乐；很可能在红色毁灭降临之前，她根本想象不到其他的存在方式……离开学校后，她进了一家细绳工厂，在那里靠日复一日、年复一年地操作一台专门生产细麻绳的机器，换来一份相当不错的工资。学会了轻松操作那台机器后，生活就再没什么可教她的了，发展也就停滞了。她的饭食大多从工厂食堂、廉价餐馆或市政厨房不费事地获得；因此她的家务活很少——每天草草打扫一下卧室（常常省略），偶尔修补一件买来的成衣。自上学以来，她的读物只有小说，而且对此也并不十分着迷，通常更喜欢更有陪伴感的娱乐——看电影、与闺蜜闲聊、以及或明或暗的打情骂俏。二十三岁那年（灾难降临时），她是一个丰满、无用而聒噪的年轻女人——心地不坏，但脑袋空空；既不会煮土豆，也对任何不直接关系到她自身的事物提不起兴趣。
+身为男人，西奥多并不为她那些对婚姻细微尊严的抽象渴望所困扰——而且，他对自己的婚姻生活期望甚少，也就不会带来幻灭。艾达也许曾幻想心中涌动的是爱情；而他一直清楚自己不过是被身体本能所驱动。因此，当共同生活中日益增长的亲密不可避免地带来了摩擦——暴露出他们之间的巨大差异，甚至随着时间推移而产生的敌意时——在这对夫妻中，他是更不值得同情的那个。她那模糊却始终存在的不满感，她对那个已崩塌世界的持久乡愁，其结果之一便是对现实世界的兴趣匮乏，以及不愿适应一个完全可憎的环境；因此，从西奥多的角度来看，他有理由对她持续的无能和那增添他额外劳苦的沉重愚钝感到恼火。她是个彻底无助的女人；像城市里被分工塑造出来的专家一样无助。乡村对她来说，不过是可以坐着旅游大巴、在酒吧方便停靠的地方。一生都在人群中度过的她，是一个不完整、未发育的个体；她与人群一起上学，一起工作，分享人群的喧嚣和现成的娱乐；很可能在红色毁灭降临之前，她根本想象不到其他的存在方式……离开学校后，她进了一家细绳工厂，在那里靠日复一日、年复一年地操作一台专门生产细麻绳的机器，换来一份相当不错的工资。学会了轻松操作那台机器后，生活就再没什么可教她的了，发展也就停滞了。她的饭食大多从工厂食堂、廉价餐馆或市政厨房不费事地获得；因此她的家务活很少——每天草草打扫一下卧室（常常省略），偶尔修补一件买来的成衣。自上学以来，她的读物只有小说，而且对此也并不十分着迷，通常更喜欢更有陪伴感的娱乐——看电影、与闺蜜闲聊、以及或明或暗的打情骂俏。二十三岁那年（灾难降临时），她是一个丰满、无用而聒噪的年轻女人——心地不坏，但脑袋空空；既不会煮土豆，也对任何不直接关系到她自身的事物提不起兴趣。
 
 ===Original===
 There were moments when she irritated Theodore intensely by her infantile helplessness and the blunders that resulted therefrom, by her owlish stupidity in the face of the new and unfamiliar. And there were moments when, for that very owlishness, he pitied her with equal intensity, realizing that his own loss, his daily wretchedness, was a small thing indeed beside hers. The ruin of a world could not rob him utterly of his heritage of all the ages; part of that heritage no ruin could touch, since he had treasure stored in his heart and brain for so long as his memory should last. But for Ada, whose world had been a world of cheap finery, of giggling gossip and evenings at the cinema, there remained from the ages—nothing. Gossip and cinemas, flowered hats and ribbon-trimmed camisoles—they had left not a wrack, save regret, for her mind to feed on.… As the workings of her vacant little soul were laid bare to him, he understood how dreadful was its plight; how pitiably complete must be the blankness of a life such as hers, bereft of the daily little personal interests wherein had been summed up a world. She—unhandy, unresourceful, superficial—was one of the natural and inevitable products of a mechanical civilization; which, in saving her trouble, had stunted her, interposing itself between primary cause and effect. Bread, to her, was food bought at a counter—not grown with labour in a field; the result not of rain, sun and furrow, but of sixpence handed to a tradesman. And cunning men of science had wrestled with the forces of nature that she might drop a penny in the slot for warmth or suck sweets with her "boy" at the pictures.
@@ -24,7 +23,8 @@ He guessed her a creature who had always lived noisily, a babbler whom even his 
 The sight often moved him to pity; but he cast about in vain for a means of allaying her sodden and persistent discontent. Once or twice he attempted to awaken her interest by explaining, as he would have explained to a child, the movements of nightly familiar stars, the habits of birds or the process of growth in vegetation. These things, as he took care to point out, now concerned her directly, were part of the round of her existence; but the fact had no power to stimulate a mind which had been accustomed to accept, without interest or inquiry, the marvels of mechanical science. She carried over into her new life the same lack of curiosity which had characterized her dealings with the old; she was no more alive to the present phenomena of the open field than to the past phenomena of the electric switch, the petrol-engine or the gas-meter.… And the workings of the gas-meter at least had been pleasant—while the workings of raw nature repelled her. Thus Theodore's only reward for his attempt at education was a bored, inattentive remark, to the effect that she had heard her teacher say something like that at school.
 
 ===Chinese===
-有些时候，她那孩子般的无助和由此产生的失误，她面对新奇陌生事物时的愚钝，让西奥多恼怒不已。还有些时候，正是这份愚钝让他对她产生了同等强烈的同情，意识到自己的损失、他每日的痛苦，与她的相比实在微不足道。世界的毁灭无法剥夺他全部的世代遗产；那部分遗产是任何毁灭都无法触及的，只要他的记忆尚存，他就拥有贮藏在心脑中的宝藏。但对于艾达来说，她的世界曾是一个廉价饰品、咯咯笑语和电影之夜的世界——世代留下的，什么都没有。闲聊和电影、印花帽子和丝带装饰的内衣——它们没有留下任何遗存供她的心灵滋养，除了遗憾……当她那空虚的小灵魂的运作被他看穿时，他理解了她的处境有多么可怕；像她这样的人生，其空白是多么令人怜悯地彻底，失去了那些曾汇聚成一个世界的日常个人小趣味。她——笨拙、缺乏应变力、肤浅——是机械文明自然而然且不可避免的产物；这种文明在为她省去麻烦的同时，也使她发育不良，在原始的因果之间横加干预。面包对她而言，是在柜台买来的食物——不是在田地里辛勤劳作生长出来的；不是雨水、阳光和犁沟的成果，而是交给商贩六便士换来的。狡黠的科学家们与自然力量搏斗，只是为了让她能在投币口投一枚便士取暖，或在电影院里与她的"男友"一起吮吸糖果。
+
+有些时候，她那孩子般的无助和由此产生的失误，她面对新奇陌生事物时的愚钝，让西奥多恼怒不已。还有些时候，正是这份愚钝让他对她产生了同等强烈的同情，意识到自己的损失、他每日的痛苦，与她的相比实在微不足道。世界的毁灭无法剥夺他全部的世代遗产；那部分遗产是任何毁灭都无法触及的，只要他的记忆尚存，他就拥有贮藏在心脑中的宝藏。但对于艾达来说，她的世界曾是一个廉价饰品、咯咯笑语和电影之夜的世界——世代留下的，什么都没有。闲聊和电影、印花帽子和丝带装饰的内衣——它们没有留下任何遗存供她的心灵滋养，除了遗憾……当她那空虚的小灵魂的运作被他看穿时，他理解了她的处境有多么可怕；像她这样的人生，其空白是多么令人怜悯地彻底，失去了那些曾汇聚成一个世界的日常个人小趣味。她——笨拙、缺乏应变力、肤浅——是机械文明自然而然且不可避免的产物；这种文明在为她省去麻烦的同时，也使她发育不良，在原始的因果之间横加干预。面包对她而言，是在柜台买来的食物——不是在田地里辛勤劳作生长出来的；不是雨水、阳光和犁沟的成果，而是交给商贩六便士换来的。狡黠的科学家们与自然力量搏斗，只是为了让她能在投币口投一枚便士取暖，或在电影院里与她的“男友”一起吮吸糖果。
 
 他猜想她是一个总在喧闹中生活的生物，一个喋喋不休的话痨，即使在他沉默寡言的时候，如果她有话可说，他也不会让她闭嘴；但在那个她与他共享的孤寂世界里，她被它震慑住了，被它的沉寂压得喘不过气，为她那唯一的表达方式——闲扯——找不到多少话题。在广袤天空的宁静与辽阔之下，她渴望那种排斥一切辽阔与宁静的生活；她悲伤中最深重的悲伤，是对微不足道的、毫无意义的噪音和小小的个人刺激的无助的、无休止的渴求……有时候，夜晚他们围坐在炉火旁，他会看到她的脸在空白而阴郁中显得可怜；她的眼睛从炉火的光芒游移到火焰之外的黑暗，又从黑暗回到光芒。试图——或者他这样想象——从过去那些无聊往事和漫无目的、转瞬即逝的事件的片段记忆中，拼凑出某种内在生活！
 
@@ -52,11 +52,12 @@ The irritation came to a head one afternoon in the early days of autumn when, wi
 The suspicion that lay at the back of the refusal infuriated him: it was suddenly intolerable to be followed and spied on, and he lost his temper badly. The rough-tongued vehemence of his anger surprised himself as much as it frightened his wife; he swore at her, threatened to duck her in the stream, and poured out his grievances abusively. What good was she?—a clog on him, who could not even tend a fire, a helpless idiot who had to be waited on, a butterfingered idler without brains! Let her do what he told her and make herself of use, unless she wanted to be turned out to fend for herself.… Much of what he said was justified, but it was put savagely and coarsely; and when—cowed, perhaps, by the suggestion of a ducking—Ada had taken to her heels in tears, he was remorseful as well as surprised at his own vehemence. He had not known himself as a man who could rail brutally and use threats to a woman; the revelation of his new possibilities troubled him; and when, towards sundown, he gathered up his meagre prey and stepped out homeward, it was with the full intention of making amends to Ada for the roughness of his recent outburst.
 
 ===Chinese===
+
 愤怒在一个初秋的午后达到了顶点。他运气持续不佳，在离家大约一英里的地方钓鱼。多种原因共同引发了这场爆发；对冬季补给日益增长的忧虑，因前一晚发现他的蔬菜储备中有相当一部分已经坏掉且散发恶臭而加剧；几个小时的钓鱼一无所获；还有大风的恶劣天气，让他蜷缩在水边瑟瑟发抖。中午过后天气更加恶化，大风带来了雨水——一场冰冷的斜雨迫使他匆匆赶往艾达从早上起就躲藏的那片树丛。看到她坐在那儿盯着他——毫无意义地警戒着，白费力气地发着抖——他突然猛烈地恼火起来；雨一停，他就厉声转向她，命令她立刻回家。她要把炉火烧旺，熊熊的炉火——他到傍晚会浑身湿透冻僵。她要把水烧开，这样他一带回食材，饭马上就能做……他说话时，她用探究的、不信任的阴沉目光看着他；然后，确信他是认真的，她半站起身——只是，又犹豫了一会儿，便滑回原来的位置，背靠着一棵山毛榉的树干。
 
-"我不想走，"她固执地说，"我就要待在这儿。我看不出我有什么不该待在这儿的。你干嘛想赶我走？"
+“我不想走，”她固执地说，“我就要待在这儿。我看不出我有什么不该待在这儿的。你干嘛想赶我走？”
 
-拒绝背后的猜疑激怒了他：被跟踪和监视突然变得无法忍受，他勃然大怒。他那粗野而激烈的情绪爆发既吓到了他自己，也吓到了他的妻子；他咒骂她，威胁要把她扔到溪水里，还粗暴地倾泻着他的不满。她有什么用？——一个拖累，连火都看不好，一个需要人伺候的无用白痴，一个笨手笨脚、没脑子的闲人！让他告诉她做什么她就做什么，干点有用的事，不然就让她滚出去自生自灭……他说的话很多是有道理的，但表达方式却粗暴而粗鄙；当艾达——或许是被扔进水里的威胁吓住了——含着眼泪跑开时，他既后悔又为自己的激烈感到惊讶。他不知道自己竟是一个能对女人恶语相向、以暴力相威胁的人；对自己新暴露的可能性感到不安；当傍晚时分，他收拾好少得可怜的渔获往家走时，心中已完全打算向艾达为刚才粗暴的爆发做出补偿。
+拒绝背后的猜疑激怒了他：被跟踪和监视突然变得无法忍受，他勃然大怒。他那粗野而激烈的情绪爆发既吓到了他自己，也吓到了他的妻子；他咒骂她，威胁要把她扔到溪水里，还粗暴地倾泻着他的不满。她有什么用？——一个拖累，连火都看不好，一个需要人伺候的无用白痴，一个笨手笨脚、没脑子的闲人！让她照他的吩咐去做，干点有用的事，不然就让她滚出去自生自灭……他说的话很多是有道理的，但表达方式却粗暴而粗鄙；当艾达——或许是被扔进水里的威胁吓住了——含着眼泪跑开时，他既后悔又为自己的激烈感到惊讶。他不知道自己竟是一个能对女人恶语相向、以暴力相威胁的人；对自己新暴露的可能性感到不安；当傍晚时分，他收拾好少得可怜的渔获往家走时，心中已完全打算向艾达为刚才粗暴的爆发做出补偿。
 
 ===Original===
 His path took him through a copse of brushwood into what had been a cart-track; now grass-grown and crumbling between hedges that straggled and encroached. The wind, rising steadily, was sweeping ragged clouds before it and as he emerged from the shelter of the copse he was met by a stinging rain. He bent his head to it, in shivering discomfort, thrusting chilled hands under his cloak for warmth and longing for the blaze and the good warm meal that should thaw them; he had left the copse a good minute behind him when, from the further side of the overgrown hedge, he heard sudden rending of brambles, a thud, and a human cry. A yard or two on was a gap in the hedge where a gate still swung on its hinges; he rushed to it, quivering at the thought of possibilities—and found Ada struggling to her knees!
@@ -66,11 +67,12 @@ She began to cry loudly when she saw him, like a child caught in flagrant transg
 In contact with her stubborn folly his repentance and kindly resolutions were forgotten; he cut short her bid for sympathy with a curt "Get along with you," caught her by the arm and started her with a push along the road—too angry to notice that, for the first time, he had handled her with actual violence. Then, bending his head to the sweep of the rain, he strode on, leaving her to follow as she would.
 
 ===Chinese===
+
 他的小径穿过一片灌木丛，进入一条昔日的车辙道；如今杂草丛生，两侧歪斜蔓延、不断侵入的树篱之间路面破碎不堪。风越刮越猛，将破碎的云层向前推卷，当他从灌木丛的遮蔽处走出来时，迎面扑来一阵刺骨的冷雨。他低头迎着雨水，在发抖的不适中将冰冷的双手揣进斗篷里取暖，渴望着那堆炉火和那顿能让他暖和过来的热饭；离开灌木丛大约一分钟后，他从那道荒草丛生的树篱另一侧，突然听到了荆棘的撕裂声、一声闷响和一声人的喊叫。一两码外，树篱上有一处缺口，一扇门还在铰链上晃荡；他冲向那扇门，想到各种可能性而浑身颤抖——发现艾达正挣扎着跪起来！
 
-看到他，她开始大声哭泣，像个当场被抓住的顽童；一边嚎啕大哭，一边用愤怒的泪水抗议着说"她不想被使来唤去"和"她就是要待在她喜欢的地方！"他很快便明白，她之前的逃跑不过是装样子，事实上她一直裹在可笑的猜疑中发着抖，在灌木丛的掩护后整个下午都在窥视着他——部分是为了有人作伴，但主要是为了确认他确实还在。看到他收拾渔具往家走，她试图偷偷超过他；沿着树篱另一边跑着，希望能在他到营地之前把火灰吹旺，避免他再次爆发。一个意想不到的兔子洞绊住了她匆忙的脚步，导致了这场灾难和暴露；她笨拙地试图利用这场不幸，揉着腿抱怨自己受了伤。
+看到他，她开始大声哭泣，像个当场被抓住的顽童；一边嚎啕大哭，一边用愤怒的泪水抗议着说“她不想被使来唤去”和“她就是要待在她喜欢的地方！”他很快便明白，她之前的逃跑不过是装样子，事实上她一直裹在可笑的猜疑中发着抖，在灌木丛的掩护后整个下午都在窥视着他——部分是为了有人作伴，但主要是为了确认他确实还在。看到他收拾渔具往家走，她试图偷偷超过他；沿着树篱另一边跑着，希望能在他到营地之前把火灰吹旺，避免他再次爆发。一个意想不到的兔子洞绊住了她匆忙的脚步，导致了这场灾难和暴露；她笨拙地试图利用这场不幸，揉着腿抱怨自己受了伤。
 
-面对她这执拗的愚蠢，他的悔意和善意的决心都被抛在了脑后；他用一句冷淡的"走你的吧"打断了她博取同情的企图，抓住她的胳膊推了她一把让她上路——气得没注意到，这是他第一次真正对她动了粗。然后，他低下头迎着横扫而来的雨水，大步走开，留她自行跟上。
+面对她这执拗的愚蠢，他的悔意和善意的决心都被抛在了脑后；他用一句冷淡的“走你的吧”打断了她博取同情的企图，抓住她的胳膊推了她一把让她上路——气得没注意到，这是他第一次真正对她动了粗。然后，他低下头迎着横扫而来的雨水，大步走开，留她自行跟上。
 
 ===Original===
 Perhaps her leg really pained her, perhaps she judged it best to keep her distance from his wrath; at any rate she was a hundred yards or more behind him when he reached the camp and, stirring the ashes that should have been a fire, found only a flicker alive. He cursed Ada's idiocy between his chattering teeth as he set to work to rekindle the fire; his hands shaking, half from anger, half from cold, as he gathered the fuel together. When, after a long interval of coaxing and cursing, the flame quivered up into the twilight, it showed him Ada sitting humped at the entrance to their shelter; and at sight of her, inert and watching him—watching him!—his wrath flared sudden and furious.
@@ -84,13 +86,14 @@ She began to whimper, "You're crool to me!"—and repeated her parrot-like burde
 He was wearied, thwarted, wet through and unfed since the morning; baulked of fire and a meal by the folly that had irked him for days; a man living primitively, in contact with nature and brought face to face with the workings of the law of the strongest. It chanced that she had lumped herself down by the bundle of osier-rods he had laid together for his basket-making; so that when he gripped her by the nape of the neck a weapon lay ready to his hand. He used it effectively, while she wriggled, plunged and howled; there was nothing of the Spartan in her temperament, and each swooping stroke produced a yell. He counted a dozen and then dropped her, leaving her to rub and bemoan her smarts while he filled the cookpot at the stream.
 
 ===Chinese===
+
 也许她的腿真的很疼，也许她觉得最好和他保持距离以避开他的怒火；无论如何，当他到达营地时，她落在他身后一百码或更远。他拨弄着那本该是一堆火的灰烬，发现只剩一点微弱的火星。他一边哆嗦着牙齿咒骂艾达的愚蠢，一边动手重新生火；收拾柴火时，他的手颤抖着，一半因为愤怒，一半因为寒冷。在长时间的哄劝和咒骂之后，火焰终于在暮色中颤颤巍巍地燃起来，映出了坐在他们避难所入口处蜷缩成一团的艾达；看到她那死气沉沉的样子，盯着他——盯着他！——他的怒火猛然间又猛烈地烧了起来。
 
-"你把锅装满水了吗？"他站在她面前问道，"没有？……那你刚才在干什么——坐在那儿瞪着眼看我干活？"
+“你把锅装满水了吗？”他站在她面前问道，“没有？……那你刚才在干什么——坐在那儿瞪着眼看我干活？”
 
-她开始抽泣，"你对我太残忍了！"——然后像鹦鹉学舌般重复着那套徒劳的猜疑和不满；说她知道他想把她支开好甩掉她，她不能被独自丢下一整夜！他感到自己被她那愚蠢的、没有骨气的纠缠窒息了，当他抓住她的肩膀时，他颤抖着，愤怒地咆哮。
+她开始抽泣，“你对我太残忍了！”——然后像鹦鹉学舌般重复着那套徒劳的猜疑和不满；说她知道他想把她支开好甩掉她，她不能被独自丢下一整夜！他感到自己被她那愚蠢的、没有骨气的纠缠窒息了，当他抓住她的肩膀时，他颤抖着，愤怒地咆哮。
 
-"老天爷，跟你说话有什么用？你要是觉得我是个骗子，那随你怎么想——就这样。你以为我在乎你的想法？……但有一件事是确定的——你会照我说的做，你会干活。干活，听见没？——别像一坨泥似的坐在那儿游手好闲、瞪着眼让我伺候你！学着用你那双笨手，别指望我给你生火做饭。你会听话的，我告诉你——你会照吩咐做。不然——我会教你的……"
+“老天爷，跟你说话有什么用？你要是觉得我是个骗子，那随你怎么想——就这样。你以为我在乎你的想法？……但有一件事是确定的——你会照我说的做，你会干活。干活，听见没？——别像一坨泥似的坐在那儿游手好闲、瞪着眼让我伺候你！学着用你那双笨手，别指望我给你生火做饭。你会听话的，我告诉你——你会照吩咐做。不然——我会教你的……”
 
 他疲惫、受挫、浑身湿透，从早上起就没吃上饭；因为那烦了他好几天的愚蠢，他既没有火也没有饭；一个过着原始生活的人，与自然接触，直面弱肉强食法则的运作。碰巧她坐在他编篮子用的那捆柳条旁边；所以当他掐住她的后颈时，手边就有一件现成的武器。他有效地使用了它，而她扭动着、扑腾着、号叫着；她的气质里没有斯巴达人的刚强，每一记挥舞都伴随着一声惨叫。他数了十二下，然后把她放下，留她自己去揉搓、哀号她的疼痛，而他则去溪边装满了锅。
 
@@ -116,19 +119,20 @@ The episode marked his acceptance of a new standard, his definite abandonment of
 They had adapted themselves to their environment, the environment of primitive humanity. That morning when he started for his snaring he started alone; Ada stayed, without remonstrance, to dry moss, collect firewood and perform the small duties of the camp.
 
 ===Chinese===
-当他端着装满水的锅回来时，她那嘈杂的嚎啕已经变成了抽噎和抽鼻子。他的怒火也已经平息，仅仅因为惩罚这个动作本身就发泄完了，随着怒气消退，他感到了某种尴尬。即使没有后悔，他至少是感到不安——不确定该如何对待她、如何与她说话——于是他尽可能地掩饰自己的不安，忙着刮鱼鳞、清理鱼，大声地折断柴火……一个更聪明的女人或许会从他的举止和动作中猜出他的尴尬，并懂得如何将其转化为悔恨以获取优势；而艾达坐在苔藓铺的床铺上蜷缩着，忍受着疼痛，除了几声不得体的抽鼻子之外，找不到更有效的抗议方式来对付这种虐待。随着每一个沉默的时刻过去，他的地位变得更强，她的更弱；他无意识地察觉到她对这种新的、残酷关系的默认，当他——头也不回地——说"过来，如果你想吃晚饭的话"时，不用看他就知道她会听从他的话，接过他给的食物吃起来。
+
+当他端着装满水的锅回来时，她那嘈杂的嚎啕已经变成了抽噎和抽鼻子。他的怒火也已经平息，仅仅因为惩罚这个动作本身就发泄完了，随着怒气消退，他感到了某种尴尬。即使没有后悔，他至少是感到不安——不确定该如何对待她、如何与她说话——于是他尽可能地掩饰自己的不安，忙着刮鱼鳞、清理鱼，大声地折断柴火……一个更聪明的女人或许会从他的举止和动作中猜出他的尴尬，并懂得如何将其转化为悔恨以获取优势；而艾达坐在苔藓铺的床铺上蜷缩着，忍受着疼痛，除了几声不得体的抽鼻子之外，找不到更有效的抗议方式来对付这种虐待。随着每一个沉默的时刻过去，他的地位变得更强，她的更弱；他无意识地察觉到她对这种新的、残酷关系的默认，当他——侧过头去——说“过来，如果你想吃晚饭的话”时，不用看他就知道她会听从他的话，接过他给的食物吃起来。
 
 ---
 
-他们讨论过这件事一次，而且非常简短——在一顿默默吃完的饭的尾声。饱腹带来勇气和信心；艾达吃饱了，精神振作了一些，试着用赌气的口吻说"你对我太残忍了"。
+他们讨论过这件事一次，而且非常简短——在一顿默默吃完的饭的尾声。饱腹带来勇气和信心；艾达吃饱了，精神振作了一些，试着用赌气的口吻说“你对我太残忍了”。
 
-回答是："你活该。"
+回答是：“你活该。”
 
 在这不祥的开场白之后，她花了两三分钟才决定下一句话说什么。
 
-"我相信，"她含泪颤声说，"你把我背上的皮都打掉了。"
+“我相信，”她含泪颤声说，“你把我背上的皮都打掉了。”
 
-"胡说！"他简短地说。但那是事实。
+“胡说！”他简短地说。确实如此。
 
 ---
 

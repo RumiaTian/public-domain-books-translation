@@ -10,11 +10,9 @@ Christopher repaired to Roxhythe’s room, and found him in the act of writing t
 ===Chinese===
 坐马车去鹿特丹（Rotterdam）的一路，克里斯托弗（Christopher）那份兴奋怎么也按捺不住，直把罗克斯海斯（Roxhythe）逗得有趣。
 
-一到客栈，罗克斯海斯便退回自己房里，留下克里斯托弗向店主解释：他家大人贵体十分违和，务必绝对清静。起初店主并不乐意店里住个病人，可待到切切实实地明白过来这位罗克斯海斯是英格兰来的爵爷、出手又极其阔绰，他的反对便烟消云散了。
+一到客栈，罗克斯海斯便退回自己房里，留下克里斯托弗向店主解释：他家爵爷贵体十分违和，务必绝对清静。起初店主并不乐意店里住个病人，可待到切切实实地明白过来这位罗克斯海斯是英格兰来的爵爷、出手又极其阔绰，他的反对便烟消云散了。
 
 克里斯托弗回到罗克斯海斯房中，见他正在给斯塔尔（de Staal）写信。
-
----
 
 ===Original===
 My lord refused his proffered services, and finished the letter with a flourish.
@@ -30,15 +28,13 @@ My lord refused his proffered services, and finished the letter with a flourish.
 ===Chinese===
 爵爷谢绝了他殷勤自荐的效劳，笔锋一挥，收束了信尾。
 
-“叫店主把信送到王子街（Prinsen Straat）19 号去，克里斯。”
+“叫店主把信送到亲王街（Prinsen Straat）19 号去，克里斯。”
 
 “我送去吧，先生。”
 
 “我的好孩子，照我吩咐的做。”
 
 “是，先生，”克里斯托弗受了训诫，老老实实把信送走了。
-
----
 
 ===Original===
 “Has M. the Spy arrived?” asked Roxhythe on his return.
@@ -58,8 +54,6 @@ Presently Christopher went downstairs again, on some pretext or other, and took 
 
 不大工夫，克里斯托弗又寻了个由头下楼，装作随意地朝咖啡室里扫了一眼。密探不在那儿，可他正要转身走时，外头的鹅卵石街上响起了马蹄声。克里斯托弗只觉得自己已然深深陷进了密谋里头，便装出毫不理会的样子，信步朝楼梯踱去。
 
----
-
 ===Original===
 “Party o’ three,” rumbled the landlord, coming out of an inner room. “Plague take them, we’re nearly full already.”
 
@@ -73,8 +67,6 @@ He waddled away to the door and set it wide. Through it Christopher caught a gli
 他摇摇摆摆走到门口，把门敞开。门开处，克里斯托弗瞥见了那几位新来的。其中两个背对着他，第三个走上前来同店主搭话。此人衣着一素到底，一派顶顶体面的样子。克里斯托弗全然不认得他。随后，另外两人里有一个转过身来——正是那密探。他强自镇定地上了楼，一颗心却在腔子里擂鼓，待他一头闯进罗克斯海斯房里时，两只眼睛兴奋得闪闪放光。
 
 “恶鬼抓了你去，克里斯托弗！又怎么了？”罗克斯海斯掀开一只沉甸甸的眼皮，抗议道。
-
----
 
 ===Original===
 “He hath arrived!”
@@ -94,8 +86,6 @@ The other eye opened with an effort.
 
 “不！”克里斯托弗红了脸。“可您总得承认，这实在刺激得紧，先生！”
 
----
-
 ===Original===
 My lord yawned and prepared to go asleep again.
 
@@ -110,8 +100,6 @@ My lord yawned and prepared to go asleep again.
 
 “我可不宁愿，”克里斯托弗回嘴。“我发誓，我这辈子从没这么快活过。您竟能就这样睡得着，我才奇怪呢！”
 
----
-
 ===Original===
 “I cannot with so much chatter in my ear,” complained his lordship. He opened his eyes to watch Christopher laugh. He always averred that to see Chris laugh afforded him much pleasure.
 
@@ -124,7 +112,7 @@ My lord yawned and prepared to go asleep again.
 “Go away!” begged Roxhythe.
 
 ===Chinese===
-“耳边这么多聒噪，我睡不着，”大人抱怨道。他睁开眼睛，看克里斯托弗笑。他向来一口咬定，看克里斯发笑是一件赏心乐事。
+“耳边这么多聒噪，我睡不着，”爵爷抱怨道。他睁开眼睛，看克里斯托弗笑。他向来一口咬定，看克里斯发笑是一件赏心乐事。
 
 “那么，我可以出去么，先生？”达特（Dart）沉不住气地问。
 
@@ -134,15 +122,11 @@ My lord yawned and prepared to go asleep again.
 
 “去吧去吧！”罗克斯海斯央告道。
 
----
-
 ===Original===
 Christopher found Rotterdam a prosperous town. He walked about its streets for some time, and in the course of his peregrinations, met a fat tradesman with whom he had speech. He wanted to hear the tradesman’s views on State Affairs, and what his feelings were towards the Prince of Orange. It seemed that the man was a butcher. He gave Christopher a long account of the price of meat. He deplored the fact that three of his bullocks, all very fine and in their prime, had lately sickened and died of a mysterious disease. He had dark suspicions that this was the work of a certain enemy of his who lived at the other end of the town and boasted that his custom was far greater than Mynheer Dagvelt’s. Christopher, only half comprehending, tried in broken Dutch to bring the conversation round to the Prince. Mynheer Dagvelt told him that his neighbour had had a spite against him from the day that two of his customers left him to deal with the far superior Dagvelt. Disgruntled, Christopher passed on his way.
 
 ===Chinese===
 克里斯托弗发觉鹿特丹是个富庶的城。他在街上逛了一阵，闲游途中结识了一个胖胖的买卖人，同他攀谈起来。他原想听听这位买卖人对国事的高见，以及对奥兰治亲王（Prince of Orange）的观感如何。看样子，这位是个屠户。他给克里斯托弗絮絮讲了半晌肉价，又痛心疾首地说起：他有三头顶好的壮年公牛，近来染上一场怪病，一病死了。他满腹疑影，认定这是城中另一头某个冤家下的毒手——那人还成日吹嘘，说他的主顾远比达格费尔特先生（Mynheer Dagvelt）的多。克里斯托弗一知半解，结结巴巴地用荷兰话想把话头引到亲王身上。达格费尔特先生却告诉他：打从有两位主顾撇下那邻居、转来光顾远比他高明的达格费尔特那天起，那家伙就同他结下了仇。克里斯托弗败了兴，自管自上路去了。
-
----
 
 ===Original===
 He returned to the Flaming Sun shortly after sundown. Roxhythe had shaken off some of his sleepiness and was studying a map of Holland. He had changed his clothes and his nails had been carefully polished. He looked up as Christopher entered, and smiled.
@@ -161,8 +145,6 @@ John put his head in at the door with the news that Mynheer de Staal was below. 
 克里斯托弗没提他同达格费尔特先生的那番遭际。
 
 约翰（John）从门口探进头来，禀报斯塔尔先生在楼下。罗克斯海斯点点头。
-
----
 
 ===Original===
 “At once, John.”
@@ -186,8 +168,6 @@ Christopher was between him and Roxhythe, obscuring the latter. A pair of gentle
 
 克里斯托弗正站在他与罗克斯海斯之间，挡住了后者的身影。一双温柔的蓝眼睛抬起来，望进他的脸，那清秀的唇边噙着一丝迟疑的笑。
 
----
-
 ===Original===
 “Milor’﻿—Roxhyt’e?” said de Staal.
 
@@ -206,8 +186,6 @@ Roxhythe had pulled himself out of his chair, and now he came forward, hands out
 
 “爵爷！”那温柔的声音颤着。罗克斯海斯还没来得及拦，斯塔尔已把双手捧到唇边。“爵爷！啊，爵爷……！隔了这么多年，又能见着您！”他说的是荷兰话。
 
----
-
 ===Original===
 “And you, de Staal! You are well?” Roxhythe’s English accent had disappeared.
 
@@ -225,8 +203,6 @@ Roxhythe led him to a chair.
 罗克斯海斯引他到一张椅子上坐了。
 
 “你想我们了吧，斯塔尔？咳，我们也想你，还想那些老朋友们。有时候，我和我家小主人也真想再看一眼那些旧游之地呢。”
-
----
 
 ===Original===
 “Ah, the Prince! He is well? He is happy in his England?”
@@ -250,8 +226,6 @@ De Staal regarded him wistfully.
 
 斯塔尔怅然望着他。
 
----
-
 ===Original===
 “We heard how great you are in England, milor’; how powerful; what a courtier. Eh, eh! And it likes you, that life?”
 
@@ -266,8 +240,6 @@ De Staal nodded slowly. His eyes never left Roxhythe’s face.
 
 斯塔尔缓缓点头。他的眼睛一刻也没离开罗克斯海斯的脸。
 
----
-
 ===Original===
 “You find me changed?” asked my lord.
 
@@ -281,8 +253,6 @@ De Staal nodded slowly. His eyes never left Roxhythe’s face.
 “有一点儿，”斯塔尔承认。“从前光洁的地方起了纹路，您的眼睛也不似从前那般亮了。”
 
 “那是年岁，”罗克斯海斯笑道。
-
----
 
 ===Original===
 “It is the soft living,” replied de Staal. “I do not see the soldier, milor’.”
@@ -302,8 +272,6 @@ My lord gave a strange little sigh.
 
 “你倒叫我又有点想重做一回流浪汉了。”他笑得颇为歪斜。“你接到我的信，很意外吧？”
 
----
-
 ===Original===
 “I could not believe mine eyes! The sight of ‘Roxhyt’e’ across the page stunned me. I came as soon as I could leave the house. You want my help?”
 
@@ -321,8 +289,6 @@ Christopher cleared his throat. De Staal was a pathetic figure, and these calm 
 “不然您不会派人召我来的，爵爷。”
 
 克里斯托弗清了清喉咙。斯塔尔那模样叫人心酸，而这几句心平气和的话，说得竟没有一丝怨怼，忽然刺得他眼眶发热。
-
----
 
 ===Original===
 Roxhythe did not expostulate.
@@ -342,8 +308,6 @@ Roxhythe did not expostulate.
 
 “是啊，可这回要紧得多。”
 
----
-
 ===Original===
 “Your life is in danger?”
 
@@ -358,8 +322,6 @@ Roxhythe did not expostulate.
 
 “啊！您要杀他？”
 
----
-
 ===Original===
 Roxhythe bit his lip.
 
@@ -373,8 +335,6 @@ Roxhythe bit his lip.
 “他们一共三个人，不然我兴许真会动心。不，我把他留在这儿。斯塔尔，我要你到楼下放话，说我当真病了——记住，你从来不曾见过我——还说我不能受搅扰。只许克里斯和我的仆人进我的房间，你呢，每天都来，直到我从海牙回来。我指望三四天后就动身回来。你肯办么？”
 
 “爵爷！”斯塔尔满脸都是责备。“您竟问我肯不肯？”
-
----
 
 ===Original===
 “You will. Another thing. I want you to procure me a horse, and to stall it for me until I come to fetch it. You’ll do that too?”
@@ -393,8 +353,6 @@ De Staal nodded.
 “走窗户。蒙你允准，今夜剩下的时辰，我就在你那儿过了。”
 
 斯塔尔点点头。
-
----
 
 ===Original===
 “I wish I were coming!” said Christopher suddenly.
@@ -418,8 +376,6 @@ De Staal looked enquiringly from one to the other. Roxhythe translated.
 
 “啊哈！冒险这玩意儿很对你的胃口，嗯？”
 
----
-
 ===Original===
 “I should like to be there, to help Lord Roxhythe.”
 
@@ -442,8 +398,6 @@ De Staal smiled approvingly.
 
 “您要是肯带我去就好了，先生！”克里斯托弗满眼恳求地望着他。
 
----
-
 ===Original===
 “De Staal, why must you put such ideas into the child’s head? No, Chris, it’s impossible.”
 
@@ -462,8 +416,6 @@ Christopher was not appeased.
 
 克里斯托弗并没有因此消气。
 
----
-
 ===Original===
 “It is so little to do, sir!”
 
@@ -477,8 +429,6 @@ Christopher was silent. He escorted de Staal part of the way home, and again he 
 “克里斯，这是你头一回干密行，就想着挑大梁了！我交给你的差事，本就够难的了。放心，那件事干系非小。”
 
 克里斯托弗不作声了。他送斯塔尔走了一程回家的路，路上又把这话头提了起来。
-
----
 
 ===Original===
 “I would I might prevail upon my lord to take me with him, mynheer.”
@@ -498,8 +448,6 @@ Christopher was silent. He escorted de Staal part of the way home, and again he 
 
 “可不是。他很看得起你的，达特先生。”
 
----
-
 ===Original===
 “Oh, is that true?”
 
@@ -517,8 +465,6 @@ De Staal cast him a shrewd glance.
 “不是真话，我不说。他同我讲，你是位——秘书中的王子。爵爷可不常很看得起一个人。……你喜欢他，是不是？”
 
 “是的，”克里斯托弗说。“可我弄不懂他。”
-
----
 
 ===Original===
 “No one understands heem,” answered de Staal placidly. “He ees what you English call﻿—enigma. He ees a ver’ grit man. He throw a spell over you, hein? He make you do what he say?”
@@ -538,8 +484,6 @@ De Staal cast him a shrewd glance.
 
 “不是。他有时候很——很——”
 
----
-
 ===Original===
 “He make you angry, *hein*?”
 
@@ -557,8 +501,6 @@ De Staal cast him a shrewd glance.
 “我知道。他是这个做派。他说什么你只管做，千万别——你们那个词儿怎么说来着？——跟他争。”
 
 “这我正在学呢！”克里斯托弗做了个怪脸。
-
----
 
 ===Original===
 “T’at ees well. You will love heem ver’ mooch one day, only, I warn you, do not love heem too mooch, for he ees Roxhyt’e, and he not care for any one save heemself and hees Prince.”
@@ -578,8 +520,6 @@ De Staal cast him a shrewd glance.
 
 “可是先生，我怎么会受伤呢？”
 
----
-
 ===Original===
 “Eef you love a man ver’ deeply, t’at man he have de power to hurt you ver’ mooch. Me, I love heem ver’ gritly, but I know t’at he ees﻿—Roxhyt’e. One day perhaps he hurt you ver’ mooch eef you not take care. So I warn you.”
 
@@ -598,8 +538,6 @@ De Staal cast him a shrewd glance.
 
 “但愿不至于，”克里斯托弗郑重地说。
 
----
-
 ===Original===
 On his way back to the Flaming Sun, he decided that de Staal was very charming, but very morbid. He gave not another thought to the evening’s conversation.
 
@@ -613,8 +551,6 @@ He could hardly possess his soul in patience during the rest of the day, and Rox
 次日晌午前，斯塔尔来探望爵爷，克里斯托弗把他送出了客栈。为了让所有耳朵够得着的人都听得真切，斯塔尔就他家“病人”的调理，给了克里斯托弗一番细细的嘱咐。克里斯托弗但愿那密探就在近旁。
 
 那天剩下的时辰，他怎么也沉不下心神耐着性子；而罗克斯海斯的四平八稳，在他眼里简直是桩奇事。
-
----
 
 ===Original===
 “One would think you were trying to get out of the way,” my lord twitted him. “I only hope you will not run your head into a noose while I am gone, in your lust for adventure. Sit down and write to your brother.”
@@ -634,8 +570,6 @@ Christopher looked up.
 
 克里斯托弗抬起头来。
 
----
-
 ===Original===
 “Oh, Roderick is not suspect, sir! He was engaged by De Witt himself.”
 
@@ -653,8 +587,6 @@ Christopher looked up.
 “如今是了。”
 
 “哦！”罗克斯海斯说。
-
----
 
 ===Original===
 Christopher scratched away at the parchment.
@@ -674,8 +606,6 @@ Christopher obeyed, and handed it over to him.
 
 “没有别的吩咐了，先生？”
 
----
-
 ===Original===
 “I think not. You know all that you have to do. Keep Mynheer Spy content, and listen every night for the hoot of an owl, twice repeated.”
 
@@ -694,8 +624,6 @@ At half-past ten he was ready to start. A voluminous cloak concealed his rich ri
 
 十点半，他整装待发。一件宽大的斗篷罩住了他华贵的骑装，脚上蹬着沉重的高筒靴。他把手套塞进腰带，戴上海狸皮帽。
 
----
-
 ===Original===
 “So it is fare ye well, Chris! You took that package to de Staal?”
 
@@ -713,8 +641,6 @@ Roxhythe opened the window softly, and looked out. It was very dark.
 罗克斯海斯轻轻推开窗，向外望了望。天很黑。
 
 “这位密探先生，警戒得也不怎么样嘛，”他说。“你方才说，他在玩皮凯特牌（picquet）？”
-
----
 
 ===Original===
 “Five minutes ago he was. But you had best hasten.”
@@ -737,8 +663,6 @@ The two hands gripped. Then Roxhythe swung one leg over the sill.
 “我的事没什么可怕的。”他凝视了克里斯托弗片刻。“没有你，孩子，这事我办不成。”
 
 两只手紧紧一握。随后罗克斯海斯抬起一条腿，跨上窗台。
-
----
 
 ===Original===
 “Quickly, Chris! The rope.”

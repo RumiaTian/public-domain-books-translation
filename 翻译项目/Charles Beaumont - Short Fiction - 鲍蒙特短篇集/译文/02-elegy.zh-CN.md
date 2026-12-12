@@ -90,6 +90,7 @@ Captain Webber looked for a long moment at Mr. Friden and began to pace nervous
 “I believe, Friden, that before we do any more talking I’ll see this city for myself.”
 
 ===Chinese===
+
 “是，长官，在一颗小行星上。”
 
 韦伯船长久久地注视着弗里登先生，随即焦躁地踱起步来。
@@ -99,8 +100,6 @@ Captain Webber looked for a long moment at Mr. Friden and began to pace nervous
 “是，长官，我知道。所以我才让彼得森中尉来禀报您。”
 
 “我看这样，弗里登，话说到这儿，我得亲眼去瞧瞧这座城。”
-
----
 
 ===Original===
 Captain Webber, Lieutenant Peterson and Mr. Friden walked from the room down a long corridor and into a smaller room. Captain Webber put his eye to a circular glass and tapped his foot.
@@ -338,6 +337,7 @@ Captain Webber saluted tiredly and walked back down the long corridor. He paused
 “Cows,” said Captain Webber bracing himself.
 
 ===Chinese===
+
 年轻人淡淡一笑，走了出去。
 
 “我心里有点发慌，弗里登；我想回舱里去。你来负责，让大家待命，等我的命令。”
@@ -345,8 +345,6 @@ Captain Webber saluted tiredly and walked back down the long corridor. He paused
 韦伯船长疲惫地敬了个礼，沿长廊往回走。机器陡然轰鸣得更响时，他停了停，蹭蹭面颊，走进了那间小屋。
 
 “奶牛。”韦伯船长说，绷紧了身子。
-
----
 
 ===Original===
 The fiery leg fell into the cool air, heating it, causing it to smoke; it burnt into the green grass and licked a craterous hole. There were fireflags and firesparks, hisses and explosions and the weary groaning sound of a great beast suddenly roused from sleep.
@@ -414,11 +412,12 @@ Distant and near, houses of stone and brick and wood, painted all colors, small,
 “Strange but familiar,” said Lieutenant Peterson, picking up a rock.
 
 ===Chinese===
+
 “还有那儿，右边！”
 
 一座三十层高的钢楼，楼顶近旁悬着一朵粉色的云。隔着一道树篱，是一顶棕色帐篷，帐篷前有个烧烤坑，烟囱里的烟直挺挺地升起一条带子。
 
-奇特威克先生眨眨眼，眯缝起来。“你们看见了吗？”
+奇特威克先生眨眨眼，眯缝起来。“你们看见什么了？”
 
 远处和近处，石头、砖头、木头的房子，漆成各式颜色，有小的，有大的；更远处，金色的麦田，每一块被不同的风朝不同的方向吹拂。
 
@@ -492,13 +491,14 @@ Captain Webber shifted uncomfortably. He glanced around the room at the lace cur
 “Mr. Greypoole, I’d like to ask some questions.”
 
 ===Chinese===
+
 “那么您*也*是从地球来的？”
 
 “老天，正是！不过现在，咱们找个地方，舒舒服服地聊聊吧。”格雷普尔先生顺着一条小径大步走去，经过烧焦的树木和下层灌木。“您知道吗，船长，上回交付之后，我的日历就出了毛病。我干自己这行是称职的，可我不是技师，确实不是：再说，您或者您的哪位部下，无疑准能把那小玩意儿修好，嗯？到了。”
 
 他们走上一座木门廊，穿过一扇装着铁丝纱网的门；彼得森中尉在前，然后是韦伯船长、弗里登先生和其余船员。格雷普尔先生跟在后面。
 
-“诸位多多包涵——好久没客人了。请坐，那儿，那儿。那么，有什么消息——关于『老家』，我可以这么说吗？”小个子男人凝视着。
+“诸位多多包涵——好久没客人了。请坐，那儿，那儿。那么，有什么消息——关于‘老家’，我可以这么说吗？”小个子男人凝视着。
 
 韦伯船长不自在地动了动。他环视屋里的花边窗帘、针刺挂毯和薰衣草色的墙纸。
 
@@ -516,6 +516,7 @@ Captain Webber exhaled and rose.
 The men left the room.
 
 ===Chinese===
+
 “当然，当然。不过首先，值此良机——”小个子男人细细端详每一个人，然后摇摇头，“——啊，你们都喜欢酒吧？好酒？”
 
 他低头钻过一扇小门。
@@ -525,8 +526,6 @@ The men left the room.
 “先别急着七嘴八舌，”他低声说。“谁有主意？没有？那就快，四处探探——弗里登，你留在这儿；其他人，去看看能发现什么。我不大喜欢这儿的样子。”
 
 众人离开了房间。
-
----
 
 ===Original===
 Mr. Chitterwick made his way along a hedgerow, feeling cautiously and maintaining a delicate balance. When he came to a doorway he stopped, squinted and entered.
@@ -538,6 +537,7 @@ Mr. Chitterwick began to tremble and he blinked furiously, reaching out and fin
 When he stepped upon the toe of a large man with a walrus mustache, he wheeled, located the sunlight and ran from the butcher shop.﻿ ﻿…
 
 ===Chinese===
+
 奇特威克先生沿着一道树篱摸索前行，小心翼翼地保持着微妙的平衡。走到一个门口时，他停下，眯了眯眼，走了进去。
 
 屋里又黑又静，气味刺鼻。奇特威克先生摸着走了几步，伸出手，碰到了像是生肉的东西；他飞快地缩回手。“对不起。”他说，接着，脸撞上一大块湿漉漉的红肉时，又“哦！”了一声。“我的天！”
@@ -545,8 +545,6 @@ When he stepped upon the toe of a large man with a walrus mustache, he wheeled, 
 奇特威克先生开始发抖，拼命眨着眼，伸手摸到的都是肉，又冷又硬，辨不出是什么。
 
 等他一脚踩上一个蓄着海象胡须的大个子的脚趾，他猛地转身，找准阳光的方向，从肉铺里逃了出去。……
-
----
 
 ===Original===
 The door of the temple opened with difficulty, which caused Mr. Milton to breathe unnaturally. Then, once inside, he gasped.
@@ -560,6 +558,7 @@ Even the air hung suspended, stationary.
 Mr. Milton left the temple.﻿ ﻿…
 
 ===Chinese===
+
 神庙的门艰难地开了，米尔顿先生的呼吸因此乱了节奏。而一走进去，他便倒抽一口气。
 
 一排又一排的人，手指伸展，嘴唇张开却僵住无声，身体匍匐在地板上。在一座奇异的黑色祭坛上，是一个满头银发的娇小女子，右手握着一支长长的酒神杖。
@@ -569,8 +568,6 @@ Mr. Milton left the temple.﻿ ﻿…
 连空气也悬停着，一动不动。
 
 米尔顿先生离开了神庙。……
-
----
 
 ===Original===
 There was a table and a woman on the table and people all around the woman on the table. Mr. Goeblin did not go a great distance from the doorway: he rubbed his eyes and stared.
@@ -584,6 +581,7 @@ A large man stood over the recumbent figure, his lusterless eyes regarding the c
 Mr. Goeblin moved.﻿ ﻿…
 
 ===Chinese===
+
 有一张台子，台子上有一个女人，女人周围围满了人。戈布林先生没敢离门口太远：他揉了揉眼睛，直盯盯地望着。
 
 那是间手术室。器械一应俱全，有些旧，多数都很旧，还有戴面罩的男男女女，手里握着锃亮的剪刀和寒光闪闪的锯子。上方是学生们的观摩窗：座位满员，过道满员。
@@ -593,8 +591,6 @@ Mr. Goeblin moved.﻿ ﻿…
 一个大个子男人俯身对着那仰卧的身影，无神的眼睛盯着那道紫红的切口，但他一动不动。护士们不动，学生们也不动。没有人动，尤其是台子上那个微笑着的中年女子。
 
 戈布林先生动了。……
-
----
 
 ===Original===
 “Hello!” said Lieutenant Peterson, after he had searched through eight long aisles of books, “Hello!”
@@ -628,6 +624,7 @@ Lieutenant Peterson climbed up the ladder, scowling; he reached the man and jabb
 Lieutenant Peterson looked into the eyes of the reading man and descended hastily and did not say goodbye.﻿ ﻿…
 
 ===Chinese===
+
 “下来——我要跟你说话！”
 
 梯子上的男人没有任何异常的举动：他保持着原来的样子，分毫未变。
@@ -635,8 +632,6 @@ Lieutenant Peterson looked into the eyes of the reading man and descended hastil
 彼得森中尉皱着眉爬上梯子；他够到那男人，伸指戳了一下。
 
 彼得森中尉看了看那读书人的眼睛，匆匆爬下梯子，连再见也没说。……
-
----
 
 ===Original===
 Mr. Greypoole reentered the living room with a tray of glasses. “This is apricot wine,” he announced, distributing the glasses, “But﻿—where are the others? Out for a walk? Ah well, they can drink theirs later. Incidentally, Captain, how many Guests did you bring? Last time it was only twelve. Not an extraordinary shipment, either: they all preferred the ordinary things. All but Mrs. Dominguez﻿—dear me, she was worth the carload herself. Wanted a zoo, can you imagine﻿—a regular zoo, with her put right in the birdhouse. Oh, they had a time putting that one up!”
@@ -650,6 +645,7 @@ Captain Webber shook his head and tossed down his drink.
 Mr. Greypoole leaned back in his chair and crossed a leg. “Ah,” he continued, “you have no idea how good this is. Once in a while it does get lonely for me here﻿—no man is an island, or how does it go? Why, I can remember when Mr. Waldmeyer first told me of this idea. ‘A grave responsibility,’ he said, ‘a *grave* responsibility.’ Mr. Waldmeyer has a keen sense of humor, needless to say.”
 
 ===Chinese===
+
 格雷普尔先生端着一托盘酒杯回到客厅。“这是杏子酒，”他一面分酒杯一面宣布，“可是——其他几位呢？散步去了？也好，他们那份回头再喝。对了，船长，这次您运来了几位贵宾？上回只有十二位。也不是什么特别的批次：他们全都偏爱平平常常的东西。只有多明格斯太太（Mrs. Dominguez）例外——天哪，她一个人就顶得上整整一车。想要一座动物园，您能想象吗——一座像模像样的动物园，还把她自己安置在鸟舍正当中。哦，为了安那个，他们可费了大劲了！”
 
 格雷普尔先生咯咯笑了，呷了一口酒。
@@ -658,7 +654,7 @@ Mr. Greypoole leaned back in his chair and crossed a leg. “Ah,” he continue
 
 韦伯船长摇摇头，一仰脖把酒干了。
 
-格雷普尔先生往椅背上一靠，跷起二郎腿。“啊，”他接着说，“您不知道这有多舒坦。我在这儿偶尔也确实孤单——谁都不是一座孤岛，是不是这么说的？嗨，我还记得瓦尔德迈耶先生（Mr. Waldmeyer）头一回跟我讲起这个主意的时候。『一份重大的责任，』他说，『一份*重如坟墓*的责任。』不用说，瓦尔德迈耶先生有着敏锐的幽默感。”
+格雷普尔先生往椅背上一靠，跷起二郎腿。“啊，”他接着说，“您不知道这有多舒坦。我在这儿偶尔也确实孤单——谁都不是一座孤岛，是不是这么说的？嗨，我还记得瓦尔德迈耶先生（Mr. Waldmeyer）头一回跟我讲起这个主意的时候。‘一份重大的责任，’他说，‘一份*重如坟墓*的责任。’不用说，瓦尔德迈耶先生有着敏锐的幽默感。”
 
 ===Original===
 Captain Webber looked out the window. A small child on roller skates stood still on the sidewalk. Mr. Greypoole laughed.
@@ -670,6 +666,7 @@ Captain Webber looked out the window. A small child on roller skates stood still
 Mr. Friden drummed his fingers upon the arm of a chair, surveyed his empty glass and hiccuped softly.
 
 ===Chinese===
+
 韦伯船长望向窗外。一个穿旱冰鞋的小孩一动不动地立在人行道上。格雷普尔先生笑了。
 
 “酒喝完了？好。该解释解释了，不过在那之前，或许您愿意陪我在这园子里稍稍转一圈？”
@@ -677,8 +674,6 @@ Mr. Friden drummed his fingers upon the arm of a chair, surveyed his empty glas
 “好。弗里登，你留在这儿等他们回来。”韦伯船长连眨了好几下眼，又短促地皱了皱眉，然后和格雷普尔先生走上门廊，下了台阶。
 
 弗里登先生的手指在椅子扶手上敲着，端详着空杯子，轻轻打了个嗝。
-
----
 
 ===Original===
 “I do wish you’d landed your ship elsewhere, Captain. Mr. Bellefont was quite particular and, as you can see, his park is hopelessly disfigured.”
@@ -720,6 +715,7 @@ Mr. Greypoole shrugged and pointed and they went into an office building which 
 Mr. Greypoole nodded his head slowly, somehow, sadder than before.
 
 ===Chinese===
+
 “格雷普尔先生，我们*必须*谈一谈。”
 
 格雷普尔先生耸耸肩，指了指，他们便走进一座办公楼，楼里挤满了纹丝不动的男人、女人和孩子。
@@ -728,7 +724,7 @@ Mr. Greypoole nodded his head slowly, somehow, sadder than before.
 
 “我当然以为你们是林苑那边来的人。”
 
-“我完全不知道您在说什么。我们来自地球。他们要打另一场战争，说是『最后一战』，我们乘那艘火箭逃出来，朝火星去。可半路出了岔子——一个叫阿普尔顿的家伙拔了枪，还有人对火星人看不顺眼——这个就不细说了；人家容不下我们，火星去不成。接着又出了别的岔子，很快就迷了航，只剩下一点点燃料和给养。后来弗里登先生发现了这座城，不管它到底是什么，我们的燃料还够降落，就降下来了。”
+“我完全不知道您在说什么。我们来自地球。他们要打另一场战争，说是‘最后一战’，我们乘那艘火箭逃出来，朝火星去。可半路出了岔子——一个叫阿普尔顿的家伙拔了枪，还有人对火星人看不顺眼——这个就不细说了；人家容不下我们，火星去不成。接着又出了别的岔子，很快就迷了航，只剩下一点点燃料和给养。后来弗里登先生发现了这座城，不管它到底是什么，我们的燃料还够降落，就降下来了。”
 
 格雷普尔先生缓缓点头，不知怎的，比先前更黯然了。
 
@@ -760,6 +756,7 @@ Mr. Greypoole smiled.
 “Captain, you are in a cemetery.”
 
 ===Chinese===
+
 “不，不——请您试着明白。你们不可能，万万不可能跟我们这儿的生活合拍。”
 
 韦伯船长瞥了瞥那些一动不动的人们。“为什么不能？”接着他吼了起来，“这是什么地方？*我到底在哪儿？*”
@@ -767,8 +764,6 @@ Mr. Greypoole smiled.
 格雷普尔先生微微一笑。
 
 “船长，您在一座墓园里。”
-
----
 
 ===Original===
 “Good work, Peterson!”
@@ -868,6 +863,7 @@ Mr. Milton said, “It doesn’t make any sense! There haven’t been cemeterie
 For a few moments there was complete and utter silence in the lobby of the building.
 
 ===Chinese===
+
 米尔顿先生说：“这根本讲不通！墓园早就绝迹多少年了。就算这是真的，为什么非要大老远穿过太空，跑到一颗小行星上来？这些东西建在地球上不是一样嘛。”
 
 “再说，人死了，谁还要这一切呢？”
@@ -875,8 +871,6 @@ For a few moments there was complete and utter silence in the lobby of the build
 “你是说，这些人全都死了？”
 
 有那么片刻，楼房门厅里一片彻底的死寂。
-
----
 
 ===Original===
 “Are those things true, that we read in your booklet?” asked Captain Webber after Lieutenant Peterson had brought in the prisoner.
@@ -918,13 +912,14 @@ Mr. Goeblin shuddered.
 “Then too, Mr. Waldmeyer worried about those new societies with their dreadful ideas about cremation﻿—you can see what that sort of thing could do to the undertaking business? His plan caught on, however, and soon we were having to turn away Guests.”
 
 ===Chinese===
+
 “*然后呢？*”
 
 “这个，诸位，正如你们所知，极乐林苑是地球上首屈一指的殡葬机构。而且，简而言之，随着对行星、卫星等等的持续勘探，我们的瓦尔德迈耶先生想出了这个方案：为了把理想的来世奉献给各位贵宾，我们买下了这颗小行星。凭着巨大的业务量和惊人的周转量，可以说，我们把科学家班子聚在一起，他们拿出了这个计划——复制贵宾生前最热爱的确切环境，保证他享有清静、永恒（如各位所见，这是*非常*要紧的一条），以及一切在地球上办不到的小事。”
 
 “为什么在这儿？同样的东西在地球上就能办，干吗要跑到一百万英里外？”
 
-“我的通讯系统坏了，恐怕有些日子没收到办事处的消息了——不过，我倒是听说要打仗了？这就是个例子，船长；地面上新式炸弹啦什么的层出不穷，在那底下，谁也保不准自己的身子骨。”
+“我的通讯系统坏了，恐怕有些日子没收到办事处的消息了——不过，我倒是听说要打仗了？*正是*这个道理，船长；地面上新式炸弹啦什么的层出不穷，在那底下，谁也保不准自己安不安全。”
 
 “嗯。”韦伯船长说。
 
@@ -940,6 +935,7 @@ The little man seemed to blush; he lowered his eyes. “I was head caretaker, yo
 “The covering that seals in the conditioning. Nothing can get out, nothing get in﻿—except things like rockets. Then, it’s self-sealing, needless to say. But to get on, Captain. With all the technical advancements, it soon got to where there was no real work to be done here; they threw up the film and coated us with their preservative or, as they put it, Eternifier, and﻿—well, with the exception of my calendar and the communications system, everything’s worked perfectly, including myself.”
 
 ===Chinese===
+
 “那么您在这儿是什么角色，格雷普尔先生？”
 
 小个子男人像是脸红了；他垂下眼睛。“我原是总看管人，您瞧。可我身子骨不好——胃病、肝、心悸，这么那样的一大堆；于是，我决定让他们……*改变*我。他们对我全身开动了各式各样的机器，往我体内灌满了液体，等我到了这儿，嘿，可以说，我自己差不多就是一台机器了！不过幸好，他们还留下了不少格雷普尔的成分。我只知道，每当那层膜被穿破，我就醒来，变成一台机器，按部就班又千头万绪地履行我分内的职责，然后——”
@@ -947,8 +943,6 @@ The little man seemed to blush; he lowered his eyes. “I was head caretaker, yo
 “膜？”
 
 “就是把种种调控封在里头的那层外膜。什么都出不去，什么都进不来——火箭之类的东西除外。那种时候，膜自会愈合，这不必说。言归正传，船长。随着种种技术进步，很快就到了这一步：这儿没有真正的活儿可干了；他们张起那层膜，给我们涂上他们的防腐剂，或者按他们的叫法，永生剂（Eternifier），于是——除了我的日历和通讯系统，一切都运转完美，包括我自己。”
-
----
 
 ===Original===
 No one said anything for a while. Then Captain Webber said, with great slowness, “You’re lying. This is all a crazy, hideous plot.” The little man chuckled at the word plot.
@@ -964,11 +958,12 @@ Mr. Greypoole winced.
 “And furthermore,” continued the captain, “this whole concept is ridiculous.”
 
 ===Chinese===
+
 有一阵子谁都没作声。然后韦伯船长极缓慢地说：“你在撒谎。这一切是个疯狂的、阴森的阴谋。”听到“阴谋”二字，小个子男人咯咯笑了。
 
 “首先，地球上早已没有任何墓园或任何形式的墓园——有多少年了，弗里登？”
 
-弗里登先生盯着自己的手指。“多少年了。”
+弗里登先生盯着自己的手指。“很多很多年了。”
 
 “正是。现在只有公共焚化炉。”
 
@@ -990,9 +985,10 @@ The little man waved his hand, offendedly.
 “There are lakes and farms and all we need to make a new start﻿—more than we’d hoped for, much more.”
 
 ===Chinese===
+
 奇特威克先生把册子扔在地上，发起抖来。“我们本该待在家里的。”他对一个年轻女子说，那女子没有回答。
 
-“格雷普尔先生，”韦伯说，“我想你知道的比你说的多。听说我们不是你等的人时，你好像并不怎么吃惊；现在我告诉你，你的『极乐林苑』和与之相关的所有人早就死了不知多少年，你好像也不怎么吃惊。那么，何必装出对我们的来历那么感兴趣的样子，何必——”
+“格雷普尔先生，”韦伯说，“我想你知道的比你说的多。听说我们不是你等的人时，你好像并不怎么吃惊；现在我告诉你，你的‘极乐林苑’和与之相关的所有人早就死了不知多少年，你好像也不怎么吃惊。那么，何必装出对我们的来历那么感兴趣的样子，何必——”
 
 从格雷普尔先生那里传来一阵微弱的低语：“好机器就是要查了又查。”除此之外他什么也没说。
 
@@ -1030,6 +1026,7 @@ Mr. Greypoole clucked his tongue. “Mr. Waldmeyer certainly did look ahead,�
 Captain Webber signaled. They left the building and walked by the foot of a white mountain.
 
 ===Chinese===
+
 格雷普尔先生啧了啧舌。“瓦尔德迈耶先生确实深谋远虑，”他咕哝道，“确实*深谋远虑*。”
 
 “现在咱们能开诚布公了吗？你愿意帮我们吗？”
@@ -1037,8 +1034,6 @@ Captain Webber signaled. They left the building and walked by the foot of a whit
 “愿意，船长，我愿意帮你们。咱们回你们的火箭去吧。”格雷普尔先生笑了。“到了那儿，事情会好办些。”
 
 韦伯船长打了个手势。众人离开那座楼，沿着一座白山的山脚走去。
-
----
 
 ===Original===
 They passed a garden with little spotted trees and flowers, a brown desert of shifting sands and a striped tent; they walked by strawberry fields and airplane hangars and coal mines; tiny yellow cottages, cramped apartments, fluted houses and Tudor houses and houses without description.﻿ ﻿…
@@ -1080,13 +1075,14 @@ Cross-breezes ruffled the men’s hair.
 “To *begin*, when from the moment of your departure you had wars of your own, and killed, and hurled mocking prejudice against a race of people not like you, a race who rejected and cast you out into space again! From your own account! No gentlemen, I am truly sorry. It may be that I misjudged those of you who are left, or rather, that Happy Glades misjudged you. You may mean well, after all﻿—and, of course, the location of this asteroid was so planned by the Board as to be uncharted forever. But﻿—oh, I am sorry.” Mr. Greypoole sighed.
 
 ===Chinese===
+
 “我不明白。”他说。
 
 “可你们都看到了，你们每一位，这里的圆满，说明书里所说的那种永恒幸福的品质？”
 
 “是的……我们看到了。”
 
-“这里有幸福，有手足之情，这里从未有过战争、仇恨或偏见。而你们呢，当初人多势众，为躲避战争和仇恨离开地球，亲口说是三十个人，如今只剩六个，却想*在这里*开始生活？”
+“这里有幸福，有手足之情，这里从未有过战争、仇恨或偏见。而你们呢，当初人多势众，为躲避战争和仇恨离开地球，照你们自己说原本人数众多，如今只剩六个，却想*在这里*开始生活？”
 
 穿堂风拂乱了众人的头发。
 
@@ -1106,11 +1102,12 @@ Captain Webber was gazing at a herd of cows in the distance.
 “Yes, yes?”
 
 ===Chinese===
+
 “他这话什么意思？”弗里登先生和彼得森中尉齐声问。
 
 韦伯船长正望着远处的一群奶牛出神。
 
-“你说『抱歉』，是什么意思？”弗里登先生追问。
+“你说‘抱歉’，是什么意思？”弗里登先生追问。
 
 “这个嘛。……”
 
@@ -1144,13 +1141,12 @@ Captain Webber looked back at the fields, then at Mr. Greypoole. His mouth twit
 “I’m sorry, gentlemen. Follow me to your ship, quickly.” Mr. Greypoole motioned curiously with his hands and began to step briskly.
 
 ===Chinese===
+
 韦伯船长回头看看田野，又看看格雷普尔先生。他的嘴角因突然的疼痛抽搐了一下。
 
 “我们难受极了，船长！”
 
 “对不起，诸位。跟我来，快回你们的船上去。”格雷普尔先生怪模怪样地朝他们打着手势，脚步轻快地走起来。
-
----
 
 ===Original===
 They circled a small pond where a motionless boy strained toe-high on an extended board. And the day once again turned to night as they hurried past a shadowed cathedral.
@@ -1270,9 +1266,10 @@ His eyes stared in waxen contentment at the homely interior, with its lavender w
 He did not move.
 
 ===Chinese===
+
 韦伯船长的头点到了一半，便停住不动；他的眼睛永远冻结在那座城上。
 
-“可惜。……” 
+“可惜。……”
 
 头发稀疏的小个子男人在各个舱房和隔间里走动，理一理，掸一掸；他爬下梯子，摇了摇头，踏上通往那座木屋的小径。
 

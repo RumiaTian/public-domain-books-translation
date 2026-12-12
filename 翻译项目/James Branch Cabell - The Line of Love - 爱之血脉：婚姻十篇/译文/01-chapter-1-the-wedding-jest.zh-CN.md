@@ -14,18 +14,11 @@ don es jauzens.”
 ===Chinese===
 1293年4月30日——1323年5月1日
 
-（奥克语）
-“Pus vezem de novelh florir
-pratz, e vergiers reverdezir
-rius e fontanas esclarzir,
-ben deu quascus lo joy jauzir
-don es jauzens.”
-（意译）
-既然我们重又看见草地绽出新花，
-园圃重新转绿，
-江河与泉源重焕清光，
-那么每一个心怀喜悦的人，
-理应纵情享有他那份喜悦。
+「*Pus vezem de novelh florir*（奥克语：既然我们重又看见草地绽出新花，）
+*pratz, e vergiers reverdezir*（园圃重新转绿，）
+*rius e fontanas esclarzir,*（江河与泉源重焕清光，）
+*ben deu quascus lo joy jauzir*（那么每一个心怀喜悦的人，）
+*don es jauzens.*」（理应纵情享有他那份喜悦。）
 
 ===Original===
 It would in ordinary circumstances be my endeavor to tell you, first of all, just whom the following tale concerns. Yet to do this is not expedient, since any such attempt could not but revive the question as to whose son was Florian de Puysange?
@@ -43,7 +36,7 @@ All this was in Poictesme, whither the young vicomte had come a-wooing the oldes
 
 ### I / I
 
-Concerning Several Compacts / 论种种盟约
+#### Concerning Several Compacts / 论种种盟约
 
 ===Original===
 It is a tale which they narrate in Poictesme, telling how love began between Florian de Puysange and Adelaide de la Forêt. They tell also how young Florian had earlier fancied other women for one reason or another; but that this, he knew, was the great love of his life, and a love which would endure unchanged as long as his life lasted.
@@ -219,7 +212,7 @@ He had not remembered the place being thus, and it seemed to him the night had p
 
 ### II / II
 
-Of Young Persons in May / 五月里的年轻人
+#### Of Young Persons in May / 五月里的年轻人
 
 ===Original===
 The tale tells how Florian de Puysange came in the dawn through flowering gardens, and heard young people from afar, already about their maying. Two by two he saw them from afar as they went with romping and laughter into the tall woods behind Storisende to fetch back the Maypole with dubious old rites. And as they went they sang, as was customary, that song which Raimbaut de Vaqueiras made in the ancient time in honor of May’s ageless triumph.
@@ -301,7 +294,7 @@ Instead, it was of Adelaide that Florian thought: of the tall, impulsive, and ye
 
 ### III / III
 
-What Comes of Marrying Happily / 美满姻缘的下场
+#### What Comes of Marrying Happily / 美满姻缘的下场
 
 ===Original===
 The tale tells how Florian de Puysange found Adelaide in the company of two ladies who were unknown to him. One of these was very old, the other an imposing matron in middle life. The three were pleasantly shaded by young oak-trees; beyond was a tall hedge of clipped yew. The older women were at chess, while Adelaide bent her meek golden head to some of that fine needlework in which the girl delighted. And beside them rippled a small sunlit stream, which babbled and gurgled with silver flashes. Florian hastily noted these things as he ran laughing to his wife.
@@ -463,7 +456,7 @@ She patted him upon the shoulder. “Come, Florian, there is some sense in you, 
 ===Chinese===
 「可是，母亲，溪水当然是不会变的，」阿德莱德夫人表示同意，「溪水向来如此，除非下过大雨。这谁都知道，我看不出有什么特别可怪之处。至于你嘛，弗洛里安，倘若你非要讲究爱情乃不朽之事，」她添了一句，眼睛大大地一闪，「那我倒要让你知道，我守寡已经三年了。所以，这事未尝不可从长计议。」
 
-弗洛里安悲伤地望着她。在他看来，眼前这局面，与一个胖女人那叫人吃不消的卖弄风情报不成个搭配。「可是，夫人，您已不是从前那个人了。」
+弗洛里安悲伤地望着她。在他看来，眼前这局面，与一个胖女人那叫人吃不消的卖弄风情配不成个搭配。「可是，夫人，您已不是从前那个人了。」
 
 她拍了拍他的肩膀。「好了，弗洛里安，你到底还有几分见识。孩子，这样宽慰自己吧：倘若当年你像个男子汉似的守着妻子，而不是在墓园里游荡神思，我今天也还是这副模样，你便还同我拴在一处。你朋友为我们俩的安康举杯的时候，多半是心中有数的，因为你我本不般配，这你自己也看得出来。唉，母亲，这世上许多事情的结局都离奇古怪，可人上了年纪，就学会处变不惊、不再自乱阵脚了。我这个死而复生的旧情人，咱们该怎么发落呢？」
 
@@ -549,7 +542,7 @@ And feed on fantasies—”
 
 ### IV / IV
 
-Youth Solves It / 青春来解题
+#### Youth Solves It / 青春来解题
 
 ===Original===
 The tale tells how lightly and sweetly, and compassionately, too, then spoke young Sylvie de Nointel.

@@ -26,11 +26,12 @@ My own brave little fighter, I thought, and flushed with pride.
 The road back to Port Vigor seemed endless. I was a little nervous, remembering the tramps in Pratt’s quarry, but with Bock sitting beside me on the seat I thought it craven to be alarmed. We rumbled gently through the darkness, between aisles of inky pines where the strip of starlight ran like a ribbon overhead, then on the rolling dunes that overlook the water. There was a moon, too, but I was mortally tired and lonely and longed only to see my little Redbeard. Peg was weary, too, and plodded slowly. It must have been midnight before we saw the red and green lights of the railway signals and I knew that Port Vigor was at hand.
 
 ===Chinese===
+
 “那辆大篷车，就是那小贩卖给您的吧？”他斜着眼问。
 
 “是，”我简短地答。
 
-“我猜，您这是回去告他吧？”他说，“嘿，那家伙可是个恶煞，这您得信我的。警长要给他上手铐，他一拳打青了警长的眼眶，下巴颏险些叫他打断。小个子里的打架好手！”
+“我猜，您这是回去告他吧？”他说，“嘿，那家伙可是个恶煞，这您得信我的。治安官要给他上手铐，他一拳打青了治安官的眼眶，下巴颏险些叫他打断。小个子里的打架好手！”
 
 我自己那位勇敢的小斗士——我想着，骄傲得脸上发热。
 

@@ -66,13 +66,14 @@ Apart from Susy’s repellent person, no youthful sweetman attempting to love he
 “She ain’t got ’em from creeps to crown and her trotters is B flat, but her gin is regal.”
 
 ===Chinese===
+
 「今晚去贪杯苏西那儿怎么样？」
 
 「行啊，走，去把那个疯老婆子端详端详。」
 
 「只要有好酒灌，叫我上哪儿都成。」
 
-「她是个丑黑妞没错，可她的哥顿干金酒（Gordon Dry）顶呱呱。」
+「她是个丑黑妞没错，可她的戈登干金酒（Gordon Dry）顶呱呱。」
 
 「她从脑门到脚底没一处囫囵，一双脚板还瘪得走了调，可她的金酒是御级的。」
 
@@ -126,6 +127,7 @@ But when Susy came home from work one evening and found that her latest “yalle
 “No, boh, eve’ything is F.O.C. ef the lady likes you.”
 
 ===Chinese===
+
 可是有一天傍晚，苏西下了工回家，发现她新近那个「黄皮」宝贝偷走了她的衣箱和最好的裙子，连煤气灶都拿去当了，她便立志再不养一个那号货色当「固定相好」。至少她对柯迪小姐是这样立志的。可酒会照旧开下去，照旧是那些人来把星期六的夜晚喝掉，末了撇下两个女人对着一堆空瓶空杯。有一回苏西倒也亮出过一个黑皮情人——她帮厨那家包饭公寓的杂役。可这安排没撑多久，因为苏西向这黑铁色索要的，比她从黄皮们那儿得到的何止多出一大截。
 
 「走，兄弟，今晚咱们上布鲁克林。」泽迪对杰克说。
@@ -136,7 +138,7 @@ But when Susy came home from work one evening and found that her latest “yalle
 
 「那咱们得掏钱不，兄弟？」
 
-「不用，兄弟。只要那位娘子看上你，样样都是 F.O.C.——白给。」
+「不用，兄弟。只要那位娘子看上你，样样都是白给（F.O.C.）。」
 
 ===Original===
 “Blimey!” A cockney phrase stole Jake’s tongue. “Don’t bull me.”
@@ -150,9 +152,10 @@ Zeddy also took along Strawberry Lips, a new pal, burnt-cork black, who was thus
 “Myrtle Avenue used to be a be-be itching of a place,” said Strawberry Lips, “when Doc Giles had his gambling house on there and Elijah Bowers was running his cabaret. H’m. But Bowers was some big guy. He knew swell white folks in politics, and had a grand automobile and a high-yaller wife that hadn’t no need of painting to pass. His cabaret was running neck and neck with Marshall’s in Fifty-third Street. Then one night he killed a man in his cabaret, and that finished him. The lawyers got him off. But they cleaned him out dry. Done broke him, that case did. And today he’s plumb down and out.”
 
 ===Chinese===
+
 「我的老天爷！」一句伦敦土腔溜出了杰克的舌头。「甭哄我。」
 
-「没哄你。货真价实的哥顿干金酒，还有别的——只要你够斤两，一概 F.O.C.，白给。」
+「没哄你。货真价实的戈登干金酒，还有别的——只要你够斤两，一概白给（F.O.C.）。」
 
 「嘿，真是开了眼了！」杰克嚷道。
 
@@ -324,9 +327,10 @@ Biff! Square on the mouth. The chocolate leaped up like a tiger-cat at his assai
 “I knows it, but I ain’t gwina stand foh no roughhouse in mah place. Ise got a dawg heah wif me all ready foh bawking.”
 
 ===Chinese===
+
 砰！正打在嘴上。那黑铁色像豹猫一样朝打他的人扑上去，连牌桌、那一小堆票子和半满的金酒杯一齐掀翻，哗啦一片。他像一头暴怒的公山羊，死死抱住那浅棕皮小子，照着脑门直挺挺顶了两下。挨顶的扑通瘫倒在地。苏西一扭一扭地凑到那倒下的小子跟前，把他往门口拖，身子在地上拖出一道水迹。她把他扔到走廊里，砰地摔上了门。
 
-「活该！谁叫他在我屋里撒野耍骰子。还有你，杰克·约翰逊先生，」她对那黑铁色小子说，「快给我走，别叫我再瞧见。」
+「活该！谁叫他在我屋里闹这种幺蛾子。还有你，杰克·约翰逊先生，」她对那黑铁色小子说，「快给我走，别叫我再瞧见。」
 
 「是他先动手打我的。」黑铁色说。
 

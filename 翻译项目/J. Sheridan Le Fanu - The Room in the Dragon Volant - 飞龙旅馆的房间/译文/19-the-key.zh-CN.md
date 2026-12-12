@@ -10,11 +10,12 @@ I advanced eagerly. It was the Countess. She did not speak, but gave me her hand
 At these words I became eloquent, as young madmen in my plight do. She silenced me, however, with the same melancholy firmness.
 
 ===Chinese===
+
 我此刻站在台阶上，观望着，聆听着。过了一两分钟，我听见踩断枯枝的脆响，循声望去，只见树影之间有个披着斗篷的身影正走近来。
 
 我急切地迎上前去。是伯爵夫人。她没有说话，只把手伸给我，我便领她到我们上次相见的所在。她以一种温柔却不容分说的坚定，按住了我热烈问候的冲动。她掀开兜帽，甩开一头秀发，用忧伤而灼灼的目光凝视着我，深深叹了口气。似乎有什么可怕的念头沉甸甸压在她心头。
 
-"理查德，我必须把话说透。我人生的危急关头到了。我确信你会护着我。我想你是怜惜我的；说不定，你甚至爱我。"
+「理查德，我必须把话说透。我人生的危急关头到了。我确信你会护着我。我想你是怜惜我的；说不定，你甚至爱我。」
 
 听了这话，我顿时变得雄辩滔滔，凡处在我这般境地的年轻疯子都是如此。然而她带着同样忧郁的坚定，止住了我的话头。
 
@@ -24,9 +25,10 @@ At these words I became eloquent, as young madmen in my plight do. She silenced 
 “It is magnificent!” I exclaimed, as a collar of diamonds twinkled and flashed in the moonlight, suspended from her pretty fingers. I thought, even at that tragic moment, that she prolonged the show, with a feminine delight in these brilliant toys.
 
 ===Chinese===
-"听着，亲爱的朋友，然后告诉我你能否帮我。我这是何等疯狂地信任着你；可我的心又告诉我，这信任是何等明智！像我这样跑到这里来见你——看来是何等的癫狂！你心里该把我看得多么不庄重！可等你知道了全部，你会公正地评判我的。没有你的帮助，我无法达成我的心愿。心愿达不成，我就只有一死。我被锁链拴在一个我所鄙夷的男人身上——一个我所憎恶的男人身上。我已决意出逃。我有珠宝，主要是钻石，有人肯出三万英镑你们英国的钱来买。凭我的婚约，它们是我的特有财产；我要随身带走。你无疑是鉴赏珠宝的行家。约定的钟点到来时我正在清点我的珠宝，便顺手带了这一件在手里，来给你看。瞧。"
 
-"真是华美夺目！"我叹道。一串钻石项圈从她纤美的指间垂下，在月光里闪烁生辉。即便在那样一个悲壮的时刻，我心里还想着：她把这场展示拉长了，对这些闪亮的玩物怀着一种属于女人的欢悦。
+「听着，亲爱的朋友，然后告诉我你能否帮我。我这是何等疯狂地信任着你；可我的心又告诉我，这信任是何等明智！像我这样跑到这里来见你——看来是何等的癫狂！你心里该把我看得多么不庄重！可等你知道了全部，你会公正地评判我的。没有你的帮助，我无法达成我的心愿。心愿达不成，我就只有一死。我被锁链拴在一个我所鄙夷的男人身上——一个我所憎恶的男人身上。我已决意出逃。我有珠宝，主要是钻石，有人肯出三万英镑你们英国的钱来买。凭我的婚约，它们是我的特有财产；我要随身带走。你无疑是鉴赏珠宝的行家。约定的钟点到来时我正在清点我的珠宝，便顺手带了这一件在手里，来给你看。瞧。」
+
+「真是华美夺目！」我叹道。一串钻石项圈从她纤美的指间垂下，在月光里闪烁生辉。即便在那样一个悲壮的时刻，我心里还想着：她把这场展示拉长了，对这些闪亮的玩物怀着一种属于女人的欢悦。
 
 ===Original===
 “Yes,” she said, “I shall part with them all. I will turn them into money, and break, forever, the unnatural and wicked bonds that tied me, in the name of a sacrament, to a tyrant. A man young, handsome, generous, brave as you, can hardly be rich. Richard, you say you love me; you shall share all this with me. We will fly together to Switzerland; we will evade pursuit; my powerful friends will intervene and arrange a separation; and I shall, at length, be happy and reward my hero.”
@@ -38,11 +40,12 @@ You may suppose the style, florid and vehement, in which I poured forth my grati
 I promised punctual obedience.
 
 ===Chinese===
-"是的，"她说，"我要同它们尽数作别。我要把它们变成钱，永远斩断那以圣事之名把我缚在暴君身上的悖逆而邪恶的枷锁。一个像你这样年轻、英俊、慷慨、勇敢的人，是很难有钱的。理查德，你说你爱我；你就同我分享这一切吧。我们一起逃往瑞士；我们会躲开追捕；我有权势的朋友们会出面斡旋，安排分居；我终于会得到幸福，并酬报我的英雄。"
+
+「是的，」她说，「我要同它们尽数作别。我要把它们变成钱，永远斩断那以圣事之名把我缚在暴君身上的悖逆而邪恶的枷锁。一个像你这样年轻、英俊、慷慨、勇敢的人，是很难有钱的。理查德，你说你爱我；你就同我分享这一切吧。我们一起逃往瑞士；我们会躲开追捕；我有权势的朋友们会出面斡旋，安排分居；我终于会得到幸福，并酬报我的英雄。」
 
 你可以想见我用怎样的辞藻——浓艳而激越——倾吐我的感激，起誓终身效忠，把自己全然交由她支配。
 
-"明晚，"她说，"我丈夫要送他表兄德·圣阿芒先生的遗体去拉雪兹神父公墓。他说灵车九点半从这里出发。九点整，你必须到这儿来，就站在我们现在站的地方。"
+「明晚，」她说，「我丈夫要送他表兄德·圣阿芒先生的遗体去拉雪兹神父公墓。他说灵车九点半从这里出发。九点整，你必须到这儿来，就站在我们现在站的地方。」
 
 我应承一定准时遵命。
 
@@ -58,15 +61,16 @@ Again I vowed myself her slave.
 “My only difficulty,” she said, “is how we shall quickly enough convert my diamonds into money; I dare not remove them while my husband is in the house.”
 
 ===Chinese===
-"我不在这儿见你；你看得见城堡那一角的塔楼窗里透着一点红光么？"
+
+「我不在这儿见你；你看得见城堡那一角的塔楼窗里透着一点红光么？」
 
 我表示看到了。
 
-"是我放在那儿的，好叫明晚灯亮起来的时候你认得它。那道玫瑰色的光一旦出现在那扇窗前，便是给你的信号：送葬的行列已离开城堡，你可以放心走近。那时你就到那扇窗下去；我会打开窗，放你进来。五分钟后，一辆四马旅行马车会在大门车廊里备好。我会把钻石交到你手上；我们一登上马车，便即刻启程逃亡。我们至少能抢先五个钟头；只要有魄力、有计谋、有手段，我什么都不怕。为了我，你愿意担起这一切吗？"
+「是我放在那儿的，好叫明晚灯亮起来的时候你认得它。那道玫瑰色的光一旦出现在那扇窗前，便是给你的信号：送葬的行列已离开城堡，你可以放心走近。那时你就到那扇窗下去；我会打开窗，放你进来。五分钟后，一辆四马旅行马车会在大门车廊里备好。我会把钻石交到你手上；我们一登上马车，便即刻启程逃亡。我们至少能抢先五个钟头；只要有魄力、有计谋、有手段，我什么都不怕。为了我，你愿意担起这一切吗？」
 
 我再度起誓，甘为她的奴仆。
 
-"我唯一的难处，"她说，"是如何把我的钻石足够快地换成钱；我丈夫在宅子里的时候，我不敢动它们。"
+「我唯一的难处，」她说，「是如何把我的钻石足够快地换成钱；我丈夫在宅子里的时候，我不敢动它们。」
 
 ===Original===
 Here was the opportunity I wished for. I now told her that I had in my banker’s hands no less a sum than thirty thousand pounds, with which, in the shape of gold and notes, I should come furnished, and thus the risk and loss of disposing of her diamonds in too much haste would be avoided.
@@ -82,15 +86,16 @@ Then came a very special instruction.
 It was a double key—a long, slender stem, with a key at each end—one about the size which opens an ordinary room door; the other, as small, almost, as the key of a dressing-case.
 
 ===Chinese===
+
 这正中我的下怀。我便告诉她，我存在银行家手里的款项足足有三万英镑之巨，届时我会带着金币和钞票前来，如此便可免掉她仓促变卖钻石的风险与折损。
 
-"天哪！"她叫出声来，带着几分失望。"那么说你是富有的了？我竟失去了让我慷慨的朋友更加幸福的那份快乐。也罢！事已如此，只好这样。那就让我们对共同的资财各出相等的一份吧。你带上你的钱，我带上我的珠宝。把自己的财物同你的合在一处，这本身于我也是一种幸福。"
+「天哪！」她叫出声来，带着几分失望。「那么说你是富有的了？我竟失去了让我慷慨的朋友更加幸福的那份快乐。也罢！事已如此，只好这样。那就让我们对共同的资财各出相等的一份吧。你带上你的钱，我带上我的珠宝。把自己的财物同你的合在一处，这本身于我也是一种幸福。」
 
 接着是一场罗曼蒂克的对话，通篇是诗与激情，我纵想复述也只是徒劳。
 
 然后是一项极为特别的叮嘱。
 
-"我此番还随身备了一把钥匙，它的用法我必须向你说明。"
+「我此番还随身备了一把钥匙，它的用法我必须向你说明。」
 
 那是一把双头钥匙——一根细长的杆，两头各有一个钥匙头——一头约莫是开普通房门用的那种大小；另一头几乎小得同梳妆匣的钥匙一样。
 
@@ -102,9 +107,10 @@ As she spoke the last word, she, on a sudden, grew deadly pale, and gasped, “G
 At the same moment she receded through the door in the marble screen, close to which she stood, and behind which was a small roofless chamber, as small as the shrine, the window of which was darkened by a clustering mass of ivy so dense that hardly a gleam of light came through the leaves.
 
 ===Chinese===
-"明晚你怎样小心都不为过。一次打搅就会要了我全部希望的命。我听说你住的是飞龙旅馆那间闹鬼的房间。那正是我最愿意你住的房间。我告诉你为什么——有个传闻，说有个人夜里把自己关在那房间里，天亮之前就不见了。实情呢，我相信，是他想躲开债主；而飞龙旅馆当时的店主是个无赖，帮他逃走了。我丈夫查究过这桩案子，查出了他是怎么逃走的。靠的就是这把钥匙。这里有一份备忘录和一张图，说明它们如何施用。是我从伯爵的写字柜里取来的。还有，如何去迷惑飞龙旅馆那班人，就又要留给你的机变了。务必先试一试钥匙，确认锁芯转动灵光。我会把珠宝备好。你呢，无论我们如何分摊，最好把你的钱带来，因为也许要过好几个月你才能重返巴黎，或者把我们的住处透露给任何人；还有我们的护照——这些统统由你去安排，用什么名字、去什么地方，全凭你做主。好了，亲爱的理查德"（她深情地把一条手臂倚上我的肩头，另一只手与我十指相扣，眼里含着难以言说的激情望着我），"我的性命就攥在你手里；我把一切都押在了你的忠诚上。"
 
-她最后一个字刚出口，突然间脸色煞白，倒抽一口气："天哪！谁在那儿？"
+「明晚你怎样小心都不为过。一次打搅就会要了我全部希望的命。我听说你住的是飞龙旅馆那间闹鬼的房间。那正是我最愿意你住的房间。我告诉你为什么——有个传闻，说有个人夜里把自己关在那房间里，天亮之前就不见了。实情呢，我相信，是他想躲开债主；而飞龙旅馆当时的店主是个无赖，帮他逃走了。我丈夫查究过这桩案子，查出了他是怎么逃走的。靠的就是这把钥匙。这里有一份备忘录和一张图，说明它们如何施用。是我从伯爵的写字柜里取来的。还有，如何去迷惑飞龙旅馆那班人，就又要留给你的机变了。务必先试一试钥匙，确认锁芯转动灵光。我会把珠宝备好。你呢，无论我们如何分摊，最好把你的钱带来，因为也许要过好几个月你才能重返巴黎，或者把我们的住处透露给任何人；还有我们的护照——这些统统由你去安排，用什么名字、去什么地方，全凭你做主。好了，亲爱的理查德」（她深情地把一条手臂倚上我的肩头，另一只手与我十指相扣，眼里含着难以言说的激情望着我），「我的性命就攥在你手里；我把一切都押在了你的忠诚上。」
+
+她最后一个字刚出口，突然间脸色煞白，倒抽一口气：「天哪！谁在那儿？」
 
 同一瞬间，她从大理石屏风上那道门里退了进去——她正站在门边，门后是一间没有屋顶的小室，同神龛一般狭小，窗子被一大丛密密匝匝的常春藤遮得严严实实，几乎透不进一丝光亮。
 
@@ -122,17 +128,18 @@ I stood, with my finger on the trigger, determined to shoot him dead if he shoul
 “The very thing. We shall see more next time. Forward, Monsieur; let us march.”
 
 ===Chinese===
+
 我站在她刚刚跨过的门槛上，朝她惊恐一瞥的方向望去。难怪她吓坏了。离我们极近，不出二十码远，盖亚尔上校正带着他的同伴快步走来，月光把他们照得清清楚楚。飞檐和一角墙的阴影正罩着我。他们对此毫无察觉；我却兀自等着他发出一声狂吼、纵身扑上来袭击我的那一刻。
 
 我向后退了一步，从口袋里拔出一支手枪，扳开了枪机。显然，他没有看见我。
 
 我手指扣着扳机站在那里，打定了主意：他若敢闯进伯爵夫人藏身的地方，就一枪毙了他。那无疑将是谋杀；可我心里对此没有半点疑问或不安。人一旦陷入隐秘而罪孽的勾当，离别的、更大的罪行，就比我们自己料想的近得多。
 
-"雕像在那儿，"上校用他那简短刺耳的嗓音说，"就是那个像。"
+「雕像在那儿，」上校用他那简短刺耳的嗓音说，「就是那个像。」
 
-"诗节里提到的那座？"他的同伴问。
+「诗节里提到的那座？」他的同伴问。
 
-"正是它。下回我们再看个仔细。开路，先生；走吧。"
+「正是它。下回我们再看个仔细。开路，先生；走吧。」
 
 ===Original===
 And, much to my relief, the gallant Colonel turned on his heel, and marched through the trees, with his back toward the château, striding over the grass, as I quickly saw, to the park wall, which they crossed not far from the gables of the Dragon Volant.

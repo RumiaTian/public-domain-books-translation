@@ -16,7 +16,7 @@ Then Kennaston knew he had unwittingly spoken magic words, for at once, just as 
 
 她穿过雾向他走来，一路哀声抱怨着：「真叫人恼，这些荒野从来也不好好点个灯。」
 
-「啊，你可不能怪奥勒·卢克·奥伊（Ole-Luk-Oie），」他抗辩道。「这全是贝阿特丽切·钦契（Beatricê Cenci）的错。……
+「啊，你可不能怪奥勒·卢克·奥伊（Ole-Luk-Oie），」他抗辩道。「这全是贝阿特丽切·钦契（Beatricê Cenci）的错。……」
 
 随即肯纳斯顿明白了：自己无意间念出了有魔力的字眼。因为立刻，正如他在戏院里见人这样变过戏法似的，一片玫瑰色的光里，那姑娘的脸清清楚楚地显现在他眼前。那是埃塔尔的脸。
 

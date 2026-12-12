@@ -22,11 +22,11 @@ Che ’l ben disposto spirito d’ amor turge.
 
 令受教的心灵满溢着爱意。
 
-《天堂篇》（*Del Paradiso*），X 142
+《天堂篇》（*Del Paradiso*），第十歌第142行
 
 ↩︎
 3. 从此你将见到这般神圣的差役。
 
-《炼狱篇》（*Del Purgatorio*），II 30
+《炼狱篇》（*Del Purgatorio*），第二歌第30行
 
 ↩︎

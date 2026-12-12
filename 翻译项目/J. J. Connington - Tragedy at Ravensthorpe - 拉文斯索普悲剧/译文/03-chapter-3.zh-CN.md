@@ -82,7 +82,7 @@ He broke off and regarded Ariel blandly.
 
 他停住话头，神色安然地注视着爱丽儿。
 
-“征象就看到这里。接下来是解读。你明摆着才二十岁出头；由此我推断，你即将跨过的那道‘门槛’，落在你二十岁到二十一岁生日之间。再把这个同叶子揭示的性情放到一处……哎呀，爱丽儿，你准是琼·查斯沃特（Joan Chacewater）小姐，而且刚刚订了婚！”
+“征象就看到这里。接下来是解读。你明摆着才二十岁出头；由此我推断，你即将跨过的那道‘门槛’，落在你二十岁到二十一岁生日之间。再把这个同叶子揭示的性情放到一处……哎呀，爱丽儿，你准是琼·蔡斯沃特（Joan Chacewater）小姐，而且刚刚订了婚！”
 
 ===Original===
 “You seem to know me all right, Prospero,” Joan admitted. “But how about the engagement? It’s too dim in here for you to have seen my ring; and besides, I’ve had my hand in the folds of my dress ever since I sat down.”
@@ -164,7 +164,7 @@ She glanced at her wristwatch.
 ===Chinese===
 克娄巴特拉摇了摇头。
 
-“抱歉，这会儿不能久留。尤利乌斯和安东尼今晚一个都没露面，我只好把本事实现在一个区区百夫长身上。他守时守得一丝不苟——毕竟是罗马军人嘛。”
+“抱歉，这会儿不能久留。尤利乌斯和安东尼今晚一个都没露面，我只好把手段施展在一个区区百夫长身上。他守时守得一丝不苟——毕竟是罗马军人嘛。”
 
 她瞥了一眼腕表。
 

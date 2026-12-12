@@ -1,4 +1,4 @@
-## VII Festivities at Court / 七 宫中庆典
+## VII Festivities at Court / 第七章 宫中庆典
 
 ===Original===
 Preparations were now beginning at the Palace for the celebration of His Majesty the Emperor’s Birthday. This is not celebrated on the anniversary of the day he was born, but two days earlier. His Majesty must make the Autumnal Sacrifices to his Ancestors three days after the real date of his Birthday, and he must prepare himself for these sacrifices by a rigorous fast of three days. As it would be impossible to accomplish the ceremonial prescribed for the Imperial Birthday while fasting, the celebration of the Birthday was advanced, a special edict having been issued by the two Empresses, when Co-Regents for the young Emperor, ordering the Birthday celebrations to be advanced by two days, for the date of the sacrifices could not be changed﻿—the sacrifice to one’s Ancestors being the most sacred of obligations to the Chinese, and most rigidly and religiously observed. Even the Chinese Emperor’s Birthday is not celebrated for two years after the death of his predecessor, so rigorous are the rules of respect to the dead and the rites accorded to one’s Ancestors in China.
@@ -34,7 +34,7 @@ The large Square in front of the Imperial gateway, outside the Precincts, was fi
 Finally, there was the first gala performance at the Theater. Her Majesty occupied her loge nearly all day, overlooking every detail, sending now and then to the stage one of her eunuchs to transmit her Imperial commands as to the speaking of certain lines or the using of certain postures. On the day of this gala performance she invited all the Ladies of the Palace to lunch, for the first time since I had been there, in the court of the Theater. Her Majesty lunched in the Imperial loge, and then ordered our repast to be served in the court, where tables were laid and served with all the pomp and ceremony that characterized the meals at the Palace. Even this alfresco entertainment was ceremonious.
 
 ===Chinese===
-终于，戏台上举行了头一场盛大演出。那一日，皇太后几乎整日都坐在她的看阁里，事事过目，时时留心；不时差一名太监到台上去，传她关于某一句念白、某一种身段的懿旨。也就在这头一场盛典之日，太后把宫中一应女眷都请到戏台的庭院里来用午餐——这是我入宫以来破天荒头一遭。皇太后自己在御用看阁里用膳，吩咐将我们的膳食摆在庭院之中：桌上铺陈齐整，照着宫中用膳时那般仪注排场伺候上来。即便是这等露天的款待，礼数也照样一丝不苟。
+终于，戏台上举行了头一场盛大演出。那一日，皇太后几乎整日都坐在她的御用看阁里，事事过目，时时留心；不时差一名太监到台上去，传她关于某一句念白、某一种身段的懿旨。也就在这头一场盛典之日，太后把宫中一应女眷都请到戏台的庭院里来用午餐——这是我入宫以来破天荒头一遭。皇太后自己在御用看阁里用膳，吩咐将我们的膳食摆在庭院之中：桌上铺陈齐整，照着宫中用膳时那般仪注排场伺候上来。即便是这等露天的款待，礼数也照样一丝不苟。
 
 ===Original===
 Most of the large courts of the Summer Palace have roofs of matting erected over them, to keep out the sun. These mat-roofs make, of the flower-filled courts, delightfully cool, outdoor parlors. The mat-sheds at the Palace are almost works of art. Tall poles, reaching from twenty to thirty feet above the roofs surrounding the courts to be protected from the sun, are painted in festive designs, and they support transversal beams, also gaily painted. Over these roof-beams are stretched strips of the beautiful matting which the Chinese excel in making. Matting-curtains drop from the roof of the sheds to a level with the Palace roofs. These side-curtains, as well as huge sections of the matting-roof, are movable, and may be opened and raised by means of cords and pulleys attached to the supporting pillars. The whole structure, supporting pillars and transversal beams, is tied together with ropes the same color of the beams, and not a nail is used. The mat-sheds are put up in June and taken down in September.
@@ -56,7 +56,7 @@ Her Majesty was within her loge while I was examining the construction of the Th
 ===Chinese===
 那日在戏台庭院里的头一遭午餐既毕，当日演戏也告竣、伶人皆散，我便走到戏台跟前，兴致勃勃地端详起它的构造与陈设来。宫中的戏台高出地面约十二英尺，台面与御用看阁相平。整座建筑上下三层，外加一处地窨子。地窨子是用来安放少数几出布景戏的景片的，搬移景片的简单机关也在此处操动。戏台与希腊剧场相类，三面凌空；伶人们从台左上场，到台前念唱做打，再从台右下场。
 
-我端详戏台之时，皇太后正在她的看阁里；她显然留意到了我的举动，因为不多时，太监们便将那一扇扇厚玻璃门推开，太后从御用看阁的台阶上下来，穿过庭院，走到我站立之处。她问我可愿上台去看一看、将这座戏楼细细端详一番？又道：「这般好机缘，能见识一座像样的中国戏台，你日后恐怕再难遇到了。」她亲自从庭院登上通往戏台的台阶，叫我随她上去。
+我端详戏台之时，皇太后正在她的御用看阁里；她显然留意到了我的举动，因为不多时，太监们便将那一扇扇厚玻璃门推开，太后从御用看阁的台阶上下来，穿过庭院，走到我站立之处。她问我可愿上台去看一看、将这座戏楼细细端详一番？又道：「这般好机缘，能见识一座像样的中国戏台，你日后恐怕再难遇到了。」她亲自从庭院登上通往戏台的台阶，叫我随她上去。
 
 ===Original===
 The stage is about twenty-five feet square, is roofed over, and projects into the court, its three sides being open. The fourth side has doors and curtains for the entrance and exit of the actors. There are no actresses in China. The men perform the parts of women, and represent them with such success that I was much surprised when I learned there were no actresses. At the back of the stage sit the musicians, who accompany all the theatrical performances in China.

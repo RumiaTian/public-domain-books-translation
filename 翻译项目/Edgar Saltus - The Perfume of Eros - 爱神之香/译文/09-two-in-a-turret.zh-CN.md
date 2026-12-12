@@ -8,7 +8,7 @@ A fortnight had gone, two weeks of dressing and undressing, of dinners, dances a
 But now, though the mornings were as mellow and the afternoons as green, though in the air the same madness subsisted and the nights were as languid as before, verandas were emptying, there were wide spaces where once were thick crowds. The end of the season had come.
 
 ===Chinese===
-从卡西诺（Casino）的后廊，一道窄梯通向一座塔楼。某日下午，安南代尔便是沿着这道梯，邀请范妮·普莱斯上去的。
+从卡西诺的后廊，一道窄梯通向一座塔楼。某日下午，安南代尔便是沿着这道梯，邀请范妮·普莱斯上去的。
 
 两个星期过去了——两周的更衣与卸妆，晚宴、舞会与海水浴交相轮转；一连串醇厚的清晨；悠长、葱郁的午后；被骤然冒出的星辰刺破的暮霭；还有被月亮照亮的夜晚——那月光描摹着海洋，穿透暗影，在矮树丛间撒下斑驳的银点。
 
@@ -22,7 +22,7 @@ For awhile the hope had persisted, as the light of a candle persists. Then it ha
 Aided by another light, Annandale had begun to discern his way. He should, of course, have remained in darkness. To darkness, were this fiction, he would be condemned. But this is not fiction. The drama with which these pages deal is documented from life. It was Fanny who held the light.
 
 ===Chinese===
-在这一切的流转之中，安南代尔已把北部林区抛在脑后；他也打消了出洋远行的念头。连同这两者一并抛开的，还有西尔维娅会向他发出回头的暗号那一丝指望。
+在这一切的流转之中，安南代尔已把北林抛在脑后；他也打消了出洋远行的念头。连同这两者一并抛开的，还有西尔维娅会向他发出回头的暗号那一丝指望。
 
 这指望曾持续过一段时日，像烛光那样执拗。随后它渐弱、摇曳、沉了下去。指望向来如此。不过有时它会被一把掐灭。你于是坠入黑暗。可透过那黑暗，偶尔会有另一盏灯举起来。它或许并非为你而举，却也许能让你看见些什么。
 
@@ -38,7 +38,7 @@ The censorious allege that this is all wrong. It may be that they are right. But
 ===Chinese===
 过去这一个月里，他几乎无时无刻不待在她身边。一盏灯竟能由另一盏替代——这个事实起初并未进入他的意识。不久，这种替代竟能如此轻而易举地完成，反倒叫他大为迷惑。他对这种事毫无准备。他原本已安排自己去做一个阴郁、失意的人。他不断对自己说，倘若西尔维娅不曾离弃他，他必会对她忠贞一生。可她到底离弃了他，而她的抽身离去使生活变得如此空旷，以至于连他自己都未察觉，造化便已动手填满那片它所厌恶的真空。
 
-在这件事上，造化得到了极大的助力。范妮·普莱斯是个极为动人的姑娘。对一个被爱之法庭逐出、因而也意兴阑珊的男人而言，一位袖珍维纳斯（pocket Venus）的陪伴是大有裨补的。不仅止于此，它还能使人复原。它驱散愁绪。它另立一座新的法庭，随之而来的，是它自有的一套新律法。
+在这件事上，造化得到了极大的助力。范妮·普莱斯是个极为动人的姑娘。对一个被爱之法庭逐出、因而也意兴阑珊的男人而言，一位掌上维纳斯的陪伴是大有裨补的。不仅止于此，它还能使人复原。它驱散愁绪。它另立一座新的法庭，随之而来的，是它自有的一套新律法。
 
 好发议论的人指斥这全然不对。也许他们是对的。可造化并不好发议论。造化甚至连道德都谈不上。她没有是非的标准，没有善恶的典则。她所有的只是她自己的路。圣徒或许能抗拒她。安南代尔则差得远。他不过是个凡人，一个受过罚的人，而且自以为是受了不当之罚——为那本可宽宥之事。不公使人蒙羞。圣徒或许甘愿受辱，可凡人只会愤懑。
 
@@ -178,7 +178,7 @@ To the levity of that Annandale found no immediate reply. Yet presently, with an
 “Yes, for a year, I believe.”
 
 ===Chinese===
-听了这番宏图，范妮笑了起来。「我们俩倒要做一对『基督教奋进会』（Christian Endeavorers）的会员了，是不是？」
+听了这番宏图，范妮笑了起来。「我们俩倒要做一对『基督教奋进会会员』（Christian Endeavorers）了，是不是？」
 
 对这份轻佻，安南代尔一时找不出话来回。然而过了一会儿，他抛出一句——其不着边际是表面多过实质：「他出国去了，你是知道的。」
 
@@ -272,7 +272,7 @@ Mrs. Price in common with many others had heard of Marie Leroy. But though other
 
 「跟那个东西一起？」
 
-普莱斯太太和许多人一样，听说过玛丽·勒鲁瓦（Marie Leroy）。旁人听见了未必上心，普莱斯太太却把它视作对个人的冒犯。
+普莱斯太太和许多人一样，听说过玛丽·勒鲁瓦。旁人听见了未必上心，普莱斯太太却把它视作对个人的冒犯。
 
 「那就是你的不是了，」她咬牙道，「你想要他的话，本可以要到手的。别跟我分辩。他爱慕你。我看得出来。」
 
@@ -286,7 +286,7 @@ Fanny was looking at the ocean. A white sail was fainting in the distance. Like 
 Then presently mother and daughter passed into an adjoining corridor where they had rooms.
 
 ===Chinese===
-范妮正望着大海。远处一面白帆正一点点淡去。像它一样，她曾抱有的一个指望也在消逝。她看着它远去。它原是那样美好、那样珍贵，比她所见过的任何指望都更珍贵、更美好。可它正在远去。它已触它不到，如今也看不见了。她无法再向它招手。
+范妮正望着大海。远处一面白帆正一点点淡去。像它一样，她曾抱有的一个指望也在消逝。她看着它远去。它原是那样美好、那样珍贵，比她所见过的任何指望都更珍贵、更美好。可它正在远去。它已触不可及，如今也看不见了。她无法再向它招手。
 
 「你盯着看什么？」普莱斯太太问。
 

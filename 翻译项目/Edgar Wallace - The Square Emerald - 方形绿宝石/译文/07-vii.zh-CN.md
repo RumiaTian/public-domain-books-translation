@@ -9,7 +9,7 @@
 ===Chinese===
 "你怎么知道他死了？"莱斯利（Leslie）再次追问，"谁告诉你的？"
 "我——我听说的。"她的声音轻得几乎听不见。
-"谁告诉你的？除了塔兰特警探和我，没人知道。我是直接从发现他的地方赶过来的，三分钟前才离开。"
+"谁告诉你的？除了探长和我，没人知道。我是直接从发现他的地方赶过来的，三分钟前才离开。"
 "三分钟？我不明白。"紧接着，当她意识到自己第二次落入圈套时，简·雷瑟姆（Jane Raytham）的脸上一阵红一阵白。
 
 ===Original===
@@ -19,7 +19,7 @@ The woman looked round like some hunted animal seeking an avenue of escape.
 And then she faced the girl with a new resolution and a courage which Leslie could only admire.
 
 ===Chinese===
-"雷瑟姆夫人（Lady Raytham），我并不奇怪你会吃惊。你知道巴恩斯荒原（Barnes Common）离这里可不止三分钟的路，对吧？"
+"雷瑟姆夫人（Lady Raytham），我并不奇怪你会吃惊。你知道巴恩斯公地（Barnes Common）离这里可不止三分钟的路，对吧？"
 那女人像一头被追猎的野兽般环顾四周，寻找逃路。
 "我知道他死了。"她绝望地说。
 随后，她以一种全新的决心和连莱斯利也不得不佩服的勇气，直面眼前的姑娘。
@@ -73,7 +73,7 @@ Lady Raytham gazed at her without answering.
 Lady Raytham was breathing quickly.
 
 ===Chinese===
-"你认为他去了贝里尼公主家。那是走巴恩斯荒原的路，对吧？"
+"你认为他去了贝里尼公主家。那是走巴恩斯公地的路，对吧？"
 "是——一条路——是的。"
 "那你看到了尸体并且认出了他？像我们一样，借着车前灯的光？你根本不是去温布尔登，你是在返回。我看到了你车尾的灯。"
 雷瑟姆夫人的呼吸变得急促。

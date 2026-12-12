@@ -26,11 +26,12 @@ But Jake smiled and shook his head in a noncommittal way. He knew that if he was
 “Nip me all you wanta, Mister Louse,” said Jake. “Roll on, Mister Ship, and stinks all the way as you rolls. Jest take me ’long to Harlem is all I pray. I’m crazy to see again the brown-skin chippies ’long Lenox Avenue. Oh boy!”
 
 ===Chinese===
-有个水手恭维杰克：“你跟我们这些哥们儿一个样。你可不像那些叽里咕噜的脏苦力。”
+
+有个水手恭维杰克：「你跟我们这些哥们儿一个样。你可不像那些叽里咕噜的脏苦力。」
 
 杰克只是笑笑，摇摇头，不置可否。他心里有数：要是他真跟白人水手一个样，上船签的活就该是甲板水手，轮不到当司炉。再说这条又脏又旧的破船，他压根没放在心上。它载着他回家——他图的就这一样。班他照样好好值着：烧四个钟头火，歇八个钟头。觉却睡不安生。司炉们的铺位生满了虱子，馊饭味混着厕所臊气，熏得人发昏。杰克试着把那地方收拾干净，可根本办不到。看样子，阿拉伯人认定睡觉的地方顺带当当垃圾桶，也未尝不可。
 
-“虱子先生，你爱咬就咬个够，”杰克说，“滚吧，轮船先生，一路滚一路臭，随你的便。我就求老天爷一件事：把我捎回哈莱姆。勒诺克斯大道上那些棕肤小妞，我想得快疯了。好家伙！”
+「虱子先生，你爱咬就咬个够，」杰克说，「滚吧，轮船先生，一路滚一路臭，随你的便。我就求老天爷一件事：把我捎回哈莱姆。勒诺克斯大道上那些棕肤小妞，我想得快疯了。好家伙！」
 
 ===Original===
 Jake was tall, brawny, and black. When America declared war upon Germany in 1917 he was a longshoreman. He was working on a Brooklyn pier, with a score of men under him. He was a little boss and a very good friend of his big boss, who was Irish. Jake thought he would like to have a crack at the Germans. … And he enlisted.
@@ -42,9 +43,10 @@ Jake was disappointed. He had enlisted to fight. For what else had he been stick
 Jake obtained leave. He put on civilian clothes and lit out for Havre. He liquored himself up and hung round a low-down café in Havre for a week.
 
 ===Chinese===
+
 杰克个头高大，筋骨结实，皮肤乌黑。1917 年美国对德宣战的时候，他是个码头装卸工，在布鲁克林的一座码头上干活，手底下管着二十来号人。他算个小工头，跟大老板——一个爱尔兰人——交情很铁。杰克寻思，跟德国人较量较量应该挺带劲。……于是他应征入伍了。
 
-入冬，他随一支乐呵呵的“巧克力”连队乘船开赴布雷斯特（Brest）。杰克有他自己的白日梦：跃出战壕，扑向敌阵。可他们连被扣在了布雷斯特。杰克扛木头——板材、厚板、柱子、椽子——供给成百上千座棚屋：那些棚屋环着布雷斯特城盖起来，又沿着布雷斯特到圣皮埃尔（Saint-Pierre）之间的海岸一路铺开，好安顿美国兵。
+入冬，他随一支乐呵呵的「巧克力」连队乘船开赴布雷斯特（Brest）。杰克有他自己的白日梦：跃出战壕，扑向敌阵。可他们连被扣在了布雷斯特。杰克扛木头——板材、厚板、柱子、椽子——供给成百上千座棚屋：那些棚屋环着布雷斯特城盖起来，又沿着布雷斯特到圣皮埃尔（Saint-Pierre）之间的海岸一路铺开，好安顿美国兵。
 
 杰克大失所望。他当兵是为了打仗。不然他干吗往草扎的假人肚子上捅刺刀，端着枪直奔靶心一枪枪地练？扛扛木板，再在巴尔·缪塞特舞场（Bal Musette）跟白人战友吵嘴动手，这算不上什么冒险。
 
@@ -58,11 +60,12 @@ Jake thought how strange it was to hear the Englishman say “darky” without b
 “Sure Ise having a good time, all right,” said Jake. He was making a cigarette and growling cusses at French tobacco. “But Ise got to get a move on ’fore very long.”
 
 ===Chinese===
-一天，一个从海峡单桅船上来的英国水手凑上来搭讪。“黑小子，”他说，“你在这儿过得挺滋润啊。”
 
-杰克心想，怪就怪在，听英国人喊“黑小子”，他竟没觉得冒犯。搁在家乡，他早就憋着一肚子火要干架了。在那边，他宁可听“黑鬼”，也不愿听“黑小子”，因为他知道，美国佬说“黑鬼”，指的是对黑人的仇恨；说“黑小子”，指的却是善意的轻蔑。他宁可受白人的仇恨，也不要他们善意的轻蔑。仇恨叫他变得强悍好斗；善意的轻蔑却叫他气得可笑，哪怕自己一百个不情愿，火气还是压不住地往上冒。
+一天，一个从海峡单桅船上来的英国水手凑上来搭讪。「黑小子，」他说，「你在这儿过得挺滋润啊。」
 
-“可不是嘛，滋润着呢，”杰克说。他正卷着烟卷，嘟嘟囔囔骂法国烟草不是玩意儿。“可要不了多久，我就得挪窝了。”
+杰克心想，怪就怪在，听英国人喊「黑小子」，他竟没觉得冒犯。搁在家乡，他早就憋着一肚子火要干架了。在那边，他宁可听「黑鬼」，也不愿听「黑小子」，因为他知道，美国佬说「黑鬼」，指的是对黑人的仇恨；说「黑小子」，指的却是善意的轻蔑。他宁可受白人的仇恨，也不要他们善意的轻蔑。仇恨叫他变得强悍好斗；善意的轻蔑却叫他气得可笑，哪怕自己一百个不情愿，火气还是压不住地往上冒。
+
+「可不是嘛，滋润着呢，」杰克说。他正卷着烟卷，嘟嘟囔囔骂法国烟草不是玩意儿。「可要不了多久，我就得挪窝了。」
 
 ===Original===
 “Where to?” his new companion asked.
@@ -78,17 +81,18 @@ Jake thought how strange it was to hear the Englishman say “darky” without b
 “Nope, Buddy,” said Jake. “France is the only country I’ve struck yet this side the water.”
 
 ===Chinese===
-“挪哪儿去？”新交的朋友问。
 
-“哪儿都成，兄弟。有新鲜事儿，我啥时候都来劲。”杰克放话说。
+「挪哪儿去？」新交的朋友问。
 
-“在勒阿弗尔待老久了？”
+「哪儿都成，兄弟。有新鲜事儿，我啥时候都来劲。」杰克放话说。
 
-“个把礼拜吧，”杰克说。“我在这边照管骡子。横渡这汪大洋走了整整二十天，真他妈倒霉。船一到地方，打个转就跑，把我一个人撂在后头。你说气人不气人，兄弟？”
+「在勒阿弗尔待老久了？」
 
-“运气是够呛，”对方答道。“到过伦敦没有？”
+「个把礼拜吧，」杰克说。「我在这边照管骡子。横渡这汪大洋走了整整二十天，真他妈倒霉。船一到地方，打个转就跑，把我一个人撂在后头。你说气人不气人，兄弟？」
 
-“没有，兄弟，”杰克说。“隔水这边的地界，我到过的就法兰西一个国家。”
+「运气是够呛，」对方答道。「到过伦敦没有？」
+
+「没有，兄弟，」杰克说。「隔水这边的地界，我到过的就法兰西一个国家。」
 
 ===Original===
 The Englishman told Jake that there was a sailor wanted on his tug.
@@ -102,11 +106,12 @@ The Armistice found him there. On New Year’s Eve, 1919, Jake went to a monster
 The Armistice had brought many more black men to the East End of London. Hundreds of them. Some of them found work. Some did not. Many were getting a little pension from the government. The price of sex went up in the East End, and the dignity of it also. And that summer Jake saw a big battle staged between the colored and white men of London’s East End. Fisticuffs, razor and knife and gun play. For three days his woman would not let him out-of-doors. And when it was all over he was seized with the awful fever of lonesomeness. He felt all alone in the world. He wanted to run away from the kindheartedness of his lady of the East End.
 
 ===Chinese===
+
 英国人告诉杰克，他那条拖船上正缺一名水手。
 
-“打从开战以来，我们的人手就没凑齐过。”他说。
+「打从开战以来，我们的人手就没凑齐过。」他说。
 
-杰克渡过海峡去了伦敦。他在那儿当码头工，活计多的是。他喜欢西印度码头（West India Docks），喜欢莱姆豪斯（Limehouse）。酒馆里，人们亲热地伸手跟他相握，喊他“黑小子”。他挺喜欢他们这么喊。他交了朋友，找到了女人，在东区（East End）过得挺快活。
+杰克渡过海峡去了伦敦。他在那儿当码头工，活计多的是。他喜欢西印度码头（West India Docks），喜欢莱姆豪斯（Limehouse）。酒馆里，人们亲热地伸手跟他相握，喊他「黑小子」。他挺喜欢他们这么喊。他交了朋友，找到了女人，在东区（East End）过得挺快活。
 
 停战的消息传来时，他还在那儿。1919 年除夕夜，杰克带着他的女人，约上码头工弟兄们和他们的女人，去迈尔恩德路（Mile End Road）参加一场盛大的舞会。
 
@@ -122,13 +127,14 @@ It was two years since he had left Harlem. Fifth Avenue, Lenox Avenue, and 135th
 “Oh, them legs!” Jake thought. “Them tantalizing brown legs! … Barron’s Cabaret! … Leroy’s Cabaret! … Oh, boy!”
 
 ===Chinese===
-“我当初干吗要当兵，跑到这儿来？”他问自己。“干吗要把自己搅和进白人的战争？这仗压根从来就不关黑人的事。黑鬼啊黑鬼，怎么总这么傻，老觉得自己跟白人的买卖沾得上边。”
+
+「我当初干吗要当兵，跑到这儿来？」他问自己。「干吗要把自己搅和进白人的战争？这仗压根从来就不关黑人的事。黑鬼啊黑鬼，怎么总这么傻，老觉得自己跟白人的买卖沾得上边。」
 
 如今杰克的女人怎么做也讨不了他的欢心。她拼命想钻进他的心思里去，跟他分担。可对杰克来说，这女人如今不过是另一个种族的生灵——另一个世界的生灵。他日夜闷着头想心事。
 
 他离开哈莱姆已经两年了。第五大道、勒诺克斯大道、第 135 街，连同街上那些巧克力色、胡桃木色的姑娘们，都在声声唤他。
 
-“唉，那些腿！”杰克想。“那些撩人的棕色大腿！……巴伦夜总会！……勒罗伊夜总会！……好家伙！”
+「唉，那些腿！」杰克想。「那些撩人的棕色大腿！……巴伦夜总会！……勒罗伊夜总会！……好家伙！」
 
 ===Original===
 Brown girls rouged and painted like dark pansies. Brown flesh draped in soft colorful clothes. Brown lips full and pouted for sweet kissing. Brown breasts throbbing with love.
@@ -138,8 +144,9 @@ Brown girls rouged and painted like dark pansies. Brown flesh draped in soft col
 “Take me home to Harlem, Mister Ship! Take me home to the brown gals waiting for the brown boys that done show their mettle over there. Take me home, Mister Ship. Put your beak right into that water and jest move along.” …
 
 ===Chinese===
+
 棕肤姑娘们搽红抹粉，活像一朵朵深色的三色堇。棕色的肌肤裹在柔软的彩衣里。棕色的嘴唇丰润微噘，专等甜蜜的亲吻。棕色的胸脯为爱情突突跳动。
 
-“哈莱姆才对我胃口！”杰克嚷道。“我真是疯了，还当在这边过得挺美。那阵子压根不是我。我就像个天天被毒品顶上头的人。就是这么档子事。好家伙！哈莱姆才对我胃口！
+「哈莱姆才对我胃口！」杰克嚷道。「我真是疯了，还当在这边过得挺美。那阵子压根不是我。我就像个天天被毒品顶上头的人。就是这么档子事。好家伙！哈莱姆才对我胃口！
 
-“载我回哈莱姆的家去吧，轮船先生！载我回到那些棕肤姑娘身边——她们正等着在那边露过身手的棕皮小子们呢。带我回家吧，轮船先生。把你的尖嘴一头扎进水里，只管一个劲儿往前拱。”……
+『载我回哈莱姆的家去吧，轮船先生！载我回到那些棕肤姑娘身边——她们正等着在那边露过身手的棕皮小子们呢。带我回家吧，轮船先生。把你的尖嘴一头扎进水里，只管一个劲儿往前拱。」……

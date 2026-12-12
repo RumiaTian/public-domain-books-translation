@@ -122,11 +122,12 @@ Over his clothes he put on a waterproof suit, tight-fitting at the wrists and an
 Communication by shouting up and down the well had proved unsatisfactory, for the words arrived distorted and often unrecognizable: while I was below, therefore, Mansel and Hanbury had lashed a spring to the pulley-beam and fastened a cord to the spring. This rude apparatus worked very well, for, when the cord was pulled tight and then let go, the spring hit the beam with a smack which there was no mistaking. To the other end of the cord was fastened a biscuit-tin, which, in case of trouble, we were to dash against the wall. We also took the bell which rang from the kitchen hall and hung it inside the parapet so that, were it to ring while he was below, Mansel would receive so important a signal direct.
 
 ===Chinese===
+
 平台搭好后，比竖井口的过梁低约六英寸。水涨得很快，我把木板尽量贴着井口安置，这样靠绞盘的力气、又不动平台，我们便能把水位压住一些。
 
 随后我被拉了上去，曼塞尔准备下井。
 
-他在衣裳外头罩上一套防水服，腕口、脚踝收得紧紧的，腰间和领口也是一样。衣袋里揣着一支火把，仅此而已。
+他在衣裳外头罩上一套防水服，腕口、脚踝收得紧紧的，腰间和领口也是一样。衣袋里揣着一支手电筒，仅此而已。
 
 在井里井外靠喊话联络，已被证明靠不住，话音传上去都变了形，常常听不出说什么；所以我下井的时候，曼塞尔和汉伯里已把一根弹簧绑在滑轮梁上，又把一根细绳系在弹簧上。这件粗陋的家什却灵验得很：把绳拉紧再一撒手，弹簧便啪的一声打在梁上，决计错不了。绳的另一头拴着一只饼干铁罐，一旦出事，我们就拿它砸墙。我们还把厨房大厅里响的那口铃取了来，挂在护墙内侧，这样，曼塞尔在下面时铃若响了，如此要紧的信号便能直达于他。
 
@@ -140,11 +141,12 @@ Then we let down a bucket and started to bail, and we knew that Mansel was in th
 And, except that we laboured steadily for about five minutes, that is as much as I know of that day’s work, for then I was dealt such a blow on the back of my head that I fell down like an ox and lost consciousness.
 
 ===Chinese===
+
 曼塞尔一下去，我们就开始戽水；他到了地方、我们可以往上拉座椅的信号，是弹簧在滑轮梁上敲两下。
 
-我们刚把他往下放，就见留在平台上亮着的探照灯忽然灭了，我们好不丧气；可曼塞尔喊我们只管放，转眼间我望见了他火把的闪光。比起探照灯，这点光真可怜；想到他就这么狼狈地下去，去那个灯火通明时尚且狰狞可怖的地方，我心里老大不痛快。我想我们三个都巴望他下去之后能把毛病整治好：可这指望落了空，因为不多时，弹簧在梁上敲了两下；我们把送他下去的座椅拉上来时，那盏灯正挂在底下的钩子上。
+我们刚把他往下放，就见留在平台上亮着的探照灯忽然灭了，我们好不丧气；可曼塞尔喊我们只管放，转眼间我望见了他手电筒的闪光。比起探照灯，这点光真可怜；想到他就这么狼狈地下去，去那个灯火通明时尚且狰狞可怖的地方，我心里老大不痛快。我想我们三个都巴望他下去之后能把毛病整治好：可这指望落了空，因为不多时，弹簧在梁上敲了两下；我们把送他下去的座椅拉上来时，那盏灯正挂在底下的钩子上。
 
-随后我们放下吊桶，开始戽水；我们知道曼塞尔已进了竖井，因为他火把的光不见了。
+随后我们放下吊桶，开始戽水；我们知道曼塞尔已进了竖井，因为他手电筒的光不见了。
 
 而除了接着稳稳当当戽了约莫五分钟水，那天的事我所知尽于此了；因为就在这时，我后脑上重重挨了一记，像头牛似的栽倒，不省人事。
 
@@ -160,11 +162,12 @@ This was the tale he told us so soon as he could.
 “The going was very unpleasant, not to say dangerous, for the steps are very rough and covered with slime. I had hoped, by counting them and measuring the rises and treads, to get figures from which Hanbury could tell pretty well where the chamber lies; but their flight is so irregular that without a rule I could do nothing valuable. So far as I could make out, the shaft runs dead straight. The air was abominable.
 
 ===Chinese===
+
 汉伯里眼见我倒下，可还没来得及喊出声，他自己也挨了我同样的一下；等我坐起身时他仍昏迷未醒，所以袭击之后的事，我们三个里只有曼塞尔能说个分明。
 
 他一缓过来，便给我们讲了下面这段经过。
 
-「我拿一块木板在平台和竖井里一级石阶之间搭了座小桥，免得自己泡在水里；虽然湿得够呛，火把总算没沾水。随后我把木板也拖进了竖井，因为要是留在原处，你们一开始戽水，吊桶就会把它撞坏。
+「我拿一块木板在平台和竖井里一级石阶之间搭了座小桥，免得自己泡在水里；虽然湿得够呛，手电筒总算没沾水。随后我把木板也拖进了竖井，因为要是留在原处，你们一开始戽水，吊桶就会把它撞坏。
 
 「竖井宽三英尺，高约五英尺。井壁和石阶都是河滩上的石头，用灰浆砌成。顶是拱的，砌顶的石子与砌井的相仿。我想这样式是出于伯爵保密的心思，因为修井的料子多半顺手就填进井里去了。井壁背面确实垫着鹅卵石，一直垫到头一道泉那么高。
 
@@ -182,11 +185,12 @@ This was the tale he told us so soon as he could.
 “Someone alighted heavily on the stage.
 
 ===Chinese===
+
 「走了约莫二十五级，我一脚踩空了。
 
-「在那么个竖井里摔一跤可够呛，你要是只摔断一条腿，也没什么可抱怨的：而且通盘想来，那可不是存心摔个头等好跤的地方，我便丢了火把保住自己。火把自然摔坏了，我虽把它捡了回来，它却再亮不起来。
+「在那么个竖井里摔一跤可够呛，你要是只摔断一条腿，也没什么可抱怨的：而且通盘想来，那可不是存心摔个头等好跤的地方，我便丢了手电筒保住自己。手电筒自然摔坏了，我虽把它捡了回来，它却再亮不起来。
 
-「摸着黑再往上走，像是白费劲；我刚要转身往回走，忽然察觉井口那边有光下来了。
+「摸黑往前走似乎是白费劲；我刚要转身往回走，忽然察觉井口那边有光下来了。
 
 「我立刻认定是你们把探照灯弄好了正往下放，因为我听见绞盘在转：可过了一会儿，我像是听见一声口哨，便站住不动了。
 
@@ -226,15 +230,16 @@ This was the tale he told us so soon as he could.
 “I had taken five or six steps, when a splash told me that my man was making the shaft. Though there was still one spare plank, the idea of a bridge had not, I suppose, occurred to him: but, after a struggle—in which he went under water—I heard him make the steps. For a moment he stood grunting and blowing, and trying to get his breath. Then he began to ascend. This surprised me, for I had made certain that he would first produce a torch; but what astonished me still more was the progress he made, for he climbed as well as I had when I had seen my way.
 
 ===Chinese===
+
 「猛然间我想到，敌人知不知道我在那儿。
 
-「我断定多半不知道。除非他看见我下去，否则他没来由知道。探照灯熄了：我的火把灭了：平台虽在，我那座小桥已经抽走。他毫不掩饰自己行踪这一点，叫我确信自己没猜错。
+「我断定多半不知道。除非他看见我下去，否则他没来由知道。探照灯熄了：我的手电筒灭了：平台虽在，我那座小桥已经抽走。他毫不掩饰自己行踪这一点，叫我确信自己没猜错。
 
 「我出于本能，开始重新往竖井上头爬。
 
 「我原以为连罗斯·诺布尔也想不到我们在井上动手脚，如今被人家耍得团团转、高下立判，这滋味实在苦涩。这一手干得漂亮。前一分钟，你和汉伯里还在戽水：后一分钟，五人帮里的一个已经下井了。我猜想他是来侦察的。等他回报之后，其余的人会戽上一阵水，然后便要动手起宝了。除非我能赶到仆人那里，我看不出这事怎么会不成。
 
-「我又爬了五六级，哗啦一声水响，告诉我那家伙正往竖井里来。平台上明明还有一块备用的木板，可我想他压根没想到搭桥这一层：扑腾了一阵——还沉下去一回——我听见他上了石阶。他站着呼哧呼哧喘了半天，好容易匀过气来，便开始往上爬。这叫我吃惊，我满以为他会先摸出火把；更叫我吃惊的是他爬得那么利索，比我看得见路时爬得还不在话下。
+「我又爬了五六级，哗啦一声水响，告诉我那家伙正往竖井里来。平台上明明还有一块备用的木板，可我想他压根没想到搭桥这一层：扑腾了一阵——还沉下去一回——我听见他上了石阶。他站着呼哧呼哧喘了半天，好容易匀过气来，便开始往上爬。这叫我吃惊，我满以为他会先摸出手电筒；更叫我吃惊的是他爬得那么利索，比我看得见路时爬得还不在话下。
 
 ===Original===
 “So we went up the shaft in single file, some thirty odd steps apart.
@@ -246,13 +251,14 @@ This was the tale he told us so soon as he could.
 “To avoid him in the shaft was out of the question, but I thought if I could reach the chamber, I could let him go by to the treasure and start right back.
 
 ===Chinese===
+
 「于是一前一后，我们顺着竖井往上爬，中间隔着三十来级。
 
 「我自然只有一个念头：爬到井口去。唯一的法子，是在那伙人不知不觉间顶替他的位置，叫他们把他当成我，把我拉上去。等他们瞧出错了，会闹出什么来谁也说不好，可只要运气好，在他们明白过来之前，我已经上去了。
 
 「很明显，只要井里那人察觉不了我，我顶替他的把握就大些。就算有地方施展，黑地里我也瞧不准，一拳打不中他的下颌：打不晕他，他多半要嚷出声：我又没带家伙，在那种地方摸黑肉搏，我和他是半斤对八两，谁也未必讨得了好。可压在我心头最重的，是人天生不肯杀人。不把他撂倒，他的喊声就会坏我的事：可一旦叫他失了行动能力，照水涨的速度，他不是淹死，就是被困——多半是被困。而把一条活生生的性命判给这样可怕的结局，似乎也太残忍了。
 
-「在竖井里避让他是不用想的，可我想，只要我能赶到石室，尽可以让他过去直奔财宝，他一回头，我再动手不迟。
+「在竖井里避让他是不用想的，可我想，只要我能赶到石室，尽可以让他过去直奔财宝，我立刻折返。
 
 ===Original===
 “I was not afraid of his hearing me, for I was going quietly, but he made a lot of noise.
@@ -284,7 +290,8 @@ This was the tale he told us so soon as he could.
 “Be sure I followed.
 
 ===Chinese===
-「我那人也听见了，停住了——离我约莫十级。
+
+「我那位朋友也听见了，停住了——离我约莫十级。
 
 「不用说，我知道那是什么意思，谢天谢地。可他分明惊慌起来，屏住了呼吸，我猜还在竖起耳朵听。他那份心情我体会得再透彻不过，说真的，我怪不得他。
 
@@ -304,11 +311,12 @@ This was the tale he told us so soon as he could.
 “The fellow descended steadily, and I came down after as fast as I dared.
 
 ===Chinese===
+
 「跟下去之前，我把每根铁条都试了一遍。四根一般粗细，将近一英寸，锈得不算厉害：可没有一根挪得动。
 
 「我眼下这点打算，就是跟他回井里去。等上头的人给他吃下定心丸，我想他多半会再进竖井，重试一次想到石室去：可他回不回，只要我到了井里，应付起任何变故来都强出百倍，不为别的，只因为守在那条竖井里，还硬不去想它作为退路有多不济，这几乎是办不到的。
 
-「说到这里容我说一句：且不提财宝，那五个人里竟有谁顶得住这竖井的阴森，我实在惊诧之至。造化那阴森的一面，那种人向来避之唯恐不及。譬如埃利斯，就绝不会下这口井。我知道那不是罗斯·诺布尔，潘特（Punter）早该咒骂出声了：可无论是其余哪一位，他都是条好汉，因为若不是魔鬼逼着，打死我也不会没头没亮地往那条竖井里爬。
+「说到这里容我说一句：且不提财宝，那五个人里竟有谁顶得住这竖井的阴森，我实在惊诧之至。造化那阴森的一面，那种人向来避之唯恐不及。譬如埃利斯，就绝不会下这口井。我知道那不是罗斯·诺布尔，潘特（Punter）早该咒骂出声了：可无论是其余哪一位，他都是条好汉，因为若不是魔鬼逼着，打死我也不会摸黑往竖井里爬。
 
 「那家伙一步步稳稳往下走，我跟在后面，仗着胆子尽量加快。
 
@@ -480,6 +488,7 @@ Hanbury had freed me, and I was wrestling with his bonds, when a faint light beg
 This horrified us both, for we thought, of course, that it was that of Mansel’s torch; and that he should show a light which could assist none but his foes was not his way. Indeed, we now fully expected any moment to hear him address us, and ask why on earth we had kept him waiting so long.
 
 ===Chinese===
+
 月亮这时升起来了，我看得见其余几个人正跪着或蹲在护墙旁，无疑准备曼塞尔一露头就瞄准他。他们以为这一手必不可少，足见他们对他的枪法有多忌惮，因为连他们也该明白，四个人对付一个，从来没占过比这更大的便宜。
 
 汉伯里发疯似的解着绳结，我则在苦思对策。
@@ -488,7 +497,7 @@ This horrified us both, for we thought, of course, that it was that of Mansel’
 
 汉伯里已经解开了我，我正跟他的绑绳较劲，忽见井里隐隐亮起了光。
 
-这光把我们两个都吓坏了，因为我们自然以为那是曼塞尔的火把；可露一道光、只帮得了敌人的忙，这绝不是他的做派。说实话，我们这时满心以为随时会听见他招呼我们，问我们究竟为什么让他等了这么久。
+这光把我们两个都吓坏了，因为我们自然以为那是曼塞尔的手电筒；可露一道光、只帮得了敌人的忙，这绝不是他的做派。说实话，我们这时满心以为随时会听见他招呼我们，问我们究竟为什么让他等了这么久。
 
 ===Original===
 The glow in the well was very definite when at last I had Hanbury free, and at once we crept out of the wood and began to crawl by its edge towards the house.
@@ -500,13 +509,14 @@ Then, lying there, I told him as much as I knew, and he said that Carson and Row
 I at once fell in with his plan, whereupon we decided that I should take his place. He, therefore, gave me his torch and one of the pistols he had, and, when I had arranged for him to give his other to Hanbury, and then return to Carson, I went about. As I passed Hanbury, I told him that Bell was there and, when he had got his pistol, to stay where he was.
 
 ===Chinese===
+
 等我终于把汉伯里解出来，井里的光已经很分明；我们立刻爬出林子，贴着井沿朝房子那头爬去。
 
 我在前头，仗着胆子尽量爬快，忽然与迎面爬来的贝尔打了个照面。我先觉出的是一截枪管紧紧抵住了我的太阳穴——他早看见有什么爬过来，却认不出是谁。
 
-于是我们躺在原地，我把知道的都告诉了他；他说卡森和罗利已分别埋伏在小路两侧。他这边要爬到能看清、听见井边动静的地方，他的火把一闪，三个人数两秒钟便一齐开火。打算把盗贼赶进溜槽汇入的那条沟壑，但无论如何要拦住他们，不让他们近房子、也不让他们进那两片树林，因为只有那样，井里的人才有一线获救之机。
+于是我们躺在原地，我把知道的都告诉了他；他说卡森和罗利已分别埋伏在小路两侧。他这边要爬到能看清、听见井边动静的地方，他的手电筒一闪，三个人数两秒钟便一齐开火。打算把盗贼赶进水槽汇入的那条谷地，但无论如何要拦住他们，不让他们近房子、也不让他们进那两片树林，因为只有那样，井里的人才有一线获救之机。
 
-我立刻赞成他的安排，于是议定由我来顶替他的位置。他把火把和随身两支手枪里的一支交给我；我约好让他把另一支交给汉伯里、然后回卡森那里去，便掉头往回爬。经过汉伯里身边时，我告诉他贝尔就在这儿，叫他拿到枪后待在原地别动。
+我立刻赞成他的安排，于是议定由我来顶替他的位置。他把手电筒和随身两支手枪里的一支交给我；我约好让他把另一支交给汉伯里、然后回卡森那里去，便掉头往回爬。经过汉伯里身边时，我告诉他贝尔就在这儿，叫他拿到枪后待在原地别动。
 
 ===Original===
 I had hardly done so when a sudden clamour arose at the top of the well. The light was gone, but all four men were peering at something within.
@@ -520,6 +530,7 @@ They were very inexpert and mortally afraid of falling, and hard words were exch
 Before a torch could be lighted, Punter let out a yell.
 
 ===Chinese===
+
 我刚交代完，井口忽然喧声大作。灯光不见了，可四个人都在朝井里盯着什么。
 
 只听得：
@@ -528,7 +539,7 @@ Before a torch could be lighted, Punter let out a yell.
 
 他们笨手笨脚，又怕自己摔下去怕得要死，你一言我一语地呛呛，赌了不少咒，才把那件「货」毛手毛脚拖上岸来——两个人压在他身上，另外两个在旁站着。
 
-火把还没点着，潘特先嚎了一嗓子。
+手电筒还没点亮，潘特先嚎了一嗓子。
 
 ===Original===
 “By ———,” he cried, “it’s that ——— that keeps the inn!”
@@ -540,13 +551,14 @@ This was as Carson had arranged, and nothing could have been better, for the fiv
 No one fell, and, without so much as a cry, the four thieves scattered and ran straight for the combe—*with the innkeeper pelting behind*. Two of them fouled the gutter and fell to glory, but, perhaps because they had run into the moonlight, they were not content to lie, and, picking themselves up, rushed violently after their fellows down the slope, like the Gadarene swine. This much I saw, for I had run along by the edge of the wood, and I sent a shot after them, before hastening to the well.
 
 ===Chinese===
+
 「凭——起誓，」他嚷道，「是开客栈的那个——狗东西！」
 
-这话对我无异晴天霹雳，我又是释然又是惊愕，一时竟有些发懵。随即我想到，动手就在此刻：事态急转直下，他们还围着这变故转磨磨，不知该想什么、做什么，冷不防一记突袭，多半比我们指望的还要顺手：于是我端起手枪和火把，把火把的光面转向房子那头，发出约好的信号，数了两秒，开枪了。
+这话对我无异晴天霹雳，我又是释然又是惊愕，一时竟有些发懵。随即我想到，动手就在此刻：事态急转直下，他们还围着这变故转磨磨，不知该想什么、做什么，冷不防一记突袭，多半比我们指望的还要顺手：于是我端起手枪和手电筒，把手电筒的光面转向房子那头，发出约好的信号，数了两秒，开枪了。
 
 一切正如卡森的安排，再好不过：我们五个几乎同时开火，这样一通出其不意的排枪，我想连拿破仑本人也要乱了方寸。
 
-没有人倒下；四个盗贼一声没吭，四散奔逃，直奔那条沟壑——*客栈老板在后头紧追不舍*。有两个绊在溜槽上，摔了个结结实实，可也许因为跌进了月光里，他们不甘心就这么躺着，爬起来又发疯似的追同伙下坡而去，活像格拉森的猪群。这些是我亲眼所见，因为我一直贴着林边跑；我朝他们背后放了一枪，便赶忙奔向井边。
+没有人倒下；四个盗贼一声没吭，四散奔逃，直奔那条谷地——*客栈老板在后头紧追不舍*。有两个绊在水槽上，摔了个结结实实，可也许因为跌进了月光里，他们不甘心就这么躺着，爬起来又发疯似的追同伙下坡而去，活像格拉森的猪群。这些是我亲眼所见，因为我一直贴着林边跑；我朝他们背后放了一枪，便赶忙奔向井边。
 
 ===Original===
 The seat was not on the hook, but only a bight of rope, so that, had I not seen him run, I should have thought that the innkeeper was ready to drop with fatigue: but we had the seat slung in a twinkling, and Carson and Rowley lowered it into the well.
@@ -576,13 +588,14 @@ Then supper was served, and Mansel and Bell and I told each his tale.
 Bell had little to add to what I now knew: but one thing that he said we all found interesting, and that was that the second attack had undoubtedly come from the south, that is to say, from the combe into which we had packed the thieves, “for,” said Bell, “although the alarm bell went, it went but once, and I think it was rung by one man coming up from the west: but, when the innkeeper’s party took to their heels, they ran north by the path through the woods and past the house: and, since I am sure that was not how they had come, they must have done so because they were driven that way.”
 
 ===Chinese===
+
 两分钟后我们进了屋，泰斯特迎着曼塞尔，那亲热劲儿，倒像它真个知道主人是从死里回来的。
 
 这里补记一件本该早就写下的事：厨房一排的墙厚得出奇，必定是被焚毁的那座城堡的遗构。窗户高离地面，钉着粗重的铁条；我们又把帘幕挂在离窗框有一段距离的地方，所以无论白天黑夜，外头谁都休想窥见屋里。
 
 随后开晚饭，曼塞尔、贝尔和我各讲了各的经过。
 
-贝尔能补充的已不多：不过他说了一件事，我们都觉得有意思——第二次进攻无疑来自南面，也就是说，来自我们把他们赶进去的那条沟壑，「因为，」贝尔说，「警铃虽然响了，却只响了一声，我想是有人从西边上来的一个人摇的；可客栈老板那一伙人逃命的时候，是朝北顺着穿过树林、经过房前的那条小路跑的：我敢肯定他们来时不是走的这条路，所以他们那样跑，必定是被赶过去的。」
+贝尔能补充的已不多：不过他说了一件事，我们都觉得有意思——第二次进攻无疑来自南面，也就是说，来自我们把他们赶进去的那条谷地，「因为，」贝尔说，「警铃虽然响了，却只响了一声，我想是有人从西边上来的一个人摇的；可客栈老板那一伙人逃命的时候，是朝北顺着穿过树林、经过房前的那条小路跑的：我敢肯定他们来时不是走的这条路，所以他们那样跑，必定是被赶过去的。」
 
 ===Original===
 Only when all had been said, did I remember Job.

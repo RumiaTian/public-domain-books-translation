@@ -226,9 +226,10 @@ Miserably doubting, they went down and saw that the photographs were where they 
 So they wrote. At least Elfrida did, and they both signed it. This was the letter:﻿—
 
 ===Chinese===
+
 「真希望咱们能再找到那位女巫。」埃尔弗丽达说；「可她说过，她只能到这些年代来一回。」
 
-「这是为什么呢。」埃德雷德说，一面坐在桌上，可怜巴巴地拿靴子一下下磕着桌腿。「那个小迪克准是常到这儿来，在新十字（New Cross）还落了个通信地址呢。我说，咱们干脆给他写信吧。也好算件事做。」
+「这是为什么呢。」埃德雷德说，一面坐在桌上，可怜巴巴地拿靴子一下下磕着桌腿。「那个小迪克准是常到这儿来，在新克罗斯还落了个通信地址呢。我说，咱们干脆给他写信吧。也好算件事做。」
 
 于是他们写了。至少是埃尔弗丽达执的笔，两人一起署的名。信是这样写的：——
 
@@ -242,8 +243,9 @@ So they wrote. At least Elfrida did, and they both signed it. This was the lette
 > P.S.S.﻿—Remember old Parrot-nose.
 
 ===Chinese===
+
 > 亲爱的理查德表哥（Cousin Richard）——你可记得在火药阴谋那回见过我们。要是你又到了这些现代年头，我们想同你结识，也想知道你是怎样进入未来的。也许咱们能走同一条道进入过去，因为咱们从前走的那个道，如今走不成了。
-> 也许下回你能上我们这儿来，别在新十字了。
+> 也许下回你能上我们这儿来，别在新克罗斯了。
 > 你们远方的亲爱的朋友
 > （小姐）埃尔弗丽达·阿登
 > （勋爵）埃德雷德·阿登。
@@ -357,13 +359,15 @@ But Elfrida, that youthful poet, frowned and bit her lips and twisted her hands,
 Well, tell me where you want to go, and I’ll make you a backways-working white clock.”
 
 ===Chinese===
+
 「你们就老是这么急。」白鼹穆迪沃普说着，忽然在两人中间发黄的干草上现了形。「嗳，嗳！年轻嘛，正是犯傻的季节。这会儿又出了什么事？俺是烦透这一切咧。俺倒巴不得只消把宝藏交给你们，俺就好走俺自己的路了。你们不给可怜的穆迪沃普一分钟的安生。你们闹得俺心里发毛，跟苍蝇似的，真是的。」
 
 「还有没有别的法子，」埃尔弗丽达说，「回到过去？咱们如今找不到那扇门了。」
 
 「你们当然找不着。」鼹鼠说。「机会错过去一遭，就永远错过去了。
 
-> 「『肯时你不肯，想肯不能肯。』」
+> 「『肯时你不肯，
+> 想肯不能肯。』」
 
 好啦，说说你们要上哪儿去，俺给你们造一座倒着走的白钟。」
 
@@ -380,11 +384,13 @@ Well, tell me where you want to go, and I’ll make you a backways-working white
 And that’s poetry as good as yours any day of the week.”
 
 ===Chinese===
+
 「随便哪儿都行。」埃德雷德冒冒失失地说。
 
 「啧，啧！」鼹鼠说着，懊恼地揉了揉鼻子。「又一个机会没了，永远没了。你们花起机会来可真大手大脚，真是的。听好，答话要尖快，快得像黄鼠狼的鼻子。过去里头可有什么人，是你们想见的？
 
-> 「『心里没个数，脚下没条路。』」
+> 「『心里没个数，
+> 脚下没条路。』」
 
 这诗随便是哪一天，都跟你们的诗一样好。」
 

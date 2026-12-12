@@ -494,7 +494,7 @@ He suddenly became silent.
 
 "这我不告诉你。你得自己去研习鸟类学，自己瞧出是哪一只。而且，还有个做投机买卖的商人辛迪加找上过我，要我拿标本去把冰岛北面某座尚未勘察过的礁岩小岛（skerries）填满。也许有一天我会干的。不过眼下我手里还捏着一桩小买卖。你听说过恐鸟（dinornis）吗？
 
-"那是新西兰近来灭绝了的一种大鸟。'Moa'（莫阿）是它的俗名，之所以这么叫，正是因为它已经绝了迹：现在已经没有moa了。明白吗？嗯，他们手里有几块这鸟的骨头，有些泥沼里甚至还找得到羽毛和干掉的皮屑。如今我打算——也罢，这事用不着拐弯抹角——打算伪造一只完整的、填充好的恐鸟标本。我在那边认得一个人，他会假装在某种带防腐性质的沼泽里把它'发现'出来，并说因为这东西眼看就要散架，他当场就把它填制好了。那羽毛是有几分特别，不过我有一种绝妙的法子，能拿烧焦的鸵鸟翎毛碎片来糊凑。对，这就是你方才闻见的那股新味儿。他们只有借助显微镜，才能识破这场骗局，而为了这点就把一件好好的标本拆散成碎片，他们多半舍不得。
+"那是新西兰近来灭绝了的一种大鸟。"莫阿"（Moa）是它的俗名，之所以这么叫，正是因为它已经绝了迹：如今再没有"莫阿"（no moa，谐音"不再有"）了。明白吗？嗯，他们手里有几块这鸟的骨头，有些泥沼里甚至还找得到羽毛和干掉的皮屑。如今我打算——也罢，这事用不着拐弯抹角——打算伪造一只完整的、填充好的恐鸟标本。我在那边认得一个人，他会假装在某种带防腐性质的沼泽里把它'发现'出来，并说因为这东西眼看就要散架，他当场就把它填制好了。那羽毛是有几分特别，不过我有一种绝妙的法子，能拿烧焦的鸵鸟翎毛碎片来糊凑。对，这就是你方才闻见的那股新味儿。他们只有借助显微镜，才能识破这场骗局，而为了这点就把一件好好的标本拆散成碎片，他们多半舍不得。
 
 ===Original===
 “In this way, you see, I give my little push in the advancement of science.
@@ -518,7 +518,7 @@ He resumed his attitude during an impressive silence.
 “Enrich the universe; *rath*-er. Some of the birds I made were new kinds of humming birds, and very beautiful little things, but some of them were simply rum. The rummest, I think, was the *Anomalopteryx Jejuna*. *Jejunus-a-um*—empty—so called because there was really nothing in it; a thoroughly empty bird—except for stuffing. Old Javvers has the thing now, and I suppose he is almost as proud of it as I am. It is a masterpiece, Bellows. It has all the silly clumsiness of your pelican, all the solemn want of dignity of your parrot, all the gaunt ungainliness of a flamingo, with all the extravagant chromatic conflict of a mandarin duck. *Such* a bird. I made it out of the skeletons of a stork and a toucan and a job lot of feathers. Taxidermy of that kind is just pure joy, Bellows, to a real artist in the art.
 
 ===Chinese===
-"为宇宙添彩；那是当然。我做的那些鸟里头，有几种是新品种的蜂鸟，非常漂亮的小东西；可也有一些，简直古怪至极。最古怪的，我看要数那只 Anomalopteryx Jejuna（异翼鸟·空腹种）。*Jejunus-a-um*——空——之所以取这么个名，是因为它肚子里实在是空空如也；一只彻头彻尾空空的鸟——除了填料之外。这东西如今在老贾弗斯（Old Javvers）手里，我想他差不多跟我一样为它得意。那是一件杰作，贝洛斯。它集合了鹈鹕那种傻乎乎的笨拙、鹦鹉那种煞有介事的不成体统、火烈鸟那种瘦骨嶙峋的别扭，再加上鸳鸯那种铺张挥霍的色彩冲突。就是这么一只鸟。我拿一副鹳的骨架、一副巨嘴鸟的骨架，外加一堆杂凑的羽毛，把它做出来的。对一个这门艺术的真正艺术家来说，贝洛斯，这种标本制作简直就是纯粹的快乐。
+"为宇宙添彩；那是当然。我做的那些鸟里头，有几种是新品种的蜂鸟，非常漂亮的小东西；可也有一些，简直古怪至极。最古怪的，我看要数那只异翼鸟·空腹种（*Anomalopteryx Jejuna*）。拉丁文词根"空"（*Jejunus-a-um*）——之所以取这么个名，是因为它肚子里实在是空空如也；一只彻头彻尾空空的鸟——除了填料之外。这东西如今在老贾弗斯（Old Javvers）手里，我想他差不多跟我一样为它得意。那是一件杰作，贝洛斯。它集合了鹈鹕那种傻乎乎的笨拙、鹦鹉那种煞有介事的不成体统、火烈鸟那种瘦骨嶙峋的别扭，再加上鸳鸯那种铺张挥霍的色彩冲突。就是这么一只鸟。我拿一副鹳的骨架、一副巨嘴鸟的骨架，外加一堆杂凑的羽毛，把它做出来的。对一个这门艺术的真正艺术家来说，贝洛斯，这种标本制作简直就是纯粹的快乐。
 
 ===Original===
 “How did I come to make it? Simple enough, as all great inventions are. One of those young genii who write us Science Notes in the papers got hold of a German pamphlet about the birds of New Zealand, and translated some of it by means of a dictionary and his mother-wit—he must have been one of a very large family with a small mother—and he got mixed between the living *apteryx* and the extinct *anomalopteryx*; talked about a bird five feet high, living in the jungles of the North Island, rare, shy, specimens difficult to obtain, and so on. Javvers, who even for a collector, is a miraculously ignorant man, read these paragraphs, and swore he would have the thing at any price. Raided the dealers with enquiries. It shows what a man can do by persistence—willpower. Here was a bird-collector swearing he would have a specimen of a bird that did not exist, that never had existed, and which for very shame of its own profane ungainliness, probably would not exist now if it could help itself. And he got it. *He got it.*”
@@ -712,7 +712,7 @@ Minnie went by in a perfect roar of applause. She did not like it, but she felt 
 The man in the foremost cab sat crouched in the corner, his arms tightly folded, and the little tube that contained such vast possibilities of destruction gripped in his hand. His mood was a singular mixture of fear and exultation. Chiefly he was afraid of being caught before he could accomplish his purpose, but behind this was a vaguer but larger fear of the awfulness of his crime. But his exultation far exceeded his fear. No Anarchist before him had ever approached this conception of his. Ravachol, Vaillant, all those distinguished persons whose fame he had envied dwindled into insignificance beside him. He had only to make sure of the water supply, and break the little tube into a reservoir. How brilliantly he had planned it, forged the letter of introduction and got into the laboratory, and how brilliantly he had seized his opportunity! The world should hear of him at last. All those people who had sneered at him, neglected him, preferred other people to him, found his company undesirable, should consider him at last. Death, death, death! They had always treated him as a man of no importance. All the world had been in a conspiracy to keep him under. He would teach them yet what it is to isolate a man. What was this familiar street? Great Saint Andrew’s Street, of course! How fared the chase? He craned out of the cab. The Bacteriologist was scarcely fifty yards behind. That was bad. He would be caught and stopped yet. He felt in his pocket for money, and found half a sovereign. This he thrust up through the trap in the top of the cab into the man’s face. “More,” he shouted, “if only we get away.”
 
 ===Chinese===
-明妮在一阵喝彩声中呼啸而过。她并不喜欢这样，可她觉得自己是在尽本分，便一路飞驰下哈弗斯托克山，转入卡姆登镇（Camden Town）大街，两眼始终盯着老乔治那生动活跃的背影——正是这个老乔治，正不可理喻地把她那离家出走的丈夫越拉越远。
+明妮在一阵喝彩声中呼啸而过。她并不喜欢这样，可她觉得自己是在尽本分，便一路飞驰下哈弗斯托克山，转入卡姆登镇大街（Camden Town High Street），两眼始终盯着老乔治那生动活跃的背影——正是这个老乔治，正不可理喻地把她那离家出走的丈夫越拉越远。
 
 最前面那辆马车里，那男人蜷缩在角落，双臂紧紧抱在胸前，手里紧紧攥着那根装着无穷毁灭可能的小试管。他的心境是恐惧与狂喜的奇异交织。他主要是怕还没得手就被逮住，可在这层恐惧背后，还有一团更模糊却更庞大的对自己罪行之可怖的惧意。然而他的狂喜远远压过了恐惧。在他之前，没有一个无政府主义者曾经企及他这等构想。拉瓦肖尔（Ravachol）、瓦扬（Vaillant），所有那些他曾艳羡其声名的显赫人物，在他面前都黯然失色。他只需找到水源，把这根小试管敲碎投进蓄水池。他的计划何等周全——伪造引荐信混进实验室，又何等利落地抓住了机会！世人终于要听到他的名字了。所有那些嘲笑过他、冷落过他、宁可选别人也不选他、嫌和他作伴煞风景的人，终于要正眼看他了。死亡，死亡，死亡！他们一向把他当作一个无足轻重的人。整个世界都串通好了要把他压在底下。他终要让他们见识见识，把一个人孤立起来是怎么回事。这条眼熟的街道是哪儿？大圣安德鲁街（Great Saint Andrew’s Street），自然是！追得怎么样了？他探身车外。细菌学家就在不到五十码之后。这下不妙。他还是要被追上、被拦下来的。他在口袋里摸钱，摸到半索维林（sovereign）。他把钱从车顶的活动小窗塞上去，怼到车夫脸上。“跑掉了还有，”他喊道，“只要咱们能甩掉他。”
 
@@ -752,7 +752,7 @@ The Bacteriologist from his cab beamed curiously at him through his spectacles. 
 “Put on my coat on this hot day! Why? Because we might meet Mrs. Jabber. My dear, Mrs. Jabber is not a draught. But why should I wear a coat on a hot day because of Mrs.﻿—Oh! *very* well.”
 
 ===Chinese===
-细菌学家坐在车里，隔着镜片古怪地笑眯眯望着他。“你把它喝了！一个无政府主义者！我这下明白了。”他还要再说点什么，又止住了。一丝笑意挂在他嘴角。他掀开马车的挡帘，像是要下车，那无政府主义者见状，朝他戏剧性地一挥手作别，便大步朝滑铁卢桥（Waterloo Bridge）走去，一路上刻意用自己那染了病身子去挤撞尽可能多的人。细菌学家满脑子都是他那副身影，及至明妮拿着他的帽子、皮鞋和外套出现在人行道上，他也几乎没显出半点惊讶。“难为你把我的东西送来。”他说着，仍出神地凝视着无政府主义者远去的背影。
+细菌学家坐在车里，隔着镜片古怪地笑眯眯望着他。“你把它喝了！一个无政府主义者！我这下明白了。”他还要再说点什么，又止住了。一丝笑意挂在他嘴角。他掀开马车的挡帘，像是要下车，那无政府主义者见状，朝他戏剧性地一挥手作别，便大步朝滑铁卢桥（Waterloo Bridge）走去，一路上刻意用自己那染了病的身子去挤撞尽可能多的人。细菌学家满脑子都是他那副身影，及至明妮拿着他的帽子、皮鞋和外套出现在人行道上，他也几乎没显出半点惊讶。“难为你把我的东西送来。”他说着，仍出神地凝视着无政府主义者远去的背影。
 
 “你还是上车吧。”他说，眼睛仍盯着前方。明妮这下彻底确信他是疯了，便自作主张吩咐车夫回家。“穿上我的鞋？当然，亲爱的。”他说着，马车开始转弯，把那个昂首阔步的黑色身影——此刻已远成一个小点——挡在了他的视线之外。忽然，他觉得有件事滑稽透顶，便笑了起来。随后他开口说：“不过，这事还真挺严重的。
 
@@ -1040,7 +1040,7 @@ As Euphemia has a reprehensible way of letting her servants talk to her, she soo
 
 “那么你已经跟他订婚了？”我妻子问。
 
-“还没订婚呢，太太；他正在攒钱买戒指——半价优惠。”
+“还没订婚呢，太太；他正在攒钱买戒指——紫水精（hammyfist，系紫水晶 amethyst 之误读）。”
 
 “好吧，简，等你正正经经订了婚，可以请他礼拜天下午到家里来，在厨房里陪他喝喝茶；”因为我这位欧菲米娅对自己该怎么对待女佣，是有一套慈母式想法的。没多久，那枚紫水晶戒指就在家里戴了出来，甚至还颇为招摇，简还琢磨出了一种端肉上桌的新花样，好让这只信物格外显眼。梅特兰家大小姐（the elder Miss Maitland）对此愤愤不平，对我妻子说佣人本不该戴戒指。可我妻子翻检了《万事请问》和《玛瑟利太太的家政管理大全》，并未找到禁令。于是简留住了爱情之外又添上的这份欢喜。
 
@@ -1116,7 +1116,7 @@ Then my wife answered in her most tragic voice, “George,” she said, “that 
 
 那是简的幸福到了顶的时候。她回来时说：“梅纳德先生跟威廉谈过了，太太，说下次大减价的时候，他要让他像那些年轻的店员先生一样接待顾客。要是干得好，一有机会就升他做店员，太太。他得尽量把自己弄得像个绅士，太太；要是弄不像，太太，他说那绝不是因为没有尽力。梅纳德先生可真是看上他了。”
 
-他*是*在出人头地了，简。”我妻子说。
+“他*是*在出人头地了，简。”我妻子说。
 
 “是的，太太，”简若有所思地说，“他*是*在出人头地。”
 
@@ -1354,8 +1354,6 @@ He glanced out of the window at the serene sky and sunlit garden, and then nervo
 
 "我看你如果要去伦敦，还是带把伞好。"她用一种不容拒绝的口吻说。"从这儿到车站，回来路上还有好一段呢。"
 
----
-
 ===Original===
 When he returned he was in a state of mild excitement. He had made a purchase. It was rare that he could make up his mind quickly enough to buy, but this time he had done so.
 
@@ -1482,7 +1480,7 @@ Wedderburn felt a little hurt at her dislike to the plant. But that did not prev
 
 她不喜欢这株植物，韦德伯恩略有些扫兴。但这并不妨碍他什么时候来了兴致，就跟她谈些兰花种种，尤其是这一株。
 
-"兰花里头有些事情怪得很，"有一天他说，" surprises 的可能性大得很。你知道，达尔文（Darwin）研究过它们的传粉，指出一株普通兰花整朵花的构造，都是为了好让蛾子把花粉从这一株带到那一株去。可这么一来，似乎又有许多已知的兰花，它们的花是决不可能照这种方式传粉的。比如兜兰（Cypripediums）中的一些；没有任何已知的昆虫能给它们传粉，有些甚至从未被发现结过种子。"
+"兰花里头有些事情怪得很，"有一天他说，"出人意料的可能性大得很。你知道，达尔文（Darwin）研究过它们的传粉，指出一株普通兰花整朵花的构造，都是为了好让蛾子把花粉从这一株带到那一株去。可这么一来，似乎又有许多已知的兰花，它们的花是决不可能照这种方式传粉的。比如兜兰（Cypripediums）中的一些；没有任何已知的昆虫能给它们传粉，有些甚至从未被发现结过种子。"
 
 "那它们怎么长出新植株来呢？"
 
@@ -1517,8 +1515,6 @@ He would see if the temperature was right. He made a step towards the thermomete
 花是白的，花瓣上有金橙色条纹；沉重的唇瓣盘成一个复杂的突起，奇异的蓝紫色与那金色交融其间。他一眼便看出，这整个是一个全新的属。还有那叫人无法忍受的香气！这地方多热啊！那些花在他眼前浮动起来。
 
 他要看看温度合不合适。他朝温度计迈了一步。忽然间，一切都摇晃起来。地上的砖块上下跳动。接着，那白花、花后面的绿叶、整座温室，似乎都横向扫了过去，又顺着一条弧线朝上扬去。
-
----
 
 ===Original===
 At half-past four his cousin made the tea, according to their invariable custom. But Wedderburn did not come in for his tea.
@@ -1778,7 +1774,7 @@ Thaddy, however, was curious enough, and it was a hard struggle between duty and
 ===Chinese===
 话虽如此，塔迪心里好奇得很，在责任心与好奇心之间着实费了一番挣扎，才把伍德豪斯按住，让他安安稳稳地被抬到床上躺好，又服下了塔迪认为必不可少的那一大剂肉汁，睡了一觉。他们这才坐下来，把事情细细谈了一遍。
 
-"它呀，"伍德豪斯说，"比世上任何东西都更像一只大蝙蝠。耳朵又短又尖，一身软毛，翅膀是皮革似的。牙齿小小的，却锋利得要命；它的颚骨想必备也不算太有劲，不然的话，就会把我脚踝一口咬穿了。"
+"它呀，"伍德豪斯说，"比世上任何东西都更像一只大蝙蝠。耳朵又短又尖，一身软毛，翅膀是皮革似的。牙齿小小的，却锋利得要命；它的颚骨想必也不算太有劲，不然的话，就会把我脚踝一口咬穿了。"
 
 "差一点儿就咬穿了。"塔迪说。
 
@@ -2374,7 +2370,7 @@ Hooker's jaw dropped. He stared at the thorn for a moment with dilated eyes. The
 
 胡克的下巴掉了下来。他睁大眼睛，盯了那根刺一会儿。然后他看了看埃文斯——这会儿他已经蜷成一团倒在地上，脊背一阵阵地痉挛着弯下去又直起来。然后他透过那一根根擎天树柱和藤蔓织成的网，望向灰蒙蒙幽暗深处那中国人蓝衣身影仍隐约可见的地方。他想起了图纸角落上那些小短划，转瞬之间他就明白了。
 
-"上帝救我！"他说。因为这些刺，和迪雅克人（the Dyaks）涂了毒、装在吹管里使用的那些，是同样的东西。他现在才明白，常熙当初信誓旦旦地说他的宝藏多么安全，是什么意思。他现在也明白那个笑容了。
+"上帝救我！"他说。因为这些刺，和达雅克人（the Dyaks）涂了毒、装在吹管里使用的那些，是同样的东西。他现在才明白，常熙当初信誓旦旦地说他的宝藏多么安全，是什么意思。他现在也明白那个笑容了。
 
 "埃文斯！"他喊道。
 
@@ -2722,7 +2718,7 @@ If it were possible we would have the noises of that shed always about the reade
 Holroyd delivered a theological lecture on the text of his big machine soon after Azuma-zi came. He had to shout to be heard in the din. “Look at that,” said Holroyd; “where’s your ’eathen idol to match ’im?” And Azuma-zi looked. For a moment Holroyd was inaudible, and then Azuma-zi heard: “Kill a hundred men. Twelve percent, on the ordinary shares,” said Holroyd, “and that’s something like a Gord.”
 
 ===Chinese===
-坎伯韦尔有三台发电机，各配一台引擎。最初就在那里的两台是小机器；那台大些的是新装的。小机器发出的噪音还算合理：传动带在鼓轮上嗡嗡作响，电刷时不时发出嗡嗡和噼啪声，空气在两极之间稳定地搅动，呼！呼！呼！有一台的地脚松了，震得整座棚子直颤。可大发电机以其铁芯持续不断的嗡鸣，把这些细碎的声响一概淹没了，那嗡鸣 somehow 又引得一部分铁件也跟着共鸣。这地方叫来访者头晕目眩——引擎的突、突、突，大轮子的旋转，飞旋的球阀，蒸汽偶尔的噗噗作响，还有压过一切的那大发电机深沉、不息、汹涌的鸣响。最后这一种噪声，从工程的角度看是个缺陷，可阿祖玛齐却把它算作这怪物之所以为怪物的威风与骄傲。
+坎伯韦尔有三台发电机，各配一台引擎。最初就在那里的两台是小机器；那台大些的是新装的。小机器发出的噪音还算合理：传动带在鼓轮上嗡嗡作响，电刷时不时发出嗡嗡和噼啪声，空气在两极之间稳定地搅动，呼！呼！呼！有一台的地脚松了，震得整座棚子直颤。可大发电机以其铁芯持续不断的嗡鸣，把这些细碎的声响一概淹没了，那嗡鸣不知怎地又引得一部分铁件也跟着共鸣。这地方叫来访者头晕目眩——引擎的突、突、突，大轮子的旋转，飞旋的球阀，蒸汽偶尔的噗噗作响，还有压过一切的那大发电机深沉、不息、汹涌的鸣响。最后这一种噪声，从工程的角度看是个缺陷，可阿祖玛齐却把它算作这怪物之所以为怪物的威风与骄傲。
 
 倘若可能，我们真愿让读者读这篇故事时，那棚里的声响始终萦绕在他耳畔，我们愿以这样的伴奏来讲述整个故事。那是一片绵延不绝的喧嚣之流，耳朵从中先撷出这一股、又撷出那一股；有蒸汽机断断续续的喷气、喘息和沸腾，活塞的吸气和砰击，大驱动轮的轮辐转过来时对空气沉闷的拍打，皮带给紧一阵松一阵时奏出的某个调子，还有发电机们发出的烦躁的喧闹；而压过一切的，便是这大机器长号似的鸣响，有时耳朵听倦了便听不见它，可它接着又悄悄爬回到感官上来。脚底下的地面从来不曾稳当安静过，而是颤动着、震晃着。这是个叫人迷糊、失稳的地方，足以把任何人的思绪都颠得歪歪扭扭、七拐八折。在那场工程师大罢工进行的三个月里，身为工贼的霍尔罗伊德，和不过是个黑人的阿祖玛齐，从未离开过这番喧嚣扰攘，吃住都在棚子与大门之间那座小木棚里。
 
@@ -2818,7 +2814,7 @@ Presently the body was carried away, and public interest departed with it. Azuma
 “Have I not served my Lord?” said Azuma-zi inaudibly, from his shadow, and the note of the great dynamo rang out full and clear. As he looked at the big whirling mechanism the strange fascination of it that had been a little in abeyance since Holroyd’s death resumed its sway.
 
 ===Chinese===
-电工从机器上取下的那具霍尔罗伊德扭曲的残骸，被搬运工用一块沾着咖啡渍的桌布匆匆盖上了。有人灵机一动，去请了一位医生来。那位专家最挂念的是赶紧让机器重新运转起来，因为已有七八列车停在了电气铁路那些闷罐似的隧道半途。阿祖玛齐回答着、或者说误解着那些凭职权或厚脸皮闯进棚子来的人所提的问题，不久便被技术主管打发回了锅炉舱。自然，院子大门外聚起了一群人——在伦敦，不知为什么，总有一群人在猝死事件的现场附近盘桓上一两天——两三个记者不知怎地渗进了引擎棚，其中一个甚至还摸到了阿祖玛齐跟前；可那位技术专家又把他们统统撵了出去，因为本人就是个业余的新闻记者。
+电工从机器上取下的那具霍尔罗伊德扭曲的残骸，被搬运工用一块沾着咖啡渍的桌布匆匆盖上了。有人灵机一动，去请了一位医生来。那位专家最挂念的是赶紧让机器重新运转起来，因为已有七八列车停在了电气铁路那些闷罐似的隧道半途。阿祖玛齐回答着、或者说误解着那些凭职权或厚脸皮闯进棚子来的人所提的问题，不久便被技术主管打发回了锅炉舱。自然，院子大门外聚起了一群人——在伦敦，不知为什么，总有一群人在猝死事件的现场附近盘桓上一两天——两三个记者不知怎地渗进了引擎棚，其中一个甚至还摸到了阿祖玛齐跟前；可那位技术专家又把他们统统撵了出去，因为他本人就是个业余的新闻记者。
 
 不久尸体便被抬走了，公众的兴趣也随之一并散去。阿祖玛齐安安静静地守在他的炉子旁，一遍又一遍地看见煤炭里有一个剧烈挣扎、随后归于不动的身影。命案发生一小时之后，任谁走进这棚子，都会觉得这里仿佛从未发生过什么了不得的事。那黑人从引擎间里探出头来看，只见发电机之主在它的小兄弟们身旁旋转飞舞，驱动轮照旧转着，活塞里的蒸汽照旧突、突、突，和前半夜里一模一样。归根到底，从机械的角度看，这不过是一桩微不足道的小事——一道电流短暂的偏转罢了。只是如今，在那颤动着的地板上、在引擎与发电机之间那条传动带底下的光道里来回走动的，已是技术主管那瘦削的身形和瘦削的影子，替换了霍尔罗伊德那粗壮的轮廓。
 
@@ -2982,7 +2978,7 @@ He paused. “I suppose it’s the same place. A kind of swamp about ninety mile
 “It must be the same. It’s on the east coast. And somehow there’s something in the water that keeps things from decaying. Like creosote it smells. It reminded me of Trinidad. Did they get any more eggs? Some of the eggs I found were a foot-and-a-half long. The swamp goes circling round, you know, and cuts off this bit. It’s mostly salt, too. Well… What a time I had of it! I found the things quite by accident. We went for eggs, me and two native chaps, in one of those rum canoes all tied together, and found the bones at the same time. We had a tent and provisions for four days, and we pitched on one of the firmer places. To think of it brings that odd tarry smell back even now. It’s funny work. You go probing into the mud with iron rods, you know. Usually the egg gets smashed. I wonder how long it is since these Aepyornises really lived. The missionaries say the natives have legends about when they were alive, but I never heard any such stories myself.1 But certainly those eggs we got were as fresh as if they had been new laid. Fresh! Carrying them down to the boat one of my nigger chaps dropped one on a rock and it smashed. How I lammed into the beggar! But sweet it was, as if it was new laid, not even smelly, and its mother dead these four hundred years, perhaps. Said a centipede had bit him. However, I’m getting off the straight with the story. It had taken us all day to dig into the slush and get these eggs out unbroken, and we were all covered with beastly black mud, and naturally I was cross. So far as I knew they were the only eggs that have ever been got out not even cracked. I went afterwards to see the ones they have at the Natural History Museum in London; all of them were cracked and just stuck together like a mosaic, and bits missing. Mine were perfect, and I meant to blow them when I got back. Naturally I was annoyed at the silly duffer dropping three hours’ work just on account of a centipede. I hit him about rather.”
 
 ===Chinese===
-“必是同一个地方。那是在东海岸。不知怎的，水里有点什么，能叫东西不腐烂。闻起来像杂酚油的味儿。那让我想起特立尼达（Trinidad）。他们又弄到别的蛋没有？我找见的一些蛋，有一尺半长呢。那片沼泽打了个弯，你知道，把这一块地方给圈了出去。那里头大多是咸水。哎……我在那上头过的什么日子啊！我找见这些东西，完全是凑巧。我和两个土人，坐一条那种古怪的独木舟——全是用绳子捆拢来的那种——去捡蛋，同时也找见了那些骨头。我们带了一顶帐篷和四天的口粮，在一块硬实点的地方扎了营。如今一回想，那股子柏油似的怪味儿还直冲鼻子。那活儿挺有意思。你知道，就是拿铁钎子往泥里戳。蛋多半都给戳碎了。我真纳闷，这些象鸟到底是从多久以前才绝了迹的。传教士们说，土人里头有关于它们还活着那时候的传说，可我自己从没听过这种故事。1 不过有一件事是千真万确的：我们弄到的那些蛋，新鲜得就跟刚下出来的一样。新鲜！我扛着它们往船边走，我的一个黑鬼伙计把一只掉在石头上，摔碎了。我狠狠抽了那家伙一顿！可那蛋新鲜得很，跟刚下出来的一样，连点异味都没有，而它的娘怕是已经死了四百年了。那家伙说被蜈蚣咬了一口。算了，我把话扯远了。我们花了一整天功夫，才从烂泥里把这几枚蛋完整地挖出来，浑身上下糊满了那臭黑的泥，我心里头自然窝火。据我所知，那是世上仅有的一些连条裂纹都没有的象鸟蛋。后来我专门去伦敦的自然历史博物馆（Natural History Museum）看过他们收藏的那些；全都是裂了缝、再像马赛克似的拼黏起来的，还缺东少西。我这几个却完美无缺，我本打算回去以后把它们抽空制成标本。那个蠢货害我白干了三个钟头——就因为一只蜈蚣——我自然来气。我把他着实揍了一顿。”
+“必是同一个地方。那是在东海岸。不知怎的，水里有点什么，能叫东西不腐烂。闻起来像杂酚油的味儿。那让我想起特立尼达（Trinidad）。他们又弄到别的蛋没有？我找见的一些蛋，有一尺半长呢。那片沼泽打了个弯，你知道，把这一块地方给圈了出去。那里头大多是咸水。哎……我在那上头过的什么日子啊！我找见这些东西，完全是凑巧。我和两个土人，坐一条那种古怪的独木舟——全是用绳子捆拢来的那种——去捡蛋，同时也找见了那些骨头。我们带了一顶帐篷和四天的口粮，在一块硬实点的地方扎了营。如今一回想，那股子柏油似的怪味儿还直冲鼻子。那活儿挺有意思。你知道，就是拿铁钎子往泥里戳。蛋多半都给戳碎了。我真纳闷，这些象鸟到底是从多久以前才绝了迹的。传教士们说，土人里头有关于它们还活着那时候的传说，可我自己从没听过这种故事。不过有一件事是千真万确的：我们弄到的那些蛋，新鲜得就跟刚下出来的一样。新鲜！我扛着它们往船边走，我的一个黑鬼伙计把一只掉在石头上，摔碎了。我狠狠抽了那家伙一顿！可那蛋新鲜得很，跟刚下出来的一样，连点异味都没有，而它的娘怕是已经死了四百年了。那家伙说被蜈蚣咬了一口。算了，我把话扯远了。我们花了一整天功夫，才从烂泥里把这几枚蛋完整地挖出来，浑身上下糊满了那臭黑的泥，我心里头自然窝火。据我所知，那是世上仅有的一些连条裂纹都没有的象鸟蛋。后来我专门去伦敦的自然历史博物馆（Natural History Museum）看过他们收藏的那些；全都是裂了缝、再像马赛克似的拼黏起来的，还缺东少西。我这几个却完美无缺，我本打算回去以后把它们抽空制成标本。那个蠢货害我白干了三个钟头——就因为一只蜈蚣——我自然来气。我把他着实揍了一顿。”
 
 ===Original===
 The man with the scar took out a clay pipe. I placed my pouch before him. He filled up absentmindedly.
@@ -3116,7 +3112,7 @@ The man with the scar paused. “Yes,” he said, “developing.”
 ===Chinese===
 “我原想，过一阵它自己也会把事情往这上头想，对自己的行径多少生出点悔意来。我想，倘若我钓几块不错的小鱼肉，过会儿若无其事地走到它跟前，奉上给它，它也许会识趣。我费了好些时候才明白，一只绝了种的鸟，能多么记仇、多么爱抬杠。它那是狠毒！
 
-“我试过的种种法子，想叫这鸟回心转意，就不一一告诉你了，我也实在说不出口。如今一想想起从这该死的稀罕玩意儿那儿受的种种呵斥和窝囊气，我还觉得脸上烧得慌，羞愧难当。我动过硬的。我隔得远远地朝它扔珊瑚块，它倒好，把它们全吞了下去。我把折刀敞开着朝它掷过去，差点儿丢了那把刀——虽说那刀大得它吞不下去。我试着饿它，干脆不钓鱼了，可它便趁退潮时在海滩上捡蚯蚓吃，靠这个凑合着过。我一半时间泡在潟湖里，水没到脖子，另一半时间则爬在棕榈树上。其中有一棵还嫌不够高，有一回它把我堵在树上，把我的小腿肚当作银行假日一样，好好庆祝了一番。这日子实在没法过了。我不知道你有没有试过在棕榈树上睡觉。那叫我做了许许多多极其可怕的噩梦。再者，这也丢人呐！这只绝种的畜生像个闹别扭的公爵似的，在我这座岛上四处闲荡，倒不许我把脚底板往这地方搁一搁。我常常累得、气得直哭。我正正经经地告诉它，我可没打算在一座荒岛上，被任何该死的时代错乱之物追得团团转。我叫它去啄一个跟它同个年纪的航海家。它只朝我咔嚓咔嚓地咬咬嘴。好一只丑大鸟，除了腿就是脖子！
+“我试过的种种法子，想叫这鸟回心转意，就不一一告诉你了，我也实在说不出口。如今一想起从这该死的稀罕玩意儿那儿受的种种呵斥和窝囊气，我还觉得脸上烧得慌，羞愧难当。我动过硬的。我隔得远远地朝它扔珊瑚块，它倒好，把它们全吞了下去。我把折刀敞开着朝它掷过去，差点儿丢了那把刀——虽说那刀大得它吞不下去。我试着饿它，干脆不钓鱼了，可它便趁退潮时在海滩上捡蚯蚓吃，靠这个凑合着过。我一半时间泡在潟湖里，水没到脖子，另一半时间则爬在棕榈树上。其中有一棵还嫌不够高，有一回它把我堵在树上，把我的小腿肚当作银行假日一样，好好庆祝了一番。这日子实在没法过了。我不知道你有没有试过在棕榈树上睡觉。那叫我做了许许多多极其可怕的噩梦。再者，这也丢人呐！这只绝种的畜生像个闹别扭的公爵似的，在我这座岛上四处闲荡，倒不许我把脚底板往这地方搁一搁。我常常累得、气得直哭。我正正经经地告诉它，我可没打算在一座荒岛上，被任何该死的时代错乱之物追得团团转。我叫它去啄一个跟它同个年纪的航海家。它只朝我咔嚓咔嚓地咬咬嘴。好一只丑大鸟，除了腿就是脖子！
 
 ===Original===
 “I shouldn’t like to say how long that went on altogether. I’d have killed him sooner if I’d known how. However, I hit on a way of settling him at last. It is a South American dodge. I joined all my fishing-lines together with stems of seaweed and things, and made a stoutish string, perhaps twelve yards in length or more, and I fastened two lumps of coral rock to the ends of this. It took me some time to do, because every now and then I had to go into the lagoon or up a tree as the fancy took me. This I whirled rapidly round my head, and then let it go at him. The first time I missed, but the next time the string caught his legs beautifully, and wrapped round them again and again. Over he went. I threw it standing waist-deep in the lagoon, and as soon as he went down I was out of the water and sawing at his neck with my knife…
@@ -3148,7 +3144,7 @@ The man with the scar paused. “Yes,” he said, “developing.”
 ===Chinese===
 “我把那些骨头卖给了一个叫温斯洛（Winslow）的人——大英博物馆（British Museum）附近的一个骨董商，他说他把它们又转手卖给了老哈弗斯（Havers）。看来哈弗斯当年没弄明白这些骨头大得异乎寻常，直到他死后，这些骨头才引起了注意。他们把它们叫作象鸟——什么来着？”
 
-“*Aepyornis vastus*，”我说，“真巧，前些日子正好有个朋友跟我谈起这回事。他们最初发现一只象鸟，大腿骨有一码长，自以为已经登峰造极，便把它命名为*Aepyornis maximus*。后来又有人找出一根四英尺六英寸、甚至更长的大腿骨，于是把它叫作*Aepyornis Titan*。再后来，老哈弗斯死后，人们在他的收藏里发现了你的这个*vastus*，再后来又冒出一个*vastissimus*。”
+“巨型象鸟（*Aepyornis vastus*），”我说，“真巧，前些日子正好有个朋友跟我谈起这回事。他们最初发现一只象鸟，大腿骨有一码长，自以为已经登峰造极，便把它命名为最大象鸟（*Aepyornis maximus*）。后来又有人找出一根四英尺六英寸、甚至更长的大腿骨，于是把它叫作泰坦象鸟（*Aepyornis Titan*）。再后来，老哈弗斯死后，人们在他的收藏里发现了你的这个‘巨型种’（*vastus*），再后来又冒出一个‘极巨种’（*vastissimus*）。”
 
 “温斯洛也是这么跟我说的，”脸上有疤的人说，“他说，要是再找出几只象鸟，怕是哪位学界大老要激动得当场脑血管爆裂。不过，这么一桩事落在我这种人头上，倒也真是稀奇；是不是——你说，整个儿说来？”
 
@@ -3160,7 +3156,7 @@ He looked at me over his spectacles. "I've seen another that was refused at four
 
 ===Chinese===
 "说起鸟的价钱，"那位动物标本师（the Taxidermist）回想起自己年轻时四处游历的岁月，说道，"我见过一只鸵鸟卖了三百镑。三百镑哪！"
-他从眼镜框上头瞅着我。"我还见过另一只，四百镑都没人肯要。"
+他从眼镜框上头瞅着我。"我还见过另一只，出到四百镑都没肯卖。"
 
 ===Original===
 "No," he said, "it wasn't any fancy points. They was just plain ostriches. A little off colour, too﻿—owing to dietary. And there wasn't any particular restriction of the demand either. You'd have thought five ostriches would have ruled cheap on an East Indiaman. But the point was, one of 'em had swallowed a diamond.
@@ -3208,19 +3204,19 @@ He looked at me over his spectacles. "I've seen another that was refused at four
 "Prices ruled high next day all the same. The fact that now there were four chances instead of five of course caused a rise. The blessed birds averaged £227, and, oddly enough, this Padishah didn’t secure one of ’em﻿—not one. He made too much shindy, and when he ought to have been bidding he was talking about liens, and, besides, Potter was a bit down on him. One fell to a quiet little officer chap, another to the little Jew, and the third was syndicated by the engineers. And then Potter seemed suddenly sorry for having sold them, and said he’d flung away a clear thousand pounds, and that very likely he’d draw a blank and that he always had been a fool, but when I went and had a bit of a talk to him, with the idea of getting him to hedge on his last chance, I found he’d already sold the bird he’d reserved to a political chap that was on board, a chap who’d been studying Indian morals and social questions in his vacation. That last was the three hundred pounds bird. Well, they landed three of the blessed creatures at Brindisi﻿—though the old gentleman said it was a breach of the Customs regulations﻿—and Potter and Padishah landed too. The Hindu seemed half mad as he saw his blessed diamond going this way and that, so to speak. He kept on saying he’d get an injunction﻿—he had injunction on the brain﻿—and giving his name and address to the chaps who’d bought the birds, so that they’d know where to send the diamond. None of them wanted his name and address, and none of them would give their own. It was a fine row I can tell you﻿—on the platform. They all went off by different trains. I came on to Southampton, and there I saw the last of the birds, as I came ashore; it was the one the engineers bought, and it was standing up near the bridge, in a kind of crate, and looking as leggy and silly a setting for a valuable diamond as ever you saw﻿—if it was a setting for a valuable diamond.
 
 ===Chinese===
-"尽管如此，第二天价钱仍旧高得很。眼下机会从五分之五变成了五分之四，行市当然会看涨。那些该死的鸵鸟平均每只卖到£227；说来也怪，这位帕迪沙竟一只也没拿下——一只也没有。他闹腾得太凶，该喊价的时候倒去扯什么留置权，何况波特也有点跟他过不去。一只落到了一位文静的小军官手里，一只被那矮小的犹太人买去，第三只则由几个工程师凑份子合买。随后波特似乎又忽然为卖掉它们而懊悔起来，说他白白扔掉了£1000整，说他很可能抽到一张空签，又说自己一向是个傻瓜；可等我过去想跟他聊聊、劝他为自己那最后的机会留个退路时，却发现他早已把那只自留的鸟卖给了船上一位搞政治的先生——那人在假期里专门研究印度的道德与社会问题。这最后一只，便是£300的那只鸟。他们在布林迪西（Brindisi）把三只该死的活物弄上了岸——虽说那位老先生说这违反了海关章程——波特和帕迪沙也一道上了岸。那印度人瞧着他那该死的钻石就这样东一家西一家地四散开去，简直像疯了半截。他嘴里不住地说要申请禁制令——他满脑子都是禁制令——又把自己的姓名住址一个个塞给买了鸟的人，好让他们知道该把钻石寄到哪儿。谁也不想要他的姓名住址，谁也不肯把自己的姓名住址给他。那场面可真够瞧的，我告诉您——就在站台上。他们各自搭不同的火车散去。我继续前往南安普顿（Southampton），在那儿我下了船上岸，也最后一次看见了那些鸵鸟中的一只——就是工程师们合买的那一只——它站在舰桥附近的一只板条箱里，作为一颗贵重钻石的安身之所，那副长腿伶仃、呆头呆脑的模样，您是再没见过比它更滑稽的了——假如那也算得上一颗贵重钻石的安身之所的话。
+"尽管如此，第二天价钱仍旧高得很。眼下机会从五只里撞一只变成了四只里撞一只，行市当然会看涨。那些该死的鸵鸟平均每只卖到£227；说来也怪，这位帕迪沙竟一只也没拿下——一只也没有。他闹腾得太凶，该喊价的时候倒去扯什么留置权，何况波特也有点跟他过不去。一只落到了一位文静的小军官手里，一只被那矮小的犹太人买去，第三只则由几个工程师凑份子合买。随后波特似乎又忽然为卖掉它们而懊悔起来，说他白白扔掉了£1000整，说他很可能抽到一张空签，又说自己一向是个傻瓜；可等我过去想跟他聊聊、劝他为自己那最后的机会留个退路时，却发现他早已把那只自留的鸟卖给了船上一位搞政治的先生——那人在假期里专门研究印度的道德与社会问题。这最后一只，便是£300的那只鸟。他们在布林迪西（Brindisi）把三只该死的活物弄上了岸——虽说那位老先生说这违反了海关章程——波特和帕迪沙也一道上了岸。那印度人瞧着他那该死的钻石就这样东一家西一家地四散开去，简直像疯了半截。他嘴里不住地说要申请禁制令——他满脑子都是禁制令——又把自己的姓名住址一个个塞给买了鸟的人，好让他们知道该把钻石寄到哪儿。谁也不想要他的姓名住址，谁也不肯把自己的姓名住址给他。那场面可真够瞧的，我告诉您——就在站台上。他们各自搭不同的火车散去。我继续前往南安普顿（Southampton），在那儿我下了船上岸，也最后一次看见了那些鸵鸟中的一只——就是工程师们合买的那一只——它站在舰桥附近的一只板条箱里，作为一颗贵重钻石的安身之所，那副长腿伶仃、呆头呆脑的模样，您是再没见过比它更滑稽的了——假如那也算得上一颗贵重钻石的安身之所的话。
 
 ===Original===
 "How did it end? Oh! like that. Well﻿—perhaps. Yes, there’s one more thing that may throw light on it. A week or so after landing I was down Regent-street doing a bit of shopping, and who should I see arm-in-arm and having a purple time of it but Padishah and Potter. If you come to think of it—
 
 ===Chinese===
-""结果怎么样？"哦！就那样呗。嗯——也许吧。对了，还有一桩事，也许能让这事真相大白。上岸约莫一个礼拜之后，我上摄政街（Regent Street）去买点东西，您猜我瞧见谁手挽着手、正逍遥快活地逛着？不是别人，正是帕迪沙和波特。您要细细琢磨一下——"
+"结果怎么样？哦！就那样呗。嗯——也许吧。对了，还有一桩事，也许能让这事真相大白。上岸约莫一个礼拜之后，我上摄政街（Regent Street）去买点东西，您猜我瞧见谁手挽着手、正逍遥快活地逛着？不是别人，正是帕迪沙和波特。您要细细琢磨一下——"
 
 ===Original===
 "Yes. I’ve thought that. Only, you see, there’s no doubt the diamond was real. And Padishah was an eminent Hindu. I’ve seen his name in the papers﻿—often. But whether the bird swallowed the diamond certainly is another matter, as you say."
 
 ===Chinese===
-""是啊。我也这么想过。只是您要知道，那颗钻石是真的，这一点毫无疑问。帕迪沙是一位显赫的印度人。我在报纸上常看见他的名字——常常。不过那只鸟到底吞没吞那颗钻石，那自然是另一回事了，正如您所言。"
+"是啊。我也这么想过。只是您要知道，那颗钻石是真的，这一点毫无疑问。帕迪沙是一位显赫的印度人。我在报纸上常看见他的名字——常常。不过那只鸟到底吞没吞那颗钻石，那自然是另一回事了，正如您所言。"
 
 ## The Flying Man / 飞人
 
@@ -3242,7 +3238,7 @@ The lieutenant rolled himself a cigarette. “I don’t mind hearing about it on
 The lieutenant made no answer, but lounged back in his folding-chair, still smiling.
 
 ===Chinese===
-人种学家若有所思地看着那根 bhimraj 羽毛（bhimraj）。"他们好像不大舍得割爱。"他说。
+人种学家若有所思地看着那根比姆拉杰鸟（*bhimraj*）羽毛。"他们好像不大舍得割爱。"他说。
 
 "这是酋长们的圣物，"中尉说，"您知道的，就像黄绸对中国皇帝来说是圣物一样。"
 
@@ -3488,7 +3484,7 @@ He walked about the studio and looked at the thing from this point and from that
 
 “一幅画罢了，”据他说他当时这么自言自语，“不过是一幅手摇风琴师的画——一张普普通通的肖像。要是真是个活生生的风琴师，我倒也不在乎。可不知怎的，我从来都不能把东西画活。我怀疑是不是我的想象力出了毛病。”这话听上去也确有几分真实。他的想象力*确有*毛病。
 
-“那一笔创造的神奇啊！取来画布与颜料，便造出一个活人——就像亚当是用赭红土捏成的那样！可这玩意儿！就算它在街上走来走去，碰见你的人也会一眼看出它不过是画室里炮制出来的。连街上的小孩子都会冲它嚷：‘回家去，你该进画框里待着啦’〔此句原文 ‘Garnome and git frimed’ 是模仿伦敦土腔小孩口齿不清念 ‘Go home and get framed’〕。就差那么一点点……唉——照这样是不行的。”
+“那一笔创造的神奇啊！取来画布与颜料，便造出一个活人——就像亚当是用赭红土捏成的那样！可这玩意儿！如果你在街上碰见它走来走去，也会一眼看出它不过是画室里炮制出来的。连街上的小孩子都会冲它嚷：‘回家去，你该进画框里待着啦’〔此句原文 ‘Garnome and git frimed’ 是模仿伦敦土腔小孩口齿不清念 ‘Go home and get framed’〕。就差那么一点点……唉——照这样是不行的。”
 
 ===Original===
 He went to the blinds and began to pull them down. They were made of blue Holland with the rollers at the bottom of the window, so that you pull them down to get more light. He gathered his palette, brushes, and mahl stick from his table. Then he turned to the picture and put a speck of brown in the corner of the mouth; and shifted his attention thence to the pupil of the eye. Then he decided that the chin was a trifle too impassive for a vigil.
@@ -3630,7 +3626,7 @@ For a few minutes nothing could be heard but the brush going and the spluttering
 
 “胡说八道，”哈林盖说，“你以为我只为画一幅好画、再被人臭骂一顿的乐趣，就肯下地狱吗？吃我一笔。”
 
-他的血性被激了起来。他说，那番凶险反倒更激出了他的胆气。于是他在那张怪物嘴上狠狠抹了一道朱砂。那意大利人呸呸地吐着，想把它擦掉——显然惊骇万分。接着——据哈林盖说——便开始了一场异乎寻常的搏斗：哈林盖拿着红颜料连连挥洒，那幅画则扭来扭去，他前一笔刚落下，后一笔就被擦掉。“*两幅*杰作，”那恶魔道，“两幅毫无疑义的杰作，换一个切尔西（Chelsea）画家的灵魂。成交？”哈林盖用画答回答了他。
+他的血性被激了起来。他说，那番凶险反倒更激出了他的胆气。于是他在那张怪物嘴上狠狠抹了一道朱砂。那意大利人呸呸地吐着，想把它擦掉——显然惊骇万分。接着——据哈林盖说——便开始了一场异乎寻常的搏斗：哈林盖拿着红颜料连连挥洒，那幅画则扭来扭去，他前一笔刚落下，后一笔就被擦掉。“*两幅*杰作，”那恶魔道，“两幅毫无疑义的杰作，换一个切尔西（Chelsea）画家的灵魂。成交？”哈林盖用画笔回答了他。
 
 好几分钟里，除了画笔的挥动声、那意大利人的吐唾沫声和惊呼声外，什么也听不见。他的手臂和手掌替他挡下了不少笔，虽说哈林盖屡屡能从他的防守中钻过去。不久，调色板上的颜料见了底，两个对手都气喘吁吁地停了下来，彼此对视。那幅画被红颜料抹得浑身都是，仿佛刚在屠宰场里打过滚似的，上气不接下气，颜料顺着脖子往下淌，难受得了不得。不过总的算来，第一回合他还是占了上风。“你想一想，”它说，仍硬着头皮坚持自己的立场，“两幅至高无上的杰作——风格各异。每一幅都抵得上一座大教堂——”
 
@@ -3680,7 +3676,7 @@ It is amazing how very widely diffused is the ignorance of such really important
 It began years and years ago, with a revision of the Microlepidoptera (whatever these may be) by Pawkins, in which he extinguished a new species created by Hapley. Hapley, who was always quarrelsome, replied by a stinging impeachment of the entire classification of Pawkins. Pawkins in his “Rejoinder” suggested that Hapley’s microscope was as defective as his power of observation, and called him an “irresponsible meddler”—Hapley was not a professor at that time. Hapley in his retort, spoke of “blundering collectors,” and described, as if inadvertently, Pawkins’ revision as a “miracle of ineptitude.” It was war to the knife. However, it would scarcely interest the reader to detail how these two great men quarrelled, and how the split between them widened until from the Microlepidoptera they were at war upon every open question in entomology. There were memorable occasions. At times the Royal Entomological Society meetings resembled nothing so much as the Chamber of Deputies. On the whole, I fancy Pawkins was nearer the truth than Hapley. But Hapley was skilful with his rhetoric, had a turn for ridicule rare in a scientific man, was endowed with vast energy, and had a fine sense of injury in the matter of the extinguished species; while Pawkins was a man of dull presence, prosy of speech, in shape not unlike a water-barrel, over conscientious with testimonials, and suspected of jobbing museum appointments. So the young men gathered round Hapley and applauded him. It was a long struggle, vicious from the beginning and growing at last to pitiless antagonism. The successive turns of fortune, now an advantage to one side and now another—now Hapley tormented by some success of Pawkins, and now Pawkins outshone by Hapley, belong rather to the history of entomology than to this story.
 
 ===Chinese===
-这事起于好多年前，缘由是帕金斯对鳞翅目之微蛾类（Microlepidoptera，管它是什么吧）所作的一次修订，他在其中一笔抹杀了哈普利所建立的一个新种。哈普利这人向来好斗，便回敬以对帕金斯整个分类体系的尖刻弹劾。帕金斯在他的《答辩》中暗示，哈普利的显微镜和他观察的能力一样差劲，还说他是个"不负责任的捣乱分子"——那时哈普利还没当上教授。哈普利在反击中谈起"毛手毛脚的采集者"，又仿佛漫不经心地把帕金斯的修订形容为"无能的奇迹"。这便是你死我活的鏖战了。不过， 这两位大人物如何争吵、他们之间的裂痕如何一步步扩大，直到从微蛾类蔓延到昆虫学中每一个悬而未决的问题——细述起来，读者怕也没什么兴致。那中间有过不少令人难忘的场面。有时候，皇家昆虫学会（Royal Entomological Society）的会议简直和下议院的议会没什么两样。总的来说，我想帕金斯比哈普利更接近真相。可哈普利善于辞令，有一种科学工作者中罕见的嘲讽天赋，精力充沛之极，对那个被抹杀的物种怀有一份绝妙的委屈感；而帕金斯则是个形容沉闷、说话啰嗦的人，身形活像一只水桶，写推荐信过于拘泥良心，还有暗中操纵博物馆职位任命的嫌疑。于是年轻人们便聚集到哈普利身边，为他喝彩。这是一场漫长的争斗，从一开始便夹枪带棒，到最后竟演成毫不留情的相倾。其间运势的屡次转换，忽而这一方占先、忽而那一方得手——忽而哈普利为帕金斯的某一成功所苦，忽而帕金斯为哈普利所盖过——这些与其说属于本篇故事，不如说属于昆虫学史。
+这事起于好多年前，缘由是帕金斯对鳞翅目之微蛾类（Microlepidoptera，管它是什么吧）所作的一次修订，他在其中一笔抹杀了哈普利所建立的一个新种。哈普利这人向来好斗，便回敬以对帕金斯整个分类体系的尖刻弹劾。帕金斯在他的《答辩》中暗示，哈普利的显微镜和他观察的能力一样差劲，还说他是个"不负责任的捣乱分子"——那时哈普利还没当上教授。哈普利在反击中谈起"毛手毛脚的采集者"，又仿佛漫不经心地把帕金斯的修订形容为"无能的奇迹"。这便是你死我活的鏖战了。不过，这两位大人物如何争吵、他们之间的裂痕如何一步步扩大，直到从微蛾类蔓延到昆虫学中每一个悬而未决的问题——细述起来，读者怕也没什么兴致。那中间有过不少令人难忘的场面。有时候，皇家昆虫学会（Royal Entomological Society）的会议简直和法国众议院没什么两样。总的来说，我想帕金斯比哈普利更接近真相。可哈普利善于辞令，有一种科学工作者中罕见的嘲讽天赋，精力充沛之极，对那个被抹杀的物种怀有一份绝妙的委屈感；而帕金斯则是个形容沉闷、说话啰嗦的人，身形活像一只水桶，写推荐信过于拘泥良心，还有暗中操纵博物馆职位任命的嫌疑。于是年轻人们便聚集到哈普利身边，为他喝彩。这是一场漫长的争斗，从一开始便夹枪带棒，到最后竟演成毫不留情的相倾。其间运势的屡次转换，忽而这一方占先、忽而那一方得手——忽而哈普利为帕金斯的某一成功所苦，忽而帕金斯为哈普利所盖过——这些与其说属于本篇故事，不如说属于昆虫学史。
 
 ===Original===
 But in 1891 Pawkins, whose health had been bad for some time, published some work upon the “mesoblast” of the Death’s Head Moth. What the mesoblast of the Death’s Head Moth may be does not matter a rap in this story. But the work was far below his usual standard, and gave Hapley an opening he had coveted for years. He must have worked night and day to make the most of his advantage.
@@ -3706,13 +3702,13 @@ The world of entomologists waited breathlessly for the rejoinder from Pawkins. H
 It was perhaps as effectual a reply as he could make under the circumstances, and largely turned the current of feeling against Hapley. The very people who had most gleefully cheered on those gladiators became serious at the consequence. There could be no reasonable doubt the fret of the defeat had contributed to the death of Pawkins. There was a limit even to scientific controversy, said serious people. Another crushing attack was already in the press and appeared on the day before the funeral. I don’t think Hapley exerted himself to stop it. People remembered how Hapley had hounded down his rival, and forgot that rival’s defects. Scathing satire reads ill over fresh mould. The thing provoked comment in the daily papers. This it was that made me think that you had probably heard of Hapley and this controversy. But, as I have already remarked, scientific workers live very much in a world of their own; half the people, I dare say, who go along Piccadilly to the Academy every year, could not tell you where the learned societies abide. Many even think that research is a kind of happy-family cage in which all kinds of men lie down together in peace.
 
 ===Chinese===
-在当时的情形下，这也许是他所能作出的最有效的答复了，并在很大程度上把舆论的倾向扭转到不利于哈普利的一边。当初最兴高采烈地为那些角斗士喝彩的人，如今面对这一结局也都敛容起来。败北的焦躁促成了帕金斯的死，这点没有什么可合理怀疑的。即便科学论战也该有个限度，严肃的人这样说。又一篇毁灭性的攻击文章已在排印中，并于葬礼前一日见报。我想哈普利并未费什么力气去阻止它。人们只记得哈普利是怎样把对手追逼穷追，却忘了那位对手的种种不是。尖刻的讽刺登在新坟之上读来未免刺目。这件事在日报上引来了评论。也就是这件事，让我想到你大概听说过哈普利和这场论战。可正如我已经说过的，科学工作者们大半活在一个属于自己的世界里；我敢说，每年顺着皮卡迪利大街（Piccadilly）去皇家美术院（the Academy）的人里头，有一半根本说不出那些学术团体的会所在何处。许多人甚至以为，研究工作是一只"快乐一家亲"的笼子，各色人等在里面和和气气地并肩俯卧。
+在当时的情形下，这也许是他所能作出的最有效的答复了，并在很大程度上把舆论的倾向扭转到不利于哈普利的一边。当初最兴高采烈地为那些角斗士喝彩的人，如今面对这一结局也都敛容起来。败北的焦躁促成了帕金斯的死，这点没有什么可合理怀疑的。即便科学论战也该有个限度，严肃的人这样说。又一篇毁灭性的攻击文章已在排印中，并于葬礼前一日见报。我想哈普利并未费什么力气去阻止它。人们只记得哈普利是怎样把对手穷追不舍，却忘了那位对手的种种不是。尖刻的讽刺登在新坟之上读来未免刺目。这件事在日报上引来了评论。也就是这件事，让我想到你大概听说过哈普利和这场论战。可正如我已经说过的，科学工作者们大半活在一个属于自己的世界里；我敢说，每年顺着皮卡迪利大街（Piccadilly）去皇家美术院（the Academy）的人里头，有一半根本说不出那些学术团体的会所在何处。许多人甚至以为，研究工作是一只"快乐一家亲"的笼子，各色人等在里面和和气气地并肩俯卧。
 
 ===Original===
 In his private thoughts Hapley could not forgive Pawkins for dying. In the first place, it was a mean dodge to escape the absolute pulverisation Hapley had in hand for him, and in the second, it left Hapley’s mind with a queer gap in it. For twenty years he had worked hard, sometimes far into the night, and seven days a week, with microscope, scalpel, collecting-net, and pen, and almost entirely with reference to Pawkins. The European reputation he had won had come as an incident in that great antipathy. He had gradually worked up to a climax in this last controversy. It had killed Pawkins, but it had also thrown Hapley out of gear, so to speak, and his doctor advised him to give up work for a time, and rest. So Hapley went down into a quiet village in Kent, and thought day and night of Pawkins, and good things it was now impossible to say about him.
 
 ===Chinese===
-在私下的念头里，哈普利始终不能原谅帕金斯竟然死了。其一，这是逃避哈普利正要加诸他身上的彻底粉饰的下作伎俩；其二，这也在哈普利的心里留下了一个古怪的缺口。二十年来他辛勤工作，有时一直干到深夜，一周七天不歇，与显微镜、解剖刀、捕虫网和钢笔为伴，而几乎完全是以帕金斯为参照的。他赢得的那份欧洲声誉，不过是那场大厌恶中的一段小插曲罢了。在最近这一次论战中，他一步步地把势头推到了顶点。它结果了帕金斯，可也同样地——可以这么说——把哈普利自己弄得脱了榫，他的医生劝他暂时放下工作，歇上一阵。于是哈普利下到肯特（Kent）一处清静的村庄里，日夜想着帕金斯，想着那些如今再也没法对他说出口的漂亮话。
+在私下的念头里，哈普利始终不能原谅帕金斯竟然死了。其一，这是逃避哈普利正要加诸他身上的彻底粉碎的下作伎俩；其二，这也在哈普利的心里留下了一个古怪的缺口。二十年来他辛勤工作，有时一直干到深夜，一周七天不歇，与显微镜、解剖刀、捕虫网和钢笔为伴，而几乎完全是以帕金斯为参照的。他赢得的那份欧洲声誉，不过是那场大厌恶中的一段小插曲罢了。在最近这一次论战中，他一步步地把势头推到了顶点。它结果了帕金斯，可也同样地——可以这么说——把哈普利自己弄得脱了榫，他的医生劝他暂时放下工作，歇上一阵。于是哈普利下到肯特（Kent）一处清静的村庄里，日夜想着帕金斯，想着那些如今再也没法对他说出口的漂亮话。
 
 ===Original===
 At last Hapley began to realise in what direction the preoccupation tended. He determined to make a fight for it, and started by trying to read novels. But he could not get his mind off Pawkins, white in the face and making his last speech—every sentence a beautiful opening for Hapley. He turned to fiction—and found it had no grip on him. He read the *Island Nights’ Entertainments* until his “sense of causation” was shocked beyond endurance by the Bottle Imp. Then he went to Kipling, and found he “proved nothing,” besides being irreverent and vulgar. These scientific people have their limitations. Then unhappily, he tried Besant’s *Inner House*, and the opening chapter set his mind upon learned societies and Pawkins at once.
@@ -3986,7 +3982,7 @@ He laughed. “I can’t even see it’s myself. Where the devil are we?”
 
 "难道你看不见是我吗？"
 
-他笑了。"我连看不见的是我自己都看不见。咱们到底在哪儿？"
+他笑了。"我连我自己都看不见。咱们到底在哪儿？"
 
 "这儿，"我说，"在实验室里。"
 
@@ -4278,7 +4274,7 @@ Presently he was carrying in the shutters, and in the briskest way, the fire in 
 ===Chinese===
 两人神色庄重地对望着。无论哪一方只要一提到那些产业，另一方必定要大为骇然的。她转过身去对着那黑魆魆的壁炉，开始慢慢地撕起一张旧报纸来。我们遭了怎样的损失，尘世的活计依旧在等着我们。温斯洛长长叹了一口气，蹑手蹑脚地朝店门前走去。他把门一开，一大片阳光便汩汩地涌进那扇门后幽暗的店堂。班德斯纳奇、赫尔特、斯科尔特与格拉布公司，已像朝阳初升前的薄雾那样，从他心头一齐散尽了。
 
-不一会他便在搬进店门板了，手脚麻利得很；厨房里的火噼噼啪啪烧得正欢，一只小煮锅在火上扑通扑通地跳——原来是明妮在煮两只鸡蛋，今早她也要给自己煮一只，不再光是他一只了——还能听见明妮本人在铺子里弄出种种动静，神气十足地摆着早饭。这一记打击来得又突兀又惨痛——可我们在这个悲伤难解的世上，总该勇敢地去面对这样的事。一直到日头快升到正中了，两人才有谁提起那几幢小屋来。
+不一会他便在搬进店门板了，手脚麻利得很；厨房里的火噼噼啪啪烧得正欢，一只小煮锅在火上扑通扑通地跳——原来是明妮在煮两只鸡蛋，今早她也要给自己煮一只，不再光是他一只了——还能听见明妮本人在里屋弄出种种动静，神气十足地摆着早饭。这一记打击来得又突兀又惨痛——可我们在这个悲伤难解的世上，总该勇敢地去面对这样的事。一直到日头快升到正中了，两人才有谁提起那几幢小屋来。
 
 ## Pollock and the Porroh Man / 波洛克与波罗人
 
@@ -4358,7 +4354,7 @@ Waterhouse became calmer again. He sat down on the campstool. “Very well,” h
 
 “你消消气，”波洛克眼睛直勾勾地盯着前方说，“我巴不得走。”
 
-沃特豪斯又平静下来，在折叠凳上坐下。“那好，”他说，“波洛克，我不想跟你拌嘴，你知道的，可你的计划给人这么搅乱，实在烦人得很。我陪你到苏利马，看着你平安上船——”
+沃特豪斯又平静下来，在折叠凳上坐下。“那好，”他说，“波洛克，我不想跟你拌嘴，你知道的，可一个人的计划给人这么搅乱，实在烦人得很。我陪你到苏利马，看着你平安上船——”
 
 “用不着，”波洛克说，“我一个人能走。从这儿就走。”
 
@@ -4614,7 +4610,7 @@ He told Perera of the business as though it was a jest—a jest to be told with 
 ===Chinese===
 波洛克镇定了一下，过去把那颗脑袋捡起来。他打算把它挂在自己屋里天花板正中央的灯钩上，然后立刻挖个坑把它埋了。他以为自己揪着头发把它挂了上去，可这一定弄错了，因为他回头取它时，它竟是给吊在脖子上、倒挂着。
 
-日落之前，他把他住的那间棚屋的北面挖了个坑，把它埋了——这样一来，夜里他从佩雷拉那里回来，便不必经过那座坟。睡前他又打死了两条蛇。夜最深的时辰，他猛地一惊而醒，听见一阵爪子抓地和东西在地上拖曳的声音。他无声地坐起来，往枕头底下摸左轮手枪。紧跟着一声含混的咆哮，波洛克循着声音开了一枪。一声尖利的嗥叫，一道黑影从门口那片朦胧的蓝光前一掠而过。“是条狗！”波洛克说着，又躺下了。
+日落之前，他在他住的那间棚屋的北面挖了个坑，把它埋了——这样一来，夜里他从佩雷拉那里回来，便不必经过那座坟。睡前他又打死了两条蛇。夜最深的时辰，他猛地一惊而醒，听见一阵爪子抓地和东西在地上拖曳的声音。他无声地坐起来，往枕头底下摸左轮手枪。紧跟着一声含混的咆哮，波洛克循着声音开了一枪。一声尖利的嗥叫，一道黑影从门口那片朦胧的蓝光前一掠而过。“是条狗！”波洛克说着，又躺下了。
 
 清晨熹微的晨光里，他又醒了过来，心里有一种异样的不安。骨头里那种隐隐的疼又上来了。他躺了好一会儿，盯着天花板上乱爬的红蚂蚁；后来天色渐亮，他从吊床边探出头去，看见地板上有一团黑乎乎的东西。他猛地一惊，吊床都翻了，把他甩了出来。
 
@@ -4636,7 +4632,7 @@ That afternoon, with a sense of infinite relief, Pollock watched the flat swampy
 ===Chinese===
 接下来的两天，直到轮船到来，波洛克都用来更彻底地处置他这件“所有物”。他强压下碰那东西的厌恶，跑到河口，把它扔进了海里；可它竟奇迹般地躲过了鳄鱼，又被潮水冲上了河上游不远处的一片泥滩，让一个机灵的阿拉伯混血儿捡了去，当作一件稀奇玩意儿献给波洛克和佩雷拉，正赶上黄昏将至。那土著在短暂的暮色里磨蹭着，要价越降越低，最后见这两位“明白”的白人竟对这东西怕成这样，自己反倒着了慌，便溜之大吉；路过波洛克的棚屋时，顺手把这累赘扔了进去，留给波洛克第二天早晨去发现。
 
-这一下波洛克简直疯了。他要烧了这东西。他径直出门，在黎明时分赶到天热之前搭起了一大堆柴火。可小汽船的汽笛声打断了他——那是一艘从蒙罗维亚（Monrovia）开往巴瑟斯特（Bathurst）的小明轮船，正穿过沙洲口的缺口驶来。“谢天谢地！”波洛克一听明白这声响的含义，便极其虔诚地喊了一声。他用发抖的手匆忙点燃柴堆，把脑袋扔了上去，便回去收拾行李，与佩雷拉告别。
+这一下波洛克简直疯了。他要烧了这东西。他径直出门，在黎明时分赶在天热之前搭起了一大堆柴火。可小汽船的汽笛声打断了他——那是一艘从蒙罗维亚（Monrovia）开往巴瑟斯特（Bathurst）的小明轮船，正穿过沙洲口的缺口驶来。“谢天谢地！”波洛克一听明白这声响的含义，便极其虔诚地喊了一声。他用发抖的手匆忙点燃柴堆，把脑袋扔了上去，便回去收拾行李，与佩雷拉告别。
 
 那天下午，波洛克怀着一种如释重负的心情，眼看着苏利马那片平坦沼泽的海岸在远处一点点变小。那道白色浪花长链中的缺口越来越窄，似乎正在合拢，把他与他的烦恼隔绝开来。那种惶恐与不安开始一点一点地从身上褪去。在苏利马时，波罗的怨恨与波罗的法术弥漫在空气里，他对“波罗”的感觉是庞大、无处不在、压迫而可怖的。如今清清楚楚，波罗的领地不过是一小块地方，是海洋与蓝色云雾缭绕的门迪高原之间一条窄窄的黑色地带。
 
@@ -4726,9 +4722,9 @@ For a couple of days Pollock’s sensations were full of the sweet, pungent smel
 “If my skull had been smashed instead of my fingers, it might have gone altogether,” said Pollock, staring thoughtfully at the dark cushion that had taken on for the time the shape of the head.
 
 ===Chinese===
-他被一辆公共马车的车杆撞倒，左手的三个手指被其中一匹马的马蹄碾碎——不偏不倚，正是他从波罗人手上击碎的那三个手指。人们把他从马腿之间拖出来，在他攥得紧紧的手里找到了那位大夫的地址。
+他被一辆公共马车的车杆撞倒，左手的三个手指被其中一匹马的马蹄碾碎——不偏不倚，正是他从波罗人手上击断的那三个手指。人们把他从马腿之间拖出来，在他攥得紧紧的手里找到了那位大夫的地址。
 
-接下来的两天，波洛克的感觉里满是氯仿那股甜丝丝、刺鼻的气味，满是种种令他却全无痛觉的手术，满了静躺着被人喂水喂饭的滋味。后来他发了点低烧，渴得厉害，旧日的噩梦又回来了。直到噩梦卷土重来，他才觉察到它竟已离开他一天了。
+接下来的两天，波洛克的感觉里满是氯仿那股甜丝丝、刺鼻的气味，满是种种本该剧痛、令他却全无痛觉的手术，满是静躺着被人喂水喂饭的滋味。后来他发了点低烧，渴得厉害，旧日的噩梦又回来了。直到噩梦卷土重来，他才觉察到它竟已离开他一天了。
 
 “要是碎的是我的脑壳，而不是手指，”波洛克若有所思地盯着那块暂且化作脑袋形状的深色靠垫说，“它说不定就一去不回了。”
 
@@ -4796,7 +4792,7 @@ He beheld in swift succession the incidents in the brief tale of his experience.
 
 他浑身发抖，跌跌撞撞地撞在床上，赤脚踢着自己的鞋；一团黑暗的混乱在他周围打着旋；他摸索着走到梳妆台前，从抽屉里拿出剃须刀，握着它坐到床上。镜子里映出他自己的脸——没有血色，憔悴不堪，满含着绝望的极致苦涩。
 
-他眼前飞快地闪过他那短暂经历中一桩桩一幕幕。那个凄凉的家，那段更加凄凉的求学时光，此后那些放荡堕落的年月，一件自私无耻的事引出另一件；如今在这清冷的晨光里，一切都清清楚楚、毫不留情，露出全部肮脏的愚蠢。他记起那间茅屋，记起与波罗人那场搏斗，记起沿河退到苏利马，记起那门迪刺客和他那个血红的包袱，记起他疯狂地想把那颗脑袋毁掉的一切努力，记起他幻觉日益加重。这不过是幻觉！他明明知道这是幻觉。不过是幻觉罢了。他一时抓住了希望。他把目光从镜子上挪开；而在托架上，那颗倒挂的脑袋正冲他咧嘴狞笑……他用那只缠着绷带、僵硬的手指，在自己脖子上摸索着动脉的跳动。清晨很冷，钢刀片摸上去像冰一样。
+他眼前飞快地闪过他那短暂经历中一桩桩一幕幕。那个凄凉的家，那段更加凄凉的求学时光，此后那些放荡堕落的年月，一件自私无耻的事引出另一件；如今在这清冷的晨光里，一切都清清楚楚、毫不留情，露出全部肮脏的愚蠢。他记起那间茅屋，记起与波罗人那场搏斗，记起沿河退到苏利马，记起那门迪刺客和他那个血红的包袱，记起他疯狂地想把那颗脑袋毁掉的一切努力，记起他幻觉日益加重。这不过是幻觉！他明明知道这是幻觉。不过是幻觉罢了。他一时抓住了希望。他把目光从镜子上挪开；而在托架上，那颗倒挂的脑袋正冲他咧嘴狞笑……他用缠着绷带的那只手僵硬的手指，在自己脖子上摸索着动脉的跳动。清晨很冷，钢刀片摸上去像冰一样。
 
 ## The Cone / 锥形盖
 
@@ -5096,7 +5092,7 @@ As they came out of the labyrinth of clinker-heaps and mounds of coal and ore, t
 
 "有那么一瞬，我慌了神，"劳特说。
 
-霍洛克斯站了半分钟，又陡然转身朝铁厂走去。"你瞧，我这一座座大堆、这些炉渣堆，夜里看着多带劲！那边那辆车上头那辆！升上去了，炉渣就倒了出来。瞧那通红的东西，一颤一颤地顺着坡滑下去。咱们一走近，这堆就越升越高，把高炉都遮住了。瞧那大炉子上头那一阵阵的颤动。别走那边！这边，从堆中间走。那条是去搅拌炉的，可我想先让你看看那条运河。"他过来挽住劳特的胳膊肘，于是两人并肩往前走。劳特含含糊糊地应着霍洛克斯。他心里问自己：刚才在线路上，到底出了什么事？是自己一厢情愿的胡思乱想把自己骗了，还是霍洛克斯当真把他按在了火车经过的路上？他刚才是不是险些就被人谋害了？
+霍洛克斯站了半分钟，又陡然转身朝铁厂走去。"你瞧，我这一座座大堆、这些炉渣堆，夜里看着多带劲！那边高处的那辆车！升上去了，炉渣就倒了出来。瞧那通红的东西，一颤一颤地顺着坡滑下去。咱们一走近，这堆就越升越高，把高炉都遮住了。瞧那大炉子上头那一阵阵的颤动。别走那边！这边，从堆中间走。那条是去搅拌炉的，可我想先让你看看那条运河。"他过来挽住劳特的胳膊肘，于是两人并肩往前走。劳特含含糊糊地应着霍洛克斯。他心里问自己：刚才在线路上，到底出了什么事？是自己一厢情愿的胡思乱想把自己骗了，还是霍洛克斯当真把他按在了火车经过的路上？他刚才是不是险些就被人谋害了？
 
 倘若这个佝偻着身、横眉竖眼的怪物*当真*知道些什么呢？有那么一两分钟，劳特当真是为自己的性命捏了一把汗，但他在心里把自己劝服后，这股劲也就过去了。毕竟，霍洛克斯也许什么都没听见。无论如何，他是及时把他拽开了的。他那古怪的做派，也许只是出于从前流露过的那种含含糊糊的嫉妒。这会儿他谈的，是炉灰堆和运河。"嗯？"霍洛克斯说。
 
@@ -5104,7 +5100,7 @@ As they came out of the labyrinth of clinker-heaps and mounds of coal and ore, t
 
 "咱们的运河，"霍洛克斯猝然站住，"咱们这条运河，在月光和火光底下，那叫一个壮观。你没见过？真难得！你那些晚上都耗在北边纽卡斯尔（Newcastle）跟人调情去了。我告诉你，那种真正艳丽的效果——罢了，你等会儿自己看。滚烫的水……"
 
-他们从那片炉渣堆、煤堆和矿石堆堆成的迷宫里钻出来时，轧钢厂的嘈杂声猛地向他们扑来——响亮、切近、分明。三个模糊的身影走过，朝霍洛克斯举帽致意。他们的脸在黑暗里看不真切。劳特涌起一股徒然的冲动，想开口招呼他们，可还没等他凑出话来，他们已经没人了黑影里。霍洛克斯指着就在眼前的那条运河：在炉子那血红的倒影里，那地方看上去透着一股诡异。冷却*风口*（tuyères）的热水，从上游五十来码的地方流进来——一股汹涌、几乎沸腾的支流，水汽从水面无声地升起，化作一缕缕、一道道白色的烟，潮湿地缠裹在他们周身，像一群接连不断、从黑红漩涡里冒出来的幽灵，那一片白腾腾的升腾，直搅得人头晕目眩。那座较大的高炉，闪着黑亮的塔身，从雾气中拔起，矗立在他们头顶，它那一片沸腾的喧嚣灌满了两人的耳朵。劳特离着水边远远的，眼睛盯着霍洛克斯。
+他们从那片炉渣堆、煤堆和矿石堆堆成的迷宫里钻出来时，轧钢厂的嘈杂声猛地向他们扑来——响亮、切近、分明。三个模糊的身影走过，朝霍洛克斯举帽致意。他们的脸在黑暗里看不真切。劳特涌起一股徒然的冲动，想开口招呼他们，可还没等他凑出话来，他们已经没入了黑影里。霍洛克斯指着就在眼前的那条运河：在炉子那血红的倒影里，那地方看上去透着一股诡异。冷却*风口*（tuyères）的热水，从上游五十来码的地方流进来——一股汹涌、几乎沸腾的支流，水汽从水面无声地升起，化作一缕缕、一道道白色的烟，潮湿地缠裹在他们周身，像一群接连不断、从黑红漩涡里冒出来的幽灵，那一片白腾腾的升腾，直搅得人头晕目眩。那座较大的高炉，闪着黑亮的塔身，从雾气中拔起，矗立在他们头顶，它那一片沸腾的喧嚣灌满了两人的耳朵。劳特离着水边远远的，眼睛盯着霍洛克斯。
 
 ===Original===
 "Here it is red," said Horrocks, "bloodred vapour as red and hot as sin; but yonder there, where the moonlight falls on it, and it drives across the clinker-heaps, it is as white as death."
@@ -5480,7 +5476,7 @@ That was what the people in the train from Basingstoke saw. If you had drawn a l
 
 它似乎在空中悬停了一瞬，越缩越小，随即一侧身，消失在库姆山（Coombe Hill）以东那一簇簇蓝茸茸的树梢后面。人们目瞪口呆地凝视着，直到它消失之后许久，还没有人肯把目光收回来。
 
-这就是从贝辛斯托克开来的那趟列车上的人所看到的情景。倘若你从车头到守车，在这趟列车正中画一道线，你会发现，在飞行器所在的那一面，对面已经没有一个活人。那东西越过铁路线的当儿，人们疯了一样从一扇窗奔到另一扇窗。司机和司炉一直目不转睛地盯着温布尔登一带的低矮山丘，压根儿没察觉自己已经一口气驶过了库姆、莫尔登（Maiden）和雷恩斯公园（Raynes Park），直到他们回过神来，才发现自己正以一种极不雅观的速度冲进了温布尔登车站。
+这就是从贝辛斯托克开来的那趟列车上的人所看到的情景。倘若你从车头到守车，在这趟列车正中画一道线，你会发现，在背对飞行器的那一面，已经找不到一个活人。那东西越过铁路线的当儿，人们疯了一样从一扇窗奔到另一扇窗。司机和司炉一直目不转睛地盯着温布尔登一带的低矮山丘，压根儿没察觉自己已经一口气驶过了库姆、莫尔登（Maiden）和雷恩斯公园（Raynes Park），直到他们回过神来，才发现自己正以一种极不雅观的速度冲进了温布尔登车站。
 
 ===Original===
 From the moment when Monson had started the carrier with a “*Now!*” neither he nor Woodhouse said a word. Both men sat with clenched teeth. Monson had crossed the line with a curve that was too sharp, and Woodhouse had opened and shut his white lips; but neither spoke. Woodhouse simply gripped his seat, and breathed sharply through his teeth, watching the blue country to the west rushing past, and down, and away from him. Monson knelt at his post forward, and his hands trembled on the spoked wheel that moved the wings. He could see nothing before him but a mass of white clouds in the sky.
@@ -5644,13 +5640,11 @@ Then suddenly the laboratory was hushed by a curious, braying noise. It was the 
 ===Chinese===
 突然间，实验室被一种古怪的、像驴叫似的响声静了下来。是助教。他已站在黑板前，准备开始当日的演示讲解；他要求安静的惯例，是发出一种介于日常交谈的"呃——"和小号吹奏之间的声响。穿棕衣的姑娘悄悄回到自己的位子：那恰好在希尔的紧前头，希尔立刻便把她抛到脑后，从桌子的抽屉里拿出一本笔记，匆匆翻了几页，从口袋里掏出一支短粗的铅笔，准备把即将开始的演示详尽地记下来。因为演示和讲授课便是大学生们的神圣经文。除了教授本人写的之外，其余的书你尽可以——甚至理应——置之不理。
 
----
-
 ===Original===
 Hill was the son of a Landport cobbler, and had been hooked by a chance blue paper the authorities had thrown out to the Landport Technical College. He kept himself in London on his allowance of a guinea a week, and found that, with proper care, this also covered his clothing allowance, an occasional waterproof collar, that is; and ink and needles and cotton, and suchlike necessaries for a man about town. This was his first year and his first session, but the brown old man in Landport had already got himself detested in many public-houses by boasting of his son, “the Professor.” Hill was a vigorous youngster, with a serene contempt for the clergy of all denominations, and a fine ambition to reconstruct the world. He regarded his scholarship as a brilliant opportunity. He had begun to read at seven, and had read steadily whatever came in his way, good or bad, since then. His worldly experience had been limited to the island of Portsea, and acquired chiefly in the wholesale boot factory in which he had worked by day, after passing the seventh standard of the Board school. He had a considerable gift of speech, as the College Debating Society, which met amidst the crushing machines and mine models in the metallurgical theatre downstairs, already recognised—recognised by a violent battering of desks whenever he rose. And he was just at that fine emotional age when life opens at the end of a narrow pass like a broad valley at one’s feet, full of the promise of wonderful discoveries and tremendous achievements. And his own limitations, save that he knew that he knew neither Latin nor French, were all unknown to him.
 
 ===Chinese===
-希尔是朗波特（Landport）一个鞋匠的儿子，被当局下发到朗波特技术学院的一张偶然的蓝色招考纸钓上了钩。他靠每周一几尼（guinea）的津贴在伦敦维持生活，并且发现，只要精打细算，这点钱也够他添置衣物——也就是说，偶尔买一只防水硬领；再加上墨水、针线，以及一个出门应酬的人所必需的那一类零碎东西。这是他在校的头一年、头一学期，可朗波特那位皮肤黝黑的老父亲，已经在好多家酒馆里吹嘘自己那"教授"儿子，把别人都吹烦了。希尔是个精力旺盛的青年，对各宗各派的教士一律从容不迫地瞧不上眼，还怀着一桩宏大的志向——要重构这个世界。他把自己的奖学金看作一个千载难逢的好机会。他从七岁起开始读书，从那以后无论好坏，凡到手的一切都一直不间断地读。他的世俗阅历仅限于波特西岛（the island of Portsea），主要是在读完初级小学七年级之后，白天打工的那家靴鞋批发厂里得来的。他颇有口才——楼下的冶金学讲堂里，那群身处粉碎机与矿井模型之间的大学辩论社同仁，对这一点早已承认——他一站起身，便承认得桌板一片乱响。他正处在那样一个感情丰沛的年纪——人生在窄狭关隘的尽头豁然展开，仿佛脚下展开一片广袤的谷地，满载着惊人发现与伟业宏图的许诺。而他自身的种种局限，除他自知拉丁文、法文俱不通之外，他自己一概不知。
+希尔是朗波特（Landport）一个鞋匠的儿子，被当局下发到朗波特技术学院的一张偶然的蓝色招考纸钓上了钩。他靠每周一几尼（guinea）的津贴在伦敦维持生活，并且发现，只要精打细算，这点钱也够他添置衣物——也就是说，偶尔买一只防水硬领；再加上墨水、针线，以及一个出门应酬的人所必需的那一类零碎东西。这是他在校的头一年、头一学期，可朗波特那位皮肤黝黑的老父亲，已经在好多家酒馆里吹嘘自己那"教授"儿子，把别人都吹烦了。希尔是个精力旺盛的青年，对各宗各派的教士一律从容不迫地瞧不上眼，还怀着一桩宏大的志向——要重构这个世界。他把自己的奖学金看作一个千载难逢的好机会。他从七岁起开始读书，从那以后无论好坏，凡到手的一切都一直不间断地读。他的世俗阅历仅限于波特西岛（the island of Portsea），主要是在读完初级小学七年级之后，白天打工的那家靴鞋批发厂里得来的。他颇有口才——楼下的冶金学讲堂里，那群身处粉碎机与矿井模型之间的大学辩论社同仁，对这一点早已承认——他一站起身，便以一片震耳的拍桌声表示认可。他正处在那样一个感情丰沛的年纪——人生在窄狭关隘的尽头豁然展开，仿佛脚下展开一片广袤的谷地，满载着惊人发现与伟业宏图的许诺。而他自身的种种局限，除他自知拉丁文、法文俱不通之外，他自己一概不知。
 
 ===Original===
 At first his interest had been divided pretty equally between his biological work at the college and social and theological theorising, an employment which he took in deadly earnest. Of a night, when the big museum library was not open, he would sit on the bed of his room in Chelsea with his coat and a muffler on, and write out the lecture notes and revise his dissection memoranda, until Thorpe called him out by a whistle—the landlady objected to open the door to attic visitors—and then the two would go prowling about the shadowy, shiny, gas-lit streets, talking, very much in the fashion of the sample just given, of the God idea, and righteousness, and Carlyle, and the reorganisation of society. And in the midst of it all, Hill, arguing not only for Thorpe, but for the casual passerby, would lose the thread of his argument glancing at some pretty painted face that looked meaningly at him as he passed. Science and righteousness! But once or twice lately there had been signs that a third interest was creeping into his life, and he had found his attention wandering from the fate of the mesoblastic somites or the probable meaning of the blastopore, to the thought of the girl with the brown eyes who sat at the table before him.
@@ -5716,8 +5710,6 @@ What was it Wedderburn was saying? Something about William Morris! Hill did not 
 
 韦德本在说什么？是关于威廉·莫里斯的什么！希尔没有回答戴眼镜的姑娘，脸上的笑也消失了。他听不见，也想不出怎样才能"插进去"。该死的韦德本！他坐下来，打开提包，犹豫着要不要当着众人的面立刻把那卷勃朗宁还了，但转念一想，却抽出了崭新的笔记本——这新开的初等植物学短期课程用的本子，这门课二月里便要结束。他正抽着本子，一个肥胖笨重、脸色苍白、淡灰色眼睛的男人——宾登（Bindon），植物学教授，一、二月间从邱园（Kew）来这里授课——从讲堂那扇门走了进来，搓着手、微笑着，一路无言和蔼地从实验室里穿过。
 
----
-
 ===Original===
 In the subsequent six weeks Hill experienced some very rapid and curiously complex emotional developments. For the most part he had Wedderburn in focus—a fact that Miss Haysman never suspected. She told Hill (for in the comparative privacy of the museum she talked a good deal to him of socialism and Browning and general propositions) that she had met Wedderburn at the house of some people she knew, and “he’s inherited his cleverness; for his father, you know, is the great eye-specialist.”
 
@@ -5762,7 +5754,7 @@ Then, slowly, he turned his head. The professor was out of the room; the demonst
 ===Chinese===
 轮到希尔时，他正为一场与染色试剂的较量而涨红了脸，他在显微镜前的小凳上坐下，转了转反光镜以获得最佳光线，然后——纯粹出于习惯——把玻片挪了挪。他立刻便想起了那条禁令，于是双手几乎是不间断地把玻片挪了回去，呆坐在那里，被自己刚才的举动惊得目瞪口呆。
 
-接着，他慢慢地扭过头去。教授已不在屋里；助教高踞在他那临时搭的高台上，读着《显微科学季刊》（*Q. Jour. Mi. Sci.*）；其余考生都在忙着，且都背对着他。此刻要不要就把这意外招认了？他很清楚那东西是什么。那是一个皮孔（lenticel），是从接骨木取来的一份典型标本。他的目光在那些全神贯注的同学身上游移，韦德本忽然回过头来，用一种古怪的眼神瞟了他一眼。这两天把希尔的精力维持在一个反常高点上的精神兴奋，让位给了一种奇异的神经紧张。他的答题本就在手边。他并没有把那东西是什么写下来，而是一只眼对着显微镜，匆忙地开始把它描下来。他心里满是想得起来的那个突然压到他头上的、怪诞的伦理难题。要不要把它认出来？或者要不要让这一题空着不容？若那样，韦德本很可能在第二次公布的结果里出来第一。他现在又怎么判断，自己不移玻片是不是就认不出这东西？当然，韦德本也有可能没认出来。倘若韦德本也移了玻片呢？他抬头看了看钟。还有十五分钟可让他做决定。他收拾起答题本和用来给答案配图的颜色铅笔，走回了自己的座位。
+接着，他慢慢地扭过头去。教授已不在屋里；助教高踞在他那临时搭的高台上，读着《显微科学季刊》（*Q. Jour. Mi. Sci.*）；其余考生都在忙着，且都背对着他。此刻要不要就把这意外招认了？他很清楚那东西是什么。那是一个皮孔（lenticel），是从接骨木取来的一份典型标本。他的目光在那些全神贯注的同学身上游移，韦德本忽然回过头来，用一种古怪的眼神瞟了他一眼。这两天把希尔的精力维持在一个反常高点上的精神兴奋，让位给了一种奇异的神经紧张。他的答题本就在手边。他并没有把那东西是什么写下来，而是一只眼对着显微镜，匆忙地开始把它描下来。他心里满是这个突然抛到他头上的怪诞伦理难题。要不要把它认出来？或者要不要让这一题空着不答？若那样，韦德本很可能在第二次公布的结果里出来第一。他现在又怎么判断，自己不移玻片是不是就认不出这东西？当然，韦德本也有可能没认出来。倘若韦德本也移了玻片呢？他抬头看了看钟。还有十五分钟可让他做决定。他收拾起答题本和用来给答案配图的颜色铅笔，走回了自己的座位。
 
 ===Original===
 He read through his manuscript, and then sat thinking and gnawing his knuckle. It would look queer now if he owned up. He *must* beat Wedderburn. He forgot the examples of those starry gentlemen, John Burns and Bradlaugh. Besides, he reflected, the glimpse of the rest of the slip he had had was, after all, quite accidental, forced upon him by chance, a kind of providential revelation rather than an unfair advantage. It was not nearly so dishonest to avail himself of that as it was of Broome, who believed in the efficacy of prayer, to pray daily for a first-class. “Five minutes more,” said the demonstrator, folding up his paper and becoming observant. Hill watched the clock hands until two minutes remained; then he opened the book of answers, and, with hot ears and an affectation of ease, gave his drawing of the lenticel its name.
@@ -5780,7 +5772,7 @@ When the second pass list appeared, the previous positions of Wedderburn and Hil
 No human being had witnessed the act, and he was cocksure that no higher power existed to see it; but for all that it worried him. Memories are not dead things but alive; they dwindle in disuse, but they harden and develop in all sorts of queer ways if they are being continually fretted. Curiously enough, though at the time he perceived clearly that the shifting was accidental, as the days wore on, his memory became confused about it, until at last he was not sure—although he assured himself that he *was* sure—whether the movement had been absolutely involuntary. Then it is possible that Hill’s dietary was conducive to morbid conscientiousness; a breakfast frequently eaten in a hurry, a midday bun, and, at such hours after five as chanced to be convenient, such meat as his means determined, usually in a chophouse in a back street off the Brompton Road. Occasionally he treated himself to threepenny or ninepenny classics, and they usually represented a suppression of potatoes or chops. It is indisputable that outbreaks of self-abasement and emotional revival have a distinct relation to periods of scarcity. But apart from this influence on the feelings, there was in Hill a distinct aversion to falsity that the blasphemous Landport cobbler had inculcated by strap and tongue from his earliest years. Of one fact about professed atheists I am convinced; they may be—they usually are—fools, void of subtlety, revilers of holy institutions, brutal speakers, and mischievous knaves, but they lie with difficulty. If it were not so, if they had the faintest grasp of the idea of compromise, they would simply be liberal churchmen. And, moreover, this memory poisoned his regard for Miss Haysman. For she now so evidently preferred him to Wedderburn that he felt sure he cared for her, and began reciprocating her attentions by timid marks of personal regard; at one time he even bought a bunch of violets, carried it about in his pocket, and produced it, with a stumbling explanation, withered and dead, in the gallery of old iron. It poisoned, too, the denunciation of capitalist dishonesty that had been one of his life’s pleasures. And, lastly, it poisoned his triumph in Wedderburn. Previously he had been Wedderburn’s superior in his own eyes, and had raged simply at a want of recognition. Now he began to fret at the darker suspicion of positive inferiority. He fancied he found justifications for his position in Browning, but they vanished on analysis. At last—moved, curiously enough, by exactly the same motive forces that had resulted in his dishonesty—he went to Professor Bindon, and made a clean breast of the whole affair. As Hill was a paid student, Professor Bindon did not ask him to sit down, and he stood before the professor’s desk as he made his confession.
 
 ===Chinese===
-没人目睹他这个动作，他又笃信没有什么更高的力量存在来看见它；可即便如此，这件事还是搅得他心神不宁。记忆并不是死去的东西，而是活的；不用它，它便萎缩；可若不断去拨弄它，它便会以种种古怪的方式变硬、生长。说来也怪，虽说当时他清楚明白地知道那移动是无意造成的，可日子一天天过去，他的记忆却在这件事上混沌起来，到最后他竟拿不准——尽管他硬让自己相信自己*拿得准*——那次动作是否完完全全是身不由己的。再者，希尔的饮食也许本身就助长了这种病态的良知：早饭常常是匆匆胡乱塞下去的，午饭是一只小面包，下午五点以后则在他觉得方便的钟点，吃一顿他的财力所能决定的肉食，通常在布朗普顿路（the Brompton Road）一条后街的小排骨馆子里。偶尔他犒劳自己一本三便士或九便士的经典著作，而这通常意味着要省下土豆或排骨。无可否认的是，自责与情感复活的发作，与匮乏的时期有着显著的相关。但撇开这种对情感的影响不谈，希尔心里有一种对虚伪的鲜明厌恶，这是朗波特那位亵渎神明的鞋匠，从他最早记事的时候起，便用皮带和言语一同灌输给他的。关于公然宣称的无神论者，有一件事我是确信的：他们也许是——通常也是——傻瓜，缺乏心机，亵渎神圣之物，言辞粗鲁，是些为非作歹的无赖，但他们难以撒谎。倘若不是如此，倘若他们对妥协这个观念有哪怕最微弱的把握，他们便不过是些自由派的教会中人罢了。再者，这段记忆也毒化了他对海斯曼小姐的种种情意。因为她如今如此明显地偏爱他胜过韦德本，以至于他确信自己是喜欢她的，便开始以怯生生的小心意回报她的关切；有一次他甚至买了一束紫罗兰，揣在口袋里走来走去，最后在那座古铁器的展厅里，结结巴巴地解释着，把它掏了出来——花已经枯萎、死了。这事也毒化了他抨击资本家不诚实的言论——这本是他人生一大乐事。最后，它还毒化了他对韦德本的胜利。从前在他自己眼里他是优于韦德本的，他愤愤不平的只是不被承认；如今他则开始为一种更阴暗的怀疑——自己确实低人一等——而苦恼。他仿佛在勃朗宁的诗里为自己处境找到了辩白，可一经分析，那些辩白就烟消云散了。终于——说也奇怪——为着与他那次不诚实完全相同的动机所驱使，他去见宾登教授，把整件事和盘托出。因希尔是个缴过费的学生，宾登教授没请他坐下，他便站在教授的写字台前，作了坦白。
+没人目睹他这个动作，他又笃信没有什么更高的力量存在来看见它；可即便如此，这件事还是搅得他心神不宁。记忆并不是死去的东西，而是活的；不用它，它便萎缩；可若不断去拨弄它，它便会以种种古怪的方式变硬、生长。说来也怪，虽说当时他清楚明白地知道那移动是无意造成的，可日子一天天过去，他的记忆却在这件事上混沌起来，到最后他竟拿不准——尽管他硬让自己相信自己*拿得准*——那次动作是否完完全全是身不由己的。再者，希尔的饮食也许本身就助长了这种病态的良知：早饭常常是匆匆胡乱塞下去的，午饭是一只小面包，下午五点以后则在他觉得方便的钟点，吃一顿他的财力所能决定的肉食，通常在布朗普顿路（the Brompton Road）一条后街的小排骨馆子里。偶尔他犒劳自己一本三便士或九便士的经典著作，而这通常意味着要省下土豆或排骨。无可否认的是，自责与情感复活的发作，与匮乏的时期有着显著的相关。但撇开这种对情感的影响不谈，希尔心里有一种对虚伪的鲜明厌恶，这是朗波特那位亵渎神明的鞋匠，从他最早记事的时候起，便用皮带和言语一同灌输给他的。关于公然宣称的无神论者，有一件事我是确信的：他们也许是——通常也是——傻瓜，缺乏心机，亵渎神圣之物，言辞粗鲁，是些为非作歹的无赖，但他们难以撒谎。倘若不是如此，倘若他们对妥协这个观念有哪怕最微弱的把握，他们便不过是些自由派的教会中人罢了。再者，这段记忆也毒化了他对海斯曼小姐的种种情意。因为她如今如此明显地偏爱他胜过韦德本，以至于他确信自己是喜欢她的，便开始以怯生生的小心意回报她的关切；有一次他甚至买了一束紫罗兰，揣在口袋里走来走去，最后在那座古铁器的展厅里，结结巴巴地解释着，把它掏了出来——花已经枯萎、死了。这事也毒化了他抨击资本家不诚实的言论——这本是他人生一大乐事。最后，它还毒化了他对韦德本的胜利。从前在他自己眼里他是优于韦德本的，他愤愤不平的只是不被承认；如今他则开始为一种更阴暗的怀疑——自己确实低人一等——而苦恼。他仿佛在勃朗宁的诗里为自己处境找到了辩白，可一经分析，那些辩白就烟消云散了。终于——说也奇怪——为着与他那次不诚实完全相同的动机所驱使，他去见宾登教授，把整件事和盘托出。因希尔是个领津贴的公费生，宾登教授没请他坐下，他便站在教授的写字台前，作了坦白。
 
 ===Original===
 “It’s a curious story,” said Professor Bindon, slowly realising how the thing reflected on himself, and then letting his anger rise—“a most remarkable story. I can’t understand your doing it, and I can’t understand this avowal. You’re a type of student—Cambridge men would never dream—I suppose I ought to have thought—why *did* you cheat?”
@@ -5921,8 +5913,6 @@ There was a pause.
 一阵沉默。
 
 "我想，先生，给我一天时间考虑一下，然后我再给您回话——我是说，关于回家那事，"希尔说着，朝门口走去。
-
----
 
 ===Original===
 The next day Hill’s place was vacant. The spectacled girl in green was, as usual, first with the news. Wedderburn and Miss Haysman were talking of a performance of *The Meistersingers* when she came up to them.
@@ -6118,7 +6108,7 @@ All this had happened so swiftly that until I was some thousand miles or so from
 It was only after I had perceived all these things that the meaning of that headlong rush of the Earth grew into comprehension. Yet it was so simple, so obvious, that I was amazed at my never anticipating the thing that was happening to me. I had suddenly been cut adrift from matter: all that was material of me was there upon Earth, whirling away through space, held to the Earth by gravitation, partaking of the Earth-inertia, moving in its wreath of epicycles round the Sun, and with the Sun and the planets on their vast march through space. But the immaterial has no inertia, feels nothing of the pull of matter for matter: where it parts from its garment of flesh, there it remains (so far as space concerns it any longer) immovable in space. *I* was not leaving the Earth: the Earth was leaving *me*, and not only the Earth but the whole solar system was streaming past. And about me in space, invisible to me, scattered in the wake of the Earth upon its journey, there must be an innumerable multitude of souls, stripped like myself of the material, stripped like myself of the passions of the individual and the generous emotions of the gregarious brute, naked intelligences, things of newborn wonder and thought, marvelling at the strange release that had suddenly come on them!
 
 ===Chinese===
-直到我看清这一切之后，地球那股拼命远去的意义，才渐渐在我心头明白起来。可它原是那样简单，那样明白，我不禁惊异自己竟从未预见过正在发生在我身上的事。我突然间被从物质上割断了：凡属我身上物质的那个我，都还在地球上，在太空中飞旋而去，被地球的引力（gravitation）所拘，分有了地球的惯性（inertia），在它绕日本轮叠绕的花环中运行，又随太阳与众行星在它们穿越太空的浩荡征程上一同行进。但非物质之物没有惯性，也感受不到物质与物质之间的那股牵扯：它在何处与其血肉之衣诀别，便在何处（就空间尚与它相干而言）于太空中岿然不动。*我*并不在离开地球：是地球在离开*我*，而且不仅是地球，整个太阳系都正从我身边滔滔流过。而在我四周的太空里，我虽看不见，必定有不可胜数的灵魂，散落在地球这一程旅途的尾流里，像我这般褪去了物质，像我这般褪去了属于个体的种种激情和属于群居兽类的那些宽宏的情感，赤裸裸的心智，初生惊奇与思索之物，正为这突然降临到它们身上的奇异解脱而惊叹不已！
+直到我看清这一切之后，地球那股拼命远去的意义，才渐渐在我心头明白起来。可它原是那样简单，那样明白，我不禁惊异自己竟从未预见过正在发生在我身上的事。我突然间被从物质上割断了：凡属我身上物质的那个我，都还在地球上，在太空中飞旋而去，被地球的引力（gravitation）所拘，分有了地球的惯性（inertia），在它绕着太阳、由本轮（epicycles）叠绕而成的花环轨道中运行，又随太阳与众行星在它们穿越太空的浩荡征程上一同行进。但非物质之物没有惯性，也感受不到物质与物质之间的那股牵扯：它在何处与其血肉之衣诀别，便在何处（就空间尚与它相干而言）于太空中岿然不动。*我*并不在离开地球：是地球在离开*我*，而且不仅是地球，整个太阳系都正从我身边滔滔流过。而在我四周的太空里，我虽看不见，必定有不可胜数的灵魂，散落在地球这一程旅途的尾流里，像我这般褪去了物质，像我这般褪去了属于个体的种种激情和属于群居兽类的那些宽宏的情感，赤裸裸的心智，初生惊奇与思索之物，正为这突然降临到它们身上的奇异解脱而惊叹不已！
 
 ===Original===
 As I receded faster and faster from the strange white Sun in the black heavens, and from the broad and shining Earth upon which my being had begun, I seemed to grow in some incredible manner vast: vast as regards this world I had left, vast as regards the moments and periods of a human life. Very soon I saw the full circle of the Earth, slightly gibbous, like the Moon when she nears her full, but very large; and the silvery shape of America was now in the noonday blaze wherein (as it seemed) little England had been basking but a few minutes ago. At first the Earth was large, and shone in the heavens, filling a great part of them; but every moment she grew smaller and more distant. As she shrank, the broad Moon in its third quarter crept into view over the rim of her disc. I looked for the constellations. Only that part of Aries directly behind the Sun and the Lion, which the Earth covered, were hidden. I recognised the tortuous, tattered band of the Milky Way with Vega very bright between Sun and Earth; and Sirius and Orion shone splendid against the unfathomable blackness in the opposite quarter of the heavens. The Pole Star was overhead, and the Great Bear hung over the circle of the Earth. And away beneath and beyond the shining corona of the Sun were strange groupings of stars I had never seen in my life—notably a dagger-shaped group that I knew for the Southern Cross. All these were no larger than when they had shone on Earth, but the little stars that one scarce sees shone now against the setting of black vacancy as brightly as the first-magnitudes had done, while the larger worlds were points of indescribable glory and colour. Aldebaran was a spot of bloodred fire, and Sirius condensed to one point the light of innumerable sapphires. And they shone steadily: they did not scintillate, they were calmly glorious. My impressions had an adamantine hardness and brightness: there was no blurring softness, no atmosphere, nothing but infinite darkness set with the myriads of these acute and brilliant points and specks of light. Presently, when I looked again, the little Earth seemed no bigger than the Sun, and it dwindled and turned as I looked, until in a second's space (as it seemed to me), it was halved; and so it went on swiftly dwindling. Far away in the opposite direction, a little pinkish pin's head of light, shining steadily, was the planet Mars. I swam motionless in vacancy, and, without a trace of terror or astonishment, watched the speck of cosmic dust we call the world fall away from me.
@@ -6134,7 +6124,7 @@ At first the constellations had shone motionless against the black background of
 ===Chinese===
 过了一会儿，我才忽然意识到，我对时间绵延之感已经变了；我的心智并非动得更快，而是动得无限地更慢，每两个分开的印象之间，竟隔着许多天的光阴。在我留意到这一点之际，月亮已绕地球转了一周；我也清清楚楚地察觉到火星在其轨道上的运行。再者，念头与念头之间的间隔，似乎还在稳步拉长，到最后，一千年在我感觉中不过是一瞬间。
 
-起初，各个星座在无限太空的黑色背景上不动地亮着；可不久，便似乎武仙座（Hercules）与天蝎座（the Scorpion）一带的那一团星群在收缩，而猎户座、毕宿五与它们的四邻却在向四外散开。突然间，从黑暗里闪出一大群飞掠而过的石粒，像阳光尘柱里的尘埃一般闪闪发亮，裹在一团淡淡发光的云气里。它们在我四周打旋，一眨眼又远远地消失在我身后。继而，我看见我路径稍偏的一侧，有一颗明亮的光点正在急速变大，我察觉到那是土星（Saturn）正朝我扑来。它越长越大，把它身后的天宇一寸寸吞没，每一刻都遮去新的一大片星星。我看清了它那扁圆旋转的星体，它那盘状的环带，还有它的七颗小卫星。它越长越大，直到巍然耸立，硕大无朋；接着我便一头扎进了无数撞击的石头、跳舞的尘粒和气体涡流之中，一时之间看见了那雄伟的三重环，像三道同心月光拱门一般悬在我头顶之上，它投下的黑影落在下方那一片沸腾的骚动之上。这些事，发生在把它们讲出来所需时间的十分之一里。这颗行星像一道闪电般掠过；有那几秒钟，它遮去了太阳，随即变成光天化日之下一块黑色的、迅速缩小的、带翼的斑影。地球——我生命所从出的母粒——我已经再也看不见了。
+起初，各个星座在无限太空的黑色背景上不动地亮着；可不久，便似乎武仙座（Hercules）与天蝎座（the Scorpion）一带的那一团星群在收缩，而猎户座、毕宿五与它们的四邻却在向四外散开。突然间，从黑暗里闪出一大群飞掠而过的石粒，像阳光尘柱里的尘埃一般闪闪发亮，裹在一团淡淡发光的云气里。它们在我四周打旋，一眨眼又远远地消失在我身后。继而，我看见我路径稍偏的一侧，有一颗明亮的光点正在急速变大，我察觉到那是土星（Saturn）正朝我扑来。它越长越大，把它身后的天宇一寸寸吞没，每一刻都遮去新的一大片星星。我看清了它那扁圆旋转的星体，它那盘状的环带，还有它的七颗小卫星。它越长越大，直到巍然耸立，硕大无朋；接着我便一头扎进了无数撞击的石头、跳舞的尘粒和气体涡流之中，一时之间看见了那雄伟的三重环，像三道同心月光拱门一般悬在我头顶之上，它投下的黑影落在下方那一片沸腾的骚动之上。这些事，发生在把它们讲出来所需时间的十分之一里。这颗行星像一道闪电般掠过；有那几秒钟，它遮去了太阳，随即变成映在日光之前的一块黑色的、迅速缩小的、带翼的斑影。地球——我生命所从出的母粒——我已经再也看不见了。
 
 ===Original===
 So with a stately swiftness, in the profoundest silence, the solar system fell from me as it had been a garment, until the Sun was a mere star amid the multitude of stars, with its eddy of planet-specks lost in the confused glittering of the remoter light. I was no longer a denizen of the solar system: I had come to the outer universe, I seemed to grasp and comprehend the whole world of matter. Ever more swiftly the stars closed in about the spot where Antares and Vega had vanished in a phosphorescent haze, until that part of the sky had the semblance of a whirling mass of nebulae, and ever before me yawned vaster gaps of vacant blackness, and the stars shone fewer and fewer. It seemed as if I moved towards a point between Orion's belt and sword; and the void about that region opened vaster and vaster every second, an incredible gulf of nothingness into which I was falling. Faster and ever faster the universe rushed by, a hurry of whirling motes at last, speeding silently into the void. Stars glowing brighter and brighter, with their circling planets catching the light in a ghostly fashion as I neared them, shone out and vanished again into inexistence; faint comets, clusters of meteorites, winking specks of matter, eddying light-points, whizzed past, some perhaps a hundred millions of miles or so from me at most, few nearer, travelling with unimaginable rapidity, shooting constellations, momentary darts of fire, through that black, enormous night. More than anything else it was like a dusty draught, sunbeam-lit. Broader and wider and deeper grew the starless space, the vacant Beyond, into which I was being drawn. At last a quarter of the heavens was black and blank, and the whole headlong rush of stellar universe closed in behind me like a veil of light that is gathered together. It drove away from me like a monstrous jack-o'-lantern driven by the wind. I had come out into the wilderness of space. Ever the vacant blackness grew broader, until the hosts of the stars seemed only like a swarm of fiery specks hurrying away from me, inconceivably remote, and the darkness, the nothingness and emptiness, was about me on every side. Soon the little universe of matter, the cage of points in which I had begun to be, was dwindling, now to a whirling disc of luminous glittering, and now to one minute disc of hazy light. In a little while it would shrink to a point, and at last would vanish altogether.
@@ -6276,7 +6266,7 @@ I entered, closed the door behind me at once, turned the key I found in the lock
 I resolved to make a systematic examination of the place at once, and dispel the fanciful suggestions of its obscurity before they obtained a hold upon me. After satisfying myself of the fastening of the door, I began to walk about the room, peering round each article of furniture, tucking up the valances of the bed, and opening its curtains wide. I pulled up the blinds and examined the fastenings of the several windows before closing the shutters, leant forward and looked up the blackness of the wide chimney, and tapped the dark oak panelling for any secret opening. There were two big mirrors in the room, each with a pair of sconces bearing candles, and on the mantelshelf, too, were more candles in china candlesticks. All these I lit one after the other. The fire was laid, an unexpected consideration from the old housekeeper—and I lit it, to keep down any disposition to shiver, and when it was burning well, I stood round with my back to it and regarded the room again. I had pulled up a chintz-covered armchair and a table, to form a kind of barricade before me, and on this lay my revolver ready to hand. My precise examination had done me good, but I still found the remoter darkness of the place, and its perfect stillness, too stimulating for the imagination. The echoing of the stir and crackling of the fire was no sort of comfort to me. The shadow in the alcove at the end in particular, had that undefinable quality of a presence, that odd suggestion of a lurking, living thing, that comes so easily in silence and solitude. At last, to reassure myself, I walked with a candle into it, and satisfied myself that there was nothing tangible there. I stood that candle upon the floor of the alcove, and left it in that position.
 
 ===Chinese===
-我决定立刻把此地系统地查看一遍，趁那些因昏暗而生的胡思乱想还没攥住我，便把它们驱散。我先确认门已闩好，接着便在屋里来回走动，挨着每件家具后面察看，撩起床帷，把床帐大敞开来。我卷起百叶窗，逐一检查几扇窗户的插销，再把窗板关上；又探身朝宽大火炉那漆黑的深处望上去；用指节敲敲深色的橡木护墙板，看有没有什么暗门。屋里有两面大镜子，每面配着一对插烛的壁灯，壁炉台上也有好几支插在瓷烛台里的蜡烛。这些我一支接一支地点了起来。炉膛里已经架好了柴——这是那位老管家出乎意料的一番周到——我也把它点着，好压下那一阵阵想要发抖的劲头；等它烧旺了，我背朝炉火站着，又把屋里打量了一番。我拖过一张蒙着印花棉布（chintz）的扶手椅和一张桌子，在面前摆成一道工事的样子，左轮手枪就搁在桌上，伸手就够得着。这一番细致的查看让我心里踏实了些，可屋子深处那一片更远的黑暗和那种彻底的寂静，在我感来仍过分地撩拨着想象。炉火的毕剥、搅动声往四下里激起回响，一点儿也宽慰不了我。尤其屋子尽头那壁龛里的影子，带着一种说不清道不明的、仿佛有什么存在的味道——那种古怪的、像有什么活物潜伏在里的暗示——这种暗示在寂静与独处之中是最容易冒出来的。末了，为了让自己安心，我端着一支蜡烛走进去，确信那里头的确没有什么摸得着的东西。我把那支蜡烛立在壁龛的地上，就让它那么搁着。
+我决定立刻把此地系统地查看一遍，趁那些因昏暗而生的胡思乱想还没攥住我，便把它们驱散。我先确认门已闩好，接着便在屋里来回走动，挨着每件家具后面察看，撩起床帷，把床帐大敞开来。我卷起百叶窗，逐一检查几扇窗户的插销，再把窗板关上；又探身朝宽大火炉那漆黑的深处望上去；用指节敲敲深色的橡木护墙板，看有没有什么暗门。屋里有两面大镜子，每面配着一对插烛的壁灯，壁炉台上也有好几支插在瓷烛台里的蜡烛。这些我一支接一支地点了起来。炉膛里已经架好了柴——这是那位老管家出乎意料的一番周到——我也把它点着，好压下那一阵阵想要发抖的劲头；等它烧旺了，我背朝炉火站着，又把屋里打量了一番。我拖过一张蒙着印花棉布（chintz）的扶手椅和一张桌子，在面前摆成一道工事的样子，左轮手枪就搁在桌上，伸手就够得着。这一番细致的查看让我心里踏实了些，可屋子深处那一片更远的黑暗和那种彻底的寂静，在我感来仍过分地撩拨着想象。炉火的毕剥、搅动声往四下里激起回响，一点儿也宽慰不了我。尤其屋子尽头那壁龛里的影子，带着一种说不清道不明的、仿佛有什么存在的味道——那种古怪的、像有什么活物潜伏在里面的暗示——这种暗示在寂静与独处之中是最容易冒出来的。末了，为了让自己安心，我端着一支蜡烛走进去，确信那里头的确没有什么摸得着的东西。我把那支蜡烛立在壁龛的地上，就让它那么搁着。
 
 ===Original===
 By this time I was in a state of considerable nervous tension, although to my reason there was no adequate cause for the condition. My mind, however, was perfectly clear. I postulated quite unreservedly that nothing supernatural could happen, and to pass the time I began to string some rhymes together, Ingoldsby fashion, of the original legend of the place. A few I spoke aloud, but the echoes were not pleasant. For the same reason I also abandoned, after a time, a conversation with myself upon the impossibility of ghosts and haunting. My mind reverted to the three old and distorted people downstairs, and I tried to keep it upon that topic. The sombre reds and blacks of the room troubled, me; even with seven candles the place was merely dim. The one in the alcove flared in a draught, and the fire-flickering kept the shadows and penumbra perpetually shifting and stirring. Casting about for a remedy, I recalled the candles I had seen in the passage, and, with a slight effort, walked out into the moonlight, carrying a candle and leaving the door open, and presently returned with as many as ten. These I put in various knickknacks of china with which the room was sparsely adorned, lit and placed where the shadows had lain deepest, some on the floor, some in the window recesses, until at last my seventeen candles were so arranged that not an inch of the room but had the direct light of at least one of them. It occurred to me that when the ghost came, I could warn him not to trip over them. The room was now quite brightly illuminated. There was something very cheery and reassuring in these little streaming flames, and snuffing them gave me an occupation, and afforded a helpful sense of the passage of time. Even with that, however, the brooding expectation of the vigil weighed heavily upon me. It was after midnight that the candle in the alcove suddenly went out, and the black shadow sprang back to its place there. I did not see the candle go out; I simply turned and saw that the darkness was there, as one might start and see the unexpected presence of a stranger. "By Jove!" said I aloud; "that draught's a strong one!" and, taking the matches from the table, I walked across the room in a leisurely manner, to relight the corner again. My first match would not strike, and as I succeeded with the second, something seemed to blink on the wall before me. I turned my head involuntarily, and saw that the two candles on the little table by the fireplace were extinguished. I rose at once to my feet.
@@ -6321,8 +6311,6 @@ But I had forgotten the exact position of the door, and struck myself heavily ag
 
 ===Chinese===
 可我记不清门的确切位置了，一头重重撞在了床角上。我踉跄着退了几步，转过身，要么是被什么撞了，要么是自己又撞上了别的一件笨重家具。我依稀记得自己就这样在黑暗中东一头西一头地乱撞，一阵憋屈的挣扎；记得自己来回乱窜时疯狂的喊叫；记得最后额头上挨了重重一下，一阵漫长得仿佛有一个世纪的下坠感；记得自己最后一次发狂似的想稳住脚步——然后，我便什么也记不得了。
-
----
 
 ===Original===
 I opened my eyes in daylight. My head was roughly bandaged, and the man with the withered arm was watching my face. I looked about me, trying to remember what had happened, and for a space I could not recollect. I rolled my eyes into the corner, and saw the old woman, no longer abstracted, pouring out some drops of medicine from a little blue phial into a glass. "Where am I?" I asked; "I seem to remember you, and yet I cannot remember who you are."
@@ -6406,7 +6394,7 @@ It is to be regretted that Plattner’s aversion to the idea of postmortem disse
 So much for the tangible facts. We come now to the account of the phenomena that attended his temporary disappearance from the world. It appears that in the Sussexville Proprietary School, Plattner not only discharged the duties of Modern Languages Master, but also taught chemistry, commercial geography, bookkeeping, shorthand, drawing, and any other additional subject to which the changing fancies of the boys’ parents might direct attention. He knew little or nothing of these various subjects, but in secondary as distinguished from Board or elementary schools, knowledge in the teacher is, very properly, by no means so necessary as high moral character and gentlemanly tone. In chemistry he was particularly deficient, knowing, he says, nothing beyond the Three Gases (whatever the three gases may be). As, however, his pupils began by knowing nothing, and derived all their information from him, this caused him (or anyone) but little inconvenience for several terms. Then a little boy named Whibble joined the school, who had been educated (it seems) by some mischievous relative into an inquiring habit of mind. This little boy followed Plattner’s lessons with marked and sustained interest, and in order to exhibit his zeal on the subject, brought, at various times, substances for Plattner to analyse. Plattner, flattered by this evidence of his power of awakening interest, and trusting to the boy’s ignorance, analysed these, and even, made general statements as to their composition. Indeed, he was so far stimulated by his pupil as to obtain a work upon analytical chemistry, and study it during his supervision of the evening’s preparation. He was surprised to find chemistry quite an interesting subject.
 
 ===Chinese===
-关于摸得着的事实，便是这些。下面我们来讲伴随他短暂地从人世消失而发生的那一桩桩怪事。看来，在萨塞克斯维尔私立学校（Sussexville Proprietary School）里，普拉特纳不仅担任现代语文教师，还教化学、商业地理、簿记、速记、图画，以及学生家长一时兴起的念头所可能注目的任何别的附加科目。对这些五花八门的科目，他几乎一无所知，不过在中等学校——区别于公理会学校或初等学校——里，教师有没有学问，按理也远不如他品格高尚、举止斯文来得要紧。化学这一门他尤其不行，据他自己说，除了“三种气体”（这三种气体究竟是什么，不得而知）之外，他一概不懂。然而，由于他的学生起初也是一无所知，所知道的一切都从他这儿来，所以一连几个学期，这倒也并没给他（或任何人）带来什么不便。后来有一个名叫惠布尔（Whibble）的小男孩入了学，这孩子（据说是）被某个爱恶作剧的亲戚调教出了一种爱追根究底的脾性。这小男孩听普拉特纳的课，表现出一种明显而持久不衰的兴趣，为了显示自己在这门课上的热忱，还屡次三番地带了各种东西来让普拉特纳分析。普拉特纳见自己竟能引起学生这样的兴趣，颇为得意，加之信赖那孩子的无知，便一一作了分析，甚至对它们的成分还发表了一些泛泛之论。他甚至被这学生激发到这般地步：专门去弄了一本论分析化学的书，在监督晚自习的时候研读起来。他惊讶地发现，化学竟是一门颇有趣味的学科。
+关于摸得着的事实，便是这些。下面我们来讲伴随他短暂地从人世消失而发生的那一桩桩怪事。看来，在萨塞克斯维尔私立学校（Sussexville Proprietary School）里，普拉特纳不仅担任现代语文教师，还教化学、商业地理、簿记、速记、图画，以及学生家长一时兴起的念头所可能注目的任何别的附加科目。对这些五花八门的科目，他几乎一无所知，不过在中等学校——区别于公立学务委员会学校或初等学校——里，教师有没有学问，按理也远不如他品格高尚、举止斯文来得要紧。化学这一门他尤其不行，据他自己说，除了“三种气体”（这三种气体究竟是什么，不得而知）之外，他一概不懂。然而，由于他的学生起初也是一无所知，所知道的一切都从他这儿来，所以一连几个学期，这倒也并没给他（或任何人）带来什么不便。后来有一个名叫惠布尔（Whibble）的小男孩入了学，这孩子（据说是）被某个爱恶作剧的亲戚调教出了一种爱追根究底的脾性。这小男孩听普拉特纳的课，表现出一种明显而持久不衰的兴趣，为了显示自己在这门课上的热忱，还屡次三番地带了各种东西来让普拉特纳分析。普拉特纳见自己竟能引起学生这样的兴趣，颇为得意，加之信赖那孩子的无知，便一一作了分析，甚至对它们的成分还发表了一些泛泛之论。他甚至被这学生激发到这般地步：专门去弄了一本论分析化学的书，在监督晚自习的时候研读起来。他惊讶地发现，化学竟是一门颇有趣味的学科。
 
 ===Original===
 So far the story is absolutely commonplace. But now the greenish powder comes upon the scene. The source of that greenish powder seems, unfortunately, lost. Master Whibble tells a tortuous story of finding it done up in a packet in a disused limekiln near the Downs. It would have been an excellent thing for Plattner, and possibly for Master Whibble’s family, if a match could have been applied to that powder there and then. The young gentleman certainly did not bring it to school in a packet, but in a common eight-ounce graduated medicine bottle, plugged with masticated newspaper. He gave it to Plattner at the end of the afternoon school. Four boys had been detained after school prayers in order to complete some neglected tasks, and Plattner was supervising these in the small classroom in which the chemical teaching was conducted. The appliances for the practical teaching of chemistry in the Sussexville Proprietary School, as in most small schools in this country, are characterised by a severe simplicity. They are kept in a small cupboard standing in a recess, and having about the same capacity as a common travelling trunk. Plattner, being bored with his passive superintendence, seems to have welcomed the intervention of Whibble with his green powder as an agreeable diversion, and, unlocking this cupboard, proceeded at once with his analytical experiments. Whibble sat, luckily for himself, at a safe distance, regarding him. The four malefactors, feigning a profound absorption in their work, watched him furtively with the keenest interest. For even within the limits of the Three Gases, Plattner’s practical chemistry was, I understand, temerarious.
@@ -6438,7 +6426,7 @@ Where’s Mr. Plattner? That was a question that was to be repeated many times 
 It is not necessary to enlarge here upon the commotion excited in the Sussexville Proprietary School, and in Sussexville and elsewhere, by this event. It is quite possible, indeed, that some of the readers of these pages may recall the hearing of some remote and dying version of that excitement during the last summer holidays. Lidgett, it would seem, did everything in his power to suppress and minimise the story. He instituted a penalty of twenty-five lines for any mention of Plattner’s name among the boys, and stated in the schoolroom that he was clearly aware of his assistant’s whereabouts. He was afraid, he explains, that the possibility of an explosion happening, in spite of the elaborate precautions taken to minimise the practical teaching of chemistry, might injure the reputation of the school; and so might any mysterious quality in Plattner’s departure. Indeed, he did everything in his power to make the occurrence seem as ordinary as possible. In particular, he cross-examined the five eyewitnesses of the occurrence so searchingly that they began to doubt the plain evidence of their senses. But, in spite of these efforts, the tale, in a magnified and distorted state, made a nine days’ wonder in the district, and several parents withdrew their sons on colourable pretexts. Not the least remarkable point in the matter is the fact that a large number of people in the neighbourhood dreamed singularly vivid dreams of Plattner during the period of excitement before his return, and that these dreams had a curious uniformity. In almost all of them Plattner was seen, sometimes singly, sometimes in company, wandering about through a coruscating iridescence. In all cases his face was pale and distressed, and in some he gesticulated towards the dreamer. One or two of the boys, evidently under the influence of nightmare, fancied that Plattner approached them with remarkable swiftness, and seemed to look closely into their very eyes. Others fled with Plattner from the pursuit of vague and extraordinary creatures of a globular shape. But all these fancies were forgotten in inquiries and speculations when on the Wednesday next but one after the Monday of the explosion, Plattner returned.
 
 ===Chinese===
-这件事在萨塞克斯维尔私立学校、在萨塞克斯维尔本地以及别处所引起的骚动，此处不必赘述。事实上，本文的一些读者很可能还记得，在去年暑假里曾隐约听见过这场风波某种遥远而残存的回响。看来利杰特先生已经尽其所能地把这件事压下去、化小。他立下规矩：学生中谁要提到普拉特纳的名字，就罚抄二十五行字；并在学校礼堂里声称，他清楚地知道他这位助教的去向。他解释说，他担心尽管已煞费苦心地使化学实用课的器材减到最少，爆炸仍有可能发生，这一事实会损害学校的声誉；普拉特纳这一走所带有的任何神秘色彩，也会同样损害学校的声誉。事实上，他已竭尽全力使这件事显得尽可能地平常。尤其是，他对五位目击证人盘问得如此严厉，以至于他们自己也开始怀疑起亲眼所见的一切。然而，尽管他做了这些努力，这件事在被夸大和扭曲的状态下，在当地轰动一时，好几个家长都借种种似是而非的借口把孩子领走了。这件事中，同样值得注意的是：在普拉特纳回来之前那段骚动不安的日子里，当地许许多多的人都做得异常清晰的关于普拉特纳的梦，而且这些梦有一种古怪的一致性。在几乎所有的梦里，都能看见普拉特纳，有时独自一人，有时与人相伴，在一片流光溢彩中徘徊。在所有的梦里，他脸色苍白、神色凄楚；有的梦里，他还朝做梦的人比划手势。有一两个孩子显然是在做噩梦，恍惚觉得普拉特纳以惊人的速度向他们逼近，似乎凑近了直视他们的眼睛。还有一些人则跟普拉特纳一起，逃避某种模糊而奇异的圆球状生物的追逐。然而，当爆炸那个星期一之后的第二个星期三，普拉特纳回来时，所有这些胡思乱想便都在各种盘问和猜测之中被遗忘了。
+这件事在萨塞克斯维尔私立学校、在萨塞克斯维尔本地以及别处所引起的骚动，此处不必赘述。事实上，本文的一些读者很可能还记得，在去年暑假里曾隐约听见过这场风波某种遥远而残存的回响。看来利杰特先生已经尽其所能地把这件事压下去、化小。他立下规矩：学生中谁要提到普拉特纳的名字，就罚抄二十五行字；并在学校礼堂里声称，他清楚地知道他这位助教的去向。他解释说，他担心尽管已煞费苦心地使化学实用课的器材减到最少，爆炸仍有可能发生，这一事实会损害学校的声誉；普拉特纳这一走所带有的任何神秘色彩，也会同样损害学校的声誉。事实上，他已竭尽全力使这件事显得尽可能地平常。尤其是，他对五位目击证人盘问得如此严厉，以至于他们自己也开始怀疑起亲眼所见的一切。然而，尽管他做了这些努力，这件事在被夸大和扭曲的状态下，在当地轰动一时，好几个家长都借种种似是而非的借口把孩子领走了。这件事中，同样值得注意的是：在普拉特纳回来之前那段骚动不安的日子里，当地许许多多的人都做过异常清晰的关于普拉特纳的梦，而且这些梦有一种古怪的一致性。在几乎所有的梦里，都能看见普拉特纳，有时独自一人，有时与人相伴，在一片流光溢彩中徘徊。在所有的梦里，他脸色苍白、神色凄楚；有的梦里，他还朝做梦的人比划手势。有一两个孩子显然是在做噩梦，恍惚觉得普拉特纳以惊人的速度向他们逼近，似乎凑近了直视他们的眼睛。还有一些人则跟普拉特纳一起，逃避某种模糊而奇异的圆球状生物的追逐。然而，当爆炸那个星期一之后的第二个星期三，普拉特纳回来时，所有这些胡思乱想便都在各种盘问和猜测之中被遗忘了。
 
 ===Original===
 The circumstances of his return were as singular as those of his departure. So far as Mr. Lidgett’s somewhat choleric outline can be filled in from Plattner’s hesitating statements, it would appear that on Wednesday evening, towards the hour of sunset, the former gentleman, having dismissed evening preparation, was engaged in his garden, picking and eating strawberries, a fruit of which he is inordinately fond. It is a large old-fashioned garden, secured from observation, fortunately, by a high and ivy-covered redbrick wall. Just as he was stooping over a particularly prolific plant, there was a flash in the air and a heavy thud, and before he could look round, some heavy body struck him violently from behind. He was pitched forward, crushing the strawberries he held in his hand, and that so roughly, that his silk hat﻿—Mr. Lidgett adheres to the older ideas of scholastic costume﻿—was driven violently down upon his forehead, and almost over one eye. This heavy missile, which slid over him sideways and collapsed into a sitting posture among the strawberry plants, proved to be our long-lost Mr. Gottfried Plattner, in an extremely dishevelled condition. He was collarless and hatless, his linen was dirty, and there was blood upon his hands. Mr. Lidgett was so indignant and surprised that he remained on all-fours, and with his hat jammed down on his eye, while he expostulated vehemently with Plattner for his disrespectful and unaccountable conduct.
@@ -6838,11 +6826,9 @@ I put the rouleau on my dressing-table, sat on my bed, and began to take off my 
 
 我在门厅里摸错了放蜡烛和火柴的那一边，还对自己房间究竟在哪一层也起了疑。“我是醉了，”我说，“这没跑了，”还在楼梯上无谓地绊了一跤以印证这一论断。
 
-头一眼看去，我的屋子似乎很陌生。“胡扯！”我说着，四下张望。我似乎凭着使劲把自己拉了回来，那种古怪的幻影感便化作了具体而熟悉的一切。旧镜子还在，镜框角上插着我那些关于蛋白照片的笔记，我那套平日穿的旧衣裳东一件西一件地扔在地板上。可到底不那么真切。我感到一种愚蠢的念头正想钻进我脑子里——仿佛我正坐在一列刚刚停下的火车车厢里，正从车窗里向外张望某个陌生的车站。我紧紧抓住床栏杆来给自己壮胆。“也许是千里眼，”我说，“我得给心灵研究学会（Psychical Research Society）写信。”
+头一眼看去，我的屋子似乎很陌生。“胡扯！”我说着，四下张望。我似乎凭着使劲把自己拉了回来，那种古怪的幻影感便化作了具体而熟悉的一切。旧镜子还在，镜框角上插着我那些关于白蛋白的笔记，我那套平日穿的旧衣裳东一件西一件地扔在地板上。可到底不那么真切。我感到一种愚蠢的念头正想钻进我脑子里——仿佛我正坐在一列刚刚停下的火车车厢里，正从车窗里向外张望某个陌生的车站。我紧紧抓住床栏杆来给自己壮胆。“也许是千里眼，”我说，“我得给心灵研究学会（Psychical Research Society）写信。”
 
 我把那卷钱放在梳妆台上，坐在床沿上开始脱靴子。仿佛我此刻感觉的这幅图画，是画在另一幅正想透出来的图画之上。“见鬼！”我说，“要么是我的神智出了毛病，要么就是我一个人同时分在两个地方了？”脱了一半衣裳，我把那包药粉扔进一只杯子里，一饮而尽。它嘶嘶地冒着泡，变成一种荧光般的琥珀色。还没上床，我的心已经安定下来。我感到枕头贴在脸颊上，随后我必定就那么睡着了。
-
----
 
 ===Original===
 I awoke abruptly out of a dream of strange beasts, and found myself lying on my back. Probably everyone knows that dismal, emotional dream from which one escapes, awake indeed, but strangely cowed. There was a curious taste in my mouth, a tired feeling in my limbs, a sense of cutaneous discomfort. I lay with my head motionless on my pillow, expecting that my feeling of strangeness and terror would pass away, and that I should then doze off again to sleep. But instead of that, my uncanny sensations increased. At first I could perceive nothing wrong about me. There was a faint light in the room, so faint that it was the very next thing to darkness, and the furniture stood out in it as vague blots of absolute darkness. I stared with my eyes just over the bedclothes.
@@ -6932,9 +6918,7 @@ A curious weariness asserted itself. I sat down and stared at the garments flung
 
 写字台的抽屉都锁着。它的旋转台面也锁着。我看不出钥匙放在哪里，裤兜里也摸不着。我立刻拖着脚步回到卧室，翻遍了那套晚礼服，又翻遍了能找到的所有衣裳的口袋。我急不可耐，翻完之后这屋子看上去倒像是遭了贼。不仅没有钥匙，连一个硬币、一片纸也没有——只有昨夜那顿晚餐的账单，上面盖着“已收讫”的戳。
 
-一种古怪的倦意涌了上来。我坐下来，盯着东一件西一件扔着的、口袋被翻了个底朝天的衣裳。我最初那阵狂热已经消退了。我每时每刻都更清楚地认识到敌人的计划何等精密，更清楚地看到自己的处境何等无望。我挣扎着站起来，一瘸一拐地又赶回书房。楼梯上一个女佣正在拉百叶帘。我想她被我脸上的神情吓了一跳。我把书房门一关，抄起一根拨火棍，便朝写字台砸去。他们便是这般发现我的：台面被劈开了，锁被砸烂了，信件被从格子里扯出来，扔得满屋都是。我那老朽的狂怒把笔和别的轻巧文具摔得四处都是，还打翻了墨水。此外，炉台上一只大花瓶也碎了——我不知道是怎么打的。我找不到支票簿，找不到钱，找不到任何一点有助于我夺回身体的东西。我正疯狂地砸着抽屉，管家带着两个女仆闯了进来。
-
----
+一种古怪的倦意涌了上来。我坐下来，盯着东一件西一件扔着的、口袋被翻了个底朝天的衣裳。我最初那阵狂热已经消退了。我每时每刻都更清楚地认识到敌人的计划何等精密，更清楚地看到自己的处境何等无望。我挣扎着站起来，一瘸一拐地又赶回书房。楼梯上一个女佣正在拉百叶帘。我想她被我脸上的神情吓了一跳。我把书房门一关，抄起一根拨火棍，便朝写字台砸去。他们便是这般发现我的：台面被劈开了，锁被砸烂了，信件被从格子里扯出来，扔得满屋都是。我那老朽的狂怒把笔和别的轻巧文具摔得四处都是，还打翻了墨水。此外，炉台上一只大花瓶也碎了——我不知道是怎么打碎的。我找不到支票簿，找不到钱，找不到任何一点有助于我夺回身体的东西。我正疯狂地砸着抽屉，管家带着两个女仆闯了进来。
 
 ===Original===
 That simply is the story of my change. No one will believe my frantic assertions. I am treated as one demented, and even at this moment I am under restraint. But I am sane, absolutely sane, and to prove it I have sat down to write this story minutely as the things happened to me. I appeal to the reader, whether there is any trace of insanity in the style or method, of the story he has been reading. I am a young man locked away in an old man’s body. But the clear fact is incredible to everyone. Naturally I appear demented to those who will not believe this, naturally I do not know the names of my secretaries, of the doctors who come to see me, of my servants and neighbours, of this town (wherever it is) where I find myself. Naturally I lose myself in my own house, and suffer inconveniences of every sort. Naturally I ask the oddest questions. Naturally I weep and cry out, and have paroxysms of despair. I have no money and no cheque-book. The bank will not recognise my signature, for I suppose that, allowing for the feeble muscles I now have, my handwriting is still Eden’s. These people about me will not let me go to the bank personally. It seems, indeed, that there is no bank in this town, and that I have an account in some part of London. It seems that Elvesham kept the name of his solicitor secret from all his household. I can ascertain nothing. Elvesham was, of course, a profound student of mental science, and all my declarations of the facts of the case merely confirm the theory that my insanity is the outcome of overmuch brooding upon psychology. Dreams of the personal identity indeed! Two days ago I was a healthy youngster, with all life before me; now I am a furious old man, unkempt, and desperate, and miserable, prowling about a great, luxurious, strange house, watched, feared, and avoided as a lunatic by everyone about me. And in London is Elvesham beginning life again in a vigorous body, and with all the accumulated knowledge and wisdom of threescore and ten. He has stolen my life.
@@ -6951,8 +6935,6 @@ One desperate experiment I am about to try. I sit writing here before putting th
 究竟发生了什么，我并不清楚。书房里有几卷手写的笔记，大多是关于记忆心理学的，还有几部分不知是计算还是密码，用的符号我全然看不懂。有几处迹象表明他也涉猎数学哲学。我猜，他已把全部记忆——构成他整个人格的那一堆积淀——从他那颗枯萎的老脑搬进了我的脑里，相应地，也把我的搬进了他丢弃的那副皮囊里。也就是说，实际上他换了身体。可这样的转换何以可能，已超出我的哲学所能理解的范围。我整个思想生涯都是唯物论的，可忽然间，这里就有一个明明白白的例子，证明人与肉体可以分离。
 
 我要做一个孤注一掷的试验。我坐在这里写下这些，是着手之前的事。今早，靠着早餐时偷藏的一把餐刀，我成功地撬开了这张被砸烂的写字台里一个颇为显眼的暗抽屉。我只找到一只小小的绿色玻璃瓶，里面装着白色粉末。瓶颈上缠着一张标签，上面写着这么一个词：“*解脱（Release）*。”这也许是——极可能就是——毒药。我能理解埃尔弗沙姆把毒药放在我手边，若不是这般小心藏匿，我本该断定他的用意正是借此除掉唯一能指证他的活口。这个人实际上已经解决了长生不死的问题。若非命运作对，他将活在我的身体里直到它衰老，然后再把它抛开，换上另一个受害者的青春和气力。想起他的冷酷无情，那不断累积的经验……实在可怕。他从一具身体跳到另一具身体，已经跳了多久？……可我写累了。那粉末似乎溶于水。味道倒不难喝。
-
----
 
 ===Original===
 There the narrative found upon Mr. Elvesham’s desk ends. His dead body lay between the desk and the chair. The latter had been pushed back, probably by his last convulsions. The story was written in pencil and in a crazy hand, quite unlike his usual minute characters. There remain only two curious facts to record. Indisputably there was some connection between Eden and Elvesham, since the whole of Elvesham’s property was bequeathed to the young man. But he never inherited. When Elvesham committed suicide, Eden was, strangely enough, already dead. Twenty-four hours before, he had been knocked down by a cab and killed instantly, at the crowded crossing at the intersection of Gower Street and Euston Road. So that the only human being who could have thrown light upon this fantastic narrative is beyond the reach of questions. Without further comment I leave this extraordinary matter to the reader’s individual judgment.
@@ -7057,8 +7039,6 @@ He repeated this sentence as though he liked it very much. "Like butter over bre
 "我冲上来的那股劲头，会一下子把它穿个对穿，"埃尔斯特德说，"跟炮弹一样。这倒不用你操心。"
 "再万一，哪只手脚麻利的甲壳动物钻进你的发条装置里呢——"
 "那可就是一道催我留下来的请帖了。"埃尔斯特德说，转过身背对着海，盯着那钢球。
-
----
 
 ===Original===
 They had swung Elstead overboard by eleven o'clock. The day was serenely bright and calm, with the horizon lost in haze. The electric glare in the little upper compartment beamed cheerfully three times. Then they let him down slowly to the surface of the water, and a sailor in the stern chains hung ready to cut the tackle that held the lead weights and the sphere together. The globe, which had looked so large on deck, looked the smallest thing conceivable under the stern of the ship. It rolled a little, and its two dark windows, which floated uppermost, seemed like eyes turned up in round wonderment at the people who crowded the rail. A voice wondered how Elstead liked the rolling. "Are you ready?" sang out the commander. "Ay, ay, sir!" "Then let her go!"
@@ -7264,7 +7244,7 @@ The sphere rushed up with even greater velocity than, when weighted with the lea
 关于他在深渊里那奇异的十二小时里的每一个细节，埃尔斯特德大概或早或晚都对"雷鸟号"（*Ptarmigan*）上的军官们讲过。他也确曾打算把这些写下来，可始终没动笔，因此我们不得不遗憾地从西蒙斯舰长（Commander Simmons）、韦布里奇、斯蒂文斯、林德利和其他人的回忆中，把他这故事彼此矛盾的残片拼凑起来。
 我们只能在支离破碎的一瞥里隐约看见这件事——那座庞大如鬼魅的建筑，那些膜拜吟唱着的人，长着变色龙似的黑头，衣衫微微发光；还有埃尔斯特德，他重新把灯开亮，徒劳地想让他们明白：拴住钢球的那根绳子必须割断。一分钟一分钟地溜了过去，埃尔斯特德看着表，骇然发觉自己只剩四个钟头的氧气了。然而为他而作的吟唱却毫无怜悯地继续着，仿佛是他渐近之死的进行曲。
 他究竟是怎么脱身的，他自己也不明白，但据钢球上挂下来的那段绳头判断，那是被祭坛的边缘磨断的。钢球猝然一滚，他从他们的世界里升了上去，宛如一个裹着真空的精灵，会从我们的大气层里一掠而过，回到它本来的太空。他从他们眼前消失之快，想必像一只氢气泡从我们空气里上升那般。在他们看来，这必定是一次奇异的升天。
-钢球往上冲的速度，比带着铅锤往下冲时还要快。它变得极其热。它是窗户朝上地往上冲，他记得那股气泡洪流在玻璃上翻腾起沫。每一瞬间他都盼着玻璃会爆开。然后忽然间，他脑袋里仿佛有个巨大的轮子被松了开来，那衬着软垫的舱室开始围着他旋转，他便晕了过去。他下一刻的记忆，是自己的舱房，和大夫的声音。
+钢球往上冲的速度，比带着铅锤往下冲时还要快。它变得极其热。它是窗户朝上地往上冲，他记得那股气泡洪流在玻璃上翻腾起沫。每一瞬间他都以为玻璃随时要爆开。然后忽然间，他脑袋里仿佛有个巨大的轮子被松了开来，那衬着软垫的舱室开始围着他旋转，他便晕了过去。他下一刻的记忆，是自己的舱房，和大夫的声音。
 
 ===Original===
 But that is the substance of the extraordinary story that Elstead related in fragments to the officers of the *Ptarmigan*. He promised to write it all down at a later date. His mind was chiefly occupied with the improvement of his apparatus, which was effected at Rio.
@@ -7484,7 +7464,7 @@ There was no mistaking the earnestness of the man’s manner and his perfect san
 
 “更糟的是——要认识你自己，被剥去最贴身的种种幻觉。看见你自己在你那个位置上的真面目。看清你的种种贪欲和软弱让你没能做到的事。再没有慈悲的距离感来为你遮掩。”
 
-“那说不定也是一桩极好的事。'认识你自己，’您知道的。”
+“那说不定也是一桩极好的事。‘认识你自己，’您知道的。”
 
 “您年轻啊，”陌生人说。
 
@@ -7526,7 +7506,7 @@ In the morning his regret had passed, but afterwards it returned and troubled hi
 
 转眼之间，他便一手提着旅行箱，推开了车厢门。列车员已经在挥动那面绿旗了。欣奇克利夫先生一跃而下。“给您！”身后一个声音喊道，他回头看见陌生人那双闪闪发亮的黑眼睛，还有那颗金灿灿、光秃秃的果子，从敞开的车门里伸了出来。他下意识地接了过来，列车已经开动了。
 
-“*不！*”陌生人喊道，伸手便要夺回去，仿佛想把它要回去。
+“*不！*”陌生人喊道，伸手便要夺，仿佛想把它要回去。
 
 “让一让，”一个乡下搬运工嚷着，挤上前来关门。陌生人大喊了一句什么，欣奇克利夫先生没听清，只见他把头和胳膊激动地伸出窗外；紧接着，桥的阴影投在他身上，转瞬之间便看不见他了。欣奇克利夫先生呆呆地站着，望着最后一节车厢的末端在弯道处渐行渐远，手里还捧着那颗奇异的果子。有那么一刹那他脑子里一片混乱，继而察觉站台上正有两三个人饶有兴味地打量着他。他岂不是那位新来的文法学校教师，今日头一回亮相？他转念又想，在他们眼里，这果子说不定就是一只橘子，是个天真可笑的小零食罢了。想到这里他涨红了脸，把果子塞进了侧口袋里，把那儿不合时宜地撑出一个鼓包。可又无可奈何，只好朝他们走过去，笨拙地掩饰着自己的别扭，去打听文法学校的路，以及怎样把他的旅行箱和站台那头的两只锡箱运过去。跟人讲这么一个离奇荒诞的故事，真是旷古未有！
 
@@ -7678,8 +7658,6 @@ He rolled over and sat up with a look of astonishment on his face. His carefully
 ===Chinese===
 他翻了个身坐起来，脸上是一副吃惊的神情。他那顶仔细刷过的大礼帽滚到了沟边。他伸手按住额头。是发生了什么事，可他说不大准到底是什么。无论如何，他不再烦闷了——他觉得轻快、欢畅。他的嗓子眼火烧火燎的。他心里一阵突如其来的高兴，便笑了出来。他方才烦闷过吗？他不知道；可无论如何，他再也不烦闷了。他站起身，摇摇晃晃地立着，带着惬意的微笑打量这天地万物。他开始回忆。他记不大真切，因为脑子里头正有一座蒸汽旋转木马转了起来。而他知道自己在家里不招人喜欢，就因为他们想快活。他们一点没错；人生本该尽可能地欢畅。他要回家去跟他们和好，叫他们放心。何不带些这种妙不可言的毒蕈回去，给他们也尝尝呢？少说也得装满一帽子。再带上几朵那种带白斑的红伞菌，还有几朵黄的。自己一向是个闷葫芦，是欢乐的仇敌；这回他要好好弥补。把大衣袖子翻过来反穿在身上，再在外衣口袋里插上几枝黄色的荆豆，那才叫热闹。然后回家去——一路唱着歌——过个快活的夜晚。
 
----
-
 ===Original===
 After the departure of Mr. Coombes, Jennie discontinued playing, and turned round on the music-stool again. "What a fuss about nothing!" said Jennie.
 
@@ -7720,7 +7698,7 @@ After the departure of Mr. Coombes, Jennie discontinued playing, and turned roun
 So Mrs. Coombes. But we will not follow this unedifying conversation further. Suffice it that Mr. Coombes was very satisfactorily disposed of, and they had a snug little time round the fire. Then Mrs. Coombes went to get the tea, and Jennie sat coquettishly on the arm of Mr. Clarence's chair until the tea-things clattered outside. "What was that I heard?" asked Mrs. Coombes playfully, as she entered, and there was badinage about kissing. They were just sitting down to the little circular table when the first intimation of Mr. Coombes' return was heard.
 
 ===Chinese===
-"你都想不到的，"库姆斯太太说，"我当初嫁给他真是犯傻。我早该如何道的。要不是我父亲，咱们结婚连辆马车都混不上。"
+"你都想不到的，"库姆斯太太说，"我当初嫁给他真是犯傻。我早该知道的。要不是我父亲，咱们结婚连辆马车都混不上。"
 
 "天哪！连这他都不肯？"克拉伦斯先生吃了一惊。
 
@@ -7746,7 +7724,7 @@ Something fell over in the shop: a chair, it sounded like. Then there was a soun
 
 "咱家老爷回来了，"库姆斯太太说，"出去的时候像头狮子，回来准像只绵羊，我敢打赌。"
 
-店里头什么东西倒了下来：听声音像是一把椅子。接着过道里响起了一阵像是繁复踏步操练的声音。然后门开了，库姆斯现身了。但这是一位脱胎换骨的库姆斯。那无可挑剔的硬领已被胡乱地从脖子上撕了下来。他那顶仔细刷过的大礼帽，塞了半帽子挤成一堆的菌子，夹在一只腋下；他的外套里朝外反穿着，背心上缀着一簇簇开黄花的荆豆。然而，这些礼拜天装束上的小小古怪，比起他脸上的变化都不算什么了；那张脸是惨白的，眼睛异乎寻常地又大又亮，淡蓝色的嘴唇朝后咧着，露出一个毫无欢愉的笑。"快活！"他说。他方才一直在跳舞，为的是来开门。"合情合理的消遣。跳。"他古怪地迈了三步走进屋，站定，连连鞠躬。
+店里头什么东西倒了下来：听声音像是一把椅子。接着过道里响起了一阵像是繁复踏步操练的声音。然后门开了，库姆斯现身了。但这是一位脱胎换骨的库姆斯。那无可挑剔的硬领已被胡乱地从脖子上撕了下来。他那顶仔细刷过的大礼帽，塞了半帽子挤成一堆的菌子，夹在一只腋下；他的外套里朝外反穿着，背心上缀着一簇簇开黄花的荆豆。然而，这些礼拜天装束上的小小古怪，比起他脸上的变化都不算什么了；那张脸是惨白的，眼睛异乎寻常地又大又亮，淡蓝色的嘴唇朝后咧着，露出一个毫无欢愉的笑。"快活！"他说。他停下舞步来开门。"合情合理的消遣。跳。"他古怪地迈了三步走进屋，站定，连连鞠躬。
 
 "吉姆（Jim）！"库姆斯太太尖叫起来，克拉伦斯先生呆若木鸡地坐着，下巴都耷拉了下来。
 
@@ -7768,7 +7746,7 @@ Mrs. Coombes followed her. Clarence tried to dodge. Over went the tea-table with
 
 那一刻他是和蔼的。随即一见到他们受惊的脸，他便以疯子那种瞬息之间的转换，变得狂暴蛮横起来。他似乎猛地想起了出门前那场争吵。他用一种库姆斯太太从未听过的、洪大无比的嗓门吼道："我的家。我是这儿的主人。我给你吃什么，你就吃什么！"他嚷这话时，似乎毫不费力，不带一个猛烈的姿势，站在那儿纹丝不动，像低语的人一样，却伸出满满一把菌子。
 
-克拉伦斯自认是个懦夫。他不敢迎上库姆斯眼中那疯狂的怒火；他站起身来，把椅子往后一推，转身弯下腰。库姆斯便朝他扑了过去。珍妮瞧见时机到了，发出一声若有若无的尖叫，朝门口奔去。
+克拉伦斯证明自己是个懦夫。他不敢迎上库姆斯眼中那疯狂的怒火；他站起身来，把椅子往后一推，转身弯下腰。库姆斯便朝他扑了过去。珍妮瞧见时机到了，发出一声若有若无的尖叫，朝门口奔去。
 
 库姆斯太太跟着她。克拉伦斯想躲。茶几哗啦一声被掀翻了，库姆斯一把揪住他的领子，要把菌子往他嘴里塞。克拉伦斯宁可把领子留下，便一溜烟窜进了过道，脸上还粘着一星半点红色的毒蝇伞。"把他关起来！"库姆斯太太喊道，本想关上门，可她的援军都散了；珍妮看见店门开着，便从那儿溜了出去，顺手锁上了门，而克拉伦斯则急匆匆地闯进了厨房。库姆斯先生重重地撞在门上，库姆斯太太一看钥匙插在门里，便逃上楼去，把自己锁在了那间备用的卧室里。
 
@@ -7874,7 +7852,7 @@ And that was as much thanks as the purple pileus ever got for maddening this abs
 
 库姆斯先生瞧了瞧。"我猜它们是派了什么有用的用场才来到世上的吧，"库姆斯先生说。
 
-而这一句话，便是那朵紫色的伞菌所能得到的全部谢意了——为的可是它把这个荒唐的小人物激怒到果敢行动的地步，从而彻底改变了他一生的走向。
+而这一句话，便是那朵紫色的伞菌所能得到的全部谢意了——为的可是它把这个荒唐的小人物发狂到果敢行动的地步，从而彻底改变了他一生的走向。
 
 ### I / 一
 
@@ -8168,7 +8146,7 @@ And where was this other world? On this, also, the alert intelligence of Mr. Wa
 ===Chinese===
 这桩离奇故事的基本事实，便到此为止。除非我们把这一切统统当作韦斯先生精心编造的谎话，否则我们就得相信二者之一：要么是凯夫先生那枚水晶同时存在于两个世界，在一个世界里被搬来搬去，而在另一个世界里却纹丝不动——这看起来简直荒谬；要么是它与另一个世界里的另一枚完全相同的水晶之间，存在着某种奇特的心灵感应般的关系，于是在这个世界里这枚水晶内部所看见的景象，在适当条件下，便能被另一个世界里那枚相应水晶前的观察者所看见，反之亦然。诚然，眼下我们并不知道两枚水晶如何才能达成这种心灵相通（en rapport），但如今我们已懂得不少，足以理解这件事并非完全不可能。把两枚水晶看作心灵相通，正是韦斯先生所想到的假设，而在我看来——至少——它似乎是极有道理的。
 
-那么，这个另一个世界又在哪里呢？对于这一点，韦斯先生敏锐的头脑也很快就给出了线索。日落之后，天色迅速暗下来——暮色时分的确非常短暂——繁星便开始闪耀。这些星子可以辨认出来，与我们平日所见并无二致，排列成同样的星座。凯夫先生认出了大熊座（the Bear）、昴宿星团（the Pleiades）、毕宿五（Aldebaran）和天狼星（Sirius）：可见那个另一个世界必在某处太阳系内，至多离我们这个世界不过几亿英里。顺此线索追查下去，韦斯先生得知，那里的子夜天空是比我们隆冬的天空还要深的蓝色，而太阳似乎也比我们的要小一些。而且，那里还有两颗小月亮！"像我们的月亮，但更小，表面的斑纹也全然不同"——其中一颗运行得极快，凝视之下能明显看出它在移动。这两颗月亮从不会升得很高，而是一升起来便消失：也就是说，它们每转一圈就会被所围绕的主星遮蔽，因为它们离主星太近了。而这一切，尽管凯夫先生并不知情，却与火星（Mars）上的状况完全吻合。
+那么，这个另一个世界又在哪里呢？对于这一点，韦斯先生敏锐的头脑也很快就给出了线索。日落之后，天色迅速暗下来——暮色时分的确非常短暂——繁星便开始闪耀。这些星子可以辨认出来，与我们平日所见并无二致，排列成同样的星座。凯夫先生认出了大熊座（the Bear）、昴宿星团（the Pleiades）、毕宿五（Aldebaran）和天狼星（Sirius）：可见那个另一个世界必在太阳系内某处，至多离我们这个世界不过几亿英里。顺此线索追查下去，韦斯先生得知，那里的子夜天空是比我们隆冬的天空还要深的蓝色，而太阳似乎也比我们的要小一些。而且，那里还有两颗小月亮！"像我们的月亮，但更小，表面的斑纹也全然不同"——其中一颗运行得极快，凝视之下能明显看出它在移动。这两颗月亮从不会升得很高，而是一升起来便消失：也就是说，它们每转一圈就会被所围绕的主星遮蔽，因为它们离主星太近了。而这一切，尽管凯夫先生并不知情，却与火星（Mars）上的状况完全吻合。
 
 ===Original===
 Indeed, it seems an exceedingly plausible conclusion that peering into this crystal Mr. Cave did actually see the planet Mars and its inhabitants. And, if that be the case, then the evening star that shone so brilliantly in the sky of that distant vision, was neither more nor less than our own familiar Earth.
@@ -8218,7 +8196,7 @@ Whether or not it will remain lost forever, with the material and origin of it, 
 ===Chinese===
 他的懊恼与失望自然极大。他又去了大波特兰街那位商人那里一趟（同样无济于事），并在一些有可能到古玩收藏者手中的刊物上刊登了广告。他还给《每日纪事报》（The Daily Chronicle）和《自然》（Nature）写了信，但两家刊物都怀疑这是一场恶作剧，请他在刊发之前三思；并且有人劝他，这样一则离奇的故事又不幸缺乏佐证，恐会危及他身为研究者的名声。况且他本职工作的催迫也很紧要。于是，大约一个月之后，除了偶尔向几位商人提个醒之外，他不得不无可奈何地放弃了对这枚水晶蛋的追寻；从那时至今，它依旧下落不明。不过他告诉我——我也完全相信他——他偶尔还会一阵心血来潮，撂下手中更要紧的事务，重新展开寻找。
 
-它是否会永远遗失，连同它的来历与材质如何，眼下都同样是悬案。倘若现在这位买主是一位收藏家，那么韦斯先生的打听想必早已通过商人们传到他那里了。韦斯先生倒是已经查出了凯夫先生那位牧师和"东方人"的身份——不是别人，正是詹姆斯·帕克牧师（the Rev. James Parker）和爪哇博索-库尼族年轻的王子（the young Prince of Bosso-Kuni in Java）。我从前二位那里得到了一些具体情况，在此谨致谢意。这位王子的动机无非是好奇——外加挥霍。凯夫越是古怪地不肯卖，他便越是要买。同样有可能的是，第二位买主不过是一位随手的顾客，压根儿就不是什么收藏家；这枚水晶蛋，据我所知，眼下说不定就在离我一英里之内，正装饰着某家的客厅，或者干脆被当作镇纸——它那些非同寻常的功能，全无人知晓。事实上，我之所以把这段故事整理成这样一种形式，让它有机会被读小说的寻常读者读到，某种程度上也正是出于对这种可能性的考虑。
+它是否会永远遗失，连同它的来历与材质如何，眼下都同样是悬案。倘若现在这位买主是一位收藏家，那么韦斯先生的打听想必早已通过商人们传到他那里了。韦斯先生倒是已经查出了凯夫先生那位牧师和"东方人"的身份——不是别人，正是詹姆斯·帕克牧师（the Rev. James Parker）和爪哇博索-库尼族年轻的王子（the young Prince of Bosso-Kuni in Java）。我从这两位那里得到了一些具体情况，在此谨致谢意。这位王子的动机无非是好奇——外加挥霍。凯夫越是古怪地不肯卖，他便越是要买。同样有可能的是，第二位买主不过是一位随手的顾客，压根儿就不是什么收藏家；这枚水晶蛋，据我所知，眼下说不定就在离我一英里之内，正装饰着某家的客厅，或者干脆被当作镇纸——它那些非同寻常的功能，全无人知晓。事实上，我之所以把这段故事整理成这样一种形式，让它有机会被读小说的寻常读者读到，某种程度上也正是出于对这种可能性的考虑。
 
 ===Original===
 My own ideas in the matter are practically identical with those of Mr. Wace. I believe the crystal on the mast in Mars and the crystal egg of Mr. Cave's to be in some physical, but at present quite inexplicable, way *en rapport*, and we both believe further that the terrestrial crystal must have been—possibly at some remote date—sent hither from that planet, in order to give the Martians a near view of our affairs. Possibly the fellows to the crystals in the other masts are also on our globe. No theory of hallucination suffices for the facts.
@@ -8300,7 +8278,7 @@ I glanced at the shiny sleeve of his coat, and my eye travelled up to the frayed
 “Well, that was my uncle, and that was how he talked—to me, at any rate. With others about he seemed a bit shy. And he not only talked to me, but he gave me his books, books of six hundred pages or so, with cockeyed headings, ‘The Shrieking Sisterhood,’ ‘The Behemoth of Bigotry,’ ‘Crucibles and Cullenders,’ and so on. All very strong, and none of them original. The very last time but one that I saw him he gave me a book. He was feeling ill even then, and his hand shook and he was despondent. I noticed it because I was naturally on the lookout for those little symptoms. ‘My last book, Ted,’ he said. ‘My last book, my boy; my last word to the deaf and hardened nations;’ and I’m hanged if a tear didn’t go rolling down his yellow old cheek. He was regular crying because it was so nearly over, and he hadn’t only written about fifty-three books of rubbish. ‘I’ve sometimes thought, Ted’—he said, and stopped.”
 
 ===Chinese===
-"'等一会儿！'他会隔着肩膀喊。'等一会儿！《恰切的字眼》啊，您知道的，泰德，le mot juste（恰切的字眼）。正义之思以正义之言出之——啊哈！——环环相扣。好了，泰德，'他说着，在那张书桌转椅里一旋过身子，'少年英格兰（Young England）近来可好？'——这是他给我起的蠢绰号。
+"'等一会儿！'他会隔着肩膀喊。'等一会儿！“恰切的字眼”啊，您知道的，泰德，*le mot juste*。正义之思以正义之言出之——啊哈！——环环相扣。好了，泰德，'他说着，在那张书桌转椅里一旋过身子，'少年英格兰（Young England）近来可好？'——这是他给我起的蠢绰号。
 
 "这便是我那舅舅，他说话就是这个腔调——至少跟我说话是这样。有外人在场，他倒显得腼腆几分。他不但跟我唠叨，还把他的书塞给我——一本本六百来页的大厚书，书名古怪得离谱：《尖叫的姐妹会》（The Shrieking Sisterhood）、《偏执的巨兽》（The Behemoth of Bigotry）、《坩埚与漏勺》（Crucibles and Cullenders），等等。火气都挺足，却没一句是新鲜的。我见他的倒数第二回，他给了我一本书。那时他身子已经不爽快了，手直打颤，神情颓丧。这些我都留意到了，因为这种种小征候，我自然是要上心盯着的。'我最后一本书了，泰德，'他说，'最后一本啦，孩子；这是我对那些又聋又硬心肠的万国所说的最后一番话了。'——岂有此理，一颗泪珠竟当真顺着他那又黄又皱的老脸滚了下来。他是真的哭了——因为这一切眼看就要收场，而他写过的，满打满算也不过是五十三本废话而已。'我有时候想，泰德——'他说着，停住了。"
 
@@ -8398,7 +8376,7 @@ Up the river and well in sight of the hippopotami, a number of little buff-colou
 Their elders were hidden from the wallowing hippopotami by the crest of the knoll. The human squatting-place was a trampled area among the dead brown fronds of Royal Fern, through which the crosiers of this year’s growth were unrolling to the light and warmth. The fire was a smouldering heap of char, light grey and black, replenished by the old women from time to time with brown leaves. Most of the men were asleep—they slept sitting with their foreheads on their knees. They had killed that morning a good quarry, enough for all, a deer that had been wounded by hunting dogs; so that there had been no quarrelling among them, and some of the women were still gnawing the bones that lay scattered about. Others were making a heap of leaves and sticks to feed Brother Fire when the darkness came again, that he might grow strong and tall therewith, and guard them against the beasts. And two were piling flints that they brought, an armful at a time, from the bend of the river where the children were at play.
 
 ===Chinese===
-在河的上游、离河马们视野不远的地方，有几只浅黄褐色的小兽在水里戏水。它们与河马之间既无恐惧，也无争竞，更无敌意。当那些硕大的身躯哗啦哗啦地撞穿芦苇、把水面的镜子击碎成银光闪闪的水花时，这些小生灵便欢叫着、比划着，雀跃不已。这是暮春时节最确凿的征兆。“波卢！”他们喊，“巴雅。波卢！”他们是男人族的孩子们，他们营地的炊烟从河弯处的小丘上升起。他们是些眼睛野野的小家伙，头发纠结，长着宽鼻子的小精怪似的脸，身上覆着一层细细的绒毛（如今有些孩子也是如此）。他们腰身窄、胳膊长。耳朵没有耳垂，尖端略尖——这种特征至今偶尔仍能见到。赤条条、活灵活现的小野人，像猴子一样好动，一样爱聒噪，只是词汇还少了些。
+在河的上游、离河马们视野不远的地方，有几只浅黄褐色的小兽在水里戏水。它们与河马之间既无恐惧，也无争竞，更无敌意。当那些硕大的身躯哗啦哗啦地撞穿芦苇、把水面的镜子击碎成银光闪闪的水花时，这些小生灵便欢叫着、比划着，雀跃不已。这是暮春时节最确凿的征兆。“波卢！”他们喊，“巴雅。波卢！”他们是人类族群的孩子们，他们营地的炊烟从河弯处的小丘上升起。他们是些眼睛野野的小家伙，头发纠结，长着宽鼻子的小精怪似的脸，身上覆着一层细细的绒毛（如今有些孩子也是如此）。他们腰身窄、胳膊长。耳朵没有耳垂，尖端略尖——这种特征至今偶尔仍能见到。赤条条、活灵活现的小野人，像猴子一样好动，一样爱聒噪，只是词汇还少了些。
 
 小丘的脊背把他们的长辈与那些打滚的河马隔开，彼此看不见。人类的栖息地是一片被踩平的空地，散落在王紫萁（Royal Fern）枯褐的旧叶之间，今春新生的卷头正舒展开来，迎向光与热。火是一堆闷烧的焦炭，浅灰色与黑色相间，老妇人们时时添些褐叶进去。多数男人在睡觉——他们坐着睡，额头抵着膝盖。那天早晨他们猎到了好猎物，够众人吃的——一头被猎狗咬伤的鹿；因此他们之间没有争吵，有些女人还在啃散落一地的骨头。另一些在堆叶子和树枝，等天再黑下来时喂给火兄弟（Brother Fire），好让它由此长得又高又旺，为他们驱赶野兽。还有两人在码燧石，他们一趟一趟抱着，从孩子们玩耍的河弯处运来。
 
@@ -8442,7 +8420,7 @@ And then, so suddenly it made her grip on the branch tighten involuntarily, a fa
 ===Chinese===
 那是一阵急促的吧嗒吧嗒声，越来越响，朝她逼近，不一会儿她便听见呼噜声和折断树枝的声响。是一群瘦骨嶙峋、毛色灰暗的野猪。她转过身——公猪可不是好惹的家伙，不能靠得太近，它的獠牙斜着一挑便能伤人——便斜穿过树林逃开。可那吧嗒声越来越近，它们并非边走边吃，而是飞快地赶路——否则也追不上她——她一把抓住一根树枝，荡上去，以几分猴子的矫健攀上了树干。
 
-她往下看时，那些猪背锋刚鬃如刺，已从下面掠过。她知道它们发出那种又短又尖的呼噜声，是表示恐惧。它们怕什么？怕人？为了一个人，它们犯不着这么狼狈。
+她往下看时，那些猪背上刚鬃如刺，已从下面掠过。她知道它们发出那种又短又尖的呼噜声，是表示恐惧。它们怕什么？怕人？为了一个人，它们犯不着这么狼狈。
 
 紧接着，一只小鹿从灌木丛中惊起，追着野猪的方向逃去——这突如其来的一幕让她不由自主地握紧了树枝。随后又有什么东西低低地、灰灰地掠过，身子长长的；她不知道那是什么，事实上她只是透过嫩叶的缝隙瞥了它一瞬；接着便是一阵静默。
 
@@ -8612,7 +8590,7 @@ The other men who trailed after—they were none of them very mighty men (for Uy
 He knew what there was behind him. A broad stretch of grass, and then a thicket, and in that Eudena could hide. That was clear in his mind, though his thinking powers were too feeble to see what should happen thereafter. Uya stood knee-deep, undecided and unarmed. His heavy mouth hung open, showing his canine teeth, and he panted heavily. His side was flushed and bruised under the hair. The other man beside him carried a sharpened stick. The rest of the hunters came up one by one to the top of the bank, hairy, long-armed men clutching flints and sticks. Two ran off along the bank down stream, and then clambered to the water, where Wau had come to the surface struggling weakly. Before they could reach him he went under again. Two others threatened Ugh-lomi from the bank.
 
 ===Chinese===
-于是沃攀上沿、抓住笔直的柳枝时，看见乌格-洛米高耸在他头顶，衬着蓝天显得巨大；他看见他整个身子转了过来，看见他双手握住鹿角。鹿角的锋刃横扫过空中——他便什么也看不见了。柳树下的河水打着旋儿，泛起涡流，朝下游六英尺都被染成了殷红。跟在后面的乌雅在齐膝的河水中停下，那个正在泅水的人也转过身来。
+于是沃攀上岸沿、抓住笔直的柳枝时，看见乌格-洛米高耸在他头顶，衬着蓝天显得巨大；他看见他整个身子转了过来，看见他双手握住鹿角。鹿角的锋刃横扫过空中——他便什么也看不见了。柳树下的河水打着旋儿，泛起涡流，朝下游六英尺都被染成了殷红。跟在后面的乌雅在齐膝的河水中停下，那个正在泅水的人也转过身来。
 
 其余跟在后头的人——他们没有一个是多么强悍的汉子（因为乌雅智胜于力，容不得健壮的对手）——见乌格-洛米立在柳树之上，浑身血污、可怖可畏，挡在他们和那个跛行的少女之间，手里挥着那巨大的鹿角，都不由得迟疑了一瞬。仿佛他下水时还是个少年，出水时已是个成年的汉子。
 
@@ -8700,7 +8678,7 @@ And, strange to tell, and much as Mr. Morris would have been angered if anyone h
 
 凡是像他这等身份的人理应拥有的，他一应俱全；凡是像他这等身份的人不该拥有的，他一样也没有。
 
-在种种合宜的家当之外，这位莫里斯先生还有妻有子。自然，妻子是那种恰恰合适的妻子，儿女也是那种恰恰合适、数目恰恰合适的儿女——至少在莫里斯先生看来，他们当中没有一个是异想天开、轻浮冒进的；他们穿着无可挑剔的衣裳，既不赶时髦，也不讲什么卫生学说，更不沾任何怪癖风气，只是得体而已；他们住在一幢漂亮、妥帖的宅子里，那是维多利亚晚期仿安妮女王式（Queen Anne）的建筑：山墙上有漆成巧克力色的、仿半木结构的石膏，有林克拉斯塔·沃尔顿（Lincrusta Walton）牌的仿雕花橡木镶板，有仿石材的赤陶露台，正门上镶着教堂式的彩色玻璃。他的儿子们进了扎实的好学校，被安插进体面的职业；他的女儿们，尽管也发过一两回异想天开的抗议，最终全都嫁给了合适、稳重、前程不错的中年青年。到了该做的事，莫里斯先生便做了——他死了。他的墓是大理石的，没有任何花哨的艺术装饰，也没有溢美的碑文，只是朴素地庄严肃穆——这正是他那时代的风气。
+在种种合宜的家当之外，这位莫里斯先生还有妻有子。自然，妻子是那种恰恰合适的妻子，儿女也是那种恰恰合适、数目恰恰合适的儿女——至少在莫里斯先生看来，他们当中没有一个是异想天开、轻浮冒进的；他们穿着无可挑剔的衣裳，既不赶时髦，也不讲什么卫生学说，更不沾任何怪癖风气，只是得体而已；他们住在一幢漂亮、妥帖的宅子里，那是维多利亚晚期仿安妮女王式（Queen Anne）的建筑：山墙上有漆成巧克力色的、仿半木结构的石膏，有林克拉斯塔·沃尔顿（Lincrusta Walton）牌的仿雕花橡木镶板，有仿石材的赤陶露台，正门上镶着教堂式的彩色玻璃。他的儿子们进了扎实的好学校，被安插进体面的职业；他的女儿们，尽管也发过一两回异想天开的抗议，最终全都嫁给了合适、稳重、前程不错的大龄青年。到了该做的事，莫里斯先生便做了——他死了。他的墓是大理石的，没有任何花哨的艺术装饰，也没有溢美的碑文，只是朴素地庄严肃穆——这正是他那时代的风气。
 
 按照这类情形的惯例，他经历了种种变化；远在本篇故事开始之前，他的骨头早已化为尘土，散逸于天之四隅。他的儿子、孙子、曾孙、玄孙，也都化作尘土与灰烬，同样地散逸四方。他万万想不到竟有那样一天，就连他的玄孙也会被吹散到天之四风。要是有人向他透露这一点，他定会勃然大怒。他是那种对人类的未来毫无兴趣的可敬之人。他甚至深深地怀疑：在他死后，人类究竟还有什么未来可言。
 
@@ -8768,7 +8746,7 @@ The hypnotist shook his head. “It didn’t matter then if they were a bit sill
 
 "可那时的人，竟有那么清醒——？"姆雷斯开口道。
 
-催眠师摇了摇头。"那时的人就算有点傻、有点怪癖，也无关紧要。日子过得那样悠闲。算得上上的竞争也没有——也没有什么压力。一个人非得严重地偏颇失衡，才会出什么事。那时嘛，您是知道的，他们便把这种人关进一个叫做疯人院的地方去。"
+催眠师摇了摇头。"那时的人就算有点傻、有点怪癖，也无关紧要。日子过得那样悠闲。算得上的竞争也没有——也没有什么压力。一个人非得严重地偏颇失衡，才会出什么事。那时嘛，您是知道的，他们便把这种人关进一个叫做疯人院的地方去。"
 
 ===Original===
 “I know,” said Mwres. “In these confounded historical romances that everyone is listening to, they always rescue a beautiful girl from an asylum or something of the sort. I don’t know if you attend to that rubbish.”
@@ -9132,8 +9110,6 @@ The chaperone raised her eyebrows. She spoke in a clear, audible voice. “Some 
 
 "从未，亲爱的。这种小事，不必挂在心上。"
 
----
-
 ===Original===
 And soon after this the celebrated hypnotist who dressed in green and yellow had another client. The young man paced his consulting-room, pale and disordered. “I want to forget,” he cried. “I *must* forget.”
 
@@ -9348,7 +9324,7 @@ It was on the first day of the new year that the announcement was made, almost s
 Few people without a training in science can realise the huge isolation of the solar system. The Sun with its specks of planets, its dust of planetoids, and its impalpable comets, swims in a vacant immensity that almost defeats the imagination. Beyond the orbit of Neptune there is space, vacant so far as human observation has penetrated, without warmth or light or sound, blank emptiness, for twenty million times a million miles. That is the smallest estimate of the distance to be traversed before the very nearest of the stars is attained. And, saving a few comets more unsubstantial than the thinnest flame, no matter had ever to human knowledge crossed this gulf of space until early in the twentieth century this strange wanderer appeared. A vast mass of matter it was, bulky, heavy, rushing without warning out of the black mystery of the sky into the radiance of the Sun. By the second day it was clearly visible to any decent instrument, as a speck with a barely sensible diameter, in the constellation Leo near Regulus. In a little while an opera glass could attain it.
 
 ===Chinese===
-正是在新年的第一天，几乎三家天文台同时发布通告，称在所有绕日运转的行星中位于最外缘的海王星，其运行已变得极不规则。早在十二月，奥格尔维（Ogilvy）就已提请人们注意其速度似有减慢。这样一条新闻，几乎引不起世人的兴趣——世上大多数人本就不知道海王星的存在；而后来在那颗受扰行星所在区域发现了一个暗淡遥远的光点，除天文学界之外，也未引起什么轰动。然而科学界人士却觉得这消息颇值得注意——即使在当时还不知道这新天体正迅速变得更大更亮，不知道它的运行与诸行星井然有序的进程迥然不同，也不知道海王星及其卫星的偏移已变得前所未有。
+正是在新年的第一天，三家天文台几乎同时发布通告，称在所有绕日运转的行星中位于最外缘的海王星，其运行已变得极不规则。早在十二月，奥格尔维（Ogilvy）就已提请人们注意其速度似有减慢。这样一条新闻，几乎引不起世人的兴趣——世上大多数人本就不知道海王星的存在；而后来在那颗受扰行星所在区域发现了一个暗淡遥远的光点，除天文学界之外，也未引起什么轰动。然而科学界人士却觉得这消息颇值得注意——即使在当时还不知道这新天体正迅速变得更大更亮，不知道它的运行与诸行星井然有序的进程迥然不同，也不知道海王星及其卫星的偏移已变得前所未有。
 
 未经科学训练的人，很少能体会太阳系是何等孤绝。太阳带着它那几粒尘埃般的行星、星尘般的小行星、和近乎无形的彗星，在一片空旷的浩瀚中游弋，那浩瀚几乎超乎想象。在海王星轨道之外，是一片空间，就人类目力所及一片空空，没有温暖、没有光、没有声音，是一片空白的虚无，绵延两千万个百万英里之遥。这还只是抵达最近一颗恒星所需跨越的距离的最小估计。而且，除几颗比最稀薄的火焰还要虚空的彗星之外，就人类所知，从未有任何物质跨越过这道空间的深渊，直到二十世纪初年，这位奇异的流浪者出现。那是一大团物质，庞大，沉重，毫无征兆地从天空的黑色幽冥中冲出，闯入太阳的光辉之中。到第二天，任何像样的仪器都能清楚地看见它，是狮子座轩辕十四（Regulus）附近一个直径仅可分辨的微点。不久之后，一具看戏用的小望远镜就能捕捉到它了。
 
@@ -9358,7 +9334,7 @@ On the third day of the new year the newspaper readers of two hemispheres were m
 Until it was dawn in London and Pollux setting and the stars overhead grown pale. The Winter’s dawn it was, a sickly filtering accumulation of daylight, and the light of gas and candles shone yellow in the windows to show where people were astir. But the yawning policeman saw the thing, the busy crowds in the markets stopped agape, workmen going to their work betimes, milkmen, the drivers of news-carts, dissipation going home jaded and pale, homeless wanderers, sentinels on their beats, and, in the country, labourers trudging afield, poachers slinking home, all over the dusky quickening country it could be seen—and out at sea by seamen watching for the day—a great white star, come suddenly into the westward sky!
 
 ===Chinese===
-新年第三天，南北两半球读报的人才头一回意识到天空中这一异常景象的真正分量。一家伦敦报纸以「行星相撞」为题刊出这条消息，并宣布了迪夏恩（Duchaine）的见解：这颗奇异的新行星很可能会与海王星相撞。各报主笔就此大加发挥。于是，一月三日，在世界大多数都城中，人们对天空中某种将至的现象怀着一种或明或暗的期待；随着黑夜随日落绕行全球，成千上万人抬头仰望——所见的仍是那一张张旧日熟悉、亘古如一的星空。
+新年第三天，南北两半球读报的人才头一回意识到天空中这一异常景象的真正分量。一家伦敦报纸以「行星相撞」为题刊出这条消息，并宣布了迪夏恩（Duchaine）的见解：这颗奇异的新行星很可能会与海王星相撞。各报主笔就此大加发挥。于是，一月三日，在世界大多数都城中，人们对天空中某种将至的现象怀着一种或明或暗的期待；随着黑夜随日落绕行全球，成千上万人抬头仰望——所见的仍是那片旧日熟悉、亘古如一的星空。
 
 直到伦敦天将破晓，北河三（Pollux）西沉，头顶的群星渐渐黯淡。那是冬日的黎明，一种病恹恹的、滤过似的积聚起来的天光，煤气灯和蜡烛的黄光从窗户里透出来，显示着哪儿有人已经起身。但是打哈欠的警察看见了它，市场里忙碌的人群张口结舌地停下脚步，趁早上工的工人、送奶人、送报车的车夫、寻欢作乐一夜后疲惫苍白地回家的人、无家可归的流浪者、巡逻的哨兵，在乡间还有趟着露水下地的农夫、偷偷摸摸回家的偷猎者——在那片正渐渐苏醒的昏暗乡野上，处处都可以看见它——出海的水手在等候天明时也看见了——一颗巨大的白色星，突然出现在西边的天空！
 
@@ -9444,7 +9420,6 @@ And presently they began to understand.
 
 不久，他们开始明白了。
 
----
 ===Original===
 That night the star rose later, for its proper eastward motion had carried it some way across Leo towards Virgo, and its brightness was so great that the sky became a luminous blue as it rose, and every star was hidden in its turn, save only Jupiter near the zenith, Capella, Aldebaran, Sirius, and the pointers of the Bear. It was very white and beautiful. In many parts of the world that night a pallid halo encircled it about. It was perceptibly larger; in the clear refractive sky of the tropics it seemed as if it were nearly a quarter the size of the Moon. The frost was still on the ground in England, but the world was as brightly lit as if it were midsummer moonlight. One could see to read quite ordinary print by that cold, clear light, and in the cities the lamps burnt yellow and wan.
 
@@ -9759,7 +9734,7 @@ Mr. Maydig started violently at the change, and stood looking from the thaumatur
 ===Chinese===
 烟草罐照令而行。
 
-这一变，梅迪格先生猛地一惊，站在那儿，目光从这位行奇迹者移到那碗花上。他一言不发。过了一会儿，他大着胆子俯身越过桌面去闻那紫罗兰——是现摘的，极品种。然后他又盯着福瑟林吉先生。
+这一变，梅迪格先生猛地一惊，站在那儿，目光从这位行奇迹者移到那碗花上。他一言不发。过了一会儿，他大着胆子俯身越过桌面去闻那紫罗兰——是现摘的，极上品。然后他又盯着福瑟林吉先生。
 
 ===Original===
 “How did you do that?” he asked.
@@ -9803,7 +9778,7 @@ Mr. Maydig had followed all these later changes in a sort of ejaculatory silence
 
 转眼之间，一只蓝色的鸽子已在屋里扑腾，每回朝梅迪格先生飞近，都逼得他连忙低头。"停下，好不好？"福瑟林吉先生说；那鸽子便一动不动地悬在了空中。"我还能把它变回一碗花。"他说着，把鸽子放回桌上，又施展了那桩奇迹。"您过一会儿怕就要抽烟斗了。"他说着，把烟草罐又变还原。
 
-这接连几番变化，梅迪格先生是连声惊叹也不发出的沉默看下来的。他盯着福瑟林吉先生，极小心地拿起烟草罐，端详了一番，又放回桌上。"这个！"是他感情的唯一表露。
+这接连几番变化，梅迪格先生是以一种欲言又止、惊叹无声的沉默看下来的。他盯着福瑟林吉先生，极小心地拿起烟草罐，端详了一番，又放回桌上。"这个！"是他感情的唯一表露。
 
 ===Original===
 “Now, after that it’s easier to explain what I came about,” said Mr. Fotheringay; and proceeded to a lengthy and involved narrative of his strange experiences, beginning with the affair of the lamp in the Long Dragon and complicated by persistent allusions to Winch. As he went on, the transient pride Mr. Maydig’s consternation had caused passed away; he became the very ordinary Mr. Fotheringay of everyday intercourse again. Mr. Maydig listened intently, the tobacco-jar in his hand, and his bearing changed also with the course of the narrative. Presently, while Mr. Fotheringay was dealing with the miracle of the third egg, the minister interrupted with a fluttering, extended hand.
@@ -10087,7 +10062,7 @@ She was going with two friends who had been fellow-students with her at the trai
 They were travelling with one of Mr. Thomas Gunn’s parties—fourteen days in Rome for fourteen pounds. They did not belong to the personally conducted party, of course—Miss Winchelsea had seen to that—but they travelled with it because of the convenience of that arrangement. The people were the oddest mixture, and wonderfully amusing. There was a vociferous red-faced polyglot personal conductor in a pepper-and-salt suit, very long in the arms and legs and very active. He shouted proclamations. When he wanted to speak to people he stretched out an arm and held them until his purpose was accomplished. One hand was full of papers, tickets, counterfoils of tourists. The people of the personally conducted party were, it seemed, of two sorts; people the conductor wanted and could not find, and people he did not want and who followed him in a steadily growing tail up and down the platform. These people seemed, indeed, to think that their one chance of reaching Rome lay in keeping close to him. Three little old ladies were particularly energetic in his pursuit, and at last maddened him to the pitch of clapping them into a carriage and daring them to emerge again. For the rest of the time, one, two, or three of their heads protruded from the window wailing inquiries about “a little wickerwork box” whenever he drew near. There was a very stout man with a very stout wife in shiny black; there was a little old man like an aged hostler.
 
 ===Chinese===
-她们参加的是托马斯·冈恩先生（Mr. Thomas Gunn）办的旅行团——十四英镑游罗马十四天。她们当然不属于那种被全程带领的团员——这一点温切尔斯小姐早已打点妥当——但跟着这团走，是为图这种安排的便利。团里的人是五花八门的奇怪组合，奇妙得让人忍俊不禁。有一位满脸通红、嗓门洪亮、能说几国语言的私人领队，穿一身椒盐色的西服，胳膊和腿都很长，行动极其利索。他高声宣读着各种告示。每当他要跟人讲话，便伸出一臂把对方按住，直到把话说完。一只手里攥满了纸张、票券和游客们的票根。这支被全程带领的旅行团里的人，看起来分两种：一种是领队想找却找不到的人，另一种是领队不想找、却像越拉越长的尾巴一样尾随他上下站台的人。这些人似乎当真以为，要去罗马，唯一的指望就是死死贴着他。有三位瘦小的老太太追逐他得尤其卖力，终于把他逼得怒不可遏，索性把她们塞进一节车厢，扬言谁再出来试试。可自此之后，每当他走近，车厢窗里总要伸出一颗、两颗或三颗脑袋，哀哀地打听"一只小小的柳条盒子"下落。有一位极胖的先生，携着一位同样极胖、一身黑缎料子亮闪闪的太太；还有一位小老头，活像个上了年纪的马夫。
+她们参加的是托马斯·冈恩先生（Mr. Thomas Gunn）办的旅行团——十四英镑游罗马十四天。她们当然不属于那种被全程带领的团员——这一点温切尔斯小姐早已打点妥当——但跟着这团走，是为图这种安排的便利。团里的人是五花八门的奇怪组合，奇妙得让人忍俊不禁。有一位满脸通红、嗓门洪亮、能说几国语言的私人领队，穿一身椒盐色的西服，胳膊和腿都很长，行动极其利索。他高声宣读着各种告示。每当他要跟人讲话，便伸出一臂把对方按住，直到把话说完。一只手里攥满了纸张、票券和游客们的票根。这支被全程带领的旅行团里的人，看起来分两种：一种是领队想找却找不到的人，另一种是领队不想找、却像越拉越长的尾巴一样尾随他上下站台的人。这些人似乎当真以为，要去罗马，唯一的指望就是死死贴着他。有三位瘦小的老太太追逐得尤其卖力，终于把他逼得怒不可遏，索性把她们塞进一节车厢，扬言谁再出来试试。可自此之后，每当他走近，车厢窗里总要伸出一颗、两颗或三颗脑袋，哀哀地打听"一只小小的柳条盒子"下落。有一位极胖的先生，携着一位同样极胖、一身黑缎料子亮闪闪的太太；还有一位小老头，活像个上了年纪的马夫。
 
 ===Original===
 “What *can* such people want in Rome?” asked Miss Winchelsea. “What can it mean to them?” There was a very tall curate in a very small straw hat, and a very short curate encumbered by a long camera stand. The contrast amused Fanny very much. Once they heard someone calling for “Snooks.” “I always thought that name was invented by novelists,” said Miss Winchelsea. “Fancy! Snooks. I wonder which *is* Mr. Snooks.” Finally they picked out a very stout and resolute little man in a large check suit. “If he isn’t Snooks, he ought to be,” said Miss Winchelsea.
@@ -10289,7 +10264,7 @@ And about this second letter was a rather odd little thing that Miss Winchelsea 
 She spent a whole day pondering this change, weighing a letter of inquiry that should be at once discreet and effectual; weighing, too, what action she should take after the answer came. She was resolved that if this altered spelling was anything more than a quaint fancy of Fanny’s, she would write forthwith to Mr. Snooks. She had now reached a stage when the minor refinements of behaviour disappear. Her excuse remained uninvented, but she had the subject of her letter clear in her mind, even to the hint that “circumstances in my life have changed very greatly since we talked together.” But she never gave that hint. There came a third letter from that fitful correspondent Fanny. The first line proclaimed her “the happiest girl alive.”
 
 ===Chinese===
-而这第二封信里有一桩颇为古怪的小事，温切尔斯小姐读到第三遍才注意到。范妮天生的女人气竟压过了师范学院那笔划圆润清晰的训练传统；她是那种生来就把所有的 m、n、u、r、e 都写得彼此相像，把 o 和 a 写得不封口、把 i 上面不点点的女性生灵。于是，温切尔斯小姐把一个词一个词仔细地比对过之后，才确信——斯努克斯先生其实根本不是"斯努克斯先生"！在范妮第一封倾泻而出的信里，他是"斯努克斯（Snooks）"先生，在她的第二封信里，拼写却变成了"塞诺克斯（Senoks）"先生。温切尔斯小姐翻过那一页信纸时，手都实在地颤抖起来——这对她意味着太多了。因为在她看来，连"斯努克斯太太"这名字都可以避免，本来已经显得代价太大了——而忽然之间，竟有这种可能！她翻过那六张都染着这个关键名字的信纸，每一处那第一个字母的形状都是 e！有那么一阵子，她在房里走来走去，一只手紧紧按着心口。
+而这第二封信里有一桩颇为古怪的小事，温切尔斯小姐读到第三遍才注意到。范妮天生的女人气竟压过了师范学院那笔划圆润清晰的训练传统；她是那种生来就把所有的 m、n、u、r、e 都写得彼此相像，把 o 和 a 写得不封口、把 i 上面不点点的女性生灵。于是，温切尔斯小姐把一个词一个词仔细地比对过之后，才确信——斯努克斯先生其实根本不是"斯努克斯先生"！在范妮第一封倾泻而出的信里，他是"斯努克斯（Snooks）"先生，在她的第二封信里，拼写却变成了"塞诺克斯（Senoks）"先生。温切尔斯小姐翻过那一页信纸时，手都实在地颤抖起来——这对她意味着太多了。因为她心里已经隐隐觉得，为了躲开"斯努克斯太太"这名字而付出的代价未免太大了——而忽然之间，竟出现了这种可能！她翻过那六张都染着这个关键名字的信纸，每一处那第一个字母的形状都是 e！有那么一阵子，她在房里走来走去，一只手紧紧按着心口。
 
 她花了整整一天思量这一改动，斟酌着一封既要得体又要奏效的探问信；也斟酌着回信一来她该如何行动。她下定决心，若这改了的拼写并非范妮一时古怪的心血来潮，她便立刻给斯努克斯先生写信。她如今已到了这样一个阶段——行为上较细的雅致都已消失。她的借口尚未想好，但信里要写什么主题，她心里已十分清楚，甚至想好了那一句暗示："自从我们那次谈话以来，我生活中的境况已经大大改变了。"可她永远没能用上这句暗示。那位时冷时热的通信人范妮，又来了第三封信。第一行便宣称自己是"世上最幸福的姑娘"。
 
@@ -10301,7 +10276,7 @@ The class was startled by the sound of paper being viciously torn, and looked up
 ===Chinese===
 温切尔斯小姐把信攥成一团——余下的没看——坐着，脸上忽然十分平静。她是在上午的课开始前接到这封信的，当年幼的数学班学生正埋头做题时拆开了它。过了一阵，她神色极为镇定地继续读下去。可读完第一张后，她竟连着读起了第三张，没有发觉自己跳过了一张：——"我坦白告诉他我不喜欢他的名字，"第三张信纸开头这样写。"他告诉我说他自己也不喜欢——你知道他就是有那种突如其来的、坦白的方式"——温切尔斯小姐确实知道。"于是我说，'你不能改一改吗？'他起初没领会。是这样的，亲爱的，他早就告诉过我这个名字的本意；它的意思是塞文奥克斯（Sevenoaks），只是退化了，变成了斯努克斯——斯努克斯和诺克斯（Noaks）虽然都是难听透顶的姓，其实都是塞文奥克斯磨损后的形式。于是我说——我偶尔也有灵光一现的时候——'既然它能从塞文奥克斯退化成斯努克斯，那为什么不能从斯努克斯再变回塞文奥克斯呢？'总而言之，亲爱的，他没法拒绝我，当场就把拼写改成了塞诺克斯（Senoks），印在新讲座的广告上。以后等我们结了婚，我们再加上一撇，变成塞'诺克斯（Se'noks）。他这么迁就我一个心血来潮的小念头，多体贴呀——多少人会因此生气呢？可这正合他的为人；他又聪明又善良。因为他和我一样清楚，纵使他十倍地是斯努克斯，我也会要他的。可他还是改了。"
 
-教室里突然响起纸张被狠狠撕碎的声音，把学生们吓了一跳，他们抬头一看，只见温切尔斯小姐脸色煞白，一只手里紧攥着一些极小的纸屑。他们盯着她那盯视的神情盯了几秒钟，然后她的表情又变回了较为熟悉的样子。"有谁做完了第三题？"她用平静的语调问。此后她一直保持着镇定。但那天罚抄的次数高得离谱。她又苦熬了两个晚上，给范妮写了各种各样不同调子的信，才找到一封还算得体的贺信的语气。她的理智苦苦挣扎，却仍敌不过一种信念：范妮干了一件极其背信弃义的事。
+教室里突然响起纸张被狠狠撕碎的声音，把学生们吓了一跳，他们抬头一看，只见温切尔斯小姐脸色煞白，一只手里紧攥着一些极小的纸屑。他们盯着她呆视的神情看了几秒钟，然后她的表情又变回了较为熟悉的样子。"有谁做完了第三题？"她用平静的语调问。此后她一直保持着镇定。但那天罚抄的次数高得离谱。她又苦熬了两个晚上，给范妮写了各种各样不同调子的信，才找到一封还算得体的贺信的语气。她的理智苦苦挣扎，却仍敌不过一种信念：范妮干了一件极其背信弃义的事。
 
 ===Original===
 One may be extremely refined and still capable of a very sore heart. Certainly Miss Winchelsea’s heart was very sore. She had moods of sexual hostility, in which she generalised uncharitably about mankind. “He forgot himself with me,” she said. “But Fanny is pink and pretty and soft and a fool—a very excellent match for a man.” And by way of a wedding present she sent Fanny a gracefully bound volume of poetry by George Meredith, and Fanny wrote back a grossly happy letter to say that it was “*all* beautiful.” Miss Winchelsea hoped that some day Mr. Senoks might take up that slim book and think for a moment of the donor. Fanny wrote several times before and about her marriage, pursuing that fond legend of their “ancient friendship,” and giving her happiness in the fullest detail. And Miss Winchelsea wrote to Helen for the first time after the Roman journey, saying nothing about the marriage, but expressing very cordial feelings.
@@ -10399,7 +10374,7 @@ A happy line that he had learnt from Wills's Mephistopheles came into his mind a
 And now for the window, to make the burglary complete! Must he dare do that? Its position above the front door defined it as a landing or passage, and there were no looking-glasses or any bedroom signs about it, or any other window on the first floor, to suggest the possibility of a sleeper within. For a time he listened under the ledge, then raised his eyes above the sill and peered in. Close at hand, on a pedestal, and a little startling at first, was a nearly life-size gesticulating bronze. He ducked, and after some time he peered again. Beyond was a broad landing, faintly gleaming; a flimsy fabric of bead curtain, very black and sharp, against a further window; a broad staircase, plunging into a gulf of darkness below; and another ascending to the second floor. He glanced behind him, but the stillness of the night was unbroken. "Crime," he whispered, "crime," and scrambled softly and swiftly over the sill into the house. His feet fell noiselessly on a mat of skin. He was a burglar indeed!
 
 ===Chinese===
-他蹲在那儿，脑子里冒出一句他跟威尔斯那出《梅菲斯托费勒斯》（Wills's Mephistopheles）里学来的妙词儿。"我觉得自个儿就像屋顶上的猫，"他悄声自语。这种感觉比他预期的还要痛快——这种冒险的亢奋。他为天下所有不曾尝过盗窃滋味的可怜男人感到惋惜。什么也没有发生。他十分安全。而且他正以最为勇敢的姿态行事！
+他蹲在那儿，脑子里冒出一句他从W·G·威尔斯剧作里的梅菲斯托费勒斯（Wills's Mephistopheles）那儿学来的妙词儿。"我觉得自个儿就像屋顶上的猫，"他悄声自语。这种感觉比他预期的还要痛快——这种冒险的亢奋。他为天下所有不曾尝过盗窃滋味的可怜男人感到惋惜。什么也没有发生。他十分安全。而且他正以最为勇敢的姿态行事！
 
 接下来，就剩那扇窗户了——这样才好让这场盗窃功德圆满！他非得连这个也敢做吗？那窗户在正门上方，由此可断定它是楼梯口或过道，它周围既无镜子，也无任何卧室的迹象，这一层也没有别的窗户，看不出里面可能有人睡觉。他在窗台下听了一会儿，然后把眼睛抬到窗台之上，朝里窥探。近在手边、立在一尊台座上的，是一座几乎与真人等高、手舞足蹈的铜像，乍见之下令人心里一惊。他赶紧一缩头，过了些时候再凑上去看。铜像之后是一片宽阔的楼梯平台，隐隐泛着微光；一副纤薄的珠帘，黑而锐利，衬着更远处的另一扇窗；一道宽宽的楼梯，向下扎进一片漆黑的深渊；另一道则通往再上一层。他回头瞥了一眼，但夜色里的寂静纹丝未改。"罪过，"他悄声说，"罪过。"随即又轻又快地翻过窗台，钻进了屋子。他的脚无声地落在一块皮制门垫上。他果真成了窃贼！
 
@@ -10411,7 +10386,7 @@ He peered about him, and suddenly the critical spirit arose again. Burglars did 
 ===Chinese===
 他猫着身子待了一会儿，竖起耳朵，瞪大眼睛。外面有一阵噼噼啪啪的窸窣声，一时间他对自己的这桩壮举悔之不迭。一声短促的"喵"、一声哈气、一阵冲入寂静的动静——是猫，叫他放了心。他的胆子壮了起来。他站直了身。看来人人都已就寝。原来入室盗窃竟是这样轻而易举——只要你起了这份心。他庆幸自己把它试了个究竟。他决意随手拿一件小小的战利品，借以证明自己对法律没有半分卑怯的恐惧，然后原路返回。
 
-他四下张望，忽然那股挑剔的劲头又上来了。窃贼所做的远不止这样一桩入门级别的入内：他们要进房间，他们要撬保险柜。好吧——他不怕。他撬不了保险柜，因为那对他的主人们是愚不可及的失礼。但他要进房间——他要上楼。不仅如此：他告诉自己，他现在稳如磐石；一所空屋子不会再比这更安静得叫人放心了。可他还是不得不攥紧双手，鼓足全部的决断，才极轻极轻地开始登上那段昏暗的楼梯，每迈一级都要停上好几秒。楼上是一个方形的平台，一扇门开着，另几扇关着；整座屋子静悄悄的。他立了一会儿，心想万一哪个睡着的人忽然醒了走出来，可怎么办。那扇开着的门里是一间月光照临的卧室，床单洁白，纹丝未动。他磨蹭了难熬的三分钟才爬进这个房间，拿了块肥皂当作赃物——他的战利品。他转身下楼，脚步比上楼时还要轻。这就像……一样容易——
+他四下张望，忽然那股挑剔的劲头又上来了。窃贼所做的远不止这样一桩入门级别的入内：他们要进房间，他们要撬保险柜。好吧——他不怕。他撬不了保险柜，因为那对他的主人们是愚不可及的失礼。但他要进房间——他要上楼。不仅如此：他告诉自己，他现在稳如磐石；一所空屋子不会再比这更安静得叫人放心了。可他还是不得不攥紧双手，鼓足全部的决断，才极轻极轻地开始登上那段昏暗的楼梯，每迈一级都要停上好几秒。楼上是一个方形的平台，一扇门开着，另几扇关着；整座屋子静悄悄的。他立了一会儿，心想万一哪个睡着的人忽然醒了走出来，可怎么办。那扇开着的门里是一间月光照临的卧室，床单洁白，纹丝未动。他磨蹭了难熬的三分钟才爬进这个房间，拿了块肥皂当作赃物——他的战利品。他转身下楼，脚步比上楼时还要轻。这简直易如——
 
 ===Original===
 Hist!…
@@ -10497,7 +10472,7 @@ He did not appear to require an answer, but proceeded at once to several very ob
 
 床围又在莱德贝特先生身后落下，他从四肢着地的姿势直起身来，举起了双手。"穿得像个牧师，"胖子说，"我敢赌咒，他还真就是！还是个小个子！你这个恶棍！今晚到底是什么邪灵附了你的身，把你支使到这儿来？到底是什么邪灵附了你的身，让你钻到了我床底下？"
 
-他似乎并不需要回答，径直就莱德贝特先生的外表发表了几句极为不堪的评论。他个子不算很大，但在莱德贝特先生看来颇为强壮：果然像他那双腿所许诺的那样粗壮；一张相当煞白的脸上，分布着小巧而颇为精致的五官，占据了相当可观的一块地盘；下巴倒是足足有好几层。他嗓音里还带着一种低语般的尾音。
+他似乎并不需要回答，径直就莱德贝特先生的外表发表了几句极为不堪的评论。他个子不算很大，但在莱德贝特先生看来颇为强壮：果然像他那双腿所许诺的那样粗壮；在一张面积颇大的惨白脸上，分布着小巧而颇为精致的五官；下巴倒是足足有好几层。他嗓音里还带着一种低语般的尾音。
 
 ===Original===
 "What the deuce, I say, possessed you to get under my bed?"
@@ -10613,7 +10588,7 @@ So soon as the issue was decided, the stout man made Mr. Ledbetter take off his 
 ===Chinese===
 胖子于是煞费周章地、始终把枪口对准莱德贝特先生的脑袋，让他站起来，搜他身上的凶器。"嗨，你这家伙还算窃贼呢！"他说，"你是个彻头彻尾的生手。你裤子后头连个放手枪的口袋都没有。得了，少来！闭嘴吧。"
 
-大势一去，胖子便命莱德贝特先生脱去上衣、卷起衬衫袖子，在一边耳朵抵着一支左轮枪的情况下，接着收拾行李——正是他的出现打断了这桩活计。在胖子看来，这显然是唯一可行的安排，因为若要他自己动手收拾，就得放下左轮枪。于是连桌上那些金币，也一概由莱德贝特先生经手。这场深夜的收拾很是古怪。胖子的用意，显然是把金币的重量尽可能不显眼地分散到他的全部行李里去。这笔重量绝非无足轻重。据莱德贝特先生说，黑色旅行袋里和桌上加起来，金币足有近 18,000 英镑。此外还有许多 5 英镑一卷的钞票。每一卷 25 英镑的金币卷，都由莱德贝特先生用纸包好。这些金币卷然后被整整齐齐地装进雪茄烟盒，再分散到一只旅行大箱、一只格拉德斯通手提包（Gladstone bag）和一只帽盒里。大约 600 英镑放进盥洗袋里一只烟丝罐里。10 英镑的金币外加若干 5 英镑钞票，被胖子揣进了自己兜里。他时不时斥责莱德贝特先生笨手笨脚，催他快点，又有好几回向莱德贝特先生的怀表打听时辰。
+大势一去，胖子便命莱德贝特先生脱去上衣、卷起衬衫袖子，在一边耳朵抵着一支左轮枪的情况下，接着收拾行李——正是他的出现打断了这桩活计。在胖子看来，这显然是唯一可行的安排，因为若要他自己动手收拾，就得放下左轮枪。于是连桌上那些金币，也一概由莱德贝特先生经手。这场深夜的收拾很是古怪。胖子的用意，显然是把金币的重量尽可能不显眼地分散到他的全部行李里去。这笔重量绝非无足轻重。据莱德贝特先生说，黑色旅行袋里和桌上加起来，金币足有近 18,000 英镑。此外还有许多卷成小卷的 5 英镑钞票。每一卷 25 英镑的金币卷，都由莱德贝特先生用纸包好。这些金币卷然后被整整齐齐地装进雪茄烟盒，再分散到一只旅行大箱、一只格拉德斯通手提包（Gladstone bag）和一只帽盒里。大约 600 英镑放进盥洗袋里一只烟丝罐里。10 英镑的金币外加若干 5 英镑钞票，被胖子揣进了自己兜里。他时不时斥责莱德贝特先生笨手笨脚，催他快点，又有好几回向莱德贝特先生的怀表打听时辰。
 
 ===Original===
 Mr. Ledbetter strapped the trunk and bag, and returned the stout man the keys. It was then ten minutes to twelve, and until the stroke of midnight the stout man made him sit on the Gladstone bag, while he sat at a reasonably safe distance on the trunk and held the revolver handy and waited. He appeared to be now in a less aggressive mood, and having watched Mr. Ledbetter for some time, he offered a few remarks.
@@ -10689,9 +10664,9 @@ They went out into the darkness of the garden with the trunk still bowing Mr. Le
 They made him wade to the boat, carrying the trunk, they pulled him aboard by the shoulders and hair, they called him no better name than "scoundrel" and "burglar" all that night. But they spoke in undertones so that the general public was happily unaware of his ignominy. They hauled him aboard a yacht manned by strange, unsympathetic Orientals, and partly they thrust him and partly he fell down a gangway into a noisome, dark place, where he was to remain many days—how many he does not know, because he lost count among other things when he was seasick. They fed him on biscuits and incomprehensible words; they gave him water to drink mixed with unwished-for rum. And there were cockroaches where they put him, night and day there were cockroaches, and in the nighttime there were rats. The Orientals emptied his pockets and took his watch—but Mr. Bingham, being appealed to, took that himself. And five or six times the five Lascars—if they were Lascars—and the Chinaman and the negro who constituted the crew, fished him out and took him aft to Bingham and his friend to play cribbage and euchre and three-handed whist, and to listen to their stories and boastings in an interested manner.
 
 ===Chinese===
-他们走进花园的黑暗里，大箱仍把莱德贝特先生的肩膀压得弯弯的。穿游艇装的男人拎着格拉德斯通手提包和一支手枪走在前头；其后是莱德贝特先生，活像个擎天的阿特拉斯（Atlas）；宾厄姆先生照旧拿着帽盒、外套和左轮枪走在最后。这房子属于那种花园一直延伸到崖边的那种。崖头有一道陡峭的木梯，通到沙滩上一顶隐约可见的浴帐。下头泊着一只拉上岸的小船，一个沉默寡言、黑脸膛的小个子男人站在船边。"容我解释几句，"莱德贝特先生说，"我可以向您保证——"有人踹了他一脚，他便不再做声了。
+他们走进花园的黑暗里，大箱仍把莱德贝特先生的肩膀压得弯弯的。穿游艇装的男人拎着格拉德斯通手提包和一支手枪走在前头；其后是莱德贝特先生，活像个擎天的阿特拉斯（Atlas）；宾厄姆先生照旧拿着帽盒、外套和左轮枪走在最后。这房子属于花园一直延伸到崖边的那种。崖头有一道陡峭的木梯，通到沙滩上一顶隐约可见的浴帐。下头泊着一只拉上岸的小船，一个沉默寡言、黑脸膛的小个子男人站在船边。"容我解释几句，"莱德贝特先生说，"我可以向您保证——"有人踹了他一脚，他便不再做声了。
 
-他们叫他扛着大箱涉水走到船边，又揪着他的肩和头发把他拽上船，那一整夜一直只拿"恶棍""窃贼"来称呼他。好在他们说话都压低了嗓子，所以一般旁人无从知晓他这份难堪。他们把他拖上游艇，艇上是一群古怪、毫无同情心的东方人；他们一半是推、一半是他自己滚，从舷门跌进一处恶臭熏天的暗处，他在那里一待就是许多天——多少天他也说不清，因为晕船之余，别的什么都顾不上数了。他们拿饼干和一些听不懂的话喂他；给他的水里还兑了他不想要的老姆酒。他被关的地方有蟑螂，昼夜都有蟑螂，到了夜里还有老鼠。那些东方人掏空了他的口袋，拿走了他的怀表——不过莱德贝特先生向宾厄姆先生求助之后，宾厄姆便把表收归了自己。那五个拉斯卡尔水手（Lascars）——若他们确是拉斯卡尔水手的话——外加一个中国人、一个黑人，组成了这条船的船员；他们有五六次把他捞出来，带到船尾去见宾厄姆和他的同伴，陪他们打克里比奇、尤克牌和三人惠斯特牌，还要装出兴致勃勃的样子听他们讲古、吹牛。
+他们叫他扛着大箱涉水走到船边，又揪着他的肩和头发把他拽上船，那一整夜一直只拿"恶棍""窃贼"来称呼他。好在他们说话都压低了嗓子，所以一般旁人无从知晓他这份难堪。他们把他拖上游艇，艇上是一群古怪、毫无同情心的东方人；他们一半是推、一半是他自己滚，从舷门跌进一处恶臭熏天的暗处，他在那里一待就是许多天——多少天他也说不清，因为晕船之余，别的什么都顾不上数了。他们拿饼干和一些听不懂的话喂他；给他的水里还兑了他不想要的朗姆酒。他被关的地方有蟑螂，昼夜都有蟑螂，到了夜里还有老鼠。那些东方人掏空了他的口袋，拿走了他的怀表——不过莱德贝特先生向宾厄姆先生求助之后，宾厄姆便把表收归了自己。那五个拉斯卡尔水手（Lascars）——若他们确是拉斯卡尔水手的话——外加一个中国人、一个黑人，组成了这条船的船员；他们有五六次把他捞出来，带到船尾去见宾厄姆和他的同伴，陪他们打克里比奇、尤克牌和三人惠斯特牌，还要装出兴致勃勃的样子听他们讲古、吹牛。
 
 ===Original===
 Then these principals would talk to him as men talk to those who have lived a life of crime. Explanations they would never permit, though they made it abundantly clear to him that he was the rummiest burglar they had ever set eyes on. They said as much again and again. The fair man was of a taciturn disposition and irascible at play; but Mr. Bingham, now that the evident anxiety of his departure from England was assuaged, displayed a vein of genial philosophy. He enlarged upon the mystery of space and time, and quoted Kant and Hegel—or, at least, he said he did. Several times Mr. Ledbetter got as far as: "My position under your bed, you know—," but then he always had to cut, or pass the whisky, or do some such intervening thing. After his third failure, the fair man got quite to look for this opening, and whenever Mr. Ledbetter began after that, he would roar with laughter and hit him violently on the back. "Same old start, same old story; good old burglar!" the fair-haired man would say.
@@ -11007,7 +10982,7 @@ But the brain of Vincey was now closed against apparitions, and the disembodied 
 ===Chinese===
 他惶急万分地看了一会儿，然后朝它俯冲下去。可那面玻璃又在他面前合上了，他扑了个空。他拼命地朝这层屏障撞去，身边那些恶灵都在咧嘴、指点、讥笑。他陷入了狂怒。他把自己比作一只莽撞地飞进屋里、此刻正扑打着那扇将它与自由隔开的窗玻璃的鸟。
 
-看哪！那具曾经属于他的小小身躯，此刻正欢喜得手舞足蹈。他看见它在呐喊，虽则他听不见那喊声；他看见它的动作愈发暴烈。他眼睁睁看着它在那“活着”的疯狂欢欣中，把他珍爱的家具乱摔乱扔，把他的书撕得粉碎，砸烂瓶酒，从那参差的碎玻璃碴里不管不顾地喝酒，又蹦又跳又打又砸，狂热地领受着“活着”这件事。他浑身瘫软地、惊骇地，看着这一切。随后他又一次朝那道不可逾越的屏障撞去，接着，在那一群讥嘲的鬼影的簇拥下，慌慌张张地赶回文西那里，要把自己横遭的这桩变故告诉他。
+看哪！那具曾经属于他的小小身躯，此刻正欢喜得手舞足蹈。他看见它在呐喊，虽则他听不见那喊声；他看见它的动作愈发暴烈。他眼睁睁看着它在那“活着”的疯狂欢欣中，把他珍爱的家具乱摔乱扔，把他的书撕得粉碎，砸烂酒瓶，从那参差的碎玻璃碴里不管不顾地喝酒，又蹦又跳又打又砸，狂热地领受着“活着”这件事。他浑身瘫软地、惊骇地，看着这一切。随后他又一次朝那道不可逾越的屏障撞去，接着，在那一群讥嘲的鬼影的簇拥下，慌慌张张地赶回文西那里，要把自己横遭的这桩变故告诉他。
 
 可文西的脑子此刻已对一切幽影关上了门；出窍的贝塞尔先生一路追着他赶到霍尔本（Holborn）去叫马车，却终究是徒劳。贝塞尔先生既扑空又惊恐，又卷了回去，却只看见他那被亵渎的身体，正以一种得意忘形的狂热，沿着伯灵顿商场（Burlington Arcade）一路欢呼怪叫……
 
@@ -11043,7 +11018,7 @@ So he went back and watched through the long hours at the bottom of the shaft wh
 He lay there for the space of about three hours before he was found. And in spite of the pain and suffering of his wounds, and of the dim damp place in which he lay; in spite of the tears—wrung from him by his physical distress—his heart was full of gladness to know that he was nevertheless back once more in the kindly world of men.
 
 ===Chinese===
-贝塞尔先生一听，便以加倍的热切赶回降神会正在进行的那间屋子。他刚挤到能看见那地方的位置，就看见围在灵媒身边的一个男人正看着表，似乎意思是降神会马上就要结束了。当下，那一大批原本在使劲的影子都绝望地作势转身离去。可一想到降神会快要结束，贝塞尔先生反而愈发急切；他凭着意志与旁人奋力相争，终于，他挤进了那妇人的脑子。恰好那一刻，她脑中那块区域亮得格外分明；就在这一刹那，她写下了那条威尔逊·佩吉特博士所保存的讯息。紧接着，旁的影子和身边那一团恶灵便把贝塞尔先生从她身边挤开了；整个降神会余下的时间，他再也没能回到她那里。
+见此情形，贝塞尔先生便以加倍的热切赶回降神会正在进行的那间屋子。他刚挤到能看见那地方的位置，就看见围在灵媒身边的一个男人正看着表，似乎意思是降神会马上就要结束了。当下，那一大批原本在使劲的影子都绝望地作势转身离去。可一想到降神会快要结束，贝塞尔先生反而愈发急切；他凭着意志与旁人奋力相争，终于，他挤进了那妇人的脑子。恰好那一刻，她脑中那块区域亮得格外分明；就在这一刹那，她写下了那条威尔逊·佩吉特博士所保存的讯息。紧接着，旁的影子和身边那一团恶灵便把贝塞尔先生从她身边挤开了；整个降神会余下的时间，他再也没能回到她那里。
 
 于是他折回去，在竖井底下守了那漫长的几个钟头，看那恶灵躺在它自己所残害的、偷来的身体里，扭动着、咒骂着，哭泣着、呻吟着，领受着痛苦这一课。将近黎明时，他苦等的那一幕发生了：那脑子亮了起来，恶灵走了出来，贝塞尔先生便重新钻进了他原以为再也回不去的身体。他一进去，那寂静——那沉沉笼罩的寂静——便结束了；他听见头顶上车水马龙的喧嚣，听见人们的说话声；而那个作为我们世界之影的奇异世界——那些无能的欲望留下的暗而无声的影子，还有那些失落之人留下的影子——便一下子消失得干干净净。
 
@@ -11095,7 +11070,7 @@ He leant over towards me. “I was in that job,” he said. “Tried to make mys
 “There was me,” said the sunburnt man, “and a seaman named Jacobs, and Always, the mate of the *Ocean Pioneer*. And him it was that set the whole thing going. I remember him now, when we was in the jolly-boat, suggesting it all to our minds just by one sentence. He was a wonderful hand at suggesting things. ‘There was forty thousand pounds,’ he said, ‘on that ship, and it’s for me to say just where she went down.’ It didn’t need much brains to tumble to that. And he was the leader from the first to the last. He got hold of the Sanderses and their brig; they were brothers, and the brig was the *Pride of Banya*, and he it was bought the diving dress—a secondhand one with a compressed air apparatus instead of pumping. He’d have done the diving too, if it hadn’t made him sick going down. And the salvage people were mucking about with a chart he’d cooked up, as solemn as could be, at Starr Race, a hundred and twenty miles away.
 
 ===Chinese===
-“当时有我，”晒黑的人说，“还有一个叫雅各布斯（Jacobs）的水手，以及‘海洋先驱号’的大副奥尔韦斯（Always）。正是他张罗起了整件事。我现在还记得，我们坐在小艇上的时候，他就用一句话把整个主意灌进了我们脑子里。他可真是个出主意的好手。‘那条船上有四万英镑，’他说，‘而她沉在哪儿，只有我说了算。’这用不着多聪明的脑瓜也能想明白。他从头到尾都是我们的头儿。他搭上了桑德斯兄弟（the Sanderses）和他们的双桅帆船；他们是两兄弟，那艘帆船叫‘班尼亚的骄傲号’（*Pride of Banya*），正是他去买的潜水服——一具二手货，用的是压缩空气装置，不用人在上面泵气。本来该他下去的，要不是他一下水就犯恶心的话。而那些正经打捞的人呢，正一百二十英里外的斯塔尔雷斯（Starr Race），围着一张他精心伪造的海图煞有介事地瞎忙活。
+“当时有我，”晒黑的人说，“还有一个叫雅各布斯（Jacobs）的水手，以及‘海洋先驱号’的大副奥尔韦斯（Always）。正是他张罗起了整件事。我现在还记得，我们坐在小艇上的时候，他就用一句话把整个主意灌进了我们脑子里。他可真是个出主意的好手。‘那条船上有四万英镑，’他说，‘而她沉在哪儿，只有我说了算。’这用不着多聪明的脑瓜也能想明白。他从头到尾都是我们的头儿。他搭上了桑德斯兄弟（the Sanderses）和他们的双桅帆船；他们是两兄弟，那艘帆船叫‘班尼亚的骄傲号’（*Pride of Banya*），正是他去买的潜水服——一具二手货，用的是压缩空气装置，不用人在上面泵气。本来该他下去的，要不是他一下水就犯恶心的话。而那些正经打捞的人呢，正在一百二十英里外的斯塔尔雷斯（Starr Race），围着一张他精心伪造的海图煞有介事地瞎忙活。
 
 ===Original===
 “I can tell you we was a happy lot aboard that brig, jokes and drink and bright hopes all the time. It all seemed so neat and clean and straightforward, and what rough chaps call a ‘cert.’ And we used to speculate how the other blessed lot, the proper salvagers, who’d started two days before us, were getting on, until our sides fairly ached. We all messed together in the Sanderses’ cabin—it was a curious crew, all officers and no men—and there stood the diving-dress waiting its turn. Young Sanders was a humorous sort of chap, and there certainly was something funny in the confounded thing’s great fat head and its stare, and he made us see it too. ‘Jimmy Goggles,’ he used to call it, and talk to it like a Christian. Asked if he was married, and how Mrs. Goggles was, and all the little Goggleses. Fit to make you split. And every blessed day all of us used to drink the health of Jimmy Goggles in rum, and unscrew his eye and pour a glass of rum in him, until, instead of that nasty mackintosheriness, he smelt as nice in his inside as a cask of rum. It was jolly times we had in those days, I can tell you—little suspecting, poor chaps! what was a-coming.
@@ -11179,7 +11154,7 @@ He paused.
 “It was lively times I tell you? Overboard came Always with three spears in him. There was the legs of three or four black chaps kicking about me in the water. I couldn’t see much, but I saw the game was up at a glance, gave my valve a tremendous twist, and went bubbling down again after poor Always, in as awful a state of scare and astonishment as you can well imagine. I passed young Sanders and the nigger going up again and struggling still a bit, and in another moment I was standing in the dim again on the deck of the *Ocean Pioneer*.
 
 ===Chinese===
-“那可真是热闹的时候呢，我告诉你？奥尔韦斯带着三支长矛翻下了水。我四周的水里，有三四个黑人的腿在乱蹬。我看不太清楚，但一眼就明白全完了，我把阀门狠狠一拧，冒着泡又沉下去，追着可怜的奥尔韦斯——那惊骇万状的模样，你尽可以想象。我上升时又与小桑德斯和那个黑人擦肩而过，他们还在挣扎，再过一会儿，我又站在了‘海洋先驱号’昏暗的甲板上。
+“那可真是热闹的时候呢，我告诉你？奥尔韦斯带着三支长矛翻下了水。我四周的水里，有三四个黑人的腿在乱蹬。我看不太清楚，但一眼就明白全完了，我把阀门狠狠一拧，冒着泡又沉下去，追着可怜的奥尔韦斯——那惊骇万状的模样，你尽可以想象。我下沉时又与正往上浮的小桑德斯和那个黑人擦肩而过，他们还在挣扎，再过一会儿，我又站在了‘海洋先驱号’昏暗的甲板上。
 
 ===Original===
 “Gummy, thinks I, here’s a fix! Niggers? At first I couldn’t see anything for it but Stifle below or Stabs above. I didn’t properly understand how much air there was to last me out, but I didn’t feel like standing very much more of it down below. I was hot and frightfully heady, quite apart from the blue funk I was in. We’d never reckoned with these beastly natives, filthy Papuan beasts. It wasn’t any good coming up where I was, but I had to do something. On the spur of the moment, I clambered over the side of the brig and landed among the weeds, and set off through the darkness as fast as I could. I just stopped once and knelt, and twisted back my head in the helmet and had a look up. It was a most extraordinary bright green-blue above, and the two canoes and the boat floating there very small and distant like a kind of twisted H. And it made me feel sick to squint up at it, and think what the pitching and swaying of the three meant.
@@ -11356,7 +11331,7 @@ I pretended I did.
 He repeated “engaged.”
 
 ===Chinese===
-“我是通过一个小伙子认识她的，那小伙子跟她姐姐订了婚。她那阵子在伦敦暂住，跟着一位开火腿牛肉铺子的姑妈。这位姑妈可讲究了——她们全家都是极讲究的人，她娘家那边全是——非要她姐姐跟那小伙子出门不可，条件是她另一个妹妹——也就是*我那位*姑娘——得跟着一块儿去。于是那小伙子就把我拉了进来，算是匀一匀人数。我们常在星期天下午上巴特西公园（Battersea Park）去散步。我戴着高筒礼帽，他也戴着高筒礼帽；姑娘们打扮得——呃——很时髦。巴特西公园里头，能笑话我们的人可不多。她算不上您所谓的美人，可这么好的姑娘，我没遇见过第二个。*我*从一开始就喜欢她，而且——这话虽不该我自己说——她也喜欢我。您懂那种滋味的，我琢磨着？”
+“我是通过一个小伙子认识她的，那小伙子跟她姐姐订了婚。她那阵子在伦敦暂住，跟着一位开火腿牛肉铺子的姑妈。这位姑妈可讲究了——她们全家都是极讲究的人，她娘家那边全是——不肯让她姐姐跟那小伙子单独出门，除非她的妹妹——也就是*我那位*姑娘——跟着一块儿去。于是那小伙子就把我拉了进来，算是匀一匀人数。我们常在星期天下午上巴特西公园（Battersea Park）去散步。我戴着高筒礼帽，他也戴着高筒礼帽；姑娘们打扮得——呃——很时髦。巴特西公园里头，能笑话我们的人可不多。她算不上您所谓的美人，可这么好的姑娘，我没遇见过第二个。*我*从一开始就喜欢她，而且——这话虽不该我自己说——她也喜欢我。您懂那种滋味的，我琢磨着？”
 我假装懂。
 “后来这小伙子娶了她姐姐——他跟我是好朋友——他便非要请我下科尔切斯特去玩，就挨着她住的那一带。我自然被引见给了她家里的人，呃，没多会儿，我俩就订婚了。”
 他把“订婚”二字又重复了一遍。
@@ -11367,7 +11342,7 @@ He repeated “engaged.”
 “ ’Er father was quite a leadin’ man in chapel. You should ha’ seen him Sundays, interruptin’ the minister and givin’ out ’ims. He had gold spectacles, I remember, and used to look over ’em at you while he sang hearty—he was always great on singing ’earty to the Lord—and when *he* got out o’ toon ’arf the people went after ’im—always. ’E was that sort of man. And to walk be’ind ’im in ’is nice black clo’es—‘is ’at was a brimmer—made one regular proud to be engaged to such a father-in-law. And when the summer came I went down there and stopped a fortnight.
 
 ===Chinese===
-“她跟爹娘住在家里，十足是位小姐派头，住一栋带花园的、很漂亮的小房子——是非常非常正经的人家。您几乎可以说他们是有钱人。房子是他们自家的——从建房互助会（Building Society）置办来的，价钱便宜，因为先前往那主儿是个盗窃犯，蹲了大狱——他们还有一小块永久产权的地、几间出租的小屋，还投了些钱——一切都安排得妥妥帖帖：是您所谓又安稳又殷实的那种人家。我跟您说，这一门亲事，我算是攀上了。家具也齐全。嘿！他们家还有一架钢琴。简——她名叫简——星期天就弹，弹得可好听呢。赞美诗集子里头的曲子，几乎没有她*弹不来*的……
+“她跟爹娘住在家里，十足是位小姐派头，住一栋带花园的、很漂亮的小房子——是非常非常正经的人家。您几乎可以说他们是有钱人。房子是他们自家的——从建房互助会（Building Society）置办来的，价钱便宜，因为先前住那儿的主儿是个盗窃犯，蹲了大狱——他们还有一小块永久产权的地、几间出租的小屋，还投了些钱——一切都安排得妥妥帖帖：是您所谓又安稳又殷实的那种人家。我跟您说，这一门亲事，我算是攀上了。家具也齐全。嘿！他们家还有一架钢琴。简——她名叫简——星期天就弹，弹得可好听呢。赞美诗集子里头的曲子，几乎没有她*弹不来*的……
 “有多少个夜晚，我们聚在一块儿唱赞美诗——我和她，还有一家子。
 “她爹是礼拜堂里头的头面人物。您真该瞧瞧他星期天的派头，又是打断牧师，又是宣布赞美诗的。我记得他戴一副金丝眼镜，唱得起劲儿的时候，便从镜片上头看人——他一向最拿手卖力地高唱赞美主——*他*一旦跑了调，会众里头半数人都跟着他一道跑——回回如此。他就是那样一个人。穿着一身体面的黑衣裳走在他身后——他戴的帽子是宽边礼帽——让人跟这样的岳父订了婚，脸上别提多光彩。等到夏天到了，我便下乡到他们那儿，住了两个礼拜。
 
@@ -11865,7 +11840,7 @@ He stopped, and his face was downcast and hidden. Then he looked up at me and we
 “Left whom?” I asked, puzzled.
 
 ===Chinese===
-“你要明白，为了她，我已抛掉了我的种种计划和抱负，抛掉了我一直为之奋斗、一直渴求的一切。在北边那个地方，我原是个举足轻重的人，有势力、有家产、有大名望，可这一切在她身边都显得不值一顾。我同她一起来到这个地方——这座充满阳光与享乐的城——把那些事都抛给崩塌和毁灭，只为至少保全我生命的一丝残余。在我知道她对我有何牵挂之前，在我连想都不敢想她敢——我们敢——之前，我便已爱上她，那时候我整个生命都显得空虚、空洞，是尘土，是灰烬。它*就是*尘土，就是灰烬。夜复一夜，日复一日地漫长白昼，我渴望、我渴求——我的灵魂曾扑打在那禁物之上！
+“你要明白，为了她，我已抛掉了我的种种计划和抱负，抛掉了我一直为之奋斗、一直渴求的一切。在北边那个地方，我原是个举足轻重的人，有势力、有家产、有大名望，可这一切在她身边都显得不值一顾。我同她一起来到这个地方——这座充满阳光与享乐的城——把那些事都抛给崩塌和毁灭，只为至少保全我生命的一丝残余。在我知道她对我有何牵挂之前，在我连想都不敢想她敢——我们敢——之前，我便已爱上她，那时候我整个生命都显得空虚、空洞，是尘土，是灰烬。它*就是*尘土，就是灰烬。夜复一夜，漫长白昼，日复一日，我渴望、我渴求——我的灵魂曾扑打在那禁物之上！
 
 “可这些事，一个人没办法向另一个人原原本本讲清楚。那是一种情绪，一种色调，一种忽明忽暗的光。只在它存在的时候，一切都变了，一切。问题是：我走开了，把他们留在他们的危难中，让他们自己尽力去对付。”
 
@@ -11891,7 +11866,7 @@ He stopped, and his face was downcast and hidden. Then he looked up at me and we
 “Ah!” said the man with the white face; “then perhaps you can tell me—you will know if this was indeed Capri. For in this life I have never been there. Let me describe it. We were in a little room, one of a vast multitude of little rooms, very cool and sunny, hollowed out of the limestone of a sort of cape, very high above the sea. The whole island, you know, was one enormous hotel, complex beyond explaining, and on the other side there were miles of floating hotels, and huge floating stages to which the flying machines came. They called it a Pleasure City. Of course, there was none of that in your time—rather, I should say, *is* none of that *now*. Of course. Now!—yes.
 
 ===Chinese===
-“‘快来看，’她叫道——我现在还听得见她的声音——快来看蒙特索拉罗山（Monte Solaro）上的日出。’
+“‘快来看，’她叫道——我现在还听得见她的声音——‘快来看蒙特索拉罗山（Monte Solaro）上的日出。’
 
 “我记得自己怎样一跃而起，到阳台上与她并肩。她把一只白手搭在我肩上，指着一大片一大片的石灰岩，它们像是忽然被点燃了似的活了过来。我望着。可我先留意到阳光落在她脸上，抚着她两颊和颈项的线条。我怎能向你形容我们眼前的那幅景色呢？我们在卡普里（Capri）——”
 
@@ -12139,7 +12114,7 @@ I interrupted suddenly: “You have been to Capri, of course?”
 “At last it was the sense of her that roused me from my mood. I turned upon her suddenly and challenged her to race down the mountain slopes. ‘No,’ she said, as if I jarred with her gravity, but I was resolved to end that gravity and made her run—no one can be very grey and sad who is out of breath—and when she stumbled I ran with my hand beneath her arm. We ran down past a couple of men, who turned back staring in astonishment at my behaviour—they must have recognised my face. And halfway down the slope came a tumult in the air—clang-clank, clang-clank—and we stopped, and presently over the hill-crest those war things came flying one behind the other.”
 
 ===Chinese===
-“只是我不想走；我的意愿整个朝着相反的方向。我刚刚才卸下责任这副重担：我刚刚做了个逃兵，所以对于我*应当*做什么那种白天里一清二楚的事，根本丝毫打动不了我的意志。我的意志是活，是采集快乐，是让我亲爱的女士幸福。可这一桩被疏忽的庞大责任的感觉，虽然拉不动我，却能使我沉默、使我心不在焉；它从我度过的日子里夺去一半光彩，又在夜里寂静中搅起我阴暗的沉思。我站在那里望着格雷沙姆的飞机来回掠过——那些兆头坏到无以复加的鸟儿——她站在我身边望着我，看出了我的烦恼，却看不看得清楚——她的眼睛诘问着我的脸，她的神情带着困惑的阴影。她脸色发灰，因为日色正从天上褪去。她留着我，并非她的过错。她曾叫我离她而去，又曾在夜里含泪叫我走。
+“只是我不想走；我的意愿整个朝着相反的方向。我刚刚才卸下责任这副重担：我刚刚做了个逃兵，所以对于我*应当*做什么那种白天里一清二楚的事，根本丝毫打动不了我的意志。我的意志是活，是采集快乐，是让我亲爱的女士幸福。可这一桩被疏忽的庞大责任的感觉，虽然拉不动我，却能使我沉默、使我心不在焉；它从我度过的日子里夺去一半光彩，又在夜里寂静中搅起我阴暗的沉思。我站在那里望着格雷沙姆的飞机来回掠过——那些兆头坏到无以复加的鸟儿——她站在我身边望着我，看出了我的烦恼，却看不大清楚——她的眼睛诘问着我的脸，她的神情带着困惑的阴影。她脸色发灰，因为日色正从天上褪去。她留着我，并非她的过错。她曾叫我离她而去，又曾在夜里含泪叫我走。
 
 “到最后，正是对她这份觉知把我从沉思里唤了出来。我突然转向她，邀她比赛往山坡下跑。‘不，’她说，仿佛我搅扰了她的庄重，可我决意要了结那份庄重，逼她跑——一个人喘不过气来时，是没法子又灰又悲的——她绊了一跤，我便把手托在她臂下跟着她跑。我们从两个男人身边跑下去，他们回过头来，对我这副举止惊愕地盯着——他们一定是认出了我的脸。下到半坡，空中忽然起了一阵响动——叮叮当当，叮叮当当——我们停下，不久那些战争怪物便一前一后地从山脊那边飞过来。”
 
@@ -12203,7 +12178,7 @@ He sighed.
 
 “那是我最后的机会。
 
-“我们进了城，那时天空已满布星辰，于是我们走出去，在高高的露台上踱来踱去——而她劝我回去。
+“直到天空满布星辰我们才进城，于是我们走出去，在高高的露台上踱来踱去——而她劝我回去。
 
 “‘我最亲爱的，’她说，那张甜美的脸仰起来望着我，‘这是死。你现在过的这种生活是死。回到他们那里去，回到你的责任去——’
 
@@ -12299,7 +12274,7 @@ He was silent for so long that it dawned upon me that there was a danger of losi
 
 他沉默了那么久，我才意识到有可能丢掉故事的下半截。可他又用那种半问着自己的口吻说下去。
 
-“除了逃，还能做什么？我本没想到战争会蔓延到卡普里——我曾仿佛把卡普里看作这一切之外的一个所在，是这一切的反衬；可两夜之后，整座岛上都在呐喊咆哮，几乎每个女人、隔一个就是的男人，都戴着徽章——格雷沙姆的徽章——除了那支叮叮当当一遍又一遍的战歌之外，再没有别的音乐；到处有人入伍，舞厅里在操练。整座岛被流言搅得天旋地转；一遍又一遍地说，仗已经打起来了。我没料到这个。享乐的生活我见识得太少，竟没有把这群业余分子的狂暴估计在内。至于我，我和这事毫不相干。我像本可以阻止火药库被点燃的人，可时机已过。我什么人都不是；一个戴着徽章、最最自大的小青年，都比我管用。人群挤我们、冲着我们耳朵叫嚷；那首可咒的歌震得我们耳朵发聋；一个女人因为我女士没戴徽章冲她尖叫；我们两个便又回到自己的住处，被人冲撞过、羞辱过——我女士苍白、沉默，我则气得发抖。我气得那样厉害，要是在她眼里找到一丁点责备的神色，我都能跟她吵起来。
+“除了逃，还能做什么？我本没想到战争会蔓延到卡普里——我曾仿佛把卡普里看作这一切之外的一个所在，是这一切的反衬；可两夜之后，整座岛上都在呐喊咆哮，几乎每个女人、每隔一个男人，都戴着徽章——格雷沙姆的徽章——除了那支叮叮当当一遍又一遍的战歌之外，再没有别的音乐；到处有人入伍，舞厅里在操练。整座岛被流言搅得天旋地转；一遍又一遍地说，仗已经打起来了。我没料到这个。享乐的生活我见识得太少，竟没有把这群业余分子的狂暴估计在内。至于我，我和这事毫不相干。我像本可以阻止火药库被点燃的人，可时机已过。我什么人都不是；一个戴着徽章、最最自大的小青年，都比我管用。人群挤我们、冲着我们耳朵叫嚷；那首可咒的歌震得我们耳朵发聋；一个女人因为我的女士没戴徽章冲她尖叫；我们两个便又回到自己的住处，被人冲撞过、羞辱过——我的女士苍白、沉默，我则气得发抖。我气得那样厉害，要是在她眼里找到一丁点责备的神色，我都能跟她吵起来。
 
 “我那一身的气派全都离我而去。我在我们那间岩石小屋里踱来踱去，外面是渐暗的大海，南边有一道火光，亮起来又过去，再亮起来。
 
@@ -12395,7 +12370,7 @@ For the first time he became animated. A faint flush crept into his cheek. He ra
 
 “一场梦！它怎能是一场梦，当它把一个活生生的人浸透在无从平息的悲伤里，当它使我曾为之活着、曾珍视的一切都变得毫无价值、毫无意义？
 
-“直到她被杀死的那一刹那，我都还相信我们有机会逃走，”他说，“整整一个夜晚和上午，我们从卡普里渡海到萨莱诺（Salerno），一路上都在谈着逃亡。我们满怀希望，这希望一直伴我们到最后——对我们将来一起要过的生活的希望，那生活要远远离开这一切，离开那场战争与挣扎，离开那些疯狂而空洞的激情，离开这世上空洞而武断的‘你当’与‘你不可当’。我们意气风发，仿佛我们的追求是桩神圣的事，仿佛彼此相爱是一种使命……
+“直到她被杀死的那一刹那，我都还相信我们有机会逃走，”他说，“整整一个夜晚和上午，我们从卡普里渡海到萨莱诺（Salerno），一路上都在谈着逃亡。我们满怀希望，这希望一直伴我们到最后——对我们将来一起要过的生活的希望，那生活要远远离开这一切，离开那场战争与挣扎，离开那些疯狂而空洞的激情，离开这世上空洞而武断的‘你当’与‘你不可’。我们意气风发，仿佛我们的追求是桩神圣的事，仿佛彼此相爱是一种使命……
 
 ===Original===
 “Even when from our boat we saw the fair face of that great rock Capri—already scarred and gashed by the gun emplacements and hiding-places that were to make it a fastness—we reckoned nothing of the imminent slaughter, though the fury of preparation hung about in puffs and clouds of dust at a hundred points amidst the grey; but, indeed, I made a text of that and talked. There, you know, was the rock, still beautiful for all its scars, with its countless windows and arches and ways, tier upon tier, for a thousand feet, a vast carving of grey, broken by vine-clad terraces, and lemon and orange groves, and masses of agave and prickly pear, and puffs of almond blossom. And out under the archway that is built over the Piccola Marina other boats were coming; and as we came round the cape and within sight of the mainland, another little string of boats came into view, driving before the wind towards the southwest. In a little while a multitude had come out, the remoter just little specks of ultramarine in the shadow of the eastward cliff.
@@ -12427,9 +12402,9 @@ For the first time he became animated. A faint flush crept into his cheek. He ra
 “But all these things do not matter now, these nights of flight and pain… We were in an open place near those great temples at Paestum, at last, on a blank stony place dotted with spiky bushes, empty and desolate and so flat that a grove of eucalyptus far away showed to the feet of its stems. How I can see it! My lady was sitting down under a bush resting a little, for she was very weak and weary, and I was standing up watching to see if I could tell the distance of the firing that came and went. They were still, you know, fighting far from each other, with these terrible new weapons that had never before been used: guns that would carry beyond sight, and aeroplanes that would do—What *they* would do no man could foretell.
 
 ===Chinese===
-“那以后的每一天、每一个梦，我们仍意气风发，仍寻找那个可以让我们生活和相爱的避难所。疲惫已经压上我们，痛苦和种种折磨也是。虽然我们一身尘土、被辛苦跋涉弄得污渍斑斑，半饥半饱，又为所见死者和四散农民的景象所惊扰——因为很快一阵战斗便扫上半岛——这些事情虽盘踞我们心头，却只让我们逃走的决心更深。噢，她可真勇敢、真有耐性！她从未经历过艰难和风霜，却为自己——也为我——鼓起勇气。我们走来走去，寻找一条出路，穿过一片全被集结的战争人马所征用、所洗劫的乡野。我们一直步行。起初还有别的逃难者，但我们不与他们混杂。有的向北逃，有的被卷入大路上那股农民的洪流；许多投身到士兵手里，被送往北方。许多男人被强征入伍。可我们远离这些事；我们没带钱去贿赂一条北上的路，我又怕我的女士落到这些被强征的人群手里。我们在萨莱诺登岸，从卡瓦（Cava）被赶回，想翻过阿尔布尔诺山（Mount Alburno）的一条山口朝塔兰托（Taranto）走，可因为断粮又被打回来，于是我们下到帕埃斯图姆（Paestum）那片沼泽之间——那些巨大的神庙便孤零零立在那儿。我模模糊糊地想，从帕埃斯图姆也许能找到一条船什么的，再次下海。正是在那儿，那场战斗追上了我们。
+“那以后的每一天、每一个梦，我们仍意气风发，仍寻找那个可以让我们生活和相爱的避难所。疲惫已经压上我们，痛苦和种种折磨也是。虽然我们一身尘土、被辛苦跋涉弄得污渍斑斑，半饥半饱，又为所见死者和四散农民的景象所惊扰——因为很快一阵战斗便扫上半岛——这些事情虽盘踞我们心头，却只让我们逃走的决心更深。噢，她可真勇敢、真有耐性！她从未经历过艰难和风霜，却为自己——也为我——鼓起勇气。我们走来走去，寻找一条出路，穿过一片全被集结的战争人马所征用、所洗劫的乡野。我们一直步行。起初还有别的逃难者，但我们不与他们混杂。有的向北逃，有的被卷入大路上那股农民的洪流；许多人投身到士兵手里，被送往北方。许多男人被强征入伍。可我们远离这些事；我们没带钱去贿赂一条北上的路，我又怕我的女士落到这些被强征的人群手里。我们在萨莱诺登岸，从卡瓦（Cava）被赶回，想翻过阿尔布尔诺山（Mount Alburno）的一条山口朝塔兰托（Taranto）走，可因为断粮又被打回来，于是我们下到帕埃斯图姆（Paestum）那片沼泽之间——那些巨大的神庙便孤零零立在那儿。我模模糊糊地想，从帕埃斯图姆也许能找到一条船什么的，再次下海。正是在那儿，那场战斗追上了我们。
 
-“一种灵魂的盲目攫住了我。我明明看得出我们正在被围拢；那场巨人的战争撒下的天罗地网已经把我们网住。好几次我们见过从北边下来的队伍来来去去，又曾在远处山间撞见他们——在为弹药修路、在准备架炮。有一次我们以为他们朝我们开了炮，把我们当成了奸细——无论如何，有一发炮弹从我们头顶颤着掠过。有好几个场合我们躲在树林里，躲避盘旋的飞机。
+“一种灵魂的盲目攫住了我。我明明看得出我们正在被围拢；那场巨人的战争撒下的天罗地网已经把我们网住。好几次我们见过从北边下来的队伍来来去去，又曾在远处山间撞见他们——在为弹药修路、在准备架炮。有一次我们以为他们朝我们开了炮，把我们当成了奸细——无论如何，有一发炮弹从我们头顶颤着掠过。有好几次我们躲在树林里，躲避盘旋的飞机。
 
 “可这些事现在都不重要了，这些逃亡和痛苦的夜晚……我们终于到了帕埃斯图姆那些大神庙附近的一片空地，一片光秃多石的平地，东一簇西一簇地长着尖刺的灌木，空旷、荒凉，平坦到远处一片桉树林连树干的根部都看得见。我多么看得清这一切！我的女士在一丛灌木下坐着休息一下，因为她非常虚弱、非常疲惫，我站着，看能否判断出那一阵阵来去的炮火有多远。它们，你知道，还在远远地相互对打，用的是这些从未用过的可怕新武器：能打到视线之外的炮，以及会做出——*它们*会做出什么，没人能预见的飞机。
 
@@ -12525,7 +12500,7 @@ He stopped, and there was a long silence.
 ===Chinese===
 “我见过那些神庙，”我猝然道，确实，他把那些静悄悄、阳光普照、由风化的砂岩柱廊构成的画面，极为鲜活地呈到了我眼前。
 
-“是那座褐色的，那座大的褐色神庙。我在一根倒塌的柱子上坐下，把她抱在怀里……最初的胡言乱语过去之后，她沉默了。又过了一会儿，蜥蜴们出来，又四处跑了起来，仿佛没有什么不寻常的事正在进行，仿佛什么都没有改变……那里静极了，太阳高高的，影子一动不动；连柱顶胡须般的杂草的影子都不动——尽管天空中到处是轰隆轰隆的声响。
+“是那座褐色的，那座大的褐色神庙。我在一根倒塌的柱子上坐下，把她抱在怀里……最初的胡言乱语过去之后，我沉默了。又过了一会儿，蜥蜴们出来，又四处跑了起来，仿佛没有什么不寻常的事正在进行，仿佛什么都没有改变……那里静极了，太阳高高的，影子一动不动；连柱顶檐部上杂草的影子都不动——尽管天空中到处是轰隆轰隆的声响。
 
 “我似乎记得飞机是从南边飞来的，那场战斗则朝西边远去了。有一架飞机被击中，翻了过来，落了下来。我记得那件事——虽然我对它没有丝毫兴趣。它似乎无甚意义。它像一只受伤的海鸥，你知道——在水里扑腾了一会儿。我能顺着神庙的过道望见它——碧蓝水面上的一个黑色物件。
 
@@ -12763,7 +12738,7 @@ As everyone knows, or at least as all intelligent people know, the special depar
 “Or in fencing,” I echoed.
 
 ===Chinese===
-"他就可以给药让他那位私人秘书。"我说。
+"他就可以给他的私人秘书服药。"我说。
 
 "便赚到——翻倍的时间。再想想，比方说，你要赶完一本书。"
 
@@ -13041,7 +13016,7 @@ And out by the window we went.
 Assuredly of all the strange experiences that I have ever had, or imagined, or read of other people having or imagining, that little raid I made with Gibberne on the Folkestone Leas, under the influence of the New Accelerator, was the strangest and maddest of all. We went out by his gate into the road, and there we made a minute examination of the statuesque passing traffic. The tops of the wheels and some of the legs of the horses of this charabanc, the end of the whiplash and the lower jaw of the conductor﻿—who was just beginning to yawn﻿—were perceptibly in motion, but all the rest of the lumbering conveyance seemed still. And quite noiseless except for a faint rattling that came from one man’s throat. And as parts of this frozen edifice there were a driver, you know, and a conductor, and eleven people! The effect as we walked about the thing began by being madly queer and ended by being﻿—disagreeable. There they were, people like ourselves and yet not like ourselves, frozen in careless attitudes, caught in mid-gesture. A girl and a man smiled at one another, a leering smile that threatened to last forevermore; a woman in a floppy capelline rested her arm on the rail and stared at Gibberne’s house with the unwinking stare of eternity; a man stroked his moustache like a figure of wax, and another stretched a tiresome stiff hand with extended fingers towards his loosened hat. We stared at them, we laughed at them, we made faces at them, and then a sort of disgust of them came upon us, and we turned away and walked round in front of the cyclist towards the Leas.
 
 ===Chinese===
-"天知道！"他答道，"我上回服了它，便上床睡过去了。我跟你讲，我当时可吓坏了。我想，那回大约维持了几分钟——可感觉像过了好几个钟头。不过过上一阵，它便会相当突然地慢下来，我相信。
+"天知道！"他答道，"我上回服了它，便上床睡过去了。我跟你讲，我当时可吓坏了。我想，那回大约维持了几分钟——可感觉像过了好几个钟头。不过过上一阵，它便会相当突然地慢下来，我相信。"
 
 我颇有些得意地注意到，我并不觉得害怕——想必是因为有我们两个人。"我们何不出去走走？"我问。
 
@@ -13141,7 +13116,7 @@ That was the saving of us. Unless it was for one corpulent old gentleman in a ba
 ===Chinese===
 整个世界又重新活了过来，跑得跟我们一样快——或者说，我们不再比世间其余的一切更快了。就像火车进站时减速那样。一切都好像打了一两秒的旋，我有一种一闪而过的恶心感，仅此而已。至于那只小狗——当吉伯恩手臂的力道耗尽，它似乎在空中悬了片刻，随即以飞快的加速度落下，正正穿过一位女士的阳伞！
 
-正是这一下救了我们。除了一位坐在轮椅里的胖老先生——他瞧见我们确实吃了一惊，过后又不时用一种满腹狐疑的目光打量我们，最后，我相信他还就我们的事对他的看护嘟囔了些什么——除此之外，我怕没有第二个人留意到我们这一群人之间突然冒出来的我们俩。扑通！我们准是突然现身的。我们身上的烟气几乎立刻就停了，尽管我身下的草地还是烫得叫人难受。所有人的注意力——就连那个游乐协会乐队也包括在内，这一次，是有史以来唯一一次，它走了调——都被一桩奇事攫住了，还有这件事引出的更加匪夷所思的一片尖叫与骚动：一只受人宠爱、营养过剩、安安静静地睡在奏乐台东边的哈巴狗，竟忽然之间从天而降，穿过奏乐台西边一位女士的阳伞——还因为穿越空气的速度太快而略带焦糊。况且如今这等荒唐年月，人人都变着法儿要让自己尽量通灵、尽量犯傻、尽量迷信！人们站起来，你踩着我我踩着你，椅子被掀翻，利斯的警察撒腿就跑。这件事末了是怎么收场的，我不得而知——我们当时正急于脱身，又想躲开轮椅里那位老先生的目光，顾不上去细细打听。等到我们身上的热气退得差不多，从眩晕、恶心和神志的混乱中缓过劲来，我们便站起身，绕开人群，沿着大都会酒店（Metropole）下方的路，朝吉伯恩家方向折了回去。可在一片喧嚣之中，我十分清楚地听见那位原本坐在被砸穿阳伞的女士身旁的先生，正气急败坏地对一位帽子上写着"稽查"二字的看椅人发狠话："这狗不是你扔的，"他说，"那又是谁扔的？"
+正是这一下救了我们。除了一位坐在轮椅里的胖老先生——他瞧见我们确实吃了一惊，过后又不时用一种满腹狐疑的目光打量我们，最后，我相信他还就我们的事对他的看护嘟囔了些什么——除此之外，我怕没有第二个人留意到人群中突然冒出来的我们俩。扑通！我们准是突然现身的。我们身上的烟气几乎立刻就停了，尽管我身下的草地还是烫得叫人难受。所有人的注意力——就连那个游乐协会乐队也包括在内，这一次，是有史以来唯一一次，它走了调——都被一桩奇事攫住了，还有这件事引出的更加匪夷所思的一片尖叫与骚动：一只受人宠爱、营养过剩、安安静静地睡在奏乐台东边的哈巴狗，竟忽然之间从天而降，穿过奏乐台西边一位女士的阳伞——还因为穿越空气的速度太快而略带焦糊。况且如今这等荒唐年月，人人都变着法儿要让自己尽量通灵、尽量犯傻、尽量迷信！人们站起来，你踩着我我踩着你，椅子被掀翻，利斯的警察撒腿就跑。这件事末了是怎么收场的，我不得而知——我们当时正急于脱身，又想躲开轮椅里那位老先生的目光，顾不上去细细打听。等到我们身上的热气退得差不多，从眩晕、恶心和神志的混乱中缓过劲来，我们便站起身，绕开人群，沿着大都会酒店（Metropole）下方的路，朝吉伯恩家方向折了回去。可在一片喧嚣之中，我十分清楚地听见那位原本坐在被砸穿阳伞的女士身旁的先生，正气急败坏地对一位帽子上写着"稽查"二字的看椅人发狠话："这狗不是你扔的，"他说，"那又是谁扔的？"
 
 ===Original===
 The sudden return of movement and familiar noises, and our natural anxiety about ourselves (our clothes were still dreadfully hot, and the fronts of the thighs of Gibberne’s white trousers were scorched a drabbish brown), prevented the minute observations I should have liked to make on all these things. Indeed, I really made no observations of any scientific value on that return. The bee, of course, had gone. I looked for that cyclist, but he was already out of sight as we came into the Upper Sandgate Road or hidden from us by traffic; the charabanc, however, with its people now all alive and stirring, was clattering along at a spanking pace almost abreast of the nearer church.
@@ -13177,7 +13152,7 @@ The first authentic trace of Filmer on the page of history is a document in whic
 ===Chinese===
 说到底，征服飞行是千千万万人共同的事业——这个人提出一个设想，那个人做了一次实验，直到最后，只需一次强有力的智慧努力，便可大功告成。然而公众那种不讲情面的偏颇判断，却要从这千千万万人中独独挑出一个人、而且是一个从未飞上过天的人，奉为发现者，正如他们曾把瓦特（Watt）奉为蒸汽的发现者，把史蒂文森（Stephenson）奉为蒸汽机的发明者一样。诚然，在所有被尊崇的名字里，没有一个像可怜的菲尔默（Filmer）那样，所受的尊崇如此荒诞、又如此悲惨——这个怯懦而富有智识的生灵，解开了世世代代以来令世人困惑、乃至略带恐惧的那个难题；这个按下了那枚按钮的人，从此改变了和平与战争，几乎改变了人类生活与幸福的一切境况。科学家的渺小与其科学的伟大之间的反差，这一再令人惊叹的现象，从未有过如此惊人的例证。关于菲尔默的许多事情，如今是、将来也必定依然是晦暗不明的——菲尔默这样的人引不来鲍斯韦尔（Boswell）为之立传——但基本事实和结局却是足够清楚的，还有书信、笔记和零星的提及，可以把全貌拼凑起来。把这一件与那一件拼合在一起，所能复原的关于菲尔默生死的故事，便是如下这一篇。
 
-菲尔默在历史篇章上留下的第一道确凿痕迹，是一份申请书——他以此请求获准成为南肯辛顿（South Kensington）政府实验室物理学科的付费生。他在文中自称是多佛（Dover）一位"军用靴匠"（用俗话来说就是"修鞋匠"）的儿子，并开列了各项考试证明，表明自己在化学和数学方面造诣颇高。他带着几分有失体面的口气，力图以自陈贫寒、境遇不利来为自己的这些才学增色，又把实验室写作他雄心的"牢狱"（gaol）——这一笔误，倒恰好印证了他自称一心潜心于精密科学的说法。这份文件上有批注，表明菲尔默获准得到了这个令人垂青的机会；但直到不久以前，他在这一政府机构里究竟有何成就，却找不到任何痕迹。
+菲尔默在历史篇章上留下的第一道确凿痕迹，是一份申请书——他以此请求获准成为南肯辛顿（South Kensington）政府实验室物理学科领津贴的公费生。他在文中自称是多佛（Dover）一位"军用靴匠"（用俗话来说就是"修鞋匠"）的儿子，并开列了各项考试证明，表明自己在化学和数学方面造诣颇高。他带着几分有失体面的口气，力图以自陈贫寒、境遇不利来为自己的这些才学增色，又把实验室写作他雄心的"牢狱"（gaol）——这一笔误，倒恰好印证了他自称一心潜心于精密科学的说法。这份文件上有批注，表明菲尔默获准得到了这个令人垂青的机会；但直到不久以前，他在这一政府机构里究竟有何成就，却找不到任何痕迹。
 
 ===Original===
 It has now, however, been shown that in spite of his professed zeal for research, Filmer, before he had held this scholarship a year, was tempted, by the possibility of a small increase in his immediate income, to abandon it in order to become one of the ninepence-an-hour computers employed by a well-known Professor in his vicarious conduct of those extensive researches of his in solar physics—researches which are still a matter of perplexity to astronomers. Afterwards, for the space of seven years, save for the pass lists of the London University, in which he is seen to climb slowly to a double first class B. Sc., in mathematics and chemistry, there is no evidence of how Filmer passed his life. No one knows how or where he lived, though it seems highly probable that he continued to support himself by teaching while he prosecuted the studies necessary for this distinction. And then, oddly enough, one finds him mentioned in the correspondence of Arthur Hicks, the poet.
@@ -13385,7 +13360,7 @@ It came to Filmer that he was the most isolated person in the world.
 
 "一种怪怪的感觉。"菲尔默想继续往前走，可班赫斯特纹丝不动。"我也说不清。也许一会儿就好了。要是不好的话——也许……麦克安德鲁——"
 
-你"不大*舒服*"？班赫斯特说着，盯着他苍白的脸。
+"你不大*舒服*？"班赫斯特说着，盯着他苍白的脸。
 
 "亲爱的！"班赫斯特夫人赶上他们时，他喊道，"菲尔默说他不大*舒服*。"
 
@@ -13561,7 +13536,7 @@ I reverted presently to the topic.
 ===Chinese===
 "那家铺子里有个人，"医生说，"去过仙境（Fairyland）。"
 
-"胡说！"我说，一面回头朝那铺子望去。那是再寻常不过的乡村杂货铺——门脸上挂着邮局和电报线的招牌，外头摆着锌锅和刷子，橱窗里陈列着靴子、衬衣料子和肉罐头。"给我讲讲吧，"我停了停，说道。
+"胡说！"我说，一面回头朝那铺子望去。那是再寻常不过的乡村杂货铺兼邮局，门楣上牵着电报线，外头摆着锌锅和刷子，橱窗里陈列着靴子、衬衣料子和肉罐头。"给我讲讲吧，"我停了停，说道。
 
 "我可说不清，"医生说，"他就是个普普通通的愣小子——名叫斯克默斯代尔（Skelmersdale）。可这一带的人个个都信，信得就跟《圣经》一样真。"
 
@@ -13659,7 +13634,7 @@ Their air in dealing with this marvel was ostensibly critical and sceptical, but
 The unanimity of vague belief that surrounded me was rather impressive; I felt there must surely be *something* at the root of so much conviction, and the already pretty keen curiosity I felt about the real facts of the case was distinctly whetted. If these real facts were to be got from anyone, they were to be got from Skelmersdale himself; and I set myself, therefore, still more assiduously to efface the first bad impression I had made and win his confidence to the pitch of voluntary speech. In that endeavour I had a social advantage. Being a person of affability and no apparent employment, and wearing tweeds and knickerbockers, I was naturally classed as an artist in Bignor, and in the remarkable code of social precedence prevalent in Bignor an artist ranks considerably higher than a grocer's assistant. Skelmersdale, like too many of his class, is something of a snob; he had told me to "shut it," only under sudden, excessive provocation, and with, I am certain, a subsequent repentance; he was, I knew, quite glad to be seen walking about the village with me. In due course, he accepted the proposal of a pipe and whisky in my rooms readily enough, and there, scenting by some happy instinct that there was trouble of the heart in this, and knowing that confidences beget confidences, I plied him with much of interest and suggestion from my real and fictitious past. And it was after the third whisky of the third visit of that sort, if I remember rightly, that apropos of some artless expansion of a little affair that had touched and left me in my teens, that he did at last, of his own free will and motion, break the ice. "It was like that with me," he said, "over there at Aldington. It's just that that's so rum. First I didn't care a bit and it was all her, and afterwards, when it was too late, it was, in a manner of speaking, all me."
 
 ===Chinese===
-这种不约而同的、朦胧的笃信包围着我，倒颇有几分慑人；我觉得，这么多人都这么信，背后总该*有*点什么由头才是；而我本就相当热切的好奇心，于是被实实在在地撩拨了起来。这些真情实况倘若能从谁口中套出来，那便只能从斯克默斯代尔本人嘴里；于是我越发卖力地要抹去头一回给他留下的坏印象，博取他的信任，直到他肯主动开口。在这一层上，我有着一层身份上的便宜。我这人待人和气，又看不出有什么营生，加上一身花呢衣裳和灯笼裤，在比格诺人眼里自然被归为"艺术家"一类；而比格诺那套奇特的社会等级规矩里，艺术家的地位要比杂货铺伙计高出好大一截。斯克默斯代尔——像他这行人里太多的人一样——颇有几分势利；他那回叫我"闭嘴"，不过是一时过分的激愤所致，我敢肯定，事后他是懊悔了的。而且我知道，他颇以能被人瞧见同我在村子里一道走动为荣。到后来，他颇为爽快地接受了我请他去我屋里抽烟喝酒的邀请。在他屋里，我凭着某种恰到好处的直觉，嗅出这桩事里头藏着一段伤心的情史，又深知人若肯吐露心事，便能引出对方的心事，便一个劲儿地把自己真实经历和凭空编造的种种往事，凡是有意思、能启发的，都讲给他听。如果我没记错的话，正是在那样来往了三回、喝到第三杯威士忌的时候，因着我天真地袒露了一段少年时曾触动过我又过去了的小情事，他终于自己开了口，道出了那桩秘辛。"我那回在奥尔丁顿，也是这样，"他说，"偏偏这一点才叫人觉得古怪。起初我一点儿都不上心，全由得她一头热；后来呢，等来不及了，可以这么说吧，反倒全成了我这一头。"
+这种不约而同的、朦胧的笃信包围着我，倒颇有几分慑人；我觉得，这么多人都这么信，背后总该*有*点什么由头才是；而我本就相当热切的好奇心，于是被实实在在地撩拨了起来。这些真情实况倘若能从谁口中套出来，那便只能从斯克默斯代尔本人嘴里；于是我越发卖力地要抹去头一回给他留下的坏印象，博取他的信任，直到他肯主动开口。在这一层上，我有着一层身份上的便宜。我这人待人和气，又看不出有什么营生，加上一身花呢衣裳和灯笼裤，在比格诺人眼里自然被归为"艺术家"一类；而比格诺那套奇特的社会等级规矩里，艺术家的地位要比杂货铺伙计高出好大一截。斯克默斯代尔——像他这行人里太多的人一样——颇有几分势利；他那回叫我"闭嘴"，不过是一时过分的激愤所致，我敢肯定，事后他是懊悔了的。而且我知道，他颇以能被人瞧见同我在村子里一道走动为荣。到后来，他颇为爽快地接受了我请他去我屋里抽烟喝酒的邀请。在我屋里，我凭着某种恰到好处的直觉，嗅出这桩事里头藏着一段伤心的情史，又深知人若肯吐露心事，便能引出对方的心事，便一个劲儿地把自己真实经历和凭空编造的种种往事，凡是有意思、能启发的，都讲给他听。如果我没记错的话，正是在那样来往了三回、喝到第三杯威士忌的时候，因着我天真地袒露了一段少年时曾触动过我又过去了的小情事，他终于自己开了口，道出了那桩秘辛。"我那回在奥尔丁顿，也是这样，"他说，"偏偏这一点才叫人觉得古怪。起初我一点儿都不上心，全由得她一头热；后来呢，等来不及了，可以这么说吧，反倒全成了我这一头。"
 
 ===Original===
 He was certainly confoundedly allusive at first, and my eagerness to clear him up with a few precise questions was only equalled and controlled by my anxiety not to get to this sort of thing too soon. But in another meeting or so the basis of confidence was complete; and from first to last I think I got most of the items and aspects—indeed, I got quite a number of times over almost everything that Mr. Skelmersdale, with his very limited powers of narration, will ever be able to tell. And so I come to the story of his adventure, and I piece it all together again. Whether it really happened, whether he imagined it or dreamt it, or fell upon it in some strange hallucinatory trance, I do not profess to say. But that he invented it I will not for one moment entertain. The man simply and honestly believes the thing happened as he says it happened; he is transparently incapable of any lie so elaborate and sustained, and in the belief of the simple, yet often keenly penetrating, rustic minds about him I find a very strong confirmation of his sincerity. He believes—and nobody can produce any positive fact to falsify his belief. As for me, with this much of endorsement, I transmit his story—I am a little old now to justify or explain.
@@ -13671,7 +13646,7 @@ He was certainly confoundedly allusive at first, and my eagerness to clear him u
 He says he went to sleep on Aldington Knoll about ten o'clock one night—it was quite possibly Midsummer night, though he has never thought of the date, and he cannot be sure within a week or so—and it was a fine night and windless, with a rising moon. I have been at the pains to visit this Knoll thrice since his story grew up under my persuasions, and once I went there in the twilight summer moonrise on what was, perhaps, a similar night to that of his adventure. Jupiter was great and splendid above the moon, and in the north and northwest the sky was green and vividly bright over the sunken sun. The Knoll stands out bare and bleak under the sky, but surrounded at a little distance by dark thickets, and as I went up towards it there was a mighty starting and scampering of ghostly or quite invisible rabbits. Just over the crown of the Knoll, but nowhere else, was a multitudinous thin trumpeting of midges. The Knoll is, I believe, an artificial mound, the tumulus of some great prehistoric chieftain, and surely no man ever chose a more spacious prospect for a sepulchre. Eastward one sees along the hills to Hythe, and thence across the Channel to where, thirty miles and more perhaps, away, the great white lights by Gris Nez and Boulogne wink and pass and shine. Westward lies the whole tumbled valley of the Weald, visible as far as Hindhead and Leith Hill, and the valley of the Stour opens the Downs in the north to interminable hills beyond Wye. All Romney Marsh lies southward at one's feet, Dymchurch and Romney and Lydd, Hastings and its hill are in the middle distance, and the hills multiply vaguely far beyond where Eastbourne rolls up to Beachy Head.
 
 ===Chinese===
-他说，一天夜里十来点钟，他在奥尔丁顿丘上睡着了——那夜颇有可能便是仲夏夜，虽说他也从未想过是什么日子，前后一星期的误差总是有的——那晚天朗气清，无风，一轮新月正在升起。自从他的故事在我的盘问下渐渐成形之后，我不辞辛劳，亲自去过那座丘三回，其中有一回是在夏日朦胧的月色中登上去的，那也许正是一个与他遇险那夜差不多的夜晚。木星（Jupiter）硕大辉煌，悬于月亮之上；正北与西北方向，天幕一片碧绿，在沉落的太阳上方明艳夺目。那座丘在苍穹之下光秃秃、孤零零地矗着，稍远处却被一片黑黢黢的灌木林围着；我朝它走去的时候，只听得一阵噼里啪啦的动静，是那些鬼魅般、或根本瞧不见踪影的兔子四散奔逃。唯独丘顶正上方——别处都没有——有成群结队的小蠓虫，发出细细的、一片嗡鸣。我相信，这座丘是人工堆成的土墩，是某位史前大首领的坟冢，而选址做坟茔的人，怕是再没有谁挑得过如此开阔的一派远景了。朝东望去，目光沿着群山一直可以望到海斯（Hythe），再从那儿越过海峡，望向三十多英里开外——格里斯内兹（Gris Nez）和布洛涅（Boulogne）那边几盏巨大的白光，一明一灭、一闪一烁地亮着。朝西，整个起伏不平的威尔德（the Weald）谷地尽收眼底，一直可以看到欣德黑德（Hindhead）和莱斯山（Leith Hill）；斯托尔河（the Stour）的河谷在北面劈开唐斯丘陵（the Downs），延展到怀伊（Wye）以外那连绵无尽的山峦。整个罗姆尼沼泽（Romney Marsh）在南面脚下铺展开来——迪姆彻奇（Dymchurch）、罗姆尼（Romney）和利德（Lydd），中景处是黑斯廷斯（Hastings）和黑斯廷斯所在的那座山；而远在伊斯特本（Eastbourne）向比奇角（Beachy Head）隆起之处以外，山峦层层叠叠、影影绰绰地蔓延开去。
+他说，一天夜里十来点钟，他在奥尔丁顿丘上睡着了——那夜颇有可能便是仲夏夜，虽说他也从未想过是什么日子，前后一星期的误差总是有的——那晚天朗气清，无风，一轮新月正在升起。自从他的故事在我的盘问下渐渐成形之后，我不辞辛劳，亲自去过那座丘三回，其中有一回是在夏日朦胧的月色中登上去的，那也许正是一个与他遇险那夜差不多的夜晚。木星（Jupiter）硕大辉煌，悬于月亮之上；正北与西北方向，天幕一片碧绿，在沉落的太阳上方明艳夺目。那座丘在苍穹之下光秃秃、孤零零地矗着，稍远处却被一片黑黢黢的灌木林围着；我朝它走去的时候，只听得一阵噼里啪啦的动静，是那些鬼魅般、或根本瞧不见踪影的兔子四散奔逃。唯独丘顶正上方——别处都没有——有成群结队的小蠓虫，发出细细的、一片嗡鸣。我相信，这座丘是人工堆成的土墩，是某位史前大首领的坟冢，而选址做坟茔的人，怕是再没有谁挑得过如此开阔的一派远景了。朝东望去，目光沿着群山一直可以望到海斯（Hythe），再从那儿越过海峡，望向三十多英里开外——格里斯内兹（Gris Nez）和布洛涅（Boulogne）那边几盏巨大的白光，一明一灭、一闪一烁地亮着。朝西，整个起伏不平的威尔德（the Weald）谷地尽收眼底，一直可以看到欣德黑德（Hindhead）和莱思山（Leith Hill）；斯托尔河（the Stour）的河谷在北面劈开唐斯丘陵（the Downs），延展到怀伊（Wye）以外那连绵无尽的山峦。整个罗姆尼沼泽（Romney Marsh）在南面脚下铺展开来——迪姆彻奇（Dymchurch）、罗姆尼（Romney）和利德（Lydd），中景处是黑斯廷斯（Hastings）和黑斯廷斯所在的那座山；而远在伊斯特本（Eastbourne）向比奇角（Beachy Head）隆起之处以外，山峦层层叠叠、影影绰绰地蔓延开去。
 
 ===Original===
 And out upon all this it was that Skelmersdale wandered, being troubled in his earlier love affair, and as he says, "not caring *where* he went." And there he sat down to think it over, and so, sulking and grieving, was overtaken by sleep. And so he fell into the fairies' power.
@@ -13707,7 +13682,7 @@ Just how things chanced and happened there is no telling from Mr. Skelmersdale's
 ===Chinese===
 正是在这位讨人喜欢的人的陪伴下，作为这位讨人喜欢的人的上宾与意中伴侣，斯克默斯代尔被领着去领略仙境的种种隐秘。她高高兴兴地、带着几分热切地迎接他——我猜，是用双手握住他的手，又把一张光彩焕发的脸庞仰向他。毕竟，十年前的斯克默斯代尔，也许曾是个相当俊秀的小伙子。有一回她挽上了他的胳膊；还有一回，我想，是她牵着他的手，沿着那条萤火虫点亮的林间空地走去。
 
-仙境里的种种究竟是怎样发生、怎样经过的，从斯克默斯代尔那副支离破碎、如同散了架的骨架子一般的描述里，实在无从知晓。他这里那里地漏出些零碎而令人不满的一瞥——些古怪的角落和勾当，些许多仙子聚在一起的地方，些"粉红色、会发光的伞菌玩意儿"，还有仙子的吃食——对此他只能说"您真该尝尝那滋味！"——以及仙子的音乐——"像一只小小的八音盒"——从点头摇曳的花朵里飘出来。还有一片开阔的大场地，仙子们骑着"东西"在那里赛跑竞逐，但斯克默斯代尔所说"他们骑的那些个东西"到底是什么，谁也说不清。也许是某种幼虫，也许是蟋蟀，也许是那些到处都是、却总躲着我们的小甲虫。还有一个地方，水声哗哗，长着巨大的金盏草；天热的时节，仙子们便在那里一同沐浴。还有人在做游戏，在跳舞，我想，在苔藓覆满的枝桠丛中，还有不少小精灵之间的调情。仙女对斯克默斯代尔有意，这是毋庸置疑的；而同样毋庸置疑的是，这个年轻人却存心要拒绝她。终于有一回，她在一片"处处闻得到紫罗兰香气"的幽静僻壤，在他身边的土坡上坐下，对他谈起了情爱。
+仙境里的种种究竟是怎样发生、怎样经过的，从斯克默斯代尔那副支离破碎、如同散了架的骨架子一般的描述里，实在无从知晓。他这里那里地漏出些零碎而令人不满的一瞥——一些古怪的角落和勾当，一些仙子聚会的地方，一些"粉红色、会发光的伞菌玩意儿"，还有仙子的吃食——对此他只能说"您真该尝尝那滋味！"——以及仙子的音乐——"像一只小小的八音盒"——从点头摇曳的花朵里飘出来。还有一片开阔的大场地，仙子们骑着"东西"在那里赛跑竞逐，但斯克默斯代尔所说"他们骑的那些个东西"到底是什么，谁也说不清。也许是某种幼虫，也许是蟋蟀，也许是那些到处都是、却总躲着我们的小甲虫。还有一个地方，水声哗哗，长着巨大的金盏草；天热的时节，仙子们便在那里一同沐浴。还有人在做游戏，在跳舞，我想，在苔藓覆满的枝桠丛中，还有不少小精灵之间的调情。仙女对斯克默斯代尔有意，这是毋庸置疑的；而同样毋庸置疑的是，这个年轻人却存心要拒绝她。终于有一回，她在一片"处处闻得到紫罗兰香气"的幽静僻壤，在他身边的土坡上坐下，对他谈起了情爱。
 
 ===Original===
 "When her voice went low and she whispered," said Mr. Skelmersdale, "and laid 'er 'and on my 'and, you know, and came close with a soft, warm friendly way she 'ad, it was as much as I could do to keep my 'ead."
@@ -13917,7 +13892,7 @@ He blew, drank up the rest of his whisky spasmodically, stood up suddenly and bu
 There was something in his eyes and manner that was too difficult for him to express in words. "One gets talking," he said at last at the door, and smiled wanly, and so vanished from my eyes. And that is the tale of Mr. Skelmersdale in Fairyland just as he told it to me.
 
 ===Chinese===
-他长出了一口气，痉挛似地把剩下的威士忌一饮而尽，陡然站起身来扣上外套的扣子，一边扣，一边凑近仔细而挑剔地打量着壁炉旁边那些廉价的彩色石印画。他那本用来记每日巡回送订单的小黑本子，硬挺挺地从胸前的口袋里探出头来。等扣子一颗不落地全扣好了，他拍了拍胸口，猛地转向我。"好了，"他说，"我该走了。"
+他长出了一口气，痉挛似的把剩下的威士忌一饮而尽，陡然站起身来扣上外套的扣子，一边扣，一边凑近仔细而挑剔地打量着壁炉旁边那些廉价的彩色石印画。他那本用来记每日巡回送订单的小黑本子，硬挺挺地从胸前的口袋里探出头来。等扣子一颗不落地全扣好了，他拍了拍胸口，猛地转向我。"好了，"他说，"我该走了。"
 
 他的眼里、他的举止间，有一种他实在难以用言语表达的东西。"人一聊起来，就收不住嘴了，"临出门时他终于说道，凄然一笑，便这样从我的眼前消失了。以上，便是斯克默斯代尔先生在仙境的故事，正如他亲口对我讲的那样。
 
@@ -13999,7 +13974,7 @@ When one early morning the men the defenders sent to lie out five hundred yards 
 
 ===Chinese===
 “那*他们*怎么不这么干？”
-“他们的人不够凶悍：毛病就在这儿。他们是一群没精打采的城里人，事情的真相处就在于此。他们是店员，是工厂工人，是学生，是文明人。他们会写会算，能说会道，会造会做各式各样的东西，可一打仗就是一群蹩脚的门外汉。他们身上没有一点体力上的韧劲，而这一点才是全部的要害。他们一辈子没有在露天里睡过一夜；他们喝的，除了自来水公司最最纯净的水，再没旁的；自打离开奶瓶之后，他们就没少过一日三餐。他们的骑兵有一半，直到六个月前入伍，才头一回跨上马背。他们骑马就跟骑自行车似的——你瞧着吧！这行当里他们是蠢货，他们自己也心知肚明。咱们十四岁的小子，能让他们那些成年汉子几步棋都不在话下……好极了——”
+“他们的人不够凶悍：毛病就在这儿。他们是一群没精打采的城里人，事情的真相就在于此。他们是店员，是工厂工人，是学生，是文明人。他们会写会算，能说会道，会造会做各式各样的东西，可一打仗就是一群蹩脚的门外汉。他们身上没有一点体力上的韧劲，而这一点才是全部的要害。他们一辈子没有在露天里睡过一夜；他们喝的，除了自来水公司最最纯净的水，再没旁的；自打离开奶瓶之后，他们就没少过一日三餐。他们的骑兵有一半，直到六个月前入伍，才头一回跨上马背。他们骑马就跟骑自行车似的——你瞧着吧！这行当里他们是蠢货，他们自己也心知肚明。咱们十四岁的小子，能让他们那些成年汉子几步棋都不在话下……好极了——”
 
 ===Original===
 The war correspondent mused on his face with his nose between his knuckles.
@@ -14054,7 +14029,7 @@ Both men were silent, peering through their glasses for a space. “Just when it
 The lieutenant shook his head. “There is nothing to see,” he apologized, and then went down to where his little squad of sun-brown, loose-limbed men had been yarning in the trench. The war correspondent stood up also, glanced for a moment at the businesslike bustle below him, gave perhaps twenty seconds to those enigmatical trees again, then turned his face toward the camp.
 
 ===Chinese===
-帐后人声之外，传来一阵军号。战地记者从沙地上溜了下来，站起身。“轰！”一声从左边远处某处传来。“哎哟！”他喊了一声，迟疑片刻，又爬回去再望。“这会儿开火，真是大大地不讲规矩。”
+后面的帐篷里传来一阵军号声。战地记者从沙地上溜了下来，站起身。“轰！”一声从左边远处某处传来。“哎哟！”他喊了一声，迟疑片刻，又爬回去再望。“这会儿开火，真是大大地不讲规矩。”
 年轻的中尉又沉默了一阵。
 然后他又一次指向远处那一丛树木。“是我们的一门大炮。在朝那个开火，”他说。
 “朝那个什么也不是的东西？”
@@ -14085,6 +14060,15 @@ The war correspondent returned their salutations and went on his way.
 “Louts,” he whispered. “Cunning, elementary louts. And they are going to beat the townsmen at the game of war!”
 From the red glow among the nearer tents came first one and then half a dozen hearty voices, bawling in a drawling unison the words of a particularly slab and sentimental patriotic song.
 “Oh, *go* it!” muttered the war correspondent, bitterly.
+
+===Chinese===
+他心里郁郁寡欢。他相信，人生中还有比精于战事更值得拥有的东西；他相信，在文明的核心深处，纵然伴随着种种重压、令人窒息的力量集中、不公与苦难，依然蕴藏着某种或许能成为世界希望的东西；而一想到竟有这样一群人，单凭终年露宿荒野、不停打猎、与书本、艺术以及一切使生命更丰盈的事物隔绝，便有望一直抵挡并摧毁那场伟大的发展进程直到天荒地老——这个念头刺痛了他那颗文明人的灵魂。
+仿佛正应着他的思绪，一列防守方的士兵走了过来，在路标处一盏摇晃的提灯微光里与他擦肩而过。
+他瞥了一眼他们被灯火映红的脸庞，其中一张刹那间格外醒目——那是防守方队列里常见的一副面孔：生得不好看的鼻子，肉欲的厚唇，明亮清澈的眼睛里满是警觉的狡黠，宽边软帽歪戴在一边，帽上插着一根乡野唐璜从军后仍戴着的孔雀翎，黝黑粗糙的皮肤，筋骨强健的身架，迈着大而不知疲倦的步子，握着步枪的手沉稳老练。
+战地记者回敬了他们的敬礼，继续往前走去。
+“粗人，”他低声嘀咕道，“狡猾、原始的粗人。可他们偏偏要在战争这场游戏里打败城里人！”
+较近几顶帐篷间的红光里，先传来一个、接着汇成五六个浑厚的嗓音，拖长了调子齐声高唱起一首格外黏腻而矫情的爱国歌曲。
+“噢，*可劲儿唱*吧！”战地记者苦涩地嘟囔了一声。
 
 ## The Valley of Spiders / 蜘蛛谷
 
@@ -14144,7 +14128,7 @@ The two others stared again across the valley for a space. The gaunt man passed 
 
 “该死的白马！”银缰绳的汉子说，转过身打量了一下被骂进去的那匹牲口。
 
-小个子垂眼看着坐骑那两副愁苦的耳朵。
+小个子垂眼看着坐骑那两只愁苦的耳朵。
 
 “我已经尽力了，”他说。
 
@@ -14230,7 +14214,7 @@ The dog came on. Then when the little man’s blade was already out, it swerved 
 
 “有什么东西朝我们来了。”
 
-话音未落，一只黄褐色的野兽翻过一道小坡，直朝他们冲来。是一条大野狗，迎风奔来，伸着舌头，步伐沉稳，跑得那般专注，简直不像看见他所逼近的骑手似的。它昂着头跑，明摆着既不是循着气味，也不是在追什么猎物。它跑得近了，小个子伸手去摸剑。“它疯了，”瘦长汉子说。
+话音未落，一只黄褐色的野兽翻过一道小坡，直朝他们冲来。是一条大野狗，顺风奔来，伸着舌头，步伐沉稳，跑得那般专注，简直不像看见它所逼近的骑手似的。它昂着头跑，明摆着既不是循着气味，也不是在追什么猎物。它跑得近了，小个子伸手去摸剑。“它疯了，”瘦长汉子说。
 
 “喊！”小个子说，随即大喊一声。
 
@@ -14266,7 +14250,7 @@ Then presently he saw that more of these drifting globes﻿—and then soon very
 
 他们又默默骑了一阵。最前头两人低头看着小径，殿后的人望着那层薄雾缓缓漫下茫茫山谷，越来越近，留意到风一刻比一刻更猛。他瞥见左方远处有一串黑乎乎的大东西——也许是野猪，正顺着山谷飞奔，可这事他没说出口，也没有再提马匹那种不安的神情。
 
-紧接着，他先看见一个、又看见第二个巨大的白色球体，一团亮闪闪的白色大球，像一团硕大的蓟絮，被风吹着横过小径。这些球体高高飞起，落下又升起，偶尔挂住一瞬，便又急急赶着过去了；可这些一现，马匹越发躁动不安起来。
+紧接着，他先看见一个、又看见第二个巨大的白色球体，一团亮闪闪的白色大球，像一团硕大的蓟絮，被风吹着横过小径。这些球体高高飞起，落下又升起，偶尔挂住一瞬，便又急急赶着过去了；可一见这些东西，马匹越发躁动不安起来。
 
 没过多久，他又看见更多这种飘浮的球体——随即越来越多——顺着山谷朝他这边涌来。
 
@@ -14354,7 +14338,7 @@ As he strove to force his horse nearer to this gesticulating, screaming grey obj
 ===Chinese===
 “快逃！”小个子在喊。“快顺着山谷逃！”
 
-接下来发生的事，就像一场混战的兵戈。银缰绳的汉子看见小个子从身边掠过，疯狂地朝并不存在的蛛网乱砍，又见他一头撞上瘦长汉子的马，把那匹马连同马上的人掀翻在地。他自己的马冲出十几步才被他勒住。他抬头想躲开那些并不存在的危险，再回头，只见一匹马在地上翻滚，瘦长汉子站着，隔着马朝一团破裂飘扬的灰色东西砍去，那团东西像水一样流过来，把他们两个都裹了进去。蛛网一团接一团地压来，又密又急，仿佛七月风天里荒地上的蓟絮。
+接下来发生的事，就像一场混乱的厮杀。银缰绳的汉子看见小个子从身边掠过，疯狂地朝并不存在的蛛网乱砍，又见他一头撞上瘦长汉子的马，把那匹马连同马上的人掀翻在地。他自己的马冲出十几步才被他勒住。他抬头想躲开那些并不存在的危险，再回头，只见一匹马在地上翻滚，瘦长汉子站着，隔着马朝一团破裂飘扬的灰色东西砍去，那团东西像水一样流过来，把他们两个都裹了进去。蛛网一团接一团地压来，又密又急，仿佛七月风天里荒地上的蓟絮。
 
 小个子已经下了马，却不敢松开自己的马。他用一只手的力气拼命把这匹挣扎的畜生往回拽，另一只手则胡乱挥砍。第二团灰色物体的触须已经缠进了这场搏斗，这第二团灰色物体就此下了锚，慢慢地沉落下来。
 
@@ -14702,7 +14686,7 @@ I did my best. After that we didn’t speak for a fortnight. Whenever he approac
 ===Chinese===
 “让我试试。”皮克拉夫特说。
 
-我往椅背上一靠。我的想象力用尽全力挣扎了一下，便在肚里瘫作一团。“老天爷啊，皮克拉夫特，”我问，"你以为你瘦下来之后，会是个什么模样？”
+我往椅背上一靠。我的想象力用尽全力挣扎了一下，便在肚里瘫作一团。“老天爷啊，皮克拉夫特，”我问，“你以为你瘦下来之后，会是个什么模样？”
 
 他这人是听不进道理的。我逼他答应，无论出了什么事，再也不要跟我提他那身令人作呕的肥肉——永远不要再提；然后才把那一小片皮纸交给了他。
 
@@ -15046,7 +15030,7 @@ And then there was another burst of passion, and he kicked out at adjacent chair
 “I never asked you to take the stuff,” I said.
 
 ===Chinese===
-“有一件事是明摆着的，”我说，“那就是有些事你千万做不得。你要是走到门外头，就会一个劲儿地往上飘、往上飘。”我把一只胳膊朝上一挥。“到时候，他们只好派桑托斯-杜蒙（Santos-Dumont）乘着飞艇去追你，再把你拽下来。”
+“有一件事是明摆着的，”我说，“那就是有一件事你千万做不得。你要是走到门外头，就会一个劲儿地往上飘、往上飘。”我把一只胳膊朝上一挥。“到时候，他们只好派桑托斯-杜蒙（Santos-Dumont）乘着飞艇去追你，再把你拽下来。”
 
 “您想，这劲儿会过去吧？”
 
@@ -15154,7 +15138,7 @@ I had seen the Magic Shop from afar several times; I had passed it once or twice
 “And there, dadda, is the Vanishing Halfpenny﻿—only they’ve put it this way up so’s we can’t see how it’s done.”
 
 ===Chinese===
-那家魔术店（the Magic Shop）我远远地瞧见过好几回；也曾打它跟前走过一两次，橱窗里摆满了诱人的小玩意儿：魔术球、魔术母鸡、奇妙的圆锥筒、腹语娃娃、变空篮魔术用的家什，还有看着*没毛病*的扑克牌，诸如此类，可我从未动过进去瞧瞧的念头。直到有一天，几乎毫无预兆地，吉普（Gip）拽着我的手指头径直把他拉到橱窗前，又使出那么一套作派，弄得我毫无办法，只好带他进去。说实话，我原没想到那地方就在那儿——摄政街（Regent Street）上一爿门面不大不小的店铺，夹在一家画店和一家让小鸡雏儿刚出专利孵化器就满地乱跑的铺子之间——可它确确实实在那儿。我向来以为它该在靠近杂技场的地方，要么在牛津街（Oxford Street）拐角一带，甚至可能在霍尔本（Holborn）；它总好像在马路对面，又有点儿够不着，位置上带着几分海市蜃楼的味道；可这一回它明明白白就在这儿，吉普那根胖指头指着的一头在玻璃上笃笃地敲着响。
+那家魔术店（the Magic Shop）我远远地瞧见过好几回；也曾打它跟前走过一两次，橱窗里摆满了诱人的小玩意儿：魔术球、魔术母鸡、奇妙的圆锥筒、腹语娃娃、变空篮魔术用的家什，还有看着*没毛病*的扑克牌，诸如此类，可我从未动过进去瞧瞧的念头。直到有一天，几乎毫无预兆地，吉普（Gip）拽着我的手指头径直把我拉到橱窗前，又使出那么一套作派，弄得我毫无办法，只好带他进去。说实话，我原没想到那地方就在那儿——摄政街（Regent Street）上一爿门面不大不小的店铺，夹在一家画店和一家让小鸡雏儿刚出专利孵化器就满地乱跑的铺子之间——可它确确实实在那儿。我向来以为它该在靠近圆环广场的地方，要么在牛津街（Oxford Street）拐角一带，甚至可能在霍尔本（Holborn）；它总好像在马路对面，又有点儿够不着，位置上带着几分海市蜃楼的味道；可这一回它明明白白就在这儿，吉普那根胖指头指着的一头在玻璃上笃笃地敲着响。
 
 “我要是有钱，”吉普说着，伸指头戳了戳那枚“会消失的蛋”（Disappearing Egg），“我就给自己买那个。还有那个”——那是“会哭的娃娃，栩栩如生”（The Crying Baby, Very Human）——“还有那个，”那是一件神秘物事，据一张精致的小卡片声称，叫做“买一个，让朋友们大吃一惊”（Buy One and Astonish Your Friends）。
 
@@ -15292,7 +15276,7 @@ And, as if by way of illustration, there came a rattling at the door, and a sque
 
 “可门没锁呀，”我说。
 
-“锁上了，先生，”伙计说，“对那种孩子——永远是锁上的。”他说着，我们瞥见那另一个小家伙——一张小小的、煞白的脸，吃糖和过咸的食物吃得没了血色，被种种邪门的情绪扭歪了，一个毫不讲理的小自私鬼，正用爪子抓挠那扇着了魔的玻璃门。“没用的，先生，”伙计说，我凭着天生的热心肠正要往门那边去，转眼间那被惯坏了的孩子就被抱着嚎叫着抱走了。
+“锁上了，先生，”伙计说，“对那种孩子——永远是锁上的。”他说着，我们瞥见那另一个小家伙——一张小小的、煞白的脸，吃糖和过咸的食物吃得没了血色，被种种邪门的情绪扭歪了，一个毫不讲理的小自私鬼，正用爪子抓挠那扇着了魔的玻璃门。“没用的，先生，”伙计说，我凭着天生的热心肠正要往门那边去，转眼间那被惯坏了的孩子就被嚎叫着抱走了。
 
 ===Original===
 “How do you manage that?” I said, breathing a little more freely.
@@ -15344,7 +15328,7 @@ I stared at Gip, and Gip stared at me, and there were our distortions in the mag
 
 “啧，啧！”伙计说着，灵巧地从我头上把帽子接了过去，“冒失的鸟儿，而且——我的活祖宗——还在做窝呢！”
 
-他抖着我的帽子，往自己摊开的手心里抖出了两三只蛋、一颗大弹珠、一只怀表、大约半打少不了的玻璃球，接着便是皱皱巴巴的纸团，越来越多、越来越多，一边嘴里不停地说着人们怎样疏于把帽子里里外外都刷一刷*里子*也得刷——当然是客客气气地说，但话里多少带着点儿针对我个人的意思。“什么乱七八糟的东西都会积攒下来，先生……当然不是说*您*，特别地……几乎每位主顾都这样……他们随身带的东西真叫人惊叹……”那皱巴巴的纸团在柜台上越堆越高、越堆越高，渐渐把他遮去大半，终于把他整个人都遮没了，他的声音却还在不住地说着。“我们谁也说不好，先生，一个人光鲜的外表底下都藏着些什么。这么说来，我们大家岂不都不过是刷过的外表、粉饰的坟墓——”
+他抖着我的帽子，往自己摊开的手心里抖出了两三只蛋、一颗大弹珠、一只怀表、大约半打少不了的玻璃球，接着便是皱皱巴巴的纸团，越来越多、越来越多，一边嘴里不停地说着人们怎样疏于把帽子*里子*和外面一样都刷一刷——当然是客客气气地说，但话里多少带着点儿针对我个人的意思。“什么乱七八糟的东西都会积攒下来，先生……当然不是说*您*，特别地……几乎每位主顾都这样……他们随身带的东西真叫人惊叹……”那皱巴巴的纸团在柜台上越堆越高、越堆越高，渐渐把他遮去大半，终于把他整个人都遮没了，他的声音却还在不住地说着。“我们谁也说不好，先生，一个人光鲜的外表底下都藏着些什么。这么说来，我们大家岂不都不过是刷过的外表、粉饰的坟墓——”
 
 他的声音戛然而止——就像您一块砖头瞄得准准地砸中了邻居的留声机，那一下子便是万籁俱寂——纸团的窸窣声也停了，一切都静了下来……
 
@@ -15628,7 +15612,7 @@ There’s also a question of finance. I have an incurable habit of paying bills.
 
 “噢，*可不*嘛，爸爸。它们要是不这样，我才不喜欢呢。”
 
-我没有流露出任何有失体统的惊讶，自那以后，我便趁着那些小锡兵"出来活动"的时候，不打招呼地溜进去看过他一两次，不过到目前为止，我还从未撞见它们有任何像变魔术似的举动……
+我没有流露出任何有失体统的惊讶，自那以后，我便趁着那些小锡兵“出来活动”的时候，不打招呼地溜进去看过他一两次，不过到目前为止，我还从未撞见它们有任何像变魔术似的举动……
 
 这事儿真叫人说不好。
 
@@ -15710,7 +15694,7 @@ The three men stopped, and moved their heads as though they were looking about t
 ===Chinese===
 他攀下一段陡坡，便到了环抱山谷的那道墙和那条水渠近旁，渠水在此把多余的水，化作一缕飘摇如线的细小瀑布，喷洒进峡谷深处。此时他已能看见，在草地更远的那一头，有若干男女正卧在一堆堆垛好的草上歇晌；离村子近些的地方，有一些躺着的孩童；再近一些，则有三个男子挑着水桶，沿着一条从围墙通向房屋的小路走来。这三人穿着驼绒织成的衣裳，皮作的靴子和腰带，头上戴着有后襟和护耳的布帽。他们一个跟一个鱼贯而行，走得很慢，一边走一边打呵欠，活像熬了一整夜的人。他们的举止间，有一种令人心安的富足和体面，努涅斯略一踌躇，便尽量惹眼地站到他所立的那块岩石前面，发出一声洪亮的喊叫，回声在谷中四处回荡。
 
-那三个人停下脚步，把头转来转去，仿佛在四下张望。他们的脸一会儿朝这边，一会儿朝那边，努涅斯尽情地向他们打着手势。可任凭他怎样比画，他们似乎都看不见他；过了一阵，他们朝着右方遥远的群山，像是回答似地喊了起来。努涅斯又喊了一声，再喊了一声，眼见自己的手势全无用处，“盲”字便浮上了他心头最高的位置。“这帮蠢货，必是瞎子，”他说。
+那三个人停下脚步，把头转来转去，仿佛在四下张望。他们的脸一会儿朝这边，一会儿朝那边，努涅斯尽情地向他们打着手势。可任凭他怎样比画，他们似乎都看不见他；过了一阵，他们朝着右方遥远的群山，像是回答似的喊了起来。努涅斯又喊了一声，再喊了一声，眼见自己的手势全无用处，“盲”字便浮上了他心头最高的位置。“这帮蠢货，必是瞎子，”他说。
 
 ===Original===
 When at last, after much shouting and wrath, Nunez crossed the stream by a little bridge, came through a gate in the wall, and approached them, he was sure that they were blind. He was sure that this was the Country of the Blind of which the legends told. Conviction had sprung upon him, and a sense of great and rather enviable adventure. The three stood side by side, not looking at him, but with their ears directed towards him, judging him by his unfamiliar steps. They stood close together like men a little afraid, and he could see their eyelids closed and sunken, as though the very balls beneath had shrunk away. There was an expression near awe on their faces.
@@ -16440,7 +16424,7 @@ He did not turn aside as he had meant to do, but went on, and passed through the
 
 她听得见他越走越远的、缓慢的脚步声，那脚步声里的某种节拍，叫她痛哭失声。
 
-他本来一心要去一个僻静的地方，那里的草甸开满了雪白的水仙，他要在那儿一直待到献祭的时辰到来；可他走着走着，抬起眼来，望见了早晨——那早晨，如一位身披金甲的天使，正从一层层阶地之上踏步而下……
+他本来一心要去一个僻静的地方，那里的草甸开满了雪白的水仙，他要在那儿一直待到献祭的时辰到来；可他走着走着，抬起眼来，望见了早晨——那早晨，如一位身披金甲的天使，正从陡峭的山坡上踏步而下……
 
 他觉得，在这份辉煌面前，他自己，以及谷里这个盲人的世界，以及他的爱情，以及一切，都不过是罪孽的深渊。
 
@@ -16724,7 +16708,7 @@ I doubt, indeed, whether I should not abandon the struggle altogether—leave th
 
 事实上，我正在被抹去。年轻时过的是灰色、退隐的生活，来到剧院时，我还是一个人纤细的素描，一件由淡彩和细线构成的东西。他们那些浓墨重彩，已把我整个儿涂没了。人们忘记了，表达方式、行动方法，在很大程度上都是会传染的。我从前也听说过"中了舞台魔"的人，还以为那是一种修辞。我曾戏言这是一种病。这不是戏言。这就是一种病。而且我病得不轻！在我内心深处，我对自己的人格所遭受的不公提出抗议——可徒劳无功。每周我得花三个多小时去把注意力集中在某出新戏上，而戏剧的种种暗示也在不断加强对我的可怕控制。我的举止变得愈发浮夸，我的情感变得愈发职业化，以至于我——正如我一开头所说的那样——怀疑如此举止的究竟是不是真正的我自己。我只觉得自己成了这副戏剧性外壳的内核，外壳越长越厚，压迫着我——我和属于我的一切。我觉得自己就像约翰王那位院长，披着一件铅制的斗篷。
 
-说真的，我倒怀疑自己是不是干脆放弃这场挣扎算了——离开这个我如此格格不入的、平凡的悲哀人世，抛弃卡明斯这个名字，换上一个职业的化名，完成我这场自我湮灭，然后——一具由花招与破布、做派与矫饰拼凑而成之物——登上舞台。这似乎是我唯一的出路——"把镜子举到自然面前"。因为不瞒您说，在平凡生活里，如今似乎再没有人把我当作一个神志清醒、脚步稳当的人看待了。我深信，只有登上了舞台，人们才会认真地对待我。那将是这一切的终局。我知道那将是终局。然而……我坦白地承认……凡是把你这种演员与凡夫俗子区分开来的那一套……我都憎恶。我在很大程度上仍持我姑母夏洛特的看法：演戏这种事，配不上一个心地纯洁者的关注，更别说亲身参与了。即使到现在，我也宁愿辞去这份剧评的差事，歇上一歇。只是我怎么也抓不住巴纳比。辞职信他从不理会。他说给主编写信是违背新闻礼节的。而每当我去看他，他就又塞给我一支大雪柯、一杯烈性的威士忌苏打，然后总有什么事情冒出来，让我没法把话说完。
+说真的，我倒怀疑自己是不是干脆放弃这场挣扎算了——离开这个我如此格格不入的、平凡的悲哀人世，抛弃卡明斯这个名字，换上一个职业的化名，完成我这场自我湮灭，然后——一具由花招与破布、做派与矫饰拼凑而成之物——登上舞台。这似乎是我唯一的出路——"把镜子举到自然面前"。因为不瞒您说，在平凡生活里，如今似乎再没有人把我当作一个神志清醒、脚步稳当的人看待了。我深信，只有登上了舞台，人们才会认真地对待我。那将是这一切的终局。我知道那将是终局。然而……我坦白地承认……凡是将演员与凡夫俗子区分开来的那一套……我都憎恶。我在很大程度上仍持我姑母夏洛特的看法：演戏这种事，配不上一个心地纯洁者的关注，更别说亲身参与了。即使到现在，我也宁愿辞去这份剧评的差事，歇上一歇。只是我怎么也抓不住巴纳比。辞职信他从不理会。他说给主编写信是违背新闻礼节的。而每当我去看他，他就又塞给我一支大雪茄、一杯烈性的威士忌苏打，然后总有什么事情冒出来，让我没法把话说完。
 
 ## The Story of the Inexperienced Ghost / 没经验的鬼的故事
 
@@ -16896,7 +16880,7 @@ He punctuated with the help of his cigar.
 
 “‘噗——去你的！你是会员吗？’我说；为了表示我压根儿不把他放在眼里，我从他身子的一角穿了过去，去点我的蜡烛。‘你是会员吗？’我又问了一遍，斜眼看他。
 
-“他挪了挪，好让我从他身上穿过去时不致受阻，那姿态十分气馁。‘不是，’他在我目光的逼问下答道，‘我不是会员——我是个鬼。’
+“他挪了挪，好避开我站着，那姿态十分气馁。‘不是，’他在我目光的逼问下答道，‘我不是会员——我是个鬼。’
 
 “‘这可不能让你随便出入美人鱼俱乐部。你有什么人要见，或者诸如此类的事吗？’我尽可能稳当地把话说完，生怕他把我因威士忌而来的大大咧咧，错当成因害怕而失态，一面把蜡烛点着了。我举着蜡烛，转向他。‘你在这儿干什么？’我说。
 
@@ -17098,7 +17082,7 @@ He regarded his cigar-ash for a moment. “That’s all that happened,” he sai
 
 “最后他做到了？”桑德森说。
 
-“最后他做到了。我不得不狠命地逼着他，可他终究做到了——做得相当突然。他绝望过，我们有过一场波折，后来他猛地站起来，请我把整套从头到尾、慢慢地做一遍给他看。‘我相信，’他说，‘要是我能*看清楚*，我就能立刻找出哪儿不对。’他果然看出来了。‘*我*知道了，’他说。‘你知道什么？’我说。‘*我*知道了，’他重复。然后他气呼呼地说：‘你盯着我看，我*做*不来——我真*做*不来；这一部分，从头到尾，就是这个缘故。我这人神经衰弱得厉害，你一盯着我，我就慌了神。’我们争论了一番。我自然要看；可他倔得像头骡子，而我又忽然疲倦得像条狗——他把我累坏了。‘好吧，’我说，‘*我*不看你，’便转身对着床头衣橱上、床边那面镜子。
+“最后他做到了。我不得不狠命地逼着他，可他终究做到了——做得相当突然。他绝望过，我们有过一场波折，后来他猛地站起来，请我把整套从头到尾、慢慢地做一遍给他看。‘我相信，’他说，‘要是我能*看清楚*，我就能立刻找出哪儿不对。’他果然看出来了。‘*我*知道了，’他说。‘你知道什么？’我说。‘*我*知道了，’他重复。然后他气呼呼地说：‘你盯着我看，我*做*不来——我真*做*不来；这一部分，从头到尾，就是这个缘故。我这人神经衰弱得厉害，你一盯着我，我就慌了神。’我们争论了一番。我自然要看；可他倔得像头骡子，而我又忽然疲倦得像条狗——他把我累坏了。‘好吧，’我说，‘*我*不看你，’便转身面向床边衣橱上那面镜子。
 
 “他开始比划得飞快。我想从镜子里跟着他，看看究竟卡在哪儿。他的胳膊和手转着圈儿，这样，这样，又这样，然后一气冲到最后那个动作——你挺直身子，把双臂大大张开——就这样，你们知道，他站定在那儿。然后他就不在了！他不在了！他没了！我从镜子前猛地转过身看他。什么都没有，我只身一人，对着窜起的烛火和一片晕眩的脑子。发生了什么？到底发生了什么没有？我一直在做梦吗？……就在这时，带着一种滑稽的终结意味，楼梯口那座钟觉得时候已到，敲响了*一点*。嗒！——铛！而我又像法官一样清醒、一样冷静了，所有的香槟和威士忌都消融在那片广袤的宁静里。只觉得古怪，你们知道——古怪*得要命*！古怪！老天爷！”
 
@@ -17310,7 +17294,7 @@ Afterwards as I sat up in bed and sipped my morning tea, I found myself trying t
 ===Chinese===
 就在三个月前的一个推心置腹的夜晚，莱昂内尔·华莱士（Lionel Wallace）把这道“墙上的门”（the Door in the Wall）的故事讲给我听。当时在我看来，就他而言，这是一个真实的故事。
 
-他讲述时那种直截了当、毫不做作的笃定，让我由不得他不信。可到了第二天早晨，在我自己的寓所里，我却在另一种气氛中醒来。我躺在床上回想他告诉我的一切，那些话一旦剥去了他那恳切迟缓嗓音的魅力，剥去了那一盏聚光、带罩的台灯，剥去了裹住他和我的幽暗氛围，以及那些悦目的明亮事物——我们共享的那顿晚餐的甜点、酒杯和台布，这些当时让我们仿佛置身一个与日常现实完全隔绝的明亮小天地——我便觉得这一切坦率地说简直难以置信。“他在故弄玄虚！”我说，接着又道，“他演得真像啊！……这倒不大像是我会指望他能做好的事，在他所有能做的事里。”
+他讲述时那种直截了当、毫不做作的笃定，让我不由得不信他。可到了第二天早晨，在我自己的寓所里，我却在另一种气氛中醒来。我躺在床上回想他告诉我的一切，那些话一旦剥去了他那恳切迟缓嗓音的魅力，剥去了那一盏聚光、带罩的台灯，剥去了裹住他和我的幽暗氛围，以及那些悦目的明亮事物——我们共享的那顿晚餐的甜点、酒杯和台布，这些当时让我们仿佛置身一个与日常现实完全隔绝的明亮小天地——我便觉得这一切坦率地说简直难以置信。“他在故弄玄虚！”我说，接着又道，“他演得真像啊！……这倒不大像是我会指望他能做好的事，在他所有能做的事里。”
 
 后来我坐起来喝茶时，又试着为我为何在他那些不可能的回忆中感到一种真实的味道而寻找解释：我猜想，它们或许是用了某种方式暗示、呈现、传达——我几乎不知道该用哪个词——那些除此之外就无法言说的经历。
 
@@ -17348,7 +17332,7 @@ To him at least the Door in the Wall was a real door, leading through a real wal
 ===Chinese===
 如今我有了线索，便觉得那件事明明白白地写在他脸上。我有一张照片，恰巧把那种超然出神的神情捕捉下来并强化了。这让我想起一位女子曾经说过的一句话——一位深爱过他的女子。“忽然之间，”她说，“他对你的兴趣就没了。他把你忘了。他对你毫不在乎——就在他眼皮底下……”
 
-然而他也并非总是兴味索然，只要把心思定在一件事上，华莱士便能成为一个极其成功的人。事实上，他这一路走来处处皆是成功。他早就把我远远甩在身后：他从我头顶上一飞冲天，在世上露了那般头角，那是我怎样也露不出的。他离世时离四十还差一年，如今人们都说，他若是活着，必已入阁，而且极可能进新内阁（the new Cabinet）。上学时他总是不费吹灰之力便胜过我——仿佛出于天性。我们几乎整个求学时代都一同在西肯辛顿（West Kensington）的圣阿塞尔斯坦学院（Saint Aethelstan’s College）度过。他进校时与我是同级，离校时却已远远凌驾于我之上，带着一身奖学金和出众的成绩。不过我想，我也算跑出了中游水平。而正是在学校里，我第一次听说了“墙上的门”——直到他死前一个月，我才再次听到它。
+然而他也并非总是兴味索然，只要把心思定在一件事上，华莱士便能成为一个极其成功的人。事实上，他这一路走来处处皆是成功。他早就把我远远甩在身后：他从我头顶上一飞冲天，在世上露了那般头角，那是我怎样也露不出的。他离世时离四十还差一年，如今人们都说，他若是活着，必已出任政府要职，而且极可能进入新内阁（the new Cabinet）。上学时他总是不费吹灰之力便胜过我——仿佛出于天性。我们几乎整个求学时代都一同在西肯辛顿（West Kensington）的圣阿塞尔斯坦学院（Saint Aethelstan’s College）度过。他进校时与我是同级，离校时却已远远凌驾于我之上，带着一身奖学金和出众的成绩。不过我想，我也算跑出了中游水平。而正是在学校里，我第一次听说了“墙上的门”——直到他死前一个月，我才再次听到它。
 
 至少对他而言，墙上的门是一道真实的门，穿过一道真实的墙，通往不朽的真实。这一点，我如今深信不疑。
 
@@ -17374,7 +17358,7 @@ As his memory of that childish experience ran, he did at the very first sight of
 I seem to see the figure of that little boy, drawn and repelled. And it was very clear in his mind, too, though why it should be so was never explained, that his father would be very angry if he went in through that door.
 
 ===Chinese===
-他想不起来是哪一次具体的疏忽让他得以脱身，也想不起来自己在西肯辛顿的那些街道上是怎么走的。这一切早已模糊在记忆里那些无法治愈的模糊之中。唯有那道白墙和那扇绿门，依然清晰可辨。
+他想不起来是哪一次具体的疏忽让他得以脱身，也想不起来自己在西肯辛顿的那些街道上是怎么走的。这一切早已消融在记忆里那些无法治愈的模糊之中。唯有那道白墙和那扇绿门，依然清晰可辨。
 
 照他对那段孩提经历的回忆，他第一眼看见那扇门时，便生出一种奇特的情感，一种吸引，一种想走到门前、推开它、走进去的渴望。与此同时，他又最清楚地意识到：屈从于这种吸引，要么是不明智，要么是不对——他分不清是哪一种。他坚持说有一件事很奇怪：他从一开始——除非记忆给他开了最离奇的玩笑——就知道那门没闩，他随时可以进去。
 
@@ -17406,7 +17390,7 @@ Wallace mused before he went on telling me. “You see,” he said, with the dou
 
 华莱士沉吟了一阵，才又往下讲。“你要知道，”他说，带着一个人讲到难以置信之事时那种迟疑的语调，“那里有两头大豹子……对，是有斑点的豹子。可我并不害怕。有一条又长又宽的小径，两边的花坛镶着大理石边，那两头毛茸茸、丝绒般的大兽就在那儿玩一只球。有一只抬头看了看我，朝我走来，似乎带着点好奇。它一直走到我跟前，把它柔软浑圆的耳朵轻轻地蹭了蹭我伸出的小手，呜呜地叫着。我跟你说，那是一座被施了魔法的花园。我知道的。至于它有多大？噢！它向四面八方远远地铺展开去。我相信远处还有山。天知道西肯辛顿一下子跑到哪儿去了。而且不知怎的，那感觉就像是回了家。
 
-“你要知道，门在身后一摆而合的那一瞬间，我就忘了那条落满七叶树叶的路，忘了路上的马车和送货的车子，忘了那种把我往家里的规矩与服从中拽的引力，忘了所有的犹豫和恐惧，忘了谨慎，忘了这一生里所有切身的现实。转眼之间，我变成了一个无比欢喜、惊奇幸福的小男孩——在另一个世界里。那是一个质地不同的世界，光线更暖、更透、更柔和，空气里有一缕清淡的喜悦，湛蓝的天空里飘着一缕缕被阳光点亮的云。在我面前，这条又长又宽的小径诱人地伸展着，两边是不生杂草的花坛，开满了无人看管却丰茂的花，还有那两头大豹子。我毫无惧色地把小手放在它们柔软的毛上，抚摸它们圆圆的耳朵、它们耳根敏感的角落，和它们玩耍，仿佛它们是在欢迎我回家。我心里有一种强烈的归家之感；过了一会儿，一位高挑、金发的姑娘在小径上出现，朝我走来，含笑对我说了声‘怎么啦？’，便把我抱起来，亲了亲我，又把我放下，牵着我的手往前走——这一切我毫不惊讶，只觉得恰如其分，令人愉悦，仿佛有人提醒了我一些以某种奇异方式被忽略了的快乐往事。我还记得，有几级宽阔的红台阶，从一簇簇飞燕草（delphinium）间显出来，我们拾级而上，走进一条林荫大道，夹道是些年代久远、浓荫蔽日的暗色大树。你要知道，这条大道两旁，在那些皲裂的红色树干之间，是一尊尊大理石的宝座和雕像，还有非常温驯友善的白鸽……”
+“你要知道，门在身后一摆而合的那一瞬间，我就忘了那条落满七叶树叶的路，忘了路上的马车和送货的车子，忘了那种把我往家里的规矩与服从中拽的引力，忘了所有的犹豫和恐惧，忘了谨慎，忘了这一生里所有切身的现实。转眼之间，我变成了一个无比欢喜、惊奇幸福的小男孩——在另一个世界里。那是一个质地不同的世界，光线更暖、更透、更柔和，空气里有一缕清淡的喜悦，湛蓝的天空里飘着一缕缕被阳光点亮的云。在我面前，这条又长又宽的小径诱人地伸展着，两边是不生杂草的花坛，开满了无人看管却丰茂的花，还有那两头大豹子。我毫无惧色地把小手放在它们柔软的毛上，抚摸它们圆圆的耳朵、它们耳根敏感的角落，和它们玩耍，仿佛它们是在欢迎我回家。我心里有一种强烈的归家之感；过了一会儿，一位高挑、金发的姑娘在小径上出现，朝我走来，含笑对我说了声‘怎么啦？’，便把我抱起来，亲了亲我，又把我放下，牵着我的手往前走——这一切我毫不惊讶，只觉得恰如其分，令人愉悦，仿佛有人提醒了我一些以某种奇异方式被忽略了的快乐往事。我还记得，有几级宽阔的红台阶，从一簇簇飞燕草（delphinium）间显出来，我们拾级而上，走进一条林荫大道，夹道是些年代久远、浓荫蔽日的暗色大树。你要知道，这条大道两旁，在那些皲裂的红色树干之间，是一张张大理石贵宾座和一尊尊雕像，还有非常温驯友善的白鸽……”
 
 ===Original===
 “Along this cool avenue my girl friend led me, looking down﻿—I recall the pleasant lines, the finely-modelled chin of her sweet kind face﻿—asking me questions in a soft, agreeable voice, and telling me things, pleasant things I know, though what they were I was never able to recall﻿ ﻿… Presently a little Capuchin monkey, very clean, with a fur of ruddy brown and kindly hazel eyes, came down a tree to us and ran beside me, looking up at me and grinning, and presently leapt to my shoulder. So we two went on our way in great happiness.”
@@ -17416,7 +17400,7 @@ He paused.
 “Go on,” I said.
 
 ===Chinese===
-“我那位女朋友伴着我沿这条凉爽的大道往前走，她低头看着我——我还记得她那张甜美慈爱的脸上好看的轮廓，那轮廓精致的下巴——她用柔和悦耳的声音问我话，也讲些事给我听，我知道她讲的尽是叫人高兴的事，可那些话到底是什么，我再也想不起来了……过了一会儿，一只小卷尾猴（Capuchin monkey），干干净净的，一身红棕色的毛，一双温和的淡褐色眼睛，从一棵树上下来，跑到我们身边，挨着我跑，一边仰头望着我，咧嘴笑，再过一会儿便跳上了我的肩头。我们俩就这样一路欢欢喜喜地往前走。”
+“那位少女朋友领着我沿这条凉爽的大道往前走，她低头看着我——我还记得她那张甜美慈爱的脸上好看的轮廓，那轮廓精致的下巴——她用柔和悦耳的声音问我话，也讲些事给我听，我知道她讲的尽是叫人高兴的事，可那些话到底是什么，我再也想不起来了……过了一会儿，一只小卷尾猴（Capuchin monkey），干干净净的，一身红棕色的毛，一双温和的淡褐色眼睛，从一棵树上下来，跑到我们身边，挨着我跑，一边仰头望着我，咧嘴笑，再过一会儿便跳上了我的肩头。我们俩就这样一路欢欢喜喜地往前走。”
 
 他停了一下。
 
@@ -17496,7 +17480,7 @@ He halted again, and remained for a time staring into the fire.
 “I tried to tell them, and my father gave me my first thrashing for telling lies. When afterwards I tried to tell my aunt, she punished me again for my wicked persistence. Then, as I said, everyone was forbidden to listen to me, to hear a word about it. Even my fairytale books were taken away from me for a time﻿—because I was too ‘imaginative.’ Eh? Yes, they did that! My father belonged to the old school﻿ ﻿… And my story was driven back upon myself. I whispered it to my pillow﻿—my pillow that was often damp and salt to my whispering lips with childish tears. And I added always to my official and less fervent prayers this one heartfelt request: ‘Please God I may dream of the garden. Oh! take me back to my garden!’ Take me back to my garden! I dreamt often of the garden. I may have added to it, I may have changed it; I do not know﻿ ﻿… All this, you understand, is an attempt to reconstruct from fragmentary memories a very early experience. Between that and the other consecutive memories of my boyhood there is a gulf. A time came when it seemed impossible I should ever speak of that wonder glimpse again.”
 
 ===Chinese===
-“我试着讲给他们听，父亲却因为我撒谎而给了我平生第一顿打。后来我再试着讲给姑母听，她又因为我顽固不化而惩罚了我一次。再后来，就像我说的，所有人都不许再听我讲，不许再听关于这件事的一个字。连我的童话书都被收走了一阵——因为我太‘富于想象’。嗯？是的，他们就这么干了！我父亲是老派做派……于是这个故事就被逼回了我自己心里。我对着枕头低声讲它——那只枕头常常被孩童的泪水浸得又湿又咸，沾在我低声诉说的嘴唇上。我还在那些例行公事、不算热切的祷告之外，加上这一句发自心底的祈求：‘上帝啊，求你让我梦见那座花园吧。噢！把我带回我的花园吧！’把我带回我的花园吧！我常常梦见那座花园。我也许给它添过些什么，也许改动过些什么；我不知道……这一切，你要明白，都是我试图从记忆的碎片里，重建一段极其久远的经历。在这段经历与我能连贯记得的别的童年记忆之间，隔着一条鸿沟。曾有一段日子，我仿佛再也不可能向人说起那一瞥奇景了。”
+“我试着讲给他们听，父亲却因为我撒谎而给了我平生第一顿打。后来我再试着讲给姑母听，她又因为我顽固不化而惩罚了我一次。再后来，就像我说的，所有人都不许再听我讲，不许再听关于这件事的一个字。连我的童话书都被收走了一阵——因为我太‘富于想象’。嗯？是的，他们就这么干了！我父亲是老派人……于是这个故事就被逼回了我自己心里。我对着枕头低声讲它——那只枕头常常被孩童的泪水浸得又湿又咸，沾在我低声诉说的嘴唇上。我还在那些例行公事、不算热切的祷告之外，加上这一句发自心底的祈求：‘上帝啊，求你让我梦见那座花园吧。噢！把我带回我的花园吧！’把我带回我的花园吧！我常常梦见那座花园。我也许给它添过些什么，也许改动过些什么；我不知道……这一切，你要明白，都是我试图从记忆的碎片里，重建一段极其久远的经历。在这段经历与我能连贯记得的别的童年记忆之间，隔着一条鸿沟。曾有一段日子，我仿佛再也不可能向人说起那一瞥奇景了。”
 
 ===Original===
 I asked an obvious question.
@@ -17544,7 +17528,7 @@ The captain shrugged his shoulders, fumed, and gave his attention to a cigarette
 Afterwards he reopened the subject. “My dear ’Olroyd, what am I to do about dese infernal ants?”
 
 ===Chinese===
-他是克里奥尔人，对礼仪和军纪的观念却是纯而又纯的葡萄牙血统。也只有在霍尔罗伊德面前——这位兰开夏的工程师是随这条船一起过来的——他才肯吐露心声，顺便也算是练一练英语——他那两个“th”音发得实在含糊得很。
+他是克里奥尔人，对礼仪和军纪的观念却是纯而又纯的葡萄牙血统。也只有在霍尔罗伊德面前——这位兰开夏的工程师是随这条船一起过来的——他才肯吐露心声，顺便也算是练一练英语——他那些“th”音发得实在含糊得很。
 
 “这其实是，”他说，“存心叫我出洋相！人对蚂蚁能有什么办法？它们来，它们走。”
 
@@ -17566,13 +17550,13 @@ Afterwards he reopened the subject. “My dear ’Olroyd, what am I to do about 
 The captain reflected. “It is ridiculous,” he said. But in the afternoon he put on his full uniform and went ashore, and jars and boxes came back to the ship and subsequently he did. And Holroyd sat on deck in the evening coolness and smoked profoundly and marvelled at Brazil. They were six days up the Amazon, some hundreds of miles from the ocean, and east and west of him there was a horizon like the sea, and to the south nothing but a sandbank island with some tufts of scrub. The water was always running like a sluice, thick with dirt, animated with crocodiles and hovering birds, and fed by some inexhaustible source of tree trunks; and the waste of it, the headlong waste of it, filled his soul. The town of Alemquer, with its meagre church, its thatched sheds for houses, its discoloured ruins of ampler days, seemed a little thing lost in this wilderness of Nature, a sixpence dropped on Sahara. He was a young man, this was his first sight of the tropics, he came straight from England, where Nature is hedged, ditched, and drained, into the perfection of submission, and he had suddenly discovered the insignificance of man. For six days they had been steaming up from the sea by unfrequented channels; and man had been as rare as a rare butterfly. One saw one day a canoe, another day a distant station, the next no men at all. He began to perceive that man is indeed a rare animal, having but a precarious hold upon this land.
 
 ===Chinese===
-舰长寻思了一会儿。“荒唐，”他说。可到了下午，他还是换上全套军服上了岸，随后一罐罐一盒盒的东西便被运回船上，再后来，他果真动了手。傍晚凉爽时分，霍尔罗伊德坐在甲板上，深深吸着烟，对巴西啧啧称奇。他们已在亚马逊河上溯行了六日，离海已有好几百英里，东西两面是一片海一般的地平线，南边则只有一座沙洲小岛，上头稀稀落落地长着几丛灌木。河水像泄洪闸的水一般奔流不息，浑浊不堪，里面有鳄鱼游动，有群鸟盘旋，更有一根根漂来的树干，仿佛出自某个永不枯竭的源头；而那水这般奔流，这般不管不顾地奔流浪费，直叫他的灵魂也为之发堵。阿伦克尔镇上那座寒酸的教堂，那几间茅草棚屋，那几处昔日繁华留下来的褪色废墟，在这大自然的莽莽荒野之中，就像落在撒哈拉大沙漠上的一枚六便士硬币，渺小得寻也寻不见。他是个年轻人，这是他头一回见识热带，他是直接从英国过来的——在英国，大自然早被树篱、沟渠和下水道收拾得服服帖帖、百依百顺——可眼下，他骤然间发现了人的渺小。这六天来，他们顺着人迹罕至的水道从海口一路上行，人像罕见的蝴蝶一样难得一见。这一天能瞧见一只独木舟，又一天能远远望见一座哨所，再下一天便一个人影也无。他开始隐约感到，人果然是一种稀罕的动物，在这片土地上立足得岌岌可危。
+舰长寻思了一会儿。“荒唐，”他说。可到了下午，他还是换上全套军服上了岸，随后一罐罐一盒盒的东西便被运回船上，再后来，他自己也回到了船上。傍晚凉爽时分，霍尔罗伊德坐在甲板上，深深吸着烟，对巴西啧啧称奇。他们已在亚马逊河上溯行了六日，离海已有好几百英里，东西两面是一片海一般的地平线，南边则只有一座沙洲小岛，上头稀稀落落地长着几丛灌木。河水像泄洪闸的水一般奔流不息，浑浊不堪，里面有鳄鱼游动，有群鸟盘旋，更有一根根漂来的树干，仿佛出自某个永不枯竭的源头；而那水这般奔流，这般不管不顾地奔流浪费，直叫他的灵魂也为之发堵。阿伦克尔镇上那座寒酸的教堂，那几间茅草棚屋，那几处昔日繁华留下来的褪色废墟，在这大自然的莽莽荒野之中，就像落在撒哈拉大沙漠上的一枚六便士硬币，渺小得寻也寻不见。他是个年轻人，这是他头一回见识热带，他是直接从英国过来的——在英国，大自然早被树篱、沟渠和下水道收拾得服服帖帖、百依百顺——可眼下，他骤然间发现了人的渺小。这六天来，他们顺着人迹罕至的水道从海口一路上行，人像罕见的蝴蝶一样难得一见。这一天能瞧见一只独木舟，又一天能远远望见一座哨所，再下一天便一个人影也无。他开始隐约感到，人果然是一种稀罕的动物，在这片土地上立足得岌岌可危。
 
 ===Original===
 He perceived it more clearly as the days passed, and he made his devious way to the Batemo, in the company of this remarkable commander, who ruled over one big gun, and was forbidden to waste his ammunition. Holroyd was learning Spanish industriously, but he was still in the present tense and substantive stage of speech, and the only other person who had any words of English was a negro stoker, who had them all wrong. The second in command was a Portuguese, da Cunha, who spoke French, but it was a different sort of French from the French Holroyd had learnt in Southport, and their intercourse was confined to politenesses and simple propositions about the weather. And the weather, like everything else in this amazing new world, the weather had no human aspect, and was hot by night and hot by day, and the air steam, even the wind was hot steam, smelling of vegetation in decay: and the alligators and the strange birds, the flies of many sorts and sizes, the beetles, the ants, the snakes and monkeys seemed to wonder what man was doing in an atmosphere that had no gladness in its sunshine and no coolness in its night. To wear clothing was intolerable, but to cast it aside was to scorch by day, and expose an ampler area to the mosquitoes by night; to go on deck by day was to be blinded by glare and to stay below was to suffocate. And in the daytime came certain flies, extremely clever and noxious about one’s wrist and ankle. Captain Gerilleau, who was Holroyd’s sole distraction from these physical distresses, developed into a formidable bore, telling the simple story of his heart’s affections day by day, a string of anonymous women, as if he was telling beads. Sometimes he suggested sport, and they shot at alligators, and at rare intervals they came to human aggregations in the waste of trees, and stayed for a day or so, and drank and sat about, and, one night, danced with Creole girls, who found Holroyd’s poor elements of Spanish, without either past tense or future, amply sufficient for their purposes. But these were mere luminous chinks in the long grey passage of the streaming river, up which the throbbing engines beat. A certain liberal heathen deity, in the shape of a demijohn, held seductive court aft, and, it is probable, forward.
 
 ===Chinese===
-随着日子一天天过去，他跟着这位不同寻常的指挥官，七弯八绕地朝巴特莫河前行——这位长官手下只管着一门大炮，又被严令不得浪费弹药——他对这一点的认识也就越发清晰了。霍尔罗伊德正起劲地学着西班牙语，可他说出口的话仍停留在“现在时”加“名词”的阶段，船上另一个会几句英语的，是一个黑人司炉，偏偏那几句还全都是错的。副舰长是个葡萄牙人，叫达库尼亚（da Cunha），会说法语，可他这种法语与霍尔罗伊德当年在索斯波特所学的那一套法语并不太对得上号，他俩之间的交谈，也就仅限于一些客套话和关于天气的简单陈述。而这天气，也同这个令人惊异的新世界里的万事万物一样，毫无半点人情味，夜里是热的，白天也是热的，空气是蒸汽，连风也是滚烫的蒸汽，一股草木腐烂的气味；那些短吻鳄、那些奇异的鸟，那些大大小小形形色色的苍蝇、甲虫、蚂蚁、蛇和猴子，似乎都在纳闷：人跑到这种阳光里没有一丝欢悦、夜晚里没有一丝凉意的空气中来，究竟所为何来？穿衣服叫人难以忍受，可脱了衣服，白天要被晒焦，夜里又得把更大一片皮肉暴露给蚊子；白天上甲板，会被强光刺得睁不开眼，待在下层舱里，又闷得透不过气。白天还会飞来几种苍蝇，极其刁钻毒辣，专在你手腕脚踝一带作祟。杰里约舰长本是霍尔罗伊德摆脱这些肉体苦楚的唯一消遣，如今却渐渐成了一个叫人吃不消的唠叨鬼，日复一日地讲述着他那颗心的一桩桩风流韵事，一连串连名字也说不清的女人，仿佛他是在拨着念珠数念经。有时候他提议玩点什么，他们就射击鳄鱼；偶尔难得地，他们在这林木的荒海中遇见一处人烟聚集之地，便停下来歇上一两天，喝喝酒，到处坐坐；有一个夜晚，他们还同几个克里奥尔姑娘跳了舞——这些姑娘发现，霍尔罗伊德那一星半点既无过去时、又无将来时的西班牙语，已足以满足她们的目的。然而这些都不过是那条奔腾不息的大河那段长长的灰色甬道里偶尔漏进来的几缕亮光，那条甬道之上，只有砰砰跳动的引擎在一下又一下地捶打着。船尾有一位慷慨的异教神祇，化作一个大肚酒坛的形貌，在那儿妖娆地坐殿，船头想必也同样供奉着一位。
+随着日子一天天过去，他跟着这位不同寻常的指挥官，七弯八绕地朝巴特莫河前行——这位长官手下只管着一门大炮，又被严令不得浪费弹药——他对这一点的认识也就越发清晰了。霍尔罗伊德正起劲地学着西班牙语，可他说出口的话仍停留在“现在时”加“名词”的阶段，船上另一个会几句英语的，是一个黑人司炉，偏偏那几句还全都是错的。副舰长是个葡萄牙人，叫达库尼亚（da Cunha），会说法语，可他这种法语与霍尔罗伊德当年在索斯波特所学的那一套法语并不太对得上号，他俩之间的交谈，也就仅限于一些客套话和关于天气的简单陈述。而这天气，也同这个令人惊异的新世界里的万事万物一样，毫无半点人情味，夜里是热的，白天也是热的，空气是蒸汽，连风也是滚烫的蒸汽，一股草木腐烂的气味；那些短吻鳄、那些奇异的鸟，那些大大小小形形色色的苍蝇、甲虫、蚂蚁、蛇和猴子，似乎都在纳闷：人跑到这种阳光里没有一丝欢悦、夜晚里没有一丝凉意的空气中来，究竟所为何来？穿衣服叫人难以忍受，可脱了衣服，白天要被晒焦，夜里又得把更大一片皮肉暴露给蚊子；白天上甲板，会被强光刺得睁不开眼，待在下层舱里，又闷得透不过气。白天还会飞来几种苍蝇，极其刁钻毒辣，专在你手腕脚踝一带作祟。杰里约舰长本是霍尔罗伊德摆脱这些肉体苦楚的唯一消遣，如今却渐渐成了一个叫人吃不消的唠叨鬼，日复一日地讲述着他那颗心的一桩桩风流韵事，一连串连名字也说不清的女人，仿佛他是在拨着念珠念经。有时候他提议玩点什么，他们就射击鳄鱼；偶尔难得地，他们在这林木的荒海中遇见一处人烟聚集之地，便停下来歇上一两天，喝喝酒，到处坐坐；有一个夜晚，他们还同几个克里奥尔姑娘跳了舞——这些姑娘发现，霍尔罗伊德那一星半点既无过去时、又无将来时的西班牙语，已足以满足她们的目的。然而这些都不过是那条奔腾不息的大河那段长长的灰色甬道里偶尔漏进来的几缕亮光，那条甬道之上，只有砰砰跳动的引擎在一下又一下地捶打着。船尾有一位慷慨的异教神祇，化作一个大肚酒坛的形貌，在那儿妖娆地坐殿，船头想必也同样供奉着一位。
 
 ===Original===
 But Gerilleau learnt things about the ants, more things and more, at this stopping-place and that, and became interested in his mission.
@@ -17648,7 +17632,7 @@ He perceived the ants were becoming interesting, and the nearer he drew to them 
 Past Tamandu there is a long low coast of eighty miles without any population, and then one comes to the confluence of the main river and the Batemo arm like a great lake, and then the forest came nearer, came at last intimately near. The character of the channel changes, snags abound, and the *Benjamin Constant* moored by a cable that night, under the very shadow of dark trees. For the first time for many days came a spell of coolness, and Holroyd and Gerilleau sat late, smoking cigars and enjoying this delicious sensation. Gerilleau’s mind was full of ants and what they could do. He decided to sleep at last, and lay down on a mattress on deck, a man hopelessly perplexed, his last words, when he already seemed asleep, were to ask, with a flourish of despair, “What can one do with ants?… De whole thing is absurd.”
 
 ===Chinese===
-过了塔曼杜，便是一段八十英里长的低平海岸，渺无人烟；再往前，就到了主流与巴特莫支流交汇之处，水面开阔得宛如一座大湖；森林逼近了，终于亲亲热热地挨到了近前。河道的脾性也为之一变，水下暗桩处处，那一夜，“本杰明·康斯坦特号”便抛下缆索，就在那黑压压林木的浓阴之下泊了一宿。一连许多天以来，这还是头一回有一段凉爽的时辰，霍尔罗伊德和杰里约坐到很晚，抽着雪茄，享受这一份难得的舒爽。杰里约满脑子都是蚂蚁，都是蚂蚁所能干下的种种。他终于决定睡下，便在甲板的一张床垫上躺了下来——一个彻底没了主意的人。他最后那句话，是在他似乎已经睡熟时说出的，带着一种绝望的手势：“人拿蚂蚁能有什么办法呢？……整件事都荒唐。”
+过了塔曼杜，便是一段八十英里长的低平河岸，渺无人烟；再往前，就到了主流与巴特莫支流交汇之处，水面开阔得宛如一座大湖；森林逼近了，终于亲亲热热地挨到了近前。河道的脾性也为之一变，水下暗桩处处，那一夜，“本杰明·康斯坦特号”便抛下缆索，就在那黑压压林木的浓阴之下泊了一宿。一连许多天以来，这还是头一回有一段凉爽的时辰，霍尔罗伊德和杰里约坐到很晚，抽着雪茄，享受这一份难得的舒爽。杰里约满脑子都是蚂蚁，都是蚂蚁所能干下的种种。他终于决定睡下，便在甲板的一张床垫上躺了下来——一个彻底没了主意的人。他最后那句话，是在他似乎已经睡熟时说出的，带着一种绝望的手势：“人拿蚂蚁能有什么办法呢？……整件事都荒唐。”
 
 ===Original===
 Holroyd was left to scratch his bitten wrists, and meditate alone.
@@ -17672,7 +17656,7 @@ In a few miles of this forest there must be more ants than there are men in the 
 ===Chinese===
 正是这片土地那种非人的浩瀚，使他既惊且惧。他明知天上没有人迹，群星不过是不可思议的无垠太空中几点微尘；他明知海洋浩瀚无边、不可驯服；可是在英国，他一向是把陆地视作人的禁脔的。在英国，陆地的确是人的，野物能苟活全凭人开恩，靠着一份租约才能生长，到处是道路、栅栏，到处是万无一失的安宁。在地图上，陆地也是人的，每一块都染上了颜色，以昭示人所声索的主权——这与四海之上那种一概独立自主的蓝色恰成鲜明对照。他一向想当然地以为，总会有那么一天，整个地球处处都是耕地与文化，都是轻便电车与好路，都是井然有序的安宁。可现在，他动摇了。
 
-这片森林漫无尽头，自有一股不可战胜的气派，人充其量不过是偶尔一现、立足不稳的不速之客。走上几英里，置身于巨木、绞杀藤蔓与张扬的花朵之间那无声而静止的搏斗之中，到处是短吻鳄、乌龟，以及无尽种类的鸟兽昆虫，它们怡然自得，无可替代地栖息于此——可人呢，人至多不过是在那心怀敌意的垦地上勉强占一隅之地，一会儿同杂草作战，一会儿同野兽昆虫争夺一个立锥之地，到头来沦为蛇与兽、虫与热的猎物，不久便被抬了出去。沿河而下，许多地方人显然已被逐了回去，这一条那一条干涸的小河汊还保留着一处“卡萨”（casa）的名字，这里那里坍塌的白墙和倾圮的塔楼，都在反复宣讲这一课。在这里，美洲狮、美洲豹倒更像是主人……
+这片森林漫无尽头，自有一股不可战胜的气派，人充其量不过是偶尔一现、立足不稳的不速之客。走上几英里，置身于巨木、绞杀藤蔓与张扬的花朵之间那无声而静止的搏斗之中，到处是短吻鳄、乌龟，以及无尽种类的鸟兽昆虫，它们怡然自得，无可替代地栖息于此——可人呢，人至多不过是在那心怀敌意的垦地上勉强占一隅之地，一会儿同杂草作战，一会儿同野兽昆虫争夺一个立锥之地，到头来沦为蛇与兽、虫与热的猎物，不久便被抬了出去。沿河而下，许多地方人显然已被逐了回去，这一条那一条荒废的小河汊还保留着一处“卡萨”（casa）的名字，这里那里坍塌的白墙和倾圮的塔楼，都在反复宣讲这一课。在这里，美洲狮、美洲豹倒更像是主人……
 
 到底谁才是真正的主人？
 
@@ -17702,7 +17686,7 @@ Holroyd was roused from meditations that were becoming sinister by the hum of a 
 There was once a little man whose mother made him a beautiful suit of clothes. It was green and gold, and woven so that I cannot describe how delicate and fine it was, and there was a tie of orange fluffiness that tied up under his chin. And the buttons in their newness shone like stars. He was proud and pleased by his suit beyond measure, and stood before the long looking-glass when first he put it on, so astonished and delighted with it that he could hardly turn himself away. He wanted to wear it everywhere, and show it to all sorts of people. He thought over all the places he had ever visited, and all the scenes he had ever heard described, and tried to imagine what the feel of it would be if he were to go now to those scenes and places wearing his shining suit, and he wanted to go out forthwith into the long grass and the hot sunshine of the meadow wearing it. Just to wear it! But his mother told him “No.” She told him he must take great care of his suit, for never would he have another nearly so fine; he must save it and save it, and only wear it on rare and great occasions. It was his wedding-suit, she said. And she took the buttons and twisted them up with tissue paper for fear their bright newness should be tarnished, and she tacked little guards over the cuffs and elbows, and wherever the suit was most likely to come to harm. He hated and resisted these things, but what could he do? And at last her warnings and persuasions had effect, and he consented to take off his beautiful suit and fold it into its proper creases, and put it away. It was almost as though he gave it up again. But he was always thinking of wearing it, and of the supreme occasions when some day it might be worn without the guards, without the tissue paper on the buttons, utterly and delightfully, never caring, beautiful beyond measure.
 
 ===Chinese===
-从前有一个矮小的男子，他母亲给他做了一身美丽的衣裳。那衣裳是金绿两色织就的，织得之精巧细致，我简直无法用言语形容；还有一条橘黄色的蓬松领带，系在下巴底下。那些崭新的纽扣，闪闪发亮犹如星星。他对这身衣裳得意极了，欢喜得无法衡量，头一回穿上它的时候，便站在那面长长的穿衣镜前，惊奇赞叹得几乎舍不得把目光移开。他想穿着它到一切地方去，把它给各种各样的人看。他把所有自己曾去过的地方，所有曾听人描绘过的场景，一一在心头过了一遍，想象着倘若此刻就穿着他这身闪亮的衣裳到那些场景、那些地方去，那感觉该是如何，恨不得立刻就穿着它奔进那长长的草丛、奔进牧场上滚烫的阳光里。只是想穿一穿它！可他母亲对他说：“不行。”她对他说，他务必格外爱惜这身衣裳，因为他再也得不到一身几乎同样讲究的了；他必须省着穿、省着穿，只在难得而又隆重的场合才能上身。这是他的结婚礼服，她说。于是她把那些纽扣取下来，用薄棉纸一一包缠起来，生怕那崭新的光亮被蒙上暗影；她又在那衣裳的袖口和肘部，以及任何最易受损的地方，缝上小小的护布。他痛恨这些东西，也反抗过，可他又有什么法子呢？终于，在她的一再告诫和劝说之下，他答应脱下他这身美丽的衣裳，把它按原样叠出该有的折痕，收了起来。这几乎就等于把它再一次交了出去。可他心里无时不在想着穿它，想着将来某一天那至高无上的时刻——那时它可以不必套着护布，不必裹着薄棉纸，彻彻底底、欢欢喜喜地被穿上身，什么都不顾忌，美丽得无以复加。
+从前有一个矮小的男子，他母亲给他做了一身美丽的衣裳。那衣裳是金绿两色织就的，织得之精巧细致，我简直无法用言语形容；还有一条橘黄色的蓬松领带，系在下巴底下。那些崭新的纽扣，闪闪发亮犹如星星。他对这身衣裳得意极了，欢喜得无法衡量，头一回穿上它的时候，便站在那面长长的穿衣镜前，惊奇赞叹得几乎舍不得把目光移开。他想穿着它到一切地方去，把它给各种各样的人看。他把所有自己曾去过的地方，所有曾听人描绘过的场景，一一在心头过了一遍，想象着倘若此刻就穿着他这身闪亮的衣裳到那些场景、那些地方去，那感觉该是如何，恨不得立刻就穿着它奔进那长长的草丛、奔进牧场上滚烫的阳光里。只是想穿一穿它！可他母亲对他说：“不行。”她对他说，他务必格外爱惜这身衣裳，因为他再也得不到一身几乎同样讲究的了；他必须省着穿、省着穿，只在难得而又隆重的场合才能上身。这是他的结婚礼服，她说。于是她把那些纽扣用薄棉纸一一包缠起来，生怕那崭新的光亮被蒙上暗影；她又在那衣裳的袖口和肘部，以及任何最易受损的地方，缝上小小的护布。他痛恨这些东西，也反抗过，可他又有什么法子呢？终于，在她的一再告诫和劝说之下，他答应脱下他这身美丽的衣裳，把它按原样叠出该有的折痕，收了起来。这几乎就等于把它再一次交了出去。可他心里无时不在想着穿它，想着将来某一天那至高无上的时刻——那时它可以不必套着护布，不必裹着薄棉纸，彻彻底底、欢欢喜喜地被穿上身，什么都不顾忌，美丽得无以复加。
 
 ===Original===
 One night, when he was dreaming of it after his habit, he dreamt he took the tissue paper from one of the buttons, and found its brightness a little faded, and that distressed him mightily in his dream. He polished the poor faded button and polished it, and, if anything, it grew duller. He woke up and lay awake, thinking of the brightness a little dulled, and wondering how he would feel if perhaps when the great occasion (whatever it might be) should arrive, one button should chance to be ever so little short of its first glittering freshness, and for days and days that thought remained with him distressingly. And when next his mother let him wear his suit, he was tempted and nearly gave way to the temptation just to fumble off one little bit of tissue paper and see if indeed the buttons were keeping as bright as ever.
@@ -17750,7 +17734,7 @@ The little man did not shout nor sing for all his infinite gladness. He stood fo
 Beyond the hedge he came to the duck-pond, or at least to what was the duck-pond by day. But by night it was a great bowl of silver moonshine all noisy with singing frogs, of wonderful silver moonshine twisted and clotted with strange patternings, and the little man ran down into its waters between the thin black rushes, knee-deep and waist-deep and to his shoulders, smiting the water to black and shining wavelets with either hand, swaying and shivering wavelets, amidst which the stars were netted in the tangled reflections of the brooding trees upon the bank. He waded until he swam, and so he crossed the pond and came out upon the other side, trailing, as it seemed to him, not duckweed, but very silver in long, clinging, dripping masses. And up he went through the transfigured tangles of the willow-herb and the uncut seeding grasses of the farther bank. He came glad and breathless into the high road. “I am glad,” he said, “beyond measure, that I had clothes that fitted this occasion.”
 
 ===Chinese===
-过了篱笆，他来到了鸭子池塘边，至少是白天那个鸭子池塘的所在。可到了夜里，它却成了一大碗银色的月光，满是青蛙的歌唱之声，一片热闹；那奇妙的银色月华，被扭结、凝结成种种怪异的图案。矮小的男子顺着那些纤细漆黑的芦苇之间奔下水面，由膝而腰，一直没到肩膀，用两只手把水击成一簇簇黑亮黑亮的小浪花——摇摇晃晃、颤颤巍巍的小浪花，浪花之间，星星被网进了岸上那些若有所思的树木倒影交织而成的乱影里。他蹚着蹚着便游了起来，就这样横渡了池塘，从对岸爬上来，身后拖着——在他看来——拖着的不是浮萍，而是一缕缕长长的、湿淋淋的、紧贴着身子的纯银。接着他穿上了岸，穿过柳兰那些仿佛变了一副模样、纷乱交缠的茎丛，穿过对岸那些未曾割过、已经结籽的野草。他气喘吁吁、满心欢喜地来到了大路上。“我真是高兴极了，”他说，“竟有这样一身衣裳，配得上这个场合。”
+过了篱笆，他来到了鸭子池塘边，至少是白天那个鸭子池塘的所在。可到了夜里，它却成了一大碗银色的月光，满是青蛙的歌唱之声，一片热闹；那奇妙的银色月华，被扭结、凝结成种种怪异的图案。矮小的男子顺着那些纤细漆黑的芦苇之间奔下水面，由膝而腰，一直没到肩膀，用两只手把水击成一簇簇黑亮黑亮的小浪花——摇摇晃晃、颤颤巍巍的小浪花，浪花之间，星星被网进了岸上那些若有所思的树木倒影交织而成的乱影里。他蹚着蹚着便游了起来，就这样横渡了池塘，从对岸爬上来，身后拖着——在他看来——拖着的不是浮萍，而是一缕缕长长的、湿淋淋的、紧贴着身子的纯银。接着他爬上了岸，穿过柳兰那些仿佛变了一副模样、纷乱交缠的茎丛，穿过对岸那些未曾割过、已经结籽的野草。他气喘吁吁、满心欢喜地来到了大路上。“我真是高兴极了，”他说，“竟有这样一身衣裳，配得上这个场合。”
 
 ===Original===
 The high road ran straight as an arrow flies, straight into the deep-blue pit of sky beneath the moon, a white and shining road between the singing nightingales, and along it he went, running now and leaping, and now walking and rejoicing, in the clothes his mother had made for him with tireless, loving hands. The road was deep in dust, but that for him was only soft whiteness; and as he went a great dim moth came fluttering round his wet and shimmering and hastening figure. At first he did not heed the moth, and then he waved his hands at it, and made a sort of dance with it as it circled round his head. “Soft moth!” he cried, “dear moth! And wonderful night, wonderful night of the world! Do you think my clothes are beautiful, dear moth? As beautiful as your scales and all this silver vesture of the Earth and sky?”
@@ -17778,7 +17762,7 @@ Both the story and the controversy will be familiar to students of mediaeval Per
 ===Chinese===
 道德家说，珍珠比最璀璨的结晶宝石还要可爱，因为它是用一个生灵的痛苦凝成的。对此我无话可说，因为我对珍珠体会不到丝毫的迷恋。它们那朦胧的光泽一点也打动不了我。而关于那场由来已久的争论——《爱之珠》（the Pearl of Love）究竟是世上最残酷的故事，还只是一个讲美之不朽的雅致寓言——我也无法为自己下一断语。
 
-不论是这个故事，还是围绕它的那场论战，研究波斯（Persian）中古散文的人都不会陌生。故事本身不长，可对它的注疏，却堪称那个时代文学里可观的一部分。有人把它当作诗人的虚构，有人把它当作寓言，解释为这意思、那意思，或是别的什么意思。神学家们对它更是滔滔不绝地各抒己见，尤其喜欢把它和死后肉身的复元联系起来谈论；那些论述美学的作者也大把它当作一个譬喻来用。还有许多人认定，它所讲的乃是一件实事，简简单单、直截了当地真实。
+不论是这个故事，还是围绕它的那场论战，研究波斯（Persian）中古散文的人都不会陌生。故事本身不长，可对它的注疏，却堪称那个时代文学里可观的一部分。有人把它当作诗人的虚构，有人把它当作寓言，解释为这意思、那意思，或是别的什么意思。神学家们对它更是滔滔不绝地各抒己见，尤其喜欢把它和死后肉身的复元联系起来谈论；那些论述美学的作者也常常把它当作一个譬喻来用。还有许多人认定，它所讲的乃是一件实事，简简单单、直截了当地真实。
 
 ===Original===
 The story is laid in North India, which is the most fruitful soil for sublime love stories of all the lands in the world. It was in a country of sunshine and lakes and rich forests and hills and fertile valleys; and far away the great mountains hung in the sky, peaks, crests, and ridges of inaccessible and eternal snow. There was a young Prince, lord of all the land; and he found a maiden of indescribable beauty and delightfulness and he made her his Queen and laid his heart at her feet. Love was theirs, full of joys and sweetness, full of hope, exquisite, brave and marvellous love, beyond anything you have ever dreamt of love. It was theirs for a year and a part of a year; and then suddenly, because of some venomous sting that came to her in a thicket, she died.
@@ -17786,7 +17770,7 @@ The story is laid in North India, which is the most fruitful soil for sublime lo
 She died and for a while the Prince was utterly prostrated. He was silent and motionless with grief. They feared he might kill himself, and he had neither sons nor brothers to succeed him. For two days and nights he lay upon his face, fasting, across the foot of the couch which bore her calm and lovely body. Then he arose and ate, and went about very quietly like one who has taken a great resolution. He caused her body to be put in a coffin of lead mixed with silver, and for that he had an outer coffin made of the most precious and scented woods wrought with gold, and about that there was to be a sarcophagus of alabaster, inlaid with precious stones. And while these things were being done he spent his time for the most part by the pools and in the garden-houses and pavilions and groves and in those chambers in the palace where they two had been most together, brooding upon her loveliness. He did not rend his garments nor defile himself with ashes and sackcloth as the custom was, for his love was too great for such extravagances. At last he came forth again among his councillors and before the people, and told them what he had a mind to do.
 
 ===Chinese===
-故事的背景设在北印度（North India），在天下所有的国土之中，那里是最能孕育崇高爱情故事的沃土。那是一片充满阳光、湖泊、丰茂森林、山峦与肥沃谷地的国度；极目远眺，巍峨的大山悬于天际，那终古不化、人迹难至的积雪构成无数山尖、峰峦和山脊。那片土地属于一位年轻的王子（Prince），他是全境的主人；他寻得了一位美得无法形容、令人欢悦无穷的少女，立她为王后（Queen），将自己的心放在了她的脚下。爱，是属于他们的——满溢着欢愉与甜蜜，满溢着希望，那一份精致、勇敢、奇绝的爱，远胜过你曾梦见过的任何爱情。这份爱属于他们整整一年，又一年有余；随后，猝不及防地，因为她在丛林里被什么毒物所蛰，她死去了。
+故事的背景设在北印度（North India），在天下所有的国土之中，那里是最能孕育崇高爱情故事的沃土。那是一片充满阳光、湖泊、丰茂森林、山峦与肥沃谷地的国度；极目远眺，巍峨的大山悬于天际，那终古不化、人迹难至的积雪构成无数山尖、峰峦和山脊。那片土地属于一位年轻的王子（Prince），他是全境的主人；他寻得了一位美得无法形容、令人欢悦无穷的少女，立她为王后（Queen），将自己的心放在了她的脚下。爱，是属于他们的——满溢着欢愉与甜蜜，满溢着希望，那一份精致、勇敢、奇绝的爱，远胜过你曾梦见过的任何爱情。这份爱属于他们整整一年，又多出些许时日；随后，猝不及防地，因为她在丛林里被什么毒物所蜇，她死去了。
 
 她死了，王子有一阵子完全垮了下来。他悲不自胜，不声不响，纹丝不动。旁人都怕他寻短见，而他既无子嗣，又无兄弟可以继位。两天两夜，他俯卧在她那安详而美丽的遗体所卧的榻足前，水米不进。然后他起身进食，行动极其沉静，像一个已经下了大决心的人。他命人将她的遗体盛入一具铅银合铸的棺中，又为它打造了一具外椁，用最名贵、最芬芳的木料制成，上嵌金饰；外椁之外，再套一具雪花石膏（alabaster）的石椁，镶满了宝石。在这些事进行之际，他大半的时光都消磨在池畔、园中亭阁、轩榭、林丛之间，以及宫里他们二人最常相伴的那几间内室里，沉浸地冥想她的可爱。他并不撕裂衣裳，也不按风俗用炉灰和麻衣来玷污自己，因为他的爱太过深重，容不得这些铺张做作。到了最后，他再次出现在群臣与百姓之间，把自己心里打算要做的事告诉了他们。
 
@@ -17796,11 +17780,9 @@ He said he could never more touch woman, he could never more think of them, and 
 And this his councillors and people permitted him to do, and so he did.
 
 ===Chinese===
-他说，他此生再不会去触碰女人，再不会去想她们；因此他将择一合适的少年收为嗣子，加以调教，好让他担当得起这份重任；至于他自己，身为王子该尽的职责，他仍会恰如其分地一一尽到；但除此之外的一切，他都要把自己的全部心力、全部精力、全部财富，凡是他所能支配的一切，统统献出去，只为造起一座配得上他那位无可比拟、心爱而永失的爱人的纪念之物。那要是一座尽善尽美、风姿与美俱备的建筑，胜过古往今来任何建筑所曾经是或所能是的模样，使它直到时间的尽头都是一桩奇迹，使世人珍之、重之、谈论它、渴望一睹它的真容，从天下四方前来瞻仰，并借此记起、唤起他王后的姓名与音容。他说，这座建筑，就叫做《爱之珠》。
+他说，他此生再不会去触碰女人，再不会去想她们；因此他将择一合适的少年收为嗣子，加以调教，好让他担当得起这份重任；至于他自己，身为王子该尽的职责，他仍会恰如其分地一一尽到；但除此之外的一切，他都要把自己的全部心力、全部精力、全部财富，凡是他所能支配的一切，统统献出去，只为造起一座配得上他那位无可比拟、心爱而永失的爱人的纪念之物。那要是一座尽善尽美、风姿与美俱备的建筑，胜过古往今来任何建筑所曾经是或所能是的模样，使它直到时间的尽头都是一桩奇迹，使世人珍之、重之、谈论它、渴望一睹它的真容，从天下四方前来瞻仰，并借此记起、唤起他王后的姓名与音容。他说，这座建筑，就叫做“爱之珠”。
 
 他的群臣和百姓都应允了他这么做，他也就这么做了。
-
----
 
 ===Original===
 Year followed year, and all the years he devoted himself to building and adorning the Pearl of Love. A great foundation was hewn out of the living rock in a place whence one seemed to be looking at the snowy wilderness of the great mountain across the valley of the world. Villages and hills there were, a winding river, and very far away three great cities. Here they put the sarcophagus of alabaster beneath a pavilion of cunning workmanship; and about it there were set pillars of strange and lovely stone and wrought and fretted walls, and a great casket of masonry bearing a dome and pinnacles and cupolas, as exquisite as a jewel. At first the design of the Pearl of Love was less bold and subtle than it became later. At first it was smaller and more wrought and encrusted; there were many pierced screens and delicate clusters of rosy-hued pillars, and the sarcophagus lay like a child that sleeps among flowers. The first dome was covered with green tiles, framed and held together by silver, but this was taken away again because it seemed close, because it did not soar grandly enough for the broadening imagination of the Prince.
@@ -17808,9 +17790,9 @@ Year followed year, and all the years he devoted himself to building and adornin
 For by this time he was no longer the graceful youth who had loved the girl Queen. He was now a man, grave and intent, wholly set upon the building of the Pearl of Love. With every year of effort he had learnt new possibilities in arch and wall and buttress; he had acquired greater power over the material he had to use and he had learnt of a hundred stones and hues and effects that he could never have thought of in the beginning. His sense of colour had grown finer and colder; he cared no more for the enamelled gold-lined brightness that had pleased him first, the brightness of an illuminated missal; he sought now for blue colourings like the sky and for the subtle hues of great distances, for recondite shadows and sudden broad floods of purple opalescence and for grandeur and space. He wearied altogether of carvings and pictures and inlaid ornamentation and all the little careful work of men. “Those were pretty things,” he said of his earlier decorations; and had them put aside into subordinate buildings where they would not hamper his main design. Greater and greater grew his artistry. With awe and amazement people saw the Pearl of Love sweeping up from its first beginnings to a superhuman breadth and height and magnificence. They did not know clearly what they had expected, but never had they expected so sublime a thing as this. “Wonderful are the miracles,” they whispered, “that love can do,” and all the women in the world, whatever other loves they had, loved the Prince for the splendour of his devotion.
 
 ===Chinese===
-年复一年，岁复一岁，他把所有的年头都用来建造和装点《爱之珠》。从原生岩石里凿出了一处宏大的基址，所在之地，仿佛让人正遥遥望着那座大山上的雪之荒原，相隔着一个尘世之谷。四下里有村落、有丘陵，有一条蜿蜒的河，极远处还有三座大城。雪花石膏的石椁便安置在此处一座精工巧构的亭阁之下；环绕它的，是奇异而可爱的石柱、雕镂繁复的墙垣，还有一口巨大的砖石外椁，承着一座圆顶、若干尖塔与小圆顶，精致得有如一颗宝石。起初，《爱之珠》的设计还没有后来那样大胆而精微。起初它小些，也更雕琢满饰；有许多镂空的屏壁和一簇簇秀美的玫瑰色石柱，石椁躺在其间，像一个酣睡于花丛中的孩子。头一座穹顶覆着绿瓦，以银为框、为箍，把它拢在一起；可它不久便被拆去了，因为它显得逼仄，因为它还不够恢弘高远，配不上王子日益开阔的想象。
+年复一年，岁复一岁，他把所有的年头都用来建造和装点“爱之珠”。从原生岩石里凿出了一处宏大的基址，所在之地，仿佛让人正遥遥望着那座大山上的雪之荒原，相隔着一个尘世之谷。四下里有村落、有丘陵，有一条蜿蜒的河，极远处还有三座大城。雪花石膏的石椁便安置在此处一座精工巧构的亭阁之下；环绕它的，是奇异而可爱的石柱、雕镂繁复的墙垣，还有一口巨大的砖石外椁，承着一座圆顶、若干尖塔与小圆顶，精致得有如一颗宝石。起初，“爱之珠”的设计还没有后来那样大胆而精微。起初它小些，也更雕琢满饰；有许多镂空的屏壁和一簇簇秀美的玫瑰色石柱，石椁躺在其间，像一个酣睡于花丛中的孩子。头一座穹顶覆着绿瓦，以银为框、为箍，把它拢在一起；可它不久便被拆去了，因为它显得逼仄，因为它还不够恢弘高远，配不上王子日益开阔的想象。
 
-因为到这个时候，他早已不再是当年那个钟爱着少女王后的翩翩少年了。他如今是个庄重专注的男子，把整个心神都放在《爱之珠》的建造上。每多一年的努力，他都在拱门、墙壁和扶壁里习得新的可能；他对所用的材料有了更深的驾驭，他认识了上百种石材、色调与效果，都是他当初断然想不到的。他对色彩的趣味变得更精微，也更冷峻；他不再喜欢那一开始让他心动的、如彩绘弥撒书般亮堂堂的珐琅嵌金的光泽；他如今追寻的是天空一般的青蓝，是极远处那种幽微的色调，是幽深难明的阴影，是忽然大片大片倾泻而下的紫色珠光，追寻一种壮阔与空阔。他全然厌倦了雕刻、图画、镶嵌的纹饰，厌倦了一切由人力精雕细琢的小巧功夫。“那些玩意儿是挺漂亮，”他这样评说自己早年的装饰；便命人把它们挪到附属的建筑里去，免得妨碍他总体的设计。他的艺术造诣一日高过一日。人们怀着敬畏与惊叹，眼看着《爱之珠》从最初的雏形扶摇直上，长成一种超乎人世的广度、高度与辉煌。他们原本也说不清自己期待的是什么，但从未想过竟能见到这样崇高的一件物事。“爱所能行的奇迹，”他们低声议论着，“真是不可思议啊，”而天下的女子，无论各自还有着怎样的爱恋，都因王子这份挚爱的光辉而爱上了他。
+因为到这个时候，他早已不再是当年那个钟爱着少女王后的翩翩少年了。他如今是个庄重专注的男子，把整个心神都放在“爱之珠”的建造上。每多一年的努力，他都在拱门、墙壁和扶壁里习得新的可能；他对所用的材料有了更深的驾驭，他认识了上百种石材、色调与效果，都是他当初断然想不到的。他对色彩的趣味变得更精微，也更冷峻；他不再喜欢那一开始让他心动的、如彩绘弥撒书般亮堂堂的珐琅嵌金的光泽；他如今追寻的是天空一般的青蓝，是极远处那种幽微的色调，是幽深难明的阴影，是忽然大片大片倾泻而下的紫色珠光，追寻一种壮阔与空阔。他全然厌倦了雕刻、图画、镶嵌的纹饰，厌倦了一切由人力精雕细琢的小巧功夫。“那些玩意儿是挺漂亮，”他这样评说自己早年的装饰；便命人把它们挪到附属的建筑里去，免得妨碍他总体的设计。他的艺术造诣一日高过一日。人们怀着敬畏与惊叹，眼看着“爱之珠”从最初的雏形扶摇直上，长成一种超乎人世的广度、高度与辉煌。他们原本也说不清自己期待的是什么，但从未想过竟能见到这样崇高的一件物事。“爱所能行的奇迹，”他们低声议论着，“真是不可思议啊，”而天下的女子，无论各自还有着怎样的爱恋，都因王子这份挚爱的光辉而爱上了他。
 
 ===Original===
 Through the middle of the building ran a great aisle, a vista, that the Prince came to care for more and more. From the inner entrance of the building he looked along the length of an immense pillared gallery and across the central area from which the rose-hued columns had long since vanished, over the top of the pavilion under which lay the sarcophagus, through a marvellously designed opening, to the snowy wildernesses of the great mountain, the Lord of all Mountains, two hundred miles away. The pillars and arches and buttresses and galleries soared and floated on either side, perfect yet unobtrusive, like great archangels waiting in the shadows about the presence of God. When men saw that austere beauty for the first time they were exalted, and then they shivered and their hearts bowed down.
@@ -17832,13 +17814,13 @@ At last he spoke. He pointed.
 ===Chinese===
 一条宏大的廊道，一道深远的景致，贯穿建筑的正中，王子对它越来越放在心上。从建筑的内门入口朝里望去，他的目光沿着一条列柱如林的长廊延伸，越过中央那片早已撤去玫瑰色石柱的空地，越过安放石椁的那座亭阁的顶，穿过一处设计得神乎其神的开口，一直投向那座大山——万山之主——的雪之荒原，远在两百英里之外。两侧的柱、拱、扶壁和回廊高高耸起、飘飘浮动，完美而不张扬，如同侍立在上帝左右阴影中的几位大天使。人初次见到那一份清峻之美，先是心神为之一扬，继而不禁一颤，心便低低地垂了下去。
 
-王子常常来到那里伫立，望着那道景致，心潮翻涌，却仍不觉得全然满足。他感到《爱之珠》在他大功告成之前，似乎还有一件事要他去做。他总要下令这里做点小小的改动，或是把近来刚改过的地方再改回去。后来有一天，他说，没有那座亭阁，石椁会显得更加明净简洁；他定定地端详了很久，便命人把亭阁拆去、移走。
+王子常常来到那里伫立，望着那道景致，心潮翻涌，却仍不觉得全然满足。他感到“爱之珠”在他大功告成之前，似乎还有一件事要他去做。他总要下令这里做点小小的改动，或是把近来刚改过的地方再改回去。后来有一天，他说，没有那座亭阁，石椁会显得更加明净简洁；他定定地端详了很久，便命人把亭阁拆去、移走。
 
 第二天他来了，一言不发；再一天，又一天，也都是如此。然后整整两天，他索性没有露面。之后他回来了，带回一位建筑师、两名工匠头领和一小队随从。
 
 他们一齐站着，默默聚作一小群，置身于自己所成就的那一片宁静而恢弘之中。它的完美里已寻不见一丝劳作的痕迹。仿佛那位主掌自然之美的神，已亲手把他们这件造物收归己有了。
 
-只有一处打破了这绝对的和谐。那石椁，多少有些不相称。自早年起，它便从未被放大过——其实又怎能把它放大呢？——它刺目；它截断了那道流畅的线条。那石椁里盛着铅银合铸的棺，那棺里盛着王后——这位可爱而不朽的、这一切美的缘起。可如今，那石椁却仿佛只是《爱之珠》那条宏大景致里，一个不调和地横陈着的小小的暗色长方块。就像是有人在水晶般的天海之上，遗落了一只小小的手提箱。
+只有一处打破了这绝对的和谐。那石椁，多少有些不相称。自早年起，它便从未被放大过——其实又怎能把它放大呢？——它刺目；它截断了那道流畅的线条。那石椁里盛着铅银合铸的棺，那棺里盛着王后——这位可爱而不朽的、这一切美的缘起。可如今，那石椁却仿佛只是“爱之珠”那条宏大景致里，一个不调和地横陈着的小小的暗色长方块。就像是有人在水晶般的天海之上，遗落了一只小小的手提箱。
 
 王子沉思良久，但没有人知道他心里掠过的是怎样的念头。
 

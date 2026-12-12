@@ -26,13 +26,14 @@ Miriam made interrogative signs, which Pelagia understood as asking her whether 
 "I have watched here all day! They refused me admittance below. Beware of Wulf, of everyone. Do not stir from your chamber. There is a plot to carry you off tonight, and give you up to your brother the monk; you are betrayed; be brave!"
 
 ===Chinese===
+
 终于，一声低低的口哨把她从梦中惊醒。她抬起头。隔着那条窄巷，从对面宅子女儿墙的一个雉堞后面，有明亮的眼睛正向她窥视。她恼怒地挪动身子，想躲开那目光。
 
 口哨声又响了一次，一颗脑袋小心翼翼地从墙头探了出来。……是米利暗（Miriam）。佩拉吉娅四下里仔细望了望，便走上前去。这老妖婆找她做什么？
 
 米利暗做出询问的手势，佩拉吉娅明白那是问她是否独自一人；她才一示意说自己并非独处，米利暗便探出身来，朝她脚边抛过一封系着小石子的信，随即又隐没了。
 
-「我在这里守了一整天！楼下那些人不许我进去。当心沃尔夫·奥维达之子（Wulf），当心每一个人。千万别踏出你的寝居半步。今夜有人设下计谋，要把你劫走，交给你的修士哥哥；你已被人出卖了；要勇敢！」
+「我在这里守了一整天！楼下那些人不许我进去。当心沃尔夫·奥维达之子（Wulf），当心每一个人。千万别踏出你的寝居半步。今夜有人设下计谋，要把你劫走，交给你的修士弟弟；你已被人出卖了；要勇敢！」
 
 ===Original===
 Pelagia read it with blanching cheek and staring eyes; and took, at least, the last part of Miriam's advice. For walking down the stair, she passed proudly through her own rooms, and commanding back the girls who would have stayed her, with a voice and gesture at which they quailed, went straight down, the letter in her hand, to the apartment where the Amal usually spent his midday hours.
@@ -84,9 +85,10 @@ As she approached the door, she heard loud voices within. … His!—yes; but Wu
 "A very good thought!" said Wulf, and came out instantly for the purpose of putting it in practice.
 
 ===Chinese===
+
 「奥丁（Odin）啊！我恨不得此刻就在他们中间！」
 
-「且等全城起事。今日若无一場暴乱过去，我便什么都不懂了。财宝都已装上船了，是不是？」
+「且等全城起事。今日若无一场暴乱便过去了，我便什么都不懂了。财宝都已装上船了，是不是？」
 
 「是的，桨船也都齐备了。我整整一上午像马一样在那上面卖力，因为你也不许我干别的。而你说戈德里克·厄门里克之子（Goderic）要到天黑才能从宫里回来！」
 
@@ -142,6 +144,7 @@ She could not utter the dreaded name.
 Wulf could not trust himself to speak; but he bowed his head in acquiescence.
 
 ===Chinese===
+
 佩拉吉娅睁大双眼仰望他，仿佛她的心正缓缓领受某个浩大的新念头，那念头之沉重已叫她心智摇摇欲坠。随后她缓缓站起身来。
 
 「他本可以做非洲的皇帝。」
@@ -153,8 +156,6 @@ Wulf could not trust himself to speak; but he bowed his head in acquiescence.
 她说不出那个叫她心惊的名字。
 
 沃尔夫不敢信口开河；只得点了点头，表示应承。
-
----
 
 ===Original===
 "Yes—I will go—up into the desert—with Philammon—and you shall never hear of me again. And I will be a nun, and pray for him, that he may be a great king, and conquer all the world. You will tell him why I went away, will you not? Yes, I will go—now, at once—"
@@ -210,7 +211,8 @@ She went slowly, firmly, proudly, into the well-known chamber. … She threw her
 "Yes! … Let it be with this, if it must be. And it must be. I cannot bear it! Anything but shame! To have fancied all my life—vain fool that I was!—that everyone loved and admired me, and to find that they were despising me, hating me, all along! Those students at the lecture-room door told me I was despised. The old monk told me so—Fool that I was! I forgot it next day!—For he—he loved me still!—All—how could I believe them, till his own lips had said it? … Intolerable! … And yet women as bad as I am have been honoured—when they were dead. What was that song which I used to sing about Epicharis, who hung herself in the litter, and Leaina, who bit out her tongue, lest the torture should drive them to betray their lovers? There used to be a statue of Leaina, they say, at Athens—a lioness without a tongue. … And whenever I sang the song, the theatre used to rise, and shout, and call them noble and blessed. … I never could tell why then; but I know now!—I know now! Perhaps they may call me noble, after all. At least, they may say 'She was a—a—but she dare die for the man she loved!'.… Ay, but God despises me too, and elates me. He will send me to eternal fire. Philammon said so—though he was my brother. The old monk said so—though he wept as he said it. … The flames of hell forever! Oh, not forever! Great, dreadful God! Not forever! Indeed, I did not know! No one taught me about right and wrong, and I never knew that I had been baptized—Indeed, I never knew! And it was so pleasant—so pleasant to be happy, and praised, and loved, and to see happy faces round me. How could I help it? The birds there who are singing in the darling, beloved court—they do what they like, and Thou art not angry with them for being happy! And Thou wilt not be more cruel to me than to them, great God—for what did I know more than they? Thou hast made the beautiful sunshine, and the pleasant, pleasant world, and the flowers, and the birds—Thou wilt not send me to burn forever and ever? Will not a hundred years be punishment enough—or a thousand? Oh God! is not this punishment enough already—to have to leave him, just as just as I am beginning to long to be good, and to be worthy of him? … Oh, have mercy—mercy—mercy—and let me go after I have been punished enough! Why may I not turn into a bird, or even a worm, and come back again out of that horrible place, to see the sun shine, and the flowers grow once more? Oh, am I not punishing myself already? Will not this help to atone? … Yes—I will die!—and perhaps so God may pity me!"
 
 ===Chinese===
-「好罢！……便用这把剑罢，倘若必须如此。而这是必须的。我受不了啦！什么都能受，唯独耻辱不能！我一生都自以为——我这虚荣的痴人！——人人都爱我、赞赏我，到头来才发现他们一直在轻蔑我、憎恨我！讲学堂门口那些学子曾说我为人所轻。那老修士也曾这样对我说——我这痴人！第二天我便把它忘了！——因为他——他仍然爱我！——是啊——在他们亲口说出之前，我怎能信他们？……不堪忍受！……然而和我一样坏的女人，也曾受过人敬重——当她们死了之后。我从前常唱的那支歌，唱的不是埃皮卡里斯（Epicharis）在肩舆里自缢、莱阿伊娜（Leaina）咬掉了自己的舌头，唯恐酷刑逼她们出卖所爱之人么？据说雅典（Athens）曾有一尊莱阿伊娜的像——一头没有舌头的母狮。……每逢我唱那支歌，满剧院的人都要起立、欢呼，称她们高贵、称她们有福。……那时我总不明白是为了什么；可如今我明白了！——如今我明白了！或许，他们到底也会称我高贵。至少，他们也许会说：『她是个——是个——可是她敢为所爱之人去死！』。……哎呀，可是上帝也鄙弃我、厌弃我。祂要把我送进永火里去。菲拉蒙这样说过——虽则他是我的哥哥。那老修士也这样说过——虽则他说时流了泪。……地狱的烈火，永远、永远！噢，不要永远！伟大而可畏的上帝啊！不要永远！实在的，我原本不知道！没有人教过我何为善恶，我也从不知道自己曾受过洗——实在的，我从来不知道！而那日子多么快活——多么快活啊，做快乐的人、受称赞、受宠爱，看见周围都是快活的面庞。我怎能由得自己呢？那边那个叫我心疼、叫我钟爱的小院里唱歌的鸟儿——它们爱做什么便做什么，它们因快乐，祢并不向它们发怒！伟大的上帝啊，祢对我总不至于比对它们更残酷罢——因为我所知的，哪里比它们多呢？祢造了那美丽的阳光，造了这快活、快活的世界，造了那些花草、那些飞鸟——祢总不至于叫我永永远远地燃烧罢？难道一百年还不够抵罪——或者一千年？噢，上帝啊！眼下这刑罚难道还不够——正当我刚起意要行善、要配得上他，却不得不离开他？……噢，开恩罢——开恩罢——开恩罢——等我受够了刑，便放我走罢！为什么我不能变作一只鸟，甚至一条虫，从那可怖之处再回到世上来，再看一看阳光、再看一看花开？噢，我不是已经在惩罚自己了么？这难道不能稍稍抵罪？……是——我愿意死！——或许上帝见我如此，便会怜悯我！」
+
+「好罢！……便用这把剑罢，倘若必须如此。而这是必须的。我受不了啦！什么都能受，唯独耻辱不能！我一生都自以为——我这虚荣的痴人！——人人都爱我、赞赏我，到头来才发现他们一直在轻蔑我、憎恨我！讲学堂门口那些学子曾说我为人所轻。那老修士也曾这样对我说——我这痴人！第二天我便把它忘了！——因为他——他仍然爱我！——是啊——在他们亲口说出之前，我怎能信他们？……不堪忍受！……然而和我一样坏的女人，也曾受过人敬重——当她们死了之后。我从前常唱的那支歌，唱的不是埃皮卡里斯（Epicharis）在肩舆里自缢、莱阿伊娜（Leaina）咬掉了自己的舌头，唯恐酷刑逼她们出卖所爱之人么？据说雅典（Athens）曾有一尊莱阿伊娜的像——一头没有舌头的母狮。……每逢我唱那支歌，满剧院的人都要起立、欢呼，称她们高贵、称她们有福。……那时我总不明白是为了什么；可如今我明白了！——如今我明白了！或许，他们到底也会称我高贵。至少，他们也许会说：『她是个——是个——可是她敢为所爱之人去死！』。……哎呀，可是上帝也鄙弃我、厌弃我。祂要把我送进永火里去。菲拉蒙这样说过——虽则他是我的弟弟。那老修士也这样说过——虽则他说时流了泪。……地狱的烈火，永远、永远！噢，不要永远！伟大而可畏的上帝啊！不要永远！实在的，我原本不知道！没有人教过我何为善恶，我也从不知道自己曾受过洗——实在的，我从来不知道！而那日子多么快活——多么快活啊，做快乐的人、受称赞、受宠爱，看见周围都是快活的面庞。我怎能由得自己呢？那边那个叫我心疼、叫我钟爱的小院里唱歌的鸟儿——它们爱做什么便做什么，它们因快乐，祢并不向它们发怒！伟大的上帝啊，祢对我总不至于比对它们更残酷罢——因为我所知的，哪里比它们多呢？祢造了那美丽的阳光，造了这快活、快活的世界，造了那些花草、那些飞鸟——祢总不至于叫我永永远远地燃烧罢？难道一百年还不够抵罪——或者一千年？噢，上帝啊！眼下这刑罚难道还不够——正当我刚起意要行善、要配得上他，却不得不离开他？……噢，开恩罢——开恩罢——开恩罢——等我受够了刑，便放我走罢！为什么我不能变作一只鸟，甚至一条虫，从那可怖之处再回到世上来，再看一看阳光、再看一看花开？噢，我不是已经在惩罚自己了么？这难道不能稍稍抵罪？……是——我愿意死！——或许上帝见我如此，便会怜悯我！」
 
 ===Original===
 And with trembling hands she drew the sword from its sheath and covered the blade with kisses.

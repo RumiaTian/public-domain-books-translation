@@ -60,7 +60,8 @@ The conditions were all favorable to story-telling. There was an autumnal languo
 “Dave use’ ter b’long ter my ole marster,” said Julius; “he wuz raise’ on dis yer plantation, en I kin ’member all erbout ’im, fer I wuz ole ’nuff ter chop cotton w’en it all happen’. Dave wuz a tall man, en monst’us strong: he could do mo’ wuk in a day dan any yuther two niggers on de plantation. He wuz one er dese yer solemn kine er men, en nebber run on wid much foolishness, like de yuther darkies. He use’ ter go out in de woods en pray; en w’en he hear de han’s on de plantation cussin’ en gwine on wid dere dancin’ en foolishness, he use’ ter tell ’em ’bout religion en jedgmen’-day, w’en dey would haf ter gin account fer eve’y idle word en all dey yuther sinful kyarin’s-on.
 
 ===Chinese===
-「戴夫从前往在俺老主人家里，」朱利叶斯说，「他就是在这座庄园上生养大的，他的事俺桩桩件件都记得，因为事情发生的当儿，俺已经到了下地锄棉花的年纪。戴夫是个高个子，力气大得吓人：他一天干的活，比庄上随便哪两个黑人加起来还多。他是那种板正持重的男人，不像别的黑人那样疯跑胡闹。他常到树林子里去祷告；听见庄上的劳力骂脏话、又跳舞又胡闹的时候，他就跟他们讲宗教、讲审判日，讲到头来人人都得为自己说过的每一句闲话、干下的其他种种罪过一一交账。」
+
+「戴夫从前是俺老主人家的人，」朱利叶斯说，「他就是在这座庄园上生养大的，他的事俺桩桩件件都记得，因为事情发生的当儿，俺已经到了下地锄棉花的年纪。戴夫是个高个子，力气大得吓人：他一天干的活，比庄上随便哪两个黑人加起来还多。他是那种板正持重的男人，不像别的黑人那样疯跑胡闹。他常到树林子里去祷告；听见庄上的劳力骂脏话、又跳舞又胡闹的时候，他就跟他们讲宗教、讲审判日，讲到头来人人都得为自己说过的每一句闲话、干下的其他种种罪过一一交账。」
 
 ===Original===
 “Dave had l’arn’ how ter read de Bible. Dey wuz a free nigger boy in de settlement w’at wuz monst’us smart, en could write en cipher, en wuz alluz readin’ books er papers. En Dave had hi’ed dis free boy fer ter l’arn ’im how ter read. Hit wuz ’g’in’ de law, but co’se none er de niggers didn’ say nuffin ter de w’ite folks ’bout it. Howsomedever, one day Mars Walker﻿—he wuz de oberseah﻿—foun’ out Dave could read. Mars Walker wa’n’t nuffin but a po’ bockrah, en folks said he couldn’ read ner write hisse’f, en co’se he didn’ lack ter see a nigger w’at knowed mo’ d’n he did; so he went en tole Mars Dugal’. Mars Dugal’ sont fer Dave, en ax’ ’im ’bout it.
@@ -112,7 +113,8 @@ The conditions were all favorable to story-telling. There was an autumnal languo
 “Dave wuz one er dese yer men w’at didn’ keer much fer de gals﻿—leastways he didn’ ’tel Dilsey come ter de plantation. Dilsey wuz a monst’us peart, good-lookin’, gingybread-colored gal﻿—one er dese yer high-steppin’ gals w’at hol’s dey heads up, en won’ stan’ no foolishness fum no man. She had b’long’ ter a gemman over on Rockfish, w’at died, en whose ’state ha’ ter be sol’ fer ter pay his debts. En Mars Dugal’ had be’n ter de oction, en w’en he seed dis gal a-cryin’ en gwine on ’bout bein’ sol’ erway fum her ole mammy, Aun’ Mahaly, Mars Dugal’ bid ’em bofe in, en fotch ’em ober ter our plantation.
 
 ===Chinese===
-「戴夫本是那种对姑娘们不上心的男人——至少在迪尔西来到庄园上之前是这样。迪尔西是个顶活泼、顶标致的姜饼色皮肤的姑娘——就是那种高昂着头、哪个男人也别想在她跟前造次的高傲姑娘。她从前往在罗克菲什那边一位绅士家，绅士死了，产业得变卖抵债。杜加尔老爷去参加了那场拍卖，见这姑娘哭哭啼啼，伤心要被卖走、离开她老娘马哈利大娘，便把娘儿俩一并买下，带回了我们庄园。」
+
+「戴夫本是那种对姑娘们不上心的男人——至少在迪尔西来到庄园上之前是这样。迪尔西是个顶活泼、顶标致的姜饼色皮肤的姑娘——就是那种高昂着头、哪个男人也别想在她跟前造次的高傲姑娘。她从前属于罗克菲什那边一位绅士，绅士死了，产业得变卖抵债。杜加尔老爷去参加了那场拍卖，见这姑娘哭哭啼啼，伤心要被卖走、离开她老娘马哈利大娘，便把娘儿俩一并买下，带回了我们庄园。」
 
 ===Original===
 “De young nigger men on de plantation wuz des wil’ atter Dilsey, but it didn’ do no good, en none un ’em couldn’ git Dilsey fer dey junesey,2 ’tel Dave ’mence’ fer ter go roun’ Aun’ Mahaly’s cabin. Dey wuz a fine-lookin’ couple, Dave en Dilsey wuz, bofe tall, en well-shape’, en soopl’. En dey sot a heap by one ernudder. Mars Dugal’ seed ’em tergedder one Sunday, en de nex’ time he seed Dave atter dat, sezee:﻿—
@@ -136,7 +138,8 @@ The conditions were all favorable to story-telling. There was an autumnal languo
 “Dave en Dilsey made up dere min’s fer ter git married long ’bout Christmas time, w’en dey’d hab mo’ time fer a weddin’. But ’long ’bout two weeks befo’ dat time ole mars ’mence’ ter lose a heap er bacon. Eve’y night er so somebody ’ud steal a side er bacon, er a ham, er a shoulder, er sump’n, fum one er de smoke-’ouses. De smoke-’ouses wuz lock’, but somebody had a key, en manage’ ter git in some way er ’nudder. Dey’s mo’ ways ’n one ter skin a cat, en dey’s mo’ d’n one way ter git in a smoke-’ouse﻿—leastways dat’s w’at I hearn say. Folks w’at had bacon fer ter sell didn’ hab no trouble ’bout gittin’ rid un it. Hit wuz ’g’in’ de law fer ter buy things fum slabes; but Lawd! dat law didn’ ’mount ter a hill er peas. Eve’y week er so one er dese yer big covered waggins would come ’long de road, peddlin’ terbacker en w’iskey. Dey wuz a sight er room in one er dem big waggins, en it wuz monst’us easy fer ter swop off bacon fer sump’n ter chaw er ter wa’m yer up in de wintertime. I s’pose de peddlers didn’ knowed dey wuz breakin’ de law, caze de niggers alluz went at night, en stayed on de dark side er de waggin; en it wuz mighty hard fer ter tell *w’at* kine er folks dey wuz.
 
 ===Chinese===
-「戴夫和迪尔西拿定了主意，打算赶圣诞节前后成亲，那时节办婚礼能宽裕些。可就在婚期前两个礼拜上下，老主人开始丢腊肉。隔三差五，就有人从哪间熏肉房里偷走一扇腊肉，一只火腿，一条前腿，或是别的什么。熏肉房都上了锁，可有人手里有钥匙，总有法子钻得进去。剥猫皮的法子不止一种，进熏肉房的门道也不止一条——反正外头是这么传的。手里有腊肉要出手的人，不愁脱不了手。向奴隶买东西是犯法的；可老天爷！那法律连一堆豌豆都不值。隔一两个礼拜，就有一辆那种带篷的大货车顺着大路过来，贩烟叶，卖威士忌。那样的大车肚量大得很，拿腊肉换点什么嚼头、换点什么冬天暖身的东西，再容易不过。俺估摸那些货郎未必知道自己是在犯法，因为黑人都挑夜里去，还专拣车子背光的那一面待着；那车上究竟是什么路数的人，实在难认得很。
+
+「戴夫和迪尔西拿定了主意，打算赶圣诞节前后成亲，那时节办婚礼能宽裕些。可就在婚期前两个礼拜上下，老主人开始丢腊肉。隔三差五，就有人从哪间熏肉房里偷走一扇腊肉，一只火腿，一条前腿，或是别的什么。熏肉房都上了锁，可有人手里有钥匙，总有法子钻得进去。剥猫皮的法子不止一种，进熏肉房的门道也不止一条——反正外头是这么传的。手里有腊肉要出手的人，不愁脱不了手。向奴隶买东西是犯法的；可老天爷！那法律连一堆豌豆都不值。隔一两个礼拜，就有一辆那种带篷的大货车顺着大路过来，贩烟叶，卖威士忌。那样的大车肚量大得很，拿腊肉换点什么嚼头、换点什么冬天暖身的东西，再容易不过。俺估摸那些货郎未必知道自己是在犯法，因为黑人都挑夜里去，还专拣车子背光的那一面待着；那暗处站着的究竟是什么路数的人，实在难认得很。
 
 ===Original===
 “Atter two er th’ee hund’ed er meat had be’n stole’, Mars Walker call all de niggers up one ebenin’, en tol’ ’em dat de fus’ nigger he cot stealin’ bacon on dat plantation would git sump’n fer ter ’member it by long ez he lib’. En he say he’d gin fi’ dollars ter de nigger w’at ’skiver’ de rogue. Mars Walker say he s’picion’ one er two er de niggers, but he couldn’ tell fer sho, en co’se dey all ’nied it w’en he ’cuse em un it.

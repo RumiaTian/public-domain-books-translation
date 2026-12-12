@@ -24,7 +24,7 @@ The alien ships slowed as they approached and spread out in a great fan-shaped c
 ===Chinese===
 "我们就安安静静地悬在这里，看看他们怎么做，"阿科特建议道。
 
-"古代水手号"号（Ancient Mariner）静静地悬停在逼近的庞大战斗舰队面前。在金色的阳光下，闪亮的船体如一件艺术品，等待着逼近的飞船。
+"古代水手号"（Ancient Mariner）静静地悬停在逼近的庞大战斗舰队面前。在金色的阳光下，闪亮的船体如一件艺术品，等待着逼近的飞船。
 
 外星飞船在接近时减速，展开成一个巨大的扇形新月阵。
 
@@ -38,7 +38,7 @@ The whole mighty fabric of the ship creaked as the titanic load came upon it. Th
 The mighty lux beams withstood the stress, however, and the ship came to a halt, then was swiftly backing away from the alien battle fleet.
 
 ===Chinese===
-突然，"古代水手号"号猛地一跃，以惊人的速度朝他们冲去，加速度之大，阿科特差点被震得失去意识。要不是飞船质量巨大，他早就晕过去了。要让如此巨大的质量产生那么大的加速度，需要巨大的力量——一股连敌方舰队都被震得摇晃的力量！
+突然，"古代水手号"猛地一跃，以惊人的速度朝他们冲去，加速度之大，阿科特差点被震得失去意识。要不是飞船质量巨大，他早就晕过去了。要让如此巨大的质量产生那么大的加速度，需要巨大的力量——一股连敌方舰队都被震得摇晃的力量！
 
 但尽管来得突然，阿科特还是成功将动力反转，利用分子驱动力抵消了外星人施加的引力。
 
@@ -70,9 +70,9 @@ Morey was startled for an instant as the ship and his companions disappeared aro
 Arcot turned and raced swiftly far off to one side, behind the strange ships, and hovered over the great cliff that made the edge of the cleft that was the river bed. Then he snapped the ship into full visibility.
 
 ===Chinese===
-"古代水手号"号突然向上跃起，速度快得敌舰上的人都看不清。然后，当他们转身追踪飞船的突然运动时——*它不见了！*
+"古代水手号"突然向上跃起，速度快得敌舰上的人都看不清。然后，当他们转身追踪飞船的突然运动时——*它不见了！*
 
-"古代水手号"号消失了！
+"古代水手号"消失了！
 
 当飞船和同伴在身边消失时，莫里一瞬间惊呆了，但他随即明白了发生了什么。阿科特启动了隐形装置！
 
@@ -130,7 +130,7 @@ The pale glow of the molecular beam reached out its ghostly finger and touched t
 Instantly, with the collapse of the beam that held it, the *Ancient Mariner* shot backward, away from the scene of the battle. Arcot snapped off the drive and turned on the invisibility apparatus. They hung motionless, silent and invisible in the air, awaiting developments.
 
 ===Chinese===
-突然，"古代水手号"号再次被猛烈地拉扯。显然，外星人没有被他们的力量展示吓倒，他们的射线再次抓住了地球人的飞船，以巨大的加速度拖拽着。但这次飞船朝城市方向飞去，被一座低矮坚固的建筑——保护射线投射器所在之处——的射线捕获。
+突然，"古代水手号"再次被猛烈地拉扯。显然，外星人没有被他们的力量展示吓倒，他们的射线再次抓住了地球人的飞船，以巨大的加速度拖拽着。但这次飞船朝城市方向飞去，被一座低矮坚固的建筑——保护射线投射器所在之处——的射线捕获。
 
 阿科特再次启动驱动飞船的强大动力单元，对抗射线的拉力。
 
@@ -140,7 +140,7 @@ Instantly, with the collapse of the beam that held it, the *Ancient Mariner* sho
 
 分子射线苍白的光芒伸出鬼魅般的手指，触碰了厚壁的射线投射器建筑。突然，一道能量释放的闪光，塔楼被高高抛向空中，只在地上留下一个巨大的坑洞。
 
-随着束缚射线的崩塌，"古代水手号"号立刻向后射出，远离战场。阿科特关闭驱动，启动隐形装置。他们一动不动地悬在空中，无声无息，隐形不见，等待事态发展。
+随着束缚射线的崩塌，"古代水手号"立刻向后射出，远离战场。阿科特关闭驱动，启动隐形装置。他们一动不动地悬在空中，无声无息，隐形不见，等待事态发展。
 
 ===Original===
 In close formation, one group of ships blocked the opening in the wall of rays that the removal of one projector building had caused. Three other ships went to investigate the wreck of the building that had fallen a mile away.
@@ -208,7 +208,7 @@ Arcot cut off the invisibility tubes. Instantly, all the enemy ships in the neig
 ===Chinese===
 阿科特看了看太阳。"我们现在在赤道以北很远的地方。我们飞到空气稀薄的高空，加速飞行，进入南温带。看看能不能在那里找到一些更倾向和平的人。"
 
-阿科特关闭了隐形管。瞬间，附近所有敌舰都转身以最高速度朝他们冲来。但闪闪发光的"古代水手号"号冲向深蓝色的天穹，片刻之后便消失在他们的视野中。
+阿科特关闭了隐形管。瞬间，附近所有敌舰都转身以最高速度朝他们冲来。但闪闪发光的"古代水手号"冲向深蓝色的天穹，片刻之后便消失在他们的视野中。
 
 "他们很有勇气，"阿科特俯瞰着沉入视线之外的城市说。"与已知的敌人作战，无论多么致命，所需要的勇气还不到与未知敌人力量——那种能拆山毁城、把堡垒像玩具一样抛向空中的力量——作战的四分之一。"
 

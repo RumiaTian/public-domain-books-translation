@@ -802,7 +802,8 @@ Mr. McCunn, having delivered his defence of the bourgeoisie, rose abruptly and 
 Dickson woke with a vague sense of irritation. As his recollections took form they produced a very unpleasant picture of Mr. John Heritage. The poet had loosened all his placid idols, so that they shook and rattled in the niches where they had been erstwhile so secure. Mr. McCunn had a mind of a singular candour, and was prepared most honestly at all times to revise his views. But by this iconoclast he had been only irritated and in no way convinced. “*Sich* poetry!” he muttered to himself as he shivered in his bath (a daily cold tub instead of his customary hot one on Saturday night being part of the discipline of his holiday). “And yon blethers about the workingman!” he ingeminated as he shaved. He breakfasted alone, having outstripped even the fishermen, and as he ate he arrived at conclusions. He had a great respect for youth, but a line must be drawn somewhere. “The man’s a child,” he decided, “and not like to grow up. The way he’s besotted on everything daft-like, if it’s only *new*. And he’s no rightly young either﻿—speaks like an auld dominie, whiles. And he’s rather impident,” he concluded, with memories of “Dogson.”﻿ ﻿… He was very clear that he never wanted to see him again; that was the reason of his early breakfast. Having clarified his mind by definitions, Dickson felt comforted. He paid his bill, took an affectionate farewell of the landlord, and at 7:30 precisely stepped out into the gleaming morning.
 
 ===Chinese===
-迪克森醒来，心头浮着一股说不清的恼意。随着回忆渐渐成形，约翰·赫里蒂奇先生在他脑中拼出了一幅极不愉快的画像。那位诗人把他安安稳稳的诸般偶像全摇松了，害得它们在原先安置得妥妥帖帖的壁龛里晃荡作响。麦坎先生心地坦率得出奇，随时都诚心诚意准备修正自己的见解。可对于这个捣毁圣像的人，他只觉得光火，丝毫没有被说服。“这号诗！”他在浴缸里打着哆嗦喃喃自语（每天洗冷水浴，代替他惯常的周六晚热水浴，是他这趟假日修身养性的功课之一）。“还有那些关于工人的胡吣！”他刮脸时又念叨了一遍。他连垂钓客们都起得早，独自用了早饭，边吃边得出了结论。他一向敬重青年，但总得有个界限。“此人是个孩子，”他断定，“而且看不出有长大的指望。他疯魔的那一路，桩桩件件都是糊涂行径，只要够*新*就行。再说他也算不得真年轻——说起话来倒像个老塾师似的，时不时。而且他相当没规矩，”他末了下了断语，脑子里冒出“狗逊”那一声。……他心里明明白白，再也不想见到此人了；所以他才吃得这么早。用几条定义把心思理清之后，迪克森觉得宽慰了。他结了账，同店主亲亲热热道了别，7:30 整，迈步走进了明晃晃的清晨。
+
+迪克森醒来，心头浮着一股说不清的恼意。随着回忆渐渐成形，约翰·赫里蒂奇先生在他脑中拼出了一幅极不愉快的画像。那位诗人把他安安稳稳的诸般偶像全摇松了，害得它们在原先安置得妥妥帖帖的壁龛里晃荡作响。麦坎先生心地坦率得出奇，随时都诚心诚意准备修正自己的见解。可对于这个捣毁圣像的人，他只觉得光火，丝毫没有被说服。“这号诗！”他在浴缸里打着哆嗦喃喃自语（每天洗冷水浴，代替他惯常的周六晚热水浴，是他这趟假日修身养性的功课之一）。“还有那些关于工人的胡吣！”他刮脸时又念叨了一遍。他连垂钓客们都起得早，独自用了早饭，边吃边得出了结论。他一向敬重青年，但总得有个界限。“此人是个孩子，”他断定，“而且看不出有长大的指望。他疯魔的那一路，桩桩件件都是糊涂行径，只要够*新*就行。再说他也算不得真年轻——说起话来倒像个老塾师似的，时不时。而且他相当没规矩，”他末了下了断语，脑子里冒出“狗逊”那一声。……他心里明明白白，再也不想见到此人了；所以他才吃得这么早。用几条定义把心思理清之后，迪克森觉得宽慰了。他结了账，同店主亲亲热热道了别，七点半整，迈步走进了明晃晃的清晨。
 
 ===Original===
 It was such a day as only a Scots April can show. The cobbled streets of Kirkmichael still shone with the night’s rain, but the storm clouds had fled before a mild south wind, and the whole circumference of the sky was a delicate translucent blue. Homely breakfast smells came from the houses and delighted Mr. McCunn’s nostrils; a squalling child was a pleasant reminder of an awakening world, the urban counterpart to the morning song of birds; even the sanitary cart seemed a picturesque vehicle. He bought his ration of buns and ginger biscuits at a baker’s shop whence various ragamuffin boys were preparing to distribute the householders’ bread, and took his way up the Gallows Hill to the Burgh Muir almost with regret at leaving so pleasant a habitation.
@@ -1583,7 +1584,8 @@ Heritage cleared a space on the table and spread out a section of a large-scale 
 “I must clear my head about the topography, the same as if this were a battleground. Look here, Dogson.﻿ ﻿… The road past the inn that we went by tonight runs north and south.” He tore a page from a notebook and proceeded to make a rough sketch.1﻿ ﻿… “One end we know abuts on the Laver glen, and the other stops at the South Lodge. Inside the wall which follows the road is a long belt of plantation﻿—mostly beeches and ash﻿—then to the west a kind of park, and beyond that the lawns of the house. Strips of plantation with avenues between follow the north and south sides of the park. On the sea side of the House are the stables and what looks like a walled garden, and beyond them what seems to be open ground with an old dovecot marked and the ruins of Huntingtower keep. Beyond that there is more open ground, till you come to the cliffs of the cape. Have you got that?﻿ ﻿… It looks possible from the contouring to get on to the sea cliffs by following the Laver, for all that side is broken up into ravines.﻿ ﻿… But look at the other side﻿—the Garple glen. It’s evidently a deep-cut gully, and at the bottom it opens out into a little harbour. There’s deep water there, you observe. Now the House on the south side﻿—the Garple side﻿—is built fairly close to the edge of the cliffs. Is that all clear in your head? We can’t reconnoitre unless we’ve got a working notion of the lie of the land.”
 
 ===Chinese===
-“我得把地形在脑子里理清楚，就当这是一处战场。你瞧，狗逊。……今晚我们走过的、经过客栈的那条路，是南北向的。”他从笔记本上撕下一页，动手画一幅简图。1……“一头，我们知道，接在拉弗河峡谷上；另一头到南门房为止。沿路那道围墙里面，是一条长长的林带——多半是山毛榉和白蜡树——再往西是一带园圃，园圃过去便是宅前的草坪。一条条林带夹着当中的林荫道，顺着园圃的南北两侧延伸。宅子临海的一面是马厩，还有一座像是围墙花园的地方；再往外是一片开阔地，图上标着一座老鸽舍，还有亨廷塔古堡的残迹。再往外仍是开阔地，直到海角的峭壁为止。这些都装进你脑子里了吗？……从等高线看，顺着拉弗河一路走下去，应该能上到海边峭壁，因为那整个一面都被切割成一道道沟壑。……可再看另一面——加普尔河峡谷。那分明是一道深切下去的沟壑，到底部敞开成一个小小的港湾。你留意到，那儿是深水。再看宅子的南面——加普尔河那一面——造得离崖沿相当近。你脑子里都清楚了吗？不先有一个能用的地形概念，咱们就没法侦察。”
+
+“我得把地形在脑子里理清楚，就当这是一处战场。你瞧，狗逊。……今晚我们走过的、经过客栈的那条路，是南北向的。”他从笔记本上撕下一页，动手画一幅简图。¹……“一头，我们知道，接在拉弗河峡谷上；另一头到南门房为止。沿路那道围墙里面，是一条长长的林带——多半是山毛榉和白蜡树——再往西是一带园圃，园圃过去便是宅前的草坪。一条条林带夹着当中的林荫道，顺着园圃的南北两侧延伸。宅子临海的一面是马厩，还有一座像是围墙花园的地方；再往外是一片开阔地，图上标着一座老鸽舍，还有亨廷塔古堡的残迹。再往外仍是开阔地，直到海角的峭壁为止。这些都装进你脑子里了吗？……从等高线看，顺着拉弗河一路走下去，应该能上到海边峭壁，因为那整个一面都被切割成一道道沟壑。……可再看另一面——加普尔河峡谷。那分明是一道深切下去的沟壑，到底部敞开成一个小小的港湾。你留意到，那儿是深水。再看宅子的南面——加普尔河那一面——造得离崖沿相当近。你脑子里都清楚了吗？不先有一个能用的地形概念，咱们就没法侦察。”
 
 ===Original===
 Dickson was about to protest that he had no intention of reconnoitring, when a hubbub arose in the back kitchen. Mrs. Morran’s voice was heard in shrill protest.
@@ -2323,7 +2325,8 @@ Five minutes later Dickson found himself gasping in the lee of a boulder, while 
 Up that broken hillside they crawled, well in the cover of the tumbled stones, till they reached a low wall which was the boundary of the garden. The House was now behind them on their right rear, and as they topped the crest they had a glimpse of an ancient dovecot and the ruins of the old Huntingtower on the short thymy turf which ran seaward to the cliffs. Dougal led them along a sunk fence which divided the downs from the lawns behind the house, and, avoiding the stables, brought them by devious ways to a thicket of rhododendrons and broom. On all fours they travelled the length of the place, and came to the edge where some forgotten gardeners had once tended a herbaceous border. The border was now rank and wild, and, lying flat under the shade of an azalea, and peering through the young spears of iris, Dickson and Heritage regarded the northwestern façade of the house.
 
 ===Chinese===
-他们顺着那片破碎的山坡往上爬，一路藏身于乱石之间，直爬到花园边界的一道矮墙跟前。大宅此时已在他们身后的右后方，登上网脊线时，他们瞥见一座古老公舍和亨廷塔旧堡的残迹，立在长满百里香的低草皮上，草皮一路向海边的峭壁铺去。杜加尔领他们沿一道隐垣走——隐垣隔开草坡与宅后的草坪——又避开马厩，七拐八绕地把他们带到一片山杜鹃和金雀花的树丛里。三人四肢着地，把那片地方从头爬到尾，爬到边缘上——那儿有几位早被遗忘的园丁昔日侍弄过的一方宿根花境。花境如今疯长荒芜，迪克森和赫里蒂奇平躺在一丛映山红的荫下，从鸢尾新抽的剑叶间窥望大宅西北面的立面。
+
+他们顺着那片破碎的山坡往上爬，一路藏身于乱石之间，直爬到花园边界的一道矮墙跟前。大宅此时已在他们身后的右后方，登上坡脊时，他们瞥见一座古老鸽舍和亨廷塔旧堡的残迹，立在长满百里香的低草皮上，草皮一路向海边的峭壁铺去。杜加尔领他们沿一道隐垣走——隐垣隔开草坡与宅后的草坪——又避开马厩，七拐八绕地把他们带到一片山杜鹃和金雀花的树丛里。三人四肢着地，把那片地方从头爬到尾，爬到边缘上——那儿有几位早被遗忘的园丁昔日侍弄过的一方宿根花境。花境如今疯长荒芜，迪克森和赫里蒂奇平躺在一丛映山红的荫下，从鸢尾新抽的剑叶间窥望大宅西北面的立面。
 
 ===Original===
 The ground before them had been a sunken garden, from which a steep wall, once covered with creepers and rock plants, rose to a long verandah, which was pillared and open on that side; but at each end built up halfway and glazed for the rest. There was a glass roof, and inside untended shrubs sprawled in broken plaster vases.
@@ -2425,7 +2428,8 @@ The man﻿—it was Spittal﻿—walked rapidly along the verandah and out of th
 A narrow paved passage took them into what had once been the garden room, where the lady of the house had arranged her flowers, and the tennis racquets and croquet mallets had been kept. It was very dusty and on the cobwebbed walls still hung a few soiled garden overalls. A door beyond opened into a huge murky hall, murky, for the windows were shuttered, and the only light came through things like portholes far up in the wall. Dougal, who seemed to know his way about, halted them. “Stop here till I scout a bit. The women bide in a wee room through that muckle door.” Bare feet stole across the oak flooring, there was the sound of a door swinging on its hinges, and then silence and darkness. Dickson put out a hand for companionship and clutched Heritage’s; to his surprise it was cold and all a-tremble. They listened for voices, and thought they could detect a faraway sob.
 
 ===Chinese===
-一条铺砖的窄过道把他们引进一间从前的园艺间——宅子的女主人从前在这儿插弄花草，网球拍和槌球木槌也从前的搁在这儿。屋里积尘厚重，结满蛛网的墙上还挂着几件弄脏的园艺罩衣。里头一扇门开进去，是一间幽暗的大厅；说它幽暗，是因为窗户全上了窗板，仅有的光亮来自墙上高处几个像舷窗似的窗洞。杜加尔看样子对路道烂熟，叫他们止步。“在这儿候着，我探一探。两个女人就住在那扇大门里头的小间屋。”一双赤脚悄悄溜过橡木地板，一扇门在合页上吱呀一声，随后便只剩寂静与黑暗。迪克森伸手找依靠，一把攥住了赫里蒂奇的手——叫他吃惊的是，那只手冰凉，抖个不住。两人竖耳听人声，恍惚听得远远一声啜泣。
+
+一条铺砖的窄过道把他们引进一间从前的园艺间——宅子的女主人从前在这儿插弄花草，网球拍和槌球木槌从前也搁在这儿。屋里积尘厚重，结满蛛网的墙上还挂着几件弄脏的园艺罩衣。里头一扇门开进去，是一间幽暗的大厅；说它幽暗，是因为窗户全上了窗板，仅有的光亮来自墙上高处几个像舷窗似的窗洞。杜加尔看样子对路道烂熟，叫他们止步。“在这儿候着，我探一探。两个女人就住在那扇大门里头的小间屋。”一双赤脚悄悄溜过橡木地板，一扇门在合页上吱呀一声，随后便只剩寂静与黑暗。迪克森伸手找依靠，一把攥住了赫里蒂奇的手——叫他吃惊的是，那只手冰凉，抖个不住。两人竖耳听人声，恍惚听得远远一声啜泣。
 
 ===Original===
 It was some minutes before Dougal returned. “A bonny kettle o’ fish,” he whispered. “They’re both greetin’. We’re just in time. Come on, the pair o’ ye.”
@@ -2653,7 +2657,8 @@ This simple recital affected Dickson’s honest soul with the liveliest indignat
 “I always meant to come to England, for I thought it the sanest place in a mad world. Also it is a good country to hide in, for it is apart from Europe, and your police, as I thought, do not permit evil men to be their own law. But especially I had a friend, a Scottish gentleman, whom I knew in the days when we Russians were still a nation. I saw him again in Italy, and since he was kind and brave I told him some part of my troubles. He was called Quentin Kennedy, and now he is dead. He told me that in Scotland he had a lonely château where I could hide secretly and safely, and against the day when I might be hard-pressed he gave me a letter to his steward, bidding him welcome me as a guest when I made application. At that time I did not think I would need such sanctuary, but a month ago the need became urgent, for the hunt in France was very close on me. So I sent a message to the steward as Captain Kennedy told me.”
 
 ===Chinese===
-“我一向打算来英格兰，因为我认为它是这个疯狂世界里最神志清明的地方。它也是个藏身的好国度，因为它与欧陆隔开，而且据我想，你们的警察不容恶人自立为王法。尤其是因为，我有一位朋友，一位苏格兰绅士，在我们俄国人还算一个国家的年月里，我就认识他。在意大利我又见到了他，他既善良又勇敢，我便把自己的难处对他说了一部分。他名叫昆廷·肯尼迪，如今已经去世了。他告诉我，他在苏格兰有一座僻静的庄园宅邸，我可以悄悄地、安全地躲在那里；又防着有朝一日我被逼到绝境，他给了我 一封写给他管家的信，吩咐管家，我一经提出请求，便将我当客人接纳。那时候我还想不着会用上这样的庇护所，可一个月前，这需要变得十万火急，因为在法兰西，追猎已经逼到我的脚跟。于是我便照肯尼迪上尉所嘱咐的，给那位管家捎去了消息。”
+
+“我一向打算来英格兰，因为我认为它是这个疯狂世界里最神志清明的地方。它也是个藏身的好国度，因为它与欧陆隔开，而且据我想，你们的警察不容恶人自立为王法。尤其是因为，我有一位朋友，一位苏格兰绅士，在我们俄国人还算一个国家的年月里，我就认识他。在意大利我又见到了他，他既善良又勇敢，我便把自己的难处对他说了一部分。他名叫昆廷·肯尼迪，如今已经去世了。他告诉我，他在苏格兰有一座僻静的庄园宅邸，我可以悄悄地、安全地躲在那里；又防着有朝一日我被逼到绝境，他给了我一封写给他管家的信，吩咐管家，我一经提出请求，便将我当客人接纳。那时候我还想不着会用上这样的庇护所，可一个月前，这需要变得十万火急，因为在法兰西，追猎已经逼到我的脚跟。于是我便照肯尼迪上尉所嘱咐的，给那位管家捎去了消息。”
 
 ===Original===
 “What is his name?” Heritage asked.
@@ -3063,13 +3068,15 @@ Meantime Dickson was bumping along the moor-road on the back of the post-cart. H
 “Ay, the kist is no’ mine. It’s my auntie’s. She’s a kind body, and nothing would serve but she must pack a box for me to take back. Let me see. There’s a baking of scones; three pots of honey and one of rhubarb jam﻿—she was aye famous for her rhubarb jam; a mutton ham, which you can’t get for love or money in Glasgow; some homemade black puddings and a wee skim-milk cheese. I doubt I’ll have to take a cab from the station.”
 
 ===Chinese===
-“可不，箱子不是俺的，是俺姨妈的。她是个热心人，非要给俺装一箱东西叫俺带回去不可。俺数数啊。一炉烤饼；三罐蜂蜜、一罐大黄酱——她的大黄酱向来是有名的；一只羊腿火腿，这玩意儿在格拉斯哥出多大价钱也买不着；几根自家做的血肠，还有一小块脱脂奶奶酪。俺看俺到了车站，怕是得叫辆车才行。”
+
+“可不，箱子不是俺的，是俺姨妈的。她是个热心人，非要给俺装一箱东西叫俺带回去不可。俺数数啊。一炉烤饼；三罐蜂蜜、一罐大黄酱——她的大黄酱向来是有名的；一只羊腿火腿，这玩意儿在格拉斯哥出多大价钱也买不着；几根自家做的血肠，还有一小块脱脂奶酪。俺看俺到了车站，怕是得叫辆车才行。”
 
 ===Original===
 Dobson appeared satisfied, lit a short pipe and relapsed into meditation. The long uphill road, ever climbing to where far off showed the tiny whitewashed buildings which were the railway station, seemed interminable this morning. The aged postman addressed strange objurgations to his aged horse and muttered reflections to himself, the innkeeper smoked, and Dickson stared back into the misty hollow where lay Dalquharter. The southwest wind had brought up a screen of rain clouds and washed all the countryside in a soft wet grey. But the eye could still travel a fair distance, and Dickson thought he had a glimpse of a figure on a bicycle leaving the village two miles back. He wondered who it could be. Not Heritage, who had no bicycle. Perhaps some woman who was conspicuously late for the train. Women were the chief cyclists nowadays in country places.
 
 ===Chinese===
-多布森像是信了，点上一只短烟斗，重新陷入沉思。那条长长的上坡路一路攀升，通向远处那一小片刷白的房子——那就是火车站——今天早晨它显得漫长得没有尽头。年老的邮夫对他那匹同样年老的骂出一串古怪的粗话，又自顾自咕哝着盘算；客栈店主吸着烟，迪克森则回望雾气迷蒙的洼地，达尔夸特就卧在那里面。西南风送来一道雨幕，把整个乡野洗成一片柔和的湿灰。但目力仍能望出好远，迪克森觉得，他瞥见两英里外有个人影骑着自行车出了村子。他纳闷那会是谁。不会是赫里蒂奇，他没有自行车。也许是哪个赶火车眼看要迟到的女人。如今在乡下，骑自行车的主力就是女人家。
+
+多布森像是信了，点上一只短烟斗，重新陷入沉思。那条长长的上坡路一路攀升，通向远处那一小片刷白的房子——那就是火车站——今天早晨它显得漫长得没有尽头。年老的邮夫对他那匹同样年老的马骂出一串古怪的粗话，又自顾自咕哝着盘算；客栈店主吸着烟，迪克森则回望雾气迷蒙的洼地，达尔夸特就卧在那里面。西南风送来一道雨幕，把整个乡野洗成一片柔和的湿灰。但目力仍能望出好远，迪克森觉得，他瞥见两英里外有个人影骑着自行车出了村子。他纳闷那会是谁。不会是赫里蒂奇，他没有自行车。也许是哪个赶火车眼看要迟到的女人。如今在乡下，骑自行车的主力就是女人家。
 
 ===Original===
 Then he forgot about the bicycle and twisted his neck to watch the station. It was less than a mile off now, and they had no time to spare, for away to the south among the hummocks of the bog he saw the smoke of the train coming from Auchenlochan. The postman also saw it and whipped up his beast into a clumsy canter. Dickson, always nervous about being late for trains, forced his eyes away and regarded again the road behind them. Suddenly the cyclist had become quite plain﻿—a little more than a mile behind﻿—a man, and pedalling furiously in spite of the stiff ascent.﻿ ﻿… It could only be one person﻿—Léon. He must have discovered their visit to the House yesterday and be on the way to warn Dobson. If he reached the station before the train, there would be no journey to Glasgow that day for one respectable citizen.
@@ -3587,7 +3594,8 @@ That was as far as he could get, though he cudgelled his memory to continue. Mor
 From Kirkmichael on the train stopped at every station, but no passenger seemed to leave or arrive at the little platforms white in the moon. At Dalquharter the case of provisions was safely transferred to the porter with instructions to take charge of it till it was sent for. During the next ten minutes Dickson’s mind began to work upon his problem with a certain briskness. It was all nonsense that the law of Scotland could not be summoned to the defence. The jewels had been safely got rid of, and who was to dispute their possession? Not Dobson and his crew, who had no sort of title, and were out for naked robbery. The girl had spoken of greater dangers from new enemies﻿—kidnapping perhaps. Well, that was felony, and the police must be brought in. Probably if all were known the three watchers had criminal records, pages long, filed at Scotland Yard. The man to deal with that side of the business was Loudon the factor, and to him he was bound in the first place. He had made a clear picture in his head of this Loudon﻿—a derelict old country writer, formal, pedantic, lazy, anxious only to get an unprofitable business off his hands with the least possible trouble, never going near the place himself, and ably supported in his lethargy by conceited Edinburgh Writers to the Signet. “Sich notions of business!” he murmured. “I wonder that there’s a single county family in Scotland no’ in the bankruptcy court!” It was his mission to wake up Mr. James Loudon.
 
 ===Chinese===
-过了柯克迈克尔，火车站站都停，可月光照得雪亮的小站台上，不见有旅客下车，也不见有旅客上车。到了达尔夸特，那箱吃食安然移交给了搬运工，并叮嘱他妥为看管，等有人来取。此后十分钟里，迪克森的脑筋开始带着几分爽利，运转起他的难题来。说什么苏格兰的法律请不动来保驾护航，全是胡扯。珠宝已经安然脱手，谁还能来争夺它们的归属？总不会是多布森那一伙——他们没有任何名分，摆明了是赤裸裸的抢劫。姑娘说过，新的敌人会带来更大的危险——多半是绑架。好啊，那可是重罪，非把警察请出来不可。倘若一切底细都被挖出来，那三个望风的八成在苏格兰场都存着长长几卷的犯罪档案。料理这一头的正主儿，该是代管人劳登，而且头一个要找的也必须是他。他脑子里早给这位劳登画好像了——一个荒废潦倒的乡村老文书律师，刻板，迂腐，懒怠，一心只想把这桩无利可图的差事尽量省事地脱手，自己从不肯到那宅子跟前走一遭，再加上爱丁堡那帮自命不凡的 Writer to the Signet 殷勤地扶持着他的怠惰。“瞧这样的生意经！”他喃喃道，“俺真纳闷，苏格兰居然还有哪家乡绅人家没进破产法院！”他的使命，就是把詹姆斯·劳登先生唤醒。
+
+过了柯克迈克尔，火车站站都停，可月光照得雪亮的小站台上，不见有旅客下车，也不见有旅客上车。到了达尔夸特，那箱吃食安然移交给了搬运工，并叮嘱他妥为看管，等有人来取。此后十分钟里，迪克森的脑筋开始带着几分爽利，运转起他的难题来。说什么苏格兰的法律请不动来保驾护航，全是胡扯。珠宝已经安然脱手，谁还能来争夺它们的归属？总不会是多布森那一伙——他们没有任何名分，摆明了是赤裸裸的抢劫。姑娘说过，新的敌人会带来更大的危险——多半是绑架。好啊，那可是重罪，非把警察请出来不可。倘若一切底细都被挖出来，那三个望风的八成在苏格兰场都存着长长几卷的犯罪档案。料理这一头的正主儿，该是代管人劳登，而且头一个要找的也必须是他。他脑子里早给这位劳登画好像了——一个荒废潦倒的乡村老文书律师，刻板，迂腐，懒怠，一心只想把这桩无利可图的差事尽量省事地脱手，自己从不肯到那宅子跟前走一遭，再加上爱丁堡那帮自命不凡的苏格兰事务律师（Writers to the Signet）殷勤地扶持着他的怠惰。“瞧这样的生意经！”他喃喃道，“俺真纳闷，苏格兰居然还有哪家乡绅人家没进破产法院！”他的使命，就是把詹姆斯·劳登先生唤醒。
 
 ===Original===
 Arrived at Auchenlochan he went first to the Salutation Hotel, a pretentious place sacred to golfers. There he engaged a bedroom for the night and, having certain scruples, paid for it in advance. He also had some sandwiches prepared which he stowed in his pack, and filled his flask with whisky. “I’m going home to Glasgow by the first train tomorrow,” he told the landlady, “and now I’ve got to see a friend. I’ll not be back till late.” He was assured that there would be no difficulty about his admittance at any hour, and directed how to find Mr. Loudon’s dwelling.
@@ -3971,7 +3979,8 @@ He spat fiercely, and the light of war burned in his eyes.
 “It was the tinklers from the Garple Dean. They yokit on us about seven o’clock, just at the darkenin’. First they tried to bounce us. We weren’t wanted here, they said, so we’d better clear. I telled them that it was them that wasn’t wanted. ‘Awa’ to Finnick,’ says I. ‘D’ye think we take our orders from dirty ne’er-do-weels like you?’ ‘By God,’ says they, ‘we’ll cut your lights out,’ and then the battle started.”
 
 ===Chinese===
-“是对峡谷里那帮补锅匠。约莫七点钟，天刚擦黑，他们就朝我们扑上来了。起先他们想吓唬咱们，说这地方用不着咱们，识相的趁早滚蛋。我回敬说，要滚的是他们。‘滚你们的蛋去吧，’我说，‘你们当咱们这号正经人，会听你们这种下三滥的号令？’‘老天作证，’他们说，‘非剜了你们的眼睛不可。’这一仗就这么开了张。”
+
+“是峡谷里那帮补锅匠。约莫七点钟，天刚擦黑，他们就朝我们扑上来了。起先他们想吓唬咱们，说这地方用不着咱们，识相的趁早滚蛋。我回敬说，要滚的是他们。‘滚你们的蛋去吧，’我说，‘你们当咱们这号正经人，会听你们这种下三滥的号令？’‘老天作证，’他们说，‘非剜了你们的眼睛不可。’这一仗就这么开了张。”
 
 ===Original===
 “What happened?” Dickson asked excitedly.
@@ -4736,7 +4745,8 @@ A council in whispers was held in the garden room.
 When they were alone, Heritage’s voice took a different key. “We’re in for it, Dogson, old man. There’s no doubt these three scoundrels expect reinforcements at any moment, and with them will be one who is the devil incarnate. He’s the only thing on earth that that brave girl fears. It seems he is in love with her and has pestered her for years. She hated the sight of him, but he wouldn’t take no, and being a powerful man﻿—rich and wellborn and all the rest of it﻿—she had a desperate time. I gather he was pretty high in favour with the old Court. Then when the Bolsheviks started he went over to them, like plenty of other grandees, and now he’s one of their chief brains﻿—none of your callow revolutionaries, but a man of the world, a kind of genius, she says, who can hold his own anywhere. She believes him to be in this country, and only waiting the right moment to turn up. Oh, it sounds ridiculous, I know, in Britain in the twentieth century, but I learned in the war that civilisation anywhere is a very thin crust. There are a hundred ways by which that kind of fellow could bamboozle all our law and police and spirit her away. That’s the kind of crowd we have to face.”
 
 ===Chinese===
-只剩他们两人的时候，赫里蒂奇的声调换了一个调门。“咱们这回上了贼船了，狗逊老兄。毫无疑问，这三个恶棍时时刻刻都在等增援，而且随增援一起到的，还有一个魔鬼的化身。他是这世上那位勇敢的姑娘唯一害怕的东西。据说是他爱上了她，死缠了她好些年。她见了他就憎恶，可他不肯接受一个“不”字，加上他是个有势力的人物——有钱，出身好，诸如此类——她过了一段苦不堪言的日子。我揣摩，他在旧日的宫廷里相当得宠。后来布尔什维克一起事，他就投了过去，像许多别的大贵人一样，如今成了他们的头号智囊之一——不是那种乳臭未干的革命娃娃，而是个阅尽世故的人物，她说，某种天才，到哪儿都立得住脚。她相信他就在这个国家，只等一个合适的时机露面。唉，我知道，这在二十世纪的英国听着荒唐透顶，可我在大战里学到过：不论哪里的文明，都只是一层很薄的壳。那一路人有一百种法子，把我们全部的法律和警察哄得团团转，把她悄没声地劫走。我们要对付的，就是这么一伙人。”
+
+只剩他们两人的时候，赫里蒂奇的声调换了一个调门。“咱们这回上了贼船了，狗逊老兄。毫无疑问，这三个恶棍时时刻刻都在等增援，而且随增援一起到的，还有一个魔鬼的化身。他是这世上那位勇敢的姑娘唯一害怕的东西。据说是他爱上了她，死缠了她好些年。她见了他就憎恶，可他不肯接受一个‘不’字，加上他是个有势力的人物——有钱，出身好，诸如此类——她过了一段苦不堪言的日子。我揣摩，他在旧日的宫廷里相当得宠。后来布尔什维克一起事，他就投了过去，像许多别的大贵人一样，如今成了他们的头号智囊之一——不是那种乳臭未干的革命娃娃，而是个阅尽世故的人物，她说，某种天才，到哪儿都立得住脚。她相信他就在这个国家，只等一个合适的时机露面。唉，我知道，这在二十世纪的英国听着荒唐透顶，可我在大战里学到过：不论哪里的文明，都只是一层很薄的壳。那一路人有一百种法子，把我们全部的法律和警察哄得团团转，把她悄没声地劫走。我们要对付的，就是这么一伙人。”
 
 ===Original===
 “Did she say what he was like in appearance?”
@@ -4988,7 +4998,8 @@ The sound of his feet died in the kitchen passage and then rung again on the sto
 For a minute or two there was no sound but the wind, which had found a loose chimney cowl on the roof and screwed out of it an odd sound like the drone of a bagpipe. Dickson, unable to remain any longer in one place, moved into the centre of the hall, believing that Léon had gone to the smoking-room. It was a dangerous thing to do, for suddenly a match was lit a yard from him. He had the sense to drop low, and so was out of the main glare of the light. The man with the match apparently had no more, judging by his execrations. Dickson stood stock still, longing for the wind to fall so that he might hear the sound of the fellow’s boots on the stone floor. He gathered that they were moving towards the smoking-room.
 
 ===Chinese===
-有一两分钟光景，除了风声再无别的动静——风在屋顶上寻着了一只松脱的烟囱风帽，从里面拧出一股怪响，像风笛的嗡鸣。迪克森再也按捺不住待在原地，挪到了大厅中央，他以为莱昂到吸烟室去了。这一步险得很，因为忽然间，离他一码远的地方划亮了一根火柴。他还算机灵，立刻蹲低，避开了火光的主要照面。听那咒骂声，划火柴的人手里的火柴显然用尽了。迪克森钉在原地一动不动，只巴望风势歇一歇，好让他听见那家伙的靴子蹭过石地板的声响。他听出他们正朝吸烟室挪动。
+
+有一两分钟光景，除了风声再无别的动静——风在屋顶上寻着了一只松脱的烟囱风帽，从里面拧出一股怪响，像风笛的嗡鸣。迪克森再也按捺不住待在原地，挪到了大厅中央，他以为莱昂到吸烟室去了。这一步险得很，因为忽然间，离他一码远的地方划亮了一根火柴。他还算机灵，立刻蹲低，避开了火光的主要照面。听那咒骂声，划火柴的人手里的火柴显然用尽了。迪克森钉在原地一动不动，只巴望风势歇一歇，好让他听见那家伙的靴子蹭过石地板的声响。他听出那双靴子正朝吸烟室挪动。
 
 ===Original===
 “Heritage,” he whispered as loud as he dared, but there was no answer.
@@ -5537,13 +5548,15 @@ Dickson departed, and in the loft washed his face, and smoked a pipe on the edge
 The exclamation was wrung from him by his eyes settling on Saskia and noting her apparel. Gone were her thin foreign clothes, and in their place she wore a heavy tweed skirt cut very short, and thick homespun stockings, which had been made for someone with larger feet than hers. A pair of the coarse low-heeled shoes, which country folk wear in the farmyard, stood warming by the hearth. She still had her russet jumper, but round her neck hung a grey wool scarf, of the kind known as a “comforter.” Amazingly pretty she looked in Dickson’s eyes, but with a different kind of prettiness. The sense of fragility had fled, and he saw how nobly built she was for all her exquisiteness. She looked like a queen, he thought, but a queen to go gipsying through the world with.
 
 ===Chinese===
-这声惊呼是被他的眼睛硬生生拽出来的——它们落到了萨斯基亚身上，看清了她的行头。那身单薄的外国衣裳不见了，换成一条裁得极短的重花呢裙，一双厚实的手织毛袜——那原是给一双比她更大的脚织的。一双乡下人进牲口院穿的粗劣矮跟鞋，正架在炉边烘着。她身上还是那件黄褐色针织衫，颈间却围了一条灰色绒线围巾，就是人们叫作“comforter”的那一种。在迪克森眼里，她美得惊人，却是另一种美。那份娇弱之感一扫而空，他看得出，她那份精致底下，身架生得何等端方挺拔。她像一位王后，他想，却是一位可以同你浪迹天涯的王后。
+
+这声惊呼是被他的眼睛硬生生拽出来的——它们落到了萨斯基亚身上，看清了她的行头。那身单薄的外国衣裳不见了，换成一条裁得极短的重花呢裙，一双厚实的手织毛袜——那原是给一双比她更大的脚织的。一双乡下人进牲口院穿的粗劣矮跟鞋，正架在炉边烘着。她身上还是那件黄褐色针织衫，颈间却围了一条灰色绒线围巾，就是人们叫作“绒线围脖”（comforter）的那一种。在迪克森眼里，她美得惊人，却是另一种美。那份娇弱之感一扫而空，他看得出，她那份精致底下，身架生得何等端方挺拔。她像一位王后，他想，却是一位可以同你浪迹天涯的王后。
 
 ===Original===
 “Ay, they’re some o’ Elspeth’s things, rale guid furthy claes,” said Mrs. Morran complacently. “And the shoon are what she used to gang about the byres wi’ when she was in the Castlewham dairy. The leddy was tellin’ me she was for trampin’ the hills, and thae things will keep her dry and warm.﻿ ﻿… I ken the hoose ye mean. They ca’ it the Mains of Garple. And I ken the man that bides in it. He’s yin Sir Erchibald Roylance. English, but his mither was a Dalziel. I’m no weel acquaint wi’ his forbears, but I’m weel eneuch acquaint wi’ Sir Erchie, and ‘better a guid coo than a coo o’ a guid kind,’ as my mither used to say. He used to be an awfu’ wild callant, a freend o’ puir Maister Quentin, and up to ony deevilry. But they tell me he’s a quieter lad since the war, and sair lamed by fa’in oot o’ an airyplane.”
 
 ===Chinese===
-“是啊，都是埃尔斯佩思的一些衣裳，地道的厚实好货。”莫兰太太颇为得意地说。“那双鞋，是她在卡斯尔沃姆（Castlewham）奶牛场那阵子进牛棚穿的。这位夫人方才跟俺说，她要走山路，这些东西保她身上又干又暖。……俺知道你说的是哪座宅子。人家管它叫加普尔田庄（the Mains of Garple）。俺也认得住在里头的那个人。是位阿奇博尔德·罗伊兰斯爵士（Sir Archibald Roylance）。英格兰人，不过他母亲是达齐尔家（Dalziel）的闺女。他祖上俺不大熟，可埃尔奇爵士（Sir Erchie）本人，俺熟得很——“一头好牛强过一头名种牛”，俺娘从前就爱这么说。他从前是个野得没边的浑小子，跟可怜的昆廷少爷是朋友，什么捣蛋的勾当都干得出。可听说打完仗他安分多了，就是从飞机上摔下来，瘸得不轻。”
+
+“是啊，都是埃尔斯佩思的一些衣裳，地道的厚实好货。”莫兰太太颇为得意地说。“那双鞋，是她在卡斯尔沃姆（Castlewham）奶牛场那阵子进牛棚穿的。这位夫人方才跟俺说，她要走山路，这些东西保她身上又干又暖。……俺知道你说的是哪座宅子。人家管它叫加普尔田庄（the Mains of Garple）。俺也认得住在里头的那个人。是位阿奇博尔德·罗伊兰斯爵士（Sir Archibald Roylance）。英格兰人，不过他母亲是达齐尔家（Dalziel）的闺女。他祖上俺不大熟，可埃尔奇爵士（Sir Erchie）本人，俺熟得很——‘一头好牛强过一头名种牛’，俺娘从前就爱这么说。他从前是个野得没边的浑小子，跟可怜的昆廷少爷是朋友，什么捣蛋的勾当都干得出。可听说打完仗他安分多了，就是从飞机上摔下来，瘸得不轻。”
 
 ===Original===
 “Will he be at the Mains just now?” Dickson asked.
@@ -6025,11 +6038,8 @@ The meditations of the matchmaking Dickson came to an abrupt end. He had been ri
 “It doesna maitter,” said the one called Ecky. “He’ll be deid onyway long afore the morn.”
 
 ===Chinese===
+
 “重不重没啥打紧，”那个叫埃基的说。“横竖到不了明天早晨，他就死定了。”
-
----
-
-			
 
 ===Original===
 Mrs. Morran all forenoon was in a state of un-Sabbatical disquiet. After she had seen Saskia and Dickson start she finished her housewifely duties, took Cousin Eugénie her breakfast, and made preparation for the midday dinner. The invalid in the bed in the parlour was not a repaying subject. Cousin Eugénie belonged to that type of elderly women who, having been spoiled in youth, find the rest of life fall far short of their expectations. Her voice had acquired a perpetual wail, and the corners of what had once been a pretty mouth drooped in an eternal peevishness. She found herself in a morass of misery and shabby discomfort, but had her days continued in an even tenor she would still have lamented. “A dingy body,” was Mrs. Morran’s comment, but she laboured in kindness. Unhappily they had no common language, and it was only by signs that the hostess could discover her wants and show her goodwill. She fed her and bathed her face, saw to the fire and left her to sleep. “I’m boilin’ a hen to mak’ broth for your denner, Mem. Try and get a bit sleep now.” The purport of the advice was clear, and Cousin Eugénie turned obediently on her pillow.
@@ -6356,7 +6366,8 @@ The obedient Die-Hard disappeared, and Dickson painfully and laboriously set him
 But his spirits were soaring, for somehow his escape had given him an assurance of ultimate success. Providence had directly interfered on his behalf by the hand of Wee Jaikie, and that surely meant that it would see him through. But his chief emotion was an ardour of impatience to get to the scene of action. He must be at Dalquharter before the men from the sea; he must find Dougal and discover his dispositions. Heritage would be on guard in the Tower and in a very little the enemy would be round it. It would be just like the Princess to try and enter there, but at all costs that must be hindered. She and Sir Archie must not be cornered in stone walls, but must keep their communications open and fall on the enemy’s flank. Oh, if the police would only come in time, what a rounding-up of miscreants that day would see!
 
 ===Chinese===
-可他的兴致正朝天上游，因为不知怎么，这一场脱险叫他笃定了终将成功。天意借着小杰基的手直接插手护佑了他，这便一定是打算保他到底。不过他心头最大的情绪，是一股恨不得立刻扑到战场上去的焦灼。他必须赶在海上来人之前到达尔夸特；他必须找到杜加尔，摸清他的部署。赫里蒂奇会在塔里守着，要不了多久，敌人就要围上来了。公主就干得出闯进塔去的事，可无论如何得拦住她。她同阿奇爵士绝不能被堵死在石头墙里，必须保持通路畅通，从侧翼扑击敌人。唉，警察要是能及时赶到，这一天将看到何等一场对恶棍的大围剿！
+
+可他的兴致正节节高涨，因为不知怎么，这一场脱险叫他笃定了终将成功。天意借着小杰基的手直接插手护佑了他，这便一定是打算保他到底。不过他心头最大的情绪，是一股恨不得立刻扑到战场上去的焦灼。他必须赶在海上来人之前到达尔夸特；他必须找到杜加尔，摸清他的部署。赫里蒂奇会在塔里守着，要不了多久，敌人就要围上来了。公主就干得出闯进塔去的事，可无论如何得拦住她。她同阿奇爵士绝不能被堵死在石头墙里，必须保持通路畅通，从侧翼扑击敌人。唉，警察要是能及时赶到，这一天将看到何等一场对恶棍的大围剿！
 
 ===Original===
 As the trees thinned on the brow of the slope and he saw the sky, he realised that the afternoon was far advanced. It must be well on for five o’clock. The wind still blew furiously, and the oaks on the fringes of the wood were whipped like saplings. Ruefully he admitted that the gale would not defeat the enemy. If the brig found a sheltered anchorage on the south side of the headland beyond the Garple, it would be easy enough for boats to make the Garple mouth, though it might be a difficult job to get out again. The thought quickened his steps, and he came out of cover on to the public road without a prior reconnaissance.
@@ -6536,7 +6547,8 @@ Dickson in a fever of impatience sat by while the Russian put the finishing touc
 “Looked at from a business point of view,” he said, “the situation’s like this. There’s Heritage in the Tower, with Dobson, Léon and Spidel sitting round him. Somewhere about the place there’s the Princess and Sir Archibald and three men with guns from the Mains. Dougal and his five laddies are running loose in the policies. And there’s four tinklers and God knows how many foreign ruffians pushing up from the Garplefoot, and a brig lying waiting to carry off the ladies. Likewise there’s the police, somewhere on the road, though the dear kens when they’ll turn up. It’s awful the incompetence of our Government, and the rates and taxes that high!﻿ ﻿… And there’s you and me by this roadside, and I’m no more use than a tattie-bogle.﻿ ﻿… That’s the situation, and the question is what’s our plan to be? We must keep the blagyirds in play till the police come, and at the same time we must keep the Princess out of danger. That’s why I’m wanting back, for they’ve sore need of a business head. Yon Sir Archibald’s a fine fellow, but I doubt he’ll be a bit rash, and the Princess is no’ to hold or bind. Our first job is to find Dougal and get a grip of the facts.”
 
 ===Chinese===
-“照生意人的眼光看，”他说，“局面是这样。赫里蒂奇在塔里，多布森、莱昂和斯皮特尔围着他不走。这地界的什么去处，有公主和阿奇博尔德爵士，还有田庄来的三个带枪的人。杜加尔带着他那五个小子，在庄园园地里四下游动。再有四个补锅佬，天知道多少外国恶棍，正从加普尔河下游往上推，一条双桅船泊在外头，专等把两位夫人运走。同样还有警察，在大道上的什么地方——虽说鬼才知道他们几时露面。咱们政府的无能真是吓死人，捐税又收得那样高！……再有就是路边上的你我，俺呢，比个吓鸟的稻草人（tattie-bogle）强不到哪儿去。……局面如此，问题是咱们的章程怎么定？咱们必须拖住那帮流氓，撑到警察来，同时还得让公主躲开凶险。所以俺才急着回去，那边太缺一颗生意人的脑袋。那位阿奇博尔德爵士是条好汉，可俺怕他有点鲁莽，公主呢，又是拴不住笼不住的人。咱们头一件差事，是找到杜加尔，把实情抓在手里。”
+
+“照生意人的眼光看，”他说，“局面是这样。赫里蒂奇在塔里，多布森、莱昂和斯皮德尔围着他不走。这地界的什么去处，有公主和阿奇博尔德爵士，还有田庄来的三个带枪的人。杜加尔带着他那五个小子，在庄园园地里四下游动。再有四个补锅佬，天知道多少外国恶棍，正从加普尔河下游往上推，一条双桅船泊在外头，专等把两位夫人运走。同样还有警察，在大道上的什么地方——虽说鬼才知道他们几时露面。咱们政府的无能真是吓死人，捐税又收得那样高！……再有就是路边上的你我，俺呢，比个吓鸟的稻草人（tattie-bogle）强不到哪儿去。……局面如此，问题是咱们的章程怎么定？咱们必须拖住那帮流氓，撑到警察来，同时还得让公主躲开凶险。所以俺才急着回去，那边太缺一颗生意人的脑袋。那位阿奇博尔德爵士是条好汉，可俺怕他有点鲁莽，公主呢，又是拴不住笼不住的人。咱们头一件差事，是找到杜加尔，把实情抓在手里。”
 
 ===Original===
 “I am going to the Princess,” said the Russian.
@@ -6700,7 +6712,8 @@ If anyone had told him a week ago that he would be in so strange a world he woul
 He made a diary of events that day, just as he used to do at the front. At twenty minutes past eight he saw the first figure coming from the House. It was Spidel, who limped round the Tower, tried the door, and came to a halt below the window. Heritage stuck out his head and wished him good morning, getting in reply an amazed stare. The man was not disposed to talk, though Heritage made some interesting observations on the weather, but departed quicker than he came, in the direction of the West Lodge.
 
 ===Chinese===
-这一天的大事，他像从前在前线那样，一一记成日志。八点二十分，他望见第一个人影从大宅那边过来。是斯皮特尔。那人一瘸一拐地绕塔转了一圈，试着推了推门，在窗下站住了。赫里蒂奇探出脑袋道了声早安，得到的回答是一记愕然的瞪视。此人无意交谈，尽管赫里蒂奇就天气发表了几句有趣的见解，他还是走得比来时更急，往西门房方向去了。
+
+这一天的大事，他像从前在前线那样，一一记成日志。八点二十分，他望见第一个人影从大宅那边过来。是斯皮德尔。那人一瘸一拐地绕塔转了一圈，试着推了推门，在窗下站住了。赫里蒂奇探出脑袋道了声早安，得到的回答是一记愕然的瞪视。此人无意交谈，尽管赫里蒂奇就天气发表了几句有趣的见解，他还是走得比来时更急，往西门房方向去了。
 
 ===Original===
 Just before nine o’clock he returned with Dobson and Léon. They made a very complete reconnaissance of the Tower, and for a moment Heritage thought that they were about to try to force an entrance. They tugged and hammered at the great oak door, which he had further strengthened by erecting behind it a pile of the heaviest lumber he could find in the place. It was imperative that they should not get in, and he got Dickson’s pistol ready with the firm intention of shooting them if necessary. But they did nothing, except to hold a conference in the hazel clump a hundred yards to the north, when Dobson seemed to be laying down the law, and Léon spoke rapidly with a great fluttering of hands. They were obviously puzzled by the sight of Heritage, whom they believed to have left the neighbourhood. Then Dobson went off, leaving Léon and Spidel on guard, one at the edge of the shrubberies between the Tower and the House, the other on the side nearest the Laver glen. These were their posts, but they did sentry-go around the building, and passed so close to Heritage’s window that he could have tossed a cigarette on their heads.
@@ -6893,7 +6906,8 @@ Mr. John Heritage, swearing terribly, started to retrace his steps.
 The military historian must often make shift to write of battles with slender data, but he can pad out his deficiencies by learned parallels. If his were the talented pen describing this, the latest action fought on British soil against a foreign foe, he would no doubt be crippled by the absence of written orders and war diaries. But how eloquently he would discant on the resemblance between Dougal and Gouraud﻿—how the plan of leaving the enemy to waste his strength upon a deserted position was that which on the 15th of July, 1918, the French general had used with decisive effect in Champagne! But Dougal had never heard of Gouraud, and I cannot claim that, like the Happy Warrior, he
 
 ===Chinese===
-军事史家常常不得不凭着单薄的史料去写战事，好在还能搬出渊博的战例类比，把自家的窘处填塞起来。倘若执笔记述这一战——英伦本土上对外国来犯之敌打响的最近一战——的是他那支生花妙笔，他势必因缺少成文的命令和战地日志而缚手缚脚。但他定会何等雄辩地铺陈杜加尔与古罗（Gouraud）的相似之处——任凭敌人把力气虚耗在一座空阵地上，此一方略，正是那位法国将军在香巴尼（Champagne）以决定性之效施展过的——1918，7月15日！可惜杜加尔从未听说过古罗，而我也不能夸口说，他像那快乐的战士（the Happy Warrior）一样
+
+军事史家常常不得不凭着单薄的史料去写战事，好在还能搬出渊博的战例类比，把自家的窘处填塞起来。倘若执笔记述这一战——英伦本土上对外国来犯之敌打响的最近一战——的是他那支生花妙笔，他势必因缺少成文的命令和战地日志而缚手缚脚。但他定会何等雄辩地铺陈杜加尔与古罗（Gouraud）的相似之处——任凭敌人把力气虚耗在一座空阵地上，此一方略，正是那位法国将军在香巴尼（Champagne）以决定性之效施展过的——1918年7月15日！可惜杜加尔从未听说过古罗，而我也不能夸口说，他像那快乐的战士（the Happy Warrior）一样
 
 ===Original===
 “through the heat of conflict kept the law
@@ -7032,7 +7046,8 @@ Arrived at the foot of the verandah wall there remained the problem of the escal
 Saskia ascended first, and had no difficulty in pulling herself over the parapet. Then came the guns and ammunition, and then the one-armed Sime, who turned out to be an athlete. But it was no easy matter getting up the last three. Sir Archie anathematised his frailties. “Nice old crock to go tiger-shootin’ with,” he told the Princess. “But set me to something where my confounded leg don’t get in the way, and I’m still pretty useful!” Dougal, mopping his brow with the rag he called his handkerchief, observed sourly that he objected to going scouting with a herd of elephants.
 
 ===Chinese===
-萨斯基亚第一个上，翻过墙垛毫不费力。接着吊上枪支弹药，然后是独臂的西姆——此人居然是员运动健将。可最后那三位上来得就费了劲了。阿奇爵士把自己这副不中用的躯壳痛骂了一通。“带上这么个老病号去猎老虎，真是没得挑了，”他对公主说。“可只要派我干点那该死的腿不碍事的差事，我还是相当顶用的！”杜加尔用那块被他唤作手帕的破布抹着脑门，没好气地说，他反对领着一象群出去侦察。
+
+萨斯基亚第一个上，翻过墙垛毫不费力。接着吊上枪支弹药，然后是独臂的西姆——此人居然是员运动健将。可最后那三位上来得就费了劲了。阿奇爵士把自己这副不中用的躯壳痛骂了一通。“带上这么个老病号去猎老虎，真是没得挑了，”他对公主说。“可只要派我干点那该死的腿不碍事的差事，我还是相当顶用的！”杜加尔用那块被他唤作手帕的破布抹着脑门，没好气地说，他反对领着一群大象出去侦察。
 
 ===Original===
 Once indoors his spirits rose. The party from the Mains had brought several electric torches and the one lamp was presently found and lit. “We can’t count on the polis,” Dougal announced, “and when the foreigners is finished wi’ the Tower they’ll come on here. If no’, we must make them. What is it the sodgers call it? Forcin’ a battle? Now see here! There’s the two roads into this place, the back door and the verandy, leavin’ out the front door which is chained and lockit. They’ll try those two roads first and we must get them well barricaded in time. But mind, if there’s a good few o’ them, it’ll be an easy job to batter in the front door or the windies, so we maun be ready for that.”
@@ -7740,7 +7755,8 @@ So intent was the gaze of the others on him, that they did not see a second figu
 When Mr. John Heritage raised his eyes he saw the Princess with a very pale face in the arms of a tall man whom he had never seen before. If he was surprised at the sight, he did not show it. “Nasty little bomb that. Time fuse. I remember we struck the brand first in July ’18.”
 
 ===Chinese===
-约翰·赫里蒂奇先生抬起眼来，看见公主脸色惨白，偎在一个他从未见过的高个子男人怀里。这一幕纵然令他诧异，他也没有露出来。“那颗小炸弹够损的。定时引信。记得咱们头一回撞上这牌子货，还在’18——7月里。”
+
+约翰·赫里蒂奇先生抬起眼来，看见公主脸色惨白，偎在一个他从未见过的高个子男人怀里。这一幕纵然令他诧异，他也没有露出来。“那颗小炸弹够损的。定时引信。记得咱们头一回撞上这牌子货，还在1918年7月里。”
 
 ===Original===
 “Are they rounded up?” Sir Archie asked.
@@ -8035,7 +8051,8 @@ With a piece of chalk he drew on the kitchen floor a rough sketch of the environ
 The plan, like all great tactics, was simple, and no sooner was it expounded than it was put into action. The Die-Hards faded out of the kitchen like fog-wreaths, and Dickson and Mrs. Morran were left looking at each other. They did not look long. The bare feet of Wee Jaikie had not crossed the threshold fifty seconds, before they were followed by Mrs. Morran’s out-of-doors boots and Dickson’s tackets. Arm in arm the two hobbled down the back path behind the village which led to the South Lodge. The gate was unlocked, for the warder was busy elsewhere, and they hastened up the avenue. Far off Dickson thought he saw shapes fleeting across the park, which he took to be the shock-troops of his own side, and he seemed to hear snatches of song. Jaikie was giving tongue, and this was what he sang:
 
 ===Chinese===
-这计划同一切高明的战术一样，简单明了，刚一摆完便即付诸行动。死硬帮一个个像雾绺似的从厨房里散没了，撇下迪克森和莫兰太太面面相觑。他们对望得不久。小杰基那双光脚板跨出门槛还不到五十秒，莫兰太太出门穿的大靴子和迪克森的钉靴便跟了上去。两人挽着胳膊，磕磕绊绊下了村后那条通往西门房的小径。大门没上锁，看门人正忙着别处的事，他们便急急走上林荫车道。远远地，迪克森仿佛看见几条人影掠过园圃，猜是自家这边的突击队，又仿佛听见断断续续的歌声。杰基正放开嗓子，唱的是这个：
+
+这计划同一切高明的战术一样，简单明了，刚一摆完便即付诸行动。死硬帮一个个像雾绺似的从厨房里散没了，撇下迪克森和莫兰太太面面相觑。他们对望得不久。小杰基那双光脚板跨出门槛还不到五十秒，莫兰太太出门穿的大靴子和迪克森的钉靴便跟了上去。两人挽着胳膊，磕磕绊绊下了村后那条通往南门房的小径。大门没上锁，看门人正忙着别处的事，他们便急急走上林荫车道。远远地，迪克森仿佛看见几条人影掠过园圃，猜是自家这边的突击队，又仿佛听见断断续续的歌声。杰基正放开嗓子，唱的是这个：
 
 ===Original===
 “Proley Tarians, arise!
@@ -8131,7 +8148,8 @@ Dull prose is no medium to tell of that wild adventure. The sober sequence of th
 I would sing, too, of Wee Jaikie, who was having the red-letter hour of his life. His fragile form moved like a lizard in places where no mortal could be expected, and he varied his duties with impish assaults upon the persons of such as came in his way. His whistle blew in a man’s ear one second and the next yards away. Sometimes he was moved to song, and unearthly fragments of “Class-conscious we are” or “Proley Tarians, arise!” mingled with the din, like the cry of seagulls in a storm. He saw a bright light flare up within the house which warned him not to enter, but he got as far as the garden-room, in whose dark corners he made havoc. Indeed he was almost too successful, for he created panic where he went, and one or two fired blindly at the quarter where he had last been heard. These shots were followed by frenzied prohibitions from Spidel and were not repeated. Presently he felt that aimless surge of men that is the prelude to flight, and heard Dobson’s great voice roaring in the hall. Convinced that the crisis had come, he made his way outside, prepared to harass the rear of any retirement. Tears now flowed down his face, and he could not have spoken for sobs, but he had never been so happy.
 
 ===Chinese===
-我还要歌咏小杰基，他正过着一辈子最红运的一个钟头。他那单薄的小身板像蜥蜴一样，出没在寻常人压根到不了的地方，还忙里偷闲，对撞到眼面前的家伙来几下促狭的黑手。他的哨子这一秒还在谁的耳边响，下一秒已在几码开外。有时他兴之所至还要唱，那《俺们有阶级觉悟》（Class-conscious we are）或《普罗列·塔利安，起来！》（“Proley Tarians, arise!”，Proletarians 的讹唱）的怪腔怪调，混进一片喧腾，像暴风雨里海鸥的啼叫。他望见宅子里腾起一片亮光，警告他不得入内，但他还是摸到了花园厅，在那些黑角落里大闹天宫。说实在的，他几乎是得手得过了头，他人到哪儿，哪儿就炸窝，有一两个便朝着他末次出声的方位乱放松。这些枪声招来斯皮德尔声嘶力竭的呵禁，便没人再放。不多时，他觉出人堆里那阵没了头绪的涌动——那是溃逃的前奏——又听见多布森的大嗓门在门厅里咆哮。他断定关口到了，便抽身出来，预备袭扰任何溃退的后尾。这时泪水已经淌了他一脸，哽咽得连话也说不出，可他从来没有这么快活过。
+
+我还要歌咏小杰基，他正过着一辈子最红运的一个钟头。他那单薄的小身板像蜥蜴一样，出没在寻常人压根到不了的地方，还忙里偷闲，对撞到眼面前的家伙来几下促狭的黑手。他的哨子这一秒还在谁的耳边响，下一秒已在几码开外。有时他兴之所至还要唱，那《俺们有阶级觉悟》（Class-conscious we are）或《普罗列·塔利安，起来！》（“Proley Tarians, arise!”，Proletarians 的讹唱）的怪腔怪调，混进一片喧腾，像暴风雨里海鸥的啼叫。他望见宅子里腾起一片亮光，警告他不得入内，但他还是摸到了花园厅，在那些黑角落里大闹天宫。说实在的，他几乎是得手得过了头，他人到哪儿，哪儿就炸窝，有一两个便朝着他末次出声的方位乱放枪。这些枪声招来斯皮德尔声嘶力竭的呵禁，便没人再放。不多时，他觉出人堆里那阵没了头绪的涌动——那是溃逃的前奏——又听见多布森的大嗓门在门厅里咆哮。他断定关口到了，便抽身出来，预备袭扰任何溃退的后尾。这时泪水已经淌了他一脸，哽咽得连话也说不出，可他从来没有这么快活过。
 
 ===Original===
 But chiefly would I celebrate Thomas Yownie, for it was he who brought fear into the heart of Dobson. He had a voice of singular compass, and from the verandah he made it echo round the House. The efforts of Old Bill and Peter Paterson had been skilful indeed, but those of Thomas Yownie were deadly. To some leader beyond he shouted news: “Robison’s just about finished wi’ his lot, and then he’ll get the boats.” A furious charge upset him, and for a moment he thought he had been discovered. But it was only Dobson rushing to Léon, who was leading the men in the doorway. Thomas fled to the far end of the verandah, and again lifted up his voice. “All foreigners,” he shouted, “except the man Dobson. Ay. Ay. Ye’ve got Loudon? Well done!”
@@ -8149,11 +8167,8 @@ It must have been this last performance which broke Dobson’s nerve and convinc
 The verandah was empty, and he was just about to enter the House, when through the west door came a figure, breathing hard and bent apparently on the same errand. Thomas prepared for battle, determined that no straggler of the enemy should now wrest from him victory, but, as the figure came into the faint glow at the doorway, he recognised it as Heritage. And at the same moment he heard something which made his tense nerves relax. Away on the right came sounds, a thud of galloping horses on grass and the jingle of bridle reins and the voices of men. It was the real thing at last. It is a sad commentary on his career, but now for the first time in his brief existence Thomas Yownie felt charitably disposed towards the police.
 
 ===Chinese===
+
 游廊空了，他正要进府，西边门里却进来一个人影，喘着粗气，看那势头也是为着同一桩事来的。托马斯摆开架势准备战斗，决心不容敌人的任何散兵此刻从他手里把胜利夺走，可那人影走进门口微光里时，他认出是赫里蒂奇。也就在同一刻，他听见了一种动静，叫紧绷的神经松弛下来。右面远处传来声响——马蹄踏草的闷响、笼头缰辔的叮当、还有人语。这回是真家伙到了。对他的生涯这是个辛酸的注脚，可托马斯·尤尼这短短一世，头一回对警察起了一点好心肠。
-
----
-
-			
 
 ===Original===
 The Poet, since we left him blaspheming on the roof of the Tower, had been having a crowded hour of most inglorious life. He had started to descend at a furious pace, and his first misadventure was that he stumbled and dropped Dickson’s pistol over the parapet. He tried to mark where it might have fallen in the gloom below, and this lost him precious minutes. When he slithered through the trap into the attic room, where he had tried to hold up the attack, he discovered that it was full of smoke which sought in vain to escape by the narrow window. Volumes of it were pouring up the stairs, and when he attempted to descend he found himself choked and blinded. He rushed gasping to the window, filled his lungs with fresh air, and tried again, but he got no further than the first turn, from which he could see through the cloud red tongues of flame in the ground room. This was solemn indeed, so he sought another way out. He got on the roof, for he remembered a chimney-stack, cloaked with ivy, which was built straight from the ground, and he thought he might climb down it.
@@ -8189,11 +8204,8 @@ The smoke was less thick in the attic, and with his handkerchief wet with the ra
 Then he started running for the House, but, confused by the darkness, he bore too much to the north, and came out in the side avenue from which he and Dickson had reconnoitred on the first evening. He saw on the right a glow in the verandah which, as we know, was the reflection of the flare in the hall, and he heard a babble of voices. But he heard something more, for away on his left was the sound which Thomas Yownie was soon to hear﻿—the trampling of horses. It was the police at last, and his task was to guide them at once to the critical point of action.﻿ ﻿… Three minutes later a figure like a scarecrow was admonishing a bewildered sergeant, while his hands plucked feverishly at a horse’s bridle.
 
 ===Chinese===
+
 随后他撒腿奔向大宅，却让黑夜搅昏了头，偏北跑过了头，出到那条侧车道上——头天晚上，他和迪克森正是打那儿侦察的。他看见右面游廊里有一片光——我们知道，那是门厅里火光的反照——又听见一片嘈杂人语。但他还听见了别的：左面远处传来那阵动静，托马斯·尤尼很快也要听见的那阵——马蹄的践踏。警察总算到了，他的任务是把他们即刻引到战局最吃紧的火线上。……三分钟后，一个稻草人模样的人影，正在开导一位晕头转向的巡佐，两只手急煎煎地直扯马勒。
-
----
-
-			
 
 ===Original===
 It is time to return to Dickson in his clump of rhododendrons. Tragically aware of his impotence he listened to the tumult of the Die-Hards, hopeful when it was loud, despairing when there came a moment’s lull, while Mrs. Morran like a Greek chorus drew loudly upon her store of proverbial philosophy and her memory of Scripture texts. Twice he tried to reconnoitre towards the scene of battle, but only blundered into sunken plots and pits in the Dutch garden. Finally he squatted beside Mrs. Morran, lit his pipe, and took a firm hold on his patience.
@@ -8301,11 +8313,8 @@ But as he looked the wrath died out of Dickson’s soul. For he saw that the boa
 As Dickson struggled against the wind and stared, his heart melted and a great awe fell upon him. He may have wept; it is certain that he prayed. “Poor souls, poor souls!” he repeated. “I doubt the last hour or two has been a poor preparation for eternity.”
 
 ===Chinese===
+
 迪克森顶着风、瞪着眼望，一颗心软了下去，一片大敬畏罩落在他身上。他也许哭了；可以断定的是，他祈祷了。“可怜的人哪，可怜的人哪！”他一遍遍念叨。“俺只怕，这末了的一两个钟头，实在算不上什么进永恒的好准备。”
-
----
-
-			
 
 ===Original===
 The tide next day brought the dead ashore. Among them was a young man, different in dress and appearance from the rest﻿—a young man with a noble head and a finely-cut classic face, which was not marred like the others from pounding among the Garple rocks. His dark hair was washed back from his brow, and the mouth, which had been hard in life, was now relaxed in the strange innocence of death.
@@ -8343,11 +8352,8 @@ It remains for the chronicler to gather up the loose ends of his tale. There was
 The tinklers of the Garplefoot took themselves off, and where they may now be pursuing their devious courses is unknown to the chronicler. Dobson, too, disappeared, for he was not among the dead from the boats. He knew the neighbourhood and probably made his way to some port from which he took passage to one or other of those foreign lands which had formerly been honoured by his patronage. Nor did all the Russians perish. Three were found skulking next morning in the woods, starving and ignorant of any tongue but their own, and five more came ashore much battered but alive. Alexis took charge of the eight survivors, and arranged to pay their passage to one of the British Dominions and to give them a start in a new life. They were broken creatures, with the dazed look of lost animals, and four of them had been peasants on Saskia’s estates. Alexis spoke to them in their own language. “In my grandfather’s time,” he said, “you were serfs. Then there came a change, and for some time you were free men. Now you have slipped back into being slaves again﻿—the worst of slaveries, for you have been the serfs of fools and scoundrels and the black passion of your own hearts. I give you a chance of becoming free men once more. You have the task before you of working out your own salvation. Go, and God be with you.”
 
 ===Chinese===
+
 加普尔河下游的补锅佬们自行散去了，如今在哪些弯弯绕绕的路上续他们的营生，写史的人不得而知。多布森也不见了，船上死人堆里并没有他。他熟悉这一带地面，多半是摸到了哪个港口，从那儿搭船，去了某一处外国地界——那些地方从前就有幸领受过他的光顾。俄国人也没有死绝。第二天早晨，树林里搜出三个躲躲闪闪的，饿得半死，除本国话外一窍不通；后来又上岸五个，摔打得不成样子，好在活了下来。亚历克西斯收管了这八名幸存者，出钱给他们付船资，送他们去英属自治领中的一处，助他们在新生活里起个步。他们都是垮了的人，一副走失牲口般发怔的眼神，其中四个，原是萨斯基亚田庄上的庄稼汉。亚历克西斯用他们自己的语言对他们说：“在我祖父的时代，你们是农奴。后来起了一场变化，有一阵子，你们做了自由人。如今你们又滑回了奴隶——是奴隶里最坏的一种，因为你们伺候的是蠢人和恶棍，是你们自己心头的黑情欲。我给你们一个重新做自由人的机会。自行成就你们的救恩，这门功课就摆在你们面前。去吧，愿上帝与你们同在。”
-
----
-
-			
 
 ===Original===
 Before we take leave of these companions of a single week I would present them to you again as they appeared on a certain sunny afternoon when the episode of Huntingtower was on the eve of closing. First we see Saskia and Alexis walking on the thymy sward of the cliff-top, looking out to the fretted blue of the sea. It is a fitting place for lovers, above all for lovers who have turned the page on a dark preface, and have before them still the long bright volume of life. The girl has her arm linked with the man’s, but as they walk she breaks often away from him, to dart into copses, to gather flowers, or to peer over the brink where the gulls wheel and oystercatchers pipe among the shingle. She is no more the tragic muse of the past week, but a laughing child again, full of snatches of song, her eyes bright with expectation. They talk of the new world which lies before them, and her voice is happy. Then her brows contract, and, as she flings herself down on a patch of young heather, her air is thoughtful.
@@ -8365,11 +8371,8 @@ Before we take leave of these companions of a single week I would present them t
 “No,” is the answer. “You will not find him in Russia. He is what we call the middle-class, which we who were foolish used to laugh at. But he is the stuff which above all others makes a great people. He will endure when aristocracies crack and proletariats crumble. In our own land we have never known him, but till we create him our land will not be a nation.”
 
 ===Chinese===
+
 “对，是寻不着的，”回答是这么一句。“在俄国你找不到他。他是我们所说的中产阶级——我们这些糊涂人从前还嘲笑过它。可正是这种料子，比什么都更能造就一个伟大的民族。贵族四分五裂之日，无产者土崩瓦解之时，他还将屹立不倒。在我们自己的国土上，我们从来不曾有过他；可造不出他来，我们的国土就算不得一个国家。”
-
----
-
-			
 
 ===Original===
 Half a mile away on the edge of the Laver glen Dickson and Heritage are together, Dickson placidly smoking on a tree-stump and Heritage walking excitedly about and cutting with his stick at the bracken. Sundry bandages and strips of sticking plaster still adorn the Poet, but his clothes have been tidied up by Mrs. Morran, and he has recovered something of his old precision of garb. The eyes of both are fixed on the two figures on the cliff-top. Dickson feels acutely uneasy. It is the first time that he has been alone with Heritage since the arrival of Alexis shivered the Poet’s dream. He looks to see a tragic grief; to his amazement he beholds something very like exultation.
@@ -8405,7 +8408,8 @@ The Poet flings back his head. “I am reconciled,” he says. “After all ‘�
 He points to the figures now silhouetted against the further sea. “How does it go, Dogson?” he cries. “ ‘And on her lover’s arm she leant’﻿—what next? You know the thing.”
 
 ===Chinese===
-他指向那两个人影，这会儿她们正衬在远处海天前成了剪影。“下文是怎么说的，狗逊？”他叫道。“‘她倚在爱人的臂弯’——再往下呢？那首诗你是熟的。”
+
+他指向那两个人影，这会儿他们正衬在远处海天前成了剪影。“下文是怎么说的，狗逊？”他叫道。“‘她倚在爱人的臂弯’——再往下呢？那首诗你是熟的。”
 
 ===Original===
 Dickson assists and Heritage declaims:
@@ -8472,11 +8476,8 @@ Dickson assists and Heritage declaims:
 He repeats the last two lines twice and draws a deep breath. “How right!” he cries. “How absolutely right! Lord! It’s astonishing how that old bird Tennyson got the goods!”
 
 ===Chinese===
+
 他把末两行念了两遍，深深吸一口气。“多么对！”他喊道。“对到分毫不差！天哪，丁尼生那老小子真能拿出真家伙，真叫人惊叹！”
-
----
-
-			
 
 ===Original===
 After that Dickson leaves him and wanders among the thickets on the edge of the Huntingtower policies above the Laver glen. He feels childishly happy, wonderfully young, and at the same time supernaturally wise. Sometimes he thinks the past week has been a dream, till he touches the sticking-plaster on his brow, and finds that his left thigh is still a mass of bruises and that his right leg is woefully stiff. With that the past becomes very real again, and he sees the Garple Dean in that stormy afternoon, he wrestles again at midnight in the dark House, he stands with quaking heart by the boats to cut off the retreat. He sees it all, but without terror in the recollection, rather with gusto and a modest pride. “I’ve surely had a remarkable time,” he tells himself, and then Romance, the goddess whom he has worshipped so long, marries that furious week with the idyllic. He is supremely content, for he knows that in his humble way he has not been found wanting. Once more for him the Chavender or Chub, and long dreams among summer hills. His mind flies to the days ahead of him, when he will go wandering with his pack in many green places. Happy days they will be, the prospect with which he has always charmed his mind. Yes, but they will be different from what he had fancied, for he is another man than the complacent little fellow who set out a week ago on his travels. He has now assurance of himself, assurance of his faith. Romance, he sees, is one and indivisible.﻿ ﻿…
@@ -8524,11 +8525,8 @@ Dougal listens gravely and again salutes.
 “I accept,” Dickson replies. “Proudly and gratefully I accept.”
 
 ===Chinese===
+
 “俺应下，”迪克森答道。“俺又光荣、又感激地应下。”
-
----
-
-			
 
 ===Original===
 The last scene is some days later, in a certain southern suburb of Glasgow. Ulysses has come back to Ithaca, and is sitting by his fireside, waiting on the return of Penelope from the Neuk Hydropathic. There is a chill in the air, so a fire is burning in the grate, but the laden tea-table is bright with the first blooms of lilac. Dickson, in a new suit with a flower in his buttonhole, looks none the worse for his travels, save that there is still sticking-plaster on his deeply sunburnt brow. He waits impatiently with his eye on the black marble timepiece, and he fingers something in his pocket.
@@ -8611,4 +8609,7 @@ Mrs. McCunn preens herself before the glass. “I call it very genteel,” she 
 The reader is referred to the improved version of Mr. Heritage's sketch reproduced as a frontispiece. ↩︎
 
 ===Chinese===
-- 请读者参看卷首插图所载赫里蒂奇先生速写的改良版。 ↩︎
+
+-
+
+请读者参看卷首插图所载赫里蒂奇先生速写的改良版。 ↩︎

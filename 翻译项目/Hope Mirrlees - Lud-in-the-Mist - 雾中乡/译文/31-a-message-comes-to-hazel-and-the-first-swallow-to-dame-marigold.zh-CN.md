@@ -12,15 +12,15 @@ The next day many of the 'prentices and artizans went on strike, and several cap
 Master Polydore was terrified out of his wits, and Mumchance was inclined to take a very gloomy view of the situation: "If the town chooses to rise the Yeomanry can do nothing against them," he said dejectedly. "We ain't organized (if your Worship will pardon the expression) for trouble—no, we ain't."
 
 ===Chinese===
-卢克·亨彭（Luke Hempen）供出的情报，终于让路德（Lud）当局得以杜绝仙果的贩运入城。如前文所见，达普尔河（the Dapple）在近源头处被一路打捞，捞起了几只柳条筐——筐上配的坠重极为巧妙，恰好能悬浮在水面之下，里面紧紧实实码着的，分明就是仙果。自那以后，再没有新的食果案报到芒姆钱斯（Mumchance）那里。然而尽管如此，他的忧虑绝没有到头，因为处决恩底弥翁·利尔（Endymion Leer）一事，险些激起一场民变。一伙手持短棍的暴民在浪荡贝丝（Bawdy Bess）的率领下冲进公会大厅（Guildhall）的院子，把那具本被吊在绞刑架上以儆效尤的尸首砍落下来，得意洋洋地抬走；没过多久，一支多年来罕见的浩浩荡荡的送葬队伍，便一路随着它，送进了格拉默里墓园（the Fields of Grammary）。
+卢克·亨彭供出的情报，终于让路德当局得以杜绝仙果的贩运入城。如前文所见，达普尔河在近源头处被一路打捞，捞起了几只柳条筐——筐上配的坠重极为巧妙，恰好能悬浮在水面之下，里面紧紧实实码着的，分明就是仙果。自那以后，再没有新的食果案报到芒姆钱斯那里。然而尽管如此，他的忧虑绝没有到头，因为处决恩底弥翁·利尔一事，险些激起一场民变。一伙手持短棍的暴民在浪荡贝丝的率领下冲进公会大厅的院子，把那具本被吊在绞刑架上以儆效尤的尸首砍落下来，得意洋洋地抬走；没过多久，一支多年来罕见的浩浩荡荡的送葬队伍，便一路随着它，送进了格拉默里墓园。
 
 谨慎的芒姆钱斯认为，横加阻挠这场葬礼未免失于孟浪。
 
-「说到底，阁下，」他对波吕多洛老爷（Master Polydore）说，「法律已经要了他的血；只要能换来些许安宁，她尽可以不要他的尸首。」
+「说到底，阁下，」他对波吕多洛老爷说，「法律已经要了他的血；只要能换来些许安宁，她尽可以不要他的尸首。」
 
 第二天，许多学徒和工匠罢了工，还有几名商船船长报告说，船员们已露出失控的苗头。
 
-波吕多洛老爷吓得魂飞魄散，芒姆钱斯对时局的估量也是一片灰暗：「城里人真要起来造反，义勇卫队（Yeomanry）是拿他们毫无办法的，」他垂头丧气地说，「我们压根儿（还请阁下恕我直言）没为应对乱子做过布置——是的，压根儿没有。」
+波吕多洛老爷吓得魂飞魄散，芒姆钱斯对时局的估量也是一片灰暗：「城里人真要起来造反，义勇卫队是拿他们毫无办法的，」他垂头丧气地说，「我们压根儿（还请阁下恕我直言）没为应对乱子做过布置——是的，压根儿没有。」
 
 ===Original===
 Then, as if by a miracle, everything quieted down. The strikers, as meek as lambs, returned to their work, the sailors ceased to be turbulent, and Mumchance declared that it was years since the Yeomanry had had so little to do.
@@ -34,11 +34,11 @@ The sudden calm was due neither to a miracle, nor to the strong hand of Master P
 ===Chinese===
 随后，仿佛有奇迹降临，一切忽然平息了下来。罢工的人温顺得像羔羊，各自回去做工；水手们不再滋事；芒姆钱斯宣称，义勇卫队已经好些年没这么清闲过了。
 
-「*立刻*采取强硬手段，比什么都管用，」波吕多洛老爷扬扬自得地对安布罗斯老爷（Master Ambrose）说——此人顶替了恩底弥翁·利尔，做了他的导师。「只要让他们觉出掌舵的是条硬汉，你想把他们拿捏成什么样都成。可怜的老纳特嘛，他们当然从来没有过这种感觉。」
+「*立刻*采取强硬手段，比什么都管用，」波吕多洛老爷扬扬自得地对安布罗斯老爷说——此人顶替了恩底弥翁·利尔，做了他的导师。「只要让他们觉出掌舵的是条硬汉，你想把他们拿捏成什么样都成。可怜的老纳特嘛，他们当然从来没有过这种感觉。」
 
 安布罗斯老爷唯一的回应，是一声哼——外加一个颇为讥诮的微笑。因为安布罗斯老爷恰是少数几个知晓实情内幕的人之一。
 
-这场突如其来的平静，既非奇迹所致，也非出自波吕多洛老爷的铁腕，而是由两个不起眼的小人物促成的——艾维·佩珀科恩太太（Mistress Ivy Peppercorn）和黑兹尔·吉伯蒂（Hazel Gibberty）。
+这场突如其来的平静，既非奇迹所致，也非出自波吕多洛老爷的铁腕，而是由两个不起眼的小人物促成的——艾维·佩珀科恩太太和黑兹尔·吉伯蒂。
 
 ===Original===
 One evening they had been sitting in the little parlour behind the grocer's shop over the first fire of the season.
@@ -50,7 +50,7 @@ That evening Mistress Ivy was waxing a little plaintive over her obstinacy. "I s
 ===Chinese===
 一天傍晚，两人正坐在杂货铺后的小客厅里，守着入秋以来生起的第一炉火。
 
-作为那场不得人心的审判里的原告兼头号证人，她们的处境并非全无危险。事实上，芒姆钱斯曾劝她们搬进路德城去，等风头过去。可是在黑兹尔心里，路德正是那寡妇落葬的地方；她满脑子西部乡下的迷信，只觉得要和那具含恨的尸首同眠于一圈城墙之内，无论如何忍受不了。农庄她也不肯回去。姨妈已把纳撒尼尔老爷（Master Nathaniel）那个半带玩笑、说要给她捎信的打算讲给她听，黑兹尔一口咬定：哪怕他已经去了争议山丘（the Debatable Hills）背后，守在一个音信可通的地方，也是她们天经地义的本分。
+作为那场不得人心的审判里的原告兼头号证人，她们的处境并非全无危险。事实上，芒姆钱斯曾劝她们搬进路德城去，等风头过去。可是在黑兹尔心里，路德正是那寡妇落葬的地方；她满脑子西部乡下的迷信，只觉得要和那具含恨的尸首同眠于一圈城墙之内，无论如何忍受不了。农庄她也不肯回去。姨妈已把纳撒尼尔老爷那个半带玩笑、说要给她捎信的打算讲给她听，黑兹尔一口咬定：哪怕他已经去了争议山丘背后，守在一个音信可通的地方，也是她们天经地义的本分。
 
 这天晚上，艾维太太又对着她的死心眼唉声叹气起来。「黑兹尔，我有时候想，你跟那个又坏又泼的女人在一块儿住了这么久，脑筋都住出毛病来了……可怜的孩子，这不怪你，真的；想当年要不是我可怜的佩珀科恩来得好，我真不知道自己会落个什么下场。可是我告诉你，这么干等下去是全无道理的——家里的火腿腌肉还没熏好，过冬的鱼还没腌上，你的果子也还没蜜渍、没熬酱。你如今是自个儿当家立业的庄稼人了，可不能忘了这个。老天在上，我巴不得你把那套傻念头统统丢出脑袋去。还市长的口信呢！不过说实在的，我到如今还回不过神——来看我的居然是他本人，我当时竟一点不知情，还拿话抢白他，只当他是我的佩珀科恩船上共过事的一个水手！不，不，可怜的老爷，咱们再也听不到*他*的信儿了！至少，在争议山丘的这一边，是听不到了。」
 
@@ -128,7 +128,7 @@ He began speaking in a shrill, expressionless voice, like that of a child repeat
 ===Chinese===
 黑兹尔（未免有几分手忙脚乱，因为她的手还在抖）拉开门闩，掀起门扣，把门猛地推开。一阵疾风扑灭了她的蜡烛，于是她们看不清信使的脸。
 
-他开口了，嗓音尖细，毫无表情，像个背功课的孩子：「暗语我已报过，你们自当知道我奉谁而来。我奉命要你们即刻前往雾中路德（Lud-in-the-Mist），去找一个名叫塞巴斯蒂安·萨格（Sebastian Thug）的水手——他多半正在独角兽酒馆（the Unicorn）里喝酒——再找一个聋哑女人，就是人称浪荡贝丝的那位，你们多半也能在同一处找到她。你们无需别的引荐，只消说出这句话：*凭太阳、月亮和星辰，还有西方的金苹果起誓*。你们要告诉他们：不许再聚众闹事，要安抚民众，因为公爵将遣他的代理人前来。接着，你们要去见安布罗斯·哈尼萨克老爷（Master Ambrose Honeysuckle），请他记起他与我主纳撒尼尔老爷对着一壶野百里香金酒互立的誓约——立誓松开缰绳、驭风而行，立誓善待种种幻象。还要告诉他，雾中路德必须敞开城门，迎接它的命运。这些，你记得住么？」
+他开口了，嗓音尖细，毫无表情，像个背功课的孩子：「暗语我已报过，你们自当知道我奉谁而来。我奉命要你们即刻前往雾中路德，去找一个名叫塞巴斯蒂安·萨格的水手——他多半正在独角兽酒馆里喝酒——再找一个聋哑女人，就是人称浪荡贝丝的那位，你们多半也能在同一处找到她。你们无需别的引荐，只消说出这句话：*凭太阳、月亮和星辰，还有西方的金苹果起誓*。你们要告诉他们：不许再聚众闹事，要安抚民众，因为公爵将遣他的代理人前来。接着，你们要去见安布罗斯·哈尼萨克老爷，请他记起他与纳撒尼尔老爷对着一壶野百里香金酒互立的誓约——立誓松开缰绳、驭风而行，立誓善待种种幻象。还要告诉他，雾中路德必须敞开城门，迎接它的命运。这些，你记得住么？」
 
 ===Original===
 "Yes," said Hazel in a low puzzled voice.
@@ -152,7 +152,7 @@ So they put on their pattens and cloaks, lighted a lantern, and started off to w
 ===Chinese===
 「哎呀，我活了这把年纪，头一回见！」艾维太太惊呼道，又富态地咯咯一笑，「看来山*这*一边并不是没有胆大嘴甜的小伙子啊。不过，姑娘，这事我可有点琢磨不透。咱们凭什么知道，他真是市长派来的？」
 
-「姨妈，咱们当然没法子拿得准——不过要叫我说，他不像是个多里梅尔人（Dorimarite）。可他把暗语对上了，所以我想，这几句话咱们总得捎到——毕竟里头没有什么能害人的东西。」
+「姨妈，咱们当然没法子拿得准——不过要叫我说，他不像是个多里梅尔人。可他把暗语对上了，所以我想，这几句话咱们总得捎到——毕竟里头没有什么能害人的东西。」
 
 「这话不假，」艾维太太说，「虽说大半夜的，我实在不想深一脚浅一脚赶进路德去办这种傻差事。可是话说回来，应承了的事就是应承了——许给一个跟死人差不多的人的应承，就更作数了。」
 
@@ -218,8 +218,6 @@ From that evening the rabble of Lud-in-the-Mist ceased to give any trouble.
 
 打那天晚上起，雾中路德的暴民再没有生过事。
 
----
-
 ===Original===
 When the Yeomen stationed on the border were recalled to Lud and spread the news that they had seen Master Nathaniel riding alone towards the Elfin Marches, Dame Marigold was condoled with as a widow, and went into complete retirement, refusing even to see her oldest friends, although they had all come to regret their unjust suspicions of Master Nathaniel, and were, in consequence, filled with contrition, and eager to prove it in services to his wife.
 
@@ -228,11 +226,11 @@ Occasionally she made an exception for Master Ambrose; but her real support and 
 Though Hempie never forgot that she was only a Vigil, nevertheless, in her own way, she was growing fond of her. Indeed, she had almost forgiven her for having spilled her cup of chocolate over her sheets, when, after her betrothal, she had come on a visit to Master Nathaniel's parents—almost, but not quite, for to Hempie the Chanticleers' linen was sacrosanct.
 
 ===Chinese===
-驻守边境的义勇卫兵奉调回路德，带来了他们亲眼看见纳撒尼尔老爷只身策马奔精灵边陲（the Elfin Marches）而去的消息；从此，玛丽戈尔德夫人（Dame Marigold）便被人当作寡妇来吊慰，索性闭门谢客，连最老的故交也不见——虽说那些故交此时都已懊悔当初错疑了纳撒尼尔老爷，一个个心怀愧悔，巴不得多为他的妻子效些力，以表寸心。
+驻守边境的义勇卫兵奉调回路德，带来了他们亲眼看见纳撒尼尔老爷只身策马奔精灵边陲而去的消息；从此，玛丽戈尔德夫人便被人当作寡妇来吊慰，索性闭门谢客，连最老的故交也不见——虽说那些故交此时都已懊悔当初错疑了纳撒尼尔老爷，一个个心怀愧悔，巴不得多为他的妻子效些力，以表寸心。
 
-偶尔，她也为安布罗斯老爷破一次例；可她真正的支柱与依靠，是老亨皮（Hempie）。任什么都撼不动这女人的一个信念：尚特克利尔家的人必定平安无事。而人真正的锚，不是希望，而是信念——哪怕那信念只是别人的。于是，宅子顶层那间明媚安逸的小屋——纳撒尼尔老爷幼时玩耍的地方——成了玛丽戈尔德夫人唯一的避风港，她一天里的大半光阴都在那里消磨。
+偶尔，她也为安布罗斯老爷破一次例；可她真正的支柱与依靠，是老亨皮。任什么都撼不动这女人的一个信念：尚特克利尔家的人必定平安无事。而人真正的锚，不是希望，而是信念——哪怕那信念只是别人的。于是，宅子顶层那间明媚安逸的小屋——纳撒尼尔老爷幼时玩耍的地方——成了玛丽戈尔德夫人唯一的避风港，她一天里的大半光阴都在那里消磨。
 
-亨皮虽从未忘记自己不过是个维吉尔家（Vigil）的人，却也按她自己的法子，一天天喜欢上了这位夫人。说真的，当年这位小姐订了亲、头一回登门拜望纳撒尼尔老爷的父母，把一杯巧克力泼洒在床单上——那笔账，她差不多已经原谅了；差不多，但还差那么一点，因为在亨皮眼里，尚特克利尔家的亚麻布是不可亵渎的圣物。
+亨皮虽从未忘记夫人娘家不过是维吉尔家的人，却也按她自己的法子，一天天喜欢上了这位夫人。说真的，当年这位小姐订了亲、头一回登门拜望纳撒尼尔老爷的父母，把一杯巧克力泼洒在床单上——那笔账，她差不多已经原谅了；差不多，但还差那么一点，因为在亨皮眼里，尚特克利尔家的亚麻布是不可亵渎的圣物。
 
 ===Original===
 One night, at the beginning of December, when the first snow was lying on the ground, Dame Marigold, who had almost lost the power of sleep, was tossing wakefully in her bed. Her bedroom ran the whole length of the house, so one of its windows looked out on the lane, and suddenly she heard what sounded like low knocking on the front door. She sat up and listened—there it was again. Yes, someone was knocking at the door.
@@ -250,7 +248,7 @@ With trembling fingers she drew the bolts and flung wide the door. A small, slig
 
 她用发抖的手指拉开门闩，猛地敞开大门。门外瑟缩着一个瘦小的身影。
 
-「普鲁内拉（Prunella）！」她倒抽一口气。普鲁内拉呜咽一声，扑进了母亲的怀抱。
+「普鲁内拉！」她倒抽一口气。普鲁内拉呜咽一声，扑进了母亲的怀抱。
 
 ===Original===
 For some minutes they stood crying and hugging each other, too profoundly moved for questions or explanations.
@@ -280,10 +278,10 @@ Prunella was too exhausted that night to tell them her adventures. But the next 
 The other Crabapple Blossoms returned to their respective homes the same night as Prunella; and each gave a different account of their adventures. Moonlove Honeysuckle said they had danced wildly down the waste places of the sky, and then had been imprisoned in a castle in the moon; Viola Vigil said they had been chased by angry trees into the Dapple, where they had got entangled in the weeds, and could not extricate themselves—and so on. But on one point all the accounts agreed, namely, that it had been Master Nathaniel Chanticleer who had delivered them.
 
 ===Chinese===
-那是黑加仑茶，冲泡这茶的功夫，正是亨皮的看家本领。而玛丽戈尔德夫人和普鲁内拉一向厌恶这东西，重感冒也不肯喝——这一向是亨皮记恨她们娘儿俩的一桩心病。因为从老约西亚老爷（Master Josiah）那辈起，凡是真正的尚特克利尔家的人，从来都爱喝这茶。
+那是黑加仑茶，冲泡这茶的功夫，正是亨皮的看家本领。而玛丽戈尔德夫人和普鲁内拉一向厌恶这东西，重感冒也不肯喝——这一向是亨皮记恨她们娘儿俩的一桩心病。因为从老约西亚老爷那辈起，凡是真正的尚特克利尔家的人，从来都爱喝这茶。
 
 「好了，小姐，您把它喝下去，一滴也不许剩。」她板着脸说。
 
-那天夜里普鲁内拉累得筋疲力尽，讲不成自己的奇遇。可是第二天早上，她颠三倒四地说起了海底的漫游：她们如何在一座可怕的海底丛林里迷了路，又如何由纳撒尼尔老爷领了出来。显而易见，打从她逃出路德城之后——不，更确切地说，打从「威斯普教授」（Professor Wisp）开了第一堂舞蹈课之后——自己都遭遇了些什么，她已记不真切了。
+那天夜里普鲁内拉累得筋疲力尽，讲不成自己的奇遇。可是第二天早上，她颠三倒四地说起了海底的漫游：她们如何在一座可怕的海底丛林里迷了路，又如何由纳撒尼尔老爷领了出来。显而易见，打从她逃出路德城之后——不，更确切地说，打从「威斯普教授」开了第一堂舞蹈课之后——自己都遭遇了些什么，她已记不真切了。
 
-其余几位海棠花姑娘（Crabapple Blossoms）和普鲁内拉同一夜各自回了家，讲到各自的奇遇，人人的说法都不相同。穆恩拉夫·哈尼萨克（Moonlove Honeysuckle）说，她们一路狂舞，舞尽了天上的荒陬，随后被囚在月亮上的一座城堡里；维奥拉·维吉尔（Viola Vigil）说，她们被愤怒的树木追赶着逃进了达普尔河，缠在水草里脱不开身——如此等等。唯有一点，众口一词：搭救她们出来的，正是纳撒尼尔·尚特克利尔老爷。
+其余几位海棠花姑娘和普鲁内拉同一夜各自回了家，讲到各自的奇遇，人人的说法都不相同。穆恩拉夫·哈尼萨克说，她们一路狂舞，舞尽了天上的荒陬，随后被囚在月亮上的一座城堡里；维奥拉·维吉尔说，她们被愤怒的树木追赶着逃进了达普尔河，缠在水草里脱不开身——如此等等。唯有一点，众口一词：搭救她们出来的，正是纳撒尼尔·尚特克利尔老爷。

@@ -92,13 +92,14 @@ I went in, and, with my condition for an excuse, ordered something hot by the ki
 "Al‑to‑gether; but that quiet *and* gentle, you would think she was an angel instead of a mad woman. But not a notion has she in *her* head, no more than the babe unborn."
 
 ===Chinese===
+
 “你可见过她么？”旁边坐着的一个插嘴问。
 
 “有时见。”
 
 “她当真疯了么？”
 
-“彻—底疯了；可她又是那般安静*又*温柔，你会当地是一位天使，而不是个疯女人。只是*她*脑子里再没有半点念头，和那未出世的婴孩没什么两样。”
+“彻—底疯了；可她又是那般安静*又*温柔，你会当她是一位天使，而不是个疯女人。只是*她*脑子里再没有半点念头，和那未出世的婴孩没什么两样。”
 
 ===Original===
 It was a dreadful shock to me. Was this to be the end of all? Were it not better she had died? For me, life was worthless now. And there were no wars, with the chance of losing it honestly.

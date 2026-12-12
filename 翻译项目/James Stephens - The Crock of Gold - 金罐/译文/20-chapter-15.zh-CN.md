@@ -4,7 +4,7 @@
 By reason of the many years which he had spent in the gloomy pine wood, the Philosopher could see a little in the darkness, and when he found there was no longer any hold on his coat he continued his journey quietly, marching along with his head sunken on his breast in a deep abstraction. He was meditating on the word “Me,” and endeavouring to pursue it through all its changes and adventures. The fact of “me-ness” was one which startled him. He was amazed at his own being. He knew that the hand which he held up and pinched with another hand was not him and the endeavour to find out what was him was one which had frequently exercised his leisure. He had not gone far when there came a tug at his sleeve and looking down he found one of the Leprecauns of the Gort trotting by his side.
 
 ===Chinese===
-由于在幽暗的松林里消磨了这么多年月，哲学家在黑暗中还能看见一点东西；发现外套上再也无人拉扯之后，他便安安静静地继续赶路，头垂在胸前，深深出神地走着。他正琢磨着「我」这个字眼，试图追踪它的一切变化与际遇。「我性」这一事实令他惊愕。他为自己的存在而惊讶。他知道，他举起并用另一只手去掐的那只手并不是他，而探明什么才是「他」，这件功课早已屡屡占用他的闲暇。他没走出多远，袖子就被拽了一下，低头一看，一个戈特的矮妖正小跑着跟在他身边。
+由于在幽暗的松林里消磨了这么多年月，哲学家在黑暗中还能看见一点东西；发现外套上再也无人拉扯之后，他便安安静静地继续赶路，头垂在胸前，深深出神地走着。他正琢磨着“我”这个字眼，试图追踪它的一切变化与际遇。“我性”这一事实令他惊愕。他为自己的存在而惊讶。他知道，他举起并用另一只手去掐的那只手并不是他，而探明什么才是“他”，这件功课早已屡屡占用他的闲暇。他没走出多远，袖子就被拽了一下，低头一看，一个戈特的矮妖正小跑着跟在他身边。
 
 ===Original===
 “Noble Sir,” said the Leprecaun, “you are terrible hard to get into conversation with. I have been talking to you for the last long time and you won’t listen.”

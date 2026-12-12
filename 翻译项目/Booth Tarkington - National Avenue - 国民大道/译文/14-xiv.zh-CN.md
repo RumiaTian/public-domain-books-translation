@@ -8,7 +8,8 @@ The heavy doors leading from the hall into the drawing-room sheltering Mr. Shelb
 Her serious but untroubled look was upon the tray; then she glanced up, saw Harlan, and in surprise uttered a vague sound of exclamation. He went quickly toward her, but before he reached her she nodded to the housemaid in dismissal. “You can go to bed now, Emma.”
 
 ===Chinese===
-开门的是个黑人女仆；听了他的问话，她睡眼惺忪地应道：“是的，太太，她还没睡呢。”哈兰一脚踏进谢尔比家那铺着大理石地面的“前厅”，心头关于玛莎家来客的那点小小疑团便告消散——其中毫无疑问有他哥哥一位。
+
+开门的是个黑人女仆；听了他的问话，她睡眼惺忪地应道：“是的，小姐，她还没睡呢。”哈兰一脚踏进谢尔比家那铺着大理石地面的“前厅”，心头关于玛莎家来客的那点小小疑团便告消散——其中毫无疑问有他哥哥一位。
 
 通往前厅与客厅之间的那几扇厚重的门紧闭着——那间客厅里陈放着谢尔比先生那幅柯罗；但丹的语声听得见，虽则一字一句分辨不出来，他却显然兴致极高，正就着什么题目高谈阔论，仿佛非得重重敲打、细细阐明不可。哈兰上前正要开门进去，却蓦地停住——这当儿，玛莎从前厅另一头露面了。她从宅子后部走来，手里托着一只椭圆的银盘，盘中精致的桌布瓷盏之间，一把尺寸格外宽大的银咖啡壶闪闪发亮。
 
@@ -22,7 +23,8 @@ Her serious but untroubled look was upon the tray; then she glanced up, saw Harl
 But Martha interrupted him at once. “You needn’t be,” she said. “There’s nothing the matter.”
 
 ===Chinese===
-“是，太太，谢谢您，”艾玛应道。“我早就想睡了，”她补上一句，人已经不见了。
+
+“是，小姐，谢谢您，”艾玛应道。“我早就想睡了，”她补上一句，人已经不见了。
 
 “我过这边来，是怕你——”哈兰开口道。
 
@@ -246,9 +248,10 @@ Dan had been so rapt in his moment of vision, his exultant glimpse of a transcen
 With that, shaking his head and laughing, he brought his cup and saucer to the tray upon the table beside Martha, and turned to her. “Good night, Martha. I guess I talk like a fool, but you know it doesn’t happen every day, my gettin’ to be a father! I want to bring him over to see you the first time they’ll let him outdoors. I want you to be his godmother, Martha. I want you to help bring him up.” She rose, and he took her hand as he said good night again; and then, going toward the door, he added cheerfully, with a complete unconsciousness that there might be thought something a little odd about such a speech: “What I hope most is, I hope he’ll grow up to be like *you*!”
 
 ===Chinese===
+
 他说得这样诚挚热烈，对自己这番话这样深信不疑，以致那当儿连他那位贪杯的堂弟也没有作声，只坐在那儿动情地沉默着，直勾勾地望着他。玛莎呢，眼睑边上忽然沁出一线泪光；哈兰却不像他们那样容易动情。“哎呀呀！”他干巴巴地说。“听了这一阵雄辩，你看我们是不是顶好动身回家了？至少省得再来个虎头蛇尾。”
 
-丹方才正出神在他那一阵灵光里——欢欣鼓舞地瞥见了一个留给他儿子作产业的超凡世界——哥哥这句干巴巴的话搅得他回不过神来；他就像乘热气球的人，猛不丁发觉大地正急急地朝自己迎上来。“什么？”他怔怔地说；随后，第二层的知觉把哈兰的意思给他理清了，他才笑起来。“嗐，是啊，我们自然该走了；不能叫玛莎熬夜，”他说。“哈兰，你总有本事弄得我显得可笑透顶。我看我大概也真是可笑！”
+丹方才正出神在他那一阵灵光里——欢欣鼓舞地瞥见了一个留给他儿子作产业的超凡世界——弟弟这句干巴巴的话搅得他回不过神来；他就像乘热气球的人，猛不丁发觉大地正急急地朝自己迎上来。“什么？”他怔怔地说；随后，第二层的知觉把哈兰的意思给他理清了，他才笑起来。“嗐，是啊，我们自然该走了；不能叫玛莎熬夜，”他说。“哈兰，你总有本事弄得我显得可笑透顶。我看我大概也真是可笑！”
 
 说着，他摇着头，笑着，把杯碟送回玛莎身旁桌上的托盘，转身向她道别。“晚安，玛莎。我猜我这番话说得像个傻瓜，可你知道，我当上爸爸，这可不是天天有的事！等他们头一回放他出门，我要抱他过来看你。我要你做他的教母，玛莎。我要你帮我把他带大。”她站起身来；他握住她的手，又道了一声晚安；随后朝门口走去，欢欢喜喜地又补了一句，全然没想到这样的话在旁人听来也许有点儿不对味儿：“我最盼望的是，盼他长大了像*你*！”
 

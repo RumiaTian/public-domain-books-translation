@@ -66,7 +66,7 @@ She passed into the Carlton, and for a moment the two men were together on the p
 
 「正是这位老宝贝，」休答道，「你认识她？」
 
-「算熟。不过她不叫朱莉娅。再者，您要是管她叫「老」，她可不领情。」
+「算熟。不过她不叫朱莉娅。再者，您要是管她叫『老』，她可不领情。」
 
 「我的天！不叫朱莉娅？她也不让人叫老？那我准是把她跟别人搞混了。」
 

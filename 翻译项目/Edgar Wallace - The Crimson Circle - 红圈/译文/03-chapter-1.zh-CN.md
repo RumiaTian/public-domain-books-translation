@@ -96,7 +96,7 @@ The man behind him did not reply for some time, and then he asked with a hint of
 
 身后那人半晌没有作声，然后才带着几分愠色问道：
 
-“红圈（the Crimson Circle）到底是什么？”
+“红圈到底是什么？”
 
 “就是你。”这一句答话令人悚然心惊。
 

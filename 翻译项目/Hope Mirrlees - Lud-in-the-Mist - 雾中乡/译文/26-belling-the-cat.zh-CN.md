@@ -10,13 +10,13 @@ When they had finished reading, Hazel burst into hysterical sobs, crying alterna
 Hazel stared at him in bewilderment, and Master Nathaniel cried gleefully, “Why, it’s the same name, by the Harvest of Souls! Were you, then, the little chap who saw Pugwalker picking the berries?”
 
 ===Chinese===
-读完信，黑兹尔（Hazel）一阵歇斯底里地抽泣起来，翻来覆去地哭喊：「可怜的祖父！」「他们会为此吊死她吗？」纳撒尼尔老爷（Master Nathaniel）竭力安慰她；待她拭干眼泪，她说道：「可怜的玛乔丽·比奇！那火腿和那雄兔无论如何得归她。」
+读完信，黑兹尔一阵歇斯底里地抽泣起来，翻来覆去地哭喊：「可怜的祖父！」「他们会为此吊死她吗？」纳撒尼尔老爷竭力安慰她；待她拭干眼泪，她说道：「可怜的玛乔丽·比奇！那火腿和那雄兔无论如何得归她。」
 
-「这么说，她还活着？」纳撒尼尔老爷急切地问。黑兹尔点点头：「她穷，还是个未嫁的老姑娘，住在斯旺（Swan）。」
+「这么说，她还活着？」纳撒尼尔老爷急切地问。黑兹尔点点头：「她穷，还是个未嫁的老姑娘，住在天鹅镇。」
 
-「那彼得·皮斯（Peter Pease）呢，补锅匠家那个机灵的小家伙？就没给*他*留点什么吗，黑兹尔小姐？」铁匠目光闪闪地嚷道。
+「那彼得·皮斯呢，补锅匠家那个机灵的小家伙？就没给*他*留点什么吗，黑兹尔小姐？」铁匠目光闪闪地嚷道。
 
-黑兹尔一脸茫然地望着他，纳撒尼尔老爷却欢喜地叫了起来：「哎呀，正是这个名字，以灵魂收成起誓！这么说，当年瞧见帕格沃克（Pugwalker）采浆果的小家伙就是你？」
+黑兹尔一脸茫然地望着他，纳撒尼尔老爷却欢喜地叫了起来：「哎呀，正是这个名字，以灵魂之秋起誓！这么说，当年瞧见帕格沃克采浆果的小家伙就是你？」
 
 ===Original===
 And Hazel said in slow amazement, “You were the little boy who spoke to my grandfather… *that night*? I never thought…”
@@ -34,7 +34,7 @@ And Hazel said in slow amazement, “You were the little boy who spoke to my gra
 
 「那么，你还记得那位已故农夫所影射的那段情由？」纳撒尼尔老爷急切地问。
 
-「记得，总管大人（Seneschal），就像昨天刚发生过一样。那天夜里我把满满一篮浆果递过去时农夫的那张脸，我一辈子忘不了——虽说死亡浆果够稀罕的了，可我那时候捡到它们比捡半便士还容易。帕格沃克老爷采浆果时的那张脸，我也不容易忘掉。他却万万没有想到，有只松鼠正瞧着他——一只脑袋里装着地道多里梅尔舌头的松鼠！」
+「记得，总管大人，就像昨天刚发生过一样。那天夜里我把满满一篮浆果递过去时农夫的那张脸，我一辈子忘不了——虽说死亡浆果够稀罕的了，可我那时候捡到它们比捡半便士还容易。帕格沃克老爷采浆果时的那张脸，我也不容易忘掉。他却万万没有想到，有只松鼠正瞧着他——一只脑袋里装着地道多里梅尔舌头的松鼠！」
 
 ===Original===
 “Have you ever seen him since?”
@@ -52,7 +52,7 @@ The blacksmith winked.
 
 「快说，快说！」纳撒尼尔老爷不耐烦地嚷道，「你后来到底见没见过？眼下可不是绕弯子的时候。」
 
-「唔，兴许见过，」铁匠慢吞吞地说，「在斯旺一带东奔西走，脚步轻快，自鸣得意，活像嘴里叼着只鹅的狐狸。我不止一回琢磨过，身为法吏，是不是该把话挑明……可话又说回来，那毕竟是老早以前的事了，再说他活着似乎比死了更有价值——他是个出了奇聪明的医生，行过许许多多的善。」
+「唔，兴许见过，」铁匠慢吞吞地说，「在天鹅镇一带东奔西走，脚步轻快，自鸣得意，活像嘴里叼着只鹅的狐狸。我不止一回琢磨过，身为法吏，是不是该把话挑明……可话又说回来，那毕竟是老早以前的事了，再说他活着似乎比死了更有价值——他是个出了奇聪明的医生，行过许许多多的善。」
 
 ===Original===
 “It—it was Dr. Leer, then?” asked Hazel in a low voice; and the blacksmith winked.
@@ -62,7 +62,7 @@ The blacksmith winked.
 “I suppose your Honour means belling the cat?” said the blacksmith, adding with a rueful laugh, “I can’t imagine a nastier job. She’s a cat with claws.”
 
 ===Chinese===
-「那……那就是利尔医生（Dr. Leer）？」黑兹尔低声问；铁匠眨了眨眼。
+「那……那就是利尔医生？」黑兹尔低声问；铁匠眨了眨眼。
 
 「好了，我看我们该回屋去了，」纳撒尼尔老爷说，「眼下还有桩事务要办。」随即他压低嗓音补了一句：「只怕不是什么愉快的事务。」
 
@@ -92,9 +92,9 @@ She turned deadly pale, and, for a few seconds, stood glaring at him in deadly s
 ===Chinese===
 忽然，门口有个声音说道：「请问二位先生，在我家的食品间里找什么呢？」
 
-正是那寡妇。她先把纳撒尼尔老爷细细打量了一番——也许略嫌苍白、眼窝深陷，但好歹照样活蹦乱跳。接着，她的目光移向彼得·皮斯。就在这时，本拿着绳子走了进来，纳撒尼尔老爷用胳膊肘碰了碰法吏；法吏清了清嗓子，用「法」那不带一丝感情的假高音朗声宣道：「克莱门蒂娜·吉伯蒂（Clementina Gibberty）！以多里梅尔共和国之名，为使亡者、生者与未生者得以各在坟墓中、床榻上、母腹内安然安息，我以谋杀亲夫耶利米·吉伯蒂之罪，将你逮捕。」
+正是那寡妇。她先把纳撒尼尔老爷细细打量了一番——也许略嫌苍白、眼窝深陷，但好歹照样活蹦乱跳。接着，她的目光移向彼得·皮斯。就在这时，本拿着绳子走了进来，纳撒尼尔老爷用胳膊肘碰了碰法吏；法吏清了清嗓子，用「法」那不带一丝感情的假高音朗声宣道：「克莱门蒂娜·吉伯蒂！以多里梅尔共和国之名，为使亡者、生者与未生者得以各在坟墓中、床榻上、母腹内安然安息，我以谋杀亲夫杰里迈亚·吉伯蒂之罪，将你逮捕。」
 
-她面如死灰，好几秒钟一声不响地瞪着他。随后她发出一声轻蔑的笑。「彼得·皮斯，你这回又是什么新鲜笑话？这罪名我从前就领教过，你清楚得很——结果无罪开释，还得了法官大人的几句褒奖，简直跟赔礼道歉差不多。斯旺的执法营生想必清淡得很，闲得你再没有更好的事可做，只好跑到一个可怜妇人的家里，拿将近四十年前早已一了百了的老怨毒故事来吓唬人。我先夫是在自己床上安安静静咽的气，我只盼你到头来也落个同样安生的死法。彼得·皮斯，你若是不知道同一桩罪不能拿人审两回，那你对法律可懂得太少了。」
+她面如死灰，好几秒钟一声不响地瞪着他。随后她发出一声轻蔑的笑。「彼得·皮斯，你这回又是什么新鲜笑话？这罪名我从前就领教过，你清楚得很——结果无罪开释，还得了法官大人的几句褒奖，简直跟赔礼道歉差不多。天鹅镇的执法营生想必清淡得很，闲得你再没有更好的事可做，只好跑到一个可怜妇人的家里，拿将近四十年前早已一了百了的老怨毒故事来吓唬人。我先夫是在自己床上安安静静咽的气，我只盼你到头来也落个同样安生的死法。彼得·皮斯，你若是不知道同一桩罪不能拿人审两回，那你对法律可懂得太少了。」
 
 ===Original===
 Then Master Nathaniel stepped forward. “You were tried before,” he said quietly, “for poisoning your husband with the sap of osiers. This time it will be for poisoning him with the berries of merciful death. Tonight the dead have found their tongues.”
@@ -104,7 +104,7 @@ She gave a wild shriek, which reached upstairs to Hazel’s room and caused her 
 Master Nathaniel signed to Ben, who, grinning from ear to ear, as is the way of rustics when witnessing a painful and embarrassing scene, came up to his mistress with the coil of rope. But to bind her, he needed the aid of both the blacksmith and Master Nathaniel, for, like a veritable wild cat, she struggled and scratched and bit.
 
 ===Chinese===
-纳撒尼尔老爷上前一步。「上一回受审，」他平静地说，「你的罪名是用杞柳汁毒杀亲夫。这一回，是用慈悲死亡的浆果。今夜，死者们找回了自己的舌头。」
+纳撒尼尔老爷上前一步。「上一回受审，」他平静地说，「你的罪名是用杞柳汁毒杀亲夫。这一回，是用慈死莓。今夜，死者们找回了自己的舌头。」
 
 她发出一声狂叫。叫声传上楼，钻进黑兹尔的房间，吓得她一头跳上床，把毯子捂过耳朵，仿佛外面正打着雷。
 
@@ -122,7 +122,7 @@ She was, for the time, worn out by her struggles, and her only answer was an ins
 
 她这时已挣扎得筋疲力尽，唯一的回答是傲慢的一瞪；他取出农夫留下的字据，从头到尾念给她听。
 
-「现在，」他好奇地打量着她说，「要不要我告诉你，是谁给了我那条线索——没有它，我永远也找不到那封信？是位老人家，我想你认得，名叫波尔图努斯（Portunus）。」
+「现在，」他好奇地打量着她说，「要不要我告诉你，是谁给了我那条线索——没有它，我永远也找不到那封信？是位老人家，我想你认得，名叫波尔图努斯。」
 
 ===Original===
 Her face turned as pale as death, and in a low voice of horror she cried, “Long ago I guessed who he was, and feared that he might prove my undoing.” Then her voice grew shrill with terror and her eyes became fixed, as if seeing some hideous vision, “The Silent People!” she screamed. “The dumb who speak! The bound who strike! I cherished and fed old Portunus like a tame bird. But what do the dead know of kindness?”
@@ -134,13 +134,13 @@ Her face turned as pale as death, and in a low voice of horror she cried, “Lon
 “Aye, on Endymion Leer.”
 
 ===Chinese===
-她的脸白得像死人，怀着惊怖低低喊道：「我早就猜到他是谁了，也一直怕他终有一天坏我的事。」随即她的嗓音因恐惧而变得尖利，双眼直勾勾的，仿佛望见了什么狰狞的幻象。「沉默之民（the Silent People）！」她尖叫道，「哑者开口！被缚者出手！我像养驯雀一般把老波尔图努斯娇着喂着。可死人懂得什么叫恩情？」
+她的脸白得像死人，怀着惊怖低低喊道：「我早就猜到他是谁了，也一直怕他终有一天坏我的事。」随即她的嗓音因恐惧而变得尖利，双眼直勾勾的，仿佛望见了什么狰狞的幻象。「沉默之民！」她尖叫道，「哑者开口！被缚者出手！我像养驯雀一般把老波尔图努斯娇着喂着。可死人懂得什么叫恩情？」
 
 「倘若老波尔图努斯真是你认定的那个人，我看他也没什么可感恩的，」纳撒尼尔老爷淡然道，「总之，他报了仇——报在你身上，还有你同谋的身上。」
 
 「我的同谋？」
 
-「不错，也报在恩底弥翁·利尔（Endymion Leer）身上。」
+「不错，也报在恩底弥翁·利尔身上。」
 
 ===Original===
 “Oh, Leer!” And she laughed scornfully. “It was a greater than Endymion Leer who ordered the death of farmer Gibberty.”
@@ -202,7 +202,7 @@ At first she did not answer, but eyed him gloatingly as a cat might eye a mouse.
 ===Chinese===
 「哦？怎么露的，倒要请教？」
 
-她起先不作声，只幸灾乐祸地端详着他，像猫端详爪下的老鼠。然后她才慢条斯理地说：「就凭你对我扯的那一大套谎——什么月草农场（Moongrass）上小伙子们的种种情形。你儿子根本不在月草农场——从前不在，往后也永远不会在。」
+她起先不作声，只幸灾乐祸地端详着他，像猫端详爪下的老鼠。然后她才慢条斯理地说：「就凭你对我扯的那一大套谎——什么月草农场上小伙子们的种种情形。你儿子根本不在月草农场——从前不在，往后也永远不会在。」
 
 「你什么意思？」他声音沙哑地喊道。
 
@@ -214,11 +214,11 @@ At first she did not answer, but eyed him gloatingly as a cat might eye a mouse.
 Her laughter redoubled. “You’ll never see your son again!” she jeered. “Young Ranulph Chanticleer has gone to the land whence none returns.”
 
 ===Chinese===
-「意思？」她发出一阵尖利而得意的笑。「我的意思是——十月三十一日夜里，沉默之民四处游荡的时辰，他听见了奥布里公爵（Duke Aubrey）的召唤，便循着召唤翻山去了。」
+「意思？」她发出一阵尖利而得意的笑。「我的意思是——十月三十一日夜里，沉默之民四处游荡的时辰，他听见了奥布里公爵的召唤，便循着召唤翻山去了。」
 
 「毒妇……你……你……说呀……不然……」纳撒尼尔老爷太阳穴上青筋暴起，脑子里仿佛点起了一团火。
 
-她笑得更凶了。「你再也不能见到你儿子了！」她讥嘲道，「小拉努尔夫·尚特克利尔（Ranulph Chanticleer）已经去了那有去无回的国度。」
+她笑得更凶了。「你再也不能见到你儿子了！」她讥嘲道，「小拉努尔夫·尚特克利尔已经去了那有去无回的国度。」
 
 ===Original===
 Not for a moment did he doubt the truth of her words. Before his inward eye there flashed the picture he had seen in the pattern on the ceiling, just before losing consciousness—Ranulph weeping among the fields of gillyflowers.
@@ -272,7 +272,7 @@ There was something so colourless, so dead, in his voice, that both Hazel and th
 Suddenly the fire was rekindled in Master Nathaniel’s eyes, and he cried fiercely, “Aye, yonder, and beyond yonder, if need be … till I find my son.”
 
 ===Chinese===
-然后他转向彼得·皮斯，说道：「你要立即签发一张拘捕恩底弥翁·利尔的逮捕令，送进路德城，交给新任市长波吕多尔·维吉尔老爷（Master Polydore Vigil）。至于你，黑兹尔小姐，你最好立刻离开此地——开审时你得充当原告。去投奔你的姨妈艾薇·佩珀科恩太太（Mistress Ivy Peppercorn），她在蛾绿村（Mothgreen）开着乡村小店。还有，记住：我在这桩事里扮过什么角色，你一个字也不许提——这一点至关重要。眼下我在路德城里不得人心。那么现在，劳驾吩咐人给我的马备好鞍、牵到门前。」
+然后他转向彼得·皮斯，说道：「你要立即签发一张拘捕恩底弥翁·利尔的逮捕令，送进路德城，交给新任市长波吕多洛·维吉尔老爷。至于你，黑兹尔小姐，你最好立刻离开此地——开审时你得充当原告。去投奔你的姨妈艾维·佩珀科恩太太，她在莫斯格林开着乡村小店。还有，记住：我在这桩事里扮过什么角色，你一个字也不许提——这一点至关重要。眼下我在路德城里不得人心。那么现在，劳驾吩咐人给我的马备好鞍、牵到门前。」
 
 他的嗓音里有一种全然失色、全然死寂的东西，黑兹尔和铁匠一时肃然无言、满怀同情地静立着；随后，黑兹尔缓缓走去吩咐备马。
 
@@ -294,6 +294,6 @@ She and Peter stood watching him, riding along the valley towards the Debatable 
 
 「再会了，我的孩子。」他握住黑兹尔的手说，随即又微笑着补了一句：「昨夜，是你把我从天上的银河边拽了回来……如今，我要沿着地上的那条银河走了。」
 
-她和彼得伫立目送，望着他策马沿山谷朝争讼山（the Debatable Hills）而去，直到他和他的马缩成远处的一个小点。
+她和彼得伫立目送，望着他策马沿山谷朝争议山丘而去，直到他和他的马缩成远处的一个小点。
 
 「啧啧，」彼得·皮斯说，「我敢担保，在多里梅尔的历史上这还是破天荒头一遭——一个做父亲的，爱儿子竟爱到肯追随他去*彼方*。」

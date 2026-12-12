@@ -105,8 +105,6 @@ Nicolas de Caen, himself the servitor *par amours* of Isabella of Burgundy, has 
 ===Chinese===
 「不然，那愚行——随你怎么称呼它，随地狱永远怎么称呼它——既是宇宙的谜语，也是宇宙的主咒。」老王答道。……
 
----
-
 ===Original===
 And Nicolas wholeheartedly believed that this was true. We do not believe this, quite, but it may be that we are none the happier for our dubiety.
 Explicit

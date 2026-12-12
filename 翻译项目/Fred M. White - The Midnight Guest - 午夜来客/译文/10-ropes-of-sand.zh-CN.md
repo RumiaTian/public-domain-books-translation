@@ -70,7 +70,8 @@ The coroner turned sharply to Mrs. Delahay and asked her to be good enough to s
 “Just as I told you before,” the witness went on. “I saw that lady with Mr. Delahay at a quarter past one on the morning of the murder. I saw her enter the house in Fitzjohn Square.”
 
 ===Chinese===
-“还是我先前告诉过你的那句话，”证人继续道。“凶案发生的那天凌晨一点一刻，我看见那位夫人同德拉海先生在一起。我看见她走进了菲茨约翰广场的那座房子。”
+
+“还是我先前告诉过您的那句话，”证人继续道。“凶案发生的那天凌晨一点一刻，我看见那位夫人同德拉海先生在一起。我看见她走进了菲茨约翰广场的那座房子。”
 
 ===Original===
 “Extraordinary!” the coroner exclaimed. “Mrs. Delahay has already sworn to the fact that she retired to bed at twelve o’clock, and that she did not miss her husband till late the next morning; and now you say that you saw her with the murdered man. In the face of Mrs. Delahay’s evidence, are you prepared to repeat your first statement?”

@@ -1,4 +1,4 @@
-## VII
+## VII / 第七章
 
 ===Original===
 The following morning had a great surprise in store for me, and my mistress was thrown into the most violent passion I suppose she can ever have known in her life. When I got up I perceived that Don Alonso was in the best of humors, and his wife even more ill-tempered than usual. While she was gone to mass with Rosita, I saw my master packing in the greatest haste, putting shirts, and other articles of clothing, and among them his uniform, into a portmanteau. I helped him and it made me suspect that he was about to steal away; still, I was surprised to see nothing of Marcial. However, his absence was presently accounted for; for Don Alonso, having made his rapid arrangements, became extremely impatient till the old sailor made his appearance, saying: "Here is the chaise. Let us be off before she comes in." I took up the valise, and in a twinkling Don Alonso, Marcial, and I had sneaked out of the back gate so as to be seen by nobody; we got into the chaise, which set off as fast as the wretched hack could draw it and the badness of the road allowed. This, which was bad enough for horses was almost impassable for vehicles; however, in spite of jolting that almost made us sick, we hurried as much as possible, and until we were fairly out of sight of the town our martyrdom was allowed no respite.
@@ -48,11 +48,12 @@ Don José Malespina, my young mistress's intended father-in-law—no relation to
 "That was what he preferred. I had some *pescadillas* bottled and brought from Cádiz. They kept very well by a recipe I invented and have at home."
 
 ===Chinese===
+
 “我在英国那阵子，”老兵接着说，“您当然知道，是英国人特意把我请去改良他们的炮兵——我天天同皮特（Pitt）、伯克（Burke）、诺斯勋爵（Lord North）、康沃利斯勋爵（Lord Cornwallis）还有别的显贵共进晚餐，他们总管我叫‘有趣的西班牙人’。记得有一回我在宫里，他们恳求我表演一番斗牛是什么样子，我只得把斗篷往一把椅子上一蒙，拿扎枪又戳又刺，把它‘杀死’，逗得满朝上下乐不可支，乔治三世（George III）尤其开心——他同我交情极好，总念叨说我该打发人回本国去弄些好橄榄树来。噢！我们俩的交情再好没有。他一心惦记的，是让我教他几句西班牙话，尤其是咱们安达卢西亚那些漂亮话——可他翻来覆去只学得会‘*otro toro*’（再来一头牛）和‘*vengan esos cinco*’（这就五个了）两句，每天我去陪他用早点——吃几口*pescadillas*（炸小鱼）2，再拿*cañitas*（细苇管）吸上几口曼萨尼亚酒（Manzanilla）——他就拿这两句话向我打招呼。”
 
 “这就是他用的早点？”
 
-“他就好这一口。我从前把些*pescadillas*装了罐子，从加的斯运了来。靠我发明的一个方子——那方子如今还搁在我家里——它们保存得好极了。”
+“他就好这一口。我从前把些炸小鱼装了罐子，从加的斯运了来。靠我发明的一个方子——那方子如今还搁在我家里——它们保存得好极了。”
 
 ===Original===
 "Wonderful! And you succeeded in reforming the English artillery?" asked my master, encouraging him to go on for he was greatly amused.
@@ -114,8 +115,9 @@ And so the dialogue went on; Señor Malespina uttering his falsehoods as if they
 Talking of these and of other matters we reached Chiclana as night overtook us, and my master, who was utterly tired and worn out by the villainous chaise, remained in the town, while the others went on, being anxious to reach Cádiz the same night. While we were at supper Malespina poured out a fresh farrago of lies, and I could see that his son heard them with pain, as if he were horrified at having for his father the most romancing liar in the world probably. We took leave of them and rested there till next day when we proceeded on our journey by daybreak, and as the road from Chiclana to Cádiz was much easier than that we had already traversed, we reached the end of our journey by about eleven o'clock in the morning, without adventure, safe in body and in excellent spirits.
 
 ===Chinese===
+
 “这我还不知道。……”堂阿隆索说，“虽说此人出身寒微，我一直以为和平亲王好歹生在体面人家，家道虽然中落，门第总算可敬。”
 
 谈话就这样进行下去：马莱斯皮纳先生把谎话当作福音一般宣讲，我的主人以天使般的平静听着，有时给惹恼，有时又被这些胡话逗乐。如果我没记错，堂何塞·马里亚（Don José María）还把向拿破仑进言、教他放手大干雾月十八日那桩壮举的功劳，记在了自己头上。
 
-谈着这些又谈着那些，夜幕降临时我们赶到了奇克拉纳（Chiclana）。我的主人被那辆作孽的破马车颠得精疲力竭，便留在城里；其余的人急于当晚赶到加的斯，继续上路了。吃晚饭时，马莱斯皮纳又倒出一锅新謷的谎话，我看得出他儿子听得满脸痛楚，仿佛一想到天底下最会编故事的谎精多半正是自己的父亲，便惊骇无地。我们同他们道了别，在那里歇宿一夜；第二天破晓继续登程。从奇克拉纳到加的斯的路比我们先前的路好走得多，到上午十一点光景，我们便到了旅程的尽头，一路平安无事，身子囫囵，兴头十足。
+谈着这些又谈着那些，夜幕降临时我们赶到了奇克拉纳（Chiclana）。我的主人被那辆作孽的破马车颠得精疲力竭，便留在城里；其余的人急于当晚赶到加的斯，继续上路了。吃晚饭时，马莱斯皮纳又倒出一锅新熬的谎话，我看得出他儿子听得满脸痛楚，仿佛一想到天底下最会编故事的谎精多半正是自己的父亲，便惊骇无地。我们同他们道了别，在那里歇宿一夜；第二天破晓继续登程。从奇克拉纳到加的斯的路比我们先前的路好走得多，到上午十一点光景，我们便到了旅程的尽头，一路平安无事，身子囫囵，兴头十足。

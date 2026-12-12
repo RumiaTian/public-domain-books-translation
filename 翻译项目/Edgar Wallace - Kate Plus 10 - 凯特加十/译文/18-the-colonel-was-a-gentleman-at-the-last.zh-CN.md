@@ -181,13 +181,14 @@ This was a contingency which she had overlooked.
 The man chuckled, swung himself into the seat of the second car beside the driver and first one and then the other of the great lorries, moved slowly down the white road. She watched them until the last one had passed the crest of the hill, then she slowly descended the zigzag path.
 
 ===Chinese===
+
 “那就找莫亚·费尔顿小姐——是他的女儿，”她说，“不管怎样，你最好先见她。”
 
 “明白了，小姐。”那人有点肃然起敬，“我认得这位勋爵大人，常在西汉普顿见到他。”
 
 “我看你还是趁早走吧，”凯特说，“免得再接到什么新的吩咐。”
 
-那人呵呵一笑，翻身坐进第二辆车司机旁边的座位，两辆大卡车便一辆接着一辆，沿着白色的公路缓缓开动。她目送它们直到最后一辆翻过坡顶，才慢慢走下那条 Z 字形小径。
+那人呵呵一笑，翻身坐进第二辆车司机旁边的座位，那些大卡车便一辆接着一辆，沿着白色的公路缓缓开动。她目送它们直到最后一辆翻过坡顶，才慢慢走下那条 Z 字形小径。
 
 ===Original===
 She met Gregori in the doorway.

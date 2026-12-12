@@ -8,7 +8,7 @@ Imprimis, as concerns the authenticity of these tales perhaps the less debate ma
 ===Chinese===
 一
 
-首先，关于这些故事的真实性，或许少一些争论方为上策——只因这位尼古拉·德·卡昂（Nicolas de Caen），据普遍传闻，从来就不是一个格拉金迪式的刻板之人。尤其在本卷中，据称尼古拉写作于一四七〇年，身为勃艮第公爵的附庸，在涉及多姆·曼努埃尔（Dom Manuel）与普罗旺斯的阿丽亚诺拉（Alianora of Provence）的虚构后裔时，要他慷慨地将值得称颂的品性赋予兰开斯特家族或瓦卢瓦家族的任何成员，实属人之常情。理性的读者理当承认老尼古拉是一位坦率的党派作家，偶尔会以最不碍于约克派与勃艮第派立场的微妙色彩重新渲染某一事件。
+首先，关于这些故事的真实性，或许少一些争论方为上策——只因这位尼古拉·德·卡昂（Nicolas de Caen），据普遍传闻，从来就不是一个葛擂梗式的刻板之人。尤其在本卷中，据称尼古拉写作于一四七〇年，身为勃艮第公爵的附庸，在涉及多姆·曼努埃尔（Dom Manuel）与普罗旺斯的艾丽亚诺拉（Alianora of Provence）的虚构后裔时，他吝于将值得称颂的品性赋予兰开斯特家族或瓦卢瓦家族的任何成员，原是人之常情。理性的读者理当承认老尼古拉是一位坦率的党派作家，偶尔会以最不碍于约克派与勃艮第派立场的微妙色彩重新渲染某一事件。
 
 ===Original===
 The reteller of these stories needs in addition to plead guilty of having abridged the tales with a free hand. Item, these tales have been a trifle pulled about, most notably in "The Story of the Satraps," where it seemed advantageous, on reflection, to put into Gloucester's mouth a history which in the original version was related ab ovo, and as a sort of bungling prologue to the story proper.
@@ -22,7 +22,7 @@ Item, the reteller of these stories desires hereby to tender appropriate acknowl
 And—"sixth and lastly"—should confession be made that in the present rendering a purely arbitrary title has been assigned this little book; chiefly for commercial reasons, since the word "dizain" has been adjudged both untranslatable and, in its pristine form, repellantly outré.
 
 ===Chinese===
-其三，这些故事的转述者谨此向R. E. 汤森先生（Mr. R. E. Townsend）致以恰当的谢意，感谢他协助将本书所附抒情诗译成英文；同时也意在回避一个话题——尼古拉在这些诗作中从雷姆博·德·瓦凯拉（Raimbaut de Vaqueiras）及其他前辈诗人处借鉴了多少。
+其三，这些故事的转述者谨此向R. E. 汤森先生（Mr. R. E. Townsend）致以恰当的谢意，感谢他协助将本书所附抒情诗译成英文；同时也意在回避一个话题——尼古拉在这些诗作中从雷姆博·德·瓦凯拉（Raimbaut de Vaqueiras）及其他前辈诗人处借鉴了多少。1
 
 其六也是最后一项——须坦白承认，在目前这个译本中，这本小书被赋予了一个纯粹武断的书名；这主要是出于商业考量，因为"dizain"一词已被判定既无法翻译，其原始形式又令人望而生畏地不合时宜。
 
@@ -64,4 +64,4 @@ For the rest, since good wine needs no bush, and an inferior beverage is not lik
 
 其余事项，既然好酒无需招牌，劣饮亦非树木装饰所能增色，我便选择以"印刷商前言"来补全我的开场白（无论多么力不从心）。其文如下：
 
-"兹开始此卷，题名为《女王十韵集》（Dizain of Queens），由极其可敬的尊者尼古拉·德·卡昂——当世尊贵、光荣而强大的王子、勃艮第与布拉班特等公爵菲利普殿下之神父与随堂牧师——采撷多种编年史及其他资料来源编撰而成，时值我主上帝道成肉身之年一千四百七十年：由我科拉尔·曼西翁（Colard Mansion）于布鲁日印制，时值我上述主上帝之年一千四百七十一年；奉至尊、强大而贤德的公主殿下——我所敬畏的夫人、葡萄牙的伊莎贝拉（Isabella of Portugal）之命，蒙上帝恩典为勃艮第与洛林、布拉班特与林堡、卢森堡与海尔德公爵夫人，佛兰德斯、阿图瓦与勃艮第女伯爵，埃诺、荷兰、泽兰与那慕尔的帕拉丁女伯爵，神圣帝国侯爵夫人，弗里斯兰、萨兰与梅赫伦女领主；我恳求全能的上帝，与其在此世增添她的美德，不如延续她美好的性情，并在我们短暂的尘世生命之后永远接纳她。阿门。"
+"兹开始此卷，题名为《女王十韵集》（Dizain of Queens），由极其可敬的尊者尼古拉·德·卡昂——当世尊贵、光荣而强大的王子、勃艮第与布拉班特等公爵菲利普殿下之神父与随行司铎——采撷多种编年史及其他资料来源编撰而成，时值我主上帝道成肉身之年一千四百七十年：由我科拉尔·曼西翁（Colard Mansion）于布鲁日印制，时值我上述主上帝之年一千四百七十一年；奉至尊、强大而贤德的公主殿下——我所敬畏的夫人、葡萄牙的伊莎贝拉（Isabella of Portugal）之命，蒙上帝恩典为勃艮第与洛林、布拉班特与林堡、卢森堡与海尔德公爵夫人，佛兰德斯、阿图瓦与勃艮第女伯爵，埃诺、荷兰、泽兰与那慕尔的帕拉丁女伯爵，神圣帝国侯爵夫人，弗里斯兰、萨兰与梅赫伦女领主；我恳求全能的上帝，与其在此世增添她的美德，不如延续她美好的性情，并在我们短暂的尘世生命之后永远接纳她。阿门。"

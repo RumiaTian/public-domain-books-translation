@@ -10,7 +10,7 @@ Nurse Bradfield would have been surprised indeed could she have looked into Ivy 
 Often the nurse would be touched and gratified by the consideration with which she was treated, and her comfort studied. It was no wonder that she, on her side, never even thought of insisting on her right to a certain amount of rest and exercise. She was no longer a young woman. She had few friends in London, and this day nursing job with a pleasant young couple was an agreeable interlude in her often anxious and hardworking life.
 
 ===Chinese===
-漫长、漫长的一个星期过去了，眼下已是 11 月 16 日的晚上。午饭后，布拉德菲尔德护士（Nurse Bradfield）出去了一个钟头，趁她不在，艾薇便「照看」了杰维斯一番。尽管她每天的日子总是排得满满当当，她总要在一天之中抽出某个时辰做成这件事。
+漫长、漫长的一个星期过去了，眼下已是 11 月 16 日的晚上。午饭后，布拉德菲尔德护士出去了一个钟头，趁她不在，艾薇便“照看”了杰维斯一番。尽管她每天的日子总是排得满满当当，她总要在一天之中抽出某个时辰做成这件事。
 
 布拉德菲尔德护士性情和气、心地又好，病人太太提出的任何安排，她都乐于顺从。她已非常喜欢杰维斯·莱克斯顿；虽然她也看得出艾薇·莱克斯顿自私，天性轻佻、浮浅，却仍不由自主地为这位年轻女子的美貌所吸引——为那份确乎出众罕见的仪态风韵所吸引，也为艾薇的某些朋友所称道的她那股快活劲儿所吸引。
 
@@ -34,7 +34,7 @@ Hurry was the word today. She was hurrying over her dressing as she never hurrie
 
 年轻的日班女佣怯生生地、满怀倾慕地在她身旁打转，莱克斯顿太太满脸戚容地向她表示遗憾：自己赶得太急，连见莱克斯顿先生一面——哪怕一分钟——都来不及了。
 
-今天，一个「赶」字当头。她梳妆打扮从未这样匆忙过；当她急急忙忙地上妆时，那张可爱的脸上带着一种异样的神情。她甚至察觉，镜中的自己看上去「不大对劲」，便试着对自己投去一个宽解的微笑——却徒劳无功。
+今天，一个“赶”字当头。她梳妆打扮从未这样匆忙过；当她急急忙忙地上妆时，那张可爱的脸上带着一种异样的神情。她甚至察觉，镜中的自己看上去“不大对劲”，便试着对自己投去一个宽解的微笑——却徒劳无功。
 
 ===Original===
 She had turned away from the dressing-table and had just slipped her frock over her head, when there was a knock at the bedroom door, and Nurse Bradfield came in.
@@ -48,11 +48,11 @@ She felt a spasm of terror shake her being. Also a sensation of abject fear of h
 ===Chinese===
 她从梳妆台前转过身去，刚把连衣裙往头上一套，卧室门上便响起敲门声，布拉德菲尔德护士走了进来。
 
-「我很担心莱克斯顿先生，」她忧心忡忡地说，「他的脸色不好。请您打电话请医生来，好吗，莱克斯顿太太？我不愿撇下莱克斯顿先生，哪怕一刻也不愿意！」
+“我很担心莱克斯顿先生，”她忧心忡忡地说，“他的脸色不好。请您打电话请医生来，好吗，莱克斯顿太太？我不愿撇下莱克斯顿先生，哪怕一刻也不愿意！”
 
 艾薇自然低声应了一句。随即，她的心仿佛在胸膛里猛地一跳。它终于来了么——她的开释令？
 
-她感到一阵恐怖的痉挛震彻全身；还有一阵卑怯的畏惧——对那个面色冷硬、举止冰冷的伯威克医生（Dr. Berwick）的畏惧。
+她感到一阵恐怖的痉挛震彻全身；还有一阵卑怯的畏惧——对那个面色冷硬、举止冰冷的伯威克医生的畏惧。
 
 ===Original===
 This morning she had discovered the envelope containing the prescriptions which she believed she had sent the doctor a few days ago. And as she stared at it, puzzled, she suddenly remembered﻿—remembered, with a sharp stab of dismay, thrusting Gretorex’s letter into an empty envelope which she herself, in the early days of Jervis’s illness, acting on Dr. Lancaster’s fussy advice, had marked “Prescriptions.” Fool, fool that she had been!
@@ -62,11 +62,11 @@ There was that in the lovely, sensitive face of her patient’s wife that caused
 “Don’t be so upset, Mrs. Lexton! We’ll have the doctor round in a few minutes. Though he’s not my sort, Dr. Berwick is very clever, and maybe he’ll think of something to bring him round﻿—quick! But do please now phone at once!” And she almost ran out of the room.
 
 ===Chinese===
-今天早上，她发现了那只装处方的信封——她原以为几天前就已寄给医生了。她纳闷地盯着它看，忽然想起来了——想起来自己是怎样把格雷托雷克斯那封信塞进了一只空信封；杰维斯刚生病的那些日子，她听信兰开斯特医生（Dr. Lancaster）絮絮叨叨的叮嘱，亲手在那信封上标了「处方」二字。她真是傻瓜，十足的傻瓜！
+今天早上，她发现了那只装处方的信封——她原以为几天前就已寄给医生了。她纳闷地盯着它看，忽然想起来了——想起来自己是怎样把格雷托雷克斯那封信塞进了一只空信封；杰维斯刚生病的那些日子，她听信兰开斯特医生絮絮叨叨的叮嘱，亲手在那信封上标了“处方”二字。她真是傻瓜，十足的傻瓜！
 
 病人的妻子那张敏感可爱的脸上颇有某种神色，引得护士抢步上前，伸出双臂搂住了她。
 
-「别这么难过，莱克斯顿太太！几分钟之内我们就能请医生过来。伯威克医生虽然不合我的脾气，人却非常精明，也许他能想出什么法子让他好起来——快！不过现在请千万马上打电话！」说着她几乎是跑着出了房门。
+“别这么难过，莱克斯顿太太！几分钟之内我们就能请医生过来。伯威克医生虽然不合我的脾气，人却非常精明，也许他能想出什么法子让他好起来——快！不过现在请千万马上打电话！”说着她几乎是跑着出了房门。
 
 ===Original===
 But Ivy did not go over to the side of the bed where stood the telephone. Instead, she went and sat down again in front of the pretty dressing-table. She shrank with terror from the thought of sending for Dr. Berwick “all in a hurry, like this.”
@@ -78,9 +78,9 @@ Again, why wasn’t Roger Gretorex in London? What a fool she had been to let hi
 At last, slowly, and with dragging steps, she went over to the telephone and rang up the doctor’s house.
 
 ===Chinese===
-可是艾薇没有走向摆放电话机的床边，反而走回去，在那张漂亮的梳妆台前重新坐下。一想到要「像这样急急忙忙地」去请伯威克医生，她便惊惧畏缩。
+可是艾薇没有走向摆放电话机的床边，反而走回去，在那张漂亮的梳妆台前重新坐下。一想到要“像这样急急忙忙地”去请伯威克医生，她便惊惧畏缩。
 
-哦！今天她究竟是中了什么邪，竟给杰维斯服下那么大、那么危险的一剂——那东西？他一直觉得虚弱，虚弱得——用他自己古怪的说法——「耗尽了」。于是她便给他调了一杯浓烈的白兰地苏打。而做这件事，似乎正好是个再好不过的机会，可以……这句话艾薇没有说完，连对自己也没有。
+哦！今天她究竟是中了什么邪，竟给杰维斯服下那么大、那么危险的一剂——那东西？他一直觉得虚弱，虚弱得——用他自己古怪的说法——“耗尽了”。于是她便给他调了一杯浓烈的白兰地苏打。而做这件事，似乎正好是个再好不过的机会，可以……这句话艾薇没有说完，连对自己也没有。
 
 再说，罗杰·格雷托雷克斯为什么不在伦敦？她真是糊涂，竟放他回萨塞克斯他那位烦人的母亲那儿，去度一个长长的周末。他那份不问缘由的爱情、那份崇拜般的痴心，是何等的依靠；尤其如今他已不再用恳求的、炽烈的、灼人的渴望之词，求她去费里街那所讨厌的小房子了。
 
@@ -98,11 +98,11 @@ Ivy waited for what seemed to the other a very long time.
 ===Chinese===
 使她宽慰的是，接电话的是一个女人声音，和蔼而温柔。
 
-「我丈夫外出了，要到明天早上才回来。莱克斯顿先生病得更重了？真遗憾。我马上派人送信给辛格尔顿医生（Dr. Singleton），他一向接管伯威克医生的诊务。他就住在隔两个门的地方，只是不巧他的电话出了故障。」
+“我丈夫外出了，要到明天早上才回来。莱克斯顿先生病得更重了？真遗憾。我马上派人送信给辛格尔顿医生，他一向接管伯威克医生的诊务。他就住在隔两个门的地方，只是不巧他的电话出了故障。”
 
 艾薇等了片刻——在对方听来，这片刻着实漫长。
 
-「您能肯定他马上就能来吗？」她问。
+“您能肯定他马上就能来吗？”她问。
 
 ===Original===
 There came the slightly impatient answer, “I can’t be sure of that, for Dr. Singleton may be out. But he’ll come as soon as he can.”
@@ -116,13 +116,13 @@ But what was this Mrs. Lexton was saying?
 Without waiting for Mrs. Berwick’s assent, Ivy hung up the receiver.
 
 ===Chinese===
-回答里带着些许不耐烦：「这我可说不准，辛格尔顿医生也许出门了。不过他会尽快赶来的。」
+回答里带着些许不耐烦：“这我可说不准，辛格尔顿医生也许出门了。不过他会尽快赶来的。”
 
-「我们马上就得有位医生，」那声音听上去如此悲戚、如此哀恸，以致电话另一端的伯威克太太（Mrs. Berwick）为自己心中久藏的疑心感到羞愧——自从那天夜里她读到罗杰·格雷托雷克斯的情书以来，她便对这位年轻的莱克斯顿太太怀着这份疑心。不过，这疑心她一直深藏心底。这两个人即便曾是一对情人，如今也不再是了。况且无论如何，这与她毫不相干。
+“我们马上就得有位医生，”那声音听上去如此悲戚、如此哀恸，以致电话另一端的伯威克太太为自己心中久藏的疑心感到羞愧——自从那天夜里她读到罗杰·格雷托雷克斯的情书以来，她便对这位年轻的莱克斯顿太太怀着这份疑心。不过，这疑心她一直深藏心底。这两个人即便曾是一对情人，如今也不再是了。况且无论如何，这与她毫不相干。
 
 可是这位莱克斯顿太太这是在说什么？
 
-「有一位医生就住在肯特公爵大厦里。我想我不如去请他来，您说呢？我丈夫病得这么重，护士都吓坏了！」
+“有一位医生就住在肯特公爵大厦里。我想我不如去请他来，您说呢？我丈夫病得这么重，护士都吓坏了！”
 
 没等伯威克太太表示同意，艾薇便挂上了听筒。
 
@@ -140,7 +140,7 @@ She was afraid to open Jervis’s bedroom door, for she was determined not to se
 
 她走到外面的门厅里侧耳细听。病人房里没有传出一点声息。
 
-她怯生生地喊了一声：「护士！」
+她怯生生地喊了一声：“护士！”
 
 她不敢推开杰维斯卧室的门，因为她打定了主意不去看他。她对自己说，那样做于他毫无益处，只会让她自己心里难受。
 
@@ -156,11 +156,11 @@ The kitchen door, situated some way off, at the end of the long corridor, swung 
 ===Chinese===
 厨房的门开在长廊尽头的老远处，这时一下推开了，护士走了出来，手里提着一壶滚沸的水。
 
-「我来了，」她扬声应道，「我来了，莱克斯顿先生。医生已经到了吗？」
+“我来了，”她扬声应道，“我来了，莱克斯顿先生。医生已经到了吗？”
 
-「伯威克医生外出了，要到明天早上才回来。我们不如去请住在楼下**1A**的那位医生，好不好？」
+“伯威克医生外出了，要到明天早上才回来。我们不如去请住在楼下**1A**的那位医生，好不好？”
 
-「哦，我看伯威克医生不会乐意我们这么做！为了那位挺好的格雷托雷克斯医生，他发的脾气还少吗。伯威克医生外出时，总该有人替他照看病人吧？医生撇下病人不管，这种事我还从来没听说过！不过我想出一样东西可以给莱克斯顿先生用，也许能缓一缓那可怕的疼痛。他现在似乎好一点儿了。」
+“哦，我看伯威克医生不会乐意我们这么做！为了那位挺好的格雷托雷克斯医生，他发的脾气还少吗。伯威克医生外出时，总该有人替他照看病人吧？医生撇下病人不管，这种事我还从来没听说过！不过我想出一样东西可以给莱克斯顿先生用，也许能缓一缓那可怕的疼痛。他现在似乎好一点儿了。”
 
 ===Original===
 “I’m glad of that,” said Ivy fervently. And she was glad. It hurt her, made her feel wretched, when she had time to remember it, to think of poor Jervis suffering.
@@ -170,7 +170,7 @@ As time had gone on, Nurse Bradfield had liked Dr. Berwick less and less. He ha
 Not only had the nurse become fond, in a way, of beautiful Mrs. Lexton, but for Jervis himself she had now almost a tender feeling. He was such a real gentleman, giving as little trouble as he could, and even when in sharp pain invariably patient and good-humoured.
 
 ===Chinese===
-「那我很高兴。」艾薇恳切地说。她也确实高兴。一想到可怜的杰维斯在受苦，她心里便觉刺痛，便觉难过——每当得空想起来的时候。
+“那我很高兴。”艾薇恳切地说。她也确实高兴。一想到可怜的杰维斯在受苦，她心里便觉刺痛，便觉难过——每当得空想起来的时候。
 
 随着时间一天天过去，布拉德菲尔德护士对伯威克医生的好感越来越少。他待人接物总是那么简慢生硬、不客气。再者，她经验太丰富了，不可能看不出：病人对他的治疗毫无反应，这既让他困惑，又让他恼怒。她曾有一两次就此旁敲侧击地探过口风，却被他近乎粗暴地顶了回来，却又对她下了严格的指示：绝不可让病人独处，一切饮食和处方药物必须由她亲手经管。这令她惊讶，甚至觉得受了冒犯。
 
@@ -184,11 +184,11 @@ Nurse Bradfield hesitated.
 “I don’t think you need, really. It isn’t as if you could do anything, Mrs. Lexton? I can manage quite well; and if I think it necessary I can always send cook for the doctor in the flat downstairs.”
 
 ===Chinese===
-「我想您大概愿意我今晚留在家里吧？」艾薇紧张地问。
+“我想您大概愿意我今晚留在家里吧？”艾薇紧张地问。
 
 布拉德菲尔德护士迟疑了一下。
 
-「我看不必，真的。反正您在这儿也帮不上什么忙，不是吗，莱克斯顿太太？我一个人完全照看得过来；倘若觉得有必要，我随时可以打发厨娘下楼去那套公寓请医生。」
+“我看不必，真的。反正您在这儿也帮不上什么忙，不是吗，莱克斯顿太太？我一个人完全照看得过来；倘若觉得有必要，我随时可以打发厨娘下楼去那套公寓请医生。”
 
 ===Original===
 So Ivy went off, with a sensation of intense relief, to a theatre-party, composed of a young married woman of much her own age and two men. Her own special escort was a good-looking bachelor whom she had met since her return to London, and with whom she spent a great deal of what she called her spare time.
@@ -202,11 +202,11 @@ Her new man friend drove her home at almost one in the morning, and she lingered
 ===Chinese===
 于是艾薇怀着如释重负的轻松，出门赴一场看戏的聚会去了；同行的有一位年纪与她相仿的年轻已婚妇女和两位男士。专门陪伴她的是一位相貌英俊的单身汉，她回伦敦后结识的；她自称闲暇时光的一大部分，便是同他一起消磨的。
 
-她打定主意把杰维斯从心里驱走，而且没过多久便如愿了。毕竟他已经「好一点儿了」，再说布拉德菲尔德护士又是天底下再好不过的人。
+她打定主意把杰维斯从心里驱走，而且没过多久便如愿了。毕竟他已经“好一点儿了”，再说布拉德菲尔德护士又是天底下再好不过的人。
 
-艾薇没有说明要去哪家剧院；这个夜晚过得有滋有味，一出真正逗笑的闹剧引得他们笑了又笑，随后四人又到卡尔顿饭店（the Carlton）去吃夜宵。
+艾薇没有说明要去哪家剧院；这个夜晚过得有滋有味，一出真正逗笑的闹剧引得他们笑了又笑，随后四人又到卡尔顿饭店去吃夜宵。
 
-将近凌晨一点，她那位新交的男友才开车送她回家；在肯特公爵大厦空寂的门厅里，她又流连了好一阵子才与他道别。等他终于走了，她觉得自己相当「乖」，因为她只容许了他一个吻。
+将近凌晨一点，她那位新交的男友才开车送她回家；在肯特公爵大厦空寂的门厅里，她又流连了好一阵子才与他道别。等他终于走了，她觉得自己相当“乖”，因为她只容许了他一个吻。
 
 ===Original===
 Lightly she ran up the stairs, for the lift stopped working at midnight. But when she reached the landing outside her front door, Ivy Lexton did not at once put her latchkey in the lock. Indeed, she waited for quite a long time. At last, however, she did put the key in the lock, and slowly she turned it.
@@ -224,7 +224,7 @@ There was a look of great distress, almost of shame, on the nurse’s kind face.
 
 护士那张善良的脸上带着极度悲戚、几乎是羞惭的神情。她站起身来，直直地望进这位夜游欢归者此刻惊恐万状的眼睛。
 
-「我有个坏消息要告诉您——非常坏的消息，莱克斯顿太太。」
+“我有个坏消息要告诉您——非常坏的消息，莱克斯顿太太。”
 
 ===Original===
 She waited, hoping the other would say something that would imply she understood what that bad news must be.
@@ -240,9 +240,9 @@ The tears came into her eyes. “Would you like to see him?”
 
 可是艾薇一言不发，睁着一双充满恐怖、瞳孔放大的眼睛，直瞪着布拉德菲尔德护士。
 
-「十点半左右，莱克斯顿先生的病情急剧恶化。我立即派人去请楼下那位医生，可他外出了；还有——还有——」她的话没有说完。「我想无论什么也救不了他了。他的心脏衰竭了——就是这么回事！他看上去那么年轻，那么孩子气，那么安详。」
+“十点半左右，莱克斯顿先生的病情急剧恶化。我立即派人去请楼下那位医生，可他外出了；还有——还有——”她的话没有说完。“我想无论什么也救不了他了。他的心脏衰竭了——就是这么回事！他看上去那么年轻，那么孩子气，那么安详。”
 
-泪水涌上了她的眼睛。「您想去看看他吗？」
+泪水涌上了她的眼睛。“您想去看看他吗？”
 
 ===Original===
 “Oh no! I﻿—I couldn’t!”
@@ -254,16 +254,13 @@ The newly-made widow burst into tears, and the older woman led her tenderly to h
 Nurse Bradfield was touched. She forgot how selfish she had secretly thought little Mrs. Lexton’s conduct had been, in practically insisting on going out this evening. She only remembered thenceforth her pretty ways, her sweet manner to her poor husband, and the easy good nature which always made her willing, when she happened to be at home, to arrange some little treat for her husband’s kind nurse.
 
 ===Chinese===
-「哦，不！我——我做不到！」
+“哦，不！我——我做不到！”
 
 这位新寡顿时泪如雨下；年长的女人温柔地把她领进卧室，服侍她脱衣就寝。
 
-「我永远忘不了您待我可怜的宝贝是多么好心——对我也是一样，护士。我希望有朝一日能报答您的恩情。」等对方替她掖好被角，艾薇悄声说。
+“我永远忘不了您待我可怜的宝贝是多么好心——对我也是一样，护士。我希望有朝一日能报答您的恩情。”等对方替她掖好被角，艾薇悄声说。
 
 布拉德菲尔德护士感动了。她忘记了自己曾暗自觉得，这位小小的莱克斯顿太太今晚执意非出门不可，是多么自私。此后她只记得她那些可人的姿态，她待可怜丈夫的温柔体贴，还有她那随和的好脾气——每逢碰巧在家，她总乐意为丈夫这位好心的护士安排些小小的款待。
-
----
-
 ===Original===
 That night Ivy lay for a long, long while with eyes wide open in the darkness. What had just happened filled her with a kind of awe. She had not known how easy and simple is the passage from life to death.
 
@@ -292,7 +289,7 @@ True, that disagreeable Dr. Berwick had been puzzled﻿—he had said as much t
 ===Chinese===
 回首往事，想到自己有时竟是那样担惊受怕，她不由得打了个寒噤。然而说到底，她如今知道了，本来就没有什么真正可怕的事。
 
-罗杰·格雷托雷克斯说的话是对的——就在她至今记得清清楚楚的那个晚上。当时她还觉得他竟会设想出那样一件事，实在可怖——他暗示的那件事，她就任它模模糊糊地悬着，不加落实。没有必要把它说成难听的字眼，哪怕对自己也罢。尽管如此，她还是让自己直面了那个宽慰人心的事实：这事虽然相当可怕，却千真万确。毫无疑问，被人「送出」人世的，要比那些愚蠢而缺乏想象力的人所设想的多得多。至于那些——嗯——帮人离开这个对他们再无用处的世界的人，正如罗杰所断言的，他们「侥幸脱身」了，而且往往成功得出奇。
+罗杰·格雷托雷克斯说的话是对的——就在她至今记得清清楚楚的那个晚上。当时她还觉得他竟会设想出那样一件事，实在可怖——他暗示的那件事，她就任它模模糊糊地悬着，不加落实。没有必要把它说成难听的字眼，哪怕对自己也罢。尽管如此，她还是让自己直面了那个宽慰人心的事实：这事虽然相当可怕，却千真万确。毫无疑问，被人“送出”人世的，要比那些愚蠢而缺乏想象力的人所设想的多得多。至于那些——嗯——帮人离开这个对他们再无用处的世界的人，正如罗杰所断言的，他们“侥幸脱身”了，而且往往成功得出奇。
 
 不错，那位讨人嫌的伯威克医生曾大惑不解——他或多或少对她这样说过。可最后这两天，她同他相处得好多了；因为事实上，他已看出她实在不忍目睹可怜的杰维斯所受的苦楚。……
 
@@ -304,9 +301,9 @@ In a way, she was forgetting it already as she turned to her cloudless, sunny fu
 Run straight? Of course she would run straight! For one thing, Rushworth wasn’t the sort of man with whom it would be safe to run crooked. For all his odd ideas, and to Ivy his ideas as to morality were indeed singular, she realised that he had his weather eye very much open. She would henceforth have to be what to herself she vaguely called “a good woman.” But then, how easy it is to be a good woman when one has a hundred thousand a year!
 
 ===Chinese===
-「死」这个字眼，对世间绝大多数男女意义重大，对艾薇·莱克斯顿却意义甚微。真的，躺在黑暗里，她觉得这个曾是她的情人兼伙伴的男人，不过是离开她的生活作一次长途旅行去了——只是这趟旅行，他是永远不会回来的。而这次旅行是她一手筹划的，他之所以离开这个他总体觉得相当惬意的人世，正是出于她的直接行动——这个事实必将也必须不仅始终隐藏，而且终将连她自己也一并忘却。
+“死”这个字眼，对世间绝大多数男女意义重大，对艾薇·莱克斯顿却意义甚微。真的，躺在黑暗里，她觉得这个曾是她的情人兼伙伴的男人，不过是离开她的生活作一次长途旅行去了——只是这趟旅行，他是永远不会回来的。而这次旅行是她一手筹划的，他之所以离开这个他总体觉得相当惬意的人世，正是出于她的直接行动——这个事实必将也必须不仅始终隐藏，而且终将连她自己也一并忘却。
 
 从某种意义上说，她已经正在把它忘掉，因为她已转向自己那万里无云、阳光灿烂的未来——转向她从此将要过的那种美妙生活：先做迈尔斯·拉什沃思的未婚妻，然后做他的妻子。
 
-走正路？她当然会走正路！首先，拉什沃思不是那种可以放心大胆同他耍歪的人。尽管他有些古怪的念头——在艾薇看来，他的道德观念确实别具一格——她明白他那只警戒的眼睛始终睁得大大的。她从此得做一个她自己含糊地称作「好女人」的女人。不过话说回来，一个人一年有十万进项，做个好女人又是何等容易啊！
+走正路？她当然会走正路！首先，拉什沃思不是那种可以放心大胆同他耍歪的人。尽管他有些古怪的念头——在艾薇看来，他的道德观念确实别具一格——她明白他那只警戒的眼睛始终睁得大大的。她从此得做一个她自己含糊地称作“好女人”的女人。不过话说回来，一个人一年有十万进项，做个好女人又是何等容易啊！
 

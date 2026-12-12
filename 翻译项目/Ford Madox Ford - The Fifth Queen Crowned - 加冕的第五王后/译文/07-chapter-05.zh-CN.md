@@ -1,4 +1,4 @@
-### V
+### V / 第五章
 
 ===Original===
 There fell upon the castle a deep peace when the King and most of the men were gone. The Queen had the ordering of all things in the castle and of most in the realm. Beneath her she had the Archbishop and some few of the lords of the council who met most days round a long table in the largest hall, and afterwards brought her many papers to sign or to approve. But they were mostly papers of accounts for the castles that were then building, and some few letters from the King’s envoys in foreign courts. Upon the whole, there was little stirring, though the Emperor Charles V was then about harrying the Protestant Princes of Almain and Germany. That was good enough news, and though the great castle had well-nigh seven hundred souls, for the most part women, in it, yet it appeared to be empty. High up upon the upper battlements the guards kept a lazy watch. Sometimes the Queen rode a-hawking with her ladies and several lords; when it rained she held readings from the learned writers amongst her ladies, to teach them Latin better. For she had set a fashion of good learning among women that did not for many years die out of the land. In that pursuit she missed the Magister Udal, for the ladies listened to him more willingly than to another. They were reading the *True History of Lucian*, which had been translated into Latin from the Greek about that time.
@@ -6,11 +6,10 @@ There fell upon the castle a deep peace when the King and most of the men were g
 What occupied her most was the writing of the King’s letter to the Pope. Down in their cellar the Archbishop and Lascelles wrought many days at this very long piece of writing. But they made it too humble to suit her, for she would not have her lord to crawl, as if in the dust upon his belly, so she told the Archbishop. Henry was to show contrition and repentance, desire for pardon and the promise of amendment. But he was a very great King and had wrought greatly. And, having got the draft of it in the vulgar tongue, she set about herself to turn it into Latin, for she esteemed herself the best Latinist that they had there.
 
 ===Chinese===
+
 国王与大部分男人离去之后，一层深深的安宁落在了城堡上。王后总揽城堡中的一切，兼摄国中大半事务。她之下，有大主教与枢密院诸勋中的寥寥数位，多数日子在大厅里围着一张长桌议事，事后捧来许多文书请她签署或核准。但那多半是当时正在兴建的各城堡的账目，另有国王派驻外国宫廷的使节寄来的寥寥几封信。大体而言，并无多少动静，虽说皇帝卡尔五世其时正着手蹂躏阿尔迈因与德意志的新教诸侯。那也算是够好的消息了。这座大城堡里虽则住着将近七百口人，且大半是女眷，却显得空空荡荡。高处的上层雉堞上，卫兵们懒懒地守望。王后有时携贵妇与几位勋贵骑马出游放鹰；逢雨，她便在贵妇们中间主持博学作家作品的诵读，好教她们的拉丁文更精进。因为她在妇人中间树立了好学问的风尚，多年之后才在这片国土上消歇。在这桩事业里她惦念着尤达尔先生，因为贵妇们听他讲学，比听旁任何人都甘心。她们诵读的是琉善（Lucian）的*《信史》*，其时刚由希腊文译成拉丁文。
 
 最占她心神的，是国王致教皇的信的起草。在楼下他们的地窖里，大主教与拉塞尔斯为这篇极长的文章熬了许多天。可他们写得太卑屈，不合她的心意，因为她不愿她的夫君匍匐爬行、仿佛肚皮贴着尘土——这话她是告诉过大主教的。亨利要显露的是悔罪与痛改，是求赦之愿与改过之诺。但他是一位至为伟大的君王，且建树至伟。于是，拿到俗语写就的底稿之后，她便亲自动手把它翻成拉丁文，因为她自许为他们中间最好的拉丁文家。
-
----
 
 ===Original===
 But in that again she missed the Magister at last, and in the end she sent for him up from his prison to her antechamber where it pleased her to sit. It was a tall, narrow room, with much such a chair and dais as were in the room of the Lady Mary. It gave on to her bedchamber that was larger, and it had little, bright, deep windows in the thick walls. From them there could be seen nothing but the blue sky, it was so high up. Here she sat, most often with the Lady Rochford, upon a little stool writing, with the parchments upon her knee or setting a maid to sew. The King had lately made her a gift of twenty-four satin quilts. Most of her maids sat in her painted gallery, carding and spinning wool, but usually she did not sit with them, since she was of opinion that they spoke more freely and took more pleasure when she was not there. She had brought many maids with her into Yorkshire for this spinning, for she believed that this northern wool was the best that could be had. Margot Poins sat always with these maids to keep them to their tasks, and her brother had been advanced to keep the Queen’s door when she was in her private rooms, being always without the chamber in which she sat.
@@ -90,11 +89,12 @@ He stumbled up from his stool and this time managed to kneel.
 “Oh, Queen,” he said, “*Doctissima fuisti*; you were the best pupil that ever I had—” She tried to silence him with a motion of her hand. But he twined his lean hands together with the little chains hanging from them. “I call this to your pitiful mind,” he brought out, “not because I would have you grateful, but to make you mindful of what I suffer—*non quia grata sed ut clemens sis*. For, for advancement I have no stomach, since by advancing me you will advance my wife from Paris, and for liberty I have no use since you may never make me free of her. Leave me to rot in my cell, but, if it be but the tractate of Diodorus Siculus, a very dull piece, let me be given some book in a learned tongue. I faint, I starve, I die for lack of good letters. I that no day in my life have passed—*nulla die sine*—no day without reading five hours in goodly books since I was six and breeched. Bethink you, you that love learning—”
 
 ===Chinese===
+
 「先生，」她说，「你给了我我以为你所能给的最深的伤痛——如此糟践一个我甚喜欢的人——然而这桩事于我是这样大的功劳，我要恳求国王，减免你的几分苦楚。」
 
 他从凳子上踉跄爬起，这一回总算跪成了。
 
-「哦，王后，」他说，「*Doctissima fuisti*（您曾是最有学问的）；您是我有过的最好的学生——」她摆手示意他住口。他却把两只瘦手绞在一起，小链子从腕上垂下来。「我把这个提到您悲悯的心头，」他迸出话来，「不是要您感念，是要您记挂我受的苦——*non quia grata sed ut clemens sis*（非为邀恩，但求垂怜）。因为，进位于我毫无胃口：您提拔了我，便是提拔了我巴黎（Paris）的妻子；自由于我也毫无用处：您断不能叫我摆脱她。就让我烂在牢里吧，可是，哪怕只是西西里的狄奥多罗斯（Diodorus Siculus）的那部论著——顶顶枯燥的一部书——也求您让人给我一本博学语言的书。我昏晕，我饥渴，我因缺乏美好的文墨而枯死。我这辈子没有一天虚度——*nulla die sine*（无日或缺）——自六岁穿上裤子以来，没有一天不读足五小时的好书。请您想想，您这钟爱学问的人——」
+「哦，王后，」他说，「*Doctissima fuisti*（您曾是最有学问的）；您是我有过的最好的学生——」她摆手示意他住口。他却把两只瘦手绞在一起，小链子从腕上垂下来。「我把这个提到您悲悯的心头，」他迸出话来，「不是要您感念，是要您记挂我受的苦——*non quia grata sed ut clemens sis*（非为邀恩，但求垂怜）。因为，进位于我毫无胃口：您提拔了我，便是提拔了我巴黎（Paris）的妻子；自由于我也毫无用处：您断不能叫我摆脱她。就让我烂在牢里吧，可是，哪怕只是狄奥多罗斯·西库路斯（Diodorus Siculus）的那部论著——顶顶枯燥的一部书——也求您让人给我一本博学语言的书。我昏晕，我饥渴，我因缺乏美好的文墨而枯死。我这辈子没有一天虚度——*nulla die sine*（无日或缺）——自六岁穿上裤子以来，没有一天不读足五小时的好书。请您想想，您这钟爱学问的人——」
 
 ===Original===
 “Now tell me,” Cicely Elliott cried out, “which would you rather in your cell—the Letters of Cicero or a kitchen wench?”
@@ -106,6 +106,7 @@ The Queen bade her hold her peace, and to the Magister she uttered—
 He sighed that she had grown so stern, and she was glad to be rid of him. But he had not been gone a minute into the other room when there arose such a clamour of harsh voices and shrieks and laughter that she threw her door open, coming to it herself before the other ladies could close their mouths, which had opened in amazement.
 
 ===Chinese===
+
 「倒是说说看，」西西莉·埃利奥特扬声说，「在您那牢里，您宁可要哪一样——西塞罗（Cicero）的书信，还是一个厨房丫头？」
 
 王后命她住口，对尤达尔先生说道——
@@ -113,8 +114,6 @@ He sighed that she had grown so stern, and she was glad to be rid of him. But he
 「书，我会叫人给你送去，因为我想，你能这样有所事事是好事。至于你的前程，我要把你安置进一座修道院，那里于你有的是学问，却再无一个女人。你闯下的祸够多了！去！」
 
 见她变得这般严厉，他叹了口气；她也乐得摆脱他。可他进那边屋里还不到一分钟，便腾起了一片沙嗓的叫骂、尖叫与大笑，她猛地推开门，赶在几位夫人惊得张开的嘴合拢之前，亲自到了门口。
-
----
 
 ===Original===
 The young Poins was beating the Magister, so that the fur gown made a greyish whirl about his scarlet suit in the midst of a tangle of spun wool; spinning wheels were overset, Margot Poins crashed around upon them, wailing; the girls with their distaffs were crouching against the window-places and in corners, crying out each one of them.
@@ -206,6 +205,7 @@ He gazed at her stupidly.
 A sudden rage came into his eyes; he swallowed in his throat and made a gesture of despair with his hand. The Queen turned back into her room and busied herself with her task, which was the writing into a little vellum book of seven prayers to the Virgin that the Lady Elizabeth, Queen Anne Boleyn’s daughter, a child then in London, was to turn each one into seven languages, written fair in the volume as a gift, against Christmas, for the King.
 
 ===Chinese===
+
 「卫士，」凯瑟琳说，「你且离开我的门七天。在你想出一条更值得称道的进身之路以前，我另派一名哨兵。」
 
 他呆呆地望着她。
@@ -215,8 +215,6 @@ A sudden rage came into his eyes; he swallowed in his throat and made a gesture 
 「卫士，」凯瑟琳说，「你的答复已经有了。去。」
 
 一阵狂怒涌进他眼里；他喉头一哽，用手做了个绝望的姿势。王后转身回到自己房中，专心做她的功课——往一本小羊皮册子里，写上献给圣母的七篇祷文：安妮·博林王后之女、其时还在伦敦的孩子伊丽莎白公主，须将每一篇转成七种文字，端端正正誊在册中，赶在圣诞前，作为献给国王的礼物。
-
----
 
 ===Original===
 “I would not have that boy to guard my door,” the Lady Cicely said to the Queen.

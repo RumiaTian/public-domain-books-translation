@@ -312,7 +312,8 @@ But although she acquiesced in words to others, and indeed to herself, she could
 So she had pleaded with the doctors. They had paid practically no attention to her, and she was aware that that was very likely due to her ambiguous position as the companion for long, without any legal security, of a man whom they considered as now in no position to continue his protection of her. That she in no way resented; it was in the nature of English male humanity. The Frenchman had naturally listened with deference, bowing even a little. But he had remarked with a sort of deaf obstinacy: Madame must consider that the occasion of the stroke only made more certain that it *was* a stroke. And that argument to her, as Frenchwoman, must seem almost incontrovertible. For the betrayal of France by her Allies at the supreme moment of triumph had been a crime, the news of which might well cause the end of the world to seem desirable.
 
 ===Chinese===
-不过，尽管她嘴上向旁人认了，向她自己也认了，她在自己的 for intérieur（内心深处）里却说服不了自己；老实说，就连她那点表面上的信服，也至少不是不经过一番争辩便到手的。她指出过——不仅向德鲁昂-鲁奥医生指出过，她甚至认为有责任向那几位换了别的情况她根本不会搭理的英国开业医生指出——躺在她床上那个人是个北方人，约克郡来的，那地方的男人倔起来不可理喻。她请他们考虑：约克郡的兄弟姐妹或其他亲眷同住一栋屋子、几十年互不交一言，并不算稀奇事；她又指出，据她所知，马克·蒂金斯有一股说不出口的决绝。这是她从两人终身相伴的亲密里知道的。譬如说，二十年间她给他做饭，一盎司的分量之差、一抖胡椒瓶的多少，她从不曾叫他改动过一回。她恳请这几位先生把如下一点当作一种可能来掂量：停战条款（the terms of the Armistice）的性质，恰恰足以叫一个有马克这般决绝与脾性的人立誓从此永远退出一切人间往来；而他一旦如此立誓，天底下便没有任何东西能叫他改主意。他讲的最后一句话，是在他部里一位同僚打电话过来的时候——那电话原是为着把停战条款的内容说给马克知道，由她转达的。听到她不得不扭过头去转告的消息，他从床上说了句什么话。——那阵子他双侧肺炎正处在恢复期。——那句话究竟是什么，她已不能一字不差地复述；她几乎可以肯定，大意是——用英语说的——他从此再不开口。但她也明白，她自己的偏好，尽够叫她的耳朵偏听偏信。听到协约国不打算追击德军进入其本土的消息时，她自己便觉得——她觉得自己仿佛可以对电话线那一头的高级常任官员说，她从此也再不跟他、不跟他的族人讲一个字。这是她头脑里冒出来的第一个念头；毫无疑问，也是马克头脑里冒出来的第一个。
+
+不过，尽管她嘴上向旁人认了，向她自己也认了，她在自己的 *for intérieur*（内心深处）里却说服不了自己；老实说，就连她那点表面上的信服，也至少不是不经过一番争辩便到手的。她指出过——不仅向德鲁昂-鲁奥医生指出过，她甚至认为有责任向那几位换了别的情况她根本不会搭理的英国开业医生指出——躺在她床上那个人是个北方人，约克郡来的，那地方的男人倔起来不可理喻。她请他们考虑：约克郡的兄弟姐妹或其他亲眷同住一栋屋子、几十年互不交一言，并不算稀奇事；她又指出，据她所知，马克·蒂金斯有一股说不出口的决绝。这是她从两人终身相伴的亲密里知道的。譬如说，二十年间她给他做饭，一盎司的分量之差、一抖胡椒瓶的多少，她从不曾叫他改动过一回。她恳请这几位先生把如下一点当作一种可能来掂量：停战条款（the terms of the Armistice）的性质，恰恰足以叫一个有马克这般决绝与脾性的人立誓从此永远退出一切人间往来；而他一旦如此立誓，天底下便没有任何东西能叫他改主意。他讲的最后一句话，是在他部里一位同僚打电话过来的时候——那电话原是为着把停战条款的内容说给马克知道，由她转达的。听到她不得不扭过头去转告的消息，他从床上说了句什么话。——那阵子他双侧肺炎正处在恢复期。——那句话究竟是什么，她已不能一字不差地复述；她几乎可以肯定，大意是——用英语说的——他从此再不开口。但她也明白，她自己的偏好，尽够叫她的耳朵偏听偏信。听到协约国不打算追击德军进入其本土的消息时，她自己便觉得——她觉得自己仿佛可以对电话线那一头的高级常任官员说，她从此也再不跟他、不跟他的族人讲一个字。这是她头脑里冒出来的第一个念头；毫无疑问，也是马克头脑里冒出来的第一个。
 
 于是她就这样向医生们恳陈了。他们简直全没把她放在心上，而她也明白，这多半是由于她的地位暧昧：她长期作着一个男人的伴侣，没有任何法律保障，而在他们看来，那男人如今已无力继续庇护她。这一点她毫不怨怼；英国男人的人性本就如此。那位法国医生自然恭恭敬敬地听着，甚至还微微欠了欠身。可他带着一种充耳不闻式的执拗说道：夫人必须考虑到，发作的时机恰恰更坐实了这确是一次发作。而这一论证，对她这样一个法国女人来说，几乎无可辩驳。因为协约国在凯旋的至高时刻背叛了法兰西，那是一桩罪行；听到这桩罪行的消息，人很可以觉得，世界末日来到反倒是一件求之不得的事。
 
@@ -356,13 +357,12 @@ Why did they ignore the aeroplane? They had told her that the reason why they ha
 “Yes, *mon pauvre homme*, they have singular natures, our relatives﻿—for I will include the young woman in that category. I, at least, am broad-minded enough for that. But they have singular natures. It is a singular affair!”
 
 ===Chinese===
+
 那么，这种执意无视现代天才种种成就的决绝，又是怎么回事？他们为什么不肯给马克置一张带黄铜臂的阅读架，好向左邻右舍与仆从人等昭示，他至少是个有身份的人？为什么没有旋转小屋？那个年头自有某些令人不安的征候，她愿意第一个承认这一点。人们只消读读报纸上刺客、劫路强盗，以及到处攫取权柄的煽动家与无知之辈的行状便够了。可是，阅读架、旋转小屋和飞机这样无辜的东西，又有什么可指摘的呢？是啊，飞机！
 
 他们为什么无视飞机？他们对她说，之所以没法给她弄到巴黎萝卜（*navets de Paris*，法语：巴黎特产萝卜），是因为时令已深，播不下那种可敬又有趣的蔬菜的种子了——凌晨时分，在苍白的电灯光里，看它们在菜市马车上码得方方正正、齐着旅馆二楼那么高，一车车迤逦行来，正是光之城（la Ville Lumière，即巴黎）夜生活最欢快的景致之一。他们说，从巴黎弄种子，起码要一个月。可倘若他们用飞机寄一封信，请对方照样用飞机把种子发来，那么如世人皆知，弄到手不过是几个钟头的事。就这样，把话头又绕回了萝卜上，她下了断语：
 
 「是啊，*mon pauvre homme*（我可怜的人），他们的天性古怪得很，我们这些亲戚——因为我要把那年轻女人也算进这一类。我呢，至少心胸够宽，容得下这个。可他们的天性实在古怪。真是桩咄咄怪事！」
-
----
 
 ===Original===
 She departed up the path towards the stable, speculating on the nature of her man’s relatives. They were the relatives of a godhead﻿—but godheads had relatives of a singular nature. Let Mark figure as Jupiter; well, Jupiter had a son called Apollo who could not be regarded as exactly *fils de famille*. His adventures had been of the most irregular. Was it not known that he had spent a long space of time with the shepherds of King Admetus, singing and carousing? Well, Monsieur Tietjens might for convenience be regarded as a sort of Apollo, now amongst the shepherds of Admetus and complete with female companion. If he did not often sing, he also concealed the tendencies that had brought about his downfall. He was quiet enough about the house, extraordinary as the house might be. *Elle* also. If their relationship was irregular it presented no aspects of reprehensible festivity. It was a sufficiently serious *collage*. That at least ran in the family.
@@ -458,11 +458,10 @@ There appeared nothing for it but to wait, and that side of her nature being ind
 Standing gazing at the poultry, whilst Gunning with a hone smoothed out some notches from his baggin’ hook, previous to again going on duty, she began to reflect on the nature of Christopher Tietjens, for she desired to estimate what were her chances of retaining her furs, pearls and gilt articles of vertu.﻿ ﻿… By the orders of the doctor who attended daily on Mark﻿—a dry, sandy, no doubt perfectly ignorant person﻿—Mark was never to be left out of sight. He was of opinion, this doctor, that one day Mark might move﻿—physically. And there might be great danger if ever he did move. The lesions, if lesions there were in his brain, might then be restarted with fatal effects.﻿—Some such talk. So they must never let him out of their sight. For the night they had an alarm that was connected by a wire from his bed to hers. Hers was in a room that gave onto the orchard. If he so much as stirred in his bed the bell would ring in her ear. But indeed she rose every night, over and over again, to look from her window into his hut; a dim lantern illuminated his sheets. These arrangements appeared to her to be barbarous, but they met the views of Mark and she was thus in no position to question them.﻿ ﻿… So she had to wait whilst Gunning honed out his sickle-shaped, short-handled blade.
 
 ===Chinese===
+
 看来除了等待，别无他法；而她天性里懒散的那一面——也许唯独那一面是懒散的——让她自觉乐于等下去。可这样的路数对么？这对得起她自己，还是对得起法兰西？因为法兰西公民的本分，就是靠勤劳、节俭和警惕来积累财物；而法兰西公民至高无上的本分，是把攒下的积蓄运回那苦难的祖国——她已被背信弃义的诸协约国剥得精光了。她自己尽可以在这般境况里欢愉：这些青草、果园、家禽、苹果压榨机、菜园——哪怕萝卜不是巴黎 *navet* 的品种！她尽可以别无所求。可是在法莱斯附近，或者退一步，在巴约附近，兴许有一小片乡土（*pays*），一小块地角，等着她拿这些从蛮邦劫掠来的财物去喂肥它。倘若法兰西每一处乡土的居民都这样办，法兰西岂不又要兴旺起来，所有的教堂钟楼（*clochers*）都在含笑的田亩之上，把安乐的钟声一路敲出去？那么，就这么着！
 
 她站着凝望那些家禽，冈宁则赶在再次当班之前，用磨刀石把他的钩镰刀上几个缺口磨平；她开始思量克里斯托弗·蒂金斯的天性，因为她想掂量掂量，自己保住皮草、珍珠和描金古玩的胜算有几分。…… 遵照那位天天来给马克看病的医生的医嘱——一个干瘪、沙色头发、无疑一无所知的家伙——马克一刻也不能离开人的视线。这位医生的见解是，说不定哪一天马克会动起来——身体上的动。而他一旦动了，就可能有莫大的危险。脑子的损伤——倘若脑子里真有损伤——到那时可能重新发作，产生致命的后果。——诸如此类的话。所以他们务必一刻不让他离开视线。夜里他们装了一只连着电线的警铃，从他的床牵到她的床。她的床在一间朝果园的屋子里。他在床上但凡稍一翻动，铃声就会在她耳边响起。不过实际上，她每天夜里都要一遍又一遍地起身，从窗口望进他的茅棚；一盏昏暗的灯笼照着他的床单。这些安排在她看来野蛮得很，但它们正合马克的意思，她便无从置喙。…… 于是她只好等着，等冈宁把那把镰刀似的短柄刀刃磨出来。
-
----
 
 ===Original===
 It had all then begun﻿—all the calamities of the world had begun amidst the clamours and intoxications of that dreadful day. Of Christopher Tietjens till then she had known little or nothing. For the matter of that of Mark himself she had known little or nothing until a very few years ago. She had known neither his name, nor how he occupied himself, not yet where he lived. It had not been her business to inquire, so she had never made inquiries. Then one day﻿—after thirteen years﻿—he had awakened one morning with an attack of bronchitis after a very wet Newmarket Craven Meeting. He had told her to go to his Office with a note addressed to his chief clerk, to ask for his letters and to tell them to send a messenger to his chambers to get some clothes and necessaries.
@@ -480,9 +479,10 @@ By that date, gradually, she had learned that he was Mark Tietjens of Groby, an 
 For her he was in no way astonishing. He was the English Milor with *le Spleen*. She had read of him in the novels of Alexander Dumas, Paul de Kock, Eugene Sue and Ponson du Terrail. He represented the England that the Continent applauded﻿—the only England that the Continent applauded. Silent, obstinate, inscrutable, insolent but immensely wealthy and uncontrollably generous. For herself, *elle ne demandait pas mieux*. For there was about him nothing of the unexpected. He was as regular as the Westminster Chimes; he never exacted the unexpected of her and he was all-powerful and never in the wrong. He was, in short, what her countrywomen called *sérieux*. No Frenchwoman asks better than that of lover or husband. It was the serious *collage par excellence*: they as a *ménage*, were sober, honest, frugal, industrious, immensely wealthy, and seriously saving. For his dinner, twice a week, she cooked him herself two mutton chops with all but an eighth of an inch of the fat pared off, two mealy potatoes, as light and as white as flour, an apple-pie with a very flaky crust which he ate with a wedge of Stilton and some pulled bread and butter. This dinner was never varied once in twenty years, except during the season of game, when on alternate weeks a pheasant, a brace of grouse or of partridges would come from Groby. Nor in the twenty years had they once been separated for a whole week except that every late summer he spent a month at Harrogate. She always had his dress-shirts washed for him by her own laundress in the Quartier. He spent almost every weekend in one country house or another, using at most two dress-shirts and that only if he stayed till Tuesday. English people of good class do not dress for dinner on Sundays. That is a politeness to God, because theoretically you attend evening service and you do not go to church in the country in evening dress. As a matter of fact you never go to evening service﻿—but it is complimentary to suggest by your dress that you might be visited by the impulse. So, at least, Marie Léonie Tietjens understood the affair.
 
 ===Chinese===
+
 到那时候，她才渐渐知道，他是格罗比的马克·蒂金斯，北方某处一座偌大的庄园。他在白厅（Whitehall）一个政府部门里任职——管的看来是铁路方面的事务。她主要是从信差的感叹里听出来，他对他的部嗤之以鼻，却又被看作离了他便玩不转的人物，所以位子从未丢过。偶尔，部里会打电话来，问她可知道他在哪儿。事后她从报纸上了解到，那是因为出了铁路大事故。逢到那种场合，他多半是逛赛马会去了。事实上，他给他那个部的时间，全看他高兴，不多一分，不少一毫。她了解到，以他那压死人的家财，那个位于他不过是赛马会与赛马会之间消闲的营生；她还了解到，在国家的统治者们中间，他被看作一股隐秘的势力。有一回，大战期间他伤了手，向她口授一封机密性质的便函，给某位内阁部长。内容关乎运输（Transport），口吻则是一种别致的、客气的轻蔑。
 
-在她看来，他毫不惊人。他就是那种带着忧郁（*le Spleen*，法语：英伦爵爷式的忧郁）的英国爵爷。她在亚历山大·大仲马、保罗·德·科克、欧仁·苏和庞松·杜泰拉伊的小说里读到过他这种人。他代表着欧陆喝彩的那个英国——欧陆唯一肯喝彩的英国。沉默、执拗、高深莫测、倨傲无礼，却家财万贯，慷慨得管束不住。就她自己而言，*elle ne demandait pas mieux*（法语：她别无所求）。因为在他身上没有一星半点的意外。他规得像威斯敏斯特的钟声；他从不向她索取意外；他全能，且永远不会有错。简言之，他是她的女同胞们所谓的*sérieux*（法语：可靠端正的人物）。法兰西女人对情夫或丈夫的指望，无过于此。那是顶顶正经的同居（*collage*）：他们作为一个家（*ménage*），清醒、诚实、节俭、勤勉、家财万贯，又一板一眼地储蓄。他的晚餐，一星期两次，她亲手给他做两块羊排，肥膘修得只剩不足八分之一英寸；两个面乎乎的土豆，白净酥松得像面粉；一只酥皮层层的苹果派，他就着一角斯蒂尔顿奶酪和几片手撕的黄油面包吃。这份晚餐二十年里没有变换过一回，只有在野味的季节，隔周会从格罗比寄来一只野鸡，或一对松鸡、一对山鹑。那二十年里，他们也从未整整分开过一个星期，除了每年夏末他要去哈罗盖特（Harrogate）待上一个月。他的礼服衬衫，向来由她拿给她在法侨区自己相熟的洗衣妇去洗。他几乎每个周末都在这座那座乡间宅邸里过，至多用两件礼服衬衫，且那还得是他住到星期二。英国上等人家星期天不穿礼服进晚餐。那是对上帝的礼貌，因为按理说你该去晚祷，而在乡间你不会穿着晚礼服上教堂。实际上你从来不去晚祷——但用衣着暗示你兴许会起这个念头，也算得一种恭维。事情呢，玛丽·莱昂妮·蒂金斯至少是这么领会的。
+在她看来，他毫不惊人。他就是那种带着忧郁（*le Spleen*，法语：英伦爵爷式的忧郁）的英国爵爷。她在亚历山大·大仲马、保罗·德·科克、欧仁·苏和庞松·杜泰拉伊的小说里读到过他这种人。他代表着欧陆喝彩的那个英国——欧陆唯一肯喝彩的英国。沉默、执拗、高深莫测、倨傲无礼，却家财万贯，慷慨得管束不住。就她自己而言，*elle ne demandait pas mieux*（法语：她别无所求）。因为在他身上没有一星半点的意外。他规律得像威斯敏斯特的钟声；他从不向她索取意外；他全能，且永远不会有错。简言之，他是她的女同胞们所谓的*sérieux*（法语：可靠端正的人物）。法兰西女人对情夫或丈夫的指望，无过于此。那是顶顶正经的同居（*collage*）：他们作为一个家（*ménage*），清醒、诚实、节俭、勤勉、家财万贯，又一板一眼地储蓄。他的晚餐，一星期两次，她亲手给他做两块羊排，肥膘修得只剩不足八分之一英寸；两个面乎乎的土豆，白净酥松得像面粉；一只酥皮层层的苹果派，他就着一角斯蒂尔顿奶酪和几片手撕的黄油面包吃。这份晚餐二十年里没有变换过一回，只有在野味的季节，隔周会从格罗比寄来一只野鸡，或一对松鸡、一对山鹑。那二十年里，他们也从未整整分开过一个星期，除了每年夏末他要去哈罗盖特（Harrogate）待上一个月。他的礼服衬衫，向来由她拿给她在法侨区自己相熟的洗衣妇去洗。他几乎每个周末都在这座那座乡间宅邸里过，至多用两件礼服衬衫，且那还得是他住到星期二。英国上等人家星期天不穿礼服进晚餐。那是对上帝的礼貌，因为按理说你该去晚祷，而在乡间你不会穿着晚礼服上教堂。实际上你从来不去晚祷——但用衣着暗示你兴许会起这个念头，也算得一种恭维。事情呢，玛丽·莱昂妮·蒂金斯至少是这么领会的。
 
 ===Original===
 She was looking out on the Common that sloped up to beech trees, at the poultry﻿—bright chestnut birds, extremely busy on the intense green of the browsed grass. The great rooster reminded her of the late Monsieur Rodin, the sculptor who had conspired against Casimir-Bar. She had once seen him in his studio, conducting some American ladies round his work, and he had precisely resembled a rooster kicking its leg back and drooping its wings in the dust round a new hen. Only round a new one. Naturally!﻿ ﻿… This rooster was a tremendous Frenchman. *Un vrai de la vraie.* You could imagine nothing more unlike Christopher Tietjens!﻿ ﻿… The backward-raking legs on the dancing toes; the gait of a true master of deportment at an academy of young ladies! The vigilant clear eye cocking up every minute.﻿ ﻿… Hark! A swift shadow ran over the ground: the sparrow-hawk! The loud, piercing croon of that Father of his Country. How the hens all reechoed it; how the chickens ran to their mothers and all together to the shadow of the hedge. Monsieur, the hawk would have no chance amidst that outcry. The hawk flits silent and detests noise. It will bring the poultry-keeper with his gun!﻿ ﻿… All is discovered because of the vigilance of Milord Chantecler.﻿ ﻿… There are those who reprove him because his eyes are always on the sky, because he has a proud head. But that is his function﻿—that and gallantry. Perceive him with a grain of corn; how he flies upon it; how he invites with cries! His favourite﻿—the newest﻿—hens run clucking joyously to him. How he bows, droops and prances, holding the grain of corn in his powerful bill, depositing it, pecking to bruise it and then depositing it before his sultana of the moment. Nor will he complain if a little ball of fluff runs quickly and pecks the grain from his bill before Madame Partlet can take it from him. His gallantry has been wasted, but he is a good father!﻿ ﻿… Perhaps there is not even a grain of corn when he issues his invitations; perhaps he merely calls his favourites to him that he may receive their praise or perform the act of Love.﻿ ﻿…
@@ -684,13 +684,12 @@ The great sow was obstinately preceding the squat figure of Young Hogben, who hi
 “ ’Is Lordship could no more sell Tietjens’s ’thout Common rights ’n’ you could milk without drinking rights. Ast Lawyer Sturgis!” Gunning maintained. Put arsenic in among ’is roots, Young Hogben maintained that he would. Spend seven years up to Lewes Jail if ’e did, Gunning maintained. They continued for long the endless quarrel that obtains between tenant-farmer who ’is not Quality but used to brutalizing his hinds and gentlemen’s henchman who ’is used to popularity amongst his class and the peasantry. The only thing upon which they agreed was that you wouldn’t think there adn’t been no war. The war ought to have given tenant-farmers the complete powers of local tyrants; it should have done the same for gentlemen’s bailiffs. The sow grunted round Gunning’s boots, looking up for grains of maize that Gunning usually dropped. In that way sows come to heel when you call them however far away they may be on the Common.
 
 ===Chinese===
+
 「挨着公地住的人家，只该往外拦，不该往里圈，」冈宁威吓道。两人在软草皮上脚尖抵着脚尖地站着，拿下巴颏相互威吓。
 
 「老爵爷把蒂金斯家那块地卖给了上尉，公地使用权压根儿没搭上，」庄稼人说。「不信问富勒（Fuller）先生去。」
 
 「老爵爷要能不带公地权把蒂金斯家卖了，你就能不喝水权挤奶了。问问斯特吉斯（Sturgis）大律师去！」冈宁咬定这话。往他家的根茎地里撒砒霜，小霍格本咬定他真干得出来。真干了就上刘易斯（Lewes）监狱蹲七年，冈宁咬定。这场没完没了的口角，是佃户——算不上上等人，却惯会苛虐自家雇工——同绅爷家的老班底——在本阶级和庄稼人里惯受爱戴——之间素来就有的那种争吵，两人吵了老半天。唯一说到一块儿的一点是：真看不出这场仗竟然像没打过一样。这场仗本该把佃户们抬成说一不二的土皇上；也本该同样抬一抬绅爷家的管事们。母猪围着冈宁的靴子哼哼唧唧，抬头找冈宁往常撒下的玉米粒儿。就这么着，母猪哪怕跑得再远、散在公地那头儿，你一唤它也会跟着你脚跟回来。
-
----
 
 ===Original===
 From the hard road up the hill﻿—Tietjens’s went up the slope to the hedge there﻿—descended the elderly lady who was singularly attired in the eyes of the country people. She considered that she was descended, not by blood, but by moral affinity from Madame de Maintenon, therefore she wore a long grey riding skirt with panniers, and a three-cornered, grey felt hat, and carried a riding switch of green shagreen. Her thin grey face was tired but authoritative, her hair which she wore in a knot beneath her hat was luminously grey, her pince-nez rimless.
@@ -960,7 +959,8 @@ Her greyish face flushed slowly. Her eyes glittered behind her rimless pince-nez
 He thought she was probably right. Not a bad sort of woman: she would naturally be irritated at his not answering her. It was proper enough.
 
 ===Chinese===
-「这**不是**不同您说话的理由！就不是嘛！」
+
+「这**不是**不同我说话的理由！就不是嘛！」
 
 她灰扑扑的脸慢慢涨红了。无框夹鼻眼镜后面，一双眼睛闪着光。她嚷道：
 
@@ -1026,7 +1026,8 @@ A boy’s voice said:
 Mrs. de Bray Pape was saying that, yes, it was good for the tenants’ children. The Rev. Dr. Slocombe, the distinguished educationalist, said that these touching old rites should be preserved in the interests of the young. He said that to see the Prince of Wales at the Coronation kneeling before his father and swearing fealty had been most touching. And she had seen pictures of the Maintenon having it done when she walked out. *She* was now the Maintenon, therefore it must be right. But for Marie Antoinette﻿ ﻿…
 
 ===Chinese===
-德布雷·佩普夫人显然赞成用扑粉的男仆，赞成她乘他父亲的六驾马车出门时让佃户的孩子们跪下——因为她打算坐着这辆六驾马车主过荒原去雷德卡或斯卡伯勒。西尔维娅告诉过德布雷·佩普夫人，他父亲当年就是这排场。也的确不假。他父亲那个老怪物，去坐堂问案或赴巡回法庭时，总要把那件庞然大物请出来。那是为了撑他的体面。他不明白德布雷·佩普夫人若想撑她自己的体面，为什么不可以。只是他想不出佃户的孩子们朝这位夫人下跪的场面！想想老斯卡特家的孩子们跪在那儿，或者「谷地长汤姆」（Long Tom o’ th’ Clough）家的！……当然，如今该是他们的孙儿辈了。他们管他父亲叫「蒂金斯」——有几个还当面叫他「老马克！」。他们向来管他自己叫「小马克」。多半现在还是。这些事是不会变的，就像荒原上的石楠不会变。他琢磨佃户们会管她叫什么。她有得好受的。他们不是她的佃户；是他的，他们心里雪亮。这些连家具租下宅子城堡的家伙，自以为把整户人家都雇下了。战前有过一个美因河畔法兰克福来的家伙，租了林迪斯法恩（Lindisfarne）还是圣岛还是诸如此类的什么地方，雇了个风笛手，在他们吃饭时绕着餐桌吹。那家伙还闭着眼睛听他吹里尔舞曲。仿佛那是什么神圣的时刻。……西尔维娅在政府里的朋友的朋友。说句公道话，她倒不肯在犹太人家里留宿。这是她那串尾巴似的随从里唯一的光彩！
+
+德布雷·佩普夫人显然赞成用扑粉的男仆，赞成她乘他父亲的六驾马车出门时让佃户的孩子们跪下——因为她打算坐着这辆六驾马车驶过荒原去雷德卡或斯卡伯勒。西尔维娅告诉过德布雷·佩普夫人，他父亲当年就是这排场。也的确不假。他父亲那个老怪物，去坐堂问案或赴巡回法庭时，总要把那件庞然大物请出来。那是为了撑他的体面。他不明白德布雷·佩普夫人若想撑她自己的体面，为什么不可以。只是他想不出佃户的孩子们朝这位夫人下跪的场面！想想老斯卡特家的孩子们跪在那儿，或者「谷地长汤姆」（Long Tom o’ th’ Clough）家的！……当然，如今该是他们的孙儿辈了。他们管他父亲叫「蒂金斯」——有几个还当面叫他「老马克！」。他们向来管他自己叫「小马克」。多半现在还是。这些事是不会变的，就像荒原上的石楠不会变。他琢磨佃户们会管她叫什么。她有得好受的。他们不是她的佃户；是他的，他们心里雪亮。这些连家具租下宅子城堡的家伙，自以为把整户人家都雇下了。战前有过一个美因河畔法兰克福来的家伙，租了林迪斯法恩（Lindisfarne）还是圣岛还是诸如此类的什么地方，雇了个风笛手，在他们吃饭时绕着餐桌吹。那家伙还闭着眼睛听他吹里尔舞曲。仿佛那是什么神圣的时刻。……西尔维娅在政府里的朋友的朋友。说句公道话，她倒不肯在犹太人家里留宿。这是她那串尾巴似的随从里唯一的光彩！
 
 德布雷·佩普夫人正告诉他：您经过时让佃户的孩子们跪下，这并不违反民主。
 
@@ -1224,7 +1225,8 @@ His bright eyes became a little humid. He said that he was not in effect questio
 Mark wondered if this boy was aware that his mother habitually informed everyone whom she met that his father lived on women. On the immoral earnings of women, she would infer when she thought it safe.﻿ ﻿…
 
 ===Chinese===
-果然，少年正说着：他母亲自然是个了不起的人，但他，小马克，觉得她的行事在许多方面不无可疑之处。不过，谁也不能指望一个女人——一个受了伤害的女人……这少年眼睛晶亮、双颊绯红，一副恳求马克承认他母亲至少是个受害者的模样。……那么，谁也不能指望一个受害的女人同……同年轻的剑桥看法一致！因为他赶紧向马克保证，他们那个圈子——首相的公子小多布尔、波特，连他自己在内——一致认为，一个男人愿意同谁同居，就该被容许同谁同居。因此他并非在质疑父亲的行为；而就他自己而言，倘有机缘，他非常乐意同他父亲的……伴侣……握一握手。
+
+果然，少年正说着：他母亲自然是个了不起的人，但他，小马克，觉得她的行事在许多方面不无可疑之处。不过，谁也不能指望一个女人——一个受了伤害的女人……这少年眼睛晶亮、双颊绯红，一副恳求马克承认他母亲至少是个受害者的模样。……那么，谁也不能指望一个受害的女人同……同年轻的剑桥看法一致！因为他赶紧向马克保证，他们那个圈子——首相的公子、小多布尔、波特，连他自己在内——一致认为，一个男人愿意同谁同居，就该被容许同谁同居。因此他并非在质疑父亲的行为；而就他自己而言，倘有机缘，他非常乐意同他父亲的……伴侣……握一握手。
 
 他晶亮的眼睛有点湿润了。他说，实际上他什么也没有质疑，只是觉得，父亲的影响若能多得几分，他自己会受益更多。他认为自己受母亲的影响太深了。这一点他们都察觉了，连剑桥都察觉了！而这，实际上正是解除既成婚姻时真正的症结。从科学上考虑。性……性吸引的问题，尽管科学家们百般努力，仍相当神秘。看待它最好的方式……最稳妥的方式，是认为性吸引通常发生在气质与体格相反的两者之间，因为大自然想要矫正极端。事实上，没有谁比他的父母更不相同了——一位那样优雅矫健，噢，迷人。另一位那样……噢，这么说吧，彻头彻尾地光明磊落，可是……噢，无法无天。因为，当然啦，人可以破坏某些法律，而仍不失为荣誉的化身。
 
@@ -1414,13 +1416,14 @@ Until his father’s death Mark had bothered precious little about the fellow. H
 And at Christopher’s wedding he had definitely decided that he would not see him again﻿—a mug who had got trepanned into marrying a whore. He wished his brother no ill, but the thought of him made Mark sickish. And then, for years, he had heard the worst possible rumours about Christopher. In a way they had rather consoled Mark. God knows, he cared little enough about the Tietjens family﻿—particularly for the children by that soft saint. But he would rather have any brother of his be a wrong un than a mug.
 
 ===Chinese===
+
 就这样，上帝兜头一记闷棍，把一切砸到了克里斯托弗头上。……唉，克里斯托弗本会把格罗比管得不坏的。可他不干。格罗比一寸地也不肯要；格罗比一个子儿也不肯碰。他如今正在受这个罪。
 
 说起来，兄弟俩都在受罪，因为马克看不出，克里斯托弗和这座庄园，两下里各自能有个什么下场。
 
 直到父亲去世，马克对这小子难得操过一份心。克里斯托弗比他小十四岁：兄弟姐妹一共十个，他自己生母所出的孩子里三个早夭、一个先天痴傻。所以马克永别格罗比的时候——所谓永别，除却几回撑着伞上门探望，看见克里斯托弗在书房门口发怔，或在他生母的起居室里出神——克里斯托弗还是个奶娃娃。所以这孩子他几乎没见过。
 
-而在克里斯托弗的婚礼上，他更拿定了主意从此不再见他——一个被人诓去娶了婊子的冤大头。他并无意叫兄弟遭殃，可一想起来就恶心。此后多年，他听到的关于克里斯托弗的流言，一个比一个难听。这些话倒多少宽慰了马克。天知道，他对蒂金斯家的兴衰本就没多少牵挂——对那位痴傻圣徒所出的子女尤其如此。不过自家兄弟，他宁可当个恶棍，也强过当冤大头。
+而在克里斯托弗的婚礼上，他更拿定了主意从此不再见他——一个被人诓去娶了婊子的冤大头。他并无意叫兄弟遭殃，可一想起来就恶心。此后多年，他听到的关于克里斯托弗的流言，一个比一个难听。这些话倒多少宽慰了马克。天知道，他对蒂金斯家的兴衰本就没多少牵挂——对那位柔弱圣徒所出的子女尤其如此。不过自家兄弟，他宁可当个恶棍，也强过当冤大头。
 
 ===Original===
 Then gradually, from the gossip that went abroad, he had come to think that Christopher was a very bad wrong un indeed. He could account for it easily enough. Christopher had a soft streak, and what a woman can do to deteriorate a fellow with a soft streak is beyond belief. And the woman Christopher had got hold of﻿—who had got hold of him﻿—passed belief too. Mark did not hold any great opinion of women at all; if they were a little plump, healthy, a little loyal and not noticeable in their dress that was enough for him.﻿ ﻿… But Sylvia was as thin as an eel, as full of vice as a mare that’s a wrong un, completely disloyal and dressed like any Paris cocotte. Christopher, as he saw it, had had to keep that harlot to the tune of six or seven thousand a year, in a society of all wrong uns too﻿—and on an income of at most two.﻿ ﻿… Plenty for a younger son. But naturally he had had to go wrong to get the money.
@@ -1458,9 +1461,10 @@ He couldn’t, however, disabuse his mind of the idea that Christopher’s refus
 At any rate, at the first word that they had had about the heirship to Groby after their father’s death, Christopher had declared that he, Mark, might take his money to the devil and the ownership of Groby with it. He proposed never to forgive either his father or Mark. He had only consented to take Mark by the hand at the urgent solicitation of Valentine Wannop.﻿ ﻿…
 
 ===Chinese===
+
 这些消息他是从拉格尔斯那儿听来的——而这些话要了他们父亲的命。唉，这全怪他马克，没什么可说的。可是——糟糕得没有止境的是——这叫克里斯托弗铁了心：凡是成了马克名下、原属父亲的钱，一个便士也不肯领受。而克里斯托弗倔得像头猪。这一点马克倒不怪他。倔得像头猪，正是蒂金斯家的本色。
 
-然而有一个念头他总抛不开：克里斯托弗拒受格罗比和格罗比名下的一切，既是积怨的发作，也同样是他从那痴傻母亲身上得来的、那股可恶的圣徒气的发作。克里斯托弗巴不得甩脱他偌大的产业。父亲和兄长竟相信他是玛丽·莱昂妮口中的龟公（maquereau，法语骂名）、如此羞辱了他——这个事实，他不过急切地一把抓来当个由头。他要遁出这个世界。就是这么回事。他要遁出一个无能得令人作呕、贿赂公行的世界，正像他马克也想遁出一个世界——一个他发觉比克里斯托弗所见的还没有脊梁、还不诚实的世道。
+然而有一个念头他总抛不开：克里斯托弗拒受格罗比和格罗比名下的一切，既是积怨的发作，也同样是他从那柔弱母亲身上得来的、那股可恶的圣徒气的发作。克里斯托弗巴不得甩脱他偌大的产业。父亲和兄长竟相信他是玛丽·莱昂妮口中的龟公（maquereau，法语骂名）、如此羞辱了他——这个事实，他不过急切地一把抓来当个由头。他要遁出这个世界。就是这么回事。他要遁出一个无能得令人作呕、贿赂公行的世界，正像他马克也想遁出一个世界——一个他发觉比克里斯托弗所见的还没有脊梁、还不诚实的世道。
 
 总之，父亲去世后，关于格罗比继承权的第一句话，克里斯托弗就声言：他马克尽可以带着他的钱下地狱，格罗比的所有权一并带去。他打算永不宽恕父亲，也永不宽恕马克。只是经瓦伦丁·万诺普苦苦相劝，他才肯同马克握一握手。……
 
@@ -1644,11 +1648,12 @@ But before that happened he had exchanged a certain amount of correspondence wit
 Mark had listened to his brother during all this with indulgence and even with pleasure. If a Tietjens contemplated going into trade he might at least contemplate an amusing trade carried on in a spirited manner. And what Christopher humorously projected was at least more dignified than stock-broking or bill-discounting. Moreover, he was pretty well convinced by this time that his brother was completely reconciled to him and to Groby.
 
 ===Chinese===
+
+于是，他在那顶倒霉的帐篷里，欣然领受了那小家伙哀求的眼神，以及后来那份东方人的感激。因为，自然，每逢恰好行军行到美军司令部附近，他便以他那郑重其事的做派同司令部通声气，终于给小家伙办到了释放——如今他已平安回到北美大陆腹地的某个地方了。
+
 但在那之前，他同约翰爵士通了几回信，并从爵士和美国远征军（American Expeditionary Force）里一两个偶然结识的成员口中得知：这小家伙是相当在行的旧家具商。约翰爵士那时已经歇业，给蒂金斯的信写得也不怎么热络——倘若西尔维娅曾对他施过魅力，这本也意料中事。但据说沙茨韦勒先生同约翰爵士生意往来极多，爵士的货有相当一部分正是供他的；因此爵士既已歇业，沙茨韦勒先生便需要在英格兰另找一个人，接爵士的班。而这绝非易事：一来，德国人搜刮了他大笔的钱——他们卖给他大宗大宗的旧家具、收足了货款，然后把他征进勃兰登堡部队的行伍；在那儿，带着精钢铰链锁具的雕花橡木箱，自然一件也派不上用场。……再加上他长期离开底特律（Detroit）一带——他的买主多半在那里——沙茨韦勒先生发觉自己的营生处处束手束脚。于是，克里斯托弗若要同这位如今满怀憧憬、招人喜欢的东方人合伙，就得拿出一笔立等可用的钱来。这谈何容易；可他抵押了军饷和卖命钱，又卖掉西尔维娅留下的那几本书，总算凑足了让沙茨韦勒先生至少在大洋彼岸先起步的数目。……沙茨韦勒先生和克里斯托弗还据此共同琢磨出一套精明的方案——顺着那美国人酝酿已久的思路，把他同胞的口味和时势的性质都算了进去。
 
 这一大篇话，马克听得纵容，甚至愉快。一个蒂金斯家的人既打算经商，至少也该经营一门有趣的、干起来有声有色的行当。克里斯托弗带着幽默筹划的这门营生，至少比做证券经纪或票据贴现体面。何况，到这时他已相当确信：兄弟对他、对格罗比，都已完全解怨和好。
-
-于是，他在那顶倒霉的帐篷里，欣然领受了那小家伙哀求的眼神，以及后来那份东方人的感激。因为，自然，每逢恰好行军行到美军司令部附近，他便以他那郑重其事的做派同司令部通声气，终于给小家伙办到了释放——如今他已平安回到北美大陆腹地的某个地方了。
 
 ===Original===
 It was about then and when he had again begun to introduce the topic of Groby that Christopher got up from the chair at the bedside that he had been occupying and, having taken his brother’s wrist in his cool fingers, remarked:
@@ -1684,13 +1689,14 @@ He had not any doubt that the fact had reconciled him to his marriage with Marie
 And he hadn’t. He would swear that no idea of disaster to Groby had entered his head at the date of the marriage. Now, he would not say; but of what he felt then he was certain. He remembered thinking whilst the ceremony was going on of the words of Fraser of Lovat before they executed him in the Forty-Five. They had told him on the scaffold that if he would make some sort of submission to George II they would spare his body from being exhibited in quarters on the spikes of the buildings in Edinburgh. And Fraser had answered: “An the King will have my heid I care not what he may do with my —﻿—﻿—,” naming a part of a gentleman that is not now mentioned in drawing-rooms. So, if a Papist was to inhabit Groby House, it mattered precious little if the first Lady Tietjens of Groby were Papist or Heathen.
 
 ===Chinese===
+
 那该是 11 月 11 日之前三个星期。要算出 10 月里的确切日子该是哪一天，他的脑子有点儿转不过来。那阵子他害着肺炎，那些日子的日期在脑子里没大留下；一天天都在发热和无趣里过去。话虽如此，一个男人总该记得自己结婚的日子。就算那是 1918 年 10 月 20 日吧。10 月 20 日原是他父亲的生日。如今想来，他还记得自己当时就恍恍惚惚地琢磨过：他将在父亲走进人世的那一天走出人世，这真是奇了。这算是一个句点。而这个句点还连着另一层：差不多就在那一天，教皇派（Papist，英格兰新教徒对天主教徒的旧时贬称）在格罗比得了势。也就是说，他已然想定了：克里斯托弗的儿子要把格罗比当作家园，哪怕克里斯托弗自己不要。那孩子如今已是羽毛丰满的教皇派，腌透了、膏了圣油、领了圣饼，全套齐备。西尔维娅大约一周前、也就是典礼前约一周，寄来一张帖子，请他去参加侄子的暂行洗礼（provisional baptism，天主教对已在别教受洗者的重新施洗）和初领圣餐，把这事实狠狠戳给他看。他自己竟没觉得更苦几分，这倒叫他吃了一惊。
 
 他毫不怀疑，正是这个事实让他安于同玛丽·莱昂妮的婚姻。一年多以前，他跟弟弟说过，他绝不会娶她，因为她是教皇派；可他心里明白，那时他不过是拿斯佩尔登（Spelden）开涮——就是写《斯佩尔登论渎圣》（*Spelden on Sacrilege*）的那家伙。那部书预言：凡占着昔日教皇派教产、或挤掉了教皇派位子的人，各样的灾祸都要落到头上。他告诉克里斯托弗说自己绝不娶夏洛特（Charlotte）的时候——婚前为了遮人耳目，他一直管她叫夏洛特——他心里清清楚楚，自己是在戳斯佩尔登的鬼魂——因为斯佩尔登总归死了百来年了。那情形，不啻是对那个老妖怪板着脸又不失和气地说：
 
 「唉，老家伙。你瞧。荷兰威廉（Dutch William）那会儿，一个蒂金斯越过你家哪个人的头顶得了格罗比，你尽管为此预言灾殃。可你吓不倒我，我偏不把一个教皇派扶成良家妇人——更别提扶成格罗比夫人了。」
 
-而他也确实没有被吓倒。他可以起誓：行婚礼那阵子，格罗比遭灾的念头压根儿没进过他的脑子。如今嘛，他可就不肯说了；可他当时是什么心情，他记得确确的。他记得，仪式进行当中，他想起洛瓦特的弗雷泽（Fraser of Lovat）在四五年之乱（the Forty-Five，1745 年詹姆士党起事）中被处决前说的话。人家在行刑台上告诉他，只要肯向乔治二世稍稍服个软，就免了他的尸身被剁作几块、挂上爱丁堡各处建筑的铁签示众。弗雷泽答道：「俺的脑袋国王要拿去便拿去，他才拿俺的——咋办，俺才不放在心上，」点的那件东西，是绅士身上一处如今客厅里提不得的部位。所以说，反正有个教皇派要住进格罗比大宅，格罗比头一位蒂金斯夫人是教皇派还是异教徒，也就稀松得很了。
+而他也确实没有被吓倒。他可以起誓：行婚礼那阵子，格罗比遭灾的念头压根儿没进过他的脑子。如今嘛，他可就不肯说了；可他当时是什么心情，他记得确确的。他记得，仪式进行当中，他想起洛瓦特的弗雷泽（Fraser of Lovat）在四五年之乱（the Forty-Five，1745 年詹姆士党起事）中被处决前说的话。人家在行刑台上告诉他，只要肯向乔治二世稍稍服个软，就免了他的尸身被剁作几块、挂上爱丁堡各处建筑的铁签示众。弗雷泽答道：「俺的脑袋国王要拿去便拿去，他拿俺的——咋办，俺才不放在心上，」点的那件东西，是绅士身上一处如今客厅里提不得的部位。所以说，反正有个教皇派要住进格罗比大宅，格罗比头一位蒂金斯夫人是教皇派还是异教徒，也就稀松得很了。
 
 ===Original===
 A man as a rule does not marry his mistress whilst he has any kick in him. If he still aims at a career it might hinder him if she were known to have been his mistress, or, of course, a fellow who wants to make a career might want to help himself on by making a good marriage. Even if a man does not want to make a career he may think that a woman who has been his mistress as like as not may cuckold him after marriage, for, if she has gone wrong with him, she would be more apt to go wrong elsewhere as well. But if a fellow is practically finished those considerations disappear, and he remembers that you go to hell if you seduce virgins. It is as well at one time or another to make your peace with your Creator. Forever is a long word and God is said to disapprove of unconsecrated unions.
@@ -1790,11 +1796,12 @@ And it had been as near to an appeal as he had ever come﻿—unless the request
 No: it hadn’t been a score when Christopher had said: “You won’t let ’em let Groby?” the day before yesterday: Christopher had been in an agony, but he was not *asking* Mark not to let Groby be let; he was only seeking information as to how far Mark would let the degradation of the old place go. Mark had let him pretty well know that Groby might be pulled down and replaced by a terra-cotta hotel before he would stir a finger. On the other hand, Christopher had only to stir a finger and not a blade of grass between the cobbles in the Stillroom Yard could be grubbed up.﻿ ﻿… But by the rules of the game neither of them could give an order. Neither. Mark said to Christopher: “Groby’s yours!” Christopher said to Mark: “Groby’s yours!” With perfect good-humour and coldness. So probably the old place would fall to pieces or Sylvia would turn it into a bawdyhouse.﻿ ﻿… It was a good joke! A good, grim Yorkshire joke!
 
 ===Chinese===
+
 克里斯托弗一听说西尔维娅——尤其是他自己的继承人——想把格罗比连家具租出去，差点儿没跳起来——所谓差点儿跳起来，就是他坐得像一尊白大理石像般纹丝不动。西尔维娅头一封信来的时候，他对马克说：「你不会容他们吧？」马克知道，那副猪油色的面具和鼓眼睛背后，藏着的是怎样一场煎熬。……他鼻孔四周刷地一下白了——这就是凭证！
 
 那是他生平离哀求最近的一次——除非停战日那天开口借钱也算得一场哀求。可马克不认为那算得上一次得分。他们这场游戏里，两个人谁也还没真正得过一分。多半谁也永远不会得；且不说别的短处，他们总归是一对结结实实的北方汉子。
 
-不：前天克里斯托弗说「你不会容他们把格罗比租出去吧？」的时候，也算不得一次得分：克里斯托弗当时正熬着苦刑，可他并不是在*求*马克别把格罗比租出去；他不过是打探打探，这老宅子的败坏，马克打算容它走到哪一步。马克思明明白白让他知道了：格罗比就是拆平了改建一座陶砖旅馆，他也不会动一根指头。反过来，克里斯托弗只要动一根指头，蒸馏房院子（Stillroom Yard）里鹅卵石缝间的一根草也休想给人刨掉。……只是按这场游戏的规矩，他们两个谁也不能下命令。谁也不能。马克对克里斯托弗说：「格罗比是你的！」克里斯托弗对马克说：「格罗比是你的！」带着十足的好脾气和十足的冷淡。于是多半这老宅子要么散架坍塌，要么让西尔维娅开成妓馆。……这笑话不赖！一个不赖的、冷峭的约克郡笑话！
+不：前天克里斯托弗说「你不会容他们把格罗比租出去吧？」的时候，也算不得一次得分：克里斯托弗当时正熬着苦刑，可他并不是在*求*马克别把格罗比租出去；他不过是打探打探，这老宅子的败坏，马克打算容它走到哪一步。马克明明白白让他知道了：格罗比就是拆平了改建一座陶砖旅馆，他也不会动一根指头。反过来，克里斯托弗只要动一根指头，蒸馏房院子（Stillroom Yard）里鹅卵石缝间的一根草也休想给人刨掉。……只是按这场游戏的规矩，他们两个谁也不能下命令。谁也不能。马克对克里斯托弗说：「格罗比是你的！」克里斯托弗对马克说：「格罗比是你的！」带着十足的好脾气和十足的冷淡。于是多半这老宅子要么散架坍塌，要么让西尔维娅开成妓馆。……这笑话不赖！一个不赖的、冷峭的约克郡笑话！
 
 ===Original===
 It was impossible to know which of them suffered more. Christopher, it is true, was having his heart broken because the house suffered﻿—but, damn it, wasn’t Mark himself pretty well heartbroken because Christopher refused to accept the house from him?﻿ ﻿… It was impossible to know which!
@@ -1804,11 +1811,12 @@ Yes, his confounded heart had been broken on Armistice Day in the morning﻿—b
 For, obviously, the best thing Christopher could have done for his brother’s health would have been to have accepted the stewardship of Groby﻿—but his brother could die and he himself could die before he would do that. It was nevertheless a pretty cruel affair.﻿ ﻿… Over Boswell the two brothers had got as thick as thieves with an astonishing intimacy﻿—and with an astonishing similarity. If one of them made a comment on Bennett Langton it would be precisely the comment that the other had on his lips. It was what asses call telepathy nowadays﻿ ﻿… a warm, comfortable feeling, late at night with the light shaded from your eyes, the voice going on through the deep silence of London that awaited the crashes of falling bombs.﻿ ﻿… Well, Mark accepted Christopher’s dictum that he himself was an eighteenth-century bloke and was only forestalled when he had wanted to tell Christopher that he was more old-fashioned still﻿—a sort of seventeenth-century Anglican who ought to be strolling in a grove with the Greek Testament beneath the arm and all.﻿ ﻿… And, hang it all, there was room for him! The land had not changed.﻿ ﻿… There were still the deep beech-woods making groves beside the ploughlands and the rooks rising lazily as the plough came towards them. The land had not changed.﻿ ﻿… Well, the breed had not changed.﻿ ﻿… There was Christopher.﻿ ﻿… Only, the times﻿ ﻿… they had changed.﻿ ﻿… The rooks and the ploughlands and the beeches and Christopher were there still.﻿ ﻿… But not the frame of mind in the day.﻿ ﻿… The sun might rise and go above the plough till it set behind the hedge, and the ploughman went off to the inn settle; and the moon could do the same. But they would﻿—neither sun nor moon﻿—look on the spit of Christopher in all their journeys. Never. They might as well expect to see a mastodon.﻿ ﻿… And he, Mark, himself was an old-fashioned buffer. That was all right. Judas Iscariot himself was an old-fashioned ass, once upon a time!
 
 ===Chinese===
+
 没法知道他们俩哪一个更受熬煎。不错，克里斯托弗的心是替这宅子碎的——可是，妈的，克里斯托弗死活不肯从他手里接下这宅子，马克自己的心难道不也碎得差不多了？……没法知道是哪一个！
 
 是的，他那颗该死的心，是在停战日的早晨碎的——从那天早晨到第二天早晨之间。……不错：是在克里斯托弗夜复一夜朗读了三个星期鲍斯威尔之后。……这算守规矩吗？没饶恕兄弟，就夜夜不叫自己合眼，这算守规矩吗。……哦，多半算是守规矩的。兄弟以一种他妈的歹毒方式撂了你的台，你自然不饶他。……当然，叫一个人知道你认定他吃的是老婆的皮肉钱，这也确实是——确实是！——一种歹毒之至的撂台方式。马克对克里斯托弗干的就是这个。着实不可饶恕。同样当然的是：伤兄弟，也只能伤在罪过性质划下的界线之内；你是他最好的朋友——只在罪过划下的界线之内是；他会像个该死的软心女人那样看护你——只要罪过划下的界线不曾把你该得的照料也一并划掉。
 
-因为，明摆着，为了弟弟的身子骨，克里斯托弗能做的最好的事，本是接下格罗比的代管——可他弟弟尽可以死，他自个儿也尽可以死，他才不肯那么办。尽管如此，这仍是一桩相当狠心的事。……鲍斯威尔叫这兄弟俩好得如胶似漆，亲得叫人吃惊——像得也叫人吃惊。一个对本尼特·兰顿（Bennett Langton）刚下一句考语，那准是另一个嘴边正要出口的一句。这就是如今蠢货们所谓的「心灵感应」……一种暖融融、舒舒服服的感觉：夜深了，灯光罩着不晃眼，那嗓音穿过伦敦深浓的静默一路念下去——那座城正候着炸弹坠落的轰响。……唉，克里斯托弗断言他马克本人是个十八世纪的老古董，马克认了这笔账；而他原也想告诉克里斯托弗，他比自己想的还要老派——简直是十七世纪的国教徒一名，本该腋下夹一册希腊文《新约》，在小树林里踱步来着——只是话没出口，先叫他抢了先。……再说，见他的鬼，这世上原也容得下他！这片土地没有变。……耕地旁边，深深的山毛榉林子照样结成树丛；犁头走近了，秃鼻乌鸦才懒洋洋地飞起。这片土地没有变。……唉，这个人种也没有变。……克里斯托弗不就在那儿。……只是，时世……时世变了。……乌鸦、耕地、山毛榉、克里斯托弗，都还在。……可这世道里的那副心境，没了。……太阳尽管升起来，走在犁沟上头，直到落进树篱背后，犁田人尽管收工上酒馆的高背长凳去；月亮也尽可以照样再来一遍。可它们——太阳也罢，月亮也罢——周天巡行到哪一遭，也照不见克里斯托弗那个模子里倒出来的人了。永远照不见。要照见，还不如指望见着一头乳齿象。……而他马克本人，也是个老派的老古董。这没什么不好。想当年，加略人犹大不也曾是个老派的蠢货么！
+因为，明摆着，为了兄长的身子骨，克里斯托弗能做的最好的事，本是接下格罗比的代管——可他兄长尽可以死，他自个儿也尽可以死，他才不肯那么办。尽管如此，这仍是一桩相当狠心的事。……鲍斯威尔叫这兄弟俩好得如胶似漆，亲得叫人吃惊——像得也叫人吃惊。一个对本尼特·兰顿（Bennett Langton）刚下一句考语，那准是另一个嘴边正要出口的一句。这就是如今蠢货们所谓的「心灵感应」……一种暖融融、舒舒服服的感觉：夜深了，灯光罩着不晃眼，那嗓音穿过伦敦深浓的静默一路念下去——那座城正候着炸弹坠落的轰响。……唉，克里斯托弗断言他马克本人是个十八世纪的老古董，马克认了这笔账；而他原也想告诉克里斯托弗，他比自己想的还要老派——简直是十七世纪的国教徒一名，本该腋下夹一册希腊文《新约》，在小树林里踱步来着——只是话没出口，先叫他抢了先。……再说，见他的鬼，这世上原也容得下他！这片土地没有变。……耕地旁边，深深的山毛榉林子照样结成树丛；犁头走近了，秃鼻乌鸦才懒洋洋地飞起。这片土地没有变。……唉，这个人种也没有变。……克里斯托弗不就在那儿。……只是，时世……时世变了。……乌鸦、耕地、山毛榉、克里斯托弗，都还在。……可这世道里的那副心境，没了。……太阳尽管升起来，走在犁沟上头，直到落进树篱背后，犁田人尽管收工上酒馆的高背长凳去；月亮也尽可以照样再来一遍。可它们——太阳也罢，月亮也罢——周天巡行到哪一遭，也照不见克里斯托弗那个模子里倒出来的人了。永远照不见。要照见，还不如指望见着一头乳齿象。……而他马克本人，也是个老派的老古董。这没什么不好。想当年，加略人犹大不也曾是个老派的蠢货么！
 
 ===Original===
 But it was almost on the edge of not playing the game for Christopher to let that intimacy establish itself and all the time to cherish that unforgivingness.﻿ ﻿… Not quite not playing the game: but almost. For hadn’t Mark held out feelers? Hadn’t he made concessions? Hadn’t his very marrying of Marie Léonie been by way of a concession to Christopher? Didn’t Christopher, if the truth was to be known, want Mark to marry Marie Léonie because he, Christopher, wanted to marry Valentine Wannop and hadn’t a hope? If the truth were known.﻿ ﻿… Well, he had made that concession to Christopher, who was a sort of a parson anyhow. But ought Christopher to have exacted﻿—to have telepathically willed﻿—that concession if he wasn’t himself going to concede something? Ought he to have forced him, Mark, to accept his mooning womanly services when the poor devil was already worn out with his military duties of seeing old tins cleaned out day after day, if he meant to become a beastly old-furniture dealer and refuse Groby? For, upon his soul, till the morning of Armistice Day, Mark had accepted Christopher’s story of Mr. Schatzweiler as merely a good-humoured, grim threat.﻿ ﻿… A sort of a feint at a threat.﻿ ﻿…
@@ -1818,7 +1826,8 @@ Well, probably it was playing the game all right: if Christopher thought it was 
 But﻿ ﻿… a damn beastly shock.﻿ ﻿… Why, he had been practically convalescent, he had been out of bed in a dressing-gown and had told Lord Wolstonmark that he could pile in as many papers as he liked from the Office.﻿ ﻿… And then Christopher, without a hat and in a beastly civilian suit of light mulberry-coloured Harris tweed, had burst into the room with a beastly piece of old furniture under his arm.﻿ ﻿… A sort of inlaid toy writing-desk. A model. For cabinetmakers! A fine thing to bring into a convalescent bedroom, to a man quietly reading Form T.O. LOUWR 1962 E 17 of the 10/11/18, in front of a clean fire.﻿ ﻿… And chalk-white about the gills the fellow was﻿—with an awful lot of silver in his hair.﻿ ﻿… What age was he? Forty? Forty-three? God knew!
 
 ===Chinese===
-可克里斯托弗一面由着那份亲密扎下根来，一面又始终揣着那份不饶恕，这就差不多要擦着「不守规矩」的边儿了。……还不算真的不守规矩：可是差不多了。难道马克没有伸出过触须？难道他没有让过步？他娶玛丽·莱昂妮这一桩，本身难道不就是对克里斯托弗的一种让步？说穿了，克里斯托弗自己想娶瓦伦丁·万诺普而又没指望，他岂不正巴望马克娶了玛丽·莱昂妮？说穿了就是这样。……唉，这个让步他是让给克里斯托弗了——那人横竖算得上半个牧师。可克里斯托弗自己若不打算也让出点什么，他该不该逼着——该不该用心灵感应逼着——要这一让步？他既然打定主意做个讨厌的旧家具贩子、回掉格罗比，那还该不该硬逼他马克——这个可怜虫已被日复一日监刷旧铁罐的军务磨得油尽灯枯——去受用他那套痴痴的女性服侍？因为，凭灵魂起誓，直到停战日那天早晨，马克一直只把克里斯托弗那套沙茨韦勒先生的说辞，当作一句好脾气的、冷冷的威吓。……一种虚晃一枪的威吓。……
+
+可克里斯托弗一面由着那份亲密扎下根来，一面又始终揣着那份不饶恕，这就差不多要擦着「不守规矩」的边儿了。……还不算真的不守规矩：可是差不多了。难道马克没有伸出过触须？难道他没有让过步？他娶玛丽·莱昂妮这一桩，本身难道不就是对克里斯托弗的一种让步？说穿了，克里斯托弗自己想娶瓦伦丁·万诺普而又没指望，他岂不正巴望马克娶了玛丽·莱昂妮？说穿了就是这样。……唉，这个让步他是让给克里斯托弗了——那人横竖算得上半个牧师。可克里斯托弗自己若不打算也让出点什么，他该不该逼着——该不该用心灵感应逼着——要这一让步？他既然打定主意做个讨厌的旧家具贩子、回掉格罗比，那还该不该在自己这可怜虫已被日复一日监刷旧铁罐的军务磨得油尽灯枯之际，硬逼他马克去受用他那套痴痴的女性服侍？因为，凭灵魂起誓，直到停战日那天早晨，马克一直只把克里斯托弗那套沙茨韦勒先生的说辞，当作一句好脾气的、冷冷的威吓。……一种虚晃一枪的威吓。……
 
 唉，多半还是守规矩的：克里斯托弗既然觉得这算「乔诺克」（jonnock，北方土话：公道、地道），那它就是乔诺克！
 
@@ -1880,6 +1889,7 @@ Marie Léonie had gone a little white, but she had turned up her skirt and turne
 “*Pour le dieu d’Amour, monsieur, je veux bien*,” she had said.﻿ ﻿… You never knew what a Frenchwoman would not say. That was out of an old song.
 
 ===Chinese===
+
 「*Ma belle amie m'attend à ma maison; nous voulons célébrer avec mes camarades de regiment. Je n'ai pas le sous. Prêtez moi quarante livres, je vous en prie, madame!*」（我的美人儿在家里等着我；我要同团里的弟兄们庆贺一番。我身无分文。请借我四十镑，夫人！）他又补了一句，说愿把那口柜子留下作押。他僵直得像白金汉宫门外的卫兵。她带着几分惊诧望了望马克。说到底，她也难怪惊诧。他自己半点没吱声，克里斯托弗忽然就嚷了起来：
 
 「*Prêtez les moi, prêtez les moi, pour l'amour de Dieu!*」（借给我吧，借给我吧，看在上帝份上！）
@@ -1887,8 +1897,6 @@ Marie Léonie had gone a little white, but she had turned up her skirt and turne
 玛丽·莱昂妮脸上微微发白，可她掀起裙角，翻下长袜，掏出了钞票。
 
 「*Pour le dieu d'Amour, monsieur, je veux bien*（看在爱神的份上，先生，我愿意），」她说。……你永远料不到一个法国女人什么样的话说不出口。那是老歌里的一句词儿。
-
----
 
 ===Original===
 But the sweat burst out all over his face at the recollection: great drops of sweat.
@@ -1931,7 +1939,8 @@ She was not unsympathetic, that girl. She had civilization. She could talk of Ph
 
 And it was a fact that you never knew a man. Look at the case of Eleanor Dupont, who lived for ten years with Duchamp of the Sorbonne.﻿ ﻿… Eleanor would never attend scrupulously to her attire because her man wore blue spectacles and was a *savant*.﻿ ﻿… But what happened.﻿ ﻿… There came along a little piece with a hat as large as cartwheel covered with green-stuff and sleeves up above her ears﻿—as the mode was then.﻿ ﻿…
 ===Chinese===
-他们缺勤勉、缺节俭——尤其缺的是精气神！瞧瞧那个可怜的瓦伦丁，躲在楼上自己房里，只因为宅子附近有她疑心是那位英国勋爵宅上来的人。……按理说，那可怜的瓦伦丁该来帮她装瓶，在她家老爷出门采购更多破烂的时候，随时把那些阴沉沉的旧家具卖给来客。……而她呢，正为找不着几幅版画心神不宁。那几幅画上画的——玛丽·莱昂妮清楚得很，因为那原委她听过好几遍了——是多年前景伦敦街头叫卖杂货的小贩。如今只寻出八幅。另外四幅哪儿去了？买主是位英国贵妇人，正眼巴巴等着呢。要当贺婚礼送人的！小叔先生两天前在一场拍卖会上撞见了凑齐整套的那四幅。他还得意洋洋地讲过自己怎么在草地上捡到它们的。……想来他是把它们带回家了；可克兰普木匠家的仓库里没有，车上也没有遗落。哪个抽屉、哪口柜橱里都没有。……凭什么证明她那位小叔先生（*mon beau-frère*）把它们从拍卖会上带回了家？他人不在：走了一天半。偏偏最用得着他的时候，他准会走它一天半。……他把年轻太太撂在这么个心神不定的境地，自己上哪儿去了？一天半！他以前可从来没有走开过一天半。……这么说来，有什么事在酝酿；它在空气里；在她的骨头缝里。……就跟停战日那可怕的一天一个味道，那天这块悲惨的土地背叛了美丽的法兰西乡土（*pays de France*）！……就在那天，先生向她借走了四十镑。……看在老天的份上，他为什么不再多借四十——或者八十——或者一百，偏偏要自己心烦意乱，还搅得马克和他那不幸的姑娘也不得安生？……
+
+他们缺勤勉、缺节俭——尤其缺的是精气神！瞧瞧那个可怜的瓦伦丁，躲在楼上自己房里，只因为宅子附近有她疑心是那位英国勋爵宅上来的人。……按理说，那可怜的瓦伦丁该来帮她装瓶，在她家老爷出门采购更多破烂的时候，随时把那些阴沉沉的旧家具卖给来客。……而她呢，正为找不着几幅版画心神不宁。那几幅画上画的——玛丽·莱昂妮清楚得很，因为那原委她听过好几遍了——是多年前伦敦街头叫卖杂货的小贩。如今只寻出八幅。另外四幅哪儿去了？买主是位英国贵妇人，正眼巴巴等着呢。要当贺婚礼送人的！小叔先生两天前在一场拍卖会上撞见了凑齐整套的那四幅。他还得意洋洋地讲过自己怎么在草地上捡到它们的。……想来他是把它们带回家了；可克兰普木匠家的仓库里没有，车上也没有遗落。哪个抽屉、哪口柜橱里都没有。……凭什么证明她那位小叔先生（*mon beau-frère*）把它们从拍卖会上带回了家？他人不在：走了一天半。偏偏最用得着他的时候，他准会走它一天半。……他把年轻太太撂在这么个心神不定的境地，自己上哪儿去了？一天半！他以前可从来没有走开过一天半。……这么说来，有什么事在酝酿；它在空气里；在她的骨头缝里。……就跟停战日那可怕的一天一个味道，那天这块悲惨的土地背叛了美丽的法兰西乡土（*pays de France*）！……就在那天，先生向她借走了四十镑。……看在老天的份上，他为什么不再多借四十——或者八十——或者一百，偏偏要自己心烦意乱，还搅得马克和他那不幸的姑娘也不得安生？……
 
 那姑娘倒不是没有可亲之处。她有教养。她谈得来菲利蒙与鲍西丝（Philémon and Baucis）。她考过了中学会考（*bachot*），是那种人称良家闺秀（*fille de famille*）的姑娘。……可就是没有派头（*chic*）。……没有……没有……唉，她的学问露出来，够不上一个女学究（*blas bleu*，蓝袜子）——虽说学问她是够的！——那股派头又够不上一个轻佻女人（*femme légère*）——那种肯陪情郎寻欢作乐（*faire la noce*）的「野鸡」（*poule*）。小叔先生呢，也不是寻欢作乐的轻浮子弟。可男人这种事你永远说不准。……裙子的裁法；鬓发的一绺卷。……虽说如今不兴那种可卷的鬓发了：可总有对等的物事。
 
@@ -2093,13 +2102,14 @@ He had said:
 
 “Yes, you are afraid of suffering.﻿ ﻿… But England is necessary to the world.﻿ ﻿… To my world.﻿ ﻿… Well, make it your world and it may go to rack and ruin how it will. I am done with it. But then﻿ ﻿… you must accept the responsibility. A world with England presenting the spectacle of moral cowardice would be a world on a lower plane.﻿ ﻿… If you lower the record for the mile you lower the standard of bloodstock. Try to think of that. If Persimmon had not achieved what it did the French Grand Prix would be less of an event and the trainers at Maisons Laffitte would be less efficient. And the jockeys. And the stable lads. And the sporting writers.﻿ ﻿… A world profits by the example of a steadfast nation.﻿ ﻿…”
 ===Chinese===
+
 话虽如此，她看得出她的男人内里已经耗竭了，而那姑娘分明也熬到了极限。她说着话，耳朵却像在谛听远处的动静。……她翻来覆去回到那个意思：惩罚是现代心灵深恶痛绝的东西。马克咬定他的理：占领柏林算不得惩罚，不占领柏林倒是犯一桩理智上的罪。入侵的后果就是反入侵和象征性的占领，正如骄傲过头的后果就是羞辱。世界其余的地方，他不知道；对他自己的国家而言，这就是逻辑——英格兰靠它活到今天的逻辑。抛弃这个逻辑就是抛弃头脑的清明：那是心智上的怯懦。让世界看到柏林被占领、武器和军旗陈列在她的广场上，就是让世界看到英格兰尊重逻辑。不让世界看到这个，就是让世界看到英格兰心智怯懦。我们不敢让敌国吃苦头，只因为我们不敢往下想。
 
 瓦伦丁说过：「苦难已经太多了！」
 
 他说：
 
-「不错，你们是怕吃苦头。……可是这个世界少不了英格兰。……少不了我的那个世界。……好吧，把它接过去当你们的世界，它爱怎么败落就怎么败落。我已与它了结了。可是那样一来……你们就得担起这个责任。一个英格兰摆出道德怯懦样子的世界，将是一个层次更低的世界。……你把一英里赛的纪录拉低，马匹血统的标准也就拉低了。好好想想这个。倘若当年珀西芒（Persimmon）没有跑出它跑出的成绩，法国大奖赛就要减色几分，迈松拉菲特（Maisons Laffitte）的练马师就不会那么精干。骑师也是。马倌也是。跑马栏的撰稿人也是。……世界因有一个坚贞不移的民族作楷模而受益。……
+「不错，你们是怕吃苦头。……可是这个世界少不了英格兰。……少不了我的那个世界。……好吧，把它接过去当你们的世界，它爱怎么败落就怎么败落。我已与它了结了。可是那样一来……你们就得担起这个责任。一个英格兰摆出道德怯懦样子的世界，将是一个层次更低的世界。……你把一英里赛的纪录拉低，马匹血统的标准也就拉低了。好好想想这个。倘若当年珀西芒（Persimmon）没有跑出它跑出的成绩，法国大奖赛就要减色几分，迈松拉菲特（Maisons Laffitte）的练马师就不会那么精干。骑师也是。马倌也是。跑马栏的撰稿人也是。……世界因有一个坚贞不移的民族作楷模而受益。……」
 
 ===Original===
 Suddenly Valentine said:
@@ -2224,13 +2234,14 @@ He exclaimed with the vehemence of a shocked hen:
 He shone everywhere except in such parts of his grey tweed suit as would have shown by shining that they had been put on more than once. But his little white moustache, his cheeks, the bridge but not the tip of his nose, his reins, his Guards’ tie, his boots, martingale, snaffle, curb, fingers, fingernails﻿—all these gave evidence of interminable rubbings.﻿ ﻿… By himself, by his man, by Lord Fittleworth’s stable-hands, grooms.﻿ ﻿… Interminable rubbings and supervisions at the end of extended arms. Merely to look at him you knew that he was something like Lord Edward Campion, Lieutenant-General retired, M.P., K.C.M.G. (military), V.C., M.C., D.S.O.﻿ ﻿…
 
 ===Chinese===
+
 西尔维娅·蒂金斯用左膝的说服功夫，把自己那匹栗色马往那位浑身锃亮的将军的枣红母马身边蹭近了些。她说：
 
-“要是我同克里斯托弗离了婚，你肯娶我吗？”
+「要是我同克里斯托弗离了婚，你肯娶我吗？」
 
 他像一只受了惊的老母鸡似的，激烈地嚷了出来：
 
-“老天爷，不！”
+「老天爷，不！」
 
 他浑身上下处处发亮，只有灰色粗花呢西装上的一些地方例外——那些地方若也发出亮来，就露了马脚，说明这身衣裳不止上过一回身。可他的小白胡子、两颊、鼻梁（鼻尖除外）、缰绳、近卫团领带、靴子、项革、轻衔、大衔、手指、指甲……这一切都见证着无休无止的摩挲擦拭。……有他自己擦的，有他的贴身男仆擦的，有菲特尔沃思勋爵马厩里的马夫帮工擦的。……无休无止的擦拭，外加伸直了手臂、一遍又一遍的督察。只消看他一眼，你就知道他差不离便是爱德华·坎皮恩勋爵，退役中将、下议员、K.C.M.G.（军事）、V.C.、M.C.、D.S.O.……
 
@@ -2244,13 +2255,14 @@ Annoyed at its mate’s motion, the bad-tempered chestnut with the white forehea
 “You can’t, you know,” she said, “expect to put an idea out of my head just by flurrying the horses.﻿ ﻿…”
 
 ===Chinese===
+
 于是他嚷道：
 
-“老天爷，不！”随即用小指在轻衔缰上一点，让他的母马从西尔维娅·蒂金斯的栗色马旁退开去。
+「老天爷，不！」随即用小指在轻衔缰上一点，让他的母马从西尔维娅·蒂金斯的栗色马旁退开去。
 
 那匹额带白斑的坏脾气栗色马，见同伴一动心头火起，朝母马龇出牙来，原地踏了几步碎步，甩出几片白沫。西尔维娅在鞍上前后摇晃着，朝她丈夫的花园里含笑俯瞰。
 
-“你可没法子，”她说，“光凭把马搅惊了，就把一个念头从我脑袋里赶出去。……”
+「你可没法子，」她说，「光凭把马搅惊了，就把一个念头从我脑袋里赶出去。……」
 
 ===Original===
 “A man,” the general said between “Come ups” to his mare, “does not marry his﻿ ﻿…”
@@ -2262,13 +2274,14 @@ His mare went backwards a pace or two into the bank and then a pace forwards.
 “I wish,” the general said vindictively, “that you would settle what that boy is to be called.﻿ ﻿… Michael or Mark!” He added: “I was going to say: ‘His godson’s wife.’﻿ ﻿… A man may not marry his godson’s wife.”
 
 ===Chinese===
-“一个男人，”将军“走哇”“走哇”地哄着他的母马，一面说，“是不会娶他的……”
+
+「一个男人，」将军「走哇」「走哇」地哄着他的母马，一面说，「是不会娶他的……」
 
 他的母马向后倒退一两步，抵到路坡上，又向前挪了一步。
 
-“他的什么？”西尔维娅和颜悦色地问。“你总不会是想管我叫被你抛弃的情妇吧。换了多数男人，自然都要这么试上一嘴。可我连做你的情妇都不曾做过。……我还得替迈克尔着想！”
+「他的什么？」西尔维娅和颜悦色地问。「你总不会是想管我叫被你抛弃的情妇吧。换了多数男人，自然都要这么试上一嘴。可我连做你的情妇都不曾做过。……我还得替迈克尔着想！」
 
-“我倒巴望，”将军狠狠地说，“你能定下这孩子到底叫什么。……迈克尔还是马克！”他又补上一句：“我方才想说的是：‘他教子的妻子。’……一个男人不能娶他教子的妻子。”
+「我倒巴望，」将军狠狠地说，「你能定下这孩子到底叫什么。……迈克尔还是马克！」他又补上一句：「我方才想说的是：『他教子的妻子。』……一个男人不能娶他教子的妻子。」
 
 ===Original===
 Sylvia leant over to stroke the neck of the chestnut.
@@ -2280,13 +2293,14 @@ Sylvia leant over to stroke the neck of the chestnut.
 Visions of India went through their hostile minds. They looked down from their horses over Tietjens’s in West Sussex, over a house with a high-pitched, tiled roof with deep windows of the grey local stone. He nevertheless saw names like Akh-bar Khan, Alexander of Macedon, the son of Philip, Delhi, the Massacre at Cawnpore.﻿ ﻿… His mind, given over from boyhood to the contemplation of the largest jewel in the British Crown, spewed up those romances. He was member for the West Cleveland Division and a thorn in the side of the Government. They *must* give him India. They knew that if they did not he could publish revelations as to the closing days of the late war.﻿ ﻿… He would naturally never do that. One does not blackmail even a Government.
 
 ===Chinese===
+
 西尔维娅俯过身去，抚了抚栗色马的脖颈。
 
-“一个男人，”她说，“谁家的太太也娶不得。……可你若以为我肯在那……法国婊子之后做第二个蒂金斯夫人……”
+「一个男人，」她说，「谁家的太太也娶不得。……可你若以为我肯在那……法国婊子之后做第二个蒂金斯夫人……」
 
-“你倒更情愿，”将军说，“做‘印度’。……”
+「你倒更情愿，」将军说，「做『印度』。……」
 
-“印度”的种种幻象，在这两颗敌对的心里流转。他们从马背上俯瞰西萨塞克斯的蒂金斯家，俯瞰那座高陡瓦顶、开着一扇扇灰色本地石头深窗的宅子。然而他眼里看见的，尽是阿克巴·汗（Akh-bar Khan）、马其顿的亚历山大——腓力之子——德里、坎普尔大屠杀这类名字。……他那颗从少年时代起便奉献给不列颠王冠上最大一颗宝石的心，直朝外翻涌这些罗曼史。他是西克利夫兰选区的议员，是政府肉中的一根刺。他们非把印度给他不可。他们知道，若不给，他便能将上次大战最后数日的内幕公之于众。……他自然永远不会那么干。人总不至于连政府都讹诈。
+「印度」的种种幻象，在这两颗敌对的心里流转。他们从马背上俯瞰西萨塞克斯的蒂金斯家，俯瞰那座高陡瓦顶、开着一扇扇灰色本地石头深窗的宅子。然而他眼里看见的，尽是阿克巴·汗（Akh-bar Khan）、马其顿的亚历山大——腓力之子——德里、坎普尔大屠杀这类名字。……他那颗从少年时代起便奉献给不列颠王冠上最大一颗宝石的心，直朝外翻涌这些罗曼史。他是西克利夫兰选区的议员，是政府肉中的一根刺。他们非把印度给他不可。他们知道，若不给，他便能将上次大战最后数日的内幕公之于众。……他自然永远不会那么干。人总不至于连政府都讹诈。
 
 ===Original===
 Still, to all intents, he *was* India.
@@ -2304,11 +2318,12 @@ Sylvia also was aware that he was to all intents and purposes India. She saw rec
  Is laid upon thy lips.﻿ ﻿…”
 
 ===Chinese===
+
 不过，就一切实际效用而言，他就是印度。
 
-西尔维娅也明白，无论就哪种实际效用，他都是印度。她看见了总督府里的种种招待会：在那样的场合，头戴宝冠的她，也将成为“印度”。……正像莎士比亚戏文里谁说的：
+西尔维娅也明白，无论就哪种实际效用，他都是印度。她看见了总督府里的种种招待会：在那样的场合，头戴宝冠的她，也将成为「印度」。……正像莎士比亚戏文里谁说的：
 
-> “我死了，埃及，我正在死去！让我还
+> 「我死了，埃及，我正在死去！让我还
  
 
  再向死亡纠缠片刻，直到千万个亲吻
@@ -2317,7 +2332,7 @@ Sylvia also was aware that he was to all intents and purposes India. She saw rec
  里这可怜的最后一个
  
 
- 落上你的双唇。……”
+ 落上你的双唇。……」
 
 ===Original===
 She imagined it would be agreeable, supposing her to betray this old Pantaloon India, to have a lover, gasping at her feet, exclaiming: “I am dying, India, dying.﻿ ﻿…” And she with her tiara, very tall. In white, probably. Probably satin!
@@ -2331,15 +2346,16 @@ She said, always with her smile:
 “Oh, *can’t* I?﻿ ﻿… Besides it would be of the greatest advantage to Michael to have for a stepfather the Field-Marshal Commanding.﻿ ﻿…”
 
 ===Chinese===
-她想象着那滋味定然受用：倘若她背叛这位潘塔龙（Pantaloon，假面喜剧里的糊涂老翁）般的老“印度”，再有个情人伏在她脚边喘着气喊：“我死了，印度，我正在死去。……”而她顶着宝冠，身量高高。多半一身白。多半是缎子的！
+
+她想象着那滋味定然受用：倘若她背叛这位潘塔龙（Pantaloon，假面喜剧里的糊涂老翁）般的老「印度」，再有个情人伏在她脚边喘着气喊：「我死了，印度，我正在死去。……」而她顶着宝冠，身量高高。多半一身白。多半是缎子的！
 
 将军说：
 
-“你明知道你根本不可能同我教子离婚。你是罗马天主教徒。”
+「你明知道你根本不可能同我教子离婚。你是罗马天主教徒。」
 
 她依旧带着笑说：
 
-“哦，难道不能吗？……再者说，有个执掌帅印的陆军元帅做继父，对迈克尔只有天大的好处。……”
+「哦，难道不能吗？……再者说，有个执掌帅印的陆军元帅做继父，对迈克尔只有天大的好处。……」
 
 ===Original===
 He said with impotent irritation:
@@ -2355,17 +2371,18 @@ She regarded Campion with real hatred. She said to herself that upon occasion sh
 For herself, she hated the name of Mark. If there was one man in the world whom she hated because he was insensible of her attraction it was Mark Tietjens who lay beneath the thatched roof beneath her eyes.﻿ ﻿… Her boy, however, intended, with a child’s cruelty, to call himself Mark Tietjens.﻿ ﻿…
 
 ===Chinese===
+
 他带着一腔使不上劲的恼怒说：
 
-“我倒巴望你定下，那孩子到底叫迈克尔还是叫马克！”
+「我倒巴望你定下，那孩子到底叫迈克尔还是叫马克！」
 
 她说：
 
-“他自称马克。……我偏叫他迈克尔，因为我恨‘马克’这个名字。……”
+「他自称马克。……我偏叫他迈克尔，因为我恨『马克』这个名字。……」
 
-她带着真真切切的恨意望着坎皮恩。她心里自语，一有时机，她要好好治他一治，教他领教领教。“迈克尔”是萨特思韦特家的名字——她父亲家的；“马克”却是蒂金斯家长子的名字。这孩子起初受洗登记的名字是迈克尔·蒂金斯。皈依罗马公教受洗时，得了“迈克尔·马克”双名。接着便来了她此生唯一一次真正痛切的羞辱。那教皇派（Papist）洗礼之后，这孩子要求人家从此叫他马克。她问他是不是当真的。长久的沉默——孩子落断语之前那种可怕的长久沉默！——然后他说，打那时起他要自称马克。……用他伯父的名字，用祖父、曾祖、高祖们的名字。……用那位执狮与剑的暴烈使徒的名字。……他母系的萨特思韦特家，尽可以靠边站。
+她带着真真切切的恨意望着坎皮恩。她心里自语，一有时机，她要好好治他一治，教他领教领教。「迈克尔」是萨特思韦特家的名字——她父亲家的；「马克」却是蒂金斯家长子的名字。这孩子起初受洗登记的名字是迈克尔·蒂金斯。皈依罗马公教受洗时，得了「迈克尔·马克」双名。接着便来了她此生唯一一次真正痛切的羞辱。那教皇派（Papist）洗礼之后，这孩子要求人家从此叫他马克。她问他是不是当真的。长久的沉默——孩子落断语之前那种可怕的长久沉默！——然后他说，打那时起他要自称马克。……用他伯父的名字，用祖父、曾祖、高祖们的名字。……用那位执狮与剑的暴烈使徒的名字。……他母系的萨特思韦特家，尽可以靠边站。
 
-至于她自个儿，她恨“马克”这个名字。这世上若还有一个男人，她恨他不为自己的魅力所动，那便是躺在她眼皮底下那茅草顶下的马克·蒂金斯。……可她的孩子，怀着孩童的残忍，偏要自称马克·蒂金斯。……
+至于她自个儿，她恨「马克」这个名字。这世上若还有一个男人，她恨他不为自己的魅力所动，那便是躺在她眼皮底下那茅草顶下的马克·蒂金斯。……可她的孩子，怀着孩童的残忍，偏要自称马克·蒂金斯。……
 
 ===Original===
 The general grumbled:
@@ -2379,13 +2396,14 @@ She regarded him with sunny condescension. He grumbled on:
 He said:
 
 ===Chinese===
+
 将军咕哝道：
 
-“跟你真没法子跟趟。……你这会儿说，做了那法国女人之后的蒂金斯夫人会辱没你。……可你不是一向说，那法国女人不过是马克爵士的姘头么？昨天我还听你对你的贴身女仆这么说。……你一会儿这样讲，一会儿那样讲。……叫人信哪个好？”
+「跟你真没法子跟趟。……你这会儿说，做了那法国女人之后的蒂金斯夫人会辱没你。……可你不是一向说，那法国女人不过是马克爵士的姘头么？昨天我还听你对你的贴身女仆这么说。……你一会儿这样讲，一会儿那样讲。……叫人信哪个好？」
 
 她以一片阳光般的居高临下望着他。他接着咕哝：
 
-“一会儿这样，一会儿那样。……你说你不能同我教子离婚，因为你是天主教徒。可你还是发起了离婚诉讼，把那可怜虫从头到脚泼了满身污泥。然后你又想起了你的教义，半路撂了手。……这算玩的哪一出？”……她隔着马颈，仍旧半带讥诮、半怀好意地望着他。
+「一会儿这样，一会儿那样。……你说你不能同我教子离婚，因为你是天主教徒。可你还是发起了离婚诉讼，把那可怜虫从头到脚泼了满身污泥。然后你又想起了你的教义，半路撂了手。……这算玩的哪一出？」……她隔着马颈，仍旧半带讥诮、半怀好意地望着他。
 
 他说：
 
@@ -2401,15 +2419,16 @@ She laughed good-humouredly at her companion.
 “I don’t believe you know anything about women,” she said. “Why should you? Naturally Mark Tietjens married his concubine. Men always do as a sort of deathbed offering. You will eventually marry Mrs. Partridge if I do not choose to go to India. You think you would not, but you would.﻿ ﻿… As for me, I think it would be better for Michael if his mother were Lady Edward Campion﻿—of India﻿—than if she were merely Lady Tietjens the second of Groby, with a dowager who was once a cross-Channel fly-by-night.﻿ ﻿…” She laughed and added: “Anyhow, the sisters at the Blessed Child said that they never saw so many lilies﻿—symbols of purity﻿—as there were at my tea-parties when I was dying.﻿ ﻿… You’ll admit yourself you never saw anything so ravishing as me amongst the lilies and the teacups with the great crucifix above my head.﻿ ﻿… You were singularly moved! You swore you would cut Christopher’s throat yourself on the day the detective told us that he was really living here with that girl.﻿ ﻿…”
 
 ===Chinese===
-“你这个人实在没法揣摩。……不久以前——一连好几个月——你都快死了，死于……内癌，干脆说吧。……”
+
+「你这个人实在没法揣摩。……不久以前——一连好几个月——你都快死了，死于……内癌，干脆说吧。……」
 
 她以顶好的脾气评说道：
 
-“我本不要那姑娘做克里斯托弗的情妇。……换了谁都要想，稍有点想象力的男人断乎不会……我是说，老婆病成那样的时候。……不过，当然了，她既然非这么办不可。……唉，我总不能一辈子赖在床上，闭门避静呀。……”
+「我本不要那姑娘做克里斯托弗的情妇。……换了谁都要想，稍有点想象力的男人断乎不会……我是说，老婆病成那样的时候。……不过，当然了，她既然非这么办不可。……唉，我总不能一辈子赖在床上，闭门避静呀。……」
 
 她朝同伴好脾气地笑了。
 
-“我看你对女人是一窍不通，”她说。“凭什么要通呢？马克·蒂金斯娶他的姘头，天经地义。男人到头来总要献上这么一份临终的祭礼。倘若我不打算去印度，你早晚也要娶帕特里奇夫人（Mrs. Partridge）的。你自己以为不会，可你会的。……至于我，我想他母亲做爱德华·坎皮恩夫人——“印度的”——总比单做格罗比第二任蒂金斯夫人强——那可要顶着一位太夫人，她当年不过是从海峡对岸黑夜渡来的野鸳鸯。……”她笑了，又添一句：“反正，圣婴会（the Blessed Child）的嬷嬷们说过，我‘垂死’那阵子，她们从没见过哪个茶会上有那么多百合花——纯洁的象征。……你自己也得认，我坐在百合与茶盏之间、头顶上方悬着大十字架，那副倾倒众生的模样，你从没见识过。……你那会儿感动得很呢！侦探告诉我们，说他当真同那姑娘住在这儿的那天，你赌咒发誓说要亲手割了克里斯托弗的喉咙。……”
+「我看你对女人是一窍不通，」她说。「凭什么要通呢？马克·蒂金斯娶他的姘头，天经地义。男人到头来总要献上这么一份临终的祭礼。倘若我不打算去印度，你早晚也要娶帕特里奇夫人（Mrs. Partridge）的。你自己以为不会，可你会的。……至于我，我想他母亲做爱德华·坎皮恩夫人——『印度的』——总比单做格罗比第二任蒂金斯夫人强——那可要顶着一位太夫人，她当年不过是从海峡对岸黑夜渡来的野鸳鸯。……」她笑了，又添一句：「反正，圣婴会（the Blessed Child）的嬷嬷们说过，我『垂死』那阵子，她们从没见过哪个茶会上有那么多百合花——纯洁的象征。……你自己也得认，我坐在百合与茶盏之间、头顶上方悬着大十字架，那副倾倒众生的模样，你从没见识过。……你那会儿感动得很呢！侦探告诉我们，说他当真同那姑娘住在这儿的那天，你赌咒发誓说要亲手割了克里斯托弗的喉咙。……」
 
 ===Original===
 The general exclaimed:
@@ -2423,15 +2442,16 @@ The general groaned:
 “Rich enough! My God!”
 
 ===Chinese===
+
 将军嚷道：
 
-“格罗比遗孀宅的事。……这真是别扭得要命。……你对我赌咒说，把格罗比租给那美国疯女人之后，遗孀宅归我住，我的马可以养在格罗比马厩里。可如今看来不行了。……看来……”
+「格罗比遗孀宅的事。……这真是别扭得要命。……你对我赌咒说，把格罗比租给那美国疯女人之后，遗孀宅归我住，我的马可以养在格罗比马厩里。可如今看来不行了。……看来……」
 
-“看来，”西尔维娅说，“马克·蒂金斯打算把遗孀宅留给他那法国姘头随意处置。……反正，你自己也置得起一宅子。你够阔的了！”
+「看来，」西尔维娅说，「马克·蒂金斯打算把遗孀宅留给他那法国姘头随意处置。……反正，你自己也置得起一宅子。你够阔的了！」
 
 将军哀叹道：
 
-“够阔的！老天爷！”
+「够阔的！老天爷！」
 
 ===Original===
 She said:
@@ -2445,13 +2465,14 @@ Immense dejection covered the face of her companion. He said:
 Her eyes continued to devour the orchard and garden that were spread out below her. A furrow of raw, newly-turned earth ran from almost beneath their horses’ hoofs nearly vertically to the house below. She said:
 
 ===Chinese===
+
 她说：
 
-“你还攥着——就信得过你！——给小儿子备下的那份产业托管金。你还领着将军俸。你还吃着战后国家颁给你的那笔赠款的利息。当议员，你还有一年四百镑。这些年，你的吃住、你男仆的吃住、你的马匹马夫在格罗比的花销，全都赖在我身上揩油。……”
+「你还攥着——就信得过你！——给小儿子备下的那份产业托管金。你还领着将军俸。你还吃着战后国家颁给你的那笔赠款的利息。当议员，你还有一年四百镑。这些年，你的吃住、你男仆的吃住、你的马匹马夫在格罗比的花销，全都赖在我身上揩油。……」
 
 一片深重的沮丧罩上她同伴的脸。他说：
 
-“西尔维娅。……体谅体谅我选区的开销吧。……简直要叫人说，你是恨我的！”
+「西尔维娅。……体谅体谅我选区的开销吧。……简直要叫人说，你是恨我的！」
 
 她的眼睛继续贪婪地吞看脚下铺展的果园与花园。一道翻出生土的新犁沟，几乎就从他们马蹄底下起头，近乎笔直地通到坡下那座宅子。她说：
 
@@ -2467,15 +2488,16 @@ Sylvia said:
 “If I hadn’t she would never have thought of cutting down Groby Great Tree.﻿ ﻿… Don’t you see that for Mrs. de Bray Pape people who do not take baths are outside the law? So, though she’s not really courageous, she will risk cutting down their old trees.﻿ ﻿…” She added: “Yes, I almost believe I do hate misers, and you are more next door to a miser than anyone else I ever honoured with my acquaintance.﻿ ﻿…” She added further: “But I should advise you to calm yourself. If I let you marry me you will have my Satterthwaite pickings. Not to mention the Groby pickings till Michael comes of age, and the﻿—what is it?﻿—ten thousand a year you will get from India. If out of all that you cannot skimp enough to make up for houseroom at my expense at Groby you are not half the miser I took you for!”
 
 ===Chinese===
-“我猜那是他们引水道。用的是这上头的泉。木匠克兰普说，他们那管子老出毛病！”
+
+「我猜那是他们引水道。用的是这上头的泉。木匠克兰普说，他们那管子老出毛病！」
 
 将军嚷道：
 
-“哦，西尔维娅。你还对德布雷·佩普夫人说他们没有水源，澡都洗不成！”
+「哦，西尔维娅。你还对德布雷·佩普夫人说他们没有水源，澡都洗不成！」
 
 西尔维娅说：
 
-“我若不说，她压根想不到去砍格罗比大树。……你不明白么，在德布雷·佩普夫人眼里，不洗澡的人是在王法之外的。所以呀，她虽说不上真有胆量，也甘愿冒一冒砍他们老树的险。……”她又说：“对了，我几乎当真相信我就是恨吝啬鬼，而在我屈尊结交过的人里头，再没有谁比你更近乎守财奴的了。……”她再补一句：“不过我劝你且放宽心。我若肯让你娶我，你就有我萨特思韦特家的油水。更别说迈克尔成年之前格罗比的进项，还有那——多少来着？——你从印度一年拿的一万镑。这么多里头你若还克扣不出几个钱来，抵一抵你在格罗比白住我房子的亏空，那你就连我原先看走眼的那半个守财奴都够不上！”
+「我若不说，她压根想不到去砍格罗比大树。……你不明白么，在德布雷·佩普夫人眼里，不洗澡的人是在王法之外的。所以呀，她虽说不上真有胆量，也甘愿冒一冒砍他们老树的险。……」她又说：「对了，我几乎当真相信我就是恨吝啬鬼，而在我屈尊结交过的人里头，再没有谁比你更近乎守财奴的了。……」她再补一句：「不过我劝你且放宽心。我若肯让你娶我，你就有我萨特思韦特家的油水。更别说迈克尔成年之前格罗比的进项，还有那——多少来着？——你从印度一年拿的一万镑。这么多里头你若还克扣不出几个钱来，抵一抵你在格罗比白住我房子的亏空，那你就连我原先看走眼的那半个守财奴都够不上！」
 
 ===Original===
 A number of horses, with Lord Fittleworth and Gunning, came up from the soft track outside the side of the garden and on to the hard road that bordered the garden’s top. Gunning sat one horse without his feet in the stirrups and had the bridles of two others over his elbows. They were the horses of Mrs. de Bray Pape, Mrs. Lowther and Mark Tietjens. The garden with its quince-trees, the old house with its immensely high-pitched roof such as is seen in countries where wood was once plentiful, the thatch of Mark Tietjens’ shelter and the famous four counties, ran from the other side of the hedge out to infinity. An aeroplane droned down towards them, many miles away. Up from the road ran a slope covered with bracken, to many great beech trees, along a wire hedge. That was the summit of Cooper’s Common. In the stillness the hoofs of all those horses made a noise like that of desultorily approaching cavalry. Gunning halted his horses at a little distance; the beast Sylvia rode was too ill-tempered to be approached.
@@ -2487,13 +2509,14 @@ Lord Fittleworth rode up to the general and said:
 “It isn’t the sort of place Helen ought to go to, is it? All sorts of people living with all sorts﻿ ﻿… If what you say is true!”
 
 ===Chinese===
+
 一小队马，由菲特尔沃思勋爵和冈宁带着，从花园侧外的软土路上来，踏上花园顶上沿着的硬面马路。冈宁骑着一匹马，脚不踏镫，两肘上还挎着另外两匹的缰辔。那是德布雷·佩普夫人、洛瑟夫人和马克·蒂金斯的坐骑。带榅桲树的花园、那座屋顶陡得惊人的老宅——那种顶式样，只见于木材曾经充裕的国度——马克·蒂金斯茅棚的草顶，还有有名的四郡风光，从树篱另一侧一直铺展到无穷远处。一架飞机在许多英里外朝他们嗡嗡降落下来。马路往上是一道覆满蕨草的山坡，沿着一道铁丝树篱通向许多棵大山毛榉。那便是库珀公地的顶。静谧之中，所有那些马的蹄声，听来像一支三三两两开近的骑兵。冈宁把马停在稍远处；西尔维娅骑的那匹牲口脾气太坏，没人敢凑近。
 
 菲特尔沃思勋爵策马来到将军跟前，说：
 
-“该死，坎皮恩，海伦·洛瑟该下那边去吗？我家夫人准要跟我闹上半个月不得安生！”他冲着冈宁喊：“喂，你个老浑蛋，斯皮丁告你乱动的那扇门在哪儿？”他又对将军说：“这老恶棍在我手下当了三十年差，如今倒好，总在你教子那些混账田里反掩田门。当然喽，各人得替主人打算，可咱们总得想个章程出来。这么下去可不行。”他又对西尔维娅说：
+「该死，坎皮恩，海伦·洛瑟该下那边去吗？我家夫人准要跟我闹上半个月不得安生！」他冲着冈宁喊：「喂，你个老浑蛋，斯皮丁告你乱动的那扇门在哪儿？」他又对将军说：「这老恶棍在我手下当了三十年差，如今倒好，总在你教子那些混账田里反掩田门。当然喽，各人得替主人打算，可咱们总得想个章程出来。这么下去可不行。」他又对西尔维娅说：
 
-“海伦不该去的那种地方，是不是？各式各样的人跟各式各样的人同居……倘若你说的是真的！”
+「海伦不该去的那种地方，是不是？各式各样的人跟各式各样的人同居……倘若你说的是真的！」
 
 ===Original===
 The Earl of Fittleworth gave in all places the impression that he wore a scarlet tailcoat, a white stock with a foxhunting pin, white buckskin breeches, a rather painful eyeglass and a silk top-hat attached to his person by a silken cord. Actually he was wearing a square, high, black, felt hat, pepper-and-salt tweeds and no eyeglass. Still, he screwed up one eye to look at you, and his lucid dark pupils, his contracted swarthy face with its little bristling black-grey moustache, gave him, perched on his immense horse, the air of a querulous but very masterful monkey.
@@ -2503,9 +2526,10 @@ He considered that he was out of earshot of Gunning and so continued to the othe
 The general said to Fittleworth:
 
 ===Chinese===
+
 菲特尔沃思伯爵浑身上下处处给人一种印象：他穿的是猩红燕尾服、缀猎狐别针的白色领巾、白色鹿皮马裤，架着一副颇遭罪的单片眼镜，一顶丝绒大礼帽用丝绳拴在身上。实际上他戴的是一顶方而高的黑毡帽，穿胡椒盐色粗花呢，并无单片眼镜。话虽如此，他看你时总要眯起一只眼，他那对清澈的黑瞳仁、那紧绷的黝黑面孔和支棱着的一小撮黑灰色髭须，使他骑在那匹高头大马上，透出一股爱抱怨却极霸道的猴子气。
 
-他估量着冈宁听不见了，才对另外两位接着说：“当着仆人的面不该揭主人的短。……可那地方，压根儿不是卡米大半身家所系的那家展览会主席的外侄女该去的。反正她准要揪着我的胡子跟我算账！”嫁给伯爵之前，菲特尔沃思夫人原是卡姆登·格林家的小姐。“地道的阿加佩……阿加佩门（Agapemone，淫窟），照你的说法。老马克这把年纪，摊上这档子怪事。”
+他估量着冈宁听不见了，才对另外两位接着说：「当着仆人的面不该揭主人的短。……可那地方，压根儿不是卡米大半身家所系的那家展览会主席的外侄女该去的。反正她准要揪着我的胡子跟我算账！」嫁给伯爵之前，菲特尔沃思夫人原是卡姆登·格林家的小姐。「地道的阿加佩……阿加佩门（Agapemone，淫窟），照你的说法。老马克这把年纪，摊上这档子怪事。」
 
 将军对菲特尔沃思说：
 
@@ -2521,11 +2545,12 @@ Sylvia was of opinion that Helen Lowther could look after herself. Her husband w
 She took an appraising sideways glance at Fittleworth. That peer was going slightly purple under his brown skin. He gazed out over the landscape and swallowed in his throat. She felt that her time for making a decision had come. Times changed, the world changed; she felt heavier in the mornings than she had ever used to. She had had a long, ingenious talk with Fittleworth the night before, on a long terrace. She had been ingenious even for her; but she was aware that afterwards Fittleworth had had a long bedroom talk with his Cammie. Over even the greatest houses a certain sense of suspense broods when the Master is talking to the Mistress. The Master and the Mistress﻿—upon a word, usually from the Master﻿—take themselves off, and the house-guests, at any rate in a small party, straggle, are uncertain as to who gives the signal to retire, suppress yawns even. Finally the butler approaches the most intimate guests and says that the Countess will not be coming down again.
 
 ===Chinese===
-“喂，我说，她说我是个不折不扣的守财奴。……你那些猎场看守人，总没抱怨过我赏钱给得太少吧？告诉她，行不行？那才算守财奴的真凭据！”
+
+「喂，我说，她说我是个不折不扣的守财奴。……你那些猎场看守人，总没抱怨过我赏钱给得太少吧？告诉她，行不行？那才算守财奴的真凭据！」
 
 菲特尔沃思对西尔维娅说：
 
-“你不介意我这样谈论你夫君的家务吧？”他又说，往日里人们可不会当着夫人的面这样议论她的丈夫。不过，老天在上，说不定偏会的！他祖父就曾有过一桩……
+「你不介意我这样谈论你夫君的家务吧？」他又说，往日里人们可不会当着夫人的面这样议论她的丈夫。不过，老天在上，说不定偏会的！他祖父就曾有过一桩……
 
 西尔维娅的看法是，海伦·洛瑟自能照看自己。据说她丈夫对她未尽一个丈夫理当给太太的殷勤。所以，要是克里斯托弗……
 
@@ -2559,7 +2584,8 @@ Her revelations as to Christopher’s financial habits had not appeared to do so
 And it had seemed natural to bring in Edith Ethel, for, not so long ago, Lady Macmaster had paid Sylvia a visit. It was about the late Macmaster’s debt to Christopher. That was a point about which Lady Macmaster was and always had seemed to be a little cracky. She had actually visited Sylvia in order to see if Sylvia would not use her influence with Christopher. To get him to remit the debt. Even in the old days Lady Macmaster had been used to worry Sylvia about that.
 
 ===Chinese===
-所以，凭空编派也好，暗示也好，说那里藏着一个败家的秘设后宫，连带还有什么脏病，好解释马克的病体和表面上的败落——她觉得自己这话不算走得太远。至少，她已经准备赌一赌运气。这种事男人是会信的……连对他至好的朋友都信。他会说：“你只想想。……老某某……一向瞧着那么个安静家伙，原来竟……”而这几句话便把成见钉死了。
+
+所以，凭空编派也好，暗示也好，说那里藏着一个败家的秘设后宫，连带还有什么脏病，好解释马克的病体和表面上的败落——她觉得自己这话不算走得太远。至少，她已经准备赌一赌运气。这种事男人是会信的……连对他至好的朋友都信。他会说：「你只想想。……老某某……一向瞧着那么个安静家伙，原来竟……」而这几句话便把成见钉死了。
 
 这一层，看来是奏效了。
 
@@ -2611,11 +2637,12 @@ There were symptoms of that sort of questioning of the mind rising up in the Ame
 But if she was to retain her power to blast that household with her tongue, she felt she ought to have details. She must have corroborative details. Otherwise she could not so very convincingly put over her picture of abandoned corruption. You might have thought that in her coercing Mrs. de Bray Pape and her son into making that rather outrageous visit, and in awakening Mrs. Lowther’s innocent curiosity as to the contents of the cottage, she had been inspired solely by the desire to torment Valentine Wannop. But she was aware that there was more than that to it. She might get details of all sorts of queernesses that, triumphantly, to other groups of listeners she could retail as proof of her intimacy with that household.
 
 ===Chinese===
-她尽可以对玛姬——斯特恩勋爵夫人——指出，她丈夫的衣服连纽扣都不齐，而他同伴的太太却时髦得无以复加；她尽可以对贝蒂——埃尔斯巴赫尔勋爵夫人——指出，据她丈夫的木匠老婆说，她丈夫的家内里像个堆满深色木条箱的山洞，想当年她当家的时候……她甚至还可以对卡米·菲特尔沃思、对德布雷·佩普夫人和洛瑟夫人指出，因为水源不济，她丈夫的那个女人怕是连澡都难得给他烧一盆。……可时不时地总有人——那三位美国太太就有一两回——会小心翼翼地指出：她丈夫如今实际上是格罗比的蒂金斯了。而人们——尤其是美国太太们——当着她的面，对拒受爵衔之类的英国乡村绅士格外看重。她丈夫并没有拒受爵衔；他想拒也拒不成，因为马克虽一心想在最后一刻回绝从男爵的封号，却被告知不能不受。可她丈夫实实在在拒掉了一整座大庄园，这桩壮举的浪漫色彩，正渐渐渗进她朋友们的耳朵。任凭她一口咬定他外表的穷相是放荡挥霍、倾家荡产的结果，朋友们偶尔仍要问她：他的穷，会不会干脆是自愿的，要么是打了一场赌，要么是身上有一股神秘主义的劲儿。他们还会指出：她同她儿子至少浑身是相当阔绰的迹象，这与其说明克里斯托弗再没有闲钱可抛，不如说明他压根不想要财富，或者为人慷慨。……
+
+她尽可以对玛姬——斯特恩勋爵夫人——指出，她丈夫的衣服连纽扣都不齐，而他同伴的太太则毫无半点时髦可言；她尽可以对贝蒂——埃尔斯巴赫尔勋爵夫人——指出，据她丈夫的木匠老婆说，她丈夫的家内里像个堆满深色木条箱的山洞，想当年她当家的时候……她甚至还可以对卡米·菲特尔沃思、对德布雷·佩普夫人和洛瑟夫人指出，因为水源不济，她丈夫的那个女人怕是连澡都难得给他烧一盆。……可时不时地总有人——那三位美国太太就有一两回——会小心翼翼地指出：她丈夫如今实际上是格罗比的蒂金斯了。而人们——尤其是美国太太们——当着她的面，对拒受爵衔之类的英国乡村绅士格外看重。她丈夫并没有拒受爵衔；他想拒也拒不成，因为马克虽一心想在最后一刻回绝从男爵的封号，却被告知不能不受。可她丈夫实实在在拒掉了一整座大庄园，这桩壮举的浪漫色彩，正渐渐渗进她朋友们的耳朵。任凭她一口咬定他外表的穷相是放荡挥霍、倾家荡产的结果，朋友们偶尔仍要问她：他的穷，会不会干脆是自愿的，要么是打了一场赌，要么是身上有一股神秘主义的劲儿。他们还会指出：她同她儿子至少浑身是相当阔绰的迹象，这与其说明克里斯托弗再没有闲钱可抛，不如说明他压根不想要财富，或者为人慷慨。……
 
 卡米·菲特尔沃思喜欢留宿在家里的那些美国太太们中间，已有了这种心思抬头的迹象。迄今为止，西尔维娅都把它们压了下去。毕竟，脚下这个蒂金斯家，对不知底细的人来说是桩奇事。她自己有底；那兄弟俩之间无声的积怨，他们对人生的态度，她都知道。倘若说克里斯托弗竟蔑视金钱能买来、而她如此看重的种种，叫她怒不可遏，那么知道那场无声积怨及其造成的弃绝归根结底要算在她账上，却又叫她称心。当年正是她那条舌头，掀起了那些污七八糟的传闻，马克一度信以为真，拿来对付过自己的兄弟。
 
-可她若要保住那条舌头毁掉那户人家的威力，她觉得就该手里攥着细节。她必须有能坐实的细节。否则，她那幅自甘堕落的腐败图景，便兜售得不那么叫人信服。你或许以为，她连哄带逼地让德布雷·佩普夫人母子进行了那番相当出格的造访，又勾起洛瑟夫人对茅屋里情形的天真好奇，无非是受折磨瓦伦丁·万诺普这一念的驱使。可她自己明白，事情不止于此。她还可能捞到种种怪事的细节，得意扬扬地转卖给另外几拨听众，作为她同那家人交情深浅的铁证。
+可她若要保住那条舌头毁掉那户人家的威力，她觉得就该手里攥着细节。她必须有能坐实的细节。否则，她那幅自甘堕落的腐败图景，便兜售得不那么叫人信服。你或许以为，她连哄带逼地让德布雷·佩普夫人和她儿子进行了那番相当出格的造访，又勾起洛瑟夫人对茅屋里情形的天真好奇，无非是受折磨瓦伦丁·万诺普这一念的驱使。可她自己明白，事情不止于此。她还可能捞到种种怪事的细节，得意扬扬地转卖给另外几拨听众，作为她同那家人交情深浅的铁证。
 
 ===Original===
 If her listeners showed any signs of saying that it was queer that a man like Christopher, who appeared like a kindly group of sacks, should actually be a triply crossed being, compounded of a Lovelace, Pandarus and a Satyr, she could always answer: “Ah, but what can you expect of people who have hams drying in their drawing-room!” Or if others alleged that it was queer, if Valentine Wannop had Christopher as much under her thumb as she was said to have, even by Sylvia, that she should still allow Christopher to run an Agapemone in what was, after all, her own house, Sylvia would have liked to be able to reply: “Ah, but what can you expect of a woman upon whose stairs you will find, side by side, a hairbrush, a frying-pan and a copy of Sappho!”
@@ -2625,9 +2652,10 @@ That was the sort of detail that Sylvia needed. The one item she had: The Tietje
 But as to Valentine she could not get details enough. You had to prove that she was a bad housekeeper and a bluestocking in order that it should be apparent that Christopher was miserable﻿—and you had to prove that Christopher was miserable in order to make it apparent that the hold that Valentine Wannop certainly had over him was something unholy. For that it was necessary to have details of misplaced hairbrushes, frying-pans and copies of Sappho.
 
 ===Chinese===
-倘若听众里有人露出这样的口风：说像克里斯托弗这样瞧着像一堆和善面粉袋的人，竟真是个集洛夫莱斯（Lovelace）、潘达罗斯（Pandarus）与萨提尔（Satyr）于一身的三料坑人精，未免奇怪，她总可以答上一句：“啊，可客厅里挂着熏火腿的人家，你还能指望什么！”倘若又有人说奇怪：既然瓦伦丁·万诺普把克里斯托弗捏在手心里——连西尔维娅自己都这么说过——竟还由着克里斯托弗在她自个儿的宅子里开阿加佩门，西尔维娅就巴不得能回上一句：“啊，可一个楼梯上并排放着发刷、煎锅和一册萨福（Sappho）的女人，你还能指望什么！”
 
-西尔维娅要的正是这一路细节。她手里已有一样：据克兰普太太——木匠克兰普的老婆——说，蒂金斯家起居室里有一座巨大的壁炉，他们遵着祖辈传下的老规矩，在那烟囱里熏火腿。可对不知道大烟囱里熏火腿是祖传老规矩的人们来说，一句“克里斯托弗是那种在客厅里晾火腿的人”，便会叫人想起一幅景象：你发现自己置身于一个火腿靠着沙发垫横躺的地方。对肯动脑子的人，这甚至证明不了事主是个性虐狂（Sadism）疯子——可肯动脑子的人寥寥，反正这事够怪，而一桩怪事尽可以被当作暗示着另一桩。
+倘若听众里有人露出这样的口风：说像克里斯托弗这样瞧着像一堆和善面粉袋的人，竟真是个集洛夫莱斯（Lovelace）、潘达罗斯（Pandarus）与萨提尔（Satyr）于一身的三料坑人精，未免奇怪，她总可以答上一句：「啊，可客厅里挂着熏火腿的人家，你还能指望什么！」倘若又有人说奇怪：既然瓦伦丁·万诺普把克里斯托弗捏在手心里——连西尔维娅自己都这么说过——竟还由着克里斯托弗在她自个儿的宅子里开阿加佩门，西尔维娅就巴不得能回上一句：「啊，可一个楼梯上并排放着发刷、煎锅和一册萨福（Sappho）的女人，你还能指望什么！」
+
+西尔维娅要的正是这一路细节。她手里已有一样：据克兰普太太——木匠克兰普的老婆——说，蒂金斯家起居室里有一座巨大的壁炉，他们遵着祖辈传下的老规矩，在那烟囱里熏火腿。可对不知道大烟囱里熏火腿是祖传老规矩的人们来说，一句「克里斯托弗是那种在客厅里晾火腿的人」，便会叫人想起一幅景象：你发现自己置身于一个火腿靠着沙发垫横躺的地方。对肯动脑子的人，这甚至证明不了事主是个性虐狂（Sadism）疯子——可肯动脑子的人寥寥，反正这事够怪，而一桩怪事尽可以被当作暗示着另一桩。
 
 至于瓦伦丁，她的细节总嫌不够。你得证明她是个糟糕的主妇、一个女学究，才能显出克里斯托弗的可怜——你又得证明克里斯托弗可怜，才能显出瓦伦丁·万诺普对他的那种拿捏，定然是邪门的勾当。为此，就少不了乱放的发刷、煎锅和萨福诗集的细节。
 
@@ -2639,9 +2667,10 @@ The local doctor and the parson, both of whom visited the house, had contributed
 From the doctor Sylvia, for a faint flash, gained the impression that Valentine enjoyed rather poor health. But it had been only an impression arising from the fact that the doctor saw her every day﻿—and it was rather discounted by the other fact that the doctor said that his daily visits were for Mark, who might be expected to pop off at any moment. So he needed careful watching. A little excitement and he was done for.﻿ ﻿… Otherwise Valentine seemed to have a sharp eye for old furniture, as the doctor knew to his cost, for in a small way, he collected himself. And he said that at small cottage sales and for small objects Valentine could drive a bargain that Tietjens himself never achieved.
 
 ===Chinese===
+
 然而这些细节偏偏难弄到手。去求克兰普太太，倒叫她讲了个明明白白：瓦伦丁·万诺普何止不是糟糕的主妇，她压根不管家务；倒是玛丽·莱昂妮——马克夫人——是位精明得像魔鬼的当家主妇（ménagère）。看样子，克兰普太太只被放行到洗衣房为止——为的是半磅半磅的白糖和抹布，克兰普太太以打杂女工的身份，一向认为那是她的外快。玛丽·莱昂妮可不认这个账。
 
-本地医生和牧师都常到那宅子里走动，可他们贡献出来的，不过是这年轻女人的几幅色彩寡淡的画像。西尔维娅登门拜访过二位，借着菲特尔沃思家的招牌——暗示卡米夫人想了解她那些卑微乡邻的底细，好自己受教——西尔维娅设法钻到牧师和医生们引以为特色的职业缄默背后去。可她没钻进去多少。牧师给她的印象是，他觉得瓦伦丁是个顶痛快的姑娘，极好客，手头有一桶上好的苹果酒，爱在树底下读书——多半是古典。对岩生花草也极着迷，这从蒂金斯家窗下那面坡上就看得出来。……他们的宅子，人一向只叫它“蒂金斯家”。西尔维娅从未到过那些窗子底下，这叫她无名火起。
+本地医生和牧师都常到那宅子里走动，可他们贡献出来的，不过是这年轻女人的几幅色彩寡淡的画像。西尔维娅登门拜访过二位，借着菲特尔沃思家的招牌——暗示卡米夫人想了解她那些卑微乡邻的底细，好自己受教——西尔维娅设法钻到牧师和医生们引以为特色的职业缄默背后去。可她没钻进去多少。牧师给她的印象是，他觉得瓦伦丁是个顶痛快的姑娘，极好客，手头有一桶上好的苹果酒，爱在树底下读书——多半是古典。对岩生花草也极着迷，这从蒂金斯家窗下那面坡上就看得出来。……他们的宅子，人一向只叫它「蒂金斯家」。西尔维娅从未到过那些窗子底下，这叫她无名火起。
 
 从医生那里，西尔维娅曾有一瞬淡淡的印象，觉得瓦伦丁身子骨相当不好。可那不过是因为医生天天见她而生出的印象——而医生又说了，他每日出诊是为着马克，那位随时可能翘辫子的主儿，这便叫那印象大打折扣。所以他需要小心看护。一点激动就要他的命。……至于别的，瓦伦丁看旧家具的眼力似乎很尖，医生是吃了亏才领教的，因为他自己也小有收藏。他还说，在乡下小拍卖会上、在小件物件上，瓦伦丁砍起价来，连蒂金斯本人也自愧不如。
 
@@ -2783,11 +2812,10 @@ He turned his horse’s head along the road and beckoned the general towards him
 She clenched her fingers on her crop and looked towards Gunning.﻿ ﻿… If she was going to be asked by the Countess through old Campion to pack up, bag and baggage, and leave the house she would at least get what she could out of that fellow whom she had never yet managed to approach.
 
 ===Chinese===
+
 「该死，我得去收拾收拾冈宁那家伙！」
 他拨转马头上了大路，用马鞭柄招呼将军跟上去。将军回头望她，眼光里带着恳求；可西尔维娅知道，她只能原地停着，等将军的嘴唇转达菲特尔沃思的裁断。连跟菲特尔沃思来一场弦外之音（*sous-entendus*）的对决，都没她的份。
 她把手指攥紧在马鞭上，朝冈宁那边望去。……万一伯爵夫人要通过老坎皮恩请她卷铺盖、连箱带柜搬出宅子，她好歹也要从那个她至今没能搭上话的家伙身上捞点什么。
-
----
 
 ===Original===
 The horses of the general and Fittleworth, relieved to be out of the neighbourhood of Sylvia’s chestnut, minced companionably along the road, the mare liking her companion.
@@ -3002,12 +3030,11 @@ He said:
 “You poor bitch! You poor bitch! The riding has done it!”
 
 ===Chinese===
+
 她说：
 「见鬼，格罗比大树是我叫砍的：不是那个铁皮曼特农。可是，我凭我的救主起誓，我决不撕另一个女人胎里的孩子！」
 他说：
 「你这可怜的母狗！你这可怜的母狗！是骑马骑出来的！」
-
----
 
 ===Original===
 She swore to herself afterwards that she had heard him say that, for at the time she had had too many emotions to regard his speaking as unusual. She took, indeed, a prolonged turn in the woods before she felt equal to facing the others. Tietjens’s had its woods onto which the garden gave directly.
@@ -3245,13 +3272,14 @@ Valentine could see, without looking out of the window, Marie Léonie’s blank 
 “Lady Tietjens, mwaw, Madam de Bray Pape, desire coo-pay la arbre.﻿ ﻿…”
 
 ===Chinese===
-不，德布雷·佩普夫人她是见得得的。可只要想到克里斯托弗那半疯的状态，她就很难管得住自己，不去拿可怕的法律后果吓唬佩普夫人，倘若她敢碰格罗比大树。可那就等于插手兄弟俩之间那场无声的北方较量。那是她永远不肯做的，哪怕为了保住克里斯托弗的神志——除非被人硬架着！……马克无意在佩普夫人和大树之间出面拦阻，这一点她是知道的——因为佩普夫人那封信是她念给马克听的，马克用眼神向她表明确实如此。……马克，她是又爱又敬的，因为他是个可亲的人——也因为他始终不顾一切地护着她。没有他……那个可怕的夜晚，有过那么一刻……她祈求上帝，别再叫她想那个可怕的夜晚。……倘若她不得不再见到西尔维娅，她会疯的，她腹中的孩子也会。……枯萎病会落在那小小一线脑髓上，深深、深深地落进去！
+
+不，德布雷·佩普夫人她是见得的。可只要想到克里斯托弗那半疯的状态，她就很难管得住自己，不去拿可怕的法律后果吓唬佩普夫人，倘若她敢碰格罗比大树。可那就等于插手兄弟俩之间那场无声的北方较量。那是她永远不肯做的，哪怕为了保住克里斯托弗的神志——除非被人硬架着！……马克无意在佩普夫人和大树之间出面拦阻，这一点她是知道的——因为佩普夫人那封信是她念给马克听的，马克用眼神向她表明确实如此。……马克，她是又爱又敬的，因为他是个可亲的人——也因为他始终不顾一切地护着她。没有他……那个可怕的夜晚，有过那么一刻……她祈求上帝，别再叫她想那个可怕的夜晚。……倘若她不得不再见到西尔维娅，她会疯的，她腹中的孩子也会。……枯萎病会落在那小小一线脑髓上，深深、深深地落进去！
 
 谢天谢地，德布雷·佩普夫人给她的心思解了个围。她正说着法语，那腔调的怪劲儿叫人没法不理会。
 
 瓦伦丁不用朝窗外看，也看得见玛丽·莱昂妮那张毫无表情的脸，以及她示意「本人不打算听懂」时那份同样的毫无表情。她想象她站着，一动不动，系着围裙，毫不留情，面对着那位三角帽底下结结巴巴的太太：
 
-「*Lady Tietjens, mwaw, Madam de Bray Pape, desire coo-pay la arbre.*……（蒂金斯夫人，呣啊，德布雷·佩普夫人想买下这棵树……法语说走了样）」
+「*Lady Tietjens, mwaw, Madam de Bray Pape, desire coo-pay la arbre.*……（蒂金斯夫人，呣啊，德布雷·佩普夫人想砍倒这棵树……法语说走了样）」
 
 ===Original===
 Valentine could hear Marie Léonie’s steely tones saying:
@@ -3726,10 +3754,11 @@ Gunning lived in a bottom, in a squatter’s cottage, they said. With a thatch l
  Oh, by his cockled hat and staff and by his sandalled shoon!”
 
 ===Chinese===
-> “教我怎能认出你的真爱，不与旁人相混？
+
+> 「教我怎能认出你的真爱，不与旁人相混？
  
 
- 哦，凭他那扇贝帽、朝山杖，还有脚上那双麻鞋！”
+ 哦，凭他那扇贝帽、朝山杖，还有脚上那双麻鞋！」
 
 ===Original===
 An undoubted pilgrim had suggested irresistibly the lines to him!﻿ ﻿… It was naturally that bitch Sylvia. Wet eyes she had!﻿ ﻿… Then some psychological crisis was going on inside her. Good for her.
@@ -3775,11 +3804,12 @@ Against the rules of the Club.﻿ ﻿… For I consider it no grief to be goin
 But he did not have to anticipate that *mauvais quart d’heure*! Dad quite obviously did not commit suicide. He wasn’t the man to do so. So Valentine was not his daughter and there was no incest. It is all very well to say that you care little about incest. The Greeks made a hell of a tragic row about it.﻿ ﻿… Certainly it was a weight off the chest if you could think there had been none. He had always been able to look Christopher in the eyes﻿—but he would be able to do it better than ever now. Comfortably! It is uncomfortable to look a man in the eyes and think: You sleep between incestuous sheets.﻿ ﻿…
 
 ===Chinese===
+
 那么他马克便无须上天堂到父亲跟前去说：您好，长官。我获悉您同您至交之妻生过一个女儿，而她如今又怀着您儿子的孩子。……这样到令尊那威凛的亡灵跟前去自报家门，未免有点鬼气森森。……当然你自己也是个鬼。不过，有你那顶圆顶毡帽、那把雨伞和那副赛马望远镜在手，倒算不得威凛的鬼！……还要对令尊说：「我获悉您是自杀的！」
 
 这违反俱乐部章程。……因为我不认为，去往那许多伟人先行一步的地方，有什么可悲。索福克勒斯的话，是不是？那么，凭他的权威，那是个顶呱呱的俱乐部。……
 
-可他无须去预支那难堪的一刻钟（mauvais quart d'heure）了！老爸显然不是自杀。他不是那号人。所以瓦伦丁不是他的女儿，也就没有乱伦。嘴上说不在乎乱伦，自然轻巧。希腊人为它掀起过好一场惊天动地的悲剧。……若能认定不曾有其事，胸口确实卸下了一块石头。他一向能直视克里斯托弗的眼睛——如今更能胜过以往。安安稳稳地！直视一个人的眼睛，心里却想：你睡在乱伦的被褥之间——那是不自在的。……
+可他无须去预支那难堪的一刻钟（*mauvais quart d'heure*）了！老爸显然不是自杀。他不是那号人。所以瓦伦丁不是他的女儿，也就没有乱伦。嘴上说不在乎乱伦，自然轻巧。希腊人为它掀起过好一场惊天动地的悲剧。……若能认定不曾有其事，胸口确实卸下了一块石头。他一向能直视克里斯托弗的眼睛——如今更能胜过以往。安安稳稳地！直视一个人的眼睛，心里却想：你睡在乱伦的被褥之间——那是不自在的。……
 
 ===Original===
 That then was over. The worst of it rolled up together. No suicide. No incest. No by-blow at Groby.﻿ ﻿… A Papist there.﻿ ﻿… Though how you could be a Papist and a Marxian Communist passed his, Mark’s, comprehension.﻿ ﻿… A Papist at Groby and Groby Great Tree down.﻿ ﻿… The curse was perhaps off the family!
@@ -3952,10 +3982,11 @@ He whispered:
  And the mither beneath the mauld heard that.﻿ ﻿…’
 
 ===Chinese===
-> “‘夜半正三更，娃儿哭不停，
+
+> 「『夜半正三更，娃儿哭不停，
  
 
- 黄土底下的娘，声声都听清。……’”
+ 黄土底下的娘，声声都听清。……』」
 
 ===Original===
 An old song. My nurse sang it.﻿ ﻿… Never thou let thy child weep for thy sharp tongue to thy good man.﻿ ﻿… A good man! Groby Great Tree is down.﻿ ﻿…”
@@ -3965,7 +3996,8 @@ He said: “Hold my hand!”
 She inserted her hand beneath the sheet and his hand closed on hers. Then it relaxed.
 
 ===Chinese===
-一支老歌。我的奶妈唱过它。（约克郡古谣，大意：夜半时分孩子们啼哭，黄土下的母亲听见了。）……千万别容你的孩子，为你冲着好男人的尖嘴利舌啼哭。……一个好男人！格罗比大树倒了。……」
+
+「一支老歌。我的奶妈唱过它。（约克郡古谣，大意：夜半时分孩子们啼哭，黄土下的母亲听见了。）……千万别容你的孩子，为你冲着好男人的尖嘴利舌啼哭。……一个好男人！格罗比大树倒了。……」
 
 他说：「握住我的手！」
 

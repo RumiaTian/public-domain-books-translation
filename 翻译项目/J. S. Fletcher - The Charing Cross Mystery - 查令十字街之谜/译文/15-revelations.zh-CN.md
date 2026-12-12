@@ -109,7 +109,7 @@ The two callers had to wait for some time before any apparent notice was taken o
 “A moment,” interrupted Blenkinsop. He picked up Hetherwick’s card and glanced from it to its presenter. “Mr. Guy Hetherwick,” he remarked. “Does Mr. Hetherwick also call on behalf of the police? Because,” he added, with a dry smile, “I think I’ve seen Mr. Hetherwick in wig and gown.”
 
 ===Chinese===
-两位来客递进名片之后，干等了好一阵子，收片的人那头才仿佛有所动静。马瑟菲尔德正开始不耐烦，末了，一位上了年纪的办事员领着他们上楼，进了一间里屋：屋里，一个目光冷淡、面孔僵板的人生在书案后；另一个神情几乎同样严峻——海瑟维克一眼认出，正是罗娜（Rhona）指认过的那位彭特尼少校——双手插兜，站在炉前地毯上。两人都一声不响地盯着这两位来客；书案后那人朝他这座“堡垒”两侧的椅子指了指。他望着马瑟菲尔德。
+两位来客递进名片之后，干等了好一阵子，收片的人那头才仿佛有所动静。马瑟菲尔德正开始不耐烦，末了，一位上了年纪的办事员领着他们上楼，进了一间里屋：屋里，一个目光冷淡、面孔僵板的人坐在书案后；另一个神情几乎同样严峻——海瑟维克一眼认出，正是罗娜（Rhona）指认过的那位彭特尼少校——双手插兜，站在炉前地毯上。两人都一声不响地盯着这两位来客；书案后那人朝他这座“堡垒”两侧的椅子指了指。他望着马瑟菲尔德。
 “什么事？”他问。
 “想必这位是布伦金索普先生（Mr. Blenkinsop）？”马瑟菲尔德开了口，朝书案那边恭敬地欠了欠身，“这位是彭特尼先生？”又朝炉前地毯那边欠了欠身。
 “正是。”布伦金索普应道，“一点不错！有何贵干？”

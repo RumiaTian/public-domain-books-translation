@@ -1,4 +1,4 @@
-## XVI
+## XVI / 第十六章
 
 ===Original===
 Ulv joined them as they looked down at the exposed brain of the magter. The thing was so clearly evident that even Ulv noticed it.
@@ -34,7 +34,7 @@ The magter’s brain was only two-thirds of what would have been its normal size
 “I’m sure of it,” Lea said. “It must be the same process. There are probably green spheres throughout the magters’ bodies, spores or offspring of those things in their brains. Enough will find their way to the germ cells to make sure that every young magter is infected at birth. While the child is growing, so is the symbiote. Probably a lot faster, since it seems to be a simpler organism. I imagine it is well established in the brain pan within the first six months of the infant’s life.”
 
 ===Chinese===
-「这让我强烈想起从前在地球上见过的一种东西，」她说，「绿蚜（greenfly）——*Drepanosiphum platanoides*——以及它身上一个不同寻常的器官，叫做伪卵体（pseudova）。如今亲眼见到马格特颅骨里的这团生长物，我想到了一个确切的对应用。*Drepanosiphum* 这种蚜虫同样有一个巨大的绿色器官，只不过它填满的是体腔的一半，而不是头部。它的身份困扰了生物学家许多年，他们提出过一大堆复杂的理论来解释。终于有人设法解剖并研究了它。伪卵体原来是一株活的植物，一种酵母菌般的生长物，帮着绿蚜消化。它分泌酶，使蚜虫得以消化从植物汁液里摄取的大量糖分。」
+「这让我强烈想起从前在地球上见过的一种东西，」她说，「绿蚜（greenfly）——*Drepanosiphum platanoides*——以及它身上一个不同寻常的器官，叫做伪卵体（pseudova）。如今亲眼见到马格特颅骨里的这团生长物，我想到了一个确切的对照。*Drepanosiphum* 这种蚜虫同样有一个巨大的绿色器官，只不过它填满的是体腔的一半，而不是头部。它的身份困扰了生物学家许多年，他们提出过一大堆复杂的理论来解释。终于有人设法解剖并研究了它。伪卵体原来是一株活的植物，一种酵母菌般的生长物，帮着绿蚜消化。它分泌酶，使蚜虫得以消化从植物汁液里摄取的大量糖分。」
 
 「这有什么稀奇，」布里恩不解地说，「白蚁和人类就是另外两种靠体内菌群帮助消化的生物。绿蚜有什么不同？」
 

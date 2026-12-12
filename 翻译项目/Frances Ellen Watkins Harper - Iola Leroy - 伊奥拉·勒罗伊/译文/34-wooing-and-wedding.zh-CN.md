@@ -87,7 +87,8 @@ At the time appointed he drove up to the door in his fine equipage. Iola stepped
 “And prove a good soldier,” added Iola, smiling, “when there is no battle to fight.”
 
 ===Chinese===
-“那么，”拉蒂默医生答道，“我要说：——
+
+“那么，”拉蒂默医生答道，“我要说：
 
 > “倘若功业能揭示我的爱情，
  
@@ -116,11 +117,12 @@ Quietly they rode along the river bank until Dr. Latimer broke the silence by s
 “I am afraid,” replied Dr. Latimer, “that you will grow morbid and nervous. Most of our people take life easily﻿—why shouldn’t you?”
 
 ===Chinese===
+
 “伊奥拉，我是认真的，”拉蒂默医生满怀激情地说。“在我献身以赴的这番事业里，若有你的相伴为之生辉、为之蒙福，每一副担子都会更轻省，每一条路都会更平坦。”
 
 一抹凝重的神情掠过伊奥拉的脸庞；她垂下眼睛，说道：“我得有时间想一想。”
 
-两人沿着河岸静静地驱车前行，直到拉蒂默医生打破沉默，说道：——
+两人沿着河岸静静地驱车前行，直到拉蒂默医生打破沉默，说道：
 
 “伊奥拉小姐，我觉得你把我们同胞的境况思虑得太重了。”
 

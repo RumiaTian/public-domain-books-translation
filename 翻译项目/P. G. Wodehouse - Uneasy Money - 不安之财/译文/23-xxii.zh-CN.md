@@ -140,7 +140,8 @@ Bill met her eyes.
 “Nutty told me two or three days ago.” Her voice shook and a flush came into her face. “You probably won’t believe it, but the news made absolutely no difference to me one way or the other. I had always imagined Lord Dawlish as a treacherous, adventurous sort of man, because I couldn’t see how a man who was not like that could have persuaded Uncle Ira to leave him his money. But after knowing you even for this short time, I knew you were quite the opposite of that, and I remembered that the first thing you had done on coming into the money had been to offer me half, so the information that you were the Lord Dawlish whom I had been hating did not affect me. And the fact that you were rich and I was poor did not affect me either. I loved you, and that was all I cared about. If all this had not happened everything would have been all right. But, you see, nine-tenths of what that girl said to you was so perfectly true that it is humanly impossible for you not to believe the other tenth, which wasn’t. And then, to clinch it, you hear Nutty consoling me. That brings me back to Nutty.”
 
 ===Chinese===
-“纳蒂两三天前告诉我的。”她的声音发颤，脸上涌起一阵红晕。“你多半不会相信，可这个消息不论真假，对我没有半点影响。我从前一直把达利什勋爵想象成一种奸诈冒险之徒，因为我想不明白，一个人若不是那路人，怎么能让舅舅艾拉把遗产留给他。可是同你相识虽然才这么些日子，我已经知道你恰是那路人的反面，我还记得你一得到那笔钱，头一件事就是提出分我一半，所以，得知你就是我一直恨着的那个达利什勋爵，这消息并不动我心。至于你有钱我没钱，同样不在话下。我爱你，我所计较的只有这个。倘若这些事都没有出，一切本来好好的。可是你要明白，那姑娘对你说的十成里有九成千真万确，叫你没法不信剩下那一成不真的。跟着，为了钉牢这一注，你又听见纳蒂在安慰我。这就又绕回纳蒂身上了。”
+
+“纳蒂两三天前告诉我的。”她的声音发颤，脸上涌起一阵红晕。“你多半不会相信，可这个消息不论真假，对我没有半点影响。我从前一直把达利什勋爵想象成一种奸诈冒险之徒，因为我想不明白，一个人若不是那路人，怎么能让艾拉舅舅把遗产留给他。可是同你相识虽然才这么些日子，我已经知道你恰是那路人的反面，我还记得你一得到那笔钱，头一件事就是提出分我一半，所以，得知你就是我一直恨着的那个达利什勋爵，这消息并不动我心。至于你有钱我没钱，同样不在话下。我爱你，我所计较的只有这个。倘若这些事都没有出，一切本来好好的。可是你要明白，那姑娘对你说的十成里有九成千真万确，叫你没法不信剩下那一成不真的。跟着，为了钉牢这一注，你又听见纳蒂在安慰我。这就又绕回纳蒂身上了。”
 
 ===Original===
 “I﻿—”
@@ -380,9 +381,10 @@ He stared at her.
 “I will tell you what would happen to me if I didn’t send you away. Remember I heard what that girl was saying last night. Remember that you hated the thought of depriving me of Uncle Ira’s money so much that your first act was to try to get me to accept half of it. The quixotic thing is the first that it occurs to you to do, because you’re like that, because you’re the straightest, whitest man I’ve ever known or shall know. Could anything be more likely, looking at it as I should later on, than that you should have hit on the idea of marrying me as the only way of undoing the wrong you thought you had done me? I’ve been foolish about obligations all my life. I’ve a sort of morbid pride that hates the thought of owing anything to anybody, of getting anything that I have not earned. By and by, if I were to marry you, a little rotten speck of doubt would begin to eat its way farther and farther into me. It would be the same with you. We should react on each other. We should be watching each other, testing each other, trying each other out all the time. It would be horrible, horrible!”
 
 ===Chinese===
+
 “为什么荒唐？你得照我往后会有的眼光看——等我心里头那个此刻还告诉我这话荒唐的东西死了以后看。就在这会儿，就在我们俩这么说着话的当口，有一种比道理更强的东西告诉我，你是真心爱我的。可你难道不明白，这东西撑不久？它像一支蜡烛，点在礁石上，四面潮水正围拢上来。眼下它烧得正旺，我们还能借它的光看清真相。可潮水会把它淹灭，到那时我们再没有一点光可借。疑心与猜忌那片黑沉沉的大海，正悄悄漫上来，要吞掉我们心里的那点直觉的火星。”
 
-“我来告诉你，若是我不送你走，往后在我身上会出什么事。别忘了，昨儿夜里那姑娘的话我全听见了。别忘了，你一想到要夺走我舅舅艾拉的钱就难受不堪，所以你的头一件事就是劝我把那一半收下。堂吉诃德式的义举总是头一个跳进你的脑子，因为你就是那种人，因为你是我认识过的、往后要认识的人里头最方正、最清白的一个。照我往后的眼光看，还有什么比这更顺理成章：你会想到娶我，把它当成弥补你自以为亏欠了我的唯一办法。欠人什么这种事，我一辈子都犯傻。我有一种病态的自尊心，见不得欠谁一丝一毫，见不得收下不是自己挣来的东西。渐渐地，倘若我嫁了你，一星霉烂的疑斑就会开始在我心里越蛀越深。你那头也一样。我们会互相牵动。我们会时时刻刻彼此窥察，彼此试探，彼此考校。那可就可怕了，可怕极了！”
+“我来告诉你，若是我不送你走，往后在我身上会出什么事。别忘了，昨儿夜里那姑娘的话我全听见了。别忘了，你一想到要夺走我艾拉舅舅的钱就难受不堪，所以你的头一件事就是劝我把那一半收下。堂吉诃德式的义举总是头一个跳进你的脑子，因为你就是那种人，因为你是我认识过的、往后要认识的人里头最方正、最清白的一个。照我往后的眼光看，还有什么比这更顺理成章：你会想到娶我，把它当成弥补你自以为亏欠了我的唯一办法。欠人什么这种事，我一辈子都犯傻。我有一种病态的自尊心，见不得欠谁一丝一毫，见不得收下不是自己挣来的东西。渐渐地，倘若我嫁了你，一星霉烂的疑斑就会开始在我心里越蛀越深。你那头也一样。我们会互相牵动。我们会时时刻刻彼此窥察，彼此试探，彼此考校。那可就可怕了，可怕极了！”
 
 ===Original===
 He started to speak, then, borne down by the hopelessness of it, stopped. Elizabeth stood up. They did not look at each other. He strapped the suitcase and picked it up. The end of all things was at hand.

@@ -5,13 +5,9 @@
 
 ===Chinese===
 
-印第安战争之歌
-
 ### To Alice, Three Years Old / 给三岁的艾丽斯
 
-### To Alice, Three Years Old /
 
-### To Alice, Three Years Old / 
 ===Original===
 
 When I began the gift I bear
@@ -55,10 +51,9 @@ And I love you and you love me.
 We know the whole conspiracy!
 
 ===Chinese===
-
 当我着手写我带来的这份礼物，
 你仿佛还哪儿都不在；
-可如今我长了几岁才明白，
+可如今我反倒更年轻了，才明白，
 早在五十个月亮之前，
 苹果花已在为一张脸颊
 寻找恰恰合适的绯红；
@@ -79,9 +74,7 @@ We know the whole conspiracy!
 
 ### Preface / 序
 
-### Preface /
 
-### Preface / 
 ===Original===
 
 *The Song of the Indian Wars* is a part of the Epic Cycle of the West upon which I have been working for eleven years. However, as the reader will note, it is complete in itself, as are the two other parts of the Cycle already published. *The Song of Three Friends* and *The Song of Hugh Glass*.
@@ -91,12 +84,11 @@ In working out my plan for the cycle I have yet to deal with the period of explo
 Brigadier-General Anson Mills of Washington, D. C., who served with conspicuous gallantry under Crook both in the Rosebud fight and in the Battle of Slim Buttes; Brigadier-General Edward S. Godfrey of Cookston, N. J.
 
 ===Chinese===
-
 《印第安战争之歌》是我十一年来倾力撰写的《西部史诗循环》（Epic Cycle of the West）的一部分。不过，读者会看到，正如已经出版的循环中另外两部——《三友之歌》（The Song of Three Friends）与《休·格拉斯之歌》（The Song of Hugh Glass）——一样，它本身是完整的。
 我写作这一循环的目的，是要保存十九世纪在密苏里河以西孕育出来的那种伟大的、属于整个种族的勇气心绪。我所处理的时期，无可置疑地是美国伟大的史诗时期，始于1822年，止于1890年。这两个年份既非约略，也非随意划定。1822年，第一支阿什利-亨利商队溯密苏里河而上；继刘易斯与克拉克之后，西部最重要的开拓者正是阿什利-亨利的部众。至于那些人的功业和这一时期的史诗性质，有兴趣的读者可参看“现代读者丛书”里《三友之歌》与《休·格拉斯之歌》的序文材料，也可参看我题为《辉煌的漫游》（The Splendid Wayfaring）的一卷。1890年，印第安人在大平原上的抵抗宣告终结。
 在实现循环的总体计划时，我尚待处理的还有拓荒探险时期与移民西迁时期。
 《印第安战争之歌》所写的，是西进的白人与草原诸部落之间为大平原野牛牧场进行的最后一战——为密苏里河与太平洋之间通行权而起的争夺。既然这一时期在我们国家发展的进程中至关重要，我便觉得自己有责任力求准确。我既没有把材料写成小说，也没有把人物弄得滥情。似乎不必把我多年来研究这一题目所依据的全部印刷来源一一开列。那份清单会很长，而且我怀疑，凡与这个时期有关的重要著作——无论是政府报告、正式史著还是私人叙事——是否有一部逃过了我的注意。但仅仅依赖印刷来源并不保险，我还把请教许多亲历其事的耆老当作一份义务，他们本人就是我所要讲述的历史的一部分。其中我尤其受惠于以下诸位：
-华盛顿特区的安森·米尔斯准将，曾在玫瑰苞之战与斯利姆比尤特斯之战中于克鲁克麾下以出众的骁勇作战；新泽西州库克斯顿的爱德华·S·戈弗雷准将，
+华盛顿特区的安森·米尔斯准将，曾在玫瑰蕾之战与斯利姆比尤特斯之战中于克鲁克麾下以出众的骁勇作战；新泽西州库克斯顿的爱德华·S·戈弗雷准将，
 
 ===Original===
 
@@ -104,7 +96,6 @@ Brigadier-General Anson Mills of Washington, D. C., who served with conspicuous 
 Indirectly I have gotten much valuable material out of the Indian consciousness through those who were intimately acquainted with the Sioux, Cheyenne and Arapahoe during the period of the last wars.
 
 ===Chinese===
-
 他曾在小大角河畔雷诺的战事中屡立战功；旧金山的沃尔特·S·舒伊勒准将，曾在克鲁克麾下服役，并在麦肯齐指挥的柳溪冬战中与夏延人作战时建树卓著；密尔沃基的查尔斯·金准将，那位著名的军人小说家，1876年战役中曾是克鲁克麾下的尉官之一；华盛顿特区的亨利·R·莱姆利少校，卡斯特之役后追击印第安人的著名“马肉行军”期间曾任克鲁克的代理副官长，并亲眼目睹疯马之死；洛杉矶的霍默·W·惠勒上校，身为平原人与印第安战士而阅历极丰；北达科他州俾斯麦已故的格兰特·P·马什船长，1876年战役中指挥“远西号”轮船，把雷诺部队的伤员从小大角河口运到亚伯拉罕·林肯堡；内布拉斯加州玛瑙的詹姆斯·H·库克船长，著名的平原人与军队向导，红云酋长及大多数其他苏族领袖的至交；宾夕法尼亚州威尔克斯-巴里的乔治·A·福赛斯太太，比彻岛之役英雄、已故乔治·A·福赛斯准将的遗孀；加利福尼亚州帕洛阿尔托的霍华德·莫顿上尉，曾在共和河里克里支流上与福赛斯并肩作战，至今身上还带着那场了不起的小战斗中夺去他一只眼睛的弹头；洛杉矶的威廉·C·斯莱珀先生，小大角之战中曾在雷诺麾下当列兵；圣路易斯的马克斯·利特曼军士和奥马哈的塞缪尔·吉布森军士，两人都经历过货箱之战；俄克拉何马州奥卡奇的华莱士先生，曾是卡斯特在结束于沃希托之战的冬季战役中的侦察兵之一；约翰·亨顿先生，如今仍住在老拉勒米堡，六十年代他曾在那里任堡中商人；红鹰，一位奥加拉拉苏族，认识疯马并与疯马并肩作过战；还有我的“兄弟之友”卷毛，卡斯特的克劳族侦察兵之一，他只对我说真话——尽管为了吓唬轻信的记者，他吹起牛来嗓门有多大是另一回事。
 我还间接地通过那些在最后一次战争期间与苏族、夏延族和阿拉帕霍族过从甚密的人，从印第安人的意识中获得了许多宝贵的材料。
 
@@ -118,7 +109,6 @@ Since my interest in the period treated is not of recent origin, it is impossibl
 Wherever I have found various versions of particular incidents I have been careful to adopt that one which seemed best supported by the evidence. Perhaps the greatest variation of testimony is to be found in the matter of Custer’s last battle. I may say that I am quite familiar with the controversy; nor should those who may resent my account as that of a Custer partisan accuse me of having never seen the report of the Reno investigation.
 
 ===Chinese===
-
 此外，除上述诸人之外，还有许多白人的宝贵回忆，是洛杉矶的E.A·布里宁斯图尔先生为我提供的；他关于印第安战争的丰富史料收藏花费了他多年的心血，在国内私人收藏中罕有其匹。怀俄明大学的格雷斯·R·赫巴德博士曾与布里宁斯图尔先生合著《博兹曼古道》——一部关于红云战争的权威之作——在该书出版之前，她把重要的原始文献交到我手里，给了我慷慨而及时的帮助。皮尔城的多恩·鲁滨逊先生，南达科他州历史学会书记、整个大平原史事的最高权威之一，更加深了我对他由来已久的亏欠。
 有些印第安演说，我要归功于查尔斯·A·伊斯特曼博士的著作；他本人是苏族人，与本族的许多伟大领袖过从甚密。
 我与奥马哈部族——一个苏语部族——多年亲密相处，那时老一辈尚为数众多，这或许使我对印第安人的心理有了些洞见。
@@ -136,32 +126,24 @@ Branson, Mo.,
 September, 1924.
 
 ===Chinese===
-
 我花了美妙的整整一昼夜研读那份报告，发现它对心理学家是一座富矿。
 在一项刚完成的四年半的工作与即将承担的另一项工作之间，请容我享受一下这样的快意，记下《三友之歌》与《休·格拉斯之歌》在公众间、在中小学和大学里日益增长的成功。迄今的进展，似乎已足以证明我把二十个最好的年头献给这一循环是对的。
 约翰·G·尼哈特
 密苏里州布兰森，
-
 1924年9月。
 
 ### The Song of the Indian Wars / 印第安战争之歌
 
-### The Song of the Indian Wars /
 
-### The Song of the Indian Wars / 
 ===Original===
 
 
 
 ===Chinese===
 
-印第安战争之歌
-
 ## I The Sowing of the Dragon / 一 播撒龙种
 
-## I The Sowing of the Dragon /
 
-## I The Sowing of the Dragon / 
 ===Original===
 
 At last the four year storm of fratricide
@@ -276,7 +258,6 @@ Between the green grass season and the brown.
 A name sufficed to make the camp a town,
 
 ===Chinese===
-
 终于，那场历时四年的手足相残的风暴
 在阿波马托克斯平息了；而千万
 被战争衔住缰口的生灵，像折返的大海，
@@ -295,7 +276,7 @@ A name sufficed to make the camp a town,
 更深的水里饮了太久。远处的田野
 曾神秘地翻涌到多远的地方啊——
 直到牛栏哺育着黄昏的星，
-与打盛的月亮太阳毗邻为伴！
+与打盹的月亮太阳毗邻为伴！
 啊，怎样的狂怒之风曾隆隆咆哮，
 吹过多辽阔的呻吟的谷田——
 肥沃的播种，被一场可怖的雨
@@ -330,7 +311,8 @@ A name sufficed to make the camp a town,
 车轮与蹄子的飘散的烟臭升腾。
 郊狼议论着它，乌鸦
 在孤独的共和河边议论；而野牛
-还在斯莫基希尔和索罗门河上望见它；而在那边的普拉特河上，
+还在斯莫基希尔和索罗门河上望见它；
+而在那边的普拉特河上，
 一万辆篷车在沙质的平地上碾出道道辙痕，
 在青草的季节和枯黄的季节之间。
 一个名字就足以让营地变成城镇，
@@ -450,7 +432,6 @@ And many scalps, to show their ghostly kin
 How well they fought the fight they could not win,
 
 ===Chinese===
-
 一个念头又把它抹掉。在像空气一样宽广、
 近来还同样空旷的空间里，如今雄健的犁铧
 催醒了上帝的处女草场；
@@ -474,8 +455,8 @@ How well they fought the fight they could not win,
 汤河、尼奥布拉拉河，他们所说的一切，
 在普拉特河、阿肯色河、红河上说出的话，
 都被一字一字、载着凶险地传开。
-沿着波波阿吉河和洪堡角他们听见
-铁锤的铿锵和铁轨的锒铰，
+沿着波波阿吉河和大角河他们听见
+铁锤的铿锵和铁轨的铛啷，
 成群的白人在那里变出铁的路，
 正爬过卢普岔流和蓝河。
 在沙漠里游荡的锡马龙河边他们知道，
@@ -505,7 +486,7 @@ How well they fought the fight they could not win,
 骑上风驰的雷霆之马，劫数
 仍会骑着闪电的箭，先至而胜。
 不久，整个部族都得走上魂灵之路，
-像当年走向野野牛围猎那样。
+像当年走向野牛围猎那样。
 那就让他们带着满身创伤——在胸前方——
 带着许多带发头皮，好叫冥间的亲族看看，
 他们把那场赢不了的仗打得多好，
@@ -554,7 +535,6 @@ Stampeding cattle and the fleeing hoofs
 Of wild marauders.
 
 ===Chinese===
-
 去面对那杀不死的东西，战死。
 于是战火扑向普拉特河与斯莫基希尔，
 战争扫荡而下；两岸的河谷都胆寒。
@@ -579,9 +559,7 @@ Of wild marauders.
 
 ## II Red Cloud / 二 红云
 
-## II Red Cloud /
 
-## II Red Cloud / 
 ===Original===
 
 Sullenly a gale
@@ -699,7 +677,6 @@ They give us now, tomorrow come and take.
 Great Spirit also made the rattlesnake
 
 ===Chinese===
-
 阴沉沉地，一阵不落雨的狂风
 沿着博兹曼小道呼啸而上，
 又送来了六月；可这不是别的地区
@@ -708,8 +685,7 @@ Great Spirit also made the rattlesnake
 激情多于爱意，一个严酷的六月
 大步跨过西部，清瘦者的清瘦乳母，
 她那褪色绿衣裳褴褛的碎条
-被风吹得尘土飞扬。
-此刻下午
+被风吹得尘土飞扬。此刻下午
 把目眩的大平原搂进昏睡；
 在普拉特河与拉勒米河汇流的地方，
 赤裸的天空把晃眼的光
@@ -753,8 +729,7 @@ Great Spirit also made the rattlesnake
 又在头顶上支起一顶蓝色的大帐，
 好让人像兄弟一样并肩生活。
 看哪！我们的国土难道不宽广，
-容得下所有的人？”
-也有一些人
+容得下所有的人？”也有一些人
 轻蔑地回答：“他们来可不是这样；
 他们的法力强，心肠坏；
 如今给我们的是我们先人所有的
@@ -871,7 +846,6 @@ And kills it when the moon is in the dark!”
 The Ogalalas roared; and like a spark
 
 ===Chinese===
-
 又在它头顶上支了蓝色的大帐！”
 伟大的白人父亲的言辞就这样起了作用；然而，
 尽管旧怨难忘、新嫌可疑，
@@ -889,7 +863,7 @@ The Ogalalas roared; and like a spark
 和平专员们此刻坐着，
 用软话去诱哄各部落的酋长。
 “他们不过想要一条路，穿过
-玫瑰苞河、汤河与波德河发源的土地，
+玫瑰蕾河、汤河与波德河发源的土地，
 好让沿麦迪逊河寻找黄色铅银的白人
 得以从那里经过。那是最近的道，
 能省去许多天疲惫的跋涉。这不会有害；
@@ -904,7 +878,7 @@ The Ogalalas roared; and like a spark
 谈判的目的终于扫过
 懒散的人群。它扫过之处，
 羽饰的头冠晃动着凑到一起，
-一阵阵啼咕，像大旱的天气里
+一阵阵嘀咕，像大旱的天气里
 一阵小旋风卷过抽穗的玉米。
 某个牛肺一般的奥加拉拉人一声嘲吼，
 砸向布吕莱人中零星几声应和的“嚯”。
@@ -912,7 +886,8 @@ The Ogalalas roared; and like a spark
 暑气里震颤的寂静；
 因为“惧父”已经站起身，
 脸色铁硬，一条笔直的手臂
-缓缓抬起，直指白人，仿佛他正弯着一张弓，
+缓缓抬起，直指白人，
+仿佛他正弯着一张弓，
 箭就要向那边破空而去。
 他这样站着，时光爬行而过，
 每一刻都怀了身孕似的充满期待。
@@ -921,7 +896,8 @@ The Ogalalas roared; and like a spark
 然后：“我告诉你，不行！
 十个冬天之前哈尼对我们说话的时候，
 他把那片地方全给了我们。如今你们说
-白人酋长撒了谎。今天我的心是坏的，
+白人酋长撒了谎。
+今天我的心是坏的，
 因为我太清楚那条分叉的舌头：
 月亮新生时它许下诺言，
 月亮黑掉时它把诺言杀死！”
@@ -1039,7 +1015,6 @@ And some recalled that battle long ago
 Far off beside the upper Arkansaw,
 
 ===Chinese===
-
 迟迟爬行在受了潮的引线上，
 那话头在营地间接连唤起雷鸣，
 夏延人听见了，阿拉帕霍人也听见了。
@@ -1051,15 +1026,17 @@ Far off beside the upper Arkansaw,
 因为更有力气，痒就会轻些吗？绕开吧。
 我的猎场里不要你们！
 你们惊走我的野牛，我的人民却要吃饭。
-家是甜的，对我们，正如对你们，
-再甜也甜不过你们嘴上的话；那边的地就是我们的家。
-整个冬天，廉鹿和野牛在那里的避风谷里游荡，
+家对我们正如对你们一样甜美，
+远比你们的甜言蜜语甜得多；
+那边的地就是我们的家。
+整个冬天，麋鹿和野牛在那里的避风谷里游荡，
 到了春天就长得膘肥。普拉特河上你们要的路，
 我们给了。那就去路上扬尘吧！可你们说过，
 寻那黄色铅银最近的路就在那边。什么样的路
 能把你们那些贪婪的人引到叫他们发疯的东西
 跟前，什么样的路就都够短的！这对你们没有好处。
-我，‘惧父’，说完了。就是这样！（Hetchetu）”
+我，‘惧父’，说完了。
+就是这样！（Hetchetu）”
 “嚯！嚯！嚯！嚯！”战斗的人们一阵咆哮
 扫过人群，又扫回来，
 拍碎在树影斑驳的讲台四周；
@@ -1083,7 +1060,7 @@ Far off beside the upper Arkansaw,
 此刻，在不祥的寂静中间，斑尾
 站了起来，所有人都倾身去听；
 他难道不是一位战士、一位先知，
-事迹的雄武正如下话语的睿智？
+事迹的雄武正如话语的睿智？
 他那眯起的眼睛里有一丝狡黠的谐趣，
 仿佛正越过眼前这一刻，望向远处
 注定之事早已所在的地方；
@@ -1208,7 +1185,6 @@ The cries that once sent Panic up the Platte,
 An eyeless runner panting through the gloom.
 
 ===Chinese===
-
 ——尤特人像一场骤然解冻的春汛
 冲了下来；布吕莱人中了
 埋伏，一面厮杀一面唱着死亡之歌，
@@ -1220,8 +1196,7 @@ An eyeless runner panting through the gloom.
 让死亡不知怎么变得美丽，
 一阵旋风般的欢畅！跃动的火光
 又怎样一阵一阵照出绝望的雪
-落在白人的脸上！
-他们清楚地知道，
+落在白人的脸上！他们清楚地知道，
 跟随他作战的每一个勇士都以一当二，
 他的名字的法力就有这样大。
 谁也没有忘记哈尼头一次来的样子——
@@ -1373,13 +1348,12 @@ Shrill with a sorrow women understand,
 As though the mother-passion of the land
 
 ===Chinese===
-
 因为尽管他们的酋长看见了爬行的劫数
 像一朵啃噬草原边缘的黑云，
 可当年跟随他冲锋的回声
 依旧高飞、高唱在他话语之上。
 此刻的寂静，像亡者的某种音乐
-慨住了一群新生的魂灵，
+震慑住了一群新生的魂灵，
 攫住了沉思的人群。一只孤鸦哑哑。
 一阵风像迷途的鬼魂呜咽着逃开。
 这预言般的肃穆就这样笼着人群，
@@ -1390,8 +1364,7 @@ As though the mother-passion of the land
 仿佛一大群敌人朝那里冲杀；
 因为眼前这个人从不曾给绝望
 一张道貌岸然的脸，也不曾教正当的仇恨
-与邪恶和平相处。
-他高而直地
+与邪恶和平相处。他高而直地
 站着，扫视此刻安静下来的人群；
 然后面向白人专员们，优雅地
 鞠了一躬——一位骑士的姿态，
@@ -1428,7 +1401,6 @@ As though the mother-passion of the land
 远处帐篷中间响起女人们的哭声，
 尖利，带着一种女人懂得的悲伤，
 仿佛这片土地的为母的激情
-终于找着人的嗓音，来认领她的孩子。
 
 ===Original===
 
@@ -1538,7 +1510,7 @@ Electric in the sullen summer drowse,
 The silence deepened, waiting for his word;
 
 ===Chinese===
-
+终于找着人的嗓音，来认领她的孩子。
 专员们扬着眉毛，斯斯文文地笑了，
 像分享一个私下笑话的聪明人。
 终于，布吕莱人迅熊起身说话，
@@ -1548,15 +1520,13 @@ The silence deepened, waiting for his word;
 向人群演说了一阵，那话语是夏延语，
 意思却是白人乞求的回声，
 从许多赏赐在望的紧张期盼上
-弹了回来。
-可就在他们
+弹了回来。可就在他们
 为这个问题扭打不休的当口，一里
 又一里，白人的回答正沿着路爬行——
 两百支骡队压着辕，
 七百名士兵！五月中旬
 看着他们的烟尘从卡尼堡
-缓缓地拖曳而去。
-烟尘随太阳升起，
+缓缓地拖曳而去。烟尘随太阳升起，
 在傍晚来临时落定，向西飘移。
 当低垂的月亮
 像一只摇篮摇着婴儿般的六月，
@@ -1587,8 +1557,7 @@ The silence deepened, waiting for his word;
 对“蛮横事实”作一番应有的折算——
 而争得更加自由自在；那事实
 凭着“它偏偏就是这样”的俗招，
-专会驳倒雄辩家。
-言语与反言语
+专会驳倒雄辩家。言语与反言语
 流来流去之间，半个钟头过去了，
 红云一直凝望，沉思。终于
 人们看见他起身离开沉思的位置，
@@ -1684,7 +1653,6 @@ That favors might, a toothless, ancient squaw
 Lifted a feeble fist at him and screamed.
 
 ===Chinese===
-
 可他只是望着，不说话。人们听见
 河水在石岸上轻轻舐动，
 旗子猎猎，随后忽然响起
@@ -1709,7 +1677,8 @@ Lifted a feeble fist at him and screamed.
 学学奥加拉拉人怎样迎接小偷！
 你，斑尾，就去做那讨饭人的酋长吧——
 我去护我的母亲之地！”他敲了敲
-怀里抱着的步枪。“从今往后我把信靠放在这上头！”
+怀里抱着的步枪。
+“从今往后我把信靠放在这上头！”
 他压低嗓音说；然后指着头顶，
 “大神也会帮我！”
 他一跃
@@ -1731,9 +1700,7 @@ Lifted a feeble fist at him and screamed.
 
 ## III The Council on the Powder / 三 波德河上的议事
 
-## III The Council on the Powder /
 
-## III The Council on the Powder / 
 ===Original===
 
 Serenely now the ghost of summer dreamed
@@ -1846,7 +1813,6 @@ The lodge-smoke rose. The only idler there!
 For all day long the braves applied their hate
 
 ===Chinese===
-
 此刻，夏日的幽魂安详地
 在波德河上做梦。这是沉思的时节，
 夜里星光闪烁在白霜上，
@@ -2010,7 +1976,6 @@ A scarred face stares astonished at the sun.
 The moonset and the sunrise came as one;
 
 ===Chinese===
-
 用在把山茱萸枝条刮得又直又滑，
 好做战箭；咬着多疤箭杆的牙齿，
 把毒液注进杆里，
@@ -2023,7 +1988,7 @@ The moonset and the sunrise came as one;
 被新猎的肉压得吱呀作响；一只只塞满
 板油、果子和肉的膀胱正堆叠起来，
 留给风雪磨快的饥饿。
-新鲜的皮袍正在秋光里鞭制，
+新鲜的皮袍正在秋光里鞣制，
 给将在严寒中露营无火的战士们。
 孩子们中间，模仿的战斗
 闹哄哄地滚动，玩得煞有介事。
@@ -2033,14 +1998,15 @@ The moonset and the sunrise came as one;
 不为任何敌人的恐惧所催迫，
 正在莫罗河边制作过冬的肉食，
 征召他们束紧腰带的号令到来的那一天。
-“无弓”部游荡在贝尔富什汇入
+桑萨克部游荡在贝尔富什汇入
 大夏延河的地方，葡萄正好、李子将熟时
-抽过了递来的烟斗。在尼奥布拉拉草甸间、
+抽过了递来的烟斗。
+在尼奥布拉拉草甸间、
 沿白河而上，那些鄙夷拉勒米谈判的
 零散的布吕莱部落也听到了。
 黑山之间，烟斗与话语辗转，
-寻到了正在宰猎的明尼孔朱人，
-那里的廉鹿和鹿又多又驯，
+寻到了正在宰猎的米尼康朱人，
+那里的麋鹿和鹿又多又驯，
 清澈的溪水从峡谷底轰鸣而出。
 再往西，在夏延河双源的地方，
 打猎的奥加拉拉人也侧耳听了。
@@ -2177,7 +2143,6 @@ To all four winds, he supplicated them
 That they should blow good fortune. Then he smoked;
 
 ===Chinese===
-
 可不等破晓把霜色的昏暗
 抬高一线，帐篷的尖顶便开始
 抽芽，一座仙灵的幼树林
@@ -2185,7 +2150,7 @@ That they should blow good fortune. Then he smoked;
 突然绽出红色、紫红与金黄。
 还弓着身子、记着砭骨的夜，
 狗群在敞开的门帘边逡巡嗅探，
-妇人们把生肉的大块捾在膝上切割，
+妇人们把大块生肉搁在膝上切割，
 好喂饱议事盛宴的锅。
 在东方升起的寂静里，
 传令人此刻喊了起来——都是年老睿智的人，
@@ -2206,8 +2171,7 @@ That they should blow good fortune. Then he smoked;
 或是，在同样雄辩的沉默里，
 另一个沾着嫌疑的名字
 走过人群，像一阵风
-吹过无人的荒野。
-太阳升起
+吹过无人的荒野。太阳升起
 一矛之高。嘈杂低成了
 屏息的嗡嗡；因为，自觉于名声，
 又穿着华丽的仪典盛装，
@@ -2220,8 +2184,7 @@ That they should blow good fortune. Then he smoked;
 要人们走进来，围成一面朝东
 敞开的缺口环阵，免得光明
 找不到入口，盲者的引路人
-也跟着看不清。
-人们怀着敬畏
+也跟着看不清。人们怀着敬畏
 挤在棚子四周，看
 父老们坐下，万籁俱寂。
 此刻红云拿起神圣的烟斗，往
@@ -2345,7 +2308,6 @@ And take his little too. Dakotas, think!
 Shall all the white man’s trinkets and his drink,
 
 ===Chinese===
-
 随后所有的父老跟着他
 祈请那些挫败人类欲望的众玄奥。
 几个妇人搬来冒汽的锅，
@@ -2516,7 +2478,6 @@ The White Man﻿—what you know and what men tell
 About his might. His never weary mind
 
 ===Chinese===
-
 ——那把心智压倒、淹没的东西，
 会比我们的家园和猎场更好，
 比我们先人言语里引领的智慧更好吗？
@@ -2568,13 +2529,13 @@ About his might. His never weary mind
 一切事物怎样开端、生长、终结，
 好让别的事物也有它们的时节、生长。
 为了不死，我们自己又毁灭过
-多少群鹿、廉鹿和野牛！
+多少群鹿、麋鹿和野牛！
 此刻你们听见身边的枯叶叹息；
 自它们发绿以来，才过了几个月亮！
 我们也一样在这场拼命的开端里，
 这场不甘的求存里。好好想想
 白人——想想你们所知的、人所说的
-他的强大。他那永不疲倦的心智”
+他的强大。他那永不疲倦的心智
 
 ===Original===
 
@@ -2691,7 +2652,6 @@ His loaded rifle over to the Crow,
 Retreat a space, then wheel to charge anew.
 
 ===Chinese===
-
 和忙碌的双手为他的族类变出魔法。
 他所爱的那些东西，我们看得不值什么；
 可是看哪！他横扫大地，
@@ -2858,7 +2818,6 @@ Said Sitting Bull, his voice now low and tense;
 “What better time, my friends, for going hence
 
 ===Chinese===
-
 他只用一条马鞭就算了功，
 腿上带回来一颗子弹。
 谁要笑这故事是撒谎，
@@ -2890,7 +2849,7 @@ Said Sitting Bull, his voice now low and tense;
 初见他们时还弱小，如今长得高大
 而骄横。他们劳作不知疲倦，
 这些狂人认为耕种土地是善事，
-对无休止攞取的热爱标志着他们的愚顽。
+对无休止攫取的热爱标志着他们的愚顽。
 看哪，他们给穷人立下重重规矩，
 却放富人们自由！他们甚至偷
 穷人的那一点点去肥富人的家！
@@ -2909,7 +2868,7 @@ Said Sitting Bull, his voice now low and tense;
 他停了停；随后俯身向着母亲之地，
 刮起一撮尘土，高高抛起。
 衬着空洞的、永恒的天空，
-众人看着它飘散，籁籁落回地面，
+众人看着它飘散，簌簌落回地面，
 一片彻底的寂静。“人也是这样，”
 坐牛说，嗓音低沉而紧绷；
 “什么样的时辰更好，我的朋友们，好就此离开尘世——
@@ -2949,7 +2908,6 @@ With roaring fires, and frenzied shadows there
 That leaped and sang as wolves do, yet were men.
 
 ===Chinese===
-
 ——若不是此刻我们有这么多敌人可杀？”
 他说完了。人们仿佛还听见他在说话，
 仍侧耳听着；因为他有一种法子，
@@ -2962,7 +2920,7 @@ That leaped and sang as wolves do, yet were men.
 随后狂怒攫住人群，
 叫它带着杀戮的欲望嚎叫起来。
 那一天再没有人听议事人说话；
-月色琳璃的山顶上，整夜
+月色皎洁的山顶上，整夜
 狼群应和着战歌，
 望见它们谷中的猎场烧起
 咆哮的火，火里癫狂的影子
@@ -2970,9 +2928,7 @@ That leaped and sang as wolves do, yet were men.
 
 ## IV Fort Phil Kearney / 四 菲尔·卡尼堡
 
-## IV Fort Phil Kearney /
 
-## IV Fort Phil Kearney / 
 ===Original===
 
 Long since the column, pushing north again
@@ -3081,7 +3037,6 @@ Till morning. Cottonwoods and evergreens
 Made music out of what the silence means
 
 ===Chinese===
-
 许久以前，随卡林顿再度北上的
 纵队已经离开拉勒米
 那座小小的哨站；他们不知道，
@@ -3106,7 +3061,7 @@ Made music out of what the silence means
 看见长长的队列甩上鼠尾草溪的谷地；
 借远处的耳朵听见骡夫的鞭子
 噼啪炸响的那一天——沙土的路正陡峭荒凉。
-玫瑰苞河看见他们渡过闪电溪，
+玫瑰蕾河看见他们渡过闪电溪，
 从那里向南，一座锥峰压着一座锥峰地晕眩高耸，
 直到最后一座独自灿烂地闪光，
 他们望见了拉勒米峰。当他们
@@ -3247,15 +3202,13 @@ Until a great fort brazened out the sun.
 And while that builded insolence was done,
 
 ===Chinese===
-
 ——在那无始无终的荒寂里。而在一切之上，
 大角山脉拔起，白色的塔群晕眩地立在
 一堵漂移的、无瑕的白墙上。
 阿布萨罗卡，克劳人的国度，
 一片人们完全值得为之战斗的土地！
-他们在这里扎营，
-人欢畜跃。役骡咀嚼着
-廉鹿的牧草，打着滚，餍足
+他们在这里扎营，人欢畜跃。役骡咀嚼着
+麋鹿的牧草，打着滚，餍足
 它对绿色的欲望。像一道命运之声，
 预言着无情的岁月，它刺耳的嘶叫
 带着哀伤的号角和惊惶的喇叭
@@ -3416,13 +3369,11 @@ Of playing tag with Terror in the nights
 To hide by day. If peace was anywhere,
 
 ===Chinese===
-
 远方的草原看见那面吹嘘的旗帜
 在堡上抛卷，像一条嘶嘶响的蝰蛇之舌，
 威胁着一切古老的善。
 林中的工匠们早已屡屡
-感到暗藏敌人的存在。
-割草人在干草地里
+感到暗藏敌人的存在。割草人在干草地里
 嗡嗡的作业常常被一声枪响、
 一阵箭啸打断；常常，沿着伐木的路
 骂骂咧咧、鞭子乱挥地往回赶，
@@ -3588,12 +3539,11 @@ On cotton! Empty ponies bolt away
 To turn and stare high-headed on the fray
 
 ===Chinese===
-
 它最眷顾的，倒是派尼河对岸、
 领航山下面那片不断长大的墓园。
 十二月不祥地静着开场，
-漫长的夜磨快了利齿，
-正午也几乎磨不利它的钝。
+正午也几乎钝不了那尖锐的獠牙，
+漫长的夜如今又把它磨得更利。
 钉了掌的马蹄敲响
 冻硬的草地。绷紧的呜咽
 和蜂锯咬进松木的骤然尖啸，
@@ -3605,7 +3555,7 @@ To turn and stare high-headed on the fray
 被狼嚎似的呼唤惊得彻底醒来，
 那声音来自近得难受的暗处；
 而在水晶般的半球天穹上，
-怪异的嚥叫此起彼伏又归于
+怪异的嚎叫此起彼伏又归于
 可怕的寂静。每一个晴天，
 四面八方都有镜子在闪光。
 于是人们抓着疑心的阴暗面，
@@ -3763,7 +3713,6 @@ With neither snow nor foe; and all the while
 The log-trains kept the road to Piney Isle.
 
 ===Chinese===
-
 闷声打着响鼻，怪人干的这些事。
 可听啊，终于有一阵声音冲破了
 这死一样的寂静！好哇，
@@ -3778,7 +3727,7 @@ The log-trains kept the road to Piney Isle.
 骑兵队冲上来了。他们转身，逃窜，
 在那群小猎犬面前——像一群耗子！
 吼啊，吼啊，你们走运的伐木工——挥舞帽子，
-谢谢上校保住了你们的头发！
+谢谢上尉保住了你们的头发！
 看他们往北边那里散开，
 散成乌有！夹马，夹马，
 你们这帮玩命的！赶在佩诺河
@@ -3787,10 +3736,12 @@ The log-trains kept the road to Piney Isle.
 他们到底是从哪儿冒出来的？看！天哪！
 前面的断崖往外喷小马，四面八方
 草地里都冒出战士！我的老天！
-新兵蛋子们吓瘫了！回头，你们这群蠢货，
-你们这群懦夫！难道看不出上校的招数——
+新兵蛋子们吓瘫了！
+回头，你们这群蠢货，
+你们这群懦夫！难道看不出上尉的招数——
 拿一小撮人迎战他们？丢人！丢人！
-他们要把他抹掉了——回头呀——当年在南边
+他们要把他抹掉了——
+回头呀——当年在南边
 我们打南军可不是这么打的，多少天哪！
 这些娘养的娃娃一个个骑着马，
 倒像保住皮囊要紧！
@@ -3934,14 +3885,14 @@ Past Lodge Trail Ridge.”
 A moment’s silence fell;
 
 ===Chinese===
-
 用不了多久，需要的木料都将运齐，
 工程就完了。那时屋顶墙身严丝合缝，
 人还有什么可怕的？有些人已开始把
 先前那种恐惧的心绪当作愚蠢的梦，
 心肠软和下来，想着节日快到了，
 有工夫欢笑，家家炉膛里
-烧起快活的旺火，没什么要紧事可做。
+烧起快活的旺火，
+没什么要紧事可做。
 至于传说中苏人的厉害，
 谁不信那是添了油加了醋？
 再说，他们也不敢站着对阵，
@@ -3950,7 +3901,8 @@ A moment’s silence fell;
 太谨慎了。瞧费特曼和布朗，
 人家放话，八十个人就能把整个苏族
 踏平；说不定还真行，真是的！
-两个都是斗士——天不怕地不怕——
+两个都是斗士——
+天不怕地不怕——
 一对饿了想吃鹪鹩的鹰！
 再说不久前佩诺谷里那一窝
 差点被宰光的老母鸡，要不是上校，
@@ -4105,8 +4057,8 @@ Outside for age-long minutes after that.
 At length a logger, spurring up the flat,
 
 ===Chinese===
-
-后来，多少人会在那一时刻上久久停留——彼时无人在意——
+后来，多少人会在那一时刻上久久停留—
+—彼时无人在意——
 鬼魅似的马，鬼魅似的人，
 脸色惨白的妻子们，孩子们张大的眼睛
 因惊奇和不祥的揣测而睁圆，
@@ -4115,7 +4067,8 @@ At length a logger, spurring up the flat,
 空气里惨金色的宜人；
 还有费特曼，一个幽灵，在堡门
 大张的时候，大步走在上校身前。
-像闪电画在夜幕上的一幅画，那段记忆会一次次闪亮，
+像闪电画在夜幕上的一幅画，
+那段记忆会一次次闪亮，
 更亮，因为随后黑暗劈头盖下。
 那一刻嘶叫的不过是大门的铰链，
 而急切的命运三女神正清点
@@ -4174,7 +4127,6 @@ The train was moving on to Piney Isle.
 He had no news of Fetterman.
 
 ===Chinese===
-
 带来几句没把握的好消息。
 印第安人已朝佩诺方向消失；
 车队正继续开往派尼岛。
@@ -4182,9 +4134,7 @@ He had no news of Fetterman.
 
 ## V Rubbed Out / 五 被抹掉
 
-## V Rubbed Out /
 
-## V Rubbed Out / 
 ===Original===
 
 Meanwhile
@@ -4294,7 +4244,6 @@ As of a blanket being ripped in two
 And many people shouting underground.
 
 ===Chinese===
-
 与此同时，
 在博兹曼大道沿着柴道岭荒凉的
 北坡伸向佩诺溪的地方，
@@ -4316,8 +4265,7 @@ And many people shouting underground.
 步行的、骑马的，老兵和妇人，
 初上战场的小伙子，卑者与俊杰——
 一条千足的、同心的仇恨，
-直扑向堡的方向。
-此刻他们吟唱的战歌
+直扑向堡的方向。此刻他们吟唱的战歌
 使群山惊惶。此刻他们又怀着冤苦默然
 大步走着，蹄声脚步声沉郁地嗡鸣，
 穿过那些往日生活甜美的谷地，
@@ -4462,7 +4410,6 @@ The infantry had crossed the Ridge’s brow.
 It joined the troop a little way below;
 
 ===Chinese===
-
 谷中的草应声泛起涟漪，
 仿佛刮过了一阵急风。
 远处一支号角迎着洪荒歌唱，
@@ -4496,13 +4443,15 @@ It joined the troop a little way below;
 衬着正午蓝色的倦意显得巨大，
 沿岭脊来回疾驰，
 马颈下探身射击的，
-是夏延人大鼻子，他独拒咆哮的追兵；
+是夏延人大鼻子，
+他独拒咆哮的追兵；
 咆哮的枪弹也没能挨着他，
 人们说，他的法力就有这样大。
 此刻白日高高的蓝色墙壁
 沿着岭脊喷出骑兵；随后，
 一桩让人们的口舌和耳朵
-惊愕不已的奇迹，震住了高地上潜伏的观者。
+惊愕不已的奇迹，
+震住了高地上潜伏的观者。
 那匹黑马的骑手像一阵挟着雷霆的夜风，
 怒扫过一片凌乱的白杨林，
 径直冲进骑兵群的正中。
@@ -4632,7 +4581,6 @@ Gave battle like a badger in a hole;
 Nor could the ponies charge the narrow knoll,
 
 ===Chinese===
-
 随后他们合在一处，小心而缓慢地
 走下那条可恨的大路。他们走来时，
 寂静铺在岭脊、山坡和谷地上，
@@ -4775,7 +4723,6 @@ The blizzard broke at dusk. All night it roared
 Round Fort Phil Kearney mourning for the slain.
 
 ===Chinese===
-
 因为两面山坡都陡，沟壑纵横。
 谨慎的弓手仍一步步往上爬，
 而那些骑兵仍震慑着战场。
@@ -4788,8 +4735,7 @@ Round Fort Phil Kearney mourning for the slain.
 士兵们开始放走战马，
 向岭上退去，一群绝望的人。
 战斗的间歇稀薄了他们头顶的
-箭云；因为骑手们知道
-这些士兵横竖是死，
+箭云；因为骑手们知道这些士兵横竖是死，
 便转去围捕那些跑散的马。
 与此同时，溃散的骑兵们
 在绝望的迷乱里手脚并用地爬上陡坡。
@@ -4799,15 +4745,14 @@ Round Fort Phil Kearney mourning for the slain.
 又一次开始从两侧涌上陡坡，
 战士们呼唤同伴，同伴应答：
 *预备好！——我们预备好了，兄弟们！*
-随后
-山坡上轰响着人的浪涛，
+随后山坡上轰响着人的浪涛，
 层层叠叠扑向巨石。结束了。
 某个骑兵的猎狼犬，哀悼着它的主人，
 朝堡的方向奔去，不时停下，
 把它急切的疑问哭向
 那喷吐刺骨寒霜的敌意的天空。
 有人说：“让那条狗
-给死人捎信去，叫那边的白人发抖。”
+把死讯捎去，叫那边的白人发抖。”
 “不，让他们知道我们连
 他们的狗也不放过！”另一个说。
 一支箭尖啸着中了目标。
@@ -4825,9 +4770,7 @@ Round Fort Phil Kearney mourning for the slain.
 
 ## VI The Wagon Boxes / 六 货车箱
 
-## VI The Wagon Boxes /
 
-## VI The Wagon Boxes / 
 ===Original===
 
 Besieging January made the plain
@@ -4941,7 +4884,6 @@ Guarded the deer and elk and buffalo
 That roamed the foothills where the grass was good.
 
 ===Chinese===
-
 围城的一月把平原变成
 一座广大的白色营盘，给监视着
 堡垒的敌军增兵。疯狂的雪的骑兵
@@ -4954,7 +4896,6 @@ That roamed the foothills where the grass was good.
 以为卫兵正在墙上厮杀，
 而野性的部落像瀑布一样
 轰然漫过头顶，涌向失守的人。
-
 其实是霜里爆裂的木头、
 哀号的狼。黎明也不带来欢欣。
 插满蜡烛，像灵台上的一具尸首，
@@ -4965,30 +4906,26 @@ That roamed the foothills where the grass was good.
 远隔半个大陆、毫发无损，
 在当天更要紧的事务中间，
 把死者们的萨迦编辑了一过。
-
 去比一比条约吧，那里清清楚楚
 写着并无战争！全都正式签署、钤印！
 毫无疑问，证据表明
 需要一纸官方的申斥。
-
 于是严厉的命令嗒嗒地传过大地，
 从华盛顿到拉勒米。也许
 没有暴风雪扫过整洁的官方地图，
 冻僵那描图的手指。不管怎样，
 四个连的骑兵和步兵必须
 把耻辱的消息带进菲尔·卡尼堡。
-
 他们穿过两百英里冰冻的地狱走来——
 冻伤的、饿狼似的——带着那铁铸的字：
 卡林顿蒙羞，调任
-里诺堡。他动身的那天早晨，
+雷诺哨站。他动身的那天早晨，
 太阳像帐篷里的一个病人，
 缩在两堆微弱的火间打着寒战。
 人们远远听见他碾磨似的车轮
 在非官方的雪地里像横笛般尖啸，
 他挣扎的三驾骡队把悲怆
 吼过青冷的荒原；他走了。
-
 苦咒不解冻地继续，
 狂怒到二月。一天又一天，
 人们望不透旋转的雪雾，
@@ -4997,14 +4934,12 @@ That roamed the foothills where the grass was good.
 夜晚像冻结的气泡，
 苍白的彩虹在极地般的高空蹦跳，
 叶子的沙沙声嘲弄着荒寂。
-
 人们吃陈腐的咸肉吃出了病，
 因为部队打猎充饥至多难得手；
 而安静的日子显出荒野
 处处有火光警醒，敌人那样死死
 守卫着山麓草好地带里
 游荡的鹿、麋和野牛。
-
 ===Original===
 
 A battle often bought a load of wood;
@@ -5118,65 +5053,57 @@ Unbroken colts, the scandals of their camps,
 And big-eyed dreamers never tried by strife,
 
 ===Chinese===
-
 常常要打一仗才换回一车柴；
 箭扫过开敞的水门，
 射自灌木丛生的派尼河边
 狡诈的弓手埋伏之处。三月过去了，
 自始至终是一头狮子，或蹲伏或狂怒；
 然后就到四月——在历书上。
-
 没有少女背着南风
 迈着番红花的脚步跑上博兹曼小道。
 一个无爱的泼妇用无常怒气的扫帚
 打扫她阴郁的窝，尖声咒骂。
-
 人们苦念家乡：夜鹰此刻
 正在月光的静寂里绣花。
 那里，一片雾似的绿正从洼地
 向裸露的山林漫游；
 山茱萸的花在跟山楂花争艳；
 紫荆把枝条烧成一蓬篝火。
-
 而那里，也许有个半睡的人
 在午夜听见友好的雷声炸响，
 孕育紫罗兰的骤雨抽打
 灼亮的窗格；也许还有人听见
 一只反舌鸟突然的欢歌
 在漆黑的风间歇里向闪电挑战。
-
 这里，阴沉的日子把冬天的牙齿磨钝。
 雪堆慢慢地枯萎。某个午后
 冲沟沙哑地轰鸣，日落
 一褪尽就住了声。白头银莲花顶破
 松软的草皮，裹着毛茸茸的斗篷、
 戴着轻灵的小帽傲对寒气。
-
 领航山下那座长长的坟，
 八十人躺着的地方，像一道解开的伤口。
 三角叶杨，汁液迟钝地醒来，
 怀着游移的信心准备入春。
 五月沿着派尼河潜行，像个窃贼。
-
 然而，另一个太阳此刻在狂野的心里
 造出了夏天，那些心如田地、
 交给了胜利之犁的心。就这样，奇迹般地
 以杀戮为肥、以死者慷慨下种，
 多田的庄稼长成了一片。
 而红云就是那夏天，就是那太阳。
-
 在多少营地里，用三种伟大的部落语言，
 那有魔力的名字是战士们
 肺中的雷。迅疾的、启示录般的光，
 它带着炫目的幻象
-击中红种人黑夜的天顶。堡垒在烟里消融，
+击中红种人黑夜的天顶。
+堡垒在烟里消融，
 可恨的大道被掀起、飘散、崩断，
 化成一撮尘土；白人成了一段传说；
 绿色、洁净的草原，山峦和溪谷，
 轰响着养肥的野牛；美好的旧时光
 在清晨一场不可阻挡的
 烈焰里冲了回来！
-
 在那个一切梦想都真实、
 奇迹司空见惯的季节，
 做青年真好！将尽的五月
@@ -5184,7 +5111,6 @@ And big-eyed dreamers never tried by strife,
 投奔红云。虔诚的儿子和放荡的浪子，
 未驯的小马驹、营地里招摇的丑闻，
 还有从未被忧患磨砺的大眼梦想家，
-
 ===Original===
 
 One-hearted with the same wild surge of life,
@@ -5296,7 +5222,6 @@ Expectant. Peaks on shadow-seas adrift,
 Went voyaging where lonely wraiths of cloud
 
 ===Chinese===
-
 同一条生命的野浪把他们连成一心，
 一路欢唱着死亡而来。
 超然于名声的孤寂之中，
@@ -5316,9 +5241,7 @@ Went voyaging where lonely wraiths of cloud
 有雷霆之力而气永不竭，
 配得上驮着英雄们去赴死，
 在那正临近的伟大一日。
-
-与此同时，
-派尼岛的荒寂又一次
+与此同时，派尼岛的荒寂又一次
 被骡子和人的喧闹惊起。
 长刀们的货车又在那里哐当作响；
 斧子咬进、铿鸣，锯子哀叫着啃噬；
@@ -5342,7 +5265,6 @@ Went voyaging where lonely wraiths of cloud
 护卫伐木队的士兵，在四周扎下了帐篷。
 而这一切只像一声微弱的音响，
 湮没在白昼金色的号角里。
-
 隔着派尼河汊一英里远，
 松林中隐着无人看见的工营；
 装满冬柴的脱篷货车
@@ -5355,9 +5277,7 @@ Went voyaging where lonely wraiths of cloud
 白日烧低成无月的薄暮。
 蹲踞的丘峦似乎挺起身来，
 期待着。群峰漂在影海之上，
-航行到孤独的云魂出没
-星空静谧的地方。
-
+航行到孤独的云魂出没之处，
 ===Original===
 
 Haunted the starry hushes. Bugs grew loud
@@ -5469,8 +5389,7 @@ Short breath sufficed to tell the tale of ill
 He brought﻿—the whole crew making off in stealth
 
 ===Chinese===
-
-虫子在草丛里越叫越响；
+盘桓在星空静谧的深处。虫子在草丛里越叫越响；
 愤世的鸮鸟尖声发笑；
 人们睡了。但狼整夜不作声，
 知道外头的黑暗里有守望的人。
@@ -5478,10 +5397,8 @@ He brought﻿—the whole crew making off in stealth
 冲着似乎毫无动静的地方低吼。
 而那些侧耳等着战吼的人，只听见
 虫子的尖鸣、鸮鸟的讪笑、
-伏在枪上睡熟的人们
-深沉而不和谐的鼾声、
+伏在枪上睡熟的人们深沉而不和谐的鼾声、
 干草里喷着响鼻的骡子。
-
 终于，泛白的峰顶望见了白昼。
 一个睡眼惺忪的鼓手把清晨的消息
 敲播开去。骡子们开始
@@ -5499,17 +5416,14 @@ He brought﻿—the whole crew making off in stealth
 当日出黄色的洪流击中
 这座小小的草原营地，它正落在
 一些吃得仿佛再没有下一顿的人身上。
-有些人吃不下，因为震怒之日已经升起。
-
+有些人确实再也吃不上了，因为震怒之日已经升起。
 然而，若不是一群盘旋的乌鸦，
 这晒着太阳的世界仿佛空无一人。
-
 此刻太阳
 已升起两个小时。那边的派尼河对岸
 斧子已经开工。困倦的洼地
 伴着锯子迟滞的回声打鼾。
 这日子无风，慵懒温顺得发晕。
-
 恰在这时，小溪边的哨兵
 被有节奏的呼喊和
 擂鼓般的蹄声从瞌睡里震醒。衬着西天，
@@ -5530,7 +5444,6 @@ He brought﻿—the whole crew making off in stealth
 去看伐木营为什么这样安静。
 一口气就够他讲完他带回的
 凶讯——全队人正偷偷溜走
-
 ===Original===
 
 And going to the mountains for their health,
@@ -5641,7 +5554,6 @@ So at last
 They reached the camp where, silent and aghast,
 
 ===Chinese===
-
 说是进山去养病——
 骡子全炸了群！
 局面看来不妙。
@@ -5655,7 +5567,6 @@ They reached the camp where, silent and aghast,
 没有召回的信号！可那边所有的人
 都跑来跑去，不时望向
 北面山丘截断平原之处。
-
 一个哨兵指过去，喊：“看那边！
 天哪！那边准有好几千人！”
 黑压压地衬在炫目的天光里，
@@ -5666,7 +5577,6 @@ They reached the camp where, silent and aghast,
 像一大群为蜜发狂的蜂，
 他们漫下坡地；黑色的后队仍在
 给蠕动的山脊层层加码。谁能挡路？
-
 在白昼的全景里显得渺小，
 营地不过是平原上的一个斑点。
 那三个人想起倒在渡口边的
@@ -5688,7 +5598,6 @@ They reached the camp where, silent and aghast,
 死亡的网织得更密；因为灌木和断崖间，
 派尼河仍像一条怀胎的水蛇，
 吐出一窝窝毒种。
-
 就这样逃上坡地，
 哨兵们为一个苦涩的希望而战：
 同自己的伙伴死在一处。而有一个人
@@ -5699,11 +5608,8 @@ They reached the camp where, silent and aghast,
 光背的小马，拖着挂在侧面的战士，
 踢蹬着这不习惯的重量，
 都称许他的枪法。仇恨织成的网
-松了，甩向南面。
-
-终于
-他们到了营地，那里人们
-
+松了，甩向南面。终于
+他们到了营地，那里人们沉默而惊骇，
 ===Original===
 
 The men stood round and stared with haunted eyes.
@@ -5813,7 +5719,6 @@ And arrows pelting like a burst of hail,
 The living tempest broke. There was no plain;
 
 ===Chinese===
-
 人们围站着，瞪着中了邪似的眼睛。
 据说人死之前会看见许多东西。
 这些人不正在死吗？哦那八十一个人，
@@ -5829,7 +5734,6 @@ The living tempest broke. There was no plain;
 北面那大片移动的人马发出的
 低沉喧响起了又落、落了又起，
 更像催眠的音乐，不像醒着的噪音。
-
 这时鲍威尔上尉说话了：“准备，小伙子们；
 各就各位；看清他们的眼睛再往死里打。”
 有些人蹲到车厢后面，仍旧发怔，
@@ -5845,7 +5749,6 @@ The living tempest broke. There was no plain;
 康登呢，心里想着死以外的
 别的事，同一桶豆子搏斗。
 还有人谋划着用更冷酷的办法脱身。
-
 老罗伯逊，脸上什么也看不出来，
 解开一只靴子，把皮靴带
 结成活套，一头够到扳机和脚趾。
@@ -5855,7 +5758,6 @@ The living tempest broke. There was no plain;
 哈格蒂和吉布森照办不误，
 还有许多别的人。末日来临时，
 他们至少不会被拷打了。
-
 这时，像下摆磨损的冰雹云
 把破烂的触须抛向无风的虚空，
 逼近的大队在先锋处散开，
@@ -5872,7 +5774,6 @@ The living tempest broke. There was no plain;
 像狂风袭来一样的死亡之歌、
 像冰雹骤降一样密集的箭，
 活的风暴炸开了。平原不见了；
-
 ===Original===
 
 Just headgear bobbing in a toss of mane,
@@ -5979,18 +5880,17 @@ To wriggling swaths. And still the mad Sioux fought
 To break this magic that the white men wrought﻿—
 
 ===Chinese===
-
 只剩下浮沉的鬃毛里颠动的帽缨，
 和马、马、马在底下翻腾。
 没腹于尘土和千足的雷霆，
 那晕眩的恐怖围着全世界
 唯一静止的一点打旋——
-飓风寂静的风眼。随后那一点也响了起来！
+飓风寂静的风眼。
+随后那一点也响了起来！
 货车箱怒吼，喷涌的硝烟
 把那座单薄的堡垒罩成黄昏；
 被击碎的木片横飞，
 纵横的箭在浮动的烟霭里穿扎。
-
 再不像不久前的滑膛枪时代，
 敌人可以硬挨两排枪弹，
 扑向装弹间隙里束手的士兵。
@@ -6002,7 +5902,6 @@ To break this magic that the white men wrought﻿—
 却不作声，在血染的草皮上翻滚——
 人压着人，马压着人！
 他们溃散了。还会再来吗？
-
 喑哑的冰雹就是这样骤然收场，
 留下错愕的寂静，滴水的檐口
 为着还没来的大祸数着秒。
@@ -6014,7 +5913,6 @@ To break this magic that the white men wrought﻿—
 “有人挂彩没有？”没人回答。
 众人被自己的作为震住，眼窝深陷，
 全都望着、等着事情的结局。
-
 随后，恰像逃逸的雹云
 被一阵邪门的狂风兜转，
 顺着它自己蹂躏过的路
@@ -6024,7 +5922,6 @@ To break this magic that the white men wrought﻿—
 怕白人弄出的那种坏巫术，
 尖叫着放平耳朵炸开。胆大的逼得那样近，
 短棍和长矛都掷向了车阵。
-
 他们又溃散，
 好再来。此刻穿透硝烟，
 像战斗雷鸣中的道道闪电，
@@ -6037,7 +5934,6 @@ To break this magic that the white men wrought﻿—
 挥割。绚丽的人之花成片
 倒伏扭滚。而疯狂的苏族仍在攻打，
 要破掉白人施展的这妖法——
-
 ===Original===
 
 Heroic flesh at grapple with a god.
@@ -6147,18 +6043,19 @@ Sprang up and waved his rifle and essayed
 Homeric speech according to his lights.
 
 ===Chinese===
-
 英雄的血肉在与一位神角力。
 随后正午灼照着血染的草皮；
 溃云般的骑队顺着平原
 疾掠而去；成百的人驮着
-死者和伤者，在慌乱的大溃退中掉队。
+死者和伤者，
+在慌乱的大溃退中掉队。
 四周的山脊又嗡嗡响了起来，
 苏族的妻子和母亲在那里哭嚎。
 有个士兵悄声讨一口嚼烟，
 仿佛怕惊醒可怖的沉睡者。
 年轻的汤米·多伊尔，血糊了双眼，
-朝着正午的方向张望，咬合的下巴松垂了。
+朝着正午的方向张望，
+咬合的下巴松垂了。
 汉克·哈格蒂再不需要一根绳套
 去连结扳机和脚趾了。
 詹尼斯再也听不见军号吹响，
@@ -6166,7 +6063,6 @@ Homeric speech according to his lights.
 人们低声传递着可怕的闲话——
 仿佛注定的血肉正在披上鬼魂。
 一阵声音起来了，像大军在移动。
-
 它似乎发自西边一道深深的冲沟。
 那边看不见一个敌人。
 闷热寂静里生出的一阵怪风，
@@ -6183,7 +6079,6 @@ Homeric speech according to his lights.
 坡地上又一次铺开晕眩的冲锋马潮。
 他们在那烟巢里的蜇刺者面前溃散，
 逃回小溪对岸，在那里等候。
-
 等什么？
 那声音到处都是——
 像水在堰口焦躁的哗响。
@@ -6205,7 +6100,6 @@ Homeric speech according to his lights.
 预见了末日，又怕自己害怕，
 一跃而起，挥着步枪，按他自己的
 见识，尝试了一篇荷马式的演说。
-
 ===Original===
 
 “Come on!” he yelled, “ye dairty blatherskites,
@@ -6315,7 +6209,6 @@ About Jenness and Haggirty and Doyle.
 Wounds ached and smarted. Shaken films of oil
 
 ===Chinese===
-
 “来啊！”他吼道，“你们这些脏嘴的废物，
 穷嚷嚷的蠢货！爷们能把你们全舔趴下，
 你们这些下三滥的黑货！”箭雨
@@ -6324,7 +6217,6 @@ Wounds ached and smarted. Shaken films of oil
 “趴下，吉姆！”人们喊。“趴下！”可吉姆
 把他对死神——那个恶棍——的看法
 一口气骂了个痛快。
-
 斯普林菲尔德又连声炸响；
 重型子弹耙过、砸烂
 坚实的正面，钻透推挤的人群，
@@ -6344,7 +6236,6 @@ Wounds ached and smarted. Shaken films of oil
 明天死了，昨天也不算数。
 梦游者在雾茫茫的乌有之乡
 同影子作战。
-
 从太初起就这样，直到这个梦
 吹破它薄薄的世界的皂泡，
 永远这样。随后，
@@ -6354,14 +6245,26 @@ Wounds ached and smarted. Shaken films of oil
 赶下平原，一直追到最后一个人
 消失。寂静骇人；烟散之后，
 人们面面相觑，震惊于
-自己还活着。
-一点钟了！
+自己还活着。一点钟了！
 有人说起水。这词儿像淘气鬼
 沿着椭圆车阵传了一圈，嘲弄着听见的人。
 千疮百孔的水桶从每一块桶板渗血；
 而烈日焖煮的咖啡壶里
 倒出的东西湿都湿不够。
-
+就在那边山坡上，
+红云仍在诸酋长簇拥下守候——
+像一只垂涎一窝老鼠的公猫。
+这二十九个人还能撑几回，
+挡住他麾下千军？有人抬起准星
+骂了一声，便朝山顶放起冷枪；
+其余人也跟着打。红云隐没在空气中。
+他究竟在那边酝酿什么致命诡计？
+要塞怎么了？简直令人难以置信，
+那边的韦塞尔斯竟不派援兵！
+寂静滋生出病态的幻想。战吼
+也强过这苍蝇的嗡嗡声，
+正绕着詹尼斯、哈格蒂和多伊尔盘旋。
+伤口隐隐作痛、火辣刺痛。震颤的油膜
 ===Original===
 
 Troubled the yellow dazzle of the grass.
@@ -6398,7 +6301,6 @@ Swept down the hill to join the twenty-nine
 Knee-deep in standing arrows.
 
 ===Chinese===
-
 搅浑了草色明黄的炫光。
 弯垂的天穹是一块烧镜，
 恶毒地聚着焦。时间爬行。
@@ -6409,7 +6311,6 @@ Knee-deep in standing arrows.
 激动的战士们像听见恶狼的
 羊群，涌下临溪的坡地，
 沿着派尼河溃逃！
-
 迟迟不敢希望的人们
 仍旧沉默地彼此察看脸色。
 一发开花弹在那边山上炸开，
@@ -6418,12 +6319,9 @@ Knee-deep in standing arrows.
 应和着，这时长长的蓝色散兵线
 扫下山来，同那二十九个人会合——
 他们齐膝立在插立的箭丛中。
-
 ## VII Beecher’s Island / 七 比彻岛
 
-## VII Beecher’s Island /
 
-## VII Beecher’s Island / 
 ===Original===
 
 Summer turned.
@@ -6537,7 +6435,6 @@ Bad hearts be good and all suspicion cease!
 Beside the Laramie the pipe of peace
 
 ===Chinese===
-
 夏天转了向。
 在黑鹂啁啾、矮栎如焚的
 牛奶河和马斯尔谢尔河流域，
@@ -6547,7 +6444,6 @@ Beside the Laramie the pipe of peace
 活的河流从早到晚咆哮。
 波德河、玫瑰蕾河和大角河
 倒流成一股股洪汛，吼向自己的源头。
-
 这时，在夏延河流域的分水岭上，
 无人的牛群昼夜奔逐。
 沿着尼奥布拉勒河和白河，
@@ -6558,7 +6454,6 @@ Beside the Laramie the pipe of peace
 把丰茂的洼沼啃得精光。沿着普拉特河，
 不安的万千兽群刨着沙质的河滩，
 对着人闯下的祸喷着响鼻。
-
 因为那里，从日出到日落，
 一条奇怪的路劈开了古老的野牛世界，
 多足的怪物在路上嗡嗡疾转；
@@ -6573,7 +6468,6 @@ Beside the Laramie the pipe of peace
 钢轨的路从奥马哈爬出
 牛车一天摇晃的那么远——
 一条奔向旧金山湾的尺蠖！
-
 下一个季节看见吵嚷流汗的
 人和骡子的大军续建卡尼堡，
 春绿酿成冬褐，
@@ -6587,18 +6481,16 @@ Beside the Laramie the pipe of peace
 朝着喘息的列车嚎了一个季节；
 夏延城，被蹂躏的平原所生，
 在钢轨铿然驶过时向星球欢呼。
-
 而现在，在霜冻的天空空处，
 轨头在谢尔曼山上等待春天，
 一面盘算着意志的进一步奇迹，
-一面向中国眨眼作别。
+一面向中国眨着眼。
 人潮就这样漫过
 波德河大道，涌成满潮——
 一条牛径，简直不值得争。
 那就让草长上战争的旧路，
 坏心变好、猜疑止息吧！
 在拉勒米河边，和平的烟斗
-
 ===Original===
 
 Awaited; let the chieftains come and smoke!
@@ -6709,7 +6601,6 @@ Unscared, the fatted elk and deer would roam
 Their pastures now, the bison know their home
 
 ===Chinese===
-
 正等着；让酋长们来抽吧！
 大白父说话时正是夏天。
 垂死的夏天在千里之外听见了；
@@ -6726,7 +6617,6 @@ Their pastures now, the bison know their home
 没工夫空谈，”他说；就这一句。
 北风掐灭了秋天的火把，
 沉闷地，冻结的月亮一个个拖过去。
-
 后来白头银莲花终于敢开了，
 复活的水声迎着雁阵，
 恰在这时，飞驰的和平话语
@@ -6740,16 +6630,13 @@ Their pastures now, the bison know their home
 在密苏里河与常年不化地压在
 大角山巅的积雪之间，
 这片土地将对所有白人关闭。
-
 引诱南方豪强的歌就这么唱。
 这话在红云嘴里留着一股苦味，
 耳朵里没有音乐。“回去说，
 他们把军镇从派尼河汊、疯女溪
-和油腻草滩撤走，
-那时我或许开口。
+和油腻草滩撤走，那时我或许开口。
 大神灵把这整片土地给了我。
 他们没有土地可以给。”
-
 波德河沿岸的山峦转枯；
 夏天往深处长。六月不知道
 白人打算做什么；七月也不知道。
@@ -6760,7 +6647,6 @@ Their pastures now, the bison know their home
 夜像守望着的一位母亲，可是
 一种初生悔意的寒意，
 在暮色降临时预告着冬天。
-
 就在那时，一个奇妙的故事
 终于传了出去。它随风四起，
 直到所有散处远方的猎牛人都知道；
@@ -6770,7 +6656,6 @@ Their pastures now, the bison know their home
 都成了吹向南方的尘土！旧日又回来了。
 养肥的麋和鹿不再惊惶，
 从此在牧场上游荡，野牛认得自己的家，
-
 ===Original===
 
 And flourish there forever unafraid.
@@ -6880,13 +6765,11 @@ The mad Cheyenne. A motley band were those﻿—
 Scouts, hunters, captains, colonels, brigadiers;
 
 ===Chinese===
-
 从此在那儿永远无惧地繁盛。
 于是，当胜者的冬肉备好、
 所有帐篷都备妥御寒，
 他听了那已经过了十二个月的话，
 南下画押，如愿以偿。
-
 与此同时，烟山大道
 出了乱子。头年秋天随兽群
 漂泊的猎手们，早已把红云
@@ -6905,7 +6788,6 @@ Scouts, hunters, captains, colonels, brigadiers;
 “上头的人做得到的，我们也做得到。
 把烟山路也染红，
 让草把它盖掉！”
-
 于是春天
 刚没过距毛，狂野的消息就战栗着
 跑遍堪萨斯：妇女被掳、房舍起火、
@@ -6922,7 +6804,6 @@ Scouts, hunters, captains, colonels, brigadiers;
 看门狗的吠声。月亮的沉落
 是小石；黎明前的露水
 是一层恐怖的冷汗！
-
 一夏天，被含糊的传闻
 和被掳妇女的哀哭牵引着，
 骑兵追逐着不断消散的踪迹——
@@ -6939,7 +6820,6 @@ Scouts, hunters, captains, colonels, brigadiers;
 从华莱士北上，追踪罗马鼻，
 那个疯狂的夏延人。这一伙人真杂——
 侦察兵、猎手、上尉、上校、准将；
-
 ===Original===
 
 Wild lads who found adventure in arrears,
@@ -7049,7 +6929,6 @@ And slept upon it in their boots that night
 And saddled when the first gray wash of light
 
 ===Chinese===
-
 有觉得冒险欠了账的野小子，
 有被危险的诱饵重新变年轻的留须汉子——
 都是那场大战的漂流与残骸，
@@ -7065,7 +6944,6 @@ And saddled when the first gray wash of light
 和鸻鸟。黄昏时野母鸡沿路扑翅；
 羚羊和鹿，好奇多于恐惧，
 小跑着走开又停下看过够。
-
 过了短鼻溪和比弗河，仍在那儿小跑，
 他们紧追一条遇岔谷就变细的踪迹。
 马匹喝下秋瘦的共和河，蹚了过去；
@@ -7086,7 +6964,6 @@ And saddled when the first gray wash of light
 拦住溃兵狂潮的那一手——
 那一天，三万颗不再软弱的心
 被铸成一颗胜者的心。
-
 于是这一小队
 沿孤独的河谷向西推进，
 离华莱士四个马程。终于，
@@ -7094,7 +6971,8 @@ And saddled when the first gray wash of light
 不挂掌的小马，追着太阳走。
 几英里内新踪迹像旱天
 瘦细的溪流；随后开始变宽。
-这里另一些蹄印把它加宽，那边是雪橇拖痕；
+这里另一些蹄印把它加宽，
+那边是雪橇拖痕；
 四周的草原越来越多地
 给踪迹汇入支流，像暴雨
 把冲沟和洼沼灌得慷慨，
@@ -7105,7 +6983,6 @@ And saddled when the first gray wash of light
 紧追不舍的故事。他们循迹走了一天，
 当晚和靴而眠，
 当第一抹灰白的天光刚上山顶就备好了鞍
-
 ===Original===
 
 Was on the hill tops. Past the North Fork’s mouth
@@ -7214,7 +7091,6 @@ Reared snorting. Barking carbines flashed and gloomed,
 Smearing the giddy picture. War drums boomed
 
 ===Chinese===
-
 踪迹过了北汊口，
 折向南岸，转上
 里克里河谷——如今宽得
@@ -7232,7 +7108,6 @@ Smearing the giddy picture. War drums boomed
 越伸越长，摸索着回家的路。
 他们看见太阳戴上一幅血的面纱
 消失了。一群乌鸦欢呼起来。
-
 他们在怪异的河谷里下马，
 被紫色的暮光和昏星慑住，
 在溪边扎营。一道砾石沙洲
@@ -7245,9 +7120,9 @@ Smearing the giddy picture. War drums boomed
 队伍解乏；没有生火招来
 那些浸着炮火与硝烟的
 旧事，没有斜映的刀光滚上
-吼叫的陡坡的记忆。他们冷吃着减量的口粮，
+吼叫的陡坡的记忆。
+他们冷吃着减量的口粮，
 想着明天，一言不发。
-
 早晨的暗示开始出现；
 还淡得很，至少一半星星
 不信东方的传闻。
@@ -7257,7 +7132,7 @@ Smearing the giddy picture. War drums boomed
 西边的山上是不是
 有什么在动？在——又不在。
 也许是哪个狼性的夜游者，察觉
-天亮，正在回家。又在哪儿了！
+天亮，正在回家。又在那儿了！
 这时，鼾声连成的泡泡世界
 碎了，一阵晕眩的风卷过
 世界昏厥的废墟和
@@ -7271,7 +7146,6 @@ Smearing the giddy picture. War drums boomed
 马匹挣着拴绳，
 人立嘶鸣。卡宾枪连闪连暗，
 把晕眩的图景抹脏。战鼓轰响
-
 ===Original===
 
 And shaken rawhide crackled through the din.
@@ -7385,7 +7259,6 @@ And bronzes trip it and the late green leaps.
 And then, as when the howling winter heaps
 
 ===Chinese===
-
 抖动的生牛皮在喧声里噼啪炸响。
 一匹拖着蹦跳的拴马桩的马
 吓得逃走了。别的也挣脱四散。
@@ -7394,7 +7267,6 @@ And then, as when the howling winter heaps
 早晨变成一声惊愕的凝望，
 望着结霜的空旷草原。
 丢了五匹马和两头驮骡！
-
 驮子只剩五头驴来驮。人们
 拿没了坐骑的人打趣，
 请“步兵”给他们撑腰，一边
@@ -7430,7 +7302,8 @@ And then, as when the howling winter heaps
 雷雨最初溅落的几滴——
 上校仍在阵地上溜达，
 给人打气。一头驮骡尖叫着
-栽倒。“趴下！”人们喊。“沉住气，”
+栽倒。“趴下！
+”人们喊。“沉住气，”
 上校答；“今天活干完，
 咱们还有骡肉吃。等口令，
 每颗子弹都得撩倒一只鸟。
@@ -7443,7 +7316,6 @@ And then, as when the howling winter heaps
 猩红在跳、金黄在闹、
 古铜起舞、迟绿蹦跳。
 然后，像嚎叫的冬天把
-
 ===Original===
 
 The strippings of the hickory and oak
@@ -7557,7 +7429,6 @@ The tortured hip to ease it, when a stroke
 As of a dull ax bit a shin that broke
 
 ===Chinese===
-
 山核桃和橡树的落叶扫拢成堆，
 裹在一阵暴风雪的烟里，
 沿着一道敞开的谷地猛掷，战士们
@@ -7575,8 +7446,7 @@ As of a dull ax bit a shin that broke
 颜色、颜色的一阵狂风里
 那张脸，和一切亲爱之物的
 最后的旋风，永远。
-“*现在！*”
-恐惧，
+“*现在！*”恐惧，
 那些亲爱之友飞掠而病态的梦
 在雷霆里消散；两次呼吸之间，
 人们触到死神独有的那种
@@ -7599,9 +7469,7 @@ As of a dull ax bit a shin that broke
 南面沿隆起的地、
 北面谷地变成平原的地方，
 骑手们纵马奔驰，一阵密集的
-箭雨落下。
-
-这时有人趴在
+箭雨落下。这时有人趴在
 福赛斯近旁，对着邻人的耳朵喊：
 “桑迪完了！”像一条巨鞭，
 滚烫地抽在上校的胯上，
@@ -7618,9 +7486,7 @@ As of a dull ax bit a shin that broke
 在往后的岁月里讲述这光荣。
 这会儿上校正想抬起
 受刑的胯换换姿势，猛地一击
-像钝斧咬进他的一条腿骨，
-在他的体重下折断了。
-
+像钝斧咬进他的一条折断的腿骨，
 ===Original===
 
 Beneath his weight. Dragged backward in a pit,
@@ -7732,8 +7598,7 @@ They squatted round him silently. And one
 Got courage for a voice at length, and said:
 
 ===Chinese===
-
-他被拖回一个沙坑里，
+在他的体重下折断。他被拖回一个沙坑里，
 靠着坑壁坐了一会儿，
 竭力止住大地的旋转。
 随后，注意到队里有些人
@@ -7748,8 +7613,7 @@ Got courage for a voice at length, and said:
 他晕乎乎地四下张望。战斗
 落进了一个间歇，他看见
 成对的骑手驰下谷地，
-抢回伤者和死者。
-河岸上的狙击手已经
+抢回伤者和死者。河岸上的狙击手已经
 逃去更稳当的位置；可几百骑
 仍在那边的平地和山上蜂拥，
 远程的箭落在人群里。
@@ -7773,7 +7637,6 @@ Got courage for a voice at length, and said:
 期待和惊讶掺半的失明的目光，
 眉心上挨了一颗子弹；
 可死神太忙，把他漏掉了。
-
 而这一向，在南边低低的
 山肩下，一面晒着太阳的坡
 升起来观看着这场屠宰，
@@ -7790,7 +7653,6 @@ Got courage for a voice at length, and said:
 发现他坐在那边的太阳里。
 他们默默围着他蹲下。终于
 有一个鼓起勇气开了口：
-
 ===Original===
 
 “Your people there are dying, and the dead
@@ -7905,7 +7767,6 @@ And know the land still nursed the ancient breed.
 Then, followed by a thundering stampede,
 
 ===Chinese===
-
 “你的族人正在那边死去，死者
 已经很多。”可这位人类的猎鹰
 不作声。那个大胆的又转向
@@ -7913,7 +7774,7 @@ Then, followed by a thundering stampede,
 那个所有战士都愿听命的人，
 无论他想要什么。他的心怯了。
 他连往脸上涂战画的力气
-都没找着，你们看！”万家灯火之焰
+都没找着，你们看！”焚屋之焰
 还在那里焖着。午夜的蹄风
 沉默着。“我们的兄弟阿拉帕霍人，”
 另一个说，“会讲起罗马鼻；
@@ -7963,7 +7824,6 @@ Then, followed by a thundering stampede,
 古之豪杰听见勇者的到来，
 知道这片土地仍哺育着古老的族类。
 随后，身后跟着雷鸣的奔流，
-
 ===Original===
 
 He charged the island where the rifles brawled.
@@ -8074,8 +7934,7 @@ Some rifles, hidden yonder in the grass,
 Took up the sentence with a snarling rip
 
 ===Chinese===
-
-他冲向枪声喧的小岛。
+他冲向枪声喧嚣的小岛。
 有些贴着他驰骋的人后来
 回忆——信不信随你——
 喧嚣怎样突然熄灭
@@ -8086,7 +7945,7 @@ Took up the sentence with a snarling rip
 讲述这事的人看见他一晃，
 像一只空口袋软倒在公马颈上，
 随即滑进小马蹄的磨盘下面。
-罗马鼻，万家灯火之焰，
+罗马鼻，焚屋之焰，
 就这样烧尽了。敌潮绕岛扫过——
 怒嚎的浪头，底下拖着一股
 哀哭和低语着溃乱的痛。
@@ -8109,7 +7968,6 @@ Took up the sentence with a snarling rip
 怎样喘着挣不脱此身的呼吸。
 渐渐地，旋转的敌群开始
 散去，大多退出了射程。
-
 惊讶于从黎明到正午的骤变，
 士兵们看见了太阳。东边，
 妇女们已开始拾捡阵亡者，
@@ -8132,7 +7990,6 @@ Took up the sentence with a snarling rip
 正在这时，藏在
 那边草丛里的几支步枪
 用一串咆哮接下了这半句
-
 ===Original===
 
 That made men duck. One let his corner slip.
@@ -8242,7 +8099,6 @@ And many was the Injun he had fooled.”
 And Stillwell’s youth and daring overruled
 
 ===Chinese===
-
 打得人们一缩。有个抬角的手一滑，
 上校摔了下去，碎裂的胫骨
 错了位，骨头穿出了皮；
@@ -8256,7 +8112,6 @@ And Stillwell’s youth and daring overruled
 应和着孀居的声音。
 忧郁的天空织起一袭尸衣。
 夜藏起了河谷。雨开始落。
-
 雨多好啊，当一张银的巨人竖琴
 从天国向阳的峭壁上垂下，
 任风弹奏，新绿在
@@ -8268,7 +8123,6 @@ And Stillwell’s youth and daring overruled
 间歇地静下来，檐口*滴-滴答*，
 整座房子里的一切都停下，
 听花苞和草此刻在想什么！
-
 夜用一支墨笔扫过小岛。
 他们听见不停的细雨叹息着过去，
 对灌木和草低语，
@@ -8285,7 +8139,6 @@ And Stillwell’s youth and daring overruled
 被某种没人看见的东西满足了。
 切下的马肉传开来生吞，
 许多被藏起来躲避太阳。
-
 营地上的活计做完、
 所有的伤口都受到粗糙的照料后，
 上校把人们叫到身边，
@@ -8302,7 +8155,6 @@ And Stillwell’s youth and daring overruled
 草原就像庄稼人认得路，
 他糊弄过的印第安人海了去了’”。
 于是斯蒂尔韦尔的年少和大胆压倒了
-
 ===Original===
 
 The others. Big he was and fleet of limb
@@ -8415,12 +8267,11 @@ Above the Star, poured slumber on the plain,
 Jack Donovan and Pliley disappeared
 
 ===Chinese===
-
 其余的人。他块头大、腿脚快，
 那份笑着硬闯的胆气叫人敬他，
 虽然正处在男孩开始
 为下巴挂心的抽条年纪，
-爱开玩笑的缺嘴叫他“胡子佬”。
+爱开玩笑的人因他没胡子戏称他“胡子佬”。
 这两个人被湿漉漉的黑夜吞没，
 浸透的长夜挨了过去。
 冷雨终于停了。脏兮兮的天空
@@ -8439,7 +8290,6 @@ Jack Donovan and Pliley disappeared
 窥伺的山顶，索性让这个
 不带伤就能杀人的敌手
 来完成已经开始的活计。
-
 黎明晴了天，一整天太阳
 透过一只紫水晶的透镜灼照——
 像某个无可救药的乐天派，
@@ -8452,7 +8302,6 @@ Jack Donovan and Pliley disappeared
 就便宜秃鹫和乌鸦了；
 要是没人来，那些家伙
 还有更丰盛的宴席。
-
 于是在一面西山
 烧红又转黑、星星带着寒意出来时，
 又有两人爬下平川
@@ -8463,7 +8312,6 @@ Jack Donovan and Pliley disappeared
 没有伤。黑暗里满是影子人，警醒着
 堵住任何一条可能的路。
 唉，斯蒂尔韦尔和特鲁多还有什么指望？
-
 那天，十几个伤者对厄运的承受
 不如那个落雨的夜
 许下大希望时来得起劲。一整天，
@@ -8476,7 +8324,6 @@ Jack Donovan and Pliley disappeared
 当倾侧的大车座
 在明星之上把睡眠倾给平原，
 杰克·多诺万和普利利不见了
-
 ===Original===
 
 Down river where the starry haze made weird
@@ -8587,9 +8434,9 @@ And never in a moment. Still he kept
 One certain purpose, even when he slept,
 
 ===Chinese===
-
 顺河而下，星雾把窄窄的
-峡谷弄得怪异。他们跟死了差不多；
+峡谷弄得怪异。
+他们跟死了差不多；
 第二天一整天，他们临别的那句
 “我们回不来了”，被大家听拧了。
 开战以来第四个太阳迟迟不去。
@@ -8607,7 +8454,6 @@ One certain purpose, even when he slept,
 郊狼拿一支好吃的马肉的
 轮唱歌把它填满。可早晨不知怎么
 还是慢慢来了。
-
 上校整天瞭望草原的边缘，
 很难撵开那些缠人的怪念头；
 常常睁着眼就做起梦来。
@@ -8626,7 +8472,6 @@ One certain purpose, even when he slept,
 咱们一起打过仗，死也要一起死！”
 听见那一声喊，谁都会以为
 救兵已经望得见了。
-
 迟缓的太阳落了。
 空旷的草原暗了。马尸发臭。
 郊狼唱了。星空的黑夜很冷。
@@ -8645,7 +8490,6 @@ One certain purpose, even when he slept,
 那一刻成了永远，怪怪地定住，
 又从不停在哪一刻里。但他仍抱着
 一个确定的念头，连睡着时也是：
-
 ===Original===
 
 To cheer the men by seeming undismayed.
@@ -8679,7 +8523,6 @@ Then presently he knew
 The cavalry from Wallace!
 
 ===Chinese===
-
 装出毫无惧色来给众人打气。
 可当第八个黎明来到，他害怕起
 自己的软弱。他执拗地坐着，
@@ -8693,14 +8536,12 @@ The cavalry from Wallace!
 突然间全队人疯了。
 他们喊叫；照着字母的样子跳舞；
 他们把帽子抛上天。
-随后他明白了：是骑兵把山坡染蓝了——
+随后他明白了：
+是骑兵把山坡染蓝了——
 从华莱士来的骑兵！
-
 ## VIII The Yellow God / 八 黄色之神
 
-## VIII The Yellow God /
 
-## VIII The Yellow God / 
 ===Original===
 
 Autumn’s goad
@@ -8815,7 +8656,6 @@ Sought vainly in the growing dusk of things
 The ancient joy. Along the Smoky Hill
 
 ===Chinese===
-
 秋天的赶棒
 把野牛又轰上了荒草蔓生的波德河大道，
 跟着萎缩的绿走。普拉特和烟山
@@ -8827,7 +8667,6 @@ The ancient joy. Along the Smoky Hill
 它是一支唱开的歌谣、一部讲开的萨迦；
 因为人们一旦听见，不知怎么它就旧了，
 带着时间的丰厚收藏和游吟的琴音。
-
 夜里，屯垦者们偎着牛饼火
 谈论卡斯特，孩子们听着
 野风把这个字眼搬演成戏：
@@ -8841,7 +8680,6 @@ The ancient joy. Along the Smoky Hill
 页岩的屋顶和草泥的墙
 因为这个故事更觉安稳，
 草原因为那个可畏的名字而更觉亲切。
-
 如今瓦希塔之战
 在全国每一块炉石上重演。
 谈论卡斯特和他的队伍就是唱歌：
@@ -8857,9 +8695,7 @@ The ancient joy. Along the Smoky Hill
 铜管乐队在第一缕苍白晨光里高奏，
 欢呼、马嘶，随后狂暴地俯冲而下，
 在寡妇制造者们惊惶的镇子里
-制造寡妇！
-
-哦，唱一唱老黑壶那天
+制造寡妇！哦，唱一唱老黑壶那天
 怎样用命抵偿了
 血腥的恐怖黎明，这就是歌！
 抒情的字句久久流连于他遭屠的马群、
@@ -8871,13 +8707,11 @@ The ancient joy. Along the Smoky Hill
 太阳与雨水、信仰与劳作
 创造的奇迹；荒歉中长出丰饶；
 人与处女地的神秘婚配，
-一位苦求得来的新娘。
-四月又来了；
+一位苦求得来的新娘。四月又来了；
 可也有一些人——他们也一样是人——
 对他们来说，别的春天的记忆
 在事物渐深的暮色里再也
 找不回古老的欢乐。沿着烟山
-
 ===Original===
 
 The might they could no longer hope to kill
@@ -8990,7 +8824,6 @@ To pierce the Hills where Inyan Kara towers,
 Brawl southward through that paradise of flowers
 
 ===Chinese===
-
 他们再不指望杀灭的那种伟力
 又在西边喧哗，劳作的狂人们
 正把遭强暴的土地用锁链锁住，
@@ -9003,7 +8836,6 @@ Brawl southward through that paradise of flowers
 终于伸长到了海边。
 于是一件将成之事的影子
 在大地上越变越黑。
-
 四年过去，
 谎言庄严的音乐仍维持着
 整个苏族土地的和平。
@@ -9013,7 +8845,6 @@ Brawl southward through that paradise of flowers
 他数不清的牛群赶过大普拉特道。
 水流着守约，
 草长着，忠于许下的字。
-
 随后黄石河那边响起了
 马刀的铿锵；红种人看见
 黄毛——瓦希塔之狼——
@@ -9024,12 +8855,12 @@ Brawl southward through that paradise of flowers
 大祸来前正是这样。魔鬼船
 顶着喉咙里发臭的雷声开上来，
 吓麋鹿、惊野牛。
-谎言唱走了调的地方，那边就起了战事；
+谎言唱走了调的地方，
+那边就起了战事；
 虽然没闹出什么名堂。矮橡又一次
 被点亮，寒冷吼过草原；
 春天回来，一如往昔，
 复活了水与草。
-
 夏天宁静地转深——唉，
 最后一个快乐的夏天，被人久久珍藏，
 像悲伤的人珍藏一支歌的残骸，
@@ -9048,9 +8879,7 @@ Brawl southward through that paradise of flowers
 令人心惊地传来；因为夏天，
 转褐的时候，看见他率一千骑
 下来，凿进英岩峰耸立的黑山，
-吵嚷着向南穿过那片花、鹿
-和歌唱的溪河的乐园
-
+吵嚷着向南穿过那片繁花的乐园，
 ===Original===
 
 And deer and singing streams to Frenchman Creek;
@@ -9164,13 +8993,11 @@ Transfigured palmers from the Holy Lands,
 With true salvation gleaming in their hands
 
 ===Chinese===
-
-直到法兰士曼溪；看见他
+穿过鹿群和歌唱的溪河，直到法兰士曼溪；看见他
 竟登上哈尼峰
 去窥测这片土地，谁又拦得住他！
 草衰了吗？水断流了吗？
-誓约是风吗？
-洼沼刚见枯色，卡斯特
+誓约是风吗？洼沼刚见枯色，卡斯特
 就把人人听得懂的
 需求和贪心的话喊进大世界的耳朵，
 让所有人都看见了黑山仙乡，
@@ -9192,7 +9019,6 @@ With true salvation gleaming in their hands
 草原再高的光彩也压不过
 那位显圣的主——
 唯一靠得住的启示！
-
 歌唱的诱饵穿城而过，
 那里，人海的翻腾阴郁地蠕动，
 像舔着别的虫的黏液的虫，
@@ -9202,8 +9028,7 @@ With true salvation gleaming in their hands
 软弱的承受了地土！肥胖的、油光的
 憧憬着那个启示录，看见
 一身肥肉足以让瘦子的膝盖
-打颤发怵！
-卖掉家里的奶牛！
+打颤发怵！卖掉家里的奶牛！
 把宅地典了吧！命运在敲门了！
 也许再不会有第二回敲门。
 掏出袜子里藏的积蓄，
@@ -9225,7 +9050,6 @@ With true salvation gleaming in their hands
 有人又漂了回来，
 从圣地回来的变了容的朝圣者，
 手里闪着真正的救恩
-
 ===Original===
 
 Now cleansed of labor. Thus the wonder grew.
@@ -9336,7 +9160,6 @@ It came to pass the Great White Father’s word
 Assembled many on the White to meet
 
 ===Chinese===
-
 如今洗净了劳苦。奇迹就这样长大。
 那个秋天和冬天，苏族里
 有一些燧石般的心。孩子气的异教之民，
@@ -9353,8 +9176,7 @@ Assembled many on the White to meet
 发出约翰般的声音，
 向一个被慑服的世界预告降临；
 因为多产的前线仍吵嚷着
-越长越大的威胁。
-夏天开了花；
+越长越大的威胁。夏天开了花；
 可许多像被判决者那样有预感的人，
 在一切欢欣里感到
 末日的成形。知更鸟唱得
@@ -9364,7 +9186,6 @@ Assembled many on the White to meet
 因为从前知更鸟唱过那么多次，
 在当时的种种旋律里
 几乎从没被留意。
-
 帐篷边，灰发落齿的老人们
 哀叹生命还好的大时代。
 *嘿-嘿*，那时的战士，那时的豪勇！
@@ -9390,14 +9211,11 @@ Assembled many on the White to meet
 牧养自己人民的地方，
 一如世界年轻时那样，
 蔑视外族的方式和神明。
-当秋麒麟的烛火
-在夏天的灵前将烬，
+当秋麒麟的烛火在夏天的灵前将烬，
 不忘的日子静下来听
 一只孤单的迟鸟的传闻时，
 大白父的话把许多人
-召到白河去见
-长刀的酋长们。
-
+召到白河去会见
 ===Original===
 
 The Long Knife chieftains. Bitter words and sweet
@@ -9473,8 +9291,7 @@ All dreamers of the old pathetic dream﻿—
 Pursued what no pursuing overtakes.
 
 ===Chinese===
-
-苦话和甜话
+长刀的酋长们。苦话和甜话
 在那里疯长；孩子们的意志
 顽固地顶着争要黑山的讨价者，
 对金的贪欲生出对金的贪欲。
@@ -9499,9 +9316,9 @@ Pursued what no pursuing overtakes.
 怀着一场怪诞的产仔，
 河上的明轮船哼哧；平原
 被普拉特河边列车撒开的鱼汛惊动。
-
 就这样，被那个
-劳而无获的小鬼咬过的人——赌徒和皮条客、
+劳而无获的小鬼咬过的人—
+—赌徒和皮条客、
 英雄和懦夫和傻子、
 用小数点读金律的
 虔人、花花公子和乡巴佬、
@@ -9511,12 +9328,9 @@ Pursued what no pursuing overtakes.
 认错了闪光颜色的人——
 全都做着那古老可悯的梦——
 追逐着任何追逐都追不上的东西。
-
 ## IX The Village of Crazy Horse / 九 疯马的村子
 
-## IX The Village of Crazy Horse /
 
-## IX The Village of Crazy Horse / 
 ===Original===
 
 Meanwhile among the Powder River breaks,
@@ -9634,10 +9448,10 @@ And bitterly the blizzard time came on,
 The Great White Father had a word to say.
 
 ===Chinese===
-
 与此同时，在波德河的断谷间，
 三角叶杨、李树和矮橡
-把他那百烟炊炊的村子藏得暖暖和和，
+把他那百烟炊炊的
+村子藏得暖暖和和，
 年轻的疯马正等着春天。
 他的人民过冬要用的每样东西
 都备得充足。可支撑那边他们
@@ -9647,7 +9461,6 @@ The Great White Father had a word to say.
 和抵御敌意荒寂的遮蔽。
 因为有一样神圣的东西
 随疯马在村子里走动。
-
 没有哪一支酋长世系——
 那种父子血脉里长期珍藏的——
 赋予过他当时挥使的威权。
@@ -9660,7 +9473,8 @@ The Great White Father had a word to say.
 因为一位英雄的手正扣着弓，
 眼睛盯着靶子。可他的
 堂堂身量和气度里没有任何
-一处能解释这个人；何况别人也勇。
+一处能解释这个人；
+何况别人也勇。
 讲他好战驯马的少年时代的
 故事数也数不清
 （传说至今还在给事实镀金），
@@ -9668,7 +9482,8 @@ The Great White Father had a word to say.
 一个去哪儿，另一个必在近旁，
 因为这一老一少之间有爱。
 讲他们怎样同漂泊的尤特人、
-肖肖尼人或乌鸦人开战，最是带动。
+肖肖尼人或克劳人开战，
+最是动人。
 如今驼峰去了这许多个雪季，
 他的勇武还留着。传说是这么讲的。
 可驼峰也好、别的什么人也好，
@@ -9691,7 +9506,6 @@ The Great White Father had a word to say.
 当十二月过腻、月亮隐去，
 暴风雪的时节苦苦逼来时，
 大白父有话要说。
-
 ===Original===
 
 The frost-bit runners rode a weary way
@@ -9804,7 +9618,6 @@ The low moon stared. Then, floating in the puffs
 Of wind-whipped snow, the Powder River bluffs
 
 ===Chinese===
-
 冻伤的信使骑了困乏的一路
 把话送到，话是这么说的：
 “所有部落，在又一个月圆之前，
@@ -9833,8 +9646,7 @@ Of wind-whipped snow, the Powder River bluffs
 人们说笑讲古，任暴风雪吼，
 不知道信使捎的话
 正孕育着悲哀的一天。
-三月轰隆而至，
-人们还在罪里作乐，
+三月轰隆而至，人们还在罪里作乐，
 不想灾祸已经上路。
 而后，当夜只比昼
 长出一个老人眨眼点头的工夫，
@@ -9862,7 +9674,6 @@ Of wind-whipped snow, the Powder River bluffs
 大熊座转了过来；星星开始退去；
 低月圆睁着眼。随后，在风抽的
 雪团里漂着，波德河的断崖
-
 ===Original===
 
 Gloomed yonder, and the scouts came back to tell
@@ -9974,11 +9785,9 @@ Not long the routed warriors cowered there
 Among the rocks and gullies of the steep.
 
 ===Chinese===
-
 黑黑地立在那边，侦察兵回来
 报告许多沉睡的帐篷。
-恰逢
-断崖泛起黎明的光，
+恰逢断崖泛起黎明的光，
 下面帐篷的顶还
 无烟地立在梦的酣沉里，
 一个苏族男孩沿着冻河
@@ -10009,7 +9818,6 @@ Among the rocks and gullies of the steep.
 从战马人立、硝烟
 成云、直压人群的地方，
 把人群赶得疯抢着奔向断谷。
-
 蹒跚的祖母们忘掉了宝贝的腰腿疼，
 为着她们连拖带赶的孩子只顾恐怖；
 歇斯底里的母亲们挣扎着
@@ -10018,8 +9826,7 @@ Among the rocks and gullies of the steep.
 勉强用弓做了点什么，
 而年轻人在他们身后
 固执地且战且退，穿过铅雨横扫的村子，
-退上轰响的陡坡。
-在那里，沿着
+退上轰响的陡坡。在那里，沿着
 溅红恐怖的来路、
 点缀着死伤者的来路俯望，
 他们看见蓝衣人在他们的屋顶间肆虐，
@@ -10033,9 +9840,7 @@ Among the rocks and gullies of the steep.
 像吃饱的厄运之蝠，
 在绝望的暮色里翻滚飘飞。
 溃乱的战士们没有多久
-就不再蜷伏在陡坡的
-乱石和冲沟间。
-
+就不再蜷伏在陡坡的乱石和冲沟间。
 ===Original===
 
 The weakness of a panic-broken sleep
@@ -10146,7 +9951,6 @@ And many, rubbing snow upon their feet,
 Made faces that were better to behold
 
 ===Chinese===
-
 惊碎的睡眠带来的软弱
 褪去了。他们的婴孩在霜里啼哭。
 马群被掳了。一切好像都丢了，
@@ -10177,9 +9981,7 @@ Made faces that were better to behold
 那些叫死亡显得像懒汉无礼的
 生计急务，带着一股常识的火气
 扑上废墟，拾捡一切还能
-御寒的东西。
-
-这时，村子渐渐
+御寒的东西。这时，村子渐渐
 搭成一座拼凑的奇迹，
 年轻人们随疯马紧蹑着
 罪行的踪迹，在被掠马群
@@ -10188,16 +9990,14 @@ Made faces that were better to behold
 怒火给他们取暖，他们的心
 坚强得敢领教人所能死的任何死；
 因为他们耳中还有伤孩的哭、
-女人对死者的哀号。
-他们也不信袭击者
+女人对死者的哀号。他们也不信袭击者
 有什么英雄带领。除了
 恐怖的贪馋，还有什么
 能那样飞快地吞完那一程
 伤马的连滚带爬、一程又一程。
 蓝色的黄昏混进扑面的雪末，
 仓皇奔逃的踪迹仍像是奔向
-夜的原野和
-安全。随后，在柴杆溪口
+夜的原野和安全。随后，在柴杆溪口
 下游一点，一道跳动的火光
 升上断崖。几个人爬近去看，
 看见的是无精打采的凄惨，
@@ -10206,7 +10006,6 @@ Made faces that were better to behold
 杀婴之怒冷却得可真好！
 许多人往脚上搓着雪，
 做出的怪相倒比
-
 ===Original===
 
 Than how their shaking horses took the cold
@@ -10262,7 +10061,6 @@ Of charging wind. No bugles of pursuit
 Aroused the camp. Night howled along the slough.
 
 ===Chinese===
-
 他们那夹紧尾巴迎着
 刺骨狂风的打颤的马受冻的样子。
 营外，沿着冲沟散开，
@@ -10290,12 +10088,9 @@ Aroused the camp. Night howled along the slough.
 挣扎着飘回来，死在狂风
 冲锋的轰鸣里。没有追击的号声
 惊动那座营地。夜沿着洼沼嚎叫。
-
 ## X The Sun Dance / 十 太阳舞
 
-## X The Sun Dance /
 
-## X The Sun Dance / 
 ===Original===
 
 Now wheresoever thawing breezes blew
@@ -10410,7 +10205,6 @@ Here young June came with many tales of Crook,
 The Gray Fox, marching up the Bozeman Road.
 
 ===Chinese===
-
 如今，凡有解冻的微风拂过、
 绿色开始从褐色里刺出的地方，
 疯马的村子的故事就传到那里，
@@ -10418,13 +10212,12 @@ The Gray Fox, marching up the Bozeman Road.
 因为空气里的不止是春天；
 比任何少女的眼睛更有力的，
 是那“危险功业”的莉莉斯之诱，
-它让所有年轻男人的血騒动。
+它让所有年轻男人的血骚动。
 她那张超越女人的脸多么美，
 她的笑吞没了多少条胆壮的船头！
 多少座城为她眉上的珠翠焚烧；
 她唇上红的是何等的陈酿！
-她的情人们永远
-是死者中最高的那一群。
+她的情人们永远是死者中最高的那一群。
 特洛阿的河水把那么多英雄
 滚向大海时，她已经老了；
 可对年轻的人，她永远年轻。
@@ -10450,8 +10243,7 @@ The Gray Fox, marching up the Bozeman Road.
 青春和胆气就流失瘦了。
 看门狗在夜枭和草地鹨之间
 吠一声？——随即又有别的少年
-带着弓、盾和长矛奔向
-传奇的地界，
+带着弓、盾和长矛奔向传奇的地界，
 那里坐牛的古怪巫术正强，
 疯马的名字像一支快乐的战士
 死前唱的歌，
@@ -10460,7 +10252,7 @@ The Gray Fox, marching up the Bozeman Road.
 于是在波德河与玫瑰蕾河轰响的地方，
 人们像融雪的水一样汇合。
 北方夏延和北方阿拉帕霍，
-同布鲁勒、米尼康朱、洪克帕帕、
+同布吕莱、米尼康朱、洪克帕帕、
 桑萨克和奥加拉拉
 因一个共同的缘由结成一族，
 涌进河谷；村子一营接一营
@@ -10470,7 +10262,6 @@ The Gray Fox, marching up the Bozeman Road.
 六月在这里来时，带着许多
 “灰狐”克鲁克的传闻——
 他正沿博兹曼小道开上来。
-
 ===Original===
 
 How long a dust above his horsemen flowed!
@@ -10583,7 +10374,6 @@ To make the Spirit glad; for, having known
 The laughter of the children of their own,
 
 ===Chinese===
-
 他的骑队上头流过多长的一道尘！
 他的步队踩起多长的一道尘！
 驮骡一叫、六骡车队齐声
@@ -10598,11 +10388,10 @@ The laughter of the children of their own,
 正从“心”口开来！谣言猜着
 多少肖肖尼人正从西边赶来
 助白人打他们古老的仇敌；
-多少里斯人、多少乌鸦人
+多少里斯人、多少克劳人
 想起了对苏族的旧妒。
 看北、看南——祸云在长。
 看东、看西——整个天际都皱眉。
-
 可被仇敌四面围定、
 战斗、失败，也好过
 当斑尾那样的乞丐酋长，
@@ -10633,7 +10422,6 @@ The laughter of the children of their own,
 行了什么仪轨，除了那位
 知道新月从何处来、旧月
 往何处去、星星白天做什么的。
-
 随后人们唱着歌来了，
 男人、男孩、母亲和少女，
 满头花冠、满辫花辫，
@@ -10641,7 +10429,6 @@ The laughter of the children of their own,
 多产的妇人们绕树起舞，
 讨神灵欢喜；因为她们
 听过自己孩子的笑声，
-
 ===Original===
 
 Some goodness of the earth, the giving one,
@@ -10754,7 +10541,6 @@ Each coveting a hero for a son
 Or sturdy daughters fit to nurse the bold.
 
 ===Chinese===
-
 大地、那给予者的某种善
 就在她们身上，也讨太阳喜欢——
 草原之爱的种子的哺育者。
@@ -10770,41 +10556,33 @@ Or sturdy daughters fit to nurse the bold.
 唱着歌的少女们来了，
 她们的眼睛从没学会羞惭地垂下，
 在场的无论男人少年，
-谁能说她们半句坏话而又属实；
+谁也不能说她们半句坏话而又属实；
 因为她们的性子甜得
 像雪生的溪水——许多白桦
 凑过来俯身照影的
-一道山涧。每人接过
-递来的斧子，
+一道山涧。每人接过递来的斧子，
 一下一下结实地砍那棵树；
 树里的沉睡者呻吟一声
 醒了，远山听见他倒下的欢呼。
 斧声不停，顺着树干
 渐细的美，劈开枝桠，
 直到圣树赤裸在光里，
-躺着等抬它的人。
-抬的人
+躺着等抬它的人。抬的人
 是酋长，他们的父亲从前也是，
 人人都按规矩斋戒过；
 可出于虔敬的畏惧，
 谁也不敢用赤裸的手指
-碰那献祭过的木头。
-一年每有一个季节，
+碰那献祭过的木头。一年每有一个季节，
 他们就在路上停一停，
-怀着同样的感谢
-记起秋和春、
-冬和夏。
-恰在这时，
-许多战士发一声喊，
+怀着同样的感谢记起秋和春、
+冬和夏。恰在这时，许多战士发一声喊，
 惊得小马腾跳，雷鸣着
 冲过环形村镇的正中——
 圣树马上就要立在那里；
 因为全队谁最先
 用弓或矛击中那个圣点，
-谁就能在那一年深入
-死人堆里疾驰，
-却仍是被忙碌的死神
-忘掉的人。
+谁就能在那一年深入死人堆里疾驰，
+却仍是被忙碌的死神忘掉的人。
 汗湿的战斗在那个点周围
 狂烧，尖叫的小马迎着
 尖叫的小马的突刺，
@@ -10820,7 +10598,6 @@ Or sturdy daughters fit to nurse the bold.
 婴孩放在圣者面前，
 个个盼着得一个英雄的儿子，
 或养得活勇者的壮实女儿。
-
 ===Original===
 
 Then when the fourth dawn came the war drums rolled;
@@ -10891,28 +10668,23 @@ Received the red libation; and the god
 Gave power to his people.
 
 ===Chinese===
-
 然后，第四个黎明来到，战鼓擂响；
 那些许愿要受酷刑之死、
 以求重生的人，从帐篷里
 精瘦着、被无肉的日子
-涤净着出来，赤裸着
-站到圣者面前，
+涤净着出来，赤裸着站到圣者面前，
 圣者用献祭的颜料给他们涂身。
 若有谁的膝盖显得发软，
 那也是斋戒和疲惫的
 守夜熬虚的，不是吓的；
-因为看哪！大批的亡魂
-挤上来看这样的英雄
+因为看哪！大批的亡魂挤上来看这样的英雄
 是否还行走于世，尽管这
 变小了的日子、这当勇士
 不及从前一半容易的日子。
 俯卧在树下，像在墓穴里，
 每个许愿者都毫不畏缩地
-让刀刃穿进胸口或背，
-忍着刀口里穿过
-生皮绳——绳头从杆顶垂下；
-唱起战歌
+让刀刃穿进胸口或背，忍着刀口里穿过
+生皮绳——绳头从杆顶垂下；唱起战歌
 镇住自己的痛楚；挣扎着站起，
 斜着身子，应着战鼓
 同“苦痛”跳一支晕眩的里戈东。
@@ -10920,25 +10692,19 @@ Gave power to his people.
 一整天结着血的果子，在重压下呻吟，
 因为痛熟了的果子落下去，
 勇气青着的又在蒂上长出来。
-苏族身上很少
-刮过那时那样大的一阵
-鬼魂伟力之风。
-男孩们流着血同受刑的
+苏族身上很少刮过那时那样大的一阵
+鬼魂伟力之风。男孩们流着血同受刑的
 男人们一起踏着节拍。
 受难者的母亲、女儿、姐妹、
-情人和妻子用刀割开
-自己的皮肉，
+情人和妻子用刀割开自己的皮肉，
 分尝一点亲爱者的痛；
 一整天，晒着太阳的山谷
 回响着勇气的歌；母亲的草土
 接住红色的奠酒；神
 把力量给了他的人民。
-
 ## XI The Seventh Marches / 十一 第七骑兵团开拔
 
-## XI The Seventh Marches /
 
-## XI The Seventh Marches / 
 ===Original===
 
 Far away,
@@ -11056,11 +10822,9 @@ And any sound brought riotous applause,
 So long among the scarps and tangled draws
 
 ===Chinese===
-
 远远地，五月当中
 一个雾蒙蒙的早晨，林肯堡
-看着特里的部队结集；
-听军号歌唱、
+看着特里的部队结集；听军号歌唱、
 乐队高奏，卡斯特的部下
 喊着英勇的瓦希塔式的欢呼，
 相信不久还有一场。在哨站
@@ -11068,19 +10832,16 @@ So long among the scarps and tangled draws
 分列纵队、稳坐腾跃的战马
 接受检阅，多么英武！
 （这么多人已经注定，交给了鬼魂）
-乐队铿然一收，队伍
-在粘滞的河雾里转暗，
+乐队铿然一收，队伍在粘滞的河雾里转暗，
 向西开拔时，是什么叫寂静
 突然害怕起来？里斯族的女人们
 是不是凭着对古老仇敌的
 某种明智的恐惧，知道她们的战士
 把骑兵中队带向了哪片
 非人间的土地？她们送别的吟唱
-与其说配给活人，
-不如说配给死人，
+与其说配给活人，不如说配给死人，
 在阴影里变得瘆人，起了又落——
 像一条独狗拖长的哀号。
-
 可当太阳终于破开雾，
 这宽阔的蓝天、坚实的山丘、
 卡斯特带着赫赫有名的
@@ -11093,8 +10854,7 @@ So long among the scarps and tangled draws
 是驮重的驮骡歪歪斜斜爬上平川，
 还有车挤着车挤出一英里的辎重队！
 看着这样的光荣经过的眼睛，
-哪会有什么后来的
-预感来搅暗？当远处
+哪会有什么后来的预感来搅暗？当远处
 靠近草原断开的天边，
 《我留下的姑娘》在铜管
 喑哑的吹奏里轻快地飘着，淡下去，
@@ -11111,19 +10871,15 @@ So long among the scarps and tangled draws
 滚过画面，只留下空空的空气
 在那条慢慢变短的队伍上方，
 沉下草原，不见了。
-
 此后队伍一天天逶迤前行，
 任性的五月沥着雨快尽了，
 把泥河与上游“心”河之间的
 平原泡成大车的泥沼。
 在那里，死气沉沉的山丘像经了
-恶魔的手艺，凿成
-惊奇与恐怖的形状，
+恶魔的手艺，凿成惊奇与恐怖的形状，
 兴奋的回声成群赶来听，
 任何声响都博得满堂彩，
-因为寂静和寂静的魔咒
-在峭壁和乱谷间盘桓得太久，
-
+因为那寂静与魔咒在峭壁和乱谷间
 ===Original===
 
 Had clung that silence and the spell of it.
@@ -11234,8 +10990,7 @@ Had joined their comrades at the Rosebud’s mouth
 With doubtful news. That evening by the fires,
 
 ===Chinese===
-
-那地区像深坑里
+盘桓得太久。那地区像深坑里
 被恶魔遗弃的城，穹顶和尖塔
 都在崩塌；因为它还冒着
 记忆之火的烟，正中
@@ -11262,8 +11017,7 @@ With doubtful news. That evening by the fires,
 再贴上事实的全套细节，
 官方那套干净的说法就没人信了。
 黎明烧下河谷、河雾
-像烟一样升起、号角
-唱着起床号唤醒
+像烟一样升起、号角唱着起床号唤醒
 马群千喉的喧哗时，日子还好过。
 可当静默像一句警告、
 熄灯号把黑暗交给夜枭时，
@@ -11292,7 +11046,6 @@ With doubtful news. That evening by the fires,
 一路搜索的中队终于小跑着
 到玫瑰蕾河口同战友会合，
 带来没把握的消息。当晚在火边，
-
 ===Original===
 
 According to their dreads or their desires,
@@ -11405,7 +11158,6 @@ With packs between, they passed the Colonel’s group
 By Terry’s tent; the Rickarees and Crows
 
 ===Chinese===
-
 人们按各自的恐惧或心愿，
 议论着传说的那条踪迹——
 留下不过三星期——
@@ -11413,8 +11165,7 @@ By Terry’s tent; the Rickarees and Crows
 沿玫瑰蕾河上溯四十英里，
 又折向西翻过分水岭。
 有人说：“翻过山就是蓝天，
-很快就能回林肯堡了！”
-但更多人认为
+很快就能回林肯堡了！”但更多人认为
 有卡斯特领队，不会这么收场。
 “硬饼一吃完他就吃马，
 吃到人人步行！”于是
@@ -11424,12 +11175,11 @@ By Terry’s tent; the Rickarees and Crows
 北极的冰碴子刮过
 科罗拉多高原的日子；
 堪萨斯春天阴沉的雨里
-踩着泥走，走真能觉出
+踩着泥走，真能觉出
 脊梁骨蹭着腰带扣，
 因为连一头多余的骡子都没有了。
 是啊，有的是叫新兵
 瞪眼的故事，讲卡斯特的胆、卡斯特的运。
-
 有人还记得袭击黑壶村子前
 的那一夜。嚯！好一个夜！
 一尺深的雪，没有一斗烟点着，
@@ -11440,8 +11190,7 @@ By Terry’s tent; the Rickarees and Crows
 你看得见冒着热气的上校
 大步走来走去。当天边
 透出第一线亮、还不够照亮
-一把马刀的时候，
-你真该看看他沿队列
+一把马刀的时候，你真该看看他沿队列
 纵马疾驰、头发飘成的样子！
 看他把帽子往膝下一夹、
 吼一声“跟上”，你的血都热了！
@@ -11461,12 +11210,10 @@ By Terry’s tent; the Rickarees and Crows
 号角唱了。马群喊哈！哈！
 骡群扬起一支悲惨的号角
 给乐声添乱，唱得走调。
-太阳上来了。
-第七团正午开拔，
+太阳上来了。第七团正午开拔，
 六百之众。四骑一排，一队接一队，
 中间夹着驮队，经过特里
-帐篷旁上校那一组人；里斯人和乌鸦人
-
+帐篷旁上校那一组人；里斯人和克劳人
 ===Original===
 
 Astride their shaggy paints and calicoes;
@@ -11539,26 +11286,22 @@ The melancholy pack mules prophesied
 And ghost-mules answered.
 
 ===Chinese===
-
 骑着毛蓬蓬的花斑马和杂色马；
-团旗和灰马；
-随后是栗色马和枣红马，
+团旗和灰马；随后是栗色马和枣红马，
 白马、棕马、花马和黑马。
 他们同背上的人仿佛一体，
 那些风霜的脸，像青铜
-也配得上青铜，某种
-未忘的战斗黎明的光
+也配得上青铜，某种未忘的战斗黎明的光
 把它们照得又亮又硬。他们开拔的
 音乐多好听！——却悲得没法说；
-乌鸦人和里斯人低低的吟唱，
+克劳人和里斯人低低的吟唱，
 队旗在挺硬的南风里啪啪翻卷，
 预告着酝雷的天气，
 马刺、衔铁叮当合鸣、皮件低吟，
 蹄铁的钉掌磕着散落的石头，
 而把这一切熔在一起的，
 是千百马蹄合成节律的
-滚动的低音——
-一件绷紧了
+滚动的低音——一件绷紧了
 待奏战乐的乐器的洪音。
 就这样他们过去了。
 卡斯特终于从一场梦里醒来，
@@ -11572,18 +11315,15 @@ And ghost-mules answered.
 “别贪功，卡斯特！等等我们！”
 卡斯特笑着松了缰。
 “不会等！”他喊。众人对他这句
-话直犯咕哝，看着那匹
+话直犯嘀咕，看着那匹
 欢腾的枣红马冒着烟冲上冲沟，
 听着沿纵队扫过的
 那阵热烈的欢呼。欢呼一落，
 忧郁的驮骡们作了预言，
 幽灵的骡子作了应答。
-
 ## XII High Noon on the Little Horn / 十二 小角河上的正午
 
-## XII High Noon on the Little Horn /
 
-## XII High Noon on the Little Horn / 
 ===Original===
 
 Now it came to pass,
@@ -11693,7 +11433,6 @@ A spiral rainbow flashed along the brook.
 And catch some hoppers, Hohay. Get enough
 
 ===Chinese===
-
 六月末的清晨，在油腻草滩上，
 两个苏族战士去钓鱼；
 两人沉默的寂静里，
@@ -11711,8 +11450,7 @@ And catch some hoppers, Hohay. Get enough
 红鹰说着，静了下来。于是那孩子
 勇敢地给自己造了一个
 人的世界，那里没有什么
-要看任性的风色，
-一切都听他的，
+要看任性的风色，一切都听他的，
 倒得其所。全世界的白人
 都被圈在那里，四周旋着
 比大人能猜出的还多的战士。
@@ -11720,7 +11458,7 @@ And catch some hoppers, Hohay. Get enough
 急着找靶的箭的啸叫，
 淹掉了草地鹨的歌、
 逗得三角叶杨在发白的
-叶冠里噸哝的阵风、
+叶冠里嘟哝的阵风、
 一道小瀑布的絮语。
 这些卵石——看！——是疯马和加尔；
 这里乌鸦王在怒，黑月在那里战！
@@ -11732,7 +11470,6 @@ And catch some hoppers, Hohay. Get enough
 直到全倒了。他们的劫数一封，
 小小的胜者就在全场跳舞，
 穿行在人群无声的歌唱中。
-
 这点快意死了，因为这场战役
 有点不对。哀哀地回来了
 另一幅画，黎明突袭的画——
@@ -11750,7 +11487,6 @@ And catch some hoppers, Hohay. Get enough
 “*嘿-嘿*！”红鹰盯着鱼钩说，
 “饵叫它叼了！跑到那边崖上
 捉些蚂蚱来，霍海。捉够了，
-
 ===Original===
 
 And you shall see how fish are caught today!”
@@ -11861,7 +11597,6 @@ Remembered dawn of terror struck him cold.
 Like startled ants that leave a stricken mound
 
 ===Chinese===
-
 就让你看看今天鱼是怎么钓的！”
 孩子没精打采地溜过
 一道哗哗的浅滩，爬上陡坡，
@@ -11878,8 +11613,8 @@ Like startled ants that leave a stricken mound
 冲着渡口打呵欠的
 那道深谷对面的夏延营——好气派！
 人这么多，打起仗来这么强，
-对苏族永远是把忠心的兄弟！
-树挡住了布鲁勒村，可你知道
+对苏族永远是忠心的兄弟！
+树挡住了布吕莱村，可你知道
 它从这头到那头足有半箭之地。
 然后奥加拉拉占了一道河湾，
 米尼康朱接着又占一道。
@@ -11913,10 +11648,10 @@ Like startled ants that leave a stricken mound
 它热得发白，瞪着一副怪眼神——
 全是脸！风把它的头发吹没了。
 它像是害怕；太阳也会怕似的！
-他眎眼透过飞沙往下
+他眯眼透过飞沙往下
 扫视城镇。突然，记忆里
 那个恐怖的黎明把他激得冰凉。
-
+像受惊的蚂蚁离开遇灾的蚁冢，
 ===Original===
 
 In silence that is felt as panic sound
@@ -12035,14 +11770,12 @@ Despite the horse’s rearing to the shock
 Of surging men. Boy-hearted warriors took
 
 ===Chinese===
-
 看见的人会把那种寂静
 听成慌乱的声响：女人孩子
 沿着河谷涌过渡口涌向北方；
 到处有人追马，
 另有许多人像赛跑一样
-奔向南边。
-霍海撒腿就跑，
+奔向南边。霍海撒腿就跑，
 家去的一路像只觉出郊狼
 在尾后喘气呜咽的棉尾兔。
 他奔到崖沿，手脚并用下到谷底，
@@ -12057,16 +11790,15 @@ Of surging men. Boy-hearted warriors took
 没有人理。女人们提着枪、
 弓和战棒奔走，尖声喊着
 儿子和丈夫。男人们在鬃毛
-和传说的旋涡里上马，卷进
+和马尾的旋涡里上马，卷进
 飞沙的旋涡里没影；战士们
 穿城赴战的歌唱的风
 越吹越响。霍海张着嘴看，
 直到一只手按上他的后脖颈，
 把他往北一搡，有人喊“*跑！*”
 他窜了。
-
 与此同时，朝太阳那边，
-村尾传来一声枪响，
+在村尾一枪射程之外，
 雷诺的骑兵绕过一道河湾涌来，
 卡宾枪顶在鞍头待放。
 一声军号拖长地叫，腾起大团尘土，
@@ -12098,7 +11830,6 @@ Of surging men. Boy-hearted warriors took
 静得像从被时间遗忘的岩石上
 凿下，任马在人潮的
 冲涌前人立。孩子心的战士们
-
 ===Original===
 
 New courage from the father in his look
@@ -12208,17 +11939,14 @@ But saw the mounting, passed a shouted word
 That groped, a whisper, through the roaring smoke:
 
 ===Chinese===
-
 从他眼中的父辈气概里得了
 新的勇气，在骤然的一阵寂静里听。
 “仇敌在那儿！”他喊。“转身！
 今天就在这儿死！”他骑到哪儿，
 哪儿的男人们就被吸在他身后，
-涌向前去。
-溃逃的恐惧仿佛
+涌向前去。溃逃的恐惧仿佛
 这时追上了停住的骑兵。欢呼停了。
-他们右手依托沿河的
-树林下马，左边是
+他们右手依托沿河的树林下马，左边是
 里斯人，朝河谷横抛出
 一道喷火的坝。急切的人群
 在正面越挤越厚，像河道里的堵塞，
@@ -12252,7 +11980,7 @@ That groped, a whisper, through the roaring smoke:
 就在雷诺身边——从战斗的蹲伏里
 直起身，听见他惨叫，
 看见他挨的那处伤
-把脑浆喷在摀着的手指间。
+把脑浆喷在捂着的手指间。
 随后他像溺水的人一样
 举着手沉了下去。近处
 作战的人说，少校那张
@@ -12266,7 +11994,6 @@ That groped, a whisper, through the roaring smoke:
 右翼有些人没听见，
 只看见有人上马，传开一声喊，
 那喊声像耳语，在轰响的硝烟里摸索：
-
 ===Original===
 
 “We’re going to charge!” And where it fell, it broke
@@ -12377,15 +12104,13 @@ Spent horses skittered back to strive again,
 Red-flanked and broken-hearted. Many bore
 
 ===Chinese===
-
 “我们要冲锋了！”这话落在哪儿，
 哪儿残破的战线就断。
 人们往后面爬，后面惊跳的
 马匹恐惧地嘶叫，
 挣着它们“四骑”的拴系——也不全白挣，
 因为整组整组的四马，衔铁连着缰绳，
-从苏族风暴的晦冥里
-倒栽着冲下坡去。
+从苏族风暴的晦冥里倒栽着冲下坡去。
 谁运气好抢到，最近的空鞍
 就是谁的。溃逃还是冲锋——
 有什么要紧？沿着河边，
@@ -12393,8 +12118,7 @@ Red-flanked and broken-hearted. Many bore
 一片鼎沸。退即是攻，
 攻即是逃。在尘嚣滚滚、
 一路播死的小角河上游，
-懦夫和勇士那一刻
-浑然是一个。
+懦夫和勇士那一刻浑然是一个。
 正午的暝色里，河曲四周
 透进一缕嘲弄的晨光，
 丢了马的骑兵从战斗的
@@ -12414,22 +12138,20 @@ Red-flanked and broken-hearted. Many bore
 死掉！是怯是战，
 迷失在正午的夜的异象里，
 骑兵们挣扎着摸索一个渡口。
-可人群的压力越逼越左，
-直到陡岸的河横在
+可人群的压力越逼越左，直到陡岸的河横在
 他们面前，前面耸起的断崖
 对被罚下地狱的人就像
 天国的穹顶。一缩神的工夫，
 洪流里就塞满了没腹
 扑腾的人和马；后面的
-推搪着、纵身叠下来，泻成瀑布。
+推搡着、纵身叠下来，泻成瀑布。
 千声万调的疼痛
 在扫过喷涌河水的枪雨里，
 一阵接一阵，唱成杂曲。
 许多杀红了眼的苏族人
 跟着扎进水里。疯子在洪流里扭打，
 在流水里翻滚，带着血道子，
-一同痛饮，喝了个够。
-这时爬上对岸，
+一同痛饮，喝了个够。这时爬上对岸，
 被猎的骑兵们撞上一道陡坡，
 那更宜于大角羊逃命，
 而不是马；一条窄窄的马道
@@ -12437,7 +12159,6 @@ Red-flanked and broken-hearted. Many bore
 立刻塞满了牲口和人。
 力竭的马滑下来再试，
 两胁通红，心都碎了。许多马驮着
-
 ===Original===
 
 Their riders where no horse had gone before,
@@ -12549,7 +12270,6 @@ Now the feeble and the young,
 The mothers and the maidens, terror-flung
 
 ===Chinese===
-
 它们的骑手，去到马从未去过、
 也永不会去的地方。子弹耙着坡，
 从谷底到希望的高处，
@@ -12572,7 +12292,6 @@ The mothers and the maidens, terror-flung
 不动声色的羊倌，在乱转的
 羊群里，用安抚或打气的话、
 或讥刺的冷语维持着秩序。
-
 这时，从小角河谷下游的镇子，
 狂野的哭喊传来消息：
 又一支军队正从东边
@@ -12587,7 +12306,6 @@ The mothers and the maidens, terror-flung
 洪流眼看就要决口！
 什么都无从知道，他们却知道了最坏的，
 并且因为谁也看不见而看得更清。
-
 随后，一片飞掠的敬畏
 破开人群，像乌云奔涌的
 愁惨玉米地上一方日光，
@@ -12595,7 +12313,7 @@ The mothers and the maidens, terror-flung
 在疯马那匹人立的白脸菊花青
 面前退开的人们，眼睛亮了。他们多认得
 苏族那精瘦迅疾的战斗之魂啊，
-那双巫眼，那张清瘭瘦削的脸，
+那双巫眼，那张清癯瘦削的脸，
 尽管汗冲的战画和征尘满身，
 却被体内的一场燃烧变了容！
 老人们会在时间的余晖里
@@ -12608,7 +12326,6 @@ The mothers and the maidens, terror-flung
 铺开的云里，是几千人。
 这时，老弱和孩童，
 母亲和少女，被恐怖抛掷着
-
 ===Original===
 
 Beyond the lower village to the west,
@@ -12725,7 +12442,6 @@ He’d best be doing something pretty quick
 Or there’d be Custer with a pointed stick
 
 ===Chinese===
-
 逃到下游村子更西边的地方，
 他们看见士兵在镇子那头
 一道山脊上耸现，四人一排
@@ -12755,8 +12471,7 @@ Or there’d be Custer with a pointed stick
 且退且上，缩小、消失
 在山顶一团旋卷的云里。
 而河谷仍在稳定地喷着
-战士的双重洪流。
-随后一声呐喊
+战士的双重洪流。随后一声呐喊
 环住战场，整个场景
 在滚动的尘里熄灭——仿佛山顶下
 点着了一座矿，它喷出的
@@ -12765,7 +12480,6 @@ Or there’d be Custer with a pointed stick
 歪箭摸索着找靶的山脊。
 而从中央黑暗里掷出的马匹，
 驮着空鞍，朝着白昼冲锋。
-
 与此同时，四英里外雷诺的山上，
 人们望见引发一阵欢呼的景象：
 本廷的枣红马、黑马和栗色马，
@@ -12786,8 +12500,6 @@ Or there’d be Custer with a pointed stick
 “少校到底在等什么？
 他最好快点动手，
 不然卡斯特就要拿着尖头棍
-来找他了！”几个胆大的这样咕哝。
-
 ===Original===
 
 To look for him!” So growled a bolder few.
@@ -12903,8 +12615,7 @@ Just then the fleeing troops of French and Wier
 Came roaring down across a ridge in front
 
 ===Chinese===
-
-几个胆大的这样咕哝。
+来找他了！”几个胆大的这样咕哝。
 可许多人想的招数也不过是
 躲开那些杀人的铅黄蜂——
 山上的狙击手一阵一阵
@@ -12935,7 +12646,7 @@ Came roaring down across a ridge in front
 离那片午后提前入夜的
 昏黑天空两英里，
 他们在一处俯瞰四野的高地
-停下，眎眼透过前面的尘雾，
+停下，眯眼透过前面的尘雾，
 糊涂了。因为死者般的寂静
 已经落在了那边——只是偶尔
 几声枪响。一小群一小群骑马的人——
@@ -12963,7 +12674,6 @@ Came roaring down across a ridge in front
 恰在这时，法伦奇和韦尔
 溃下来的队伍吼着
 从前面的山脊上冲过
-
 ===Original===
 
 And, close upon their heels, the howling hunt
@@ -13075,14 +12785,11 @@ To see what anguish moaned. The wind went down﻿—
 A lull of death. But yonder in the town
 
 ===Chinese===
-
 紧跟着脚跟，嚎叫的围猎
-把坡顶搅得更暗。
-戈弗雷眼看要是全队
-都从那几千人面前逃跑、
-白丢一次大胜，就没什么指望了，
-便下马展开
-步战队形，把马匹送了回去。
+把坡顶搅得更暗。戈弗雷眼看要是全队
+都从那几千个因大胜而狂喜的
+敌人面前逃跑，就没什么指望了，
+便下马展开步战队形，把马匹送了回去。
 就这样，他硬顶着攻击的锋头，
 像一头受伤的熊缓缓退却，
 四面八方是狂吠的狗，
@@ -13105,13 +12812,12 @@ A lull of death. But yonder in the town
 本廷怎样像看风景看入了迷，
 从容不迫、一脸约翰逊式的
 威严，叼着畅吸的石楠木烟斗
-沿他的战线遛达；华莱士、韦尔
+沿他的战线溜达；华莱士、韦尔
 和那边的戈弗雷，只怕“怕”字，
 怎样在士兵中间走动打气。
 有人还记得 M 连的快乐杰克，
 他那一阵一阵的大笑
-怎样化开了恐怖的霜，虽然
-他那份快乐看着
+怎样化开了恐怖的霜，虽然他那份快乐看着
 与其说像英雄，不如说像傻子。
 还有一次，据说一头驮弹药的骡子
 挣脱了，边跑边叫，
@@ -13134,7 +12840,6 @@ A lull of death. But yonder in the town
 受惊的星星从东边探头，
 看是什么在哀号。风息了——
 死亡般的一阵平息。可那边的镇子里
-
 ===Original===
 
 All night the war drums flouted that despair
@@ -13247,7 +12952,6 @@ Men croaked about it. Better to be killed
 Half way to yonder joy than perish grilled
 
 ===Chinese===
-
 战鼓整夜嘲弄着山上
 那片绝望，跳舞的人在冲天的
 火光里，把涂彩的黑暗
@@ -13255,8 +12959,8 @@ Half way to yonder joy than perish grilled
 末日云雀开口。沉重的眼皮
 常在山脊的鼠尾草里
 看见军队的影。谁喊一声“看！”
-一指，大家就欢呼克鲁克
-或特里来了；军号
+一指，
+大家就欢呼克鲁克或特里来了；军号
 对着嘲弄的回声吹。当病态的
 希望死了，他们闷头苦干起来，
 用盘子和水杯刨着
@@ -13265,14 +12969,12 @@ Half way to yonder joy than perish grilled
 躺着一些赢得了永远
 免工权利的人；许多人喘着
 干更难的活，那活计的工钱
-是再没什么可买。
-那一圈人都像将死的人，
+是再没什么可买。那一圈人都像将死的人，
 凄凄惶惶地在死人中间忙——
-人人自任司阍。恐惧使他们
+人人自任掘墓人。恐惧使他们
 暴躁，他们谈论卡斯特，
 抱怨着那个已经登上
-名声之唇、就要化作
-不朽号音的名字。
+名声之唇、就要化作不朽号音的名字。
 因为没人猜到，迟迟不肯上来的月亮
 此刻正满脸惊惶地
 俯读着那边：赤裸的尸身
@@ -13293,7 +12995,7 @@ Half way to yonder joy than perish grilled
 咆哮着猛拽，夹紧尾巴
 顶着这场绝不爱草的雨；
 倒下、翻滚的不在少数。
-这样的早晨，还算什么夜？
+如此早晨，入夜又将如何？
 因为敌意的天光
 助长着狂怒，战斗升级了。
 那天，连太阳都像是苏族的。
@@ -13302,14 +13004,10 @@ Half way to yonder joy than perish grilled
 人们就嚼起草根来讨一点慰藉。
 裸露在太阳恶毒的正午恶意下，
 伤员们谵妄着要水。远在山下，
-凉着高山的融雪，
-河水闪着光；人们嗅着
+凉着高山的融雪，河水闪着光；人们嗅着
 尸体在地狱的炖锅里发胀的
 气味，沙哑地念叨着它。
-半路死在那份喜悦里，
-也好过夹在那张
-土地与灼空的烤架上烤死！
-
+半路死在那份喜悦里，也好过被生生烤死，
 ===Original===
 
 Between that grid of earth and burning air!
@@ -13422,14 +13120,12 @@ Lay hidden from the watchers on the hill;
 And like the shadow of a monster ill
 
 ===Chinese===
-
 夹在那张土地与灼空的烤架上！
 于是十九名骑兵志愿去跑
 一场可怖的赛跑。跑的人里
 第二十个，看不见、比人还快，
 用危险的四蹄撩着尘土，
-追着拼命奔向河边的
-取水小队。一个骑兵
+追着拼命奔向河边的取水小队。一个骑兵
 挨了一枪，晕晕地栽倒，
 他的行军锅一路蹦跳着
 追赶前面的伙伴。
@@ -13439,8 +13135,7 @@ And like the shadow of a monster ill
 抽成一片飞沫；因为那边的
 灌木里有苏族守望，却不敢扑上来，
 因为崖上有神枪手。
-贪喝的人喝够了，
-提着满壶满罐，
+贪喝的人喝够了，提着满壶满罐，
 沿九曲八弯的冲沟挣扎，
 喘上一座不属于名声的高地。
 人们还记得那水；而那几个名字
@@ -13451,8 +13146,7 @@ And like the shadow of a monster ill
 战吼忽然死了。揣着
 狡黠的仇敌下一步会怎样的
 疑虑，士兵们趴着等。
-窒息的午后仍是
-昏厥般的寂静，
+窒息的午后仍是昏厥般的寂静，
 只有一阵低低的、单调的痛，
 蚊蚋围着发臭的
 死者哀鸣。什么也没发生。
@@ -13461,7 +13155,7 @@ And like the shadow of a monster ill
 有些人困得反倒醒着，
 起身壮着胆子伸伸腿，
 山顶上突然炸开一排枪，
-把睡意赶跑、把遛达的人赶回来。
+把睡意赶跑、把溜达的人赶回来。
 来得突然，停得也突然，
 群山又空得跟先前一样。
 一呼一吸地，疲惫的等待
@@ -13470,8 +13164,7 @@ And like the shadow of a monster ill
 正在准备一次总攻。
 马尸上一颗大意的头，
 招来潜伏射手的枪子。
-结局会是什么样？
-连祈求来的黑夜，
+结局会是什么样？连祈求来的黑夜，
 尽管存着怜悯，也未必是朋友。
 这时，傍晚最初的斜光
 让干渴的马喘起来，
@@ -13481,11 +13174,9 @@ And like the shadow of a monster ill
 接一股烟柱，直到整条肥沃的
 河谷都烧起来，烟
 在无风的空气里高高长大，
-在不久前苏族那一英里长、
-瞞过山上瞭望者的
-村子所在的地方；
-像一个病怪物的影子，
-
+在不久前苏族那三英里长、
+瞒过山上瞭望者的村子所在的地方；
+像一场巨祸投下的阴影，
 ===Original===
 
 Untimely gloaming fell across the height.
@@ -13543,7 +13234,6 @@ For who could doubt that news of Terry near
 Had driven off the foe?
 
 ===Chinese===
-
 不合时宜的暮色落过高地。
 然而除了远山山顶上
 光的衰微，什么也没发生。
@@ -13564,8 +13254,7 @@ Had driven off the foe?
 两翼流动着骑手的暗影——
 整个苏族村子携着光逃向
 大角山脉泛白、低伏
-在南天的地方！
-军马嘶鸣，
+在南天的地方！军马嘶鸣，
 给主人发出的欢呼添声。
 驮骡唱起它们唯一会唱的歌。
 不久前还同苏族相熟的山顶，
@@ -13573,12 +13262,9 @@ Had driven off the foe?
 宣布改换了效忠。
 谁还能怀疑，是特里逼近的消息
 把仇敌赶跑了呢？
-
 ## XIII The Twilight / 十三 暮色
 
-## XIII The Twilight /
 
-## XIII The Twilight / 
 ===Original===
 
 Moon wore by,
@@ -13692,7 +13378,6 @@ And so it was that, marching down the Tongue,
 The Gray Fox, seeking for the hostile bands,
 
 ===Chinese===
-
 月亮磨损着过去，
 在七月无雨的衰减里，
 一万颗心在山溪边不安——
@@ -13702,8 +13387,7 @@ The Gray Fox, seeking for the hostile bands,
 连孩子们都失了玩耍的心，
 被一件未见之物的影子慑住，
 像鹌鹑被一片翅膀的影子
-吓住了，它预告天上
-一扑的恐怖。
+吓住了，它预告天上一扑的恐怖。
 他们在最勇的父亲眼里看见了
 那影子——在最温柔的母亲脸上；
 不知道一个种族身上正落下
@@ -13713,8 +13397,7 @@ The Gray Fox, seeking for the hostile bands,
 如今同一切光荣、古老、
 亲爱、永远离开苏族的东西
 归成了一样。因为被猎的
-草原之民如今知道
-灰狐在鹅溪的营地
+草原之民如今知道灰狐在鹅溪的营地
 长到了多大；知道黄石河沿线
 骑马的兵和步行的兵——
 一大群——弄来了车载炮，
@@ -13725,27 +13408,24 @@ The Gray Fox, seeking for the hostile bands,
 大口就要合拢来咬。
 除了逃还有什么指望？
 往哪儿逃？哦，世界如今窄了！
-南边、东边，犁像耗子啮嗌，
+南边、东边，犁像耗子啮噬，
 只给他们剩下一小截路了。
 永不化的雪山
 把西边砌死。北边的雾霭外，
 躺着一片风俗陌生的土地，
-黑舌头和外族的眼。
-像水守着旧河道、
+黑舌头和外族的眼。像水守着旧河道、
 渴望着深处，无家的人群
 走上了古老的路。
 从崖到崖，玫瑰蕾河谷里
 淌着他们几英里的马群；
-身后，披松的山峰
-夜里是吞天的火炬，
-白天是滚动的阴霾；
-一路点着的草原
+身后，披松的山峰夜里是吞天的火炬，
+白天是滚动的阴霾；一路点着的草原
 凶恶地开花、变黑。正午是暗的，
 夜是无星的，逃亡的草地鹨
 忘了早晨。在蓝石河流过的地方，
 他们的尘土向东；
-他们一路播下的种子，太阳
-也难得看见，那是拿黑色饥馑
+因为他们一路播下的火种遮天蔽日，
+太阳也难得看见他们行进——那是拿黑色饥馑
 去刈后方的草原荒寂，
 连乌鸦都不放过。
 溪河像害了热病，断流了，
@@ -13754,7 +13434,6 @@ The Gray Fox, seeking for the hostile bands,
 哦，那些任何春天都无法催年轻的记忆！
 就这样，灰狐顺着汤河下行，
 寻找敌对的部落，
-
 ===Original===
 
 Saw nothing but the desolated lands
@@ -13868,7 +13547,6 @@ Of prowling hostiles. ’Twas enough for Crook.
 Half-heartedly the ragged column took
 
 ===Chinese===
-
 只看见黑到天边的
 荒废之地；等一个沉闷的星期
 把他带到蓝石溪口，
@@ -13881,9 +13559,7 @@ Half-heartedly the ragged column took
 克鲁克的骑兵步兵
 朝那里压去，驮骡为求快
 减了载，鞍上只有
-够半个月的口粮。
-
-燃烧的八月围着
+够半个月的口粮。燃烧的八月围着
 苦熬的团队衰减。下雨了——
 一场湿透、阴冷的连绵的雨——
 仿佛元素们诅咒过这片平原，
@@ -13902,8 +13578,7 @@ Half-heartedly the ragged column took
 岔向南北的小马踪迹
 和切线的帐篷杆道越来越多，
 显出被猎的人像鹌鹑
-在可畏的猎手面前四散。
-他们仍旧向东
+在可畏的猎手面前四散。他们仍旧向东
 蹒跚，靠一股狠劲养着，
 过了一条在泥里效颦、
 却顶着那吞下它的巨洪之名的小河。
@@ -13918,8 +13593,7 @@ Half-heartedly the ragged column took
 绕行，到骆驼峰和玫瑰蕾山
 俯望“心”河源头的地方。
 到这里，漫长的追击
-似乎终究落了空。
-疯马和加尔的大队
+似乎终究落了空。疯马和加尔的大队
 在那片上帝抛弃的地方
 消失了，同累垮的追兵
 赛起了跑，对手是比人
@@ -13930,7 +13604,6 @@ Half-heartedly the ragged column took
 躺着德德伍德，没有防备
 游荡敌队的侵扰。这理由对克鲁克
 足够了。褴褛的纵队没精打采地
-
 ===Original===
 
 The way of duty.
@@ -14048,18 +13721,14 @@ Were stricken barren even as with fire.
 And so they reached the place of their desire,
 
 ===Chinese===
-
-走上了尽职之路。
-而仇敌出现了！
+走上了尽职之路。而仇敌出现了！
 在层层的、岁月凿刻的瘦崖
 像一座神造的竞技场、
 看守住兔子唇河摸向大海的地方，
 在湿透的天空的滴沥和
-泥泞里，战斗狂烧；
-那些在太初的寂静里
+泥泞里，战斗狂烧；那些在太初的寂静里
 老过千年的存在，看见这景象
-也喊出声来。
-直到步枪把夜的前脸
+也喊出声来。直到步枪把夜的前脸
 割出一道道血淋淋的口子，
 他们才打完；
 黑暗就是它的结局，还有疑惧
@@ -14079,8 +13748,7 @@ And so they reached the place of their desire,
 不如说更像一场无能为力的梦——
 一片阴郁的平川，无边无际地
 迷失在大雨的纱幕里。
-憔悴的营朝那里
-挣扎。寒雨不停地
+憔悴的营朝那里挣扎。寒雨不停地
 抽打。穿过一里又一里的泥沼，
 人们散着走进没有火的营地，
 就着血色生吞宰杀的战马；
@@ -14088,8 +13756,7 @@ And so they reached the place of their desire,
 都撒着在沼泽里等死的鸦食。
 雾的森林里，疯马在
 他们四周潜行，一头渴血的
-美洲狮；后卫在烂泥里的
-苦战也难得把
+美洲狮；后卫在烂泥里的苦战也难得把
 闷头赶路的人唤到前面来。
 鹿耳峰在大雨里隐现；
 干草垛山从右边悄悄溜走；
@@ -14113,7 +13780,6 @@ And so they reached the place of their desire,
 还长着草的隐蔽小洼地，
 像遭了火一样绝了草。
 就这样，他们到了心愿之地，
-
 ===Original===
 
 The deep-carved valley where the Powder flows.
@@ -14229,10 +13895,8 @@ To nowhere; and he scarcely ate at all;
 And there was that about him like a wall
 
 ===Chinese===
-
 波德河流过的深凿的河谷。
-这里总该有安宁了。
-可当大雪轰隆隆压到
+这里总该有安宁了。可当大雪轰隆隆压到
 挤挤的村子、啃三角叶杨
 啃瘦了的小马被杀去下锅时，
 钝刀来了，那位伟大的夏延人。
@@ -14244,8 +13908,7 @@ And there was that about him like a wall
 都在他身上；他身后那群
 绝望的几百人——凡是血肉
 能缺而又活着的，没有一样不缺。
-婴孩微弱的啼哭
-给钝刀讲的故事开了刃。
+婴孩微弱的啼哭给钝刀讲的故事开了刃。
 “打了一仗，”他说。
 “我把冬村扎在柳溪上游。
 那里的山高。一道峡谷
@@ -14261,8 +13924,7 @@ And there was that about him like a wall
 是黑夜，我们就在燃烧的
 帐篷的光里同他们打，
 直打到村子丢了，
-我们的一切富足都丢了。
-霜咬得狠，
+我们的一切富足都丢了。霜咬得狠，
 我们大多数人是光着身子
 从被窝里逃出来的。
 如今我们的许多小家伙
@@ -14292,7 +13954,6 @@ And there was that about him like a wall
 对着那条通向乌有的空路
 出神；他几乎什么都不吃了；
 他身上有一种东西像一堵墙，
-
 ===Original===
 
 To shut men out. He seemed no longer young.
@@ -14403,7 +14064,6 @@ Self-eaten by a silent, toothless rage
 That only made the watching sentry smile.
 
 ===Chinese===
-
 把人挡在外面。他显得不再年轻。
 荒凉的一月找到他们时，
 他们正在汤河上给马群
@@ -14414,31 +14074,25 @@ That only made the watching sentry smile.
 逃无可逃的饥饿之城；
 还能往哪儿去呢，让小马
 在雪里刨着、越刨越瘦？
-绝望使他们强大，
-他们在河谷上方一座
-高高的山顶上等着。
-铅灰色的原始黎明
+绝望使他们强大，他们在河谷上方一座
+高高的山顶上等着。铅灰色的原始黎明
 显出一条鳞甲的蛇，
 在下面白色的原野上爬。
 它不慌不忙地近了，
 化成一队霜须的人，
-肩枪随着脚步踏霜那
-忧郁的笛声摆动；
-车轮在后面尖声唱。
-士兵们生起火，
+肩枪随着脚步踏霜那忧郁的笛声摆动；
+车轮在后面尖声唱。士兵们生起火，
 吃着热腾腾的早饭，像在说：
 “急什么？天还早，
 我们来干的事有的是工夫。”
 苏族的人群眼巴巴
 望着他们吃；知道他们喊
 “多吃点！你们再也吃不着了！”
-不过是白白压住
-自己的疑虑。
+不过是白白压住自己的疑虑。
 事实不然；那些是魔鬼一样的人，
 什么都不需要，又难得杀死。
 车载炮朝山上一口口
-尖声吠，咬着山顶，
-总是连放两响；
+尖声吠，咬着山顶，总是连放两响；
 踩着冰雪往上爬的，
 顽强、没有一丝惧色的，
 是迈尔斯的步兵。他们不欢呼，
@@ -14448,8 +14102,7 @@ That only made the watching sentry smile.
 背着孩子仍在战斗的
 苏族缓缓退让。风刮起来了，
 一阵疾行的西北风，夹雪
-盲眼，他们就在那野白
-的暮色里逃了。
+盲眼，他们就在那野白的暮色里逃了。
 可等他们到小波德河源头时，
 他们那一点点家当丢得那样多，
 饥饿和严寒干得那样出色，
@@ -14463,13 +14116,10 @@ That only made the watching sentry smile.
 带着威风的话来了。他腮帮子
 饱满，肚子滚圆。他讲起
 坐牛和加尔如何吃了败仗，
-被远远赶过了
-界线；讲起红云如何
+被远远赶过了界线；讲起红云如何
 未老先衰——笼里的一头美洲狮，
-被无声的、无牙的怒
-慢慢咬着自己，
+被无声的、无牙的怒慢慢咬着自己，
 只叫看守的哨兵看了发笑。
-
 ===Original===
 
 And still the story saddened. All the while
@@ -14520,29 +14170,23 @@ That I am only waiting for a thaw
 To bring my people in.”
 
 ===Chinese===
-
-故事还在往伤心里走。
-这一向，四散的苏族
+故事还在往伤心里走。这一向，四散的苏族
 正不断投进来，用士兵发的
-粮食救自己的孩子，
-放下枪，讲和。
-他讲钝刀的怒火如何
-没熄，反倒就着
+粮食救自己的孩子，放下枪，讲和。
+他讲钝刀的怒火如何没熄，反倒就着
 士兵的口粮越烧越旺；
 讲他的人民如何养肥了，
 胸口焐着对疯马的恨。
 还有比这些更多的人
 只等草绿——卢普的波尼人、
-尤特人、温内巴戈人和乌鸦人、
+尤特人、温内巴戈人和克劳人、
 肖肖尼人、班诺克人和阿拉帕霍人，
 外加许许多多的达科他人！
 “你说，疯马的人
 拿什么抵挡他们全体？”
-智者斑尾说。
-另一位眼睛里带着那道
+智者斑尾说。另一位眼睛里带着那道
 只有死才能解的古老的谜，
-久久地看，先看
-错了理的胖子，
+久久地看，先看错了理的胖子，
 又看占着理的饿汉，
 找到了回答：“我能打！
 我能打到我们全部死光。
@@ -14550,7 +14194,6 @@ To bring my people in.”
 “我打不了。把你看见的告诉灰狐；
 说我只是在等一场解冻，
 把我的人民带进来。”
-
 ## XIV The Death of Crazy Horse / 十四 疯马之死
 ===Original===
 
@@ -14671,22 +14314,16 @@ That spread along the clutter of the trail
 Until the last bent straggler sang alone;
 
 ===Chinese===
-
-事就这样成了。
-春天找到罗宾逊堡里
+事就这样成了。春天找到罗宾逊堡里
 等待的人，比小波德河
-知道得早半个月；
-边境全线仍然不安，
-怕疯马受着传信雁阵的
-诱惑，去加入春天的
+知道得早半个月；边境全线仍然不安，
+怕疯马受着传信雁阵的诱惑，去加入春天的
 绿色叛乱。四月来了，
 他那不败的名字又一次
 乘风而行。西部别出心裁，
-把东部对北部
-所知的猜测铸成了真理。
+把东部对北部所知的猜测铸成了真理。
 急着受骗的、等待的南部
-一步步信了更野的版本。
-四月磨完了；
+一步步信了更野的版本。四月磨完了；
 轻快的信使一天天到来，
 带着事实的四分之一便士
 铸币，慢慢地买到信任，
@@ -14694,19 +14331,14 @@ Until the last bent straggler sang alone;
 廉价黄金。因为，朝北边
 那片因迟迟不来的事变
 而阴沉着脸的秘天望去，
-谁一说起疯马，就听见
-万只蹄音。
+谁一说起疯马，就听见万只蹄音。
 可是在那边，有乌鸦和
 郊狼为他哀荣的排场喝彩，
-最后一位伟大的苏族人
-骑向他的失败。
-这时他的人民在冻雨里
-挤作一团，在狗溪与
-小波德河相会的地方。
-面孔被饥饿的磨石
+最后一位伟大的苏族人骑向他的失败。
+这时他的人民在冻雨里挤作一团，在狗溪与
+小波德河相会的地方。面孔被饥饿的磨石
 越磨越尖，在斜打的冷雨里
-沉默，他们零零落落地
-穿过烧黑的平原，
+沉默，他们零零落落地穿过烧黑的平原，
 在那里，神秘地古老的
 英岩峰掠开一幅云的
 帷幕来观看，带着时间
@@ -14724,8 +14356,7 @@ Until the last bent straggler sang alone;
 还是像从前一样涌向北方，
 多么伤心！猫声鸟骂苏族人，
 白骂；怯生生的绿霸鹟
-问他们，白问；
-他们也听不得鸣鹤，
+问他们，白问；他们也听不得鸣鹤，
 也不理会高天雁阵唤他们来。
 冬天不受欢迎的流落儿，
 灰扑扑、闷声不响，
@@ -14742,7 +14373,6 @@ Until the last bent straggler sang alone;
 哭喊沿着乱糟糟的队伍
 传开，直到最后一个
 佝偻的掉队者独自在唱；
-
 ===Original===
 
 And camp dogs, hunger-bitten to the bone,
@@ -14859,25 +14489,19 @@ With Howard’s eager squadrons in pursuit,
 Across the mountains of the Bitter Root
 
 ===Chinese===
-
 营狗饿得只剩一把骨头，
 哀声控告着天；
 可驮重的小马仍旧沉默，
-鼻子拱着地，苦干着去瞞乌鸦——
-饥馑像个促狭鬼，
-把那些马开成一个
-惨烈的玩笑。
-疯马就这样带着
-两千个乞丐进来了。
-喧声落了，
+鼻子拱着地，苦干着去瞒过乌鸦——
+饥馑像个促狭鬼，把那些马开成一个
+惨烈的玩笑。疯马就这样带着
+两千个乞丐进来了。喧声落了，
 虽然这里那里还有狗在吠，
 因为此刻，那个被命运
 作践的伟人下了马，
-面对两排沉默的士兵，
-钢与铜的光芒使
+面对两排沉默的士兵，钢与铜的光芒使
 他们倨傲。他站了一小会儿，
-仿佛在一座闹鬼的
-人和步枪的林子里，
+仿佛在一座闹鬼的人和步枪的林子里，
 四面全是瞪着的眼睛。
 他们看见一个巨人，
 缩成了一个中士的个头。
@@ -14888,53 +14512,42 @@ Across the mountains of the Bitter Root
 同志的脸，出奇地硬，
 都转向他！他苦笑了一下，
 像孩子被抓了现行时
-那种没底的讨好；
-解下头上的战冠，
+那种没底的讨好；解下头上的战冠，
 掷在地上。“我是为和平来的，”他说；
 “现在让我的人民吃饭吧。”
-就这一句。
-
-夏天熟了。秋的先兆
+就这一句。夏天熟了。秋的先兆
 如今只差雁阵一飞。
 秋麒麟已把火把燃亮，
 迎着霜的幽灵般的逼近。
 有一个人，久久咀嚼着
 失去的与生俱来的权利，
 回忆了又回忆。哦那样的时光：
-清晨整片草原世界
-白茫茫一片霜，
+清晨整片草原世界白茫茫一片霜，
 帐篷的烟笔直上升，
-迎着娜娜来迟、好去
+迎着姗姗来迟、好去
 快活围猎的阳光！哦那些
 日子，那些日子：风在远处
 蓝色的雾霭里屏息，
-听深草的河谷涨满
-渐渐远去的母牛，
+听深草的河谷涨满渐渐远去的母牛，
 公牛的雷滚过群山！
 交给欢宴的夜：滚圆的大月
-笑吟吟爬上东天，
-听鼓、听跳舞的脚、
+笑吟吟爬上东天，听鼓、听跳舞的脚、
 听女人们高亢甜润的
-盖过男人的声音！
-疯马忧伤。
+盖过男人的声音！疯马忧伤。
 白人有的任何吃食
 都找不到他啃心的饥饿、
 安慰不了。有人看见
 笼中一头血疯的豹，
-有人看见蠢蠢的赌气，
-因为有些人整天
-眎着眼盯他，等着一个字，
+有人看见蠢蠢的赌气，因为有些人整天
+眯着眼盯他，等着一个字，
 好往他们听见的东西的
 经线里，梭进更黑的纬线。
-随后有一天，
-一个远方战事的飞传
-和叫人惊叹的功业
-撼动了这片土地：
+随后有一天，一个远方战事的飞传
+和叫人惊叹的功业撼动了这片土地：
 内兹珀斯的约瑟夫怎样
 率他小小的一队，
 身后是霍华德穷追的骑兵，
 越过了苦根山，
-
 ===Original===
 
 To Big Hole Basin and the daylong fight;
@@ -15053,13 +14666,11 @@ He spoke believing and he won belief,
 So Crazy Horse went riding down the west;
 
 ===Chinese===
-
 直到大洞盆地那场
 整日的血战；他的女人们
 怎样趁夜奔逃，把小马
 和孩子也一并带了出来。
-哦，苏族里多少颗心
-听得怦怦急跳：听他
+哦，苏族里多少颗心听得怦怦急跳：听他
 怎样打了逃、逃了打，
 过班纳克，跨过比弗黑德
 到亨利湖，被无情地追；
@@ -15069,29 +14680,21 @@ So Crazy Horse went riding down the west;
 造着梦，像休耕的夜
 新播下种的时候；一会儿
 又在黄石河边现身，
-仍不屈服，一步一步
-缩短那一千英里
+仍不屈服，一步一步缩短那一千英里
 隔在一个民族的自由
-和他们的需要之间的
-异乡荒野！
+和他们的需要之间的异乡荒野！
 哦，这故事里有养料，
-喂得活枯萎的心，
-叫它重新壮大！
-还没有，还没有呢，
-古老的族类还没有
+喂得活枯萎的心，叫它重新壮大！
+还没有，还没有呢，古老的族类还没有
 从衰老的地球上绝迹！
-据说，奥加拉拉村子
-传遍这消息的那天，
+据说，奥加拉拉村子传遍这消息的那天，
 疯马身上起了一个变化。
 赢的那么多，输的只有命；
-野牛正随秋南下，
-约瑟夫正沿着去加尔
+野牛正随秋南下，约瑟夫正沿着去加尔
 和坐牛的路打上来！
 谁知道他做的什么梦？
-说他心怀不善的话
-很多：说不定哪天，
-一件蓄谋的事就会在
-苏族里点起一场
+说他心怀不善的话很多：说不定哪天，
+一件蓄谋的事就会在苏族里点起一场
 挡不住的奔溃——人的野火！
 于是恐惧顺着电报线
 来来回回饶舌。那边，
@@ -15099,10 +14702,8 @@ So Crazy Horse went riding down the west;
 大人物们听着——听见小角河
 还在卡斯特劫数的风里咆哮。
 半夜里有军队在幽暗里
-移动，去锁那头兽；
-可当白光破开东天，
-奥加拉拉的村子已经空了，
-疯马不见了！
+移动，去锁那头兽；可当白光破开东天，
+奥加拉拉的村子已经空了，疯马不见了！
 尘土的秋天里，惊惶的骑兵
 来回疾驰，直到整条
 边境都为“那恐怖威胁着
@@ -15120,13 +14721,11 @@ So Crazy Horse went riding down the west;
 把盲目的怒火发泄到
 他们无从知道的靶子上。
 这时带兵的那位开了口：
-“你头上一根头发
-也不会受损伤，只要你
+“你头上一根头发也不会受损伤，只要你
 去罗宾逊待上那么一两天，
 同军队的长官谈一谈。”
 他说得恳切，也赢得了信任，
 于是疯马骑马向西下行；
-
 ===Original===
 
 And neither he nor any trooper guessed
@@ -15243,40 +14842,30 @@ But when a half-breed shouted what he spoke
 The crowd believed, so few had seen the stroke,
 
 ===Chinese===
-
 他、还有任何一个骑兵，
 都没猜到，此刻的厄运
 正把一条车辙纵横的大车道
 变成通往一个更幸福的
-居所的大道：
-那里的死者都活得
-光辉灿烂，夏天永驻，
-野牛永远繁盛。
+居所的大道：那里的死者都活得
+光辉灿烂，夏天永驻，野牛永远繁盛。
 如果更好的那个希望属实，
-那么当这一小队人马
-接近堡垒时，正有一道
-荣耀之门在落日里敞开。
-人挤人的操场，
+那么当这一小队人马接近堡垒时，正有一道
+荣耀之门在落日里敞开。人挤人的操场，
 那种不知怎么不像安宁的
 绷紧的寂静，毛刺刺的
 军队，还有印第安警察，
 摆开了如临大战的阵势！
-哪儿不对？是什么
-推搡着疯马，在闪亮的
-刺刀和眼睛中间疾走？
-一丝讥诮的惊讶
+哪儿不对？是什么推搡着疯马，在闪亮的
+刺刀和眼睛中间疾走？一丝讥诮的惊讶
 扫过他的脸。他同卫兵
 挣扎。卫兵的钳握是钢；
 他们的眼睛又冷又硬——
 像刺刀。有一扇门敞开着。
-军队长官要在里面
-同他谈，一切终将
-好起来！窒息、昏暗的
-室内向他倾泻恐怖。
+军队长官要在里面同他谈，一切终将
+好起来！窒息、昏暗的室内向他倾泻恐怖。
 他眨眼四顾——看见了铁栏。
 哦，从此再不能与星星
-为邻，再不能领受
-太阳单纯的善意！
+为邻，再不能领受太阳单纯的善意！
 是不是一场刚开头的厄运
 的迅疾幻象，向他揭穿了
 一个谎言的可怕用心——
@@ -15299,27 +14888,20 @@ The crowd believed, so few had seen the stroke,
 直刺，疯马一头栽进
 尘土，成了一堆扭动。
 挣扎的短促喧声停了。
-围拢的人们一时
-不祥地静默，听得见
+围拢的人们一时不祥地静默，听得见
 那位伟人躺卧之地四周
-人们的呼吸。这时他
-挣扎着想坐起，眼里
+人们的呼吸。这时他挣扎着想坐起，眼里
 是痛苦睁大的失神的凝视，
 有人喊“*快杀了那个魔鬼！*”
-一声喉音的低吼和一片
-枪机连响在围挤的
+一声喉音的低吼和一片枪机连响在围挤的
 苏族里醒来，许多士兵
-脸都白了。他们太知道
-那一刻会放出多少
-憋久的恨，给这场
-演砸的和平闹剧
-落下一道血的幕。
-有一个人开始讲话；
+脸都白了。他们太知道那一刻会放出多少
+憋久的恨，给这场演砸的和平闹剧
+落下一道血的幕。有一个人开始讲话；
 他的舌头醉着，脸是粉笔色；
 可当一个混血儿喊出
 他讲的话时，人群信了，
 因为看见那一刀的人太少，
-
 ===Original===
 
 Nor was there any bleeding of the wound.
@@ -15429,37 +15011,26 @@ They sat beside the boy and fondled him,
 Remembering the little names he knew
 
 ===Chinese===
-
 伤口也没有流一滴血。
 酋长像是病倒晕过去了；
-歇一歇也许就会好些！
-人们默默看他被抬走，
-一捆松垂的形体，依旧
-亲爱而伟大，只是那
+歇一歇也许就会好些！人们默默看他被抬走，
+一捆松垂的形体，依旧亲爱而伟大，只是那
 蒙着痛汗的尖瘦脸上，
-鬼魂已经探出头来。
-他们把他放在哨站的
-一间办公室里，士兵
-结成一个空心的方阵，
+鬼魂已经探出头来。他们把他放在哨站的
+一间办公室里，士兵结成一个空心的方阵，
 拦住人群。那里的寂静
-越来越深。有一会儿
-那人像是死了，
+越来越深。有一会儿那人像是死了，
 他躺得那样静。西天
-不再流血了；人群里
-暮色开始爬动。
-随后突然，像被旧梦里
-记着的夜警惊出睡眠，
+不再流血了；人群里暮色开始爬动。
+随后突然，像被旧梦里记着的夜警惊出睡眠，
 他挣扎着喊，用一条胳膊
-半撑起身，在灯亮的
-屋子里瞪视四周。
-他脸上灰烬间的一道
-火光熄了。他说话了；
+半撑起身，在灯亮的屋子里瞪视四周。
+他脸上灰烬间的一道火光熄了。他说话了；
 人们俯向他躺着的地方，
 竭力收拢他拼命想说的话，
 他的字喘得那样苦。
 “我在波德河上有我的村子、
-我的马群，那片土地
-全是我自己的。
+我的马群，那片土地全是我自己的。
 我只想让人家别来打扰。
 我不想打仗。灰狐派来
 他的兵。他们走后我们更穷了；
@@ -15476,8 +15047,25 @@ Remembering the little names he knew
 我不想看着我的人民死。
 他们说我杀了长毛，
 他们撒谎。他的兵来杀我们，
-他们就死了。”
-
+他们就死了。”他哽住，打颤，饥饿般
+瞪着眼，像要把这点微光
+用尽。随后，像一个
+感到黑夜攫住自己的孩子，
+觉得哭也无益、反而哭得更野，他扬起一副
+被疼痛和一件将至之事的
+恐怖谱成歌的嗓音。
+“*我要见你，父亲！到我这儿来！*
+*我要见你，母亲！*”一遍
+又一遍，他的呼喊扑打
+门上的黑暗；空心方阵
+之外的幽暗里，颤着绝望的嗓音回答：
+“*我们来不了！他们不让我们来！*”
+可当那歌喉终于喑哑、
+疯马只剩一个名字时，来了一个小小的干瘪
+妇人，跟着一个伛偻的
+老人。他们的眼睛都花了。
+他们坐在孩子身边，
+摩挲着他，回想起那些他曾熟知的小名，
 ===Original===
 
 Before the great dream took him and he grew
@@ -15514,49 +15102,20 @@ Assume the daylong sorrow of the crows,
 These many grasses and these many snows.
 
 ===Chinese===
-
-他哽住，打颤，饥饿般
-瞪着眼，像要把这点微光
-用尽。随后，像一个
-摸到黑夜攫住的孩子，
-觉得哭也无益、反而
-哭得更野，他扬起一副
-被疼痛和一件将至之事的
-恐怖谱成歌的嗓音。
-“*我要见你，父亲！到我这儿来！*
-*我要见你，母亲！*”一遍
-又一遍，他的呼喊扑打
-门上的黑暗；空心方阵
-之外的幽暗里，颤着
-绝望的嗓音回答：
-“*我们来不了！他们不让我们来！*”
-可当那歌喉终于喑哑、
-疯马只剩一个名字时，
-来了一个小小的干瘪
-妇人，跟着一个伛偻的
-老人。他们的眼睛都花了。
-他们坐在孩子身边，
-摩挲着他，念着大梦
-攫住他、把他养成
-这般伟大之前，他还
-懂的那些小名。妇人把
+在大梦攫住他、使他变得
+这般伟大之前。妇人把
 一只人人畏惧过的手
 按在胸前，摇着，哼起
 一支小小的催眠曲。
-那边村子里，整夜
-黑暗里都是哀声。
+那边村子里，整夜黑暗里都是哀声。
 当早晨听见草地鹨歌唱，
 最后一位伟大的苏族人
-默默地上路了。
-他躺着的马拖前头，
+默默地上路了。他躺着的马拖前头，
 一个老人踉跄走着。
-灵床的上方，一个
-皱纹满脸的小妇人
+灵床的上方，一个皱纹满脸的小妇人
 殿后，没有一点声音，
 眼里没有一点东西。
 谁知道他孤零零躺在
-劣地里哪一座崩毁的
-山顶？郊狼在四周
-逡巡，鸮的声音接过
-乌鸦整日的哀伤，
+劣地里哪一座崩毁的山顶？郊狼在四周
+逡巡，鸮的声音接过乌鸦整日的哀伤，
 一年又一年，一雪又一雪。

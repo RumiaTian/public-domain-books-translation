@@ -100,7 +100,7 @@ And with an appreciative chuckle, Charteris sank beside me upon the bench.
 
 「我可爱的小朋友！原来你脑袋上也长着一条舌头。」
 
-「可你难道想象不出来么——圆桌骑士们聚在亚瑟王时代相当于俱乐部的地方，怎样议论兰斯洛特与圭内维尔的风流案子？还一边偷偷嗤笑？拉莫拉克还煞有见地地指出，利奥德格朗斯家的人骨子里历来有一股歪劲儿？又或者，一位罗马主妇在鸡贩摊前捅了捅鸡肋，对身旁的邻居搭话：『唉，格拉古太太，人家都说，安东尼迷那位出了名的埃及女王，简直迷得魂儿都没了。瞧那厚脸皮的货色，听说法色还泥糊糊的；当然啦，她跟凯撒闹过那么一场之后，名声也差不多荡然无存了。哦，这倒提醒我，听说你家小盖乌斯又犯哮吼了。要说*我*的家常法子呢』——如此这般，她们再摇摇摆摆地前去问芦笋的价钱。
+「可你难道想象不出来么——圆桌骑士们聚在亚瑟王时代相当于俱乐部的地方，怎样议论兰斯洛特与圭内维尔的风流案子？还一边偷偷嗤笑？拉莫拉克还煞有见地地指出，利奥德格朗斯家的人骨子里历来有一股歪劲儿？又或者，一位罗马主妇在鸡贩摊前捅了捅鸡肋，对身旁的邻居搭话：『唉，格拉古太太，人家都说，安东尼迷那位出了名的埃及女王，简直迷得魂儿都没了。瞧那厚脸皮的货色，听说肤色还泥糊糊的；当然啦，她跟凯撒闹过那么一场之后，名声也差不多荡然无存了。哦，这倒提醒我，听说你家小盖乌斯又犯哮吼了。要说*我*的家常法子呢』——如此这般，她们再摇摇摆摆地前去问芦笋的价钱。」
 
 ===Original===
 Charteris said: “Well! we need not go out of our way to meddle with the affairs of others; the entanglement is most disastrously apt to come about of itself quite soon enough. Yet a little while and Lancelot will be running Lamoracke through the body, while the King storms Joyeuse Garde; a few months and your Roman matron will weep quietly on her unshared pillow﻿—not aloud, though, for fear of disturbing the children﻿—while Gracchus is dreadfully seasick at Actium.”
@@ -116,7 +116,7 @@ Charteris said: “Well! we need not go out of our way to meddle with the affair
 “Nor does anything else. This fact is the chief charm of life. You will presently find, I think, that living means a daily squandering of interest upon the first half of a number of two-part stories which have not ever any sequel. Oh, my adorable boy, I envy you tonight’s misery so profoundly I am half unwilling to assure you that in the ultimate one finds a broken heart rather fattening than otherwise; and that a blighted life has never yet been known to prevent queer happenings in conservatories and suchlike secluded places or to rob a solitude à deux of possibilities. I grant you that love is a wonderful thing; but there are a many emotions which stand toward love much as the makers of certain marmalades assert their wares to stand toward butter﻿—‘serving as an excellent occasional substitute.’ At least, so you will find it. And unheroic as it is, within the month you will forget.”
 
 ===Chinese===
-「别的事也一样说不通。这个事实，正是人生头一份的魅力。你很快就会发现，依我看，所谓活着，就是天天把兴致挥霍在一连串两段式故事的前半段上，而这些故事从来就没有过下半段。哦，我可爱的小朋友，今晚你这场愁苦真叫我艳羡不已，害我几乎不忍心向你担保：到了头，人会发现一颗破碎的心与其说败人，不如说养人；一段凋残的生平，也从来没能挡住花房里以及诸如此类幽僻去处发生古怪事儿，更没能叫二人独处的幽静失去种种可能。我承认，爱是件妙东西；可是有那么许多种情感，它们之于爱，恰如某些果酱厂商夸称自家货色之于黄油——『用作偶一为之的代用品，再好不过』。至少，你会发觉如此。再说，尽管这不大英雄气概，不出一个月，你就忘了。
+「别的事也一样说不通。这个事实，正是人生头一份的魅力。你很快就会发现，依我看，所谓活着，就是天天把兴致挥霍在一连串两段式故事的前半段上，而这些故事从来就没有过下半段。哦，我可爱的小朋友，今晚你这场愁苦真叫我艳羡不已，害我几乎不忍心向你担保：到了头，人会发现一颗破碎的心与其说败人，不如说养人；一段凋残的生平，也从来没能挡住花房里以及诸如此类幽僻去处发生古怪事儿，更没能叫二人独处的幽静失去种种可能。我承认，爱是件妙东西；可是有那么许多种情感，它们之于爱，恰如某些果酱厂商夸称自家货色之于黄油——『用作偶一为之的代用品，再好不过』。至少，你会发觉如此。再说，尽管这不大英雄气概，不出一个月，你就忘了。」
 
 ===Original===
 “No﻿—I shall not quite forget,” said I.
@@ -126,7 +126,7 @@ Charteris said: “Well! we need not go out of our way to meddle with the affair
 ===Chinese===
 「不——我不会全然忘掉的，」我说。
 
-「那你就是加倍的不明智了。忘却，而且要快、要勤，是叫人把日子过下去的唯一法门。人在这儿；这件事在万物的永恒格局里有多要紧，兴许比人肯承认的还要更无关紧要一层；可不管怎样，人在这儿；而且在这儿，在青春短短的一小段光阴里，人有本事得到幸福。因为这是个五光十色的世界，汤森先生，总的说来，颇有许多足以迷住眼目与口胃的东西；这个世界，是用夭折于青春的人那不再可爱的尸身沤肥培沃起来的。哦，他们的棺材就层层叠叠躺在我们脚下每一寸土地里，密得像布丁里的葡萄干，我们走到哪儿便踩到哪儿。然而这些可怜的遗蜕，每一具从前都是男孩或女孩，都曾穿戴着一副能容纳这么多欢愉的身体！如今，这些白皙、颀长的身体——来不及领受那份欢愉的圆满，如今也永远领受不上了——躺在下面，躺在各自的棺材里，像一柄柄未经出鞘、在鞘中生锈的剑。与此同时，四下里处处触目都是那件还没用坏的兵器，人自然要心生好奇——于是人的手指和鼻翼时时抽动，哪怕正处在最愁苦的时刻，就跟你这会儿的动静一模一样。
+「那你就是加倍的不明智了。忘却，而且要快、要勤，是叫人把日子过下去的唯一法门。人在这儿；这件事在万物的永恒格局里有多要紧，兴许比人肯承认的还要更无关紧要一层；可不管怎样，人在这儿；而且在这儿，在青春短短的一小段光阴里，人有本事得到幸福。因为这是个五光十色的世界，汤森先生，总的说来，颇有许多足以迷住眼目与口胃的东西；这个世界，是用夭折于青春的人那不再可爱的尸身沤肥培沃起来的。哦，他们的棺材就层层叠叠躺在我们脚下每一寸土地里，密得像布丁里的葡萄干，我们走到哪儿便踩到哪儿。然而这些可怜的遗蜕，每一具从前都是男孩或女孩，都曾穿戴着一副能容纳这么多欢愉的身体！如今，这些白皙、颀长的身体——来不及领受那份欢愉的圆满，如今也永远领受不上了——躺在下面，躺在各自的棺材里，像一柄柄未经出鞘、在鞘中生锈的剑。与此同时，四下里处处触目都是那件还没用坏的兵器，人自然要心生好奇——于是人的手指和鼻翼时时抽动，哪怕正处在最愁苦的时刻，就跟你这会儿的动静一模一样。」
 
 ===Original===
 For a long while I meditated. Then I said: “I am not really miserable, because, all in all, one is content to pay the price of happiness. I have been very happy sometimes during the past year; and whatever the blind Fate that mismanages the world may elect to demand in payment, I shall not haggle. No, by heavens! I would have nothing changed, and least of all would I forget; having drunk nectar neat, one would not qualify it with the water of Lethe.”
@@ -172,7 +172,7 @@ And the little man wheeled and departed, leaving me to reflect, with appropriate
 
 「我倒几乎想不到您已经这般高龄。好吧，我为你预言一生：成就不会有，滋味却管够。是的，你将带着一副吃透了世味的老舌头进坟墓——这一点，我真羡慕你。我们下星期开放威洛比庄园（Willoughby Hall），你自然要来做客队伍里的一员。因为我知道你写东西；你会缠着我聊编辑们的事，还要把你那些要命的诗统统念给我听。再没有比这更叫我高兴的了。晚安，你这光彩照人的孩子。」
 
-这位小个子一个转身，径自走了，留下我怀着恰如其分的心潮细细回味：我已蒙正式邀请，即将登门造访『经济学家派』（Economist school）作家的开山鼻祖了。
+这位小个子一个转身，径自走了，留下我怀着恰如其分的心潮细细回味：我已蒙正式邀请，即将登门造访「经济学家派」（Economist school）作家的开山鼻祖了。
 
 ### IV / IV
 
@@ -180,4 +180,4 @@ And the little man wheeled and departed, leaving me to reflect, with appropriate
 “He said it,” I more lately observed﻿—“yes, he undoubtedly said it. And he wrote ‘Ashtaroth’s Lackey’ and ‘In Old Lichfield’ and ‘The Foolish Prince,’ and he knows all the magazine editors personally, and they are probably only too glad to oblige him about anything, and﻿—Oh, may be, it is only a dream, after all.” My heart was pounding, but not with sorrow or despair or any other maudlin passion; and Stella was now as remote from my thoughts as was Joan of Arc or Pharaoh’s daughter.
 
 ===Chinese===
-「这话是他说的，」我在许久之后回想道——「是的，千真万确是他说的。他写过《阿斯塔罗特的听差》（Ashtaroth’s Lackey），写过《古老的利奇菲尔德》（In Old Lichfield），写过《愚蠢的王子》（The Foolish Prince）；他跟所有的杂志编辑都私交甚笃，他们多半巴不得为他效任何的劳；还有——哦，说不定说到底，这只是一场梦罢了。」我的心怦怦直跳，却不是因为悲伤、绝望或任何别的自伤自怜的激情；此刻斯特拉在我的思绪里，已经遥远得同圣女贞德或法老的女儿没有两样。
+「这话是他说的，」我在许久之后回想道——「是的，千真万确是他说的。他写过《亚斯他录的跟班》（Ashtaroth’s Lackey），写过《古老的利奇菲尔德》（In Old Lichfield），写过《愚蠢的王子》（The Foolish Prince）；他跟所有的杂志编辑都私交甚笃，他们多半巴不得为他效任何的劳；还有——哦，说不定说到底，这只是一场梦罢了。」我的心怦怦直跳，却不是因为悲伤、绝望或任何别的自伤自怜的激情；此刻斯特拉在我的思绪里，已经遥远得同圣女贞德或法老的女儿没有两样。

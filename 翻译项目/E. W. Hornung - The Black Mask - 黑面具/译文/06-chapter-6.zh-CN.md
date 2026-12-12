@@ -214,9 +214,10 @@ But the name left me cold and stolid. I had heard it, but that was all. It was l
 My mind was busy brightening a dim memory of nymphs reflected in woody pools. “Of course!” I exclaimed, and added something about “a clever woman.” Raffles rose at the phrase.
 
 ===Chinese===
+
 可这名号并没有把我这块木头烘热。我听见过它，仅此而已。我知道这无知实在丢人，可我专攻的是文学，代价便是牺牲了艺术。
 
-“她的画你一定见过，”拉夫尔斯耐心地说，“不过我猜你把她当成了男人。她的画正对你的胃口，邦尼；餐具柜上那幅喜庆之作就是她的手笔。有时皇家艺术院（the Academy）斗胆收她的画，有时又避之不及。她就住在同一广场的一间画室里；他们从前住在罗德（Lord's）板球场附近。”
+“她的画你一定见过，”拉夫尔斯耐心地说，“不过我猜你把她当成了男人。她的画正对你的胃口，邦尼；餐具柜上那幅喜庆之作就是她的手笔。有时皇家艺术院（the Academy）斗胆收她的画，有时又避之不及。她在同一广场有一间画室；他们从前住在罗德（Lord's）板球场附近。”
 
 我脑子里正忙着把一段模糊的旧忆擦亮：林木掩映的池水里，倒映着宁芙仙子。“当然！”我叫出声来，又添了一句什么“真是位才女”。一听这四个字，拉夫尔斯霍地站起。
 
@@ -446,11 +447,12 @@ I had no language for my mortification and disgust, though neither was as yet qu
 Raffles tore up the letter from which he had read these piquant extracts, and lay back on the pillows with the tired air of the veritable invalid which he seemed able to assume at will. But for once he did look as though bed was the best place for him; and I used the fact as an argument for my own retention in defiance of Dr. Theobald. The town was full of typhoid, I said, and certainly that autumnal scourge was in the air. Did he want me to leave him at the very moment when he might be sickening for a serious illness?
 
 ===Chinese===
+
 “这么说，他要把你看到头了，嗯？”
 
 “合计起来，便是这么回事，”拉夫尔斯说，目光相当逼视地落在我身上。“至少眼下，是他来救了我这一场；余下的戏，得由我自己来唱。这几个星期是什么光景，你不知道，邦尼；骑士道也不许我如今讲给你听。可我问你：你是情愿被人押着私奔，还是情愿让世人——尤其是警方——得知你至今活在世上？这差不多就是我必得求解的那道题；而临时的解法，便是生病。况且说实在的，我也真病了；现在你猜怎么着？这件事我亏你的情，不能不对你说了，邦尼，虽然说得我逆着性子。她要带我‘到那亲爱温暖的下界去，那里的太阳才真正灿烂’，还要‘把我调养回来，重获生命与爱’！艺术家气质是样可怕的东西，邦尼——装在一个女人身上，再配上魔鬼本尊的意志！”
 
-拉夫尔斯把那封被他摘出这些妙文的信撕了，躺回枕上，一副真病人式的倦怠——这副神气他似乎随心可取。可这一回，他看上去倒真像卧床才是最好的去处；我便拿这一条做文章，公然违抗西奥博尔德医生，主张把我自己留下。我说，城里正闹着伤寒；那场秋令时疫，确实已在空气里酝酿。莫非他偏要在我可能正染大病的当口，叫我离了他？
+拉夫尔斯把那封被他摘出这些妙文的信撕了，躺回枕上，一副真病人式的倦怠——这副神气他似乎随心可取。可这一回，他看上去倒真像卧床才是最好的去处；我便拿这一条做文章，公然违抗西奥博尔德医生，主张把我自己留下。我说，城里正闹着伤寒；那场秋令时疫，确实已在空气里酝酿。莫非他偏要在他自己可能正染大病的当口，叫我离了他？
 
 ===Original===
 “You know I don’t, my good fellow,” said Raffles, wearily; “but Theobald does, and I can’t afford to go against him now. Not that I really care what happens to me now that that woman knows I’m in the land of the living; she’ll let it out, to a dead certainty, and at the best there’ll be a hue and cry, which is the very thing I have escaped all these years. Now, what I want you to do is to go and take some quiet place somewhere, and then let me know, so that I may have a port in the storm when it breaks.”
@@ -556,9 +558,10 @@ But for my misgivings upon this point I might have extracted some very genuine e
 Such were my reflections on the way to Richmond in a hansom cab. Richmond had struck us both as the best centre of operations in search of the suburban retreat which Raffles wanted, and by road, in a well-appointed, well-selected hansom, was certainly the most agreeable way of getting there. In a week or ten days Raffles was to write to me at the Richmond post-office, but for at least a week I should be “on my own.” It was not an unpleasant sensation as I leant back in the comfortable hansom, and rather to one side, in order to have a good look at myself in the bevelled mirror that is almost as great an improvement in these vehicles as the rubber tires. Really I was not an ill-looking youth, if one may call one’s self such at the age of thirty. I could lay no claim either to the striking cast of countenance or to the peculiar charm of expression which made the face of Raffles like no other in the world. But this very distinction was in itself a danger, for its impression was indelible, whereas I might still have been mistaken for a hundred other young fellows at large in London. Incredible as it may appear to the moralists, I had sustained no external hallmark by my term of imprisonment, and I am vain enough to believe that the evil which I did had not a separate existence in my face. This afternoon, indeed, I was struck by the purity of my fresh complexion, and rather depressed by the general innocence of the visage which peered into mine from the little mirror. My straw-colored moustache, grown in the flat after a protracted holiday, again preserved the most disappointing dimensions, and was still invisible in certain lights without wax. So far from discerning the desperate criminal who has “done time” once, and deserved it over and over again, the superior but superficial observer might have imagined that he detected a certain element of folly in my face.
 
 ===Chinese===
+
 若不是这一点上心存疑团，随后那几天，我本可以捞到些十分地道的享受。我身上有像样的衣裳，如我所说，大半口袋里都有钱，花起来也比往日自在——从前成天厮守着一个人，那人的身家性命全系于世人一概认定他已死这一桩上，可没这份自由。拉夫尔斯胆气一如既往，我眷恋他也一如既往；只是干本行时他什么险都肯冒，而许多无害的消遣，于我仍然敞开着门，于他却无异于纯粹的疯癫。他连坐在罗德板球场的六便士看台上看一场比赛都办不到——那座球场上，绅士队（the Gentlemen）一年不如一年，正为少了他。他从不坐火车；出门赴宴，更是非别有所图不肯一冒的险。总之，尽管世道已大不如前，拉夫尔斯再不能在任何地界、任何时辰毫无后患地露脸了。何况经过这一番教训，我预感他在这上头还会愈发谨慎。我自己却没这层与身相随的亏空；拉夫尔斯受用的排场，只要我们在一起，于我尽够受用；如今既有这个“让自家过得滋润些”的机会，我觉得趁一趁也无伤大雅。
 
-乘着双轮马车往里士满（Richmond）去的一路，我心里转的便是这些。要寻拉夫尔斯要的那处郊外退居，里士满在我们两人看来都是最好的行动中枢；而走公路、坐一辆车马讲究、挑选得宜的双轮马车过去，无疑是诸般走法里最惬意的一种。一星期或十天之后，拉夫尔斯会写信到里士满邮局给我；但至少有一个星期，我要“自个儿当家”。往那舒适的车厢里一靠——还得稍稍偏侧着身子，好对着那面车边镜把自己端详个够——这滋味并不坏。这面镜子之于此类马车，几乎是堪与橡胶轮胎并列的一大改良。说实在的，我不算个难看的青年——三十岁的人还自称青年，但愿说得过去。拉夫尔斯那张世上独一无二的脸，一靠轮廊之夺目，二靠神情之别有魅力；这两样，我一样也认领不来。可正是这份独一无二，本身便是一桩危险：它给人的印象无可磨灭；而我呢，仍旧可能被错认作伦敦满街一百个闲逛青年里的随便哪一个。在道学家看来或许难以置信：蹲过一遭监狱，我竟不曾落下任何外在的烙印；我也虚荣得可以，竟至相信我作下的恶，并没有在我的脸上单独活出一张脸来。真的，那天下午，我为自家气色的鲜洁莹润吃了一惊，又为小镜里那张端详着我的脸那副通体无辜的神气，颇有些丧气。我那部麦秆色的小胡子，在公寓里歇了长假之后重新蓄起，尺寸照旧失望得很，不上蜡，在某些光线里依然看它不见。别说认出一个“蹲过号子”一遭、且十遭八遭都该蹲的亡命惯犯；那位高明而肤浅的观察者，说不定反倒会以为，在我脸上窥见了几分呆气。
+乘着双轮马车往里士满（Richmond）去的一路，我心里转的便是这些。要寻拉夫尔斯要的那处郊外退居，里士满在我们两人看来都是最好的行动中枢；而走公路、坐一辆车马讲究、挑选得宜的双轮马车过去，无疑是诸般走法里最惬意的一种。一星期或十天之后，拉夫尔斯会写信到里士满邮局给我；但至少有一个星期，我要“自个儿当家”。往那舒适的车厢里一靠——还得稍稍偏侧着身子，好对着那面车边镜把自己端详个够——这滋味并不坏。这面镜子之于此类马车，几乎是堪与橡胶轮胎并列的一大改良。说实在的，我不算个难看的青年——三十岁的人还自称青年，但愿说得过去。拉夫尔斯那张世上独一无二的脸，一靠轮廓之夺目，二靠神情之别有魅力；这两样，我一样也认领不来。可正是这份独一无二，本身便是一桩危险：它给人的印象无可磨灭；而我呢，仍旧可能被错认作伦敦满街一百个闲逛青年里的随便哪一个。在道学家看来或许难以置信：蹲过一遭监狱，我竟不曾落下任何外在的烙印；我也虚荣得可以，竟至相信我作下的恶，并没有在我的脸上单独活出一张脸来。真的，那天下午，我为自家气色的鲜洁莹润吃了一惊，又为小镜里那张端详着我的脸那副通体无辜的神气，颇有些丧气。我那部麦秆色的小胡子，在公寓里歇了长假之后重新蓄起，尺寸照旧失望得很，不上蜡，在某些光线里依然看它不见。别说认出一个“蹲过号子”一遭、且十遭八遭都该蹲的亡命惯犯；那位高明而肤浅的观察者，说不定反倒会以为，在我脸上窥见了几分呆气。
 
 ===Original===
 At all events it was not the face to shut the doors of a first-class hotel against me, without accidental evidence of a more explicit kind, and it was with no little satisfaction that I directed the man to drive to the Star and Garter. I also told him to go through Richmond Park, though he warned me that it would add considerably to the distance and his fare. It was autumn, and it struck me that the tints would be fine. And I had learnt from Raffles to appreciate such things, even amid the excitement of an audacious enterprise.
@@ -694,7 +697,8 @@ My sensations at this announcement may not be believed, but I solemnly declare t
 “Well,” said I, “what about him?”
 
 ===Chinese===
-这句话在我身上激起的感受，说出来未必有人肯信；可我郑重声明：我平生很少尝过那样强烈的快意。有了这桩新刺激，正好把悲伤溺死在里头；有了可想的事；而且独自回汉姆那处小屋的难堪路途，也免了。这就好比断了一条胳膊，又冷不防挨人照脸上狠狠一拳，大痛顿时盖过了小痛。我一言不发上了车；捉我的人紧随脚跟，先向车夫交代了他自己的路线，方才落座。“警察局”是我唯一听清的字眼，我不禁揣度，这回是不是又要轮到弓街（Bow Street）。然而我这位同伴的下一句话——不如说他说这话的腔调——把我闲猜的本事毁了个干净。
+
+这句话在我身上激起的感受，说出来未必有人肯信；可我郑重声明：我平生很少尝过那样强烈的快意。有了这桩新刺激，正好把悲伤溺死在里头；有了可想的事；而且独自回汉姆那处小屋的难堪路途，也免了。这就好比断了一条胳膊，又冷不防挨人照脸上狠狠一拳，那更深的剧痛顿时忘却了。我一言不发上了车；捉我的人紧随脚跟，先向车夫交代了他自己的路线，方才落座。“警察局”是我唯一听清的字眼，我不禁揣度，这回是不是又要轮到弓街（Bow Street）。然而我这位同伴的下一句话——不如说他说这话的腔调——把我闲猜的本事毁了个干净。
 
 “马图林先生！”他说。“亏他还马图林先生！”
 
@@ -754,11 +758,12 @@ I doubt whether I could have spoken if I had tried. I did not try. I had no use 
 At last I did ask whether they had got him too; but thankful as I was for the greater knowledge, I confess that I did not much care what answer I received. Already I was figuring out how much we might each get, and how old we should be when we came out. But my companion tilted his hat to the back of his head, at the same time putting his face close to mine, and compelling my scrutiny. And my answer, as you have already guessed, was the face of Raffles himself, superbly disguised (but less superbly than his voice), and yet so thinly that I should have known him in a trice had I not been too miserable in the beginning to give him a second glance.
 
 ===Chinese===
+
 只怕我想要开口，也开不了口。我没有试。我用不着说话。我甚至没有问他是否拿得稳——我自己已经稳到了十分。这一切于我豁然开朗，恰似谜语一旦有了答案。医生的惊慌、他那无所忌惮的贪财、那场装出来的病、我被扫地出门——件件各归其位，一望即知；就连最后这一件，一时也还无力败坏我心中那一桩唯一大事的欢喜——其余种种之于它，不过是细烛之于太阳。
 
 “他活着！”我喊道。“别的都不要紧——他活着！”
 
-到末了，我到底问了：他们是否连他也一并拿了？可尽管为那桩更大的真相感激不尽，我承认，得到什么回答，我都已不太在意。我已经在盘算：咱们一人能判多少，出来时该多大岁数了。不想我这位同伴随手把帽子往后脑一推，同时把脸凑近我，逼我细看。而我得到的回答——你们早已猜到——正是拉夫尔斯本人那张脸：化装得精妙绝伦（只是嗓音稍逊一筹），却又薄薄一层，一望即知；可惜起初我愁得太狠，没肯赏他第二眼。
+到末了，我到底问了：他们是否连他也一并拿了？可尽管为那桩更大的真相感激不尽，我承认，得到什么回答，我都已不太在意。我已经在盘算：咱们一人能判多少，出来时该多大岁数了。不想我这位同伴随手把帽子往后脑一推，同时把脸凑近我，逼我细看。而我得到的回答——你们早已猜到——正是拉夫尔斯本人那张脸：化装得精妙绝伦（不过仍略逊于他的嗓音），却又薄薄一层，一望即知；可惜起初我愁得太狠，没肯赏他第二眼。
 
 ===Original===
 Jacques Saillard had made his life impossible, and this was the one escape. Raffles had bought the doctor for a thousand pounds, and the doctor had bought a “nurse” of his own kidney, on his own account; me, for some reason, he would not trust; he had insisted upon my dismissal as an essential preliminary to his part in the conspiracy. Here the details were half-humorous, half-gruesome, each in turn as Raffles told me the story. At one period he had been very daringly drugged indeed, and, in his own words, “as dead as a man need be”; but he had left strict instructions that nobody but the nurse and “my devoted physician” should “lay a finger on me” afterwards; and by virtue of this proviso a library of books (largely acquired for the occasion) had been impiously interred at Kensal Green. Raffles had definitely undertaken not to trust me with the secret, and, but for my untoward appearance at the funeral (which he had attended for his own final satisfaction), I was assured and am convinced that he would have kept his promise to the letter. In explaining this he gave me the one explanation I desired, and in another moment we turned into Praed Street, Paddington.

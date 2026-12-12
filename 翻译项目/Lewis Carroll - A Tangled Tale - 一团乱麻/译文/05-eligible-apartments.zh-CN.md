@@ -102,7 +102,7 @@ The boys looked round with less enthusiasm. “Number nine is the first with a c
 “Which the greens at the shops,” their hostess explained, “are by no means dependable upon. Here you has them on the premises, *and* of the best.”
 
 ===Chinese===
-「诸位先生，咱这里有的是*一间*房。」笑容满面的房东太太说。「还是间可人儿的房！多 snug 的一间小背阴屋——」
+「诸位先生，咱这里有的是*一间*房。」笑容满面的房东太太说。「还是间可人儿的房！多舒适的一间小背阴屋——」
 
 「我们看看吧。」巴尔布斯阴郁地说，一面随她进去。「我早料到会是这样！每家一间房！想来是看不到风景的？」
 

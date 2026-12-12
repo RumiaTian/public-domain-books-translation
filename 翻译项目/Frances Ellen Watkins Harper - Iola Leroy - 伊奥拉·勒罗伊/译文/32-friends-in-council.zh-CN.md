@@ -7,9 +7,10 @@ Bishop Tunster had prepared a paper on “Negro Emigration.” Dr. Latimer open
 “Go to Africa,” replied Bishop Tunster, in his bluff, hearty tones. “I believe that Africa is to be redeemed to civilization, and that the negro is to be gathered into the family of nations and recognized as a man and a brother.”
 
 ===Chinese===
+
 接下来的那个星期五晚上，斯蒂尔曼先生（Mr. Stillman）那几间敞亮宜人的客厅里挤得满满当当，来的是一班经过挑选的宾客——恳挚热诚的男男女女，无不深切关怀着这个种族的福祉。
 
-滕斯特主教（Bishop Tunster）预备了一篇论文，题为《黑人的外迁》。拉蒂默医生率先发言，对其中几个要点表示赞许，随后说道：——
+滕斯特主教（Bishop Tunster）预备了一篇论文，题为《黑人的外迁》。拉蒂默医生率先发言，对其中几个要点表示赞许，随后说道：
 
 “我不认为自我流放是医治黑人冤屈的真正良方。倘若他离开这个国家，又能到哪里去呢？”
 
@@ -206,6 +207,7 @@ Miss Delany took the poem and read it with fine effect. The spirit of the poem h
  For God is sure to win.
 
 ===Chinese===
+
 > 哦，热带的儿女们，
  
 
@@ -292,7 +294,7 @@ Miss Delany took the poem and read it with fine effect. The spirit of the poem h
  我望见基督临终的面容；
  
 
- 我听见那声哀号：——
+ 我听见那声哀号：
  
 
  “你为什么离弃我？”
@@ -316,7 +318,6 @@ Miss Delany took the poem and read it with fine effect. The spirit of the poem h
  
 
  因为上帝必操胜算。
-
 
 ===Original===
 The next paper was by Miss Iola Leroy, on the “Education of Mothers.”
@@ -351,9 +352,10 @@ Harry smiled, and gave her a quick glance of admiration.
 And where this is wanting neither wealth nor culture can make up the deficiency.”
 
 ===Chinese===
+
 “我想，”斯蒂尔曼太太说，“教导我们的男孩要刚毅自尊、女孩要有用自立，再早也不嫌早。”
 
-“你们都知道，”勒罗伊太太说，“战后，我们作为一个无家可归的种族被抛给了这个国家，有待收拢进一个个家庭；作为一个在法律上不算成婚的种族，有待受教婚姻关系的神圣。我们必须谆谆教导我们的年轻人：一个种族真正的力量，意味着女性的贞洁、男性的正直；唯有这样的人，才能同加拉哈德爵士（Sir Galahad）一起说：——
+“你们都知道，”勒罗伊太太说，“战后，我们作为一个无家可归的种族被抛给了这个国家，有待收拢进一个个家庭；作为一个在法律上不算成婚的种族，有待受教婚姻关系的神圣。我们必须谆谆教导我们的年轻人：一个种族真正的力量，意味着女性的贞洁、男性的正直；唯有这样的人，才能同加拉哈德爵士（Sir Galahad）一起说：
 
 > ‘我的力量是十个人的力量，
  
@@ -361,7 +363,6 @@ And where this is wanting neither wealth nor culture can make up the deficiency.
  因为我的心纯洁。’
 
 缺了这一条，无论财富还是教养，都补不上这个欠缺。”
-
 
 ===Original===
 “There is a field of Christian endeavor which lies between the schoolhouse and the pulpit, which needs the hand of a woman more in private than in public,” said Miss Delany.
@@ -480,13 +481,12 @@ Just then Rev. Carmicle was announced. He had been on a Southern tour, and had j
 “Let us,” replied Rev. Carmicle, “pass it along the lines, that to be willfully ignorant is to be shamefully criminal. Let us teach our people not to love pleasure or to fear death, but to learn the true value of life, and to do their part to eliminate the paganism of caste from our holy religion and the lawlessness of savagery from our civilization.”
 
 ===Chinese===
+
 “我们也许没有别的种族那股锐气、勇气与进取心——他们惯于斗争、建树与统治；可是这个世界确乎需要一些比傲慢、进逼与不折不挠的强权之所得更好的东西。要消解社会的弊病，没有哪剂药方比得上爱与正义；我们最大的需要，不是更多的财富与学问，而是一种充满生命、燃着爱火的宗教。让这成为推动这个种族前行的力量吧，那它在品格与境况的天平上，必然步步上升。”
 
 “还有，”拉蒂默医生说，“与其把我们的同情收窄到区区种族问题上，不如把它放宽到人类更宏大的议题上去。”
 
 “让我们把这句话沿着一列列队伍传下去：甘心无知，便是可耻的犯罪。”卡迈克牧师答道，“让我们教导我们的人民，不贪恋逸乐，也不惧怕死亡，而要认清生命的真正价值，并且各尽本分，把种姓的异教崇拜从我们神圣的宗教中剔除出去，把野蛮的目无法纪从我们的文明中剔除出去。”
-
----
 
 ===Original===
 “How did you enjoy the evening, Marie?” asked Robert, as they walked homeward.

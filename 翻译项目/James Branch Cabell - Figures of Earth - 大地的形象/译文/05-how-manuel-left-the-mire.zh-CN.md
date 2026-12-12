@@ -59,11 +59,12 @@ One day, toward autumn, as Manuel was sitting in this place, and looking into th
 
 The stranger now looked from the figure to Manuel, and the stranger deliberated the question (which later was to puzzle so many people) if any human being could be as simple as Manuel appeared. Manuel at twenty was not yet the burly giant he became. But already he was a gigantic and florid person, so tall that the heads of few men reached to his shoulder; a person of handsome exterior, high featured and blond, having a narrow small head, and vivid light blue eyes, and the chest of a stallion; a person whose left eyebrow had an odd oblique droop, so that the stupendous boy at his simplest appeared to be winking the information that he was in jest.
 ===Chinese===
+
 「是了，是了，这道誓约你已经提过，我正奇怪，这道誓约究竟算是怎样的一样东西。」
 
 「先生，那便是你可能称作契约或义务的东西，只不过它是格外强横、不近情理、说一不二而又隐秘的那一类，是维尔博尔格人（Virbolg）所使用的。」
 
-陌生人此刻把目光从泥像移到曼努埃尔身上，心中思量着一个人当真能像曼努埃尔看上去那样单纯么——这个问题日后来还要难倒许许多多人。二十岁的曼努埃尔还没有长成他日后那副魁伟的巨人模样。但他已是个高大健壮、面色红润的人物，身量之高，少有人的头顶够得着他的肩膀；他仪表堂堂，五官高挺，金发碧眼，生着一颗窄小的头颅、一双明亮的浅蓝色眼睛、一副公马般的胸膛；他的左眉古怪地斜垂着，以致这个惊人的小伙子即便在最老实本分的时候，看上去也像在眨眼透露：他是在开玩笑呢。
+陌生人此刻把目光从泥像移到曼努埃尔身上，心中思量着一个人当真能像曼努埃尔看上去那样单纯么——这个问题日后还要难倒许许多多人。二十岁的曼努埃尔还没有长成他日后那副魁伟的巨人模样。但他已是个高大健壮、面色红润的人物，身量之高，少有人的头顶够得着他的肩膀；他仪表堂堂，五官高挺，金发碧眼，生着一颗窄小的头颅、一双明亮的浅蓝色眼睛、一副公马般的胸膛；他的左眉古怪地斜垂着，以致这个惊人的小伙子即便在最老实本分的时候，看上去也像在眨眼透露：他是在开玩笑呢。
 
 ===Original===
 All in all, the stranger found this young swineherd ambiguous; and there was another curious thing too which the stranger noticed about Manuel.

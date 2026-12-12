@@ -4,7 +4,7 @@
 The other year, looking through a newspaper of sound principles, but whose staff *will* persist in "casting" anchors and going to sea "on" a ship (ough!), I came across an article upon the season's yachting. And, behold! it was a good article. To a man who had but little to do with pleasure sailing (though all sailing is a pleasure), and certainly nothing whatever with racing in open waters, the writer's strictures upon the handicapping of yachts were just intelligible and no more. And I do not pretend to any interest in the enumeration of the great races of that year. As to the 52-foot linear raters, praised so much by the writer, I am warmed up by his approval of their performances; but, as far as any clear conception goes, the descriptive phrase, so precise to the comprehension of a yachtsman, evokes no definite image in my mind.
 
 ===Chinese===
-前些年，我翻阅一份原则正派、但编辑们偏偏要"抛锚"说成"投锚"、"乘船出海"说成"在船上出海"（呜！）的报纸时，偶读到一篇谈当季游艇赛的文章。嘿，竟是一篇好文章。对于一个同休闲帆船运动几乎无关——尽管一切帆船航行都是乐事——更不用说对公开水域的赛艇一无所知的人来说，作者对游艇让赛规则的批评刚好能读懂而已，仅此而已。我对那一年各项大赛的罗列也无意装出什么兴趣。至于那位作者盛赞的52英尺线制赛艇，他对其表现的称许让我心头一热；但就清晰概念而言，那个对游艇玩家来说含义精准的描述短语，在我脑中唤不出任何明确的意象。
+前些年，我翻阅一份原则正派、但编辑们偏偏要“抛锚”说成“投锚”、“乘船出海”说成“在船上出海”（呜！）的报纸时，偶读到一篇谈当季游艇赛的文章。嘿，竟是一篇好文章。对于一个同休闲帆船运动几乎无关——尽管一切帆船航行都是乐事——更不用说对公开水域的赛艇一无所知的人来说，作者对游艇让赛规则的批评刚好能读懂而已，仅此而已。我对那一年各项大赛的罗列也无意装出什么兴趣。至于那位作者盛赞的52英尺线制赛艇，他对其表现的称许让我心头一热；但就清晰概念而言，那个对游艇玩家来说含义精准的描述短语，在我脑中唤不出任何明确的意象。
 
 ===Original===
 The writer praises that class of pleasure vessels, and I am willing to endorse his words, as any man who loves every craft afloat would be ready to do. I am disposed to admire and respect the 52-foot linear raters on the word of a man who regrets in such a sympathetic and understanding spirit the threatened decay of yachting seamanship.
@@ -46,4 +46,4 @@ To penalize a yacht in proportion to the fineness of her performance is unfair t
 His contention is that racing, without time allowances for anything else but tonnage—that is, for size—has fostered the fine art of sailing to the pitch of perfection. Every sort of demand is made upon the master of a sailing-yacht, and to be penalized in proportion to your success may be of advantage to the sport itself, but it has an obviously deteriorating effect upon the seamanship. The fine art is being lost.
 
 ===Chinese===
-他的论点是：竞速赛中，除了吨位——即尺寸——之外不给予任何其他时间让步，恰恰将驾驶帆船这门精美艺术推到了极致。赛艇的艇长要应对各类要求，按成绩加重处罚或许对运动本身有利，但对船艺的退化却显而易见。这门精美艺术正在失传。
+他的论点是：竞速赛中，除了吨位——即尺寸——之外不给予任何其他时间让步，恰恰将驾驶帆船这门精美艺术推到了极致。赛艇的艇长要应对各类要求，按成绩加重处罚或许对运动本身有利，但对船艺显然有败坏作用。这门精美艺术正在失传。

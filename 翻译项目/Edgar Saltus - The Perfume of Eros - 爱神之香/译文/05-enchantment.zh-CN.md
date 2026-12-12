@@ -12,8 +12,7 @@ Suddenly the hansom tacked, veered and landed him at the ex-first lady’s door.
 忽然马车一拐、一转，便把他送到了昔日首席女伶的门前。
 「*Bonjour, mon beau seigneur*（日安，我英俊的老爷），」他不久走进她的窟穴时，这女人开口道，「那小丫头不会耽搁的。」
 「然后呢？」
-「放心。我还有别的猫要鞭。」
-（译注：法文「别的猫要鞭」意为「另有要事」。）
+「放心。我还有别的猫要鞭。」（译注：法文「别的猫要鞭」意为「另有要事」。）
 
 ===Original===
 Mme. Machin was hatted and gloved. Loftus stuck his hand in his pocket. Mme. Machin was too genteel to notice. From the pocket he drew a roll of yellow bills. Mme. Machin affected entire unconcern. The bills he put in her paw. Mme. Machin was so entirely unconscious of the liberty that she turned to the mantel, picked up a bag of bead, opened it, took from it a little puff with which she dusted her nose. Then the puff went back into the bag. With it went the bills.
@@ -62,7 +61,7 @@ Then it seemed to her that the room was turning around, that the walls had reced
 「你不肯么？」他坚持。
 「我不该。」她终于说。
 「可为什么？」
-姑娘用阳伞拨弄着地毯。「因为这不合宜。我不该合宜。」可随即，她一阵痉挛般地吸了口气，补道，「然而我肯。」
+姑娘用阳伞拨弄着地毯。「因为这不对。我这样做是不对的。」可随即，她一阵痉挛般地吸了口气，补道，「然而我肯。」
 随即她只觉屋子在打转、墙壁在退去、四围一片空白。他的唇已压上她的唇。在那接触里，一切都消失了，唯独剩下对某种如此锥心、如此新鲜之物的觉知——为平息那喜悦所带来的痛，她挣扎着想脱身。
 
 ===Original===

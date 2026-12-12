@@ -180,6 +180,7 @@ A smile played upon his lips as he completed his task and turned to one who wait
 The warrior-artificer bowed. “Man builds naught,” he said, “that man may not destroy.” Then he left the cabin with the sketch.
 
 ===Chinese===
+
 另一艘飞船正朝南方的赫利乌姆疾飞。舱内，一个高大的红人俯身对着一只翻过来的凉鞋柔软的鞋底。他用精密的仪器测量着上面一件小物件留下的浅浅印痕。他身旁的拍纸簿上画着一把钥匙的轮廓，他正在上面记下测量的结果。
 
 完成任务后，他唇边浮起一丝笑意，转向桌子对面等候的人。
@@ -190,7 +191,6 @@ The warrior-artificer bowed. “Man builds naught,” he said, “that man may n
 
 战士工匠躬身一礼。「人造得出什么，」他说，「人便毁得掉什么。」说完，他带着草图出了舱。
 
----
 ===Original===
 As dawn broke upon the lofty towers which mark the twin cities of Helium—the scarlet tower of one and the yellow tower of its sister—a flier floated lazily out of the north.
 

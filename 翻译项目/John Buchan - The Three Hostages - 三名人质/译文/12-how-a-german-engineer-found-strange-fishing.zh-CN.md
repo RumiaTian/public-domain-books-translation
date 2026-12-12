@@ -423,7 +423,7 @@ Light broke in on me.
 “Don’t you worry, old chap,” I said soothingly. “You’re going back with me, but not to that infernal saeter. We’ve met before, you know. You’re Lord Mercot, and I saw you ride ‘Red Prince’ last year at the ‘House’ Grind.”
 
 ===Chinese===
-“别怕，老弟，”我温声说。“你是要跟我回去，可不是回那座该死的山间牧场。我们从前见过面，你是知道的。你是默科特勋爵，去年在“豪斯”逐猎会（the 'House' Grind）上，我看见你骑“红王子”（Red Prince）来着。”
+“别怕，老弟，”我温声说。“你是要跟我回去，可不是回那座该死的山间牧场。我们从前见过面，你是知道的。你是默科特勋爵，去年在‘豪斯’逐猎会（the 'House' Grind）上，我看见你骑‘红王子’（Red Prince）来着。”
 
 ===Original===
 He was sitting up, staring at me like a ghost.

@@ -52,10 +52,6 @@ Seeking to find the means of making life perpetual, he had accidentally discover
 
 他寻求使生命永驻之法，却偶然间发现了火药。
 
----
-
-			
-
 ===Original===
 
 Then at Valladolid an age-stricken seaman, wracked with gout, tossed in a mean bed and grumbled to bare walls. He, “the Admiral,” was neglected by King Philip, the broth was unfit for a dog’s supper, his son Diego was a laggard fool. Thus the old fellow mumbled.
@@ -71,10 +67,6 @@ Thus the broken adventurer, Cristoforo Colombo, mumbled. He had doubled the worl
 到处是忘恩负义！想他——他带着一阵愠怒的自怜呜咽道——想他，「那位上将」，那被可诅咒的市井小曲错唤作「蚊子国上将（Admiral of Mosquito Land）」的人——想他不正是终于找出了一条海路，通向大汗（the Great Khan）的诸行省和日本国（Cipango）的珍宝吗？再给他一支舰队，他就会证明他的仇敌们是何等恶毒的蠢货。他要使大汗改宗，脱离希腊异端；要不然，就让神圣宗教裁判所在日本国建立起来，让拇指夹和火刑柱在那里得到得体的运用，一切为了天主更大的光荣（*ad majorem Dei gloriam*）——凡此种种，都将为腓力国王增光，属世的光，也属天的光。再者，一个得力的密使将为陛下带回怎样的财富啊——怎样的生丝、黄金与宝石的船货，从汗八里（Kanbalu）和大都（Taidu）那两座遐迩闻名的奇城劫掠而来！……可四下里只有忘恩负义和愚妄，而且汤也凉了。……
 
 这个身心俱败的冒险家克里斯托福罗·科隆博（Cristoforo Colombo），就这样喃喃抱怨着。他一心想找一个无力自卫、可以不受惩罚地劫掠的民族，在这番寻求中，他把世界的幅员和资源翻了一倍；而他正渐渐死去，对自己种种努力所成就的一切一无所知。
-
----
-
-			
 
 ===Original===
 
@@ -115,4 +107,4 @@ So, between lust and greed, the King was persuaded. In the upshot, “because”
 
 「我的心肝，」她说，「您若想让我这个人也像我的心一样任凭您处置，我们就得同罗马一刀两断。再说，只消破费几句拉丁文、一点掐烛花的傻气和一阵摇铃铛，您便可把这些岛屿上丰腴的修道院田产统统收归己有，再卖上一大笔钱，」她指点道。
 
-就这样，在肉欲与贪婪的双重夹攻下，国王被说服了。最终的结局是——「因为」，正如正式向他的臣民阐明的那样，「一位贤德的君主理应让两性之中许许多多最可敬的贵人们环侍御座」——安妮·波琳夫人（Mistress Anne Boleyn）以她本人的权利受封为彭布罗克侯爵夫人（Marchioness of Pembroke），爵位与产业复归她的子嗣承受，无论那子嗣碰巧合法与否。每年 1,000 镑的年金，连同价值 1,188 镑的银器与局部镀金银器，也一并颁给了她：而国王呢，凭着这一番对罗马谬误的虔诚反抗，赚得了修道院的田产，也赚得了某间卧房的钥匙，还赚得了热忱的新教徒们永恒的赞许——因为他就此开创了宗教自由。
+就这样，在肉欲与贪婪的双重夹攻下，国王被说服了。最终的结局是——「因为」，正如正式向他的臣民阐明的那样，「一位贤德的君主理应让两性之中许许多多最可敬的贵人们环侍御座」——安妮·波琳夫人（Mistress Anne Boleyn）以她本人的权利受封为彭布罗克侯爵夫人（Marchioness of Pembroke），爵位与产业复归她的子嗣承受，无论那子嗣碰巧合法与否。每年 1,000 镑的年金，连同价值 1,188 镑的金器、银器与局部镀金器皿，也一并颁给了她：而国王呢，凭着这一番对罗马谬误的虔诚反抗，赚得了修道院的田产，也赚得了某间卧房的钥匙，还赚得了热忱的新教徒们永恒的赞许——因为他就此开创了宗教自由。

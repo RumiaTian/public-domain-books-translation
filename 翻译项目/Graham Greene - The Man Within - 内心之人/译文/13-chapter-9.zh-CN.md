@@ -22,11 +22,12 @@ Andrews pressed himself still harder against the wall, and Cockney Harry sidled 
 “There are runners in this hotel,” Andrews also lowered his voice. “What do you want?”
 
 ===Chinese===
-就在这时，他听见有人小心翼翼地拧动门把手。星星、伊丽莎白、露西，他全忘了，只剩自身的安危。他一个大步跨到点着的那盏油灯跟前，把它捻灭。屋里还是太亮——至少他那颗咚咚狂跳的神经觉得如此——月光从窗口泼了进来。躲到门后已经来不及，安德鲁斯便把脊背贴上墙，咒骂自己手上没个家伙。他竟把刀丢在了小屋里，真是多愁善感的傻子。那两个本该看守他的捕快（runners）哪儿去了？他纳闷，八成在床上醉着。他着了魔似的盯着门把手看。那是白大理石的，月亮浪头的峰尖扫过它，泛着一层骗人的清晰光泽。把手又一次悄没声儿地转起来，转得叫人吃惊，随后像抛出的球一样向外飞去。外面的走廊里点着一盏油灯，灯光给伦敦佬哈里（Cockney Harry）的脑袋罩上了一圈嘲弄似的光环；他站在门口，脸朝前探着，左右摆动，活像一条蛇的头。
+
+就在这时，他听见有人小心翼翼地拧动门把手。星星、伊丽莎白、露西，他全忘了，只剩自身的安危。他一个大步跨到点着的那盏油灯跟前，把它捻灭。屋里还是太亮——至少他那颗咚咚狂跳的神经觉得如此——月光从窗口泼了进来。躲到门后已经来不及，安德鲁斯便把脊背贴上墙，咒骂自己手上没个家伙。他竟把刀丢在了小屋里，真是多愁善感的傻子。那两个本该看守他的警员（runners）哪儿去了？他纳闷，八成在床上醉着。他着了魔似的盯着门把手看。那是白大理石的，月亮浪头的峰尖扫过它，泛着一层骗人的清晰光泽。把手又一次悄没声儿地转起来，转得叫人吃惊，随后像抛出的球一样向外飞去。外面的走廊里点着一盏油灯，灯光给伦敦佬哈里（Cockney Harry）的脑袋罩上了一圈嘲弄似的光环；他站在门口，脸朝前探着，左右摆动，活像一条蛇的头。
 
 安德鲁斯把自己往墙上贴得更紧，伦敦佬哈里侧着身子溜进屋来。他似乎明白走廊的灯光让自己吃亏，随手把身后的门带上了。“安德鲁斯，”他低声唤。他的眼睛还没适应黑暗，那份寂静叫他心里发毛。他也把背贴上墙，正对着安德鲁斯站的地方，好像怕人偷袭。随后他看见了安德鲁斯。“原来你在这儿，”他说。安德鲁斯攥紧双拳，防备对方冷不丁扑上来，可那走私者看出了他的动作，就着月光一晃刀子，算是警告。“待在原地别动，”他低声说。
 
-“这家客栈里有捕快，”安德鲁斯也压低了嗓音。“你要干什么？”
+“这家客栈里有警员，”安德鲁斯也压低了嗓音。“你要干什么？”
 
 ===Original===
 “I’m not afeared of the runners now,” the man said. “But look ’ere,” he added plaintively, “why d’you want to quarrel? I’m ’ere to do you a service, strite I am.”
@@ -38,7 +39,8 @@ Andrews pressed himself still harder against the wall, and Cockney Harry sidled 
 “It wasn’t for love of that face of yours,” Andrews said. His fists remained clenched against any sudden attack.
 
 ===Chinese===
-“如今这帮捕快我可不怕了，”那人说。“可是你瞧，”他委屈巴巴地补了一句，“你干吗要跟我呛？我是来给你办事的，真格的。”
+
+“如今这帮警员我可不怕了，”那人说。“可是你瞧，”他委屈巴巴地补了一句，“你干吗要跟我呛？我是来给你办事的，真格的。”
 
 “给我办事？”安德鲁斯重复道。“你忘了我是谁了？”
 
@@ -143,9 +145,10 @@ He felt his flesh rising to her whisper.
 “Will you ever get a chance like this again?” she murmured with an air of unfeigned carelessness. “You know what you are missing, don’t you?”
 
 ===Chinese===
+
 “你在哪儿？”她说。“黑地里我看不见。过来。”
 
-“我只是来告诉……”他说着，迟疑了。他的心开了口——伊丽莎白面对卡莱昂、卡莱昂把杯盏举到她唇边的那个形象给了它勇气；可他的身体把他剩下的话拦腰截断，因为他的手上还留着她身体的触感。
+“我只是来告诉……”他说着，迟疑了。他的心开了口——伊丽莎白面对卡莱昂、将他的杯盏举到唇边的那个形象给了它勇气；可他的身体把他剩下的话拦腰截断，因为他的手上还留着她身体的触感。
 
 “告诉人家你又要走了？”她问。“傻子。”
 
@@ -367,7 +370,8 @@ Still walking swiftly in the direction of Hassocks he swore silently that he wou
 And yet how different it would have been if Carlyon had been his father. It did not seem odd to him so to think of the man who was seeking to kill him. Carlyon would have satisfied his mother’s heart, and he himself would have been born with will and backbone. He remembered his first meeting with Carlyon.
 
 ===Chinese===
-他站起身，带着几分舞台腔张开双臂，仿佛要把勇气招引到自己心口；可是来的只有一阵清早寒风的扫掠。他继续往前走。他为什么不能像露西说的那样，杀了良心求个心安？既然给了他这些向往——尽管被感伤泡软了、磨糊了——为什么却不给他实现它们的筋骨？他想，他是母亲的孩子。母亲的心曾被缥缈的浪漫渴望困住。他父亲若想要什么而别无他法可得，便有本事把自己扮成一种粗豪爽利的好人——伊丽莎白时代老派的一条「海狗」。他出身德雷克（Drake）的郡，说的是德雷克的乡音。大海甚至给了他几分德雷克的面相与气派：那肤色，那皱纹，那咄咄逼人的胡须，大嗓门，大笑声——没见过他阴沉模样的人，管这叫「自有一套服人的气派」。愤怒、自怜，还有几分爱的泪水，刺得安德鲁斯眼睛发酸。倘若我能替你向死人复仇，他想。难道就没有办法伤害死人么？可他知道，那颗愚蠢的感伤的心，并不会想要复仇。甚至有没有可能让死者欢喜呢，他纳闷着；一个念头应声而至——快得在他迷信的心里俨然是一个超自然的回答——「不要步你父亲的后尘去毁掉一个女人。」
+
+他站起身，带着几分舞台腔张开双臂，仿佛要把勇气招引到自己心口；可是来的只有一阵清早寒风的扫掠。他继续往前走。他为什么不能像露西说的那样，杀了良心求个心安？既然给了他这些向往——尽管被感伤泡软了、磨糊了——为什么却不给他实现它们的筋骨？他想，他是母亲的孩子。母亲的心曾被缥缈的浪漫渴望困住。他父亲若想要什么而别无他法可得，便有本事把自己扮成一种粗豪爽利的好人——伊丽莎白时代老派的一条“海狗”。他出身德雷克（Drake）的郡，说的是德雷克的乡音。大海甚至给了他几分德雷克的面相与气派：那肤色，那皱纹，那咄咄逼人的胡须，大嗓门，大笑声——没见过他阴沉模样的人，管这叫“自有一套服人的气派”。愤怒、自怜，还有几分爱的泪水，刺得安德鲁斯眼睛发酸。倘若我能替你向死人复仇，他想。难道就没有办法伤害死人么？可他知道，那颗愚蠢的感伤的心，并不会想要复仇。甚至有没有可能让死者欢喜呢，他纳闷着；一个念头应声而至——快得在他迷信的心里俨然是一个超自然的回答——“不要步你父亲的后尘去毁掉一个女人。”
 
 他仍旧朝哈索克斯（Hassocks）的方向疾走，心里默誓决不那样做。“我只是去警告她，”他说，“然后就走。”他觉得，只有不再见她，才能防止她被毁。
 
@@ -450,7 +454,8 @@ The stranger laughed. “Not in the least. I imagine that he’d be a particular
 “And now,” Carlyon asked, “what do you want to do?” He suddenly made a twisted embarrassed motion with his hands. “Your father left me everything.” He added quickly, turning a little away, “Of course you have only to ask. You can have anything but the ship.” His voice dropped on the last word to the same hushed note which he had used in speaking of the sunset. His voice was extraordinarily musical, even in the shortest, most careless sentence. It had a concentration, a clear purity suggesting depth and tautness, which utterly unlike in timbre, yet suggested the note of a violin. Andrews listened to it with a kind of hunger.
 
 ===Chinese===
-陌生人笑了。“一点儿也不会。我想他在岸上准是个顶讨人嫌的角色。不过他是个了不起的海员。让我自我介绍吧——我叫卡莱昂，是‘好机遇号’（*the Good Chance*）的船长兼船主，你父亲的船。”他伸出手来。安德鲁斯握了。那一握坚实、短促而干脆。
+
+陌生人笑了。“一点儿也不会。我想他在岸上准是个顶讨人嫌的角色。不过他是个了不起的海员。让我自我介绍吧——我叫卡莱昂，是「好机遇号」（*Good Chance*）的船长兼船主，你父亲的船。”他伸出手来。安德鲁斯握了。那一握坚实、短促而干脆。
 
 “他是怎么死的？”他问。
 

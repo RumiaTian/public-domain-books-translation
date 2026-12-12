@@ -30,7 +30,7 @@ At a small and not very firm-looking bridge the Maillard slowed down; apparently
 ===Chinese===
 意大利人俯身向前，把风的阻力减到最小；见此情景，他那黝黑的面容舒展开来，一口漂亮的白牙绽出笑容。
 
-"我想，是科尔多瓦（Cordova），"他用一口相当地道的英语喃喃自语，"就算不是，也准在它紧近的地方。"
+“我想，是科尔多瓦（Cordova），”他用一口相当地道的英语喃喃自语，“就算不是，也准在它紧近的地方。”
 
 一上了这条坚硬、平坦、几乎杳无人迹的大公路，美拉德车便加快了速度。尘土的漩涡在车后卷起；它的嗡鸣活像一只巨大的陀螺；闪亮的黄铜件和光滑的车身光泽使它看上去像一道流光。而那辆摩托车也是头等的；其机件紧凑、动力强劲，车座上那个黑脸的男人提出什么要求，它都勇猛地一一应承；它的爆响已汇成一阵悠长的连射。
 
@@ -68,7 +68,7 @@ Leaning against his machine he waited and listened. From around the bend came th
 
 再往前一点，眼前出现了一根柱子，上面钉着一排指路的白色招牌，表明这里是个岔路口。离岔路口还差一百码，汽车又一次停下；意大利人又一次飞驰而过；又一次消失了，这一次是消失在岔路口之外的弯道后面。可一被弯道遮住，他便停车下了地；脸上又浮出笑容，一口亮白的牙齿和善地闪着光。
 
-"一个小小的简单把戏，"他自言自语道，"而且我不止一次见它奏过效。显而易见，维尔小姐是很有头脑的。"
+“一个小小的简单把戏，”他自言自语道，“而且我不止一次见它奏过效。显而易见，维尔小姐是很有头脑的。”
 
 他倚着机器，边等边听。弯道后面传来美拉德车低沉的声响；一时间越来越近；随后却开始远去。见此，意大利人重新跨上车；他沿来路疾驶回去，发动机的爆响压得低低的。到了岔路口，他放慢速度，察看地面。尘土深处印着宽宽的轮胎压痕，表明汽车已向左转弯。于是摩托车迅速拐进同一条路，重新循迹追踪。
 
@@ -84,7 +84,7 @@ But upon finally reaching the highway, he increased his speed until he sighted t
 ===Chinese===
 又前行了约莫三英里，车辙沿一条坎坷不平的土路折回大公路。
 
-"重车走这样的路可快不了，"追踪者平静地说，"用不了多久，我就会再望见它。"
+“重车走这样的路可快不了，”追踪者平静地说，“用不了多久，我就会再望见它。”
 
 路的一侧有一条踩得硬实的小径；骑摩托车的人转到小径上，觉得跑起来相当轻快。不多时，他听见了美拉德车在粘脚的车辙里艰难挣行的声响；于是他放慢速度，轻松地沿小径行驶，显然心满意足，只要听得见追踪目标的声音便够了。
 
@@ -120,11 +120,11 @@ The building was almost buried in a thick growth of trees; its white sides and r
 Suddenly, in the midst of her labor, Miss Vale paused; her manner changed, the tools were dropped, the parts lost interest. Facing the house, she yawned, with arms thrown wide after the manner of one much wearied with a task; then she took off the gloves, unpinned her hat and smoothed her hair. This was gone through with careful elaboration and afterwards there was a pause; the girl then gathered up the things, got into the machine, placed the hat upon the seat beside her, went careening away with never a backward glance.
 
 ===Chinese===
-"而且总是朝右边，"过了一小会儿，树顶上的人低声说道。
+“而且总是朝右边，”过了一小会儿，树顶上的人低声说道。
 
 那副大望远镜随即朝那个方向扫了过去。
 
-"一座房子，"观察者万分满意地补上一句。
+“一座房子，”观察者万分满意地补上一句。
 
 那座建筑几乎被茂密的树丛所掩没；透过缀满四月芽苞的枝叶，白色的墙面和红色的屋顶在阳光下闪亮。
 
@@ -148,6 +148,6 @@ Studying this for a moment, the Italian made a copy of it. Then he slipped it ba
 
 等他走得没了踪影，意大利人便溜下树来，轻快地沿路跑到手套躺着的地方。他拾起一只，往里面看看；里面是空的。不过，另一只的拇指套里有一张纸条，上面写着一行字：
 
-> "托宾·兰格瑙（Tobin Rangnow）。"
+> “托宾·兰格瑙（Tobin Rangnow）。”
 
 意大利人端详了片刻，把它抄录了一份。随后他把纸条塞回手套的拇指套里，把两只手套原样放回；然后他回到摩托车旁，跨上车，朝城里飞驰而去。

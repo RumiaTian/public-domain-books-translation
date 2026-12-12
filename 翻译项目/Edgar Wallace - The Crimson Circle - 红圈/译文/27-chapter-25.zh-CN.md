@@ -150,8 +150,6 @@ It was a very smart Brabazon who stepped cautiously through the gates carrying h
 
 一个钟头之后，一个衣冠楚楚的布拉巴宗提着提包，小心翼翼地迈出了园门。刮掉眉毛带来的变化实在非同小可——当晚十一点，他从四下搜捕他的众多探员中一位身边走过时，竟没有被人认出来。
 
----
-
 ===Original===
 He had engaged a room in a small hotel near Euston Station, and went to bed. It was the first night of untroubled sleep he had enjoyed for over a week.
 
@@ -204,7 +202,7 @@ But here Inspector Parr did not inform him.
 
 他们走进警察局时，一个女人正从里面出来，面无人色的布拉巴宗竟没认出这位从前自己手下的女职员。他站在铁栅囚栏里，听任人家用逮捕令上冷冰冰的公文腔调，历数他的种种罪状。
 
-“你跟我说实话，布拉巴宗先生，”帕尔探长说，“就能省去自己许多麻烦。我知道你落脚在哪儿——尤斯顿路的布赖特旅馆（Bright’s Hotel）。你是昨天深夜到的，舱位是用‘汤姆森’（Thomson）的名字订的，去新西兰，搭“伊廷加”号（*Itinga*），定于明晨从维多利亚码头启航。”
+“你跟我说实话，布拉巴宗先生，”帕尔探长说，“就能省去自己许多麻烦。我知道你落脚在哪儿——尤斯顿路的布赖特旅馆（Bright’s Hotel）。你是昨天深夜到的，舱位是用‘汤姆森’（Thomson）的名字订的，去新西兰，搭‘伊廷加’号（Itinga），定于明晨从维多利亚码头启航。”
 
 “天哪！”布拉巴宗大惊失色，“你是怎么知道的？”
 

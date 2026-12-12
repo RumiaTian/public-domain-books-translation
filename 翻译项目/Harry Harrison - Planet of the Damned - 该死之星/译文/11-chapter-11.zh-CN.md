@@ -1,4 +1,4 @@
-## XI
+## XI / 第十一章
 
 ===Original===
 Facing the silent Disans, Brion's thoughts hurtled about in sweeping circles. There would be no more than an instant's tick of time before the magter avenged themselves bloodily and completely. He felt a fleeting regret for not having brought his gun, then abandoned the thought. There was no time for regrets—what could he do *now*?
@@ -208,7 +208,7 @@ At first Lea started to smile, then her feeling changed when she saw his face. "
 
 「这再好解释不过，」布里恩坚持道，「这颗行星上没有文字记载。大崩溃之后，当屈指可数的幸存者还在这里挣扎求存时，外星人尽可以降落并悄然入主。任何干预都可能被抹除干净。待人口增长起来，入侵者发现只要保持隔绝，他们的异类之处便不会引人注意，控制便可长保不失。」
 
-「那又何苦困扰他们？」莉娅问，「倘若他们对死亡这般漠然，就不该对什么公众舆论或外人身上的气味有强烈的计较。他们何苦费事维持这么一套复杂的伪装？再说，倘若他们是从别的行星来的，把他们送来的那身科学本事又上哪儿去了？」
+「那又何苦困扰他们？」莉娅问，「倘若他们对死亡这般漠然，就不该对什么公众舆论或异类身上的体味有强烈的计较。他们何苦费事维持这么一套复杂的伪装？再说，倘若他们是从别的行星来的，把他们送来的那身科学本事又上哪儿去了？」
 
 「打住，」布里恩说，「我知道得太少，你这一半的问题我连猜都没法猜。我不过是想给事实配上一个理论。而事实是清楚的。马格特非人得足以让我夜夜做噩梦——倘若这些天我还睡得着觉的话。我们需要的是更多证据。」
 
@@ -262,7 +262,7 @@ Thirty-five hours to the end of the world—and all he could do was wait.
 ===Chinese===
 「*你想干什么？*」
 
-「我有一条性命攸关的紧急消息要带给你们——另外我也需要你们的帮助。电台方面，你们还想要更多情报吗？
+「我有一条性命攸关的紧急消息要带给你们——另外我也需要你们的帮助。电台方面，你们还想要更多情报吗？」
 
 「*不。在那儿等着——天黑之后我们会同你联系。*」载波就此沉寂。
 

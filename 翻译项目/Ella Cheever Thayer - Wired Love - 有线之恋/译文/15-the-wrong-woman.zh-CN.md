@@ -1,4 +1,4 @@
-## XIII The Wrong Woman / 认错了人
+## XIII The Wrong Woman / 第十三章 认错了人
 
 ===Original===
 Somewhat exultant over the new aspect of affairs, and unable longer to endure the strain of the load of love he was carrying about with him, Quimby came to a desperate determination.
@@ -268,6 +268,7 @@ Nattie emerged from her retreat on the hasty exit of Quimby and Celeste, so full
 “Poor Quimby!” she thought, remorsefully. “What a dreadful fix he is in! I hope he will get out of it; and I am so sorry for my share in it! How strange it would be if he should, as he once said, marry the wrong woman, after all!”
 
 ===Chinese===
+
 「哼！这种事有你受的时候！」他轻蔑地咕哝道。
 
 「他还有一笔不错的小家产呢！」两人上楼去时，塞莱斯特又添了一句。
@@ -276,4 +277,4 @@ Nattie emerged from her retreat on the hasty exit of Quimby and Celeste, so full
 
 昆比和塞莱斯特匆匆离去之后，纳蒂才从躲藏处出来；她满心懊悔，只怨自己那场逃跑竟给他招来如此大祸，连方才那幕戏里滑稽的部分都忘到九霄云外去了。
 
-「可怜的昆比！」她悔恨地想。「他这是陷进了一个多大的困境啊！但愿他能脱身；我为掺和在里的自己那一份，难过极了！他要真像他有一次说过的那样，到头来娶错了人，那该有多奇怪啊！」
+「可怜的昆比！」她悔恨地想。「他这是陷进了一个多大的困境啊！但愿他能脱身；我为掺和在里头的自己那一份，难过极了！他要真像他有一次说过的那样，到头来娶错了人，那该有多奇怪啊！」

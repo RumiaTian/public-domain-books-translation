@@ -826,7 +826,7 @@ Tanner had been unobtrusively watching his companion while he spoke, and her dem
 “What Mr. Ponson has told you is quite true, or at least almost. He was at my room at the Follies for about half an hour that evening, but not quite at the hour you have mentioned. He came about half-past nine, and left at ten. I know the time because it is the only period in that play during which I am off the stage.”
 
 ===Chinese===
-「庞森先生对您说的完全属实，至少差不多属实。那天晚上他确实到我在『福利斯』的房间里来了约莫半个钟头，只是不在您所说的那个钟点。他是九点半来的，十点走的。我所以记得时间，是因为那是全剧中我唯一不下台的空当。」
+「庞森先生对您说的完全属实，至少差不多属实。那天晚上他确实到我在『福利斯』的房间里来了约莫半个钟头，只是不在您所说的那个钟点。他是九点半来的，十点走的。我所以记得时间，是因为那是全剧中我唯一不在台上的空当。」
 
 ===Original===
 She had avoided his trap anyway, and her answer confirmed Cosgrove’s story. But Tanner recognised he was dealing with a very clever woman, and he was by no means so convinced of the truth of her statement as he was of that of the butler. He went on:

@@ -340,13 +340,14 @@ The singing ceased gradually, very gradually. It was some time before Mr. Kay c
 “… unendurable noise. What is the meaning of it? I will not have it. Do you hear? It is disgraceful. Every boy in this room will write me two hundred lines by tomorrow evening. It is abominable, Fenn.” He wheeled round towards the head of the house. “Fenn, I am surprised at you standing here and allowing such a disgraceful disturbance to go on. Really, if you cannot keep order better﻿—It is disgraceful, disgraceful.”
 
 ===Chinese===
+
 正当那句大家耳熟能详的歌词——「这——就是咱们公——学——学——校——的老规矩」——在各路人马的调门里回荡之际，一个小巧而精力充沛的身影，从站在门口徒劳地试图制止这场大合唱的芬恩身边一擦而过。
 
 来者正是凯先生。
 
 歌声渐渐停了，停得非常之慢。过了好一阵子，凯先生才让别人听见他说话。不过两三分钟后，屋里总算静了下来，舍监的训话开始清晰可闻。
 
-「……不堪忍受的喧闹。这是什么意思？我绝不允许。听见没有？太不成体统了。这屋里每个学生，明天晚上以前给我抄两百行罚抄行。真是岂有此理，芬恩。」他倏地转向舍长，「芬恩，你就站在这儿，任凭这样丢人的骚乱继续下去，我真对你感到失望。说真的，你要是连秩序都维持得不能更好一点——太不像话了，太不像话了。」
+「……不堪忍受的喧闹。这是什么意思？我绝不允许。听见没有？太不成体统了。这屋里每个学生，明天晚上以前给我罚抄两百行。真是岂有此理，芬恩。」他倏地转向舍长，「芬恩，你就站在这儿，任凭这样丢人的骚乱继续下去，我真对你感到失望。说真的，你要是连秩序都维持得不能更好一点——太不像话了，太不像话了。」
 
 ===Original===
 Mr. Kay shot out of the room. Fenn followed in his wake, and the procession made its way to the housemasters’ study. It had been a near thing, but the last straw had arrived before the holidays.
@@ -788,6 +789,7 @@ Fenn rose.
 Silver said that no human power should keep him away.
 
 ===Chinese===
+
 「从前*有*一个人扫过我的兴，」吉米·西尔弗说，「他们把他埋在布鲁克伍德（Brookwood）了。好了，你打算怎么办，芬恩？今晚还弹不弹？听着，小子。只要你说个字，我就当着这暴君的面捋他的虎须。」
 
 芬恩站起身来。
@@ -795,8 +797,6 @@ Silver said that no human power should keep him away.
 「弹，」他简短地说，「我会上场的。你们最好也都来。我想你们会不虚此行。」
 
 西尔弗表示，人间已没有任何力量能把他拦在家里。
-
----
 
 ===Original===
 The School concert was always one of the events of the summer term. There was a concert at the end of the winter term, too, but it was not so important. To a great many of those present the summer concert marked, as it were, the last flutter of their school life. On the morrow they would be Old Boys, and it behoved them to extract as much enjoyment from the function as they could. Under Mr. Mullholland’s rule the concert had become a very flourishing institution. He aimed at a high standard, and reached it. There was more than a touch of the austere about the music. A glance at the programme was enough to show the lover of airs of the trashy, clashy order that this was no place for him. Most of the items were serious. When it was thought necessary to introduce a lighter touch, some staidly rollicking number was inserted, some song that was saved﻿—in spite of a catchy tune﻿—by a halo of antiquity. Anything modern was taboo, unless it were the work of Gotsuchakoff, Thingummyowsky, or some other eminent foreigner. Foreign origin made it just possible.
@@ -1666,11 +1666,10 @@ Kennedy always enjoyed going home, but, as he travelled back to Eckleton on the 
 All the well-known stations were flashing by now. In a few minutes he would be at the junction, and in another half-hour back at Blackburn’s. He began to collect his baggage from the rack.
 
 ===Chinese===
-肯尼迪一向喜欢回家，可这年暑假的最后一天，在返回埃克尔顿的火车上，他不禁觉得，开学也有开学的一大套好处。他心情格外舒畅。车厢归他独享，读的吃的又管够。火车以每小时四十英里的速度前行。而假期后的头一晚更有种种乐趣可期：你从这位朋友的书房窜到那位朋友的书房，交换情报，五六个人同时开讲，各自假期待得如何惬意。这在布莱克本宿舍一向是桩愉快的仪式——那里的级长个个是知交，个个是好汉，绝无大杂烩似的软骨头的、怂包的、外路货的掺和，而正是这类掺和败坏了多数其他宿舍的级长名单。比如凯氏！把布莱克本的格局同凯氏的现状一对照，肯尼迪免不了暗自得意片刻。随即这股得意又化作对芬恩苦命处境的怜悯。他该多恨开学啊，肯尼迪想。
+
+肯尼迪一向喜欢回家，可这年暑假的最后一天，在返回埃克尔顿的火车上，他由衷觉得，开学也有开学的一大套好处。他心情格外舒畅。车厢归他独享，读的吃的又管够。火车以每小时四十英里的速度前行。而假期后的头一晚更有种种乐趣可期：你从这位朋友的书房窜到那位朋友的书房，交换情报，五六个人同时开讲，各自假期待得如何惬意。这在布莱克本宿舍一向是桩愉快的仪式——那里的级长个个是知交，个个是好汉，绝无大杂烩似的软骨头的、怂包的、外路货的掺和，而正是这类掺和败坏了多数其他宿舍的级长名单。比如凯氏！把布莱克本的格局同凯氏的现状一对照，肯尼迪免不了暗自得意片刻。随即这股得意又化作对芬恩苦命处境的怜悯。他该多恨开学啊，肯尼迪想。
 
 熟识的车站一座座闪过。几分钟后就到枢纽站，再过半小时便回到布莱克本。他开始从行李架上收拾行装。
-
----
 
 ===Original===
 Nobody he knew was at the junction. This was the late train that he had come down by. Most of the school had returned earlier in the afternoon.
@@ -1768,7 +1767,8 @@ Jimmy Silver, having satisfied his passion for the dramatic by the abruptness wi
 This was noble of Jimmy, for of all the duties of life he loathed packing most.
 
 ===Chinese===
-「什么？！」肯尼迪（Kennedy）大叫。
+
+「什么！」肯尼迪（Kennedy）大叫。
 
 他霍地跳了起来，像是遭了电击。
 
@@ -1946,9 +1946,10 @@ He did not quite know what to say or do with regard to his new housemaster at th
 Kennedy sat down, and began to toy diffidently with a sausage, remembering, as he did so, certain diatribes of Fenn’s against the food at Kay’s. As he became more intimate with the sausage, he admitted to himself that Fenn had had reason. Mr. Kay meanwhile pounded away in moody silence at a plate of kidneys and bacon. It was one of the many grievances which gave the Kayite material for conversation that Mr. Kay had not the courage of his opinions in the matter of food. He insisted that he fed his house luxuriously, but he refused to brave the mysteries of its bill of fare himself.
 
 ===Chinese===
+
 第二天早晨的早餐，是寝室那场磨炼的重演。肯尼迪走到自己位于凯先生右手边的位子上，觉得人人都在看他——事实上也确是人人都在看他。他头一回懂得了「万目所注」这个说法的含义。他生性谦逊，只觉得这处境实实在在是一场考验。
 
-在这新舍长的地盘上与他头一回相见，该说什么做什么，他有点儿拿不准。「欢迎登船，先生」这句妙语在他脑中闪过一瞬，又被他放弃了。偏巧局面更尴尬：凯先生起初根本没留意他，正忙着呵斥餐桌另一头一个撒野的跑腿生——那小子的「战绩」，是灵巧地朝同伴肋下捅了一肘，叫他泼掉了半杯咖啡。肯尼迪不知道是该一言不发地坐下，还是该站着等凯先生腾出工夫来照应他。若是坐下倒还好些；凯先生那句招呼姗姗来迟，实在不等也罢。
+在这新舍监的地盘上与他头一回相见，该说什么做什么，他有点儿拿不准。「欢迎登船，先生」这句妙语在他脑中闪过一瞬，又被他放弃了。偏巧局面更尴尬：凯先生起初根本没留意他，正忙着呵斥餐桌另一头一个撒野的跑腿生——那小子的「战绩」，是灵巧地朝同伴肋下捅了一肘，叫他泼掉了半杯咖啡。肯尼迪不知道是该一言不发地坐下，还是该站着等凯先生腾出工夫来照应他。若是坐下倒还好些；凯先生那句招呼姗姗来迟，实在不等也罢。
 
 「坐下，肯尼迪。」他不耐烦地说——空着肚子训人，总能叫他火气上来。「坐下，坐下。」
 
@@ -2252,11 +2253,12 @@ Jimmy Silver was more curious. He took Kennedy off to tea in his study, sat him 
 Kennedy explained.
 
 ===Chinese===
+
 吉米·西尔弗好奇心更重。他把肯尼迪带回自己书房喝茶，按进火炉前最好的椅子里，随即开始劝他招供一切。
 
 「好了，到底是怎么回事？」他麻利地问，一边用叉子叉起一只玛芬饼，凑到火上烤。
 
-「问我也是白问。」肯尼迪说，「我看这就是个做好了的局，存心叫我出丑。看到他们对我第一张布告下的手，我早该如何道会有这一出。」
+「问我也是白问。」肯尼迪说，「我看这就是个做好了的局，存心叫我出丑。看到他们对我第一张布告下的手，我早该知道会有这一出。」
 
 「那是怎么回事？」
 
@@ -2578,6 +2580,7 @@ There was dead silence for a moment.
 “Time!” said Jimmy Silver.
 
 ===Chinese===
+
 斯宾塞又被唤来，派往布莱克本宿舍，回来时带着吉米。
 
 「进来，吉米。」肯尼迪说，「斯宾塞，你去吧。沃尔顿和我正要解决一个刚冒出来的程序问题，吉米。你来掌表如何？赶在喝茶前应该正好来得及。」
@@ -2604,7 +2607,7 @@ There was dead silence for a moment.
 
 一时间死一般的寂静。
 
-「时间到！」吉米·西尔弗喊道。
+「开始！」吉米·西尔弗喊道。
 
 ## XIII The Fight in the Dormitory / 第十三章 寝室之战
 
@@ -2937,12 +2940,13 @@ and
 					Mr. Kay.
 
 ===Chinese===
+
 这位显赫教士的恶心与惊惶，同芬恩换到哥哥座位上、头一回看清观众席时的感受相比，简直不值一提。楼座正厅左侧的包厢里，「笑得鬣狗一般」的，是以下几位贵宾：
 
 - 
 						
 
-					学院楼7号的穆赫兰先生（Mr. Mulholland），
+					学院楼7号的马尔霍兰先生（Mr. Mulholland），
 
 - 
 						
@@ -3144,17 +3148,18 @@ He began to revise this opinion immediately on turning in at Kay’s gate. He ha
 He began to move towards the spot where Fenn lay crouching behind a bush. Mr. Mulholland followed, mildly amused. They were a dozen yards away when Fenn, debating in his mind whether it would not be better﻿—as it would certainly be more dignified﻿—for him to rise and deliver himself up to justice instead of waiting to be discovered wallowing in the damp grass behind a laurel bush, was aware of something soft and furry pressing against his knuckles. A soft purring sound reached his ears.
 
 ===Chinese===
+
 「那是什么？」一个声音说。说话的是凯先生。
 
-「什么是什么？」第二个声音答道，他听出是穆赫兰先生的。
+「什么是什么？」第二个声音答道，他听出是马尔霍兰先生的。
 
 「你没听见响动？」
 
-「『我听见海水拍打着礁石，』」穆赫兰先生诗意盎然地答道。
+「『我听见海水拍打着礁石，』」马尔霍兰先生诗意盎然地答道。
 
-「就在那边，」凯先生执意道，「我肯定听见了什么——绝对肯定，穆赫兰。何况学校宿舍刚遭过贼——」
+「就在那边，」凯先生执意道，「我肯定听见了什么——绝对肯定，马尔霍兰。何况学校宿舍刚遭过贼——」
 
-他朝芬恩趴着的那丛灌木后头挪过去。穆赫兰先生跟着，觉得颇有几分好玩。两人还差十几码时，芬恩正心里掂量：与其等着被发现趴在月桂丛后湿漉漉的草里，是不是不如自己站起来投案自首——那样肯定更体面些——忽觉指节上挨了一团毛茸茸软乎乎的东西。一阵轻柔的呼噜声传入耳中。
+他朝芬恩趴着的那丛灌木后头挪过去。马尔霍兰先生跟着，觉得颇有几分好玩。两人还差十几码时，芬恩正心里掂量：与其等着被发现趴在月桂丛后湿漉漉的草里，是不是不如自己站起来投案自首——那样肯定更体面些——忽觉指节上挨了一团毛茸茸软乎乎的东西。一阵轻柔的呼噜声传入耳中。
 
 ===Original===
 He knew at once who it was﻿—Thomas Edward, the matron’s cat, ever a staunch friend of his. Many a time had they taken tea together in his study in happier days. The friendly animal had sought him out in his hiding-place, and was evidently trying to intimate that the best thing they could do now would be to make a regular night of it.
@@ -3196,6 +3201,7 @@ chanted Mr. Mulholland, who was in poetical vein after the theatre.
 “Excellent. Good night, Mulholland.”
 
 ===Chinese===
+
 「『哎呀妈，
 						
 					那是什么呀？
@@ -3204,13 +3210,13 @@ chanted Mr. Mulholland, who was in poetical vein after the theatre.
 						
 					原来是猫哇，』」
 
-穆赫兰先生吟诵道——看罢戏，他正诗兴大发。
+马尔霍兰先生吟诵道——看罢戏，他正诗兴大发。
 
 「是只猫！」凯先生喘着气说。
 
 「我也正这么想。好一副肺活量！咱们再不当心，皇家防止虐待动物协会（R.S.P.C.A.）就要找上门了。协会总部，不管设在哪儿，这动静他们必定听见了。好了，您这番猎猛兽的热忱既已满足，又不打算追那位歌唱家钻树篱，我就告辞了。晚安。戏不错吧？」
 
-「好戏。晚安，穆赫兰。」
+「好戏。晚安，马尔霍兰。」
 
 ===Original===
 “By the way, I wonder if the man who wrote it is a relation of our Fenn. It may be his brother﻿—I believe he writes. You probably remember him when he was here. He was before my time. Talking of Fenn, how do you find the new arrangement answer? Is Kennedy an improvement?”
@@ -3226,6 +3232,7 @@ chanted Mr. Mulholland, who was in poetical vein after the theatre.
 “My dear Mulholland, if the head of a house is efficient, fights should be impossible. Even when he is not present, his influence, his prestige, so to speak, should be sufficient to restrain the boys under him.”
 
 ===Chinese===
+
 「对了，不知写这戏的人是不是咱们芬恩的亲戚。没准是他哥哥——我记得他是动笔杆子的。他在这儿的时候您多半还记得。那就比我早了。说起芬恩，您觉得新安排效果如何？肯尼迪算改善吗？」
 
 「肯尼迪嘛，」凯先生说，「我认为是个好心的孩子。相当好心。但依我看缺乏才干。低年级生闹事，我好几次不得不训诫他。有一回我亲眼撞见两个男孩在低年级活动室里打架。我为此大为光火。」
@@ -3236,7 +3243,7 @@ chanted Mr. Mulholland, who was in poetical vein after the theatre.
 
 「那这场架就怪不着他了吧。」
 
-「亲爱的穆赫兰，舍长若真得力，打架根本就该无从发生。哪怕他不在场，他的影响、他的威望，可以说，也足以约束住他手下的男孩。」
+「亲爱的马尔霍兰，舍长若真得力，打架根本就该无从发生。哪怕他不在场，他的影响、他的威望，可以说，也足以约束住他手下的男孩。」
 
 ===Original===
 Mr. Mulholland whistled softly.
@@ -3250,7 +3257,8 @@ Mr. Mulholland whistled softly.
 And Fenn heard his footsteps crunch the gravel as he walked away. A minute later the front door shut, and there was a rattle. Mr. Kay had put the chain up and retired for the night.
 
 ===Chinese===
-穆赫兰先生轻轻吹了声口哨。
+
+马尔霍兰先生轻轻吹了声口哨。
 
 「原来这就是您心目中舍长该有的样子，是吗？好啊，我知道有一位正合您的意。可惜，他绝无可能来埃克尔顿上学。」
 
@@ -3336,9 +3344,10 @@ Somebody was coming downstairs.
 “Who is that? Is anybody there?”
 
 ===Chinese===
+
 恰恰在此时，他那场冒险里真正有声有色、惊险刺激的部分才开始。同接下来发生的事相比，他这一晚到目前为止都算得上沉闷单调。
 
-他一开门，房间另一头猛地响起一阵骚动与撞击。芬恩方才只撞翻一把椅子，那响声已震得他半聋；如今椅子仿佛成打成打地往下倒。砰！砰！轰隆！！（这回是两把。）紧接着，有人像哑剧里的丑角似的从窗口一蹿而出，飞奔着穿过草坪。芬恩听得见他踏在松软草皮上的噗噗脚步声。与此同时，另一些脚步声也响了起来。
+他一开门，房间另一头猛地响起一阵骚动与撞击。芬恩方才只撞翻一把椅子，那响声已震得他半聋；如今椅子仿佛成打成打地往下倒。砰！砰！轰隆！（这回是两把。）紧接着，有人像哑剧里的丑角似的从窗口一蹿而出，飞奔着穿过草坪。芬恩听得见他踏在松软草皮上的噗噗脚步声。与此同时，另一些脚步声也响了起来。
 
 有人下楼来了。
 
@@ -3808,7 +3817,8 @@ He went to his dormitory, feeling very bitter towards Fenn, and rehearsing home 
 In these hustling times it is not always easy to get ten minutes’ conversation with an acquaintance in private. There was drill in the dinner hour next day for the corps, to which Kennedy had to go directly after lunch. It did not end till afternoon school began. When afternoon school was over, he had to turn out and practise scrummaging with the first fifteen, in view of an important school match which was coming off on the following Saturday. Kennedy had not yet received his cap, but he was playing regularly for the first fifteen, and was generally looked upon as a certainty for one of the last places in the team. Fenn, being a three-quarter, had not to participate in this practice. While the forwards were scrummaging on the second fifteen ground, the outsides ran and passed on the first fifteen ground over at the other end of the field. Fenn’s training for the day finished earlier than Kennedy’s, the captain of the Eckleton fifteen, who led the scrum, not being satisfied with the way in which the forwards wheeled. He kept them for a quarter of an hour after the outsides had done their day’s work, and when Kennedy got back to the house and went to Fenn’s study, the latter was not there. He had evidently changed and gone out again, for his football clothes were lying in a heap in a corner of the room. Going back to his own study, he met Spencer.
 
 ===Chinese===
-在这忙乱的年头，想同一位熟人私下谈上十分钟，并不总是容易的事。第二天午饭时间，军训队要操练，肯尼迪一吃完午饭就得过去。操练到下午上课才结束。下午课一完，他又得跟着一队去练并列争球——接下来的周六有一场重要的校际比赛。肯尼迪还没拿到队帽，但他已经是打一队的常客，普遍被视为队中末位席位的铁定人选。芬恩是三分卫，不用参加这项训练。前锋们在二队场地上练争球时，外线队员就在球场另一头的一队场地上练跑动传球。芬恩当天的训练比肯尼迪结束得早——肯尼迪是埃克尔顿十五人队的队长，亲自率争球，对前锋们转体的路数不甚满意，在外线收工之后又把他们多留了一刻钟。等肯尼迪回到宿舍去芬恩书房时，人不在。他显然换过衣服又出去了，因为他的球服正堆在屋角。回自己书房的路上，他撞见了斯宾塞。
+
+在这忙乱的年头，想同一位熟人私下谈上十分钟，并不总是容易的事。第二天午饭时间，军训队要操练，肯尼迪一吃完午饭就得过去。操练到下午上课才结束。下午课一完，他又得跟着一队去练并列争球——接下来的周六有一场重要的校际比赛。肯尼迪还没拿到队帽，但他已经是打一队的常客，普遍被视为队中末位席位的铁定人选。芬恩是三分卫，不用参加这项训练。前锋们在二队场地上练争球时，外线队员就在球场另一头的一队场地上练跑动传球。芬恩当天的训练比肯尼迪结束得早——因为领衔争球的埃克尔顿十五人队队长对前锋们转体的路数不甚满意，在外线收工之后又把他们多留了一刻钟。等肯尼迪回到宿舍去芬恩书房时，人不在。他显然换过衣服又出去了，因为他的球服正堆在屋角。回自己书房的路上，他撞见了斯宾塞。
 
 ===Original===
 “Have you seen Fenn?” he asked.
@@ -4516,17 +4526,18 @@ The new housemaster sent for Kennedy on the first evening of term. He wished to 
 “Good night, sir,” said Kennedy.
 
 ===Chinese===
+
 「你——呃——你觉得这宿舍比你来的时候心气高了些吗，肯尼迪？」
 
 「是的，先生。他们现在相当来劲。运动会我们说不定能赢。」
 
-「希望能赢。足球杯要是也能赢就好了，可惜布莱克本先生的宿舍怕是块难啃的硬骨头。」
+「希望能赢。橄榄球杯要是也能赢就好了，可惜布莱克本先生的宿舍怕是块难啃的硬骨头。」
 
 「跟他们交手，我们多半没什么胜算；可进决赛还是有戏的！」
 
 「真要进了，对宿舍是大好事。芬恩在帮着你把球队整顿成型吧？」他补了一句。
 
-「哦，是的，先生。」肯尼迪说，「队长我们俩轮着当。名单一起签。」
+「哦，是的，先生。」肯尼迪说，「队长我们俩共同担任。名单一起签。」
 
 「这主意很好。」登克罗夫特先生松了口气，说，「晚安，肯尼迪。」
 
@@ -4752,13 +4763,12 @@ The hundred yards dwindled to fifty, and he had diminished Crake’s lead by a t
 Crake looked round again, and this time did what he had nearly done before. His legs gave way; he rolled over; and there he remained, with the School House watching him in silent dismay, while Kennedy went on and pitched in a heap on the other side of the gates.
 
 ===Chinese===
+
 他过碑三十码后，欢呼再度炸响。这回是肯尼迪，狼狈至极，但比克雷克齐整些。登克罗夫特全宿舍成群结队，沿路旁一路小跑，一路呐喊。克雷克听见喊声，回头一望，险些栽倒，随即强打精神，又摇摇晃晃地挪起来。只剩一百码了，长长一条观众巷道的尽头，学校大门遥遥在望。在肯尼迪眼里，那两排人像两道密不透风的黑树篱。他没法冲刺——尽管一百个声音在喊他冲。他能维持着不停步，已是勉力为之。如今全凭意志在跑。他打定主意要挪到大门，哪怕爬。
 
 一百码缩成五十，他已把克雷克的领先啃掉三分之一。离大门二十码，他只落后六码光景。
 
 克雷克又回了一次头，这一回，把先前险些做成的事做成了。他双腿一软，滚倒在地，就此躺定。学校宿舍的人默然惊惶地看着他，而肯尼迪继续向前，一头栽进大门另一侧，瘫作一堆。
-
----
 
 ===Original===
 “Feeling bad?” said Jimmy Silver, looking in that evening to make inquiries.

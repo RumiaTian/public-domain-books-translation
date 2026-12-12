@@ -8,9 +8,9 @@ But there he was, looking in the light of the lanterns as grizzled as old Time h
 “Mr. Jones,” I exclaimed, “you are a neighbor to be proud of already. Why didn’t you go home and leave us to our fate?”
 
 ===Chinese===
-我们总算在梅兹维尔码头（Maizeville Landing）靠稳了岸，只是比平常到站的时辰晚了许久。我心里着实焦急，很想知道约翰·琼斯（John Jones）究竟来没来接我们；还是说他认定我们不会在这样的暴风雪里动身，等得没了耐心，早已回家去了，撂下我们自己去寻个力所能及的落脚处。
+我们总算在梅兹维尔码头靠稳了岸，只是比平常到站的时辰晚了许久。我心里着实焦急，很想知道约翰·琼斯究竟来没来接我们；还是说他认定我们不会在这样的暴风雪里动身，等得没了耐心，早已回家去了，撂下我们自己去寻个力所能及的落脚处。
 
-可他就在那儿——灯笼的光影里，他须眉上挂满雪花，灰白苍老，活像光阴老人本人。我和他冒着扑面的风雪，急急忙忙把三个小的孩子抱上岸，安置在货栈的一个角落里，默顿（Merton）跟着母亲随后也下了船。
+可他就在那儿——灯笼的光影里，他须眉上挂满雪花，灰白苍老，活像光阴老人本人。我和他冒着扑面的风雪，急急忙忙把三个小的孩子抱上岸，安置在货栈的一个角落里，默顿跟着母亲随后也下了船。
 
 “琼斯先生，”我叫道，“有这样一位邻居，已经值得骄傲了。您怎么不回家去，任凭我们听天由命呢？”
 
@@ -26,7 +26,7 @@ But there he was, looking in the light of the lanterns as grizzled as old Time h
 
 “这倒不用担心。我们如今是义无反顾了——等于应征入伍，誓要打完这场仗。你看我们该怎么办？”
 
-“这个，说实话我也说不好。不管怎样，先办一件事——得让达勒姆太太（Mrs. Durham）和孩子们进暖和的候车室待着，然后再照应你们的行李。”
+“这个，说实话我也说不好。不管怎样，先办一件事——得让达勒姆太太和孩子们进暖和的候车室待着，然后再照应你们的行李。”
 
 ===Original===
 The room was already crowded, but we squeezed them in, white from scarcely more than a moment’s exposure to the storm. Then we took hold and gave the deckhands a lift with my baggage, Merton showing much manly spirit in his readiness to face the weather and the work. My effects were soon piled up by themselves, and then we held a council.
@@ -70,7 +70,7 @@ How my heart jumped at her use of the word “home” in regard to a place that 
 ===Chinese===
 我把眼下的情形和琼斯先生的话一说，她就嚷了起来：“哦，咱们回家吧。”
 
-听她把那个她从未见过的地方叫作“家”，我的心猛地一跳。“可是，温妮弗蕾德（Winifred），”我提醒她，“你可想清楚了，今夜的天有多坏？让小耗子（Mousie）冒这个险，妥当吗？”
+听她把那个她从未见过的地方叫作“家”，我的心猛地一跳。“可是，温妮弗蕾德，”我提醒她，“你可想清楚了，今夜的天有多坏？让小耗子冒这个险，妥当吗？”
 
 “只要不迎着风雪，天其实不算太冷，”她答道，“琼斯先生也说了，咱们用不着挨冻。我看好歹比去那家小旅馆冒的险小，那儿的上房早叫人占下了。既然能做到，去一个咱们觉得是自个儿家的地方，可就好得多了！”
 
@@ -100,7 +100,7 @@ I must have been nodding and swaying around rather loosely, when I felt myself g
 
 我多半是迷迷糊糊打着盹儿，身子松松垮垮地东倒西歪，忽觉一个倒栽葱栽进了雪里。我爬起身来，只听妻子和孩子们连声惊叫，约翰·琼斯正朝他的马吆喝：“驾！”一面挥鞭猛抽。我的脸上糊满了雪，什么也看不清，只望见一团黑影，分明正被猛力地从沟里往外拖；等车上了平路，琼斯先生才吆喝一声：“吁——！”
 
-“罗伯特（Robert），你伤着没有？”妻子喊道。
+“罗伯特，你伤着没有？”妻子喊道。
 
 ===Original===
 “No, are you?”
@@ -206,9 +206,9 @@ The wind roared and shrieked around us, and it was growing colder. With a chill 
 
 “孩子们，冷不冷？”我问。
 
-“冷，我都冻僵了，”温妮（Winnie）抽抽搭搭地说。“乡下我一点儿也不喜欢。”
+“冷，我都冻僵了，”温妮抽抽搭搭地说。“乡下我一点儿也不喜欢。”
 
-“这可真不是我们朝思暮想的那个伊甸园（Eden），”我不无苦涩地想。随即我高声喊：“还有多远，琼斯先生？”
+“这可真不是我们朝思暮想的那个伊甸园，”我不无苦涩地想。随即我高声喊：“还有多远，琼斯先生？”
 
 ===Original===
 The howling of the wind was my only answer. I shouted again. The increasing violence of the tempest was the only response.
@@ -236,7 +236,7 @@ The howling of the wind was my only answer. I shouted again. The increasing viol
 Moments passed which seemed like ages, and I scarcely knew what to do. The absence of all signs of Mr. Jones filled me with a nameless and unspeakable dread. Could anything have happened to him? Could he have lost his way and fallen into some hole or over some steep bank? If I drove on, we might tumble after him and perish, maimed and frozen, in the wreck of the wagon. One imagines all sorts of horrible things when alone and helpless at night.
 
 ===Chinese===
-“琼斯先生到底出什么事了？”妻子问，话音里几乎透着悲声；温妮和鲍勃西（Bobsey）更是放声大哭起来。
+“琼斯先生到底出什么事了？”妻子问，话音里几乎透着悲声；温妮和鲍勃西更是放声大哭起来。
 
 “哎，亲爱的，”我竭力把话说得宽心些，“就算他离咱们很近，咱们也一样看不见他、听不见他。”
 

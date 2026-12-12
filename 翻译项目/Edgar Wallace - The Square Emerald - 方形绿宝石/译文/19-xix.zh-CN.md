@@ -18,8 +18,6 @@ She heard the men draw in their breath as though they were shocked.
 她听到那些人倒吸一口气，仿佛受到了震动。
 "王子，伟大的人物，"过了一会儿，左边的男人开口了。他压低声音，语气敬畏。"他没有死，尽管荷兰人以为他死了。"
 
----
-
 ===Original===
 "Dutchmen?" Of course, Java was a Dutch possession. She wished now she had made a study of the Malaysian States, and knew just what was entailed by an inclusion in the harem of this prince who was dead and yet not dead.
 The car slipped across Hammersmith Bridge, and, after a few minutes, she could identify the spot where the body of Druze had been found. They were going to Wimbledon, then﻿—to Anita's grisly house.
@@ -32,13 +30,11 @@ The man who had knocked pushed the door open wide. She had a glimpse of a lofty 
 ===Chinese===
 "荷兰人？"当然，爪哇是荷兰的属地。她真希望自己曾研究过马来诸邦，清楚地知道被纳入这个死而未死的王子的后宫意味着什么。
 车子驶过哈默史密斯桥（Hammersmith Bridge），几分钟后，她辨认出了发现德鲁兹尸体的地点。他们是要去温布尔登（Wimbledon）——去安妮塔那座阴森的房子。
-车子在五月塔（May Towers）门前停下，她急忙走上台阶。还没走到顶，门就开了。门厅里没有灯光，她听到身后门栓咔嗒落锁、铁链哗啦拉上的声音，她的勇气几乎消散了。有人用手电筒照了一下；她看见铺着厚重地毯的宽阔楼梯。
+车子在梅塔楼（May Towers）门前停下，她急忙走上台阶。还没走到顶，门就开了。门厅里没有灯光，她听到身后门栓咔嗒落锁、铁链哗啦拉上的声音，她的勇气几乎消散了。有人用手电筒照了一下；她看见铺着厚重地毯的宽阔楼梯。
 "上去，"押送她的男人说，手仍然抓着她的胳膊，她照办了。
 楼梯拐了个弯，他们来到一个宽敞的平台。有人敲了敲门，一个声音——她听出是安妮塔——说：
 "进来。"
 敲门的男人把门推开。她瞥见一堵高墙，被一幅黑帘遮着，帘子上绣着奇特的金线图案。房间里弥漫着诡异的绿色光线；看守的手从她胳膊上松开；她独自走进房间，门在身后关上了。
-
----
 
 ===Original===
 It was a long and ill-proportioned salon. With the exception of a divan at the far end and a low table near by, it was bare of furniture. The carpet underfoot was either purple or black; in the queer light of two green lamps that burnt on either side of the settee, it was impossible to distinguish its colour.
@@ -64,8 +60,6 @@ To this Anita made no reply.
 "听起来像是情节剧里的一句台词，"她说。
 安妮塔没有回答。
 
----
-
 ===Original===
 "Have you heard of Diga Nagara?" she asked. "I see you have. He was a great prince of Java, who died seventy years ago. He has become a legendary figure, and the natives believe he is immortal, that he enjoys, through his subjects, all the creature comforts of a living man. In his name they will go to any extreme."
 She stopped, took out her monocle with a characteristic gesture, polished it mechanically on the knee of her dress, and put it back.
@@ -87,8 +81,6 @@ Leslie was genuinely astonished and shook her head.
 "你是个聪明的姑娘，"安妮塔·贝里尼说着，身体前倾，手肘支在膝盖上。那个姿势非常像一个鱼市泼妇；尽管她戴着单片眼镜、穿着巴黎礼服、周围尽是奢华之物，她身上还是有某种难以言喻的粗俗。"今天下午"——她仍然说得很慢、很清晰——"科尔德威尔向弓街（Bow Street）法官申请了逮捕令——逮捕令和搜查这栋房子的令状。你知道吗？"
 莱斯利真的吃了一惊，摇了摇头。
 "我完全不知道，而且我觉得你说的不是真的，"她说。"科尔德威尔先生没有提过任何逮捕的事；事实上，我昨晚就住在他的房子里，我知道他已经安排了——"
-
----
 
 ===Original===
 Anita broke into her explanation.
@@ -138,8 +130,6 @@ Leslie stooped, pulled up her skirt, and unstrapped an appendage from a garter. 
 接着是几句爪哇语，作为回应，那些小个子男人发出咯咯的笑声。
 莱斯利弯下腰，提起裙子，从吊袜带上解下一个附属物。那是一把小口径勃朗宁手枪。她向后拉动枪机，装入一颗子弹，将保险推回安全位置。然后她开始探索这个房间。
 
----
-
 ===Original===
 The appointments of the room were a little tawdry. The divan, which seemed an indispensable adjunct to every room, was old and worn; a shaded light hung from the ceiling; there were two brass dishes attached to the wall. It appeared to be the apartment of a highly favoured upper servant, and this she confirmed when she turned over the coverings of the divan and saw what was apparently a suit of native clothing.
 There was a second door to the room and this she tried. Then, to her surprise and delight, she saw that there was a key on the outside. She turned this, and to her relief it opened, and she found herself in a very conventional bedroom, the type of apartment she would have expected to discover in any of the houses on Wimbledon Common. No lights were burning and it was inadvisable to switch them on. Softly she closed the door of the room she had left, and, tiptoeing across the floor, felt her way to the bedroom door. She turned the handle softly and looked out.
@@ -153,8 +143,6 @@ It was evidently used as a dressing-room, and there was another door which, she 
 万幸，平台上站着的两个男人背对着她。她再次关上门，恐惧得要命，生怕弄出声响。她飞快地跑过卧室，试着推窗户。窗户不仅关着、插着插销，而且为了防止逃跑，插销外面还罩着一层结实的铁丝网。也许有间浴室，她想，便沿着墙壁摸索。过了一会儿，她摸到一个门把手，小心翼翼地打开了。她必须冒险开一秒钟灯，她照做了。
 这显然是一间更衣室，还有另一扇门，她猜通向第二间卧室。她关掉灯；门锁着，钥匙又在门外。她一度怀疑有陷阱，犹豫了一下，但还是转动钥匙进了房间，却立刻退了回来。有人在那儿；她听到了呼吸声，还有一声轻微的嘎吱响，像是有人在床上翻身。接着：
 "请问是谁？"一个声音问道，莱斯利差点没瘫倒。
-
----
 
 ===Original===
 For the child who spoke from the darkness was Elizabeth!
@@ -206,4 +194,4 @@ Anita pointed to him with her thick jewelled finger.
 他们把莱斯利·莫恩五花大绑，押进紫色客厅，扔在安妮塔脚边。接着那个会说英语的男人举起手。
 "夫人，"他说，"人带来了。怎么处置？"
 安妮塔用戴着珠宝的粗手指着他。
-"今夜，迪加·纳加拉将得到你的灵魂和肉体，"她刺耳地说。"迪加·纳加拉——这就是你的新娘！"
+"今夜，你将拥有迪加·纳加拉的灵魂和肉体，"她刺耳地说。"迪加·纳加拉——这就是你的新娘！"

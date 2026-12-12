@@ -10,7 +10,7 @@ He pointed to a copy of the weekly newspaper, lying on his desk, and to a formal
 “The same,” he answered. “But I didn’t call here on that matter﻿—though what I did call about is certainly relative to it. You’ve offered a reward for any information that would lead to the solution of that mystery about Braden﻿—and the other man, Collishaw.”
 
 ===Chinese===
-布赖斯在萨克森斯蒂德纹章旅馆与格拉斯代尔分手之后，过了半个钟头，格拉斯代尔才动身前往赖彻斯特；这一路骑马穿过乡野，他一路琢磨着布赖斯交给他的那两张传单各有几分分量。一张宣布悬赏五百英镑，征求有关布雷登—科利肖案的线索；另一张则悬赏一千英镑。两道悬赏并存，他心里觉得颇为蹊跷——这分明在暗示，在这桩案子里陷得极深的，不止一人。可那些人究竟是谁呢？——传单上对此没有半点交代，两张各自由赖彻斯特的律师署名。格拉斯代尔一抵达这座古城，便径直奔其中一位而去——他选中了悬赏数目更大的那位。不多时，他便被领到一个模样精明的人跟前；这位先生已由仆人通报过客人的姓名，此刻正带着再明显不过的好奇打量着格拉斯代尔。
+布赖斯在萨克森斯蒂德纹章旅馆与格拉斯代尔分手之后，过了半个钟头，格拉斯代尔才动身前往赖彻斯特；这一路乘车穿过乡野，他一路琢磨着布赖斯交给他的那两张传单各有几分分量。一张宣布悬赏五百英镑，征求有关布雷登—科利肖案的线索；另一张则悬赏一千英镑。两道悬赏并存，他心里觉得颇为蹊跷——这分明在暗示，在这桩案子里陷得极深的，不止一人。可那些人究竟是谁呢？——传单上对此没有半点交代，两张各自由赖彻斯特的律师署名。格拉斯代尔一抵达这座古城，便径直奔其中一位而去——他选中了悬赏数目更大的那位。不多时，他便被领到一个模样精明的人跟前；这位先生已由仆人通报过客人的姓名，此刻正带着再明显不过的好奇打量着格拉斯代尔。
 
 “格拉斯代尔先生？”他探询地问，来客已在一把让出来的椅子上落座，“您莫非就是那位与昨夜那桩奇案牵扯在一起、被提到名字的格拉斯代尔先生？”
 
@@ -80,11 +80,12 @@ The solicitor smiled again.
 “Wise man!” observed Glassdale. “That’s just what I feel about it. It’s a mistake to share secrets with more than one person.”
 
 ===Chinese===
+
 “我所能提供的任何线索，”他说，“我只肯讲给本人——当事的本主儿听。从我亲眼所见、亲耳所闻的这一切来看，这事水面底下大有文章。我能讲出一些东西。约翰·布雷登——他当然就是约翰·布雷克——我同他相识多年，交情匪浅。自然，我是他的心腹之交。”
 
 “您是说，比萨克森斯蒂德的珠宝还多？”律师问。
 
-“比那还多，”格拉斯代尔表示赞同，“是些私事。这桩赖彻斯特「乐园」案，我能为它拨开几分迷雾——几分！——这一点我毫不怀疑。可是，正如我方才所说，我只同本主打交道。比方说，我就不会告诉您——尽管您是本主的律师。”
+“比那还多，”格拉斯代尔表示赞同，“是些私事。这桩赖彻斯特“乐园”案，我能为它拨开几分迷雾——几分！——这一点我毫不怀疑。可是，正如我方才所说，我只同本主打交道。比方说，我就不会告诉您——尽管您是本主的律师。”
 
 律师又笑了一笑。
 
@@ -386,10 +387,11 @@ Glassdale leaned a little nearer to his companion on the rose-screened bench.
 He walked with Glassdale to the garden door, and stood there watching his visitor go away up the side of the high wall until he turned into the path across Paradise. And then, as Folliot was retreating to his roses, he saw Bryce coming over the Close﻿—and Bryce beckoned to him.
 
 ===Chinese===
+
 格拉斯代尔在那条被玫瑰花遮掩的长凳上，把身子朝同伴凑近了些。
 
 “他说过——对我说的！”他悄声道，“一个叫福尔基纳·雷，另一个叫弗拉德。这够了吗？”
 
 “我看您今儿晚上还是来见我一趟的好，”福利奥特答道，“天擦黑的时候，到那扇门那儿来——我在那儿等您。我这些玫瑰养得不错吧，啊？”他们站起身时，他又接着说，“我一门心思全扑在它们上头。”
 
-他陪着格拉斯代尔走到花园门口，站在那儿看着来客沿高墙根那条道走远，直到他拐上了横穿「乐园」的小径。而这时，福利奥特正要转身回到他的玫瑰那里去，一眼瞧见布赖斯正穿过教堂区朝这边走来——布赖斯朝他招了招手。
+他陪着格拉斯代尔走到花园门口，站在那儿看着来客沿高墙根那条道走远，直到他拐上了横穿“乐园”的小径。而这时，福利奥特正要转身回到他的玫瑰那里去，一眼瞧见布赖斯正穿过教堂区朝这边走来——布赖斯朝他招了招手。

@@ -38,7 +38,7 @@ I am abysmally sure she never grew accustomed to being waited on by any servant 
 Finally Mrs. Vokins considered that “a good woman’s place was right in her own home, with a nice clean kitchen,” and was used to declare that the fummadiddles of Mrs. Carrie Nation—who was in New York that winter, you may remember, advocating Prohibition—would never have been stood for where Mrs. Vokins was riz. Them Yankee hussies, she estimated, did beat her time.
 
 ===Chinese===
-末了，沃金斯太太持这样的见解：「好女人的本分，就在自己家里，守着一间干净的好厨房」；她还惯常宣称，卡丽·内申太太（Mrs. Carrie Nation）那套瞎折腾的名堂——你或许记得，那年冬天她正在纽约鼓吹禁酒——倘在沃金斯太太从小长大的地方，是断断容不下的。照她估量，「那些北佬浪娘们儿，还真比她有两下子」。
+末了，沃金斯太太持这样的见解：「好女人的本分，就在自己家里，守着一间干净的好厨房」；她还惯常宣称，卡丽·内申太太（Mrs. Carrie Nation）那套瞎折腾的名堂——你或许记得，那年冬天她正在纽约鼓吹禁酒——倘在沃金斯太太从小长大的地方，是断断容不下的。照她估量，「那些北佬浪娘们儿，可真是叫她大开眼界」。
 
 ### III / 三
 

@@ -42,8 +42,9 @@ To him, later on in the afternoon, when he had finished half his task, entered P
 “Mopped them up,” said the terse and epigrammatic Painter. “Made rings round them. Haven’t you finished yet? Well, chuck it, and come out.”
 “What’s on?” asked Jackson.
 ===Chinese===
+
 两点钟比赛重新开张时，记分牌上已经积了四百行。下午上课期间，他打了一场漂亮潇洒的比赛，而德克斯特先生最反对在上课时间打漂亮潇洒的比赛——其实什么比赛都反对——于是到这一天鸣金收兵时，他把总分追加到了六百。
-于是，在一个阳光灿烂的星期六下午，本该到运动场上为宿舍队助威、看他们击败学校宿舍（School House）的杰克逊，却坐在德克斯特宿舍的低年级自习室里，抄写维吉尔（Virgil）《埃涅阿斯纪》第二卷的选段。
+于是，在一个阳光灿烂的星期六下午，本该到运动场上为宿舍队助威、看他们击败学校宿舍（School House）的杰克逊，却坐在德克斯特宿舍的低年级活动室里，抄写维吉尔（Virgil）《埃涅阿斯纪》第二卷的选段。
 下午晚些时候，任务刚完成一半，佩因特（Painter）进来找他，带来消息说，中场休息刚过，德克斯特宿舍就从学校宿舍身上砍下了三十分。
 “把他们收拾得干干净净，”言简意赅、妙语如珠的佩因特说。“耍得他们团团转。你还没抄完？行了，撂下别管，出来吧。”
 “有什么热闹？”杰克逊问。
@@ -55,9 +56,10 @@ To him, later on in the afternoon, when he had finished half his task, entered P
 “He can’t row for nuts,” said Jackson. “He doesn’t know which end of the oar to shove into the water. I’ve seen cats that could row better than Tomlin.”
 “That’s what I told him. At least, I said he couldn’t row for toffee, so he said all right, I bet I can lick you, and I said I betted he couldn’t, and he said all right, then, let’s try, and then the other chaps wanted to join in, so we made an inter-house thing of it. And I want you to come and stroke us.”
 ===Chinese===
+
 “我们要赛一场船。”
 “你就吹吧。”
-“是真的，不骗你。千真万确。学校宿舍那帮小子对这场比赛气得要命，就来挑战我们。那个叫汤姆林（Tomlin）的家伙自以为会划船。
+“是真的，不骗你。千真万确。学校宿舍那帮小子对这场比赛气得要命，就来挑战我们。那个叫汤姆林（Tomlin）的家伙自以为会划船。”
 “他划船的本事一文不值，”杰克逊说。“他连桨该把哪一头插进水里都分不清。我见过的猫里头，随便哪只都比汤姆林划得好。”
 “我就是这么跟他说的。至少，我说他连划船的半点门道都没有，于是他说，好啊，我打赌我能揍赢你；我说我打赌你赢不了；他说那好，试试就试试；接着其余的家伙也想掺和进来，我们就把它办成了一场宿舍对抗赛。我想请你来给我们当领桨手。”
 
@@ -107,11 +109,12 @@ There were three of them, and not even the spray which played over him like a fo
 At the same moment the School House oarsmen ceased pulling. The two boats came to a halt a few yards from the enemy.
 “What’s up?” panted Jackson, crimson from his exertions. “Hullo, it’s the Judies!”
 ===Chinese===
+
 偏偏就在这当口，出了一件不走运的事。两队人马都把桨频提到了极限，两条船差不多已经改装成了潜水艇，两位互相较劲的舵手正对着空旷的河面恨恨地申明，这回绝对、绝对是他们最后一次自讨这种苦吃——就在这时，小岛另一侧驶出一小队船只，正好横在赛道的必经之路上。
-那船队一共三条。浪花像喷泉似的朝克劳尔兜头浇下，可他仍旧看清了船上满载的全是朱迪们（Judies，镇立中学的学生）。这帮被社会放逐的家伙即使到了河上，头上也还端端正正扣着他们的方帽。
+那船队一共三条。浪花像喷泉似的朝克劳尔兜头浇下，可他仍旧看清了船上满载的全是犹大崽子们（Judies，圣犹大学校的学生）。这帮被社会放逐的家伙即使到了河上，头上也还端端正正扣着他们的方帽。
 “当心！”克劳尔尖声大叫，死命拉住右边的舵绳。“别划了，伙计们。要撞上他们了。”
 同一瞬间，学校宿舍的桨手们也停了桨。两条船在离敌人几码远的地方停了下来。
-“出什么事了？”杰克逊喘着粗气问，一通猛划把他挣得满脸通红。“哟，是朱迪们！”
+“出什么事了？”杰克逊喘着粗气问，一通猛划把他挣得满脸通红。“哟，是犹大崽子们！”
 
 ===Original===
 Tomlin was parleying with the foe.
@@ -120,9 +123,10 @@ But the Judies, it seemed, were not prepared to wait even for that short space o
 “Splash them!” he said.
 Instantly, amid shrieks of approval, oars began to strike the water, and the water began to fly over the Wrykyn boats, which were now surrounded. The latter were not slow to join battle with the same weapons. Homeric laughter came from the bridge above. The town bridge was a sort of loafers’ club, to which the entrance fee was a screw of tobacco, and the subscription an occasional remark upon the weather. Here gathered together day by day that section of the populace which resented it when they “asked for employment, and only got work instead.” From morn till eve they lounged against the balustrades, surveying nature, and hoping it would be kind enough to give them some excitement that day. An occasional dogfight found in them an eager audience. No runaway horse ever bored them. A broken-down motorcar was meat and drink to them. They had an appetite for every spectacle.
 ===Chinese===
+
 汤姆林正在与敌方交涉。
 “你们就不能让让路吗？搅了我们的比赛。等着，等上了岸再跟你们算账。”
-可朱迪们似乎连这么短的工夫都等不得。一个块头比寻常朱迪大出一号的小恶棍，向他的人马发表了一篇简短而大得人心的演说。
+可犹大崽子们似乎连这么短的工夫都等不得。一个块头比寻常犹大崽子大出一号的小恶棍，向他的人马发表了一篇简短而大得人心的演说。
 “泼他们！”他说。
 说时迟那时快，在一阵阵喝彩的尖叫声中，船桨纷纷拍向水面，河水开始朝雷金学院的船泼去——此刻它们已被团团围住。后者也不怠慢，立刻操起同样的武器应战。桥的上空腾起荷马式的大笑。镇上这座桥俨然是个懒汉俱乐部：入会费是一小撮烟草，会费则是偶尔就天气发表几句高见。天天聚集在这里的，正是市民中那一批心怀怨愤的人——他们抱怨“想找份差事（employment），到头来只捞到苦活（work）干”。从早到晚，他们倚着栏杆消磨时光，饱览自然风光，巴望着老天爷开恩，当天能赏点热闹。偶尔一场斗狗，便能让观众里三层外三层围个水泄不通。脱缰的野马从来不会让他们感到无聊。趴了窝的汽车对他们来说更是美酒佳肴。凡有奇观，他们无不胃口大开。
 
@@ -133,10 +137,11 @@ The next moment both boats were bottom upwards and drifting sluggishly down towa
 Every Wrykinian had to learn to swim before he was allowed on the river; so that the peril of Jackson and his crew was not extreme: and it was soon speedily evident that swimming was also part of the Judy curriculum, for the shipwrecked ones were soon climbing drippingly on board the surviving ships, where they sat and made puddles, and shrieked defiance at their antagonists.
 This was accepted by both sides as the end of the fight, and the combatants parted without further hostilities, each fleet believing that the victory was with them.
 ===Chinese===
+
 于是，等到水花开始在船与船之间穿梭飞舞，那些好心人便从附近酒馆里唤来朋友，同他们一起扒着桥栏探头张望，一面观战一面评点。正是这些评点引来了德克斯特先生的注意。他骑车过桥，发觉桥南侧堵得水泄不通，又听见嘶哑的嗓音在给一群看不见的“小家伙”打气，一会儿喊“加油”，一会儿喊“投佩德（Pedder）一票”，不由得好奇心大起。他下了车，从人堆里挤过去，直到把桥下正在发生的一切看得清清楚楚。
-他来得恰是时候，赶上了这场水战中最激动人心的一幕。朱迪船队里最大的一条，被水流推得离德克斯特这艘“阿尔戈号”（Argo）越来越近。它刚一进入够得着的距离，杰克逊便丢下船桨，一把抓住对方的船舷，朝自己这边猛拖。两条船轰然相撞，剧烈摇晃，两队的船员纷纷从座位上跃起，扭作一团。桥上的观众顿时爆发出飓风般的笑声和喝彩。
+他来得恰是时候，赶上了这场水战中最激动人心的一幕。犹大崽子船队里最大的一条，被水流推得离德克斯特这艘“阿尔戈号”（Argo）越来越近。它刚一进入够得着的距离，杰克逊便丢下船桨，一把抓住对方的船舷，朝自己这边猛拖。两条船轰然相撞，剧烈摇晃，两队的船员纷纷从座位上跃起，扭作一团。桥上的观众顿时爆发出飓风般的笑声和喝彩。
 紧接着，两条船双双船底朝天，慢悠悠地朝小岛漂去，船员们则如落水的老鼠一般，朝其余的船只逃窜而去。
-凡雷金学院的学生，未学会游泳不得下河；因此杰克逊一行人并无大险。而且很快就明摆着，游泳同样是朱迪们课程表上的一门——那批遭了海难的家伙很快便浑身滴水地爬上幸存的船只，坐在船上积出一汪汪水洼，朝着对手尖声叫骂不休。
+凡雷金学院的学生，未学会游泳不得下河；因此杰克逊一行人并无大险。而且很快就明摆着，游泳同样是犹大崽子们课程表上的一门——那批遭了海难的家伙很快便浑身滴水地爬上幸存的船只，坐在船上积出一汪汪水洼，朝着对手尖声叫骂不休。
 双方都把这当作战斗的终局，交战者就此别过，未再大动干戈，而且各自的船队都坚信胜利握在自己手里。
 
 ===Original===

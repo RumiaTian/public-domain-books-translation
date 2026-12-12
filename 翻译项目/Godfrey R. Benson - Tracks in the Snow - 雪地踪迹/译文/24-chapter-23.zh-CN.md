@@ -1,4 +1,4 @@
-## XXIII
+## XXIII / 第二十三章
 
 ===Original===
 Once again I saw William Vane-Cartwright. At his own request I was summoned to visit him in the gaol. It was not the interview of penitent and confessor; none the less I am bound to silence about it, even though my silence may involve the suppression of something which tells in his favour. One thing I may and must say. Part of his object in sending for me was to make me his agent in several acts of kindness.
@@ -47,8 +47,6 @@ Strangely too, one of those lesser acts of unkindness was needed to bring about 
 可是，说来奇怪：我写下这几页文字，原是为了驱除那段萦绕不去的记忆；而当我闭锁心门抵御它时，在我想象中盘踞得最久的，却是与此大不相同的性情与琐事。我记得的彼得斯，不是他死去的情形，而是他活着的样子；而当我就此向这一切道别时，立在我面前的那个凶手，凭以留驻我心中的，不是他昭彰的罪行（那些我倒更容易原谅），而是种种细小的举止、言辞、乃至语气——那种冷酷，那种凝成一体的自私；我的故事里对它们只淡淡带过几笔，而正因我知道他合意时也能温文仁善，它们在我眼里便愈发黑暗。他立在那里，在我眼中成为一类人的典型：不是那罕见的生灵——堂皇出众的罪人——而是旧话所说的那种「没有心肠」（without bowels）的人。这样的人（愿上帝也怜悯他们的灵魂）在我们中间并不稀罕：他们没有他的才智，也没有他的胆魄，心肠却与他一般硬；只因际遇使然——这种际遇并不罕见，我也不说它是幸运——一以贯之的自私之途，才不曾偏离体面生活的路径。
 
 同样奇怪的是，他之所以终至败亡，偏偏还少不了那样一桩小小的不仁之举。倘若我从未在佛罗伦萨见到他，我那无处伸张的怒火的火星便不会复燃，我也无从与特雷瑟维一家相见，直到他们早已远隔重洋。而我之所以会在佛罗伦萨见到他，只因我的妻子——她并不知道他的名字——一看见他，便忆起了克雷马那桩小小的过失；如今她和我想起它来，心里已不再存半点私怨。事情仿佛本可以这样收场：他存着狠心、步步算计地谋害了合伙人，又谋害了主人，竟得以逍遥法外；可是，只因某一天他连眉头都不皱一下，便把一份寻常的客气回绝给了一个病苦难当的妇人和一个焦灼困顿的姑娘，他便拨动了命运那部机巧的机器；到头来，法律的红手终于将他攫住，把读者久已预见的下场，加在了他的身上。
-
----
 
 ===Original===
 Let some surviving characters of this story briefly bid farewell. For my wife and me, we are settled in our country rectory, so near in distance to London and in effect so far off; and, if the now delightful labours of my calling seem to me not more unsuccessful than perhaps they should always seem to the labourer, I like to think it means that what Eustace Peters, half-unknowing, did for me abides.

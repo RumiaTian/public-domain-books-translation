@@ -21,9 +21,6 @@ It made companionship a perpetual question. At rare moments there would come a t
 每当发觉自己独自一人，她就开始轻轻唱歌。和别人在一起时，一颗低垂或扬起的头，一只手的动作，一线顺着侧脸轮廓落下去的光，都能让她满心幸福。
 
 这使得结伴同行成了一个永久的疑问。在难得的时刻，会有一阵麻痒从头到脚传过，嘴唇上、每根指尖上有一线细微的嗡鸣。在这样的时刻，她能平静地抬起眼看向身边的人，把她们身在此处这个事实整个饮进去，把她们一个个看得清清楚楚，却又分不出谁是谁。她想说：“这难道不奇异吗？你意识到了吗？”她觉得只要自己能把意思说明白，一切困难必定烟消云散。在外面，在露天里，在晴朗的早晨朝着某个目的地进发，在客栈里聚齐，蹚过林中芬芳的灌木丛，她会梦想着安然返回瓦尔德街——她们自己那被围困的地方。她看见它温暖而熟悉地一路铺展开去，往回、再往回，直到冬天那奇异的开端。今晚她们又会回到那里，唱歌。
-
----
-
 ===Original===
 One morning she knew that there was going to be a change. The term was coming to an end. There was to be a going away. The girls were talking about “Norderney.”
 
@@ -37,9 +34,6 @@ One morning she knew that there was going to be a change. The term was coming to
 “去诺德奈吗，亨迪？”吉米（Jimmie）突然说。
 
 “啊！”她神秘地应了一声。那一天的其余时候，她都缩着身子，提心吊胆。
-
----
-
 ===Original===
 “You shall write and enquire of your good parents what they would have you do. You shall tell them that the German pupils return all to their homes; that the English pupils go for a happy holiday to the sea.”
 
@@ -132,7 +126,7 @@ Now it was Fräulein calling to her as she might do to Gertrude or Solomon. Ther
 
 如今是弗劳莱恩喊她，就像她可能会喊格特鲁德（Gertrude）或所罗门（Solomon）那样。也没有吉米凑过来急急地耳语，叫她“逃命去”。
 
-“是，弗劳莱恩小姐（Ja, Fräulein）。”她欢快地应道，跌跌撞撞奔向通往地下室的楼梯。Mademoiselle背身站在楼梯口；米丽亚姆瞥了她一眼。她的脸哭得又红又肿。
+“是，弗劳莱恩小姐（Ja, Fräulein）。”她欢快地应道，跌跌撞撞奔向通往地下室的楼梯。小姐背身站在楼梯口；米丽亚姆瞥了她一眼。她的脸哭得又红又肿。
 
 ===Original===
 The sight amazed Miriam. She considered the swollen suffusion under the large black hat as she ran downstairs. She hoped Mademoiselle did not see her glance. … Mademoiselle, standing there all disfigured and blotchy about something … it was nothing … it couldn’t be anything. … If anyone were dead she would not be standing there … it was just some silly prim French quirk … her dignity … someone had been “grossière” … and there she stood in her black hat and black cotton gloves. … Hurriedly putting on her hat and long lace scarf she decided that she would not change her shoes. Somewhere out in the sunshine a hurdy-gurdy piped out the air of “Dass du mich liebst, das wusst’ ich.” She glanced at the frosted barred window through which the dim light came into the dressing room. The piping notes, out of tune, wrongly emphasised, slurring one into the other, followed her across the dark basement hall and came faintly to her as she went slowly upstairs. There was no hurry. Everyone was talking busily in the hall, drowning the sound of her footsteps. She had forgotten her gloves. She went back into the cool grey musty rooms. A little crack in an upper pane shone like a gold thread. The barrel organ piped. As she stooped to gather up her gloves from the floor she felt the cold stone firm and secure under her hand. And the house stood up all round her with its rooms and the light lying along stairways and passages, and outside the bright hot sunshine and the roadways leading in all directions, out into Germany.
@@ -140,12 +134,9 @@ The sight amazed Miriam. She considered the swollen suffusion under the large bl
 How could Fräulein possibly think she could afford to go to Norderney? They would all go. Things would go on. She could not go there—nor back to England. It was cruel … just torture and worry again … with the bright house all round her—the high rooms, the dark old pianos, strange old garret, the unopened door beyond it. No help anywhere.
 
 ===Chinese===
-这景象让米丽亚姆吃了一惊。跑下楼时，她琢磨着那顶大黑帽子底下哭肿的面庞。她希望Mademoiselle没看见她那一眼。……Mademoiselle，为着什么事站在那里，面目全非，一块块红斑……那没什么……不可能有什么。……若是死了人，她不会还站在那儿……不过是法国人古板脾气里什么可笑的怪念头……她的尊严……有人“粗俗（grossière）”了……而她就那么站着，戴着黑帽子、黑棉线手套。……她匆匆戴上帽子和长蕾丝披巾，决定不换鞋了。外面什么地方，一架手摇风琴吱吱地吹出“你爱我，我早已知晓（Dass du mich liebst, das wusst’ ich）”的调子。她瞥了一眼那扇装着铁条的毛玻璃窗，微弱的光就是从那里照进更衣室的。那些笛音，走调的，重音错置的，一个音含混地滑进另一个音，跟着她穿过幽暗的地下大厅，等她慢慢走上楼去，还隐约追到她耳边。用不着急。门厅里人人都在起劲地说话，淹没了她的脚步声。她忘了手套。她折回那些阴凉、灰色、有霉味的房间。上层窗格上一道细细的裂纹亮得像一根金线。手摇风琴还在吹。她俯身从地板上拾起手套，觉出冰冷的石头在她手底下坚硬而可靠。整座宅子带着它的一个个房间在她四周矗立着，光躺卧在楼梯和走廊上，外面是灼亮的炎阳，一条条大路通向四面八方，通进德国深处。
+这景象让米丽亚姆吃了一惊。跑下楼时，她琢磨着那顶大黑帽子底下哭肿的面庞。她希望小姐没看见她那一眼。……小姐，为着什么事站在那里，面目全非，一块块红斑……那没什么……不可能有什么。……若是死了人，她不会还站在那儿……不过是法国人古板脾气里什么可笑的怪念头……她的尊严……有人“粗俗（grossière）”了……而她就那么站着，戴着黑帽子、黑棉线手套。……她匆匆戴上帽子和长蕾丝披巾，决定不换鞋了。外面什么地方，一架手摇风琴吱吱地吹出“你爱我，我早已知晓（Dass du mich liebst, das wusst’ ich）”的调子。她瞥了一眼那扇装着铁条的毛玻璃窗，微弱的光就是从那里照进更衣室的。那些笛音，走调的，重音错置的，一个音含混地滑进另一个音，跟着她穿过幽暗的地下大厅，等她慢慢走上楼去，还隐约追到她耳边。用不着急。门厅里人人都在起劲地说话，淹没了她的脚步声。她忘了手套。她折回那些阴凉、灰色、有霉味的房间。上层窗格上一道细细的裂纹亮得像一根金线。手摇风琴还在吹。她俯身从地板上拾起手套，觉出冰冷的石头在她手底下坚硬而可靠。整座宅子带着它的一个个房间在她四周矗立着，光躺卧在楼梯和走廊上，外面是灼亮的炎阳，一条条大路通向四面八方，通进德国深处。
 
 弗劳莱恩怎么可能觉得她去得起诺德奈呢？她们全都要去。一切照旧进行。她去不了那里——也回不了英国。太残忍了……又只是折磨和烦忧……明亮的宅子在她四周——高高的房间，深色的旧钢琴，陌生的旧阁楼，阁楼再过去那扇从未打开的门。哪里都没有援助。
-
----
-
 ===Original===
 As they walked she laughed and talked with the girls, responding excitedly to all that was said. They walked along a broad and almost empty boulevard in two rows of four and five abreast, with Mademoiselle and Judy bringing up the rear. The talk was general and there was much laughter. It was the kind of interchange that arose when they were all together and there was anything “in the air,” the kind that Miriam most disliked. She joined in it feverishly. It’s perfectly natural that they should all be excited about the holidays she told herself, stifling her thoughts. But it must not go too far. They wanted to be jolly. … If I could be jolly too they would like me. I must not be a wet blanket. … Mademoiselle’s voice was not heard. Miriam felt that the steering of the conversation might fall to anyone. Mademoiselle was extinguished. She must exert her influence. Presently she forgot Mademoiselle’s presence altogether. They were all walking along very quickly. … If she *were* going to Norderney with the English girls she must be on easy terms with them.
 
@@ -166,7 +157,7 @@ As they walked she laughed and talked with the girls, responding excitedly to al
 Millie looked pensively about her with vague disapproval. Her eyebrows were up. It seemed as if anything might happen; as if at any moment they might all begin running in different directions.
 
 ===Chinese===
-一路走着，她同女孩们又说又笑，别人说什么她都起劲地应和。她们沿着一条宽阔、几乎空无一人的林荫大道走，排成两行，一行四人一行五人并肩，Mademoiselle和朱迪（Judy）殿后。大家随意交谈，笑声不断。这是她们聚在一处、空气中有点“什么事”的时候就会生出的那种闲谈，正是米丽亚姆最不喜欢的那种。她狂热地加入进去。她们为假期而兴奋，这是再自然不过的，她对自己说，把念头压下去。但不能闹得太过。她们想要快活。……我要是也能快活，她们就会喜欢我。我可不能做个扫兴的人。……听不见Mademoiselle的声音。米丽亚姆觉得这场谈话的掌舵可能落到任何人头上。Mademoiselle被扑灭了。她必须发挥她的影响。不一会儿，她把Mademoiselle在场这回事全忘了。大家都走得飞快。……她要是*真*要和英国姑娘们一起去诺德奈，就必须和她们处得随意些。
+一路走着，她同女孩们又说又笑，别人说什么她都起劲地应和。她们沿着一条宽阔、几乎空无一人的林荫大道走，排成两行，一行四人一行五人并肩，小姐和朱迪（Judy）殿后。大家随意交谈，笑声不断。这是她们聚在一处、空气中有点“什么事”的时候就会生出的那种闲谈，正是米丽亚姆最不喜欢的那种。她狂热地加入进去。她们为假期而兴奋，这是再自然不过的，她对自己说，把念头压下去。但不能闹得太过。她们想要快活。……我要是也能快活，她们就会喜欢我。我可不能做个扫兴的人。……听不见小姐的声音。米丽亚姆觉得这场谈话的掌舵可能落到任何人头上。小姐被扑灭了。她必须发挥她的影响。不一会儿，她把小姐在场这回事全忘了。大家都走得飞快。……她要是*真*要和英国姑娘们一起去诺德奈，就必须和她们处得随意些。
 
 “啊，哈！”有人说。
 
@@ -214,7 +205,7 @@ At once she felt that it was cruel to draw attention to Mademoiselle when she wa
 
 “啊！”她欢快地喊道。“那位先生在那儿；快追呀，小姐！（Voilà Monsieur; courrez, Mademoiselle!）”
 
-立刻她就觉得，在Mademoiselle又矮墩墩又心绪不佳的时候去引人对她的注意，太残忍了。
+立刻她就觉得，在小姐又矮墩墩又心绪不佳的时候去引人对她的注意，太残忍了。
 
 “我多蠢啊，”她心里呻吟，“为什么我就说不出一句对的话？”
 
@@ -234,11 +225,11 @@ The group walked on for a moment or two in silence. Bertha Martin was swinging h
 Mademoiselle’s instant response to her cry at the sight of Pastor Lahmann rang in her ears. She blushed to the soles of her feet. … How could Mademoiselle misunderstand her insane remark? What did she mean? What did she really think of her? Just kind old Lahmann—walking along there in the outside world. … *She* did not want to stop him. … He was a sort of kinsman for Mademoiselle … that was what she had meant. Oh, why couldn’t she get away from all these girls? … indeed—and again she saw the hurrying figure which had disappeared leaving the boulevard with its usual effect of a great strange ocean—he could have brought help and comfort to all of them if he had seen them and stopped. Pastor Lahmann—Lahmann—perhaps she would not see him again. Perhaps he could tell her what she ought to do.
 
 ===Chinese===
-“主动献殷勤的不是我（Ce n’est pas moi qui fait les avances）。”Mademoiselle说。
+“主动献殷勤的不是我（Ce n’est pas moi qui fait les avances）。”小姐说。
 
 一行人默默走了片刻。贝莎·马丁每迈一步就把左脚甩出路缘，右脚跟小小地旋一下以保持平衡。
 
-“你很聪明，贝尔——塔（Bair-ta），”Mademoiselle仍在说法语，“可你永远当不成首席芭蕾女伶。”
+“你很聪明，贝尔——塔（Bair-ta），”小姐仍在说法语，“可你永远当不成首席芭蕾女伶。”
 
 “嘿！”吉米低声道，“她缓过来了。”
 
@@ -246,7 +237,7 @@ Mademoiselle’s instant response to her cry at the sight of Pastor Lahmann rang
 
 “到底出了什么事？”她接着问，想从慌乱中脱身。
 
-看见拉曼牧师时她那一声喊所引来的Mademoiselle的即时回应，还在她耳边嗡嗡作响。她一直红到了脚底。……Mademoiselle怎么会误解她那句疯话呢？她是什么意思？她究竟怎么看她？不过是好心的老拉曼——正走在那边的外面世界里。……*她*并没有想叫住他。……对Mademoiselle来说，他算是一种亲眷……她本来是这个意思。哦，为什么她离不开这些女孩？……真的——她又看见那个匆匆远去的身影，它消失之后，林荫大道恢复了惯常的样子，像一片巨大而陌生的海洋——他若是看见了她们、停下脚步，本可以把援助和安慰带给她们所有人的。拉曼牧师——拉曼——也许她再见不到他了。也许他能告诉她，她该怎么办。
+看见拉曼牧师时她那一声喊所引来的小姐的即时回应，还在她耳边嗡嗡作响。她一直红到了脚底。……小姐怎么会误解她那句疯话呢？她是什么意思？她究竟怎么看她？不过是好心的老拉曼——正走在那边的外面世界里。……*她*并没有想叫住他。……对小姐来说，他算是一种亲眷……她本来是这个意思。哦，为什么她离不开这些女孩？……真的——她又看见那个匆匆远去的身影，它消失之后，林荫大道恢复了惯常的样子，像一片巨大而陌生的海洋——他若是看见了她们、停下脚步，本可以把援助和安慰带给她们所有人的。拉曼牧师——拉曼——也许她再见不到他了。也许他能告诉她，她该怎么办。
 
 ===Original===
 “Oh, my dear,” Jimmie was saying, “didn’t you know?—a *fearful* row.”
@@ -278,7 +269,7 @@ Mademoiselle’s laughter tinkled out from the rear.
 ===Chinese===
 “哦，亲爱的，”吉米正在说，“你还不知道吗？——吵了一场*可怕*的架。”
 
-Mademoiselle的笑声从队尾叮叮地传出来。
+小姐的笑声从队尾叮叮地传出来。
 
 “吵架？”
 
@@ -334,21 +325,18 @@ Bertha glanced at Miriam. Miriam flushed. She could not discuss Mademoiselle wit
 
 “可是，信箱里的信不是英文就是德文呀，亨迪也这么说。”
 
-贝莎瞥了米丽亚姆一眼。米丽亚姆脸红了。她没法同时跟两个女孩议论Mademoiselle。
+贝莎瞥了米丽亚姆一眼。米丽亚姆脸红了。她没法同时跟两个女孩议论小姐。
 
 “邪门。”贝莎说。
 
 “你说得对，老弟。是邪门。不过现在都过去了。人各有各的口味，没法说。可怜的老小不点。”
-
----
-
 ===Original===
 Miriam woke in the moonlight. She saw Mademoiselle’s face as it had looked at teatime, pale and cruel, silent and very old. Someone had said she had been in Fräulein’s room again all the afternoon. … Fräulein had spoken to her once or twice during tea. She had answered coolly and eagerly … disgusting … like a child that had been whipped and forgiven. … How could Fräulein dare to forgive anybody?
 
 She lay motionless. The night was cool. The screens had not been moved. She felt that the door was shut. After a while she began in imagination a conversation with Eve.
 
 ===Chinese===
-米丽亚姆在月光里醒来。她看见Mademoiselle吃茶点时的那张脸，苍白而冷酷，沉默而苍老。有人说她整个下午又都待在弗劳莱恩小姐的房间里。……吃茶点时弗劳莱恩小姐跟她说过一两次话。她又冷淡又急切地回答……恶心……像一个挨了打又被饶恕的孩子。……弗劳莱恩怎么敢饶恕任何人？
+米丽亚姆在月光里醒来。她看见小姐吃茶点时的那张脸，苍白而冷酷，沉默而苍老。有人说她整个下午又都待在弗劳莱恩小姐的房间里。……吃茶点时弗劳莱恩小姐跟她说过一两次话。她又冷淡又急切地回答……恶心……像一个挨了打又被饶恕的孩子。……弗劳莱恩怎么敢饶恕任何人？
 
 她一动不动地躺着。夜是凉快的。屏风没有挪动过。她觉出门是关着的。过了一会儿，她开始在想象中同伊芙（Eve）交谈。
 
@@ -464,10 +452,8 @@ There would be a garden and German springs and summers and sunsets and strong ki
 
 她试着想象他脱离那座房子和那个家庭的样子，不说话，不讲笑话，不装假……独自一人，忧伤……鄙夷他的家人……需要她。他爱森林和音乐。他有一副浑厚坚实的嗓音，对一切都坚定而有把握，而她就再也用不着忧心了。
 
-*Seit ich ihn gesehen*
-*Glaub’ ich blind zu sein.*
-（自从见过他，
-我便如盲。）
+*Seit ich ihn gesehen*（自从见过他，）
+*Glaub’ ich blind zu sein.*（我便如盲。）
 
 会有一座花园，有德国的春天、夏天和日落，有强健温柔的手臂和一副肩膀。她会变得那样幸福。没有人认得出她是原来的那个人。她会在发间系一条绿松石蓝的丝绒缎带，眺望群山。……没用。她永远到不了那一步。永远。她装不了那么久。不等她有一丝变成幸福的德国女人的可能，一切早就完蛋了。
 
@@ -484,9 +470,6 @@ She imagined Eve sitting listening in the window space in the bow that was carpe
 她想象出伊芙坐在窗龛里听着的样子，那弓形窗龛铺着油地毡，装成拼花地板的模样。她们身前是土耳其长地毯的尽头，在长桌底下渐渐暗下去。发亮的餐具柜上每一样东西她都看得见。银饼干盒和那座高大的餐桌饰架让她觉得自己有罪、坐立不安，从一开始就有罪。
 
 “你瞧，伊芙，我把账统统算过了：我若是回家，花费比去诺德奈少；而我去德国再回来的全部开销，也少于我在德国的这五个月里，若把我养在家中所需的花销——我希望你把这个讲给每个人听。”
-
----
-
 ===Original===
 She turned about in bed; her head was growing fevered.
 
@@ -506,9 +489,6 @@ No God. No Creation. The struggle for existence. Fighting. … Fighting. … Fig
 那以后，达尔文来了。有些人……杰出的头脑，认为达尔文是真的。
 
 没有上帝。没有创世。生存斗争。打斗。……打斗。……打斗。……人人都在摸索、都在打斗。……弗劳莱恩。……有人说这是真的……有人说不是。不可能两边都对。多半是真的……只有老派的人觉得不是。它是真的。不过如此——猴子打架。可这是谁开的头？谁造出了弗劳莱恩？一只坚韧的、皮革似的猴子。……
-
----
-
 ===Original===
 Then nothing matters. Just one little short life. …
 
@@ -533,8 +513,7 @@ Wow-wow-wow-whiney-caterwauley. …
 
 “生命短日飞逝将尽；
 尘世的欢乐黯淡，它的荣光消隐；
-我看见四野尽是变迁与朽坏。”
-（Swift to its close ebbs out life’s little day…）
+我看见四野尽是变迁与朽坏。”（Swift to its close ebbs out life’s little day…）
 
 呜——呜——呜——哀嚎猫叫。……
 
@@ -580,9 +559,6 @@ If there’s no God, there’s no Devil … and everything goes on. … Fräulei
 萨拉会来的。不管那是什么，萨拉都会来。她读圣经，还在一些段落下画了记号。……可她会一言不发地冲进来，红着脸，砰地放下一盘甜瓜。……上帝拿萨拉这样的人怎么办呢？也许可以叫亚玻伦立刻就来——像一只大蝙蝠般扑进来——被撕成碎片——那所学院里的那些人说他就来找过他们。他们赌咒发誓——一个接一个，说魔鬼从一扇雕花窗里进来，把其中一个掳走了。……我可是有点怀疑……爸爸的脸大笑着——我有点怀疑，呜夫——噗——夫。她一把掀开外面的被子，感觉到四肢有力的活动。见鬼！见鬼！*见鬼！*该死。……
 
 若是没有了上帝，也就没有了魔鬼……一切照旧。……弗劳莱恩照旧办她的学校。……她心里到底怎么想？……外面的世界里人们是不思想的。……他们装模作样。……有没有哪个地方一个人也没有？……去做吉卜赛人。……总归是有人的。……
-
----
-
 ===Original===
 “What a perfect morning … what a perfect morning,” Miriam kept telling herself, trying to see into the garden. There was a bowl of irises on the breakfast table—it made everything seem strange. There had never been flowers on the table before. There was also a great dish of pumpernickel besides the usual food. Fräulein had enjoined silence. The silence made the impression of the irises stay. She hoped it might be a new rule. She glanced at Fräulein two or three times. She was pallid white. Her face looked thinner than usual and her eyes larger and keener. She did not seem to notice anyone. Miriam wondered whether she were thinking about cancer. Her face looked as it had done when once or twice she had said, “Ich bin so bange vor Krebs.” She hoped not. Perhaps it was the problem of evil. Perhaps she had thought of it when she put the irises on the table.
 
@@ -598,9 +574,6 @@ How lovely it would be today at the end of the day. Fräulein would feel happy t
 
 ===Chinese===
 今天到了日暮时分该多美啊。弗劳莱恩那时就会快活了……还是说上了年纪的人时时刻刻都在怕癌症。……那是个大错。该把事情留给自然。……你越是想着它们，越容易得上。可弗劳莱恩偏偏要思虑、要担忧……独自一个人……带着她那双又大又黑的眼睛、嶙峋的额头和苍白瘦削的面颊……永远孤身一人，而癌症正要来了……我有一天也会那样……一个老教师，而癌症正要来了。把这一切忘个精光、只看阳光下奶奶的荷包花，是愚蠢的……那一切终归要完。……遗忘就像拖延悔改。不拖延的人，在大水到来之时，会看见一个发光的身影穿过洪流向他们而来。……若不悔改，就会像那个戴睡帽的男人，嘴张着——没有牙——一双瘦骨嶙峋的手，在临终的床上打牌。
-
----
-
 ===Original===
 After bed-making, Fräulein settled a mending party at the window end of the schoolroom table. She sent no emissary but was waiting herself in the schoolroom when they came down. She hovered about putting them into their places and enquiring about the work of each one.
 
@@ -613,7 +586,7 @@ Very gently at the end of half an hour Fräulein dismissed the Germans to practi
 ===Chinese===
 铺完床，弗劳莱恩小姐在教室桌靠窗的一头安排了一场缝补会。她没有派使者传话，而是亲自等在教室里，等她们下来。她在旁边转来转去，把她们一一安置到座位上，询问每个人的活计。
 
-她把米丽亚姆和德国姑娘们安排在桌子靠*大厅*的一头，上英语课。Mademoiselle不在。弗劳莱恩小姐亲自坐了上首。她又一次吩咐静默——整张桌子的人似乎都在等米丽亚姆开始上课。
+她把米丽亚姆和德国姑娘们安排在桌子靠*大厅*的一头，上英语课。小姐不在。弗劳莱恩小姐亲自坐了上首。她又一次吩咐静默——整张桌子的人似乎都在等米丽亚姆开始上课。
 
 这学期她们单独在小房间里读过的那三四次，才读完这本蓝面书的大约三分之一。米丽亚姆沙哑地低语着，随即猛地清了清嗓子，突然用很大的嗓门叫她们把故事接着读下去。她们读着，她用沙哑的耳语纠正她们。似乎谁也没有留意。一阵平稳的微风从花园凉亭敞开的门里吹进来，从她们身边流过，沿着桌子流下去，米丽亚姆却坐在那里透不过气，太阳穴突突地跳。她脑子里空空的。不时在纠正一个简单的词时，她都不能肯定自己给的英文念法对不对。在她的苦楚背后，两个印象来来回回——弗劳莱恩和*缝补*（*raccommodage*）会的人坐在那里审判，满屋子的人等着癌症。
 
@@ -645,17 +618,17 @@ Miriam was passing on. Mademoiselle turned and said hurriedly in a low voice. �
 ===Chinese===
 施劳布先生（Herr Schraub）十一点要来。米丽亚姆估摸着在那之前她是自由的，便上了楼。
 
-在平台上她迎面遇上抱着一堆缝补活儿下楼的Mademoiselle。
+在平台上她迎面遇上抱着一堆缝补活儿下楼的小姐。
 
 “波西（Bossy）要来了吗？”她用发烧似的语气急急地说着法语；“您要去大厅吗？”
 
-Mademoiselle站着，端详她。
+小姐站着，端详她。
 
 “我刚上完一堂英语课，哦，我的天（Mon Dieu）。”她接着说。
 
-Mademoiselle依旧沉静而郑重地看着她。
+小姐依旧沉静而郑重地看着她。
 
-米丽亚姆正要走过去。Mademoiselle转过身，急急地低声说：“埃尔莎说你上课上得像个傻瓜。”
+米丽亚姆正要走过去。小姐转过身，急急地低声说：“埃尔莎说你上课上得像个傻瓜。”
 
 “哦。”米丽亚姆笑了笑。
 
@@ -663,10 +636,7 @@ Mademoiselle依旧沉静而郑重地看着她。
 
 “我料得到了。”米丽亚姆沉沉地说，继续往前走。
 
-“所有人，个个都说闲话，我告诉你。”Mademoiselle边往楼下走边回过头低声说。
-
----
-
+“所有人，个个都说闲话，我告诉你。”小姐边往楼下走边回过头低声说。
 ===Original===
 Miriam ran into the empty summerhouse tearing open a well-filled envelope. There was a long letter from Eve, a folded half sheet from mother. Her heart beat rapidly. Thick straight rain was seething down into the garden.
 
@@ -691,13 +661,13 @@ Miriam ran into the empty summerhouse tearing open a well-filled envelope. There
 ===Chinese===
 米丽亚姆跑进空无一人的凉亭，撕开一只鼓鼓囊囊的信封。有一封伊芙的长信，还有妈妈写的一张对折的半页信纸。她的心怦怦地跳。又粗又直的雨哗哗地浇进花园。
 
-“来同Mademoiselle道个别吧，亨迪。”
+“来同小姐道个别吧，亨迪。”
 
 “她要*走*了？”
 
 “嗯。”
 
-“小小的Mademoiselle？”
+“小小的小姐？”
 
 “可怜的小东西！”
 
@@ -707,7 +677,7 @@ Miriam ran into the empty summerhouse tearing open a well-filled envelope. There
 
 “是因为信箱那件事吗？”
 
-“哦，我不知道。反正有个说法，说是弗劳莱恩的一个朋友今天顺路去贝桑松（Besançon），Mademoiselle要跟她同行，我们大家都要郑重送别，她下学期不回来了。走吧。”
+“哦，我不知道。反正有个说法，说是弗劳莱恩的一个朋友今天顺路去贝桑松（Besançon），小姐要跟她同行，我们大家都要郑重送别，她下学期不回来了。走吧。”
 
 ===Original===
 Mademoiselle, radiantly rosy under her large black French hat, wearing her stockinette jacket and grey dress, was standing at the end of the schoolroom table—the girls were all assembled and the door into the hall was open.
@@ -719,13 +689,13 @@ Opposite them was Gertrude with thin white face, blue lips and hotly blazing eye
 She must have an appalling headache thought Miriam. Mademoiselle began shaking hands.
 
 ===Chinese===
-Mademoiselle站在教室桌的末端，那顶法式大黑帽底下容光焕发，两颊绯红，穿着她的针织短上衣和灰裙子——姑娘们全到齐了，通向门厅的门敞开着。
+小姐站在教室桌的末端，那顶法式大黑帽底下容光焕发，两颊绯红，穿着她的针织短上衣和灰裙子——姑娘们全到齐了，通向门厅的门敞开着。
 
-女管家（Frau）又笑又嚷，学着火车哧哧的喷气声。Mademoiselle站在她身旁，垂着眼微笑。
+女管家（Frau）又笑又嚷，学着火车哧哧的喷气声。小姐站在她身旁，垂着眼微笑。
 
-她们对面是格特鲁德，清瘦苍白的脸，发青的嘴唇，一双眼睛灼灼地紧盯着Mademoiselle。她两手交叠在背后，安闲地站着。
+她们对面是格特鲁德，清瘦苍白的脸，发青的嘴唇，一双眼睛灼灼地紧盯着小姐。她两手交叠在背后，安闲地站着。
 
-她一定头疼得可怕，米丽亚姆想。Mademoiselle开始挨个握手。
+她一定头疼得可怕，米丽亚姆想。小姐开始挨个握手。
 
 ===Original===
 “I say, Mademoiselle,” began Jimmie quietly and hurriedly in her lame French, as she took her hand. “Have you got another place?”
@@ -753,7 +723,7 @@ Exclamations clustered round from all over the room.
 The room was taking leave of Mademoiselle almost in silence. The English were standing together. Miriam heard their voices. “’Dieu, m’selle, ’dieu, m’selle,” one after the other and saw hands and wrists move vigorously up and down. The Germans were commenting, “Ah, she is engaged—ah, what—*en‑gaged*. Ah, the rascal! Hör mal—”
 
 ===Chinese===
-“我说，Mademoiselle，”吉米握住她的手，用她那蹩脚的法语又轻又急地开了口，“您另找到职位了吗？”
+“我说，小姐，”吉米握住她的手，用她那蹩脚的法语又轻又急地开了口，“您另找到职位了吗？”
 
 “职位？”
 
@@ -775,7 +745,7 @@ The room was taking leave of Mademoiselle almost in silence. The English were st
 
 “这还用说。我当然要结婚。要娶我的是谁，我清楚得很。”
 
-整间屋子几乎是在默默地向Mademoiselle道别。英国姑娘们站在一处。米丽亚姆听见她们的声音，“再见了，小姐，再见了，小姐（’Dieu, m’selle, ’dieu, m’selle）”，一个接一个，还看见一只只手和手腕起劲地上下摆动。德国姑娘们在议论：“啊，她订婚了——啊，什么——*订——婚*（en-gaged）。啊，这个小滑头！听着（Hör mal）——”
+整间屋子几乎是在默默地向小姐道别。英国姑娘们站在一处。米丽亚姆听见她们的声音，“再见了，小姐，再见了，小姐（’Dieu, m’selle, ’dieu, m’selle）”，一个接一个，还看见一只只手和手腕起劲地上下摆动。德国姑娘们在议论：“啊，她订婚了——啊，什么——*订——婚*（en-gaged）。啊，这个小滑头！听着（Hör mal）——”
 
 ===Original===
 Miriam dreaded her turn. Mademoiselle was coming near … so cheap and common-looking with her hard grey dress and her cheap jacket with the hat hiding her hair and making her look skinny and old. She was a more dreadful stranger than she had been at first … Miriam wished she could stay. She could not let anyone go away like this. They would not meet again and Mademoiselle was going away detesting her and them all, going away in disgrace and not minding and going to be married. All the time there had been that waiting for her. She was smiling now and showing her babyish teeth. How could Jimmie hold her by the shoulders?
@@ -787,16 +757,13 @@ Mademoiselle made her hard little sound with her throat.
 “Why doesn’t she go?” thought Miriam as Mademoiselle ran down the room. “Adieu, adieu evaireeboddie—alla—”
 
 ===Chinese===
-米丽亚姆害怕轮到自己。Mademoiselle走过来了……那副寒碜而俗气的样子，硬邦邦的灰裙子，廉价的上衣，帽子遮住她的头发，使她显得干瘦而苍老。她比初来时更是一个可怕的外人了……米丽亚姆希望她能留下。她不能让任何人就这样离去。她们不会再见了，而Mademoiselle怀着对她的憎恶、对她们所有人的憎恶走了，蒙着羞辱走了，却满不在乎，而且就要结婚了。从头到尾都有那桩婚事在等着她。此刻她微笑着，露出她那口娃娃气的牙齿。吉米怎么能搂着她的肩膀呢？
+米丽亚姆害怕轮到自己。小姐走过来了……那副寒碜而俗气的样子，硬邦邦的灰裙子，廉价的上衣，帽子遮住她的头发，使她显得干瘦而苍老。她比初来时更是一个可怕的外人了……米丽亚姆希望她能留下。她不能让任何人就这样离去。她们不会再见了，而小姐怀着对她的憎恶、对她们所有人的憎恶走了，蒙着羞辱走了，却满不在乎，而且就要结婚了。从头到尾都有那桩婚事在等着她。此刻她微笑着，露出她那口娃娃气的牙齿。吉米怎么能搂着她的肩膀呢？
 
 “来呀我的孩子，马上来（Venez mon enfant, venez à l’instant）。”弗劳莱恩小姐在门厅里喊。
 
-Mademoiselle的喉咙里发出她那一下硬硬的小小声音。
+小姐的喉咙里发出她那一下硬硬的小小声音。
 
-“她为什么要走呢？”米丽亚姆想，这时Mademoiselle已沿房间跑远。“再见，再见，埃夫瑞宝迪（evaireeboddie，‘各位’）——阿——拉——”
-
----
-
+“她怎么还不走呢？”米丽亚姆想，这时小姐已沿房间跑远。“再见，再见，埃夫瑞宝迪（evaireeboddie，‘各位’）——阿——拉——”
 ===Original===
 “Are all here?”
 
@@ -865,7 +832,7 @@ Fräulein’s voice had become breathless and shaking. Both her hands sought the
 “Ach, Fräulein! What you say!” ejaculated Clara.
 
 ===Chinese===
-“她来时是个娇嫩的女孩子（Mademoiselle——Mademoiselle，哦，天哪！），来自她虔诚双亲的家，虔诚的双亲（fromme Eltern），虔诚的双亲。”弗劳莱恩缓缓地吐出这几个字，德国姑娘中有人深深叹了一声，“来与我们同住。她怀着最完全的信任而来，为的是完成她自己简单的学业——一个新教法国姑娘所受的虔诚而朴素的教养——也为着暂时卸去一点压在亲爱的双亲肩上的担子，他们要抚养她和她的弟弟妹妹们。”（然后就离开家去结婚——多么容易，多么容易！）
+“她来时是个娇嫩的女孩子（小姐——小姐，哦，天哪！），来自她虔诚双亲的家，虔诚的双亲（fromme Eltern），虔诚的双亲。”弗劳莱恩缓缓地吐出这几个字，德国姑娘中有人深深叹了一声，“来与我们同住。她怀着最完全的信任而来，为的是完成她自己简单的学业——一个新教法国姑娘所受的虔诚而朴素的教养——也为着暂时卸去一点压在亲爱的双亲肩上的担子，他们要抚养她和她的弟弟妹妹们。”（然后就离开家去结婚——多么容易，多么容易！）
 
 “体面地——体面地，她履行了作为本校女教师（institutrice）所肩负的每一项职责。
 
@@ -971,12 +938,9 @@ The girls were talking all round her, excitedly. She despised them for showing t
 
 “嗳——嗬，”她讥笑道。“我知道，*我*知道谁是罪人。我一直都知道。”她倒吸一口气。“这必须停止——这些谈话——这种下流的、关于男人的谈论。你们明白吗？必须停止。我——不——许——再——有。……这学校必须干干净净……从学生到学生……从房间到房间。……每一天……每一小时。……无耻！”她尖叫。“无耻。啊！我知道。我认识你们。”她抱着双臂站在那里，身子摇晃，轻轻笑了一声。“你们以为能骗过我。你们骗不了我。我知道。我一向知道，我还将知道。这学校是我的。我的！我的地方！我要它怎样它就得怎样。这明明白白，你们全都要帮我。我不再多说了。可我知道该怎么办。”
 
-米丽亚姆机械地随大伙一起下楼。她用尽全部神经的力量抵挡弗劳莱恩那场猛攻的回声，拒绝去想她说的任何一句话，她的形象一冒头就把它抹掉。要紧的是：她会像Mademoiselle一样被打发走。这对她来说就是这一切的结局。弗劳莱恩是个疯狂、愚蠢、虔信的女人，会把她打发走，然后继续对着圣经怒目而视。她将不得不走，走，*走*，带着某种耻辱。
+米丽亚姆机械地随大伙一起下楼。她用尽全部神经的力量抵挡弗劳莱恩那场猛攻的回声，拒绝去想她说的任何一句话，她的形象一冒头就把它抹掉。要紧的是：她会像小姐一样被打发走。这对她来说就是这一切的结局。弗劳莱恩是个疯狂、愚蠢、虔信的女人，会把她打发走，然后继续对着圣经怒目而视。她将不得不走，走，*走*，带着某种耻辱。
 
 姑娘们在她四周兴奋地谈论着。她鄙视她们，因为她们竟让弗劳莱恩的专制胡话搅得心神不宁。走到地下室时，她想起还攥在手里揉皱的信，便在最后一级台阶上坐下来浏览。
-
----
-
 ===Original===
 “Dearest Mim. I have a wonderful piece of news for you. I wonder what you will say? It is about Harriett. She has asked me to tell you as she does not like to write about it herself.”
 
@@ -1041,11 +1005,11 @@ Someone pushed the door to.
 
 “老滑头。”
 
-“亏她想得出来，当我们看不透Mademoiselle离开的把戏。”
+“亏她想得出来，当我们看不透小姐离开的把戏。”
 
 “哼。”米丽亚姆说。
 
-“我就知道，Mademoiselle只要有一半机会就*准*会去告密。”
+“我就知道，小姐只要有一半机会就*准*会去告密。”
 
 “就是，打从她跟埃尔莎那么要好起。”
 
@@ -1075,15 +1039,15 @@ Her thoughts brought back a day when she had shown Mademoiselle the names in her
 “And not coming back. Lucky Pigleinchen.”
 
 ===Chinese===
-“Mademoiselle给她讲了些好听的哩。”格特鲁德笑道。“莉莉认为我们是迷失的灵魂——我们差不多全是。”
+“小姐给她讲了些好听的哩。”格特鲁德笑道。“莉莉认为我们是迷失的灵魂——我们差不多全是。”
 
-“不过是她赌咒说说罢了（Onny swaw），亲爱的们，赌咒说说罢了。”
+“心邪者自羞嘛（Onny swaw），亲爱的们，心邪者自羞。”
 
-“说得好听。可谁知道Mademoiselle会让她信些什么。关于你的材料她有一卷一卷呢，亨迪——怎么坏怎么说。”
+“说得好听。可谁知道小姐会让她信些什么。关于你的材料她有一卷一卷呢，亨迪——怎么坏怎么说。”
 
 “哼，”米丽亚姆说，“我可想而知——”
 
-她的思绪带回到那一天：她给Mademoiselle看生日纪念册里的名字，在其中一页上流连，让Mademoiselle明白就是那一页——棕色的眼睛——*深棕色的眼睛（les yeux brunes foncés）*。为什么Mademoiselle和弗劳莱恩认为那是坏事——要败坏她的好事？德国姑娘们的那些体己话，她可对谁都没说过。那一定是埃尔莎从克拉拉那里打听出来的。
+她的思绪带回到那一天：她给小姐看生日纪念册里的名字，在其中一页上流连，让小姐明白就是那一页——棕色的眼睛——*深棕色的眼睛（les yeux brunes foncés）*。为什么小姐和弗劳莱恩认为那是坏事——要败坏她的好事？德国姑娘们的那些体己话，她可对谁都没说过。那一定是埃尔莎从克拉拉那里打听出来的。
 
 “哦，好啦，现在都过去了。咱们感恩吧，别再想了。”
 
@@ -1121,7 +1085,7 @@ Miriam struggled up out of her basket. “But I thought you all *liked* Miss Owe
 
 “你就不能来诺德奈吗？”朱迪在她肘边瓮声瓮气地说。
 
-“这个嘛，你瞧，家里出了各种各样的事。我*必须*回去。我的一个姐姐订了婚，另一个要离家。我必须回家待一阵子。当然，我*也许*会回来。”
+“这个嘛，你瞧，家里出了各种各样的事。我*必须*回去。我的一个姐妹订了婚，另一个要离家。我必须回家待一阵子。当然，我*也许*会回来。”
 
 “再考虑考虑，亨德森，看能不能决定站到我们这边来。”
 
@@ -1131,7 +1095,7 @@ Miriam struggled up out of her basket. “But I thought you all *liked* Miss Owe
 
 “嚯！天哪！单纯得没法说。”
 
-“你从没告诉过我们你有姐姐呀，亨迪。”吉米说着，拍了拍她的手腕。
+“你从没告诉过我们你有姐妹呀，亨迪。”吉米说着，拍了拍她的手腕。
 
 “真可惜，我们刚要认识你，你就要走了。”朱迪羞怯地笑着，眼睛看着地板。
 
@@ -1198,9 +1162,6 @@ Millie’s eyes had filled with tears.
 米莉的眼睛已经噙满泪水。
 
 “那你们怎么不留下来呢？”朱迪说，粗声粗气里带着温柔。
-
----
-
 ===Original===
 The house was shut up for the night.
 

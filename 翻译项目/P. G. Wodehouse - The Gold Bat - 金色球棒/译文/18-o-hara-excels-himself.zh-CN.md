@@ -10,7 +10,8 @@ A feeling of blank despair seized upon him. He thought of the dismay of the ferr
 There was nobody about. Perhaps he might break in somehow. But then there was nothing to get to work with. He could not kick the door down. No, he must give it up, and the ferrets’ breakfast-hour must be postponed. Possibly Harvey might be able to think of something.
 
 ===Chinese===
-第二天早晨轮到伦福德（Renford）早起喂雪貂。前一天是哈维（Harvey）喂的。
+
+第二天早晨轮到伦福德早起喂雪貂。前一天是哈维喂的。
 
 伦福德不是个爱早起的少年，但为了雪貂的事业，什么他都肯忍受。于是六点整，他从床上溜下来，轻手轻脚穿好衣服，免得搅扰寝室里其他人，一路跑向地窖。他大吃一惊：地窖竟上了锁。以他全部阅历而论，这种事还从未有过。他拽住门把手死命拉，门却一分一毫也不肯让步。「门户开放」政策已经失宠，不再得当权者的青睐了。
 
@@ -62,13 +63,14 @@ Harvey went, and, waiting till the coast was clear, attached himself to the hand
 Renford and he went over to school that morning with long faces and a general air of acute depression. It was perhaps fortunate for their purpose that they did, for had their appearance been normal it might not have attracted O’Hara’s attention. As it was, the Irishman, meeting them on the junior gravel, stopped and asked them what was wrong. Since the adventure in the vault, he had felt an interest in Renford and Harvey.
 
 ===Chinese===
+
 「你肯定他们是上了锁？不会只是卡住了什么的？」
 
 「那把手我拽了老半天。不信你自己去看看。」
 
 哈维去了，等到四下无人，用一只灵长类才有的手劲攀住把手，铆足全身力气猛拉了一把。果如伦福德所言。门上了锁，毫无疑问。
 
-那天早晨，两人拉长着脸去上学，周身笼着一股深重的愁云惨雾。于他们的大事而言，这倒是件幸事，因为倘若神色如常，也许引不起奥哈拉（O’Hara）的注意。而眼下，这位爱尔兰人在低年级砾石道上迎面碰上他们，便停下问出了什么事。自地窖一役之后，他对伦福德和哈维就一直怀有一份关注。
+那天早晨，两人拉长着脸去上学，周身笼着一股深重的愁云惨雾。于他们的大事而言，这倒是件幸事，因为倘若神色如常，也许引不起奥哈拉（O』Hara）的注意。而眼下，这位爱尔兰人在低年级砾石道上迎面碰上他们，便停下问出了什么事。自地窖一役之后，他对伦福德和哈维就一直怀有一份关注。
 
 ===Original===
 The two told their story in alternate sentences like the Strophe and Antistrophe of a Greek chorus. (“Steichomuthics,” your Greek scholar calls it, I fancy. Ha, yes! Just so.)
@@ -130,9 +132,10 @@ He prepared for fresh efforts.
 So desperate was he, that he even resorted to crude methods like the throwing of paper balls and the dropping of books. And when your really scientific ragger sinks to this, he is nearing the end of his tether. O’Hara hated to be rude, but there seemed no help for it.
 
 ===Chinese===
+
 奥哈拉主动请缨，心里没有半点迟疑。他确信自己能兑现承诺。因为他没有忘记：今天是星期二——换言之，到十点三刻课间为止是个数学早晨。如前文所释，这意味着全校都坐在教室里的时候，只要他乐意，他可以待在外面走廊上。他要干的事，不会有目击者。
 
-可是，命运那常有的乖张脾气又发作了：班克斯先生（Mr. Banks）今天早晨的心绪温顺得出奇，隐忍得出奇。换作别的日子，奥哈拉干下这些勾当早被逐出教室、永不准回返，今天却只换来一句温和的「别那样，奥哈拉，劳驾」，甚至只是那句可笑地不相称的「奥哈拉！」这实在叫人灰心。奥哈拉开始愤愤自问：捣乱要是落得这般待遇，捣乱还有什么意思。而时间正在飞逝，他对伦福德和哈维的承诺仍未兑现。
+可是，命运那常有的乖张脾气又发作了：班克斯先生今天早晨的心绪温顺得出奇，隐忍得出奇。换作别的日子，奥哈拉干下这些勾当早被逐出教室、永不准回返，今天却只换来一句温和的「别那样，奥哈拉，劳驾」，甚至只是那句可笑地不相称的「奥哈拉！」这实在叫人灰心。奥哈拉开始愤愤自问：捣乱要是落得这般待遇，捣乱还有什么意思。而时间正在飞逝，他对伦福德和哈维的承诺仍未兑现。
 
 他准备发起新一轮攻势。
 

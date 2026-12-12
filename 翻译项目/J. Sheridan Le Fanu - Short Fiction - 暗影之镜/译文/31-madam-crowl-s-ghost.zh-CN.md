@@ -422,7 +422,7 @@ The news had come that day that the squire was to be down next morning at Applew
 Well, it could na be a full quarter past twelve, when I sees a lightin’ on the wall befoore me, as if something took fire behind, and the shadas o’ the bed, and the chair, and my gown, that was hangin’ from the wall, was dancin’ up and down on the ceilin’ beams and the yak pannels; and I turns my head ower my shouther quick, thinkin’ something must a gone a’ fire.
 
 ===Chinese===
-那天传来消息，说乡绅次日一早就要到阿普尔沃尔来；我心里倒乐得很，因为我想这下准能被打发回家、回到母亲身边了。我满心欢喜，满脑子想的全是家里的事——我妹妹珍妮特（Janet）、家里的小猫、南瓜（原文 pymag，即 pumpkin）、还有那条叫“修剪工”（Trimmer）的小狗，以及种种其余的人事物——我越想越坐不住，怎么也睡不着；钟敲过十二点，我仍大睁着眼，屋里漆黑一片。我背对着门，眼睛朝着对面的墙。
+那天传来消息，说乡绅次日一早就要到阿普尔沃尔来；我心里倒乐得很，因为我想这下准能被打发回家、回到母亲身边了。我满心欢喜，满脑子想的全是家里的事——我妹妹珍妮特（Janet）、家里的小猫、喜鹊（原文 pymag，方言指喜鹊）、还有那条叫“修剪工”（Trimmer）的小狗，以及种种其余的人事物——我越想越坐不住，怎么也睡不着；钟敲过十二点，我仍大睁着眼，屋里漆黑一片。我背对着门，眼睛朝着对面的墙。
 
 哎，过了十二点怕还不到一刻钟，我便瞧见面前的墙上亮了起来，像是背后有什么东西着了火，床、椅子，还有我那件挂在墙上的衣裳的影子，在天花板的横梁和橡木板壁上跳上跳下；我赶紧扭过头去瞧，只当是什么东西当真着了火。
 

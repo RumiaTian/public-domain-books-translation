@@ -1,4 +1,4 @@
-## XVIII Odds and Ends / 零零碎碎
+## XVIII Odds and Ends / 十八 零零碎碎
 
 ===Original===
 The Spring-in-rock, or, as it was sometimes, by a curious perversion, called, the “rock-in-spring,” was a spring running out of a cave-like fissure in a high limestone cliff. Here the old man sheltered himself on that dreary Christmas evening, until Bud brought his roan colt to the top of the cliff above, and he and Ralph helped the old man up the cliff and into the saddle. Ralph went back to bed, but Bud, who was only too eager to put in his best licks, walked by the side of old John Pearson the six miles over to Buckeye Run, and at last, after eleven o’clock, he deposited him in a hollow sycamore by the road, there to wait the coming of the mail-wagon that would carry him into Jackson County.
@@ -18,7 +18,7 @@ By the time Bud returned his arm was very painful, and the next day he went unde
 ===Chinese===
 不知是因为皮特·琼斯挨的那一下够呛、弄得他的党羽泄了气，还是因为老头儿的出逃走漏了风声，那伙暴民没凑起多大的阵仗，涂柏油的事无限期推了下去——因为他们聚到一块儿的时候，不知怎么都听说了：装木腿的那位把他们全都甩在了后头。可一位忠心的受害者脱了身，并没有让人们对下一位心软半分。
 
-巴德回来时胳膊已疼得厉害，第二天便去找斯莫尔医生诊治复位。不管巴德对皮特·琼斯有几分疑心，他却没染上拉尔夫对这位沉默的年轻医生的那种畏惧。而斯莫尔要是还钦佩什么，那就是体力和胆气。斯莫尔想把巴德拉到自己一边，最不愿见到的就是他当拉尔夫的卫士。于是这位沉默、冷静、手艺高明的医生，动起手来给巴德·米恩斯留个好印象。
+巴德回来时胳膊已疼得厉害，第二天便去找斯莫尔大夫诊治复位。不管巴德对皮特·琼斯有几分疑心，他却没染上拉尔夫对这位沉默的年轻医生的那种畏惧。而斯莫尔要是还钦佩什么，那就是体力和胆气。斯莫尔想把巴德拉到自己一边，最不愿见到的就是他当拉尔夫的卫士。于是这位沉默、冷静、手艺高明的医生，动起手来给巴德·米恩斯留个好印象。
 
 ===Original===
 Other influences were at work upon him also. Mrs. Means volleyed and thundered in her usual style about his “takin’ up with a one-legged thief, and runnin’ arter that master that was a mighty suspicious kind of a customer, akordin’ to her tell. She’d allers said so. Ef she’d a been consulted he wouldn’t a been hired. He warn’t fit company fer nobody.”

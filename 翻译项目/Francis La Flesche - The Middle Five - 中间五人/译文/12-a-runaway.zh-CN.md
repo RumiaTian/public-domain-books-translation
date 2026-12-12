@@ -74,7 +74,8 @@ We stopped a moment when passing to take a look at the village. Silence prevaile
 “The ghosts have entered the village,” said Lester, in our own language, and in a melancholy tone; “they always do that as soon as the living leave their houses!”
 
 ===Chinese===
-“哎，伙计们，我要去打猎了！”莱斯特说，这突然的宣布让我们吃了一惊；“我听说食木者（Wood-eaters）村有两家人还要过两天才走得开，我这就下去，好跟他们一路。奥马哈人总要等着 Wa-tae8，等那些落在最后的人。”
+
+“哎，伙计们，我要去打猎了！”莱斯特说，这突然的宣布让我们吃了一惊；“我听说食木者（Wood-eaters）村有两家人还要过两天才走得开，我这就下去，好跟他们一路。奥马哈人总要在 Wa-tae8 等候那些落在最后的人。”
 
 “你要去，我也去，”沃伦脱口而出，“我不想留在这儿。”
 

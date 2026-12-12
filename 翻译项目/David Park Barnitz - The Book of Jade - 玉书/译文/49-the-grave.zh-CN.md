@@ -46,6 +46,7 @@ The lifeless earth lies close against mine eyes;
  Within my loathed shambles strait and low.
 
 ===Chinese===
+
 无生命的泥土紧贴着我的双眼；
 
  我知道自己早已腐烂；
@@ -58,7 +59,7 @@ The lifeless earth lies close against mine eyes;
 
  就这样，我的棺中秽物躺在土里，
 
- 躺在我又窄又低的可惜屠窖中。
+ 躺在我又窄又低的可憎屠窖中。
 
 ===Original===
 There is no thing now where my face hath been,

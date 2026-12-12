@@ -42,9 +42,10 @@ She shook the picture out of her eyes indignantly, then came and sat before her 
 She played no *marche funèbre* upon her piano, even though Chopin’s romantic lamentation was then at the top of nine-tenths of the music-racks in the country, American youth having recently discovered the distinguished congeniality between itself and this deathless bit of deathly gloom. She did not even play “Robin Adair”; she played “Bedelia” and all the new cakewalks, for she was her father’s housekeeper, and rightly looked upon the office as being the same as that of his heart-keeper. Therefore it was her affair to keep both house and heart in what state of cheerfulness might be contrived. She made him “go out” more than ever; made him take her to all the gaieties of that winter, declining to go herself unless he took her, and, though Eugene danced no more, and quoted Shakespeare to prove all lightfoot caperings beneath the dignity of his age, she broke his resolution for him at the New Year’s Eve “Assembly” and half coaxed, half dragged him forth upon the floor, and made him dance the New Year in with her.
 
 ===Chinese===
+
 然而第二天，六点钟——范妮告诉过她，这是乔治同他母亲动身远行的时辰——壁炉架上那只小钟敲响的时候，露西伸手碰了碰炉架上那块燎痕。做过这古怪的、无意识的一抚之后，她走到窗前，立在两层帘幕之间，望向外头十一月的寒暮；尽管她胸中有一切推理的、明理的力量，一阵孤寂之痛还是戳穿了她的心。窗下那条黯淡的街，对过那些黑魆魆的房子，连那片迷蒙的空气本身——看上去都空空落落，又冷，又（顶要紧的）索然无味。有一种比十一月暮色更阴沉的东西，把它们原有的颜色收了去，给它们添上那副被撇下的神情。
 
-身后炉火摇曳一亮，忽然照出窗外一小群飞舞的细雪正扑向窗玻璃；刹那间，她感到自己正被拖着一驾断坏的轻便雪橇从雪堆里穿过，一个男孩的手臂环抱着她——那男孩骄纵、英俊、征服欲太盛，却拼命想叫伤都落在自己身上，好教她一丝一毫的凶险也沾不着。
+身后炉火摇曳一亮，忽然照出窗外一小群飞舞的细雪正扑向窗玻璃；刹那间，她感到自己正压在断坏的轻便雪橇底下，被拖着穿过雪堆，一个男孩的手臂环抱着她——那男孩骄纵、英俊、征服欲太盛，却拼命想叫伤都落在自己身上，好教她一丝一毫的凶险也沾不着。
 
 她愤然把这幅图景从眼前甩掉，过来在炉火前坐下，久久久久地望着那烧黑的壁炉架。她没有叫人把壁炉架重新漆过——既然没有漆，倒不如把他那些照片留着好了。人忘得了手上那道疤是怎么来的，忘不了墙上那道疤是怎么来的。
 
@@ -94,7 +95,8 @@ Amberson laughed ruefully, and Fanny Minafer asked how the Major could have mana
 “I said it was a ‘*painful* satisfaction,’ Fanny,” he explained. “The property has gone down in value, and they assessed it lower than they did fifteen years ago.”
 
 ===Chinese===
-五座新房子，密密匝匝地盖在从前安伯森公馆那片雅致草坪上，看上去却不新。落成才一年，就已经旧到了头，再旧也旧不到哪里去；其中两座空着，从没租出去过——少校（the Major）在公寓楼这件事上看走了眼，这一错铸得凄惨。“他猜错了，”乔治·安伯森（George Amberson）说。“他猜错，偏偏又错在节骨眼上！住独门独院比住公寓费事；煤烟灰尘浓得像新城区这地方，女人家受不住。人们迷公寓迷得发疯——只可惜他没能及时看出来。可怜的人！他差不多夜夜守着那盏老式煤气吊灯，啃他的账簿——你们知道，他至今还不肯让人把公馆凿墙布线。不过今年春天，他有一样痛苦的满足：他把税额压下来了！”
+
+五座新房子，密密匝匝地盖在从前安伯森公馆那片雅致草坪上，看上去却不新。落成才一年，就已经旧到了头，再旧也旧不到哪里去；其中两座空着，从没租出去过——少校（the Major）在公寓楼这件事上看走了眼，这一错铸得凄惨。“他猜错了，”乔治·安伯森（George Amberson）说。“他猜错，偏偏又错在节骨眼上！住独门独院比住公寓费事；煤烟灰尘浓得像新城区这地方，女人家受不住。人们迷公寓迷得发疯——只可惜他没能及时看出来。可怜的人！他差不多夜夜守着那盏老式煤气吊灯，啃他的账簿——你知道，他至今还不肯让人把公馆凿墙布线。不过今年春天，他有一样痛苦的满足：他把税额压下来了！”
 
 安伯森苦笑了一声；范妮·米纳弗问少校是怎样弄成这么一桩省俭的。那是他们那位侄儿同他母亲离家在外的第三个夏天，一个傍晚，两人坐在伊莎贝尔家的阳台上；话头正转到安伯森家的财务上。
 
@@ -128,9 +130,10 @@ He sighed; and both were silent, looking out at the long flares of the constantl
 “I wish you would,” said Fanny. “He probably knows exactly how much profit there would be in this.”
 
 ===Chinese===
+
 “哦，是啊，连亲爱的老弗兰克也染上热病了，”安伯森笑道。“他疯起来不比哪个差。他也跟我讲过他插手的那项发明。‘几百万的赚头！’一种全新的电头灯，比迄今什么都强——‘全美国的汽车*非*装它不可’，诸如此类。他要把攒下的家当一半砸进去；说实在的，他差点说动我去求父亲‘给我垫本’，好让我也下海。可怜的父亲！他从前垫过！我想只要我狠得下心开口，他还会再垫；这东西看着也确实是桩好买卖，虽然老弗兰克多半是*乐观*得过了头。不管怎样，我一直在盘算这事。”
 
-“我也在盘算，”范妮承认了。“他好像一口咬定，头一年就能生利两成半，往后更是大赚特赚；我那点小本钱，如今才生四厘。凡跟汽车沾边的东西，人们*确乎*都在从中发着大财，倒真叫人觉得仿佛——”她顿住了。“反正，我告诉他我要好好想一想的。”
+“我也在盘算，”范妮承认了。“他好像一口咬定，头一年就能生利百分之二十五，往后更是大赚特赚；我那点小本钱，如今才生百分之四。凡跟汽车沾边的东西，人们*确乎*都在从中发着大财，倒真叫人觉得仿佛——”她顿住了。“反正，我告诉他我要好好想一想的。”
 
 “那咱们俩没准儿就成了合伙人，还成了百万富翁，”安伯森笑道。“我想去问问尤金的意见。”
 
@@ -162,13 +165,12 @@ Amberson, in his wearier way, shared her excitement, and in the winter, when the
 “When they come home!” she echoed sorrowfully—and it was a phrase which found an evasive echo in Isabel’s letters. In these letters Isabel was always planning pleasant things that she and Fanny and the Major and George and “brother George” would do—when she and her son came home. “They’ll find things pretty changed, I’m afraid,” Fanny said. “If they ever do come home!”
 
 ===Chinese===
+
 安伯森带着他那副更倦怠的做派，也一样兴奋；入冬，开发公司组成了，他把给范妮印得煞有介事的股票送上门去，又拾起了当初两人头一回说起这盏新灯时许下的种种预言。
 
 “咱们俩这就算合伙人当定了，”他笑道。“来，加把劲，赶在伊莎贝尔和小乔治回家之前，先当上百万富翁。”
 
 “等他们回家的时候！”她怏怏地应了一声——而这句话，在伊莎贝尔的信里也能觅着一个躲闪的回声。那些信里，伊莎贝尔总在盘算，等她母子回来，她同范妮、同少校、同乔治、同“乔治哥哥”要做的种种乐事。“只怕他们回来，会觉着样样都变了，”范妮说。“要是他们当真回得来的话！”
-
----
 
 ===Original===
 Amberson went over, the next summer, and joined his sister and nephew in Paris, where they were living. “Isabel does want to come home,” he told Fanny gravely, on the day of his return, in October. “She’s wanted to for a long while—and she ought to come while she can stand the journey—” And he amplified this statement, leaving Fanny looking startled and solemn when Lucy came by to drive him out to dinner at the new house Eugene had just completed.

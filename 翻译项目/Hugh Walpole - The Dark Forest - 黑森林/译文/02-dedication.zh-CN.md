@@ -9,7 +9,7 @@ To
 ===Chinese===
 献给
 
- **康斯坦丁·索莫夫（Konstantine Somoff）**
+ 康斯坦丁·索莫夫（Konstantine Somoff）
 
  谨以此书相赠
 

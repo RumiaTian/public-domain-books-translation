@@ -4,25 +4,29 @@
 It was no difficult matter to find Mrs. Delahay, who, when the late startling developments were laid before her, made no demur in giving her sister’s address. Maria Delahay was looking just as pale and haggard as usual. It seemed impossible to rouse her from the state of apathy into which she had fallen. When the two friends were standing on the steps of the hotel they ran against Inspector Dallas.
 
 ===Chinese===
-找到德拉海夫人并不难。有人把近来这桩桩骇人的变故摆到她面前，她毫不推拒，说出了妹妹的住址。玛丽亚·德拉海（Maria Delahay）看上去还是一如既往地苍白憔悴，似乎怎么也没法把她从那消沉麻木的状态里唤醒过来。两位朋友正站在饭店门前的台阶上，迎面撞见了达拉斯探长（Inspector Dallas）。
+
+找到德拉海夫人并不难。有人把近来这桩桩骇人的变故摆到她面前，她毫不推拒，说出了姐姐的住址。玛丽亚·德拉海看上去还是一如既往地苍白憔悴，似乎怎么也没法把她从那消沉麻木的状态里唤醒过来。两位朋友正站在饭店门前的台阶上，迎面撞见了达拉斯探长。
 
 ===Original===
 “Any fresh news?” Walter asked.
 
 ===Chinese===
-“有什么新的消息吗？”沃尔特（Walter）问。
+
+“有什么新的消息吗？”沃尔特问。
 
 ===Original===
 “Well, no,” Dallas admitted. “I am simply waiting on events at present. If you could only get Mrs. Delahay to be more candid with me it might save her a deal of unpleasantness in the long run.”
 
 ===Chinese===
-“呃，没有，”达拉斯坦然承认，“眼下我只是静观其变。要是你们能让德拉海夫人（Mrs. Delahay）对我坦白一些，从长远看，说不定能替她省去许多不快。”
+
+“呃，没有，”达拉斯坦然承认，“眼下我只是静观其变。要是你们能让德拉海夫人对我坦白一些，从长远看，说不定能替她省去许多不快。”
 
 ===Original===
 “Do you mean that she is in danger?” Venables asked.
 
 ===Chinese===
-“你是说她处境危险？”维纳布斯（Venables）问。
+
+“你是说她处境危险？”维纳布斯问。
 
 ===Original===
 “I think you can see that for yourself, sir,” Dallas replied. “Naturally, I am hesitating as long as possible﻿—”
@@ -34,13 +38,15 @@ It was no difficult matter to find Mrs. Delahay, who, when the late startling d
 “Then hesitate a little longer,” Walter said. “Quite by accident Lord Ravenspur has stumbled upon a clue which I think will astonish you when you come to know his story. We are going off now to a place called Cannon Green. We shall probably be back by the last train tonight, and I want you to meet us at Waterloo Station. I think you will be well rewarded for your trouble.”
 
 ===Chinese===
-“那就再拖延一阵吧，”沃尔特说，“拉文斯珀勋爵（Lord Ravenspur）纯属偶然撞见了一条线索，等你听完他的经过，我想你会大吃一惊的。我们现在就去一个叫卡农格林（Cannon Green）的地方，今晚多半乘末班车回来，请你到滑铁卢车站（Waterloo Station）接我们一趟。我想，你这番周折不会白费。”
+
+“那就再拖延一阵吧，”沃尔特说，“拉文斯珀勋爵纯属偶然撞见了一条线索，等你听完他的经过，我想你会大吃一惊的。我们现在就去一个叫卡农格林的地方，今晚多半乘末班车回来，请你到滑铁卢车站接我们一趟。我想，你这番周折不会白费。”
 
 ===Original===
 Dallas promised, and, like the wise man he was, asked no questions. The two companions proceeded in a cab to Isleworth Road, where they asked to see the mistress of the house. The maid who answered the door was somewhat reticent, but she admitted that her mistress was at home, whereupon Walter and his companion entered without further ceremony. Perhaps their manner impressed the maid, for she came back a moment later saying that her mistress would see the visitors. The Countess entered the drawing-room and glanced with cold displeasure at the intruders.
 
 ===Chinese===
-达拉斯应承下来，并且不愧是个明白人，一句也不多问。两个同伴乘上马车，前往艾尔沃思路（Isleworth Road），到了那里便求见宅子的女主人。应门的女仆言语有些支吾，但承认女主人确实在家，于是沃尔特和同伴也不再多礼，径直走了进去。多半是他们的气派镇住了女仆，片刻之后她回来说，女主人愿意见客。伯爵夫人走进客厅，冷冷地、满含不悦地扫了这两个不速之客一眼。
+
+达拉斯应承下来，并且不愧是个明白人，一句也不多问。两个同伴乘上马车，前往艾尔沃思路，到了那里便求见宅子的女主人。应门的女仆言语有些支吾，但承认女主人确实在家，于是沃尔特和同伴也不再多礼，径直走了进去。多半是他们的气派镇住了女仆，片刻之后她回来说，女主人愿意见客。伯爵夫人走进客厅，冷冷地、满含不悦地扫了这两个不速之客一眼。
 
 ===Original===
 “What can you possibly want with me?” she demanded.
@@ -52,7 +58,8 @@ Dallas promised, and, like the wise man he was, asked no questions. The two comp
 “Perhaps I had better explain,” Walter began. “My name is Lance, and I am a nephew of Lord Ravenspur. Lord Ravenspur has a ward who is called Miss Vera Rayne. In other words, I understand that Miss Rayne is really your daughter.”
 
 ===Chinese===
-“还是由我先说明一下吧，”沃尔特开口道，“我姓兰斯（Lance），是拉文斯珀勋爵的侄子。拉文斯珀勋爵有位受监护人，名叫薇拉·雷恩（Vera Rayne）小姐。换句话说，据我所知，这位雷恩小姐其实是您的女儿。”
+
+“还是由我先说明一下吧，”沃尔特开口道，“我姓兰斯，是拉文斯珀勋爵的侄子。拉文斯珀勋爵有位被监护人，名叫薇拉·雷恩小姐。换句话说，据我所知，这位雷恩小姐其实是您的女儿。”
 
 ===Original===
 The Countess’s cold face flushed slightly.
@@ -70,7 +77,9 @@ The Countess’s cold face flushed slightly.
 “My dear madam,” Walter said, “this is no time for diplomacy. Rightly or wrongly, my uncle came to Italy eighteen years ago and kidnapped your daughter. You see, I am quite candid, and I hope you will be good enough to be as candid in your replies. My uncle will himself explain why he took this bold step, but I understand that your late husband did not consider you a desirable parent for a child, and he made my uncle promise to remove the child from your influence. Into the morality of that question I am not disposed to go. For nearly eighteen years nothing happened, and my uncle began to regard Vera quite as his own child. Then the truth came out, and some emissary of yours came to England, prepared to go to any length to regain possession of your daughter. I need not say I am alluding to the man called Silva, also known to many people as Valdo, the flying man. This servant of yours made no fewer than three attacks on my uncle’s life, none of which, fortunately, was successful. And then, I understand, you came on the scene. I believe you were instrumental in luring your daughter from Lady Ringmar’s the night before last, and getting her imprisoned at a place called Cannon Green. One moment, please. I would not deny it, if I were you﻿—”
 
 ===Chinese===
-“亲爱的夫人，”沃尔特说，“现在可不是耍外交辞令的时候。十八年前，我叔父去到意大利，不管是非对错，把您的女儿劫走了。您瞧，我相当坦白，还望您赏个脸，回答得同样坦白。他为何迈出这一大胆的步骤，我叔父自会亲自解释；不过据我所知，您已故的丈夫认为您不是个宜于抚养孩子的人，于是要我叔父答应把孩子从您身边带走。这件事的是非曲直，我不打算深究。此后将近十八年，风平浪静，我叔父渐渐把薇拉（Vera）当成了自己的亲生女儿。后来真相败露，您派出的密使来到英国，为了重新夺回您的女儿，什么都干得出来。不必说，我指的就是那个名叫西尔瓦（Silva）的人，也就是许多人熟知的‘飞人’瓦尔多（Valdo）。您这位仆人对我叔父的性命下毒手足有三次，所幸一次也没有得逞。再后来，据我了解，您亲自出场了。我相信，前天夜里把您女儿从林格马夫人（Lady Ringmar）家里诱出、把她囚在一个叫卡农格林的地方，您是出了大力的。请稍等。换了我，就不会否认——”
+
+“亲爱的夫人，”沃尔特说，“现在可不是耍外交辞令的时候。十八年前，我叔父去到意大利，不管是非对错，把您的女儿劫走了。您瞧，我相当坦白，还望您赏个脸，回答得同样坦白。他为何迈出这一大胆的步骤，我叔父自会亲自解释；不过据我所知，您已故的丈夫认为您不是个宜于抚养孩子的人，于是要我叔父答应把孩子从您身边带走。这件事的是非曲直，我不打算深究。此后将近十八年，风平浪静，我叔父渐渐把薇拉当成了自己的亲生女儿。后来真相败露，您派出的密使来到英国，为了重新夺回您的女儿，什么都干得出来。不必说，我指的就是那个名叫西尔瓦的人，也就是许多人熟知的‘飞人’瓦尔多。您这位仆人对我叔父的性命下毒手足有三次，所幸一次也没有得逞。再后来，据我了解，您亲自出场了。我相信，前天夜里把您女儿从林格马夫人家里诱出、把她囚在一个叫卡农格林的地方，您是出了大力的。请稍等。换了我，就不会否认——”
+
 ===Original===
 “I am not going to deny it,” the Countess said in a hard, dry voice. “There is no occasion to.”
 
@@ -81,7 +90,8 @@ The Countess’s cold face flushed slightly.
 “Ah, well, that being so, we shall get on all the better. Directly we discovered what had happened we set off in pursuit, fortunately aided by a bloodhound of my uncle’s, who had followed us to Lady Ringmar’s from Park Lane. To make a long story short, we broke into the house, and Miss Rayne is once more under the protection of Lord Ravenspur. But your man, Silva, does not lack resource, and he managed to drug me and drag me out into the garden. Unfortunately for him, the dog was prowling about, and, knowing me and recognising my peril, he made a furious attack upon Silva, with the result that your friend lies in a critical condition and is not expected to live. After what I have told you, I think you will see the necessity of coming down to Cannon Green with us without delay.”
 
 ===Chinese===
-“啊，好，既然这样，事情就好办多了。我们一发现出了事，立刻动身追赶，幸亏有我叔父养的一条寻血猎犬相助——它是跟我们从帕克巷（Park Lane）一路到林格马夫人家的。长话短说，我们闯进了那座宅子，雷恩小姐重新回到了拉文斯珀勋爵的护佑之下。可是您那位西尔瓦并非省油的灯，他设法把我麻醉了，把我拖到花园里。对他来说倒霉的是，那条狗正在附近逡巡；它认得我，也看出我处境危急，便朝西尔瓦猛扑过去，结果您这位朋友如今性命垂危，眼看是活不成了。听了我这番话，我想您会明白，有必要立即随我们一道去一趟卡农格林。”
+
+“啊，好，既然这样，事情就好办多了。我们一发现出了事，立刻动身追赶，幸亏有我叔父养的一条寻血猎犬相助——它是跟我们从帕克巷一路到林格马夫人家的。长话短说，我们闯进了那座宅子，雷恩小姐重新回到了拉文斯珀勋爵的护佑之下。可是您那位西尔瓦并非省油的灯，他设法把我麻醉了，把我拖到花园里。对他来说倒霉的是，那条狗正在附近逡巡；它认得我，也看出我处境危急，便朝西尔瓦猛扑过去，结果您这位朋友如今性命垂危，眼看是活不成了。听了我这番话，我想您会明白，有必要立即随我们一道去一趟卡农格林。”
 
 ===Original===
 During this recital the Countess made no sign. She listened with a calmness and unconcern which moved Walter to anger. After all, whatever Silva’s faults might have been, his devotion to his mistress left nothing to be desired. The Countess sat thoughtfully for a few moments before she replied.
@@ -136,11 +146,13 @@ Silva’s face lighted up as his eyes fell upon his mistress. He pointed to the 
 
 ===Chinese===
 “出了什么事，我一清二楚，”伯爵夫人说，“不，请千万别焦心。你可不能试探气力。若强行劳神，你永远好不了。”
+
 ===Original===
 A melancholy smile came over Silva’s face. The expression of his eyes told as plainly as possible that he had no delusions on the score of his recovery. Then he went through the motion of writing with an imaginary pencil upon an invisible paper. Countess Flavio turned impulsively to the nurse.
 
 ===Chinese===
-一丝凄凉的笑意掠过西尔瓦的脸。他的眼神再明白不过地表明，对于自己能否痊愈，他不抱任何幻想。随后，他做出写字的动作，仿佛用一支想象的铅笔，写在一张看不见的纸上。弗拉维奥伯爵夫人（Countess Flavio）情不自禁地转向护士。
+
+一丝凄凉的笑意掠过西尔瓦的脸。他的眼神再明白不过地表明，对于自己能否痊愈，他不抱任何幻想。随后，他做出写字的动作，仿佛用一支想象的铅笔，写在一张看不见的纸上。弗拉维奥伯爵夫人情不自禁地转向护士。
 
 ===Original===
 “Is it quite safe?” she asked. “I don’t think the poor fellow will rest till he makes me understand; and you see, being Italian myself, anything he may write﻿—”
@@ -176,7 +188,8 @@ Silva nodded feebly. Evidently he was fast lapsing into unconsciousness again. B
 “The diary is locked up in a little desk in your bedroom,” the Countess went on. “I am to find it and give it to Mr. Walter Lance to read. My good Silva, this is most extraordinary! What possible interest could Mr. Lance take in that diary? Are you quite sure that I have not made a mistake?”
 
 ===Chinese===
-“那本日记锁在你卧室里的一只小书桌里，”伯爵夫人接着说，“要我找到它，交给沃尔特·兰斯（Walter Lance）先生过目。我的好西尔瓦，这可太不寻常了！兰斯先生对那本日记能有什么相干？你敢肯定我没有弄错？”
+
+“那本日记锁在你卧室里的一只小书桌里，”伯爵夫人接着说，“要我找到它，交给沃尔特·兰斯先生过目。我的好西尔瓦，这可太不寻常了！兰斯先生对那本日记能有什么相干？你敢肯定我没有弄错？”
 
 ===Original===
 Again Silva opened his eyes and nodded almost vigorously.

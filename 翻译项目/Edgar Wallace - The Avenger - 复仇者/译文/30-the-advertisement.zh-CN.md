@@ -7,10 +7,10 @@ The question of the caves intrigued Michael more than any feature the case had p
 “I thought of doing so,” said the other seriously, “but I love old things﻿—that is my eccentricity.”
 Michael questioned him upon the caves, and, to his surprise, the old man immediately returned an affirmative.
 ===Chinese===
-洞穴之谜比本案呈现过的任何疑点都更让迈克尔着迷。他想起朗维尔先生来，这位老先生对乡下风物的了解可谓包罗万象。他出门了，不过迈克尔在半路遇上了他——正开着那辆老爷车从奇切斯特回来。说"遇上"都嫌不准确：那辆老车的声响，早在它绕过路弯现身之前就先声夺人了。迈克尔把车停住，朗维尔也照办，把车泊在那辆老古董后面。
-"是，它是吵了点儿。"老人承认道，用一条花色鲜艳的大手帕擦着秃头，"这话我近些年才慢慢觉出来。依我看，一辆无声的车未必能给我这么多满足。响着，人才觉得有事情在发生。"
-"你该买一辆某某牌的。"迈克尔含笑说出一种名牌汽车的大名。
-"我动过这个念头，"对方一本正经地说，"可我偏爱老物件——这是我的怪癖。"
+洞穴之谜比本案呈现过的任何疑点都更让迈克尔着迷。他想起朗维尔先生来，这位老先生对乡下风物的了解可谓包罗万象。他出门了，不过迈克尔在半路遇上了他——正开着那辆老爷车从奇切斯特回来。说「遇上」都嫌不准确：那辆老车的声响，早在它绕过路弯现身之前就先声夺人了。迈克尔把车停住，朗维尔也照办，把车泊在那辆老古董后面。
+「是，它是吵了点儿。」老人承认道，用一条花色鲜艳的大手帕擦着秃头，「这话我近些年才慢慢觉出来。依我看，一辆无声的车未必能给我这么多满足。响着，人才觉得有事情在发生。」
+「你该买一辆某某牌的。」迈克尔含笑说出一种名牌汽车的大名。
+「我动过这个念头，」对方一本正经地说，「可我偏爱老物件——这是我的怪癖。」
 迈克尔向他问起洞穴，不料老人立刻给了个肯定的答复。
 
 ===Original===
@@ -19,9 +19,9 @@ He retold the familiar story of the landslide and of the passing out of two comp
 “The popular legend was that a subterranean river ran into the sea near Selsey Bill﻿—of course, some distance beneath the surface of the water. But, as you know, country people live on such legends. In all probability it is nothing but a legend.”
 Inspector Lyle was waiting for the detective when he arrived, with news of a startling character.
 ===Chinese===
-"听过，常听。我还是孩子的时候，父亲就告诉我，这一带乡下的地底下密布着洞穴，谁要有福气找到，就能发现大批窖藏的白兰地。就我所知，谁也没找到过。从前那儿有一个洞口。"他朝格里芬塔的方向指了指，"可是许多年前——"
+「听过，常听。我还是孩子的时候，父亲就告诉我，这一带乡下的地底下密布着洞穴，谁要有福气找到，就能发现大批窖藏的白兰地。就我所知，谁也没找到过。从前那儿有一个洞口。」他朝格里芬塔的方向指了指，「可是许多年前——」
 他把那次地陷、两队英武骑士与乡绅葬身其下的老故事又讲了一遍——多半老人与迈克尔引的是同一来源。
-"民间传说是有一条地下河，在塞尔西角（Selsey Bill）附近入海——当然，是在水面之下相当深的地方。不过你也知道，乡下人就靠这类传说过活。十有八九，不过是个传说罢了。"
+「民间传说是有一条地下河，在塞尔西角（Selsey Bill）附近入海——当然，是在水面之下相当深的地方。不过你也知道，乡下人就靠这类传说过活。十有八九，不过是个传说罢了。」
 他回来时，莱尔探长正等着他，带来一条惊人的消息。
 
 ===Original===
@@ -32,12 +32,12 @@ Michael took the slip of paper. It was identically worded with its predecessor.
 
 “There will be no reply till tomorrow morning. Letters are to be readdressed to a shop in the Lambeth Road, and the chief wants you to be ready to pick up the trail.”
 ===Chinese===
-"广告上了今天早晨的《每日星报》（*Daily Star*）。"他说。
+「广告上了今天早晨的《每日星报》（*Daily Star*）。」他说。
 迈克尔接过那片剪报。措辞与先前那则一字不差。
 
-> "你身心的疾苦是否已无可救药？你是否在深渊边缘踌躇不前？你是否失去了勇气？请致函'恩主'（Benefactor），信箱——"
+> 「你身心的疾苦是否已无可救药？你是否在深渊边缘踌躇不前？你是否失去了勇气？请致函『恩主』（Benefactor），信箱——」
 
-"明天早上之前不会有动静。来信将转投兰贝斯路（Lambeth Road）的一家店铺，长官要你做好准备，随时接手跟踪。"
+「明天早上之前不会有动静。来信将转投兰贝斯路（Lambeth Road）的一家店铺，长官要你做好准备，随时接手跟踪。」
 
 ===Original===
 The trail indeed proved to be well laid. At four o’clock on the following afternoon, a lame old woman limped into the newsagent’s shop on the Lambeth Road and inquired for a letter addressed to Mr. Vole. There were three waiting for her. She paid the fee, put the letters into a rusty old handbag and limped out of the shop, mumbling and talking to herself. Passing down the Lambeth Road, she boarded a tramcar en route for Clapham, and near the Common she alighted and, passing out of the region of middle-class houses, came to a jumble of tenements and ancient tumbledown dwellings.
@@ -47,8 +47,8 @@ The old woman peered at him suspiciously, grumbling under her breath. Only hospi
 ===Chinese===
 这条线索果真布得周全。第二天下午四点，一个瘸腿老太婆一瘸一拐走进兰贝斯路的报店，询问有没有寄给沃尔先生（Mr. Vole）的信。有她三封。她付了邮资，把信塞进一只锈迹斑斑的旧手提包，嘴里咕咕哝哝、自言自语地出了店门。她沿兰贝斯路走了一段，上了一辆开往克拉珀姆（Clapham）的电车，在公地附近下了车，走出中产阶级住宅的地界，来到一片租屋与破旧老屋杂陈的地带。
 每拐一个弯，眼前的街就更寒碜一分，最后是一条低矮的拱顶小巷，路面多年不曾翻修。那是一条小小的死巷，两侧房屋一个式样，墙挨着墙。她在最末一栋前停下，从口袋里掏出钥匙开了门。正要回身关门，她发觉门口站着一个男人，一位高个子的漂亮绅士——想必一路都尾随着她。
-"午安，大娘。"他说。
-老太婆满腹狐疑地打量他，低声嘟囔着。只有医院的医生和济贫院的人——同慈善沾边的人——才管女人叫"大娘"；有时警察也沾上这习惯。想到这最后一种不祥的可能，她那张肮脏的老脸可怕地皱作一团。
+「午安，大娘。」他说。
+老太婆满腹狐疑地打量他，低声嘟囔着。只有医院的医生和济贫院的人——同慈善沾边的人——才管女人叫「大娘」；有时警察也沾上这习惯。想到这最后一种不祥的可能，她那张肮脏的老脸可怕地皱作一团。
 
 ===Original===
 “I want to have a little talk with you.”
@@ -57,11 +57,11 @@ The boarding of the passageway was broken in half a dozen places and was indescr
 “What are you, horspital or p’lice?”
 “Police,” said Michael. “I want three letters you’ve collected.”
 ===Chinese===
-"我想同你聊几句。"
-"进来吧。"她尖声道。
+「我想同你聊几句。」
+「进来吧。」她尖声道。
 过道的地板有六七处破损，脏得难以形容，可比起她那间兼作起居室和厨房的、闷臭熏人的屋子来，还称得上是纯洁卫生的典范。
-"你是个啥，医院的还是警察的？"
-"警察。"迈克尔说，"我要你取来的那三封信。"
+「你是个啥，医院的还是警察的？」
+「警察。」迈克尔说，「我要你取来的那三封信。」
 
 ===Original===
 To his surprise, the woman showed relief.
@@ -71,9 +71,9 @@ To his surprise, the woman showed relief.
 From under a heap of rubbish she produced three envelopes, addressed in typewritten characters. The typewriting Michael recognized. They were addressed to a street in Guildford.
 ===Chinese===
 出乎他意料，老太婆反倒松了口气。
-"哦，就为这个？"她说，"嗐，那是我替一位先生办的差事。办了好些年了，先前从没人说过什么。"
-"他叫什么名字？"
-"名字不知道。信上写什么名头就是什么名头。我取了信给他转寄过去。"
+「哦，就为这个？」她说，「嗐，那是我替一位先生办的差事。办了好些年了，先前从没人说过什么。」
+「他叫什么名字？」
+「名字不知道。信上写什么名头就是什么名头。我取了信给他转寄过去。」
 她从一堆破烂底下翻出三只信封，地址都是打字机打的。那笔打字迈克尔认得。收信地址是吉尔福德（Guildford）的一条街。
 
 ===Original===
@@ -84,9 +84,9 @@ Staines was very worried.
 Michael looked down at his chief reflectively.
 ===Chinese===
 迈克尔从她手提包里取出信。两封他读了；第三封是诱饵，出自他自己的手笔。然而再直截了当的盘问也问不出个所以然。老太婆办这差事，酬劳一英镑，装在一封无名氏寄来的信里，信上还告诉她去何处取信。
-"她有点疯癫，邋遢得没法形容。"迈克尔汇报时厌恶地说，"吉尔福德那头的查问也帮不上忙。那儿另有一个代办，把信寄回伦敦——可信根本到不了。这正是这趟流程的神秘之处。伦敦压根没有这么个地址，我只能说，信在中途被人截走了。吉尔福德警方正在办这一头。"
+「她有点疯癫，邋遢得没法形容。」迈克尔汇报时厌恶地说，「吉尔福德那头的查问也帮不上忙。那儿另有一个代办，把信寄回伦敦——可信根本到不了。这正是这趟流程的神秘之处。伦敦压根没有这么个地址，我只能说，信在中途被人截走了。吉尔福德警方正在办这一头。」
 斯坦斯忧心忡忡。
-"迈克尔，我不该把这差事派给你。"他说，"我的第一直觉才是对的。苏格兰场正闹意见，说是外人来插手，才害得猎头者迟迟归不了案。部门之间的倾轧你也略知一二，不用我说你也明白，如今我挨的骂早超出了我该领的份。"
+「迈克尔，我不该把这差事派给你。」他说，「我的第一直觉才是对的。苏格兰场正闹意见，说是外人来插手，才害得猎头者迟迟归不了案。部门之间的倾轧你也略知一二，不用我说你也明白，如今我挨的骂早超出了我该领的份。」
 迈克尔低头望着上司，思忖片刻。
 
 ===Original===
@@ -95,7 +95,7 @@ Staines frowned.
 “I don’t quite get you, Mike. Which caves are these?”
 “There are some caves in the neighbourhood of Chichester. Foss knew about them and suspected their association with the Headhunter. Give me four days, Major, and I’ll have them both. And if I fail”﻿—he paused﻿—“if I fail, the next time you say good morning to me, I shall be looking up to you from the interior of one of the Headhunter’s boxes!”
 ===Chinese===
-"猎头者我能抓到，可我比从前任何时候都确信：不把那些洞穴再多摸清一分，我们就定不了他的罪！"
+「猎头者我能抓到，可我比从前任何时候都确信：不把那些洞穴再多摸清一分，我们就定不了他的罪！」
 斯坦斯皱起眉头。
-"我不大明白你的意思，迈克。哪门子洞穴？"
-"奇切斯特一带有几处洞穴。福斯知道它们，还疑心它们同猎头者有牵连。给我四天，少校，人和洞我一并拿下。倘若我失手"——他顿了顿——"倘若我失手，下回你再同我道早安时，我正从猎头者的一只盒子里仰望着你呢！"
+「我不大明白你的意思，迈克。哪门子洞穴？」
+「奇切斯特一带有几处洞穴。福斯知道它们，还疑心它们同猎头者有牵连。给我四天，少校，人和洞我一并拿下。倘若我失手」——他顿了顿——「倘若我失手，下回你再同我道早安时，我正从猎头者的一只盒子里仰望着你呢！」

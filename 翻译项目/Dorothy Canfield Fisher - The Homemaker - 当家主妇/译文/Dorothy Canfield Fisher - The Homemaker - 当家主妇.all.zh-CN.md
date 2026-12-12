@@ -12,7 +12,7 @@ She shook the surplus of water from her scrubbing-brush, sat back on her heels, 
 A sober-faced little boy in clean gingham rompers, with a dingy Teddy-bear in his arms, appeared at the door of the dining-room behind her, looked in cautiously, surveyed his mother’s quivering, energetic back for an instant, and retreated silently without being seen.
 
 ===Chinese===
-她正在狠命刷着地板上一长串油渍，那串油点从炉子边一直排到通饭厅的门边。那是昨天亨利（Henry）端牛排进来时歪着盘子留下的。可这件事她要是提醒过他一回，就准提醒过一千回！提醒过他，央告过他，恳求过他小心。孩子们对她说的话压根儿不理会。完全不理。她还不如跟风说话去。而且还*是*热油！热油就这样渗进木头里去。这地方她永远刷不干净了。
+她正在狠命刷着地板上一长串油渍，那串油点从炉子边一直排到通饭厅的门边。那是昨天亨利（Henry）端牛排进来时歪着盘子留下的。可这件事她要是提醒过他一回，就准提醒过一千回！提醒过他，央告过他，恳求过他小心。孩子们对她说的话压根儿不理会。完全不理。她还不如跟风说话去。而且还是*热*油！热油就这样渗进木头里去。这地方她永远刷不干净了。
 
 她甩掉板刷上多余的水，往后一坐坐在脚跟上，往刷毛上撒去污粉——这个月已经是第二罐去污粉了，价钱还涨成这样！——她咬紧一口结实的牙，又朝油点猛扑上去，浑身上下绷足了不达目的不罢休的劲头。
 
@@ -58,15 +58,15 @@ The bell rang again. Exasperated by its unreasonableness, she darted across the 
 “Oh, all about as usual here, thank you. Helen has one of her awful colds, but not so I have to keep her at home. And Henry’s upset again, that chronic trouble with his digestion. The doctor doesn’t seem to do him any good.”
 
 ===Chinese===
-「是啊，我是纳普太太（Mrs. Knapp）。」
+“是啊，我是纳普太太（Mrs. Knapp）。”
 
 ……
 
-「哦，是你呀，玛蒂（Mattie）。」
+“哦，是你呀，玛蒂（Mattie）。”
 
 ……
 
-「哦，家里都还老样子，谢谢惦记。海伦（Helen）又闹重感冒了，不过还不至于要她待在家里不上学。亨利（Henry）的肠胃又不对了，还是他那个消化不良的老毛病。医生好像治不好他。」
+“哦，家里都还老样子，谢谢惦记。海伦（Helen）又闹重感冒了，不过还不至于要她待在家里不上学。亨利（Henry）的肠胃又不对了，还是他那个消化不良的老毛病。医生好像治不好他。”
 
 ===Original===
 … ﻿ ﻿…
@@ -84,15 +84,15 @@ The bell rang again. Exasperated by its unreasonableness, she darted across the 
 ===Chinese===
 ……
 
-「不，我的湿疹没恶化。这阵子长在胳膊上。」
+“不，我的湿疹没恶化。这阵子长在胳膊上。”
 
 ……
 
-「我怎么能让它一点儿不动弹？我*非*用它不可！你知道家里什么事都得我来。再说了，我也看不出用了它就会更糟。我当然一直包着绷带呢。」
+“我怎么能让它一点儿不动弹？我*非*用它不可！你知道家里什么事都得我来。再说了，我也看不出用了它就会更糟。我当然一直包着绷带呢。”
 
 ……
 
-「哦，斯蒂芬（Stephen）好得很。他从来不*生病*，你是知道的。可他什么都要*掺*一脚！我忙着团团转、想赶紧把活儿收尾的时候，他快把我逼疯了；他发起那种脾气来，我真不知道拿他怎么办。等他跟着哥哥姐姐上学去，我就彻底解脱了。说不定*老师*们能有办法治他。反正我不羡慕他们。」
+“哦，斯蒂芬（Stephen）好得很。他从来不*生病*，你是知道的。可他什么都要*掺*一脚！我忙着团团转、想赶紧把活儿收尾的时候，他快把我逼疯了；他发起那种脾气来，我真不知道拿他怎么办。等他跟着哥哥姐姐上学去，我就彻底解脱了。说不定*老师*们能有办法治他。反正我不羡慕他们。”
 
 ===Original===
 … ﻿ ﻿…
@@ -110,15 +110,15 @@ The bell rang again. Exasperated by its unreasonableness, she darted across the 
 ===Chinese===
 ……
 
-「天哪，*不*行，玛蒂！你怎么会想到这种事？我哪有空出门玩！你打电话来的时候，我正刷厨房地板刷到一半呢。我样样事情都落在后头。从来都是这样。这家里没有一个屋子拿得出手。晚饭我还得烤那种保健面粉的饼干呢。医生说要不断给亨利试着吃。」
+“天哪，*不*行，玛蒂！你怎么会想到这种事？我哪有空出门玩！你打电话来的时候，我正刷厨房地板刷到一半呢。我样样事情都落在后头。从来都是这样。这家里没有一个屋子拿得出手。晚饭我还得烤那种保健面粉饼干呢。医生说要不断给亨利试着吃。”
 
 ……
 
-「我怎么出得去门、歇得下来？你知道家里有多少活儿。*总得有人*干哪。」
+“我怎么出得去门、歇得下来？你知道家里有多少活儿。*总得有人*干哪。”
 
 ……
 
-「是，我知道医生老这么跟我说。我倒乐意请他来替我过上一天，看看他觉得我能怎么应付。没人理解！人家说起话来，好像我这么拼命干活只是为了自己消遣似的。我不这样*还能怎么样*？这些活儿总得有人干，不是吗？」
+“是，我知道医生老这么跟我说。我倒乐意请他来替我过上一天，看看他觉得我能怎么应付。没人理解！人家说起话来，好像我这么拼命干活只是为了自己消遣似的。我不这样*还能怎么样*？这些活儿总得有人干，不是吗？”
 
 ===Original===
 … ﻿ ﻿…
@@ -132,13 +132,11 @@ The bell rang again. Exasperated by its unreasonableness, she darted across the 
 ===Chinese===
 ……
 
-「不了，多谢你想着我，可我实在安排不开。你绕这条路过来停一趟，纯属白耽误工夫。让我过去，那是根本想都不用想。」
+“不了，多谢你想着我，可我实在安排不开。你绕这条路过来停一趟，纯属白耽误工夫。让我过去，那是根本想都不用想。”
 
 ……
 
-「那就这样吧，还是谢谢你。你惦记着我，我心领了。我诚心祝你们玩个痛快。」
-
----
+“那就这样吧，还是谢谢你。你惦记着我，我心领了。我诚心祝你们玩个痛快。”
 
 ===Original===
 An ominous silence in the house greeted her as she hung up the receiver and turned away. What could Stephen be up to, *now*? She had not heard a sound from him for some time. That was always alarming from Stephen.
@@ -152,11 +150,11 @@ The house waited emptily with her for the answer which did not come.
 ===Chinese===
 她挂上听筒转过身，迎接她的却是满屋子不祥的寂静。斯蒂芬这会儿又在捣什么鬼？有阵子没听见他的动静了。斯蒂芬一没动静，就准没好事。
 
-「斯蒂芬！」她急急唤了一声，站在那儿等着回应，两道好看的浓眉紧张地拧在一起。
+“斯蒂芬！”她急急唤了一声，站在那儿等着回应，两道好看的浓眉紧张地拧在一起。
 
 空荡荡的房子陪着她，等那个迟迟不来的回应。
 
-「斯蒂芬！」她放声喊，侧过身子好让声音传上楼去。
+“斯蒂芬！”她放声喊，侧过身子好让声音传上楼去。
 
 ===Original===
 “*Tick-tick-tick-tick-tick-tick*﻿—” whispered the little mantelpiece clock hurriedly in the silence.
@@ -168,13 +166,13 @@ She looked at it and frowned. Half-past two already! And that floor only half sc
 “Stephen!” she called irritably, running upstairs. Was there anything more exasperating than to have a child not answer when you called? Helen and Henry had never *dreamed* of that when they had been his age. It was another one of his naughty tricks, a new one! He had a new one every day. And he always knew just when was the worst possible time to try one on. The water in her scrubbing pail was cooling off all the time and she had just filled up the reservoir of the kitchen stove with cold, so that she couldn’t have another pailful of hot for an hour.
 
 ===Chinese===
-「*滴-滴-滴-滴-滴-滴*——」寂静中，壁炉台上的小座钟急促地低语着。
+“*滴-滴-滴-滴-滴-滴*——”寂静中，壁炉台上的小座钟急促地低语着。
 
-她难得清静到能听见这声音，可它一旦传进耳朵，总是在急切地催促：「还有那么多事要做！还有那么多事要做！还有那么多事要做！」
+她难得清静到能听见这声音，可它一旦传进耳朵，总是在急切地催促：“还有那么多事要做！还有那么多事要做！还有那么多事要做！”
 
 她看了看钟，皱起眉头。都两点半了！地板才刷了一半。这些人到底中了什么邪，什么钟点都打电话来找人？就没一个人明白她有多少事要做！
 
-「斯蒂芬！」她一边往楼上跑，一边烦躁地喊。还有比叫孩子、孩子不答应更叫人冒火的事吗？海伦和亨利在他这个岁数，连这种事的*梦*都没做过。这又是他的一个淘气花招，还是个新花招！他天天有新花招。而且他总知道什么时候使出来最要命。刷地水桶里的水一直在变凉，她又刚给厨房炉子的水箱灌满冷水，这一个钟头里别想再有一桶热水了。
+“斯蒂芬！”她一边往楼上跑，一边烦躁地喊。还有比叫孩子、孩子不答应更叫人冒火的事吗？海伦和亨利在他这个岁数，连这种事的*梦*都没做过。这又是他的一个淘气花招，还是个新花招！他天天有新花招。而且他总知道什么时候使出来最要命。刷地水桶里的水一直在变凉，她又刚给厨房炉子的水箱灌满冷水，这一个钟头里别想再有一桶热水了。
 
 ===Original===
 “Stephen!” The thought of the cooling water raised the heat of her resentment against the child.
@@ -184,7 +182,7 @@ She looked hastily into the spotless bathroom, the bedroom where Stephen’s smo
 Still no Stephen. It was too much. With all she had to do, slaving day and night to keep the house nice for them all who never thought of appreciating it, never any rest or change, her hair getting thinner all the time, simply coming out by handfuls, and she had had such beautiful hair, so many things to do this afternoon while Mattie was out, enjoying herself, riding in a new car, and now everything stopped because of this naughty trick of Stephen’s of not answering.
 
 ===Chinese===
-「斯蒂芬！」想到那桶越来越凉的水，她对这孩子的火气又蹿高了一截。
+“斯蒂芬！”想到那桶越来越凉的水，她对这孩子的火气又蹿高了一截。
 
 她匆匆看过一尘不染的浴室，看过斯蒂芬那张平滑的白色小床挨着父母大床的卧室，看过亨利那间开老虎窗的小斗室——瞧！亨利又把鞋撂在地板正当中了！——又看过海伦的房间，那儿没铺好的床上一道歪斜的大褶子，加深了她眉心间的竖纹。
 
@@ -198,7 +196,7 @@ In that tiny house he must be quite within earshot.
 But the tiny house sent back not the faintest murmur of response. The echo of her screaming voice died away to a dead silence that closed in on her menacingly and laid on her feverish, angry heart the cold touch of terror.
 
 ===Chinese===
-「斯蒂芬！」她尖声叫起来，脸涨得发紫。「马上告诉我你在哪儿！」
+“斯蒂芬！”她尖声叫起来，脸涨得发紫。“马上告诉我你在哪儿！”
 
 在这么个小不点儿的房子里，他肯定就在听得见的地方。
 
@@ -214,9 +212,9 @@ But the dingy street was quite empty save for a grocer’s wagon standing in fro
 ===Chinese===
 万一斯蒂芬不是在跟她捉迷藏呢！万一他刚溜到院子里，转眼就被人拐走了呢。昨天街上就晃荡着几个凶相毕露的男人——铁路调车场那边来的流浪汉……哦，调车场还那么近！埃尔莫尔太太（Mrs. Elmore）家的小哈里（Harry）就是让货运列车轧死的。要么就是河！站在漆黑的楼上过道里，她仿佛看见斯蒂芬的一双小手在空中乱抓，随即沉入那可怕的、冰冷的浑浊河水。斯蒂芬，她的宝贝，她的心尖儿，几个孩子里最壮实最伶俐的一个，她的心头好……
 
-她飞奔下楼，冲出前门，一头扎进二月刺骨的寒气里，发疯似的喊：「斯蒂芬！斯蒂维（Stevie）！斯蒂维，宝贝！」
+她飞奔下楼，冲出前门，一头扎进二月刺骨的寒气里，发疯似的喊：“斯蒂芬！斯蒂维（Stevie）！斯蒂维，宝贝！”
 
-可那条灰扑扑的街上空无一人，只有一辆杂货铺的送货马车停在一幢隔板小屋前。她跑过去问赶车的少年：「你拐进这条街以后，见过斯蒂芬没有？就是小斯蒂芬·纳普，你知道吗？」
+可那条灰扑扑的街上空无一人，只有一辆杂货铺的送货马车停在一幢隔板小屋前。她跑过去问赶车的少年：“你拐进这条街以后，见过斯蒂芬没有？就是小斯蒂芬·纳普，你知道吗？”
 
 ===Original===
 “No, I ain’t seen him,” said the boy, looking up and down the street with her.
@@ -228,13 +226,13 @@ A thin old woman came out on the front porch of the house next to the Knapp’s.
 “No, I haven’t see him, Mrs. Knapp. I don’t believe he’d go out this cold day. He’s just hiding on you somewhere. Children will do that, if you let them. If he were *my* child, Mrs. Knapp, I’d cure him of that trick before he so much as started it﻿—by the shingle method too! I never used to let *my* children get ahead of me. Once you let them get the start on you with some.﻿ ﻿…”
 
 ===Chinese===
-「没，俺没见过他。」少年说着，跟她一起朝街头两头张望。
+“没，俺没见过他。”少年说着，跟她一起朝街头两头张望。
 
 一个瘦老太太从纳普家隔壁的屋子走到前门廊上。
 
-「您没瞧见斯蒂芬吧，安德森太太（Mrs. Anderson）？」斯蒂芬的妈妈扬声问。
+“您没瞧见斯蒂芬吧，安德森太太（Mrs. Anderson）？”斯蒂芬的妈妈扬声问。
 
-「没，我没瞧见他，纳普太太。我看这么冷的天他是不会出去的。他就是躲在哪儿跟你藏猫儿呢。孩子都这样，你要是由着他们。他要是*我*的孩子，纳普太太，这毛病还没冒头我就能给他治过来——还得靠板子伺候！我从来不让*我的*孩子占我的先。你只要在什么事上让他们抢了一回先……」
+“没，我没瞧见他，纳普太太。我看这么冷的天他是不会出去的。他就是躲在哪儿跟你藏猫儿呢。孩子都这样，你要是由着他们。他要是*我*的孩子，纳普太太，这毛病还没冒头我就能给他治过来——还得靠板子伺候！我从来不让*我的*孩子占我的先。你只要在什么事上让他们抢了一回先……”
 
 ===Original===
 Mrs. Knapp’s anxious face reddened with resentment. She went back to her own house and shut the door behind her hard.
@@ -256,8 +254,6 @@ Her hand on the doorknob, she thought of one last place she had not searched. Th
 ===Chinese===
 手已经搭上门钮，她想起还有最后一个地方没找。楼梯底下那个黑洞。她转身过去，一把掀开帘子。
 
----
-
 ===Original===
 Stephen was there, his Teddy-bear clutched in his arms, silent, his round face grim and hard, scowling defiantly at her.
 
@@ -274,7 +270,7 @@ Stephen stepped about and about in the room, silently, drawing long breaths. The
 The lower drawer was a little open. There was something white showing.﻿ ﻿… Mother didn’t allow you to open her bureau drawers, but that looked like﻿ ﻿… it *was*! He pulled the drawer open and snatched out his Teddy-bear﻿ ﻿… his dear, dear Teddy-bear. So *that* was where she had hidden it!
 
 ===Chinese===
-妈妈刷地板的时候，对斯蒂芬来说向来是好时候。她会有一阵子把忘记得干干净净。啊，妈妈把你忘掉一小会儿，从你肩上卸下的担子有多沉哪！只是在卧室里走来走去，就知道她不会随时出现在门口，狠狠地盯着你问「斯蒂芬，你在干什么？」再补上一句「你*到底是怎么*把连体裤弄得这么脏的？」——这有多美！
+妈妈刷地板的时候，对斯蒂芬来说向来是好时候。她会有一阵子把你忘得干干净净。啊，妈妈把你忘掉一小会儿，从你肩上卸下的担子有多沉哪！只是在卧室里走来走去，就知道她不会随时出现在门口，狠狠地盯着你问“斯蒂芬，你在干什么？”再补上一句“你*到底是怎么*把连体裤弄得这么脏的？”——这有多美！
 
 斯蒂芬在屋里悄悄地踱来踱去，长长地吸着气。妈妈把你忘掉的那一小会儿里，床、地板、五斗柜，样样东西在你眼里都变了模样。斯蒂芬忽然想到，妈妈把它们忘掉、不再掸它们擦它们、把它们挪来挪去，说不定对它们也是一种歇息。它们*看上去*挺安详的，跟他心里一个感觉。他冲床点了点头，又满含同情地望了望五斗柜。
 
@@ -286,7 +282,7 @@ He sat down on the floor, holding the bear tightly in his arms, wave after wave 
 The little boy sat on the floor of the quiet room, surrounded by the quiet furniture, resting itself visibly, and hugged his recovered treasure tightly to him, his round cheek pressed hard against the dingy white wool of the stuffed muzzle. He *loved* Teddy! He loved his Teddy! He was lost in unfathomable peace to have found him again. All the associations of tranquillity, the only tranquillity in Stephen’s life, which had accumulated about Teddy, rose in impalpable clouds about the child. What the smell of incense and the murmur of prayers are to the believer, what the first whiffs of his pipe to the dog-tired woodsman, what a green-shaded lamp over a quiet study table to the scholar, all that and more was Teddy to Stephen. His energetic, pugnacious little face grew dreamy, his eyes wide and gentle. For a moment not only had Mother forgotten about him, but he had forgotten about Mother.
 
 ===Chinese===
-他坐到地板上，把熊紧紧搂在怀里，一阵又一阵的宽慰像暖流般漫过全身，让他浑身酥软。打他记事起——如今已经三年多了——他这一辈子都是搂着他的大泰迪入睡的。那张忠厚的尖脸，世上再没有第二张这样的脸；那双友好地瞪着的黑眼睛；那亲爱的毛茸茸的身子贴在身上的熟悉触感——这一切浸透了一千种安宁的回忆，缠结着一千种昏昏欲睡的舒坦和逃开烦恼的联想。那些他被罚了、然后嚎哭着关进卧室去「哭个够」的日子，他就那么懵懵懂懂地走来走去，流着泪摸索泰迪，喊踢闹了一通、力竭了，常常就那么抱着泰迪睡倒在地板上，由着泰迪施展它那神奇的抚慰之力。斯蒂芬脑袋里这道沟槽磨得又深又正；泰迪意味着安静、歇息和平安……而在他那风雨飘摇的小小一生里——其中那么多的内容，都是同比他强大的力量苦苦搏斗——这些他能得多少就要多少。
+他坐到地板上，把熊紧紧搂在怀里，一阵又一阵的宽慰像暖流般漫过全身，让他浑身酥软。打他记事起——如今已经三年多了——他这一辈子都是搂着他的大泰迪入睡的。那张忠厚的尖脸，世上再没有第二张这样的脸；那双友好地瞪着的黑眼睛；那亲爱的毛茸茸的身子贴在身上的熟悉触感——这一切浸透了一千种安宁的回忆，缠结着一千种昏昏欲睡的舒坦和逃开烦恼的联想。那些他被罚了、然后嚎哭着关进卧室去“哭个够”的日子，他就那么懵懵懂懂地走来走去，流着泪摸索泰迪，喊踢闹了一通、力竭了，常常就那么抱着泰迪睡倒在地板上，由着泰迪施展它那神奇的抚慰之力。斯蒂芬脑袋里这道沟槽磨得又深又正；泰迪意味着安静、歇息和平安……而在他那风雨飘摇的小小一生里——其中那么多的内容，都是同比他强大的力量苦苦搏斗——这些他能得多少就要多少。
 
 小男孩坐在静谧房间的地板上，四下围着那些看得出也在歇息的静谧家具，他把失而复得的宝贝紧紧搂在怀里，圆圆的脸蛋紧紧贴着熊嘴那团灰白的绒毛。他*爱*泰迪！他爱他的泰迪！重新找到它，他沉入一种深不见底的安宁。围绕着泰迪积攒下的种种安宁的联想——那是斯蒂芬生命中唯一的安宁——化作无形的云霭，在孩子周身升起。香烛的气味和祷告的低语之于信徒，头几口烟之于累瘫了的伐木人，安静书桌上那盏绿罩台灯之于学者，泰迪之于斯蒂芬，就是这一切，且犹有过之。他那张精神抖擞、好勇斗狠的小脸变得恍惚了，眼睛睁得大大的，目光温柔。这一刻，不光妈妈把他忘了，他也把妈妈忘了。
 
@@ -298,11 +294,11 @@ Was it only four days ago that this new bitter phase of Stephen’s struggle for
 “And once I thought of it, it made me shudder. So I just put it in the tub and washed it. You see it came out all right.”
 
 ===Chinese===
-斯蒂芬这场生存斗争的惨烈新篇，难道仅仅是四天前才掀开的吗？那天妈妈带他去拜访一位太太。他们走了又走，走了又走，斯蒂芬两条小短腿在妈妈大步流星的腿旁边紧捣腾，他戴连指手套的手被她牢牢攥着、拖着她那个步子走，胳膊都快被拽脱臼了。到地方时他已经上气不接下气，心里塞满那种毛躁、火大、神经紧绷的疲惫——跟妈妈走路总能走出这一身。接着是冗长而无聊透顶的寒暄，其间斯蒂芬不得不「坐好，不许乱碰东西」，再往后，那位太太就给他们看了那副丑陋可怜、惨不忍睹的残骸——她说那是一只洗过的泰迪熊。「纳普太太，我忽然想到，那家伙两年里攒下的脏东西和细菌，保准多得没法说。莫莉（Molly）十有八九成天拖着它在地板上蹭来蹭去……」
+斯蒂芬这场生存斗争的惨烈新篇，难道仅仅是四天前才掀开的吗？那天妈妈带他去拜访一位太太。他们走了又走，走了又走，斯蒂芬两条小短腿在妈妈大步流星的腿旁边紧捣腾，他戴连指手套的手被她牢牢攥着、拖着她那个步子走，胳膊都快被拽脱臼了。到地方时他已经上气不接下气，心里塞满那种毛躁、火大、神经紧绷的疲惫——跟妈妈走路总能走出这一身。接着是冗长而无聊透顶的寒暄，其间斯蒂芬不得不“坐好，不许乱碰东西”，再往后，那位太太就给他们看了那副丑陋可怜、惨不忍睹的残骸——她说那是一只洗过的泰迪熊。“纳普太太，我忽然想到，那家伙两年里攒下的脏东西和细菌，保准多得没法说。莫莉（Molly）十有八九成天拖着它在地板上蹭来蹭去……”
 
-「是啊，就跟斯蒂芬和他的泰迪一个样。」斯蒂芬的妈妈说。
+“是啊，就跟斯蒂芬和他的泰迪一个样。”斯蒂芬的妈妈说。
 
-「我一想到这个就浑身发麻。索性就把它扔进澡盆洗了。您瞧，洗出来这不也挺好。」
+“我一想到这个就浑身发麻。索性就把它扔进澡盆洗了。您瞧，洗出来这不也挺好。”
 
 ===Original===
 She held up the dreadful remains, by one limp, lumpy arm, and both the mothers looked at it with interest and approval. Stephen’s horror had been unspeakable. If Mother did that to *his* Teddy﻿ ﻿… his Teddy who was like a part of himself.﻿ ﻿… The fierce fighting look had come into Stephen’s eyes and under the soft curves of rounded baby flesh he set his jaw.
@@ -344,7 +340,7 @@ First of all he would hide. He would hold Teddy in his arms as long as he could,
 
 可斯蒂芬不是海伦，也不是亨利，不会蔫头耷脑、缩脖发抖。他逃进了自己的避难所，那个唯一能给他剩下一丝人的尊严的避难所：凶猛的、无望的、无尽无休的抵抗：每一颗勇敢而绝望的心面对必败之势时的决心——至少也要让对方把他的平安抢得代价高昂；只要还有一丝力气就战斗下去：绝不、绝不主动投降。为了那件无价的东西，为了那个使他之所以是斯蒂芬的东西，小男孩用他仅有的武器，凶狠地守着岗。
 
-首先，他要藏起来。他要尽量长久地把泰迪搂在怀里，藏起来，任凭妈妈怎么叫唤，同时鼓起勇气，准备好承受不可避免地接踵而至的酷刑……那顿数落——妈妈管它叫『跟他说说话』——那顿从妈妈浑身上下喷薄而出的无形怒焰的拷打，它们让斯蒂芬受的罪，比最后总收场的那几下实实在在的巴掌还重，因为等巴掌落下来的时候，他自己通常已经歇斯底里得浑身僵直，不大觉得疼了。
+首先，他要藏起来。他要尽量长久地把泰迪搂在怀里，藏起来，任凭妈妈怎么叫唤，同时鼓起勇气，准备好承受不可避免地接踵而至的酷刑……那顿数落——妈妈管它叫‘跟他说说话’——那顿从妈妈浑身上下喷薄而出的无形怒焰的拷打，它们让斯蒂芬受的罪，比最后总收场的那几下实实在在的巴掌还重，因为等巴掌落下来的时候，他自己通常已经歇斯底里得浑身僵直，不大觉得疼了。
 
 ===Original===
 Under the stairs﻿ ﻿… she would not think of that for a long time. He crept in over the immaculately clean floor, drew the curtains back of him, and sat upright, cross-legged, holding Teddy to his breast with all his might, dry-eyed, scowling, a magnificent sulphurous conflagration of Promethean flames blazing in his little heart.
@@ -363,18 +359,18 @@ When Lester Knapp stepped dispiritedly out from Willing’s Emporium, he felt, a
 
 ===Chinese===
 莱斯特·纳普（Lester Knapp）无精打采地迈出威灵百货（Willing's Emporium）时，照例感到一只细嫩的、戴连指手套的小手滑进了他的一只手心，又一只滑进了另一只。
-「你好，爸爸。」海伦（Helen）说。
-「你好，爸爸。」亨利（Henry）说。
-「你们好呀，孩子们。」爸爸说着，把两只小手紧紧往上一攥，低头端详着两张仰起的小脸。
-「有什么新鲜事儿？」动身上路时他问道，原本拖沓的脚步一下子轻快起来。「海伦，老师对你那篇作文怎么说？」
+“你好，爸爸。”海伦（Helen）说。
+“你好，爸爸。”亨利（Henry）说。
+“你们好呀，孩子们。”爸爸说着，把两只小手紧紧往上一攥，低头端详着两张仰起的小脸。
+“有什么新鲜事儿？”动身上路时他问道，原本拖沓的脚步一下子轻快起来。“海伦，老师对你那篇作文怎么说？”
 
 ===Original===
 “She said it was *fine*!” said the little girl eagerly. “She read it out to the class. She said maybe they’d get me to write the play for the entertainment our class is going to give, a history play, you know, something that would bring in Indians and the early settlers and the hiding regicides and what we’ve been studying. I wanted to ask you if you thought I could start it inside one of the houses, the night of an Indian attack, everybody loading muskets and barring the shutters and things, and the old hidden regicide looking out through a crack to see where the Indians were.”
 “Oh, that would be *great*!” cried Henry admiringly, craning his neck around his father to listen. “What’s a regicide?” Henry was three grades behind Helen in school and hadn’t begun on history. His father and sister explained to him, both talking at once. And then they laughed to hear their words clashing together. They swung along rapidly, talking, laughing, interrupting each other, Henry constantly asking questions, the other two developing the imaginary scene, thrilling at the imaginary danger, loading imaginary muskets, their voices chiming out like bells in the cold evening air. Once in a while, Henry, who was small for his age, gave a little animated hop and skip to keep up with the others.
 
 ===Chinese===
-「她说写得*好极了*！」小姑娘急切地说。「她还念给全班听来着。她说，说不定会请我来写我们班要办的演出会用的剧本呢，一出历史剧，您知道的，要把印第安人、早期拓荒者、藏匿的弑君者，还有我们课上学的那些东西都编进去。我想问问您，您看能不能一开场就写一户人家的屋子里面，印第安人来袭击的那个夜晚，大家正装火枪、闩窗板什么的，那个躲藏的老弑君者从一道缝里往外张望，看印第安人都在哪儿。」
-「噢，那可*太带劲了*！」亨利赞叹地喊道，从爸爸身边探出脖子听着。「弑君者是什么呀？」亨利在学校比海伦低三个年级，还没开始上历史课。爸爸和姐姐同时开口给他讲解，随后又笑起来，因为听见彼此的话头撞在了一起。他们迈着大步走得飞快，说着，笑着，你插一句我插一句，亨利一个劲儿地问，另外两个把那想象中的场面越铺越开，为想象中的危险心头发紧，装着想象中的火枪，话音像铃铛似的在寒冷的傍晚空气里铮铮作响。亨利个子比同龄孩子小，不时得欢快地蹦一下、跳一下，才跟得上那两个人。
+“她说写得*好极了*！”小姑娘急切地说。“她还念给全班听来着。她说，说不定会请我来写我们班要办的演出会用的剧本呢，一出历史剧，您知道的，要把印第安人、早期拓荒者、藏匿的弑君者，还有我们课上学的那些东西都编进去。我想问问您，您看能不能一开场就写一户人家的屋子里面，印第安人来袭击的那个夜晚，大家正装火枪、闩窗板什么的，那个躲藏的老弑君者从一道缝里往外张望，看印第安人都在哪儿。”
+“噢，那可*太带劲了*！”亨利赞叹地喊道，从爸爸身边探出脖子听着。“弑君者是什么呀？”亨利在学校比海伦低三个年级，还没开始上历史课。爸爸和姐姐同时开口给他讲解，随后又笑起来，因为听见彼此的话头撞在了一起。他们迈着大步走得飞快，说着，笑着，你插一句我插一句，亨利一个劲儿地问，另外两个把那想象中的场面越铺越开，为想象中的危险心头发紧，装着想象中的火枪，话音像铃铛似的在寒冷的傍晚空气里铮铮作响。亨利个子比同龄孩子小，不时得欢快地蹦一下、跳一下，才跟得上那两个人。
 
 ===Original===
 In front of the delicatessen-grocery store at the corner of their street, the father suddenly drew them to a halt. “What was it Mother asked me to bring home with me?” He spoke anxiously, and anxiously the children looked up at him. Suppose he should not be able to remember it!
@@ -382,9 +378,9 @@ But he did. It was a package of oatmeal and a yeast-cake. He dragged them triump
 They entered the shop and found Aunt Mattie Farnham there, buying ginger cookies and potato salad and boiled ham. “My! I’m ashamed to have you Knapps catch me at this!” she protested with that Aunt Mattieish laugh of hers that meant that she wasn’t really ashamed, or anything but cheerfully ready to make fun of herself. “It’s not Evangeline Knapp who’d be buying delicatessen stuff for her family’s supper at six o’clock at night! We went out in the new Buick this afternoon.﻿ ﻿… Oh, Lester, she’s a dream, simply a *dream*! And we went further than we meant. You always do, you know. And of course, being me, there’s not a thing in the house to eat. I put Frank and the children to setting the table while I tore over here. Don’t you tell Evangeline on me, Lester. I tried to get her to go and take Stephen, but she wouldn’t﻿—had biscuits to make for supper and a floor to scrub or something. She *never* lets things go, as I do. She’s a perfect wonder, Evangeline is, anyhow. An example to us all, I always tell ’em. After I’ve been in your house, I declare, I’m ashamed to set foot in my own!”
 
 ===Chinese===
-走到他们那条街拐角上的熟食杂货店门前，父亲突然拉着他们站住了。「妈妈让我带什么回家来着？」他说得心里发虚，孩子们也心里发虚地抬头望着他。万一他想不起来了呢！
+走到他们那条街拐角上的熟食杂货店门前，父亲突然拉着他们站住了。“妈妈让我带什么回家来着？”他说得心里发虚，孩子们也心里发虚地抬头望着他。万一他想不起来了呢！
 可他想起来了。是一包燕麦片和一块酵母饼。他得意洋洋地把这两样东西从记忆里拽了出来。
-他们走进店里，正碰上玛蒂·法纳姆姨妈（Aunt Mattie Farnham）在买姜味饼干、土豆沙拉和煮火腿。「哎呀！让你们纳普一家人撞见我干这个，真难为情！」她抗议道，带着她那种玛蒂姨妈式的笑——那笑的意思是她其实一点儿也不难为情，只是满心乐意拿自己打趣。「伊万杰琳·纳普（Evangeline Knapp）哪会晚上六点钟还在给家里人买熟食当晚饭！我们今天下午坐新别克出去兜风了。……噢，莱斯特，那车真是个梦，纯粹是个*梦*！我们不知不觉就跑得比原定的远了。人坐上车总是这样，你知道的。结果呢，又是我这个人，家里就没一样可吃的了。我让弗兰克（Frank）和孩子们先摆桌子，自己一阵风似的赶到这儿来。你可别到伊万杰琳那儿去告我的状，莱斯特。我本来想拉她一块儿去，让她带上斯蒂芬，可她不肯——说要给晚饭烤面饼，还有什么地板要擦。她从来不像我这样撂下事儿不管。伊万杰琳真是个了不得的人物，不管怎么说都是。我老跟他们说，她是我们大家的榜样。我在你们家待过之后，说真的，都不好意思踏进自己家的门了！」
+他们走进店里，正碰上玛蒂·法纳姆姨妈（Aunt Mattie Farnham）在买姜味饼干、土豆沙拉和煮火腿。“哎呀！让你们纳普一家人撞见我干这个，真难为情！”她抗议道，带着她那种玛蒂姨妈式的笑——那笑的意思是她其实一点儿也不难为情，只是满心乐意拿自己打趣。“伊万杰琳·纳普（Evangeline Knapp）哪会晚上六点钟还在给家里人买熟食当晚饭！我们今天下午坐新别克出去兜风了。……噢，莱斯特，那车真是个梦，纯粹是个*梦*！我们不知不觉就跑得比原定的远了。人坐上车总是这样，你知道的。结果呢，又是我这个人，家里就没一样可吃的了。我让弗兰克（Frank）和孩子们先摆桌子，自己一阵风似的赶到这儿来。你可别到伊万杰琳那儿去告我的状，莱斯特。我本来想拉她一块儿去，让她带上斯蒂芬，可她不肯——说要给晚饭烤面饼，还有什么地板要擦。她从来不像我这样撂下事儿不管。伊万杰琳真是个了不得的人物，不管怎么说都是。我老跟他们说，她是我们大家的榜样。我在你们家待过之后，说真的，都不好意思踏进自己家的门了！”
 
 ===Original===
 While the grocer wrapped up her purchases she stooped her fair smiling face towards Helen to say, “My gracious, honey, how swell we do look in our new coat! Where did Momma buy that for you?”
@@ -392,9 +388,9 @@ Helen looked down at it as if to see what coat it was, as if she had forgotten t
 Aunt Mattie was lost in admiration. She turned Helen around to get the effect of the back. “Well, your mother is the *wonder*!” she cried heartily, again. “I never saw anybody to beat her for style! Give Evangeline Knapp a gunny sack and a horse-blanket and she’ll turn you out a fifty-dollar coat, I always tell ’em. Would anybody but her have dreamed of using that blue and light green together? It makes it look positively as if it came right from Fifth Avenue. I don’t dare buy me a new hat or a suit unless Evangeline says it’s all right. You can’t fool her on style! What did *you* ever do, Lester Knapp, to deserve such a wife, I’d like to know.”
 
 ===Chinese===
-店老板替她打包的当口，她把那张白皙的笑脸俯向海伦，说道：「我的天哪，小甜心，咱们穿上新外套可真神气！你妈妈在哪儿给你买的呀？」
-海伦低头看了看身上，像是要看看这是件什么外套，仿佛忘了自己穿着外套似的。然后她说：「是她做的，妈妈自己做的，用霍顿外婆（Gramma Houghton）寄来的一件旧外套改的。领子和袖口是西莉亚表姐（Cousin Celia）去年冬天那件上拆下来的。」
-玛蒂姨妈看得出了神。她把海伦转过去，好看看背影的效果。「哎呀，你妈妈真是*了不起*！」她又由衷地喊道。「论样式，我从没见过谁能胜过她！给伊万杰琳·纳普一条麻袋、一张马毯，她也能给你做出一件五十美元的外套来，我老跟他们这么说。换了别人，谁想得到把那种蓝和那种浅绿配在一起？配出来简直就像直接从第五大道买来的。我自己要买顶新帽子、买套新衣裳，得不到伊万杰琳点头，都不敢买。论样式你可糊弄不了她！我倒想知道，莱斯特·纳普，你到底是修了什么福气，配得上这样的太太。」
+店老板替她打包的当口，她把那张白皙的笑脸俯向海伦，说道：“我的天哪，小甜心，咱们穿上新外套可真神气！你妈妈在哪儿给你买的呀？”
+海伦低头看了看身上，像是要看看这是件什么外套，仿佛忘了自己穿着外套似的。然后她说：“是她做的，妈妈自己做的，用霍顿外婆（Gramma Houghton）寄来的一件旧外套改的。领子和袖口是西莉亚表姐（Cousin Celia）去年冬天那件上拆下来的。”
+玛蒂姨妈看得出了神。她把海伦转过去，好看看背影的效果。“哎呀，你妈妈真是*了不起*！”她又由衷地喊道。“论样式，我从没见过谁能胜过她！给伊万杰琳·纳普一条麻袋、一张马毯，她也能给你做出一件五十美元的外套来，我老跟他们这么说。换了别人，谁想得到把那种蓝和那种浅绿配在一起？配出来简直就像直接从第五大道买来的。我自己要买顶新帽子、买套新衣裳，得不到伊万杰琳点头，都不敢买。论样式你可糊弄不了她！我倒想知道，莱斯特·纳普，你到底是修了什么福气，配得上这样的太太。”
 
 ===Original===
 She laughed again, as Aunt Mattie always did, just for the sake of laughing, gave Henry and Helen each a cookie out of her paper bag, and took up her boughten salad and boughten boiled ham and went off, repeating, “Now, folks, don’t you go and give me away!”
@@ -402,7 +398,7 @@ The grocery store seemed very silent after she left. Mr. Knapp bought his yeast
 They turned up the walk to the house in silence, stood for some time scraping the snow and mud off their shoes on the wire mat at the foot of the steps and went on their toes up to the cocoa-fiber mat in front of the door.
 
 ===Chinese===
-她又笑起来，玛蒂姨妈一向是这样，单是为了笑而笑。她从纸袋里给亨利和海伦一人一块饼干，拿起她那买来的沙拉和买来的煮火腿走了，一面还念叨着：「记着啊，各位，可别把我捅出去！」
+她又笑起来，玛蒂姨妈一向是这样，单是为了笑而笑。她从纸袋里给亨利和海伦一人一块饼干，拿起她那买来的沙拉和买来的煮火腿走了，一面还念叨着：“记着啊，各位，可别把我捅出去！”
 她走后，杂货店里显得格外安静。纳普先生买了酵母饼和那包燕麦片，他们一声不响地走了出去。谁也没心思再说话。孩子们飞快地吃着饼干，好赶在到家之前吃完。
 他们默默地拐上通向家门的小径，在台阶脚下的铁丝垫上蹭了半天鞋上的雪和泥，再踮着脚尖走上门前的椰棕垫。
 
@@ -413,7 +409,7 @@ Lester Knapp stood silently looking at them.
 
 ===Chinese===
 等他们终于推门进来，一股热巧克力加刚出炉点心的喷香气息迎面而来。还有时钟敲六点半的声音。好，他们准时到了。准时是顶要紧的事。小斯蒂芬（Stephen）坐在楼梯最底下一级上等他们，脸蛋哭得又肿又斑斑点点，眼睛通红，嘴巴抿成一条硬硬的直线。
-「噢，糟了！我敢打赌斯蒂维（Stevie）又淘气了！」亨利怜悯地小声说。他快步走向小弟弟，想把他抛起来逗一逗。可是那孩子沉甸甸的，他这副细胳膊抱不动，只成功给了他一个大大的拥抱。海伦也抱了抱他，把自己脸颊上户外的新鲜凉意，贴在小男孩被泪水糊得发亮的热脸上。他们谁都没有出声。
+“噢，糟了！我敢打赌斯蒂维（Stevie）又淘气了！”亨利怜悯地小声说。他快步走向小弟弟，想把他抛起来逗一逗。可是那孩子沉甸甸的，他这副细胳膊抱不动，只成功给了他一个大大的拥抱。海伦也抱了抱他，把自己脸颊上户外的新鲜凉意，贴在小男孩被泪水糊得发亮的热脸上。他们谁都没有出声。
 莱斯特·纳普默默站在那里看着他们。
 
 ===Original===
@@ -423,8 +419,8 @@ Their mother came to the door, fresh in a well-ironed, clean, gingham house-dres
 
 ===Chinese===
 他们的母亲来到门口，穿一条熨得平平整整的干净格子布家常裙，一身清爽。
-「嗳，亲爱的伊薇（Evie），家里有什么新闻？」莱斯特问。这时孩子们散开来，赶紧去挂外衣。斯蒂芬从楼梯上出溜下来，朝厨房溜去了。
-「噢，没什么。」她说，用的是她那种招人喜欢的、抑扬有度的嗓音，眼睛盯着海伦。此刻她悄悄地对海伦说道，那耐心克制里透着一股层层加码的劲儿：「别那样单脚拧来拧去地脱套鞋。坐到椅子上去。不，不是那把，太高。这把。把你的课本放下。夹在胳膊底下你什么都干不了。你的手套在地上。放进口袋里，你就知道上哪儿去找——要是没潮的话。潮不潮？要是潮了，拿到厨房去，放在架子上晾干。」孩子转身要走，她又冲她背后喊了一句，叫她慌得猛一哆嗦：「别放得离炉子太近，会烤糊的。」
+“嗳，亲爱的伊薇（Evie），家里有什么新闻？”莱斯特问。这时孩子们散开来，赶紧去挂外衣。斯蒂芬从楼梯上出溜下来，朝厨房溜去了。
+“噢，没什么。”她说，用的是她那种招人喜欢的、抑扬有度的嗓音，眼睛盯着海伦。此刻她悄悄地对海伦说道，那耐心克制里透着一股层层加码的劲儿：“别那样单脚拧来拧去地脱套鞋。坐到椅子上去。不，不是那把，太高。这把。把你的课本放下。夹在胳膊底下你什么都干不了。你的手套在地上。放进口袋里，你就知道上哪儿去找——要是没潮的话。潮不潮？要是潮了，拿到厨房去，放在架子上晾干。”孩子转身要走，她又冲她背后喊了一句，叫她慌得猛一哆嗦：“别放得离炉子太近，会烤糊的。”
 
 ===Original===
 She turned to Henry now (Stephen had disappeared). He froze to immobility, looking at her out of timid shadowed eyes, as if like a squirrel, he hoped by standing very still to make himself small.﻿ ﻿…
@@ -433,7 +429,7 @@ Henry drew a long breath and started upstairs. His father stood looking after hi
 
 ===Chinese===
 这下她转向了亨利（斯蒂芬已经不见了）。他僵在原地一动不动，用怯生生的、蒙着阴影的眼睛瞟着她，仿佛像只松鼠，指望靠站得纹丝不动把自己变小。……
-看来亨利的大衣和帽子脱得还算过关，连指手套也安置得妥当，因为她把他小小的身子从头到脚扫视了一遍之后，便转过身去，回头说道：「我这就要把晚饭摆上桌。趁我盛菜的工夫，你们来得及把手洗了。」
+看来亨利的大衣和帽子脱得还算过关，连指手套也安置得妥当，因为她把他小小的身子从头到脚扫视了一遍之后，便转过身去，回头说道：“我这就要把晚饭摆上桌。趁我盛菜的工夫，你们来得及把手洗了。”
 亨利长长舒了口气，上楼去了。他父亲站在那里望着他的背影，过了一小会儿才猛然回过神来，跟了上去。
 
 ===Original===
@@ -452,8 +448,8 @@ The children tucked their clean napkins under their chins, spread them out caref
 At the mention of Aunt Mattie and the new car, a self-conscious silence dropped over the older children and their father. They looked down at their plates.
 
 ===Chinese===
-「那么说，今天没出什么特别的事？」纳普先生用轻快的口吻问，一面望向那位坐姿挺直、头发梳得一丝不乱的居家主妇。
-「还不是老样子。」纳普太太答道，伸手把亨利的盘子往他跟前推了推。「我哪儿也没去，也没人来过。斯蒂芬，别吃那么快。玛蒂来电话了，他们的新车到货了。亨利，坐直一点儿。老这么弯着，你真要驼背了。」
+“那么说，今天没出什么特别的事？”纳普先生用轻快的口吻问，一面望向那位坐姿挺直、头发梳得一丝不乱的居家主妇。
+“还不是老样子。”纳普太太答道，伸手把亨利的盘子往他跟前推了推。“我哪儿也没去，也没人来过。斯蒂芬，别吃那么快。玛蒂来电话了，他们的新车到货了。亨利，坐直一点儿。老这么弯着，你真要驼背了。”
 一提到玛蒂姨妈和新车，大孩子们和他们的父亲都心虚地沉默下来。他们低头望着自己的盘子。
 
 ===Original===
@@ -465,11 +461,11 @@ Helen tasted her potatoes, as though she had not till then thought about them. �
 There was another silence.
 
 ===Chinese===
-「海伦，你在土豆上撒盐了吗？」她母亲问。「我没敢照咱们喜欢的量放足，因为医生说亨利不该吃太咸的东西。」
-「撒了一点儿。」海伦说。
-「够吗？」她母亲将信将疑地问。「你知道土豆是很吃盐的。」
-海伦尝了尝土豆，好像直到这会儿才想起它们来。「嗯，够了。」她说。
-「让我尝尝。」她母亲说着，伸手去接盘子。尝过之后她说：「哎呀，这哪儿够，淡得很。来，把盐罐给我。」她添了盐，又尝了尝土豆，把盘子推回给海伦。海伦接着吃了起来，一小口一小口，嚼得认认真真。
+“海伦，你在土豆上撒盐了吗？”她母亲问。“我没敢照咱们喜欢的量放足，因为医生说亨利不该吃太咸的东西。”
+“撒了一点儿。”海伦说。
+“够吗？”她母亲将信将疑地问。“你知道土豆是很吃盐的。”
+海伦尝了尝土豆，好像直到这会儿才想起它们来。“嗯，够了。”她说。
+“让我尝尝。”她母亲说着，伸手去接盘子。尝过之后她说：“哎呀，这哪儿够，淡得很。来，把盐罐给我。”她添了盐，又尝了尝土豆，把盘子推回给海伦。海伦接着吃了起来，一小口一小口，嚼得认认真真。
 又是一阵沉默。
 
 ===Original===
@@ -478,9 +474,9 @@ Helen looked up quickly with a silent, amused smile. Her eyes met her father’s
 “Take smaller mouthfuls, Stephen,” said Mrs. Knapp.
 
 ===Chinese===
-纳普先生又拿了一个面饼，一面往上抹黄油一面说：「这面饼简直没治了！就凭这味道，你绝对想不到它还养人，是不是？」
+纳普先生又拿了一个面饼，一面往上抹黄油一面说：“这面饼简直没治了！就凭这味道，你绝对想不到它还养人，是不是？”
 海伦飞快地抬头，无声地露出一个忍俊不禁的笑。她的目光遇上父亲的，闪着心领神会的笑意。
-「斯蒂芬，小口吃。」纳普太太说。
+“斯蒂芬，小口吃。”纳普太太说。
 
 ===Original===
 Nobody said a word, made a comment, least of all her husband, but she went on with some heat as if in answer to an unspoken criticism. “I know I keep at the children all the time! But how can I help it? They’ve got to learn, haven’t they? It certainly is no *pleasure* to me to do it! *Some*body’s got to bring them up.”
@@ -488,9 +484,9 @@ The others quailed in silent remorse before this arraignment. Not so Stephen. He
 “Gimme some more meat,” he said heartily, pushing his plate towards his father.
 
 ===Chinese===
-谁都没吭一声，谁都没评论一句，她丈夫更是如此，可她却带着几分火气继续说下去，仿佛在回答一桩没人说出口的指责。「我知道我一天到晚数落孩子！可我有什么办法？他们总得学乖，不是吗？我这么做当然不是图*痛快*！总得*有人*来管教他们。」
+谁都没吭一声，谁都没评论一句，她丈夫更是如此，可她却带着几分火气继续说下去，仿佛在回答一桩没人说出口的指责。“我知道我一天到晚数落孩子！可我有什么办法？他们总得学乖，不是吗？我这么做当然不是图*痛快*！总得*有人*来管教他们。”
 在这番数落面前，其余的人都带着无声的悔意畏缩了。斯蒂芬可不。他对它压根儿置之不理。他母亲常恨恨地说，除非你冲他尖叫、跺脚，大人说的话他一概不理。
-「再给我点儿肉。」他兴冲冲地说，把盘子往父亲跟前推。
+“再给我点儿肉。”他兴冲冲地说，把盘子往父亲跟前推。
 
 ===Original===
 “Say, ‘Please, Father,’ ” commanded his mother.
@@ -498,8 +494,8 @@ He looked blackly at her, longingly at the steak, decided that the occasion was 
 His mother’s worn, restrained face took on a deeper shade of disheartenment, but she did not lift the cast-down glove, and the provocative accent of rebellion continued to echo in the room triumphant and unchecked. It did not seem to increase the appetite of the other children. They kept their eyes cast down and made themselves small in their chairs.
 
 ===Chinese===
-「要说『请给我，爸爸』。」他母亲命令道。
-他阴沉沉地瞪了她一眼，又眼巴巴地望着牛排，掂量出这个场合不值得打一仗，便说了声「请给我，爸爸」，用的那种腔调，他毫不费力就弄得侮辱味儿十足。
+“要说‘请给我，爸爸’。”他母亲命令道。
+他阴沉沉地瞪了她一眼，又眼巴巴地望着牛排，掂量出这个场合不值得打一仗，便说了声“请给我，爸爸”，用的那种腔调，他毫不费力就弄得侮辱味儿十足。
 他母亲那张疲惫隐忍的脸罩上了一层更深的沮丧，但她没有去捡那只掷下的手套，那挑衅的反叛腔调继续在屋里回荡，得意而无所顾忌。这似乎也没让别的孩子更有胃口。他们眼睛朝下，在椅子里把自己缩得小小的。
 
 ===Original===
@@ -509,7 +505,7 @@ The others ate lightly, sipping at their chocolate, taking tiny mouthfuls of the
 
 ===Chinese===
 这一切丝毫没有影响斯蒂芬吃饭的兴致。他吃得津津有味，像个跟风雨天地搏斗了一整天、知道明天还得接着干、必须把自己喂饱的壮实伐木工。他脸颊上那些斑斑泪痕渐渐融进了平日健康的红润里。他停下吃，就着杯子长长地、出声地灌了一大口。
-「喝牛奶的时候别出声。」他母亲说。
+“喝牛奶的时候别出声。”他母亲说。
 其他人都吃得很少，小口啜着巧克力，牛排和土豆都一小口一小口地吃。
 
 ===Original===
@@ -521,12 +517,12 @@ The others ate lightly, sipping at their chocolate, taking tiny mouthfuls of the
 “He doesn’t bother *me* with them,” said his mother, her inflection presenting the statement as a proof of her superior merit.
 
 ===Chinese===
-「海伦的课堂作文大获成功呢。」海伦的父亲说。「学校里要搞一场演剧会，还有……」
-「什么是演剧会？」亨利问。
-「噢，那是戏剧类演出的统称——喜剧呀，你知道，还有悲剧呀，还有……」
-「什么是喜剧？」亨利问。「什么是悲剧？」
-「天哪，亨利，」他父亲笑着说，「我这辈子就没见过像你这么能问的。你可要把我问死了！」
-「他这些问题*烦*不着我。」他母亲说，那语调把这话说成了她高人一等的凭据。
+“海伦的课堂作文大获成功呢。”海伦的父亲说。“学校里要搞一场演剧会，还有……”
+“什么是演剧会？”亨利问。
+“噢，那是戏剧类演出的统称——喜剧呀，你知道，还有悲剧呀，还有……”
+“什么是喜剧？”亨利问。“什么是悲剧？”
+“天哪，亨利，”他父亲笑着说，“我这辈子就没见过像你这么能问的。你可要把我问死了！”
+“他这些问题*烦*不着我。”他母亲说，那语调把这话说成了她高人一等的凭据。
 
 ===Original===
 Henry shrank a little smaller. His father hastened to explain what a tragedy was and what a comedy was. Another silence fell. Then, “Quite cold today,” said Mr. Knapp. “The boys at the office said that the thermometer.﻿ ﻿…” He had tried to stop himself the moment the word “office” was out of his mouth. But it was too late. He stuck fast at “thermometer,” for an instant and then, hurriedly as if quite aware that no one cared how he finished the sentence, he added, “stood at only ten above this morning.”
@@ -534,9 +530,9 @@ Mrs. Knapp had glanced up sharply at the word “office” and her eyes had dar
 Mr. Knapp took a long drink of his hot chocolate. “Yes, he did,” he said at last, setting down his cup and looking humbly at his wife.
 
 ===Chinese===
-亨利又缩小了些。他父亲赶紧解释什么是悲剧、什么是喜剧。又一阵沉默落下来。随后，「今天相当冷。」纳普先生说。「公司里的同事说，温度计……」「公司」二字一出口他就想刹住，可来不及了。他在「温度计」上死死卡住，僵了一瞬，随即匆匆忙忙地——仿佛很清楚没人在乎他把话说没说完——补上道：「今天早上只到零上十度。」
-「公司」两个字一出，纳普太太便霍然抬眼，随后的停顿更让她的眼神暗了下来。此刻她紧盯着丈夫，仿佛他的迟疑、他的语气向她透露了什么。「小威灵先生（Young Mr. Willing）今天没回来，是吧？」她正色问道。
-纳普先生灌了一大口热巧克力。「不，回来了。」他终于说，放下杯子，谦卑地望着妻子。
+亨利又缩小了些。他父亲赶紧解释什么是悲剧、什么是喜剧。又一阵沉默落下来。随后，“今天相当冷。”纳普先生说。“公司里的同事说，温度计……”“公司”二字一出口他就想刹住，可来不及了。他在“温度计”上死死卡住，僵了一瞬，随即匆匆忙忙地——仿佛很清楚没人在乎他把话说没说完——补上道：“今天早上只到华氏零上十度。”
+“公司”两个字一出，纳普太太便霍然抬眼，随后的停顿更让她的眼神暗了下来。此刻她紧盯着丈夫，仿佛他的迟疑、他的语气向她透露了什么。“小威灵先生（Young Mr. Willing）今天没回来，是吧？”她正色问道。
+纳普先生灌了一大口热巧克力。“不，回来了。”他终于说，放下杯子，谦卑地望着妻子。
 
 ===Original===
 “Did they announce the reorganization﻿ ﻿… the way he’s going to.﻿ ﻿…” asked Mrs. Knapp. As if she did not know the answer already!
@@ -547,12 +543,12 @@ They both already knew everything that was to be asked and answered, but there s
 “Oh,” said Mrs. Knapp.
 
 ===Chinese===
-「改组的事他们宣布了吗……他打算怎么……」纳普太太问。倒好像她不是早知道答案似的！
+“改组的事他们宣布了吗……他打算怎么……”纳普太太问。倒好像她不是早知道答案似的！
 要问的要答的，他们两人早已一清二楚，可这番对话仿佛无从逃遁，只能进行下去。
-「是的，宣布了。」纳普先生说，费力地嚼着一口牛排。
-「他们让谁管你们办公室？」纳普太太问，又侧过头加了一句：「海伦，别那样拿叉子。」
-「哈维·布朗森（Harvey Bronson）。」纳普先生说，竭力让这名字听起来跟随便哪个名字都没两样。
-「哦。」纳普太太说。
+“是的，宣布了。”纳普先生说，费力地嚼着一口牛排。
+“他们让谁管你们办公室？”纳普太太问，又侧过头加了一句：“海伦，别那样拿叉子。”
+“哈维·布朗森（Harvey Bronson）。”纳普先生说，竭力让这名字听起来跟随便哪个名字都没两样。
+“哦。”纳普太太说。
 
 ===Original===
 She made no comment on the news. She made it a point never to criticize their father before the children.
@@ -564,8 +560,6 @@ But as it happened, she did not. Other things happened.
 海伦的眼睛怯生生地斜瞟向父亲，从垂着的眼帘底下瞟过去。她多想敢给他一个深情的、宽慰的眼神，让他知道她多么爱他、多么心疼他——因为他没能得到他们全家盼了那么久的升迁，因为一个比他年轻、又偏偏对父亲格外刻薄的人被安到了他头上。她的心胀得发疼。晚饭后她要把父亲拉到角落里，默默地好好抱他一下。他会明白的。
 可是事不凑巧，她没能这样。别的事情发生了。
 
----
-
 ===Original===
 There was almost total silence during the rest of the meal. Mrs. Knapp did not eat another mouthful of food after her husband’s news. The others made a pretense of cutting up food and swallowing it. Helen and Henry cleared off the table and brought in the dessert.
 “Be careful about holding the meat-platter straight, Henry,” cautioned his mother. “I scrubbed on those last grease spots till nearly five o’clock this afternoon. It makes it very hard for Mother when you and Helen are careless.” Her voice was carefully restrained.
@@ -574,9 +568,9 @@ There was almost total silence during the rest of the meal. Mrs. Knapp did not 
 
 ===Chinese===
 这顿饭余下的时间里几乎是彻底的沉默。丈夫的消息传来之后，纳普太太再没吃一口东西。其余的人则装模作样地切着食物往下咽。海伦和亨利收拾了桌子，端上甜点。
-「端肉盘的时候要端平，亨利。」他母亲告诫道。「那几块油渍我擦了一下午，快五点才擦掉。你和海伦这样粗心大意，妈妈就太辛苦了。」她的嗓音是小心翼翼克制着的。
-「你的湿疹今晚怎么样，伊娃（Eva）？」她丈夫问。
-「噢，还是老样子。」她说。她把金黄的糖水蜜桃一份份盛出去，把自家烤的蛋糕递了一圈，自己却一样没拿。坐了一会儿，她推开椅子说：「我今晚不想吃甜的了。我去把洗碗的活儿起个头。你们吃完了就出来帮忙。」
+“端肉盘的时候要端平，亨利。”他母亲告诫道。“那几块油渍我擦了一下午，快五点才擦掉。你和海伦这样粗心大意，妈妈就太辛苦了。”她的嗓音是小心翼翼克制着的。
+“你的湿疹今晚怎么样，伊娃（Eva）？”她丈夫问。
+“噢，还是老样子。”她说。她把金黄的糖水蜜桃一份份盛出去，把自家烤的蛋糕递了一圈，自己却一样没拿。坐了一会儿，她推开椅子说：“我今晚不想吃甜的了。我去把洗碗的活儿起个头。你们吃完了就出来帮忙。”
 
 ===Original===
 Her husband looked up at her, his face pale and shadowed. He tried to catch her eyes. But she averted them, and without a glance at him walked steadily out into the kitchen.
@@ -594,9 +588,7 @@ They rushed out into the kitchen. Mrs. Knapp stood in the middle of the kitchen
 
 ===Chinese===
 接着，犹如一声炸雷震得他们透骨发麻，骤然爆发出一阵撕心裂肺的抽噎、哽咽的痛哭，一场歇斯底里崩溃的骇人声响。
-他们冲进厨房。纳普太太站在厨房地板中央，双手捂着脸，想拦也拦不住顺着指缝倾泻而下的泪水，拦不住撼动她高大国壮身躯的呜咽。从她脚边到饭厅门口，一路新添了一串油点子。亨利端肉盘的时候又把盘子弄歪了。
-
----
+他们冲进厨房。纳普太太站在厨房地板中央，双手捂着脸，想拦也拦不住顺着指缝倾泻而下的泪水，拦不住撼动她高大健壮的身躯的呜咽。从她脚边到饭厅门口，一路新添了一串油点子。亨利端肉盘的时候又把盘子弄歪了。
 
 ===Original===
 She heard them come in; she gave a muffled inarticulate cry, half pronounced words they could not understand, and, rushing past them, still shaking with sobs, she ran upstairs to her room. They heard the door shut, the click of the latch loud and distinct in the silent house.
@@ -605,7 +597,7 @@ His father thought sometimes that Stephen was like the traditional changeling, h
 
 ===Chinese===
 她听见他们进来了；她发出一声闷在喉咙里、含混不清的喊叫，几个半截的词，他们听不懂。然后她从他们身边冲过去，身子还抽泣得直颤，跑上楼进了自己的房间。他们听见门关上了，门闩的咔哒声在寂静的房子里又响又清楚。
-「我还想再要一份蜜桃。」斯蒂芬嘴馋地说，当场抓住了母亲不在的机会。「我*就喜欢*蜜桃。」
+“我还想再要一份蜜桃。”斯蒂芬嘴馋地说，当场抓住了母亲不在的机会。“我*就喜欢*蜜桃。”
 他父亲有时觉得，斯蒂芬活像传说里被精灵偷换下的妖童，又硬又冷，不通人情。
 
 ===Original===
@@ -614,7 +606,7 @@ They followed and found him vomiting, leaning over the bowl, his legs bending an
 Henry vomited apologetically, as it were, trying feebly not to spatter any of the ill-smelling liquid on the bathroom wall or floor. In an instant’s pause between spasms he rolled his eyes appealingly at Helen, who sprang to his side.
 
 ===Chinese===
-亨利的脸煞白了。他呆呆地站着，望望父亲，又望望姐姐，嘴唇半张着。他由白转成黄绿色，一阵哆嗦掠过全身。他急促地、含混地、字句不清地低声咕哝（可他们听懂了，因为这些征兆他们见过许多回），他手死死捂住嘴、双肩佝偻，喃喃着「……怕、怕要吐了」，跑上楼进了浴室。
+亨利的脸煞白了。他呆呆地站着，望望父亲，又望望姐姐，嘴唇半张着。他由白转成黄绿色，一阵哆嗦掠过全身。他急促地、含混地、字句不清地低声咕哝（可他们听懂了，因为这些征兆他们见过许多回），他手死死捂住嘴、双肩佝偻，喃喃着“……怕、怕要吐了”，跑上楼进了浴室。
 他们跟上去，发现他正伏在马桶边上吐，两条腿在身子底下打着弯、直发抖。他父亲用一条胳膊搂住那瘦小的身子，另一只手笨拙地扶住他的头。海伦站在一旁，干着急地心疼着。亨利犯起这种恶心病来，看上去病得*吓人*！
 亨利吐的时候倒像满怀歉意，有气无力地留神着，不让那些难闻的液体溅到浴室的墙上或地上。在一阵痉挛的短暂间歇里，他把眼睛朝海伦转过去，满眼恳求，海伦立刻奔到了他身边。
 
@@ -624,8 +616,8 @@ Helen darted away. Her father called her back. “What is it? What did Henry say
 Her father nodded his instant understanding. The little girl flew to the corner closet where the cleaning cloths were hung and disappeared down the stairs.
 
 ===Chinese===
-「……我怕楼梯上弄、弄了点儿。」他口齿含混地说，话头又被一阵揪心的干呕截断了。
-海伦一闪身跑了出去。她父亲把她叫回来。「怎么了？亨利说什么了？」他焦急地问。「等他这阵过去，我就去给他拿药。我看你够不着，药在最高的那层架子上。」海伦踮起脚尖，凑到父亲耳边悄声说：「他说他怕吐到楼梯上了，我去把它擦掉。」
+“……我怕楼梯上弄、弄了点儿。”他口齿含混地说，话头又被一阵揪心的干呕截断了。
+海伦一闪身跑了出去。她父亲把她叫回来。“怎么了？亨利说什么了？”他焦急地问。“等他这阵过去，我就去给他拿药。我看你够不着，药在最高的那层架子上。”海伦踮起脚尖，凑到父亲耳边悄声说：“他说他怕吐到楼梯上了，我去把它擦掉。”
 她父亲立刻点头，表示全都明白了。小姑娘飞奔到挂抹布的墙角贮物柜前，人影一晃便下楼去了。
 
 ===Original===
@@ -635,8 +627,8 @@ Mr. Knapp stepped back, self-effacingly, and with relief. She picked the child 
 
 ===Chinese===
 卧室的门开了，纳普太太走了出来。她的眼睛还红着，脸色非常苍白；但她的神情已是坚强而慈爱的关切。她径直走进浴室，亨利正半昏半醒地站在那儿，身子左右摇晃。
-「噢，可怜的亨利！」她说。「来，我来照顾他。」
-纳普先生知趣地退到一旁，暗自松了口气。她用有力的双臂把孩子整个人抱起来，抱进卧室放在床上。转眼间她已麻利地端出一只脸盆，一只手随时端着待命。「给我拿块湿毛巾来，要*凉*的。」她对丈夫说，「再倒杯水。」东西送到后，她把亨利的嘴唇擦干净，亨利如释重负地叹了口气，合上了嘴；她把杯子举到他唇边：「用这个漱漱口，宝贝，漱完就舒服些。」下一阵痉挛上来时，她稳稳托住他的额头，过后把他的头放回枕头上；又在一块干净手帕上洒了点儿古龙水，替他擦去脸上的冷汗。
+“噢，可怜的亨利！”她说。“来，我来照顾他。”
+纳普先生知趣地退到一旁，暗自松了口气。她用有力的双臂把孩子整个人抱起来，抱进卧室放在床上。转眼间她已麻利地端出一只脸盆，一只手随时端着待命。“给我拿块湿毛巾来，要*凉*的。”她对丈夫说，“再倒杯水。”东西送到后，她把亨利的嘴唇擦干净，亨利如释重负地叹了口气，合上了嘴；她把杯子举到他唇边：“用这个漱漱口，宝贝，漱完就舒服些。”下一阵痉挛上来时，她稳稳托住他的额头，过后把他的头放回枕头上；又在一块干净手帕上洒了点儿古龙水，替他擦去脸上的冷汗。
 
 ===Original===
 To lie down had relieved the strain on Henry. The eau-de-cologne had partly revived him. He began to look less ghastly; he began to feel less that this time he was really going to die. He drew strength consciously from his mother’s calm self-possession. Nobody could take care of you like Mother when there was something the matter with you, he thought.
@@ -645,8 +637,8 @@ A pause. Then, “What can those dark brown crumby lumps be?” she asked aloud.
 
 ===Chinese===
 躺下来缓解了亨利身上的紧张。古龙水让他缓过来一半。他的脸色开始不那么惨白了；他开始不那么觉得这回自己真的要死了。他有意识地从母亲沉着的镇定里汲取力量。身上出了毛病的时候，谁也照顾不到妈妈那个份上，他想。
-妈妈这时转身去查看盆里的东西。「这回到底是什么又吃坏了亨利？我这顿晚饭是特意为他安排的，全是他平常消化得好好的东西。」
-顿了顿，她又出声问道：「这些深褐色的碎渣小团块能是什么呢？我们晚饭没吃过这样的东西。」
+妈妈这时转身去查看盆里的东西。“这回到底是什么又吃坏了亨利？我这顿晚饭是特意为他安排的，全是他平常消化得好好的东西。”
+顿了顿，她又出声问道：“这些深褐色的碎渣小团块能是什么呢？我们晚饭没吃过这样的东西。”
 
 ===Original===
 Henry rolled his eyes at his father, and then closed them, weakly, helplessly.
@@ -655,8 +647,8 @@ His father said from the door, briefly, “We met Mattie when we were at Werthei
 
 ===Chinese===
 亨利把眼睛朝父亲那边转了转，然后虚弱地、无能为力地闭上了。
-他父亲在门口简短地说：「我们在沃特海默商店（Wertheimer's）碰见了玛蒂，她给每个孩子一块饼干。」
-「*店里买的*饼干？」亨利的母亲问，那口气与其说是问句，不如说是一声惊叹。
+他父亲在门口简短地说：“我们在沃特海默商店（Wertheimer's）碰见了玛蒂，她给每个孩子一块饼干。”
+“*店里买的*饼干？”亨利的母亲问，那口气与其说是问句，不如说是一声惊叹。
 
 ===Original===
 “The regular ginger cookie﻿ ﻿… a small one,” said her husband.
@@ -664,8 +656,8 @@ His father said from the door, briefly, “We met Mattie when we were at Werthei
 Behind Mr. Knapp in the obscurity of the hall, Helen slipped shadow-like, silently as a little mouse, back towards the closet where the cleaning cloths were kept. Her father hoped she had remembered to rinse the cloth well.
 
 ===Chinese===
-「就是普通的那种姜味饼干……小块的。」她丈夫说。
-「哦。」纳普太太说。
+“就是普通的那种姜味饼干……小块的。”她丈夫说。
+“哦。”纳普太太说。
 纳普先生身后，门厅的昏暗里，海伦像影子似的、像小老鼠似的悄没声儿溜过去，朝放抹布的贮物柜溜了回去。她父亲希望她没忘记把抹布好好冲干净。
 
 ===Original===
@@ -674,7 +666,7 @@ Her tone was reasonable. Her logic was unanswerable. Henry shrank to even smalle
 She did not say a word to his father about having allowed Henry to eat the cookie. She never criticized their father before the children.
 
 ===Chinese===
-纳普太太在亨利身边坐下。她把手放在他额头上，说：「妈妈并不*想*一天到晚训你，亨利，可你得想法子记住，别在外面乱吃东西。你知道自己肠胃娇气，你也知道妈妈费多大的心，专门在家给你备下正合适的东西。我要是这样——撇下自己想干的一切待在家里给你做饭——那你也总该能记住不吃别的东西了，你说是不是？」
+纳普太太在亨利身边坐下。她把手放在他额头上，说：“妈妈并不*想*一天到晚训你，亨利，可你得想法子记住，别在外面乱吃东西。你知道自己肠胃娇气，你也知道妈妈费多大的心，专门在家给你备下正合适的东西。我要是这样——撇下自己想干的一切待在家里给你做饭——那你也总该能记住不吃别的东西了，你说是不是？”
 她的语气合情合理。她的逻辑无可辩驳。亨利无助地躺在床上，缩成了更小的一团。
 关于让亨利吃饼干的事，她对父亲一字未提。她从不在孩子面前批评他们的父亲。
 
@@ -684,9 +676,9 @@ When she went down to the kitchen she found that Helen and her father had tried 
 She looked sharply at what Helen was doing and plunged towards her with a gesture of impatience. “Mercy, Helen, don’t be so back*handed*!” she cried, snatching a dripping cloth from the child’s hands. “I’ve told you a thousand times you can’t wring the water out of anything if you hold it like *that*!” She wrung the cloths one after another, her practised fingers flying like those of a prestidigitator. “Like *that*!” she said reprovingly to Helen, shaking them out and hanging them up to dry.
 
 ===Chinese===
-这时她站起来，给亨利盖上一条轻薄暖和的毯子。「你看你能不能把斯蒂芬弄上床，莱斯特？」她回头问道。他走后，她坐着，把亨利那只冰凉的小蛙掌攥在自己温暖的双手里，直到他的血脉回暖，然后帮他脱了衣服，安顿他睡下。
+这时她站起来，给亨利盖上一条轻薄暖和的毯子。“你看你能不能把斯蒂芬弄上床，莱斯特？”她回头问道。他走后，她坐着，把亨利那只冰凉的小蛙掌攥在自己温暖的双手里，直到他的血脉回暖，然后帮他脱了衣服，安顿他睡下。
 她下楼到厨房时，发现海伦和她父亲已经在试着把晚间的活计收尾了。碗碟洗净归了位。海伦在涮擦碗布，莱斯特在扫地。时钟指着八点三刻。
-她锐利地扫了一眼海伦手上的活计，带着一脸不耐烦朝她扑过去。「老天爷，海伦，别那么*笨手笨脚*的！」她喊道，从孩子手里夺过一块滴着水的布。「我跟你说过一千遍了，照*那样*攥着，你休想把水拧出来！」她把一块块布挨个拧干，练熟的手指像变戏法的一样上下翻飞。「要*这样*！」她告诫海伦道，一面把抖开的布挂起来晾干。
+她锐利地扫了一眼海伦手上的活计，带着一脸不耐烦朝她扑过去。“老天爷，海伦，别那么*笨手笨脚*的！”她喊道，从孩子手里夺过一块滴着水的布。“我跟你说过一千遍了，照*那样*攥着，你休想把水拧出来！”她把一块块布挨个拧干，练熟的手指像变戏法的一样上下翻飞。“要*这样*！”她告诫海伦道，一面把抖开的布挂起来晾干。
 
 ===Original===
 Seeing in Helen’s face no sign of any increase of intelligence about wringing out dishcloths, but only her usual cowed fear of further criticism, she said in a tone of complete discouragement:
@@ -695,8 +687,8 @@ To her husband she said, taking the broom out of his hand and looking critically
 
 ===Chinese===
 看到海伦脸上并没有显出对拧布之道增长半点儿领悟的样子，只有她那种怕再挨数落的畏怯，她用一种彻底灰心的声调说：
-「唉，算了，别管了！你最好现在就去睡。等你脱好衣服，我就上去给你胸口擦松节油猪油。」孩子放轻脚步走出厨房时，她朝她背后扔过去一句，像扔过去一枚手榴弹：「别忘了刷牙！」
-对她丈夫，她从他手里接过扫帚，挑剔地回头扫了一眼他扫过的地板，说道：「别等我，莱斯特。上床之前我还得换胳膊上的药。」
+“唉，算了，别管了！你最好现在就去睡。等你脱好衣服，我就上去给你胸口擦松节油猪油。”孩子放轻脚步走出厨房时，她朝她背后扔过去一句，像扔过去一枚手榴弹：“别忘了刷牙！”
+对她丈夫，她从他手里接过扫帚，挑剔地回头扫了一眼他扫过的地板，说道：“别等我，莱斯特。上床之前我还得换胳膊上的药。”
 
 ===Original===
 “Can’t I help you with that, dear?” asked her husband.
@@ -704,9 +696,9 @@ To her husband she said, taking the broom out of his hand and looking critically
 As he went out she was reflecting with a satisfaction that burned like fire that she was not as other women who “took it out” on their families when things went wrong. She never made scenes, not even when she was almost frenzied with irritations. She never lost her self-control﻿—except of course once in a while with Stephen, and then never for more than an instant or two. Until the terrifying but really unavoidable breakdown of this evening, no one had ever seen her weep, heavy and poisonous as were the bitter tears she so frequently held back. She never forgot to say “thank you” and “please.” Her heart swelled with an angry sense of how far beyond criticism she was. Come what might she would do her duty to the uttermost.
 
 ===Chinese===
-「这事我不能搭把手吗，亲爱的？」她丈夫问。
-「不用，谢谢。」她说。「我一个人应付得来。」
-他走出去后，她心里正翻腾着一种如火般灼烧的满足：她可不像别的女人，事情一不顺就「拿家里人撒气」。她从不闹脾气，哪怕被烦得几乎发狂。她从不失掉自制——当然啦，偶尔对斯蒂芬除外，而且从不超过一两秒钟。直到今晚这场吓人的、实则实在无法避免的崩溃之前，从来没人见她哭过，尽管她经常强忍回去的那些眼泪又苦又毒。她从不忘说「谢谢」和「请」。她心里涨满了一股怒冲冲的自许：自己是何等地无可指摘。不管出什么事，她都要把本分尽到底。
+“这事我不能搭把手吗，亲爱的？”她丈夫问。
+“不用，谢谢。”她说。“我一个人应付得来。”
+他走出去后，她心里正翻腾着一种如火般灼烧的满足：她可不像别的女人，事情一不顺就“拿家里人撒气”。她从不闹脾气，哪怕被烦得几乎发狂。她从不失掉自制——当然啦，偶尔对斯蒂芬除外，而且从不超过一两秒钟。直到今晚这场吓人的、实则实在无法避免的崩溃之前，从来没人见她哭过，尽管她经常强忍回去的那些眼泪又苦又毒。她从不忘说“谢谢”和“请”。她心里涨满了一股怒冲冲的自许：自己是何等地无可指摘。不管出什么事，她都要把本分尽到底。
 
 ===Original===
 She went up to Helen’s room, silently did the necessary things for her cold and kissed her good night, saying, “*Do* try to make your bed a little better, dear. There was a great fold across it today from one corner to the other.”
@@ -714,7 +706,7 @@ Then she went downstairs and stepped about the house, picking up odd things and 
 She had a moment of complete relaxation and satisfaction as she dropped into a chair to feast her eyes on the sofa. What a success it was! Could anybody recognize it for the old wreck which had stood out in front of the junk-shop on River Street all winter! She had seen its lines through its ruin, had guessed at the fine wood under the many coats of dishonoring paint. Every inch of it had been recreated by her hand and brain and purpose.
 
 ===Chinese===
-她上楼到海伦房里，默默做了治感冒该做的事，吻过她道了晚安，说：「亲爱的，*千万*要把床铺得像样点儿。今天那上面横着一道大折子，从这头一直跨到那头。」
+她上楼到海伦房里，默默做了治感冒该做的事，吻过她道了晚安，说：“亲爱的，*千万*要把床铺得像样点儿。今天那上面横着一道大折子，从这头一直跨到那头。”
 然后她下了楼，在屋子里各处转，把零星物件捡起来放回原位：这是她惯常的晚间功课。她把亨利撂在门厅衣帽架脚下的围巾挂起来时，目光落在了海伦的外套上。她带着又骄傲又气恼的复杂心情打量它。她认识的女人里，没有一个能拿那些没救的旧料子拼拼接接、翻改裁合，做出这么一件有款有样的小衣裳。她一向对自己说，无论他们多穷，她死也不会让自己的小姑娘因为缺一身像样的衣服而抬不起头。可是……海伦这孩子多怪啊！她穿上那件外套的样子，就像穿的是件顶普通的外套，仿佛并不明白母亲为置办它下了多少苦功。可是孩子们*就是*不明白你为他们做的牺牲。
 她一屁股坐进椅子里，带着全然的放松和满足，饱看那沙发。这沙发多成功啊！谁能认出它就是河街（River Street）旧货店门前露天摆了一冬天的那件破烂货！她透过它的残破看出了它的线条，猜到了层层辱没它的油漆底下是好木料。它的每一寸，都是她的手、她的头脑和她的意志重新造出来的。
 
@@ -735,7 +727,7 @@ She was very tired and found she had relaxed wearily into her chair. But she got
 
 ===Chinese===
 她喜欢跟玛蒂一块儿去买东西——跟安德森老太太（old Mrs. Anderson），跟妇女公会里那些常来向她讨主意的太太们。帮她们挑中合适的东西，是一种真正的乐趣。可是——她柔和下来的脸绷紧了、板住了——想带斯蒂芬进商店的时候，他有多气人啊。他一累了、不耐烦了，她跟他闹过多少丢人现眼的场面。
-她身后的钟敲了九点半，她重新听出它的滴答声，那执拗的低语：「*这么多事要做！这么多事要做！这么多事要做！*」
+她身后的钟敲了九点半，她重新听出它的滴答声，那执拗的低语：“*这么多事要做！这么多事要做！这么多事要做！*”
 她累极了，发觉自己已经倦怠地陷进了椅子里。可她一跃而起，动作干脆利落、劲头十足，像个从自己场角里走出来的拳击手。她顶讨厌那些行动萎靡、拖着身子蹭来蹭去的人。
 
 ===Original===
@@ -746,7 +738,7 @@ She spread a salve on it with practised fingers, wound a fresh bandage about her
 ===Chinese===
 她走进厨房，把燕麦片放进无火焖烧锅，然后一面心不在焉地擦着锃亮炉子上的镀镍毛巾杆，一面等着，直到听见莱斯特走出浴室。
 然后她快步上楼，反锁上浴室的门，开始解开缠在上臂上的绷带。绷带终于解下来，她查看了胳膊上那块破皮的创面。有的地方结了痂，脓疱里渗着黄白色的浓脓。它在扩散。更糟了。它永远不会好转了。它跟其余的一切一个样。
-她用练熟的手指给它抹上药膏，往胳膊上缠了副新绷带，扎紧，然后一遍又一遍地洗手，用一把硬毛刷毫不留情地刷，刷得露了红肉。每当看见自己皮肤上那些频繁发作的湿疹，她总觉得自己脏到了骨髓。除非有人问起她的健康，她从不提它们。她为它们的可憎感到丢脸，尽管除了她和医生，谁也没见过。她常在心里管它叫「最后一根稻草」。
+她用练熟的手指给它抹上药膏，往胳膊上缠了副新绷带，扎紧，然后一遍又一遍地洗手，用一把硬毛刷毫不留情地刷，刷得露了红肉。每当看见自己皮肤上那些频繁发作的湿疹，她总觉得自己脏到了骨髓。除非有人问起她的健康，她从不提它们。她为它们的可憎感到丢脸，尽管除了她和医生，谁也没见过。她常在心里管它叫“最后一根稻草”。
 
 ===Original===
 Her nightgown hung on the bathroom door. They usually dressed and undressed here not to disturb Stephen who still slept in their bedroom, because there was no other corner in the little house for him. And now they would *never* be able to move to a larger house where they could live decently and have a room apiece, to a better part of town where the children would have decent playmates. *Never* anything but this.﻿ ﻿…
@@ -755,7 +747,7 @@ She began to think of the frightening moment in the kitchen that evening, when f
 
 ===Chinese===
 她的睡衣挂在浴室门上。他们夫妇通常在这儿更衣脱衣，免得吵醒斯蒂芬——他还睡在他们的卧室里，因为这幢小房子里没有别的角落安顿他。而现在，他们*永远*也搬不进一幢大点儿的房子了——一幢能让他们体体面面过日子、一人一间房的房子，搬不进城里好些的地段、让孩子们有体面玩伴的地段了。除了眼前这个，*永远*什么也不会有。……
-她开始飞快地脱衣洗漱。梳那一头深色头发的时候，她又注意到它掉得多么快。梳子上缠满了长头发。她把头发摘下来，卷成一卷儿。她想，该把梳落的头发攒下来做条假发辫，备着那个躲不掉的时候——头发稀得盘不起来了。她当年有过那么*美*的一头头发！那是她容貌上唯一的过人之处，还有就是她的「派头」。可它们又给过她什么好处呢！
+她开始飞快地脱衣洗漱。梳那一头深色头发的时候，她又注意到它掉得多么快。梳子上缠满了长头发。她把头发摘下来，卷成一卷儿。她想，该把梳落的头发攒下来做条假发辫，备着那个躲不掉的时候——头发稀得盘不起来了。她当年有过那么*美*的一头头发！那是她容貌上唯一的过人之处，还有就是她的“派头”。可它们又给过她什么好处呢！
 她开始回想今晚厨房里那个骇人的时刻——那一刻，她丢掉了苦苦守卫的自制，紧绷的意志之缆在重压下崩断了。有那么狂乱的一瞬，她整个内心都在喧嚷着要死，要死，要把那副她扛不动的沉重、沉重的担子放下。她的生活是什么？一圈可憎的家务，无论她怎么赶，永远做不完。她是多么*厌恶*家务！看见一盆没洗的碗碟，就让她想放声尖叫。除此之外她还有什么？孤独；没完没了的单调；一片空白、灰蒙蒙的日子，一天连着一天，全是苦役。为孩子们的马虎、健忘、孩子气，摩擦不断，永无宁日！她多么讨厌孩子气！可她还得想法子耐心忍受，或者至少装出耐心。有时候，在这样漆黑的时刻，她仿佛觉得自己的这几个孩子多*古怪*，不像别人家的那样好懂好管、结实正常。海伦……海伦这个人身上简直*空空如也*！带着被动总能在她心里激起的那股恼怒，海伦的母亲想起今晚她指点海伦把一个简单的动作做得利索些时，海伦脸上那副呆滞茫然的表情。有时候简直好像海伦整个人*缺着魂儿*似的！还有亨利，那个质疑别人每句话的神经质习惯，还有那让他干出种种蠢事的迷迷糊糊。……
 
 ===Original===
@@ -764,7 +756,7 @@ And Stephen.﻿ ﻿…
 It frightened her to think of Stephen. What could you do for a child who *wanted* to be bad, and told you so in a loud scream? How could you manage a child whom no arguments touched, who went off like a dynamite bomb over everything and nothing; who was capable of doing as he did this afternoon, rushing right at his own mother in a passion, trying to bite and scratch and tear her flesh like a little wild beast?
 
 ===Chinese===
-一个母亲的一生中有这样一些时刻，关于它们从来没人警告过你，人人都用骗人的沉默避而不谈——那些精美的书籍如此，那些对母性之神圣有说不完的话的演说家们也如此。他们从不告诉你，有些时刻你会有一种干涸的清明，无可奈何地看清你的孩子永远够不上你的标准，永远不会真正跟你亲近，因为他们不是你这一类人，因为他们不是*你的*孩子，只是你对其负有责任的另外一些人。这让你觉得多么孤单啊！
+一阵深沉的沮丧袭上她的心头。一个母亲的一生中有这样一些时刻，关于它们从来没人警告过你，人人都用骗人的沉默避而不谈——那些精美的书籍如此，那些对母性之神圣有说不完的话的演说家们也如此。他们从不告诉你，有些时刻你会有一种干涸的清明，无可奈何地看清你的孩子永远够不上你的标准，永远不会真正跟你亲近，因为他们不是你这一类人，因为他们不是*你的*孩子，只是你对其负有责任的另外一些人。这让你觉得多么孤单啊！
 还有斯蒂芬。……
 一想到斯蒂芬她就害怕。对一个*存心*淘气、还要扯着嗓子宣告出来的孩子，你能怎么办？一个任何道理都打动不了、芝麻小事和无缘无故都能像炸药包一样炸起来的孩子，你怎么管教？一个能干出他今天下午那种事的孩子——一股怒火直朝亲妈冲过去，又咬又抓，要撕她的肉，活像一头小野兽？
 
@@ -785,7 +777,7 @@ The right spring had been touched. Her children! She must live for her children.
 
 ===Chinese===
 好吧，她永远不发牢骚。她看不起抱怨丈夫的妻子们。她从没说过莱斯特一个字的坏话，今后也永远不会。就连今晚，在饭桌上，被那一记打击——那记致命的打击，宣布得那样随口、那样无动于衷——击倒之后，她也没吐出一个字的责怪。一个字也没有！
-可是苦啊！苦啊！她这辈子不该只配擦地板。镜子里她那张深色的脸直望着她，目光如焚。她的样子就像斯蒂芬挨打时的样子。她看上去凶恶。她觉得自己凶恶。可她并不想凶恶。她想做一个善良的基督徒女人。她想尽她的本分。她开始热切地祈祷：「上帝啊，帮我背负我的重担！上帝啊，赐我力量尽本分！上帝啊，把我心里那狂野的、有罪的怒火拿走，赐我耐心去做我必须做的事！上帝啊，帮助我做一个好母亲！」
+可是苦啊！苦啊！她这辈子不该只配擦地板。镜子里她那张深色的脸直望着她，目光如焚。她的样子就像斯蒂芬挨打时的样子。她看上去凶恶。她觉得自己凶恶。可她并不想凶恶。她想做一个善良的基督徒女人。她想尽她的本分。她开始热切地祈祷：“上帝啊，帮我背负我的重担！上帝啊，赐我力量尽本分！上帝啊，把我心里那狂野的、有罪的怒火拿走，赐我耐心去做我必须做的事！上帝啊，帮助我做一个好母亲！”
 那根正确的发条被触动了。她的孩子们！她必须为孩子们活着。而且她爱他们，她确实是为他们活着的！那些转瞬即过的恼怒时刻算得了什么！比起她对他们的那股激情——每当他们生病、每当她感到他们多么需要她时，就像一阵大风那样撼动她的激情——什么也不是！他们也的确需要她！海伦，娇嫩的肺、不切实际、没着没落——没有母亲照顾，她可怎么办？还有斯蒂芬——一想到斯蒂芬闹起来时别的女人会发起怎样的火，她就打哆嗦。只有亲妈才靠得住，才扛得住他的狂怒在照管他的人心里激起的白热怒火。还有亨利，可怜的小宝贝亨利！还有谁肯天天不嫌其烦，专门给他备合适的饭食？瞧瞧今晚光一块饼干就把他弄成了什么样！哎呀，这孩子要是交给玛蒂·法纳姆照管，凭她和她那些熟食店的吃食。……
 
 ===Original===
@@ -858,7 +850,7 @@ Mrs. Merritt now said, lowering her voice, “You know she has a chronic skin t
 “Oh, Doctor doesn’t mean it is anything she could help. He often says that just because you’ve called a thing nervous is no reason for thinking it’s not serious. It’s as real to *them*, he says, as a broken leg.”
 
 ===Chinese===
-“医生什么法子都试过了。忌口。电疗。爱克斯光。药店里各式各样的药膏。哦，不，”她急忙解释，回答屋里某处没说出口的心思，“哦，*不*，可不是那种*见不得人*的毛病！她丈夫这人*挺不错*，就这一点而言。医生觉得，兴许是神经性的，兴许是因为……”
+“医生什么法子都试过了。忌口。电疗。X光。药店里各式各样的药膏。哦，不，”她急忙解释，回答屋里某处没说出口的心思，“哦，*不*，可不是那种*见不得人*的毛病！她丈夫这人*挺不错*，就这一点而言。医生觉得，兴许是神经性的，兴许是因为……”
 
 “神经性的！”玛蒂·法纳姆太太叫起来。“嗐，那是货真价实的皮疹，还流脓流水的。斯蒂芬还是个吃奶的小娃娃那阵子，有一回她背上烂了一块，还是我帮着给她敷的药。神经性的！”
 
@@ -916,8 +908,6 @@ Yes, she was very happy the afternoons when the Guild met.
 
 是啊，公会聚会的那些下午，她总是很快活的。
 
----
-
 ===Original===
 Mr. Prouty usually brought his rosy-gilled face and round collar into the Guild Room before the group broke up and chatted with the ladies over the cup of tea which ended their meetings. He had something on his mind today﻿—that was evident to every one of those married women the instant he stepped into the room. But he did not bring it out at once, making pleasant conversation with the preoccupied dexterity of an elderly clergyman. As he talked, he looked often at Mrs. Knapp’s dark intense face, bent over her work. She never stopped for tea. And when he said in his well-known, colloquial, facetious way, “Ladies, I’ve got a big job for you. Take a brace. I’m going to shoot!” it was towards Mrs. Knapp that he spoke.
 
@@ -948,7 +938,7 @@ The feeble, amateur, fumbling plans which they were beginning to formulate fell 
 
 “只有大城市的教区才敢有这份想头……”
 
-“咱们*真*去想，就办得到！”她说，那口气先把众人震慑住了。她目光灼灼地环视着大家。她就像闯进家禽院里的一只猎隼。“一名访视护士的花费——就算一年一千块吧。”
+“咱们只要*肯试*，就办得到！”她说，那口气先把众人震慑住了。她目光灼灼地环视着大家。她就像闯进家禽院里的一只猎隼。“一名访视护士的花费——就算一年一千块吧。”
 
 ===Original===
 “Oh, more than that!” cried Mr. Prouty.
@@ -1042,11 +1032,11 @@ As he woke up, Lester Knapp heard the words in the air as he so often heard poet
 > “… and awake wearier!”
 
 ===Chinese===
-> 「睡梦里昏沉晕去、醒来却更疲惫的人。」
+> “睡梦里昏沉晕去、醒来却更疲惫的人。”
 
 醒来的一刻，莱斯特·纳普（Lester Knapp）听见那几个字悬浮在空气里——他听诗的时候，常常就是这样听见的，
 
-> 「……醒来更疲惫！」
+> “……醒来更疲惫！”
 
 ===Original===
 He was tired to the bone. He would have given anything in the world to turn over, bury his face in the pillow and swoon to sleep again.
@@ -1082,11 +1072,11 @@ Well, anyhow, in the few minutes before breakfast, while his stomach was empty, 
 He strained his lean arms to throw the coal from his shovel well back into the firebox, and leveled it evenly with the long poker. Evangeline always found time to go down to see if he had done it right before he got away after breakfast.
 
 ===Chinese===
-唉，炉子还等着生呢。他把脚捅进拖鞋，睡衣外头套上晨衣，趿趷着下了楼，身后听见伊万杰琳那坚定而规律的脚步声，正从浴室走回卧室。下楼这一路，他总算清醒到能想起那天早晨生活为什么显得格外难熬：杰罗姆·威灵（Jerome Willing）回来了，而他自己在新改组的商店里显然没能做出成绩。这件事的分量，连同它预示的一切，在冷清空荡的厨房那灰白的黎明微光里，比以往任何时候都更刺眼地凸现出来。哦，见鬼！
+唉，炉子还等着生呢。他把脚捅进拖鞋，睡衣外头套上晨衣，趿拉着下了楼，身后听见伊万杰琳那坚定而规律的脚步声，正从浴室走回卧室。下楼这一路，他总算清醒到能想起那天早晨生活为什么显得格外难熬：杰罗姆·威灵（Jerome Willing）回来了，而他自己在新改组的商店里显然没能做出成绩。这件事的分量，连同它预示的一切，在冷清空荡的厨房那灰白的黎明微光里，比以往任何时候都更刺眼地凸现出来。哦，见鬼！
 
 他推开地下室的门，跑下楼去，想甩开那个念头。可它正在那儿等着他呢——在煤箱里黑沉沉地等着，在炉膛里血红了眼等着。
 
-「这地方对我来讲，多半已经是绝路崖了，」他阴郁地摇着锅炉灰器哗啦作响，心想；「只是我跳不下去。往哪儿跳呢？」
+“这地方对我来讲，多半已经是绝路崖了，”他阴郁地摇着锅炉灰器哗啦作响，心想；“只是我跳不下去。往哪儿跳呢？”
 
 唉，不管怎么说，早饭前这几分钟，趁胃里还空着，他能暂时摆脱那团沉甸甸、铅块似的苦楚——它隔一阵就在他体内翻一个个儿，是他每个清醒时辰惯常的伴奏。这一点总还*算是件*值得感恩的事。
 
@@ -1112,7 +1102,7 @@ Then he stood for a moment, struck as he often was, by the leaping many-tongued 
 ===Chinese===
 随后他站了片刻，像往常一样，被那一簇簇尖头的淡蓝色小火苗摄住了——火苗狂乱跳动，千条火舌，满腔怒火。他望着它们，看它们凶邪而贪婪地扑向那些被扔进炼狱、无计可施的煤块，看得入了迷。
 
-> 「那是荒凉之境，全然无光，
+> “那是荒凉之境，全然无光，
 
 > 唯有青灰色的火焰闪烁微芒，
 
@@ -1120,7 +1110,7 @@ Then he stood for a moment, struck as he often was, by the leaping many-tongued 
 
 > 没有光，倒不如说是可见的黑暗，
 
-> 只足以照见种种惨象。」
+> 只足以照见种种惨象。”
 
 ===Original===
 He heard the words crackle in the flames. He said to himself gravely: “Sights of woe it surely is.”
@@ -1130,9 +1120,9 @@ He heard Evangeline begin to rattle the shaker of the kitchen stove and started 
 In the midst of this last operation he heard lagging, soft little footsteps come into the bathroom behind him, and beyond his own lathered face in the glass he saw Stephen enter. Unconscious of observation, the little boy was gazing absently out of the window at the snow-covered branches of the maple tree. His father was so much surprised by the expression of that round baby face and so much interested in it that he stopped shaving, his razor in the air, peering at his little son through the glass darkly. Stephen was looking *wistful*! Yes, he was! Wistful and appealing! Wasn’t his lower lip quivering a little as though.﻿ ﻿…
 
 ===Chinese===
-他听见那些诗句在火焰里噼啪作响。他郑重其事地对自己说：「确乎是种种惨象。」
+他听见那些诗句在火焰里噼啪作响。他郑重其事地对自己说：“确乎是种种惨象。”
 
-他听见伊万杰琳开始摇响厨房炉子的摇灰器，这才从对火焰出神的凝视里惊醒。再不想迟到的话，就得赶紧撤回楼上去。他多么憎恶自己这辈子给时钟当的奴——那无处不在、贴身缠随的否定者，跟每一股自发的冲动作对。「正是时钟在对生命说『不』。」他一边爬地下室的楼梯一边想。他匆匆上楼，穿好衣裳，开始刮脸。
+他听见伊万杰琳开始摇响厨房炉子的摇灰器，这才从对火焰出神的凝视里惊醒。再不想迟到的话，就得赶紧撤回楼上去。他多么憎恶自己这辈子给时钟当的奴——那无处不在、贴身缠随的否定者，跟每一股自发的冲动作对。“正是时钟在对生命说‘不’。”他一边爬地下室的楼梯一边想。他匆匆上楼，穿好衣裳，开始刮脸。
 
 这道最后的工序进行到一半，他听见身后进来一双慢吞吞、软乎乎的小脚步，越过镜子里自己那张涂满皂沫的脸，他看见斯蒂芬进来了。小男孩没察觉有人在看，正心不在焉地望着窗外积雪的枫树枝。那张圆乎乎的娃娃脸上的神情，让他父亲又是大吃一惊，又是大感兴趣，索性停下了刮脸，剃刀悬在半空，隔着那面镜子影影绰绰地端详小儿子。斯蒂芬一脸*渴盼*！没错，真是渴盼！又渴盼又恳求！他的下嘴唇不是正微微发颤，仿佛要……
 
@@ -1152,15 +1142,15 @@ The tone was reasonable. The logic unanswerable. But unlike Henry, Stephen did n
 ===Chinese===
 斯蒂芬逮个正着——父亲的目光正落在他身上，他吓了一跳：竟被一个背对着自己的人看见了。
 
-「嘿，斯蒂维（Stevie），」父亲用招引的语气说，「老头子我今天怎么样啊？」
+“嘿，斯蒂维（Stevie），”父亲用招引的语气说，“老伙计今天怎么样啊？”
 
-没错，斯蒂芬的下嘴唇*就是*在发颤！这会儿他凑近前来，站定，仰起头恳切地端详父亲那张涂满皂沫的脸。「爸爸，跟你说，」他开了口，「你认得我的泰迪熊（Teddy-bear）吧——你知道它是怎么……」
+没错，斯蒂芬的下嘴唇*就是*在发颤！这会儿他凑近前来，站定，仰起头恳切地端详父亲那张涂满皂沫的脸。“爸爸，跟你说，”他开了口，“你认得我的泰迪熊（Teddy-bear）吧——你知道它是怎么……”
 
-楼下传来一个清晰而克制的声音，不动声色地通报：「莱斯特，再过十二分钟就该出门了。」接着又训斥道：「斯蒂芬，早上爸爸赶成那样，你*不许*去烦他。要么这就回床上去待着保暖，要么立刻穿衣服。穿着睡衣晃来晃去要着凉的。」
+楼下传来一个清晰而克制的声音，不动声色地通报：“莱斯特，再过十二分钟就该出门了。”接着又训斥道：“斯蒂芬，早上爸爸赶成那样，你*不许*去烦他。要么这就回床上去待着保暖，要么立刻穿衣服。穿着睡衣晃来晃去要着凉的。”
 
-这语气是有道理的。这逻辑无可辩驳。可斯蒂芬不像亨利（Henry），并没有在这道理和逻辑底下缩成一小团。母亲的声音刚一响，他平日那张方下巴、好斗的小面具已经罩上脸来。「等我自个儿准备好了喽，我就会穿衣裳的啦！」他大声宣布，一副好战的腔调——一夜酣睡让他养足了精神，随时准备挑起争端，大干一仗。
+这语气是有道理的。这逻辑无可辩驳。可斯蒂芬不像亨利（Henry），并没有在这道理和逻辑底下缩成一小团。母亲的声音刚一响，他平日那张方下巴、好斗的小面具已经罩上脸来。“等我自个儿准备好了喽，我就会穿衣裳的啦！”他大声宣布，一副好战的腔调——一夜酣睡让他养足了精神，随时准备挑起争端，大干一仗。
 
-「*斯蒂芬!*」楼下传来一声不祥的断喝。斯蒂芬故意慢条斯理地踱回卧室去，脸上阴沉沉、怒冲冲。妈妈夜里又把泰迪从他身边偷走了。
+“*斯蒂芬！*”楼下传来一声不祥的断喝。斯蒂芬故意慢条斯理地踱回卧室去，脸上阴沉沉、怒冲冲。妈妈夜里又把泰迪从他身边偷走了。
 
 ===Original===
 Lester finished shaving in three or four swipes of his razor, put on his collar at top speed and tied his necktie as he ran downstairs, cursing the clock and all its works under his breath. Stephen had been on the point of *saying* something to him, something human, Stephen who never asked a question or made an advance towards anyone, Stephen who lived in a state of moral siege, making sorties from his stronghold only to harry the enemy. And the accursed matter of punctuality had once more frozen out a human relationship. He never had *time* to know his children, to stalk and catch that exquisitely elusive bird-of-paradise, their confidence. Lester had long ago given up any hope of having time enough to do other things that seemed worth while, to read the books he liked, to meditate, to try to understand anything. But it did seem that in the matter of his own children.﻿ ﻿…
@@ -1172,9 +1162,9 @@ Lester finished shaving in three or four swipes of his razor, put on his collar 
 ===Chinese===
 莱斯特三四个来回就刮完了脸，飞快扣上领子，一边往楼下跑一边系领带，嘴里低声咒骂着时钟和它的一切作为。斯蒂芬刚才差一点就要对他*开口*了，说一句人话——这个从不向任何人发问、从不向任何人主动示好的斯蒂芬，这个活在道德围城里的斯蒂芬，只从他的堡垒里出兵，为的是袭扰敌人。而这该死的守时问题，又活活冻死了一段人的情谊。他从来*没有时间*了解他的孩子们，去潜近、去捕捉那只妙不可言、无影无踪的极乐鸟——他们的信任。至于腾出足够的时间去做别的似乎值得做的事——读他喜欢的书，冥想，试着弄懂点什么——莱斯特早就断了这个念想。可是在自己孩子这件事上，他总觉得……
 
-「我寻思你今早用不着套鞋，莱斯特，就没拿出来。不过你要是觉得还是穿上好……」
+“我寻思你今早用不着套鞋，莱斯特，就没拿出来。不过你要是觉得还是穿上好……”
 
-「哦，不用，不用，亲爱的，我不穿。反正我讨厌那玩意儿。」
+“哦，不用，不用，亲爱的，我不穿。反正我讨厌那玩意儿。”
 
 ===Original===
 His breakfast, perfectly cooked and served, steamed on the white tablecloth. What a wonder of competence Eva was! Only it was a pity she let the children get on her nerves so. Lester never doubted that his wife loved her children with all the passion of her fiery heart, but there were times when it occurred to him that she did not like them very well﻿—not for long at a time, anyhow. But, like everything else, that was probably his fault, because she had all the drudgery of the care of them, because she never had a rest from them, because he had not been able to make money enough. Everything came back to that.
@@ -1200,11 +1190,11 @@ He snatched his watch, relentless inquisitor, from the table beside his plate, t
 Gee! it wasn’t likely he would forget them, with that hideous demon of dull discomfort getting to work the instant he swallowed food.
 
 ===Chinese===
-「你的手套在这儿。」妻子说着，把手套递给他，「指头上有个洞。我刚补好了。」
+“你的手套在这儿。”妻子说着，把手套递给他，“指头上有个洞。我刚补好了。”
 
-「哦，真是太好了，伊薇（Evie）。」莱斯特说着吻了吻她的脸颊，随即感到又一吨永远偿不清的亏欠压上了他的双肩。他觉出双肩在重压下软软地弯下去，像一间过热屋子里的蜡烛。
+“哦，真是太好了，伊薇（Evie）。”莱斯特说着吻了吻她的脸颊，随即感到又一吨永远偿不清的亏欠压上了他的双肩。他觉出双肩在重压下软软地弯下去，像一间过热屋子里的蜡烛。
 
-「别忘拿你的苏打薄荷片。」伊万杰琳说。
+“别忘拿你的苏打薄荷片。”伊万杰琳说。
 
 嗐！他才不会忘呢——那头钝痛不适的可怕恶魔，只要他一咽下食物就立刻开工。
 
@@ -1218,7 +1208,7 @@ He saw Eva start up the stairs and, knowing that she was going to have it out wi
 ===Chinese===
 亨利和海伦（Helen）衣裳穿了一半，匆匆跑下楼来，赶在他出门一整天之前见他一面。他心里对这两个孩子涌起无限爱怜——爱怜他们敏感娇嫩的脸、罩着阴翳的眼睛、瘦小身躯瑟瑟缩缩的姿态。
 
-「再见，爸爸。」他们说，仰起甜甜的小嘴凑过来亲他。可怜的孩子们！他有什么权利把存在的诅咒传给别的人——传给这些太敏感、太孱弱、除了劫数便体味不出人生别样滋味的人。他吻他们的时候想说一句「再见了，小家伙们」，可这句话就是过不了他喉咙里那个结。
+“再见，爸爸。”他们说，仰起甜甜的小嘴凑过来亲他。可怜的孩子们！他有什么权利把存在的诅咒传给别的人——传给这些太敏感、太孱弱、除了劫数便体味不出人生别样滋味的人。他吻他们的时候想说一句“再见了，小家伙们”，可这句话就是过不了他喉咙里那个结。
 
 他看见伊娃上楼去了，知道她要去跟斯蒂芬算总账，便把帽子往头上一扣，撒腿跑了。可还是不够快。他逃下门廊台阶时，听见一声好斗的怒吼。海伦和亨利这下能伴着一段热闹的曲子吃早饭了！紧接着又是一声尖叫，调门更高，火气更大。该死，活见鬼！那孩子受的待遇里一定有什么不对头，才把他的日子弄成一场永不停歇的战争。可他父亲想插手也插不上，就跟被五花大绑、堵上了嘴一样。
 
@@ -1242,9 +1232,9 @@ He had hated the slow regime of the sick, small-minded old man, but he hated sti
 Lester did not so much mind the way this subtly injected poison ate into the fibers of childless women. They might, for all he cared, let their insane hankering for a cloak with the “new sleeves” force them to put blood-money into buying it, and allow their drugged desire for such imbecile things to wall them in from the bright world of impersonal lasting satisfactions. They hurt nobody but themselves. If the Jerome Willings of the world were smart enough to make fools of them, so much the worse for them. Although the spectacle was hardly an enlivening one for a dyspeptic man forced to pass his life in contact with it.
 
 ===Chinese===
-他恨过那个病歪歪、心眼儿小的老头儿的迟缓统治，但他更恨这个丝毫也不迟缓的新统治。杰罗姆·威灵正以充沛的干劲和魄力实现他的理想，莱斯特恨的恰恰就是这股干劲和魄力，因为他恨那些理想。莱斯特自觉看得透那些理想是什么，看得透那些对雇员的『打气』训话背后藏着什么。在杰罗姆·威灵看来，当个好商人，就是像猎人潜近毫无防备的猎物那样，潜近本地区的女人们，摸清怎样打她们个措手不及，怎样为自己的目的去利用她们身上那个早已被夸张得可悲的弱点——爱买东西。在莱斯特看来，杰罗姆·威灵的商业理想，是揪住人类一种低等的本能——对物质占有的欲望——喂养它，煽动它，刺激它，直到它膨胀成一场举世同染的偏执狂。一座城市塞满了女人，她们的日常营生就是买东西，买东西，买更多的东西（不用说，买的是杰罗姆·威灵要卖的东西）：这就是杰罗姆·威灵心目中的好买卖。为了实现这幅图景，他兴高采烈、劲头十足地使出他那发达人格的全部可观力量。莱斯特·纳普，这个勉被容留的小职员，正谦卑地疾走在街上，赶去干他那点苦差事——他望着那种人生目标，就像半小时前望着煤火那惨烈不祥的能量一样。
+他恨过那个病歪歪、心眼儿小的老头儿的迟缓统治，但他更恨这个丝毫也不迟缓的新统治。杰罗姆·威灵正以充沛的干劲和魄力实现他的理想，莱斯特恨的恰恰就是这股干劲和魄力，因为他恨那些理想。莱斯特自觉看得透那些理想是什么，看得透那些对雇员的‘打气’训话背后藏着什么。在杰罗姆·威灵看来，当个好商人，就是像猎人潜近毫无防备的猎物那样，潜近本地区的女人们，摸清怎样打她们个措手不及，怎样为自己的目的去利用她们身上那个早已被夸张得可悲的弱点——爱买东西。在莱斯特看来，杰罗姆·威灵的商业理想，是揪住人类一种低等的本能——对物质占有的欲望——喂养它，煽动它，刺激它，直到它膨胀成一场举世同染的偏执狂。一座城市塞满了女人，她们的日常营生就是买东西，买东西，买更多的东西（不用说，买的是杰罗姆·威灵要卖的东西）：这就是杰罗姆·威灵心目中的好买卖。为了实现这幅图景，他兴高采烈、劲头十足地使出他那发达人格的全部可观力量。莱斯特·纳普，这个勉被容留的小职员，正谦卑地疾走在街上，赶去干他那点苦差事——他望着那种人生目标，就像半小时前望着煤火那惨烈不祥的能量一样。
 
-这毒汁暗中注入，啃噬着无儿无女的女人们的心，莱斯特倒不怎么在意这个。随她们的便——为了一件『新式袖子』的外套，由着疯狂的馋劲儿驱使，把血本填进去买它；由着被下了麻药的欲望，拿这类蠢货把自己圈起来，隔绝了那个光明的、无关私己而能持久满足的世界——他半点也不在乎。她们伤不到别人，只伤自己。世界上的杰罗姆·威灵们既然精明得能拿她们当傻子耍，那就更怨不得别人。只是这景象，落在一个被迫终日与之打交道的消化不良患者眼里，实在算不上提神。
+这毒汁暗中注入，啃噬着无儿无女的女人们的心，莱斯特倒不怎么在意这个。随她们的便——为了一件‘新式袖子’的外套，由着疯狂的馋劲儿驱使，把血本填进去买它；由着被下了麻药的欲望，拿这类蠢货把自己圈起来，隔绝了那个光明的、无关私己而能持久满足的世界——他半点也不在乎。她们伤不到别人，只伤自己。世界上的杰罗姆·威灵们既然精明得能拿她们当傻子耍，那就更怨不得别人。只是这景象，落在一个被迫终日与之打交道的消化不良患者眼里，实在算不上提神。
 
 ===Original===
 But what sickened Lester was the unscrupulous exploitation of the homemaking necessity, the adroit perversion of the homemaking instinct. Jerome Willing wanted to make it appear, hammering in the idea with all the ingenious variations of his advertising copy, that homemaking had its beginning and end in good furniture, fine table linen, expensive rugs.﻿ ﻿… God! how about keeping alive some intellectual or spiritual passion in the home? How about the children? Did anybody suggest to women that they give to understanding their children a tenth part of the time and real intelligence and real purposefulness they put into getting the right clothes for them? A tenth? A hundredth! The living, miraculous, infinitely fragile fabric of the little human souls they lived with﻿—did they treat that with the care and deft-handed patience they gave to their filet-ornamented table linen? No, they wrung it out hard and hung it up to dry as they did their dishcloths.
@@ -1254,7 +1244,7 @@ And of course what Jerome Willing wanted of every employee was to join with all 
 ===Chinese===
 真正让莱斯特作呕的，是对持家之需的肆无忌惮的盘剥，是对持家本能的巧妙的歪曲。杰罗姆·威灵要用尽广告文案的百般巧变，把这个观念敲进人脑子里：持家之道，从起头到收尾，全在好家具、细桌布、贵地毯……天哪！那家里头总该养活点儿智识的或心灵的热情吧？孩子呢？可有人向女人们提过一句，请她们把给孩子们挑对衣裳所下的那份工夫、那份真聪明、那份真用心，分出十分之一来，用在了解孩子们身上？十分之一？百分之一也没有！那活的、神迹般的、无限纤弱的织物——她们朝夕共处的那些小小的人的灵魂——她们可曾拿对待镂花桌布的那份细致、那双巧手的耐心来对待它？没有，她们只把它狠狠拧干，像拧洗碗布一样挂起来晾着。
 
-当然，杰罗姆·威灵对每个雇员的要求，就是全心全意加入这场大阴谋，把女人们逼得更加身不由己地沦为物件的奴隶。谁要是能哄得一个可怜的女人，多买下一件她做梦也没想到要买的东西，谁就是新政权里的英雄！杰罗姆·威灵嘴上讲的「做出成绩」，就是这个意思。做出什么成绩？总不是做出好人来！那是谁也最不该多想的事。至于设法从孩子们身上，引出那或许藏在稚嫩之下的灵魂的伟大……
+当然，杰罗姆·威灵对每个雇员的要求，就是全心全意加入这场大阴谋，把女人们逼得更加身不由己地沦为物件的奴隶。谁要是能哄得一个可怜的女人，多买下一件她做梦也没想到要买的东西，谁就是新政权里的英雄！杰罗姆·威灵嘴上讲的“做出成绩”，就是这个意思。做出什么成绩？总不是做出好人来！那是谁也最不该多想的事。至于设法从孩子们身上，引出那或许藏在稚嫩之下的灵魂的伟大……
 
 ===Original===
 “You’re late again, Mr. Knapp,” said Harvey Bronson’s voice, rejoicing in the accusation.
@@ -1270,13 +1260,13 @@ And even the bitter way he phrased his surrender﻿—yes, he knew that everybod
 He bent his long, lean, sallow face over the desk, looking disdainful and bad-tempered as he always did when he was especially wretched and unhappy.
 
 ===Chinese===
-「你又迟到了，纳普先生。」哈维·布朗森（Harvey Bronson）的声音说着，话音里透着幸灾乐祸。
+“你又迟到了，纳普先生。”哈维·布朗森（Harvey Bronson）的声音说着，话音里透着幸灾乐祸。
 
 莱斯特·纳普先用一个吃惊的神经质抽搐，再用一个疲惫的点头，认领了他那三分钟的罪。他那一整套鼓胀起来的思绪整个塌了下去，湿塌塌堆作一团，照例一钱不值。他挂好大衣和帽子，在那张老高凳上坐下。他是个没用的东西；毛病就出在这儿——全部的毛病就出在这儿。他压根儿一无是处——干什么都不成。随便哪个人都比他强，他还有什么权利批评任何人！他是个在买卖场上混不出名堂的男人，一个连按时上班都做不到的男人。他方才准是呆立在门外人行道上，不知道自己身在何处，沉浸在那份滚烫的、对童年的同情里。可是九点钟不是对任何东西动同情心的时辰。九点钟是神圣的，理应奉献给顾客账单卡片目录的整理。
 
 他体内那只带尖刺的球又是一阵翻搅，撕扯着他的五脏六腑。老天，这消化不良能叫人对生活腻烦到什么地步！它把你的心气儿整个掏空，让你像拉肢刑架上的人，控诉你的人说什么你都肯认。他就这样认下了众人心照不宣的指控：毛病全在他，在他的软弱，在他虚弱的元气，在他对自己置身其间的世界秩序那无用的厌恶，在他不像个男子汉、没能掐住别人的喉咙、逼出他一家人所需的一切。
 
-对童年的同情，呸！他要对亲生儿女有半点真同情，就该千方百计多弄点钱给他们。做父亲的若不为这个，还为的什么？他要是『男人中的男人』，就会照别的男子汉那样做：动脑子逼着别的孩子的母亲们在物质占有上花不该花的钱，好让自己手里攥上那笔钱，给自己的孩子添置更多的物质占有。
+对童年的同情，呸！他要对亲生儿女有半点真同情，就该千方百计多弄点钱给他们。做父亲的若不为这个，还为的什么？他要是‘男人中的男人’，就会照别的男子汉那样做：动脑子逼着别的孩子的母亲们在物质占有上花不该花的钱，好让自己手里攥上那笔钱，给自己的孩子添置更多的物质占有。
 
 就连他这番把投降说得咬牙切齿的腔调——是啊，他知道人人都会说，这是一个软弱的男人吃不到葡萄说葡萄酸，骂他自己没本事弄到手的东西。他们说得对。就是这么回事。
 
@@ -1290,7 +1280,7 @@ Presently, as often happened to Lester, a lovely thing bloomed there, silent, un
 And then there glowed before him the glory of the words, the breathtaking upward lift of the first one, the sonorous cadences of the lines that followed, the majestic march of the end.
 
 ===Chinese===
-哈维·布朗森瞟了他一眼，心想：「身边搁着这么个酸柠檬！他瞅一眼，牛奶都得瞅酸了！」
+哈维·布朗森瞟了他一眼，心想：“身边搁着这么个酸柠檬！他瞅一眼，牛奶都得瞅酸了！”
 
 不多时，一桩常落在莱斯特身上的美事发生了：一件美的东西在那里开了花，无声无息，无人看见。穿过办公室里打字机疯疯癫癫、全无节律的嗒嗒声，穿过没完没了的账单上没完没了的条目，他听见它来了，仿佛来自极远的地方，踏着发光的脚步。起初只是节律，神性的、井然有序的节律，把他周遭那片愚蠢的混乱驱得四散奔逃。
 
@@ -1315,7 +1305,7 @@ And then there glowed before him the glory of the words, the breathtaking upward
  The army of unalterable law.”
 
 ===Chinese===
-> 「他翱翔过更辽阔的天域，天域刺痛他的伤疤，
+> “他翱翔过更辽阔的天域，天域刺痛他的伤疤，
 
 > 令他记起昔年对敬畏的反叛，
 
@@ -1325,7 +1315,7 @@ And then there glowed before him the glory of the words, the breathtaking upward
 
 > 沿着亘古的轨道，一列接一列行军，
 
-> 那是不可更改之律的大军。」
+> 那是不可更易之法则的大军。”
 
 ===Original===
 Lester Knapp’s heart swelled, shone bright, escaped out of its misery, felt itself one with the greatness of the whole.
@@ -1337,7 +1327,7 @@ The weighty, iron clang of the one-syllabled word at the end gave him a sensatio
 ===Chinese===
 莱斯特·纳普的心鼓胀起来，亮堂起来，逃出了它的苦楚，只觉自己与整体的伟大融为一体。
 
-那些诗句在他耳边自顾自地唱个不停……「……他凝望，而后沉落。」「……一列接一列行军。」「不可更改之律的大军。」
+那些诗句在他耳边自顾自地唱个不停……“……他凝望，而后沉落。”“……一列接一列行军。”“不可更易之法则的大军。”
 
 结尾那个词沉甸甸、铁一般的铿锵一响——只一个音节——给了他一种感觉：冥冥之中某处，有一股终极的力量。他倚着那股力量，长长地、畅快地吸了一口气。
 
@@ -1351,13 +1341,11 @@ But in spite of himself, his lips were curved in a sweet, happy smile.
 
 可是不由自主地，他的嘴唇还是弯出一抹甜甜的、幸福的微笑。
 
----
-
 ===Original===
 Harvey Bronson glanced at him and felt irritated and aggrieved by his expression. “What call has a dead loss like Lester Knapp got to be looking so doggone satisfied with himself!” he thought.
 
 ===Chinese===
-哈维·布朗森又瞟了他一眼，他脸上的神情让布朗森又来气又憋屈。「莱斯特·纳普这么个不折不扣的废物，凭什么摆出这么一副心满意足的德行！」他想。
+哈维·布朗森又瞟了他一眼，他脸上的神情让布朗森又来气又憋屈。“莱斯特·纳普这么个不折不扣的废物，凭什么摆出这么一副心满意足的德行！”他想。
 
 ### V / 第五章
 
@@ -1950,11 +1938,11 @@ Her husband gave a hearty inward assent. It was the devil anyhow to be so intima
 They found the little house alight from top to bottom, and full of people, whispering, moving about restlessly and foolishly, starting and turning their heads at any noise from upstairs. An old woman, who said she was the Knapps’ next-door neighbor and most intimate friend, stopped crying long enough to tell them in a loud whisper that the doctor said Mr. Knapp was still alive, but unconscious, and dying from an injury to the spine. The children, she said, had been taken away by a sort of relative, Mrs. Mattie Farnham, who would keep them till the funeral. Asked about Mrs. Knapp, she replied that Mrs. Knapp was with the doctor and her dying husband and was, as always, a marvel of self-possession and calm. “As long as there’s anything to do, Mrs. Knapp will be right there to do it,” she said. “She’s a wonderful woman, Mrs. Knapp is.”
 
 ===Chinese===
-两个人摸着黑疾步赶路，一面试着把纳普（Knapp）这天傍晚前后的时刻拼拢起来，断定他这条孱弱的生命落到这个悲惨收场，必定还赶在他见到妻子、告诉她自己已被商店辞退之前。「*这一点*我真高兴！」内尔·威灵（Nell Willing）轻声说，「这样她就永远不必知道了。」
+两个人摸着黑疾步赶路，一面试着把纳普（Knapp）这天傍晚前后的时刻拼拢起来，断定他这条孱弱的生命落到这个悲惨收场，必定还赶在他见到妻子、告诉她自己已被商店辞退之前。“*这一点*我真高兴！”内尔·威灵（Nell Willing）轻声说，“这样她就永远不必知道了。”
 
 她丈夫打心底里热切赞同。再说，当雇主的，就这样深地牵扯进别人的生活，本来就是桩要命的事。
 
-他们发现那栋小房子从上到下灯火通明，屋里满是人，窃窃私语着，焦躁而失措地走来走去，楼上一有动静就惊跳起来回头张望。一位自称是纳普家隔壁近邻、最亲密朋友的老太太，止住哭声，用响亮的耳语告诉他们：医生说纳普先生还活着，但人已昏迷，脊柱受伤，命在旦夕。她又说，孩子们已被一位亲戚玛蒂·法纳姆（Mattie Farnham）太太接走了，会照看到下葬为止。问起纳普太太，她答道：纳普太太正守着医生和她垂死的丈夫，而且一如往常，镇定沉着得令人惊叹。「只要还有一件事可做，纳普太太就一定在场去做。」她说，「纳普太太是个了不起的女人，我们纳普太太就是。」
+他们发现那栋小房子从上到下灯火通明，屋里满是人，窃窃私语着，焦躁而失措地走来走去，楼上一有动静就惊跳起来回头张望。一位自称是纳普家隔壁近邻、最亲密朋友的老太太，止住哭声，用响亮的耳语告诉他们：医生说纳普先生还活着，但人已昏迷，脊柱受伤，命在旦夕。她又说，孩子们已被一位亲戚玛蒂·法纳姆（Mattie Farnham）太太接走了，会照看到下葬为止。问起纳普太太，她答道：纳普太太正守着医生和她垂死的丈夫，而且一如往常，镇定沉着得令人惊叹。“只要还有一件事可做，纳普太太就一定在场去做。”她说，“纳普太太是个了不起的女人，我们纳普太太就是。”
 
 ===Original===
 The Willings sat for a time, awkwardly waiting, with the other people awkwardly waiting, and then went away, leaving behind them a card on which Jerome had penciled the request to be allowed to be useful in any way possible “to the family of a highly respected member of the Emporium staff.”
@@ -1970,17 +1958,17 @@ As they walked home through the darkness, they exchanged impressions. “That ol
 “I imagine she’s had to develop those qualities or starve to death,” conjectured Jerome, forgetting for an instant that the man he was criticizing lay at the point of death.
 
 ===Chinese===
-威灵夫妇同众人一道局促地陪坐等候了一阵，随后离去，留下一张名片，杰罗姆（Jerome）在片上用铅笔写着请求：请容他『以任何可能的方式，为本店一位深受敬重的职员的家属效力』。
+威灵夫妇同众人一道局促地陪坐等候了一阵，随后离去，留下一张名片，杰罗姆（Jerome）在片上用铅笔写着请求：请容他‘以任何可能的方式，为本店一位深受敬重的职员的家属效力’。
 
-归途上，两个人摸着黑往家走，一路交换着观感。「那老邻居的脑袋，活脱脱像条蛇，你没觉出来吗？」杰罗姆说。
+归途上，两个人摸着黑往家走，一路交换着观感。“那老邻居的脑袋，活脱脱像条蛇，你没觉出来吗？”杰罗姆说。
 
-「我看她倒是挺有同情心的。」内尔替她开脱道。
+“我看她倒是挺有同情心的。”内尔替她开脱道。
 
-「她倒确实是把纳普太太敬得不行。」杰罗姆承认道。
+“她倒确实是把纳普太太敬得不行。”杰罗姆承认道。
 
-「圣彼得堂（St. Peter's）的女人们个个都敬她。」内尔说，「普劳蒂太太（Mrs. Prouty）说过，要是没有纳普太太，教区的事务真不知该怎么办才好。她是那种*实干*的人，你知道。脑瓜子也好使得很。」
+“圣彼得堂（St. Peter's）的女人们个个都敬她。”内尔说，“普劳蒂太太（Mrs. Prouty）说过，要是没有纳普太太，教区的事务真不知该怎么办才好。她是那种*实干*的人，你知道。脑瓜子也好使得很。”
 
-「我琢磨着，她那些本事都是逼出来的——不练出来就得饿死。」杰罗姆推测道，一时忘了被他评头论足的那个男人正躺在死亡边缘。
+“我琢磨着，她那些本事都是逼出来的——不练出来就得饿死。”杰罗姆推测道，一时忘了被他评头论足的那个男人正躺在死亡边缘。
 
 ===Original===
 The memory of this kept them silent for a moment and then Nell asked, “Did you notice that living-room?”
@@ -1996,17 +1984,17 @@ The memory of this kept them silent for a moment and then Nell asked, “Did you
 “What *did* she ever see in Knapp?” Jerome cast out the age-old question with the invariable, ever-fresh accent of amazement which belongs with it.
 
 ===Chinese===
-想起这个，两人默然了一阵，随后内尔问：「你留意那间起居室了吗？」
+想起这个，两人默然了一阵，随后内尔问：“你留意那间起居室了吗？”
 
-「那还用说，我当然留意了。」她丈夫答道，来了活泛的职业兴味，「全城我见过的起居室，就数那一间还有点儿格调。你看见那张沙发了吗？还有那些窗帘？」
+“那还用说，我当然留意了。”她丈夫答道，来了活泛的职业兴味，“全城我见过的起居室，就数那一间还有点儿格调。你看见那张沙发了吗？还有那些窗帘？”
 
-「听说她持家持得出神入化。就是那种守在家里、一门心思盯住本行干到底的人。除了上教堂，你在外头从来见不着她。」
+“听说她持家持得出神入化。就是那种守在家里、一门心思盯住本行干到底的人。除了上教堂，你在外头从来见不着她。”
 
-「是吗，我想我从没亲眼见过她。」杰罗姆说。
+“是吗，我想我从没亲眼见过她。”杰罗姆说。
 
-「还有，人们老在讲她家孩子教得多好。真懂规矩，你知道。吃饭的做派也那么周正。你猜她*究竟*是怎么调教出来的？」
+“还有，人们老在讲她家孩子教得多好。真懂规矩，你知道。吃饭的做派也那么周正。你猜她*究竟*是怎么调教出来的？”
 
-「她当年*到底*看上纳普哪儿了？」杰罗姆抛出这个陈年的老问题，用的还是那副一成不变、却又回回新鲜的惊诧口气——这问题天生就配这副口气。
+“她当年*到底*看上纳普哪儿了？”杰罗姆抛出这个陈年的老问题，用的还是那副一成不变、却又回回新鲜的惊诧口气——这问题天生就配这副口气。
 
 ===Original===
 “Oh, they married very young,” said thirty-year-old Mrs. Willing wisely. “I believe he hadn’t finished his course at the State University. He was specializing in English literature.”
@@ -2022,17 +2010,17 @@ When they heard through Dr. Merritt that poor Lester Knapp would not die but wo
 “For the Lord’s sake, what’s going to keep them from being dependent on public charity?” thought Jerome, apprehensively.
 
 ===Chinese===
-「哦，他们结婚结得早。」三十岁的威灵太太一副明白人的口吻，「我记得他州立大学的学业还没念完。他专攻的是英国文学。」
+“哦，他们结婚结得早。”三十岁的威灵太太一副明白人的口吻，“我记得他州立大学的学业还没念完。他专攻的是英国文学。”
 
-「他*可不就是*！」杰罗姆意味深长地脱口而出。
+“他*可不就是*！”杰罗姆意味深长地脱口而出。
 
 他妻子笑了。随即两人又想起：那个人正在死去。
 
 后来他们从梅里特医生（Dr. Merritt）口中听说，可怜的莱斯特·纳普死是死不成了，却要落得终身卧床，成为压在妻子身上的一副死沉担子；威灵夫妇同全城的人一样，望着厄运这般致命地堆到某些不幸的人头上，无不惊骇。
 
-「他那位可怜的妻子！她造了什么孽，要受这样悲惨的一生！」年轻的威灵太太哀怜地叫道。
+“他那位可怜的妻子！她造了什么孽，要受这样悲惨的一生！”年轻的威灵太太哀怜地叫道。
 
-「老天爷在上，拿什么才能拦住他们一家，不叫他们落到靠公家救济过活的地步？」杰罗姆忧虑地想。
+“老天爷在上，拿什么才能拦住他们一家，不叫他们落到靠公家救济过活的地步？”杰罗姆忧虑地想。
 
 ===Original===
 He sent up to the house with a tactfully worded letter a check for a hundred dollars, saying he thought the store was under a real obligation to its faithful employee of long standing. “But,” he thought, “you can’t keep that sort of help up forever.”
@@ -2042,9 +2030,9 @@ He sent up to the house with a tactfully worded letter a check for a hundred dol
 After this he was away on a buying expedition that lasted longer than he intended, and when he came home they had a set-to with leaking steam-pipes in the store. He thought nothing more of the Knapps till, meeting Dr. Merritt on the street, he remembered to ask for news. Knapp was better now, he heard, suffering less atrociously, with periods of several hours of relative quiet. There had been no actual fracture of the spinal bones, but the spinal cord seemed affected, probably serious effusion of blood within the spinal canal, with terrible nervous shock.
 
 ===Chinese===
-他差人往那栋房子送去一张一百块的支票，附一封措辞圆熟得体的短信，说自己认为商店对这位效力多年的忠实雇员，实在负有一份义务。「不过，」他想，「这种帮衬是长久不了的。」
+他差人往那栋房子送去一张一百块的支票，附一封措辞圆熟得体的短信，说自己认为商店对这位效力多年的忠实雇员，实在负有一份义务。“不过，”他想，“这种帮衬是长久不了的。”
 
-「我真是白操那份心！」第二天早晨，他发现自己那张支票被退了回来，附着一封短简，文字写得很见功力，先道了谢，又表明不愿接受这种只能救一时之急的帮助。「我们总得想法子撑过去，或早或迟。」信上这样写道。署名是伊万杰琳·纳普（Evangeline Knapp）。「多傻的一个名字，伊万杰琳！」这位年轻的商人想，这桩事弄得他有点恼。
+“我真是白操那份心！”第二天早晨，他发现自己那张支票被退了回来，附着一封短简，文字写得很见功力，先道了谢，又表明不愿接受这种只能救一时之急的帮助。“我们总得想法子撑过去，或早或迟。”信上这样写道。署名是伊万杰琳·纳普（Evangeline Knapp）。“多傻的一个名字，伊万杰琳！”这位年轻的商人想，这桩事弄得他有点恼。
 
 此后他出门办货，一去比原先打算的久；回到家，又跟商店里漏汽的蒸汽管道干了一仗。他把纳普一家搁在了脑后，直到有一天在街上遇见梅里特医生，才想起来打听消息。他听说纳普眼下好些了，苦楚没那么酷烈了，一天里能有好几个钟头相对安定的间歇。脊柱的骨头并没有真的骨折，但脊髓似乎受了损，多半是椎管内严重的溢血，外加可怕的神经震荡。
 
@@ -2060,13 +2048,11 @@ Dr. Merritt found nothing to answer and went on, looking grave. He had helped a
 ===Chinese===
 医生这个行当，只要起了头，讲起自己的病例来就没个完！威灵先生索性截住这套医家行话，请他用大白话说：这个人到底还能不能再走路。
 
-「多半是不能了。」梅里特医生说，「不过他能熬到坐轮椅的阶段，兴许还能拄上拐。当然，谁也说不准……可他底子不壮，你知道。我跟你讲过他那顽固的消化不良。比他更重的病例，我还没见过。」
+“多半是不能了。”梅里特医生说，“不过他能熬到坐轮椅的阶段，兴许还能拄上拐。当然，谁也说不准……可他底子不壮，你知道。我跟你讲过他那顽固的消化不良。比他更重的病例，我还没见过。”
 
-威灵先生那张健康而志得意满的脸，写着一个强壮的成功者对一个孱弱的失败者无声的厌弃。「他们*到底*打算怎么办？」他问道。又带着责备的口吻补了一句：「三个孩子！老天爷！」
+威灵先生那张健康而志得意满的脸，写着一个强壮的成功者对一个孱弱的失败者无声的厌弃。“他们*到底*打算怎么办？”他问道。又带着责备的口吻补了一句：“三个孩子！老天爷！”
 
 梅里特医生无言可答，面色凝重地继续赶路。三个孩子当年都是他接到这世上来的，两个大的三天两头闹病，把他折腾得筋疲力尽；他对他们怀着一种温柔疼爱——正是我们对接连让我们操够了心的人怀有的那种感情。
-
----
 
 ===Original===
 Jerome Willing was sitting at his office-desk, but he was not working. He was dreaming. Into the quiet of his office filtered a hum of activity exquisite to his ears, the clicking of billing-machines, the whirr of parcel-carriers, the sound of customers’ voices, buying merchandise. Out there the store was smoothly functioning, supplying modern civilization to ten thousand men and women. And it was *his* store! Not only did he reap the profit﻿—that was a small part of his pleasure. It was his personality which gave all those people the opportunity to satisfy their needs, that was educating them to desire better things. He called that a pretty fine way of doing your share in raising the American standard of living. It was a whale of a job to get it into shape, too. What a mess the business had got into during the stagnant passivity of the last ten years of poor Uncle Charley’s life. It was a wonder that so much as four walls and a roof were left.
@@ -2124,13 +2110,13 @@ He knew in a moment, without seeing her, that the voice belonged to the woman he
 Arrived in his office, she took the chair to which he motioned her and said at once, in a voice which he divined to be more tense than usual, “This is Mrs. Lester Knapp, Mr. Willing. You said, you remember.﻿ ﻿… You wrote on a card that you would do something to help us. I thought perhaps you could let me try to fill my husband’s place. We need the money very much. I would do my best to learn.”
 
 ===Chinese===
-他顺着过道走，一路把那本能的、事事留心的目光扫过针头线脑和缎带，上了楼梯，来到他那间办公室所在的夹层楼面。他打算把帽子大衣搁在那儿，再去找那位新顾客。他听见会计室里一个女人的声音在问：「劳驾，能不能告诉我威灵先生的办公室在哪里？」
+他顺着过道走，一路把那本能的、事事留心的目光扫过针头线脑和缎带，上了楼梯，来到他那间办公室所在的夹层楼面。他打算把帽子大衣搁在那儿，再去找那位新顾客。他听见会计室里一个女人的声音在问：“劳驾，能不能告诉我威灵先生的办公室在哪里？”
 
 还没见着人，他霎时就明白了：这嗓音正是他方才见过的那个女人的。她*就该*有这么一副嗓音。
 
-「我就是威灵先生。」他说着，从她身后走进会计室，「请随我来，好吗？」
+“我就是威灵先生。”他说着，从她身后走进会计室，“请随我来，好吗？”
 
-进了办公室，她在他示意的那把椅子上坐下，立刻开了口，那嗓音据他揣度比平时更紧绷：「我是莱斯特·纳普太太，威灵先生。您说过——您记得吗……您在一张名片上写过，愿意做点什么来帮衬我们。我想，也许您能让我试着顶上我丈夫的位置。我们非常需要钱。我会尽全力去学。」
+进了办公室，她在他示意的那把椅子上坐下，立刻开了口，那嗓音据他揣度比平时更紧绷：“我是莱斯特·纳普太太，威灵先生。您说过——您记得吗……您在一张名片上写过，愿意做点什么来帮衬我们。我想，也许您能让我试着顶上我丈夫的位置。我们非常需要钱。我会尽全力去学。”
 
 ===Original===
 Mr. Willing had the sure prescience of a man whose antennae are always sensitive to what concerns his own affairs. He had an intuition that something important was happening and drew himself hastily together to get the best out of it for the business. First of all, to make talk and have a chance to observe her, he expressed his generous sympathy and asked in detail about poor Knapp. He assured her that he was more than willing to help her in any way to reconstruct their home-life and said he was in no doubt whatever that they could find a place for her in the business, though not in Mr. Knapp’s old place. “That office is entirely reorganized and there are no vacancies. But in the sales department, Mrs. Knapp. There are always opportunities there. And for anyone with a knack for the work, much better pay. Of course, like all beginners, you would have to begin at the bottom and learn the business.”
@@ -2142,13 +2128,13 @@ He guessed that she had been horribly afraid of him, had heard perhaps from her 
 To give her time to recover her self-control, he turned away from her and fumbled for a moment in his drawer to get out an employment blank, and then, as he held it in his hand and looked at its complicated questions, he realized that it was another of the big-city devices that did not hit his present situation. It would be foolish to give it to this woman, with its big-city rigmarole of inquiry﻿—“Give the last three places you worked; the address in full of last three employers; what was your position; reason for leaving,” etc., etc. He put it back in the drawer and instead asked the question to which he already knew the answer, “You have, I suppose, had no experience at all in business?”
 
 ===Chinese===
-威灵先生有一种笃定的先见，像那种触角对关乎自家利害的事永远保持敏锐的人。他直觉有什么重要的事正在发生，便急忙收拢心神，要为商店从中谋取最大的好处。首先，为了找话攀谈、得机会观察她，他慷慨地表达了同情，细细问起可怜的纳普。他向她保证，自己万分愿意尽一切力量帮他们重整一家人的生活，又说商店肯定能为她安排一个位置——只是不在纳普先生的旧职上。「那个办公室已经彻底改组，没有空缺。不过在售货部门呢，纳普太太，那边永远有机会。谁要是对这行有天赋，薪水还高得多。当然，跟所有新手一样，您得从最底层干起，学会这一行。」
+威灵先生有一种笃定的先见，像那种触角对关乎自家利害的事永远保持敏锐的人。他直觉有什么重要的事正在发生，便急忙收拢心神，要为商店从中谋取最大的好处。首先，为了找话攀谈、得机会观察她，他慷慨地表达了同情，细细问起可怜的纳普。他向她保证，自己万分愿意尽一切力量帮他们重整一家人的生活，又说商店肯定能为她安排一个位置——只是不在纳普先生的旧职上。“那个办公室已经彻底改组，没有空缺。不过在售货部门呢，纳普太太，那边永远有机会。谁要是对这行有天赋，薪水还高得多。当然，跟所有新手一样，您得从最底层干起，学会这一行。”
 
 她声音发颤地回答，那份急切在他看来近乎可怜——她说她完全愿意从头干起，什么都干，只要有个挣钱的机会。
 
 他猜她此前怕他怕得厉害，或许从她丈夫那里听说他生硬冷酷，把这场会面看成了难关，此刻则被那如释重负的极点震得发颤。他喜欢她那份豪勇的劲头——径直一头扎进她所惧怕的事情里去。
 
-为了给她时间恢复自持，他从她身上转过脸去，在抽屉里摸了一阵，想取出一张雇工登记表；可等他把表捏在手里，看清那上面繁复的问题，才醒悟这又是大城市的一套玩意儿，对不上他眼下的局面。把这张表交给这个女人未免可笑——满纸大城市的繁琐盘问：『列出你工作过的最近三处地方；最近三位雇主的详细地址；担任何职；离职原因』等等，等等。他把表放回抽屉，转而问了一个他自以为早知道答案的问题：「您大概，压根儿没做过生意这一行吧？」
+为了给她时间恢复自持，他从她身上转过脸去，在抽屉里摸了一阵，想取出一张雇工登记表；可等他把表捏在手里，看清那上面繁复的问题，才醒悟这又是大城市的一套玩意儿，对不上他眼下的局面。把这张表交给这个女人未免可笑——满纸大城市的繁琐盘问：‘列出你工作过的最近三处地方；最近三位雇主的详细地址；担任何职；离职原因’等等，等等。他把表放回抽屉，转而问了一个他自以为早知道答案的问题：“您大概，压根儿没做过生意这一行吧？”
 
 ===Original===
 But after all, he did not know the answer, it seemed, for she said, “Oh, yes, before I was married. My father keeps the biggest store in Brandville, up in the northern part of the state. It’s only a general store of course. Brandville is a small place. But I used to help him always. I liked it. And Father always made a good thing out of the business.”
@@ -2160,11 +2146,11 @@ Jerome was delighted, “Why, that’s the best sort of training,” he told her
 The vivid expression of her face as she told him of this childhood memory made Jerome Willing wonder that he could have thought she looked bad tempered. She looked like a live wire, that was all. And they never, in the nature of things, looked like feather beds.
 
 ===Chinese===
-可看样子，他到底并不知道答案，只听她说：「哦，做过的，结婚以前。我父亲开着布兰德维尔（Brandville）最大的一家商店，在本州北部。当然只是一家杂货铺。布兰德维尔是个小地方。可我从前一直帮他的忙。我喜欢那一行。父亲的买卖也一向做得红火。」
+可看样子，他到底并不知道答案，只听她说：“哦，做过的，结婚以前。我父亲开着布兰德维尔（Brandville）最大的一家商店，在本州北部。当然只是一家杂货铺。布兰德维尔是个小地方。可我从前一直帮他的忙。我喜欢那一行。父亲的买卖也一向做得红火。”
 
-杰罗姆喜出望外。「哎呀，那就是最好的训练了。」他对她说，「我一向主张，乡下铺子的法子才是理想的：每一位顾客你都亲自认得，他们的口味、需要、钱袋子，全都摸得清清楚楚。你当真在那里做过工？卖过货？」
+杰罗姆喜出望外。“哎呀，那就是最好的训练了。”他对她说，“我一向主张，乡下铺子的法子才是理想的：每一位顾客你都亲自认得，他们的口味、需要、钱袋子，全都摸得清清楚楚。你当真在那里做过工？卖过货？”
 
-「当真。从我还是个小姑娘的时候起——放学后的下午，还有放假的日子。父亲专门叫人给我打了一张小折梯，我好提着它到处走，爬上货架去。我是独生女，您知道。父亲很得意我乐意跟他一起干活。」
+“当真。从我还是个小姑娘的时候起——放学后的下午，还有放假的日子。父亲专门叫人给我打了一张小折梯，我好提着它到处走，爬上货架去。我是独生女，您知道。父亲很得意我乐意跟他一起干活。”
 
 她讲起这段童年往事时脸上那鲜活的神情，让杰罗姆·威灵直纳罕：自己方才怎么会觉得她面相不善。她看着像一根通了电的火线，仅此而已。而火线这种东西，天性里就长不成羽绒褥子。
 
@@ -2176,9 +2162,9 @@ He looked at her keenly to see the effect of his announcement. “I believe the 
 He saw by her expression that she did not know what a stock-girl was, that she did not realize what a privilege it was to be put at once in the coveted Cloak-and-Suits. But she rose at once. He liked the way she stood up, with one thrust of her powerful body. That was the way he liked to have salespeople get up, alertly, when a customer came in. It expressed willingness to serve and strength to give good service. The sale was half made, right there, he told his salespeople.
 
 ===Chinese===
-「呃……」他说，给自己腾出想一想的时间。「呃……」他把一本看着挺像官册的活页簿拉到手边，翻检起来，仿佛里面的内容跟安置眼前这位求职人有什么关系似的。其实那本子里装的无非是他在伯纳姆（Burnham）那阵子的几份旧报告。他脑子里掂量的，是料理眼下局面的上策。要不要先把她放进家具或者首饰那样出货慢的部门，等她混熟了再说？那是稳妥的、守成的路数。可只要有一条更快的路看着可行，他就不信稳妥守成那一套。再说这也算不得多大的冒险。她若是成不了气候，再把她调回桌布部去就是，毫发无伤。
+“呃……”他说，给自己腾出想一想的时间。“呃……”他把一本看着挺像官册的活页簿拉到手边，翻检起来，仿佛里面的内容跟安置眼前这位求职人有什么关系似的。其实那本子里装的无非是他在伯纳姆（Burnham）那阵子的几份旧报告。他脑子里掂量的，是料理眼下局面的上策。要不要先把她放进家具或者首饰那样出货慢的部门，等她混熟了再说？那是稳妥的、守成的路数。可只要有一条更快的路看着可行，他就不信稳妥守成那一套。再说这也算不得多大的冒险。她若是成不了气候，再把她调回桌布部去就是，毫发无伤。
 
-他锐利地看着她，要看看这一宣布的效果。「我看适合你的去处，」他说，「是女装外套部（Cloak-and-Suits）。我可以直接安排你做理货员，等你摸着门道。我一向认为，理货员的工作是推销术最好的训练。」
+他锐利地看着她，要看看这一宣布的效果。“我看适合你的去处，”他说，“是女装外套部（Cloak-and-Suits）。我可以直接安排你做理货员，等你摸着门道。我一向认为，理货员的工作是推销术最好的训练。”
 
 他从她的表情看出，她并不知道理货员是干什么的，也没意识到一上来就被安进人人眼热的女装外套部是多大的体面。可她立刻站了起来。他喜欢她站起来的那个样子——那具有力的身躯一挺而起。店员在顾客进门时警觉地一跃而起，就该是那样，他一向喜欢。那副姿态里写着服务的意愿，和把服务做好的力气。买卖到这一步就算成了一半——他就是这么嘱咐店员们的。
 
@@ -2192,13 +2178,13 @@ By George! She was ready to step right into it this minute. She slipped off her 
 He said casually, as if making talk, “I happened to see you watching our window-dresser at work as you came in. What was your impression of what he was doing?”
 
 ===Chinese===
-「我今天就能上工。」她说，「我原本不知道……我只盼着……兴许。我穿了一件黑裙子，就是备着，万一您可能……」
+“我今天就能上工。”她说，“我原本不知道……我只盼着……兴许。我穿了一件黑裙子，就是备着，万一您可能……”
 
 好家伙！她这就万事俱备，此刻就能走马上任。她褪下那件剪裁考究的外套，露出一身素净的黑哔叽连衣裙。
 
-「行啊，你要是愿意，今天就来。」他漫不经心地说。她摘下帽子，露出一头漂亮的深色头发，夹着几绺灰白。
+“行啊，你要是愿意，今天就来。”他漫不经心地说。她摘下帽子，露出一头漂亮的深色头发，夹着几绺灰白。
 
-他像闲谈似的随口说：「我碰巧看见你进门时，正看我们布置橱窗的师傅干活。你觉得他干的活儿怎么样？」
+他像闲谈似的随口说：“我碰巧看见你进门时，正看我们布置橱窗的师傅干活。你觉得他干的活儿怎么样？”
 
 ===Original===
 She said seriously, reflectively, “Well, Mr. McCarthy always seems to me to put too many things in his windows. I’ve thought a good many times that if he chose his things with more care and had fewer it might catch the eye better.”
@@ -2210,15 +2196,13 @@ She said seriously, reflectively, “Well, Mr. McCarthy always seems to me to p
 “You bet your life you will,” said the proprietor of the store inaudibly. Aloud he said, “The cloakroom for salespeople is at the other end of the second floor. If you’ll put your things there and come back here, I’ll take you to your department and introduce you to Miss Flynn.”
 
 ===Chinese===
-她认真地、思忖着答道：「这么说吧，麦卡锡先生在我看，橱窗里摆的东西总是太多。我不止一次想过，他要是挑东西再用心些、摆得再少些，兴许更抓人的眼睛。」
+她认真地、思忖着答道：“这么说吧，麦卡锡先生在我看，橱窗里摆的东西总是太多。我不止一次想过，他要是挑东西再用心些、摆得再少些，兴许更抓人的眼睛。”
 
-「嗬，老天爷！」威灵先生心里大吃一惊。嘴上却不动声色：「咱们还没谈工钱呢。理货员起头一礼拜只有十块钱，你是知道的。」
+“嗬，老天爷！”威灵先生心里大吃一惊。嘴上却不动声色：“咱们还没谈工钱呢。理货员起头一礼拜只有十块钱，你是知道的。”
 
-「那可比一个子儿都没有强多了。」她语气坚定地说，「我们还有一点积蓄，撑到我起步不成问题。兴许我学这一行，还能学得不慢。」
+“那可比一个子儿都没有强多了。”她语气坚定地说，“我们还有一点积蓄，撑到我起步不成问题。兴许我学这一行，还能学得不慢。”
 
-「那还用说，你准能。」这家商店的店主无声地说。出声则是：「店员的更衣室在二楼另一头。你把东西搁在那儿再回到这儿来，我带你去你的部门，把你介绍给弗琳小姐（Miss Flynn）。」
-
----
+“那还用说，你准能。”这家商店的店主无声地说。出声则是：“店员的更衣室在二楼另一头。你把东西搁在那儿再回到这儿来，我带你去你的部门，把你介绍给弗琳小姐（Miss Flynn）。”
 
 ===Original===
 When Jerome Willing came back to his office he stood for a while motionless, frowning down at his desk. “Yes, of course it was preposterous,” he told himself. He’d known her less than half an hour﻿—all the same he’d backed those crazy hunches of his before﻿—it had paid him to play his hunches! And if something like that *did* pan out﻿ ﻿… he fell once more into a reverie. She was just the kind of woman he was looking for, mature, with a local following, somebody the women of the town trusted. He could hear their voices plain, “Ask Mrs. Knapp to step here a minute, won’t you please? She has such good taste, I’d trust her judgment.﻿ ﻿…” And she’d be tied up so tight with a sick husband and family of children there’d be no chance of someone snatching her away and marrying her just after he’d taught her the job. It would be *fun* to teach somebody who wanted to learn. Creative work﻿—it always came back to that if you were going to do anything first-rate. You took raw material and shaped it with your own intelligence. If only she might be the raw material! If she turned out to have only a little capacity to study and get information out of books as well as the character and personality he was pretty sure she had. Wilder dreams had come true. His thoughts ran on again to the future of the store﻿ ﻿… with a competent manager keeping the wheels and cogs running smoothly﻿ ﻿… with him to do the buying﻿ ﻿… small lots at a time﻿ ﻿… every fortnight﻿ ﻿… quick sales﻿ ﻿… rapid turnovers that made low profits possible. With Nell handling the advertising campaign as only an intelligent college woman could, with just the right adaptation of those smart modern methods of hers to this particular small town they were serving. She was a first-rater, Nell was! It always had been fun to work with her even before they were married! And what a lark to work with her now! Good thing for Nell too! It had been asking a great deal of a real, sure-enough businesswoman like Nell to give it all up for *Kinder*, *Küche*, and *Kirche*. Nell had been willing, had been happy, had loved having the babies, had made them all happy. But now the children were both going to school it stood to reason she’d find time hang heavy on her hands, whipstitch that she was! And life in a small town was Hades if you didn’t have lots of work to do in spite of the big lawns and comfortable roomy homes. As far as that went, life anywhere was Hades if you didn’t have a job your size. You could see Nell had thought of all that (though she had been too good a sport to speak of it) by the way she had grabbed at this chance to get back into the old work, the work she’d loved so, and done so well at Burnham’s. Now if this Mrs. Knapp would only come through!
@@ -2228,7 +2212,7 @@ He brought himself up short again.﻿ ﻿… What a kid he was to let his imag
 The clock in the National Bank opposite began striking. Jerome glanced at it and saw with astonishment that the hands pointed to twelve o’clock. Time to go home to lunch. As he got his hat and coat, he was wondering whether he had wasted a forenoon or whether perhaps on the contrary.﻿ ﻿…
 
 ===Chinese===
-杰罗姆·威灵回到自己的办公室，有一阵一动不动地站着，皱眉俯视着办公桌。「是啊，这当然荒唐。」他对自己说。他认识她还不到半个钟头——话虽如此，他从前也不是没押过那些疯狂的直觉——押直觉可是给他赚过钱的！再说，万一那样的事*真*成了气候……他又一次坠入遐想。她正是他要找的那种女人：成熟，在本地有人望，是城里女人们信得过的人。那些声音他都能真真切切听见：「麻烦请纳普太太过来一下，好不好？她品味那么好，她的眼光我信得过……」再说她被一个卧病的丈夫、一群孩子拴得那么牢，绝不会有人趁他刚教会她这一行，就把她抢走娶走。教一个真心想学的人，那才*叫有意思*。创造性的工作——要想干出一流的事，绕来绕去总归绕回这一条：你拿来生料，用自己的智识把它塑造成形。但愿她就是那块生料！但愿她除了他颇有把握的那些品格与个性之外，哪怕只再添上一点点钻研的能耐、一点点从书本里掏学问的能耐也好。比这更狂的梦都有成真的时候。他的思绪又淌向商店的前景……有一位得力的经理，让大小齿轮平顺运转……进货归他管……一次一小批……每半个月一趟……卖得快……周转快，薄利才做得起。广告归内尔主持，拿出只有聪明练达的大学女人才有的那套本事，把她那些漂亮的新式手法恰如其分地安到他们服务的这座小城上来。内尔是头一等的人物！就连结婚以前，跟她共事也一向是件乐事！如今再跟她一起干，更是多大的快活！这对内尔也是桩好事！当初要内尔这么一个货真价实的女生意人，为了*Kinder*、*Küche*、*Kirche*（孩子、厨房、教堂）把这一切全撂下，实在是要求太高了。内尔是情愿的，是快活的，真心欢喜生养孩子，把一家子都弄得快快活活。可如今两个孩子都上学了，像她那么个手脚麻利、一阵风似的人，按理说这双手一闲下来，日子准要坠得发慌！再说小城的日子，任凭草坪再大、宅子再宽敞舒适，没有一大堆活儿干，那就是冥府。话又说回来，无论在哪里，手里没有一份配你分量的工作，日子都是冥府。看得出来，这些内尔全想到了（只是她那人太爽利大度，不肯说出口）——瞧她一把抓住这个机会重返老本行的劲头就知道了：那门她在伯纳姆商店干得那么欢、又那么出色的老本行。如今只盼这位纳普太太真能成器！
+杰罗姆·威灵回到自己的办公室，有一阵一动不动地站着，皱眉俯视着办公桌。“是啊，这当然荒唐。”他对自己说。他认识她还不到半个钟头——话虽如此，他从前也不是没押过那些疯狂的直觉——押直觉可是给他赚过钱的！再说，万一那样的事*真*成了气候……他又一次坠入遐想。她正是他要找的那种女人：成熟，在本地有人望，是城里女人们信得过的人。那些声音他都能真真切切听见：“麻烦请纳普太太过来一下，好不好？她品味那么好，她的眼光我信得过……”再说她被一个卧病的丈夫、一群孩子拴得那么牢，绝不会有人趁他刚教会她这一行，就把她抢走娶走。教一个真心想学的人，那才*叫有意思*。创造性的工作——要想干出一流的事，绕来绕去总归绕回这一条：你拿来生料，用自己的智识把它塑造成形。但愿她就是那块生料！但愿她除了他颇有把握的那些品格与个性之外，哪怕只再添上一点点钻研的能耐、一点点从书本里掏学问的能耐也好。比这更狂的梦都有成真的时候。他的思绪又淌向商店的前景……有一位得力的经理，让大小齿轮平顺运转……进货归他管……一次一小批……每半个月一趟……卖得快……周转快，薄利才做得起。广告归内尔主持，拿出只有聪明练达的大学女人才有的那套本事，把她那些漂亮的新式手法恰如其分地安到他们服务的这座小城上来。内尔是头一等的人物！就连结婚以前，跟她共事也一向是件乐事！如今再跟她一起干，更是多大的快活！这对内尔也是桩好事！当初要内尔这么一个货真价实的女生意人，为了*Kinder*、*Küche*、*Kirche*（孩子、厨房、教堂）把这一切全撂下，实在是要求太高了。内尔是情愿的，是快活的，真心欢喜生养孩子，把一家子都弄得快快活活。可如今两个孩子都上学了，像她那么个手脚麻利、一阵风似的人，按理说这双手一闲下来，日子准要坠得发慌！再说小城的日子，任凭草坪再大、宅子再宽敞舒适，没有一大堆活儿干，那就是冥府。话又说回来，无论在哪里，手里没有一份配你分量的工作，日子都是冥府。看得出来，这些内尔全想到了（只是她那人太爽利大度，不肯说出口）——瞧她一把抓住这个机会重返老本行的劲头就知道了：那门她在伯纳姆商店干得那么欢、又那么出色的老本行。如今只盼这位纳普太太真能成器！
 
 他又一次急急勒住了自己。……由着想象这样滔滔滚下去，自己多孩子气啊——可一分钟后，他已经在盘算，他和内尔该多乐意点拨一个一点就通的学生：教她怎样用显微镜检验衣料，怎样看出一件做工考究的衣裳好在哪里，等她一路做到管理岗位，再教她怎样统带她手下的姑娘们……唉，罢了，这多半只是一场烟斗里冒出来的幻梦——而他的精明，足够把这梦掖在心里不讲。
 
@@ -2252,7 +2236,7 @@ He was pleased to have his wife point out what had already occurred to him, the 
 
 他不以为然地摇头。“不行，没门儿，”他说，“一上来劲儿就这么足的人，向来难摆弄。什么都想自己作主。”
 
-妻子点破了他心里早已盘算过的事——他们同纳普太太各自经济处境的悬殊，给了他们一把掐住她的死把柄——他听了很受用。“我看她不会难摆弄，也不会要你不想给的待遇——家里放着那么多非保住饭碗不可的理由呢，”内尔说。不过她跟杰罗姆一样有颗生意人的脑袋，也同样觉得在这么单薄的地基上哪怕垫一丝指望都是空中楼阁，于是也泼上自己那份冷水，给他们的期望做审慎的降温。“可是个毫无经商阅历的女人！操持了十五二十年家务的女人，干别的什么都没用。”
+妻子点破了他心里早已盘算过的事——他们同纳普太太各自经济处境的悬殊，给了他们一把掐住她的死把柄——他听了很受用。“我看她不会难摆弄，也不会要你不想给的待遇——家里放着那么多非保住饭碗不可的理由呢，”内尔说。不过她跟杰罗姆一样有颗生意人的脑袋，也同样觉得在这么单薄的地基上哪怕垫一丝指望都是空中楼阁，于是也泼上自己那份冷水，给他们的期望做审慎的降温。“可是个毫无经商阅历的女人！操持了十五到二十年家务的女人，干别的什么都没用。”
 
 ===Original===
 “I forgot to tell you,” said Jerome, “that she had worked some before she was married. Her father keeps the store in Brandville. I looked him up. Very good rating. She may get some of her ability from him. Those country-store men sometimes acquire a real business hunch. But see here, how can her family manage if she’s away all day? I didn’t feel like asking her. But I wondered if she could be depended on. There’s nothing more of a bother in a store than somebody who is always having to miss a day.”
@@ -2282,15 +2266,13 @@ He remembered suddenly that the man was now a bedridden cripple, cooled down, pu
 
 他猛地想起这人如今已是个卧床的残废，火气退了下去，把烟斗放回嘴里，出声说道：“这样吧，过个把礼拜，你到女装外套部去转转，亲自对她有个印象。”
 
----
-
 ===Original===
 Miss Flynn, the veteran head saleswoman in the Cloak-and-Suits told Mrs. Willing that the new employee was a wonder, and that the way she had taken hold made them all sit up. “She’s just eating it up, Mrs. Willing, just eating it up. She’s learned her stock quicker than anybody you ever saw, as if she loved it. Now I never expect a stock-girl to know where things are inside the first week; they do *well* if they do. But Mrs. Knapp﻿—every minute there wasn’t a customer on hand, would she fluff up her hair and get out her vanity box or put her head together with the other girls, turning their backs on the stairs﻿—not much! Mr. Willing had told her the way he’s told every stock-girl we’ve tried, that the first thing to do was to learn her stock and she went to it as if ’twas to a wedding! With never a word from me, she just tore off into the stock-cabinet every chance she got. First off, she made a list of the things, the way they hung and then as she worked I could see her look at her piece of paper, her lips moving, just like a kid learning a spelling lesson. And yet for all she was so deep in that, she’d keep her eye out for customers﻿—yes, she did! You wouldn’t believe a *stock-girl* would feel responsible about customers, would you, Mrs. Willing, when there’s nothing in it for her? But for a fact she’d keep poking her head out of the stock-cabinet to make sure nobody had come in; and once I saw her, when she didn’t know I was looking, spot a customer coming up the stairs, and go to stir up that lazy Margaret Donahue to get busy, and she reading a novel under the counter the sly way she does behind my back!” Miss Flynn perceived that she had wandered from the sequence of her narrative and added now, “Well, by studying her work like that, it wasn’t three days﻿—really, I mean it, Mrs. Willing, not *three days* before she knew where every cloak and suit in this entire department was hung, or if it had been sold. I heard Ellen O’Hern that can’t remember a *thing* ask her to bring out that blue knit cape with the astrachan collar, and Mrs. Knapp say to her, in a nice quiet tone, so the customer couldn’t hear, ‘That was sold day before yesterday, don’t you remember, to Mrs. Emery,’ and go and get a blue broadcloth cape with a white wool collar that was the closest thing to the other cape. And Ellen O’Hern made the sale too. It was a good choice. I asked Mrs. Knapp how she ever happened to think of picking out just that and she said the customer just looked to her as though that blue broadcloth would be her style. I believe she slept nights on that list of stock she made and said it over as she did her hair in the morning. Lovely hair she’s got, hasn’t she, if she *is* so very plain in the face. And yet look at the style of her! Sometimes I think that the plain ones have more style than the pretty ones, always.”
 
 Before she had finished this aphorism, her Celtic wit perceived that her Celtic fluency had led her into what was rather a difficult position when she considered that she was talking with that important personage, the young and very pretty wife of the proprietor; and her Celtic tongue added smoothly, without so much as a comma, “though of course there *are* certain lucky people that have all of everything.” She smiled meaningly as she spoke, and told herself with an inward grin that she had got out of that pretty well, if she did say so.﻿ ﻿…
 
 ===Chinese===
-女装外套部的资深售货主管弗琳小姐（Miss Flynn）告诉威灵太太，新雇来的那个是个奇才，她上手的那股劲头让全部门的人都竖起了眉毛。“她简直是着了迷，威灵太太，着了迷。她摸清货品比您见过的谁都快，就像爱那些货爱得不行。我从来不指望一个理货员头一个礼拜里就能记住东西都在哪儿；真做到了就算*不错*的了。可纳普太太呢——眼前一没顾客的当儿，你道她会不会拢拢头发、掏出粉盒来，或是跟别的姑娘们凑在一块儿咬耳朵、拿后背冲着楼梯？才不呢！威灵先生跟她交代的话，跟交代给我们试用过的每个理货员的一模一样：头一件事就是把货品摸熟。她扑上去干的那架势，倒像是赶着去赴婚礼！不用我多一句嘴，她一得空就一头扎进货柜里去。起头，她把货品开了张单子，照着悬挂的次序记，干着活的时候，我瞧得见她瞅那张纸条，嘴唇一劲儿动，活像个背拼写课的小学生。可她尽管一头扎得那么深，还分得出神来照应顾客——是的，真有这事！您想得到吗，一个*理货员*，对顾客也上心担责，威灵太太，要知道这对她可半点儿好处都没有？可千真万确，她老是从货柜里探出脑袋来，看看有没有人进来；有一回，她不晓得我在瞧着，看见一位顾客上楼来了，就过去戳那个懒骨头玛格丽特·多诺霍（Margaret Donahue），催她赶紧招呼——那一位呢，正躲在柜台底下看小说呢，那股偷偷摸摸的劲儿，跟背着我时一模一样！就这么着，照她那么个钻研法，不到三天——真的，我不是说着玩，威灵太太，*不到三天*，全部门每一件外套、每一套套装挂在哪儿、卖没卖掉，她全都门儿清。我听见埃伦·奥赫恩（Ellen O’Hern）——她可是*什么都*记不住的——请她把那件阿斯特拉罕毛领的蓝色针织斗篷拿出来，纳普太太好声好气地跟她说，声音压得低低的，顾客听不见：‘那件前天就卖掉了，您不记得了吗，卖给了埃默里太太（Mrs. Emery），’说完就去取来一件蓝宽幅呢的斗篷，白领子是白羊毛的，跟原来那件最相近。那笔生意埃伦·奥赫恩也做成了。挑得地道。我问纳普太太，她怎么会偏偏想到挑那一件，她说，瞧那位顾客的样子，那件蓝宽幅呢正配她的风格。我看她夜里睡觉都搂着那张货单，早上梳头还在心里背呢。她头发多好啊，是不是，脸*是*生得太平常了点儿。可你瞧她那份气派！有时候我想，长相平常的女人反倒比漂亮女人更有气派，一向如此。”
+女装外套部的资深售货主管弗琳小姐（Miss Flynn）告诉威灵太太，新雇来的那个是个奇才，她上手的那股劲头让全部门的人都竖起了眉毛。“她简直是着了迷，威灵太太，着了迷。她摸清货品比您见过的谁都快，就像爱那些货爱得不行。我从来不指望一个理货员头一个礼拜里就能记住东西都在哪儿；真做到了就算*不错*的了。可纳普太太呢——眼前一没顾客的当儿，你道她会不会拢拢头发、掏出粉盒来，或是跟别的姑娘们凑在一块儿咬耳朵、拿后背冲着楼梯？才不呢！威灵先生跟她交代的话，跟交代给我们试用过的每个理货员的一模一样：头一件事就是把货品摸熟。她扑上去干的那架势，倒像是赶着去赴婚礼！不用我多一句嘴，她一得空就一头扎进货柜里去。起头，她把货品开了张单子，照着悬挂的次序记，干着活的时候，我瞧得见她瞅那张纸条，嘴唇一劲儿动，活像个背拼写课的小学生。可她尽管一头扎得那么深，还分得出神来照应顾客——是的，真有这事！您想得到吗，一个*理货员*，对顾客也上心担责，威灵太太，要知道这对她可半点儿好处都没有？可千真万确，她老是从货柜里探出脑袋来，看看有没有人进来；有一回，她不晓得我在瞧着，看见一位顾客上楼来了，就过去戳那个懒骨头玛格丽特·多诺霍（Margaret Donahue），催她赶紧招呼——那一位呢，正躲在柜台底下看小说呢，那股偷偷摸摸的劲儿，跟背着我时一模一样！”弗琳小姐察觉自己说岔了叙事的次序，接着又补道：“就这么着，照她那么个钻研法，不到三天——真的，我不是说着玩，威灵太太，*不到三天*，全部门每一件外套、每一套套装挂在哪儿、卖没卖掉，她全都门儿清。我听见埃伦·奥赫恩（Ellen O’Hern）——她可是*什么都*记不住的——请她把那件阿斯特拉罕毛领的蓝色针织斗篷拿出来，纳普太太好声好气地跟她说，声音压得低低的，顾客听不见：‘那件前天就卖掉了，您不记得了吗，卖给了埃默里太太（Mrs. Emery），’说完就去取来一件蓝宽幅呢的斗篷，白领子是白羊毛的，跟原来那件最相近。那笔生意埃伦·奥赫恩也做成了。挑得地道。我问纳普太太，她怎么会偏偏想到挑那一件，她说，瞧那位顾客的样子，那件蓝宽幅呢正配她的风格。我看她夜里睡觉都搂着那张货单，早上梳头还在心里背呢。她头发多好啊，是不是，脸*是*生得太平常了点儿。可你瞧她那份气派！有时候我想，长相平常的女人反倒比漂亮女人更有气派，一向如此。”
 
 这句高论还没落地，她的凯尔特机智便觉察到，她的凯尔特利口已把她带进了相当尴尬的境地——想想看，谈话的对象可是店主人年轻貌美的太太，一位非同小可的人物；于是她的凯尔特舌头又圆滑地接上一句，中间连个逗号都没打：“不过当然啦，*确实有*那么些有福气的人，样样都占全了。”说话时她意味深长地一笑，心里暗暗得意，自问这一手补救得还算漂亮，就算她自己夸自己也罢。……
 
@@ -2326,8 +2308,6 @@ Aloud she said, “I’m going to suggest to Mr. Willing that you let her have 
 
 “可不是嘛，可怜的人！可怜的人！”弗琳小姐立刻满口应道，一副悲悯的腔调。但尽管如此，那位年轻太太不动声色的观察，多少还是隐隐传到了她心里。威灵太太安的什么心？她可不喜欢没干系的人到她部门里来嗅来嗅去。说到底，威灵太太算老几？不就是个管广告的女人嘛，是不是？这么关心纳普太太，图的是什么？莫不是又想撵走一个忠心耿耿的花白头发的老雇员，就像旁的部门已经干过的那样？她的爱尔兰血沸腾起来。到时候自有一番话讲在前头。……
 
----
-
 ===Original===
 A few days later, “We were mistaken about that Mrs. Knapp, Mr. Willing,” said Miss Flynn somewhat belligerently. “Mrs. Willing said you wanted to have me try her out in saleswork, so I gave her a salesbook yesterday, and explained how to record sales and all, and turned her loose at the noon hour. But she hasn’t got the stuff in her. I’m sure of it.”
 
@@ -2351,8 +2331,6 @@ Miss Flynn went off, walking softly, and well satisfied.
 果然如她所料，威灵先生听着，嘴角往下撇，眉毛高高扬起。他低头望着自己在吸墨纸上画的那幅几何图样，默默想了一会儿，若有所思地咬着下嘴唇的一角。然后他郑重其事地说：“我看我还是亲自找纳普太太谈一谈的好。打烊的时候让她进来一趟，劳驾。”
 
 弗琳小姐脚步轻轻地下去了，心里十分受用。
-
----
 
 ===Original===
 He had made a point of not speaking to Mrs. Knapp except for a casual salutation since he had taken her up to the Cloak-and-Suits three weeks before, and now as she came into the office he looked at her hard to see what the experience had done for her, and make out if he could gather from her aspect, attitude, voice and intonation anything like the rich illustrative commentary which Miss Flynn had involuntarily given him.
@@ -2434,7 +2412,7 @@ She looked at him earnestly now and spoke seriously, “Mr. Willing, there is s
 “Oh, her husband is only a clerk in Camp’s Drug Store! They haven’t much money. She’d never have felt she could afford two. If she’d taken the bright sporty one she’d have had to wear it for a year. And I know her husband and children wouldn’t have liked it.”
 
 ===Chinese===
-这会儿她一脸恳切地望着他，郑重地说：“威灵先生，有一件事让我不安，我想说给您听。我顺顺当当做成了两三笔生意，随后进来一位顾客，是沃纳太太（Mrs. Warner），兴许您认得，来看羊毛衫。素净的、单色的、老派的那种我们刚巧没货，不过弗琳小姐说您订了一批，这一两天就到。沃纳太太要的正是那种。可她在玻璃陈列柜里看上了另一件，翠绿色带珠灰条纹的鲜亮货，就是小姑娘们配灰色双绉百褶裙、珠灰色长袜和凉鞋穿的那种，那件东西勾住了她的眼。我知道她穿上准难看死了——她四十五十之间，人相当富态——就是那种鞋跟总穿得歪塌的女人。我劝她等素色的到货再说。我想她到最后会更满意，也更愿意再上我们店里来。可弗琳小姐觉得，我竟放她空手走了没做成生意，大错特错。”
+这会儿她一脸恳切地望着他，郑重地说：“威灵先生，有一件事让我不安，我想说给您听。我顺顺当当做成了两三笔生意，随后进来一位顾客，是沃纳太太（Mrs. Warner），兴许您认得，来看羊毛衫。素净的、单色的、老派的那种我们刚巧没货，不过弗琳小姐说您订了一批，这一两天就到。沃纳太太要的正是那种。可她在玻璃陈列柜里看上了另一件，翠绿色带珠灰条纹的鲜亮货，就是小姑娘们配灰色双绉百褶裙、珠灰色长袜和凉鞋穿的那种，那件东西勾住了她的眼。我知道她穿上准难看死了——她四十到五十岁之间，人相当富态——就是那种鞋跟总穿得歪塌的女人。我劝她等素色的到货再说。我想她到最后会更满意，也更愿意再上我们店里来。可弗琳小姐觉得，我竟放她空手走了没做成生意，大错特错。”
 
 “您怎么不试着把两件都卖给她呢？”商人试探着问。
 
@@ -2544,8 +2522,6 @@ He had sent her away, as he had intended, well satisfied with life, and as she w
 
 他把她送走了；如他所愿，她走时对生活心满意足。而她一路走向自己的工作，心里也正翻检着这份满足的几条缘由。孩子们长进得出奇地好，她想，深情地记起今早吻别时他们那副可爱模样：海伦还穿着衬裙在梳头，刚洗过的红扑扑的小脸仰向她这位高个子母亲；亨利一边蹬他那条小裤子，一边高声念那本可笑的谜语书——莱斯特从玛蒂那儿给他借来的；斯蒂芬从莱斯特的被褥底下探出脑袋，活像一只小鸡把绒毛冠顶从老母鸡翅膀底下钻出来！斯蒂芬睡在楼下，挨着父亲的床，一张小折叠床，白天正好塞进莱斯特的床底下。早晨他总要爬到莱斯特床上去缠磨。她在楼上穿衣裳，常听见爷儿俩有说有笑。莱斯特自然有的是闲工夫享受这类亲热，反正不必赶早给谁张罗早饭。斯蒂芬呢，似乎跨过了人生中某一道坎，比先前省心多了。玛蒂·法纳姆一向就说，斯蒂芬那些淘气劲儿，兴许长着长着自己就熬过去了！她说孩子五六岁之间往往如此。
 
----
-
 ===Original===
 As always she was the first of the selling force in at the doors of the Emporium and the first in her department. She loved this tranquil taking possession of the day’s work. It was one of the reasons why she breakfasted at the cafeteria. She liked to check up on all the necessary, before-opening-time activities, and be sure they were all finished in good shape by the time the first customer came in. This was not really her business of course, but as she always willingly lent a hand, the stock-girls and cleaning women did not object. This morning she found that the stock-girls had not finished taking off the covers, and at once began to help, reminding the stock-boy over her shoulder about the thorough morning airing which Mr. Willing thought so important.
 
@@ -2598,8 +2574,6 @@ Mrs. Knapp’s day had begun.
 
 纳普太太的一天开始了。
 
----
-
 ===Original===
 That evening after supper they had the comfortable game of whist which had come to be one of the family institutions of late. Lester had taught Helen and Henry how to play and after Stephen was in bed in his little cot, sociably close to them, they usually moved into the next room for a rubber. Evangeline thought that she thought it rather a foolish waste of time; but she did not demur, because she did not like to refuse poor Lester anything that would lighten his dreary life. She had liked to play cards in her youth and found that she had still quite a taste for the game. She played well, too, and usually held good hands. Henry had, it now appeared, inherited from her considerable “card sense” and with her as a partner, they more than held their end up. Lester and Helen, notoriously absentminded, often made fearful mistakes, which set them all into gales of laughter and advanced the cause of their opponents notably. One of the family jokes was the time when Lester, holding only one trump, had triumphantly led it out as a sneak lead!
 
@@ -2609,8 +2583,6 @@ That evening after supper they had the comfortable game of whist which had come 
 那天晚上吃过晚饭，一家人打了几局舒舒服服的惠斯特牌——近来这已成了这个家的一项老规矩。莱斯特教会了海伦和亨利打法，等斯蒂芬在那张小床上睡下——那床亲亲热热地挨在他们近旁——他们照例挪进隔壁房间去打一轮。伊万杰琳自认为她是觉得这未免愚蠢地虚掷光阴；可她并不反对，因为凡是能给可怜的莱斯特那暗淡日子添点亮色的事，她都不忍回绝。她年轻时爱打牌，如今发觉自己对这个玩法仍颇有兴致。她打得也好，手里的牌通常不坏。如今才看出来，亨利从她这儿继承了相当可观的“牌感”，同她搭档，两人把自家那一头撑得绰绰有余。莱斯特和海伦是出了名的心不在焉，常犯可怕的错，惹得全家笑成一阵风，还大大推进了对手的“大业”。一家人的笑谈之一，就是那一回莱斯特手里只剩一张主牌，竟把它当作“偷袭的一攻”，得意洋洋地率先打了出去！
 
 “只要莱斯特和孩子们乐在其中，也就……”伊万杰琳一面想，一面麻利地发牌，自己也玩得畅快——她同亨利这会儿已经连胜三局了。
-
----
 
 ===Original===
 She did not know that they were all frightfully uneasy that evening. Stephen had been coming in and out of the house all day, and just the instant before Mother was expected, they discovered that on one occasion he must have climbed up on the sofa with his muddy rubbers! There were lumps of crumbling, drying mud all up and down it. They were wildly brushing it off when they heard Mother’s quick strong step on the porch and had scurried to cover. There were lots of lumps left yet. Suppose Mother should see them.
@@ -2629,8 +2601,6 @@ And never said a word. Never noticed a thing! Just sat there for a moment, think
 九点钟敲响时，海伦和亨利起身要去睡了。而母亲……哎呀！……她恍恍惚惚地踱了一会儿，竟走过去在沙发上坐下了！
 
 却一个字也没说。一点儿也没察觉！只在那里坐了一会儿，想事，接着跳起身来，在她的店务记事本里——她每个念头都条理分明地记在本子上——记了一笔！孩子们吻过父母道晚安、上楼去时，一双双亮晶晶的眼睛无声地互相传话：这运气，还了得吗！
-
----
 
 ===Original===
 It had come to her, right out of nowhere, as one’s best thoughts always come, that the thing to do with that black, fur-trimmed velours-de-laine cloak was to sell it to Mrs. Prouty in place of the fur coat which she coveted so and couldn’t possibly afford. It would actually, honestly, look better on Mrs. Prouty’s too-rounded dumpy figure than the fur coat. Her conviction was instantly warm! The earnest words came rushing to her lips. She heard herself saying fervently, “You see, Mrs. Prouty, a fur coat has no *line*. The only people who look well in one are the flat, long, bean-pole variety. But a well-cut, well-tailored coat like this﻿ ﻿… just see how that flat, strap trimming carries the eye up and down and doesn’t add to the bulk. And those great fur cuffs and collar give all the *richness* of the fur coat without the.﻿ ﻿…” Oh, she knew she could do it! She could just see Mrs. Prouty’s wistful eyes brightening, her anxious face softening into satisfaction and content.
@@ -2655,8 +2625,6 @@ His father’s accident had made no impression on his emotions. Events that did 
 生活重新安排的一片忙乱里，谁也顾不上多照看斯蒂芬，他呢，在这份无人看管的自由里简直如鱼得水。他一向把他那小小而艰辛的人生行驶在自己的一条航线上，一条他竭力想摆得同家里其余人的航道平行、永不相交的线。在斯蒂芬的经验里，同旁人接触从来就意味着麻烦——只有亨利和海伦例外。如今大人们几乎忘了他这个人的存在，他享受着前所未有的人生，身上那件连体裤又脏又皱，让泼洒的蛋黄和冷凝的培根油浆得硬邦邦的。
 
 父亲遭的那场意外，在他的情感上没留下任何印象。凡是不直接落到斯蒂芬本人头上的事，从来就不会在他的情感上留下任何印象。新局面中唯一让他感兴趣的元素，是妈妈好像把泰迪忘了个一干二净。这可是大事。斯蒂芬因此很高兴父亲从屋顶上摔了下去，把两条腿全摔断了——大概是这么回事吧。只要父亲躺在床上，他就搅扰不了任何人，哪怕家里只剩他跟斯蒂芬两个人的时候。
-
----
 
 ===Original===
 For, after a time, they were left alone. When the sick man began to improve so that he was conscious, and later, occasionally out of pain, there were hours when the round of volunteer neighbors and helpers thinned out, when he was left in his bed in the dining-room, a glass of water, a book, something to eat and the desk-telephone on a table by his side, with instructions to telephone if he needed anything.
@@ -2694,8 +2662,6 @@ During one of those respites when he lay, scarcely daring to breathe, there came
 
 在那样一次间歇里，他躺着，几乎不敢喘气，自坠落以来头一遭有了一种切身的感受。他恰好头朝屋里侧躺着，有一刹那，他看见了这间屋子——看见它本来的样子：人间生活的一部分，而不单是他这场无尽垂死的一幅背景！地板上坐着斯蒂芬，脏兮兮的，没人照管，正玩着他的泰迪熊！他脸上的神情让莱斯特想起了什么……一件仿佛开了头的事，一件他本想继续下去的事。可恰在那时伊娃拂了拂他的枕头，这一眼对那场他把自己掷出来的人生的回望，便消融在他肉痛的熔岩里了。
 
----
-
 ===Original===
 Little by little, some unsuspected and implacable vitality hidden in his body slowly pushed him, groaning and unwilling, out of the living death which he still so passionately desired to make dead death. The weeks passed, he suffered less. He lay passive and empty, staring up at the ceiling, counting and cataloguing all the small blemishes and stains in the plaster. A little strength seeped slowly back into his body. One day he found that he could read for a few moments at a time. He became aware of the life that went on about him. Chiefly it was Stephen’s life, because Stephen was generally in the foreground of the room.
 
@@ -2709,8 +2675,6 @@ Lester began to look down at the child as he played about the floor, watched lan
 莱斯特开始低头看这孩子在地板上玩耍，无精打采地端详他那张圆圆的、好斗的脸——如今几乎总是脏的，不过在他这个父亲看来，倒不像他记忆里那样总是一团阴沉沉的煞气。可是转念他又想（这是偶尔挤上他注意来的缓慢念头之一），他从前见斯蒂芬，无不是在同权威积极交战的时候。
 
 “我从前还从没见过我哪个孩子光是活着的样子呢，”他沉思道。他躺在床上，面前照例摊开一本书，可他的目光越过书页，落在那远远更有趣的景象上——他这个从未被发现过的小男孩。
-
----
 
 ===Original===
 His first voluntary move back towards life was on the day when he had his talk with Stephen about his Teddy.
@@ -2882,7 +2846,7 @@ And yet﻿—his sense of fairness made him take up the cudgels for Eva﻿—it 
 
 无声无息地，在一阵充盈他全部意识的完整的领悟里，莱斯特明白了斯蒂芬为什么从来没有试过告诉母亲。
 
-然而——他的公平感又驱使他替伊娃执戈上阵——她的主意原也不算多不讲道理。泰迪确实脏到了天下东西所能脏到的极限。孩子就得保持干净，随他们乐意不乐意。倘若泰迪被一个出猩红热的孩子玩过呢？那就只好给他弄干净了，不是吗？这样看来，他方才那般郑重其事地向斯蒂芬许诺、说泰迪不乐意的事一件也不会落到他头上，倒是做过头了，是向一时夸张的冲动屈服了。
+然而——他的公平感又驱使他替伊娃执戈上阵——她的主意原也不算多不讲道理。泰迪确实脏到了天下东西所能脏到的极限。孩子就得保持干净，随他们乐意不乐意。倘若泰迪被一个出猩红热的孩子玩过呢？那就只好给他弄干净了，不是吗？这样看来，他方才那般郑重其事地向斯蒂芬许诺、说凡是他不乐意的事一件也不会落到泰迪头上，倒是做过头了，是向一时夸张的冲动屈服了。
 
 ===Original===
 But as a matter of fact Teddy never had been near scarlet fever or anything else contagious. And even if he had, weren’t there ways of dry-cleaning and disinfecting that would leave the personality of the toy intact? You didn’t have to soak it in a tub of soapy water. What was the matter with wrapping it in an old cloth and baking it in the oven, as you do with bandages you want to sterilize. If anybody had had the slightest idea that Stephen felt as he did.﻿ ﻿… *But nobody had!* And that was the point.
@@ -3590,8 +3554,6 @@ He answered with an impressive manner of his own, “Appreciate it! I’m the fe
 
 他也拿出一副郑重其事的派头答道：“领会！我正是那个顶领会的人！告诉你吧，法纳姆太太，斯蒂芬·纳普是个非常了不起的孩子。我拿一枚五分镍币跟你打赌，只要给他的机会对路，他将来会比这全城的任何人都有出息。”
 
----
-
 ===Original===
 As she walked home, Mattie thought how funny it was to hear a man going on like a mother, standing up for the least promising of the children!
 
@@ -3732,8 +3694,6 @@ Mother held it so (Helen went through the pantomime), she brought it down with a
 
 妈妈是这么握的（海伦把这出哑剧比划了一遍），手腕轻轻一抖、往下一带，*这样*，然后呢。……“哦，好哇！好哇！我知道了！”她喊起来，蹦个不停。“*我*知道了。磕完以后她把它翻过来，裂口朝上，然后往开里*撬*。再给我一只蛋。”
 
----
-
 ===Original===
 
 Well, it certainly was a far cry from those early fumbling days, wasn’t it, to now, when both she and Father could crack and separate an egg with their eyes shut and one hand tied behind their backs, so to speak; when they thought nothing of turning out in a Saturday morning a batch of bread, two pies, and enough cookies to last them a week. They didn’t even talk about their cooking much any more, just decided what they were going to make and went ahead and made it, visiting together as they worked like a couple of magpies chattering.
@@ -3754,8 +3714,6 @@ Father often told her poetry as she stepped to and fro; the kitchen seemed to he
 
 > “如今，通往提尔纳诺（Tir na n’Og）的路，千条万条，条条奔行，”
 
----
-
 ===Original===
 
 > “Keen as are the arrows
@@ -3770,8 +3728,6 @@ Father often told her poetry as she stepped to and fro; the kitchen seemed to he
 
  一般锐利。”
 
----
-
 ===Original===
 
 > “Waken, lords and ladies gay!
@@ -3785,8 +3741,6 @@ Father often told her poetry as she stepped to and fro; the kitchen seemed to he
  
 
  快快到绿林里去吧！”
-
----
 
 ===Original===
 
@@ -3988,8 +3942,6 @@ And on Saturday nights, as he reached for some book to take to bed with him, Les
 
  朴素信条，无论忙碌还是安歇，
 
----
-
 ===Original===
 
 > But for those obstinate questionings
@@ -4053,7 +4005,7 @@ And on Saturday nights, as he reached for some book to take to bed with him, Les
 
 ===Chinese===
 
-> “而是为了那些执拗的诘问，
+> 而是为了那些执拗的诘问，
  
 
  对感官与身外之物的诘问，
@@ -4266,8 +4218,6 @@ Why, Henry didn’t have a single one of those things, not one. And he was eleve
 
 可是您瞧，这些东西亨利一样也没有，一样也没有啊。而他已经十一岁了。
 
----
-
 ===Original===
 
 That afternoon when the children came home, he waited till they had unpacked their minds of the school-news, and then asked casually, “Say, Henry, wouldn’t you like to have a puppy to bring up? I used to think the world of my dog when I was your age.”
@@ -4387,8 +4337,6 @@ It had been as easy as that.
 他们又接着打了起来。
 
 事情就这样，轻而易举地成了。
-
----
 
 ===Original===
 
@@ -4588,7 +4536,7 @@ But he did not see it. He saw Stephen’s fiery little nature at grips with itse
 
 他父亲满怀着同情，看他一路艰辛，向自己头脑里那片没有地图的丛林深处跋涉。他多么肯咬牙撑着啊，这小家伙！他冲自己那只不听号的右手摆出的那副深受冒犯的义愤模样，又多么叫人心疼！做父亲的半是好笑、半是怅惘地自语：“可怜的老伙计！咱们谁没打那儿经过！头一回明白过来，自己的右手原来是有限的、会出错的——那个滋味多难受！”
 
-接着刮过一阵热带狂风般骤起的急脾气风暴——斯蒂芬跺脚，咬牙，气得红一阵紫一阵，指望凭蛮力降服那件家什——他父亲为这个无声地笑得直颤。等斯蒂芬大声骂了一句“该死的老玩意儿！”把打蛋器横着摔过厨房，他则识相地把眼睛垂到自己的织补活上。他觉得出斯蒂芬猛然记起父亲在场，提心吊胆地朝他瞟了一眼。他专挑这个当口，又俯下身去凑着烤箱门，直勾勾端详米布丁那副温吞呆板的笑脸。
+接着刮过一阵热带狂风般骤起的急脾气风暴——斯蒂芬跺脚，咬牙，气得红一阵紫一阵，指望凭蛮力降服那件家什——他父亲为这个无声地笑得直颤。等斯蒂芬大声骂了一句“该死的老玩意儿！”把打蛋器横着摔过厨房，他则识相地把眼睛垂到自己的织补活上。他觉得出斯蒂芬猛然记起父亲在场，提心吊胆地朝他瞟了一眼。他专挑这个当口，又俯下身去凑着烤箱门，直勾勾端详米布丁那副温吞呆板的面孔。
 
 可他什么也没看见。他看见的是斯蒂芬那团火辣辣的小天性正同它自己角力，他在无声地给他助阵：“上啊，斯蒂维（Stevie）！咬住它！把它吃掉！”他对结局的关切，已到了发疼、几乎叫人心惊的地步。斯蒂芬会赢，还是会撒手？那股给他们惹来那么多悲惨麻烦的狠巴巴的倔劲底下，到底有没有真货色？还是说，那不过是可恶——如世上安德森太太之流的多数人所想的那样？他把一根针举到亮处，煞有介事地穿针引线。其实他真正望着的，是叉开两条结实的腿站在那儿、怒冲冲瞪着那柄仰面朝天却得胜了的打蛋器的斯蒂芬。尽管他满心同情地掂量着这一刻的分量，莱斯特的横膈膜还是叫憋住的笑颤个不停。裹在粉红格子布连体裤里的、气吞宇宙的斯蒂芬！
 
@@ -4692,8 +4640,6 @@ He wondered what made Stephen ask such a question. The child usually was quick e
 
 他纳闷斯蒂芬怎么会问出这样一个问题。这孩子平日里捉摸你的意思，一向够快。他把轮椅摇进食品间，没看见斯蒂芬站了片刻，转过身，悄悄地出了屋。等他回来发觉人没了，莱斯特想，多半是上楼另找玩具去了。
 
----
-
 ===Original===
 
 Stephen felt very queer inside, sort of shaky and trembly. He had never felt like that before. And the queerness went all over him so that he couldn’t be sure that he wasn’t making up a queer face that Father would ask him about. The first thing to do was to get away where nobody would see him. He turned away, trying to pretend to walk carelessly and went into the empty dining-room.
@@ -4737,8 +4683,6 @@ But Father would think he had been crying and would ask him why. How could Fathe
 他似乎在那儿坐了很久，直到一点一点地，他觉出那股虚劲儿从腿里退了出去，那份空从身体里退了出去。他现在得回爸爸那儿去了，不然爸爸该纳闷他在哪儿了。
 
 可是爸爸会以为他哭过，会问他为什么。爸爸要是看见他腮帮子上的湿，怎么分辨得出呢？斯蒂芬宁死也不肯试着告诉任何人他身上发生了什么。他压根儿不知道自己身上发生了什么。他可以用手把腮帮子上的湿擦掉。对，这就行了。那爸爸就永远不会知道了。他抡起两只拳头，使足劲儿擦眼睛、擦腮帮子，等他觉得一点潮气也不剩了，才手脚并用地倒退着爬回饭厅。这还是他爬进来时的那间屋子吗？简直没法相信！它看上去多不一样啊。斯蒂芬自己也觉得多不一样啊。像是完完全全另一个斯蒂芬。这么轻！这么干净！这么亮堂！他仿佛一点分量也没有了，走路像飘在空气里。什么东西在斯蒂芬眼里都不是原来的样子了。墙壁和家具都带着一副活泼欢喜的神气。他朝它们挥了挥手，飘着进了厨房。
-
----
 
 ===Original===
 
@@ -4896,8 +4840,6 @@ Lester stirred involuntarily a hair’s breadth. Stephen felt the movement and h
 
 莱斯特不由自主地动了有一根头发丝那么点儿。斯蒂芬觉出了这一动，眼睛霎时间睁得老大。起初，那只是肉体上的一次睁开，浅浅的，空空的。随后，还没等睡意把他整个收走，他认出了父亲，于是那一切造就了小男孩斯蒂芬的东西，从他眼睛里照耀出来，像一支将熄的蜡烛临灭前腾地一亮。那一望是给莱斯特一个人的。斯蒂芬一动也不动，用他眼睛里的、唇边的、整张焕然放光的小脸上那至美的笑，把自己满怀爱意地交给了父亲。
 
----
-
 ===Original===
 
 Long after the burning little spirit had gone elsewhere, leaving the inert, deep-breathing, warm, small body on the paralyzed knees, his father sat there, his lips quivering.
@@ -5054,7 +4996,7 @@ But Margaret’s dress did not progress very rapidly. At a quarter of four Matti
 And then, right out of a clear sky, came the unheralded thunderbolt of a new idea﻿—how could it have come like that! She had not thought of the Knapps, not once all that day. She had been wrapped up in her work and in the children; yet the minute she had thought of Eva’s name﻿ ﻿… it was all there, as though she had been studying over them for weeks! Everything in her head had shucked together different, like when you look in a kaleidoscope and give it a shake, and there’s a new design. Why! Why! One thing after another came to her﻿ ﻿… how could it be she had never thought of it before? It was so plain now﻿ ﻿… why, yes!
 
 ===Chinese===
-可玛格丽特的裙子进展得不很快。到三点一刻，玛蒂还有袖子没裁出来，而且她*非*得把心思聚到袖子上不可，因为她的细麻纱买得不够，腋下还得镶拼条。“洛伦，你带吉米出去跑着玩一会儿，好不好，这才是好孩子。妈妈得把这个赶出来。”
+可玛格丽特的裙子进展得不很快。到三点三刻，玛蒂还有袖子没裁出来，而且她*非*得把心思聚到袖子上不可，因为她的细麻纱买得不够，腋下还得镶拼条。“洛伦，你带吉米出去跑着玩一会儿，好不好，这才是好孩子。妈妈得把这个赶出来。”
 
 “天哪！换了伊万杰琳·纳普（Evangeline Knapp），这裙子早就裁好、粗缝停当了……”
 
@@ -5084,7 +5026,7 @@ She hurried so that she was puffing as she went up the porch steps of the Knapp 
 ===Chinese===
 “那些香料饼干，亨利吃了受用吗？”她问。
 
-“当然受用，”莱斯特（Lester）说，“如今他吃什么都将就！亨利那副弱肠胃，像是整个儿长过去了。我跟他说，他吃起东西来活像一头狼。医生说，孩子临近十来岁的时候，有时候确实会把那些小时候的毛病长过去。”
+“当然受用，”莱斯特（Lester）说，“如今他吃什么都受用！亨利那副弱肠胃，像是整个儿长过去了。我跟他说，他吃起东西来活像一头狼。医生说，孩子临近十来岁的时候，有时候确实会把那些小时候的毛病长过去。”
 
 “哦，是，临近十来岁的时候，”玛蒂说。
 
@@ -5158,13 +5100,11 @@ She got up now, with a long breath, and silently took herself off.
 
 见她没跟上这套话，他又落到实处添了一句：“再说，缺了那一整套合格证书，我照样找不着教职，就像我没法挂牌行医一样。如今大学要你是博士。随便哪所十字街口的中学，也不会看一眼这样一个人——十五年前在州立大学（the State University）念过三年，打那以后一直在一家百货公司里把账记得一败涂地。”
 
-玛蒂认出了这一切无可辩驳的份量。“是，我明白。”她凄然说。
+玛蒂认出了这一切无可辩驳的分量。“是，我明白。”她凄然说。
 
 “玛蒂可真是个没学问、不切实际的老娃娃！”莱斯特想。
 
 她这才站起身，长长出了一口气，一声不响地走掉了。
-
----
 
 ===Original===
 Although it was long past time to start supper, she did not go home. She went straight down to Willing’s and into the Cloak-and-Suits. Eva was busy with customers as usual. “Everybody wants Eva to wait on them,” thought Mattie, sitting down heavily. Her eyes were fixed on Evangeline. What a splendid woman she was, and, now she had some money to spend on her clothes, what a stylish-looking woman! There wasn’t anybody in town could hold a candle to her. Mattie made these reflections automatically. These were always the first thoughts which came to her when she saw Eva.
@@ -5230,8 +5170,6 @@ Mrs. Knapp rolled up a fashionably wide sleeve and showed a clean, white upper 
 
 纳普太太（Mrs. Knapp）卷起一只时兴的宽袖口，露出一段白净的上臂。“梅里特医生（Dr. Merritt）总算找到治法了，”她说，“他在一个医学年会上听说的一种新药膏。一抹就灵。我一点儿湿疹也没再犯——哎呀，都记不得多久了！这事拖了他老大工夫才想起来，可他总算办到了。”
 
----
-
 ===Original===
 It was half-past five when Mrs. Farnham left the store, but still she did not start home. “*Let* them wait for supper!” she thought, desperately. What was supper compared to some other things! She hurried heavily along towards Dr. Merritt’s house, hoping to goodness he would be in.
 
@@ -5256,7 +5194,7 @@ He had long suspected that well-meaning Mrs. Farnham did a good deal of “poor
 ===Chinese===
 医生注意到，她说这话的时候声音发颤。她心肠多好啊，把别人的难处这样放在心上。
 
-他犹豫了一下。跟外人谈论自己的病人，本来全不是他的习惯，更别说法纳姆太太这样一位话匣子。可是近来他几次三番想过：莱斯特·纳普要想有起色，就得发起一场运动，把家人同情那眼咕嘟咕嘟直冒的泉眼给堵干。这一路运动他经验老到，可他从来安不下心来认这个必要。“该死的家人和他们那份同情！”他常常不耐烦地说，“他们‘可怜查理’呀、‘可怜玛丽’呀，把病人念叨进攻墓里的，比我们当医生送走的还多。”
+他犹豫了一下。跟外人谈论自己的病人，本来全不是他的习惯，更别说法纳姆太太这样一位话匣子。可是近来他几次三番想过：莱斯特·纳普要想有起色，就得发起一场运动，把家人同情那眼咕嘟咕嘟直冒的泉眼给堵干。这一路运动他经验老到，可他从来安不下心来认这个必要。“该死的家人和他们那份同情！”他常常不耐烦地说，“他们‘可怜查理’呀、‘可怜玛丽’呀，把病人念叨进坟墓里的，比我们当医生送走的还多。”
 
 他早就疑心，一片好心的法纳姆太太在纳普家没少干“可怜莱斯特”的营生。没准儿这正是拦她一拦的机会，好让她的脑筋顺着一条新道儿跑起来。当然，他得记住，跟她说话要用最简单、最初步的字眼。她实在差不多算个文盲。
 
@@ -5310,8 +5248,6 @@ Another look came into her eyes, an imploring, imploring look. She clasped her h
 
 另一种神色进了她的眼睛，一种恳求的、恳求的神色。她哀告地合起双手。“哦，*医生*！”她发着颤的声音向他央告。
 
----
-
 ===Original===
 From her eyes, from her voice, from her beseeching attitude, from her trembling hands, he took in her meaning﻿—took it in with a tingling shock of surprise at first. And then with a deep recognition of it as something he had known all along.
 
@@ -5331,8 +5267,6 @@ Mattie heard someone stirring in the house. “I must go! I must go!” she said
 
 ===Chinese===
 玛蒂听见屋里有人起动了。“我得走了！我得走了！”她哼哼着说。她一瘸一拐地顺小径走出去。那天下午她连赶了几趟，两只脚已赶得像牙疼一样地疼。
-
----
 
 ===Original===
 Half an hour later they had to come out and call the doctor to supper, fairly to shout in his ear he was so sunk in his thoughts, the evening paper lying unread across his knees.
@@ -5356,7 +5290,7 @@ The children joined in the talk till nine o’clock, and long after they were in
 
 ===Chinese===
 
-纳普太太得知自己将接任弗琳小姐职位的当天晚上，海伦和她父亲做了一份芦笋尖煎蛋饼——妈妈最爱的晚饭菜——来庆祝，亨利则被打发得一路小跑，去安杰洛蒂冰淇淋店买回一块香草、巧克力混装的砖形冰淇淋。那天晚上他们没打惠斯特牌。一家人只是围坐着把这件事翻来覆去地谈论，夸赞妈妈，一遍又一遍地听讲弗琳小姐侄女家里那几桩三重蒙福的喜事——正是那几桩事引得她离了职。“当然啦，这事伤心得很，伤心得很！”妈妈提醒他们。“那几个没了娘的可怜孩子！什么都——*什么都*弥补不了他们这样的损失。”
+纳普太太得知自己将接任弗琳小姐职位的当天晚上，海伦和她父亲做了一份芦笋尖煎蛋饼——妈妈最爱的晚饭菜——来庆祝，亨利则被打发得一路小跑，去安杰洛蒂冰淇淋店买回一块香草、巧克力混装的砖形冰淇淋。那天晚上他们没打惠斯特牌。一家人只是围坐着把这件事翻来覆去地谈论，夸赞妈妈，一遍又一遍地听讲弗琳小姐侄女家里那几桩三重蒙福的变故——正是那几桩事引得她离了职。“当然啦，这事伤心得很，伤心得很！”妈妈提醒他们。“那几个没了娘的可怜孩子！什么都——*什么都*弥补不了他们这样的损失。”
 
 可这句体面话并没有给欢庆投下阴影。对孩子们来说，弗琳小姐不过是一段久远而不讨人喜欢的传说；对当年的莱斯特来说，她也曾是个特别的眼中钉。至于那位他们全然不识的侄女——不，妈妈没法叫那桩影影绰绰的亡故往他们的生活里投下的不是阳光。他们反倒愈发起劲地盘算起来：要是能有一辆福特车，礼拜天全家一块儿下乡去野餐，能做多少事啊——连爸爸也去！他们谈论海伦想上哪所大学。他们谈论亨利最喜欢哪一种自行车。
 
@@ -5392,7 +5326,7 @@ The wideness of this thought, the blackness of the night, the unwonted prone pas
 
 哎呀！她浑身一阵战栗，心里琢磨着，说不定有朝一日她不但能做本部的主任，还能做那一整层楼的总管呢。凭一道预感的闪光，她独自静静躺在那里，忽然明白了晋升之路已在面前敞开，她能够踏稳脚步、一步一步走向成功，把她心爱的孩子们带在身边，为他们拼尽全力，并深深感激自己终于有能力给予他们那些她一直那样可悲而无可奈何地盼着他们能拥有的东西。
 
-这念头的辽阔、夜的漆黑、她那精力充沛的身体少有的俯卧的静止，一齐作用于她，酿成一种奇异的柔婉心绪。她觉得自己几乎又像个姑娘了，……正做着梦。
+这念头的辽阔、夜的漆黑、她那精力充沛的身体少有的平卧的静止，一齐作用于她，酿成一种奇异的柔婉心绪。她觉得自己几乎又像个姑娘了，……正做着梦。
 
 ===Original===
 
@@ -5445,8 +5379,6 @@ Without waking, Lester drew a long breath, turned over easily in bed, drew up hi
 是她出了声响吗？是烛光搅扰了他一下吗？
 
 莱斯特并没有醒，长长吸了一口气，在床上轻巧地翻了个身，又自然又灵便地蜷起双膝，一条胳膊甩到被子上，重新沉入了酣睡。
-
----
 
 ===Original===
 
@@ -5586,9 +5518,7 @@ What could she do? Her native energy rose up blindly, staggering, like a courage
 
 ===Chinese===
 
-“*主啊，我恳求你……将这样的倾注于我们心中。……*”不行，她祈祷不来。她无法命令自己的头脑达到祈祷所要求的那种连贯。自前一夜起便不断充塞她头脑的那些念头，一团团打着旋刮过她的注意，像被龙卷风驱赶的鸟群——“母亲的位置就在孩子身边——”这话她听过多少回——又说过多少回。这样反抗它，她是个坏女人。反抗也于她无益。那她还能怎么样？她绕着牢房狂奔了一圈又一圈，用双手捶打那些锁死的门。总得有人留下来持家、照看孩子们、把家撑起来。而莱斯特若治好了，他就不能了。四肢健全的男人当然做不了这样的活计。这种事谁也没听说过。男人得出去挣钱养家。人家会怎么说？人家会笑。人家会取笑孩子们。取笑莱斯特。取笑她。人家当然会认为，这事她本就该抢着自己做。人人都听过她说，一个做母亲的多……他们也挪不到别的城市去，挪到没人认得他们的什么别的地方去。她唯一的机会就在这儿，就在这儿！
-
----
+“*主啊，我恳求你……将这样的……倾注于我们心中。……*”不行，她祈祷不来。她无法命令自己的头脑达到祈祷所要求的那种连贯。自前一夜起便不断充塞她头脑的那些念头，一团团打着旋刮过她的注意，像被龙卷风驱赶的鸟群——“母亲的位置就在孩子身边——”这话她听过多少回——又说过多少回。这样反抗它，她是个坏女人。反抗也于她无益。那她还能怎么样？她绕着牢房狂奔了一圈又一圈，用双手捶打那些锁死的门。总得有人留下来持家、照看孩子们、把家撑起来。而莱斯特若治好了，他就不能了。四肢健全的男人当然做不了这样的活计。这种事谁也没听说过。男人得出去挣钱养家。人家会怎么说？人家会笑。人家会取笑孩子们。取笑莱斯特。取笑她。人家当然会认为，这事她本就该抢着自己做。人人都听过她说，一个做母亲的多……他们也挪不到别的城市去，挪到没人认得他们的什么别的地方去。她唯一的机会就在这儿，就在这儿！
 
 ===Original===
 
@@ -5634,7 +5564,7 @@ So he resigned himself to a brooding, astringent day when he woke up one morning
 
 可裁定者又不总是天气。有时他刚睁开眼，当天选定的同伴就已守在他身旁，而他对可见世界领会的，还不比那天花板的白色空茫和那几处熟悉的斑渍更多——它们到这时已经是他头脑的一部分了。当天的同伴他并不总是欢迎，尤其当那看不见的魂灵不过把他自己性情的色彩复读一遍、还加深几度的时候——正是为了逃离这色彩，他才那么乐于追随一种更明亮、更虎虎有生气的气质吹响的号角与凯歌。可他已经明白，想改写当天的命数，几乎是无用的。他固然能够轻而易举地、机械地把那一大群有福的人——那些能把他自己永远说不出的东西替他唱出来的人——唤许多个到心里来；可他听得见的，在他深心的核心里真正听得见的，只有那钦定的一个声音。
 
-于是，一天早晨他醒来，眼睛还没睁开，就听见——他便认了命，听凭这一天是个阴郁、苦涩的日子。
+于是，一天早晨他醒来，眼睛还没睁开，便认了命，听凭这一天是个阴郁、苦涩的日子，因为他听见：
 
 ===Original===
 
@@ -5708,8 +5638,6 @@ But he knew that he did not really believe this clean, trenchant ruthlessness, a
 
 可他知道，这套干净利落、刀刀见血的狠话，他自己并不真信；他把自己臭骂了一顿，骂的是那股他怎么也杀不死的、哭哭啼啼的多愁善感。
 
----
-
 ===Original===
 
 Then Stephen turned over and opened his eyes. Why, there was Father up and dressed already! He scrambled hastily to his knees, “You didn’t lace your shoes, did you?” he cried roughly and threateningly. That was a service to Father which he had taken for his very own. He would have killed Henry or Helen if they had dared to do it.
@@ -5734,7 +5662,7 @@ Father usually read aloud to them on such evenings, and they wouldn’t have mis
 
 ===Chinese===
 
-那天晚上，是伊万杰琳（Evangeline）接连第二天一吃过晚饭就上床了。她说她正设法靠加倍的睡眠和一剂剂奎宁，把一场流感压下去。母亲不在的时候，莱斯特和孩子们就不打惠斯特牌（whist）——不管是她累了、早早上床的晚上，还是她留在楼下商店里盘货、同威灵先生和太太（Mr. and Mrs. Willing）一道料理新到货品的晚上。惠斯特牌是同母亲连在一起的；她常对他们说，她不在的晚上不必白白虚度，还说她甚至乐意换换花样，拿个明手凑一局；可只要她不在场，他们从不把牌拿出来。
+那天晚上，是伊万杰琳（Evangeline）接连第二天一吃过晚饭就上床了。她说她正设法靠加倍的睡眠和一剂剂奎宁，把一场流感压下去。母亲不在的时候，莱斯特和孩子们就不打惠斯特牌（whist）——不管是她累了、早早上床的晚上，还是她留在楼下商店里盘货、同威灵先生和太太（Mr. and Mrs. Willing）一道料理新到货品的晚上。惠斯特牌是同母亲连在一起的；她常对他们说，她不在的晚上不必白白虚度，还说他们换换花样，拿个明手凑一局也会玩得开心；可只要她不在场，他们从不把牌拿出来。
 
 这样的晚上，父亲照例念书给他们听，这份乐趣他们拿什么都不肯换。那天晚上他念的是一个押韵的滑稽故事，讲一个农夫，一个冬夜里从自家谷仓边上被大风刮跑，提着一盏乱晃的风灯，一路出溜下两英里的山坡，才收得住脚。这是他们顶顶喜欢的一篇，每听一回，笑得比一回更凶。
 
@@ -5854,8 +5782,6 @@ Helen went to sleep that night, still feeling the great hug Father had given her
 
 那天夜里海伦入睡时，还感到父亲给她的那一个紧紧的拥抱。她从没觉得父亲这样爱过她。
 
----
-
 ===Original===
 
 Downstairs before he went to bed her father, turning over the pages of a book, was reading,
@@ -5896,8 +5822,6 @@ It caught in an instant. It flared up like guncotton, all over its surface. It c
 
 它一下子就着了。整幅布面腾地烧起来，像火棉一样。它一路坠下来……朝斯蒂芬那毫无知觉、仰着的脸可怕地坠下来……火焰落在那嫩肉上！
 
----
-
 ===Original===
 
 Stephen’s father found himself standing by the bed, snatching the curtain to one side, crushing out the flames between his hands. His wheel chair still stood by the open door.
@@ -5909,8 +5833,6 @@ The draught between the two open windows now blew out the candle abruptly. In th
 斯蒂芬的父亲发觉自己正站在床边，一把将窗帘拽向一旁，两只手把火攥灭。他的轮椅还停在那扇敞开的门边。
 
 两扇敞窗之间的穿堂风，这时猛地把蜡烛吹灭了。黑暗里，那扇门砰的一声巨响，关上了。
-
----
 
 ===Original===
 
@@ -5968,8 +5890,6 @@ Well, what was he to do, now that he knew he could get well?
 
 那么，既然知道了自己好得了，他该怎么办？
 
----
-
 ===Original===
 
 He knew beforehand that there was nothing he could do. Life had once more cast him out from the organization of things.
@@ -5989,8 +5909,6 @@ And Eva.﻿ ﻿… He gave a deep groan as he thought of Eva﻿—Eva who love
 他想起亨利同他的小狗蹦跳奔跑的样子，两个一路雀跃，抖落四射的青春的光芒。他又想起亨利躺在床上的样子，在旧生活的最后一个傍晚——白得吓人，缩作一团，被抽干了生气，正是他们全家从前都以为亨利命里逃不掉的那种光景。
 
 还有伊娃（Eva）……他一想到伊娃，就发出一声深深的呻吟——伊娃爱着他恨的那份活计，老老实实按世界标给它的那副一本正经的荒唐价钱，把它照单全收——再把那只高飞的强隼重新关回谷仓院子，眼睁睁看她发怒、委顿，撕她自己的心，也撕孩子们的心！
-
----
 
 ===Original===
 
@@ -6028,8 +5946,6 @@ Presently he struggled up to the air again and looked about him. There must be s
 
 过了一会儿，他又挣扎着浮上水面，四下张望。总得有一条出路。除了废物，谁都能想出个法子，把一家人全救下来。他必须什么都想到，一样不漏；必须按部就班，把所有的可能挨个儿巡一遍。他不能这样歇斯底里地失了方寸。他必须做个男子汉，驾驭住处境。
 
----
-
 ===Original===
 
 Would it be possible for both of them to work, he and Eva? Other parents did sometimes. The idea was that with the extra money you made you hired somebody to take care of the children. If before his accident anyone had dreamed of Eva’s natural gift for business, he would have thought the plan an excellent one. But it was only since his accident that he had had the faintest conception of what “caring for the children” might mean. Now, now that he had lived with the children, now that he had seen how it took all of his attention to make even a beginning of understanding them, how it took all of his intelligence and love to try to give them what they needed, spiritually and mentally﻿ ﻿… no!
@@ -6054,7 +5970,7 @@ And he did have bread for them. He did not pretend he had not. He had found that
 
 好吧，兴许不会是安德森太太。那就让他想想能想到的顶好的人吧。也许是一个好脾气的年轻家务女工，待孩子们和气，纵容，温柔。他想起自己把全部注意力弯向孩子们的那一个个漫长的钟头，为了懂得他们，看清他们是哪一样的孩子，想清楚他们此刻最需要什么——不是好脾气和纵容顺口给的那些过眼的小快活，而是给他们最深处的真粮食。他想起自己怎样把同他们一个钟头又一个钟头的贴身相处，当作望进他们头脑和心里的门径；怎样把同他们一起干活，当作科学家经营一座试验站，积累数据，好给他的智力去排比整理，使他的决定不光有爱，还公正而有远见。他想起自己怎样在琐碎机械活计带来的那种有福的心神闲暇里，翻来覆去琢磨这些数据，照着某样新到手的凭据想一遍、再想一遍——那个好脾气的、雇来的年轻姑娘如今在哪儿呢，随她多么纵容、多么温柔？“你没法*雇*个人来给你的孩子当爹娘！”他又想了一遍，激愤地。孩子生到世上，是问你要饼来的。你若递给他们一块石头，那块石头倒不如拴在你颈项上，连你一同沉进海里，于你还好些。
 
-伊娃没有饼给他们——在这个末日大审的时辰，他看清了这一点，也不再装作没看清。伊娃能给他们炽烈的爱和一片赤诚，却既没有耐心，也没有理解。世上再没有一样牺牲，是她不肯欢欢喜喜为孩子做出来的——只有一样除外：同他们一起生活。这个他们试过了，试了可怕的十四年，也尝够了它带来的一切。那句志得意满、从来无人质疑的通则——“母亲天生是持家的人”——在他们这一案里，成了怎样一辆扎格纳特神车（juggernaut）啊！可怜的伊娃，被那车信徒们的鼓噪灌了迷魂汤，把自己投到它碾压的车轮底下——还把孩子们也一同拽了进去。这并不是因为伊娃没有竭尽全力。她差一点儿把自己累死。可她就像一个有天分的数学家，被人派去画一张画。
+伊娃没有饼给他们——在这个末日大审的时辰，他看清了这一点，也不再装作没看清。伊娃能给他们炽烈的爱和一片赤诚，却既没有耐心，也没有理解。世上再没有一样牺牲，是她不肯欢欢喜喜为孩子做出来的——只有一样除外：同他们一起生活。这个他们试过了，试了可怕的十四年，也尝够了它带来的一切。那句志得意满、从来无人质疑的通则——“母亲天生是当家人”——在他们这一案里，成了怎样一辆扎格纳特神车（juggernaut）啊！可怜的伊娃，被那车信徒们的鼓噪灌了迷魂汤，把自己投到它碾压的车轮底下——还把孩子们也一同拽了进去。这并不是因为伊娃没有竭尽全力。她差一点儿把自己累死。可她就像一个有天分的数学家，被人派去画一张画。
 
 而他，是有饼给他们的。他不装作没有。他已经发现，自己手里握着一些奇迹的饼，越是分出去，越变越大。打未经世事的青年时代以来头一遭，莱斯特对自己起了片刻的自豪，为他做成的一件事感到满意。他想起亨利，正常，康健，像一株茁壮的幼树苗那样生长。他想起海伦，像一棵许下丰收的小果树，绽开喷香的花；想起斯蒂芬，像一个强健的男子汉那样生长，有主意，有干劲，为自己的力气欢喜，还知道爱，是的，爱。斯蒂芬待他多好啊！就是那天早晨替他系鞋带的时候，那一副仰起脸来、把守护的忠心都化开了的眼神！
 
@@ -6074,7 +5990,7 @@ He knew this was impossible. The instant he tried to consider it, he knew it was
 > “父亲，父亲，你要到哪里去？
 > 哦，别走那么快！”
 
-好吧，还有一条简单明了的可能，一件自然的、正当的、人该做的事……他可以继续待在家里，把这个家撑起来——既然家里需要一个持家的人。
+好吧，还有一条简单明了的可能，一件自然的、正当的、人该做的事……他可以继续待在家里，把这个家撑起来——既然家里需要一个当家人。
 
 他知道这不可能。他刚试着去考虑它，就知道它同赤手空拳把一座山从路上推走一样不可能。他知道，从开天辟地起，一切就都布置好了，专叫这件事办不成。整个社会的每一个单元都会加入进来，合力叫它办不成——从妇女公会（Ladies' Guild）到公立学堂的孩子们。他若去杀人，去抢一家银行，都比把自己的智力交到最需要它的地方——他自己的家里、他自己的孩子们身上——来得容易。
 
@@ -6150,8 +6066,6 @@ At this he caught a passing glimpse far below the surface. He knew that it was n
 
 想到这里，他向水面底下的深处，瞥见了一闪而过的东西。他知道他将惹起的，不只是轻蔑，还有疑忌和惊惶。有一瞬间他懂了：这“传统”为什么容不得对它应得的敬意有半点冒犯，为什么宁可把他和他一家撕成一千块，也不肯容许对它的标准有一样偏差。那是因为，他转过的这个念头，触犯了神圣财物的威望。一个四肢健全的印第安勇士，居然想去指点年轻的人类，怎样不靠大宗的物质财物，就能造出丰厚、深邃、快乐的人生——这不止有失他的身份，这简直是动摇了对财物应有的全心全意的崇拜。这是异端。必须不惜一切代价扑灭。莱斯特听见了那个从无人疑心、从无人质疑的“传统”那威胁的低吼——它惊异竟有人胆敢哪怕只是起意碰它一碰。而他也知道了：自己不是那种站出来、招架这根大棒和这声低吼的男子汉。
 
----
-
 ===Original===
 
 He had thought he had experienced all the possible ways in which a man can feel contempt for himself. But there was another depth before him. For﻿—he might as well have the poor merit of being honest about it, and not hide behind Eva and the children﻿—he knew that he could stand that “oh﻿ ﻿…” as little as they, that he would turn feebly sour and bitter under it, as he had before, and blame other people for what was his own lack of endurance.
@@ -6176,8 +6090,6 @@ That was the kind of miserable cur he was. And now he knew it. He wiped the swea
 
 他就是这么一条可怜的癞皮狗。如今他知道了。他抹去脸上的汗，咬紧牙关，免得牙齿打颤。
 
----
-
 ===Original===
 
 They were chattering like those of a man cast adrift in a boat with only a broken paddle between him and the roaring leap of a cataract. The roaring was louder and louder in his ears as he felt himself helplessly drifting towards the drop. He had not been willing to look at it, had kept his eyes on the shores which he had tried so vainly to reach, struggling pitifully with his poor broken tool.
@@ -6197,8 +6109,6 @@ There was nothing but a formless horror of yelling whirlpools, which sucked him 
 这个念头带着他，猛地滑过了深渊边上那道邪恶的、发亮的曲线……他在坠落……坠落……
 
 什么都没有了，只剩一片无形无状的、嚎叫的漩涡的恐怖，把他吸了下去……
-
----
 
 ===Original===
 
@@ -6224,8 +6134,6 @@ It was not fast he would be walking. Or at all.
 
 他要走的路，快是谈不上的。走，也是谈不上的。
 
----
-
 ===Original===
 
 A robin chirped sleepily in the maple. It would soon be day. Lester got up, shuffled over to his wheel chair and sat down in it.
@@ -6233,8 +6141,6 @@ A robin chirped sleepily in the maple. It would soon be day. Lester got up, shuf
 ===Chinese===
 
 枫树上一只知更鸟睡意未消地啁啾了一声。天快亮了。莱斯特起身，趿拉着挪到轮椅跟前，坐了进去。
-
----
 
 ===Original===
 
@@ -6260,8 +6166,6 @@ Mr. Knapp with no comment rolled his chair back into the dining-room, and the d
 
 纳普先生一声不吭，摇着轮椅进了饭厅，医生随手关上了门。
 
----
-
 ===Original===
 In a few moments, Helen, very pale, with frightened eyes, came in to join the waiting women. She found them as pale as she, motionless in their chairs, her mother’s lips trembling. She sat down on a stool beside Aunt Mattie, who patted her shoulder and said something in a tremulous whisper which Helen did not catch. From the other room, from behind the closed door, came a low murmur of voices broken by long pauses. There was no other sound except Stephen’s shout as he played with Henry’s dog in the back yard.
 
@@ -6279,8 +6183,6 @@ Then, as though the doctor had been standing there all the time, his hand on the
 她又听见语声了吗？听见了。没有。隔壁房间没有一点声音。
 
 接着，仿佛医生自始至终就站在那儿、手搭在门把上似的，房门突然开了。
-
----
 
 ===Original===
 Now that the time had come the doctor found it hard to get the words out. He could not think of any way to begin. The three waiting women looked at him, imploring him silently to end their suspense.
@@ -6304,15 +6206,11 @@ When he finished he looked very grim and disagreeable, and, opening his case onc
 
 说完，他面色阴沉，样子非常难看，又一次打开药箱，开始在里头的一小瓶一小瓶药水中间胡乱摸索。天哪！一个正派人当初干吗要干行医这一行呢？
 
----
-
 ===Original===
 Back of him, through the open door, Lester Knapp could be seen in his wheel chair, his head fallen back on the headrest, his long face white, a resolute expression of suffering in his eyes.
 
 ===Chinese===
 在他身后，透过敞开的房门，可以望见莱斯特·纳普（Lester Knapp）坐在轮椅里，头向后仰在头靠上，长长的脸一片惨白，眼睛里是一副毅然承受痛苦的神情。
-
----
 
 ===Original===
 Mrs. Farnham began to cry softly into her handkerchief, her shoulders shaking, the sound of her muffled sobs loud in the hushed room.

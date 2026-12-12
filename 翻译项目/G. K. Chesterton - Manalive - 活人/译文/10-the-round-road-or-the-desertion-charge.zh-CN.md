@@ -1,4 +1,4 @@
-## III The Round Road; or, the Desertion Charge / 三　环球之路；或曰遗弃罪
+## III The Round Road; or, the Desertion Charge / 第三章　环球之路；或曰遗弃罪
 
 ===Original===
 Pym rose with sincere embarrassment; for he was an American, and his respect for ladies was real, and not at all scientific.
@@ -10,7 +10,7 @@ Pym rose with sincere embarrassment; for he was an American, and his respect for
 “Ignoring,” he said, “the delicate and considerable knightly protests that have been called forth by my colleague’s native sense of oration, and apologizing to all for whom our wild search for truth seems unsuitable to the grand ruins of a feudal land, I still think my colleague’s question by no means devoid of rel’vancy. The last charge against the accused was one of burglary; the next charge on the paper is of bigamy and desertion. It does without question appear that the defence, in aspiring to rebut this last charge, have really admitted the next. Either Innocent Smith is still under a charge of attempted burglary, or else that is exploded; but he is pretty well fixed for attempted bigamy. It all depends on what view we take of the alleged letter from Curate Percy. Under these conditions I feel justified in claiming my right to questions. May I ask how the defence got hold of the letter from Curate Percy? Did it come direct from the prisoner?”
 
 ===Chinese===
-「姑且不论，」他说，「我同事天生的演讲感所激起的那些微妙而可观的骑士式抗议，也向所有认为我们这场寻找真理的狂野之旅配不上这片封建国土的壮丽废墟的人致歉，我仍然认为我同事的问题绝非没有关·联（rel'vancy）。对被告的上一项指控是入室行窃；纸面上的下一项指控是重婚与遗弃。毫无疑问，辩方在力求驳回后一项指控时，实际已经认下了前一项。要么英诺森特·史密斯仍背着行窃未遂的指控，要么那一项已然炸飞；可他重婚未遂这项是板上钉钉了。这一切全看我们如何看待所谓珀西副牧师的那封信。在这种情况下，我认为行使我的提问权是正当的。请问辩方是从哪儿弄到珀西副牧师的信的？是直接来自囚徒本人吗？」
+「姑且不论，」他说，「我同事天生的演讲感所激起的那些微妙而可观的骑士式抗议，也向所有认为我们这场寻找真理的狂野之旅配不上这片封建国土的壮丽废墟的人致歉，我仍然认为我同事的问题绝非没有关·联（rel'vancy）。对被告的上一项指控是入室行窃；纸面上的下一项指控是重婚与遗弃。毫无疑问，辩方在力求驳回上一项指控时，实际已经认下了下一项。要么英诺森特·史密斯仍背着行窃未遂的指控，要么那一项已然炸飞；可他重婚未遂这项是板上钉钉了。这一切全看我们如何看待所谓珀西副牧师的那封信。在这种情况下，我认为行使我的提问权是正当的。请问辩方是从哪儿弄到珀西副牧师的信的？是直接来自囚徒本人吗？」
 
 ===Original===
 “We have had nothing direct from the prisoner,” said Moon quietly. “The few documents which the defence guarantees came to us from another quarter.”
@@ -415,7 +415,7 @@ When asked by Moon what was all his eye, he banged down behind the books again a
 “Oh yes, old chap, you quite clearly explained,” assented Mr. Gould with extraordinary volubility. “You’d explain an elephant off the doorstep, you would. I ain’t a clever chap like you; but I ain’t a born natural, Michael Moon, and when there’s an elephant on my doorstep I don’t listen to no explanations. ‘It’s got a trunk,’ I says.﻿—‘My trunk,’ you says: ‘I’m fond of travellin’, and a change does me good.’﻿—‘But the blasted thing’s got tusks,’ I says.﻿—‘Don’t look a gift ’orse in the mouth,’ you says, ‘but thank the goodness and the graice that on your birth ’as smiled.’﻿—‘But it’s nearly as big as the ’ouse,’ I says.﻿—‘That’s the bloomin’ perspective,’ you says, ‘and the sacred magic of distance.’﻿—‘Why, the elephant’s trumpetin’ like the Day of Judgement,’ I says.﻿—‘That’s your own conscience a-talking to you, Moses Gould,’ you says in a grive and tender voice. Well, I ’ave got a conscience as much as you. I don’t believe most of the things they tell you in church on Sundays; and I don’t believe these ’ere things any more because you goes on about ’em as if you was in church. I believe an elephant’s a great big ugly dingerous beast﻿—and I believe Smith’s another.”
 
 ===Chinese===
-「哦没错，老伙计，你解释得相当清楚，」古尔德先生以惊人的连珠炮附和道。「你就是能把门阶上那头大象也给解释没了，你真能。俺没你那么聪明；可俺也不是天生的傻子，迈克尔·穆恩，俺家门阶上蹲着一头大象的时候，俺可不听任何解释。『它长着个长鼻子，』俺说。——『那是俺的行李箱，』你说：『俺爱旅行，换换空气对身体好。』——『可这倒霉玩意儿还长着牙，』俺说。——『人家送的马克（'orse）可别挑剔牙口，』你说，『要感谢那在你诞生之日微笑的天恩与慈爱（graice）。』——『可它快有这房子那么大了，』俺说。——『那叫透-视，』你说，『还有距离的神圣魔法。』——『嗐，大象都吹鼻号跟末日审判似的了，』俺说。——『那是你自己的良心在跟你说话呢，摩西·古尔德，』你用一种「庄-严」（grive）而温柔的嗓音说。好啊，俺的良心不比你的少。礼拜天他们在教堂里讲的话，俺多半不信；你们这号事儿，你们讲起来跟做礼拜似的，俺也不信。俺相信大象是头又大又丑的危（dingerous）险野兽——俺还相信史密斯是另一头。」
+「哦没错，老伙计，你解释得相当清楚，」古尔德先生以惊人的连珠炮附和道。「你就是能把门阶上那头大象也给解释没了，你真能。俺没你那么聪明；可俺也不是天生的傻子，迈克尔·穆恩，俺家门阶上蹲着一头大象的时候，俺可不听任何解释。『它长着个长鼻子，』俺说。——『那是俺的行李箱，』你说：『俺爱旅行，换换空气对身体好。』——『可这倒霉玩意儿还长着牙，』俺说。——『人家送的马（'orse）可别挑剔牙口，』你说，『要感谢那在你诞生之日微笑的天恩与慈爱（graice）。』——『可它快有这房子那么大了，』俺说。——『那叫透-视，』你说，『还有距离的神圣魔法。』——『嗐，大象都吹鼻号跟末日审判似的了，』俺说。——『那是你自己的良心在跟你说话呢，摩西·古尔德，』你用一种「庄-严」（grive）而温柔的嗓音说。好啊，俺的良心不比你的少。礼拜天他们在教堂里讲的话，俺多半不信；你们这号事儿，你们讲起来跟做礼拜似的，俺也不信。俺相信大象是头又大又丑的危（dingerous）险野兽——俺还相信史密斯是另一头。」
 ===Original===
 “Do you mean to say,” asked Inglewood, “that you still doubt the evidence of exculpation we have brought forward?”
 
@@ -462,7 +462,7 @@ Moon regarded him with an expression of real or assumed surprise.
 “It ain’t one of the duties of man,” said Gould, “nor one of his pleasures, either, I can tell you. She takes the crumpet, does Lady Bullingdon at Penge. But it’s one of the duties of a prosecutor pursuin’ the innocent, blameless butterfly career of your friend Smith, and it’s the sime with all the others I mentioned.”
 
 ===Chinese===
-「那可不是人类的义务，」古尔德说，「俺告诉你，也不是人类的乐趣。她脑子有点开裂，这位彭奇的布林登夫人。可这是一个公诉人的义务——追查你那位朋友史密斯无辜而清白的花蝴蝶生涯；俺刚才点到的其他人，个个同理。」
+「那可不是人类的义务，」古尔德说，「俺告诉你，也不是人类的乐趣。她也算一绝，这位彭奇的布林登夫人。可这是一个公诉人的义务——追查你那位朋友史密斯无辜而清白的花蝴蝶生涯；俺刚才点到的其他人，个个同理。」
 
 ===Original===
 “But why do you bring in these people here?” asked Inglewood.
@@ -486,4 +486,4 @@ Moon regarded him with an expression of real or assumed surprise.
 Nothing but a faint groan from Michael broke the silence of the darkening room.
 
 ===Chinese===
-打破这渐渐暗下去的房间里的一寂静的，只有迈克尔的一声微弱呻吟。
+打破这渐渐暗下去的房间里一片寂静的，只有迈克尔的一声微弱呻吟。

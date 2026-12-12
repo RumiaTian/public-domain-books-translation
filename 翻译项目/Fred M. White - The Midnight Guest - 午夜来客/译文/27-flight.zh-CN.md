@@ -10,7 +10,8 @@ It was a long time before Lord Ravenspur replied. He paced up and down the studi
 “I begin to see my way,” he said. “It is not for my sake, but that of the child. I hope you will believe me when I say I am no coward. If it were six months hence I could laugh at the danger, because, whatever happened to me, I should have succeeded in my purpose. In six months’ time Vera will be of age. At the expiration of that period she can become a naturalized British subject. Then the Crown will look after her interests, and see that the estates which she will some day inherit are properly administered. Six months hence Vera will be her own mistress. She has already been informed what her mother is like, and she will know how to behave towards that woman. It will be a satisfaction for me to know that we have baffled those bloodthirsty wretches after all.”
 
 ===Chinese===
-“我开始看出门道来了，”他说。“这不是为了我自己，而是为了这孩子。我希望你们相信我这句话：我绝不是个懦夫。倘若是在六个月之后，我尽可以把危险付诸一笑，因为到那时，无论我自身遭遇到什么，我的目的都已达成。再过六个月，薇拉就成年了。期满之后，她便可以归化入英国籍。到那时，王室自会照看她的利益，确保她有朝一日继承的产业得到妥善管理。六个月后，薇拉就能自己做主了。她母亲是怎样一个人，她已经得知，她也知道该如何对待那个女人。倘若到头来我们终究挫败了那些嗜血的恶徒，于我便是一件快慰之事。”
+
+“我开始看出门道来了，”他说。“这不是为了我自己，而是为了这孩子。我希望你相信我这句话：我绝不是个懦夫。倘若是在六个月之后，我尽可以把危险付诸一笑，因为到那时，无论我自身遭遇到什么，我的目的都已达成。再过六个月，薇拉就成年了。期满之后，她便可以归化入英国籍。到那时，王室自会照看她的利益，确保她有朝一日继承的产业得到妥善管理。六个月后，薇拉就能自己做主了。她母亲是怎样一个人，她已经得知，她也知道该如何对待那个女人。倘若到头来我们终究挫败了那些嗜血的恶徒，于我便是一件快慰之事。”
 
 ===Original===
 “And in the meantime?” Walter asked. “Don’t you think we should have Silva arrested, so that at any rate we should be safe as far as he is concerned? We could easily find him.”
@@ -53,6 +54,7 @@ Walter murmured something in reply. As a matter of fact, he was not in the least
 
 ===Chinese===
 沃尔特含含糊糊地应了一句。事实上，他对这个计划毫无热心，只是拉文斯珀勋爵显得那样急切、那样快活，他不忍心给这套安排泼冷水。以他较为年轻的眼光看来，出逃未免近于怯懦。换了他，就会把这件事交到警察手里，哪怕闹得满城风雨、尽人皆知，也在所不惜。可是，薇拉终究不能不顾虑。这姑娘的前途才是头等大事。
+
 ===Original===
 “Very well,” he said, “I will give up my time tomorrow to getting ready. I suppose now that you won’t want me to telegraph to the Hampshire place for the dogs?”
 
@@ -112,6 +114,7 @@ Vera asked no further questions. She was perhaps just a little hurt that Walter 
 
 ===Chinese===
 “我以前没在这儿见过您，”她和气地说。
+
 ===Original===
 The man murmured something to the effect that this was his first day with the organ. He seemed uneasy and undecided in his manner, and, naturally enough, Vera put this down to the strangeness of his surroundings. Then she hastened on to the park, and the little incident passed from her mind. She had tea subsequently with a friend in Grosvenor Square, and when she came back, barely in time to dress for dinner, she saw that the blind man was still in the Lane, grinding industriously at his melancholy airs.
 
@@ -134,7 +137,8 @@ The man murmured something to the effect that this was his first day with the or
 “Indeed, it is absolutely necessary,” Ravenspur said gravely. “It is as necessary for your happiness as it is for mine. I have done my best to safeguard your welfare﻿—”
 
 ===Chinese===
-“确有必要，非这样不可，”拉文斯珀正色道。“这事既是为了我的幸福，也是为了你的幸福。为保全你的福祉，我已竭尽所能——
+
+“确有必要，非这样不可，”拉文斯珀正色道。“这事既是为了我的幸福，也是为了你的幸福。为保全你的福祉，我已竭尽所能——”
 
 ===Original===
 “Oh, yes, yes,” Vera cried contritely. “I am a most ungrateful girl to speak in that way. After all, I am looking forward to the trip. It is probably the last happy time we shall have together. Yes; I have quite made up my mind to get my own living. But we won’t discuss that tonight.”

@@ -326,7 +326,7 @@ To ignore him was out of the question: we were less than a hundred yards off. If
 
 毫无疑问，我们的行踪是为人所知的；但不管怎样，曼塞尔的车一掠过那条岔道，便有一个汉子从灌木丛里立起，走到路边，目送着车影消失。
 
-对他视而不见是办不到的：我们离他不到一百码。他若拔腿跑，我们就非追不可；何况我们是他三个人对一个。我们或许可以想法子把他甩脱，可人一钻进树林就必定暴露自己的路线；除非让他先跑出一大截，否则这样的失手立刻就会惹人疑心——坐探未必看得出来，可等他一报告，罗斯·诺布尔立时便知。
+对他视而不见是办不到的：我们离他不到一百码。他若拔腿跑，我们就非追不可；何况我们是三个人对一个。我们或许可以想法子把他甩脱，可人一钻进树林就必定暴露自己的路线；除非让他先跑出一大截，否则这样的失手立刻就会惹人疑心——坐探未必看得出来，可等他一报告，罗斯·诺布尔立时便知。
 
 「把他弄上车，」乔治说。「只有这个办法。」
 
@@ -347,8 +347,6 @@ He did not attempt to struggle; but I held him as I had seized him, till Bell ha
 直到那时我才看清，此人竟是朱特。
 
 他没有试图挣扎；但我照起初扼住的架式按着他，直到贝尔把他的脚踝和手腕捆在了一处。随后我们从他口袋里缴下一支手枪，把他搁在车厢底板上。我们本打算就这么由他去，可他对我们行事的那一番批评实在难听，不多时我们便拿一把棉纱头堵上了他的嘴。
-
----
 
 
 ===Original===
@@ -699,8 +697,6 @@ The contented mien of the servants, if nothing else, showed that the world was t
 
 哪怕别的且不论，单看仆人们那副心满意足的气色，便知道这世界又干净了几分。
 
----
-
 
 ===Original===
 By half past one the next morning all of us, except Bell, were standing upon the roof of the Castle of Gath.
@@ -814,7 +810,7 @@ That the steps would offer an entrance we had great hope, for the bookseller’s
 
 转眼一条绳已经垂下，曼塞尔和乔治顺绳而下。
 
-我们满心希望那台阶能给我们一个入口，因为书商那本指南压根没提什么门，只说台阶是打『石头回廊』里出来的。
+我们满心希望那台阶能给我们一个入口，因为书商那本指南压根没提什么门，只说台阶是打「石头回廊」里出来的。
 
 ===Original===
 Carson and I stood like statues, he holding the signal cord and I with the rope in my hand.
@@ -860,7 +856,7 @@ It was our belief that if we could reach the gallery we should have the control 
 
 最后，*王室套房的窗子独享整个天地*，因为夹峙台地的两座塔楼向它亮出的都是空墙。城堡其他任何一面，都谈不上有这等好处。
 
-七扇窗中哪一扇最好下手，我们说不好，但道理提示，离阿黛尔最近的那扇该先试。我们推想，那扇窗该属于一间前厅，前厅便直通『石头回廊』。
+七扇窗中哪一扇最好下手，我们说不好，但道理提示，离阿黛尔最近的那扇该先试。我们推想，那扇窗该属于一间前厅，前厅便直通「石头回廊」。
 
 我们相信，只要能进到回廊，便握住了我们要的控制权，因为据我们判断，谁进塔楼都绕不开回廊，除非从屋顶经我们发现锁着的那道门下来。这个信念后来证明不误：回廊是塔楼的钥匙，谁占住回廊，谁就攥住了阿黛尔。唯有一桩我们不曾疑心，那就是进回廊另有一条路，书商那本指南对此只字未提。
 
@@ -1058,7 +1054,7 @@ Five minutes later we stood again in the antechamber and when we had opened a ca
 
 五分钟后我们重又站到前厅里，等我们推开一扇窗、寻到绳索之后，这里再无一物能表明——更不用说暗示——我们进过任何别的房间。
 
-「现在要家伙，」曼塞尔说，「然后接汉伯里下来。卡森原地不动。咱们要闹出魔鬼一样的动静，叫他见人就开始。」我攀上去，尽快把话传到。
+「现在要家伙，」曼塞尔说，「然后接汉伯里下来。卡森原地不动。咱们要闹出魔鬼一样的动静，叫他见人就开枪。」我攀上去，尽快把话传到。
 
 ===Original===
 The time was now half past three: the stars were no more to be seen, and rain had begun to fall. This to our liking, for now any footprints we had made above or below would be wiped out: but the wet was against our foothold, and, as I came back, I slipped on the windowsill.
@@ -1172,7 +1168,7 @@ I put up a hand, but Mansel caught my arm. *Someone was pounding upon the other 
 Together we stared at the oak.
 
 ===Chinese===
-曼塞尔把锁硬拽下来时，锁舌插着的那根铁嵌条也一并脱出。这嵌条是一道假门框，顺着门的全长贴在石头上。它既已挪位，我们便看见门在对面上着上下两道闩。门闩都插进石头里，可嵌条一去，我们便够得着它们，稍一拨弄，就能把它们从间眼里退出来，把门打开。
+曼塞尔把锁硬拽下来时，锁舌插着的那根铁嵌条也一并脱出。这嵌条是一道假门框，顺着门的全长贴在石头上。它既已挪位，我们便看见门在对面上着上下两道闩。门闩都插进石头里，可嵌条一去，我们便够得着它们，稍一拨弄，就能把它们从闩眼里退出来，把门打开。
 
 我举起一只手，曼塞尔却一把抓住我的手臂。*有人正在门的另一面捶打。*
 
@@ -1194,4 +1190,4 @@ Then came Adèle’s clear voice.
 
 「是我，亲爱的，」曼塞尔说。「稍等一下，还有——」
 
-「*不，不*，」阿黛尔喊道。「*站住。留在原地别动。罗斯·诺布尔就在我身边。他说你要是开了那扇门，就会失去你的佳偶。*」
+「*不，不*，」阿黛尔喊道。「*站住。留在原地别动。罗斯·诺布尔就在我身边。他说你要是开了那扇门，就会输掉这场较量。*」

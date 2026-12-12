@@ -5,7 +5,7 @@ Along one side ran a plain deal bench which was crowded with glass stills and te
 The face of the man sitting at the table watching this unsavory stew was hidden behind a mica and rubber mask, for the fumes which were being given off by the fluid were neither pleasant nor healthy. Save for a shaded light upon the table and the blue glow of the Bunsen lamp, the room was in darkness. Now and again the student would take a glass rod, dip it for an instant into the boiling liquid, and, lifting it, would allow the liquid drop by drop to fall from the rod on to a strip of litmus paper. What he saw was evidently satisfactory, and presently he turned out the Bunsen lamp, walked to the window and opened it, and switched on an electric fan to aid the process of ventilation.
 
 ===Chinese===
-这房间不大，之所以被选中，正是因为它远离住人的屋子。它原先是间台球室，是威尔德别墅的前任主人扩建出来的；约翰·米尼特既没工夫也没耐性打台球，便乐得把这座潮湿的附属屋交给他的科学秘书去用。
+这房间不大，之所以被选中，正是因为它远离住人的屋子。它原先是间台球室，是威尔德庄园的前任主人扩建出来的；约翰·米尼特既没工夫也没耐性打台球，便乐得把这座潮湿的附属屋交给他的科学秘书去用。
 靠墙一侧是一张普通的松木长凳，上面挤满了玻璃蒸馏器和试管。屋子正中也是一张同样朴素的桌子，桌上放着六七本书、一台罩在玻璃罩下的显微镜、一只敞开的木盒（里面陈列着一排精巧的科学仪器），还有一盏本生灯，蓝色的火苗正舔着一只小玻璃碗，碗里盛着半碗黑黢黢、稠糊糊的什么东西。
 坐在桌前盯着这锅浊汤的人，脸藏在云母橡胶面罩后头，因为这液体冒出的烟气既不好闻，又有害健康。除了桌上一盏带罩的灯和本生灯的蓝光，屋里一片漆黑。这位研究的人不时拿起一根玻璃棒，往滚沸的液体里蘸一下，提起来，让液体一滴一滴落到一条石蕊试纸上。他看到的结果显然令人满意，不多时他便熄了本生灯，走到窗前推开窗子，又打开一台风扇，帮助通风。
 
@@ -135,7 +135,7 @@ Jasper put down his paper.
 “担心！为什么？”
 “我就是担心，这还不够吗？”对方咆哮道，“贾斯珀，我希望你别老拿一堆问题问我。你烦得我忍无可忍。”
 “好吧，那我就当您是担心，”他的机要秘书耐着性子说，“而且有充分的理由。”
-“我觉得对她负有责任，而我最恨形形色色的责任。做子女的责任——”
+“我觉得对她负有责任，而我最恨形形色色的责任。养育子女的责任——”
 
 ===Original===
 He winced and changed the subject, nor did he return to it for several days.
@@ -177,9 +177,9 @@ He chuckled again.
 
 ===Chinese===
 他慢悠悠地从椅子上站起来，伸了个懒腰。
-“史密斯巡佐，”他又说了一遍，“是块难啃的硬骨头。我了解他，认识他好些年了。干我这一行，贾斯珀，我不得不结识些古怪的人，也不得不干些古怪的事。这些事要是印成铅字恐怕不太好看，不过报纸爱怎么说我说三道四，我倒不介意——要不然我早进坟墓了。可史密斯巡佐和他肚里的那些货色，偏偏戳在我的痛处。你整天摆弄麻醉剂和各路污七八糟的东西，我跟你说，我每礼拜给史密斯的钱是双料用途，你一听便懂。它是镇痛的鸦片剂，又是防患的预防——”
+“史密斯巡佐，”他又说了一遍，“是块难啃的硬骨头。我了解他，认识他好些年了。干我这一行，贾斯珀，我不得不结识些古怪的人，也不得不干些古怪的事。这些事要是印成铅字恐怕不太好看，不过报纸爱怎么对我说三道四，我倒不介意——要不然我早进坟墓了。可史密斯巡佐和他肚里的那些货色，偏偏戳在我的痛处。你整天摆弄麻醉剂和各路污七八糟的东西，我跟你说，我每礼拜给史密斯的钱是双料用途，你一听便懂。它是镇痛的鸦片剂，又是防患的预防——”
 “预防剂。”对方替他补全。
-“就是这个词儿，”约翰·米尼特说，“长字眼儿我一向玩不转；十二岁时我连自己的名字都不会写，到十九岁那会儿，还老把它拼成两个*n*。
+“就是这个词儿，”约翰·米尼特说，“长字眼儿我一向玩不转；十二岁时我连自己的名字都不会写，到十九岁那会儿，还老把它拼成两个*n*。”
 他又嘿嘿笑起来。
 “鸦片剂加预防剂，”他点头重复道，“这就是史密斯巡佐。他是个危险的恶棍，因为他是个无赖。”
 
@@ -195,7 +195,7 @@ He chuckled again.
 “威斯曼巡警，”约翰·米尼特厉声道，一只手插进蓬乱的灰发里揉着，“是个危险的恶棍，因为他是个蠢货。威斯曼巡警来这儿干什么了？”
 “他没来家里，”贾斯珀微笑道，“我在路上碰见他，聊了几句。”
 “你的工夫本可以派上更好的用场。”约翰·米尼特粗声说，“那头蠢驴传讯过我三回。早晚有一天，我要叫他卷铺盖滚出警队。”
-“他倒不是坏人，”贾斯珀·科尔缓频道，“人是笨了点儿，可除此之外，是个正派规矩、心里有王法的老实人。”
+“他倒不是坏人，”贾斯珀·科尔安抚道，“人是笨了点儿，可除此之外，是个正派规矩、心里有王法的老实人。”
 
 ===Original===
 “Did he say anything worth repeating?” asked John Minute.

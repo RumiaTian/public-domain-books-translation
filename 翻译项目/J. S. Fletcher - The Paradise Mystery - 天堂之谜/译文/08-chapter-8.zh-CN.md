@@ -10,7 +10,7 @@ Old Harker’s shrewd eyes, travelling round the room as if to inspect the compa
 He had the lie ready as soon as he set eyes on Harker, and whether the old man believed it or not, he showed no sign of either belief or disbelief. He took the chair which Bryce drew forward and pulled out an old-fashioned cigar-case, offering it to his companion.
 
 ===Chinese===
-老哈克那双精明的眼睛，把屋子四下里扫了一圈，仿佛在审视自己落入的这拨人，几乎立刻便落到了布赖斯身上——只是布赖斯已然抢在前头，摆出一副无辜而由衷惊讶的神情与模样。哈克倒装作毫不惊讶——他满脸都是心头那份惊愕：只见那年轻人站起身来，把他让到一张舒适安乐椅里——而那张椅子，方才正是布赖斯自己坐着的。
+老哈克那双精明的眼睛，把屋子四下里扫了一圈，仿佛在审视自己落入的这拨人，几乎立刻便落到了布赖斯身上——只是布赖斯已然抢在前头，摆出一副无辜而由衷惊讶的神情与模样。哈克丝毫没有故作惊讶——他满脸流露的正是心头实实在在的惊愕：只见那年轻人站起身来，把他让到一张舒适安乐椅里——而那张椅子，方才正是布赖斯自己坐着的。
 
 “哎呀！”他一面点头致谢一面说道，“我万万没想到会在这么偏远的地方碰见您，布赖斯医生！从赖彻斯特出来，这么远的路，两个赖彻斯特人竟然在这儿碰上了，先生。”
 
@@ -54,6 +54,7 @@ If Bryce had risen earlier next morning, and had taken the trouble to track old 
 “And now as regards this young fellow who’s staying across there at the Peacock,” he was saying in conclusion, at the very time that Bryce was leisurely munching his second mutton chop in the Peacock coffee-room, “he’s after something or other﻿—his talk about coming here to see after a practice is all lies!﻿—and you’ll keep an eye on him while he’s in your neighbourhood. Put your best plainclothes man on to him at once﻿—he’ll easily know him from the description I gave you﻿—and let him shadow him wherever he goes. And then let me know of his movement﻿—he’s certainly on the track of something, and what he does may be useful to me﻿—I can link it up with my own work. And as regards the other matter﻿—keep me informed if you come on anything further. Now I’ll go out by your garden and down the back of the town to the station. Let me know, by the by, when this young man at the Peacock leaves here, and, if possible﻿—and you can find out﻿—for where.”
 
 ===Chinese===
+
 两个旅客坐着闲谈，一直聊到就寝时分——可是谁也没有提起那桩近来搅得全赖彻斯特为之骚动的事。布赖斯却始终在心里琢磨，同伴所谓在巴索普有个朋友，是不是不过是个借口；待他独自回到自己卧室里、认真一想，便断定：老哈克是在打着什么与“乐园”之谜有关的自己的算盘。
 
 “安布罗斯·坎帕尼说巴索普那本地方志里藏着线索的时候，那老家伙就在图书馆里，”他暗自盘算，“验尸聆讯之后，我还亲眼看见他在翻那本书。不，不，哈克先生！——事实太明白了——证据太显眼了。可是——赖彻斯特一个退了休的老生意人，跟这桩事有什么相干？我倒不惜出大价钱，想知道哈克到底到这儿来做什么——还有，他在巴索普的朋友是谁。”
@@ -70,7 +71,7 @@ The man who had spent a very lazy day in keeping an eye on Bryce, as he visited 
 ===Chinese===
 十一点刚过，布赖斯踱步走进巴索普的集市时，浑然不觉有谁会留意他的行踪。他随口向侍者问了一句，得知那位老先生已经走了——于是他便以为自己已无人监视了。随即，他便按照自己的路数着手查探起来。他可不打算去问当下的居民什么问题，以免招来人家好奇的目光；他有比这高明的法子。每一座城镇，布赖斯心里盘算，都有公共档案——教区登记册、市民名册、选民名册；即便是小城，也有或详或略的行名录——他尽可以在这些材料里，搜找任何提及布雷登这一姓氏之人或家族的记载。他那一整天都花在了这番搜找上，查阅了数不清的文书、册籍和簿子；到了傍晚，他对巴索普的姓氏谱系已是了如指掌，他敢打赌，过去半个世纪之内，这里绝没有住过任何姓布雷登的人。在所有的翻检之中，他一次也没有碰见过这个姓氏。
 
-那个花了整整一个懒散的日子、一路盯着布赖斯在各处公共机构出入查探的人，第二天早晨仍旧盯着他——其时布赖斯比平日早些吃了早饭，正准备第二天的劳作。他跟着他的猎物离开了那座小城：布赖斯正步行往布雷登梅德沃斯去。在布赖斯看来，跑这一趟多少有点白费气力的味道，但村名与赖彻斯特那个死者的姓氏如此相似，也许并非毫无意义，况且从巴索普走去不过两英里（two miles）的路。他发现布雷登梅德沃斯是个极小、极安静、风景如画的地方，一条河的岸边立着一座老教堂，那河看上去倒是垂钓的好去处。在那里，他故技重施，径直找到牧师住宅和牧师本人，请求准许他查阅教区登记册。牧师对赚一笔检索费并无异议，连忙答应布赖斯的请求，问他要往前查多少年，要查的又是什么特定条目。
+那个花了整整一个懒散的日子、一路盯着布赖斯在各处公共机构出入查探的人，第二天早晨仍旧盯着他——其时布赖斯比平日早些吃了早饭，正准备第二天的劳作。他跟着他的猎物离开了那座小城：布赖斯正步行往布雷登梅德沃斯去。在布赖斯看来，跑这一趟多少有点白费气力的味道，但村名与赖彻斯特那个死者的姓氏如此相似，也许并非毫无意义，况且从巴索普走去不过两英里的路。他发现布雷登梅德沃斯是个极小、极安静、风景如画的地方，一条河的岸边立着一座老教堂，那河看上去倒是垂钓的好去处。在那里，他故技重施，径直找到牧师住宅和牧师本人，请求准许他查阅教区登记册。牧师对赚一笔检索费并无异议，连忙答应布赖斯的请求，问他要往前查多少年，要查的又是什么特定条目。
 
 ===Original===
 “No particular entry,” answered Bryce, “and as to period﻿—fairly recent. The fact is, I am interested in names. I am thinking”﻿—here he used one more of his easily found inventions﻿—“of writing a book on English surnames, and am just now inspecting parish registers in the Midlands for that purpose.”
@@ -88,7 +89,7 @@ The vicar replied that that was precisely what he had been about to suggest, and
 
 “住在附近，是的；至于村里嘛，不过是到那边客栈里吃顿午饭的工夫罢了，”布赖斯答道，从一扇敞开的窗子朝下面山谷里点头示意——谷中一座古老酒栈紧挨着一座石桥矗立着。“您能不能把这本书借我一个钟头？——这样的话，我要是在索引里瞧出什么特别值得注意的，回头还书时再看原始登记册也来得及。”
 
-牧师答说，这恰恰正是他方才要提的建议，布赖斯便把书带走了。他在客栈的堂屋里坐下等候午饭，随手翻开那编得一丝不苟的索引，迅速浏览起来。翻到第三页，他看见了比尤里（Bewery）这个姓氏。
+牧师答说，这恰恰正是他方才要提的建议，布赖斯便把书带走了。他在客栈的堂屋里坐下等候午饭，随手翻开那编得一丝不苟的索引，迅速浏览起来。翻到第三页，他看见了比尤里这个姓氏。
 
 ===Original===
 If the man who had followed Bryce from Barthorpe to Braden Medworth had been with him in the quiet inn parlour he would have seen his quarry start, and heard him let a stifled exclamation escape his lips. But the follower, knowing his man was safe for an hour, was in the bar outside eating bread and cheese and drinking ale, and Bryce’s surprise was witnessed by no one. Yet he had been so much surprised that if all Wrychester had been there he could not, despite his self-training in watchfulness, have kept back either start or exclamation.
@@ -102,15 +103,16 @@ June 19th, 1891. John Brake, bachelor, of the parish of St. Pancras, London, to
 Twenty-two years ago! The Mary Bewery whom Bryce knew in Wrychester was just about twenty﻿—this Mary Bewery, spinster, of Braden Medworth, was, then, in all probability, her mother. But John Brake who married that Mary Bewery﻿—who was he? Who indeed, laughed Bryce, but John Braden, who had just come by his death in Wrychester Paradise? And there was the name of Mark Ransford as witness. What was the further probability? That Mark Ransford had been John Brake’s best man; that he was the Marco of the recent *Times* advertisement; that John Braden, or Brake, was the Sticker of the same advertisement. Clear!﻿—clear as noonday! And﻿—what did it all mean, and imply, and what bearing had it on Braden or Brake’s death?
 
 ===Chinese===
+
 倘若那个从巴索普一路跟踪布赖斯到布雷登梅德沃斯的人，此刻就在这间安静的客栈堂屋里陪着他，便会看见他的猎物猛地一震，听见他喉间漏出一声强压下去的惊呼。然而那个跟踪者，晓得自己的对象这一时半刻跑不了，正待在外面的酒吧间里吃面包奶酪、喝麦芽酒呢，布赖斯的惊愕便没有任何人瞧见。可是他惊得那样厉害，就算全赖彻斯特的人都挤在这里，凭他平素那份养就的警慎工夫，也压不住那一震、那一声。
 
 比尤里！这样一个不常见的姓氏——在这里，在这个偏僻的中部小村子里！——必定与他此番查探的对象有什么瓜葛。那个姓氏赫然映入他眼帘，盖过了一切别的姓氏——比尤里——旁边只有一行页码。他怀着一股笃定有所发现的心情，翻到了第三百八十七页。
 
 那上面有一条记载立刻攫住了他的目光——他明白，自己查到了远超平生所望的东西。他一遍又一遍地读着，满心贪喜地咂摸着自己这份好得出奇的运气。
 
-一八九一年六月十九日。伦敦圣潘克拉斯（St. Pancras）教区之约翰·布雷克（John Brake），未婚，与本文区之玛丽·比尤里，未婚，由本堂牧师主持成婚。见证人：查尔斯·克莱伯恩（Charles Claybourne）、塞利娜·沃默斯利（Selina Womersley）、马克·兰斯福德。
+一八九一年六月十九日。伦敦圣潘克拉斯（St. Pancras）教区之约翰·布雷克（John Brake），未婚，与本教区之玛丽·比尤里，未婚，由本堂牧师主持成婚。见证人：查尔斯·克莱伯恩（Charles Claybourne）、塞利娜·沃默斯利（Selina Womersley）、马克·兰斯福德。
 
-二十二年之前！布赖斯在赖彻斯特认识的那个玛丽·比尤里，眼下恰是二十岁上下——那么，布雷登梅德沃斯的这位“玛丽·比尤里，未婚女子”，十之八九便是她的母亲了。可是娶了那位玛丽·比尤里的约翰·布雷克——他是谁呢？还能是谁呢，布赖斯暗自好笑——除了约翰·布雷登，即刚刚在赖彻斯特“乐园”里送了命的那个人，还能是谁？而马克·兰斯福德的名字赫然在见证人之列。进一步的推论又是什么呢？——马克·兰斯福德便是约翰·布雷克的伴郎；他便是近日《泰晤士报》（*Times*）那则启事里的马可；而约翰·布雷登，亦即布雷克，便是同一则启事里的斯蒂克。再明白不过了！——清楚得如同正午的白日！可是——这一切究竟意味着什么、暗含着什么？它与布雷登——或布雷克——的死又有什么干系？
+二十二年之前！布赖斯在赖彻斯特认识的那个玛丽·比尤里，眼下恰是二十岁上下——那么，布雷登梅德沃斯的这位“玛丽·比尤里，未婚女子”，十之八九便是她的母亲了。可是娶了那位玛丽·比尤里的约翰·布雷克——他是谁呢？还能是谁呢，布赖斯暗自好笑——除了约翰·布雷登，即刚刚在赖彻斯特“乐园”里送了命的那个人，还能是谁？而马克·兰斯福德的名字赫然在见证人之列。进一步的推论又是什么呢？——马克·兰斯福德便是约翰·布雷克的伴郎；他便是近日《泰晤士报》那则启事里的马科；而约翰·布雷登，亦即布雷克，便是同一则启事里的斯蒂克。再明白不过了！——清楚得如同正午的白日！可是——这一切究竟意味着什么、暗含着什么？它与布雷登——或布雷克——的死又有什么干系？
 
 ===Original===
 Before he ate his cold beef, Bryce had copied the entry from the reprinted register, and had satisfied himself that Ransford was not a name known to that village﻿—Mark Ransford was the only person of the name mentioned in the register. And his lunch done, he set off for the vicarage again, intent on getting further information, and before he reached the vicarage gates noticed, by accident, a place whereat he was more likely to get it than from the vicar﻿—who was a youngish man. At the end of the few houses between the inn and the bridge he saw a little shop with the name Charles Claybourne painted roughly above its open window. In that open window sat an old, cheery-faced man, mending shoes, who blinked at the stranger through his big spectacles.

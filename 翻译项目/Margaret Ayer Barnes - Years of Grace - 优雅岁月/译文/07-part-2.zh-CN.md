@@ -7,6 +7,6 @@ Stephen
 
 ===Chinese===
 
-II
+二
 
 斯蒂芬

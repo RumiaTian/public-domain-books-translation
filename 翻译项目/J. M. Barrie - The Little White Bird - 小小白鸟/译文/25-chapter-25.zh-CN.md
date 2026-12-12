@@ -40,7 +40,7 @@ I opened my second innings by treating him with uncommon respect, for I knew tha
 When he ultimately got past my defence, with a jumpy one which broke awkwardly from the off, I had fetched twenty-three so that he needed twenty to win, a longer hand than he had ever yet made. As I gave him the bat he looked brave, but something wet fell on my hand, and then a sudden fear seized me lest David should not win.
 
 ===Chinese===
-当他最终用一个外场弹跳球突破我的防线时，我已经拿了二十三分，所以他需要二十分才能赢——比他以往的最高得分还长。我把球板递给他时，他看上去很勇敢，但有什么湿漉漉的东西掉在我手上，接着一阵突如其来的恐惧攫住了我：万一大卫赢不了怎么办。
+当他最终用一个外场弹跳球突破我的防线时，我已经拿了二十三分，所以他需要二十分才能赢——比他以往打出过的最高得分还高。我把球板递给他时，他看上去很勇敢，但有什么湿漉漉的东西掉在我手上，接着一阵突如其来的恐惧攫住了我：万一大卫赢不了怎么办。
 
 ===Original===
 At the very outset, however, he seemed to master the bowling, and soon fetched about ten runs in a classic manner. Then I tossed him a Yorker which he missed and it went off at a tangent as soon as it had reached the tree. "Not out," I cried hastily, for the face he turned to me was terrible.
@@ -64,7 +64,7 @@ My splendid David! He has the faults of other little boys, but he has a noble se
 I suppose the suspense of the reader is now painful, and therefore I shall say at once that David won the match with two lovely fours, the one over my head and the other to leg all along the ground. When I came back from fielding this last ball I found him embracing his bat, and to my sour congratulations he could at first reply only with hysterical sounds. But soon he was pelting home to his mother with the glorious news.
 
 ===Chinese===
-我想读者现在一定焦急万分，所以我这就告诉你：大卫用两个漂亮的四分球赢了比赛，一个从我头顶飞过去，另一个沿着地面滚向后方。当我从最后一球的守场位置跑回来时，发现他正抱着球板，面对我酸溜溜的祝贺，他起初只能发出歇斯底里的声音作回应。但很快他就飞奔着回家向母亲报告这个好消息去了。
+我想读者现在一定焦急万分，所以我这就告诉你：大卫用两个漂亮的四分球赢了比赛，一个从我头顶飞过去，另一个贴着地面打向腿侧。当我从最后一球的守场位置跑回来时，发现他正抱着球板，面对我酸溜溜的祝贺，他起初只能发出歇斯底里的声音作回应。但很快他就飞奔着回家向母亲报告这个好消息去了。
 
 ===Original===
 And that is how we let Barbara in.

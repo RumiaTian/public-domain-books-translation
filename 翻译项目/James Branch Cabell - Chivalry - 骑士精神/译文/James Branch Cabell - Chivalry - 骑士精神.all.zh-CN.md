@@ -18,7 +18,7 @@ Imprimis, as concerns the authenticity of these tales perhaps the less debate ma
 ===Chinese===
 一
 
-首先，关于这些故事的真实性，或许少一些争论方为上策——只因这位尼古拉·德·卡昂（Nicolas de Caen），据普遍传闻，从来就不是一个格拉金迪式的刻板之人。尤其在本卷中，据称尼古拉写作于一四七〇年，身为勃艮第公爵的附庸，在涉及多姆·曼努埃尔（Dom Manuel）与普罗旺斯的阿丽亚诺拉（Alianora of Provence）的虚构后裔时，要他慷慨地将值得称颂的品性赋予兰开斯特家族或瓦卢瓦家族的任何成员，实属人之常情。理性的读者理当承认老尼古拉是一位坦率的党派作家，偶尔会以最不碍于约克派与勃艮第派立场的微妙色彩重新渲染某一事件。
+首先，关于这些故事的真实性，或许少一些争论方为上策——只因这位尼古拉·德·卡昂（Nicolas de Caen），据普遍传闻，从来就不是一个葛擂梗式的刻板之人。尤其在本卷中，据称尼古拉写作于一四七〇年，身为勃艮第公爵的附庸，在涉及多姆·曼努埃尔（Dom Manuel）与普罗旺斯的艾丽亚诺拉（Alianora of Provence）的虚构后裔时，他吝于将值得称颂的品性赋予兰开斯特家族或瓦卢瓦家族的任何成员，原是人之常情。理性的读者理当承认老尼古拉是一位坦率的党派作家，偶尔会以最不碍于约克派与勃艮第派立场的微妙色彩重新渲染某一事件。
 
 ===Original===
 The reteller of these stories needs in addition to plead guilty of having abridged the tales with a free hand. Item, these tales have been a trifle pulled about, most notably in "The Story of the Satraps," where it seemed advantageous, on reflection, to put into Gloucester's mouth a history which in the original version was related ab ovo, and as a sort of bungling prologue to the story proper.
@@ -32,7 +32,7 @@ Item, the reteller of these stories desires hereby to tender appropriate acknowl
 And—"sixth and lastly"—should confession be made that in the present rendering a purely arbitrary title has been assigned this little book; chiefly for commercial reasons, since the word "dizain" has been adjudged both untranslatable and, in its pristine form, repellantly outré.
 
 ===Chinese===
-其三，这些故事的转述者谨此向R. E. 汤森先生（Mr. R. E. Townsend）致以恰当的谢意，感谢他协助将本书所附抒情诗译成英文；同时也意在回避一个话题——尼古拉在这些诗作中从雷姆博·德·瓦凯拉（Raimbaut de Vaqueiras）及其他前辈诗人处借鉴了多少。
+其三，这些故事的转述者谨此向R. E. 汤森先生（Mr. R. E. Townsend）致以恰当的谢意，感谢他协助将本书所附抒情诗译成英文；同时也意在回避一个话题——尼古拉在这些诗作中从雷姆博·德·瓦凯拉（Raimbaut de Vaqueiras）及其他前辈诗人处借鉴了多少。1
 
 其六也是最后一项——须坦白承认，在目前这个译本中，这本小书被赋予了一个纯粹武断的书名；这主要是出于商业考量，因为"dizain"一词已被判定既无法翻译，其原始形式又令人望而生畏地不合时宜。
 
@@ -74,7 +74,7 @@ For the rest, since good wine needs no bush, and an inferior beverage is not lik
 
 其余事项，既然好酒无需招牌，劣饮亦非树木装饰所能增色，我便选择以"印刷商前言"来补全我的开场白（无论多么力不从心）。其文如下：
 
-"兹开始此卷，题名为《女王十韵集》（Dizain of Queens），由极其可敬的尊者尼古拉·德·卡昂——当世尊贵、光荣而强大的王子、勃艮第与布拉班特等公爵菲利普殿下之神父与随堂牧师——采撷多种编年史及其他资料来源编撰而成，时值我主上帝道成肉身之年一千四百七十年：由我科拉尔·曼西翁（Colard Mansion）于布鲁日印制，时值我上述主上帝之年一千四百七十一年；奉至尊、强大而贤德的公主殿下——我所敬畏的夫人、葡萄牙的伊莎贝拉（Isabella of Portugal）之命，蒙上帝恩典为勃艮第与洛林、布拉班特与林堡、卢森堡与海尔德公爵夫人，佛兰德斯、阿图瓦与勃艮第女伯爵，埃诺、荷兰、泽兰与那慕尔的帕拉丁女伯爵，神圣帝国侯爵夫人，弗里斯兰、萨兰与梅赫伦女领主；我恳求全能的上帝，与其在此世增添她的美德，不如延续她美好的性情，并在我们短暂的尘世生命之后永远接纳她。阿门。"
+"兹开始此卷，题名为《女王十韵集》（Dizain of Queens），由极其可敬的尊者尼古拉·德·卡昂——当世尊贵、光荣而强大的王子、勃艮第与布拉班特等公爵菲利普殿下之神父与随行司铎——采撷多种编年史及其他资料来源编撰而成，时值我主上帝道成肉身之年一千四百七十年：由我科拉尔·曼西翁（Colard Mansion）于布鲁日印制，时值我上述主上帝之年一千四百七十一年；奉至尊、强大而贤德的公主殿下——我所敬畏的夫人、葡萄牙的伊莎贝拉（Isabella of Portugal）之命，蒙上帝恩典为勃艮第与洛林、布拉班特与林堡、卢森堡与海尔德公爵夫人，佛兰德斯、阿图瓦与勃艮第女伯爵，埃诺、荷兰、泽兰与那慕尔的帕拉丁女伯爵，神圣帝国侯爵夫人，弗里斯兰、萨兰与梅赫伦女领主；我恳求全能的上帝，与其在此世增添她的美德，不如延续她美好的性情，并在我们短暂的尘世生命之后永远接纳她。阿门。"
 
 ## The Prologue / 序章
 
@@ -86,7 +86,7 @@ The Dizain of Queens of that noble maker in the French tongue, Messire Nicolas d
 ===Chinese===
 "为使光荣的事业、高贵的冒险与赫赫战功得以庄重地记录与保存，我将论述、讲述并编造一篇杂谈。"
 
-此乃法兰西语之高贵作者尼古拉·德·卡昂阁下（Messire Nicolas de Caen）所著《女王十韵集》（Dizain of Queens），谨献于最显赫的葡萄牙的伊莎贝拉（Isabella of Portugal）——不可征服的阿方索·恩里克斯（Alfonso Henriques）家族之裔，勃艮第太妃殿下。序章于此吉庆开篇。
+此乃法兰西语之高贵作者尼古拉·德·卡昂阁下（Messire Nicolas de Caen）所著《女王十韵集》（Dizain of Queens），谨献于最显赫的葡萄牙的伊莎贝拉（Isabella of Portugal）——不可征服的阿方索·恩里克斯（Alfonso Henriques）家族之裔，勃艮第公爵遗孀。序章于此吉庆开篇。
 
 ===Original===
 *A Sa Dame*
@@ -116,15 +116,16 @@ Quo fugis? ah demens! nulla est fuga, tu licet usque
 Ad Tanaim fugias, usque sequetur amor.
 
 ===Chinese===
-Quo fugis? ah demens! nulla est fuga, tu licet usque
 
-Ad Tanaim fugias, usque sequetur amor.
+Quo fugis? ah demens! nulla est fuga, tu licet usque（你逃向何方？啊，痴人！无处可逃，任你一路）
+
+Ad Tanaim fugias, usque sequetur amor.（逃至顿河之畔，爱神仍将如影随形。）
 
 ===Original===
 And a dairymaid, let us say, may love whom she will, and nobody else be a penny the worse for her mistaking of the preferable nail whereon to hang her affections; whereas with a queen this choice is more portentous. She plays the game of life upon a loftier table, ruthlessly illuminated, she stakes by her least movement a tall pile of counters, some of which are, of necessity, the lives and happiness of persons whom she knows not, unless it be by vague report. Grandeur sells itself at this hard price, and at no other. A queen must always play, in fine, as the vicar of destiny, free to choose but very certainly compelled in the ensuing action to justify that choice: as is strikingly manifested by the authentic histories of Brunhalt, and of Guenevere, and of swart Cleopatra, and of many others that were born to the barbaric queenhoods of extinct and dusty times.
 
 ===Chinese===
-比方说，一个挤奶女工可以随心所欲地爱谁便爱谁，不会因为错把感情挂在了不够理想的钉子上而让旁人遭受哪怕一文钱的损失；然而对一位女王而言，这个选择便意味深长了。她是在一张更高处的牌桌上进行人生的游戏，被无情地照亮；她最微不足道的举动也押上了一大摞筹码，其中必定有一些，是她素不相识之人的生命与幸福——除非经由模糊的传闻。显赫以此高昂的代价出售自身，别无他途。总之，一位女王必须始终以命运代理人的身份出场，有选择的自由，但在随后的行动中必定被迫为这个选择作出辩白：布伦希尔特（Brunhalt）、格尼薇儿（Guenevere）与黝黑的克利奥帕特拉（Cleopatra），以及许多其他生于往昔蛮荒年代、蒙尘已久的野蛮女王，她们的真实历史对此已有触目惊心的印证。
+比方说，一个挤奶女工可以随心所欲地爱谁便爱谁，不会因为错把感情挂在了不够理想的钉子上而让旁人遭受哪怕一文钱的损失；然而对一位女王而言，这个选择便意味深长了。她是在一张更高处的牌桌上进行人生的游戏，被无情地照亮；她最微不足道的举动也押上了一大摞筹码，其中必定有一些，是她素不相识之人的生命与幸福——除非经由模糊的传闻。显赫以此高昂的代价出售自身，别无他途。总之，一位女王必须始终以命运代理人的身份出场，有选择的自由，但在随后的行动中必定被迫为这个选择作出辩白：布伦希尔特（Brunhalt）、桂妮薇儿（Guenevere）与黝黑的克利奥帕特拉（Cleopatra），以及许多其他生于往昔蛮荒年代、蒙尘已久的野蛮女王，她们的真实历史对此已有触目惊心的印证。
 
 ===Original===
 All royal persons are (I take it) the immediate and the responsible stewards of Heaven; and since the nature of each man is like a troubled stream, now muddied and now clear, their prayer must ever be, *Defenda me, Dios, de me*! Yes, of exalted people, and even of their near associates, life, because it aims more high than the aforementioned Aristotle, demands upon occasion a more great catharsis, which would purge any audience of unmanliness, through pity and through terror, because, by a quaint paradox, the players have been purged of humanity. For a moment Destiny has thrust her scepter into the hands of a human being and Chance has exalted a human being to decide the issue of many human lives. These two—with what immortal chucklings one may facilely imagine—have left the weakling thus enthroned, free to direct the heavy outcome, free to choose, and free to evoke much happiness or age-long weeping, but with no intermediate course unbarred. "Now prove thyself!" saith Destiny; and Chance appends: "Now prove thyself to be at bottom a god or else a beast, and now eternally abide that choice. And now (*O crowning irony!*) we may not tell thee clearly by which choice thou mayst prove either."
@@ -180,13 +181,13 @@ The first novel.——Alianora of Provence, coming in disguise and in adversity 
 In this place we have to do with the opening tale of the Dizain of Queens. I abridge, as afterward, at discretion; and an initial account of the Barons' War, among other superfluities, I amputate as more remarkable for veracity than interest. The result, we will agree at outset, is that to the Norman cleric appertains whatever these tales may have of merit, whereas what you find distasteful in them you must impute to my delinquencies in skill rather than in volition.
 
 ===Chinese===
-此处所述乃《十女王传》（Dizain of Queens）的开篇故事。我如后文一样，酌情删繁就简；关于男爵战争的初始叙述及其他冗余之处，因所述虽属确凿却乏味可厌，一并割爱。结果，我们在开篇便达成共识：这些故事若有可取之处，当归功于那位诺曼教士；而其中令诸位感到不适之处，务必归咎于我的技艺不精，而非用心不诚。
+此处所述乃《女王十韵集》（Dizain of Queens）的开篇故事。我如后文一样，酌情删繁就简；关于男爵战争的初始叙述及其他冗余之处，因所述虽属确凿却乏味可厌，一并割爱。结果，我们在开篇便达成共识：这些故事若有可取之处，当归功于那位诺曼教士；而其中令诸位感到不适之处，务必归咎于我的技艺不精，而非用心不诚。
 
 ===Original===
 Within the half hour after de Giars' death (here one overtakes Nicolas mid-course in narrative) Dame Alianora thus stood alone in the corridor of a strange house. Beyond the arras the steward and his lord were at irritable converse.
 
 ===Chinese===
-在德·雅尔（de Giars）死后半小时内（此处叙事追上了尼古拉斯的讲述），艾丽亚诺拉夫人独自伫立于一所陌生宅邸的走廊中。帷幔彼端，管家正与主人恼怒地交谈。
+在德·雅尔（de Giars）死后半小时内（此处叙事追上了尼古拉的讲述），艾丽亚诺拉夫人独自伫立于一所陌生宅邸的走廊中。帷幔彼端，管家正与主人恼怒地交谈。
 
 ===Original===
 First, "If the woman be hungry," spoke a high and peevish voice, "feed her. If she need money, give it to her. But do not annoy me."
@@ -216,13 +217,13 @@ He presently said, "You may go, Yeck." He had risen, the magisterial attitude wi
 Dame Alianora had paused, greatly astonished, and there was an interval before she said, "I do not recognize you, messire."
 
 ===Chinese===
-艾丽亚诺拉夫人驻足不动，大为惊异，隔了好一会儿才说："我不认得您，骁骑爵士（Messire）。"
+艾丽亚诺拉夫人驻足不动，大为惊异，隔了好一会儿才说："我不认得您，阁下（Messire）。"
 
 ===Original===
 "And yet, madame, I recall very clearly that some thirty years ago the King-Count Raymond Bérenger, then reigning in Provence, had about his court four daughters, each one of whom was afterward wedded to a king. First, Meregrett, the eldest, now regnant in France; then Alianora, the second and most beautiful of these daughters, whom troubadours hymned as the Unattainable Princess. She was married a long while ago, madame, to the King of England, Lord Henry, third of that name to reign in these islands."
 
 ===Chinese===
-"然而，夫人，我记得清清楚楚，大约三十年前，普罗旺斯在位的国王-伯爵雷蒙·贝伦杰（Raymond Bérenger）身边有四位公主，后来每人都嫁给了国王。先是长女梅雷格蕾特（Meregrett），如今是法兰西的王后；继而是次女、诸女中最美丽的艾丽亚诺拉，吟游诗人称颂她为'不可企及的公主'。她很久以前便嫁给了英格兰国王亨利大人（Lord Henry），乃此岛国第三位以亨利为名的君主。"
+"然而，夫人，我记得清清楚楚，大约三十年前，普罗旺斯在位的国王-伯爵雷蒙·贝伦杰（Raymond Bérenger）身边有四位公主，后来每人都嫁给了国王。先是长女梅勒格蕾特（Meregrett），如今是法兰西的王后；继而是次女、诸女中最美丽的艾丽亚诺拉，吟游诗人称颂她为'不可企及的公主'。她很久以前便嫁给了英格兰国王亨利大人（Lord Henry），乃此岛国第三位以亨利为名的君主。"
 
 ===Original===
 Dame Alianora's eyes were narrowing. "There is something in your voice," she said, "which I recall."
@@ -240,13 +241,13 @@ He answered: "Madame and Queen, that is very likely, for it is a voice which san
 "He made the Sestina of Spring which won the violet crown at my betrothal," the Queen said; and then, with eagerness: "Messire, can it be that you are Osmund Heleigh?" He shrugged assent. She looked at him for a long time, rather sadly, and demanded if he were the King's man or of the barons' party.
 
 ===Chinese===
-"他在我的订婚礼上谱写了那首《春之塞斯蒂纳》（Sestina of Spring），赢得了紫罗兰花冠，"王后说；继而急切地追问："骁骑爵士，莫非您就是奥斯蒙德·黑利？"他耸肩以示承认。她久久地凝视他，目光中有几分悲凉，然后问他究竟是国王的人还是男爵一派。
+"他在我的订婚礼上谱写了那首《春之塞斯蒂纳》（Sestina of Spring），赢得了紫罗兰花冠，"王后说；继而急切地追问："阁下，莫非您就是奥斯蒙德·黑利？"他耸肩以示承认。她久久地凝视他，目光中有几分悲凉，然后问他究竟是国王的人还是男爵一派。
 
 ===Original===
 The nervous hands were raised in deprecation. "I have no politics," Messire Heleigh began, and altered it, gallantly enough, to, "I am the Queen's man, madame."
 
 ===Chinese===
-那双紧张的手抬起以示否认。"我不涉政事，"黑利骁骑爵士开口道，随即改口——改得颇为殷勤——"我是王后陛下的人，夫人。"
+那双紧张的手抬起以示否认。"我不涉政事，"黑利阁下开口道，随即改口——改得颇为殷勤——"我是王后陛下的人，夫人。"
 
 ===Original===
 "Then aid me, Osmund," she said.
@@ -282,7 +283,7 @@ He answered with a gravity which singularly became him, "You have reason to unde
 It was a long while before Messire Heleigh spoke. Then, "These men," he said——"this de Giars and this Fitz-Herveis——they gave their lives for yours, as I understand it——*pro caris amicis*. And yet you do not grieve for them."
 
 ===Chinese===
-黑利骁骑爵士过了好一会儿才开口。"这些人，"他说——"这个德·雅尔和这个菲茨-赫维斯——据我所知，他们为你献出了生命——*pro caris amicis*（为了亲爱的朋友）。然而你并不为他们悲伤。"
+黑利阁下过了好一会儿才开口。"这些人，"他说——"这个德·雅尔和这个菲茨-赫维斯——据我所知，他们为你献出了生命——*pro caris amicis*（为了亲爱的朋友）。然而你并不为他们悲伤。"
 
 ===Original===
 "I shall regret de Giars," the Queen acknowledged, "for he made excellent songs. But Fitz-Herveis?——foh! the man had a face like a horse." Again her mood changed. "Many persons have died for me, my friend. At first I wept for them, but now I am dry of tears."
@@ -300,7 +301,7 @@ He shook his head. "Cato very wisely says, 'If thou hast need of help, ask it of
 She was angry at first; then her face softened. "You English!" she said, only half mirthful. "Eh, my God! you remember me when I was a high hearted young sorceress. Now the powers of the Apsarasas have departed from me, and time has thrust that Alianora, who was once the Unattainable Princess, chin deep in misery. Yet even now I am your Queen, messire, and it is not yours to pass judgment upon me."
 
 ===Chinese===
-她先是愤怒，继而面色柔和下来。"你们英格兰人！"她说，半是打趣。"唉，我的上帝！您记得的还是那个意气风发的年轻女巫。如今阿布萨罗（Apsarasas）的法力已离我而去，时间将那个曾是'不可企及的公主'的艾丽亚诺拉推入齐颈深的苦难。但即便如此，我仍是您的王后，骁骑爵士，由不得您来对我评头论足。"
+她先是愤怒，继而面色柔和下来。"你们英格兰人！"她说，半是打趣。"唉，我的上帝！您记得的还是那个意气风发的年轻女巫。如今阿布萨罗（Apsarasas）的法力已离我而去，时间将那个曾是'不可企及的公主'的艾丽亚诺拉推入齐颈深的苦难。但即便如此，我仍是您的王后，阁下，由不得您来对我评头论足。"
 
 ===Original===
 "I do not judge you," he returned. "Rather I cry with him of old, *Omnia incerta ratione*! and I cry with Salomon that he who meddles with the strife of another man is like to him that takes a hound by the ears. Yet listen, madame and Queen. I cannot afford you an escort to Bristol. This house, of which I am in temporary charge, is Longaville, my brother's manor. Lord Brudenel, as you doubtless know, is of the barons' party and——scant cause for grief!——is with Leicester at this moment. I can trust none of my brother's people, for I believe them to be of much the same opinion as those Londoners who not long ago stoned you and would have sunk your barge in Thames River. Oh, let us not blink the fact that you are not overbeloved in England. So an escort is out of the question. Yet I, madame, if you so elect, will see you safe to Bristol."
@@ -318,19 +319,19 @@ She was angry at first; then her face softened. "You English!" she said, only ha
 "My plan is this: Singing folk alone travel whither they will. We will go as jongleurs, then. I can yet manage a song to the viol, I dare affirm. And you must pass as my wife."
 
 ===Chinese===
-"我的计划是这样的：唯有卖艺之人才能通行无阻。那么，我们就扮作行吟艺人。我敢说，我还能拉着手摇琴唱支歌。而您必须假扮我的妻子。"
+"我的计划是这样的：唯有卖艺之人才能通行无阻。那么，我们就扮作行吟艺人。我敢说，我还能拉着维奥尔琴唱支歌。而您必须假扮我的妻子。"
 
 ===Original===
 He said this with simplicity. The plan seemed unreasonable, and at first Dame Alianora waved it aside. Out of the question! But reflection suggested nothing better; it was impossible to remain at Longaville, and the man spoke sober truth when he declared any escort other than himself to be unprocurable. Besides, the lunar madness of the scheme was its strength; that the Queen would venture to cross half England unprotected——and Messire Heleigh on the face of him was a pasteboard buckler——was an event which Leicester would neither anticipate nor on report credit. There you were! these English had no imagination. The Queen snapped her fingers and said: "Very willingly will I be your wife, my Osmund. But how do I know that I can trust you? Leicester would give a deal for me; he would pay any price for the pious joy of burning the Sorceress of Provence. And you are not wealthy, I suspect."
 
 ===Chinese===
-他说这话时态度坦率。这计划似乎荒诞不经，艾丽亚诺拉夫人起初挥手否决。绝无可能！但思来想去也想不出更好的办法；留在朗阿维尔是不可能的，而他所言——除了他自己，无人可充任护卫——乃不争的事实。况且，这疯狂至极的计划正是其优势所在；王后竟敢只身穿越半个英格兰——而黑利骁骑爵士看上去不过是一面纸板盾牌——此等事件莱斯特既不会预料到，即便听到报告也不会相信。就是这样！这些英格兰人毫无想象力。王后打了个响指，说道："我非常乐意做您的妻子，我的奥斯蒙德。但我怎能确信我信任您呢？莱斯特会为我开出大价钱；为了一把火烧掉普罗旺斯女巫的虔诚快意，他什么都肯付。而且我猜您并不富裕。"
+他说这话时态度坦率。这计划似乎荒诞不经，艾丽亚诺拉夫人起初挥手否决。绝无可能！但思来想去也想不出更好的办法；留在朗阿维尔是不可能的，而他所言——除了他自己，无人可充任护卫——乃不争的事实。况且，这疯狂至极的计划正是其优势所在；王后竟敢只身穿越半个英格兰——而黑利阁下看上去不过是一面纸板盾牌——此等事件莱斯特既不会预料到，即便听到报告也不会相信。就是这样！这些英格兰人毫无想象力。王后打了个响指，说道："我非常乐意做您的妻子，我的奥斯蒙德。但我怎能确信我信任您呢？莱斯特会为我开出大价钱；为了一把火烧掉普罗旺斯女巫的虔诚快意，他什么都肯付。而且我猜您并不富裕。"
 
 ===Original===
 "You may trust me, *mon bel esper*,"——his eyes here were those of a beaten child——"because my memory is better than yours." Messire Osmund Heleigh gathered his papers into a neat pile. "This room is mine. Tonight I keep guard in the corridor, madame. We will start at dawn."
 
 ===Chinese===
-"您大可信任我，*mon bel esper*（我最美好的希望），"——此刻他的眼睛像一个受了委屈的孩子——"因为我的记性比您好。"奥斯蒙德·黑利骁骑爵士将他的纸张归拢成整齐的一摞。"这间房归我。今晚我在走廊里守夜，夫人。我们天亮就出发。"
+"您大可信任我，*mon bel esper*（我最美好的希望），"——此刻他的眼睛像一个受了委屈的孩子——"因为我的记性比您好。"奥斯蒙德·黑利阁下将他的纸张归拢成整齐的一摞。"这间房归我。今晚我在走廊里守夜，夫人。我们天亮就出发。"
 
 ===Original===
 When he had gone, Dame Alianora laughed contentedly. "*Mon bel esper!* my fairest hope! The man called me that in his verses——thirty years ago! Yes, I may trust you, my poor Osmund."
@@ -342,7 +343,7 @@ When he had gone, Dame Alianora laughed contentedly. "*Mon bel esper!* my faires
 So they set out at cockcrow. He had procured for himself a viol and a long falchion, and had somewhere got suitable clothes for the Queen; and in their aging but decent garb the two approached near enough to the appearance of what they desired to be thought. In the courtyard a knot of servants gaped, nudged one another, but openly said nothing. Messire Heleigh, as they interpreted it, was brazening out an affair of gallantry before the countryside; and they esteemed his casual observation that they would find a couple of dead men on the common exceedingly diverting.
 
 ===Chinese===
-于是他们在鸡鸣时分出发。他弄到了一把手摇琴和一柄长弯刀，还从不知何处为王后找到了合适的衣裳；二人穿着虽旧却体面的衣装，看上去与他们希望被认作的身份相去不远。院子里一群仆人目瞪口呆，互相推搡，但谁也不明说。在他们看来，黑利骁骑爵士不过是厚颜无耻地在乡间搞一桩风流韵事；他们觉得他随口说的那句"在荒地上会找到两具死尸"着实有趣。
+于是他们在鸡鸣时分出发。他弄到了一把维奥尔琴和一柄长弯刀，还从不知何处为王后找到了合适的衣裳；二人穿着虽旧却体面的衣装，看上去与他们希望被认作的身份相去不远。院子里一群仆人目瞪口呆，互相推搡，但谁也不明说。在他们看来，黑利阁下不过是厚颜无耻地在乡间搞一桩风流韵事；他们觉得他随口说的那句"在荒地上会找到两具死尸"着实有趣。
 
 ===Original===
 When the Queen asked him the same morning, "And what will you sing, my Osmund? Shall we begin the practise of our new profession with the Sestina of Spring?"——old Osmund Heleigh grunted out: "I have forgotten that rubbish long ago. *Omnis amans, amens*, saith the satirist of Rome town, and with reason."
@@ -390,7 +391,7 @@ Past Vachel, scene of a recent skirmish, with many dead in the gutters, they wer
 "This is remarkable," Messire Heleigh observed. "I was hideously afraid, and am yet shaking. But you, madame, laughed."
 
 ===Chinese===
-"这可了不起，"黑利骁骑爵士评论道。"我怕得要命，现在还在发抖。而您，夫人，竟笑了。"
+"这可了不起，"黑利阁下评论道。"我怕得要命，现在还在发抖。而您，夫人，竟笑了。"
 
 ===Original===
 The Queen replied: "I laughed because I know that some day I shall have Lord Falmouth's head. It will be very sweet to see it roll in the dust, my Osmund."
@@ -402,7 +403,7 @@ The Queen replied: "I laughed because I know that some day I shall have Lord Fal
 Messire Heleigh somewhat dryly observed that tastes differed.
 
 ===Chinese===
-黑利骁骑爵士不咸不淡地说，人各有所好。
+黑利阁下不咸不淡地说，人各有所好。
 
 ===Original===
 At Jessop Minor befell a more threatening adventure. Seeking food at the Cat and Hautbois in that village, they blundered upon the same troop at dinner in the square about the inn. Falmouth and his lieutenants were somewhere inside the house. The men greeted the supposed purveyors of amusement with a shout; and one of these soldiers——a swarthy rascal with his head tied in a napkin——demanded that the jongleurs grace their meal with a song.
@@ -414,13 +415,13 @@ At Jessop Minor befell a more threatening adventure. Seeking food at the Cat and
 Osmund tried to put him off with a tale of a broken viol.
 
 ===Chinese===
-奥斯蒙德试图以手摇琴坏了为由搪塞过去。
+奥斯蒙德试图以维奥尔琴坏了为由搪塞过去。
 
 ===Original===
 But, "Haro!" the fellow blustered; "by blood and by nails! you will sing more sweetly with a broken viol than with a broken head. I would have you understand, you hedge thief, that we gentlemen of the sword are not partial to wordy argument." Messire Heleigh fluttered inefficient hands as the men-at-arms gathered about them, scenting some genial piece of cruelty. "Oh, you rabbit!" the trooper jeered, and caught at Osmund's throat, shaking him. In the act this rascal tore open Messire Heleigh's tunic, disclosing a thin chain about his neck and a handsome locket, which the fellow wrested from its fastening. "Ahoi!" he continued. "Ahoi, my comrades, what sort of minstrel is this, who goes about England all hung with gold like a Cathedral Virgin! He and his sweetheart"——the actual word was grosser——"will be none the worse for an interview with the Marquess."
 
 ===Chinese===
-然而那家伙咆哮道："天杀的！以血以指甲起誓！断了琴的歌声总比断了脑袋的强。我让你明白，你这田埂上的贼，我们执剑的绅士们不喜欢费口舌讲道理。"黑利骁骑爵士徒劳地挥动着他那双无力的手，周围的甲兵围拢过来，嗅到了某种令人愉快的残酷气息。"噢，你这胆小鬼！"骑兵嘲笑着，一把掐住奥斯蒙德的脖子摇晃他。挣扎间这恶棍扯开了黑利骁骑爵士的束腰外衣，露出他脖颈上一条细金链和一个精美的挂坠盒，那人一把将挂坠盒扯了下来。"喂！"他接着嚷道。"喂，伙计们，这是什么行吟艺人，浑身挂满金饰，活像个大教堂里的圣母像！他和他的小妞儿"——实际用的词更加粗鄙——"去见侯爵一面也不亏。"
+然而那家伙咆哮道："天杀的！以血以指甲起誓！断了琴的歌声总比断了脑袋的强。我让你明白，你这田埂上的贼，我们执剑的绅士们不喜欢费口舌讲道理。"黑利阁下徒劳地挥动着他那双无力的手，周围的甲兵围拢过来，嗅到了某种令人愉快的残酷气息。"噢，你这胆小鬼！"骑兵嘲笑着，一把掐住奥斯蒙德的脖子摇晃他。挣扎间这恶棍扯开了黑利阁下的束腰外衣，露出他脖颈上一条细金链和一个精美的挂坠盒，那人一把将挂坠盒扯了下来。"喂！"他接着嚷道。"喂，伙计们，这是什么行吟艺人，浑身挂满金饰，活像个大教堂里的圣母像！他和他的小妞儿"——实际用的词更加粗鄙——"去见侯爵一面也不亏。"
 
 ===Original===
 The situation smacked of awkwardness, because Lord Falmouth was familiar with the Queen, and to be brought specifically to his attention meant death for two detected masqueraders. Hastily Osmund Heleigh said:
@@ -432,7 +433,7 @@ The situation smacked of awkwardness, because Lord Falmouth was familiar with th
 "Messire, the locket contains the portrait of a lady whom in my youth I loved very greatly. Save to me, it is valueless. I pray you, do not rob me of it."
 
 ===Chinese===
-"骁骑爵士，这挂坠盒里装的是一位我年轻时深爱的女子的画像。它对我之外的人毫无价值。恳求您，不要夺走它。"
+"阁下，这挂坠盒里装的是一位我年轻时深爱的女子的画像。它对我之外的人毫无价值。恳求您，不要夺走它。"
 
 ===Original===
 But the trooper shook his head with drunken solemnity. "I do not like the looks of this. Yet I will sell it to you, as the saying is, for a song."
@@ -456,7 +457,7 @@ The men disposed themselves about the dying grass, and presently he sang.
 Sang Messire Heleigh:
 
 ===Chinese===
-黑利骁骑爵士唱道：
+黑利阁下唱道：
 
 ===Original===
 "Awaken! for the servitors of Spring
@@ -472,7 +473,18 @@ Sang Messire Heleigh:
 						To Winter's garments, and bade April be!
 
 ===Chinese===
-"醒来吧！春天的侍从们宣告他的凯旋！啊，快来观看他们以何等狂风暴雨般的盛大游行将胜利者迎回！快，因为他正是那驱逐了冬天以及一切附着于冬天衣袍上的忧愁、命四月降临的主宰！
+
+"醒来吧！春天的侍从们
+
+宣告他的凯旋！啊，快来看
+
+他们以何等狂风暴雨般的盛大游行
+
+将胜利者迎回！快，因为他正是那
+
+驱逐了冬天与一切缠绕在
+
+冬天衣袍上的忧愁、命四月降临的主宰！
 
 ===Original===
 "And now that Spring is master, let us be
@@ -488,7 +500,18 @@ Sang Messire Heleigh:
 						Ysoude, with parted lips, that waver and cling.
 
 ===Chinese===
-"如今春天已为君主，让我们心满意足地欢笑吧，如同往昔春天里饱经战阵的特里斯坦（Tristan）那样欢笑——他重返丁塔格尔（Tintagel），带回亚瑟王（Arthur）大捷的喜讯——看哪，伊索尔德（Ysoude）双唇微启，犹疑而依恋。
+
+"如今春天已为君主，让我们
+
+心满意足地欢笑吧，如同往昔春天里
+
+饱经战阵的特里斯坦（Tristan）那样欢笑，当他
+
+重返丁塔格尔（Tintagel），带回
+
+亚瑟王（Arthur）大捷的喜讯——看哪，
+
+伊索尔德（Ysoude）双唇微启，犹疑而依恋。
 
 ===Original===
 "Not yet in Brittany must Tristan cling
@@ -504,7 +527,18 @@ Sang Messire Heleigh:
 						Such fruitage as blind Love lacks eyes to see!"
 
 ===Chinese===
-"特里斯坦在布列塔尼（Brittany）尚不可沉溺于这样或那样的悲伤记忆中，如她在康沃尔（Cornwall）那般孤寂；因为在春天，爱播下的是与遥远收获相悖的种子——而他是盲目的，撒下有害的种子，结出的果实连盲目的爱也无眼去看见！"
+
+"特里斯坦在布列塔尼（Brittany）尚不可依恋
+
+这样或那样的悲伤记忆，变得
+
+如她在康沃尔（Cornwall）那般孤寂；因为在春天，
+
+爱播下的是与遥远收获相悖的种子——而他
+
+是盲目的，撒下祸害的种子，结出
+
+连盲目的爱也无眼去看见的果实！"
 
 ===Original===
 Osmund paused here for an appreciable interval, staring at the Queen. You saw his flabby throat a-quiver, his eyes melting, saw his cheeks kindle, and youth seeping into the lean man like water over a crumbling dam. His voice was now big and desirous.
@@ -516,7 +550,7 @@ Osmund paused here for an appreciable interval, staring at the Queen. You saw hi
 Sang Messire Heleigh:
 
 ===Chinese===
-黑利骁骑爵士唱道：
+黑利阁下唱道：
 
 ===Original===
 "Love sows, but lovers reap; and ye will see
@@ -532,7 +566,18 @@ Sang Messire Heleigh:
 						That bartered life for love no love may bring.
 
 ===Chinese===
-"爱播种，恋人收获；而你们将看见心爱之人的明眸闪耀，感受心爱之人的双唇依恋——一旦入了坟墓，你们便再也不能对春天的幸福无动于衷，在那里也得不到爱的恩泽——因为以生命换取爱情的人，到了爱无法带到之处，也得不到爱。
+
+"爱播种，恋人收获；而你们将看见
+
+心爱之人的明眸闪耀，感受心爱之人的双唇依恋——
+
+一旦入了坟墓，你们便再也无从体会，
+
+对春日的幸福再无知觉，
+
+在那里也得不到爱的恩泽——因为
+
+以生命换取爱的人，带不走一丝爱。
 
 ===Original===
 "No braggart Heracles avails to bring
@@ -548,7 +593,18 @@ Sang Messire Heleigh:
 						No force that baffles Death, more strong than he.
 
 ===Chinese===
-"纵然有赫拉克勒斯（Heracles）这等英雄也无法将阿尔刻提斯（Alcestis）从此处带回；罗兰（Roland）在此也望不见奥德（Aude）的眼眸；苏醒的春天在此也无法以记忆搅扰任何人：因为没有哪段记忆像裹尸布那样缠人不放，没有哪种力量能挫败死神——他比一切力量都强大。
+
+"纵然是骄傲的赫拉克勒斯（Heracles）也无法带回
+
+阿尔刻提斯（Alcestis）；罗兰（Roland）在此也望不见
+
+奥德（Aude）的眼眸；苏醒的春天在此也无法
+
+以记忆搅扰任何人：因为那里
+
+没有哪段记忆像裹尸布那样缠人不放，
+
+没有哪种力量能挫败死神——他比一切都强大。
 
 ===Original===
 "Us hath he noted, and for us hath he
@@ -564,7 +620,18 @@ Sang Messire Heleigh:
 						Untrammeled in our little hour of spring!
 
 ===Chinese===
-"他已注视了我们，为我们定下了一个时辰；那时辰将带来遗忘。——那么，笑吧！笑吧，亲爱的，嘲笑这暴君吧，趁我们的胸膛尚在跳动，趁我们的双唇听从使唤，趁我们在短暂的春日时光里自由自在！
+
+"他已注视了我们，为我们定下了
+
+一个时刻；那时刻将带来
+
+遗忘。——那么，笑吧！笑吧，亲爱的，看那
+
+暴君被嘲弄，趁我们的胸膛尚且相依，
+
+趁我们的双唇听从使唤，趁我们
+
+在短暂的春日时光里自由自在！
 
 ===Original===
 "Thus in the spring we jeer at Death, though he
@@ -574,13 +641,18 @@ Sang Messire Heleigh:
 						Asunder all that cling while love may be."
 
 ===Chinese===
-"就这样我们在春天里嘲弄死神，尽管他将目睹我们的子女消亡，将拆散一切相爱之人尚能相守的情缘。"
+
+"就这样我们在春天里嘲弄死神，尽管他
+
+将目睹我们的子女消亡，并将拆散
+
+一切趁爱尚在时相依相守的情缘。"
 
 ===Original===
 Then Osmund put the viol aside and sat quite silent. The soldiery judged, and with cordial frankness stated, that the difficulty of his rhyming scheme did not atone for his lack of indecency, but when the Queen of England went among them with Messire Heleigh's faded green hat she found them liberal. Even the fellow with the broken head admitted that a bargain was proverbially a bargain, and returned the locket with the addition of a coin. So for the present these two went safe, and quitted the Cat and Hautbois fed and unmolested.
 
 ===Chinese===
-奥斯蒙德把手摇琴放到一旁，静静地坐着。士兵们品评了一番，然后坦率地表示，他那艰深的押韵方案并不足以弥补他歌中缺乏淫秽之辞的缺憾，但当英格兰王后拿着黑利骁骑爵士那顶褪色的绿帽子走到他们中间时，他们倒很大方。连那个破了脑袋的家伙也承认买卖就是买卖（a bargain is proverbially a bargain），归还了挂坠盒，还外加了一枚硬币。于是二人暂时安然无恙，吃饱了从"猫与号角"客栈离开，没有受到骚扰。
+奥斯蒙德把维奥尔琴放到一旁，静静地坐着。士兵们品评了一番，然后坦率地表示，他那艰深的押韵方案并不足以弥补他歌中缺乏淫秽之辞的缺憾，但当英格兰王后拿着黑利阁下那顶褪色的绿帽子走到他们中间时，他们倒很大方。连那个破了脑袋的家伙也承认俗话说买卖就是买卖，归还了挂坠盒，还外加了一枚硬币。于是二人暂时安然无恙，吃饱了从"猫与号角"客栈离开，没有受到骚扰。
 
 ===Original===
 "My Osmund," Dame Alianora said, presently, "your memory is better than I had thought."
@@ -604,19 +676,19 @@ Afterward they plodded on toward Bowater, and the ensuing night rested in Chantr
 But talk languished at the outset. The Queen had complained of an ague, and Messire Heleigh was sedately suggesting three spiders hung about the neck as an infallible corrective for this ailment, when Dame Alianora rose to her feet. "Eh, my God!" she said; "I am wearied of such ungracious aid! Not an inch of the way but you have been thinking of your filthy books and longing to be back at them! No; I except the moments when you were frightened into forgetfulness——first by Falmouth, then by the trooper. O Eternal Father! afraid of a single dirty soldier!"
 
 ===Chinese===
-但谈话起初便无精打采。王后抱怨患了疟疾，黑利骁骑爵士正不动声色地建议将三只蜘蛛挂在脖子上作为治此症的万灵药方时，艾丽亚诺拉夫人霍然起身。"唉，我的上帝！"她说，"我厌倦了这种毫无情义的援助！一路上没有一寸不在想你那些肮脏的书，巴不得回去守着它们！不——除了你被吓得忘了一切的那几个瞬间——先是法尔茅斯，然后是那个骑兵。哦，天父啊！竟怕区区一个肮脏的士兵！"
+但谈话起初便无精打采。王后抱怨患了疟疾，黑利阁下正不动声色地建议将三只蜘蛛挂在脖子上作为治此症的万灵药方时，艾丽亚诺拉夫人霍然起身。"唉，我的上帝！"她说，"我厌倦了这种毫无情义的援助！一路上没有一寸不在想你那些肮脏的书，巴不得回去守着它们！不——除了你被吓得忘了一切的那几个瞬间——先是法尔茅斯，然后是那个骑兵。哦，天父啊！竟怕区区一个肮脏的士兵！"
 
 ===Original===
 "Indeed, I was very much afraid," said Messire Heleigh, with perfect simplicity; "*timidus perire*, madame."
 
 ===Chinese===
-"我确实非常害怕，"黑利骁骑爵士坦率地说，"*timidus perire*（怯者赴死），夫人。"
+"我确实非常害怕，"黑利阁下坦率地说，"*timidus perire*（怯者赴死），夫人。"
 
 ===Original===
 "You have not even the grace to be ashamed! Yet I am shamed, messire, that Osmund Heleigh should have become the book-muddled pedant you are. For I loved young Osmund Heleigh."
 
 ===Chinese===
-"您竟连羞愧都没有！可我倒替您感到羞耻，骁骑爵士，奥斯蒙德·黑利竟变成了您这样一个书呆子式的迂腐学究。因为我爱过年轻时的奥斯蒙德·黑利。"
+"您竟连羞愧都没有！可我倒替您感到羞耻，阁下，奥斯蒙德·黑利竟变成了您这样一个书呆子式的迂腐学究。因为我爱过年轻时的奥斯蒙德·黑利。"
 
 ===Original===
 He also had risen in the firelight, and now its convulsive shadows marred two dogged faces. "I think it best not to recall that boy and girl who are so long dead. And, frankly, madame and Queen, the merit of the business I have in hand is questionable. It is you who have set all England by the ears, and I am guiding you toward opportunities for further mischief. I must serve you. Understand, madame, that ancient folly in Provence yonder has nothing to do with the affair. Count Manuel left you: and between his evasion and your marriage you were pleased to amuse yourself with me——"
@@ -646,7 +718,7 @@ He also had risen in the firelight, and now its convulsive shadows marred two do
 "Not so," Osmund retorted; "again I say to you with Tertullian, 'Let women paint their eyes with the tints of chastity, insert into their ears the Word of God, tie the yoke of Christ about their necks, and adorn their whole person with the silk of sanctity and the damask of devotion.' I say to you that the boy you wish to rescue from Wallingford, and make King of England, is freely rumored to be not verily the son of Sire Henry but the child of tall Manuel of Poictesme。I say to you that from the first you have made mischief in England. And I say to you——"
 
 ===Chinese===
-"并非如此，"奥斯蒙德反驳道，"我再次引用德尔图良（Tertullian）的话对您说：'让女人以贞洁的色彩涂画双眼，在耳中放入上帝的话语，在颈上套上基督的轭，以圣洁的丝绸和虔敬的锦缎装饰全身。'我对您说，您想从沃灵福德救出来并拥立为英格兰国王的那个孩子，坊间纷纷传言并非亨利大人（Sire Henry）的亲生骨肉，而是波伊克泰姆（Poictesme）高大的曼努埃尔（Manuel）之子。我对您说，您从一开始就在英格兰制造祸端。我还要对您说——"
+"并非如此，"奥斯蒙德反驳道，"我再次引用德尔图良（Tertullian）的话对您说：'让女人以贞洁的色彩涂画双眼，在耳中放入上帝的话语，在颈上套上基督的轭，以圣洁的丝绸和虔敬的锦缎装饰全身。'我对您说，您想从沃灵福德救出来并拥立为英格兰国王的那个孩子，坊间纷纷传言并非亨利陛下（Sire Henry）的亲生骨肉，而是普瓦图（Poictesme）高大的曼努埃尔（Manuel）之子。我对您说，您从一开始就在英格兰制造祸端。我还要对您说——"
 
 ===Original===
 But Dame Alianora was yawning quite frankly. "You will say to me that I brought foreigners into England, that I misguided the King, that I stirred up strife between the King and his barons. Eh, my God! I am sufficiently familiar with the harangue. Yet listen, my Osmund: They sold me like a bullock to a man I had never seen. I found him a man of wax, and I remoulded him. They asked of me an heir for England: I provided that heir. They gave me England as a toy; I played with it. I was the Queen, the source of honor, the source of wealth——the trough, in effect, about which swine gathered. Never since I came into England, Osmund, has any man or woman loved me; never in all my English life have I loved man or woman. Do you understand, my Osmund?——the Queen has many flatterers, but no friends. Not a friend in the world, my Osmund! And so the Queen made the best of it and amused herself."
@@ -688,7 +760,7 @@ Pensively the Queen considered this. "You are a good man, my Osmund," she said, 
 Followed four days of journeying. As Messer Dante had not yet surveyed Malebolge, Osmund Heleigh and Dame Alianora lacked a parallel for that which they encountered; their traverse discovered England razed, charred, and depopulate——picked bones of an island, a vast and absolute ruin about which passion-wasted men skulked like rats. Messire Heleigh and the Queen traveled without molestation; malice and death had journeyed before them on this road, and had swept it clear.
 
 ===Chinese===
-此后又走了四天。但丁（Dante）先生尚未勘察过马勒博尔杰（Malebolge），奥斯蒙德·黑利和艾丽亚诺拉夫人找不到与他们所见相仿的景象；他们所经过之处，英格兰已被夷为焦土、人口凋零——一座岛屿被剔尽的骨骸，一片辽阔而彻底的废墟，被战火摧残的男人们像老鼠一样在其中窜行。黑利骁骑爵士与王后一路未受侵扰；恶意与死亡已先他们一步走过这条路，把一切清扫干净。
+此后又走了四天。但丁（Dante）先生尚未勘察过马勒博尔杰（Malebolge），奥斯蒙德·黑利和艾丽亚诺拉夫人找不到与他们所见相仿的景象；他们所经过之处，英格兰已被夷为焦土、人口凋零——一座岛屿被剔尽的骨骸，一片辽阔而彻底的废墟，被战火摧残的男人们像老鼠一样在其中窜行。黑利阁下与王后一路未受侵扰；恶意与死亡已先他们一步走过这条路，把一切清扫干净。
 
 ===Original===
 At every trace of these hideous precessors Osmund Heleigh would say, "By a day's ride I might have prevented this." Or, "By a day's ride I might have saved this woman." Or, "By two days' riding I might have fed this child."
@@ -700,7 +772,7 @@ At every trace of these hideous precessors Osmund Heleigh would say, "By a day's
 The Queen kept Spartan silence, but daily you saw the fine woman age. In their slow advance every inch of misery was thrust before her for inspection; meticulously she observed and evaluated her handiwork. Enthroned, she had appraised from a distance the righteous wars she set afoot; trudging thus among the debris of these wars, she found they had unsuspected aspects. Bastling the royal army had recently sacked. There remained of this village the skeletons of two houses, and for the rest a jumble of bricks, rafters half-burned, many calcined fragments of humanity, and ashes. At Bastling, Messire Heleigh turned to the Queen toiling behind.
 
 ===Chinese===
-王后保持着斯巴达人般的沉默，但你每天都看到这杰出的妇人在衰老。在缓慢的行进中，每一寸苦难都被推到她眼前供她审视；她一丝不苟地观察并评估自己的杰作。端坐王座时，她曾从远处审视自己发动的那些正义之战；如今跋涉在这些战争的废墟之间，她发现它们有着出人意料的面目。巴斯特灵（Bastling）刚刚被王军洗劫过。这个村庄只剩下两座房屋的骨架，其余不过是一堆砖头、半烧焦的椽木、许多烧焦的人体碎片，以及灰烬。在巴斯特灵，黑利骁骑爵士回头望向在身后艰难行走的王后。
+王后保持着斯巴达人般的沉默，但你每天都看到这杰出的妇人在衰老。在缓慢的行进中，每一寸苦难都被推到她眼前供她审视；她一丝不苟地观察并评估自己的杰作。端坐王座时，她曾从远处审视自己发动的那些正义之战；如今跋涉在这些战争的废墟之间，她发现它们有着出人意料的面目。巴斯特灵（Bastling）刚刚被王军洗劫过。这个村庄只剩下两座房屋的骨架，其余不过是一堆砖头、半烧焦的椽木、许多烧焦的人体碎片，以及灰烬。在巴斯特灵，黑利阁下回头望向在身后艰难行走的王后。
 
 ===Original===
 "Oh, madame!" he said, in a dry whisper, "this was the home of so many men!"
@@ -760,13 +832,13 @@ So they stood silent in the ruins of Bastling.
 But Messire Heleigh threw back his head and laughed, new color in his face. "Presently men will build here, my Queen. Presently, as in legend was reborn the Arabian bird, arises from these ashes a lordlier and more spacious town."
 
 ===Chinese===
-但黑利骁骑爵士仰头大笑，脸上泛起新的血色。"不久人们就会在这里重建，我的王后。不久，正如传说中不死鸟（Arabian bird）浴火重生，从这些灰烬中将升起一座更宏伟、更广阔的城镇。"
+但黑利阁下仰头大笑，脸上泛起新的血色。"不久人们就会在这里重建，我的王后。不久，正如传说中不死鸟（Arabian bird）浴火重生，从这些灰烬中将升起一座更宏伟、更广阔的城镇。"
 
 ===Original===
 They went forward. The next day chance loosed upon them Gui Camoys, lord of Bozon, Foliot, and Thwenge, who, riding alone through Poges Copse, found there a man and a woman over their limited supper. The woman had thrown back her hood, and Camoys drew rein to stare at her. Lispingly he spoke the true court dialect.
 
 ===Chinese===
-他们继续前行。第二天，命运将居伊·卡穆瓦（Gui Camoys）——博宗（Bozon）、福利奥（Foliot）与斯温吉（Thwenge）的领主——引到了他们面前。他独骑穿过波日树林（Poges Copse）时，发现一男一女正在那里吃着简陋的晚餐。女子掀开了兜帽，卡穆瓦勒住缰绳盯着她看。他用娇揉造作的宫廷腔调说话。
+他们继续前行。第二天，命运将居伊·卡穆瓦（Gui Camoys）——博宗（Bozon）、福利奥（Foliot）与斯温吉（Thwenge）的领主——引到了他们面前。他独骑穿过波日树林（Poges Copse）时，发现一男一女正在那里吃着简陋的晚餐。女子掀开了兜帽，卡穆瓦勒住缰绳盯着她看。他用矫揉造作的宫廷腔调说话。
 
 ===Original===
 "*Ma belle*," said this Camoys, in friendly condescension, "*n'estez vous pas jongleurs*?"
@@ -778,7 +850,7 @@ They went forward. The next day chance loosed upon them Gui Camoys, lord of Bozo
 Dame Alianora smiled up at him. "*Ouais, messire; mon mary faict les chançons*——" She paused, with dilatory caution, for Camoys had leaped from his horse, giving a great laugh.
 
 ===Chinese===
-艾丽亚诺拉夫人朝他嫣然一笑。"*Ouais, messire; mon mary faict les chançons*（是呀，骁骑爵士；我的丈夫谱写歌曲）——"她迟疑地停住了，因为卡穆瓦已跳下马来，放声大笑。
+艾丽亚诺拉夫人朝他嫣然一笑。"*Ouais, messire; mon mary faict les chançons*（是呀，阁下；我的丈夫谱写歌曲）——"她迟疑地停住了，因为卡穆瓦已跳下马来，放声大笑。
 
 ===Original===
 "A prize! ho, an imperial prize!" Camoys shouted. "A peasant woman with the Queen's face, who speaks French! And who, madame, is this? Have you by any chance brought pious Lewis from oversea? Have I bagged a brace of monarchs?"
@@ -790,37 +862,37 @@ Dame Alianora smiled up at him. "*Ouais, messire; mon mary faict les chançons*�
 Here was imminent danger, for Camoys had known the Queen some fifteen years. Messire Heleigh rose, his five days' beard glinting like hoarfrost as his mouth twitched.
 
 ===Chinese===
-此时危险迫在眉睫，因为卡穆瓦认识王后已有大约十五年了。黑利骁骑爵士站起身来，五天未刮的胡茬如白霜般闪烁，嘴唇微微颤抖。
+此时危险迫在眉睫，因为卡穆瓦认识王后已有大约十五年了。黑利阁下站起身来，五天未刮的胡茬如白霜般闪烁，嘴唇微微颤抖。
 
 ===Original===
 "I am Osmund Heleigh, messire, younger brother to the Earl of Brudenel."
 
 ===Chinese===
-"我是奥斯蒙德·黑利，骁骑爵士，布鲁德尔伯爵（Earl of Brudenel）的幼弟。"
+"我是奥斯蒙德·黑利，阁下，布鲁德尔伯爵（Earl of Brudenel）的幼弟。"
 
 ===Original===
 "I have heard of you, I believe——the fellow who spoils parchment. This is odd company, however, Messire Osmund, for Brudenel's brother."
 
 ===Chinese===
-"我想我听说过你——那个糟蹋羊皮纸的家伙。不过，奥斯蒙德骁骑爵士，与布鲁德尔的弟弟做伴，倒是有些奇怪。"
+"我想我听说过你——那个糟蹋羊皮纸的家伙。不过，奥斯蒙德阁下，与布鲁德尔的弟弟做伴，倒是有些奇怪。"
 
 ===Original===
 "A gentleman must serve his Queen, messire. As Cicero very justly observes——"
 
 ===Chinese===
-"一位绅士理应为他的王后效劳，骁骑爵士。正如西塞罗（Cicero）极为公正地指出的那样——"
+"一位绅士理应为他的王后效劳，阁下。正如西塞罗（Cicero）极为公正地指出的那样——"
 
 ===Original===
 "I am inclined to think that his political opinions are scarcely to our immediate purpose. This is a high matter, Messire Heleigh. To let the sorceress pass is, of course, out of the question; upon the other hand, I observe that you lack weapons of defence. Yet if you will have the kindness to assist me in unarming, your courtesy will place our commerce on more equal footing."
 
 ===Chinese===
-"我倒觉得他的政治见解与我们眼前的事几乎无关。这可是件大事，黑利骁骑爵士。放走那个女巫自然绝无可能；但另一方面，我注意到您缺乏防身的武器。不过，如果您不介意帮我解除武装，您的礼貌将使我们的交易更加平等。"
+"我倒觉得他的政治见解与我们眼前的事几乎无关。这可是件大事，黑利阁下。放走那个女巫自然绝无可能；但另一方面，我注意到您缺乏防身的武器。不过，如果您不介意帮我解除武装，您的礼貌将使我们的交易更加平等。"
 
 ===Original===
 Osmund had turned very white. "I am no swordsman, messire——"
 
 ===Chinese===
-奥斯蒙德面色变得煞白。"我不是剑客，骁骑爵士——"
+奥斯蒙德面色变得煞白。"我不是剑客，阁下——"
 
 ===Original===
 "Now, this is not handsome of you," Camoys began. "I warn you that people will speak harshly of us if we lose this opportunity of gaining honor. And besides, the woman will be burned at the stake. Plainly, you owe it to all three of us to fight."
@@ -856,7 +928,7 @@ He spread out his hands. "That is God's affair, madame."
 "Of course I am afraid," said Messire Heleigh, irritably.
 
 ===Chinese===
-"我当然怕，"黑利骁骑爵士烦躁地说。
+"我当然怕，"黑利阁下烦躁地说。
 
 ===Original===
 After that he unarmed Camoys, and presently they faced each other in their tunics. So for the first time in the journey Osmund's long falchion saw daylight. He had thrown away his dagger, as Camoys had none.
@@ -916,7 +988,7 @@ So Osmund rose, blind with tears and shivering. The Queen bound up their wounds 
 "For private purposes of His own, madame," he observed, "and doubtless for sufficient reasons, God has singularly favored your cause. I am neither a fool nor a pagan to question His decision, and you two may go your way unhampered. But I have had my head broken with my own helmet, and this I consider to be a proceeding very little conducive toward enhancing my reputation. Of your courtesy, messire, I must entreat another meeting."
 
 ===Chinese===
-"出于祂自身的隐秘旨意，夫人，"他评论道，"无疑有充足的理由，上帝格外垂青您的事业。我不是傻瓜，也不是异教徒，不会质疑祂的裁决，你们二位可以不受阻拦地继续赶路。但我的脑袋被自己的头盔打破了，在我看来，这对提升我的声誉几乎毫无助益。恳请阁下，骁骑爵士，我必须请求再战一场。"
+"出于祂自身的隐秘旨意，夫人，"他评论道，"无疑有充足的理由，上帝格外垂青您的事业。我不是傻瓜，也不是异教徒，不会质疑祂的裁决，你们二位可以不受阻拦地继续赶路。但我的脑袋被自己的头盔打破了，在我看来，这对提升我的声誉几乎毫无助益。恳请您，阁下，我必须请求再战一场。"
 
 ===Original===
 Osmund shrank as if from a blow. Then, with a short laugh, he conceded that this was Camoys' right, and they fixed upon the following Saturday, with Poges Copse as the rendezvous.
@@ -928,7 +1000,7 @@ Osmund shrank as if from a blow. Then, with a short laugh, he conceded that this
 "I would suggest that the combat be to the death," Gui Camoys said, "in consideration of the fact it was my own helmet. You must undoubtedly be aware, Messire Osmund, that such an affront is practically without any parallel."
 
 ===Chinese===
-"考虑到打我的毕竟是我自己的头盔，"居伊·卡穆瓦说，"我建议决斗以一方死亡为终。奥斯蒙德骁骑爵士，您想必十分清楚，这样的羞辱几乎是史无前例的。"
+"考虑到打我的毕竟是我自己的头盔，"居伊·卡穆瓦说，"我建议决斗以一方死亡为终。奥斯蒙德阁下，您想必十分清楚，这样的羞辱几乎是史无前例的。"
 
 ===Original===
 This, too, was agreed upon.
@@ -952,7 +1024,7 @@ Then, after asking if they needed money, which was courteously declined, Gui Cam
 Thus he prayed, while Gui Camoys sang, riding deeper into the tattered, yellowing forest. By an odd chance Camoys had lighted on that song made by Thibaut of Champagne, beginning *Signor, saciez, ki or ne s'en ira*, which denounces all halfhearted servitors of Heaven; and this he sang with a lilt gayer than his matter countenanced. Faintly there now came to Osmund and the Queen the sound of Camoys' singing, and they found it, in the circumstances, ominously apt.
 
 ===Chinese===
-他就这样祈祷着，而居伊·卡穆瓦一路高歌，骑马深入那片凋敝枯黄的林中。碰巧卡穆瓦选中了香槟的蒂博（Thibaut of Champagne）所作的那首以*Signor, saciez, ki or ne s'en ira*（诸位须知，今日之事不会消逝）开头的歌，歌中斥责一切半心半意侍奉上天的人；他唱时的欢快曲调与歌词的沉重颇不相称。此时奥斯蒙德和王后隐约听到卡穆瓦的歌声，他们觉得在此情境下，这歌声不祥地恰如其分。
+他就这样祈祷着，而居伊·卡穆瓦一路高歌，骑马深入那片凋敝枯黄的林中。碰巧卡穆瓦选中了香槟的蒂博（Thibaut of Champagne）所作的那首以*Signor, saciez, ki or ne s'en ira*（诸位须知，凡今日不肯前行者）开头的歌，歌中斥责一切半心半意侍奉上天的人；他唱时的欢快曲调与歌词的沉重颇不相称。此时奥斯蒙德和王后隐约听到卡穆瓦的歌声，他们觉得在此情境下，这歌声不祥地恰如其分。
 
 ===Original===
 Sang Camoys:
@@ -966,7 +1038,10 @@ Sang Camoys:
 						Descendez luit en infer le parfont."
 
 ===Chinese===
-"而你们——我从未从你们那里得到过帮助的人啊——今夜便坠入地狱的最深处吧。"
+
+"而你们——我从未从你们那里得到过帮助的人啊——
+
+今夜便坠入地狱的最深处吧。"
 
 ===Original===
 Dame Alianora shivered. But she was a capable woman, and so she said: "I may have made mistakes. But I am sure I never meant any harm, and I am sure, too, that God will be more sensible about it than are you poets."
@@ -978,7 +1053,7 @@ Dame Alianora shivered. But she was a capable woman, and so she said: "I may hav
 They slept that night in Ousley Meadow, and the next afternoon came safely to Bristol. You may learn elsewhere with what rejoicing the royal army welcomed the Queen's arrival, how courage quickened at sight of the generous virago. In the ebullition Messire Heleigh was submerged, and Dame Alianora saw nothing more of him that day. Friday there were counsels, requisitions, orders signed, a memorial despatched to Pope Urban, chief of all a letter (this in the Queen's hand throughout) privily conveyed to the Lady Maude de Mortemer, who shortly afterward contrived Prince Edward's escape from her husband's gaolership. There was much sowing of a seed, in fine, that eventually flowered victory. There was, however, no sign of Osmund Heleigh, though by Dame Alianora's order he was sought.
 
 ===Chinese===
-那天夜里他们在奥斯利草地（Ousley Meadow）露营，次日下午平安抵达布里斯托尔。你可以在别处读到王军以何等喜悦迎接王后的到来，看到那位慷慨的女中豪杰时士气如何高涨。在一片欢腾中，黑利骁骑爵士被淹没了，艾丽亚诺拉夫人那天再没见到他。星期五，议事、征调、签署命令、向教皇乌尔班（Pope Urban）递交请愿书，最重要的是——一封全程由王后亲笔的密信被秘密送达莫德·德·莫特梅尔夫人（Lady Maude de Mortemer）手中，后者不久便设法帮助爱德华王子从她丈夫的囚禁中逃脱。总之，播种已毕，最终将开出胜利之花。然而奥斯蒙德·黑利不见踪影，尽管艾丽亚诺拉夫人已下令搜寻。
+那天夜里他们在奥斯利草地（Ousley Meadow）露营，次日下午平安抵达布里斯托尔。你可以在别处读到王军以何等喜悦迎接王后的到来，看到那位慷慨的女中豪杰时士气如何高涨。在一片欢腾中，黑利阁下被淹没了，艾丽亚诺拉夫人那天再没见到他。星期五，议事、征调、签署命令、向教皇乌尔班（Pope Urban）递交请愿书，最重要的是——一封全程由王后亲笔的密信被秘密送达莫德·德·莫特梅尔夫人（Lady Maude de Mortemer）手中，后者不久便设法帮助爱德华王子从她丈夫的囚禁中逃脱。总之，播种已毕，最终将开出胜利之花。然而奥斯蒙德·黑利不见踪影，尽管艾丽亚诺拉夫人已下令搜寻。
 
 ===Original===
 On Saturday at seven in the morning he came to her lodging, in complete armor. From the open helmet his wrinkled face, showing like a wizened nut in a shell, smiled upon her questionings.
@@ -1026,7 +1101,7 @@ The Queen stared at him for a while; on a sudden she broke into a curious fit of
 "Indeed the debt is on the other side. The trivial services I rendered you were such as any gentleman must render a woman in distress. Naught else have I afforded you, madame, save very anciently a Sestina. Ho, a Sestina! And in return you have given me a Sestina of fairer make——a Sestina of days, six days of manly common living." His eyes were fervent.
 
 ===Chinese===
-"事实上这笔债在另一方。我为您做的那些微不足道的事，不过是一位绅士对落难女子理应尽到的义务。除此之外，夫人，我给过您的只有一首久远的塞斯蒂纳。嗬，一首塞斯蒂纳！而您回赠了我一首更美的塞斯蒂纳——一首岁月的塞斯蒂纳，六天堂堂正正的日常生活。"他的双目炽热。
+"事实上这笔债在另一方。我为您做的那些微不足道的事，不过是一位绅士对落难女子理应尽到的义务。除此之外，夫人，我给过您的只有一首久远的塞斯蒂纳。嗬，一首塞斯蒂纳！而您回赠了我一首更美的塞斯蒂纳——一首岁月的塞斯蒂纳，六天里堂堂正正的日常生活。"他的双目炽热。
 
 ===Original===
 She kissed him on either cheek. "Farewell, my champion!"
@@ -1078,7 +1153,18 @@ Sang Osmund Heleigh:
 						That bartered life for love no love may bring."
 
 ===Chinese===
-"爱播种，恋人收获；而你们将看见心爱之人的明眸闪耀，感受心爱之人的双唇依恋——一旦入了坟墓，你们便再也不能对春天的幸福无动于衷，在那里也得不到爱的恩泽——因为以生命换取爱情的人，到了爱无法带到之处，也得不到爱。"
+
+"爱播种，恋人收获；而你们将看见
+
+心爱之人的明眸闪耀，感受心爱之人的双唇依恋——
+
+一旦入了坟墓，你们便再也无从体会，
+
+对春日的幸福再无知觉，
+
+在那里也得不到爱的恩泽——因为
+
+以生命换取爱的人，带不走一丝爱。"
 
 ===Original===
 So he rode away and thus out of our history. But in the evening Gui Camoys came into Bristol under a flag of truce, and behind him heaved a litter wherein lay Osmund Heleigh's body.
@@ -1096,13 +1182,13 @@ So he rode away and thus out of our history. But in the evening Gui Camoys came 
 "That he shall not lack," the Queen said, and gently unclasped from Osmund's wrinkled neck the thin gold chain, now locketless. "There was a portrait here," she said; "the portrait of a woman whom he loved in his youth, Messire Camoys. And all his life it lay above his heart."
 
 ===Chinese===
-"这不会短缺的，"王后说着，轻轻从奥斯蒙德皱纹密布的脖颈上解下那条已无挂坠盒的细金链。"这里曾有一幅画像，"她说，"一位他年轻时深爱的女子的画像，卡穆瓦骁骑爵士。它一生都挂在他的心口。"
+"这不会短缺的，"王后说着，轻轻从奥斯蒙德皱纹密布的脖颈上解下那条已无挂坠盒的细金链。"这里曾有一幅画像，"她说，"一位他年轻时深爱的女子的画像，卡穆瓦阁下。它一生都挂在他的心口。"
 
 ===Original===
 Camoys answered stiffly: "I imagine this same locket to have been the object which Messire Heleigh flung into the river, shortly before we began our combat. I do not rob the dead, madame."
 
 ===Chinese===
-卡穆瓦生硬地答道："我想那个挂坠盒便是黑利骁骑爵士在我们决斗前不久扔进河里的东西。我不抢死人的东西，夫人。"
+卡穆瓦生硬地答道："我想那个挂坠盒便是黑利阁下在我们决斗前不久扔进河里的东西。我不抢死人的东西，夫人。"
 
 ===Original===
 "Well," the Queen said, "he always did queer things, and so, I shall always wonder what sort of lady he picked out to love, but it is none of my affair."
@@ -1120,7 +1206,7 @@ Afterward she set to work on requisitions in the King's name. But Osmund Heleigh
 How the same cause prospered (Nicolas concludes), how presently Dame Alianora reigned again in England and with what wisdom, and how in the end this great Queen died a nun at Ambresbury and all England wept therefor——this you may learn elsewhere. I have chosen to record six days of a long and eventful life; and (as Messire Heleigh might have done) I say modestly with him of old, *Majores majora sonent*. Nevertheless, I assert that many a forest was once a pocketful of acorns.
 
 ===Chinese===
-这一事业后来如何兴旺（尼古拉斯写道），艾丽亚诺拉夫人如何不久后重掌英格兰并以何等智慧施政，以及这位伟大的王后最终如何在安布里斯伯里修道院以修女之身辞世、全英格兰为之哀恸——这些你可以在别处读到。我选择记录一段漫长而多事的人生中的六天；而且（正如黑利骁骑爵士或许会做的那样）我谦逊地引用古人之语：*Majores majora sonent*（让伟大的人物颂扬更伟大的事业）。尽管如此，我断言，每一片广袤的森林曾经都不过是满口袋的橡实。
+这一事业后来如何兴旺（尼古拉写道），艾丽亚诺拉夫人如何不久后重掌英格兰并以何等智慧施政，以及这位伟大的王后最终如何在安布里斯伯里修道院以修女之身辞世、全英格兰为之哀恸——这些你可以在别处读到。我选择记录一段漫长而多事的人生中的六天；而且（正如黑利阁下或许会做的那样）我谦逊地引用古人之语：*Majores majora sonent*（让伟大的人物颂扬更伟大的事业）。尽管如此，我断言，每一片广袤的森林曾经都不过是满口袋的橡实。
 
 ## II. The Story of the Tenson / 第二章 争辩曲的故事
 
@@ -1140,13 +1226,13 @@ Oy Dieus! oy Dieus! de l’alba tan tost we!"
 The second novel.﻿—Ellinor of Castile, being enamored of a handsome person, is in her flight from marital obligations assisted by her husband, and is in the end by him convinced of the rationality of all attendant circumstances.
 
 ===Chinese===
-第二则故事。——卡斯蒂利亚的埃莉诺（Ellinor）爱上了英俊的人，她在逃避婚姻义务时得到了丈夫的帮助，最终被他说服，相信所有附带情形都是合理的。
+第二篇传奇。——卡斯蒂利亚的埃莉诺（Ellinor）爱上了英俊的人，她在逃避婚姻义务时得到了丈夫的帮助，最终被他说服，相信所有附带情形都是合理的。
 
 ===Original===
 In the year of grace 1265 (Nicolas begins), about the festival of Saint Peter *ad Vincula*, the Prince de Gâtinais came to Burgos. Before this he had lodged for three months in the district of Ponthieu; and the object of his southern journey was to assure the tenth Alphonso, then ruling in Castile, that the latter’s sister Ellinor, now resident at Entréchat, was beyond any reasonable doubt the transcendent lady whose existence old romancers had anticipated, however cloudily, when they fabled in remote time concerning Queen Heleine of Sparta.
 
 ===Chinese===
-公元1265年（尼古拉（Nicolas）纪年开始），大约在圣彼得锁链节（Saint Peter *ad Vincula*）前后，加蒂内亲王（Prince de Gâtinais）来到了布尔戈斯（Burgos）。此前他已在蓬蒂厄（Ponthieu）地区寄宿了三个月；他南下的目的是向当时统治卡斯蒂利亚的第十代阿方索（Alphonso）保证，后者现居昂特雷沙（Entréchat）的妹妹埃莉诺，毋庸置疑就是古代传奇作家在遥远年代编织斯巴达王后海伦（Heleine of Sparta）故事时，尽管朦胧却已预见的那位非凡女性。
+公元1265年（尼古拉开篇），大约在圣彼得锁链节（Saint Peter *ad Vincula*）前后，加蒂内亲王（Prince de Gâtinais）来到了布尔戈斯（Burgos）。此前他已在蓬蒂厄（Ponthieu）地区寄宿了三个月；他南下的目的是向当时统治卡斯蒂利亚的第十代阿方索（Alphonso）保证，后者现居昂特雷沙（Entréchat）的妹妹埃莉诺，毋庸置疑就是古代传奇作家在遥远年代编织斯巴达王后海伦（Heleine of Sparta）故事时，尽管朦胧却已预见的那位非凡女性。
 
 ===Original===
 There was a postscript to this news. The world knew that the King of Leon and Castile desired to be King of Germany as well, and that at present a single vote in the Diet would decide between his claims and those of his competitor, Earl Richard of Cornwall. De Gâtinais chaffered fairly; he had a vote, Alphonso had a sister. So that, in effect﻿—ohé, in effect, he made no question that his Majesty understood!
@@ -1170,7 +1256,7 @@ Here the Prince was accoutred cap-à-pie, and hauled out a paper. Dating from Vi
 So in a month it was settled. Alphonso would give his sister to de Gâtinais, and in exchange get the latter’s vote to make Alphonso King of Germany; and Gui Foulques of Sabionetta﻿—now Clement, fourth Pope to assume that name﻿—would annul the previous marriage, and in exchange get an armament to serve him against Manfred, the late and troublesome tyrant of Sicily and Apulia. The scheme promised to each one of them that which he in particular desired, and messengers were presently sent into Ponthieu.
 
 ===Chinese===
-于是一个月内事情就定了下来。阿方索将把妹妹嫁给德·加蒂内，作为交换，德·加蒂内将投票支持阿方索成为德意志国王；而萨比奥内塔（Sabionetta）的居伊·富尔克（Gui Foulques）——如今是克莱门特，第四位采用此名的教皇——将宣布之前的婚姻无效，作为交换，他将获得一支军队用来对抗曼弗雷德（Manfred），那个已故的、制造麻烦的西西里（Sicily）和阿普利亚（Apulia）暴君。这个计划向每个人承诺了他们各自特别渴望的东西，信使很快就被派往蓬蒂厄。
+于是一个月内事情就定了下来。阿方索将把妹妹嫁给德·加蒂内，作为交换，德·加蒂内将投票支持阿方索成为德意志国王；而萨比奥内塔（Sabionetta）的居伊·富尔克（Gui Foulques）——如今是克莱门特，第四位采用此名的教皇——将宣布之前的婚姻无效，作为交换，他将获得一支军队用来对抗曼弗雷德（Manfred），那个当时盘踞西西里（Sicily）和阿普利亚（Apulia）、屡生事端的暴君。这个计划向每个人承诺了他们各自特别渴望的东西，信使很快就被派往蓬蒂厄。
 
 ===Original===
 It is now time we put aside these Castilian matters and speak of other things. In England, Prince Edward had fought, and won, a shrewd battle at Evesham. People said, of course, that such behavior was less in the manner of his nominal father, King Henry, than reminiscent of Count Manuel of Poictesme, whose portraits certainly the Prince resembled to an embarrassing extent. Either way, the barons’ power was demolished, there would be no more internecine war; and spurred by the unaccustomed idleness, Prince Edward began to think of the foreign girl he had not seen since the day he wedded her. She would be a woman by this, and it was befitting that he claim his wife. He rode with Hawise Bulmer and her baby to Ambresbury, and at the gate of the nunnery they parted, with what agonies are immaterial to this history’s progression; the tale merely tells that, having thus decorously rid himself of his mistress, the Prince went into Lower Picardy alone, riding at adventure as he loved to do, and thus came to Entréchat, where his wife resided with her mother, the Countess Johane.
@@ -1212,7 +1298,7 @@ But midway in his tale the boy had dismounted with a gasp, and he was now inspec
 Prince Edward said, "You appear, lad, to be somewhat overheels in the confidence of my wife."
 
 ===Chinese===
-爱德华王子说：“小伙子，看来你对我妻子的信任有些过分了。”
+爱德华王子说：“小伙子，你倒深得我妻子的信任。”
 
 ===Original===
 Now the boy arose and defiantly flung back his head in shrill laughter. "Your wife! Oh, God have mercy! Your wife, and for ten years left to her own devices! Why, look you, today you and your wife would not know each other were you two brought face to face."
@@ -1230,7 +1316,7 @@ Prince Edward said, "That is very near the truth." But, indeed, it was the absol
 "Sire Edward," the boy then said, "your wife has wearied of this long waiting till you chose to whistle for her. Last summer the young Prince de Gâtinais came a-wooing﻿—and he is a handsome man." The page made known all which de Gâtinais and King Alphonso planned, the words jostling as they came in torrents, but so that one might understand. "I am her page, my lord. I was to follow her. These fellows were to be my escort, were to ward off possible pursuit. Cry haro, beau sire! Cry haro, and shout it lustily, for your wife in company with six other knaves is at large between here and Burgos﻿—that unreasonable wife who grew dissatisfied after a mere ten years of neglect."
 
 ===Chinese===
-“爱德华陛下，”男孩接着说，“您的妻子已经厌倦了漫长的等待，等着您选择召唤她。去年夏天，年轻的加蒂内亲王来求婚——他是个英俊的人。”侍童将德·加蒂内和阿方索国王的所有计划和盘托出，话语如洪水般涌来，但还能让人听明白。“我是她的侍童，大人。我本该跟随她。这些家伙本该做我的护卫，阻挡可能的追捕。快喊吧，漂亮的老爷！大声喊吧，因为您的妻子正和另外六个恶棍一起，在从这里到布尔戈斯之间的某个地方逍遥法外——那个仅仅被忽视了十年就变得不讲理的妻子。”
+“爱德华殿下，”男孩接着说，“您的妻子已经厌倦了漫长的等待，等着您选择召唤她。去年夏天，年轻的加蒂内亲王来求婚——他是个英俊的人。”侍童将德·加蒂内和阿方索国王的所有计划和盘托出，话语如洪水般涌来，但还能让人听明白。“我是她的侍童，大人。我本该跟随她。这些家伙本该做我的护卫，阻挡可能的追捕。快喊吧，尊贵的殿下！大声喊吧，因为您的妻子正和另外六个恶棍一起，在从这里到布尔戈斯之间的某个地方逍遥法外——那个仅仅被忽视了十年就变得不讲理的妻子。”
 
 ===Original===
 "I have been remiss," the Prince said, and one huge hand strained at his chin; "yes, perhaps I have been remiss. Yet it had appeared to me﻿—But as it is, I bid you mount, my lad!"
@@ -1266,7 +1352,7 @@ For it appeared to the intriguing little woman a diverting jest that in this fas
 This troubled the Princess somewhat; and often, riding by her stolid husband’s side, the girl’s heart raged at memory of the decade so newly overpast which had kept her always dependent on the charity of this or that ungracious patron﻿—on anyone who would take charge of her while the truant丈夫 fought out his endless squabbles in England. Slights enough she had borne during the period, and squalor, and physical hunger also she had known, who was the child of a king and a saint.2 But now she rode toward the dear southland; and presently she would be rid of this big man, when he had served her purpose; and afterward she meant to wheedle Alphonso, just as she had always wheedled him, and later still, she and Etienne would be very happy: in fine, tomorrow was to be a new day.
 
 ===Chinese===
-这让公主有些烦恼；常常，骑在她那冷漠丈夫身旁，女孩的心因回忆起刚刚过去的十年而愤怒，这十年让她总是依赖这个或那个不友善的庇护者的施舍——依赖任何愿意在她那逃亡的丈夫在英格兰打着他那无休止的争吵时照顾她的人。在那段时期她受够了轻蔑，也经历过肮脏和肉体饥饿，她本是一个国王和圣徒的孩子。但现在她正骑马前往可爱的南方；不久当这个大个子男人为她达到目的后，她就将摆脱他；之后她打算像以往那样哄骗阿方索，再后来，她和艾蒂安（Etienne）会非常幸福：总之，明天将是新的一天。
+这让公主有些烦恼；常常，骑在她那冷漠丈夫身旁，女孩的心因回忆起刚刚过去的十年而愤怒，这十年让她总是依赖这个或那个不友善的庇护者的施舍——依赖任何愿意在她那玩忽职守的丈夫在英格兰打着他那无休止的争吵时照顾她的人。在那段时期她受够了轻蔑，也经历过肮脏和肉体饥饿，她本是一个国王和圣徒的孩子。2但现在她正骑马前往可爱的南方；不久当这个大个子男人为她达到目的后，她就将摆脱他；之后她打算像以往那样哄骗阿方索，再后来，她和艾蒂安（Etienne）会非常幸福：总之，明天将是新的一天。
 
 ===Original===
 So these two rode southward, and always Prince Edward found this new page of his﻿—this Miguel de Rueda﻿—a jolly lad, who whistled and sang inapposite snatches of balladry, without any formal ending or beginning, descanting always with the delicate irrelevancy of a bird-trill.
@@ -1344,7 +1430,7 @@ The Prince continued his unriddling of the scheme hatched in Castile. "When Manf
 "That is undeniable, if she loves this thrifty Prince, as indeed I do not question my wife does. Yet our happiness here is a trivial matter, whereas war is a great disaster. You have not seen﻿—as I, my little Miguel, have often seen﻿—a man viewing his death-wound with a face of stupid wonder, a bewildered wretch in point to die in his lord’s quarrel and understanding never a word of it. Or a woman, say﻿—a woman’s twisted and naked body, the breasts yet horribly heaving, in the red ashes of some village, or the already dripping hoofs which will presently crush this body. Well, it is to prevent many such ugly spectacles hereabout that I ride southward."
 
 ===Chinese===
-“这是不可否认的，如果她爱这位精打细算的王子，正如我确实不怀疑我的妻子所做的一样。然而，我们在这里的幸福是小事，而战争是巨大的灾难。你没有见过——而我，我的小米格尔，经常见过——一个男人看着自己的致命伤时脸上露出愚蠢的惊奇，一个困惑的可怜虫正要死在他主人的争执中却一句话也不懂。或者说，一个女人——一个女人扭曲赤裸的身体，乳房还在可怕地起伏，在某个村庄的红色灰烬中，或者那已经滴水的马蹄即将践踏这具尸体。听着，我南下正是为了防止附近发生许多这样丑陋的景象。”
+“这是不可否认的，如果她爱这位精打细算的王子，正如我确实不怀疑我的妻子所做的一样。然而，我们在这里的幸福是小事，而战争是巨大的灾难。你没有见过——而我，我的小米格尔，经常见过——一个男人看着自己的致命伤时脸上露出愚蠢的惊奇，一个困惑的可怜虫正要死在他主人的争执中却一句话也不懂。或者说，一个女人——一个女人扭曲赤裸的身体，乳房还在可怕地起伏，在某个村庄的红色灰烬中，或者那已经滴血的马蹄即将践踏这具尸体。听着，我南下正是为了防止附近发生许多这样丑陋的景象。”
 
 ===Original===
 Miguel de Rueda shuddered. But, "She has her right to happiness," the page stubbornly said.
@@ -1432,9 +1518,9 @@ Sang Miguel:
 ===Chinese===
 米格尔唱道：
 
-“不久之后，乞丐伊鲁斯（Irus）和伟大的国王门涅普塔（Menephtah）悲哀地统一了，桂妮薇儿（Guenevere）成了一个骷髅。我们成群结队地走向遗忘，就像蚂蚁匆忙奔向糖，很快时间带着他的扫帚来了。我们成群结队地走在尘土飞扬的遗忘之路上；但那边阳光照耀着一片草地，将它变成了翡翠；而我厌倦了这踏出的小径。
+“不久之后，乞丐伊鲁斯（Irus）和伟大的国王门涅普塔（Menephtah）可悲地同归沉寂，桂妮薇儿（Guenevere）成了一个骷髅。我们成群结队地走向遗忘，就像蚂蚁匆忙奔向糖，很快时间带着他的扫帚来了。我们成群结队地走在尘土飞扬的遗忘之路上；但那边阳光照耀着一片草地，将它变成了翡翠；而我厌倦了这踏出的小径。
 
-“那边守护着草地的美丽危险头顶着藤蔓王冠，她的乳房裸露。‘虚空的虚空！’我心爱的人说。但我爱的人今晚似乎非常遥远，虽然如果我愿意，我可以和她在一起。而她现在无法帮助我，因为即使爱也不是全能的。她是我所创造的女人中最珍贵的，非常智慧，但她可能永远不明白，人随时都可能厌倦这踏出的小径。
+“那边守护着草地的美丽危险头顶着藤蔓王冠，她的乳房裸露。‘虚空的虚空！’我心爱的人说。但我爱的人今晚似乎非常遥远，虽然如果我愿意，我可以和她在一起。而她现在无法帮助我，因为即使爱也不是全能的。她是世间造物女子中最珍贵的，非常智慧，但她可能永远不明白，人随时都可能厌倦这踏出的小径。
 
 “看见我心爱的人，爱就像洪水一样淹没我的心。为了我心爱的人，我已竭尽所能，尽我微薄之力。天哪，我不是率领军队的普里阿摩斯（Priam）！一会儿我就会忏悔；今晚我不得不记住，有些女人的嘴唇色彩更鲜艳，生命充其量短暂，葡萄酒在我心中唤起对自己的一些欣赏，而我厌倦了这踏出的小径。
 
@@ -1563,7 +1649,7 @@ Nor win to, nor forget."
 我最初的爱，心灵的渴望。
 
 “我不能听到人们谈论她
-而无动于脉，流浪的脉搏悸动
+而无动于衷，游移的脉搏悸动
 去迎接她走过，
 而我，在她所有的崇拜者中
 必须侍奉她直到死亡。
@@ -1662,7 +1748,7 @@ Prince Edward said, "I am not here to talk."
 On a sudden he strode forward, his sword now shifted to his left hand and his right hand outstretched. "One and all, we are weaklings in the net of circumstance. Shall one herring, then, blame his fellow if his fellow jostle him? We walk as in a mist of error, and Belial is fertile in allurements; yet always it is granted us to behold that sin is sin. I have perhaps sinned through anger, Messire de Gâtinais, more deeply than you have planned to sin through luxury and through ambition. Let us then cry quits, Messire de Gâtinais, and afterward part in peace, and in common repentance."
 
 ===Chinese===
-突然他大步向前，剑已换到左手，右手伸了出来。“所有人，我们都是环境之网中的弱者。那么，一条鲱鱼会责怪它的同伴如果同伴撞到它吗？我们如同在错误的迷雾中行走，别西卜（Belial）擅长诱惑；然而总是允许我们看到罪恶就是罪恶。我也许因愤怒而犯罪，德·加蒂内阁下，比您计划因奢华和野心而犯的罪更深重。那么我们就算扯平吧，德·加蒂内阁下，然后和平分手，共同忏悔。”
+突然他大步向前，剑已换到左手，右手伸了出来。“所有人，我们都是环境之网中的弱者。那么，一条鲱鱼会责怪它的同伴如果同伴撞到它吗？我们如同在错误的迷雾中行走，彼列（Belial）擅长诱惑；然而总是允许我们看到罪恶就是罪恶。我也许因愤怒而犯罪，德·加蒂内阁下，比您计划因奢华和野心而犯的罪更深重。那么我们就算扯平吧，德·加蒂内阁下，然后和平分手，共同忏悔。”
 
 ===Original===
 "And yield you Ellinor?" de Gâtinais said. "Oh no, messire, I reply to you with Arnaud de Marveil, that marvellous singer of eld, 'They may bear her from my presence, but they can never untie the knot which unites my heart to her; for that heart, so tender and so constant, God alone divides with my lady, and the portion which God possesses He holds but as a part of her domain, and as her vassal.'"
@@ -1716,7 +1802,7 @@ De Gâtinais sneered. "So that is the tale you will deliver to the world?"
 But de Gâtinais flung back both arms in a great gesture, so that he knocked a flask of claret from the table at his rear. "I am candid, my Prince. I would not see any brave gentleman slain in a cause so foolish. In consequence I kiss and tell. In effect, I was eloquent, I was magnificent, so that in the end her reserve was shattered like the wooden flask yonder at our feet. Is it worth while, think you, that our blood flow like this flagon’s contents?"
 
 ===Chinese===
-但德·加蒂内双臂向后猛地一挥，碰倒了身后桌子上的一瓶红酒。“我很坦率，我的王子。我不希望任何勇敢的绅士为了如此愚蠢的原因被杀。因此我亲吻并讲述。实际上，我口才很好，我非常精彩，以至于最终她的矜持像我们脚边那个木瓶一样破碎了。您认为，值得让我们的血像这酒壶里的东西一样流淌吗？”
+但德·加蒂内双臂向后猛地一挥，碰倒了身后桌子上的一瓶红酒。“我很坦率，我的王子。我不希望任何勇敢的绅士为了如此愚蠢的原因被杀。因此我只好把私情抖搂出来。实际上，我口才很好，我非常精彩，以至于最终她的矜持像我们脚边那个木瓶一样破碎了。您认为，值得让我们的血像这酒壶里的东西一样流淌吗？”
 
 ===Original===
 "Liar!" Prince Edward said, very softly. "O hideous liar! Already your eyes shift!" He drew near and struck the Frenchman. "Talk and talk and talk! and lying talk! I am ashamed while I share the world with a thing as base as you."
@@ -1858,11 +1944,11 @@ The courier found Sire Edward at Ipswich, midway in celebration of his daughter�
 
 我将公之于众，坦荡去爱。”
 
-第三个故事——法兰西的梅勒格蕾特（Meregrett），欲保全一位被蒙蔽的绅士，却惹恼了一只蜘蛛；而命运的恩宠，让那狡黠之虫的罗网先后困住一只蝴蝶、一只黄蜂，继而困住一位神祇；最终将其撕碎。
+第三篇传奇。——法兰西的梅勒格蕾特（Meregrett），欲保全一位被蒙蔽的绅士，却惹恼了一只蜘蛛；而命运的恩宠，让那狡黠之虫的罗网先后困住一只蝴蝶、一只黄蜂，继而困住一位神祇；最终将其撕碎。
 
-主恩一二九八年，圣烛节（Candlemas）前夕（尼古拉斯如此开篇），英格兰国王爱德华一世收到了其堂兄兼驻法兰西大使埃德蒙·兰开斯特伯爵（Earl Edmund of Lancaster）的来信。伯爵在信中明确写道，法兰西国王既无意将吉耶纳公国（duchy of Guienne）归还，也无意将布兰奇小姐（Lady Blanch）交予其主上兼兄弟。必须告知您，这位小姐目前已与爱德华国王订婚，国王的首任妻子埃莉诺夫人（Dame Ellinor）已于八年前辞世。
+主恩一二九八年，圣烛节（Candlemas）前夕（尼古拉如此开篇），英格兰国王爱德华一世收到了其堂兄兼驻法兰西大使埃德蒙·兰开斯特伯爵（Earl Edmund of Lancaster）的来信。伯爵在信中明确写道，法兰西国王既无意将吉耶纳公国（duchy of Guienne）归还，也无意将布兰奇小姐（Lady Blanch）交予其主上兼兄弟。必须告知您，这位小姐目前已与爱德华国王订婚，国王的首任妻子埃莉诺夫人（Dame Ellinor）已于八年前辞世。
 
-信使在伊普斯维奇（Ipswich）找到了爱德华陛下（Sire Edward），他正忙于操办女儿与荷兰伯爵的婚礼。国王读完信函，先是大笑，随即勃然大怒——据人们低语，唯有被恶灵血脉污染的奥里安德（Oriander）后裔方能如此暴怒。次日，掌管王室内帑的官员在账簿上记下一大笔款项，用于“赔偿陛下盛怒之下将冠冕投入火中时损失的一颗大红宝石与一颗祖母绿”；同日，国王召回了兰开斯特。随后，国王又派遣使团前往法兰西，商谈爱德华陛下的婚事。此次使团由阿基坦伯爵（Earl of Aquitaine）领衔，其副手是佩文西勋爵（Lord Pevensey），乃国王与霍维斯·布尔默（Hawise Bulmer）所生的私生子。
+信使在伊普斯维奇（Ipswich）找到了爱德华陛下（Sire Edward），他正忙于操办女儿与荷兰伯爵的婚礼。国王读完信函，先是大笑，随即勃然大怒——据人们低语，唯有被恶灵血脉污染的奥里安德（Oriander）后裔方能如此暴怒。次日，掌管王室内帑的官员在账簿上记下一大笔款项，用于“赔偿陛下盛怒之下将冠冕投入火中时损失的一颗大红宝石与一颗祖母绿”；同日，国王召回了兰开斯特。随后，国王又派遣使团前往法兰西，商谈爱德华陛下的婚事。此次使团由阿基坦伯爵（Earl of Aquitaine）领衔，其副手是佩文西勋爵（Lord Pevensey），乃国王与哈维斯·布尔默（Hawise Bulmer）所生的私生子。
 
 ===Original===
 
@@ -1876,7 +1962,7 @@ With eloquence the Frenchman touched upon the emergencies to which the public we
 
 ===Chinese===
 
-伯爵在梅泽莱（Mezelais）获得了觐见法兰西国王的机会。阿基坦伯爵孤身一人步入大厅，身后跟随着庞大的随从队伍，法兰西的男爵们按品级排列；伯爵及其侍从身着朴素的褐色衣袍，而法兰西领主们猩红与紫色的衣袍上却珠光宝气：这位庄重的伯爵仿佛穿过一条阳光斑斓的彩绘玻璃长廊，走向坐在高台上的腓力国王（King Philippe）。
+伯爵在梅泽莱（Mezelais）获得了觐见法兰西国王的机会。阿基坦伯爵独自走在庞大随从队伍的前头步入大厅，法兰西的男爵们按品级排列；伯爵及其侍从身着朴素的褐色衣袍，而法兰西领主们猩红与紫色的衣袍上却珠光宝气：这位庄重的伯爵仿佛穿过一条阳光斑斓的彩绘玻璃长廊，走向坐在高台上的腓力国王（King Philippe）。
 
 国王在新使节走近时站起身来，哽咽了一两次，未发一言，匆匆挥手示意领主们退避至听不见之处。国王的不安极为罕见。
 
@@ -1896,7 +1982,7 @@ The court hunted and slew a stag of ten in the woods of Ermenoueïl, which stand
 
 谈判进展更为迅速，因为人总为自己效力而格外卖力。此外，法兰西的领主们无法理解这位如此愚钝的政治家——他对每一项权宜之计都以鹦鹉学舌般的固执重申旧约已签已誓：因此，尽管他们日日为其愚蠢而恼怒，他却日日得偿所愿。在此期间，他常以各种借口与未婚妻布兰奇夫人相伴。
 
-必须告诉您，这位夫人是当时最美丽的女子；举世无双，令感官皆悦；据载，她并非温柔，而是以专横的方式迫使男人们对她倾慕不已。爱德华陛下此前仅凭传闻爱慕她，且依循古老习俗，通过多次端详她的肖像，如今竟如痴如醉。他年近六旬，身材魁伟，金发碧眼，蓄着卷曲的胡须，眼神明亮而深邃，一如普瓦捷的曼努埃尔（Manuel of Poictesme）。梅泽莱饱学之士开始将这位坦率示爱的君主及其公主比作跪在翁法勒王后（Queen Omphale）脚下的赫拉克勒斯老爷（Sieur Hercules）。
+必须告诉您，这位夫人是当时最美丽的女子；举世无双，令感官皆悦；据载，她并非温柔，而是以专横的方式迫使男人们对她倾慕不已。爱德华陛下此前仅凭传闻爱慕她，且依循古老习俗，通过多次端详她的肖像，如今竟如痴如醉。他年近六旬，身材魁伟，金发碧眼，蓄着卷曲的胡须，眼神明亮而深邃，一如普瓦图的曼努埃尔（Manuel of Poictesme）。梅泽莱饱学之士开始将这位坦率示爱的君主及其公主比作跪在翁法勒王后（Queen Omphale）脚下的赫拉克勒斯老爷（Sieur Hercules）。
 
 宫廷在埃梅努埃尔（Ermenoueïl）的森林中猎杀了一头十叉雄鹿，城堡周围林木葱郁；狩猎结束后，两人在猎人里贡（Rigon）的小屋中共进晚餐，法兰西国王的幼妹梅勒格蕾特夫人（Dame Meregrett）作陪。她与订婚二人稍隔而坐，凝视着小屋唯一的窗户。如今我们知晓，她所思量的远不止树木。
 
@@ -1912,7 +1998,7 @@ The King accepted it. “Death is not reasonably mocked by any person,” Sire E
 
 ===Chinese===
 
-布兰奇夫人似乎无心欢愉。“我们已杀死雄鹿，吾主（beau sire），”她说，“并以其死为一场壮丽的消遣。今日我们以死亡为乐——而欢乐的岁月将如我们的马队奔向雄鹿般从我们身边疾驰而过，上帝那漠不关心的天使将杀死我们，正如我们杀死雄鹿。我们将不解，我们将困惑，如雄鹿般无助地困惑。死亡将玩弄我们，仿佛赎罪。”她的大眼睛闪烁着光芒，如同阳光映照在沙底池塘上。“唉，我近来如此幸福，吾主，以至于恐惧死亡至极。”
+布兰奇夫人似乎无心欢愉。“我们已杀死雄鹿，陛下（beau sire），”她说，“并以其死为一场壮丽的消遣。今日我们以死亡为乐——而欢乐的岁月将如我们的马队奔向雄鹿般从我们身边疾驰而过，上帝那漠不关心的天使将杀死我们，正如我们杀死雄鹿。我们将不解，我们将困惑，如雄鹿般无助地困惑。死亡将玩弄我们，仿佛赎罪。”她的大眼睛闪烁着光芒，如同阳光映照在沙底池塘上。“唉，我近来如此幸福，陛下，以至于恐惧死亡至极。”
 
 国王答道：“我近来亦甚幸福。”
 
@@ -2039,11 +2125,13 @@ Thus holding her, he wooed the girl tempestuously. Here, indeed, was Sieur Hercu
 
 ===Chinese===
 
+他说：“我已为我王国内每一位英格兰人的幸福竭尽所能，唯独遗忘了爱德华·金雀花；如今我想他的时机已到。”男人随即陷入沉默；他那炽热的审视令她畏惧。
+
 “大人，”她此刻怯懦地说，“大人，您知道我们已订婚，且，诚然，爱神无法将其律法延伸至夫妻之间，因爱之馈赠乃自愿，而夫妻仅为义务之奴——”
 
 “游吟诗人的胡言乱语！”爱德华陛下说，“然爱之馈赠确属自愿。因此——哈，最美丽的人儿，你我何必为吉耶纳这般争执？”此刻两人已站得极近。布兰奇说：“这是大事——”旋即，血管贲张的少女双颊绯红。“这是小事。”他将她拥入怀中，因她的面颊已因期待此事而涨得通红。
 
-他如此拥着她，以狂风骤雨般的方式追求少女。此情此景，确是赫拉克勒斯老爷沦为奴隶，被比涅乌斯（Nessus）之火更猛烈的火焰焚烧，那位不可征服者的庞大身躯因爱慕而明显颤抖。在一片纷乱的言语织锦中，在激情之风中翻飞，她旋即见自己被比作巴尔基斯（Balkis），犹太人的诱惑者，以及亚里士多德时代统治塞浦路斯的那位公主，还有妮可蕾特（Nicolete），迦太基的公主——因晨曦初露的光泽在她面前如同微弱的灯烛，男人如此起誓；最终，他将她比作特里波利斯（Tripolis）的现代伯爵夫人，为爱她，他如鲁代尔（Rudel）般劈波斩浪，失去她则必如鲁代尔般死去。爱德华陛下此刻对吉耶纳的任何考量嗤之以鼻。若她渴望土地，他愿为她征服整个莫斯科公国（Muscovy）乃至震旦（Cataia）。而此刻他想要她，他那狂野而凶猛的激情如棍棒般击溃了一切反对。
+他如此拥着她，以狂风骤雨般的方式追求少女。此情此景，确是赫拉克勒斯老爷沦为奴隶，被比涅乌斯（Nessus）之火更猛烈的火焰焚烧，那位不可征服者的庞大身躯因爱慕而明显颤抖。在一片纷乱的言语织锦中，在激情之风中翻飞，她旋即见自己被比作巴尔基斯（Balkis），犹太人的诱惑者，以及亚里士多德时代统治塞浦路斯的那位公主，还有妮可莱特（Nicolete），迦太基的公主——因晨曦初露的光泽在她面前如同微弱的灯烛，男人如此起誓；最终，他将她比作特里波利斯（Tripolis）的现代伯爵夫人，为爱她，他如鲁代尔（Rudel）般劈波斩浪，失去她则必如鲁代尔般死去。爱德华陛下此刻对吉耶纳的任何考量嗤之以鼻。若她渴望土地，他愿为她征服整个莫斯科公国（Muscovy）乃至契丹（Cataia）。而此刻他想要她，他那狂野而凶猛的激情如棍棒般击溃了一切反对。
 
 ===Original===
 
@@ -2065,21 +2153,21 @@ So he came that night, without any retinue, and habited as a forester, with a ho
 
 ===Chinese===
 
-“心之君主，”颤抖的少女答道，“我想您的气度远胜我等法兰西人。哦，无人敢抗拒您！且我知晓，世间万物皆无足轻重，唯您爱我一事至关重要。那么，请带走我，因您愿意——莫以国王之身带我，因您另有所图，而以爱德华·金雀花之身。听好！今日午后您遣里贡前往舍夫勒（Chevrieul），明日我们本欲猎杀那头巨熊。故今夜此屋将无人。”
+“心之君主，”颤抖的少女答道，“我想您的气度远胜我等法兰西人。哦，无人敢抗拒您！且我知晓，世间万物皆无足轻重，唯您爱我一事至关重要。那么，请带走我，因您愿意——莫以国王之身带我，因您另有所图，而以爱德华·金雀花之身。听好！今日午后您遣里贡前往舍夫勒（Chevrieul），明日我们本欲猎杀那头大野猪。故今夜此屋将无人。”
 
 男人沉默了。遇事时他常如此沉默。
 
-“那么，吾主！九点时，请携我的牧师来此相会。瞧，他将为我们证婚，如同我们不过是农夫农妇般轻易。可怜的国王与公主！”布兰奇夫人呼道，声音令他战栗，“难道您不敢仅为男人与女人？”
+“那么，陛下！九点时，请携我的神父来此相会。瞧，他将为我们证婚，如同我们不过是农夫农妇般轻易。可怜的国王与公主！”布兰奇夫人呼道，声音令他战栗，“难道您不敢仅为男人与女人？”
 
-“哈！”国王说。“如此牧师成了第三人！好，国王乐于释放他的囚徒，那被囚禁多年的爱德华·金雀花：我将照办。”
+“哈！”国王说。“如此神父成了第三人！好，国王乐于释放他的囚徒，那被囚禁多年的爱德华·金雀花：我将照办。”
 
 于是他当夜前来，未带任何随从，身着猎人装束，颈悬号角，步入猎人里贡那未点灯的小屋，却发现一个女人在内，虽非他所期待之人。
 
-“背叛，吾主！可怕的背叛！”她哀号道。
+“背叛，陛下！可怕的背叛！”她哀号道。
 
 “我此前亦遭遇过，”大块头男人说。
 
-“稍后到来的非布兰奇，而是腓力，带众多部众助阵。他们旋即会杀死您。您已中计，吾主。啊，看在上帝的份上，快走！趁还有时间！”爱德华陛下思忖道。毫无疑问，在森林中撞见孤身一人的爱德华·长腿（Edward Longshanks），若腓力陛下布置得当，将是解决诸多难题的诱人良机；而爱德华陛下深知其老对手的良心坚不可摧。此举无疑违背了待客与骑士精神的核心，但其结果对法兰西将是确凿无疑的收益，至于其余，不过沟渠中一具尸骸。爱德华陛下思忖，基督教世界无一位君主不惧怕并因而憎恨“苏格兰的锤子”，进而无人愿伸出一根手指为他复仇；而宇宙中亦无一人比爱德华陛下的儿子、直系继承人——年轻的卡那封亲王（Prince Edward of Caernarvon）——更乐见腓力的阴谋得逞。总而言之，腓力在策划这场刺杀时，完全有常识的力量作后盾。
+“稍后到来的非布兰奇，而是腓力，带众多部众助阵。他们旋即会杀死您。您已中计，陛下。啊，看在上帝的份上，快走！趁还有时间！”爱德华陛下思忖道。毫无疑问，在森林中撞见孤身一人的爱德华·长腿（Edward Longshanks），若腓力陛下布置得当，将是解决诸多难题的诱人良机；而爱德华陛下深知其老对手的良心坚不可摧。此举无疑违背了待客与骑士精神的核心，但其结果对法兰西将是确凿无疑的收益，至于其余，不过沟渠中一具尸骸。爱德华陛下思忖，基督教世界无一位君主不惧怕并因而憎恨“苏格兰的锤子”，进而无人愿伸出一根手指为他复仇；而宇宙中亦无一人比爱德华陛下的儿子、直系继承人——年轻的卡那封亲王（Prince Edward of Caernarvon）——更乐见腓力的阴谋得逞。总而言之，腓力在策划这场刺杀时，完全有常识的力量作后盾。
 
 ===Original===
 
@@ -2103,13 +2191,13 @@ Then he turned and pointed, no longer the orotund zealot but the expectant capta
 
 “若果真如此，我今夜已将己名登入‘爱神之疯人’的光荣名册——与荆棘丛中的梅林大师（Dan Merlin）为伍，与在基抹（Chemosh）高处狂舞的睿智所罗门为伍，与在伏尔甘（Mulciber）网中赧然狞笑的阿瑞斯公爵（Duke Ares）为伍。皆是恶棍，夫人！皆是傻瓜！然肉身总羁绊我们，引诱灵魂耽于感官之乐，阻碍其通往永恒生命——唯此中蕴藏着灵魂的帝国与遗产。这肉体的囚笼为何如此阻碍灵魂？因撒旦（Satan）曾位列上帝之子，且依我之见，永恒的圣父尚未忘却那古老的关联——因而即使在我们这迟暮之世，肉身仍被允许反叛精神，且这些如此微小、如此细声细语的骗子，这些色彩浓艳的邪僻奇迹，举止如此优雅、眼神如此星光闪烁——”
 
-他旋即转身指向，不再是那浮夸的热忱者，而是期待中的指挥官。“看，我的公主！”他刚走过的路径上站着一个全身铠甲、如哨兵般的人。“天主（Mort de Dieu），我们只能试着逃离此地，”爱德华陛下说。
+他旋即转身指向，不再是那浮夸的热忱者，而是期待中的指挥官。“看，我的公主！”他刚走过的路径上站着一个全身铠甲、如哨兵般的人。“天杀的（Mort de Dieu），我们只能试着逃离此地，”爱德华陛下说。
 
 “您本该少说废话、早点尝试，”梅勒格蕾特答道。她跟随他。旋即，在一大片月光中，那武装者的弯刀（falchion）寒光一闪，拦住去路。“退后，”他命令道，“奉国王之命，我不得放任何人通行。”
 
 “此刻勒死这条鲱鱼（herring）易如反掌，”爱德华陛下思忖道。
 
-“但勒死一整群鲱鱼可不易，”那家伙反驳道。“吼，阿基坦老爷（Messire d’Aquitaine），埃梅努埃尔的灌木丛里满是我的同伴。那间小屋，实则已被他们包围——我们奉命不得放任何人通行。”
+“但勒死一整群鲱鱼可不易，”那家伙反驳道。“吼，阿基坦阁下（Messire d’Aquitaine），埃梅努埃尔的灌木丛里满是我的同伴。那间小屋，实则已被他们包围——我们奉命不得放任何人通行。”
 
 “你们有关于女人的命令吗？”国王说。
 
@@ -2181,9 +2269,9 @@ And now it was a god﻿—*O deus certè*!﻿—who had taken a woman’s paltry
 
 而此刻，是一位神祇——*O deus certè*！——用略显粗鲁的双手捧住一个女人卑微的脸庞。“而这少女是卡佩家的！”爱德华陛下沉吟道。
 
-“布兰奇从未对您怀有恶意，吾主。但她爱慕奥地利大公（Archduke of Austria）。一旦您死去，她或可嫁给他。不能怪她，”梅勒格蕾特思忖道，“因他欲娶她，而她，自然，欲令他幸福。”
+“布兰奇从未对您怀有恶意，陛下。但她爱慕奥地利大公（Archduke of Austria）。一旦您死去，她或可嫁给他。不能怪她，”梅勒格蕾特思忖道，“因他欲娶她，而她，自然，欲令他幸福。”
 
-“而非她自身，至多是次要的！”大国王说。“我部分理解了，夫人。如今我也渴望同样的幸福，我今晨所赞美的那位好战的掠夺者在我心中的敬意已稍减。曾有一场辩论（Tenson）——天啊，天啊，多久以前！我为时过晚地领悟，真理或许曾在败方——”他如此语无伦次地说着，拿起了里贡的鲁特琴。
+“而非她自身，至多是次要的！”大国王说。“我部分理解了，夫人。如今我也渴望同样的幸福，我今晨所赞美的那位好战的掠夺者在我心中的敬意已稍减。曾有一首争辩曲（Tenson）——天啊，天啊，多久以前！我为时过晚地领悟，真理或许曾在败方——”他如此语无伦次地说着，拿起了里贡的鲁特琴。
 
 ===Original===
 
@@ -2284,11 +2372,12 @@ But now he held both tiny hands in his. “At best, your poet is an egotist. I m
 
 “因稍后，
 死亡将漫不经心地止息我们的欢愉，
-以发热的笑声换取
+以阳光下狂热的欢笑换取
 如同梅林般的沉睡——乃至过度的沉睡——
-从此我们，与无情死亡——我们的薇维安（Viviaine）——永诀，
-永难再寻回那难忘的狂喜，以及
-生与爱之痛苦、悲伤与狂喜。
+从此我们，无从离弃的死神便是我们的薇维安（Viviaine），
+冷酷无情，令我们永难再寻回
+那难忘的狂喜，以及那痛苦，
+还有生与爱的悲伤与狂喜。
 
 “因，不久，如同静卧的国王
 此刻安睡，他曾规划伊利翁（Ilion）的堡垒，
@@ -2373,7 +2462,7 @@ The English King strode forward. “Shallow trickster!” Sire Edward thundered.
 
 腓力低下头。“诚然，”他附和道，“此行卑劣。但我极其渴望加斯科涅，只要你活着，你便永不允许我保有加斯科涅。因此，你理解，我谋杀你是完全必要的。什么！”他此刻说道，“你竟不求饶？我原期望，”法兰西国王略带惆怅地补充道，“你会惧怕死亡，哦，高大而正义的人！并恳求我饶你一命。去唾弃那哭泣的卢埃林征服者，说吧……但这些令灵魂遭诅咒的罪孽，实际执行时实为乏味之事；我开始厌倦这场游戏了。*Hé bien!*（好吧！）诸位大人，为我杀了此人。”
 
-英格兰国王大步上前。“浅薄的骗子！”爱德华陛下吼道。“*难道我不怕吗？*你这龇牙咧嘴的婴孩，竟想用如此简陋的捕鼠器（rattrap）诱捕雄狮？智者不用这些装置猎狮：因捕鼠器的本性，堂兄，是诱捕那在白昼贪婪攫取、耀武扬威的野兽，而非那在暗夜卑鄙觊觎、伺机偷袭的更小、更污秽的野兽——正如你与你那七个潜伏者！”此人相当可怕；小屋内无人不稍退一步。
+英格兰国王大步上前。“浅薄的骗子！”爱德华陛下吼道。“*难道我不怕吗？*你这龇牙咧嘴的婴孩，竟想用如此简陋的捕鼠器（rattrap）诱捕雄狮？智者不用这些装置猎狮：因捕鼠器的本性，堂兄，不在于诱捕那在白昼堂皇攫取的野兽，而在于专捕那在暗夜卑鄙觊觎、伺机偷袭的更小、更污秽的野兽——正如你与你那七个潜伏者！”此人相当可怕；小屋内无人不稍退一步。
 
 “听着！”爱德华陛下说着，又向法兰西国王走近一步，冲他摇晃着一根食指；“你尚在摇篮时，我已统率大军。你尚穿开裆裤时，我已是半个欧洲的领主。三十年来，我如费拉布拉斯（Fierabras）般驱策诸王。那么，我难道是会因第一个选择摇晃肥臀、在专为刺杀设计的森林中应允幽会的荡妇而受骗之人吗？你这婴孩，‘苏格兰的锤子’难道会信任卡佩家的人半刻吗？无礼的婴孩，”国王苦笑道，“此刻我需召来随从，将你送往我在英格兰备好的育婴室。”他将号角置于唇边，吹了三声。众多武装战士涌入小屋，手执绳索。此乃阿基坦伯爵的全部随从。腓力陛下咒骂着扑向英格兰国王，以匕首刺向那面无表情的大汉的心脏。刀刃在束腰外衣下的锁子甲上折断。“我岂未告诉过你，”爱德华陛下疲倦地说，“永远不可信任卡佩家的人？诸位大人，将这些腐肉绑好，送往我指定之处。不，不过，罗杰（Roger）——”他与儿子佩文西伯爵私下交谈，爱德华陛下的命令得到执行。法兰西国王和七位法兰西领主如同待烤的鸡般被捆缚着走出小屋。
 
@@ -2399,13 +2488,13 @@ Very shyly Dame Meregrett lifted her little mouth. She said nothing because talk
 
 ===Chinese===
 
-此刻爱德华陛下转向梅勒格蕾特，欣喜地搓着他的大手。“每棵树干旁都有一匹拴好的马等着我们；费康（Fécamp）有船只等候我们一行。明日我们将在英格兰安眠——天主啊！夫人，难道您不认为，一旦进入我那极具说服力的伦敦塔（Tower of London），您兄弟与我或可在吉耶纳问题上达成某种协议？”
+此刻爱德华陛下转向梅勒格蕾特，欣喜地搓着他的大手。“每棵树干旁都有一匹拴好的马等着我们；费康（Fécamp）有船只等候我们一行。明日我们将在英格兰安眠——天杀的！夫人，难道您不认为，一旦进入我那极具说服力的伦敦塔（Tower of London），您兄弟与我或可在吉耶纳问题上达成某种协议？”
 
 她曾畏缩过。“那么陷阱是您的？是您诱使我兄弟行此卑劣之事！”
 
-“诚然，我数月前在那边的伊普斯维奇便策划了此事，”爱德华陛下快活地说。“以绅士的信誉担保！你兄弟骗取了我的吉耶纳，难道我要耗尽永恒乞求他归还我的省份？哦，不，我在法兰西有许多间谍，已深知你兄弟和你妹妹的底细长达两年。我微服来此，预判你亲族的近期图谋并非难事；我想要吉耶纳——因而，想要你兄弟本人。哈，天主啊！经验丰富的猎手难道不将陷阱设为适应猎物的特性，以好奇心诱捕大象，以臭名昭著的背叛诱捕毒蛇吗？”此刻英格兰国王咆哮起来。
+“诚然，我数月前在那边的伊普斯维奇便策划了此事，”爱德华陛下快活地说。“以绅士的信誉担保！你兄弟骗取了我的吉耶纳，难道我要耗尽永恒乞求他归还我的省份？哦，不，我在法兰西有许多间谍，已深知你兄弟和你妹妹的底细长达两年。我微服来此，预判你亲族的近期图谋并非难事；我想要吉耶纳——因而，想要你兄弟本人。哈，要了我的命！经验丰富的猎手难道不将陷阱设为适应猎物的特性，以好奇心诱捕大象，以臭名昭著的背叛诱捕毒蛇吗？”此刻英格兰国王咆哮起来。
 
-但小公主绞着双手。“我今夜蒙受了奇耻大辱。吾主，我来此欲助一位英勇之人脱困于卑鄙的陷阱，却发现一只警觉的蜘蛛，安然蜷伏在其狡诈的罗网中，耐心等待法兰西的蠓虫（gnats）飞近。唉，我真是大愚特愚，竟将精力耗费在这精明邪恶、与我两不相需之物上！如今请放我走，陛下，莫加阻拦，以骑士之名。若我能来到我梦寐以求的勇士身边，我将欣然穿越地狱最阴暗的巷道；而作为更狡猾的恶棍，更精明的骗子”——她此刻将他推开——“我唾弃你。现在放我走。”
+但小公主绞着双手。“我今夜蒙受了奇耻大辱。陛下，我来此欲助一位英勇之人脱困于卑鄙的陷阱，却发现一只警觉的蜘蛛，安然蜷伏在其狡诈的罗网中，耐心等待法兰西的蠓虫（gnats）飞近。唉，我真是大愚特愚，竟将精力耗费在这精明邪恶、与我两不相需之物上！如今请放我走，陛下，莫加阻拦，以骑士之名。若我能来到我梦寐以求的勇士身边，我将欣然穿越地狱最阴暗的巷道；而作为更狡猾的恶棍，更精明的骗子”——她此刻将他推开——“我唾弃你。现在放我走。”
 
 他用强健的臂膀拥抱她。“与我相配的佳偶，”他说。“小泼妇，若你别有举动，我定将你献给魔鬼。”
 
@@ -2423,7 +2512,7 @@ In consequence, after a deal of political tergiversation (Nicolas concludes), in
 
 ===Chinese===
 
-结果，历经一番政治反复（尼古拉斯总结道），主恩一二九九年，圣母诞辰日（the day of our Lady’s nativity），国王爱德华在位第二十七年，抵达不列颠王国并在多佛（Dover）登陆的，并非布兰奇夫人——此乃世人久已期待之事——而是梅勒格蕾特夫人，勇者腓力（Philippe the Bold）的另一位女儿；次日她启程前往坎特伯雷（Canterbury），又过一个周四，英格兰国王爱德华来到坎特伯雷的三位一体教堂（Church of the Trinity），在教堂内迎娶了上述梅勒格蕾特夫人。
+结果，历经一番政治反复（尼古拉总结道），主恩一二九九年，圣母诞辰日（the day of our Lady’s nativity），国王爱德华在位第二十七年，抵达不列颠王国并在多佛（Dover）登陆的，并非布兰奇夫人——此乃世人久已期待之事——而是梅勒格蕾特夫人，勇者腓力（Philippe the Bold）的另一位女儿；次日她启程前往坎特伯雷（Canterbury），又过一个周四，英格兰国王爱德华来到坎特伯雷的三位一体教堂（Church of the Trinity），在教堂内迎娶了上述梅勒格蕾特夫人。
 
 ## IV / 抉择的故事
 
@@ -2455,9 +2544,9 @@ In the year of grace 1327 (thus Nicolas begins) you could have found in all Engl
 
 谨守其诫命。"
 
-第四个故事——法兰西的伊莎博（Ysabeau），欲求消遣，遂以折磨某位骑士为乐，却发觉他不过一介凡人；然而在她这场假日的结局中，他以机智的回答令这位王后大为愕然。
+第四篇传奇。——法兰西的伊莎博（Ysabeau），欲求消遣，遂以折磨某位骑士为乐，却发觉他不过一介凡人；然而在她这场假日的结局中，他以机智的回答令这位王后大为愕然。
 
-主恩一三二七年（尼古拉斯如此开篇），举英格兰全境，你找不到比罗莎蒙德·伊斯特尼（Rosamund Eastney）与格雷戈里·达雷尔爵士（Sir Gregory Darrell）更炽热的情侣，或更富绝望之人。她是伯纳斯勋爵（Lord Berners）的独女，一位肤色微褐的美人，声名远播——多亏一批以风流之学（Gay Science）为业的爱慕者，他们广为散布了无数歌谣（Canzons）以颂其芳名；而伯纳斯勋爵则是个随遇而安之人。
+主恩一三二七年（尼古拉如此开篇），举英格兰全境，你找不到比罗莎蒙德·伊斯特尼（Rosamund Eastney）与格雷戈里·达雷尔爵士（Sir Gregory Darrell）更炽热的情侣，或更富绝望之人。她是伯纳斯勋爵（Lord Berners）的独女，一位肤色微褐的美人，声名远播——多亏一批以风流之学（Gay Science）为业的爱慕者，他们广为散布了无数歌谣（Canzons）以颂其芳名；而伯纳斯勋爵则是个随遇而安之人。
 
 ===Original===
 
@@ -2469,7 +2558,7 @@ And the Earl would spread his hands. "These redundancies are permissible to one 
 
 ===Chinese===
 
-"天主啊！"伯爵惯常说；"我真心喜爱格雷戈里·达雷尔，若他执意追求我的女儿，那可不关我的事。眼睛与头脑素来不和——这倒是万般温雅的源头，因若无对淑女的效劳，便没有歌谣与比武，没有风度与教养；一个不懂得效忠淑女的人，便如同无实之穗，不值一提。不，我如此深挚地敬慕爱神，绝不愿眼见他因餍足而被婚姻扼杀；况且，这个无赖格雷戈里连同寓言中的拉撒路（Lazarus）互换钱袋都嫌寒碜；再者，罗莎蒙德将在万圣节后不久嫁给索尔兹伯里伯爵（Earl of Sarum）。"
+"天主啊！"伯爵惯常说；"我真心喜爱格雷戈里·达雷尔，若他执意追求我的女儿，那可不关我的事。眼睛与头脑素来不和——这倒是万般温雅的源头，因若无对淑女的效劳，便没有歌谣与比武，没有风度与教养；一个不懂得侍奉淑女（多姆内，domnei）的人，便如同无实之穗，不值一提。不，我如此深挚地敬慕爱神，绝不愿眼见他因餍足而被婚姻扼杀；况且，这个无赖格雷戈里连同寓言中的拉撒路（Lazarus）互换钱袋都嫌寒碜；再者，罗莎蒙德将在万圣节后不久嫁给索尔兹伯里伯爵（Earl of Sarum）。"
 
 "索尔兹伯里！"人们附和道。"唉，那老山羊已有四任妻子了！"
 
@@ -2485,7 +2574,7 @@ But at last the Queen got resistless aid from Count William of Hainault (in a wa
 
 如是，在爱德华陛下（Sire Edward）与伊莎博王后之间战事不断的那些动荡岁月里，格雷戈里爵士在伯纳斯勋爵的封地奥迪什（Ordish）来去自如。伯纳斯本人对战局的结局并不十分挂怀，因他断言国王的军队尽是蠢货，王后的军队尽是恶棍；他泰然自若地拒绝支持任何一方——无论是迪克（Dick）还是魔鬼。
 
-然而王后终于获得了海诺特伯爵威廉（Count William of Hainault）的不可抗拒之援（此事容后详叙），国王被她的军队俘获，囚禁于伯克利城堡（Berkeley Castle）。在那里，他们扶植了爱德华二世（the second Edward）统治英格兰——他是埃莉诺夫人（Dame Ellinor）之子，便是那位我在本故事之前的两个故事中向您讲述过的斜眼国王爱德华一世的不肖之子。就在这一年的九月，米迦勒节（Michaelmas）前夕，他们将格雷戈里·达雷尔爵士带来听候王后发落；众所周知，这位骑士一直是她丈夫的拥护者。"处死！"坐于右侧的亚当·奥尔顿（Adam Orleton）嘶声喊道，"处死小德·斯宾塞（young de Spencer）！"马奇伯爵（Earl of March）狂笑着补了一句；但伊莎博向后倚坐在她的大椅中——一个因饕餮和酗酒而日渐发福的美貌妇人——以慵懒的和蔼审视着她的囚犯。
+然而王后终于获得了埃诺伯爵威廉（Count William of Hainault）的不可抗拒之援（此事容后详叙），国王被她的军队俘获，囚禁于伯克利城堡（Berkeley Castle）。在那里，他们囚禁了英格兰的第二位爱德华（the second Edward）——他是埃莉诺夫人（Dame Ellinor）之子，便是那位我在本故事之前的两个故事中向您讲述过的斜眼国王爱德华一世的不肖之子。就在这一年的九月，米迦勒节（Michaelmas）前夕，他们将格雷戈里·达雷尔爵士带来听候王后发落；众所周知，这位骑士一直是她丈夫的拥护者。"处死！"坐于右侧的亚当·奥尔顿（Adam Orleton）嘶声喊道，"处死小德·斯宾塞（young de Spencer）！"马奇伯爵（Earl of March）狂笑着补了一句；但伊莎博向后倚坐在她的大椅中——一个因饕餮和酗酒而日渐发福的美貌妇人——以慵懒的和蔼审视着她的囚犯。
 
 ===Original===
 
@@ -2521,7 +2610,7 @@ The tense man had flushed. "You have harried us of the King's party out of Engla
 
 ===Chinese===
 
-随之又是一阵沉默。伊莎博王后慵懒地斜倚在她雕刻华美的座椅中，审视着站在她面前那位英俊的绅士——身带镣铐，濒于可耻的死地。房中有一只小狗来到王后身旁，此刻正舔着她左手的掌心，它舌头轻柔的舔舐声是唯一能听到的声响。"那么你是冒着性命之危骑马前往奥迪什了，老爷（messire）？"
+随之又是一阵沉默。伊莎博王后慵懒地斜倚在她雕刻华美的座椅中，审视着站在她面前那位英俊的绅士——身带镣铐，濒于可耻的死地。房中有一只小狗来到王后身旁，此刻正舔着她左手的掌心，它舌头轻柔的舔舐声是唯一能听到的声响。"那么你是冒着性命之危骑马前往奥迪什了，阁下（messire）？"
 
 这位紧张的男人涨红了脸。"您将我们这些国王党人驱逐出了英格兰——我不离开英格兰而去见一见我心中的挚爱，于情于理都说得过去。"
 
@@ -2725,9 +2814,9 @@ And when Darrell had ended, the Countess of Farrington, without speaking, swept 
 
 达雷尔唱毕，法林顿伯爵夫人未发一言，左手拂向面颊，纯粹出于巧合，用拇指和食指夹住了那只秋日迟钝的烦人飞蝇。她从腰带上抽出小匕首，若有所思地将嗡嗡之物一斩为二。她将碎片弹开，将匕首尖搁在椅臂上，一根食指按在刀柄顶端，从容地转动着这柄寒光闪闪的武器。
 
-"这首歌在宽厚一面可没犯什么错，"她终于说道，"而伊莎博王后平素也不会。"
+"这首歌绝无失之宽厚之嫌，"她终于说道，"而伊莎博王后平素也绝不宽厚。"
 
-"那只母狼！"伯纳斯勋爵舒坦地说道。"嗬，格特鲁德夫人（Madame Gertrude）！自从先知摩西（Moses）从岩石中拧出治水以来，就没有记载过这样的奇迹了。"
+"那只母狼！"伯纳斯勋爵舒坦地说道。"嗬，格特鲁德夫人（Madame Gertrude）！自从先知摩西（Moses）从岩石中引出疗愈的泉水以来，就没有记载过这样的奇迹了。"
 
 ===Original===
 
@@ -2743,15 +2832,15 @@ So the men and women parted. Madame de Farrington kissed her brother at leaving 
 
 ===Chinese===
 
-"我们读到，伯纳斯老爷（Messire de Berners），母狼一旦认定了主人，便如任何忠犬般追随。我的兄弟，我不质疑你的真诚，但人人都知道你唱歌的声音像个不得宠的朝臣。假若伊莎博王后如我这般听完了你的歌，然后说道——她与寻常女子不同——'老爷，我此前一直以为英格兰除了高个子罗杰·莫蒂默（Roger Mortimer）再无真正的男子汉。如今我觉得他俗不可耐，而且——我想起来了。那么来吧，统治你所爱的英格兰——你对英格兰的爱无人可比——也统治我，老爷，因为我甚至在你的残酷中也发现了——因为我们不是侏儒，你和我！那里是争吵不休的欧洲和非洲的全部古老黄金，等着我们去取！越过那里还有亚洲，它那挂满铃铛的彩绘屋宇，以及云雾缠绕的鞑靼（Tartary），在那里我们二人尚可建立平等的王座，接受纳贡的帝王！因为我们不是侏儒，你和我。'她停顿了。她耸了耸肩。"假若伊莎博王后——她与寻常女子不同——说了这些话，我的兄弟？"
+"我们读到，伯纳斯阁下（Messire de Berners），母狼一旦认定了主人，便如任何忠犬般追随。我的兄弟，我不质疑你的真诚，但人人都知道你唱歌的声音像个不得宠的朝臣。假若伊莎博王后如我这般听完了你的歌，然后说道——她与寻常女子不同——'阁下，我此前一直以为英格兰除了高个子罗杰·莫蒂默（Roger Mortimer）再无真正的男子汉。如今我觉得他俗不可耐，而且——我想起来了。那么来吧，统治你所爱的英格兰——你对英格兰的爱无人可比——也统治我，阁下，因为我甚至在你的残酷中也发现了——因为我们不是侏儒，你和我！那里是争吵不休的欧洲和非洲的全部古老黄金，等着我们去取！越过那里还有亚洲，它那挂满铃铛的彩绘屋宇，以及云雾缠绕的鞑靼（Tartary），在那里我们二人尚可建立平等的王座，接受纳贡的帝王！因为我们不是侏儒，你和我。'她停顿了。她耸了耸肩。"假若伊莎博王后——她与寻常女子不同——说了这些话，我的兄弟？"
 
 达雷尔面色比一张纸还要苍白（俗语如此），鲁特琴不知不觉间滑落，双手紧握。
 
 "我会回答她，我的妹妹：既然她只在英格兰找到了一个男人，我便只在英格兰找到了一个女人——世间所有玫瑰中的那一朵。"他的目光此刻转向罗莎蒙德·伊斯特尼。"然而，"这男人结巴着说，"因为我同样记得——"
 
-"哈，以上帝之名！我得到了回答，"伯爵夫人说。她站起身来，仪态之尊贵宛若王后。"我们今日骑了很远的路，明日还要走更远的路——嗯，我的兄弟？我要去睡了，伯纳斯老爷。"
+"哈，以上帝之名！我得到了回答，"伯爵夫人说。她站起身来，仪态之尊贵宛若王后。"我们今日骑了很远的路，明日还要走更远的路——嗯，我的兄弟？我要去睡了，伯纳斯阁下。"
 
-男男女女就此散去。法林顿夫人（Madame de Farrington）在离去时亲吻了她的兄弟，这是自然不过的事；在他的拥抱下，他那魁伟的身躯颤抖了，但并非出于厌恶；王后低声吟唱着离去了。
+男男女女就此散去。法林顿夫人（Madame de Farrington）在离去时亲吻了她的兄弟，这是自然不过的事；在她的爱抚下，他那魁伟的身躯颤抖了，但并非出于厌恶；王后低声吟唱着离去了。
 
 ===Original===
 
@@ -2817,7 +2906,7 @@ Rosamund said, quite simply: "You have known him always. I envy the circumstance
 
 ===Chinese===
 
-在这酷烈的狂喜中过了约莫一个时辰，伯爵夫人来到罗莎蒙德的床前。"唉，"她开口道，"无可争辩的是，他的头发如纺金丝，他的眼睛像六月里阳光浸透的水潭。确然无疑，当这位格雷戈里欢笑时，上帝也更快乐。姑娘，你的心思我早在你出生之前就已熟知。"
+在这酷烈的狂喜中过了约莫一个小时，伯爵夫人来到罗莎蒙德的床前。"唉，"她开口道，"无可争辩的是，他的头发如纺金丝，他的眼睛像六月里阳光浸透的水潭。确然无疑，当这位格雷戈里欢笑时，上帝也更快乐。姑娘，你的心思我早在你出生之前就已熟知。"
 
 罗莎蒙德十分坦率地说："您一直认识他。我羡慕这种境况，格特鲁德夫人——全世界的女人中我只羡慕您，因为您是他的妹妹，年长许多，必然一直认识他。"
 
@@ -2841,7 +2930,7 @@ Rosamund said, quite simply: "You have known him always. I envy the circumstance
 
 "格特鲁德夫人！"少女结巴着，被传递的恐惧所攫住。
 
-"可怜而无辜的傻瓜！"那女人说，"我是法兰西的伊莎博。"当罗莎蒙德惊恐地欲起身时，伊莎博王后抓住了她的肩膀。"等他来时，你可作证我从未恨过他。然而为了我的安宁，那芬芳的、被娇惯的肉身必须遭受如此残酷的折磨，且不留下任何痕迹！Eia！即便此刻他仍在受苦！不，我说了谎。我恨那个男人，恨的方式你成为索尔兹伯里的妻子时自会明白。"
+"可怜而无辜的傻瓜！"那女人说，"我是法兰西的伊莎博。"当罗莎蒙德惊恐地欲起身时，伊莎博王后抓住了她的肩膀。"等他来时，你可作证我从未恨过他。然而为了我的安宁，那芬芳的、被娇惯的肉身必须遭受如此残酷的折磨，且不留下任何痕迹！啊哈（Eia）！即便此刻他仍在受苦！不，我说了谎。我恨那个男人，恨的方式你成为索尔兹伯里的妻子时自会明白。"
 
 "夫人！王后！"少女说，"您不会杀了我吧！"
 
@@ -3021,7 +3110,7 @@ A little later the Countess of Farrington rode from Ordish with all her train sa
 
 王后望向罗莎蒙德，微微苦笑。"伊莎博王后此刻该愤怒、该苦恼、该非常残忍吗，我的罗莎蒙德？因她内心是高兴的。"
 
-王后又说："我将你的誓言归还给你。我骑马回到我的壳中去，但你留下。或者更确切地说，法林顿伯爵夫人启程前往安布里斯伯里修道院（convent of Ambresbury），在丧偶之痛中郁郁寡欢，渴望了断尘世之事。她将全部嫁妆地产让给她唯一的爱弟，是再自然不过的——至少伯纳斯老爷如此承认。那么，格雷戈里，这就是转让文书，将去年我没收的拉尔夫·德·贝洛米斯的那些土地授予你。而这位令人厌烦的伯纳斯老爷如今愿意了——他渴望你做他的女婿。"
+王后又说："我将你的誓言归还给你。我骑马回到我的壳中去，但你留下。或者更确切地说，法林顿伯爵夫人启程前往安布里斯伯里修道院（convent of Ambresbury），在丧偶之痛中郁郁寡欢，渴望了断尘世之事。她将全部嫁妆地产让给她唯一的爱弟，是再自然不过的——至少伯纳斯阁下如此承认。那么，格雷戈里，这就是转让文书，将去年我没收的拉尔夫·德·贝洛米斯的那些土地授予你。而这位令人厌烦的伯纳斯阁下如今愿意了——他渴望你做他的女婿。"
 
 纷纷扬扬的落叶色彩绚丽，飘落在他们周围，但这个新日子的空气似乎阴冷刺骨，而伊莎博夫人十分从容地拿起格雷戈里爵士的手，放在罗莎蒙德·伊斯特尼的手上。"我们的勇士终归是个凡人，因此我不完全羡慕你。但他有他的光芒时刻，而你有能力。那么，亲爱的罗莎蒙德，不仅服侍他的愿望，也服侍我的。"
 
@@ -3102,7 +3191,7 @@ Sir Gregory Darrell laughed, very bitterly. "He that is without blemish among yo
 他们如猪猡般迟钝的悔恨，
 为那些他们半已遗忘的事。"
 
-不到一个时辰，休伯特·弗雷恩（Hubert Frayne）骑着一匹口吐白沫的马来到奥迪什，他奉命向国王的人通报国王于昨夜在伯克利城堡被伊莎博王后下令野蛮谋杀的消息。
+不到一个小时，休伯特·弗雷恩（Hubert Frayne）骑着一匹口吐白沫的马来到奥迪什，他奉命向国王的人通报国王于昨夜在伯克利城堡被伊莎博王后下令野蛮谋杀的消息。
 
 "骑马向南去，"伯纳斯勋爵说，他们为他系上久未穿着的铠甲时他气喘吁吁；"但听好，弗雷恩！若你遇到法林顿伯爵夫人的队伍，半个字也别说你的消息，因为让一位如此彻底且值得赞颂的——天哪，天哪，我胖了多少！——一心专注于神圣事务的女士被如此令人不安的消息扰乱沉思，是很不合适的。嘿，女婿？"
 
@@ -3118,13 +3207,18 @@ Ni'l dous dezir qu'ieu ai de vos major,
 
 Ni l'enveya' ni'l dezir, ni'l talen."
 
+（题诗译文：“无论谁指责或阻拦你的爱，
+都丝毫动不得我的心，
+动不得我对你的甜蜜渴望，
+动不得这羡妒、这欲念、这痴情。”）
+
 ===Original===
 
 The fifth novel.—Philippa of Hainault dares to love unthriftily, and with the prodigality of her affection shames treachery, and common sense, and high romance, quite stolidly; but, as loving goes, is overtopped by her more stolid squire.
 
 ===Chinese===
 
-第五篇传奇——菲利帕·德·埃诺（Philippa of Hainault）敢于倾心去爱，以那不计得失的深情令背信弃义、理智权谋与骑士浪漫统统黯然失色，而且做得何其平淡；然而若论爱之深沉，她的忠仆却比她更胜一筹。
+第五篇传奇。——菲利帕·德·埃诺（Philippa of Hainault）敢于倾心去爱，以那不计得失的深情令背信弃义、理智权谋与骑士浪漫统统黯然失色，而且做得何其平淡；然而若论爱之深沉，她的忠仆却比她更胜一筹。
 
 ===Original===
 
@@ -3132,7 +3226,7 @@ In the year of grace 1326, upon Walburga's Eve, some three hours after sunset (t
 
 ===Chinese===
 
-公元一三二六年，圣瓦尔堡节前夜，日落后约三个时辰——尼古拉斯（Nicolas）如是开篇——倘若你当时凑巧游经瓦朗谢讷（Valenciennes）城郊的一座花园，便会撞见一个高大俊美的少年俯卧在草皮上，时而呻吟，时而愤愤地咒骂。他的粗鄙言语情有可原。虽是英格兰的继承人，但须知这少年的生父已将他逐出英格兰，而他那位美貌的舅舅查理（Charles the Handsome）不久前也将他逐出了法兰西。如今这少年和他母亲——便是我在前篇里提到的那位伊莎博王后（Queen Ysabeau）——前来向那位刚毅的贵人威廉老爷（Sire William）求援，他是埃诺（Hainault）、荷兰（Holland）和泽兰（Zealand）的伯爵，弗里斯兰（Friesland）的领主，而他们的到来只换来一句逐客令：请趁早动身。如此，明日这两位足底磨破的王室贵人——英格兰王后与威尔士亲王——便要被逐出门外，重拾那疲惫不堪的乞讨生涯，再去叩响这位冷漠国王或那位聋聩皇帝的铁石心门。
+公元一三二六年，圣瓦尔堡节前夜，日落后约三个小时——尼古拉（Nicolas）如是开篇——倘若你当时凑巧游经瓦朗谢讷（Valenciennes）城郊的一座花园，便会撞见一个高大俊美的少年俯卧在草皮上，时而呻吟，时而愤愤地咒骂。他的粗鄙言语情有可原。虽是英格兰的继承人，但须知这少年的生父已将他逐出英格兰，而他那位美貌的舅舅查理（Charles the Handsome）不久前也将他逐出了法兰西。如今这少年和他母亲——便是我在前篇里提到的那位伊莎博王后（Queen Ysabeau）——前来向那位刚毅的贵人威廉大人（Sire William）求援，他是埃诺（Hainault）、荷兰（Holland）和泽兰（Zealand）的伯爵，弗里斯兰（Friesland）的领主，而他们的到来只换来一句逐客令：请趁早动身。如此，明日这两位足底磨破的王室贵人——英格兰王后与威尔士亲王——便要被逐出门外，重拾那疲惫不堪的乞讨生涯，再去叩响这位冷漠国王或那位聋聩皇帝的铁石心门。
 
 ===Original===
 
@@ -3144,7 +3238,7 @@ There came through the garden a tall girl, running, stumbling in her haste. "Hai
 
 于是那少年咒骂起自己的命运。近旁一只夜莺唱得正欢，仿佛一位流亡的王子乃是月亮所见过的最欢快的景象。
 
-一个高挑的少女穿过花园跑来，踉踉跄跄，步履匆忙。"英格兰国王，万福！"她说道。
+一个高挑的少女穿过花园跑来，踉踉跄跄，步履匆忙。"英格兰国王，万岁！"她说道。
 
 ===Original===
 
@@ -3156,7 +3250,7 @@ There came through the garden a tall girl, running, stumbling in her haste. "Hai
 
 "莫要取笑我，菲利帕！"少年哽咽着说。他闷闷不乐地站起身来。
 
-"我绝无取笑之意，我亲爱的好友。我把昨日发生的一切都告诉了父亲。我为你们求情。他问得很细。待我说完，他抚了抚胡须，随即一掌拍在桌上。'婴孩之口亦有真言！'他这样说道。接着他又说：'亲爱的，我确信这母子二人是被无辜逐出他们的王国的。既然安慰受苦之人合乎上帝的旨意，那么帮助和庇护一位国王之女、王族血脉的后裔——而且与我们自己也有血缘之亲——又当是多么值得称道的事！'于是他和你母亲正在那边商议，要入侵英格兰呢，要把你那邪恶的父亲——我的爱德华（Edward）——赶下王位。因此——英格兰国王，万福！"少女兴高采烈地拍起了手。夜莺还在歌唱。
+"我绝无取笑之意，我亲爱的好友。我把昨日发生的一切都告诉了父亲。我为你们求情。他问得很细。待我说完，他抚了抚胡须，随即一掌拍在桌上。'婴孩之口亦有真言！'他这样说道。接着他又说：'亲爱的，我确信这母子二人是被无辜逐出他们的王国的。既然安慰受苦之人合乎上帝的旨意，那么帮助和庇护一位国王之女、王族血脉的后裔——而且与我们自己也有血缘之亲——又当是多么值得称道的事！'于是他和你母亲正在那边商议，要入侵英格兰呢，要把你那邪恶的父亲——我的爱德华（Edward）——赶下王位。因此——英格兰国王，万岁！"少女兴高采烈地拍起了手。夜莺还在歌唱。
 
 ===Original===
 
@@ -3172,7 +3266,7 @@ So he embraced the girl. "Hail, Queen of England!" said the Prince; and then, "I
 
 ===Chinese===
 
-于是他拥抱了少女。"英格兰王后，万福！"亲王说道。接着他又说："若我忘却——"他的声音尴尬地哽住了。"我亲爱的，若我竟会忘却——！"此刻他们的双唇相遇了。夜莺唱得仿佛在与人赌赛一般。
+于是他拥抱了少女。"英格兰王后，万岁！"亲王说道。接着他又说："若我忘却——"他的声音尴尬地哽住了。"我亲爱的，若我竟会忘却——！"此刻他们的双唇相遇了。夜莺唱得仿佛在与人赌赛一般。
 
 ===Original===
 
@@ -3180,7 +3274,7 @@ Presently was mingled with the bird's descant another kind of singing. Beyond th
 
 ===Chinese===
 
-不一会儿，另一种歌声混入了夜莺的吟唱。两人默然相对、胸口相贴之际，年轻的侍从让·库佩朗（Jehan Kuypelant）从紫杉篱笆的那一边走过，伴着里拉琴的乐声，吟唱着西锡安的阿尔基洛科斯（Archilochus of Sicyon）在远古时代为黑暗中温柔的维纳斯——梅拉埃尼斯（Venus Melaenis）——所作的歌谣。
+不一会儿，另一种歌声混入了夜莺的吟唱。两人默然相对、胸口相贴之际，年轻的侍从让·库佩朗（Jehan Kuypelant）从紫杉篱笆的那一边走过，伴着鲁特琴的乐声，吟唱着西锡安的阿尔基洛科斯（Archilochus of Sicyon）在远古时代为黑暗中温柔的维纳斯——梅拉埃尼斯（Venus Melaenis）——所作的歌谣。
 
 ===Original===
 
@@ -3254,9 +3348,11 @@ At last, at last, be mine!"
 
 嘲弄你苍白唇瓣的祭司，
 
-令荒漠的枭与狼出没于
+令你那神殿之中骚动起来——
 
-你那圣火长燃的庙宇——
+那曾燃起圣火的殿堂——
+
+满是荒漠的枭与狼——
 
 请倾听吧，（成败由你裁夺！）
 
@@ -3306,7 +3402,7 @@ These two women, then, shared the Brabanter's execrable news. Already Northumber
 
 ===Chinese===
 
-于是这两个女人一同听到了这位布拉班特人带来的噩耗。诺森伯兰（Northumberland）、威斯特摩兰（Westmoreland）和达勒姆（Durham）此时已沦为戴维国王（King David）嘴边的残羹。
+于是这两个女人一同听到了这位布拉班特人带来的噩耗。诺森伯兰（Northumberland）、威斯特摩兰（Westmoreland）和达勒姆（Durham）此时已沦为大卫国王（King David）嘴边的残羹。
 
 ===Original===
 
@@ -3374,7 +3470,7 @@ John Copeland flung back his head and without prelude began to carol lustily.
 
 ===Chinese===
 
-一阵突如其来的沉默。约翰·科佩兰站在面朝大海的窗边，随手拿起一把里拉琴，心不在焉地拨弄着琴弦。此时黑斯廷斯侯爵（Marquess of Hastings）从人群中跨步而出。"恕罪，殿下。但事态紧急。"
+一阵突如其来的沉默。约翰·科佩兰站在面朝大海的窗边，随手拿起一把鲁特琴，心不在焉地拨弄着琴弦。此时黑斯廷斯侯爵（Marquess of Hastings）从人群中跨步而出。"恕罪，殿下。但事态紧急。"
 
 "事态确实紧急，我的勋爵，"王后表示同意，陷入沉思。
 
@@ -3478,7 +3574,7 @@ The riot began anew. "Madness!" they shouted; "lunar madness! We can do nothing 
 
 ===Chinese===
 
-我须告诉你，王后打了个寒噤，仿佛冷到了极点。她惊异地望向约翰·科佩兰。那秘书正低着头，心不在焉地拨弄着里拉琴弦。过了一会儿，王后转向黑斯廷斯。
+我须告诉你，王后打了个寒噤，仿佛冷到了极点。她惊异地望向约翰·科佩兰。那秘书正低着头，心不在焉地拨弄着鲁特琴弦。过了一会儿，王后转向黑斯廷斯。
 
 "事态确实紧急，我的勋爵，"王后表示同意。"因此我意已决：明日你们所有人马须在布莱克希思（Blackheath）集结。我们将即刻出征，迎击苏格兰国王。"
 
@@ -3498,7 +3594,7 @@ The riot began anew. "Madness!" they shouted; "lunar madness! We can do nothing 
 
 "您并非摄政王，"侯爵答道。随即他高声喊道："此事该由摄政王做主！"
 
-"去请摄政王来，"菲利帕夫人平静地说。他们把她的儿子——里昂内尔大人（Messire Lionel）——带了进来。这孩子年方八岁，在国王出征期间担任英格兰的摄政王。
+"去请摄政王来，"菲利帕夫人平静地说。他们把她的儿子——里昂内尔阁下（Messire Lionel）——带了进来。这孩子年方八岁，在国王出征期间担任英格兰的摄政王。
 
 ===Original===
 
@@ -3554,7 +3650,7 @@ Each man glanced furtively about. England was in a panic by this, and knew itsel
 
 ===Chinese===
 
-每个人都心虚地左右张望。英格兰此时已陷入恐慌，自知在布鲁斯面前毫无防备。权倾朝野的索尔兹伯里伯爵夫人已与戴维国王媾和；如今他们的总司令黑斯廷斯也跟着媾和了。见鬼！忠诚是个堂皇的词，爱国也是，但毕竟——你在北方还有产业呢。
+每个人都心虚地左右张望。英格兰此时已陷入恐慌，自知在布鲁斯面前毫无防备。权倾朝野的索尔兹伯里伯爵夫人已与大卫国王媾和；如今他们的总司令黑斯廷斯也跟着媾和了。见鬼！忠诚是个堂皇的词，爱国也是，但毕竟——你在北方还有产业呢。
 
 ===Original===
 
@@ -3758,7 +3854,7 @@ Philippa sighed. Afterward she bade John Copeland rinse his gums and then take h
 
 ===Chinese===
 
-菲利帕叹了口气。随后她吩咐约翰·科佩兰漱漱牙龈，然后把俘虏交给黑斯廷斯。他告诉她侯爵已经死了，被利德斯代尔骑士（Knight of Liddesdale）所杀。"可惜了，"王后说。她沉思片刻，拿定了主意。"英格兰如今只剩一个人，我敢把苏格兰国王托付给他看管。我的男爵们都被收买了；若我留大卫大人在身边，不出一周他们中便会有人设法让他逃跑，爱德华陛下要恼怒的。不过听我说，约翰——"她将自己的计划和盘托出。
+菲利帕叹了口气。随后她吩咐约翰·科佩兰漱漱牙龈，然后把俘虏交给黑斯廷斯。他告诉她侯爵已经死了，被利德斯代尔骑士（Knight of Liddesdale）所杀。"可惜了，"王后说。她沉思片刻，拿定了主意。"英格兰如今只剩一个人，我敢把苏格兰国王托付给他看管。我的男爵们都被收买了；若我留大卫阁下在身边，不出一周他们中便会有人设法让他逃跑，爱德华陛下要恼怒的。不过听我说，约翰——"她将自己的计划和盘托出。
 
 ===Original===
 
@@ -3778,7 +3874,7 @@ Philippa saw that the Regent had his dinner, and afterward mounted her white pal
 
 ===Chinese===
 
-菲利帕看着摄政王用完午餐，然后跨上她的白色矮种马前往战场。在那里，内维尔伯爵作为副统帅，以极大的礼数迎接了她。上帝对她陛下的仆从们展现出了格外的恩典：尽管那些明智之人的算计——她或许还记得，他今早曾冒昧地附和了那些算计——约有一万五千名苏格兰人被歼灭。诚然，她英勇的统帅已经不在了，但考虑到他手无寸铁便自愿冲入混战这一事实，这也不足为奇。或许是年岁不饶人吧；黑斯廷斯向来是个怪人：无论如何，作为收尾，这位内维尔向王后道贺——尽管他不得不承认全凭运气——她能干的秘书已将苏格兰国王擒获。科佩兰大师无疑是一位令人敬佩的文书，不过——啊，是的，内维尔勋爵完全理解她陛下的意思——毫无疑问，看管一位国王乃是一项不可轻易授予的殊荣。哦，是的，他明白；她陛下希望将此职授予一位有爵位的人。天哪！她陛下说得对。是吗？内维尔伯爵说。
+菲利帕看着摄政王用完午餐，然后跨上她的白色矮种马前往战场。在那里，内维尔伯爵作为副统帅，以极大的礼数迎接了她。上帝对王后陛下的仆从们展现出了格外的恩典：尽管那些明智之人的算计——她或许还记得，他今早曾冒昧地附和了那些算计——约有一万五千名苏格兰人被歼灭。诚然，她英勇的统帅已经不在了，但考虑到他手无寸铁便自愿冲入混战这一事实，这也不足为奇。或许是年岁不饶人吧；黑斯廷斯向来是个怪人：无论如何，作为收尾，这位内维尔向王后道贺——尽管他不得不承认全凭运气——她能干的秘书已将苏格兰国王擒获。科佩兰大师无疑是一位令人敬佩的文书，不过——啊，是的，内维尔伯爵完全理解王后陛下的意思——毫无疑问，看管一位国王乃是一项不可轻易授予的殊荣。哦，是的，他明白；王后陛下希望将此职授予一位有爵位的人。天哪！王后陛下说得对。是吗？内维尔伯爵说。
 
 ===Original===
 
@@ -3802,7 +3898,7 @@ This was immaterial, however, for they narrate that next day a letter signed wit
 
 ===Chinese===
 
-然而这无关紧要，因为据载次日一封署名约翰·科佩兰的信被发现钉在内维尔帐篷的正面。我摘引其中一段："我不会将我的王室俘虏交给一个女人或一个孩子，只交给我自己的君主爱德华陛下，因为我向他宣誓效忠，而非向任何女人。但你可以转告王后，她尽可放心，我会好好照看戴维国王的。我已按她的指示为他的鼻子做了敷贴。"
+然而这无关紧要，因为据载次日一封署名约翰·科佩兰的信被发现钉在内维尔帐篷的正面。我摘引其中一段："我不会将我的王室俘虏交给一个女人或一个孩子，只交给我自己的君主爱德华陛下，因为我向他宣誓效忠，而非向任何女人。但你可以转告王后，她尽可放心，我会好好照看大卫国王的。我已按她的指示为他的鼻子做了敷贴。"
 
 ===Original===
 
@@ -3842,7 +3938,7 @@ The King rose with a jerk and took John Copeland's hand. "Ha!" he grunted, "I we
 
 ===Chinese===
 
-国王猛地站起身来，握住约翰·科佩兰的手。"哈！"他咕哝道，"我欢迎这位凭英勇擒获苏格兰国王的侍从。那么，我的好汉，你把戴维（Davie）怎么处置了？"
+国王猛地站起身来，握住约翰·科佩兰的手。"哈！"他咕哝道，"我欢迎这位凭英勇擒获苏格兰国王的侍从。那么，我的好汉，你把大卫（Davie）怎么处置了？"
 
 ===Original===
 
@@ -3850,7 +3946,7 @@ John Copeland answered: "Highness, you may find him at your convenience safely l
 
 ===Chinese===
 
-约翰·科佩兰答道："殿下，他此刻被妥善关押在班堡城堡（Bamborough Castle）中，殿下可随时提审。同时，臣恳请陛下勿怪臣未将戴维国王遵命交给王后，因为臣的封地受封于陛下，而非王后，臣的效忠誓言亦是向陛下宣的，而非向王后——除非出于臣自愿。"
+约翰·科佩兰答道："殿下，他此刻被妥善关押在班堡城堡（Bamborough Castle）中，殿下可随时提审。同时，臣恳请陛下勿怪臣未将大卫国王遵命交给王后，因为臣的封地受封于陛下，而非王后，臣的效忠誓言亦是向陛下宣的，而非向王后——除非出于臣自愿。"
 
 ===Original===
 
@@ -3862,7 +3958,7 @@ John Copeland answered: "Highness, you may find him at your convenience safely l
 
 ===Chinese===
 
-"约翰，"国王严厉地答道，"你对我们忠心耿耿，功绩不小，但你绑架戴维的辩解不过是一场闹剧。喂，阿尔梅里戈，你和尚多斯先出去！我有私事要和这家伙谈。"他们走后，国王坐下来，不慌不忙地说："现在把实情告诉我，约翰·科佩兰。"
+"约翰，"国王严厉地答道，"你对我们忠心耿耿，功绩不小，但你绑架大卫的辩解不过是一场闹剧。喂，阿尔梅里戈，你和尚多斯先出去！我有私事要和这家伙谈。"他们走后，国王坐下来，不慌不忙地说："现在把实情告诉我，约翰·科佩兰。"
 
 "陛下，"科佩兰开口道，"臣以为陛下须先明白，臣身上带着菲利帕夫人的一封信——"
 
@@ -3948,7 +4044,7 @@ The King fiercely said, "Go on."
 
 ===Chinese===
 
-"后来你突发奇想要去统治法兰西。那时你才知道我们布拉班特人是节俭的民族：菲利帕夫人嫁给你时身家丰厚，二十年间她的私产翻了四倍。她将每一分钱都给了你，好让你装备这次远征；如今她的王冠都典押在根特（Gent）了。总而言之，菲利帕夫人的爱将法兰西轻而易举地给了你，就像大人随手给一个哭闹的孩子一个玩具。"
+"后来你突发奇想要去统治法兰西。那时你才知道我们布拉班特人是节俭的民族：菲利帕夫人嫁给你时身家丰厚，二十年间她的私产翻了四倍。她将每一分钱都给了你，好让你装备这次远征；如今她的王冠都典押在根特（Ghent）了。总而言之，菲利帕夫人的爱将法兰西轻而易举地给了你，就像大人随手给一个哭闹的孩子一个玩具。"
 
 国王厉声说道："接着说。"
 
@@ -4050,7 +4146,7 @@ Presently he heard John Copeland singing without. And through that instant, they
 
 ===Chinese===
 
-不一会儿他听到帐外约翰·科佩兰唱起歌来。据说在那一瞬间，爱德华·金雀花（Edward Plantaget）的青春重回身上，瓦朗谢讷那个古老夜晚的所有芬芳、幽影与隐约声响纷至沓来——那晚一个高挑的少女向他跑来，踉踉跄跄，步履匆忙，为他带来了一个王国。"她如今已步履蹒跚了，"他凄然想道。"但我依然有福。"科佩兰还在歌唱，这位布拉班特人的心中充盈着喜悦。
+不一会儿他听到帐外约翰·科佩兰唱起歌来。据说在那一瞬间，爱德华·金雀花（Edward Plantagenet）的青春重回身上，瓦朗谢讷那个古老夜晚的所有芬芳、幽影与隐约声响纷至沓来——那晚一个高挑的少女向他跑来，踉踉跄跄，步履匆忙，为他带来了一个王国。"她如今已步履蹒跚了，"他凄然想道。"但我依然有福。"科佩兰还在歌唱，这位布拉班特人的心中充盈着喜悦。
 
 ===Original===
 
@@ -4124,7 +4220,7 @@ At last, at last, be mine!"
 
 你比死亡更古老，
 
-赫瑟尔山（Hörselberg）从未将你掩藏，
+赫尔塞尔山（Hörselberg）从未将你掩藏，
 
 无论诽谤者如何妄言，
 
@@ -4164,13 +4260,13 @@ Et accomplir je ne le puis."
 The sixth novel.﻿—Anne of Bohemia has one sole friend, and by him plays the friend's part; and in doing so achieves their common anguish, as well as the confusion of statecraft and the poulticing of a great disease.
 
 ===Chinese===
-第六部小说。——安妮（Anne）在世上只有一个朋友，而她以友人之身为他行事；由此成就了二人共同的苦痛，搅乱了国政，也敷治了沉疴。
+第六篇传奇。——安妮（Anne）在世上只有一个朋友，而她以友人之身为他行事；由此成就了二人共同的苦痛，搅乱了国政，也敷治了沉疴。
 
 ===Original===
 In the year of grace 1381 (Nicolas begins) was Dame Anne magnificently fetched from remote Bohemia, and at Westminster married to Sire Richard, the second monarch of that name to reign in England. This king, I must tell you, had succeeded while he was yet an infant, to the throne of his grandfather, the third King Edward, about whom I have told you in the story preceding this.
 
 ===Chinese===
-主历一三八一年（尼古拉（Nicolas）如此记述），安妮夫人自遥远的波西米亚被隆重迎娶，于威斯敏斯特（Westminster）与理查大人（Richard）成婚。这位理查乃是以此名号君临英格兰的第二位国王。须知此王尚在襒褒之中，便已继其祖父——即我前篇所述的第三位爱德华（Edward）国王——之位登基。
+主历一三八一年（尼古拉如此记述），安妮夫人自遥远的波希米亚被隆重迎娶，于威斯敏斯特（Westminster）与理查陛下（Sire Richard）成婚。这位理查乃是以此名号君临英格兰的第二位国王。须知此王尚在襁褓之中，便已继其祖父——即我前篇所述的第三位爱德华（Edward）国王——之位登基。
 
 ===Original===
 Queen Anne had presently noted a certain priest who went forbiddingly about her court, where he was accorded a provisional courtesy, and who went also into many hovels, where pitiable wrecks of humankind received his alms and ministrations.
@@ -4182,13 +4278,13 @@ Queen Anne had presently noted a certain priest who went forbiddingly about her 
 Queen Anne made inquiries. This young cleric was amanuensis to the Duke of Gloucester, she learned, and was notoriously a by-blow of the Duke's brother, dead Lionel of Clarence. She sent for this Edward Maudelain. When he came her first perception was, "How wonderful is his likeness to the King!" while the thought's commentary ran, unacknowledged, "Yes, as an eagle resembles a falcon!" For here, to the observant eye, was a more zealous person, already passion-wasted, and a far more dictatorial and stiff-necked person than the lazy and amiable King; also, this Maudelain's face and nose were somewhat too long and high: the priest was, in a word, the less comely of the pair by a very little, and to an immeasurable extent the more kinglike.
 
 ===Chinese===
-王后暗中打探。这位年轻教士乃格洛斯特公爵（Duke of Gloucester）的文书，据说系公爵亡弟克莱伦斯的莱昂内尔（Lionel of Clarence）的私生子。她召来这位爱德华·莫德莱恩（Edward Maudelain）。他到来时，她的第一个念头是："他与国王何其相似！"而暗中默然的评注则是："不错，恰如鹰隼之别！"——因为在明眼人看来，此人远比那位慵懒温厚的国王更热忱，已被激情耗损，也更为专横倔强；况且莫德莱恩的面容与鼻梁略嫌长而高耸：一言以蔽之，论容貌，此人与国王仅稍逊一筹，论气度，却远为更具王者之象。
+王后暗中打探。这位年轻教士乃格洛斯特公爵（Duke of Gloucester）的文书，据说系公爵亡弟克莱伦斯的里昂内尔（Lionel of Clarence）的私生子。她召来这位爱德华·莫德莱恩（Edward Maudelain）。他到来时，她的第一个念头是："他与国王何其相似！"而暗中默然的评注则是："不错，恰如鹰隼之别！"——因为在明眼人看来，此人远比那位慵懒温厚的国王更热忱，已被激情耗损，也更为专横倔强；况且莫德莱恩的面容与鼻梁略嫌长而高耸：一言以蔽之，论容貌，此人与国王仅稍逊一筹，论气度，却远为更具王者之象。
 
 ===Original===
 "You are my cousin now, messire," the Queen told him, and innocently offered to his lips her own.
 
 ===Chinese===
-"你现在是我的表亲了，先生，"王后对他说，天真地将自己的唇送上他的唇前。
+"你现在是我的表亲了，阁下，"王后对他说，天真地将自己的唇送上他的唇前。
 
 ===Original===
 He never moved; but their glances crossed, and for that instant she saw the face of a man who has just stepped into a quicksand. She grew red, without knowing why. Then he spoke, composedly, of trivial matters.
@@ -4280,33 +4376,35 @@ Nobis donet gaudium
 Beatorum omnium!"
 
 ===Chinese===
+
 莫德莱恩唱道：
 
 "万福玛利亚！吾等今呼唤，
 夜色方醒，白昼将逝。
 圣母与童贞女，无处不圆满，
-今夜之光，较暮色之踉跄步履更迅捷——
-*Agentes semper uno animo*。
+今夜渐浓的夜色更轻快迅捷，
+胜过总在暮色中踉跄独行，
+*Agentes semper uno animo*（恒常同心而行）。
 
-吾等触碰那不敢取之奖赏！
-吾等知晓那不敢解之渴！
+吾等总触碰那不敢取之奖赏！
+吾等总知晓那不敢解之渴！
 却始终向着梦中之境进发——
-*Est tui coeli in palatio!*
+*Est tui coeli in palatio!*（就在你天国的宫殿中！）
 
 路漫漫，路漫漫，沿途陷阱密布；
 吾等所继承的确知何其微小，
 盲目行走，四野皆是暮色——
-*Volo in toto; sed non valeo!*
+*Volo in toto; sed non valeo!*（我全心向往，却力不能及！）
 
 路漫漫，路漫漫，吾等何其脆弱，
 不能轻易克制必死之躯，
 亦不能轻易同行于恒常之途——
-*Et parvum carmen unum facio:*
-母亲，为你的儿子祈求，
-*Ut post hoc exilium*
-*Ut post hoc exilium*
-*Ut post hoc exilium*
-*Beatorum omnium!*"
+*Et parvum carmen unum facio:*（遂作此小诗一首：）
+
+母亲，请向你的圣子祈求，
+*Ut post hoc exilium*（愿在此流放之后）
+*Nobis donet gaudium*（赐予我们欢乐）
+*Beatorum omnium!*（赐予众蒙福者之乐！）"
 
 ===Original===
 Dame Anne had risen. She said nothing. She stayed in this posture for a lengthy while, one hand yet clasping each breast. Then she laughed, and began to speak of Long Simon's recent fever. Was there no method of establishing him in another cottage? No, the priest said, the peasants, like the cattle, were always deeded with the land, and Simon could not lawfully be taken away from his owner.
@@ -4318,7 +4416,7 @@ Dame Anne had risen. She said nothing. She stayed in this posture for a lengthy 
 One day, about the hour of prime, in that season of the year when fields smell of young grass, the Duke of Gloucester sent for Edward Maudelain. The court was then at Windsor. The priest came quickly to his patron. He found the Duke in company with the King's other uncle Edmund of York and bland Harry of Derby, who was John of Gaunt's oldest son, and in consequence the King's cousin. Each was a proud and handsome man: Derby alone (who was afterward King of England) had inherited the squint that distinguished this family. Today Gloucester was gnawing at his finger nails, big York seemed half-asleep, and the Earl of Derby appeared patiently to await something as yet ineffably remote.
 
 ===Chinese===
-一天，在初祷时分，正值田野弥漫新草气息的时节，格洛斯特公爵召见爱德华·莫德莱恩。彼时宫廷在温莎（Windsor）。教士迅速赶来见他的庇护人。他发现公爵正与国王的另一位叔父约克的埃德蒙（Edmund of York）以及温厚的德比的哈利（Harry of Derby）同在——后者是约翰·冈特（John of Gaunt）的长子，因此也是国王的表亲。三人皆是骄傲而英俊的男子：唯有德比（后来成为英格兰国王）继承了这一家族特有的斜视。今日格洛斯特在啃指甲，大个子约克似半睡半醒，而德比伯爵则耐心地等待着某件尚且不可名状之事。
+一天，在初祷时分，正值田野弥漫新草气息的时节，格洛斯特公爵召见爱德华·莫德莱恩。彼时宫廷在温莎（Windsor）。教士迅速赶来见他的庇护人。他发现公爵正与国王的另一位叔父约克的埃德蒙（Edmund of York）以及温厚的德比的哈里（Harry of Derby）同在——后者是约翰·冈特（John of Gaunt）的长子，因此也是国王的表亲。三人皆是骄傲而英俊的男子：唯有德比（后来成为英格兰国王）继承了这一家族特有的斜视。今日格洛斯特在啃指甲，大个子约克似半睡半醒，而德比伯爵则耐心地等待着某件尚且不可名状之事。
 
 ===Original===
 "Sit down!" snarled Gloucester. His lean and evil countenance was that of a tired devil. The priest obeyed, wondering that so high an honor should be accorded him in the view of three great noblemen. Then Gloucester said, in his sharp way: "Edward, you know, as England knows, the King's intention toward us three and our adherents. It has come to our demolishment or his. I confess a preference in the matter. I have consulted with the Pope concerning the advisability of taking the crown into my own hands. Edmund here does not want it, and my brother John is already achieving one in Spain. Eh, in imagination I was already King of England, and I had dreamed﻿—Well! today the prosaic courier arrived. Urban﻿—the Neapolitan swine!﻿—dares give me no assistance. It is decreed I shall never reign in these islands. And I had dreamed﻿—Meanwhile, de Vere and de la Pole are at the King day and night, urging revolt. As matters go, within a week or two, the three heads before you will be embellishing Temple Bar. You, of course, they will only hang."
@@ -4354,7 +4452,7 @@ Maudelain recoiled, for he thought this twitching man insane.
 Openly Gloucester sneered. "Listen!" he rapped out toward Maudelain; "when they were drawing up the Great Peace at Brétigny, it happened, as is notorious, that the Black Prince, my brother, wooed in this town the Demoiselle Alixe Riczi, whom in the outcome he abducted. It is not so generally known, however, that, finding this sister of the Vicomte de Montbrison a girl of obdurate virtue, my brother had prefaced the action by marriage."
 
 ===Chinese===
-格洛斯特公然嗤笑。"听着！"他转向莫德莱恩厉声说；"当年在布列塔尼签署《大和约》之际，众所周知，我的兄弟黑太子在这座城镇向阿里克丝·里奇小姐（Demoiselle Alixe Riczi）求爱，最终将她劫走。然而不那么广为人知的是，我兄弟发现蒙布里松子爵（Vicomte de Montbrison）的这位姐妹贞烈不屈，遂先以婚姻为铺垫。"
+格洛斯特公然嗤笑。"听着！"他转向莫德莱恩厉声说；"当年在布雷蒂尼（Brétigny）签署《大和约》之际，众所周知，我的兄弟黑太子在这座城镇向阿里克丝·里齐小姐（Demoiselle Alixe Riczi）求爱，最终将她劫走。然而不那么广为人知的是，我兄弟发现蒙布里松子爵（Vicomte de Montbrison）的这位姐妹贞烈不屈，遂先以婚姻为铺垫。"
 
 ===Original===
 "And what have I to do with all this?" said Edward Maudelain.
@@ -4366,7 +4464,7 @@ Openly Gloucester sneered. "Listen!" he rapped out toward Maudelain; "when they 
 Gloucester retorted: "More than you think. For this Alixe was conveyed to Chertsey, here in England, where at the year's end she died in childbirth. A little before this time had Sir Thomas Holland seen his last day﻿—the husband of that Joane of Kent whom throughout life my brother loved most marvellously. The disposition of the late Queen-Mother is tolerably well known. I make no comment save that to her moulding my brother was as so much wax. In fine, the two lovers were presently married, and their son reigns today in England. The abandoned son of Alixe Riczi was reared by the Cistercians at Chertsey, where some years ago I found you."
 
 ===Chinese===
-格洛斯特反驳道："关系远超你想象。因为这位阿里克丝被送往英格兰境内的切特西（Chertsey），在年末分娩时死去。此前不久，托马斯·霍兰爵士（Sir Thomas Holland）寿终——此人正是那位肯特的琼安（Joane of Kent）的丈夫，我兄弟终生对她怀有至为奇妙的爱慕。先王太后的倾向已是众所周知。我不置评论，仅说她对我兄弟的塑造，如同蜡在模中。总之，这对恋人不久便结了婚，他们的儿子如今在英格兰为王。阿里克丝·里奇所遗弃的幼子由切特西的熙笃会士抚养，数年前我在那里找到了你。"
+格洛斯特反驳道："关系远超你想象。因为这位阿里克丝被送往英格兰境内的切特西（Chertsey），在年末分娩时死去。此前不久，托马斯·霍兰爵士（Sir Thomas Holland）寿终——此人正是那位肯特的琼安（Joane of Kent）的丈夫，我兄弟终生对她怀有至为奇妙的爱慕。先王太后的倾向已是众所周知。我不置评论，仅说她对我兄弟的塑造，如同蜡在模中。总之，这对恋人不久便结了婚，他们的儿子如今在英格兰为王。阿里克丝·里齐所遗弃的幼子由切特西的熙笃会士抚养，数年前我在那里找到了你。"
 
 ===Original===
 He spoke with a stifled voice, wrenching forth each sentence; and now with a stiff forefinger flipped a paper across the table. "*In extremis* my brother did more than confess. He signed﻿—your Majesty," said Gloucester. The Duke on a sudden flung out his hands, like a wizard whose necromancy fails, and the palms were bloodied where his nails had cut the flesh.
@@ -4402,7 +4500,7 @@ Now Maudelain twisted the paper between his long, wet fingers and appeared to me
 "It would be advisable, your Grace," observed the Earl of Derby, suavely, and breaking his silence for the first time, "that you yourself should wed Dame Anne, once the Apostolic See has granted the necessary dispensation. Treading too close upon the fighting requisite to bring about the dethronement and death of our nominal lord the so-called King, a war with Bohemia, which would be only too apt to follow this noble lady's assassination, would be highly inconvenient, and, lacking that, we would have to pay back her dowry."
 
 ===Chinese===
-"大人，"德比伯爵圆滑地开口，打破了他此前的沉默，"明智的做法是，一旦宗座授予必要的特许，您亲自迎娶安妮夫人。在为推翻并处死我们名义上的君主——那位所谓的国王——而必须进行的战争之后，紧接着与波西米亚开战——暗杀这位高贵的女士极易引来这样的战争——将极不方便；况且若不如此，我们还得退还她的嫁妆。"
+"大人，"德比伯爵圆滑地开口，打破了他此前的沉默，"明智的做法是，一旦宗座授予必要的特许，您亲自迎娶安妮夫人。在为推翻并处死我们名义上的君主——那位所谓的国王——而必须进行的战争之后，紧接着与波希米亚开战——暗杀这位高贵的女士极易引来这样的战争——将极不方便；况且若不如此，我们还得退还她的嫁妆。"
 
 ===Original===
 Then these three princes rose and knelt before the priest; they were clad in long bright garments, and they glittered with gold and many jewels. He standing among them shuddered in his sombre robe. "Hail, King of England!" cried these three.
@@ -4414,7 +4512,7 @@ Then these three princes rose and knelt before the priest; they were clad in lon
 "Hail, ye that are my kinsmen!" he answered; "hail, ye that spring of an accursed race, as I! And woe to England for that hour wherein Manuel of Poictesme held traffic with the Sorceress of Provence, and the devil's son begot an heir for England! Of ice and of lust and of hellfire are all we sprung; old records attest it; and fickle and cold and ravenous and without shame are all our race until the end. Of your brother's dishonor ye make merchandise today, and today fratricide whispers me, and leers, and, Heaven help me! I attend. O God of Gods! wilt Thou dare bid a man live stainless, having aforetime filled his veins with such a venom? Then haro, will I cry from Thy deepest hell.﻿ ﻿… Oh, now let the adulterous Redeemer of Poictesme rejoice in his tall fires, to note that his descendants know of what wood to make a crutch! You are very wise, my kinsmen. Take your measures, messieurs who are my kinsmen! Though were I of any other race, with what expedition would I now kill you, I that recognize within me the strength to do it! Then would I slay you! without any animosity, would I slay you then, just as I would kill as many splendid snakes!"
 
 ===Chinese===
-"万岁，我的亲族！"他应道；"万岁，你们这些与我一样出自被诅咒血脉的后裔！英格兰当悲号，因为那一日——当普瓦图的曼努埃尔（Manuel of Poictesme）与普罗旺斯的女巫（Sorceress of Provence）媾合，那恶魔之子为英格兰孕育了继承人！我们皆源于冰霜、淫欲与地狱之火；古籍为证；而我们全族，自始至终，皆是轻浮、冷酷、贪饕且不知羞耻之辈。你们今日以兄长的耻辱为买卖，今日弑亲的念头在我耳边低语、谄笑，而——天助我也！——我在倾听。哦，万神之神！您竟敢要求一个人活得一尘不染，此前却往他的血管里灌满了此等毒液？那么我要从您最深的地狱发出控诉！……哦，现在就让那普瓦图的通奸救赎者在他的高火中欢欣吧，看看他的后裔懂得用什么木头来做拐杖！你们真是聪明，我的亲族。采取你们的措施吧，先生们——你们是我的亲族！若我并非此族血脉，此刻我何等迅捷地杀掉你们——我认出了自己身上有此力量！那么我便要杀你们！毫无怨恨地杀你们，就像杀几条华美的毒蛇一样！"
+"万岁，我的亲族！"他应道；"万岁，你们这些与我一样出自被诅咒血脉的后裔！英格兰当悲号，因为那一日——当普瓦图的曼努埃尔（Manuel of Poictesme）与普罗旺斯的女巫（Sorceress of Provence）媾合，那恶魔之子为英格兰孕育了继承人！我们皆源于冰霜、淫欲与地狱之火；古籍为证；而我们全族，自始至终，皆是轻浮、冷酷、贪饕且不知羞耻之辈。你们今日以兄长的耻辱为买卖，今日弑亲的念头在我耳边低语、谄笑，而——天助我也！——我在倾听。哦，万神之神！您竟敢要求一个人活得一尘不染，此前却往他的血管里灌满了此等毒液？那么我要从您最深的地狱发出控诉！……哦，现在就让那普瓦图的通奸救赎者在他的高火中欢欣吧，看看他的后裔懂得用什么木头来做拐杖！你们真是聪明，我的亲族。采取你们的措施吧，诸位大人——你们是我的亲族！若我并非此族血脉，此刻我何等迅捷地杀掉你们——我认出了自己身上有此力量！那么我便要杀你们！毫无怨恨地杀你们，就像杀几条华美的毒蛇一样！"
 
 ===Original===
 He went away, laughing horribly. Gloucester drummed upon the table, his brows contracted. But the lean Duke said nothing; big York seemed to drowse; and Henry of Derby smiled as he sounded a gong for that scribe who would draw up the necessary letters. The Earl's time was not yet come, but it was nearing.
@@ -4640,23 +4738,24 @@ That sing, and heartily sing we,
 '*Gloria Tibi, Domine!*' "
 
 ===Chinese===
+
 莫德莱恩唱道：
 
 "基督拯救我等，尽其能，
-*A solis ortus cardine!*
+*A solis ortus cardine!*（自日出之地起！）
 因祂既是神又是人，
-*Qui natus est de virgine,*
+*Qui natus est de virgine,*（由童贞女所生，）
 我等仅是祂宏大计划的一部分，
 歌唱，我等纵情歌唱，
-'Gloria Tibi, Domine!'
+'Gloria Tibi, Domine!'（荣耀归于主！）
 
 在母牛与驴之间，
-*Enixa est puerpera;*
+*Enixa est puerpera;*（圣母诞下圣婴；）
 祂身着粗毛衣而来，
-*Qui régnât super aethera,*
+*Qui régnât super aethera,*（祂于苍穹之上作王，）
 而我等当耐心度过，
 歌唱，我等纵情歌唱，
-'Gloria Tibi, Domine!'"
+'Gloria Tibi, Domine!'（荣耀归于主！）"
 
 ===Original===
 The Queen shivered in the glad sunlight. "I am, it must be, pitiably weak," she said at last, "because I cannot sing as he does. And, since I am not very wise, were he to return even now﻿—But he will not return. He will never return," the Queen repeated, carefully. "It is strange I cannot comprehend that he will never return! Ah, Mother of God!" she cried, with a steadier voice, "grant that I may weep! nay, of thy infinite mercy let me presently find the heart to weep!" And about the Queen of England many birds sang joyously.
@@ -4674,7 +4773,7 @@ She sent for the King that evening, after supper, and they may well have talked 
 "Your Grace is in your twenty-second year," said the uneasy Gloucester, who was now with reason troubled, since he had been vainly seeking everywhere for the evanished Maudelain.
 
 ===Chinese===
-"陛下正值二十二岁，"神色不安的格洛斯特答道。他此时确有理由忧心，因为他一直在四处寻找消失的莫德莱恩，一无所获。
+"陛下已满二十一岁，行将二十二岁，"神色不安的格洛斯特答道。他此时确有理由忧心，因为他一直在四处寻找消失的莫德莱恩，一无所获。
 
 ===Original===
 "Then I have been under tutors and governors longer than any other ward in my dominion. My lords, I thank you for your past services, but I need them no more." They had no check handy, and Gloucester in particular foreread his death-warrant, but of necessity he shouted with the others, "Hail, King of England!"
@@ -4708,17 +4807,17 @@ The seventh novel.—Isabel of Valois, being forsaken by all others, is befriend
 ===Chinese===
 遗产的故事
 
-Pour vous je suis en prison mise,
+“Pour vous je suis en prison mise,（为您我身陷囹圄，）
 
-En ceste chambre à voulte grise,
+En ceste chambre à voulte grise,（困于这灰穹石室，）
 
-Et traineray ma triste vie
+Et traineray ma triste vie（我将拖着悲苦残生，）
 
-Sans que jamais mon cueur varie,
+Sans que jamais mon cueur varie,（此心永不变易，）
 
-Car toujours seray vostre amye.
+Car toujours seray vostre amye.”（因我永远是您的爱侣。）
 
-第七则故事——瓦卢瓦的伊莎贝尔（Isabel of Valois）遭众人遗弃，一神父施以援手，此神父主要借一个孩童的天真，策划并实施了一桩值得称颂的骗局，最终以此赢得赴死之途。
+第七篇传奇。——瓦卢瓦的伊莎贝尔（Isabel of Valois）遭众人遗弃，一神父施以援手，此神父主要借一个孩童的天真，策划并实施了一桩值得称颂的骗局，最终以此赢得赴死之途。
 
 ===Original===
 In the year of grace 1399 (Nicolas begins) dwelt in a hut near Caer Dathyl in Arvon, as he had dwelt for some five years, a gaunt hermit, notoriously consecrate, whom neighboring Welshmen revered as the Blessed Evrawc. There had been a time when people called him Edward Maudelain, but this period he dared not often remember.
@@ -4728,7 +4827,7 @@ For though in macerations of the flesh, in fasting, and in hour-long prayers he 
 ===Chinese===
 一三九九年（尼古拉如此开始），在阿尔文（Arvon）卡尔·达西尔（Caer Dathyl）附近的一间小屋里，住着一位形容枯槁的隐士——他在此已住了约五年——此人以苦行闻名，附近的威尔士人尊称他为神圣的埃夫劳克（The Blessed Evrawc）。曾有一个时期，人们叫他爱德华·莫德莱恩（Edward Maudelain），但这段过往他不敢常常忆起。
 
-因为尽管他以肉体苦修、斋戒和长达数小时的祈祷打发日子，这位圣人却深受恶魔侵扰。他因这些恶魔而难得安眠。有时别西卜（Belphegor）会化作管家的模样进入他的小屋，低声说："阁下，倘若您依权利成为国王，今日您饮的便不是水，而是西班牙与匈牙利的美酒。"或者阿斯蒙蒂斯（Asmodeus）说："阁下，倘若您依权利成为国王，此刻您卧的便不是光秃秃的地面，而是丝绸靠垫。"
+因为尽管他以肉体苦修、斋戒和长达一小时的祈祷打发日子，这位圣人却深受恶魔侵扰。他因这些恶魔而难得安眠。有时贝尔菲戈尔（Belphegor）会化作管家的模样进入他的小屋，低声说："陛下，倘若您依权利成为国王，今日您饮的便不是水，而是西班牙与匈牙利的美酒。"或者阿斯蒙蒂斯（Asmodeus）说："陛下，倘若您依权利成为国王，此刻您卧的便不是光秃秃的地面，而是丝绸靠垫。"
 
 ===Original===
 One day in early spring, they say, the spirit called Orvendile sent the likeness of a fair woman with yellow hair and large blue eyes. She wore a massive crown which seemed too heavy for her frailness to sustain. Soft tranquil eyes had lifted from her book. "You are my cousin now, messire," this phantom had appeared to say.
@@ -4818,7 +4917,7 @@ And Exton spat upon the dusty floor. "Foh, they had told me I would find a king 
 ===Chinese===
 埃克斯顿朝满是灰尘的地上啐了一口。"呸，他们跟我说这里有个国王。我只发现一只喵喵叫的猫。"
 
-"那就小心他的爪子！"莫德莱恩像毒蛇一样纵身而起，扑向最近的那人，夺过他的长戟。"那就小心他的爪子，弟兄们！因为我出身于一个被诅咒的种族。现在让你们中的一些人去哀悼那个时辰吧——魔鬼的儿子为英格兰诞下了继承人！因为我们都生于冰、欲与地狱之火；古老的文献为证；我们整个种族直到终结都是反复无常、冷酷贪婪、无所畏惧的。哈，直到终结！哦，万神之神！"莫德莱恩以洪亮的声音喊道，"您岂敢让一个人在血管中早已灌满如此毒液之后，仍要他忍耐地死去？因为我缺乏像您所有圣徒那样死去的恩典——毫无肉身的自卫之击。我缺乏这份恩典，我的天父，因为即便到了最后，您赋予我的魔鬼之血仍未平息。我敢为我父亲所犯的肉身旧罪赎罪，但我必须以奥里安德（Oriander）家族应有的方式赎罪！"
+"那就小心他的爪子！"莫德莱恩像毒蛇一样纵身而起，扑向最近的那人，夺过他的长戟。"那就小心他的爪子，弟兄们！因为我出身于一个被诅咒的种族。现在让你们中的一些人去哀悼那个时刻吧——魔鬼的儿子为英格兰诞下了继承人！因为我们都生于冰、欲与地狱之火；古老的文献为证；我们整个种族直到终结都是反复无常、冷酷贪婪、无所畏惧的。哈，直到终结！哦，万神之神！"莫德莱恩以洪亮的声音喊道，"您岂敢让一个人在血管中早已灌满如此毒液之后，仍要他忍耐地死去？因为我缺乏像您所有圣徒那样死去的恩典——毫无肉身的自卫之击。我缺乏这份恩典，我的天父，因为即便到了最后，您赋予我的魔鬼之血仍未平息。我敢为我父亲所犯的肉身旧罪赎罪，但我必须以奥里安德（Oriander）家族应有的方式赎罪！"
 
 ===Original===
 Then it was he and not they who pressed to the attack. Their meeting was a bloody business, for in that dark and crowded room Maudelain raged among his nine antagonists like an angered lion among wolves.
@@ -4882,37 +4981,37 @@ Then Exton fretted, as if with a little trace of shame: "Who would have thought 
 The eighth novel.﻿—Branwen of Wales gets a king’s love unwittingly, and in all innocence convinces him of the littleness of his kingdom; so that he besieges and in due course occupies another realm as yet unmapped.
 
 ===Chinese===
-第八个故事。——威尔士的布兰温（Branwen）无意间赢得了国王的爱，又在全然无邪中让他认识到自己王国的渺小；于是他围攻并最终占领了另一片尚未绘制地图的疆域。
+第八篇传奇。——威尔士的布兰温（Branwen）无意间赢得了国王的爱，又在全然无邪中让他认识到自己王国的渺小；于是他围攻并最终占领了另一片尚未绘制地图的疆域。
 
 ===Original===
 In the year of grace 1400 (Nicolas begins) King Richard, the second monarch of that name to rule in England, wrenched his own existence, and nothing more, from the close wiles of his cousin, Harry of Derby, who was now sometimes called Henry of Lancaster, and sometimes Bolingbroke. The circumstances of this evasion having been recorded in the preceding tale, it suffices here to record that this Henry was presently crowned King of England in Richard’s place. All persons, saving only Owain Glyndwyr and Henry of Lancaster, believed King Richard dead at that period when Richard attended his own funeral, as a proceeding taking to the fancy, and, among many others, saw the body of Edward Maudelain interred with every regal ceremony in the chapel at Langley Bower. Then alone Sire Richard crossed the seas, and at thirty-three set out to inspect a transformed and gratefully untrammelling world wherein not a foot of land belonged to him.
 
 ===Chinese===
-在公元1400年（尼古拉斯如是说），英格兰的理查（Richard）国王——历史上第二位以此名号统治英格兰的君主——从其表亲德比的哈里（Harry of Derby）的重重诡计中挣脱出来，除了他自己的性命外一无所获。这位哈里此时有时被称为亨利（Henry）·兰开斯特，有时又叫博林布鲁克（Bolingbroke）。这场逃脱的详情在前一篇故事中已有记述，此处只需记录：亨利很快加冕为英格兰国王，取代了理查的位置。除了欧文·格林杜尔（Owain Glyndwyr）和亨利·兰开斯特本人，所有人都以为理查国王已经死了——那时理查却参加自己的葬礼，视之为有趣的仪式，并在众人之中目睹爱德华·莫德莱恩（Edward Maudelain）的遗体以全套王室礼仪安葬在兰利堡（Langley Bower）的礼拜堂里。此后，理查爵士独自渡海，在三十三岁之年启程，去检视一个已然变样、令人欣然解放的世界，而那世界上没有一寸土地属于他。
+在公元1400年（尼古拉如是说），英格兰的理查（Richard）国王——历史上第二位以此名号统治英格兰的君主——从其表亲德比的哈里（Harry of Derby）的重重诡计中挣脱出来，除了他自己的性命外一无所获。这位哈里此时有时被称为亨利·兰开斯特（Henry of Lancaster），有时又叫博林布鲁克（Bolingbroke）。这场逃脱的详情在前一篇故事中已有记述，此处只需记录：亨利很快加冕为英格兰国王，取代了理查的位置。除了欧文·格兰道尔（Owain Glyndwyr）和亨利·兰开斯特本人，所有人都以为理查国王已经死了——那时理查却参加自己的葬礼，视之为有趣的仪式，并在众人之中目睹爱德华·莫德莱恩（Edward Maudelain）的遗体以全套王室礼仪安葬在兰利堡（Langley Bower）的礼拜堂里。此后，理查陛下独自渡海，在三十三岁之年启程，去检视一个已然变样、令人欣然解放的世界，而那世界上没有一寸土地属于他。
 
 ===Original===
 Holland was the surname he assumed, the name of his half-brothers; and to detail his Asian wanderings would be tedious and unprofitable. But at the end of each four months would come to him a certain messenger from Glyndwyr, supposed by Richard to be the imp Orvendile, who notoriously ran every day around the world upon the Welshman’s business. It was in the Isle of Taprobane, where the pismires are as great as hounds, and mine and store the gold of which the inhabitants afterward rob them through a very cunning device, that this emissary brought the letter which read simply, “Now is England fit pasture for the White Hart.” Presently Richard Holland was in Wales, and then he rode to Sycharth.
 
 ===Chinese===
-他化名霍兰（Holland），取自他同父异母兄弟的名字；若要详述他在亚洲的游历，不免冗长乏味。但每隔四个月，总会有一名格林杜尔的信使前来，理查以为是那精灵奥文迪尔（Orvendile），此人天天绕世界一圈为威尔士人奔走，是出了名的。就在这托普罗巴纳岛（Taprobane）——那里的蚂蚁大如猎犬，挖掘并储存黄金，而岛民后来用一种极为狡猾的装置盗取这些黄金——这名使者送来的信上只有一句话：“英格兰如今已是白鹿的牧场了。”不久，理查·霍兰便来到了威尔士，随后骑马前往锡查斯（Sycharth）。
+他化名霍兰（Holland），取自他同父异母兄弟的名字；若要详述他在亚洲的游历，不免冗长乏味。但每隔四个月，总会有一名格兰道尔的信使前来，理查以为是那精灵奥文迪尔（Orvendile），此人天天绕世界一圈为威尔士人奔走，是出了名的。就在这托普罗巴纳岛（Taprobane）——那里的蚂蚁大如猎犬，挖掘并储存黄金，而岛民后来用一种极为狡猾的装置盗取这些黄金——这名使者送来的信上只有一句话：“英格兰如今已是白鹿的牧场了。”不久，理查·霍兰便来到了威尔士，随后骑马前往锡查斯（Sycharth）。
 
 ===Original===
 There, after salutation, Glyndwyr gave an account of his long stewardship. It was a puzzling record of obscure and tireless machinations with which we have no immediate concern: in brief, the barons who had ousted King Log had been the very first to find their squinting King Stork intolerable; and Northumberland, Worcester, Douglas, Mortimer, and so on, were already pledged and in open revolt. “By the God I do not altogether serve,” Owain ended, “you have but to declare yourself, sire, and within the moment England is yours.”
 
 ===Chinese===
-在那里，双方见礼之后，格林杜尔汇报了他漫长的管理事务。这是一份令人困惑的记录，满是晦暗而不懈的阴谋，与我们并无直接关联：简言之，那些驱逐了洛格国王（King Log）的男爵们，最先发现他们斜眼的鹳鸟国王（King Stork）令人难以忍受；诺森伯兰（Northumberland）、伍斯特（Worcester）、道格拉斯（Douglas）、莫蒂默（Mortimer）等人早已结盟，公开反叛。“以我所不全然侍奉的神起誓，”欧文（Owain）总结道，“您只需宣布复位，陛下，顷刻之间英格兰便归您所有。”
+在那里，双方见礼之后，格兰道尔汇报了他漫长的管理事务。这是一份令人困惑的记录，满是晦暗而不懈的阴谋，与我们并无直接关联：简言之，那些驱逐了洛格国王（King Log）的男爵们，最先发现他们斜眼的鹳鸟国王（King Stork）令人难以忍受；诺森伯兰（Northumberland）、伍斯特（Worcester）、道格拉斯（Douglas）、莫蒂默（Mortimer）等人早已结盟，公开反叛。“以我所不全然侍奉的神起誓，”欧文（Owain）总结道，“您只需宣布复位，陛下，顷刻之间英格兰便归您所有。”
 
 ===Original===
 Richard spoke with narrowed eyes. “You forget that while Henry of Lancaster lives no other man can ever hope to reign tranquilly in these islands. Come then! the hour strikes; and we will coax the devil for once in a way to serve God.”
 
 ===Chinese===
-理查眯起眼睛说道。“你忘了，只要亨利·兰开斯特活着，旁人就休想在这片群岛上安稳称王。来吧！时辰已到；我们不妨哄骗魔鬼，哪怕就这一回，让它为上帝效力。”
+理查眯起眼睛说道。“你忘了，只要亨利·兰开斯特活着，旁人就休想在这片群岛上安稳称王。来吧！时刻已到；我们不妨哄骗魔鬼，哪怕就这一回，让它为上帝效力。”
 
 ===Original===
 “Oh, but there is a boundary appointed,” Glyndwyr moodily returned. “You, too, forget that in cold blood this Henry stabbed my best-loved son. But I do not forget this, and I have tried divers methods which we need not speak of﻿—I who can at will corrupt the air, and cause sickness and storms, raise heavy mists, and create plagues and fires and shipwrecks; yet the life itself I cannot take. For there is a boundary appointed, sire, and beyond that frontier the Master of our Sabbaths cannot serve us even though he would.”
 
 ===Chinese===
-“可是，有一道命定的界限，”格林杜尔阴郁地回答。“你也忘了，亨利冷酷地刺杀了我最心爱的儿子。但我没有忘记，我也试过种种手段，我们不必细说——我能随意败坏空气，引发疾病和风暴，升起浓雾，制造瘟疫、火灾和海难；但我无法取走他的性命。因为有一道命定的界限，陛下，在那道界限之外，我们安息日的主人（the Master of our Sabbaths）即便愿意也无法为我们效力。”
+“可是，有一道命定的界限，”格兰道尔阴郁地回答。“你也忘了，亨利冷酷地刺杀了我最心爱的儿子。但我没有忘记，我也试过种种手段，我们不必细说——我能随意败坏空气，引发疾病和风暴，升起浓雾，制造瘟疫、火灾和海难；但我无法取走他的性命。因为有一道命定的界限，陛下，在那道界限之外，我们安息日的主人（the Master of our Sabbaths）即便愿意也无法为我们效力。”
 
 ===Original===
 Richard crossed himself. “You horribly mistake my meaning. Your practices are your own affair, and in them I decline to dabble. I merely design to trap a tiger with his appropriate bait. For you have a fief at Caer Idion, I think?﻿—Very well! I intend to herd your sheep there, for a week or two, after the honorable example of Apollo. It is your part to see that Henry knows I am living disguised and defenceless at Caer Idion.”
@@ -4924,7 +5023,7 @@ Richard crossed himself. “You horribly mistake my meaning. Your practices are 
 The gaunt Welshman chuckled. “Yes, squinting Henry of Lancaster would cross the world, much less the Severn, to make quite sure of Richard’s death. He would come in his own person with at most some twenty trustworthy followers. I will have a hundred there; and certain aging scores will then be settled in that place.” Glyndwyr meditated afterward, very evilly. “Sire,” he said without prelude, “I do not recognize Richard of Bordeaux. You have garnered much in travelling!”
 
 ===Chinese===
-那个瘦削的威尔士人咯咯笑了。“是啊，那个斜眼的亨利·兰开斯特会漂洋过海，更别说区区塞文河（Severn），只为确认理查确实死了。他会亲自前来，最多带上二十个可靠随从。我会在那里安排一百人；一些陈年旧账将在那里清算。”格林杜尔随后阴险地盘算起来。“陛下，”他突兀地说，“我不认识波尔多的理查。你旅行途中收获颇丰啊！”
+那个瘦削的威尔士人咯咯笑了。“是啊，那个斜眼的亨利·兰开斯特会漂洋过海，更别说区区塞文河（Severn），只为确认理查确实死了。他会亲自前来，最多带上二十个可靠随从。我会在那里安排一百人；一些陈年旧账将在那里清算。”格兰道尔随后阴险地盘算起来。“陛下，”他突兀地说，“我不认识波尔多的理查。你旅行途中收获颇丰啊！”
 
 ===Original===
 “Why, look you,” Richard returned, “I have garnered so much that I do not greatly care whether this scheme succeed or no. With age I begin to contend even more indomitably that a wise man will consider nothing very seriously. You barons here believe it an affair of importance who may chance to be the King of England, say, this time next year; you take sides between Henry and me. I tell you frankly that neither of us, that no man in the world, by reason of innate limitations, can ever rule otherwise than abominably, or, ruling, can create anything save discord. Nor can I see how this matters either, since the discomfort of an ant-village is not, after all, a planet-wrecking disaster. No, Owain, if the planets do indeed sing together, it is, depend upon it, to the burden of ‘Fools All.’ For I am as liberally endowed as most people; and when I consider my abilities, my performances, my instincts, and so on, quite aloofly, as I would appraise those of another person, I can only shrug: and to conceive that common sense, much less Omnipotence, would ever concern itself about the actions of a creature so entirely futile is, to me at least, impossible.”
@@ -4960,7 +5059,7 @@ The gaunt Welshman chuckled. “Yes, squinting Henry of Lancaster would cross th
 “I greatly fear,” said Owain with a sigh, “lest it may be your irreparable malady to hate nothing, not even that which you dislike. No, you consider things with both eyes open, with an unmanly rationality: whereas Sire Henry views all matters with that heroic squint which came into your family from Poictesme.”
 
 ===Chinese===
-“我深恐，”欧文叹道，“你的不治之症乃是恨无所有，连你厌恶的东西也不恨。不，你用双眼直视事物，带着不合男儿气概的理性：而亨利爵士却用那种英雄式的斜视看待一切，这种斜视是从波伊克特姆（Poictesme）传入你们家族的。”
+“我深恐，”欧文叹道，“你的不治之症乃是恨无所有，连你厌恶的东西也不恨。不，你用双眼直视事物，带着不合男儿气概的理性：而亨利陛下却用那种英雄式的斜视看待一切，这种斜视是从普瓦图（Poictesme）传入你们家族的。”
 
 ===Original===
 “Be off with your dusty scandals!” said Richard, laughing.
@@ -4972,7 +5071,7 @@ The gaunt Welshman chuckled. “Yes, squinting Henry of Lancaster would cross th
 So then Glyndwyr rode south to besiege and burn the town of Caerdyf, while at Caer Idion Richard Holland abode tranquilly for some three weeks. There was in this place only Caradawc (the former shepherd), his wife Alundyne, and their sole daughter Branwen. They gladly perceived Sire Richard was no more a peasant than he was a curmudgeon; as Caradawc observed: “It is perfectly apparent that the robe of Padarn Beisrudd, which refuses to adjust itself to any save highborn persons, would fit him as a glove does the hand; but we will ask no questions, since it is not wholesome to dispute the orderings of Owain Glyndwyr.”
 
 ===Chinese===
-于是格林杜尔骑马南下，围攻并焚毁了卡迪夫（Caerdyf）镇，而理查·霍兰则在凯尔·伊迪恩安然住了大约三周。那里只有卡拉道克（Caradawc）（从前的牧羊人）、他的妻子阿伦丁（Alundyne）以及他们唯一的女儿布兰温（Branwen）。他们欣然察觉理查爵士既非农夫也非吝啬鬼；正如卡拉道克所言：“显然，帕达恩·贝斯鲁德（Padarn Beisrudd）的长袍——那件只适合高贵之人的长袍——穿在他身上如同手套贴手；但我们不会多问，因为质疑欧文·格林杜尔的安排是不妥当的。”
+于是格兰道尔骑马南下，围攻并焚毁了卡迪夫（Caerdyf）镇，而理查·霍兰则在凯尔·伊迪恩安然住了大约三周。那里只有卡拉道克（Caradawc）（从前的牧羊人）、他的妻子阿伦丁（Alundyne）以及他们唯一的女儿布兰温（Branwen）。他们欣然察觉理查陛下既非农夫也非吝啬鬼；正如卡拉道克所言：“显然，帕达恩·贝斯鲁德（Padarn Beisrudd）的长袍——那件只适合高贵之人的长袍——穿在他身上如同手套贴手；但我们不会多问，因为质疑欧文·格兰道尔的安排是不妥当的。”
 
 ===Original===
 Now day by day would Richard Holland drive the flocks to pasture near the Severn, and loll there in the shade, and make songs to his lute. He grew to love this leisured life of bright and open spaces; and its long solitudes, grateful with the warm odors of growing things and with poignant bird-noises; and the tranquillity of these meadows, that were always void of hurry, bedrugged the man through many fruitless and contented hours.
@@ -5002,7 +5101,7 @@ One day this Gwyllem came to Richard with two quarterstaves. “Saxon,” he sai
 “Such are not the weapons I would have named,” Richard answered: “yet in reason, Messire Gwyllem, I can deny you nothing that means nothing to me.”
 
 ===Chinese===
-“这些不是我会选的武器，”理查回答：“不过讲道理，格威勒姆爵士（Messire Gwyllem），凡是于我无关紧要之事，我无法拒绝你。”
+“这些不是我会选的武器，”理查回答：“不过讲道理，格威勒姆阁下（Messire Gwyllem），凡是于我无关紧要之事，我无法拒绝你。”
 
 ===Original===
 With that they laid aside their coats and fell to exercise. In these unaccustomed bouts Richard was soundly drubbed, as he had anticipated, but he found himself the stronger man of the two, and he managed somehow to avoid an absolute overthrow. By what method he contrived this he never ascertained.
@@ -5014,7 +5113,7 @@ With that they laid aside their coats and fell to exercise. In these unaccustome
 “I have forgotten what we are fighting about,” he observed, after ten minutes of heroic thumps and hangings; “or, to be perfectly exact, I never knew. But we will fight no more in this place. Come and go with me to Welshpool, Messire Gwyllem, and there we will fight to a conclusion over good sack and claret.”
 
 ===Chinese===
-“我已经忘了我们为何而战，”经过十分钟英勇的击打与擒抱后，他评论道：“或者确切地说，我从来就不知道。但咱们不在这里打了。跟我去威尔士浦（Welshpool），格威勒姆爵士，我们在那里一边喝着上好的萨克酒（sack）和波尔多红酒（claret），一边决出胜负。”
+“我已经忘了我们为何而战，”经过十分钟英勇的击打与擒抱后，他评论道：“或者确切地说，我从来就不知道。但咱们不在这里打了。跟我去威尔士浦（Welshpool），格威勒姆阁下，我们在那里一边喝着上好的萨克酒（sack）和波尔多红酒（claret），一边决出胜负。”
 
 ===Original===
 “Content!” cried Gwyllem; “but only if you yield me Branwen.”
@@ -5026,7 +5125,7 @@ With that they laid aside their coats and fell to exercise. In these unaccustome
 “Have we indeed wasted a whole half-hour in squabbling over a woman?” Richard demanded; “like two children in a worldwide toyshop over any one particular toy? Then devil take me if I am not heartily ashamed of my folly! Though, look you, Gwyllem, I would speak naught save commendation of these delicate and livelily-tinted creatures so long as one is able to approach them in a becoming spirit of levity: it is only their not infrequent misuse which I would condemn; and in my opinion the person who elects to build a shrine for any one of them has only himself to blame if his chosen goddess will accept no burnt-offering except his honor and happiness. Yet since time’s youth have many fine men been addicted to this insane practice, as, for example, were Hercules and Merlin to their illimitable sorrow; and, indeed, the more I reconsider the old gallantries of Salomon, and of other venerable and sagacious potentates, the more profoundly am I ashamed of my sex.”
 
 ===Chinese===
-“我们真的为一个女人白白浪费了整整半小时吗？”理查质问：“就像两个孩子在遍布全球的玩具店里为某一特定玩具争执？那么让魔鬼带走我吧，我真是为自己的愚蠢感到由衷惭愧！不过听着，格威勒姆，只要能以适当的轻浮态度接近这些娇嫩而活泼的生灵，我只会赞美她们：我谴责的只是她们不常被滥用；在我看来，任何选择为她们中任何一位修建神殿的人，若他选中的女神除了他的荣誉与幸福之外不接受任何祭品，那只能怪他自己。然而，自远古以来，许多优秀男子都沉迷于这种疯狂之举，例如赫拉克勒斯（Hercules）和梅林（Merlin），带来了无尽的悲伤；事实上，我越是回想所罗门及其他可敬而睿智的君王们昔日的风流韵事，就越是为自己的性别感到深深的羞愧。”
+“我们真的为一个女人白白浪费了整整半小时吗？”理查质问：“就像两个孩子在遍布全球的玩具店里为某一特定玩具争执？那么让魔鬼带走我吧，我真是为自己的愚蠢感到由衷惭愧！不过听着，格威勒姆，只要能以适当的轻浮态度接近这些娇嫩而活泼的生灵，我只会赞美她们：我谴责的只是她们时常遭受的滥用；在我看来，任何选择为她们中任何一位修建神殿的人，若他选中的女神除了他的荣誉与幸福之外不接受任何祭品，那只能怪他自己。然而，自远古以来，许多优秀男子都沉迷于这种疯狂之举，例如赫拉克勒斯（Hercules）和梅林（Merlin），带来了无尽的悲伤；事实上，我越是回想所罗门及其他可敬而睿智的君王们昔日的风流韵事，就越是为自己的性别感到深深的羞愧。”
 
 ===Original===
 Gwyllem said: “This lazy gabbling of yours is all very fine. Perhaps it is also reasonable. Only when you love you do not reason.”
@@ -5068,15 +5167,17 @@ Sang Gwyllem:
 						O Branwen!
 
 ===Chinese===
-“爱我或不爱我，这都无所谓
+“爱我或不爱我，这都无所谓，
 						
-						只要我曾爱过你，我整个生命便因爱的荣光
+						只要我曾爱过你，因为我的整个生命
 						
-						——我的生命原是一卷潦草模糊的羊皮纸
+						已被爱的荣光托举而满怀欢欣——
 						
-						上面满是酒馆小调，而他的怜悯将其擦去
+						我的生命原是一卷潦草模糊的羊皮纸，
 						
-						只写下孤零零的一个词，
+						上面满是酒馆小调，而他的怜悯将其擦去，
+						
+						只改写下孤零零的一个词，
 						
 						哦，布兰温！
 
@@ -5102,17 +5203,21 @@ Sang Gwyllem:
 						O Branwen!
 
 ===Chinese===
-“我不停地赞美你、歌唱你、侍奉你，亲爱的，皆因此故；
+“我曾向你献上不绝的赞美，
 						
-						我总在不停地梦想，梦想着未来某日
+						以及歌声与侍奉，亲爱的，皆因此故；
+						
+						而且我总在不停地梦想，
+						
+						总梦想着在未来的岁月里，
 						
 						这个人或那个人会爱上你，最终
 						
-						这个人或那个人会赢得你，那时
+						这个人或那个人会赢得你，那时必然
 						
-						你爱着他，必会怜悯我
+						你爱着他，也会对我心怀怜悯，
 						
-						当幸福唤起记忆
+						当幸福唤起记忆，
 						
 						以及对往事悠长而温和的思绪，
 						
@@ -5200,7 +5305,7 @@ He sat down beneath a young oak and twisted four or five blades of grass between
 Next day he despatched Caradawc to Owain Glyndwyr to bid the latter send the promised implements to Caer Idion. Richard, returning to the hut the same evening, found Alundyne there, alone, and grovelling at the threshold. Her forehead was bloodied when she raised it and through tearless sobs told of what had happened. A half-hour earlier, while she and Branwen were intent upon their milking, Gwyllem had ridden up, somewhat the worse for liquor. Branwen had called him sot, had bidden him go home. “That I will do,” said Gwyllem and suddenly caught up the girl. Alundyne sprang for him, and with clenched fist Gwyllem struck her twice full in the face, and laughing, rode away with Branwen.
 
 ===Chinese===
-第二天，他派遣卡拉道克去欧文·格林杜尔处，命后者将承诺的器械送往凯尔·伊迪恩。理查当晚回到小屋，发现阿伦丁独自一人跪在门槛边。她抬起头时额头带着血迹，毫无泪水地抽泣着讲述了所发生的事。半小时前，她和布兰温正专心挤奶，格威勒姆骑马到来，有些醉醺醺的。布兰温骂他酒鬼，叫他回家。“我会走的，”格威勒姆说着，突然一把抓住姑娘。阿伦丁扑向他，格威勒姆握紧拳头，两下砸在她脸上，然后大笑着，带着布兰温骑马离去。
+第二天，他派遣卡拉道克去欧文·格兰道尔处，命后者将承诺的器械送往凯尔·伊迪恩。理查当晚回到小屋，发现阿伦丁独自一人跪在门槛边。她抬起头时额头带着血迹，毫无泪水地抽泣着讲述了所发生的事。半小时前，她和布兰温正专心挤奶，格威勒姆骑马到来，有些醉醺醺的。布兰温骂他酒鬼，叫他回家。“我会走的，”格威勒姆说着，突然一把抓住姑娘。阿伦丁扑向他，格威勒姆握紧拳头，两下砸在她脸上，然后大笑着，带着布兰温骑马离去。
 
 ===Original===
 Richard made no observation. In silence he fetched his horse, and did not pause to saddle it. Quickly he rode to Gwyllem’s house, and broke in the door. Against the farther wall stood lithe Branwen fighting silently: her breasts and shoulders were naked, where Gwyllem had torn away her garments. He wheedled, laughed, swore, and hiccuped, turn by turn, but she was silent.
@@ -5212,7 +5317,7 @@ Richard made no observation. In silence he fetched his horse, and did not pause 
 “On guard!” Richard barked. Gwyllem wheeled. His head twisted toward his left shoulder, and one corner of his mouth convulsively snapped upward, so that his teeth were bared. There was a knife at Richard’s girdle, which he now unsheathed and flung away. He stepped eagerly toward the snarling Welshman, and with both hands seized the thick and hairy throat. What followed was brutal.
 
 ===Chinese===
-“看剑！”理查喝道。格威勒姆转过身来。他的头扭向左肩，嘴角痉挛地向上咧开，露出牙齿。理查腰带上别着一把刀，他此刻拔出刀扔到一边。他急切地逼近那个咆哮的威尔士人，双手扼住那粗壮多毛的喉咙。接下来发生的事极为残忍。
+“接招！”理查喝道。格威勒姆转过身来。他的头扭向左肩，嘴角痉挛地向上咧开，露出牙齿。理查腰带上别着一把刀，他此刻拔出刀扔到一边。他急切地逼近那个咆哮的威尔士人，双手扼住那粗壮多毛的喉咙。接下来发生的事极为残忍。
 
 ===Original===
 For many minutes Branwen stood with averted face, shuddering. She very dimly heard the sound of Gwyllem’s impotent fists as they beat against the countenance and body of Richard, and heard the thin splitting vicious noise of torn cloth as Gwyllem clutched at Richard’s tunic and tore it many times. Richard did not utter any articulate word, and Gwyllem could not. There was entire silence for a heartbeat, and the thudding fall of something ponderous and limp.
@@ -5248,7 +5353,7 @@ Next day she came to him at noon, bearing as always the little basket. It contai
 Branwen answered, “I too shall be sorry, lord, when the masquerade is ended.” And it seemed to Richard that she sighed, and he was the happier.
 
 ===Chinese===
-布兰温答道，“陛下，当这出假面剧结束时，我也会感到遗憾。”在理查看来，她叹了口气，而他因此更加快乐。
+布兰温答道，“大人，当这出假面剧结束时，我也会感到遗憾。”在理查看来，她叹了口气，而他因此更加快乐。
 
 ===Original===
 But he only shrugged. “I am the wisest person unhanged, since I comprehend my own folly. Yet I grant you that he was wise, too, the minstrel of old time that sang: ‘Over wild lands and tumbling seas flits Love, at will, and maddens the heart and beguiles the senses of all whom he attacks, whether his quarry be some monster of the ocean or some fierce denizen of the forest, or man; for thine, O Love, thine alone is the power to make playthings of us all.’ ”
@@ -5260,7 +5365,7 @@ But he only shrugged. “I am the wisest person unhanged, since I comprehend my 
 “Your bard was wise, no doubt, yet it was not in such terms that Gwyllem sang of this passion. Lord,” she demanded shyly, “how would you sing of love?”
 
 ===Chinese===
-“你的吟游诗人无疑是明智的，但格威勒姆唱这爱情时并非用这样的词句。陛下，”她羞怯地问，“你会怎样歌唱爱情？”
+“你的吟游诗人无疑是明智的，但格威勒姆唱这爱情时并非用这样的词句。大人，”她羞怯地问，“你会怎样歌唱爱情？”
 
 ===Original===
 Richard was replete and contented with the world. He took up the lute, in full consciousness that his compliance was in large part cenatory. “In courtesy, thus﻿—”
@@ -5506,7 +5611,7 @@ The newcomer raised his visor. “God give you eternal joy, my fair cousin,” h
 Twice he sounded his horn, and everywhere from rustling underwoods arose the half-naked Welshmen. Said Richard: “You should read history more carefully, Cousin Henry. You might have profited, as I have done, by considering the trick which our grandfather, old Edward Longshanks, played on the French King at Mezelais. As matters stand, your men are one to ten. You are impotent. Now, now we balance our accounts! These persons here will first deal with your followers. Then they will conduct you to Glyndwyr, who has long desired to deal with you himself, in privacy, since that Whit-Monday when you murdered his son.”
 
 ===Chinese===
-他吹了两次号角，半裸的威尔士人从沙沙作响的灌木丛中纷纷现身。理查说：“你应该更仔细地读读历史，亨利表亲。你可以从我们祖父、老爱德华长腿（Edward Longshanks）在梅泽莱（Mezelais）对法国国王耍的把戏中学到经验。眼下情势，你的人马一对十。你束手无策。现在，现在让我们清账吧！这些人会先对付你的随从。然后他们会把你交给格林杜尔，他一直渴望亲自与你清算，自从那个你杀害他儿子的圣灵降临节星期一以来。”
+他吹了两次号角，半裸的威尔士人从沙沙作响的灌木丛中纷纷现身。理查说：“你应该更仔细地读读历史，亨利表亲。你可以从我们祖父、老爱德华长腿（Edward Longshanks）在梅泽莱（Mezelais）对法国国王耍的把戏中学到经验。眼下情势，你的人马一对十。你束手无策。现在，现在让我们清账吧！这些人会先对付你的随从。然后他们会把你交给格兰道尔，他一直渴望亲自与你清算，自从那个你杀害他儿子的圣灵降临节星期一以来。”
 
 ===Original===
 The King began, “In mercy, sire﻿—!” and Richard laughed a little, saying:
@@ -5554,7 +5659,7 @@ Low and very low he spoke, and long and very long he gazed at her, and neither s
 And, as if from an immense distance, came to Richard the dogged voice of Henry of Lancaster. “It is of common report in these islands that I have a better right to the throne than you. As much was told our grandfather, King Edward of happy memory, when he educated you and had you acknowledged heir to the crown, but his love was so strong for his son the Prince of Wales that nothing could alter his purpose. And indeed if you had followed even the example of the Black Prince you might still have been our King; but you have always acted so contrarily to his admirable precedents as to occasion the rumor to be generally believed throughout England that you were not, after all, his son﻿—”
 
 ===Chinese===
-仿佛从极遥远的地方传来亨利·兰开斯特那固执的声音。“这些岛上人人皆知，我比你更有权继承王位。当年我们祖父、可敬的爱德华国王教育你并立你为王储时，就有人这样告诉他，但他对身为威尔士亲王的儿子爱之甚深，以至于无人能改变他的心意。事实上，如果你哪怕追随黑王子（Black Prince）的一点先例，你或许至今仍是我们的国王；但你总是违背他令人钦佩的先例行事，以至于整个英格兰普遍相信一个谣言，说你毕竟不是他的儿子——”
+仿佛从极遥远的地方传来亨利·兰开斯特那固执的声音。“这些岛上人人皆知，我比你更有权继承王位。当年我们祖父、可敬的爱德华国王教育你并立你为王储时，就有人这样告诉他，但他对身为威尔士亲王的儿子爱之甚深，以至于无人能改变他的心意。事实上，如果你哪怕追随黑太子（Black Prince）的一点先例，你或许至今仍是我们的国王；但你总是违背他令人钦佩的先例行事，以至于整个英格兰普遍相信一个谣言，说你毕竟不是他的儿子——”
 
 ===Original===
 Richard had turned impatiently. “For the love of Heaven, truncate your abominable periods. Be off with you. Yonder across that river is the throne of England, which you appear, through some lunacy, to consider a desirable possession. Take it, then; for, praise God! the sword has found its sheath.”
@@ -5572,13 +5677,13 @@ The King answered: “I do not ask you to reconsider your dismissal, assuredly�
 “Yes, yes, for many years I have been the playmate of the world,” said Richard; “but today I wash my hands, and set about another and more laudable business. I had dreamed certain dreams, indeed﻿—but what had I to do with all this strife between the devil and the tiger? No, Glyndwyr will set up Mortimer against you now, and you two must fight it out. I am no more his tool, and no more your enemy, my cousin﻿—Henry,” he said with quickening voice, “there was a time when we were boys and played together, and there was no hatred between us, and I regret that time!”
 
 ===Chinese===
-“是的，是的，多年来我一直是这世界的玩伴，”理查说；“但今天我洗手不干了，要去从事另一项更值得称道的事业。我确实曾做过某些梦——但我与魔鬼与老虎之间的这一切争斗有何关系？不，格林杜尔如今会扶植莫蒂默（Mortimer）来对抗你，你们俩必须斗个明白。我不再是他的工具，也不再是你的敌人，我的表亲——亨利，”他的声音急促起来，“曾几何时，我们是男孩，在一起玩耍，彼此间没有仇恨，我怀念那个时光！”
+“是的，是的，多年来我一直是这世界的玩伴，”理查说；“但今天我洗手不干了，要去从事另一项更值得称道的事业。我确实曾做过某些梦——但我与魔鬼与老虎之间的这一切争斗有何关系？不，格兰道尔如今会扶植莫蒂默（Mortimer）来对抗你，你们俩必须斗个明白。我不再是他的工具，也不再是你的敌人，我的表亲——亨利，”他的声音急促起来，“曾几何时，我们是男孩，在一起玩耍，彼此间没有仇恨，我怀念那个时光！”
 
 ===Original===
 “As God lives, I too regret that time!” the bluff, squinting King replied. He stared at Richard for a while wherein each understood. “Dear fool,” Sire Henry said, “there is no man in all the world but hates me saving only you.” Then the proud King clapped spurs to his proud horse and rode away.
 
 ===Chinese===
-“上帝在上，我也怀念那段时光！”那位直率而斜眼的国王答道。他盯着理查看了一会儿，彼此心照不宣。“亲爱的傻瓜，”亨利爵士说，“这世上除你之外，无人不恨我。”随后这位骄傲的国王一夹马刺，骑着他骄傲的马离去了。
+“上帝在上，我也怀念那段时光！”那位直率而斜眼的国王答道。他盯着理查看了一会儿，彼此心照不宣。“亲爱的傻瓜，”亨利陛下说，“这世上除你之外，无人不恨我。”随后这位骄傲的国王一夹马刺，骑着他骄傲的马离去了。
 
 ===Original===
 More lately Richard dismissed his wondering marauders. Now he and Branwen were alone and a little troubled, since each was afraid of that oncoming moment when their eyes must meet.
@@ -5636,9 +5741,9 @@ She answered, “No, my dearest—I am that Jehane, whose only title is the Cons
 
 你是我所爱慕的姑娘。"
 
-第九则小说。——纳瓦拉的珍娜（Jehane of Navarre），在抵挡了所有其他攻击之后，陷入了一场漫长的对决，其中时间与常理被肆意嘲弄，王国在持续的疯狂中动摇、倾覆、又得到补偿。
+第九篇传奇。——纳瓦拉的珍娜（Jehane of Navarre），在抵挡了所有其他攻击之后，陷入了一场漫长的对决，其中时间与常理被肆意嘲弄，王国在持续的疯狂中动摇、倾覆、又得到补偿。
 
-主历一三八六年，圣巴托罗缪节（尼古拉斯如是开篇），佩伊尔·德·莱斯纳拉克爵士（Messire Peyre de Lesnerac）率领一艘装备豪华、载满显贵富贾的战船抵达西班牙海岸，准备隆重护送珍娜公主（Princess Jehane）前往布列塔尼，与该省公爵成婚。此时整个纳瓦拉洋溢着欢庆，公主只是名义上参与，年轻的安托万·里齐（Antoine Riczi）则完全置身事外。
+主历一三八六年，圣巴托罗缪节（尼古拉如是开篇），佩伊尔·德·莱斯纳拉克阁下（Messire Peyre de Lesnerac）率领一艘装备豪华、载满显贵富贾的战船抵达西班牙海岸，准备隆重护送珍娜公主（Princess Jehane）前往布列塔尼，与该省公爵成婚。此时整个纳瓦拉洋溢着欢庆，公主只是名义上参与，年轻的安托万·里齐（Antoine Riczi）则完全置身事外。
 
 安托万·里齐在那个八月的黄昏来到珍娜的围篱花园。"国王之女！"他忧伤地问候她。"布列塔尼公爵夫人！鲁日蒙伯爵夫人！南特与盖朗德领主！雷与图丰及盖尔什领主！"
 
@@ -5670,7 +5775,7 @@ For even now, as Riczi went away from Jehane, a shrill singing-girl was rehearsi
 
 "然而也许我必须活下去。朋友，那个人很老了。这么想是否邪恶？因为我忍不住要想他的高龄。"
 
-里齐答道："我的欲望——愿上帝宽恕我！——像饥饿之人抓住那可怜的食物一般攫取它。朋友！啊，美丽 sweet 的朋友！那人是凡人，必将死去，但我们读到，爱是不朽的。珍娜，我想自尽。但是，啊，珍娜！你敢命令我活下去吗？"
+里齐答道："我的欲望——愿上帝宽恕我！——像饥饿之人抓住那可怜的食物一般攫取它。朋友！啊，美丽而甜蜜的朋友！那人是凡人，必将死去，但我们读到，爱是不朽的。珍娜，我想自尽。但是，啊，珍娜！你敢命令我活下去吗？"
 
 "朋友，你若爱我，我恳求你活下去。朋友，我向永恒之父祈求，若我对你的爱有所动摇，便让我连犹大所知的那一夜安眠也被剥夺。"少女没有哭泣；她干着眼眶，向不朽的圣徒发出了一记无比真诚的祈祷。里齐将铭记此事，直至经年离别之后。
 
@@ -5806,7 +5911,7 @@ Her heart raged. “Poor, glorious fool!” she thought; “had you but the wit 
 
 他说："珍娜，你不再爱我了吗？记住往昔的岁月，不要背弃你对我的誓言，珍娜，因为上帝最憎恶的莫过于不忠。为了你自己，珍娜——啊，不，不是为了你，也不是为了我，而是为了那个你所说的、被时间杀死的快乐珍娜！"
 
-她眨了一两次眼，仿佛被某种难以忍受的光芒灼伤，但除此之外她一动不动。"你竟敢，爵士，让我直面我曾经那个金心净眼的纳瓦拉女子！我予以回报。"这位冷峻的女子站起身来。"爵士，你很久以前便向我宣誓永恒效忠。我要求我的宫廷之爱（domnei）权利。那边——灰须的那位，黑衣银饰的——是伍斯特伯爵（Earl of Worcester），英格兰国王的使者，布列塔尼的富有遗孀已与他签署了一份合约。那么，你便作为我的代理人，随伍斯特前往英格兰，在那座岛上，作为我的代理人，成为英格兰国王的妻子。爵士，你的觐见到此结束。"
+她眨了一两次眼，仿佛被某种难以忍受的光芒灼伤，但除此之外她一动不动。"你竟敢，阁下，让我直面我曾经那个金心净眼的纳瓦拉女子！我予以回报。"这位冷峻的女子站起身来。"阁下，你很久以前便向我宣誓永恒效忠。我要求我的多姆内（domnei，宫廷之爱）权利。那边——灰须的那位，黑衣银饰的——是伍斯特伯爵（Earl of Worcester），英格兰国王的使者，布列塔尼的富有遗孀已与他签署了一份合约。那么，你便作为我的代理人，随伍斯特前往英格兰，在那座岛上，作为我的代理人，成为英格兰国王的妻子。阁下，你的觐见到此结束。"
 
 里齐说道："你还能再伤害我吗，珍娜？——不，即便在地狱他们如今也无法伤害我了。然而，我至少信守忠贞，我将忠贞如手套般当面掷还于你——也许过时了，但干净——我这就去，珍娜。"
 
@@ -5896,9 +6001,9 @@ Afterward the King made him presents of some rich garments of scarlet trimmed wi
 
 人的心灵之邦！"
 
-次晨，受正式授权，安托万·里齐与伍斯特伯爵（Earl of Worcester）同乘船前往英格兰；在随后的圣理查日（Saint Richard's day），他作为珍娜的代理人，在埃尔特姆（Eltham）亲自与臃肿的亨利国王（King Henry）——该名号的第四位君主——完婚。这位国王便是那位斜眼的哈里·德·德比（Harry of Derby，亦称兰开斯特的亨利与博林布罗克），他窃取了表兄的王冠，我在前一则故事中已向你们讲述。亨利爵士先将戒指套在里齐的手指上，随后安托万·里齐朗声说道：
+次晨，受正式授权，安托万·里齐与伍斯特伯爵（Earl of Worcester）同乘船前往英格兰；在随后的圣理查日（Saint Richard's day），他作为珍娜的代理人，在埃尔特姆（Eltham）亲自与臃肿的亨利国王（King Henry）——该名号的第四位君主——完婚。这位国王便是那位斜眼的哈里·德·德比（Harry of Derby，亦称兰开斯特的亨利与博林布罗克），他窃取了表兄的王冠，我在前一则故事中已向你们讲述。亨利陛下先将戒指套在里齐的手指上，随后安托万·里齐朗声说道：
 
-"我，安托万·里齐——以我尊敬的女主人珍娜夫人（Dame Jehane）之名，她是已故纳瓦尔王查理（Messire Charles）之女，布列塔尼公爵夫人与鲁日蒙伯爵夫人——娶你，兰开斯特的亨利爵士（Sire Henry of Lancaster），英格兰国王、法兰西名义上的国王、爱尔兰领主，为我的丈夫；为此，我，安托万·里齐，以我上述女主人的精神"——说话者在此停顿，端详着面前那具庞大的男性躯壳，然后极悲伤地微笑——"完全以我上述女主人的精神，向你宣誓忠诚。"
+"我，安托万·里齐——以我尊敬的女主人珍娜夫人（Dame Jehane）之名，她是已故纳瓦拉国王查理（Messire Charles）之女，布列塔尼公爵夫人与鲁日蒙伯爵夫人——娶你，兰开斯特的亨利陛下（Sire Henry of Lancaster），英格兰国王、法兰西名义上的国王、爱尔兰领主，为我的丈夫；为此，我，安托万·里齐，以我上述女主人的精神"——说话者在此停顿，端详着面前那具庞大的男性躯壳，然后极悲伤地微笑——"完全以我上述女主人的精神，向你宣誓忠诚。"
 
 随后国王赐予他一些镶有昂贵毛皮的猩红华服，以及四条缀满金银、带有贵重搭扣的丝质腰带，腰带的主人尽可引以为豪。里齐返回里昂内。"天哪！"他的叔父说；"你竟独自回来了！"
 
@@ -5922,7 +6027,7 @@ Now was Antoine Riczi a powerful baron, but he got no comfort of his lordship, b
 
 于是此二人在蒙布里松同住了很长时间，在那地方的郊野打猎放鹰，偶尔写写十四行诗，七日中约有五日朗读旧日传奇。里齐的诗作于主历一四一〇年出版，博得一片喝彩；此后，年轻的夏罗莱伯爵（Comte de Charolais）——未来整个勃艮第的继承人、热忱的诗歌赞助人——常来蒙布里松，在那里对安托万·里齐产生了唯有极年轻之人才可能有的倾慕之情。
 
-主历一四一二年，子爵当时已卧病在床，未患任何疾病而亡，除了年岁的自然衰朽。"我恳求你，我的侄儿，"他最终说道，"永远以你在埃尔特姆所行的英勇之举作为试金石。绅士按其女主人的命令侍奉她是必要的，但你所完成的是任何女人加诸其恋人与宫廷侍仆（domnei）的最荒谬、最残酷的任务。我嘲笑你，我也羡慕你。"他于圣马丁节（Martinmas）前后辞世。
+主历一四一二年，子爵当时已卧病在床，未患任何疾病而亡，除了年岁的自然衰朽。"我恳求你，我的侄儿，"他最终说道，"永远以你在埃尔特姆所行的英勇之举作为试金石。绅士按其女主人的命令侍奉她是必要的，但你所完成的是任何女人加诸其恋人与多姆内（domnei）侍仆的最荒谬、最残酷的任务。我嘲笑你，我也羡慕你。"他于圣马丁节（Martinmas）前后辞世。
 
 如今安托万·里齐已是一位强大的男爵，但他并未因领主之位而得安慰，因为那个古老的纵火者——黑暗之王——每日为他闷烧的悲恸添柴，直至悲愤化作腾腾燃烧的怒火与厌恶。
 
@@ -5966,7 +6071,7 @@ And now the woman lifted toward him her massive golden necklace, garnished with 
 
 ===Chinese===
 
-她说："我已忘记了。我只记得你，安托万，纳瓦拉，以及那净眼的纳瓦拉人——"珍娜在阳光倾泻的明亮房间里踱了几步，仿佛一只斑斓的母豹踱步于笼中。然后她转身。"朋友，我想上帝亲自为你复了仇。我的统治尽是苦难。先是霍茨珀（Hotspur），再是拘谨的伍斯特（Worcester）来侵扰我们。其后格兰道尔（Glyndwyr）来了，以他魔鬼的角刺伤我们。随之而来的是凄凉的岁月，我被拴在一具腐烂的尸体上，上帝的麻风吞噬着它，而那可怜的、鬼鬼祟东西却仍在移动，承受着曼努埃尔（Manuel）毒血的惩罚。全是苦难，安托万！而今我活在利剑之下。"
+她说："我已忘记了。我只记得你，安托万，纳瓦拉，以及那净眼的纳瓦拉人——"珍娜在阳光倾泻的明亮房间里踱了几步，仿佛一只斑斓的母豹踱步于笼中。然后她转身。"朋友，我想上帝亲自为你复了仇。我的统治尽是苦难。先是霍茨珀（Hotspur），再是拘谨的伍斯特（Worcester）来侵扰我们。其后格兰道尔（Glyndwyr）来了，以他魔鬼的角刺伤我们。随之而来的是凄凉的岁月，我被拴在一具腐烂的尸体上，上帝的麻风吞噬着它，而那可怜的、鬼鬼祟祟的东西却仍在移动，承受着曼努埃尔（Manuel）毒血的惩罚。全是苦难，安托万！而今我活在利剑之下。"
 
 "你不配更多，"他说，"你不配更多，啊珍娜！你唯一的头衔是'忠贞的恋人'！"他唾弃道。
 
@@ -5994,7 +6099,7 @@ They took her from him: and that afternoon, after long meditation, the Vicomte d
 
 ===Chinese===
 
-但此时许多武装士兵涌入房间。珍娜王后精神抖擞地转身面对他们，你可以看出她流着皇家血液，因为此时多位帝王的骄傲在她身上燃烧、充盈，如同灯火照亮灯笼。"你们终于来抓我了，先生们？"
+但此时许多武装士兵涌入房间。珍娜王后精神抖擞地转身面对他们，你可以看出她流着皇家血液，因为此时多位帝王的骄傲在她身上燃烧、充盈，如同灯火照亮灯笼。"你们终于来抓我了，诸位大人？"
 
 "兹因，"这些士兵的首领宣读一卷羊皮纸——"兹因国王的继母珍娜王后被某些人指控施行巫术，以恶魔般诡秘的手段暗中谋害国王，该珍娜夫人由国王下令（所有侍从均被撤离）交由约翰·佩勒姆爵士（Sir John Pelham）看管，由国王意愿，将其囚禁于佩文西城堡（Pevensey Castle），置于约翰爵士控制之下：该珍娜夫人之土地及其他财产现予以没收，归国王所有，愿上帝保佑国王！"
 
@@ -6066,13 +6171,13 @@ The woman nodded here. “You have set my thankless service above your life, abo
 
 这番话如同鞭笞。她精明的灰色眼眸中骤然燃起疑虑。"蒙茅斯的哈里（Harry of Monmouth）既不怕人也不畏神。单凭任何临终忏悔都不足以吓住他归还我的自由。"一阵沉默。"你，一个法兰西人，作为摧毁法兰西的亨利国王的使者前来！难道他军队中的英格兰贵族没有一个活着了吗？"
 
-蒙布里松子爵说："无论如何，没有人比你更适于修补你这囚禁的不光彩之事了，一个清白之人不会愿涉足其中。"
+蒙布里松子爵说："无论如何，没有人比我更适于修补你这囚禁的不光彩之事了，一个清白之人不会愿涉足其中。"
 
 她打量着他说，全然不相干地："这世界不知怎的玷污了你。你终于做了些事，而不只是思量我待你有多恶劣。我赞美上帝，安托万，因为它让你离我更近。"
 
 他将一切和盘托出。亨利国王在哈弗灵（Havering）与他完全坦诚相待。国王需要资金用于对法兰西的战争，在未能夺取珍娜的巨额财富后，已耗尽一切资源。"而法兰西我势在必得，"国王说。"如今世人知你受夏罗莱伯爵（Comte de Charolais）青睐；为我促成与勃艮第的联盟，以对抗我那蠢笨的法兰西弟弟，珍娜夫人将恢复自由。这便是我的价码。"
 
-"而这价码我付出了，"子爵严厉地说，"因为'不勇即不智'（Unhardy is unseely），撒旦低语，而我知道菲利普公爵（Duke Philippe）信任我。是的，我将整个勃艮第集结在你继子的旗帜下，我在他那可憎的旗帜下征战三年，直至我们在特鲁瓦（Troyes）困杀最后一位忠诚的法兰西人。而今在法兰西我的土地被没收，没有一个正直的法兰西人不唾弃我的名字。我以一切恶名最后一次来到你面前，珍娜！我以一个已死之人的身份来到你面前，珍娜，因为法兰西人渴求杀我，英格兰也不再需要蒙布里蒙——她迟钝而肮脏的工具！"
+"而这价码我付出了，"子爵严厉地说，"因为'不勇即不智'（Unhardy is unseely），撒旦低语，而我知道菲利普公爵（Duke Philippe）信任我。是的，我将整个勃艮第集结在你继子的旗帜下，我在他那可憎的旗帜下征战三年，直至我们在特鲁瓦（Troyes）困杀最后一位忠诚的法兰西人。而今在法兰西我的土地被没收，没有一个正直的法兰西人不唾弃我的名字。我以一切恶名最后一次来到你面前，珍娜！我以一个已死之人的身份来到你面前，珍娜，因为法兰西人渴求杀我，英格兰也不再需要蒙布里松——她迟钝而肮脏的工具！"
 
 女子此时点头。"你将我不知感恩的效劳置于你的生命、你的荣誉之上。我觉得这诗人既光荣又极为卑劣。"
 
@@ -6148,9 +6253,11 @@ Speak thou that wast the Magdalene,
 
 '你们可曾犯罪？'她问——
 
-'难道我会看重一个不敢前来的人吗？因他不洁，
+'难道我会把他看作值一粒豆子，
 
-我岂会将他当豆子一般轻视？——
+那因自惭不洁而不敢前来求取
+
+我涤罪仁慈之人？——
 
 你说，你曾是抹大拉的马利亚（Magdalene），
 
@@ -6206,7 +6313,7 @@ The tenth novel.—Katharine of Valois is loved by a huntsman, and loves him gre
 
 高贵橄榄，尽除吾之苦痛。"
 
-第十则小说。——瓦卢瓦的凯瑟琳（Katharine of Valois）被一名猎人所爱，她也深爱着他；随后却惊骇地发现，此人竟是个冒名顶替者；出于充分的理由，她同意嫁给另一个全然不同的人，而内心并非全然不情愿。
+第十篇传奇。——瓦卢瓦的凯瑟琳（Katharine of Valois）被一名猎人所爱，她也深爱着他；随后却惊骇地发现，此人竟是个冒名顶替者；出于充分的理由，她同意嫁给另一个全然不同的人，而内心并非全然不情愿。
 
 ===Original===
 
@@ -6220,7 +6327,7 @@ He was in rusty brown and not unshabby; but her regard swept over this to his fa
 
 ===Chinese===
 
-公元一四一七年，圣马丁节前后（尼古拉斯如此开篇），伊莎博王后（Queen Isabeau）携女儿凯瑟琳夫人（Lady Katharine）逃往沙特尔（Chartres）。在那里，王后与勃艮第公爵（Duke of Burgundy）会面，两人密谋得逞，不久便重返巴黎，在公共场所屠杀了约三千名阿马尼亚克派（Armagnacs）分子。然而，此事涉及历史；我们关切的根源在于，当王后与公爵骑马前去处理这场屠杀事务时，凯瑟琳夫人被留在了圣科拉大修道院（Convent of Saint Scholastica），该修道院当时位于沙特尔城郊，厄尔河（Eure）拐弯处，就在城南。她在这秩序井然之地住了整整一年。
+公元一四一七年，圣马丁节前后（尼古拉如此开篇），伊莎博王后（Queen Isabeau）携女儿凯瑟琳夫人（Lady Katharine）逃往沙特尔（Chartres）。在那里，王后与勃艮第公爵（Duke of Burgundy）会面，两人密谋得逞，不久便重返巴黎，在公共场所屠杀了约三千名阿马尼亚克派（Armagnacs）分子。然而，此事涉及历史；我们关切的根源在于，当王后与公爵骑马前去处理这场屠杀事务时，凯瑟琳夫人被留在了圣斯科拉斯蒂卡修道院（Convent of Saint Scholastica），该修道院当时位于沙特尔城郊，厄尔河（Eure）拐弯处，就在城南。她在这秩序井然之地住了整整一年。
 
 人们在施洗者圣约翰（Saint John the Baptist）斩首纪念日，即那个开启故事的明媚八月清晨，发现了她。人们称她为"美凯瑟琳"（Katharine the Fair），这称呼颇有道理。她身量极高，纤细如苇。双眸大而乌黑，闪烁着异样的光泽，犹如未干墨水的反光——有时那光泽竟令人不安。她浓密的秀发也是乌黑的，今日与束发的金网相映，更显幽暗。她的嘴唇猩红，曲线分明，肤色以光洁著称；唯有苛求者才会指出，她继承了瓦卢瓦家族的鼻子，细长而微微垂向唇边。
 
@@ -6258,11 +6365,11 @@ This trenched upon insolence—the look of his eyes, indeed, carried it well pas
 
 她觉得这话透着冷酷的性情，但也显露出对自由艺术的良好品味。她大声说道：
 
-"您不是法国人，先生。我不明白您怎会见过我的肖像。"
+"您不是法国人，阁下。我不明白您怎会见过我的肖像。"
 
-那人一时把玩着狐尾，伫立不动。"我是个琴师（harper），我的公主。我造访过许多国王的宫廷，唯独未到过法国。我发觉自己错得离谱。"
+那人一时把玩着狐尾，伫立不动。"我是个竖琴师（harper），我的公主。我造访过许多国王的宫廷，唯独未到过法国。我发觉自己错得离谱。"
 
-这话已近乎无礼——他眼神的模样，确实已远逾礼貌的边界——但她觉得这番话有趣。她立即触及了那些关于堂曼努埃尔（Dom Manuel）所谓后裔的骇人传闻的核心。
+这话已近乎无礼——他眼神的模样，确实已远逾礼貌的边界——但她觉得这番话有趣。她立即触及了那些关于多姆·曼努埃尔（Dom Manuel）所谓后裔的骇人传闻的核心。
 
 ===Original===
 
@@ -6300,13 +6407,13 @@ He was, it appeared, Alain Maquedonnieux, a harper by vocation, and by birth a n
 
 凯瑟琳惬意地靠回苹果树的枝杈。"给我讲讲他。"
 
-他从容地在草地上坐下，开始向她讲述他对亨利（Henry）的了解和看法，此人是英格兰第五位以此名为王的君主，也是我先前详述过的那位斜眼哈利（squinting Harry of Derby）之子。
+他从容地在草地上坐下，开始向她讲述他对亨利（Henry）的了解和看法，此人是英格兰第五位以此名为王的君主，也是我先前详述过的那位斜眼哈里（squinting Harry of Derby）之子。
 
-凯瑟琳以热切的提问穿插着琴师的讲述，这些提问并非完全切题。大体上，这位琴师认为如今在法兰西征战的国王是一位公正的君主；他还听说，当王冠摘下时，亨利陛下（Sire Henry）相当快活，甚至有些顽皮。琴师列举了轶事。他认为国王显然会攻下鲁昂（Rouen），那个贪得无厌的人正在围困此城。国王是否在洽谈娶阿拉贡（Aragon）的公主？是的，确凿无疑。
+凯瑟琳以热切的提问穿插着竖琴师的讲述，这些提问并非完全切题。大体上，这位竖琴师认为如今在法兰西征战的国王是一位公正的君主；他还听说，当王冠摘下时，亨利陛下（Sire Henry）相当快活，甚至有些顽皮。竖琴师列举了轶事。他认为国王显然会攻下鲁昂（Rouen），那个贪得无厌的人正在围困此城。国王是否在洽谈娶阿拉贡（Aragon）的公主？是的，确凿无疑。
 
 凯瑟琳叹息着，为这不幸的女子感到怜悯。"现在给我讲讲您自己。"
 
-原来，他名叫阿兰·麦克多尼厄（Alain Maquedonnieux），职业是琴师，生于是爱尔兰（Ireland）。除了知道那是个毗邻契丹（Cataia）的蛮荒王国，凯瑟琳对爱尔兰一无所知。琴师向她保证她所知有误，因为英格兰国王声称爱尔兰是其属地，尽管爱尔兰人自己对这些主张的正当性看法不一；总之，他认为爱尔兰属于圣帕特里克（Saint Patrick），而这位圣人从未任命过代牧。
+原来，他名叫阿兰·麦克多尼厄（Alain Maquedonnieux），职业是竖琴师，生于爱尔兰（Ireland）。除了知道那是个毗邻契丹（Cataia）的蛮荒王国，凯瑟琳对爱尔兰一无所知。竖琴师向她保证她所知有误，因为英格兰国王声称爱尔兰是其属地，尽管爱尔兰人自己对这些主张的正当性看法不一；总之，他认为爱尔兰属于圣帕特里克（Saint Patrick），而这位圣人从未任命过代牧。
 
 ===Original===
 
@@ -6330,19 +6437,19 @@ and burst into a sudden passion of tears. There were born every day, she reflect
 
 "毫无疑问，这是天主的旨意，"阿兰说，"因为我读过罗杰·德·温多弗大师（Master Roger de Wendover）的《编年史》（Chronicles），说在那可畏的末日审判之日，全体爱尔兰人将在崇高的圣帕特里克面前集结，他作为他们的世俗领主和精神之父，将引导他们觐见天主；又说，凭借圣帕特里克的请求，全体爱尔兰人将在基督再临之前整整七年死去，以便给这位蒙福的圣人足够的时间来集结他的队伍——那可是相当可观的一群。"凯瑟琳承认这种安排颇为便利，也承认自己疏于教育。阿兰久久地凝视着她，仿佛在沉思，不久说道："毫无疑问，阿尔戈斯的海伦娜夫人（Lady Heleine of Argos）也曾这般明眸善睐，在书中寻得的乐趣不如在男人的脸上。"这话让凯瑟琳双颊泛起更生动的红晕，但并未使她恼怒；若她选择阅读这张脸，其中的意味再明显不过。
 
-我向你们转述他们谈话的要旨，那实在微不足道。但那是一个人们一头扎进爱情的看管、而非如现代方式那般试探着步步前进的日子，仿佛爱情不过是冷水。所以他们谈了很久，彼此逗趣欢笑，其间不乏意味深长而危险的停顿。琴师蹲踞地上，公主倚墙而立；但在所有人看来，他们仿佛一同坐在天堂最高的塔楼上，整整两个小时后，凯瑟琳才暗示该走了。
+我向你们转述他们谈话的要旨，那实在微不足道。但那是一个人们一头扎进爱情的看管、而非如现代方式那般试探着步步前进的日子，仿佛爱情不过是冷水。所以他们谈了很久，彼此逗趣欢笑，其间不乏意味深长而危险的停顿。竖琴师蹲踞地上，公主倚墙而立；但在所有人看来，他们仿佛一同坐在天堂最高的塔楼上，整整两个小时后，凯瑟琳才暗示该走了。
 
 阿兰站起身，走近墙边。"明日我将骑马前往米兰（Milan），投效菲利波公爵（Duke Filippo）。过去三天我一直在那边的沙特尔诺夫（Châteauneuf）歇脚，这只狐狸一直在祸害我东家的鸡群。今日我出门猎杀它，它却领着我这凶手，去见了世间最美丽的佳人。您不觉得，这狐狸以德报怨，真是一位虔诚的基督徒吗，我的公主？"
 
-凯瑟琳说："我为它的殒灭感到惋惜。再会，阿兰爵士（Messire Alain）！既然机缘将您引至此处——"
+凯瑟琳说："我为它的殒灭感到惋惜。再会，阿兰阁下（Messire Alain）！既然机缘将您引至此处——"
 
 "是命运将我引至此处，"阿兰断言，眼中透着征服一切的渴望。"命运待我不薄；我将向她祈祷，愿她一如既往。"但当凯瑟琳追问这祈祷是什么时，阿兰摇了摇他黄褐色的头。"您很快就会知道的，殿下，但不是现在。我回沙特尔诺夫处理些必要的事务；明日鸡鸣时分启程去米兰，投效维斯孔蒂家族（Visconti）。再会！"他策马扬鞭，在八月的金色阳光中离去，猎犬在周围嬉戏。狐尾系在他的帽上。特里斯坦·德·利奥尼斯（Tristran de Léonois）或许也曾如此骑行在沉没的康沃尔（Cornwall）——凯瑟琳目送他远去，如此想着，如此庄严而从容。她回到自己的房间，哼着一首关于春天那恋爱而欢乐时光的无意义小曲，那时万物欢腾、人人幸福——
 
-"El tems amoreus plein de joie,
+"El tems amoreus plein de joie,（恋爱而欢乐的时光，）
 
-El tems où tote riens s'esgaie——"
+El tems où tote riens s'esgaie——"（万物皆欢腾的时光——）
 
-却突然爆发出一阵痛哭。她想到，每天都有那么多女子降生，她们不是公主，因此不得不嫁给令人憎恶的国王。
+却突然爆发出一阵痛哭。她想到，每天都有那么多女子降生，她们不是公主，因而也不必被迫嫁给令人憎恶的国王。
 
 ===Original===
 
@@ -6416,9 +6523,9 @@ Grudge us not life!"
 
 莫对我们祈祷者过于严酷，
 
-莫让我们这短暂的青春年华
+愿你准许我们这短暂的青春年华
 
-在假日应有的欢笑中虚度，
+在假日应有的欢笑中度过，
 
 黄昏将我们从那里召回，
 
@@ -6462,7 +6569,7 @@ Grudge us not life!"
 
 夫人，请记起我们在阳光下嬉戏
 
-不过一个时辰，此后蛆虫为妻，
+不过一小时，此后蛆虫为妻，
 
 坟墓为居所——而今日
 
@@ -6482,11 +6589,11 @@ So for a long time they stood looking at each other. She found adoration in his 
 
 坦率在此事上最是上策。凯瑟琳爬上苹果树的枝杈。露珠噼啪地打在她身上，但公主此刻无心计较不适。
 
-"您来了！"这位琴师说道，容光焕发；继而又说，"您来了！"
+"您来了！"这位竖琴师说道，容光焕发；继而又说，"您来了！"
 
 她轻声道："是的。"
 
-于是他们久久伫立，彼此凝望。他在她眼中看到了倾慕，不禁退缩；而在男人心中，过往的每一件卑劣往事都排着队，嘲笑着他的不堪；但在那原始的花园里，初遇的男女不知比这更甜蜜的恐惧。
+于是他们久久伫立，彼此凝望。她在他眼中看到了倾慕，不禁退缩；而在男人心中，过往的每一件卑劣往事都排着队，嘲笑着他的不堪；但在那原始的花园里，初遇的男女不知比这更甜蜜的恐惧。
 
 ===Original===
 
@@ -6500,9 +6607,9 @@ It was by the minstrel that a familiar earth and the grating speech of earth wer
 
 ===Chinese===
 
-是琴师先将这片熟悉的大地和那刺耳的人间言语重新唤回。"此事真是突如其来，"阿兰评论道，此时他将鲁特琴甩到身后。他端坐于高大的马背之上，虽然轻易就能触到她，却无意如此。"流星的降临也比这更有铺垫。但爱是专横的君主；它欲得我心，便攫住了它，因此我愿为你直赴地狱，而若在地狱找到你，便视地狱为乐土。我已向命运祈祷，求她赐我爱情。现在我向天主，我们的天父和主宰，恳求速死，若我不能赢得你。因为，天主若准许，我必再回到你身边，哪怕为此得将这世界劈成两半，如同劈一只腐烂的橙子。"
+是游吟诗人先将这片熟悉的大地和那刺耳的人间言语重新唤回。"此事真是突如其来，"阿兰评论道，此时他将鲁特琴甩到身后。他端坐于高大的马背之上，虽然轻易就能触到她，却无意如此。"流星的降临也比这更有铺垫。但爱是专横的君主；它欲得我心，便攫住了它，因此我愿为你直赴地狱，而若在地狱找到你，便视地狱为乐土。我已向命运祈祷，求她赐我爱情。现在我向天主，我们的天父和主宰，恳求速死，若我不能赢得你。因为，天主若准许，我必再回到你身边，哪怕为此得将这世界劈成两半，如同劈一只腐烂的橙子。"
 
-"疯了！哦，勇敢而甜美的疯狂！"凯瑟琳说。"您是个琴师，我是国王的女儿。"
+"疯了！哦，勇敢而甜美的疯狂！"凯瑟琳说。"您是个游吟诗人，我是国王的女儿。"
 
 "这是疯狂吗？那么，我以为理智之人才该被怜悯。而且我确实在其中窥见某种设计。我跨过半个世界来到你身边，由一只狐狸引领。嘿，天主的面容！"阿兰咒道，"参孙（Samson）那老筋肉队长在异教徒的谷物中放出的狐狸，引起的纷争也不及这只狐狸挑起的这番。那不过是毁了些谷物和橄榄，一两蒲式耳的灾祸；如今摇摇欲坠的王国在毁灭的边缘倾覆。若您命我再来，战事不久便会重燃。"
 
@@ -6572,7 +6679,7 @@ These six entered the tent pitched for the conference—the hanging of blue velv
 
 ===Chinese===
 
-五月，他来到她身边。双方达成停战协议，法国人和英格兰人在默兰（Meulan）附近的大平原上友好会晤。一片方形场地被标出，三面围板，第四面是塞纳河（Seine）。摄政王后、勃艮第的让（Jehan of Burgundy）和凯瑟琳从法国一侧进入这片围场。与此同时，英格兰国王现身，由他的兄弟们——克拉伦斯公爵（Duke of Clarence）和格洛斯特公爵（Duke of Gloucester）陪同，身后跟着沃里克伯爵（Earl of Warwick）。凯瑟琳抬起目光，带着我不知什么样的依稀希望；但那正是他，如今如年轻的宙斯（Zeus），凯旋而意犹未尽。他的头盔上，本该插羽翎的地方，插着一支点缀珠宝的狐尾。
+五月，他来到她身边。双方达成停战协议，法国人和英格兰人在默兰（Meulan）附近的大平原上友好会晤。一片方形场地被标出，三面围板，第四面是塞纳河（Seine）。摄政王后、勃艮第的让（Jehan of Burgundy）和凯瑟琳从法国一侧进入这片围场。与此同时，英格兰国王现身，由他的兄弟们——克拉伦斯公爵（Duke of Clarence）和格洛斯特公爵（Duke of Gloucester）陪同，身后跟着沃里克伯爵（Earl of Warwick）。凯瑟琳抬起目光，带着我不知什么样的依稀希望；但那正是他，如今如年轻的宙斯（Zeus），得胜而不动声色。他的头盔上，本该插羽翎的地方，插着一支点缀珠宝的狐尾。
 
 这六人进入为会议搭起的帐篷——那绣着金百合花（fleurs-de-lys）的蓝丝绒帷幔在少女眼前模糊了——沃里克伯爵在那里展开了长篇大论。他的法语平平，辞藻冗长，要求苛刻；简言之，英格兰国王想要凯瑟琳和大半个法国，外加法国国王死后整个王国的继承权。而亨利陛下（Sire Henry）则静坐一旁，目光炯炯。
 
@@ -6596,7 +6703,7 @@ Neither spoke after this, and presently the Earl of Warwick having come to his p
 
 他红润的脸如今变得苍白。"我爱你，凯瑟琳。"
 
-"是的，"她答道，"因为我是您的借口。我完全相信，先生，您爱的是您盗窃和谋杀的借口。"
+"是的，"她答道，"因为我是您的借口。我完全相信，阁下，您爱的是您盗窃和谋杀的借口。"
 
 此后双方皆不言语，不久沃里克伯爵讲完结语，此事被推迟到次日再议。众人散去。不久，凯瑟琳告知母亲，天主若准许，她将永不再见英格兰国王的容颜，除非在棺中。伊莎博视她为疯子。少女以恶魔般的狂怒横扫一切反对，哭泣、尖叫、扯头发，最终陷入某种癫痫般的发作；在暴怒与惊恐之间，她成了一头可怖而狂乱的野兽。我不愿详述，因为这不是最美丽的少女展现优势的状态。但对于瓦卢瓦家族而言，疯狂总是潜伏在下一个转角，他们心知肚明；为了挽救少女的神智，王后被迫中止了所有关于这门婚事的讨论。于是，次日勃艮第公爵独自前往会晤。让以"若"字开头，而亨利在这些脆弱的障碍上，早已被凯瑟琳的蔑视激怒，不久便勃然大怒。
 
@@ -6698,7 +6805,7 @@ There is none more perfect than she!"
 
 ===Chinese===
 
-这是圣体瞻礼节（Ascension day）后那个星期日晚间的情势，凯瑟琳正与父亲在市政厅（Hôtel de Ville）他的房间里打牌。国王正为一步棋犹豫不决，突然有人在下方的庭院里唱起歌来。
+这是耶稣升天节（Ascension day）后那个星期日晚间的情势，凯瑟琳正与父亲在市政厅（Hôtel de Ville）他的房间里打牌。国王正为下一张牌犹豫不决，突然有人在下方的庭院里唱起歌来。
 
 歌声唱道：
 
@@ -6788,9 +6895,9 @@ Katharine had moved a little toward the door. Her face was white. "Now welcome, 
 
 凯瑟琳在手中转动着它，凝视着散落纸牌的桌子。"那么您受雇于他，马利斯？我很遗憾。但您知道您的主人在此地是主宰。我算什么，竟敢禁止他入内？"少女默默走开，满面羞惭，公主则静静地坐着，用狐尾轻叩桌面。
 
-"他们不是要我再签一份条约吧？"她父亲怯生生地问道。"在我看来，他们总在签约，我看不出有什么好处。要不是马利斯打扰我们，我本可以赢下那盘棋的，凯瑟琳。您知道我本可以赢的。"
+"他们不是要我再签一份条约吧？"她父亲怯生生地问道。"在我看来，他们总在签约，我看不出有什么好处。要不是马利斯打扰我们，我本可以赢下那局牌的，凯瑟琳。您知道我本可以赢的。"
 
-"是的，父亲，您本可以赢。哦，他不能见您！"凯瑟琳喊道，心中涌起一股强烈的爱意，那爱如母亲护佑怯懦的幼子般猛烈。"父亲，您不想回房间去吗？我有本新书给您，父亲——全是图画，亲爱的。来——"她正哄着他，亨利陛下（Sire Henry）出现在门口。
+"是的，父亲，您本可以赢。哦，他不能见您！"凯瑟琳喊道，心中涌起一股强烈的爱意，那爱如母亲护佑心智迟缓的幼子般猛烈。"父亲，您不想回房间去吗？我有本新书给您，父亲——全是图画，亲爱的。来——"她正哄着他，亨利陛下（Sire Henry）出现在门口。
 
 "但我不想看图画，"查理任性地说，"我想打牌。你是个忘恩负义的女儿，凯瑟琳。你从来不愿逗我开心。"他呜咽着坐下，开始揪扯流涎的嘴唇。
 
@@ -6851,7 +6958,7 @@ Katharine looked down into his countenance, for to his speech he had fitted acti
 
 ===Chinese===
 
-"沼泽之花！"他说，声音里透着温柔的韵律——"沼泽之花！此刻来到你身边的不是英格兰国王，而是琴师阿兰。亨利·金雀花（Henry Plantagenet）被天主引领至此，惩罚这王国的罪孽，并如真正的国王般统治此地。亨利·金雀花将把瓦卢瓦家族从他们玷污的王座上驱逐出去，正如大流士（Darius）驱逐伯沙撒（Belshazzar），因为这是天主的意愿和旨意。但来到你身边的是琴师阿兰，不是作为征服者，而是作为恳求者——阿兰这两年来全心全意爱着你，此刻跪在你面前恳求恩典。"
+"沼泽之花！"他说，声音里透着温柔的韵律——"沼泽之花！此刻来到你身边的不是英格兰国王，而是竖琴师阿兰。亨利·金雀花（Henry Plantagenet）被天主引领至此，惩罚这王国的罪孽，并如真正的国王般统治此地。亨利·金雀花将把瓦卢瓦家族从他们玷污的王座上驱逐出去，正如大流士（Darius）驱逐伯沙撒（Belshazzar），因为这是天主的意愿和旨意。但来到你身边的是竖琴师阿兰，不是作为征服者，而是作为恳求者——阿兰这两年来全心全意爱着你，此刻跪在你面前恳求恩典。"
 
 凯瑟琳俯视着他的面容，因为他的言语伴随着动作。她骤然初次领悟，他相信法国是蒙天主恩典和天国特殊干预而属于他的。他视自己为天主的代理人，而非叛逆者。这个魁梧、英俊、斜眼的男孩，相当愚蠢；当她领悟这一点时，她的手半是慈母般地搭上了他的肩。
 
@@ -6873,7 +6980,7 @@ She could not at the first effort find words with which to answer him, but prese
 
 ===Chinese===
 
-"变化如此之大！"他说，沉默片刻，仍跪着。然后他开口道："你迫使我指出，我无需任何借口来占据法国。法国在我面前俯首帖耳。蒙天主特殊恩典，我在此美丽的王国为王，以征服权属于我，与瓦卢瓦家族结盟既不能成就也不能损害我。"她无法否认这一点，尽管事实令人不快。"但我爱你，因此我以男人追求女人的方式向你求婚。你不明白我们之间不存在任何利害关系吗？凯瑟琳，在沙特尔果园里，我们所知的一男一女相遇了；如今在特鲁瓦，他们再次相遇——不是作为公主与国王，而是作为男人与女人，追求者与被追求者。我曾触及你的心，我想。如今全世界我只渴求一事——为这可怜的国王赢得你本要挥霍在琴师身上的那份爱。"他的手握住了她的手。
+"变化如此之大！"他说，沉默片刻，仍跪着。然后他开口道："你迫使我指出，我无需任何借口来占据法国。法国在我面前俯首帖耳。蒙天主特殊恩典，我在此美丽的王国为王，以征服权属于我，与瓦卢瓦家族结盟既不能成就也不能损害我。"她无法否认这一点，尽管事实令人不快。"但我爱你，因此我以男人追求女人的方式向你求婚。你不明白我们之间不存在任何利害关系吗？凯瑟琳，在沙特尔果园里，我们所知的一男一女相遇了；如今在特鲁瓦，他们再次相遇——不是作为公主与国王，而是作为男人与女人，追求者与被追求者。我曾触及你的心，我想。如今全世界我只渴求一事——为这可怜的国王赢得你本要挥霍在竖琴师身上的那份爱。"他的手握住了她的手。
 
 在他触碰的瞬间，少女的镇定消失了。"我的大人，您求爱得太怯懦了，您身后跟着那么多大声疾呼的拥护者。我是法兰西国王的女儿，仅次于灵魂的救赎，我最看重法兰西的福祉。那么，我能不爱英格兰国王吗？他选择以我同胞的鲜血作为求爱的得体伪装？还能怎样呢，既然您蹂躏了我的故土，既然您玷污了我所承之名，既然远方旷野上，我那死去而尚未掩埋的法兰西人身上的每一道伤口，都朝我尖叫着您的恶名？"
 
@@ -6945,7 +7052,7 @@ Next day the English entered Troyes and in the cathedral church these two were b
 
 如果她在接下来的沉默中能从他眼中找到任何责备，她本可以承受；但那里只有爱。即便如此，他仍微笑着，仿佛知晓此事的结局。
 
-一名武装士兵走进房间。"热尔曼（Germain）——"凯瑟琳说，继而又说，"热尔曼——"她做了个吞咽的动作，沉默了。当她再次开口时，语调清晰而干脆。"热尔曼，拿一把琴来。阿兰爵士（Messire Alain）要在此为我弹奏。"
+一名武装士兵走进房间。"热尔曼（Germain）——"凯瑟琳说，继而又说，"热尔曼——"她做了个吞咽的动作，沉默了。当她再次开口时，语调清晰而干脆。"热尔曼，拿一把竖琴来。阿兰阁下（Messire Alain）要在此为我弹奏。"
 
 士兵离开后，她说："我可怜地软弱。您何必也将我的灵魂拖入尘土？天主听到了我的祈求，而您迫使我否认他的恩宠，正如彼得（Peter）否认基督。我的爱人，请待我仁慈，因为我来到你身边时，已无荣誉可言。"她倒在国王脚下，抱住他的双膝。"我的主人，请待我仁慈，因为只剩下您的爱了。"
 
@@ -6981,13 +7088,13 @@ But, if by any miracle that glorious, strong fortress of the weak consider it ad
 
 勇敢地出发吧，我的小书，去到那位最显赫的夫人面前——正是她命我编纂了你。在她的审判前俯首。若她的判决是火刑，我劝你不必为那不可避免之事悲伤。
 
-然而，倘若奇迹发生，那弱者之光荣而坚固的堡垒认为将你留存不焚更为妥当，那就去吧，我的小书，去到每一个愿意购买你的人身边，在这些极度轻信的人中间度过你短短的时辰；然后在注定的时节消亡并被遗忘。如此你便可与那些更伟大的作品共享命运，与希腊剧作家米南德（Menander）那些著名的喜剧、与萨福（Sappho）所有凄婉的歌谣合为一体。*Et quid Pandoniae*——小书啊，我命你以此敷贴你那更应得的遗忘——*quid Pandoniae restat nisi nomen Athenae*（潘多尼亚还剩下什么，除了雅典之名）？
+然而，倘若奇迹发生，那弱者之光荣而坚固的堡垒认为将你留存不焚更为妥当，那就去吧，我的小书，去到每一个愿意购买你的人身边，在这些极度轻信的人中间度过你短短的时光；然后在注定的时节消亡并被遗忘。如此你便可与那些更伟大的作品共享命运，与希腊剧作家米南德（Menander）那些著名的喜剧、与萨福（Sappho）所有凄婉的歌谣合为一体。*Et quid Pandoniae*——小书啊，我命你以此敷贴你那更应得的遗忘——*quid Pandoniae restat nisi nomen Athenae*（潘多尼亚还剩下什么，除了雅典之名）？
 
 ===Original===
 Yet even in your brief existence you may chance to meet with those who will affirm that the stories you narrate are not true and protest assertions which are only fables. To these you will reply that I, your maker, was in my youth the quite unworthy servant of the most high and noble lady, Dame Jehane, and in this period, at and about her house of Havering-Bower, conversed in my own person with Dame Katharine, then happily remarried to a private gentleman of Wales; and so obtained the matter of the ninth story and of the tenth authentically. You will say also that Messire de Montbrison afforded me the main matter of the sixth and seventh stories, and many of the songs which this book contains; and that, moreover, I once journeyed to Caer Idion and talked for some two hours with Richard Holland (whom I found a very old and garrulous and cheery person), and got of him the matter of the eighth tale in this dizain, together with much information as concerns the sixth and the seventh. And you will add that the matter of the fourth and fifth tales was in every detail related to me by my most illustrious mistress, Madame Isabella of Portugal, who had this information from her mother, an equally veracious and immaculate lady, and one that was in youth Dame Philippa's most dear associate. For the rest you must admit, unwillingly, the first three stories in this book to be a thought less solidly confirmed; although (as you will say) even in these histories I have not ever deviated from what was at odd times narrated to me by the aforementioned persons, and have always endeavored honestly to piece together that which they told me.
 
 ===Chinese===
-然而即便在你短暂的存在中，你或许会遇见那些声称你所叙述的故事不真实、抗议那些不过是寓言之说的人。对这些人你将如此回应：我，你的制造者，在年轻时曾是最高贵的珍夫人（Dame Jehane）——一位极其尊崇而高尚的女士——的卑微仆从，在那段时期，在她的哈弗林-鲍尔（Havering-Bower）庄园内外，我曾亲自与凯瑟琳夫人（Dame Katharine）交谈——她当时已幸福地改嫁给一位威尔士的乡绅——由此如实获得了第九则与第十则故事的素材。你还将说道，蒙布里松阁下（Messire de Montbrison）向我提供了第六则与第七则故事的主要素材，以及本书所收的许多歌谣；而且，我曾前往卡尔·伊迪恩（Caer Idion），与理查·霍兰（Richard Holland）——我发现他是一位极为年迈、健谈而快活的人——交谈了约两个小时，从他那里获得了本韵集中第八则故事的素材，以及大量关于第六则与第七则故事的信息。你还将补充道，第四则与第五则故事的每一个细节均由我最显赫的女主人葡萄牙的伊莎贝拉夫人（Madame Isabella of Portugal）亲口讲述给我，她从她的母亲——一位同样诚实而纯洁的女士，年轻时是菲莉帕夫人（Dame Philippa）最亲密的伴侣——那里获得了这些信息。至于其余的，你必须不情愿地承认，本书前三则故事的依据稍欠扎实；尽管（正如你所言）即便在这些历史中，我也从未偏离前述诸人不时向我叙述的内容，始终诚实地努力将他们告诉我的东西拼合在一起。
+然而即便在你短暂的存在中，你或许会遇见那些声称你所叙述的故事不真实、抗议那些不过是寓言之说的人。对这些人你将如此回应：我，你的制造者，在年轻时曾是最高贵的珍娜夫人（Dame Jehane）——一位极其尊崇而高尚的女士——的卑微仆从，在那段时期，在她的哈弗林-鲍尔（Havering-Bower）庄园内外，我曾亲自与凯瑟琳夫人（Dame Katharine）交谈——她当时已幸福地改嫁给一位威尔士的乡绅——由此如实获得了第九则与第十则故事的素材。你还将说道，蒙布里松阁下（Messire de Montbrison）向我提供了第六则与第七则故事的主要素材，以及本书所收的许多歌谣；而且，我曾前往凯尔·伊迪恩（Caer Idion），与理查·霍兰（Richard Holland）——我发现他是一位极为年迈、健谈而快活的人——交谈了约两个小时，从他那里获得了本韵集中第八则故事的素材，以及大量关于第六则与第七则故事的信息。你还将补充道，第四则与第五则故事的每一个细节均由我最显赫的女主人葡萄牙的伊莎贝拉夫人（Madame Isabella of Portugal）亲口讲述给我，她从她的母亲——一位同样诚实而纯洁的女士，年轻时是菲利帕夫人（Dame Philippa）最亲密的伴侣——那里获得了这些信息。至于其余的，你必须不情愿地承认，本书前三则故事的依据稍欠扎实；尽管（正如你所言）即便在这些历史中，我也从未偏离前述诸人不时向我叙述的内容，始终诚实地努力将他们告诉我的东西拼合在一起。
 
 ===Original===
 I have pieced together these tales about the women who intermarried, not very enviably, with the demon-tainted blood of Edward Longshanks, because it seems to me that these tales, when they are rightly considered, compose the initial portion of a troubling history. Whether (as some declare) the taint came from Manuel of Poictesme, or whether (as yet others say) this poison was inherited from the demon wife whom Foulques Plantagenet fetched out of hell, the blood in these men was not all human. These men might not tread equally with human beings: their wives suffered therefor, just as they that had inherited this blood suffered therefor, and all England suffered therefor. And the upshot of it I have narrated elsewhere, in the book called and entitled *The Red Cuckold*, which composes the final portion of this history, and tells of the last spilling and of the extinction of this blood.
@@ -7069,7 +7176,7 @@ And counts all else impertinence!
 
 我写的书便是我本想写成的那本，
 
-因此无法公正地评判你。
+只因那幻影而无法评判你。
 
 但请宽恕我若将你造得太拙劣，
 
@@ -7111,8 +7218,6 @@ And counts all else impertinence!
 
 视余者皆为无关紧要之事！
 
-Explicit Decas Reginarum / 《十女王集》终
-
 ## Endnotes / 尾注
 
 ===Original===
@@ -7121,7 +7226,7 @@ For this perplexing matter the curious may consult Paul Verville’s *Notice sur
 
 ===Chinese===
 
-关于此困惑之处，好奇者可查阅保罗·维尔维尔（Paul Verville）的《尼古拉斯·德·卡昂生平考》（*Notice sur la vie de Nicolas de Caen*）第93页及以下。尼古拉斯在其“尾声”中当然承认了对安托万·里齐（Antoine Riczi）的借鉴。↩︎
+关于此困惑之处，好奇者可查阅保罗·维尔维尔（Paul Verville）的《尼古拉·德·卡昂生平考》（*Notice sur la vie de Nicolas de Caen*）第93页及以下。尼古拉在其“跋”中当然承认了对安托万·里齐（Antoine Riczi）的借鉴。↩︎
 
 ===Original===
 
@@ -7137,7 +7242,7 @@ Not without indulgence in anachronism. But Nicolas, be it repeated, was no Gradg
 
 ===Chinese===
 
-不无时代错置之嫌。但须再次强调，尼古拉斯绝非葛擂梗式（Gradgrindian）的刻板之人。↩︎
+不无时代错置之嫌。但须再次强调，尼古拉绝非葛擂梗式（Gradgrindian）的刻板之人。↩︎
 
 ===Original===
 
@@ -7145,7 +7250,7 @@ Nicolas gives this ballad in full, but, for obvious reasons, his translator woul
 
 ===Chinese===
 
-尼古拉斯全文收录了这首民谣，但出于显而易见的原因，其译者宁愿另作处理。↩︎
+尼古拉全文收录了这首民谣，但出于显而易见的原因，其译者宁愿另作处理。↩︎
 
 ===Original===
 
@@ -7153,4 +7258,4 @@ Nicolas unaccountably omits to mention that during the French wars she had ruled
 
 ===Chinese===
 
-尼古拉斯莫名地省略了提及，在法兰西战争期间，她曾以摄政王身份卓越地统治英格兰——尽管此事实，如您稍后将见，乃其编年史之关键。↩︎
+尼古拉莫名地省略了提及，在法兰西战争期间，她曾以摄政身份卓越地统治英格兰——尽管此事实，如您稍后将见，乃其编年史之关键。↩︎

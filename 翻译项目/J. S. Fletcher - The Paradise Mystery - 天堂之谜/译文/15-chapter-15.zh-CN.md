@@ -54,6 +54,7 @@ Bryce silently considered this suggestion for awhile.
 “Not yet,” said Harker. “There’s things to do before that. And the first thing is—let’s get to know what the mystery of that scrap of paper is. You say you’ve found Richard Jenkins’s tomb? Very well—then the thing to do is to find out if anything is hidden there. Try it tomorrow night. Better go by yourself—after dark. If you find anything, let me know. And then—then we can decide on a next step. But between now and then, there’ll be the inquest on this man Collishaw. And, about that—a word in your ear! Say as little as ever you can!—after all, you know nothing beyond what you saw. And—we mustn’t meet and talk in public—after you’ve done that bit of exploring in Paradise tomorrow night, come round here and we’ll consider matters.”
 
 ===Chinese===
+
 布赖斯默默地琢磨了这个推测一阵子。
 
 “你刚才说，格拉斯代尔是可以追查得到下落的？”他终于开口道。
@@ -62,19 +63,20 @@ Bryce silently considered this suggestion for awhile.
 
 “那何不着手去查？”布赖斯提议。
 
-“还不行，”哈克说，“在那之前还有别的事要做。头一件就是——咱们得先弄清楚那张小纸片儿到底藏着什么秘密。你说你找到了理查德·詹金斯的那座坟？很好——那么接下来要做的，就是查清楚那儿是不是藏着什么东西。明儿夜里去试试。最好你一个人去——等天黑以后。要是发现了什么，就告诉我。到那时候——到那时候咱们再定下一步。不过从现在到那时候，还要开那个科利肖的验尸聆讯。关于这件事——我跟你说句私话！你能少说就尽量少说！——毕竟除了你亲眼所见的，你什么都不知道。还有——咱们不能在公开场合会面、交谈——明儿夜里你在「乐园」探查完了之后，就到我这儿来，咱们再合计。”
+“还不行，”哈克说，“在那之前还有别的事要做。头一件就是——咱们得先弄清楚那张小纸片儿到底藏着什么秘密。你说你找到了理查德·詹金斯的那座坟？很好——那么接下来要做的，就是查清楚那儿是不是藏着什么东西。明儿夜里去试试。最好你一个人去——等天黑以后。要是发现了什么，就告诉我。到那时候——到那时候咱们再定下一步。不过从现在到那时候，还要开那个科利肖的验尸聆讯。关于这件事——我跟你说句私话！你能少说就尽量少说！——毕竟除了你亲眼所见的，你什么都不知道。还有——咱们不能在公开场合会面、交谈——明儿夜里你在“乐园”探查完了之后，就到我这儿来，咱们再合计。”
 
 ===Original===
 There was little that Bryce could say or could be asked to say at the inquest on the mason’s labourer next morning. Public interest and excitement was as keen about Collishaw’s mysterious death as about Braden’s, for it was already rumoured through the town that if Braden had not met with his death when he came to Wrychester, Collishaw would still be alive. The Coroner’s court was once more packed; once more there was the same atmosphere of mystery. But the proceedings were of a very different nature to those which had attended the inquest on Braden. The foreman under whose orders Collishaw had been working gave particulars of the dead man’s work on the morning of his death. He had been instructed to clear away an accumulation of rubbish which had gathered at the foot of the south wall of the nave in consequence of some recent repairs to the masonry—there was a full day’s work before him. All day he would be in and out of Paradise with his barrow, wheeling away the rubbish he gathered up. The foreman had looked in on him once or twice; he had seen him just before noon, when he appeared to be in his usual health—he had made no complaint, at any rate. Asked if he had happened to notice where Collishaw had set down his dinner basket and his tin bottle while he worked, he replied that it so happened that he had—he remembered seeing both bottle and basket and the man’s jacket deposited on one of the box-tombs under a certain yew-tree—which he could point out, if necessary.
 
 ===Chinese===
-第二天上午，在那位石匠帮工的验尸聆讯上，布赖斯没有什么可说的，也没有什么会被要求说的。公众对科利肖神秘之死的关切与亢奋，一如对布雷登之死那般强烈；因为城里早已传开了一种说法：倘若布雷登来到赖彻斯特时没有横遭不测，科利肖原本还会活着。验尸官的法庭又一次挤得水泄不通；又一次弥漫着同样神秘的气氛。然而这一回的程序，与审理布雷登案时大不相同。科利肖生前在其手下干活的那个工头，交代了死者遇害那天上午的活计情况。他奉命清理中殿南墙根一带因近日修缮石作而堆积起来的一堆废料——这够他干上一整天的。他一整天都要推着独轮车在「乐园」里进进出出，把收拾起来的废料一车车运走。工头中途去看过他一两回；将近正午时还见过他，当时他看上去身体如常——至少没听他有一句怨言。被问及是否碰巧留意到科利肖干活时把饭篮和锡瓶搁在了哪儿，他回答说，巧得很，他留意到了——他记得清清楚楚，看见那只瓶子和饭篮，还有那人的外套，都搁在某棵紫杉树底下的一座箱形石墓上——必要的话，他可以指出来是哪一座。
+
+第二天上午，在那位石匠帮工的验尸聆讯上，布赖斯没有什么可说的，也没有什么会被要求说的。公众对科利肖神秘之死的关切与亢奋，一如对布雷登之死那般强烈；因为城里早已传开了一种说法：倘若布雷登来到赖彻斯特时没有横遭不测，科利肖原本还会活着。验尸官的法庭又一次挤得水泄不通；又一次弥漫着同样神秘的气氛。然而这一回的程序，与审理布雷登案时大不相同。科利肖生前在其手下干活的那个工头，交代了死者遇害那天上午的活计情况。他奉命清理中殿南墙根一带因近日修缮石作而堆积起来的一堆废料——这够他干上一整天的。他一整天都要推着独轮车在“乐园”里进进出出，把收拾起来的废料一车车运走。工头中途去看过他一两回；将近正午时还见过他，当时他看上去身体如常——至少没听他有一句怨言。被问及是否碰巧留意到科利肖干活时把饭篮和铁皮壶搁在了哪儿，他回答说，巧得很，他留意到了——他记得清清楚楚，看见那只壶和饭篮，还有那人的外套，都搁在某棵紫杉树底下的一座匣形墓上——必要的话，他可以指出来是哪一座。
 
 ===Original===
 Bryce’s account of his finding of Collishaw amounted to no more than a bare recital of facts. Nor was much time spent in questioning the two doctors who had conducted the postmortem examination. Their evidence, terse and particular, referred solely to the cause of death. The man had been poisoned by a dose of hydrocyanic acid, which, in their opinion, had been taken only a few minutes before his body was discovered by Dr. Bryce. It had probably been a dose which would cause instantaneous death. There were no traces of the poison in the remains of his dinner, nor in the liquid in his tin bottle, which was old tea. But of the cause of his sudden death there was no more doubt than of the effects. Ransford had been in the court from the outset of the proceedings, and when the medical evidence had been given he was called. Bryce, watching him narrowly, saw that he was suffering from repressed excitement—and that that excitement was as much due to anger as to anything else. His face was set and stern, and he looked at the Coroner with an expression which portended something not precisely clear at that moment. Bryce, trying to analyse it, said to himself that he shouldn’t be surprised if a scene followed—Ransford looked like a man who is bursting to say something in no unmistakable fashion. But at first he answered the questions put to him calmly and decisively.
 
 ===Chinese===
-布赖斯对发现科利肖经过的陈述，无非是把事实干巴巴地复述了一遍。对那两位主持尸检的医生，也没花多少时间去盘问。他们的证词简明而具体，只涉及死因。死者是因一剂氢氰酸（hydrocyanic acid）中毒身亡的；据他们判断，这剂毒药是在布赖斯医生发现尸体之前几分钟才服下的。那很可能是服下后立时致命的一剂。在他吃剩的饭菜里、在他那只锡瓶里所装的陈茶中，都找不到毒药的痕迹。但他猝然毙命的原因，却与其效果一样不容置疑。兰斯福德从一开始就坐在法庭里；待医学证词供毕，他便被传唤。布赖斯紧紧盯着他，看出他正按捺着一股激动——而那激动之中，怒气至少不比别的成分少。他面色凝重而冷峻，望着验尸官的神情预示着某种此时还不甚分明的事态。布赖斯暗自揣度，心说要是接下来不出一场风波那才怪呢——兰斯福德那副模样，活脱脱是一个憋着一肚子话、非要用最不含糊的方式一吐为快的人。不过起初，他回答那些向他提出的问题时，倒还算镇定果断。
+布赖斯对发现科利肖经过的陈述，无非是把事实干巴巴地复述了一遍。对那两位主持尸检的医生，也没花多少时间去盘问。他们的证词简明而具体，只涉及死因。死者是因一剂氢氰酸中毒身亡的；据他们判断，这剂毒药是在布赖斯医生发现尸体之前几分钟才服下的。那很可能是服下后立时致命的一剂。在他吃剩的饭菜里、在他那只铁皮壶里所装的陈茶中，都找不到毒药的痕迹。但他猝然毙命的原因，却与其效果一样不容置疑。兰斯福德从一开始就坐在法庭里；待医学证词供毕，他便被传唤。布赖斯紧紧盯着他，看出他正按捺着一股激动——而那激动之中，怒气至少不比别的成分少。他面色凝重而冷峻，望着验尸官的神情预示着某种此时还不甚分明的事态。布赖斯暗自揣度，心说要是接下来不出一场风波那才怪呢——兰斯福德那副模样，活脱脱是一个憋着一肚子话、非要用最不含糊的方式一吐为快的人。不过起初，他回答那些向他提出的问题时，倒还算镇定果断。
 
 ===Original===
 “When this man’s clothing was searched,” observed the Coroner, “a box of pills was found, Dr. Ransford, on which your writing appears. Had you been attending him—professionally?”
@@ -132,7 +134,7 @@ The Coroner looked round him, and waited a moment.
 
 “您尽可以解释——最后那句话，”他终于说道，“前提是——您愿意的话。”
 
-“当然愿意！”兰斯福德爽快地答道，“各位都看到了，那些药丸是包着糖衣的，那人会把整颗吞下去——一吃完饭就吞。而一颗药丸要溶开、崩解、被消化掉，总得花上一阵子工夫。假如科利肖照吩咐，一吃完午饭便服下我的一颗药丸，又假如那颗药丸里藏着毒药，他绝不会当场毙命——可他显然是当场毙命的。死亡多半会推迟一些时候，直到药丸溶开为止。然而，根据你们已经听到的证词，他是在吃饭当中——或刚吃完之后——猝然倒毙的。我在这里并没有律师代表——我也认为完全没有必要——但我请求你们把科茨医生（Dr. Coates）重新传来，问他这样一个问题：他在这人的胃里，有没有找到过一颗那样的助消化药丸？”
+“当然愿意！”兰斯福德爽快地答道，“各位都看到了，那些药丸是包着糖衣的，那人会把整颗吞下去——一吃完饭就吞。而一颗药丸要溶开、崩解、被消化掉，总得花上一阵子工夫。假如科利肖照吩咐，一吃完午饭便服下我的一颗药丸，又假如那颗药丸里藏着毒药，他绝不会当场毙命——可他显然是当场毙命的。死亡多半会推迟一些时候，直到药丸溶开为止。然而，根据你们已经听到的证词，他是在吃饭当中——或刚吃完之后——猝然倒毙的。我在这里并没有律师代表——我也认为完全没有必要——但我请求你们把科茨医生重新传来，问他这样一个问题：他在这人的胃里，有没有找到过一颗那样的助消化药丸？”
 
 ===Original===
 The Coroner turned, somewhat dubiously, to the two doctors who had performed the autopsy. But before he could speak, the superintendent of police rose and began to whisper to him, and after a conversation between them, he looked round at the jury, every member of which had evidently been much struck by Ransford’s suggestion.
@@ -264,7 +266,8 @@ But before Bryce could engage in his secret task of excavating a small portion o
 “I haven’t been out since lunch,” remarked Bryce. “What are they?”
 
 ===Chinese===
-然而，还没等布赖斯着手执行他那个秘密任务——在理查德·詹金斯墓后头的那一块「乐园」里刨开一小片土地——又冒出了一桩离奇的变故。那天夜里，当暮色笼罩住这座古城、他正打算动身去办差的时候，米钦顿走了进来，手里拿着两张纸，显然刚从印刷机上取下来，还透着湿气。他带着一脸惊奇望着布赖斯。
+
+然而，还没等布赖斯着手执行他那个秘密任务——在理查德·詹金斯墓后头的那一块“乐园”里刨开一小片土地——又冒出了一桩离奇的变故。那天夜里，当暮色笼罩住这座古城、他正打算动身去办差的时候，米钦顿走了进来，手里拿着两张纸，显然刚从印刷机上取下来，还透着湿气。他带着一脸惊奇望着布赖斯。
 
 “这事儿真怪！”他说，“我怎么也琢磨不透！您瞧瞧这些大张的招贴——不过也许您已经见过了？它们正被张贴得满城都是——有人朝我们这儿也扔进了一捆。”
 
@@ -296,7 +299,7 @@ Bryce read and reread the contents of the two bills. And then he thought for awh
 ===Chinese===
 布赖斯把两张招贴的内容读了一遍又一遍。然后他思索了好一阵才开口。
 
-“嗯，”他终于说道，“这里头大概有这么一层——福利奥特家是有钱人。众所周知，福利奥特太太想让她儿子娶比尤里小姐——也就是兰斯福德医生的被监护人。她多半不愿意这家人头上悬着什么嫌疑。我能想到的就这些。至于另一份嘛，兰斯福德是想替自己洗刷。你别忘了这一点，米钦顿！——在什么地方，也许有人知道些什么！哪怕只是一点点。可那一点点，也许就能把毫无疑问已经落到兰斯福德头上的嫌疑洗清。你要是指望攒出一桩对付兰斯福德的铁案，那你可有得忙了。今儿早上，他就凭关于那颗药丸的寥寥几句话，把你们那套理论狠狠将了一军。那么，科茨和埃弗里斯特（Everest）到底有没有找出药丸来呢？”
+“嗯，”他终于说道，“这里头大概有这么一层——福利奥特家是有钱人。众所周知，福利奥特太太想让她儿子娶比尤里小姐——也就是兰斯福德医生的被监护人。她多半不愿意这家人头上悬着什么嫌疑。我能想到的就这些。至于另一份嘛，兰斯福德是想替自己洗刷。你别忘了这一点，米钦顿！——在什么地方，也许有人知道些什么！哪怕只是一点点。可那一点点，也许就能把毫无疑问已经落到兰斯福德头上的嫌疑洗清。你要是指望攒出一桩对付兰斯福德的铁案，那你可有得忙了。今儿早上，他就凭关于那颗药丸的寥寥几句话，把你们那套理论狠狠将了一军。那么，科茨和埃弗里斯特到底有没有找出药丸来呢？”
 
 ===Original===
 “Not at liberty to say, sir,” answered Mitchington. “At present, anyway. Um! I dislike these private offers of reward—it means that those who make ’em get hold of information which is kept back from us, d’you see! They’re inconvenient.”
@@ -304,6 +307,7 @@ Bryce read and reread the contents of the two bills. And then he thought for awh
 Then he went away, and Bryce, after waiting awhile, until night had settled down, slipped quietly out of the house and set off for the gloom of Paradise.
 
 ===Chinese===
+
 “这个不便透露，先生，”米钦顿答道，“至少眼下不便。嗯！我不喜欢这种私人悬赏——这意味着悬赏的人会弄到一些对我们隐瞒的消息，您明白吗！这叫人不便行事。”
 
-随后他便走了。布赖斯又等了一阵，等到夜色完全落定，便悄悄溜出屋子，朝「乐园」那一片幽暗走了过去。
+随后他便走了。布赖斯又等了一阵，等到夜色完全落定，便悄悄溜出屋子，朝“乐园”那一片幽暗走了过去。

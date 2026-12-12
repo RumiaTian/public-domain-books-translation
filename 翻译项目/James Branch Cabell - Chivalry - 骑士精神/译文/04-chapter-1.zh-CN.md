@@ -28,13 +28,13 @@ The first novel.——Alianora of Provence, coming in disguise and in adversity 
 In this place we have to do with the opening tale of the Dizain of Queens. I abridge, as afterward, at discretion; and an initial account of the Barons' War, among other superfluities, I amputate as more remarkable for veracity than interest. The result, we will agree at outset, is that to the Norman cleric appertains whatever these tales may have of merit, whereas what you find distasteful in them you must impute to my delinquencies in skill rather than in volition.
 
 ===Chinese===
-此处所述乃《十女王传》（Dizain of Queens）的开篇故事。我如后文一样，酌情删繁就简；关于男爵战争的初始叙述及其他冗余之处，因所述虽属确凿却乏味可厌，一并割爱。结果，我们在开篇便达成共识：这些故事若有可取之处，当归功于那位诺曼教士；而其中令诸位感到不适之处，务必归咎于我的技艺不精，而非用心不诚。
+此处所述乃《女王十韵集》（Dizain of Queens）的开篇故事。我如后文一样，酌情删繁就简；关于男爵战争的初始叙述及其他冗余之处，因所述虽属确凿却乏味可厌，一并割爱。结果，我们在开篇便达成共识：这些故事若有可取之处，当归功于那位诺曼教士；而其中令诸位感到不适之处，务必归咎于我的技艺不精，而非用心不诚。
 
 ===Original===
 Within the half hour after de Giars' death (here one overtakes Nicolas mid-course in narrative) Dame Alianora thus stood alone in the corridor of a strange house. Beyond the arras the steward and his lord were at irritable converse.
 
 ===Chinese===
-在德·雅尔（de Giars）死后半小时内（此处叙事追上了尼古拉斯的讲述），艾丽亚诺拉夫人独自伫立于一所陌生宅邸的走廊中。帷幔彼端，管家正与主人恼怒地交谈。
+在德·雅尔（de Giars）死后半小时内（此处叙事追上了尼古拉的讲述），艾丽亚诺拉夫人独自伫立于一所陌生宅邸的走廊中。帷幔彼端，管家正与主人恼怒地交谈。
 
 ===Original===
 First, "If the woman be hungry," spoke a high and peevish voice, "feed her. If she need money, give it to her. But do not annoy me."
@@ -64,13 +64,13 @@ He presently said, "You may go, Yeck." He had risen, the magisterial attitude wi
 Dame Alianora had paused, greatly astonished, and there was an interval before she said, "I do not recognize you, messire."
 
 ===Chinese===
-艾丽亚诺拉夫人驻足不动，大为惊异，隔了好一会儿才说："我不认得您，骁骑爵士（Messire）。"
+艾丽亚诺拉夫人驻足不动，大为惊异，隔了好一会儿才说："我不认得您，阁下（Messire）。"
 
 ===Original===
 "And yet, madame, I recall very clearly that some thirty years ago the King-Count Raymond Bérenger, then reigning in Provence, had about his court four daughters, each one of whom was afterward wedded to a king. First, Meregrett, the eldest, now regnant in France; then Alianora, the second and most beautiful of these daughters, whom troubadours hymned as the Unattainable Princess. She was married a long while ago, madame, to the King of England, Lord Henry, third of that name to reign in these islands."
 
 ===Chinese===
-"然而，夫人，我记得清清楚楚，大约三十年前，普罗旺斯在位的国王-伯爵雷蒙·贝伦杰（Raymond Bérenger）身边有四位公主，后来每人都嫁给了国王。先是长女梅雷格蕾特（Meregrett），如今是法兰西的王后；继而是次女、诸女中最美丽的艾丽亚诺拉，吟游诗人称颂她为'不可企及的公主'。她很久以前便嫁给了英格兰国王亨利大人（Lord Henry），乃此岛国第三位以亨利为名的君主。"
+"然而，夫人，我记得清清楚楚，大约三十年前，普罗旺斯在位的国王-伯爵雷蒙·贝伦杰（Raymond Bérenger）身边有四位公主，后来每人都嫁给了国王。先是长女梅勒格蕾特（Meregrett），如今是法兰西的王后；继而是次女、诸女中最美丽的艾丽亚诺拉，吟游诗人称颂她为'不可企及的公主'。她很久以前便嫁给了英格兰国王亨利大人（Lord Henry），乃此岛国第三位以亨利为名的君主。"
 
 ===Original===
 Dame Alianora's eyes were narrowing. "There is something in your voice," she said, "which I recall."
@@ -88,13 +88,13 @@ He answered: "Madame and Queen, that is very likely, for it is a voice which san
 "He made the Sestina of Spring which won the violet crown at my betrothal," the Queen said; and then, with eagerness: "Messire, can it be that you are Osmund Heleigh?" He shrugged assent. She looked at him for a long time, rather sadly, and demanded if he were the King's man or of the barons' party.
 
 ===Chinese===
-"他在我的订婚礼上谱写了那首《春之塞斯蒂纳》（Sestina of Spring），赢得了紫罗兰花冠，"王后说；继而急切地追问："骁骑爵士，莫非您就是奥斯蒙德·黑利？"他耸肩以示承认。她久久地凝视他，目光中有几分悲凉，然后问他究竟是国王的人还是男爵一派。
+"他在我的订婚礼上谱写了那首《春之塞斯蒂纳》（Sestina of Spring），赢得了紫罗兰花冠，"王后说；继而急切地追问："阁下，莫非您就是奥斯蒙德·黑利？"他耸肩以示承认。她久久地凝视他，目光中有几分悲凉，然后问他究竟是国王的人还是男爵一派。
 
 ===Original===
 The nervous hands were raised in deprecation. "I have no politics," Messire Heleigh began, and altered it, gallantly enough, to, "I am the Queen's man, madame."
 
 ===Chinese===
-那双紧张的手抬起以示否认。"我不涉政事，"黑利骁骑爵士开口道，随即改口——改得颇为殷勤——"我是王后陛下的人，夫人。"
+那双紧张的手抬起以示否认。"我不涉政事，"黑利阁下开口道，随即改口——改得颇为殷勤——"我是王后陛下的人，夫人。"
 
 ===Original===
 "Then aid me, Osmund," she said.
@@ -130,7 +130,7 @@ He answered with a gravity which singularly became him, "You have reason to unde
 It was a long while before Messire Heleigh spoke. Then, "These men," he said——"this de Giars and this Fitz-Herveis——they gave their lives for yours, as I understand it——*pro caris amicis*. And yet you do not grieve for them."
 
 ===Chinese===
-黑利骁骑爵士过了好一会儿才开口。"这些人，"他说——"这个德·雅尔和这个菲茨-赫维斯——据我所知，他们为你献出了生命——*pro caris amicis*（为了亲爱的朋友）。然而你并不为他们悲伤。"
+黑利阁下过了好一会儿才开口。"这些人，"他说——"这个德·雅尔和这个菲茨-赫维斯——据我所知，他们为你献出了生命——*pro caris amicis*（为了亲爱的朋友）。然而你并不为他们悲伤。"
 
 ===Original===
 "I shall regret de Giars," the Queen acknowledged, "for he made excellent songs. But Fitz-Herveis?——foh! the man had a face like a horse." Again her mood changed. "Many persons have died for me, my friend. At first I wept for them, but now I am dry of tears."
@@ -148,7 +148,7 @@ He shook his head. "Cato very wisely says, 'If thou hast need of help, ask it of
 She was angry at first; then her face softened. "You English!" she said, only half mirthful. "Eh, my God! you remember me when I was a high hearted young sorceress. Now the powers of the Apsarasas have departed from me, and time has thrust that Alianora, who was once the Unattainable Princess, chin deep in misery. Yet even now I am your Queen, messire, and it is not yours to pass judgment upon me."
 
 ===Chinese===
-她先是愤怒，继而面色柔和下来。"你们英格兰人！"她说，半是打趣。"唉，我的上帝！您记得的还是那个意气风发的年轻女巫。如今阿布萨罗（Apsarasas）的法力已离我而去，时间将那个曾是'不可企及的公主'的艾丽亚诺拉推入齐颈深的苦难。但即便如此，我仍是您的王后，骁骑爵士，由不得您来对我评头论足。"
+她先是愤怒，继而面色柔和下来。"你们英格兰人！"她说，半是打趣。"唉，我的上帝！您记得的还是那个意气风发的年轻女巫。如今阿布萨罗（Apsarasas）的法力已离我而去，时间将那个曾是'不可企及的公主'的艾丽亚诺拉推入齐颈深的苦难。但即便如此，我仍是您的王后，阁下，由不得您来对我评头论足。"
 
 ===Original===
 "I do not judge you," he returned. "Rather I cry with him of old, *Omnia incerta ratione*! and I cry with Salomon that he who meddles with the strife of another man is like to him that takes a hound by the ears. Yet listen, madame and Queen. I cannot afford you an escort to Bristol. This house, of which I am in temporary charge, is Longaville, my brother's manor. Lord Brudenel, as you doubtless know, is of the barons' party and——scant cause for grief!——is with Leicester at this moment. I can trust none of my brother's people, for I believe them to be of much the same opinion as those Londoners who not long ago stoned you and would have sunk your barge in Thames River. Oh, let us not blink the fact that you are not overbeloved in England. So an escort is out of the question. Yet I, madame, if you so elect, will see you safe to Bristol."
@@ -166,19 +166,19 @@ She was angry at first; then her face softened. "You English!" she said, only ha
 "My plan is this: Singing folk alone travel whither they will. We will go as jongleurs, then. I can yet manage a song to the viol, I dare affirm. And you must pass as my wife."
 
 ===Chinese===
-"我的计划是这样的：唯有卖艺之人才能通行无阻。那么，我们就扮作行吟艺人。我敢说，我还能拉着手摇琴唱支歌。而您必须假扮我的妻子。"
+"我的计划是这样的：唯有卖艺之人才能通行无阻。那么，我们就扮作行吟艺人。我敢说，我还能拉着维奥尔琴唱支歌。而您必须假扮我的妻子。"
 
 ===Original===
 He said this with simplicity. The plan seemed unreasonable, and at first Dame Alianora waved it aside. Out of the question! But reflection suggested nothing better; it was impossible to remain at Longaville, and the man spoke sober truth when he declared any escort other than himself to be unprocurable. Besides, the lunar madness of the scheme was its strength; that the Queen would venture to cross half England unprotected——and Messire Heleigh on the face of him was a pasteboard buckler——was an event which Leicester would neither anticipate nor on report credit. There you were! these English had no imagination. The Queen snapped her fingers and said: "Very willingly will I be your wife, my Osmund. But how do I know that I can trust you? Leicester would give a deal for me; he would pay any price for the pious joy of burning the Sorceress of Provence. And you are not wealthy, I suspect."
 
 ===Chinese===
-他说这话时态度坦率。这计划似乎荒诞不经，艾丽亚诺拉夫人起初挥手否决。绝无可能！但思来想去也想不出更好的办法；留在朗阿维尔是不可能的，而他所言——除了他自己，无人可充任护卫——乃不争的事实。况且，这疯狂至极的计划正是其优势所在；王后竟敢只身穿越半个英格兰——而黑利骁骑爵士看上去不过是一面纸板盾牌——此等事件莱斯特既不会预料到，即便听到报告也不会相信。就是这样！这些英格兰人毫无想象力。王后打了个响指，说道："我非常乐意做您的妻子，我的奥斯蒙德。但我怎能确信我信任您呢？莱斯特会为我开出大价钱；为了一把火烧掉普罗旺斯女巫的虔诚快意，他什么都肯付。而且我猜您并不富裕。"
+他说这话时态度坦率。这计划似乎荒诞不经，艾丽亚诺拉夫人起初挥手否决。绝无可能！但思来想去也想不出更好的办法；留在朗阿维尔是不可能的，而他所言——除了他自己，无人可充任护卫——乃不争的事实。况且，这疯狂至极的计划正是其优势所在；王后竟敢只身穿越半个英格兰——而黑利阁下看上去不过是一面纸板盾牌——此等事件莱斯特既不会预料到，即便听到报告也不会相信。就是这样！这些英格兰人毫无想象力。王后打了个响指，说道："我非常乐意做您的妻子，我的奥斯蒙德。但我怎能确信我信任您呢？莱斯特会为我开出大价钱；为了一把火烧掉普罗旺斯女巫的虔诚快意，他什么都肯付。而且我猜您并不富裕。"
 
 ===Original===
 "You may trust me, *mon bel esper*,"——his eyes here were those of a beaten child——"because my memory is better than yours." Messire Osmund Heleigh gathered his papers into a neat pile. "This room is mine. Tonight I keep guard in the corridor, madame. We will start at dawn."
 
 ===Chinese===
-"您大可信任我，*mon bel esper*（我最美好的希望），"——此刻他的眼睛像一个受了委屈的孩子——"因为我的记性比您好。"奥斯蒙德·黑利骁骑爵士将他的纸张归拢成整齐的一摞。"这间房归我。今晚我在走廊里守夜，夫人。我们天亮就出发。"
+"您大可信任我，*mon bel esper*（我最美好的希望），"——此刻他的眼睛像一个受了委屈的孩子——"因为我的记性比您好。"奥斯蒙德·黑利阁下将他的纸张归拢成整齐的一摞。"这间房归我。今晚我在走廊里守夜，夫人。我们天亮就出发。"
 
 ===Original===
 When he had gone, Dame Alianora laughed contentedly. "*Mon bel esper!* my fairest hope! The man called me that in his verses——thirty years ago! Yes, I may trust you, my poor Osmund."
@@ -190,7 +190,7 @@ When he had gone, Dame Alianora laughed contentedly. "*Mon bel esper!* my faires
 So they set out at cockcrow. He had procured for himself a viol and a long falchion, and had somewhere got suitable clothes for the Queen; and in their aging but decent garb the two approached near enough to the appearance of what they desired to be thought. In the courtyard a knot of servants gaped, nudged one another, but openly said nothing. Messire Heleigh, as they interpreted it, was brazening out an affair of gallantry before the countryside; and they esteemed his casual observation that they would find a couple of dead men on the common exceedingly diverting.
 
 ===Chinese===
-于是他们在鸡鸣时分出发。他弄到了一把手摇琴和一柄长弯刀，还从不知何处为王后找到了合适的衣裳；二人穿着虽旧却体面的衣装，看上去与他们希望被认作的身份相去不远。院子里一群仆人目瞪口呆，互相推搡，但谁也不明说。在他们看来，黑利骁骑爵士不过是厚颜无耻地在乡间搞一桩风流韵事；他们觉得他随口说的那句"在荒地上会找到两具死尸"着实有趣。
+于是他们在鸡鸣时分出发。他弄到了一把维奥尔琴和一柄长弯刀，还从不知何处为王后找到了合适的衣裳；二人穿着虽旧却体面的衣装，看上去与他们希望被认作的身份相去不远。院子里一群仆人目瞪口呆，互相推搡，但谁也不明说。在他们看来，黑利阁下不过是厚颜无耻地在乡间搞一桩风流韵事；他们觉得他随口说的那句"在荒地上会找到两具死尸"着实有趣。
 
 ===Original===
 When the Queen asked him the same morning, "And what will you sing, my Osmund? Shall we begin the practise of our new profession with the Sestina of Spring?"——old Osmund Heleigh grunted out: "I have forgotten that rubbish long ago. *Omnis amans, amens*, saith the satirist of Rome town, and with reason."
@@ -238,7 +238,7 @@ Past Vachel, scene of a recent skirmish, with many dead in the gutters, they wer
 "This is remarkable," Messire Heleigh observed. "I was hideously afraid, and am yet shaking. But you, madame, laughed."
 
 ===Chinese===
-"这可了不起，"黑利骁骑爵士评论道。"我怕得要命，现在还在发抖。而您，夫人，竟笑了。"
+"这可了不起，"黑利阁下评论道。"我怕得要命，现在还在发抖。而您，夫人，竟笑了。"
 
 ===Original===
 The Queen replied: "I laughed because I know that some day I shall have Lord Falmouth's head. It will be very sweet to see it roll in the dust, my Osmund."
@@ -250,7 +250,7 @@ The Queen replied: "I laughed because I know that some day I shall have Lord Fal
 Messire Heleigh somewhat dryly observed that tastes differed.
 
 ===Chinese===
-黑利骁骑爵士不咸不淡地说，人各有所好。
+黑利阁下不咸不淡地说，人各有所好。
 
 ===Original===
 At Jessop Minor befell a more threatening adventure. Seeking food at the Cat and Hautbois in that village, they blundered upon the same troop at dinner in the square about the inn. Falmouth and his lieutenants were somewhere inside the house. The men greeted the supposed purveyors of amusement with a shout; and one of these soldiers——a swarthy rascal with his head tied in a napkin——demanded that the jongleurs grace their meal with a song.
@@ -262,13 +262,13 @@ At Jessop Minor befell a more threatening adventure. Seeking food at the Cat and
 Osmund tried to put him off with a tale of a broken viol.
 
 ===Chinese===
-奥斯蒙德试图以手摇琴坏了为由搪塞过去。
+奥斯蒙德试图以维奥尔琴坏了为由搪塞过去。
 
 ===Original===
 But, "Haro!" the fellow blustered; "by blood and by nails! you will sing more sweetly with a broken viol than with a broken head. I would have you understand, you hedge thief, that we gentlemen of the sword are not partial to wordy argument." Messire Heleigh fluttered inefficient hands as the men-at-arms gathered about them, scenting some genial piece of cruelty. "Oh, you rabbit!" the trooper jeered, and caught at Osmund's throat, shaking him. In the act this rascal tore open Messire Heleigh's tunic, disclosing a thin chain about his neck and a handsome locket, which the fellow wrested from its fastening. "Ahoi!" he continued. "Ahoi, my comrades, what sort of minstrel is this, who goes about England all hung with gold like a Cathedral Virgin! He and his sweetheart"——the actual word was grosser——"will be none the worse for an interview with the Marquess."
 
 ===Chinese===
-然而那家伙咆哮道："天杀的！以血以指甲起誓！断了琴的歌声总比断了脑袋的强。我让你明白，你这田埂上的贼，我们执剑的绅士们不喜欢费口舌讲道理。"黑利骁骑爵士徒劳地挥动着他那双无力的手，周围的甲兵围拢过来，嗅到了某种令人愉快的残酷气息。"噢，你这胆小鬼！"骑兵嘲笑着，一把掐住奥斯蒙德的脖子摇晃他。挣扎间这恶棍扯开了黑利骁骑爵士的束腰外衣，露出他脖颈上一条细金链和一个精美的挂坠盒，那人一把将挂坠盒扯了下来。"喂！"他接着嚷道。"喂，伙计们，这是什么行吟艺人，浑身挂满金饰，活像个大教堂里的圣母像！他和他的小妞儿"——实际用的词更加粗鄙——"去见侯爵一面也不亏。"
+然而那家伙咆哮道："天杀的！以血以指甲起誓！断了琴的歌声总比断了脑袋的强。我让你明白，你这田埂上的贼，我们执剑的绅士们不喜欢费口舌讲道理。"黑利阁下徒劳地挥动着他那双无力的手，周围的甲兵围拢过来，嗅到了某种令人愉快的残酷气息。"噢，你这胆小鬼！"骑兵嘲笑着，一把掐住奥斯蒙德的脖子摇晃他。挣扎间这恶棍扯开了黑利阁下的束腰外衣，露出他脖颈上一条细金链和一个精美的挂坠盒，那人一把将挂坠盒扯了下来。"喂！"他接着嚷道。"喂，伙计们，这是什么行吟艺人，浑身挂满金饰，活像个大教堂里的圣母像！他和他的小妞儿"——实际用的词更加粗鄙——"去见侯爵一面也不亏。"
 
 ===Original===
 The situation smacked of awkwardness, because Lord Falmouth was familiar with the Queen, and to be brought specifically to his attention meant death for two detected masqueraders. Hastily Osmund Heleigh said:
@@ -280,7 +280,7 @@ The situation smacked of awkwardness, because Lord Falmouth was familiar with th
 "Messire, the locket contains the portrait of a lady whom in my youth I loved very greatly. Save to me, it is valueless. I pray you, do not rob me of it."
 
 ===Chinese===
-"骁骑爵士，这挂坠盒里装的是一位我年轻时深爱的女子的画像。它对我之外的人毫无价值。恳求您，不要夺走它。"
+"阁下，这挂坠盒里装的是一位我年轻时深爱的女子的画像。它对我之外的人毫无价值。恳求您，不要夺走它。"
 
 ===Original===
 But the trooper shook his head with drunken solemnity. "I do not like the looks of this. Yet I will sell it to you, as the saying is, for a song."
@@ -304,7 +304,7 @@ The men disposed themselves about the dying grass, and presently he sang.
 Sang Messire Heleigh:
 
 ===Chinese===
-黑利骁骑爵士唱道：
+黑利阁下唱道：
 
 ===Original===
 "Awaken! for the servitors of Spring
@@ -320,7 +320,18 @@ Sang Messire Heleigh:
 						To Winter's garments, and bade April be!
 
 ===Chinese===
-"醒来吧！春天的侍从们宣告他的凯旋！啊，快来观看他们以何等狂风暴雨般的盛大游行将胜利者迎回！快，因为他正是那驱逐了冬天以及一切附着于冬天衣袍上的忧愁、命四月降临的主宰！
+
+"醒来吧！春天的侍从们
+
+宣告他的凯旋！啊，快来看
+
+他们以何等狂风暴雨般的盛大游行
+
+将胜利者迎回！快，因为他正是那
+
+驱逐了冬天与一切缠绕在
+
+冬天衣袍上的忧愁、命四月降临的主宰！
 
 ===Original===
 "And now that Spring is master, let us be
@@ -336,7 +347,18 @@ Sang Messire Heleigh:
 						Ysoude, with parted lips, that waver and cling.
 
 ===Chinese===
-"如今春天已为君主，让我们心满意足地欢笑吧，如同往昔春天里饱经战阵的特里斯坦（Tristan）那样欢笑——他重返丁塔格尔（Tintagel），带回亚瑟王（Arthur）大捷的喜讯——看哪，伊索尔德（Ysoude）双唇微启，犹疑而依恋。
+
+"如今春天已为君主，让我们
+
+心满意足地欢笑吧，如同往昔春天里
+
+饱经战阵的特里斯坦（Tristan）那样欢笑，当他
+
+重返丁塔格尔（Tintagel），带回
+
+亚瑟王（Arthur）大捷的喜讯——看哪，
+
+伊索尔德（Ysoude）双唇微启，犹疑而依恋。
 
 ===Original===
 "Not yet in Brittany must Tristan cling
@@ -352,7 +374,18 @@ Sang Messire Heleigh:
 						Such fruitage as blind Love lacks eyes to see!"
 
 ===Chinese===
-"特里斯坦在布列塔尼（Brittany）尚不可沉溺于这样或那样的悲伤记忆中，如她在康沃尔（Cornwall）那般孤寂；因为在春天，爱播下的是与遥远收获相悖的种子——而他是盲目的，撒下有害的种子，结出的果实连盲目的爱也无眼去看见！"
+
+"特里斯坦在布列塔尼（Brittany）尚不可依恋
+
+这样或那样的悲伤记忆，变得
+
+如她在康沃尔（Cornwall）那般孤寂；因为在春天，
+
+爱播下的是与遥远收获相悖的种子——而他
+
+是盲目的，撒下祸害的种子，结出
+
+连盲目的爱也无眼去看见的果实！"
 
 ===Original===
 Osmund paused here for an appreciable interval, staring at the Queen. You saw his flabby throat a-quiver, his eyes melting, saw his cheeks kindle, and youth seeping into the lean man like water over a crumbling dam. His voice was now big and desirous.
@@ -364,7 +397,7 @@ Osmund paused here for an appreciable interval, staring at the Queen. You saw hi
 Sang Messire Heleigh:
 
 ===Chinese===
-黑利骁骑爵士唱道：
+黑利阁下唱道：
 
 ===Original===
 "Love sows, but lovers reap; and ye will see
@@ -380,7 +413,18 @@ Sang Messire Heleigh:
 						That bartered life for love no love may bring.
 
 ===Chinese===
-"爱播种，恋人收获；而你们将看见心爱之人的明眸闪耀，感受心爱之人的双唇依恋——一旦入了坟墓，你们便再也不能对春天的幸福无动于衷，在那里也得不到爱的恩泽——因为以生命换取爱情的人，到了爱无法带到之处，也得不到爱。
+
+"爱播种，恋人收获；而你们将看见
+
+心爱之人的明眸闪耀，感受心爱之人的双唇依恋——
+
+一旦入了坟墓，你们便再也无从体会，
+
+对春日的幸福再无知觉，
+
+在那里也得不到爱的恩泽——因为
+
+以生命换取爱的人，带不走一丝爱。
 
 ===Original===
 "No braggart Heracles avails to bring
@@ -396,7 +440,18 @@ Sang Messire Heleigh:
 						No force that baffles Death, more strong than he.
 
 ===Chinese===
-"纵然有赫拉克勒斯（Heracles）这等英雄也无法将阿尔刻提斯（Alcestis）从此处带回；罗兰（Roland）在此也望不见奥德（Aude）的眼眸；苏醒的春天在此也无法以记忆搅扰任何人：因为没有哪段记忆像裹尸布那样缠人不放，没有哪种力量能挫败死神——他比一切力量都强大。
+
+"纵然是骄傲的赫拉克勒斯（Heracles）也无法带回
+
+阿尔刻提斯（Alcestis）；罗兰（Roland）在此也望不见
+
+奥德（Aude）的眼眸；苏醒的春天在此也无法
+
+以记忆搅扰任何人：因为那里
+
+没有哪段记忆像裹尸布那样缠人不放，
+
+没有哪种力量能挫败死神——他比一切都强大。
 
 ===Original===
 "Us hath he noted, and for us hath he
@@ -412,7 +467,18 @@ Sang Messire Heleigh:
 						Untrammeled in our little hour of spring!
 
 ===Chinese===
-"他已注视了我们，为我们定下了一个时辰；那时辰将带来遗忘。——那么，笑吧！笑吧，亲爱的，嘲笑这暴君吧，趁我们的胸膛尚在跳动，趁我们的双唇听从使唤，趁我们在短暂的春日时光里自由自在！
+
+"他已注视了我们，为我们定下了
+
+一个时刻；那时刻将带来
+
+遗忘。——那么，笑吧！笑吧，亲爱的，看那
+
+暴君被嘲弄，趁我们的胸膛尚且相依，
+
+趁我们的双唇听从使唤，趁我们
+
+在短暂的春日时光里自由自在！
 
 ===Original===
 "Thus in the spring we jeer at Death, though he
@@ -422,13 +488,18 @@ Sang Messire Heleigh:
 						Asunder all that cling while love may be."
 
 ===Chinese===
-"就这样我们在春天里嘲弄死神，尽管他将目睹我们的子女消亡，将拆散一切相爱之人尚能相守的情缘。"
+
+"就这样我们在春天里嘲弄死神，尽管他
+
+将目睹我们的子女消亡，并将拆散
+
+一切趁爱尚在时相依相守的情缘。"
 
 ===Original===
 Then Osmund put the viol aside and sat quite silent. The soldiery judged, and with cordial frankness stated, that the difficulty of his rhyming scheme did not atone for his lack of indecency, but when the Queen of England went among them with Messire Heleigh's faded green hat she found them liberal. Even the fellow with the broken head admitted that a bargain was proverbially a bargain, and returned the locket with the addition of a coin. So for the present these two went safe, and quitted the Cat and Hautbois fed and unmolested.
 
 ===Chinese===
-奥斯蒙德把手摇琴放到一旁，静静地坐着。士兵们品评了一番，然后坦率地表示，他那艰深的押韵方案并不足以弥补他歌中缺乏淫秽之辞的缺憾，但当英格兰王后拿着黑利骁骑爵士那顶褪色的绿帽子走到他们中间时，他们倒很大方。连那个破了脑袋的家伙也承认买卖就是买卖（a bargain is proverbially a bargain），归还了挂坠盒，还外加了一枚硬币。于是二人暂时安然无恙，吃饱了从"猫与号角"客栈离开，没有受到骚扰。
+奥斯蒙德把维奥尔琴放到一旁，静静地坐着。士兵们品评了一番，然后坦率地表示，他那艰深的押韵方案并不足以弥补他歌中缺乏淫秽之辞的缺憾，但当英格兰王后拿着黑利阁下那顶褪色的绿帽子走到他们中间时，他们倒很大方。连那个破了脑袋的家伙也承认俗话说买卖就是买卖，归还了挂坠盒，还外加了一枚硬币。于是二人暂时安然无恙，吃饱了从"猫与号角"客栈离开，没有受到骚扰。
 
 ===Original===
 "My Osmund," Dame Alianora said, presently, "your memory is better than I had thought."
@@ -452,19 +523,19 @@ Afterward they plodded on toward Bowater, and the ensuing night rested in Chantr
 But talk languished at the outset. The Queen had complained of an ague, and Messire Heleigh was sedately suggesting three spiders hung about the neck as an infallible corrective for this ailment, when Dame Alianora rose to her feet. "Eh, my God!" she said; "I am wearied of such ungracious aid! Not an inch of the way but you have been thinking of your filthy books and longing to be back at them! No; I except the moments when you were frightened into forgetfulness——first by Falmouth, then by the trooper. O Eternal Father! afraid of a single dirty soldier!"
 
 ===Chinese===
-但谈话起初便无精打采。王后抱怨患了疟疾，黑利骁骑爵士正不动声色地建议将三只蜘蛛挂在脖子上作为治此症的万灵药方时，艾丽亚诺拉夫人霍然起身。"唉，我的上帝！"她说，"我厌倦了这种毫无情义的援助！一路上没有一寸不在想你那些肮脏的书，巴不得回去守着它们！不——除了你被吓得忘了一切的那几个瞬间——先是法尔茅斯，然后是那个骑兵。哦，天父啊！竟怕区区一个肮脏的士兵！"
+但谈话起初便无精打采。王后抱怨患了疟疾，黑利阁下正不动声色地建议将三只蜘蛛挂在脖子上作为治此症的万灵药方时，艾丽亚诺拉夫人霍然起身。"唉，我的上帝！"她说，"我厌倦了这种毫无情义的援助！一路上没有一寸不在想你那些肮脏的书，巴不得回去守着它们！不——除了你被吓得忘了一切的那几个瞬间——先是法尔茅斯，然后是那个骑兵。哦，天父啊！竟怕区区一个肮脏的士兵！"
 
 ===Original===
 "Indeed, I was very much afraid," said Messire Heleigh, with perfect simplicity; "*timidus perire*, madame."
 
 ===Chinese===
-"我确实非常害怕，"黑利骁骑爵士坦率地说，"*timidus perire*（怯者赴死），夫人。"
+"我确实非常害怕，"黑利阁下坦率地说，"*timidus perire*（怯者赴死），夫人。"
 
 ===Original===
 "You have not even the grace to be ashamed! Yet I am shamed, messire, that Osmund Heleigh should have become the book-muddled pedant you are. For I loved young Osmund Heleigh."
 
 ===Chinese===
-"您竟连羞愧都没有！可我倒替您感到羞耻，骁骑爵士，奥斯蒙德·黑利竟变成了您这样一个书呆子式的迂腐学究。因为我爱过年轻时的奥斯蒙德·黑利。"
+"您竟连羞愧都没有！可我倒替您感到羞耻，阁下，奥斯蒙德·黑利竟变成了您这样一个书呆子式的迂腐学究。因为我爱过年轻时的奥斯蒙德·黑利。"
 
 ===Original===
 He also had risen in the firelight, and now its convulsive shadows marred two dogged faces. "I think it best not to recall that boy and girl who are so long dead. And, frankly, madame and Queen, the merit of the business I have in hand is questionable. It is you who have set all England by the ears, and I am guiding you toward opportunities for further mischief. I must serve you. Understand, madame, that ancient folly in Provence yonder has nothing to do with the affair. Count Manuel left you: and between his evasion and your marriage you were pleased to amuse yourself with me——"
@@ -494,7 +565,7 @@ He also had risen in the firelight, and now its convulsive shadows marred two do
 "Not so," Osmund retorted; "again I say to you with Tertullian, 'Let women paint their eyes with the tints of chastity, insert into their ears the Word of God, tie the yoke of Christ about their necks, and adorn their whole person with the silk of sanctity and the damask of devotion.' I say to you that the boy you wish to rescue from Wallingford, and make King of England, is freely rumored to be not verily the son of Sire Henry but the child of tall Manuel of Poictesme。I say to you that from the first you have made mischief in England. And I say to you——"
 
 ===Chinese===
-"并非如此，"奥斯蒙德反驳道，"我再次引用德尔图良（Tertullian）的话对您说：'让女人以贞洁的色彩涂画双眼，在耳中放入上帝的话语，在颈上套上基督的轭，以圣洁的丝绸和虔敬的锦缎装饰全身。'我对您说，您想从沃灵福德救出来并拥立为英格兰国王的那个孩子，坊间纷纷传言并非亨利大人（Sire Henry）的亲生骨肉，而是波伊克泰姆（Poictesme）高大的曼努埃尔（Manuel）之子。我对您说，您从一开始就在英格兰制造祸端。我还要对您说——"
+"并非如此，"奥斯蒙德反驳道，"我再次引用德尔图良（Tertullian）的话对您说：'让女人以贞洁的色彩涂画双眼，在耳中放入上帝的话语，在颈上套上基督的轭，以圣洁的丝绸和虔敬的锦缎装饰全身。'我对您说，您想从沃灵福德救出来并拥立为英格兰国王的那个孩子，坊间纷纷传言并非亨利陛下（Sire Henry）的亲生骨肉，而是普瓦图（Poictesme）高大的曼努埃尔（Manuel）之子。我对您说，您从一开始就在英格兰制造祸端。我还要对您说——"
 
 ===Original===
 But Dame Alianora was yawning quite frankly. "You will say to me that I brought foreigners into England, that I misguided the King, that I stirred up strife between the King and his barons. Eh, my God! I am sufficiently familiar with the harangue. Yet listen, my Osmund: They sold me like a bullock to a man I had never seen. I found him a man of wax, and I remoulded him. They asked of me an heir for England: I provided that heir. They gave me England as a toy; I played with it. I was the Queen, the source of honor, the source of wealth——the trough, in effect, about which swine gathered. Never since I came into England, Osmund, has any man or woman loved me; never in all my English life have I loved man or woman. Do you understand, my Osmund?——the Queen has many flatterers, but no friends. Not a friend in the world, my Osmund! And so the Queen made the best of it and amused herself."
@@ -536,7 +607,7 @@ Pensively the Queen considered this. "You are a good man, my Osmund," she said, 
 Followed four days of journeying. As Messer Dante had not yet surveyed Malebolge, Osmund Heleigh and Dame Alianora lacked a parallel for that which they encountered; their traverse discovered England razed, charred, and depopulate——picked bones of an island, a vast and absolute ruin about which passion-wasted men skulked like rats. Messire Heleigh and the Queen traveled without molestation; malice and death had journeyed before them on this road, and had swept it clear.
 
 ===Chinese===
-此后又走了四天。但丁（Dante）先生尚未勘察过马勒博尔杰（Malebolge），奥斯蒙德·黑利和艾丽亚诺拉夫人找不到与他们所见相仿的景象；他们所经过之处，英格兰已被夷为焦土、人口凋零——一座岛屿被剔尽的骨骸，一片辽阔而彻底的废墟，被战火摧残的男人们像老鼠一样在其中窜行。黑利骁骑爵士与王后一路未受侵扰；恶意与死亡已先他们一步走过这条路，把一切清扫干净。
+此后又走了四天。但丁（Dante）先生尚未勘察过马勒博尔杰（Malebolge），奥斯蒙德·黑利和艾丽亚诺拉夫人找不到与他们所见相仿的景象；他们所经过之处，英格兰已被夷为焦土、人口凋零——一座岛屿被剔尽的骨骸，一片辽阔而彻底的废墟，被战火摧残的男人们像老鼠一样在其中窜行。黑利阁下与王后一路未受侵扰；恶意与死亡已先他们一步走过这条路，把一切清扫干净。
 
 ===Original===
 At every trace of these hideous precessors Osmund Heleigh would say, "By a day's ride I might have prevented this." Or, "By a day's ride I might have saved this woman." Or, "By two days' riding I might have fed this child."
@@ -548,7 +619,7 @@ At every trace of these hideous precessors Osmund Heleigh would say, "By a day's
 The Queen kept Spartan silence, but daily you saw the fine woman age. In their slow advance every inch of misery was thrust before her for inspection; meticulously she observed and evaluated her handiwork. Enthroned, she had appraised from a distance the righteous wars she set afoot; trudging thus among the debris of these wars, she found they had unsuspected aspects. Bastling the royal army had recently sacked. There remained of this village the skeletons of two houses, and for the rest a jumble of bricks, rafters half-burned, many calcined fragments of humanity, and ashes. At Bastling, Messire Heleigh turned to the Queen toiling behind.
 
 ===Chinese===
-王后保持着斯巴达人般的沉默，但你每天都看到这杰出的妇人在衰老。在缓慢的行进中，每一寸苦难都被推到她眼前供她审视；她一丝不苟地观察并评估自己的杰作。端坐王座时，她曾从远处审视自己发动的那些正义之战；如今跋涉在这些战争的废墟之间，她发现它们有着出人意料的面目。巴斯特灵（Bastling）刚刚被王军洗劫过。这个村庄只剩下两座房屋的骨架，其余不过是一堆砖头、半烧焦的椽木、许多烧焦的人体碎片，以及灰烬。在巴斯特灵，黑利骁骑爵士回头望向在身后艰难行走的王后。
+王后保持着斯巴达人般的沉默，但你每天都看到这杰出的妇人在衰老。在缓慢的行进中，每一寸苦难都被推到她眼前供她审视；她一丝不苟地观察并评估自己的杰作。端坐王座时，她曾从远处审视自己发动的那些正义之战；如今跋涉在这些战争的废墟之间，她发现它们有着出人意料的面目。巴斯特灵（Bastling）刚刚被王军洗劫过。这个村庄只剩下两座房屋的骨架，其余不过是一堆砖头、半烧焦的椽木、许多烧焦的人体碎片，以及灰烬。在巴斯特灵，黑利阁下回头望向在身后艰难行走的王后。
 
 ===Original===
 "Oh, madame!" he said, in a dry whisper, "this was the home of so many men!"
@@ -608,13 +679,13 @@ So they stood silent in the ruins of Bastling.
 But Messire Heleigh threw back his head and laughed, new color in his face. "Presently men will build here, my Queen. Presently, as in legend was reborn the Arabian bird, arises from these ashes a lordlier and more spacious town."
 
 ===Chinese===
-但黑利骁骑爵士仰头大笑，脸上泛起新的血色。"不久人们就会在这里重建，我的王后。不久，正如传说中不死鸟（Arabian bird）浴火重生，从这些灰烬中将升起一座更宏伟、更广阔的城镇。"
+但黑利阁下仰头大笑，脸上泛起新的血色。"不久人们就会在这里重建，我的王后。不久，正如传说中不死鸟（Arabian bird）浴火重生，从这些灰烬中将升起一座更宏伟、更广阔的城镇。"
 
 ===Original===
 They went forward. The next day chance loosed upon them Gui Camoys, lord of Bozon, Foliot, and Thwenge, who, riding alone through Poges Copse, found there a man and a woman over their limited supper. The woman had thrown back her hood, and Camoys drew rein to stare at her. Lispingly he spoke the true court dialect.
 
 ===Chinese===
-他们继续前行。第二天，命运将居伊·卡穆瓦（Gui Camoys）——博宗（Bozon）、福利奥（Foliot）与斯温吉（Thwenge）的领主——引到了他们面前。他独骑穿过波日树林（Poges Copse）时，发现一男一女正在那里吃着简陋的晚餐。女子掀开了兜帽，卡穆瓦勒住缰绳盯着她看。他用娇揉造作的宫廷腔调说话。
+他们继续前行。第二天，命运将居伊·卡穆瓦（Gui Camoys）——博宗（Bozon）、福利奥（Foliot）与斯温吉（Thwenge）的领主——引到了他们面前。他独骑穿过波日树林（Poges Copse）时，发现一男一女正在那里吃着简陋的晚餐。女子掀开了兜帽，卡穆瓦勒住缰绳盯着她看。他用矫揉造作的宫廷腔调说话。
 
 ===Original===
 "*Ma belle*," said this Camoys, in friendly condescension, "*n'estez vous pas jongleurs*?"
@@ -626,7 +697,7 @@ They went forward. The next day chance loosed upon them Gui Camoys, lord of Bozo
 Dame Alianora smiled up at him. "*Ouais, messire; mon mary faict les chançons*——" She paused, with dilatory caution, for Camoys had leaped from his horse, giving a great laugh.
 
 ===Chinese===
-艾丽亚诺拉夫人朝他嫣然一笑。"*Ouais, messire; mon mary faict les chançons*（是呀，骁骑爵士；我的丈夫谱写歌曲）——"她迟疑地停住了，因为卡穆瓦已跳下马来，放声大笑。
+艾丽亚诺拉夫人朝他嫣然一笑。"*Ouais, messire; mon mary faict les chançons*（是呀，阁下；我的丈夫谱写歌曲）——"她迟疑地停住了，因为卡穆瓦已跳下马来，放声大笑。
 
 ===Original===
 "A prize! ho, an imperial prize!" Camoys shouted. "A peasant woman with the Queen's face, who speaks French! And who, madame, is this? Have you by any chance brought pious Lewis from oversea? Have I bagged a brace of monarchs?"
@@ -638,37 +709,37 @@ Dame Alianora smiled up at him. "*Ouais, messire; mon mary faict les chançons*�
 Here was imminent danger, for Camoys had known the Queen some fifteen years. Messire Heleigh rose, his five days' beard glinting like hoarfrost as his mouth twitched.
 
 ===Chinese===
-此时危险迫在眉睫，因为卡穆瓦认识王后已有大约十五年了。黑利骁骑爵士站起身来，五天未刮的胡茬如白霜般闪烁，嘴唇微微颤抖。
+此时危险迫在眉睫，因为卡穆瓦认识王后已有大约十五年了。黑利阁下站起身来，五天未刮的胡茬如白霜般闪烁，嘴唇微微颤抖。
 
 ===Original===
 "I am Osmund Heleigh, messire, younger brother to the Earl of Brudenel."
 
 ===Chinese===
-"我是奥斯蒙德·黑利，骁骑爵士，布鲁德尔伯爵（Earl of Brudenel）的幼弟。"
+"我是奥斯蒙德·黑利，阁下，布鲁德尔伯爵（Earl of Brudenel）的幼弟。"
 
 ===Original===
 "I have heard of you, I believe——the fellow who spoils parchment. This is odd company, however, Messire Osmund, for Brudenel's brother."
 
 ===Chinese===
-"我想我听说过你——那个糟蹋羊皮纸的家伙。不过，奥斯蒙德骁骑爵士，与布鲁德尔的弟弟做伴，倒是有些奇怪。"
+"我想我听说过你——那个糟蹋羊皮纸的家伙。不过，奥斯蒙德阁下，与布鲁德尔的弟弟做伴，倒是有些奇怪。"
 
 ===Original===
 "A gentleman must serve his Queen, messire. As Cicero very justly observes——"
 
 ===Chinese===
-"一位绅士理应为他的王后效劳，骁骑爵士。正如西塞罗（Cicero）极为公正地指出的那样——"
+"一位绅士理应为他的王后效劳，阁下。正如西塞罗（Cicero）极为公正地指出的那样——"
 
 ===Original===
 "I am inclined to think that his political opinions are scarcely to our immediate purpose. This is a high matter, Messire Heleigh. To let the sorceress pass is, of course, out of the question; upon the other hand, I observe that you lack weapons of defence. Yet if you will have the kindness to assist me in unarming, your courtesy will place our commerce on more equal footing."
 
 ===Chinese===
-"我倒觉得他的政治见解与我们眼前的事几乎无关。这可是件大事，黑利骁骑爵士。放走那个女巫自然绝无可能；但另一方面，我注意到您缺乏防身的武器。不过，如果您不介意帮我解除武装，您的礼貌将使我们的交易更加平等。"
+"我倒觉得他的政治见解与我们眼前的事几乎无关。这可是件大事，黑利阁下。放走那个女巫自然绝无可能；但另一方面，我注意到您缺乏防身的武器。不过，如果您不介意帮我解除武装，您的礼貌将使我们的交易更加平等。"
 
 ===Original===
 Osmund had turned very white. "I am no swordsman, messire——"
 
 ===Chinese===
-奥斯蒙德面色变得煞白。"我不是剑客，骁骑爵士——"
+奥斯蒙德面色变得煞白。"我不是剑客，阁下——"
 
 ===Original===
 "Now, this is not handsome of you," Camoys began. "I warn you that people will speak harshly of us if we lose this opportunity of gaining honor. And besides, the woman will be burned at the stake. Plainly, you owe it to all three of us to fight."
@@ -704,7 +775,7 @@ He spread out his hands. "That is God's affair, madame."
 "Of course I am afraid," said Messire Heleigh, irritably.
 
 ===Chinese===
-"我当然怕，"黑利骁骑爵士烦躁地说。
+"我当然怕，"黑利阁下烦躁地说。
 
 ===Original===
 After that he unarmed Camoys, and presently they faced each other in their tunics. So for the first time in the journey Osmund's long falchion saw daylight. He had thrown away his dagger, as Camoys had none.
@@ -764,7 +835,7 @@ So Osmund rose, blind with tears and shivering. The Queen bound up their wounds 
 "For private purposes of His own, madame," he observed, "and doubtless for sufficient reasons, God has singularly favored your cause. I am neither a fool nor a pagan to question His decision, and you two may go your way unhampered. But I have had my head broken with my own helmet, and this I consider to be a proceeding very little conducive toward enhancing my reputation. Of your courtesy, messire, I must entreat another meeting."
 
 ===Chinese===
-"出于祂自身的隐秘旨意，夫人，"他评论道，"无疑有充足的理由，上帝格外垂青您的事业。我不是傻瓜，也不是异教徒，不会质疑祂的裁决，你们二位可以不受阻拦地继续赶路。但我的脑袋被自己的头盔打破了，在我看来，这对提升我的声誉几乎毫无助益。恳请阁下，骁骑爵士，我必须请求再战一场。"
+"出于祂自身的隐秘旨意，夫人，"他评论道，"无疑有充足的理由，上帝格外垂青您的事业。我不是傻瓜，也不是异教徒，不会质疑祂的裁决，你们二位可以不受阻拦地继续赶路。但我的脑袋被自己的头盔打破了，在我看来，这对提升我的声誉几乎毫无助益。恳请您，阁下，我必须请求再战一场。"
 
 ===Original===
 Osmund shrank as if from a blow. Then, with a short laugh, he conceded that this was Camoys' right, and they fixed upon the following Saturday, with Poges Copse as the rendezvous.
@@ -776,7 +847,7 @@ Osmund shrank as if from a blow. Then, with a short laugh, he conceded that this
 "I would suggest that the combat be to the death," Gui Camoys said, "in consideration of the fact it was my own helmet. You must undoubtedly be aware, Messire Osmund, that such an affront is practically without any parallel."
 
 ===Chinese===
-"考虑到打我的毕竟是我自己的头盔，"居伊·卡穆瓦说，"我建议决斗以一方死亡为终。奥斯蒙德骁骑爵士，您想必十分清楚，这样的羞辱几乎是史无前例的。"
+"考虑到打我的毕竟是我自己的头盔，"居伊·卡穆瓦说，"我建议决斗以一方死亡为终。奥斯蒙德阁下，您想必十分清楚，这样的羞辱几乎是史无前例的。"
 
 ===Original===
 This, too, was agreed upon.
@@ -800,7 +871,7 @@ Then, after asking if they needed money, which was courteously declined, Gui Cam
 Thus he prayed, while Gui Camoys sang, riding deeper into the tattered, yellowing forest. By an odd chance Camoys had lighted on that song made by Thibaut of Champagne, beginning *Signor, saciez, ki or ne s'en ira*, which denounces all halfhearted servitors of Heaven; and this he sang with a lilt gayer than his matter countenanced. Faintly there now came to Osmund and the Queen the sound of Camoys' singing, and they found it, in the circumstances, ominously apt.
 
 ===Chinese===
-他就这样祈祷着，而居伊·卡穆瓦一路高歌，骑马深入那片凋敝枯黄的林中。碰巧卡穆瓦选中了香槟的蒂博（Thibaut of Champagne）所作的那首以*Signor, saciez, ki or ne s'en ira*（诸位须知，今日之事不会消逝）开头的歌，歌中斥责一切半心半意侍奉上天的人；他唱时的欢快曲调与歌词的沉重颇不相称。此时奥斯蒙德和王后隐约听到卡穆瓦的歌声，他们觉得在此情境下，这歌声不祥地恰如其分。
+他就这样祈祷着，而居伊·卡穆瓦一路高歌，骑马深入那片凋敝枯黄的林中。碰巧卡穆瓦选中了香槟的蒂博（Thibaut of Champagne）所作的那首以*Signor, saciez, ki or ne s'en ira*（诸位须知，凡今日不肯前行者）开头的歌，歌中斥责一切半心半意侍奉上天的人；他唱时的欢快曲调与歌词的沉重颇不相称。此时奥斯蒙德和王后隐约听到卡穆瓦的歌声，他们觉得在此情境下，这歌声不祥地恰如其分。
 
 ===Original===
 Sang Camoys:
@@ -814,7 +885,10 @@ Sang Camoys:
 						Descendez luit en infer le parfont."
 
 ===Chinese===
-"而你们——我从未从你们那里得到过帮助的人啊——今夜便坠入地狱的最深处吧。"
+
+"而你们——我从未从你们那里得到过帮助的人啊——
+
+今夜便坠入地狱的最深处吧。"
 
 ===Original===
 Dame Alianora shivered. But she was a capable woman, and so she said: "I may have made mistakes. But I am sure I never meant any harm, and I am sure, too, that God will be more sensible about it than are you poets."
@@ -826,7 +900,7 @@ Dame Alianora shivered. But she was a capable woman, and so she said: "I may hav
 They slept that night in Ousley Meadow, and the next afternoon came safely to Bristol. You may learn elsewhere with what rejoicing the royal army welcomed the Queen's arrival, how courage quickened at sight of the generous virago. In the ebullition Messire Heleigh was submerged, and Dame Alianora saw nothing more of him that day. Friday there were counsels, requisitions, orders signed, a memorial despatched to Pope Urban, chief of all a letter (this in the Queen's hand throughout) privily conveyed to the Lady Maude de Mortemer, who shortly afterward contrived Prince Edward's escape from her husband's gaolership. There was much sowing of a seed, in fine, that eventually flowered victory. There was, however, no sign of Osmund Heleigh, though by Dame Alianora's order he was sought.
 
 ===Chinese===
-那天夜里他们在奥斯利草地（Ousley Meadow）露营，次日下午平安抵达布里斯托尔。你可以在别处读到王军以何等喜悦迎接王后的到来，看到那位慷慨的女中豪杰时士气如何高涨。在一片欢腾中，黑利骁骑爵士被淹没了，艾丽亚诺拉夫人那天再没见到他。星期五，议事、征调、签署命令、向教皇乌尔班（Pope Urban）递交请愿书，最重要的是——一封全程由王后亲笔的密信被秘密送达莫德·德·莫特梅尔夫人（Lady Maude de Mortemer）手中，后者不久便设法帮助爱德华王子从她丈夫的囚禁中逃脱。总之，播种已毕，最终将开出胜利之花。然而奥斯蒙德·黑利不见踪影，尽管艾丽亚诺拉夫人已下令搜寻。
+那天夜里他们在奥斯利草地（Ousley Meadow）露营，次日下午平安抵达布里斯托尔。你可以在别处读到王军以何等喜悦迎接王后的到来，看到那位慷慨的女中豪杰时士气如何高涨。在一片欢腾中，黑利阁下被淹没了，艾丽亚诺拉夫人那天再没见到他。星期五，议事、征调、签署命令、向教皇乌尔班（Pope Urban）递交请愿书，最重要的是——一封全程由王后亲笔的密信被秘密送达莫德·德·莫特梅尔夫人（Lady Maude de Mortemer）手中，后者不久便设法帮助爱德华王子从她丈夫的囚禁中逃脱。总之，播种已毕，最终将开出胜利之花。然而奥斯蒙德·黑利不见踪影，尽管艾丽亚诺拉夫人已下令搜寻。
 
 ===Original===
 On Saturday at seven in the morning he came to her lodging, in complete armor. From the open helmet his wrinkled face, showing like a wizened nut in a shell, smiled upon her questionings.
@@ -874,7 +948,7 @@ The Queen stared at him for a while; on a sudden she broke into a curious fit of
 "Indeed the debt is on the other side. The trivial services I rendered you were such as any gentleman must render a woman in distress. Naught else have I afforded you, madame, save very anciently a Sestina. Ho, a Sestina! And in return you have given me a Sestina of fairer make——a Sestina of days, six days of manly common living." His eyes were fervent.
 
 ===Chinese===
-"事实上这笔债在另一方。我为您做的那些微不足道的事，不过是一位绅士对落难女子理应尽到的义务。除此之外，夫人，我给过您的只有一首久远的塞斯蒂纳。嗬，一首塞斯蒂纳！而您回赠了我一首更美的塞斯蒂纳——一首岁月的塞斯蒂纳，六天堂堂正正的日常生活。"他的双目炽热。
+"事实上这笔债在另一方。我为您做的那些微不足道的事，不过是一位绅士对落难女子理应尽到的义务。除此之外，夫人，我给过您的只有一首久远的塞斯蒂纳。嗬，一首塞斯蒂纳！而您回赠了我一首更美的塞斯蒂纳——一首岁月的塞斯蒂纳，六天里堂堂正正的日常生活。"他的双目炽热。
 
 ===Original===
 She kissed him on either cheek. "Farewell, my champion!"
@@ -926,7 +1000,18 @@ Sang Osmund Heleigh:
 						That bartered life for love no love may bring."
 
 ===Chinese===
-"爱播种，恋人收获；而你们将看见心爱之人的明眸闪耀，感受心爱之人的双唇依恋——一旦入了坟墓，你们便再也不能对春天的幸福无动于衷，在那里也得不到爱的恩泽——因为以生命换取爱情的人，到了爱无法带到之处，也得不到爱。"
+
+"爱播种，恋人收获；而你们将看见
+
+心爱之人的明眸闪耀，感受心爱之人的双唇依恋——
+
+一旦入了坟墓，你们便再也无从体会，
+
+对春日的幸福再无知觉，
+
+在那里也得不到爱的恩泽——因为
+
+以生命换取爱的人，带不走一丝爱。"
 
 ===Original===
 So he rode away and thus out of our history. But in the evening Gui Camoys came into Bristol under a flag of truce, and behind him heaved a litter wherein lay Osmund Heleigh's body.
@@ -944,13 +1029,13 @@ So he rode away and thus out of our history. But in the evening Gui Camoys came 
 "That he shall not lack," the Queen said, and gently unclasped from Osmund's wrinkled neck the thin gold chain, now locketless. "There was a portrait here," she said; "the portrait of a woman whom he loved in his youth, Messire Camoys. And all his life it lay above his heart."
 
 ===Chinese===
-"这不会短缺的，"王后说着，轻轻从奥斯蒙德皱纹密布的脖颈上解下那条已无挂坠盒的细金链。"这里曾有一幅画像，"她说，"一位他年轻时深爱的女子的画像，卡穆瓦骁骑爵士。它一生都挂在他的心口。"
+"这不会短缺的，"王后说着，轻轻从奥斯蒙德皱纹密布的脖颈上解下那条已无挂坠盒的细金链。"这里曾有一幅画像，"她说，"一位他年轻时深爱的女子的画像，卡穆瓦阁下。它一生都挂在他的心口。"
 
 ===Original===
 Camoys answered stiffly: "I imagine this same locket to have been the object which Messire Heleigh flung into the river, shortly before we began our combat. I do not rob the dead, madame."
 
 ===Chinese===
-卡穆瓦生硬地答道："我想那个挂坠盒便是黑利骁骑爵士在我们决斗前不久扔进河里的东西。我不抢死人的东西，夫人。"
+卡穆瓦生硬地答道："我想那个挂坠盒便是黑利阁下在我们决斗前不久扔进河里的东西。我不抢死人的东西，夫人。"
 
 ===Original===
 "Well," the Queen said, "he always did queer things, and so, I shall always wonder what sort of lady he picked out to love, but it is none of my affair."
@@ -968,4 +1053,4 @@ Afterward she set to work on requisitions in the King's name. But Osmund Heleigh
 How the same cause prospered (Nicolas concludes), how presently Dame Alianora reigned again in England and with what wisdom, and how in the end this great Queen died a nun at Ambresbury and all England wept therefor——this you may learn elsewhere. I have chosen to record six days of a long and eventful life; and (as Messire Heleigh might have done) I say modestly with him of old, *Majores majora sonent*. Nevertheless, I assert that many a forest was once a pocketful of acorns.
 
 ===Chinese===
-这一事业后来如何兴旺（尼古拉斯写道），艾丽亚诺拉夫人如何不久后重掌英格兰并以何等智慧施政，以及这位伟大的王后最终如何在安布里斯伯里修道院以修女之身辞世、全英格兰为之哀恸——这些你可以在别处读到。我选择记录一段漫长而多事的人生中的六天；而且（正如黑利骁骑爵士或许会做的那样）我谦逊地引用古人之语：*Majores majora sonent*（让伟大的人物颂扬更伟大的事业）。尽管如此，我断言，每一片广袤的森林曾经都不过是满口袋的橡实。
+这一事业后来如何兴旺（尼古拉写道），艾丽亚诺拉夫人如何不久后重掌英格兰并以何等智慧施政，以及这位伟大的王后最终如何在安布里斯伯里修道院以修女之身辞世、全英格兰为之哀恸——这些你可以在别处读到。我选择记录一段漫长而多事的人生中的六天；而且（正如黑利阁下或许会做的那样）我谦逊地引用古人之语：*Majores majora sonent*（让伟大的人物颂扬更伟大的事业）。尽管如此，我断言，每一片广袤的森林曾经都不过是满口袋的橡实。

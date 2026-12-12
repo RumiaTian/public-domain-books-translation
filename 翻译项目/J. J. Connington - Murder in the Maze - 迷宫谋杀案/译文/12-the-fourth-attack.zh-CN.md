@@ -486,13 +486,14 @@ He led the boy gently outside into the hall.
 “But who’d do a thing like that?” he demanded.
 
 ===Chinese===
+
 从他的语气听得分明，他对这桩案子并不往轻里看。话音才落，他们就听见有人蹬蹬蹬奔上楼来。门被猛地推开；克林顿爵士刚来得及横身挡住，阿瑟·霍克赫斯特便闯进了房。这少年显然激动已极。他在楼下得了信，一时情急便冲了上来。
 
 “嘘！”克林顿爵士恼火地说，“别像头蛮牛似的往里闯！”
 
 他把少年温和地带出去，到了门厅里。
 
-“你姐姐跟你两位舅舅一样，挨了那种飞镖。”他解释道，“到目前为止，这东西还没有要她的命；可你也用不着往乐观里想。我已经派人去请阿德斯利博士。他懂那种毒药；或许他能有点办法。”阿瑟似乎管不住自己的激动。
+“你妹妹跟你两位舅舅一样，挨了那种飞镖。”他解释道，“到目前为止，这东西还没有要她的命；可你也用不着往乐观里想。我已经派人去请阿德斯利博士。他懂那种毒药；或许他能有点办法。”阿瑟似乎管不住自己的激动。
 
 “可谁会干出这种事？”他质问道。
 
@@ -562,6 +563,7 @@ Arthur glared at him with unconcealed fury.
 He turned back to the window again, and stared out into the night.
 
 ===Chinese===
+
 阿瑟·霍克赫斯特一直背对房间站在窗前，克林顿爵士一进来，他便霍地转过身。他那张脸仿佛被一团翻腾的情绪搅得变了形：愤怒、猜忌与忧急，清清楚楚写在上面。
 
 “怎么样，”他尖利地质问道，“你还有什么能再告诉我们的？”
@@ -570,7 +572,7 @@ He turned back to the window again, and stared out into the night.
 
 阿瑟毫不掩饰怒火，瞪着他。
 
-“躺在鬼门关口边的又不是你的姐姐，这还看不出来吗！换了你，未必还这样沉得住气。”
+“躺在鬼门关口边的又不是你的妹妹，这还看不出来吗！换了你，未必还这样沉得住气。”
 
 他又转回窗前，瞪视着外面的黑夜。
 
@@ -614,6 +616,7 @@ At the exclamation Arthur turned back towards the room. His face changed as he c
 He looked Arthur up and down for a moment; then, disregarding the owner’s outstretched hand, he passed the airgun to Sir Clinton, who took it from him without a word. Arthur stepped forward angrily as though to recover his property; but at that moment a fresh interruption occurred. Again the door opened, but this time the grim figure of Ardsley appeared on the threshold. He waited for a moment until he saw that he had secured the attention of them all, then he turned towards Sir Clinton and gave him his verdict.
 
 ===Chinese===
+
 克林顿爵士还不及答话，门开了，温多弗匆匆进了房。他头发蓬乱，领带松垮，晚宴服上东一块绿西一块棕的污渍，分明是长时间搜寻蹭上的。可他手里提着的，正是克林顿爵士要的东西——那支气枪。
 
 “好样的！”郡警察局长赞了一句，目光落在这件武器上。
@@ -622,7 +625,7 @@ He looked Arthur up and down for a moment; then, disregarding the owner’s outs
 
 “你从哪儿弄来的，嗯？那是我最好的一支气枪！”
 
-“那么说，这就是那件差点儿送了你姐姐命的东西。”温多弗说，一面带疑虑地望着阿瑟那张失态的脸，“我在外头那丛杜鹃花里找到的。它被人硬塞进了灌木丛正当中；所以才找了那么久。”
+“那么说，这就是那件差点儿送了你妹妹命的东西。”温多弗说，一面带疑虑地望着阿瑟那张失态的脸，“我在外头那丛杜鹃花里找到的。它被人硬塞进了灌木丛正当中；所以才找了那么久。”
 
 他把阿瑟上下打量了片刻；随后，并不理会主人伸出的手，把气枪递给了克林顿爵士，爵士一言不发地接了过去。阿瑟怒冲冲抢上一步，像要夺回自己的东西；可就在这时，又来了一重新的打断。门再度打开，这一回，门槛上出现的是阿德斯利那神情严峻的身影。他等了一等，直到看清自己抓住了所有人的注意，才转向克林顿爵士，宣布了他的判断。
 

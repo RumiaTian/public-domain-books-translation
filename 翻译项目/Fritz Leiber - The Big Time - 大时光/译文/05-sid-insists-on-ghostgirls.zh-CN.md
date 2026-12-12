@@ -4,9 +4,7 @@
 > Whenever I take up a newspaper and read it, I fancy I see ghosts creeping between the lines. There must be ghosts all over the world. They must be as countless as the grains of the sands, it seems to me.
 
 ===Chinese===
-> 每当我拿起一份报纸来读，我总仿佛看见幽灵在字里行间爬动。全世界一定到处都是幽灵。依我看，它们必定多得数不清，像沙粒一样。（译注：易卜生《当我们死而复苏时》。）
-
----
+> 每当我拿起一份报纸来读，我总仿佛看见幽灵在字里行间爬动。全世界一定到处都是幽灵。依我看，它们必定多得数不清，像沙粒一样。（译注：出自易卜生《群鬼》。）
 
 ===Original===
 My Elizabethan boy friend put his fists on his hips and laid down the law to us as if we were a lot of nervous children who’d been playing too hard.
@@ -40,8 +38,6 @@ There’s your basis for the Place and the wild way it goes about its work, and 
 
 这就是场所的根基，也是它那套疯疯癫癫办事路数的根基，还是大多数别的疗养站或娱乐站的根基。「招待员」这名目容易叫人误会，可我喜欢。她得远远不止是个好派的派对女郎——或男孩——虽说这一条她也得够格。她得同时是护士、心理学家、女演员、母亲、实务民俗学家，外加一长串名头更长的行当——还要是个靠得住的朋友。
 
----
-
 ===Original===
 None of us are all those things perfectly or even near it. We just try. But when the call comes, Entertainers have to forget grudges and gripes and envies and jealousies—and remember, they’re lively people with sharp emotions—because there isn’t any time then for anything but *help and don’t ask who*!
 
@@ -72,9 +68,7 @@ Erich acted stiffly hurt at losing me, but I knew he wasn’t. He thinks he has 
 And when Sid formally wafted the Countess out of Stores—a real blonde stunner in a white satin hobble skirt with a white egret swaying up from her tiny hat, way ahead of Maud and Lili and me when it comes to looks, though transparent as cigarette smoke—and when Erich clicked his heels and bowed over her hand and proudly conducted her to a couch, black Svengali to her Trilby, and started to German-talk some life into her with much head cocking and toothy smiling and a flow of witty flattery, and when she began to flirt back and the dream look in her eyes sharpened hungrily and focused on him—well, then I knew that Erich was happy and felt he was doing proud by the Reichswehr. No, my little commandant wasn’t worrying me on that score.
 
 ===Chinese===
-再说，当西德郑重其事地把伯爵夫人（the Countess）从库房区里请出来——一位真正的金发尤物，白色缎面窄摆裙，小帽上摇曳着一枝白鹭羽，论容貌把莫德、莉莉和我甩出几条街，虽说透明得像香烟的烟——当埃里希碰响靴跟，吻她的手，风风光光把她引到一张躺椅上，当她的黑斯文加利，配他那特丽尔比（译注：Svengali 与 Trilby，杜·莫里耶小说《软帽子》里的催眠大师与受其摆布的歌女），歪着脑袋、龇着牙笑，用滔滔不绝的机智恭维外加德语，给她嘴里说进一点生气，而她也回抛起媚眼、眼里那副梦茫茫的神色饿津津地聚焦到他身上——好吧，那时候我就知道，埃里希是快活的，还觉得他给国防军争了光。不，我那位小指挥官在那一头上不叫我操心。
-
----
+再说，当西德郑重其事地把伯爵夫人（the Countess）从库房区里请出来——一位真正的金发尤物，白色缎面窄摆裙，小帽上摇曳着一枝白鹭羽，论容貌把莫德、莉莉和我甩出几条街，虽说透明得像香烟的烟——当埃里希碰响靴跟，吻她的手，风风光光把她引到一张躺椅上，当她的黑斯文加利，配她那特丽尔比（译注：Svengali 与 Trilby，杜·莫里耶小说《软帽子》里的催眠大师与受其摆布的歌女），歪着脑袋、龇着牙笑，用滔滔不绝的机智恭维外加德语，给她嘴里说进一点生气，而她也回抛起媚眼、眼里那副梦茫茫的神色饿津津地聚焦到他身上——好吧，那时候我就知道，埃里希是快活的，还觉得他给国防军争了光。不，我那位小指挥官在那一头上不叫我操心。
 
 ===Original===
 Mark had drawn a Greek hetaera, name of Phryne; I suppose not the one who maybe still does the famous courtroom striptease back in Athens, and he was waking her up with little sips of his scotch and soda, though, from some looks he’d flashed, I got the idea Kaby was the kid he really went for. Sid was coaxing the fighting gal to take some high-energy bread and olives along with the wine, and, for a wonder, Doc seemed to be carrying on an animated and rational conversation with Sevensee and Maud, maybe comparing notes on the Northern Venusian Shallows, and Beau had got on to Panther Rag, and Bruce and Lili were leaning on the piano, smiling very appreciatively, but talking to each other a mile a minute.

@@ -1,4 +1,4 @@
-## XXVII / 二十七
+## XXVII / 第二十七章
 
 ===Original===
 Mary spent most of the day lying on the bed except when she heard footsteps on the path in front of the door, then she got up quickly and pretended to be patching clothes.
@@ -58,11 +58,9 @@ Mary shook her head. She had done nothing to win such a blessing. Maum Hannah si
 
 「不是，姑婆，我不是那个意思。」
 
-汉纳婆婆哼了一声。临走之前，她要玛丽告诉她一件事：她到底做过什么，上帝才这样赐福给她，给了她一个容不下她的丈夫？
+汉纳婆婆哼了一声。临走之前，她要玛丽告诉她一件事：她到底做过什么，上帝才该这样赐福给她，给她一个不叫她受罪的丈夫？
 
 玛丽摇了摇头。她没做过什么事，当得起这样一份福气。汉纳婆婆叹了口气，道了晚安。
-
----
 
 			
 

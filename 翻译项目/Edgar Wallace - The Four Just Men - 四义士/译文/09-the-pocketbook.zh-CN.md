@@ -11,7 +11,7 @@ The final warning was brief and to the point:
 > (Signed) Four Just Men
 
 ===Chinese===
-> 关于《外侨引渡法案》，限你到明晚重新考虑你的立场。若下午六时各家晚报尚无你撤回此案的公告，我等别无他途，唯有践诺。你将于晚八时死去。兹附上警方为你明日安全所作秘密部署简表一份，供你参详。别矣。
+> 关于《外侨引渡（政治罪）法案》，限你到明晚重新考虑你的立场。若下午六时各家晚报尚无你撤回此案的公告，我等别无他途，唯有践诺。你将于晚八时死去。兹附上警方为你明日安全所作秘密部署简表一份，供你参详。别矣。
 
 > （签名）四义士
 
@@ -53,7 +53,6 @@ Falmouth shut his teeth.
 
 「要么您活着出来，要么，老天在上，他们得杀两个。」他说，眼里闪着一点光，替他的决心说话。
 
----
 ===Original===
 The news that yet another letter had reached the great statesman was on the streets at ten o’clock that night. It circulated through the clubs and theatres, and between the acts grave-faced men stood in the vestibules discussing Ramon’s danger. The House of Commons was seething with excitement. In the hope that the minister would come down, a strong House had gathered, but the members were disappointed, for it was evident soon after the dinner recess that Sir Philip had no intention of showing himself that night.
 
@@ -430,7 +429,7 @@ They turned the leaf. This was filled with figures.
 > “Will not leave D.S., except to Hs. Will drive to Hs in M.C. (4 dummy brghms first), 8:30. At 2 600 p arve traf divtd Embank, 80 spls inside D.S. One each rm, three each cor, six basemt, six rf. All drs wide opn allow each off see another, all spls will carry revr. Nobody except F. and H. to approach R. In Hse strange gal filled with pl, all press vouched for. 200 spl in cor. If nec battalion guards at disposal.”
 
 ===Chinese===
-> 「不离 D.S.，唯赴 Hs.。乘 M.C. 赴 Hs.（先发 4 辆伪 bhms），8:30。2 时 600 警抵，车辆分流河滨大道，D.S. 内 80 spls。每室一人，每角三人，地下室六人，屋顶六人。诸门大开，使各警互见；众警携左轮。除 F. 与 H. 外任何人不得近 R.。议院异廊满员，报人皆具保。走廊 200 警。必要时可调营卫。」
+> 「不离 D.S.，唯赴 Hs.。乘 M.C. 赴 Hs.（先发 4 辆伪马车），8:30。2 时 600 警抵，车辆分流河滨大道，D.S. 内 80 特警。每室一人，每角三人，地下室六人，屋顶六人。诸门大开，使各警互见；众警携左轮。除 F. 与 H. 外任何人不得近 R.。议院异廊满员，报人皆具保。走廊 200 警。必要时可调营卫。」
 
 ===Original===
 The policemen read this over slowly.

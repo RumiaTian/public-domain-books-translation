@@ -22,9 +22,10 @@ She was roused from this fearful state of stupefaction and despair, which those 
 
 Margaret’s high spirits seemed to have sunk in her hour of danger. She hinted that that hour was rapidly approaching, and that she earnestly implored the presence of her affectionate kinswoman to soothe and sustain in the moment of her approaching peril. She added, that the manly and affectionate tenderness of John Sandal at this period, had touched her heart more deeply, if possible, than all the former testimonies of his affection﻿—but that she could not bear his resignation of all his usual habits of rural amusement, and of the neighbouring society﻿—that she in vain had chided him from her couch, where she lingered in pain and hope, and hoped that Elinor’s presence might induce him to yield to her request, as he must feel, on her arrival, the dearest companion of her youth was present﻿—and that, at such a moment, a female companion was more suitable than even the gentlest and most affectionate of the other sex.
 ===Chinese===
+
 将她从这种但凡亲历过的人连动笔描述都要打寒噤的麻木绝望中唤醒的，是玛格丽特寄来的一封信。此前她也曾收到过玛格丽特的好几封来信，尽数搁在一旁未曾回复（这在当时也算不得稀罕），可这一封她却一把撕开，带着难以言喻的急切读完，随即便动身以行动回信。
 
-在临产险关将近之际，玛格丽特平日那股高傲意气似乎也低落下来。她在信中隐约提及那一刻正飞快逼近，恳切哀求深爱自己的表妹前来陪伴，在即将降临的危难关头抚慰并支撑自己。她又写道，约翰·桑德尔近来那份既刚毅又深情的体贴，甚至比他从前献上的一切爱意更深地打动了她的心——只是她实在不忍见他为了自己废寝忘食，放弃了一切平日的田园消遣与邻里交游——自己再三赶他离开榻前却徒劳无功，只能日日在痛楚与盼望中煎熬；如今唯盼埃莉诺到来能劝动他顺从自己的心愿，因为埃莉诺一到，他便知道自己青春岁月里最亲密的伴侣就在身旁——况且在这等关头，一位同性闺伴也远比世上最温柔深情的男子更合宜。
+在临产险关将近之际，玛格丽特平日那股高傲意气似乎也低落下来。她在信中隐约提及那一刻正飞快逼近，恳切哀求深爱自己的堂妹前来陪伴，在即将降临的危难关头抚慰并支撑自己。她又写道，约翰·桑德尔近来那份既刚毅又深情的体贴，甚至比他从前献上的一切爱意更深地打动了她的心——只是她实在不忍见他为了自己废寝忘食，放弃了一切平日的田园消遣与邻里交游——自己再三赶他离开榻前却徒劳无功，只能日日在痛楚与盼望中煎熬；如今唯盼埃莉诺到来能劝动他顺从自己的心愿，因为埃莉诺一到，他便知道自己青春岁月里最亲密的伴侣就在身旁——况且在这等关头，一位同性闺伴也远比世上最温柔深情的男子更合宜。
 
 ===Original===
 Elinor set out directly. The purity of her feelings had formed an impenetrable barrier between her heart and its object﻿—and she apprehended no more danger from the presence of one who was wedded, and wedded to her relative, than from that of her own brother.
@@ -37,13 +38,14 @@ The first medical assistance in the country (then very rarely employed on such o
 
 Two days and nights went on in hope and terror﻿—the bell-ringers sat up in every church within ten miles round﻿—the tenantry crowded round the Castle with honest heartfelt solicitude﻿—the neighbouring nobility sent their messages of inquiry every hour. An accouchement in a noble family was then an event of importance.
 ===Chinese===
-埃莉诺当即动身。她那份纯洁至极的情感早已在她的心与那人之间筑起了一道牢不可破的屏障——面对一个已然成婚、且娶了自己表姐的男人，她丝毫不觉得比面对自己的亲兄弟更有半分危险。
+
+埃莉诺当即动身。她那份纯洁至极的情感早已在她的心与那人之间筑起了一道牢不可破的屏障——面对一个已然成婚、且娶了自己堂姐的男人，她丝毫不觉得比面对自己的亲兄弟更有半分危险。
 
 她抵达城堡时——玛格丽特的分娩险关已经开始——此前一段日子她一直病得极重。肩负着替莫蒂默家族诞下继承人的庄严使命感，更令她本就艰难的孕产之苦雪上加霜——而这份重压实在无助于教她好受些。
 
 埃莉诺俯身探向病榻上的受苦之人——将自己冰凉的嘴唇贴上病人滚烫的嘴唇——默默替她祈祷。
 
-家里花重金请来了全国第一流的产科名医（这在当时极少用于此类场合）。桑德尔寡妇却推辞不去照料产妇，只在隔壁几间屋子里来回踱步，承受着难以言表、也*未曾吐露*的煎熬。
+家里花重金请来了全国第一流的产科名医（这在当时极少用于此类场合）。桑德尔寡妇却推辞不去照料产妇，只在隔壁几间屋子里来回踱步，承受着难以言表、也未曾吐露的煎熬。
 
 两天两夜在盼望与惊惧中熬了过去——方圆 10 英里内每座教堂的敲钟人都彻夜守候——佃户们怀着质朴诚挚的关切挤满城堡四周——邻近的贵族每小时都派人前来探问安危。在那个年代，高门望族的添丁分娩乃是举足轻重的大事。
 
@@ -104,9 +106,10 @@ She sits beside him all day﻿—she watches that eye whose light was life, and 
 
 She has one consolation. When a short interval of recollection returns﻿—when his speech becomes articulate﻿—he utters *her* name, not that of Margaret, and a beam of early hope dances on her heart as she hears it, but fades away as fast as the rare and wandering ray of intellect from the lost mind of the sufferer!
 ===Chinese===
+
 她整日守在他身旁——凝望着那双曾光芒如生命般的眼睛，却只见那双眼呆滞空洞、温顺而毫无意义地定格在自己身上——她梦见那抹曾如春日晨曦照亮田野般照彻她灵魂的微笑，眼前却只见一张茫然的笑脸，努力想流露出一丝惬意，却吐不出半点表达的语言。她别过头去，想起昔日时光。一幕幻影在她眼前掠过。——那些色彩非尘世所有、织丝精细得绝非人间织机所能织就的娇美辉煌景物，宛如魔法幻象般浮现眼前。一段记忆中浑厚动人的乐曲在耳畔飘荡——她梦见了那位英雄、那位情人、那位挚爱之人——集一切足以炫目、醉魂、融心之魅力于一身的他。她仿佛看见他初现自己眼前的模样——连大漠海市蜃楼也幻化不出比这更甘美欺人的幻景——她俯下身想去掬饮那汪虚幻的清泉，泉水却骤然消失——她从白日梦中惊醒，耳畔响起的却是病人的几声痴笑：他正拿着一只贝壳晃动着里面的一点清水，幻想着自己看见了狂风暴雨中的大海！
 
-她唯独有一丝慰藉。每当他短暂地恢复片刻神智——每当他吐字忽然变得清晰——他嘴里唤出的总是*她*的名字，而非玛格丽特的名字；一听见那声呼唤，一束早年的希望便在她心头跳跃起来，可旋即又像那丝罕见而游移的理智微光从病人迷失的心智中消逝一般，飞快地黯淡下去！
+她唯独有一丝慰藉。每当他短暂地恢复片刻神智——每当他吐字忽然变得清晰——他嘴里唤出的总是她的名字，而非玛格丽特的名字；一听见那声呼唤，一束早年的希望便在她心头跳跃起来，可旋即又像那丝罕见而游移的理智微光从病人迷失的心智中消逝一般，飞快地黯淡下去！
 
 ===Original===
 Unceasingly attentive to his health and his comforts, she walked out with him every evening, but led him through the most sequestered paths, to avoid those whose mockful persecution, or whose vacant pity, might be equally torturing to her feelings, or harassing to her still gentle and smiling companion.
@@ -207,9 +210,10 @@ The clergyman confessed to Elinor that he had been acquainted with an Irishman o
 
 “Unhappy circumstances detained me long abroad. I was in various parts of the Continent, and everywhere I was haunted with the report of Melmoth being still alive. To these reports I gave no credit, and returned to England in the full conviction of his being dead. *Yet it was Melmoth who walked and spoke with you the last night of our meeting.* My eyes never more faithfully attested the presence of living being. It was Melmoth himself, such as I beheld him many years ago, when my hairs were dark and my steps were firm. I am changed, but he is the same﻿—time seems to have forborne to touch him from terror. By what means or power he is thus enabled to continue his posthumous and preternatural existence, it is impossible to conceive, unless the fearful report that everywhere followed his steps on the Continent, be indeed true.”
 ===Chinese===
+
 「我守在他的床榻旁——我们两人的眼睛都死死盯住那座缓缓走动的座钟。其间他时不时说几句话，可气力显然正在肉眼可见地衰竭下去。他再三叮嘱我必须严守秘密，称这对我自己干系重大，可同时却又隐约暗示日后我们仍有相逢的可能。我问他，既然这秘密一旦泄露便如此凶险，而隐瞒起来又原本那样轻而易举——我原本连他在不在人世、身在何方都一无所知，自然也无从知晓他死于何法何地——他又何必非要托付于我？对此他没有作答。当钟表指针逼近 12 点时，他的脸色骤变——双眼变得黯淡无光——言语含糊不清——下颌垂落——呼吸断绝。我拿一面镜子凑到他唇边——没有半点热气蒙上镜面。我摸了摸他的手腕——没有脉搏。我把手按在他心口——没有丝毫跳动。不出几分钟，整具躯体已冰凉透顶。直到将近一个钟头后，我才离开那间屋子——尸体毫无半点还魂复苏的迹象。
 
-「后来因种种不幸变故，我在海外滞留了许久。我走遍欧陆各地，却无论走到哪里，耳边总缠绕着梅尔莫斯依然活在世上的传闻。对这些风声我一概嗤之以鼻，坚信他早已死透，这才回到了英格兰。*然而，就在我们碰头的前一夜陪你散步交谈的，偏偏正是梅尔莫斯！*我的双眼从未如此真切地确认过一个活生生之人的存在。那就是梅尔莫斯本人，与许多年前我头发尚黑、步履尚健时所见的他一模一样。我已经老了，他却分毫未变——仿佛连时光都因畏惧而不敢触碰他。他究竟凭什么法子或权能得以延续这般死后超自然的存续，实在教人无从想象，除非欧陆各地如影随形追随着他足迹的那个可怕传闻……果真是千真万确。」
+「后来因种种不幸变故，我在海外滞留了许久。我走遍欧陆各地，却无论走到哪里，耳边总缠绕着梅尔莫斯依然活在世上的传闻。对这些风声我一概嗤之以鼻，坚信他早已死透，这才回到了英格兰。然而，就在我们碰头的前一夜陪你散步交谈的，偏偏正是梅尔莫斯！我的双眼从未如此真切地确认过一个活生生之人的存在。那就是梅尔莫斯本人，与许多年前我头发尚黑、步履尚健时所见的他一模一样。我已经老了，他却分毫未变——仿佛连时光都因畏惧而不敢触碰他。他究竟凭什么法子或权能得以延续这般死后超自然的存续，实在教人无从想象，除非欧陆各地如影随形追随着他足迹的那个可怕传闻……果真是千真万确。」
 
 ===Original===
 Elinor, impelled by terror and wild curiosity, inquired into that report which dreadful experience had anticipated the meaning of.

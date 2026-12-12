@@ -18,7 +18,7 @@ It is therefore only natural that Russian literature in its general development 
 ===Chinese===
 必须记住：文学是俄国道德力量与智力力量唯一的宣泄口。政治反动、书报检查、公民自由的完全缺失，以及沙皇制度赖以立足的愚民崇拜——这一切使书面的艺术文字几乎成了俄国社会渴望与理想期待的唯一表达。
 
-因此，俄国文学在其总体发展中与各个具体时刻的俄国政治社会状况紧密交织，实属自然。九十年代是一个消沉的时期。亚历山大二世遇刺（1881年）之后，反动的锁链随之收紧，加之进步阵营与激进阵营的全面溃败，俄国知识分子陷入了悲观状态。他对早日获得解放的信念破灭了，对复苏的希望也断绝了。契诃夫是那个时期最具代表性的作家；他本人把自己的主人公称作「灰暗沉闷的人」。
+因此，俄国文学在其总体发展中与各个具体时刻的俄国政治社会状况紧密交织，实属自然。九十年代是一个消沉的时期。亚历山大二世遇刺（1881 年）之后，反动的锁链随之收紧，加之进步阵营与激进阵营的全面溃败，俄国知识分子陷入了悲观状态。他对早日获得解放的信念破灭了，对复苏的希望也断绝了。契诃夫是那个时期最具代表性的作家；他本人把自己的主人公称作「灰暗沉闷的人」。
 
 ===Original===
 Maxim Gorki and Leonid Andreyev appeared almost simultaneously at that time. The former brought the message of a rebel spirit which forecast a new moral upheaval, a new social protest; the latter appeared clad in the gloom of his time, which he strangely combined with a spirit of almost anarchistic revolt. From the point of view of historical completeness Leonid Andreyev is more representative of the epoch, demonstrating at once two contradictory elements of the Russia of the ’nineties: lack or even absence of faith interwoven with protest and mutiny.
@@ -46,7 +46,7 @@ There was nevertheless a little corner in Andreyev’s artistic heart where ther
 But the red laugh of the Russo-Japanese war, the abortive revolution of 1905, the general ignorance and darkness of the masses, the strain of the last war, the depreciation of human life as a value in itself, brought Leonid Andreyev to the last step of the pessimistic ladder which he was ever descending into the abyss of hopelessness. This state of mind is best illustrated by his last dramatic work, *He, the One Who Gets Slapped*.
 
 ===Chinese===
-然而，日俄战争的红色笑声、1905年流产的革命、大众普遍的愚昧与黑暗、上次战争的重负、生命本身作为价值的贬损，把列昂尼德·安德烈耶夫带到了悲观阶梯的最后一级——他正沿着这阶梯不断走下绝望的深渊。这种心态最清楚地体现在他最后一部剧作《他，那个挨打的人》之中。
+然而，日俄战争的红色笑声、1905 年流产的革命、大众普遍的愚昧与黑暗、上次战争的重负、生命本身作为价值的贬损，把列昂尼德·安德烈耶夫带到了悲观阶梯的最后一级——他正沿着这阶梯不断走下绝望的深渊。这种心态最清楚地体现在他最后一部剧作《他，那个挨打的人》之中。
 
 ===Original===
 Here we see a man of high education, of great intellectual achievement, who leaves life, willingly in appearance, but forcibly in fact. The relations of man to man, of group to group, according to Andreyev are such that the Man is forced to efface himself. Even Thought, or the Book, could not help the Man to become a God. He becomes a clown. He performs stunts, he gets slaps; the public laughs, being unaware that this laughter is a mockery at itself, at its culture, at its thought, at its achievement.

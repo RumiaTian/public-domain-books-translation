@@ -22,7 +22,7 @@
 Yes, Jack Wilmot wrote so concerning me, and rallied me, saying these lines he would cut upon my monument; and now he is dead at thirty-three, while I live at fifty, none so merry a monarch as folks deem me. Jack’s verse makes me out a coxcomb, but he knew me not in my youth. He was but four, and sucking sugarplums, when his father and I were fugitives after Worcester. Judge from this story, if he rhymes the truth of me.
 
 ===Chinese===
-是的，杰克·威尔莫特（Jack Wilmot）就是这样写我、这样打趣我的，还说要把这几行诗刻到我的墓碑上去；如今他三十三岁上就死了，我倒活到了五十岁，做起人们以为的那样一位快活君主。杰克的诗把我写成个自命不凡的蠢货，可他并不认识年轻时的我。他父亲和我在伍斯特（Worcester）败后亡命的时候，他不过四岁，还在咂蜜饯糖块呢。我讲的这段故事里，他的诗到底押没押对真相，请诸位自己评判。
+是的，杰克·威尔莫特（Jack Wilmot）就是这样写我、这样打趣我的，还说要把这几行诗刻到我的墓碑上去；如今他三十三岁上就死了，我倒活到了五十岁，远非人们以为的那样一位快活君主。杰克的诗把我写成个自命不凡的蠢货，可他并不认识年轻时的我。他父亲和我在伍斯特（Worcester）败后亡命的时候，他不过四岁，还在咂蜜饯糖块呢。我讲的这段故事里，他的诗到底押没押对真相，请诸位自己评判。
 
 ===Original===
 I think it was then, with the rain soaking my wretched borrowed clothes and the heavy tight plough-shoes rubbing my feet all to blisters, that I first knew consciously how misery may come to kings as to vagabonds. Egad, I was turned the second before I had well been the first. Trying to think of other things than my present sorry state among the dripping trees of Spring Coppice, I could but remember sorrier things still. Chiefly came to mind the Worcester fight, that had been rather a cutting down of my poor men like barley, and Cromwell’s Ironside troopers the reapers; How could so much ill luck befall—Lauderdale’s bold folly, that wasted our best men in a charge? The mazed silence of Leslie’s Scots horse, the first of their blood I ever heard of before or since who refused battle? I remembered too, as a sick dream, how I charged with a few faithful at a troop of Parliamentarian horse said to be Cromwell’s own guard; I had cut down a mailed rider with a pale face like the winter moon, and rode back dragging one of my own, wounded sore, across my saddle bow. He had died there, crying to me: “God save your most sacred Majesty!” And now I had need of God to save me.
@@ -57,8 +57,6 @@ But they rode past, and out of sight. I sat up, and wiped muck from my long nose
 正这样胡思乱想，我听见一种极不妙的声音——马蹄声。我半截身子扑进一片落叶松丛，从密簇簇的枝叶间向外窥探，右手攥住那把作伪装用的斧头。林子外是一条小路，路上鱼贯驰来敌人——一队克伦威尔的骑兵，个个面目剽悍、杀气腾腾，胸甲和头盔都是铁的。他们左右逡巡，搜索张望。那军官一双明亮的苦毒眼睛，像长枪尖似的，仿佛要扎透我的藏身处。我把斧头攥得更紧，在心里对天起誓：一旦被发觉，我就战斗而死——怎么说，这也比我可怜父王的死法强。
 
 但他们径直驰了过去，消失不见。我坐起身，抹去长鼻子上的泥浆。“我暂时还是自由的，”我对自己说，“托上帝的福，总有一天，我要坐回属于我的王座。到那时，我要把这些铁甲军一个个找出来，让泰伯恩（Tyburn）的绞架吃个饱，让伦敦塔的断头台不得闲。”
-
----
 
 ===Original===
 For I was young and cruel then, as now I am old and mellow. Religion perplexed and irked me. I could not understand nor like Cromwell’s Praise-God men of war, whose faces were as sharp and merciless as, alas, their swords. “I’ll give them texts to quote,” I vowed. “I have heard their canting war-cries. ‘Smite and spare not!’ They shall learn how it is to be smitten and spared not.”
@@ -129,8 +127,6 @@ And yet a new voice, this time soft and a woman’s: “Let the door be opened a
 “要敬重我们主上们的许诺，”头一个声音答道。“书上怎么说？”
 
 接着又是一个新的声音，这回是软软的女人声：“把门打开，把过路人拽进来。”
-
----
 
 ===Original===
 I swear that I had not the least impulse to retreat, even to step aside. ’Twas as if all my life depended on knowing more. As I stood, ears aprick like any cat’s, the door creaked inward by three inches. An arm in a dark sleeve shot out, and fingers as lean and clutching as thorn-twigs fastened on the front of my jump-coat.
@@ -244,8 +240,6 @@ I folded my arms, as if I must keep my hands from doing more strangeness. I had 
 
 “但凭吩咐，威尔·琼斯，”灰发男人讥讽道。“在下名叫瓦卢瓦·彭布鲁（Valois Pembru），从前是个教书先生。我女儿里根（Regan），”他朝那姑娘挥了挥一只爪子。“迪肯，我们的亲戚兼仆从，您已经认识了——认得够深，深到能给他治病了。至于我们的行当嘛，我们是——我们是——”
 
----
-
 ===Original===
 He seemed to have said too much, and his daughter came to his rescue. “We are liers in wait,” she said.
 
@@ -256,9 +250,9 @@ I did not like his lofty air, like a man cozening puppies. “I came myself, of 
 “True,” muttered Diccon, his eyes on me. “All over Spring Coppice falls the rain, and not elsewhere. Not one, but eight charms in yonder book can bring rain—’twas to drive your honor to us, that you might heal—”
 
 ===Chinese===
-他像是说漏了嘴，他女儿赶来解围。“我们是伺伏的人，”她说。
+他像是说漏了嘴，他女儿赶来解围。“我们是伺伏者，”她说。
 
-“对，伺伏的人，”彭布鲁如获至宝地接过话头。“我们安安静静地守株待兔，等好东西自己撞上门来。比如您，威尔·琼斯。您果真愿意坐上英格兰的王座么？为着这个问题，我们才把您请到这儿来。”
+“对，伺伏者，”彭布鲁如获至宝地接过话头。“我们安安静静地守株待兔，等好东西自己撞上门来。比如您，威尔·琼斯。您果真愿意坐上英格兰的王座么？为着这个问题，我们才把您请到这儿来。”
 
 我不喜欢他那副高高在上的做派，像个哄弄小狗崽的人。“我是自己来的，出于自愿，”我告诉他，“外头在下雨。”
 
@@ -371,8 +365,6 @@ Then it was Regan, standing across the door.
 “空口无凭，你们的话都是白说，”我答道。“不行，小姐，别拦我。我走了。”
 
 “凭证自然会有的，”她急忙向我保证。“迪肯，把火拨旺。”
-
----
 
 ===Original===
 He did so. Watching, I saw that in sooth he was but a lad—his disease, now banished by my touch, had put a false seeming of age upon him. Flames leaped up, and upon them Pembru cast a handful of herbs whose sort I did not know. The color of the fire changed as I gazed, white, then rosy red, then blue, then again white. The wench Regan was babbling words from the hair-bound book; but, though I had learned most tongues in my youth, I could not guess what language she read.
@@ -496,8 +488,6 @@ I turned back, the while Regan finished reading and closed the book upon her sli
 
 “我什么也不改，”我说，“只改一改这屋里缺门的毛病。”说着一脚踹在墙上，踹得坚实的枝条骨架直晃，震下片片泥皮。我那只满是水泡的脚疼得直颤，可再一脚，就有几根木杆从绑扎处迸脱出来。再过片刻，我就能在墙上开出一条道，闯出去了。
 
----
-
 ===Original===
 Regan shouted new words from the book. I remember a few, like uncouth names—Sator, Arepos, Janna. I have heard since that these are powerful matters with the Gnostics. In the midst of her outcry, I thought smoke drifted before me—smoke that stank like dead flesh, and thickened into globes and curves, as if it would make a form. Two long streamers of it drifted out like snakes, to touch or seize me, I gave back, and Regan stood at my side.
 
@@ -542,9 +532,7 @@ But—
 ===Chinese===
 可是——
 
-“**住口！**”迪肯大吼一声。
-
----
+“住口！”迪肯大吼一声。
 
 ===Original===
 We all looked—Regan and I and Valois Pembru. Diccon rose from where he crouched. In his slim, strong hands was the foul hairy book that Regan had laid aside. His finger marked a place on the open page.
@@ -581,8 +569,6 @@ Whither the door had gone, thither it now came back. We found it open before us,
 “快，陛下！这边！”
 
 门先前消失到了哪里，如今便从哪里回来。只见它就在我们面前敞开着，我们手脚并用爬出去，到了露天底下。
-
----
 
 ===Original===
 The hut burnt behind us like a hayrick, and I heard no more cries therefrom. “Pembru!” I cried. “Regan! Are they slain?”
@@ -629,8 +615,6 @@ He turned suddenly and made off amid the leafage. I walked on alone, toward wher
 “——不过是人间的战争，”他替我说了下去。“各人用自己的法子憎恨地狱。这一手干得漂亮，陛下。记住，克伦威尔的气数七年便尽。在那之前，安心等待。此刻——愿上帝与您同行！”
 
 他蓦地转身，钻进枝叶间去了。我独自前行，朝潘德雷尔兄弟将要同我会合的地方走去——他们会带来消息，说我们下一处该往哪里觅安身之地。
-
----
 
 ===Original===
 Many things churned in my silly head, things that have not sorted themselves in all the years since; but this came to the top of the churn like fair butter.

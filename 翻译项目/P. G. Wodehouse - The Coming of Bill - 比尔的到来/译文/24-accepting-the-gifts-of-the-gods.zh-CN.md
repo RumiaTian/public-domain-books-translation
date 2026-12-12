@@ -260,8 +260,6 @@ Mr. Penway was gazing at them with affectionate interest from the doorway. Kirk
 「是的。」
 「眼下这天气，正宜于坐汽车出游。」佩尼韦先生品评道。
 
----
-
 ===Original===
 
 Ten minutes later, having thrown a few things together into a bag, Kirk took his place at the wheel. Mamie sat beside him. The bag had the rear seat to itself.

@@ -186,6 +186,7 @@ Hypatia was silent.
 "They were right."
 
 ===Chinese===
+
 希帕蒂娅又咬了咬嘴唇。「这话我再也听不下去了，大人。你忘了你对一个女子说话。」
 
 「至高无上的智慧，」俄瑞斯忒斯以最和婉的声口答道，「你总不至于以为我存心要刺痛你的耳朵。可请容我道出一条通则：人若要成一事，便不能不用其相应之手段；而总的说来，经过四百年考验的手段总归最稳妥。我此乃以一个务实政客之言而发——不过你的哲想大约不至于反对吧？」
@@ -204,7 +205,7 @@ Hypatia was silent.
 
 「这不，刚刚从沙漠里捉进来五六十个利比亚（Libyan）囚犯。何不叫他们与同等数目的兵丁厮杀一场？他们都是帝国的叛逆，乃战时所擒。」
 
-「啊，那么，」希帕蒂娅忙抓住这根自我辩解的稻草，「他们的命横竖是已经 forfeit 了。」
+「啊，那么，」希帕蒂娅忙抓住这根自我辩解的稻草，「他们的命横竖是已经保不住了。」
 
 「自然。所以基督徒也不能因此埋怨我们。那位最最基督化的皇帝君士坦丁（Constantine），岂不曾在特里尔（Treves）的竞技场上叫三百个日耳曼俘虏自相屠戮？」
 
@@ -538,6 +539,7 @@ And he began sketching rapidly group after group.
 "Fairest devotee, recollect that, after all, I may fairly borrow Dionusos's altar in this my extreme need; for I saved its very existence for him, by preventing the magistrates from filling up the whole orchestra with benches for the patricians, after the barbarous Roman fashion. And besides, what possible sort of representation, or misrepresentation, has not been exhibited in every theatre of the empire for the last four hundred years? Have we not had tumblers, conjurers, allegories, martyrdoms, marriages, elephants on the tightrope, learned horses, and learned asses too, if we may trust Apuleius of Madaura; with a good many other spectacles of which we must not speak in the presence of a vestal? It is an age of execrable taste, and we must act accordingly."
 
 ===Chinese===
+
 「啊，最甜蜜的皇后！你有时倒忘了，我虽是条世间的虫子，到底是个希腊人，爱美之心与你一般炽烈。莫以为凡有乖于雅趣之处，折磨你不像折磨我一般厉害。有朝一日，我盼你能怜悯、能宽宥那『应当如是』与『能如是』之间可悲的妥协——我们这些倒霉的政客便在这妥协之中半瘸半跛地撑着，又尽被人曲解——啊，罢了！如今你且看，台上灌木丛中这些羊人（fauns）与树精（dryads），闻得宣告女神出庙的第一声乐音，惊而驻足的那副模样。」
 
 「庙？你要在哪里演出？」
@@ -554,7 +556,7 @@ And he began sketching rapidly group after group.
 
 「啊，何止如此！想想看，用流血来玷污他的祭坛，对这位神是何等的不敬？」
 
-「最美的虔信者，请记取，到头来，我这般急难之中借狄俄倪索斯的祭坛一用，原也公道；因为是我保全了他这祭坛的性命——我曾拦下官吏们，不许他们照那野蛮的罗马（Roman）样式，把整个乐池都安上贵族的座席。再者，这四百年来，帝国之中哪一座剧场里不曾演过各色各样、或正或误的把戏？翻筋斗的、变戏法的、寓言、殉道、婚仪、走绳子的象、识字识字的马——乃至识字的驴，若我们信得过马达乌拉的阿普列尤斯（Apuleius of Madaura）——还有许多别的、在一位维斯塔贞女面前不便明说的场面？这便是个趣味败坏的时代，我们也只好将就着办。」
+「最美的虔信者，请记取，到头来，我这般急难之中借狄俄倪索斯的祭坛一用，原也公道；因为是我保全了他这祭坛的性命——我曾拦下官吏们，不许他们照那野蛮的罗马（Roman）样式，把整个乐池都安上贵族的座席。再者，这四百年来，帝国之中哪一座剧场里不曾演过各色各样、或正或误的把戏？翻筋斗的、变戏法的、寓言、殉道、婚仪、走绳子的象、识字的马——乃至识字的驴，若我们信得过马达乌拉的阿普列尤斯（Apuleius of Madaura）——还有许多别的、在一位维斯塔贞女面前不便明说的场面？这便是个趣味败坏的时代，我们也只好将就着办。」
 
 ===Original===
 "Ah!" answered Hypatia; "the first step in the downward career of the drama began when the successors of Alexander dared to profane theatres which had reechoed the choruses of Sophocles and Euripides by degrading the altar of Dionusos into a stage for pantomimes!"
@@ -696,6 +698,7 @@ And Orestes stole meekly such a glance of adoration, that Hypatia blushed, and t
 "But I cannot—I cannot allow it even to her. After all, Orestes, she is a woman. And can I, philosopher as I am, help to degrade her even one step lower than she lies already?"
 
 ===Chinese===
+
 「啊！最亲爱的、最高贵的希帕蒂娅！我做了什么？我这不长脑筋的痴人！本意是要替你省些劳——本望借我这计划之妥帖，向你表明我那务实的政客之术并非配不上你那更高明的智慧——我这可怜虫，竟冒犯了你；而且毁了那些神的大业，而我起誓，为那些神，我与你所曾甘愿的一样，随时舍得牺牲自己！」
 
 末了一句果然生了它所愿生的效力。
@@ -720,7 +723,7 @@ And Orestes stole meekly such a glance of adoration, that Hypatia blushed, and t
 
 「讨我欢喜？」
 
-「复仇若真如人言那般甘甜，那么除掉一个曾——的人来取这般精微的快意，怕也再难寻了——」
+「复仇若真如人言那般甘甜，那么比贬抑一位曾——的人，怕也再难寻更精微的快意了——」
 
 「复仇，大人？你做梦也以为我能有这般卑下的激情么？」
 
@@ -744,11 +747,12 @@ Poor Hypatia! The bait was too delicate, the tempter too wily; and yet she was a
 "And I," said Orestes, with a profusion of thanks, "will retire to rack my faculties over the 'dispositions.' On this day week we exhibit—and conquer! Farewell, queen of wisdom! Your philosophy never shows to better advantage than when you thus wisely and gracefully subordinate that which is beautiful in itself to that which is beautiful relatively and practically."
 
 ===Chinese===
-希帕蒂娅几乎要说出『一个与我一样的女子』来：可新柏拉图主义（Neo-Platonic philosophy）教她明白些；她忙按住这脱口而出的话——这两般南北极的人之间，竟有什么共同的性别、共同的人性可言。
+
+希帕蒂娅几乎要说出「一个与我一样的女子」来：可新柏拉图主义（Neo-Platonic philosophy）教她明白些；她忙按住这脱口而出的话——这两般南北极的人之间，竟有什么共同的性别、共同的人性可言。
 
 「啊，」俄瑞斯忒斯接道，「那个不吉利的『贬』字！我这没心没肺的，竟用出这字来，忘了她便是再听一回那些『亲爱的马其顿人（Macedonians）』的喝彩——她多年来便是靠他们的口风过活的——在她自己眼里或在旁人眼里，也并不比一只孔雀开屏时更为之贬损。无边的虚荣与自命不凡，对身受之人而言，到底算不得什么难堪的激情。说到底，她是她那样的人，她如此，并非你的过错。噢，必得如此！实在必得如此！」
 
-可怜的希帕蒂娅！那饵太精巧，那下饵的人太狡黠；可她又羞于把那条哲学教条朗声说出口——那条教条倒在她心里闪过一缕安慰与顺天之光的，它提醒她：让下等天性任其在造化所指派的、唯有在其中方能尽其天性之律的那个方向自由地发展，作为这 manifold 整体宇宙中必不可少的变相，原也无害。于是她把这番会面草草收场——
+可怜的希帕蒂娅！那饵太精巧，那下饵的人太狡黠；可她又羞于把那条哲学教条朗声说出口——那条教条倒在她心里闪过一缕安慰与顺天之光的，它提醒她：让下等天性任其在造化所指派的、唯有在其中方能尽其天性之律的那个方向自由地发展，作为这森罗万象的整体宇宙中必不可少的变相，原也无害。于是她把这番会面草草收场——
 
 「那么，便由它去。……我如今告退，去写那颂歌。只是，我拒绝与那个——我连她的名字提一提都觉羞耻——有任何往来。颂歌写就我自送来给你，她那舞步，尽她所能地去凑便了。我断不随她的——不如说她的那点子意趣——摆布。」
 
@@ -758,7 +762,8 @@ Poor Hypatia! The bait was too delicate, the tempter too wily; and yet she was a
 He departed; and Hypatia, half dreading her own thoughts, sat down at once to labour at the ode. Certainly it was a magnificent subject. What etymologies, cosmogonies, allegories, myths, symbolisms, between all heaven and earth, might she not introduce—if she could but banish that figure of Pelagia dancing to it all, which would not be banished, but hovered, like a spectre, in the background of all her imaginations. She became quite angry, first with Pelagia, then with herself, for being weak enough to think of her. Was it not positive defilement of her mind to be haunted by the image of so defiled a being? She would purify her thoughts by prayer and meditation. But to whom of all the gods should she address herself? To her chosen favourite, Athene? She who had promised to be present at that spectacle? Oh, how weak she had been to yield! And yet she had been snared into it. Snared—there was no doubt of it—by the very man whom she had fancied that she could guide and mould to her own purposes. He had guided and moulded her now against her self-respect, her compassion, her innate sense of right. Already she was his tool. True, she had submitted to be so for a great purpose. But suppose she had to submit again hereafter—always henceforth? And what made the thought more poignant was, her knowledge that he was right; that he knew what to do, and how to do it. She could not help admiring him for his address, his quickness, his clear practical insight: and yet she despised, mistrusted, all but hated him. But what if his were the very qualities which were destined to succeed? What if her purer and loftier aims, her resolutions—now, alas! broken—never to act but on the deepest and holiest principles and by the most sacred means, were destined never to exert themselves in practice, except conjointly with miserable stratagems and cajoleries such as these? What if statecrafts and not philosophy and religion, were the appointed rulers of mankind? Hideous thought! And yet—she who had all her life tried to be self-dependent, originative, to face and crush the hostile mob of circumstance and custom, and do battle single-handed with Christianity and a fallen age—how was it that in her first important and critical opportunity of action she had been dumb, irresolute, passive, the victim, at last, of the very corruption which she was to exterminate? She did not know yet that those who have no other means for regenerating a corrupted time than dogmatic pedantries concerning the dead and unreturning past, must end, in practice, by borrowing insincerely, and using clumsily, the very weapons of that novel age which they deprecate, and "sewing new cloth into old garments," till the rent become patent and incurable. But in the meanwhile, such meditations as these drove from her mind for that day both Athene, and the ode, and philosophy, and all things but—Pelagia the wanton.
 
 ===Chinese===
-他去了；希帕蒂娅半怕自己的念头，便立即坐下动笔写那颂歌。这题材诚然是堂皇的。天上人间之间，有多少词源、宇宙开辟之说、寓言、神话、象征，她不能引入其中——只要她能驱走佩拉吉娅随之起舞的那个身影。可那身影驱之不去，只如鬼魅一般，在她一切想象的背景里徘徊。她先是恼了佩拉吉娅，继而恼起自己来，恼自己竟软弱到去想她。被一个这般污浊之物的形象所缠，岂不是把她心智都玷污了？她要以祈祷与默念来洁净她的心思。可众神之中，她该向哪一位祷告？向她所选的宠神雅典娜么？那位答应要去出席那场盛会的雅典娜？噢，她当初竟让步，何等懦弱！然而她原是被诱入彀的。被诱入彀的——这是无疑的——被的正是她自以为能引能塑、为己所用的那个男人。如今他倒引了她、塑了她，逆着她的自尊、她的怜悯、她那与生俱来的是非之心。她已是他的工具。是，她曾为着一桩大业而甘作工具。可假如日后她还得再屈从——永远地、从此地屈从下去呢？更教她痛的是：她明知他是对的；他懂得做什么、怎样做。她由不得不赞许他的机敏、他的迅捷、他那清晰务实的眼光：可她又鄙视他、疑他、几乎恨他。可假如他所具备的，正是注定要成功的那一类品质呢？假如她那更纯更高的志向，她那——唉，如今破了！——立志只依最深最圣的原则、只借最神圣的手段而行的决心，注定唯有与这种可悲的诡计与哄骗相捆绑，方能在实务中施展呢？假如注定要治人的，是权术，而不是哲学与宗教呢？可怖的念头！然而——她这一生向来力求自立、独创，要迎面击碎处境与习俗那一群敌手，要独力与基督教、与一个堕落的时代作战——怎的到了她头一个紧要关头，她竟哑了、犹豫了、被动了，竟终于作了她原要根除的那同一种腐化的牺牲？她尚不知：那些除了关于已死而不返的过去的武断迂论之外、别无重整腐败时世之法的人，在实务上必终于虚伪地借取、笨拙地使用他们所诟病的新时代之利器，『把新布缝在旧衣裳上』，直到那破绽再也遮掩不住、再也无法收拾。可眼下，这一类思绪把雅典娜、把颂歌、把哲学、把一切，都从她心里赶了出去，只剩下——那荡妇佩拉吉娅。
+
+他去了；希帕蒂娅半怕自己的念头，便立即坐下动笔写那颂歌。这题材诚然是堂皇的。天上人间之间，有多少词源、宇宙开辟之说、寓言、神话、象征，她不能引入其中——只要她能驱走佩拉吉娅随之起舞的那个身影。可那身影驱之不去，只如鬼魅一般，在她一切想象的背景里徘徊。她先是恼了佩拉吉娅，继而恼起自己来，恼自己竟软弱到去想她。被一个这般污浊之物的形象所缠，岂不是把她心智都玷污了？她要以祈祷与默念来洁净她的心思。可众神之中，她该向哪一位祷告？向她所选的宠神雅典娜么？那位答应要去出席那场盛会的雅典娜？噢，她当初竟让步，何等懦弱！然而她原是被诱入彀的。被诱入彀的——这是无疑的——被的正是她自以为能引能塑、为己所用的那个男人。如今他倒引了她、塑了她，逆着她的自尊、她的怜悯、她那与生俱来的是非之心。她已是他的工具。是，她曾为着一桩大业而甘作工具。可假如日后她还得再屈从——永远地、从此地屈从下去呢？更教她痛的是：她明知他是对的；他懂得做什么、怎样做。她由不得不赞许他的机敏、他的迅捷、他那清晰务实的眼光：可她又鄙视他、疑他、几乎恨他。可假如他所具备的，正是注定要成功的那一类品质呢？假如她那更纯更高的志向，她那——唉，如今破了！——立志只依最深最圣的原则、只借最神圣的手段而行的决心，注定唯有与这种可悲的诡计与哄骗相捆绑，方能在实务中施展呢？假如注定要治人的，是权术，而不是哲学与宗教呢？可怖的念头！然而——她这一生向来力求自立、独创，要迎面击碎处境与习俗那一群敌手，要独力与基督教、与一个堕落的时代作战——怎的到了她头一个紧要关头，她竟哑了、犹豫了、被动了，竟终于作了她原要根除的那同一种腐化的牺牲？她尚不知：那些除了关于已死而不返的过去的武断迂论之外、别无重整腐败时世之法的人，在实务上必终于虚伪地借取、笨拙地使用他们所诟病的新时代之利器，「把新布缝在旧衣裳上」，直到那破绽再也遮掩不住、再也无法收拾。可眼下，这一类思绪把雅典娜、把颂歌、把哲学、把一切，都从她心里赶了出去，只剩下——那荡妇佩拉吉娅。
 
 ===Original===
 In the meanwhile, Alexandrian politics flowed onward in their usual pure and quiet course. The public buildings were placarded with the news of Heraclian's victory; and groups of loungers expressed, loudly enough, their utter indifference as to who might rule at Rome—or even at Byzantium. Let Heraclian or Honorius be emperor, the capitals must be fed; and while the Alexandrian wheat-trade was uninjured, what matter who received the tribute? Certainly, as some friends of Orestes found means to suggest, it might not be a bad thing for Egypt, if she could keep the tribute in her own treasury, instead of sending it to Rome without any adequate return, save the presence of an expensive army.… Alexandria had been once the metropolis of an independent empire.… Why not again? Then came enormous largesses of corn, proving, more satisfactorily to the mob than to the shipowners, that Egyptian wheat was better employed at home than abroad. Nay, there were even rumours of a general amnesty for all prisoners; and as, of course, every evildoer had a kind of friend, who considered him an injured martyr, all parties were well content, on their own accounts at least, with such a move.
@@ -784,7 +789,8 @@ Under the very palace windows, from which Orestes found it expedient to retire f
 Here was a storm! To order a cohort to enter the church and bring away the body was easy enough: to make them do it, in the face of certain death, not so easy. Besides, it was too early yet for so desperate a move as would be involved in the violation of a church.… So Orestes added this fresh item to the long column of accounts which he intended to settle with the patriarch; cursed for half an hour in the name of all divinities, saints, and martyrs, Christian and Pagan; and wrote off a lamentable history of his wrongs and sufferings to the very Byzantine court against which he was about to rebel, in the comfortable assurance that Cyril had sent, by the same post, a counter-statement, contradicting it in every particular.… Never mind.… In case he failed in rebelling, it was as well to be able to prove his allegiance up to the latest possible date; and the more completely the two statements contradicted each other, the longer it would take to sift the truth out of them; and thus so much time was gained, and so much the more chance, meantime, of a new leaf being turned over in that Sibylline oracle of politicians—the Chapter of Accidents. And for the time being, he would make a pathetic appeal to respectability and moderation in general, of which Alexandria, wherein some hundred thousand tradesmen and merchants had property to lose, possessed a goodly share.
 
 ===Chinese===
-这才真是一场风暴！下令一队兵丁进教堂把尸首抬走，原也不难：可在必死无疑之前叫他们当真动手，便不那么容易。再者，亵渎教堂这样孤注一掷的举动，眼下还嫌太早。……于是俄瑞斯忒斯把这一笔新账加进他打算要与这位宗主教了结的那一长串账目里；以一切神祇、圣徒、殉道者之名——基督徒也好、异教徒也好——咒骂了半个时辰；又匆匆写了一封自己如何蒙冤受苦的可悲陈情，寄给他正要反叛的那座拜占庭朝廷——他颇可安心，因为区利罗必也由同一班邮递送上一份相反的说辞，处处与他针锋相对。……不要紧。……万一反叛不成，能证明自己效忠至最迟之一日也好；两份说辞越是互相矛盾，要从中筛出真情便越费时；如此，便又争得了时日，也多了几分指望，等着政客们那部西比尔神谕（Sibylline oracle）——『意外之卷』——翻出新的一页。至于眼下，他要向体面与中庸之道作一番动情的呼吁，这两样东西，亚历山大城——城里有十万商贾掌柜，身家有可失之处——倒也颇有几分。
+
+这才真是一场风暴！下令一队兵丁进教堂把尸首抬走，原也不难：可在必死无疑之前叫他们当真动手，便不那么容易。再者，亵渎教堂这样孤注一掷的举动，眼下还嫌太早。……于是俄瑞斯忒斯把这一笔新账加进他打算要与这位宗主教了结的那一长串账目里；以一切神祇、圣徒、殉道者之名——基督徒也好、异教徒也好——咒骂了半个时辰；又匆匆写了一封自己如何蒙冤受苦的可悲陈情，寄给他正要反叛的那座拜占庭朝廷——他颇可安心，因为区利罗必也由同一班邮递送上一份相反的说辞，处处与他针锋相对。……不要紧。……万一反叛不成，能证明自己效忠至最迟之一日也好；两份说辞越是互相矛盾，要从中筛出真情便越费时；如此，便又争得了时日，也多了几分指望，等着政客们那部西比尔神谕（Sibylline oracle）——「意外之卷」——翻出新的一页。至于眼下，他要向体面与中庸之道作一番动情的呼吁，这两样东西，亚历山大城——城里有十万商贾掌柜，身家有可失之处——倒也颇有几分。
 
 ===Original===
 Respectability responded promptly to the appeal; and loyal addresses and deputations of condolence flowed in from every quarter, expressing the extreme sorrow with which the citizens had beheld the late disturbances of civil order, and the contempt which had been so unfortunately evinced for the constituted authorities: but taking, nevertheless, the liberty to remark, that while the extreme danger to property which might ensue from the further exasperation of certain classes, prevented their taking those active steps on the side of tranquillity to which their feelings inclined them, the known piety and wisdom of their esteemed patriarch made it presumptuous in them to offer any opinion on his present conduct, beyond the expression of their firm belief that he had been unfortunately misinformed as to those sentiments of affection and respect which his excellency the Prefect was well known to entertain towards him. They ventured, therefore, to express a humble hope that, by some mutual compromise, to define which would be an unwarrantable intrusion on their part, a happy reconciliation would be effected, and the stability of law, property, and the Catholic Faith ensured. All which Orestes heard with blandest smiles, while his heart was black with curses; and Cyril answered by a very violent though a very true and practical harangue on the text, "How hardly shall they that have riches enter into the kingdom of heaven."
@@ -792,7 +798,8 @@ Respectability responded promptly to the appeal; and loyal addresses and deputat
 So respectability and moderation met with their usual hapless fate, and, soundly cursed by both parties, in the vain attempt to please both, wisely left the upper powers to settle their own affairs, and went home to their desks and counters, and did a very brisk business all that week on the strength of the approaching festival. One hapless innkeeper only tried to carry out in practice the principles which the deputation from his guild had so eloquently advocated; and being convicted of giving away bread in the morning to the Nitrian monks, and wine in the evening to the Prefect's guards, had his tavern gutted, and his head broken by a joint plebiscitum of both the parties whom he had conciliated, who afterwards fought a little together, and then, luckily for the general peace, mutually ran away from each other.
 
 ===Chinese===
-体面之道应声而动；自四面八方涌来了忠顺的表文与慰问的代表团，陈说市民们目睹近日扰乱治安之举所感到的极度痛心，以及对既定当局所不幸表露的轻蔑之意：然而仍冒昧进言——由于某些阶层若再受激怒，恐将危及身家产业，他们不便倾其感情、主动出面维护安宁；而他们所敬重的宗主教既以虔敬睿智见称，他们也不敢妄议其目下行事，只能笃信一点：宗主教大人对总督阁下一向怀有的敬爱之意，不幸被谎报所误。于是他们冒昧抱一线希望：双方各让一步——至于如何让法，由他们来界定便是越分的擅入了——则一场圆满的和解可成，法律、产业与大公信仰（Catholic Faith）之稳定亦可保。这一切，俄瑞斯忒斯满面春风地听着，心里却黑压压满是咒诅；而区利罗的回答，则是就『有钱财的人进神的国，是何等的难哪』这一句经文，发了一篇虽激烈、却极真切、极务实的讲论。
+
+体面之道应声而动；自四面八方涌来了忠顺的表文与慰问的代表团，陈说市民们目睹近日扰乱治安之举所感到的极度痛心，以及对既定当局所不幸表露的轻蔑之意：然而仍冒昧进言——由于某些阶层若再受激怒，恐将危及身家产业，他们不便倾其感情、主动出面维护安宁；而他们所敬重的宗主教既以虔敬睿智见称，他们也不敢妄议其目下行事，只能笃信一点：宗主教大人对总督阁下一向怀有的敬爱之意，不幸被谎报所误。于是他们冒昧抱一线希望：双方各让一步——至于如何让法，由他们来界定便是越分的擅入了——则一场圆满的和解可成，法律、产业与大公信仰（Catholic Faith）之稳定亦可保。这一切，俄瑞斯忒斯满面春风地听着，心里却黑压压满是咒诅；而区利罗的回答，则是就「有钱财的人进神的国，是何等的难哪」这一句经文，发了一篇虽激烈、却极真切、极务实的讲论。
 
 于是体面之道与中庸之道便得了它们素来的不幸下场——被双方齐声痛骂，徒然地想两面讨好，便明智地撇开上面那些大人物自去料理自家的事，各自回家、回到账房柜台上去，借着将近的节庆，那一周倒把生意做得十分红火。只有一个倒霉的客栈主人，当真想把他那一行代表团所雄辩鼓吹的原则付诸实行；他被拿住：早上白送面包给尼特拉的修士，晚上又白送酒给总督的卫兵；结果他那小店被砸了个精光，脑袋也开了瓢——这是他所讨好的两方一致表决作出的处置，随后两方彼此又小打了一场，幸而为全局的太平起见，彼此都拔腿逃散了。
 
@@ -804,8 +811,9 @@ In vain did the good Arsenius represent to him not only the scandal but the unri
 And poor Arsenius submitted with a sigh, as he saw Cyril making a fresh step in that alluring path of evildoing that good might come, which led him in after years into many a fearful sin, and left his name disgraced, perhaps forever, in the judgment of generations, who know as little of the pandemonium against which he fought, as they do of the intense belief which sustained him in his warfare; and who have therefore neither understanding nor pardon for the occasional outrages and errors of a man no worse, even if no better, than themselves.
 
 ===Chinese===
-与此同时，区利罗虽在做一桩蠢事，做得倒也算得法。俄瑞斯忒斯尽可咒骂，体面之道尽可哀叹，那些夜夜震动凯撒里乌姆巍峨拱廊的讲道，他们却答不上来。区利罗是对的，也知道自己是对的。俄瑞斯忒斯是个恶棍，为神所恶，也为神之敌所恶。中产者是些不冷不热、贪财怕事的懦夫：整个政府之体制乃是一场骗局、一桩不义；万人之心皆狂呼：『主啊，这要到几时呢？』这位暴烈的主教只消引了又引、从新旧约每一卷中搬出经文来，便能将众人的常情与正念——以及他们的偏执与凶悍——尽数为己所用。
 
-善良的阿尔塞尼乌斯（Arsenius）向他进言，说这一番新封圣既是大丑闻，又是不义。却是徒然。『我总得有柴薪，我的好神父，』他答道，『好叫那热心之火不灭。我既要对赫拉克利安的兵败缄口不言，便总得给他们另下一味刺激，待到他们得知那兵败之时，正好叫他们预备好了去循此而动。他们恨俄瑞斯忒斯，他难道不该恨？便算他在此一桩上不似他们所想的那般错尽错绝，他岂不另有过千般的罪，更该招他们痛恨？无论如何，他总得宣告帝国——这原是你自家说的——不然我们便没有把柄可抓。他若知我们已晓得实情，便断不敢宣告了。而我们既要留着实情作底牌，便总得先有别的什么暂且拿来作替身。」
+与此同时，区利罗虽在做一桩蠢事，做得倒也算得法。俄瑞斯忒斯尽可咒骂，体面之道尽可哀叹，那些夜夜震动凯撒里乌姆巍峨拱廊的讲道，他们却答不上来。区利罗是对的，也知道自己是对的。俄瑞斯忒斯是个恶棍，为神所恶，也为神之敌所恶。中产者是些不冷不热、贪财怕事的懦夫：整个政府之体制乃是一场骗局、一桩不义；万人之心皆狂呼：「主啊，这要到几时呢？」这位暴烈的主教只消引了又引、从新旧约每一卷中搬出经文来，便能将众人的常情与正念——以及他们的偏执与凶悍——尽数为己所用。
 
-可怜的阿尔塞尼乌斯叹息一声，依了他——他眼见区利罗在那条『为求善而作恶』的诱人歧路上又迈出新的一步，这条歧路日后引他犯下许多可怕的罪，使他的名字在后世的判断里蒙羞——也许是永蒙羞；那些后世之人对与他交锋的那座群魔之窟（pandemonium）所知之少，一如他们对那支撑他作战的炽烈信仰所知之少；故此，他们对于这一个并不比他们更坏——哪怕也不比他们更好——之人偶有的暴行与过失，既无了解，也无宽恕。
+善良的阿尔塞尼乌斯（Arsenius）向他进言，说这一番新封圣既是大丑闻，又是不义。却是徒然。「我总得有柴薪，我的好神父，」他答道，「好叫那热心之火不灭。我既要对赫拉克利安的兵败缄口不言，便总得给他们另下一味刺激，待到他们得知那兵败之时，正好叫他们预备好了去循此而动。他们恨俄瑞斯忒斯，他难道不该恨？便算他在此一桩上不似他们所想的那般错尽错绝，他岂不另有过千般的罪，更该招他们痛恨？无论如何，他总得宣告帝国——这原是你自家说的——不然我们便没有把柄可抓。他若知我们已晓得实情，便断不敢宣告了。而我们既要留着实情作底牌，便总得先有别的什么暂且拿来作替身。」
+
+可怜的阿尔塞尼乌斯叹息一声，依了他——他眼见区利罗在那条「为求善而作恶」的诱人歧路上又迈出新的一步，这条歧路日后引他犯下许多可怕的罪，使他的名字在后世的判断里蒙羞——也许是永蒙羞；那些后世之人对与他交锋的那座群魔之窟（pandemonium）所知之少，一如他们对那支撑他作战的炽烈信仰所知之少；故此，他们对于这一个并不比他们更坏——哪怕也不比他们更好——之人偶有的暴行与过失，既无了解，也无宽恕。

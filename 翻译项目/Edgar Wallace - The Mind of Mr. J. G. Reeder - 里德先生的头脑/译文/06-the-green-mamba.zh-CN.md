@@ -106,7 +106,7 @@ Pyne pulled a long face.
 “We’ve had Liski twice, but well organised perjury has saved him. The Assistant Commissioner doesn’t want him again till we get him with the blood on his hands, so to speak. He’s dangerous.”
 
 ===Chinese===
-检察总长公署里，对里德先生自保的本事倒无人怀疑。总探长派恩（Pyne）从苏格兰场过来报告，说玛丽卢同伦敦最危险的人物碰过头，副检察总长听了咧嘴直乐。
+检察总长公署里，对里德先生自保的本事倒无人怀疑。派恩总探长（Chief Inspector Pyne）从苏格兰场过来报告，说玛丽卢同伦敦最危险的人物碰过头，副检察总长听了咧嘴直乐。
 
 “不必——里德用不着保护。你们愿意，我可以转告他，不过这事他八成一清二楚。你们打算怎么处置利斯基那伙人？”
 
@@ -188,7 +188,7 @@ The greater part of a month passed before he showed any apparent interest in the
 One night Mr. Reeder came dreamily back to his well-ordered house in Brockley Road, and found waiting on his table a small flat box which had arrived, his housekeeper told him, by post that afternoon. The label was addressed in typewritten characters “John Reeder, Esq.” and the postmark was Central London.
 
 ===Chinese===
-大半个月过去，他才显出对本案的任何明显兴趣。他把零零碎碎的闲暇都花在兰贝斯（Lambeth）一带游荡，有一回还叫人瞧见在赫斯特公园（Hurst Park）赛马场的会员围场里——可他不理人，人也不理他。
+大半个月过去，他才显出对本案的任何明显兴趣。他把零零碎碎的闲暇都花在兰贝斯（Lambeth）一带游荡，有一回还叫人瞧见在赫斯特公园赛马场（Hurst Park）的会员围场里——可他不理人，人也不理他。
 
 一天夜里，里德先生恍恍惚惚地回到布罗克利路（Brockley Road）上他那井井有条的宅子，发现桌上正候着一只扁扁的小盒——女管家告诉他，是当天下午寄到的。标签上是打字机打的收件人：“约翰·里德先生台启”，邮戳是伦敦中区。
 
@@ -490,7 +490,7 @@ And now occurred the succession of incidents which at first had so puzzled Mr. L
 
 接下来接连发生的一串事，起初让利斯基先生大为摸不着头脑。他是个大忙人，几乎后悔没推迟启动他的行动计划。他在皮卡迪利（Piccadilly）大街上仿佛出于偶然地同里德先生迎面相逢，这才发现自己在一个环节上失了手。
 
-“早上好，利斯基。”里德先生说，语气近乎抱歉，“那次不愉快的龃龉，我很过意不去；但请相信，我毫无芥蒂。我也明白，十之八九你同我不所见略同，可我别无所愿，只盼同你和睦相处。”
+“早上好，利斯基。”里德先生说，语气近乎抱歉，“那次不愉快的龃龉，我很过意不去；但请相信，我毫无芥蒂。我也明白，十之八九你与我所见未必相同，可我别无所愿，只盼同你和睦相处。”
 
 ===Original===
 Liski looked at him sharply. The old man was getting scared, he thought. There was almost a tremble in his anxious voice when he put forward the olive branch.
@@ -715,8 +715,6 @@ It was at eleven o’clock that a patrolling police-constable fell over a groani
 “他闻出味儿来了。”莫·利斯基咬着牙说，把揣在兜里的那根短防身棍又塞了回去。
 
 十一点钟，一名巡逻警察被人行道上一具呻吟着的什么东西绊了个趔趄；手电照上那具一动不动的身形，他先看见一柄摩尔匕首的雕花柄，然后才认出那张痛得扭曲的脸——正是遭了毒手的莫·利斯基。
-
----
 
 ===Original===
 “I don’t quite understand how it all came about,” said Pyne thoughtfully. (He had been called into consultation from headquarters.) “Why are you so sure it was the Moor Rahbut?”

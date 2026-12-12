@@ -50,15 +50,14 @@ And endless weariness in all the lands,
  And peace shall hold the valleys and the heights.
 
 ===Chinese===
+
 那时全世界将是一片寂静：
 
  死去的女子携着她们的欢愉，美丽如初；
 
- 所有曾在各方土地上
+ 所有曾在各方土地上历尽挣扎与悲苦、
 
- 历尽挣扎与悲苦、
-
- 无尽疲惫的人们，
+并承受无尽疲惫的人们，
 
  苍白的脸，热切的心弦，污损的手；
 

@@ -158,11 +158,12 @@ Her father saw the pink in her cheeks and shook his head doubtingly.
 
 He nodded.
 ===Chinese===
+
 「他在哪儿？」她问。
 
 她父亲看见她颊上飞起的红晕，将信将疑地摇了摇头。
 
-「他在客厅里，老爷。」男仆说。
+「他在客厅里。」男仆说。
 
 「我这就下去，爸爸。」她转向父亲。
 

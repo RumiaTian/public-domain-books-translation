@@ -67,9 +67,6 @@ He licked his full lips, leered to one side, muttered, “A curse on all lords�
 
 他舔了舔丰厚的嘴唇，斜眼溜了一遭，咕哝道：“愿灾殃降落到大大小小的门房头上，”便朝约翰·巴杰的便门走去。巴杰的住屋原是修士院腌腊坊的一部分，有几间像样的屋子，上下两层低矮楼层——可御玺大臣那道高高的园墙，偏偏贴着他侧面的窗户砌了起来。这事做得不声不响，连个招呼也不打。忽一日，工匠们拆了老巴杰的鸽舍，往里挪了二十码重新立起，划了一条线，便砌起这道高墙，墙贴着宅尾贴得那么紧，只容一个人侧身挤过。这道墙绵延半英里，吞掉了二十户小户人家的地皮。可是除了奸细的耳报，从无一句怨言送到御玺大臣耳中。然而这是老巴杰心头永不干涸的创痛。他为这事絮絮叨叨，两年没有间歇过。
 
-
----
-
 ===Original===
 The Badges’ room﻿—their houseplace﻿—was fair sized, but so low ceiled that it appeared long, dark and mysterious in the winter light There was a tall press of dark wood with a face minutely carved and fretted to represent the portal of Amiens Cathedral, and a long black table, littered with large sheets of printed matter in heavy black type, that diffused into the cold room a faint smell of ink. The old man sat quavering in the ingle. The light of the low fire glimmered on his silver hair, on his black square cap two generations old; and, in his old eyes that had seen three generations of changes, it twinkled starrily as if they were spinning round. In the cock forward of his shaven chin, and the settling down of his head into his shoulders, there was a suggestion of sinister and sardonic malice. He was muttering at his son:
 
@@ -652,7 +649,7 @@ The printer had a motion of convulsed rage:
 ===Chinese===
 “我要在那恶棍的脊梁上，拿膝盖把它折断。”
 
-“别，由他去，”老人说。“我以你父亲的身分命令你，这事由它去。”
+“别，由他去，”老人说。“我以你父亲的身份命令你，这事由它去。”
 
 “你要让他……”印刷匠咆哮着开了腔。
 

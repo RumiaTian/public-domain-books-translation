@@ -14,8 +14,6 @@ Presently Christopher came quickly into the room.
 
 “大人！这真是不胜荣幸！”
 
----
-
 ===Original===
 Ashley took his hands, looking at him gloomily. It was a different Christopher from the boy who had visited him two years ago. Christopher had now an ease of manner; a presence. He dressed well, and with none of his former sobriety. He still wore his own fair hair, but he had taken to dressing it very carefully, and it hung in ordered curls about his shoulders. Ashley had watched the gradual change from afar but he had rarely seen Christopher for any length of time alone. Hence Christopher’s surprise.
 
@@ -29,8 +27,6 @@ He pulled forward a more comfortable chair.
 他拉过一把更舒适的椅子。
 
 “快请坐，先生！见到您真高兴。不知道您可是有什么吩咐？”
-
----
 
 ===Original===
 “No.” Ashley watched one of my lord’s liveried servants place wine and glasses on the table. “This is purely a friendly call.”
@@ -50,8 +46,6 @@ The man bowed and departed. Christopher busied himself with the glasses.
 
 仆人躬身退下。克里斯托弗忙着张罗杯子。
 
----
-
 ===Original===
 “Some canary, my lord? Yes?” He handed him the glass and poured out another for himself. Then he sat down.
 
@@ -65,8 +59,6 @@ The man bowed and departed. Christopher busied himself with the glasses.
 “唉，先生，同你私下叙谈，已经隔了很久了。这样真好。”
 
 “可不是。自我从荷兰回来，就没同您正经谈过话了。”
-
----
 
 ===Original===
 Christopher frowned a little. On that occasion, Ashley had been moved to adjure him to leave Roxhythe’s service, now that his work was done. After that there had been a slight estrangement between them.
@@ -85,8 +77,6 @@ For a while they talked of Roderick and trivialities. Then Ashley took advantage
 “很少。”阿什利答道。“你可有了他的消息？”
 
 两人把罗德里克和些琐事叙了一阵。随后阿什利趁着话头的空当，把话锋一转。
-
----
 
 ===Original===
 “Lord Roxhythe is still away?”
@@ -110,8 +100,6 @@ Christopher sighed inwardly.
 
 “那正是我的荣幸。”克里斯托弗道。他把酒杯续满。
 
----
-
 ===Original===
 “Christopher, have you yet discovered that Lord Roxhythe is a—very complex character?”
 
@@ -129,8 +117,6 @@ Christopher was silent. He was tired of discussing Roxhythe with all and sundry.
 “我疑心如此。”阿什利道。“我怕正是。老实说，我怕罗克斯海斯。”
 
 克里斯托弗不作声。同这个那个议论罗克斯海斯，他已经腻烦透了。
-
----
 
 ===Original===
 “I fear he is not so indolent as he would have us believe.” Ashley ground the knuckles of one hand into the palm of the other. “I mistrust him. I always have mistrusted him. I may say I am a judge of character.”
@@ -150,8 +136,6 @@ Ashley slewed round in his chair so that he faced him.
 
 “他为什么在巴黎？”他突兀地问。
 
----
-
 ===Original===
 Christopher set down his glass.
 
@@ -169,8 +153,6 @@ Some of the worried lines were smoothed from Ashley’s forehead.
 阿什利额间的愁纹舒展了几分。
 
 “这是真话？”
-
----
 
 ===Original===
 The colour was mounting to Christopher’s cheeks. His eyes sparkled dangerously.
@@ -190,8 +172,6 @@ The colour was mounting to Christopher’s cheeks. His eyes sparkled dangerously
 
 “我敢！”克里斯托弗忘乎所以地嚷道。“爵爷正拜倒在夫人裙下！这就是他频频奔赴巴黎的缘由！绝无别情！”
 
----
-
 ===Original===
 “I may have been wrong.”
 
@@ -210,8 +190,6 @@ The colour was mounting to Christopher’s cheeks. His eyes sparkled dangerously
 
 “连罗克斯海斯也不放过！”克里斯托弗讥诮地笑了。“咳，我告诉您，天底下再没有比这更进不了他脑子的念头了！”他说得信心十足。阿什利从那双眼睛里读出一片透亮的心底，便向椅背一靠。
 
----
-
 ===Original===
 “And you know him as well as anyone, I suppose. Oh, do not be angry, Chris! It is part of my office to guard against possible intrigue. You say Roxhythe is in love with Madame. I had not thought of that. Yes, it is very likely. He must ever be in love with some woman.” He sneered.
 
@@ -229,8 +207,6 @@ Ashley leant forward.
 阿什利欠身向前。
 
 “啊，克里斯！别这样说话！我全无冒犯你之意。我是一心盼着你好。”
-
----
 
 ===Original===
 Christopher was mollified.
@@ -254,8 +230,6 @@ Christopher took his outstretched hand.
 
 “那自然，大人！”
 
----
-
 ===Original===
 The heavy curtain hanging across the open doorway parted noiselessly. A tall figure stood there, all in black and gold, with thick chestnut curls framing his face. One white hand rested on his sword-hilt; the other fingered the lace at his throat. Calm brown eyes surveyed the two by the fire.
 
@@ -274,8 +248,6 @@ Christopher was on his feet in a flash.
 
 “爵爷！”他欢然喊了一声，抢步迎上前去。
 
----
-
 ===Original===
 Roxhythe held out his hand. He spoke to Ashley.
 
@@ -293,8 +265,6 @@ Ashley watched Christopher kiss my lord’s fingers and saw the quick pressure o
 阿什利看着克里斯托弗亲吻爵爷的手指，又看见罗克斯海斯的手在他手上飞快地一按。他也站起身来。
 
 “只怕搅扰的才是我。”他说。“我来探望克里斯托弗，许久未见他了。这便告退。”
-
----
 
 ===Original===
 Roxhythe disengaged his hand.
@@ -318,8 +288,6 @@ Christopher accompanied him out.
 
 克里斯托弗送他出去。
 
----
-
 ===Original===
 When he came back, Roxhythe had shed his long gold-lined cloak, and was seated on the edge of the table, swinging one booted leg.
 
@@ -337,8 +305,6 @@ Roxhythe nodded.
 “是，先生。贝文府的管家来了一两封信。我看这人不大老实。您要过目么？”
 
 罗克斯海斯点点头。
-
----
 
 ===Original===
 “And for the rest?”
@@ -358,8 +324,6 @@ Roxhythe nodded.
 
 “算是吧。”克里斯托弗承认。“自他劝我脱离您手下以来，我同他几乎没有话。今日他来看我。好意原是好意，却偏又把我撩拨得更恼。”
 
----
-
 ===Original===
 “Oh?” Roxhythe turned the sheet over, and went on reading.
 
@@ -377,8 +341,6 @@ Roxhythe stopped swinging his leg. Still he did not raise his eyes.
 罗克斯海斯停住了荡腿，眼睛却仍旧没有抬。
 
 “但愿你说得他满意了？”
-
----
 
 ===Original===
 “Well—yes! I think now that I spoke hastily, and had no right to say what I did. But I was angered, and the words slipped out.”
@@ -398,8 +360,6 @@ Roxhythe laid down the paper.
 
 “我照外头的说法讲了，先生。阿什利满脑子愚不可及的阴谋念头。我便告诉他，您正拜倒在夫人裙下。”他说得颇为忐忑。
 
----
-
 ===Original===
 Roxhythe picked the paper up again.
 
@@ -418,8 +378,6 @@ Christopher was silent for a moment, still frowning.
 
 “爵爷，”他终于开了口。“想打我嘴里掏您的消息，阿什利并不是头一个。前几天晚上我同哈考特吃饭，他翻来覆去地讲您，逼得我只得抢白他一顿。人人都想知道您做什么、为什么这样做。连弗朗西丝夫人也盘问过我！可我不知道呀！我——我只能拿流言搪塞，被搅得心神不宁，连我自己也开始犯嘀咕了：您究竟为什么去巴黎？”
 
----
-
 ===Original===
 Roxhythe went on reading.
 
@@ -432,13 +390,11 @@ Roxhythe went on reading.
 ===Chinese===
 罗克斯海斯只顾读信。
 
-“方才是您亲口告诉我的。”
+“方才是你亲口告诉我的。”
 
 “我不过是把流言学给您听。您从不曾把心事托付给我——自然，我也不曾指望。这一阵来去无踪，我原本毫不在意。可旁人像是疑心重重。他们疑什么？为什么认定您——不是表面看来的那个人？”
 
 “天晓得！”
-
----
 
 ===Original===
 Christopher moved an agitated hand.
@@ -458,8 +414,6 @@ At last my lord looked up.
 
 “他的疑心究竟是什么？”
 
----
-
 ===Original===
 “He told me he mistrusted you; he said you were a complex character. He hinted at intrigue. I know—I thought I knew—that such a thing would never enter your head. I said so; I laughed the idea to scorn. He was reassured, but between them all, I have been set thinking. Is there any truth in their suspicions?”
 
@@ -477,8 +431,6 @@ Christopher heaved a sigh of relief.
 克里斯托弗如释重负，长长舒了口气。
 
 “我就知道！”他说。“只是您下回出门，求您给我留个说法，好去应付那些人！”
-
----
 
 ===Original===
 “You gave them the right one,” answered Roxhythe.
@@ -498,8 +450,6 @@ Christopher heaved a sigh of relief.
 
 “先生！难道我待您的心意竟这样薄，叫您觉得这样的事也有可能？我永远也不愿那么做。我——知道您过的并不是——呃，双重生活，我真是说不出的宽慰！自然我并没有真信过，可人人阴阳怪气地露出疑心来，总由不得人不想。何况还有荷兰那桩事。那回您确实使了手段，可那是为着国王，国王又是为着国家谋划，归根到底是一回事。您绝不会谋算国家，这个我知道。阴谋一道，想来您也从没有沾手的习气。”
 
----
-
 ===Original===
 “You know me rather well, don’t you?” smiled Roxhythe.
 
@@ -518,8 +468,6 @@ Roxhythe regarded him curiously.
 
 “是么？真叫我不胜荣幸。”他垂目瞥了瞥手中的信。面色纹丝不动。
 
----
-
 ===Original===
 “It is strange that so many people should warn me ’gainst you,” continued Christopher, airily. “First there was de Staal. …”
 
@@ -533,8 +481,6 @@ The brown eyes lifted, and fell again.
 那双褐色的眼睛抬了一抬，又垂了下去。
 
 “……随后是罗德里克，随后是阿什利，随后是弗朗西丝夫人。难道他们都疯了不成？”
-
----
 
 ===Original===
 “It seems so. Christopher, I think you must go to Bevan and attend to this matter.” Roxhythe tapped the parchment with his finger. “I mislike the tone of the man’s letter. I’ll have you keep a watchful eye on his doings, and, if need be, dismiss him and engage another in his place.”
@@ -554,8 +500,6 @@ Christopher’s face fell a little.
 
 “只怕是。少了你，我这儿要寂寥得紧，只是没法子。”
 
----
-
 ===Original===
 “When do you wish me to go, sir?”
 
@@ -570,8 +514,6 @@ Christopher referred to a tablet.
 
 克里斯托弗查了查记事簿。
 
----
-
 ===Original===
 “You are going to Lady Caroline Sowerby’s rout, sir.”
 
@@ -584,4 +526,4 @@ Roxhythe shook his head.
 
 罗克斯海斯摇了摇头。
 
-“你怎么肯替我应承这个？索尔比夫人！哼，真是亏他想得出。要我屈就，未免强人所难。我还是去拜会克鲁夫人罢。”他走了出去。
+“你怎么肯替我应承这个？索尔比夫人，居然！不，要我屈就，未免强人所难。我还是去拜会克鲁夫人罢。”他走了出去。

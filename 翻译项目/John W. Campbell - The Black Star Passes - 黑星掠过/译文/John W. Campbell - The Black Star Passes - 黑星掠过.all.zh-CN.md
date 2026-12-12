@@ -144,6 +144,7 @@ He yawned and sauntered down the hall. He yawned again, wondering what made him 
 He slumped limply to the floor and lay there breathing ever more and more slowly.
 
 ===Chinese===
+
 午后深蓝的天空高处，飘着一点闪亮的金属，在耀眼的阳光下几乎看不清。下方机器上的工人们抬头瞟了一眼，又低头干活——其实在这些自动耕作机上，他们本来也没什么活可干。在一片单调乏味的绿色里，连这点小小的消遣也颇有意思。这一望无际的蓖麻田总得有人耕作，但有了干活的巨型机器，耕遍整个县也只需几十个人。
 
 高空中巨机里的乘客们无暇顾及脚下掠过的一切，他们或埋头看报读书，或闲聊消遣。对大多数人来说，这段单调的旅程无聊透顶。短短 3,500 英里的路要花上整整六个钟头，简直是浪费时间。无所事事，也无景可看——只有十英里之下缓缓后退的大地。什么细节都分辨不出来，引擎低沉平稳的搏动、巨型螺旋桨的呼啸、还有气流掠过机身时闷雷般的轰响，交织成一首由力量谱成的安眠曲。对寻欢作乐的游客和度假客来说倒也罢了，可忙生意的人等不起。
@@ -155,8 +156,6 @@ He slumped limply to the floor and lay there breathing ever more and more slowly
 他打了个哈欠，信步走进走廊。他又打了个哈欠，奇怪自己怎么这么困。
 
 他浑身一软，瘫倒在地板上，躺在那里，呼吸越来越慢，越来越慢。
-
----
 
 ===Original===
 The officials of the San Francisco terminus of the Transcontinental Airways company were worried. The great Transcontinental express had come to the field, following the radio beam, and now it was circling the field with its instruments set on the automatic signal for an emergency pilot. They were worried and with good reason, for this flight carried over 900,000 dollars worth of negotiable securities. But what could attack one of those giant ships? It would take a small army to overcome the crew of seventy and the three thousand passengers!
@@ -215,8 +214,9 @@ Inside was a short message, printed in the same sharp, black letters:
 > The Pirate
 
 ===Chinese===
+
 > 诸位先生：
-> 这架飞机应当能安全降落。倘若没有，那是你们的过失，不是我的——它携带的仪表足以做到这一点。乘客们**并**没有死！他们只是被置入了暂时的假死状态。任何医生都能轻易让他们苏醒：每 100 磅体重注射 7 cc 十分之一当量碘化钾溶液即可。**切勿**使用更高浓度。浓度低些则起效较慢。
+> 这架飞机应当能安全降落。倘若没有，那是你们的过失，不是我的——它携带的仪表足以做到这一点。乘客们**并**没有死！他们只是被置入了暂时的假死状态。任何医生都能轻易让他们苏醒：每 100 磅体重注射 7 立方厘米 十分之一当量碘化钾溶液即可。**切勿**使用更高浓度。浓度低些则起效较慢。
 > 你们会发现，麻风或癌症的任何苗头都已被清除。它能杀灭既成的癌变，约一周即可治愈。麻风我没有试验过，只知它痊愈得极快。
 > 这是外部作案。别拿问题去烦扰乘客。
 > 我所用的毒气，据我所知没有任何材料能挡得住。你们可以用任何面罩试试——但别用 C-32L。它会与毒气反应，足以致死。我建议你们先拿动物试一试，让自己信服。
@@ -234,6 +234,7 @@ The doctor shook his head. “I’ve been examining your passengers. I’m afrai
 “In this case, Doctor, I hope and believe you are wrong. Read this note!”
 
 ===Chinese===
+
 字条下方的桌上放着一个小包裹，里面是一沓股票凭证。共计票面价值 900,000 美元的「海盗优先股」（Piracy Preferred）——一家名为「海盗公司」（Piracy, Inc.）的企业的优先股。
 
 「海盗！空中海盗！」场务经理挤出一声不自然的笑。「2126 年了，居然还有海盗袭击我们的航线。*海盗优先股*！要我说，我自己宁可要债券。不过感谢上帝，他没有把那些人全害死。医生，您看上去愁眉不展！振作点。要是这海盗说的属实，我们能把他们救回来，他们经此一遭反倒要因祸得福了！」
@@ -241,8 +242,6 @@ The doctor shook his head. “I’ve been examining your passengers. I’m afrai
 医生摇了摇头。「我检查过您的乘客了。先生，恐怕您永远没法让这些人起死回生了。就连用放大听诊器，我也听不到任何心跳。正常的心跳经过这仪器，听起来该像大瀑布一样轰鸣。我看血液没有什么异样；它不像我预想的那样凝固，也还没有出现明显的水解。可我怕是得给所有这些男男女女开具死亡证明了。机上本来有位乘客是要来找我看病的，所以我才恰好在场。对她来说，这样也许反倒好些。可怜的女人，正受着不治的癌症煎熬。」
 
 「这一回，医生，我希望——也相信——您错了。看看这张字条！」
-
----
 
 ===Original===
 It was two hours before the work of reviving the passengers could be started. Despite all the laws of physics, their body temperature had remained constant after it had reached seventy-four, showing that some form of very slow metabolism was going on. One by one they were put into large electric blankets, and each was given the correct dose of the salt. The men waited anxiously for results—and within ten minutes of the injection the first had regained consciousness!
@@ -378,13 +377,12 @@ Now Arcot shook his head. “I don’t know what the gas is, but have a lead on 
 “Hope it works. It would help if we knew what we were bucking.”
 
 ===Chinese===
+
 「这胃口不小啊，迪克。你打算怎么弄？又怎么把它装进你的仪器？」
 
 「取样这步容易。取样瓶我已经叫人做好了几只，实验室里就有一只——等我一下。」阿科特出了房门，几分钟后拿着一只密闭的大铝瓶回来了。「这瓶里抽成了高度真空，然后我用氦气吹扫过一遍，接着又抽了一次真空。我要带着它进入毒气弥漫的区域，好让毒气渗得进去，空气却进不去。再往外走时，毒气就得顶着空气压力，多半就留在瓶里了。」
 
 「但愿灵验。要是知道对手是什么，总好办些。」
-
----
 
 ===Original===
 The next morning Arcot had a long conference with President Morey. At the end of it, he left the office, ascended to the roof, and climbed into his small helicopter. He rose to the local traffic level, and waiting his chance, broke into the stream of planes bound for the great airfields over in the Jersey district. A few minutes later he landed on the roof of the Transcontinental Airways shops, entered them, and went to the office of the Designing Engineer, John Fuller, an old schoolmate. They had been able to help each other before, for Fuller had not paid as much attention to theoretical physics as he might have, and though he was probably one of the outstanding aeronautical designers, he often consulted Arcot on the few theoretical details that he needed. Probably it was Arcot who derived the greatest benefit from this association, for the ability of the designer had many times brought his theoretical successes to practical commercial production. Now, however, he was consulting Fuller, because the plane he was to take that afternoon for San Francisco was to be slightly changed for him.
@@ -564,6 +562,7 @@ Again there appeared a picture of the room, the window beyond, the mail clerk as
 “Well, Dad, I have, but I want to wait till tomorrow night to demonstrate them. Let’s adjourn this meeting, if you can all come tomorrow.”
 
 ===Chinese===
+
 画面上又出现了那间屋子、远处的窗户、伏在桌上酣睡的邮件员，一切如旧，唯独保险柜原先所在的位置上，*立着一只影影绰绰、隐约可见的保险柜*，金属烧得通亮。柜旁显出一个人影，正用一根影影绰绰的杠杆似的家伙撬着柜子。透过这两样东西，窗框看得一清二楚，而且——颇具讽刺意味——还有一架空军卫队的飞机。
 
 「看来有那么一瞬，他的隐身术失灵了。多半就是接触保险柜那一瞬引起的。爸爸，您说呢？」小阿科特问。
@@ -571,8 +570,6 @@ Again there appeared a picture of the room, the window beyond, the mail clerk as
 「确实说得通。可我一时还想不通，他的隐身术在理论上怎么可能成立。你有什么头绪吗？」
 
 「这个嘛，爸爸，我有，不过我想等到明晚再演示。咱们今天先散会吧，如果各位明晚都来的话。」
-
----
 
 ===Original===
 The next evening, however, it seemed that it was Arcot himself who could not be there. He asked Morey, junior, to tell them he would be there later, when he had finished in the lab.
@@ -676,6 +673,7 @@ There was another snap as the switch of the disrupter beam was turned on. At onc
 “I meant to say that his machine is not a true glider, but a semi-glider. He probably goes up ten miles or more with the aid of a small engine, one so small it probably takes him half a day to get there. And it would be easy for a plane to pass through the lower traffic lanes, then, being invisible, mount high and wait for the air liner. He can’t use a very large engine, for it would drag him down, but one of the new hundred horsepower jobs would weigh only about fifty pounds. I think we can draw a pretty good picture of his plane from scientific logic. It probably has a tremendous wingspread and a very high angle of incidence to make it possible to glide at that height, and the engine and prop will be almost laughably small.”
 
 ===Chinese===
+
 「现在你们该明白，我们打算怎样搜寻这位隐身大盗了。当然，方向得靠无线电扰动定向探测装置来确定，再让隐身干扰射线照过去。不过诸位大概正在惊叹：哪位天才能在一天之内设计并造出这套装置？我来揭穿这个奇迹。短波现象我研究了有些年头。实际上，隐身机我早真造出来过——莫雷可以作证——只是我看它无利可图，做到实验室玩票的地步就再没往下试。我把部分理论发表在《国际物理学会会刊》（Journal of the International Physical Society）上——要是得知海盗的发现正是踩着我那篇报告，我一点也不会吃惊。
 
 「我还在捣鼓一件不大一样的装置，我相信它跟这桩案子大有干系。今晚散会之后，请各位再给我二十四小时，容我把手头这台机器做完。富勒，你务必到场，这非常重要。接下来的工作我要用得上你。如果事情像我指望的那样成，等着你的又是一道设计难题。」
@@ -687,8 +685,6 @@ There was another snap as the switch of the disrupter beam was turned on. At onc
 「冲这句话，我一定到。不过我看那位海盗倒能给咱们透露点设计诀窍。他怎么把滑翔机弄上十英里高空的？高空滑翔人家早玩过了。2009 年那项距离纪录，不是有人横越了大西洋吗？可十英里直上直下，对滑翔机来说未免太陡了。那个高度可没有垂直气流。」
 
 「我想说的是，他的飞行器不是真正的滑翔机，而是半滑翔机。他多半靠一台小发动机爬上十英里开外的高度——那发动机小得很，多半得花他半天工夫才爬得到。先从下层航线穿过，然后仗着隐形爬升到高空，守候客机，这就容易了。发动机不能大，否则反把它拖坠了；不过新式的百马力机型只有五十磅上下重。凭科学推理，咱们不难把他的飞行器描个八九不离十：翼展多半大得吓人，安装角很高，好在那样的高度滑翔；发动机和螺旋桨则小得近乎可笑。」
-
----
 
 ===Original===
 The next evening the men got together for dinner, and there was considerable speculation as to the nature of the discovery that Arcot was going to announce, for even his father had no knowledge of what it was. The two men worked in separate laboratories, except when either had a particularly difficult problem that might be solved by the other. All knew that the new development lay in the field of short wave research, but they could not find out in what way it concerned the problem in hand.
@@ -814,13 +810,14 @@ He turned sharply to Fuller. “Fuller, I want you to help Arcot with the ship t
 “It’s done,” Morey snapped.
 
 ===Chinese===
+
 「我相信，我们能把车厢在极高的高度上迅速加速到每秒几英里；又因为可以用完全封闭的流线型车厢，速度还能更惊人。当然用不着机翼——只要装一台竖直指向的小机组，就能把车厢托在空中。它还让倒着飞的机器成为可能，说来就来个急停。它能替我们掌舵，也能供电：只消在发电机周围排上一圈小金属棒，就得到一台力大无穷的发动机。
 
 「至于眼下的需要，它意味着一台大马力的发动机——而且是我们能使之隐形的一台。
 
 「刚才那阵凉风打哪儿来，我想诸位猜得到了吧？拿它做空调，再妙不过。」
 
-「迪克·阿科特，」莫雷开口了，声音因强抑的兴奋而发紧，「我盼着能用上这项发明。这东西的科学我是门外汉，经济学我却懂几分——足以往这儿这台装置是无价之宝。它的专利权我买不起，可只要你肯，我要用它。它意味着洲际空运的新纪元！」
+「迪克·阿科特，」莫雷开口了，声音因强抑的兴奋而发紧，「我盼着能用上这项发明。这东西的科学我是门外汉，经济学我却懂几分——足以看出眼前这台装置是无价之宝。它的专利权我买不起，可只要你肯，我要用它。它意味着洲际空运的新纪元！」
 
 他猛地转向富勒。「富勒，我要你帮阿科特造追海盗的飞船。新客机的设计合同归你。成本见鬼去吧。要花几十亿——可从此再没有燃料账单，没有机油账单，运营成本微不足道。要买的只有阿科特短波管——每只保用两万五千小时！」
 
@@ -862,11 +859,12 @@ His thoughts began moving more rapidly than his words. “We’ll want the gener
 “But let’s set down some actual figures on this.”
 
 ===Chinese===
+
 「可是，」莫雷提出异议，「挡住毒气的真空，同样也挡住了热量！咱们的发电机靠热能运转，不想法补救，舱里可要冷得够呛。当然，动力机组可以放到外面，让气流吹着保暖，可要是把一台大发电机吊在外头，流线型就谈不上了。」
 
 「这个我也想到了，」阿科特答道，「答案明摆着——发电机既然请不到空气跟前，就把空气请到发电机跟前。」他在面前的拍纸簿上飞快地画起来，「全部动力设备安在尾部这个舱里，控制舱在前头这儿。控制继电器放在后面，咱们就可以坐在暖和的气密舱里，用电控制动力设备的运转。舱里太热，就分一点热去帮着推船；太冷，就开一台发电机带动的电热器。发电机的空气从顶上一个小进气口进来，从尾部一个小口出去。尾部的真空保证空气循环飞快，就算封闭式发电机的离心泵作用不够用也不怕。」
 
-他的思路跑得比嘴还快。「发电机要大大超配，好做大范围的测试。总共用不了 100 千瓦，但不妨装上 1,000 千瓦上下——交流电，当然。龙骨里放蓄电池供启动……翻滚时也能自稳……
+他的思路跑得比嘴还快。「发电机要大大超配，好做大范围的测试。总共用不了 100 千瓦，但不妨装上 1,000 千瓦上下——交流电，当然。龙骨里放蓄电池供启动……转起来之后就能自给自足……
 
 「不过，咱们来落几个实际数字吧。」
 
@@ -1116,6 +1114,7 @@ The cold of the cabin became unbearable, for every kilowatt of power that the ge
 It was night when they returned to the little field in Vermont. They had established a new record in every form of aeronautical achievement except endurance! The altitude record, the speed record, the speed of climb, the acceleration record—all that Arcot could think of had been passed. Now the ship was coming to dock for the night. In the morning it would be out again. But now Arcot was sufficiently expert with the controls to maneuver the ship safely on the ground. They finally solved the wind difficulty by decreasing the weight of the ship to about fifty pounds, thus enabling the three men to carry it into the hangar!
 
 ===Chinese===
+
 舱内冷得难耐，因为发电机从外面空气里抠出的每一千瓦都得喂给动力机组。空气也变得浑浊滞重——外面的近真空里无气可换，泵无能为力。这趟没带氧气瓶。等发电机重新腾出功率给舱里供暖时，他们已经开始下坠。机身虽被陀螺仪稳住，坠落却是自由落体；好在有五十英里好落，随着稠密空气的阻力渐增，体重的感觉也回来了。
 
 「您通过了——机动科目另算，阿科特博士！」空巡督察心悦诚服。「规定高度早甩在后头了——这会儿咱们还比它高着好几英里呢！现在下落多快？」
@@ -1123,8 +1122,6 @@ It was night when they returned to the little field in Vermont. They had establi
 「不把机头压下去，我说不准，这仪器只朝机头指向的方向测。各位抓稳，我要开功率刹车了。」
 
 回到佛蒙特的那片小场地时，天已擦黑。除续航一项外，他们把航空史上各种纪录破了个遍！高度纪录、速度纪录、爬升速率、加速度纪录——阿科特想得起来的全数告破。眼下飞船进棚过夜，明早再战。此时阿科特操持控制器已经烂熟，地面调度游刃有余。风闹的难题，他们把船重减到五十磅上下，三个人一抬就进了机棚！
-
----
 
 ===Original===
 The next two days were devoted to careful tests of the power factors of the machine, the best operating frequency, the most efficient altitude of operation, and as many other tests as they had time for. Each of the three younger men took turns operating, but so great were the strains of the sudden acceleration, that Arcot senior decided it would be wisest for him to stay on the ground and watch.
@@ -1318,11 +1315,12 @@ There was a low buzz, repeated twice. Instantly Morey turned the dials of the ra
 “I’m Wade—the Pirate—help if you can. Can you get outside the atmosphere? Exceed orbital speed and fall out? Am in an orbit and can’t get out. Fuel reserve gage stuck, and used all my rockets. No more power. Can not slow down and fall. I am running out of compressed air and the generator for this set is going—will take animation suspending gas—will you be able to reach me before entering night?”
 
 ===Chinese===
+
 阿科特掏出怀表，撒了手。怀表在半空悬停了一瞬，随即缓缓向舱室后方飘去。「我正用着一点加速度——比维持速度所需的略多一点。咱们的高度够了，哪怕这速度，空气阻力也几乎为零，可多少还得费点功率。我说不好——」
 
 一声低低的嗡响，又重复了两回。莫雷立刻拧动无线电接收机的旋钮——呼号又响了。片刻，一个声音传来——低，却清晰。功率似乎在飞快衰竭。
 
-「我是韦德（Wade）——海盗——能帮就帮。你们能出大气层吗？超过轨道速度再坠出来？我在轨道上，出不去了。燃料备用表卡死了，火箭用光了。没动力了。减不了速，落不下去。压缩空气快见底，这台发报机的发电机也快完了——愿意接受假死毒气——你们能在我进黑夜之前赶到吗？」
+「我是韦德（Wade）——海盗——能帮就帮。你们能出大气层吗？超过轨道速度再坠出来？我在轨道上，出不去了。燃料备用表卡死了，火箭用光了。没动力了。减不了速，落不下去。压缩空气快见底，这台发报机的发电机也快完了——我这就吸入假死毒气——你们能在我进黑夜之前赶到吗？」
 
 ===Original===
 “Quick, Morey—answer that we will.”
@@ -1442,6 +1440,7 @@ At last the great skyscrapers of San Francisco appeared on their horizon, and th
 The landing was made safely in the circle of Air Guardsmen. There was a small hospital plane standing beside it in a moment, and as Arcot’s ship released it, and then hung motionless, soundless above it, the people watched it in wonder and excitement. They wanted to see Arcot perform; they clamored to see the wonderful powers of this ship in operation. Air Guardsmen who had witnessed the flying game of tag between these two super-air machines had told of it through the press and over the radio.
 
 ===Chinese===
+
 「我就知道电瓶亏了，可没想到亏成那样！我察觉磁铁在减弱，还当是空气阻力加大的缘故。我这就让船头朝下俯冲，放滑翔机自己下去。只要给它机会，我知道它会好好落地。我当然会跟着它，眼下咱们在西伯利亚正中，得往回走了。」
 
 归程只能走低层大气，好让滑翔机保住温度。在区区两英里高的湍流大气里，滑翔机被缓缓牵回家。短短一万二千英里的路，他们飞了将近二十个钟头，两人轮班操舵。滑翔机的空气阻力逼得他们快不起来——尽管随便哪台机器单飞都能超过每小时一千二百英里，他们却快不过平均六百。
@@ -1449,8 +1448,6 @@ The landing was made safely in the circle of Air Guardsmen. There was a small ho
 旧金山的摩天楼群终于出现在地平线上，成千上万架私人飞机迎面涌来。阿科特拼命警告他们散开，生怕旋翼的风把滑翔机从磁铁上扯下来。末了还是空军卫队把人赶到了安全距离，在城市航运的低层清出一条道。洲际公司的大机场挤满了激动的人群，等着一睹这个世纪全国闻名的两桩大事——阿科特的分子运动机器，和空中海盗！
 
 飞船在空军卫队的合围中安全落地。一架小型医用机顷刻停在旁边；阿科特的飞船松开滑翔机，悬停在它上方，无声无息，人群又是惊叹又是激动。他们想看阿科特露一手；嚷嚷着要看这条飞船施展它的神奇威力。空军卫队里目睹过这两台超级飞行器追逐戏的士兵，早已透过报纸和电台把那故事讲遍了。
-
----
 
 ===Original===
 Two weeks later, Arcot stepped into the office of Mr. Morey, senior.
@@ -1714,11 +1711,12 @@ Now they must begin work on other phases of the expedition—food supplies and t
 In the interval Arcot had decided to make a special ventilated suit for use on Venus. This was to make use of a small molecular motion director apparatus to cool the air, and blow it through the suit. The apparatus consisted of a small compressed air-driven generator and a power tube bank that could be carried on the back.
 
 ===Chinese===
+
 设计推进得慢得叫人冒火。活计的细节繁复，因为所有的机器都全新。过了好几个星期，连动力机组才得以下单，船体的首批工序才动起来。此后，订货单天天从办公室发出去。尽管如此，把最后一张订单发完，也已是十一月下旬。
 
 接下来得着手远征的其他方面——食品补给和装备的标准件。
 
-这期间，阿科特决定做一套金星用的特制降温服。它用一台小型分子运动定向装置冷却空气，把冷风灌进衣服。装置包括一台小小的压缩空气发电机和一组可背在背上的功率管。
+这期间，阿科特决定做一套金星用的特制降温服。它用一台小型分子运动定向器冷却空气，把冷风灌进衣服。装置包括一台小小的压缩空气发电机和一组可背在背上的功率管。
 
 ===Original===
 “Arcot,” Wade said when he saw the apparatus completed and the testing machine ready, “I’ve just noticed how similar this is to the portable invisibility apparatus I developed as the Pirate. I wonder if it might not be handy at times to be invisible—we could incorporate that with a slight change. It wouldn’t add more than five pounds, and those tubes you are using I’m sure are easily strong enough to carry the extra load.”
@@ -1808,7 +1806,8 @@ The three walked quickly to the bow where Arcot stood, and following the line of
 “We can’t have a pretty girl christen this ship, that’s sure. A flying bachelor’s apartment christened by a mere woman? Never! We will have the foreman of the works here do that. Since we can’t have the ship slide down the ways or anything, we will get inside and move it when he smashes the bottle. But in the meantime, let’s have a symbol set in contrasting metal on the bow. We can have a blazing sun, with nine planets circling it, the Earth indicated conspicuously; and below it the word *Solarite*.”
 
 ===Chinese===
-「我也想到了她的家乡——那个她永别的家乡。我喜欢这么想：咱们会在金星上遇到人，我也愿意她的名字译成那边的话，能少些生分、多些亲近——何不叫*索拉里特号*（*Solarite*）？」
+
+「我也想到了她的家乡——那个她永远不会离开的家乡。我喜欢这么想：咱们会在金星上遇到人，我也愿意她的名字译成那边的话，能少些生分、多些亲近——何不叫*索拉里特号*（*Solarite*）？」
 
 「*索拉里特号*——太阳系的一员——她永远是。她远航时自成一方世界——她将绕太阳取一条轨道——太阳系名副其实的一员。我喜欢！」阿科特转向众人。「怎么样？」全票通过。
 
@@ -1816,7 +1815,7 @@ The three walked quickly to the bow where Arcot stood, and following the line of
 
 「错——不是气体——实际上几乎什么都没有。给一艘太空船行命名礼，还有什么比一瓶硬真空更合适？
 
-「咱们没法请漂亮姑娘来掷瓶，这是铁定的。一间飞行的单身公寓，能让区区一个娘们儿来命名？休想！咱们就请工地工长来干这个。船又没法滑下船台什么的，等他砸瓶子的时候，咱们就进船动她一动。趁这会儿，先在船首用异色金属嵌一枚徽记：一轮烈日，九大行星环绕，地球标得醒目；下面一个词——*Solarite*。」
+「咱们没法请漂亮姑娘来掷瓶，这是铁定的。一间飞行的单身公寓，能让区区一个娘们儿来命名？休想！咱们就请工地工长来干这个。船又没法滑下船台什么的，等他砸瓶子的时候，咱们就进船动她一动。趁这会儿，先在船首用异色金属嵌一枚徽记：一轮烈日，九大行星环绕，地球标得醒目；下面一个词——*Solarite*（索拉里特号）。」
 
 ## III / 三
 
@@ -1842,13 +1841,12 @@ Morey explained: “There’s a device aboard whose job it is to get us out of t
 The doctor was through now, and he began to revive his patient. In a moment he stirred and raised his hand to feel the sore spot. In ten minutes he was conversing with his friends, apparently none the worse except for a very severe headache. The doctor gave him a mild opiate, and sent him to bed to sleep off the effects of the blow.
 
 ===Chinese===
+
 「这是怎么弄的？」医生一边冲洗伤口，一边麻利地包扎，问道。
 
 莫雷解释：「船上有个专职替我们躲流星的家伙，全自动的。阿科特和我正换班操舵，谁都没扣安全带，一颗流星进了警戒圈，火箭管便把船射了出去。我们俩都翻了个倒栽葱，阿科特耳朵着了地。我运气好些，双手卸了力，可那一跤结结实实——我们的速度下体重约为两倍，虽说不过七英尺高，跟从十四英尺摔下来也差不离。我们轮班开船，阿科特正要把我们带回来，那一下震荡差点把我们甩遍全船。得改一改。活儿它干得不赖——可总得给咱们个抓扶手的工夫。」
 
 医生处置完毕，开始唤他的病人。片刻，病人动了动，抬手去摸痛处。十分钟后，他已能和朋友们交谈，除了剧烈的头痛，似乎并无大碍。医生给他服了一剂温和的安眠药，打发他上床，把那一击睡过去。
-
----
 
 ===Original===
 With the ship fully equipped, tested and checked in every possible way, the time for leaving was set for the following Saturday, three days off. Great supplies of stores had to be carried aboard in the meantime. Care had to be exercised in this work, lest the cargo slip free under varying acceleration of the *Solarite*, and batter itself to bits, or even wreck some vital part of the ship. At noon on the day chosen, the first ship ever to leave the bounds of the Earth’s gravity was ready to start!
@@ -2298,13 +2296,14 @@ They walked briskly up to the massive gold and black entrance, and passed throug
 At last the party had crossed the great hall, and stopped beside a large doorway. The officer halted for a moment, and gestured toward two of his men, who remained, while the others walked quickly away. The diminished party stepped through the doorway into a small room whose walls were lined with copper, and an instant later, as the officer pushed a small button, there was a low hiss of escaping air, and a copper grating sprang quickly up across the opening of the elevator. He touched another button, and there was the familiar sinking feeling as the car rose, a low hum seeming to come from its base.
 
 ===Chinese===
+
 「要是别的行星来了客，这帮家伙可拦不住这么一群地球看客！」莫雷叹道。
 
 「他们怎么知道咱们是别的行星来的？」阿科特反驳，「咱们是凭空冒出来的——连咱们打哪个方向来他们都不知道。在他们想来，咱们说不定是金星上哪个古怪的族类。」
 
 他们快步走到金黑二色的宏大正门前，穿过那两扇仿佛纯铜铸就的大门——门上涂着某种透明罩漆，保得金属光亮，浓艳的色泽灿灿生辉。门此刻大敞着，其实它们素来如此。即便是金星巨人，走过这样的大门也显得矮小。门内是同样浩大的厅堂，一间巨室，想必占满了大楼底层的前半——厅中列着优雅的廊柱，把巨大的承重构件藏在里面。他们知道，这种石头之于金星人，必如大理石之于我们，只是它远比大理石俊。它是浓艳的绿，像夏日雨水丰沛时厚重的草色。颜色悦目，也叫人心安。地面用这种绿石拼成棋盘格，间着另一种浓蓝的石头。两种石头都坚硬，配色构成的图案十分醒目，与他们习见的迥然不同、却令人愉快——后来才知道，这在金星上寻常得很。
 
-一行人终于穿过大殿，在一道大门口停下。军官稍驻，朝两名部下一示意，两人留下，其余快步散去。变小的队伍跨过门洞，进了一间四壁衬铜的小室；片刻，军官一按小小的按钮——嘶的一声轻响，气泄了出去，一道铜栅在电梯口刷地落下。他又碰了下按钮，轿厢上升，那熟悉的下坠感来了，低低的嗡鸣仿佛发自轿底。
+一行人终于穿过大殿，在一道大门口停下。军官稍驻，朝两名部下一示意，两人留下，其余快步散去。变小的队伍跨过门洞，进了一间四壁衬铜的小室；片刻，军官一按小小的按钮——嘶的一声轻响，气泄了出去，一道铜栅在电梯口刷地升起。他又碰了下按钮，轿厢上升，那熟悉的下坠感来了，低低的嗡鸣仿佛发自轿底。
 
 ===Original===
 The elevator rose swiftly through a very considerable distance—up—up, endlessly.
@@ -2450,13 +2449,14 @@ Quickly Arcot followed the Venerian down the long corridors of the building. The
 At last they seated themselves in the office where Arcot had first met his escort; and there he listened to a new history—the history of another planet.
 
 ===Chinese===
+
 「我们尽快教会了你们我们的语言——你也许会头痛，但我们必须让你们尽早知道我们所知道的。两个世界的命运，很可能就悬在你们的行动上。这些人把心力聚在你身上，以众念之力飞快地教了你，给了你那些景象——那是我们确知正在筹备中的事。你必须尽快回到你那条了不起的船上；可你也必须知道，近几年我们的世界出了什么事，以及二十个世纪前出了什么事。
 
 「随我到办公室来，我们细谈。等你的朋友也学会了，你可以转告他。」
 
 阿科特快步跟着金星人穿过大楼的长廊。路上遇见的寥寥几人各忙各的，很少留意他们。
 
-末了，两人在阿科特初见那位军官的办公室里坐定；在那里，他听了一段全新的历史——另一颗行星的历史。
+末了，两人在阿科特初见这位领路人的办公室里坐定；在那里，他听了一段全新的历史——另一颗行星的历史。
 
 ===Original===
 “My name is Tonlos,” the old man said. “I am a leader of my people—though my title and position are unimportant. To explain would entail a prolonged discussion of our social structure, and there is no time for that. Later, perhaps—but now to our history.
@@ -2630,6 +2630,7 @@ There was one difficulty—one step in the synthesis required a considerable qua
 It was quite late when the Venerians left, to go again into the scalding hot rain, rain that seemed to them to be a cold drizzle. After they had gone, the Terrestrians turned in for the night, leaving a telephone connection with the armed guard outside.
 
 ===Chinese===
+
 可有一样他能给，他也给了。他要的几种液体这儿没有样品，可他们的化学足以承接必要的数据，阿科特便把韦德毒气的方子告诉了他们。它能在常温下穿透一切材料的本事，加上麻醉的性能，用作武器、叫敌军束手就擒，好处一望即知。
 
 既然它穿透万物，便没法贮存。于是做成两种液体，临场自发反应生成毒气，再把它喷到要用的地方。
@@ -2639,8 +2640,6 @@ It was quite late when the Venerians left, to go again into the scalding hot rai
 难处有一桩——合成的某一步需要相当数量的氯。金星上氯少，众人只得贡献出他们大部分的存盐；好在这样制出的氯可以反复用。
 
 金星人告辞时已经很晚，又走进那滚烫的热雨里——在他们，那雨不过是场冷冷的毛毛雨。他们走后，地球人上床歇息，只留一根电话线连着外头的武装卫队。
-
----
 
 ===Original===
 The dull light of the Venerian day was filtering in through the windows the next morning when the Terrestrians awoke. It was eight o’clock, New York time, but Sonor was working on a twenty-three hour day. It happened that Sonor and New York had been in opposition at midnight two nights ago, which meant that it was now ten o’clock Sonorian time. The result was that Arcot left the car to speak to the officer in charge of the guard about the ship.
@@ -2760,7 +2759,8 @@ Tensely the Terrestrians waited. Moments—and the gigantic plane wobbled! There
 That the ship should crash into the ground below was not at all Arcot’s plan, and he was greatly relieved when it flattened its dive and started to climb, its incalculable mass rapidly absorbing its kinetic energy. Down from its seven mile height it glided, controlling itself perfectly as Arcot released the last of the first four containers of the liquid gas makers, putting to sleep the last man on the ship below.
 
 ===Chinese===
-「咱们隐身了。」阿科特宣布。「留神！」开关咔哒合上，*索拉里特号*变得同头顶的空气一样透明。阿科特驾船飞快抢到那庞然大物的上方前方，随后施放毒气。动力舱里嘶的一声轻响——隔着真空，又断了麦克风，几乎察觉不出。排气口涌出一团紫色的毒气，一出隐身装置的作用圈，便隐约现形——也只有知道往哪儿看的人才瞧得见。巨机里的人看不见它，他们的机器正一头扎进那一小团毒气。
+
+「咱们隐身了。」阿科特宣布。「留神！」开关咔哒合上，*索拉里特号*变得同头顶的空气一样透明。阿科特驾船飞快抢到那庞然大物的上方前方，随后施放毒气。动力舱里嘶的一声轻响——尽管有真空层替他们隔绝了卡克索里亚巨机的轰鸣，又早已断了麦克风，这声响也几乎察觉不出。排气口涌出一团紫色的毒气，一出隐身装置的作用圈，便隐约现形——也只有知道往哪儿看的人才瞧得见。巨机里的人看不见它，他们的机器正一头扎进那一小团毒气。
 
 地球人屏息以待。片刻——巨机晃了！猛地一歪，一头栽下去，直奔七英里下的金星。
 
@@ -2796,6 +2796,7 @@ Slowly Arcot sent the *Solarite* away into the night—into the kindly darkness 
 “And such awful forces as these are to be released on our Earth!” For an interminable period they sat silent as the panorama of hills glided by at a slow two-hundred miles an hour. Abruptly Arcot exclaimed, “We *must* capture a ship. We’ll try again—we’ll either destroy or capture it—and either way we’re ahead!”
 
 ===Chinese===
+
 莫雷打破了敬畏的沉默。「老天——那玩意儿装着多大的功率！怪不得他们能把它托在天上！可是——这样的功率，他们怎么驾驭？何等骇人的力！」
 
 阿科特缓缓驾着*索拉里特号*遁入夜色——重又投进夜色仁慈的庇护。他终于开口时，嗓音出奇地克制。
@@ -2803,8 +2804,6 @@ Slowly Arcot sent the *Solarite* away into the night—into the kindly darkness 
 「真不知那些力是什么——比人类见过的任何东西都强！整整一座山熔成了白炽的岩浆，更别提铸成那条船的成吨成吨的金属了。
 
 「而这样骇人的力，就要砸到咱们地球头上了！」众人默默坐了许久，山峦的画卷以每小时两百英里的慢速在舷侧滑过。阿科特猛地开口：「咱们*必须*俘一条船。再试一回——不是毁掉它，就是拿下它——横竖都是赚！」
-
----
 
 ===Original===
 Aimlessly they continued their leisurely course across a vast plain. There were no great mountains on Venus, for this world had known no such violent upheaval as the making of a moon. The men were lost in thought, each intent on his own ideas. At length Wade stood up, and walked slowly back to the power room.
@@ -3068,13 +3067,14 @@ Again he fell silent, thinking—hoping for an idea that would once more give th
 Briefly he spoke to the young Venerian officer, and told him what he had learned about the ship. Perhaps they could fly it to Sonor; or it could be left there undestroyed if he would open a certain control just before he left. Arcot showed him which one—it would drain out the power of the great storage tank, throwing it harmlessly against the clouds above. The Kaxorians might destroy the machine if they wanted to—Arcot felt that they would not wish to. They would hope, with reason, they might recapture it! It would be impossible to move that tremendous machine without the power that its “tank” was intended to hold.
 
 ===Chinese===
+
 「哦，差点忘了说。」阿科特说得又慢又颓。「方才激战里，这事几乎没人留意。咱们除毒气外唯一的武器，也作废了。记得那船似乎有一瞬失了隐身吗？查验的时候我弄清了缘由。那些人是第一流的物理学家。咱们必须认清将要迎战的，是怎样骇人的力——无论身的还是心的。他们破解了咱们隐身的秘密，如今还能反制。这回他们用得晚了点，可他们已经找出了船的隐身装置造成的无线电干扰，正朝咱们发一道干扰的电波束。咱们隐身，靠的全是分子在外加无线电振荡下的振动。分子谐振，频率骇人，光便畅通无阻。可要是有人找出了电波的源头呢？他们只消发一道无线电束，碰咱们隐形的船一下。两道电波一齐加在身上便乱了拍，干扰立时叫咱们显形。原子氢喷焰也好，毒气也好，都再不能拿来攻它——两样都得凑近了才有用，可如今咱们连它十英里之内都近不了。他们的炸弹，隔着那么远照样够得着。」
 
 他又陷入沉默，思索着——盼着蹦出一个主意，好让他们重新有本钱同卡克索里亚人较量。三个同伴一样消沉，一样拿不出可行的主意，也都默着。蓦地，阿科特站了起来。
 
 「我去同这儿的战地司令谈谈。然后咱们就回索诺——兴许还是回家好。看这样子，这儿咱们帮不上什么忙了。」
 
-他简短地向那位年轻金星军官交代了此船的所得。他们也许能把它飞回索诺；或者，若军官肯在他离开前打开某个开关，船也可以原样留下、不予销毁。阿科特指给他看是哪一个——那会把大蓄力罐的功率泄空，无害地打在头顶的云上。卡克索里亚人想毁掉这机器也随他们——阿科特料他们舍不得。他们有理由指望把船夺回去！没有那『罐子』本该蓄住的功率，那台天大的机器便挪不动一步。
+他简短地向那位年轻金星军官交代了此船的所得。他们也许能把它飞回索诺；或者，若军官肯在他离开前打开某个开关，船也可以原样留下、不予销毁。阿科特指给他看是哪一个——那会把大蓄力罐的功率泄空，无害地打在头顶的云上。卡克索里亚人想毁掉这机器也随他们——阿科特料他们舍不得。他们有理由指望把船夺回去！没有那「罐子」本该蓄住的功率，那台天大的机器便挪不动一步。
 
 ## VII / 七
 
@@ -3196,11 +3196,12 @@ The four Terrestrians got into their cooling suits, and stepped outside the ship
 “There is, of course, no adequate reward for this service; we can in no way repay you, but in a measure we may show our appreciation. We have learned from the greatest psychologist of our nation, Tonlos, that in your world aluminum is plentiful, but gold and platinum are rare, and that *morlus* is unknown. I have had a small token made for you, and your friends. It is a little plaque, a disc of *morlus*, and on it there is a small map of the Solar System. On the reverse side there is a globe of Venus, with one of Earth beside it, as well as our men could copy the small globe you have given us. The northern hemisphere of each is depicted—America, your nation, and Lanor, ours, thus being shown. We want you, and each of your friends, to accept these. They are symbols of your wonderful flight across space!” The Venerians turned to each of the Terrestrians and presented each with a small metal disc.
 
 ===Chinese===
+
 四位地球人穿好降温服，步出飞船。拉诺的显贵撇下卫队，迈着方正的步子走向地球来的四人，在他们面前站定。
 
 「地球人，」他以深沉清朗的嗓音开口，「我们今晨聚集于此，向你们致意，感谢你们为我们建立的殊勋。你们跨越空寂太空的可怖深渊，跋涉四千万英里来访，却只见金星人正在备战，要攻打你们的世界。你们两度出手，救下了我们的城。
 
-「这样的功劳，当然无从酬答；我们无论如何还不清，但略表寸心尚可。我们从严洛斯——我国最伟大的心理学家——处得知：在你们的世界，铝多，金和铂少，而*莫鲁斯*无人知晓。我命人制了一件小小心意，给你们和你们的朋友。那是一方小小的徽牌，一枚*莫鲁斯*的圆盘，上面刻着太阳系的小图。背面是金星的地球仪，旁边伴着一只地球——是我们的匠人照你们赠的小球尽力摹下的。两只球各绘北半球——美洲，你们的家国；拉诺，我们的家国。望您和您的每位朋友笑纳。它们是你们跨越太空的壮举的见证！」金星人转向每一位地球人，奉上一枚小小的金属圆盘。
+「这样的功劳，当然无从酬答；我们无论如何还不清，但略表寸心尚可。我们从通洛斯——我国最伟大的心理学家——处得知：在你们的世界，铝多，金和铂少，而*莫鲁斯*无人知晓。我命人制了一件小小心意，给你们和你们的朋友。那是一方小小的徽牌，一枚*莫鲁斯*的圆盘，上面刻着太阳系的小图。背面是金星的地球仪，旁边伴着一只地球——是我们的匠人照你们赠的小球尽力摹下的。两只球各绘北半球——美洲，你们的家国；拉诺，我们的家国。望您和您的每位朋友笑纳。它们是你们跨越太空的壮举的见证！」金星人转向每一位地球人，奉上一枚小小的金属圆盘。
 
 ===Original===
 Arcot spoke for the Terrestrians.
@@ -3264,13 +3265,14 @@ A few minutes after ten the next morning Arcot came back, followed by half a doz
 “I think we’d better charge up the gas tanks and the batteries as soon as this is done. Then tonight we’ll attack the Kaxorian construction camp. I’ve just learned that no spy reports have been coming in, and I’m afraid they’ll spring a surprise.”
 
 ===Chinese===
+
 凌晨三点过，设备完工，控制器全部接好，最后一具投射定向器装上了位。只差投射器本体，莫雷、韦德和富勒去抓紧眯一会儿。阿科特却说要取一样东西，又服了一剂不眠药，跨进热气腾腾的雨里。
 
 次日上午十点过几分，阿科特回来了，身后跟着六个金星人，各用摇篮抬着一具大金属筒。它们被装上*索拉里特号*的起落架，装法讲究：熔断一根铁丝，整件便能脱落。
 
 「原来你孵的是这个，嗯？是什么？」韦德在他进船时问。
 
-「一件我想试试的东西——暂时还是个深藏的黑秘密。等见了这些炸弹开工，你们准会大吃一惊！它们用着陆灯的电流触发释放。灯暂时点不成灯了，可我宁要炸弹。
+「一件我想试试的东西——暂时还是个深藏的黑秘密。等见了这些炸弹开工，你们准会大吃一惊！它们用着陆灯的电流触发释放。灯暂时点不成了，可我宁要炸弹。
 
 「富勒，你的投射器零件机械师们完工了，一会儿就送过来。我请来帮忙的小队也到了，你来调度。」阿科特顿了顿，懊恼地皱眉。「见鬼——他们往外壳上打孔，两层壁间的真空就完了，热气全灌进来。这地方转眼就是烤炉。分子运动冷却器倒是有，怕是不顶大用。发电机又使不上——真空墙把它隔在主舱外头。
 
@@ -3564,11 +3566,12 @@ He turned to the other man in the high, cylindrical, dimly lit tower room overlo
 “Tordos Gar, at last we are ready to seek a new sun. Life for our race!”
 
 ===Chinese===
+
 塔吉·拉莫尔（Taj Lamor）稳稳俯瞰着脚下铺展开的那座古城黑压压的浩大轮廓。星光微弱，幢幢上指的金属巨楼在其中诡谲地耸峙，像某种早已绝灭的巨型甲壳动物的外壳。他缓缓转身，望向大广场——那里停着一列列修长而威武的飞船。他若有所思地凝望它们朦胧半现的身影。
 
 塔吉·拉莫尔不是人类。他虽是人形，地球却从未见过他这样的生灵。他七英尺高的身量，按地球的标准略显笨拙；那身奇怪的白皙无毛的皮肉，像未烤熟的面团，隐隐透着几分近于透明的意思。他的眼睛大得不成比例，白色角膜衬着黑色的瞳仁，对比之下愈显深邃。然而他的种族或许比地球人更配*智人*（*homo sapiens*）这个名号——因为他们胸怀无数亘纪积累下来的智慧。
 
-他转向塔室里另一间俯瞰黑暗都城的另一人——那塔室高踞、浑圆、灯昏。那人比塔吉·拉莫尔苍老得多，窄肩伛偻，岁月把他的面容染成了灰色。他一身黑色塑料的紧身短装，标明他是长老（Elder）中的一员。塔吉·拉莫尔的嗓音饱含感情：
+他转向这间高踞、浑圆、灯光昏暗、俯瞰黑暗都城的塔室里的另一人。那人比塔吉·拉莫尔苍老得多，窄肩伛偻，岁月把他的面容染成了灰色。他一身黑色塑料的紧身短装，标明他是长老（Elder）中的一员。塔吉·拉莫尔的嗓音饱含感情：
 
 「托尔多斯·加尔（Tordos Gar），我们终于可以动身去寻一颗新的太阳了。为我们种族续命！」
 
@@ -3628,7 +3631,8 @@ The quiet voice of Tordos Gar came through the semidarkness of the room, a pensi
 “And while that science grew swiftly greater, other changes took place, changes in our universe itself. Ten million years passed before the first of those changes became important. But slowly, steadily our atmosphere was drifting into space. Through ages this gradually became apparent. Our worlds were losing their air and their water. One planet, less favored than another, fought for its life, and space itself was ablaze with the struggles of wars for survival.
 
 ===Chinese===
-「他们从洞穴搬进木石的房子——工程学发了端。房子一多，又有了毁掉它们的小小化学机器；战争在成形。随后来了第一批粗陋的飞行器，用着笨重低效的发动机。化学发动机！粗陋到看得见燃料在里头流的发动机！推进剂的能量，一千亿分之一百份里只放出一份来驱动机器，而燃料要多到离地时被压得踉踉跄跄！于是战争烧遍了全球。飞行之后，又有别的机器、别的时代。别的科学家开始眺望界外的疆域，去开凿自然能量的深库——物质的能量。
+
+「他们从洞穴搬进木石的房子——工程学发了端。房子一多，又有了毁掉它们的小小化学机器；战争在成形。随后来了第一批粗陋的飞行器，用着笨重低效的发动机。化学发动机！粗陋到看得见燃料在里头流的发动机！推进剂的能量，一千亿份里只放出一份来驱动机器，而燃料要多到离地时被压得踉踉跄跄！于是战争烧遍了全球。飞行之后，又有别的机器、别的时代。别的科学家开始眺望界外的疆域，去开凿自然能量的深库——物质的能量。
 
 「再几个时代，事成了——几千年后，一台机器冲出太空，强渡虚空，抵达了另一颗行星！三颗活世界的种族合而为一——可仍旧没有和平。
 
@@ -3676,7 +3680,8 @@ The droning voice of Tordos Gar ceased. Taj Lamor, who had listened with a mixtu
 “Under stress of the Great Change one scarcely noticed, yet almost incredible, transformation had occurred. We had learned to live with each other. We had learned to think, and enjoy thinking. As a species we had passed from youth into maturity. Advancement did not stop; we went on steadily toward the goal of all knowledge. At first there was an underlying hope that we might some day, somehow, escape from these darkened, artificial worlds of ours, but with the passing centuries this grew very dim and at length was forgotten.
 
 ===Chinese===
-「可慢慢地，斗争里渗进了一个新因素，一团暗云，一场来得那样徐缓、唯有几千年间的仪器记录才显得出的变化。我们的太阳从亮红转成了深暗的绯红，倾出的热越来越多少。它在衰竭！
+
+「可慢慢地，斗争里渗进了一个新因素，一团暗云，一场来得那样徐缓、唯有几千年间的仪器记录才显得出的变化。我们的太阳从亮红转成了深暗的绯红，倾出的热越来越少。它在衰竭！
 
 「生命的火一黯淡，三个世界的人民便齐心迎战那共同的祸患——太空彻骨的寒冷带来的死亡。倒不必十万火急；一颗太阳死得慢。我们的祖先定下方略，一一办妥。十五颗世界裹进了水晶的壳。没有大气的，配上了大气。建起了浩大的供暖厂——烧物质的炉子，为暖一颗行星而设计的炉子！末了，达到了一种恒态——条件再不会变了，似乎如此。一切外来的光与热都出自遥远的群星，那亿万颗永不会熄灭的太阳。
 
@@ -3704,7 +3709,8 @@ Taj Lamor had been with that group, a young man then, scarcely more than forty, 
 How many, many hours had he studied those ancient works! How many times had he despaired of ever learning their truths, and gone out to the roof of the museum to stand in silent thought looking out across the awful void to the steady flame of the yellow star! Then quietly he had returned to his self-set task.
 
 ===Chinese===
-他们是返祖者，生来怀着好奇这份天赐之礼；求知欲一点着，他们便钻进博物馆，仔细研读远望镜（telectoscope）——那台电力放大的视觉巨机——的古用法说明，凑上去观望。他们看见一颗大太阳，烈焰熊熊，仿佛灌满了仪器的整个视场。一颗叫人眼热的太阳！进一步的观察显示，绕着这颗太阳转着一系列行星：五颗，确凿无疑；两颗，多半是；另有两颗，也未可知。
+
+他们是返祖者，生来怀着好奇这份天赐之礼；求知欲一点着，他们便钻进博物馆，仔细研读远望镜（telectroscope）——那台电力放大的视觉巨机——的古用法说明，凑上去观望。他们看见一颗大太阳，烈焰熊熊，仿佛灌满了仪器的整个视场。一颗叫人眼热的太阳！进一步的观察显示，绕着这颗太阳转着一系列行星：五颗，确凿无疑；两颗，多半是；另有两颗，也未可知。
 
 塔吉·拉莫尔就在那伙人中间——那时还年轻，四十出头些——可他们认定他是领袖，跟着他一头扎进了古代天文典籍的考究。
 
@@ -3734,11 +3740,12 @@ But, while some men had devoted their time to arousing the people to help, other
 Their search had been divided into sections, search for weapons with which to defend themselves in case they were attacked, and search for the basic principles underlying the operation of their space ships. They had machines which they could imitate, but they did not understand them. Success had been theirs on these quests. The third section had been less successful. They had also been searching for secrets of the apparatus their forefathers had used to swing the planets in their orbits, to move worlds about at will. They had wanted to be able to take not only their space ships, but their planets as well, when they went to settle on these other worlds and in this other solar system.
 
 ===Chinese===
-他们约莫七十年后将与那颗恒星交会。这不过是一个人寿命的三分之一。以想得到的光速，这趟旅程走得成——可就在这短短一程里，他们必须把迁移备齐！
+
+他们约莫七十年后将与那颗恒星交会。这不过是一个人寿命的三分之一。以想得到的速度，这趟旅程走得成——可就在这短短一程里，他们必须把迁移备齐！
 
 求速动的那阵疾呼，撞上了天大的阻力。他们心满意足；何必挪窝？
 
-但有人致力于唤醒民众相帮，也有人干起了很久很久没人间津的活。实验室重开了，工场重新嗡嗡作响。他们又造起了新东西——不再是照抄旧图纸。
+但有人致力于唤醒民众相帮，也有人干起了很久很久没人问津的活。实验室重开了，工场重新嗡嗡作响。他们又造起了新东西——不再是照抄旧图纸。
 
 他们的探索分作几摊：找武器，以防遭袭时自卫；找他们飞船运转背后的基本原理。有现成的机器可供仿制，他们却不解其中之理。这几摊都成了。第三摊不那么顺。他们还在寻一桩秘密——先人用来拨动行星轨道、随意挪移世界的装置的秘密。他们巴望着远赴那个太阳系、落脚那些世界时，带上的不只是飞船，还有行星。
 
@@ -3984,9 +3991,10 @@ The ship nearest them had crashed nose first, the point being crushed and shatte
 At last they had penetrated to the long tube that led through the length of the ship, the communication tube. This admitted the small ship easily, and they moved swiftly along till they came to what they believed to be about the center of the invader. Here Arcot proposed that they step out and see what there was to be seen.
 
 ===Chinese===
+
 离他们最近的一艘是头朝下栽的，船头压得粉碎。阿科特小心地把飞船朝船头的大洞里挪，缓缓驶进这庞然大物，一盏强力的探照灯照亮内部。巨梁被撞击之力拧断，七扭八歪地戳在四周。很快便看得出，活着的敌人不足为惧，他们加快了速度。震断这些巨梁的那一击之后，断没有生灵还能活命！几次金属横梁挡路，都用分子定向射线扳开了。
 
-「老天，」他们停下来清一根横在路上的大梁时，阿科特说，「这些梁造得跟打算用一万年似的！撞上一根我可爱不了！瞧那根——要是强度赶得上钢，想想弯折它得多大的力！」
+「老天，」他们停下来清一根横在路上的大梁时，阿科特说，「这些梁造得跟打算用一万年似的！撞上一根我可受不了！瞧那根——要是强度赶得上钢，想想弯折它得多大的力！」
 
 末了，他们进到了那根贯穿全船的长管——交通管。小船进出自如，他们一路疾行，到了自以为是入侵者船腹中心的地方。阿科特提议下船，看看有什么可看的。
 
@@ -4362,11 +4370,12 @@ Arcot nodded. “I had the same idea. You notice that two of the main power unit
 As they talked they followed the huge conductors back to their point of convergence. Suddenly they rounded one of the huge main power units, and saw before them, at the center of square formed by these machines, a low platform of transparent light-metal. At the exact center of this platform, which was twenty feet in diameter, there was a table, about seven feet across and raised about five feet above the level of the platform on stout light-metal legs. On the table were two huge cubes of solid silver, and into these cubes ran all the conductors they had seen.
 
 ===Chinese===
+
 「看来，」莫雷评道，「电他们是管够的。可注意到没有——那四台主机的引线各奔一方？左边那台像是通到前面那块大配电板——或者该说船首。我看值得查一查。」
 
 阿科特点头。「我正有此意。注意到那两台主机还在转、那两台停了吗？停的那两台，多半管船的运动。可有一点我看更要紧。咱们见到的机器，凡惹眼的，全是次级电源。初级电源一个也看不见。瞧那两条主电缆通向右边、通向船首。跟过去看看。」
 
-他们边说边顺着粗大的导线走到汇流处。蓦地绕过一台巨主机，眼前——四台机器围出的方形正中——是一座透明轻金属的低台。台径二十英尺，正中一张桌，约七英尺宽，五条粗壮的轻金属腿把它架起约五英尺。桌上是两大块实心银的立方体，他们见过的所有导线，全进了这两个方块。
+他们边说边顺着粗大的导线走到汇流处。蓦地绕过一台巨主机，眼前——四台机器围出的方形正中——是一座透明光金属的低台。台径二十英尺，正中一张桌，约七英尺宽，粗壮的光金属腿把它架起约五英尺。桌上是两大块实心银的立方体，他们见过的所有导线，全进了这两个方块。
 
 ===Original===
 In the space of about six inches left between the blocks of metal, there was a small box constructed of some strange new material. It was the most perfect reflecting surface that any of the men had ever imagined. Indeed, it was so perfect a reflector that they were unable to see it, but could detect its presence only by the mirror images, and the fact that it blotted out objects behind it.
@@ -4380,9 +4389,10 @@ There was a low railing about the central platform, apparently intended to keep 
 At once the three ran rapidly toward the narrow corridor that had given them entrance. The flaming gas was still shooting through the hole in the wall of the ship, and the rush of air through the corridor made it difficult to hear any sounds there, and exceedingly difficult to walk.
 
 ===Chinese===
+
 两块金属之间留有约六英寸的空当，其中嵌着一只小盒，用某种崭新的材料制成。那是几人想象得出最完美的反射面。实在太完美了——完美得看不见它本身，只能凭镜像、凭它挡住了后面的东西，才知它在。
 
-这时他们注意到，两大块金属上各有一个小孔，两根同样反光材料的细线通进孔里。线径直上屋顶，吊在三英尺长的轻金属挂架上，继续伸向船首。
+这时他们注意到，两大块金属上各有一个小孔，两根同样反光材料的细线通进孔里。线径直上屋顶，吊在三英尺长的光金属挂架上，继续伸向船首。
 
 这会是全船的动力之源？似乎不可能。可这儿不可能的事本来就多——那奇怪的镜面物质就是一件。
 
@@ -4744,13 +4754,14 @@ Wade interposed a question. “How do you suppose they condense that light energ
 “Do you remember the platform of light-metal, clear as crystal? It must have been an insulating platform. What we started as our assumptions in the case of the light-metal, we can now carry further. We said that electricity-metals carried electricity, so light-metals would carry or conduct light. Now we know that there is no substance which is transparent to light, that will carry electricity by metallic conduction. I mean, of course, that there is no substance transparent to light, and at the same time capable of carrying electricity by electronic transmission. True, we have things like NaCl solutions in ordinary H2O which will carry electricity, but here it’s ionic conduction. Even glass will carry electricity very well when hot; when red hot, glass will carry enough electricity to melt it very quickly. But again, glass is not a solid, but a viscous liquid, and it is again carried by ionic conduction. Iron, copper, sodium, silver, lead—all metals carry the current by means of electron drift through the solid material. In such cases we can see that no transparent substance conducts electricity.
 
 ===Chinese===
+
 「那你说，他们是怎么把能量放出来的？」韦德问。「你觉得那几大块看着像银子的东西，跟能量的释放有关系吗？」
 
 「有，我觉得有。那几块东西，多半就是设计来把释放出来的动力引走的。至于释放本身怎么完成，我不知道。他们不能用物质造的器械去引发物质能的释放；器械的材料自己也会『着火』。他们必须让正在解体的物质同一切其他物质隔绝。要做到这个，除非用力场来引走能量，否则绝无可能。我不认为他们用的是那个法子。要我说，若有什么东西办得到，一股骇人的电流就办得到。
 
 「那咱们又怎么把电流送进去？导线也得过同样的电流。那电流对当事物质干什么，对器械就干什么——只有一种情形例外。倘若器械是用*另一种物质*造的，就不受影响。解法明摆着：用光物质。毁得掉光物质的，毁不掉电物质；毁得掉电物质的，动不了光物质。
 
-「还记得那座水晶般透明的轻金属台子吗？那必定是一座绝缘台。当初咱们对轻金属所作的假设，如今可以推得更远。咱们说过，电物质金属导电，光物质金属就该导光。而现在我们知道：任何透光的物质，都不能靠金属导电传电。我当然指的是，没有一种物质既透光、又能靠电子传输导电。确实，氯化钠（NaCl）溶在普通水（H2O）里也能导电，但那是离子导电。就连玻璃，烧热了也导电极好；烧到红热，玻璃导的电量足叫它自己很快熔化。可玻璃又不是固体，是黏稠的液体，靠的还是离子导电。铁、铜、钠、银、铅——一切金属导电，靠的都是电子在固体材料里的漂移。由此可见，凡透明的物质皆不导电。
+「还记得那座水晶般透明的光金属台子吗？那必定是一座绝缘台。当初咱们对光金属所作的假设，如今可以推得更远。咱们说过，电物质金属导电，光物质金属就该导光。而现在我们知道：任何透光的物质，都不能靠金属导电传电。我当然指的是，没有一种物质既透光、又能靠电子传输导电。确实，氯化钠（NaCl）溶在普通水（H2O）里也能导电，但那是离子导电。就连玻璃，烧热了也导电极好；烧到红热，玻璃导的电量足叫它自己很快熔化。可玻璃又不是固体，是黏稠的液体，靠的还是离子导电。铁、铜、钠、银、铅——一切金属导电，靠的都是电子在固体材料里的漂移。由此可见，凡透明的物质皆不导电。
 
 ===Original===
 “Similarly, the reverse is true. No substance capable of carrying electricity by metallic conduction is transparent. All are opaque, if in any thickness. Of course, gold is transparent when in leaf form—but when it’s that thin it won’t conduct very much! The peculiar condition we reach in the case of the invisible ship is different. There the effects are brought about by the high frequency impressed. But you get my point.
@@ -4830,13 +4841,14 @@ Unbelievingly Wade saw the little diamond-edge saw bite its way slowly but stead
 Shutting off the magnet, Arcot picked up a pair of pliers and gripped the little fragment.
 
 ===Chinese===
+
 阿科特报以理解的微笑；他太理解这种心情了，这材料的确顽固。「抱歉没先给你们提个醒，我急着接通月球的电话，忘了告诉你们我打算怎么摆弄它。这样，韦德，再去取一把金刚石齿圆锯，我去拿件东西帮忙。锯子装到风动马达上。用那把冕做的。」
 
 韦德扬着眉毛目送阿科特一溜烟跑远，挠挠头，转身照办了。
 
 约莫五分钟后阿科特回来，开着一台小搬运机，拖着一块大磁铁——少说有半吨重。他麻利地把它接上实验室的重载电力线。随后把搬运机开到位，借起重架把那块弯弯扭扭的板吊到磁铁两极之间。搬开碍事的搬运机，他轻快地回到等候的同伴跟前。
 
-「这就看咱们的吧！」阿科特自信一笑，合上大磁铁的电流。顷刻间，一道骇人的磁通穿过轻金属。他拿起那把小小的压缩空气锯，凑上水晶板。空气平滑的嘶声随着负载加深为刺耳的啸鸣，锯片咬上了那块耐火材料。
+「这就看咱们的吧！」阿科特自信一笑，合上大磁铁的电流。顷刻间，一道骇人的磁通穿过光金属。他拿起那把小小的压缩空气锯，凑上水晶板。空气平滑的嘶声随着负载加深为刺耳的啸鸣，锯片咬上了那块顽固的板子。
 
 韦德不敢相信地望着小小的金刚石锯缘缓慢而坚定地啃进板里。不多时，光物质的一角被切了下来，沉重地一声闷响落在磁极上——被磁力和重力一齐拽下去的。
 
@@ -4858,7 +4870,8 @@ By using the magnet and several large diamond faceplates they were able to work 
 “But now, Wade, I wish you’d see if you can determine the density of the stuff. You’re more used to those determinations and that type of manipulation than we are. When you get through, we may be able to show you some interesting results ourselves!”
 
 ===Chinese===
-「嚯——『轻』金属可真不轻！这么一小片我赌它有十磅重！用之前得大大减量。不过那该不难。」
+
+「嚯——光金属可绝非轻金属！这么一小片我赌它有十磅重！用之前得大大减量。不过那该不难。」
 
 借磁铁和几块大金刚石面板之助，他们把那块韧料加工成一片薄板；再用重型压床切下几粒极小的碎屑，拿这些测了比重。
 
@@ -4886,7 +4899,8 @@ Wade shook his head doubtfully. “We all know it’s amazing stuff—and of cou
 “Whewww—103.5! Lord! That’s almost five times as heavy as the heaviest metal hitherto known. There’s about half a cubic foot of the material; that would mean about 4,000 pounds for the whole mass, or two tons. No wonder we couldn’t lift the plate!”
 
 ===Chinese===
-韦德捏起一小粒轻金属屑，奔自己的实验室去了。他支起若利天平，对着那碎片干起来。结果惊人，他查了又查，回回是同一个数。末了他回到主实验室——阿科特和莫雷正忙着装配一台庞大而复杂的静电装置。
+
+韦德捏起一小粒光金属屑，奔自己的实验室去了。他支起若利天平，对着那碎片干起来。结果惊人，他查了又查，回回是同一个数。末了他回到主实验室——阿科特和莫雷正忙着装配一台庞大而复杂的静电装置。
 
 「测出什么了？」阿科特一见韦德进门便喊。「报告先搁一秒，搭把手行不？我这儿有台实验室规格的装置，卡克索里亚人储光用的那类。他们从开始摆弄这些机器起就知道：只要做某些改动，机器放能就会凶猛得超出常规。也就是说，那光凝缩器——把光子挤得紧紧存放的装置——反过来也能催它们散伙。必要的改动我都做了，现在正设法让这装置对付固态光物质。它是为气态材料研制的，改换用途相当刁钻。不过我看快成了。
 
@@ -4916,13 +4930,14 @@ Arcot nodded, and unconsciously tensing, he closed the switch. This put the powe
 Slowly he closed the rheostat and put the power into the coil. The little sliver of metal on the slide seemed to throb a bit, and its outline grew hazy; but at last, with full power on, the release was so slow as to be imperceptible.
 
 ===Chinese===
+
 他们停下卡克索里亚装置的活计，讨论了一阵密度测定的惊人结果，随即又埋头干起来，飞快装配器件——个个都是训练有素的实验家。只差最后几处细节时，阿科特退后一步，端详他们的成果。
 
 「我想光靠这个『催』劲就够引发解体了，」他说，「但保险起见，罩子装上之前，不如把那块大磁铁先挪到位，需要时助解体一臂之力。」
 
 装置终于装配停当，那一小粒待加工的光物质放到一台大功率阿奇森投影显微镜（Atchinson projector microscope）的载物台上，视场正落在磁铁和线圈两场正中。随后，阿科特、莫雷和韦德一步一步仔细过堂，查了又查。
 
-「好，就绪。」阿科特终于说，一面摆好投影屏，调暗室内灯光。开关一触，屏上亮起那一小片轻金属的巨幅放大像。
+「好，就绪。」阿科特终于说，一面摆好投影屏，调暗室内灯光。开关一触，屏上亮起那一小片光金属的巨幅放大像。
 
 阿科特的手按在开关上，对另两位说：「我不能说*毫无*危险，毕竟咱们头一回干这个；万一全部能量一齐放出来，楼顶就得飞了。但我有相当的把握，它会安然运转。有异议吗？」
 
@@ -5060,13 +5075,14 @@ Arcot had gone to the conference held on Venus with the other men who had invest
 “All this happened some 2,000 million years ago.
 
 ===Chinese===
+
 「可这时它们原本的速度又占了上风。彼此螺旋着绕了多久，谁也说不清——一年——一百万年似乎更靠谱——不过在恒星的一生里，仍不过一瞬——它们开始分开，那根火柱被拉长，越拉越细，两颗恒星终于分手。可这时，那些气体再也不会落回太阳里去了。它像一支巨大的火雪茄伸进太空，就此定格——因为绕太阳转的速度已被调到恰够成一条轨道。不过这团巨量的气体太冷，已不能继续从物质里开发能量——它原只是太阳的表面，本来就是凉的。再冷下去，里头凝出一个个明确的凝聚核，行星的胚芽就在那里。横贯两日之间那条大丝呈雪茄形，中间的物质更富集，长出的行星就更大。所以木星土星远大于其余诸星。两端渐细，所以地球比金星大，金星比水星大，天王星海王星都比土星小，冥王星又比它们都小。
 
 「火星和小行星带不好解释。不过想想这一点就好懂了：这样生成的行星，初生时轨道必定很偏；这两颗在还是气态、或半气态时凑太阳太近，火星丢了大部分物质，另一颗干脆散了架，如今只剩小行星带。
 
 「可如今，那颗烈焰过客已经退场，继续在太空里游荡。恒星留下了它的痕迹：它身后凭空多出了几颗行星。但别忘了，它自己如今想必也带着行星。
 
-「这一切，发生在大约 2,000 million 年前。
+「这一切，发生在大约二十亿年前。
 
 ===Original===
 “But in order that it might happen, it requires that two stars pass within the relatively short distance of a few billion miles of each other. Space is not overcrowded with matter, you know. The density of the stars has been compared with twenty tennis balls roaming about 8,000-mile sphere that the Earth fills up—twenty tennis balls in some 270 billion cubic miles of space. Now imagine two of those tennis balls—with plenty of room to wander in—passing within a few yards of each other. The chances are about as good as the chances of two stars passing close enough to make planets.
@@ -5084,7 +5100,8 @@ Arcot had gone to the conference held on Venus with the other men who had invest
 “Ho—I wish they’d let me go on active duty with the space fleet! A scientific reputation can be an awful handicap at times,” he grinned. He had been rejected very emphatically when he had tried to enlist. The Interplanetary governments had stated flatly that he was too important as a scientist to be risked as a pilot of a space ship.
 
 ===Chinese===
-「可要让这一切发生，先得有两颗恒星在区区几十亿英里的『短距』内擦肩。要知道，太空里的物质并不拥挤。恒星的密度，有人打过个比方：好比二十只网球在地球那么大的 8,000 英里球体里游荡——二十只网球，泡在大约 270 billion 立方英里的空间里。现在想象其中两只网球——地方宽绰得很——在几码之内擦肩而过。这概率，同两颗恒星近到能造出行星的概率，差不多。
+
+「可要让这一切发生，先得有两颗恒星在区区几十亿英里的『短距』内擦肩。要知道，太空里的物质并不拥挤。恒星的密度，有人打过个比方：好比二十只网球在地球那么大的 8,000 英里球体里游荡——二十只网球，泡在大约两千七百亿立方英里的空间里。现在想象其中两只网球——地方宽绰得很——在几码之内擦肩而过。这概率，同两颗恒星近到能造出行星的概率，差不多。
 
 「现在再想另一种可能。
 
@@ -5106,7 +5123,8 @@ Already there was a fleet of speedsters and mother ships out there in space, and
 It was soon decided that there must be another service beside that of the ordinary ships. One plant was devoted to making huge interstellar liners. These giants, made on Venus, were nearly a quarter of a mile long, and though diminutive in comparison with the giant Nigran ships, they were still decidedly large. Twelve of these could be completed within the next month, it was found; and one was immediately set aside as an officers’ headquarters ship. It was recognized that the officers must be within a few hundred thousand miles of the actual engagements, for decisions would have to be made without too much loss of time in the transmission of reports.
 
 ===Chinese===
-两个世界的大厂全线轰鸣。除了最要紧的民生物资，民间生产一律为这场紧急状态让路。太空飞船全速下线，燃料取自入侵者巡洋舰的残骸。每艘船只需少量轻金属——能量含量实在惊人——而那些船，个个都是庞然巨物。
+
+两个世界的大厂全线轰鸣。除了最要紧的民生物资，民间生产一律为这场紧急状态让路。太空飞船全速下线，燃料取自入侵者巡洋舰的残骸。每艘船只需少量光金属——能量含量实在惊人——而那些船，个个都是庞然巨物。
 
 太空里已经泊着一支快艇与母舰的舰队，且每过一个钟头，就有新的船离开母星，源源汇入那支将在深空迎击来犯者的战斗力——在那样的深处，零星敌舰休想漏网去毁地球或金星的城市。装配线下船之快，以致驾驶员的训练成了头号难题。最后的解法是：在本星先上一门极简课程，只教操纵的实操，余下的课，等中队向外的航程上一路赛着补完。
 
@@ -5242,9 +5260,10 @@ It was merely a little scout, a ten-man cruiser, that sent in the message of att
 The Nigrans had no warning, for a ten-man cruiser was invisible to them, though the vast bulk of their own ships stood out plainly, lighted by a blazing sun. No need here to make the sun stand still while the battle was finished! There was no change out here in all time! The first intimation of attack that the Nigrans had was the sudden splitting and destruction of the leading ship. Then, before they could realize what was happening, thirty-five other destructive molecular motion beams were tearing through space to meet them! The little ten-man cruiser and its flight of speedsters was in action! Twenty-one great ships crumpled and burst noiselessly in the void, their gases belching out into space in a great shining halo of light as the sun’s light struck it.
 
 ===Chinese===
+
 远在冥王星轨道之外，太阳系的第一艘侦察舰便发现了逼近的入侵舰队。攥住地球、金星和它们的护卫舰队长久的紧张，霎时绷断；舰队像一台骤然开动的巨型机器，又像一块本已稳住、却被最后一把推下山坡、带着毁灭之威旋转而下的巨石，轰然进入战斗。
 
-发出进攻警讯的不过是一艘小小的侦察舰、一艘十人巡洋舰；得指挥部许可后，它随即投入战斗。有几位战术家原想抢在全舰队进入射程前，来一场全力突袭；也有人觉得绝无可能成功。他们议定，最要紧的是摸清入侵者有无新武器。
+发出进攻警讯的不过是一艘小小的侦察舰、一艘十人巡洋舰；得指挥部许可后，它随即投入战斗。有几位战术家原想设法让全舰队都进入作战射程，来一场全力突袭；也有人觉得绝无可能成功。他们议定，最要紧的是摸清入侵者有无新武器。
 
 尼格拉人毫无预警——十人巡洋舰对他们是隐形的，而他们自己那些巨船的庞然轮廓却赫赫在目，被一轮烈日照得通亮。这里用不着让太阳停住等仗打完！这里亘古无变迁！尼格拉人得到的第一声进攻通报，是领头那艘船的骤然迸裂与毁灭。随即，不待他们明白过来，又有三十五道毁灭性的分子运动射线撕开太空迎面而来！小小的十人巡洋舰和它的快艇中队动手了！二十一艘巨船在虚空中无声地皱缩、爆裂，气体喷薄而出，被阳光一照，化作一圈巨大的光环。
 
@@ -5348,6 +5367,7 @@ Then at last the astronomers of Earth and Venus sent through the billions of mil
 A strange thing had happened during the passing of the stars. Pluto no longer circled Sol; it had been captured by Nigra! The great fleet returned to a changed Solar system. Sol was still at its center, but there were now ten planets, including two new ones that the sun had captured from Nigra in return for Pluto; and all the planets had shifted a bit in their orbits.
 
 ===Chinese===
+
 巨舰巡洋舰迅速排成一座致密的巨大攻击锥，号令一发，小飞行器在守军那张圆盘形巨盾上撕开一个口子。尼格拉舰队把全部射线在舰首扇面展开、100% 重叠，以近每秒四百英里之势，一头扎穿那张船盘。他们冲出来了——直扑再无防护的行星！
 
 太阳系的船在身后合拢缺口，十八艘巨舰在强力射线的追击下炸成残骸；可大体上，守军残部被小飞行器缠得分身乏术，无力攻袭大船。此刻，那些庞大的毁灭机器正朝着尚在约二十亿英里外的行星狂奔；他们知道，远在身后，自家的小飞行器正缠住太阳系军。他们留下了后卫——但后卫拖住了敌人，他们正好放开手脚长驱直入！
@@ -5356,7 +5376,7 @@ A strange thing had happened during the passing of the stars. Pluto no longer ci
 
 奇谋完美奏效！十人舰和单人艇几乎全都留在了原先那张盘上，而全部三十人轻巡洋舰，外加各几百艘十人舰、单人艇，早已悄悄后撤两万英里，布成一个大环。尼格拉舰队一头扎进了伏击圈。
 
-摆在他们面前的只剩一条路。他们败了。必须回到遥远的黑星去，把那些世界留给太阳系人。战斗力量而言，他们的大军已近全灭，成建制的只剩小飞行器；而残存的巨舰再也装不下它们。他们迅速回撤，再度穿过船盘，又折了三十几艘，随即掉头，从敌军的舰队旁疾遁而去。
+摆在他们面前的只剩一条路。他们败了。必须回到遥远的黑星去，把那些世界留给太阳系人。战斗力量而言，他们的大军已近全灭，成建制的只剩小飞行器；而残存的巨舰再也装不下它们。他们迅速回撤，再度穿过船盘，又折了三十艘，随即掉头，从敌军的舰队旁疾遁而去。
 
 太阳系方面却不肯罢休。他们的船列成一根巨大的空心圆柱，尼格拉的球阵且战且退、射线朝后扫射，圆柱便向前推，直到把它整个围住，双方一道朝那颗遥远的无光恒星赛跑而去。圆柱朝太阳一端迅速合拢，堵口的是一群始终不曾露面参战的巨舰。尼格拉人停用了射线；太阳系舰队便持械戒备地跟着，人不犯我，我不犯人。
 
@@ -5398,11 +5418,12 @@ As the great sea of yellow fire that was that strange sun had faded behind their
 Tordos Gar had been right! They had lost—but in the losing, they had won!
 
 ===Chinese===
+
 塔吉·拉莫尔望向虚空深处，那里有一点正在黯淡的黄光。它在遥远的远处亮着，每一秒都又远遁许多英里。从那颗遥远的太阳折返、败局已定的时候，他曾以为，他们为生存和新太阳的拼搏已输了个精光。可时间带来了新的希望。
 
 那场拼搏里他们折损了许多人，日见枯竭的资源也绷到了极限，可如今有了希望——他们种族体内诞生了新的精神。他们战斗过，败了，却赢回了一种沉睡了数百万年的冒险精神。
 
-脚下，那团巨大的昏影便是他们的城；他知道，城里许多实验室正干得热火朝天。知识及其应用正被重新发现、再度发现。老物件找出了新用场，日常生活日新月异。这又是一个醒来的种族，被一场变革返老还童！
+脚下，那团巨大的昏影便是他们的城；他知道，城里许多实验室正干得热火朝天。知识及其应用正被发现、被重新发现。老物件找出了新用场，日常生活日新月异。这又是一个醒来的种族，被一场变革返老还童！
 
 当那轮黄火的巨海——那颗奇异的太阳——在他们溃逃的船尾褪尽，把死寂的行星留在死寂的太阳身边打转时，他曾以为最后的机缘已一去不返。但希望重新醒了，随着新思想、新做法一同降生。
 

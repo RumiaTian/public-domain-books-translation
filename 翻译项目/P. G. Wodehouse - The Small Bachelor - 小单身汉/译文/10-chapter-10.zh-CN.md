@@ -684,8 +684,6 @@ Mr. Beamish spoke a little dazedly. He blinked. Already the ferment had begun t
 
 “那么，我们就此动身。梅必须立刻回纽约去，我陪她一道。你婚礼上的男傧相，另请高明吧。你这婚礼居然还办得起来，已经要算是天大的造化了。再见，乔治。走吧，亲爱的。”
 
----
-
 ===Original===
 
 The two-seater was moving down the drive, when Hamilton Beamish clapped a hand to his forehead.

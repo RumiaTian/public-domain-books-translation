@@ -243,7 +243,8 @@ With a piece of chalk he drew on the kitchen floor a rough sketch of the environ
 The plan, like all great tactics, was simple, and no sooner was it expounded than it was put into action. The Die-Hards faded out of the kitchen like fog-wreaths, and Dickson and Mrs. Morran were left looking at each other. They did not look long. The bare feet of Wee Jaikie had not crossed the threshold fifty seconds, before they were followed by Mrs. Morran’s out-of-doors boots and Dickson’s tackets. Arm in arm the two hobbled down the back path behind the village which led to the South Lodge. The gate was unlocked, for the warder was busy elsewhere, and they hastened up the avenue. Far off Dickson thought he saw shapes fleeting across the park, which he took to be the shock-troops of his own side, and he seemed to hear snatches of song. Jaikie was giving tongue, and this was what he sang:
 
 ===Chinese===
-这计划同一切高明的战术一样，简单明了，刚一摆完便即付诸行动。死硬帮一个个像雾绺似的从厨房里散没了，撇下迪克森和莫兰太太面面相觑。他们对望得不久。小杰基那双光脚板跨出门槛还不到五十秒，莫兰太太出门穿的大靴子和迪克森的钉靴便跟了上去。两人挽着胳膊，磕磕绊绊下了村后那条通往西门房的小径。大门没上锁，看门人正忙着别处的事，他们便急急走上林荫车道。远远地，迪克森仿佛看见几条人影掠过园圃，猜是自家这边的突击队，又仿佛听见断断续续的歌声。杰基正放开嗓子，唱的是这个：
+
+这计划同一切高明的战术一样，简单明了，刚一摆完便即付诸行动。死硬帮一个个像雾绺似的从厨房里散没了，撇下迪克森和莫兰太太面面相觑。他们对望得不久。小杰基那双光脚板跨出门槛还不到五十秒，莫兰太太出门穿的大靴子和迪克森的钉靴便跟了上去。两人挽着胳膊，磕磕绊绊下了村后那条通往南门房的小径。大门没上锁，看门人正忙着别处的事，他们便急急走上林荫车道。远远地，迪克森仿佛看见几条人影掠过园圃，猜是自家这边的突击队，又仿佛听见断断续续的歌声。杰基正放开嗓子，唱的是这个：
 
 ===Original===
 “Proley Tarians, arise!
@@ -339,7 +340,8 @@ Dull prose is no medium to tell of that wild adventure. The sober sequence of th
 I would sing, too, of Wee Jaikie, who was having the red-letter hour of his life. His fragile form moved like a lizard in places where no mortal could be expected, and he varied his duties with impish assaults upon the persons of such as came in his way. His whistle blew in a man’s ear one second and the next yards away. Sometimes he was moved to song, and unearthly fragments of “Class-conscious we are” or “Proley Tarians, arise!” mingled with the din, like the cry of seagulls in a storm. He saw a bright light flare up within the house which warned him not to enter, but he got as far as the garden-room, in whose dark corners he made havoc. Indeed he was almost too successful, for he created panic where he went, and one or two fired blindly at the quarter where he had last been heard. These shots were followed by frenzied prohibitions from Spidel and were not repeated. Presently he felt that aimless surge of men that is the prelude to flight, and heard Dobson’s great voice roaring in the hall. Convinced that the crisis had come, he made his way outside, prepared to harass the rear of any retirement. Tears now flowed down his face, and he could not have spoken for sobs, but he had never been so happy.
 
 ===Chinese===
-我还要歌咏小杰基，他正过着一辈子最红运的一个钟头。他那单薄的小身板像蜥蜴一样，出没在寻常人压根到不了的地方，还忙里偷闲，对撞到眼面前的家伙来几下促狭的黑手。他的哨子这一秒还在谁的耳边响，下一秒已在几码开外。有时他兴之所至还要唱，那《俺们有阶级觉悟》（Class-conscious we are）或《普罗列·塔利安，起来！》（“Proley Tarians, arise!”，Proletarians 的讹唱）的怪腔怪调，混进一片喧腾，像暴风雨里海鸥的啼叫。他望见宅子里腾起一片亮光，警告他不得入内，但他还是摸到了花园厅，在那些黑角落里大闹天宫。说实在的，他几乎是得手得过了头，他人到哪儿，哪儿就炸窝，有一两个便朝着他末次出声的方位乱放松。这些枪声招来斯皮德尔声嘶力竭的呵禁，便没人再放。不多时，他觉出人堆里那阵没了头绪的涌动——那是溃逃的前奏——又听见多布森的大嗓门在门厅里咆哮。他断定关口到了，便抽身出来，预备袭扰任何溃退的后尾。这时泪水已经淌了他一脸，哽咽得连话也说不出，可他从来没有这么快活过。
+
+我还要歌咏小杰基，他正过着一辈子最红运的一个钟头。他那单薄的小身板像蜥蜴一样，出没在寻常人压根到不了的地方，还忙里偷闲，对撞到眼面前的家伙来几下促狭的黑手。他的哨子这一秒还在谁的耳边响，下一秒已在几码开外。有时他兴之所至还要唱，那《俺们有阶级觉悟》（Class-conscious we are）或《普罗列·塔利安，起来！》（“Proley Tarians, arise!”，Proletarians 的讹唱）的怪腔怪调，混进一片喧腾，像暴风雨里海鸥的啼叫。他望见宅子里腾起一片亮光，警告他不得入内，但他还是摸到了花园厅，在那些黑角落里大闹天宫。说实在的，他几乎是得手得过了头，他人到哪儿，哪儿就炸窝，有一两个便朝着他末次出声的方位乱放枪。这些枪声招来斯皮德尔声嘶力竭的呵禁，便没人再放。不多时，他觉出人堆里那阵没了头绪的涌动——那是溃逃的前奏——又听见多布森的大嗓门在门厅里咆哮。他断定关口到了，便抽身出来，预备袭扰任何溃退的后尾。这时泪水已经淌了他一脸，哽咽得连话也说不出，可他从来没有这么快活过。
 
 ===Original===
 But chiefly would I celebrate Thomas Yownie, for it was he who brought fear into the heart of Dobson. He had a voice of singular compass, and from the verandah he made it echo round the House. The efforts of Old Bill and Peter Paterson had been skilful indeed, but those of Thomas Yownie were deadly. To some leader beyond he shouted news: “Robison’s just about finished wi’ his lot, and then he’ll get the boats.” A furious charge upset him, and for a moment he thought he had been discovered. But it was only Dobson rushing to Léon, who was leading the men in the doorway. Thomas fled to the far end of the verandah, and again lifted up his voice. “All foreigners,” he shouted, “except the man Dobson. Ay. Ay. Ye’ve got Loudon? Well done!”
@@ -357,11 +359,8 @@ It must have been this last performance which broke Dobson’s nerve and convinc
 The verandah was empty, and he was just about to enter the House, when through the west door came a figure, breathing hard and bent apparently on the same errand. Thomas prepared for battle, determined that no straggler of the enemy should now wrest from him victory, but, as the figure came into the faint glow at the doorway, he recognised it as Heritage. And at the same moment he heard something which made his tense nerves relax. Away on the right came sounds, a thud of galloping horses on grass and the jingle of bridle reins and the voices of men. It was the real thing at last. It is a sad commentary on his career, but now for the first time in his brief existence Thomas Yownie felt charitably disposed towards the police.
 
 ===Chinese===
+
 游廊空了，他正要进府，西边门里却进来一个人影，喘着粗气，看那势头也是为着同一桩事来的。托马斯摆开架势准备战斗，决心不容敌人的任何散兵此刻从他手里把胜利夺走，可那人影走进门口微光里时，他认出是赫里蒂奇。也就在同一刻，他听见了一种动静，叫紧绷的神经松弛下来。右面远处传来声响——马蹄踏草的闷响、笼头缰辔的叮当、还有人语。这回是真家伙到了。对他的生涯这是个辛酸的注脚，可托马斯·尤尼这短短一世，头一回对警察起了一点好心肠。
-
----
-
-			
 
 ===Original===
 The Poet, since we left him blaspheming on the roof of the Tower, had been having a crowded hour of most inglorious life. He had started to descend at a furious pace, and his first misadventure was that he stumbled and dropped Dickson’s pistol over the parapet. He tried to mark where it might have fallen in the gloom below, and this lost him precious minutes. When he slithered through the trap into the attic room, where he had tried to hold up the attack, he discovered that it was full of smoke which sought in vain to escape by the narrow window. Volumes of it were pouring up the stairs, and when he attempted to descend he found himself choked and blinded. He rushed gasping to the window, filled his lungs with fresh air, and tried again, but he got no further than the first turn, from which he could see through the cloud red tongues of flame in the ground room. This was solemn indeed, so he sought another way out. He got on the roof, for he remembered a chimney-stack, cloaked with ivy, which was built straight from the ground, and he thought he might climb down it.
@@ -397,11 +396,8 @@ The smoke was less thick in the attic, and with his handkerchief wet with the ra
 Then he started running for the House, but, confused by the darkness, he bore too much to the north, and came out in the side avenue from which he and Dickson had reconnoitred on the first evening. He saw on the right a glow in the verandah which, as we know, was the reflection of the flare in the hall, and he heard a babble of voices. But he heard something more, for away on his left was the sound which Thomas Yownie was soon to hear﻿—the trampling of horses. It was the police at last, and his task was to guide them at once to the critical point of action.﻿ ﻿… Three minutes later a figure like a scarecrow was admonishing a bewildered sergeant, while his hands plucked feverishly at a horse’s bridle.
 
 ===Chinese===
+
 随后他撒腿奔向大宅，却让黑夜搅昏了头，偏北跑过了头，出到那条侧车道上——头天晚上，他和迪克森正是打那儿侦察的。他看见右面游廊里有一片光——我们知道，那是门厅里火光的反照——又听见一片嘈杂人语。但他还听见了别的：左面远处传来那阵动静，托马斯·尤尼很快也要听见的那阵——马蹄的践踏。警察总算到了，他的任务是把他们即刻引到战局最吃紧的火线上。……三分钟后，一个稻草人模样的人影，正在开导一位晕头转向的巡佐，两只手急煎煎地直扯马勒。
-
----
-
-			
 
 ===Original===
 It is time to return to Dickson in his clump of rhododendrons. Tragically aware of his impotence he listened to the tumult of the Die-Hards, hopeful when it was loud, despairing when there came a moment’s lull, while Mrs. Morran like a Greek chorus drew loudly upon her store of proverbial philosophy and her memory of Scripture texts. Twice he tried to reconnoitre towards the scene of battle, but only blundered into sunken plots and pits in the Dutch garden. Finally he squatted beside Mrs. Morran, lit his pipe, and took a firm hold on his patience.
@@ -509,11 +505,8 @@ But as he looked the wrath died out of Dickson’s soul. For he saw that the boa
 As Dickson struggled against the wind and stared, his heart melted and a great awe fell upon him. He may have wept; it is certain that he prayed. “Poor souls, poor souls!” he repeated. “I doubt the last hour or two has been a poor preparation for eternity.”
 
 ===Chinese===
+
 迪克森顶着风、瞪着眼望，一颗心软了下去，一片大敬畏罩落在他身上。他也许哭了；可以断定的是，他祈祷了。“可怜的人哪，可怜的人哪！”他一遍遍念叨。“俺只怕，这末了的一两个钟头，实在算不上什么进永恒的好准备。”
-
----
-
-			
 
 ===Original===
 The tide next day brought the dead ashore. Among them was a young man, different in dress and appearance from the rest﻿—a young man with a noble head and a finely-cut classic face, which was not marred like the others from pounding among the Garple rocks. His dark hair was washed back from his brow, and the mouth, which had been hard in life, was now relaxed in the strange innocence of death.

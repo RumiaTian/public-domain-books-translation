@@ -262,7 +262,7 @@ He stopped, and his face was downcast and hidden. Then he looked up at me and we
 “Left whom?” I asked, puzzled.
 
 ===Chinese===
-“你要明白，为了她，我已抛掉了我的种种计划和抱负，抛掉了我一直为之奋斗、一直渴求的一切。在北边那个地方，我原是个举足轻重的人，有势力、有家产、有大名望，可这一切在她身边都显得不值一顾。我同她一起来到这个地方——这座充满阳光与享乐的城——把那些事都抛给崩塌和毁灭，只为至少保全我生命的一丝残余。在我知道她对我有何牵挂之前，在我连想都不敢想她敢——我们敢——之前，我便已爱上她，那时候我整个生命都显得空虚、空洞，是尘土，是灰烬。它*就是*尘土，就是灰烬。夜复一夜，日复一日地漫长白昼，我渴望、我渴求——我的灵魂曾扑打在那禁物之上！
+“你要明白，为了她，我已抛掉了我的种种计划和抱负，抛掉了我一直为之奋斗、一直渴求的一切。在北边那个地方，我原是个举足轻重的人，有势力、有家产、有大名望，可这一切在她身边都显得不值一顾。我同她一起来到这个地方——这座充满阳光与享乐的城——把那些事都抛给崩塌和毁灭，只为至少保全我生命的一丝残余。在我知道她对我有何牵挂之前，在我连想都不敢想她敢——我们敢——之前，我便已爱上她，那时候我整个生命都显得空虚、空洞，是尘土，是灰烬。它*就是*尘土，就是灰烬。夜复一夜，漫长白昼，日复一日，我渴望、我渴求——我的灵魂曾扑打在那禁物之上！
 
 “可这些事，一个人没办法向另一个人原原本本讲清楚。那是一种情绪，一种色调，一种忽明忽暗的光。只在它存在的时候，一切都变了，一切。问题是：我走开了，把他们留在他们的危难中，让他们自己尽力去对付。”
 
@@ -288,7 +288,7 @@ He stopped, and his face was downcast and hidden. Then he looked up at me and we
 “Ah!” said the man with the white face; “then perhaps you can tell me—you will know if this was indeed Capri. For in this life I have never been there. Let me describe it. We were in a little room, one of a vast multitude of little rooms, very cool and sunny, hollowed out of the limestone of a sort of cape, very high above the sea. The whole island, you know, was one enormous hotel, complex beyond explaining, and on the other side there were miles of floating hotels, and huge floating stages to which the flying machines came. They called it a Pleasure City. Of course, there was none of that in your time—rather, I should say, *is* none of that *now*. Of course. Now!—yes.
 
 ===Chinese===
-“‘快来看，’她叫道——我现在还听得见她的声音——快来看蒙特索拉罗山（Monte Solaro）上的日出。’
+“‘快来看，’她叫道——我现在还听得见她的声音——‘快来看蒙特索拉罗山（Monte Solaro）上的日出。’
 
 “我记得自己怎样一跃而起，到阳台上与她并肩。她把一只白手搭在我肩上，指着一大片一大片的石灰岩，它们像是忽然被点燃了似的活了过来。我望着。可我先留意到阳光落在她脸上，抚着她两颊和颈项的线条。我怎能向你形容我们眼前的那幅景色呢？我们在卡普里（Capri）——”
 
@@ -536,7 +536,7 @@ I interrupted suddenly: “You have been to Capri, of course?”
 “At last it was the sense of her that roused me from my mood. I turned upon her suddenly and challenged her to race down the mountain slopes. ‘No,’ she said, as if I jarred with her gravity, but I was resolved to end that gravity and made her run—no one can be very grey and sad who is out of breath—and when she stumbled I ran with my hand beneath her arm. We ran down past a couple of men, who turned back staring in astonishment at my behaviour—they must have recognised my face. And halfway down the slope came a tumult in the air—clang-clank, clang-clank—and we stopped, and presently over the hill-crest those war things came flying one behind the other.”
 
 ===Chinese===
-“只是我不想走；我的意愿整个朝着相反的方向。我刚刚才卸下责任这副重担：我刚刚做了个逃兵，所以对于我*应当*做什么那种白天里一清二楚的事，根本丝毫打动不了我的意志。我的意志是活，是采集快乐，是让我亲爱的女士幸福。可这一桩被疏忽的庞大责任的感觉，虽然拉不动我，却能使我沉默、使我心不在焉；它从我度过的日子里夺去一半光彩，又在夜里寂静中搅起我阴暗的沉思。我站在那里望着格雷沙姆的飞机来回掠过——那些兆头坏到无以复加的鸟儿——她站在我身边望着我，看出了我的烦恼，却看不看得清楚——她的眼睛诘问着我的脸，她的神情带着困惑的阴影。她脸色发灰，因为日色正从天上褪去。她留着我，并非她的过错。她曾叫我离她而去，又曾在夜里含泪叫我走。
+“只是我不想走；我的意愿整个朝着相反的方向。我刚刚才卸下责任这副重担：我刚刚做了个逃兵，所以对于我*应当*做什么那种白天里一清二楚的事，根本丝毫打动不了我的意志。我的意志是活，是采集快乐，是让我亲爱的女士幸福。可这一桩被疏忽的庞大责任的感觉，虽然拉不动我，却能使我沉默、使我心不在焉；它从我度过的日子里夺去一半光彩，又在夜里寂静中搅起我阴暗的沉思。我站在那里望着格雷沙姆的飞机来回掠过——那些兆头坏到无以复加的鸟儿——她站在我身边望着我，看出了我的烦恼，却看不大清楚——她的眼睛诘问着我的脸，她的神情带着困惑的阴影。她脸色发灰，因为日色正从天上褪去。她留着我，并非她的过错。她曾叫我离她而去，又曾在夜里含泪叫我走。
 
 “到最后，正是对她这份觉知把我从沉思里唤了出来。我突然转向她，邀她比赛往山坡下跑。‘不，’她说，仿佛我搅扰了她的庄重，可我决意要了结那份庄重，逼她跑——一个人喘不过气来时，是没法子又灰又悲的——她绊了一跤，我便把手托在她臂下跟着她跑。我们从两个男人身边跑下去，他们回过头来，对我这副举止惊愕地盯着——他们一定是认出了我的脸。下到半坡，空中忽然起了一阵响动——叮叮当当，叮叮当当——我们停下，不久那些战争怪物便一前一后地从山脊那边飞过来。”
 
@@ -600,7 +600,7 @@ He sighed.
 
 “那是我最后的机会。
 
-“我们进了城，那时天空已满布星辰，于是我们走出去，在高高的露台上踱来踱去——而她劝我回去。
+“直到天空满布星辰我们才进城，于是我们走出去，在高高的露台上踱来踱去——而她劝我回去。
 
 “‘我最亲爱的，’她说，那张甜美的脸仰起来望着我，‘这是死。你现在过的这种生活是死。回到他们那里去，回到你的责任去——’
 
@@ -696,7 +696,7 @@ He was silent for so long that it dawned upon me that there was a danger of losi
 
 他沉默了那么久，我才意识到有可能丢掉故事的下半截。可他又用那种半问着自己的口吻说下去。
 
-“除了逃，还能做什么？我本没想到战争会蔓延到卡普里——我曾仿佛把卡普里看作这一切之外的一个所在，是这一切的反衬；可两夜之后，整座岛上都在呐喊咆哮，几乎每个女人、隔一个就是的男人，都戴着徽章——格雷沙姆的徽章——除了那支叮叮当当一遍又一遍的战歌之外，再没有别的音乐；到处有人入伍，舞厅里在操练。整座岛被流言搅得天旋地转；一遍又一遍地说，仗已经打起来了。我没料到这个。享乐的生活我见识得太少，竟没有把这群业余分子的狂暴估计在内。至于我，我和这事毫不相干。我像本可以阻止火药库被点燃的人，可时机已过。我什么人都不是；一个戴着徽章、最最自大的小青年，都比我管用。人群挤我们、冲着我们耳朵叫嚷；那首可咒的歌震得我们耳朵发聋；一个女人因为我女士没戴徽章冲她尖叫；我们两个便又回到自己的住处，被人冲撞过、羞辱过——我女士苍白、沉默，我则气得发抖。我气得那样厉害，要是在她眼里找到一丁点责备的神色，我都能跟她吵起来。
+“除了逃，还能做什么？我本没想到战争会蔓延到卡普里——我曾仿佛把卡普里看作这一切之外的一个所在，是这一切的反衬；可两夜之后，整座岛上都在呐喊咆哮，几乎每个女人、每隔一个男人，都戴着徽章——格雷沙姆的徽章——除了那支叮叮当当一遍又一遍的战歌之外，再没有别的音乐；到处有人入伍，舞厅里在操练。整座岛被流言搅得天旋地转；一遍又一遍地说，仗已经打起来了。我没料到这个。享乐的生活我见识得太少，竟没有把这群业余分子的狂暴估计在内。至于我，我和这事毫不相干。我像本可以阻止火药库被点燃的人，可时机已过。我什么人都不是；一个戴着徽章、最最自大的小青年，都比我管用。人群挤我们、冲着我们耳朵叫嚷；那首可咒的歌震得我们耳朵发聋；一个女人因为我的女士没戴徽章冲她尖叫；我们两个便又回到自己的住处，被人冲撞过、羞辱过——我的女士苍白、沉默，我则气得发抖。我气得那样厉害，要是在她眼里找到一丁点责备的神色，我都能跟她吵起来。
 
 “我那一身的气派全都离我而去。我在我们那间岩石小屋里踱来踱去，外面是渐暗的大海，南边有一道火光，亮起来又过去，再亮起来。
 
@@ -792,7 +792,7 @@ For the first time he became animated. A faint flush crept into his cheek. He ra
 
 “一场梦！它怎能是一场梦，当它把一个活生生的人浸透在无从平息的悲伤里，当它使我曾为之活着、曾珍视的一切都变得毫无价值、毫无意义？
 
-“直到她被杀死的那一刹那，我都还相信我们有机会逃走，”他说，“整整一个夜晚和上午，我们从卡普里渡海到萨莱诺（Salerno），一路上都在谈着逃亡。我们满怀希望，这希望一直伴我们到最后——对我们将来一起要过的生活的希望，那生活要远远离开这一切，离开那场战争与挣扎，离开那些疯狂而空洞的激情，离开这世上空洞而武断的‘你当’与‘你不可当’。我们意气风发，仿佛我们的追求是桩神圣的事，仿佛彼此相爱是一种使命……
+“直到她被杀死的那一刹那，我都还相信我们有机会逃走，”他说，“整整一个夜晚和上午，我们从卡普里渡海到萨莱诺（Salerno），一路上都在谈着逃亡。我们满怀希望，这希望一直伴我们到最后——对我们将来一起要过的生活的希望，那生活要远远离开这一切，离开那场战争与挣扎，离开那些疯狂而空洞的激情，离开这世上空洞而武断的‘你当’与‘你不可’。我们意气风发，仿佛我们的追求是桩神圣的事，仿佛彼此相爱是一种使命……
 
 ===Original===
 “Even when from our boat we saw the fair face of that great rock Capri—already scarred and gashed by the gun emplacements and hiding-places that were to make it a fastness—we reckoned nothing of the imminent slaughter, though the fury of preparation hung about in puffs and clouds of dust at a hundred points amidst the grey; but, indeed, I made a text of that and talked. There, you know, was the rock, still beautiful for all its scars, with its countless windows and arches and ways, tier upon tier, for a thousand feet, a vast carving of grey, broken by vine-clad terraces, and lemon and orange groves, and masses of agave and prickly pear, and puffs of almond blossom. And out under the archway that is built over the Piccola Marina other boats were coming; and as we came round the cape and within sight of the mainland, another little string of boats came into view, driving before the wind towards the southwest. In a little while a multitude had come out, the remoter just little specks of ultramarine in the shadow of the eastward cliff.
@@ -824,9 +824,9 @@ For the first time he became animated. A faint flush crept into his cheek. He ra
 “But all these things do not matter now, these nights of flight and pain… We were in an open place near those great temples at Paestum, at last, on a blank stony place dotted with spiky bushes, empty and desolate and so flat that a grove of eucalyptus far away showed to the feet of its stems. How I can see it! My lady was sitting down under a bush resting a little, for she was very weak and weary, and I was standing up watching to see if I could tell the distance of the firing that came and went. They were still, you know, fighting far from each other, with these terrible new weapons that had never before been used: guns that would carry beyond sight, and aeroplanes that would do—What *they* would do no man could foretell.
 
 ===Chinese===
-“那以后的每一天、每一个梦，我们仍意气风发，仍寻找那个可以让我们生活和相爱的避难所。疲惫已经压上我们，痛苦和种种折磨也是。虽然我们一身尘土、被辛苦跋涉弄得污渍斑斑，半饥半饱，又为所见死者和四散农民的景象所惊扰——因为很快一阵战斗便扫上半岛——这些事情虽盘踞我们心头，却只让我们逃走的决心更深。噢，她可真勇敢、真有耐性！她从未经历过艰难和风霜，却为自己——也为我——鼓起勇气。我们走来走去，寻找一条出路，穿过一片全被集结的战争人马所征用、所洗劫的乡野。我们一直步行。起初还有别的逃难者，但我们不与他们混杂。有的向北逃，有的被卷入大路上那股农民的洪流；许多投身到士兵手里，被送往北方。许多男人被强征入伍。可我们远离这些事；我们没带钱去贿赂一条北上的路，我又怕我的女士落到这些被强征的人群手里。我们在萨莱诺登岸，从卡瓦（Cava）被赶回，想翻过阿尔布尔诺山（Mount Alburno）的一条山口朝塔兰托（Taranto）走，可因为断粮又被打回来，于是我们下到帕埃斯图姆（Paestum）那片沼泽之间——那些巨大的神庙便孤零零立在那儿。我模模糊糊地想，从帕埃斯图姆也许能找到一条船什么的，再次下海。正是在那儿，那场战斗追上了我们。
+“那以后的每一天、每一个梦，我们仍意气风发，仍寻找那个可以让我们生活和相爱的避难所。疲惫已经压上我们，痛苦和种种折磨也是。虽然我们一身尘土、被辛苦跋涉弄得污渍斑斑，半饥半饱，又为所见死者和四散农民的景象所惊扰——因为很快一阵战斗便扫上半岛——这些事情虽盘踞我们心头，却只让我们逃走的决心更深。噢，她可真勇敢、真有耐性！她从未经历过艰难和风霜，却为自己——也为我——鼓起勇气。我们走来走去，寻找一条出路，穿过一片全被集结的战争人马所征用、所洗劫的乡野。我们一直步行。起初还有别的逃难者，但我们不与他们混杂。有的向北逃，有的被卷入大路上那股农民的洪流；许多人投身到士兵手里，被送往北方。许多男人被强征入伍。可我们远离这些事；我们没带钱去贿赂一条北上的路，我又怕我的女士落到这些被强征的人群手里。我们在萨莱诺登岸，从卡瓦（Cava）被赶回，想翻过阿尔布尔诺山（Mount Alburno）的一条山口朝塔兰托（Taranto）走，可因为断粮又被打回来，于是我们下到帕埃斯图姆（Paestum）那片沼泽之间——那些巨大的神庙便孤零零立在那儿。我模模糊糊地想，从帕埃斯图姆也许能找到一条船什么的，再次下海。正是在那儿，那场战斗追上了我们。
 
-“一种灵魂的盲目攫住了我。我明明看得出我们正在被围拢；那场巨人的战争撒下的天罗地网已经把我们网住。好几次我们见过从北边下来的队伍来来去去，又曾在远处山间撞见他们——在为弹药修路、在准备架炮。有一次我们以为他们朝我们开了炮，把我们当成了奸细——无论如何，有一发炮弹从我们头顶颤着掠过。有好几个场合我们躲在树林里，躲避盘旋的飞机。
+“一种灵魂的盲目攫住了我。我明明看得出我们正在被围拢；那场巨人的战争撒下的天罗地网已经把我们网住。好几次我们见过从北边下来的队伍来来去去，又曾在远处山间撞见他们——在为弹药修路、在准备架炮。有一次我们以为他们朝我们开了炮，把我们当成了奸细——无论如何，有一发炮弹从我们头顶颤着掠过。有好几次我们躲在树林里，躲避盘旋的飞机。
 
 “可这些事现在都不重要了，这些逃亡和痛苦的夜晚……我们终于到了帕埃斯图姆那些大神庙附近的一片空地，一片光秃多石的平地，东一簇西一簇地长着尖刺的灌木，空旷、荒凉，平坦到远处一片桉树林连树干的根部都看得见。我多么看得清这一切！我的女士在一丛灌木下坐着休息一下，因为她非常虚弱、非常疲惫，我站着，看能否判断出那一阵阵来去的炮火有多远。它们，你知道，还在远远地相互对打，用的是这些从未用过的可怕新武器：能打到视线之外的炮，以及会做出——*它们*会做出什么，没人能预见的飞机。
 
@@ -922,7 +922,7 @@ He stopped, and there was a long silence.
 ===Chinese===
 “我见过那些神庙，”我猝然道，确实，他把那些静悄悄、阳光普照、由风化的砂岩柱廊构成的画面，极为鲜活地呈到了我眼前。
 
-“是那座褐色的，那座大的褐色神庙。我在一根倒塌的柱子上坐下，把她抱在怀里……最初的胡言乱语过去之后，她沉默了。又过了一会儿，蜥蜴们出来，又四处跑了起来，仿佛没有什么不寻常的事正在进行，仿佛什么都没有改变……那里静极了，太阳高高的，影子一动不动；连柱顶胡须般的杂草的影子都不动——尽管天空中到处是轰隆轰隆的声响。
+“是那座褐色的，那座大的褐色神庙。我在一根倒塌的柱子上坐下，把她抱在怀里……最初的胡言乱语过去之后，我沉默了。又过了一会儿，蜥蜴们出来，又四处跑了起来，仿佛没有什么不寻常的事正在进行，仿佛什么都没有改变……那里静极了，太阳高高的，影子一动不动；连柱顶檐部上杂草的影子都不动——尽管天空中到处是轰隆轰隆的声响。
 
 “我似乎记得飞机是从南边飞来的，那场战斗则朝西边远去了。有一架飞机被击中，翻了过来，落了下来。我记得那件事——虽然我对它没有丝毫兴趣。它似乎无甚意义。它像一只受伤的海鸥，你知道——在水里扑腾了一会儿。我能顺着神庙的过道望见它——碧蓝水面上的一个黑色物件。
 

@@ -78,7 +78,7 @@ They looked for Dickie to right and left and here and there under bushes, and by
 And so, when Edred and Elfrida came down to breakfast, Mrs. Honeysett met them with the news that Dickie was lost and their father still out looking for him.
 
 ===Chinese===
-他们左左右右、到处寻找迪基——灌木底下，栅门旁、树篱边，又提心吊胆地搜了那座小小的旧白垩采石场。白色的月亮很晚才升起来帮他们的忙。可他们没有找到他。他们叫醒了村里十几个人加入搜寻；老比尔自己熟悉方圆五英里内的每一寸地皮，也带着那条熟识方圆十英里每一寸地皮的猎犬出了门。特拉斯蒂（True）急得在屋里屋外、园子里乱窜，呜呜地哀叫，叫得那么凄惨，米莉亚只好把它拴了起来，它就一直被拴着。
+他们左左右右、到处寻找迪基——灌木底下，栅门旁、树篱边，又提心吊胆地搜了那座小小的旧白垩采石场。白色的月亮很晚才升起来帮他们的忙。可他们没有找到他。他们叫醒了村里十几个人加入搜寻；老比尔自己熟悉方圆五英里内的每一寸地皮，也带着那条熟识方圆十英里每一寸地皮的猎犬出了门。特鲁（True）急得在屋里屋外、园子里乱窜，呜呜地哀叫，叫得那么凄惨，米莉亚只好把它拴了起来，它就一直被拴着。
 
 就这样，埃德雷德和埃尔弗里达下楼来吃早饭时，哈尼塞特太太（Mrs. Honeysett）迎面带来的消息是：迪基失踪了，他们的父亲还在外面找他。
 
@@ -614,7 +614,7 @@ He pressed his thumb on the latch and opened the door very softly. Something mov
 ===Chinese===
 那天深夜，阿登勋爵为寻找失踪的迪基白白奔波了一整天，回到家倒头睡了；等大家都睡熟了，埃德雷德爬起来穿好衣裳。他把卧室的蜡烛和火柴装进口袋，蹑手蹑脚下了楼，出了家门，朝比尔家走去。这一路走得又慢又揪心。楼梯上，他不止一次觉得身后有级楼梯吱呀响了一声；走在路上，他一次又一次仿佛听见身后有轻轻的脚步声嚓嚓作响；当然，他回头看时，一个人影也没有。于是他很快拿定主意：老回头张望是胆小鬼的行径，再说，那样只会叫自己更害怕。所以他只管稳稳地往前走，对比尔家门前那丛野蔷薇旁边的一团黑影毫不理会——那团黑影活像有人蹲伏在暗处。
 
-他用拇指按住门闩，轻轻推开门。屋里有什么东西动了一下，铁链哗啦响。埃德雷德的心不自在地轻轻一跳。原来只是特拉斯蒂，站起来迎接客人呢。他看清了那团狗的白影，朝它走去，摸到铁链，从墙上的环钉上摘下来，又走出来随手带上门，特拉斯蒂心甘情愿地跟在后面。他又狐疑地看了看那丛大野蔷薇的影子，可狗一点不安的样子也没有，埃德雷德便知道没什么可怕的。说实话，特拉斯蒂是他最大的安慰。后来他告诉埃尔弗里达，这一切全亏了特拉斯蒂；他确信，若没有那位好伙伴，他绝走不下去。
+他用拇指按住门闩，轻轻推开门。屋里有什么东西动了一下，铁链哗啦响。埃德雷德的心不自在地轻轻一跳。原来只是特鲁，站起来迎接客人呢。他看清了那团狗的白影，朝它走去，摸到铁链，从墙上的环钉上摘下来，又走出来随手带上门，特鲁心甘情愿地跟在后面。他又狐疑地看了看那丛大野蔷薇的影子，可狗一点不安的样子也没有，埃德雷德便知道没什么可怕的。说实话，特鲁是他最大的安慰。后来他告诉埃尔弗里达，这一切全亏了特鲁；他确信，若没有那位好伙伴，他绝走不下去。
 
 ===Original===
 True followed at the slack chain’s end till they got to the milestone, and then suddenly he darted ahead and took the lead, the chain stretched taut, and the boy had all his work cut out to keep up with the dog. Up the hill they went on to the downs, and in and out among the furze bushes. The night was no longer dark to Edred. His eyes had got used to the gentle starlight, and he followed the dog among the gorse and brambles without stumbling and without hurting himself against the million sharp spears and thorns.
@@ -622,9 +622,9 @@ True followed at the slack chain’s end till they got to the milestone, and the
 Suddenly True paused, sniffed, sneezed, blew through his nose and began to dig.
 
 ===Chinese===
-特拉斯蒂松着链子在前面跟着，一直走到里程碑；到了那儿，它忽然蹿到前头领起路来，链子绷得笔直，小男孩得使足了劲才跟得上狗。他们上了山，走上丘陵地，在金雀花丛里钻进钻出。夜对埃德雷德来说不再黑了。他的眼睛已经适应了温柔的星光，跟着狗在荆棘和金雀花丛中穿行，没有跌一跤，也没有被千百万根尖矛和棘刺扎伤。
+特鲁松着链子在前面跟着，一直走到里程碑；到了那儿，它忽然蹿到前头领起路来，链子绷得笔直，小男孩得使足了劲才跟得上狗。他们上了山，走上丘陵地，在荆豆丛里钻进钻出。夜对埃德雷德来说不再黑了。他的眼睛已经适应了温柔的星光，跟着狗在荆棘和荆豆丛中穿行，没有跌一跤，也没有被千百万根尖矛和棘刺扎伤。
 
-忽然，特拉斯蒂停住了，嗅了嗅，打了个喷嚏，鼻子呼哧呼哧地喷气，接着刨起土来。
+忽然，特鲁停住了，嗅了嗅，打了个喷嚏，鼻子呼哧呼哧地喷气，接着刨起土来。
 
 ===Original===
 “Come on, come on, good dog,” said Edred, “come on, True,” for his fancy pictured Dickie a prisoner in some lonely cottage, and he longed to get to it and set him free and get safe back home with him. So he pulled at the chain. But True only shook himself and went on digging. The spot he had chosen was under a clump of furze bigger than any they had passed. The sharp furze-spikes pricked his nose and paws, but True was not the dog to be stopped by little things like that. He only stopped every now and then to sneeze and blow, and then went on digging.
@@ -636,13 +636,13 @@ Edred remembered the knife he had brought. It was the big pruning-knife out of t
 But no one answered. Only True sneezed and snuffed and blew and went on digging.
 
 ===Chinese===
-「快点，快点，好狗，」埃德雷德说，「快点，特拉斯蒂。」他满脑子想的是迪基被囚在一座荒僻的村舍里，一心盼着赶到那儿救他出来，再平平安安地同他一起回家。于是他拽了拽链子。可特拉斯蒂只是抖了抖身子，接着刨。它挑中的地方在一丛金雀花底下，比他们一路经过的哪一丛都大。尖利的金雀花刺扎着它的鼻子和爪子，可特拉斯蒂不是那种会被这点小玩意儿拦住的狗。它只是时不时停下来打喷嚏、呼哧两声，然后接着刨。
+「快点，快点，好狗，」埃德雷德说，「快点，特鲁。」他满脑子想的是迪基被囚在一座荒僻的村舍里，一心盼着赶到那儿救他出来，再平平安安地同他一起回家。于是他拽了拽链子。可特鲁只是抖了抖身子，接着刨。它挑中的地方在一丛荆豆底下，比他们一路经过的哪一丛都大。尖利的荆豆刺扎着它的鼻子和爪子，可特鲁不是那种会被这点小玩意儿拦住的狗。它只是时不时停下来打喷嚏、呼哧两声，然后接着刨。
 
-埃德雷德想起了他带来的刀。那是大厅抽屉里的大修枝刀。他把刀抽出来，想砍掉几根金雀花的枝子。说不定迪基正被捆着，藏在金雀花丛当中呢。
+埃德雷德想起了他带来的刀。那是大厅抽屉里的大修枝刀。他把刀抽出来，想砍掉几根荆豆的枝子。说不定迪基正被捆着，藏在荆豆丛当中呢。
 
 「迪基，」他轻轻地喊，「迪基。」
 
-可没有人应声。只有特拉斯蒂打着喷嚏、嗅着、喷着气，一个劲儿地刨。
+可没有人应声。只有特鲁打着喷嚏、嗅着、喷着气，一个劲儿地刨。
 
 ===Original===
 So then Edred took hold of a branch of furze to cut it, and it was loose and came away in his hand without any cutting. He tried another. That too was loose. He took off his jacket and threw it over his hands to protect them, and seizing an armful of furze pulled, and fell back, a great bundle of the prickly stuff on top of him. True was pulling like mad at the chain. Edred scrambled up; the furze he had pulled away disclosed a hole, and True was disappearing down it. Edred saw, as the dog dragged him close to the hole, that it was a large one, though only part of it had been uncovered. He stooped to peer in, his foot slipped on the edge, and he fell right into it, the dog dragging all the time.
@@ -652,11 +652,11 @@ So then Edred took hold of a branch of furze to cut it, and it was loose and cam
 Then Edred was glad of his bedroom candle. He pulled it out and lighted it and blinked, perceiving almost at once that he was in the beginning of an underground passage. He looked up; he could see above him the stars plain through a net of furze bushes. He stood up and True went on. Next moment he knew that he was in the old smugglers’ cave that he and Elfrida had so often tried to find.
 
 ===Chinese===
-于是埃德雷德抓住一根金雀花枝想砍断它，谁知那枝子是活的，没用刀就随手脱落下来。他又试一根，也是活的。他脱下外衣裹住两手护着，抱住一大捧金雀花用力一拽，整个人仰面摔倒，一大捆带刺的东西压在他身上。特拉斯蒂疯了似的拽着链子。埃德雷德爬起来；他拽掉的金雀花露出一个洞口，特拉斯蒂正往洞里钻。狗把他拖到洞口近旁时，他看清那是个大洞，虽然才扒开了一部分。他弯腰朝里张望，脚在洞边上滑了一下，整个人栽了进去——狗还在一个劲儿地拖。
+于是埃德雷德抓住一根荆豆枝想砍断它，谁知那枝子是活的，没用刀就随手脱落下来。他又试一根，也是活的。他脱下外衣裹住两手护着，抱住一大捧荆豆用力一拽，整个人仰面摔倒，一大捆带刺的东西压在他身上。特鲁疯了似的拽着链子。埃德雷德爬起来；他拽掉的荆豆露出一个洞口，特鲁正往洞里钻。狗把他拖到洞口近旁时，他看清那是个大洞，虽然才扒开了一部分。他弯腰朝里张望，脚在洞边上滑了一下，整个人栽了进去——狗还在一个劲儿地拖。
 
-「停下，特拉斯蒂；趴下，听话！」他说。狗停住了，虽然链子还绷得紧紧的。
+「停下，特鲁；趴下，听话！」他说。狗停住了，虽然链子还绷得紧紧的。
 
-这时埃德雷德庆幸自己带了卧室的蜡烛。他掏出来点上，眨着眼睛，几乎立刻就看出自己正处在一座地下通道的入口。他抬头望，头顶上能清清楚楚地看见星星，隔着一层金雀花织成的网。他站起身，特拉斯蒂继续往前走。转眼间他明白了，这就是那座走私贩子的老岩洞——他和埃尔弗里达找过多少回都没找到的那个。
+这时埃德雷德庆幸自己带了卧室的蜡烛。他掏出来点上，眨着眼睛，几乎立刻就看出自己正处在一座地下通道的入口。他抬头望，头顶上能清清楚楚地看见星星，隔着一层荆豆织成的网。他站起身，特鲁继续往前走。转眼间他明白了，这就是那座走私贩子的老岩洞——他和埃尔弗里达找过多少回都没找到的那个。
 
 ===Original===
 The dog and the boy went on, along a passage, down steps cut in the rock, through a rough, heavy door, and so into the smugglers’ cave itself, an enormous cavern as big as a church. Out of an opening at the upper end a stream of water fell, and ran along the cave clear between shores of smooth sand.
@@ -674,9 +674,9 @@ True gave a bound that jerked the chain out of Edred’s hand, and leaped upon t
 
 而在水边不远的沙地上，躺着一个黑黑的东西。
 
-特拉斯蒂猛地一蹿，链子从埃德雷德手里挣脱出去，它扑到那个黑黑的东西身上，又舔又呜咽，发出小狗满心挚爱与欢喜的细细哀鸣。原来那黑黑的东西就是迪基，睡得正香。他被绳索捆着，那只可怜的跛脚同另一只脚捆得紧紧的，两条胳膊也捆着。这会儿他醒了。
+特鲁猛地一蹿，链子从埃德雷德手里挣脱出去，它扑到那个黑黑的东西身上，又舔又呜咽，发出小狗满心挚爱与欢喜的细细哀鸣。原来那黑黑的东西就是迪基，睡得正香。他被绳索捆着，那只可怜的跛脚同另一只脚捆得紧紧的，两条胳膊也捆着。这会儿他醒了。
 
-「趴下，特拉斯蒂！」他说。「别出声！嘘！」
+「趴下，特鲁！」他说。「别出声！嘘！」
 
 「他们在哪儿——那一男一女？」埃德雷德悄声问。
 
@@ -750,7 +750,7 @@ The tale of Dickie’s rescue from the cave was the talk of the countryside. Tru
 
 迪基心里转了好些念头，紧紧地握了握对方的手。
 
-迪基从岩洞获救的故事成了乡里乡外的谈资。特拉斯蒂受尽称赞，埃德雷德受的称赞更多。怎么旁人就没想到放狗去循味追踪呢？埃德雷德说，这多半是特拉斯蒂的功劳。人们于是又夸他谦逊。可是那一夜，埃德雷德穿行在黑暗里去救他的堂兄，这要付出多大的代价——除了也许埃尔弗里达，谁也不明白。
+迪基从岩洞获救的故事成了乡里乡外的谈资。特鲁受尽称赞，埃德雷德受的称赞更多。怎么旁人就没想到放狗去循味追踪呢？埃德雷德说，这多半是特鲁的功劳。人们于是又夸他谦逊。可是那一夜，埃德雷德穿行在黑暗里去救他的堂兄，这要付出多大的代价——除了也许埃尔弗里达，谁也不明白。
 
 ===Original===
 Edred’s father and Mrs. Honeysett agreed that Edred had done it in the delirium of a fever, brought on by his anxiety about his friend and playmate. People do, you know, do odd things in fevers that they would never do at other times.

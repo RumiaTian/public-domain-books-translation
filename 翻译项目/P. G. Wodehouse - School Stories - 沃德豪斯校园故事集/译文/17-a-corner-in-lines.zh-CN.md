@@ -78,6 +78,7 @@ Mr. Langridge was annoyed.
 At four o'clock Dunstable was enjoying an excellent tea in Green Street, Park Lane, and telling his mother that he had had a most enjoyable term, marred by no unpleasantness whatever. His holidays were sweetened by the thought of Mr. Langridge's baffled wrath on discovering the true inwardness of the recent episode.
 
 ===Chinese===
+
 公学的伦理并不要求你顺着问题的精神实质据实作答，须要注意的只是字面。邓斯特布尔确实「看」过这一课——此刻就正看着。老师们说话理应讲求精确。哈罗公学（Harrow）有一个班，素有晨课前从一册拉丁作家的书上踩过去的习惯，如此便可如实宣称他们「过」了这一课。此非孤例。
 
 「接着翻。」兰格里奇先生说。
@@ -89,8 +90,6 @@ At four o'clock Dunstable was enjoying an excellent tea in Green Street, Park La
 「你笑什么？这是什么意思？站起来。你把这一课用拉丁文和英文抄写一遍，今天下午四点前交来。我知道你在打什么主意。你当学期一到尾巴上就能随心所欲了，很快你就会发现自己想错了。记住——四点整。」
 
 到了四点钟，邓斯特布尔正在公园巷（Park Lane）绿街的家中享用一顿精美茶点，并向母亲汇报：本学期过得愉快之极，未受任何不快之累。一想到兰格里奇先生识破近日这桩事变的真正内幕之后那无处发泄的雷霆之怒，他的假期便又甜上几分。
-
----
 
 ===Original===
 When he returned to Locksley at the beginning of the winter term, he was at once made aware that that episode was not to be considered closed. On the first evening, Mr. Day, his housemaster, sent for him.
@@ -186,13 +185,12 @@ Two minutes later he returned, full of abusive references to Mr. Day. The crafty
 “I should keep them, though,” said Linton. “They may come in useful. You never know.”
 
 ===Chinese===
+
 两分钟后他回来了，满口对戴先生的恶语相向。这位老谋深算的教育家，似乎早料到邓斯特布尔会赌他照旧罚希腊数字、从而抢先把希腊数字备好以逸待劳。条子上定的罚课是十页不规则动词，五点前须送交他的书房。林顿下午的节目这下全盘告吹。但他还是忠心耿耿地撇开自己可能有的种种安排，留下来帮邓斯特布尔对付不规则动词。邓斯特布尔对命运怨气冲天，连像样的道谢都没顾上。
 
 「最惨的是，」四点半，两人把动词交上戴先生的桌子后转去喝茶，他说道，「那一堆数字如今全白写了。」
 
 「要我说，留着吧，」林顿说，「兴许日后用得上。世事难料。」
-
----
 
 ===Original===
 Towards the end of the second week of term Fate, by way of compensation, allowed Dunstable a distinct stroke of luck. Mr. Forman, the master of his new form, set him a hundred lines of Virgil, and told him to show them up next day. To Dunstable's delight, the next day passed without mention of them; and when the day after that went by, and still nothing was said, he came to the conclusion that Mr. Forman had forgotten all about them.
@@ -318,13 +316,12 @@ Then a blank space, after which came a few “unsolicited testimonials”:
 > “Enthusiast” writes: “Thank you for your Greek numerals. Day took them without blinking. So beautifully were they executed that I can hardly believe even now that I did not write them myself.”
 
 ===Chinese===
+
 再往下是一段空白，其后是几则「不请自来的顾客感言」：
 
 > 「下五班」（Lower Fifth）来函：「上周六一点整，我被罚维吉尔两百行。幸而从贵行购得现货，一点零五分即行呈交。颁下此项差事的老师，对本人作业之神速与整洁叹赏不能自已。此函任凭随意使用。」
 > 「德克斯特宿舍」（Dexter's House）来函：「请寄《埃涅阿斯纪》（*Aeneid*）第二卷的罚抄一百（100）行。德克斯特先生对我上次呈交的那批大为心折，已嘱我再做若干。」
 > 「热心人」（Enthusiast）来函：「承蒙惠寄希腊数字，谢谢。戴先生收下时眼皮都没眨一下。那活儿做得实在漂亮，害我至今难信不是我亲笔写的。」
-
----
 
 ===Original===
 There could be no doubt about the popularity of the Trust. It caught on instantly.

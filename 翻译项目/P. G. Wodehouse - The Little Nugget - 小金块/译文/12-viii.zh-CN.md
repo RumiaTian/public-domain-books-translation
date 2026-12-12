@@ -936,6 +936,9 @@ I was shocked at the idea. I hastened to give further details.
 At this point Johnson returned with White. White told his story briefly, exhibited his bruise, showed the marks of the cords on his wrists, and was dismissed. I suggested that further conversation had better take place in the presence of Mr. Abney, who, I imagined, would have something to say on the subject of hushing the thing up.
 
 ===Chinese===
+
+只剩我跟骨头单独待在一处时，他变得和气多了，也少了几分官腔。
+
 「伯恩斯先生，这样离奇的开局，我还是头一回听说，」他说。「我干这一行二十年，这样的事从没出过。这可比斗鸡还稀奇。你说说，戴面具挎左轮的人究竟是图什么来的？我头一个念头，是你在寻我的开心。」
 
 这个念头令我震惊。我赶紧补充了更多细节。
@@ -943,8 +946,6 @@ At this point Johnson returned with White. White told his story briefly, exhibit
 「他们是一伙美国骗子，漂洋过海来绑架埃尔默·福特先生的儿子——那孩子是本校的学生。福特先生你听说过吧？他是美国百万富翁，过去这几年，绑架奥格登的图谋已经有过好几起了。」
 
 这时约翰逊带着怀特回来了。怀特简短地讲了经过，出示了他的淤伤，又亮出手腕上的绳痕，随后获准退下。我提议，接下去的谈话最好挪到阿布尼先生面前进行——我料想，在把这件事捂严实这个题目上，他会有几句话要说。
-
-我们上了楼。书房那扇破门耽搁了我们一阵，也惹得约翰逊的铅笔又痉挛了一回。处理完这项，我们便向阿布尼先生的房间进发。
 
 ===Original===
 We went upstairs. The broken door of the study delayed us a while and led to a fresh spasm of activity on the part of Johnson’s pencil. Having disposed of this, we proceeded to Mr. Abney’s room.
@@ -958,6 +959,8 @@ Mr. Abney was sitting up in bed, the blankets wrapped tightly about him. His ap
 “I ab glad to see you, Idspector,” he said. “Bister Burds, what is the expladation of this extraordinary affair?”
 
 ===Chinese===
+
+我们上了楼。书房那扇破门耽搁了我们一阵，也惹得约翰逊的铅笔又痉挛了一回。处理完这项，我们便向阿布尼先生的房间进发。
 骨头威严地叩了叩门，屋里传出一声惊慌的「是谁？」。我从钥匙孔里说明了来客的性质，屋内随即响起搬动家具的声音。同巴克那一场简短的会晤，显然已促使我的东家未雨绸缪：凡是屋里找得到的合用家什，全被他搬来堵了门，保险不再有第二次。过了好一会儿，门口方才疏通。
 
 「请近。」终于，里面传出一个声音。

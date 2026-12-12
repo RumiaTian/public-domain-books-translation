@@ -57,7 +57,8 @@ She looked at him straight in the eyes. She had dropped her air of flippancy, he
 “You see, a woman is differently circumstanced to a man. She wants nice things and her attitude toward life, and indeed the whole of her conduct, depends entirely upon the degree of niceness she requires. Men don’t do things for women for nothing. They lend to their men friends all the money in the world and are grateful if they get it back. They expect nothing more than their money and are surprised when they get it. But if I were a typist in a city office and I borrowed £2 from the assistant manager or from the chief bookkeeper or a fiver from one of the partners, why, Mike, I should be booked for supper on Wednesday. Men want more from women than a quid pro quo; they want two quid pro quo. In return for the £2 I borrowed, I should pay interest well outside the range of the multiplication table. Suppose a man lent you £2 and asked you in exchange, not only to repay the money, but to renounce all your dearest principles for the sake of the loan; if he asked you to betray your friends, where you had been loyal to them, and lie, where you had been truthful; break your word where you had been faithful, be a thief where you had been honest? Would you surrender every reticence, every honourable instinct, every precious faith?”
 
 ===Chinese===
-“我要是知道才见鬼了。”他承认道，“当然，一听说那手飞快的打字和意大利歌儿，我就知道是你。听着：我并不打算对你进行规劝，为你好。……
+
+“我要是知道才见鬼了。”他承认道，“当然，一听说那手飞快的打字和意大利歌儿，我就知道是你。听着：我并不打算对你进行规劝，为你好……”
 “免了！”她言简意赅地说。
 “可我常常纳闷，一个受过良好教育的姑娘，一个——就我所知并无相反迹象——的好姑娘，怎么会宁可过骗子的日子，而不肯……”
 “不肯挣一星期两三英镑、从早忙到晚地去挣，”她替他说完，“不肯住在布鲁姆斯伯里顶楼的一间小屋里，每天早晨排队等着轮自己洗澡。不肯被副经理纠缠，为了半克朗的一顿晚饭和一瓶红酒出卖我不朽的灵魂！好笑吧！这种日子我出于职业需要体验过，一点儿也不喜欢，迈克。”

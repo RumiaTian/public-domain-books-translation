@@ -154,13 +154,13 @@ As he listened to the manager’s reply, the Inspector got a sudden idea. He too
 Inspector Tanner was greatly surprised at the news. What, he wondered, could have been the business between these three, which was so secret that it could only be discussed in a private room of a somewhat shady foreign restaurant in Soho? Something dark and sinister, he feared. It was evident that all three had desired to keep the meeting a secret. Sir William had taken steps to cover his traces on the journey, and so probably had the other two. At least if they had not, they had practically denied being there. Both Austin and Cosgrove had stated explicitly that they had not seen Sir William on the day in question. Further, it must have been complicated business. Austin had been alone with his father for at least two hours on the previous evening﻿—Tanner recollected that after dinner at Luce Manor on the Sunday the men had not joined the ladies in the drawing-room﻿—and here, the very next day, an interview of three hours had been necessary. Or say two hours, excluding lunch. A lot of business could be put through in two hours. Tanner began to fear the whole affair was deeper and more complicated than he had at first supposed.
 
 ===Chinese===
-坦纳探长听到这个消息，大为吃惊。这三个人之间究竟有什么勾当，竟机密到只能躲进索霍区一家不大干净的外国馆子的包间里去商量？只怕是阴晦见不得人的事。显而易见，三方面都想瞒住这次会面。威廉爵士在路上已着意掩去行踪，那两位多半也一样。退一步说，就算没有，他们也实际上等于否认到过那里——奥斯汀和科斯格罗夫都曾明确声明，案发当天没有见过威廉爵士。再者，这桩勾当想必还不简单。头一天晚上，奥斯汀已同他父亲单独相处了至少两个钟头——坦纳记得，那个星期日在卢斯庄园吃过晚饭后，男客们没有到客厅去陪女眷——可第二天，竟还须密谈三个钟头。就算除去午饭，只算两个钟头吧。两个钟头能办成多少事啊。坦纳开始担心，这整桩案子比他起初设想的更深、更缠杂。
+坦纳探长听到这个消息，大为吃惊。这三个人之间究竟有什么勾当，竟机密到只能躲进索霍区一家不大干净的外国馆子的包间里去商量？只怕是阴晦见不得人的事。显而易见，三方面都想瞒住这次会面。威廉爵士在路上已着意掩去行踪，那两位多半也一样。退一步说，就算没有，他们也实际上等于否认到过那里——奥斯汀和科斯格罗夫都曾明确声明，那一天没有见过威廉爵士。再者，这桩勾当想必还不简单。头一天晚上，奥斯汀已同他父亲单独相处了至少两个钟头——坦纳记得，那个星期日在卢斯庄园吃过晚饭后，男客们没有到客厅去陪女眷——可第二天，竟还须密谈三个钟头。就算除去午饭，只算两个钟头吧。两个钟头能办成多少事啊。坦纳开始担心，这整桩案子比他起初设想的更深、更缠杂。
 
 ===Original===
 He questioned all of the staff who had come in contact with the three men, without result, until he came to the restaurant porter who had called the taxi. Here he had more luck than is usual in such inquiries. The taxi had been taken from a neighbouring rank, and the porter recollected the driver, whom he had called several times previously. He was an elderly, wizened man, clean-shaven and with white hair.
 
 ===Chinese===
-他把同那三位有过接触的店员挨个问了一遍，一无所获，直到问起替那趟车叫车的餐馆门房，才交了好运——这样的查访里算是难得的运气。车是从近旁一个候客点叫的，门房还记得那位司机，先前已叫他过好几回车。那是位上了年纪的干瘦汉子，脸刮得精光，头发全白了。
+他把同那三位有过接触的店员挨个问了一遍，一无所获，直到问起替那趟车叫车的餐馆门房，才交了好运——这样的查访里算是难得的运气。车是从近旁一个候客点叫的，门房还记得那位司机，先前已叫过他好几回车。那是位上了年纪的干瘦汉子，脸刮得精光，头发全白了。
 
 ===Original===
 After slipping a coin into the porter’s eager hand, Tanner walked to the rank. The driver of the third car answered the description. Tanner accosted him civilly, explaining who he was.

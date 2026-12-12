@@ -1,11 +1,3 @@
-To 
-
- Harrow School, 
-
- as I remember it, when I had the 
-
- honour to wear “The Harrow Hat.”
-
 ===Original===
 To 
 
@@ -494,7 +486,7 @@ I could only stare, and Mansel gave a short laugh.
 
 我只能干瞪眼，曼塞尔短促地笑了一声。
 
-「我也照直说了吧，」他说。*他拿走的那些信，是阿黛尔写给我的。*
+「我也照直说了吧，」他说。「*他拿走的那些信，是阿黛尔写给我的。*」
 
 ===Original===
 “Oh, my God,” said Hanbury.
@@ -788,7 +780,7 @@ The eastern sky was pale, but it was yet very dark.
 
 「好吧，」我说。
 
-这时卸托运行李正卸得火热，码头上满是要脚夫，在灯光里跑来跑去，动静大而出活少：行李又正从我们头顶上荡来荡去，我便赶紧拧上油箱盖，在车里坐定。
+这时卸托运行李正卸得火热，码头上满是脚夫，在灯光里跑来跑去，动静大而出活少：行李又正从我们头顶上荡来荡去，我便赶紧拧上油箱盖，在车里坐定。
 
 汉伯里提起提篮，跟着上了车。
 
@@ -1026,8 +1018,6 @@ This was Poganec: and I well remember remarking how fantastic a picture it made,
 
 这便是波加内克了：我清楚地记得自己当时惊叹，这景象是何等奇幻的一幅图画——月光遍洒于它四周，所有窗户都敞着，间间屋里灯烛荧然。
 
----
-
 ===Original===
 It was, I suppose, ten minutes before Mansel came to a window upon the first floor.
 
@@ -1114,7 +1104,7 @@ His cousin looked away.
 
 「你们没有收到索钱的勒索？」
 
-他那位堂兄把目光移开了。
+他那位表亲把目光移开了。
 
 「没有，」他轻声说。「钱我已备好了：这是我能做到的全部。」他伸出一只发颤的手。「那口五斗柜里放着五千镑票子的钞票。他们只消来开口。可他们——他们不来。」
 
@@ -1184,11 +1174,11 @@ The other shook his head.
 ===Chinese===
 「因为我需要一双放开的手。若是战斗与杀戮帮得上忙，这两样我都决意去干：可若每撞一扇门都得先去申请一张拘票，那我便一样也干不成。我们是六个带武器的人：我们知道如何协同行事；也不怕露天宿在雨里。把警察叫来，我们便全无用武之地了。」
 
-「说得是，」他的堂兄点头道。「警察帮不上忙。」他向后躺下，阖上眼。「可他们既不为钱而来，你们也一样无能为力。」
+「说得是，」他的表亲点头道。「警察帮不上忙。」他向后躺下，阖上眼。「可他们既不为钱而来，你们也一样无能为力。」
 
 「我知道他们就是为钱而来，」曼塞尔说。
 
-「面对事实吧，」他的堂兄说。「她被掳走至今七十个钟头，勒索无一字。面对事实吧，约拿：等你看清了它们的全貌，再回来劝我打消把脸冲着墙等死的念头。」
+「面对事实吧，」他的表亲说。「她被掳走至今七十个钟头，勒索无一字。面对事实吧，约拿：等你看清了它们的全貌，再回来劝我打消把脸冲着墙等死的念头。」
 
 ===Original===
 There was a dreadful silence, broken only by Daphne’s sobs.
@@ -1216,7 +1206,7 @@ Major Pleydell was speaking.
 “If they don’t make a demand, he’ll lose his mind. He hasn’t slept since she went. His hair was grey on Tuesday, and yesterday it was white. If they’d only hold her to ransom, he wouldn’t care. If they asked a million, he wouldn’t care a damn. We might not be able to pay it, but he’d know she was safe and sound. But when the hours go by and there’s no demand﻿—”
 
 ===Chinese===
-对他的堂兄隐瞒实情，无异于扣住清水不给垂死之人：可他又怎能承认，对方提出奉还夫人的对象是他，*而不是她的丈夫*？任他怎样解释，这一事实都必在最沉稳的心里搅起疑云：对他堂兄眼下那种心境的人，这分明是毒药。
+对他的表亲隐瞒实情，无异于扣住清水不给垂死之人：可他又怎能承认，对方提出奉还夫人的对象是他，*而不是她的丈夫*？任他怎样解释，这一事实都必在最沉稳的心里搅起疑云：对他表亲眼下那种心境的人，这分明是毒药。
 
 普莱德尔少校又说话了。
 
@@ -1252,7 +1242,7 @@ The box was a doll’s-house business, cut out of the gatepost itself, with a sl
 ===Chinese===
 前门还敞着，我们一窝蜂冲出了门厅。
 
-曼塞尔喊汉伯里和我带上工具和一支手电，顾不得自己的跛行——他一条腿落了大战时的枪伤——沿车道把他堂兄远远甩在了身后。
+曼塞尔喊汉伯里和我带上工具和一支手电，顾不得自己的跛行——他一条腿落了大战时的枪伤——沿车道把他表亲远远甩在了身后。
 
 他难得做出令我无从索解的举动：可这一回我懵住了，因为我和他一样清楚，门上的信箱必定空空如也。然而不容细想，汉伯里已带着工具去了，我便从口袋里摸出一支手电，跟在他身后跑。
 
@@ -1308,8 +1298,6 @@ Ten minutes later he returned, to say that the latter was asleep.
 
 十分钟后他回来说，后者已经睡下了。
 
----
-
 ===Original===
 A brief council was held the next morning at a quarter to twelve, and the moment I entered the bedroom I saw with half an eye that the patient was a new man. He spoke with eagerness, and the grey look was out of his face. His sister sat beside him, with shining eyes.
 
@@ -1320,7 +1308,7 @@ All were agreed that the sum demanded was fantastic and that the letter be ignor
 “I thought that was coming,” he said. “You were ever a dark horse, Jonah, and dark horses train alone. But tell me where I can find you and send me word when you can.”
 
 ===Chinese===
-第二天上午十一点一刻，开了一个简短的会议；我一进寝室便一眼看出，病人已判若两人。他说话急切，脸上的灰败褪尽了。他妹妹坐在旁边，双眼发亮。
+第二天上午十一点三刻，开了一个简短的会议；我一进寝室便一眼看出，病人已判若两人。他说话急切，脸上的灰败褪尽了。他妹妹坐在旁边，双眼发亮。
 
 没有争执，事事都依了我们的主张。
 
@@ -1802,8 +1790,6 @@ Then﻿—
 
 「为什么不信？」曼塞尔说。「敌人既知道我们在这儿，你尽管打赌，他不会放过劳斯。这不就对了。我说过劳斯或许有用，我说对了。他方才刚好为罗斯·诺布尔效了一回劳。说不定明天，就该为我们效劳了。」
 
----
-
 
 ===Original===
 My room and Mansel’s shared a small balcony, and that night Tester waked me by putting his nose on my arm. I was up in an instant, for the dog was plainly uneasy and I feared that something was wrong. As I passed barefoot to the window, I saw that the light was burning in Mansel’s room.﻿ ﻿…
@@ -1822,8 +1808,6 @@ I stole back to bed.
 很久很久，他一动也不动，末了终于抬起头来；狗奔过去时，他把它抱进了怀里。
 
 我悄悄溜回床上。
-
----
 
 
 ===Original===
@@ -1952,11 +1936,9 @@ He paused there, to pour himself some ale: and, when he had drunk, he lighted a 
 
 「现在听着。
 
-「一望见他，我便确信，我们要找的正是此人。他在我料定能找到他的地方，而且脱不了身，因为他有一只轮胎瘪了。可是开场五分钟里，他把傻子演得那样精采，以致*违背了我清醒的判断*，我的疑心竟渐渐撑不住，我只得跟自己较劲，才把它勉强留住。随后他出了个破绽。极轻微的一个，我想他也没料到我看见了。他做了一件事，一件戴圆硬领的教士绝不会做的事：他抬起双手，仿佛要正一正领带。」
+「一望见他，我便确信，我们要找的正是此人。他在我料定能找到他的地方，而且脱不了身，因为他有一只轮胎瘪了。可是开场五分钟里，他把傻子演得那样精彩，以致*违背了我清醒的判断*，我的疑心竟渐渐撑不住，我只得跟自己较劲，才把它勉强留住。随后他出了个破绽。极轻微的一个，我想他也没料到我看见了。他做了一件事，一件戴圆硬领的教士绝不会做的事：他抬起双手，仿佛要正一正领带。」
 
 说到这里他停了停，给自己斟了些麦酒；喝过之后，又点上一支烟。
-
----
 
 
 ===Original===
@@ -2031,7 +2013,7 @@ Two minutes later we left in Major Pleydell’s car: Mansel was driving, while t
 ===Chinese===
 可乔治和我抢在他前头，趁他还在楼梯上，已把前门敞开。
 
-表兄弟二人低语了片刻，随后曼塞尔转向我们。
+表亲二人低语了片刻，随后曼塞尔转向我们。
 
 「那人就在波加内克，」他说。「我们必须即刻赶去。」
 
@@ -2059,7 +2041,7 @@ To our surprise, he bade Major Pleydell “Goodbye.”
 
 「还有，多谢之至，」他说。「你办得漂亮极了。」
 
-「但愿那一切都是真的，」他表兄说。
+「但愿那一切都是真的，」他表亲说。
 
 ===Original===
 “So do I,” said Mansel. “So long.”
@@ -2190,8 +2172,6 @@ For those of Hanbury and Mansel I cannot answer, but I know that I was thinking 
 这时便是动一动、开开灯，也尽可放心了：可我们一样也没做，只是继续屏息站着，各人忙着各人的心事。
 
 汉伯里与曼塞尔想的是什么，我无从代答；我只知道自己想的，既非摆在眼前的行程，也非曼塞尔如此漂亮赢到手的秘密。我想的是，一个人的嗓音，竟能照出他心肠的颜色：因为那嗓音是劳斯的嗓音，那腔调，却属于一个狠毒凶恶的人。
-
----
 
 
 ===Original===
@@ -2392,7 +2372,7 @@ How many houses there were I could not tell, for they were irregularly built and
 
 「我看不出我们还能有什么办法，」我说，「除非先弄清是哪一家。总不能单凭一个人从那围院里出来，就拔腿去追。这当然可疑，可我们拢共不过六个人，在拿到更多凭据之前——」
 
-「先生，」贝尔说，「就是这个人。*他当年在迪耶普的码头上待过。*」
+「先生，」贝尔说，「就是这个人。*他当时就在迪耶普的码头上。*」
 
 ## IV The Castle of Gath / 四 加斯城堡
 
@@ -2474,7 +2454,7 @@ Going as slowly as I dared, with the tail of my eye I watched the car draw abrea
 
 ===Chinese===
 
-我正诧异他的举动，人群挪动起来，随即四下散开。于是我望见一顶眼熟的软帽——是曼塞尔，罗利坐在他身旁，驾着一辆劳斯莱斯。后面跟着卡森。
+我正诧异他的举动，人群挪动起来，随即四下散开。于是我望见一副眼熟的车头引擎盖，还有曼塞尔，罗利坐在他身旁，驾着一辆劳斯莱斯。后面跟着卡森。
 
 这样的相逢，本是我求之不得的，因为我正绞尽脑汁，想寻个法子找到曼塞尔，告诉他眼下的动静。然而，虽则遇得这样凑巧，我却不敢做半点暗号，因为凯斯梅特的下巴总搁在肩上回望，我若要捕捉曼塞尔的目光，便逃不过他的目光。
 
@@ -2664,7 +2644,7 @@ Then﻿—
 
 我惊得目瞪口呆，险些从树枝上跌下去；随即我明白，方才还觉得那样刻薄的运气，此刻正干干净净地落进我们掌心。
 
-「有人走漏了风声，」凯斯梅特说。「她把话传到了老妈那里，大个子威利（Big Willie）到了拉斯。」
+「有人走漏了风声，」凯斯梅特说。「她把话传到了『老妈』那里，大个子威利（Big Willie）到了拉斯。」
 
 片刻的沉默。
 
@@ -2790,7 +2770,7 @@ As the car thrust forward﻿—
 
 这情景是否刺得我天生的机灵醒了过来，我说不上；我只知道，趁他和凯斯梅特上车的当口，我看见眼前——就在我脚下——一个再不会来的机会。
 
-车身是封闭的，车篷是固定的：路又窄，司机掉头的当口，正把他掌管的这部车带到我悬身的正下方。落上车顶，于我是天下第一等容易事；而一旦趴在上面，虽说车上没有行李栏杆，我却能攥住司机头顶那道车篷的边沿，因为那里立着一块唤作『遮阳板』（sun-visor）的挡板，正好遮住我的双手。
+车身是封闭的，车篷是固定的：路又窄，司机掉头的当口，正把他掌管的这部车带到我悬身的正下方。落上车顶，于我是天下第一等容易事；而一旦趴在上面，虽说车上没有行李栏杆，我却能攥住司机头顶那道车篷的边沿，因为那里立着一块唤作「遮阳板」（sun-visor）的挡板，正好遮住我的双手。
 
 说时迟，那时快，我在枝上侧身坐起；趁车末一趟兜回来的一刻，我轻手轻脚踏上它的车顶，全指望胶底鞋不出声响。转眼间我已趴平——不然那树枝早把我扫了下来——再一刻，我已牢牢攥住那道边沿，靠它稳住身子，不至于滑落。
 
@@ -2842,7 +2822,7 @@ A yard or so from the gateway Bunch brought the car to rest. As he did so, his p
 
 「没事吧？」我听见他说。
 
-「OK，」对方应道，开了那扇小门。罗斯·诺布尔和凯斯梅特走了进去。
+「妥了，」对方应道，开了那扇小门。罗斯·诺布尔和凯斯梅特走了进去。
 
 ===Original===
 
@@ -3052,7 +3032,7 @@ And, since I cannot better the bookseller’s description of the place, I will s
 > 愿意依照第七页的平面图走这七英里的游客，将受到大大的报答，因为这地点是独一无二的，而这建筑物被摆在一座山的边缘上，看起来是一座真正的「空中城堡们」。很容易相信，伟大的国王在他的短促的歇息里乐于居留此地，与少数几位受信任的侍从们做伴，寻得安静与爽神，更不必说获得未来光荣的灵感。
 > 但是一个人既然发现它从远处看是这样美，不去拜访一下内部便可惜了。此事可在星期三与星期六、两点至四点之间做到，须得现今主人的许可，即—— ——地方的—— ——伯爵。
 > 各房间的拜访是在一位管理员们的看守之下做成，他以礼貌满足智慧。
-> 我们现在由一道深深的拱洞进入一座美好的庭院，它的中央有一个水盆。一道泉水在盆中升起，成一道小瀑布流过庭院，又从一道较小的拱洞底下流去。让我们跟随它。看哪，我们来到在一座美丽的台地，那里花朵吹放，它沿着城堡们的南侧展开全体的长度，每一端的一座圆塔不计算在内。在这里我们像是站立在某些大地的边上，因为绿色的峭壁直直地落下去，小瀑布像一张弓似的在它上面弯过去。这是城堡们的水的供给。
+> 我们现在由一道深深的拱洞进入一座美好的庭院，它的中央有一个水盆。一道泉水在盆中升起，成一道小瀑布流过庭院，又从一道较小的拱洞底下流去。让我们跟随它。看哪，我们来到一座美丽的台地，那里花朵吹放，它沿着城堡们的南侧展开全体的长度，每一端的一座圆塔不计算在内。在这里我们像是站立在某些大地的边上，因为绿色的峭壁直直地落下去，小瀑布像一张弓似的在它上面弯过去。这是城堡们的水的供给。
 
 ===Original===
 
@@ -3069,7 +3049,7 @@ And, since I cannot better the bookseller’s description of the place, I will s
 > 随后的曾是国王的接待室。挂毯是值得注目的。
 > 从这里我们走进一条石头回廊。当国王在的时候，无疑这里有卫士们，因为回廊是在庭院的角上，而国王的房间们正要开始。这条回廊通入西南塔，该塔不予展示且已被现代化，另有一道阶梯从它下去，到那花朵吹放的台地。
 > 现在我们来到南正面与国王的房间们。这些是未加触动们。
-> 第一间是又一同的前厅。
+> 第一间是又一间的前厅。
 > 然后我们进入王家的餐厅。挂毯非常精美。游客将会观察到这房间并不大，因为国王不曾在这里款待过一位客人。
 
 ===Original===
@@ -3085,7 +3065,7 @@ And, since I cannot better the bookseller’s description of the place, I will s
 > 我们现在步入了国王寝宫。这是非常庄严的。华丽大床的绯红帷幔、华贵的家具与挂毯、磨光木雕们的富丽，全都反映着「最后的骑士」已去的威严。
 > 接下来是国王密室。
 > 从这里我们进入王后寝宫，它与国王的相像，但当然较少壮丽。帷幔是紫色的。
-> 随后来了又一同王后使用的日间房间，我们于是再进入一间前厅，然后走进入一条多石的回廊，它与第一条在一切方面都相似。
+> 随后来了又一间王后使用的日间房间，我们于是再进入一间前厅，然后走进入一条多石的回廊，它与第一条在一切方面都相似。
 > 东南塔不予展示。
 
 ===Original===
@@ -3124,7 +3104,7 @@ Presently Mansel spoke again.
 
 少顷，他叹了口气。
 
-「人有许多该感恩的事，」他说。随即又道：「但愿他们容她在『花朵吹放的美丽露台』上走动。」
+「人有许多该感恩的事，」他说。随即又道：「但愿他们容她在『花朵吹放的美丽台地』上走动。」
 
 汉伯里和我一言不发，因为实在无可措辞。
 
@@ -3278,7 +3258,7 @@ She was standing on the little terrace, with her hands on the balustrade. Whethe
 
 我尽可以细写它的地势，但那只是浪费笔墨，因为我没有那支能唤出奇迹的笔，而我们望见的，正是一个奇迹。
 
-只消说一句便够：悬崖的立面被『延长』进了城墙，而加斯，便是戴在一座无人能够攀援的危岩头上的冠冕。
+只消说一句便够：悬崖的立面被「延长」进了城墙，而加斯，便是戴在一座无人能够攀援的危岩头上的冠冕。
 
 肉眼给我们看来的，就是这些。
 
@@ -3380,7 +3360,7 @@ This was brief, for Mansel was a man of few words.
 
 ===Chinese===
 
-日落时分，我们与另外两队在岔路口会合；不出一个钟头，我们已在拉斯坐下用晚饭。
+日落时分，我们与其他人在岔路口会合；不出一个钟头，我们已在拉斯坐下用晚饭。
 
 饭后，卡森和罗利带着一封信动身去波加内克。
 
@@ -3722,7 +3702,7 @@ To ignore him was out of the question: we were less than a hundred yards off. If
 
 毫无疑问，我们的行踪是为人所知的；但不管怎样，曼塞尔的车一掠过那条岔道，便有一个汉子从灌木丛里立起，走到路边，目送着车影消失。
 
-对他视而不见是办不到的：我们离他不到一百码。他若拔腿跑，我们就非追不可；何况我们是他三个人对一个。我们或许可以想法子把他甩脱，可人一钻进树林就必定暴露自己的路线；除非让他先跑出一大截，否则这样的失手立刻就会惹人疑心——坐探未必看得出来，可等他一报告，罗斯·诺布尔立时便知。
+对他视而不见是办不到的：我们离他不到一百码。他若拔腿跑，我们就非追不可；何况我们是三个人对一个。我们或许可以想法子把他甩脱，可人一钻进树林就必定暴露自己的路线；除非让他先跑出一大截，否则这样的失手立刻就会惹人疑心——坐探未必看得出来，可等他一报告，罗斯·诺布尔立时便知。
 
 「把他弄上车，」乔治说。「只有这个办法。」
 
@@ -3743,8 +3723,6 @@ He did not attempt to struggle; but I held him as I had seized him, till Bell ha
 直到那时我才看清，此人竟是朱特。
 
 他没有试图挣扎；但我照起初扼住的架式按着他，直到贝尔把他的脚踝和手腕捆在了一处。随后我们从他口袋里缴下一支手枪，把他搁在车厢底板上。我们本打算就这么由他去，可他对我们行事的那一番批评实在难听，不多时我们便拿一把棉纱头堵上了他的嘴。
-
----
 
 
 ===Original===
@@ -4095,8 +4073,6 @@ The contented mien of the servants, if nothing else, showed that the world was t
 
 哪怕别的且不论，单看仆人们那副心满意足的气色，便知道这世界又干净了几分。
 
----
-
 
 ===Original===
 By half past one the next morning all of us, except Bell, were standing upon the roof of the Castle of Gath.
@@ -4210,7 +4186,7 @@ That the steps would offer an entrance we had great hope, for the bookseller’s
 
 转眼一条绳已经垂下，曼塞尔和乔治顺绳而下。
 
-我们满心希望那台阶能给我们一个入口，因为书商那本指南压根没提什么门，只说台阶是打『石头回廊』里出来的。
+我们满心希望那台阶能给我们一个入口，因为书商那本指南压根没提什么门，只说台阶是打「石头回廊」里出来的。
 
 ===Original===
 Carson and I stood like statues, he holding the signal cord and I with the rope in my hand.
@@ -4256,7 +4232,7 @@ It was our belief that if we could reach the gallery we should have the control 
 
 最后，*王室套房的窗子独享整个天地*，因为夹峙台地的两座塔楼向它亮出的都是空墙。城堡其他任何一面，都谈不上有这等好处。
 
-七扇窗中哪一扇最好下手，我们说不好，但道理提示，离阿黛尔最近的那扇该先试。我们推想，那扇窗该属于一间前厅，前厅便直通『石头回廊』。
+七扇窗中哪一扇最好下手，我们说不好，但道理提示，离阿黛尔最近的那扇该先试。我们推想，那扇窗该属于一间前厅，前厅便直通「石头回廊」。
 
 我们相信，只要能进到回廊，便握住了我们要的控制权，因为据我们判断，谁进塔楼都绕不开回廊，除非从屋顶经我们发现锁着的那道门下来。这个信念后来证明不误：回廊是塔楼的钥匙，谁占住回廊，谁就攥住了阿黛尔。唯有一桩我们不曾疑心，那就是进回廊另有一条路，书商那本指南对此只字未提。
 
@@ -4454,7 +4430,7 @@ Five minutes later we stood again in the antechamber and when we had opened a ca
 
 五分钟后我们重又站到前厅里，等我们推开一扇窗、寻到绳索之后，这里再无一物能表明——更不用说暗示——我们进过任何别的房间。
 
-「现在要家伙，」曼塞尔说，「然后接汉伯里下来。卡森原地不动。咱们要闹出魔鬼一样的动静，叫他见人就开始。」我攀上去，尽快把话传到。
+「现在要家伙，」曼塞尔说，「然后接汉伯里下来。卡森原地不动。咱们要闹出魔鬼一样的动静，叫他见人就开枪。」我攀上去，尽快把话传到。
 
 ===Original===
 The time was now half past three: the stars were no more to be seen, and rain had begun to fall. This to our liking, for now any footprints we had made above or below would be wiped out: but the wet was against our foothold, and, as I came back, I slipped on the windowsill.
@@ -4568,7 +4544,7 @@ I put up a hand, but Mansel caught my arm. *Someone was pounding upon the other 
 Together we stared at the oak.
 
 ===Chinese===
-曼塞尔把锁硬拽下来时，锁舌插着的那根铁嵌条也一并脱出。这嵌条是一道假门框，顺着门的全长贴在石头上。它既已挪位，我们便看见门在对面上着上下两道闩。门闩都插进石头里，可嵌条一去，我们便够得着它们，稍一拨弄，就能把它们从间眼里退出来，把门打开。
+曼塞尔把锁硬拽下来时，锁舌插着的那根铁嵌条也一并脱出。这嵌条是一道假门框，顺着门的全长贴在石头上。它既已挪位，我们便看见门在对面上着上下两道闩。门闩都插进石头里，可嵌条一去，我们便够得着它们，稍一拨弄，就能把它们从闩眼里退出来，把门打开。
 
 我举起一只手，曼塞尔却一把抓住我的手臂。*有人正在门的另一面捶打。*
 
@@ -4590,7 +4566,7 @@ Then came Adèle’s clear voice.
 
 「是我，亲爱的，」曼塞尔说。「稍等一下，还有——」
 
-「*不，不*，」阿黛尔喊道。「*站住。留在原地别动。罗斯·诺布尔就在我身边。他说你要是开了那扇门，就会失去你的佳偶。*」
+「*不，不*，」阿黛尔喊道。「*站住。留在原地别动。罗斯·诺布尔就在我身边。他说你要是开了那扇门，就会输掉这场较量。*」
 
 ## VI The Love of a Lady / 六 一位淑女的爱
 
@@ -4608,7 +4584,7 @@ And this shows how fine was the stuff of which Mansel was made, for, though our 
 
 说实在的，时运这突如其来的一跤，摔得我晕头转向，我直挺挺瞪着那扇门，像丑角瞪着一条怪鱼；待我转向走过我们这边的汉伯里，他脸上是一片空白，活像一位棋手，再有两步便要赢下全局，却猛然看出对手只需一步。
 
-这便见出曼塞尔的质料有多精良：我们的沮丧，比起他心头必定翻搅的苦涩来，算不得什么，可他除了扬一场眉毛，没有露出半点动气的形迹；更要紧的是，转眼之间，他已有一步救回全局的棋。
+这便见出曼塞尔的质料有多精良：我们的沮丧，比起他心头必定翻搅的苦涩来，算不得什么，可他除了扬一扬眉毛，没有露出半点动气的形迹；更要紧的是，转眼之间，他已有一步救回全局的棋。
 
 ===Original===
 
@@ -4798,7 +4774,7 @@ We saw the dawn come in and the day draw to its close: we heard the drip of the 
 
 这话说得不错。
 
-的确，随后的十六个钟头是我平生熬过的最坏的时光。如今想起，我没有一次不打寒噤；在我们烦躁不安的感官里，它们更像是十六天。没有缘由，我们不敢露头：缘由也始终没有送上门来。雨下个不停，我们虽轮流从拱洞守望，围院里不见人影，据我所知，对面的台地也无人踏足。台地我们控制不了，除非躺进门下的水道里：那又危险，因为水声闹得耳朵失灵，我们很可能来不及退走便被发觉。好在大门自己还有个锁眼，我们守在那里听时，我想谁也别想打门前经过而不叫我们听见脚步。
+的确，随后的十六个钟头是我平生熬过的最坏的时光。如今想起，我没有一次不打寒噤；在我们烦躁不安的感官里，它们更像是十六天。没有缘由，我们不敢露头：缘由也始终没有送上门来。雨下个不停，我们虽轮流从拱洞守望，庭院里不见人影，据我所知，对面的台地也无人踏足。台地我们控制不了，除非躺进门下的水道里：那又危险，因为水声闹得耳朵失灵，我们很可能来不及退走便被发觉。好在大门自己还有个锁眼，我们守在那里听时，我想谁也别想打门前经过而不叫我们听见脚步。
 
 我们看着黎明进来，看着白日收尾：听着雨的滴沥和风的叹息：仅此而已。
 
@@ -5036,7 +5012,7 @@ Mansel was speaking low.
 
 ===Chinese===
 
-「*时间？*」罗斯·诺布尔嚎道。「*时间？*」只有你们这种白肝的孬种，越狱才需要时间。邦奇！庞特！」他大吼。「把那—— ——车开出来。去帮他们的忙，你们这—— ——。要是不能在这块天杀的石头脚底下把她拿下，我就赤手空拳把你们的脑袋从脖子上拧下来。」
+「*时间？*」罗斯·诺布尔嚎道。「*时间？*只有你们这种白肝的孬种，越狱才需要时间。邦奇！庞特！」他大吼。「把那—— ——车开出来。去帮他们的忙，你们这—— ——。要是不能在这块天杀的石头脚底下把她拿下，我就赤手空拳把你们的脑袋从脖子上拧下来。」
 
 威胁的话还没有发完，凯斯梅特已经没影了。我能听见他唤邦奇的声音，像鬼附了体。
 
@@ -5062,7 +5038,7 @@ Here came voices from the courtyard, and almost at once I saw figures about the 
 
 「现在上这些楼梯：会把你带进一间屋子。你的化妆箱在那里。尽快换掉衣裳。一换完，立刻回来。」
 
-这时围院里传来人声，我几乎立刻看见车边的人影。车停在拱洞当中——那道拱洞通向城堡大门，正对着我们脚下这一道。车同我们一样待在深影里，围院却满是亮光。所以我分辨不出那些人影是谁，但过了一会儿，我听出了罗斯·诺布尔的声音。我想车还没备好，因为任凭有人发疯似的摇着摇柄，引擎就是不肯发动。另一个——我想是凯斯梅特——正笨手笨脚往油箱里灌酒精。……
+这时庭院里传来人声，我几乎立刻看见车边的人影。车停在拱洞当中——那道拱洞通向城堡大门，正对着我们脚下这一道。车同我们一样待在深影里，庭院却满是亮光。所以我分辨不出那些人影是谁，但过了一会儿，我听出了罗斯·诺布尔的声音。我想车还没备好，因为任凭有人发疯似的摇着摇柄，引擎就是不肯发动。另一个——我想是凯斯梅特——正笨手笨脚往油箱里灌汽油。……
 
 ===Original===
 
@@ -5462,7 +5438,7 @@ Before me Mansel sat easily, leaning back in his chair. His hair was wet and rum
 
 我拼命想收拢我的心智，因为若说何曾需要清明的头脑来救局，此刻最是需要；可我的脑子偏偏不听使唤；我记得当时在想，我们这幅图画何其古怪，马克西米利安国王若能看见这样一班人马装点他的私宴，又该何等惊讶。
 
-我面前，曼塞尔从容地坐着，身子后仰。他的头发湿着，乱着，没有硬领，也没有领带。浅色的斜纹呢外套竖起领子拢在颈边，衬得他再好看不过，一抹安静的微笑正照亮他俊美的脸。我左边，阿黛尔端坐：脸色红润，因为那头剪短了的脆发，她像一幅旧画里俊美的少年。她穿一件浅黄褐色的裙子，白丝绸镶着纤细的手腕和喉咙。那双可爱的手搁在乌黑光洁的橡木上，令人难忘。我右边，深深陷在国王的大椅里，坐着罗斯·诺布尔。一支手枪摆在他面前：另一支握在右手里。他那庞大的身躯照旧松垮着，那张大脸灰白虚胖，同我初见他时一样。他纹丝不动，仿佛一尊石雕的粗蠢神像。那对眼睑照例几乎掩住了他的眼睛，一抹淡淡的笑，挂在人的嘴上——那是我见过的最残忍的一张嘴。
+我面前，曼塞尔从容地坐着，身子后仰。他的头发湿着，乱着，没有硬领，也没有领带。浅色的斜纹呢外套竖起领子拢在颈边，衬得他再好看不过，一抹安静的微笑正照亮他俊美的脸。我左边，阿黛尔端坐：脸色红润，因为那头剪短了的脆发，她像一幅旧画里俊美的少年。她穿一件浅黄褐色的裙子，白丝绸镶着纤细的手腕和喉咙。那双可爱的手搁在乌黑光洁的橡木上，令人难忘。我右边，深深陷在国王的大椅里，坐着罗斯·诺布尔。一支手枪摆在他面前：另一支握在右手里。他那庞大的身躯照旧松垮着，那张大脸灰白虚胖，同我初见他时一样。他纹丝不动，仿佛一尊石雕的粗蠢神像。那对眼睑照例几乎掩住了他的眼睛，一抹淡淡的笑，挂在那张嘴上——那是我见过的最残忍的一张嘴。
 
 ===Original===
 
@@ -6018,7 +5994,7 @@ But for Adèle, Mansel and I would have sallied and might well, I think, have es
 
 瀑布绳剩下的约莫六十英尺长，我们已把它备好，以助脱身。倘若我们能上得屋顶，无疑便能抵达山嘴；可我们没有攀爬的工具，两处烟囱我也都试过了，都是琢石砌成，只有很小的孩子才能钻得上它们的通道。
 
-若不是为了阿黛尔，曼塞尔和我早就杀出去，而且我想十有八九能逃脱。那条通道纵然处于火力之下，至少总该有俯瞰围院的窗子透光，为了抵达大门，我们愿意冒很大的险。可这样的险，我们不敢让阿黛尔来担。在这一点上，我想我们是明智的。除非把我们饿到投降，罗斯·诺布尔勒索的指望已成泡影：因而我们一旦杀出去，这家伙留我们性命便毫无好处——可损失却大得很，因为他很清楚，我们见了他就会开枪。再加上我们新近把他激怒得空前未有，你便明白，怀里差不多抱着个阿黛尔去闯那样的刀山，是万万谈不上的。
+若不是为了阿黛尔，曼塞尔和我早就杀出去，而且我想十有八九能逃脱。那条通道纵然处于火力之下，至少总该有俯瞰庭院的窗子透光，为了抵达大门，我们愿意冒很大的险。可这样的险，我们不敢让阿黛尔来担。在这一点上，我想我们是明智的。除非把我们饿到投降，罗斯·诺布尔勒索的指望已成泡影：因而我们一旦杀出去，这家伙留我们性命便毫无好处——可损失却大得很，因为他很清楚，我们见了他就会开枪。再加上我们新近把他激怒得空前未有，你便明白，怀里差不多抱着个阿黛尔去闯那样的刀山，是万万谈不上的。
 
 ===Original===
 
@@ -6036,7 +6012,7 @@ So far as my memory serves me, this was how the note ran:
 就我记忆所及，信是这样写的：
 
 > 乔治。
-> 绳索已被割断。我们困在密室与寝宫里，阿黛尔已在我们手中。有一条走廊连接两条石头回廊，俯临围院。你们明日进攻——星期五，天黑后半小时。同前番一样，先上屋顶：直趋西南塔中的那扇门：守住它：然后朝国王密室的窗子放下三条绳：绳一就位，便*佯攻*。佯攻之法：向走廊的一扇窗放下梯子，失手打碎玻璃。把佯攻仔细演练，须持续一分钟。佯攻进行之际，你们用其中一条绳把阿黛尔拉上去：带她沿屋顶疾走，把她缒到山嘴上，携她奔树林：钱多斯与我随后。除看守城堡的人不算，我想罗斯·诺布尔是孤身一人——你们拦车时逃脱的那些人除外。把整个进攻筹划到万分仔细：绝不容失败。
+> 绳索已被割断。我们困在密室与寝宫里，阿黛尔已在我们手中。有一条走廊连接两条石头回廊，俯临庭院。你们明日进攻——星期五，天黑后半小时。同前番一样，先上屋顶：直趋西南塔中的那扇门：守住它：然后朝国王密室的窗子放下三条绳：绳一就位，便*佯攻*。佯攻之法：向走廊的一扇窗放下梯子，失手打碎玻璃。把佯攻仔细演练，须持续一分钟。佯攻进行之际，你们用其中一条绳把阿黛尔拉上去：带她沿屋顶疾走，把她缒到山嘴上，携她奔树林：钱多斯与我随后。除看守城堡的人不算，我想罗斯·诺布尔是孤身一人——你们拦车时逃脱的那些人除外。把整个进攻筹划到万分仔细：绝不容失败。
 
 ===Original===
 
@@ -6348,7 +6324,7 @@ Mansel shrugged his shoulders.
 
 曼塞尔耸了耸肩。
 
-「咱们得设法弄清楚，」他说。「要是咱们能把它压得够重。……
+「咱们得设法弄清楚，」他说。「要是咱们能把它压得够重。……」
 
 ===Original===
 Then I saw that, with four counterweights, each, let us say, of the weight of the table and lift, these two would seem as much fixed as though they had beneath them a girder to hold them in place﻿—*until there was laid upon them a burden three times their own weight*; but that if we could manage to load them to this extent the table would sink through the floor and open a way of escape.
@@ -6439,8 +6415,6 @@ And on the hearth lay George Hanbury, with his wrists and his ankles bound and a
 这地方是一间厨房，只是多年不曾当厨房用了。巨大的壁炉还在，烤肉叉的链条垂着，炉栅大得像个草料架，供得起一打大块的肉。五扇上了护窗板的大窗朝向庭院，同一面墙上还有一道门洞，门前的台阶上沾着泥。
 
 而炉膛前的地上躺着乔治·汉伯里，手腕脚踝都被捆着，嘴里堵着布团。
-
----
 
 
 ===Original===
@@ -6617,8 +6591,6 @@ As we swung round﻿—
 
 「我看见枪火了，」汉伯里说。「*就在屋顶上。*」
 
----
-
 
 ===Original===
 I ran full tilt into Rowley, who was standing at the foot of the ladders, with a cord in his hand.
@@ -6770,9 +6742,9 @@ We, therefore, turned to the door in the western wall of the porch, for Casemate
 ===Chinese===
 不过，从门廊到阿黛尔那里怎么走，我们虽然几乎一无所知，手上却握着一条宝贵的线索。
 
-当初凯斯梅特被罗斯·诺布尔吆喝着去『把车开出来』的时候，他必定是以最快的速度赶到了门廊。而照书商那本指南，他最短的路径是下大楼梯（Grand Staircase）、横穿庭院。*可凯斯梅特没有穿过庭院。*因此事情明明白白：那条路是封死的。
+当初凯斯梅特被罗斯·诺布尔吆喝着去「把车开出来」的时候，他必定是以最快的速度赶到了门廊。而照书商那本指南，他最短的路径是下大楼梯（Grand Staircase）、横穿庭院。*可凯斯梅特没有穿过庭院。*因此事情明明白白：那条路是封死的。
 
-于是我们转向门廊西墙上的那道门，因为凯斯梅特正是从那里出来的，它便也就能领我们回到『石头回廊』。
+于是我们转向门廊西墙上的那道门，因为凯斯梅特正是从那里出来的，它便也就能领我们回到「石头回廊」。
 
 ===Original===
 I could set down our passage in detail, for I remember most clearly every step that we took. The hopes and fears which attended us, the sudden shocks of thankfulness and dismay, the waves of suspense, and relief﻿—all these are engraved upon my memory as letters cut upon a stone. But I think that such a recital would be out of place, for only those that were there could find it moving, and I have not the mind or the skill to trick it out.
@@ -6798,7 +6770,7 @@ The need for caution was now paramount.
 We stood at the enemy’s elbow, and he did not know we were there. We had our hand almost upon him; but he had his hand on Adèle. He was unready, but we did not know the ground. If we could strike before he could, the game was ours: but if we were to be behindhand, we had better be sitting at Lass with our hands in our lap.
 
 ===Chinese===
-这地方一副卫兵室的模样，而且我敢肯定它就是干这个用的，因为一扇小门直通一道旋梯，人若往上走便到屋顶，若往下走，*便到了『石头回廊』*。这正是西南塔楼的楼梯。
+这地方一副卫兵室的模样，而且我敢肯定它就是干这个用的，因为一扇小门直通一道旋梯，人若往上走便到屋顶，若往下走，*便到了「石头回廊」*。这正是西南塔楼的楼梯。
 
 就这样，我们破门闯进了那座戒备深严的主堡——长长六天来，它一直奚落着我们和我们的一切作为。
 
@@ -6816,7 +6788,7 @@ George stood fast in the lobby, ready to shoot at sight: Bell and Rowley stole t
 It was dark in the gallery, for all its five doors were shut, but a pale smear of light was betraying the threshold of the door which led to the terrace steps. That gave us our bearings at once, but, if there was someone there, we could not see him, and the silence all about us was that of death.
 
 ===Chinese===
-后来我们发现，塔楼里有三套居室，每套两间，卧室带浴室，修葺得十分齐整。阿黛尔发信号的那扇窗属于居中的那套，正如她告诉我们的，那套居室的门开进『石头回廊』。
+后来我们发现，塔楼里有三套居室，每套两间，卧室带浴室，修葺得十分齐整。阿黛尔发信号的那扇窗属于居中的那套，正如她告诉我们的，那套居室的门开进「石头回廊」。
 
 好半天我们像野兽一样蹲伏着，竖起耳朵；可什么声音也听不见。随后曼塞尔低声下令，我们开始行动。……
 
@@ -6863,8 +6835,6 @@ Two minutes later we had proved the truth to the hilt.
 两分钟后，我们把底细查了个透彻。
 
 *三套居室全都空着，通屋顶的门关着。罗斯·诺布尔带着囚徒和所有人马，撤到了对面的塔楼。*
-
----
 
 
 ===Original===
@@ -7089,8 +7059,6 @@ Before we had gained the Closet, the door had been shut.
 
 我们还没走到密室，那扇门已经关上了。
 
----
-
 
 ===Original===
 The windows of the Closet were still open, as was the trapdoor, and the room was full of sweet air and the murmur of the water below.
@@ -7306,7 +7274,7 @@ When I looked back through the grill, there was still no one to be seen; so, qui
 
 我就这样来到了门廊。
 
-围院里空无一人，令我宽慰的是，屋顶上也没有。起初我觉得奇怪，随即想起我苏醒时，原先放在台地上的那条绳子已不见了；既然没有绳子我就没法从窗口下来，派哨兵自然纯属多余。
+庭院里空无一人，令我宽慰的是，屋顶上也没有。起初我觉得奇怪，随即想起我苏醒时，原先放在台地上的那条绳子已不见了；既然没有绳子我就没法从窗口下来，派哨兵自然纯属多余。
 
 我立刻蹿到大门前，抽开粗大的门闩。然后挪开挡着铁栅的护窗板，回头瞥了一眼，拉开那扇大门扇，跨了出去。
 
@@ -7326,7 +7294,7 @@ I glanced at my watch.
 
 ===Chinese===
 
-大门的事让我有点不安：要成我的事，它得敞到惹人注目的地步；可这偏偏是开小差的凯斯梅特必定要极力避免的。不过，他也至多只能把它带上，而就在我站着盘算的当口，新鲜的西北风替我把这桩事接了过去。在风的拨弄下，那扇沉重的门扇极缓极缓地动起来，不多时便荡开老远，任谁往围院里一望，都断不会错过它诉说的故事。
+大门的事让我有点不安：要成我的事，它得敞到惹人注目的地步；可这偏偏是开小差的凯斯梅特必定要极力避免的。不过，他也至多只能把它带上，而就在我站着盘算的当口，新鲜的西北风替我把这桩事接了过去。在风的拨弄下，那扇沉重的门扇极缓极缓地动起来，不多时便荡开老远，任谁往庭院里一望，都断不会错过它诉说的故事。
 
 这一切本来都不坏：等他的同伙开始纳闷凯斯梅特去了哪里，一个绝妙的答案正迎面瞪着他们。可我突然一阵害怕，唯恐凯斯梅特本人突然醒转，死而复生似的爬起来，给那些好打听的朋友一个更妙的答案。曼塞尔说过他一小时内「保险」醒不了；但很可能要过一个钟头，我们才敢对他的还魂之虞掉以轻心。而在这里，头一回——想必是恐惧生恐惧——我开始为东南塔楼里的局面担心起来。
 
@@ -7368,7 +7336,7 @@ Five rooms I entered, but, though I rummaged desperately, I could not light on s
 
 门内是一间屋子，分明是门房。
 
-窗子离地有相当一段高度，两侧各有台阶，通向壁龛里凿出的两个座位，守门人坐在那儿，可以舒舒服服地守望山嘴。窗子对面有一道门，锁眼里插着钥匙。我立刻猜到它通往看守人的屋子，至少通往他们此刻被关的屋子，因为我毫不怀疑他们已被锁进自己的住处，而那住处必定离大门不远、听得见门口动静。第三道门敞着，露出一条过道和一道楼梯，都是石头砌的。……
+窗子离地有相当一段高度，两侧各有台阶，通向壁龛里凿出的两个座位，守门人坐在那儿，可以舒舒服服地守望山嘴。窗子对面有一道门，锁眼里插着钥匙。我立刻猜到它通往看管人的屋子，至少通往他们此刻被关的屋子，因为我毫不怀疑他们已被锁进自己的住处，而那住处必定离大门不远、听得见门口动静。第三道门敞着，露出一条过道和一道楼梯，都是石头砌的。……
 
 我进了五间屋子，翻箱倒柜地好一阵急搜，却连一英尺绳子也找不到，退一步说，任何能顶替的东西也没有。不敢再耽搁，我决意回去，从一张床垫上撕下蒙面布，扯成布条，用布条捆凯斯梅特。
 
@@ -7386,7 +7354,7 @@ It was the bookseller of Lass.
 
 于是我匆匆赶回门廊，但在穿到对面墙那道门前去之前，自然先探出头去，查看路上有无危险。
 
-屋顶上空无一人，可围院里站着一个上了年纪的人，离我十来步远。他背对着我，那身衣裳的剪裁不是英国式样；他一转头，我看见眼镜腿架在他耳朵上方。他分明走了热，帽子拿在手里，正揩着脸，但他安详地、饶有兴味地环顾四周，像一个下了力气、又对所得回报心满意足的人。
+屋顶上空无一人，可庭院里站着一个上了年纪的人，离我十来步远。他背对着我，那身衣裳的剪裁不是英国式样；他一转头，我看见眼镜腿架在他耳朵上方。他分明走了热，帽子拿在手里，正揩着脸，但他安详地、饶有兴味地环顾四周，像一个下了力气、又对所得回报心满意足的人。
 
 他突然转过身来，我一眼认出了他。
 
@@ -7968,7 +7936,7 @@ At first Punter could not speak. Then he put a hand to his temples and moistened
 
 庞特晕头晕脑地看着他。然后他指了指我。
 
-「他把凯斯梅特宰了，」他傻乎乎地说。「瞧他那身—— ——的烟灰。」
+「他把凯斯梅特宰了，」他傻乎乎地说。「瞧他那身—— ——的衣裳。」
 
 这可怜虫分明是在把心思说出声，可罗斯·诺布尔没心情收这份礼。他没有真动手打，只是抓住他的双肩猛摇，摇得他面如死灰，我真以为他脑浆都要摇散了。然后把他往塔楼墙上一摔，骂了句骇人的粗话，逼问实情。
 
@@ -8204,7 +8172,7 @@ Punter looked round.
 
 ===Chinese===
 
-「自杀馆」（Suicide 'All），」邦奇说。「可他不会大白天闯一把。他知道——」
+「自杀馆（Suicide 'All），」邦奇说。「可他不会大白天闯一把。他知道——」
 
 「不，他会，」罗斯·诺布尔说。「他决计不会干等十个钟头、由着他的威利们挨淋受潮。他会带上两个仆人，排成一列，直冲上来。」
 
@@ -8246,7 +8214,7 @@ A prudent silence succeeded this horrid threat, which was not so much spoken as 
 
 这句狠话与其说是说出来的，不如说是狺狺咆出来的，预示着先前那股驾驭着这怪物的心境又回来了；之后是一阵识相的沉默。至于我，我倒宁愿他回到那又冷又黑的情绪里去，因为他此刻的态度透着一股肥熟懒散的自信，令我比方才加倍地绝望。
 
-「我要把他卖掉，」罗斯·诺布尔说。「把他吊在围院的一堵墙上——挂牌示卖……两只脚上各挂一只桶——就像他们教『波基』（Poky）想起自己『银行』名字的那一手。他若不肯把自己赎回去，我料想威利们一看见那些秤砣，自会动脑子。等不到喊到保留价，我料想『货物』就会求他改主意了。」
+「我要把他卖掉，」罗斯·诺布尔说。「把他吊在庭院的一堵墙上——挂牌示卖……两只脚上各挂一只桶——就像他们教『波基』（Poky）想起自己『银行』名字的那一手。他若不肯把自己赎回去，我料想威利们一看见那些秤砣，自会动脑子。等不到喊到保留价，我料想『货物』就会求他改主意了。」
 
 「可是罗斯，你听我说，」庞特道。「他们手头不会有现钱付账，我们哪等得起？那个该死的药剂师——」
 
@@ -8368,7 +8336,7 @@ In this affliction of spirit I again and again forgot my bodily distress. This w
 
 那一个钟头的煎熬，我永远无法描摹。
 
-我知道曼塞尔会来，也知道他会在天黑前来。他绝不会等上十个钟头才动身救我：卡森也必须有人救，免得一头走进陷阱。他手里的绳子不够从崖壁下去——山嘴是他唯一的路。所以他一定会来……在光天化日之下……一路上来到林子……他一来，就是死路。两百码开外就能望见他的身影，任凭什么伎俩也救不了他闯不过埋伏。也根本无处使伎俩。林子茂密，山嘴上除了四五棵树，光秃秃一览无余。我对他不抱希望；就算抱了，罗斯·诺布尔那副神气也会把它掐死：这位审慎的化身，正揣着手、剑归了鞘，只等他的敌人上门。
+我知道曼塞尔会来，也知道他会在天黑前来。他绝不会等上十个钟头才动身救我：卡森也必须有人救，免得一头走进陷阱。他手里的绳子不够从崖壁下去——山嘴是他唯一的路。所以他一定会来……在光天化日之下……一路上来到林子……他一来，就是死路。两百码开外就能望见他的身影，任凭什么伎俩也救不了他逃过埋伏。也根本无处使伎俩。林子茂密，山嘴上除了四五棵树，光秃秃一览无余。我对他不抱希望；就算抱了，罗斯·诺布尔那副神气也会把它掐死：这位审慎的化身，正揣着手、剑归了鞘，只等他的敌人上门。
 
 他中弹之后的事，我竭力不去想。
 
@@ -8414,7 +8382,7 @@ At last the storm blew itself out, and, after a decent silence, Rose Noble turne
 
 这些话若叫我冒火，我想它们也叫他自己动了气。
 
-他和我一样清楚：我们既夺不了城堡、又占不住林子，曼塞尔只能把全部家当押在救阿黛尔上；他也清楚，曼塞尔一墩又一墩地赢，尽管这局牌不是他挑的，张张牌都做了记号——*曼塞尔仍旧能赢下那一墩……赢下这一局、这一场、赢得所有……只要他安坐城堡，让我和卡森去碰运气*。他想贬低的这个人，十四天里办成了罗斯·诺布尔本人认为办不到的三桩伟业：先是从一瓶干草里捞出一根针，继而夺下一座货真价实的巴士底，最后从狮子口里夺回了他的心上人。他想把曼塞尔说小，却失败了，因为事实跟他作对，他手里没有半点材料好搭他的案子。这份贫乏叫他恼怒；这些话若能收回，我想他是肯收回的。可既然收不回，他便破口咒骂起来，用污秽渎神的字眼痛诋曼塞尔，把自己鼓捣得怒不可遏——我想是因为他知道，每一句咒骂，都无异于把自己身上的疮进一步亮给人看。
+他和我一样清楚：我们既夺不了城堡、又占不住林子，曼塞尔只能把全部家当押在救阿黛尔上；他也清楚，曼塞尔一墩又一墩地赢，尽管这局牌不是他挑的，张张牌都做了记号——*曼塞尔仍旧能赢下那一墩……赢下这一局、这一场、赢得所有……只要他安坐城堡，让我和卡森去碰运气*。他想贬低的这个人，十四天里办成了罗斯·诺布尔本人认为办不到的三桩伟业：先是从干草堆里捞出一根针，继而夺下一座货真价实的巴士底，最后从狮子口里夺回了他的心上人。他想把曼塞尔说小，却失败了，因为事实跟他作对，他手里没有半点材料好搭他的案子。这份贫乏叫他恼怒；这些话若能收回，我想他是肯收回的。可既然收不回，他便破口咒骂起来，用污秽渎神的字眼痛诋曼塞尔，把自己鼓捣得怒不可遏——我想是因为他知道，每一句咒骂，都无异于把自己身上的疮进一步亮给人看。
 
 这场表演从头到尾，邦奇装睡，庞特一动不动，我自然照旧躺着——脚一捆上，我连动也动不了。
 
@@ -8566,7 +8534,7 @@ To this I demurred, but he brushed my protests aside.
 
 「听着，」他说。「他们把我抬进去，撂在塔楼中间那间屋的一张床上。他们收走我的手枪和刀，锁进一口橱柜，还带走了钥匙。*随后他们锁上了每一道门——只除了通屋顶的门，和我躺着那间的门。*这一下乔治和仆人们就全完了，他们当时在小祈祷室里，正安分地等候时机。然后他们把阿黛尔铐在我的床柱上；她从手铐里滑脱了，他们又改铐她的脚踝。然后罗斯·诺布尔坐下来看守我——坐在床脚的一把椅子上。阿黛尔后来告诉我，他一只手从没离开过口袋，一双眼睛从没离开过我的脸。……你能想出比这更绝的绝境，我倒想听听。
 
-「后来那位『医生』出现了，话没说上三十句，罗斯·诺布尔就出了屋。我起身要跟，阿黛尔差点又把那条腿弄断。她猛地坐起，忘了脚踝还拴在床腿上。多亏我及时把她接住。……
+「后来那位『医生』出现了，话没说上三十个字，罗斯·诺布尔就出了屋。我起身要跟，阿黛尔差点又把局搅黄了。她猛地坐起，忘了脚踝还拴在床腿上。多亏我及时把她接住。……
 
 ===Original===
 
@@ -8612,7 +8580,7 @@ To this I demurred, but he brushed my protests aside.
 
 「下绳子之前，我把它还给了贝尔，仓促之间，忘了讨回来。
 
-「唉，别无办法。我退下去，盯住掩护你，然后去接卡森和贝尔。恐怕这一耽搁叫你吃了大苦头：我不得不小心，退到很远处同他们会合，回来时自然连一根树枝也不敢踩断。不过我想，这样也许反倒好：那一阵疾跑已让我的手不稳，万一我失手，或别的环节出了岔，你在他们手里就是一件上好的人质，而我独个儿对付三个。
+「唉，别无办法。我退下去，看准了你的藏身处，然后去接卡森和贝尔。恐怕这一耽搁叫你吃了大苦头：我不得不小心，退到很远处同他们会合，回来时自然连一根树枝也不敢踩断。不过我想，这样也许反倒好：那一阵疾跑已让我的手不稳，万一我失手，或别的环节出了岔，你在他们手里就是一件上好的人质，而我独个儿对付三个。
 
 「其余的你都知道了。」他站起身，舒舒服服伸了个懒腰。「好了，你要是走得动，我们就上辆车，回阿黛尔那儿去。卡森和贝尔正在挖一座坑，我想这事就交给他们——也把他交给他们。跟你说实话，我不想再见到他。见到他，会勾起一些不该对死者起的心思。以他的路数，他是位了不起的人物；倘若他有我这般的帮手，早把我从地图上抹掉了。他手下没有一个顶用的仆人——他们四处拖他后腿：他几乎是孤身作战：即便这样，也动用了我们六个人、使尽浑身解数，才把他扳倒。」
 
@@ -8634,7 +8602,7 @@ When I was in the courtyard, I stopped and sounded the horn. Before its echoes h
 
 曼塞尔从那扇窗条活动得了的窗子爬了进去，两分钟后，他拉开大门扇，我把车开了进去。
 
-车进围院，我停车按了喇叭。回声未绝，祈祷室的一扇窗扉已经打开，汉伯里探出头来。
+车进庭院，我停车按了喇叭。回声未绝，祈祷室的一扇窗扉已经打开，汉伯里探出头来。
 
 ===Original===
 
@@ -8879,7 +8847,7 @@ She slipped from the bed to the floor, buried her face in her hands and shook li
 
 她从床上滑到地板，双手埋住脸，抖得像一片叶子。
 
-「我面对不了，」她狂乱地说。「三天前我还承受得起，如今太迟了。两天前，我世界的面貌改变了。是我们一同改变的，约拿，你和我。可我们改变它的时候，也把一副轭套上了自己的脖颈。……拿五十万个世界来换，我也不肯回头——我们的轭是我的骄傲与荣光，是女人戴过的最可爱的珍宝。他们本来要给我刺青，约拿——要把你的名字刺在我背上。我巴不得上天让他们真刺了：可那也及不上我们两天前一同套上的这副轭。而如今我得驮着……我们的轭……独自一个。……两个人分担时，它轻若无物。它没有分量。我本会日夜戴着它，生活反倒因它在而更觉轻盈。可独自一个，约拿……*独自一个*。脖上架着磨盘，我怎能抬头？共轭的伴去了，我怎能抬起心来？」
+「我面对不了，」她狂乱地说。「三天前我还承受得起，如今太迟了。两天前，我世界的面貌改变了。是我们一同改变的，约拿，你和我。可我们改变它的时候，也把一副轭套上了自己的脖颈。……拿五千万个世界来换，我也不肯回头——我们的轭是我的骄傲与荣光，是女人戴过的最可爱的珍宝。他们本来要给我刺青，约拿——要把你的名字刺在我背上。我巴不得上天让他们真刺了：可那也及不上我们两天前一同套上的这副轭。而如今我得驮着……我们的轭……独自一个。……两个人分担时，它轻若无物。它没有分量。我本会日夜戴着它，生活反倒因它在而更觉轻盈。可独自一个，约拿……*独自一个*。脖上架着磨盘，我怎能抬头？共轭的伴去了，我怎能抬起心来？」
 
 ===Original===
 Great beads of sweat were standing on Mansel’s brow: but his voice, though low, was steady as it had ever been.
@@ -8935,8 +8903,6 @@ Then he took a case from his pocket and straightened his back.
 
 「我得打一针，」他说。「请去看看那间屋子可已备妥，再抬一扇窗板或随便什么能抬他的东西进来。」
 
----
-
 ===Original===
 “You see,” said George, “it was like this. I knew it was a chance in a million, but there was the car waiting, and the bookseller ready to help. I would have gone to Innsbruck, for I hadn’t much hope of Lass. ‘Can there any good thing come out of Nazareth?’ But my father’s a doctor, you know, and I knew we were up against time﻿—haemorrhage. You don’t die of the wound: you die of the loss of blood. I tell you, I had next to no hope.﻿ ﻿…
 “All the way I kept wondering how I could smother the rumours my action was going to start. Call in a doctor, and you always open the sluice. When I thought of the flood behind, my foot went out to the brake. It amounted to this﻿—I was putting all our shirts on the rankest outsider that ever was saddled up. Then I thought of the shock his death would be to Adèle and the awful look in your face as we carried him in.﻿ ﻿…
@@ -8974,7 +8940,7 @@ Then he took a case from his pocket and straightened his back.
 
 「随后拉赫尔发出一声像苏打虹吸壶放气似的动静，把他那份捡了起来。……
 
-「唉，他家附设着一间小诊所。动手术要用的东西一应俱全，唾手可得。没有布欣格，他本来就毫无指望——从 *A* 到 *Z* 忘了个干净。可布欣格是懂行的。他叫来纸笔，开出一张单子。写完又从头核对一遍：然后把它交给拉赫尔，吩咐他『把那些东西搬上车』。五分钟后，我们在隔两条街的一家药房门口接上了他。」
+「唉，他家附设着一间小诊所。动手术要用的东西一应俱全，唾手可得。没有布欣格，他本来就毫无指望——从头到尾忘了个干净。可布欣格是懂行的。他叫来纸笔，开出一张单子。写完又从头核对一遍：然后把它交给拉赫尔，吩咐他『把那些东西搬上车』。五分钟后，我们在隔两条街的一家药房门口接上了他。」
 
 ===Original===
 “You’ve saved his life,” said I.
@@ -9024,11 +8990,11 @@ Until these grim rites were over, I could not rest, for, if dead men can tell no
 When we left the thicket, we took with us Punter and Bunch and cast them into the kitchen which they had turned into a gaol. When they saw their quarters, the two looked ready to burst: but, if they disliked their fortune, they had only themselves to thank. I do not suppose that hospitality was ever shown so grudgingly or taken so ill, but, though we hated their presence, we thought it wise not to enlarge them until we should leave the castle for good and all.
 
 ===Chinese===
-他回病房之后，乔治也带着拉赫尔动身，开车送他去拉斯，我们便把凯斯梅特的尸体抬上第二辆车，贝尔、罗利和我一路开上林子。在那里，我们把这厮安放进一个杀人犯所配得的安宁：我指望他在我们有生之年都躺得安稳，因为尽管想尽办法，我们也没法起出我的刀，只得让死者背上还牢牢钉着这份『文件』下葬。
+他回病房之后，乔治也带着拉赫尔动身，开车送他去拉斯，我们便把凯斯梅特的尸体抬上第二辆车，贝尔、罗利和我一路开上林子。在那里，我们把这厮安放进一个杀人犯所配得的安宁：我指望他在我们有生之年都躺得安稳，因为尽管想尽办法，我们也没法起出我的刀，只得让死者背上还牢牢钉着这份「文件」下葬。
 
 这些阴惨的仪式不完，我安不下心来：死人固然不会讲故事，尸体自己却会说话，我打定主意不冒一丝风险。乔治很快就回来了，所见相同，我们四个人发疯似的苦干，直到事情办完。
 
-离开林子时，我们带上了庞特和邦奇，把他们扔进他们曾改作牢房的那间厨房。一见自己的住处，那两位气得快要炸开：可他们若嫌这命运不好，只能怪他们自己。我想待客从未有过这般不情不愿、做客从未有过这般恼恨交加的，可我们虽然厌恶他们在跟前，却认定，在彻底弃堡而去之前，不给他们扩充地盘才是上策。
+离开林子时，我们带上了庞特和邦奇，把他们扔进他们曾改作牢房的那间厨房。一见自己的住处，那两位气得快要炸开：可他们若嫌这命运不好，只能怪他们自己。我想待客从未有过这般不情不愿、做客从未有过这般恼恨交加的，可我们虽然厌恶他们在跟前，却认定，在彻底弃堡而去之前，不放他们自由才是上策。
 
 ===Original===
 We then set the caretakers free.
@@ -9050,7 +9016,7 @@ The debt we owe to that man can never be paid. He had a heart of gold. Most brav
 ===Chinese===
 那天下午乔治开车去拉斯接拉赫尔，顺路从旅店里取回我们留着等回程用的那几件行李，又放出话去，说曼塞尔砸伤了脚，躺在一间农舍里，大有失去一条腿之虞，替拉赫尔撒好了口径的种子。我们把他送到拉斯以下几英里的一处岔道口，约定次日十点在那里碰头。
 
-书商则斩钉截铁，拒绝让我们送他一程。他坚称，他仍照来时的样子回去，才合我们的利益——如此方能未雨绸缪，一口咬定外头纵有风浪，也绝不与加斯城堡相干。他的女管家是个出了名的长舌妇，知道他那天本打算去城堡走走：因此任何凶险的流言，必定会径直传到他耳边，而他只要能撇清自己与干系，便能将流言一举扑灭。他坐过一回我们汽车一事也不难解释：汉伯里在岔路口遇上了他，正自狼狈，他便提出带汉伯里去外科医生的家。
+书商则斩钉截铁，拒绝让我们送他一程。他坚称，他仍照来时的样子回去，才合我们的利益——如此方能未雨绸缪，一口咬定外头纵有风浪，也绝不与加斯城堡相干。他的女管家是个出了名的长舌妇，知道他那天本打算去城堡走走：因此任何凶险的流言，必定会径直传到他耳边，而他只要能撇清自己与这场风波的干系，便能将流言一举扑灭。他坐过一回我们汽车一事也不难解释：汉伯里在岔路口遇上了他，正自狼狈，他便提出带汉伯里去外科医生的家。
 
 我们欠此人的恩情，永远偿不清。他有一副金子般的心。极其勇敢、缜密、善解人意，他投身我们这桩险事，如同投身自己的事，而且我想，他甘愿被绑上火刑柱，也决不肯说半句让我们为难的话。两位外科医生的沉默是我们买下的，连同他们的医术：看管人是惧于刑责：唯独书商守口如瓶、倾其所有，只因为他喜欢我们，而且我敢肯定，不曾指望分文报答。
 
@@ -9078,8 +9044,6 @@ Then the mists parted, and they said he would live.
 
 而后云开雾散，他们说他会活下来了。
 
----
-
 ===Original===
 “I think,” said Buchinger, “that he will recover fast. If all goes well, he can leave his bed in a fortnight, and in another week you may drive him home. But not before that. Tomorrow morning I shall return to Innsbruck, but shall visit him twice in each week until he is well. No doubt you will kindly convey me in one of your cars. Dr. Rachel must still attend him twice in the day: but, when a week has gone by, once in the day will do. I have told Miss Adèle that now his servant may very well take the night watch, and, if you do not want another patient upon your hands, I recommend you to insist that this is done.”
 Here something touched his leg, and we both looked down to see Tester wagging his tail.
@@ -9100,7 +9064,7 @@ I never saw the dog so use any other stranger, and he would not look at Rachel, 
 I do not seek to magnify his instinct, but, well as we knew him, these things astonished us all, and, if speech was denied him, he had, I think, another and finer faculty.
 
 ===Chinese===
-我从未见过这狗如此对待任何别的生人，而拉赫尔任凭满腔热忱，它连看也不看他一眼。凭着这份毫不含糊的识辨，他的一举一动如出一辙。我们在『石头回廊』里给他安了一只箱子，自曼塞尔中弹那天起，他就像只老鼠似的守在那里，最远只到台地为止——通往台地的门为他也为我们敞开着。他从不试图闯进病房，可无论昼夜，只要那扇门一开，他总是起身细听，焦灼地审视进出诸人的脸色。那黑色的三天里，日日如此。之后他便出门走动、自在逍遥，只在我们就寝时才回箱中去。后来终于到了那一天，曼塞尔要见他；我走到门口要出去寻他，他却早站在门槛上，一只前爪抬着，眼睛里是在寻求确认——确认他信以为真的事。
+我从未见过这狗如此对待任何别的生人，而拉赫尔任凭满腔热忱，它连看也不看他一眼。凭着这份毫不含糊的识辨，他的一举一动如出一辙。我们在「石头回廊」里给他安了一只箱子，自曼塞尔中弹那天起，他就像只老鼠似的守在那里，最远只到台地为止——通往台地的门为他也为我们敞开着。他从不试图闯进病房，可无论昼夜，只要那扇门一开，他总是起身细听，焦灼地审视进出诸人的脸色。那黑色的三天里，日日如此。之后他便出门走动、自在逍遥，只在我们就寝时才回箱中去。后来终于到了那一天，曼塞尔要见他；我走到门口要出去寻他，他却早站在门槛上，一只前爪抬着，眼睛里是在寻求确认——确认他信以为真的事。
 
 我无意夸大他的本能，可尽管我们知他甚深，这些事仍令我们人人惊奇，而且我想，他虽然被剥夺了言语，却另有一种更精微的官能。
 
@@ -9155,8 +9119,6 @@ Still the days went by, and no one troubled us: the visits were paid, and the wo
 
 ===Chinese===
 日子就这样一天天过去，没有人来搅扰我们：那几趟探望一一完毕，世人似乎毫无察觉：我们这份古怪的共同遗产，成了一种愉快的习惯：在阿黛尔的爱里，曼塞尔日见好转。
-
----
 
 ===Original===
 I was sitting on the terrace one morning, on a cushion of one of the cars, looking at the exquisite prospect and finding much virtue in sloth, when a hand came to rest upon my shoulder, and there was Adèle.
@@ -9293,8 +9255,6 @@ Then she put her hand to my lips.
 
 随后她把手贴上我的唇。
 
----
-
 ===Original===
 On the last day we spent at the castle, the bookseller came, by arrangement, to bid us “goodbye.”
 We made much of him, as was natural, but, when we had talked for a while and he had broken his fast, he begged us to let him ramble from room to room, “for my great desire,” he said, “was to make my guide pages more full, and never again shall I have an occasion like this.”
@@ -9345,7 +9305,7 @@ When we had finished our inspection and found all well, I sent Carson down, with
 ===Chinese===
 处处看不出我们住过的痕迹。
 
-我们在前厅造成的损坏已修缮完毕，餐厅里的弹孔均已堵平，打破的窗玻璃也换上了新的。各屋都已打扫干净，地板亮得像玻璃，床铺都撤了被褥：用过的床单亚麻归了看管人，由那妇人洗净交回库房：零碎的垃圾杂物，前一夜已运走，沉进我们所知道的一条十里外的河里。
+我们在前厅造成的损坏已修缮完毕，餐厅里的弹孔均已堵平，打破的窗玻璃也换上了新的。各屋都已打扫干净，地板亮得像玻璃，床铺都撤了被褥：用过的床单亚麻归了看管人，由那妇人洗净交回库房：零碎的垃圾杂物，前一夜已运走，沉进我们所知道的一条十英里外的河里。
 
 我们查看完毕，见诸事妥帖，我便打发卡森带着特斯特下去，装完劳斯莱斯最后的行李，独自一人到屋顶上走了半个钟头。
 
@@ -9400,7 +9360,7 @@ Adèle’s arm left my shoulders and came to rest upon his.
 
 「我们的梦，」阿黛尔轻声道。「我们美丽、闪亮的梦。是你把它给了我们，亲爱的。留着那些信，你便把它给了我们。你的力量是它的荣光，你的温柔是它的生命。」
 
-「信是你写的，」曼塞尔说。「正因如此，我才那样爱它们。我从未想过有朝一日要烧掉它们。……可我也从未想过，你会拿另一样东西来换给它们——一样进不到言语里的东西，阿黛尔，万代都要羡慕我的东西，任何窃贼都偷不走的东西。」
+「信是你写的，」曼塞尔说。「正因如此，我才那样爱它们。我从未想过有朝一日要烧掉它们。……可我也从未想过，你会拿另一样东西来顶替它们——一样进不到言语里的东西，阿黛尔，万代都要羡慕我的东西，任何窃贼都偷不走的东西。」
 
 阿黛尔的手臂离开我的肩，落到他的肩上。
 
@@ -9435,11 +9395,9 @@ Five minutes later the Rolls stole up the spur and into the wood.
 
 随后她回到她的爱人身边，我把他们留给了流水的絮语、月光的清辉，和对面群山那纹丝不动的羽翎。……
 
-不多时他们上到『石头回廊』：我在他们身后关上门，一言不发地随他们下到庭院。
+不多时他们上到「石头回廊」：我在他们身后关上门，一言不发地随他们下到庭院。
 
 五分钟后，劳斯莱斯悄悄爬上山嘴，驶进林子。
-
----
 
 ===Original===
 On the following day George Hanbury and I would have returned to Villach, if not to Town: but this Mansel would not hear of, and, when he discovered our proposal, Adèle and his cousins rose up in pleasant indignation against our leaving their roof.
@@ -9461,11 +9419,9 @@ Adèle and Mansel took up the thread of life as though they had never let it fal
 I think this will show how very fine was their temper, how brave and notable their style. Handsome in all they did, in this supreme ordeal they gave full measure, and I like to think that with that same full measure it shall one day be measured to them again.
 
 ===Chinese===
-阿黛尔和曼塞尔把生命的线头重新接起，仿佛它从未脱过手。他们若曾有过佯装，我从未看出：我与两人中任何一个单独相处时，无论言语还是眼色，都不曾提到他们在加斯城堡之间有过的那一段。的确，他们那场炽烈的奇遇，大可以从未发生过。旧日那份从容的关系又坐回了原位：他们心满意足——在世人眼里，幸福得很：他们不回避任何地方，因为那些地方于他们是柔嫩的：旁人兴之所至，他们便随往何处，骑得那样端正，那样无所萦怀，以致跟在后面的我，也沾了几分他们的勇气，觉得那些森然的栏架全不足道。
+阿黛尔和曼塞尔把生命的线头重新接起，仿佛它从未脱过手。他们若曾有过佯装，我从未看出：我与两人中任何一个单独相处时，无论言语还是眼色，都不曾提到他们在加斯城堡之间有过的那一段。的确，他们那场炽烈的奇遇，大可以从未发生过。旧日那份从容的关系又坐回了原位：他们心满意足——在世人眼里，幸福得很：他们不曾因任何话题敏感便刻意回避：旁人兴之所至，他们便随往何处，骑得那样端正，那样无所萦怀，以致跟在后面的我，也沾了几分他们的勇气，觉得那些森然的栏架全不足道。
 
 我想这足以显出他们的心境何等精纯，风骨何等勇敢而出众。他们行事无一不漂亮，在这场至高的试炼里，他们付出了足量；我乐于相信，终有一日，人们也会以同样的足量，回馈到他们身上。
-
----
 
 ===Original===
 Not for some days did I remember that we had never replaced the stone slab which had sealed the entrance to the Closet from the archway below.

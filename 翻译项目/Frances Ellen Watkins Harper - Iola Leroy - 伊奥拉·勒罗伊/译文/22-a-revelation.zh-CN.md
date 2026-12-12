@@ -10,14 +10,14 @@ It was a lovely evening for the journey. The air was soft and balmy. The fields 
 “An’ dere’s dat ole broken pot we used, ter tell ’bout de war. But warn’t ole Miss hoppin’ wen she foun’ out you war goin’ to de war! I thought she’d go almos’ wile. Now, own up, Robby, didn’t you feel kine ob mean to go off widout eben biddin’ her goodbye? An’ I ralely think ole Miss war fon’ ob yer. Now, own up, honey, didn’t yer feel a little down in de mouf wen yer lef’ her.”
 
 ===Chinese===
-这是一个宜人的赶路夜晚。空气柔和而温润，田野和树篱间处处透着花香。天上没有一丝云翳遮住月亮的清辉和星辰的璀璨。古老的树木披挂着苔藓，宛如垂落的雅致帷幔。不时有受惊的野兔从路上一掠而过，三声夜鹰和蟋蟀的啼鸣划破了夜的安宁。罗伯特静静地骑行着，饱览沿途的美景，想起少年时代在这片林子里拾坚果、采野李子的日子；他也不禁回味起后来那些年的愉快往事——那时他和丹尼尔大叔、汤姆·安德森一起参加秘密祈祷会。伊奥拉一路骑行，与琳达婶婶攀谈着，她那言语的古趣、头脑的精明，让伊奥拉听得又觉好笑又觉有味。对伊奥拉来说，这一路骑来真是其乐无穷。
 
-“罗比，你晓得这地方不？”琳达婶婶问。这时他们正路过一处旧日常去的所在。
+这是一个宜人的赶路夜晚。空气柔和而温润，田野和树篱间处处透着花香。天上没有一丝云翳遮住月亮的清辉和星辰的璀璨。古老的树木披挂着苔藓，宛如垂落的雅致帷幔。不时有受惊的野兔从路上一掠而过，三声夜鹰和蟋蟀的啼鸣划破了夜的安宁。罗伯特静静地乘车前行，饱览沿途的美景，想起少年时代在这片林子里拾坚果、采野李子的日子；他也不禁回味起后来那些年的愉快往事——那时他和丹尼尔大叔、汤姆·安德森一起参加秘密祈祷会。伊奥拉一路乘车前行，与琳达大婶攀谈着，她那言语的古趣、头脑的精明，让伊奥拉听得又觉好笑又觉有味。对伊奥拉来说，这一路乘车而来真是其乐无穷。
+
+“罗比，你晓得这地方不？”琳达大婶问。这时他们正路过一处旧日常去的所在。
 
 “我还能不晓得，”罗伯特答道，“这正是我们开最后一次祈祷会的地方。”
 
 “那儿还有咱们从前用的那只旧破罐，就着它讲打仗的事儿。可老太太发现你要去打仗那会儿，不是气得直跳脚嘛！我还当她差点儿要发疯了呢。喂，老实招来，罗比，你连声再见都不跟人家说就走掉了，心里是不是觉得有点不地道？我还真觉得老太太挺疼你的呢。来，招了吧，宝贝，你离开她那会儿，心里是不是有点蔫头耷脑的？”
-
 
 ===Original===
 “Not much,” responded Robert. “I only thought she was getting paid back for selling my mother.”
@@ -52,7 +52,8 @@ It was a lovely evening for the journey. The air was soft and balmy. The fields 
 “Well, you oughter, ef you’s mean enough to wote dat ticket ter put me back inter slavery,” was Aunt Linda’s parting shot. “Robby,” she continued, “you ’member Miss Nancy’s Jinnie?”
 
 ===Chinese===
-“哎呀，琳达婶婶，”罗伯特说，“别管他们叫黑鬼。他们是我们自己的同胞。”
+
+“哎呀，琳达大婶，”罗伯特说，“别管他们叫黑鬼。他们是我们自己的同胞。”
 
 “他们才不是我那种人。我就叫他们黑鬼，叫黑鬼就是当黑鬼讲，还是最不像话的那一号黑鬼。我家的约翰要是这么个黑鬼，我就抽他一顿，然后甩了他。”
 
@@ -62,7 +63,7 @@ It was a lovely evening for the journey. The air was soft and balmy. The fields 
 
 “没错，我倒要看看自己怎么乖乖站着挨抽。”约翰这句回答倒有股硬气。
 
-“哼，你就该挨抽，要是你下作到去投那张票、想把我重新弄回奴隶堆里去的话。”这是琳达婶婶临了甩出的一句狠话。“罗比，”她接着说，“你还记得南希小姐家的金妮不？”
+“哼，你就该挨抽，要是你下作到去投那张票、想把我重新弄回奴隶堆里去的话。”这是琳达大婶临了甩出的一句狠话。“罗比，”她接着说，“你还记得南希小姐家的金妮不？”
 
 ===Original===
 “Of course I do,” said Robert.
@@ -99,12 +100,12 @@ It was a lovely evening for the journey. The air was soft and balmy. The fields 
 “Well he ain’t too ole ter do right. He ain’t no older dan Uncle Dan’el. An’ I yered dey offered him $500 ef he’d go on dere side. An’ Uncle Dan’el wouldn’t tech it. An’ dere’s Uncle Job’s wife; why didn’t she go dat way? She war down on Job’s meanness.”
 
 ===Chinese===
+
 “有些人，我估摸着就是收买他选票的那些，给他送来了些面粉和糖。有天晚上，他老婆请了客来喝茶。他们摆了满满一桌，晚饭桌上放了好多糖，汤姆就冲着那糖去了。他往茶里搁了老大一坨。可不知怎么的味道不对，等他们细查出了什么岔子——原来人家送他的是一桶沙子，顶上薄薄铺了层糖；糖一扒拉完，底下净是沙。我头回听说这事儿，简直笑得肚子疼。这事儿太好，实在憋不住；等传扬开了，杰克气得跟三月的野兔似的。可他这是活该。”
 
-“好了，琳达婶婶，你可别对杰克大叔太苛刻了；要知道，他上了年纪啦。”
+“好了，琳达大婶，你可别对杰克大叔太苛刻了；要知道，他上了年纪啦。”
 
-“嗐，他还没老到不能行正道儿的份上。他不比丹尼尔大叔年纪大。我听说人家出 $500，要他站到他们那一边去。丹尼尔大叔碰都没碰。再说乔布大叔的老婆；她怎么就没走那条道儿？她最看不上乔布那点下作劲儿了。”
-
+“嗐，他还没老到不能行正道儿的份上。他不比丹尼尔大叔年纪大。我听说人家出五百美元，要他站到他们那一边去。丹尼尔大叔碰都没碰。再说乔布大叔的老婆；她怎么就没走那条道儿？她最看不上乔布那点下作劲儿了。”
 
 ===Original===
 “What did she do?”
@@ -120,9 +121,10 @@ It was a lovely evening for the journey. The air was soft and balmy. The fields 
 “Not a bit! he hedn’t no business ter be so shabby.”
 
 ===Chinese===
+
 “她怎么做的？”
 
-“到了选举的时候，他带回家一些面粉和肉；他对波莉婶婶说：‘老婆子，这是我拿选票换来的。’她抄起那肉和面粉，一扬手全扔出门外去，回转身来把他结结实实骂了个透。‘别人家，’她说，‘投票是为了把日子过好，你倒好，卖起自己的选票来了！老东家你还没受够吗，他这些年是怎么作践你的？这些东西不许搁在这儿。’就这么着，她说什么都不肯让那些东西留在屋里。”
+“到了选举的时候，他带回家一些面粉和肉；他对波莉大婶说：‘老婆子，这是我拿选票换来的。’她抄起那肉和面粉，一扬手全扔出门外去，回转身来把他结结实实骂了个透。‘别人家，’她说，‘投票是为了把日子过好，你倒好，卖起自己的选票来了！老东家你还没受够吗，他这些年是怎么作践你的？这些东西不许搁在这儿。’就这么着，她说什么都不肯让那些东西留在屋里。”
 
 “乔布大叔怎么着了呢？”
 
@@ -144,16 +146,16 @@ It was a lovely evening for the journey. The air was soft and balmy. The fields 
 “Dat’s so! But I ain’t got no use fer scabby sheep.”
 
 ===Chinese===
-“可是，琳达婶婶，”伊奥拉接着追问，“如果一个没受过教育的有色人种男人卖掉自己的选票是下作，那么一个有知识有头脑的白人男人去收买那张选票，岂不是更加下作？”
+
+“可是，琳达大婶，”伊奥拉接着追问，“如果一个没受过教育的有色人种男人卖掉自己的选票是下作，那么一个有知识有头脑的白人男人去收买那张选票，岂不是更加下作？”
 
 “你瞧，”罗伯特补了一句，“下作事儿并不全在我们这一边。”
 
-“这个我晓得，”琳达婶婶说，“可我管不住自己。我要我的人们把票投正，要他们把自己当回事儿。”
+“这个我晓得，”琳达大婶说，“可我管不住自己。我要我的人们把票投正，要他们把自己当回事儿。”
 
-“是啊，琳达婶婶，人家常说，每一群羊里头总免不了有一只生疥疮的。”伊奥拉说。
+“是啊，琳达大婶，人家常说，每一群羊里头总免不了有一只生疥疮的。”伊奥拉说。
 
 “说得对！可生疥疮的羊，我是半点儿用场也派不上。”
-
 
 ===Original===
 “Lindy,” cried John, “we’s most dar! Don’t you yere dat singin’? Dey’s begun a’ready.”
@@ -163,12 +165,12 @@ It was a lovely evening for the journey. The air was soft and balmy. The fields 
 Thus discoursing they had beguiled the long hours of the night and made their long journey appear short.
 
 ===Chinese===
+
 “琳迪，”约翰喊道，“咱们快到啦！你没听见那歌声吗？人家已经开唱啦。”
 
-“不打紧，”琳达婶婶说，“有时候，桶底最后那点儿酒才是最好的。”
+“不打紧，”琳达大婶说，“有时候，桶底最后那点儿酒才是最好的。”
 
 就这样一路攀谈着，他们打发了长夜漫漫的时辰，让漫漫的长路也显得短了。
-
 
 ===Original===
 Very soon they reached the church, a neat, commodious, frame building, with a blue ceiling, white walls within and without, and large windows with mahogany-colored facings. It was a sight full of pathetic interest to see that group which gathered from miles around. They had come to break bread with each other, relate their experiences, and tell of their hopes of heaven. In that meeting were remnants of broken families﻿—mothers who had been separated from their children before the war, husbands who had not met their wives for years. After the bread had been distributed and the handshaking was nearly over, Robert raised the hymn which Iola had sung for him when he was recovering from his wounds, and Iola, with her clear, sweet tones, caught up the words and joined him in the strain. When the hymn was finished a dear old mother rose from her seat. Her voice was quite strong. With still a lingering light and fire in her eye, she said:﻿—
@@ -176,7 +178,8 @@ Very soon they reached the church, a neat, commodious, frame building, with a bl
 “I rise, bredren an’ sisters, to say I’m on my solemn march to glory.”
 
 ===Chinese===
-不多时，他们便到了教堂——那是一幢整洁宽大的木架建筑，天花板是蓝色的，里里外外的墙都刷成白色，大扇的窗子镶着红木色的窗框。人们从方圆好几英里外聚拢而来，那景象看着就叫人心头酸楚、动情。他们来彼此掰饼，述说各自的经历，讲述自己对天国的盼望。聚在那里的，有破碎家庭的残枝——战前便被迫与儿女分离的母亲，多年见不着妻子的丈夫。饼分过了，握手礼也近了尾声，罗伯特起了那首圣诗——正是当年他养伤时伊奥拉为他唱过的那首；伊奥拉便以她清亮甜美的嗓音接上词句，与他同声唱和。圣诗唱罢，一位可亲的老妈妈从座位上站起身来。她的嗓音还相当洪亮，眼里犹自留着一线光、一簇火，她说道：——
+
+不多时，他们便到了教堂——那是一幢整洁宽大的木架建筑，天花板是蓝色的，里里外外的墙都刷成白色，大扇的窗子镶着红木色的窗框。人们从方圆好几英里外聚拢而来，那景象看着就叫人心头酸楚、动情。他们来彼此掰饼，述说各自的经历，讲述自己对天国的盼望。聚在那里的，有破碎家庭的残枝——战前便被迫与儿女分离的母亲，多年见不着妻子的丈夫。饼分过了，握手礼也近了尾声，罗伯特起了那首圣诗——正是当年他养伤时伊奥拉为他唱过的那首；伊奥拉便以她清亮甜美的嗓音接上词句，与他同声唱和。圣诗唱罢，一位可亲的老妈妈从座位上站起身来。她的嗓音还相当洪亮，眼里犹自留着一线光、一簇火，她说道：
 
 “弟兄们，姊妹们，我站起来，是要说：我已经踏上那通往荣耀的庄严征程。”
 
@@ -216,12 +219,12 @@ On resuming, Robert’s voice was still fuller of pathos.
 “When,” he said, “I heard that dear old mother tell her experience it seemed as if someone had risen from the dead. She made me think of my own dear mother, who used to steal out at night to see me, fold me in her arms, and then steal back again to her work. After she was sold away I never saw her face again by daylight. I have been looking for her ever since the war, and I think at last I have got on the right track. If Mrs. Johnson, who kept the boardinghouse in C﻿—﻿—, is the one who sold that dear old mother from her son, then she is the one I am looking for, and I am the son she has been praying for.”
 
 ===Chinese===
+
 又是一阵齐声的呜咽。
 
 再开口时，罗伯特的声音愈发悲怆动人。
 
-“刚才，”他说，“我听那位亲爱的老妈妈讲她的经历，就好像有人从死里复活了一般。她叫我想起我自己亲爱的母亲——当年，她也总在夜里偷偷溜出来看我，把我搂进怀里，再偷偷溜回去做她的活儿。她被卖走之后，我再没在日光下见过她的脸。打战争结束以来，我一直在寻她，我想这回总算踏上了正道儿。倘若那位在 C——— 开供膳寄宿屋的约翰逊太太，就是把那位亲爱的老妈妈从她儿子身边卖掉的人，那么，她就是我要寻的人，而我，就是她这些年一直祷告求告的儿子。”
-
+“刚才，”他说，“我听那位亲爱的老妈妈讲她的经历，就好像有人从死里复活了一般。她叫我想起我自己亲爱的母亲——当年，她也总在夜里偷偷溜出来看我，把我搂进怀里，再偷偷溜回去做她的活儿。她被卖走之后，我再没在日光下见过她的脸。打战争结束以来，我一直在寻她，我想这回总算踏上了正道儿。倘若那位在 C—— 开供膳寄宿屋的约翰逊太太，就是把那位亲爱的老妈妈从她儿子身边卖掉的人，那么，她就是我要寻的人，而我，就是她这些年一直祷告求告的儿子。”
 
 ===Original===
 The dear old mother raised her eyes. They were clear and tearless. An expression of wonder, hope, and love flitted over her face. It seemed as if her youth were suddenly renewed and, bounding from her seat, she rushed to the speaker in a paroxysm of joy. “Oh, Robby! Robby! is dis you? Is dat my pore, dear boy I’se been prayin’ ’bout all dese years? Oh, glory! glory!” And overflowing with joyous excitement she threw her arms around him, looking the very impersonation of rapturous content. It was a happy time. Mothers whose children had been torn from them in the days of slavery knew how to rejoice in her joy. The young people caught the infection of the general happiness and rejoiced with them that rejoiced. There were songs of rejoicing and shouts of praise. The undertone of sadness which had so often mingled with their songs gave place to strains of exultation; and tears of tender sympathy flowed from eyes which had often been blurred by anguish. The child of many prayers and tears was restored to his mother.
@@ -263,12 +266,12 @@ Aunt Linda was induced to stay until the next morning, and then gladly assisted 
 “Oh, Lindy,” she cried, “I’se glad from de bottom ob my heart ter see you’s all. I com’d out dere ter git a blessin’, an’ I’se got a double po’tion. De frens I war libin’ wid war mighty good ter me. Dey lib’d wid me in de lower kentry, an’ arter de war war ober I stopped wid ’em and helped take keer ob de chillen; an’ when dey com’d up yere dey brought me wid ’em. I’se com’d a way I didn’t know, but I’se mighty glad I’se com’d.”
 
 ===Chinese===
-大家劝住了琳达婶婶，留她到第二天早晨；随后她便欢欢喜喜地帮着罗伯特的母亲张罗北上的行程。那位把她收留在好客之家里的朋友们，早已深知她的可贵，如今要把她交还给儿子照管，实在是万般不舍。琳达婶婶忙前忙后，脚不点地，一肚子的好兴致直往外冒。
 
-“我说，哈丽雅特，”归途上她骑在马上说道，“你可得好好谢谢我替你寻着了孩子，因为是我拉着他跟我来赴那个大聚会的。”
+大家劝住了琳达大婶，留她到第二天早晨；随后她便欢欢喜喜地帮着罗伯特的母亲张罗北上的行程。那些把她收留在好客之家里的朋友们，早已深知她的可贵，如今要把她交还给儿子照管，实在是万般不舍。琳达大婶忙前忙后，脚不点地，一肚子的好兴致直往外冒。
+
+“我说，哈丽特，”归途上她在车里说道，“你可得好好谢谢我替你寻着了孩子，因为是我拉着他跟我来赴那个大聚会的。”
 
 “啊，琳迪，”她喊道，“看见你们大伙儿，我是打心眼儿里高兴。我上那儿，原是去领一份祝福的，谁知领了双份。先前同我住在一处的朋友们待我好极了。他们早先同我一起住在南边洼地里，战争完了以后，我就留在他们家，帮着照看孩子；后来他们搬到这边来，就把我一并带了来。我这一路走来的地方，我自己都不认得，可我太高兴，高兴自己来了这一趟。”
-
 
 ===Original===
 “Does you know dis place?” asked Aunt Linda, as they approached the settlement.
@@ -284,7 +287,8 @@ Aunt Linda was induced to stay until the next morning, and then gladly assisted 
 A bright smile overspread her face. Robert’s words reassured and gladdened her heart. She was well satisfied to have a pleasant aftermath from life on this side of the river.
 
 ===Chinese===
-“你认得这地方不？”琳达婶婶问。这时他们正走近那片聚居的村落。
+
+“你认得这地方不？”琳达大婶问。这时他们正走近那片聚居的村落。
 
 “不，真不认得。这地方在我眼里全是新的。”
 
@@ -310,6 +314,7 @@ After arriving home Linda’s first thought was to prepare dinner for her guests
 “But, Robby, ef alcohol’s so bad, w’at made de Lord put it here?”
 
 ===Chinese===
+
 到家以后，琳达头一件想的事，就是给客人们备饭。可还没动手拾掇，她先走到碗柜跟前，去取一杯自家酿的酒。
 
 “来，”她斟满三只杯子，说道，“这酒是我自个儿酿的，用的就是外头那架葡萄藤上的葡萄。你看它多清亮？尝一口。顶好的。”
@@ -318,10 +323,9 @@ After arriving home Linda’s first thought was to prepare dinner for her guests
 
 “嗐，这里头一丁点儿酒精也没有。我自个儿酿的嘛。”
 
-“可是，琳达婶婶，叫葡萄汁发酵、把它变成酒精的那条定律，可不是您定的呀。”
+“可是，琳达大婶，叫葡萄汁发酵、把它变成酒精的那条定律，可不是您定的呀。”
 
 “可是，罗比，酒精要是那么坏，主干吗把它放到世上来呢？”
-
 
 ===Original===
 “Aunt Lindy,” said Iola, “I heard a lady say that there were two things the Lord didn’t make. One is sin, and the other alcohol.”
@@ -337,9 +341,10 @@ After arriving home Linda’s first thought was to prepare dinner for her guests
 “Aunt Linda,” said Iola, “the Bible says that the wine at last will bite like a serpent and sting like an adder.”
 
 ===Chinese===
-“琳达婶婶，”伊奥拉说，“我听一位女士讲过，有两样东西不是主造的。一样是罪，另一样就是酒精。”
 
-“哎呀，琳达婶婶，”罗伯特说，“主造的东西里头，有好些样我连拿火钳去夹都不肯呢。”
+“琳达大婶，”伊奥拉说，“我听一位女士讲过，有两样东西不是主造的。一样是罪，另一样就是酒精。”
+
+“哎呀，琳达大婶，”罗伯特说，“主造的东西里头，有好些样我连拿火钳去夹都不肯呢。”
 
 “都是些什么呀？”
 
@@ -347,7 +352,7 @@ After arriving home Linda’s first thought was to prepare dinner for her guests
 
 “嗐，瞧你说的！”
 
-“琳达婶婶，”伊奥拉说，“圣经上说，酒到末了要咬你如蛇，刺你如毒蛇。”
+“琳达大婶，”伊奥拉说，“圣经上说，酒到末了要咬你如蛇，刺你如毒蛇。”
 
 ===Original===
 “And, Aunt Linda,” added Robert, “as I wouldn’t wind a serpent around my throat, I don’t want to put something inside of it which will bite like a serpent and sting as an adder.”
@@ -359,14 +364,14 @@ After arriving home Linda’s first thought was to prepare dinner for her guests
 “I don’t keer ’bout it myself, but I don’t ’spect John would be willin’ ter let it go, ’cause he likes it a heap.”
 
 ===Chinese===
-“还有，琳达婶婶，”罗伯特又添了一句，“既然我不肯把一条蛇缠在脖子上，我也不想把会像蛇一样咬人、像毒蛇一样刺人的东西，咽进这脖子里去。”
 
-“我看罗比说得对，”他母亲说着，放下了杯子，杯里的酒也不喝完了。“你们年轻人懂得的，比我们老家伙多得太多喽。”“嗐，”琳达婶婶宣言道，“你们这一伙人啊，是戒酒戒到骨头里去了。可要是咱们不喝，我这酒可怎么打发呢？”
+“还有，琳达大婶，”罗伯特又添了一句，“既然我不肯把一条蛇缠在脖子上，我也不想把会像蛇一样咬人、像毒蛇一样刺人的东西，咽进这脖子里去。”
+
+“我看罗比说得对，”他母亲说着，放下了杯子，杯里的酒也不喝完了。“你们年轻人懂得的，比我们老家伙多得太多喽。”“嗐，”琳达大婶宣言道，“你们这一伙人啊，是戒酒戒到骨头里去了。可要是咱们不喝，我这酒可怎么打发呢？”
 
 “叫它变成醋，再在戒酒誓约上签个名。”罗伯特答道。
 
 “我自个儿倒不心疼，就是看约翰怕不肯撒手，他可稀罕这酒咧。”
-
 
 ===Original===
 “Then you must give it up for his sake and Job’s,” said Robert. “They may learn to like it too well.”
@@ -378,14 +383,14 @@ After arriving home Linda’s first thought was to prepare dinner for her guests
 “That’s right, Aunt Linda. I hope you’ll hold to it,” said Robert, encouragingly.
 
 ===Chinese===
+
 “那您就更得为了他、也为了乔布把这酒戒了，”罗伯特说，“他们说不定会贪上这一口，越喝越离不开。”
 
-“您知道吗，琳达婶婶，”伊奥拉说，“人变成酒鬼，不是一朝一夕的事。将来乔布要是学上了喝酒，您总不愿意觉得，是他这口瘾头打您手里养起来的吧。”
+“您知道吗，琳达大婶，”伊奥拉说，“人变成酒鬼，不是一朝一夕的事。将来乔布要是学上了喝酒，您总不愿意觉得，是他这口瘾头打您手里养起来的吧。”
 
 “说的是！我看就叫这酒变醋吧，往后也不再酿了。”
 
-“这就对了，琳达婶婶。我盼着您守住这话。”罗伯特鼓励她说。
-
+“这就对了，琳达大婶。我盼着您守住这话。”罗伯特鼓励她说。
 
 ===Original===
 Very soon Aunt Linda had an excellent dinner prepared. After it was over Robert went with Iola to C﻿—﻿—, where her friend, the bishop, was awaiting her return. She told him the wonderful story of Robert’s finding his mother, and of her sweet, childlike faith.
@@ -395,7 +400,8 @@ The bishop, a kind, fatherly man, said, “Miss Iola, I hope that such happiness
 That night Iola and the bishop left for the South.
 
 ===Chinese===
-不多时，琳达婶婶便备好了一桌上好的饭菜。饭罢，罗伯特陪伊奥拉前往 C———，她的朋友主教正在那里等候她回来。她把罗伯特寻见母亲的奇妙经过讲给他听，也讲起那位母亲甜美如孩童的信心。
+
+不多时，琳达大婶便备好了一桌上好的饭菜。饭罢，罗伯特陪伊奥拉前往 C——，她的朋友主教正在那里等候她回来。她把罗伯特寻见母亲的奇妙经过讲给他听，也讲起那位母亲甜美如孩童的信心。
 
 主教是位仁厚慈祥、父亲般的人，他说：“伊奥拉小姐，我盼着这样的幸福也正为你存留着。亲爱的孩子，只管继续祷告，继续信靠。我这人守旧，还是相信祷告这一桩。我认得一位住在伊利诺伊的老太太，从前做过奴隶。她的儿子得着机会来到北方，为赎回母亲四下里恳求募钱。那位母亲备受虐待，拿定了主意要逃走。可临动身之前，她想先跪下来祷告。她说，有个什么在她心里头同她讲理，低声说：‘站住别动，看我要为你成就什么事。’那声音在她听来真切得很，她便解开了包袱，止住了逃跑的脚。说来你也许觉得稀奇，她的儿子回来了，带回的钱足够赎她的自由，她就这样从奴役中被赎了出来。倘若她当时执意逃走，说不定会迷失在林子里，饥饿力竭而死。可她信了，她靠了，她便得了拯救。她的儿子把她带到了北方，在那里，她能为自己的脚掌寻得一处安歇之地。”
 

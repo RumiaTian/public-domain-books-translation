@@ -10,7 +10,8 @@ The boy put his index finger on the first word, and slid it along as he read, in
 “Read that over again,” said Graybeard. “Read it loud, as though you were out of doors at play.”
 
 ===Chinese===
-“三级读本，”灰胡子喊道，十来个男孩女孩列队走到背诵处，脚尖抵住地板上一道笔直的裂缝。阅读课的课文是几行咏“夏天”的诗，还配着一幅好看的插图：一个男孩和一条狗，男孩奔过草场，狗在他身边欢跳。
+
+“《第三读本》，”灰胡子喊道，十来个男孩女孩列队走到背诵处，脚尖抵住地板上一道笔直的裂缝。阅读课的课文是几行咏“夏天”的诗，还配着一幅好看的插图：一个男孩和一条狗，男孩奔过草场，狗在他身边欢跳。
 
 “现在，罗伯特（Robert），开始！”灰胡子对小鲍勃（Bob）说——他不知怎么竟排到了全班头名。
 
@@ -30,11 +31,12 @@ Bob began, but in the same lifeless tone, never taking his finger from the words
 The boy addressed straightened himself up and shouted out:
 
 ===Chinese===
-鲍勃又念了一遍，还是那副腔调，一行没念到一半，灰胡子的戒尺啪的一声敲在课桌上，把我们全都吓了一跳。
+
+小鲍勃又念了一遍，还是那副腔调，一行没念到一半，灰胡子的戒尺啪的一声敲在课桌上，把我们全都吓了一跳。
 
 “不是这么念的！”他有些不耐烦地喊道；他把那几行诗示范了一遍，好让他们知道该念成什么样。“现在，重新开始。”
 
-鲍勃开始了，还是那副死气沉沉的调子，手指头没离开过字。
+小鲍勃开始了，还是那副死气沉沉的调子，手指头没离开过字。
 
 “下一个！”灰胡子打断他。“还是这一节；念得像你完全醒着、在喊你的玩伴那样，别像要睡着似的。”
 

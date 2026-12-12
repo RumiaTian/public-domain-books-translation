@@ -330,6 +330,7 @@ Poiccart nodded.
 
 “That same meteor,” he said. “At any rate, Essley, thanks to what practice he could steal from other practitioners in his own suburb﻿—somewhere in the neighbourhood of Forest Hill﻿—and what practice Napoleon’s recommendation gives him, seems to be fairly well off. He first attracted my attention﻿—”
 ===Chinese===
+
 「现身时有什么特别的情形吗？」
 
 「没有，平平常常。他似乎攀上了最新式的一位拿破仑。」
@@ -338,7 +339,8 @@ Poiccart nodded.
 
 波伊卡特点了点头。
 
-「正是那颗流星。」他说，「总之，埃斯利多亏从自家郊区——福雷斯特希尔一带——的同行那儿抢来的病人，再加上拿破仑引荐来的生意，日子过得相当宽裕。他最初引起我注意——」
+「正是那颗流星。」他说，「总之，埃斯利多亏从自家郊区——福里斯特山一带——的同行那儿抢来的病人，再加上拿破仑引荐来的生意，日子过得相当宽裕。他最初引起我注意——」
+
 ===Original===
 There came a tap at the door, and Manfred raised his finger warningly. He crossed the room and opened the door. The concierge stood outside, cap in hand; behind him and a little way down the stairs was a stranger﻿—obviously an Englishman.
 

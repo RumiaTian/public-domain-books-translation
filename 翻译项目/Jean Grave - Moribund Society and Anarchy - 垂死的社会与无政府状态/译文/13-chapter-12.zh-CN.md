@@ -67,7 +67,7 @@ Ostensibly it is to punish a band of imaginary marauders and secure our national
 
 向“小利”开战！向一切假“祖国”或“文明”之名发动的战争开战！！须知如今爱国主义既已开始衰颓，这新的诓骗——“文明”——便被大量用来驱使工人，去讨伐那些并无冒犯之心的各族人民——资本家想要剥削的正是他们，而他们唯一的罪过，不过是迟迟未能达到我们业已约定称作当今文明的那种发展程度而已。
 
-像远征突尼斯（Tunis）一类的战争，名义上是为了惩办一伙子虚乌有的流寇、保住我们的国族优势，真正的目标却是为几个来路可疑的阴谋家的腐朽金融勾当开辟一片新的疆土；正是为了给这些吮吸社会收入的寄生虫让出一片自由天地，用捐税从工人身上榨出来的钱才被挥霍在军备上；正是为了从被征服国家里新设的官职中捞取“小利”，这些能让资本家出清积压陈货的新市场才被炮火轰开，健壮的青年一代才被弄得贫弱，一大群年轻人才被送往异乡，死于不适应的气候，或被那些毕竟是在自己家里、只是在保卫属于自己之物的人们屠戮！9
+像远征突尼斯（Tunis）一类的战争，名义上是为了惩办一伙子虚乌有的流寇、保住我们的国族优势，真正的目标却是为几个来路可疑的阴谋家的腐朽金融勾当开辟一片新的疆土；正是为了给这些吮吸社会收入的寄生虫让出一片自由天地，用捐税从工人身上榨出来的钱才被挥霍在军备上；正是为了从被征服国家里新设的官职中捞取“小利”，这些能让资本家出清积压陈货的新市场才被炮火轰开，健壮的青年一代才被弄得贫弱，一大群年轻人才被送往异乡，死于不适应的气候，或被那些毕竟是在自己家里、只是在保卫属于自己之物的人们屠戮！
 
 ===Original===
 War upon these “small profits,” these expeditions to Senegal, Tonkin, the Congo, Madagascar, forever being undertaken in the name of “civilization,” which has nothing to do with such expeditions, that are brigandage, pure and simple! We exalt patriotism at home, and shoot or decapitate, as brigands or pirates, those who are guilty of nothing but defending the soil on which they live, or of having revolted against those who have imposed their rulership upon them in order to exploit and enslave them!9
@@ -76,7 +76,7 @@ But we shall have to return to this question in a special chapter upon colonizat
 
 What did you do in 1871, in the Franco-Prussian war, which terminated for us, as everybody knows, in paying an indemnity of five billion francs? To whose interest was it to pay this indemnity, if not to that of the bourgeoisie alone in order to remain sole master of the power to exploit the “country”? Now, in order to pay this indemnity upon whom did they “draw at sight”? Upon the workers! A loan was made, reimbursement for which was guaranteed by the taxes which had to be levied, and which the workers alone have to pay since they alone work, and since work alone is productive of wealth. Let us pause to admire this sleight-of-hand trick. The bourgeoisie, having to pay the war indemnity, in order to get the Prussians out of power and pocket the taxes themselves, had to borrow the money necessary to pay it; but as this money was not immediately in the pockets of the famishing workers, the capitalists alone subscribed to the loan, thus lending to themselves the money which they needed. But the workers alone will have to toil for ninety-nine years to repay this loan, principal and interest, which never entered their pockets. Behold capitalistic “patriotism” in all its splendor!
 ===Chinese===
-向这些“小利”开战！向这些永远假“文明”之名发动、通往塞内加尔、东京（Tonkin）、刚果、马达加斯加的远征开战——“文明”与这类远征毫无干系，它们是匪行，不折不扣的匪行！我们在国内把爱国主义捧上了天，却把那些其全部罪过不过是保卫自己生息的土地、不过是反抗那些为了剥削他们、奴役他们而把统治强加于他们的人，当作匪徒或海盗枪毙、斩首！
+向这些“小利”开战！向这些永远假“文明”之名发动、通往塞内加尔、东京（Tonkin）、刚果、马达加斯加的远征开战——“文明”与这类远征毫无干系，它们是匪行，不折不扣的匪行！我们在国内把爱国主义捧上了天，却把那些其全部罪过不过是保卫自己生息的土地、不过是反抗那些为了剥削他们、奴役他们而把统治强加于他们的人，当作匪徒或海盗枪毙、斩首！9
 
 不过，这个问题我们还得留待专论殖民的一章再回头来谈；眼下且限于统治阶级的爱国主义。最近的一些事件已把它那全部狰狞的真相揭了个底朝天。我们的军备与防务机密遭人出卖，靠的是陆军部长（minister of war）官署职员的串通；还有最不体面的种种阴谋，就在这数十亿的漩涡里运作，坑的是纳税人的钱袋，害的是国家的安全！政府不去缉拿罪人，反倒设法为他们遮盖，往最无耻的卑劣行径上罩一重遮羞布！10 我们还眼见那些制造业的大冶金商——大半是议员，名单之首还尽是些老军官——当上了卖给外国枪械、大炮、装甲舰、火药及其他爆炸物的军火供应商，把最新式的毁灭性武器交付给他们，全不放在心上：这些东西有朝一日也许会用来打击我们的军队，会助成对我们同胞的屠杀——而这些同胞，正是他们以治理者的身份送上国界去挨枪弹的。拥有我们的铁路、握着我们兵工厂的钥匙、垄断着我们的军需供应的，难道不正是那个犹太银行家与基督教银行家合办的大国际诈骗协会（the Grand International Swindling Association of Jewish and Christian Bankers）吗？噢，资产阶级！从今往后，休要再谈你们的爱国主义了！倘若你们能把你们的“祖国”切成股份零卖，你们是会毫不迟疑地立刻动手的！
 

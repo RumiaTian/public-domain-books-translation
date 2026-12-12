@@ -147,6 +147,8 @@ At last the pickpocket reached the point.
 
 「这是几点的事？」
 
+「十点半——兴许是十一点。」
+
 ===Original===
 “And you did not see their faces?”
 
@@ -197,7 +199,6 @@ Billy took the card.
 
 「随时要找我，这儿总有人知道我在哪儿。晚安。」比利上了街，脑子一团旋，坎肩口袋里揣着一张写在名片上的逮捕令。
 
----
 ===Original===
 The morning that was to witness great events broke bright and clear over London. Manfred, who, contrary to his usual custom, had spent the night at the workshop in Carnaby Street, watched the dawn from the flat roof of the building.
 
@@ -340,7 +341,7 @@ Then Poiccart spoke.
 
 「他客气极了；掏出一盒火柴，请我自取。
 
-「我抽出一根，划着，点雪茄，火柴举得恰好叫他看清我的脸。」」
+「我抽出一根，划着，点雪茄，火柴举得恰好叫他看清我的脸。」
 
 「这一手高明。」曼弗雷德正色道。
 
@@ -392,7 +393,7 @@ Poiccart stopped to laugh﻿—his laugh ended in a sleepy yawn.
 
 「好一个整天的活计。」曼弗雷德笑道。
 
-「正是。」波伊卡特正色应道，「可还有下文。我们分子手，我往西去，对我们的安全十分放心。我朝科文特加登市场走，因为那是伦敦少数几个地方，凌晨四点钟有人影也不惹疑。
+「正是。」波伊卡特正色应道，「可还有下文。我们分了手，我往西去，对我们的安全十分放心。我朝科文特加登市场走，因为那是伦敦少数几个地方，凌晨四点钟有人影也不惹疑。
 
 ===Original===
 “I had strolled through the market, idly watching the busy scene, when, for some cause that I cannot explain, I turned suddenly on my heel and came face to face with Marks! He grinned sheepishly, and recognized me with a nod of his head.
@@ -480,7 +481,6 @@ Leon saw the down-turned thumb, and left the room.
 
 莱昂看见那根朝下的拇指，便离了房间。
 
----
 ===Original===
 Billy Marks was in a quandary. By the most innocent device in the world his prey had managed to slip through his fingers. When Poiccart, stopping at the polished doors of the best hotel in London, whither they had strolled, casually remarked that he would not be a moment and disappeared into the hotel, Billy was nonplussed. This was a contingency for which he was not prepared. He had followed the suspect from Blackfriars; he was almost sure that this was the man he had robbed. He might, had he wished, have called upon the first constable he met to take the man into custody; but the suspicion of the thief, the fear that he might be asked to share the reward with the man who assisted him, restrained him. And besides, it might not be the man at all, argued Billy, and yet﻿—
 
@@ -541,6 +541,8 @@ The porter took the card and scrutinized it.
 
 门房接过名片，端详起来。
 
+「有何贵干？」他的口气文明了些。他本想添一声「先生」，不知怎么卡在了喉咙里。这人要真是个侦探，他心里辩道，那化装得可真到家。
+
 ===Original===
 “I want that gentleman that came in before me,” said Billy.
 
@@ -553,13 +555,15 @@ The porter scratched his head.
 “Half a dozen,” replied the porter.
 
 ===Chinese===
-「有何贵干？」他的口气文明了些。他本想添一声「先生」，不知怎么卡在了喉咙里。这人要真是个侦探，他心里辩道，那化装得可真到家。
-
 「我要找先进去的那位先生。」比利说。
 
 门房挠了挠头。
 
 「他住几号房？」他问。
+
+「几号房不关你的事。」比利语速飞快。「这饭店有没有后路——有没有人能溜出去的道？我是说，除了正门之外？」
+
+「半打不止。」门房答道。
 
 ===Original===
 Billy groaned.
@@ -569,15 +573,11 @@ Billy groaned.
 One of the tradesmen’s entrances was from a small back street; and here it was that a street scavenger gave the information that Marks had feared. Five minutes before a man answering to the description had walked out, turned towards the Strand and, picking up a cab in the sight of the street cleaner, had driven off.
 
 ===Chinese===
-「几号房不关你的事。」比利语速飞快。「这饭店有没有后路——有没有人能溜出去的道？我是说，除了正门之外？」
-
-「半打不止。」门房答道。
-
 比利呻吟了一声。
 
 「带我上其中一处，成不成？」他问。门房便头前带路。
 
-一道送货员工门开在小后街上；正是在这里，一个扫街的道出了马克斯最怕听的消息。五分钟前，有个与描述相符的人步行出去，拐向河滨街，当着扫街人的面拦了辆马车，坐车走了。
+一道送货员工门开在小后街上；正是在这里，一个扫街的道出了马克斯最怕听的消息。五分钟前，有个与描述相符的人步行出去，拐向斯特兰德（Strand），当着扫街人的面拦了辆马车，坐车走了。
 
 ===Original===
 Baffled, and with the added bitterness that had he played boldly he might have secured at any rate a share of a thousand pounds, Billy walked slowly to the Embankment, cursing the folly that had induced him to throw away the fortune that was in his hands. With hands thrust deep into his pockets, he tramped the weary length of the Embankment, going over again and again the incidents of the night and each time muttering a lurid condemnation of his error. It must have been an hour after he had lost Poiccart, that it occurred to him all was not lost. He had the man’s description, he had looked at his face, he knew him feature by feature. That was something, at any rate. Nay, it occurred to him that if the man was arrested through his description he would still be entitled to the reward﻿—or a part of it. He dared not see Falmouth and tell him that he had been in company with the man all night without effecting his arrest. Falmouth would never believe him, and, indeed, it was curious that he should have met him.
@@ -613,6 +613,8 @@ He turned from the contemplation of the unpleasant possibilities to meet a man w
 
 「见过法尔茅斯先生吗？」
 
+「昨儿夜里之后没见过。」马克斯愕然答道。
+
 ===Original===
 “Then you are to come at once to him.”
 
@@ -625,8 +627,6 @@ Billy’s heart sank.
 “Do I get any of the reward?” he demanded, “that is if I recognize ’im?”
 
 ===Chinese===
-「昨儿夜里之后没见过。」马克斯愕然答道。
-
 「那请你立刻去见他。」
 
 「他在哪儿？」
@@ -634,6 +634,8 @@ Billy’s heart sank.
 「肯辛顿警察局——抓了个人，他要你去认一认。」
 
 比利的心沉了下去。
+
+「赏金有我的份吗？」他追问，「我是说，要是我认出他来？」
 
 ===Original===
 The other nodded and Billy’s hopes rose.
@@ -645,13 +647,13 @@ He turned and crossed the road toward Charing Cross, and Billy followed at a dis
 He found the stranger pacing the platform and gave no sign of recognition. A train pulled into the station, and Marks followed his conductor through a crowd of workmen the train had discharged. He entered an empty first-class carriage, and Marks, obeying instructions, took possession of the adjoining compartment, and found himself the solitary occupant.
 
 ===Chinese===
-「赏金有我的份吗？」他追问，「我是说，要是我认出他来？」
-
 对方点头，比利的希望抬了头。
 
 「你得跟在我后面。」来人说；「法尔茅斯先生不愿让人看见我们同路。买一张去肯辛顿的头等票，坐我隔壁那节车厢——走吧。」
 
 他转身穿过马路朝查令十字去，比利隔着一段距离跟上。
+
+他见那陌生人正在月台上来回踱步，便装作素不相识。一列火车进站停稳，马克斯穿过车上下来的工人人群，跟在引路人身后。对方走进一节空着的头等车厢，马克斯依言进了隔壁包厢，里头只有他孤身一人。
 
 ===Original===
 Between Charing Cross and Westminster Marks had time to review his position. Between the last station and St. James’s Park, he invented his excuses to the detective; between the Park and Victoria he had completed his justification for a share of the reward. Then as the train moved into the tunnel for its five minutes’ run to Sloane Square, Billy noticed a draught, and turned his head to see the stranger standing on the footboard of the swaying carriage, holding the half-opened door.

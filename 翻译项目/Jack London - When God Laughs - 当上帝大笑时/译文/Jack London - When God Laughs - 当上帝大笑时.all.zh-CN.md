@@ -32,7 +32,7 @@ And now I must ask pardon for the space I have given him. (He is my friend, and 
 
 ===Chinese===
 由此切不可推论说，我亲爱的朋友、更亲爱的伙伴卡基内斯是个酒鬼。差得远呢。他难得失度。我说过，他是艺术家。他知道自己几时喝够，而对他来说，够便是平衡——就是你我清醒时所保有的那种平衡。
-他那份节制明智而出自本能，颇有希腊风味。然而他又远非希腊人。“我是阿兹特克人，我是印加人，我是西班牙人，”我听他这么说来着。事实上他看着也真像，是各种古老而奇异的族类的混合体，且看他黝黑的皮肤，看他五官的不匀称与原始气。他一双眼睛在厚重的弓形眉下分得很开，黑得野蛮，眼前又永远垂着一蓬蓬乱的黑发，他从发丛后望出来，活像灌木丛里探头探脑的促狭山精。丝绒灯芯绒上衣底下，他总是穿一件软法兰绒衬衫，领带是红的。这领带代表红旗（他一度同巴黎的社会主义者们住在一起），象征人类的血与手足之情。再者，谁也没见他头上戴过别的什么，只除了那顶皮檐墨西哥阔边帽。甚至有谣传说，他生下来头上就顶着这么一顶。就我的阅历而言，眼看那顶墨西哥帽在皮卡迪利大街上喝叫马车，或者在争挤纽约高架车的乱流里任风颠簸，除了教人纯粹地心花怒放，再无别的作用。
+他那份节制明智而出自本能，颇有希腊风味。然而他又远非希腊人。“我是阿兹特克人，我是印加人，我是西班牙人，”我听他这么说来着。事实上他看着也真像，是各种古老而奇异的族类的混合体，且看他黝黑的皮肤，看他五官的不匀称与原始气。他一双眼睛在厚重的弓形眉下分得很开，黑得野蛮，眼前又永远垂着一蓬蓬乱的黑发，他从发丛后望出来，活像灌木丛里探头探脑的促狭山精。丝绒灯芯绒上衣底下，他总是穿一件软法兰绒衬衫，领带是红的。这领带代表红旗（他一度同巴黎的社会主义者们住在一起），象征人类的血与手足之情。再者，谁也没见他头上戴过别的什么，只除了那顶皮带箍边的墨西哥阔边帽。甚至有谣传说，他生下来头上就顶着这么一顶。就我的阅历而言，眼看那顶墨西哥帽在皮卡迪利大街上喝叫马车，或者在争挤纽约高架车的乱流里任风颠簸，除了教人纯粹地心花怒放，再无别的作用。
 正如我说过的，酒使卡基内斯活络起来——“就像上帝把生命之气吹进泥里，泥便活了，”他惯于这么说。我承认，他同上帝亲昵得近乎渎神；可我还得补一句，他身上没有一丝渎神。他任何时候都坦白，又因为浑身是悖论，凡不曾深识他的人都大大误解了他。他有时能粗粝得原始，像个尖声喊叫的野人；有时又娇细如少女，幽微如西班牙人。而且——可不是么，他难道不是阿兹特克人？印加人？西班牙人？
 如今我必须为分给他的这许多篇幅乞恕。（他是我的朋友，我爱他。）屋宇在风暴中震颤，他向炉火凑近些，隔着酒液讥笑风暴。他望着我，凭他眼中平添的光泽，凭那眼的机警，我知道他终于定准了自己的本调。
 
@@ -138,7 +138,7 @@ Speech was frozen on my lips by Carquinez’s sneer.
 ===Chinese===
 “我说的这些他们一应俱全，他们生来是享乐的，只是他们造出了一个概念。让概念遭诅咒吧！他们玩弄逻辑，这便是他们的逻辑。——不过先让我讲一晚我们的一场谈话。谈的是戈蒂耶的《莫班小姐》。记得那位姑娘么？她吻过一次，仅此一次，再不肯吻了。不是她觉得吻不甜，而是她怕一重复便会腻。又是餍足！她想同诸神赌一场没有彩头的牌。这就违逆了诸神亲自定下的一条游戏规则。只是规则从不张贴在牌桌上方。凡人必须下场玩过，才能懂得规则。
 “好，说逻辑。那男人和那女人是这样推论的：为什么只吻一次？倘若吻一次是明智，那么一次不吻岂不更明智？这样便能留住爱情。他守着斋，便会永远敲他们的心扉。
-“也许正是从血统里，他们才造出这不祥的概念。品性总要冒头，有时冒得奇形怪状。于是，在这两人身上，可诅咒的阿尔比恩竟妆扮成一个工于心计的荡妇，一个泼辣、冷算、乖巧的婆娘。说到底，我不知道。可这一点我知道：正是出于对欢乐的漫无节制欲，他们舍弃了欢乐。
+“也许正是从血统里，他们才造出这不祥的概念。品性总要冒头，有时冒得奇形怪状。于是，在这两人身上，可诅咒的阿尔比恩竟妆扮成一个工于心计的荡妇，一个泼辣、冷算、乖巧的婆娘。说到底，我不知道。可这一点我知道：正是出于对欢乐过度的渴望，他们舍弃了欢乐。
 “正如他说的（很久以后，我在他写给她的一封信里读到）：‘把你抱在怀里，紧紧的，却又不真紧。渴想你，永远得不到你，于是便永远拥有你。’而她说：‘愿你永远在我将将够不着的地方。永远在抵达你，却又永远抵达不了你，愿这情形绵延不尽，永远新鲜簇新，永远带着初上的红晕。’
 “他们原话不是这么说的。他们的爱情哲学经我这张嘴一说便走了样。况且我算什么人，配去开掘他们的灵魂质料？我是一只蛙，蹲在浩大黑暗的湿冷边缘，瞪圆了眼睛，呆望他们烈焰灵魂的奥秘与奇观。
 “他们没有错，就他们走到的那一步而言。样样都好……只要还不曾占有。餍足与占有是死神的马；并辔而驰。
@@ -581,7 +581,7 @@ He celebrated his sixteenth birthday by going into the loom room and taking a lo
 At the end of his second year at the looms he was turning out more yards than any other weaver, and more than twice as much as some of the less skilful ones. And at home things began to prosper as he approached the full stature of his earning power. Not, however, that his increased earnings were in excess of need. The children were growing up. They ate more. And they were going to school, and schoolbooks cost money. And somehow, the faster he worked, the faster climbed the prices of things. Even the rent went up, though the house had fallen from bad to worse disrepair.
 
 ===Chinese===
-十四岁上，他去上浆机上干活。这是一桩天大的事。到底出了一桩记得过一夜瞌睡、一个礼拜发饷的大事了。它标志了一个纪元。那是一场机器界的奥林匹亚盛会，一件可以由此纪年的事。“我上浆机当差的时候”，或者“之后”，或者“我上浆机当差之前”，这些话常挂在他嘴上。
+十四岁上，他去上浆机上干活。这是一桩天大的事。到底出了一桩记得过一夜瞌睡、一个礼拜发饷的大事了。它标志了一个纪元。那是一场机器界的奥林匹亚盛会，一件可以由此纪年的事。“我去上浆机干活的时候”，或者“之后”，或者“我去上浆机干活之前”，这些话常挂在他嘴上。
 他跨进织布车间、接手一台织机，算是庆祝了自己的十六岁生日。这又是一个奔头，因为那是计件活。他也确实出众，因为他这块黏土，早叫厂子捏成了一台完美的机器。三个月下来，他看两台织机，再往后，三台、四台。
 在织机上的第二个年头满期时，他出的布码数比哪个织工都多，比有些手艺欠佳的多出一倍还不止。家里呢，随着他的挣钱本事长到足个头，光景也日渐兴旺。不过，这并不是说他多挣的超过了所需。孩子们在长大。吃得更多了。他们又都上了学，书本子要钱。而且不知怎么，他干得越快，物价也爬得越快。连房租都涨了，尽管那座房子已经破败得一天不如一天。
 
@@ -796,8 +796,8 @@ The day of Loretta’s arrival, a nebulous plan began shaping itself in Mrs. He
 洛蕾塔是因为同比利吹了，才到圣克拉拉来做客的。比利想不通。据他姐姐说，他整夜在地上踱来踱去，哭了一宿。洛蕾塔也一夜没睡，大半夜都在掉泪。这事黛西知道，因为那场哭就是伏在她怀里哭的。黛西的丈夫基特船长也知道。洛蕾塔的眼泪，加上黛西的劝慰，害他损失了不少瞌睡。
 基特船长可不爱损失瞌睡。他也不想让洛蕾塔嫁给比利——也别嫁给任何人。基特船长认定，家里那些事，黛西少不了妹妹帮衬。这话他没说出口。他翻来覆去只有一个讲法：洛蕾塔还太年轻，谈婚论嫁早着呢。于是把洛蕾塔打发去海明威太太家做客，就是基特船长的主意。那儿没有比利。
 洛蕾塔到圣克拉拉不到一个星期，就认定基特船长的主意不坏。第一，虽说比利不肯信，她本来就不想嫁比利。第二，虽说基特船长不肯信，她也不想离开黛西。到圣克拉拉满两个星期的时候，她已经百分之百地拿准了：自己不想嫁比利。至于想不想离开黛西，她倒不那么拿得准了。倒不是她爱黛西爱得浅了，而是她——心里起了疑。
-洛蕾塔到的头一天，一个朦朦胧胧的计划就在海明威太太脑子里起了形。第二天，她跟丈夫杰克·海明威念叨，说洛蕾塔这姑娘天真得可以，要不是那份天真烂漫招人疼，简直就蠢得没法说了。为作证明，海明威太太给丈夫讲了几件事，讲得他直乐。到第三天，海明威太太的计划已经眉目分明。于是她提笔写起一封信来。信封上写的是："爱德华·巴什福德先生，旧金山，雅典人俱乐部。"
-信的开头是"亲爱的内德"。想当年婚前，他曾狂热地爱过她三个星期。可她把自己许给了杰克·海明威——此人捷足先登，占了礼数，也占了她的心；内德·巴什福德呢，颇有哲人风度，并未为此伤过心。他只不过把这段经历添进一大堆同类收藏里，用它们酿出哲学来。论气质、论性情，他是个希腊人——一个疲惫的希腊人。他爱引尼采，以标榜自己也曾熬过那苦苦求真之后缠绵不去的沉疴，标榜自己也出了坑——历练太深、心眼太多、城府太沉，再不会染上年轻人那种爱真理爱出的疯病。"'崇拜外表，'"他常引，"'相信形式、声调、言辞，相信整个外表的奥林匹斯！'"这一段引完，他总要缀上一句："'那些希腊人是肤浅的——出自深刻！'"
+洛蕾塔到的头一天，一个朦朦胧胧的计划就在海明威太太脑子里起了形。第二天，她跟丈夫杰克·海明威念叨，说洛蕾塔这姑娘天真得可以，要不是那份天真烂漫招人疼，简直就蠢得没法说了。为作证明，海明威太太给丈夫讲了几件事，讲得他直乐。到第三天，海明威太太的计划已经眉目分明。于是她提笔写起一封信来。信封上写的是：“爱德华·巴什福德先生，旧金山，雅典人俱乐部。”
+信的开头是“亲爱的内德”。想当年婚前，他曾狂热地爱过她三个星期。可她把自己许给了杰克·海明威——此人捷足先登，占了礼数，也占了她的心；内德·巴什福德呢，颇有哲人风度，并未为此伤过心。他只不过把这段经历添进一大堆同类收藏里，用它们酿出哲学来。论气质、论性情，他是个希腊人——一个疲惫的希腊人。他爱引尼采，以标榜自己也曾熬过那苦苦求真之后缠绵不去的沉疴，标榜自己也出了坑——历练太深、心眼太多、城府太沉，再不会染上年轻人那种爱真理爱出的疯病。“‘崇拜外表，’”他常引，“‘相信形式、声调、言辞，相信整个外表的奥林匹斯！’”这一段引完，他总要缀上一句：“‘那些希腊人是肤浅的——*出自深刻！*’”
 
 ===Original===
 He was a fairly young Greek, jaded and worn. Women were faithless and unveracious, he held﻿—at such times that he had relapses and descended to pessimism from his wonted high philosophical calm. He did not believe in the truth of women; but, faithful to his German master, he did not strip from them the airy gauzes that veiled their untruth. He was content to accept them as appearances and to make the best of it. He was superficial﻿—*out of profundity.*
@@ -806,7 +806,7 @@ Contrary to all her forebodings, Loretta found that she was not unhappy at Santa
 
 ===Chinese===
 他是个年纪尚轻的希腊人，只是乏了、耗损了。女人不忠而且不真——他持这等论调，专在旧病复发的当口，从惯常那种高迈的哲学宁静里跌下来，落进悲观主义。他不信女人身上有真；不过，忠于他的德国宗师，他也不去剥掉那层遮掩不真的轻薄纱衣。他乐于把女人当作表象接受下来，并且将就着处到最好。他肤浅——肤浅得*出自深刻*。
-"杰克说务必要向你转致'游得痛快'，"海明威太太在信里写道，"还要'把你的钓鱼行头一并带上'。"信里还写了些别的。她告诉他，她终于预备停当，要给他看一个绝对真实、纯洁无瑕、天真无邪的女人。"开天辟地以来，地球上红过脸的女人里，再没有比这更不知机心、更冰清玉洁的一朵花苞了"——这是她兜售这桩诱惑的几种说法之一。对她丈夫，她得意洋洋地说："这回我要是还不能把内德的婚事办成——"那可怕的下半句她没有说出口，一来她找不着词汇，二来也缺那份想象力。
+“杰克说务必要向你转致‘游得痛快’，”海明威太太在信里写道，“还要‘把你的钓鱼行头一并带上’。”信里还写了些别的。她告诉他，她终于预备停当，要给他看一个绝对真实、纯洁无瑕、天真无邪的女人。“开天辟地以来，地球上红过脸的女人里，再没有比这更不知机心、更冰清玉洁的一朵花苞了”——这是她兜售这桩诱惑的几种说法之一。对她丈夫，她得意洋洋地说：“这回我要是还不能把内德的婚事办成——”那可怕的下半句她没有说出口，一来她找不着词汇，二来也缺那份想象力。
 与种种预感相反，洛蕾塔发现自己待在圣克拉拉并不难过。诚然，比利天天给她写信，可他的信到底不如他的人在跟前叫人难受。还有，离开黛西的熬煎也不如她料想的那样厉害。平生头一遭，她没有在黛西那光彩照人、成熟圆润的个性烈焰里，被烤得黯然无光。趁着这样有利的形势，洛蕾塔飞快地走到前台来，海明威太太则谦逊地——而且恬不知耻地——退进了幕后。
 
 ===Original===
@@ -817,7 +817,7 @@ Loretta burgeoned. She swiftly developed personality. She discovered a will of h
 ===Chinese===
 洛蕾塔开始发现，自己并不是一颗靠反光发亮的暗淡星球。不知不觉间，她成了一个小小的中心。她坐到钢琴前，自有人替她翻谱，点这支歌那支歌；她手帕掉了，自有人替她拾起来；出门闲逛、采花，也自有人做伴。她还学会了在静水潭里和急流下面甩假蝇，学会了别让丝钓线和肠衣脑线缠上灌木丛。
 杰克·海明威懒得教新手，多半独自去钓鱼，要么索性不去，这就给了内德·巴什福德充裕的时间，把洛蕾塔当作一个表象来从容打量。作为表象，她完全合乎他的哲学的一切要求。她的蓝眼睛有男孩子那种直率的凝视，他从自己的深刻里领略这双眼睛，一面强忍着不打寒噤——他的哲学叫他相信，那眼波深处潜伏着口是心非。她有细瘦花朵的韵致，有细瓷那样颜色与线条的纤脆，这一切都叫他大大受用，全不去想底下搏动着的生命之力，也不管萧伯纳怎么说——萧伯纳他倒是信的。
-洛蕾塔抽枝展叶了。她飞快地长出了个性。她发现自己有了自己的意志、自己的心愿，不再时时刻刻同黛西的意志心愿绞成一团。杰克·海明威宠她，艾丽斯·海明威惯她，内德·巴什福德殷勤地侍候她。他们纵容她的任性，笑看她的傻气，她也就养出一切漂亮娇柔的女人心里都潜伏着的那几手漂亮的小暴虐。她所处的环境像一剂安眠药，压住了她那点"永远同黛西住在一处"的古老心愿。这心愿不再像同比利做伴那阵子那样戳着她了。同比利见得越多，她越拿得准自己离不开黛西；同内德·巴什福德见得越多，她越忘记自己对黛西那种火烧火燎的需要。
+洛蕾塔抽枝展叶了。她飞快地长出了个性。她发现自己有了自己的意志、自己的心愿，不再时时刻刻同黛西的意志心愿绞成一团。杰克·海明威宠她，艾丽斯·海明威惯她，内德·巴什福德殷勤地侍候她。他们纵容她的任性，笑看她的傻气，她也就养出一切漂亮娇柔的女人心里都潜伏着的那几手漂亮的小暴虐。她所处的环境像一剂安眠药，压住了她那点“永远同黛西住在一处”的古老心愿。这心愿不再像同比利做伴那阵子那样戳着她了。同比利见得越多，她越拿得准自己离不开黛西；同内德·巴什福德见得越多，她越忘记自己对黛西那种火烧火燎的需要。
 
 ===Original===
 Ned Bashford likewise did some forgetting. He confused superficiality with profundity, and entangled appearance with reality until he accounted them one. Loretta was different from other women. There was no masquerade about her. She was real. He said as much to Mrs. Hemingway, and more, who agreed with him and at the same time caught her husband’s eyelid drooping down for the moment in an unmistakable wink.
@@ -827,7 +827,7 @@ It was at this time that Loretta received a letter from Billy that was somewhat 
 ===Chinese===
 内德·巴什福德也同样忘了些东西。他把肤浅同深刻搅混了，把表象同实在缠成一团，索性认作一回事。洛蕾塔跟别的女人不一样。她身上没有化装舞会。她是真的。他对海明威太太这么说了，还多说了一层；海明威太太深表赞同，同时恰好撞见她丈夫的眼皮垂下来一瞬，明白无误地眨了一下。
 正是在这时候，洛蕾塔收到比利一封信，同往常的不大一样。大体上，它同比利的所有信一样，是一份病志。长长一篇陈述症状与苦楚：他的神经、他的失眠、他那颗心脏的近况。跟着是责备，这是他从前从来没有过的。那些话尖利得叫她落泪，又真切得叫她脸上带出悲剧来。她把这悲剧带下了早餐桌。它叫杰克和海明威太太满腹狐疑，叫内德悬心。他们朝他递眼色，要个解释，他摇了摇头。
-"今晚我来问个明白，"海明威太太对丈夫说。
+“今晚我来问个明白，”海明威太太对丈夫说。
 
 ===Original===
 But Ned caught Loretta in the afternoon in the big living-room. She tried to turn away. He caught her hands, and she faced him with wet lashes and trembling lips. He looked at her, silently and kindly. The lashes grew wetter.
@@ -837,9 +837,9 @@ He put his arm protectingly around her shoulder. And to his shoulder, like a tir
 
 ===Chinese===
 可是当天下午，内德在大客厅里截住了洛蕾塔。她想扭头走开。他抓住她的双手，她只得面对他，睫毛上挂着泪，嘴唇发着颤。他望着她，无言，而和善。睫毛上的泪越挂越重。
-"好了，好了，别哭，小家伙，"他柔声哄道。
+“好了，好了，别哭，小家伙，”他柔声哄道。
 他伸出一条胳膊，护住她的肩。她像个倦透了的孩子，把脸转向他的肩头。他心头一荡，荡出种种异样——这在一个从沉疴里康复过来的希腊人，是不多见的。
-"唉，内德，"她伏在他肩上抽噎，"你要是知道我有多坏就好了！"
+“唉，内德，”她伏在他肩上抽噎，“你要是知道我有多坏就好了！”
 
 ===Original===
 He smiled indulgently, and breathed in a great breath freighted with the fragrance of her hair. He thought of his world-experience of women, and drew another long breath. There seemed to emanate from her the perfect sweetness of a child﻿—“the aura of a white soul,” was the way he phrased it to himself.
@@ -848,9 +848,9 @@ Then he noticed that her sobs were increasing.
 She did not answer, and he felt that he really must kiss her hair, that he could not be responsible if the situation continued much longer.
 
 ===Chinese===
-他纵容地笑了笑，深深吸进一口气，满满载着她头发的香气。他想起自己对女人们的世故阅历，又深深吸了一口。她身上仿佛散发出一个孩子的十足的甜美——"一个白色灵魂的气韵"，他心里是这样措辞的。
+他纵容地笑了笑，深深吸进一口气，满满载着她头发的香气。他想起自己对女人们的世故阅历，又深深吸了一口。她身上仿佛散发出一个孩子的十足的甜美——“一个白色灵魂的气韵”，他心里是这样措辞的。
 接着他察觉，她的抽噎越来越凶了。
-"怎么了，小家伙？"他疼爱地、几乎是慈父般地问。"杰克欺负你了？还是你那位亲爱的大姐忘了写信？"
+“怎么了，小家伙？”他疼爱地、几乎是慈父般地问。“杰克欺负你了？还是你那位亲爱的大姐忘了写信？”
 她不答。他觉得实在该亲一亲她的头发了，这局面再僵下去，他可担待不起。
 
 ===Original===
@@ -860,10 +860,10 @@ He laughed incredulously, and lightly touched her hair with his lips﻿—so lig
 “Dear little one, let us forget all about it, whatever it is. I want to tell you how I love﻿—”
 
 ===Chinese===
-"告诉我，"他温存地说，"看看我能帮上什么忙。"
-"我说不出口。你会看不起我的。——唉，内德，我臊死了！"
+“告诉我，”他温存地说，“看看我能帮上什么忙。”
+“我说不出口。你会看不起我的。——唉，内德，我臊死了！”
 他不信地笑了，嘴唇轻轻擦了一下她的头发——轻得她毫无知觉。
-"亲爱的小家伙，不管是什么，咱们统统忘掉吧。我要告诉你我是多么爱——"
+“亲爱的小家伙，不管是什么，咱们统统忘掉吧。我要告诉你我是多么爱——”
 
 ===Original===
 She uttered a sharp cry that was all delight, and then moaned﻿—
@@ -873,9 +873,9 @@ She uttered a sharp cry that was all delight, and then moaned﻿—
 
 ===Chinese===
 她迸出一声短促的欢呼，满是欢喜，随即又呻吟起来——
-"太迟了！"
-"太迟了？"他诧异地应了一声。
-"唉，我怎么会呢？怎么会呢？"她呻吟着。
+“太迟了！”
+“太迟了？”他诧异地应了一声。
+“唉，我怎么会呢？怎么会呢？”她呻吟着。
 
 ===Original===
 He was aware of a swift chill at his heart.
@@ -885,9 +885,9 @@ He was aware of a swift chill at his heart.
 
 ===Chinese===
 他觉得心口掠过一阵疾速的寒意。
-"什么？"他问。
-"唉，我……他……比利。
-"我是个坏女人，内德，坏得可怕的女人。我知道你再也不会理我了。"
+“什么？”他问。
+“唉，我……他……比利。
+“我是个坏女人，内德，坏得可怕的女人。我知道你再也不会理我了。”
 
 ===Original===
 “This﻿—er﻿—this Billy,” he began haltingly. “He is your brother?”
@@ -896,10 +896,10 @@ It was then that Loretta felt his shoulder and the encircling arm become limp. H
 “I﻿—I do not understand,” he said.
 
 ===Chinese===
-"这位——呃——这位比利，"他结结巴巴地开口，"他是你哥哥？"
-"不是……他……我那时不懂。我太小了。我管不住自己。唉，我要疯了！我要疯了！"
+“这位——呃——这位比利，”他结结巴巴地开口，“他是你哥哥？”
+“不是……他……我那时不懂。我太小了。我管不住自己。唉，我要疯了！我要疯了！”
 就在这时，洛蕾塔觉得他的肩头和环着她的那条胳膊瘫软了下去。他轻轻从她身边抽出身来，又轻轻把她安进一把大圈椅，她把脸埋进去，重新哭起来。他狠狠地捻着小胡子，然后拖过另一把椅子坐下。
-"我——我不明白，"他说。
+“我——我不明白，”他说。
 
 ===Original===
 “I am so unhappy,” she wailed.
@@ -908,9 +908,9 @@ It was then that Loretta felt his shoulder and the encircling arm become limp. H
 His face cleared on the instant, and he placed a hand soothingly on hers.
 
 ===Chinese===
-"我好苦啊，"她哀声哭道。
-"苦什么？"
-"因为……他……他要我嫁给他。"
+“我好苦啊，”她哀声哭道。
+“苦什么？”
+“因为……他……他要我嫁给他。”
 他的脸色霎时开朗了，一只手安慰地搭上她的手。
 
 ===Original===
@@ -920,9 +920,9 @@ Loretta shook her head and shoulders in a vigorous negative.
 Bashford wanted to make sure.
 
 ===Chinese===
-"这个可不该叫哪个姑娘犯愁，"他一副智者的口吻。"你不爱他，并不是理由——当然，你不爱他吧？"
+“这个可不该叫哪个姑娘犯愁，”他一副智者的口吻。“你不爱他，并不是理由——当然，你不爱他吧？”
 洛蕾塔把头和肩膀一齐狠狠地摇，表示否认。
-"什么？"
+“什么？”
 巴什福德要问个明白。
 
 ===Original===
@@ -932,10 +932,10 @@ She sobbed again, and from the midst of her sobs she cried﻿—
 “That’s the trouble. I wish I did love him. Oh, I wish I were dead!”
 
 ===Chinese===
-"不爱，"她斩钉截铁地炸出一句。"我不爱比利！我也不想爱比利！"
-"你不爱他，"巴什福德恢复了自信，接下去说，"并不是你该犯愁的理由，哪怕他向你求了婚。"
+“不爱，”她斩钉截铁地炸出一句。“我不爱比利！我也不想爱比利！”
+“你不爱他，”巴什福德恢复了自信，接下去说，“并不是你该犯愁的理由，哪怕他向你求了婚。”
 她又抽噎起来，抽噎当中哭喊道——
-"毛病正在这儿。我倒巴望自己爱他。唉，我死了倒干净！"
+“毛病正在这儿。我倒巴望自己爱他。唉，我死了倒干净！”
 
 ===Original===
 “Now, my dear child, you are worrying yourself over trifles.” His other hand crossed over after its mate and rested on hers. “Women do it every day. Because you have changed your mind or did not know your mind, because you have﻿—to use an unnecessarily harsh word﻿—jilted a man﻿—”
@@ -944,10 +944,10 @@ She sobbed again, and from the midst of her sobs she cried﻿—
 “But I don’t want to marry him,” Loretta broke forth protestingly.
 
 ===Chinese===
-"嗐，我亲爱的孩子，你这是拿鸡毛蒜皮折磨自己。"他另一只手也跟着搭过去，覆在她的手上。"姑娘们天天都这么干。你变卦了，或者原本就没拿定主意，你——用个未免重了点的字眼——甩了一个男人——"
-"甩了！"她抬起头，泪眼朦胧地望着他。"唉，内德，要是仅止于此就好了！"
-"仅止于此？"他声音发空地问，两只手从她的手上慢慢撤了回去。他还想再说什么，终究没说。
-"可我并不想嫁给他呀，"洛蕾塔抗声分辩。
+“嗐，我亲爱的孩子，你这是拿鸡毛蒜皮折磨自己。”他另一只手也跟着搭过去，覆在她的手上。“姑娘们天天都这么干。你变卦了，或者原本就没拿定主意，你——用个未免重了点的字眼——甩了一个男人——”
+“甩了！”她抬起头，泪眼朦胧地望着他。“唉，内德，要是仅止于此就好了！”
+“仅止于此？”他声音发空地问，两只手从她的手上慢慢撤了回去。他还想再说什么，终究没说。
+“可我并不想嫁给他呀，”洛蕾塔抗声分辩。
 
 ===Original===
 “Then I shouldn’t,” he counselled.
@@ -956,9 +956,9 @@ She sobbed again, and from the midst of her sobs she cried﻿—
 She nodded.
 
 ===Chinese===
-"那就别嫁，"他出主意。
-"可我应当嫁他。"
-"*应当*嫁他？"
+“那就别嫁，”他出主意。
+“可我应当嫁他。”
+“*应当*嫁他？”
 她点点头。
 
 ===Original===
@@ -968,10 +968,10 @@ There was a pause. Ned Bashford’s face was grave, and he looked queerly at Lor
 “He﻿—Billy knows?” he asked finally.
 
 ===Chinese===
-"这可是个分量很重的字眼。"
-"我知道重，"她认了，一面竭力止住嘴唇的颤抖。随后她说得平静了些。"我是个坏女人，坏得可怕的女人。没人知道我有多坏——除了比利。"
+“这可是个分量很重的字眼。”
+“我知道重，”她认了，一面竭力止住嘴唇的颤抖。随后她说得平静了些。“我是个坏女人，坏得可怕的女人。没人知道我有多坏——除了比利。”
 一时无语。内德·巴什福德神色凝重，古怪地打量着洛蕾塔。
-"他——比利知道？"他终于问。
+“他——比利知道？”他终于问。
 
 ===Original===
 A reluctant nod and flaming cheeks was the reply.
@@ -982,8 +982,8 @@ He debated with himself for a while, seeming, like a diver, to be preparing hims
 ===Chinese===
 回答他的，是勉强的一点头，和一双烧红的脸颊。
 他心里掂量了一会儿，像个跳水的人，像是在做入水前的准备。
-"讲给我听。"他说得非常坚决。"你必须原原本本讲给我听。"
-"那你会——永远——饶了我吗？"她用细细的、小小的声音问。
+“讲给我听。”他说得非常坚决。“你必须原原本本讲给我听。”
+“那你会——有朝一日——饶恕我吗？”她用细细的、小小的声音问。
 
 ===Original===
 He hesitated, drew a long breath, and made the plunge.
@@ -993,8 +993,8 @@ She paused to meditate. Bashford was biting his lip impatiently.
 
 ===Chinese===
 他犹豫了一下，深深吸了口气，一头扎了下去。
-"会，"他豁出去了。"我饶你。说吧。"
-"没有人告诉我呀，"她开了头。"我们老在一块儿。那时候，世事我一样也不懂。"
+“会，”他豁出去了。“我饶你。说吧。”
+“没有人告诉我呀，”她开了头。“我们老在一块儿。那时候，世事我一样也不懂。”
 她停下来寻思。巴什福德不耐烦地咬着嘴唇。
 
 ===Original===
@@ -1004,10 +1004,10 @@ She paused again.
 “We were together almost every evening.”
 
 ===Chinese===
-"我要是早知道——"
+“我要是早知道——”
 她又停住了。
-"嗯，说下去，"他催促。
-"差不多每天晚上我们都在一块儿。"
+“嗯，说下去，”他催促。
+“差不多每天晚上我们都在一块儿。”
 
 ===Original===
 “Billy?” he demanded, with a savageness that startled her.
@@ -1016,10 +1016,10 @@ Her lips parted as though to speak further, and she regarded him anxiously.
 “The scoundrel!”
 
 ===Chinese===
-"同比利？"他追问，口气凶得吓了她一跳。
-"是啊，当然是比利。我们老在一块儿……我要是早知道……没有人告诉我……我那时太小了——"
+“同比利？”他追问，口气凶得吓了她一跳。
+“是啊，当然是比利。我们老在一块儿……我要是早知道……没有人告诉我……我那时太小了——”
 她双唇微启，像还有话，不安地望着他。
-"这个恶棍！"
+“这个恶棍！”
 
 ===Original===
 With the explosion Ned Bashford was on his feet, no longer a tired Greek, but a violently angry young man.
@@ -1029,8 +1029,8 @@ She nodded.
 
 ===Chinese===
 这一炸，内德·巴什福德一跃而起，不再是疲惫的希腊人，而是一个怒气冲冲的年轻人。
-"比利不是恶棍，他是个好人，"洛蕾塔辩护，那份坚定叫巴什福德吃了一惊。
-"我猜你接下来就要告诉我，全是你自己的错了，"他讥讽道。
+“比利不是恶棍，他是个好人，”洛蕾塔辩护，那份坚定叫巴什福德吃了一惊。
+“我猜你接下来就要告诉我，全是你自己的错了，”他讥讽道。
 她点点头。
 
 ===Original===
@@ -1040,10 +1040,10 @@ Bashford ceased from his pacing up and down, and when he spoke, his voice was re
 “All right,” he said. “I don’t blame you in the least, Loretta. And you have been very honest. But Billy is right, and you are wrong. You must get married.”
 
 ===Chinese===
-"什么？"他吼起来。
-"全是我的错，"她平静地说。"我根本就不该由着他。怪我。"
+“什么？”他吼起来。
+“全是我的错，”她平静地说。“我根本就不该由着他。怪我。”
 巴什福德停止了来回踱步，开口时，声音认了命。
-"好吧，"他说。"我一点不怪你，洛蕾塔。你也算得很诚实了。可是比利对，你错。你们必须结婚。"
+“好吧，”他说。“我一点不怪你，洛蕾塔。你也算得很诚实了。可是比利对，你错。你们必须结婚。”
 
 ===Original===
 “To Billy?” she asked, in a dim, faraway voice.
@@ -1052,10 +1052,10 @@ Bashford ceased from his pacing up and down, and when he spoke, his voice was re
 “I shall,” he answered sternly. “You must. And Billy must. Do you understand?”
 
 ===Chinese===
-"同比利？"她问，声音幽幽的，像从很远的地方来。
-"对，同比利。这事我来办。他住哪儿？我会叫他娶的。"
-"可我不想同比利结婚呀！"她惊惶地叫起来。"唉，内德，你不会那么做吧？"
-"我会的，"他严厉地答。"你必须。比利也必须。你明白吗？"
+“同比利？”她问，声音幽幽的，像从很远的地方来。
+“对，同比利。这事我来办。他住哪儿？我会叫他娶的。”
+“可我不想同比利结婚呀！”她惊惶地叫起来。“唉，内德，你不会那么做吧？”
+“我会的，”他严厉地答。“你必须。比利也必须。你明白吗？”
 
 ===Original===
 Loretta buried her face in the cushioned chair back, and broke into a passionate storm of sobs.
@@ -1065,9 +1065,9 @@ He paced grimly back and forth, then stopped curiously to listen.
 
 ===Chinese===
 洛蕾塔把脸埋进圈椅的软靠背，爆发出一阵痛哭。
-他听着，起初只听清一句："可我不想离开黛西！我不想离开黛西！"
+他听着，起初只听清一句：“可我不想离开黛西！我不想离开黛西！”
 他铁青着脸来回踱步，随后停住脚，好奇地听。
-"我哪知道呢？——呜——呜，"洛蕾塔哭着。"他没有告诉我呀。别人谁也没亲过我。我做梦也没想到一个吻会这么可怕……直到，呜呜……直到他写了信给我。那封信我今天早上才收到。"
+“我哪知道呢？——呜——呜，”洛蕾塔哭着。“他没有告诉我呀。别人谁也没亲过我。我做梦也没想到一个吻会这么可怕……直到，呜呜……直到他写了信给我。那封信我今天早上才收到。”
 
 ===Original===
 His face brightened. It seemed as though light was dawning on him.
@@ -1077,8 +1077,8 @@ His heart sank.
 
 ===Chinese===
 他脸上放光了。他像是有点开窍了。
-"你哭的就是这个？"
-"不——不是。"
+“你哭的就是这个？”
+“不——不是。”
 他的心沉了下去。
 
 ===Original===
@@ -1088,10 +1088,10 @@ He nerved himself for another effort.
 “Now look here, Loretta, be sensible. What is this about kisses. You haven’t told me everything?”
 
 ===Chinese===
-"那你哭的是什么？"他声音里没了指望。
-"因为你说我必须同比利结婚。可我不想同比利结婚。我不想离开黛西。我也不知道自己想要什么。我死了倒好。"
+“那你哭的是什么？”他声音里没了指望。
+“因为你说我必须同比利结婚。可我不想同比利结婚。我不想离开黛西。我也不知道自己想要什么。我死了倒好。”
 他鼓起劲，再试一回。
-"你听我说，洛蕾塔，讲点道理。这亲嘴到底是怎么回事。你没有全告诉我吧？"
+“你听我说，洛蕾塔，讲点道理。这亲嘴到底是怎么回事。你没有全告诉我吧？”
 
 ===Original===
 “I﻿—I don’t want to tell you everything.”
@@ -1100,10 +1100,10 @@ She looked at him beseechingly in the silence that fell.
 “You must,” he said imperatively. “You must tell me everything.”
 
 ===Chinese===
-"我——我不想什么都告诉你。"
+“我——我不想什么都告诉你。”
 一阵沉默里，她哀告地望着他。
-"非说不可吗？"她终于颤声问。
-"非说不可，"他斩钉截铁。"你必须原原本本告诉我。"
+“非说不可吗？”她终于颤声问。
+“非说不可，”他斩钉截铁。“你必须原原本本告诉我。”
 
 ===Original===
 “Well, then﻿ ﻿… must I?”
@@ -1112,10 +1112,10 @@ She looked at him beseechingly in the silence that fell.
 “Go on,” Bashford commanded desperately.
 
 ===Chinese===
-"那么……非说不可？"
-"非说不可。"
-"他……我……我们……"她狼狈地开了头，随后脱口而出："我由着他，他就亲了我。"
-"说下去，"巴什福德豁出命地命令。
+“那么……非说不可？”
+“非说不可。”
+“他……我……我们……”她狼狈地开了头，随后脱口而出：“我由着他，他就亲了我。”
+“说下去，”巴什福德豁出命地命令。
 
 ===Original===
 “That’s all,” she answered.
@@ -1124,10 +1124,10 @@ She looked at him beseechingly in the silence that fell.
 “I mean﻿—er﻿—nothing worse?” He was overwhelmingly aware of his own awkwardness.
 
 ===Chinese===
-"就这些，"她答。
-"就这些？"他的话音里满是不信。
-"就这些？"她的声音里，问号也不小。
-"我是说——呃——没有更出格的？"他狼狈透了，只觉得自己笨口拙舌。
+“就这些，”她答。
+“就这些？”他的话音里满是不信。
+“就这些？”她的声音里，问号也不小。
+“我是说——呃——没有更出格的？”他狼狈透了，只觉得自己笨口拙舌。
 
 ===Original===
 “Worse?” She was frankly puzzled. “As though there could be! Billy said﻿—”
@@ -1136,9 +1136,9 @@ She looked at him beseechingly in the silence that fell.
 Bashford’s head was swimming.
 
 ===Chinese===
-"更出格？"她当真糊涂了。"哪还能有更出格的！比利说——"
-"他什么时候说的？"巴什福德猛地问。
-"就在我今天早上收到的那封信里。比利说，我们要是不结婚，我的……我们的……我们的亲嘴就是造孽。"
+“更出格？”她当真糊涂了。“哪还能有更出格的！比利说——”
+“他什么时候说的？”巴什福德猛地问。
+“就在我今天早上收到的那封信里。比利说，我们要是不结婚，我的……我们的……我们的亲嘴就是造孽。”
 巴什福德的脑袋晕了。
 
 ===Original===
@@ -1148,10 +1148,10 @@ Bashford absentmindedly brought out a cigarette.
 “Do you mind if I smoke?” he asked, as he struck a match.
 
 ===Chinese===
-"比利还说了什么？"他问。
-"他说，一个女人要是由得男人亲她，她就得嫁他——不嫁就造孽。他说这是规矩；我说这是又坏又恶的规矩，我不喜欢。我知道我造孽，"她倔强地添了一句，"可我管不住。"
+“比利还说了什么？”他问。
+“他说，一个女人要是由得男人亲她，她就得嫁他——不嫁就造孽。他说这是规矩；我说这是又坏又恶的规矩，我不喜欢。我知道我造孽，”她倔强地添了一句，“可我管不住。”
 巴什福德心不在焉地摸出一支烟。
-"我抽支烟，你不介意吧？"他一面划火柴一面问。
+“我抽支烟，你不介意吧？”他一面划火柴一面问。
 
 ===Original===
 Then he came to himself.
@@ -1161,9 +1161,9 @@ He bent over Loretta, caught her hands in his, then sat on the arm of the chair 
 
 ===Chinese===
 随即他回过神来。
-"恕我失礼，"他叫道，把火柴和烟一齐扔了。"我不想抽烟。我完全不是那个意思。我是说——"
+“恕我失礼，”他叫道，把火柴和烟一齐扔了。“我不想抽烟。我完全不是那个意思。我是说——”
 他俯身向着洛蕾塔，双手握住她的手，然后坐上椅子扶手，轻轻用一条胳膊揽住她。
-"洛蕾塔，我是个傻子。我说的是真心话。我还有更要紧的话说。我要你做我的妻子。"
+“洛蕾塔，我是个傻子。我说的是真心话。我还有更要紧的话说。我要你做我的妻子。”
 
 ===Original===
 He waited anxiously in the pause that followed.
@@ -1173,9 +1173,9 @@ He waited anxiously in the pause that followed.
 
 ===Chinese===
 接下来一阵静默，他焦灼地等着。
-"你倒是回我一句呀，"他催道。
-"我愿意……要是——"
-"嗯，说下去。要是怎样？"
+“你倒是回我一句呀，”他催道。
+“我愿意……要是——”
+“嗯，说下去。要是怎样？”
 
 ===Original===
 “If I don’t have to marry Billy.”
@@ -1184,10 +1184,10 @@ He waited anxiously in the pause that followed.
 “No, it isn’t the custom. Now, Loretta, will you marry me?”
 
 ===Chinese===
-"要是我不必同比利结婚。"
-"总不能我们俩你都嫁，"他几乎喊起来。
-"那也不是规矩……比利说的……他说的那个？"
-"对，那不是规矩。好了，洛蕾塔，你肯嫁我吗？"
+“要是我不必同比利结婚。”
+“总不能我们俩你都嫁，”他几乎喊起来。
+“那也不是规矩……比利说的……他说的那个？”
+“对，那不是规矩。好了，洛蕾塔，你肯嫁我吗？”
 
 ===Original===
 “Don’t be angry with me,” she pouted demurely.
@@ -1195,9 +1195,9 @@ He gathered her into his arms and kissed her.
 “I wish it were the custom,” she said in a faint voice, from the midst of the embrace, “because then I’d have to marry you, Ned dear﻿ ﻿… wouldn’t I?”
 
 ===Chinese===
-"别生我的气嘛，"她娇憨地撅起嘴。
+“别生我的气嘛，”她娇憨地撅起嘴。
 他把她搂进怀里，吻了她。
-"我倒巴不得那是规矩呢，"她偎在拥抱当中，声音细细地说，"因为那样我就非嫁你不可了，亲爱的内德……是不是？"
+“我倒巴不得那是规矩呢，”她偎在拥抱当中，声音细细地说，“因为那样我就非嫁你不可了，亲爱的内德……是不是？”
 
 ## “Just Meat” / 纯为财货
 
@@ -1385,7 +1385,7 @@ Matt’s eyes were beginning to sparkle, though sombrely, as his phlegmatic natu
 A string of large pearls emerged from wrappings of tissue paper and chamois skin. Jim scarcely glanced at them.
 
 ===Chinese===
-“多横财！多横财！”另一个喊得更狂热。
+“好一笔横财！好一笔横财！”另一个喊得更狂热。
 “差点忘了，”马特说着，手插进上衣内袋。
 一串大珍珠从薄纸和麂皮的包裹里露了出来。吉姆几乎没瞟它们一眼。
 
@@ -1574,7 +1574,7 @@ They read on silently, their heads side by side, the untouched coffee growing co
 Jim broke off to swear vilely and solemnly, concluding with, “Those damn oyster-eggs worth all that money!”
 
 ===Chinese===
-“原定昨夜十时乘*“萨约达”号*启程赴南洋诸岛——轮船因临时加货延误——”
+“原定昨夜十时乘*“萨约达”号*启程赴南太平洋诸岛——轮船因临时加货延误——”
 “所以咱们才在床上堵着他，”马特插话。“纯属手气——跟押中一赔五十的头马一个样。”
 “*“萨约达”号*今晨六时启了航——”
 “他没赶上，”马特说。“我瞧见他闹钟拨在五点。本来时间富余得很……偏偏我到了，把他的日程一笔勾销。接着念。”
@@ -1655,7 +1655,7 @@ Matt grunted a laugh and went on with his cooking. Jim poured out the coffee, bu
 “Hell’s the matter,” was the answer. “The Mexican cookin’ on your ranch’d be too much for me. If I’ve got hell a-comin’ in the next life, I’m not goin’ to torment my insides in this one. Damned peppers!”
 
 ===Chinese===
-“好一块好肉，”头一口下肚，吉姆下了判词。“可有句话我把你说明白。你那亚利桑那牧场，我永远不去，死了这条心吧。”
+“真是一块好肉，”头一口下肚，吉姆下了判词。“可有句话我把你说明白。你那亚利桑那牧场，我永远不去，死了这条心吧。”
 “这又是怎么了？”马特问。
 “地狱了呗，”回答是这么一句。“你牧场上的墨西哥菜我消受不起。来世反正有地狱等着我，这一世就别再糟蹋我这副五脏了。该死的辣椒！”
 
@@ -2217,7 +2217,7 @@ Ah Cho did not understand all this. He sat in the court room and waited for the 
 阿秋没有可以害怕的事。那桩凶杀他一丝一毫也没沾手。不错，案发时他在场，种植园的监工施默尔事后立刻冲进苦力棚屋，把他和另外四五个人一并堵在了里头；可那又怎么样？钟嘎身上只挨了两刀。五六个汉子断乎捅不出两个刀口。充其量，就算一个人只捅一刀，也至多是两个人干的。
 阿秋就是这样盘算的，所以他和四个同伴就案发经过向法庭供话的时候，撒谎、支吾、搅浑水。他们听见了凶杀的动静，于是像施默尔一样，朝出事的地方跑了去。他们比施默尔先到——如此而已。诚然，施默尔作证说，他恰好路过，被争吵声吸引，在棚屋外头站了至少五分钟；随后他进去时，发现这几名被告已经在里面；而且他们不可能是刚进去的，因为他一直守着棚屋唯一的那扇门。可那又怎么样？阿秋和四个同案犯都作证说，施默尔记岔了。到头来他们总会放人的。这一点他们全都笃定。五个人的脑袋，总不至于为两个刀口搬家。再说，杀人的事没有一个洋鬼子亲眼看见。可这些法国人偏偏这么蠢。要在中国，阿秋知道得清楚，县官会把他们一个个送上大刑，真相立马就有了。在大刑底下，真相容易得很。可这些法国人不用刑——真是蠢上加蠢！所以他们永远查不出是谁杀了钟嘎。
 可是这些事阿秋全不明白。拥有这座种植园的那家英国公司，是花了大本钱才把这五百名苦力运进塔希提的。股东们嚷嚷着要分红，公司却一个子儿还没分过；因此公司可不想让它花大价钱买来的契约劳工，开这种自相残杀的头。何况还有法国人，正巴不得把法国法律的种种美德与好处，加到中国佬（Chinago）头上。隔三差五立个榜样，再好不过；再说，新喀里多尼亚这块地方，若不是用来让人在那里苦熬岁月、以偿其为人的软弱之罪，又有什么用处呢？
-这些阿秋都不懂。他坐在法庭里，等那份理不出头绪的判决早点下来，好放他和同伴们回种植园做工，把契约熬满。这判决很快就会下的。程序已近尾声，这个他看得出来。不再有人作证，不再有满堂聒噪。法国鬼子也乏了，显然也在等着宣判。等着等着，他回想起自己这一辈子，想起画押立契、上船来塔希提的那段日子。他海边村子里的年景艰难，当他把自己典出去、到南洋做五年工、一天挣五角墨西哥银元的时候，还自认走运。他村里有整年苦干才挣十块墨西哥银元的汉子，有成年累月打渔网才挣五块的女人，商铺人家里的使唤丫头，伺候一年才得四块。而他一天就能挣五角；只要一天，单单一天，就能挣下这笔王爷般的巨款！活计苦些又算什么？五年期满他就回老家——契约上写着的——从此再不用做工了。他会做一辈子富人，有自己的房子，有老婆，有儿女长大成人来孝敬他。对了，屋后还要有一方小园子，一处静心养性的所在，小小一方池塘里养金鱼，几株树上挂风铃叮咚，四周围一道高墙，好教他的静养不受搅扰。
+这些阿秋都不懂。他坐在法庭里，等那份理不出头绪的判决早点下来，好放他和同伴们回种植园做工，把契约熬满。这判决很快就会下的。程序已近尾声，这个他看得出来。不再有人作证，不再有满堂聒噪。法国鬼子也乏了，显然也在等着宣判。等着等着，他回想起自己这一辈子，想起画押立契、上船来塔希提的那段日子。他海边村子里的年景艰难，当他把自己典出去、到南太平洋做五年工、一天挣五角墨西哥银元的时候，还自认走运。他村里有整年苦干才挣十块墨西哥银元的汉子，有成年累月打渔网才挣五块的女人，商铺人家里的使唤丫头，伺候一年才得四块。而他一天就能挣五角；只要一天，单单一天，就能挣下这笔王爷般的巨款！活计苦些又算什么？五年期满他就回老家——契约上写着的——从此再不用做工了。他会做一辈子富人，有自己的房子，有老婆，有儿女长大成人来孝敬他。对了，屋后还要有一方小园子，一处静心养性的所在，小小一方池塘里养金鱼，几株树上挂风铃叮咚，四周围一道高墙，好教他的静养不受搅扰。
 
 ===Original===
 Well, he had worked out three of those five years. He was already a wealthy man (in his own country) through his earnings, and only two years more intervened between the cotton plantation on Tahiti and the meditation and repose that awaited him. But just now he was losing money because of the unfortunate accident of being present at the killing of Chung Ga. He had lain three weeks in prison, and for each day of those three weeks he had lost fifty cents. But now judgment would soon be given, and he would go back to work.
@@ -2241,11 +2241,11 @@ The five Chinagos were taken back to jail. They were not shocked nor grieved. Th
 Cruchot was a gendarme. He had seen twenty years of service in the colonies, from Nigeria and Senegal to the South Seas, and those twenty years had not perceptibly brightened his dull mind. He was as slow-witted and stupid as in his peasant days in the south of France. He knew discipline and fear of authority, and from God down to the sergeant of gendarmes the only difference to him was the measure of slavish obedience which he rendered. In point of fact, the sergeant bulked bigger in his mind than God, except on Sundays when God’s mouthpieces had their say. God was usually very remote, while the sergeant was ordinarily very close at hand.
 
 ===Chinese===
-这些白鬼子没法子懂。阿秋坐在法庭里等判决，一面捉摸他们的高深莫测。他们脑子后头转的什么念头，谁也说不透。白鬼子他见过几个，全是一路货——船上的官员和水手，法国的官老爷，种植园上的几个白人，连施默尔算在内。他们的心思全走的是些神秘道道，够不着，摸不到。他们没来由地动怒，一动怒就危险。那时候他们跟野兽一个样。他们为鸡毛蒜皮犯愁，赶起活来，有时连中国佬都赛不过。他们不像中国佬那样有节度；他们是饕餮，吃得吓人，喝得更吓人。一个举动，这一回讨了白鬼子的欢心，下一回没准就惹来一场雷霆。中国佬永远拿不准。白鬼子眼睛后头挂着一幅帘子，把他们脑子后头遮得严严的，不叫中国人的目光看进去。而最了不得的，还是白鬼子那种可怕的能耐——办事的能耐，让事情转起来的能耐，做出名堂来的能耐，叫一切爬的蠕的东西、连五行八作的自然力本身，都俯首听命的能耐。是啊，白人又古怪又神通，他们是鬼。瞧瞧施默尔。
+这些白鬼子没法子懂。阿秋坐在法庭里等判决，一面捉摸他们的高深莫测。他们脑子后头转的什么念头，谁也说不透。白鬼子他见过几个，全是一路货——船上的官员和水手，法国的官老爷，种植园上的几个白人，连施默尔算在内。他们的心思全走的是些神秘道道，够不着，摸不到。他们没来由地动怒，一动怒就危险。那时候他们跟野兽一个样。他们为鸡毛蒜皮犯愁，赶起活来，有时连中国佬都赛不过。他们不像中国佬那样有节度；他们是饕餮，吃得吓人，喝得更吓人。一个举动，这一回讨了白鬼子的欢心，下一回没准就惹来一场雷霆。中国佬永远拿不准。白鬼子眼睛后头挂着一幅帘子，把他们脑子后头遮得严严的，不叫中国人的目光看进去。而最了不得的，还是白鬼子那种可怕的能耐——办事的能耐，让事情转起来的能耐，做出名堂来的能耐，叫一切爬的蠕的东西、连天地自然力本身，都俯首听命的能耐。是啊，白人又古怪又神通，他们是鬼。瞧瞧施默尔。
 阿秋不明白，判决为什么这样难产。受审的人没有一个碰过钟嘎一根指头。单是阿三一个人杀了他。阿三干得干净利落：一只手揪住钟嘎的辫子，把他的头往后一扳，另一只手从背后绕过去，把刀子捅进他身子。捅了两刀。就在这法庭上，阿秋闭上眼，又把那桩凶杀从头看了一遍——口角，难听的话你来我往，脏水泼到列祖列宗头上，咒骂罚到没出世的子子孙孙身上，阿三猛地一扑，揪住钟嘎的辫子，刀子两回没进他的肉，门轰地撞开，施默尔冲进来，众人夺门而逃，阿三脱身走脱，施默尔的皮带横飞，把余下的人抽进墙角，左轮枪朝天一响，召来帮手救应施默尔。阿秋重新过了一遍，浑身发抖。皮带有一抽擦上他的脸颊，揭掉一层皮。施默尔在证人席上指认阿秋的时候，指的就是这些伤痕。到方才，那些印子才算看不出来了。好一抽。再往当中偏半寸，他这只眼睛就没了。想到这儿，阿秋把整桩事忘了，眼前浮起他回乡之后将有的那座静心园。
 法官宣判的时候，他面无表情地坐着。四个同伴也一样面无表情。翻译解说的时候，他们依旧不动声色：五人谋杀钟嘎罪名成立，阿周斩首，阿秋发配新喀里多尼亚服苦役二十年，王利十二年，阿通十年。这事犯不上激动。连阿周都木然得像具木乃伊，尽管掉脑袋的正是他。法官又补了几句，翻译解说道：阿周的脸叫施默尔的皮鞭抽伤得最重，指认因此最确凿，反正总得有一个人偿命，那不如就是他。再者，阿秋的脸同样抽伤得不轻，足证他案发在场、断然参与，这才挣下这二十年苦役。一路数到阿通的十年，每一桩判决的分量都解说了个明白。法庭最后说，中国佬们要把这个教训记在心里，叫他们知道，哪怕天塌下来，塔希提这儿的法律也要办到底。
 五名中国佬被押回牢里。他们不震惊，也不哀恸。判决出人意料，这原是他们同白鬼子打交道教惯了的。从白鬼子身上，一个中国佬难得指望什么，只指望意外。没犯的罪领了重罚，也不比白鬼子干出的千奇百怪更稀奇。往后的几个星期里，阿秋常常怀着淡淡的猎奇打量阿周。他的脑袋要给断头机切下来，那机器正在种植园上搭起来。他不会再有迟暮之年，不会再有清静的园子。阿秋参详起生死来。至于他自己，他倒不慌。二十年无非二十年。他的园子不过隔着这么些年头——仅此而已。他年轻，亚洲人的耐心长在他骨头里。他等得起这二十年，到那时他血里的燥热也凉了，正合适进那座安然受用的园子。他想好了园子的名字，就叫“晨静园”。这念头叫他快活了一整天，还引得他编出一条讲忍耐之德的格言来。这条格言大见用处，尤其宽慰了王利和阿通。唯独阿周不稀罕这条格言。他的脑袋同身子分家，就在旦夕之间，犯不上再拿出耐性去等。他烟抽得好，饭吃得好，觉睡得好，全不操心日子走得慢。
-克吕肖是个宪兵。他在各殖民地当差二十年，从尼日利亚、塞内加尔一路到南洋，那二十年也没能把他那颗愚钝的脑子磨亮几分。他还像在法兰西南部当庄稼汉的年月一样，迟钝、愚鲁。他懂的只有军纪和对官长的惧怕，从上帝一路到宪兵军士，在他眼里差别只在奉承奴颜的分寸多寡。说实在的，宪兵军士在他心里比上帝还魁伟，只除了礼拜天，上帝的代言人们开口的时候。上帝向来远在天边，军士却向来近在眼前。
+克吕肖是个宪兵。他在各殖民地当差二十年，从尼日利亚、塞内加尔一路到南太平洋，那二十年也没能把他那颗愚钝的脑子磨亮几分。他还像在法兰西南部当庄稼汉的年月一样，迟钝、愚鲁。他懂的只有军纪和对官长的惧怕，从上帝一路到宪兵军士，在他眼里差别只在奉承奴颜的分寸多寡。说实在的，宪兵军士在他心里比上帝还魁伟，只除了礼拜天，上帝的代言人们开口的时候。上帝向来远在天边，军士却向来近在眼前。
 
 ===Original===
 Cruchot it was who received the order from the Chief Justice to the jailer commanding that functionary to deliver over to Cruchot the person of Ah Chow. Now, it happened that the Chief Justice had given a dinner the night before to the captain and officers of the French man-of-war. His hand was shaking when he wrote out the order, and his eyes were aching so dreadfully that he did not read over the order. It was only a Chinago’s life he was signing away, anyway. So he did not notice that he had omitted the final letter in Ah Chow’s name. The order read “Ah Cho,” and, when Cruchot presented the order, the jailer turned over to him the person of Ah Cho. Cruchot took that person beside him on the seat of a wagon, behind two mules, and drove away.
@@ -2429,7 +2429,7 @@ Then he was aware that the board had come to rest, and from muscular pressures a
 > Endnote: *The Tract of the Quiet Way*.
 
 ===Chinese===
-> 尾注：《阴骘文》（*The Tract of the Quiet Way*）。
+> 原书尾注：《阴骘文》（*The Tract of the Quiet Way*）。
 
 ## Make Westing / 赶西程
 
@@ -2450,7 +2450,7 @@ Blow! Captain Dan Cullen instanced all his thirty years at sea to prove that nev
 
 ===Chinese===
 *玛丽·罗杰斯*号绷得变了形，船员绷得变了形，船主丹·卡伦，那条大汉，也同样绷得变了形。也许他绷得最厉害，因为那场泰坦之战的全部责任都压在他一人身上。他多数时候和衣而睡，尽管他难得睡着。夜里他在甲板上出没，一个高大、魁伟、健壮的鬼影，被三十年的海上烈日晒得黢黑，浑身毛发赛过猩猩。而缠住他的，是一个行动的念头，一句给合恩角的航行指南：*无论做什么，都要赶西程！赶西程！*这成了一种魔怔。他别的什么都不想，只是偶尔咒骂上帝，骂他派来这样恶毒的天气。
-*赶西程！*他贴住合恩角，十几次顶风停船，让那铁角处在东偏北、或北东北二十来海里外。可每一次，那永恒的西风都把他掼回去，他反倒向东赶了路。他一场大风接一场大风地斗，往南斗到 64 度，斗进南极的浮冰群里，把自己不朽的灵魂典给黑暗诸神，只为换一星西程，换一阵能送他绕过去的斜风。可他偏偏又向东赶了路。绝望之下，他试过取道勒美尔海峡。走到一半，风转到西北偏北，气压表落到 28.88，他掉头在一阵旋风般的狂怒大风前面逃窜，只差一根头发丝，*玛丽·罗杰斯*号就要码在那黑牙般的礁石上了。他有两回往西走到迭戈拉米雷斯礁，其中一回，夹在两场雪暴之间，全靠望见正前方四分之一海里处那些船只的墓碑，才捡回一条船。
+*赶西程！*他贴住合恩角，十几次顶风停船，让那铁角处在东偏北、或北北东二十来海里外。可每一次，那永恒的西风都把他掼回去，他反倒向东赶了路。他一场大风接一场大风地斗，往南斗到 64 度，斗进南极的浮冰群里，把自己不朽的灵魂典给黑暗诸神，只为换一星西程，换一阵能送他绕过去的斜风。可他偏偏又向东赶了路。绝望之下，他试过取道勒美尔海峡。走到一半，风转到西北偏北，气压表落到 28.88，他掉头在一阵旋风般的狂怒大风前面逃窜，只差一根头发丝，*玛丽·罗杰斯*号就要码在那黑牙般的礁石上了。他有两回往西走到迭戈拉米雷斯礁，其中一回，夹在两场雪暴之间，全靠望见正前方四分之一海里处那些船只的墓碑，才捡回一条船。
 刮吧！丹·卡伦船长拿他海上整整三十年的阅历作证，证明从没刮过这么大的风。他作证的时候，*玛丽·罗杰斯*号正顶风停着；而为了把这证词钉死，不出半个钟头，*玛丽·罗杰斯*号就被压得横倾到舱口。她那面崭新的主中桅帆和刚出师的斜桁帆，像绵纸一样被刮跑了；另五面帆，卷好收拢、双道束帆索扎牢，也被吹散，从桁上剥了下去。天亮之前，*玛丽·罗杰斯*号又两度被压到舱口，舷墙上凿出了洞，好卸去压在甲板上那整座大洋的分量。
 
 ===Original===
@@ -2469,7 +2469,7 @@ On Saturday morning, July 24, George Dorety awoke to a feeling of life and headl
 All Saturday and Saturday night the *Mary Rogers* raced her westing. Persistently she logged her fourteen knots, so that by Sunday morning she had covered three hundred and fifty miles. If the wind held, she would make around. If it failed, and the snorter came from anywhere between southwest and north, back the *Mary Rogers* would be hurled and be no better off than she had been seven weeks before. And on Sunday morning the wind *was* failing. The big sea was going down and running smooth. Both watches were on deck setting sail after sail as fast as the ship could stand it. And now Captain Cullen went around brazenly before God, smoking a big cigar, smiling jubilantly, as if the failing wind delighted him, while down underneath he was raging against God for taking the life out of the blessed wind. *Make westing!* So he would, if God would only leave him alone. Secretly, he pledged himself anew to the Powers of Darkness, if they would let him make westing. He pledged himself so easily because he did not believe in the Powers of Darkness. He really believed only in God, though he did not know it. And in his inverted theology God was really the Prince of Darkness. Captain Cullen was a devil-worshipper, but he called the devil by another name, that was all.
 
 ===Chinese===
-大副呢，也决不是萎靡胃口的急救药。他名叫约书亚·希金斯，论出身和手劲算个水手，论器量只是个灶下烧火的。他是个浑身关节松垮、整天抽鼻子的东西，狠心、自私、怯懦，没有灵魂，怕丹·卡伦怕得要命，转过头去欺负水手；水手们都知道，大副背后站着卡伦船长——立法者与强迫者，驱赶者与毁灭者，一打恶霸大副的化身。在地球南端这等狂暴的天气里，约书亚·希金斯索性不洗脸了。他那张油污的脸，往往把乔治·多尔蒂好不容易攒下的一点胃口也败光。搁在平常，这桩盥洗上的失职少不了要吃卡伦船长的白眼和训斥，可眼下他满脑子都是赶西程，凡与此无关的事一概进不来。大副的脸干净不干净，同西程没有半点关系。往后，等船到了太平洋南纬 50 度，约书亚·希金斯自会突兀地把脸一洗。眼下呢，在舱室的餐桌边——添灯油的时候，灰蒙蒙的天光同灯光轮换着——乔治·多尔蒂坐在两块骨头中间，一块是老虎，一块是鬣狗，心里纳闷上帝造他们出来做什么。二副马修·特纳是个真正的水手、一条汉子，可多尔蒂享受不到他的陪伴作慰藉，因为他是等他们吃完，独自一个人吃的。
+大副呢，也决不是萎靡胃口的急救药。他名叫约书亚·希金斯，论行当和门路算个水手，论器量只是个灶下烧火的。他是个浑身关节松垮、整天抽鼻子的东西，狠心、自私、怯懦，没有灵魂，怕丹·卡伦怕得要命，转过头去欺负水手；水手们都知道，大副背后站着卡伦船长——立法者与强迫者，驱赶者与毁灭者，一打恶霸大副的化身。在地球南端这等狂暴的天气里，约书亚·希金斯索性不洗脸了。他那张油污的脸，往往把乔治·多尔蒂好不容易攒下的一点胃口也败光。搁在平常，这桩盥洗上的失职少不了要吃卡伦船长的白眼和训斥，可眼下他满脑子都是赶西程，凡与此无关的事一概进不来。大副的脸干净不干净，同西程没有半点关系。往后，等船到了太平洋南纬 50 度，约书亚·希金斯自会突兀地把脸一洗。眼下呢，在舱室的餐桌边——添灯油的时候，灰蒙蒙的天光同灯光轮换着——乔治·多尔蒂坐在那两人中间，一个是老虎，一个是鬣狗，心里纳闷上帝造他们出来做什么。二副马修·特纳是个真正的水手、一条汉子，可多尔蒂享受不到他的陪伴作慰藉，因为他是等他们吃完，独自一个人吃的。
 7 月 24 日，星期六早晨，乔治·多尔蒂醒来，觉出一种生机，一股一往无前的冲劲。到了甲板上，他看见*玛丽·罗杰斯*号正乘着呼啸的东南风疾驶。只张着下中桅帆和前帆，再没有别的。这是她挺得住的全部了，可她正跑着十四节——多尔蒂上甲板时，特纳先生是凑着他耳朵喊的。而且全是西程。她终于要绕过合恩角了……只要这风顶得住。特纳先生一脸欢喜。苦斗的尽头已经在望。可卡伦船长的脸不见欢喜。走过多尔蒂身边时，他冲他皱了皱眉。卡伦船长不想让上帝知道他对这风称心。他心里揣着的是一个存心使坏的上帝，并且在灵魂深处相信：上帝一旦知道这是阵好风，立马就会把它抹掉，从西边送来一场狂风。于是他在上帝面前轻手轻脚，把欢喜捂在眉头和咕哝的咒骂底下，就这样骗过了上帝——因为在丹·卡伦害怕的天下万物里，上帝是唯一的一件。
 整个星期六和星期六夜里，*玛丽·罗杰斯*号赛着她的西程。她一程不落地跑着十四节，到星期天早晨，已经跑出三百五十海里。风要是顶得住，她就能绕过去。风要是泄了，狂风从西南到北面随便哪个方向压过来，*玛丽·罗杰斯*号就会被掼回去，落得比七个星期前好不了半分。而星期天早晨，风*果然*在泄。大涌正在平下去，越跑越顺。两班人手都在甲板上，船挺得住多快，就多快地一面接一面张帆。这下卡伦船长在上帝面前大摇大摆起来，叼着大雪茄，满面欢腾，仿佛风的衰竭正中下怀，可心底里，他正对上帝发火，恨他抽走了这顺风里的生命。*赶西程！*他就是要赶，只要上帝肯放他一马。他暗地里把自己重新许给黑暗诸神，条件是他们放他赶西程。他许得那样爽快，因为他不信黑暗诸神。他真正信的只有上帝，虽然他自己不知道。而在他那颠倒的神学里，上帝其实就是黑暗之君。卡伦船长是个拜魔鬼的，只是他管魔鬼叫了另一个名字，如此而已。
 
@@ -2578,8 +2578,8 @@ But, as already stated, the Doctor was in a remarkably gracious mood. When infor
 
 ===Chinese===
 比克内尔医生这天心情出奇地和悦。前一夜死了个人——不过小小的意外，一点点的疏忽，如此而已，那人本来也许挺得过来的。虽说死的只是个水手，无数不洗澡的下等人中的一个，收容医院的管事却整个上午如坐针毡。叫他不安的并不是人死了——这一层他太了解医生了——他的苦处在那手术做得太漂亮。那是外科里数一数二的精微手术，做得又巧、又大胆，也一样地成功。往后全看调理，看护士，看管事。可人死了。小事一桩，一点疏忽，却足够把比克内尔医生职业上的雷霆引到头上，也够叫职员和护士们在往后二十四小时里不得安生。
-可是，如前所述，医生这天心情出奇地和悦。管事战战兢兢来报，说那人出乎意料地一命呜呼了，他嘴唇上连半个责备的音节都没有；非但如此，那嘴唇还撮起来，悠悠地飘出几段拉格泰姆，中间只断了一回，为的是和气地问候一句对方家大公子的贵恙。管事只怕自己听岔了案情的要领，又说了一遍。
-"是了，是了，"比克内尔医生不耐烦地说，"我知道了。'永远如一'怎么样了？可以出院了么？"
+可是，如前所述，医生这天心情出奇地和悦。管事战战兢兢来报，说那人出乎意料地一命呜呼了，他嘴唇上连半个责备的音节都没有；非但如此，那嘴唇还撮起来，悠悠地飘出几段拉格泰姆，中间只断了一回，为的是和气地问候一句对方家大公子可安好。管事只怕自己听岔了案情的要领，又说了一遍。
+“是了，是了，”比克内尔医生不耐烦地说，“我知道了。‘永远如一’怎么样了？可以出院了么？”
 
 ===Original===
 “Yes. They’re helping him dress now,” the steward answered, passing on to the round of his duties, content that peace still reigned within the iodine-saturated walls.
@@ -2588,10 +2588,10 @@ So it had been in the case of Semper Idem. The mystery of the man had not appeal
 So, on this morning that Semper Idem was to leave the hospital, hale and hearty, Doctor Bicknell’s geniality was in nowise disturbed by the steward’s report, and he proceeded cheerfully to bring order out of the chaos of a child’s body which had been ground and crunched beneath the wheels of an electric car.
 
 ===Chinese===
-"可以了。这会儿他们正伺候他穿衣裳呢，"管事答着，自去巡视他的差事，心里踏实：碘酒气浸透的四面墙里，太平依旧。
-全亏"永远如一"康复，才算把水手那条命给比克内尔医生补齐了。人命在他眼里一文不值，不过是这一行免不掉的晦气事；可是病例，啊，病例才是一切。认识他的人动辄骂他屠夫，他的同行却众口一词：站上手术台的，再没有比他更大胆、也更拿得起的人。他不是个富于想象的人。他没有感情，也就容不得感情。他的天性精确、严谨、科学。人在他眼里不过是棋子，没有个性，没有人的价值。可当作病例就不同了。一个人碎得越厉害，攥住性命的把柄越悬，在比克内尔医生眼里分量就越重。丢下一个遭了寻常意外的桂冠诗人，去救一个没名没姓、血肉模糊、偏不肯死、存心违抗一切生命法则的流浪汉，他会像小孩子丢下潘趣与朱迪木偶戏去看马戏一样，说换就换。
-"永远如一"这一案也正是如此。这人的神秘打动不了他，他的沉默，还有那些黄色记者在几期礼拜天特刊上大炒特炒而一无所获的、蒙着面纱的罗曼史，也打动不了他。可是"永远如一"的喉咙割开了。要害正在这里。他的兴致全落在这里。从耳朵割到耳朵，一千个外科医生里没有一个肯为他能活下来弹一下指头。可多亏手脚麻利的市立救护车，多亏比克内尔医生，他到底被拖回了这个他一心要离开的世界。病人抬进来的时候，医生的同僚们直摇头。没救，他们说。喉咙、气管、颈静脉，差不多断绝，失血之惨，触目惊心。正因结局早定，比克内尔医生用的法子、做下的事，连他们以同行的身份看了都发抖。可是看哪！这人活过来了。
-于是，在这个"永远如一"康复出院的早晨，管事的报告全没有搅扰比克内尔医生的兴致，他快快活活接着干手头的活：从一具叫电车车轮碾得研碎压烂的孩子躯体里，理出个秩序来。
+“可以了。这会儿他们正伺候他穿衣裳呢，”管事答着，自去巡视他的差事，心里踏实：碘酒气浸透的四面墙里，太平依旧。
+全亏“永远如一”康复，才算把水手那条命给比克内尔医生补齐了。人命在他眼里一文不值，不过是这一行免不掉的晦气事；可是病例，啊，病例才是一切。认识他的人动辄骂他屠夫，他的同行却众口一词：站上手术台的，再没有比他更大胆、也更拿得起的人。他不是个富于想象的人。他没有感情，也就容不得感情。他的天性精确、严谨、科学。人在他眼里不过是棋子，没有个性，没有人的价值。可当作病例就不同了。一个人碎得越厉害，攥住性命的把柄越悬，在比克内尔医生眼里分量就越重。丢下一个遭了寻常意外的桂冠诗人，去救一个没名没姓、血肉模糊、偏不肯死、存心违抗一切生命法则的流浪汉，他会像小孩子丢下潘趣与朱迪木偶戏去看马戏一样，说换就换。
+“永远如一”这一案也正是如此。这人的神秘打动不了他，他的沉默，还有那些黄色记者在几期礼拜天特刊上大炒特炒而一无所获的、蒙着面纱的罗曼史，也打动不了他。可是“永远如一”的喉咙割开了。要害正在这里。他的兴致全落在这里。从耳朵割到耳朵，一千个外科医生里没有一个肯为他能活下来弹一下指头。可多亏手脚麻利的市立救护车，多亏比克内尔医生，他到底被拖回了这个他一心要离开的世界。病人抬进来的时候，医生的同僚们直摇头。没救，他们说。喉咙、气管、颈静脉，差不多断绝，失血之惨，触目惊心。正因结局早定，比克内尔医生用的法子、做下的事，连他们以同行的身份看了都发抖。可是看哪！这人活过来了。
+于是，在这个“永远如一”康复出院的早晨，管事的报告全没有搅扰比克内尔医生的兴致，他快快活活接着干手头的活：从一具叫电车车轮碾得研碎压烂的孩子躯体里，理出个秩序来。
 
 ===Original===
 As many will remember, the case of Semper Idem aroused a vast deal of unseemly yet highly natural curiosity. He had been found in a slum lodging, with throat cut as aforementioned, and blood dripping down upon the inmates of the room below and disturbing their festivities. He had evidently done the deed standing, with head bowed forward that he might gaze his last upon a photograph which stood on the table propped against a candlestick. It was this attitude which had made it possible for Doctor Bicknell to save him. So terrific had been the sweep of the razor that had he had his head thrown back, as he should have done to have accomplished the act properly, with his neck stretched and the elastic vascular walls distended, he would have of a certainty well-nigh decapitated himself.
@@ -2599,9 +2599,9 @@ At the hospital, during all the time he travelled the repugnant road back to lif
 And that one particular was the photograph. If it were at all a likeness, the woman who gazed frankly out upon the onlooker from the card-mount must have been a striking creature indeed. It was an amateur production, for the detectives were baffled in that no professional photographer’s signature or studio was appended. Across a corner of the mount, in delicate feminine tracery, was written: “*Semper idem; semper fidelis.*” And she looked it. As many recollect, it was a face one could never forget. Clever halftones, remarkably like, were published in all the leading papers at the time; but such procedure gave rise to nothing but the uncontrollable public curiosity and interminable copy to the space-writers.
 
 ===Chinese===
-许多人还记得，"永远如一"一案曾激起过一大片不成体统、却也极其自然的好奇。他是在贫民窟一间寄宿屋里被人发现的，喉咙如前所述割开了，血一滴一滴漏下去，漏进楼下那间屋住客的欢聚里，搅了他们的兴。他分明是站着行的事，头向前俯着，好把他最后一眼留给桌上那张斜倚烛台立着的照片。正是这个姿势救了他，叫比克内尔医生有了下手之处。那剃刀挥得如此狠，倘若他像要把事办得体面的人那样，把头往后一仰，脖颈绷直，富于弹性的血管壁撑开，那他几乎准定把自己割得身首异处。
+许多人还记得，“永远如一”一案曾激起过一大片不成体统、却也极其自然的好奇。他是在贫民窟一间寄宿屋里被人发现的，喉咙如前所述割开了，血一滴一滴漏下去，漏进楼下那间屋住客的欢聚里，搅了他们的兴。他分明是站着行的事，头向前俯着，好把他最后一眼留给桌上那张斜倚烛台立着的照片。正是这个姿势救了他，叫比克内尔医生有了下手之处。那剃刀挥得如此狠，倘若他像要把事办得体面的人那样，把头往后一仰，脖颈绷直，富于弹性的血管壁撑开，那他几乎准定把自己割得身首异处。
 在医院里，在他一路走完那条重返人世的可厌长路的全部时日里，他嘴唇上没有漏出一个字。警察局长派来的暗探，也没能从他身上探出任何东西。没人认得他，从前也没人见过他、听说过他。他完完全全、彻头彻尾只属于当下。他的衣裳和周遭是最下等苦力的，他的手却是绅士的手。可是除了一点，再寻不出一星半点文字，寻不出任何足以指明他的过去或身世的东西。
-那一点便是那张照片。倘若它还算肖似，那么从相卡上坦然直视观者的那个女人，必定是个惊人的尤物。那是件业余作品，侦探们一筹莫展，因为没有署任何照相馆的字号或印记。相卡一角，一行娟秀的女子笔迹写着："*Semper idem; semper fidelis*——永远如一，永远忠贞。"她当得起这话。许多人还记得，那是一张叫人过目难忘的脸。当时各家大报都登了惟妙惟肖的照相铜版；可是这一手除了撩起公众压不住的好奇、给跑量写手添了没完没了的稿子，一无所成。
+那一点便是那张照片。倘若它还算肖似，那么从相卡上坦然直视观者的那个女人，必定是个惊人的尤物。那是件业余作品，侦探们一筹莫展，因为没有署任何照相馆的字号或印记。相卡一角，一行娟秀的女子笔迹写着：“*Semper idem; semper fidelis*——永远如一，永远忠贞。”她当得起这话。许多人还记得，那是一张叫人过目难忘的脸。当时各家大报都登了惟妙惟肖的照相铜版；可是这一手除了撩起公众压不住的好奇、给跑量写手添了没完没了的稿子，一无所成。
 
 ===Original===
 For want of a better name, the rescued suicide was known to the hospital attendants, and to the world, as Semper Idem. And Semper Idem he remained. Reporters, detectives, and nurses gave him up in despair. Not one word could he be persuaded to utter; yet the flitting conscious light of his eyes showed that his ears heard and his brain grasped every question put to him.
@@ -2610,10 +2610,10 @@ Semper Idem still remained mute. He seemed anxious to be gone. Not a word could 
 Maintaining his dogged silence, yielding to the other’s examination in much the manner of a leashed lion, Semper Idem betrayed only his desire to drop from out of the public eye.
 
 ===Chinese===
-因为想不出更好的名字，医院上下，连同外面的世界，都管这位救回来的自杀者叫"永远如一"。他也就一直是"永远如一"。记者、侦探、护士们先后绝望地撒了手。任你怎么劝，他一个字也不肯吐；可他眼里掠过的清醒的光表明：他耳朵听得见，你问的每一句话，他脑子里都接得住。
-不过，当医生在办公室里停下脚步，同病人作别的时候，这层神秘与罗曼史在他兴味里一点份量也不占。他，这位医生，在这个人身上创造了奇迹，干下了外科编年史上近乎史无前例的事。他不在乎这人是谁、干什么的，往后也极难得再见到他；可是，像艺术家凝望完工的造物一样，他想最后看一眼自己手和脑的作品。
-"永远如一"依旧一言不发。他像是急着要走。医生从他嘴里掏不出一个字，也懒得再掏。他细细察看康复者的喉咙，在那道可怕的伤疤上流连不去，带着父母那种半是爱抚的摩挲。那实在不是个悦目的景象。一条怒赤的线环着喉咙——活像这人刚从绞刑吏的索套里逃生——两耳边没入，看那走势，是要在后颈上把这一圈火赤的边界画拢。
-"永远如一"死守住他的沉默，由着对方检查，那样子很像一头拴着链子的狮子，只露出一桩心思：从众人眼皮底下退出去。
+因为想不出更好的名字，医院上下，连同外面的世界，都管这位救回来的自杀者叫“永远如一”。他也就一直是“永远如一”。记者、侦探、护士们先后绝望地撒了手。任你怎么劝，他一个字也不肯吐；可他眼里掠过的清醒的光表明：他耳朵听得见，你问的每一句话，他脑子里都接得住。
+不过，当医生在办公室里停下脚步，同病人作别的时候，这层神秘与罗曼史在他兴味里一点分量也不占。他，这位医生，在这个人身上创造了奇迹，干下了外科编年史上近乎史无前例的事。他不在乎这人是谁、干什么的，往后也极难得再见到他；可是，像艺术家凝望完工的造物一样，他想最后看一眼自己手和脑的作品。
+“永远如一”依旧一言不发。他像是急着要走。医生从他嘴里掏不出一个字，也懒得再掏。他细细察看康复者的喉咙，在那道可怕的伤疤上流连不去，带着父母那种半是爱抚的摩挲。那实在不是个悦目的景象。一条怒赤的线环着喉咙——活像这人刚从绞刑吏的索套里逃生——两耳边没入，看那走势，是要在后颈上把这一圈火赤的边界画拢。
+“永远如一”死守住他的沉默，由着对方检查，那样子很像一头拴着链子的狮子，只露出一桩心思：从众人眼皮底下退出去。
 
 ===Original===
 “Well, I’ll not keep you,” Doctor Bicknell finally said, laying a hand on the man’s shoulder and stealing a last glance at his own handiwork. “But let me give you a bit of advice. Next time you try it on, hold your chin up, so. Don’t snuggle it down and butcher yourself like a cow. Neatness and despatch, you know. Neatness and despatch.”
@@ -2621,8 +2621,8 @@ Semper Idem’s eyes flashed in token that he heard, and a moment later the hosp
 It was a busy day for Doctor Bicknell, and the afternoon was well along when he lighted a cigar preparatory to leaving the table upon which it seemed the sufferers almost clamoured to be laid. But the last one, an old ragpicker with a broken shoulder-blade, had been disposed of, and the first fragrant smoke wreaths had begun to curl about his head, when the gong of a hurrying ambulance came through the open window from the street, followed by the inevitable entry of the stretcher with its ghastly freight.
 
 ===Chinese===
-"好吧，不留你了，"比克内尔医生终于开口，一只手按在那人肩上，末了再偷看一眼自己的手笔。"不过送你一句忠告。下回再试的时候，下巴抬起来，这样。别把下巴缩下去，像宰牛似的把自己往烂里剁。要干净，要利落，懂么。干净，利落。"
-"永远如一"的眼光一闪，表示听见了。片刻之后，医院的大门在他脚跟后面阖上了。
+“好吧，不留你了，”比克内尔医生终于开口，一只手按在那人肩上，末了再偷看一眼自己的手笔。“不过送你一句忠告。下回再试的时候，下巴抬起来，这样。别把下巴缩下去，像宰牛似的把自己往烂里剁。要干净，要利落，懂么。干净，利落。”
+“永远如一”的眼光一闪，表示听见了。片刻之后，医院的大门在他脚跟后面阖上了。
 这一天比克内尔医生忙得很。到下午过半，他点起一支雪茄，预备离开那张手术台——瞧那光景，受苦受难的人们简直是吵着嚷着要往这台子上躺。最后一个，一个肩胛骨摔断的老捡破烂的，已经打发完毕，头几缕芬芳的雪茄烟刚开始在他头上盘旋，一辆飞驰的救护车的锣声就从敞开的窗口由街上闯了进来，跟着照例抬进了担架，连同上面那叫人不敢看的货色。
 
 ===Original===
@@ -2634,12 +2634,12 @@ It was a busy day for Doctor Bicknell, and the afternoon was well along when he 
 Doctor Bicknell secured his cigar and relighted it. “That,” he said between the puffs, looking at the steward, “that evens up for the one you lost last night. We’re quits now.”
 
 ===Chinese===
-"抬上台子，"医生吩咐，转身把雪茄安置到稳当地方。"怎么回事？"
-"自杀——割喉咙，"抬担架的一个答话。"摩根巷的事。我看希望不大，先生。人差不多了。"
-"哦？那也看一眼罢。"他俯身去看，恰在那一瞬，那点残生最后轻轻一颤，断了。
-"'永远如一'又回来了，"管事说。
-"是啊，"比克内尔医生答，"这回又走了。这回没有笨手笨脚。办得地道，我对天起誓，先生，办得地道。我的忠告，他一字不差照办了。这儿用不着我了。抬太平间去罢。"
-比克内尔医生把雪茄扶稳，重新点着。"这个，"他一口一口喷着烟，望着管事说，"这个正好抵过你们昨夜折掉的那一个。咱们两讫了。"
+“抬上台子，”医生吩咐，转身把雪茄安置到稳当地方。“怎么回事？”
+“自杀——割喉咙，”抬担架的一个答话。“摩根巷的事。我看希望不大，先生。人差不多了。”
+“哦？那也看一眼罢。”他俯身去看，恰在那一瞬，那点残生最后轻轻一颤，断了。
+“‘永远如一’又回来了，”管事说。
+“是啊，”比克内尔医生答，“这回又走了。这回没有笨手笨脚。办得地道，我对天起誓，先生，办得地道。我的忠告，他一字不差照办了。这儿用不着我了。抬太平间去罢。”
+比克内尔医生把雪茄扶稳，重新点着。“这个，”他一口一口喷着烟，望着管事说，“这个正好抵过你们昨夜折掉的那一个。咱们两讫了。”
 
 ## A Nose for the King / 为国王找鼻子
 
@@ -2649,9 +2649,9 @@ Ten thousand strings of cash he owed the Government, and he lay in prison under 
 “Most worthy man, you see before you one most wretched,” he began. “Yet all will be well with me if you will but let me go free for one short hour this night. And all will be well with you, for I shall see to your advancement through the years, and you shall come at length to the directorship of all the prisons of Cho-sen.”
 
 ===Chinese===
-在朝鲜那清晨般的静谧里——那时节，它四境的太平安宁，当真配得上它那个古老的名号："晨静之国"——住着一位政客，名叫李镇浩。此人颇有几分才干，而且——谁说得准呢？——未必就比天下各国的政客更坏。只是，别国的同行们逍遥自在，李镇浩却蹲在牢里。倒不是他一不留神把公款挪做了私用，而是他一不留神挪得太多了。凡事过犹不及，贪墨一道也不例外，李镇浩这一过度，就把自己弄到了最不堪的绝地。
+在朝鲜那清晨般的静谧里——那时节，它四境的太平安宁，当真配得上它那个古老的名号：“朝鲜”（Cho-sen，意即“晨静之国”）——住着一位政客，名叫李镇浩。此人颇有几分才干，而且——谁说得准呢？——未必就比天下各国的政客更坏。只是，别国的同行们逍遥自在，李镇浩却蹲在牢里。倒不是他一不留神把公款挪做了私用，而是他一不留神挪得太多了。凡事过犹不及，贪墨一道也不例外，李镇浩这一过度，就把自己弄到了最不堪的绝地。
 他欠着官府一万贯钱，蹲在牢里，判了死罪。这境况有一样好处——时间充裕，尽够他动脑筋。他想得很好。于是他把狱卒唤到跟前。
-"最可敬的君子，您眼前站着的，是天底下头一号的苦命人，"他开言道。"可只要您今夜放我出去短短一个时辰，我便万事大吉。您也万事大吉，因为往后几十年，我自会照应您步步高升，到头来，普天下朝鲜大小牢狱的典狱之职，都是您的。"
+“最可敬的君子，您眼前站着的，是天底下头一号的苦命人，”他开言道。“可只要您今夜放我出去短短一个时辰，我便万事大吉。您也万事大吉，因为往后几十年，我自会照应您步步高升，到头来，普天下朝鲜大小牢狱的典狱之职，都是您的。”
 
 ===Original===
 “How now?” demanded the jailer. “What foolishness is this? One short hour, and you but waiting for your head to be chopped off! And I, with an aged and much-to-be-respected mother, not to say anything of a wife and several children of tender years! Out upon you for the scoundrel that you are!”
@@ -2659,9 +2659,9 @@ Ten thousand strings of cash he owed the Government, and he lay in prison under 
 “A nose!” cried the jailer.
 
 ===Chinese===
-"这是什么话？"狱卒喝道。"打的什么糊涂主意！短短一个时辰！你一个等着上砧板掉脑袋的人！再说，我上有年高德劭的老母，更别提老婆和好几个奶气未干的孩子了！好你个泼皮，呸！"
-"从王京到八方海岸的尽头，没有我藏身的地方，"李镇浩答道。"我是个有智谋的人，可智谋蹲在牢里有何用处？只要还我自由之身，我深知我寻得来那笔钱，还清官府。我知道一只鼻子，它能救我出一切难关。"
-"一只鼻子！"狱卒叫起来。
+“这是什么话？”狱卒喝道。“打的什么糊涂主意！短短一个时辰！你一个等着上砧板掉脑袋的人！再说，我上有年高德劭的老母，更别提老婆和好几个奶气未干的孩子了！好你个泼皮，呸！”
+“从王京到八方海岸的尽头，没有我藏身的地方，”李镇浩答道。“我是个有智谋的人，可智谋蹲在牢里有何用处？只要还我自由之身，我深知我寻得来那笔钱，还清官府。我知道一只鼻子，它能救我出一切难关。”
+“一只鼻子！”狱卒叫起来。
 
 ===Original===
 “A nose,” said Yi Chin Ho. “A remarkable nose, if I may say so, a most remarkable nose.”
@@ -2669,8 +2669,8 @@ The jailer threw up his hands despairingly. “Ah, what a wag you are, what a wa
 And so saying, he turned and went away. But in the end, being a man soft of head and heart, when the night was well along he permitted Yi Chin Ho to go.
 
 ===Chinese===
-"一只鼻子，"李镇浩说。"恕我直言，一只了不得的鼻子，一只极其了不得的鼻子。"
-狱卒绝望地摊开双手。"嗐，你这张嘴哟，你这张嘴哟，"他笑道。"想想看，你这一身好才情，居然要往砧板上送！"
+“一只鼻子，”李镇浩说。“恕我直言，一只了不得的鼻子，一只极其了不得的鼻子。”
+狱卒绝望地摊开双手。“嗐，你这张嘴哟，你这张嘴哟，”他笑道。“想想看，你这一身好才情，居然要往砧板上送！”
 说罢，他转身走了。可是到头来，他到底是个脑壳软、心肠也软的人，夜深了，他还是放李镇浩去了。
 
 ===Original===
@@ -2680,8 +2680,8 @@ Straight he went to the Governor, catching him alone and arousing him from his s
 
 ===Chinese===
 他径直去见总督，趁他独自一人，把他从睡梦里唤醒。
-"李镇浩！不然我就不是总督！"总督叫道。"你不去牢里候着上砧板，跑到这儿来做什么？"
-"卑职恳请大人大驾听禀，"李镇浩说着，蹲踞在床边，就着火盆点起烟袋。"死人一文不值。不错，卑职如今形同死人，于官府、于大人、于自己，都一文不值。可要是，打个比方，大人肯赐卑职自由之身——"
+“李镇浩！不然我就不是总督！”总督叫道。“你不去牢里候着上砧板，跑到这儿来做什么？”
+“卑职恳请大人大驾听禀，”李镇浩说着，蹲踞在床边，就着火盆点起烟袋。“死人一文不值。不错，卑职如今形同死人，于官府、于大人、于自己，都一文不值。可要是，打个比方，大人肯赐卑职自由之身——”
 
 ===Original===
 “Impossible!” cried the Governor. “Beside, you are condemned to death.”
@@ -2690,10 +2690,10 @@ Straight he went to the Governor, catching him alone and arousing him from his s
 “I have,” said Yi Chin Ho.
 
 ===Chinese===
-"万万不能！"总督叫道。"再说，你已是判了死罪的人。"
-"大人深知，只要卑职还得上那一万贯钱，官府自会赦免卑职，"李镇浩接着说。"所以，方才说了，大人若肯放卑职几日自由，卑职是个懂事的，随后自会还清官府的债，也就有了力量孝敬大人。有了力量大大地孝敬大人。"
-"你可有了筹钱的法子？"总督问。
-"有了，"李镇浩说。
+“万万不能！”总督叫道。“再说，你已是判了死罪的人。”
+“大人深知，只要卑职还得上那一万贯钱，官府自会赦免卑职，”李镇浩接着说。“所以，方才说了，大人若肯放卑职几日自由，卑职是个懂事的，随后自会还清官府的债，也就有了力量孝敬大人。有了力量大大地孝敬大人。”
+“你可有了筹钱的法子？”总督问。
+“有了，”李镇浩说。
 
 ===Original===
 “Then come with it to me tomorrow night; I would now sleep,” said the Governor, taking up his snore where it had been interrupted.
@@ -2701,9 +2701,9 @@ On the following night, having again obtained leave of absence from the jailer, 
 “Is it you, Yi Chin Ho?” asked the Governor. “And have you the plan?”
 
 ===Chinese===
-"那明晚带了法子来见我；这会儿我要睡了，"总督说着，鼾声从方才打断的地方接着响了起来。
+“那明晚带了法子来见我；这会儿我要睡了，”总督说着，鼾声从方才打断的地方接着响了起来。
 第二天夜里，又向狱卒告了假，李镇浩来到总督床前。
-"是你么，李镇浩？"总督问。"法子带来了？"
+“是你么，李镇浩？”总督问。“法子带来了？”
 
 ===Original===
 “It is I, Your Excellency,” answered Yi Chin Ho, “and the plan is here.”
@@ -2712,9 +2712,9 @@ On the following night, having again obtained leave of absence from the jailer, 
 The Governor sat up and opened his eyes. Yi Chin Ho proffered in his hand a sheet of paper. The Governor held it to the light.
 
 ===Chinese===
-"是卑职，大人，"李镇浩答道，"法子就在这儿。"
-"讲，"总督吩咐。
-"法子就在这儿，"李镇浩重复道，"就在我手里。"
+“是卑职，大人，”李镇浩答道，“法子就在这儿。”
+“讲，”总督吩咐。
+“法子就在这儿，”李镇浩重复道，“就在我手里。”
 总督坐起身，睁开眼。李镇浩双手奉上一页纸。总督把它举到光前。
 
 ===Original===
@@ -2724,10 +2724,10 @@ The Governor sat up and opened his eyes. Yi Chin Ho proffered in his hand a shee
 “Withal it is an exceeding corpulent nose, thus, and so, all in one place, at the end,” proceeded Yi Chin Ho. “Your Excellency would seek far and wide and many a day for that nose and find it not!”
 
 ===Chinese===
-"不过是一只鼻子嘛，"他说。
-"鼻翼略略往里夹一点，这样，又这样，大人，"李镇浩说。
-"是啊，这儿那儿都夹得瘪瘪的，你说得是，"总督说。
-"饶是如此，它又是一只出奇的肥鼻子，这么着，那么着，肥肉全攒在一处，攒在鼻头上，"李镇浩说下去。"大人便是寻遍四方、寻上经年累月，也寻不出这第二只鼻子！"
+“不过是一只鼻子嘛，”他说。
+“鼻翼略略往里夹一点，这样，又这样，大人，”李镇浩说。
+“是啊，这儿那儿都夹得瘪瘪的，你说得是，”总督说。
+“饶是如此，它又是一只出奇的肥鼻子，这么着，那么着，肥肉全攒在一处，攒在鼻头上，”李镇浩说下去。“大人便是寻遍四方、寻上经年累月，也寻不出这第二只鼻子！”
 
 ===Original===
 “An unusual nose,” admitted the Governor.
@@ -2736,10 +2736,10 @@ The Governor sat up and opened his eyes. Yi Chin Ho proffered in his hand a shee
 “I seek it whereby to repay the money to the Government,” said Yi Chin Ho. “I seek it to be of service to Your Excellency, and I seek it to save my own worthless head. Further, I seek Your Excellency’s seal upon this picture of the nose.”
 
 ===Chinese===
-"一只少见的鼻子，"总督承认。
-"鼻子上还有一颗疣子，"李镇浩说。
-"一只极其少见的鼻子，"总督说。"生平没见过这样的。可是李镇浩，你要这只鼻子做什么用？"
-"卑职寻它，为的是还官府的钱，"李镇浩说。"寻它，为的是孝敬大人；寻它，为的是保全卑职这颗不值钱的脑袋。此外，卑职还恳请大人在这张鼻子的图上，落大人的官印。"
+“一只少见的鼻子，”总督承认。
+“鼻子上还有一颗疣子，”李镇浩说。
+“一只极其少见的鼻子，”总督说。“生平没见过这样的。可是李镇浩，你要这只鼻子做什么用？”
+“卑职寻它，为的是还官府的钱，”李镇浩说。“寻它，为的是孝敬大人；寻它，为的是保全卑职这颗不值钱的脑袋。此外，卑职还恳请大人在这张鼻子的图上，落大人的官印。”
 
 ===Original===
 And the Governor laughed and affixed the seal of State, and Yi Chin Ho departed. For a month and a day he travelled the King’s Road which leads to the shore of the Eastern Sea; and there, one night, at the gate of the largest mansion of a wealthy city he knocked loudly for admittance.
@@ -2748,7 +2748,7 @@ Straightway was he led to an inner room, where the master of the house was rouse
 
 ===Chinese===
 总督哈哈大笑，落了国玺，李镇浩告辞而去。他沿着通到东海之滨的御道，走了一个月零一天；一天夜里，在一座富庶城市里最大的宅邸门前，他高声叩门求见。
-"我谁也不见，只见你家主人，"他对吓坏了的仆人声色俱厉地说。"我奉御差出行。"
+“我谁也不见，只见你家主人，”他对吓坏了的仆人声色俱厉地说。“我奉御差出行。”
 他随即被引进一间内室，宅子的主人从睡梦中被唤醒，眨巴着眼睛，被搀到他跟前。
 
 ===Original===
@@ -2758,10 +2758,10 @@ Pak Chung Chang trembled. Well he knew the King’s business was ever a terrible
 “The King’s business never waits!” thundered Yi Chin Ho. “Come apart with me, and swiftly. I have an affair of moment to discuss with you.
 
 ===Chinese===
-"你是朴忠昌，本城的城主，"李镇浩的声调句句如控诉。"我奉御差而来。"
+“你是朴忠昌，本城的城主，”李镇浩的声调句句如控诉。“我奉御差而来。”
 朴忠昌哆嗦起来。他深知御差从来是可怕的差事。两膝互相磕碰，险些瘫倒在地。
-"夜深了，"他颤声说。"是不是不妨——"
-"御差从不等人！"李镇浩雷吼一般。"跟我到一边来，快。我有一桩要事同你相商。
+“夜深了，”他颤声说。“是不是不妨——”
+“御差从不等人！”李镇浩雷吼一般。“跟我到一边来，快。我有一桩要事同你相商。
 
 ===Original===
 “It is the King’s affair,” he added with even greater fierceness; so that Pak Chung Chang’s silver pipe dropped from his nerveless fingers and clattered on the floor.
@@ -2770,10 +2770,10 @@ Pak Chung Chang trembled. Well he knew the King’s business was ever a terrible
 “ ‘Go,’ said His Excellency the Prime Minister. ‘Seek out this nose, for the King’s affliction is sore. And wheresoever you find this nose upon the face of a man, strike it off forthright and bring it in all haste to the Court, for the King must be cured. Go, and come not back until your search is rewarded.’
 
 ===Chinese===
-"这是大王的事体，"他添了一句，声色更厉；朴忠昌的银烟杆当啷一声，从没了力气的指头间掉在了地上。
-"那你听着，"李镇浩等两人到了僻静处，说道，"大王染了一种恶疾，一种非常可怕的恶疾。御医没能治好，除了掉脑袋，别无下场。八道的名医都来给大王请过脉。他们会商定了：要治大王的恶疾，别的都不用，只要一只鼻子，一种特别的鼻子，一种非常特别、极其讲究的鼻子。
-"召我去的，不是别人，正是首相大人本人。他往我手里放了一页纸。纸上画着八道名医合拟的那只极其特别的鼻子，上面落着国玺。
-"'去，'首相大人说。'寻这只鼻子去，大王的病势沉。这鼻子长在哪个人的脸上，你便当场剁下来，火速带回朝廷，大王非治不可。去罢，寻不着，休回来。'"
+“这是大王的事体，”他添了一句，声色更厉；朴忠昌的银烟杆当啷一声，从没了力气的指头间掉在了地上。
+“那你听着，”李镇浩等两人到了僻静处，说道，“大王染了一种恶疾，一种非常可怕的恶疾。御医没能治好，除了掉脑袋，别无下场。八道的名医都来给大王请过脉。他们会商定了：要治大王的恶疾，别的都不用，只要一只鼻子，一种特别的鼻子，一种非常特别、极其讲究的鼻子。
+“召我去的，不是别人，正是首相大人本人。他往我手里放了一页纸。纸上画着八道名医合拟的那只极其特别的鼻子，上面落着国玺。
+“‘去，’首相大人说。‘寻这只鼻子去，大王的病势沉。这鼻子长在哪个人的脸上，你便当场剁下来，火速带回朝廷，大王非治不可。去罢，寻不着，休回来。’”
 
 ===Original===
 “And so I departed upon my quest,” said Yi Chin Ho. “I have sought out the remotest corners of the kingdom; I have travelled the Eight Highways, searched the Eight Provinces, and sailed the seas of the Eight Coasts. And here I am.”
@@ -2782,10 +2782,10 @@ Pak Chung Chang stared upon it with bulging eyes.
 “Never have I beheld such a nose,” he began.
 
 ===Chinese===
-"就这样，我奉命上路，"李镇浩说。"王国最偏僻的角落我也访到了；我走遍了八条官道，搜遍了八道，航遍了八方海岸的海。如今我到了这里。"
+“就这样，我奉命上路，”李镇浩说。“王国最偏僻的角落我也访到了；我走遍了八条官道，搜遍了八道，航遍了八方海岸的海。如今我到了这里。”
 他大张旗鼓地从腰间抽出一页纸，抖开来毕毕剥剥一阵响，直戳到朴忠昌脸前。纸上画着那只鼻子。
 朴忠昌眼睛鼓出来，死盯着它看。
-"生平从未见过这样的鼻子，"他开口。
+“生平从未见过这样的鼻子，”他开口。
 
 ===Original===
 “There is a wart upon it,” said Yi Chin Ho.
@@ -2794,10 +2794,10 @@ Pak Chung Chang stared upon it with bulging eyes.
 “My ancient and very-much-to-be-respected ancestor sleeps,” said Pak Chung Chang.
 
 ===Chinese===
-"鼻子上有一颗疣子，"李镇浩说。
-"生平从未见过——"朴忠昌又开口。
-"把你父亲带到我面前来，"李镇浩厉声打断。
-"我家年高德劭的老祖宗睡下了，"朴忠昌说。
+“鼻子上有一颗疣子，”李镇浩说。
+“生平从未见过——”朴忠昌又开口。
+“把你父亲带到我面前来，”李镇浩厉声打断。
+“我家年高德劭的老祖宗睡下了，”朴忠昌说。
 
 ===Original===
 “Why dissemble?” demanded Yi Chin Ho. “You know it is your father’s nose. Bring him before me that I may strike it off and be gone. Hurry, lest I make bad report of you.”
@@ -2806,10 +2806,10 @@ Pak Chung Chang clasped Yi Chin Ho’s knees and fell to weeping on his sandals.
 “My heart softens strangely at your tears,” said Yi Chin Ho. “I, too, know filial piety and regard. But﻿—” He hesitated, then added, as though thinking aloud, “It is as much as my head is worth.”
 
 ===Chinese===
-"还装什么糊涂？"李镇浩逼问。"你知道这就是你父亲的鼻子。把他带到我面前，我好剁下它就走。快点，免得我回去参你一本。"
-"开恩哪！"朴忠昌跪倒在地，高声哀号。"使不得！万万使不得！你不能剁我父亲的鼻子。他不能没了鼻子进坟墓。他要沦为笑柄，落人话柄，我从此日日夜夜，愁云惨雾。啊，三思！你就回禀说，一路访察，并未见着这样的鼻子。您也是有父亲的人哪。"
+“还装什么糊涂？”李镇浩逼问。“你知道这就是你父亲的鼻子。把他带到我面前，我好剁下它就走。快点，免得我回去参你一本。”
+“开恩哪！”朴忠昌跪倒在地，高声哀号。“使不得！万万使不得！你不能剁我父亲的鼻子。他不能没了鼻子进坟墓。他要沦为笑柄，落人话柄，我从此日日夜夜，愁云惨雾。啊，三思！你就回禀说，一路访察，并未见着这样的鼻子。您也是有父亲的人哪。”
 朴忠昌抱住李镇浩的双膝，伏在他的鞋面上哭起来。
-"你这一哭，我的心肠也古怪地软了，"李镇浩说。"孝心孝行，我也是懂的。可是——"他迟疑了一下，又自言自语似的添了一句："这可是拿我这颗脑袋作保的事。"
+“你这一哭，我的心肠也古怪地软了，”李镇浩说。“孝心孝行，我也是懂的。可是——”他迟疑了一下，又自言自语似的添了一句：“这可是拿我这颗脑袋作保的事。”
 
 ===Original===
 “How much is your head worth?” asked Pak Chung Chang in a thin, small voice.
@@ -2818,10 +2818,10 @@ Pak Chung Chang clasped Yi Chin Ho’s knees and fell to weeping on his sandals.
 “I shall need horses to carry the treasure,” said Yi Chin Ho, “and men to guard it well as I journey through the mountains. There are robbers abroad in the land.”
 
 ===Chinese===
-"您的脑袋值多少？"朴忠昌声音细细小小地问。
-"一颗不怎么样的脑袋，"李镇浩说。"一颗寻常得可笑的脑袋；只是我这个人痴愚得厉害，少于十万贯钱，我是断不肯出手的。"
-"就这么办，"朴忠昌说，站起身来。
-"驮这些财宝，我得要马，"李镇浩说，"一路过山，还得要人押运妥当。如今这地面上有强人出没。"
+“您的脑袋值多少？”朴忠昌声音细细小小地问。
+“一颗不怎么样的脑袋，”李镇浩说。“一颗寻常得可笑的脑袋；只是我这个人痴愚得厉害，少于十万贯钱，我是断不肯出手的。”
+“就这么办，”朴忠昌说，站起身来。
+“驮这些财宝，我得要马，”李镇浩说，“一路过山，还得要人押运妥当。如今这地面上有强人出没。”
 
 ===Original===
 “There are robbers abroad in the land,” said Pak Chung Chang, sadly. “But it shall be as you wish, so long as my ancient and very-much-to-be-respected ancestor’s nose abide in its appointed place.”
@@ -2830,8 +2830,8 @@ And so Yi Chin Ho departed on his way through the mountains, blithe of heart and
 There is little more to tell. Yi Chin Ho prospered through the years. By his efforts the jailer attained at length to the directorship of all the prisons of Cho-sen; the Governor ultimately betook himself to the Sacred City to be Prime Minister to the King, while Yi Chin Ho became the King’s boon companion and sat at table with him to the end of a round, fat life. But Pak Chung Chang fell into a melancholy, and ever after he shook his head sadly, with tears in his eyes, whenever he regarded the expensive nose of his ancient and very-much-to-be-respected ancestor.
 
 ===Chinese===
-"这地面上是有强人出没，"朴忠昌愁眉苦脸地说。"可是一切照吩咐办，只求我家年高德劭的老祖宗的鼻子，安安稳稳留在原处。"
-"今日之事，对谁都休提，"李镇浩说，"不然朝廷会另派差役来——比我更尽忠的差役——来剁你父亲的鼻子。"
+“这地面上是有强人出没，”朴忠昌愁眉苦脸地说。“可是一切照吩咐办，只求我家年高德劭的老祖宗的鼻子，安安稳稳留在原处。”
+“今日之事，对谁都休提，”李镇浩说，“不然朝廷会另派差役来——比我更尽忠的差役——来剁你父亲的鼻子。”
 于是李镇浩取道山路而去，一路听着驮满财宝的小马叮叮当当的铃铛，心里轻快，嘴上哼着歌。
 往后的事不多了。李镇浩这些年官运亨通。狱卒靠了他，到底当上了朝鲜大小牢狱的总典狱；总督后来进了王京，做了大王的首相；李镇浩呢，成了大王的酒肉近臣，陪王伴驾，直到他那圆滚滚、肥滋滋的一生过完。只有朴忠昌郁郁寡欢，打那以后，每望见他家年高德劭的老祖宗那只价值连城的鼻子，就含着眼泪，伤伤心心地摇头。
 
@@ -2853,7 +2853,7 @@ The mate had been the ablest man on board, and the captain was now scarcely less
 Day dawned on the savage ocean, and in the cold gray light all that could be seen of the *Francis Spaight* emerging from the sea were the poop, the shattered mizzenmast, and a ragged line of bulwarks. It was midwinter in the North Atlantic, and the wretched men were half-dead from cold. But there was no place where they could find rest. Every sea breached clean over the wreck, washing away the salt incrustations from their bodies and depositing fresh incrustations. The cabin under the poop was awash to the knees, but here at least was shelter from the chill wind, and here the survivors congregated, standing upright, holding on by the cabin furnishings, and leaning against one another for support.
 
 ===Chinese===
-水手们全没了管束，无助又无望，慌乱和恐惧里一片麻木，只在一条上铁了心：绝不服从命令。有人嚎哭，有人闷声抱住迎风一侧的桅索，还有人喃喃祷告，或是尖声咒天骂地；船长也好，大副也好，都驱不动他们搭一把手去抽水，去撑起几片帆，让船迎住风浪。不出一个钟头，船已经整个儿歪倒在横梁尽头上，一群没出息的懦夫爬上船侧，吊在索具里。船翻过去的时候，大副困在后舱里淹死了，同死的还有两个躲进船头舱的水手。
+水手们全没了管束，无助又无望，慌乱和恐惧里一片麻木，只在一条上铁了心：绝不服从命令。有人嚎哭，有人闷声抱住迎风一侧的桅索，还有人喃喃祷告，或是尖声咒天骂地；船长也好，大副也好，都驱不动他们搭一把手去抽水，去撑起几片帆，让船迎住风浪。不出一个钟头，船身已经横倾至桁端、横卧在浪上，一群没出息的懦夫爬上船侧，吊在索具里。船翻过去的时候，大副困在后舱里淹死了，同死的还有两个躲进船头舱的水手。
 大副本是船上最得力的人，如今船长比他的水手们也强不到哪儿去。除了骂他们一钱不值，他什么也没干；砍掉前桅和主桅的差事，落在一个姓马奥尼的贝尔法斯特人和一个利默里克的小伙子奥布里恩身上。他们冒着大险，在残骸那面直立的墙上抡斧砍了下去，轰隆一声，后桅顶桅也随着那场大塌方翻进了海里。*弗朗西斯·斯佩特号*正了过来。亏得船装的是木材，不然早沉了——船里已经灌满了水。主桅还连着桅索，像一柄打雷的大锤，一下一下砸着船舷，每一下都砸得众人一片呻吟。
 白昼在狂暴的洋面上亮起来。寒冷的灰色天光里，*弗朗西斯·斯佩特号*露出海面的，只剩船尾楼、断了的后桅，和一线残破的舷墙。时值北大西洋的隆冬，这伙可怜人已经冻得半死。可他们寻不到一处安身的地方。每一个浪都把残骸整个浇透，把他们身上的盐壳冲掉，再敷上一层新盐壳。船尾楼底下的舱房，水没到膝盖，可这里至少躲得开寒风，活下来的人都聚在这里，直挺挺站着，抓着舱房里的家什，互相挤靠着撑住身子。
 
@@ -2874,10 +2874,10 @@ Michael Behane, the man who had been at the wheel when the *Francis Spaight* bro
 “Let it be one of the b’ys!” cried Sullivan, a Tarbert man, glancing at the same time significantly at O’Brien.
 
 ===Chinese===
-日子一天天过去，人越饿越虚，火气坏脾气越养越旺，这又反过来加重了奥布里恩的苦楚。到第十六天，所有的手都饿得脱了形，三三两两聚在一处低声说话，时不时朝奥布里恩瞟一眼。正午时分，这场密议见了分晓。发言人由船长充当。人都聚在船尾楼上。
-"伙计们，"船长开口，"咱们断粮好久了——两周零两天了，虽说说起来像两年零两个月。咱们撑不了多久了。肚里空空还能撑下去，这不是人力办得到的。有一桩要紧的事得掂量：是大家一起死好，还是死一个好。咱们都已经半截入土了。咱们中间死一个，其余的兴许就能活到望见船。你们怎么说？"
+日子一天天过去，人越饿越虚，火气坏脾气越养越旺，这又反过来加重了奥布里恩的苦楚。到第十六天，全体船员都饿得脱了形，三三两两聚在一处低声说话，时不时朝奥布里恩瞟一眼。正午时分，这场密议见了分晓。发言人由船长充当。人都聚在船尾楼上。
+“伙计们，”船长开口，“咱们断粮好久了——两周零两天了，虽说说起来像两年零两个月。咱们撑不了多久了。肚里空空还能撑下去，这不是人力办得到的。有一桩要紧的事得掂量：是大家一起死好，还是死一个好。咱们都已经半截入土了。咱们中间死一个，其余的兴许就能活到望见船。你们怎么说？”
 *弗朗西斯·斯佩特号*横转出事时掌舵的迈克尔·贝恩高声叫好。旁人跟着一齐喊好。
-"就叫哪个小的去罢！"沙利文喊道。他是塔伯特人，一面说，一面意味深长地瞟了奥布里恩一眼。
+“就叫哪个小的去罢！”沙利文喊道。他是塔伯特人，一面说，一面意味深长地瞟了奥布里恩一眼。
 
 ===Original===
 “It is my opinion,” the captain went on, “that it will be a good deed for one of us to die for the rest.”
@@ -2886,10 +2886,10 @@ Michael Behane, the man who had been at the wheel when the *Francis Spaight* bro
 “ ’Tis right.” “Very right.” “Very fit it should be done,” the men muttered one to another.
 
 ===Chinese===
-"依我看，"船长接着说，"咱们中间死一个，救其余的，是一桩善举。"
-"善举！善举！"众人你一言我一语地插话。
-"我还看，死一个孩子顶好。他们没有家小要养活，比起有老婆孩子的人，朋友们也不至于把他们的死看得那么重。"
-"说得是。""很对。""正该这么办，"人们交头接耳。
+“依我看，”船长接着说，“咱们中间死一个，救其余的，是一桩善举。”
+“善举！善举！”众人你一言我一语地插话。
+“我还看，死一个孩子顶好。他们没有家小要养活，比起有老婆孩子的人，朋友们也不至于把他们的死看得那么重。”
+“说得是。”“很对。”“正该这么办，”人们交头接耳。
 
 ===Original===
 But the four boys cried out against the injustice of it.
@@ -2899,9 +2899,9 @@ Mahoney was the only man who spoke in favour of the boys, declaring that it was 
 
 ===Chinese===
 可四个孩子齐声叫屈，骂这不公道。
-"俺们的命，同你们大伙儿的命一样金贵，"奥布里恩抗议，"俺们也有家小。说到老婆孩子——俺家有个守寡的老娘，除了俺，哪个肯照应她？这你是知道的，迈克尔·贝恩，你也是利默里克人。这不公道。要抽签，就大人和孩子一齐抽。"
+“俺们的命，同你们大伙儿的命一样金贵，”奥布里恩抗议，“俺们也有家小。说到老婆孩子——俺家有个守寡的老娘，除了俺，哪个肯照应她？这你是知道的，迈克尔·贝恩，你也是利默里克人。这不公道。要抽签，就大人和孩子一齐抽。”
 替孩子们说话的大人只有马奥尼一个，他说有福同享、有难同当才算公道。沙利文和船长咬定抽签只限孩子们。一场恶言相向，闹到半截，沙利文猛地转向奥布里恩，龇着牙——
-"把你这小子结果了，才叫善举。你活该。这么办才是正经，俺们也就这么办。"
+“把你这小子结果了，才叫善举。你活该。这么办才是正经，俺们也就这么办。”
 
 ===Original===
 He started toward O’Brien, with intent to lay hands on him and proceed at once with the killing, while several others likewise shuffled toward him and reached for him. He stumbled backwards to escape them, at the same time crying that he would submit to the drawing of the lots among the boys.
@@ -2912,7 +2912,7 @@ To this O’Brien agreed. A handkerchief was tied over his eyes, blindfolding hi
 ===Chinese===
 他朝奥布里恩扑过去，要当场动手，先结果了再说，另有几个也拖着脚步围上来，朝他伸手。他跌跌撞撞往后退，一面喊他愿意服从在孩子们中间抽签。
 船长备下四根长短不同的签，交给沙利文。
-"你准想着抽签不公道，"后者冲奥布里恩冷笑，"那就叫你自个儿来抽。"
+“你准想着抽签不公道，”后者冲奥布里恩冷笑，“那就叫你自个儿来抽。”
 这个奥布里恩依了。一条手帕蒙上他的眼睛，他背朝沙利文跪在甲板上。
 
 ===Original===
@@ -2922,10 +2922,10 @@ Sullivan held up one of the sticks. The rest were concealed in his hand so that 
 “For little Johnny Sheehan,” O’Brien answered.
 
 ===Chinese===
-"你点名抽着短签的，就得死，"船长说。
+“你点名抽着短签的，就得死，”船长说。
 沙利文举起一根签。其余的攥在手心里，谁也看不清是不是那根短的。
-"这根归谁？"沙利文问。
-"给小约翰尼·希汉，"奥布里恩答。
+“这根归谁？”沙利文问。
+“给小约翰尼·希汉，”奥布里恩答。
 
 ===Original===
 Sullivan laid the stick aside. Those who looked could not tell if it were the fatal one. Sullivan held up another stick.
@@ -2935,8 +2935,8 @@ The stick was laid with the first one, and a third held up.
 
 ===Chinese===
 沙利文把签放到一边。看的人辨不出那是不是催命的一根。沙利文又举起一根。
-"这根归谁？"
-"给乔治·伯恩斯，"这一声回答。
+“这根归谁？”
+“给乔治·伯恩斯，”这一声回答。
 这根同头一根放在一处，又举起第三根。
 
 ===Original===
@@ -2946,10 +2946,10 @@ With a quick movement, Sullivan threw the four sticks together. No one had seen.
 “ ’Tis for yourself ye’ve drawn it,” Sullivan announced.
 
 ===Chinese===
-"这根又是谁的？"
-"给我自己，"奥布里恩说。
+“这根又是谁的？”
+“给我自己，”奥布里恩说。
 沙利文手快，把四根签一总混作一堆。谁也没瞧见。
-"这签是你自个儿抽着的，"沙利文宣布。
+“这签是你自个儿抽着的，”沙利文宣布。
 
 ===Original===
 “A good deed,” several of the men muttered.
@@ -2958,9 +2958,9 @@ O’Brien was very quiet. He arose to his feet, took the bandage off, and looked
 The captain pointed to the four sticks lying on the deck.
 
 ===Chinese===
-"善举啊，"人群里有几个咕哝。
+“善举啊，”人群里有几个咕哝。
 奥布里恩非常安静。他站起身，解下手帕，四下里看了看。
-"在哪儿？"他问。"短签呢？归我的那根呢？"
+“在哪儿？”他问。“短签呢？归我的那根呢？”
 船长指了指躺在甲板上的四根签。
 
 ===Original===
@@ -2970,10 +2970,10 @@ Johnny Sheehan, who was the youngest of the boys, did not answer.
 “No, I didn’t see ut.”
 
 ===Chinese===
-"你怎么知道那根签是我的？"奥布里恩质问。"你看见了吗，约翰尼·希汉？"
+“你怎么知道那根签是我的？”奥布里恩质问。“你看见了吗，约翰尼·希汉？”
 约翰尼·希汉是孩子里顶小的，他没有答话。
-"你看见了吗？"奥布里恩又问马奥尼。
-"没，俺没看见。"
+“你看见了吗？”奥布里恩又问马奥尼。
+“没，俺没看见。”
 
 ===Original===
 The men were muttering and growling.
@@ -2983,9 +2983,9 @@ The men were muttering and growling.
 
 ===Chinese===
 众人嗡嗡地咕哝，隐隐地咆哮。
-"抽得不偏不倚，"沙利文说。"机会给了你，你输了，就这么回事。"
-"抽得不偏不倚，"船长帮腔。"俺不是亲眼瞅着的么？签是你的，奥布里恩，你趁早预备罢。厨子呢？戈尔曼，过来。你们哪个去把汤盆盖拿来。戈尔曼，拿出男人的样子，尽你的本分。"
-"可叫俺怎么下手，"厨子反问。他是个眼神发虚、下巴发软、拿不定主意的人。
+“抽得不偏不倚，”沙利文说。“机会给了你，你输了，就这么回事。”
+“抽得不偏不倚，”船长帮腔。“俺不是亲眼瞅着的么？签是你的，奥布里恩，你趁早预备罢。厨子呢？戈尔曼，过来。你们哪个去把汤盆盖拿来。戈尔曼，拿出男人的样子，尽你的本分。”
+“可叫俺怎么下手，”厨子反问。他是个眼神发虚、下巴发软、拿不定主意的人。
 
 ===Original===
 “ ’Tis a damned murder!” O’Brien cried out.
@@ -2994,10 +2994,10 @@ The men were muttering and growling.
 “ ’Tis not me duty, the killin’ of b’ys,” Gorman protested irresolutely.
 
 ===Chinese===
-"这是该死的谋杀！"奥布里恩喊起来。
-"俺一口也不沾，"马奥尼宣布。"休想有一口过俺的嘴唇。"
-"那你那份就便宜比你强的爷们了，"沙利文冷笑。"干你的本分去罢，厨子。"
-"杀孩子可不是俺的本分，"戈尔曼犹犹豫豫地抗辩。
+“这是该死的谋杀！”奥布里恩喊起来。
+“俺一口也不沾，”马奥尼宣布。“休想有一口过俺的嘴唇。”
+“那你那份就便宜比你强的爷们了，”沙利文冷笑。“干你的本分去罢，厨子。”
+“杀孩子可不是俺的本分，”戈尔曼犹犹豫豫地抗辩。
 
 ===Original===
 “If yez don’t make mate for us, we’ll be makin’ mate of yerself,” Behane threatened. “Somebody must die, an’ as well you as another.”
@@ -3006,10 +3006,10 @@ Johnny Sheehan began to cry. O’Brien listened anxiously. His face was pale. Hi
 “An’ cook ye’ll be for wan minute more only,” Sullivan said grimly, at the same moment gripping the cook’s head from behind and bending it back till the windpipe and jugular were stretched taut. “Where’s yer knife, Mike? Pass it along.”
 
 ===Chinese===
-"你们不给俺们弄肉，俺们就拿你自己弄肉，"贝恩威胁道。"总得死一个，死谁不是死。"
+“你们不给俺们弄肉，俺们就拿你自己弄肉，”贝恩威胁道。“总得死一个，死谁不是死。”
 约翰尼·希汉哭起来了。奥布里恩焦灼地听着。他脸色发白。嘴唇打颤，有时浑身上下都在抖。
-"俺上船签的是厨子，"戈尔曼一字一顿地说。"有厨房，俺就当厨子。可俺的手不沾谋杀。合同上没这一条。俺是厨子——"
-"你的厨子也就再当一分钟了，"沙利文狞声说道，同时从背后一把攥住厨子的脑袋，往后扳，扳得气管和颈静脉绷得笔直。"你的刀呢，迈克？递过来。"
+“俺上船签的是厨子，”戈尔曼一字一顿地说。“有厨房，俺就当厨子。可俺的手不沾谋杀。合同上没这一条。俺是厨子——”
+“你的厨子也就再当一分钟了，”沙利文狞声说道，同时从背后一把攥住厨子的脑袋，往后扳，扳得气管和颈静脉绷得笔直。“你的刀呢，迈克？递过来。”
 
 ===Original===
 At the touch of the steel, Gorman whimpered.
@@ -3019,9 +3019,9 @@ The pitiable condition of the cook seemed in some fashion to nerve up O’Brien.
 
 ===Chinese===
 钢刀一沾皮肉，戈尔曼呜咽起来。
-"俺干，你们按住这孩子。"
+“俺干，你们按住这孩子。”
 厨子那副可怜相，倒像给了奥布里恩几分胆气。
-"没事的，戈尔曼，"他说。"动手罢。俺知道你不是存心的。没事的，先生"——这一句是对船长说的，船长一只手沉沉压着他的胳膊。"你们不用按着我，先生。我站着不动。"
+“没事的，戈尔曼，”他说。“动手罢。俺知道你不是存心的。没事的，先生”——这一句是对船长说的，船长一只手沉沉压着他的胳膊。“你们不用按着我，先生。我站着不动。”
 
 ===Original===
 “Stop yer blitherin’, an’ go an’ get the tureen cover,” Behane commanded Johnny Sheehan, at the same time dealing him a heavy cuff alongside the head.
@@ -3030,10 +3030,10 @@ O’Brien took off his coat and bared his right arm. His under lip still tremble
 “Mahoney, tell me mother what happened to me, if ever ye get back,” O’Brien requested.
 
 ===Chinese===
-"嚎什么嚎，去把汤盆盖拿来，"贝恩喝令约翰尼·希汉，扬手照他脑袋侧面就是重重一巴掌。
+“嚎什么嚎，去把汤盆盖拿来，”贝恩喝令约翰尼·希汉，扬手照他脑袋侧面就是重重一巴掌。
 那孩子实在还脱不了稚气，把盖子取来了。他一路在甲板上爬着、晃着，饿得只剩一把劲。眼泪还顺着腮帮子淌。贝恩从他手里接过盖子，顺手又赏他一巴掌。
 奥布里恩脱下外衣，裸出右臂。下唇还在抖，可他把自身攥得紧紧的。船长的小折刀打开来，递给了戈尔曼。
-"马奥尼，你要是能回去，把我的事告诉俺娘，"奥布里恩托付道。
+“马奥尼，你要是能回去，把我的事告诉俺娘，”奥布里恩托付道。
 
 ===Original===
 Mahoney nodded.
@@ -3043,8 +3043,8 @@ Gorman made an effort. The knife was dull. He was weak. Besides, his hand was sh
 
 ===Chinese===
 马奥尼点点头。
-"这是黑心的谋杀，黑心、该下地狱，"他说。"这孩子的肉，对你们哪个也没有好处。记住俺的话。你们占不着便宜，一个也占不着。"
-"预备，"船长下令。"你，沙利文，端着盖子——对——凑紧。一滴也别洒。这可是金贵东西。"
+“这是黑心的谋杀，黑心、该下地狱，”他说。“这孩子的肉，对你们哪个也没有好处。记住俺的话。你们占不着便宜，一个也占不着。”
+“预备，”船长下令。“你，沙利文，端着盖子——对——凑紧。一滴也别洒。这可是金贵东西。”
 戈尔曼使了把劲。刀是钝的。人是虚的。何况那只手抖得厉害，险些把刀掉下去。三个孩子缩在一边，抱作一团，哭哭啼啼。除了马奥尼，人们都围在那个牺牲品四周，伸长脖子看。
 
 ===Original===
@@ -3054,10 +3054,10 @@ The wretched cook was seized with a spasm of resolution, sawing back and forth w
 “Try at the elbow﻿—the left elbow, ’tis nearer the heart,” the captain said finally, in a dim and husky voice that was unlike his own.
 
 ===Chinese===
-"拿出男人样，戈尔曼，"船长提醒。
+“拿出男人样，戈尔曼，”船长提醒。
 那可怜的厨子猛地横下一条心，拿刀刃在奥布里恩腕上来来回回地锯。血管割断了。沙利文把汤盆盖在底下紧紧接着。割开的血管豁着大口，却没有红潮涌出来。血一点儿也没有。血管又干又空。没有人说话。一具具阴沉沉默的身影，随着船身每一次颠簸一齐晃动。每一双眼睛都直勾勾盯在那件不可思议的怪东西上——一个活人身上干涸的血管。
-"这是天意示警！"马奥尼喊道。"放这孩子去罢。记住俺的话。他的死，对你们哪个也没有好处。"
-"试试肘弯——左肘弯，离心脏近些，"船长终于开口，嗓音低哑发闷，不像他自己的。
+“这是天意示警！”马奥尼喊道。“放这孩子去罢。记住俺的话。他的死，对你们哪个也没有好处。”
+“试试肘弯——左肘弯，离心脏近些，”船长终于开口，嗓音低哑发闷，不像他自己的。
 
 ===Original===
 “Give me the knife,” O’Brien said roughly, taking it out of the cook’s hand. “I can’t be lookin’ at ye puttin’ me to hurt.”
@@ -3066,9 +3066,9 @@ Quite coolly he cut the vein at the left elbow, but, like the cook, he failed to
 The strain had been too much for the lad.
 
 ===Chinese===
-"把刀给我，"奥布里恩粗声说，从厨子手里把刀拿了过去。"看着你们叫我受疼，我看不下去。"
+“把刀给我，”奥布里恩粗声说，从厨子手里把刀拿了过去。“看着你们叫我受疼，我看不下去。”
 他镇定自若地割开左肘的血管，可是同厨子一样，没能放出血来。
-"这全白搭，"沙利文说。"不如割喉咙放血，送他早点解脱。"
+“这全白搭，”沙利文说。“不如割喉咙放血，送他早点解脱。”
 这份煎熬，孩子熬不住了。
 
 ===Original===
@@ -3078,10 +3078,10 @@ The strain had been too much for the lad.
 “His veins are open now,” the captain said. “ ’Tis no use leavin’ him in his pain. Do it now an’ be done with it.”
 
 ===Chinese===
-"别割了，"他哭喊。"我喉咙里也不会有血的。给我点工夫。我又冷又虚。让我躺下睡一小会儿。等我焐暖了，血就下来了。"
-"没用的，"沙利文反对。"这种时候你还睡得着？你睡不着的，也暖不过来。瞧瞧你这会儿。你都打摆子了。"
-"有一晚俺在利默里克生病，"奥布里恩急急地说，"大夫就放不出俺的血。可睡了几个钟头，在床上焐暖了，血就痛痛快快地下来了。俺说的是上帝的真话。别杀俺！"
-"他的血管已经开了，"船长说。"叫他这么干疼着也没用。这就动手，办完了事。"
+“别割了，”他哭喊。“我喉咙里也不会有血的。给我点工夫。我又冷又虚。让我躺下睡一小会儿。等我焐暖了，血就下来了。”
+“没用的，”沙利文反对。“这种时候你还睡得着？你睡不着的，也暖不过来。瞧瞧你这会儿。你都打摆子了。”
+“有一晚俺在利默里克生病，”奥布里恩急急地说，“大夫就放不出俺的血。可睡了几个钟头，在床上焐暖了，血就痛痛快快地下来了。俺说的是上帝的真话。别杀俺！”
+“他的血管已经开了，”船长说。“叫他这么干疼着也没用。这就动手，办完了事。”
 
 ===Original===
 They started to reach for O’Brien, but he backed away.
@@ -3091,8 +3091,8 @@ Sullivan leaped in and caught the unhappy lad by the hair. The rest of the men f
 
 ===Chinese===
 他们又朝奥布里恩伸手，他直往后退。
-"我要你们的命！"他尖叫。"撒手，沙利文！我会回来的！我做鬼也缠着你们！醒着睡着，我都缠着你们，缠到你们死！"
-"真不要脸！"贝恩吼道。"短签要是抽着俺，俺早叫伙计们把俺脑袋剁了，死得痛痛快快。"
+“我要你们的命！”他尖叫。“撒手，沙利文！我会回来的！我做鬼也缠着你们！醒着睡着，我都缠着你们，缠到你们死！”
+“真不要脸！”贝恩吼道。“短签要是抽着俺，俺早叫伙计们把俺脑袋剁了，死得痛痛快快。”
 沙利文扑上去，一把揪住那不幸孩子的头发。其余的人跟着一拥而上。奥布里恩又踢又挣，朝四面八方攥住他的手又咬又啃。小约翰尼·希汉放声尖哭，没人理他。奥布里恩被仰面按倒在甲板上，汤盆盖垫在他脖子底下。戈尔曼被推上前来。不知是谁往他手里塞了一柄大号鞘刀。
 
 ===Original===
@@ -3102,9 +3102,9 @@ The cook bent over, but he caught the boy’s eyes and faltered.
 From every side a torrent of abuse and threats poured in upon the cook. Still he hung back.
 
 ===Chinese===
-"尽你的本分！尽你的本分！"众人喊。
+“尽你的本分！尽你的本分！”众人喊。
 厨子弯下腰去，可是撞上了孩子的目光，手软了。
-"你不干，俺就亲手宰了你，"贝恩吼道。
+“你不干，俺就亲手宰了你，”贝恩吼道。
 辱骂和威吓像急流，从四面八方朝厨子浇下来。他兀自退缩着。
 
 ===Original===
@@ -3114,10 +3114,10 @@ Behane caught Gorman by the hair and twisted his head back, while Sullivan attem
 “See that you do it, then,” the captain threatened him.
 
 ===Chinese===
-"他血管里的血，兴许比奥布里恩的多呢，"沙利文意味深长地提点。
+“他血管里的血，兴许比奥布里恩的多呢，”沙利文意味深长地提点。
 贝恩揪住戈尔曼的头发，把他的头拧向后面，沙利文趁势要夺那柄鞘刀。可戈尔曼死命攥住不放。
-"撒手，俺干！"他发了疯似的尖叫。"别割俺的喉咙！俺干就是！俺干就是！"
-"那你可得说到做到，"船长威吓他。
+“撒手，俺干！”他发了疯似的尖叫。“别割俺的喉咙！俺干就是！俺干就是！”
+“那你可得说到做到，”船长威吓他。
 
 ===Original===
 Gorman allowed himself to be shoved forward. He looked at the boy, closed his eyes, and muttered a prayer. Then, without opening his eyes, he did the deed that had been appointed him. O’Brien emitted a shriek that sank swiftly to a gurgling sob. The men held him till his struggles ceased, when he was laid upon the deck. They were eager and impatient, and with oaths and threats they urged Gorman to hurry with the preparation of the meal.
@@ -3127,7 +3127,7 @@ As she hove to, a cable length away, the captain of the *Francis Spaight* bestir
 
 ===Chinese===
 戈尔曼由着众人把他推上前。他望了那孩子一眼，闭上眼，念念有词地祷告了一句。然后，眼睛也没睁，他做完了派给他的那件事。奥布里恩迸出一声惨叫，很快低下去，成了咯咯的呜咽。人们按着他，直到他不再挣扎，才把他平放在甲板上。他们又急又馋，连咒带吓，催着戈尔曼赶紧把那顿饭预备出来。
-"放下，你们这群血屠夫，"马奥尼平静地说。"放下，俺告诉你们。这会儿你们用不着它了。俺早说了：这孩子的血，你们占不着便宜。倒到海里去，贝恩。倒到海里去。"
+“放下，你们这群血屠夫，”马奥尼平静地说。“放下，俺告诉你们。这会儿你们用不着它了。俺早说了：这孩子的血，你们占不着便宜。倒到海里去，贝恩。倒到海里去。”
 贝恩双手还端着那只汤盆盖，朝上风望了一眼。他走到舷墙边，把盖子和里面的东西一齐抛进了海里。一艘全帆装的船正朝他们压过来，离着不过一英里。方才众人的心神全在那桩勾当上，谁也没顾上瞭望。所有人都望着它开来——亮闪闪的铜包皮船首破开水面，像一柄金刀；头帆随着船身每一次下坠，懒懒地、空空地拍打着；一层高过一层的帆布，随着海面庄严的每一次起伏，点着头，屈着膝。没有一个人说话。
 那船在一链之外顶风停住，*弗朗西斯·斯佩特号*的船长忙活起来，吩咐拿一块柏油帆布盖上奥布里恩的尸身。一条小艇从陌生船的舷边放下，朝他们划来。约翰·戈尔曼笑起来。起初是低低地笑，可桨手每划一桨，他的笑就一阵紧似一阵地发作。救命的小艇靠上船舷、大副攀上甲板的时候，迎接他们的，就是这一阵疯笑。
 
@@ -3141,7 +3141,7 @@ As she hove to, a cable length away, the captain of the *Francis Spaight* bestir
 
 ===Chinese===
 > ［文中提到的资本家、亦即工业寡头罗杰·范德沃特，已经考定是范德沃特世家第九代；这个世家垄断南方各棉纺厂数百年。这位罗杰·范德沃特显达于基督纪元二十六世纪末叶，那正是可怕的工业寡头政治的第五个世纪——这一寡头政治，建立在那早期共和国的废墟之上。
-> 依据内在证据，我们确信下面这篇记事直到二十九世纪才落成文字。在那个时期，书写或印刷此类文字不但违法，而且工人阶级目不识丁，其成员能读会写的百中无一。那是"超人"的黑暗统治，在他们的言谈里，黎民百姓被唤作"群畜"。一切识字都遭白眼，遭扑灭。当时的法典里可以举出那样一条黑色法律：无论何等出身，凡把哪怕字母表教给工人阶级一员的，一律处死。要把教育如此严苛地圈禁在统治阶级之内，那个阶级要继续统治，就非这样不可。
+> 依据内在证据，我们确信下面这篇记事直到二十九世纪才落成文字。在那个时期，书写或印刷此类文字不但违法，而且工人阶级目不识丁，其成员能读会写的百中无一。那是“监工寡头”（overman）的黑暗统治，在他们的言谈里，黎民百姓被唤作“群畜”。一切识字都遭白眼，遭扑灭。当时的法典里可以举出那样一条黑色法律：无论何等出身，凡把哪怕字母表教给工人阶级一员的，一律处死。要把教育如此严苛地圈禁在统治阶级之内，那个阶级要继续统治，就非这样不可。
 > 上述情形的一个结果，是职业说书人的兴盛。这些说书人受寡头豢养，所讲的故事不是传说、神话，便是风月闲篇，于人无害。然而自由的精神从未死绝，鼓动家们借着说书人的幌子，向奴隶阶级传布造反。下面这个故事曾遭寡头查禁，我们有阿什伯里刑事法庭的档案为证：2734 年 1 月 27 日，约翰·图尔尼被查明在劳工酒窟（boozing-ken）讲说此篇，判处五年苦役，发往亚利桑那沙漠的硼砂矿。］
 > ——编者按
 
@@ -3151,7 +3151,7 @@ Kingsbury, my brothers, is in the old State of Alabama. For three hundred years 
 The first Vanderwater’s name was not Vanderwater; it was Vange﻿—Bill Vange, the son of Yergis Vange, the machinist, and Laura Carnly, the washerwoman. Young Bill Vange was strong. He might have remained with the slaves and led them to freedom; instead, however, he served the masters and was well rewarded. He began his service, when yet a small child, as a spy in his home slave pen. He is known to have informed on his own father for seditious utterance. This is fact. I have read it with my own eyes in the records. He was too good a slave for the slave pen. Alexander Burrell took him out, while yet a child, and he was taught to read and write. He was taught many things, and he was entered in the secret service of the Government. Of course, he no longer wore the slave dress, except for disguise at such times when he sought to penetrate the secrets and plots of the slaves. It was he, when but eighteen years of age, who brought that great hero and comrade, Ralph Jacobus, to trial and execution in the electric chair. Of course, you have all heard the sacred name of Ralph Jacobus, but it is news to you that he was brought to his death by the first Vanderwater, whose name was Vange. I know. I have read it in the books. There are many interesting things like that in the books.
 
 ===Chinese===
-听着，弟兄们，我给你们讲一条胳膊的故事。那是汤姆·迪克逊的胳膊。汤姆·迪克逊是头等织工，在一座工场里给那个地狱恶鬼、那个主子罗杰·范德沃特做活。那座工场叫"地狱底"……这么叫它的，正是在里头做牛做马的奴隶们，我想他们最有资格知道；它坐落在金斯伯里，同范德沃特的夏宫隔着整整一座城。你们不知道金斯伯里在哪儿？弟兄们，你们不知道的事多着呢，这就可悲。正因为你们不知道，你们才是奴隶。等我把这故事讲完，我想在你们中间开个班，教大家学手写和印刷的文字。咱们的主子们识文断字，坐拥许多书，正因为这个，他们才是咱们的主子，住宫殿，不干活。做工的人等全都识字了——一个不落——就会强大起来；到那时他们会拿这力气挣断枷锁，世上就再没有主人，也再没有奴隶。
+听着，弟兄们，我给你们讲一条胳膊的故事。那是汤姆·迪克逊的胳膊。汤姆·迪克逊是头等织工，在一座工场里给那个地狱恶鬼、那个主子罗杰·范德沃特做活。那座工场叫“地狱底”……这么叫它的，正是在里头做牛做马的奴隶们，我想他们最有资格知道；它坐落在金斯伯里，同范德沃特的夏宫隔着整整一座城。你们不知道金斯伯里在哪儿？弟兄们，你们不知道的事多着呢，这就可悲。正因为你们不知道，你们才是奴隶。等我把这故事讲完，我想在你们中间开个班，教大家学手写和印刷的文字。咱们的主子们识文断字，坐拥许多书，正因为这个，他们才是咱们的主子，住宫殿，不干活。做工的人等全都识字了——一个不落——就会强大起来；到那时他们会拿这力气挣断枷锁，世上就再没有主人，也再没有奴隶。
 金斯伯里，弟兄们，在古老的亚拉巴马州。三百年了，范德沃特家占着金斯伯里，占着它的奴隶营和工场，还占着别处许多地方许多州的奴隶营和工场。范德沃特家你们听说过——谁没听说过？——可让我来讲点你们不知道的。头一个范德沃特是个奴隶，同你我一样。听清了么？他是个奴隶，那是三百多年前的事。他爹是奴隶营里的机器匠，给亚历山大·伯勒尔干活；他娘是同一座奴隶营里的洗衣妇。这毫无疑问。我讲的是真话。这是历史。一字一句都印着，印在咱们主子们的历史书里——那些书你们读不了，因为主子们不许你们学认字。书里存着这样的东西，你们就明白他们为什么不许你们认字了。他们心里有数，他们精明得很。你们要是读了这样的东西，对主子们只怕就欠缺恭敬了，那可是桩危险的事……对主子们危险。可我知道，因为我识字，主子们历史书里的话，我是亲眼读过的，如今讲给你们听。
 头一个范德沃特，本来不姓范德沃特；他姓范奇——比尔·范奇，机器匠耶吉斯·范奇和洗衣妇劳拉·坎利的儿子。小比尔·范奇身强力壮。他本可以留在奴隶们中间，领着他们奔自由；可他没有，他投靠了主子们，得了厚赏。他还是个小娃娃，就开始给主子当差，在自家的奴隶营里做坐探。有案可查，他曾告发自己的亲爹出言犯上。这是事实。档案里写着，我亲眼读过。做奴隶，他做得太出色了。亚历山大·伯勒尔把他从奴隶营里挑出来，从小教他读书写字。他学了一身本事，进了政府的特务机构。当然，他从此不穿奴隶的衣裳了，只有化装混进奴隶堆里、刺探秘密阴谋的时候才穿。正是他，在十八岁上，把那位大英雄、好同志拉尔夫·雅各布斯送上法庭，送进了电椅。拉尔夫·雅各布斯这个神圣的名字你们都听说过，可置他于死地的，正是头一个范德沃特，那时他姓范奇——这一层你们就不知道了。我知道。我在书里读到过。书里这样有意思的事多着呢。
 
@@ -3161,9 +3161,9 @@ Bloody Vange lived to a ripe old age, and always, to the last, was he received i
 But with his children it was different. They had not been born in the slave pen, and by the special ruling of the Chief Oligarch of that time, John Morrison, they were elevated to the master class. And it was then that the name of Vange disappears from the page of history. It becomes Vanderwater, and Jason Vange, the son of Bloody Vange, becomes Jason Vanderwater, the founder of the Vanderwater line. But that was three hundred years ago, and the Vanderwaters of today forget their beginnings and imagine that somehow the clay of their bodies is different stuff from the clay in your body and mine and in the bodies of all slaves. And I ask you, Why should a slave become the master of another slave? And why should the son of a slave become the master of many slaves? I leave these questions for you to answer for yourselves, but do not forget that in the beginning the Vanderwaters were slaves.
 
 ===Chinese===
-拉尔夫·雅各布斯蒙羞而死之后，比尔·范奇的名字就开始了它此后的几番更改。他得名"狡范奇"，名扬四方。他在特务机构里步步高升，赏赐丰厚，可他仍旧算不得统治阶级。男人们倒愿意收他进去；是统治阶级的女人们不肯让"狡范奇"厕身其间。"狡范奇"给主子们办的差事，办得漂亮。他当过奴隶，奴隶的路数他一清二楚。糊弄不了他。那个年月，奴隶们比现在有血性，时时刻刻图谋自由。而"狡范奇"无处不在，钻进他们的一切计谋筹划，把计谋筹划搅成泡影，把领头的送进电椅。到 2255 年，他的名字又替他改了一回。就在那一年，大暴动爆发了。落基山脉以西，一千七百万奴隶奋起，要推翻他们的主人。谁说得准呢，倘若没有"狡范奇"，他们岂不就成了？可"狡范奇"活得好好的。主子们授予他全权，主持大局。八个月的战斗，一百三十五万奴隶被杀。范奇，比尔·范奇，"狡范奇"，杀了他们，也把大暴动扑灭了。他得了重赏，他那双手叫奴隶的血染得那样红，从此人称"血范奇"。弟兄们，你们瞧瞧，识了字，书里有多少有意思的东西。信我的话，书里还有更有意思的呢。只要肯跟我学，一年工夫，你们就能自己读那些书了——嗐，用不了，你们中间有人六个月就能自己读那些书了。
-"血范奇"活到高寿，到末了，主子们的议事厅里始终有他一座。可他始终没做成主子。你们想，他睁开眼看见的头一眼，是奴隶营。可他得的赏赐真厚！他有一打宫殿好住。他这个算不得主子的人，占有几千奴隶。他在海上有一艘大游艇，一座浮动的宫殿；还占着海里一整座岛，岛上一万奴隶在他的咖啡种植园里做苦工。可是到了晚年他孤单了。他离群索居，奴隶兄弟们恨他，他效过力的人家看不起他，不肯认他做兄弟。主子们看不起他，因为他生在奴隶营。他死的时候富可敌国，可死得可怕，受着良心的煎熬，悔着生前的一切，悔着名字上那摊洗不掉的血渍。
-轮到他的儿女就不同了。他们不是生在奴隶营里的；凭着当时大寡头约翰·莫里森的特旨，他们被擢入了统治阶级。也正是在那时，范奇这个姓氏从史册上消失了。它变成了范德沃特，"血范奇"之子杰森·范奇，变成了杰森·范德沃特，范德沃特世家的开山鼻祖。可那是三百年前的事了，如今的范德沃特们忘了自己的来历，只当自家身上的泥，同你我身上的泥、同一切奴隶身上的泥，是两样东西。我倒要问你们：一个奴隶，凭什么去做另一个奴隶的主子？一个奴隶的儿子，凭什么去做千千万万奴隶的主子？这两个问题，留给你们自己去答，只是别忘了，当初起头的时候，范德沃特家也是奴隶。
+拉尔夫·雅各布斯蒙羞而死之后，比尔·范奇的名字就开始了它此后的几番更改。他得名“狡范奇”，名扬四方。他在特务机构里步步高升，赏赐丰厚，可他仍旧算不得统治阶级。男人们倒愿意收他进去；是统治阶级的女人们不肯让“狡范奇”厕身其间。“狡范奇”给主子们办的差事，办得漂亮。他当过奴隶，奴隶的路数他一清二楚。糊弄不了他。那个年月，奴隶们比现在有血性，时时刻刻图谋自由。而“狡范奇”无处不在，钻进他们的一切计谋筹划，把计谋筹划搅成泡影，把领头的送进电椅。到 2255 年，他的名字又替他改了一回。就在那一年，大暴动爆发了。落基山脉以西，一千七百万奴隶奋起，要推翻他们的主人。谁说得准呢，倘若没有“狡范奇”，他们岂不就成了？可“狡范奇”活得好好的。主子们授予他全权，主持大局。八个月的战斗，一百三十五万奴隶被杀。范奇，比尔·范奇，“狡范奇”，杀了他们，也把大暴动扑灭了。他得了重赏，他那双手叫奴隶的血染得那样红，从此人称“血范奇”。弟兄们，你们瞧瞧，识了字，书里有多少有意思的东西。信我的话，书里还有更有意思的呢。只要肯跟我学，一年工夫，你们就能自己读那些书了——嗐，用不了，你们中间有人六个月就能自己读那些书了。
+“血范奇”活到高寿，到末了，主子们的议事厅里始终有他一座。可他始终没做成主子。你们想，他睁开眼看见的头一眼，是奴隶营。可他得的赏赐真厚！他有一打宫殿好住。他这个算不得主子的人，占有几千奴隶。他在海上有一艘大游艇，一座浮动的宫殿；还占着海里一整座岛，岛上一万奴隶在他的咖啡种植园里做苦工。可是到了晚年他孤单了。他离群索居，奴隶兄弟们恨他，他效过力的人家看不起他，不肯认他做兄弟。主子们看不起他，因为他生在奴隶营。他死的时候富可敌国，可死得可怕，受着良心的煎熬，悔着生前的一切，悔着名字上那摊洗不掉的血渍。
+轮到他的儿女就不同了。他们不是生在奴隶营里的；凭着当时大寡头约翰·莫里森的特旨，他们被擢入了统治阶级。也正是在那时，范奇这个姓氏从史册上消失了。它变成了范德沃特，“血范奇”之子杰森·范奇，变成了杰森·范德沃特，范德沃特世家的开山鼻祖。可那是三百年前的事了，如今的范德沃特们忘了自己的来历，只当自家身上的泥，同你我身上的泥、同一切奴隶身上的泥，是两样东西。我倒要问你们：一个奴隶，凭什么去做另一个奴隶的主子？一个奴隶的儿子，凭什么去做千千万万奴隶的主子？这两个问题，留给你们自己去答，只是别忘了，当初起头的时候，范德沃特家也是奴隶。
 
 ===Original===
 And now, my brothers, I come back to the beginning of my tale to tell you of Tom Dixon’s arm. Roger Vanderwater’s factory in Kingsbury was rightly named “Hell’s Bottom,” but the men who toiled in it were men, as you shall see. Women toiled there, too, and children, little children. All that toiled there had the regular slave rights under the law, but only under the law, for they were deprived of many of their rights by the two overseers of Hell’s Bottom, Joseph Clancy and Adolph Munster.
@@ -3171,8 +3171,8 @@ It is a long story, but I shall not tell all of it to you. I shall tell only abo
 Now, Clancy and Munster took this fund for their own use. When accidents happened to the workmen, their fellows, as was the custom, made grants from the fund; but the overseers refused to pay over the grants. What could the slaves do? They had their rights under the law, but they had no access to the law. Those that complained to the overseers were punished. You know yourselves what form such punishment takes﻿—the fines for faulty work that is not faulty; the overcharging of accounts in the Company’s store; the vile treatment of one’s women and children; and the allotment to bad machines whereon, work as one will, he starves.
 
 ===Chinese===
-如今，弟兄们，我回到故事的开头，来讲汤姆·迪克逊那条胳膊。罗杰·范德沃特在金斯伯里的工场，起"地狱底"这个名字，起得名副其实；可在里头做活的，是人，你们往下就知道了。在那里做活的还有女人，还有孩子，小小的孩子。照法律，在那里做活的都享有正规的奴隶权利——也只是照法律罢了，因为他们许多的权利，都叫"地狱底"那两个监工，约瑟夫·克兰西和阿道夫·芒斯特，剥夺得干干净净。
-说来话长，我不全讲了。我只讲那条胳膊。事情是这样的：照法律，奴隶们那点饿不死的工钱，每月要扣下一部分，存进一笔基金。这笔基金，原是为着救济那些不幸遭了工伤、染了疾病的工友。你们自己也知道，这些基金全攥在监工手里。这是法律；"地狱底"的这笔基金，也就攥在那两个万人唾骂的监工手里。
+如今，弟兄们，我回到故事的开头，来讲汤姆·迪克逊那条胳膊。罗杰·范德沃特在金斯伯里的工场，起“地狱底”这个名字，起得名副其实；可在里头做活的，是人，你们往下就知道了。在那里做活的还有女人，还有孩子，小小的孩子。照法律，在那里做活的都享有正规的奴隶权利——也只是照法律罢了，因为他们许多的权利，都叫“地狱底”那两个监工，约瑟夫·克兰西和阿道夫·芒斯特，剥夺得干干净净。
+说来话长，我不全讲了。我只讲那条胳膊。事情是这样的：照法律，奴隶们那点饿不死的工钱，每月要扣下一部分，存进一笔基金。这笔基金，原是为着救济那些不幸遭了工伤、染了疾病的工友。你们自己也知道，这些基金全攥在监工手里。这是法律；“地狱底”的这笔基金，也就攥在那两个万人唾骂的监工手里。
 克兰西和芒斯特呢，把这笔基金挪去自己享用。工友出了工伤，照老规矩，工友们从基金里拨给补助；可监工不肯从基金里发放。奴隶们有什么法子？法律上他们有权利，可他们够不着法律。到监工面前诉苦的，都要受罚。那是什么性质的惩罚，你们自己知道——活计挑不出毛病，偏罚你做工有毛病；公司商店里的账，抬高了价钱坑你；你家女人孩子受尽糟践；还有把你派到坏机器上，任你拼死拼活地做，也只有饿死一条路。
 
 ===Original===
@@ -3181,8 +3181,8 @@ Four or five weeks afterward, Tom Dixon, a slave, had his arm torn off by a belt
 Now it chanced that Roger Vanderwater was lying ill in his palace at the other end of Kingsbury﻿—not the dire illness that strikes down you and me, brothers; just a bit of biliousness, mayhap, or no more than a bad headache because he had eaten too heartily or drunk too deeply. But it was enough for him, being tender and soft from careful rearing. Such men, packed in cotton wool all their lives, are exceeding tender and soft. Believe me, brothers, Roger Vanderwater felt as badly with his aching head, or *thought* he felt as badly, as Tom Dixon really felt with his arm torn out by the roots.
 
 ===Chinese===
-有一回，"地狱底"的奴隶们向范德沃特告了状。那时节，他一年里要在金斯伯里住上几个月。奴隶里有一个识字的——他娘恰好识字，悄悄教了他，如同她娘当年悄悄教她。于是这个奴隶写了一封联名信，把大家的冤屈都写在里头，全体奴隶画了押。信封上贴足了邮票，寄给了罗杰·范德沃特。罗杰·范德沃特什么也没做，只把联名信转给了那两个监工。克兰西和芒斯特动了怒。他们半夜里放开看守，叫看守们打进奴隶营。看守们手里是镐把。据说第二天，"地狱底"里只有一半奴隶做得动工。他们挨了好一顿打。那个识字的奴隶，打得只剩一口气，熬了三个月。可咽气之前，他又写了一回；写来做何用场，你们往下听。
-四五个星期之后，奴隶汤姆·迪克逊在"地狱底"里叫皮带绞掉了一条胳膊。工友们照老规矩，从基金里拨给他补助；克兰西和芒斯特照老规矩，拒绝从基金里发放。那个识字的、眼看只剩一口气的奴隶，又把众人的冤屈写成了一纸陈情。这份文书，就塞进了那条从汤姆·迪克逊身上绞下来的胳膊的手里。
+有一回，“地狱底”的奴隶们向范德沃特告了状。那时节，他一年里要在金斯伯里住上几个月。奴隶里有一个识字的——他娘恰好识字，悄悄教了他，如同她娘当年悄悄教她。于是这个奴隶写了一封联名信，把大家的冤屈都写在里头，全体奴隶画了押。信封上贴足了邮票，寄给了罗杰·范德沃特。罗杰·范德沃特什么也没做，只把联名信转给了那两个监工。克兰西和芒斯特动了怒。他们半夜里放开看守，叫看守们打进奴隶营。看守们手里是镐把。据说第二天，“地狱底”里只有一半奴隶做得动工。他们挨了好一顿打。那个识字的奴隶，打得只剩一口气，熬了三个月。可咽气之前，他又写了一回；写来做何用场，你们往下听。
+四五个星期之后，奴隶汤姆·迪克逊在“地狱底”里叫皮带绞掉了一条胳膊。工友们照老规矩，从基金里拨给他补助；克兰西和芒斯特照老规矩，拒绝从基金里发放。那个识字的、眼看只剩一口气的奴隶，又把众人的冤屈写成了一纸陈情。这份文书，就塞进了那条从汤姆·迪克逊身上绞下来的胳膊的手里。
 偏巧这时候，罗杰·范德沃特正躺在金斯伯里另一头的府里养病——弟兄们，不是你我害的那种凶险大病；多半是胆汁闹了点乱子，再不就是贪嘴贪杯，害了一场偏头痛。可这对他也就够了，他娇生惯养，细皮嫩肉。这种人一辈子裹在棉花胎里，细嫩得了不得。信我的话，弟兄们，罗杰·范德沃特害着他那头疼——或者只是*以为*自己害得难受——那份难受，同汤姆·迪克逊连根绞掉一条胳膊的难受，不相上下。
 
 ===Original===
@@ -3191,8 +3191,8 @@ The slave who could write, and who was sick and dying from the pick-handle beati
 In the meantime, Roger Vanderwater lay waiting for the berries in his wonderful bedroom﻿—such wonders and such comforts were there that they would have blinded the eyes of you and me who have never seen such things. The slave who could write said afterward that it was like a glimpse of Paradise! And why not? The labour and the lives of ten thousand slaves had gone to the making of that bedchamber, while they themselves slept in vile lairs like wild beasts. The slave who could write brought in the berries on a silver tray or platter﻿—you see, Roger Vanderwater wanted to speak with him in person about the berries.
 
 ===Chinese===
-偏巧罗杰·范德沃特喜好科学种田，在金斯伯里城外三英里的农庄上，他培植出了一种新草莓。他宝贝那新草莓，要不是害着病，早亲自去摘头一茬熟的了。因为害着病，他吩咐老园圃奴隶，头一匣草莓务必亲自送进城来。这些都是府里一个洗碗小厮传出来的闲话，他每夜回奴隶营睡。本该种植园的管事送草莓进来，可他试一匹小马驹，摔断了腿，正躺着起不来。小厮夜里捎来了信，都知道第二天草莓进城。"地狱底"奴隶营里的汉子们是汉子，不是懦夫，连夜开了会。
-那个识字的、叫镐把打得半死不活的奴隶说，汤姆·迪克逊的胳膊由他来抱；他还说，横竖是个死，早死几天晚死几天，算不得什么。于是当夜，看守查完最后一遍岗，五个奴隶溜出了营。其中一个，就是那识字的。他们在路边的草丛里伏到后半晌，等老园圃奴隶赶着车、载着献给主子的时鲜果子进城来。那园圃奴隶年迈风湿，识字的奴隶挨了打，周身僵痛，两个人走起路来，扭动身子的架势竟一模一样。识字的奴隶换上对方的衣裳，把宽檐帽压到眼皮上，爬上马车座，赶车进了城。老园圃奴隶被拴在灌木丛里困了一整天，到晚上才由同伙解开，其余的人回奴隶营收惩罚去了——谁叫他们越了界。
+偏巧罗杰·范德沃特喜好科学种田，在金斯伯里城外三英里的农庄上，他培植出了一种新草莓。他宝贝那新草莓，要不是害着病，早亲自去摘头一茬熟的了。因为害着病，他吩咐老园圃奴隶，头一匣草莓务必亲自送进城来。这些都是府里一个洗碗小厮传出来的闲话，他每夜回奴隶营睡。本该种植园的管事送草莓进来，可他试一匹小马驹，摔断了腿，正躺着起不来。小厮夜里捎来了信，都知道第二天草莓进城。“地狱底”奴隶营里的汉子们是汉子，不是懦夫，连夜开了会。
+那个识字的、叫镐把打得半死不活的奴隶说，汤姆·迪克逊的胳膊由他来抱；他还说，横竖是个死，早死几天晚死几天，算不得什么。于是当夜，看守查完最后一遍岗，五个奴隶溜出了营。其中一个，就是那识字的。他们在路边的草丛里伏到将近晌午，等老园圃奴隶赶着车、载着献给主子的时鲜果子进城来。那园圃奴隶年迈风湿，识字的奴隶挨了打，周身僵痛，两个人走起路来，扭动身子的架势竟一模一样。识字的奴隶换上对方的衣裳，把宽檐帽压到眼皮上，爬上马车座，赶车进了城。老园圃奴隶被拴在灌木丛里困了一整天，到晚上才由同伙解开，其余的人回奴隶营收惩罚去了——谁叫他们越了界。
 这时候，罗杰·范德沃特正躺在那间妙不可言的卧房里等草莓——那房间里的种种妙处、种种安逸，你我这样没见过世面的人，看一眼要晃瞎眼睛。那识字的奴隶后来说，那就像望见了天堂一角！为什么不呢？一万奴隶的劳力、一万条性命，堆成了那一间卧房，他们自己却睡在野兽窝一样的臭窟里。识字的奴隶用银托盘——或者银盘子——把草莓端了进来。你们看，罗杰·范德沃特要亲自就草莓的事问他的话。
 
 ===Original===
@@ -3201,9 +3201,9 @@ The slave who could write tottered his dying body across the wonderful room and 
 “He shall be flung alive to the hounds!” the body-servant was crying in great wrath. “He shall be flung alive to the hounds!”
 
 ===Chinese===
-识字的奴隶拖着将死的身子，一路摇晃着穿过那间妙房，跪在范德沃特的卧榻边，把托盘举在身前。大片绿叶盖满盘面，立在一旁的贴身仆人一把掀开，好叫范德沃特看。罗杰·范德沃特用胳膊肘撑起身子，看见了。他看见鲜灵灵的奇珍果子摆在那里，像一匣宝石；果子当中，是汤姆·迪克逊那条胳膊，同它从身上绞下来时一个样子——当然洗干净了，弟兄们——衬着血红的果子，白得刺眼。他还看见，那条胳膊僵死的指头紧攥着的，是他"地狱底"众奴隶的陈情书。
-"拿去念罢，"识字的奴隶说。主子刚接过陈情书，那直到方才还惊得发怔的贴身仆人，一拳打在跪着的奴隶嘴上。那奴隶横竖是死的人了，虚弱得很，也不在意。他没有出声，侧身倒下去，静静地躺在那里，嘴上的伤口淌着血。跑去叫府卫的医生领着卫兵回来了，奴隶被拖起来架直。可拖他起来的时候，他的手一把攥住了汤姆·迪克逊那条胳膊——它方才掉在了地板上。
-"要把他活活扔给猎狗！"贴身仆人怒气冲冲地嚎。"要把他活生生扔给猎狗！"
+识字的奴隶拖着将死的身子，一路摇晃着穿过那间妙房，跪在范德沃特的卧榻边，把托盘举在身前。大片绿叶盖满盘面，立在一旁的贴身仆人一把掀开，好叫范德沃特看。罗杰·范德沃特用胳膊肘撑起身子，看见了。他看见鲜灵灵的奇珍果子摆在那里，像一匣宝石；果子当中，是汤姆·迪克逊那条胳膊，同它从身上绞下来时一个样子——当然洗干净了，弟兄们——衬着血红的果子，白得刺眼。他还看见，那条胳膊僵死的指头紧攥着的，是他“地狱底”众奴隶的陈情书。
+“拿去念罢，”识字的奴隶说。主子刚接过陈情书，那直到方才还惊得发怔的贴身仆人，一拳打在跪着的奴隶嘴上。那奴隶横竖是死的人了，虚弱得很，也不在意。他没有出声，侧身倒下去，静静地躺在那里，嘴上的伤口淌着血。跑去叫府卫的医生领着卫兵回来了，奴隶被拖起来架直。可拖他起来的时候，他的手一把攥住了汤姆·迪克逊那条胳膊——它方才掉在了地板上。
+“要把他活活扔给猎狗！”贴身仆人怒气冲冲地嚎。“要把他活生生扔给猎狗！”
 
 ===Original===
 But Roger Vanderwater, forgetting his headache, still leaning on his elbow, commanded silence, and went on reading the petition. And while he read, there was silence, all standing upright, the wrathful body-servant, the physician, the palace guards, and in their midst the slave, bleeding at the mouth and still holding Tom Dixon’s arm. And when Roger Vanderwater had done, he turned upon the slave, saying﻿—
@@ -3213,8 +3213,8 @@ Roger Vanderwater looked at him closely, and the slave said﻿—
 
 ===Chinese===
 可罗杰·范德沃特忘了他的头痛，仍旧撑着胳膊肘，喝令肃静，接着念陈情书。他念的时候，满屋寂静，人人直挺挺站着：狂怒的贴身仆人、医生、府卫，还有他们当中的那个奴隶，嘴角淌着血，手里仍旧抱着汤姆·迪克逊的胳膊。罗杰·范德沃特念完了，转向那奴隶，说道——
-"这纸里倘若有一句假话，叫你悔恨爹娘生下你来。"
-那奴隶说："我悔了一辈子了。"
+“这纸里倘若有一句假话，叫你悔恨爹娘生下你来。”
+那奴隶说：“我悔了一辈子了。”
 罗杰·范德沃特凑近端详他，那奴隶说——
 
 ===Original===
@@ -3223,9 +3223,9 @@ Roger Vanderwater looked at him closely, and the slave said﻿—
 “I take it back to the pen to give it burial. Tom Dixon was my friend. We worked beside each other at our looms.”
 
 ===Chinese===
-"你顶毒的手段，都使到我身上了。我如今是死定了。不出一个星期就是死；这会儿杀不杀我，没什么两样。"
-"你抱着那个做什么？"主子指着那条胳膊问；那奴隶答道——
-"我抱它回营去，好生安葬。汤姆·迪克逊是我的朋友。我们织机挨着织机，并排做活。"
+“你顶毒的手段，都使到我身上了。我如今是死定了。不出一个星期就是死；这会儿杀不杀我，没什么两样。”
+“你抱着那个做什么？”主子指着那条胳膊问；那奴隶答道——
+“我抱它回营去，好生安葬。汤姆·迪克逊是我的朋友。我们织机挨着织机，并排做活。”
 
 ===Original===
 There is little more to my tale, brothers. The slave and the arm were sent back in a cart to the pen. Nor were any of the slaves punished for what they had done. Indeed, Roger Vanderwater made investigation and punished the two overseers, Joseph Clancy and Adolph Munster. Their freeholds were taken from them. They were branded, each upon the forehead, their right hands were cut off, and they were turned loose upon the highway to wander and beg until they died. And the fund was managed rightfully thereafter for a time﻿—for a time only, my brothers; for after Roger Vanderwater came his son, Albert, who was a cruel master and half mad.
@@ -3234,7 +3234,7 @@ Brothers, that slave who carried the arm into the presence of the master was my 
 
 ===Chinese===
 弟兄们，我的故事没剩多少了。那奴隶和那条胳膊，用板车送回了奴隶营。奴隶们也没有为这件事受罚。非但没受罚，罗杰·范德沃特还查办了那两个监工，约瑟夫·克兰西和阿道夫·芒斯特。他们的世袭产业充了公。两人额头烙了印，右手砍掉，撵上大路，任他们流浪讨饭到死。此后有一阵子，那笔基金管得还像话——只一阵子，弟兄们；罗杰·范德沃特之后，是他儿子阿尔伯特，那是个心狠的、半疯的主子。
-弟兄们，那条抱着胳膊站到主子面前的奴隶，是我的父亲。他是条硬汉。他娘悄悄教了他认字，他又悄悄教了我。因为他不久就死于镐把下的伤，罗杰·范德沃特把我从奴隶营里领出来，想把我调教成各式各样的上等材料。我本可以做"地狱底"的监工，可我宁愿做说书人，走州过县，到处挨近我的奴隶弟兄们。我偷偷给你们讲这样的故事，因为知道你们不会出卖我；真要出卖，你们同我一样明白，我的舌头要被拔掉，从此再没故事可讲。而我要传的话，弟兄们，是这世上好日子快来了，到那时天下太平，再没有主人，也再没有奴隶。可先得预备下那好日子——学认字。印出来的字里，藏着力量。我就在这儿教你们认字；我走后，自有人照应，叫你们拿到书——那些历史书，你们要在里面认得你们的主子们，也学着像他们一样强壮起来。
+弟兄们，那个抱着胳膊站到主子面前的奴隶，是我的父亲。他是条硬汉。他娘悄悄教了他认字，他又悄悄教了我。因为他不久就死于镐把下的伤，罗杰·范德沃特把我从奴隶营里领出来，想把我调教成各式各样的上等材料。我本可以做“地狱底”的监工，可我宁愿做说书人，走州过县，到处挨近我的奴隶弟兄们。我偷偷给你们讲这样的故事，因为知道你们不会出卖我；真要出卖，你们同我一样明白，我的舌头要被拔掉，从此再没故事可讲。而我要传的话，弟兄们，是这世上好日子快来了，到那时天下太平，再没有主人，也再没有奴隶。可先得预备下那好日子——学认字。印出来的字里，藏着力量。我就在这儿教你们认字；我走后，自有人照应，叫你们拿到书——那些历史书，你们要在里面认得你们的主子们，也学着像他们一样强壮起来。
 *［编者按——原载《历史残稿与杂录》，该书于 4427 年初版，凡五十卷；历时二百年，今以其翔实珍贵，由国家历史研究委员会校订重印。］*
 
 ## A Piece of Steak / 一块牛排
@@ -3282,7 +3282,7 @@ He had got up in the morning with a longing for a piece of steak, and the longin
 His wife went across the hall to inquire, and came back.
 
 ===Chinese===
-汤姆·金哼了一声，没有答话。他心里正想着年轻时养的那条牛头梗犬，那时候他喂它的牛排就没有断过。伯克那阵子别说一块牛排，一千块牛排都肯赊给他。可时世不同了。汤姆·金刚上了年纪；上了年纪的人，在二流俱乐部打拳，别指望在铺家手里赊多大的账。
+汤姆·金哼了一声，没有答话。他心里正想着年轻时养的那条牛头梗犬，那时候他喂它的牛排就没有断过。伯克那阵子别说一块牛排，一千块牛排都肯赊给他。可时世不同了。汤姆·金已经上了年纪；上了年纪的人，在二流俱乐部打拳，别指望在铺家手里赊多大的账。
 他早晨一睁眼就惦记着一块牛排，这份惦记到这会儿也没消。这一场他没受过像样的训练。澳大利亚正逢大旱，年景艰难，连最不挑人的零工也难找。他没有陪练，吃的又不好，还常常不饱。零星的土方活儿，碰上了他做几天；清早绕着领地公园跑圈，把两条腿跑出个样子。可是，没有陪练，家里还有老婆和两张要喂的嘴，这样备一场拳，苦。同桑德尔定下比赛时，铺家手里的赊账几乎没松过口。盖伊蒂俱乐部的秘书预支给他三镑——败方的彩金份额——再多的一个子儿也不肯出。老朋友们那儿，他东挪西借凑过几先令，朋友们倒不是不肯多借，实在是大旱年，他们自己也紧巴巴。不成——这也不用瞒——他的备赛不像样子。他本该吃得好些，心也该闲些。再说，人到了四十，要出状态，比二十岁难多了。
 “几点了，莉齐？”他问。
 妻子穿过门厅去问了问，回来说：
@@ -3381,7 +3381,7 @@ Sandel was shaken. He rolled over and attempted to rise, but the sharp yells fro
 “筋肉僵了，”他听见前排一个人品评，“他快不起来了。两赌一押桑德尔，论镑。”
 锣响，两人从各自角落出动。桑德尔一口气抢进四分之三的地界，急着再开张；金只肯走较短的那段。这合他省俭的方针。他训练不到位，又吃不饱，每一步都要算数。何况他来赛场已经走了两英里。这一回合是头一回合的重演，桑德尔旋风般抢攻，看客气哼哼地质问金为什么不打。除了虚晃和几记慢吞吞、不见效的拳，他什么也不做，只管封堵、缠磨、扭抱。桑德尔要快节奏，金凭他的老成，偏不奉陪。他那张给拳台磨旧的脸咧出一个近乎凄婉的笑，继续以只有老年才有的那种吝惜，守着自己的力气。桑德尔是青春，他挥霍力气，有青春那种一掷千金的豪迈。属于金的是拳台上的统兵之才，是漫长苦战里熬出来的智慧。他头脑冷静、眼光冷静地看着，慢慢挪动，等桑德尔的泡沫自己撒尽。在多数看客眼里，金显然是没指望地矮了一截，他们把主意用赔率喊出来，三赌一押桑德尔。可有几个懂行的，旧日识得金的，把准赢的钱押了上去。
 第三回合照旧一面倒，桑德尔包了所有的进攻，包了所有的痛击。半分钟过去，桑德尔大意了，闪出一个空当。金的眼睛和右臂同一瞬发光。这是他第一记真拳——一记钩拳，手臂拧成拱形撑得铁硬，半个身子的拧转分量全压在后头。像一头看似打盹的狮子忽然闪电般递出一只爪。桑德尔正中下颌侧面，像头公牛一样栽倒。看客倒抽一口气，嗡嗡地叹出敬畏的喝彩。这人到底不是筋肉僵死，他一拳打得动汽锤。
-桑德尔懵了。他翻过身想起，助手们尖声喊他读秒数秒，把他按住了。他单膝跪着，蓄势待起，等着，裁判俯在他头上，冲他耳朵大声读秒。读到九，他起身摆开架势。汤姆·金迎面站着，暗暗遗憾那一拳没再往颌尖靠近一寸。那就成了一记击倒，他就能把那三十镑揣回家，交给老婆孩子了。
+桑德尔懵了。他翻过身想起，助手们尖声喊他接受读秒，这才把他按住了。他单膝跪着，蓄势待起，等着，裁判俯在他头上，冲他耳朵大声读秒。读到九，他起身摆开架势。汤姆·金迎面站着，暗暗遗憾那一拳没再往颌尖靠近一寸。那就成了一记击倒，他就能把那三十镑揣回家，交给老婆孩子了。
 
 ===Original===
 The round continued to the end of its three minutes, Sandel for the first time respectful of his opponent and King slow of movement and sleepy-eyed as ever. As the round neared its close, King, warned of the fact by sight of the seconds crouching outside ready for the spring in through the ropes, worked the fight around to his own corner. And when the gong struck, he sat down immediately on the waiting stool, while Sandel had to walk all the way across the diagonal of the square to his own corner. It was a little thing, but it was the sum of little things that counted. Sandel was compelled to walk that many more steps, to give up that much energy, and to lose a part of the precious minute of rest. At the beginning of every round King loafed slowly out from his corner, forcing his opponent to advance the greater distance. The end of every round found the fight manoeuvred by King into his own corner so that he could immediately sit down.
@@ -3429,7 +3429,7 @@ At the instant Sandel arose, King was at him, but the two blows he delivered wer
 桑德尔摇摇晃晃、踉踉跄跄，可汤姆·金的腿在抽筋，指节在造反。他仍旧咬着牙出狠拳，每一拳都给他受刑的两手带来一阵苦楚。这会儿他几乎挨不着打了，人却同对方一样快地垮。他的拳拳拳到肉，可后头没有分量了，每一拳都是意志狠逼出来的。两条腿灌了铅，在身子底下明明白白地拖；桑德尔的后台们受了鼓舞，开始给自己人叫劲。
 金被逼出一阵爆发。他连出两拳——一记左拳，略高了半寸，砸在心窝，一记右交叉拳，直奔下颌。拳不算重，可桑德尔又虚又晕，倒了下去，躺着直颤。裁判俯在他头上，冲他耳朵喊着那要命的秒数。十秒喊出之前起不来，这场就输了。全场静得屏息。金撑在两条打颤的腿上歇着。一阵致命的晕眩压下来，眼前那片人脸的海洋塌陷、摇晃，裁判的读秒声像从极远的地方灌进耳朵。可他心里把这场看成自己的了。挨了这么多重击的人，不可能站起来。
 只有青春起得来，而桑德尔起来了。第四秒上他翻身俯卧，两手乱抓围绳。到第七秒他把自己拖上单膝，伏着喘，脑袋在肩膀上醉汉似的晃。裁判喊出“九！”，桑德尔站直了，端端正正的拖延招架式，左臂裹着脸，右臂裹着胃。要害如此护定，他朝金踉跄抢进，指望扭抱上来，多赚一点时间。
-桑德尔起身的当口，金已经扑到，可他出的两拳都闷死在招架的臂上。下一瞬桑德尔扭抱上来，死死挂住，裁判使劲把两人往开里掰。金也帮着挣脱。他清楚青春缓劲有多快，也清楚只要不叫他缓过来，桑德尔就是他的了。一记硬拳的事。桑德尔是他的了，千真万确是他的。论调度他赢了他，论拳他赢了他，论点数他赢了他。桑德尔从扭抱里晃出来，平衡在败与不败的那根头发丝上。一记好拳就能把他掀翻、放倒、出局。而汤姆·金，一阵锥心的苦涩里，想起了那块牛排，恨不能这会儿就有它，垫在他必得打出的那记拳后头。他鼓足劲打出那一拳，可不够重，也不够快。桑德尔晃了晃，没倒，踉跄着退到围绳上挂住。金跟着踉跄追去，带着一阵如遭溶解的剧痛，又打出一拳。可他的躯体把他抛弃了。他剩下的，只剩一点还在打仗的智力，也已叫力竭熏得昏昏沉沉。瞄准下颌的那一拳，够到的不过是肩膀。他原想要它高些，可疲透的筋肉不奉命了。而那一拳的反震，倒教汤姆·金自己晃了回来，险些跌倒。他又挣了一回。这一回那拳整个儿落了空，他凭着纯粹的虚弱，倒在桑德尔身上扭住他，靠挂住他，才免得沉到地板上去。
+桑德尔起身的当口，金已经扑到，可他出的两拳都闷死在招架的臂上。下一瞬桑德尔扭抱上来，死死挂住，裁判使劲把两人往开里掰。金也帮着挣脱。他清楚青春缓劲有多快，也清楚只要不叫他缓过来，桑德尔就是他的了。一记硬拳的事。桑德尔是他的了，千真万确是他的。论调度他赢了他，论拳他赢了他，论点数他赢了他。桑德尔从扭抱里晃出来，平衡在败与不败的那根头发丝上。一记好拳就能把他掀翻、放倒、出局。而汤姆·金，一阵锥心的苦涩里，想起了那块牛排，恨不能这会儿就有它，垫在他必得打出的那记拳后头。他鼓足劲打出那一拳，可不够重，也不够快。桑德尔晃了晃，没倒，踉跄着退到围绳上挂住。金跟着踉跄追去，带着一阵如遭消解般的剧痛，又打出一拳。可他的躯体把他抛弃了。他剩下的，只剩一点还在打仗的智力，也已叫力竭熏得昏昏沉沉。瞄准下颌的那一拳，够到的不过是肩膀。他原想要它高些，可疲透的筋肉不奉命了。而那一拳的反震，倒教汤姆·金自己晃了回来，险些跌倒。他又挣了一回。这一回那拳整个儿落了空，他凭着纯粹的虚弱，倒在桑德尔身上扭住他，靠挂住他，才免得沉到地板上去。
 
 ===Original===
 King did not attempt to free himself. He had shot his bolt. He was gone. And Youth had been served. Even in the clinch he could feel Sandel growing stronger against him. When the referee thrust them apart, there, before his eyes, he saw Youth recuperate. From instant to instant Sandel grew stronger. His punches, weak and futile at first, became stiff and accurate. Tom King’s bleared eyes saw the gloved fist driving at his jaw, and he willed to guard it by interposing his arm. He saw the danger, willed the act; but the arm was too heavy. It seemed burdened with a hundredweight of lead. It would not lift itself, and he strove to lift it with his soul. Then the gloved fist landed home. He experienced a sharp snap that was like an electric spark, and, simultaneously, the veil of blackness enveloped him.

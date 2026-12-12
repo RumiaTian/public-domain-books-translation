@@ -1,4 +1,4 @@
-## III Mirandy, Hank, and Shocky / 米兰迪、汉克和肖基
+## III Mirandy, Hank, and Shocky / 三 米兰迪、汉克和肖基
 
 ===Original===
 Mirandy had nothing but contempt for the new master until he developed the bulldog in his character. Mirandy fell in love with the bulldog. Like many other girls of her class, she was greatly enamored with the “subjection of women,” and she stood ready to fall in love with any man strong enough to be her master. Much has been said of the strong-minded woman. I offer this psychological remark as a contribution to the natural history of the weak-minded woman.
@@ -8,7 +8,7 @@ It was at the close of that very second day on which Ralph had achieved his firs
 ===Chinese===
 在新老师露出性格里那条斗牛犬之前，米兰迪对他只有轻蔑。老师一露出斗牛犬，米兰迪就爱上了这条斗牛犬。和她那一类的许多姑娘一样，她一心迷恋「女人的臣服」，随便哪个男人只要强悍得能做她的主，她随时准备爱上他。关于心智强悍的女人，人们已经谈得够多。我谨献上这条心理学的观察，算是对心智柔弱的女人之自然史的一点小小贡献。
 
-正是拉尔夫初胜全校的那第二天傍晚——米兰迪那场不要命的热恋也正是这天发作的——她把这事告诉了他。不是用话说的。在最文明的国家里我们也不兴*那个*，在胡普尔县（Hoopole County）就更不能容许了。可米兰迪确实让老师知道了她爱他，虽然嘴唇上没吐一个字。放学她挨着他走。朝他抛那种俗话叫「媚眼」的眼风。拉尔夫觉得那更像牛犊的眼。她把整个嗓音的调门都换了。平常她是嗲声嗲气，如今是呜咽缠绵。就这样，又是媚眼，又是红脸，又是吃吃笑，又是咯咯笑，又是嘿然窃笑，又是傻笑不迭，把自己弄得比天生造就的还蠢上十倍，总算把这吓人的消息传进了年轻教师惊惶的灵魂：爱上他的，是弗拉特溪学区最有钱、最丑、最蠢、最粗、也最叫人瞧不上眼的姑娘。
+正是拉尔夫初胜全校的那第二天傍晚——米兰迪那场不要命的热恋也正是这天发作的——她把这事告诉了他。不是用话说的。在最文明的国家里我们也不兴*那个*，在胡波尔县（Hoopole County）就更不能容许了。可米兰迪确实让老师知道了她爱他，虽然嘴唇上没吐一个字。放学她挨着他走。朝他抛那种俗话叫「媚眼」的眼风。拉尔夫觉得那更像牛犊的眼。她把整个嗓音的调门都换了。平常她是嗲声嗲气，如今是呜咽缠绵。就这样，又是媚眼，又是红脸，又是吃吃笑，又是咯咯笑，又是嘿然窃笑，又是傻笑不迭，把自己弄得比天生造就的还蠢上十倍，总算把这吓人的消息传进了年轻教师惊惶的灵魂：爱上他的，是弗拉特溪学区最有钱、最丑、最蠢、最粗、也最叫人瞧不上眼的姑娘。
 
 ===Original===
 Ralph sat by the fire the next morning trying to read a few minutes before school-time, while the boys were doing the chores and the bound girl was milking the cows, with no one in the room but the old woman. She was generally as silent as Bud, but now she seemed for some unaccountable reason disposed to talk. She had sat down on the broad hearth to have her usual morning smoke; the poplar table, adorned by no cloth, stood in the middle of the floor; the unwashed blue teacups sat in the unwashed blue saucers; the unwashed blue plates kept company with the begrimed blue pitcher. The dirty skillets by the fire were kept in countenance by the dirtier pots, and the ashes were drifted and strewn over the hearthstones in a most picturesque way.
@@ -16,9 +16,9 @@ Ralph sat by the fire the next morning trying to read a few minutes before schoo
 “You see,” said the old woman, knocking the residuum from her cob pipe, and chafing some dry leaf between her withered hands preparatory to filling it again, “you see, Mr. Hartsook, my ole man’s purty well along in the world. He’s got a right smart lot of this world’s plunder,10 one way and another.” And while she stuffed the tobacco into her pipe Ralph wondered why she should mention it to him. “You see, we moved in here nigh upon twenty-five years ago. ’Twas when my Jack, him as died afore Bud was born, was a baby. Bud’ll be twenty-one the fif’ of next June.”
 
 ===Chinese===
-第二天早晨，拉尔夫坐在炉边，想在上课前读几分钟书。男孩子们在外面做杂活，帮工姑娘在挤牛奶，屋里只有那老太太一个人。她平日和巴德一样闷声不响，此刻却不知为什么来了谈话的兴致。她已在宽宽的炉台上坐定，抽她每天早晨的那一袋烟；白木桌子上不铺桌布，立在屋子正中；没洗的蓝茶杯坐在没洗的蓝茶碟里；没洗的蓝盘子陪着油腻发黑的蓝水壶。炉边脏兮兮的平底锅，靠更脏的汤锅撑着场面；炉灰在炉板上堆积飘洒，别有一种生动的景致。
+第二天早晨，拉尔夫坐在炉边，想在上课前读几分钟书。男孩子们在外面做杂活，抵债姑娘在挤牛奶，屋里只有那老太太一个人。她平日和巴德一样闷声不响，此刻却不知为什么来了谈话的兴致。她已在宽宽的炉台上坐定，抽她每天早晨的那一袋烟；白木桌子上不铺桌布，立在屋子正中；没洗的蓝茶杯坐在没洗的蓝茶碟里；没洗的蓝盘子陪着油腻发黑的蓝水壶。炉边脏兮兮的平底锅，靠更脏的汤锅撑着场面；炉灰在炉板上堆积飘洒，别有一种生动的景致。
 
-「你瞧，」老太太说着，把玉米芯烟斗里的残灰磕出来，又用两只干瘪的手搓碎几片干烟叶，预备再装一斗，「你瞧，哈茨克先生，俺们老头子在世上混得挺不赖。七凑八凑，他攒下好一大票世上的浮财。10」她往斗里塞烟叶的工夫，拉尔夫纳闷她为什么要对自己说这个。「你瞧，俺们搬进这儿来，都快二十五年了。那时俺的杰克——就是巴德出生前死去的那个——还是个吃奶的娃娃。到下个月六月十五，巴德就满二十一了。」
+「你瞧，」老太太说着，把玉米芯烟斗里的残灰磕出来，又用两只干瘪的手搓碎几片干烟叶，预备再装一斗，「你瞧，哈茨克先生，俺们老头子在世上混得挺不赖。七凑八凑，他攒下好一大票世上的浮财。10」她往斗里塞烟叶的工夫，拉尔夫纳闷她为什么要对自己说这个。「你瞧，俺们搬进这儿来，都快二十五年了。那时俺的杰克——就是巴德出生前死去的那个——还是个吃奶的娃娃。到来年六月五号，巴德就满二十一了。」
 
 ===Original===
 Here Mrs. Means stopped to rake a live coal out of the fire with her skinny finger, and then to carry it in her skinny palm to the bowl﻿—or to the *hole*﻿—of her cob pipe. When she got the smoke a-going, she proceeded:
@@ -48,7 +48,7 @@ If Ralph felt it a misfortune to be loved by Mirandy Means, he found himself alm
 ===Chinese===
 可巴德呢？万一他也掺和进这门亲事，要把他拴给这个眼皮子软、脑瓜子也软的林中仙子——或者说荒林仙子——呢？
 
-如果说被米兰迪·米恩斯爱上是一场不幸，那么惹上全校最卑劣的男孩的仇恨，也几乎是同样地不幸。「汉克」·班塔（“Hank” Banta），低额头，一脸假笑，一肚子奸猾，是拉尔夫决意动用体罚后的第一个受害者。于是这位由狡诈和怨恨合成的亨利·班塔，从不放过任何一个作弄年轻教师的机会，害得教师不得不时时刻刻提防着他的诡计。
+如果说被米兰迪·米恩斯爱上是一场不幸，那么惹上全校最卑劣的男孩的仇恨，也几乎是同样地不幸。「汉克」·班塔（Hank Banta），低额头，一脸假笑，一肚子奸猾，是拉尔夫决意动用体罚后的第一个受害者。于是这位由狡诈和怨恨合成的亨利·班塔，从不放过任何一个作弄年轻教师的机会，害得教师不得不时时刻刻提防着他的诡计。
 
 ===Original===
 One morning, as Ralph walked toward the schoolhouse, he met little Shocky. What the boy’s first name or last name was the teacher did not know. He had given his name as Shocky, and all the teacher knew was that he was commonly called Shocky, that he was an orphan, that he lived with a family named Pearson over in Rocky Hollow, and that he was the most faithful and affectionate child in the school. On this morning that I speak of, Ralph had walked toward the school early to avoid the company of Mirandy. But not caring to sustain his dignity longer than was necessary, he loitered along the road, admiring the trunks of the maples, and picking up a beechnut now and then. Just as he was about to go on toward the school, he caught sight of little Shocky running swiftly toward him, but looking from side to side, as if afraid of being seen.
@@ -180,4 +180,4 @@ But Ralph had no time for exultation; for just here came the spelling-school.
 
 可是当天晚上，巴德狡黠地说：「我的雷公电母！你可真是个*当家的*，哈茨克先生！」拉尔夫只回了他一个友善的笑，别的什么也没说。那一回，是力气向脑子纳了贡。
 
-可拉尔夫顾不上得意；因为恰恰在这当口，拼字赛来了。
+可拉尔夫顾不上得意；因为恰恰在这当口，拼字学校来了。

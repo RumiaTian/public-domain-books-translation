@@ -5,8 +5,6 @@
 
 ===Chinese===
 
-第二卷
-
 ### I / 一
 ===Original===
 

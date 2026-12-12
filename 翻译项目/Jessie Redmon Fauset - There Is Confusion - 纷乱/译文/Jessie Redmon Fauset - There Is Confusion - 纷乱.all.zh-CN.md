@@ -44,11 +44,11 @@ He stared at her amazed and adoring. She was like a little, living echo out of h
 ===Chinese===
 乔安娜（Joanna）第一次意识到她和父亲之间那份深切的默契，是在她还很小的时候。那天，母亲、哥哥们和姐姐都上教堂去了，乔安娜因为一点小孩子的小病小痛，被留在了家里。她爬上父亲的膝头，吵着要听故事。
 
-“讲个什么样的故事呢？”乔尔·马歇尔（Joel Marshall）问道，一心想哄她高兴，因为她是他最疼爱的孩子。
+「讲个什么样的故事呢？」乔尔·马歇尔（Joel Marshall）问道，一心想哄她高兴，因为她是他最疼爱的孩子。
 
-“讲个大人物的故事，爸爸。大得就像我长大以后要做的那种大人物。”
+「讲个大人物的故事，爸爸。大得就像我长大以后要做的那种大人物。」
 
-他望着她，又是惊叹，又是怜爱。她就像从他自己的已然淡忘的往昔里传出的一缕小小的、活生生的回声。乔尔·马歇尔生为奴隶、又是奴隶之子，出生在弗吉尼亚州的里士满（Richmond, Virginia）；可他自己还是个小男孩的时候，也曾怀着同样一股要成为大人物的冲动。
+他望着她，又是惊叹，又是怜爱。她就像从他自己已然淡忘的往昔里传出的一缕小小的、活生生的回声。乔尔·马歇尔生为奴隶、又是奴隶之子，出生在弗吉尼亚州的里士满（Richmond, Virginia）；可他自己还是个小男孩的时候，也曾怀着同样一股要成为大人物的冲动。
 
 ===Original===
 “As a little tyke,” his mother used to tell her friends, “he was always pesterin’ me: ‘Mammy, I’ll be a great man some day, won’t I? Mammy, you’re gonna help me to be great?’
@@ -58,11 +58,11 @@ He stared at her amazed and adoring. She was like a little, living echo out of h
 But alas for poor Joel! His idea of greatness and his Mammy’s were totally at variance. The kind of greatness he had envisaged had been that which gets one before the public eye, which makes one a leader of causes, a “man among men.” He loved such phrases! At night the little boy in the tiny half-story room in that tiny house in Virginia picked out the stories of Napoleon, Lincoln and Garrison, all white men, it is true; but Lincoln had been poor and Napoleon unknown and yet they had risen to the highest possible state. At least he could rise to comparative fame. And when he was older and came to know of Frederick Douglass and Toussaint L’Ouverture, he knew if he could but burst his bonds he, too, could write his name in glory.
 
 ===Chinese===
-“他还是个小不点儿的时候，”他母亲总爱这样告诉朋友们，“成天价缠着我问：‘妈咪，我总有一天会成了大人物，是不是？妈咪，你会帮着我成大器的，对吧？’
+「他还是个小不点儿的时候，」他母亲总爱这样告诉朋友们，「成天价缠着我问：『妈咪，我总有一天会成了大人物，是不是？妈咪，你会帮着我成大器的，对吧？』
 
-“可那都是老早的事喽，打完仗才一年上下，”妈妈说着，心满意足地坐在她那把舒坦的摇椅里摇着，“我哪能想到他真会成了个大宴席承办商，连银行行长们都成了他款待的主顾！你可知道，有一回他们请他去给格兰特总统置办酒席，还专程大老远赶到里士满去接他呢。他就是打那以后才在咱们纽约落的脚；可不是嘛，我儿子实实在在是个大人物。”
+「可那都是老早的事喽，打完仗才一年上下，」妈妈说着，心满意足地坐在她那把舒坦的摇椅里摇着，「我哪能想到他真会成了个大宴席承办商，连银行行长们都成了他款待的主顾！你可知道，有一回他们请他去给格兰特总统置办酒席，还专程大老远赶到里士满去接他呢。他就是打那以后才在咱们纽约落的脚；可不是嘛，我儿子实实在在是个大人物。」
 
-可是可怜的乔尔啊！他心中的伟大，和他妈妈眼中的伟大，完全是两码事。他所憧憬的那种伟大，是能把人推到万众眼前、能让人成为一番事业的首领、成为“男人中的男人”的伟大。他顶喜欢这样的字眼！夜里，弗吉尼亚那座小屋里的小小阁楼间中，这个小男孩挑出拿破仑、林肯和加里森（Garrison）的故事来读——不错，全是白人；可是林肯曾经穷苦，拿破仑曾经无名，他们不都照样登上了人所可及的至高之境。那么，他至少也能挣得一份相当的名望。等他年岁渐长，知道了弗雷德里克·道格拉斯（Frederick Douglass）和杜桑·卢维杜尔（Toussaint L’Ouverture），他便懂得：只要能挣断身上的枷锁，他同样能把名字写进荣耀里。
+可是可怜的乔尔啊！他心中的伟大，和他妈妈眼中的伟大，完全是两码事。他所憧憬的那种伟大，是能把人推到万众眼前、能让人成为一番事业的首领、成为「男人中的男人」的伟大。他顶喜欢这样的字眼！夜里，弗吉尼亚那座小屋里的小小阁楼间中，这个小男孩挑出拿破仑、林肯和加里森（Garrison）的故事来读——不错，全是白人；可是林肯曾经穷苦，拿破仑曾经无名，他们不都照样登上了人所可及的至高之境。那么，他至少也能挣得一份相当的名望。等他年岁渐长，知道了弗雷德里克·道格拉斯（Frederick Douglass）和杜桑·卢维杜尔（Toussaint L』Ouverture），他便懂得：只要能挣断身上的枷锁，他同样能把名字写进荣耀里。
 
 ===Original===
 This was no selfish wish. If he wanted to be great he also wanted to do honestly and faithfully the things that bring greatness. He was to that end dependable and thorough in all that he did, but even as a boy he used to feel a sick despair﻿—he had so much against him. His color, his poverty, meant nothing to his ardent heart; those were nature’s limitations, placed deliberately about one, he could see dimly, to try one’s strength on. But that he should have a father broken and sickened by slavery who lingered on and on! That after that father’s death the little house should burn down!
@@ -88,7 +88,7 @@ It was after he moved to New York and after the death of his mother that Joel ma
 ===Chinese===
 他从银行里取出那点微薄的积蓄，租下一座两个半房间的小破屋，在前屋开起了餐馆——其实就是个小食摊。起先光顾的只有自己的同胞，而且还寥寥无几。可是渐渐地，他那些美妙的三明治、独一无二的糕点和薄煎饼的名声传了出去，先招来更多黑人顾客，接着是白人，再后来连外面的订单也来了。不出五年，乔尔承办酒席的名声便传遍全州。他战胜了贫穷，也懂得了安逸的滋味。格兰特那件事又在纽约替他挣下了名声，他精明得很，趁着这股势头搬了过去。
 
-迟了整整十年，医生才宣布老马歇尔太太痊愈。她始终不明白，自己这一病误了儿子多少前程。他物质上的成就，他在教会里、在整个社会上、在有色人种工商界里的地位——这一切在她听来都意味着“权势”。在她眼里，儿子早已是个大人物。乔尔也不打算向她解释：没有受过教育，将永远是一道横在他与他心底渴慕的那种伟大之间的栅栏。
+迟了整整十年，医生才宣布老马歇尔太太痊愈。她始终不明白，自己这一病误了儿子多少前程。他物质上的成就，他在教会里、在整个社会上、在有色人种工商界里的地位——这一切在她听来都意味着「权势」。在她眼里，儿子早已是个大人物。乔尔也不打算向她解释：没有受过教育，将永远是一道横在他与他心底渴慕的那种伟大之间的栅栏。
 
 乔尔是在迁居纽约、母亲去世之后才成的家。妻子从前做过小学教师，她说话的精确、对小节的一板一眼，都让乔尔重新想起那本该属于他的教育和随之而来的伟大。妻子和蔼可亲，骨子里却没什么抱负。有一阵子，有个家的快活，加上把眼前的安逸同少年时代的艰辛两两对照，倒也叫乔尔对自己的命运认了几分命。
 
@@ -100,11 +100,11 @@ His first child brought back the old keen longing. It was a boy and Joel, bendin
 “It’s hard enough for him to be colored,” she said jealously guarding her young, “and to call him a stiff old-fashioned name like that would finish his bad luck. I am going to name him Alexander.”
 
 ===Chinese===
-“再说，如今也太晚了，”他总这样对自己说，“我还能成个什么呢？”于是他安于攒钱、上教堂。在教堂里他是个执事，其实是位无人明言的主事者。
+「再说，如今也太晚了，」他总这样对自己说，「我还能成个什么呢？」于是他安于攒钱、上教堂。在教堂里他是个执事，其实是位无人明言的主事者。
 
-头一个孩子出世，又勾起了他旧日那股热切的渴望。是个男孩。乔尔俯身望着那小小的、暖乎乎的褐色襁褓，心头闪过一线希望。他要给他取名乔尔，要把志气灌输——多半只需唤醒——到他断定必定已藏在那颗小脑袋里的雄心。可是妻子连“乔尔”这个名字听都不要听。
+头一个孩子出世，又勾起了他旧日那股热切的渴望。是个男孩。乔尔俯身望着那小小的、暖乎乎的褐色襁褓，心头闪过一线希望。他要给他取名乔尔，要把志气灌输——多半只需唤醒——到他断定必定已藏在那颗小脑袋里的雄心。可是妻子连「乔尔」这个名字听都不要听。
 
-“他生为有色人种，已经够难的了，”她说着，护崽似的警觉着，“再给他安上那么一个又生硬又老派的名字，就把他的坏运气给钉死了。我要给他取名亚历山大（Alexander）。”
+「他生为有色人种，已经够难的了，」她说着，护崽似的警觉着，「再给他安上那么一个又生硬又老派的名字，就把他的坏运气给钉死了。我要给他取名亚历山大（Alexander）。」
 
 ===Original===
 Alec, as he was usually called, did not resemble his father in the least. He was the average baby and the average boy, interested in marbles, in playing hookey, in parachutes, but with no determination to be a dark Napoleon or a Frederick Douglass. Two other children, Philip and Sylvia, resembled him, and Joel Marshall, now a man of forty, gave up his old ideas completely and decided to be a good businessman, husband and father; not a bad decision if he had but known it.
@@ -116,7 +116,7 @@ And indeed from the very beginning Joanna showed her preference for her father. 
 ===Chinese===
 亚历克（Alec）——平时大家都这么叫他——一点也不像他父亲。他是个平平常常的婴孩、平平常常的男孩，一心迷着打弹子、逃学、玩小降落伞，可从没有打定主意要当一个黑皮肤的拿破仑或弗雷德里克·道格拉斯。后来的两个孩子，菲利普（Philip）和西尔维娅（Sylvia），都像他。于是乔尔·马歇尔——如今已是四十岁的人了——彻底丢开了旧日的想法，决意做个好商人、好丈夫、好父亲；倘若他当时能明白，这本是个不坏的决定。
 
-后来乔安娜来了；乔安娜顶着一头浓密乌黑的绒毛般的头发，一双严肃而认真的眼睛，还有一副能对着心事呆想上老半天的能耐。“这孩子像你，乔尔。”马歇尔太太说。因为给婴儿起名字的新鲜劲儿多少淡了，乔尔迟疑着提出“乔安娜”这个名字时，她也没有异议。“她实在就该照着你的名字起，”一个月后母亲对他说，“瞧她拿眼睛追着你转的样子。她宁可看你，也不肯好好吃饭。”
+后来乔安娜来了；乔安娜顶着一头浓密乌黑的绒毛般的头发，一双严肃而认真的眼睛，还有一副能对着心事呆想上老半天的能耐。「这孩子像你，乔尔。」马歇尔太太说。因为给婴儿起名字的新鲜劲儿多少淡了，乔尔迟疑着提出「乔安娜」这个名字时，她也没有异议。「她实在就该照着你的名字起，」一个月后母亲对他说，「瞧她拿眼睛追着你转的样子。她宁可看你，也不肯好好吃饭。」
 
 而且确实，打从一开始，乔安娜就显出了偏向父亲。父女俩仿佛有一份心照不宣的默契。自打第一个孩子生下，马歇尔太太为照料其余的小马歇尔们所费的光阴和气力，不免叫她烦恼；可对乔安娜，她却从没有操过一回心。乔尔的办事处就设在家里；乔安娜一穿好衣裳、吃饱肚子，就只愿躺在她的婴儿车里，再大一点，就骑着那个年月的儿童脚踏车在父亲办事处里转来转去，用她那双严肃的眼睛瞅着他。
 
@@ -128,11 +128,11 @@ But on that certain Sunday before Joanna was five years old she perched herself 
 “Tell me a story, Daddy, ’bout somebody great.”
 
 ===Chinese===
-她头一回向他讨故事的情形，乔尔一辈子也忘不了。他惯常拿早年生活的故事给孩子们解闷——讲他自己，讲同他一起长大的男孩们，讲打球和男孩子们的淘气把戏。三个大的孩子口味极宽，什么都爱听。“给我们讲个故事吧”——他们要的只有这一句，故事讲什么，他们全不在乎。
+她头一回向他讨故事的情形，乔尔一辈子也忘不了。他惯常拿早年生活的故事给孩子们解闷——讲他自己，讲同他一起长大的男孩们，讲打球和男孩子们的淘气把戏。三个大的孩子口味极宽，什么都爱听。「给我们讲个故事吧」——他们要的只有这一句，故事讲什么，他们全不在乎。
 
 可就在乔安娜满五岁之前的某个礼拜天，她爬上父亲的膝头，惊人地命令道：
 
-“给我讲个故事，爸爸，讲个大人物的。”
+「给我讲个故事，爸爸，讲个大人物的。」
 
 ===Original===
 Joel didn’t know what she meant at first, so far removed was he from the thought of his old dream. And yet the question did seem something like an echo, faint but recognizable of a longing that had once loomed large in his life.
@@ -146,9 +146,9 @@ Joel had her taught to read after that. She was a little frail for school, and d
 ===Chinese===
 乔尔起先没明白她的意思——他离那旧日的梦，早已隔着千山万水了。然而这一问又实在像一声回音，微弱，却认得出来，出自那曾经在他生命里赫然耸立的渴望。
 
-“大人物，”他重复道，“你说的大是什么意思，宝贝？是个子高高的、块头大大的男人，像爸爸这样的，嗯？”他身高六英尺，肩宽体壮。
+「大人物，」他重复道，「你说的大是什么意思，宝贝？是个子高高的、块头大大的男人，像爸爸这样的，嗯？」他身高六英尺，肩宽体壮。
 
-乔安娜摇头表示不对。“不，不是那样的大。我想听的是一个做成过别人做不成的事的人——兴许他还扑灭过一场大火，”她拿不准地补了一句，“可我的意思是，比那还要大的。”
+乔安娜摇头表示不对。「不，不是那样的大。我想听的是一个做成过别人做不成的事的人——兴许他还扑灭过一场大火，」她拿不准地补了一句，「可我的意思是，比那还要大的。」
 
 打那以后，乔尔便请人教她认字读书。她身子单薄，上学比别的孩子晚，却远远比他们用功。于是她扎扎实实读了三四年书，而她挑的题目，从来都是那些闯过了重重阻碍、从而在同伴中出挑的人物。
 
@@ -162,9 +162,9 @@ Joanna had a fine sense of relativity. Young as she was, she could understand th
 ===Chinese===
 起先她全不把肤色放在心上，直到上了学，多少尝到了些歧视的滋味，她才开始细细思量。
 
-“爸爸，有色人种难道就没做成过什么事吗？”这一问乔尔早有准备。他亲口给她讲道格拉斯，讲维西（Vesey），讲特纳（Turner）。还有了不起的女人呢，他也讲给她听：哈丽特·塔布曼（Harriet Tubman）、菲莉斯·惠特利（Phillis Wheatley）、索杰纳·特鲁斯（Sojourner Truth）——他给她解释说，这些女人都当过奴隶，却凭着自己的努力赢得了名声和自由。
+「爸爸，有色人种难道就没做成过什么事吗？」这一问乔尔早有准备。他亲口给她讲道格拉斯，讲维西（Vesey），讲特纳（Turner）。还有了不起的女人呢，他也讲给她听：哈丽特·塔布曼（Harriet Tubman）、菲莉斯·惠特利（Phillis Wheatley）、索杰纳·特鲁斯（Sojourner Truth）——他给她解释说，这些女人都当过奴隶，却凭着自己的努力赢得了名声和自由。
 
-乔安娜有一种很好的衡量轻重的分寸感。她年纪虽小，却能懂得：这些女奴所使出的勇毅，同譬如弗洛伦斯·南丁格尔（Florence Nightingale）所表现的那种勇敢相比，是另一种远为高洁的东西。“她们像圣女贞德（Joan of Arc），”她心里想，“贞德，奇妙的贞德（Joan），名字几乎跟我的名字一样。”若不是她天生一种近乎过分认真的诚实，她早把自己的名字改成那个短一点的了。
+乔安娜有一种很好的衡量轻重的分寸感。她年纪虽小，却能懂得：这些女奴所使出的勇毅，同譬如弗洛伦斯·南丁格尔（Florence Nightingale）所表现的那种勇敢相比，是另一种远为高洁的东西。「她们像圣女贞德（Joan of Arc），」她心里想，「贞德，奇妙的贞德（Joan），名字几乎跟我的名字一样。」若不是她天生一种近乎过分认真的诚实，她早把自己的名字改成那个短一点的了。
 
 ===Original===
 She used to lie in her bed at night, straight and still with her eyes fixed on the stretch of sky visible even from a house in Fifty-ninth Street and dream dreams. “I’ll be great, too,” she told herself. “I’m not sure how. I can’t be like those wonderful women, Harriet and Sojourner, but at least I won’t be ordinary.”
@@ -174,11 +174,11 @@ She spoke to her father like a little piping echo from the past, “Daddy, you�
 Her words made him so happy; they renewed his life. She was so completely like himself, and he could help her. “Thank God,” he used to murmur over his books that daily showed an increase in his earnings.
 
 ===Chinese===
-夜里，她常常直挺挺、静悄悄地躺在床上，眼睛望着天空的一角——哪怕从五十九街的一所屋子里也望得见的一角——做她的梦。“我也要成为了不起的人，”她对自己说，“怎么成为，我说不准。我成不了哈丽特、索杰纳那样奇妙的女人，可我至少不要做个平平常常的人。”
+夜里，她常常直挺挺、静悄悄地躺在床上，眼睛望着天空的一角——哪怕从五十九街的一所屋子里也望得见的一角——做她的梦。「我也要成为了不起的人，」她对自己说，「怎么成为，我说不准。我成不了哈丽特、索杰纳那样奇妙的女人，可我至少不要做个平平常常的人。」
 
-她对父亲说话，像一声从往昔传来的尖细的童音回响：“爸爸，你会帮我成为了不起的女人吧？一个叫你引以为荣的人？”
+她对父亲说话，像一声从往昔传来的尖细的童音回响：「爸爸，你会帮我成为了不起的女人吧？一个叫你引以为荣的人？」
 
-她的话叫他那样快活，简直等于把他的一生重新过了一遍。她活脱脱就是他自己，而这回他帮得上忙了。“感谢上帝，”他常对着账本喃喃低语——那上面的进项一天天见涨。
+她的话叫他那样快活，简直等于把他的一生重新过了一遍。她活脱脱就是他自己，而这回他帮得上忙了。「感谢上帝，」他常对着账本喃喃低语——那上面的进项一天天见涨。
 
 ===Original===
 He took Joanna everywhere with him. One Easter Sunday a great colored singer, a beautiful woman, sang an Easter anthem in his church, lifting up a golden voice among the tall white lilies. Afterwards she went home with Mr. and Mrs. Marshall and stayed to dinner. Joanna never moved her eyes from her during the ride home.
@@ -190,7 +190,7 @@ And with no further introduction she sang most of the anthem. She was only ten t
 ===Chinese===
 他走到哪儿都带着乔安娜。有一年复活节礼拜日，一位卓越的有色人种歌唱家——一位美丽的妇人——在他的教堂里唱了一首复活节颂歌，金子般的嗓音在高高的白百合花间升起来。唱罢，她随马歇尔先生和马歇尔太太一同回家用饭。乘车回去的路上，乔安娜的眼睛一直没有离开过她。
 
-饭后，她在那间舒适的客厅里，站到歌唱家面前。“我能像您那样唱，”她郑重其事地说，“您今早唱的那首圣歌，曲调我差不多都记得。您听。”
+饭后，她在那间舒适的客厅里，站到歌唱家面前。「我能像您那样唱，」她郑重其事地说，「您今早唱的那首圣歌，曲调我差不多都记得。您听。」
 
 说罢再没有半句铺垫，她把那首颂歌唱了大半。那时她才十岁，嗓音却已经脱净了童年的尖细，开始显出那种后来令她卓然出众的水润金亮的音色。
 
@@ -210,9 +210,9 @@ But Joanna wasn’t listening, her eyes sought her father’s. Both of them knew
 
 如今，她获得广泛承认已经指日可待。全国各地，有色人种无不称颂她；在故乡她也有几分名望，黑人和白人一样都以她为荣。
 
-“可是我生的女儿，”她常愤愤地说，“不管哪一个，就算她生着一副天使般的嗓子，也绝不该去吃我吃过的这些苦。”
+「可是我生的女儿，」她常愤愤地说，「不管哪一个，就算她生着一副天使般的嗓子，也绝不该去吃我吃过的这些苦。」
 
-然而那个复活节礼拜日，一听乔安娜唱歌，她一把攥住了乔尔·马歇尔的手臂。“快给她请位老师吧，马歇尔先生。她这副嗓子是万里挑一的。可怜的孩子，往后你们可有得辛苦了！”
+然而那个复活节礼拜日，一听乔安娜唱歌，她一把攥住了乔尔·马歇尔的手臂。「快给她请位老师吧，马歇尔先生。她这副嗓子是万里挑一的。可怜的孩子，往后你们可有得辛苦了！」
 
 乔安娜却没有在听。她的眼睛在寻找父亲的眼睛。父女俩顿时都明白了：那条通往荣耀的路，正在她面前铺展开来。
 
@@ -304,7 +304,7 @@ Joanna was a memorable type in these days. A grave child, brown without that pec
 
 「凡是人，凡是国，都有起有落，乔安娜，」他会郑重地告诉她，「眼下轮到我们跌在低处，可风水轮流转，早晚会轮到我们起来——不，更该说，我们必须自己设法站起来。所以我们每个人都要为这个种族做点什么。永远别忘了，小姑娘。」
 
-那些日子里，乔安娜是个令人过目难忘的孩子。一个神情肃穆的小姑娘，一身棕色皮肤，还没有她日后将有的那种独特的光彩——那种光彩西尔维娅已然具备。她一头浓密的黑色乱发，沉甸甸的，压得后脑勺都凸了出来。这时候的乔安娜，对本国有色人种为使容貌趋近寻常模样而用的那些最初的小法门，几乎一无所知。就算知道，她多半也不会用，因为她天生有一种实诚，凡属弄虚作假之举，无论能把她的仪容改观多少，她都迟疑不肯，甚至心生厌恶。直发药剂她不碰，连卷发用的假发绺也不要。
+那些日子里，乔安娜是个令人过目难忘的孩子。一个神情肃穆的小姑娘，一身棕色皮肤，还没有她日后将有的那种独特的光彩——那种光彩西尔维娅已然具备。她一头浓密的黑色乱发，沉甸甸的，压得后脑勺都凸了出来。这时候的乔安娜，对本国有色人种为使容貌趋近寻常模样而用的那些最初的小法门，几乎一无所知。就算知道，她多半也不会用，因为她天生有一种实诚，凡属弄虚作假之举，无论能把她的仪容改观多少，她都迟疑不肯，甚至心生厌恶。直发药剂她不碰，连卷发用的羊皮发卷也不要。
 
 「乔安娜这人性子直得太厉害，简直直得都往后仰了。」西尔维娅从前常这么说，倒也说得贴切。的确，乔安娜巴不得人家看到的就是她最不济的样子。她不喜欢让人猝不及防。不过她那「最不济」里，也有一双很好看的棕色眼睛，睫毛虽略短，却浓密卷曲，鼻子生得不抢眼，小手方正，双足精巧，实在并不难看。她对美丽的人、美丽的事物，向来最易动心。而最吸引她的，正是蕴藏在乔尔的理想之中、蕴藏在一切真正托举着成功的理想之中的那种美。这份对美的热望，在滋养乃至塑造她品格的同时，却因一种奇特的扭曲，反而妨害了她的同情之心，使它变了形。
 
@@ -726,7 +726,7 @@ She knew he would fail if he didn’t know it her way, but she let him begin.
 
 彼得举起了手。「他看着还算聪明。」她想。「好吧，拜，你来试试。」
 
-「我想，我没法照别的同学那个说法讲给你听」——孩子们一直是在死背的——「可我知道吃下去的东西是怎回事。」
+「我想，我没法照别的同学那个说法讲给你听」——孩子们一直是在死背的——「可我知道吃下去的东西是怎么回事。」
 
 她明白，若不照她那一套来讲，他准得砸锅，可她还是让他开了头。
 
@@ -814,7 +814,7 @@ Peter looked at her wistfully. His practical experience and the memory of his fa
 
 「像我这号普普通通的人，你大概永远不会放在心上吧？」
 
-「可你也会成名的呀——你会是个了不起的医生。一定要成为啊。又蠢又俗的人我可爱不了。」
+「可你也会成名的呀——你会是个了不起的医生。一定要成为啊。又蠢又俗的人我可受不了。」
 
 「那你永远都受得了我。」彼得说，那股热切劲儿，让这句话成了一句誓言。
 
@@ -1288,7 +1288,7 @@ Maggie stared at him, her gray eyes going black in the yellow oval of her face.
 
 「可是我的天，玛吉，租那样一幢房子可要一大笔钱呢。」
 
-「我知道，唉，我知道。可只要能起个头。母亲能把屋子都住满房客。您瞧，打您病倒起，单这间屋就住过十二个男人了。其余几间屋子不怎么样，可母亲一向把这间收拾得利利索索，我们又诚实，他们谁都知道。谁在这儿也没短过一枚铜子儿。他们还把我们的名声讲给朋友听。多少回他们对妈说，只要屋子再多几间，她要多少房客有多少房客。」
+「我知道，唉，我知道。可只要能起个头。母亲能把屋子都住满房客。您瞧，打您病倒起，单上门来找这间屋的男人就有十二个了。其余几间屋子不怎么样，可母亲一向把这间收拾得利利索索，我们又诚实，他们谁都知道。谁在这儿也没短过一枚铜子儿。他们还把我们的名声讲给朋友听。多少回他们对妈说，只要屋子再多几间，她要多少房客有多少房客。」
 
 「可你们没有家具。」
 
@@ -1958,7 +1958,7 @@ She answered out loud, “That’s all right, Peter. Go home and rest. I’m goi
 
 她出声答道：「不打紧，彼得。回家歇着去吧。反正我进屋待不了一会儿。」她意味深长地看了他一眼。「我想，咱们俩都有一肚子事要想。再见。」她一闪身奔下台阶，又回过头来；一秒钟后，一只纤细的金色小手从地铁站的幽暗里朝他挥了挥。
 
-「她这话到底什么意思，我倒不明白。」彼得想着，把帽子从滚烫的额头上往后一推，随即又转上另一个念头。「我真想照那张轻狂的布莱恩的脑袋揍上一拳。哦，乔娜，你怎么能跟他走呢？」
+「她这话到底什么意思，我倒不明白。」彼得想着，把帽子从滚烫的额头上往后一推，随即又转上另一个念头。「我真想照那张轻狂的布莱恩的脑袋揍上一拳。哦，小乔，你怎么能跟他走呢？」
 
 ===Original===
 Down in the subway train Maggie sat smiling a little inanely. Of late, her feeling for Philip had taken a definite form; she wanted, as always, desperately to marry, and to marry well in order to secure for herself the decent respectability for which those first arid fourteen years of her life had created an almost morbid obsession. But she knew now that the one man through whom she wanted to secure that respectability was Philip Marshall. She loved him.
@@ -2264,7 +2264,7 @@ A powerful but kind hand strove to lift it for her. She looked up then, a blinki
 “But Miss Maggie, t’aint ever you. Was you asleep or—was you crying?” Henderson Neal had come in, and spying the light in the dining room had come to investigate.
 
 ===Chinese===
-羞耻与绝望沉沉压在身上，她把脸更深地理进臂弯。恍惚间，有人唤道：「玛吉小姐！」
+羞耻与绝望沉沉压在身上，她把脸更深地埋进臂弯。恍惚间，有人唤道：「玛吉小姐！」
 
 她知道是自己听岔了，可就算是真的，她也不想抬起那颗沉甸甸、沉甸甸的头。
 
@@ -2540,9 +2540,9 @@ But Joanna didn’t believe that. “Love is a wonderful, rare thing, very beaut
 ===Chinese===
 「噢，我当然不会。」他答道，心想她若是肯从那高不可攀的宝座上低头看一看，弄明白生活究竟是什么样子，不知该多么惊讶。他倒真愿意让她看看那家卡巴莱：拥挤推搡的人群，炫目刺耳的灯光，还有一大群吵吵嚷嚷、心肠热乎的舞女。他试着向她描绘一番。可乔安娜把脸转开了。
 
-「男男女女就是那样过日子的，没什么两样。」他分辩道。「并不是人人都像你一样住在山顶上，乔娜（Janna）。我自己也待不住那儿。我之所以这样缠着你，就因为你确实把我留在了高处，亲爱的。」她喜欢听这话。
+「男男女女就是那样过日子的，没什么两样。」他分辩道。「并不是人人都像你一样住在山顶上，小乔。我自己也待不住那儿。我之所以这样缠着你，就因为你确实把我留在了高处，亲爱的。」她喜欢听这话。
 
-「不过说到底，」他接着说，像一头柔韧漂亮的动物，在矮草地上翻了个身，「人生的一切大事都带着泥土气。你的诗人也得吃饭，不然就写不出诗来。最普通的苦力也一样。王后生孩子也要受分娩之苦，乔娜，跟最穷的打杂女工没有两样。而爱情——正是他们两个人共同的驱动力。」他沉吟片刻。「爱情是世上最自然、最平常不过的事。」
+「不过说到底，」他接着说，像一头柔韧漂亮的动物，在矮草地上翻了个身，「人生的一切大事都带着泥土气。你的诗人也得吃饭，不然就写不出诗来。最普通的苦力也一样。王后生孩子也要受分娩之苦，小乔，跟最穷的打杂女工没有两样。而爱情——正是他们两个人共同的驱动力。」他沉吟片刻。「爱情是世上最自然、最平常不过的事。」
 
 可乔安娜不信这个。「爱情是奇妙而稀罕的东西，很美，很甜，但没有它你也照样过活。」
 
@@ -2560,7 +2560,7 @@ But Joanna didn’t believe that. “Love is a wonderful, rare thing, very beaut
 
 「别傻里傻气的，彼得。你完全清楚，对女人来说，爱情通常意味着一屋子孩子，一千顿饭要做，要收洗晾晒衣物，没有属于自己的时间静思、读书，或者——」
 
-「还有跳舞！那是安排不当的缘故。嫁一个懂你的男人，乔娜，他会保证你有时间做任何想做的事。这样的男人在哪里？请看！」他戏剧性地捶了捶自己的胸膛。
+「还有跳舞！那是安排不当的缘故。嫁一个懂你的男人，小乔，他会保证你有时间做任何想做的事。这样的男人在哪里？请看！」他戏剧性地捶了捶自己的胸膛。
 
 「彼得·拜！瞧你说的！」
 
@@ -3130,7 +3130,7 @@ Joanna evaded him after that. Christmas was Tuesday, but as he had saved his cut
 
 「那就跟我订婚吧，最亲爱的乔安娜。哎呀天哪，我们到了？」
 
-那以后乔安娜总躲着他。圣诞节那天是星期二，不过他把缺的课都折算到星期六去补，总算得以提前在星期五晚上动身。圣诞节清晨，天亮前他截住了她。两人约好去一座大圣公会教堂参加早堂礼拜，乔安娜新近受聘在那里担任独唱。他正在昏暗的门厅里等她。
+那以后乔安娜总躲着他。圣诞节那天是星期二，不过他一直攒着允许缺课的额度留给星期六的课，这才得以提前在星期五晚上动身。圣诞节清晨，天亮前他截住了她。两人约好去一座大圣公会教堂参加早堂礼拜，乔安娜新近受聘在那里担任独唱。他正在昏暗的门厅里等她。
 
 ===Original===
 “Good! There you are, Peter. We must fly.”
@@ -3186,7 +3186,7 @@ Between them, they wiped away the traces of the smudge and of her tears. Then th
 
 她闻言顿时歇斯底里地哭起来。「我怎么也没想到，自己脸上带着一块灰印订了婚。」
 
-「我知道你没想道。这块灰嘛，我尽量不计较。」他跪下去，吻了吻她的双手。「亲爱的乔安娜，我会永远爱你。」
+「我知道你没想到。这块灰嘛，我尽量不计较。」他跪下去，吻了吻她的双手。「亲爱的乔安娜，我会永远爱你。」
 
 两人一起擦去了灰印和泪痕。随后他们摸索着出了门，穿过黑暗寂静的街道，一路唱着《普世欢腾》（Joy to the World），像一对圣诞夜的小流浪儿。
 
@@ -3202,7 +3202,7 @@ She swayed, she balanced, she stamped her foot.
 ===Chinese===
 情侣俩难得见上一面。要办的事太多，容不得他们相聚。彼得倒抽得出时间，可乔安娜——他痛苦地意识到——似乎满脑子只有她的舞蹈。她不是在赴会，就是在梳妆，再不就是在排练。为日间托儿所办的那场义演，定在除夕举行。
 
-贝图利先生的七名学生舞着、摆着、旋着。她们纤细的、绸缎般的肢体在一连串造型与队形中闪动流转，让人想起一幅活起来的希腊浮雕饰带。最后，七个姑娘装扮成小学生的模样。乔安娜领着头，正教她们做一个游戏。彼得望着她一身红裙在台上闪过，舞蹈、腾跃、旋转。乐队奏起一支隐约耳熟的曲子。咦，那不正是乔安娜的老舞《谷仓！谷仓！》（“Barn! Barn!”）吗？
+贝图利先生的七名学生舞着、摆着、旋着。她们纤细的、绸缎般的肢体在一连串造型与队形中闪动流转，让人想起一幅活起来的希腊浮雕饰带。最后，七个姑娘装扮成小学生的模样。乔安娜领着头，正教她们做一个游戏。彼得望着她一身红裙在台上闪过，舞蹈、腾跃、旋转。乐队奏起一支隐约耳熟的曲子。咦，那不正是乔安娜的老舞《谷仓！谷仓！》（「Barn! Barn!」）吗？
 
 她摇曳，她定住身形，她跺了跺脚。
 
@@ -3334,7 +3334,7 @@ Maggie’s landlady introduced her to one girl, a Miss Talbert from Philadelphia
 
 巴尔的摩人和这些人有些相像，只是更快活些。他们也抱团，却更肯放下门槛。他们显然介于费城人和快活的华盛顿人之间——后者成群结伙地游乐，界线分明，衣着入时，气定神闲，神气十足。
 
-玛吉的房东太太给她引见了一位姑娘，是费城来的塔尔伯特小姐（Miss Talbert），有一天上游廊来打听一位从前往过的房客。她肤色深棕，算不上漂亮，衣着素净却很考究，仪态美好。她周身笼罩着一种娴雅的气息。
+玛吉的房东太太给她引见了一位姑娘，是费城来的塔尔伯特小姐（Miss Talbert），有一天上游廊来打听一位从前住过的房客。她肤色深棕，算不上漂亮，衣着素净却很考究，仪态美好。她周身笼罩着一种娴雅的气息。
 
 ===Original===
 She acknowledged the introduction pleasantly. “You’re from New York, Mrs. Neal—I wonder if you know my cousin Sylvia Marshall?”
@@ -3722,7 +3722,7 @@ Now she must think, she must think. Oh, what was she to do? Leave him, she knew 
 ===Chinese===
 「是，是，我相信。现在——现在你们能不能让我一个人待着？你也一样，安妮——求你了。」
 
-她没有像上一回那样——那是不是还不到半年以前的事？——收到乔安娜的信时，倒在地上呻啕痛哭。比起这一回，那还算小孩子家的烦恼。她那么想做个体面人，到头来却做了赌徒的妻子。天哪！多么可笑！
+她没有像上一回那样——那是不是还不到半年以前的事？——收到乔安娜的信时，躺倒下来呻吟痛哭。比起这一回，那还算小孩子家的烦恼。她那么想做个体面人，到头来却做了赌徒的妻子。天哪！多么可笑！
 
 现在她得想一想，她得想一想。唉，她该怎么办？离开他，这个她知道。可往后呢？她没有钱。她身上穿的每一件衣裳都是他给的。旧衣裳都在母亲那儿。母亲！
 
@@ -3950,7 +3950,7 @@ The five years of Sylvia’s married life had brought their changes to the Marsh
 
 西尔维娅婚后这五年，给马歇尔家带来了种种变化。马歇尔太太执意要西尔维娅和布莱恩留在家里跟他们一起住。
 
-「不然我们就太冷清了，」她抱怨道，「桑迪一去不回头，菲利普和乔安娜又一年到头‘在路上跑码头’，用他们自己的话说。」
+「不然我们就太冷清了，」她抱怨道，「桑迪一去不回头，菲利普和乔安娜又一年到头『在路上跑码头』，用他们自己的话说。」
 
 ===Original===
 Alexander and Helena Arnold, after seeing each other constantly and unresponsively for ten years, suddenly fell completely in love on that night of the Pierce Day Nursery dance. Sandy proved himself an impulsive wooer, for he won Helena’s consent and would have married her before Sylvia’s and Brian’s wedding came off.
@@ -3976,7 +3976,7 @@ He had been graduated from Harvard, with honors and with his coveted Phi Beta Ka
 
 两人在西尔维娅婚礼后的那年六月成了婚，搬进了一栋自己的房子。家里人刚习惯亚历山大的离开，菲利普又开始了他那漫长的巡回，一年里大半时间都不在家。
 
-他从哈佛毕业了，带着荣誉，也带着他梦寐以求的优等生荣誉学会的钥匙。他回了家，很快活，可在乔安娜看来——至少她是这么想的——已不像旧日那样神采焕发。接着他酝酿出了他的新计划。他提议在有有色人种中间发起一个组织，让它的触角伸遍全国。
+他从哈佛毕业了，带着荣誉，也带着他梦寐以求的优等生荣誉学会的钥匙。他回了家，很快活，可在乔安娜看来——至少她是这么想的——已不像旧日那样神采焕发。接着他酝酿出了他的新计划。他提议在有色人种中间发起一个组织，让它的触角伸遍全国。
 
 ===Original===
 “White and colored people alike may belong to it,” said Philip, his eyes kindling to his vision, “but it is to favor primarily the interests of colored people. No, I’m wrong there,” he corrected himself. “It is to favor primarily the interests of the country.”
@@ -4026,7 +4026,7 @@ She was absolutely sincere in her estimation of her art, or of any art. It was o
 ===Chinese===
 乔安娜那时已开始她的巡回音乐会，常在「路上」与菲利普相遇。有时两人被约在同一地方、同一晚上演出，互为对方的助演。
 
-「哟，这位是马歇尔先生吗？」乔安娜去车站接他时会这样拿腔拿调，举起一支想象中的长柄眼镜举到眼前。「与那位大名鼎鼎的乔安娜·马歇尔小姐、举世闻名的女中音，可有亲缘？」
+「哟，这位是马歇尔先生吗？」他去车站接乔安娜时，她总会这样拿腔拿调，举起一支想象中的长柄眼镜举到眼前。「与那位大名鼎鼎的乔安娜·马歇尔小姐、举世闻名的女中音，可有亲缘？」
 
 「从没听说过。半点也不知道她是何许人。走吧，小傻瓜。听着，乔安娜，千万要准时，别停下来梳妆。当心，我可是连一分钟也不等你的。」
 
@@ -4052,7 +4052,7 @@ They sat down on the dry, short grass. “Like that other evening in Morningside
 “Yellow nothing! That was orange﻿—deep, deep orange. Sylvia planned it out for me. Isn’t she a genius? Through me she certainly is teaching these colored people how to dress. We will not wear these conventional colors﻿—grays, taupe, beige﻿—poor boy, you don’t know what they are, do you? They’re all right for these palefaces. But colored people need color, life, vividness.”
 
 ===Chinese===
-她最喜欢去费城，那里极捧她的场。她在那里赢得过三场大胜：一次在协会会堂（Association Hall），两次在费城音乐厅（Academy of Music）。第二次从音乐厅下来时，她和彼得两人都激动不已。她把鲜花和演出礼服托朋友的汽车送回家，自己和彼得坐上一辆出租车，一路飞驰到费尔芒特公园。
+她最喜欢去费城，那里极捧她的场。她在那里赢得过三场大胜：一次在协会会堂（Association Hall），两次在音乐学会剧院（Academy of Music）。第二次从剧院下来时，她和彼得两人都激动不已。她把鲜花和演出礼服托朋友的汽车送回家，自己和彼得坐上一辆出租车，一路飞驰到费尔芒特公园。
 
 车到格林街（Green Street）入口，他们打发走了车，沿着车道散步，拾级而上，走过大厦门前，一路走到柠檬山（Lemon Hill）。那是印第安夏（Indian Summer）最后的几个夜晚，暖得几乎发热。公园的坡地空无人迹地铺展在他们面前，深深浸在丝绒般的暗影里，偶有一片金黄，在弧光灯的注视下亮得如同白昼。
 
@@ -4062,7 +4062,7 @@ They sat down on the dry, short grass. “Like that other evening in Morningside
 
 「如闻仙乐。你像个天使，小乔。不，不是天使，穿了那身黄衣裳，更像一个海妖。哪儿弄来的，亲爱的？」
 
-「什么黄衣裳！那是橙色的——深深的、深深的橙色。西尔维娅替我设计的。她是不是天才？借着我，她真正教会了这些有色人种怎么穿衣裳。我们再不要穿那些老气横秋的颜色了——灰色、灰褐色、米色——可怜的 孩子，你还不知道这些是什么颜色吧？那些颜色留给这些白面孔穿正合适。有色人种需要的是色彩、生命、鲜明。」
+「什么黄衣裳！那是橙色的——深深的、深深的橙色。西尔维娅替我设计的。她是不是天才？借着我，她真正教会了这些有色人种怎么穿衣裳。我们再不要穿那些老气横秋的颜色了——灰色、灰褐色、米色——可怜的孩子，你还不知道这些是什么颜色吧？那些颜色留给这些白面孔穿正合适。有色人种需要的是色彩、生命、鲜明。」
 
 ===Original===
 “George! I guess you’re right. How’d you come to think of it?”
@@ -4276,7 +4276,7 @@ She gave it to him. “That’s Fifteenth and Fitzwater.”
 
 她把地址告诉了他。「在十五街和菲茨沃特街口。」
 
-「好，我知道那地方。六点整见。回见，玛吉。」他摘了一下他那长着鬈发的头，一闪身从边门出去了。
+「好，我知道那地方。六点整见。回见，玛吉。」他脱帽致意，露出一头鬈发，一闪身从边门出去了。
 
 ===Original===
 He tapped at her door at six.
@@ -4530,7 +4530,7 @@ Mason took him aside then, and whispered a few words.
 “All right,” Peter told him, shaking hands. “That listens pretty. See you tomorrow, say at four. Good night folks. You coming too, Maggie?”
 
 ===Chinese===
-他在钢琴前坐下，棕色灵巧的手指在琴键上跑了一遍，开始为一支典型的切分旋律伴奏，随着节拍，那颗轮廓漂亮脑袋一顿一顿地点着。
+他在钢琴前坐下，棕色灵巧的手指在琴键上跑了一遍，开始为一支典型的切分旋律伴奏，随着节拍，那颗轮廓漂亮的脑袋一顿一顿地点着。
 
 「噢，妙极了，太妙了！」几分钟后汤姆喊道，「等我拿小提琴来。」
 
@@ -4990,7 +4990,7 @@ They finished and went to the parlor. Joanna sang one or two of her songs to his
 She had to sing in Orange that night and did not intend to return until the next morning.
 
 ===Chinese===
-「玛吉·尼尔对付她的男性朋友，自有她的一套办法。就我本人而言，我宁可让我的女朋友伺候我。」
+「玛吉·尼尔对付她的男性朋友，自有她的一套办法。就我本人而言，我更喜欢让我身边的男性朋友伺候我。」
 
 他站起身来。「哦，是了，乔安娜女王是必须有人伺候的。」
 
@@ -5020,7 +5020,7 @@ She couldn’t believe her ears. “Peter Bye, you *are* spoilt,” she flamed. 
 
 他在琴凳上拧过身子。「你明天早上从奥兰治回来，正好顺路进城。干吗你不顺道把票取了？」
 
-她简直不敢相信自己的耳朵。「彼得·拜，你真是给惯坏了，」她冒起火来。「你——哼，你简直叫人恶心。要是指望我去取票，咱们就永远别想听上《阿依达》。只要他身子好好的、事情不忙，天底下没有哪个男人，是我不肯为他取票的。」
+她简直不敢相信自己的耳朵。「彼得·拜，你真是给惯坏了，」她冒起火来。「你——哼，你简直叫人恶心。要是指望我去取票，咱们就永远别想听上《阿依达》。只要他身子好好的、事情不忙，天底下绝没有哪个男人值得我替他跑腿取票。」
 
 「结了婚的女人倒会替丈夫取。」
 
@@ -5335,7 +5335,7 @@ The very next day she got a letter. Peter must have written her as soon as he ar
 
 就在第二天，她收到一封信。彼得准是一到费城就提笔给她写的。
 
-「乔安娜，我错了，」他满心悔疚地写道，「我承认，我是有些偏离了你的想法，我想我也带着点怨气——你的生活显得那么充实。有时候我觉得，我没有什么可以带给你的。可我真的爱你，乔安娜。你要求远相信这一点，而我想，你也爱我。我们是命中注定的一对。我确信，我们若是分开，人生留给我们的将是至深的、无可挽回的悲哀。不管我们订婚不订婚，只要告诉我你仍然爱我，我就能快乐。」
+「乔安娜，我错了，」他满心悔疚地写道，「我承认，我是有些偏离了你的想法，我想我也带着点怨气——你的生活显得那么充实。有时候我觉得，我没有什么可以带给你的。可我真的爱你，乔安娜。你要永远相信这一点，而我想，你也爱我。我们是命中注定的一对。我确信，我们若是分开，人生留给我们的将是至深的、无可挽回的悲哀。不管我们订婚不订婚，只要告诉我你仍然爱我，我就能快乐。」
 
 ## XVIII / 十八
 
@@ -5385,7 +5385,7 @@ She came back a little after five, refreshed and soothed.
 Joanna was bitter. “Or next eternity? Sylvia, I wonder if I’m not a darn fool!” She walked upstairs trailing her long brown cape after her.
 
 ===Chinese===
-「没有电话，」西尔维娅告诉她，「倒是来了张便条。她有什么说的，小乔？」她走过来，从姐姐臂后探头看信。
+「没有电话，」西尔维娅告诉她，「倒是来了张便条。她有什么说的，小乔？」她走过来，从妹妹臂后探头看信。
 
 「万分抱歉，今晚不能见你了。」那位鼎鼎大名的名角（artiste）写道，「我有位老朋友多半要来，这个晚上必须给它空出来。不过我仍会设法安排你来访——恐怕赶不上这个月了，但二月里一定。」末了她照例缀上一句全无意义的「祝好」。
 
@@ -5693,8 +5693,6 @@ He dismissed the theme airily, one hand on her shoulder, the other fumbling for 
 他一手搭在她肩上，另一只手摸摸索索去掏香烟，轻飘飘地把话头岔开了。
 
 「噢，我打算把医学撂下不学了。就跟汤姆一块儿干音乐这行得了。天哪，知道你不会介意，可真好，玛吉。真想不通我干吗在老学堂里硬熬这么久，手边现成摆着这么份称心省力的差事。往后还是怎么省事怎么来吧。这世界本就欠我一碗饭吃。」
-
----
 
 ===Original===
 Afterwards, back in his room with the green iron bedstead and the Bye Bible, he felt a difference, a sense of let-downness. He threw himself across the bed and groaned, “Joanna, how could you?”
@@ -6298,7 +6296,7 @@ Her acceptance of Peter had been almost spontaneous, yet it was governed subcons
 
 玛吉也许没让彼得察觉，可她心里清清楚楚：他并不爱她。她明白——从来就明白——乔安娜才是他此生唯一的女人。他既爱过乔安娜一回，就断无再对旁人动情的可能。彼得转而投向她，这份心境她一眼便认了出来——当年她出嫁时投向亨德森·尼尔，正是同一种心境。
 
-她接纳彼得，几乎是顺水推舟，骨子里却受着两三条动机的暗中支配。首先，她固然认为乔安娜极有可能喜欢彼得，甚至爱着他，却绝不相信乔安娜会把同他的婚姻看得同她的艺术一般重。既然如此，这个人她不妨收下。其次，向乔安娜显这么一手，自有一种艺术性的快意：你不是嫌这姑娘配不上你弟弟么，偏有人认定她配得上娶去做你情人的妻子。最后，也是顶要紧的一条：玛吉把彼得看作跻身「真正」上流社会的第二道门。这道门她曾隐约望见过一眼——当年差一点嫁给菲利普的时候。谁知亨德森·尼尔反倒把那扇门替她堵死了，她一度以为永无重开之日。如今这扇新门，她万万不可坐失良机。
+她接纳彼得，几乎是顺水推舟，骨子里却受着两三条动机的暗中支配。首先，她固然认为乔安娜极有可能喜欢彼得，甚至爱着他，却绝不相信乔安娜会把同他的婚姻看得同她的艺术一般重。既然如此，这个人她不妨收下。其次，向乔安娜显这么一手，自有一种艺术性的快意：你不是嫌这姑娘配不上你哥哥么，偏有人认定她配得上娶去做你情人的妻子。最后，也是顶要紧的一条：玛吉把彼得看作跻身「真正」上流社会的第二道门。这道门她曾隐约望见过一眼——当年差一点嫁给菲利普的时候。谁知亨德森·尼尔反倒把那扇门替她堵死了，她一度以为永无重开之日。如今这扇新门，她万万不可坐失良机。
 
 ===Original===
 
@@ -6416,7 +6414,7 @@ Joanna stood on the steps of the New York Public Library, gazing at the paralysi
 Joanna had spent the morning shopping. In one of the more exclusive stores on Forty-fourth Street she had asked to look at coats. The saleswoman had been very pleasant, but she had seated Joanna well in the rear of the store quite away from the lighted front windows and the mirrors which were so adjusted as to give all possible views of the figure.
 
 ===Chinese===
-乔安娜站在纽约公共图书馆（New York Public Library）的台阶上，凝望着车流的瘫痪：一位专断的交通警察一声令下，密密匝匝排列的车马便齐齐僵在了那里。潜意识里，她想起一篇德国小说《格尔梅尔斯豪森》（Germelshausen）：村里的一切生机骤然停歇，人们成了血肉之躯的雕像。第五大道重又活了过来，她也清清楚楚地琢磨起该到哪儿去吃一顿好饭。她四周餐馆的灯火了闪烁烁，可她拿不准它们会怎样接待有色人种顾客；她这会儿心境有些烦躁，有心避免任何可能更叫人窝火的接触。附近那两家药店里，她本可以轻易弄到一杯巧克力、一份三明治，可她要的不止这些。当然，在巍然耸立在不远处的那座车站里，她也买得到价钱贵些却叫人满意的东西。只是近来，那座车站里的餐馆管理方显出一种倾向，爱把有色人种顾客安置到偏远冷清的角落里去。
+乔安娜站在纽约公共图书馆（New York Public Library）的台阶上，凝望着车流的瘫痪：一位专断的交通警察一声令下，密密匝匝排列的车马便齐齐僵在了那里。潜意识里，她想起一篇德国小说《格尔梅尔斯豪森》（Germelshausen）：村里的一切生机骤然停歇，人们成了血肉之躯的雕像。第五大道重又活了过来，她也清清楚楚地琢磨起该到哪儿去吃一顿好饭。她四周餐馆的灯火闪闪烁烁，可她拿不准它们会怎样接待有色人种顾客；她这会儿心境有些烦躁，有心避免任何可能更叫人窝火的接触。附近那两家药店里，她本可以轻易弄到一杯巧克力、一份三明治，可她要的不止这些。当然，在巍然耸立在不远处的那座车站里，她也买得到价钱贵些却叫人满意的东西。只是近来，那座车站里的餐馆管理方显出一种倾向，爱把有色人种顾客安置到偏远冷清的角落里去。
 
 乔安娜一上午都在逛街购物。在四十四街（Forty-fourth Street）一家颇为高档的铺子里，她开口要看外套。女店员态度很和气，却把乔安娜安置在店铺很靠后的地方，离灯光通明的前窗和那几面特意调校过、能照出人影各个角度的穿衣镜都远远的。
 
@@ -6482,7 +6480,7 @@ Vera agreed smilingly that it couldn’t. “There’s a place over on Forty-sec
 
 「听我说，小乔，我不妨跟你挑明了——咱们从前可是一起长大的孩子，说起来是不是像隔世了？你知道我从来不想糊弄你。可实情是，我常跟办公室里那几个姑娘上那家馆子，馆子里的人自然当我是——是白人。明白吗？我不知道他们要是瞧见我跟你在一起——跟一个一看便知是有色人种的人——会怎么想，也不知道会惹出什么事来。你不至于觉得我是个自私鬼吧，乔安娜？」
 
-「我要真这么想，那我自己才是个自私鬼，」乔安娜由衷地说。「走，陪我到宾夕法尼亚车站吃晚饭去。咱们也好好好聊聊。」
+「我要真这么想，那我自己才是个自私鬼，」乔安娜由衷地说。「走，陪我到宾夕法尼亚车站吃晚饭去。咱们也好好聊聊。」
 
 ===Original===
 The two girls moved down Fortieth Street in the direction of Seventh Avenue.
@@ -6764,7 +6762,7 @@ Her kind hand on his steadied him.
 
 「他要是在动打仗的念头，就非得把我的事定下个章程不可。」
 
-到了下星期四，只见他大步流星，顺着五十三街朝玛吉家的方向走去。他不安地看了眼怀表，证实了自己怕迟到的担心并非多余。那是因为他先在苏珊姨妈的小公寓里逗留了一阵，商量自己的打算。姨妈还是老样子——富态、清醒、有精神，一心一意疼彼得。这个下午还没过完，她心里已经把外甥敬上了天。因为外甥上楼来她屋里的时候，忽然意识到自己欠她的情，意识到这里才是他唯一真正的家，在门口便一把将她搂进怀里，涌起一片真真切切的孺慕之情。她照自己的说法，给他「张罗」了点吃的；两人坐在小小的餐桌旁，默默体会着这份骨肉亲情——孤零零的苏珊小姐，打从姐姐去世后就一直盼着这样的时光。彼得把她同乔安娜决裂的事说了。「这事我说不上来，苏珊姨妈——往后再说吧——」
+到了下星期四，只见他大步流星，顺着五十三街朝玛吉家的方向走去。他不安地看了眼怀表，证实了自己怕迟到的担心并非多余。那是因为他先在苏珊姨妈的小公寓里逗留了一阵，商量自己的打算。姨妈还是老样子——富态、清醒、有精神，一心一意疼彼得。这个下午还没过完，她心里已经把外甥敬上了天。因为外甥上楼来她屋里的时候，忽然意识到自己欠她的情，意识到这里才是他唯一真正的家，在门口便一把将她搂进怀里，涌起一片真真切切的孺慕之情。她照自己的说法，给他「张罗」了点吃的；两人坐在小小的餐桌旁，默默体会着这份骨肉亲情——孤零零的苏珊小姐，打从姐姐去世后就一直盼着这样的时光。彼得把他同乔安娜决裂的事说了。「这事我说不上来，苏珊姨妈——往后再说吧——」
 
 她慈爱的手在他手上一按，他安定下来。
 
@@ -7454,7 +7452,7 @@ The two were standing looking at each other now, Miss Vera still appraisingly. T
 
 奇怪，临到头的真景总不及盼头。乔安娜眼看就要踏上通往她至高抱负的那条路，心里却毫无预感。她只是望着维拉·夏普尔斯平平常常、灰扑扑地坐在一把扶手椅里，花白的波波头有几绺散披在男人似的粗花呢外套上，脚上一双敦敦实实的棕黄皮靴。全靠那双眼睛——从那顶不衬她的帽子底下直直地、掂量似的望出来——才没让她落个「怪人」的名声。
 
-乔安娜已经有些年没见她了，瞧她迈着轻快而有律动的步子穿过长长的一间屋子，不由觉得有趣：「要是放西尔维娅去拾掇她一番，叫她穿得配得上那双眼睛，那才好玩呢。」
+乔安娜已经有些年没见她了，一面迈着轻快而有律动的步子穿过长长的一间屋子，一面觉得有趣：「要是放西尔维娅去拾掇她一番，叫她穿得配得上那双眼睛，那才好玩呢。」
 
 这会儿两人站着对望，维拉小姐仍旧掂量着。随后年长的那位先伸出了手。乔安娜失礼慢了这一步——像她那个阶层大多数有色人种一样，在白人面前如何克制矜持，她早受过千锤百炼的调教。不过她还是握住那只伸来的手，热热地一握。
 
@@ -7608,7 +7606,7 @@ Mr. Hale had taken her on in May. The piece ran all summer with Joanna as the gr
 ===Chinese===
 区界剧院如今夜夜爆满。人们从纽约四面八方和市郊各镇赶来，一睹新舞者乔安娜·马歇尔的风采。她的成功与声名倏忽而至。报纸对她大书特书，各家「专栏作家」纷纷撰文捧她，她的面孔同其他演职员一起出现在那座摇摇欲坠的小剧院外的广告牌上——却从不曾单独亮相。特稿作家们跑来看她，给她和西尔维娅拍了快照（那些照片从未刊出），还揣测她血管里究竟流着几分白人的血。
 
-黑尔先生是五月把她招进剧团的。这出戏演了一整个夏天，乔安娜是最大的叫座招牌，尽管还算不上公认的明星——明星是阿什比小姐，那个既扮印第安人又扮美利坚人的舞蹈演员。打从一开始，她就对这个有色人种姑娘的成功怀恨在心，寸土不让地守着自己全部的权利和特权。可观众对这件新奇别致的「玩物」表现出出人意料的忠心，对乔安娜的喜爱始终如一，从未稍减。如今她改签的合同又将到期，阿什比小姐便宜布自己无法再留在这出戏里。
+黑尔先生是五月把她招进剧团的。这出戏演了一整个夏天，乔安娜是最大的叫座招牌，尽管还算不上公认的明星——明星是阿什比小姐，那个既扮印第安人又扮美利坚人的舞蹈演员。打从一开始，她就对这个有色人种姑娘的成功怀恨在心，寸土不让地守着自己全部的权利和特权。可观众对这件新奇别致的「玩物」表现出出人意料的忠心，对乔安娜的喜爱始终如一，从未稍减。如今她改签的合同又将到期，阿什比小姐便宣布自己无法再留在这出戏里。
 
 「勉强待了这么久，说真的，我一直是违背自己原则的。」她话里有话地对黑尔先生说。
 
@@ -8216,7 +8214,7 @@ It was her first cry of penitence, and as she lay there day after day reviewing 
 ===Chinese===
 波托尔一筹莫展。她身体太弱，没法独自离家疗养。她母亲又离不开家——玛吉这场病实在把家里的进项耗损殆尽，她们又得靠招租房客维持生计了。
 
-有一回，波托尔跟她提起彼得，想安慰她，这话说反叫她更难过。「彼得！我那时还准备把他也毁掉呢。唉，一切多么可怕啊。要是我能再见他一面就好了！」
+有一回，波托尔跟她提起彼得，想安慰她，这话反倒叫她更难过。「彼得！我那时还准备把他也毁掉呢。唉，一切多么可怕啊。要是我能再见他一面就好了！」
 
 这一切太蹊跷了，哈里心想，不知乔安娜能不能解得开这个谜。这局面太复杂，他应付不来。
 
@@ -8398,7 +8396,7 @@ Before he could speak she had left him. His wound and the loss of Meriwether, hi
 They saw very little of each other in the five or six days before his departure. Maggie was rather glad of this. She wanted no reminders to spoil her feeling of having begun everything anew with a clean slate. Her newfound independence was a source of the greatest joy. Each night she mapped out afresh her future life. When she returned to America she would start her hair work again, she would inaugurate a chain of Beauty Shops. First-class ones. Of her ability to make a good living she had no doubt. And she would gather about her, friends, simple kindly people whom she liked for themselves: who would seek her company with no thought of patronage. She would stand on her two feet, Maggie Ellersley, serene, independent, self-reliant. The idea exalted her and she went about her work the picture of optimism and happiness.
 
 ===Chinese===
-听了这话她咬住嘴唇。她从前多么盲目啊！「这样吧，我来替你排掉一桩难处，彼得。我已决定不嫁——任何人了。我想我要独自试一试人生。不，什么都别说。你不便谢我，也不必假装修然。那是件糟糕事，彼得，我很高兴它结束了。」
+听了这话她咬住嘴唇。她从前多么盲目啊！「这样吧，我来替你排掉一桩难处，彼得。我已决定不嫁——任何人了。我想我要独自试一试人生。不，什么都别说。你不便谢我，也不必假装怅然。那是件糟糕事，彼得，我很高兴它结束了。」
 
 不等他开口，她已离他而去。他的创伤，梅里韦瑟的死，加上他不停的忧思，在他身上养成了一种习以为常的消沉。但他觉出罩在自己身上的那层黑纱略略掀起了一角，缠身的罗网松了一扣。
 
@@ -8744,7 +8742,7 @@ He passed the state-board examinations with a flourish. Then to get an office. H
 
 「哦，收起那套吧，拜。我要知道的是这个。不关我的事，可我偏偏上了心。你打算拿玛吉·埃勒斯利怎么办？」
 
-「什——么！嚯，这可真是——」难道他当时也在她那列车上？莫非她之所以放他自由，正是为了这个？他的脸色阴沉了下来。
+「什——么！嚯，这可真是——」难道他也是她的追求者之一？莫非她之所以放他自由，正是为了这个？他的脸色阴沉了下来。
 
 ===Original===
 “You’re right, Harry, it *is* none of your business. May I ask how you horn in on this?”
@@ -8901,7 +8899,7 @@ He persuaded her to go to Philadelphia, to Bryn Mawr in fact. “I’ve got to g
 
 「我想我们确实没有，亲爱的，」他怅然对她说，「因为伴着这份幸福的，是我们之间横亘过的那段可怕苦涩的记忆。头一回里可没有这样的东西。」
 
-他说动她去了一趟费城，确切说是去布林莫尔。「我得把这些画片和那只小金盒交给梅里韦瑟·拜博士和利太太。我真为他们难过。想想看，我们活着，还拥有了彼此——」
+他说动她去了一趟费城，确切说是去布林莫尔。「我得把这些画片和那只小金盒交给梅里韦瑟·拜医生和利太太。我真为他们难过。想想看，我们活着，还拥有了彼此——」
 
 「可他们的梅里韦瑟却死了。哦，彼得，倘若死的是你！」
 
@@ -9107,7 +9105,7 @@ She went to see him in the late October weather. On the way she had passed Morni
 ===Chinese===
 玛吉和菲利普已经从疗养院回到纽约，但菲利普无疑已是将死的人了。彼得和哈里·波托尔天天守在他床边，却并不是因为他们有本事帮上他什么。他们不过是三个朋友守在一处罢了。菲利普从不向彼得提起得梅因的那段旧事，虽然他多半想起过许多回，但这位年轻医生显得那样安详，对昔日的误会仿佛浑然不觉，菲利普便怀着深深的宽慰，让整件事从心里滑了出去。
 
-这一边，乔安娜正独自经受着一座小小的炼狱，悔恨与哀伤交相煎熬。眼看菲利普从玛吉身上得到的欢乐、他对有她在身旁那份全然无保留的满足，她越来越痛感自己当年那桩未经深思的举动何其可怕——正是她寄出了那封信，才使玛吉嫁给了亨德森·尼尔。玛吉从未对她说过这层，但她相当肯定事实便是如此。单凭玛吉从未向彼得说起此事——连两人订婚的那些日子里也不曾——她就疑心这位弟媳对这件事的看重，远在她肯表露出来的之上。倘若她还指望得到些许安宁，便只剩一件事可做：向菲利普坦白。
+这一边，乔安娜正独自经受着一座小小的炼狱，悔恨与哀伤交相煎熬。眼看菲利普从玛吉身上得到的欢乐、他对有她在身旁那份全然无保留的满足，她越来越痛感自己当年那桩未经深思的举动何其可怕——正是她寄出了那封信，才使玛吉嫁给了亨德森·尼尔。玛吉从未对她说过这层，但她相当肯定事实便是如此。单凭玛吉从未向彼得说起此事——连两人订婚的那些日子里也不曾——她就疑心这位嫂子对这件事的看重，远在她肯表露出来的之上。倘若她还指望得到些许安宁，便只剩一件事可做：向菲利普坦白。
 
 十月末的天气里，她去看他。路上她经过晨边公园，满目绚烂的秋景秋色，猛然间将旧日的记忆裹挟着卷回心头——与彼得的分袂，巡回演出，与菲利普的重逢晤谈，那些谈话、梦想、抱负，她那笃定、自信、决绝的青春里的一切作为。倘若能重活几个短短的片段——她打发走彼得的那一夜，她伏案写那封给玛吉的残忍信件的时光——她的记忆将会多么不同！
 
@@ -9358,7 +9356,7 @@ Neither Joanna nor Peter had ever thought of wealth. And while neither of them e
 
 「然而，」彼得厉声说，「您的所作所为跟他没有一丝一毫的差别。*您*知道这件事有多久了？」
 
-「南北战争结束的时候。我的兄弟们都已故去，只剩埃尔默一个，而他的儿子们又全部战死了。埃尔默自己临终之前，把这件事告诉了我。他以为儿子们的死是降在他身上的诅咒，因为他没有遵从我父亲的遗愿。他把这件事的料理托给了我。我那时还年轻，看不出有什么理由去揭开创疤。再说，我也不知道艾赛亚的儿子后来下落如何。艾赛亚和约书亚都已不在人世。我不觉得我父亲的做法同别的奴隶主有什么两样——这是这地方的风俗——何况他至少没有像许多白人干过的那样，把自己的亲生儿子卖进更深、更可怕的奴役。 …… 如今我才明白，无论奴隶制对旁人做过什么，它把拜家所有人的生命都抛进了纷乱。想想我父亲的宗教在他心里必定成了一出怎样的闹剧……而埃尔默，我永远不会忘记。有时我想，那道阴影落到了梅里韦瑟的一生上——我原打算告诉他的。我知道他本会作出补偿。如今我要替他来补。」
+「南北战争结束的时候。我的兄弟们都已故去，只剩埃尔默一个，而他的儿子们又全部战死了。埃尔默自己临终之前，把这件事告诉了我。他以为儿子们的死是降在他身上的诅咒，因为他没有遵从我父亲的遗愿。他把这件事的料理托给了我。我那时还年轻，看不出有什么理由去揭开创疤。再说，我也不知道艾赛亚的儿子后来下落如何。艾赛亚和约书亚都已不在人世。我不觉得我父亲的做法同别的奴隶主有什么两样——这是这地方的风俗——何况他至少没有像许多白人干过的那样，把自己的亲生儿子卖进更深、更可怕的奴役。……如今我才明白，无论奴隶制对旁人做过什么，它把拜家所有人的生命都抛进了纷乱。想想我父亲的宗教在他心里必定成了一出怎样的闹剧……而埃尔默，我永远不会忘记。有时我想，那道阴影落到了梅里韦瑟的一生上——我原打算告诉他的。我知道他本会作出补偿。如今我要替他来补。」
 
 ===Original===
 He ceased speaking and looked at Peter curiously, wistfully. “I suppose you find it hard to forgive us. I’m afraid I had not thought until very recently what this might have meant to you﻿—to Isaiah.”

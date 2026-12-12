@@ -58,7 +58,8 @@ The neat, clean-shaven secretary came forward.
 With this admonition Ravenspur passed up to his own private rooms, and carefully locked the door behind him. He took a cigar from his case, and lighted it, only to fling it away a moment later in disgust. He stood just for a moment with his hand on a decanter of brandy, and then with a smile for his own weakness poured out a glassful, which he drank without delay.
 
 ===Chinese===
-交代过这一句，拉文斯珀便上楼进了自己的私人房间，随手细心地锁上了门。他从烟盒里取出一支雪茄点上，转眼又厌烦地把它扔掉了。他的手在白兰地酒瓶上停了片刻，随即对自己的软弱哑然一笑，斟出一杯，当即一饮而尽。
+
+交代过这一句，拉文斯珀便上楼进了自己的私人房间，随手细心地锁上了门。他从烟盒里取出一支雪茄点上，转眼又厌烦地把它扔掉了。他的手在白兰地玻璃酒樽上停了片刻，随即对自己的软弱哑然一笑，斟出一杯，当即一饮而尽。
 
 ===Original===
 “I am a fool and a coward,” he muttered. “What can there be to be afraid of after all these years? Why do I hesitate in this way when boldness and decision would avert the danger?”

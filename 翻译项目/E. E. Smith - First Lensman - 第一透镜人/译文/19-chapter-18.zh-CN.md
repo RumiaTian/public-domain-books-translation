@@ -70,7 +70,8 @@ For Roderick Kinnison’s campaign, which had started out rough and not too clea
 And the “boys and girls” of the Patrol worked like badgers, digging up an item here and a fact there and a bit of information somewhere else, all for the day of reckoning which was to come. They used ultra-wave scanners, spy-rays, long eyes, stool-pigeons﻿—everything they could think of to use﻿—and they could not *always* be blocked out or evaded.
 
 ===Chinese===
-巡逻队的「小伙子小姑娘」们则像獾一样埋头苦挖，这儿刨出一条线索，那儿掘出一个事实，别处又抠出一点情报——全是为了那即将到来的清算之日。超波扫描器、侦察波、远程望远镜、坐探眼线——凡能想得到的家伙什儿一概用上——而他们并不能*总是*被屏蔽得住、躲得开的。
+
+巡逻队的「小伙子小姑娘」们则像獾一样埋头苦挖，这儿刨出一条线索，那儿掘出一个事实，别处又抠出一点情报——全是为了那即将到来的清算之日。超波扫描器、侦察波、「长眼」、坐探眼线——凡能想得到的家伙什儿一概用上——而他们并不能*总是*被屏蔽得住、躲得开的。
 
 ===Original===
 “We’ve *got* it, boss﻿—now let’s *use* it!”
@@ -106,7 +107,8 @@ Kinnison stumped the Continent. He visited every state, all of the big cities, m
 “But it is in no sense hypnotism, as Morgan is so foolishly trying to make you believe. Morgan knows as well as the rest of us do that even the most accomplished hypnotist, with all his apparatus, **can not affect a strong and definitely opposed will**. He is therefore saying that each and every one of you now receiving this thought is such a spineless weakling that﻿—but you may draw your own conclusions.
 
 ===Chinese===
-「但这绝不是催眠术，尽管摩根正蠢不可及地竭力让你们相信是。摩根跟我们在场诸位一样清楚：即便是造诣最深的催眠师，动用他的全套器械，也**无法动摇一个坚强而坚决反对的意志**。他等于是在大说，此刻接收这则思想的你们每一个人，全都是没脊梁的软脚虾，软到——不过，结论还是留给诸位自己去下吧。」
+
+「但这绝不是催眠术，尽管摩根正蠢不可及地竭力让你们相信是。摩根跟我们在场诸位一样清楚：即便是造诣最深的催眠师，动用他的全套器械，也**无法动摇一个坚强而坚决反对的意志**。他等于是在说，此刻接收这则思想的你们每一个人，全都是没脊梁的软脚虾，软到——不过，结论还是留给诸位自己去下吧。」
 
 ===Original===
 “In closing, remember﻿—nail this fact down so solidly that you will never forget it﻿—a sound and healthy mind **can not lie**. The mouth can, and does. So does the typewriter. But the mind﻿—**never!** I can hide my thoughts from you, even while we are en rapport, like this﻿ ﻿… but **I can not lie to you**. That is why, some day, all of your highest executives will have to be Lensmen, and not politicians, diplomats, crooks and boodlers. I thank you.”
@@ -322,11 +324,8 @@ Rularion cut off and Jack scowled blackly. “The Grand Rally is going to be hel
 “Oh﻿ ﻿… I guess so.﻿ ﻿… Yes. Go ahead.”
 
 ===Chinese===
+
 「哦……我想是吧。……明白了。打吧。」
-
----
-
----
 
 ===Original===
 Outwardly, New York Spaceport did not change appreciably. At any given moment of day or night there were so many hundreds of persons strolling aimlessly or walking purposefully about that an extra hundred or so made no perceptible difference. And the spaceport was only the endpoint. The Patrol’s activities began hundreds or thousands or millions or billions of miles away from Earth’s metropolis.

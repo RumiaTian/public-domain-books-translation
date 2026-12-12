@@ -1,4 +1,4 @@
-## XIII The Maker of Wills / XIII 遗嘱制造者
+## XIII The Maker of Wills / 十三　遗嘱制造者
 
 ===Original===
 General Sir John Standerton was a man of hateful and irascible temper. The excuse was urged for him that he had spent the greater portion of his life in India, a country calculated to undermine the sweetest disposition. He was a bachelor and lived alone, save for a small army of servants. He had renamed the country mansion he had purchased twenty years before: it was now known from one end of the country to the other as The Residency, and here he maintained an almost feudal state.
@@ -24,15 +24,16 @@ Leslie Frankfort was breakfasting with his brother one morning in his little May
 Jack Frankfort smiled.
 
 ===Chinese===
+
 一天早晨，莱斯利·弗兰克福特（Leslie Frankfort）在他梅费尔（Mayfair）的小宅子里同兄弟一起用早餐。杰克·弗兰克福特（Jack Frankfort）是一位前程看好的年轻律师，正供职于眼下替约翰·斯坦德顿爵士办事的那家事务所。
 
-“对了，”杰克·弗兰克福特说，“今天下午我要去见你的一位老朋友。”
+「对了，」杰克·弗兰克福特说，「今天下午我要去见你的一位老朋友。」
 
-“我哪来的老朋友？”
+「我哪来的老朋友？」
 
-“老斯坦德顿。”
+「老斯坦德顿。」
 
-“吉尔伯特？”
+「吉尔伯特？」
 
 杰克·弗兰克福特笑了。
 
@@ -50,17 +51,18 @@ Jack Frankfort smiled.
 “Why, he was his uncle’s heir for about ten minutes.”
 
 ===Chinese===
-“不是，是吉尔伯特那位可怕的叔叔，眼下我们正替他办事。”
 
-“去见他做什么？”
+「不是，是吉尔伯特那位可怕的叔叔，眼下我们正替他办事。」
 
-“立遗嘱哪，老兄，我们要去立一份遗嘱。”
+「去见他做什么？」
 
-“真不知道这老头儿立过多少份遗嘱了？”莱斯利若有所思，“可怜的吉尔伯特！”
+「立遗嘱哪，老兄，我们要去立一份遗嘱。」
 
-“吉尔伯特有什么可怜的？”对方一边问，一边给自己抹橘子酱。
+「真不知道这老头儿立过多少份遗嘱了？」莱斯利若有所思，「可怜的吉尔伯特！」
 
-“嘿，他当他叔叔的继承人，统共当过十来分钟。”
+「吉尔伯特有什么可怜的？」对方一边问，一边给自己抹橘子酱。
+
+「嘿，他当他叔叔的继承人，统共当过十来分钟。」
 
 ===Original===
 Jack grinned.
@@ -76,17 +78,18 @@ The other growled.
 “There is not a chance of putting in a good word for anybody. Old Tomlins, who acted for him last, said that the greater difficulty in making a will for the old beggar is to finish one before the old man has thought out another. Anyway, he is keen on a will just now, and I am going down to see him. Come along?”
 
 ===Chinese===
+
 杰克咧嘴一笑。
 
-“谁当老斯坦德顿的继承人，都是十分钟的份儿。”他说。
+「谁当老斯坦德顿的继承人，都是十分钟的份儿。」他说。
 
-“老实说，过去二十年间，他把世上听说过的每一家医院、每一座流浪狗之家、每一个稀奇古怪的机构统统捐遍了，而今天他又要再立一份遗嘱。”
+「老实说，过去二十年间，他把世上听说过的每一家医院、每一座流浪狗之家、每一座猫舍、每一个稀奇古怪的机构统统捐遍了，而今天他又要再立一份遗嘱。」
 
-“替吉尔伯特说说好话。”莱斯利微笑道。
+「替吉尔伯特说说好话。」莱斯利微笑道。
 
 对方咕哝了一声。
 
-“给谁说好话都没门儿。上回替他办事的老汤林斯（Tomlins）说过，给这老家伙立遗嘱，最大的难处就是得赶在他想出下一份之前，把这一份立完。总之，他现在正惦记着遗嘱的事，我这就下乡去见他。一起去吗？”
+「给谁说好话都没门儿。上回替他办事的老汤林斯（Tomlins）说过，给这老家伙立遗嘱，最大的难处就是得赶在他想出下一份之前，把这一份立完。总之，他现在正惦记着遗嘱的事，我这就下乡去见他。一起去吗？」
 
 ===Original===
 “You know the old gentleman?”
@@ -98,13 +101,14 @@ The other growled.
 “You are an offensive devil,” said the other admiringly. “But I suppose you have to be, being a solicitor.”
 
 ===Chinese===
-“你认识那位老先生？”
 
-“可别这么说。”对方急忙道，“我千真万确认识他，他也认得我！他知道我是吉尔伯特的朋友。我在他府上住过一回，住了两天光景。看在主的份上，千万别承认你是我兄弟，不然他立马就会另换一家事务所。”
+「你认识那位老先生？」
 
-“我向来不拿跟你的关系吹嘘。”杰克说。
+「可别这么说。」对方急忙道，「我千真万确认识他，他也认得我！他知道我是吉尔伯特的朋友。我在他府上住过一回，住了两天光景。看在主的份上，千万别承认你是我兄弟，不然他立马就会另换一家事务所。」
 
-“你这张嘴真够损的。”对方佩服地说，“不过干律师这行的，大概也非得这样不可。”
+「我向来不拿跟你的关系吹嘘。」杰克说。
+
+「你这张嘴真够损的。」对方佩服地说，「不过干律师这行的，大概也非得这样不可。」
 
 ===Original===
 Jack Frankfort journeyed down to Huntingdon that afternoon in the company of a pleasant man, with whom he found himself in conversation without any of that awkwardness of introductions which makes the average English passenger so impossible.
@@ -124,11 +128,12 @@ The fellow-passengers found themselves placed in adjoining rooms.
 Jack Frankfort had hoped to conclude his business before the evening and return to London by a late train, but he knew that it would be unwise to depend upon the old man’s expedition.
 
 ===Chinese===
+
 这位先生显然走遍天下，认识许多杰克也认识的人。他就着世上的奇域异乡娓娓谈了一个钟头，等火车停在小站、弗兰克福特先生该下车的时候，他也跟着下了车。
 
-“真是巧极了。”陌生人热情地说，“我也在这儿下。这小城挺古怪，是不是？”
+「真是巧极了。」陌生人热情地说，「我也在这儿下。这小城挺古怪，是不是？」
 
-说它“古怪”倒也罢了，不过这地方十分宜人，城里还有全英格兰最舒适的旅店之一。
+说它「古怪」倒也罢了，不过这地方十分宜人，城里还有全英格兰最舒适的旅店之一。
 
 这对旅伴发现自己被安排在相邻的两个房间。
 
@@ -142,9 +147,10 @@ As a matter of fact, he had hardly been in the hotel a quarter of an hour before
 He met his fellow-passenger at dinner.
 
 ===Chinese===
+
 果不其然，他进旅馆还不到一刻钟，就接到「官邸」传来的话：约翰爵士十点之前不见客。
 
-“回伦敦的念想算是断了。”杰克绝望地说。
+「回伦敦的念想算是断了。」杰克绝望地说。
 
 晚餐时他又遇到了那位旅伴。
 
@@ -162,17 +168,18 @@ The man nodded.
 “It seems a queer business, but it is a fairly extensive one,” he said. “We deal principally in safes and strong rooms, secondhand or new. We have a pretty large establishment in London; but I am not going to overstep the bounds of politeness”﻿—he smiled﻿—“and try to sell you some of my stock.”
 
 ===Chinese===
+
 他虽然对约翰爵士的习性谈不上特别熟悉，却知道此人的怪癖之一是晚餐吃得极晚；他可不想饿一晚上肚子，便把小旅馆通常的开饭时间提前了半个钟头。
 
 他为此向坐在对面那位安逸富态的先生连声致歉，两人一面享用一只烤得恰到好处的阉鸡。
 
-“这正合我意，”对方说，“我在这附近有不少活儿要干。是这样的，”他解释道，“我是保险柜商行（Safe Agency）的老板。”
+「这正合我意，」对方说，「我在这附近有不少活儿要干。是这样的，」他解释道，「我是保险柜商行（Safe Agency）的老板。」
 
-“保险柜商行。”对方惊奇地重复了一遍。
+「保险柜商行。」对方惊奇地重复了一遍。
 
 那人点了点头。
 
-“这行当看着古怪，生意却做得相当大，”他说，“我们主要买卖保险柜和保险库，新货二手都做。我们在伦敦有一家挺大的铺面；不过我可不打算失了礼数——”他笑了笑——“硬向你推销我的存货。”
+「这行当看着古怪，生意却做得相当大，」他说，「我们主要买卖保险柜和保险库，新货二手都做。我们在伦敦有一家挺大的铺面；不过我可不打算失了礼数——」他笑了笑——「硬向你推销我的存货。」
 
 ===Original===
 Frankfort was amused.
@@ -192,21 +199,22 @@ Jack Frankfort laughed.
 “You are paying yourself a compliment,” said the other.
 
 ===Chinese===
+
 弗兰克福特觉得有趣。
 
-“保险柜商行，”他说，“谁也想不到这种买卖里居然有银子可赚。”
+「保险柜商行，」他说，「谁也想不到这种买卖里居然有银子可赚。」
 
-“哪一行里有银子可赚，谁也想不明白。”对方说，“真正叫人心动的赚钱买卖，是那种眼看着脑瓜子变成真金白银的行当。”
+「哪一行里有银子可赚，谁也想不明白。」对方说，「真正叫人心动的赚钱买卖，是那种眼看着脑瓜子变成真金白银的行当。」
 
-“比如说——？”
+「比如说——？」
 
-“比如说律师这一行。”对方微笑道，“哦，对了，我知道你是律师，一看就是这路人物。就算没瞧见你的公文包，随后再一听你的大名，我也能猜出你的行当。”
+「比如说律师这一行。」对方微笑道，「哦，对了，我知道你是律师，一看就是这路人物。就算没瞧见你的公文包，随后再一听你的大名，我也能猜出你的行当。」
 
 杰克·弗兰克福特笑了起来。
 
-“你这份精明，自己当律师都够了。”他揶揄道。
+「你这份精明，自己当律师都够了。」他揶揄道。
 
-“你这是在夸你自己呢。”对方说。
+「你这是在夸你自己呢。」对方说。
 
 ===Original===
 Later, in the High Street, when he was calling a fly to drive him to The Residency, Jack noticed a big covered motor lorry, bearing only the simple inscription on its side: “The St. Bride’s Safe Company.”
@@ -216,7 +224,8 @@ He saw also his pleasant companion speaking earnestly with the black-bearded cha
 A little later the lorry moved on through the narrow streets of the town and took the London Road.
 
 ===Chinese===
-后来，在大街上，杰克正叫一辆单马马车送他去「官邸」时，注意到一辆带篷的大卡车，车身只有一行简单的字：「圣布莱德保险柜公司」（The St. Bride’s Safe Company）。
+
+后来，在大街上，杰克正叫一辆单马马车送他去「官邸」时，注意到一辆带篷的大卡车，车身只有一行简单的字：「圣布莱德保险柜公司」（The St. Bride's Safe Company）。
 
 他还看见他那位和气的旅伴，正跟那个黑胡子司机热切地交谈。
 
@@ -244,9 +253,10 @@ He was used to lawyers. He had had every variety, and had divided them into two 
 This was his invariable formula. It was intended to convey the impression that he had arrived at this present state of mind after very long and careful consideration, and that the making of wills was a serious and an important business to be undertaken, perhaps, once or twice in a man’s lifetime.
 
 ===Chinese===
+
 律师他见得多了。各色各样都打过交道，被他分作截然的两类——不是恶棍就是蠢货。在老头儿这里没有中间地带，而且他毫不动摇地认定，杰克·弗兰克福特这个看上去精明的年轻人属于前一类。他连吼带喝地把年轻人按进了椅子。
 
-“我找你是为了遗嘱的事。”他说，“近来我认真考虑重新安排财产的分配。”
+「我找你是为了遗嘱的事。」他说，「近来我认真考虑重新安排财产的分配。」
 
 这是他雷打不动的开场白，意在给人这样一种印象：他是经过长期深思熟虑才达到眼下这个心境的，而立遗嘱乃是一桩严肃的大事，一个人一辈子兴许才郑重其事地做上一两回。
 
@@ -262,15 +272,16 @@ He threw it across to his solicitor.
 “I do not know whether you have seen this?”
 
 ===Chinese===
+
 杰克点了点头。
 
-“很好，将军。”他说，“您有草稿吗？”
+「很好，将军。」他说，「您有草稿吗？」
 
-“我没什么草稿。”对方厉声道，“我有一份已经拟好的遗嘱，这儿是抄件。”
+「我没什么草稿。」对方厉声道，「我有一份已经拟好的遗嘱，这儿是抄件。」
 
 他把它丢给自己的律师。
 
-“不知道你见过这份没有？”
+「不知道你见过这份没有？」
 
 ===Original===
 “I think I have one in my bag,” said Jack.
@@ -284,15 +295,16 @@ The General stared.
 “Do not be impertinent, young man,” he said ominously.
 
 ===Chinese===
-“我想我包里就有一份。”杰克说。
 
-“你把我这份遗嘱装在包里到处跑，到底是什么意思？”对方咆哮道。
+「我想我包里就有一份。」杰克说。
 
-“我只想到这么个地方。”年轻人不慌不忙地说，“总不见得您愿意我把它揣在裤兜里到处走吧？”
+「你把我这份遗嘱装在包里到处跑，到底是什么意思？」对方咆哮道。
+
+「我只想到这么个地方。」年轻人不慌不忙地说，「总不见得您愿意我把它揣在裤兜里到处走吧？」
 
 将军瞪着他。
 
-“放规矩点，年轻人。”他不祥地警告道。
+「放规矩点，年轻人。」他不祥地警告道。
 
 ===Original===
 It was not a good beginning, but Jack knew that every method had been tried, from the sycophantic to the pompous, but none had succeeded, and the end of all endeavours, so far as the solicitors were concerned, had been the closing of their association with the General’s estate.
@@ -304,11 +316,12 @@ He was rather a valuable client if he could only be retained. No human solicitor
 Jack, with a sheet of paper and a pencil, nodded and noted the fact.
 
 ===Chinese===
+
 开局不妙，但杰克知道，从阿谀奉承到装腔作势，什么法子都有人试过了，无一成功，而就历届律师而言，一切努力的下场，都是与将军的产业一拍两散。
 
 这位主顾要是留得住，油水着实可观。只可惜还没有哪位人类律师找到过留住他的法子。
 
-“好吧。”将军终于开口，“现在请把我的意愿一字不差地记下来，照着拟成遗嘱。第一，我撤销此前所有遗嘱。”
+「好吧。」将军终于开口，「现在请把我的意愿一字不差地记下来，照着拟成遗嘱。第一，我撤销此前所有遗嘱。」
 
 杰克拿过一张纸、一支铅笔，点点头，记下了这一条。
 
@@ -322,11 +335,12 @@ The old sinner declaimed this with relish.
 Jack might have asked in what way the old man expected to get even with the offending Government by denying support to all institutions designed to help the poor, but wisely kept the question in the background.
 
 ===Chinese===
-“第二，你要给我保证，我一分钱也不许落到桑德尔博士（Dr. Sundle）的流浪狗之家。那家伙对我无礼，再说我本来就讨厌狗。我的钱一个子儿也不许捐给任何医院或任何慈善机构。”
+
+「第二，你要给我保证，我一分钱也不许落到桑德尔博士（Dr. Sundle）的流浪狗之家。那家伙对我无礼，再说我本来就讨厌狗。我的钱一个子儿也不许捐给任何医院或任何慈善机构。」
 
 老家伙咂着滋味，慷慨陈词。
 
-“我本来打算给一家医院基金留下一大笔钱，”他解释道，“可这该死的政府干了那些事之后——”
+「我本来打算给一家医院基金留下一大笔钱，」他解释道，「可这该死的政府干了那些事之后——」
 
 杰克本可以问一句：断了对一切济贫机构的捐助，老头儿打算怎样跟那得罪他的政府算账？但他明智地把这个问题咽了回去。
 
@@ -338,11 +352,12 @@ The old man spoke slowly, emphatically, thumping the table with every other word
 “A hundred pounds to the Army Temperance Association, though I think it is a jackass of an institution. A hundred pounds to the Soldiers’ Home at Aldershot, and a thousand pounds if they make it nonsectarian.” He grinned and added: “It will be Church of England to everlasting doomsday, so that money’s safe! And,” he added, “no money to the Cottage Hospital here﻿—do not let that bequest creep in. That stupid maniac of a doctor﻿—I forget his beastly name﻿—led the agitation for opening a right-o’-way across my estate. I will ‘right-o’-way’ him!” he said viciously.
 
 ===Chinese===
-“任何慈善机构都不给。”
+
+「任何慈善机构都不给。」
 
 老头儿说得又慢又重，说一个词便拍一下桌子。
 
-“给陆军禁酒协会一百镑——不过依我看那是个蠢驴机构。给奥尔德肖特（Aldershot）的军人之家一百镑，要是他们肯改成不限教派，就给一千镑。”他咧嘴一笑，补充道：“他们到世界末日也改不掉英国国教的牌子，所以那一千镑稳当着呢！还有，”他接着说，“本地这所乡村医院一个子儿也不给——别让那份遗赠混进来。那个蠢货疯子医生——我忘了他那鬼名字——带头鼓噪，要在我庄园里开一条通行路。我倒要‘通行’他一下！”他狠狠地说。
+「给陆军禁酒协会一百镑——不过依我看那是个蠢驴机构。给奥尔德肖特（Aldershot）的军人之家一百镑，要是他们肯改成不限教派，就给一千镑。」他咧嘴一笑，补充道：「他们到世界末日也改不掉英国国教的牌子，所以那一千镑稳当着呢！还有，」他接着说，「本地这所乡村医院一个子儿也不给——别让那份遗赠混进来。那个蠢货疯子医生——我忘了他那鬼名字——带头鼓噪，要在我庄园里开一条通行路。我倒要『通行』他一下！」他狠狠地说。
 
 ===Original===
 He spent half an hour specifying the people who were not to benefit by his will, and the total amount of his reluctant bequests during that period did not exceed a thousand pounds.
@@ -354,13 +369,14 @@ When he had finished he stared hopelessly at the young lawyer, and a momentary g
 “I know a friend of your nephew.”
 
 ===Chinese===
+
 他花了半个钟头，把不得从遗嘱中受益的人一一数了个遍，这期间他勉强施舍的遗赠加起来，总共没超过一千镑。
 
 数完了，他绝望地瞪着年轻律师，那双苍老而冷酷的蓝眼睛里闪过一丝转瞬即逝的笑意。
 
-“我想咱们已经把所有人都打发掉了，”他说，“却什么也没打发掉。你认识我侄子吗？”他突然问。
+「我想咱们已经把所有人都打发掉了，」他说，「却什么也没打发掉。你认识我侄子吗？」他突然问。
 
-“我认识您侄子的一个朋友。”
+「我认识您侄子的一个朋友。」
 
 ===Original===
 “Are you related to that grinning idiot Leslie Frankfort?” roared the old man.
@@ -374,15 +390,16 @@ When he had finished he stared hopelessly at the young lawyer, and a momentary g
 “I have never met people to say ‘how do you do?’ and that sort of thing,” protested the old man with a snort. “What sort of fellow do you think he is?” he asked after a pause.
 
 ===Chinese===
-“你跟那个咧嘴傻笑的蠢货莱斯利·弗兰克福特沾亲带故吗？”老头儿吼道。
 
-“他是我兄弟。”对方平静地说。
+「你跟那个咧嘴傻笑的蠢货莱斯利·弗兰克福特沾亲带故吗？」老头儿吼道。
 
-“哼。”将军说，“我就说我认得这张脸。你见过吉尔伯特·斯坦德顿吗？”他突然问。
+「他是我兄弟。」对方平静地说。
 
-“见过一两面。”杰克·弗兰克福特漫不经心地说，“就像人们相互认识那样，无非说声‘您好’之类。”
+「哼。」将军说，「我就说我认得这张脸。你见过吉尔伯特·斯坦德顿吗？」他突然问。
 
-“我见人从来不为说声‘您好’之类。”老头儿哼了一声，抗议道。顿了顿，他又问：“你觉得他是个什么样的人？”
+「见过一两面。」杰克·弗兰克福特漫不经心地说，「就像人们相互认识那样，无非说声『您好』之类。」
+
+「我见人从来不为说声『您好』之类。」老头儿哼了一声，抗议道。顿了顿，他又问：「你觉得他是个什么样的人？」
 
 ===Original===
 The injunction of Leslie to “say a good word for Gilbert” came to the young man’s mind.
@@ -396,15 +413,16 @@ The old man glowered at him.
 “That I can well believe,” thought Jack, but did not give utterance to his thought.
 
 ===Chinese===
-年轻人想起莱斯利“替吉尔伯特说句好话”的嘱托。
 
-“我觉得他是个相当正派的人，”他说，“只是有些内敛，还有点冷淡矜持。”
+年轻人想起莱斯利「替吉尔伯特说句好话」的嘱托。
+
+「我觉得他是个相当正派的人，」他说，「只是有些内敛，还有点冷淡矜持。」
 
 老头儿狠狠瞪了他一眼。
 
-“我侄子冷淡矜持？”他厉声道，“他当然矜持。你以为斯坦德顿家的人，是谁想沾就能沾的光吗？先生，我们家族里可没有张三气、李四气、王二麻子气。我们全家个个矜持，感谢上帝！我是你这辈子见过的最矜持的人。”
+「我侄子冷淡矜持？」他厉声道，「他当然矜持。你以为斯坦德顿家的人，是谁想沾就能沾的光吗？先生，我们家族里可没有张三气、李四气、王二麻子气。我们全家个个矜持，感谢上帝！我是你这辈子见过的最矜持的人。」
 
-“这个我完全信。”杰克心想，却没有说出口。
+「这个我完全信。」杰克心想，却没有说出口。
 
 ===Original===
 Instead he pursued the subject in his own cunning way.
@@ -418,21 +436,23 @@ Jack shrugged his shoulders.
 “Well, he makes no great show, does not attempt to keep any particular place in London Society. In fact, he treats Society as though he were superior to it.”
 
 ===Chinese===
+
 他转而用自己的狡黠办法，继续深挖这个话题。
 
-“他是那种人，”他一脸无辜地说，“依我看，钱花在他身上多少有些白费。”
+「他是那种人，」他一脸无辜地说，「依我看，钱花在他身上多少有些白费。」
 
-“为什么？”将军的火气直往上撞。
+「为什么？」将军的火气直往上撞。
 
 杰克耸了耸肩。
 
-“这个嘛，他从不讲排场，也不想在伦敦社交界里占什么地位。实际上，他对社交界的态度，仿佛他比它还高一等。”
+「这个嘛，他从不讲排场，也不想在伦敦社交界里占什么地位。实际上，他对社交界的态度，仿佛他比它还高一等。」
 
 ===Original===
 “And so he is,” growled the General, “we are all superior to Society. Do you think, sir, that I care a damn about any of the people in this county? Do you think I am impressed by my Lord of High Towers and my Lady of the Grange, and the various upstart parvenu aristocrats that swarm over this country like﻿—like﻿—field mice? No sir! And I trust my nephew is in the same mind. Society as it is at present constituted is not worth that!” He snapped his fingers in Jack’s impassive face. “That settles it,” said the General with decision. He pointed his finger at the notes which the other was taking. “The residue of my property I leave to Gilbert Standerton. Make a note of that.”
 
 ===Chinese===
-“他本来就更高等。”将军低吼道，“我们个个都比社交界高等。先生，你以为我会在乎本郡的任何人吗？你以为我那位高塔勋爵、那位庄园夫人，还有那些像——像——像田鼠一样满国乱窜的暴发户新贵族，能唬得住我吗？不，先生！我相信我侄子也是一样的想法。如今这副模样的社交界，值不了这个！”他在杰克毫无表情的脸前打了个响指。“就这么定了。”将军斩钉截铁地说。他指着对方正在记的笔记。“我的财产余数遗赠给吉尔伯特·斯坦德顿。记下来。”
+
+「他本来就更高等。」将军低吼道，「我们个个都比社交界高等。先生，你以为我会在乎本郡的任何人吗？你以为我那位高塔勋爵、那位庄园夫人，还有那些像——像——像田鼠一样满国乱窜的暴发户新贵族，能唬得住我吗？不，先生！我相信我侄子也是一样的想法。如今这副模样的社交界，值不了这个！」他在杰克毫无表情的脸前打了个响指。「就这么定了。」将军斩钉截铁地说。他指着对方正在记的笔记。「我的财产余数遗赠给吉尔伯特·斯坦德顿。记下来。」
 
 ===Original===
 Twice had he uttered the same words in his lifetime, and twice had he changed his mind. It might well be that he would change his mind again. If the reputation he bore was justified, the morning would find him in another frame of mind.
@@ -450,19 +470,20 @@ Twice had he uttered the same words in his lifetime, and twice had he changed hi
 “At twenty to one,” said Jack sweetly, and was pleased with himself all the way back to the hotel.
 
 ===Chinese===
+
 这话他这辈子已经说过两回，也改过两回主意。他完全可能再改主意。倘若他素有的名声名不虚传，到了明早，他的心思又会是另一副样子。
 
-“明天别走。”临别时他说，“吃早饭的时候把草稿给我带来。”
+「明天别走。」临别时他说，「吃早饭的时候把草稿给我带来。」
 
-“几点？”杰克客气地问。
+「几点？」杰克客气地问。
 
-“吃早饭的时候。”老头儿吼道。
+「吃早饭的时候。」老头儿吼道。
 
-“那您吃早饭是几点？”
+「那您吃早饭是几点？」
 
-“跟所有文明人一样的钟点。”将军厉声说，“一点差二十五分。看在老天的份上，你几点吃早饭？”
+「跟所有文明人一样的钟点。」将军厉声说，「一点差二十五分。看在老天的份上，你几点吃早饭？」
 
-“一点差二十分。”杰克甜甜地答道，回旅馆的一路上心里美滋滋的。
+「一点差二十分。」杰克甜甜地答道，回旅馆的一路上心里美滋滋的。
 
 ===Original===
 He did not see his train companion that night, but met him at breakfast the next morning at the Christian hour of half-past eight.
@@ -486,11 +507,12 @@ Returning to The Residency, Jack Frankfort found with surprise that the old man 
 It was all to Gilbert’s advantage that the lawyer persisted in demanding the restoration of the dispensary bequest. In the end the General cut out every bequest in the will, and in the shortest document which he had ever signed bequeathed the whole of his property, movable and immovable, to “my dear nephew” absolutely.
 
 ===Chinese===
+
 回到「官邸」，杰克·弗兰克福特惊讶地发现，老头儿一夜之间竟没有改主意。他还是原先那套想法，而且似乎更加坚决了。的确，杰克费了九牛二虎之力，才拦住他没把捐给北方一家施诊所的那可怜的一百镑遗赠划掉。
 
-“钱就该一个子儿不落地留在家里。”将军简短地说，“像这样一百一百地零散撒出去，成何体统，这是给人拖后腿。我看他也不见得这几年就经手这笔钱，可是‘未雨绸缪’，先生，这是我们家族的座右铭。”
+「钱就该一个子儿不落地留在家里。」将军简短地说，「像这样一百一百地零散撒出去，成何体统，这是给人拖后腿。我看他也不见得这几年就经手这笔钱，可是『未雨绸缪』，先生，这是我们家族的座右铭。」
 
-律师执意要求恢复施诊所那笔遗赠，结果反倒全便宜了吉尔伯特。将军最后索性把遗嘱里的遗赠一笔一笔全删了，在他此生签过的最短的一份文件里，把全部动产不动产一概无条件遗赠给“我亲爱的侄子”。
+律师执意要求恢复施诊所那笔遗赠，结果反倒全便宜了吉尔伯特。将军最后索性把遗嘱里的遗赠一笔一笔全删了，在他此生签过的最短的一份文件里，把全部动产不动产一概无条件遗赠给「我亲爱的侄子」。
 
 ===Original===
 “He is married isn’t he?” he asked.
@@ -506,17 +528,18 @@ It was all to Gilbert’s advantage that the lawyer persisted in demanding the r
 “I believe she is.”
 
 ===Chinese===
-“他结了婚的，是吧？”他问。
 
-“我想是结了。”杰克·弗兰克福特说。
+「他结了婚的，是吧？」他问。
 
-“你想！你想有什么用？”老头儿抗议道，“你是我的律师，你的本分就是把什么都打听清楚。去查清他结没结婚，太太是谁，什么出身，然后请他们上来吃晚饭。”
+「我想是结了。」杰克·弗兰克福特说。
 
-“什么时候？”律师吓了一跳。
+「你想！你想有什么用？」老头儿抗议道，「你是我的律师，你的本分就是把什么都打听清楚。去查清他结没结婚，太太是谁，什么出身，然后请他们上来吃晚饭。」
 
-“今晚。”老头儿说，“有个人要从约克郡（Yorkshire）下来看我，我的医生；咱们凑一桌热闹热闹。她漂亮吗？”
+「什么时候？」律师吓了一跳。
 
-“我想是漂亮的。”
+「今晚。」老头儿说，「有个人要从约克郡（Yorkshire）下来看我，我的医生；咱们凑一桌热闹热闹。她漂亮吗？」
+
+「我想是漂亮的。」
 
 ===Original===
 Jack hesitated, for he was honestly in doubt. He knew very little about Gilbert Standerton or his affairs.
@@ -532,9 +555,10 @@ Gilbert’s remained on the hall table, for he had not been home the previous ni
 The tear-reddened eyes of the girl offered eloquent testimony to the interest she displayed in his movements.
 
 ===Chinese===
+
 杰克迟疑了，他是真心没底。他对吉尔伯特·斯坦德顿其人其事都知之甚少。
 
-“要是她漂亮，又是个大家闺秀，”老将军慢条斯理地说，“我就另行给她置一份产业。”
+「要是她漂亮，又是个大家闺秀，」老将军慢条斯理地说，「我就另行给她置一份产业。」
 
 杰克的心往下一沉。这岂不意味着又要立一份遗嘱？不管吉凶如何，电报已经拍出去了。
 

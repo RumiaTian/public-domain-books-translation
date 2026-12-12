@@ -112,8 +112,6 @@ It was with feelings of distinct relief that he heard Mr. Seymour express to an
 
 他听见西摩先生对另一位老师宣称，要赶十二点一刻的火车进城，心中顿觉宽慰不已。这意味着，西摩先生不会在场看着他动笔做《霍尔与奈特》。只要运气不与他作对到极点，巴宾顿大可指望这桩罚课被照单全收、不问一句。他已未雨绸缪，连夜把习题赶完——彼得森与詹金斯出力相助，另有一位看上去当真心代数如命的怪人加盟，以匪夷所思的速度解出二十题中的十题，报酬是两本小说（赊账）和一顿茶点（改日兑现）。他自己则打算赶一点半的车，时间宽裕地进城。彼得森已应承点名时代他应到——这是一项精细的手术，长期历练已使他——一如宿舍里许多低年级成员——练就颇为不俗的造诣。
 
----
-
 ===Original===
 
 It would be pleasant for a conscientious historian to be able to say that the one-thirty broke down just outside Victoria, and that Babington arrived at the theatre at the precise moment when the curtain fell and the gratified audience began to stream out. But truth, though it crush me. The one-thirty was so punctual that one might have thought that it belonged to a line other than the line to which it did belong. From Victoria to Charing Cross is a journey that occupies no considerable time, and Babington found himself at his destination with five minutes to wait. At twenty past his cousin arrived, and they made their way to the theatre. A brief skirmish with a liveried menial in the lobby, and they were in their seats.
@@ -265,8 +263,6 @@ Mr. Seymour smiled. Possibly from gratification.
 「我觉得第一幕结尾那段戏真是妙极了。」巴宾顿说。
 
 西摩先生莞尔一笑。或许是心中得意。
-
----
 
 ===Original===
 

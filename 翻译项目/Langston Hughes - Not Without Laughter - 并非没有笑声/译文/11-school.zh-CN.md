@@ -88,8 +88,6 @@ Still they managed to spend a half-day twanging at the old instrument, with Sand
 
 话虽这么说，爷儿俩还是在这把旧琴上叮叮咚咚弹了半天，桑迪憋着劲儿要学会一支简单的曲子。
 
----
-
 ===Original===
 The sunny August mornings had become September mornings, and most of Aunt Hager’s “white folks” had returned from their vacations; her kitchen was once more a daily laundry. Great boilers of clothes steamed on the stove and, beside the clothes, pans of apple juice boiled to jelly, and the peelings of peaches simmered to jam.
 

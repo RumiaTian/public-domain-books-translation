@@ -10,9 +10,9 @@ The two older men were seated before a huge eighty-inch three-dimensional televi
 "There can't be anyone in the room, because of radiation burns," explained Arcot, junior. "We could have surrounded the thing with relux, but then you couldn't have seen what's going on.
 
 ===Chinese===
-两周后，罗伯特·阿科特博士（Robert Arcot）和他老朋友、横贯大陆航空公司总裁阿瑟·莫里（Arthur Morey），终于受邀前来观看他们的儿子们一直在研究的东西。
+两周后，罗伯特·阿科特博士（Robert Arcot）和他老朋友、跨洲航空公司总裁阿瑟·莫里（Arthur Morey），终于受邀前来观看他们的儿子们一直在研究的东西。
 
-演示将在横贯大陆大厦地下室的辐射实验室进行。阿科特、韦德（Wade）、莫里和富勒（Fuller）把设备从佛蒙特州的乡间别墅搬来，安置在一间用于辐射实验的、衬有厚重屏蔽层的密封式实验舱中。
+演示将在跨洲航空大厦地下室的辐射实验室进行。阿科特、韦德（Wade）、莫里和富勒（Fuller）把设备从佛蒙特州的乡间别墅搬来，安置在一间用于辐射实验的、衬有厚重屏蔽层的密封式实验舱中。
 
 两位年长者坐在一个巨大的八十英寸三维电视屏幕前，位置比实际演示地点高出了好几层。
 
@@ -32,7 +32,7 @@ Arcot moved a switch on the control panel. Far below them, a heavy relay slammed
 
 他按下一个开关。摄像机开始运转，屏幕亮了起来。
 
-屏幕上显示一张厚重的桌子，桌上安装着一台小型投影仪，看起来像探照灯，几根粗电缆接入其中。投影仪的光路前方是一个大型光金属坩埚，坩埚外围着一圈反光金属环，还有一系列反光金属尖端对准坩埚内部。这些尖端和环圈都已接地。坩埚内放着一小块日冕金属锭，这种来自金星的金属坚硬强韧，熔点为两千五百摄氏度，沸点超过四千度。坩埚完全封闭在一个大型光金属外壳内，外壳内壁背向投影仪的一侧衬有粗糙处理过的反光金属。
+屏幕上显示一张厚重的桌子，桌上安装着一台小型投影仪，看起来像探照灯，几根粗电缆接入其中。投影仪的光路前方是一个大型光金属坩埚，坩埚外围着一圈反光金属环，还有一系列反光金属尖端对准坩埚内部。这些尖端和环圈都已接地。坩埚内放着一小块科罗尼金属（coronium）锭，这种来自金星的金属坚硬强韧，熔点为两千五百摄氏度，沸点超过四千度。坩埚完全封闭在一个大型光金属外壳内，外壳内壁背向投影仪的一侧衬有粗糙处理过的反光金属。
 
 阿科特在控制面板上扳动一个开关。在他们下方很远处，一个沉重的继电器猛然接通，突然一道明亮的蓝白色实心光束从投影仪射出，光束如此耀眼，整个屏幕都被强烈光芒照亮，观众们觉得自己几乎能感受到热量。
 
@@ -46,9 +46,9 @@ The crucible was filled now with a mass of molten metal that glowed intensely wh
 For perhaps ten seconds this went on, then suddenly a new factor was added to the performance. There was a sudden crashing arc and a blaze of blue flame that swept in a cyclonic twisting motion inside the crucible. The blaze of the arc, the intense brilliance of the incandescent metal, and the weird light of the beam of radiation shifted in a fantastic play of colors. It made a strange and impressive scene.
 
 ===Chinese===
-光束穿透了光金属外壳和日冕金属棒，却被反光金属内衬阻挡了。由于表面粗糙，内衬吸收了百分之九十九以上击中它的射线。
+光束穿透了光金属外壳和科罗尼金属棒，却被反光金属内衬阻挡了。由于表面粗糙，内衬吸收了百分之九十九以上击中它的射线。
 
-日冕金属棒迅速变红、变橙、变黄、变白，然后突然塌陷，在坩埚底部化为一滩熔融金属。
+科罗尼金属棒迅速变红、变橙、变黄、变白，然后突然塌陷，在坩埚底部化为一滩熔融金属。
 
 坩埚中现在充满了炽热的白色熔融金属，剧烈翻腾。缓缓升起的蒸汽说明金属正在快速沸腾，而蒸汽的回落则表明温度太高，无法让它们保持热度——热量辐射得太快了。
 
@@ -80,7 +80,7 @@ As soon as the connections were completed, the robot backed swiftly out of the r
 ===Chinese===
 小莫里正在操作机械手的控制器。屏幕上，一台机器沿着履带驶入，搬起光金属外壳及其内容物运走了。
 
-一分钟后，它带着一个大型电磁铁和一块反光金属板回来了，板上连接着一对巨大的银质母线。反光金属板被安置在投影仪正前方的支架上，大型电磁铁则安装在反光金属板正后方。电磁铁引线已接好，一个由两个直角相交的环形线圈组成的线圈组——封装在贴合形状的反光金属外壳中——已经连接到反光金属板的重载端子上。一个电流表和一个粗重的日冕金属导线线圈与线圈组串联，一个千伏电压表并联在反光金属板的端子两端。
+一分钟后，它带着一个大型电磁铁和一块反光金属板回来了，板上连接着一对巨大的银质母线。反光金属板被安置在投影仪正前方的支架上，大型电磁铁则安装在反光金属板正后方。电磁铁引线已接好，一个由两个直角相交的环形线圈组成的线圈组——封装在贴合形状的反光金属外壳中——已经连接到反光金属板的重载端子上。一个电流表和一个粗重的科罗尼金属导线线圈与线圈组串联，一个千伏电压表并联在反光金属板的端子两端。
 
 一旦连接完成，机器人迅速退出了房间。阿科特接通了电磁铁和射线投影仪的电源。立刻，千伏电压表指针出现了急剧偏转。
 
@@ -108,9 +108,9 @@ A relay snapped, and instantly the ammeter jumped to read 4500 amperes. The volt
 He paused a moment to make slight adjustments in the controls, then turned his attention back to the screen.
 
 ===Chinese===
-继电器咔嗒一声，电流表立刻跳升至四千五百安培的读数。电压表微微一跳，然后保持稳定。粗重的日冕金属弹簧变热，开始发出暗淡的光，而电流表因电阻增大而略微下降。反光金属板稍有冷却，电压表保持稳定。
+继电器咔嗒一声，电流表立刻跳升至四千五百安培的读数。电压表微微一跳，然后保持稳定。粗重的科罗尼金属弹簧变热，开始发出暗淡的光，而电流表因电阻增大而略微下降。反光金属板稍有冷却，电压表保持稳定。
 
-"你们看到的线圈正在储存流入其中的能量，"阿科特解释道，"注意日冕金属电阻器的电阻在增加，但除此之外反电动势几乎没有增大。能量来自击中偏振反光金属板的射线，由此产生电流。"
+"你们看到的线圈正在储存流入其中的能量，"阿科特解释道，"注意科罗尼金属电阻器的电阻在增加，但除此之外反电动势几乎没有增大。能量来自击中偏振反光金属板的射线，由此产生电流。"
 
 他暂停片刻，对控制装置做了些微调整，然后将注意力转回屏幕。
 
@@ -126,7 +126,7 @@ Indeed, the space within the twin coils was rapidly growing dark; it was darkeni
 ===Chinese===
 千伏电压表仍指向二十。
 
-"两千伏下四千五百安培，"老阿科特轻声说，"这些能量到哪里去了？"
+"两万伏下四千五百安培，"老阿科特轻声说，"这些能量到哪里去了？"
 
 "看看环形线圈直角内部的空间，"小阿科特说，"尽管电离空气发出强烈的光芒，那里面却越来越暗了。"
 
@@ -142,7 +142,7 @@ Indeed, the space within the twin coils was rapidly growing dark; it was darkeni
 ===Chinese===
 "根据仪表读数，"小阿科特说，"我们已经在这个线圈中储存了一万五千千瓦时的能量，而且似乎没有我们能装入的上限。单凭它所含的能量，按每千瓦时四分之一美分计算，这个线圈现在就值大约四十美元。"
 
-"我使用的功率还远远达不到这个装置能输出的最大功率。看好了。"他扳动另一个开关，短路了日冕金属电阻器和电流表，让电流直接从极板流入线圈。
+"我使用的功率还远远达不到这个装置能输出的最大功率。看好了。"他扳动另一个开关，短路了科罗尼金属电阻器和电流表，让电流直接从极板流入线圈。
 
 "我无法直接读取这个数据，"他解释道，"但那个房间里磁场的间接读数显示，电流接近*一亿安培*！"
 
@@ -216,7 +216,7 @@ At last, the elder Mr. Morey settled back and looked vacantly at the ceiling. Th
 "I hate to interrupt your exuberance," said the elder Dr. Arcot, "but I should like to know the name of this remarkable ship."
 
 ===Chinese===
-最终，老莫里先生向后一靠，茫然地望着天花板。他们现在坐在横贯大陆航空公司的会议室里。
+最终，老莫里先生向后一靠，茫然地望着天花板。他们现在坐在跨洲航空公司的会议室里。
 
 "好了，孩子们，"莫里先生说，"老样子，我处于不得不同意的境地。我也许可以拒绝资助，但你们可以把那些小玩意儿中的任何一个卖到将近十亿美元，然后自己资助远征；或者你们可以凭借自己的名声公开筹集资金。"他停顿了一下。"不过，比起钱，我更担心的是你们的安全。"又是一阵漫长的沉默，然后他朝四个年轻人微微一笑。
 

@@ -52,7 +52,8 @@ In an attempt to create a diversion, Gharlane released the zone of compulsion wh
 “It is true that your operations as Lo Sung of Uighar were not constrained. As Mithridates of Pontus﻿—as Sulla, Marius, and Nero of Rome﻿—as Hannibal of Carthage﻿—as those self-effacing wights Alcixerxes of Greece and Menocoptes of Egypt﻿—as Genghis Khan and Attila and the Kaiser and Mussolini and Hitler and the Tyrant of Asia﻿—you were allowed to do as you pleased. Similar activities upon Rigel Four, Velantia, Palain Seven, and elsewhere were also allowed to proceed without effective opposition. With the appearance of Virgil Samms, however, the time arrived to put an end to your customary pernicious, obstructive, and destructive activities. I therefore interposed a barrier between you and those who would otherwise be completely defenseless against you.”
 
 ===Chinese===
-「诚然，你顶着回鹘的罗松（Lo Sung of Uighar）之名行事时，未受丝毫钳制。顶着本都的米特拉达梯（Mithridates of Pontus）之名——顶着罗马的苏拉、马略与尼禄之名——顶着迦太基的汉尼拔之名——顶着希腊的阿尔西克塞斯（Alcixerxes）与埃及的梅诺科普特斯（Menocoptes）那两位不事声张的隐士之名——顶着成吉思汗、阿提拉、德皇、墨索里尼、希特勒与亚洲暴君之名——你都获准为所欲为。你在参宿七四号星（Rigel Four）、维兰提亚（Velantia）、帕兰七号星（Palain Seven）以及其他各处的类似作为，也同样未遭有效的阻击。然而，随着维吉尔·萨姆斯（Virgil Samms）的登场，终结你那习以为常的毒害、梗阻与破坏行径的时辰到了。于是，我在你与那些否则全无御敌之力的对象之间，筑起了一道屏障。」
+
+「诚然，你顶着回鹘的罗松（Lo Sung of Uighar）之名行事时，未受丝毫钳制。顶着本都的米特拉达梯（Mithridates of Pontus）之名——顶着罗马的苏拉、马略与尼禄之名——顶着迦太基的汉尼拔之名——顶着希腊的阿尔西克塞斯（Alcixerxes）与埃及的梅诺科普特斯（Menocoptes）那两位不事声张的隐士之名——顶着成吉思汗、阿提拉、德皇、墨索里尼、希特勒与亚洲的僭主（Tyrant of Asia）之名——你都获准为所欲为。你在参宿七四号星（Rigel Four）、维兰提亚（Velantia）、帕兰七号星（Palain Seven）以及其他各处的类似作为，也同样未遭有效的阻击。然而，随着维吉尔·萨姆斯（Virgil Samms）的登场，终结你那习以为常的毒害、梗阻与破坏行径的时辰到了。于是，我在你与那些否则全无御敌之力的对象之间，筑起了一道屏障。」
 
 ===Original===
 “But why now? Why not thousands of cycles ago? And why Virgil Samms?”
@@ -154,9 +155,8 @@ Then silence; and waiting. Minutes? Or days? Or weeks? Who can tell? What does t
 Then Drounli arrived; arrived in the instant of his leaving the Hill﻿—what matters even intergalactic distance to the speed of thought? He fused his mind with those of the three other Molders of Civilization. The massed and united mind of Arisia, poised and ready, awaiting only his coming, launched itself through space. That tremendous, that theretofore unknown concentration of mental force arrived at Eddore’s outer screen in practically the same instant as did the entity that was Gharlane. The Eddorian, however, went through without opposition; the Arisians did not.
 
 ===Chinese===
-随后德劳恩利到了；离开「山丘」的同一瞬便已抵达——对思维的速度而言，星系际的距离又算得了什么？他与其他三位文明塑造者（Molders of Civilization）的心智融合为一。阿里西亚集结如一的群体心智，早已屏息待命，只候他驾临，随即穿越太空进击。那股磅礴的、前所未见的心智伟力凝聚体，与加兰恩这个存在体几乎同抵埃德沃尔的外层力屏。只不过，那埃德沃尔人畅行无阻地穿了过去；阿里西亚人却没有。
 
----
+随后德劳恩利到了；离开「山丘」的同一瞬便已抵达——对思维的速度而言，星系际的距离又算得了什么？他与其他三位文明塑造者（Molders of Civilization）的心智融合为一。阿里西亚集结如一的群体心智，早已屏息待命，只候他驾临，随即穿越太空进击。那股磅礴的、前所未见的心智伟力凝聚体，与加兰恩这个存在体几乎同抵埃德沃尔的外层力屏。只不过，那埃德沃尔人畅行无阻地穿了过去；阿里西亚人却没有。
 
 ===Original===
 Some two thousand million years ago, when the Coalescence occurred﻿—the event which was to make each of the two interpassing galaxies teem with planets﻿—the Arisians were already an ancient race; so ancient that they were even then independent of the chance formation of planets. The Eddorians, it is believed, were older still. The Arisians were native to this, our normal space-time continuum; the Eddorians were not.
@@ -270,9 +270,8 @@ While that stage was still in the future Virgil Samms appeared, and all Arisia k
 Gharlane, as has been intimated, constructed a supposedly irresistible weapon and attacked his Arisian blocker, with results already told. At that failure Gharlane knew that there was something terribly amiss; that it had been amiss for over two thousand million Tellurian years. Really alarmed for the first time in his long life, he flashed back to Eddore; to warn his fellows and to take counsel with them as to what should be done. And the massed and integrated force of all Arisia was only an instant behind him.
 
 ===Chinese===
-正如前文所暗示，加兰恩造了一件号称无可抗拒的兵器，向他那位阿里西亚封堵者发起攻击，结果已如前述。那一败，令加兰恩明白出了天大的蹊跷；这蹊跷已经出了二十多亿特勒西亚年。他在漫长生涯中头一次真正惊慌起来，电射般返回埃德沃尔，去警醒同伙、共商对策。而全阿里西亚集结整合的大军，只落后他一瞬。
 
----
+正如前文所暗示，加兰恩造了一件号称无可抗拒的兵器，向他那位阿里西亚封堵者发起攻击，结果已如前述。那一败，令加兰恩明白出了天大的蹊跷；这蹊跷已经出了二十多亿特勒西亚年。他在漫长生涯中头一次真正惊慌起来，电射般返回埃德沃尔，去警醒同伙、共商对策。而全阿里西亚集结整合的大军，只落后他一瞬。
 
 ===Original===
 Arisia struck Eddore’s outermost screen, and in the instant of impact that screen went down. And then, instantaneously and all unperceived by the planet’s defenders, the Arisian forces split. The Elders, including all the Molders, seized the Eddorian who had been handling that screen﻿—threw around him an impenetrable net of force﻿—yanked him out into intergalactic space.

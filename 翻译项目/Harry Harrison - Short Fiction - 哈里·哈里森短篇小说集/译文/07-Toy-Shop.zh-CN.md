@@ -8,7 +8,8 @@ Because there were few adults in the crowd, and Colonel “Biff” Hawton stood 
 Every eye was on him as he put the gaudy model rocketship on top of the table and stepped back. It was made of stamped metal and seemed as incapable of flying as a can of ham—which it very much resembled. Neither wings, propellors, nor jets broke through the painted surface. It rested on three rubber wheels and coming out through the bottom was a double strand of thin insulated wire. This white wire ran across the top of the black table and terminated in a control box in the demonstrator’s hand. An indicator light, a switch and a knob appeared to be the only controls.
 
 ===Chinese===
-围观的人里没几个成年人，而「比夫」霍顿上校（Colonel “Biff” Hawton）身高六英尺有余，因此演示的每一个细节他都看得一清二楚。孩子们——还有大半的家长——都瞪大了眼，看得目瞪口呆。比夫·霍顿见多识广，不会被这点玩意儿唬住。他留下来没走，是想弄清楚这小东西究竟靠什么花招动起来的。
+
+围观的人里没几个成年人，而「比夫」霍顿上校（Colonel 「Biff」 Hawton）身高六英尺有余，因此演示的每一个细节他都看得一清二楚。孩子们——还有大半的家长——都瞪大了眼，看得目瞪口呆。比夫·霍顿见多识广，不会被这点玩意儿唬住。他留下来没走，是想弄清楚这小东西究竟靠什么花招动起来的。
 
 「这一切在您的说明书里都解释得明明白白，」演示员说着，举起一本印得花里胡哨的小册子，翻到一张四色插图那一页。「大家都知道磁铁能吸起东西，我敢说你们甚至还知道，地球本身就是一个硕大无比的磁体——指南针之所以永远指着北方，就是这个道理。那么……这台原子奇迹太空波捕捉器（Atomic Wonder Space Wave Tapper）啊，就是攀在这些太空波上的。在我们周围，到处都是看不见的地球磁波，它们甚至径直穿过我们的身体。原子奇迹就骑在这些波上，就跟船骑在海浪上一个样。各位瞧好了……」
 
@@ -90,6 +91,9 @@ Biff Hawton sprang it at the next Thursday-night poker party. The gang were all 
 Only Teddy Kaner caught wise as the flight began. He was an amateur magician and spotted the gimmick at once. He kept silent with professional courtesy, and smiled ironically as the rest of the bunch grew silent one by one. The colonel was a good showman and he had set the scene well. He almost had them believing in the Space Wave Tapper before he was through. When the model had landed and he had switched it off he couldn’t stop them from crowding around the table.
 
 ===Chinese===
+
+---
+
 下一个周四晚上的扑克牌局上，比夫·霍顿把这玩意儿亮了出来。在场的一帮人全是搞导弹的，他添油加醋地把开场白做足，他们一阵叫好、一阵起哄。
 
 「让我把那张图抄下来吧，比夫，我那个新型号上正用得上一点这种磁波呢！」
@@ -160,6 +164,9 @@ This was the only time that poker was mentioned or even remembered that night. B
 “Then the problem is out of our hands and into theirs. All we have to do now is sit back and wait for results.”
 
 ===Chinese===
+
+---
+
 「我还是觉得这是桩馊主意，」年轻人说。「整整一个礼拜，站到扁平足都出来了，给方圆一千英里内每一个小兔崽子演示那些玩具飞船。然后把它们三块钱一个地卖掉，可这东西造起来，每个少说也得花上一百块。」
 
 「可你确确实实把那十个，都卖给了会对此感兴趣的人吧？」年长者问。

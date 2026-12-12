@@ -234,8 +234,6 @@ Hank nodded.
 「你若肯来，矿里无论出产什么，我情愿分你一半。可眼下事已至此，嗯，我琢磨着这事儿就算了吧。柯克，你有没有一丝一毫的可能，有朝一日不当你这个脑满肠肥的资本家？你那些股票，有没有哪只兴许会翻脸不认人？」
 「我看难。我虽然从没研究过股票这门学问，想必它们都是顶呱呱的金边证券。我这座小金矿虽比不得你那座，可它坚如磐石，还不附送热病和虫子。」
 
----
-
 ===Original===
 
 And now the goldmine had proved of less than rocklike solidity. The most gilt-edged of all the stocks had failed. The capitalist had become in one brief day the struggling artist.

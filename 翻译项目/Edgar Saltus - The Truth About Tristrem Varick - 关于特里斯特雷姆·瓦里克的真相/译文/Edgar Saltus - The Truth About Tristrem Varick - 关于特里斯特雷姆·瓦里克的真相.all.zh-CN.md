@@ -67,9 +67,9 @@ Boys are generous in their enthusiasms; they like bravery, they are not deaf to 
 
 Between the two lads, and despite the dissimilarity of their natures, or perhaps precisely on that account, there sprang up a warm friendship which propinquity cemented, for chance or the master had given them a room in common. At first, Tristrem fairly blinked at Weldon’s precocity, and Weldon, who was accustomed to be admired, took to Tristrem not unkindly on that account. But after a time Tristrem ceased to blink and began to lecture, not priggishly at all, but in a persuasive manner that was hard to resist. For Weldon was prone to get into difficulties, and equally prone to make the difficulties worse than they need have been. When cross-questioned he would decline to answer; it was a trick he had. Now Tristrem never got into difficulties, except with Latin prosody or a Greek root, and he was frank to a fault.
 ===Chinese===
-他的中学生涯是在康科德（Concord）度过的。初来乍到时，他活脱脱像个漂亮的姑娘，举止那样温文，天性又被人发现那样灵敏易感，于是他的教名立刻被缩短成了特里茜（Trissy）。可等到他升入四年级，这名字又给拉长回了原本的模样。这一变化是众议演化的结果。一天，恰与他一起闲荡的几个伙伴仓皇躲到栅栏后面，他却拦住了一匹脱缰的马，死死抓住缰绳，尽管最早那一下就把胳膊拽得脱了臼。又有一回，一个同学受了——看去分明是冤枉的——某种可怕的责罚，或许是抄五百行书，或是别的同样可怕的东西，特里斯特雷姆径直去找那位老师理论，说得那样在理，责罚竟得豁免。还有一次，一位助教问，法语里怎么没有字母 W，特里斯特雷姆答道：“因为滑铁卢（Waterloo）。”
+他的中学生涯是在康科德（Concord）度过的。初来乍到时，他活脱脱像个漂亮的姑娘，举止那样温文，天性又被人发现那样灵敏易感，于是他的教名立刻被缩短成了特里茜（Trissy）。可等到他升入四年级，这名字又给拉长回了原本的模样。这一变化是众议演化的结果。一天，恰与他一起闲荡的几个伙伴仓皇躲到栅栏后面，他却拦住了一匹脱缰的马，死死抓住缰绳，尽管最早那一下就把胳膊拽得脱了臼。又有一回，一个同学受了——看去分明是冤枉的——某种可怕的责罚，或许是抄五百行书，或是别的同样可怕的东西，特里斯特雷姆径直去找那位老师理论，说得那样在理，责罚竟得豁免。还有一次，一位助教问，法语里怎么没有字母 W，特里斯特雷姆答道：「因为滑铁卢（Waterloo）。」
 
-少年人的热情是慷慨的；他们喜欢勇敢，也不聋于机智，但比起一切别的品质来，他们最敬佩的或许还是公正。而特里斯特雷姆仿佛通体散发着公正。据说人人都有一种专擅的本领，或善或恶；而赋予特里斯特雷姆·瓦里克的那件本领，便是善于赏识。他天生是个仲裁人。起了争执，同学们自然而然求到他跟前，对他的裁断照单全收，毫无二话。等他升到高年级部（Upper School）所居的高处，圣保罗中学（St. Paul’s）里再没有哪个男孩比他更得人缘了。那时，他所在的那个班级——附带说一句，他在班上名次相当靠后——新添了一名插班生，一个顽劣早熟的男孩，已被别处两所学校开除过，据传他若再遭开除，日子就不好过了。他名叫罗亚尔·韦尔登（Royal Weldon）；在他的怀表上，在他小指戴的图章戒指上，他炫示着一幅繁复的纹章，纹章下方的铭词是 *Well done, Weldon*（干得漂亮，韦尔登）——据传这几个词是一位英王在战场上吼出来的，一边吼，一边册封了那位最早见诸史册的韦尔登。
+少年人的热情是慷慨的；他们喜欢勇敢，也不聋于机智，但比起一切别的品质来，他们最敬佩的或许还是公正。而特里斯特雷姆仿佛通体散发着公正。据说人人都有一种专擅的本领，或善或恶；而赋予特里斯特雷姆·瓦里克的那件本领，便是善于赏识。他天生是个仲裁人。起了争执，同学们自然而然求到他跟前，对他的裁断照单全收，毫无二话。等他升到高年级部（Upper School）所居的高处，圣保罗中学（St. Paul』s）里再没有哪个男孩比他更得人缘了。那时，他所在的那个班级——附带说一句，他在班上名次相当靠后——新添了一名插班生，一个顽劣早熟的男孩，已被别处两所学校开除过，据传他若再遭开除，日子就不好过了。他名叫罗亚尔·韦尔登（Royal Weldon）；在他的怀表上，在他小指戴的图章戒指上，他炫示着一幅繁复的纹章，纹章下方的铭词是 *Well done, Weldon*（干得漂亮，韦尔登）——据传这几个词是一位英王在战场上吼出来的，一边吼，一边册封了那位最早见诸史册的韦尔登。
 
 两个少年之间，尽管天性迥异——或者恰恰因为这个缘故——生出了热络的友情，而同室而居又把这友情焊牢：机缘也好，老师也好，反正给了他们一间合住的屋子。起初，特里斯特雷姆面对韦尔登的老成早慧简直只有眨眼的份儿，而惯于受人钦佩的韦尔登，也因此待特里斯特雷姆颇不恶。可过了一阵，特里斯特雷姆不再眨眼，开始规劝起来，毫无一丝道学气，用的是一种叫人难以抗拒的恳切口吻。因为韦尔登动辄惹麻烦，而且同样动辄把麻烦弄得比原本必要的更糟。受到盘问时，他便拒绝回答；那是他的一手绝活。特里斯特雷姆呢，除了拉丁诗律或希腊词根，从不惹什么麻烦，而且坦白得过了头。
 
@@ -80,11 +80,11 @@ Tristrem looked up from his task, and as he looked he heard the step of a tutor 
 
 When Tristrem stood up again, Weldon was sobered and very pale. “Tristrem﻿—” he began, but Tristrem interrupted him. “There, don’t say anything, and don’t do it again. Tomorrow you had better talk it over with the doctor.”
 ===Chinese===
-事情凑巧，有一天校长把特里斯特雷姆召了去。“亲爱的，”他说，“罗亚尔近来行事不太像样，是不是？”对此特里斯特雷姆没有作声。“他是个没娘的孩子，”校长接着说，“一个可怜的没娘的孩子。特里斯特雷姆，我愿你用自己的影响去劝劝他。除非他学好，否则我看得见的路只有一条——”特里斯特雷姆自己也是个没娘的孩子，但他勇敢地答道，愿意尽力而为。当天晚上，他正与那位奥古斯都时代的闷嘴葫芦——人称曼图亚诗人（the Bard of Mantua）的那位，想必是因为他生在一个叫安第斯（Andes）的村子——的陈词滥调缠斗，韦尔登进来了，带着一身烟酒气。他显然进过一趟城。
+事情凑巧，有一天校长把特里斯特雷姆召了去。「亲爱的，」他说，「罗亚尔近来行事不太像样，是不是？」对此特里斯特雷姆没有作声。「他是个没娘的孩子，」校长接着说，「一个可怜的没娘的孩子。特里斯特雷姆，我愿你用自己的影响去劝劝他。除非他学好，否则我看得见的路只有一条——」特里斯特雷姆自己也是个没娘的孩子，但他勇敢地答道，愿意尽力而为。当天晚上，他正与那位奥古斯都时代的闷嘴葫芦——人称曼图亚诗人（the Bard of Mantua）的那位，想必是因为他生在一个叫安第斯（Andes）的村子——的陈词滥调缠斗，韦尔登进来了，带着一身烟酒气。他显然进过一趟城。
 
 特里斯特雷姆从功课上抬起头来，一抬眼便听见走廊里助教的脚步声。他知道，倘若助教同韦尔登搭上话，明天韦尔登就得离校。转瞬之间，他已把韦尔登按坐在摊开的词典前面，又一转眼，他自己已跪在自己的床边。他头才刚一低下，门上便响起一记叩击，助教走了进来，看见跪着的人影，低声致歉，退了出去。
 
-待特里斯特雷姆重新站起来，韦尔登已经醒了酒，脸色惨白。“特里斯特雷姆——”他开口道，特里斯特雷姆却打断了他。“好了，什么都别说，也别再来一回。明天你最好去同博士谈一谈。”
+待特里斯特雷姆重新站起来，韦尔登已经醒了酒，脸色惨白。「特里斯特雷姆——」他开口道，特里斯特雷姆却打断了他。「好了，什么都别说，也别再来一回。明天你最好去同博士谈一谈。」
 
 ===Original===
 Weldon declined to talk it over with anyone, but after that he behaved himself with something approaching propriety. Two years later, in company with his friend, he entered Harvard, from which institution he was subsequently dropped.
@@ -259,13 +259,13 @@ As he walked down Irving Place he fell to wondering who it was that he had heard
 
 Tristrem had reached the house in Waverley Place. He let himself in with a latchkey, and went to his room. There he sat a while, companioned only by his thoughts. Before he fell asleep, his patriotism was riveted. A land that could produce such a specimen of girlhood outvalued Europe, Asia, and Africa combined﻿—aye, a thousand times﻿—and topped and exceeded creation.
 ===Chinese===
-“O Magali, ma bien aimée（哦，玛加丽，我心爱的人，）
+「O Magali, ma bien aimée（哦，玛加丽，我心爱的人，）
 					
 
 					Fuyons tous deux sous la ramée（让我们俩双双逃到树荫下，）
 					
 
-					Au fond du bois silencieux﻿ ﻿…”（躲进幽静树林的深处……）
+					Au fond du bois silencieux﻿ ﻿…」（躲进幽静树林的深处……）
 
 一曲唱罢，特里斯特雷姆猛然一惊。最早的几个音符曾叫热血在他血管里奔涌，从指尖一路震颤到脊髓的末梢；随后一种酣沉的倦意将他裹住，他便不再听了；直到拉里坦小姐重新从钢琴前站起身，他才意识到自己方才根本不曾听。他原本坐在餐室入口近旁，待掌声再度响起，他便走出去到了门厅里，找到大衣和帽子，离开了这座宅子。
 
@@ -291,7 +291,7 @@ When the first surprise at the discovery waned, delight took its place. He saw h
 ===Chinese===
 尽管众口一词地持相反意见，世上毕竟极少有人知道爱情究竟是什么。而在知情者中间，肯说出来的更是寥寥。有一位早该被人遗忘的词典编纂家给它下过定义，说它是幻想的交换，是两层表皮的相触。另一位更聪明却少了些警句锋芒的，则宣布它是一种谁也不知道是什么的东西，不知从何处来，也不知怎样收场。但无论怎样去描述它，有一点是确定的：它被大大地高估了。
 在特里斯特雷姆·瓦里克身上，它以最完美的形态显现。用这个最高级，是经过斟酌的。爱情有一百副面孔，一千套衣妆。它可能一见即生——倘若是这样，而它又能持久，那么如巴尔扎克（Balzac）所言，它便是那种名为「第二视觉」的预知的合力。或者，它可能生于两个天性的逐渐交融。它可能生于比邻，生于好奇，生于怜惜，生于憎恨。它可能生于青春期的震颤，生于两性之间的相互吸引；而它又可能生于自然选择，生于那种鉴别力——引着一个男人穿过女人堆成的重重迷宫，走到其中特定的一位跟前，走到那位在他眼中是普天之下独一无二的女人跟前，用镣铐把他锁在她的脚边。倘若特里斯特雷姆·瓦里克不曾遇见拉里坦小姐（Miss Raritan），那么十有八九，他永远不会知道这个词的含义。
-当发现带来的最初惊异渐渐淡去，喜悦便接了它的班。他看见她那双琥珀色的眼睛，回想她穿过房间时腰肢慵懒的摆荡，呼吸她周身散发的健康气息，耳畔还萦绕着她的嗓音。她歌中的《*Non più mesta*》（不再忧伤）几乎像一句许诺，《*O Magali*》（哦，玛加利）则像一份邀约。他回想她唇瓣的动作，随即琢磨起她的名字可能是什么。起初他猜想或许是斯特拉（Stella）；但出于某种只有恋人才懂的玄秘理由，他弃之而取了西拉（Thyra）——这名字让他愉悦了一阵，他高声念着它，直到它响亮得仿佛铸进了贵族的封号。可不久便显出某种缺憾：它听着不那么贴切了，更适合一位蓝眼睛的北欧海盗之女，而不适合像她这样*brune*（深发棕肤）的姑娘。西拉断然配不上她。然而她的名字也可能俗不可耐，比如范妮（Fanny），或者阿格尼丝（Agnes），或者格特鲁德（Gertrude）。但这种可能性他不屑去想。一个女孩受洗的时候，做母亲的选择名字，他对自己说，应当想到将来要念这个名字的恋人。那么她母亲选了什么呢？倘若她选的是温蒂妮（Undine）、甚至伊索尔德（Iseult），那真是深谋远虑；可天下哪有母亲能未卜先知到这个地步呢？
+当发现带来的最初惊异渐渐淡去，喜悦便接了它的班。他看见她那双琥珀色的眼睛，回想她穿过房间时腰肢慵懒的摆荡，呼吸她周身散发的健康气息，耳畔还萦绕着她的嗓音。她歌中的《*Non più mesta*》（不再忧伤）几乎像一句许诺，《*O Magali*》（哦，玛加丽）则像一份邀约。他回想她唇瓣的动作，随即琢磨起她的名字可能是什么。起初他猜想或许是斯特拉（Stella）；但出于某种只有恋人才懂的玄秘理由，他弃之而取了西拉（Thyra）——这名字让他愉悦了一阵，他高声念着它，直到它响亮得仿佛铸进了贵族的封号。可不久便显出某种缺憾：它听着不那么贴切了，更适合一位蓝眼睛的北欧海盗之女，而不适合像她这样*brune*（深发棕肤）的姑娘。西拉断然配不上她。然而她的名字也可能俗不可耐，比如范妮（Fanny），或者阿格尼丝（Agnes），或者格特鲁德（Gertrude）。但这种可能性他不屑去想。一个女孩受洗的时候，做母亲的选择名字，他对自己说，应当想到将来要念这个名字的恋人。那么她母亲选了什么呢？倘若她选的是温蒂妮（Undine）、甚至伊索尔德（Iseult），那真是深谋远虑；可天下哪有母亲能未卜先知到这个地步呢？
 
 ===Original===
 He thought this over awhile and was about to give the query up, when suddenly, without an effort on his part, he was visited by a name that announced her as the perfume announces the rose, a name that pictured and painted her, a name that suited her as did her gown of canary, a name that crowned her beauty and explained the melancholy of her lips. “It is Madeleine,” he said, “it can be nothing else.”
@@ -389,7 +389,7 @@ Miss Raritan threw back her head with a movement indicative of impatience.
 “I didn’t mean to tell you,” he added﻿—“that is, not yet.”
 ===Chinese===
 「是的，我是这样认定的。」
-拉里坦小姐猛地一场头，那动作透着不耐。
+拉里坦小姐猛地一扬头，那动作透着不耐。
 「我本不打算告诉您的，」他补充道——「至少，现在还不。」
 
 ===Original===
@@ -438,9 +438,9 @@ Had she kissed him, Tristrem could not have revelled more. “There are any numb
 ===Chinese===
 事情凑巧，五月的一个早晨，有人给他送来一张短简，拉里坦小姐在简上说，她母亲和她本人一两天内就要下乡去，他能不能替她寻点路上读的东西。特里斯特雷姆花了一个钟头，怀着无微不至的深情，挑出一小捆外国文学。包裹里，他塞进了巴尔扎克（Balzac）的《皮埃蕾特》（*Pierrette*）和《图尔的本堂神父》（*Curé de Tours*），克拉沃夫人（Mme. Craven）的一本蠢书，弗朗索瓦·科佩（François Coppée）的一册押韵的陈词滥调，还有一本德·阿米契斯（De Amicis）在西班牙的无益漫游——总之，是 *pueris virginibusque*（少男少女）学派作品的几件样品。当天傍晚，他把那捆书夹在腋下，去见拉里坦小姐。
 
-姑娘扫了一眼书名，便把书搁到一边。“等我们在纳拉甘西特（Narragansett）安顿好，”她说，“望你能来。”
+姑娘扫了一眼书名，便把书搁到一边。「等我们在纳拉甘西特（Narragansett）安顿好，」她说，「望你能来。」
 
-哪怕她吻了他，特里斯特雷姆也不会比这更陶醉。随即她又补了一句，权当一盆冷水：“那边旅馆多得很。”
+哪怕她吻了他，特里斯特雷姆也不会比这更陶醉。随即她又补了一句，权当一盆冷水：「那边旅馆多得很。」
 
 ===Original===
 “Certainly, if you wish it, but﻿—but﻿—”
@@ -449,11 +449,11 @@ Had she kissed him, Tristrem could not have revelled more. “There are any numb
 
 “I don’t know. You see﻿—well, it’s this way: You know that I love you, and you know also that you care for me as for the snows of yesteryear. There is no reason why you should do otherwise. I don’t mean to complain. If I am unable to make you care, the fault is mine. I did think﻿—h’m﻿—no matter. What I wanted to say is this: there is no reason why you should care, and yet﻿—. See here; take two slips of paper, write on one, I will marry you, and, on the other, Put a bullet through your head, and let me draw. I would take the chance so gladly. But that chance, of course, you will not give. Why should you, after all? Why should I give everything I own to the first beggar I meet? But why should you have any other feeling for me than that which you have? And yet, sometimes I think you don’t understand. Any man you meet could be more attractive than I, and very easy he would find it to be so; but no one could care for you more﻿—no one﻿—”
 ===Chinese===
-“当然，只要你愿意，可是——可是——”
+「当然，只要你愿意，可是——可是——」
 
-“哦，可是什么？”
+「哦，可是什么？」
 
-“我不知道。你瞧——是这样：你知道我爱你，你也知道，你对我的情意，就好比对待去年的雪。这本没有理由要求你别的。我不是要抱怨。倘若我不能让你动心，错在我。我原以为——嗯——不提也罢。我想说的是：你没有理由非动心不可，然而——。听我说；拿两张纸条来，一张上写「我愿嫁你」，另一张上写「一枪打穿你的脑袋」，让我来抽。我会何等乐意冒这个险。可这个机会，你自然不会给。说到底，凭什么要你给呢？我又何曾把全部家当给过路上碰见的头一个乞丐？可是，除了你现有的这份情意，我又凭什么指望你对我有别的感情呢？然而，有时我想，你并不明白。你遇见的随便哪个男人都可以比我更有吸引力，而且他轻而易举就能做到；可是没有人能比我更在乎你——没有人——”
+「我不知道。你瞧——是这样：你知道我爱你，你也知道，你对我的情意，就好比对待去年的雪。这本没有理由要求你别的。我不是要抱怨。倘若我不能让你动心，错在我。我原以为——嗯——不提也罢。我想说的是：你没有理由非动心不可，然而——。听我说；拿两张纸条来，一张上写『我愿嫁你』，另一张上写『一枪打穿你的脑袋』，让我来抽。我会何等乐意冒这个险。可这个机会，你自然不会给。说到底，凭什么要你给呢？我又何曾把全部家当给过路上碰见的头一个乞丐？可是，除了你现有的这份情意，我又凭什么指望你对我有别的感情呢？然而，有时我想，你并不明白。你遇见的随便哪个男人都可以比我更有吸引力，而且他轻而易举就能做到；可是没有人能比我更在乎你——没有人——」
 
 ===Original===
 Miss Raritan was sitting opposite to him, her feet crossed, her head thrown back, her eyes fixed on the ceiling. One arm lay along the back of the lounge which she occupied, the other was pendant at her side. And while he still addressed her, she arose with the indolence of a panther, crossed the room, picked up a miniature from a table, eyed it as though she had never seen it before and did not particularly care to see it again, and then, seating herself at the piano, she attacked the “Il segreto per esser felice,” the *brindisi* from *Lucrezia Borgia*.
@@ -466,7 +466,7 @@ With a gesture coercive as a bit, she lifted one hand from the keys and stayed h
 
 她歌喉的奇妙使特里斯特雷姆忘了这一举动有多失礼。他虔诚地听着。听着听着，每一个音符都是一次电击。*Il segreto per esser felice*，可不是么！幸福的秘诀，普天之下唯有她一人能够传授。歌声的节拍起起落落，带给他一阵香槟似的短暂的兴奋，赋予他一股虚幻的力量，好教他重新奋争一回。于是，当最后一个音符荡出、姑娘的手指还在琴键上流连时，他走到她跟前，脸上神情那样雄辩，她只消瞥一眼，便知道他想说什么了。
 
-她从琴键上抬起一只手，像嚼环勒马一般不由分说，止住了他的嘴唇。随后她站起来，面对着他。“特里斯特雷姆，”她开口道，“初次见你时我便告诉过你，我已嫁给了我的艺术。而在我这样的艺术里，是没有离婚一说的。说不定我会登台演戏。说到底，我为什么不该去？社交场就那么诱人，值得我为它牺牲那件在我看来远胜于它的东西么？我至今没有那样做，是为着我母亲。可一旦我决意如此，面前还有多年的研习。那样的话我就不能嫁人，这是不言自明的——不单因为我决不肯嫁给一个容我当众卖唱的男人——别插嘴——也因为——嗯，你说过你懂得人声能有何等的可能，你一定明白后果会怎样。可即使撇开这层不谈，方才你说我不爱你。不错，我不爱。我不爱你。特里斯特雷姆，听我说。我不像你希望的那样爱你。但愿我爱。可我喜欢你。我喜欢你，胜过我所能喜欢的寥寥几个男人。特里斯特雷姆，除了我母亲，我在这个世界上没有一个朋友。女人们从不喜欢我；男人们呢——嗯，除了你这一例外，凡值得拥有的友谊，都属于了别的什么人。把你的一份给我吧。”
+她从琴键上抬起一只手，像嚼环勒马一般不由分说，止住了他的嘴唇。随后她站起来，面对着他。「特里斯特雷姆，」她开口道，「初次见你时我便告诉过你，我已嫁给了我的艺术。而在我这样的艺术里，是没有离婚一说的。说不定我会登台演戏。说到底，我为什么不该去？社交场就那么诱人，值得我为它牺牲那件在我看来远胜于它的东西么？我至今没有那样做，是为着我母亲。可一旦我决意如此，面前还有多年的研习。那样的话我就不能嫁人，这是不言自明的——不单因为我决不肯嫁给一个容我当众卖唱的男人——别插嘴——也因为——嗯，你说过你懂得人声能有何等的可能，你一定明白后果会怎样。可即使撇开这层不谈，方才你说我不爱你。不错，我不爱。我不爱你。特里斯特雷姆，听我说。我不像你希望的那样爱你。但愿我爱。可我喜欢你。我喜欢你，胜过我所能喜欢的寥寥几个男人。特里斯特雷姆，除了我母亲，我在这个世界上没有一个朋友。女人们从不喜欢我；男人们呢——嗯，除了你这一例外，凡值得拥有的友谊，都属于了别的什么人。把你的一份给我吧。」
 
 ===Original===
 “It will be hard, very hard.”
@@ -475,11 +475,11 @@ Miss Raritan moved from where she had been standing and glanced at the clock. �
 
 She held her hand to him, and Tristrem raised it to his lips and kissed the wrist. “You might as well ask me to increase my stature,” he answered. And presently he dropped the hand which he held and left the house.
 ===Chinese===
-“这会是很难的，很难很难。”
+「这会是很难的，很难很难。」
 
-拉里坦小姐从方才站立的地方挪开，瞥了一眼时钟。“你现在得走了，”她说，“不过你要答应我，你会试一试。”
+拉里坦小姐从方才站立的地方挪开，瞥了一眼时钟。「你现在得走了，」她说，「不过你要答应我，你会试一试。」
 
-她向他伸出手去，特里斯特雷姆把它举到唇边，吻了吻手腕。“你这就等于叫我把身量再长高一截，”他答道。随即他放开握着的手，离开了那座宅子。
+她向他伸出手去，特里斯特雷姆把它举到唇边，吻了吻手腕。「你这就等于叫我把身量再长高一截，」他答道。随即他放开握着的手，离开了那座宅子。
 
 ===Original===
 It was a perfect night. The moon hung like a yellow feather in the sky, and in the air was a balm that might have come from fields of tamaris and of thyme. The street itself was quiet, and as Tristrem walked on, something of the enchantment of the hour fell upon him. On leaving Miss Raritan, he had been irritated at himself. It seemed to him that when with her he was at his worst; that he stood before her dumb for love, awkward, embarrassed, and ineffectual of speech. It seemed to him that he lacked the tact of other men, and that, could she see him as he really was when unemotionalized by her presence, if the eloquence which came to him in solitude would visit him once at her side, if he could plead to her with the fervor with which he addressed the walls, full surely her answer would be other. She would make no proffer then of friendship, or if she did, it would be of that friendship which is born of love, and is better than love itself. But as he walked on the enchantment of the night encircled him. He declined to accept her reply; he told himself that in his eagerness he had been abrupt; that a girl who was worth the winning was slow of capture; that he had expected months to give him what only years could afford, and that Time, in which all things unroll, might yet hold this gift for him. He resolved to put his impatience aside like an unbecoming coat. He would pretend to be but a friend. As a friend he would be privileged to see her, and then, some day the force and persistence of his affection would do the rest. He smiled at his own cunning. It was puerile as a jackstraw, but it seemed shrewdness itself to him. Yes, that was the way. He had done wrong; he had unmasked his batteries too soon. And such batteries! But no matter, of his patience he was now assured. On the morrow he would go to her and begin the campaign anew.
@@ -503,7 +503,7 @@ On entering the Athenaeum on this particular evening, he put his hat and coat in
 ===Chinese===
 这天晚上走进雅典娜俱乐部，他把帽子和外衣存进衣帽间，正要点菜，「字母表」琼斯（Alphabet Jones）招呼起他来。
 
-“我说，瓦里克，”这位小说家嚷道——（一个冬天里他们过从甚密）——“你知道衣帽间是谁发明的吗？你自然不知道——我告诉你；你猜是谁？猜不着？波提乏太太（Mrs. Potiphar）！怎么样？够得上西奥多·胡克（Theodore Hook）的水准了吧？咱们一块儿吃饭，我再讲些别的给你听。”
+「我说，瓦里克，」这位小说家嚷道——（一个冬天里他们过从甚密）——「你知道衣帽间是谁发明的吗？你自然不知道——我告诉你；你猜是谁？猜不着？波提乏太太（Mrs. Potiphar）！怎么样？够得上西奥多·胡克（Theodore Hook）的水准了吧？咱们一块儿吃饭，我再讲些别的给你听。」
 
 「一块儿吃饭」是琼斯先生奉行的惯用语。照字面讲，它的意思是：我来点菜，你来付账。特里斯特雷姆明白这邀请该怎样看待，他先前也领教过；不过这位小说家虽属海绵一属，却难得叫人腻烦，常常还逗趣，况且特里斯特雷姆这人，付账比不付还情愿。俱乐部里这一类人寥寥无几，琼斯先生便拿他当特别的猎物。这天晚上，菜点好了，晚饭也通报了，他便得意洋洋地领着他走向电梯。
 
@@ -516,9 +516,9 @@ Weldon raised his eyebrows for all response. Evidently he was not in a conversat
 ===Chinese===
 两人正要跨进电梯，韦尔登却从里面跨了出来。他像是有急事，点个头就要过去，特里斯特雷姆却一把抓住他的胳膊。近来他很少见到韦尔登，而在特里斯特雷姆看来，若说有什么不是，那不是必在他自己。
 
-“我昨晚瞥见你了，是不是，罗亚尔？”他问道。
+「我昨晚瞥见你了，是不是，罗亚尔？」他问道。
 
-韦尔登扬了扬眉毛，权当回答。他显然没有谈兴。可随即他像是一下想起什么。“大概是吧，”他答道，“我也跟旁人一样，时不时四处走走。对了，你今晚去哪儿？何不去看看我太太？她说你把她冷落了。”
+韦尔登扬了扬眉毛，权当回答。他显然没有谈兴。可随即他像是一下想起什么。「大概是吧，」他答道，「我也跟旁人一样，时不时四处走走。对了，你今晚去哪儿？何不去看看我太太？她说你把她冷落了。」
 
 ===Original===
 “I would like it, Royal, but the fact is I am going to make a call.”
@@ -529,13 +529,13 @@ Tristrem looked at him much as a yokel at a fair might look at a wizard. He was 
 
 “You can save yourself the trouble then﻿—I happened to meet Miss Raritan this afternoon. She is dining at the Wainwarings. Look in at Gramercy Park.” And with that he turned on his heel and disappeared into the smoking room.
 ===Chinese===
-“我很乐意，罗亚尔，只是我今晚要去拜访一个人。”
+「我很乐意，罗亚尔，只是我今晚要去拜访一个人。」
 
-“在第三十九街（Thirty-ninth Street）？”
+「在第三十九街（Thirty-ninth Street）？」
 
 特里斯特雷姆望着他，那样子活像集市上的乡下人望着术士。他对韦尔登的先知先觉惊愕不已，只得点了点头。
 
-“那你可以省了这趟腿了——我今天下午碰巧遇见拉里坦小姐。她在温沃林家（the Wainwarings）吃饭。到格拉默西公园（Gramercy Park）那一带去找吧。”说完他脚跟一转，没进了吸烟室。
+「那你可以省了这趟腿了——我今天下午碰巧遇见拉里坦小姐。她在温沃林家（the Wainwarings）吃饭。去格拉默西公园（Gramercy Park）我家坐坐吧。」说完他脚跟一转，没进了吸烟室。
 
 ===Original===
 “Didn’t I hear Weldon mention Miss Raritan?” Jones asked, when he and Tristrem had finished the roast. “There’s a girl I’d like to put in a book. She has hell in her eyes and heaven in her voice. What a heroine she would make!” he exclaimed, enthusiastically; and then in a complete change of key, in a tone that was pregnant with suggestion, he added, “and what a wife!”
@@ -544,9 +544,9 @@ Tristrem looked at him much as a yokel at a fair might look at a wizard. He was 
 
 Whether or not Jones was a good sailor is a matter of small moment. In any event he tacked at once.
 ===Chinese===
-“我刚才是不是听见韦尔登提起拉里坦小姐？”烤肉吃完时，琼斯问道。“这姑娘，我真想写进书里去。她眼里有地狱，嗓子里有天堂。让她做女主角会多么出彩！”他热烈地嚷道；随即完全换了个调门，用一种意味深长的口气补了一句：“做妻子又多么出色！”
+「我刚才是不是听见韦尔登提起拉里坦小姐？」烤肉吃完时，琼斯问道。「这姑娘，我真想写进书里去。她眼里有地狱，嗓子里有天堂。让她做女主角会多么出彩！」他热烈地嚷道；随即完全换了个调门，用一种意味深长的口气补了一句：「做妻子又多么出色！」
 
-“我不懂你的意思。”特里斯特雷姆说，那口吻在他算是相当强硬了。
+「我不懂你的意思。」特里斯特雷姆说，那口吻在他算是相当强硬了。
 
 琼斯究竟是不是个好水手，无关紧要。无论如何，他立刻抢风转向了。
 
@@ -557,11 +557,11 @@ Whether or not Jones was a good sailor is a matter of small moment. In any event
 
 “Isn’t that odd now?” was Jones’ sarcastic reply. “Dr. Holmes says that no fellow can be a thoroughgoing swell unless he has three generations in oil. And mind you, daguerreotypes won’t do. There are any number of your ancestors strung along the walls of the Historical Society, and how many more you may have in that crypt of yours in Waverley Place, heaven only knows. Imprimis, if you accept Dr. Holmes as an authority, you are a thoroughgoing swell. In the second place, you look like a Greek shepherd. Third, you are the biggest catch in polite society. Certainly it’s odd that with such possibilities you should see no reason for not marrying a girl who will want higher-stepping horses than Elisha’s, and who, while there is a bandit of a dressmaker in Paris, will decline to imitate the lilies of the field. Certainly﻿—”
 ===Chinese===
-“呸！我说的是第一人称。我自己就不信婚姻这一套，我太穷了。再说，我只听说过一桩美满婚姻，那还是在一个瞎子和一个聋哑女人之间。不过即便那样，要弄清那女人在想什么，想必也够难的。至于拉里坦小姐，城里半数的男人都在追她——*pour le bon motif, s'entend*（动机端正，这还用说）；可一个姑娘既已把 *dessus du panier*（篮中最上层的精选）踩在脚下，哪个小子也供不起请她沿恩典堂（Grace Church）的中央走道走一趟，除非他一只口袋里装着化学银行（Chemical Bank），另一只里装着美国信托公司（United States Trust Company）。*Et avec ça!*（就这样，还未必够！）”琼斯晃了晃脑袋，仿佛对那两家机构的金库是否够用也没有十足把握。
+「呸！我说的是第一人称。我自己就不信婚姻这一套，我太穷了。再说，我只听说过一桩美满婚姻，那还是在一个瞎子和一个聋哑女人之间。不过即便那样，要弄清那女人在想什么，想必也够难的。至于拉里坦小姐，城里半数的男人都在追她——*pour le bon motif, s'entend*（动机端正，这还用说）；可一个姑娘既已把 *dessus du panier*（篮中最上层的精选）踩在脚下，哪个小子也供不起请她沿恩典堂（Grace Church）的中央走道走一趟，除非他一只口袋里装着化学银行（Chemical Bank），另一只里装着美国信托公司（United States Trust Company）。*Et avec ça!*（就这样，还未必够！）」琼斯晃了晃脑袋，仿佛对那两家机构的金库是否够用也没有十足把握。
 
-“我看不出这同那有什么相干。”特里斯特雷姆愤然插嘴。
+「我看不出这同那有什么相干。」特里斯特雷姆愤然插嘴。
 
-“这就怪了不是？”琼斯反唇相讥。“霍姆斯博士（Dr. Holmes）说过，一个人若没有三代人经营油类的家底，就成不了十足的纨绔。而且告诉你，银版照相可不算数。历史学会（the Historical Society）的墙上挂着你数不清的列祖列宗，韦弗利广场你家那座地下圣宫里还藏着多少，只有天知道。第一，倘若你认霍姆斯博士为权威，你便是个十足的纨绔。第二，你长得像希腊牧童。第三，你是上流社会里最大的一注好亲事。有了这许多可能，你竟看不出任何不该娶那位姑娘的理由——她要的马，步子得比以利沙（Elisha）那几匹跨得还高；只要巴黎还有一个强盗似的女裁缝，她就决不肯效法野地里的百合——这岂不奇怪？可不是——”
+「这就怪了不是？」琼斯反唇相讥。「霍姆斯博士（Dr. Holmes）说过，一个人若没有三代人的油画肖像，就成不了十足的纨绔。而且告诉你，银版照相可不算数。历史学会（the Historical Society）的墙上挂着你数不清的列祖列宗，韦弗利广场你家那座地下圣宫里还藏着多少，只有天知道。第一，倘若你认霍姆斯博士为权威，你便是个十足的纨绔。第二，你长得像希腊牧童。第三，你是上流社会里最大的一注好亲事。有了这许多可能，你竟看不出任何不该娶那位姑娘的理由——她要的马，步子得比以利沙（Elisha）那几匹跨得还高；只要巴黎还有一个强盗似的女裁缝，她就决不肯效法野地里的百合——这岂不奇怪？可不是——」
 
 ===Original===
 “I never said anything about it, I never said anything about marrying or not marrying﻿—”
@@ -572,13 +572,13 @@ Whether or not Jones was a good sailor is a matter of small moment. In any event
 
 Mr. Alphabet Jones looked after him a second and nodded sagaciously to himself. “Another man overboard,” he muttered, as he toyed with his empty glass. “*Ah! jeunesse, jeunesse!*”
 ===Chinese===
-“我根本没说过这话，我从没说过娶还是不娶——”
+「我根本没说过这话，我从没说过娶还是不娶——」
 
-“哦，没说过吗？我还以为说过呢。”琼斯往椅背上一靠，下巴一扬唤来侍者。“再拿一品脱这种酒来，劳驾。”
+「哦，没说过吗？我还以为说过呢。」琼斯往椅背上一靠，下巴一扬唤来侍者。「再拿一品脱这种酒来，劳驾。」
 
-“我想我不再喝了。”特里斯特雷姆说着，从桌边站起身。“这儿太热。待会儿楼下见。”说完他便出了那间屋子。
+「我想我不再喝了。」特里斯特雷姆说着，从桌边站起身。「这儿太热。待会儿楼下见。」说完他便出了那间屋子。
 
-「字母表」琼斯先生目送了他一秒钟，自作聪明地点了点头。“又一个人落水了。”他摆弄着空酒杯咕哝道。“*Ah! jeunesse, jeunesse!*（啊！青春，青春！）”
+「字母表」琼斯先生目送了他一秒钟，自作聪明地点了点头。「又一个人落水了。」他摆弄着空酒杯咕哝道。「*Ah! jeunesse, jeunesse!*（啊！青春，青春！）」
 
 ## V / 五
 
@@ -923,7 +923,7 @@ And the old gentleman ran on with some anecdote of the dear dead days in which h
 Mr. Van Norden had taken the ruby in his hand and held it off at arm’s length, and then between two fingers, to the light, that he might the better judge of its beauty. But at the mention of the bonnet-pin he turned to look:
 “Surely, Tristrem, you would not give her that; it’s an opal.”
 ===Chinese===
-「看！」等祖父把胸针交到他手里保管，特里斯特雷姆终于说道。「看！我也有东西给她。」说着他取出一颗尚未镶嵌的红宝石，像一凝块的血。「我要把它镶成戒指，」他解释道，「不过这颗也许可以做帽针；」随后他又拿出一颗绿石头，蒙着一层白翳，中心有一团摇曳的火焰。
+「看！」等祖父把胸针交到他手里保管，特里斯特雷姆终于说道。「看！我也有东西给她。」说着他取出一颗尚未镶嵌的红宝石，像一块凝血。「我要把它镶成戒指，」他解释道，「不过这颗也许可以做帽针；」随后他又拿出一颗绿石头，蒙着一层白翳，中心有一团摇曳的火焰。
 范诺登先生（Mr. Van Norden）把红宝石拿在手里，先伸直手臂远远端详，又用两根指头捏着凑到光前，好把它的美品评得更准。可一听到帽针二字，他转过脸来看：
 「特里斯特雷姆，你总不至于要把这个给她吧；这是颗欧泊（opal）。」
 
@@ -965,9 +965,9 @@ Pleasured by the artfulness of his own sophistry, he procured a provision of *la
 ===Chinese===
 一天早晨，特里斯特雷姆发现切好的橙子旁边多了一张她的短简。简不长，可他读了一遍又一遍，结果不顾写简人的本意，竟把它读长了。简上告诉他，为避暑租下的那座小屋渐渐可以住人了。眼下各旅馆只有一家备好待客，还偏是最差的一家。不过再过两礼拜，其余的也要陆续开门；在此期间，倘若本周之内他愿意跑一趟，小屋里有一间房归他使用。
 
-“本周之内，”特里斯特雷姆自言自语道；“嗯——今天下午不也在本周之内么，今天下午我就去。”
+「本周之内，」特里斯特雷姆自言自语道；「嗯——今天下午不也在本周之内么，今天下午我就去。」
 
-他为自己诡辩的巧妙而得意，备下一批 *langues dorées*（金舌酥饼）——她爱吃的一样茶食，到蒂凡尼（Tiffany’s）取了按先前吩咐做好的红宝石蛋白石首饰一套，两点钟便登上了开往纽波特（Newport）的快车。
+他为自己诡辩的巧妙而得意，备下一批 *langues dorées*（金舌酥饼）——她爱吃的一样茶食，到蒂凡尼（Tiffany』s）取了按先前吩咐做好的红宝石与欧泊首饰，两点钟便登上了开往纽波特（Newport）的快车。
 
 ===Original===
 The train reached New London before Tristrem had so much as glanced at a volume which he held in his hand. He had little need of anything to occupy his thoughts. His mind was a scenario in which he followed the changes and convolutions of an entertainment more alluring than any that romancer or playwright could convey. He was in that mood which we all of us have experienced, in which life seems not only worth living, but a fountain of delight as well. Were ever fields more green or sky more fair? And such a promise as the future held! In his hearing was a choir of thrushes, and on his spirit had been thrown a mantle so subtle, yet of texture so insistent, that no thought not wholly pure could pierce the woof or find a vantage-ground therein. He was in that mood in which one feels an ascension of virtues, the companionship of unviolated illusions, the pomp and purple of worship, a communion with all that is best, a repulsion of all that is base﻿—that mood in which hymns mount unsummoned from the heart.
@@ -991,7 +991,7 @@ They had found seats on the porch. Tristrem explained his haste, apologizing for
 ===Chinese===
 车站上有个黑人，是辆马车的车夫，特里斯特雷姆便把自己托付给他。不多时，马车沿着贴海的马路辚辚驶过，在一座小小的别墅门前停住。游廊上坐着拉里坦太太，认出来客，她便迎下小径来，连声说着欢喜与欢迎。一眼便看得出，女儿的这个选择让她称心。
 
-“可我们没想到你会来，”她说。“薇奥拉告诉我，你星期六以前不会到。不过我真高兴你来了；这地方眼下还没有几个人。薇奥拉骑马去了。已经过七点了，对不对？她这会儿早该回来了。你怎么不捎个信来？我们会到车站接你的。”
+「可我们没想到你会来，」她说。「薇奥拉告诉我，你星期六以前不会到。不过我真高兴你来了；这地方眼下还没有几个人。薇奥拉骑马去了。已经过七点了，对不对？她这会儿早该回来了。你怎么不捎个信来？我们会到车站接你的。」
 
 两人在游廊上落了座。特里斯特雷姆解释了自己何以这样性急，并为忘记发电报道了歉。这份性急在拉里坦太太看来情有可原，随之而来的心不在焉也不难体谅。于是两人攀谈了一阵。特里斯特雷姆转达了他父亲的问候，也得知范诺登先生的信都已收到。甚至有话提到九月里完婚的可能。随后一个小小的计谋策划出来：晚饭马上就开——实际上只等薇奥拉回来。在这之前，特里斯特雷姆先回自己房里，拉里坦太太对他的到来只字不提，等通报开饭时，由一个仆人去敲他的门，那时他再露面，好让薇奥拉尝一尝货真价实的意外之喜。
 
@@ -1017,13 +1017,13 @@ Before the sentence was completed, Tristrem was at the gate. Hatless, with one h
 
 And as Tristrem reached to aid her with the burden, the girl’s eyes opened, “It’s nothing.” She raised her ungloved hand, “I﻿—” and swooned again.
 ===Chinese===
-“她只是晕过去了，”有人在说；“一分钟前还好好的。”
+「她只是晕过去了，」有人在说；「一分钟前还好好的。」
 
-这句话还没说完，特里斯特雷姆已到了门口。没戴帽子，一只手未脱手套，另一只手攥着断了的马鞭，骑装从下摆到腰身撕裂开来，满身尘土，披头散发，双眼紧闭，脸上带着致命剧痛的灰白与抽紧——薇奥拉·拉里坦由母亲拦腰扶着，躺倒在她母亲怀里。
+这句话还没说完，特里斯特雷姆已到了门口。没戴帽子，一只手未戴手套，另一只手攥着断了的马鞭，骑装从下摆到腰身撕裂开来，满身尘土，披头散发，双眼紧闭，脸上带着致命剧痛的灰白与抽紧——薇奥拉·拉里坦由母亲拦腰扶着，躺倒在她母亲怀里。
 
-“帮我扶她进屋去，”母亲呻吟道。随即发觉特里斯特雷姆在身旁，又添了一句：“她被摔下来了；我早知道会这样——我早知道——”
+「帮我扶她进屋去，」母亲呻吟道。随即发觉特里斯特雷姆在身旁，又添了一句：「她被摔下来了；我早知道会这样——我早知道——」
 
-特里斯特雷姆伸手去帮着接抱时，姑娘的眼睛睁开了。“没什么。”她抬起那只未戴手套的手，“我——”话音未落又晕了过去。
+特里斯特雷姆伸手去帮着接抱时，姑娘的眼睛睁开了。「没什么。」她抬起那只未戴手套的手，「我——」话音未落又晕了过去。
 
 ===Original===
 They bore her into a little sitting room, and laid her down. Mrs. Raritan followed, distraught with fright. In her helplessness, words came from her unsequenced and obscure. But soon she seemed to feel the need of action. One servant she despatched for a physician, from another a restorative was obtained. And Tristrem, meanwhile, knelt at the girl’s side, beating her hand with his. It had been scratched, he noticed, as by a briar, and under the nails were stains such as might come from plucking berries that are red.
@@ -1036,7 +1036,7 @@ As he tried to take from her the whip, that he might rub the hand that held it t
 
 他正想从她手里取下马鞭，好揉一揉那只握鞭的手，姑娘又醒转过来。晕厥不过片刻工夫，可在守着的人看来，已是无法计量的长久。她抽回被他握着的手，撑起身子望着他；她的嘴唇颤抖起来，眼睛里蓄满了泪。
 
-“我的心肝，”拉里坦太太抽泣道，“你摔坏了没有？告诉我。是怎么出的事？是马脱缰跑了么？哦，薇奥拉，我就知道要出事。你伤在哪儿了？马没有拖着你跑吧？”
+「我的心肝，」拉里坦太太抽泣道，「你摔坏了没有？告诉我。是怎么出的事？是马脱缰跑了么？哦，薇奥拉，我就知道要出事。你伤在哪儿了？马没有拖着你跑吧？」
 
 ===Original===
 The girl turned to her mother almost wonderingly. It seemed to Tristrem that she was not yet wholly herself.
@@ -1047,7 +1047,7 @@ Tristrem sought to raise her, but she motioned him back and caught her mother’
 ===Chinese===
 姑娘转向母亲，神情近乎诧异。在特里斯特雷姆看来，她还没有完全回过神来。
 
-“是的，”她答道；“不，我是说——不，它没有，是意外，它受惊了。千万扶我上楼去吧。”说完，她的头又垂落在靠垫上。
+「是的，」她答道；「不，我是说——不，它没有，是意外，它受惊了。千万扶我上楼去吧。」说完，她的头又垂落在靠垫上。
 
 特里斯特雷姆想扶她起来，她却打手势止住他，抓住母亲的手，借力站起身，让那条手臂揽住自己的腰，就这样被搀扶着走了出去。
 
@@ -1060,9 +1060,9 @@ Tristrem followed them to the hall. On the porch a man loitered, hat in hand; as
 ===Chinese===
 特里斯特雷姆跟到门厅。游廊上有个男人在盘桓，帽子拿在手里；特里斯特雷姆走近时，他若有所思地摩挲着帽檐。
 
-“约莫一个钟头前我就瞧见那匹马了，”他说，“我正要去卡斯韦尔家（Caswell’s）。”说完这话，他曲起胳膊朝后一指。“就在那下头，去海角（the Point）的路上，”他解释道，“路过哈扎德家（Hazard’s）时我朝横路上瞅了一眼——我管它叫路，其实走上一截就不过是条牛道，净是灌木什么的。可就在路那头我瞧见了那匹马。它安安静静地啃着草，乖得很。我没大留意，只当它是拴着的。唔，回头再来时我又瞅了一眼；它不在了，可我刚到拐弯就听见有人喊，我就停了车。一个男人跑过来跟我说：‘有位太太伤着了，能不能捎她一段？’‘在哪儿？’我说。‘那下头，’他说，‘哈扎德家后头；她被摔下来了。’我就调了头，可不，她真在那儿，靠着栅栏，晕晕乎乎的样子。我说：‘太太，您伤着没有？’她说：‘没有，’问我能不能把她送回家来，这时我才瞧见她的裙子撕破了。她上了车，我问她帽子哪儿去了，她说落在后头了，不过不要紧，她只想回家。往这儿赶的时候我把瞧见马的事跟她说了一遍，问那是不是怀特家（White’s）的马，她说：‘是，正是。’我本想问她是在哪儿摔的，可她像是要晕的样子，可不，刚到这儿她就晕过去了。我老说，女人们就不该让她们骑马，差点儿没摔断脖子；说不定就——”
+「约莫一个钟头前我就瞧见那匹马了，」他说，「我正要去卡斯韦尔家（Caswell』s）。」说完这话，他曲起胳膊朝后一指。「就在那下头，去海角（the Point）的路上，」他解释道，「路过哈扎德家（Hazard』s）时我朝横路上瞅了一眼——我管它叫路，其实走上一截就不过是条牛道，净是灌木什么的。可就在路那头我瞧见了那匹马。它安安静静地啃着草，乖得很。我没大留意，只当它是拴着的。唔，回头再来时我又瞅了一眼；它不在了，可我刚到拐弯就听见有人喊，我就停了车。一个男人跑过来跟我说：『有位女士伤着了，能不能捎她一段？』『在哪儿？』我说。『那下头，』他说，『哈扎德家后头；她被摔下来了。』我就调了头，可不，她真在那儿，靠着栅栏，晕晕乎乎的样子。我说：『小姐，您伤着没有？』她说：『没有，』问我能不能把她送回家来，这时我才瞧见她的裙子撕破了。她上了车，我问她帽子哪儿去了，她说落在后头了，不过不要紧，她只想回家。往这儿赶的时候我把瞧见马的事跟她说了一遍，问那是不是怀特家（White』s）的马，她说：『是，正是。』我本想问她是在哪儿摔的，可她像是要晕的样子，可不，刚到这儿她就晕过去了。我老说，女人们就不该让她们骑马，差点儿没摔断脖子；说不定就——」
 
-“您真是太好了，”特里斯特雷姆答道，“真是好极了。”
+「您真是太好了，」特里斯特雷姆答道，「真是好极了。」
 
 ===Original===
 During the entire scene he had not said a word. The spectacle of Viola fainting on the roadside, the fear that she might be maimed, the trouble at her pallor﻿—these things had tied his tongue; and even now, as he spoke, his voice was not assured, and a hand with which he fumbled in his waistcoat trembled so that the roll of bills which he drew out fell on the porch at his feet. He stooped and picked it up.
@@ -1075,11 +1075,11 @@ During the entire scene he had not said a word. The spectacle of Viola fainting 
 ===Chinese===
 方才那一场里，他一句话也没有说。薇奥拉晕倒在路边的景象，怕她落下残伤的惊恐，为她那灰白脸色的不安——这些把他的舌头都缚住了；直到此刻开口，他的嗓音也还不稳，那只伸进马甲口袋摸索的手抖得厉害，掏出的一卷钞票竟落在他脚边的游廊上。他弯腰拾了起来。
 
-“拉里坦太太要是在这儿，一定会像我一样谢您，”他接着说，“我想——”他正要奉上一点酬仪，那人却直往后缩。
+「拉里坦太太要是在这儿，一定会像我一样谢您，」他接着说，「我想——」他正要奉上一点酬仪，那人却直往后缩。
 
-“不用啦，这个我可不收钱。”
+「不用啦，这个我可不收钱。」
 
-“请您别见怪，”特里斯特雷姆答道，“我知道您不图这个。请问，您成家了么？”
+「请您别见怪，」特里斯特雷姆答道，「我知道您不图这个。请问，您成家了么？」
 
 ===Original===
 The man laughed.
@@ -1094,13 +1094,13 @@ As he left the porch, he looked back. “Here’s the doctor,” he said, and pa
 ===Chinese===
 那人笑了。
 
-“成了，我家有个小子，块头大得您一辈子也没见过。快满四岁了，足有一吨重。”
+「成了，我家有个小子，块头大得您一辈子也没见过。快满四岁了，足有一吨重。」
 
-“想请您赏个脸，帮个忙。让我送他一件小礼物吧。”
+「想请您赏个脸，帮个忙。让我送他一件小礼物吧。」
 
 可连这个那人也不肯应承。他连一句道谢都唯恐承受不起。好事既已做尽，他便只顾赶自己的路——这种人，非得到海边才能遇见，而一旦遇见，便像海风一样叫人神清气爽。
 
-他离开游廊时回头望了一眼。“医生来了，”他说，随即没入夜色。
+他离开游廊时回头望了一眼。「医生来了，」他说，随即没入夜色。
 
 ===Original===
 While the physician visited the patient, Tristrem paced the sitting room counting the minutes till he could have speech with him, himself. And when at last he heard the stairs creak, he was out in the hall, prepared to question and intercept. The physician was most reassuring. There was nothing at all the matter. By morning Miss Raritan would be up and about. She had had a shock, no doubt. She was upset, and a trifle nervous, but all she needed was a good night’s rest, with a chop and a glass of claret to help her to it. If sleep were elusive, then a bromide. But that was all. If she had been seventy a tumble like that might have done for her, but at nineteen! And the doctor left the house, reflecting that were not educated people the most timorous of all, the emoluments of his profession would be slight.
@@ -1113,7 +1113,7 @@ Whether or not Miss Raritan found the chop and claret sufficient, or whether she
 
 拉里坦小姐究竟觉得羊排和红酒够不够用，抑或还服了溴化物，史无明文。医生走后不一会儿，一个仆人传话给特里斯特雷姆，说拉里坦太太眼下离不开女儿，他若先用晚饭，拉里坦太太随后再来见他。感情的反差竟如此之大：十分钟前，单提一个吃字都叫他反胃，此刻特里斯特雷姆坐下来，狼吞虎咽。饭罢，他踱到游廊上。月亮还没有升起来，天空却已被别的世界的灯火照得璀璨。他面前是无穷，空气里有海藻的气息，远处，浪头跃起，向断崖摇尾乞怜。他正站着眺望这一切，那仆人又来了，带来拉里坦太太的歉意。女仆解释说，太太觉得此刻还不宜丢下拉里坦小姐，瓦里克先生可否原谅她今晚上不能奉陪？
 
-“稍等一下，”他答道，随即回房去。他找出那套首饰，拿到楼下。“把这些给拉里坦小姐带去，”他说，又在一张卡片上写了几句情话，连同小首饰一道交给女仆。“*La parlate d’amor*（爱的言语），”仆人领命去后，他低声念道。然后他又回房去，在窗前坐下，与星辰作伴。远处，涛声与退浪的哗响犹自可闻；楼下花园里，他不时瞥见一只萤火虫的微光，绕着一圈圈金线回旋；而他来时注意到的那座塔，已迷失在夜里。
+「稍等一下，」他答道，随即回房去。他找出那套首饰，拿到楼下。「把这些给拉里坦小姐带去，」他说，又在一张卡片上写了几句情话，连同小首饰一道交给女仆。「*La parlate d』amor*（爱的言语），」仆人领命去后，他低声念道。然后他又回房去，在窗前坐下，与星辰作伴。远处，涛声与退浪的哗响犹自可闻；楼下花园里，他不时瞥见一只萤火虫的微光，绕着一圈圈金线回旋；而他来时注意到的那座塔，已迷失在夜里。
 
 ===Original===
 It was in that direction, he told himself, that the accident must have occurred. And what was it, after all? As yet he had not fully understood. Had the horse stumbled, or had he bolted and thrown her? If he had only been there! And as his fancy evoked the possibilities of that ride, he saw a terrified brute tearing along a deserted road, carrying the exquisite girl straight to some sudden death, and, just when the end was imminent, his own muscles hardened into steel, he had him by the bit and, though dragged by the impetus, at last he held him, and she was safe. She was in his arms, her own about his neck, and were he a knight-errant and she some gracious princess, what sweeter guerdon could he claim?
@@ -1139,11 +1139,11 @@ He sat awhile, broken by the horror of the dream. The palms of his hands were no
 
 “Bah!” he muttered, “I am entertaining a procession of nightmares.” And in a few moments he was again asleep.
 ===Chinese===
-屋子正中——圆形的，正合塔的身份——摆着一只摇篮，摇篮里是个小男孩。特里斯特雷姆望着他时，他笑了；他知道，这是傍晚同他讲过话的那人的孩子。一只手压在枕头底下，另一只搭在被面上，手里握着薇奥拉的帽子。他俯身细看；握着帽子的手指又黑又大，再凑近些，他看出那不是个孩子，而是那人本人。他还来不及解释这重错觉，便听得脚步的疾奔与打门似的雷声。是她！他像一只受惊的老鼠般急转。旁边有道侧门，他从那里逃出，转眼便置身于一条仿佛没有尽头的走廊。那人显然已离开摇篮，赶在他前头，因为特里斯特雷姆看见前面不远他正在穿一件大衣。他在热病似的惊惶里想道，只要能拿那件大衣遮掩自己，就能悄没声地混出去，于是他跑上前去，恳求对换衣装；可等他跑到那人站过的地方，人已不在，从一堵死墙里消失了，而走廊那头，他听见她来了。他听得见她赤脚在石板上啪嗒啪嗒。哦，上帝，她要拿他怎么样？而逃路，一条也没有。他在她掌心里，同她一起被永远幽禁。他呼救，捶墙，她却越逼越近，比疾病更快，比死亡更骇人。他的指甲掐进肉里，他抬手想按住狂跳的心，随即她已扑到，把他掼倒在地，像恶汉掼倒他的情妇，她的膝盖压住他的双臂，他动弹不得，吓得发不出声，她口中的秽气直喷在他脸上。她的眼睛不再无光，它们像一对孪生的星在闪，而她还在笑，赤裸的胸脯随狂笑的痉挛起伏。“我是真理，”她大吼一声，又笑了。就在这时，特里斯特雷姆惊醒了，窒息、颤抖、精疲力竭，仿佛赛了一场跑，又输掉了。
+屋子正中——圆形的，正合塔的身份——摆着一只摇篮，摇篮里是个小男孩。特里斯特雷姆望着他时，他笑了；他知道，这是傍晚同他讲过话的那人的孩子。一只手压在枕头底下，另一只搭在被面上，手里握着薇奥拉的帽子。他俯身细看；握着帽子的手指又黑又大，再凑近些，他看出那不是个孩子，而是那人本人。他还来不及解释这重错觉，便听得脚步的疾奔与打门似的雷声。是她！他像一只受惊的老鼠般急转。旁边有道侧门，他从那里逃出，转眼便置身于一条仿佛没有尽头的走廊。那人显然已离开摇篮，赶在他前头，因为特里斯特雷姆看见前面不远他正在穿一件大衣。他在热病似的惊惶里想道，只要能拿那件大衣遮掩自己，就能悄没声地混出去，于是他跑上前去，恳求对换衣装；可等他跑到那人站过的地方，人已不在，从一堵死墙里消失了，而走廊那头，他听见她来了。他听得见她赤脚在石板上啪嗒啪嗒。哦，上帝，她要拿他怎么样？而逃路，一条也没有。他在她掌心里，同她一起被永远幽禁。他呼救，捶墙，她却越逼越近，比疾病更快，比死亡更骇人。他的指甲掐进肉里，他抬手想按住狂跳的心，随即她已扑到，把他掼倒在地，像恶汉掼倒他的情妇，她的膝盖压住他的双臂，他动弹不得，吓得发不出声，她口中的秽气直喷在他脸上。她的眼睛不再无光，它们像一对孪生的星在闪，而她还在笑，赤裸的胸脯随狂笑的痉挛起伏。「我是真理，」她大吼一声，又笑了。就在这时，特里斯特雷姆惊醒了，窒息、颤抖、精疲力竭，仿佛赛了一场跑，又输掉了。
 
-他坐了一阵，被梦的恐怖击垮了。手心还没干。但不久他又振作起来，走到门边；灯已熄尽；他把门重新关上，点起几支蜡烛，准备就寝。他本想读几页书，可他乏了，被这一天的种种情绪拖乏了，待到终于躺下，再起来吹灭蜡烛都要费一把力气。他在黑暗里躺了多久，一秒钟还是一个钟头，他事后回想不起；他觉得自己当即就迷糊过去了，可突然他一惊，从头到脚发着抖。他听见了薇奥拉的声音，绷到极限地拔起。“胆小鬼，”她这样叫了一声。随后万籁俱寂。他听了听，甚至走到门边，可整座宅子都裹在寂静里。
+他坐了一阵，被梦的恐怖击垮了。手心还没干。但不久他又振作起来，走到门边；灯已熄尽；他把门重新关上，点起几支蜡烛，准备就寝。他本想读几页书，可他乏了，被这一天的种种情绪拖乏了，待到终于躺下，再起来吹灭蜡烛都要费一把力气。他在黑暗里躺了多久，一秒钟还是一个钟头，他事后回想不起；他觉得自己当即就迷糊过去了，可突然他一惊，从头到脚发着抖。他听见了薇奥拉的声音，绷到极限地拔起。「胆小鬼，」她这样叫了一声。随后万籁俱寂。他听了听，甚至走到门边，可整座宅子都裹在寂静里。
 
-“呸！”他咕哝道，“我这是在连台搬演噩梦呢。”片刻之后，他又睡着了。
+「呸！」他咕哝道，「我这是在连台搬演噩梦呢。」片刻之后，他又睡着了。
 
 ## VIII / 八
 
@@ -1244,7 +1244,7 @@ The protest was almost incoherent. Mrs. Raritan appeared beside herself with an
 ===Chinese===
 「她这会儿睡着了，」拉里坦太太答道；「也许，」她又加了一句，「你还是不见的好。医生来过了。他说她需要静养。可你会再来的，不是吗？我是真心同情你。」
 
-拉里坦太太的眼里噙满了泪水，可这泪究竟为何而落，谁说得清呢？在特里斯特雷姆看来，她焦灼而痛楚得莫明其妙。
+拉里坦太太的眼里噙满了泪水，可这泪究竟为何而落，谁说得清呢？在特里斯特雷姆看来，她焦灼而痛楚得莫名其妙。
 
 「没有什么要紧的病，是吧？」他焦急地问。听了这一问，拉里坦太太几乎噎住。她还是摇了摇头，可特里斯特雷姆心里并不踏实。「我*一定*要见她，」他说着，摆出要上楼的样子。
 
@@ -1438,7 +1438,7 @@ The lawyer with whom he happened to be in consultation said there were many thin
 “But he devised the whole.”
 ===Chinese===
 可遗嘱虽没怎么触动特里斯特雷姆，它却把德克·范诺登（Dirck Van Norden）激得怒不可遏。「该有人把这老东西的鬼魂踹出去。」私下里提到伊拉斯图斯·瓦里克（Erastus Varick）时，他这样说。「这是件嚷到天上的事。还有，先生，你别跟我说毫无办法。」
-与他恰好磋商的那位律师说，能做的事多着呢。的确，他的点子多得叫人安心。首先，这遗嘱是亲笔的。那当然无关紧要；只是点明一个道理：外行人不该自拟遗嘱。说到这个，就连行家也该如医生不敢自医那样慎之又慎。这位律师还举了法律界的名流做例——那些法官，世人引用他们的附带意见（obiter dicta）与*in banco*（全庭）判决时备极尊崇，而他们那些遗嘱——请注意，是出自他们本人娴熟之手的——却漏洞大开，尽可让人赶着四轮马车与双马并辔车全速穿行。至于逝者的这份遗嘱，可以这么说：它站不住脚。 1860 年法律第 360 章规定：凡有配偶、子女或父母在世之人，其临终遗嘱中，以信托或其他方式遗赠给任何慈善、公益、科学、文学、宗教或传教团体、协会或法团的财产，不得超过其遗产之半。
+与他恰好磋商的那位律师说，能做的事多着呢。的确，他的点子多得叫人安心。首先，这遗嘱是亲笔的。那当然无关紧要；只是点明一个道理：外行人不该自拟遗嘱。说到这个，就连行家也该如医生不敢自医那样慎之又慎。这位律师还举了法律界的名流做例——那些法官，世人引用他们的附带意见（obiter dicta）与*in banco*（全庭）判决时备极尊崇，而他们那些遗嘱——请注意，是出自他们本人娴熟之手的——却漏洞大开，尽可让人赶着四轮马车与双马并辔车全速穿行。至于逝者的这份遗嘱，可以这么说：它站不住脚。1860 年法律第 360 章规定：凡有配偶、子女或父母在世之人，其临终遗嘱中，以信托或其他方式遗赠给任何慈善、公益、科学、文学、宗教或传教团体、协会或法团的财产，不得超过其遗产之半。
 「可他遗赠了全部。」
 
 ===Original===
@@ -1456,7 +1456,7 @@ The lawyer with whom he happened to be in consultation said there were many thin
 He emphasized the last word, and, as his meaning grew clear to Mr. Van Norden, that gentleman got very red in the face. He rang the bell.
 ===Chinese===
 「他应当得到全部。」范诺登先生斩钉截铁地说。
-「这一点我毫无异议，先生——而且我的看法是：他拿得到。这份遗嘱的日期，在瓦里克先生去世之前五天。而依照 1848 年法律第 319 章——如果我没记错，是第 6 节——凡立遗嘱人亡故前两个月内订立并签署的遗嘱，此类遗赠一概无效。先生，我认为这是一条极其明智的立法。我方才引的 1860 年那条法律，使遗嘱的半数遗赠失效； 1848 年这条则干脆把遗嘱整个取消。实际上说起来，令婿不如不立遗嘱死了倒也罢了。只是咱们私下说说：倘若瓦里克先生不是对这些法律一无所知，没有因这无知而把某些私人文件作了那样一处置——其内容不难猜到——令孙便只有一项初见的（prima facie）申请废止遗嘱的权利；因为您记得，这些法律的通过，原只为保障尚存的丈夫、妻子或*子女*可能有的利益。」
+「这一点我毫无异议，先生——而且我的看法是：他拿得到。这份遗嘱的日期，在瓦里克先生去世之前五天。而依照 1848 年法律第 319 章——如果我没记错，是第 6 节——凡立遗嘱人亡故前两个月内订立并签署的遗嘱，此类遗赠一概无效。先生，我认为这是一条极其明智的立法。我方才引的 1860 年那条法律，使遗嘱的半数遗赠失效；1848 年这条则干脆把遗嘱整个取消。实际上说起来，令婿不如不立遗嘱死了倒也罢了。只是咱们私下说说：倘若瓦里克先生不是对这些法律一无所知，没有因这无知而把某些私人文件作了那样一番处置——其内容不难猜到——令孙便只有一项初见的（prima facie）申请废止遗嘱的权利；因为您记得，这些法律的通过，原只为保障尚存的丈夫、妻子或*子女*可能有的利益。」
 他把最后那个词咬得很重，而当他的意思在范诺登先生脑子里明朗起来时，那位先生的脸涨得通红。他按了铃。
 
 ===Original===
@@ -1479,9 +1479,9 @@ In years gone by it had been Mr. Van Norden’s custom to pass the heated term 
 ===Chinese===
 往年，范诺登先生的惯例是到罗卡韦（Rockaway）去消暑。可等罗卡韦成了人山人海的去处，范诺登先生，不愧是个明白人，便发觉自家的宅子比拥挤的旅馆舒服。于是这一年夏天他照旧待在纽约，搬来与他同住的特里斯特雷姆陪着他。六月还不算十分难熬，一到七月，城市便被一股既纠缠又使人委顿的暑气造访。八月凉快些了，我们的八月向来如此；然而空气死气沉沉，纽约也算不上一束鲜花。这几个月里，特里斯特雷姆同空气一样没有生气。最初需要同情的时候，他去找过这位易怒而心肠极好的老先生，告诉他婚约碎了——他本还可以补上一句，他的心也碎了——不过在讲述时，他以情人的忠贞，竭力把那桩狠心事的狠处说轻些。
 
-“事情是这样，”他说；“我想，薇奥拉觉得她认识我认识得还不够深。说到底，我们彼此见面的次数并不多，她当时若接受了我，那也是一时兴起。此后她把这事想得更郑重了。该由我去赢取她，而不是要她主动投入我的怀抱。她是这样想的。她或许显得任性；可就是任性又怎样呢？您对女人的阅历，我相信，早使您学会了宽宥。”
+「事情是这样，」他说；「我想，薇奥拉觉得她认识我认识得还不够深。说到底，我们彼此见面的次数并不多，她当时若接受了我，那也是一时兴起。此后她把这事想得更郑重了。该由我去赢取她，而不是要她主动投入我的怀抱。她是这样想的。她或许显得任性；可就是任性又怎样呢？您对女人的阅历，我相信，早使您学会了宽宥。」
 
-“一点也不。”范诺登先生答道。于是这个话题当时就撂下了。
+「一点也不。」范诺登先生答道。于是这个话题当时就撂下了。
 
 ===Original===
 It was this semi-consolatory view which Tristrem took of the matter after the effect of the first shock had lost its force. But when he received the bundle of letters, together with the Panama hat, which, through some splendid irony, had been devised to him in the only clause of the will in which his name was mentioned, it was as though a flash had rent the darkness and revealed in one quick glare an answer to the enigma in which he groped.
@@ -1516,11 +1516,11 @@ He had not spoken to Mr. Van Norden about the letters, and the old gentleman, t
 
 “I can understand perfectly,” he said, “that you should decline to hold property on what you seem to regard as a legal quibble. But I should be very much gratified to learn in what your judgment is superior to that of the Legislature, and why you should refuse that to which you had as clear and indefeasible a claim as I have to this fob on my waistcoat. I should be really very much gratified to learn﻿—”
 ===Chinese===
-但在遗嘱检验法院（Surrogate’s Court）开审之后，场景换了一换。遗嘱被撤销了，那笔特里斯特雷姆全然不曾放在心上的产业，复归到他名下。就在那时，他把产业原原本本转给了它最初被遗赠的那家机构；也正是围绕这笔产业的处置——这处置他办得理所当然，视之为唯一正当而体面的事——他同外祖父有了一次难忘的交谈。
+但在遗嘱检验法院（Surrogate』s Court）开审之后，场景换了一换。遗嘱被撤销了，那笔特里斯特雷姆全然不曾放在心上的产业，复归到他名下。就在那时，他把产业原原本本转给了它最初被遗赠的那家机构；也正是围绕这笔产业的处置——这处置他办得理所当然，视之为唯一正当而体面的事——他同外祖父有了一次难忘的交谈。
 
 他没有对范诺登先生提起那些信，老先生出于某种顾全体面的分寸，也不便追问。何况他确信产业终归是特里斯特雷姆的；既有了这个底，在他看来就更不必去碰一件特里斯特雷姆不曾提起、多半也不愿提起的事。可等他听说特里斯特雷姆干的事，他对这件事的看法便换了另一副光景，第二天便气势汹汹地向他发起了进攻。
 
-“我完全能够理解，”他说，“你不愿意凭一件在你看来是法律小花招的由头占着产业。可我倒真想知道，你的见识究竟比州议会高明在哪里；你拒绝的那样东西，你对它的权利分明又清楚又不可剥夺，正如我对马甲上这只表坠的权利一样。我倒真想知道——”
+「我完全能够理解，」他说，「你不愿意凭一件在你看来是法律小花招的由头占着产业。可我倒真想知道，你的见识究竟比州议会高明在哪里；你拒绝的那样东西，你对它的权利分明又清楚又不可剥夺，正如我对马甲上这只表坠的权利一样。我倒真想知道——」
 
 ===Original===
 Tristrem looked at his grandfather very much as though he had been asked to open a wound. But he answered nothing. He got the letters and placed them in the old gentleman’s hand.
@@ -1544,7 +1544,7 @@ In the magnificence of his indignation, Mr. Van Norden stormed on until he lack
 ===Chinese===
 他被怒火攫住了，而正如戏台之外偶有的事，他的怒火看起来堂皇而壮丽。特里斯特雷姆怀着饮过渴本身之人的那种渴，接住了这道语言的瀑布，在其中找到了生命的水与泉。
 
-“这些信——可这怎么可能？老天爷——！你难道看不明白？——光是这么个念头就是一桩无耻。你母亲对拉里坦的兴趣，就像——就像——这足以叫疯狗都脸红。那正是在你出生前几个月——呸！伊拉斯图斯·瓦里克那副蠢相，海盗见了都要瘫软。我知道他总往那儿跑，拉里坦总往那儿跑，可随便哪个长着木头印第安人脑子的人都该明白——嗨，她们那时候就在这儿——她们三个一同来找过我，而因为我认识她父亲——我那份好意，落得的谢却少得可怜。他说他宁可先看那姑娘进坟。他一口咬定拉里坦是图她的钱才追她。不错，他一个子儿也没有——可是——那又有什么相干？祸已经闯下了。她准是在嫁那个白痴温沃林之前，把这些信交给你母亲，托她还给拉里坦。你母亲是她最贴心的闺友——她们一同在佩勒姆修道院学校（Pelham Priory）念过书。拉里坦呢，我料想出门去了。还没等他回来，你母亲——你是知道的，你出生了，她死了。她没来得及把信还回去。你父亲那个蠢货准是搜出了这些信，于是以为——可这种事怎么可能呢？天哪！真该把他从坟里刨出来抽一顿鞭子。就为这个，他留给你一顶巴拿马草帽！就为这个，你把几百万捐给了一家收容罪恶的机构！就为这个——你听着，自打基督被钉上十字架以来，比这更蠢、或比这更恶的蠢事，还没有人干出来过。”
+「这些信——可这怎么可能？老天爷——！你难道看不明白？——光是这么个念头就是一桩无耻。你母亲对拉里坦的兴趣，就像——就像——这足以叫疯狗都脸红。那正是在你出生前几个月——呸！伊拉斯图斯·瓦里克那副蠢相，海盗见了都要瘫软。我知道他总往那儿跑，拉里坦总往那儿跑，可随便哪个长着木头印第安人脑子的人都该明白——嗨，她们那时候就在这儿——她们三个一同来找过我，而因为我认识她父亲——我那份好意，落得的谢却少得可怜。他说他宁可先看那姑娘进坟。他一口咬定拉里坦是图她的钱才追她。不错，他一个子儿也没有——可是——那又有什么相干？祸已经闯下了。她准是在嫁那个白痴温沃林之前，把这些信交给你母亲，托她还给拉里坦。你母亲是她最贴心的闺友——她们一同在佩勒姆修道院学校（Pelham Priory）念过书。拉里坦呢，我料想出门去了。还没等他回来，你母亲——你是知道的，你出生了，她死了。她没来得及把信还回去。你父亲那个蠢货准是搜出了这些信，于是以为——可这种事怎么可能呢？天哪！真该把他从坟里刨出来抽一顿鞭子。就为这个，他留给你一顶巴拿马草帽！就为这个，你把几百万捐给了一家收容罪恶的机构！就为这个——你听着，自打基督被钉上十字架以来，比这更蠢、或比这更恶的蠢事，还没有人干出来过。」
 
 范诺登先生带着他义愤的堂堂威仪，咆哮下去，直到气力用尽。可他咆哮的听众听得如痴如醉，满心受用。等他终于停下，方才一直静得像只老鼠的特里斯特雷姆走到那把扶手椅边——老人筋疲力尽，瘫坐在里面——碰了碰他的肩膀。
 
@@ -1555,9 +1555,9 @@ He waited a moment for an answer, and then a very singular thing happened. From 
 
 For some time Tristrem lingered, lost in thought. It was indeed as he had said. He was gladder to feel again that he was free to love and free to be loved in return than he would have been at holding all New York in fee. As he rose from the nightmare in which he suffocated he did not so much as pay the lost estate the compliment of a regret. It was not that which had debarred him from her, nor was it for that that she had once placed her hand in his. He was well rid of it all, since in the riddance the doors of his prison-house were unlocked. For three months his heart had been not dead but haunted, and now it was instinct with life and fluttered by the beckonings of hope. He had fronted sorrow. Pain had claimed him for its own, and in its intensity it had absorbed his tears. He had sunk to the uttermost depths of grief, and, unbereft of reason, he had explored the horrors of the abyss. And now in the magic of the unforeseen he was transported to dazzling altitudes, to landscapes from which happiness, like the despot that it is, had routed sorrow and banished pain. He was like one who, overtaken by years and disease, suddenly finds his youth restored.
 ===Chinese===
-“既然他不愿我得到那笔钱，”他说，“我又怎么能留着它？怎么能呢？”面对他脸上那份赤诚，老人垂下眼睛望着地面。“得知我仍是他的儿子，”特里斯特雷姆接着说，“比占有整个纽约更让我欢喜。可即便当我以为自己不是他的儿子时，难道我就因此有理由不做绅士了么？其余的纵然全丢了，只要守住我的自尊，又有什么要紧？”
+「既然他不愿我得到那笔钱，」他说，「我又怎么能留着它？怎么能呢？」面对他脸上那份赤诚，老人垂下眼睛望着地面。「得知我仍是他的儿子，」特里斯特雷姆接着说，「比占有整个纽约更让我欢喜。可即便当我以为自己不是他的儿子时，难道我就因此有理由不做绅士了么？其余的纵然全丢了，只要守住我的自尊，又有什么要紧？」
 
-他等了一刻，等一句回答，随后一桩极不寻常的事发生了。德克·范诺登低垂的眼睛里，先是一滴、接着又一滴泪水滚落，淌进脸颊的沟壑。他喉咙里发出一个声音，不全像呜咽，也不像笑，他的嘴抽动着，头转向一旁。“自打你母亲死后，这是头一回。”他终于说。可这句没头没脑的话究竟是什么意思，谁说得清呢？
+他等了一刻，等一句回答，随后一桩极不寻常的事发生了。德克·范诺登低垂的眼睛里，先是一滴、接着又一滴泪水滚落，淌进脸颊的沟壑。他喉咙里发出一个声音，不全像呜咽，也不像笑，他的嘴抽动着，头转向一旁。「自打你母亲死后，这是头一回。」他终于说。可这句没头没脑的话究竟是什么意思，谁说得清呢？
 
 特里斯特雷姆又耽了一阵，沉浸在思索里。事情确实如他所说。重新感到自己可以自由地去爱、也可以被爱，这比领有整个纽约更叫他欢喜。从那场憋得他透不过气来的噩梦里站起来时，他对失去的产业连一声惋惜的客套都没致。横在他与她之间的本不是那笔产业，她一度把手交到他手里，也并非为了那个。摆脱干净于他再好不过，因为在这一摆脱里，牢门的锁开了。三个月来，他的心不是死了，而是被鬼魅缠住了；此刻它又灌满了生机，被希望的招引撩动。他直面过悲哀。痛苦曾把他认作己有，以其炽烈吸干了他的眼泪。他曾沉到悲愁的最深处，神志未失地探过深渊的可怖。而如今，凭着意外之事的魔法，他被送上了炫目的高处，送上那样的风景：幸福——它本就是个暴君——从那里赶走了悲哀，放逐了疼痛。他像一个被岁月和疾病压倒的人，忽然找回了青春。
 
@@ -1572,9 +1572,9 @@ But Tristrem found it more convenient to begin in the middle. He led the old gen
 ===Chinese===
 他的计划很快就定下了。他要立刻去纳拉甘西特，婚约不恢复就不走。他甚至狠下心肠，拿定主意：倘有必要，就让外祖父亲自到海滨去，同拉里坦太太理论。
 
-“我有那么多话要说，”他随即嚷道，“竟不知从哪儿说起。”
+「我有那么多话要说，」他随即嚷道，「竟不知从哪儿说起。」
 
-“从结尾开始。”外祖父提议。
+「从结尾开始。」外祖父提议。
 
 可特里斯特雷姆发觉还是从中间讲起更方便。他把老先生领进这次决裂的来龙去脉，带他从旧日的遐想一路走回较新的希望。他解释说，既然他父亲筑起的障碍已经拆除，婚约就必须当即恢复，再无迟疑的余地；他责备自己竟说过薇奥拉任性；他为她被置于的处境哀伤；他描画拉里坦太太一旦得知自己陷入的误会时会何等宽慰；在无数离题万里之后，他收尾的方式是命令外祖父写一封说明信，好给他当通行证，重新获得那不容再中断的恩宠。
 
@@ -1587,13 +1587,13 @@ But Tristrem found it more convenient to begin in the middle. He led the old gen
 
 At this Tristrem, with the blithe confidence of a lover, shook his head. “You don’t know Viola,” he answered. “Besides, I can work. Other men do﻿—why shouldn’t I?”
 ===Chinese===
-“当然——当然，”范诺登先生嚷道，带着逆流搏斗者的不耐烦。“可就算你父亲真的给拉里坦太太写过信——这一点我存疑——不过，说真的，他也什么事都干得出来——你难道不明白，你今天的处境，同你假如不曾——不曾——那是大不一样了。”
+「当然——当然，」范诺登先生嚷道，带着逆流搏斗者的不耐烦。「可就算你父亲真的给拉里坦太太写过信——这一点我存疑——不过，说真的，他也什么事都干得出来——你难道不明白，你今天的处境，同你假如不曾——不曾——那是大不一样了。」
 
-“您是指那笔钱？”
+「您是指那笔钱？」
 
-“嘿，我当然是指那笔钱，”老先生嚷道，这个问题的放肆又激起了他新一重义愤。
+「嘿，我当然是指那笔钱，」老先生嚷道，这个问题的放肆又激起了他新一重义愤。
 
-听了这话，特里斯特雷姆带着情人的无忧无虑的自信，摇了摇头。“您不了解薇奥拉，”他答道，“再说，我能工作。别的男人都工作——我为什么不能？”
+听了这话，特里斯特雷姆带着情人的无忧无虑的自信，摇了摇头。「您不了解薇奥拉，」他答道，「再说，我能工作。别的男人都工作——我为什么不能？」
 
 ===Original===
 “And be able to marry when you are ready for the grave. That’s nonsense. Unless the young lady is a simpleton, and her mother a fit subject for Bedlam, don’t tell them that you are going to work. And what would you work at, pray? No, no﻿—that won’t do. You are as fitted to go into business as I am to open a bakeshop.”
@@ -1604,11 +1604,11 @@ At this Tristrem, with the blithe confidence of a lover, shook his head. “You 
 
 Therewith the fierce old gentleman looked Tristrem in the eyes, and grasping him by the shoulder, he held him to him for a second’s space.
 ===Chinese===
-“等你一只脚进了坟再结婚吧。那是胡说。除非那位小姐是个傻子，她妈妈是个该进贝德拉姆疯人院（Bedlam）的，否则千万别告诉她们你要去工作。再说了，请问你干什么营生呢？不，不——那可不行。你适合经商，就跟我适合开面包店一样。”
+「等你一只脚进了坟再结婚吧。那是胡说。除非那位小姐是个傻子，她妈妈是个该进贝德拉姆疯人院（Bedlam）的，否则千万别告诉她们你要去工作。再说了，请问你干什么营生呢？不，不——那可不行。你适合经商，就跟我适合开面包店一样。」
 
-“我可以试试股票。”特里斯特雷姆鼓起勇气说。
+「我可以试试股票。」特里斯特雷姆鼓起勇气说。
 
-“试是可以试的，要是你起手就有圣尼古拉斯那笔钱的话。可即便那样，你也得先赔掉两份家产，才学得会怎么挣来一份。不，你就算没有六七百万，早晚有一天——那天来得越晚我越高兴——你也会有几十万。比起你从窗口扔出去的那份产业，这点钱固然寒碜，可寒碜也罢，已经超出你应得的了。这期间，我要——得了，先生，别又来你那套胡话。这三个月来你什么也没干，光会搅得我魂灵不安。你听好，我乐意给的东西你要是不收，而且还得收得痛快漂亮之至，我就——我就亲自剥夺你的继承权——真的，我说到做到。我会把我全部的家当都留给圣尼古拉斯。这游戏一个人玩得，两个人也玩得。时兴是你兴起来的，你就守着它吧。现在，要是你肯放我去歇一歇，我就感激不尽了。”
+「试是可以试的，要是你起手就有圣尼古拉斯那笔钱的话。可即便那样，你也得先赔掉两份家产，才学得会怎么挣来一份。不，你就算没有六七百万，早晚有一天——那天来得越晚我越高兴——你也会有几十万。比起你从窗口扔出去的那份产业，这点钱固然寒碜，可寒碜也罢，已经超出你应得的了。这期间，我要——得了，先生，别又来你那套胡话。这三个月来你什么也没干，光会搅得我魂灵不安。你听好，我乐意给的东西你要是不收，而且还得收得痛快漂亮之至，我就——我就亲自剥夺你的继承权——真的，我说到做到。我会把我全部的家当都留给圣尼古拉斯。这游戏一个人玩得，两个人也玩得。时兴是你兴起来的，你就守着它吧。现在，要是你肯放我去歇一歇，我就感激不尽了。」
 
 说罢，这位暴烈的老先生直视着特里斯特雷姆的双眼，抓住他的肩，把他搂向自己，搂了一秒钟的工夫。
 
@@ -1628,10 +1628,10 @@ The old song came back to him, and as he set out for the villa he hummed it gayl
 ===Chinese===
 特里斯特雷姆到达纳拉甘西特（Narragansett）后，先让人把他送到一家旅馆，除去旅途留下的零星痕迹，才敢登门去那座别墅。这是一个晴朗明媚的上午，他更衣时，敞开的窗口吹进来的提神的风，如酒一般作用在他的情绪上。微风许下了胜利。他对自己说，他从前是懈怠了、拖沓了；可他年长了些，如今是他的，他觉得自己有力量把它完全为己所用。过去将被忘记、被搁置；不，要忘得干干净净，像大自然忘记那样——而未来，还有多少事情可期！
 
-“O Magali, ma bien aimée（哦，玛加丽，我心爱的人，）
+「O Magali, ma bien aimée（哦，玛加丽，我心爱的人，）
 					
 
-					Fuyons tous deux, tous de﻿—ux﻿—”（让我们俩双双逃走，双双——）
+					Fuyons tous deux, tous de﻿—ux﻿—」（让我们俩双双逃走，双双——）
 
 那支老歌回到了他心头，往别墅去的一路，他愉快地轻轻哼着。别墅离旅馆不过一掷石之遥，转眼就到。他心里微微有些紧张，脚步便走得快。到了门口，他的兴奋愈发高涨。胸口有一种收紧的感觉。可他猛地一下站住了。小屋门上挂着一块牌子，题着一行字：「出租——带家具。」
 
@@ -1736,7 +1736,7 @@ As they walked on Jones descanted in the arbitrary didactic manner which is the 
 
 「我要回旅馆去，」他说，「你陪我走一段吧。我好久没跟人说过话了。给我讲讲闲话，就当是行善。」发出这个邀请时，特里斯特雷姆惊讶于自己的口是心非。眼下他对「字母表」琼斯做伴的兴趣，同对法警做伴的兴趣差不多。可他还是把他从卡西诺诱出来，领着他沿路往上走，指望也许不必直接发问，就能打听到一点关于她的消息。
 
-一路走着，琼斯用一种武断的、好为人师的口吻大发议论——这是姓氏不用大写字母的文人们独有的特权——还对种种题目说教一番；他并非存心要让特里斯特雷姆厌倦，只是出于一种习惯：把现成的句子演练一遍，看看它们在某个听者身上起的效果。他发觉这种练习大有好处。在发表高见时，他有时能撞上一句私下里从没想过的妙语。他讲着，特里斯特雷姆听着，指望他能说到点什么，好让自己顺势引到心头那件最要紧的事上。可这类话一个字也没涉及，直到走到那座小屋跟前，特里斯特雷姆才开了口。
+一路走着，琼斯用一种武断的、好为人师的口吻大发议论——这是那些「文人」——他们的「文」字还不够格大写——独有的特权——还对种种题目说教一番；他并非存心要让特里斯特雷姆厌倦，只是出于一种习惯：把现成的句子演练一遍，看看它们在某个听者身上起的效果。他发觉这种练习大有好处。在发表高见时，他有时能撞上一句私下里从没想过的妙语。他讲着，特里斯特雷姆听着，指望他能说到点什么，好让自己顺势引到心头那件最要紧的事上。可这类话一个字也没涉及，直到走到那座小屋跟前，特里斯特雷姆才开了口。
 
 「拉里坦一家人走了，我看见了。」他说着，朝那小屋点了点头。
 
@@ -1797,7 +1797,7 @@ After that there was nothing for Tristrem to do but to return to his grandfather
 
 Whereupon he gave Tristrem again the diamond brooch that had belonged to his daughter.
 ===Chinese===
-「谢谢你，」特里斯特雷姆闪炼其词地答道，「我有个约会——同一班火车的约会。」托了这个辞，他走进旅馆，随后一有机会便回了城。
+「谢谢你，」特里斯特雷姆闪烁其词地答道，「我有个约会——同一班火车的约会。」托了这个辞，他走进旅馆，随后一有机会便回了城。
 
 一打听，果然如琼斯所说。拉里坦太太和拉里坦小姐乘的是两天前启航的一班轮船。那天是星期五。最快的一班冠达邮轮（Cunarder）将于次日早晨启航，特里斯特雷姆觉得，他抵达那一岸时，即便赶不上星期三那班船同时到，至多也不过晚几个钟头。于是必要的准备他毫不耽搁地办起来。作为其中一桩，他去了三十九街（Thirty-ninth Street）那座宅子。在那里，一个从地下室走出来的矮胖爱尔兰女人用化不开的怀疑打量着他，他由此得知，这座宅子同纳拉甘西特的小屋一样，也挂出了出租。从她嘴里能得到的唯一地址，是城里南区一位房地产经纪的。他立刻赶了过去。可即便在那里，打听到的消息也很寥寥。宅子按一年出租。经纪人了解的是，在这一年里，拉里坦太太打算在国外完成女儿的音乐学业；在哪个国家，经纪人不知道。宅子租约所得的租金，将拨交东西信托公司（East and West Trust Co.）。再多的他也说不出。于是特里斯特雷姆满怀希望地赶奔华尔街（Wall Street）；可东西信托公司的秘书比经纪人还语焉不详。关于拉里坦太太的下落他一无所知，而且听那口气，他连关心都懒得关心。不过，礼貌里自有一种柔顺剂，再笨的粗人也软化得了，而这柔顺剂特里斯特雷姆正有。他的举止里有一种浸透一切的、难以抗拒的教养，受到那样的粗声粗气接待时，他脸上浮起的那份困惑，竟使秘书不由自主地卸了防，从他那忙碌的清闲中转过身来，告诉特里斯特雷姆：倘若拉里坦太太没把地址留在他这里，那她准是给了那位持有代收地产租金收益委托书的律师。那律师姓梅格斯（Meggs），办公室在米尔斯大楼（Mills Building）。
 
@@ -1818,7 +1818,7 @@ Tristrem, unaffected by the gossip of the smoking room, to which, indeed, he len
 ===Chinese===
 这趟旅程同别的任何一趟并无二致，只有一点例外：旅行的潮流正朝着相反方向，舱位客人寥寥。这些人里没有一个特里斯特雷姆从前见过；然而开船两天之后，几乎没有谁不被他的容貌与风度吸引，不由自主地要来攀一层更深的交情。其中，一位在餐桌上坐在他旁边的英国人，和一位坐在他对面的年轻小姐，格外得了他的注意。后者的眼睛里有一种早慧男孩的淘气神情。她极其漂亮；金发白肤，一张嘴仿佛在说「吻我吧」——正是法国人所谓的*frimousse frottée de champagne*（一副香槟搓出来的小脸儿）；她谈吐之活泼，尤为出众。陪伴她的是一位年长的人，只在餐桌旁露过一回面，航程其余的时间里都裹着披肩待在女士舱里，想必是有人把茶点给她送进去。
 据传，这位小姐曾是欢乐剧院（Gaiety）的当红演员，不久前又属于一个在美国散了班的滑稽剧团。还有传言——可是话说回来，谁的背后没人说坏话呢？您，先生，还有您，夫人，正读着这一页的诸位，自然从没被人议论过半句不敬的话；可旁人怎么说您的邻人？您自己又说过些什么？
-特里斯特雷姆不为吸烟室里的流言所动——那些话他其实也只漫不经心地听了半耳朵——任凭这位小姐领着他在甲板上走了个来回，并且一如既往地，任由自己被人通用。倘若女士舱里那位年长的人也要他这样殷勤，他也会同样爽快而殷勤地奉上。他并不是一个好的听众，虽然看着像；但这位小姐谈话里有一股爽利的海风气息，帮他把海上旅行的种种不适忘掉了不少。于是他陪她一英里又一英里地走；等她走腻了这项消遣，他便把她舒舒服服安顿好，等再需要他的时候，自己到吸烟室里消磨时光。
+特里斯特雷姆不为吸烟室里的流言所动——那些话他其实也只漫不经心地听了半耳朵——任凭这位小姐领着他在甲板上走了个来回，并且一如既往地，任由自己被人使唤。倘若女士舱里那位年长的人也要他这样殷勤，他也会同样爽快而殷勤地奉上。他并不是一个好的听众，虽然看着像；但这位小姐谈话里有一股爽利的海风气息，帮他把海上旅行的种种不适忘掉了不少。于是他陪她一英里又一英里地走；等她走腻了这项消遣，他便把她舒舒服服安顿好，等再需要他的时候，自己到吸烟室里消磨时光。
 
 ===Original===
 It was there that he became acquainted with the Englishman who sat next to him at table. His name, he learned, was Ledyard Yorke. He was an artist by profession, and in the course of a symposium or two Tristrem discovered that he was a very cultivated fellow besides. He seemed to be well on in the thirties, and it was evident that there were few quarters of the globe with which he was not familiar. He was enthusiastic on the subject of French literature, but the manufactures of the pupils of the Beaux Arts he professed to abominate.
@@ -1871,7 +1871,7 @@ Soon after, Tristrem turned, too, and found his way to the smoking room. In some
 “**The Sphinx.** I am guarding my secret, I calculate and I dream.
 ===Chinese===
 「**斯芬克斯。**你这般匆忙，要去往何处？
-「**喀迈拉。**我在迷宫的回廊里驰骋。我腾上山顶。我掠过浪尖。我在绝壁脚下吠叫。我攀住云的裙裾。我用驯练的尾巴扫过海岸。群山的曲线取自我双肩的形状。可你呢——我看你永远纹丝不动，再不就用爪尖在沙上画字母。
+「**喀迈拉。**我在迷宫的回廊里驰骋。我腾上山顶。我掠过浪尖。我在绝壁脚下吠叫。我攀住云的裙裾。我用拖曳的尾巴扫过海岸。群山的曲线取自我双肩的形状。可你呢——我看你永远纹丝不动，再不就用爪尖在沙上画字母。
 「**斯芬克斯。**我守着我的秘密，我计算，我梦想。
 
 ===Original===
@@ -1971,7 +1971,7 @@ And then from Tristrem new questions came thick and fast. The concierge, encoura
 The Orient Express, as Tristrem knew, goes through Southern Germany into Austria, thence down to Budapest and on to Constantinople. That Viola and her mother had any intention of going farther than Vienna was a thing which he declined to consider. On the way to Vienna was Stuttgart and Munich. In Munich there was Wagner every other night. In Stuttgart there was a conservatory of music, and at Vienna was not the Opera world-renowned? “They have gone to one of those three cities,” he told himself. “Viola must have determined to relinquish the Italian school for the German. H’m,” he mused, “I’ll soon put a stop to that. As to finding her, all I have to do is go to the police. They keep an eye on strangers to some purpose. Let me see﻿—I can get to Stuttgart by tomorrow noon. If she is not there I will go to Munich. I rather like the idea of a stroll on the Maximilien Strasse. It would be odd if I met her in the street. Well, if she isn’t in Munich she is sure to be in Vienna.” And as he entered the Grand Hôtel he smiled anew in dreams forecast.
 Tristrem carried out his programme to the end. But not in Stuttgart, not in Munich, nor in Vienna either, could he obtain the slightest intelligence of her. In the latter city he was overtaken by a low fever, which detained him for a month, and from which he arose enfeebled but with clearer mind. He wrote to Viola two letters, and two also to her mother. One of each he sent to the Rue Scribe, the others to Founders’ Court. When ten days went by, and no answer came, he understood for the first time what the fable of Tantalus might mean, and that of Sisyphus too. He wrote at length to his grandfather, describing his Odyssey, his perplexities, and asking advice. He even wrote to Jones﻿—though much more guardedly, of course﻿—thanking him for his cable, and inquiring in a post-scriptum whether he had heard anything further on the subject of the Raritans’ whereabouts. These letters were barely despatched when he was visited by a luminous thought. The idea that Viola intended to relinquish Italian music for that of Wagner had never seemed to him other than an incongruity. “Idiot that I am!” he exclaimed; “she came abroad to study at Milan, and there is where she is. She must have left the Orient Express at Munich and gone straight down through the Tyrol.” And in the visitation of this comforting thought Tantalus and Sisyphus went back into the night from which they had come; in their place came again the blue-eyed divinity whose name is Hope.
 ===Chinese===
-于是特里斯特雷姆的问题连珠炮似的发了出去。门房太太得了枚人称「白家伙」的钱币——市面上通行五法郎的那一种——顿时健谈起来。从她滔滔不绝的枝蔓里剥出来的核，不外乎这样：拉里坦太太母女前一日上了东方快车（Orient Express）。至于去向，她自称一无所知。猜想她有的是，实据一点没有；而迷失在放肆的臆测里，她显然其乐无穷。「*Bien le bonjour*（就此别过），」特里斯特雷姆颇为沮丧、转身要走时，她说——「*Bien le bonjour, m’sie u; si j’ose m’exprimer ainsi.*（就此别过，先生；恕我斗胆这么说。）」
+于是特里斯特雷姆的问题连珠炮似的发了出去。门房太太得了枚人称「白家伙」的钱币——市面上通行五法郎的那一种——顿时健谈起来。从她滔滔不绝的枝蔓里剥出来的核，不外乎这样：拉里坦太太母女前一日上了东方快车（Orient Express）。至于去向，她自称一无所知。猜想她有的是，实据一点没有；而迷失在放肆的臆测里，她显然其乐无穷。「*Bien le bonjour*（就此别过），」特里斯特雷姆颇为沮丧、转身要走时，她说——「*Bien le bonjour, m’sieu; si j’ose m’exprimer ainsi.*（就此别过，先生；恕我斗胆这么说。）」
 东方快车，特里斯特雷姆知道，取道南德意志入奥地利，再南下布达佩斯，直抵君士坦丁堡。薇奥拉和她母亲若有意去维也纳以远，这念头他拒绝考虑。去维也纳的路上有斯图加特和慕尼黑。慕尼黑隔天一晚瓦格纳。斯图加特有一所音乐院；而维也纳，那里的歌剧院不是举世闻名么？「她们去了这三座城之一，」他对自己说。「薇奥拉必是打定主意，弃意大利学派而就德国的了。哼，」他沉吟道，「我很快就能叫这事了结。至于找她，我只需去找警察。他们盯外乡人盯得很有章法。让我想想——明天中午我能到斯图加特。她若不在，我就去慕尼黑。到马克西米利安街（Maximilien Strasse）上散散步，这主意我颇喜欢。若在街上撞见她，那才有趣。好吧，她若不在慕尼黑，准在维也纳。」走进大饭店（Grand Hôtel）时，他重新微笑起来，沉入预支的梦里。
 特里斯特雷姆把这计划执行到了底。可斯图加特没有，慕尼黑没有，维也纳也没有她一丝一毫的消息。在最后一座城里，一场低烧追上了他，把他绊了一个月；病愈起身时，人虽虚弱，头脑倒清明了。他给薇奥拉写了两封信，给她母亲也写了两封。各寄一封到斯克里布街，另两封到创始人巷。十天过去，音信全无，他这才第一次懂得坦塔罗斯（Tantalus）的寓言可能是什么意思，西西弗斯（Sisyphus）的也是。他给祖父写了一封长信，述说他的奥德赛和他的困顿，讨个主意。他甚至写信给琼斯——自然要小心得多——谢过他的电报，又在附言里问一句：关于拉里坦母女的下落，可有进一步的耳闻。这几封信刚发出去，一道灵光拜访了他。薇奥拉有意弃意大利音乐而就瓦格纳，这念头在他心里从来就不像话。「我真是个白痴！」他嚷道；「她出国是去米兰求学的，她人就在那儿。她一定是在慕尼黑下了东方快车，取道蒂罗尔（Tyrol）一路南下。」在这道宽慰之念的降临中，坦塔罗斯和西西弗斯退回了他们来的黑夜；顶替他们的，又是那位蓝眼睛的、名叫希望的神祇。
 
@@ -1982,7 +1982,7 @@ Early in spring he reached Milan again. He had written from Bergamo to the Rue S
 ===Chinese===
 从维也纳到米兰，这趟旅行既不容易，也不舒服；但有希望相助，不丢性命、不失理智也能走完。希望把特里斯特雷姆送到了目的地，随后便消失了。整个米兰，打听不到薇奥拉的一丝消息。他又给她写信。结果依旧。「我就像个被诅咒的人。」他想。那天夜里，他梦见自己在街上拦住过路人，举着帽子问他们：可曾见过一位美得出奇的姑娘，生着琥珀色的眼睛。他遇哪国人便用哪国语发问——法语、德语、意大利语；有一次，对一位瘦小的老妇人，他说起了自己发明的行话。她却笑了，像是听懂了，还给他指了一家妓院（lupanar）的地址。
 他在米兰闲荡了一阵，随后去佛罗伦萨，去罗马，去那不勒斯，甚至渡海到了巴勒莫；再循原路折返，又访了那些较小的城市和边僻的、游人罕至的城镇。总有个什么在他耳边说：她近在咫尺，正像那位中了魔法的公主，等着他的到来。于是他寻了又寻，时而精疲力竭，时而被死而复生的希望、被她仿佛就在眼前的幻感重新振作。但在这番搜寻里，他的夜夜是白的。天亮之前他能睡着的情形，少而又少。
-初春时节，他重又到了米兰。他先前从贝加莫（Bergamo）写信到斯克里布街，请把他的信转寄此地；抵达时交给他的那批信件里，有一封纽约来的电报。「回来，」电文说；「她在这里。」电报是他祖父德克·范诺登打来的。特里斯特雷姆读着它，从头到脚颤抖起来。这天是星期二；他盘算着，赶星期六的轮船去勒阿弗尔（Havre），时间刚刚好。一个钟头后，他已坐在开往德森扎诺（Desenzano）的火车上，打算从那里搭船去里瓦（Riva），再折上慕尼黑，好赶东方快车回法国的返程。
+初春时节，他重又到了米兰。他先前从贝加莫（Bergamo）写信到斯克里布街，请把他的信转寄此地；抵达时交给他的那批信件里，有一封纽约来的电报。「回来，」电文说；「她在这里。」电报是他祖父德克·范诺登打来的。特里斯特雷姆读着它，从头到脚颤抖起来。这天是星期二；他盘算着，赶到勒阿弗尔（Havre）搭上星期六的轮船，时间刚刚好。一个钟头后，他已坐在开往德森扎诺（Desenzano）的火车上，打算从那里搭船去里瓦（Riva），再折上慕尼黑，好赶东方快车回法国的返程。
 
 ## XIV / 十四
 
@@ -2125,7 +2125,7 @@ With patient, scrutinizing attention Tristrem looked in her eyes and at her face
 ===Chinese===
 「抱歉给你们添了这么多麻烦，」他镇定地对约克和那位被唤来帮忙的侍者说，「我现在完全好了。」他又站起身，侍者见他已恢复，便退了出去。门在那人身后关上，特里斯特雷姆毅然走回画前。
 
-画正如约克所形容。背景是一轮落日，像铙钹的一记记朱红重击，溅着金点，裂着红的奇想。前景振翅着一只吐火怪，画得那样巧，人几乎听得见它翅翼的嗡嗡。怪物的下方，蹲伏着斯芬克斯。自岁月的巢高处，一个个时代无痕无迹地流逝而过。斯芬克斯蹲坐着沉思，一动不动，一言不发。
+画正如约克所形容。背景是一轮落日，像铙钹的一记记朱红重击，溅着金点，裂着红的奇想。前景振翅着一只喀迈拉，画得那样巧，人几乎听得见它翅翼的嗡嗡。怪物的下方，蹲伏着斯芬克斯。自岁月的巢高处，一个个时代无痕无迹地流逝而过。斯芬克斯蹲坐着沉思，一动不动，一言不发。
 
 特里斯特雷姆耐着性子、仔仔细细地端详她的眼睛和脸。没有认错，是薇奥拉。世上可还有第二个她这样的姑娘？这便是她的秘密！抑或秘密根本不存在，是他自己误会了？
 
@@ -2192,10 +2192,10 @@ Mrs. Manhattan, who was returning with spoils from the Rue de la Paix, asked hi
 Mrs. Manhattan complained of this conduct to Nicholas, her husband, alleging that the young man was fatuous in his impertinence.
 “My dear,” returned that wise habitué of the Athenaeum, “when a man gives away seven million, it is because he has forgotten how to be conventional.”
 ===Chinese===
-归程无事故，也无奇遇。除非铁路倾覆、轮船失事，没有什么能分去他的思绪。甚至可能，他的头脑是空的，空得像一张无人的停尸架，却又被一个压倒一切的执念缠绕着。旅人应办的寻常事务，他机械地一一办妥，那神情气度，像一介受着催眠暗示的臣民。同船渡海的一位后来人说，大半的时间里，他脸上的表情是全然的茫然。他能蜷在同一个姿势里几个钟头，一根手指刚好分开双唇；随后又猛然一惊，带着纵乐初醒之人的战栗。
-曼哈顿夫人（Mrs. Manhattan）正带着和平街（Rue de la Paix）的战利品回国。一天下午，恰同他一道走下舱梯，她问他这一冬是在哪儿过的。
+归程无事故，也无奇遇。除非铁路倾覆、轮船失事，没有什么能分去他的思绪。甚至可能，他的头脑是空的，空得像一张无人的停尸架，却又被一个压倒一切的执念缠绕着。旅人应办的寻常事务，他机械地一一办妥，那神情气度，像一个受着催眠暗示的受术者。一位同船渡海的旅伴事后曾说，大半的时间里，他脸上的表情是全然的茫然。他能蜷在同一个姿势里几个钟头，一根手指刚好分开双唇；随后又猛然一惊，带着纵乐初醒之人的战栗。
+曼哈顿太太（Mrs. Manhattan）正带着和平街（Rue de la Paix）的战利品回国。一天下午，恰同他一道走下舱梯，她问他这一冬是在哪儿过的。
 「是的，正是。」特里斯特雷姆答，径自若无其事地走了。
-曼哈顿夫人向她丈夫尼古拉斯（Nicholas）抱怨这一举止，说这年轻人蠢得无礼。
+曼哈顿太太向她丈夫尼古拉斯（Nicholas）抱怨这一举止，说这年轻人蠢得无礼。
 「亲爱的，」这位雅典娜俱乐部（Athenaeum）的贤明常客答道，「一个人把七百万拱手让人，那是因为他已经忘了怎样讲究俗套。」
 
 ===Original===
@@ -2324,7 +2324,7 @@ Truly it was pitiful. She looked ten years older. From a handsome, well-preserve
 
 拉里坦太太第一个招呼他，用的是她特有的那种慈母式的亲热。她说话时，薇奥拉走上前来，说了一句平常话，又回到原来的位子。
 
-“跟我来。”拉里坦太太说，把他领到一张软垫的S形长椅前，两人都寻了座位坐下。“现在跟我讲讲你自己吧，”她又说，“这些日子你都在哪儿？”
+「跟我来。」拉里坦太太说，把他领到一张软垫的S形长椅前，两人都寻了座位坐下。「现在跟我讲讲你自己吧，」她又说，「这些日子你都在哪儿？」
 
 说来实在可怜。她看上去老了十岁。一年之间，风韵犹存的美貌妇人便被年岁追上了。
 
@@ -2337,13 +2337,13 @@ Truly it was pitiful. She looked ten years older. From a handsome, well-preserve
 
 At this announcement Mrs. Weldon looked perplexed.
 ===Chinese===
-“我一直在欧洲，您知道的，”特里斯特雷姆答道；“我从维也纳（Vienna）给您写过信，后来又从罗马（Rome）写过。”
+「我一直在欧洲，您知道的，」特里斯特雷姆答道；「我从维也纳（Vienna）给您写过信，后来又从罗马（Rome）写过。」
 
-“真遗憾，”拉里坦太太答道；“银行家们太疏忽了。有好些信准是遗失在路上了。您——您冬天想必过得惬意。您外祖父可好？”
+「真遗憾，」拉里坦太太答道；「银行家们太疏忽了。有好些信准是遗失在路上了。您——您冬天想必过得惬意。您外祖父可好？」
 
-“还没见着。我刚下船。”
+「还没见着。我刚下船。」
 
-听了这话，韦尔登太太（Mrs. Weldon）露出困惑的神色。
+听了这话，韦尔登太太（Mrs. Weldon，原著笔误，实指拉里坦太太）露出困惑的神色。
 
 ===Original===
 “Is it possible that you only arrived this evening?” she asked.
@@ -2354,13 +2354,13 @@ At this announcement Mrs. Weldon looked perplexed.
 
 “Yes, I came on the Bourgogne.”
 ===Chinese===
-“您是今天傍晚才到的？”她问道。
+「您是今天傍晚才到的？」她问道。
 
-“是的，我想见薇奥拉。您知道，已经快一年了，自从——自从——我在欧洲找过你们母女俩，可是——”
+「是的，我想见薇奥拉。您知道，已经快一年了，自从——自从——我在欧洲找过你们母女俩，可是——」
 
-“瓦里克先生，我是不是听您说，您今天才从欧洲到？”说话的正是那位把全副精力献给社交界利益的先生。
+「瓦里克先生，我是不是听您说，您今天才从欧洲到？」说话的正是那位把全副精力献给社交界利益的先生。
 
-“是的，我乘布尔戈涅号（Bourgogne）回来的。”
+「是的，我乘布尔戈涅号（Bourgogne）回来的。」
 
 ===Original===
 “Was Mrs. Manhattan on board?”
@@ -2371,13 +2371,13 @@ As yet Tristrem had had no opportunity of exchanging a word with Viola. To his h
 
 “Viola,” he began, but she stayed his speech with a gesture.
 ===Chinese===
-“曼哈顿太太（Mrs. Manhattan）在船上么？”
+「曼哈顿太太（Mrs. Manhattan）在船上么？」
 
 特里斯特雷姆答说在，于是那位先生就曼哈顿太太的消夏计划发表起一番洋洋洒洒的高论。他还说着，一个仆人来禀告那位雾气蒸腾的少女，说她的女仆和马车到了，不多时那位小姐便离了客厅。随后那位社交界代理人也不见了踪影，又过片刻，方才同拉里坦小姐交谈的那位青年也带着他的华服走了。
 
 到目前为止，特里斯特雷姆还没有机会同薇奥拉交换一句话。他对着女主人热烈地谈了半天不着边际的话；等到那个一直占着薇奥拉注意力的少年到拉里坦太太跟前道晚安时，特里斯特雷姆便离开那张S形软椅，穿过客厅，走到姑娘坐着的地方。
 
-“薇奥拉，”他开口道，她却打个手势止住了他的话。
+「薇奥拉，」他开口道，她却打个手势止住了他的话。
 
 ===Original===
 The young man was leaving the room, and it was evident from Mrs. Raritan’s attitude that it was her intention to leave it also.
@@ -2390,9 +2390,9 @@ Then he turned to the girl. She, too, looked older, or, perhaps, it would be mor
 ===Chinese===
 那少年正要出屋，从拉里坦太太的姿态看，她也打算离开了。
 
-“我乏了，”前门关上时，那位夫人说；“你们不介意吧？”特里斯特雷姆看见她站起身，也早已起来，走上前去，俯身吻了吻她的手，然后抢在她前面到门帘边，替她掀起帘子让她过去。
+「我乏了，」前门关上时，那位夫人说；「你们不介意吧？」特里斯特雷姆看见她站起身，也早已起来，走上前去，俯身吻了吻她的手，然后抢在她前面到门帘边，替她掀起帘子让她过去。
 
-“晚安，拉里坦太太，”他说；“晚安，好梦。”
+「晚安，拉里坦太太，」他说；「晚安，好梦。」
 
 随后他转向姑娘。她也显老了些，或者，说得更确切些，是显得更成熟了。早年那一点芬芳已从她脸上散去几分，但她依旧像从前一样美。
 
@@ -2409,7 +2409,7 @@ The words came from him very gravely, and when he had uttered them he looked dow
 
 拉里坦太太出了客厅，特里斯特雷姆放落门帘，站了片刻，让他饥渴的眼睛在她眼中饱餐。他终于开口了。
 
-“*他*死了，薇奥拉。”
+「*他*死了，薇奥拉。」
 
 这几句话说得很沉重，说完，他垂眼望着地毯。
 
@@ -2422,13 +2422,13 @@ The words came from him very gravely, and when he had uttered them he looked dow
 
 “Royal Weldon,” he made answer, and as he did so he looked up at her.
 ===Chinese===
-“死了！谁死了？你这是什么意思？”
+「死了！谁死了？你这是什么意思？」
 
-“他死了，”他重复道，眼睛仍旧低垂着。
+「他死了，」他重复道，眼睛仍旧低垂着。
 
-“他！哪个他？你在说什么呀？”她已离开座位，同他正面对着。
+「他！哪个他？你在说什么呀？」她已离开座位，同他正面对着。
 
-“罗亚尔·韦尔登。”他答道，一面抬眼望她。
+「罗亚尔·韦尔登。」他答道，一面抬眼望她。
 
 ===Original===
 Her hands fluttered like falling leaves. An increased color mounted to her cheeks, and disappearing, left them white. Her lips trembled.
@@ -2441,11 +2441,11 @@ Her hands fluttered like falling leaves. An increased color mounted to her cheek
 ===Chinese===
 她的双手像落叶般颤动。一阵更浓的红晕升上双颊，随即褪去，留下两颊惨白。她的嘴唇发着抖。
 
-“我不明白。”她喘着气说。随后，当她的眼睛睁大，直盯着他的眼睛，他看出她终于明白了。她那双颤动的手已经掐住自己的喉咙，仿佛要扯开一只看不见的攫握。她的嘴唇泛了灰。她面如死灰。
+「我不明白。」她喘着气说。随后，当她的眼睛睁大，直盯着他的眼睛，他看出她终于明白了。她那双颤动的手已经掐住自己的喉咙，仿佛要扯开一只看不见的攫握。她的嘴唇泛了灰。她面如死灰。
 
-“这样更好，不是么？”他问道，在她脸上搜寻欢喜的迹象。他望着她，她却直往后退。她的双手已离开喉咙，紧紧钳住额头；她眼里那副惊骇错愕的神情，被另一种近似憎恨的神情割裂、遮蔽了。
+「这样更好，不是么？」他问道，在她脸上搜寻欢喜的迹象。他望着她，她却直往后退。她的双手已离开喉咙，紧紧钳住额头；她眼里那副惊骇错愕的神情，被另一种近似憎恨的神情割裂、遮蔽了。
 
-“竟是你，”她结结巴巴地说，“竟是你？”
+「竟是你，」她结结巴巴地说，「竟是你？」
 
 ===Original===
 “Yes,” he answered, with an air of wonder that equalled her own; “yes﻿—”
@@ -2456,11 +2456,11 @@ Her hands fluttered like falling leaves. An increased color mounted to her cheek
 
 She had fallen into a chair, and he was at her feet.
 ===Chinese===
-“是的，”他答道，一脸的惊异不亚于她；“是的——”
+「是的，」他答道，一脸的惊异不亚于她；「是的——」
 
-“你是告诉我，罗亚尔·韦尔登死了，而且是你——是你——”
+「你是告诉我，罗亚尔·韦尔登死了，而且是你——是你——」
 
-“事情是这样，”他开口了，被自己的惊讶推着，要寻一种解释的样子。“事情是这样——你瞧——嗯，我去了里瓦（Riva）。就是那个把你的帽子送回来的人——天哪，薇奥拉，你难道不高兴么？”
+「事情是这样，」他开口了，被自己的惊讶推着，要寻一种解释的样子。「事情是这样——你瞧——嗯，我去了里瓦（Riva）。就是那个把你的帽子送回来的人——天哪，薇奥拉，你难道不高兴么？」
 
 她已跌坐进一张椅子，他跪在她脚边。
 
@@ -2473,11 +2473,11 @@ She had fallen into a chair, and he was at her feet.
 
 She clinched her hand as though she sought the strength wherewith to strike. And then the fingers loosened again. She moved still farther away. The hatred left her eyes, as the wonder had done before. With the majesty which Mary Stuart must have shown when she bade farewell to England, to the sceptre, and to life, Viola Raritan turned to him again:
 ===Chinese===
-“你难道不高兴么？”他追问。“往后就会——”可他原本要说什么，那句话终究没有说完。姑娘从他身边缩开去，仿佛他是条拔了毒牙的蝰蛇。
+「你难道不高兴么？」他追问。「往后就会——」可他原本要说什么，那句话终究没有说完。姑娘从他身边缩开去，仿佛他是条拔了毒牙的蝰蛇。
 
-“杀人犯！”她嘶声道。“杀人犯！”她又嘶了一声。“这是遭了什么咒——”
+「杀人犯！」她嘶声道。「杀人犯！」她又嘶了一声。「这是遭了什么咒——」
 
-“薇奥拉，我是为了你。”
+「薇奥拉，我是为了你。」
 
 她攥紧了手，仿佛在寻找一击的力量。随后手指又松开了。她挪得离他更远。憎恨从她眼中退去，正如先前错愕的退去一样。薇奥拉·拉里坦带着玛丽·斯图亚特（Mary Stuart）向英格兰、向权杖、向生命诀别时必曾有过的那种威仪，重新转向他：
 
@@ -2488,9 +2488,9 @@ She clinched her hand as though she sought the strength wherewith to strike. And
 
 He staggered to the door and let himself out. And then, as the night-air affects one who has loitered over the wine, he reeled.
 ===Chinese===
-“我爱过他。”她低声说，声音轻得直到她已出了客厅，特里斯特雷姆——他还蹲在她空出来的椅子边——才完全捉住这句话的分量。
+「我爱过他。」她低声说，声音轻得直到她已出了客厅，特里斯特雷姆——他还蹲在她空出来的椅子边——才完全捉住这句话的分量。
 
-“薇奥拉！”他喊道。可她已经走了。“薇奥拉！不，不；这不可能。这不可能，”他站起身来，一遍遍重复；“这不可能。”
+「薇奥拉！」他喊道。可她已经走了。「薇奥拉！不，不；这不可能。这不可能，」他站起身来，一遍遍重复；「这不可能。」
 
 他踉跄着走到门口，自己出去了。随后，正如夜气作用于流连酒盏的人，他摇晃起来。
 
@@ -2503,7 +2503,7 @@ Half an hour later, Tristrem Varick was the occupant of a room that was not as l
 ===Chinese===
 在一种据说会造访溺死者临终意识的幻象里，一桩桩久已忘却的琐事喧腾着涌上他的心头。他同它们搏斗，徒劳无功；这些事确实琐碎，可在它们的围攻里，他看清了：不可能的竟是实情。
 
-他像个梦游者般漫无目的，一面又同自己讲着道理，沿麦迪逊大道走下去，一直走到广场。在那里拐上莱克星顿（Lexington），进了格拉默西公园。不多时，他发觉自己正站在韦尔登家门口。“可我在这儿做什么？”他喃喃自问。他倚着栏杆站了一小会儿，想把思绪聚拢来。随后，一个穿蓝外衣、纽扣锃亮的人物踱了过去，他像是明白了。他离开倚着的栏杆，绕公园转了半圈，朝河的方向走去。走到第二大道（Second Avenue），一列高架铁路的火车在近旁的街角上火光一闪，像一条半空的巨龙，掠过去，掠远，没入不见。右边是一座大工厂，特里斯特雷姆在陌生的街道上继续走，心里想：车上的人、工厂的工人、左近的住户，若是猜得出他的来意，会说什么呢。河还有一段路。多可惜，他对自己说，多可惜，当初没有接受大海的邀请。那样会好得多，稳得多，也体面得多。接着他又想起外祖父，心里充满了绞痛。为了不让那老人受苦，他什么都肯做。可现在太迟了。一盏照亮一道敞开大门的煤气灯引起他的注意；他朝里望了望，那建筑空旷得像间讲演堂。说到底，他断定，也许这里最好。
+他像个梦游者般漫无目的，一面又同自己讲着道理，沿麦迪逊大道走下去，一直走到广场。在那里拐上莱克星顿（Lexington），进了格拉默西公园。不多时，他发觉自己正站在韦尔登家门口。「可我在这儿做什么？」他喃喃自问。他倚着栏杆站了一小会儿，想把思绪聚拢来。随后，一个穿蓝外衣、纽扣锃亮的人物踱了过去，他像是明白了。他离开倚着的栏杆，绕公园转了半圈，朝河的方向走去。走到第二大道（Second Avenue），一列高架铁路的火车在近旁的街角上火光一闪，像一条半空的巨龙，掠过去，掠远，没入不见。右边是一座大工厂，特里斯特雷姆在陌生的街道上继续走，心里想：车上的人、工厂的工人、左近的住户，若是猜得出他的来意，会说什么呢。河还有一段路。多可惜，他对自己说，多可惜，当初没有接受大海的邀请。那样会好得多，稳得多，也体面得多。接着他又想起外祖父，心里充满了绞痛。为了不让那老人受苦，他什么都肯做。可现在太迟了。一盏照亮一道敞开大门的煤气灯引起他的注意；他朝里望了望，那建筑空旷得像间讲演堂。说到底，他断定，也许这里最好。
 
 半个钟头之后，特里斯特雷姆·瓦里克成了一间屋子的住客，那屋子还没有他外祖父家的一间储藏室大。家具是一张木凳。固定的设备只有一件抽水器。地面铺着瓷砖，墙壁上半截是白的，下半截是红的。屋子本身非常干净。没有窗，那扇铁栅门已从外面上了锁。隔壁的拘室里，一个喝醉的妓女正用一支哀婉的小调把夜撕开。
 
@@ -2553,11 +2553,11 @@ The attorney who was retained for the defence﻿—not, however, through any wis
 
 可是犯罪的动机究竟是什么？这个问题后来膨胀得像一座金字塔，而在它受到认真审视之前很久，就已证实致韦尔登于死的那处伤，不可能是自己造成的。自杀论于是当即被弃。原先拥护它喊得最响的人，此刻转而断言特里斯特雷姆是疯子。把七百万拱手送人，还有比这更现成的疯癫证据吗？除此之外，还有不少人愿意作证，说在船上特里斯特雷姆的举止就是疯子的举止——再说，他不是一口咬定自己神智完全清楚吗？哪有疯子肯自认疯癫的？他当然是疯子。
 
-然而，一个由一位律师、一位门外汉和一位医生组成的委员会探访了特里斯特雷姆，宣布的结论恰恰相反。据他们的报告，他的神智健全得法律所允许的程度；而且，尽管那位可敬的委员会似乎并不曾疑心，说不定他还健全得略过一分。委员会的一位成员——那位门外汉——启程探访时，心里揣着不小的忐忑。事后谈起，他说自己从未有幸与比这位自首的杀人犯更温和、更有礼的人交谈过。
+然而，一个由一位律师、一位门外汉和一位医生组成的委员会探访了特里斯特雷姆，宣布的结论恰恰相反。据他们的报告，他的神智健全，完全合乎法律所允许的程度；而且，尽管那位可敬的委员会似乎并不曾疑心，说不定他还健全得略过一分。委员会的一位成员——那位门外汉——启程探访时，心里揣着不小的忐忑。事后谈起，他说自己从未有幸与比这位自首的杀人犯更温和、更有礼的人交谈过。
 
 然而动机依然无从捉摸。在这一节上，特里斯特雷姆竭尽全力地与所有人作对。他铁了心一言不发。
 
-受聘为他辩护的律师——但这并非特里斯特雷姆本人的意愿——怎么也摸不透他的当事人。「真是没法说，」他讲道；「他反复跟我说，他有罪，他神智健全，他对我的好意与同情感激不尽，*可他不希望被人辩护*。健全？他健全得同巴伐利亚国王一个样。谁听说过「坟墓」监狱（the Tombs，纽约市监狱的绰号）里哪个在押犯不想让人辩护的？这证据还不够吗？」
+受聘为他辩护的律师——但这并非特里斯特雷姆本人的意愿——怎么也摸不透他的当事人。「真是没法说，」他讲道；「他反复跟我说，他有罪，他神智健全，他对我的好意与同情感激不尽，*可他不希望被人辩护*。健全？他健全得同巴伐利亚国王一个样。谁听说过『坟墓』监狱（the Tombs，纽约市监狱的绰号）里哪个在押犯不想让人辩护的？这证据还不够吗？」
 
 ===Original===
 It was possible, of course, to impugn the testimony of the committee, but the attorney in this instance deemed it wiser to let it go for what it was worth, while showing that Tristrem, if sane at the time of the committee’s examination, was insane at the time the crime, if crime there were, was committed. It was his settled conviction that if Tristrem would only explain the motive, it would be of such a nature that the chances of acquittal would be in his favor. In this, presumably, he was correct. But, in default of any explanation, he determined that the only adoptable line of defence was the one already formulated; to wit, that in slaying Weldon his client was temporarily deranged.
@@ -2578,7 +2578,7 @@ Such is the truth about Tristrem Varick. In metropolitan drawing rooms it was no
 
 于是有一天，他也去了她那里。「你能救他。」他说。
 
-他这无异于向一尊雕像乞讨。他又去了一趟，结果还是一样。随后他第三次去见她，跪在地上，双手合十、颤抖着，用一种破碎发颤的声音，恳求她把他的孙儿从绞架上救下来。「上法庭来吧，」他哀求道；「只要你肯上法庭来！」
+他这无异于向一尊雕像乞讨。他又去了一趟，结果还是一样。随后他第三次去见她，跪在地上，双手合十、颤抖着，用一种破碎发颤的声音，恳求她把他的外孙从绞架上救下来。「上法庭来吧，」他哀求道；「只要你肯上法庭来！」
 
 「我会来的，」姑娘终于回答，「我来，看他受判。」
 

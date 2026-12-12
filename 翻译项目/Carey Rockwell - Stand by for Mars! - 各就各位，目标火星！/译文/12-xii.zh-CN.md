@@ -7,9 +7,10 @@ Aboard the space cruiser *Polaris*, Tom Corbett turned away from the control boa
 “Astro, Roger, stand by!”
 
 ===Chinese===
+
 “A中队（squadron）以下各舰，立即点火升空！”沃尔特斯指挥官的声音在视讯机里轰然作响。学院太空港管制塔里，他从面前的一幅星图上警觉地抬起头，开始逐一报出舰名：“「五车二号」，轨道切线——09834；「大角星号」，轨道切线——09835；「半人马号」，轨道切线——09836；「北极星号」，轨道切线——09837！”
 在「北极星号」火箭巡洋舰上，汤姆·科贝特从操纵台前转过身来。“是叫咱们，长官。”他对斯特朗上校说。
-“很好，科贝特。”这位太阳警卫队上校走到舱内通话器前，啪的一声合上开关。
+“很好，科贝特。”这位太阳警卫队上校走到舰内通话器前，啪的一声合上开关。
 “阿斯特罗，罗杰，准备！”
 
 ===Original===
@@ -32,8 +33,9 @@ Tom turned to the teleceiver. “Rocket cruiser *Polaris* to spaceport control.�
 “Cooling pumps, aye,” came from Astro.
 
 ===Chinese===
+
 “……点火倒计时两分——0648 时。……”
-“收到，信号清晰。”汤姆说。他关掉视讯机，转回舱内通话器。“准备升空！控制甲板呼叫雷达甲板。罗杰，前方和上方的飞行轨迹都畅通吗？”
+“收到，信号清晰。”汤姆说。他关掉视讯机，转回舰内通话器。“准备升空！控制甲板呼叫雷达甲板。罗杰，前方和上方的飞行轨迹都畅通吗？”
 “前方、上方，全部畅通。”罗杰回答。
 “控制甲板呼叫动力甲板……冷却泵充能！”
 “冷却泵，充能。”阿斯特罗复诵。
@@ -45,10 +47,11 @@ The clock hand reached the ten-second mark.
 “Stand by to raise ship!” Tom called into the intercom. The red hand moved steadily, inexorably. Tom reached for the master switch.
 
 ===Chinese===
+
 巨舰开始簌簌震颤——动力甲板上强劲的泵机渐渐攒足了势头。
 汤姆把自己扣进驾驶座，开始查看面前的一排排表盘。待到样样满意，他目光钉住计时器的秒针。头顶上，视讯机屏幕送来学院太空港清晰的画面。他望着一条条巨型巡洋舰接二连三腾空而起，火箭似的射向浩渺太空。
 计时器的指针走上了十秒刻度。
-“准备升空！”汤姆冲着舱内通话器喊道。红色指针一格一格稳稳地爬，毫不容情。汤姆伸手握住总开关。
+“准备升空！”汤姆冲着舰内通话器喊道。红色指针一格一格稳稳地爬，毫不容情。汤姆伸手握住主开关。
 
 ===Original===
 “Blast off minus—five—four—three—two—one—zero!”
@@ -81,9 +84,10 @@ Astro had deliberately turned the intercom on so Roger on the radar deck might h
 “Listen, you rocket-headed grease monkey,” yelled Roger. “If you so much as smell that grub, I’ll come down and feed you into the reactant chamber!”
 
 ===Chinese===
+
 “这才叫服务到家。”阿斯特罗说。他光着膀子，胯间勒一条宽皮带，插满大小形状各异的扳手；一手攥着一团废棉纱，不住地擦拭原子发动机的表面，两眼则时刻扫视着面前密密麻麻的仪表，搜寻发动机哪怕最细微的故障征兆。
 “不用给曼宁送了，他那一份我包圆儿。”
-阿斯特罗是存心把舱内通话器开着的，好让雷达甲板上的罗杰听见。那个角落的回敬来得又快又冲。
+阿斯特罗是存心把舰内通话器开着的，好让雷达甲板上的罗杰听见。那个角落的回敬来得又快又冲。
 “听着，你这个满脑子火箭的油猴子！”罗杰吼道，“那口吃的你敢沾一星半点儿，我就下去把你塞进反应燃料室（reactant chamber）里去！”
 
 ===Original===
@@ -153,8 +157,9 @@ Strong cut him off. “Corbett, you are in complete command. Take over—you’r
 “Yes, sir!” said Tom. He turned back to the control board, his face flushed with excitement. Twenty-four ships to maneuver and the responsibility all his own. Via a chart projected on a screen, he studied various approaches to the Moon and Luna City. What would he do if he were in command of the invading fleet? He noticed the Moon was nearing a point where it would be in eclipse on Luna City itself. He studied the chart further, made several notations and turned to the teleceiver.
 
 ===Chinese===
+
 汤姆转向斯特朗上校。
-“你觉得咱们该不该逼近——”
+“您觉得咱们该不该逼近——”
 斯特朗打断了他。“科贝特，指挥权已经全在你手里。接手干吧——跟我说话，是在耽误工夫！”
 “是，长官！”汤姆说。他转回操纵台，兴奋得满脸通红。二十四条船任他调度，责任全压在他一个人肩上。他借着投映在屏幕上的星图，把通往月球和月球城的一条条进路琢磨了个遍。倘若指挥入侵舰队的是他，他会怎么打？他注意到，月球正逼近一个位置——到那时，月球城本身将沉入月食的暗影。他继续推详星图，做了几处标记，转身面向视讯机。
 
@@ -165,10 +170,11 @@ Strong cut him off. “Corbett, you are in complete command. Take over—you’r
 “Get that, Astro?” asked Tom on the intercom.
 
 ===Chinese===
-“注意——注意——旗舰「北极星号」呼叫B、C中队——开赴七号星图八、九扇区，在那两个扇区担任巡逻。D、F中队注意——以紧急太空速度赶赴月球城，在月球城太空港上空十万英尺的高度悬停，等候后续命令。F中队三号、四号船注意——开赴六号星图六十八至七十五扇区，全部火箭熄火，就地待命。F中队其余的一号、二号船，编入A中队。A中队原地待命。”汤姆瞥了一眼时钟，按下舱内通话器的按钮。
+
+“注意——注意——旗舰「北极星号」呼叫B、C中队——开赴七号星图八、九扇区，在那两个扇区担任巡逻。D、F中队注意——以紧急太空速度赶赴月球城，在月球城太空港上空十万英尺的高度悬停，等候后续命令。F中队三号、四号船注意——开赴六号星图六十八至七十五扇区，全部火箭熄火，就地待命。F中队其余的一号、二号船，编入A中队。A中队原地待命。”汤姆瞥了一眼时钟，按下舰内通话器的按钮。
 “航线算好了吗，罗杰？”
 “右舷火箭偏转三度，黄道面上方七十八度，保准把你送到月球大道和月落街的街角——月球城的正中心，太空小子！”罗杰答道。
-“听清了，阿斯特罗？”汤姆对着舱内通话器问。
+“听清了，阿斯特罗？”汤姆对着舰内通话器问。
 
 ===Original===
 “All set,” replied Astro.
@@ -178,9 +184,10 @@ Tom turned back to the intercom.
 At more than five thousand miles an hour, the *Polaris* hurtled toward its destination. One by one the remaining ships moved alongside until all six had their needlelike noses pointed toward the pale satellite of the Moon.
 
 ===Chinese===
+
 “一切就绪。”阿斯特罗回答。
-“A中队各船注意——我是旗舰——代号「星光」（Starlight）——本舰转向。准备向我靠拢编队！”
-汤姆转回舱内通话器。
+“A中队各船注意——我是旗舰——代号‘星光’（Starlight）——本舰转向。准备向我靠拢编队！”
+汤姆转回舰内通话器。
 “动力甲板，执行！”
 「北极星号」以每小时五千多英里的速度朝目的地疾飞。其余各船次第靠上两翼，直到全部六条船针尖似的船首，齐刷刷指向那颗苍白的卫星——月球。
 
@@ -211,10 +218,11 @@ Roger’s voice came on. “Got a report for you, Tom. From command ship, Squadr
 Tom checked his charts and turned to the intercom.
 
 ===Chinese===
+
 “是的，长官。不过我也把B、C两中队派到了七号星图的八、九扇区。这样，入侵者若从那边下手，我手里还有一支游动中队可以驰援。反过来说，他若侥幸突破我的外层防御，月球城上空还有D、E两中队构成内层防御。至于A中队，我们先抢上去接敌，兴许能削弱他——至少挫掉他攻势的锋头——再让B、C、D、E四个中队从三个方向合击，把他收拾干净。”
 斯特朗默默点头。这个年轻学员正有板有眼地摆开一套防御战略。只要他能按计划走到底，进犯月球城的入侵者就讨不到多少便宜——哪怕他们不惜血本。
 罗杰的声音插了进来。“汤姆，有份战报。B中队指挥舰来的。他们发现了入侵者，正在迎上去。”
-汤姆核了核星图，转向舱内通话器。
+汤姆核了核星图，转向舰内通话器。
 
 ===Original===
 “Send them this message, Roger,” he said. “From Starlight, to command ship, Squadrons B and C—approach enemy ships from position of chart nineteen, sections one through ten.”
@@ -223,10 +231,11 @@ Strong smiled. Tom was driving his heaviest force between the invading fleet and
 Tom gave more crisp orders to his squadrons. He asked Roger for an estimated range, and then, rechecking his position, turned again to the intercom.
 
 ===Chinese===
-“罗杰，替我把这道命令发过去，”他说，“「星光」致B、C两中队指挥舰——从十九号星图一至十区的阵位向敌舰进逼。”
+
+“罗杰，替我把这道命令发过去，”他说，“‘星光’致B、C两中队指挥舰——从十九号星图一至十区的阵位向敌舰进逼。”
 “明白！”罗杰说。
 斯特朗笑了。汤姆正把自己最重的一支兵力楔进入侵舰队和目标之间——逼着来犯者往圈套里钻。
-汤姆继续向各中队下达一道道干脆利落的命令。他让罗杰报出距离测算，复核了自己的位置，又转向舱内通话器。
+汤姆继续向各中队下达一道道干脆利落的命令。他让罗杰报出距离测算，复核了自己的位置，又转向舰内通话器。
 
 ===Original===
 “Astro, how much could you get out of this baby by opening the by-pass between the cooling pumps and the reactant chamber? That’d mean feeding the stuff into the motors only half cooled.”
@@ -295,10 +304,11 @@ In a few brief sentences, Strong outlined Tom’s plan of action to the Academy 
 “Better stuff cotton in Corbett’s ears before he hears all this,” rasped Roger Manning over the intercom. “Or his head’ll be too big to go through the hatch.”
 
 ===Chinese===
+
 “再简单不过了，史蒂夫。我们大伙儿——学院里数得上号的高层——为学员演习设计了一套万无一失的考核。结果你手下这位小小年纪的科贝特，让我们活像一帮业余玩家。”
 “可您总该料到有一方会赢吧？”斯特朗问。
 “当然料到，可不该是这么个赢法。我们原打算让演习闹上两天，双方差错出得足足的，好让我们有得挑、有得记。谁知倒好，我们铅笔还没削尖，科贝特就把整场演习画上了句号。”
-“趁科贝特还没听见这些，最好先往他耳朵里塞两团棉花，”罗杰·曼宁从舱内通话器里干着嗓子说，“不然他脑袋胀起来，非卡在舱口出不去。”
+“趁科贝特还没听见这些，最好先往他耳朵里塞两团棉花，”罗杰·曼宁从舰内通话器里干着嗓子说，“不然他脑袋胀起来，非卡在舱口出不去。”
 
 ===Original===
 “Quiet, Manning,” came Astro’s voice from the power deck. “Your mouth alone is bigger than Tom’s head’ll ever be.”

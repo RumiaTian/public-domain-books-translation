@@ -26,15 +26,16 @@ She turned, with a start, and was silent. The barge that afternoon had left Nauc
 “The temple of Isis-Neith.”
 
 ===Chinese===
+
 一座村庄的轮廓映入眼帘。村落连着村落，中间点缀着神祠与宅邸。忽然，在更上游的地方，在光华的海、光的海里，巨大的针从地面高高拔起，线条颤动，隐没进光的深处。
 
 特拉叙卢斯站在船头的科拉身旁，抬手一指：
 
-「塞易斯（Sais）的方尖碑。」
+“塞易斯（Sais）的方尖碑。”
 
 她一惊，转过身去，沉默了。那天下午，游船离开诺克拉提斯（Naucratis），沿着纵横交织塞易斯诺姆（Saitic nome）的运河行来。此刻他们正接近都城塞易斯——整个下埃及的都城。他们已经望见阿努比斯大道。忽然，在一处河湾，在开着穗花、向游船俯身的高高的芦苇之间，特拉叙卢斯抬手一指：
 
-「伊西斯-奈斯神庙。」
+“伊西斯-奈斯神庙。”
 
 ===Original===
 There were sphinxes: they seemed to lift their basalt heads in prayer to the moon and the sky. Lamps and lights twinkled like stars. The thalamegus hove to; orders rang out; the sailors moored the vessel.
@@ -44,9 +45,10 @@ There were sphinxes: they seemed to lift their basalt heads in prayer to the moo
 They were all arrayed in long, white-linen robes. Cora also was similarly clad, in a long, white, close fitting linen robe. She wore a wreath of wheatears and lotus-flowers at her temples. For it was the Night of the Glowing Lights, the Feast of the Burning Lamps.
 
 ===Chinese===
+
 那里立着斯芬克斯：它们仿佛举起玄武岩的头，向月亮和天空祈祷。灯火如星辰闪烁。泰拉美戈斯停了船；号令声响起；水手们把船系缆泊好。
 
-「伊西斯-奈斯神庙。」特拉叙卢斯对走近来的卢基乌斯重复道；同来的还有卡图卢斯和卡莱布。
+“伊西斯-奈斯神庙。”特拉叙卢斯对走近来的卢基乌斯重复道；同来的还有卡图卢斯和卡莱布。
 
 众人都穿着白色的亚麻长袍。科拉也穿着同样的衣服：一件白色紧身的长亚麻袍。她鬓间戴着麦穗与莲花编的花环。因为这是光辉之夜，燃灯节（Feast of the Burning Lamps）。
 
@@ -58,11 +60,12 @@ They were all arrayed in long, white-linen robes. Cora also was similarly clad, 
 “I don’t think that I shall go on shore,” said Uncle Catullus. “The Night of the Glowing Lights and the Feast of the Burning Lamps leave me cold. It is colourless and cheerless; it will be a spectral orgy. I am too old and fat, Lucius, for spectral orgies. Go on shore alone and amuse yourself as you may.”
 
 ===Chinese===
-「内穆-法（Nemu-Pha）在神庙里等我，」特拉叙卢斯说。「我写信给他，他答应接见我。他是伊西斯的祭司长；今夜他接见前来求问的人。我原想，卢基乌斯，独自去。内穆-法是埃及最圣洁的先知之一。他的一句话，也许能让我猜出许多。可你若陪我去，你病中的头脑里哪怕只有一个念头，也会扯断或许会在祭司长的精神与我的精神之间织起的那根神秘之线。让我一个人去吧。我一心所系的只有你的幸福……尽管对幸福该是什么样子，我们意见并不一致。」
 
-「去吧，特拉叙卢斯。」卢基乌斯说。
+“内穆-法（Nemu-Pha）在神庙里等我，”特拉叙卢斯说。“我写信给他，他答应接见我。他是伊西斯的祭司长；今夜他接见前来求问的人。我原想，卢基乌斯，独自去。内穆-法是埃及最圣洁的先知之一。他的一句话，也许能让我猜出许多。可你若陪我去，你病中的头脑里哪怕只有一个念头，也会扯断或许会在祭司长的精神与我的精神之间织起的那根神秘之线。让我一个人去吧。我一心所系的只有你的幸福……尽管对幸福该是什么样子，我们意见并不一致。”
 
-「我看我就不上岸了，」卡图卢斯叔父说。「什么光辉之夜、燃灯节，引不起我的兴致。素淡没味，阴气森森；那将是一场鬼影般的狂欢。我太老太胖了，卢基乌斯，经不起鬼影般的狂欢。你自己上岸去，怎么开心怎么玩吧。」
+“去吧，特拉叙卢斯。”卢基乌斯说。
+
+“我看我就不上岸了，”卡图卢斯叔父说。“什么光辉之夜、燃灯节，引不起我的兴致。素淡没味，阴气森森；那将是一场鬼影般的狂欢。我太老太胖了，卢基乌斯，经不起鬼影般的狂欢。你自己上岸去，怎么开心怎么玩吧。”
 
 ===Original===
 Lucius assembled his slaves, male and female. They were all in long, white robes, the women wreathed with ears of wheat and lotus-flowers.
@@ -74,9 +77,10 @@ Rufus handed each a small sum of money. The slaves bowed low and disappeared, be
 Only a guard of sailors kept watch on the barge. Uncle Catullus retired to his cabin. Tarrar also did not wish to go on shore and remained to sleep at his master’s threshold. The Feast of Isis made many shudder who were not accustomed from their youth to its shivery mysticism.
 
 ===Chinese===
+
 卢基乌斯把男女奴隶们召集起来。他们都穿着白色长袍，女奴们戴着麦穗与莲花的花环。
 
-「你们今夜全都是自由之身，」卢基乌斯说。「你们有一夜的自由。日出之前，你们属于自己。各走各的路，愿意做什么就做什么。」
+“你们今夜全都是自由之身，”卢基乌斯说。“你们有一夜的自由。日出之前，你们属于自己。各走各的路，愿意做什么就做什么。”
 
 鲁弗斯发给每人一小笔钱。奴隶们深深鞠躬，随即消失在棕榈树间，朝月光下灯火闪烁的城去了。
 
@@ -96,17 +100,18 @@ Thrasyllus had gone. Lucius also went on shore. He saw Cora hesitating under the
 “You can do what you please, go to the temple and see the veiled Isis﻿ ﻿… and enjoy yourself as and with whom you choose.”
 
 ===Chinese===
+
 特拉叙卢斯走了。卢基乌斯也上了岸。他看见科拉在棕榈树下犹豫，别的女奴早已欢欢喜喜享受她们的自由之夜去了：
 
-「你怎么不和同伴们一起去，科拉？」卢基乌斯问。
+“你怎么不和同伴们一起去，科拉？”卢基乌斯问。
 
-「大人，」科拉答道，「若您容许，我宁愿留在这里。」
+“大人，”科拉答道，“若您容许，我宁愿留在这里。”
 
-「你今夜是自由的。」
+“你今夜是自由的。”
 
-「我要自由做什么呢，大人？」
+“我要自由做什么呢，大人？”
 
-「你愿意做什么就做什么，去神庙看看蒙着面纱的伊西斯……跟你自己挑中的人，怎么开心怎么来。」
+“你愿意做什么就做什么，去神庙看看蒙着面纱的伊西斯……跟你自己挑中的人，怎么开心怎么来。”
 
 ===Original===
 She cast down her eyes and blushed.
@@ -120,15 +125,16 @@ She folded her hands as though in prayer:
 “Do as you please,” said Lucius.
 
 ===Chinese===
+
 她垂下眼睛，红了脸。
 
-「今夜是普天同庆的节日，」卢基乌斯接着说，「男女奴隶一律有份。」
+“今夜是普天同庆的节日，”卢基乌斯接着说，“男女奴隶一律有份。”
 
 她双手合拢，像在祈祷：
 
-「大人，」她恳求道，「容我留在这里吧，就在船近旁。我怕自由，也怕大城市。」
+“大人，”她恳求道，“容我留在这里吧，就在船近旁。我怕自由，也怕大城市。”
 
-「随你的便吧。」卢基乌斯说。
+“随你的便吧。”卢基乌斯说。
 
 ===Original===
 He went on alone. Loneliness sent a shiver through him because of this strange night which was like day. A white melancholy emanated from his soul. He felt aimless. He would have preferred to accompany Thrasyllus. He would not have minded going to bed. He had almost invited Cora to accompany him to Sais, but did not think it suited to his dignity.
@@ -156,13 +162,14 @@ Three hierodules laughed to Lucius. They danced round him. He did not wish to se
 They walked in front of him and beside him. They wore white, close-fitting robes, with lotus-flowers and ears of wheat in their hair. They were gentle and civil and obliging and young, like three young children.
 
 ===Chinese===
+
 三个神妓向卢基乌斯笑。她们绕着他舞。他不愿显得失礼；何况他也实在孤单。他便也回以笑，疲惫而和善。
 
-「我们陪你好吗？」一个神妓问。
+“我们陪你好吗？”一个神妓问。
 
-「随你们，」卢基乌斯说。「你们去神庙吗？」
+“随你们，”卢基乌斯说。“你们去神庙吗？”
 
-「你愿意的话。」
+“你愿意的话。”
 
 她们走在他前面和身旁。她们穿着白色紧身袍，发间簪着莲花与麦穗。她们温柔、斯文、殷勤而年轻，像三个小孩子。
 
@@ -212,15 +219,16 @@ He laughed softly at their polite manners, like those of young and well-brought-
 “I am unwell, I am very unwell,” he said. “I think I will go home alone.”
 
 ===Chinese===
+
 卢基乌斯由三位女子引着，在无数祭坛中的一座前献了祭。祭司诵念神圣的言辞，卢基乌斯行了奠酒，付了金币。
 
 他觉得绝望地不快活。
 
-「先生，」其中一个女子问，「您要我们三个都陪您到神庙的房里去吗？还是要我们中的两个走开？」
+“先生，”其中一个女子问，“您要我们三个都陪您到神庙的房里去吗？还是要我们中的两个走开？”
 
 她们那份教养良好的小孩子似的礼貌，逗得他轻轻一笑。他投去忧郁的一瞥：
 
-「我不舒服，我很不舒服，」他说。「我想我还是独自回去。」
+“我不舒服，我很不舒服，”他说。“我想我还是独自回去。”
 
 ===Original===
 “Your eyes are full of pain, sir,” said one of the hierodules.
@@ -234,15 +242,16 @@ Lucius shook his head.
 “Then let us lead you home,” said the third.
 
 ===Chinese===
-「您的眼睛里满是痛苦，先生。」一个神妓说。
+
+“您的眼睛里满是痛苦，先生。”一个神妓说。
 
 另一个说：
 
-「我们不能安慰您、治好您吗？」
+“我们不能安慰您、治好您吗？”
 
 卢基乌斯摇了摇头。
 
-「那让我们送您回家吧。」第三个说。
+“那让我们送您回家吧。”第三个说。
 
 ===Original===
 They left the temple.
@@ -256,15 +265,16 @@ They walked beside him, like shades. When they reached the barge, Lucius said:
 “May holy Isis cure you, sir!” said the hierodules.
 
 ===Chinese===
+
 他们离开了神庙。
 
-「我住在河上，」卢基乌斯说。「我乘泰拉美戈斯来的。」
+“我住在河上，”卢基乌斯说。“我乘泰拉美戈斯来的。”
 
 她们走在他身旁，像三道影子。到了船边，卢基乌斯说：
 
-「我到家了。让我谢谢你们，付你们酬劳。愿神圣的伊西斯保佑你们！」
+“我到家了。让我谢谢你们，付你们酬劳。愿神圣的伊西斯保佑你们！”
 
-「愿神圣的伊西斯治好您，先生！」神妓们说。
+“愿神圣的伊西斯治好您，先生！”神妓们说。
 
 ===Original===
 He gave them a gold coin apiece. They disappeared in the night, like shades. But under the palm-trees was another shade. It was Cora.
@@ -276,13 +286,14 @@ He gave them a gold coin apiece. They disappeared in the night, like shades. But
 “No, I should not be able to sleep,” replied Lucius. “This night is strange and unreal. I will lie here under the trees.”
 
 ===Chinese===
+
 他给了她们每人一枚金币。她们消失在夜色里，像影子。可棕榈树下还有一道影子。那是科拉。
 
-「我不舒服，」卢基乌斯说。「我回来了。」
+“我不舒服，”卢基乌斯说。“我回来了。”
 
-「您想上床歇息吗，大人？」科拉问。
+“您想上床歇息吗，大人？”科拉问。
 
-「不，我睡不着，」卢基乌斯答道。「这夜太奇异、太不真实了。我就躺在这树下。」
+“不，我睡不着，”卢基乌斯答道。“这夜太奇异、太不真实了。我就躺在这树下。”
 
 ===Original===
 “I will leave you, my lord.”
@@ -296,13 +307,14 @@ He gave them a gold coin apiece. They disappeared in the night, like shades. But
 She disappeared into the barge and returned with the pillow and cloak. She covered him up and pushed the pillow under his head.
 
 ===Chinese===
-「那我就退下了，大人。」
 
-「不，留下，」他说。「我病着，我觉得孤单。留下吧。」
+“那我就退下了，大人。”
 
-「容我去给您取一件斗篷和一个枕头，大人。」
+“不，留下，”他说。“我病着，我觉得孤单。留下吧。”
 
-「谢谢你。」
+“容我去给您取一件斗篷和一个枕头，大人。”
+
+“谢谢你。”
 
 她走进船舱，抱着枕头和斗篷回来。她给他盖好，把枕头垫在他头下。
 
@@ -316,13 +328,14 @@ She disappeared into the barge and returned with the pillow and cloak. She cover
 “Yes, my lord,” said Cora.
 
 ===Chinese===
-「这夜真奇异，」他重复道，「不真实。像白色的白昼。露水都没有落。我就在这儿等特拉叙卢斯回来。你也留下吧。我觉得病弱，孤单。」
 
-「我能做什么呢，大人？我不许唱歌：今夜只许叉铃作响。」
+“这夜真奇异，”他重复道，“不真实。像白色的白昼。露水都没有落。我就在这儿等特拉叙卢斯回来。你也留下吧。我觉得病弱，孤单。”
 
-「给我跳舞吧；在月光里舞动。没有伴奏你也能跳吗？」
+“我能做什么呢，大人？我不许唱歌：今夜只许叉铃作响。”
 
-「能，大人。」科拉说。
+“给我跳舞吧；在月光里舞动。没有伴奏你也能跳吗？”
+
+“能，大人。”科拉说。
 
 ===Original===
 He lay under the palms. Cora danced in the open moonlight, near the tall river-reeds. She twisted and turned like a white water-nymph that had risen from the stream. She stood still, in attitudes of rapture. She adored Isis, her hands uplifted to the moon. She was very lithe and slender, very white, with white flowers and ears of wheat around her temples.
@@ -346,11 +359,12 @@ The old tutor looked gloomy. And he said:
 “The wise ages have been drowned in the night of time. Egypt is Egypt no longer. Sais is Sais no longer. If wisdom still tarries here and is still to be found, I shall find it not by the sea, not in the Delta. This is the granary and the emporium of the world﻿ ﻿… but nothing more. Great Isis hides behind her veil the worthlessness and venality of her priests, whose last remaining pride is to sell in great secrecy the word, ‘Be a god unto yourself.’﻿ ﻿… That word does not satisfy me. But there is Memphis, there is Thebes. I still have hope, Cora﻿ ﻿… that I shall find the divine word which will cure him.”
 
 ===Chinese===
-「大人睡着了。」科拉说。接着她问：「告诉我，特拉叙卢斯：内穆-法说了什么？」
+
+“大人睡着了。”科拉说。接着她问：“告诉我，特拉叙卢斯：内穆-法说了什么？”
 
 老导师神色阴郁。他说：
 
-「智慧的诸时代，早已溺毙在时间之夜。埃及已不复为埃及。塞易斯已不复为塞易斯。智慧若还滞留于此、还能寻到，我也不会在海边寻到，不会在三角洲。这里是世界的粮仓与商埠……仅此而已。伟大的伊西斯用面纱遮着她祭司们的卑劣与贪贿，他们剩下的最后一点骄傲，就是极秘密地出卖那句言辞：『做自己的神。』……那句言辞不能让我满足。还有孟斐斯，还有底比斯。我还有希望，科拉……希望我能找到治好他的神圣之言。」
+“智慧的诸时代，早已溺毙在时间之夜。埃及已不复为埃及。塞易斯已不复为塞易斯。智慧若还滞留于此、还能寻到，我也不会在海边寻到，不会在三角洲。这里是世界的粮仓与商埠……仅此而已。伟大的伊西斯用面纱遮着她祭司们的卑劣与贪贿，他们剩下的最后一点骄傲，就是极秘密地出卖那句言辞：‘做自己的神。’……那句言辞不能让我满足。还有孟斐斯，还有底比斯。我还有希望，科拉……希望我能找到治好他的神圣之言。”
 
 ===Original===
 The old man stepped on board the barge. The night waned; yonder, in Sais, the twinkling of the Burning Lamps died away.

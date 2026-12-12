@@ -12,8 +12,6 @@ His father’s accident had made no impression on his emotions. Events that did 
 
 父亲遭的那场意外，在他的情感上没留下任何印象。凡是不直接落到斯蒂芬本人头上的事，从来就不会在他的情感上留下任何印象。新局面中唯一让他感兴趣的元素，是妈妈好像把泰迪忘了个一干二净。这可是大事。斯蒂芬因此很高兴父亲从屋顶上摔了下去，把两条腿全摔断了——大概是这么回事吧。只要父亲躺在床上，他就搅扰不了任何人，哪怕家里只剩他跟斯蒂芬两个人的时候。
 
----
-
 ===Original===
 For, after a time, they were left alone. When the sick man began to improve so that he was conscious, and later, occasionally out of pain, there were hours when the round of volunteer neighbors and helpers thinned out, when he was left in his bed in the dining-room, a glass of water, a book, something to eat and the desk-telephone on a table by his side, with instructions to telephone if he needed anything.
 
@@ -50,8 +48,6 @@ During one of those respites when he lay, scarcely daring to breathe, there came
 
 在那样一次间歇里，他躺着，几乎不敢喘气，自坠落以来头一遭有了一种切身的感受。他恰好头朝屋里侧躺着，有一刹那，他看见了这间屋子——看见它本来的样子：人间生活的一部分，而不单是他这场无尽垂死的一幅背景！地板上坐着斯蒂芬，脏兮兮的，没人照管，正玩着他的泰迪熊！他脸上的神情让莱斯特想起了什么……一件仿佛开了头的事，一件他本想继续下去的事。可恰在那时伊娃拂了拂他的枕头，这一眼对那场他把自己掷出来的人生的回望，便消融在他肉痛的熔岩里了。
 
----
-
 ===Original===
 Little by little, some unsuspected and implacable vitality hidden in his body slowly pushed him, groaning and unwilling, out of the living death which he still so passionately desired to make dead death. The weeks passed, he suffered less. He lay passive and empty, staring up at the ceiling, counting and cataloguing all the small blemishes and stains in the plaster. A little strength seeped slowly back into his body. One day he found that he could read for a few moments at a time. He became aware of the life that went on about him. Chiefly it was Stephen’s life, because Stephen was generally in the foreground of the room.
 
@@ -65,8 +61,6 @@ Lester began to look down at the child as he played about the floor, watched lan
 莱斯特开始低头看这孩子在地板上玩耍，无精打采地端详他那张圆圆的、好斗的脸——如今几乎总是脏的，不过在他这个父亲看来，倒不像他记忆里那样总是一团阴沉沉的煞气。可是转念他又想（这是偶尔挤上他注意来的缓慢念头之一），他从前见斯蒂芬，无不是在同权威积极交战的时候。
 
 “我从前还从没见过我哪个孩子光是活着的样子呢，”他沉思道。他躺在床上，面前照例摊开一本书，可他的目光越过书页，落在那远远更有趣的景象上——他这个从未被发现过的小男孩。
-
----
 
 ===Original===
 His first voluntary move back towards life was on the day when he had his talk with Stephen about his Teddy.
@@ -238,7 +232,7 @@ And yet﻿—his sense of fairness made him take up the cudgels for Eva﻿—it 
 
 无声无息地，在一阵充盈他全部意识的完整的领悟里，莱斯特明白了斯蒂芬为什么从来没有试过告诉母亲。
 
-然而——他的公平感又驱使他替伊娃执戈上阵——她的主意原也不算多不讲道理。泰迪确实脏到了天下东西所能脏到的极限。孩子就得保持干净，随他们乐意不乐意。倘若泰迪被一个出猩红热的孩子玩过呢？那就只好给他弄干净了，不是吗？这样看来，他方才那般郑重其事地向斯蒂芬许诺、说泰迪不乐意的事一件也不会落到他头上，倒是做过头了，是向一时夸张的冲动屈服了。
+然而——他的公平感又驱使他替伊娃执戈上阵——她的主意原也不算多不讲道理。泰迪确实脏到了天下东西所能脏到的极限。孩子就得保持干净，随他们乐意不乐意。倘若泰迪被一个出猩红热的孩子玩过呢？那就只好给他弄干净了，不是吗？这样看来，他方才那般郑重其事地向斯蒂芬许诺、说凡是他不乐意的事一件也不会落到泰迪头上，倒是做过头了，是向一时夸张的冲动屈服了。
 
 ===Original===
 But as a matter of fact Teddy never had been near scarlet fever or anything else contagious. And even if he had, weren’t there ways of dry-cleaning and disinfecting that would leave the personality of the toy intact? You didn’t have to soak it in a tub of soapy water. What was the matter with wrapping it in an old cloth and baking it in the oven, as you do with bandages you want to sterilize. If anybody had had the slightest idea that Stephen felt as he did.﻿ ﻿… *But nobody had!* And that was the point.

@@ -444,7 +444,7 @@ In spite of himself French became more interested. The story, he felt, was old�
 
 「莱斯特兰奇小姐的钱，就是这样挣来的？」
 
-「是。」显然，达克小姐对这一点从未起过疑。「她说，这买卖平常一星期能让她赚上两镑。我说她真有福气，要是我也有一位肯帮忙的朋友，领我入一桩这样的好事就好了。她好一阵没有作声，随后才说，她想不出我要是想入伙，有什么入不得的。要是她肯，她就去同她的朋友提一提。
+「是。」显然，达克小姐对这一点从未起过疑。「她说，这买卖平常一星期能让她赚上两镑。我说她真有福气，要是我也有一位肯帮忙的朋友，领我入一桩这样的好事就好了。她好一阵没有作声，随后才说，她想不出我要是想入伙，有什么入不得的。要是我愿意，她就去同她的朋友提一提。
 
 ===Original===
 “I wasn’t very keen at first for at one time or another I had seen a deal of trouble coming through gambling. But I thought a little fling wouldn’t do me any harm so I thanked her and asked her to go ahead. If she won, why shouldn’t I?”

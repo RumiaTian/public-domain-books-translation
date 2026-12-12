@@ -181,7 +181,7 @@ Saul Arthur Mann smiled, and it was a very happy and triumphant smile.
 
 “Except Sergeant Smith, or Crawley,” interspersed Saul Arthur Mann readily. “I have reason to believe, and, indeed, reason to know, that Sergeant Smith, or Crawley, had a motive for being in the house. I supplied Mr. Minute, who was a client of mine, with certain documents, and those documents were in a safe in his bedroom. What is more likely than that this Crawley, to whom it was vitally necessary that the documents in question should be recovered, should have entered the house in search of those documents? I don’t mind telling you that they related to a fraud of which he was the author, and they were in themselves all the proof which the police would require to obtain a conviction against him. He was obviously the man who struck down Mr. Cole, and whose light the constable saw flashing in the upper window.”
 ===Chinese===
-“我也赶得上检查饭厅，看得出梅里尔先生从玻璃水瓶倒水时洒了一些。这一部分情节，桩桩件件都对得上。我们想不通、陪审团也永远不会通的，是那凶手怎么能在那么短的一小段时间里进了屋、又逃得无影无踪。”
+“我也赶得上检查饭厅，看得出梅里尔先生从玻璃水瓶倒水时洒了一些。这一部分情节，桩桩件件都对得上。我们想不通、陪审团也永远想不通的，是那凶手怎么能在那么短的一小段时间里进了屋、又逃得无影无踪。”
 
 “落地长窗是开着的。”曼先生说，“我们掌握的全部证据都指向这一点，包括威斯曼巡警的证词。”
 
@@ -349,7 +349,7 @@ There was a deep silence. Saul Arthur Mann’s face was eagerly thrust forward, 
 
 鲍尔先生——那位律师——上了年纪，身形发福，被引见之后，他在壁炉前站定，先为把大家聚到一处的这桩变故表示了一番遗憾，随即开讲。
 
-“我已故主顾的遗嘱，”他说，“并非出自我手。它全文是米尼特先生的亲笔，并撤销了此前唯一的一份遗嘱——那份立在大约四年前，条款与眼前这份颇有出入。这一份，”他从信封里抽出一页纸来，“立于是去年，见证人为托马斯·威灵顿·克劳利”——他扶了扶夹鼻眼镜，端详那个签名——“前马塔贝莱骑警队骑兵；另一位是乔治·沃雷尔，时任米尼特先生的管家。沃雷尔已于今年春天死在伊斯特本的医院里。”
+“我已故主顾的遗嘱，”他说，“并非出自我手。它全文是米尼特先生的亲笔，并撤销了此前唯一的一份遗嘱——那份立在大约四年前，条款与眼前这份颇有出入。这一份，”他从信封里抽出一页纸来，“立于去年，见证人为托马斯·威灵顿·克劳利”——他扶了扶夹鼻眼镜，端详那个签名——“前马塔贝莱骑警队骑兵；另一位是乔治·沃雷尔，时任米尼特先生的管家。沃雷尔已于今年春天死在伊斯特本的医院里。”
 
 满屋死寂。索尔·阿瑟·曼的脸热切地探向前去，头微微偏向一侧。纳什探长也显出少有的关切。两人心里转着同一个念头——一份新遗嘱，两个见证人，一个已死，一个在逃；这份遗嘱里，写的是什么？
 

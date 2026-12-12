@@ -26,11 +26,12 @@ After that I debated whether to go to church or to write letters. Finally I deci
 After writing to Andrew I thought I would send a message to the Professor. I had already written him a long letter in my mind, but somehow when I began putting it on paper a sort of awkwardness came over me. I didn’t know just how to begin. I thought how much more fun it would be if he were there himself and I could listen to him talk. And then, while I was writing the first few sentences, some of the drummers came back into the room.
 
 ===Chinese===
+
 过后我犯嘀咕，是上教堂呢，还是写信。末了我决定写信。先拿安德鲁开刀。我写道：
 
 > 亲爱的安德鲁：
 > 想想真叫人难以置信，我离开萨宾农场才不过三天。老实说，这三天里我身上发生的事，比在家三年还多。
-> 你和米夫林先生闹得不愉快，我很抱歉，不过你的心情我完全体谅。可你居然想止付我给他的那张支票，我非常生气。那轮不着你管，安德鲁。我给谢利先生挂了电话，让他传话给伍德布里奇的银行，把钱付给米夫林。米夫林先生并没有坑骗我买下帕纳索斯号。我是出于自愿买的。你要是想听实话——都怪你！我买它，是因为我怕要是我不买，你倒会把它买下来。而且从现在到感恩节，你又要出远门，把孤零零一个人撂在农场上，那种日子我不想过。所以我决意自己来干这一场。我也想瞧瞧，家里大小事全撂给一个人，你尝尝是什么滋味。我呢，也想把心事撂开一阵，自己闯荡一场。
+> 你和米夫林先生闹得不愉快，我很抱歉，不过你的心情我完全体谅。可你居然想止付我给他的那张支票，我非常生气。那轮不着你管，安德鲁。我给谢利先生挂了电话，让他传话给伍德布里奇的银行，把钱付给米夫林。米夫林先生并没有坑骗我买下帕纳索斯号。我是出于自愿买的。你要是想听实话——都怪你！我买它，是因为我怕要是我不买，你倒会把它买下来。而且从现在到感恩节，你又要出远门，把我孤零零一个人撂在农场上，那种日子我不想过。所以我决意自己来干这一场。我也想瞧瞧，家里大小事全撂给你一个人，你尝尝是什么滋味。我呢，也想把心事撂开一阵，自己闯荡一场。
 > 听着，安德鲁，这儿有几件事吩咐你：
 > 教授（我是说米夫林先生）回布鲁克林写他的书去了。很遗憾，你们俩竟在大路上像两个小流氓似的扭打了一场。他是个挺好的小个子男人，处熟了你会喜欢他的。
 > 我这个礼拜天在巴斯过：明天接着往黑斯廷斯（Hastings）去。今儿虽是礼拜天，我一上午照样卖出了五块钱的书。

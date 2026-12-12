@@ -208,7 +208,8 @@ Isidoro advanced, and joining the party laid one finger on the bandaged hand, Gi
 The women continued their chant. There were seven widows, seven wives, and seven maids. One of the widows was Giacobbe’s sister. She walked at his side, fresh and pink as ever, notwithstanding her wild state of alarm and anxiety; and her shrill little voice, like the note of a lively cricket, trilled and trembled high above all the others.
 
 ===Chinese===
-女人们继续唱着。她们中有七个寡妇、七个媳妇、七个姑娘。其中一个寡妇是贾科贝的妹妹。她走在他身旁，尽管惊惧交加、心慌意乱，脸色却照旧红润鲜嫩；她那尖细的嗓音，像一只活泼蟋蟀的鸣声，颤巍巍地拔在其他所有人的声音之上。
+
+女人们继续唱着。她们中有七个寡妇、七个媳妇、七个姑娘。其中一个寡妇是贾科贝的姐姐。她走在他身旁，尽管惊惧交加、心慌意乱，脸色却照旧红润鲜嫩；她那尖细的嗓音，像一只活泼蟋蟀的鸣声，颤巍巍地拔在其他所有人的声音之上。
 
 ===Original===
 “He is suffering,” said one of the men to Isidoro in a low tone.
@@ -340,7 +341,8 @@ A hole of sufficient depth having at last been dug, Aunt Anna-Rosa, never ceasin
 The performance that then took place was even more extraordinary. The head, looking as though it had been severed from the body and stuck in the centre of this heap of refuse, was surrounded by sparse vegetation, which trembled in the breeze as though affrighted; while overhead hung the melancholy sky. Hardly had the two men completed their task, and stood﻿—the one wiping the perspiration from his forehead with his sleeve, and the other knocking off the dirt that was sticking to his hands﻿—when the women closed in a circle around the head, and began to dance to the sound of their own chanting voices and the instrument still played by the blind man, who stood with his sightless balls and pale, impassive face turned towards the distant horizon. This continued for some time; then the dancing ceased, the circle broke, but the chanting still went on. Isidoro and the other men threw themselves on the mound, and with spades and hands, had soon disinterred Giacobbe. He was perspiring profusely when he emerged, covered with dirt, and his face and neck were purple. He said he had felt as though he would suffocate; then he shook himself and thrust first one arm and then the other into the sleeves of the coat which his sister held ready.
 
 ===Chinese===
-接下来上演的一幕就更加出奇了。那颗脑袋，看上去像是同身子分了家、栽在这堆垃圾中央，四周围着稀稀落落的草木，在微风里瑟瑟发抖，像是吓坏了；头顶上悬着愁惨的天空。两个男人刚一完工——一个用袖子擦着额头的汗，另一个磕着粘在手上的泥——女人们便围着那颗脑袋围成一圈，就着自己的歌声和盲人仍在演奏的乐声跳起舞来；盲人站在那里，没有瞳仁的双眼和平淡无表情的苍白脸孔朝着遥远的天际。这样闹了一阵；随后舞停了，圈子散了，歌却还在唱。伊西多罗和另外几个男人扑到土丘上，连锹带手，不多时便把贾科贝挖了出来。他钻出来时浑身是土，大汗淋漓，脸和脖子都成了紫色。他说他只觉得简直要闷死了；说着抖了抖身子，先把一条胳膊、再把另一条胳膊，伸进妹妹替他张罗好的外衣袖子里。
+
+接下来上演的一幕就更加出奇了。那颗脑袋，看上去像是同身子分了家、栽在这堆垃圾中央，四周围着稀稀落落的草木，在微风里瑟瑟发抖，像是吓坏了；头顶上悬着愁惨的天空。两个男人刚一完工——一个用袖子擦着额头的汗，另一个磕着粘在手上的泥——女人们便围着那颗脑袋围成一圈，就着自己的歌声和盲人仍在演奏的乐声跳起舞来；盲人站在那里，没有瞳仁的双眼和平淡无表情的苍白脸孔朝着遥远的天际。这样闹了一阵；随后舞停了，圈子散了，歌却还在唱。伊西多罗和另外几个男人扑到土丘上，连锹带手，不多时便把贾科贝挖了出来。他钻出来时浑身是土，大汗淋漓，脸和脖子都成了紫色。他说他只觉得简直要闷死了；说着抖了抖身子，先把一条胳膊、再把另一条胳膊，伸进姐姐替他张罗好的外衣袖子里。
 
 ===Original===
 “Well, so you are not going to die after all, little spring bird?” said Isidoro jokingly. The other, however, made no reply; the cold wind struck his perspiring body with an icy chill, his face grew pallid, and his teeth chattered.

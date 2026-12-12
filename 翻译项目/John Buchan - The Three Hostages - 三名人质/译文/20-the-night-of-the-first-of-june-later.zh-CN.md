@@ -38,13 +38,11 @@ Within, in a back room, a furious woman was struggling with a telephone, from wh
 
 宅子里，后屋中，一个怒气冲天的女人正摆弄着电话，却怎么也叫不通——线路早被切断了。壁炉旁的椅子上坐着一个老妇人，喃喃地呓语着，满脸死灰。
 
----
-
 ===Original===
 When I got to Hill Street, I waited till the taxi had driven off before I entered. There was a man standing in the porch of the house opposite, and as I waited another passed me, who nodded. “Good evening, Sir Richard,” he said, and though I did not recognise him I knew where he came from. My spirits were at their lowest ebb, and not even the sight of these arrangements could revive them. For I knew that, though we had succeeded with Miss Victor and Mercot, we had failed with the case which mattered most. I was going to try to scare Medina or to buy him, and I felt that both purposes were futile, for the awe of him was still like a black fog on my soul.
 
 ===Chinese===
-我到希尔街时，等出租汽车开走了才进门。街对面那所宅子的门廊里站着一个人；我等候的当口，又有一个从我跟前走过，朝我点了点头。“晚上好，理查德爵士，”他说。我虽不认得他，却知道他是哪里来的。我的心绪正落到最低潮，便是望见这些布置，也提不起半点精神。因为我知道，维克托小姐和默科特这边我们虽然得手，最要紧的那桩案子却败了。我此行是要试着吓唬梅迪纳，或是收买他，而我觉得这两条路都是徒劳，因为对他的畏惧仍像一团黑雾罩在我心头。
+我到希尔街时，等出租汽车开走了才进门。街对面那所宅子的门廊里站着一个人；我等候的当口，又有一个从我跟前走过，朝我点了点头。“晚上好，理查德爵士，”他说。我虽不认得他，却知道他是哪里来的。我的心绪正落到最低潮，便是望见这些布置，也提不起半点精神。因为我知道，维克多小姐和默科特这边我们虽然得手，最要紧的那桩案子却败了。我此行是要试着吓唬梅迪纳，或是收买他，而我觉得这两条路都是徒劳，因为对他的畏惧仍像一团黑雾罩在我心头。
 
 ===Original===
 I let myself in with Odell’s latchkey and left the heavy door ajar. Then I switched on the staircase lights and mounted to the library. I left the lights burning behind me, for they would be needed by those who followed.
@@ -90,7 +88,7 @@ A great tide of disillusion must have swept over his mind, but his face gave no 
 ===Chinese===
 “你到底在胡说些什么？”他说。
 
-“奥德尔被击倒了。要知道，特平已经把维克托小姐送还她父亲身边。”我看了看表。“这时候默科特勋爵也该到伦敦了——只要苏格兰快车不误点。”
+“奥德尔被击倒了。要知道，特平已经把维克多小姐送还她父亲身边。”我看了看表。“这时候默科特勋爵也该到伦敦了——只要苏格兰快车不误点。”
 
 一阵幻灭的狂潮想必从他心头扫过，可他脸上不见一丝痕迹。那张脸变得严峻了，却仍像法官一样镇定。
 
@@ -102,7 +100,7 @@ A great tide of disillusion must have swept over his mind, but his face gave no 
 “I insist that you explain this nonsense,” was his reply. One thing he must have realised by now, that he had no power over me, for his jaw was set and his eyes stern, as if he were regarding not a satellite, but an enemy and an equal.
 
 ===Chinese===
-“你这做派像是发了疯。你到底中了什么邪？默科特勋爵的事我一无所知——你是说奥尔斯特家那孩子？还是维克托小姐。”
+“你这做派像是发了疯。你到底中了什么邪？默科特勋爵的事我一无所知——你是说奥尔斯特家那孩子？还是维克多小姐。”
 
 “哦不，你一清二楚，”我倦怠地说。我不知道从何说起，因为我想立刻同他摊开真正的正题。“说来话长。既然你早已了然于胸，还要我从头讲一遍么？”我相信自己打了个哈欠；我累得几乎连一句话都串不拢。
 
@@ -112,7 +110,7 @@ A great tide of disillusion must have swept over his mind, but his face gave no 
 “Well, you and your friends for your own purposes took three hostages, and I have made it my business to free them. I let you believe that your tomfoolery had mastered me﻿—your performance in this room and Newhover and Madame Breda and the old blind lady and all the rest of it. When you thought I was drugged and demented I was specially wide awake. I had to abuse your hospitality﻿—rather a dirty game, you may say, but then I was dealing with a scoundrel. I went to Norway when you thought I was in bed at Fosse, and I found Mercot, and I expect at this moment Newhover is feeling rather cheap.﻿ ﻿… Miss Victor, too. She wasn’t very difficult, once we hit on the Fields of Eden. You’re a very clever man, Mr. Medina, but you oughtn’t to circulate doggerel verses. Take my advice and stick to good poetry.”
 
 ===Chinese===
-“好吧。你和你的朋友们为着一己之图，掳走了三名人质，而我便把解救他们当作我的本分。我任你相信你那套愚弄的把戏已经降伏了我——你在这间屋子里的表演、纽霍弗、布雷达夫人、那位盲眼老太太，以及其余的一切。你以为我被麻醉了、被逼疯了的时候，我偏偏格外清醒。我不得不糟蹋你的款待——你可以说是相当下作的一手，可我周旋的本来就是个恶棍。你当我在福斯卧床不起的时候，我去了挪威，我找到了默科特；我料想此刻纽霍弗正自觉灰头土脸呢。……还有维克托小姐。她也不算很难——一旦我们摸到了伊甸田亩的门道。你是个绝顶聪明的人，梅迪纳先生，只是不该四处散布歪诗。听我一句劝，还是只读好诗吧。”
+“好吧。你和你的朋友们为着一己之图，掳走了三名人质，而我便把解救他们当作我的本分。我任你相信你那套愚弄的把戏已经降伏了我——你在这间屋子里的表演、纽霍弗、布雷达夫人、那位盲眼老太太，以及其余的一切。你以为我被麻醉了、被逼疯了的时候，我偏偏格外清醒。我不得不糟蹋你的款待——你可以说是相当下作的一手，可我周旋的本来就是个恶棍。你当我在福斯卧床不起的时候，我去了挪威，我找到了默科特；我料想此刻纽霍弗正自觉灰头土脸呢。……还有维克多小姐。她也不算很难——一旦我们摸到了伊甸田亩的门道。你是个绝顶聪明的人，梅迪纳先生，只是不该四处散布歪诗。听我一句劝，还是只读好诗吧。”
 
 ===Original===
 By this time the situation must have been clear to him, but there was not a quiver in that set hard face. I take off my hat to the best actor I have ever met﻿—the best but one, the German count who lies buried at the farm of Gavrelle. “You’ve gone off your head,” he said, and his quiet considerate voice belied his eyes.
@@ -124,7 +122,7 @@ For a moment I had a blessed thought that he was about to go for me, for I would
 ===Chinese===
 到这时，局势在他必定已经一目了然，可那张绷紧的硬脸上竟连一丝颤动也没有。我向平生所见最出色的演员脱帽致敬——不，是第二出色的；最出色的那位，是葬在加夫雷尔（Gavrelle）农庄的德国伯爵。“你脑子出毛病了，”他说，那安静周到的嗓音，同他的眼睛两不相称。
 
-“哦，没有！我倒宁愿自己疯了。一想到世上竟能有像你这样卑劣的东西，我就恨得心口发痛。一副诸神般的头脑，活着却只为饜足那腐烂的虚荣！真该像斩蛇一般把你除掉。”
+“哦，没有！我倒宁愿自己疯了。一想到世上竟能有像你这样卑劣的东西，我就恨得心口发痛。一副诸神般的头脑，活着却只为餍足那腐烂的虚荣！真该像斩蛇一般把你除掉。”
 
 有一瞬我生出个可庆幸的念头，以为他就要扑上来了，因为一场肉搏正是我求之不得的事。他心里也许闪过一丝激怒，但立刻压了下去。他的眼睛变得庄重而含着责备。
 
@@ -204,8 +202,6 @@ I got to my feet with a blind notion of closing with him. He divined my intentio
 
 “收起来吧，”我绝望地说。“我这边你是安全的。老天在上，但愿世上真有一座地狱。”我觉得自己虚弱得像个婴孩，而那小男孩的念头一直在把我逼疯。
 
----
-
 ===Original===
 Suddenly I saw Medina’s eyes look over my shoulder. Someone had come into the room, and I turned and found Kharáma.
 
@@ -276,7 +272,7 @@ Medina made no answer. The tables were turning, and his eyes were chained to the
 “All that is very interesting,” Sandy went on, “but it is not quite germane to the subject before us. Kharáma, whom we both remember in his pride, unfortunately died last year. It was kept very secret for obvious reasons﻿—the goodwill of his business was very valuable and depended upon his being alive﻿—and I only heard of it by a lucky accident. So I took the liberty of borrowing his name, Mr. Medina. As Kharáma I was honoured with your confidence. Rather a cad’s trick, you will say, and I agree, but in an affair like this one has no choice of weapons.﻿ ﻿… You did more than confide in me. You trusted me with Miss Victor and the Marquis de la Tour du Pin, when it was important that they should be in safe keeping.﻿ ﻿… I have a good deal of evidence to support Dick.”
 
 ===Chinese===
-“这些都很有趣味，”桑迪接着说，“但同我们眼前的事不甚相干。卡拉玛——你我二人都记得他志得意满时的模样——不幸已于去年亡故。出于显见的缘故，这事瞒得铁桶一般：他那门生意的字号信誉极值钱，而信誉全系于他在人世。我只是碰上一桩侥幸的意外，才得了信儿。于是我僭借了他的大名，梅迪纳先生。顶着卡拉玛的名头，我荣幸地得到了你的信任。你准会说，这手段未免下作，我认账；只是干这样一桩事，本来就没有挑拣兵器的余地。……你何止是信任我。你把维克托小姐和拉图尔·迪潘侯爵都托付给了我，而那时节，这两人正需要妥当的看管。……我手里支持迪克的证据，着实不少。”
+“这些都很有趣味，”桑迪接着说，“但同我们眼前的事不甚相干。卡拉玛——你我二人都记得他志得意满时的模样——不幸已于去年亡故。出于显见的缘故，这事瞒得铁桶一般：他那门生意的字号信誉极值钱，而信誉全系于他在人世。我只是碰上一桩侥幸的意外，才得了信儿。于是我僭借了他的大名，梅迪纳先生。顶着卡拉玛的名头，我荣幸地得到了你的信任。你准会说，这手段未免下作，我认账；只是干这样一桩事，本来就没有挑拣兵器的余地。……你何止是信任我。你把维克多小姐和拉图尔·迪潘侯爵都托付给了我，而那时节，这两人正需要妥当的看管。……我手里支持迪克的证据，着实不少。”
 
 ===Original===
 “Moonshine!” said Medina. “Two lunacies do not make sense. I deny every detail of your rubbish.”
@@ -310,7 +306,7 @@ Medina’s face had become like a mask, and the colour had gone out of it. He ma
 “Let’s talk business anyhow,” said Sandy. “The case against you is proven to the hilt, but let us see how the world will regard it. The strong point on your side is that people don’t like to confess they have been fools. You have been a very popular man, Mr. Medina, and your many friends will be loath to believe that you are a scoundrel. You’ve the hedge of your reputation to protect you. Again, our story is so monstrous that the ordinary Englishman may call it unbelievable, for we are not an imaginative nation. Again we can get no help from the principal sufferers. Miss Victor and Lord Mercot can tell an ugly story of kidnapping, which may get a life-sentence for Odell, and for Newhover if he is caught, but which does not implicate you. That will be a stumbling-block to most juries, who are not as familiar with occult science as you and I.﻿ ﻿… These are your strong points. But consider what we can bring on the other side. You are a propagandist of genius, as I once told Dick, and I can explain just how you have fooled the world﻿—your exploits with Denikin and suchlike. Then the three of us can tell a damning story, and tell it from close quarters. It may sound wild, but Dick has some reputation for good sense, and a good many people think that I am not altogether a fool. Finally we have on our side Scotland Yard, which is now gathering in your associates, and we have behind us Julius Victor, who is not without influence.﻿ ﻿… I do not say we can send you to prison, though I think it likely, but we can throw such suspicion on you that for the rest of your days you will be a marked man. You will recognise that for you that means utter failure, for to succeed you must swim in the glory of popular confidence.”
 
 ===Chinese===
-“咱们还是谈正事吧，”桑迪说。“指控你的案子已证据确凿，铁案如山，不过且看看世人会作何观感。你这一边最硬的一条是：人们不愿承认自己当过傻瓜。你一向广得人心，梅迪纳先生，你那许多朋友，将极不情愿相信你是个恶棍。你有名声的树篱护身。再者，我们这套故事骇人听闻，寻常的英国人兴许会斥为不可信——我们这个民族，原不富于想象力。再者，我们得不到主要苦主的助力。维克托小姐和默科特勋爵能讲出一桩绑架的丑闻，这桩丑闻或许够判奥德尔终身监禁，纽霍弗若被拿住也一并抵罪，却牵连不到你头上。这对多数陪审团都是块绊脚石——他们不像你我这般通晓神秘学。……这些是你的强处。可也掂量掂量我们这边能端出什么。你是位天才的宣传家，我从前对迪克说过；我能原原本本讲清你是怎样愚弄了世人——你在邓尼金（Denikin）麾下的那些功业，诸如此类。再说，我们三个能讲出一个要命的故事，而且是贴着第一手内情讲的。听去兴许荒诞，可迪克素来颇有清明之名，也有相当多的人认为我并非全然一个傻瓜。末了，我们这边有苏格兰场，此刻正在收拢你的党羽；我们背后还有朱利叶斯·维克多，此公并非没有势力。……我不说定能送你进监狱——尽管我看大有可能——但我们能往你身上泼洒这样的疑点，叫你后半世永远是个被盯了梢的人。你自己明白，这于你就意味着彻底的失败，因为你要成事，就必须浸沐在众望所归的荣光里泅泳。”
+“咱们还是谈正事吧，”桑迪说。“指控你的案子已证据确凿，铁案如山，不过且看看世人会作何观感。你这一边最硬的一条是：人们不愿承认自己当过傻瓜。你一向广得人心，梅迪纳先生，你那许多朋友，将极不情愿相信你是个恶棍。你有名声的树篱护身。再者，我们这套故事骇人听闻，寻常的英国人兴许会斥为不可信——我们这个民族，原不富于想象力。再者，我们得不到主要苦主的助力。维克多小姐和默科特勋爵能讲出一桩绑架的丑闻，这桩丑闻或许够判奥德尔终身监禁，纽霍弗若被拿住也一并抵罪，却牵连不到你头上。这对多数陪审团都是块绊脚石——他们不像你我这般通晓神秘学。……这些是你的强处。可也掂量掂量我们这边能端出什么。你是位天才的宣传家，我从前对迪克说过；我能原原本本讲清你是怎样愚弄了世人——你在邓尼金（Denikin）麾下的那些功业，诸如此类。再说，我们三个能讲出一个要命的故事，而且是贴着第一手内情讲的。听去兴许荒诞，可迪克素来颇有清明之名，也有相当多的人认为我并非全然一个傻瓜。末了，我们这边有苏格兰场，此刻正在收拢你的党羽；我们背后还有朱利叶斯·维克多，此公并非没有势力。……我不说定能送你进监狱——尽管我看大有可能——但我们能往你身上泼洒这样的疑点，叫你后半世永远是个被盯了梢的人。你自己明白，这于你就意味着彻底的失败，因为你要成事，就必须浸沐在众望所归的荣光里泅泳。”
 
 ===Original===
 I could see that Medina was shaken at last. “You may damage me with your lies,” he said slowly, “but I will be even with you. You will find me hard to beat.”
@@ -363,8 +359,6 @@ Medina stood on the hearthrug like an animal at bay, and upon my soul I couldn�
 梅迪纳站在炉前的地毯上，像一头被困的野兽，说句良心话，我不能不佩服他。他脸上那团火焰，足以把大多数人烤成卑怯的惊恐。
 
 “见鬼去吧，你们这一伙！滚出这所宅子！你们休想从我嘴里听到一个字，除非你们像羊羔般哀哀乞怜。滚！……”
-
----
 
 ===Original===
 His eyes must have been dimmed by his rage, for he did not see Mary enter. She had advanced right up to Sandy’s chair before even I noticed her. She was carrying something in her arms, something which she held close as a mother holds a child.
@@ -492,7 +486,7 @@ I obeyed, not knowing what she meant, and in a minute the dry faggots were roari
 Then I saw her meaning, and both Sandy and I cried out. Neither of us had led the kind of life which makes a man squeamish, but this was too much for us. But our protests died half-born, after one glance at Mary’s face. She was my own wedded wife, but in that moment I could no more have opposed her than could the poor bemused child. Her spirit seemed to transcend us all and radiate an inexorable command. She stood easily and gracefully, a figure of motherhood and pity rather than of awe. But all the same I did not recognise her; it was a stranger that stood there, a stern goddess that wielded the lightnings. Beyond doubt she meant every word she said, and her quiet voice seemed to deliver judgment as aloof and impersonal as Fate. I could see creeping over Medina’s sullenness the shadow of terror.
 
 ===Chinese===
-这时我才恍然她的用意，桑迪和我齐声叫了出来。我们俩谁过的都不是叫人心慈手软的日子，可这一手实在叫我们消受不起。然而我们的抗议才起了个头便咽了回去——只消看一眼玛丽的脸色。她是我明媒正娶的妻子，可在那一刻，我同那可怜的痴孩子一样，再也无法违逆她。她的精神仿佛超拔于我们众人之上，辐射出一道绝不容情的号令。她从容优雅地立着，与其说是一尊威凛的神明，不如说是一副母性与怜悯的化身。可尽管如此，我已认不出她了；立在那里的分明是个陌生人，一位执掌雷霆的严厉女神。毫无疑问，她说出的每一个字都出自真心，她那平静的嗓音宣下的裁断，像命运一般冷峻，一般不徇私情。我看得见，恐怖的阴影正悄悄爬上梅迪纳的阴沉的脸。
+这时我才恍然她的用意，桑迪和我齐声叫了出来。我们俩谁过的都不是叫人心慈手软的日子，可这一手实在叫我们消受不起。然而我们的抗议才起了个头便咽了回去——只消看一眼玛丽的脸色。她是我明媒正娶的妻子，可在那一刻，我同那可怜的痴孩子一样，再也无法违逆她。她的精神仿佛超拔于我们众人之上，辐射出一道绝不容情的号令。她从容优雅地立着，与其说是一尊威凛的神明，不如说是一副母性与怜悯的化身。可尽管如此，我已认不出她了；立在那里的分明是个陌生人，一位执掌雷霆的严厉女神。毫无疑问，她说出的每一个字都出自真心，她那平静的嗓音宣下的裁断，像命运一般冷峻，一般不徇私情。我看得见，恐怖的阴影正悄悄爬上梅迪纳阴沉的脸。
 
 ===Original===
 “You are a desperate man,” she was saying. “But I am far more desperate. There is nothing on earth that can stand between me and the saving of this child. You know that, don’t you? A body for a soul﻿—a soul for a body﻿—which shall it be?”
@@ -590,8 +584,6 @@ He opened his eyes and sat up. When he found himself on Mary’s knee, he began 
 
 “是的，先生，”他说着，把手放进了我的手心。
 
----
-
 ===Original===
 To my dying day I shall not forget my last sight of that library﻿—the blazing lights which made the books, which I had never seen before except in shadow, gleam like a silk tapestry, the wood-fire dying on the hearth, and the man sunk in the chair. It may sound odd after all that had happened, but my chief feeling was pity. Yes, pity! He seemed the loneliest thing on God’s earth. You see he had never had any friends except himself, and his ambitions had made a barrier between him and all humanity. Now that they were gone he was stripped naked, and left cold and shivering in the arctic wilderness of his broken dreams.
 
@@ -649,8 +641,6 @@ I refused to go in﻿—I was not fit for any more shocks﻿—so I sat in the c
 我不肯进去——我已受不起更多的刺激了——便坐在车里，由玛丽和戴维进了那所小宅子。约莫三分钟后，玛丽回来了。她在哭，却又同时在笑。
 
 “我让戴维在前厅里等着，独自走进阿瑟爵士的书房。他气色很坏——哦，那么苍老，那么憔悴。我说：‘我把戴维带来了。别在意他的衣裳。他全好了！’随后我把他领了进去。哦，迪克，那是个奇迹。那位老宝贝像是还了阳。……爷儿俩没有奔进彼此的怀抱……他们握了握手……小男孩低下头，阿瑟爵士吻了吻他的头顶，说：‘亲爱的小鼠脑袋，你回到我身边来了。’……随后我便悄悄退了出来。”
-
----
 
 ===Original===
 There was another scene that night in which I played a part, for we finished at Carlton House Terrace. Of what happened there I have only a confused recollection. I remember Julius Victor kissing Mary’s hand, and the Duke shaking mine as if he would never stop. I remember Mercot, who looked uncommonly fit and handsome, toasting me in champagne, and Adela Victor sitting at a piano and singing to us divinely. But my chief memory is of a French nobleman whirling a distinguished German engineer into an extemporised dance of joy.

@@ -14,8 +14,6 @@ Mr. Knapp with no comment rolled his chair back into the dining-room, and the d
 
 纳普先生一声不吭，摇着轮椅进了饭厅，医生随手关上了门。
 
----
-
 ===Original===
 In a few moments, Helen, very pale, with frightened eyes, came in to join the waiting women. She found them as pale as she, motionless in their chairs, her mother’s lips trembling. She sat down on a stool beside Aunt Mattie, who patted her shoulder and said something in a tremulous whisper which Helen did not catch. From the other room, from behind the closed door, came a low murmur of voices broken by long pauses. There was no other sound except Stephen’s shout as he played with Henry’s dog in the back yard.
 
@@ -33,8 +31,6 @@ Then, as though the doctor had been standing there all the time, his hand on the
 她又听见语声了吗？听见了。没有。隔壁房间没有一点声音。
 
 接着，仿佛医生自始至终就站在那儿、手搭在门把上似的，房门突然开了。
-
----
 
 ===Original===
 Now that the time had come the doctor found it hard to get the words out. He could not think of any way to begin. The three waiting women looked at him, imploring him silently to end their suspense.
@@ -58,15 +54,11 @@ When he finished he looked very grim and disagreeable, and, opening his case onc
 
 说完，他面色阴沉，样子非常难看，又一次打开药箱，开始在里头的一小瓶一小瓶药水中间胡乱摸索。天哪！一个正派人当初干吗要干行医这一行呢？
 
----
-
 ===Original===
 Back of him, through the open door, Lester Knapp could be seen in his wheel chair, his head fallen back on the headrest, his long face white, a resolute expression of suffering in his eyes.
 
 ===Chinese===
 在他身后，透过敞开的房门，可以望见莱斯特·纳普（Lester Knapp）坐在轮椅里，头向后仰在头靠上，长长的脸一片惨白，眼睛里是一副毅然承受痛苦的神情。
-
----
 
 ===Original===
 Mrs. Farnham began to cry softly into her handkerchief, her shoulders shaking, the sound of her muffled sobs loud in the hushed room.

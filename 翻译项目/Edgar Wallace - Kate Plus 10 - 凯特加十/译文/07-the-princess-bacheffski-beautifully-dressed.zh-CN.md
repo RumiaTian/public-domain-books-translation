@@ -33,13 +33,14 @@ The remainder of the guests were even less entertaining than Sir Ralph. There we
 (“Has the Duchess borrowed anything, Moya?” said Michael under his breath.
 
 ===Chinese===
+
 于是迈克尔又惊又觉好笑地收到了晚宴请帖，措辞客气至极，害他形成了一个全然错误的印象：以为是哪位客人放了莫亚的鸽子，请他来救场，好卸掉她凑足十三位入席的责任。
 
 结果这顿晚宴比莫亚想象的还要沉闷。
 
 拉尔夫·萨普森爵士自有他逗趣的路数，可他那路数不合莫亚的路数。他是个年方三十、体格壮实的俊俏人物，家财万贯，按她父亲的说法，才干也万贯。虽然没有任何明文约定，但人们——主要是弗兰伯勒勋爵——心里有数：拉尔夫爵士想要的，是比几个董事席位更亲密的、同弗兰伯勒家的关系。
 
-其余的客人比拉尔夫爵士更加乏味。另有三位贵族院成员：老卡特斯托克勋爵，一位政界勋爵，曾在哪届早被遗忘的政府里做过次官；切达侯爵，一位运动勋爵，对布鲁斯·洛育种法自有一套理论；还有邓伯顿勋爵，一位军界勋爵，人很穷，也很坏——除非谣言撒谎。再就是一拨董事，其中有雷金纳德·博尔托弗先生，他认出迈克尔时心虚地一激灵，饭吃得全无心绪，屏息等着迈克尔抖出他的亏心秘密。还有两三位夫人小姐，给迈克尔的印象是被力大无穷的女仆整个浸进了钻石缸；另有一位瘦削、衣著过时、生着鹰钩鼻的太太。
+其余的客人比拉尔夫爵士更加乏味。另有三位贵族院成员：老卡特斯托克勋爵，一位政界勋爵，曾在哪届早被遗忘的政府里做过次官；切达侯爵，一位运动勋爵，对布鲁斯·洛育种法自有一套理论；还有邓伯顿勋爵，一位军界勋爵，人很穷，也很坏——除非谣言撒谎。再就是一拨董事，其中有雷金纳德·博尔托弗先生，他认出迈克尔时心虚地一激灵，饭吃得全无心绪，屏息等着迈克尔抖出他的亏心秘密。还有两三位夫人小姐，给迈克尔的印象是被力大无穷的女仆整个浸进了钻石缸；另有一位瘦削、衣着过时、生着鹰钩鼻的太太。
 
 （“这位公爵夫人借走过什么东西吗，莫亚？”迈克尔压低声音说。
 
@@ -183,6 +184,7 @@ Lord Flanborough was the chairman of the Austral-African Steamship Company which
 The night was chilly, a full moon rode serenely in the skies; there was a touch of frost in the air and more than a suspicion of frost on the sidewalk. Sir Ralph Sapson’s car was waiting, but he ordered the chauffeur to drive home, saying that he would prefer to walk. Sir Ralph lived in Park Lane so that he had nearly a mile to cover, but he was in that mood which made light of so unusual an exercise. He reached the door of his imposing residence and his hand was on the bell when he heard his name called. He had noticed as he walked up to his door that a little distance along the road was a big motor car, its head lamps gleaming and a chauffeur busy tinkering with the engine.
 
 ===Chinese===
+
 “我懂人。”拉尔夫爵士承认，“这是我一生唯一倾心的学问，几乎算我的一项恶习。一个人走进我的办公室，他多半还没开口，我就能把他的品性、行当和能耐摸个八九不离十。”
 
 “这是了不起的天赋。”弗兰伯勒勋爵郑重地说。
@@ -191,7 +193,7 @@ The night was chilly, a full moon rode serenely in the skies; there was a touch 
 
 弗兰伯勒勋爵是澳非轮船公司的董事长，公司承运开普敦与普利茅斯之间的客货。拉尔夫爵士是伦敦-西汉普顿铁路的董事长，兼西汉普顿船坞改良公司的董事长与大股东。船坞改良的速度远远超过了足以证明其存在合理的航运生意，而这桩说到底只是联姻这桩浪漫大事之副产品的交易便是：澳非航线的轮船应当恬不知耻地抛弃普利茅斯和利物浦，把总部设在西汉普顿——这安排对双方都有好处，因为弗兰伯勒勋爵在西汉普顿船坞也并非没有股份。
 
-夜里寒气袭人，一轮满月安详地行在天上；空气里已见霜意，人行道上的霜更不止一丝了。拉尔夫·萨普森爵士的车正候着，他却吩咐司机自开车回去，说自己想走走。拉尔夫爵士住在公园巷，差不多要走上一英里，可他正处在把这点罕有的运动不放在心上的兴头上。他走到那座气派宅邸的门前，手刚搭上门铃，忽听有人叫他的名字。走向家门时他就留意到，马路那头不远处停着一辆大桥车，车头灯亮着，一个司机正埋头修发动机。
+夜里寒气袭人，一轮满月安详地行在天上；空气里已见霜意，人行道上的霜更不止一丝了。拉尔夫·萨普森爵士的车正候着，他却吩咐司机自开车回去，说自己想走走。拉尔夫爵士住在公园巷，差不多要走上一英里，可他正处在把这点罕有的运动不放在心上的兴头上。他走到那座气派宅邸的门前，手刚搭上门铃，忽听有人叫他的名字。走向家门时他就留意到，马路那头不远处停着一辆大轿车，车头灯亮着，一个司机正埋头修发动机。
 
 ===Original===
 “I am afraid you don’t know me,” said a sweet voice.

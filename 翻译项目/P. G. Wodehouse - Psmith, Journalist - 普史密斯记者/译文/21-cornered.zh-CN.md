@@ -11,13 +11,14 @@ Master Maloney, who had taken advantage of the interruption to edge farther into
 His pleasure was abruptly quenched. Billy Windsor, placing a firm hand on his collar, led him to the door and pushed him out, closing the door behind him.
 
 ===Chinese===
+
 他站在门口，有些惊奇地望着屋里的一伙人。他是个身材矮小、面色苍白的男人，眼睛外凸，门牙外露，使他颇有几分像只兔子。
 
 「你们好。」他说。
 
 「欢迎来到纽约。」普史密斯说。
 
-马洛尼少爷本已趁着这阵打扰蹭进了屋里更深处，此刻看来，他把「离场」这个问题当作永久搁置了。他侧身挪到墙角，在一只空肥皂箱上坐下，一派剧评家出席新戏首演的神气。这场面在他看来甚好，大有好看的发展可期。马洛尼少爷是下城东区各剧院所展示之戏剧的认真研究者，为《逃出新新监狱》（“Escaped from Sing-Sing”）的主角喝彩、向《妮莉，美丽的外套模特》（“Nellie, the Beautiful Cloak-Model”）的反派喝倒彩，很少有人比他更卖力。他喜欢戏剧多些动作场面，而以他行家的眼光看，眼下这一出前景可观。至于普史密斯，他视之为一个相当和气的疯子，指望不出什么；可比利·温莎脸上那种笃定的神情，预示着要干大事。
+马洛尼少爷本已趁着这阵打扰蹭进了屋里更深处，此刻看来，他把「离场」这个问题当作永久搁置了。他侧身挪到墙角，在一只空肥皂箱上坐下，一派剧评家出席新戏首演的神气。这场面在他看来甚好，大有好看的发展可期。马洛尼少爷是下城东区各剧院所展示之戏剧的认真研究者，为《逃出新新监狱》（「Escaped from Sing-Sing」）的主角喝彩、向《妮莉，美丽的外套模特》（「Nellie, the Beautiful Cloak-Model」）的反派喝倒彩，很少有人比他更卖力。他喜欢戏剧多些动作场面，而以他行家的眼光看，眼下这一出前景可观。至于普史密斯，他视之为一个相当和气的疯子，指望不出什么；可比利·温莎脸上那种笃定的神情，预示着要干大事。
 
 他的兴致骤然被浇灭了。比利·温莎一只手牢牢扣住他的领子，把他拎到门口推了出去，随手关上了门。
 
@@ -93,11 +94,12 @@ He became more friendly.
 “*Cosy Moments*, Comrade Gooch,” Psmith replied. “Immediately behind you, between you and the door, is Comrade Windsor, our editor. I am Psmith. I subedit.”
 
 ===Chinese===
+
 他变得友好起来。
 
 「不过话说，」他说，「我刚才是猜你们是哪家报馆的。我倒想给你们条新闻，可惜办不到。我猜是《舒适时光》那档子事，把你们编辑引到这地方来的，是不是？不过说真的，那份报可真是个怪东西。喏，几个星期前它还是那种带回家念给孩子听的玩意儿。我一个朋友以前期期都买。忽然间它吆喝一声改头换面，开始抨击这些廉租公寓，捧小子布雷迪什么的。我真闹不懂。我只知道，这地方已经给它闹得人人议论了。喏，你们自己瞧瞧，你们编辑不是打发你们下来采访这条新闻了吗。不过哎，你们《舒适时光》那伙人可是冒大险了。我直说吧，千真万确。对面那边在搞什么名堂，我碰巧略知一二，我告诉你们，他们要是不赶紧收手，有热闹瞧的。某先生——」他顿住，嘿嘿一笑，「琼斯先生（Mr. Jones）可不是坐着不动、一笑了之的主儿。他要动真格的了。哎，二位是哪家报馆的？」
 
-「《舒适时光》，古奇同志。」普史密斯答道。「就在你身后、横在你与门之间的，是温莎同志，我们的主编。在下普史密斯，副刊编辑。」
+「《舒适时光》，古奇同志。」普史密斯答道。「就在你身后、横在你与门之间的，是温莎同志，我们的主编。在下普史密斯，任副主编。」
 
 ===Original===
 For a moment the inwardness of the information did not seem to come home to Mr. Gooch. Then it hit him. He spun round. Billy Windsor was standing with his back against the door and a more than nasty look on his face.

@@ -38,7 +38,7 @@ Passing through the station without pause, he took to the streets afoot, followi
 
 两分钟的检视便足以证明：至少在这里，「群狼」还不曾染指。……
 
-五分钟后，兰亚德撬开街区最远一角那栋公寓楼自屋顶开门的一把普通弹子锁，摸下楼去，敲响门房小屋的门，念出巴黎那句古老的「芝麻开门」——「*Cordon, s'il vous plait!*（请拉门绳）」——尽职的看守睡意正浓，懒得盘问这位深夜离去的客人姓甚名谁，便放他上了大街。
+五分钟后，兰亚德撬开街区最远一角那栋公寓楼自屋顶开门的一把普通弹子锁，摸下楼去，敲响门房小屋的门，念出巴黎那句古老的「芝麻开门」——「请拉门绳！」（*Cordon, s'il vous plaît!*）——尽职的看守睡意正浓，懒得盘问这位深夜离去的客人姓甚名谁，便放他上了大街。
 
 他步行三个街区，拦下一辆出租汽车，再过十分钟光景，便在荣军院站（Gare des Invalides）下了车。
 
@@ -216,7 +216,7 @@ Nothing of this mood was, however, apparent in his manner on alighting. He bore 
 
 他已不再怕人盯梢；而据他所见根本无人盯梢这一事实，反倒给他的怨火添了柴——它再清楚不过地摆明了「群狼」那副冷笑的笃定：他们自认已把他逼进死角，除了把自己拗得服服帖帖、顺从他们的意志，他别无出路。
 
-拦到头一辆出租汽车，兰亚德对司机只说了声「L'Abbaye（修道院）」，随即把自己关进车厢，沉入最阴郁的思索。
+拦到头一辆出租汽车，兰亚德对司机只说了声「修道院」（*L'Abbaye*），随即把自己关进车厢，沉入最阴郁的思索。
 
 然而下车的时候，这番心境在他举止上不见分毫。他端着一副和蔼可亲、满不在乎的脸色，穿过这家欢宴机构的门廊——它最引以为傲、顺带说也是它唯一自负于世的独特之处，便是从不在午夜前开门，也从不在黎明前打烊。
 
@@ -276,7 +276,7 @@ He regarded this circumstance, however, with more vexation than surprise: De Mo
 He sipped his wine sparingly, without relish, considering the single subsidiary fact which did impress him with some wonder﻿—that he was being left severely to himself; something which doesn’t often fall to the lot of the unattached male at L’Abbaye. Evidently an order had been issued with respect to him. Ordinarily he would have been grateful: tonight he was merely irritated: such neglect rendered him conspicuous.﻿ ﻿…
 
 ===Chinese===
-这厅堂不算大；形状是不规则的八边形，沿墙设着一圈卡座，卡座前密密排着餐桌；比多数巴黎馆子亮堂些——也就是说，不那么晃眼刺目；通风则糟不可言；厅心空地留给一小拨形容憔悴的年轻职业舞者，他们那发育不良的身躯或多或少裹着艳色行头，蹦跶得起劲非常，正合每人每晚五法郎的身价；餐桌边坐着的客人是盎格鲁-撒克逊人与法国人五比一的比例，伺候他们的是一班百无聊赖、爱答不理的侍者；一支弦乐队不歇气地奏着拉格泰姆；台上一名凶悍的黑鬼满面自得地放着光，一边即兴踏着伴奏，一边扯开嗓子吼「*Waitin' foh th' Robuht E. Lee*（《等待罗伯特·李号》）」……
+这厅堂不算大；形状是不规则的八边形，沿墙设着一圈卡座，卡座前密密排着餐桌；比多数巴黎馆子亮堂些——也就是说，不那么晃眼刺目；通风则糟不可言；厅心空地留给一小拨形容憔悴的年轻职业舞者，他们那发育不良的身躯或多或少裹着艳色行头，蹦跶得起劲非常，正合每人每晚五法郎的身价；餐桌边坐着的客人是盎格鲁-撒克逊人与法国人五比一的比例，伺候他们的是一班百无聊赖、爱答不理的侍者；一支弦乐队不歇气地奏着拉格泰姆；台上一名凶悍的黑鬼满面自得地放着光，一边即兴踏着伴奏，一边扯开嗓子吼《等待罗伯特·李号》（*Waitin' foh th' Robuht E. Lee*）……
 
 兰亚德听任自己被圈进一张桌子后面的角落，点了香槟——不是想喝，而是礼数攸关——压下一个哈欠，点上一支烟，用慵懒而精到的一瞥，把满座宾客检阅了一遍。
 
@@ -284,7 +284,7 @@ He sipped his wine sparingly, without relish, considering the single subsidiary 
 
 不过对这一情形，他恼火多于惊讶：德·莫尔比昂迟早总会露面；只是在此期间不得不干等，忍受这场无聊倦怠（*ennui*）的酷刑，实在恼人。
 
-他浅浅呷着酒，无滋无味，心里琢磨着唯一一件确实叫他略感诧异的次要小事——他竟被彻头彻尾地晾在一边；在 L'Abbaye（修道院），落单的爷们儿可难得摊上这待遇。显然，关于他，上头下来过一道吩咐。搁在平常，他该领情：今夜他只觉得恼火：这般冷落反倒把他衬得惹眼。……
+他浅浅呷着酒，无滋无味，心里琢磨着唯一一件确实叫他略感诧异的次要小事——他竟被彻头彻尾地晾在一边；在修道院（*L'Abbaye*），落单的爷们儿可难得摊上这待遇。显然，关于他，上头下来过一道吩咐。搁在平常，他该领情：今夜他只觉得恼火：这般冷落反倒把他衬得惹眼。……
 
 ===Original===
 The fixed round of delirious divertissement unfolded as per schedule. The lights were lowered to provide a melodramatic atmosphere for that startling novelty, the Apache Dance. The coon shouted stridently. The dancers danced bravely on their poor, tired feet. An odious dwarf creature in a miniature outfit of evening clothes toddled from table to table, offensively soliciting stray francs﻿—but shied from the gleam in Lanyard’s eyes. Lackeys made the rounds, presenting each guest with a handful of coloured, featherweight celluloid balls, with which to bombard strangers across the room. The inevitable shamefaced Englishman departed in tow of an overdressed Frenchwoman with pride of conquest in her smirk. The equally inevitable alcoholic was dug out from under his table and thrown into a cab. An American girl insisted on climbing upon a table to dance, but swayed and had to be helped down, giggling foolishly. A Spanish dancing girl was afforded a clear floor for her specialty, which consisted in singing several verses understood by nobody, the choruses emphasized by frantic assaults on the hair of several variously surprised, indignant, and flattered male guests﻿—among them Lanyard, who submitted with resignation.﻿ ﻿…
@@ -302,7 +302,7 @@ Lanyard returned a smiling negative.
 
 就在他即将把「群狼」骂去见魔鬼、怨他们害他受这般残忍不人道的酷刑之际，那西班牙舞女——她一退场，舞池随即被人堆占领——从攒动的人群中穿出来，在他桌旁站住了。
 
-「您没生气吧，*mon coco*（我的小哥）？」她带着撩人的笑央告道。
+「您没生气吧，我的小哥（*mon coco*）？」她带着撩人的笑央告道。
 
 兰亚德报以微笑的摇头。
 
@@ -344,7 +344,7 @@ Flinging herself into the arms of another girl, she swung away, grinning impishl
 ===Chinese===
 「我一想到同胞们的痼疾便觉伤心：这些美国人，到了巴黎也不得安生，非要寻着一处同百老汇任何一家一样要命的地方才肯罢休；这些英国人，热爱美丽的巴黎，只因在这儿过了十二点半还能当众喝得烂醉！」
 
-「啊，这么说就是*la barbe*（腻得要死）了，是不是？」姑娘说着，轻轻摩挲自己那张褪了色的、敷粉涂脂的脸颊。
+「啊，这么说就是腻得要死（*la barbe*）了，是不是？」姑娘说着，轻轻摩挲自己那张褪了色的、敷粉涂脂的脸颊。
 
 「是真的：我腻了。」
 

@@ -1,4 +1,4 @@
-## I
+## I / 第一章
 
 ===Original===
 A man said to the universe:
@@ -161,7 +161,7 @@ Except that something was wrong and it was like walking through warm glue. Walki
 
 只是有些不对劲，迈步就像在温热的胶水里跋涉。像跪着双膝在地上挪。不，不是在走，是在倒。终于。他终于可以撒手，倒下去了。
 
-## II
+## II / 第二章
 
 ===Original===
 Ihjel gave the doctors exactly one day before he went to the hospital. Brion wasn’t dead, though there had been some doubt about that the night before. Now, a full day later, he was on the mend and that was all Ihjel wanted to know. He bullied and strong-armed his way to the new Winner’s room, meeting his first stiff resistance at the door.
@@ -285,7 +285,7 @@ The lock burst and the door started to open. Ihjel shouldered it back into the f
 
 「这就是我要你琢磨的想法：在满是战火、仇恨与落后行星的银河里，为什么偏偏只有安瓦尔人，把自己的整个生存建立在一套繁复的竞技之上？」
 
-## III
+## III / 第三章
 
 ===Original===
 This time there was no way to hold the door. Ihjel didn’t try. He stepped aside and two men stumbled into the room. He walked out behind their backs without saying a word.
@@ -737,6 +737,9 @@ and **dead** they would be seven million blackened corpses that would blacken yo
 					他们
 					
 
+					就
+					
+
 					将
 					
 
@@ -780,7 +783,7 @@ As the flow of sensation died away, Brion realized he was sprawled back weakly o
 
 「是的，当然，」布里恩说，「我跟你去。」
 
-## IV
+## IV / 第四章
 
 ===Original===
 “I’ve never seen anyone quite as angry as that doctor,” Brion said.
@@ -792,13 +795,13 @@ As the flow of sensation died away, Brion realized he was sprawled back weakly o
 “I could never convince him of that,” Ihjel said. “But I and the Cultural Relationships Foundation have some powerful friends on Anvhar. I’m forced to admit I brought a little pressure to bear.” He leaned back and read the course tape as it streamed out of the printer. “We have a little time to spare, but I would rather spend it waiting at the other end. We’ll blast as soon as I have you tied down in a stasis field.”
 
 ===Chinese===
-“我从没见过有谁像那位医生那样大发脾气。”布里恩（Brion）说。
+「我从没见过有谁像那位医生那样大发脾气。」布里恩（Brion）说。
 
-“这不能怪他。”伊杰尔（Ihjel）在控制台前挪了挪他庞大的身躯，咕哝一声——他正与飞船主脑进行一场加密对话。他飞快地敲击按键，从屏幕上读出回话。“你夺走了他行医生涯中难得一现的荣耀时刻。他这辈子还能有几回机会，把二十项赛（the Twenties）那位凯旋归来却精疲力竭的优胜者（Winner），护理得重新筋骨硬朗、笑容满面？”
+「这不能怪他。」伊杰尔（Ihjel）在控制台前挪了挪他庞大的身躯，咕哝一声——他正与飞船主脑进行一场加密对话。他飞快地敲击按键，从屏幕上读出回话。「你夺走了他行医生涯中难得一现的荣耀时刻。他这辈子还能有几回机会，把二十项赛（the Twenties）那位凯旋归来却精疲力竭的优胜者（Winner），护理得重新筋骨硬朗、笑容满面？」
 
-“我想是没几回。不可思议的是，你居然能让他相信，你和这艘船能把我照顾得像他的医院一样好。”
+「我想是没几回。不可思议的是，你居然能让他相信，你和这艘船能把我照顾得像他的医院一样好。」
 
-“这一点我永远说服不了他。”伊杰尔说。“不过我和文化关系基金会（Cultural Relationships Foundation）在安瓦尔（Anvhar）有几个很有权势的朋友。我不得不承认，我动用了一点压力。”他向后一靠，读起打印机里源源吐出的航线纸带。“我们还有些富余时间，不过我宁可把时间花在另一头去等。一等你被固定进静滞场（stasis field），我们就点火起飞。”
+「这一点我永远说服不了他。」伊杰尔说。「不过我和文化关系基金会（Cultural Relationships Foundation）在安瓦尔（Anvhar）有几个很有权势的朋友。我不得不承认，我动用了一点压力。」他向后一靠，读起打印机里源源吐出的航线纸带。「我们还有些富余时间，不过我宁可把时间花在另一头去等。一等你被固定进静滞场（stasis field），我们就点火起飞。」
 
 ===Original===
 The completeness of the stasis field leaves no impressions on the body or mind. In it there is no weight, no pressure, no pain—no sensation of any kind. Except for a stasis of very long duration, there is no sensation of time. To Brion’s consciousness, Ihjel flipped the switch off with a continuation of the same motion that had turned it on. The ship was unchanged, only outside of the port was the red-shot blankness of jump-space.
@@ -812,11 +815,11 @@ Apparently the ship was wondering the same thing. Its detector unit, hovering im
 ===Chinese===
 完备的静滞场不会在身体或头脑里留下任何印象。在静滞场中没有重量、没有压力、没有疼痛——没有任何一种感觉。除非静滞持续极久，否则连时间流逝之感也没有。在布里恩的意识里，伊杰尔扳下开关把它关掉，不过是当初打开它那一动作的延续。飞船毫无变化，只是舷窗外面，已换成跃迁空间（jump-space）那掺着红色斑纹的茫茫空白。
 
-“你觉得怎么样？”伊杰尔问。
+「你觉得怎么样？」伊杰尔问。
 
 看来飞船也在琢磨同一件事。它的检测单元本来不耐烦地悬停在布里恩的静滞场外，此刻猛扑下来，停落在他裸露的前臂上。安瓦尔那位医生早向飞船主脑的医疗部门做过全面的病情交底。检测单元快速核查了布里恩新陈代谢的十几项指标，与预期常值一一比对。看来一切顺利，因为唯一的反应，就是预料之中的维生素和葡萄糖注射。
 
-“还不能说感觉好极了。”布里恩一边回答，一边用手肘把自己在枕头上撑高一些。“不过每天都好一点——稳步恢复。”
+「还不能说感觉好极了。」布里恩一边回答，一边用手肘把自己在枕头上撑高一些。「不过每天都好一点——稳步恢复。」
 
 ===Original===
 “I hope so, because we have about two weeks before we get to Dis. Do you think you’ll be back in shape by that time?”
@@ -828,11 +831,11 @@ Apparently the ship was wondering the same thing. Its detector unit, hovering im
 With an autohypno for complete recall, Brion had no difficulty in mastering the grammar and vocabulary of Disan. Pronunciation was a different matter altogether. Almost all the word endings were swallowed, muffled or gargled. The language was rich in glottal stops, clicks and guttural strangling sounds. Ihjel stayed in a different part of the ship when Brion used the voice mirror and analysis scope, claiming that the awful noises interfered with his digestion.
 
 ===Chinese===
-“希望如此，因为到迪斯（Dis）之前我们大约还有两个星期。你觉得到那时你能恢复状态吗？”
+「希望如此，因为到迪斯（Dis）之前我们大约还有两个星期。你觉得到那时你能恢复状态吗？」
 
-“不作保证。”布里恩说着，试探性地捏了捏自己一边的肱二头肌。“不过时间应该够了。明天我开始轻度锻炼，会重新把身体练紧实的。现在——多给我讲讲迪斯，还有你到那儿要干什么。”
+「不作保证。」布里恩说着，试探性地捏了捏自己一边的肱二头肌。「不过时间应该够了。明天我开始轻度锻炼，会重新把身体练紧实的。现在——多给我讲讲迪斯，还有你到那儿要干什么。」
 
-“这种话我不打算讲两遍，所以先把你的好奇心收一收。我们现在正飞往一个会合点，去接另一名队员。这将是一支三人小队：你、我，还有一位外星生物学家（exobiologist）。等他一上船，我就给你们两个人同时做完整的简报。你现在能做的，是把脑袋套进语言学习机（language box），开始练你的迪斯语（Disan）。等着陆的时候，你会希望自己说得十全十美。”
+「这种话我不打算讲两遍，所以先把你的好奇心收一收。我们现在正飞往一个会合点，去接另一名队员。这将是一支三人小队：你、我，还有一位外星生物学家（exobiologist）。等他一上船，我就给你们两个人同时做完整的简报。你现在能做的，是把脑袋套进语言学习机（language box），开始练你的迪斯语（Disan）。等着陆的时候，你会希望自己说得十全十美。」
 
 有了自我催眠（autohypno）带来的完全回忆，布里恩掌握迪斯语的语法和词汇毫不费力。发音则完全是另一回事。几乎所有的词尾都被吞掉、含混，或在喉咙里咕噜作响。这门语言富于声门塞音、咔嗒音和各种喉间哽噎似的声音。每逢布里恩用语音镜和分析镜练习，伊杰尔就躲到飞船的另一头去，声称那些可怕的噪音妨碍他的消化。
 
@@ -848,7 +851,7 @@ Ihjel yawned, put away the report he had been reading, and started for the contr
 
 伊杰尔打了个哈欠，收起一直在读的报告，朝控制室走去。路过那个房间时，他打了个寒噤——布里恩正在里面听自己迪斯语练习的录音回放。
 
-“把那头垂死的雷龙关掉，系好安全带。”他隔着薄薄的舱门喊道。“我们正在逼近最佳概率点，马上就要回落到正常空间了。”
+「把那头垂死的雷龙关掉，系好安全带。」他隔着薄薄的舱门喊道。「我们正在逼近最佳概率点，马上就要回落到正常空间了。」
 
 ===Original===
 The human mind can ponder the incredible distances between the stars, but cannot possibly contain within itself a real understanding of them. Marked out on a man’s hand an inch is a large unit of measure. In interstellar space a cubical area with sides a hundred thousand miles long is a microscopically fine division. Light crosses this distance in a fraction of a second. To a ship moving with a relative speed far greater than that of light, this measuring unit is even smaller. Theoretically, it appears impossible to find a particular area of this size. Technologically, it was a repeatable miracle that occurred too often to even be interesting.
@@ -882,11 +885,11 @@ Ihjel’s ship climbed up the signal it had received. This signal had been recor
 “Get into a suit and open the outer lock. Most of the drop sphere is made of inflatable metallic foil, so don’t bother to look for the entrance. Just cut a hole in it with the oversize can-opener you’ll find in the tool box. After Dr. Morees gets aboard jettison the thing. Only get the radio and locator unit out first—it gets used again.”
 
 ===Chinese===
-“下去放那位虫子博士进来。”伊杰尔说。“我留在这儿盯着仪表板，以防出岔子。”
+「下去放那位虫子博士进来。」伊杰尔说。「我留在这儿盯着仪表板，以防出岔子。」
 
-“我该做些什么？”
+「我该做些什么？」
 
-“穿上太空服，打开外层舱门。那颗投放球大半是充气金属箔做的，所以别费心找什么入口。用工具箱里那把特大号开罐器在上面割个洞就行。等莫瑞斯（Morees）博士上船之后，把那玩意儿抛掉。只是先把无线电和定位器取出来——以后还用得上。”
+「穿上太空服，打开外层舱门。那颗投放球大半是充气金属箔做的，所以别费心找什么入口。用工具箱里那把特大号开罐器在上面割个洞就行。等莫瑞斯（Morees）博士上船之后，把那玩意儿抛掉。只是先把无线电和定位器取出来——以后还用得上。」
 
 ===Original===
 The tool did look like a giant can-opener. Brion carefully felt the resilient metal skin that covered the lock entrance, until he was sure there was nothing on the other side. Then he jabbed the point through and cut a ragged hole in the thin foil. Dr. Morees boiled out of the sphere, knocking Brion aside.
@@ -898,7 +901,7 @@ There was no radio on the other’s suit; he couldn’t answer. But he did shake
 ===Chinese===
 那件工具看上去确实像一把巨型开罐器。布里恩仔细地摸索覆盖着舱门入口的弹性金属蒙皮，直到确信另一侧没有任何东西。然后他将尖头刺穿进去，在薄薄的金属箔上割出一个参差不齐的洞。莫瑞斯博士从球舱里猛冲出来，把布里恩撞到一旁。
 
-“怎么回事？”布里恩问。
+「怎么回事？」布里恩问。
 
 对方的太空服上没有无线电，无法应答。但那人确实愤怒地挥了挥拳头。头盔的面窗是不透明的，所以无从知道这一手势配上的是怎样的表情。布里恩耸耸肩，转身去打捞设备包，把那个戳破的气球推开，封上舱门。等压力泵回船内常压，他微开头盔，示意对方照做。
 
@@ -910,11 +913,11 @@ There was no radio on the other’s suit; he couldn’t answer. But he did shake
 “In the control room,” Brion said quickly, knowing when cowardice was preferable to valor. “A man named Ihjel. There’s a lot of him to hate, you can have a good time doing it. I just joined up myself.…” He was talking to her back as she stormed from the room. Brion hurried after her, not wanting to miss the first human spark of interest in the trip to date.
 
 ===Chinese===
-“你们这帮满嘴谎话的肮脏狗东西！”头盔摘下时，莫瑞斯博士开口道。布里恩整个人懵住了。莉娅·莫瑞斯（Lea Morees）博士有一头深色长发，一双大眼睛，此刻那张轮廓精巧的嘴正因愤怒而绷得紧紧的。莫瑞斯博士是个女人。
+「你们这帮满嘴谎话的肮脏狗东西！」头盔摘下时，莫瑞斯博士开口道。布里恩整个人懵住了。莉娅·莫瑞斯（Lea Morees）博士有一头深色长发，一双大眼睛，此刻那张轮廓精巧的嘴正因愤怒而绷得紧紧的。莫瑞斯博士是个女人。
 
-“对这桩暴行负责的肮脏猪猡，就是你吗？”莫瑞斯博士凶巴巴地质问道。
+「对这桩暴行负责的肮脏猪猡，就是你吗？」莫瑞斯博士凶巴巴地质问道。
 
-“在控制室。”布里恩飞快答道，他深知什么时候怯懦比勇敢更可取。“一个叫伊杰尔的人。他有得是可恨之处，你尽可以恨个痛快。我自己也只是刚刚入伙……”他说这话时，她已经怒气冲冲地摔门而去，他只对着她的背影说。布里恩急忙追了上去，可不想错过这趟旅程开始以来头一桩有人味的热闹。
+「在控制室。」布里恩飞快答道，他深知什么时候怯懦比勇敢更可取。「一个叫伊杰尔的人。他有得是可恨之处，你尽可以恨个痛快。我自己也只是刚刚入伙……」他说这话时，她已经怒气冲冲地摔门而去，他只对着她的背影说。布里恩急忙追了上去，可不想错过这趟旅程开始以来头一桩有人味的热闹。
 
 ===Original===
 “Kidnapped! Lied to, and forced against my will! There is no court in the galaxy that won’t give you the maximum sentence, and I’ll scream with pleasure as they roll your fat body into solitary—”
@@ -924,11 +927,11 @@ There was no radio on the other’s suit; he couldn’t answer. But he did shake
 “I will not!” Lea shouted. “Female resiliency is a well-known fact, and I’m in far better condition than the average woman. Which has nothing to do with what I’m telling you. I was hired for a job in the university on Moller’s World and signed a contract to that effect. Then this bully of an agent tells me the contract has been changed—read subparagraph 189-C or some such nonsense—and I’ll be transhipping. He stuffed me into that suffocating basketball without a by-your-leave and they threw me overboard. If that is not a violation of personal privacy—”
 
 ===Chinese===
-“绑架！欺骗，还违背我的意愿强行胁迫！银河系里没有哪个法庭不会判你们最重的刑罚，等他们把你那肥滚滚的身子推进单人牢房时，我会痛快得放声尖叫——”
+「绑架！欺骗，还违背我的意愿强行胁迫！银河系里没有哪个法庭不会判你们最重的刑罚，等他们把你那肥滚滚的身子推进单人牢房时，我会痛快得放声尖叫——」
 
-“他们就不该派个女人来。”伊杰尔说，把她的话全当耳旁风。“我要的是一位资历深厚的外星生物学家，来承担一项艰巨的任务。要一个足够年轻、足够结实、能在严酷条件下做野外工作的人。结果招募处给我送来一个他们能找到的最瘦小的女人，头一场雨就会化掉的那种。”
+「他们就不该派个女人来。」伊杰尔说，把她的话全当耳旁风。「我要的是一位资历深厚的外星生物学家，来承担一项艰巨的任务。要一个足够年轻、足够结实、能在严酷条件下做野外工作的人。结果招募处给我送来一个他们能找到的最瘦小的女人，头一场雨就会化掉的那种。」
 
-“我才不会化！”莉娅喊道。“女性的坚韧是众所周知的事实，我的身体条件更比一般女人好得多。不过这跟我正要跟你说的这码事毫无关系。我受聘去莫勒星（Moller’s World）的大学工作，为此签了合同。然后那个恶霸似的经纪人告诉我，合同改了——去读什么第 189-C 款，还是类似的什么鬼话——说我将转乘飞船。他连声招呼都不打，把我塞进那个闷死人的篮球里，然后他们把我扔出了船外。如果这都不算侵犯个人隐私——”
+「我才不会化！」莉娅喊道。「女性的坚韧是众所周知的事实，我的身体条件更比一般女人好得多。不过这跟我正要跟你说的这码事毫无关系。我受聘去莫勒星（Moller's World）的大学工作，为此签了合同。然后那个恶霸似的经纪人告诉我，合同改了——去读什么第 189-C 款，还是类似的什么鬼话——说我将转乘飞船。他连声招呼都不打，把我塞进那个闷死人的篮球里，然后他们把我扔出了船外。如果这都不算侵犯个人隐私——」
 
 ===Original===
 “Cut a new course, Brion,” Ihjel broke in. “Find the nearest settled planet and head us there. We have to drop this woman and find a man for this job. We are going to what is undoubtedly the most interesting planet an exobiologist ever conceived of, but we need a man who can take orders and not faint when it gets too hot.”
@@ -938,11 +941,11 @@ Brion was lost. Ihjel had done all the navigating and Brion had no idea how to b
 “Oh, no you don’t,” Lea said. “You don’t get rid of me that easily. I placed first in my class, and most of the five hundred other students were male. This is only a man’s universe because the men say so. What is the name of this garden planet where we are going?”
 
 ===Chinese===
-“另算一条新航线，布里恩。”伊杰尔插话道。“找最近的有人定居的行星，朝那儿飞。我们得把这个女人放下去，另找个男人来干这活。我们要去的地方，毫无疑问是外星生物学家所能设想过的最有趣的行星，可我们需要的是一个能服从命令、热得受不了也不会晕倒的男人。”
+「另算一条新航线，布里恩。」伊杰尔插话道。「找最近的有人定居的行星，朝那儿飞。我们得把这个女人放下去，另找个男人来干这活。我们要去的地方，毫无疑问是外星生物学家所能设想过的最有趣的行星，可我们需要的是一个能服从命令、热得受不了也不会晕倒的男人。」
 
 布里恩没了主张。领航一直是伊杰尔在做，这种搜索该从何下手，布里恩毫无头绪。
 
-“哼，休想。”莉娅说。“你们休想这么轻易甩掉我。我在班里名列第一，而班里另外五百名学生大多是男的。这之所以是男人的宇宙，只不过因为男人这么说罢了。我们要去的这颗花园般的星球，叫什么名字？”
+「哼，休想。」莉娅说。「你们休想这么轻易甩掉我。我在班里名列第一，而班里另外五百名学生大多是男的。这之所以是男人的宇宙，只不过因为男人这么说罢了。我们要去的这颗花园般的星球，叫什么名字？」
 
 ===Original===
 “Dis. I’ll give you a briefing as soon as I get this ship on course.” He turned to the controls and Lea slipped out of her suit and went into the lavatory to comb her hair. Brion closed his mouth, aware suddenly it had been open for a long time. “Is that what you call applied psychology?” he asked.
@@ -952,11 +955,11 @@ Brion was lost. Ihjel had done all the navigating and Brion had no idea how to b
 He fed the course tape into the console and scowled. “But there was a good chunk of truth in what I said. I wanted a young, fit and highly qualified biologist from recruiting. I never thought they would find a female one—and it’s too late to send her back now. Dis is no place for a woman.”
 
 ===Chinese===
-“迪斯。我一把这艘船导入航线，就给你们做简报。”他转向操纵台，莉娅脱下太空服，进盥洗室梳头去了。布里恩合上嘴，这才忽然意识到自己的嘴已经张了半天。“这就是你所谓的应用心理学？”他问。
+「迪斯。我一把这艘船导入航线，就给你们做简报。」他转向操纵台，莉娅脱下太空服，进盥洗室梳头去了。布里恩合上嘴，这才忽然意识到自己的嘴已经张了半天。「这就是你所谓的应用心理学？」他问。
 
-“倒也不算。她最后还是会接受这份工作——合同她到底签了，虽然没读那些小字条款——但非得先把情绪发泄干净不可。我只是把她的火气拨到‘男人优越论’的仇恨上，缩短了这个过程。在通常属于男人的领域里获得成功的女人，大多对这一点怀有条件反射式的反感；她们在这上头挨的闷棍太多了。”
+「倒也不算。她最后还是会接受这份工作——合同她到底签了，虽然没读那些小字条款——但非得先把情绪发泄干净不可。我只是把她的火气拨到『男人优越论』的仇恨上，缩短了这个过程。在通常属于男人的领域里获得成功的女人，大多对这一点怀有条件反射式的反感；她们在这上头挨的闷棍太多了。」
 
-他把航线纸带输进控制台，皱起了眉头。“不过我刚才说的话里，有相当一部分是实话。我本来要招募处派一个年轻、健壮、资历深厚的生物学家来。我万万没想到他们会找来个女的——现在再把她送回去也太迟了。迪斯可不是女人待的地方。”
+他把航线纸带输进控制台，皱起了眉头。「不过我刚才说的话里，有相当一部分是实话。我本来要招募处派一个年轻、健壮、资历深厚的生物学家来。我万万没想到他们会找来个女的——现在再把她送回去也太迟了。迪斯可不是女人待的地方。」
 
 ===Original===
 “Why?” Brion asked, as Lea appeared in the doorway.
@@ -964,11 +967,11 @@ He fed the course tape into the console and scowled. “But there was a good chu
 “Come inside, and I’ll show you both,” Ihjel said.
 
 ===Chinese===
-“为什么？”布里恩问，恰在此时，莉娅出现在门口。
+「为什么？」布里恩问，恰在此时，莉娅出现在门口。
 
-“都进来吧，我讲给你们两个人听。”伊杰尔说。
+「都进来吧，我讲给你们两个人听。」伊杰尔说。
 
-## V
+## V / 第五章
 
 ===Original===
 “Dis,” Ihjel said, consulting a thick file, “third planet out from its primary, Epsilon Eridani. The fourth planet is Nyjord﻿—remember that, because it is going to be very important. Dis is a place you need a good reason to visit and no reason at all to leave. Too hot, too dry; the temperature in the temperate zones rarely drops below a hundred Fahrenheit. The planet is nothing but scorched rock and burning sand. Most of the water is underground and normally inaccessible. The surface water is all in the form of briny, chemically saturated swamps﻿—undrinkable without extensive processing. All the facts and figures are here in the folder and you can study them later. Right now I want you just to get the idea that this planet is as loathsome and inhospitable as they come. So are the people. This is a solido of a Disan.”
@@ -980,13 +983,13 @@ Lea gasped at the three-dimensional representation on the screen. Not at the phy
 “He almost did﻿—just after the picture was taken. Like all Disans, he has an overwhelming hatred and loathing of offworlders. Not without good reason, though. His planet was settled completely by chance during the Breakdown. I’m not sure of the details, but the overall picture is clear, since the story of their desertion forms the basis of all the myths and animistic religions on Dis.
 
 ===Chinese===
-“迪斯。”伊杰尔（Ihjel）翻着一份厚厚的档案说。“距其主星天苑四（Epsilon Eridani）的第三颗行星。第四颗行星是奈约德（Nyjord）——记住这一点，它往后会非常重要。迪斯这地方，要去访问得有个过硬的理由，要离开却什么理由都用不着。太热，太干；温带地区的气温也难得降到华氏一百度以下。整颗行星除了焦灼的岩石和灼热的黄沙，什么都没有。大部分水埋在地下，通常无法取用。地表水则全是盐碱横溢、化学物质饱和的沼泽——不经深度处理根本无法饮用。全部事实和数据都在这份文件夹里，你们以后可以慢慢研究。眼下我只要你们形成一个概念：这颗行星之可憎、之不宜人居，天下无出其右。这行星上的人也不例外。这是一张迪斯人（Disan）的立体影像（solido）。
+「迪斯。」伊杰尔（Ihjel）翻着一份厚厚的档案说。「距其主星天苑四（Epsilon Eridani）的第三颗行星。第四颗行星是奈约德（Nyjord）——记住这一点，它往后会非常重要。迪斯这地方，要去访问得有个过硬的理由，要离开却什么理由都用不着。太热，太干；温带地区的气温也难得降到华氏一百度以下。整颗行星除了焦灼的岩石和灼热的黄沙，什么都没有。大部分水埋在地下，通常无法取用。地表水则全是盐碱横溢、化学物质饱和的沼泽——不经深度处理根本无法饮用。全部事实和数据都在这份文件夹里，你们以后可以慢慢研究。眼下我只要你们形成一个概念：这颗行星之可憎、之不宜人居，天下无出其右。这行星上的人也不例外。这是一张迪斯人（Disan）的立体影像（solido）。」
 
 莉娅（Lea）看到屏幕上那幅三维影像，不由倒抽一口气。倒不是因为那人的体貌——作为受过异星生命专业训练的生物学家，比这古怪得多的形貌她见得多了。让她屏息的是那人的姿态，是他脸上的神情——全身绷紧作势欲扑，嘴唇翻咧开来，露出一口牙齿。
 
-“他看上去简直想把摄影师杀掉。”她说。
+「他看上去简直想把摄影师杀掉。」她说。
 
-“他差一点真那么干了——就在照片拍完之后。跟所有迪斯人一样，他对星外来客怀着压倒一切的仇恨与嫌恶。不过这并非无缘无故。他的行星是在大崩溃（the Breakdown）年间纯属偶然被人定居的。细节我说不准，但大体图景是清楚的，因为他们那段遭人遗弃的故事，构成了迪斯上一切神话和万物有灵宗教的基石。
+「他差一点真那么干了——就在照片拍完之后。跟所有迪斯人一样，他对星外来客怀着压倒一切的仇恨与嫌恶。不过这并非无缘无故。他的行星是在大崩溃（the Breakdown）年间纯属偶然被人定居的。细节我说不准，但大体图景是清楚的，因为他们那段遭人遗弃的故事，构成了迪斯上一切神话和万物有灵宗教的基石。
 
 ===Original===
 “Apparently there were large-scale mining operations carried on there once; the world is rich enough in minerals and mining them is very simple. But water came only from expensive extraction processes and I imagine most of the food came from offworld. Which was good enough until the settlement was forgotten, the way a lot of other planets were during the Breakdown. All the records were destroyed in the fighting, and the ore carriers were pressed into military service. Dis was on its own. What happened to the people there is a tribute to the adaptation possibilities of *Homo sapiens*. Individuals died, usually in enormous pain, but the race lived. Changed a good deal, but still human. As the water and food ran out and the extraction machinery broke down, they must have made heroic efforts to survive. They couldn’t do it mechanically, but by the time the last machine collapsed, enough people were adjusted to the environment to keep the race going.
@@ -998,13 +1001,13 @@ Lea gasped at the three-dimensional representation on the screen. Not at the phy
 “Is it?” Ihjel scowled. “Perhaps from the abstract scientific point of view. If you can keep notes perhaps you might write a book about it some time. But I’m not interested. I’m sure all these morphological changes and disgusting intimacies will fascinate you, Dr. Morees. But while you are counting blood types and admiring your thermometers, I hope you will be able to devote a little time to a study of the Disans’ obnoxious personalities. We must either find out what makes these people tick﻿—or we are going to have to stand by and watch the whole lot blown up!”
 
 ===Chinese===
-“显然，那里曾经有过大规模的采矿作业；这颗行星矿藏相当丰富，开采也十分简便。但水只能靠昂贵的提取工序获得，我料想大部分食物都得从星外运来。这样的日子还算凑合，直到这个定居点被人遗忘——大崩溃年间，许多别的行星也落得同样下场。所有档案记录都在战火中毁于一旦，矿石运输船又被征去军用。迪斯只能自谋生路。那里的人所经历的一切，是对智人（*Homo sapiens*）适应潜能的一曲颂歌。个体死了，而且大多死得痛苦至极，种族却活了下来。变化不可谓不大，却仍然是人。随着水和食物消耗殆尽、提取机械相继瘫痪，他们必定付出过种种英勇绝伦的求生努力。靠机械是撑不下去的，但等到最后一台机器垮掉之时，适应了环境的人已足够多，足以让种族延续下去。
+「显然，那里曾经有过大规模的采矿作业；这颗行星矿藏相当丰富，开采也十分简便。但水只能靠昂贵的提取工序获得，我料想大部分食物都得从星外运来。这样的日子还算凑合，直到这个定居点被人遗忘——大崩溃年间，许多别的行星也落得同样下场。所有档案记录都在战火中毁于一旦，矿石运输船又被征去军用。迪斯只能自谋生路。那里的人所经历的一切，是对智人（*Homo sapiens*）适应潜能的一曲颂歌。个体死了，而且大多死得痛苦至极，种族却活了下来。变化不可谓不大，却仍然是人。随着水和食物消耗殆尽、提取机械相继瘫痪，他们必定付出过种种英勇绝伦的求生努力。靠机械是撑不下去的，但等到最后一台机器垮掉之时，适应了环境的人已足够多，足以让种族延续下去。
 
-“他们的后裔至今仍在那里，已彻底适应了那片环境。他们的体温在一百三十度上下。臀部区域长出了储存水分的特化组织。比起他们为适应这颗行星所完成的那些重大改变，这些都只算小打小闹。确切细节我不清楚，但那些报告对共生关系热情洋溢。它们向我们保证：这是有史以来头一遭，智人在偏利共生（commensalism）或客栖共生（inquilinism）里扮演了主动的角色，而不单单是宿主。”
+「他们的后裔至今仍在那里，已彻底适应了那片环境。他们的体温在一百三十度上下。臀部区域长出了储存水分的特化组织。比起他们为适应这颗行星所完成的那些重大改变，这些都只算小打小闹。确切细节我不清楚，但那些报告对共生关系热情洋溢。它们向我们保证：这是有史以来头一遭，智人在偏利共生（commensalism）或客栖共生（inquilinism）里扮演了主动的角色，而不单单是宿主。」
 
-“太精彩了！”莉娅惊呼道。
+「太精彩了！」莉娅惊呼道。
 
-“是吗？”伊杰尔皱起眉。“也许从抽象的科学观点看是这样。你要是能坚持记笔记，将来没准还能就此写本书。可我没兴趣。我敢肯定，这些形态学变化和种种令人作呕的亲密关系都会让你着迷，莫瑞斯（Morees）博士。不过在你数血型、赏玩温度计的当口，我希望你也能匀出一点时间，研究研究迪斯人那副令人生厌的脾性。我们要么查明这些人的行为由什么驱动——要么就只能站在一旁，眼看他们整个被炸上天！”
+「是吗？」伊杰尔皱起眉。「也许从抽象的科学观点看是这样。你要是能坚持记笔记，将来没准还能就此写本书。可我没兴趣。我敢肯定，这些形态学变化和种种令人作呕的亲密关系都会让你着迷，莫瑞斯（Morees）博士。不过在你数血型、赏玩温度计的当口，我希望你也能匀出一点时间，研究研究迪斯人那副令人生厌的脾性。我们要么查明这些人的行为由什么驱动——要么就只能站在一旁，眼看他们整个被炸上天！」
 
 ===Original===
 “Going to do what!” Lea gasped. “Destroy them? Wipe out this fascinating genetic pool? Why?”
@@ -1016,13 +1019,13 @@ Brion looked at the solido on the screen, trying to make some judgment of the ma
 “I can’t believe it,” he finally concluded. “Except for the exotic hardware, this lowbrow looks as if he has sunk back into the Stone Age. I don’t see how his kind can be any real threat to another planet.”
 
 ===Chinese===
-“要去干什么！”莉娅倒吸一口冷气。“毁灭他们？抹掉这个迷人的基因库？为什么？”
+「要去干什么！」莉娅倒吸一口冷气。「毁灭他们？抹掉这个迷人的基因库？为什么？」
 
-“就因为他们讨厌得令人难以置信，就这么回事！”伊杰尔说。“这帮土著莽夫居然弄到了几枚简陋的钴弹（cobalt bombs）。他们想点着引信，把这些炸弹扔到隔壁的奈约德头上去。好说歹说，什么都改变不了他们。他们要求无条件投降，否则就动手。这是绝无可能的，理由有一大堆——最要紧的一条是，奈约德人（Nyjorders）还想把自己的行星留给自己用。他们试过各种各样的妥协，没有一种管用。迪斯人是一心要搞种族自杀。一支奈约德舰队此刻正悬在迪斯上空，交出钴弹的最后期限已近在眉睫。奈约德的舰船携带的氢弹，足以把整颗行星变成一座原子堆。这就是我们必须阻止的事。”
+「就因为他们讨厌得令人难以置信，就这么回事！」伊杰尔说。「这帮土著莽夫居然弄到了几枚简陋的钴弹（cobalt bombs）。他们想点着引信，把这些炸弹扔到隔壁的奈约德头上去。好说歹说，什么都改变不了他们。他们要求无条件投降，否则就动手。这是绝无可能的，理由有一大堆——最要紧的一条是，奈约德人（Nyjorders）还想把自己的行星留给自己用。他们试过各种各样的妥协，没有一种管用。迪斯人是一心要搞种族自杀。一支奈约德舰队此刻正悬在迪斯上空，交出钴弹的最后期限已近在眉睫。奈约德的舰船携带的氢弹，足以把整颗行星变成一座原子堆。这就是我们必须阻止的事。」
 
 布里恩（Brion）望着屏幕上的立体影像，想对这个人下个判断。一双赤裸而布满老茧的脚。腰间缠着的一段厚重破旧的布，是他身上唯一的衣物。一条看着像绿藤蔓的东西钩在一侧肩头。一条编织的腰带上悬着许多古怪的物件，由手工锤打的金属、钻孔的石头和皮环制成。唯一认得出来的是一把式样奇特的小刀。余下的那些东西——一环环的管子、喇叭口的小铃铛、用皮绳按莫名图案捆扎的雕石——让这堆物件透着十足的诡异。或许它们有什么宗教含义。可其中大多数都被摩挲得油亮温润、久经把玩的模样，让布里恩心里发毛。这些东西若真有人用——在这天地之间究竟能用来*干什么*？
 
-“我没法相信。”他终于下了结论。“撇开那身异域行头不谈，这个大老粗看上去就像退化回了石器时代。我看不出他这号人怎么能对另一颗行星构成真正的威胁。”
+「我没法相信。」他终于下了结论。「撇开那身异域行头不谈，这个大老粗看上去就像退化回了石器时代。我看不出他这号人怎么能对另一颗行星构成真正的威胁。」
 
 ===Original===
 “The Nyjorders believe it, and that’s good enough for me,” Ihjel said. “They are paying our Cultural Relationships Foundation a good sum to try and prevent this war. Since they are our employers, we must do what they ask.” Brion ignored this large lie, since it was obviously designed as an explanation for Lea. But he made a mental note to query Ihjel later about the real situation.
@@ -1034,13 +1037,13 @@ Brion looked at the solido on the screen, trying to make some judgment of the ma
 “In ten more days. If the situation hasn’t been changed drastically by then, the Nyjorders are going to wipe all life from the face of Dis. I assure you they don’t want to do it. But they will drop the bombs in order to assure their own survival.”
 
 ===Chinese===
-“奈约德人信这一套，那对我来说就足够了。”伊杰尔说。“他们付给我们文化关系基金会（Cultural Relationships Foundation）一大笔钱，请我们设法阻止这场战争。既然他们是雇主，我们就得照他们的要求办。”布里恩没有戳破这个弥天大谎，因为它显然是说给莉娅听的一套说辞。但他在心里记下一笔，回头要找伊杰尔问清真实的情况。
+「奈约德人信这一套，那对我来说就足够了。」伊杰尔说。「他们付给我们文化关系基金会（Cultural Relationships Foundation）一大笔钱，请我们设法阻止这场战争。既然他们是雇主，我们就得照他们的要求办。」布里恩没有戳破这个弥天大谎，因为它显然是说给莉娅听的一套说辞。但他在心里记下一笔，回头要找伊杰尔问清真实的情况。
 
-“这是技术报告。”伊杰尔把它们丢在桌上。“迪斯除了钴弹，还有几艘飞船——不过这些算不上真正的威胁。一艘流浪商船在*离开*迪斯时被截住了。它送去了一台跃迁空间（jump-space）发射器，那东西锚定在迪斯的基岩上，就能把那些炸弹扔到奈约德去。奈约德人虽然本质上是个和平而快乐的民族，这一回也着实被激怒了——而且事出有因——他们说服了那艘商船的船长，让他又交待了一些情况。全在这里了。归结起来，可以推出一个最短期限——一到那时，发射器便能架设完毕，开始扔炸弹。”
+「这是技术报告。」伊杰尔把它们丢在桌上。「迪斯除了钴弹，还有几艘飞船——不过这些算不上真正的威胁。一艘流浪商船在*离开*迪斯时被截住了。它送去了一台跃迁空间（jump-space）发射器，那东西锚定在迪斯的基岩上，就能把那些炸弹扔到奈约德去。奈约德人虽然本质上是个和平而快乐的民族，这一回也着实被激怒了——而且事出有因——他们说服了那艘商船的船长，让他又交待了一些情况。全在这里了。归结起来，可以推出一个最短期限——一到那时，发射器便能架设完毕，开始扔炸弹。」
 
-“期限是什么时候？”莉娅问。
+「期限是什么时候？」莉娅问。
 
-“再过十天。如果届时局势没有发生根本改观，奈约德人就会把迪斯表面上的一切生命抹除干净。我向你们保证，他们并不想这么做。但为了保全自身的生存，他们会把炸弹扔下去。”
+「再过十天。如果届时局势没有发生根本改观，奈约德人就会把迪斯表面上的一切生命抹除干净。我向你们保证，他们并不想这么做。但为了保全自身的生存，他们会把炸弹扔下去。」
 
 ===Original===
 “What am I supposed to do?” Lea asked, flipping the pages of the report. “I don’t know a thing about nucleonics or jump-space. I’m an exobiologist, with a supplementary degree in anthropology. What help could I possibly be?”
@@ -1052,13 +1055,13 @@ Ihjel looked down at her, stroking his jaw, fingers sunk deep into the rolls of 
 “It’s the old problem of genesis. Like Newton and the falling apple, Levy and the hysteresis in the warp field. Everything has a beginning. If we can find out why these people are so hell-bent on suicide we might be able to change the reasons. Not that I intend to stop looking for the bombs or the jump-space generator either. We are going to try anything that will avert this planetary murder.”
 
 ===Chinese===
-“那我该做些什么？”莉娅一面翻着报告的纸页，一面问。“核子学也好，跃迁空间也好，我一窍不通。我是个外星生物学家（exobiologist），外加一个人类学的辅修学位。我能帮上什么忙？”
+「那我该做些什么？」莉娅一面翻着报告的纸页，一面问。「核子学也好，跃迁空间也好，我一窍不通。我是个外星生物学家（exobiologist），外加一个人类学的辅修学位。我能帮上什么忙？」
 
-伊杰尔低头看她，摩挲着下巴，手指深深陷进一圈圈的肉褶里。“我对我们的招募人员恢复信心了。”他说。“这样的专业组合恐怕很罕见——即便在地球（Earth）上也是。你瘦得像只喂不饱的小鸡，好在够年轻，只要我们盯得紧些，你撑得下来。”他抬手截断了莉娅愤怒的抗议。“别再斗嘴了，没有时间。奈约德人为了找那些炸弹，损失的人手只怕已超过三十个。我们基金会已经折了六个人——包括这个项目已故的前任主管。他是个好人，但我认为他解决这个问题的方式错了。我认为这是个文化问题，不是个物理问题。”
+伊杰尔低头看她，摩挲着下巴，手指深深陷进一圈圈的肉褶里。「我对我们的招募人员恢复信心了。」他说。「这样的专业组合恐怕很罕见——即便在地球（Earth）上也是。你瘦得像只喂不饱的小鸡，好在够年轻，只要我们盯得紧些，你撑得下来。」他抬手截断了莉娅愤怒的抗议。「别再斗嘴了，没有时间。奈约德人为了找那些炸弹，损失的人手只怕已超过三十个。我们基金会已经折了六个人——包括这个项目已故的前任主管。他是个好人，但我认为他解决这个问题的方式错了。我认为这是个文化问题，不是个物理问题。」
 
-“把功率开大，再放一遍。”莉娅皱着眉说。“我只听见一片杂音。”
+「把功率开大，再放一遍。」莉娅皱着眉说。「我只听见一片杂音。」
 
-“这是个古老的起源问题。就像牛顿（Newton）和那颗落下的苹果，列维（Levy）和曲率场（warp field）里的磁滞现象。万事皆有开端。如果我们能查明这些人为什么铁了心寻死，我们也许就能改变这些缘由。这并不是说我就打算放弃寻找那些炸弹，或者那台跃迁空间发生器。凡能阻止这场行星级谋杀的办法，我们都要试。”
+「这是个古老的起源问题。就像牛顿（Newton）和那颗落下的苹果，列维（Levy）和曲率场（warp field）里的磁滞现象。万事皆有开端。如果我们能查明这些人为什么铁了心寻死，我们也许就能改变这些缘由。这并不是说我就打算放弃寻找那些炸弹，或者那台跃迁空间发生器。凡能阻止这场行星级谋杀的办法，我们都要试。」
 
 ===Original===
 “You’re a lot brighter than you look,” Lea said, rising and carefully stacking the sheets of the report. “You can count on me for complete cooperation. Now I’ll study all this in bed if one of you overweight gentlemen will show me to a room with a strong lock on the inside of the door. Don’t call me; I’ll call you when I want breakfast.”
@@ -1070,13 +1073,13 @@ Brion wasn’t sure how much of her barbed speech was humor and how much was ser
 “That’s the norm. Earth is a reservoir of tired genes. Weak backs, vermiform appendixes, bad eyes. If they didn’t have the universities and the trained people we need I would never use them.”
 
 ===Chinese===
-“你比你的长相聪明多了。”莉娅说着站起身，把报告的纸页仔细码放整齐。“你可以指望我全力配合。这样吧，你们两位超重的绅士里随便哪一位，肯不肯领我去个房间——门里侧得装把结实的锁——我就上床研究这些材料去。别来叫我；我想要早餐的时候，自会叫你们。”
+「你比你的长相聪明多了。」莉娅说着站起身，把报告的纸页仔细码放整齐。「你可以指望我全力配合。这样吧，你们两位超重的绅士里随便哪一位，肯不肯领我去个房间——门里侧得装把结实的锁——我就上床研究这些材料去。别来叫我；我想要早餐的时候，自会叫你们。」
 
 布里恩吃不准她这番夹枪带棒的话里，几分是玩笑，几分是当真，于是什么也没说。他领她到一间空舱室——她果真锁上了门——然后去找伊杰尔。那位优胜者（Winner）正在厨房里，用一份盛满一大汤盆的巨型明胶甜点，继续扩充自己的腰围。
 
-“在土生地球人里，她算个子矮的吗？”布里恩问。“她头顶的高度还不到我的下巴。”
+「在土生地球人里，她算个子矮的吗？」布里恩问。「她头顶的高度还不到我的下巴。」
 
-“那正是标准体格。地球是一座疲惫基因的蓄水池。软弱的脊背、阑尾、糟糕的眼睛。若不是他们有我们需要的大学和训练有素的人才，我绝不愿意用他们。”
+「那正是标准体格。地球是一座疲惫基因的蓄水池。软弱的脊背、阑尾、糟糕的眼睛。若不是他们有我们需要的大学和训练有素的人才，我绝不愿意用他们。」
 
 ===Original===
 “Why did you lie to her about the Foundation?”
@@ -1090,15 +1093,15 @@ Brion wasn’t sure how much of her barbed speech was humor and how much was ser
 “Save them﻿—they’d all be radiated and dead!” Brion’s voice rose in anger.
 
 ===Chinese===
-“关于基金会，你为什么要对她撒谎？”
+「关于基金会，你为什么要对她撒谎？」
 
-“因为那是机密——这理由还不够吗？”伊杰尔怒气冲冲地隆隆说道，一面从盆里刮出最后一点残渣。“最好吃点东西，把力气攒起来。基金会要想有所作为，就必须保持地下身份。如果这趟差事结束后她回地球去，那她对我们真正的工作一无所知反倒更好。如果她入伙，往后有的是时间告诉她。不过我怀疑，她未必喜欢我们的行事方式。尤其是——如果我们关不掉这场战争，我自己还打算往迪斯扔几颗氢弹呢。”
+「因为那是机密——这理由还不够吗？」伊杰尔怒气冲冲地隆隆说道，一面从盆里刮出最后一点残渣。「最好吃点东西，把力气攒起来。基金会要想有所作为，就必须保持地下身份。如果这趟差事结束后她回地球去，那她对我们真正的工作一无所知反倒更好。如果她入伙，往后有的是时间告诉她。不过我怀疑，她未必喜欢我们的行事方式。尤其是——如果我们关不掉这场战争，我自己还打算往迪斯扔几颗氢弹呢。」
 
-“我不信！”
+「我不信！」
 
-“你没听错。别瞪着眼珠，一脸傻相。万不得已时，我会亲自动手投弹，也绝不让奈约德人来扔。那样或许反而能救下他们。”
+「你没听错。别瞪着眼珠，一脸傻相。万不得已时，我会亲自动手投弹，也绝不让奈约德人来扔。那样或许反而能救下他们。」
 
-“救他们——他们全会被辐射照死！”布里恩的嗓门因怒气而高了起来。
+「救他们——他们全会被辐射照死！」布里恩的嗓门因怒气而高了起来。
 
 ===Original===
 “Not the Disans. I want to save the Nyjorders. Stop clenching your fists and sit down and have some of this cake. It’s delicious. The Nyjorders are all that counts here. They have a planet blessed by the laws of chance. When Dis was cut off from outside contact, the survivors turned into a gang of swampcrawling homicidals. It did the opposite for Nyjord. You can survive there just by pulling fruit off a tree. The population was small, educated, intelligent. Instead of sinking into an eternal siesta they matured into a vitally different society. Not mechanical﻿—they weren’t even using the wheel when they were rediscovered. They became sort of cultural specialists, digging deep into the philosophical aspects of interrelationship﻿—the thing that machine societies never have had time for. Of course this was ready-made for the Cultural Relationships Foundation, and we have been working with them ever since. Not guiding so much as protecting them from any blows that might destroy this growing idea. But we’ve fallen down on the job. Nonviolence is essential to these people﻿—they have vitality without needing destruction. But if they are forced to blow up Dis for their own survival﻿—against every one of their basic tenets﻿—their philosophy won’t endure. Physically they’ll live on, as just one more dog-eat-dog planet with an A-bomb for any of the competition who drop behind.”
@@ -1108,13 +1111,13 @@ Brion wasn’t sure how much of her barbed speech was humor and how much was ser
 “Don’t be smug. It’s just another worldful of people with the same old likes, dislikes and hatreds. But they are evolving a way of living together, without violence, that may some day form the key to mankind’s survival. They are worth looking after. Now get below and study your Disan and read the reports. Get it all pat before we land.”
 
 ===Chinese===
-“不是迪斯人。我要救的是奈约德人。别攥着拳头了，坐下吃块这蛋糕，味道好极了。在这件事里，奈约德人才是一切。他们拥有一颗被概率法则祝福的行星。当年迪斯与外界隔绝时，幸存者变成了一伙在沼泽里爬行的杀人狂。同样的遭遇落在奈约德头上，结果却恰恰相反。在那儿，你只要从树上摘果子就能活命。那里人口稀少，受过教育，头脑聪明。他们没有沉入一场永远的午睡，而是成熟为一个生机迥然不同的社会。不靠机械——被重新发现的时候，他们连轮子都还没用上。他们成了某种文化上的专家，深深开掘人际关系中的哲学层面——那正是机械社会从来无暇顾及的东西。当然，这对文化关系基金会是现成对口的事，从那时起我们就一直同他们合作。与其说是引导，不如说是保护他们，护着这个成长中的观念免遭任何可能将它摧折的打击。可这一回，我们把差事办砸了。非暴力对这个民族是根本——他们的生命力无需毁灭来喂养。可如果他们为了自身的生存、违背自己每一条基本信条，被迫炸掉迪斯——他们的哲学就再也维系不下去了。肉体上他们会活下去，只是宇宙里又多出一颗弱肉强食的行星，对任何在竞争中掉了队的对手，都备着一颗原子弹。”
+「不是迪斯人。我要救的是奈约德人。别攥着拳头了，坐下吃块这蛋糕，味道好极了。在这件事里，奈约德人才是一切。他们拥有一颗被概率法则祝福的行星。当年迪斯与外界隔绝时，幸存者变成了一伙在沼泽里爬行的杀人狂。同样的遭遇落在奈约德头上，结果却恰恰相反。在那儿，你只要从树上摘果子就能活命。那里人口稀少，受过教育，头脑聪明。他们没有沉入一场永远的午睡，而是成熟为一个生机迥然不同的社会。不靠机械——被重新发现的时候，他们连轮子都还没用上。他们成了某种文化上的专家，深深开掘人际关系中的哲学层面——那正是机械社会从来无暇顾及的东西。当然，这对文化关系基金会是现成对口的事，从那时起我们就一直同他们合作。与其说是引导，不如说是保护他们，护着这个成长中的观念免遭任何可能将它摧折的打击。可这一回，我们把差事办砸了。非暴力对这个民族是根本——他们的生命力无需毁灭来喂养。可如果他们为了自身的生存、违背自己每一条基本信条，被迫炸掉迪斯——他们的哲学就再也维系不下去了。肉体上他们会活下去，只是宇宙里又多出一颗弱肉强食的行星，对任何在竞争中掉了队的对手，都备着一颗原子弹。」
 
-“现在听上去倒像天堂了。”
+「现在听上去倒像天堂了。」
 
-“别自鸣得意。那不过是又一颗住满了一世界人的行星，上面的人照样有那些老一套的好恶与仇恨。但他们正在演化出一种不用暴力共同生活的方式，有朝一日，它也许会成为人类得以存续的钥匙。他们值得我们守护。现在下去练你的迪斯语（Disan）、读报告去。赶在着陆之前，把一切都背得滚瓜烂熟。”
+「别自鸣得意。那不过是又一颗住满了一世界人的行星，上面的人照样有那些老一套的好恶与仇恨。但他们正在演化出一种不用暴力共同生活的方式，有朝一日，它也许会成为人类得以存续的钥匙。他们值得我们守护。现在下去练你的迪斯语（Disan）、读报告去。赶在着陆之前，把一切都背得滚瓜烂熟。」
 
-## VI
+## VI / 第六章
 
 ===Original===
 “Identify yourself, please.” The quiet words from the speaker in no way appeared to coincide with the picture on the screen. The spacer that had matched their orbit over Dis had recently been a freighter. A quick conversion had tacked the hulking shape of a primary weapons turret on top of her hull. The black disc of the immense muzzle pointed squarely at them. Ihjel switched open the ship-to-ship communication channel.
@@ -1126,13 +1129,13 @@ Brion wasn’t sure how much of her barbed speech was humor and how much was ser
 “Recording and out,” Ihjel said. “Damn! Trouble already, and four days to blowup. Prime-four is our headquarters on Dis. This ship carries a cover cargo so we can land at the spaceport. This is probably a change of plan and I don’t like the smell of it.”
 
 ===Chinese===
-“请表明身份。”扬声器里传来的平静话语，与屏幕上的画面怎么也对不上号。那艘在迪斯（Dis）上空与他们同步进入轨道的飞船，前不久还是一艘货船。一番仓促改装，把一座庞然的主武器炮塔焊上了它的船身。巨大炮口那团乌黑的圆盘，端端正正地对准了他们。伊杰尔（Ihjel）接通了船对船的通讯频道。
+「请表明身份。」扬声器里传来的平静话语，与屏幕上的画面怎么也对不上号。那艘在迪斯（Dis）上空与他们同步进入轨道的飞船，前不久还是一艘货船。一番仓促改装，把一座庞然的主武器炮塔焊上了它的船身。巨大炮口那团乌黑的圆盘，端端正正地对准了他们。伊杰尔（Ihjel）接通了船对船的通讯频道。
 
-“我是伊杰尔。视网膜纹型 490‒Bj4‒67——这串代码本该能放我通过你们的封锁线。要核对一下纹型吗？”
+「我是伊杰尔。视网膜纹型 490‒Bj4‒67——这串代码本该能放我通过你们的封锁线。要核对一下纹型吗？」
 
-“不必了，谢谢。请打开你的记录器，我这边有一份普莱姆四号（Prime-four）转发给你的电文。”
+「不必了，谢谢。请打开你的记录器，我这边有一份普莱姆四号（Prime-four）转发给你的电文。」
 
-“记录中，通话完毕。”伊杰尔说。“该死！麻烦这就来了，离起爆只剩四天。普莱姆四号是我们在迪斯的总部。这艘船装着掩护用的货物，好让我们能在太空港降落。这多半是计划有变，我闻着不是味儿。”
+「记录中，通话完毕。」伊杰尔说。「该死！麻烦这就来了，离起爆只剩四天。普莱姆四号是我们在迪斯的总部。这艘船装着掩护用的货物，好让我们能在太空港降落。这多半是计划有变，我闻着不是味儿。」
 
 ===Original===
 There was something behind Ihjel’s grumbling this time, and without conscious effort Brion could sense the chilling touch of the other man’s *angst*. Trouble was waiting for them on the planet below. When the message was typed by the decoder Ihjel hovered over it, reading each word as it appeared on the paper. When it was finished he only snorted and went below to the galley. Brion pulled the message out of the machine and read it.
@@ -1158,13 +1161,13 @@ Dropping into the darkness was safe enough. It was done on instruments, and the 
 “Dis is hotter than this cabin,” he said, changing the subject. “By raising the interior temperature we can at least prevent any sudden shock when we go out—”
 
 ===Chinese===
-“我们先到了。”伊杰尔说着，把舷窗调成不透明，打开了舱内灯光。两人对着眨了眨眼，脸上汗津津的。
+「我们先到了。」伊杰尔说着，把舷窗调成不透明，打开了舱内灯光。两人对着眨了眨眼，脸上汗津津的。
 
-“非得把船上弄得这么热吗？”莉娅（Lea）问道，用一方已经湿透的手帕按着额头。脱去了厚重的衣物，她在布里恩眼里显得更加娇小。可那件薄薄的布上衣——勉强遮到膝上一半处——掩不住多少东西。在他看来她或许显得瘦小，却绝无半点不女人味。她胸脯丰满挺拔，腰肢纤细，恰好衬出臀部向外舒展的曲线。
+「非得把船上弄得这么热吗？」莉娅（Lea）问道，用一方已经湿透的手帕按着额头。脱去了厚重的衣物，她在布里恩眼里显得更加娇小。可那件薄薄的布上衣——勉强遮到膝上一半处——掩不住多少东西。在他看来她或许显得瘦小，却绝无半点不女人味。她胸脯丰满挺拔，腰肢纤细，恰好衬出臀部向外舒展的曲线。
 
-“要不要我转过身去，让你把背面也看个够？”她问布里恩。五天的相处让他明白，这类话最好是置之不理。他要是想聪明地作答，只会更糟。
+「要不要我转过身去，让你把背面也看个够？」她问布里恩。五天的相处让他明白，这类话最好是置之不理。他要是想聪明地作答，只会更糟。
 
-“迪斯比这间舱室还热。”他换了个话题。“把舱内温度调高，至少我们出去时能免受骤然的冲击——”
+「迪斯比这间舱室还热。」他换了个话题。「把舱内温度调高，至少我们出去时能免受骤然的冲击——」
 
 ===Original===
 “I know the theory—but it doesn’t stop me from sweating,” she said curtly.
@@ -1174,11 +1177,11 @@ Dropping into the darkness was safe enough. It was done on instruments, and the 
 “No, thank you. I’m afraid it would dissolve the last shreds of tissue and my kidneys would float completely away. On Earth we never—”
 
 ===Chinese===
-“道理我懂——可它挡不住我出汗。”她没好气地说。
+「道理我懂——可它挡不住我出汗。」她没好气地说。
 
-“你能做的事里，最好的就是出汗。”伊杰尔说。他穿着短裤，活像一只油光锃亮的系留气球。灌完一瓶啤酒，他又从冷冻箱里拿了一瓶。“来瓶啤酒。”
+「你能做的事里，最好的就是出汗。」伊杰尔说。他穿着短裤，活像一只油光锃亮的系留气球。灌完一瓶啤酒，他又从冷冻箱里拿了一瓶。「来瓶啤酒。」
 
-“不，谢谢。我只怕它会把我最后几丝组织也溶掉，我的肾会整个漂走。在地球上我们从——”
+「不，谢谢。我只怕它会把我最后几丝组织也溶掉，我的肾会整个漂走。在地球上我们从——」
 
 ===Original===
 “Get Professor Morees’ luggage for her,” Ihjel interrupted. “Vion’s coming, there’s his signal. I’m sending this ship up before any of the locals spot it.”
@@ -1188,7 +1191,7 @@ When he cracked the outer port the puff of air struck them like the exhaust from
 There was just enough starlight to see the sandy wastes around them, as wave-filled as a petrified sea. The dark shape of a sand car drew up over a dune and hummed to a stop. When the door opened Ihjel stepped towards it and everything happened at once.
 
 ===Chinese===
-“去把莫瑞斯（Morees）教授的行李拿给她。”伊杰尔打断道。“维昂来了，那是他的信号。趁本地人还没谁瞧见这艘船，我就先把它打发上天。”
+「去把莫瑞斯（Morees）教授的行李拿给她。」伊杰尔打断道。「维昂来了，那是他的信号。趁本地人还没谁瞧见这艘船，我就先把它打发上天。」
 
 他把外舱门开了一条缝，一股气流扑面而来，像熔炉排出的废热，干燥灼人，如同一条火舌。黑暗中，布里恩听见莉娅倒抽了一口气。她踉跄着走下舷梯，他扛着行囊与设备，顾着那份分量，缓缓跟在她身后。白日余温未退的沙子隔着靴子烫脚。伊杰尔走在最后，手里握着遥控装置。他们一让开，他便按动了装置，舷梯像一条巨舌缩了回去。舱门刚一摆拢关死，飞船便腾身而起，无声地朝它的轨道飘升上去，在群星映衬下缩成一团渐小的黑影。
 
@@ -1250,17 +1253,17 @@ He could think again, and he carefully kept his thoughts from the men he had kil
 There are some things that can’t sound gentle, no matter how gently they are said. This was one of them. “I’m sorry, Lea, but the ship is out of our reach right now. Ihjel was killed with an ion gun and it fused the control unit into a solid lump. We must take the car and get to the city. We’ll do it now. See if you can stand up—I’ll help you.”
 
 ===Chinese===
-“我的头——我把头撞伤了。”她晕晕乎乎地说。
+「我的头——我把头撞伤了。」她晕晕乎乎地说。
 
-“只是瘀伤。”他安慰她道。“喝几口水，很快就会好受些。躺好。眼下一切都过去了，你可以歇一歇。”
+「只是瘀伤。」他安慰她道。「喝几口水，很快就会好受些。躺好。眼下一切都过去了，你可以歇一歇。」
 
-“伊杰尔死了！”莉娅猛然记起，惊骇地说。“他们杀了他！到底出了什么事？”她绷紧身子想坐起来，他轻轻把她按了回去。
+「伊杰尔死了！」莉娅猛然记起，惊骇地说。「他们杀了他！到底出了什么事？」她绷紧身子想坐起来，他轻轻把她按了回去。
 
-“我会把一切都告诉你。只是先别急着起来。有人设了埋伏，他们杀了维昂和沙地车的司机，还有伊杰尔。动手的是三个人，如今也都死了。我看周围不会再有别人，可万一有，他们一过来我就能听见。我们等几分钟，等你感觉好些，就乘车离开这里。”
+「我会把一切都告诉你。只是先别急着起来。有人设了埋伏，他们杀了维昂和沙地车的司机，还有伊杰尔。动手的是三个人，如今也都死了。我看周围不会再有别人，可万一有，他们一过来我就能听见。我们等几分钟，等你感觉好些，就乘车离开这里。」
 
-“把飞船叫下来！”她的嗓音里有一丝歇斯底里的尖音。“我们不能独自留在这儿。我们不知道去哪儿、该做什么。伊杰尔一死，整件事全砸了。我们得离开。……”
+「把飞船叫下来！」她的嗓音里有一丝歇斯底里的尖音。「我们不能独自留在这儿。我们不知道去哪儿、该做什么。伊杰尔一死，整件事全砸了。我们得离开。……」
 
-有些话，无论说得多温和，听起来都不会温和。这就是其中之一。“对不起，莉娅，飞船现在我们够不着。伊杰尔是死于离子枪（ion gun），控制单元被熔成了一整块。我们必须乘车进城。现在就走。看看你能不能站起来——我扶你。”
+有些话，无论说得多温和，听起来都不会温和。这就是其中之一。「对不起，莉娅，飞船现在我们够不着。伊杰尔是死于离子枪（ion gun），控制单元被熔成了一整块。我们必须乘车进城。现在就走。看看你能不能站起来——我扶你。」
 
 ===Original===
 She rose, not saying anything, and as they walked towards the car a single, reddish moon cleared the hills behind them. In its light Brion saw a dark line bisecting the rear panel of the sand car. He stopped abruptly. “What’s the matter?” Lea asked.
@@ -1268,7 +1271,7 @@ She rose, not saying anything, and as they walked towards the car a single, redd
 The unlocked engine cover could have only one significance and he pushed it open, knowing in advance what he would see. The attackers had been very thorough and fast. In the short time available to them they had killed the driver and the car as well. Ruddy light shone on torn wires, ripped out connections. Repair would be impossible.
 
 ===Chinese===
-她站起身，一言不发。两人朝沙地车走去时，一轮泛红的孤月翻上了他们身后的山冈。月光下，布里恩看见一道黑线横贯沙地车的后厢板。他猛地停住。“怎么了？”莉娅问。
+她站起身，一言不发。两人朝沙地车走去时，一轮泛红的孤月翻上了他们身后的山冈。月光下，布里恩看见一道黑线横贯沙地车的后厢板。他猛地停住。「怎么了？」莉娅问。
 
 引擎盖没上锁，这只可能有一种含义。他推开了它，早已料到会看见什么。袭击者干得又彻底又利落。在他们手头那点短促的时间里，不但杀了司机，连车也一并杀了。红润的月光照在扯断的导线、拽脱的接头上。修复已无可能。
 
@@ -1280,9 +1283,9 @@ The unlocked engine cover could have only one significance and he pushed it open
 Brion didn’t try to reason with her or bother to explain. She had a concussion from the blow, that much was obvious. He had her sit and rest while he made what preparations he could for the long walk.
 
 ===Chinese===
-“我想我们只能步行了。”他对她说，竭力不让语气里带上阴郁。“此地离霍夫斯塔德（Hovedstad）城大约一百五十公里，我们非去那儿不可。我们应该能——”
+「我想我们只能步行了。」他对她说，竭力不让语气里带上阴郁。「此地离霍夫斯塔德（Hovedstad）城大约一百五十公里，我们非去那儿不可。我们应该能——」
 
-“我们会死的。我们哪儿也走不到。这整颗星球就是个死亡陷阱。我们回船上去！”她声音的边缘带着歇斯底里的尖利，还有一丝微妙的口齿含混。
+「我们会死的。我们哪儿也走不到。这整颗星球就是个死亡陷阱。我们回船上去！」她声音的边缘带着歇斯底里的尖利，还有一丝微妙的口齿含混。
 
 布里恩不试图跟她讲道理，也懒得解释。那一撞让她得了脑震荡，这再明显不过。他让她坐着休息，自己着手为长途步行做力所能及的准备。
 
@@ -1298,9 +1301,9 @@ Time was slipping away. He would have liked to bury Ihjel and the men from the c
 
 时间在溜走。他本想安葬伊杰尔和车上那几个人，可夜间的时辰太宝贵，浪费不得。他所能做的，至多是把三具尸体放进车里，好防迪斯的兽类糟蹋。他锁上车门，把钥匙朝着黑暗尽力扔了出去。莉娅已经滑入不安的睡眠，他小心翼翼地把她摇醒。
 
-“走吧。”布里恩说。“我们有点路要走。”
+「走吧。」布里恩说。「我们有点路要走。」
 
-## VII
+## VII / 第七章
 
 ===Original===
 With the cool air and firmly packed sand under foot, walking should have been easy. Lea spoiled that. The concussion seemed to have temporarily cut off the reasoning part of her brain, leaving a direct connection to her vocal cords. As she stumbled along, only half conscious, she mumbled all of her darkest fears that were better left unvoiced. Occasionally there was relevancy in her complaints. They would lose their way, never find the city, die of thirst, freezing, heat or hunger. Interspersed and entwined with these were fears from her past that still floated, submerged in the timeless ocean of her subconscious. Some Brion could understand, though he tried not to listen. Fears of losing credits, not getting the highest grade, falling behind, a woman alone in a world of men, leaving school, being lost, trampled among the nameless hordes that struggled for survival in the crowded city-states of Earth.
@@ -1633,7 +1636,7 @@ Just before sunset he heard clanking, and the throbbing whine of a sand car’s 
 
 日落前不久，他听见了铿锵的金属声，还有一台沙地车引擎的突突哀鸣，正从西边传来。
 
-## VIII
+## VIII / 第八章
 
 ===Original===
 With each second the noise grew louder, coming their way. The tracks squeaked as the car turned around the rock spire, obviously seeking them out. A large carrier, big as a truck, it stopped before them in a cloud of its own dust and the driver kicked the door open.
@@ -1643,7 +1646,7 @@ With each second the noise grew louder, coming their way. The tracks squeaked as
 Ignoring the driver’s nervous instructions, Brion carefully placed Lea on the rear seat before he pulled the door shut. The car surged forward instantly, a blast of icy air pouring from the air-cooling vents. It wasn’t cold in the vehicle—but the temperature was at least forty degrees lower than the outer air. Brion covered Lea with all their extra clothing to prevent any further shock to her system. The driver, hunched over the wheel and driving with an intense speed, hadn’t said a word to them since they had entered.
 
 ===Chinese===
-噪声一秒比一秒响，径直朝他们而来。车声吱呀作响地绕过岩塔转过弯来，显然是在寻他们。那是一辆大型运载车，有卡车那么大，在一团自己卷起的尘雾里停到他们面前，司机一脚踹开了车门。
+噪声一秒比一秒响，径直朝他们而来。履带吱呀作响地绕过岩塔转过弯来，显然是在寻他们。那是一辆大型运载车，有卡车那么大，在一团自己卷起的尘雾里停到他们面前，司机一脚踹开了车门。
 
 「上车——快点！」那人吼道，「你们把热气全放进来了。」他轰着油门，随时准备挂挡起步，恼火地打量着他们。
 
@@ -1971,7 +1974,7 @@ For the first time since his arrival Brion began to feel a touch of enthusiasm. 
 
 「妙极了！」斯泰因说，「我一定照顾好这颗脑袋，不仅因为它那么漂亮，更因为它肚子里的学问。虽说我们在原子毁灭的边缘上打晃，我却有一种奇怪的乐观之感——自我降落到这颗行星以来，还是头一遭。」
 
-## IX
+## IX / 第九章
 ===Original===
 The guard inside the front entrance of the Foundation building jumped at the thunderous noise and reached for his gun. He dropped his hand sheepishly when he realized it was only a sneeze﻿—though a gargantuan one. Brion came up, sniffling, huddling down into his coat. “I’m going out before I catch pneumonia,” he said. The guard saluted dumbly, and after checking his proximity detector screens he slipped out and the heavy portal thudded shut behind him. The street was still warm from the heat of the day and he sighed happily and opened his coat.
 
@@ -2352,7 +2355,7 @@ For the first time Professor Krafft was upset. “I’m sorry, terribly sorry. I
 
 「福塞尔！」他朝内部通话器喊道，「去给我调我们手里最好最快的沙地车来，要一个认得路的司机，再加两个会使枪、懂得服从命令的人。我们总算要来点实实在在的行动了。」
 
-## X
+## X / 第十章
 
 ===Original===
 “It’s suicide,” the taller guard grumbled.
@@ -2578,7 +2581,7 @@ Death filled the room.
 
 死亡充满了这间大厅。
 
-## XI
+## XI / 第十一章
 
 ===Original===
 Facing the silent Disans, Brion's thoughts hurtled about in sweeping circles. There would be no more than an instant's tick of time before the magter avenged themselves bloodily and completely. He felt a fleeting regret for not having brought his gun, then abandoned the thought. There was no time for regrets—what could he do *now*?
@@ -2788,7 +2791,7 @@ At first Lea started to smile, then her feeling changed when she saw his face. "
 
 「这再好解释不过，」布里恩坚持道，「这颗行星上没有文字记载。大崩溃之后，当屈指可数的幸存者还在这里挣扎求存时，外星人尽可以降落并悄然入主。任何干预都可能被抹除干净。待人口增长起来，入侵者发现只要保持隔绝，他们的异类之处便不会引人注意，控制便可长保不失。」
 
-「那又何苦困扰他们？」莉娅问，「倘若他们对死亡这般漠然，就不该对什么公众舆论或外人身上的气味有强烈的计较。他们何苦费事维持这么一套复杂的伪装？再说，倘若他们是从别的行星来的，把他们送来的那身科学本事又上哪儿去了？」
+「那又何苦困扰他们？」莉娅问，「倘若他们对死亡这般漠然，就不该对什么公众舆论或异类身上的体味有强烈的计较。他们何苦费事维持这么一套复杂的伪装？再说，倘若他们是从别的行星来的，把他们送来的那身科学本事又上哪儿去了？」
 
 「打住，」布里恩说，「我知道得太少，你这一半的问题我连猜都没法猜。我不过是想给事实配上一个理论。而事实是清楚的。马格特非人得足以让我夜夜做噩梦——倘若这些天我还睡得着觉的话。我们需要的是更多证据。」
 
@@ -2842,13 +2845,13 @@ Thirty-five hours to the end of the world—and all he could do was wait.
 ===Chinese===
 「*你想干什么？*」
 
-「我有一条性命攸关的紧急消息要带给你们——另外我也需要你们的帮助。电台方面，你们还想要更多情报吗？
+「我有一条性命攸关的紧急消息要带给你们——另外我也需要你们的帮助。电台方面，你们还想要更多情报吗？」
 
 「*不。在那儿等着——天黑之后我们会同你联系。*」载波就此沉寂。
 
 距世界末日还有三十五个小时——而他能做的，只有等待。
 
-## XII
+## XII / 第十二章
 
 ===Original===
 On Brion’s desk when he came in, were two neat piles of paper. As he sat down and reached for them he was conscious of an arctic coldness in the air, a frigid blast. It was coming from the air-conditioner grill, which was now covered by welded steel bars. The control unit was sealed shut. Someone was either being very funny or very efficient. Either way, it was cold. Brion kicked at the cover plate until it buckled, then bent it aside. After a careful look into the interior he disconnected one wire and shorted it to another. He was rewarded by a number of sputtering cracks and a quantity of smoke. The compressor moaned and expired.
@@ -3080,7 +3083,7 @@ His arms were around her, holding her to him. Her hands clasped him and their li
 
 「轻一点……」她耳语道，「我很容易碰出淤青……」
 
-## XIII
+## XIII / 第十三章
 
 ===Original===
 “He wouldn’t come in, sir. Just hammered on the door and said, ‘*I’m here, tell Brandd.*’ ”
@@ -3506,7 +3509,7 @@ Murderer!
 
 凶手！
 
-## XIV
+## XIV / 第十四章
 
 ===Original===
 Life was ended. Brion’s mind contained nothing but despair and the pain of irretrievable loss. If his brain had been completely the master of his body he would have died there, for at that moment there was no will to live. Unaware of this, his heart continued to beat and the regular motion of his lungs drew in the dreadful sweetness of the smoke-tainted air. With automatic directness his body lived on.
@@ -3900,7 +3903,7 @@ Smiling in death. The lips pulled back to reveal the grinning teeth, the eyes bu
 
 那是死亡中的微笑。嘴唇向后咧开，露出狰狞的牙齿，眼球从眼眶里暴突出来，五官因那致命的毒药而肿胀扭曲。一枚细小的、缀着一撮绒毛的木镖，扎在他脖颈一侧棕色的皮肉里。
 
-## XV
+## XV / 第十五章
 
 ===Original===
 Brion hurled himself backward and sprawled flat in the dust and filth of the road. No poison dart sought him out; the empty silence still reigned. Telt’s murderers had come and gone. Moving quickly, using the bulk of the car as a shield, he opened the door and slipped inside.
@@ -4226,7 +4229,7 @@ Once Ulv waved them into silence, and shrank back himself into the shadows next 
 
 「你从头到尾都是对的，布里恩，」她说，「喏，这就是你的外星异类。」
 
-## XVI
+## XVI / 第十六章
 
 ===Original===
 Ulv joined them as they looked down at the exposed brain of the magter. The thing was so clearly evident that even Ulv noticed it.
@@ -4262,7 +4265,7 @@ The magter’s brain was only two-thirds of what would have been its normal size
 “I’m sure of it,” Lea said. “It must be the same process. There are probably green spheres throughout the magters’ bodies, spores or offspring of those things in their brains. Enough will find their way to the germ cells to make sure that every young magter is infected at birth. While the child is growing, so is the symbiote. Probably a lot faster, since it seems to be a simpler organism. I imagine it is well established in the brain pan within the first six months of the infant’s life.”
 
 ===Chinese===
-「这让我强烈想起从前在地球上见过的一种东西，」她说，「绿蚜（greenfly）——*Drepanosiphum platanoides*——以及它身上一个不同寻常的器官，叫做伪卵体（pseudova）。如今亲眼见到马格特颅骨里的这团生长物，我想到了一个确切的对应用。*Drepanosiphum* 这种蚜虫同样有一个巨大的绿色器官，只不过它填满的是体腔的一半，而不是头部。它的身份困扰了生物学家许多年，他们提出过一大堆复杂的理论来解释。终于有人设法解剖并研究了它。伪卵体原来是一株活的植物，一种酵母菌般的生长物，帮着绿蚜消化。它分泌酶，使蚜虫得以消化从植物汁液里摄取的大量糖分。」
+「这让我强烈想起从前在地球上见过的一种东西，」她说，「绿蚜（greenfly）——*Drepanosiphum platanoides*——以及它身上一个不同寻常的器官，叫做伪卵体（pseudova）。如今亲眼见到马格特颅骨里的这团生长物，我想到了一个确切的对照。*Drepanosiphum* 这种蚜虫同样有一个巨大的绿色器官，只不过它填满的是体腔的一半，而不是头部。它的身份困扰了生物学家许多年，他们提出过一大堆复杂的理论来解释。终于有人设法解剖并研究了它。伪卵体原来是一株活的植物，一种酵母菌般的生长物，帮着绿蚜消化。它分泌酶，使蚜虫得以消化从植物汁液里摄取的大量糖分。」
 
 「这有什么稀奇，」布里恩不解地说，「白蚁和人类就是另外两种靠体内菌群帮助消化的生物。绿蚜有什么不同？」
 
@@ -4432,7 +4435,7 @@ He turned off the radio.
 
 他关掉了电台。
 
-## XVII
+## XVII / 第十七章
 
 ===Original===
 “Do you mean what you said, about giving up?” Lea asked. Brion realized that she had stopped talking to Ulv some time ago, and had been listening to his conversation with Krafft. He shrugged, trying to put his feeling into words.
@@ -4783,7 +4786,7 @@ Ulv turned to him, but Brion looked away. He could not face the accusation in th
 
 乌尔夫朝他转过脸来，布里恩却把目光移开了。他不敢面对那迪斯人眼中的控诉。
 
-## XVIII
+## XVIII / 第十八章
 
 ===Original===
 
@@ -4892,8 +4895,6 @@ Running as silently as they could in the darkness, they reached the deadend cave
 「走！」
 
 两人在黑暗里尽力悄无声息地奔跑，未被察觉便到了那处死路的洞窟。他们弄出的些微声响，都淹没在别的脚步声里——那些脚步正穿过相连的洞穴，四处作响、回荡。一进洞，他们便在一道石脊后寻得掩蔽，等着。结局是注定的。
-
----
 
 ===Original===
 
@@ -5047,7 +5048,7 @@ Hys laughed aloud at Brion’s baffled expression. “You have to understand Nyj
 
 「希斯，」布里恩喊道，「这些都由你翻成迪斯语，讲给乌尔夫听吧。我可不敢。」
 
-## XIX
+## XIX / 第十九章
 
 ===Original===
 Dis was a floating golden ball, looking like a schoolroom globe in space. No clouds obscured its surface, and from this distance it seemed warm and attractive set against the cold darkness. Brion almost wished he were back there now, as he sat shivering inside the heavy coat. He wondered how long it would be before his confused body-temperature controls decided to turn off the summer adjustment. He hoped it wouldn’t be as sudden or as drastic as turning it on had been.

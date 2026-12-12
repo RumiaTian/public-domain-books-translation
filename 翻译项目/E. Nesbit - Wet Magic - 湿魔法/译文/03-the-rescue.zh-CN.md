@@ -34,7 +34,7 @@ She came back after a little while, however, quickly running.
 
 不过没过一会儿，她就一路飞跑着回来了。
 
-“都妥啦。”她说，“妈妈今天下午要去枢纽站接爸爸，顺便给我们买遮阳帽。我们呢，带上铲子，上海边一直玩到晚饭时候——晚饭是烤兔肉和苹果团子——我问过皮尔斯太太（Mrs. Pearce）了——马戏我们可以自己去——还有，关于不许碰动物的保证，她一个字也没提。”
+“都妥啦。”她说，“妈妈今天下午要去枢纽站接爸爸，顺便给我们买遮阳帽。我们呢，带上铲子，上海边一直玩到午饭时候——午饭是烤兔肉和苹果团子——我问过皮尔斯太太（Mrs. Pearce）了——马戏我们可以自己去——还有，关于不许碰动物的保证，她一个字也没提。”
 
 ===Original===
 So off they went, down the white road where the yellowhammer was talking about himself as usual on the tree just beyond wherever you happened to be walking. And so to the beach.
@@ -148,13 +148,14 @@ It was Bernard’s blood that was up. He determined to clear the board.
 “Hard luck,” said she. “We don’t give more than two penn’orth to any one party.”
 
 ===Chinese===
+
 “手气不好。圈得蓝面朝上。”
 
 这下子伯纳德的血冲上了脑门。他打定主意，要把台面扫荡个干净。
 
 “蓝面朝上，是吧。”他绷着脸说，又买了一便士的圈。这一回，他扫落了一只马口铁针盘和一个小盒子——但愿里头真装了点什么。姑娘迟疑了一下，还是把奖品交了出来。“再来一便士的圈。”伯纳德说着，干劲上来了。
 
-这些奖品可不是你乐意留在家里的东西，连当战绩纪念都不配——何况你面前还压着营救美人鱼的大事呢。孩子们把奖品送给了一位围观的小姑娘，便朝打靶棚去了。那地方至少耍不了花招。你瞄准瓶子，打中了，瓶子就碎。再贪心自私的看摊人，也夺不走瓶子碎裂时那一声悦耳的叮当。哪怕家伙不济，瞄准瓶子打中它，也并非不可能。这话不假——可在这打靶棚，麻烦偏偏*不是*打不中瓶子。瓶子又多，又近。孩子们十四枪，打出了十三声脆响。瓶子挂在十五英尺开外，而不是三十英尺。为什么？集市的地面又不金贵——总不至于萨塞克斯（Sussex）人的枪法太潮，三十英尺对他们就算遥不可及了吧？
+“手气不好。”她说，“我们给同一拨客人，最多只卖两便士的圈。”
 
 ===Original===
 The prizes were not the kind of things you care to keep, even as trophies of victory﻿—especially when you have before you the business of rescuing a Mermaid. The children gave their prizes to a small female bystander and went to the shooting gallery. That, at least, could have no nonsense about it. If you aimed at a bottle and hit it it would break. No sordid self-seeking custodian could rob you of the pleasant tinkling of the broken bottle. And even with a poor weapon it is not impossible to aim at a bottle and hit it. This is true﻿—but at the shooting gallery the trouble was *not* to hit the bottles. There were so many of them and they were so near. The children got thirteen tinkling smashes for their fourteen shots. The bottles were hung fifteen feet away instead of thirty. Why? Space is not valuable at the fair﻿—can it be that the people of Sussex are such poor shots that thirty feet is to them a prohibitive distance?
@@ -162,11 +163,12 @@ They did not throw for coconuts, nor did they ride on the little horses or pull 
 Laughter and song, music and good-fellowship, dancing and innocent revelry, there were none of these at Beachfield Fair. For music there was the steam roundabout’s echoes of the sordid musical comedy of the year before the year before last﻿—laughter there was not﻿—nor revelry﻿—only the dirty guardians of the machines for getting your pennies stood gloomily huddled, and a few groups of dejected girls and little boys shivered in the cold wind that had come up with the sunset. In that wind, too, danced the dust, the straw, the newspaper and the chocolate wrappers. The only dancing there was. The big tent that held the circus was at the top of the ground, and the people who were busy among the ropes and pegs and between the bright vans resting on their shafts seemed gayer and cleaner than the people who kept the little arrangements for people not to win prizes at. And now the circus at last was opened; the flap of the tent was pinned back, and a gypsy-looking woman, with oily black ringlets and eyes like bright black beads, came out at the side to take the money of those who wished to see the circus. People were now strolling toward it in twos and threes, and of these our four were the very first, and the gypsy woman took four warm sixpences from their four hands.
 
 ===Chinese===
+
+这些奖品可不是你乐意留在家里的东西，连当战绩纪念都不配——何况你面前还压着营救美人鱼的大事呢。孩子们把奖品送给了一位围观的小姑娘，便朝打靶棚去了。那地方至少耍不了花招。你瞄准瓶子，打中了，瓶子就碎。再贪心自私的看摊人，也夺不走瓶子碎裂时那一声悦耳的叮当。哪怕家伙不济，瞄准瓶子打中它，也并非不可能。这话不假——可在这打靶棚，麻烦偏偏*不是*打不中瓶子。瓶子又多，又近。孩子们十四枪，打出了十三声脆响。瓶子挂在十五英尺开外，而不是三十英尺。为什么？集市的地面又不金贵——总不至于萨塞克斯（Sussex）人的枪法太潮，三十英尺对他们就算遥不可及了吧？
+
 他们没有去掷椰子，也没有去骑那些小马，更没有坐上秋千把自己荡到头晕眼花的高处。玩这些的心思是一点儿也不剩了——再说，集市上的人，除了他们自己、那个围观的小姑娘和套圈摊的两位姑娘，个个脏得超乎你的想象。我估摸比奇菲尔德总归是有自来水的。可你要是到过那集市，准会疑心这一点。他们听不见笑声，听不见快活的谈天，听不见假日玩笑里那种痛痛快快的你来我往。一片沉闷滞重的寂静伏在场子上，在蒸汽转马那浅薄虚伪的热闹底下，你听得见的，恰恰是这寂静。
 
 笑声与歌唱，音乐与情谊，舞蹈与无邪的欢闹——比奇菲尔德集市上一样也没有。要说音乐，只有蒸汽转马放出的、大前年那出俗气歌舞喜剧的回声——笑声没有——欢闹也没有——只有那些替赚便士的机器看摊的、脏兮兮的人愁眉苦脸地挤作一团，还有几伙垂头丧气的姑娘和小男孩，在日落时刮起的冷风里打哆嗦。风里还舞着尘土、稻草、报纸和巧克力糖纸。全场唯一的舞蹈就是这个。装马戏的大帐篷扎在场地高处，那些在缆绳木桩间忙活、在支起车辕歇脚的漂亮篷车之间穿来穿去的人，看着倒比看守那些让人赢不着奖的小把戏的人快活些，也干净些。这时马戏总算开场了；帐篷的门帘用钉子别了回去，一个长得像吉卜赛人的女人从边上走出来，收想看马戏的人的钱——她一头油亮的黑卷发，一双眼睛像乌亮的小黑珠。人们开始三三两两朝那边溜达过去，我们的四个打头一个到，吉卜赛女人从四只小手里收走了四枚热乎乎的六便士。
-
-“往里请，往里请，亲爱的小少爷小姑娘们，来看白象呀。”说话的是个蓄着黑唇髭的壮胖子，一身晚礼服——绿了吧唧的，接缝处还磨得发亮。他说话时挥着一条长鞭。孩子们虽然付过了六便士，还是站住了脚，要听听进去以后能看上什么。“白象——尾巴、长鼻子、象牙，样样齐全，只收六便士。瞧巴克特里亚骆驼，阿拉伯的沙漠之船——逮着机会就猛灌一气的海量酒客——横穿沙漠期间绝对滴酒不沾的禁酒模范。快来呀，快来呀。瞧受训狼与狼獾同跳盛大的万国旗帜舞。快来呀，快来呀，快来呀。瞧有学问的海豹，还有东方独一份的莲花姑娘，表演她那著名的无鞍马术，一人同骑三匹马，王公贵胄又惊又妒。快来瞧这条如假包换的美人鱼，就是昨天——千真万确——在你们自家海边捉到的。”
 
 ===Original===
 “Walk in, walk in, my little dears, and see the white elephant,” said a stout, black-mustached man in evening dress﻿—greenish it was and shiny about the seams. He flourished a long whip as he spoke, and the children stopped, although they had paid their sixpences, to hear what they were to see when they did walk in. “The white elephant﻿—tail, trunk, and tusks all complete, sixpence only. See the Back Try A or Camels, or Ships of the Arabs﻿—heavy drinker when he gets the chance﻿—total abstainer while crossing the desert. Walk up, walk up. See the Trained Wolves and Wolverines in their great National Dance with the flags of all countries. Walk up, walk up, walk up. See the Educated Seals and the Unique Lotus of the Heast in her famous barebacked act, riding three horses at once, the wonder and envy of royalty. Walk up and see the very table Mermaid caught on your own coast only yesterday as ever was.”
@@ -174,11 +176,12 @@ Laughter and song, music and good-fellowship, dancing and innocent revelry, ther
 “Where’s the Mermaid?” Mavis asked a little boy in tights and a spangled cap.
 
 ===Chinese===
+
+“往里请，往里请，亲爱的小少爷小姑娘们，来看白象呀。”说话的是个蓄着黑唇髭的壮胖子，一身晚礼服——绿了吧唧的，接缝处还磨得发亮。他说话时挥着一条长鞭。孩子们虽然付过了六便士，还是站住了脚，要听听进去以后能看上什么。“白象——尾巴、长鼻子、象牙，样样齐全，只收六便士。瞧巴克特里亚骆驼，阿拉伯的沙漠之船——逮着机会就猛灌一气的海量酒客——横穿沙漠期间绝对滴酒不沾的禁酒模范。快来呀，快来呀。瞧受训狼与狼獾同跳盛大的万国旗帜舞。快来呀，快来呀，快来呀。瞧有学问的海豹，还有东方独一份的莲花姑娘，表演她那著名的无鞍马术，一人同骑三匹马，王公贵胄又惊又妒。快来瞧这条如假包换的美人鱼，就是昨天——千真万确——在你们自家海边捉到的。”
+
 “谢谢你，我们就去看。”弗朗西斯说。于是四个孩子从掀开的帆布钻了进去，钻进一片黄蒙蒙、灰扑扑的宜人幽暗里——那是一顶四四方方的帐篷的内部，顶头开着一个口子，从那口子望出去，看得见铺着锯末的马戏场子和围成一圈的条凳，还有两个人，正给前排条凳绑红布条，眼看就要绑完了。
 
 “美人鱼在哪儿？”梅维斯问一个穿紧身衣、戴亮片帽的小男孩。
-
-“在那儿。”他指着方帐篷侧面一扇小帆布门说。“不过我劝你们别碰她。凶着呢，她。抡尾巴乱甩——把李婆婆（Mother Lee）溅了个浑身是水，真的——还危险着呢：咱们的比尔想按住她，手腕子的骨头都给闹错位了。凑近看还得另加三便士。”
 
 ===Original===
 “In there,” he said, pointing to a little canvas door at the side of the squarish tent. “I don’t advise you to touch her, though. Spiteful, she is. Lashes out with her tail﻿—splashed old Mother Lee all over water she did﻿—an’ dangerous too: our Bill ’e got ’is bone set out in his wrist a-trying to hold on to her. An’ it’s thruppence extry to see her close.”
@@ -187,6 +190,9 @@ There are times, as we all know, when threepence extra is a baffling obstacle﻿
 So Mavis, who was treasurer, paid over the extra threepences to a girl with hair as fair and lank as hemp, and a face as brown and round as a tea cake, who sat on a kitchen chair by the Mermaid door. Then one by one they went in through the narrow opening, and at last there they were alone in the little canvas room with a tank in it that held﻿—well, there was a large label, evidently written in a hurry, for the letters were badly made and arranged quite crookedly, and this label declared:
 
 ===Chinese===
+
+“在那儿。”他指着方帐篷侧面一扇小帆布门说。“不过我劝你们别碰她。凶着呢，她。抡尾巴乱甩——把李婆婆（Mother Lee）溅了个浑身是水，真的——还危险着呢：咱们的比尔想按住她，手腕子的骨头都给闹错位了。凑近看还得另加三便士。”
+
 谁都经历过这样的时刻：额外的三便士成了一道解不开的难关——一道拦住心愿的残酷关卡；所幸眼下不是那种时刻。孩子们的钱宽裕得很，因为妈妈给了他们合起来两枚半克朗，随他们高兴怎么花。
 
 “就算这样，”伯纳德说——他指的是那额外的三便士——“咱们还能剩下两先令呢。”
@@ -433,7 +439,7 @@ And now they picked their way between the pegs and guy ropes and came quite clos
 
 他们照办了。帆布鞋踩着带露的草，悄然无声；他们踮起脚尖，一步一留神，摸到了帐篷跟前。弗朗西斯差点绊上一根拉绳，好在及时看见，躲了过去。
 
-“换了我伯纳德，非在那上头栽个惊天动地的大跟头不可。”他对自己说。他们绕着帐篷匍匐过去，一直挪到那一小块方方的鼓包跟前——那底下正是水箱、海藻和美人鱼的所在。
+“换了我是伯纳德，非在那上头栽个惊天动地的大跟头不可。”他对自己说。他们绕着帐篷匍匐过去，一直挪到那一小块方方的鼓包跟前——那底下正是水箱、海藻和美人鱼的所在。
 
 “她们被俘必死，她们被俘必死，她们被俘必死。”梅维斯在心里一遍又一遍地默念，靠默想这次冒险十万火急的性质，给自己撑着胆子。“这是人命关天的大事。”她告诉自己——“人命关天。”
 

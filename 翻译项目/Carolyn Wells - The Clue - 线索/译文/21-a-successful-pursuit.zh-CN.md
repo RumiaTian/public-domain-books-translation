@@ -222,7 +222,8 @@ When Fessenden returned to the Van Norman house, several people were awaiting hi
 “Well?” said Kitty impatiently.
 
 ===Chinese===
-费森登回到范·诺曼宅时，几个人正在书房里等他。莫顿小姐和基蒂·弗伦奇在那儿，验尸官本森和侦探费尔班克斯也在。
+
+费森登回到范·诺曼宅时，几个人正在书房里等他。莫顿小姐和基蒂·弗伦奇在那儿，本森验尸官和费尔班克斯侦探也在。
 
 “没赶得上吗？”罗布进屋时，基蒂问道。
 
@@ -290,11 +291,12 @@ Rob felt flattered that Mr. Fairbanks classed him with himself, and felt anxiou
 There was a silence, but nearly everyone in the room was thinking that surely this was the time for Tom Willard to make use of his lately inherited Van Norman money.
 
 ===Chinese===
+
 “是拿不出，”费尔班克斯先生说，“不过我这一边，可不甘心就让这案子到此为止。我想提议：我们去请一位鼎鼎大名的侦探来；凭他的经验和本事，去查明费森登先生同我力所不及的真相。”
 
 费尔班克斯先生把自己同他并称，罗布听来不免有几分受用；同时他也切盼雇请更能手的侦探这一提议能够付诸实行。
 
-“可是，”验尸官本森提出异议，“聘一位声望高的侦探，得花相当大的一笔钱，我拿不准我有权限批准这件事。”
+“可是，”本森验尸官提出异议，“聘一位声望高的侦探，得花相当大的一笔钱，我拿不准我有权限批准这件事。”
 
 屋里静了一阵，可在座的人心里几乎都在想：如今正该是汤姆·威拉德动用他新近继承的范·诺曼钱财的时候了。
 
@@ -308,7 +310,8 @@ At this a murmur of approval went round the room. All his hearers were at their 
 It was Carleton who suggested Fleming Stone. He did not know the man personally, but he had read and heard of the wonderful work he had done in celebrated cases all over the country.
 
 ===Chinese===
-威拉德也没有怠慢。他虽未显得过分热心，话却说得分明：验尸官本森或是费尔班克斯先生，若肯延聘他们所能物色到的最好的侦探，并容他承担随之而来的一切费用，他将是十分乐意的。
+
+威拉德也没有怠慢。他虽未显得过分热心，话却说得分明：本森验尸官或是费尔班克斯先生，若肯延聘他们所能物色到的最好的侦探，并容他承担随之而来的一切费用，他将是十分乐意的。
 
 这话一出，满屋响起一片赞许的低语。听他说话的人个个正为下一步束手无策，如今有机会把一位真正的大侦探请来办这案子，自然再欢迎不过。
 

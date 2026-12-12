@@ -225,7 +225,7 @@ With an effect that seemed little less than timid, the girl offered her hand.
 
 ===Chinese===
 「我会应付得来的。我在那儿至多待一两天——等下一班邮轮启航就走。」
-「我明白了。」她话音里透出一股决绝，示意不愿再谈这个话题。饶是如此，他还是促狭地追了一句：「请容我祝您 bon voyage（一路平安），班农小姐……并深表遗憾：情势作弄，竟教您的计划横生变故。」
+「我明白了。」她话音里透出一股决绝，示意不愿再谈这个话题。饶是如此，他还是促狭地追了一句：「请容我祝您一路平安（*bon voyage*），班农小姐……并深表遗憾：情势作弄，竟教您的计划横生变故。」
 她还在侧目打量他，将信将疑，像在掂量他对她的计划究竟知情多少；恰在此时，马车轰隆隆从维维安纳街（rue Vivienne）拐进交易所广场（place de la Bourse），绕过那座阴沉沉的大楼，在它北侧通宵电报局的蓝灯前停了下来。
 「恕我失陪，」兰亚德说着，拨开门闩，「我在这儿下车。不过我会把话给车夫交代得妥妥帖帖，送您去北站。请连小费也别赏——那是我的事。不——道谢的话一句也莫再说了；能获准为您效劳——实乃平生一大幸事，班农小姐。那么，晚安！」
 姑娘伸出手来，那姿态近乎怯生生的。
@@ -264,7 +264,7 @@ With at least outward semblance of resignation, Lanyard approached the window.
 Her voice faltered and broke off in a short, dry sob, and she drew back with an effect of instinctive distaste for public emotion. Lanyard smothered an impulse to demand roughly “Well, what now?” and came closer to the window.
 
 ===Chinese===
-他把满肚子的粗话强咽回去，险些噎住；换作旁的时候，凭两个苏（sou）的小小意气，他也早掉头而去，存心把这位姑娘晾在一边了。可他不敢：近旁便立着一名 *sergent de ville*（巡警），大檐帽的帽檐滴着水，帽下一双眼睛亮得好事，正巴不得这凄清时辰里来一出消遣。
+他把满肚子的粗话强咽回去，险些噎住；换作旁的时候，凭两个苏（sou）的小小意气，他也早掉头而去，存心把这位姑娘晾在一边了。可他不敢：近旁便立着一名巡警（*sergent de ville*），大檐帽的帽檐滴着水，帽下一双眼睛亮得好事，正巴不得这凄清时辰里来一出消遣。
 兰亚德摆出至少表面上的顺从，向车窗走去。
 「莫非是我犯了什么糊涂？」他嘴上客气地问，心里却全无这份客气。「总之很抱歉——」
 「糊涂的是我，」姑娘打断他，语调因激动而发紧。「兰亚德先生，我——我——」
@@ -284,7 +284,7 @@ Directing the cocher to drive to the place Pigalle, he reentered the cab, suspic
 略顿了顿，他好心地评论道：「这可把事情弄复杂了，是不是？」
 「我可怎么办？我回不去了——我不回去！怎么都行，就是不能回去。您可想见我走投无路到了什么地步——宁可来仰仗您的慷慨——而我已经把您的耐性磨得够呛——」
 「哪里的话，」他宽声宽慰地截住她。「不过——且慢——咱们得好好商量商量。」
-他吩咐车夫赶往皮加勒广场（place Pigalle），重新钻进车厢，心里的疑云反倒更浓了。可是依他看——何况还有那个混账 sergo（巡警）死盯着！——别无他法。他总不能一直站在雨里，同一位半歇斯底里——或者装作半歇斯底里——的姑娘絮叨。
+他吩咐车夫赶往皮加勒广场（place Pigalle），重新钻进车厢，心里的疑云反倒更浓了。可是依他看——何况还有那个混账巡警（*sergo*）死盯着！——别无他法。他总不能一直站在雨里，同一位半歇斯底里——或者装作半歇斯底里——的姑娘絮叨。
 
 ===Original===
 “You see,” she explained when the fiacre was again under way, “I thought I had a hundred-franc note in my pocketbook; and so I have﻿—but the pocketbook’s back there, in my room at Troyon’s.”
@@ -367,7 +367,7 @@ The girl answered with a wan smile and a little broken sigh. Almost involuntaril
 
 ===Chinese===
 不过他只给了姑娘一点工夫，把这处别具艺术品格的宅第的前厅匆匆浏览一眼。
-「楼下这几间是起居室，」他匆匆解释。「梭伦没成家，独门独户地住着——他的画室小厮（studio-devil）和 *femme-de-ménage*（女管家）都只白天来——所以躲开了门房那路神憎鬼厌的东西。承蒙俯允，我把您安置在画室——就在楼上。」
+「楼下这几间是起居室，」他匆匆解释。「梭伦没成家，独门独户地住着——他的画室小厮（studio-devil）和女管家（*femme-de-ménage*）都只白天来——所以躲开了门房那路神憎鬼厌的东西。承蒙俯允，我把您安置在画室——就在楼上。」
 说着他在前引路，登上一道窄窄的楼梯，在楼上那间大屋子里点亮了灯。
 「我想您会住得舒服的，」他说——「那边那张长榻，要多受用有多受用——楼梯口这扇门，您可以从里头锁上；至于我，自然在楼下守夜。……那么，班农小姐……若再没有什么要我效劳的——？」
 姑娘报以一丝黯淡的微笑和一声断续的轻叹。疲乏沉甸甸压着，她几乎是身不由己地陷进一把大安乐椅好客的怀抱里。

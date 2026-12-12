@@ -60,8 +60,6 @@ The young Count of Ravary wanted to know which ship he would serve on when the a
 
 「这个嘛，伯爵，哪艘船你也上不了。你要编在我的幕僚里。」
 
----
-
 ===Original===
 
 Two days later, the *Corisande* came out of hyperspace. Harkaman was guardedly noncommittal by screen. Trask took a landing craft and went out to meet the ship.
@@ -134,8 +132,6 @@ It didn’t.
 
 结果没来。
 
----
-
 ===Original===
 
 Three thousand hours had passed since the first warning had reached Tanith, that made five thousand since Viktor’s ships were supposed to have left Xochitl. There were those, Boake Valkanhayn among them, who doubted, now, if he ever had.
@@ -196,8 +192,6 @@ Then a look of shocked surprise came into the face of the man in the screen, and
 
 「我明白，特拉斯克亲王；您没有理由对安格斯国王——前任的安格斯国王，不，如今恐怕该说已故的安格斯国王了——有什么好感，可像格拉斯皮斯的奥姆弗雷那样一个杀人凶手。……」
 
----
-
 ===Original===
 
 It took a little time to explain to the confidential secretary of the Duke of Bigglersport the humor of the situation.
@@ -212,7 +206,7 @@ Both parties, of course, were positive as to where their Prince’s duty lay. Th
 
 要让比格勒斯港公爵的这位机要秘书明白这局面里的滑稽之处，颇费了一番口舌。
 
-里文顿另有一些人，一时也没能看出这层滑稽。瓦尔肯海恩、拉瓦洛、阿尔文·卡法德这些职业太空维京人满肚子懊丧：他们在这儿月复一月枕戈待旦，早知如此，何不径直开去索奇特尔，把它洗劫个精光。格拉姆派的人则怒不可遏。沃兹港的安格斯本来已经够坏了——身负布莱克克利夫那位疯男爵（the Mad Baron）传下的家族痼疾，外带埃维塔王后和她那贪婪成性的一家人——可即便是他，也强似格拉斯皮斯的奥姆弗雷那种嗜杀的恶棍——有人甚至管他叫人形恶魔。
+里文顿另有一些人，一时也没能看出这层滑稽。瓦尔肯海恩、拉瓦洛、阿尔文·卡法德这些职业太空维京人满肚子懊丧：他们在这儿月复一月枕戈待旦，早知如此，何不径直开去索奇特尔，把它洗劫个精光。格拉姆派的人则怒不可遏。沃兹港的安格斯本来已经够坏了——身负布莱克克利夫的疯男爵（the Mad Baron of Blackcliffe）传下的家族痼疾，外带埃维塔王后和她那贪婪成性的一家人——可即便是他，也强似格拉斯皮斯的奥姆弗雷那种嗜杀的恶棍——有人甚至管他叫人形恶魔。
 
 至于他们的亲王本分何在，两派自然都笃定得很。前一派坚称，塔尼丝上一切能装进超空间的东西，都该立刻发往索奇特尔，把那颗星球上除了几处绝对挪不动的天然地貌之外的一切统统运回来。后一派鼓噪得同样响亮、同样激昂：塔尼丝上凡是扣得动扳机的人，都该立刻登船，投身一场解救格拉姆的十字军远征。
 

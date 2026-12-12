@@ -4,7 +4,7 @@
 The King came to the revels at the Bishop of Winchester’s, for these too were given in honour of the Queen, and he had altered in his mind to let the Emperor and Francis know that he was inclined to weaken in his new alliances. Besides, there was the newest suitor for the hand of the Lady Mary, the young Duke Philip of Wittelsbach, who must be shown how great were the resources of the land. Young, gay, dark, a famous warrior and a good Catholic, he sat behind the Queen and speaking German of a sort he made her smile at times. The play was the *Menechmi* of Plautus, and Duke Philip interpreted it to her. She seemed at times so nearly human that the King, glancing back over his shoulder to note whether she disgraced him, could settle down into his chair and rest both his back and his misgivings. Seeing the frown leave his brow all the courtiers grew glad behind him; Cromwell talked with animation to Baumbach, the ambassador from the Schmalkaldner league, since he had not seen the King so gay for many days, and Gardiner in his bishop’s robes smiled with a black pleasure because his feast was so much more prosperous than Privy Seal’s had been. There was no one there of the Lady Mary’s household, because it was not seemly that she should be where her suitor was before he had been presented to her.
 
 ===Chinese===
-国王驾临温彻斯特主教府的游乐庆典——这一场也是为王后而设的；再者，他已改了主意，要让皇帝和法兰西国王知道，他有意松动新近结下的盟好。此外，向玛丽公主求婚的最新人选、年轻的维特尔斯巴赫公爵菲利普，也须让他看看这片国土的富藏何等丰厚。公爵年轻、快活、黝黑，是位名将，又是虔诚的旧教徒，坐在王后身后，说着将就的德语，不时逗得她莞尔。演的戏是普劳图斯的*《墨纳赫米》*，由菲利普公爵给她解说。她有时竟显得几乎近于常人，国王回头一瞥，见她不曾丢他的脸，便安然靠进椅中，让腰背和疑虑一并歇了下来。见他眉间的怒色散去，身后的廷臣个个欢喜；克伦威尔正与施马尔卡尔登同盟的使节鲍姆巴赫谈得起劲，他已多日没见国王这样快活了；加德纳穿着主教礼服，怀着阴沉沉的得意微笑，因为他的庆典比御玺大臣那一场兴旺得多。玛丽公主的内廷无一人到场，因为求婚者尚未经引见，公主不宜先与他同处一室。
+国王驾临温彻斯特主教府的游乐庆典——这一场也是为王后而设的；再者，他已改了主意，要让皇帝和法兰西国王知道，他有意松动新近结下的盟好。此外，向玛丽公主求婚的最新人选、年轻的维特尔斯巴赫公爵菲利普，也须让他看看这片国土的富藏何等丰厚。公爵年轻、快活、黝黑，是位名将，又是虔诚的旧教徒，坐在王后身后，说着将就的德语，不时逗得她莞尔。演的戏是普劳图斯的《麦奈克米》，由菲利普公爵给她解说。她有时竟显得几乎近于常人，国王回头一瞥，见她不曾丢他的脸，便安然靠进椅中，让腰背和疑虑一并歇了下来。见他眉间的怒色散去，身后的廷臣个个欢喜；克伦威尔正与施马尔卡尔登同盟的使节鲍姆巴赫谈得起劲，他已多日没见国王这样快活了；加德纳穿着主教礼服，怀着阴沉沉的得意微笑，因为他的庆典比御玺大臣那一场兴旺得多。玛丽公主的内廷无一人到场，因为求婚者尚未经引见，公主不宜先与他同处一室。
 
 ===Original===
 The large hall was lit with tapers at dusk and hung with ivy and with holly; dried woodruff, watermint and other sweet herbs were scattered about the floors to give an agreeable odour; the antlers of deer from the bishop’s chase in Winchester were like a forest of dead boughs, branching from the walls, some gilded, some silvered, some supporting shields emblazoned with the arms of the See, of the bishop, of the King or of Cleves; an army of wood-pigeons and stock-doves with silver collars about their necks was at one time let fly into the hall, and the swish of their wings and afterwards their cooing among the golden rafters of the high ceiling made pleasing sound and mingled with the voices of sweet singing from the galleries at each end of the hall, near the roof. The players spoke their parts bravely, and, because this play was beloved among all others at the Court, there was a great and general contentment.
@@ -158,8 +158,6 @@ In her relief to be free she stumbled on the sweet herbs.
 
 脱身得释的轻快里，她在香草上绊了一下。
 
----
-
 ===Original===
 It was a dark night into which they went out from the bishop’s palace. Cressets flared on his river steps, and there were torches down the long garden for those who went away by road. Because there would be a great crowd of embarkers at the bishop’s landing place, so that there might be many hours to wait until their barge should come, Katharine, by the office of old Sir Nicholas, had made a compact with some of the maids of honour of the Lady Elizabeth; a barge was to wait for them at the Cross Keys, a common stage some ten minutes down the river. Katharine, laughing, gay with relief and gladdened with words of praise, held Margot’s hand tight and kept her fingers on Sir Nicholas’ sleeve. It was raining a fine drizzle, so that the air of the gardens smelt moist even against the odour of the torches. The old knight pulled the hood of his gown up over his head, for he was hoarse with a heavy cold. It was pitch black beyond the gate house; in the open fields before the wall torches here and there appeared to burn in midair, showing beneath them the heads and the hoods of their bearers hurrying home, and, where they turned to the right along a narrow lane, a torch showed far ahead above a crowd packed thick between dark house-fronts and gables. They glistened with wet and sent down from their gutters spouts of water that gleamed, catching the light of the torch, like threads of opal fire on the pallid dove colour of the towering house-fronts. The torch went round a corner, its light withdrew along the walls by long jumps as its bearer stepped into the distance ahead. Then it was all black. Walking was difficult over the immense cobbles of the roadway, but in the pack of the crowd it was impossible to fall, for people held one another. But it was also impossible to speak, and, muffling her face in her hood, Katharine walked smiling and squeezing Margot’s hand out of pure pleasure with the world that was so fair in the midst of this blackness and this heavy cold.
 
@@ -292,7 +290,7 @@ In that black darkness she had seemed to feel his gloating over her helplessness
 “Infamous dog, I will have you shortened by the head for this rape.”
 
 ===Chinese===
-这人来自林肯郡，离她家乡不远。他原是一位仅有薄产的小绅士之子，还有过一个妹妹。天知道他犯了什么罪，父亲咒逐了斯罗克莫顿，把祖产留给了伊利的修士——但他的妹妹自缢了。斯罗克莫顿从此销声匿迹。
+这人来自林肯郡，离她家乡不远。他原是一位仅有薄产的小绅士之弟，还有过一个妹妹。天知道他犯了什么罪，父亲咒逐了斯罗克莫顿，把祖产留给了伊利的修士——但他的妹妹自缢了。斯罗克莫顿从此销声匿迹。
 
 在那一片漆黑里，她仿佛已觉出他对她孤立无援的幸灾乐祸，觉出他对自家可憎往昔种种恶行的一一狎笑。她憎恶他到了这地步：前一日他向她献殷勤、指给她御玺大臣房间的边门时，仅仅靠近他，她就要发抖。此刻他的呼吸声夺去了她呼吸的力气。她喘道：
 
@@ -302,7 +300,7 @@ In that black darkness she had seemed to feel his gloating over her helplessness
 “It is true I am a fool to play cat and mouse,” he answered. “But I was ever thus from a child: I have played silly pranks: listen to gravity. I bring you here because I would speak to you where no ear dare come to listen: this is a sanctuary of night robbers.” His voice took on fantastically and grotesquely the nasal tones of Doctors of Logic when they discuss abstract theses: “I am a bold man to dare come here; but some of these are in my pay. Nevertheless I am a bold man, though indeed the step from life into death is so short and so easily passed that a man is a fool to fear it. Nevertheless some do fear it; therefore, as men go, I am bold; tho’, since I set much store in the intervention of the saints on my behalf, may be I am not so bold. Yet I am a good man, or the saints would not protect me. On the other hand, I am fain to do their work for them: so may be, they would protect me whether I were virtuous or no. Maybe they would not, however: for it is a point still disputed as to whether a saint might use an evil tool to do good work. But, in short, I am here to tell you what Privy Seal would have of you.”
 
 ===Chinese===
-“不错，玩猫戏老鼠，我是个傻子，”他答道。“可我从小就是这样：爱搞愚蠢的恶作剧：现在听正题。我把你带到这里，是因为我要在一个任何耳朵都不敢来偷听的地方同你说话：这里是夜盗贼的庇护所。”他的嗓音古怪而怪诞地，换上了逻辑博士们辩析抽象命题时的鼻音：“我敢到这里来，是个大胆的人；不过这些人里有几个是拿我的钱话事的。话说回来，我确是个大胆的人，尽管从生到死这一步实在又短又容易跨，怕它的人未免愚蠢。然而也有人怕它；所以，就常人而论，我算大胆的；不过呢，我既然把圣徒代为转圜看得很重，也许我又不算那么大胆。然而我是个好人，不然圣徒们不会保佑我。另一方面，我又乐意替他们效劳：所以呀，无论我有德无德，他们兴许都会保佑我。也许又不尽然：因为圣徒可否用一件凶器去行善功，这至今还是个争而未决的题目。总而言之，我来是要告诉你：御玺大臣要你做什么。”
+“不错，玩猫戏老鼠，我是个傻子，”他答道。“可我从小就是这样：爱搞愚蠢的恶作剧：现在听正题。我把你带到这里，是因为我要在一个任何耳朵都不敢来偷听的地方同你说话：这里是夜盗贼的庇护所。”他的嗓音古怪而怪诞地，换上了逻辑博士们辩析抽象命题时的鼻音：“我敢到这里来，是个大胆的人；不过这些人里有几个是拿我钱办事的。话说回来，我确是个大胆的人，尽管从生到死这一步实在又短又容易跨，怕它的人未免愚蠢。然而也有人怕它；所以，就常人而论，我算大胆的；不过呢，我既然把圣徒代为转圜看得很重，也许我又不算那么大胆。然而我是个好人，不然圣徒们不会保佑我。另一方面，我又乐意替他们效劳：所以呀，无论我有德无德，他们兴许都会保佑我。也许又不尽然：因为圣徒可否用一件凶器去行善功，这至今还是个争而未决的题目。总而言之，我来是要告诉你：御玺大臣要你做什么。”
 
 ===Original===
 “God help the pair of you,” Katharine said. “Have ye descended to cellar work now?”
@@ -340,7 +338,7 @@ The sweat was cold upon her face; but Throckmorton was upbraiding her in a lofty
 “Why, enough of this talk,” he answered. “I offer you a service, will you take it? I am the son of a gentleman: I love wisdom for that she alone is good. Virtue I love for virtue’s sake, and I serve my King. What more goeth to the making of a proper man? You cannot tell me.”
 
 ===Chinese===
-“我是个有名誉的骑士，”他叫道，腔调又做作、又像是受了冒犯。“我若毁过人，那也是为了共和国。多少谋逆被我掐死在萌芽里。这片土地如今对正派人是安全的，全亏我的功劳。”
+“我是个有名誉的骑士，”他叫道，腔调又做作、又像是受了冒犯。“我若毁过人，那也是为了邦国。多少谋逆被我掐死在萌芽里。这片土地如今对正派人是安全的，全亏我的功劳。”
 
 “你是狼人，”她战栗道；“你连自己的兄弟都吃。”
 
@@ -841,8 +839,6 @@ At the entry of the tunnel some make of creature caught at her sleeve. She screa
 凯瑟琳飞奔上台阶。火把之下，迎着她的是老罗奇福德的脸。他又吼一声：“你跑；我不行了！”猛地把火把掷在地上。
 
 暗道口，有个什么活物来抓她的袖子。她尖叫一声，抡起十字架的柄头，朝一只亮晶晶的眼睛打去。随后再没有什么拦她；她一路奔到巷口——那里聚着好多人，执火把，持刀剑，朝通道的黑暗里张望。
-
----
 
 ===Original===
 In the barge Margot made an outcry of joy and relief, and the other ladies uttered civil speeches. The old man, whose fur near the neck had been slashed by a knife-thrust as he came away, explained pleasantly that he was able to strike good blows still. But he shook his head nevertheless. It was evil, he said, to have such lovers as this new one. Her cousin was bad, but this rapscallion must be worse indeed to harbour her in such a place.﻿ ﻿… Margot, who knew her London, had caught him at the barge, to which he had hurried.

@@ -462,9 +462,9 @@ Brade nodded. "I intend to do so. My case against Winterslip is not complete and
 "Four months ago I resigned my post in India and set out for Honolulu. I stopped over in Sydney—my father's friend is dead, but I have his letter. I have the depositions of others who knew about that money—about the ohia wood box. I came on here, ready to face Dan Winterslip at last. But I never faced him. As you know, gentlemen"—Brade's hand trembled slightly as he put down his cigarette—"someone robbed me of that privilege. Some unknown hand removed from my path the man I have hated for more than forty years."
 
 ===Chinese===
-「唉，诸位——」布雷德环视一圈兴致盎然的脸——「我们又能怎么样呢？我母亲和我处境凄惨。我们没有钱延请律师，去几千英里外打一场官司。我们确实托悉尼的一位亲戚打听过几回，但毫无结果。议论了一阵子，议论渐渐平息，事情也就撂下了。可是我——我从来没有忘。
+「唉，诸位——」布雷德环视一圈兴致盎然的脸——「我们又能怎么样呢？我母亲和我处境凄惨。我们没有钱延请律师，去几千英里外打一场官司。我们确实托悉尼的一位亲戚打听过几回，但毫无结果。议论了一阵子，议论渐渐平息，事情也就撂下了。可是我——我从来没有忘。」
 
-「丹·温特斯利普回到这里，发达了。他在从我父亲舱里找到的那笔钱的地基上，垒起了令檀香山啧啧称羡的一份家业。他步步兴旺，我们却濒于饥馑。我母亲死了，我撑了下去。多年来，让他付出代价一直是我的梦想。我算不上特别得志，但我省了又省，抠了又抠。如今我有了打这场官司的钱。
+「丹·温特斯利普回到这里，发达了。他在从我父亲舱里找到的那笔钱的地基上，垒起了令檀香山啧啧称羡的一份家业。他步步兴旺，我们却濒于饥馑。我母亲死了，我撑了下去。多年来，让他付出代价一直是我的梦想。我算不上特别得志，但我省了又省，抠了又抠。如今我有了打这场官司的钱。」
 
 「四个月前，我辞去印度的职位，动身来檀香山。我在悉尼作了停留——我父亲的那位朋友已经故去，但他的信还在。我还拿到了几位知情者的口供——关于那笔钱，关于那只奥希亚木盒。我一路前来，终于要与丹·温特斯利普当面对质了。可我始终没能与他对面。诸位都知道——」布雷德放下烟卷，手微微发颤——「有人剥夺了我这份权利。某只不为人知的手，把我恨了四十多年的那个人，从我路上移开了。」
 
@@ -732,7 +732,7 @@ He walked along Bethel Street, Chan at his side.
 ===Chinese===
 「为您这辉煌的愚蠢，我谨致祝贺。」约翰·昆西喊道。「晚安，先生。」
 
-他沿着贝特尔街走，陈查理陪在身边。
+他沿着贝瑟尔街走，陈查理陪在身边。
 
 「您有一部分正被怒火吞噬着。」那中国人说。「谦卑地建议您冷却。此处需要镇定的头脑。」
 

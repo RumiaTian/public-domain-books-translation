@@ -112,7 +112,7 @@ The tree against which he had been leaning was one of the noble old beeches that
 There was a silence quite unnatural over the place. The distant murmur of the brook, which he knew so well, was dead; not a whisper in the leaves about him; the air, earth, everything about and above was indescribably still; and he experienced that quaking of the heart that seems to portend the approach of something awful. He would have set out upon his return across the moor, had he not an undefined presentiment that he was waylaid by something he dared not pass.
 
 ===Chinese===
-他所倚靠的这棵树，乃是 Shackleton 教堂墓地（churchyard of Shackleton）四周疏疏落落长着的一株挺拔古老的山毛榉。这片墓地铺开它那绿意起伏的怀抱，倚着卡特斯坦荒原的边沿，而荒原的另一头，便是他方才失去知觉的那座粗陋小屋。穿过荒原回到他自己的住处，足有六英里开外，那片黑沉沉的旷野横亘在他眼前，凄然没入黑暗之中，望不见尽头。是以他若直瞪瞪望着前方，天与地便融作一片，分不出彼此，只剩一片可怖的虚无。
+他所倚靠的这棵树，乃是 沙克尔顿教堂墓地（churchyard of Shackleton）四周疏疏落落长着的一株挺拔古老的山毛榉。这片墓地铺开它那绿意起伏的怀抱，倚着卡特斯坦荒原的边沿，而荒原的另一头，便是他方才失去知觉的那座粗陋小屋。穿过荒原回到他自己的住处，足有六英里开外，那片黑沉沉的旷野横亘在他眼前，凄然没入黑暗之中，望不见尽头。是以他若直瞪瞪望着前方，天与地便融作一片，分不出彼此，只剩一片可怖的虚无。
 
 这地方笼罩着一种全然不合常理的死寂。那条小溪远远的低语，他素日再熟悉不过，此刻竟寂然无声；身边树叶间没有一丝窸窣；空气、土地，身周与头顶的一切，都静得难以形容；他心头涌起一阵悸动，仿佛预示着有什么可怖之事正逼将过来。他本欲启程穿过荒原归去，却有一种说不清道不明的不祥预感——仿佛有什么东西正埋伏在前路，他不敢从其身旁经过。
 
@@ -122,7 +122,7 @@ The old grey church and tower of Shackleton stood like a shadow in the rear. His
 Under the church porch, towards morning, they used to divide the game they had taken, and take account of the sales they had made on the previous day, and make partition of the money, and drink their gin. It was here he had taken his early lessons in drinking, cursing, and lawlessness. His father’s grave was hardly eight steps from the spot where he stood. In his present state of awful dejection, no scene on earth could have so helped to heighten his fear.
 
 ===Chinese===
-Shackleton 那座灰蒙蒙的古教堂和钟楼，在他身后投下一道暗影般的轮廓。他的眼睛已渐渐惯了这昏暗，勉强能描出那楼影的边线。他心头与这地方相连的，并无一丝可资慰藉的联想，唯有威吓与不祥。他自幼在那不务正业的行当里学本事，便与这一处纠缠不休。从前他父亲常在此地与另外两个偷猎客碰头，每每把儿子——彼时不过是个孩童——也一并带了来。
+沙克尔顿那座灰蒙蒙的古教堂和钟楼，在他身后投下一道暗影般的轮廓。他的眼睛已渐渐惯了这昏暗，勉强能描出那楼影的边线。他心头与这地方相连的，并无一丝可资慰藉的联想，唯有威吓与不祥。他自幼在那不务正业的行当里学本事，便与这一处纠缠不休。从前他父亲常在此地与另外两个偷猎客碰头，每每把儿子——彼时不过是个孩童——也一并带了来。
 
 教堂的门廊底下，快天亮时分，他们惯来分赃当日所获的野味，算一算前一日卖得的账，把铜板分一分，再灌几口杜松子酒。他这门喝酒、咒骂、为非作歹的功课，正是在此处启蒙的。他父亲的坟，离他立身之地不过八步之遥。以他眼下这骇人的颓丧心境，普天之下再没有哪一处景致，能比此地更助长他的恐惧了。
 
@@ -142,7 +142,7 @@ On a sudden the stars began to blink more fiercely, a faint wild light oversprea
 Like his father, too, the figure held up the bag that was in his left hand as he drew near, when it was his custom to call out to him what was in it. It did not reassure the watcher, you may be certain, when a shout unnaturally faint reached him, as the phantom dangled the bag in the air, and he heard with a faint distinctness the words, “Tom Chuff’s soul!”
 
 ===Chinese===
-忽然之间，星子眨动得越发凶猛，一片微弱而狂乱的光铺洒在那片荒凉的景物上，约莫持续了一分钟。只见荒原那头有一个身影，以一种大步流星的小跑之姿向这边逼近，时不时还左一跳右一跳地走之字形——但凡惯于穿行这种地方的人都是这般走法，为的是躲开脚下这儿一处那儿一处的烂泥塘和沼泽坑。那身影酷似他父亲，也同他父亲一样，临近时将手指含在口中吹了一声口哨，权作暗号；只是这口哨声此刻听起来不再似旧时那般尖锐刺耳，而是从极远极远的地方传来，仿佛诡异地穿过汤姆的脑袋里鸣响。不知是出于积习，还是出于恐惧，汤姆竟应着那暗号，像二十五年前乃至更久以前那样吹了一声口哨作答——纵然他早已被一股非尘世所有的恐惧冻彻了全身。
+忽然之间，星子眨动得越发凶猛，一片微弱而狂乱的光铺洒在那片荒凉的景物上，约莫持续了一分钟。只见荒原那头有一个身影，以一种大步流星的小跑之姿向这边逼近，时不时还左一跳右一跳地走之字形——但凡惯于穿行这种地方的人都是这般走法，为的是躲开脚下这儿一处那儿一处的烂泥塘和沼泽坑。那身影酷似他父亲，也同他父亲一样，临近时将手指含在口中吹了一声口哨，权作暗号；只是这口哨声此刻听起来不再似旧时那般尖锐刺耳，而是从极远极远的地方传来，仿佛诡异地穿过汤姆的脑袋鸣响。不知是出于积习，还是出于恐惧，汤姆竟应着那暗号，像二十五年前乃至更久以前那样吹了一声口哨作答——纵然他早已被一股非尘世所有的恐惧冻彻了全身。
 
 那身影也同他父亲一样，临近时便举起左手所提的那只袋子——从前每到这时，他父亲总要高声冲他喊袋里装的是什么。那身影将袋子在半空中晃了一晃，一声不自然地微弱的呼喊便传了过来——您可想而知，这一来非但不能叫那守望之人安心，反而更令他胆寒——他隐隐约约却又清清楚楚地听见了那几个字："汤姆·查夫的灵魂！"
 
@@ -306,13 +306,13 @@ And so content they parted.
 
 一日，牧师起身告辞、握住汤姆·查夫的手时，那病人却紧紧攥住不放，说道：
 
-"您是 Shackleton 的牧师，先生，我若是有个三长两短，您得答应我一桩事，一如我已应承了您许多桩。我说过，往后绝不再打妻儿、再不碰任何人，既不动巴掌，也不动拳头，您再见不着我沾那些酒瓶子了。汤姆也再不放一枪、不下一个套子，除非是正道上的营生。这之后，您莫要叫我这事落个白求一场——您既如我所说，是 Shackleton 的牧师，又能行事自主，您可别叫人把我葬在 Shackleton 墓地周围那些老山毛榉树二十杆地丈量之内。"
+"您是沙克尔顿的牧师，先生，我若是有个三长两短，您得答应我一桩事，一如我已应承了您许多桩。我说过，往后绝不再打妻儿、再不碰任何人，既不动巴掌，也不动拳头，您再见不着我沾那些酒瓶子了。汤姆也再不放一枪、不下一个套子，除非是正道上的营生。这之后，您莫要叫我这事落个白求一场——您既如我所说，是沙克尔顿的牧师，又能行事自主，您可别叫人把我葬在沙克尔顿墓地周围那些老山毛榉树二十杆地丈量之内。"
 
 "我明白了。你是要等你大限真到之时，你的坟离你梦中所见那座坟，远远的。"
 
-"正是这般。我宁可躺在泥灰矿坑底下！我也愿意进别的坟地下葬，只为躲开这一桩怕处，可我那一门亲故都葬在 Shackleton 这边，您得给我一句应承，切莫失信。"
+"正是这般。我宁可躺在泥灰矿坑底下！我也愿意进别的坟地下葬，只为躲开这一桩怕处，可我那一门亲故都葬在沙克尔顿这边，您得给我一句应承，切莫失信。"
 
-"我自然应承。我未必能比你长寿；但万一我尚在人世，又仍是 Shackleton 的牧师，你下葬之处，我必设法寻一块空地，尽量靠近墓地正中。"
+"我自然应承。我未必能比你长寿；但万一我尚在人世，又仍是沙克尔顿的牧师，你下葬之处，我必设法寻一块空地，尽量靠近墓地正中。"
 
 "那就成了。"
 
@@ -328,7 +328,7 @@ So, after a time, Tom Chuff began to grow weary of his new life; he grew lazy, a
 He came home one hard night, with signs of the bottle in his thick speech and violent temper. Next day he was sorry, or frightened, at all events repentant, and for a week or more something of the old horror returned, and he was once more on his good behaviour. But in a little time came a relapse, and another repentance, and then a relapse again, and gradually the return of old habits and the flooding in of all his old way of life, with more violence and gloom, in proportion as the man was alarmed and exasperated by the remembrance of his despised, but terrible, warning.
 
 ===Chinese===
-那一番异象在汤姆·查夫身上留下的影响，可谓强烈非常，瞧着也似能持久不衰。他咬牙费劲，把自己那一向散漫胡混、近乎游手好闲的日子，换成了按部就班的勤恳营生。他戒了酒；待妻子儿女，也尽其天生乖戾的性情所能容，和颜悦色了几分；他上教堂去做礼拜；天好时节，一家人便穿过荒原，到 Shackleton 教堂去；牧师说，他到那里，是为着看一看梦中所见的那片景象，借这一番提醒来加固自己改过自新的决心。
+那一番异象在汤姆·查夫身上留下的影响，可谓强烈非常，瞧着也似能持久不衰。他咬牙费劲，把自己那一向散漫胡混、近乎游手好闲的日子，换成了按部就班的勤恳营生。他戒了酒；待妻子儿女，也尽其天生乖戾的性情所能容，和颜悦色了几分；他上教堂去做礼拜；天好时节，一家人便穿过荒原，到沙克尔顿教堂去；牧师说，他到那里，是为着看一看梦中所见的那片景象，借这一番提醒来加固自己改过自新的决心。
 
 然而，铭刻在想象之上的印象，终究不过是过眼云烟；一个恶人受了恐惧所驱使而行事，算不得自由自主之人，他的真性情并未显露。待到想象中的诸般景象渐渐淡去，恐惧之力也日渐减退，这人的本性便重新抬头了。
 
@@ -344,7 +344,7 @@ Tom had long lost sight of the honest old parson. There was shame mixed with his
 ===Chinese===
 旧生活一回来，小屋里的苦难便也跟着回来了。那难得的晴好日子里好不容易绽出的几分笑颜，从此再也看不见了。取而代之的，是他那苦命妻子脸上旧日那副苍白而心碎的神情。小屋失去了它那整洁清爽的模样，到处可见疏于打理的凄凉痕迹。夜里偶尔有路人经过，便能听见那不祥的宅子里传出哭叫和抽泣。汤姆·查夫如今常常喝得烂醉，也不大回家——除非是回来搜刮他那苦命妻子挣下的那点血汗钱。
 
-汤姆早已不和那位诚实厚道的老牧师来往了。他的堕落之中，还夹杂着几分羞愧。每回远远燋见"那位先生"瘦削的身影在路上走过，他良心未泿，尚知掉转方向、绕道以避免与之照面。这位神职人员一听人提起他的名字，便摇头叹息，有时还忍不住哼出声来。他的惊惧与惋惜，更多是为着那苦命的妻子，而非那再蹈覆辙的罪人——因为她的处境，着实令人怜悯。
+汤姆早已不和那位诚实厚道的老牧师来往了。他的堕落之中，还夹杂着几分羞愧。每回远远瞧见"那位先生"瘦削的身影在路上走过，他良心未泯，尚知掉转方向、绕道以避免与之照面。这位神职人员一听人提起他的名字，便摇头叹息，有时还忍不住哼出声来。他的惊惧与惋惜，更多是为着那苦命的妻子，而非那再蹈覆辙的罪人——因为她的处境，着实令人怜悯。
 
 ===Original===
 Her brother, Jack Everton, coming over from Hexley, having heard stories of all this, determined to beat Tom, for his ill-treatment of his sister, within an inch of his life. Luckily, perhaps, for all concerned, Tom happened to be away upon one of his long excursions, and poor Nell besought her brother, in extremity of terror, not to interpose between them. So he took his leave and went home muttering and sulky.
@@ -372,9 +372,9 @@ Jack Everton said he would wait behind, on the chance of Tom Chuff coming in tim
 
 查夫的一个偶尔的同伙——或许我该称之为同谋——恰巧出现了。此人说他俩在威斯特摩兰（Westmoreland）地界上分的手，查夫次日大概便能到家。可埃弗顿偏装作不信。他暗示道：缺席自己那备受冷落、饱受虐待的妻子的葬礼，以此丑闻为这段糟糕透顶的婚姻画上句号——这对于汤姆·查夫而言，或许正是一种隐秘的快意。
 
-埃弗顿一手揽下了这番凄凉后事的操办。他吩咐在 Shackleton 墓地——荒原那一头——为他妹子挨着她母亲的坟掘一座新坟。正如我方才所言，为了彰显那丈夫的无情与失职，他决意当夜便下葬。他兄弟迪克（Dick）与他同来，兄弟俩和妹子，加上玛丽和几个孩子，还有两三个邻居，便凑成了这一支寒素的送葬队伍。
+埃弗顿一手揽下了这番凄凉后事的操办。他吩咐在沙克尔顿墓地——荒原那一头——为他妹子挨着她母亲的坟掘一座新坟。正如我方才所言，为了彰显那丈夫的无情与失职，他决意当夜便下葬。他兄弟迪克（Dick）与他同来，兄弟俩和妹子，加上玛丽和几个孩子，还有两三个邻居，便凑成了这一支寒素的送葬队伍。
 
-杰克·埃弗顿说他要留下来等一等，看汤姆·查夫能否及时赶回，好把发生的事告诉他，再带着他一同穿过荒原去迎那送葬的队伍。我想，他真正的用意，是想好好在那恶棍身上揍一顿，出一出憋了许久的这口恶气。无论如何，他打定主意，要穿过荒原，抢在送葬队伍抵达之前先到墓地，好与牧师、司事和掘墓人这几位老相识说上几句话——因为 Shackleton 这片堂区，正是他出生之地，也是他儿时记忆所在之处。
+杰克·埃弗顿说他要留下来等一等，看汤姆·查夫能否及时赶回，好把发生的事告诉他，再带着他一同穿过荒原去迎那送葬的队伍。我想，他真正的用意，是想好好在那恶棍身上揍一顿，出一出憋了许久的这口恶气。无论如何，他打定主意，要穿过荒原，抢在送葬队伍抵达之前先到墓地，好与牧师、司事和掘墓人这几位老相识说上几句话——因为沙克尔顿这片堂区，正是他出生之地，也是他儿时记忆所在之处。
 
 ===Original===
 But Tom Chuff did not appear at his house that night. In surly mood, and without a shilling in his pocket, he was making his way homeward. His bottle of gin, his last investment, half emptied, with its neck protruding, as usual on such returns, was in his coat-pocket.
@@ -386,9 +386,9 @@ The old church of Shackleton and its tower rose, close at his right, like a blac
 ===Chinese===
 然而那一夜，汤姆·查夫并未在自己的屋里现身。他满腹晦气，口袋里一个先令也无，正一路往家走。他那瓶杜松子酒——这是他最后的一笔花销——已去了半瓶，瓶口从外衣口袋里露出来，一如往常这种归途上的模样。
 
-他回家的路要穿过卡特斯坦荒原，而他最熟的那条道，得从 Shackleton 的墓地起步。他翻身越过那道矮矮的围墙，大步跨过一座座坟茔，踩过一块块平铺着、半埋入土的旧墓碑，直奔墓地靠着卡特斯坦荒原那一侧而去。
+他回家的路要穿过卡特斯坦荒原，而他最熟的那条道，得从沙克尔顿的墓地起步。他翻身越过那道矮矮的围墙，大步跨过一座座坟茔，踩过一块块平铺着、半埋入土的旧墓碑，直奔墓地靠着卡特斯坦荒原那一侧而去。
 
-Shackleton 那座古老的教堂和钟楼，就在他右手边拔地而起，衬着天幕，恰如一道黑色的暗影。这是一个无月之夜，天色却清朗。这时他已走到了墓地另一侧那道矮围墙跟前，墙外便是卡特斯坦荒原那片广阔的旷野。他立在一棵巨大的老山毛榉树旁，背靠着那光洁的树干。他可曾见过天穹如此乌黑？可曾见过星子这般明亮地闪烁、眨眼？这地方笼罩着一种死人般的死寂，一如闷热天气里惊雷将起之前那一阵沉静。眼前的旷野没入了彻底的黑暗之中。一种莫名的战栗使他心头发软。这正是他异象中所见的天色与景象！那一般无二的惊怖与不祥。那一般无二的、不敢挪步离开原地的无可克服的恐惧。他若敢祷告，早就祷告了。他那一颗下沉的心急需一点什么来提一提神，于是他抓住了外衣口袋里那只酒瓶。他一边伸手，一边向左转过身去——便看见了那一堆新掘的泥土，那是一座敞开的坟，坟头紧贴着他所倚靠的那棵大树根下，黑洞洞地张着大口。
+沙克尔顿那座古老的教堂和钟楼，就在他右手边拔地而起，衬着天幕，恰如一道黑色的暗影。这是一个无月之夜，天色却清朗。这时他已走到了墓地另一侧那道矮围墙跟前，墙外便是卡特斯坦荒原那片广阔的旷野。他立在一棵巨大的老山毛榉树旁，背靠着那光洁的树干。他可曾见过天穹如此乌黑？可曾见过星子这般明亮地闪烁、眨眼？这地方笼罩着一种死人般的死寂，一如闷热天气里惊雷将起之前那一阵沉静。眼前的旷野没入了彻底的黑暗之中。一种莫名的战栗使他心头发软。这正是他异象中所见的天色与景象！那一般无二的惊怖与不祥。那一般无二的、不敢挪步离开原地的无可克服的恐惧。他若敢祷告，早就祷告了。他那一颗下沉的心急需一点什么来提一提神，于是他抓住了外衣口袋里那只酒瓶。他一边伸手，一边向左转过身去——便看见了那一堆新掘的泥土，那是一座敞开的坟，坟头紧贴着他所倚靠的那棵大树根下，黑洞洞地张着大口。
 
 ===Original===
 He stood aghast. His dream was returning and slowly enveloping him. Everything he saw was weaving itself into the texture of his vision. The chill of horror stole over him.
@@ -440,8 +440,8 @@ The story was for many a year, and we believe still is, told round many a cottag
 ===Chinese===
 一个钟头之后，灯火伴着棺木一同到来，人们发现汤姆·查夫的尸首已横在坟底。他一头栽下去，正栽在脑袋上，颈骨折断了。他的死必是与那一跤同时发生的。他的梦，到此便一一应验了。
 
-穿过荒原、逼近 Shackleton 墓地的，正是他那内兄。他所走的路线，恰与他那诡异的异象之中父亲的身影所行的路线分毫不差。于杰克·埃弗顿而言，倒算幸事一桩：Shackleton 教堂的掘墓人和司事，正当那偷猎客汤姆失足跌落之际，正从墓地里穿行而过，朝内莉·查夫的坟走去——而这一切埃弗顿全未瞧见。若非如此，这位怒火中烧的内兄，必然脱不了直接施暴的嫌疑。事情既已如此，这一场惨祸之后，也并未引来什么官司纠葛。
+穿过荒原、逼近沙克尔顿墓地的，正是他那内兄。他所走的路线，恰与他那诡异的异象之中父亲的身影所行的路线分毫不差。于杰克·埃弗顿而言，倒算幸事一桩：沙克尔顿教堂的掘墓人和司事，正当那偷猎客汤姆失足跌落之际，正从墓地里穿行而过，朝内莉·查夫的坟走去——而这一切埃弗顿全未瞧见。若非如此，这位怒火中烧的内兄，必然脱不了直接施暴的嫌疑。事情既已如此，这一场惨祸之后，也并未引来什么官司纠葛。
 
-那位好心的牧师信守了诺言，汤姆·查夫的坟至今仍由 Shackleton 的老住户们指点给人看——那位置差不多正在墓地的正中央。这一番对那惊恐之人关于葬身之所的恳求的恪守，反倒给了那诡异的巧合以一种骇人而又嘲弄的意味：命运正是借此挫败了他的防备，将他送命之地就此定了下来。
+那位好心的牧师信守了诺言，汤姆·查夫的坟至今仍由沙克尔顿的老住户们指点给人看——那位置差不多正在墓地的正中央。这一番对那惊恐之人关于葬身之所的恳求的恪守，反倒给了那诡异的巧合以一种骇人而又嘲弄的意味：命运正是借此挫败了他的防备，将他送命之地就此定了下来。
 
-这个故事，许多年来——我们相信至今仍是——在许多一户农家的炉边为人传讲；它所诉诸的，虽是许多人所谓的迷信，然而在粗豪而质朴的听者耳中，却如一篇惊心动魄的训诫——但愿这篇训诫，并非全然徒劳无功。
+这个故事，许多年来——我们相信至今仍是——在许多农家的炉边为人传讲；它所诉诸的，虽是许多人所谓的迷信，然而在粗豪而质朴的听者耳中，却如一篇惊心动魄的训诫——但愿这篇训诫，并非全然徒劳无功。

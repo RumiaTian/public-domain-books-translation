@@ -46,7 +46,8 @@ Tom Anderson hesitated a moment, and then said:﻿—
 “Well,” said Tom, “las’ night ole Marster had company. Two big ginerals, and dey was hoppin’ mad. One ob dem looked like a turkey gobbler, his face war so red. An’ he sed one ob dem Yankee ginerals, I thinks dey called him Beas’ Butler, sed dat de slaves dat runned away war some big name﻿—I don’t know what he called it. But it meant dat all ob we who com’d to de Yankees should be free.”
 
 ===Chinese===
-汤姆·安德森迟疑了片刻，然后说道：——
+
+汤姆·安德森迟疑了片刻，然后说道：
 
 “这么着吧，弟兄们，俺把事情一五一十讲给你们听。可你们嘴巴得闭得严严实实的。这事儿，可千万不能让猫从袋子里钻出去。”
 

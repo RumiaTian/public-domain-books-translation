@@ -20,13 +20,13 @@ It was the day before Decoration Day and a good deal of time was taken up with p
 At noon time the boys disappeared down toward the swimming-hole. They often took a swim at noon and nobody thought anything about it on that day. The little girls ate their lunch on their rock, mourning over the failure of their plans, and scheming ways to meet the new obstacle. Stashie suggested, “Couldn’t your Aunt Abigail invite him up to your house for supper and then give him a bath afterward?” But Betsy, although she had never heard of treating a supper-guest in this way, was sure that it was not possible. She shook her head sadly, her eyes on the far-off gleam of white where the boys jumped up and down in their swimming-hole. That was not a good name for it, because there was only one part of it deep enough to swim in. Mostly it was a shallow bay in an arm of the river, where the water was only up to a little boy’s knees and where there was almost no current. The sun beating down on it made it quite warm, and even the first-graders’ mothers allowed them to go in. They only jumped up and down and squealed and splashed each other, but they enjoyed that quite as much as Frank and Harry, the two seventh-graders, enjoyed their swooping dives from the springboard over the pool. They were late in getting back from the river that day and Miss Benton had to ring her bell hard in that direction before they came trooping up and clattered into the schoolroom, where the girls already sat, their eyes lowered virtuously to their books, with a prim air of self-righteousness. *They* were never late!
 
 ===Chinese===
-中午，男孩子们一哄而下，往游泳洞那边去了。他们常在中午游上一泳，那天也没人在意。小姑娘们坐在石头上吃午饭，一面为计划的失败哀叹，一面琢磨着怎么对付这个新难题。斯塔希提议：「能不能让你阿比盖尔姨妈请他上你家吃晚饭，饭后给他洗个澡？」贝西虽然从没听说过这样招待晚饭客人，却断定这行不通。她难过地摇摇头，眼睛望着远处那片闪动的白光——男孩们正在游泳洞里蹦来蹦去。其实那地方叫这个名字并不合适，因为只有一处水深得能游泳。它多半是河汊里的一片浅水湾，水深只到小男孩的膝盖，几乎没什么水流。太阳直晒着，水相当暖和，连一年级学生的妈妈们都容许孩子下水。他们只是在水里蹦跳、尖叫、互相泼水，可他们那份快活，丝毫不亚于弗兰克和哈里——两个七年级学生——从池边跳板上俯冲入水的乐趣。那天他们从河边回来晚了，本顿小姐只好朝那个方向使劲摇铃，他们才成群结队地跑上坡来，噼里啪啦涌进教室。姑娘们早已坐好，一双双眼睛规规矩矩地垂在课本上，一脸端庄的正气。她们可从不迟到！
+中午，男孩子们一哄而下，往游泳洞那边去了。他们常在中午游上一泳，那天也没人在意。小姑娘们坐在石头上吃午饭，一面为计划的失败哀叹，一面琢磨着怎么对付这个新难题。斯塔希提议：“能不能让你阿比盖尔姨妈请他上你家吃晚饭，饭后给他洗个澡？”贝西虽然从没听说过这样招待晚饭客人，却断定这行不通。她难过地摇摇头，眼睛望着远处那片闪动的白光——男孩们正在游泳洞里蹦来蹦去。其实那地方叫这个名字并不合适，因为只有一处水深得能游泳。它多半是河汊里的一片浅水湾，水深只到小男孩的膝盖，几乎没什么水流。太阳直晒着，水相当暖和，连一年级学生的妈妈们都容许孩子下水。他们只是在水里蹦跳、尖叫、互相泼水，可他们那份快活，丝毫不亚于弗兰克和哈里——两个七年级学生——从池边跳板上俯冲入水的乐趣。那天他们从河边回来晚了，本顿小姐只好朝那个方向使劲摇铃，他们才成群结队地跑上坡来，噼里啪啦涌进教室。姑娘们早已坐好，一双双眼睛规规矩矩地垂在课本上，一脸端庄的正气。她们可从不迟到！
 
 ===Original===
 Betsy was reciting her arithmetic. She was getting on famously with that. Weeks ago, as soon as Miss Benton had seen the confusion of the little girl’s mind, the two had settled down to a serious struggle with that subject. Miss Benton had had Betsy recite all by herself, so she wouldn’t be flurried by the others; and to begin with had gone back, back, back to bedrock, to things Betsy absolutely knew, to the 2 × 2’s and the 3 × 3’s. And then, very cautiously, a step at a time, they had advanced, stopping short whenever Betsy felt a beginning of that bewildered “guessing” impulse which made her answer wildly at random.
 
 ===Chinese===
-此时贝西正在背算术。这门功课她进展得非常顺利。几个星期前，本顿小姐一眼看出小姑娘脑子里的那团乱麻，两人便沉下心来，跟这门功课认真较上了劲。本顿小姐让贝西单独一个人背，免得她被别人搅得心慌；起初一退到底，退到基石上，退到贝西绝对有把握的东西上——2 × 2 和 3 × 3。然后，非常小心地，一步一挪地往前推进，只要贝西觉出那股令人发懵的「瞎猜」冲动又要冒头——就是害她不管三七二十一胡乱报个答案的那股冲动——就立刻停住。
+此时贝西正在背算术。这门功课她进展得非常顺利。几个星期前，本顿小姐一眼看出小姑娘脑子里的那团乱麻，两人便沉下心来，跟这门功课认真较上了劲。本顿小姐让贝西单独一个人背，免得她被别人搅得心慌；起初一退到底，退到基石上，退到贝西绝对有把握的东西上——2 × 2 和 3 × 3。然后，非常小心地，一步一挪地往前推进，只要贝西觉出那股令人发懵的“瞎猜”冲动又要冒头——就是害她不管三七二十一胡乱报个答案的那股冲动——就立刻停住。
 
 ===Original===
 After a while, in the dark night which arithmetic had always been to her, Betsy began to make out a few definite outlines, which were always there, facts which she knew to be so without guessing from the expression of her teacher’s face. From that moment her progress had been rapid, one sure fact hooking itself on to another, and another one on to that. She attacked a page of problems now with a zest and self-confidence which made her arithmetic lessons among the most interesting hours at school. On that day she was standing up at the board, a piece of chalk in her hand, chewing her tongue and thinking hard how to find out the amount of wallpaper needed for a room 12 feet square with two doors and two windows in it, when her eye fell on little ’Lias, bent over his reading book. She forgot her arithmetic, she forgot where she was. She stared and stared, till Ellen, catching the direction of her eyes, looked and stared too. Little ’Lias was *clean*, preternaturally, almost wetly clean. His face was clean and shining, his ears shone pink and fair, his hands were absolutely spotless, even his hay-colored hair was clean and, still damp, brushed flatly back till it shone in the sun. Betsy blinked her eyes a great many times, thinking she must be dreaming, but every time she opened them there was ’Lias, looking white and polished like a new willow whistle.
@@ -40,15 +40,15 @@ Somebody poked her hard in the ribs. She started and, turning, saw Ralph, who wa
 Her face broke into a radiant smile and she began to say something to Ralph about how nice that was of him, but he frowned again and said, crossly, “Aw, cut it out! Look at what you’ve done there! If I couldn’t 9 × 8 and get it right!”
 
 ===Chinese===
-有人在她的肋部狠狠捅了一下。她一惊，回过头，看见拉尔夫正在她旁边的黑板上做一道题，黑眉毛底下皱着眉头瞪她。「别死盯着莱亚斯看了，」他压低声音说，「你看得我烦死了！」他神情里那点心虚和害臊，让贝西立刻明白了是怎么回事。是拉尔夫把莱亚斯带到小男孩们蹚水的地方，从头到脚给他洗了个干净。她这才想起来，他们那儿有一块黄肥皂。
+有人在她的肋部狠狠捅了一下。她一惊，回过头，看见拉尔夫正在她旁边的黑板上做一道题，黑眉毛底下皱着眉头瞪她。“别死盯着莱亚斯看了，”他压低声音说，“你看得我烦死了！”他神情里那点心虚和害臊，让贝西立刻明白了是怎么回事。是拉尔夫把莱亚斯带到小男孩们蹚水的地方，从头到脚给他洗了个干净。她这才想起来，他们那儿有一块黄肥皂。
 
-她脸上绽开一个灿烂的笑容，正想对拉尔夫说一声他这样真好，他却又皱起眉头，没好气地说：「去去去，别说了！看看你自己写的！要是我连 9 × 8 都算不对，还像话吗！」
+她脸上绽开一个灿烂的笑容，正想对拉尔夫说一声他这样真好，他却又皱起眉头，没好气地说：“去去去，别说了！看看你自己写的！要是我连 9 × 8 都算不对，还像话吗！”
 
 ===Original===
 “How queer boys are!” thought Betsy, erasing her mistake and putting down the right answer. But she did not try to speak to Ralph again about ’Lias, not even after school, when she saw ’Lias going home with a new cap on his head which she recognized as Ralph’s. She just looked at Ralph’s bare head, and smiled her eyes at him, keeping the rest of her face sober, the way Cousin Ann did. For just a minute Ralph almost smiled back. At least he looked quite friendly. They stepped along toward home together, the first time Ralph had ever condescended to walk beside a girl.
 
 ===Chinese===
-「男孩子可真怪！」贝西一面想，一面擦掉错处，写上正确答案。此后她没再跟拉尔夫提莱亚斯的事，放学后也没有——虽然她看见莱亚斯头上戴了顶新便帽，认出那正是拉尔夫的。她只是瞧了瞧拉尔夫光着的脑袋，用眼睛朝他一笑，脸上其余部分端着不动，就像安表姨那样。有那么一小会儿，拉尔夫几乎也要回她一个笑。至少他看上去相当友善。他们并肩朝家走去——这可是拉尔夫头一回肯屈尊走在女孩子旁边。
+“男孩子可真怪！”贝西一面想，一面擦掉错处，写上正确答案。此后她没再跟拉尔夫提莱亚斯的事，放学后也没有——虽然她看见莱亚斯头上戴了顶新便帽，认出那正是拉尔夫的。她只是瞧了瞧拉尔夫光着的脑袋，用眼睛朝他一笑，脸上其余部分端着不动，就像安表姨那样。有那么一小会儿，拉尔夫几乎也要回她一个笑。至少他看上去相当友善。他们并肩朝家走去——这可是拉尔夫头一回肯屈尊走在女孩子旁边。
 
 ===Original===
 “We got a new colt,” he said.
@@ -60,13 +60,13 @@ Her face broke into a radiant smile and she began to say something to Ralph abou
 “My! Won’t that be nice!” said Betsy.
 
 ===Chinese===
-「我们家添了匹小马驹，」他说。
+“我们家添了匹小马驹，”他说。
 
-「是吗？」她说，「什么颜色的？」
+“是吗？”她说，“什么颜色的？”
 
-「黑的，脑门上有颗白星，等它再长大点儿，他们就让骑了。」
+“黑的，脑门上有颗白星，等它再长大点儿，他们就让我骑了。”
 
-「哎呀！那多好呀！」贝西说。
+“哎呀！那多好呀！”贝西说。
 
 ===Original===
 And all the time they were both thinking of little ’Lias with his new clothes and his sweet, thin face shining with cleanliness.
@@ -82,11 +82,11 @@ They had not mentioned ’Lias at all.
 ===Chinese===
 嘴上说着这些，他们俩心里却一直想着小莱亚斯，想着他的新衣裳，和他那张洗得干干净净、发着亮的清瘦可爱的小脸。
 
-「你爱吃云杉树胶吗？」拉尔夫问。
+“你爱吃云杉树胶吗？”拉尔夫问。
 
-「哦，我太爱吃树胶了！」贝西说。
+“哦，我太爱吃树胶了！”贝西说。
 
-「那好，明天我给你带一大块来，只要我别忘了。」拉尔夫说着，在岔路口拐下了大路。
+“那好，明天我给你带一大块来，只要我别忘了。”拉尔夫说着，在岔路口拐下了大路。
 
 自始至终，他们一个字也没提莱亚斯。
 
@@ -94,7 +94,7 @@ They had not mentioned ’Lias at all.
 The next day they were to have school only in the morning. In the afternoon they were to go in a big hay-wagon down to the village to the “exercises.” ’Lias came to school in his new blue-serge trousers and his white blouse. The little girls gloated over his appearance, and hung around him, for who was to “visit school” that morning but Mr. Pond himself! Cousin Ann had arranged it somehow. It took Cousin Ann to fix things! During recess, as they were playing still-pond-no-more-moving on the playground, Mr. Pond and Uncle Henry drew up to the edge of the playground, stopped their horse, and, talking and laughing together, watched the children at play. Betsy looked hard at the big, burly, kind-faced man with the smiling eyes and the hearty laugh, and decided that he would “do” perfectly for ’Lias. But what she decided was to have little importance, apparently, for after all he would not get out of the wagon, but said he’d have to drive right on to the village. Just like that, with no excuse other than a careless glance at his watch. No, he guessed he wouldn’t have time, this morning, he said. Betsy cast an imploring look up into Uncle Henry’s face, but evidently he felt himself quite helpless, too. Oh, if only Cousin Ann had come! *She* would have marched him into the schoolhouse double-quick. But Uncle Henry was not Cousin Ann, and though Betsy saw him, as they drove away, conscientiously point out little ’Lias, resplendent and shining, Mr. Pond only nodded absently, as though, he were thinking of something else.
 
 ===Chinese===
-第二天只上半天课。下午，大家要坐一辆大干草车下村里去参加「纪念活动」。莱亚斯穿着他那条新的蓝哔叽裤子和白罩衫来上学。小姑娘们看着他这副模样心花怒放，围着他团团转——因为那天上午要来「参观学校」的，不是别人，正是庞德先生本人！这是安表姨不知怎么张罗成的。这种事就得安表姨出面才办得成！课间休息时，孩子们正在操场上玩「静水池——不许再动」，庞德先生和亨利姨父的车在操场边上停了下来，两人勒住马，说说笑笑，看孩子们玩耍。贝西打量着这个高大壮实、面容和善的男人——笑眯眯的眼睛，爽朗的笑声——认定他给莱亚斯「当爹」再合适不过。可她的认定显然没多大用处，因为他终究不肯下车，只说他还得赶着直接进村去。说走就走，除了心不在焉地看一眼手表，连个像样的理由都没有。不，他想他今天上午没那个工夫，他说。贝西仰起脸，用恳求的目光望着亨利姨父，可他显然也觉得自己无能为力。唉，要是安表姨来了该多好！她准会押着他一路小跑进校舍。可亨利姨父不是安表姨。虽然贝西看见他们驱车离开时，他还特意指了指容光焕发、鲜亮夺目的小莱亚斯，庞德先生却只是心不在焉地点点头，好像心里想着别的事。
+第二天只上半天课。下午，大家要坐一辆大干草车下村里去参加“纪念活动”。莱亚斯穿着他那条新的蓝哔叽裤子和白罩衫来上学。小姑娘们看着他这副模样心花怒放，围着他团团转——因为那天上午要来“参观学校”的，不是别人，正是庞德先生本人！这是安表姨不知怎么张罗成的。这种事就得安表姨出面才办得成！课间休息时，孩子们正在操场上玩“静水池——不许再动”，庞德先生和亨利姨父的车在操场边上停了下来，两人勒住马，说说笑笑，看孩子们玩耍。贝西打量着这个高大壮实、面容和善的男人——笑眯眯的眼睛，爽朗的笑声——认定他给莱亚斯“当爹”再合适不过。可她的认定显然没多大用处，因为他终究不肯下车，只说他还得赶着直接进村去。说走就走，除了心不在焉地看一眼手表，连个像样的理由都没有。不，他想他今天上午没那个工夫，他说。贝西仰起脸，用恳求的目光望着亨利姨父，可他显然也觉得自己无能为力。唉，要是安表姨来了该多好！她准会押着他一路小跑进校舍。可亨利姨父不是安表姨。虽然贝西看见他们驱车离开时，他还特意指了指容光焕发、鲜亮夺目的小莱亚斯，庞德先生却只是心不在焉地点点头，好像心里想着别的事。
 
 ===Original===
 Betsy could have cried with disappointment; but she and the other girls, putting their heads together for comfort, told each other that there was time enough yet. Mr. Pond would not leave town till tomorrow. Perhaps﻿ ﻿… there was still some hope.
@@ -118,19 +118,19 @@ They all piled in, the horses stepped off, the wheels grated on the stones. And 
 “What’s the matter? What’s the matter?” the children asked him all at once. He flung himself on Ralph, burying his face in the other boy’s coat, and sobbed out some disjointed story which only Ralph could hear﻿ ﻿… and then as last and final climax of the disaster, who should come looking over the shoulders of the children but Uncle Henry *and* Mr. Pond! And ’Lias all ragged and dirty again! Betsy sat down weakly on a pile of wood, utterly disheartened. What was the use of anything!
 
 ===Chinese===
-「怎么了？到底怎么了？」孩子们七嘴八舌地问他。他一头扑到拉尔夫身上，把脸埋在对方的衣襟里，抽抽噎噎地讲了一通话，只有拉尔夫听见了……接着，作为这场灾难最后最狠的一击，越过孩子们的肩头探看进来的，竟不是别人，正是亨利姨父和庞德先生！而莱亚斯偏偏又是这副破衣烂衫、满身泥污的样子！贝西浑身发软，在一堆木柴上坐了下去，彻底灰了心。什么都白搭了，干什么都没用了！
+“怎么了？到底怎么了？”孩子们七嘴八舌地问他。他一头扑到拉尔夫身上，把脸埋在对方的衣襟里，抽抽噎噎地讲了一通话，只有拉尔夫听见了……接着，作为这场灾难最后最狠的一击，越过孩子们的肩头探看进来的，竟不是别人，正是亨利姨父和庞德先生！而莱亚斯偏偏又是这副破衣烂衫、满身泥污的样子！贝西浑身发软，在一堆木柴上坐了下去，彻底灰了心。什么都白搭了，干什么都没用了！
 
 ===Original===
 Ralph turned, with an angry toss of his dark head, and told them bitterly, over the heads of the children: “He just had some decent clothes.﻿ ﻿… First ones he’s *ever* had! And he was plotting on going to the exercises in the Town Hall. And that darned old skunk of a stepfather has gone and taken ’em and sold ’em to get whiskey. I’d like to *kill* him!”
 
 ===Chinese===
-拉尔夫猛地一甩黑脑袋转过身来，越过孩子们的头顶，狠狠地说：「他好不容易才有了一身体面衣裳。……那可是他有生以来头一身！他一直盘算着穿去镇公所参加活动。可那个该死的老混蛋继父，竟把衣裳拿去卖掉换威士忌了。我真想宰了他！」
+拉尔夫猛地一甩黑脑袋转过身来，越过孩子们的头顶，狠狠地说：“他好不容易才有了一身体面衣裳……那可是他有生以来头一身！他一直盘算着穿去镇公所参加活动。可那个该死的老混蛋继父，竟把衣裳拿去卖掉换威士忌了。我真想宰了他！”
 
 ===Original===
 Betsy could have flung her arms around Ralph, he looked so exactly the way she felt. “Yes, he is a darned old skunk!” she said to herself, rejoicing in the bad words she did not know before. It *took* bad words to qualify what had happened.
 
 ===Chinese===
-贝西真想张开双臂搂住拉尔夫，他那副神情，跟她心里的感受一模一样。「没错，他就是个该死的老混蛋！」她对自己说，一面为这句从前不会骂的粗话暗自痛快。只有粗话，才配得上眼下这桩事。
+贝西真想张开双臂搂住拉尔夫，他那副神情，跟她心里的感受一模一样。“没错，他就是个该死的老混蛋！”她对自己说，一面为这句从前不会骂的粗话暗自痛快。只有粗话，才配得上眼下这桩事。
 
 ===Original===
 She saw an electric spark pass from Ralph’s blazing eyes to Mr. Pond’s broad face, now grim and fierce. She saw Mr. Pond step forward, brushing the children out of his way, like a giant among dwarfs. She saw him stoop and pick little ’Lias up in his great, strong arms, and, holding him close, stride furiously out of the woodshed, across the playground to the buggy which was waiting for him.
@@ -142,7 +142,7 @@ She saw an electric spark pass from Ralph’s blazing eyes to Mr. Pond’s broad
 “He’ll go to the exercises all right!” he called back over his shoulder in a great roar. “He’ll go, if I have to buy out the whole town to get him an outfit! And that whelp won’t get these clothes, either; you hear me say so!”
 
 ===Chinese===
-「他准能去参加活动！」他回过头来大声吼道，「他就是去定了，哪怕我把整个镇子的铺子买空，也要给他置办一身行头！那身衣裳，那头小畜生也别想再弄到手；你们都听见了，这话是我说的！」
+“他准能去参加活动！”他回过头来大声吼道，“他就是去定了，哪怕我把整个镇子的铺子买空，也要给他置办一身行头！那身衣裳，那头小畜生也别想再弄到手；你们都听见了，这话是我说的！”
 
 ===Original===
 He sprang into the buggy and, holding ’Lias on his lap, took up the reins and drove rapidly forward.
@@ -172,7 +172,7 @@ And they saw little ’Lias once more, for the last time. Mr. Pond’s buggy dro
 As they passed swiftly, ’Lias looked out at them and waved his little hand flutteringly. His other hand was tightly clasped in Mr. Pond’s big one. He was smiling at them all. His eyes looked dazed and radiant. He turned his head as the buggy flashed by to call out, in a shrill, exulting little shout, “Goodbye! Goodbye! I’m going to live with﻿ ﻿…” They could hear no more. He was gone, only his little hand still waving at them over the back of the buggy seat.
 
 ===Chinese===
-马车飞驰而过时，莱亚斯望着他们，小手轻轻地挥着。他的另一只手紧紧攥在庞德先生的大手掌里。他朝大家微笑着，眼神又恍惚又灿烂。马车掠过的一瞬，他回过头，发出一声尖细的、狂喜的呼喊：「再见！再见！我要去跟……一起住啦！」后面的话他们听不见了。他已经走远，只剩下那只小手，还在马车座背上一扬一扬地朝他们挥着。
+马车飞驰而过时，莱亚斯望着他们，小手轻轻地挥着。他的另一只手紧紧攥在庞德先生的大手掌里。他朝大家微笑着，眼神又恍惚又灿烂。马车掠过的一瞬，他回过头，发出一声尖细的、狂喜的呼喊：“再见！再见！我要去跟……一起住啦！”后面的话他们听不见了。他已经走远，只剩下那只小手，还在马车座背上一扬一扬地朝他们挥着。
 
 ===Original===
 Betsy drew a long, long breath. She found that Ralph was looking at her. For a moment she couldn’t think what made him look so different. Then she saw that he was smiling. She had never seen him smile before. He smiled at her as though he were sure she would understand, and never said a word. Betsy looked forward again and saw the gleaming buggy vanishing over the hill in front of them. She smiled back at Ralph silently.

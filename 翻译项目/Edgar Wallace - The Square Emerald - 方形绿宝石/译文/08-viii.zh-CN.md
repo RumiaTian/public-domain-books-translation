@@ -4,7 +4,7 @@
 It was two o'clock when a taxicab stopped in Severall Street, Lambeth, and a very weary girl alighted. The detective whom she had asked by telephone should meet her was waiting at the corner of the street and ran towards her.
 
 ===Chinese===
-凌晨两点，一辆出租车停在兰贝斯区的西弗拉尔街（Severall Street, Lambeth），一个疲惫不堪的女孩下了车。她事先打电话约来接她的那个探员正等在街角，见她到了便跑了过来。
+凌晨两点，一辆出租车停在兰贝斯区的塞弗拉尔街（Severall Street, Lambeth），一个疲惫不堪的女孩下了车。她事先打电话约来接她的那个探员正等在街角，见她到了便跑了过来。
 
 ===Original===
 "You want Mrs. Inglethorne's, don't you, miss? The house is on the opposite side of the road."
@@ -464,7 +464,7 @@ But Leslie waited, and reluctantly Mrs. Inglethorne went down the stairs, the gi
 
 "时间有点晚了，您会把他们吵醒的，"英格尔索恩太太犹豫了一下才说。
 
-但莱斯利执意要等，英格尔索恩太太只好不情不愿地走下楼去，莱斯利跟在后面。厨房在房子后面，要经过一条窄走廊才能到。这间屋子不到十英尺见方，冰冷而寒酸，家具破烂不堪。借着女人端着的油灯那微弱的光，莱斯利看到的不是一个，而是四个小包袱：一个不满三岁的孩子睡在地上的肥皂箱里，盖着一条灰扑扑的旧地毯，是粗粗裁成箱子的形状铺上去的。两个孩子挤在桌子底下，裹着一件旧军大衣。第四个蜷在角落的面粉袋下面，一动不动，像死了一样——是个十一岁的女孩，沙色头发，面容尖刻，灯光照到她脸上时，她在睡梦中发着抖，呻吟着。
+但莱斯利执意要等，英格尔索恩太太只好不情不愿地走下楼去，莱斯利跟在后面。厨房在房子后面，要经过一条窄走廊才能到。这间屋子不到十英尺见方，冰冷而寒酸，家具破烂不堪。借着女人端着的油灯那微弱的光，莱斯利看到的不是三个，而是四个小包袱：一个不满三岁的孩子睡在地上的肥皂箱里，盖着一条灰扑扑的旧地毯，是粗粗裁成箱子的形状铺上去的。两个孩子挤在桌子底下，裹着一件旧军大衣。第四个蜷在角落的面粉袋下面，一动不动，像死了一样——是个十一岁的女孩，沙色头发，面容尖刻，灯光照到她脸上时，她在睡梦中发着抖，呻吟着。
 
 ===Original===
 "It's very 'ard on a woman who's got five mouths to fill," whined Mrs. Inglethorne; "but I wouldn't part with 'em for the world. And it's warm in the kitchen when we've had a coke fire going all evening."

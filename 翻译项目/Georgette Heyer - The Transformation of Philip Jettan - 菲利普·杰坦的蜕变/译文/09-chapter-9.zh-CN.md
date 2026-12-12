@@ -20,13 +20,14 @@ Mr. Bancroft Is Enraged
 “The usual people, I fancy. And some others, no doubt.”
 
 ===Chinese===
+
 “菲利普，你今晚去德·法罗（De Farraud）家吗？”德·贝尔热雷突然问。他正歪在菲利普房里的躺椅上，看着菲利普往脸上安美人贴片。
 
 “德·法罗家？我没想到。在那儿能遇见谁？”
 
 “你的忠仆呗，”德·贝尔热雷一挥帽子说。
 
-“这前景可勾不起我的兴致，”菲利普答道。“不，别顶嘴！别说话。别动！”他俯身向前，挪过一支蜡烛好把光照在自己脸上，对着镜中的影子皱眉。握着兔脚粉扑的那只白手悬了一瞬，随即落在他嘴角边。菲利普坐直身子，端详效果。
+“这前景可勾不起我的兴致，”菲利普答道。“不，别顶嘴！别说话。别动！”他俯身向前，挪过一支蜡烛好把光照在自己脸上，对着镜中的影子皱眉。握着兔脚刷的那只白手悬了一瞬，随即落在他嘴角边。菲利普坐直身子，端详效果。
 
 “朱尔，我还能遇见谁？”
 
@@ -196,6 +197,7 @@ De Bergeret stopped short.
 “An old quarrel﻿—the settling of an unpaid score! *Allons!*”
 
 ===Chinese===
+
 德·贝尔热雷猛地站住。
 
 “什么！斗殴？那我可不去了！”
@@ -205,8 +207,6 @@ De Bergeret stopped short.
 “老天爷！菲利普，你越来越烦人了！”他的朋友规劝道。“干吗非要跟这家伙斗？”
 
 “旧怨一桩——一笔欠账要结！走了！”
-
----
 
 ===Original===
 “Oh, the devil,” muttered Bancroft.
@@ -346,6 +346,7 @@ De Bergeret cast his dice and nodded at Philip.
 “Well, I shall come as a spectator,” said De Vangrisse. “Jules, another hundred! I’ll not be beaten by you!”
 
 ===Chinese===
+
 菲利普走回德·旺格里塞处，在他椅子的扶手上坐下。
 
 德·贝尔热雷掷了骰子，朝菲利普点头。
@@ -354,7 +355,7 @@ De Bergeret cast his dice and nodded at Philip.
 
 “再圆满不过，”菲利普答。“掷吧，保罗，你能压过这一把。”
 
-“我可压不过！朱尔今晚手气邪门。恕我冒昧问一句——您是要同比班克罗夫特先生交手么？”
+“我可压不过！朱尔今晚手气邪门。恕我冒昧问一句——您是要同班克罗夫特先生交手么？”
 
 “当然。哦，见鬼！”——德·旺格里塞掷出了骰子。
 
@@ -363,8 +364,6 @@ De Bergeret cast his dice and nodded at Philip.
 “千恩万谢，保罗。不过圣丹坦和朱尔已经应承代我出面了。”
 
 “那我就去看热闹，”德·旺格里塞说。“朱尔，再加一百！我不能输给你！”
-
----
 
 ===Original===
 Le Vallon, who had watched the brief encounter between his friend and Philip with great curiosity, now edged across to where Bancroft was standing.
@@ -502,11 +501,12 @@ Saint-Dantin blinked, loosening the clasp on his wrist.
 “*Pas si éclatant*, Philippe,” he said. “You twist and turn like a puppet on wires! I only know that at least five here tonight swear they’ll see the fight.”
 
 ===Chinese===
+
 晚些时候，圣丹坦踱到菲利普那边——他正高坐在桌沿上，同几位朋友举杯。圣丹坦加入这一圈，一只手搭上菲利普的肩。正喝着酒的菲利普呛了一口。
 
 “要命！哦，是你，路易！什么事？”
 
-“有传闻说你要同比亲爱的班克罗夫特决斗，菲利普。”
+“有传闻说你要同亲爱的班克罗夫特决斗，菲利普。”
 
 “这就传开了？”菲利普吃了一惊。“谁告诉你的？”
 

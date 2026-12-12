@@ -218,13 +218,6 @@ But the chambermaid, produced, had not noticed anything of the sort; on the cont
 
 And with a careless nod, he walked off, apparently desirous of being alone.
 ===Chinese===
-“是了，”警探若有所思地说，“我注意到他戴过戒指，而且那戒指戴着有点紧。好——现在只剩一桩要问了。你们的女服务员留意过没有，他有没有留下撕碎的纸片——撕碎过信件，或是这类的事情？”
-
-可唤来一问，那女服务员却什么也没留意到；恰恰相反，20号那位先生把房间收拾得十分整齐。于是拉思伯里表示，他再没有别的要问，眼下也没有别的话说，便向盎格鲁-东方旅馆（Anglo-Orient Hotel）的老板和老板娘道了早安，径自离去，两个年轻人跟在后面。
-
-“接下来呢？”走上大街，斯帕戈问道。
-
-“接下来，”拉思伯里答道，“就是找到昨夜马伯里离开这家旅馆时同行的那个男人。”
 
 “那可怎么着手？”斯帕戈问。
 

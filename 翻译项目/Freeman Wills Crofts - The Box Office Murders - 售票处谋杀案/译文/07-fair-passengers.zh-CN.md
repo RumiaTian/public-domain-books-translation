@@ -1,4 +1,4 @@
-## VII Fair Passengers / 七 秀丽的乘客
+## VII Fair Passengers / VII 秀丽的乘客
 
 
 ===Original===
@@ -283,7 +283,7 @@ At Harrow the man got out. French noted that he was evidently a “season” and
 
 他等了足足大半个钟头，多半坐在出租车里，司机则忙着摆弄他的发动机。突然，猎物重新出现，照旧迈着那种强而果断的步子走了。弗伦奇把他盯到滑铁卢，又跟下贝克卢线（Bakerloo）地铁站。他买了一张到沃特福德（Watford）的票——他盘算，这一站总该罩得住那无名氏可能去的任何地方——随后跟他上了月台。那人登上北行的列车；弗伦奇照他的老规矩溜进隔邻车厢，安顿下来，静候发展。
 
-到了哈罗（Harrow），那人下了车。弗伦奇注意到，他分明是个持「季票」的人物，而且小有身份——检票员恭恭敬敬地朝他碰了碰帽檐。他出站来到线路的下坡一侧，朝山冈（the Hill）那边去了。
+到了哈罗（Harrow），那人下了车。弗伦奇注意到，他分明是个持「季票」的人物，而且小有身份——检票员恭恭敬敬地朝他碰了碰帽檐。他从车站靠下行线的一侧出站，朝山冈（the Hill）那边去了。
 
 ===Original===
 “Can you tell me if that is Mr. Pointer?” French asked the collector as he gave up his own ticket.

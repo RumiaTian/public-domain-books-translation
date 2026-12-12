@@ -128,9 +128,10 @@ It is an established custom, that when the hero of a tale is under any violent a
 “Have I come too near the flywheel, that dark unknown powers are driving, and has it caught me in its whirlings? Would not one believe, that the reason must be lost with such things, when they cross the path of life? And yet I find myself quite well, withal: nay, it no longer seems strange to me that a Flea King should have sought my protection, and in requital have entrusted me with a mystery that opens to me the secrets of thought, and thus sets me above the deceptions of life. But whither will or can all this lead? How, if under this singular mask of a flea, an evil demon lurked, who sought to lure me into destruction, who aimed to rob me of all the happiness that might bloom to me in the possession of Dörtje?﻿ ﻿… Were it not better to get rid at once of the little monster?”
 
 ===Chinese===
-自古便有一条规矩：凡小说里的主人公心头掀起狂澜，必得奔进一座森林，至少也要奔进一片僻静的树林；这规矩是好的，因为人生里本就盛行此道。所以蒂斯先生也只能如此：从家里一口气跑个不停，把城市甩在身后，直跑到一处幽远的树林里。况且，在一段浪漫史里，树林断不可没有飒飒的叶、叹息的风、淙淙的溪，如此等等——因此不妨认定，佩雷格林在他的避难所里，把这些一样不缺地全找到了。一方长满青苔的石头，下半截浸在一道明亮的溪水里，佩雷格林在上头坐定，横下心来，要把他的奇遇细想一遍，倘若做得到，还要寻出那条阿里阿德涅（Ariadne）的引线，好走出这座神秘的迷宫。叶声按着均匀的间歇一浪一浪归来，溪水单调地絮语，远处磨坊的轮子啪嗒、啪嗒响个不停——这些很快就铺成一层底子，把思想纳入节拍，使它们不再乱糟糟地拥作一团、既无拍子也无韵律，而成了一支听得明白的曲子。就这样，在这处惬意的所在坐了一阵之后，他终于能够平心静气地思索了。
 
-“说实在的，”他自忖道，“再狂放的传奇作家，也编不出比我这几天亲身经见的更荒唐的事体。美人，爱情本身，登门造访了那个孤僻的厌女者；一个眼神、一句话，便足以在他胸中煽起那他从前不曾识得、便已畏惧的火焰。可是那时辰、那地方、那位奇怪的海妖整个的现身，又如此神秘，透着魔法使然的底子。再者，没过多久，一只为人不齿的小虫子又显露出了学问、见识——不，甚至还有一种超自然的力量。这造物谈起那些在寻常头脑听来全然不可解的事情，那口气竟仿佛这一切不过是寻常生活里熟稔的今朝与昨夕，是重演了第一千遍的老戏。”
+自古便有一条规矩：凡小说里的主人公心头掀起狂澜，必得奔进一座森林，至少也要奔进一片僻静的树林；这规矩是好的，因为人生里本就盛行此道。所以蒂斯先生也只能如此：从家里一口气跑个不停，把城市甩在身后，直跑到一处幽远的树林里。况且，在一段浪漫史里，树林断不可没有飒飒的叶、叹息的风、淙淙的溪，如此等等——因此不妨认定，佩雷格林在他的避难所里，把这些一样不缺地全找到了。一方长满青苔的石头，下半截浸在一道明亮的溪水里，佩雷格林在上头坐定，横下心来，要把他的奇遇细想一遍，倘若做得到，还要寻出那条阿里阿德涅的引线（Ariadne clue），好走出这座神秘的迷宫。叶声按着均匀的间歇一浪一浪归来，溪水单调地絮语，远处磨坊的轮子啪嗒、啪嗒响个不停——这些很快就铺成一层底子，把思想纳入节拍，使它们不再乱糟糟地拥作一团、既无拍子也无韵律，而成了一支听得明白的曲子。就这样，在这处惬意的所在坐了一阵之后，他终于能够平心静气地思索了。
+
+“说实在的，”他自忖道，“再狂放的传奇作家，也编不出比我这几天亲身经见的更荒唐的事体。美人，爱情本身，登门造访了那个孤僻的厌女者；一个眼神、一句话，便足以在他胸中煽起那他从前不曾识得、便已畏惧的火焰。可是那时辰、那地方、那位奇怪的塞壬整个的现身，又如此神秘，透着魔法使然的底子。再者，没过多久，一只为人不齿的小虫子又显露出了学问、见识——不，甚至还有一种超自然的力量。这造物谈起那些在寻常头脑听来全然不可解的事情，那口气竟仿佛这一切不过是寻常生活里熟稔的今朝与昨夕，是重演了第一千遍的老戏。”
 
 “我是不是凑得太近，撞上了那具由幽暗的无名力量驱转的飞轮，叫它把我卷进了旋涡里？这样的事情横穿人生的来路，谁不会说，理智非丢失不可？可我却自觉安然无恙：不，一位跳蚤国王曾寻求我的庇护、并以一桩奥妙相托作报——那奥妙替我打开思想的秘密，从而把我高高举起，超脱了人生的种种欺瞒——这在我眼里竟已不再显得奇怪。可这一切将要、又能把我引向何处？倘若这张跳蚤的奇异面具底下潜伏着一个恶灵，一心诱我走向毁灭，一心要夺走我据有多尔特耶时可能向我绽放的全部幸福，那又当如何？……与其如此，何不趁早摆脱掉这个小怪物？”
 

@@ -76,8 +76,6 @@ He glanced out of the window at the serene sky and sunlit garden, and then nervo
 
 "我看你如果要去伦敦，还是带把伞好。"她用一种不容拒绝的口吻说。"从这儿到车站，回来路上还有好一段呢。"
 
----
-
 ===Original===
 When he returned he was in a state of mild excitement. He had made a purchase. It was rare that he could make up his mind quickly enough to buy, but this time he had done so.
 
@@ -204,7 +202,7 @@ Wedderburn felt a little hurt at her dislike to the plant. But that did not prev
 
 她不喜欢这株植物，韦德伯恩略有些扫兴。但这并不妨碍他什么时候来了兴致，就跟她谈些兰花种种，尤其是这一株。
 
-"兰花里头有些事情怪得很，"有一天他说，" surprises 的可能性大得很。你知道，达尔文（Darwin）研究过它们的传粉，指出一株普通兰花整朵花的构造，都是为了好让蛾子把花粉从这一株带到那一株去。可这么一来，似乎又有许多已知的兰花，它们的花是决不可能照这种方式传粉的。比如兜兰（Cypripediums）中的一些；没有任何已知的昆虫能给它们传粉，有些甚至从未被发现结过种子。"
+"兰花里头有些事情怪得很，"有一天他说，"出人意料的可能性大得很。你知道，达尔文（Darwin）研究过它们的传粉，指出一株普通兰花整朵花的构造，都是为了好让蛾子把花粉从这一株带到那一株去。可这么一来，似乎又有许多已知的兰花，它们的花是决不可能照这种方式传粉的。比如兜兰（Cypripediums）中的一些；没有任何已知的昆虫能给它们传粉，有些甚至从未被发现结过种子。"
 
 "那它们怎么长出新植株来呢？"
 
@@ -239,8 +237,6 @@ He would see if the temperature was right. He made a step towards the thermomete
 花是白的，花瓣上有金橙色条纹；沉重的唇瓣盘成一个复杂的突起，奇异的蓝紫色与那金色交融其间。他一眼便看出，这整个是一个全新的属。还有那叫人无法忍受的香气！这地方多热啊！那些花在他眼前浮动起来。
 
 他要看看温度合不合适。他朝温度计迈了一步。忽然间，一切都摇晃起来。地上的砖块上下跳动。接着，那白花、花后面的绿叶、整座温室，似乎都横向扫了过去，又顺着一条弧线朝上扬去。
-
----
 
 ===Original===
 At half-past four his cousin made the tea, according to their invariable custom. But Wedderburn did not come in for his tea.

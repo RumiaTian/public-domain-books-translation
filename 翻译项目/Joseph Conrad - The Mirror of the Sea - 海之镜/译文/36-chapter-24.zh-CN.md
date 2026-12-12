@@ -16,13 +16,13 @@ It was off that other cape which is always deprived of its title as the Cape of 
 The ship, brought-to and bowing to enormous flashing seas, glistened wet from deck to trucks; her one set sail stood out a coal-black shape upon the gloomy blueness of the air. I was a youngster then, and suffering from weariness, cold, and imperfect oilskins which let water in at every seam. I craved human companionship, and, coming off the poop, took my place by the side of the boatswain (a man whom I did not like) in a comparatively dry spot where at worst we had water only up to our knees. Above our heads the explosive booming gusts of wind passed continuously, justifying the sailor's saying "It blows great guns." And just from that need of human companionship, being very close to the man, I said, or rather shouted:
 
 ===Chinese===
-船顶风停住（brought-to），在滔天巨浪前俯首，从甲板到桅顶湿漉漉地泛着光；她仅存的一面帆在阴郁的蓝灰色天空中凸显为一道煤黑色的剪影。那时我还是个毛头小伙，疲惫不堪，寒冷刺骨，油布雨衣处处开缝往里灌水。我渴望人的陪伴，便从艉楼下来，在水手长（一个我不喜欢的人）身旁找了个相对干燥的位置——最坏的情况下，水也只没到膝盖。我们头顶上，爆炸般的狂风持续隆隆掠过，印证了水手的那句老话："风猛如炮。"恰恰因为那份对人的陪伴的渴望，又因为离他很近，我开口了——或者说，喊道：
+船顶风停住（brought-to），在滔天巨浪前俯首，从甲板到桅顶湿漉漉地泛着光；她仅存的一面帆在阴郁的蓝灰色天空中凸显为一道煤黑色的剪影。那时我还是个毛头小伙，疲惫不堪，寒冷刺骨，油布雨衣处处开缝往里灌水。我渴望人的陪伴，便从艉楼下来，在水手长（一个我不喜欢的人）身旁找了个相对干燥的位置——最坏的情况下，水也只没到膝盖。我们头顶上，爆炸般的狂风持续隆隆掠过，印证了水手的那句老话：“风猛如炮。”恰恰因为那份对人的陪伴的渴望，又因为离他很近，我开口了——或者说，喊道：
 
 ===Original===
 "Blows very hard, boatswain."
 
 ===Chinese===
-"风真大啊，水手长。"
+“风真大啊，水手长。”
 
 ===Original===
 His answer was:
@@ -34,7 +34,7 @@ His answer was:
 "Ay, and if it blows only a little harder things will begin to go. I don't mind as long as everything holds, but when things begin to go it's bad."
 
 ===Chinese===
-"嗯，再大一点儿，东西就该开始出事了。只要撑得住我倒不在乎，可一旦出了事就糟了。"
+“嗯，再大一点儿，东西就该开始出事了。只要撑得住我倒不在乎，可一旦出了事就糟了。”
 
 ===Original===
 The note of dread in the shouting voice, the practical truth of these words, heard years ago from a man I did not like, have stamped its peculiar character on that gale.

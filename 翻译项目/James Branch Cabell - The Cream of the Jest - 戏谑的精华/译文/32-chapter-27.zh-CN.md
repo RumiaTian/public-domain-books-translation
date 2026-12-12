@@ -96,10 +96,6 @@ So, as nearly as one can phrase the matter, it was really as a proof of confiden
 
 于是，姑且勉力把这事说个明白：费利克斯·肯纳斯顿不久便在我们那座小小的乡村教堂行了坚振礼，实在是把他对自己那位作者文学才具的信心，拿来做了一回明证；妻子为之欢喜，邻里为之称许。人人都觉得再妥帖不过：这样一位安静富足、有其年纪与身份的绅士，居然还不是领圣餐的信徒，委实要被公认为不合常情。次年秋天，威廉·T·瓦特雷（William T. Vartrey）（利奇菲尔德铁工厂的那位）归返列祖列宗，肯纳斯顿先生便顺理成章地当选，接替他进了教区委员会。肯纳斯顿是真心欢喜，且觉得很有面子。
 
----
-
-			
-
 ===Original===
 
 To the discerning it is easy enough to detect in all this fantastic theorizing the man’s obsessing love of ordered beauty and his abhorrence of slovenliness﻿—of shapelessness﻿—which make his writings so admirable, here alluring him to believe that such ideals must also be cherished by Omnipotence. This poet loved his formal art to the extent of coming to assume it was the purpose and the origin of terrestrial life. Life seemed to him, in short, a God’s chosen form of artistic self-expression; and as a confrère, Kennaston found the result praiseworthy. Even inanimate nature, he sometimes thought, might be a divine experiment in *vers libre*.﻿ ﻿… But neither the justice of Kennaston’s airdrawn surmises, nor their wildness, matters; the point is that they made of him a vestryman who in appearance and speech and actions, and in essential beliefs, differed not at all from his associates in office, who had comfortably acquired their standards by hearsay. So that the moral of his theorizing should be no less obvious than salutary.

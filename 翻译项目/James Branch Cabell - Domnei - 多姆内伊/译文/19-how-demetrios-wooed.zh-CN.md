@@ -140,8 +140,6 @@ Demetrios sneered, his ardours cooled. He said, “I have already told you, my g
 
 德米特里奥斯冷笑一声，热望冷却下来。他说：「我早已告诉过你，我的姑娘，能花钱买到的东西，我不稀罕。」
 
----
-
 ===Original===
 
 In such fashion Melicent abode among these odious persons as a lily which is rooted in mire. She was a prisoner always, and when Demetrios came to Nacumera﻿—which fell about irregularly, for now arose much fighting between the Christians and the pagans﻿—a gem which he uncased, admired, curtly exulted in, and then, jeering at those hot wishes in his heart, locked up untouched when he went back to warfare.

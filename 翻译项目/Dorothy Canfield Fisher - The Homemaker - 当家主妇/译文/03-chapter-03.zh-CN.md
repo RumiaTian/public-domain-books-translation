@@ -62,7 +62,7 @@ Mrs. Merritt now said, lowering her voice, “You know she has a chronic skin t
 “Oh, Doctor doesn’t mean it is anything she could help. He often says that just because you’ve called a thing nervous is no reason for thinking it’s not serious. It’s as real to *them*, he says, as a broken leg.”
 
 ===Chinese===
-“医生什么法子都试过了。忌口。电疗。爱克斯光。药店里各式各样的药膏。哦，不，”她急忙解释，回答屋里某处没说出口的心思，“哦，*不*，可不是那种*见不得人*的毛病！她丈夫这人*挺不错*，就这一点而言。医生觉得，兴许是神经性的，兴许是因为……”
+“医生什么法子都试过了。忌口。电疗。X光。药店里各式各样的药膏。哦，不，”她急忙解释，回答屋里某处没说出口的心思，“哦，*不*，可不是那种*见不得人*的毛病！她丈夫这人*挺不错*，就这一点而言。医生觉得，兴许是神经性的，兴许是因为……”
 
 “神经性的！”玛蒂·法纳姆太太叫起来。“嗐，那是货真价实的皮疹，还流脓流水的。斯蒂芬还是个吃奶的小娃娃那阵子，有一回她背上烂了一块，还是我帮着给她敷的药。神经性的！”
 
@@ -120,8 +120,6 @@ Yes, she was very happy the afternoons when the Guild met.
 
 是啊，公会聚会的那些下午，她总是很快活的。
 
----
-
 ===Original===
 Mr. Prouty usually brought his rosy-gilled face and round collar into the Guild Room before the group broke up and chatted with the ladies over the cup of tea which ended their meetings. He had something on his mind today﻿—that was evident to every one of those married women the instant he stepped into the room. But he did not bring it out at once, making pleasant conversation with the preoccupied dexterity of an elderly clergyman. As he talked, he looked often at Mrs. Knapp’s dark intense face, bent over her work. She never stopped for tea. And when he said in his well-known, colloquial, facetious way, “Ladies, I’ve got a big job for you. Take a brace. I’m going to shoot!” it was towards Mrs. Knapp that he spoke.
 
@@ -152,7 +150,7 @@ The feeble, amateur, fumbling plans which they were beginning to formulate fell 
 
 “只有大城市的教区才敢有这份想头……”
 
-“咱们*真*去想，就办得到！”她说，那口气先把众人震慑住了。她目光灼灼地环视着大家。她就像闯进家禽院里的一只猎隼。“一名访视护士的花费——就算一年一千块吧。”
+“咱们只要*肯试*，就办得到！”她说，那口气先把众人震慑住了。她目光灼灼地环视着大家。她就像闯进家禽院里的一只猎隼。“一名访视护士的花费——就算一年一千块吧。”
 
 ===Original===
 “Oh, more than that!” cried Mr. Prouty.

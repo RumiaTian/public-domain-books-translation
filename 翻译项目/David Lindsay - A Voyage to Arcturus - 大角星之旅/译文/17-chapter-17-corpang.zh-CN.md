@@ -568,7 +568,8 @@ They walked on for above a mile in silence, while Maskull digested what had been
 ===Original===
 Maskull removed it. He found that the line of his brow was smooth and uninterrupted, as it had never yet been since his arrival in Tormance.
 ===Chinese===
-马斯库尔把它解了下来。他发现自己的眉线光滑而完整，自成来到托曼斯以来还不曾如此。
+
+马斯库尔把它解了下来。他发现自己的眉线光滑而完整，自从来到托曼斯以来还不曾如此。
 
 ===Original===
 “How has this come about﻿—and how did you know it?”

@@ -1,4 +1,4 @@
-## VIII The Grey Car’s Round / 八 灰色轿车的巡回
+## VIII The Grey Car’s Round / VIII 灰色轿车的巡回
 
 ===Original===
 The remainder of that day came to French as a sort of anticlimax. He put in a wearisome afternoon’s work with, so far as he could see, no result whatever.
@@ -106,7 +106,7 @@ The third girl, who had been picked up in Tachbrook Street on the previous day, 
 Shortly before three Welland reappeared and walked, precisely as on the previous day, to the tube station at Waterloo. After a momentary hesitation French, on seeing him enter the Harrow train, gave up the chase. He thought he could do better elsewhere.
 
 ===Chinese===
-第三个姑娘——前一天是在塔奇布鲁克街（Tachbrook Street）接的——正在罗切斯特街（Rochester Row）等候，离那里走路不过五分钟。她坐了三分钟的车，在摄政街（Regency Street）下了车。她一走开，哈维便没精打采地跟了上去。随后汽车过了河，在上格兰奇路（Upper Grange Road）停住接第四个姑娘，又是紧挨着砖匠臂（Bricklayers’ Arms）车站。五分钟后，她和皮克福德警士下了车；弗伦奇则小心翼翼地跟着那辆车折回泰特巷，再从那里跟着柯蒂斯·韦兰先生去吃了午饭，然后回到他的事务所。
+第三个姑娘——前一天是在塔奇布鲁克街（Tachbrook Street）接的——正在罗切斯特街（Rochester Row）等候，离那里走路不过五分钟。她坐了三分钟的车，在摄政街（Regency Street）下了车。她一走开，哈维便没精打采地跟了上去。随后汽车过了河，在上格兰奇路（Upper Grange Road）停住接第四个姑娘，又是紧挨着砖瓦匠臂（Bricklayers’ Arms）车站。五分钟后，她和皮克福德警士下了车；弗伦奇则小心翼翼地跟着那辆车折回泰特巷，再从那里跟着柯蒂斯·韦兰先生去吃了午饭，然后回到他的事务所。
 
 快 3 点的时候，韦兰重新露面，同前一天分毫不差地朝滑铁卢的地铁车站走去。弗伦奇踌躇了片刻；看见他上了开往哈罗的列车，便放弃了跟踪。他觉得到别处去能干出更多的名堂。
 

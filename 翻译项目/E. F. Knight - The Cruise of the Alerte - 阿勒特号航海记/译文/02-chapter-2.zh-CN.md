@@ -70,7 +70,8 @@ Notwithstanding this, if one is patient and bides one's opportunity, there are d
 When I visited Trinidad with the *Falcon* I discovered one especially safe landing-place on the lee side of the island, where a natural pier of coral projects into the sea beyond the breakers. I knew that it was possible to effect a landing here ten times to once that this could be done on the more exposed beach of the bay under the Sugarloaf, where the *Aurea* party landed. A considerable and, I believe, perennial stream of water runs down as a cascade into the sea close to my landing-place, and I knew that it would be easy to disembark here a quantity of provisions, and establish a depot to which the working-party in Sugarloaf Bay could repair in the case of their stores falling short and their communication with the vessel being cut off by bad weather. I had myself crossed the lofty mountains which separate this landing-place from the bay under the Sugarloaf, and knew that, though difficult, they were not inaccessible.
 
 ===Chinese===
-我乘「猎鹰号」造访特林达迪时，在岛的背风面发现了一处格外安全的登岸点：一道天然的珊瑚突堤从那里伸出海面，直达碎浪之外。我知道，在这里登岸的成功机会，比在甜面包山下海湾那片更暴露的海滩——「奥雷亚号」一行人登岸的地方——要多上十倍。离我的登岸点不远，有一股水量可观、想来常年不竭的溪水，化作一道瀑布注入海中；我知道在这里卸下相当数量的给养并非难事，还可以设立一个补给站，一旦甜面包山海湾里的工作队给养告罄、又因天气恶劣与船只断了来往，便可到那里去取用。分隔这处登岸点与甜面包山海湾的那几座高山，我自己也曾翻越过，知道它们虽然难走，却并非到不了。
+
+我乘「猎鹰号」造访特林达迪时，在岛的背风面发现了一处格外安全的登岸点：一道天然的珊瑚突堤从那里伸出海面，直达碎浪之外。我知道，在这里登岸的成功机会，比在糖面包山下海湾那片更暴露的海滩——「奥雷亚号」一行人登岸的地方——要多上十倍。离我的登岸点不远，有一股水量可观、想来常年不竭的溪水，化作一道瀑布注入海中；我知道在这里卸下相当数量的给养并非难事，还可以设立一个补给站，一旦糖面包山海湾里的工作队给养告罄、又因天气恶劣与船只断了来往，便可到那里去取用。分隔这处登岸点与糖面包山海湾的那几座高山，我自己也曾翻越过，知道它们虽然难走，却并非到不了。
 
 ===Original===
 My negotiations with Mr. A﻿—﻿— terminated in his furnishing me with the bearings of the hidden treasure, and handing over to me the copy of the pirate’s plan of the island, which the *Aurea* people had taken with them. This plan merely indicated the safest landing-place in the bay.

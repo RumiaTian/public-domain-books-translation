@@ -1,4 +1,4 @@
-## IV The League’s Warning / 四、联盟的警告
+## IV The League’s Warning / 第四章 联盟的警告
 
 ===Original===
 The team to play in any match was always put upon the notice-board at the foot of the stairs in the senior block a day before the date of the fixture. Both first and second fifteens had matches on the Thursday of this week. The second were playing a team brought down by an old Wrykinian. The first had a scratch game.

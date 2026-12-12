@@ -56,8 +56,6 @@ Of New York Louis saw but little; and when Grandpa said it was here they landed 
 ===Chinese===
 纽约，路易斯所见无几；当外祖父说，当年他携全家从日内瓦（Geneva）来美，就是在纽约上的岸，路易斯对这讯息充耳不闻，甚至没有问一句他们究竟是何时、又为何迁往波士顿。外祖父为这份冷漠感到刺痛。眼前是这孩子，他珍爱的外孙，十四年的生命已被鲜活的际遇、活跃的思绪、梦想、谜团、预言式的直觉和粗拙而勤勉的实务填得满满溢出，一切交织混杂；眼前是这孩子，懵懂无知，天真得近乎愚钝，对沸腾人世的沧桑与愚行漠不关心。他为横亘在两人之间的鸿沟打了个寒噤。因为外祖父深知，一个人的生命，若能被旁人知晓并记录，从摇篮到迟暮原原本本、一气呵成地讲述出来，那样一个全然真实的故事蕴含着何等深远的意义。他知道，人类命运与际遇之谜的钥匙，就包裹着、失落在这一个个活过却未被记录的故事里。他也知道，路易斯此刻正以无知偿付着受庇护生活的代价。随后他告诉路易斯另一个秘密：他们将乘一艘法尔里弗（Fall River）航线的船走，纵贯长岛海峡（Long Island Sound）。就这样，路易斯在重焕的欢欣与狂喜中，完成了他生平第一次在咸海上的长途航行。而后如期而至的，是波士顿、韦克菲尔德（Wakefield），和这段罗曼蒂克旅程的终点。
 
----
-
 ===Original===
 Louis still had time to brush up rapidly for the high school examinations. He had chosen the English High rather than the Latin High. He was accustomed to thinking and acting for himself, seldom asking advice. His thoughts in mass were directed ever toward his chosen career; and he believed that the study of Latin would be a waste of time for him; the time element was present always as a concomitant of his ambitions. He wished always to advance in the shortest time compatible with sure results. He had no objection to Latin as such, but believed its study suitable only to those who might have use for it in afterlife. He had a keen gift for separating out what he deemed essential for himself.
 
@@ -212,8 +210,6 @@ Thus with great skill he made of Louis a compacted personality, ready to act on 
 
 就这样，他以高超的手段把路易斯锤炼成一个凝实的性格，随时能够凭自己的主动，以聪明而有目的的方式行动。路易斯吸纳的容量、器重纪律的程度，恰如摩西·伍尔森传授的容量与程度；而路易斯并不是一个光芒四射、锋芒外露的学生。他在班里名次靠前，这就够了。他的目的不是输出，而是领受，是获取。他娴于倾听的艺术，因而心绪颇为沉静。他的目标是把摩西·伍尔森身上的宝物一盎司不剩地全数汲取。然而对摩西·伍尔森——对这位教习、这个人——他既不觉得爱，也不觉得亲昵；而教习对他的感觉，多半也相差无几。他对这个人怀有的是浩大的仰慕，他感觉得到他那炽烈而挥霍的个性的力量与活力。教习多半并不真正知道，他从头到尾为这男孩所做的一切意味着什么，可路易斯知道；于是一种日渐累积的回馈渐渐涌上他心头，到最后，当他充分认识到这份馈赠的性质时，它迸发为一股义务感与感激之情，那样由衷，那样深刻，以至经年累月始终不渝地留驻在他身上。天下的教师或许有过一位又一位，但对路易斯·沙利文来说，有过、也可能只有一位。而此刻，他以这过分孱弱的言语，献上这一枚凭证、这一份纪念，献给那位早已逝去的**唯一**。
 
----
-
 ===Original===
 Meanwhile a cloud no bigger than a man’s hand arose into the clear blue above the horizon of Henri List’s placid life. Early in 1871 Anna List, his wife, his prop, his anchor, his life’s mainstay, was taken with her first and last illness. Louis was forbidden her room. All was quiet; furtive comings and goings; whispered anxious words. The cloud arose, darkened the world and passed on. One morning, it was told that he, Louis, might see her. He went directly to her room, opened the door, and entered. The white shades were down and all was light within. On the bed he saw extended an object fully covered by a sheet. He advanced, drew aside the sheet, rashly pressed his lips upon the cold forehead, drew back as though stung.
 
@@ -296,8 +292,6 @@ Never before had Louis seen what Death, the cloud no bigger than a man’s hand,
 ===Chinese===
 路易斯从未见过死亡——那朵不过手掌大小的云——从头顶掠过并消逝之后，留下的东西。
 
----
-
 ===Original===
 An upright white marble slab, in the cemetery, at the point of the promontory that juts into Lake Quannapowitt, says to the stranger wandering therein, that **Anna**, wife of Henri List died 2 April, 1871, aged sixty-six years.
 
@@ -315,8 +309,6 @@ Thus near the peach tree in full bloom, Louis’s tortured mind was stilled. He 
 
 ===Chinese===
 就这样，在那株盛开的桃树旁，路易斯受折磨的心安静了下来。他把死亡当作一场消散来接受，把生命当作万力之力来接受。的确，当他站在他的朋友近旁，深情地环顾四周、透过那看不见的苍穹仰望时，仿佛这伟大的力量——生命——正借着春之歌，以姿态与言说，把一道灼灼的虹安放在那朵行将逝去的云里，作为一纸圣约的信物，唯有目光纯净的人方能看见。而他也确实觉得一清二楚：这朵心里燃着灼灼彩虹的云，尽可以永远矗立着，作为生命、人的骄傲的精神与大地之间一纸圣约之信物的象征。路易斯就这样做着梦。这时仿佛有一个细小的声音自远方传来，说道：「人若非做梦不可，就让这梦是一场幸福的梦吧。」
-
----
 
 ===Original===
 For the second time the house of Henri List had collapsed and gone down. This time in fragments. Soon the farm was sold. Julia, she of flaming hair, bewitching fairy tales, and temper of Iseult, cook and companion for nine long years, vanished in turn; Julius, the son, now twenty-five, offered a place, “in Philadelphia,” went there; his father followed.

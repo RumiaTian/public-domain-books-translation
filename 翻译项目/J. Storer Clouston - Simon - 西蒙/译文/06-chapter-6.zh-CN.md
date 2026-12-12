@@ -90,7 +90,7 @@ She thought she had been in bed about an hour, though the time passed so slowly 
 Had the intruder come through or gone away? And could it only be the master, doing this curious thing, or was it someone—or something—else? Dreadful minutes passed, but there was not a sound of anyone moving in the back passage, or the kitchen, and then in the distance she could hear the grating noise of the front door being opened and the rush of wind that accompanied it. It was closed sharply in a moment and she could catch the sound of steps in the hall and the master’s voice making some remark. Another voice replied, gruff and muffled and indistinct, and then again the master spoke. Evidently the late caller had arrived, and a moment later she heard the library door shut, and it was plain that he and Mr. Rattar were closeted there.
 
 ===Chinese===
-她和厨娘同住一间寝室。屋子相当宽敞，摆着两张床，连同厨房和其他后屋一起，靠大厅尽头的一扇门，同宅子的前半截隔离开来。不出十分钟，厨娘便睡熟了。风声不住地呜呜呼啸，玛丽却能听见她粗重的鼾息，一颗高地人的心把她羡慕得不行。要是在她自己那道山谷里，人们准能懂得她此刻的心情；可在这儿，她不敢吐露，生怕招人笑话。那是一种多么飘忽而无以名状的感觉，一种第六感，警告她事态不妙；空气里头有**某种**东西。睁着眼躺的时间越久，她越确信有祸事在暗中酝酿；可它会是什么模样呢？这座安静体面的宅子，一切都进行得同往常分毫不差；凡是旁人会看作要紧的事，无一不照常运转。她留意到的那些小节，在有见识的人眼里，不过是可笑的琐屑罢了。这一点，她同他们一样清楚。
+她和厨娘同住一间寝室。屋子相当宽敞，摆着两张床，连同厨房和其他后屋一起，靠大厅尽头的一扇门，同宅子的前半截隔离开来。不出十分钟，厨娘便睡熟了。风声不住地呜呜呼啸，玛丽却能听见她粗重的鼾息，一颗高地人的心把她羡慕得不行。要是在她自己那道山谷里，人们准能懂得她此刻的心情；可在这儿，她不敢吐露，生怕招人笑话。那是一种多么飘忽而无以名状的感觉，一种第六感，警告她事态不妙；空气里头有*某种*东西。睁着眼躺的时间越久，她越确信有祸事在暗中酝酿；可它会是什么模样呢？这座安静体面的宅子，一切都进行得同往常分毫不差；凡是旁人会看作要紧的事，无一不照常运转。她留意到的那些小节，在有见识的人眼里，不过是可笑的琐屑罢了。这一点，她同他们一样清楚。
 
 她估摸自己上床约莫一个钟头了——虽说时间过得那样慢，兴许还不到——忽听得大厅通后屋的那扇门开了，声音轻缓，却分外清晰。那门像是敞着停了将近一分钟，仿佛有人立在那儿侧耳细听。她微微一动，床架咯吱一响；随即，那门又同开时一样轻缓地掩上了。
 

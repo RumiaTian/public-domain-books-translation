@@ -76,13 +76,14 @@ A trim girl in a mob cap brought more candles, and dropped a shy curtsey to the 
 
 My lady’s brother gave his three-cornered hat into his servant’s keeping, and struggled out of his greatcoat. He was much of his sister’s height, a little taller perhaps, and like enough to her in appearance. His hair was of a darker brown, confined demurely at the neck by a black ribbon; and his eyes showed more grey than blue in the candlelight. Young he seemed, for his cheek was innocent of all but the faintest down; but he had a square shoulder, and a good chin, rounded, but purposeful enough. The landlord, following him into the coffee-room, was profuse in apologies and obeisances, for he recognised a member of the Quality. The lady wore a fine silk gown, and Mr. Merriot a modish coat of brown velvet, with gold lacing, and a quantity of Mechlin lace at his throat and wrists. A pretty pair, in all, with the easy ways of the Quality, and a humorous look about the eyes that made them much alike. The landlord began to talk of capons and his best burgundy, and was sent off to produce them.
 ===Chinese===
+
 裙裾窸窣一响。小姐一手搭在仆人肩头，从马车上下来。「咖啡室也行，随便哪间都行，只要让我出得这场湿雨！」她叫道，身后跟着她的护驾骑士，一阵风似的进了客栈。
 
 他们径直走进一间宽绰舒适的屋子。一张桌子已经摆好，壁炉里柴火正旺。一道门通往后头的过道，楼梯就打那儿陡陡地升上去；另一道门开在一侧，通向酒室。
 
 一个戴家常软帽的利落姑娘又送来几支蜡烛，羞怯地朝小姐屈膝行了个礼。「劳驾，小姐，要不要我伺候您把斗篷解下来？小姐您的贴身女仆呢……？」
 
-「唉，那丫头没跟了我来！」凯特小姐哀声道。「把斗篷送到我房里去吧，孩子。好啦！」她把兜帽从头上褪下，解开颈间的系带。斗篷交到女仆手里；小姐身上露出一袭蓝色塔夫绸裙，在宽大的裙撑上铺展开来。她那头浅金色的卷发理作 *en demie toilette*（半盛妆）的式样，不施发粉，间间编着一条蓝缎带，另放两绺卷发垂在肩头。女仆只觉这位小姐俊俏得出奇，又屈了屈膝，这才抱着斗篷退了出去。
+「唉，那丫头没跟了我来！」凯特小姐哀声道。「把斗篷送到我房里去吧，孩子。好啦！」她把兜帽从头上褪下，解开颈间的系带。斗篷交到女仆手里；小姐身上露出一袭蓝色塔夫绸裙，在宽大的裙撑上铺展开来。她那头浅金色的卷发理作 *en demie toilette*（半盛妆）的式样，不施发粉，其间编着一条蓝缎带，另放两绺卷发垂在肩头。女仆只觉这位小姐俊俏得出奇，又屈了屈膝，这才抱着斗篷退了出去。
 
 小姐的弟弟把三角帽交给自家仆人保管，费劲地脱下大衣。他同妹妹身量相仿，兴许还略高些，相貌也与她颇为相像。他的头发是较深的棕色，端端正正用一根黑缎带束在颈后；烛光之下，他的眼睛里灰多过于蓝。他看着年轻，只因脸颊上除了一层淡淡的绒毛再无其他；但他肩膀方正，下巴也不坏，圆圆的，却透着果决。店主跟着他走进咖啡室，赔罪与打躬作揖没个完，因为他认出了这是上流社会的一位人物。小姐穿一身精美的丝绸长裙，梅里奥特（Merriot）先生则是一件时兴的棕色天鹅绒外衣，缀着金线镶边，领口和腕间衬着大量的梅克林花边（Mechlin lace）。总而言之，是漂亮的一对儿，举手投足都带着上流人物的从容自若，眼梢那一点谐谑的神气，使他们像到了一处。店主开口大谈他的阉鸡和顶好的勃艮第酒，随即被打发下去端上来。
 
@@ -354,7 +355,8 @@ John jerked a thumb over his shoulder.
 
 “It is, John,” said Mr. Merriot serenely. “Tell that ostler that I want a horse saddled on the instant. One of our own, if need be. I shall set the dear gentleman after you, John. God speed you.”
 ===Chinese===
-「套上了，随时能走。那几位伙计都在酒室里——经了这场『大火』，他们正烘干衣裳呢。有个马夫守在马头前。」
+
+「套上了，随时能走。那几位伙计都在酒室里——经了这场『大火』，他们都渴坏了。有个马夫守在马头前。」
 
 「我不要那马夫守在那儿。」梅里奥特先生说。「把马车赶过斯蒂尔顿（Stilton），约翰，找个那先生一时半会儿找不着的地方藏起来。」
 
@@ -507,7 +509,8 @@ Mr. Markham seemed undecided. “It’s no business of yours,” he said savage
 
 Mr. Markham said something between his teeth at which mine host cast a horrified glance at Miss Merriot. The lady appeared to be unmoved. “Saddle me a horse at once! Where’s my hat?”
 ===Chinese===
-梅里奥特先生捻鼻烟的动作停住了。「您说什么，先生？」他颇为诧异地问。「一位小姐坐您的驿车走了，还带着我一起？我不明白您的话，先生。那位小姐是谁，她为什么要这样走掉？哎呀，这可失礼得很，我抗议。」
+
+梅里奥特先生捻鼻烟的动作停住了。「您说什么，先生？」他颇为诧异地问。「一位小姐坐您的驿车走了，还说这事里有我一份？我不明白您的话，先生。那位小姐是谁，她为什么要这样走掉？哎呀，这可失礼得很，我抗议。」
 
 马卡姆先生显得举棋不定。「这不关你的事。」他凶狠地说。「可要叫我查出是你干的。——马车往哪边去了？」
 
@@ -545,7 +548,7 @@ Miss Merriot came out to lay a hand on her brother’s shoulder. “The dear gen
 
 梅里奥特小姐走出来，把一只手搭上弟弟的肩头。「这位亲爱的先生！」她品评道。「很好，孩子，可下一步呢？」
 
-## II Arrival of a Large Gentleman / II 大个子绅士驾到
+## II Arrival of a Large Gentleman / II 大块头绅士驾到
 
 ===Original===
 Brother and sister went back into the coffee-room. As they entered by one door a little figure tiptoed in at the other, and stood poised on one toe as if for flight. “Has he gone?” breathed Miss Letitia.
@@ -699,9 +702,10 @@ Mr. Merriot stood by her chair, and took snuff. The door opened to admit a larg
 
 “Oh, are you jealous?” he retorted.
 ===Chinese===
+
 梅里奥特小姐朝她哥哥抛去一个滑稽的眼色。「这下您的愿望可算成真了，孩子。咱们个个都等得心急呢，莱蒂。」
 
-梅里奥特先生站在她椅子旁边，嗅了一撮鼻烟。房门开了，进来一位大个子绅士，步态极为从容。
+梅里奥特先生站在她椅子旁边，嗅了一撮鼻烟。房门开了，进来一位大块头绅士，步态极为从容。
 
 「老天，好一尊庞然大物！」梅里奥特小姐说，这话只说给她哥哥的耳朵听。
 
@@ -714,11 +718,12 @@ The large gentleman paused on the threshold and put up his quizzing-glass, throu
 
 “La, my dear, how can you say so?” marvelled Miss Merriot, seeing the large gentleman’s grey eyes calm and bored. She rose with an air, and swept a curtsey. The gentleman must not be allowed to dominate the room thus. It seemed he had the way of it. “Make your leg, child,” she threw over her shoulder at Peter. “We are under observation.”
 ===Chinese===
-大个子绅士在门槛上站定，举起单片眼镜，透过镜片不动声色地把房间环视了一遍。他确实是个大块头绅士，肩膀魁伟，一条腿也漂亮。他往屋里一站，简直要把整个房间都占满了；他分明自有一股威仪，也自有一种气性。他戴一顶素棕色的系带假发，帽子挟在腋下，大衣褶缝间露出半截剑柄，手里则拄着一根手杖。
+
+大块头绅士在门槛上站定，举起单片眼镜，透过镜片不动声色地把房间环视了一遍。他确实是个大块头绅士，肩膀魁伟，一条腿也漂亮。他往屋里一站，简直要把整个房间都占满了；他分明自有一股威仪，也自有一种气性。他戴一顶素棕色的系带假发，帽子挟在腋下，大衣褶缝间露出半截剑柄，手里则拄着一根手杖。
 
 「这位绅士像是动气了。」梅里奥特先生喃喃道，眼睛瞧着来客嘴角和方正下颌上的那几道纹路。
 
-「嗳呀，亲爱的，你怎么能这么说？」梅里奥特小姐惊叹道，她分明看见大个子绅士那双灰眼睛又平静又倦怠。她仪态万方地起身，深深行了一个屈膝礼。总不能任由这位绅士这般镇住全场吧。他瞧上去还真有这份本事。「行个礼吧，孩子。」她扭头朝彼得抛下一句，「人家正打量着咱们呢。」
+「嗳呀，亲爱的，你怎么能这么说？」梅里奥特小姐惊叹道，她分明看见大块头绅士那双灰眼睛又平静又倦怠。她仪态万方地起身，深深行了一个屈膝礼。总不能任由这位绅士这般镇住全场吧。他瞧上去还真有这份本事。「行个礼吧，孩子。」她扭头朝彼得抛下一句，「人家正打量着咱们呢。」
 
 ===Original===
 The sternness about Sir Anthony’s mouth vanished. He smiled and showed a row of very even white teeth. He bowed with easy grace. “Madam, your most obedient! Sir, yours!”
@@ -767,9 +772,10 @@ Mr. Merriot looked down at his sister something quizzically. “My dear, I ecli
 
 Mr. Merriot looked meditatively at that square handsome face. “I wonder why?” he said, for he knew his John.
 ===Chinese===
+
 格雷森小姐忘了端矜持。「托尼，那可太精彩了！他的剑转眼间就出了鞘，我还当他要把那个讨厌的马卡姆扎个透心凉呢，可就在刺激得没法形容的当口，剑尖仿佛一道闪光向上撩起，剑柄正正磕在马卡姆的下巴上。」她攥起一只小拳头，朝自己俏丽的下巴比划了一下。「他像块石头似的直挺挺栽了下去。」她煞有介事地收了尾。她的目光落到炉边的梅里奥特小姐身上。「梅里奥特小姐也出色极了，托尼，她还假装晕倒在马卡姆怀里呢。」
 
-梅里奥特先生颇为揶揄地低头看了看自己的妹妹。「亲爱的，我把你比下去啦。」他喃喃道。他又转向安东尼爵士。「我们就这样悼念那位去了的求婚人。对了，你在哪儿找到我家约翰（John）的？」他开始斟酒，把其中一杯递给大个子绅士。
+梅里奥特先生颇为揶揄地低头看了看自己的妹妹。「亲爱的，我把你比下去啦。」他喃喃道。他又转向安东尼爵士。「我们就这样悼念那位去了的求婚人。对了，你在哪儿找到我家约翰（John）的？」他开始斟酒，把其中一杯递给大块头绅士。
 
 「在斯蒂尔顿（Stilton）。」安东尼爵士答道，「就在我见到我那位朋友马卡姆先生之前。他正忙着把一辆马车和几匹马藏起来，那——呃——引起了我的疑心。我略加劝诱，他便向我吐露了实情。」
 
@@ -786,9 +792,10 @@ There came a laugh from Miss Merriot. “I begin to have a kindness for the larg
 
 “I am almost persuaded that he did,” said Sir Anthony.
 ===Chinese===
+
 一个格外动人的笑意在安东尼爵士脸上一掠而过。「想必是拜我风度的魅力所赐，先生。」他说。
 
-梅里奥特小姐发出一阵笑。「我开始对这位大个子绅士生出好感来了。」她对满屋子的人说道，「这么说，您还见到了那位亲爱透顶的马卡姆先生喽，先生？」
+梅里奥特小姐发出一阵笑。「我开始对这位大块头绅士生出好感来了。」她对满屋子的人说道，「这么说，您还见到了那位亲爱透顶的马卡姆先生喽，先生？」
 
 「算不上，小姐。我倒情愿说，我是看见那位亲爱透顶的马卡姆先生裹在一团——泥浆里，从我身边一掠而过的。」
 
@@ -805,11 +812,12 @@ Miss Merriot looked at Miss Grayson. “Why, child, I like the large gentleman, 
 
 “So far I have not had the time, madam, but I have reason to hope the landlord is preparing dinner for me at this moment.”
 ===Chinese===
+
 「那依我看，他是不打算回来喽？」梅里奥特小姐心照不宣地挑起一道眉。
 
 「我看是不会回来了，小姐。」安东尼爵士心平气和地说。
 
-梅里奥特小姐看向格雷森小姐。「嗳，孩子，说真的，我喜欢上这位大个子绅士了。」她说，「请问，先生，您用晚饭了吗？」
+梅里奥特小姐看向格雷森小姐。「嗳，孩子，说真的，我喜欢上这位大块头绅士了。」她说，「请问，先生，您用晚饭了吗？」
 
 「到眼下还没腾出工夫呢，小姐，不过我有理由指望，店主这会儿正在替我备晚饭。」
 
@@ -941,7 +949,8 @@ Mr. Merriot raised his eyes. “I believe I would not choose to cross him,” h
 
 Miss Merriot began to laugh. “Be a man, my Peter, I implore you.”
 ===Chinese===
-梅里奥特小姐（Miss Merriot）听见门上轻轻一阵搔挠，扬声唤道「进来！」。梅里奥特先生（Mr. Merriot）走进这间大卧房，径直走到凯特（Kate）伫立的壁炉边。梅里奥特先生朝凯特挑起一道眉毛，说道：——「怎么样，亲爱的，你同她吻别道过晚安了么？」
+
+梅里奥特小姐（Miss Merriot）听见门上轻轻一阵搔挠，扬声唤道「进来！」。梅里奥特先生（Mr. Merriot）走进这间大卧房，径直走到凯特（Kate）伫立的壁炉边。梅里奥特先生朝凯特挑起一道眉毛，说道：「怎么样，亲爱的，你同她吻别道过晚安了么？」
 
 梅里奥特小姐踢掉鞋子，照样回敬。「怎么，你这就同那位大块头绅士分手了？」
 
@@ -952,6 +961,7 @@ Miss Merriot began to laugh. “Be a man, my Peter, I implore you.”
 梅里奥特先生抬起眼来。「我想，我是不愿去同他作对的。」这话答非所问。「可我信得过他。」
 
 梅里奥特小姐笑了起来。「拿出男子汉气概来吧，我的彼得（Peter），我恳求你了。」
+
 ===Original===
 “Alack!” sighed Mr. Merriot, “I feel all a woman.”
 
@@ -989,17 +999,19 @@ French, German, Jacobite﻿—it was all one to Prudence. But this England was d
 
 She remarked on it to Robin next morning, before their departure for London.
 ===Chinese===
+
 「说实话，要配我这副身量，还真得有一头猛犸不可。」普鲁登丝（Prudence）小姐说，「罗宾，你呢，千万要梦见你的小不点儿啊。」
 
 她哼着一支旧歌的片段走开了。她看得分明，弟弟对翌日之事蹙着眉头；可她自有一种同她身量相得益彰的恬静，只用平静无扰的双眼打量着她的世界。
 
-实情是，她对悬危的处境早已习惯得太深，不会轻易惊惶；对同罗宾互换人格这档子事，她也照样习惯得太深，断不会为眼下的处境犯难。她对自己的机敏怀有信心；机敏万一靠她不住，她便只得带着几分无可奈何，倚仗老父的那份奇巧。踏着老先生披荆斩棘开出的小路走的人，不可能不对这位绅士的狡黠生出敬佩。普鲁登丝看他，怀着亲情，也带着几分讥诮。她笑着承认他这个人无法参透，但这并不叫她不安。她随他的笛声起舞，不过据信她身上缺少那种冒险精神。罗宾呢，对父亲偏要裹在自己身上的那团神秘，尽可以怨气冲天；可罗宾过的是起伏无常的生涯，一身小鬼似的亡命胆气，闯下的乱子比老先生设计的还多。何况他打量这个世界，还带着一股普鲁登丝所欠缺的郑重。他有他的热忱，在他眼里，人生绝不止是普鲁登丝所以为的那一场逗趣的彩戏。
+实情是，她对悬危的处境早已习惯得太深，不会轻易惊惶；对同罗宾互换人格这档子事，她也照样习惯得太深，断不会为眼下的处境犯难。她对自己的机敏怀有信心；机敏万一靠不住，她便只得带着几分无可奈何，倚仗老父的那份奇巧。踏着老先生披荆斩棘开出的小路走的人，不可能不对这位绅士的狡黠生出敬佩。普鲁登丝看他，怀着亲情，也带着几分讥诮。她笑着承认他这个人无法参透，但这并不叫她不安。她随他的笛声起舞，不过据信她身上缺少那种冒险精神。罗宾呢，对父亲偏要裹在自己身上的那团神秘，尽可以怨气冲天；可罗宾过的是起伏无常的生涯，一身小鬼似的亡命胆气，闯下的乱子比老先生设计的还多。何况他打量这个世界，还带着一股普鲁登丝所欠缺的郑重。他有他的热忱，在他眼里，人生绝不止是普鲁登丝所以为的那一场逗趣的彩戏。
 
 他似乎把最近这桩倒霉的冒险记挂在心上了。诚然，他比姐姐离它更近，看得更真切。她想，正因他的性子，他才会对一桩只怀着冒险精神、又奉父命才参与的事业热切起来。她记得卡洛登（Culloden）战罢，在珀斯（Perth）的老宅里，他把头伏在她膝上哭过——哭得怒火中烧、肝肠寸断，随即咒骂着抹去眼泪，发誓说他恨透了注定败亡的事业。在普鲁登丝看来，斯图亚特家的查理（Stewart Charles）也好，德国佬乔治（German George）也罢，谁坐上王座都无关痛痒；把英雄做派刨开不算，她疑心老父也怀着一样的漠然。他们被卷进这场叛乱，为的是——天晓得什么事业；不等他们回过神来，就已经缠进它的罗网。科尔尼先生（Mr. Colney）就是这样的路数。他发表一篇漂亮演说，他们便俨然都成了詹姆士党人（Jacobite）。一年之前，他们在佛罗伦萨（Florence）做着彻头彻尾的法国人；再往前，是法兰克福（Frankfort）的一家赌场，其东主忽一日卷起儿子女儿，掳去染指萨克斯先生（M. de Saxe）调制的一块馅饼。
 
-法国人、德国人、詹姆士党人——对普鲁登丝全都一样。可这个英格兰却不同。她对它生出了一份喜爱，觉得它像家一样亲切。毫无疑问，这是她天性中的母性使然——那位高大、美丽、笑吟吟的女人，在罗宾还是个孩童时，就死在了迪耶普（Dieppe）。
+法国人、德国人、詹姆士党人——对普鲁登丝全都一样。可这个英格兰却不同。她对它生出了一份喜爱，觉得它像家一样亲切。毫无疑问，这是她身上随了母亲的那股血性使然——那位高大、美丽、笑吟吟的女人，在罗宾还是个孩童时，就死在了迪耶普（Dieppe）。
 
 次日清晨动身赴伦敦之前，她把这话说给了罗宾听。
+
 ===Original===
 Robin laughed at her; he was busy with the painting of his face. “Lord, my dear, you’re the very picture of English solidity,” he said. “Do you ride with the mountain?”
 
@@ -1205,17 +1217,19 @@ Robin sailed up to her and swept a practised curtsey. “Your memory fails you, 
 
 She gave his arm a playful slap. “*My* memory, *alors*! No, no, m’sieur, you are not yet large enough to be mademoiselle.”
 ===Chinese===
+
 「他平安无事——在法国。」罗宾简短地说。
 
 「可怜的年轻人！那 *bon papa* 呢？他上哪儿去了？」
 
 「老天，夫人，这还用得着问我们？」普鲁登丝笑道，「兴许在法国，兴许还在苏格兰。谁说得准呢？」
 
-门开了，小听差把胖玛尔特让进来，她手里端着托盘。这女人简直是位巨人，腰围惊人身，一张满月似的圆脸上，笑容仿佛漫过整个脸盘。像她的女主人一样，她把两位来客挨个儿打量，忽然被逗得大笑起来，笑得浑身像团果冻直颤。托盘放下了；她双手一合，喘着气道：「哦，啦啦！竟能亲眼瞧见这小小的 *monsieur habillé en dame*！」
+门开了，小听差把胖玛尔特让进来，她手里端着托盘。这女人简直是位巨人，腰围惊人，一张满月似的圆脸上，笑容仿佛漫过整个脸盘。像她的女主人一样，她把两位来客挨个儿打量，忽然被逗得大笑起来，笑得浑身像团果冻直颤。托盘放下了；她双手一合，喘着气道：「哦，啦啦！竟能亲眼瞧见这小小的 *monsieur habillé en dame*！」
 
 罗宾款款地飘然上前，行了一个演练娴熟的屈膝礼。「你的记性靠不住了，玛尔特。看我——普鲁登丝！」
 
 她顽皮地拍了一下他的胳膊。「*我的*记性，*alors*！不，不，m'sieur，您这身量还没大到能当 mademoiselle 的份上呢。」
+
 ===Original===
 “Oh, unkind!” Robin lamented, and kissed her roundly.
 
@@ -1267,13 +1281,14 @@ She was off without awaiting the reply, on to another subject. Conversationally 
 They sat alone at the dinner-table; the lackeys had withdrawn, and even the little black page had been sent away. Prudence answered my lady, since Robin sat silent. “Oh, believe me, ma’am, we ask ourselves! The old gentleman had a maggot in his brain belike. A beau geste, I am persuaded; nothing else.”
 
 ===Chinese===
+
 如今她安居在阿灵顿街（Arlington Street）的宅子里：有胖玛尔特（Marthe）照看她，有时兴规矩定下的一只猴子蹲在裙褶里，还有一个黑人小听差替她跑腿。她待客极尽奢靡，相识众多，此外还有小小一队爱慕者。
 
 「您明白吗，这些英国人把我当成一件奇人异士看待，」她向普鲁登丝（Prudence）扬声道。「我一炮而红，*parole d’honneur*！」
 
 她不等回答便又飞走了，扑向另一个话题。谈吐之间她像只蝴蝶，忽东忽西，四处翩跹。关于新近的那些处决，她有许多话可说：惊骇中双手高高扬起，嘴里迸出几句辛辣的法语感叹。她提起坎伯兰公爵殿下（his Grace of Cumberland），言语间毫无恭维；听到他那难听的绰号，她发出一串轻快的笑声，可一想到这绰号是怎么挣来的，转眼便双眼盈泪。血！英格兰非要血气熏天不可！她打了个寒噤。但决不能再有处决了：这是定了的：起义也不许再有。那一切全是愚蠢；愚不可及的愚蠢。*Peste*，梅里奥特家（Merriot）怎么会上了一条这般凄凉的苦役船？……
 
-他们单独坐在餐桌旁；仆役们已经退下，连那个黑人小听差也被打发开了。罗宾（Robin）闷声不响，便由普鲁登丝回答夫人。「哦，请相信我，夫人，我们自己也在纳闷呢！老爷子脑子里怕是钻了蛆虫。依我看，那不过是为着摆一记漂亮的手势；仅此而已。」
+他们单独坐在餐桌旁；仆役们已经退下，连那个黑人小听差也被打发开了。罗宾（Robin）闷声不响，便由普鲁登丝回答夫人。「哦，请相信我，夫人，我们自己也在纳闷呢！老先生脑子里怕是钻了蛆虫。依我看，那不过是为着摆一记漂亮的手势；仅此而已。」
 
 ===Original===
 “But stupid, my child, stupid! There was never a hope. Moreover, we do very well with little fierce George. Bah, why plunge all in disorder for a pretty princeling?”
@@ -1321,13 +1336,14 @@ Robin made a face at his sister. “The creature must needs play the mother to m
 “Madam, behold my little mentor!” Prudence retorted. “Give you my word I have my scoldings from him, and not the old gentleman. ’Tis a waspish tongue, egad.”
 
 ===Chinese===
+
 他姐姐的平静一时间被搅起了涟漪。她带着几分忧虑朝夫人望去，夫人忙向她俯过身来，拍了拍她的手。
 
 「啊，这话别再提了！*Au fond*，你们英国人骨子里不喜欢看血流成河。人人都觉得血已经流得够了：风向转了。蛰伏着别动，一切自会平息。这一点我有把握——*moi qui te parle*！」
 
-罗宾朝姐姐做了个鬼脸。「这位夫人偏要给我当起母亲来，太太。」
+罗宾朝姐姐做了个鬼脸。「这丫头偏要给我当起母亲来，夫人。」
 
-「太太，您瞧瞧我这位小导师！」普鲁登丝回敬道。「我向您担保，吃训斥的是我——训我的是他，倒不是老爷子。那张嘴可真黄蜂似的毒，天哪。」
+「夫人，您瞧瞧我这位小导师！」普鲁登丝回敬道。「我向您担保，吃训斥的是我——训我的是他，倒不是老先生。那张嘴可真黄蜂似的毒，天哪。」
 
 ===Original===
 Talk ran awhile then on the vagaries of Mr. Colney. My lady must needs speculate upon his whereabouts; his dutiful children could not permit themselves to indulge in the optimism of hazarding a guess. Sufficient for them that he had named London as a meeting-place: wherefor behold them here, in all obedience.
@@ -1339,11 +1355,12 @@ It was Robin who said with a laugh:﻿—“Lud, ma’am, and did you ever know 
 My lady reflected on the likelihood of this, but it was evident that she continued to feel some trepidation at the thought of *ce cher* Robert coming to London, which was, in fact, the lion’s den.
 
 ===Chinese===
+
 随后话题转到科尔尼先生（Mr. Colney）的古怪行径上，谈了好一阵。夫人免不得要揣测他如今身在何方；他那对孝顺儿女却不敢纵容自己，乐观到贸然瞎猜的地步。他既指定了伦敦作会合之地，他们于愿已足：瞧，他们便百依百顺地来了。
 
 夫人连声叫忧；普鲁登丝嗑开一颗坚果。夫人急欲知道科尔尼先生在前番叛乱里干的究竟是哪一路营生；她的追问只换来一道戏谑扬起的眉毛和半个耸肩。*Eh bien*，那么，他现身京城可保无事么？他岂不是分明在北方出过十足的风头？
 
-倒是罗宾笑着开了口：——「老天，夫人，您几时见过他不出风头？他干的向来是暗地里的勾当，东一趟西一趟——依我看，是个居中传话的角色。谁了解他些什么？什么也不了解！可我敢拿我最后一枚几尼打赌，他的行踪掩盖得滴水不漏。」
+倒是罗宾笑着开了口：「老天，夫人，您几时见过他不出风头？他干的向来是暗地里的勾当，东一趟西一趟——依我看，是个居中传话的角色。谁了解他些什么？什么也不了解！可我敢拿我最后一枚几尼打赌，他的行踪掩盖得滴水不漏。」
 
 夫人思忖着这话有几分可信，但显然，一想到*ce cher*罗伯特（Robert）要来伦敦——那可是狮穴虎窟——她心头依旧忐忑难安。
 
@@ -1357,11 +1374,12 @@ Prudence smiled. “My lady, he has very often informed us that ‘I contrive’
 “Oh, one of your old families. They are Viscounts of Barham these many years, you must know. The last one died some few months since, and the new one is only some cousin, I think, of name Rensley.”
 
 ===Chinese===
+
 普鲁登丝微微一笑。「夫人，他屡屡告知我们，『我运筹成了』尽可拿来作他的箴言，老实说，我是信他的。」
 
 「『我运筹成了』，」夫人沉吟道。「是啊，这就是罗伯特。可那是特雷梅因家（Tremaine）的箴言。」
 
-「这么着，倒更像老爷子的作为了——顺手借来就用。」罗宾说。「特雷梅因家是什么人家？」
+「这么着，倒更像老先生的作为了——顺手借来就用。」罗宾说。「特雷梅因家是什么人家？」
 
 「哦，是你们的老门第之一。要知道，他们家做巴勒姆（Barham）子爵已经有许多年了。上一位几个月前才去世，如今的新爵主，我想不过是他们家的一位堂亲，姓伦斯利（Rensley）。」
 
@@ -1423,11 +1441,12 @@ She caught herself up on the thought, turned away from the mirror, and began to 
 The neckcloth was tossed on to the table, and a soft chuckle came. Ludicrous to think of security with Mr. Colney for sire. She reflected ruefully that her father was somewhat of a rogue; disreputable even. A gaming house in Frankfort, forsooth! She had a smile for that memory. Hand to mouth days, those, with herself in boy’s clothes, as now. The old gentleman had judged it wisest, and when one remembered some of those who came to the gaming house one had to admit he had reason. A dice box in one pocket, and a pistol in the other, though! Proper training for a girl just coming out of her teens! A mad life, egad, but there had been much to recommend it. One had learned something, after all. Sure, only to live with the old gentleman was an education: one owed him a deal, but if one desired to enter into a life of security his very existence must prove a bar.
 
 ===Chinese===
+
 那张姣好的嘴角泛起一丝讥诮的弧度。以一己之智斗天下人之智，倒也罢了；以一己之智斗单独一个人，就不大好了。前者说到底是一场凶险的、注定要输的赌局，押上的是全部身家；后者呢，多少沾了点寻常骗子的味道。安东尼爵士会待人以友；可一想到自己只能给他看一副假面目，就叫人不痛快。
 
 她猛地收住这个念头，从镜前转过身去，动手解开颈间的花边。天哪，只因一位大块头绅士和颜悦色地看她，她就有多愁善感起来的危险了。这英格兰真是个惹人伤感的国度：它唤醒了人心底对安稳的渴望。
 
-领结被抛到桌上，一声轻笑随即溢出。想想看，摊上科尔尼先生这么位生身父亲，还谈什么安稳，实在可笑。她怅然自忖，父亲多少算个无赖；甚至声名狼藉。法兰克福（Frankfort）的一家赌场，好家伙！忆及此事她不禁莞尔。那些日子是过一天算一天的日子，她自己一身男孩装束，一如眼下。老爷子当年断定这样最稳妥，而只要想起赌场里进出的某些客人，谁也得承认他自有道理。只是——一只口袋里装骰子筒，另一只口袋里掖手枪！给一个刚跨出少女年纪的姑娘受的教养，可真够齐整！疯疯癫癫的日子，天哪，可也实在有它的好处。人到底长了不少见识。说真的，单是同老爷子一起过活，就是一堂教养课：欠他的着实不少；可谁若想踏入安稳的人生，他这个人的存在本身就是一道拦路的坎。
+领结被抛到桌上，一声轻笑随即溢出。想想看，摊上科尔尼先生这么位生身父亲，还谈什么安稳，实在可笑。她怅然自忖，父亲多少算个无赖；甚至声名狼藉。法兰克福（Frankfort）的一家赌场，好家伙！忆及此事她不禁莞尔。那些日子是过一天算一天的日子，她自己一身男孩装束，一如眼下。老先生当年断定这样最稳妥，而只要想起赌场里进出的某些客人，谁也得承认他自有道理。只是——一只口袋里装骰子筒，另一只口袋里掖手枪！给一个刚跨出少女年纪的姑娘受的教养，可真够齐整！疯疯癫癫的日子，天哪，可也实在有它的好处。人到底长了不少见识。说真的，单是同老先生一起过活，就是一堂教养课：欠他的着实不少；可谁若想踏入安稳的人生，他这个人的存在本身就是一道拦路的坎。
 
 ===Original===
 She perceived in her thoughts a tendency to edge round to the contemplation of Sir Anthony, and judged it time to have done. Dimly she could see difficulties ahead; characteristically she dismissed them with a fatalistic gesture. Time enough to ponder them when they presented themselves.
@@ -1920,9 +1939,10 @@ The wine was brought; one or two gentlemen had wandered towards the table, and s
 “The same as ever. It always is.” Belfort shook his head. “Bad, very bad, but I have a notion that my luck will turn tomorrow, at about eight o’clock.”
 
 ===Chinese===
+
 「多谢，来一点加那利酒（canary），爵士。」
 
-酒取来了；有一两位绅士踱到桌边，正站在那儿叙话。安东尼爵士把梅里奥特先生引见给他们。普鲁登丝发觉自己已应承下来，明早同一位面庞圆润、脾性和善的年轻绅士到公园骑马。这位便是尊贵的查尔斯·贝尔福特（Charles Belfort），此公一手热着掷骰子，一手握着几乎神乎其神的坏运气，偏还能在这坏运气底下乐乐呵呵。
+酒取来了；有一两位绅士踱到桌边，正站在那儿叙话。安东尼爵士把梅里奥特先生引见给他们。普鲁登丝发觉自己已应承下来，明早同一位面庞圆润、脾性和善的年轻绅士到公园骑马。这位便是尊敬的查尔斯·贝尔福特（Charles Belfort），此公一手热着掷骰子，一手握着几乎神乎其神的坏运气，偏还能在这坏运气底下乐乐呵呵。
 
 「怎么样，查尔斯，手气如何？」安东尼爵士抬眼看着这个浪荡的年轻人，眼里带着几分好笑。
 
@@ -1938,9 +1958,10 @@ There was a shout of laughter.
 “Nonsense, Charles, they were prophesying your entry into a sponging house!” This was my Lord Kestrel, leaning on the back of Fanshawe’s chair.
 
 ===Chinese===
+
 「老天爷，贝尔（Bel），为什么偏是八点？」莫利纽克斯先生（Mr. Molyneux）追问道。
 
-尊贵的查尔斯神色郑重起来。「天使们在异象里告诉我的。」他说。
+尊敬的查尔斯神色郑重起来。「天使们在异象里告诉我的。」他说。
 
 哄堂大笑。
 
@@ -1970,9 +1991,10 @@ So she was to become a member of a club for gentlemen of quality? Egad, where wo
 “I do, very gladly, sir.”
 
 ===Chinese===
+
 安东尼爵士挽着梅里奥特先生的手臂出了门。走到宽阔楼梯的半中央，他说：「我忽然想到，你在怀特俱乐部（White’s）兴许正需要一位引荐人，我亲爱的孩子。你知道的，尽管差遣我。可否容我把你的名字递进去？」
 
-这么说，她竟要跻身一家上流绅士的俱乐部了？哎呀，这一切到哪儿才算个头？没法子：这位大块头绅士的盛情教人无从招架。她优雅地应承下来，随即又带着一股在年轻人身上并不讨嫌的迟疑，抬眼望进那张方正的脸，讷讷地说——「我想，您为我是有些费心了，安东尼爵士。凭我听到的一切，我原不曾指望在伦敦寻到这么多善意。」
+这么说，她竟要跻身一家上流绅士的俱乐部了？哎呀，这一切到哪儿才算个头？没法子：这位大块头绅士的盛情教人无从招架。她优雅地应承下来，随即又带着一股在年轻人身上并不讨嫌的迟疑，抬眼望进那张方正的脸，讷讷地说：「我想，您为我是有些费心了，安东尼爵士。凭我听到的一切，我原不曾指望在伦敦寻到这么多善意。」
 
 「乐意效劳的人多着呢，孩子——比方我那位朋友乔利奥特。不过，你的引荐人还是挑我更妥当。」
 
@@ -2124,11 +2146,12 @@ Robin folded pious hands. “ ‘I believe my sense of propriety is offended,�
 The shot glanced off her armour. “You’ve none, child, rest assured.”
 
 ===Chinese===
+
 罗宾笑了。「他带你上怀特俱乐部（White's），嗯？我记得还有个小小的牌局，是也不是？」
 
 「星期四，在他府上。」
 
-罗宾把双手虔诚地叠在一起。「『我自觉我的礼数之心可要受冒犯了。』」他不怀好意地引述道。
+罗宾把双手虔诚地叠在一起。「『我看哪，是我的体统之心受了冒犯。』」他不怀好意地引述道。
 
 这一箭擦着她的铠甲滑了过去。「你放心好了，孩子，你压根儿就没有那玩意儿。」
 
@@ -2158,7 +2181,8 @@ Miss Grayson’s honoured brother at that moment made his entry and stayed some 
 Mr. Merriot must come in, Letty declared. Her greeting was scarcely less warm than had been her greeting to Robin. Sir Humphrey, reappearing, was cordial enough, and had to endure a rapturous hug from his daughter upon his announcement of an invitation but this instant received from my Lady Dorling, for a masked ball. My Lady Dorling begged the pleasure of the Misses Graysons’ company, and Sir Humphrey said that Letty might go.
 
 ===Chinese===
-年长的格雷森小姐出言严责：「莉蒂西娅（Letitia），放规矩些，孩子！」
+
+大格雷森小姐出言严责：「莉蒂西娅（Letitia），放规矩些，孩子！」
 
 罗宾朝那位夫人大大方方一屈膝。「哎哟，夫人，求您别训她。能受这样的欢迎，我才真是受宠若惊呢。」
 
@@ -2320,7 +2344,8 @@ My lord flushed angrily. As she followed in Fanshawe’s wake Prudence heard him
 Mr. Markham’s reply was lost to Prudence, but she had seen the scowl on his face when he had first perceived her. But a little while later he came up to her, and exchanged a greeting, and a smile had taken the place of the scowl. Prudence liked it no better; she had a notion Mr. Markham meant mischief. There was not a word spoken of the disastrous meeting on the road to Scotland; all was politeness and affability. Upon the approach of Sir Anthony, however, Mr. Markham fell back.
 
 ===Chinese===
-勋爵大人将这生客上下打量一番，微微颔首。显而易见，爵爷无意把客套浪费在一个来历不明的绅士身上；他转过一边宽厚的肩膀，对安东尼爵士没要没紧地搭了句话。
+
+勋爵大人将这生客上下打量一番，微微颔首。显而易见，勋爵大人无意把客套浪费在一个来历不明的绅士身上；他转过一边宽厚的肩膀，对安东尼爵士没要没紧地搭了句话。
 
 范肖睡眼惺忪地隔着单片眼镜望去：这位大块头绅士能摆出一副慵懒矜贵的气派，真叫人叹为观止。「你缺了点圆熟，伦斯利（Rensley）。」他用百无聊赖的声音说。「我看见我的朋友德弗罗（Devereux）在窗边，梅里奥特。来，我替你引见。」
 
@@ -2392,7 +2417,8 @@ Belfort called to her to come and throw a main with him. She moved across to his
 There was a hard look on his face; he met the grey eyes coolly, and Prudence saw the fine mouth unsmiling. She turned aside to the door, and heard his deep voice speak. “Oh, are you off, Merriot? Stay a moment, I’ll bear you company.”
 
 ===Chinese===
-贝尔福特喊她过去，同他掷一把骰子。她挪到他的桌边，眼角余光瞥见安东尼爵士在窗边坐下玩法罗。这之后再想挨近他，是休想了；她被巴勒姆勋爵缠住——爵爷竟肯屈尊认下她——她又觉出那道庇护的力量已然撤走。她不得不陪勋爵玩牌，输了个七零八落，而且深知其中缘故。好容易脱出身来，她又同那位天塌下来也乐观的乔利奥特（Jollyot）先生打了一局皮克牌，随后便向主人告辞，只说头痛。那双严肃的灰眼睛颇带几分怅惘地飘向法罗牌桌；安东尼爵士抬起了头。
+
+贝尔福特喊她过去，同他掷一把骰子。她挪到他的桌边，眼角余光瞥见安东尼爵士在窗边坐下玩法罗。这之后再想挨近他，是休想了；她被巴勒姆勋爵缠住——勋爵大人竟肯屈尊认下她——她又觉出那道庇护的力量已然撤走。她不得不陪勋爵玩牌，输了个七零八落，而且深知其中缘故。好容易脱出身来，她又同那位天塌下来也乐观的乔利奥特（Jollyot）先生打了一局皮克牌，随后便向主人告辞，只说头痛。那双严肃的灰眼睛颇带几分怅惘地飘向法罗牌桌；安东尼爵士抬起了头。
 
 他脸上罩着一层冷硬；他冷冷地迎住那双灰眼睛，普鲁登丝看见那张好看的嘴不带一丝笑意。她转身朝门口走去，听见他低沉的嗓音开了口。「哦，你要走了，梅里奥特？等一等，我陪你一段。」
 
@@ -2656,11 +2682,12 @@ Robin was busy fixing a diamond pin in the lace at his throat. “I pledge you m
 My lady surveyed him critically. “*Du vrai*, you are a very pretty young man,” she said. “*N’est-ce pas*, Prudence?”
 
 ===Chinese===
+
 「这是去闯千般危险。」普鲁登丝说。「我看魔鬼准附在他身上了。」
 
 罗宾正忙着往喉头的蕾丝上别一枚钻石饰针。「我向您担保，我一点风险也冒不着，普鲁。马甲，约翰。」
 
-「Hé，这可真是一场奇遇！」夫人大声嚷道，两眼放光。「你发愁了，我的普鲁？用不着！谁会起疑心？揭面具之前他尽管溜走，玛尔特（Marthe）守在那儿放他进屋就是。一切都会顺顺当当，我向你担保。」
+「Hé（嘿），这可真是一场奇遇！」夫人大声嚷道，两眼放光。「你发愁了，我的普鲁？用不着！谁会起疑心？揭面具之前他尽管溜走，玛尔特（Marthe）守在那儿放他进屋就是。一切都会顺顺当当，我向你担保。」
 
 「夫人，您真是个宝！」罗宾一面往外套里挣一面说。他抖开褶边，把领巾拧了一道。「我又是我啦。」
 
@@ -2706,6 +2733,7 @@ The elder Miss Grayson gave reluctant consent. Masked balls, where strange gentl
 “I have an odd feeling I know you, sir,” she confided, looking up with a child’s smile. “Please tell me, do I?”
 
 ===Chinese===
+
 他朝她深深一躬，一手把一顶棱边尖挺的三角帽端在心口，另一只手轻轻搭在礼装佩剑的剑柄上。黑衣多米诺周身垂下绸缎似的褶纹；那双眼睛隔着天鹅绒面具灼灼闪光，偏偏教人无从辨认。
 
 莱蒂小姐行了屈膝礼，目光仍盯着无名氏的脸。
@@ -2714,7 +2742,7 @@ The elder Miss Grayson gave reluctant consent. Masked balls, where strange gentl
 
 那飘忽难辨的嗓音里有点什么，隐隐叫人耳熟。「我可以去么，姑妈？」
 
-年长的格雷森小姐（Miss Grayson）勉勉强强地点头应允。假面舞会上，素不相识的绅士凭着花哨的名号便可讨引见——这本不合她的口味，可也无可奈何。莱蒂小姐便挽着无名氏的手臂走开了。
+大格雷森小姐（Miss Grayson）勉勉强强地点头应允。假面舞会上，素不相识的绅士凭着花哨的名号便可讨引见——这本不合她的口味，可也无可奈何。莱蒂小姐便挽着无名氏的手臂走开了。
 
 「我心里有种说不出的奇怪感觉，好像认识您，先生。」她仰起脸，带着孩子气的笑吐露道。「求您告诉我，是不是？」
 
@@ -3192,9 +3220,10 @@ Robin went off with a smile playing about the corners of his mouth. He was const
 Prudence﻿—she was beginning, she thought, to feel more of a man than a woman﻿—strolled round to White’s, and found Mr. Walpole there reading the Spectator. Mr. Walpole was graciously pleased to exchange a few words; he had a small flow of tittle-tattle at his tongue’s tip, and announced his intention of retiring to Strawberry Hill. He protested that these late nights in town were harmful to his constitution. He raised supercilious brows at the sight of Mr. Markham entering the room, and retired once more behind the Spectator.
 Mr. Markham bowed to Prudence, and went to write letters at a table against the wall. Prudence stood talking to one Mr. Dendy, and was presently tapped on the shoulder.
 ===Chinese===
+
 看样子，罗宾（Robin）对昨夜的作为颇为满意；第二天早晨，他正倚在床上啜着巧克力，姐姐到他房里来看他，挑起一边揶揄的眉毛。罗宾甜甜一笑，却一个字也不肯主动招认。当天晚些时候，他去拜会格雷森小姐（Miss Grayson），莱蒂（Letty）见到她亲爱的凯特（Kate）虽然欢喜，却有些心不在焉，谈起舞会也只有寥寥数语。是的，舞会很有意思；她真希望凯特也在场。是的，她同好几位绅士跳了舞。只可惜，梅里奥特先生（Mr. Merriot）偏偏挑了那一身绯红。
 罗宾嘴角噙着一丝笑意走开了。他还不得不奉陪洛斯托夫特夫人（My Lady Lowestoft）坐车出门拜客，于是去了，一路上掩着一个个哈欠。
-普鲁登丝（Prudence）——她心想，自己已渐渐觉得，与其说像个女人，倒不如说更像个月人了——信步踱到怀特俱乐部（White's），看见沃波尔先生（Mr. Walpole）正在那里读《旁观者》（the Spectator）。沃波尔先生惠然屈尊，肯同他交谈几句；他舌尖上淌着一小股流言碎语，又宣布了自己要退隐到草莓山（Strawberry Hill）去的打算。他连声抱怨，说城里这种熬到深更半夜的日子，对他的身子骨大有妨害。一眼瞥见马卡姆先生（Mr. Markham）走进屋来，他扬起傲慢的眉毛，重新躲回《旁观者》后面去了。
+普鲁登丝（Prudence）——她心想，自己已渐渐觉得，与其说像个女人，倒不如说更像个男人了——信步踱到怀特俱乐部（White's），看见沃波尔先生（Mr. Walpole）正在那里读《旁观者》（the Spectator）。沃波尔先生惠然屈尊，肯同他交谈几句；他舌尖上淌着一小股流言碎语，又宣布了自己要退隐到草莓山（Strawberry Hill）去的打算。他连声抱怨，说城里这种熬到深更半夜的日子，对他的身子骨大有妨害。一眼瞥见马卡姆先生（Mr. Markham）走进屋来，他扬起傲慢的眉毛，重新躲回《旁观者》后面去了。
 马卡姆先生向普鲁登丝一躬，走到墙边一张桌子跟前去写信。普鲁登丝站着同一位登迪（Dendy）先生说话，不多时，肩膀上被人轻轻拍了一下。
 
 ===Original===
@@ -3379,8 +3408,9 @@ He raised an eyebrow. “Oh, do you turn stubborn?”
 “As a mule. We go down to Richmond with my lady tomorrow, and the Markham may think that I’ve gone into retirement on account of my mauling. He should be satisfied. I await the old gentleman, for I’ve a curiosity to see what his game is.” She got up, and stretched her long limbs, wincing at the pain of her bruised shoulder. “Get you to bed, Robin.” She went out, yawning.
 They were gone on the morrow down to my lady’s house at Richmond. My lady was loud in her exclamations of horror at what had befallen Prudence, but Prudence could chuckle now that all was over, the while Robin sat in frowning silence. His petticoats began to irk him.
 ===Chinese===
+
 「我不去。」
-他扬起一边眉毛。「哦，你这是犯起犟起来了？」
+他扬起一边眉毛。「哦，你这是犯起犟来了？」
 「犟得像头骡子。明天我们随夫人去里士满（Richmond），那位马卡姆没准会以为，我挨了这顿打，吓得躲起来隐退了。他该称心如意了。我等着老先生，因为我倒好奇，他葫芦里卖的是什么药。」她站起身来，舒展修长的四肢，牵动肩上的瘀伤，疼得一缩。「上床睡去吧，罗宾。」她打着哈欠出去了。
 第二天，他们便下到夫人在里士满的宅子去了。夫人大呼小叫，为普鲁登丝的遭遇连声惊骇；好在一切都已过去，普鲁登丝这会儿也能笑出声来了，罗宾却坐在一旁，皱着眉一言不发。他那一身裙子，开始叫他腻烦了。
 
@@ -3478,9 +3508,10 @@ My lord was in excellent spirits, and stayed for at least an hour in the big wit
 Robin’s elderly admirer found him out, and showed an ardent desire to know more of him. Prudence left him, murmuring compliments into one bashful ear.
 
 ===Chinese===
-周末他们回到阿灵顿街，抵达那日恰逢昆斯伯里公爵夫人（Duchess of Queensberry）殿下开盛大晚会，他们也在受邀之列。他们坐进夫人的自备马车，摆足排场地前往；一路上，夫人拿马奇勋爵私生活里的几桩趣闻细节给他们助兴。
 
-殿下的厅堂够宽敞，纵然那晚群集她府上的大批宾客也尽容得下。晶莹的枝形吊灯上灯火煌煌，浓香馥郁的花卉摆了许多，满堂之上是一派欢声絮语的嗡鸣。殿下立在楼梯口迎客，并有幸得知，她的儿子马奇勋爵竟一反常态地亲临，为这场晚会增色。
+周末他们回到阿灵顿街，抵达那日恰逢昆斯伯里公爵夫人（her Grace of Queensberry）开盛大晚会，他们也在受邀之列。他们坐进夫人的自备马车，摆足排场地前往；一路上，夫人拿马奇勋爵私生活里的几桩趣闻细节给他们助兴。
+
+公爵夫人的厅堂够宽敞，纵然那晚群集她府上的大批宾客也尽容得下。晶莹的枝形吊灯上灯火煌煌，浓香馥郁的花卉摆了许多，满堂之上是一派欢声絮语的嗡鸣。公爵夫人立在楼梯口迎客，并有幸得知，她的儿子马奇勋爵竟一反常态地亲临，为这场晚会增色。
 
 马奇勋爵兴致极佳，在大客厅里足足流连了一个钟头。在那里如此漂亮地尽了义务之后，他便退入牌室小待一阵，寻些松快。
 
@@ -3532,13 +3563,14 @@ Robin sank back in his chair; seeing him incapable of speech Prudence said faint
 “Fie, fie, what ignorance! And the thing’s the jest of town!﻿—but you have been at Richmond: I forget that. Why, none but Tremaine, my dear boy, of course!﻿—Tremaine of Barham! Surely you must know that!”
 
 ===Chinese===
+
 「嗐，亲爱的，他真是无与伦比！你不得不认。」普鲁登丝望见莫利纽克斯先生走近，便招呼他。「请问先生，方才到的那位气派生客是哪一位？」
 
 「怎么，你们不知道？」莫利纽克斯先生大感意外地叫道。「啊，对了，你们上礼拜不在城里。那位生客，是自打彼得森（Peterson）携卡斯莱克小姐（Miss Carslake）私奔以来我们见识过的最大一桩韵事。」他冲着罗宾发笑。「我向你担保，女士们个个为之如痴如狂。你瞧，据说这位气派的先生便是那位失踪的子爵。谁都以为这种事只有童话里才有呢。」
 
 罗宾瘫回椅中；见他已然语塞，普鲁登丝有气无力地说：「当真么，先生？那——那失踪的子爵又是谁？」
 
-「啧啧，何等地孤陋寡闻！这事可是全城的笑谈！——不过你们一直待在里士满：我忘了这一层。嗐，除了特雷梅因还能是谁，我亲爱的孩子，当然！——巴勒姆的特雷梅因！这个你们总该如何道了吧！」
+「啧啧，何等地孤陋寡闻！这事可是全城的笑谈！——不过你们一直待在里士满：我忘了这一层。嗐，除了特雷梅因还能是谁，我亲爱的孩子，当然！——巴勒姆的特雷梅因！这个你们总该知道了吧！」
 
 ===Original===
 Some dim recollection of my Lady Lowestoft’s talk flitted across Prudence’s memory. “I didn’t know there was a lost Tremaine, sir,” she said.
@@ -3830,7 +3862,8 @@ He looked at her affectionately. “For you, my beautiful Prue, I plan a great m
 “A Royal Prince, belike?” said Prudence, unimpressed.
 
 ===Chinese===
-「眼下嘛，*mes enfants*，你们是梅里奥特先生和梅里奥特小姐。我恭维你们一句：演得妙极了。我看得出，你们继承了我的一部分天纵之才。」他朝他们飞了个指尖吻。「等我理妥一切，你们便是尊贵的罗宾·特雷梅因和尊贵的普鲁登丝·特雷梅因了。」
+
+「眼下嘛，*mes enfants*，你们是梅里奥特先生和梅里奥特小姐。我恭维你们一句：演得妙极了。我看得出，你们继承了我的一部分天纵之才。」他朝他们飞了个指尖吻。「等我理妥一切，你们便是尊敬的罗宾·特雷梅因和尊敬的普鲁登丝·特雷梅因了。」
 
 「巴勒姆的。」普鲁登丝插话道。
 
@@ -4154,7 +4187,7 @@ Her ladyship watched him. “You stand by the *bon papa*, yes?”
 
 「也完了你自己的呀，*mon enfant*。」夫人柔声说。
 
-「也许吧。那个倒不甚要紧。说到底，我天生就是干这一行的坯子。普鲁可不是。她如今一心眼馋的，是安稳日子，我想，是同那座大山成亲吧。好一团乱麻。」他又踱起步来。「这些我都盘算过了，夫人。我看不出有什么法子能把这桩事办成，因为大山是位体面的绅士，而咱们呢——说穿了，咱们是闯荡江湖的冒险家。如今老先生来了，顶着个荒唐透顶的名头——哎呀，这实在是个渺茫的指望，可又是惟一一个我看得见的指望。倘若他能撑到底——那么，尊敬的普鲁登丝便配得上去做一位比大名鼎鼎的安东尼爵士还要了不起的人士的新娘了。」
+「也许吧。那个倒不甚要紧。说到底，我天生就是干这一行的坯子。普鲁可不是。她如今一心眼馋的，是安稳日子，我想，是同那座大山成亲吧。好一团乱麻。」他又踱起步来。「这些我都盘算过了，夫人。我看不出有什么法子能把这桩事办成，因为大山是位体面的绅士，而咱们呢——说穿了，咱们是闯荡江湖的冒险家。如今老先生来了，顶着个荒唐透顶的名头——哎呀，这实在是个渺茫的指望，可又是唯一一个我看得见的指望。倘若他能撑到底——那么，尊敬的普鲁登丝便配得上去做一位比大名鼎鼎的安东尼爵士还要了不起的人士的新娘了。」
 
 ===Original===
 
@@ -4574,13 +4607,15 @@ Mr. Markham was still feeling ruffled. Rensley was always quick of temper, and 
 
 Rensley sorted his hand rather sullenly, and took time over his discard. A well-known voice smote Mr. Markham’s ears: “Don’t despair, Devereux! She may die of an apoplexy yet!”
 ===Chinese===
+
 几分钟后伦斯利进来了，同来的还有他的朋友马卡姆先生（Mr. Markham）。马卡姆先生满面涨红；伦斯利先生沉着一张脸。实情是，他方才对他的那位跟班颇发了些脾气，两人起了一场小小的口角。有人邀伦斯利先生入一局法罗牌，他一口回绝了，理由是他已答应陪马卡姆。两人在紧挨着贝尔福特先生的一张桌旁坐下来玩皮克牌。
 
-该着由马卡姆先生发牌，伦斯利则悻悻地扫视牌室。他的目光落到巴勒姆勋爵身上，那位也同样正玩着皮克牌。他压着嗓子迸出一句狠咒骂，怒目而视。勋爵大人瞧见了，挥了挥一只白皙的手，这一番致意，伦斯利先生却没有领受。「让这家伙见鬼去，他哪里是我堂亲，就跟你不我堂亲一个样！」他对马卡姆先生说。
+该着由马卡姆先生发牌，伦斯利则悻悻地扫视牌室。他的目光落到巴勒姆勋爵身上，那位也同样正玩着皮克牌。他压着嗓子迸出一句狠咒骂，怒目而视。勋爵大人瞧见了，挥了挥一只白皙的手，这一番致意，伦斯利先生却没有领受。「让这家伙见鬼去，他哪里是我堂亲，就跟你不是我堂亲一个样！」他对马卡姆先生说。
 
 马卡姆先生心里还窝着火。伦斯利向来脾气急，一位有钱的子爵发火，人家也就担待了。可伦斯利若是眼看要丢了财又丢了爵衔，他的朋友马卡姆可没打算再和颜悦色地受他的坏气。「天哪，老兄，算了吧！」他没好气地说。「这过去的一个钟头，你嘴里就没说过别的。五张牌你全要么？」
 
 伦斯利闷闷地理了理一手牌，垫牌时又慢慢磨蹭。一个耳熟的声音敲进马卡姆先生耳朵：「别绝望，德弗罗！她兴许还会害一场中风死掉呢！」
+
 ===Original===
 Mr. Markham looked sharply round, and found that Mr. Merriot was seated close at hand. He bowed politely, but his brow was black as he faced Rensley again.
 
@@ -4750,13 +4785,15 @@ Mr. Belfort was of the opinion that this was a bad check.
 
 “Faugh, what do you know of it? You’re trying to brazen it out with a barefaced lie!”
 ===Chinese===
+
 伦斯利一拳捶在桌上。「那不是粉红客厅！」他断言，「根本没有什么粉红客厅！」
 
-贝尔福特先生的看法是，这一张是张空头支票。
+贝尔福特先生觉得，这一回可碰了个大钉子。
 
 「在我那时候，」勋爵大人不动声色地说，「那客厅是粉红的。」
 
 「啐，你知道个什么？你是想拿一个厚颜无耻的谎话硬撑到底！」
+
 ===Original===
 Mr. Fontenoy spoke grudgingly. “There was a pink salon,” he said. “Lady Barham used it.”
 
@@ -5070,7 +5107,8 @@ Robin looked scornful. “Oh, is it a jest?”
 “God knows. The Markham has no hope of her now.”
 
 ===Chinese===
-「说到这个，那位姨妈打她的尤克牌，况且据说，凡进这些私人聚会的，无一不是最清白体面的人。照她的说法，他如今百般赔小心。」
+
+「说到这个，那位姑妈打她的尤克牌，况且据说，凡进这些私人聚会的，无一不是最清白体面的人。照她的说法，他如今百般赔小心。」
 
 「老天，她莫非又想再犯一回傻？」
 
@@ -5104,7 +5142,8 @@ His recollection of the gaming-house at Munich had led nowhere. Mr. Rensley had
 There was no means of telling what John, that stolid creature, made of the situation. His young master and mistress suspected him of being deeper in the old gentleman’s secrets than they were, but he had never a word to say on the matter. When my lord had made his first startling appearance they came home and told him of it, and awaited some show of surprise. It was not forthcoming. John gave a grunt and said that he had doubted but that the old gentleman would arrive soon. As to the manner of his arrival, John seemed to think it natural enough, and he never failed thereafter to give my lord his title. The old gentleman had greeted him with an affectionate smile, and a hand carelessly outflung. John had looked beneath his brows and said gruffly that the affair of Master Robin must be seen to. He further volunteered the opinion that Robin’s present guise was unseemly. As for Miss Prue, the sooner she was got out of this coil the better. John had a grim way with him, but they had none of them the need ever to stand in doubt of his devotion. Nothing could abate the supreme belief in himself that my lord held, but certainly he used fewer extravagancies with his servant than with his children, and would condescend to listen to John’s disapproving words. But not even John could hope to make much impression on that magnificent mind. My lord waved a hand, and promised ultimate success.
 
 ===Chinese===
-要说约翰（John）这个闷葫芦般的人物对眼下这局面作何感想，实在无从得知。他的年轻主人与主母疑心，他对老先生的秘密知之比他们还深，可他在这件事上从无半句话。老爷初次惊人露面之后，他们回到家中说与他听，只等着他露出几分惊讶。那惊讶却始终不见踪影。约翰哼了一声，说自己本就疑心老先生不久便到。至于他到来的方式，约翰似乎觉得再自然不过，此后开口再没有一次不尊称老爷的头衔。老先生曾满面慈爱地笑着，漫不经心甩出一只手来招呼他。约翰垂着眼皮觑了觑，粗声粗气地说，罗宾（Robin）少爷的事必须有人料理。他还主动进言，说罗宾眼下这身装扮有失体统。至于普鲁（Prue）小姐，越早把她从这团乱麻里摘出来越好。约翰为人冷峻，可他们谁都不必怀疑他的忠心。什么也削减不了老爷对自己那份无上的信心，不过他对仆人确实比对自己的儿女少摆些排场，也肯屈尊听一听约翰那些不以为然的话。但即便是约翰，也休想在那颗堂堂的头脑上留下多深的印痕。老爷挥一挥手，许诺终将大获全胜。
+
+要说约翰（John）这个闷葫芦般的人物对眼下这局面作何感想，实在无从得知。他的年轻主人与主母疑心，他对老先生的秘密知之比他们还深，可他在这件事上从无半句话。勋爵大人初次惊人露面之后，他们回到家中说与他听，只等着他露出几分惊讶。那惊讶却始终不见踪影。约翰哼了一声，说自己本就疑心老先生不久便到。至于他到来的方式，约翰似乎觉得再自然不过，此后开口再没有一次不尊称勋爵大人的头衔。老先生曾满面慈爱地笑着，漫不经心甩出一只手来招呼他。约翰垂着眼皮觑了觑，粗声粗气地说，罗宾（Robin）少爷的事必须有人料理。他还主动进言，说罗宾眼下这身装扮有失体统。至于普鲁（Prue）小姐，越早把她从这团乱麻里摘出来越好。约翰为人冷峻，可他们谁都不必怀疑他的忠心。什么也削减不了勋爵大人对自己那份无上的信心，不过他对仆人确实比对自己的儿女少摆些排场，也肯屈尊听一听约翰那些不以为然的话。但即便是约翰，也休想在那颗堂堂的头脑上留下多深的印痕。勋爵大人挥一挥手，许诺终将大获全胜。
 
 ===Original===
 “You’re playing a game I don’t understand, my lord,” John said severely. “It’s more of your playacting, for sure, but why you should do it, sir, I can’t see.”
@@ -5116,11 +5155,12 @@ There was no means of telling what John, that stolid creature, made of the situa
 “My John, you are foolish. You lack understanding. My wing is spread over the children, as ever.”
 
 ===Chinese===
-「老爷，您这是在玩一场我看不懂的把戏，」约翰正色道，「不用说又是您那套演戏，可您为什么要这么干，老爷，我实在看不明白。」
 
-「我筹划的是一桩惊天妙举，」老爷向他担保，「约翰，我的行事里永远不可有一丝粗陋。从来不曾有过。我步步为营，潜心运筹。啊，我运筹的可是一件传世杰作！继续看护好我的孩子们！」
+「勋爵大人，您这是在玩一场我看不懂的把戏，」约翰正色道，「不用说又是您那套演戏，可您为什么要这么干，勋爵大人，我实在看不明白。」
 
-「幸而还有人肯管这事，老爷，」约翰说，「不然您才不会把他们放在心上呢。化装易容那一套名堂！」
+「我筹划的是一桩惊天妙举，」勋爵大人向他担保，「约翰，我的行事里永远不可有一丝粗陋。从来不曾有过。我步步为营，潜心运筹。啊，我运筹的可是一件传世杰作！继续看护好我的孩子们！」
+
+「幸而还有人肯管这事，勋爵大人，」约翰说，「不然您才不会把他们放在心上呢。化装易容那一套名堂！」
 
 「我的约翰啊，你可真傻。你缺乏悟性。我的羽翼一如既往，荫蔽着孩子们。」
 
@@ -5134,13 +5174,14 @@ The old gentleman half closed his eyes. “He shall countenance it, John. If I w
 My lord wasted as much as three minutes on the consideration of this announcement, but arrived at the conclusion that there could be no truth in it. He could never be got to doubt his own powers.
 
 ===Chinese===
-「还有那位格雷森（Grayson）小姐，」约翰全然不睬老爷，径自往下说，「罗宾少爷偏偏要对她动心思。我跟汉弗莱爵士的仆人搭过一两句话，他要是肯容下这样一门亲事，那希望可渺茫得很。」
+
+「还有那位格雷森（Grayson）小姐，」约翰全然不睬勋爵大人，径自往下说，「罗宾少爷偏偏要对她动心思。我跟汉弗莱爵士的仆人搭过一两句话，他要是肯容下这样一门亲事，那希望可渺茫得很。」
 
 老先生半阖上双眼。「他会容下的，约翰。纵使我的继承之诉落了空——那是不可能的事——他也得容下。你们所有人，都得跟着我的笛声起舞。」他想到此处，喜形于色。在某些事情上，他有一颗孩童的心。
 
-「有一位可不会跟着您的笛声起舞，老爷，」约翰临去时丢下一句，「那就是普鲁小姐那位睡眼惺忪的绅士！」
+「有一位可不会跟着您的笛声起舞，勋爵大人，」约翰临去时丢下一句，「那就是普鲁小姐那位睡眼惺忪的绅士！」
 
-老爷为思量这句话足足花去了三分钟，末了断定这话绝无半点实情。要叫他怀疑自己的能耐，那是无论如何办不到的。
+勋爵大人为思量这句话足足花去了三分钟，末了断定这话绝无半点实情。要叫他怀疑自己的能耐，那是无论如何办不到的。
 
 ===Original===
 It was understood in polite circles that Mr. Rensley had had disturbing news from his lawyers regarding the claim. It was soon bruited abroad that these men thought some inquiry should be made into his lordship’s past before he should be positively declared Tremaine of Barham. My lord seemed to be quite content with this decision. He smiled, and put his fingertips together as his habit was, and begged the lawyers to make what enquiries they would. Meanwhile he continued to parade the town.
@@ -5150,11 +5191,12 @@ Mr. Rensley was soon infuriated to find that his supposed cousin’s past was h
 My lord was understood now to have two children. He spoke of them enthusiastically upon all occasions. Sir Anthony, hearing him, said humorously: “It seems you are to be congratulated, sir.”
 
 ===Chinese===
-上流圈子里人人都心领神会：伦斯利（Rensley）先生从他的律师们那里得了关于这桩继承之诉的烦心消息。很快又有风声四起，说这几位律师认为，在正式宣告他为巴勒姆的特雷梅因（Tremaine of Barham）之前，应当先对他的过去做一番查究。老爷对这个决定似乎十分满意。他微微一笑，照老习惯把指尖对在一处，请律师们尽管去查。与此同时，他照旧招摇过市。
+
+上流圈子里人人都心领神会：伦斯利（Rensley）先生从他的律师们那里得了关于这桩继承之诉的烦心消息。很快又有风声四起，说这几位律师认为，在正式宣告他为巴勒姆的特雷梅因（Tremaine of Barham）之前，应当先对他的过去做一番查究。勋爵大人对这个决定似乎十分满意。他微微一笑，照老习惯把指尖对在一处，请律师们尽管去查。与此同时，他照旧招摇过市。
 
 伦斯利先生很快便怒不可遏地发现，他这位所谓堂亲的身世，藏在一团似乎毫无指望刺破的迷雾之中。多方查证，处处落空。诚然，从前确有一位查洛纳（Challoner）先生在慕尼黑开过一家赌场，据说他后来去了罗马。可是在那座古城里，他的踪迹半点也寻不见。说实在的，又怎么可能寻得见呢？倘若这些追寻真相的人提起几年前旅居罗马的某位德国男爵的大名，本可以从记得那位非凡绅士的人嘴里，打听到不少顶有意思的事。可惜这几位追寻者压根儿没听说过那位男爵，只得放弃了对真相的搜寻。
 
-如今人人心知，老爷有一双儿女。他在一切场合谈起他们来都眉飞色舞。安东尼·范肖爵士（Sir Anthony Fanshawe）听见了，诙谐地说：「看来该向您道喜了，先生。」
+如今人人心知，勋爵大人有一双儿女。他在一切场合谈起他们来都眉飞色舞。安东尼·范肖爵士（Sir Anthony Fanshawe）听见了，诙谐地说：「看来该向您道喜了，先生。」
 
 ===Original===
 “You have said it!” His lordship turned his compelling gaze upon the immovable large gentleman. “My daughter﻿—my Prudence! A Venus!” He looked soulful. “I say it who should not. She favours her mother, my poor Maria. A statue carved in ivory and rose! A goddess, with a voice of gold! Soon you shall see her,” he promised.
@@ -5168,11 +5210,12 @@ My lord was understood now to have two children. He spoke of them enthusiastical
 “It is permitted. They stay with a friend in France. I send for them when this business is at an end.”
 
 ===Chinese===
-「您算说对了！」老爷把那道令人无法抗拒的目光，转向纹丝不动的大块头绅士。「我的女儿——我的普鲁登丝（Prudence）！一位维纳斯！」他一脸深情。「这话本不该由我来说。她长得像她母亲，我可怜的玛丽亚（Maria）。一尊用象牙和玫瑰雕成的塑像！一位生着金嗓子的女神！您很快就可见到她了，」他许诺道。
+
+「您算说对了！」勋爵大人把那道令人无法抗拒的目光，转向纹丝不动的大块头绅士。「我的女儿——我的普鲁登丝（Prudence）！一位维纳斯！」他一脸深情。「这话本不该由我来说。她长得像她母亲，我可怜的玛丽亚（Maria）。一尊用象牙和玫瑰雕成的塑像！一位生着金嗓子的女神！您很快就可见到她了，」他许诺道。
 
 「哎呀，我们都巴望得很呢，先生！」莫利纽克斯（Molyneux）先生憋着笑说。「令郎也是这般天神一流的人物么？」
 
-「我的小罗宾！」老爷叹道。「可惜他没有那份身高，唉！不过也够好的了。见过他决斗的功夫，便只好说他天下无双。我渴望再一次把他们搂进怀里。」
+「我的小罗宾！」勋爵大人叹道。「可惜他没有那份身高，唉！不过也够好的了。见过他决斗的功夫，便只好说他天下无双。我渴望再一次把他们搂进怀里。」
 
 「还有——若是容许动问，」安东尼爵士说着，透过举得端正的单片眼镜，端详大袖口上的一粒尘埃，「这一对完人现在何处？」
 
@@ -5186,11 +5229,12 @@ My lord was understood now to have two children. He spoke of them enthusiastical
 Prudence herself, encountering my lord at Lady Elton’s rout one evening, was informed that she too should have the felicity of meeting his daughter. She bowed politely, and professed herself to be enchanted by the prospect.
 
 ===Chinese===
+
 「你可曾见过或听过这等人物？」老先生走后，雷蒙德·奥顿爵士（Sir Raymond Orton）问道。
 
 「一个极不寻常的人。」安东尼爵士说罢，在洒了香水的手帕后面打了个呵欠。
 
-一天晚上，普鲁登丝本人在埃尔顿夫人（Lady Elton）的盛会上遇见老爷，被告知她也将有幸拜见他的女儿。她客气地欠了欠身，口称对此前景心醉神迷。
+一天晚上，普鲁登丝本人在埃尔顿夫人（Lady Elton）的盛会上遇见勋爵大人，被告知她也将有幸拜见他的女儿。她客气地欠了欠身，口称对此前景心醉神迷。
 
 ===Original===
 A new piece of information was very soon passed from mouth to mouth. It appeared that no one could discover whence my lord had sprung when he came to make his claim. It had been supposed that he came from France, but no trace of him could be found either at Calais or on the packet boat. He seemed to have sprung up out of the earth in a manner most mysterious, and he could not be identified with any traveller from France for weeks past.
@@ -5200,11 +5244,12 @@ It was Mr. Devereux who conceived the brilliant notion that my lord had not bee
 Prudence, remembering past traffickings, guessed that my lord had been a passenger on one of those crafts that carefully avoid all ports and King’s ships, but put into land in odd out-of-the-way coves under cover of night. But this she kept to herself.
 
 ===Chinese===
-不久，一桩新的消息便口口相传开来。原来老爷前来提出继承之诉时，谁也查不出他是打哪儿冒出来的。人们本猜想他从法国来，可无论在加来（Calais）还是在邮船上，都寻不见他的踪迹。他仿佛以最神秘莫测的方式从地底下冒了出来，而且过去数周从法国来的旅客中，没有一个能同他对上号。
 
-头一个想出妙见的是德弗罗（Devereux）先生：老爷压根儿就没去过法国。可就连这一星灵光，到头来也没引出任何结果。
+不久，一桩新的消息便口口相传开来。原来勋爵大人前来提出继承之诉时，谁也查不出他是打哪儿冒出来的。人们本猜想他从法国来，可无论在加来（Calais）还是在邮船上，都寻不见他的踪迹。他仿佛以最神秘莫测的方式从地底下冒了出来，而且过去数周从法国来的旅客中，没有一个能同他对上号。
 
-普鲁登丝记起从前几趟走私的勾当，猜到老爷搭乘的是那种小心翼翼避开一切港口与王家船只的小艇，专在夜幕掩护下驶进偏僻冷落的小海湾靠岸。但这话她只烂在自己肚里。
+头一个想出妙见的是德弗罗（Devereux）先生：勋爵大人压根儿就没去过法国。可就连这一星灵光，到头来也没引出任何结果。
+
+普鲁登丝记起从前几趟走私的勾当，猜到勋爵大人搭乘的是那种小心翼翼避开一切港口与王家船只的小艇，专在夜幕掩护下驶进偏僻冷落的小海湾靠岸。但这话她只烂在自己肚里。
 
 ===Original===
 Mr. Devereux begged her to say whether or no she credited my lord’s claim. She laughed, and tapped her riding whip against her boot. “Why, sir, it’s not for me to hazard an opinion. But it seems to me that his lordship was born to the part.”
@@ -5216,7 +5261,8 @@ Mr. Devereux begged her to say whether or no she credited my lord’s claim. Sh
 There was a heavy footstep behind her. By an evil chance Mr. Rensley had entered the room at that instant, and was bearing down upon the group by the fire. He came fresh from a gloomy interview with his lawyer; he was conscious that everywhere his chances were being discussed. And now he entered White’s to hear a young upstart from the country pass disparaging remarks upon himself. He strode therefore straight up to Prudence, and with a look in his eyes not at all pleasant, rapped out: “Who could not have less of what, my fine sir?”
 
 ===Chinese===
-德弗罗先生央她说一句，她究竟信不信老爷的继承之诉。她笑了，拿马鞭轻轻敲着靴筒。「哎呀，先生，妄下断语可轮不着我。不过依我看，老爷天生就是演这角色的料。」
+
+德弗罗先生央她说一句，她究竟信不信勋爵大人的继承之诉。她笑了，拿马鞭轻轻敲着靴筒。「哎呀，先生，妄下断语可轮不着我。不过依我看，勋爵大人天生就是演这角色的料。」
 
 「对，很对。」德弗罗先生点头称是。「查尔斯（Charles）方才还在说，论气派，他比我们的朋友伦斯利更像回事。」
 
@@ -5346,7 +5392,8 @@ She reflected that she had steered her craft into a whirlpool; and discovered an
 It was possible she might be unmasked in this encounter: that had to be considered. A wound, the apothecary﻿—Lord, what a pretty scandal! If the worst came to the worst, and her wits failed her, she believed Mr. Belfort might be taken into her confidence. She had a feeling she could trust him. He could arrange matters so as to preserve her secret. She might appeal to his love of adventure. It was not what she liked, but if no better scheme presented itself it might serve. And one must not forget that there was always the possibility of vanquishing Mr. Rensley.
 
 ===Chinese===
-当然，可以把这事告诉罗宾。是啊，然后被卷包带走法国，要么就眼看他甩掉伪装，顶替她上阵赴斗。他完全干得出来；他缺的就是她那分谨慎。至于逃走，她是断然不肯的。一走了之便会留下污名；那位大块头绅士——唉，他又算得了什么？她把这层掂了掂，发觉自己脸红了。哦，她就非得在他跟前挣个好印象不可？那她可真够傻的！
+
+当然，可以把这事告诉罗宾。是啊，然后被卷包带去法国，要么就眼看他甩掉伪装，顶替她上阵赴斗。他完全干得出来；他缺的就是她那分谨慎。至于逃走，她是断然不肯的。一走了之便会留下污名；那位大块头绅士——唉，他又算得了什么？她把这层掂了掂，发觉自己脸红了。哦，她就非得在他跟前挣个好印象不可？那她可真够傻的！
 
 当然，还有那位老先生在，可她看不出这一回怎么能指望他搭把手。毫无疑问，他能像罗宾那样把她一卷带走，可那之后等着的是什么？那条路她望去黑黢黢的，便掉头避开了。细想起来，留在这英格兰，可盼的本就不多，可是——主啊，她到底犯了什么毛病，竟还死死抱着这场化装戏不放？
 
@@ -5375,7 +5422,8 @@ Sir Anthony pushed it towards him. “You’re very energetic, Charles,” he re
 
 “Oh, come now!” protested Mr. Belfort. “It’s past nine, man! The fact of the matter is, Orton offers me a hundred guineas for her, but I told him she was more than half promised to you. But if you think she’s not up to your weight﻿—”
 ===Chinese===
-安东尼·范肖爵士（Sir Anthony Fanshawe）正独自用着早餐，仆人来报贝尔福特（Belfort）先生到。尊贵的查尔斯（Charles）走进来时，他从一份煎得红嫩的牛里脊上抬起头，和颜悦色地招呼他分享这顿饭。
+
+安东尼·范肖爵士（Sir Anthony Fanshawe）正独自用着早餐，仆人来报贝尔福特（Belfort）先生到。尊敬的查尔斯（Charles）走进来时，他从一份煎得红嫩的牛里脊上抬起头，和颜悦色地招呼他分享这顿饭。
 
 「一个钟头前就用过啦。」贝尔福特先生爽利地说。「不过再来点那麦芽酒，我不推辞。」
 
@@ -5475,15 +5523,16 @@ He went leisurely to White’s, and found there a sprinkling of people, early in
 
 Sir Anthony returned to his paper, and did not look up again until a laughing voice said: “Oh, he’s gone off to take a lesson from Galliano! Belfort held out for swords, and of course Rensley wanted pistols.”
 ===Chinese===
+
 「唔，他听了倒是出奇地安静——不过这可算不得他什么把柄，托尼。老天，我敢说他跟您一个样，早饭没下肚，对什么都提不起兴致。」
 
 「多半是。」安东尼爵士应道，从镜子前走开。
 
-尊贵的查尔斯兴冲冲地辞别了他，跑去通知雷蒙德·奥顿爵士，说那匹灰母马已经许了人了。
+尊敬的查尔斯兴冲冲地辞别了他，跑去通知雷蒙德·奥顿爵士，说那匹灰母马已经许了人了。
 
 他走后，安东尼爵士还在屋子中央立了好一阵，神思一片彻底的空茫，凝望着对面的墙壁，和墙上挂着的祖父画像。随后他踱到写字台前坐下，从容不迫地拉过一张纸。他往墨水池里蘸了鹅毛笔，在纸上写下六七行字，末了笔锋豪放地一挥，签下自己的名字。他把写就的信从头读了一遍，往纸上撒了吸墨的细沙。信以一枚干胶封签封口，再滴上一大团红火漆，放进了写字台的一个抽屉。安东尼爵士起身，唤人取来帽子和手杖，出门上街去了。
 
-他慢悠悠地踱到怀特俱乐部（White's），虽说时辰尚早，里头已稀稀落落坐了些人。他在空壁炉边落座，取过一份报纸。人来人往，其中有梅里奥特先生，安东尼爵士同他愉快地寒暄了一两句。对那场悬在头上的决斗，他只字不提，只盼梅里奥特先生明晚来与他共进晚餐。普鲁登丝（Prudence）应承下来，外表平静得无可挑剔，胸中却揣着一颗往下沉的心。这一夜没带来什么高明的主意，随清晨一道登门的，是那位尊贵的查尔斯——在她眼里，他陡然成了个兴冲冲、没心没肺的小畜生。她自觉赴安东尼爵士之约的希望渺茫，可这千万不能让那位大块头绅士瞧出端倪。她淡淡做出一点想脱身的样子，不多时便随德弗罗（Devereux）先生出了门——那位正想请她参谋着挑一件绣花马甲。
+他慢悠悠地踱到怀特俱乐部（White's），虽说时辰尚早，里头已稀稀落落坐了些人。他在空壁炉边落座，取过一份报纸。人来人往，其中有梅里奥特先生，安东尼爵士同他愉快地寒暄了一两句。对那场悬在头上的决斗，他只字不提，只盼梅里奥特先生明晚来与他共进晚餐。普鲁登丝（Prudence）应承下来，外表平静得无可挑剔，胸中却揣着一颗往下沉的心。这一夜没带来什么高明的主意，随清晨一道登门的，是那位尊敬的查尔斯——在她眼里，他陡然成了个兴冲冲、没心没肺的小畜生。她自觉赴安东尼爵士之约的希望渺茫，可这千万不能让那位大块头绅士瞧出端倪。她淡淡做出一点想脱身的样子，不多时便随德弗罗（Devereux）先生出了门——那位正想请她参谋着挑一件绣花马甲。
 
 安东尼爵士回到他的报纸上，直到一个含笑的嗓音响起，才再度抬头：「哦，他找加利亚诺（Galliano）上课去啦！贝尔福特咬定要用剑，伦斯利嘛，自然巴不得用手枪。」
 
@@ -6007,13 +6056,14 @@ Robin shrugged that aside. “I hold to my opinion. But if he suspects﻿—why,
 “It’s a comfortable belief, child. Give you joy of it. I dine with him tomorrow. Be sure, I step warily.”
 
 ===Chinese===
+
 「我看更想揍你一顿。你准是疯了！」
 
 她看出他正窝着一腔火，赶紧设法岔开。「我这次脱身，还得谢谢安东尼爵士。你对此有何高见？」
 
 「你是认为，他掌握了你的秘密？那你先前必定失检得厉害！」
 
-「一丝一毫也没有。我发誓，我没给过他半点起疑的因头。除非——」她皱着眉顿住了。「也就是在威奇恩德（Wych End）同他一起住过的那一小段。仅此而已。」
+「一丝一毫也没有。我发誓，我没给过他半点起疑的因头。除非——」她皱着眉顿住了。「也就是去威奇恩德（Wych End）同他小住的那一小茬。仅此而已。」
 
 罗宾耸耸肩，把这话撇在一边。「我坚持我的看法。不过他若是起了疑——咦，看来他倒有意守口如瓶。」
 
@@ -6111,11 +6161,12 @@ The stranger tried to break away. “Nothing, sir, I assure you! A matter for my
 The stranger disclaimed quickly, shooting a swift, scared glance up and down the road. Markham’s suspicions grew, and he drew a bow at a venture. “I believe you’re some damned Jacobite, skulking in hiding,” he said.
 
 ===Chinese===
+
 马卡姆先生顿了顿，把来人从头到脚更仔细地打量了一遍。这人周身透着一股神秘气，还隐隐带着些紧张的意味。倘若此公是勋爵大人旧日的同伙，那么从他身上探出些分量不轻的东西来，大有可能。「我是巴勒姆勋爵的朋友。」马卡姆用一种存心叫人放心的口吻说。「赏个脸，随我上我的寓所走一遭吧。」
 
 那生客仿佛整个人往里一缩；他慌忙辞谢了这份抬举：他要见的是勋爵大人本人，旁人一概不干。
 
-马卡姆先生的疑心彻底被勾了起来。他一把攥住生客的胳膊肘，撇开那套哄劝的调子，恶声恶气地说：——「是啊，你急得恨不能马上脱身，是不是？倒说说，你们这号人有什么话要对巴勒姆勋爵讲，竟不能叫旁人听见？」
+马卡姆先生的疑心彻底被勾了起来。他一把攥住生客的胳膊肘，撇开那套哄劝的调子，恶声恶气地说：「是啊，你急得恨不能马上脱身，是不是？倒说说，你们这号人有什么话要对巴勒姆勋爵讲，竟不能叫旁人听见？」
 
 生客挣扎着想脱身。「没什么，先生，我向您保证！是一桩只入勋爵大人私耳的事！求您别扣住我。」
 
@@ -6137,7 +6188,8 @@ The protestations died away; the stranger went sullenly beside Mr. Markham unti
 “Ask him!” the man replied. “I’m ready to sell his lordship what I hold, but if you, who say you’re a friend of his, are fool enough to give me up, I’ll disclose all I know, and then where will his fine lordship be?”
 
 ===Chinese===
-生客几不可察地一悸，又重新挣了一挣。马卡姆把攥着的那条胳膊攥得更紧，拽着生客沿广场走去。生客惊惶地尖着嗓子抗议；他慷慨激昂地赌咒发誓，说自己绝非詹姆士党人，马卡姆先生却全然不为所动。马卡姆说：——「你若真有关于巴勒姆勋爵的情报要卖，那你走你的，与我无干。若没有——哼，咱们就瞧瞧法律能从你嘴里掏出些什么！」
+
+生客几不可察地一悸，又重新挣了一挣。马卡姆把攥着的那条胳膊攥得更紧，拽着生客沿广场走去。生客惊惶地尖着嗓子抗议；他慷慨激昂地赌咒发誓，说自己绝非詹姆士党人，马卡姆先生却全然不为所动。马卡姆说：「你若真有关于巴勒姆勋爵的情报要卖，那你走你的，与我无干。若没有——哼，咱们就瞧瞧法律能从你嘴里掏出些什么！」
 
 抗议声渐渐息了；生客闷闷地走在马卡姆先生身边，一直走到马卡姆寄宿的宅子跟前。他被引进主人的屋里，被吩咐坐下。两人隔着桌子对面而坐，生客两手捧着他那顶破帽子，眼睛不时朝门口偷偷瞟去。
 
@@ -6189,9 +6241,10 @@ The stranger said evasively that it had fallen into his hands. He saw no reason 
 The stranger answered in some alarm that of a certainty he could prove nothing, since he could not, for obvious reasons, come into the open. Mr. Markham’s dissatisfaction grew. “I don’t see what use this is. I believe I’d better give you up.”
 
 ===Chinese===
+
 生客先还想虚张声势、百般抵赖，可他心里存着几分怕，那是明摆着的。马卡姆先生耐着性子由他闹了一阵，末了站起身来，意味深长地吐出一句要唤他的仆人来。虚声恫吓顿时变成了哼哼哀告；生客终于从贴身口袋里掏出一封折好的信，马卡姆先生相当急切地一把抢了过去。
 
-信上是五六行字迹娟秀的话，抬头不是别人，正是乔治·默里勋爵（Lord George Murray），内容是拉拢两位绅士投身叛乱的若干指望，两人的姓名只以一个首字母暗示；他终于读到了落款。科尔尼（Colney）这个名字没让马卡姆先生得出任何头绪，生客却绷着脸说：——「这就是我那天瞧见出门兜风的那人的名字。那个自称巴勒姆勋爵的。」
+信上是五六行字迹娟秀的话，抬头不是别人，正是乔治·默里勋爵（Lord George Murray），内容是拉拢两位绅士投身叛乱的若干指望，两人的姓名只以一个首字母暗示；他终于读到了落款。科尔尼（Colney）这个名字没让马卡姆先生得出任何头绪，生客却绷着脸说：「这就是我那天瞧见出门兜风的那人的名字。那个自称巴勒姆勋爵的。」
 
 「这封信怎么落到你手里的？」
 
@@ -6702,9 +6755,10 @@ Sure the world was upside down. And who would have thought it of the large gentl
 Well, she had said him nay: that had been of instinct, because she loved him, and it was not in a lover’s part to take the selfish course. But the devil was in it the gentleman refused to take her nay. There seemed to be no counter for that; she perceived that she was doomed to become Lady Fanshawe. A slow smile played around the corners of her mouth. No use pretending it was not a role she had an ambition to play; not much use either to pretend she would escape from Sir Anthony, and hide herself abroad. It might be a difficult matter, she reflected, but honesty forced her to admit it was not the difficulty of it deterred her. If when the time came the sleepy gentleman still claimed her she would be his for the taking: there was, faith, a limit to altruism. But he should be granted a respite; he must have time to think it over carefully. Maybe he had fallen under a spell of her unconscious weaving, and might later achieve sanity again. Egad, he had a position to maintain in the world, and an old name to consider. He would thank her perhaps for her nay. A gloomy thought to take to bed with one.
 
 ===Chinese===
+
 普鲁登丝（Prudence）在候着开门迎她进屋的约翰（John）面前端出一副不动声色的面孔，却踮着脚尖溜过罗宾（Robin）卧房的门口，径自进了自己的房间，没有照例去他那里坐上一坐。她宁可等到明天早上再会她那位目光锐利的弟弟，那时她或许已能把自家心神拿捏住了。
 
-这世界准是颠倒过来了。再说，谁想得到那位高大的绅士会来这一手？她本以为自己再没什么可吃惊的了，可他这桩离奇的求婚偏来驱散这类念头。何况他是当真的：这一点毋庸置疑。她一面预备就寝，一面把这事细细思量了许久，心绪颇为不宁。那位先生临别的话萦绕不去；他说得斩钉截铁；她相信他绝非那种许了诺却不践约的男人。
+这世界准是颠倒过来了。再说，谁想得到那位大块头绅士会来这一手？她本以为自己再没什么可吃惊的了，可他这桩离奇的求婚偏来驱散这类念头。何况他是当真的：这一点毋庸置疑。她一面预备就寝，一面把这事细细思量了许久，心绪颇为不宁。那位先生临别的话萦绕不去；他说得斩钉截铁；她相信他绝非那种许了诺却不践约的男人。
 
 唉，她回绝了他：那是出于本能，因为她爱他，而恋人不该拣自私的一条路走。可恨的是，这位绅士竟不肯领受她的回绝。这一手似乎无解；她明白自己命里注定要做范肖夫人了。一缕慢悠悠的笑意在她嘴角漾开。不必硬装她对这角色无意扮演；也不必多装她会逃离安东尼·范肖爵士（Sir Anthony Fanshawe），遁迹海外。她思忖，那也许是桩难事，但诚实逼她承认，令她却步的并非事之艰难。倘若时辰一到，这位睡眼惺忪的绅士仍要她，那她便任他取去：老实说，利他之心也总有个限度。不过也该给他一段宽限；他总得有时间细想。也许他中了她在无意之间织就的魔咒，日后还能恢复清醒。天哪，他在世上自有身份要撑持，还有古老的姓氏要顾念。他说不定还要感激她的回绝呢。揣着这么个念头上床，可真够丧气的。
 
@@ -6716,7 +6770,8 @@ Robin forebore to wake her. Something had gone amiss; that was sure. He had awai
 There came soon a knock on the door into the street, and a few minutes later Sir Anthony Fanshawe was ushered into the room.
 
 ===Chinese===
-她睡得断断续续；晚间那场事在她梦里作祟，而每次转醒，一幅安稳生活的图景，还有一位高大绅士的爱情，便来煎熬她。长夜在清醒的思虑中挨过；直到灰蒙蒙的黎明她才睡着，日上三竿罗宾探头进来看她时，犹自酣睡未醒。
+
+她睡得断断续续；晚间那场事在她梦里作祟，而每次转醒，一幅安稳生活的图景，还有一位大块头绅士的爱情，便来煎熬她。长夜在清醒的思虑中挨过；直到灰蒙蒙的黎明她才睡着，日上三竿罗宾探头进来看她时，犹自酣睡未醒。
 
 罗宾不忍唤醒她。准是出了什么岔子；这没什么可疑的。昨夜他一直候着她回家，听见她蹑手蹑脚地打他门前溜回自己房里。这本身便说明了一切。罗宾推掉了陪洛斯托夫特夫人（Lady Lowestoft）驱车出门访友的邀约，坐下来静候姐姐醒来。
 
@@ -6824,9 +6879,10 @@ A quick frown flitted across the smoothness of Robin’s brow. He spoke the thou
 The door was opened again. “My Lord Barham!” announced a lackey, and my lord came in, all scented, and powdered, and patched.
 
 ===Chinese===
+
 「别为这个烦心。这件事也容我说上一句。无论结果如何，她都会嫁我，这一点她自己也清楚。我已说过，我会恭候巴勒姆继承权的定局；依我看，那不过是给自尊心一点抚慰。可我要她尽快脱出这场化装戏。我为此而来。」
 
-「我们这一家人，先生，向来彼此相扶。该由普鲁做决定，由我来支持她的决定。说实话，我多少与她所见相同。我相信老爷子能把他的事务料理妥帖。再说，我们同他绑在一条船上；这样的戏码我们演得太多，如今不能掉头不顾。」
+「我们这一家人，先生，向来彼此相扶。该由普鲁做决定，由我来支持她的决定。说实话，我多少与她所见相同。我相信老先生能把他的事务料理妥帖。再说，我们同他绑在一条船上；这样的戏码我们演得太多，如今不能掉头不顾。」
 
 「这我并不求你们。我只求容我也尽一份力。据我所知，你身处几分危险之中。我在某些圈子里有些影响；我想我能帮得上你。倘若我能为你求得赦免，梅里奥特（Merriot）一家便可以销声匿迹，寻一处安全的僻静之地，恭候巴勒姆继承权的定局。」
 
@@ -6986,6 +7042,7 @@ Sir Anthony preserved his calm. “I don’t think it. But I trust his lordship 
 His lordship signified with a gracious wave of his hand that he would spare Sir Anthony. “But do not try me too far!” he warned. “Like all men of great brain, I am choleric when pressed. You give me to understand that you do not consider that I﻿—I, Tremaine of Barham!﻿—can take care of my daughter!”
 
 ===Chinese===
+
 「我叹服我自己的克制。请承认我耐心绝大。你尽可以称之为容忍。我没有唤你出去决斗。我在克己！」
 
 「我总不能同我未来的岳父大人拔剑相对，所以还请您继续克己，先生。」
@@ -6994,7 +7051,7 @@ His lordship signified with a gracious wave of his hand that he would spare Sir 
 
 「这话，」罗宾老大不情愿地说，「倒真不是虚言。」
 
-安东尼爵士不动声色。「我不信。不过我信托庇勋爵大人肯饶我这条性命。」
+安东尼爵士不动声色。「我不信。不过我相信勋爵大人肯饶我这条性命。」
 
 勋爵大人宽厚地一挥手，示意他肯饶过安东尼爵士。「只是你休要欺人太甚！」他警告道。「一如所有脑力伟大之人，我受了逼迫便易动肝火。你这是要我知道，你不认为我——我，巴勒姆的特雷梅因！——照管不了我的女儿！」
 
@@ -7173,7 +7230,8 @@ My Lord Barham, when he left Arlington Street, sauntered back to his lodgings in
 
 My lord came to his rooms in Half Moon Street to find that a visitor awaited him. My lord’s valet took his hat and cane, and murmured the name of Markham. My lord listened with a head gently inclined in interest, and went into his dining-room, smoothing a wrinkle from a satin sleeve.
 ===Chinese===
-这时，尊贵的查尔斯（The Honourable Charles）露面来请梅里奥特先生（Mr. Merriot），进一步的商谈便到此为止。普鲁登丝（Prudence）随贝尔福特先生（Mr. Belfort）去了。当天晚些时候，她在怀特俱乐部（White's）遇见安东尼爵士（Sir Anthony）。她一时有些窘迫，可范肖（Fanshawe）举止间自有什么，把那点窘迫驱散了。他陪她走回家去；倘若她还提心他会来一段情话绵绵，这份担忧也很快烟消云散。他果然如自己说过的那样，做她的极好的朋友。直到同他分手以后，她才意识到这位绅士的态度里占有欲何等强烈。他似乎认为她已然属于他了。她细细思量这个问题，得出的结论是：他这样想，或许不无道理。
+
+这时，尊敬的查尔斯（The Honourable Charles）露面来请梅里奥特先生（Mr. Merriot），进一步的商谈便到此为止。普鲁登丝（Prudence）随贝尔福特先生（Mr. Belfort）去了。当天晚些时候，她在怀特俱乐部（White's）遇见安东尼爵士（Sir Anthony）。她一时有些窘迫，可范肖（Fanshawe）举止间自有什么，把那点窘迫驱散了。他陪她走回家去；倘若她还提心他会来一段情话绵绵，这份担忧也很快烟消云散。他果然如自己说过的那样，做她的极好的朋友。直到同他分手以后，她才意识到这位绅士的态度里占有欲何等强烈。他似乎认为她已然属于他了。她细细思量这个问题，得出的结论是：他这样想，或许不无道理。
 
 巴勒姆勋爵（Lord Barham）离开阿灵顿街（Arlington Street）后，一路闲庭信步地踱回寓所，兴致极佳。安东尼爵士对这出化装把戏知道了个底朝天，他对此全无异议；同原定计划区区这样一点偏差，还不足以搅扰勋爵大人的心绪。那颗敏捷的头脑，正忙着把安东尼爵士嵌进勋爵大人的运筹妙局里去。他带着得意的微笑暗自盘算：那位万事不肯轻信的约翰（John），就该瞧瞧，连一个睡眼惺忪的大汉，也得如何随着他的笛声起舞。
 
@@ -7724,7 +7782,8 @@ She did; the very thought of it drove the blood from her face. Desperately she c
 Mr. Markham thought it well, since she struggled so, to extemporise a little. “When I leave this ball tonight,” he said, “this letter goes into a friend’s keeping. If anything were to happen to me it would be published at once, and if, in a week from now you and I are not on the road to Scotland I myself shall take it to the proper quarters. You will be sorry then that you would not lift a finger to save your father!”
 
 ===Chinese===
-马卡姆先生足足花了二十分钟，才叫她相信：她这样蛮不讲理，无异于亲手把她爸爸送上绞架。她又挣扎又哭泣；她嚷着要把这事原原本本告诉爸爸，爸爸会去找布特勋爵（Lord Bute）说项，一切都会太平。马卡姆先生说，布特勋爵纵然想帮汉弗莱爵士——这几乎不可能——也决计没有那份力道。汉弗莱爵士在这封信里写下了大逆不道的文字。莱蒂总该如何道那意味着什么吧？
+
+马卡姆先生足足花了二十分钟，才叫她相信：她这样蛮不讲理，无异于亲手把她爸爸送上绞架。她又挣扎又哭泣；她嚷着要把这事原原本本告诉爸爸，爸爸会去找布特勋爵（Lord Bute）说项，一切都会太平。马卡姆先生说，布特勋爵纵然想帮汉弗莱爵士——这几乎不可能——也决计没有那份力道。汉弗莱爵士在这封信里写下了大逆不道的文字。莱蒂总该知道那意味着什么吧？
 
 她知道；单是这念头一起，血色便从她脸上褪尽。她在心里拼命四处摸索，想寻出一处救兵。
 
@@ -8040,7 +8099,8 @@ A smile flitted across Robin’s face. There was a light in his eyes which made 
 “Lord, the man’s a fool!” said Robin. “But, troth, he doesn’t know you, sir!”
 
 ===Chinese===
-勋爵大人沉吟了一下。「这在我看来，是最富诗意的一场公道。」他解释道。「实在是想得精妙入骨。」他悠荡着一只脚，甜甜地俯视着鞋上的银扣微笑。「涅墨西斯！」他叹道。「我那位慕尼黑朋友竟把我看得这般无足轻重：这我不能原谅。他竟以为能让我——我，巴勒姆的特雷梅因（Tremaine of Barham）！——屈从于他那一文不值的心意！他竟敢——这样的孟妄你听了都要打颤——他竟敢对我出言威胁！他视我如一只火中取栗的猫爪子。我几乎要打心底里生出几分怜悯他了。可这终究是一桩僭慢。」他严峻地摇了摇头。
+
+勋爵大人沉吟了一下。「这在我看来，是最富诗意的一场公道。」他解释道。「实在是想得精妙入骨。」他悠荡着一只脚，甜甜地俯视着鞋上的银扣微笑。「涅墨西斯！」他叹道。「我那位慕尼黑朋友竟把我看得这般无足轻重：这我不能原谅。他竟以为能让我——我，巴勒姆的特雷梅因（Tremaine of Barham）！——屈从于他那一文不值的心意！他竟敢——这样的狂妄你听了都要打颤——他竟敢对我出言威胁！他视我如一只火中取栗的猫爪子。我几乎要打心底里生出几分怜悯他了。可这终究是一桩僭慢。」他严峻地摇了摇头。
 
 「马卡姆知道您的某些底细？」罗宾皱起眉头。「是那封信？」
 
@@ -8422,7 +8482,7 @@ Miss Letty rubbed her eyes; it was so like a dream, so unreal, that she began to
 
 他已重新蹬上马靴，正费力地往身上套外衣。再过几分钟，他已翻身跃上马鞍，在马耆甲上方深深俯身行礼。月光把他的金发染成银色；喉头一粒宝石眨眼般闪烁；面罩后面，莱蒂觉得自己看见他的双眼泛着蓝光。「*Au revoir, ma belle!*」他说罢，在鞍上坐直了身子。「把这位小姐送回城去！」他对车夫简短地说。又用一种奇怪的语言，对那持枪的汉子匆匆交代了一句；那匹躁动不宁的马被拨转过来，三角帽朝莱蒂挥了一挥。随即马儿一跃向前，横越荒原；速度渐催渐快，成了疾驰，不多时，两个骑手便翻过一座小丘的脊线，消失无踪。
 
-莱蒂小姐揉了揉眼睛；这一切太像一场梦，太不真切了，她开始怀疑起自己的耳目。可她颈上的珍珠确已不在，几步开外的地上，横着一团黑影——那身形，曾经是格雷戈里（Gregory）·马卡姆。
+莱蒂小姐揉了揉眼睛；这一切太像一场梦，太不真切了，她开始怀疑起自己的耳目。可她颈上的珍珠确已不在，几步开外的地上，横着一团黑影——那身形，曾经是格雷戈里·马卡姆。
 
 ## XXIV Return of Miss Grayson / XXIV 格雷森小姐归来
 
@@ -8526,9 +8586,10 @@ Robin slipped the gold ring from his finger and tossed it to Prudence. “Pocket
 Robin watched John climb on to the box and gather up the reins. “It’s a most suspicious mind, alack. Well, *en avant*!” He jumped up into the coach, and Prudence swung herself into the saddle again.
 
 ===Chinese===
+
 「瞎说！」普鲁登丝道。「咱们不过是出门访友。谁会起疑？莱蒂小姐总得有人护送回家。老天，这差事疯得可以！」
 
-罗宾从手指上捋下金戒指，抛给普鲁登丝。「把它收好：不能让她知道。天哪，这事要是传进你那座的耳朵，我怕是要吃不了兜着走了。」
+罗宾从手指上捋下金戒指，抛给普鲁登丝。「把它收好：不能让她知道。天哪，这事要是传进你那座山的耳朵，我怕是要吃不了兜着走了。」
 
 「我会护着你的。」他姐姐应承道。「我敢说，他没准儿能猜着真相。」
 
@@ -8562,7 +8623,8 @@ The light chaise pulled up with them; Miss Merriot’s face appeared at the wind
 “Good God, child!” Miss Merriot was aghast. “Markham? Highwaymen? But what have you to do with all this?”
 
 ===Chinese===
-「我没法说；我没法说；这一切太可怕了！」莱蒂一阵哆嗦。「格雷戈里（Gregory）·马卡姆死了，哦天哪！我不能同他的尸首并排坐着一路回城去。我不能！」
+
+「我没法说；我没法说；这一切太可怕了！」莱蒂一阵哆嗦。「格雷戈里·马卡姆死了，哦天哪！我不能同他的尸首并排坐着一路回城去。我不能！」
 
 轻便马车随他们停了下来；梅里奥特小姐的脸出现在车窗口。「这是怎么了，我的彼得？*我的名誉作保*——这不是莱蒂么？哎呀，孩子，这是怎么弄的？你姑母呢？」
 
@@ -9292,9 +9354,10 @@ The affair was, in fact, a strange mystery, but the officers of the Law hoped to
 Sir Humphrey shook his head gravely when he found himself alone with his daughter, and said only that they were not likely to hear the end of this for many a long day.
 
 ===Chinese===
+
 众人觉得这话显出几分实在的见识，可一位小姐同一对拦路强盗相处得这般安然自若，终究非同寻常。
 
-莱蒂小姐觉得，最稳妥的莫如尽量咬住第三个人的说法。她面不改色地一口承认：那名同她决斗过的强盗中等身材，棕色头发，相貌毫不出奇。被问到他是否如车夫所言是个谈吐儒雅之人时，她显得有些拿不准。说他儒雅，她倒未必肯，可她承认，他颇有几分绅士的气派。是的，他吻过她的手，这不假；可在她看来，念着他先前把她的珍珠顺手摸了去，这一吻简直比羞辱好不了多少。「不管他是谁，」她宣称，「他把我从一个恶徒手里救了出来，我对他感激不尽。」
+莱蒂小姐觉得，最稳妥的莫如尽量咬住第三个人的说法。她面不改色地一口承认：那名下场决斗的强盗中等身材，棕色头发，相貌毫不出奇。被问到他是否如车夫所言是个谈吐儒雅之人时，她显得有些拿不准。说他儒雅，她倒未必肯，可她承认，他颇有几分绅士的气派。是的，他吻过她的手，这不假；可在她看来，念着他先前把她的珍珠顺手摸了去，这一吻简直比羞辱好不了多少。「不管他是谁，」她宣称，「他把我从一个恶徒手里救了出来，我对他感激不尽。」
 
 面对诱拐这一层，问案的诸公纷纷摇头，将信将疑。诱拐是桩刑事罪名，可在王家大道（the King's Highway）上杀人——。
 
@@ -9318,15 +9381,16 @@ It cost her something to stand out so resolutely against him; for all her calm s
 She stood still before him, a slim figure in dove-gray velvet, one hand fingering the black ribbon that held her quizzing-glass, and her tranquil eyes resting on his face. Even though he was angry with her for her obstinacy he could find it in him to admire the firm set of her mouth, and the clean-cut determination of her chin. She had spirit, this girl, in the man’s clothes, and with the man’s brain. Ay, and she had courage too, and a calmness of demeanour that pleased. No hysterics there; no sentimentalism; no wavering that one could see. Bravery! He warmed to the thought of it. She made nothing of this masquerade; she had faith in herself, and for all the restfulness that characterized her, that slow speech, and the slow smile she had, the wits of her were quick, and marvellously resourceful. She would fleece the wolf at cards, flash a sword out on a party of Mohocks, and stand by with a cool head while her brother fought a grim duel. She could even contemplate a duel on her own account without outward flinching.
 
 ===Chinese===
+
 洛斯托夫特夫人（My Lady Lowestoft）说话算话：她把宾客们径直载到里士满（Richmond）的宅子里，为免有人觉得这般避居形迹可疑，还在那儿大张旗鼓办了一场盛大的舞会。伦敦全城人士悉数到场，连巴勒姆勋爵（Lord Barham）也来了——他一身银色织锦，华彩逼人得叫人睁不开眼，神情又慈和得不得了。安东尼·范肖爵士（Sir Anthony Fanshawe）也在场。他同梅里奥特小姐（Miss Merriot）跳了好几支舞，莫利纽克斯先生（Mr. Molyneux）便倾向于认为，这一向是良缘天成的路数。与他持同见的人着实不少：普鲁登丝（Prudence）就对罗宾（Robin）说，自己都快生出妒意了。
 
-当晚她同那位魁梧的绅士小小地角力了一场意志：他既已允诺去探望妹妹，便想带普鲁登丝同去。她却死活不肯；她自己也是有些主意的，那一声「不」字出口，能斩钉截铁得很。
+当晚她同那位大块头绅士小小地角力了一场意志：他既已允诺去探望妹妹，便想带普鲁登丝同去。她却死活不肯；她自己也是有些主意的，那一声「不」字出口，能斩钉截铁得很。
 
 说实在的，她并不怎么愿意以眼下这副装束去拜见恩德比夫人（Lady Enderby）。安东尼爵士多少猜到了几分，便把他妹妹描画得叫人安心。他说，她是个随和通透的人，全不把世俗成规放在眼里。可普鲁登丝仍执意回绝。随安东尼爵士下汉普郡（Hampshire），便意味着她须当即嫁给他；她想先看看那位老先生的诉求有何结果。对安东尼爵士，得防着他自己这一层。
 
 这样决绝地与他相抗，她不是不付代价的；她表面上镇定，心里却烦乱难安，待安东尼爵士不再相逼，她眼中不觉露出怅惘之色。他脸上那副神情，她从前见过一两回；她记得打一开始自己还对罗宾说过，决不愿与这个人作对。可不是么，千真万确，他是个难以抗衡的人。但人终归有自己的骄傲。老天，一份情爱若竟巴望看着这位绅士被拽下来，娶个女冒险家回家，那这份情爱也未免太廉价了。他那位妹妹对他的婚事，多半还打着些他不知情的算盘。巴勒姆勋爵的女儿倒还过得去；一个冒名顶替者的女儿，那可就大大不妙了。
 
-她静静立在他面前，一身鸽灰色天鹅绒，身形颀长，一手摩挲着悬单片眼镜的黑缎带，一双沉静的眼睛凝在他脸上。纵然他正为她的执拗着恼，也仍不禁暗自赏识她那抿得坚决的唇，和下颌透出的干净利落的决断。这姑娘有胆魄，穿着男人的衣裳，配着男人的头脑。是啊，她还有勇气，还有一副令人惬意的沉静气度。没有歇斯底里，没有伤感滥情，也瞧不见半分摇摆。勇敢！想到这个，他心头便热了起来。这场化装戏她全没放在心上；她对自己有信心，而且别看她一派闲适作派——说话慢条斯理，笑容也是缓缓绽开——她的头脑却快得很，且足智多谋得惊人。她能在牌桌上把那匹狼剪个精光，能拔剑扑向一伙摩霍克匪徒（Mohocks），还能在兄长拼一场恶斗时在一旁沉着照应。乃至自己身涉决斗，她也能面不改色，从容掂量。
+她静静立在他面前，一身鸽灰色天鹅绒，身形颀长，一手摩挲着悬单片眼镜的黑缎带，一双沉静的眼睛凝在他脸上。纵然他正为她的执拗着恼，也仍不禁暗自赏识她那抿得坚决的唇，和下颌透出的干净利落的决断。这姑娘有胆魄，穿着男人的衣裳，配着男人的头脑。是啊，她还有勇气，还有一副令人惬意的沉静气度。没有歇斯底里，没有伤感滥情，也瞧不见半分摇摆。勇敢！想到这个，他心头便热了起来。这场化装戏她全没放在心上；她对自己有信心，而且别看她一派闲适作派——说话慢条斯理，笑容也是缓缓绽开——她的头脑却快得很，且足智多谋得惊人。她能在牌桌上把那匹狼剪个精光，能拔剑扑向一伙摩霍克匪徒（Mohocks），还能在弟弟拼一场恶斗时在一旁沉着照应。乃至自己身涉决斗，她也能面不改色，从容掂量。
 
 ===Original===
 Involuntarily Sir Anthony’s face softened. “My dear, I hate to leave you here,” he said.
@@ -9342,6 +9406,7 @@ There was a momentary tightening of the mouth. “If that tiresome old gentleman
 Came the deep twinkle. “Oh, I know, sir! You would say to the devil with him. We often do.”
 
 ===Chinese===
+
 安东尼爵士的脸不由得柔和下来。「亲爱的，我舍不得把你留在这儿。」他说。
 
 笑意悄悄爬回那双灰眼睛里。「我还当你在生我的气呢，托尼（Tony）。」
@@ -9352,7 +9417,7 @@ Came the deep twinkle. “Oh, I know, sir! You would say to the devil with him. 
 
 他的唇倏地一抿。「倘若那个恼人的老先生不是你父亲，普鲁——」
 
-他眼底深处又漾起那点亮光。「哦，我知道，爵士！您是想说，让他见鬼去吧。我们父女俩常这么说。」
+她眼底深处又漾起那点亮光。「哦，我知道，爵士！您是想说，让他见鬼去吧。我们姐弟俩常这么说。」
 
 ===Original===
 He laughed. “You’re a disrespectful couple. I believe I’ll postpone my visit to Hampshire.”
@@ -9368,7 +9433,8 @@ He laughed. “You’re a disrespectful couple. I believe I’ll postpone my vis
 She had few feminine evasions at her command, few subtleties. “To say truth, sir, you shake my resolution.”
 
 ===Chinese===
-他笑了。「你们这对父女，可真没大没小。我看，我还是把汉普郡之行往后挪一挪吧。」
+
+他笑了。「你们这对姐弟，可真没大没小。我看，我还是把汉普郡之行往后挪一挪吧。」
 
 「托尼，你若想讨我欢心，就照原定的计划动身。」
 
@@ -9598,7 +9664,7 @@ The eyes were keen and searching. “Yes?” said Sir Anthony. “And wherefor?�
 
 「喂，朋友？怎么？匆匆忙忙往哪儿去呀？」
 
-母马被逼得站定了。约翰望着那张俊朗而慵懒的脸，急切地开口。「请让我过去，爵士。我得赶到老爷那儿去。」
+母马被逼得站定了。约翰望着那张俊朗而慵懒的脸，急切地开口。「请让我过去，爵士。我得赶到勋爵大人那儿去。」
 
 那双眼睛却锐利起来，究诘地望定他。「哦？」安东尼爵士说。「那又是为了什么呢？」
 
@@ -9620,11 +9686,11 @@ John looked doubtful. The large gentleman had a masterful way with him, but John
 
 搭在笼头上的那只大手扣紧了；那副慵懒神气一扫而空。「比先前更不能放了，朋友。她是什么时候被拿的？来，把事情原原本本讲给我听，要快！」
 
-「她这会儿就在大路上，爵士，就在我后头！我得去报老爷。」
+「她这会儿就在大路上，爵士，就在我后头！我得去报勋爵大人。」
 
-「我们就不去惊动他老人家了。」安东尼爵士说。「这事归我管。」
+「我们就不去惊动勋爵大人了。」安东尼爵士说。「这事归我管。」
 
-约翰面露迟疑。这位大块头绅士自有一股说一不二的气派，可约翰心里，还是只肯信老爷一个。他便等着。
+约翰面露迟疑。这位大块头绅士自有一股说一不二的气派，可约翰心里，还是只肯信勋爵大人一个。他便等着。
 
 ===Original===
 
@@ -9698,7 +9764,7 @@ John, reining in under the trees beside the large gentleman, nodded assent. It w
 
 约翰在树底下、大块头绅士身旁收住马，点头应承。他心里琢磨着，肯推拒安东尼爵士吩咐的人，天下可没有几个。
 
-「我打算把你家小姐带下去，送到汉普郡（Hampshire）我妹妹那儿。母马我要留给她骑，不过先把她带上菊花青马坐我身前，直到脱开众人的视线。我们尽早找地方停下给她换骑，只是恐怕，约翰，你就得走回里士满了。你把我干的事告诉罗宾先生（Mr. Robin），尽快把他从那地方弄出去。让他知道他妹妹安然在我手里，还要极力催他快逃。」他顿了顿；约翰点头。「至于我的旅行马车：——你把它打发到恩德比夫人（my Lady Enderby）府上去。我最好给你一张便条，交给我那仆人。」记事本掏了出来：安东尼爵士潦草涂了几行，交给约翰。「要叫人明白，你是来给我送过信的。梅里奥特先生（Mr. Merriot）不在那儿尽地主之谊，我自然也不便在洛斯托夫特夫人（my Lady Lowestoft）府上留宿。我已告诉我的仆人，我或许要在一位朋友家中途落脚，那地方略微偏僻，所以今夜我不到驿站与马车汇合，也没什么可怪的。清楚了么？」
+「我打算把你家小姐带下去，送到汉普郡（Hampshire）我妹妹那儿。母马我要留给她骑，不过先把她带上菊花青马坐我身前，直到脱开众人的视线。我们尽早找地方停下给她换骑，只是恐怕，约翰，你就得走回里士满了。你把我干的事告诉罗宾先生（Mr. Robin），尽快把他从那地方弄出去。让他知道他姐姐安然在我手里，还要极力催他快逃。」他顿了顿；约翰点头。「至于我的旅行马车——你把它打发到恩德比夫人（my Lady Enderby）府上去。我最好给你一张便条，交给我那仆人。」记事本掏了出来：安东尼爵士潦草涂了几行，交给约翰。「要叫人明白，你是来给我送过信的。梅里奥特先生（Mr. Merriot）不在那儿尽地主之谊，我自然也不便在洛斯托夫特夫人（my Lady Lowestoft）府上留宿。我已告诉我的仆人，我或许要在一位朋友家中途落脚，那地方略微偏僻，所以今夜我不到驿站与马车汇合，也没什么可怪的。清楚了么？」
 
 「是，爵士。」约翰难得地夸了一句。「您肩膀上这颗脑袋，可真灵光，爵士。」
 
@@ -10032,11 +10098,12 @@ Robin’s eyes were bright and questioning. “Let’s have it from the start, J
 “Oh, he made nothing of that, sir! We was both muffled to the eyes, and Sir Anthony had his sword out. We waited in a bit of a spinney till the coach rounded a bend in the road. Sir Anthony, he said to me, ‘Take them in a charge.’ But there was no doing it his way. Leastways, not for me, and I thought I could ride, so I did. He had the roan under him: you’ll know the horse, sir. Great powerful quarters, and I’ll warrant you he can cover the ground. Sir Anthony was out of the spinney, and thundering straight down upon the coach before I could know what he would be at. ’Deed, and I thought myself he would spear the roan on the shaft of the coach!”
 
 ===Chinese===
+
 「是，少爷。您得知道，那两只秃鹫刚把普鲁小姐（Miss Prue）押进马车，我立马就动身去报勋爵大人了。喏，我认得一条穿田越野的近道，脚程抢得够快。我撞见安东尼爵士正骑马往这边来，便把事情原原本本倒给了他。」约翰微微一笑。「他不叫我去找勋爵大人；他说那是他自个儿的事。那样一个人，我可犯不着去招惹，罗宾少爷。他谋划的是：咱们去把马车拦下，平平安安救出普鲁小姐。他说他要带她去他妹妹那儿，而我呢，就在今夜把您接走，少爷。我也定要办到。」他添了一句，带着几分倔头倔脑。
 
 「那个先别管。」罗宾把它撇到一旁。「你是说，安东尼爵士谋划着拦截那辆马车，劫走一名官府拘押的人犯？」
 
-「哦，这个他压根没放在心上，少爷！咱俩都裹得只露出一双眼睛，安东尼爵士也拔剑在手。我们在一小片树林里候着，直等到马车拐过路上的弯道。安东尼爵士对我说：『冲上去收拾他们。』可要照他那个打法，办不来。至少我办不来；我寻思自己还会骑马，便自行其是了。他胯下骑着那匹菊花青马：少爷，那马您认得。一对后躯雄健有力，我敢担保它跑起来快得惊人。我还没弄清他要干什么，安东尼爵士已冲出树林，雷霆一般直扑那辆马车。说实话，连我自个儿都当他要把菊花青马扎死在车辕上呢！
+「哦，这个他压根没放在心上，少爷！咱俩都裹得只露出一双眼睛，安东尼爵士也拔剑在手。我们在一小片树林里候着，直等到马车拐过路上的弯道。安东尼爵士对我说：『冲上去收拾他们。』可要照他那个打法，办不来。至少我办不来；我寻思自己还会骑马，便自行其是了。他胯下骑着那匹菊花青马：少爷，那马您认得。一对后躯雄健有力，我敢担保它跑起来快得惊人。我还没弄清他要干什么，安东尼爵士已冲出树林，雷霆一般直扑那辆马车。说实话，连我自个儿都当他要把菊花青马扎死在车辕上呢！」
 
 ===Original===
 My lady blinked. It all seemed so very unlike the indolent Sir Anthony Fanshawe.
@@ -10234,15 +10301,16 @@ Robin straightened in his chair. “By what, sir?”
 “And why not?” my lord demanded. “I had an alibi for her﻿—I should have intervened in a manner quiet, and convincing. All the dignity of my proceeding has been upset; my son is forced to escape at night, and in secrecy; a hue and cry for the Merriots must of course arise, and I﻿—I must set all straight again! If I were not a man of infinite resource, and of resolution the most astounding, I might well cast up my hands, and abandon all. If I had not the patience of a saint I might be tempted to censure the whole of this affair as it deserves. But I say nothing. I bear all meekly. I am to set about the unravelling of a knot I had no hand in making. I have to adjust my plans to suit an entirely altered situation.” He stopped and took snuff.
 
 ===Chinese===
+
 勋爵大人充耳不闻。「我——巴勒姆的特雷梅因——为营救普鲁，备下了二十条精微巧妙的计策。如今我不必泄露它们了。它们已被愚蠢与自负搅了个底朝天！」
 
 罗宾在椅子上坐直了身子。「被什么搅了，先生？」
 
-「自负！」勋爵大人一字定谳。「此乃我深恶痛绝的一种恶习！你们自命不凡，以为无须我的襄助也能把这事办成。据我所知，我的女儿正像个野丫头，骑马满乡野乱跑，陪着她的男人，连我准许订婚的口谕都还没讨着。这份不成体统，惊得我哑口无言！尊贵的普鲁登丝·特雷梅因，竟像件行李似的被人一把掳走，偷送到一个我一无所知的女人宅里，仿佛她当真是个逃命的罪犯！」
+「自负！」勋爵大人一字定谳。「此乃我深恶痛绝的一种恶习！你们自命不凡，以为无须我的襄助也能把这事办成。据我所知，我的女儿正像个野丫头，骑马满乡野乱跑，陪着她的男人，连我准许订婚的口谕都还没讨着。这份不成体统，惊得我哑口无言！尊敬的普鲁登丝·特雷梅因，竟像件行李似的被人一把掳走，偷送到一个我一无所知的女人宅里，仿佛她当真是个逃命的罪犯！」
 
 「倒不如说，」罗宾说着，端详起自己一只大袖口上的系带，「她这会儿本可以安安稳稳躺在牢里。可怕呀，先生。」
 
-「又为什么不该？」勋爵大人反诘。「我为她备好了不在场的凭据——我本该以一种安安静静、令人信服的方式出面干预。我行事的全部体面都给搅乱了；我儿子被迫连夜出逃，还得偷偷摸摸；缉拿梅里奥特兄妹的风声自然要起来，而我——我还得把一切重新料理妥帖！我若不是个智计无穷无尽、决断冠绝当世的人，只怕早已两手一摊，弃之不管了。我若没有圣徒般的耐心，只怕要禁不住把这整桩事，按它应得的份量痛斥一番。但我什么也不说。我逆来顺受。如今我要着手解开一个乱结，而结这个结的并不是我。我得调整我的谋划，去迁就一个全然变样的局面。」说到这里，他停下，撮了一撮鼻烟。
+「又为什么不该？」勋爵大人反诘。「我为她备好了不在场的凭据——我本该以一种安安静静、令人信服的方式出面干预。我行事的全部体面都给搅乱了；我儿子被迫连夜出逃，还得偷偷摸摸；缉拿梅里奥特兄妹的风声自然要起来，而我——我还得把一切重新料理妥帖！我若不是个智计无穷无尽、决断冠绝当世的人，只怕早已两手一摊，弃之不管了。我若没有圣徒般的耐心，只怕要禁不住把这整桩事，按它应得的分量痛斥一番。但我什么也不说。我逆来顺受。如今我要着手解开一个乱结，而结这个结的并不是我。我得调整我的谋划，去迁就一个全然变样的局面。」说到这里，他停下，撮了一撮鼻烟。
 
 ===Original===
 My lady preserved her air of coaxing. But she felt shattered. “It is all very dreadful, Robert,” she agreed. “Give the *bon papa* a glass of Burgundy, Robin.”
@@ -10452,9 +10520,10 @@ The hand closed over her wrist; there was some sternness in the pressure. “It 
 “Oh, it’s very edifying, sir, but it’s not what the life of my Lady Fanshawe should be.”
 
 ===Chinese===
+
 那只手扣住她的手腕；力道里透着几分严厉。「普鲁登丝，偏偏就是你说这种话的时候，我才能打心眼里生得起你的气。」
 
-「瞧我把您吓得魂不附体。可我说的句句是实话，爵士。但愿您肯细细想想。哪天我把我的生平讲给您听。」
+「瞧把我吓得魂不附体。可我说的句句是实话，爵士。但愿您肯细细想想。哪天我把我的生平讲给您听。」
 
 「想必我定会听得津津有味。」安东尼爵士说。
 
@@ -10578,9 +10647,10 @@ She shook her head, and went on to unbridle the mare. “Attend to Rufus, my lor
 Prudence went expertly to work on her mare, and stood back at last. “It’s warm enough here,” she remarked. “They’ll take no hurt. When they’ve cooled we’d best take them down to the stream. Lord, but I’m thirsty myself!”
 
 ===Chinese===
+
 「学着点儿，孩子，我此来就是专司伺候你的。」
 
-她摇头，继续去解母马的笼头。「照管您的鲁弗斯（Rufus）去吧，我的爵爷大人。怎么，我就成了您那些娇怯怯、弱不禁风的小东西中的一个了？」
+她摇头，继续去解母马的笼头。「照管您的鲁弗斯（Rufus）去吧，我的勋爵大人。怎么，我就成了您那些娇怯怯、弱不禁风的小东西中的一个了？」
 
 「恰恰相反，你这股子独立劲儿真叫人伤脑筋。」安东尼爵士从菊花青马背上卸下马鞍，牵它进谷仓。接下来几分钟，他拿一小束干草，忙着给这匹高头大马上上下下地擦蹭。
 
@@ -10630,7 +10700,8 @@ Sir Anthony Fanshawe heard of it down at Dartrey, and took the trouble to write 
 Molyneux chuckled over this, and told Mr. Troubridge that Beatrice Enderby was once more trying to foist an eligible bride on to poor Tony.
 
 ===Chinese===
-关于巴勒姆勋爵（Lord Barham）即将在格罗夫纳广场（Grosvenor Square）举行的那场会面的结果，种种揣度一时都悬了起来。梅里奥特兄妹的离奇出逃，成了上流社交界一切谈资的话题。这是一桩足足轰动了一星期的新鲜事，而社交界一想到自己竟曾张开双臂款待过这一对，个个懊恼不迭。众人觉得洛斯托夫特夫人（Lady Lowestoft）难辞其咎，听过夫人哀叹的人里，颇有几位心头升起一股优越感。他们舒舒服服地笃信，自己断不会蠢到邀请这样一对萍水相逢的男女上门做客。有一两个人模模糊糊记得，曾听夫人说过她同梅里奥特家的父亲相熟，可这话一提，夫人简直气愤不过。*Voyons*，她连老梅里奥特先生的面都不曾见过，怎么可能说过这种话？她被人蒙骗得苦了；她对这对男女何等仁至义尽，谁也想象不到；她对奸诈勾当毫无察觉。听说梅里奥特先生因格雷戈里·马卡姆（Gregory Markham）那条人命官司被官府拿问，她又是震惊，又是骇异，几乎说不出话来。紧接着第二天早晨，又发现凯特（Kate）不翼而飞，自家马厩里还少了一匹马——哦，她整个人都垮了。这场变故可怕极了——她相信自己永远缓不过来了。
+
+关于巴勒姆勋爵（Lord Barham）即将在格罗夫纳广场（Grosvenor Square）举行的那场会面的结果，种种揣度一时都悬了起来。梅里奥特兄妹的离奇出逃，成了上流社交界一切谈资的话题。这是一桩足足轰动了一星期的新鲜事，而社交界一想到自己竟曾张开双臂款待过这一对，个个懊恼不迭。众人觉得洛斯托夫特夫人（Lady Lowestoft）难辞其咎，听过夫人哀叹的人里，颇有几位心头升起一股优越感。他们舒舒服服地笃信，自己断不会蠢到邀请这样一对萍水相逢的男女上门做客。有一两个人模模糊糊记得，曾听夫人说过她同梅里奥特家的父亲相熟，可这话一提，夫人简直气愤不过。*Voyons*（得了吧），她连老梅里奥特先生的面都不曾见过，怎么可能说过这种话？她被人蒙骗得苦了；她对这对男女何等仁至义尽，谁也想象不到；她对奸诈勾当毫无察觉。听说梅里奥特先生因格雷戈里·马卡姆（Gregory Markham）那条人命官司被官府拿问，她又是震惊，又是骇异，几乎说不出话来。紧接着第二天早晨，又发现凯特（Kate）不翼而飞，自家马厩里还少了一匹马——哦，她整个人都垮了。这场变故可怕极了——她相信自己永远缓不过来了。
 
 看来的确像缓不过来了。社交界听她翻来覆去念叨这件事，都听腻了，因为她嘴里再装不下别的题目。再说，梅里奥特兄妹到底去了哪里？把彼得（Peter）从马车上劫走的又是些什么人？其中一个分明是那个仆人约翰（John），可另一个是谁？那两个倒霉的押送看守赌咒发誓，说那人块头大得像巨人，只是没谁把这话太当回事。这等夸张，原在人人的意料之中。
 
@@ -10690,13 +10761,14 @@ Young Mr. Clapperly, a man of some forty years, begged Mr. Rensley to moderate
 Shortly after this the couple arrived, and were ushered into the big library.
 
 ===Chinese===
+
 伦斯利先生压着嗓子嘀咕了句什么，听得克拉珀利先生直皱眉。「叫他来做什么？」他没好气地问。
 
-「是那位主张人的意思，先生。还有斯坦斯夫人——我相信她是伯顿的妹妹。」
+「是那位主张人的意思，先生。还有斯坦斯夫人——我相信她是伯顿的姐姐。」
 
 「那女人我一无所知。」伦斯利答道。「莫不是那冒牌货塞了钱，买他们来认他？」
 
-小克拉珀利先生——一位四十来岁的绅士——请伦斯利先生措辞收敛些。布伦特先生向伦斯利担保，勋爵大人抵达以来，从未同伯顿或他妹妹打过照面：这兄妹俩眼下的茫然，同他伦斯利自己一模一样。
+小克拉珀利先生——一位四十来岁的绅士——请伦斯利先生措辞收敛些。布伦特先生向伦斯利担保，勋爵大人抵达以来，从未同伯顿或他姐姐打过照面：这姐弟俩眼下的茫然，同他伦斯利自己一模一样。
 
 不多时，这一对儿到了，被引进那间大书房。
 
@@ -10712,7 +10784,8 @@ My lord swept a magnificent leg to the assembled company. “I am late!” he ex
 “No, sir, no, almost to the minute,” Mr. Brent told him.
 
 ===Chinese===
-伯顿是个敦实的中年汉子，沙色头发，蓝眼睛；他妹妹年纪略长些，是位看着本分体面的妇人，朝伦斯利怯生生地屈膝一福，又朝律师们行了一福。有人在她桌边摆了把椅子，她只坐了椅子最边上一沿，哥哥坐在她旁边。
+
+伯顿是个敦实的中年汉子，沙色头发，蓝眼睛；他姐姐年纪略长些，是位看着本分体面的妇人，朝伦斯利怯生生地屈膝一福，又朝律师们行了一福。有人在她桌边摆了把椅子，她只坐了椅子最边上一沿，弟弟坐在她旁边。
 
 「三点钟。」小克拉珀利先生掏出一只大怀表看了看。「我没记错的话，咱们约的是三点，先生？」
 
@@ -10734,6 +10807,7 @@ There was an uncomfortable air of strain in the room; my lord was too much maste
 Mr. Fontenoy preserved his prim severity; my Lord Clevedale lounged beside the old gentleman, and was frankly agog with curiosity. Burton and his sister sat together on one side of the table, and appeared to be rather bewildered.
 
 ===Chinese===
+
 伦斯利先生正厌恶地打量着勋爵大人的同伴。勋爵大人当即冲他发了话。「您对我的朋友们怒目而视呢，堂亲。可您得记得，这场会面，我有权爱带谁来便带谁来。」他转向克拉珀利先生。「我说的可对？」
 
 「哦，完全没错，先生！这没有任何可反对的。诸位先生，请入座吧？」
@@ -10742,7 +10816,7 @@ Mr. Fontenoy preserved his prim severity; my Lord Clevedale lounged beside the 
 
 屋里弥漫着一种叫人不自在的紧绷气氛；勋爵大人把局面拿捏得太死了。伦斯利坐在克拉珀利先生右手边，只管冲着桌子瞪眼。克拉珀利先生求过他，一切交给几位办案的律师料理，他也应承了缄口不言。他不朝勋爵大人看；那张笑吟吟的脸只要入眼，便足以把他激怒到发狂的地步。
 
-丰特努瓦先生端着他那副拘谨的严正；克利夫代尔勋爵懒洋洋地靠在老先生身旁，那满脸按捺不住的好奇，坦率得毫不掩饰。伯顿兄妹一同坐在桌子一侧，瞧着颇为茫然。
+丰特努瓦先生端着他那副拘谨的严正；克利夫代尔勋爵懒洋洋地靠在老先生身旁，那满脸按捺不住的好奇，坦率得毫不掩饰。伯顿姐弟一同坐在桌子一侧，瞧着颇为茫然。
 
 ===Original===
 Mr. Brent signed to his clerk, who brought forward a leather case. Mr. Brent opened this, and produced a slip of paper. It seemed to have been cut from a letter, for it was closely written over. “Perhaps, sir, you would be good enough to tell us if you recognize this writing,” he said courteously, and gave the slip to the clerk, who carried it to my lord.
@@ -11154,7 +11228,7 @@ My lord picked up his hat. “In that case I will take my leave of you. I should
 
 勋爵大人拾起帽子。「既然如此，我便向诸位告辞。劳驾，一周之后我要收还我的宅邸。布伦特，必要的安排由您去办，把我的条件开列给伦斯利先生。但愿他不至于觉得我出手吝啬。克利夫代尔，把手臂借我！」
 
-## XXXI The Honourable Robin Tremaine / XXXI 尊贵的罗宾·特雷梅因
+## XXXI The Honourable Robin Tremaine / XXXI 尊敬的罗宾·特雷梅因
 
 ===Original===
 People flocked to offer their congratulations to my Lord Barham, and to tell him how delighted they were that his claim﻿—which they had always felt to be true﻿—had been successfully proved. He received these visitors with his usual smile, and deprecated the suggestion that he had made a most handsome settlement on his cousin Rensley. How this news got about no one knew, for certainly Rensley said nothing about it. Rensley went abroad almost immediately, for his health. He cherished no kind feelings whatsoever towards my lord: he even talked wildly of bringing an action against him. Mr. Clapperly dissuaded him from so foolish a proceeding, and ventured to say that my lord had behaved towards the usurper with positive magnificence.
@@ -11182,9 +11256,10 @@ If he had been sought out before he was now inundated with invitations from all 
 It was not many days before a post-chaise, piled high with baggage, came to the house in Grosvenor Square, and drew up before the door. A slight young gentleman sprang out, followed by a French valet. One of my lord’s servants opened the door to this young gentleman, and inquired politely who he might be. The young gentleman said briskly: “My name’s Tremaine. I must suppose I am expected.”
 
 ===Chinese===
+
 过了些时日，勋爵大人接收了格罗夫纳广场（Grosvenor Square）的宅邸，又下乡去巴勒姆小住一两日，知会那边的仆人，说他随后要携宾客前来。他向朋友们宣布，自己只等一双儿女到京，便要摆足仪仗，进宫朝觐。
 
-从前还不过有人登门求见，如今四面八方的请帖已把他淹没。他没有一个晚上是独自消磨的：要么出门赴会，要么在自家宅子里开精选的小牌局。一大帮做母亲的明目张胆地巴结他，一心指望他儿子的到来；德弗罗先生（Mr. Devereux）告诉他的朋友贝尔福特（Belfort），既然他那位姑母方方面面都显出长命百岁的势头，他很有心去向尊贵的普鲁登丝·特雷梅因（the Honourable Prudence Tremaine）碰碰运气。查尔斯·贝尔福特则断言，她保准是个斜眼，再不然就是一张出过天花的麻脸。他说，除了莱蒂·格雷森（Letty Grayson），天下的女继承人没一个生得好看。彼得·梅里奥特（Peter Merriot）的弃他而去，叫贝尔福特先生懊恼不已，至今开口闭口还是这一桩。他说，巴勒姆勋爵的儿女，他毫无兴趣。
+从前还不过有人登门求见，如今四面八方的请帖已把他淹没。他没有一个晚上是独自消磨的：要么出门赴会，要么在自家宅子里开精选的小牌局。一大帮做母亲的明目张胆地巴结他，一心指望他儿子的到来；德弗罗先生（Mr. Devereux）告诉他的朋友贝尔福特（Belfort），既然他那位姑母方方面面都显出长命百岁的势头，他很有心去向尊敬的普鲁登丝·特雷梅因（the Honourable Prudence Tremaine）碰碰运气。查尔斯·贝尔福特则断言，她保准是个斜眼，再不然就是一张出过天花的麻脸。他说，除了莱蒂·格雷森（Letty Grayson），天下的女继承人没一个生得好看。彼得·梅里奥特（Peter Merriot）的弃他而去，叫贝尔福特先生懊恼不已，至今开口闭口还是这一桩。他说，巴勒姆勋爵的儿女，他毫无兴趣。
 
 没过几天，一辆驿车堆着高高的行李，来到格罗夫纳广场的宅邸，在门前停稳。一位清瘦的年轻绅士跳下车来，身后跟着一名法国贴身男仆。勋爵大人的一名仆人替这位年轻绅士开了门，客客气气地请教他尊姓大名。年轻绅士脆生生地答道：「我姓特雷梅因。想必府上是在等我吧。」
 
@@ -11546,6 +11621,7 @@ He shook his head; he was no longer smiling.
 Letty was staring at him in amazement. “It was not fair!” she said. “You might have told me!”
 
 ===Chinese===
+
 「我就是凯特·梅里奥特。」罗宾说，随即静候着，目光落在她脸上。
 
 莱蒂此刻的脸色，白得同方才的红润恰成一对。「你——你？女的？你原来是在演——可这不可能！凯特分明是个女的呀！」
@@ -11554,7 +11630,7 @@ Letty was staring at him in amazement. “It was not fair!” she said. “You m
 
 「哦！」莱蒂叫道。「哦，我从前必定说过不知多少话——」她难过地说不下去了。
 
-「我以名誉为誓，你对凯特说过的话，没有一句是你不会对一个男人才说的！」他赶忙道。
+「我以名誉为誓，你对凯特说过的话，没有一句是不能对男人说的！」他赶忙道。
 
 莱蒂惊愕地瞪着他。「这不公平！」她说。「你本可以告诉我的！」
 
@@ -11674,9 +11750,10 @@ As for this unlooked for ending, it took Robin’s breath away. It seemed there 
 Robin wondered whether my lord would be content now, or whether thirty years of adventuring would not prove too strong for him. It was hard to imagine the old gentleman at rest.
 
 ===Chinese===
+
 罗宾（Robin）奉命把姐姐接往巴勒姆府（Barham Court），勋爵大人将在那里恭候姐弟二人到来。勋爵大人给恩德比夫人（my Lady Enderby）修书一封，文辞优美，感谢她善待自己的女儿，并恳请她赏光移驾，为他府上增辉。他还打算把汉弗莱爵士（Sir Humphrey）与莱蒂·格雷森（Letty Grayson）也请下乡来，外加洛斯托夫特夫人（my Lady Lowestoft），当然，还有安东尼·范肖爵士（Sir Anthony Fanshawe）。他已在筹思婚事了：罗宾确信，那排场必定盛大非凡。
 
-至于这出人意料的结局，着实叫罗宾惊得屏住了呼吸。看来再无怀疑的余地了：老先生确确实实就是巴勒姆（Barham）勋爵，而他们姐弟闯荡江湖的日子也就到此为止。说真的，任凭儿女疑心自己直到最后一刻，这正合他的脾性！如此他便有机会上演一手漂亮好戏。罗宾暗想，这场化装把戏从头到尾皆是如此。直截了当最叫他老人家深恶痛绝；他沉醉于层层的密谋罗网；他最爱做成那些办不到的事。换个不那么迂回的人，本可以用更安静、更直截了当的法子证实自己的身份；换个不那么异想天开的人，兴许根本看不出有什么必要让一双儿女这许久一直待在伦敦城里。他们本可以逃去法国，在那边静候佳音。罗宾深谙那颗了不起的头脑是如何运转的。老先生要他们亲眼见证自己的凯旋；若没有他们在场一头雾水、继而愕然、直至最后惊愕失色，这场胜利便要失色一半。他还乐于把整个上流社会耍得团团转。他把一双儿女径直丢进了狮子窝里，顶着荒唐透顶的伪装招摇过市：罗宾几乎能想见他乐成什么模样。事实上，老先生再次向世人证明，论心机天下无人是他的对手，而这份聪明，于他便是生命之气。
+至于这出人意料的结局，着实叫罗宾惊得屏住了呼吸。看来再无怀疑的余地了：老先生确确实实就是巴勒姆（Barham）勋爵，而他们姐弟闯荡江湖的日子也就到此为止。说真的，任凭儿女疑心自己直到最后一刻，这正合他的脾性！如此他便有机会上演一手漂亮好戏。罗宾暗想，这场化装把戏从头到尾皆是如此。直截了当最叫勋爵大人深恶痛绝；他沉醉于层层的密谋罗网；他最爱做成那些办不到的事。换个不那么迂回的人，本可以用更安静、更直截了当的法子证实自己的身份；换个不那么异想天开的人，兴许根本看不出有什么必要让一双儿女这许久一直待在伦敦城里。他们本可以逃去法国，在那边静候佳音。罗宾深谙那颗了不起的头脑是如何运转的。老先生要他们亲眼见证自己的凯旋；若没有他们在场一头雾水、继而愕然、直至最后惊愕失色，这场胜利便要失色一半。他还乐于把整个上流社会耍得团团转。他把一双儿女径直丢进了狮子窝里，顶着荒唐透顶的伪装招摇过市：罗宾几乎能想见他乐成什么模样。事实上，老先生再次向世人证明，论心机天下无人是他的对手，而这份聪明，于他便是生命之气。
 
 罗宾寻思，勋爵大人如今可会心满意足，还是说，三十年闯荡江湖的积习终究叫他安分不下来。老先生静止不动的模样，实在难以想象。
 
@@ -11886,7 +11963,8 @@ It was not until later, after dinner, that Prudence had a word alone with her br
 “A mad business from start to finish,” said my lady. “I’ll see it to the end.”
 
 ===Chinese===
-直到晚间用过晚饭之后，普鲁登丝才得空同弟弟单独说上几句体己话。她与他一道步入暮色朦胧、香气氤氲的花园，沿着一畦薰衣草并肩漫步，丝绸裙裾随着步履发出轻柔的窸窣声。在他们身后那灯烛荧荧的屋子里，夫人说道：「真真是漂亮的一对，托尼。这我不否认。你可要知道，要想拥得妹妹，就得连她哥哥一并拥进怀里。」
+
+直到晚间用过晚饭之后，普鲁登丝才得空同弟弟单独说上几句体己话。她与他一道步入暮色朦胧、香气氤氲的花园，沿着一畦薰衣草并肩漫步，丝绸裙裾随着步履发出轻柔的窸窣声。在他们身后那灯烛荧荧的屋子里，夫人说道：「真真是漂亮的一对，托尼。这我不否认。你可要知道，要想拥得姐姐，就得连她弟弟一并拥进怀里。」
 
 「亲爱的比阿特丽斯，你当我不知道么？这对姐弟情深意笃。换个样子我还不依呢。」
 

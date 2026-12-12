@@ -24,13 +24,14 @@ In the corridor she questioned Billy Biasse about Jake’s seizure.
 “You all ought to know, though, and think of God Almighty before the trumpet sound and it’s too late foh black sinners. I nevah seen so many trifling and ungodly niggers as there is in this heah Harlem.” She thought of the broken white bowl. “And I done had a warning from heaben.”
 
 ===Chinese===
+
 在走廊里，她向比利·比亚斯问起杰克这次发病的情形。
 
 「你们哈莱姆的年轻一代，没一个心里有上帝的，」她数落比利，控诉整个年轻哈莱姆。「你们心里就装着歌舞厅、电影，还有那帮小丫头们，穿着背带裙，成心把两条腿子露在外头招摇。」
 
 「那我可说不上来，」比利说。
 
-「可你们就该知道才是，趁号角还没吹响，趁黑罪人还来得及的时候，想想全能的上帝。俺活了这把年纪，还没见过哪个地界像这哈莱姆，净是些轻浮放肆、不敬上帝的黑鬼。」她想起了那只打碎的白瓷盆。「俺这不，天上已经给了俺一个警告啦。」
+「可你们就该知道才是，趁号角还没吹响，趁黑罪人还来得及的时候，想想全能的上帝。俺活了这把年纪，还没见过哪个地界像这哈莱姆，净是些轻浮放肆、不敬上帝的黑鬼。」她想起了那只打碎的白碗。「俺这不，天上已经给了俺一个警告啦。」
 
 ===Original===
 The doctor arrived. Ordered a hot-water bottle for Jake’s belly and a hot lemon drink. There was no other remedy to help him but what he had been taking.
@@ -58,22 +59,21 @@ Jake growled that he didn’t like wine.
 “It’s up to you to get well,” said the doctor. “You have been ill like that before. It’s a simple affair if you will be careful and quiet for a little while. But it’s very dangerous if you are foolish. I know you chaps take those things lightly. But you shouldn’t, for the consequences are very dangerous.”
 
 ===Chinese===
+
 「照你眼下这情形，啤酒是你能沾的酒里头最糟的一种，」医生说。「没有比这更糟的了。你宁可喝葡萄酒还好些。」
 
 杰克嘟哝说，葡萄酒他不爱喝。
 
 「能不能好起来，全看你自己，」医生说。「你这病以前也犯过。只要你仔细些、安生些，将养一小阵子，这本来是桩简单事。可你要是犯傻，那就非常危险。我知道你们这帮人把这类事不当回事。可不该这样，后果是非常凶险的。」
 
----
-
-===Original---
+===Original===
 Two days later Ray’s diner returned to New York. It was early afternoon and the crew went over to the yards to get the stock for the next trip. And after stocking up Ray went directly to see Jake.
 
 Jake was getting along all right again. But Ray was alarmed when he heard of his relapse. Indeed, Ray was too easily moved for the world he lived in. The delicate-fibered mechanism of his being responded to sensations that were entirely beyond Jake’s comprehension.
 
 “The doctor done hand me his. The landlady stahted warning me against sin with her mouth stinking with gin. And now mah chappie’s gwina join the gang.” Jake laughed heartily.
 
-===Chinese---
+===Chinese===
 两天以后，雷那趟餐车回到了纽约。才过晌午，班组的人就到车场去给下一趟跑备料。上齐了货，雷便径直去看杰克。
 
 杰克又见好了。可雷一听他旧病复发，心里着实吃惊。说实在的，在他混的这个世界里，雷这个人未免太容易动感情。他那副肌体里纤细的机簧，会对一些杰克全然无从领会的感受起反应。

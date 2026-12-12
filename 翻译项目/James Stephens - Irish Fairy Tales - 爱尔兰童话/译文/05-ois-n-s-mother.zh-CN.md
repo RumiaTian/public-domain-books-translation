@@ -116,8 +116,6 @@ Fionn came up then. His long spear was lowered in his fist at the thrust, and hi
 ===Chinese===
 芬恩随即赶了上来。他拳中攥着的长矛已压低待刺，利刀却还留在鞘里，可他一样也没有用——因为小鹿和两只猎犬绕着他耍闹起来，小鹿待他的亲热，竟不输猎犬；于是每当一只天鹅绒似的鼻子伸进他的掌心，那鼻子有时是猎犬的，有时便是小鹿的。
 
----
-
 ===Original===
 In that joyous company he came to wide Allen of Leinster, where the people were surprised to see the hounds and the fawn and the Chief and none other of the hunters that had set out with them.
 
@@ -500,8 +498,6 @@ And the champions looked backwards in time on these lips and those, and knew the
 ===Chinese===
 勇士们就这样回望时光里这些和那些嘴唇，并且知道，他们的首领是留不住了。
 
----
-
 ===Original===
 When Fionn came in sight of the great keep his blood and his feet quickened, and now and again he waved a spear in the air.
 
@@ -752,8 +748,6 @@ For many years after that time, when he was not fighting against the enemies of 
 ===Chinese===
 那以后的许多年里，凡是不在与爱尔兰的仇敌作战的日子，芬恩就走遍全国的角角落落，搜寻、行猎，盼着能再有幸撞见他那位仙丘来的可爱小姐。那些年里，他夜夜含悲就寝，日日怀忧起身。行猎时，他只带他信得过的狗：布兰、斯科兰，还有洛迈雷（Lomaire）、布罗德（Brod）和洛姆卢（Lomlu）；因为一旦追逐小鹿，这五条大狗，条条都分得出哪头是该杀的小鹿，哪头是该保护的小鹿；所以赛芙难得有什么危险，也难得有什么被找到的指望。
 
----
-
 ===Original===
 Once, when seven years had passed in fruitless search, Fionn and the chief nobles of the Fianna were hunting Ben Gulbain. All the hounds of the Fianna were out, for Fionn had now given up hope of encountering the Flower of Allen. As the hunt swept along the sides of the hill there arose a great outcry of hounds from a narrow place high on the slope and, over all that uproar there came the savage baying of Fionn’s own dogs.
 
@@ -966,4 +960,4 @@ There were many blanks in the tale, for a young child does not remember very wel
 That was the boy whom the Fianna called Oisín, or the Little Fawn. He grew to be a great fighter afterwards, and he was the chief maker of poems in the world. But he was not yet finished with the Shí. He was to go back into Faery when the time came, and to come thence again to tell these tales, for it was by him these tales were told.
 
 ===Chinese===
-这就是勇士团的人唤作奥辛（Oisín）、又叫作“小鹿”的那个孩子。他后来长成了一位了不起的战士，又是世上首屈一指的作诗人。可他同仙丘的因缘，还没有了呢结。时候一到，他还要回仙境去，日后还要从那里再来，讲这些故事——因为这些故事，正是由他讲出来的。
+这就是勇士团的人唤作奥辛（Oisín）、又叫作“小鹿”的那个孩子。他后来长成了一位了不起的战士，又是世上首屈一指的作诗人。可他同仙丘的因缘，还没有了结。时候一到，他还要回仙境去，日后还要从那里再来，讲这些故事——因为这些故事，正是由他讲出来的。

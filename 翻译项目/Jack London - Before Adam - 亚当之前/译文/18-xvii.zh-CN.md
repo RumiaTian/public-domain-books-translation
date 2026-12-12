@@ -64,7 +64,7 @@ We lived through a day of terror. Most of the survivors fled toward the blueberr
 It was like the end of the world to us. We fled to the trees as a last refuge, only to be surrounded and killed, family by family. We saw much of this during that day, and besides, I wanted to see. The Swift One and I never remained long in one tree, and so escaped being surrounded. But there seemed no place to go. The Fire-men were everywhere, bent on their task of extermination. Every way we turned we encountered them, and because of this we saw much of their handiwork.
 
 ===Chinese===
-这件事常惹我思量、揣测。她若真是他们的同类，那必是在她太小、还记不住事的年纪上同他们失散的，否则她不会不怕他们。另一方面，也很可能她虽是他们的同类，却从不曾同他们失散；她生在远离他们聚居地的野林子里，父亲也许是个离群的火人，母亲也许是我们这一族的、族人的一个。可谁说得准呢？这些事我参不透，飞毛腿知道的也不比我多。
+这件事常惹我思量、揣测。她若真是他们的同类，那必是在她太小、还记不住事的年纪上同他们失散的，否则她不会怕他们。另一方面，也很可能她虽是他们的同类，却从不曾同他们失散；她生在远离他们聚居地的野林子里，父亲也许是个离群的火人，母亲也许是我们这一族的、族人的一个。可谁说得准呢？这些事我参不透，飞毛腿知道的也不比我多。
 
 我们熬过了恐怖的一天。幸存者大多朝蓝莓沼泽方向逃，躲进那一带的森林。而火族的狩猎队一整天在林子里来回扫荡，找到我们就杀。那必是一桩蓄意执行的图谋。他们人丁涨出了自己地界的容纳，便决意来征服我们的地界。这征服可叹得很！我们同他们对阵毫无胜算。那是屠杀，不分老幼的屠杀，他们一个不留，老的小的都杀，要把我们从这片土地上斩尽除绝。
 

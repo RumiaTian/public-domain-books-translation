@@ -120,6 +120,7 @@ It turned to the east for a hundred days’ journey more, all round Arabia and I
 —To the mountains of the Hyperboreans, where there was eternal night, and the air was full of feathers.﻿ ﻿… That is, one-third of it came from thence, and another third came from the Southern ocean, over the Moon mountains, where no one had ever been, and the remaining third from the country where the phoenix lived, and nobody knew where that was. And then there were the cataracts, and the inundations﻿—and﻿—and﻿—and above the cataracts, nothing but sand-hills and ruins, as full of devils as they could hold﻿ ﻿… and as for Asgard, no one had ever heard of it﻿ ﻿… till every face grew longer and longer, as Pelagia went on interpreting and misinterpreting; and at last the giant smote his hand upon his knee, and swore a great oath that Asgard might rot till the twilight of the gods before he went a step farther up the Nile.
 
 ===Chinese===
+
 佩拉吉娅遵命而去……于是一场乱上加乱便接踵而来：这一头，是菲拉蒙自幼与那些老修士散步时、把那一脑门子的神话仙境的种种荒诞奇闻胡乱塞进肚里；那一头，是哥特人（Goth）在亚历山大城东拼西凑来的、同样靠不住的种种传闻。那条河无所不能。它发源于高加索（Caucasus）。高加索在哪儿？他不知道。在乐园里——在印度人的埃塞俄比亚（Aethiopia）——在埃塞俄比亚人的印度。那又在哪儿？他不知道。谁也不知道。它在沙漠里一流就是一百五十日的路程；那沙漠里只住着会飞的蛇和萨提尔，连狮子的鬃毛都被热气烤焦了。……
 
 「无论怎样，那里的那些龙，倒是可以好好猎上一猎。」队伍里的兵器匠斯密德·特罗尔之子（Smid the son of Troll）说道。
@@ -132,7 +133,7 @@ It turned to the east for a hundred days’ journey more, all round Arabia and I
 
 「那里的鲜肉便宜，沃尔夫亲王，是不是？」斯密德道，「我得把箭镞拾掇拾掇了。」
 
-——再往上去，便是极北族人（Hyperboreans）的群山了，那里长夜漫漫，空中飘满了羽毛。……也就是说，这条河，三分之一的水从那里来；又有三分之一，从南海而来，越过那从来无人到过的月亮山脉；剩下的三分之一，从不死鸟所居的国度而来——可谁也不知道那国度在哪儿。再者便是那些大瀑布，那些泛滥……还有……还有……还有那大瀑布之上，除了沙丘与废墟，便一无所有，里面塞满了群魔，塞得满满当当……至于阿斯加德，从来没有人听说过这么个地方……听着听着，每张脸都越拉越长——佩拉吉娅一路译着，又一路口译着；末了，那巨人一掌拍在膝上，发下一个毒誓：阿斯加德大可烂在那里，等到众神的黄昏再說，他绝不再沿尼罗河往上走一步。
+——再往上去，便是极北族人（Hyperboreans）的群山了，那里长夜漫漫，空中飘满了羽毛。……也就是说，这条河，三分之一的水从那里来；又有三分之一，从南海而来，越过那从来无人到过的月亮山脉；剩下的三分之一，从不死鸟所居的国度而来——可谁也不知道那国度在哪儿。再者便是那些大瀑布，那些泛滥……还有……还有……还有那大瀑布之上，除了沙丘与废墟，便一无所有，里面塞满了群魔，塞得满满当当……至于阿斯加德，从来没有人听说过这么个地方……听着听着，每张脸都越拉越长——佩拉吉娅一路半译半讹地转述着；末了，那巨人一掌拍在膝上，发下一个毒誓：阿斯加德大可烂在那里，等到众神的黄昏再说，他绝不再沿尼罗河往上走一步。
 
 ===Original===
 “Curse the monk!” growled Wulf. “How should such a poor beast know anything about the matter?”
@@ -152,13 +153,14 @@ It turned to the east for a hundred days’ journey more, all round Arabia and I
 “Don’t look so cross at me, Prince Wulf; I’m sure it’s not my fault; I could only say what the monk told me,” whispered poor Pelagia.
 
 ===Chinese===
+
 「该死的修士！」沃尔夫嘟囔道，「这么个可怜虫似的畜生，哪能知道这档子事？」
 
-「他凭什么就不能知道？跟那只罗马总督派来的猴子，难道不一样？」斯密德反问。
+「他凭什么就不如那位猿猴般的罗马总督知情？」斯密德反问。
 
 「哎哟，修士们可是无所不知的，」佩拉吉娅道，「他们沿河逆流而上几百几千里的，又穿过沙漠，一路都是妖魔怪兽——换了别人，早被吃了，要不就发疯啦。」
 
-「啊，亲爱的圣人们！这全靠那有福的十字架的圣号！」姑娘们一齐喊起来，虔诚地画着十字；其中两三个最热心激动的，几乎想走上前去，跪求菲拉吉娅的祝福；可终究犹豫了——她们的哥特情人在这等事上头，异教徒似的又蠢又矫情。
+「啊，亲爱的圣人们！这全靠那有福的十字架的圣号！」姑娘们一齐喊起来，虔诚地画着十字；其中两三个最热心激动的，几乎想走上前去，跪求菲拉蒙的祝福；可终究犹豫了——她们的哥特情人在这等事上头，异教徒似的又蠢又矫情。
 
 「他凭什么不能跟总督一样知情？说得在理，斯密德！我看那总督手下那摇笔杆子的，说阿斯加德只在向上行十日水路之处，准是在蒙咱们。」
 
@@ -202,6 +204,7 @@ Old Wulf sprang up fiercely enough.
 “Sing it yourself, if you choose. Pelagia sings quite well enough for me.”
 
 ===Chinese===
+
 「当她们不是娼妓的时候。」沃尔夫自言自语地嘟囔。
 
 「我愿随你到天涯海角，我的王！」佩拉吉娅叹道，「不过亚历山大城可比这儿惬意得多，这是真的。」
@@ -212,7 +215,7 @@ Old Wulf sprang up fiercely enough.
 
 「从来没有人见过沃尔夫·奥维达之子失信于友、或失信于敌。」
 
-「那么他的朋友为何要失信于他？他的朋友为何要失信于自己？野牛之王若躺倒打滚，牛群还能跟谁去？狼王若失了嗅迹，狼群还能撑得住么？英格林（Yngling）王裔若忘了那阿斯加德之歌，又有谁来向众英雄歌唱它？」
+「那么他的朋友为何要失信于他？他的朋友为何要失信于自己？野牛之王若躺倒打滚，牛群还能跟谁去？狼王若失了嗅迹，狼群还能撑得住么？英陵（Yngling，英格林王裔）若忘了那阿斯加德之歌，又有谁来向众英雄歌唱它？」
 
 「你自己唱罢，你愿意唱就唱。佩拉吉娅唱得，对我来说已经够好的了。」
 
@@ -369,6 +372,7 @@ Philammon, not understanding the language in which he was addressed, could only 
 “Well,” answered his new protector, “he can as well row us as he rowed by us; and if we are to go back to a cow’s death and the pool of Hela, the quicker we go the better.”
 
 ===Chinese===
+
 说时迟那时快，她已扯下身上的丝巾，把它罩在了菲拉蒙身上；她这一站，那条缀着亮片的薄纱裙下，秀美肢体的每一道轮廓都显露无遗——
 
 「谁敢动他一动手，就是在这条丝巾底下！——哪怕它是一条番红色的！」
@@ -393,7 +397,7 @@ Philammon, not understanding the language in which he was addressed, could only 
 
 「你们还在拿弹弓打青蛙的时候，我已杀过国王了。」斯密德喊道，「听我说，孩子们！懦夫起手时抓得紧，过一会儿手就松了，因为他的血来得快，凉得也快。好汉却是越攥得久，攥得越紧，因为奥丁的神气降临到了他身上。方才我威胁那小子时，盯着他的手瞧；他抓得越来越紧——他会成为一个汉子；我也要叫他成为一个汉子。不过，我们不妨立刻就叫他派上点用场；给他一支桨罢。」
 
-「好罢，」他这位新保护人答道，「他自己划船经过我们，原也好好的；让他替我们划，也划得。我们既是要回去受一种母牛般的死法、回到海拉（Hela，死神之女）的水池里去，那么越快回去越好。」
+「好罢，」他这位新保护人答道，「他自己划船经过我们，原也好好的；让他替我们划，也划得。我们既是要回去受一种母牛般的死法、回到海拉（Hela，冥界女神）的水池里去，那么越快回去越好。」
 
 ===Original===
 And as the men settled themselves again to their oars, one was put into Philammon’s hand, which he managed with such strength and skill that his late tormentors, who, in spite of an occasional inclination to robbery and murder, were thoroughly good-natured, honest fellows, clapped him on the back, and praised him as heartily as they had just now heartily intended to torture him to death, and then went forward, as many of them as were not rowing, to examine the strange beast which they had just slaughtered, pawing him over from tusks to tail, putting their heads into his mouth, trying their knives on his hide, comparing him to all beasts, like and unlike, which they had ever seen, and laughing and shoving each other about with the fun and childish wonder of a party of schoolboys; till Smid, who was the wit of the party, settled the comparative anatomy of the subject for them﻿—“Valhalla! I’ve found out what he’s most like!﻿—One of those big blue plums, which gave us all the stomachache when we were encamped in the orchards above Ravenna!”

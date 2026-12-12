@@ -1,4 +1,4 @@
-## XIII
+## XIII / 第十三章
 
 ===Original===
 “He wouldn’t come in, sir. Just hammered on the door and said, ‘*I’m here, tell Brandd.*’ ”

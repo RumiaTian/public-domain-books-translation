@@ -6,8 +6,6 @@ So Marie Schira passed away with her story untold.
 ===Chinese===
 就这样，玛丽·希拉带着未及讲述的故事，与世长辞了。
 
----
-
 ===Original===
 The air struck chill to Clive as, weary and sad at heart, he made his way down the stairs and out into the silent streets in the grey of the early dawn.
 

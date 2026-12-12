@@ -113,7 +113,6 @@ For a moment he thought that Ruth had not come to meet him. Then his heart leape
 他沿着甲板踱回来，城市的雉堞又一次撞进他的眼帘。可这一回，它们显得没那么狰狞了。
 *圣巴巴拉号*以归航船只的从容，滑进了泊位。跳板搭了出来。柯克走上岸。
 有一瞬，他以为露丝没有来接他。随即他的心狂跳起来。他看见她了。
----
 
 ===Original===
 

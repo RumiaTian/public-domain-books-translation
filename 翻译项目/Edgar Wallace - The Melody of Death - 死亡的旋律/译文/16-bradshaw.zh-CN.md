@@ -42,7 +42,7 @@ He greeted the tall man who rose to meet him with a cheery smile.
 "It was providential that it was found before the fire reached the Safe Company's premises," said Gilbert. "Fortunately the firemen saw me through the skylight. That made things rather easy, but it was some time before they got me out, as you probably know."
 
 ===Chinese===
-「我还没向您道贺呢，斯坦德顿先生，」银行经理说，「恭喜您为这座城市立下的那桩奇功。他们说，大名鼎鼎的沃利斯（Wallis）匪帮偷走的每一个便士，都是靠您才追了回来。」
+「我还没向您道贺呢，斯坦德顿先生，」银行经理说，「恭喜您为这座城市立下的那桩奇功。他们说，大名鼎鼎的沃利斯匪帮偷走的每一个便士，都是靠您才追了回来。」
 
 「我想这话说得八九不离十。」吉尔伯特淡淡地说。
 

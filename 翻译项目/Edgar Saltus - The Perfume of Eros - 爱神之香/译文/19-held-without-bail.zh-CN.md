@@ -6,7 +6,7 @@ The theories and clues in the now celebrated case Orr related to Sylvia one afte
 “Suicide,” Orr had replied, “is assassination driven in. It is the crisis of a preexisting condition, a condition wholly pathological, one which remorse may complicate but which it cannot directly induce. There was nothing whatever the matter with Loftus. He may have been sinful, as you express it, but he was sound. Besides, the man had no more conscience than a tomcat.”
 
 ===Chinese===
-奥尔把如今这桩名案的种种说法与线索，经由不同渠道一一传到西尔维娅耳中。关于玛丽·勒鲁瓦的故事，她侧着脸听完，不发一语。拦路强人说她斥之不理。荒谬。可自杀说却打动了她。即便在她看来，它也不合逻辑。洛夫特斯这人太轻佻、太彻头彻尾地无所谓，叫人难以置信。但从另一方面讲，它把整件事一笔勾销了。况且，她对奥尔说，自杀岂不正是罪孽一生的罪孽结局吗？「谁知道，」她问，「他最后一夜独自在公园里时，可曾猛然间生过什么悔恨？」
+奥尔把如今这桩名案的种种说法与线索，经由不同渠道一一传到西尔维娅耳中。关于玛丽·勒鲁瓦的故事，她侧着脸听完，不发一语。拦路强人说她置之不理。荒谬。可自杀说却打动了她。即便在她看来，它也不合逻辑。洛夫特斯这人太轻佻、太彻头彻尾地无所谓，叫人难以置信。但从另一方面讲，它把整件事一笔勾销了。况且，她对奥尔说，自杀岂不正是罪孽一生的罪孽结局吗？「谁知道，」她问，「他最后一夜独自在公园里时，可曾猛然间生过什么悔恨？」
 
 「自杀，」奥尔回答，「不过是向内刺的谋杀。它是一种早已存在的病状的危机——一种彻头彻尾的病理状态，悔恨或可使之复杂，却不能直接引发它。洛夫特斯哪儿也没什么毛病。他也许如你所言是有罪的，但他康健得很。再说，这人的良心，比一只公猫多不到哪儿去。」
 
@@ -134,7 +134,7 @@ Orr looked about for a cendrier; finding one he put his cigarette in it. “You 
 
 「那为何不去问米兰达？」
 
-奥尔四下里找一只 cendrier（烟灰缸）；找着了一只，便把烟搁了进去。「你是说那位灵媒。你可知道，我倒愿意立刻去问，要不是她或别的什么鬼魂，得过好久——也许是好几年——才能把洛夫特斯招上来。一个人被这样猝不及防地掐灭，他是那样惊骇、那样糊涂，要好一阵子才能把神志收拢得足以答复这边的任何讯息。它竟如此，未免令人厌烦。灵界需要改造一番。可事实就是如此。对了，今年夏天你打算去哪儿？」
+奥尔四下里找一只 cendrier（烟灰缸）；找着了一只，便把烟搁了进去。「你是说那位灵媒。你可知道，我倒愿意立刻去问，要不是她或别的什么通灵师，得过好久——也许是好几年——才能把洛夫特斯招上来。一个人被这样猝不及防地掐灭，他是那样惊骇、那样糊涂，要好一阵子才能把神志收拢得足以答复这边的任何讯息。它竟如此，未免令人厌烦。灵界需要改造一番。可事实就是如此。对了，今年夏天你打算去哪儿？」
 
 ===Original===
 Sylvia made a gesture. She did not know. It was then June. Fashion had fled. Fifth Avenue was empty. The town was an oven. In that oven the girl would have preferred to remain. But at the preference her mother had rebelled. Against Newport Sylvia had rebelled also. She was in no mood for its gaiety. Finally a little place on Long Island suggested itself. Ultimately there they went.

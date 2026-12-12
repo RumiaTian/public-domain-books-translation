@@ -16,9 +16,9 @@ Johnny Gray! How had he got there? He fled up the stairs and hammered on the doo
 ===Chinese===
 约翰尼·格雷！他怎么到那儿去的？他冲上楼梯，使劲锤他认为关着俘虏的牢房门。一个粗暴的声音回了他。
 
-"你这混账！"他咆哮道，"你放了他！你这叛徒！你就待在那儿饿死吧，该死的！"
+「你这混账！」他咆哮道，「你放了他！你这叛徒！你就待在那儿饿死吧，该死的！」
 
-"我没放他。他拿枪逼住了我。小心，杰弗里，他有枪。"
+「我没放他。他拿枪逼住了我。小心，杰弗里，他有枪。」
 
 ===Original===
 The news staggered the man. The search of Johnny's clothing had been of a perfunctory nature, but he had thought that it was impossible that any kind of weapon could have been concealed.
@@ -34,13 +34,13 @@ There was a third key in his house, Jeffrey remembered. Perhaps this man might b
 ===Chinese===
 这个消息把莱格震住了。搜约翰尼的衣服不过是例行公事，但他本以为绝不可能藏住任何武器。
 
-"放我出去，老板，"牢房里的囚犯哀求道，"你有钥匙。"
+「放我出去，老板，」牢房里的囚犯哀求道，「你有钥匙。」
 
 杰弗里想起来，自己手头确实还有第三把钥匙。也许这个人能派上用场。他伤口未愈，身子还虚，需要帮手。
 
-"行，我去拿钥匙。但你要是告了密——"
+「行，我去拿钥匙。但你要是告了密——」
 
-"我没告密，我跟你说。他拿枪逼着我——"
+「我没告密，我跟你说。他拿枪逼着我——」
 
 ===Original===
 Legge went back to his room, found the key, and, taking another stiff dose of whisky, returned and released his man.
@@ -54,9 +54,9 @@ What a fool he had been! If he had had the sense to keep the gang together only 
 ===Chinese===
 莱格回到自己房间，找到钥匙，又灌了一大口威士忌，回来放出了那个人。
 
-"他把我的枪也拿走了，"比尔（Bill）解释道，"其他弟兄呢？咱们很快就能收拾他。"
+「他把我的枪也拿走了，」比尔（Bill）解释道，「其他弟兄呢？咱们很快就能收拾他。」
 
-"都走了，"杰弗里说。
+「都走了，」杰弗里说。
 
 他真是个蠢货！要是他有点脑子，让那帮人多待几个小时——不过他还是安全的，除非约翰尼能找到办法从窗户出去。
 
@@ -72,15 +72,15 @@ She sat by his side, holding his hand, and the pressure of her fingers was eloqu
 "Johnny, dear, does it matter very much what happens now? They can't come in, and we can't get out. How long will it take to starve us to death?"
 
 ===Chinese===
-"我房间里有一把手枪；在我书桌右上角，"他急促地说，"拿着它，守在约翰尼的牢房外面——院子那一侧。他要是想从那边逃，就开枪。因为他要是跑了，你也别想有好日子过，我的朋友。"
+「我房间里有一把手枪；在我书桌右上角，」他急促地说，「拿着它，守在约翰尼的牢房外面——院子那一侧。他要是想从那边逃，就开枪。因为他要是跑了，你也别想有好日子过，我的朋友。」
 
 牢房里，懊恼的约翰尼·格雷在姑娘的床上坐下，盘算着眼前的局面。
 
-"亲爱的，这里要出大事了，我不希望你想得太轻松，"他说，"这个监狱里恐怕有不少人，那样的话，就算我能放倒两三个，他们最终还是会抓住我。"
+「亲爱的，这里要出大事了，我不希望你想得太轻松，」他说，「这个监狱里恐怕有不少人，那样的话，就算我能放倒两三个，他们最终还是会抓住我。」
 
 她坐在他身旁，握着他的手，指尖的力度诉说着她对他的信任。
 
-"约翰尼，亲爱的，现在发生什么真的那么重要吗？他们进不来，我们也出不去。把我们饿死要多久？"
+「约翰尼，亲爱的，现在发生什么真的那么重要吗？他们进不来，我们也出不去。把我们饿死要多久？」
 
 ===Original===
 Johnny had already considered that problem.
@@ -96,13 +96,13 @@ He hesitated.
 ===Chinese===
 约翰尼早就想过这个问题。
 
-"大约三天，"他说，语气平淡得让她笑了出来。"我唯一的希望，玛妮，是你父亲——我跟你说过他已经逃出去了——对这个地方的了解可能比他承认的要多。"
+「大约三天，」他说，语气平淡得让她笑了出来。「我唯一的希望，玛妮，是你父亲——我跟你说过他已经逃出去了——对这个地方的了解可能比他承认的要多。」
 
-"你自己知道什么吗？"她问。
+「你自己知道什么吗？」她问。
 
 他犹豫了一下。
 
-"知道，我想我是知道的。虽然我不确定，不过我真蠢，芬纳（Fenner）一警告我别去基镇监狱（Keytown Jail）的时候，就该查清楚。这帮人说话总爱拐弯抹角，神秘兮兮的是他们的命根子。再说了，我本该想到芬纳肯定知道那座监狱已经从政府手里转出去了。"
+「知道，我想我是知道的。虽然我不确定，不过我真蠢，芬纳（Fenner）一警告我别去基镇监狱（Keytown Jail）的时候，就该查清楚。这帮人说话总爱拐弯抹角，神秘兮兮的是他们的命根子。再说了，我本该想到芬纳肯定知道那座监狱已经从政府手里转出去了。」
 
 ===Original===
 He made a careful examination of the bars about the window, but without instruments or tools to force them, he knew that escape that way was impossible. When, in the early hours of the morning, he saw the patient figure of Bill, he realised the extent of the impossibility.
@@ -116,11 +116,11 @@ He made a careful examination of the bars about the window, but without instrume
 ===Chinese===
 他仔细检查了窗上的铁栏，但没有工具可以撬开它们，他知道从这儿逃出去是不可能的。清晨时分，他看到比尔那耐心守候的身影，这才彻底意识到逃跑有多不可能。
 
-"早上好，威廉。看来你出来了，"他向那阴沉的岗哨打招呼。那人立刻跳到掩体后面，挥舞着他那长管武器。
+「早上好，威廉。看来你出来了，」他向那阴沉的岗哨打招呼。那人立刻跳到掩体后面，挥舞着他那长管武器。
 
-"你敢探出脑袋，我就把它轰掉，"他威胁道，"你跑不掉了，格雷先生。"
+「你敢探出脑袋，我就把它轰掉，」他威胁道，「你跑不掉了，格雷先生。」
 
-"跑不掉的是你们，唉，可怜的威廉，"约翰尼哀伤地说，"条子（busies）九点钟就到——你以为我会让自己钻进这种陷阱吗？当然不会。我告了密（squeaked）！这是我唯一的机会，威廉。而你唯一的机会就是尽早溜走，转做污点证人（State's evidence）。我是拿你当朋友才跟你说这番话的。"
+「跑不掉的是你们，唉，可怜的威廉，」约翰尼哀伤地说，「条子（busies）九点钟就到——你以为我会让自己钻进这种陷阱吗？当然不会。我告了密（squeaked）！这是我唯一的机会，威廉。而你唯一的机会就是尽早溜走，转做污点证人（State's evidence）。我是拿你当朋友才跟你说这番话的。」
 
 ===Original===
 "You'll never get away from here alive," said the man. "Jeff's going to fix you."
@@ -132,11 +132,11 @@ He made a careful examination of the bars about the window, but without instrume
 The shutter which hid the grille in the door was swung back, and the muzzle of Jeffrey's Browning had been pushed through one of the openings. As Johnny dropped flat on the bed, he was stunned by the deafening sound of an explosion. Something hit the wall, ricochetted to the roof, and fell almost at the girl's feet. Before the pistol could be withdrawn, Johnny Gray had fired. A jagged end of iron showed where his bullet struck.
 
 ===Chinese===
-"你活着出不去的，"那人说，"杰弗里会收拾你。"
+「你活着出不去的，」那人说，「杰弗里会收拾你。」
 
-"是吗？"囚犯客客气气地刚开了口，一声尖叫让他转过身去。
+「是吗？」囚犯客客气气地刚开了口，一声尖叫让他转过身去。
 
-"约翰尼！"
+「约翰尼！」
 
 遮挡牢门铁栅的挡板被掀开了，杰弗里的勃朗宁手枪枪口已经从一个格子里伸了进来。约翰尼扑倒在床上，一声震耳欲聋的爆炸声几乎把他震懵。有什么东西打在墙上，弹到屋顶，落在姑娘脚边。手枪还没来得及抽回去，约翰尼·格雷已经开了一枪。铁栅上露出一个参差不齐的弹痕。
 
@@ -146,9 +146,9 @@ The shutter which hid the grille in the door was swung back, and the muzzle of J
 "There is another door going out from the bathroom," she said suddenly. "I think it leads to an exercise ground. You can just see a little railed-off space through the window."
 
 ===Chinese===
-"说笑的时间，"约翰尼轻快地说，"已经过了。现在你坐到那个角落去，小姐，没我允许不许动。"他指着离门最近的那面墙，那里掩护最好，然后拖过一把凳子，在她身旁坐下。"杰弗里这回可碰上硬茬了，"他用闲聊的口吻说道，"他烧不了监狱，因为没什么可烧的。他进不来，也不能出去。他只要把那把该死的钥匙拿开哪怕一秒钟——"
+「说笑的时间，」约翰尼轻快地说，「已经过了。现在你坐到那个角落去，小姐，没我允许不许动。」他指着离门最近的那面墙，那里掩护最好，然后拖过一把凳子，在她身旁坐下。「杰弗里这回可碰上硬茬了，」他用闲聊的口吻说道，「他烧不了监狱，因为没什么可烧的。他进不来，也不能出去。他只要把那把该死的钥匙拿开哪怕一秒钟——」
 
-"浴室还有另一扇门通出去，"她忽然说，"我想是通到放风场的。透过窗户能看见一小块围栏隔开的空地。"
+「浴室还有另一扇门通出去，」她忽然说，「我想是通到放风场的。透过窗户能看见一小块围栏隔开的空地。」
 
 ===Original===
 Johnny went into the bathroom and examined the door. Screwing his head, he could see, through a broken pane, ten square yards of space, where in olden times a condemned prisoner took his exercise, removed from the gaze of his fellows. He tried the key, and to his delight, it turned. Another minute and he was in the little paved yard.
@@ -168,11 +168,11 @@ With a gesture, Johnny directed him to the exercise yard.
 "Get in and stay," he said, and locked the door, and for the second time, Bill (his other name, Johnny never discovered, was Holliss) was a prisoner.
 
 ===Chinese===
-"别嚷，"约翰尼低声说，"你要么识相，要么死。把枪交出来，你这倒霉蛋。"他迅速走向那个吓坏了的罪犯，缴了他的武器。
+「别嚷，」约翰尼低声说，「你要么识相，要么死。把枪交出来，你这倒霉蛋。」他迅速走向那个吓坏了的罪犯，缴了他的武器。
 
 约翰尼用手势示意他进放风场。
 
-"进去待着，"他说着锁上了门。比尔（他的另一个姓氏，约翰尼始终没有发现，是霍利斯（Holliss））第二次成了囚犯。
+「进去待着，」他说着锁上了门。比尔（他的姓氏是霍利斯（Holliss），约翰尼始终没有发现）第二次成了囚犯。
 
 ===Original===
 Skirting the building, he came to the entrance of the hall. The door was open, and with his hand on the uplifted hammer of the gun, and his finger pressing the trigger, Johnny leapt into the building.
@@ -184,7 +184,7 @@ At the words, Jeffrey Legge spun round. There was a boom of sound, something whi
 ===Chinese===
 他沿着建筑边缘摸到大厅入口。门敞开着，约翰尼手扣扳机、击锤高举，纵身跃入楼内。
 
-"举起手来！"他大喝一声。
+「举起手来！」他大喝一声。
 
 话音未落，杰弗里·莱格猛地转身。一声轰响，有什么东西呼啸着掠过格雷的脸颊，他连开两枪。但那人已经在跑了，左躲右闪，约翰尼犹豫着没有再开枪。那人消失在大厅尽头的门后，随手把门关上，约翰尼紧追不舍。
 
@@ -212,10 +212,10 @@ Jeffrey raised his hands to their fullest extent, for Mr. Reeder was not alone. 
 ===Chinese===
 他转身回到姑娘身边。
 
-"别露面。他跑了，"他提醒她，"这家伙还没完。"
+「别露面。他跑了，」他提醒她，「这家伙还没完。」
 
 吊闸落下了……杰弗里穿上留在门房里的大衣，把手枪塞进口袋，打开了大门。他至少领先了十二个小时，他想，一边跨出门去……
 
-"请不要把手伸进口袋，杰弗里先生（Mr. Jeffrey），"一个哀伤的声音说道，"我实在不忍心对同胞开枪。那将是一件与我最美好的感情全然相悖的事。"
+「请不要把手伸进口袋，杰弗里先生（Mr. Jeffrey），」一个哀伤的声音说道，「我实在不忍心对同胞开枪。那将是一件与我最美好的感情全然相悖的事。」
 
 杰弗里把手高高举起，举到了极限——因为里德先生（Mr. J. G. Reeder）并非独自一人。他身后是四名武装警察，一队骑警呈半圆形展开，切断了所有逃路。而最不祥的，是彼得·凯恩（Peter Kane）那死一般的审视——他就站在里德先生的右手边。

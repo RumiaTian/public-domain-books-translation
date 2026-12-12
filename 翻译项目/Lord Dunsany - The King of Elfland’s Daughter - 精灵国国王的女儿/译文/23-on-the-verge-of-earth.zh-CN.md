@@ -4,7 +4,7 @@
 And on that day Orion rested his hounds. But the next day he rose early and went to his kennels and loosened the joyous hounds in the shining morning, and led them out of the valley and over the downs towards the frontier of twilight again. And he took his bow with him no more, but only his sword and his whip; for he had come to love the joy of his fifteen hounds when they hunted the one-horned monster, and felt that he shared the joy of every hound; while to shoot one with an arrow would be but a single joy.
 
 ===Chinese===
-那一日奥利安（Orion）让他的群犬歇息。次日他早早起身，去到犬舍，在那明亮的晨光中放开欢腾的群犬，领它们出了山谷，越过丘陵，再次向那暮色的边境而去。他不再随身带弓，只带了剑与鞭；因为他已爱上他那十五只猎犬追逐那独角怪兽时的欢腾，觉得自己分享了每一只犬的欢愉；而以一箭将它射倒，不过是一己之快罢了。
+那一日奥利安让他的群犬歇息。次日他早早起身，去到犬舍，在那明亮的晨光中放开欢腾的群犬，领它们出了山谷，越过丘陵，再次向那暮色的边境而去。他不再随身带弓，只带了剑与鞭；因为他已爱上他那十五只猎犬追逐那独角怪兽时的欢腾，觉得自己分享了每一只犬的欢愉；而以一箭将它射倒，不过是一己之快罢了。
 
 ===Original===
 All day he went over the fields, greeting some farmer here and there, or worker in the field, and gaining greetings in return, and good wishes for sport. But when evening came and he was near the frontier, fewer and fewer greeted him as he passed, for he was manifestly travelling where none went, whence even their thoughts held back. So he went lonely, yet cheered by his eager thoughts, and happy in the comradeship of his hounds; and both his thoughts and his hounds were all for the chase.
@@ -34,7 +34,7 @@ A dog barked far away: a cart, the sole sound on an empty road, went homeward we
 And standing gazing there so long, that curious boundary began to lure him till his thoughts went roaming with its wandering lights and he desired the peaks of Elfland. And well they knew that lure who dwelt on those farms lying all along the edge of the fields we know, and wisely kept their eyes turned ever away from that wonder that lay with its marvel of colours so near to the backs of their houses. For there was a beauty in it such as is not in all our fields; and it is told those farmers in youth how, if they gaze upon those wandering lights, there will remain no joy for them in the goodly fields, the fine, brown furrows or the waves of wheat, or in any things of ours; but their hearts will be far from here with elfin things, yearning always for unknown mountains and for folk not blessed by the Freer.
 
 ===Chinese===
-他那样久立着凝望，那奇异的边界竟开始引诱起他来，直到他的思绪随那游移的光华一同漫游，他开始渴慕起精灵国的群峰。那些居于我们所知原野之边缘、沿那一带散布的农庄上的人，最熟悉这等诱惑；他们明智地始终把目光从那奇景之上移开——那奇景以其斑斓的妙色，就近横陈在他们屋后。因为那其中有一种为吾人全部原野所无的美；那些农夫在年少之时便被人告知：倘若他们凝望那些游移之光，便再不能从那丰饶的田野、那齐整褐色的犁沟、那如波的麦浪，或我们人世的任何事物之中寻得欢悦；他们的心将远离此土，系于精灵之物，永远渴慕着未知的群山，以及那未受教士（the Freer）祝福之民。
+他那样久立着凝望，那奇异的边界竟开始引诱起他来，直到他的思绪随那游移的光华一同漫游，他开始渴慕起精灵国的群峰。那些居于我们所知原野之边缘、沿那一带散布的农庄上的人，最熟悉这等诱惑；他们明智地始终把目光从那奇景之上移开——那奇景以其斑斓的妙色，就近横陈在他们屋后。因为那其中有一种为吾人全部原野所无的美；那些农夫在年少之时便被人告知：倘若他们凝望那些游移之光，便再不能从那丰饶的田野、那齐整褐色的犁沟、那如波的麦浪，或我们人世的任何事物之中寻得欢悦；他们的心将远离此土，系于精灵之物，永远渴慕着未知的群山，以及那未受教士祝福之民。
 
 ===Original===
 And standing now, while our earthly evening waned, upon the very edge of that magical twilight, the things of Earth rushed swiftly from his remembrance, and suddenly all his care was for elfin things. Of all the folk that trod the paths of men he remembered only his mother, and suddenly knew, as though the twilight had told him, that she was enchanted and he of a magical line. And none had told him this, but he knew it now.

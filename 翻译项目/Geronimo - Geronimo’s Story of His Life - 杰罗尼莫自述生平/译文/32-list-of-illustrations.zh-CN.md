@@ -54,7 +54,7 @@
 17. 孤狼（Lone Wolf），基奥瓦（Kiowa）人酋长，与阿帕奇战酋杰罗尼莫。
 18. 夸纳·帕克（Quanna Parker），科曼奇印第安人酋长。
 19. 戈特博（Gotebo），基奥瓦印第安人战酋。
-20. 凯塔（Kaytah）和纳廷（Nahteen），曾随劳顿将军（Gen. Lawton）作战的阿帕奇侦察兵。
+20. 凯伊塔（Kaytah）和纳廷（Nahteen），曾随劳顿将军（Gen. Lawton）作战的阿帕奇侦察兵。
 
 ===Original===
 21. Emma Tuklonen

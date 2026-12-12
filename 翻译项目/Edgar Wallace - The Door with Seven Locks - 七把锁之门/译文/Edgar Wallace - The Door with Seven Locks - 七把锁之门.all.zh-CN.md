@@ -406,7 +406,7 @@ She opened a drawer and took out an index card and laid it before him, and he re
 ===Chinese===
 “你不在的时候，谁在这屋里？”他问。
 
-“我的助手，一个叫赫尔德（Helder）的姑娘。
+“我的助手，一个叫赫尔德（Helder）的姑娘。”
 
 ===Original===
 “Did any of your subscribers come into this room during that time?”
@@ -1770,7 +1770,7 @@ She drew a little farther from him and straightened herself.
 
 “我想我该回舱房了。”她说，“时候不早了，明天还得早起——”
 
-“你心里真正想的是，”迪克温声说道，“再过一两秒钟，我就要来攥你的手，说什么要是能这样在星光下、在这一切美景中永远航行下去，该有多好。我不会的。美人吸引我，这我承认。我知道你美，是因为我在你脸上找不出一点古怪的地方。”他听见她笑出了声。“美用一句话说，就是——找不出古怪之处的的东西。倘若你的鼻子是塌肥的，眼睛细小眯缝，面色活像一张人口密度分布图，那我就会敬重你的心地善良，却断不至于把你捧到克娄巴特拉那一流人物里去。要叫我说句实话，那位女王本人只怕也没多么好看。”
+“你心里真正想的是，”迪克温声说道，“再过一两秒钟，我就要来攥你的手，说什么要是能这样在星光下、在这一切美景中永远航行下去，该有多好。我不会的。美人吸引我，这我承认。我知道你美，是因为我在你脸上找不出一点古怪的地方。”他听见她笑出了声。“美用一句话说，就是——找不出古怪之处的东西。倘若你的鼻子是塌肥的，眼睛细小眯缝，面色活像一张人口密度分布图，那我就会敬重你的心地善良，却断不至于把你捧到克娄巴特拉那一流人物里去。要叫我说句实话，那位女王本人只怕也没多么好看。”
 
 ===Original===
 “Are you going abroad again?” She turned the talk into a way that was less embarrassing, but regretted the necessity.
@@ -3021,7 +3021,7 @@ Cody shook his head.
 ===Chinese===
 “他准是摘下了帽子，好戴那听音的家伙什。传声器我没有找到。可他偷听了——没错。”
 
-“那会是谁？总不至于是考勒吧。”科迪烦躁地说，“他是我内人的外甥。”
+“那会是谁？总不至于是考勒吧。”科迪烦躁地说，“他是我内人的侄子。”
 
 “而且还把她奉若神明？”医生冷笑道。
 
@@ -3181,7 +3181,7 @@ Havelock turned the pages slowly.
 
 Mr. Havelock nodded.
 ===Chinese===
-“斩钉截铁。他赌咒发誓，从没见过塞尔福德其人，也跟他通过半封信。塞尔福德那宗澳洲产业的出售事宜，从头到尾都是通过你们经办的。”
+“斩钉截铁。他赌咒发誓，从没见过塞尔福德其人，也没跟他通过半封信。塞尔福德那宗澳洲产业的出售事宜，从头到尾都是通过你们经办的。”
 
 哈夫洛克先生点了点头。
 
@@ -3588,7 +3588,7 @@ He covered his face with his hand, trying to concentrate his thoughts.
 
 “Have you ever seen this wandering Selford?”
 ===Chinese===
-塞尔福德勋爵不在期间，宅子交给一个看管人照管。哈夫洛克先生告诉我，咱们这位亲眷恨透了那地方，若不是产业限定继承，他早把它卖掉了。
+“塞尔福德勋爵不在期间，宅子交给一个看管人照管。哈夫洛克先生告诉我，咱们这位亲眷恨透了那地方，若不是产业限定继承，他早把它卖掉了。”
 
 他用手掩住脸，竭力收拢自己的思绪。
 
@@ -4380,7 +4380,7 @@ He had slipped the key of the catacombs into his pocket, and now, having opened 
 ===Original===
 The mystery of the door was very clear to Dick Martin. Seven keys had to turn simultaneously before the door would open; and when it opened, what was there to see? He drew back the panel and looked at the stone urn. If the ancient Sir Hugh was buried here, was his body in that casket?
 ===Chinese===
-这门上的哑谜，迪克·马丁看得分明：七把钥匙必须同时转动，门才会开；可门开了，又有什么可看的呢？他退后拉开嵌板，朝那只石瓮望去。倘若古老的休爵士就葬在这里，他的遗身可是在那具石棺里？
+这门上的哑谜，迪克·马丁看得分明：七把钥匙必须同时转动，门才会开；可门开了，又有什么可看的呢？他拉开嵌板，朝那只石瓮望去。倘若古老的休爵士就葬在这里，他的遗身可是在那具石棺里？
 
 ===Original===
 It was impossible to see the side walls in their entirety, but from what view he got it seemed unlikely that there could be any hidden sepulchre. The long shelf cut in the solid rock (which he now saw for the first time) had in all probability held all that was mortal of the first Selford, but no trace remained of him.
@@ -4927,8 +4927,6 @@ He took up the letter from the table, and his eyes ran over the written page.
 “Perfectly sure,” answered Dick immediately. “I can think of nothing I want to do less!”
 ===Chinese===
 “当真不愿。”迪克立刻答道，“天下的事，我想不出还有比这更不愿做的了！”
-
----
 			
 
 ===Original===
@@ -5239,7 +5237,7 @@ Mrs. Cody shrugged her ample shoulders.
 ===Chinese===
 大厅里，司机正点着一支烟。见这女人走出来，他回头瞧了一眼。
 
-“她是谁呀，姨妈？”他问。
+“她是谁呀，姑妈？”他问。
 
 科迪太太耸了耸她那对肥硕的肩膀。
 
@@ -5263,7 +5261,7 @@ Mrs. Cody shrugged her ample shoulders.
 ===Chinese===
 “你有什么好大惊小怪的，少来这一套。”她尖刻地说。“去把车开进车库，忙完了再来见我。”
 
-“有的是工夫。”那位恭顺的外甥淡淡地答道。“老头子打算干什么？”
+“有的是工夫。”那位恭顺的侄子淡淡地答道。“老头子打算干什么？”
 
 “我怎么知道？”她厉声道。
 
@@ -5287,7 +5285,7 @@ Her nephew looked at her meditatively.
 “You’re a queer couple, you and him,” he said. “But it’s no business of mine. That girl’s certainly a good-looker. I’m going through to the kitchen to have some tea. The old man’s given cook and Mrs. Hartley a holiday, and the maid’s away sick. It’s rum that they should all be away together!”
 
 ===Chinese===
-外甥若有所思地端详着她。
+侄子若有所思地端详着她。
 
 “你们俩真是一对怪人，你和他。”他说，“不过这不关我的事。那姑娘确实是个标致人儿。我这就穿过去到厨房喝杯茶。老头子给厨娘和哈特利太太（Mrs. Hartley）放了假，女仆又告病歇着。偏巧他们全赶在一块儿不在家，真是蹊跷！”
 
@@ -5299,13 +5297,13 @@ He was strolling to the front door when he spoke, and now he turned back.
 ===Chinese===
 说这话时，他正信步往前门走，这会儿又回转身来。
 
-“把满宅子的人都打发光了。”他皱起眉头。“姨妈，这唱的是哪一出？”
+“把满宅子的人都打发光了。”他皱起眉头。“姑妈，这唱的是哪一出？”
 
 ===Original===
 “Not so much ‘aunt.’ I’m ‘missus’ to you, you gaol-bird! I’ve told you about that before.” She was trembling with fury, and he knew her well enough to realize that this was not a moment to provoke her to further anger. For seven years (with a pleasant interregnum) he had preserved the polite fiction of being a pampered menial in the house of Mrs. Cody. His wages were good; he knew a little of the private affairs of the widow whom Dr. Cody had most unexpectedly married, and for the consideration he received in the shape of a good bed, an excellent allowance, plus the assistance he had in the garage, he was quite willing to be blind to many curious happenings that he had witnessed in that house.
 
 ===Chinese===
-“少一口一个‘姨妈’。对我，你得叫‘太太’，你这蹲过班房的家伙！这话我早教训过你了。”她气得浑身发抖，而他深知她的脾性，明白这当口再撩她、火上浇油，万万使不得。七年来（中间夹着一段惬意的小间歇），他一直维持着这层客客气气的虚构——装作是科迪太太府上一名娇宠的仆役。他的工钱优厚；对这位被科迪医生极其出人意料地娶进门的寡妇的私事，他也略知一二。看在一张舒服的床铺、一笔可观的津贴，外加车库里那份帮手的差使，这座宅子里许多他亲眼见过的蹊跷事，他都甘愿睁一只眼闭一只眼。
+“少一口一个‘姑妈’。对我，你得叫‘太太’，你这蹲过班房的家伙！这话我早教训过你了。”她气得浑身发抖，而他深知她的脾性，明白这当口再撩她、火上浇油，万万使不得。七年来（中间夹着一段惬意的小间歇），他一直维持着这层客客气气的虚构——装作是科迪太太府上一名娇宠的仆役。他的工钱优厚；对这位被科迪医生极其出人意料地娶进门的寡妇的私事，他也略知一二。看在一张舒服的床铺、一笔可观的津贴，外加车库里那份帮手的差使，这座宅子里许多他亲眼见过的蹊跷事，他都甘愿睁一只眼闭一只眼。
 
 ===Original===
 He walked towards his aunt, his cigarette drooping from his big mouth.
@@ -5315,7 +5313,7 @@ He walked towards his aunt, his cigarette drooping from his big mouth.
 “She’s staying here; you needn’t bother.”
 
 ===Chinese===
-他朝姨妈走去，那支烟耷拉在他那张大嘴里。
+他朝姑妈走去，那支烟耷拉在他那张大嘴里。
 
 “我几点钟送那姑娘回城？”他问。
 
@@ -5343,7 +5341,7 @@ The woman did not answer him. She walked rapidly across the hall and passed up t
 ===Chinese===
 “这一回偏偏就是我的事。”他执拗地说。“我不知道她是什么人、干什么的；可要是这里头在耍什么鬼花招，我不奉陪。一个钟头后我把车备好，送她回去。”
 
-那女人没有答他。她快步穿过大厅，上楼去，走得没了影儿。他一直等到她在楼梯口完全隐没，才出去到厨房喝自己那份茶，一面琢磨威尔德宅邸里这日子的古怪，琢磨十二年前那桩奇特的造化——它把他姨妈从一个熬粗活的老妈子，变成了个阔太太。
+那女人没有答他。她快步穿过大厅，上楼去，走得没了影儿。他一直等到她在楼梯口完全隐没，才出去到厨房喝自己那份茶，一面琢磨威尔德宅邸里这日子的古怪，琢磨十二年前那桩奇特的造化——它把他姑妈从一个熬粗活的老妈子，变成了个阔太太。
 
 ===Original===
 It was Mrs. Cody who eventually brought in the tea, placed it on the table, and immediately retired. Sybil saw nothing strange in this, thinking that her host had something to say which he did not wish to tell her before his wife. Three times she had made an ineffectual attempt to bring the conversation round to her father and the secret which Mr. Cody had to reveal, but on each occasion he skilfully led the talk in another direction. But now, after a pretence of taking refreshment, the girl brought the matter to a head by bluntly asking what he had to tell.
@@ -5587,7 +5585,7 @@ Tom nodded.
 
 ===Chinese===
 
-“我说了，她身子不舒服，”他厉声道，“既然话说到这个份上，那就索性告诉你：你该待的地方是厨房。你的气我受得够多了，再受也就这样了，考勒。你别以为我娶了你姨妈，这宅子就归了你，是不是？你要真打这个主意，有你好看的。你的无礼我忍得够久了，你可以走了。”
+“我说了，她身子不舒服，”他厉声道，“既然话说到这个份上，那就索性告诉你：你该待的地方是厨房。你的气我受得够多了，再受也就这样了，考勒。你别以为我娶了你姑妈，这宅子就归了你，是不是？你要真打这个主意，有你好看的。你的无礼我忍得够久了，你可以走了。”
 
 汤姆点点头。
 
@@ -5609,7 +5607,7 @@ Mr. Cody exploded in anger.
 
 科迪先生勃然大怒。
 
-“你——你这个恶棍！”他气急败坏地嚷道，“你竟敢含血喷人，说你姨妈是——”
+“你——你这个恶棍！”他气急败坏地嚷道，“你竟敢含血喷人，说你姑妈是——”
 
 ===Original===
 
@@ -5617,7 +5615,7 @@ Mr. Cody exploded in anger.
 
 ===Chinese===
 
-“我对我姨妈敬重得很。”汤米·考勒依旧盯着地面，“我欠我姨妈的多了去了。我这一身骗子的血，全是从她那一支传下来的；不管你筹划什么来快钱的门道，我都不会想不到里头有她一份。”他恶狠狠地瞪了这人一秒钟，随即又垂下眼睛。
+“我对我姑妈敬重得很。”汤米·考勒依旧盯着地面，“我欠我姑妈的多了去了。我这一身骗子的血，全是从她那一支传下来的；不管你筹划什么来快钱的门道，我都不会想不到里头有她一份。”他恶狠狠地瞪了这人一秒钟，随即又垂下眼睛。
 
 ===Original===
 
@@ -5625,7 +5623,7 @@ Mr. Cody exploded in anger.
 
 ===Chinese===
 
-“是啊，她待我这个外甥是不错，科迪！听说过我的孪生兄弟约翰尼（Johnny）吗？近来我老梦见他。他站在我眼前，清清楚楚，就跟真人站在那儿一样。他离开的时候，我才七岁——”
+“是啊，她待我这个侄子是不错，科迪！听说过我的孪生兄弟约翰尼（Johnny）吗？近来我老梦见他。他站在我眼前，清清楚楚，就跟真人站在那儿一样。他离开的时候，我才七岁——”
 
 ===Original===
 
@@ -5637,7 +5635,7 @@ Mr. Cody exploded in anger.
 
 “是死了的时候。”科迪出人意料地放温和了口气，纠正道。
 
-“嗯——他死的时候。我们从前常坐在塞尔福德的一棵树底下——我就是在这片庄园里长大的——唱《可怜的珍妮在哭泣》（‘Poor Jenny is a-weepin’.’）。七岁。”
+“嗯——他死的时候。我们从前常坐在塞尔福德的一棵树底下——我就是在这片庄园里长大的——唱《可怜的珍妮在哭泣》（Poor Jenny is a-weepin’.）。七岁。”
 
 ===Original===
 
@@ -5649,7 +5647,7 @@ His eyes, raised suddenly, were like burning fires, and the little man wilted un
 
 他蓦地抬起眼来，双目如两团烈火，小个子男人在这一注视之下顿时蔫了。
 
-“好一位慈悲姨妈！我亲眼见过她把那小家伙抽打得站都站不起来。她幸亏是个女人。这话你哪天替我捎给她。她要是个男人，早就遭了报应了。我去把车子收拾好。等我回来，你让那位年轻女士等着我。”他话音里那份威胁，再明白不过。
+“好一位慈悲姑妈！我亲眼见过她把那小家伙抽打得站都站不起来。她幸亏是个女人。这话你哪天替我捎给她。她要是个男人，早就遭了报应了。我去把车子收拾好。等我回来，你让那位年轻女士等着我。”他话音里那份威胁，再明白不过。
 
 ===Original===
 
@@ -5845,7 +5843,7 @@ He handed the pen to the girl, and again she hesitated. The document was written
 
 他把笔递给姑娘，她又一次迟疑起来。那份文书打在一张四开纸上，字打得很密。他的大手罩住纸面，只给她留出落笔的地方。她一心想脱身，恐惧之中，任何一点自由的希望都想抓住。笔尖已经触到纸面，就在这时，她从他摊开的指缝间瞥见了一行字，动作顿时停住了。
 
-‘倘上述西比尔·埃伦·兰斯当（Sybil Ellen Lansdown）先于上述贝特伦·阿尔伯特·科迪（Bertram Albert Cody）身故……’
+“倘上述西比尔·埃伦·兰斯当（Sybil Ellen Lansdown）先于上述贝特伦·阿尔伯特·科迪（Bertram Albert Cody）身故……”
 
 ===Original===
 
@@ -6795,7 +6793,7 @@ Dick nodded.
 “No other signs of violence. No blood on the floor,” mused Sneed, and stared up at the open skylight. “I’m too fat to go up there. See what you can find.”
 
 ===Chinese===
-“那扇门上有血迹，你注意到了吗？就在下面靠底的地方。”斯尼德说着，把手电顺着门板一路照过去。“还有指纹，相当清楚！不管来的是谁，他曾把手伸到门底下，想把门从铰链上抬起来——你瞧这指纹的大小！这就是那位拜访过你的先生，马丁！
+“那扇门上有血迹，你注意到了吗？就在下面靠底的地方。”斯尼德说着，把手电顺着门板一路照过去。“还有指纹，相当清楚！不管来的是谁，他曾把手伸到门底下，想把门从铰链上抬起来——你瞧这指纹的大小！这就是那位拜访过你的先生，马丁！”
 
 迪克点了点头。
 
@@ -7025,7 +7023,7 @@ Your loving nefew,
 John Cawler.
 
 ===Chinese===
-爱你的外甥，
+爱你的侄子，
 
 约翰·考勒（John Cawler）。
 
@@ -7035,9 +7033,9 @@ John Cawler.
 “You never know how many nephews people have,” said the indifferent Sneed.
 
 ===Chinese===
-“我还以为她只有一个外甥——汤姆？”
+“我还以为她只有一个侄子——汤姆？”
 
-“人家有几个外甥，你永远摸不清。”斯尼德漠然说道。
+“人家有几个侄子，你永远摸不清。”斯尼德漠然说道。
 
 ===Original===
 “But this speaks about Tom. It must be his brother?”
@@ -7349,7 +7347,7 @@ He kept up an intermittent flow of talk; told her, to her surprise, that Mrs. C
 
 这里不是她熟悉的那片园林。两人深一脚浅一脚地走过波浪般起伏的草地，他一路上告诉她，这地方叫牧人草地（Shepherds’ Meadows），老塞尔福德勋爵当年就在这儿放养他那群有名的南丘羊（Southdowns）。
 
-他有一搭没一搭地说个不停；还告诉她一件让她吃惊的事——科迪太太是他的姨妈。
+他有一搭没一搭地说个不停；还告诉她一件让她吃惊的事——科迪太太是他的姑妈。
 
 ===Original===
 
@@ -7421,7 +7419,7 @@ Cawler did not immediately answer, and when he did he prefaced his words with a 
 
 “是偷东西？”她猜道。
 
-“没错。”他说，一点也不觉难为情。“我是个天生的贼。偷的主要是汽车。从赛马场里开走的车，比你这辈子能置办的还多，小姑娘。不过，”他换了个郑重些的口气接着说，“上一回我上法庭，法官警告我，下一回再进老贝利（Old Bailey），就要按‘惯犯’治我的罪了。惯犯，就是老犯同一类案子的家伙，论这个罪名，随随便便就能判你十二年，所以我就收手不干了。来找亲爱的姨妈讨份差事。她为什么肯收留我，我不知道。许是她琢磨着，自家亲戚，她想干的脏活我样样都能干——有一两件蹊跷活儿，我也确实干过了。”
+“没错。”他说，一点也不觉难为情。“我是个天生的贼。偷的主要是汽车。从赛马场里开走的车，比你这辈子能置办的还多，小姑娘。不过，”他换了个郑重些的口气接着说，“上一回我上法庭，法官警告我，下一回再进老贝利（Old Bailey），就要按‘惯犯’治我的罪了。惯犯，就是老犯同一类案子的家伙，论这个罪名，随随便便就能判你十二年，所以我就收手不干了。来找亲爱的姑妈讨份差事。她为什么肯收留我，我不知道。许是她琢磨着，自家亲戚，她想干的脏活我样样都能干——有一两件蹊跷活儿，我也确实干过了。”
 
 ===Original===
 
@@ -7559,7 +7557,7 @@ It was human, at any rate, more human than the thing that had been chasing her.
 The door was opened and she nearly fell through.
 
 ===Chinese===
-“原来如此！”攥着她手腕的手劲松了松。“我来开门。请退后；在我点起灯之前，千万不要动。
+“原来如此！”攥着她手腕的手劲松了松。“我来开门。请退后；在我点起灯之前，千万不要动。”
 
 门开了，她险些一个跟头栽了进去。
 
@@ -7621,7 +7619,7 @@ She had to wet her dry lips before she replied. She saw his eyes narrow.
 He had a queer, un-English way of framing his sentences, which alone betrayed his foreign origin, for otherwise his English was perfect.
 
 ===Chinese===
-“西比尔·兰斯当？”他说，语气近乎尖利。“你当然就是那位姑娘——多么凑巧！
+“西比尔·兰斯当？”他说，语气近乎尖利。“你当然就是那位姑娘——多么凑巧！”
 
 他遣词造句的路数透着一股古怪的非英国做派，单凭这一点就暴露了他外来人的出身，因为除此之外，他的英语说得无懈可击。
 
@@ -8266,7 +8264,7 @@ A search of the house revealed no fresh information. The doctor’s bed had not 
 ===Chinese===
 
 搜查宅子没有发现任何新的线索。医生的床无人睡过，小屋里那两张床也空着。
-「反正这罪名极难坐实。」离开宅子时，那位萨塞克斯警官说。「除非你当场在他身上搜出那些药丸，否则很难指控他施用危险药物。就算搜出来了，你也得证明那药丸确属危险，说不定不过是一种镇静剂。你说这位年轻小姐是在很不寻常的情形下遇见此人的，而且当时她正处在极度的神经紧张之中？」
+“反正这罪名极难坐实。”离开宅子时，那位萨塞克斯警官说。“除非你当场在他身上搜出那些药丸，否则很难指控他施用危险药物。就算搜出来了，你也得证明那药丸确属危险，说不定不过是一种镇静剂。你说这位年轻小姐是在很不寻常的情形下遇见此人的，而且当时她正处在极度的神经紧张之中？”
 
 ===Original===
 
@@ -8275,8 +8273,8 @@ A search of the house revealed no fresh information. The doctor’s bed had not 
 
 ===Chinese===
 
-「准确地说，」斯尼德讥讽道，「她是在凌晨两点、在地底深处的墓穴里遇见他的——恕我直言，这种情形，足以让任何年轻小姐觉得神经有点儿紧张了吧？」
-「在塞尔福德家陵墓？这你可没告诉过我。」那位萨塞克斯人愤愤地说。原来苏格兰场与地方警察之间素来有些摩擦，把这点摩擦归咎于嫉妒未免有失厚道，说它事出有因又并非实话。
+“准确地说，”斯尼德讥讽道，“她是在凌晨两点、在地底深处的墓穴里遇见他的——恕我直言，这种情形，足以让任何年轻小姐觉得神经有点儿紧张了吧？”
+“在塞尔福德家陵墓？这你可没告诉过我。”那位萨塞克斯人愤愤地说。原来苏格兰场与地方警察之间素来有些摩擦，把这点摩擦归咎于嫉妒未免有失厚道，说它事出有因又并非实话。
 
 ===Original===
 
@@ -8293,7 +8291,7 @@ Sneed told him of the fusillade which had met them when they attempted to pursue
 
 ===Chinese===
 
-「不，那女人身上没有伤痕。她是被吓死的——至少医生的意见如此。」那位苏格兰场来的人说。「另一个家伙是被活活打死的。果园我搜过了，遍地都是自动手枪打空的弹壳。这个你怎么解释？」
+“不，那女人身上没有伤痕。她是被吓死的——至少医生的意见如此。”那位苏格兰场来的人说。“另一个家伙是被活活打死的。果园我搜过了，遍地都是自动手枪打空的弹壳。这个你怎么解释？”
 斯尼德向他说起他们试图追赶那个身份不明的闯入者时遭到的那阵排枪。
 
 ===Original===
@@ -8303,7 +8301,7 @@ Sneed explained that phenomenon in a few words.
 
 ===Chinese===
 
-「我们找到了十八枚空弹壳，多半还有一两枚散落在外头，没捡着。」那位苏格兰场的人说。「靠在宅子上的那架梯子，你能解释吗？」
+“我们找到了十八枚空弹壳，多半还有一两枚散落在外头，没捡着。”那位苏格兰场的人说。“靠在宅子上的那架梯子，你能解释吗？”
 斯尼德三言两语说明了那一怪事的来历。
 
 ===Original===
@@ -8313,8 +8311,8 @@ Sneed explained that phenomenon in a few words.
 
 ===Chinese===
 
-「哼！」苏格兰场来的人说。「科迪这事儿透着蹊跷。他可是挂了号的。」
-「别用那些美国腔的说法。」斯尼德没好气地说。那位苏格兰场的人咧嘴一笑，他在纽约待过两年，给警察总部的词汇库里添了不少新词。
+“哼！”苏格兰场来的人说。“科迪这事儿透着蹊跷。他可是挂了号的。”
+“别用那些美国腔的说法。”斯尼德没好气地说。那位苏格兰场的人咧嘴一笑，他在纽约待过两年，给警察总部的词汇库里添了不少新词。
 
 ===Original===
 
@@ -8322,7 +8320,7 @@ Sneed explained that phenomenon in a few words.
 
 ===Chinese===
 
-「无论如何，他的档案就存在档案处里。二十五年前，他因冒用『贝特伦』之名骗取钱财被定罪；他是英国最早开办函授学校的人之一，曾借口传授催眠术的妙法，钓上了一个倒霉蛋，足足骗了一千英镑。他和一个叫斯塔莱蒂的家伙合伙干这勾当，可斯塔莱蒂脱了身——」
+“无论如何，他的档案就存在档案处里。二十五年前，他因冒用‘贝特伦’之名骗取钱财被定罪；他是英国最早开办函授学校的人之一，曾借口传授催眠术的妙法，钓上了一个倒霉蛋，足足骗了一千英镑。他和一个叫斯塔莱蒂的家伙合伙干这勾当，可斯塔莱蒂脱了身——”
 
 ===Original===
 
@@ -8331,8 +8329,8 @@ Sneed explained that phenomenon in a few words.
 
 ===Chinese===
 
-「斯塔莱蒂？」斯尼德目瞪口呆地望着他。「那个意大利医生？」
-「正是这家伙。」威尔逊督察（Inspector Wilson）点头道。「你要是记得，我们的人抓过斯塔莱蒂，罪名是无照活体解剖，不过那是几年以后的事了。他是个聪明的魔鬼，这个斯塔莱蒂。」
+“斯塔莱蒂？”斯尼德目瞪口呆地望着他。“那个意大利医生？”
+“正是这家伙。”威尔逊督察（Inspector Wilson）点头道。“你要是记得，我们的人抓过斯塔莱蒂，罪名是无照活体解剖，不过那是几年以后的事了。他是个聪明的魔鬼，这个斯塔莱蒂。”
 
 ===Original===
 
@@ -8341,8 +8339,8 @@ Sneed explained that phenomenon in a few words.
 
 ===Chinese===
 
-「『聪明』二字还不足以形容。」斯尼德冷冷地说。「可他们俩是旧识，这我倒是头一回听说。」
-「何止相识！斯塔莱蒂每周来这儿两趟。我跟几个仆人谈过话，他们昨晚被放了假，还被打发今早十点之前不许回来。这儿在干着什么肮脏勾当，科迪要把他们支开。」
+“‘聪明’二字还不足以形容。”斯尼德冷冷地说。“可他们俩是旧识，这我倒是头一回听说。”
+“何止相识！斯塔莱蒂每周来这儿两趟。我跟几个仆人谈过话，他们昨晚被放了假，还被打发今早十点之前不许回来。这儿在干着什么肮脏勾当，科迪要把他们支开。”
 
 ===Original===
 
@@ -8352,7 +8350,7 @@ Sneed took his hand and shook it solemnly.
 ===Chinese===
 
 斯尼德握住他的手，郑重其事地摇了摇。
-「你骨子里有当侦探的料。」他说。「昨晚进宅子之前我就看出来了！」
+“你骨子里有当侦探的料。”他说。“昨晚进宅子之前我就看出来了！”
 
 ===Original===
 
@@ -8362,7 +8360,7 @@ As he was going:
 ===Chinese===
 
 他正要走时：
-「对了，马丁来过这儿。他是来取车的，正一路狂奔开到霍舍姆换新轮胎去了，他要我请你等他一下。」
+“对了，马丁来过这儿。他是来取车的，正一路狂奔开到霍舍姆换新轮胎去了，他要我请你等他一下。”
 
 ===Original===
 
@@ -8372,7 +8370,7 @@ Sneed strolled down to the lodge gates and had not long to wait when Dick’s ma
 ===Chinese===
 
 斯尼德信步走到门房大门前，没等多久，迪克的汽车就顺着大路飞驰而至。
-「上车吧，我去塞尔福德。」马丁说。「兰斯当太太半小时前到了。你们找到斯塔莱蒂了吗？」
+“上车吧，我去塞尔福德。”马丁说。“兰斯当太太半小时前到了。你们找到斯塔莱蒂了吗？”
 
 ===Original===
 
@@ -8381,8 +8379,8 @@ Sneed strolled down to the lodge gates and had not long to wait when Dick’s ma
 
 ===Chinese===
 
-「没有。那只鸟儿正忙着疾飞呢——他可精得很！」
-「我也没指望他会等着你们。」
+“没有。那只鸟儿正忙着疾飞呢——他可精得很！”
+“我也没指望他会等着你们。”
 
 ===Original===
 
@@ -8391,7 +8389,7 @@ He was a little annoyed when his information failed to produce the sensation he 
 
 ===Chinese===
 
-「你知道他是科迪的朋友吗？」斯尼德问。
+“你知道他是科迪的朋友吗？”斯尼德问。
 他这条消息没能引起预期中的轰动，不免有些恼火。迪克·马丁对此早已知晓，还知道得更多。
 
 ===Original===
@@ -8402,9 +8400,9 @@ He was a little annoyed when his information failed to produce the sensation he 
 
 ===Chinese===
 
-「哦，知道。是老朋友、经过考验的朋友——只是经受的不是同一个陪审团的考验。斯塔莱蒂那把钥匙，要我出多大价钱买都愿意！」
-「他的什么？」
-「他的钥匙。」迪克重复道，一面绕开一辆农夫的马车，又险些被对面疾驰而来的一辆快车撞上。「他手里有第五把钥匙；塞尔福德勋爵多半握着第六把；第七把则在 X——那位神秘的大未知——手里。塞尔福德勋爵那把我倒不十分有把握。」他接着说，对方听得如遭雷击。「可要是我早到开普敦四五天，我就能确凿无疑了。」
+“哦，知道。是老朋友、经过考验的朋友——只是经受的不是同一个陪审团的考验。斯塔莱蒂那把钥匙，要我出多大价钱买都愿意！”
+“他的什么？”
+“他的钥匙。”迪克重复道，一面绕开一辆农夫的马车，又险些被对面疾驰而来的一辆快车撞上。“他手里有第五把钥匙；塞尔福德勋爵多半握着第六把；第七把则在 X——那位神秘的大未知——手里。塞尔福德勋爵那把我倒不十分有把握。”他接着说，对方听得如遭雷击。“可要是我早到开普敦四五天，我就能确凿无疑了。”
 
 ===Original===
 
@@ -8413,8 +8411,8 @@ He was a little annoyed when his information failed to produce the sensation he 
 
 ===Chinese===
 
-「塞尔福德也卷在这案子里？」斯尼德追问。
-「卷得很深。」回答是，「只是没斯塔莱蒂卷得那么深。原谅我故弄玄虚，斯尼德，老天爷本是要我当悬疑小说家的，我有时喜欢从侦探查案的平淡无奇里逃出去，溜进传奇的国度。」
+“塞尔福德也卷在这案子里？”斯尼德追问。
+“卷得很深。”回答是，“只是没斯塔莱蒂卷得那么深。原谅我故弄玄虚，斯尼德，老天爷本是要我当悬疑小说家的，我有时喜欢从侦探查案的平淡无奇里逃出去，溜进传奇的国度。”
 
 ===Original===
 
@@ -8423,8 +8421,8 @@ He was a little annoyed when his information failed to produce the sensation he 
 
 ===Chinese===
 
-「考勒在哪儿？」
-「天知道！」迪克轻快地说。「起初我以为那几桩凶案是他干的，可没准儿是我错了。他恨他姨妈——顺带说一句，那就是科迪太太——可我不认为他恨到会蓄意杀人的地步。他对西比尔·兰斯当倒是确实很好。」
+“考勒在哪儿？”
+“天知道！”迪克轻快地说。“起初我以为那几桩凶案是他干的，可没准儿是我错了。他恨他姑妈——顺带说一句，那就是科迪太太——可我不认为他恨到会蓄意杀人的地步。他对西比尔·兰斯当倒是确实很好。”
 
 ===Original===
 
@@ -8435,8 +8433,8 @@ Sneed grinned.
 ===Chinese===
 
 斯尼德咧嘴一笑。
-「这一条在你这儿可顶大用啊，迪克。」
-「顶的用比你看得见的还远。」迪克恬不知耻地承认。
+“这一条在你这儿可顶大用啊，迪克。”
+“顶的用比你看得见的还远。”迪克恬不知耻地承认。
 
 ===Original===
 
@@ -8446,7 +8444,7 @@ Mrs. Lansdown was not visible when they arrived. She had gone up to the room wh
 ===Chinese===
 
 他们到时没见着兰斯当太太。哈夫洛克先生告诉他们，她上女儿睡着的房间去了，一直没下来。
-「调警察过来的事，你安排好了吗？」他问。
+“调警察过来的事，你安排好了吗？”他问。
 
 ===Original===
 
@@ -8455,7 +8453,7 @@ Mr. Havelock put down the book he had been reading, and rising, stretched himse
 
 ===Chinese===
 
-「今儿晚上，这厨房里可要驻上一打饭量顶大的汉子。」斯尼德和颜悦色地说。
+“今儿晚上，这厨房里可要驻上一打饭量顶大的汉子。”斯尼德和颜悦色地说。
 哈夫洛克先生放下正在读的书，站起身来，龇牙咧嘴地伸展了一下筋骨。
 
 ===Original===
@@ -8465,7 +8463,7 @@ He strode up and down the room, his hands behind him, his high forehead wrinkled
 
 ===Chinese===
 
-「我愁得要命。跟你说句实话吧，斯尼德上尉。」他说。「咱们这位朋友马丁只当我在编传奇，可我告诉你，到明儿早上这个时辰，我就大大地松一口气了。」
+“我愁得要命。跟你说句实话吧，斯尼德上尉。”他说。“咱们这位朋友马丁只当我在编传奇，可我告诉你，到明儿早上这个时辰，我就大大地松一口气了。”
 他在屋里大步踱来踱去，双手背在身后，高高的额头蹙起了皱纹。
 
 ===Original===
@@ -8475,8 +8473,8 @@ He strode up and down the room, his hands behind him, his high forehead wrinkled
 
 ===Chinese===
 
-「塞尔福德勋爵不在伦敦。」他开门见山地说。「至少，他不在丽思卡尔顿（Ritz-Carlton）。那儿的人没见过他，对他一无所知。」
-「他在丽思卡尔顿住过吗？」迪克紧着问。
+“塞尔福德勋爵不在伦敦。”他开门见山地说。“至少，他不在丽思卡尔顿（Ritz-Carlton）。那儿的人没见过他，对他一无所知。”
+“他在丽思卡尔顿住过吗？”迪克紧着问。
 
 ===Original===
 
@@ -8486,9 +8484,9 @@ Dick nodded.
 
 ===Chinese===
 
-「没有——这正是蹊跷之处。我问的正是这个问题。今早路过时，我一兴起便进去了。您还记得吧，我收到过他好几封写在丽思卡尔顿信纸上的信？」
+“没有——这正是蹊跷之处。我问的正是这个问题。今早路过时，我一兴起便进去了。您还记得吧，我收到过他好几封写在丽思卡尔顿信纸上的信？”
 迪克点了点头。
-「可他从没在那儿住过；这我本来就能告诉你。」他说。「你往那儿给他汇过钱吗？」
+“可他从没在那儿住过；这我本来就能告诉你。”他说。“你往那儿给他汇过钱吗？”
 
 ===Original===
 
@@ -8497,8 +8495,8 @@ Dick nodded.
 
 ===Chinese===
 
-「汇过。」律师即刻答道。「大约两年前，他打电话给我。他一开口，我就听出了他的嗓音。他说要去苏格兰钓鱼，问我能不能给他往旅馆汇些美国钱——数目相当可观。」
-「多少？」
+“汇过。”律师即刻答道。“大约两年前，他打电话给我。他一开口，我就听出了他的嗓音。他说要去苏格兰钓鱼，问我能不能给他往旅馆汇些美国钱——数目相当可观。”
+“多少？”
 
 ===Original===
 
@@ -8507,8 +8505,8 @@ Dick nodded.
 
 ===Chinese===
 
-「两万美元。」哈夫洛克说。「我心里可不痛快。」
-「你请他来见过你吗？」
+“两万美元。”哈夫洛克说。“我心里可不痛快。”
+“你请他来见过你吗？”
 
 ===Original===
 
@@ -8518,8 +8516,8 @@ Mr. Havelock shrugged his broad shoulders.
 
 ===Chinese===
 
-「我不是请，是恳求。事实上，」他坦白道，「我威胁说，他要是不来见我，或者不许我见他，我就辞掉受托人的职务；也就是打那时候起，我开始有点不放心了。」
-「他怎么说？」
+“我不是请，是恳求。事实上，”他坦白道，“我威胁说，他要是不来见我，或者不许我见他，我就辞掉受托人的职务；也就是打那时候起，我开始有点不放心了。”
+“他怎么说？”
 哈夫洛克先生耸了耸宽阔的肩膀。
 
 ===Original===
@@ -8530,9 +8528,9 @@ Mr. Havelock shrugged his broad shoulders.
 
 ===Chinese===
 
-「他笑了。他有一种独特的、软弱的咯咯笑声，打他还是个孩子的时候我就记得。那笑声谁也学不来，在我看来也是一桩确凿的证据，证明我私下里怀有的疑心毫无根据。」
-「钱你汇了吗？」
-「不得不汇。」哈夫洛克先生用绝望的语气说。「说到底，我不过是这份家业的仆人，而且他行踪飘忽，汇款上容不得半点耽搁。就是从那时起，我开始考虑派人去『截住他』——这是警方的行话，对吧？」
+“他笑了。他有一种独特的、软弱的咯咯笑声，打他还是个孩子的时候我就记得。那笑声谁也学不来，在我看来也是一桩确凿的证据，证明我私下里怀有的疑心毫无根据。”
+“钱你汇了吗？”
+“不得不汇。”哈夫洛克先生用绝望的语气说。“说到底，我不过是这份家业的仆人，而且他行踪飘忽，汇款上容不得半点耽搁。就是从那时起，我开始考虑派人去‘截住他’——这是警方的行话，对吧？”
 
 ===Original===
 
@@ -8542,7 +8540,7 @@ Dick thought for a while.
 ===Chinese===
 
 迪克想了一会儿。
-「告诉我一件事：昨夜他打电话给你时，说没说他是在哪儿打的？」
+“告诉我一件事：昨夜他打电话给你时，说没说他是在哪儿打的？”
 
 ===Original===
 
@@ -8550,7 +8548,7 @@ Dick thought for a while.
 
 ===Chinese===
 
-「我知道。」回答是。「是从公用电话间打来的。公用电话间接进线时，接线员总会向你说明。奇怪的是，就在几天前，还有人报告在大马士革见到了他。我们把时间推算了一遍，得出的结论是：只要飞到君士坦丁堡（Constantinople），再赶上去往这边的东方快车（Oriental Express），他完全能在打给我电话的半小时前抵达伦敦。」
+“我知道。”回答是。“是从公用电话间打来的。公用电话间接进线时，接线员总会向你说明。奇怪的是，就在几天前，还有人报告在大马士革见到了他。我们把时间推算了一遍，得出的结论是：只要飞到君士坦丁堡（Constantinople），再赶上去往这边的东方快车（Oriental Express），他完全能在打给我电话的半小时前抵达伦敦。”
 
 ===Original===
 
@@ -8560,7 +8558,7 @@ The conversation was interrupted by the arrival of Mrs. Lansdown, who had come 
 ===Chinese===
 
 谈话被兰斯当太太的到来打断，她刚从女儿房里过来。西比尔的母亲面容憔悴，可那疲惫的眼睛里含着喜意，流露出熬过最可怕的焦灼一夜之后如释重负的心情。
-「这一切究竟是怎么回事，我全然不明白。」她说，「可感谢上帝，我的小姑娘平安无事。找到那个司机了吗？」
+“这一切究竟是怎么回事，我全然不明白。”她说，“可感谢上帝，我的小姑娘平安无事。找到那个司机了吗？”
 
 ===Original===
 
@@ -8570,9 +8568,9 @@ The conversation was interrupted by the arrival of Mrs. Lansdown, who had come 
 
 ===Chinese===
 
-「考勒？没有，自打西比尔离开他，就再没人见过他。」
-「您不会是觉得他出了什么事吧？」她不安地问。
-「不知道。我看不会。」迪克带着宽慰的微笑答道。「考勒完全能照管好自己，而且即便真动过手，我毫不怀疑占上风的是他。」
+“考勒？没有，自打西比尔离开他，就再没人见过他。”
+“您不会是觉得他出了什么事吧？”她不安地问。
+“不知道。我看不会。”迪克带着宽慰的微笑答道。“考勒完全能照管好自己，而且即便真动过手，我毫不怀疑占上风的是他。”
 
 ===Original===
 
@@ -8582,7 +8580,7 @@ Later in the afternoon there arrived further news of Stalletti. He had been seen
 ===Chinese===
 
 下午晚些时候，又传来了斯塔莱蒂的消息。他叫醒雇工之后不久，就被一名乡村警员瞧见了。显然斯塔莱蒂有辆小汽车，惯于开着它在左近转悠，那位骑自行车的警员看见他正朝伦敦方向疾驰而去。
-「疾驰」二字实在用得不甚贴切，因为那车子勉力而为才跑出每小时三十英里，还有个说不出缘由便熄火的老毛病。斯塔莱蒂神情狂乱焦躁，嘴里自言自语；警员赶上他时，他正摇着曲柄发动车子。警察还当他喝多了酒，因为他显得异常亢奋，对这位骑车人的到来几乎浑然不觉。
+“疾驰”二字实在用得不甚贴切，因为那车子勉力而为才跑出每小时三十英里，还有个说不出缘由便熄火的老毛病。斯塔莱蒂神情狂乱焦躁，嘴里自言自语；警员赶上他时，他正摇着曲柄发动车子。警察还当他喝多了酒，因为他显得异常亢奋，对这位骑车人的到来几乎浑然不觉。
 
 ===Original===
 
@@ -8591,8 +8589,8 @@ He managed to get a few hours’ sleep, and in the evening he made a careful sur
 
 ===Chinese===
 
-「这在很大程度上印证了我的推想。」迪克说。「斯塔莱蒂是个魔鬼，却是个精明的魔鬼。他知道自己的沙漏将尽，他跟科迪一样，眼下都是各顾各逃命（sauve qui peut）的局面。」
-他抓紧睡了几个钟头，傍晚又把宅子仔仔细细察看了一遍，尤其是分派给他们一行的寝室。上楼要走一道宽阔的雕花楼梯，无论设计还是工艺都是伊丽莎白时代的路数，尽头是一片宽大的长方形楼梯平台，由此伸出两条走廊，各间卧室的门都开向走廊。共有八扇厚重的房门，每侧四扇。走廊靠一排长窗采光，窗外俯临一座庭院，庭院由宅子的两翼合抱而成。其中一翼内有一套自成格局的套房，乃是已故塞尔福德勋爵的私人居室，事实上，他正是在那里咽的气。另一翼则改作了仆人的住处。卧房之上再无楼层，各间卧室都极为高敞，顶棚离屋面只有几英尺。正对楼梯的是那间人称「国事套房」（State Apartment）的屋子，从前是全宅的正寝大卧房，如今分给了西比尔和她母亲。
+“这在很大程度上印证了我的推想。”迪克说。“斯塔莱蒂是个魔鬼，却是个精明的魔鬼。他知道自己的沙漏将尽，他跟科迪一样，眼下都是各顾各逃命（sauve qui peut）的局面。”
+他抓紧睡了几个钟头，傍晚又把宅子仔仔细细察看了一遍，尤其是分派给他们一行的寝室。上楼要走一道宽阔的雕花楼梯，无论设计还是工艺都是伊丽莎白时代的路数，尽头是一片宽大的长方形楼梯平台，由此伸出两条走廊，各间卧室的门都开向走廊。共有八扇厚重的房门，每侧四扇。走廊靠一排长窗采光，窗外俯临一座庭院，庭院由宅子的两翼合抱而成。其中一翼内有一套自成格局的套房，乃是已故塞尔福德勋爵的私人居室，事实上，他正是在那里咽的气。另一翼则改作了仆人的住处。卧房之上再无楼层，各间卧室都极为高敞，顶棚离屋面只有几英尺。正对楼梯的是那间人称“国事套房”（State Apartment）的屋子，从前是全宅的正寝大卧房，如今分给了西比尔和她母亲。
 
 ## XXVIII / 二十八
 
@@ -8620,7 +8618,7 @@ Dick pulled open the leaded windows and examined the bars closely. They were fir
 
 他拉开遮着窗户的长丝绒帷帘，看见窗上装着粗密的铁栏，便把看管人叫了上来。
 
-「是，先生，全宅只有这几扇窗装着铁栏。」那人答道。「已故的塞尔福德勋爵遭过一次夜盗之后，才叫人装上的。您瞧，门廊就在窗户底下，从那儿爬进国事套房是很容易的事。」
+“是，先生，全宅只有这几扇窗装着铁栏。”那人答道。“已故的塞尔福德勋爵遭过一次夜盗之后，才叫人装上的。您瞧，门廊就在窗户底下，从那儿爬进国事套房是很容易的事。”
 
 迪克推开镶铅格条的窗扇，凑近细看那些铁栏。栏条安得牢固，间距又密，除了孩童，谁也休想钻得过去。他正关窗，斯尼德走进屋来。
 
@@ -8632,9 +8630,9 @@ Dick pulled open the leaded windows and examined the bars closely. They were fir
 
 ===Chinese===
 
-「女士们今晚就睡在这儿，对吧？」那位敦实的胖先生问道，对着铁栏赞许地点了点头。「她们足够安全了。我要派一个人整夜守在走廊里，一个守大厅，两个守园林。就我个人而言，倒不怕今夜出什么乱子——除非勋爵大人自己把乱子随身带来。他预计几点到？」
+“女士们今晚就睡在这儿，对吧？”那位敦实的胖先生问道，对着铁栏赞许地点了点头。“她们足够安全了。我要派一个人整夜守在走廊里，一个守大厅，两个守园林。就我个人而言，倒不怕今夜出什么乱子——除非勋爵大人自己把乱子随身带来。他预计几点到？”
 
-「明早六点到七点之间。」迪克说。斯尼德上尉满意地哼了一声。
+“明早六点到七点之间。”迪克说。斯尼德上尉满意地哼了一声。
 
 ===Original===
 
@@ -8676,9 +8674,9 @@ Before dinner he had an opportunity of a talk with the girl. They strode up and 
 
 晚饭前，他得了个机会同姑娘说说话。两人在宅前宽阔的草坪上来回踱步。
 
-「噢，睡了，我睡过觉了。」她含笑说。接着又出其不意地冒出一句：「马丁先生，我给您添了好多好多麻烦。」
+“噢，睡了，我睡过觉了。”她含笑说。接着又出其不意地冒出一句：“马丁先生，我给您添了好多好多麻烦。”
 
-「我？」他是真心惊讶。「我看不出您给我的麻烦比旁人多在哪儿。」他讪讪地接下去。「您确实让我操了不少心，可那也是再自然不过的事。」
+“我？”他是真心惊讶。“我看不出您给我的麻烦比旁人多在哪儿。”他讪讪地接下去。“您确实让我操了不少心，可那也是再自然不过的事。”
 
 ===Original===
 
@@ -8692,9 +8690,9 @@ There was a pause.
 
 两人默然片刻。
 
-「您对所有的——对您经手的那些案子，都是这种心情吗？」她问，眼睛并不看他。
+“您对所有的——对您经手的那些案子，都是这种心情吗？”她问，眼睛并不看他。
 
-「这不是办案——西比尔。」他说，嗓音微微发哑。「在这件事里，我有切身的牵系。您的安危，在我心里比世上任何东西都要紧。」
+“这不是办案——西比尔。”他说，嗓音微微发哑。“在这件事里，我有切身的牵系。您的安危，在我心里比世上任何东西都要紧。”
 
 ===Original===
 
@@ -8708,9 +8706,9 @@ She shot one quick glance at him.
 
 她飞快地瞟了他一眼。
 
-「那我现在安全了吗？」她问。见他不答，又追了一句：「我们今晚为什么偏偏要住在这儿？」
+“那我现在安全了吗？”她问。见他不答，又追了一句：“我们今晚为什么偏偏要住在这儿？”
 
-「哈夫洛克先生认为——」他开了个头。
+“哈夫洛克先生认为——”他开了个头。
 
 ===Original===
 
@@ -8722,11 +8720,11 @@ She shot one quick glance at him.
 
 ===Chinese===
 
-「哈夫洛克先生吓坏了。」她轻声说。「他相信，不论这些可怕人物究竟是什么来历，下一个遭殃的已经选定是他了。」
+“哈夫洛克先生吓坏了。”她轻声说。“他相信，不论这些可怕人物究竟是什么来历，下一个遭殃的已经选定是他了。”
 
-「他怕的是谁？」迪克问。
+“他怕的是谁？”迪克问。
 
-「斯塔莱蒂。」她说罢打了个寒噤。
+“斯塔莱蒂。”她说罢打了个寒噤。
 
 ===Original===
 
@@ -8740,7 +8738,7 @@ She nodded.
 
 他愕然望着她。
 
-「您为什么这么说？是哈夫洛克先生告诉您的？」
+“您为什么这么说？是哈夫洛克先生告诉您的？”
 
 她点了点头。
 
@@ -8752,9 +8750,9 @@ She nodded.
 
 ===Chinese===
 
-「有些话，男人肯对女人说，却永远不肯向男人招认。」她说道。「您可知道，哈夫洛克先生认为塞尔福德勋爵已全然落在斯塔莱蒂的掌控之下？不但如此，他还觉得——罢了，他自会告诉您的。您可知道我们为什么下榻在塞尔福德庄园。」
+“有些话，男人肯对女人说，却永远不肯向男人招认。”她说道。“您可知道，哈夫洛克先生认为塞尔福德勋爵已全然落在斯塔莱蒂的掌控之下？不但如此，他还觉得——罢了，他自会告诉您的。您可知道我们为什么下榻在塞尔福德庄园。”
 
-「我只知道有人给哈夫洛克递来过一个口信。」迪克说。
+“我只知道有人给哈夫洛克递来过一个口信。”迪克说。
 
 ===Original===
 
@@ -8766,11 +8764,11 @@ She nodded.
 
 ===Chinese===
 
-「我们住在这儿，是因为它是一座堡垒——唯一一座能挡住那个可怕人物的堡垒。为什么受邀的名单里也有我，我不知道。可哈夫洛克先生偏偏在这一点上执意得很。塞尔福德勋爵不可能对我有什么兴趣。」
+“我们住在这儿，是因为它是一座堡垒——唯一一座能挡住那个可怕人物的堡垒。为什么受邀的名单里也有我，我不知道。可哈夫洛克先生偏偏在这一点上执意得很。塞尔福德勋爵不可能对我有什么兴趣。”
 
-「他是您的表兄。」他话里有话地说。她怔怔地瞪住了他。
+“他是您的表兄。”他话里有话地说。她怔怔地瞪住了他。
 
-「这话什么意思？」
+“这话什么意思？”
 
 ===Original===
 
@@ -8782,11 +8780,11 @@ She was speechless with astonishment.
 
 ===Chinese===
 
-「意思是说，」迪克说得很慢，「这个念头我也是近来才起的：倘若塞尔福德勋爵死了，您就是法定女继承人（heiress-at-law）。」
+“意思是说，”迪克说得很慢，“这个念头我也是近来才起的：倘若塞尔福德勋爵死了，您就是法定女继承人（heiress-at-law）。”
 
 她惊得说不出话来。
 
-「可总不至于如此吧？哈夫洛克先生向我暗示过，塞尔福德多半已经娶了亲。何况我不过是个远亲。」
+“可总不至于如此吧？哈夫洛克先生向我暗示过，塞尔福德多半已经娶了亲。何况我不过是个远亲。”
 
 ===Original===
 
@@ -8798,7 +8796,7 @@ He nodded.
 
 他点了点头。
 
-「唯一的亲戚。」他说。「现在您该明白，您为什么会受到恐吓了。您告诉过我，科迪先生曾拿一份文书请您签署。毫无疑问，那份文书不是一件赠与契据，便是一份遗嘱。塞尔福德这桩事里，科迪已陷到脖子根了。」
+“唯一的亲戚。”他说。“现在您该明白，您为什么会受到恐吓了。您告诉过我，科迪先生曾拿一份文书请您签署。毫无疑问，那份文书不是一件赠与契据，便是一份遗嘱。塞尔福德这桩事里，科迪已陷到脖子根了。”
 
 ===Original===
 
@@ -8810,9 +8808,9 @@ Her eyes opened wide.
 
 ===Chinese===
 
-「可是塞尔福德勋爵人在哪儿呢？」
+“可是塞尔福德勋爵人在哪儿呢？”
 
-「不知道。」他答得干脆。「我只能猜测——还有忧惧。」
+“不知道。”他答得干脆。“我只能猜测——还有忧惧。”
 
 她的眼睛倏地睁大了。
 
@@ -8824,9 +8822,9 @@ Her eyes opened wide.
 
 ===Chinese===
 
-「您不会是说——他已经死了？」她倒抽一口气。
+“您不会是说——他已经死了？”她倒抽一口气。
 
-「也许是的。我没有把握。说不定他死了反倒好些。」
+“也许是的。我没有把握。说不定他死了反倒好些。”
 
 ===Original===
 
@@ -8840,7 +8838,7 @@ The lawyer shook his head.
 
 哈夫洛克先生正朝他走来，那张粗犷的脸上布满忧色，一道困惑的愁容在额上犁出了一条沟。
 
-「您预计塞尔福德几点钟到？」迪克问。
+“您预计塞尔福德几点钟到？”迪克问。
 
 律师摇了摇头。
 
@@ -8854,9 +8852,9 @@ The caretaker came out at that moment to announce that a meal had been got ready
 
 ===Chinese===
 
-「只要他当真到得了，我就是个有福气的人了。」他说。「眼下我谈不上有多大指望，只有一种隐隐约约的不安。明天早晨会给我们带来什么消息啊？要我拿这点薄薄的家财来换，只求眨眼便已是明天早晨，我也甘愿。斯塔莱蒂那边，想必还没有消息吧？」
+“只要他当真到得了，我就是个有福气的人了。”他说。“眼下我谈不上有多大指望，只有一种隐隐约约的不安。明天早晨会给我们带来什么消息啊？要我拿这点薄薄的家财来换，只求眨眼便已是明天早晨，我也甘愿。斯塔莱蒂那边，想必还没有消息吧？”
 
-「没有。」迪克说。「警方正在缉拿他，他想脱身可没那么容易。」
+“没有。”迪克说。“警方正在缉拿他，他想脱身可没那么容易。”
 
 正在这时，看管人出来禀报饭食已经备好，众人便进了书房，饭菜就摆在那里。
 
@@ -8882,7 +8880,7 @@ When he at last appeared on the lawn before the house, he found Mr. Havelock an
 
 待他终于现身宅前草坪，只见哈夫洛克先生正和斯尼德商量苏格兰场警员的部署。天色渐暗，远处一座村舍的窗里透出灯光。迪克抬头望天。再过一个钟头夜幕便要垂落；在那之后——
 
-「谁陪我步行到陵墓去走一趟？」他问。
+“谁陪我步行到陵墓去走一趟？”他问。
 
 ===Original===
 
@@ -8896,9 +8894,9 @@ Mr. Havelock did not receive the suggestion with enthusiasm.
 
 哈夫洛克先生对这提议可不热心。
 
-「天太黑了。」他不安地说。「再说，咱们也不能把这些人单独撂在宅子里。」
+“天太黑了。”他不安地说。“再说，咱们也不能把这些人单独撂在宅子里。”
 
-「我们自己的人会照看他们。」迪克说。「何况她们已经睡下了。兰斯当太太还着人告了罪，说不能奉陪。」
+“我们自己的人会照看他们。”迪克说。“何况她们已经睡下了。兰斯当太太还着人告了罪，说不能奉陪。”
 
 ===Original===
 
@@ -8906,7 +8904,7 @@ Mr. Havelock did not receive the suggestion with enthusiasm.
 
 ===Chinese===
 
-「我想她们相当安全。」哈夫洛克先生说着，抬眼望了望装着铁栏的窗户。「不瞒各位，随着时间一点点过去，我对在这个糟糕地方过夜是否明智，疑虑是越来越重了。我想——」他迟疑片刻，笑了。「我方才差点做一件十分怯懦的事——提议让我自个儿回家去。反正非留下不可的只我一个，这个主意想必不对两位的胃口。实情是，」他坦白地说，「我心里发慌——慌得厉害！我只觉得每一丛灌木里都潜伏着骇人的暗影，每一簇树后都立着狰狞的怪物。」
+“我想她们相当安全。”哈夫洛克先生说着，抬眼望了望装着铁栏的窗户。“不瞒各位，随着时间一点点过去，我对在这个糟糕地方过夜是否明智，疑虑是越来越重了。我想——”他迟疑片刻，笑了。“我方才差点做一件十分怯懦的事——提议让我自个儿回家去。反正非留下不可的只我一个，这个主意想必不对两位的胃口。实情是，”他坦白地说，“我心里发慌——慌得厉害！我只觉得每一丛灌木里都潜伏着骇人的暗影，每一簇树后都立着狰狞的怪物。”
 
 ===Original===
 
@@ -8916,9 +8914,9 @@ The three men went through the farmyard, and Dick stopped only to pat the chaine
 
 ===Chinese===
 
-「我们不去陵墓，」迪克说，「但走到山谷为止。有一两件事我想请教您；这一带的地形我不大熟悉，或许您能帮帮我。」
+“我们不去陵墓，”迪克说，“但走到山谷为止。有一两件事我想请教您；这一带的地形我不大熟悉，或许您能帮帮我。”
 
-三人穿过农场院子，迪克只停下来拍了拍那条拴着链子的看门狗——它给西比尔·兰斯当出过大力。就这样，他们走进了他已叫惯了口的那片「山谷」。
+三人穿过农场院子，迪克只停下来拍了拍那条拴着链子的看门狗——它给西比尔·兰斯当出过大力。就这样，他们走进了他已叫惯了口的那片“山谷”。
 
 ===Original===
 
@@ -8932,9 +8930,9 @@ The sky was clear; the sun had gone down, but it was light enough to see even di
 
 天宇澄澈；日头虽已落山，天光还足以看清远处的景物。就在此地，三人信步走着，哈夫洛克先生头一回听说了卢·菲尼之死背后的秘密。
 
-「这可太惊人了！」他讶然道。「报上只字未提有人雇他去开一把锁——不用说，那正是塞尔福德家陵墓上的锁！」
+“这可太惊人了！”他讶然道。“报上只字未提有人雇他去开一把锁——不用说，那正是塞尔福德家陵墓上的锁！”
 
-「验尸审讯上问不出来的种种内情，足够塞满兰斯当小姐的书房。」斯尼德说。「说不定有朝一日会统统水落石出。」
+“验尸审讯上问不出来的种种内情，足够塞满兰斯当小姐的书房。”斯尼德说。“说不定有朝一日会统统水落石出。”
 
 ===Original===
 
@@ -8948,7 +8946,7 @@ Dick shook his head.
 
 三人默默走了许久。显然，哈夫洛克先生正把这条消息在心里翻来覆去地掂量。
 
-「我要是早知道就好了。」他终于开口。「本来也许能帮上你们大忙的。我想，雇他的人是谁，他没有告诉你们吧？」
+“我要是早知道就好了。”他终于开口。“本来也许能帮上你们大忙的。我想，雇他的人是谁，他没有告诉你们吧？”
 
 迪克摇了摇头。
 
@@ -8962,11 +8960,11 @@ Dick shook his head.
 
 ===Chinese===
 
-「没有，不过我们猜得出来。」
+“没有，不过我们猜得出来。”
 
-「斯塔莱蒂？」哈夫洛克脱口问道。
+“斯塔莱蒂？”哈夫洛克脱口问道。
 
-「我想是的。除此之外我想不出第二个人。」
+“我想是的。除此之外我想不出第二个人。”
 
 ===Original===
 
@@ -8978,11 +8976,11 @@ They stopped at the place where the struggle had occurred between Tom Cawler and
 
 ===Chinese===
 
-三人在当初汤米·考勒与那「可怕的东西」（the Awful Thing）搏斗过的地方停了下来，迪克缓缓地原地转着圈，直到目光把四外的景色扫视了一遭。
+三人在当初汤米·考勒与那“可怕的东西”（the Awful Thing）搏斗过的地方停了下来，迪克缓缓地原地转着圈，直到目光把四外的景色扫视了一遭。
 
-「那是什么地方？」他指着一片青草山脊上方露出的一道白色斑痕。
+“那是什么地方？”他指着一片青草山脊上方露出的一道白色斑痕。
 
-「那是塞尔福德采石场（Selford Quarries）。」律师说。「如今早已停采，成了一笔亏累。上头那条路，我们只好把它封闭了。」
+“那是塞尔福德采石场（Selford Quarries）。”律师说。“如今早已停采，成了一笔亏累。上头那条路，我们只好把它封闭了。”
 
 ===Original===
 
@@ -8996,9 +8994,9 @@ Dick thought for a moment.
 
 迪克沉吟了片刻。
 
-「您不想再往前去陵墓那边走走？」他问，藏起一丝笑意。
+“您不想再往前去陵墓那边走走？”他问，藏起一丝笑意。
 
-「当然不想！」哈夫洛克先生劲头十足地嚷道。「天底下我最不愿做的事，就是在这个时辰到那个阴森森的地方去瞎转悠！我们回去好不好？」
+“当然不想！”哈夫洛克先生劲头十足地嚷道。“天底下我最不愿做的事，就是在这个时辰到那个阴森森的地方去瞎转悠！我们回去好不好？”
 
 ===Original===
 
@@ -9012,7 +9010,7 @@ They went back to the dining-hall and Havelock ordered up a quart of rare champa
 
 三人走回宅子；守在宅外的两名苏格兰场警员报告说，兰斯当太太推开过自己房间的窗，问能不能明早六点叫醒她。
 
-「我们进屋去吧。」哈夫洛克说。「在这儿说话，会搅扰她们的。」
+“我们进屋去吧。”哈夫洛克说。“在这儿说话，会搅扰她们的。”
 
 他们回到大饭厅，哈夫洛克吩咐人送上一夸脱难得一见的香槟。举杯就唇的那只手微微打颤。他承认，这场煎熬已开始在他身上显出影响了。
 
@@ -9022,7 +9020,7 @@ They went back to the dining-hall and Havelock ordered up a quart of rare champa
 
 ===Chinese===
 
-「无论出什么事，打今晚起，我同塞尔福德产业的缘分就算到头了。」他说。「倘若这位可叹的年轻人当真露面——而我很怀疑他会不会守约——我就把自己受托的一切移交给他，那时才真叫如释重负哩。」
+“无论出什么事，打今晚起，我同塞尔福德产业的缘分就算到头了。”他说。“倘若这位可叹的年轻人当真露面——而我很怀疑他会不会守约——我就把自己受托的一切移交给他，那时才真叫如释重负哩。”
 
 ===Original===
 
@@ -9034,11 +9032,11 @@ They went back to the dining-hall and Havelock ordered up a quart of rare champa
 
 ===Chinese===
 
-「您睡哪一间屋？」迪克问。
+“您睡哪一间屋？”迪克问。
 
-「我挑了侧翼的一间，房门正对着走廊。那是已故塞尔福德勋爵下榻过的那套居室的一部分，舒服远胜其余各间。只是安全与否，我就不敢保险了，因为我那位置相当偏僻。我正想建议，在走廊里派上一个人。」
+“我挑了侧翼的一间，房门正对着走廊。那是已故塞尔福德勋爵下榻过的那套居室的一部分，舒服远胜其余各间。只是安全与否，我就不敢保险了，因为我那位置相当偏僻。我正想建议，在走廊里派上一个人。”
 
-「这个我早安排妥了。」斯尼德说着放下酒杯，津津有味地咂了咂嘴。「好酒。我想我此生还没尝过比这更好的。」
+“这个我早安排妥了。”斯尼德说着放下酒杯，津津有味地咂了咂嘴。“好酒。我想我此生还没尝过比这更好的。”
 
 ===Original===
 
@@ -9050,9 +9048,9 @@ Under the influence of the second bottle of wine the lawyer became more his norm
 
 ===Chinese===
 
-「再来一瓶，您还喝得下吗？」哈夫洛克先生满怀指望地说。斯尼德呵呵一笑。
+“再来一瓶，您还喝得下吗？”哈夫洛克先生满怀指望地说。斯尼德呵呵一笑。
 
-「您是想找个由头再开一瓶吧，哈夫洛克先生！」他点破道。「好，这个由头我给您！」
+“您是想找个由头再开一瓶吧，哈夫洛克先生！”他点破道。“好，这个由头我给您！”
 
 第二瓶酒落了肚，律师便渐渐恢复了平日的心境。
 
@@ -9064,9 +9062,9 @@ Under the influence of the second bottle of wine the lawyer became more his norm
 
 ===Chinese===
 
-「这件事在我仍旧是一团乱麻。」他说。「科迪同塞尔福德究竟有什么干系，还有那个可恶的意大利人又是怎么个——」
+“这件事在我仍旧是一团乱麻。”他说。“科迪同塞尔福德究竟有什么干系，还有那个可恶的意大利人又是怎么个——”
 
-「希腊人。」斯尼德平静地说。「他自称意大利人，其实是希腊血统；这一点我已经查实。至于他们之间的关联，我来告诉你们一件事。」他把双臂交叠在桌上，探身向前。「您还记得送塞尔福德勋爵上学堂的事么？」他缓缓地说。
+“希腊人。”斯尼德平静地说。“他自称意大利人，其实是希腊血统；这一点我已经查实。至于他们之间的关联，我来告诉你们一件事。”他把双臂交叠在桌上，探身向前。“您还记得送塞尔福德勋爵上学堂的事么？”他缓缓地说。
 
 ===Original===
 
@@ -9078,9 +9076,9 @@ Havelock frowned.
 
 ===Chinese===
 
-「进的是一所私立学堂——没错。」哈夫洛克先生对这一问显然大为诧异。
+“进的是一所私立学堂——没错。”哈夫洛克先生对这一问显然大为诧异。
 
-「您还记得那位校长的名字吗？」
+“您还记得那位校长的名字吗？”
 
 哈夫洛克皱起了眉头。
 
@@ -9092,9 +9090,9 @@ Havelock frowned.
 
 ===Chinese===
 
-「我想我还记得。」他缓缓地说。「贝特伦先生。」
+“我想我还记得。”他缓缓地说。“贝特伦先生。”
 
-「他从前是贝特伦，后来才改用科迪这个姓名。」斯尼德说。对方的下巴惊得垂了下来。
+“他从前是贝特伦，后来才改用科迪这个姓名。”斯尼德说。对方的下巴惊得垂了下来。
 
 ===Original===
 
@@ -9106,11 +9104,11 @@ It was Dick who answered.
 
 ===Chinese===
 
-「科迪？」他满腹狐疑地说。「您是说，科迪和塞尔福德的家庭教师贝特伦，竟是同一个人？」
+“科迪？”他满腹狐疑地说。“您是说，科迪和塞尔福德的家庭教师贝特伦，竟是同一个人？”
 
 答话的是迪克。
 
-「现在让我问您一个问题，哈夫洛克先生。这孩子年纪还很小的时候，身边有保姆吗？」
+“现在让我问您一个问题，哈夫洛克先生。这孩子年纪还很小的时候，身边有保姆吗？”
 
 ===Original===
 
@@ -9122,9 +9120,9 @@ Again the lawyer searched his memory.
 
 ===Chinese===
 
-「哎呀，当然有。」哈夫洛克答道。
+“哎呀，当然有。”哈夫洛克答道。
 
-「您记得她的名字吗？」
+“您记得她的名字吗？”
 
 律师又在记忆里搜寻了一番。
 
@@ -9138,11 +9136,11 @@ Again the lawyer searched his memory.
 
 ===Chinese===
 
-「拿不准，不过我依稀觉得，好像叫克劳瑟（Crowther）还是什么类似的名字。」
+“拿不准，不过我依稀觉得，好像叫克劳瑟（Crowther）还是什么类似的名字。”
 
-「考勒？」迪克提点道。
+“考勒？”迪克提点道。
 
-「对，我想就是它。」律师想了一会儿。「我敢肯定就是它。这名字我耳熟。我还听说过另外某个姓考勒的人。对了，科迪的那个司机！」
+“对，我想就是它。”律师想了一会儿。“我敢肯定就是它。这名字我耳熟。我还听说过另外某个姓考勒的人。对了，科迪的那个司机！”
 
 ===Original===
 
@@ -9154,11 +9152,11 @@ There was a deep silence.
 
 ===Chinese===
 
-「她就是考勒的姑妈。」迪克说。「她起初受雇于已故塞尔福德勋爵府上做保姆，照管的就是这孩子。科迪竟娶了这么个没受过教育、粗俗不堪的女人——您不觉得此事大有深意吗？」
+“她就是考勒的姑妈。”迪克说。“她起初受雇于已故塞尔福德勋爵府上做保姆，照管的就是这孩子。科迪竟娶了这么个没受过教育、粗俗不堪的女人——您不觉得此事大有深意吗？”
 
 屋里一片深深的静默。
 
-「这些你们是怎么查出来的？」
+“这些你们是怎么查出来的？”
 
 ===Original===
 
@@ -9166,7 +9164,7 @@ There was a deep silence.
 
 ===Chinese===
 
-「从查验科迪的文件里查出来的。杀害那个可怜虫的凶手，把他书桌里的文件掳掠一空，却漏了搜一只盒子，科迪太太专门收藏私房珍物的盒子。多半是他们以为，她不是那种会私存书信的女人；可我们找到的那些信件无可置疑地证明：她就是塞尔福德勋爵的保姆，科迪正是他的家庭教师。您从没见过科迪其人？」
+“从查验科迪的文件里查出来的。杀害那个可怜虫的凶手，把他书桌里的文件掳掠一空，却漏了搜一只盒子，科迪太太专门收藏私房珍物的盒子。多半是他们以为，她不是那种会私存书信的女人；可我们找到的那些信件无可置疑地证明：她就是塞尔福德勋爵的保姆，科迪正是他的家庭教师。您从没见过科迪其人？”
 
 ===Original===
 
@@ -9180,9 +9178,9 @@ Havelock shook his head.
 
 哈夫洛克摇了摇头。
 
-「还有一桩您可也知道，」迪克慢慢地说，「斯塔莱蒂曾以行医的身份，两度被请到塞尔福德庄园，替塞尔福德勋爵医治嗜酒之症？」
+“还有一桩您可也知道，”迪克慢慢地说，“斯塔莱蒂曾以行医的身份，两度被请到塞尔福德庄园，替塞尔福德勋爵医治嗜酒之症？”
 
-「你们真叫我吃惊！」律师倒抽一口气。「塞尔福德的医生是约翰·芬顿爵士（Sir John Finton）。我从不知道他还延请过本地大夫。这些情况你们都是什么时候得知的？」
+“你们真叫我吃惊！”律师倒抽一口气。“塞尔福德的医生是约翰·芬顿爵士（Sir John Finton）。我从不知道他还延请过本地大夫。这些情况你们都是什么时候得知的？”
 
 ===Original===
 
@@ -9196,9 +9194,9 @@ Dick looked at Sneed, who took out his pocket-case, selected a paper, and passed
 
 迪克朝斯尼德看了看。斯尼德取出随身皮夹，从里头拣出一份文件，递到律师面前。那正是迪克在盒子里发现的那份。
 
-「可这些同当今的塞尔福德勋爵、同他的四处游荡，又有什么相干？」哈夫洛克以惊叹的语气问。「这件事没法解释！关于这个题目，我知道得越多，整个事情反倒显得越发晦暗不明！」
+“可这些同当今的塞尔福德勋爵、同他的四处游荡，又有什么相干？”哈夫洛克以惊叹的语气问。“这件事没法解释！关于这个题目，我知道得越多，整个事情反倒显得越发晦暗不明！”
 
-「明早塞尔福德勋爵自会告诉我们。」迪克干脆地说，看了看表。「现在我想我们该去睡了。我已经倦得很了。」
+“明早塞尔福德勋爵自会告诉我们。”迪克干脆地说，看了看表。“现在我想我们该去睡了。我已经倦得很了。”
 
 ===Original===
 
@@ -9210,7 +9208,7 @@ Sneed dragged himself from the table and flopped into a deep chair before the fi
 
 斯尼德把自己从桌边拖起来，一屁股陷进炉火前一张深深的圈椅——他们不在的当口，火已生好了。
 
-「这儿是我的地盘，要把我从这儿撵出去，可得来个真有本事的汉子！」
+“这儿是我的地盘，要把我从这儿撵出去，可得来个真有本事的汉子！”
 
 ## XXIX / 二十九
 
@@ -9437,7 +9435,7 @@ The rough roadway began to climb, and this gave him an additional advantage, for
 What followed he could only guess. There was a scream from Stalletti, and suddenly the car lurched violently to the left and broke through a clump of bushes. For a second there was silence, and then a horrible crash. Dick ran to the edge of the quarry and saw the car tumbling over and over down the almost precipitous slope. Down, down, down it went, into the deep, still pool in which the moon was reflected.
 
 ===Chinese===
-崎岖的路开始上坡，这又给了他一层便宜：车上载得沉——比握着方向盘的斯塔莱蒂所想象的更沉——车速眼见得慢了下来，他正一寸一寸逼近，忽见那个攀在车尾的人猛地翻上了引擎罩。
+崎岖的路开始上坡，这又给了他一层便宜：车上载得沉——比握着方向盘的斯塔莱蒂所想象的更沉——车速眼见得慢了下来，他正一寸一寸逼近，忽见那个攀在车尾的人猛地翻上了车篷。
 
 随后的事，他只能凭猜测了。斯塔莱蒂发出一声尖叫，汽车猛地向左一挫，撞穿了一丛灌木。先是一秒钟的寂静，接着是一声可怕的巨响。迪克奔到采石场边缘，眼看着汽车在近乎陡直的坡壁上一路翻滚而下。掉啊，掉啊，掉啊，一直坠进那泓映着月亮的幽深止水里。
 
@@ -9661,7 +9659,7 @@ Down to the tomb they went. The door of one of the little chapels was wide open,
 “Why did Selford visit the room?” asked Sneed in surprise.
 
 ===Chinese===
-“有一条地下通道从山底下穿过，尽头就在壁炉底下——那间屋子，在可怜的小塞尔福德的年月里，原是庄园的游戏室。这可怜人关于这座宅子还记得的，多半就只有这一处。自斯塔莱蒂最后一夜到陵墓行险以来，这三个人就一直藏身于此。他当时把塞尔福德带在身边，可仓皇逃命之际，把自己的猎物丢在了后面。
+“有一条地下通道从山底下穿过，尽头就在壁炉底下——那间屋子，在可怜的小塞尔福德的年月里，原是庄园的游戏室。这可怜人关于这座宅子还记得的，多半就只有这一处。自斯塔莱蒂最后一夜到陵墓行险以来，这三个人就一直藏身于此。他当时把塞尔福德带在身边，可仓皇逃命之际，把自己的猎物丢在了后面。”
 
 “塞尔福德为什么要到那间屋子里去？”斯尼德诧异地问。
 
@@ -9755,7 +9753,7 @@ Dick settled down in a chair and began the curious story of the Door with Seven 
 “He was brought to me in January, 1902, and I saw at once that any attempt to instil education into this unpromising receptacle was foredoomed to failure. I had many consultations with Mr. Havelock and Dr. Stalletti, who was also in bad odour with the authorities, and it was at one of these conferences that Dr. Stalletti put forward his theory﻿—namely, that supposing he had a child in his care of sufficiently tender age, he could destroy its identity, not by any act of cruelty, but by suggestion or by some kind of hypnotism. Dr. Stalletti’s theory was that, if the vital forces are inhibited in one direction, they will find abnormal expression in another, and it was his desire to create what he called the perfect man, strong, obedient, having no will of his own, but subservient to the will of another. To this conclusion, he said, the biologists of the world were tending, and just as the bee delegated its reproductive functions to one queen bee, so the time would come when the world would be populated by unthinking workers, dominated by a number of select brains, reared and cultured for the purpose of exercising that authority. He promised that he would destroy the identity of the young Lord Selford so that, to all intents and purposes, he would cease to exist as a human unit, without actually endangering the life and safety of the conspirators, as would be the case if the child were made away with.
 
 ===Chinese===
-“1902年1月，孩子被送到我这里。我一眼便看出，想往这件毫无指望的容器里灌输教育，注定是徒劳。我同哈夫洛克先生和斯塔莱蒂医生磋商过许多次——后者在官府那边同样名声不佳——正是在其中一次会议上，斯塔莱蒂医生亮出了他的理论：假使有一个年纪足够幼小的孩子归他调教，他能够摧毁这孩子的自我人格，不用任何残暴的手段，只凭暗示或某种催眠之术。斯塔莱蒂医生的理论是：生命的活力若在一个方向上受到抑制，便会在另一个方向上寻得异常的发泄；他的抱负，是造出他所谓的「完人」——强壮、驯顺、没有自己的意志，唯他人之命是从。他说，世界的生物学家们正趋向这一结论；正如蜜蜂把生殖的职能托付给唯一的蜂后，总有一天，世界将由不假思索的劳动者充盈，受若干为行使此种统治权而培养陶冶出来的杰出头脑支配。他保证，他能够摧毁小塞尔福德勋爵的自我人格，使他无论从哪方面看都不再作为一个人的个体存在，却又不像把孩子干掉那样，真正危及同谋者们的性命与安全。
+“1902年1月，孩子被送到我这里。我一眼便看出，想往这件毫无指望的容器里灌输教育，注定是徒劳。我同哈夫洛克先生和斯塔莱蒂医生磋商过许多次——后者在官府那边同样名声不佳——正是在其中一次会议上，斯塔莱蒂医生亮出了他的理论：假使有一个年纪足够幼小的孩子归他调教，他能够摧毁这孩子的自我人格，不用任何残暴的手段，只凭暗示或某种催眠之术。斯塔莱蒂医生的理论是：生命的活力若在一个方向上受到抑制，便会在另一个方向上寻得异常的发泄；他的抱负，是造出他所谓的‘完人’——强壮、驯顺、没有自己的意志，唯他人之命是从。他说，世界的生物学家们正趋向这一结论；正如蜜蜂把生殖的职能托付给唯一的蜂后，总有一天，世界将由不假思索的劳动者充盈，受若干为行使此种统治权而培养陶冶出来的杰出头脑支配。他保证，他能够摧毁小塞尔福德勋爵的自我人格，使他无论从哪方面看都不再作为一个人的个体存在，却又不像把孩子干掉那样，真正危及同谋者们的性命与安全。
 
 ===Original===
 “I confess I was in favour of this scheme, but Mr. Havelock was for a long time opposed, because, as he told us, he was not satisfied that the experiment would be a success. Dr. Stalletti undertook, if he had a suitable subject, to prove it within three months; and after we had discussed the matter, Mrs. Cawler said she would put at the doctor’s disposal one of her two nephews. Mrs. Cawler herself was childless, but she had the care of two children which had been put in her charge by her dead brother, who had also left a small sum for their maintenance. The child was transferred to Gallows Hill Cottage, and at the end of three months, though I did not see the result of the experiment, Mr. Havelock told me that it had been successful and he had agreed to Selford leaving my care.
@@ -9785,13 +9783,13 @@ Dick settled down in a chair and began the curious story of the Door with Seven 
 “At the moment of writing, Lord Selford is ‘under tuition’ at Gallows Hill, and from my own observation it seems that, both in the case of Mrs. Cawler’s nephew and in that of Lord Selford, the experiment has been highly successful. Already these boys come and go at the doctor’s wish, make no complaint, and can endure even the rigours of a severe winter with the lightest clothes without any apparent discomfort. Since this first line was written, I have married Mrs. Cawler, such an arrangement commending itself to Havelock and Stalletti﻿ ﻿…’
 
 ===Chinese===
-“执笔之际，塞尔福德勋爵正在绞架山「受课」。依我亲眼观察，无论考勒太太的侄儿还是塞尔福德勋爵，实验都可谓大获成功。这两个孩子如今全凭医生的意旨招之即来、挥之即去，毫无怨言，甚至隆冬腊月身着最单薄的衣衫，也能安然挨过，不见半点苦楚。自写下这头一行字以来，我已娶了考勒太太为妻——这层安排正合哈夫洛克与斯塔莱蒂的心意……”
+“执笔之际，塞尔福德勋爵正在绞架山‘受课’。依我亲眼观察，无论考勒太太的侄儿还是塞尔福德勋爵，实验都可谓大获成功。这两个孩子如今全凭医生的意旨招之即来、挥之即去，毫无怨言，甚至隆冬腊月身着最单薄的衣衫，也能安然挨过，不见半点苦楚。自写下这头一行字以来，我已娶了考勒太太为妻——这层安排正合哈夫洛克与斯塔莱蒂的心意……”
 
 ===Original===
 (The next few words were half obliterated by a savage black line that had been drawn through them, but Dick managed to decipher: ‘… although I had other plans for my future, I agreed.’)
 
 ===Chinese===
-（接下来的几个字被一道狠狠划下的黑线涂抹了大半，但迪克还是辨认了出来：「……尽管我对自己的前程另有打算，我还是同意了。」）
+（接下来的几个字被一道狠狠划下的黑线涂抹了大半，但迪克还是辨认了出来：“……尽管我对自己的前程另有打算，我还是同意了。”）
 
 ===Original===
 “It is extremely unlikely that our scheme will ever be detected. The Selfords are without relatives, the nearest heir to the property being a distant cousin; but he is a rich man and is unlikely to inquire too closely into the whereabouts of his lordship. Mr. Havelock intends when the boy reaches a maturer age, to announce that he has gone abroad on an extensive tour.

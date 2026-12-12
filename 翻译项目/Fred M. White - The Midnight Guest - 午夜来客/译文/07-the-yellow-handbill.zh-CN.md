@@ -58,7 +58,8 @@ To Walter’s great relief, Vera asked no further questions. She turned away obe
 “Do you think I have not already done so?”
 
 ===Chinese===
-“您以为我方才说的不是真话吗？”
+
+“你以为我方才说的不是真话吗？”
 
 ===Original===
 “My dear uncle, I am sure of it. I know it is possible for people to make the most hideous noises when they are suffering from nightmare, but this is quite another matter. You called aloud for help. You were in imminent danger of losing your life. Before I broke the door down I distinctly heard somebody give a low chuckle. Of course, you can make light of this in the morning. You can induce people to laugh at your absurd situation, but you cannot deceive me. I know there was someone in the room when I forced the door.”
@@ -178,7 +179,8 @@ It seemed almost cruel to pursue the subject further, and Walter refrained from 
 He returned to the studio once more and made a thoroughly searching examination of the place. Was there some secret door which Lord Ravenspur used, and of which nobody knew anything? It had never occurred to Walter till that moment that his uncle might have turned-down pages in his life, but that conclusion was inevitable now. Still, though Walter spent the best part of an hour in his search, he had nothing to show for his pains. He was about to give up the thing in despair when a piece of yellow paper, lying by the side of the Persian rug where Lord Ravenspur had fallen, attracted his attention. It was a small, shabby sheet of paper, folded in four and printed from worn-out type, in fact, just the class of bill which is circulated amongst travelling circuses and shows of that kind. It was the last thing in the world that anyone would have looked for in the studio of so fastidious a man as Lord Ravenspur. Slowly and thoughtfully Walter unfolded and read the handbill. It was an advertisement of the nightly programme of the Imperial Palace Theatre. The name of the place sounded imposing enough, but the locality of Vauxhall Bridge Road somewhat detracted from the importance of it. So far as Walter could judge, the Imperial Palace Theatre was no more than a shady music hall giving two shows a night, and most of the names on the bill were absolutely unknown to fame. The star turn appeared to be one Valdo, who was announced as the flying man who had made such a sensation throughout the leading halls in Europe.
 
 ===Chinese===
-他又回到画室，把那地方彻头彻尾搜检了一遍。莫非有什么只有拉文斯珀勋爵自己使用、旁人一概不知的暗门？直到此刻，沃尔特才头一回想到，叔父的一生兴许也有几页折起不示人的篇章，而这个结论如今已无可回避。然而，尽管沃尔特花了将近一个钟头搜寻，却毫无所获。他正要绝望地撒手作罢，一张黄色的纸片吸引住了他的目光——它就躺在拉文斯珀勋爵倒下的那块波斯地毯旁边。那是一小张寒酸的纸，折叠成四折，用磨损的活字印成，正是流动马戏班和那一类巡回演出四处散发的传单路数。在拉文斯珀勋爵这么一位事事讲究的人的画室里，这是天下最料想不到会看见的东西。沃尔特慢慢悠悠、若有所思地把戏单展开来读。那是帝国宫剧院每晚节目的广告。这地方的名号听着足够气派，可惜坐落在沃克斯豪尔桥路这么个地段，多少折损了它的分量。据沃尔特判断，帝国宫剧院不过是一家不上台面的杂耍戏院，每晚演两场，戏单上的名字多半名不见经传。头牌节目似乎出自一个名叫瓦尔多的艺人，戏单上宣称他是轰动过欧洲各大一流戏院的‘飞人’。
+
+他又回到画室，把那地方彻头彻尾搜检了一遍。莫非有什么只有拉文斯珀勋爵自己使用、旁人一概不知的暗门？直到此刻，沃尔特才头一回想到，叔父的一生兴许也有几页折起不示人的篇章，而这个结论如今已无可回避。然而，尽管沃尔特花了将近一个钟头搜寻，却毫无所获。他正要绝望地撒手作罢，一张黄色的纸片吸引住了他的目光——它就躺在拉文斯珀勋爵倒下的那块波斯地毯旁边。那是一小张寒酸的纸，折叠成四折，用磨损的活字印成，正是流动马戏班和那一类巡回演出四处散发的传单路数。在拉文斯珀勋爵这么一位事事讲究的人的画室里，这是天下最料想不到会看见的东西。沃尔特慢慢悠悠、若有所思地把戏单展开来读。那是帝国宫剧院每晚节目的广告。这地方的名号听着足够气派，可惜坐落在沃克斯豪尔桥路这么个地段，多少折损了它的分量。据沃尔特判断，帝国宫剧院不过是一家不上台面的杂耍戏院，每晚演两场，戏单上的名字多半名不见经传。头牌节目似乎出自一个名叫瓦尔多的艺人，戏单上宣称他是轰动过欧洲各大一流戏院的“飞人”。
 
 ===Original===
 “I wonder if this is a clue,” Walter murmured to himself. “At any rate, I should like to see this Valdo. I’ll go down to the Imperial Palace tomorrow night and enquire for myself.”

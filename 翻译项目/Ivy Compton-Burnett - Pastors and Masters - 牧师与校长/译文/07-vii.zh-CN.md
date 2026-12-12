@@ -12,7 +12,8 @@
 Miss Basden hurried across the hall to open the door for Emily, and Mr. Merry followed as if too cast down to take this natural office upon himself.
 
 ===Chinese===
-「巴斯登小姐，快来把这局面止住吧，行吗？妈妈这儿急得没了主张，谁都没想起来请！真希望这场晚宴沉到海底去。务必让她喘口气，巴斯登小姐，好吗？」
+
+「巴斯登小姐，快来把这局面止住吧，行吗？妈妈这儿已经急得没了主张，客人们连影儿都还没来呢！真希望这场晚宴沉到海底去。务必让她喘口气，巴斯登小姐，好吗？」
 
 「好，我会的，梅里先生。我自己也提早拾掇停当了，就为防这种失礼，」巴斯登小姐说，她带着一副疏远的神情——那得归功于她的盛装。
 
@@ -276,13 +277,14 @@ Mr. Fletcher looked at his women simply with solicitude. He had no thought that
 “Well, well, if we are as well as may be, as men and women, that is enough,” said Mr. Fletcher, implying that certain comparisons were not of a kind to be made.
 
 ===Chinese===
+
 「可我想，她正是配他的妻子？」迪莉娅说。
 
 「本特利小姐，」弗朗西斯欠身向前说，「她于他一直是一位天使。」
 
 「一位分量不小的天使，」特蕾莎说。
 
-「婶婶，倘若天使身上不可能有那种品性，那恐怕除彼得伯伯之外，我们谁也不敢说自己身上有半分天使气了，」弗朗西斯说。
+「特蕾莎伯母，倘若天使身上不可能有那种品性，那恐怕除彼得伯伯之外，我们谁也不敢说自己身上有半分天使气了，」弗朗西斯说。
 
 「唉，唉，我们身为男人女人，能怎样康健就怎样康健，也就够了，」弗莱彻先生说，暗示某些比较不属可作之类。
 
@@ -386,6 +388,7 @@ Theresa laughed.
 “Oh, I see. There is the usual kind of contempt in that sentimental exaltation of women.”
 
 ===Chinese===
+
 「哦，这个，我看很可能根本不出了。也许我已经转到了您话里暗含的看法，」赫里克说。
 
 「哦，这个，我或许不该那么说话。我的看法又算得了什么？不过我承认，我当时确实觉得意外：您竟把时间用来写一本随便哪位女士都写得出的书。我不是说哪位女士写得出一部您的书。您不会把我没那个意思的话当成那个意思吧？」
@@ -394,7 +397,7 @@ Theresa laughed.
 
 「唉，巴斯登小姐，在这些事上守旧，我认罪。我生性愿意把女性安置在一个属于她们自己的层面上，而当她们把历来视为更宜于男子的事务揽到自己身上时，我便看作是从那层面下来了。这或许就导致我话里暗含她们做那些事做得不那么好。可我向您保证，我对她们绝无半点不敬，恰恰相反。」
 
-「哦，我明白了。那种对女性的滥情式抬高里，藏着的老一套的轻蔑。」
+「哦，我明白了。那种对女性的滥情式抬高里，藏着的是老一套的轻蔑。」
 
 ===Original===
 “Miss Basden, believe me, it never has been so with me,” said Francis, earnestly.
@@ -804,7 +807,8 @@ Mr. Burgess noted Miss Basden’s expression, and relapsed into peace.
 “I hope no one has seen me talking to my undergraduates,” said Bumpus.
 
 ===Chinese===
-「进到头来也许够大的什么，」特蕾莎说。
+
+「奔着最终也许对我们够得上分量的事物去呗，」特蕾莎说。
 
 「想来，不自杀的人实在都算英雄，」伯吉斯先生说。
 
@@ -870,6 +874,7 @@ Mr. Merry hastened after his wife, as if fearing to break his impression.
 “Well, I have not much to boast of,” said Herrick, sitting down by the fire. “Seventy years old, and nothing before me, and nothing behind to count! Why, I could almost envy Merry, for being only fifty, and wanting nothing more than he has.”
 
 ===Chinese===
+
 「是啊，巴斯登小姐，」梅里先生说。「虽说您也并不怎么需要冲刺。」
 
 「可这正好给您个机会敲打我一下，梅里先生，」伯吉斯先生说着，踱回屋里来。
@@ -878,7 +883,7 @@ Mr. Merry hastened after his wife, as if fearing to break his impression.
 
 梅里先生赶忙跟上妻子，仿佛怕打断了自己的余兴。
 
-「唉，我可没什么可夸口的，」赫里克说着，在炉边坐下。「七十岁了，身前无一物，身后无可数！唉，我几乎要羡慕梅里了，他才五十，得到的又不多想要一分。」
+「唉，我可没什么可夸口的，」赫里克说着，在炉边坐下。「七十岁了，身前无一物，身后无可数！唉，我几乎要羡慕梅里了，他才五十，除现有的之外别无所求。」
 
 ===Original===
 “You should not talk about ‘almost envying’ Mr. Merry, as if he belonged to people like that,” said Emily. “And I don’t know about his not wanting more than he has. I don’t think he wants that much. And fifty isn’t such a good age as all that. And not much to boast of! With seventy years of safe life behind you, when most people have the risk of having so much less! And all the life in front of you, that people of seventy always have!”

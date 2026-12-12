@@ -102,13 +102,13 @@ Quelle bêtise! O Muse, no longer lappt in sadness let us lie,
 
 ===Chinese===
 
- 从巴黎到东京（Tokiô）这黄金都会的世界里，
+从巴黎到东京（Tokiô）这黄金都会的世界里，
 
  我们如鱼得水，慵懒地漫步在高耸的上海；
 
  欢迎啊！玫瑰色波斯的沙赫（Shah）是位绅士，
 
- 在恒河悠然流过的贝拿勒斯（Benares），人人 charming（迷人）；
+ 在恒河悠然流过的贝拿勒斯（Benares），人人皆温雅迷人；
 
 ===Original===
 

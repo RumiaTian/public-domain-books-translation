@@ -28,8 +28,6 @@ Lady Mary was silent for a long while, then:
 
 「我想，眼下这个时刻，我或许可以把关于蓝手的一些事讲给你们听。」她说。
 
----
-
 ===Original===
 
 “Will it assist us?” asked Jim, turning quickly.
@@ -50,8 +48,6 @@ There was a long silence which neither of the men broke.
 
 随后是长长的沉默，两个男人谁也没有打破。
 
----
-
 ===Original===
 
 “I was married at a very early age, as you know.” She nodded to Salter. “My father was a very poor nobleman with one daughter and no sons, and he found it not only difficult to keep up the mortgaged estates which he had inherited, but to make both ends meet even though he was living in the most modest way. Then he met Jonathan Danton’s father, and between the two they fixed up a marriage between myself and Jonathan. I never met him until a week before my wedding-day. He was a cold, hard man, very much like his father, just to a fault, proud and stiff-necked, and to his natural hardness of demeanour was added the fretfulness due to an affected heart, which eventually killed him.
@@ -66,9 +62,7 @@ There was a long silence which neither of the men broke.
 
 「我的婚姻生活并不幸福。我渴求的体恤，始终无人给我。以他偌大的家财，本可以让我过得快活，可从一开始他就似乎对我怀着猜疑；我常常想，他恨我，是因为我属于他素来口称鄙夷的那个阶层。女儿出世时，我以为他对我的态度总会有所转变，可非但没有，反倒每况愈下。
 
-「我见过他姐姐简·格罗特，也隐隐约约晓得她名声上沾着一桩丑闻。乔纳森从不谈这件事，但他父亲在世时厌恶简，不许她踏进自家门槛一步。乔纳森没有这层成见。他对她和那个西班牙人埃斯特雷梅达私奔出逃的事一无所知，其中情由我也是出于偶然才得知。
-
----
+「我见过他妹妹简·格罗特，也隐隐约约晓得她名声上沾着一桩丑闻。乔纳森从不谈这件事，但他父亲在世时厌恶简，不许她踏进自家门槛一步。乔纳森没有这层成见。他对她和那个西班牙人埃斯特雷梅达私奔出逃的事一无所知，其中情由我也是出于偶然才得知。
 
 ===Original===
 
@@ -90,8 +84,6 @@ There was a long silence which neither of the men broke.
 
 「『我吃一点点吗啡。』她答道，『别大惊小怪，玛丽。你要是有我这些烦心事，再拖着一个像我这样的小恶魔要照看，你也会吃药的！』
 
----
-
 ===Original===
 
 “But that was not her worst weakness, from my point of view. What that was I learnt after my husband sailed to America on business.
@@ -107,8 +99,6 @@ There was a long silence which neither of the men broke.
 「多萝西那时七八个月大，是个健壮漂亮、人见人爱的孩子，我丈夫以他那冷峻执拗的方式疼爱着她。一天早晨，我正梳妆，简走进我的房间，为来得这样早道歉，问我可愿陪她去买东西。她那副欢天喜地的模样，我便知道她又吞下了几粒那种小药丸；恰好那天上午我闲着无事，便应承下来。我们逛了好几家商店，最后到了克莱尼（Clayneys）——布朗普顿路上的那家大百货商场。我注意到简几乎没买什么东西，但这并未让我觉得反常，因为简的吝啬是出了名的，何况我想她手头也并不宽裕。我不认得克莱尼，从前从没进过那家店。鉴于后来的事态，这一交代必不可少。忽然，我们正穿过丝绸部，简一脸惊惶地转向我，压着嗓子对我说：『把这个藏到什么地方去。』
 
 「不等我出言劝阻，她已把一样东西塞进了我皮手筒的里头。那天天气严寒，我正带着那种枕头似的大皮手筒——那一年它风行一时。东西刚塞进去，就有人在我肩上轻轻一拍。我回头一看，是个外表体面的男子，他厉声说道：『麻烦你跟我到经理室走一趟。』
-
----
 
 ===Original===
 
@@ -134,8 +124,6 @@ There was a long silence which neither of the men broke.
 
 「『你必须去，你必须去；这会伤透乔纳森的心，何况若是我上了法庭，他倒要怪罪你。快。』她压低嗓音，飞快地说了下去。『我认得帕丁顿的治安法官，我这就去找他，把事情原原本本招认下来。明天你一过堂，就会被开释。玛丽，这件事你必须依我，你必须！』
 
----
-
 ===Original===
 
 “To cut a long story short, the manager came back and, summoning a policeman, gave me into custody. I neither denied my crime nor in any way implicated Jane. I found afterwards that she explained to the proprietor that she was a distant relation of mine and she had met me in the shop by accident. How can I depict the horror of that night spent in a police-court cell? In my folly I even thanked God that my name had not been given. The next morning I came before the magistrate, and did not doubt that Jane had kept her word. There was nobody in the court who knew me. I was brought up under the name of Madge Benson and the elderly man from Clayneys went into the witness-box and made his statement. He said that his firm had been losing considerable quantities through shoplifting, and that he had every reason to believe I was an old hand.
@@ -155,8 +143,6 @@ There was a long silence which neither of the men broke.
 「『近来这种事情实在太多了，』他说，『我要拿你做个儆戒。你将被投入监狱，服一个月苦役。』
 
 「法庭、法官、人群，一切人和物仿佛都淡出了；等我醒过神来，我已坐在一间牢房里，狱卒的妻子正往我牙缝里灌水。简出卖了我。她说会去找治安法官，那是撒谎；可她最重的罪孽，那时还没有犯下。
-
----
 
 ===Original===
 
@@ -178,8 +164,6 @@ There was a long silence which neither of the men broke.
 
 「我的手是蓝的。」玛丽小姐苦涩地说。「这只蓝手，从此成了这个女人一手造成的不公的象征。
 
----
-
 ===Original===
 
 “I did not reproach her. I was too depressed, too broken to taunt her with her meanness and treachery. But she promised eagerly that she would tell my husband the truth, and told me that the baby was being taken care of, and that she had sent it with her own maid to Margate. She would have kept the baby at her own house, she said, and probably with truth, but she feared the people, seeing the baby, would wonder where I was. If the baby was out of town, I too might be out of town.
@@ -194,9 +178,7 @@ There was a long silence which neither of the men broke.
 
 「接着便发生了那场可怕的意外，让我认定我的心肝宝贝惨遭横死。简·格罗特看出了这桩死亡带给她的好处。她用某种见不得人的手段探知了我丈夫遗嘱的条款，而那些条款我当时一无所知。多萝西一没，她便跑到他那里，说我因入店行窃被捕定了罪，又说本该由我守护的孩子被丢给一个漫不经心的女仆照管，已经死了。
 
-「这个打击要了乔纳森的命。他姐姐离开他之后，人们发现他死在书房里。出狱前一天，我收到简的一封便函，把发生的事直言不讳地告诉了我。她丝毫没有设法委婉地向我透露爱女夭亡的噩耗。整封信就是存心要在我身上激起那致命的效果，一如她的消息在可怜的乔纳森身上激起的一样。所幸我还有些钱，还有伦敦城里的那份产业——那是我丈夫一时慷慨赠予我的，我敢说他后来无时无刻不在懊悔。依我父亲的提议，我把这些折成了一家有限公司，股份由我父亲的律师持有，至今仍在他手里。
-
----
+「这个打击要了乔纳森的命。他妹妹离开他之后，人们发现他死在书房里。出狱前一天，我收到简的一封便函，把发生的事直言不讳地告诉了我。她丝毫没有设法委婉地向我透露爱女夭亡的噩耗。整封信就是存心要在我身上激起那致命的效果，一如她的消息在可怜的乔纳森身上激起的一样。所幸我还有些钱，还有伦敦城里的那份产业——那是我丈夫一时慷慨赠予我的，我敢说他后来无时无刻不在懊悔。依我父亲的提议，我把这些折成了一家有限公司，股份由我父亲的律师持有，至今仍在他手里。
 
 ===Original===
 

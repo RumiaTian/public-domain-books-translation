@@ -17,7 +17,7 @@ To
 ===Chinese===
 献给
 
- **康斯坦丁·索莫夫（Konstantine Somoff）**
+ 康斯坦丁·索莫夫（Konstantine Somoff）
 
  谨以此书相赠
 
@@ -389,7 +389,7 @@ He’s very little short of an idiot, I thought. He’s going to be dreadfully i
 
 「我想，正是大教堂把我弄得这样不切实际。我是个独生子——人家告诉我什么，我就一概笃信不疑，而告诉我一切的，从来都是我母亲。」
 
-我想，他是我平生听人说话里头一个顶顶简单的人。先前几次同他相处时起过的那股火气，又回来了。「我父亲最大的嗜好是打高尔夫」这句话，若出自身一个人之口，准会带上几分讥诮。
+我想，他是我平生听人说话里头一个顶顶简单的人。先前几次同他相处时起过的那股火气，又回来了。「我父亲最大的嗜好是打高尔夫」这句话，若出自另一个人之口，准会带上几分讥诮。
 
 在特伦查德温和的蓝眼睛里，讥诮是一种不可思议的成分。我简直可以想见，他面对最最温和的玩世不恭者会说些什么；下午我对他的那点好感，已经跑掉几分了。
 
@@ -489,7 +489,7 @@ As he spoke I had a picture in my mind of poor Trenchard searching the countrysi
 
 ===Chinese===
 
-「是关于死亡，」他答道。「从很小很小的时候起，我就对死亡怀着一股巨大的恐怖。您也许会想，我这条命并不怎么惬意，撇下它原该不太心疼。可我总是在想——巴望自己能活得很老很老，哪怕四肢全废、官能全失也不妨。我相信人死后还有某种样的生活，可是就像我会在一户人家门外因为怕见生面孔而逡巡一刻钟一样，我对另一世的生活也是这般感觉——那一连串的引见，还有我笃定要出的种种笨拙的岔子，我可爱不了。可这事还有更切身的来由。我有个可怕的老伯父，在我小时候死了。他是个奇丑无比的老头儿，伛偻着，须发皆白，浑身骨节虬结，一张脸和一双手都让风湿拧得走了形。我从前心里暗暗管他叫奎尔普（Quilp，狄更斯笔下的丑老怪）。我记得他老是穿一身老式衣裳。丝绒及膝短裤，白领巾，带鞋扣的黑鞋。我还记得他的手总是潮乎乎的，耳朵里长出一丛丛的毛。唉，我见过他一两回，他叫我满心恐怖，像从城堡里挂毯上走下来的一个人物。后来他死了。」
+「是关于死亡，」他答道。「从很小很小的时候起，我就对死亡怀着一股巨大的恐怖。您也许会想，我这条命并不怎么惬意，撇下它原该不太心疼。可我总是在想——巴望自己能活得很老很老，哪怕四肢全废、官能全失也不妨。我相信人死后还有某种样的生活，可是就像我会在一户人家门外因为怕见生面孔而逡巡一刻钟一样，我对另一世的生活也是这般感觉——那一连串的引见，还有我笃定要出的种种笨拙的岔子，我可受不了。可这事还有更切身的来由。我有个可怕的老伯父，在我小时候死了。他是个奇丑无比的老头儿，伛偻着，须发皆白，浑身骨节虬结，一张脸和一双手都让风湿拧得走了形。我从前心里暗暗管他叫奎尔普（Quilp，狄更斯笔下的丑老怪）。我记得他老是穿一身老式衣裳。丝绒及膝短裤，白领巾，带鞋扣的黑鞋。我还记得他的手总是潮乎乎的，耳朵里长出一丛丛的毛。唉，我见过他一两回，他叫我满心恐怖，像从城堡里挂毯上走下来的一个人物。后来他死了。」
 
 ===Original===
 
@@ -1012,7 +1012,7 @@ Molozov, I would wish to say once and for all, was the heart and soul of our ent
 
 第二天早晨吃早饭时，我得知我们马上就要搬到村外的一座房子里去。头天傍晚那次车程在我心里孵育出的种种奇思异想，如今在清晨澄澈的光亮里弃我而去了。况且，有莫洛佐夫在场，幻想也得不到多少撺掇的机会。
 
-莫洛佐夫——我愿在此一劳永逸地说一句——是我们这项事业的心脏和灵魂。没有他，这个由彼得格勒精力充沛的太太先生们如此出色地撑持着的组织，顷刻间就会散作一千块碎片。他们在莫洛佐夫身上，恰恰发现了正合他们用途的人选：一位大地主，出身俄国数一数二的旧世家，自开战以来，他便以全部的精力、以管理田庄早已练就的那一整套出色的组织才干，献身于这场冒险。论外貌，他个子矮，身材方方正正，虽然才三十二三岁，已经发福；蓄着一部乌黑的唇髭，头发却已经灰白。他是血统最纯正的俄国人，却又兼备绝对的俄国人据称偏偏缺乏的一切品质。他分秒必准，处事精明干练，是个敏锐的心理学家，却从来不是健谈之人，而首先是一位炉火纯青的外交家。看他周旋于我们全队彼此悬殊的种种脾性之间——抚慰这个，训斥那个，凝神倾听，截断抱怨，宽慰，指挥，恳求——我不由得赞叹彼得格勒那个委员会的好运气。尽管他心肠好——他是我平生所遇心肠最好的人之一——到该解雇、该申斥的时候，他也会毫不留情。他极有俄国式反讽的天赋，同时也能像所有俄国人一样，一有叫心的事情、或者单因为时世正好、太阳正晴，就立刻变作一个孩子。我只有一次——那个时刻我往后自会写到——见过他沮丧消沉。他永远是一位极有教养的绅士。
+莫洛佐夫——我愿在此一劳永逸地说一句——是我们这项事业的心脏和灵魂。没有他，这个由彼得格勒精力充沛的太太先生们如此出色地撑持着的组织，顷刻间就会散作一千块碎片。他们在莫洛佐夫身上，恰恰发现了正合他们用途的人选：一位大地主，出身俄国数一数二的旧世家，自开战以来，他便以全部的精力、以管理田庄早已练就的那一整套出色的组织才干，献身于这场冒险。论外貌，他个子矮，身材方方正正，虽然才三十二三岁，已经发福；蓄着一部乌黑的唇髭，头发却已经灰白。他是血统最纯正的俄国人，却又兼备绝对的俄国人据称偏偏缺乏的一切品质。他分秒必准，处事精明干练，是个敏锐的心理学家，却从来不是健谈之人，而首先是一位炉火纯青的外交家。看他周旋于我们全队彼此悬殊的种种脾性之间——抚慰这个，训斥那个，凝神倾听，截断抱怨，宽慰，指挥，恳求——我不由得赞叹彼得格勒那个委员会的好运气。尽管他心肠好——他是我平生所遇心肠最好的人之一——到该解雇、该申斥的时候，他也会毫不留情。他极有俄国式反讽的天赋，同时也能像所有俄国人一样，一有称心的事情、或者单因为时世正好、太阳正晴，就立刻变作一个孩子。我只有一次——那个时刻我往后自会写到——见过他沮丧消沉。他永远是一位极有教养的绅士。
 
 ===Original===
 
@@ -1088,7 +1088,7 @@ I had not seen him last night and he leant over his horse now and shook hands wi
 
 ===Chinese===
 
-昨晚我没有见着他；这会儿他在马上俯下身来同我握手，那份热络的友好多半叫我吃惊。他大笑，打趣，显然兴头极佳。他往前骑了一程，又折回我们身边。
+昨晚我没有见着他；这会儿他在马上俯下身来同我握手，那份热络的友好叫我吃惊。他大笑，打趣，显然兴头极佳。他往前骑了一程，又折回我们身边。
 
 「我喜欢你们那位新护士，」他说。「很迷人。」
 
@@ -1116,7 +1116,7 @@ We had dropped down into the valley and, at a sudden turn, saw the schoolhouse i
 
 ===Chinese===
 
-我们下到谷地里，一个急转弯，校舍便出现在我们面前。此刻我提笔时它还在我眼前——那一长排低矮的两层白灰墙正面，那老虎窗，那微微透着粉红的屋顶，顶上蹲着一座暗红色的钟楼。屋后是一片长长的绿野，直铺到晨光中泛着淡蓝的山峦脚下，那些山坡缓缓地贴上天际。右边，我记得有一座园子，这时被树木遮住了；左边是一座很好的旧谷仓，茅草顶深棕色，支撑的木柱年久发黑。柱廊式的门廊前，是一小方白石子铺的场院，场院当中一座灰色的旧日晷。整个地方都浸在春日早晨绝对的安宁里。
+我们下到谷地里，一个急转弯，校舍便出现在我们面前。此刻我提笔时它还在我眼前——那一长排低矮的两层白灰墙正面，那老虎窗，那微微透着粉红的屋顶，顶上蹲着一座暗红色的钟楼。屋后是一片长长的绿野，直铺到晨光中泛着淡蓝的山峦脚下，那些山坡缓缓地贴上天际。右边，我看见有一座园子，这时被树木遮住了；左边是一座很好的旧谷仓，茅草顶深棕色，支撑的木柱年久发黑。柱廊式的门廊前，是一小方白石子铺的场院，场院当中一座灰色的旧日晷。整个地方都浸在春日早晨绝对的安宁里。
 
 ===Original===
 
@@ -1315,7 +1315,7 @@ He suddenly sprang up and stood before me. “Tomorrow I shall think otherwise�
 
 ===Chinese===
 
-他霍地跳起来，站在我面前。「明天我又会另作一想——可我告诉您的这些，是真实的一部分。……您那位英国人？我喜欢他……我喜欢他。那个姑娘自然会亏待他。她还能怎样？他把您看成屠格涅夫笔下的丽莎。可她不是那样的人。如今的俄国，没有一个姑娘像屠格涅夫的丽莎。这是好事。」他微微一笑——就是我在彼得格勒月台上头一回见到的那个奇异的、快活的、笃定的、神秘的微笑。随后他转过身，朝宅子慢慢走去。
+他霍地跳起来，站在我面前。「明天我又会另作一想——可我告诉您的这些，是真实的一部分。……您那位英国人？我喜欢他……我喜欢他。那个姑娘自然会亏待他。她还能怎样？他把她看成屠格涅夫笔下的丽莎。可她不是那样的人。如今的俄国，没有一个姑娘像屠格涅夫的丽莎。这是好事。」他微微一笑——就是我在彼得格勒月台上头一回见到的那个奇异的、快活的、笃定的、神秘的微笑。随后他转过身，朝宅子慢慢走去。
 
 ===Original===
 
@@ -1788,7 +1788,7 @@ At long intervals, out of the forest, a wounded soldier would appear. He seemed 
 
 不多时谢苗诺夫回来了，说他还得再往前去几处战壕，为我们找个最好的位置。安德烈·瓦西里耶维奇问能不能同他一起去，叫我大为惊讶。我猜想，只求躲开这个炮连，他什么都肯豁出去了。
 
-他们就这么走了，把我们撂下，比先前更凄凉。我们在担架上坐下来：安娜·彼得罗夫娜，胖胖的，沉甸甸的，痰堵似的迟钝，一言不发；玛丽·伊万诺夫娜也不说话，眼里却添了一种期待的神色，仿佛知道有什么事情马上要轮到她头上；特伦查德坐在她近旁，强打精神，却总惦着树下那个死掉的士兵，眼睛像是怎么也挪不开。我们近旁的空地上有一座 *kipiatilnik*（俄语：开水锅炉），也就是一只带轮子的大锅炉，茶就在里头煮。士兵们端着白铁缸子朝它围拢过去；那只布谷鸟，如今远了，还在叫个不停。……
+他们就这么走了，把我们撂下，比先前更凄凉。我们在担架上坐下来：安娜·彼得罗夫娜，胖胖的，沉甸甸的，木讷迟钝，一言不发；玛丽·伊万诺夫娜也不说话，眼里却添了一种期待的神色，仿佛知道有什么事情马上要轮到她头上；特伦查德坐在她近旁，强打精神，却总惦着树下那个死掉的士兵，眼睛像是怎么也挪不开。我们近旁的空地上有一座 *kipiatilnik*（俄语：开水锅炉），也就是一只带轮子的大锅炉，茶就在里头煮。士兵们端着白铁缸子朝它围拢过去；那只布谷鸟，如今远了，还在叫个不停。……
 
 隔上好长时间，森林里就会走出一个伤兵。他仿佛永远同是那一个身影：有时头上挂彩，有时腿上，有时腹部，有时手上——可永远是那副模样，眼神里带着一缕温和的委屈，委屈这事偏偏落在自己头上，又带着一种无言的信赖，信总有什么人在什么地方会替他把一切安排妥帖。按着各人所属的连队，他们有的到我们这儿来，有的到路对面的红十字会房子去。有一个大拇指撕裂了的士兵哭得好伤心，望着自己的大拇指直朝它摇头；只有他一个人露了感情。其余的人碘酒蜇得再疼也不吭一声，裹好了绷带便走开，或者由我们的卫生员用担架抬走，眼里仍旧是那种又惊奇又信赖的神色。
 
@@ -2170,7 +2170,7 @@ For myself I had the irritation that one might feel had a boy thrown a stone ove
 
 我又听见上校的声音。「一个人也没碰着！他们那金贵的弹药又糟蹋了几发。……你的叶卡捷琳娜怎么样啊，彼得·伊万诺维奇——嚯，嚯，嚯！……来，*golubchik*，电话！……喂！喂！」
 
-我自己呢，只有一股子闷气，就像谁家孩子隔着墙扔石头砸破了窗子、撒腿跑了，你拿他没辙。而且我觉得，我又错过了**它**。总是在拐角上，总在视线外一点点，总在讥笑你那笨拙的追赶。而且，即便到了这会儿，我也不兴奋，不好奇。我的脚还没有踏上魔境（Enchanted Ground）。……
+我自己呢，只有一股子闷气，就像谁家孩子隔着墙扔石头砸破了窗子、撒腿跑了，你拿他没辙。而且我觉得，我又错过了*它*。总是在拐角上，总在视线外一点点，总在讥笑你那笨拙的追赶。而且，即便到了这会儿，我也不兴奋，不好奇。我的脚还没有踏上魔境（Enchanted Ground）。……
 
 ===Original===
 
@@ -2451,16 +2451,16 @@ But this is not my story. If I have hitherto taken the chief place it is because
 
 I now then retire. What happened to myself during the succeeding months is of no matter. But two warnings may be offered. The first is that it must not be supposed that the experiences of myself, of Trenchard, of Nikitin in this business found their parallel in any other single human being alive. It would be quite possible to select every individual member of our Otriad and to prove from their case that the effect of war upon the human soul﻿—whether Russian or English﻿—was thus and thus. A study, for example, might be made of Anna Petrovna to show that the effect of war is simply nothing at all, that anyone who pretends to extract cases and contrasts from the contact of war with the soul is simply peddling in melodrama. Anna Petrovna herself would certainly have been of that opinion. Or one might select Sister K﻿—﻿— and prove from her case that the effect of war was to display the earthly failings and wickedness of mankind, that it was a punishment hurled by an irate God upon an unrepentant people and that anyone who saw beauty or courage in such a business was a sham sentimentalist. Sister K﻿—﻿— would take a gloomy joy in such a denunciation. Or if one selected the boy Goga it would be simply to state that war was an immensely jolly business, in which one stood the chance of winning the Georgian medal and thus triumphing over one’s schoolfellows, in which people were certainly killed but “it couldn’t happen to oneself”; meals were plentiful, there were horses to ride, one was spoken to pleasantly by captains and even generals. Moreover one wore a uniform.
 ===Chinese===
-但这并不是我的故事。如果说迄今为止我一直占据着主要位置，那是因为，在最初那些日子里，特伦查德（Trenchard）、玛丽·伊万诺夫娜（Marie Ivanovna）和安德烈·瓦西里耶维奇（Andrey Vassilievitch）的种种印象，多少与我自己的一同流转。我们都被带到了同一个终点——从山冈上望见的那幅 S—— 之战的最后景象——而从那一天起，我们便不再是学徒了。
+但这并不是我的故事。如果说迄今为止我一直占据着主要位置，那是因为，在最初那些日子里，特伦查德、玛丽·伊万诺夫娜和安德烈·瓦西里耶维奇的种种印象，多少与我自己的一同流转。我们都被带到了同一个终点——从山冈上望见的那幅 S—— 之战的最后景象——而从那一天起，我们便不再是学徒了。
 
-那么，现在我退场。随后几个月里我自身的遭遇无关紧要。但有两点须预先说明。第一，切不可以为，我、特伦查德、尼基京（Nikitin）在这段经历中的种种体验，能在世上任何别的单个人身上找到对应。完全可以从我们医疗支队（Otriad）里随意挑出一个成员，就他的情形证明：战争对人类灵魂的作用——无论这灵魂是俄国的还是英国的——便是如此这般。譬如，可以拿安娜·彼得罗夫娜（Anna Petrovna）做一番研究，证明战争的作用根本等于零，谁若妄称能从战争与灵魂的接触中提炼出什么案例与对照，谁就是在兜售情节剧。安娜·彼得罗夫娜本人必定会持这种见解。或者挑出 K——修女（Sister K———），就她的情形证明战争的作用在于显明尘世的人性弱点与邪恶，证明它是一位震怒的上帝掷向不知悔改的子民的惩罚，而谁若在这等事里看出美与勇气，谁就是个虚伪的感伤主义者。K——修女听到这样的痛斥，定会发出阴郁的快乐。又或者，挑出那个少年戈加（Goga），那就简直是在申明：战争是一桩其乐无穷的美事，人人都有机会赢得圣乔治勋章，从而在同窗面前扬眉吐气；人固然会死，可「那绝不会轮到自己头上」；伙食丰盛，有马可骑，上尉们、甚至将军们都会客客气气地同你说话。况且还有制服穿。
+那么，现在我退场。随后几个月里我自身的遭遇无关紧要。但有两点须预先说明。第一，切不可以为，我、特伦查德、尼基京在这段经历中的种种体验，能在世上任何别的单个人身上找到对应。完全可以从我们医疗支队里随意挑出一个成员，就他的情形证明：战争对人类灵魂的作用——无论这灵魂是俄国的还是英国的——便是如此这般。譬如，可以拿安娜·彼得罗夫娜做一番研究，证明战争的作用根本等于零，谁若妄称能从战争与灵魂的接触中提炼出什么案例与对照，谁就是在兜售情节剧。安娜·彼得罗夫娜本人必定会持这种见解。或者挑出 K——修女，就她的情形证明战争的作用在于显明尘世的人性弱点与邪恶，证明它是一位震怒的上帝掷向不知悔改的子民的惩罚，而谁若在这等事里看出美与勇气，谁就是个虚伪的感伤主义者。K——修女听到这样的痛斥，定会发出阴郁的快乐。又或者，挑出那个少年戈加，那就简直是在申明：战争是一桩其乐无穷的美事，人人都有机会赢得圣乔治勋章，从而在同窗面前扬眉吐气；人固然会死，可「那绝不会轮到自己头上」；伙食丰盛，有马可骑，上尉们、甚至将军们都会客客气气地同你说话。况且还有制服穿。
 
 ===Original===
 Or if Molozov, our chief, were questioned he would most certainly say that war, as he saw it, was mainly a business of diplomacy, a business of keeping the people around one in good temper, the soldiers in good order, the generals and their staffs in good appetite, the other Red Cross organisations in good self-conceit, and himself in good health. All these things he did most admirably and he had, moreover, a heart that felt as deeply for Russia as any heart in the world; but see the matter psychologically or even dramatically he would not. He had his own “nerves” and on occasion he displayed them, but war was for him, entirely, a thing of training opposed to training, strategy opposed to strategy, method and system opposed to method and system. For our doctors again, war was half an affair of blood and bones, half an affair of longing for home and children. The army doctors contemplated our voluntary efforts with a certain irony. What could we understand of war when we might, if we pleased, return home at any moment? Why, it was simply a picnic to us.﻿ ﻿… No, they saw in it no drama whatever.
 
 Nevertheless how are we to be assured that these others, Anna Petrovna, Sister K﻿—﻿—, Goga, the Doctors had not their own secret view? The subject here is simply the attitude of certain private persons with whom I was allowed some intimacy﻿ ﻿… for the rest one has no right to speak.
 ===Chinese===
-又比如去请教我们的队长莫洛佐夫（Molozov），他准会说：照他看来，战争主要是一桩外交事务，一桩让周遭众人保持好脾气、让士兵保持好秩序、让将军及其幕僚保持好胃口、让其他红十字会团体保持好自负、也让他自己保持好身体的事务。这一切他都办得极为出色，而且他胸中有一颗为俄国跳动得同世上任何一颗心一样深沉的心；可是要从心理学角度、甚至戏剧性角度看待这件事，他是万万不肯的。他自有他的「神经」，偶尔也会显露一二；但对他而言，战争彻头彻尾是训练对训练、谋略对谋略、方法制度对方法制度的事。再拿我们的医生们来说，战争一半是血与骨的事务，一半是对家园儿女的思念。军医们带着几分讥诮看待我们的志愿劳作：我们这些人高兴了随时可以回家，能懂得什么叫战争？嘿，对我们来说这不过是野餐罢了。……不，他们在这场战争里看不出半点戏剧。
+又比如去请教我们的队长莫洛佐夫，他准会说：照他看来，战争主要是一桩外交事务，一桩让周遭众人保持好脾气、让士兵保持好秩序、让将军及其幕僚保持好胃口、让其他红十字会团体保持好自负、也让他自己保持好身体的事务。这一切他都办得极为出色，而且他胸中有一颗为俄国跳动得同世上任何一颗心一样深沉的心；可是要从心理学角度、甚至戏剧性角度看待这件事，他是万万不肯的。他自有他的「神经」，偶尔也会显露一二；但对他而言，战争彻头彻尾是训练对训练、谋略对谋略、方法制度对方法制度的事。再拿我们的医生们来说，战争一半是血与骨的事务，一半是对家园儿女的思念。军医们带着几分讥诮看待我们的志愿劳作：我们这些人高兴了随时可以回家，能懂得什么叫战争？嘿，对我们来说这不过是野餐罢了。……不，他们在这场战争里看不出半点戏剧。
 
 尽管如此，我们又怎能断定安娜·彼得罗夫娜、K——修女、戈加、医生们这些人不曾怀有各自的隐秘见解呢？这里要写的，不过是几个容我攀上几分交情的普通人的心境罢了……至于其余的人，我无权置喙。
 
@@ -2469,7 +2469,7 @@ There comes then the second difficulty, namely: that of Nikitin, Andrey Vassilie
 
 I am not sure whether I may speak of Nikitin as my friend. I believe that no one in our Otriad save Trenchard could make, with truth, this claim. But for his own reasons or, perhaps, for no reason at all, he chose me on two occasions as his confidant, and of these two occasions I can recall every detail.
 ===Chinese===
-于是便有了第二重困难，那就是：对于尼基京、安德烈·瓦西里耶维奇、谢苗诺夫（Semyonov）和玛丽·伊万诺夫娜，我能呈现的只是一个外国人的视角。至少对尼基京和安德烈·瓦西里耶维奇，我算得上朋友；然而一个俄国人无论把英国人接纳得多么深，到最后一刻，他仍能令你困惑、令你迷乱、令你惊愕不已。俄国人的性格，表面上看——毫无节制、耽于理想、不切实际、神秘主义、物质上的简朴——似乎一望便可把握，正因如此，最终留存下来的惊愕才愈发令人瞠目。也许，归根到底，恰恰是我们彼此之间那过分的相似在扰乱我们。也许，在俄国人的灵魂里，东方永远无法与西方和解。也许，俄国人连对自己都不肯揭示他那隐秘的理想；那么它离他的朋友就更远了。又或者，俄国人对别的男人素来漠然，而他对女人的关系又彻头彻尾系于肉欲，以致他的真实品性对她也始终隐而不露。无论缘故为何，那惊愕总归留存。因为对那些被俄国和俄国人一次又一次拉回去的人，无论他们抵抗得多么决绝，这条确凿的真理始终成立：这里有一个谜，一个也许永远解不开的谜。在俄国灵魂的最深处，这谜正在悸动；在这里，躁动、热望、失望、追逐的幻象都在运转；而她门外的某些人，也被她卷进了同一场求索。
+于是便有了第二重困难，那就是：对于尼基京、安德烈·瓦西里耶维奇、谢苗诺夫和玛丽·伊万诺夫娜，我能呈现的只是一个外国人的视角。至少对尼基京和安德烈·瓦西里耶维奇，我算得上朋友；然而一个俄国人无论把英国人接纳得多么深，到最后一刻，他仍能令你困惑、令你迷乱、令你惊愕不已。俄国人的性格，表面上看——毫无节制、耽于理想、不切实际、神秘主义、物质上的简朴——似乎一望便可把握，正因如此，最终留存下来的惊愕才愈发令人瞠目。也许，归根到底，恰恰是我们彼此之间那过分的相似在扰乱我们。也许，在俄国人的灵魂里，东方永远无法与西方和解。也许，俄国人连对自己都不肯揭示他那隐秘的理想；那么它离他的朋友就更远了。又或者，俄国人对别的男人素来漠然，而他对女人的关系又彻头彻尾系于肉欲，以致他的真实品性对她也始终隐而不露。无论缘故为何，那惊愕总归留存。因为对那些被俄国和俄国人一次又一次拉回去的人，无论他们抵抗得多么决绝，这条确凿的真理始终成立：这里有一个谜，一个也许永远解不开的谜。在俄国灵魂的最深处，这谜正在悸动；在这里，躁动、热望、失望、追逐的幻象都在运转；而她门外的某些人，也被她卷进了同一场求索。
 
 我不敢肯定能否把尼基京称作我的朋友。我相信，在我们医疗支队里，除了特伦查德，没有人能问心无愧地作此宣称。但不知是出于他自己的缘故，还是压根没有什么缘故，他有两回选中了我做他的知己，而这两回的每一个细节，我至今历历在目。
 
@@ -2480,7 +2480,7 @@ A dream, I know, yesterday’s experiences seemed to me as I settled down to the
 ===Chinese===
 当夜我们从 S—— 回来，发现全支队已经在 M—— 村落了脚——前一晚我自己便宿在那里。我们全体住在一座空无人迹的农庄里，有院子，有大果园，有宽敞的谷仓，还有一座荒草疯长的园子。我们的历险记只激起了有气无力的兴致，我想我们多少有点扫兴；但实情是，伤员已开始大批大批地涌到，谁也没有闲工夫听旅人讲故事。
 
-我知道，当我安顿下来重操旧业——那桩在战争初期占去了我大量时光的营生——昨日的种种经历便恍如一梦。在伤员这里，我是熟门熟路的：光秃秃的小房间，桌上摆着药瓶、绷带和剪刀，还有盆盆碟碟；空气里那种干涸的血腥、汗馊的躯体和碘酒的气味，愈积愈浓，世上再没有第二种气味同它相像。屋里总是挤得满满的：卫生员（sanitar）们扶着一条条腿、一条条胳膊、一颗颗头；护士们直冲到桌前去取绷带、碘酒或剪刀；三四副担架占着屋里的地面，躺着伤得太重、坐不起也站不起的士兵，这些士兵往往全然无声，也许正在死去，或者用那双只认得梦与影的眼睛望着人；小小的方窗，一条天空，一天里变换的颜色；再就是坐着的士兵们，多半带着一种了不起的、极其朴素的耐心，看人家给他们的胳膊、手和腿裹绷带，有时低声念着「*Bojé moi! Bojé moi!*」（俄语：我的上帝），从那拼死忍耐的挣扎里挣着抬起身来，回答卫生员的问话——姓名，团队，伤在哪里。有时他们也会开口，讲那桩事是怎么落到自己头上的：
+我知道，当我安顿下来重操旧业——那桩在战争初期占去了我大量时光的营生——昨日的种种经历便恍如一梦。在伤员这里，我是熟门熟路的：光秃秃的小房间，桌上摆着药瓶、绷带和剪刀，还有盆盆碟碟；空气里那种干涸的血腥、汗馊的躯体和碘酒的气味，愈积愈浓，世上再没有第二种气味同它相像。屋里总是挤得满满的：卫生员们扶着一条条腿、一条条胳膊、一颗颗头；护士们直冲到桌前去取绷带、碘酒或剪刀；三四副担架占着屋里的地面，躺着伤得太重、坐不起也站不起的士兵，这些士兵往往全然无声，也许正在死去，或者用那双只认得梦与影的眼睛望着人；小小的方窗，一条天空，一天里变换的颜色；再就是坐着的士兵们，多半带着一种了不起的、极其朴素的耐心，看人家给他们的胳膊、手和腿裹绷带，有时低声念着「*Bojé moi! Bojé moi!*」（俄语：我的上帝），从那拼死忍耐的挣扎里挣着抬起身来，回答卫生员的问话——姓名，团队，伤在哪里。有时他们也会开口，讲那桩事是怎么落到自己头上的：
 
 ===Original===
 “And there, your Honour, before I could move, she had come﻿—such a noise﻿—eh, eh, a terrible thing﻿—I called out ‘*Zemliac.* Here it is!’ I said, and he.﻿ ﻿…”
@@ -2489,7 +2489,7 @@ But as a rule they were very quiet, starting perhaps at the sting of the iodine,
 ===Chinese===
 「就说那儿吧，长官，我还没来得及动弹，她就已经扑过来了——好大一声响——唉，唉，可怕呀——我喊了声『*Zemliac*（俄语：老乡）』。『就在这儿！』我说，他就……」
 
-但平常他们总是很安静，碘酒蜇得疼了也许会哆嗦一下，要求绷带扎紧些或松些，有时会突然一昏，滑跌到地上，事后还要道歉。而在他们的眼睛里，永远怀着那样一种神情，仿佛用不了多久，他们就会听到一个奇妙得足以抵偿他们眼前一切痛楚与苦难的故事。再有便是医生们，通常一次两位——谢苗诺夫不动声色，摆弄伤员时看上去粗暴，可手头的活计却总以惊人的效率完成；护士和卫生员若不照他的意思做，他毫不含糊地开口便责骂，却从不抬高他那柔软而讥诮的嗓音；他那方正面孔的身板，那份任什么都搅扰不了的老成与镇定，他的淡黄胡须、蓝眼睛、一尘不染的衣领，无不分享着他那种笃定的、凌驾我们全体之上的优越感。另一位是师部的医生阿列克谢·伊万诺维奇（Alexei Ivanovitch），小俄罗斯（Little Russia）人，无论在支队里还是在军队里，人人都爱他；这个人物仿佛全然没有俄国人的心绪与敏感，心肠最好却毫无感伤，绝无自夸、自私、自负，生性幽默，热烈地爱着他的祖国，并且，带着他全部的俄国式浪漫乃至神秘主义，又塞满了切切实实的常识。还有一位师部医生，是个年轻人，正在莫斯科商人中间为自己打拼行医的营生，满脑子装着一切最新的发明与发现，除了自己的前程什么也不放在心上，而且直言不讳；不过他是个活泼的乐天派，那份对自身才干的信心，坦率得令人神清气爽。
+但平常他们总是很安静，碘酒蜇得疼了也许会哆嗦一下，要求绷带扎紧些或松些，有时会突然一昏，滑跌到地上，事后还要道歉。而在他们的眼睛里，永远怀着那样一种神情，仿佛用不了多久，他们就会听到一个奇妙得足以抵偿他们眼前一切痛楚与苦难的故事。再有便是医生们，通常一次两位——谢苗诺夫不动声色，摆弄伤员时看上去粗暴，可手头的活计却总以惊人的效率完成；护士和卫生员若不照他的意思做，他毫不含糊地开口便责骂，却从不抬高他那柔软而讥诮的嗓音；他那方正敦实的身板，那份任什么都搅扰不了的老成与镇定，他的淡黄胡须、蓝眼睛、一尘不染的衣领，无不分享着他那种笃定的、凌驾我们全体之上的优越感。另一位是师部的医生阿列克谢·伊万诺维奇（Alexei Ivanovitch），小俄罗斯（Little Russia）人，无论在支队里还是在军队里，人人都爱他；这个人物仿佛全然没有俄国人的心绪与敏感，心肠最好却毫无感伤，绝无自夸、自私、自负，生性幽默，热烈地爱着他的祖国，并且，带着他全部的俄国式浪漫乃至神秘主义，又塞满了切切实实的常识。还有一位师部医生，是个年轻人，正在莫斯科商人中间为自己打拼行医的营生，满脑子装着一切最新的发明与发现，除了自己的前程什么也不放在心上，而且直言不讳；不过他是个活泼的乐天派，那份对自身才干的信心，坦率得令人神清气爽。
 
 ===Original===
 In such a place and under such conditions Semyonov had at the earlier period been master of us all. The effect of his personality was such that we had, every one of us, believed him invincible. The very frankness of his estimate of the world and ourselves as the most worthless and incompetent bundle of rubbish, caused us to yield completely to him. We believed that he rated himself but little higher than the rest of us. He *was* superior but only because he saw so clearly with eyes purged of sentiment and credulity. We, poor creatures, had still our moments of faith and confidence. I had never liked him and during these last days had positively hated him. I did not doubt that he was making the frankest love to Marie Ivanovna and I thought he was influencing her.﻿ ﻿… Trenchard was my friend, and what an infant indeed he seemed against Semyonov’s scornful challenge!
@@ -2608,7 +2608,7 @@ Nikitin looked at me.
 
 「不，我不累，」我答道。「上了床也睡不着。只是我害着一种不是头痛的头痛，闻着一股不是气味的气味，我要吐了——可我又吐不出来。」
 
-「到外面去，」他说，「把这屋里的空气甩掉。」我们走出去，在院子边上的一条木凳上坐下。面前是从 S—— 城通往喀尔巴阡山脉（Carpathians）腹地的大道。随着冷灰色的天光褪去，我们能望见那些山峦淡细的轮廓，浅浅的，像抹在已染上粉色的天空上的铅笔线，近山一带覆着密林，虽然近在咫尺，却虚虚幻幻，像水，又像长长的云。我们望得见那条路，在我们脚边白亮清晰，往前渐渐没入暗影，又在一个个雾蒙蒙的小水洼里，盛住清晨天空彩色的倒影。
+「到外面去，」他说，「把这屋里的空气甩掉。」我们走出去，在院子边上的一条木凳上坐下。面前是从 S—— 城通往喀尔巴阡山脉腹地的大道。随着冷灰色的天光褪去，我们能望见那些山峦淡细的轮廓，浅浅的，像抹在已染上粉色的天空上的铅笔线，近山一带覆着密林，虽然近在咫尺，却虚虚幻幻，像水，又像长长的云。我们望得见那条路，在我们脚边白亮清晰，往前渐渐没入暗影，又在一个个雾蒙蒙的小水洼里，盛住清晨天空彩色的倒影。
 
 ===Original===
 The air was very fresh; a cock behind me welcomed the sun; the cold band withdrew from my forehead.
@@ -2626,7 +2626,7 @@ Like water behind glass, like music behind a screen, Nikitin’s voice comes bac
 ===Original===
 “You’re a solemn man altogether, Durward. Perhaps all Englishmen seem so to us, and it may be only your tranquillity, so unlike our moods and nerves by which we kill ourselves dead before we’re halfway through life.﻿ ﻿… I had an English tutor for a year when I was a boy. He didn’t teach me much: ‘all right’ and ‘Tank you’ is the only English I’ve kept, but I think of him now as the very quietest man in all the universe. He never seemed to breathe, so still he was. And how I admired him for that! My father was a very excitable man, his moods and tempers killed him when he was just over forty.﻿ ﻿… We have a proverb, ‘In the still marshes there are devils,’ and we admire and fear quiet men because they have something that we have not. And I like the way that you watch us, Durward. Your friend Trenchard does not watch us at all and one could be his friend. For you one has quite another feeling. It is as though I had something to give you that you really want. Why should I not give it you? My giving it will do me no harm, it may even yield me pleasure. You will not throw it away. You are an Englishman and will not for a moment’s temper or passion reveal secrets. And there are no secrets. What I tell you you may tell the world﻿—but I warn you that it will neither interest them nor will they believe it.﻿ ﻿… There is, you see, no climax to my story. I have no story, indeed; like an old feldsher in my village who hates our village Pope. ‘Why, Georg Georgevitch,’ I say, ‘do you hate him? He is a worthy man.’ ‘Your Honour,’ he says, ‘there is nothing there; a fat man, but God has the rest of him﻿—I hate him for his emptiness.’ I’m in a humour to talk. I have, in a way, fulfilled the purpose that my English tutor created in me. I’ve grown a sort of quiet skin, you know, but under that skin the heart pounds away, the veins swell to bursting. I’m a fool behind it all﻿—just a fool as every Russian is a fool with more in hand than he knows how to deal with. You don’t understand Russia, do you? No, and I don’t and no one does. But we can all talk about her﻿—and love her too, if you like, although our sentiment’s a bad thing in us, some say. But for us not to talk﻿—for one of us to be silent﻿—do you know how hard that is?﻿ ﻿… And through it all how I despise myself for wishing to tell them! What business is it of theirs? Then this war. Can you conceive what it is doing to Russians? If you have loved Russia and dreamed for her and had your dreams flung again and again to the ground and trampled on﻿—and now, once more, the bubbles are in the sky, glittering, gleaming﻿ ﻿… do we not have to speak, do you think? Must it not be hard, when before we have not been able to be silent about women and vodka, to be silent now about the dearest wish of our heart? We have come out here, all of us, to see what we will find. I have come because I want to get nearer to something﻿—I had brought something in my heart about which I had learnt to be silent. ‘That is enough!’ I thought, ‘there can be nothing else about which I can wish to talk; but now, suddenly, like that crucifix on the hillock by the road that the sun has just touched, there is something more. And now here we are nothing﻿ ﻿… two souls come together out of space for an hour﻿ ﻿… and it doesn’t matter what I say to you, except that it’s true and the truth will be something for you. Here’s what I’ve come to the war with﻿ ﻿… my little bit of possession, if you like, that I’ve brought with me, as we’ve all brought something. Will you understand me? Perhaps not, and it really doesn’t matter. I know what I have, what I want, but not what I am. So how should you know if I do not? And I love life, I believe in God. I wish to meet Death. One can be serious without being absurd at an early hour like this, when nothing is real except such things.﻿ ﻿… Andrey Vassilievitch and myself have puzzled you, have we not? I have seen you watching us very seriously, as though we were figures in a novel, and that has amazed me, because you must not be solemn about us. You’ll understand nothing about Russian life unless you laugh at it during at least half the week.
 ===Chinese===
-「你这人，从头到脚都严肃，德沃德（Durward）。也许在我们眼里所有的英国人都是这样，也许那不过是你们的安静——同我们的心绪与神经多么不同，我们靠着它们，活不到半辈子就先把自己折腾死了。……我小时候有过一位英国家庭教师，教了一年。他没教我多少东西：我只留住了『all right』和『Tank you』两句英语；可如今想起他，我觉得他是全宇宙最安静的人。他安静得仿佛连呼吸都没有。我又是多么为此佩服他！我父亲是个极暴躁的人，他的心绪和脾气在他刚过四十岁时就要了他的命。……我们有句谚语：『静静的沼泽里有魔鬼。』我们既佩服又害怕安静的人，因为他们有我们所没有的东西。还有，我喜欢你观察我们的那个样子，德沃德。你的朋友特伦查德根本不观察我们，谁都能做他的朋友。对你，人却有全然另一种感觉。仿佛我手里有什么东西，可以给你，而你真的想要。我为什么不给你呢？我给了它，于我毫无损伤，说不定还能得点乐趣。你不会把它随手扔掉。你是英国人，不会为了一时的心绪或激情感泄什么秘密。何况本没有什么秘密。我告诉你的，你尽可以告诉全世界——不过我先警告你，这既引不起他们的兴趣，他们也不会相信。……你瞧，我的故事没有高潮。说实话，我根本没有什么故事；就像我们村里那个老药剂医士（feldsher），恨我们村里的神父。『嗳，格奥尔基·格奥尔基耶维奇（Georg Georgevitch），』我说，『你干吗恨他？他是个正派人。』『长官，』他说，『那人肚里什么都没有；一身肥肉，其余的都在上帝手里——我恨他，就恨他这份空。』我今儿有说话的兴致。可以说，我实现了我那位英国家庭教师在我身上种下的志愿。你知道，我长出了一层安静的皮，可那层皮底下，心照样怦怦地捶，血管胀得要迸裂。归根到底我是个傻瓜——就是个傻瓜，正如每个俄国人都是傻瓜，手里攥着的东西太多，多得不知怎么处置。你不了解俄国，对吧？对，我也不了解，谁都不了解。可我们全都能谈论她——爱她也行，如果你愿意，虽说有人讲，我们的感伤是我们身上的一桩坏东西。可是要我们不说话——要我们中间有一个人保持沉默——你知道那有多难吗？……而透过这一切，我又多么瞧不起自己，竟一心想说给他们听！关他们什么事呢？再说这场战争。你能设想它正在对俄国人做什么吗？倘若你爱过俄国，为她做过梦，又眼看着你的梦一次一次被摔在地上、被踩烂——而如今，又一次，那些泡泡升上了天，闪闪发光，熠熠生亮……你想，我们还不非说不可吗？从前我们连女人和伏特加都憋不住要说，如今要我们对自己心里最珍贵的愿望保持沉默，这岂不是难上加难？我们大家到这儿来，都是要看看自己会找到什么。我来，是因为我想离某样东西更近一点——我心里带来了一样东西，关于它，我已经学会了沉默。『这就够了！』我想，『再不会有别的什么，是我还想谈论的了；可是现在，突然，就像路边小丘上那座刚被太阳照到的十字架，又有了别的东西。』而此刻我们在这里，什么也不是……两个灵魂从虚空里走到一起，共度一个钟头……我对你说什么都无所谓，只要它是真的，而真话于你总会是点东西。这便是我带到战争里来的东西……我那一点点家当，如果你愿意这么说，是我随身带来的，正如我们每个人都随身带来了点什么。你会理解我吗？也许不会，那也实在无关紧要。我知道我有什么，知道我要什么，却不知道我是什么。连我都不知道，你又怎么会知道呢？而我热爱生活，我信仰上帝。我愿意见到死亡。在这样早的时辰，人是可以严肃而不显得荒唐的——这时候，除了这类事情，没有一样东西是实在的。……安德烈·瓦西里耶维奇和我叫你迷惑了，是不是？我看见你非常郑重地观察我们，仿佛我们是小说里的人物。这叫我诧异，因为对我们切不可一本正经。你若不一星期里至少拿一半的日子来笑话俄国生活，你就对俄国生活一窍不通。」
+「你这人，从头到脚都严肃，德沃德。也许在我们眼里所有的英国人都是这样，也许那不过是你们的安静——同我们的心绪与神经多么不同，我们靠着它们，活不到半辈子就先把自己折腾死了。……我小时候有过一位英国家庭教师，教了一年。他没教我多少东西：我只留住了『all right』和『Tank you』两句英语；可如今想起他，我觉得他是全宇宙最安静的人。他安静得仿佛连呼吸都没有。我又是多么为此佩服他！我父亲是个极暴躁的人，他的心绪和脾气在他刚过四十岁时就要了他的命。……我们有句谚语：『静静的沼泽里有魔鬼。』我们既佩服又害怕安静的人，因为他们有我们所没有的东西。还有，我喜欢你观察我们的那个样子，德沃德。你的朋友特伦查德根本不观察我们，谁都能做他的朋友。对你，人却有全然另一种感觉。仿佛我手里有什么东西，可以给你，而你真的想要。我为什么不给你呢？我给了它，于我毫无损伤，说不定还能得点乐趣。你不会把它随手扔掉。你是英国人，不会为了一时的心绪或激情泄露什么秘密。何况本没有什么秘密。我告诉你的，你尽可以告诉全世界——不过我先警告你，这既引不起他们的兴趣，他们也不会相信。……你瞧，我的故事没有高潮。说实话，我根本没有什么故事；就像我们村里那个老药剂医士（feldsher），恨我们村里的神父。『嗳，格奥尔基·格奥尔基耶维奇（Georg Georgevitch），』我说，『你干吗恨他？他是个正派人。』『长官，』他说，『那人肚里什么都没有；一身肥肉，其余的都在上帝手里——我恨他，就恨他这份空。』我今儿有说话的兴致。可以说，我实现了我那位英国家庭教师在我身上种下的志愿。你知道，我长出了一层安静的皮，可那层皮底下，心照样怦怦地捶，血管胀得要迸裂。归根到底我是个傻瓜——就是个傻瓜，正如每个俄国人都是傻瓜，手里攥着的东西太多，多得不知怎么处置。你不了解俄国，对吧？对，我也不了解，谁都不了解。可我们全都能谈论她——爱她也行，如果你愿意，虽说有人讲，我们的感伤是我们身上的一桩坏东西。可是要我们不说话——要我们中间有一个人保持沉默——你知道那有多难吗？……而透过这一切，我又多么瞧不起自己，竟一心想说给他们听！关他们什么事呢？再说这场战争。你能设想它正在对俄国人做什么吗？倘若你爱过俄国，为她做过梦，又眼看着你的梦一次一次被摔在地上、被踩烂——而如今，又一次，那些泡泡升上了天，闪闪发光，熠熠生亮……你想，我们还不非说不可吗？从前我们连女人和伏特加都憋不住要说，如今要我们对自己心里最珍贵的愿望保持沉默，这岂不是难上加难？我们大家到这儿来，都是要看看自己会找到什么。我来，是因为我想离某样东西更近一点——我心里带来了一样东西，关于它，我已经学会了沉默。『这就够了！』我想，『再不会有别的什么，是我还想谈论的了；可是现在，突然，就像路边小丘上那座刚被太阳照到的十字架，又有了别的东西。』而此刻我们在这里，什么也不是……两个灵魂从虚空里走到一起，共度一个钟头……我对你说什么都无所谓，只要它是真的，而真话于你总会是点东西。这便是我带到战争里来的东西……我那一点点家当，如果你愿意这么说，是我随身带来的，正如我们每个人都随身带来了点什么。你会理解我吗？也许不会，那也实在无关紧要。我知道我有什么，知道我要什么，却不知道我是什么。连我都不知道，你又怎么会知道呢？而我热爱生活，我信仰上帝。我愿意见到死亡。在这样早的时辰，人是可以严肃而不显得荒唐的——这时候，除了这类事情，没有一样东西是实在的。……安德烈·瓦西里耶维奇和我叫你迷惑了，是不是？我看见你非常郑重地观察我们，仿佛我们是小说里的人物。这叫我诧异，因为对我们切不可一本正经。你若不一星期里至少拿一半的日子来笑话俄国生活，你就对俄国生活一窍不通。」
 
 ===Original===
 “Almost five years ago I met Andrey Vassilievitch at a friend’s house in Petrograd. He was an acquaintance of mine of some years’ duration, but I had avoided him because he seemed to me the last kind of man whom I would ever care to know. I had been at this time five years in Petrograd and had now a good practice there as a surgeon. I was a successful man and I knew it, but I was also a disappointed man because my idealism, that was being forever wounded by my own actions, would not die. How I wished for it to die! I thought of the day when I should be without it as the day of liberation, of freedom. That had become my idea, I must tell you, the dominating idea of my life: that I should kill my idealism, laugh at the belief in God, lose faith in everyone and everything, and then simply enjoy myself﻿—my work which I loved and my pleasure which I should love when my idealism had died.﻿ ﻿… Sometimes during those years I thought that it was dying. Women helped to kill it, I believed, and I knew many women, desperately persistently laughing at them, leaving them or being left by them; and then, in spite of myself, bitterly, deeply disappointed. Something always saying to me: ‘I am God and you cannot hide from me.’ ‘I am God and I will not be hidden.’
@@ -2672,7 +2672,7 @@ Like water behind glass, like music behind a screen, Nikitin’s voice comes bac
 
 「我发现，尽管他比从前更叫我恼火，我却喜欢同他谈她。我谈着她的时候，他几乎整个人都不在了；可他毕竟认识她、爱过她，只要我愿意，他肯永远永远地听下去。」
 
-「战争进行了几个月之后，我生出这样一个念头：投身进去，或许能离她更近。说不定还会死，那就再好不过了。我不愿自杀，因为我觉得那是懦夫的死法，而且那样一来，我只会把自己同她隔开。可在战争里，我或许能以某种方式迎见死亡，向它表明：无论为我自己还是为她，我都藐视它。自杀，反倒等于向它致敬。……安德烈·瓦西里耶维奇也怀着相差仿佛的念头。我听说他想依附某个红十字会的医疗支队。我把我的打算告诉了他。他没再多说，可是突然，你是知道的，我在华沙车站（Warsaw station）的月台上发现了他。事后他向我道歉，说他必须在我身边，说他尽量不来搅扰我，说倘若他偶尔向我谈起她，希望我不要见怪。……而我呢？我心里是什么滋味？我不知道。他拥有她的一部分，那部分我没有；我拥有她的另一部分，他也没有；而且我想，我们两人心里都渐渐有了同一个念头：我们中先死的那一个，将得到她。如今在我感觉里，她无时无刻不在我身边；可我相信，比起终有一日我将得到的那份对她的认识，这又算不得什么了。我对吗？安德烈·瓦西里耶维奇对吗？像我这样的人——应该说，像我或他这样的人——果真会有资格得到这样的幸福吗？我不知道。我只知道上帝存在——知道爱比人更有力量——知道只要我们相信，死亡便会倒在我们面前——知道人的灵魂便是力量与爱。……我信仰上帝。……」
+「战争进行了几个月之后，我生出这样一个念头：投身进去，或许能离她更近。说不定还会死，那就再好不过了。我不愿自杀，因为我觉得那是懦夫的死法，而且那样一来，我只会把自己同她隔开。可在战争里，我或许能以某种方式迎见死亡，向它表明：无论为我自己还是为她，我都藐视它。自杀，反倒等于向它致敬。……安德烈·瓦西里耶维奇也怀着相差仿佛的念头。我听说他想依附某个红十字会的医疗支队。我把我的打算告诉了他。他没再多说，可是突然，你是知道的，我在华沙车站的月台上发现了他。事后他向我道歉，说他必须在我身边，说他尽量不来搅扰我，说倘若他偶尔向我谈起她，希望我不要见怪。……而我呢？我心里是什么滋味？我不知道。他拥有她的一部分，那部分我没有；我拥有她的另一部分，他也没有；而且我想，我们两人心里都渐渐有了同一个念头：我们中先死的那一个，将得到她。如今在我感觉里，她无时无刻不在我身边；可我相信，比起终有一日我将得到的那份对她的认识，这又算不得什么了。我对吗？安德烈·瓦西里耶维奇对吗？像我这样的人——应该说，像我或他这样的人——果真会有资格得到这样的幸福吗？我不知道。我只知道上帝存在——知道爱比人更有力量——知道只要我们相信，死亡便会倒在我们面前——知道人的灵魂便是力量与爱。……我信仰上帝。……」
 
 ## V First Move to the Enemy / 五 向敌第一步
 
@@ -2688,15 +2688,15 @@ There had been with him, I think, from the first a fear that “it was all too g
 His first weeks in our Otriad had been like the painful return to drab reality after a splendid dream. “After all I am the hopeless creature I thought I was. What was there, in those days in Petrograd, that could blind me?” His shyness returned, his awkwardness, his mistakes in tact and resource were upon him again like a suit of badly made clothes. He knew this but he believed that it could make no difference to his lady. So sure was he of himself in regard to her﻿—she might be transformed into anything hideous or vile and still now he would love her﻿—that he could not believe that she would change. The love that had come to them was surely eternal﻿—it must be, it must be, it must be.﻿ ﻿…
 
 ===Chinese===
-正是在 S—— 森林里的那两个夜晚（关于那片森林，我往后还须写到），我与特伦查德（Trenchard）有了那些漫长的交谈；如今我的叙述，很大程度上便要仰仗他的证言。我写作时，手边正摊着他留给我的日记。在战争的这整段经历里，最难传达的，莫过于心境、印象、幻想接踵相继时那种纷乱驳杂的次序；但特伦查德向我讲述 S—— 之战后那几个星期里的事情，讲得那样平实，又那样生动如在眼前，使我相信我此刻的叙述绝不背离真相——至少，绝不背离他自己所相信的真相……
+正是在 S—— 森林里的那两个夜晚（关于那片森林，我往后还须写到），我与特伦查德有了那些漫长的交谈；如今我的叙述，很大程度上便要仰仗他的证言。我写作时，手边正摊着他留给我的日记。在战争的这整段经历里，最难传达的，莫过于心境、印象、幻想接踵相继时那种纷乱驳杂的次序；但特伦查德向我讲述 S—— 之战后那几个星期里的事情，讲得那样平实，又那样生动如在眼前，使我相信我此刻的叙述绝不背离真相——至少，绝不背离他自己所相信的真相……
 
-他从 S—— 之战带走的唯一印象，便是那样一幅画面：玛丽·伊万诺夫娜（Marie Ivanovna）跪在地上，一只手搭在谢苗诺夫（Semyonov）的肩头，被天边的火光照亮着。那画面，连同它的每一处细节与色彩，都咬进了他的脑子。
+他从 S—— 之战带走的唯一印象，便是那样一幅画面：玛丽·伊万诺夫娜跪在地上，一只手搭在谢苗诺夫的肩头，被天边的火光照亮着。那画面，连同它的每一处细节与色彩，都咬进了他的脑子。
 
-要理解他，头一件要紧的事是记住：这是他一生中唯一的一场爱情。在彼得格勒的那些日子里，玛丽·伊万诺夫娜向他表明了她的好感；而她接受他爱情的那一夜，更给了他一声霹雳般、震得人发懵的冲击——这一切必定俘获了他的灵魂，改变了它，就像工匠接住一团玻璃，把它吹出形状、吹出色彩。他就这样被塑造、被淬净，听凭她使用。她会把他造就成什么样子呢？至于说她会全然不把他当一回事——在他看来，这简直不可想象，如同无法想象这世上竟没有一个叫波尔切斯特（Polchester）的镇子坐落在格利比郡（Glebeshire）里。
+要理解他，头一件要紧的事是记住：这是他一生中唯一的一场爱情。在彼得格勒的那些日子里，玛丽·伊万诺夫娜向他表明了她的好感；而她接受他爱情的那一夜，更给了他一声霹雳般、震得人发懵的冲击——这一切必定俘获了他的灵魂，改变了它，就像工匠接住一团玻璃，把它吹出形状、吹出色彩。他就这样被塑造、被淬净，听凭她使用。她会把他造就成什么样子呢？至于说她会全然不把他当一回事——在他看来，这简直不可想象，如同无法想象这世上竟没有一个叫波尔切斯特的镇子坐落在格利比郡里。
 
 我想，他从一开始心里就藏着一种恐惧，觉得「这一切好得不像真的」——*Timeo Danaos et dona ferentes*，纵是希腊人携礼而来，我也心怀疑惧。一个人腼腆地退离了这世界三十年之后，要想甩脱种种迷信可不容易；而恬静、偏僻的波尔切斯特在特伦查德心里养出的那许多恐惧，仿佛这小镇便是最低贱、最卑污的生活的缩影。说到底就是这么一回事：他不肯相信玛丽·伊万诺夫娜被赐给了他，只是为了再被夺走。关于女人，他简直一无所知，而俄国女人又绝非女子中最单纯的一类。至于玛丽·伊万诺夫娜这个人，他自然更是一无所知。
 
-他在我们医疗支队（Otriad）里的头几个星期，就像一场堂皇的梦之后，痛苦地回到灰暗的现实。「说到底，我还是我自以为的那种没出息的家伙。在彼得格勒的那些日子里，究竟是什么蒙住了我的眼睛？」他的腼腆回来了，他的笨拙回来了，他在分寸与应变上的种种失措，又像一套剪裁糟糕的衣服罩回他身上。他明白这一点，却相信这丝毫无损于他的恋人。对她，他是这样地有把握——哪怕她变成任何丑陋卑污的东西，他如今也照样爱她——以致他无法相信她会变。降临到他们身上的那份爱情必然是永恒的——一定如此，一定如此，一定如此……
+他在我们医疗支队里的头几个星期，就像一场堂皇的梦之后，痛苦地回到灰暗的现实。「说到底，我还是我自以为的那种没出息的家伙。在彼得格勒的那些日子里，究竟是什么蒙住了我的眼睛？」他的腼腆回来了，他的笨拙回来了，他在分寸与应变上的种种失措，又像一套剪裁糟糕的衣服罩回他身上。他明白这一点，却相信这丝毫无损于他的恋人。对她，他是这样地有把握——哪怕她变成任何丑陋卑污的东西，他如今也照样爱她——以致他无法相信她会变。降临到他们身上的那份爱情必然是永恒的——一定如此，一定如此，一定如此……
 
 ===Original===
 He failed altogether to understand her youth, her inexperience, above all her coloured romantic fancy. Her romantic fancy had made him in her eyes for a brief hour something that he was not. After a month at the war I believe that she had grown into a woman. She had loved him for an instant as a young girl loves a hero of a novel. And although she was now a woman she must still keep her romantic fancy. He was no longer part of that﻿—only a clumsy man at whom people laughed. She must, I think, have suffered at her own awakening, for she was honest, impetuous, pure, if ever woman was those things.
@@ -2748,7 +2748,7 @@ His pockets were more full than ever of knives and string and buttons. His smile
 > 『啊！别欺骗我！求你千万别丢下我，
 > 你怎能这样对待一个可怜的姑娘！』」
 
-他的口袋里塞着的小刀、绳头和纽扣，比以往什么时候都多。他快活的时候，笑容会照亮他的脸，改变脸上的线条，使它即便算不上英俊，也显得可亲友善。他会用英语自言自语，两手把头发抓得乱蓬蓬：「然后，三点钟我得跟安德烈·瓦西里耶维奇（Andrey Vassilievitch）一块儿去……」或者「不知我要是问一问，她会不会介意——」他有一只大石楠木烟斗，抽得又急又猛，可不划上一根接一根没个完的火柴便抽不成，过后火柴梗便撒得满地，狼藉在他四下。「烟丝潮了，」他向我们解释过一百回。「潮一点反倒好。……」
+他的口袋里塞着的小刀、绳头和纽扣，比以往什么时候都多。他快活的时候，笑容会照亮他的脸，改变脸上的线条，使它即便算不上英俊，也显得可亲友善。他会用英语自言自语，两手把头发抓得乱蓬蓬：「然后，三点钟我得跟安德烈·瓦西里耶维奇一块儿去……」或者「不知我要是问一问，她会不会介意——」他有一只大石楠木烟斗，抽得又急又猛，可不划上一根接一根没个完的火柴便抽不成，过后火柴梗便撒得满地，狼藉在他四下。「烟丝潮了，」他向我们解释过一百回。「潮一点反倒好。……」
 
 ===Original===
 Then, quite suddenly, the blow fell.
@@ -2766,7 +2766,7 @@ He heard her as though she had spoken to another man. It was as though he said: 
 
 一天傍晚，两人正单独站在院子里，望着黄色的天光渐渐没入暮色，她毫无铺垫地开了口。
 
-「约翰（John），」她说，「我不能嫁给你。」
+「约翰，」她说，「我不能嫁给你。」
 
 他听着，仿佛她说的是另一个男人。仿佛他在说：「啊，这对某某人可是个坏消息。」
 
@@ -2832,7 +2832,7 @@ He could only wonder now at his easy ready belief that happiness would last for 
 
 他站在那里，什么都不想，什么都不知道，什么都看不见。暮色涌上来；白天下过雨，雾气一片一片灰蒙蒙的；他站在其中的泥土和菜蔬散发出的湿冷气味，随着天光黯淡愈发浓重。他什么都不想，什么都不想。他往口袋里摸烟斗，有什么东西掉了下去——他便跪在那泡透了的地面上摸找起来。他发了狂似的找，心里一遍遍狂喊：「啊！我一定要找到它！一定要找到它！一定要找到它！」他的双手撕开湿漉漉的菜蔬，糊满了厚厚的泥。口袋里的东西接二连三地往下掉。随后雨又下了起来，又细又冷。他听得见哪一座棚舍里有匹马在走动、在刨蹄。他找得性起，把菜蔬连根拔起。仿佛一柄利剑劈下，他的脑子蓦地清明了。他知道了自己失去了什么。他扑倒在地上，把湿泥往脸上抹，绝望地低声喊：「哦，上帝！——哦，上帝！——哦，上帝！」
 
-第二天，我们还不知道出了什么事。特伦查德不在我们中间——晌午前后，他带着几名卫生员（sanitar）被派往 M—— 以外五英里的一片树林去掩埋死者。那想必在许多方面都是他一生中最可怕的一天；就在那一天，他头一回尝到了那种虚幻之感——在战争中，或迟或早，人人都会尝到的那种虚幻。这虚幻之所以愈发可怕，是因为它从现实里拣出一些无可否认的细节，不加变化地拣出来，对它的牺牲者说：「这些东西，正如你一贯所见；因此这个世界，也正如你一贯所见。我告诉你，它是真的。」那虚假的真实一旦被认下，便再没有安宁。
+第二天，我们还不知道出了什么事。特伦查德不在我们中间——晌午前后，他带着几名卫生员被派往 M—— 以外五英里的一片树林去掩埋死者。那想必在许多方面都是他一生中最可怕的一天；就在那一天，他头一回尝到了那种虚幻之感——在战争中，或迟或早，人人都会尝到的那种虚幻。这虚幻之所以愈发可怕，是因为它从现实里拣出一些无可否认的细节，不加变化地拣出来，对它的牺牲者说：「这些东西，正如你一贯所见；因此这个世界，也正如你一贯所见。我告诉你，它是真的。」那虚假的真实一旦被认下，便再没有安宁。
 
 这一天里，是那两名如今他已认得面孔的卫生员，结结实实地走在他的大车两旁；是一座座小果园，士兵的帐篷在树下栖身；是一个个村庄，老人、女人、孩子像幽灵似的望着他们经过；是一片片田地，夏熟的庄稼正在成熟；是六月初一个安静日子最初那微微颤动的暖意与美景。世间万籁，唯余安宁，树林随着他们的行进在四周次第敞开。他仰面躺在颠簸的大车上望着这个世界，仿佛在看某个他一度到过、却早已离开了的地方的图画。是的，他早已离开它了。他如今的世界是一间狭窄灼热的斗室，里面同他住着一个讥诮嘲弄、极尽折磨的回忆之灵。他以最透彻的清晰，看见自己与玛丽·伊万诺夫娜那段情分的每一处细节。他毫不怀疑那段情分已最终地、无可挽回地结束了。他不是那种因了不幸反添刚强的性子。他屈服了，被碾进了土里。他的心思此刻盘桓在离开彼得格勒的那段旅程上——一段难以置信的、带着反讽的销魂之旅，被一路伴随它的那个美妙春天的火光映照着。他回想起了同我交谈时的每一处细节。他曾那样满怀信心，以为生活从此会待他好——可一个听任奖赏、珍宝从指缝间溜走而不曾试着抓一把的人，生活又怎会待他好？如今他就是这样看待这桩事情的全部的——玛丽·伊万诺夫娜没有半点可责，可责的只有他自己的软弱，他那种低能的、白痴似的软弱。在跟她最后一次谈话时，他为什么就不能说他不放她走，抓住她，镇住她，像一个强者本来会做的那样？不，除了发一声无用的、孩子气的怒喊，他一句话没说就屈服了。……他的一生向来如此——他的一生也将永远如此。
 
@@ -2850,7 +2850,7 @@ As they now advanced and entered upon the first outworks of the Carpathians the 
 
 他发觉，自己回想起那场战斗的种种细节，仿佛亲身参加过一役这件事，已把他同什么东西缚在了一起。甚至有个念头向他暗示：如今有一件事是他必须去做的，那件事在他对玛丽·伊万诺夫娜的爱情之外，或许同她根本毫无干系。就在他那悲苦的正中心，他意识到有一记小小的脉搏在跳着，那脉搏于他是陌生的、异己的；仿佛有人警告他，他已登上某一场航程，非走到最末一步不可。事实上，这场大难对他的压垮，还不像他自己以为的那样彻底。
 
-此刻他们向前行进，进入喀尔巴阡山脉（Carpathians）最外围的头几重山垒，天阴了下来。他们跌跌撞撞下到一条窄窄的褐色小谷，沿着一条丑陋的、赤裸的溪流赶车，那溪水在泥泞和杂草间懒洋洋地蜿蜒。头顶上，灰暗阴沉的树林已完全合拢。太阳成了一轮圆而光亮的盘子，轮廓分明，却没有颜色，像天上一只脏盘子。再上坡进了树林，又走过崎岖的车辙路，他们终于在一丛浓密的灌木和滴水的下层林丛中间停了下来。
+此刻他们向前行进，进入喀尔巴阡山脉最外围的头几重山垒，天阴了下来。他们跌跌撞撞下到一条窄窄的褐色小谷，沿着一条丑陋的、赤裸的溪流赶车，那溪水在泥泞和杂草间懒洋洋地蜿蜒。头顶上，灰暗阴沉的树林已完全合拢。太阳成了一轮圆而光亮的盘子，轮廓分明，却没有颜色，像天上一只脏盘子。再上坡进了树林，又走过崎岖的车辙路，他们终于在一丛浓密的灌木和滴水的下层林丛中间停了下来。
 
 ===Original===
 They could hear, very far away, the noise of cannon. The sanitars were inclined to grumble. “Nice sort of business, looking for dead men here, your Honour.﻿ ﻿… We must leave the carts here and go on foot. What’s it wet for? It hasn’t been raining.”
@@ -2864,7 +2864,7 @@ They passed through the thickets and came, to their great surprise, upon a trenc
 
 可不是，地上为什么是湿的？特伦查德告诉过我，一种沉沉压伏的惰怠似乎把他们所有人都攫住了。「那些树可不太叫人痛快，你是知道的，」我记得他后来对我说，「又脏又乱，我们一个个看上去也都脏兮兮的。空气里有股难闻的气味。可那天下午我对什么都不在乎了，什么都无所谓。」我想，卫生员们那时对特伦查德说不上有多敬重。无论如何，他不是个有威仪的人，他那断断续续、结结巴巴的俄语也帮不上他。再说，天底下再没有比这更古怪的事了：俄语这东西（倘若你是个胆怯的外国人）会突然存心扔下你不管。你待它大胆些，它兴许——多少带点倨傲吧——肯容你一用……你若怕它，它就永远瞧不起你。那天下午，它扔下了特伦查德；连他自己的母语似乎也离开了他。他的脑子又冷又潮，像他四周的树林。
 
-他们穿过树丛，大吃一惊地撞上一条有士兵驻守的战壕。这使他们吃惊，因为他们听说奥地利人（Austrians）还在许多俄里（verst）之外。士兵们似乎也觉得纳罕。他们向一名年轻军官说明了来意；那军官起先像是想问他们点什么，随即忍住了，准他们通过，用凝重的目光目送他们。过了铁丝网，树林忽然在他们四周合拢，仿佛一扇门在他们身后轻轻关上了。地面在他们脚下咕唧作响，树身之间的天空像一张潮湿的吸墨纸；先前只是在空气里隐隐约约的那股气味，此刻已浓浓地裹住他们，风一穿过树林，便一阵一阵扑面而来。这时已能清清楚楚听见不远处榴霰弹的声响，带着嘶嘶声，带着爆裂声；有时一声步枪响，像板球拍上击球的一声脆响，穿过树丛传来。他们分散开，像围猎里驱赶猎物的人那样拉开一条长线。「不一会儿，」特伦查德告诉我，「就只剩我一个人了。我有时听得见一声断枝或一记踉跄的脚步，可我大可以算是孤身在世界的尽头。显然团里的卫生员比我们先来过，因为有许多新起的、草草堆成的坟。到处还扔着信和明信片，都被湿气和污物浸得沉甸甸的。我捡起了其中几张——恋人写的信，姐妹写的，兄弟写的。我记得有一封信，是个男孩用幼儿体的大字写给父亲的，讲他的功课和他的操练，『因为他很快就要当兵了。』还有一封，是个姑娘写给她的恋人的，说她做了一个梦，如今她知道了，她那『亲爱的弗朗茨（Franz），她以全副灵魂爱着的人，一定会回到她身边！……我如今满有把握，我们很快就会重新在这里过上幸福日子。……』在那样一个地方，竟是这些话。」
+他们穿过树丛，大吃一惊地撞上一条有士兵驻守的战壕。这使他们吃惊，因为他们听说奥地利人还在许多俄里之外。士兵们似乎也觉得纳罕。他们向一名年轻军官说明了来意；那军官起先像是想问他们点什么，随即忍住了，准他们通过，用凝重的目光目送他们。过了铁丝网，树林忽然在他们四周合拢，仿佛一扇门在他们身后轻轻关上了。地面在他们脚下咕唧作响，树身之间的天空像一张潮湿的吸墨纸；先前只是在空气里隐隐约约的那股气味，此刻已浓浓地裹住他们，风一穿过树林，便一阵一阵扑面而来。这时已能清清楚楚听见不远处榴霰弹的声响，带着嘶嘶声，带着爆裂声；有时一声步枪响，像板球拍上击球的一声脆响，穿过树丛传来。他们分散开，像围猎里驱赶猎物的人那样拉开一条长线。「不一会儿，」特伦查德告诉我，「就只剩我一个人了。我有时听得见一声断枝或一记踉跄的脚步，可我大可以算是孤身在世界的尽头。显然团里的卫生员比我们先来过，因为有许多新起的、草草堆成的坟。到处还扔着信和明信片，都被湿气和污物浸得沉甸甸的。我捡起了其中几张——恋人写的信，姐妹写的，兄弟写的。我记得有一封信，是个男孩用幼儿体的大字写给父亲的，讲他的功课和他的操练，『因为他很快就要当兵了。』还有一封，是个姑娘写给她的恋人的，说她做了一个梦，如今她知道了，她那『亲爱的弗朗茨（Franz），她以全副灵魂爱着的人，一定会回到她身边！……我如今满有把握，我们很快就会重新在这里过上幸福日子。……』在那样一个地方，竟是这些话。」
 
 ===Original===
 As he walked alone there he felt, as I had felt before the battle of S﻿—﻿—, that he had already been there. He knew those trees, that smell, that heavy overhanging sky. Then he remembered, as I had remembered, his dream. But whereas that dream had been to me only a reflected story, with him it had lasted throughout his life. He knew every step of that first advance into the forest, the look back to the long dim white house with shadowy figures still about it, the avenue with many trees, the horses and dogs down the first grey path, then the sudden loneliness, the quiet broken only by the dripping of the trees.
@@ -2880,9 +2880,9 @@ Always that had caught him by the throat with terror, and now today he was caugh
 
 那情景向来会扼住他的咽喉，叫他恐惧；而今天，他又一次被扼住了。有什么东西在看他：他恍惚觉得能看见灌木丛后面的眼睛，听得见什么人窸窸窣窣的走动。今天他什么也听不见。倘若他的梦终究要被铸成现实，那就这样吧。那东西若要毁掉他，也就这样吧。他没有力气，没有希望，没有欲望。……
 
-「就是在那儿，」他告诉我，「在我几乎分不清什么是真、什么不是真的当口，我看见了我寻找的东西。我先注意到的是那条深灰蓝的裤子，然后是那个发白的骷髅头。空气里有一股可怕的恶臭。我喊了一声，卫生员们应了我。然后我才细看它。我从前从没见过死人。这个人，我估摸，死了大约有两个星期了。它那灰蓝的裤子和厚靴子都完好得很，一只靴筒口里还露出半截白铁小勺和几纸片。它的脸是一副龇着牙的骷髅，一些像蚂蚁似的黑色小虫正在嘴和眼窝里爬进爬出。它的外套完好，两条胳膊朝头顶外张着。我直想吐；那整个地方那么潮湿、气味那么坏，必定龌龊损人到了极点。卫生员们动手挖坑。没干活的人抽着烟卷，大家站成一群，怀着一种庄重而认真的关注望着那具尸体。有一个用几根细枝扎了个小小的木十字架。尸体旁边正好有一封信，他们拿给了我。信是这样开头的：『亲爱的海因里希（Heinrich）——你上一封信写得那么欢畅，我的沮丧已然痊愈。也许为时不远了，很快……』云云，同我读过的其他信一个样。它在那儿冲着我们龇牙，带着魔鬼似的讥诮；可它的裤子和靴子却叫人可怜，是人间的物事。人们挖好了坑，然后用脚把它翻了进去。它滚动的时候，一大片亮黄色的虫子从它的外套里涌出来，一股灰色的液体从骷髅里渗出来。我最后看见它的，是它靴筒上方白铁小勺的一线微光。……」
+「就是在那儿，」他告诉我，「在我几乎分不清什么是真、什么不是真的当口，我看见了我寻找的东西。我先注意到的是那条深灰蓝的裤子，然后是那个发白的骷髅头。空气里有一股可怕的恶臭。我喊了一声，卫生员们应了我。然后我才细看它。我从前从没见过死人。这个人，我估摸，死了大约有两个星期了。它那灰蓝的裤子和厚靴子都完好得很，一只靴筒口里还露出半截白铁小勺和几张纸片。它的脸是一副龇着牙的骷髅，一些像蚂蚁似的黑色小虫正在嘴和眼窝里爬进爬出。它的外套完好，两条胳膊朝头顶外张着。我直想吐；那整个地方那么潮湿、气味那么坏，必定龌龊损人到了极点。卫生员们动手挖坑。没干活的人抽着烟卷，大家站成一群，怀着一种庄重而认真的关注望着那具尸体。有一个用几根细枝扎了个小小的木十字架。尸体旁边正好有一封信，他们拿给了我。信是这样开头的：『亲爱的海因里希（Heinrich）——你上一封信写得那么欢畅，我的沮丧已然痊愈。也许为时不远了，很快……』云云，同我读过的其他信一个样。它在那儿冲着我们龇牙，带着魔鬼似的讥诮；可它的裤子和靴子却叫人可怜，是人间的物事。人们挖好了坑，然后用脚把它翻了进去。它滚动的时候，一大片亮黄色的虫子从它的外套里涌出来，一股灰色的液体从骷髅里渗出来。我最后看见它的，是它靴筒上方白铁小勺的一线微光。……」
 
-「那之后我们又搜了几个钟头，又找到三具尸体。都是奥地利人，同第一具一个光景。我在一场恐怖的梦里走着。我估摸，我这天本就不该来，心里还压着另一重不幸；可我竟那样愚不可及，对眼前的景象全无一点准备。我一生里，如我对你说过的，常常想到死，可我从没想过它是这副模样。此时我对死也想得不很清楚了，只想到：既然人到头来终究是这么个下场，再硬撑着去抵挡任何东西又有什么用处。我站在那里，觉得自己骨头正一寸寸酥碎，肉正从身上朽坏。我觉得仿佛自己那场愚蠢而茫然的奔逃终于被逮住了；就算我还有力气、有心窍逃出去，我也没那个念头去试了。我被一个星期的幸福愚弄了一场，只为让它被夺走，供我的仇敌作一场反讽的消遣。我对我的仇敌有一种十分确凿的知觉。你是记得的，我小时候想到的是我的叔叔——而此刻，当我在林子里走动，我能听见那老头儿的窃笑，正像旧日里他窃笑的那样，指头捻得啪啪响，鼻子一抽一抽的。……」
+「那之后我们又搜了几个钟头，又找到三具尸体。都是奥地利人，同第一具一个光景。我在一场恐怖的梦里走着。我估摸，我这天本就不该来，心里还压着另一重不幸；可我竟那样愚不可及，对眼前的景象全无一点准备。我一生里，如我对你说过的，常常想到死，可我从没想过它是这副模样。此时我对死也想得不很清楚了，只想到：既然人到头来终究是这么个下场，再硬撑着去抵挡任何东西又有什么用处。我站在那里，觉得自己骨头正一寸寸酥碎，肉正从身上朽坏。我觉得仿佛自己那场愚蠢而茫然的奔逃终于被逮住了；就算我还有力气、有心窍逃出去，我也没那个念头去试了。我被一个星期的幸福愚弄了一场，只为让它被夺走，供我的仇敌作一场反讽的消遣。我对我的仇敌有一种十分确凿的知觉。你是记得的，我小时候想到的是我的伯父——而此刻，当我在林子里走动，我能听见那老头儿的窃笑，正像旧日里他窃笑的那样，指头捻得啪啪响，鼻子一抽一抽的。……」
 
 ===Original===
 They searched the wood until late in the afternoon, trampling through the wet, peering through thickets, listening for one another’s voices, finding sometimes a trophy in the shape of an empty shrapnel case, an Austrian cap or dagger. Then, quite suddenly, a sanitar noticed that the bursting of the shrapnel was much closer than it had been during the early afternoon. It was now, indeed, very near and they could sometimes see the flash of fire between the trees.
@@ -2892,7 +2892,7 @@ They searched the wood until late in the afternoon, trampling through the wet, p
 They came to the trench and to their surprise found it absolutely deserted. Then, plunging on, they arrived at the two wagons, climbed on to one of them, leaving Trenchard alone with the driver on the other. “I tell you,” he remarked to me afterwards, “I sank into that wagon as though into my grave. I don’t know that ever before or since in my life have I felt such exhaustion. It was reaction, I suppose﻿—a miserable, wretched exhaustion that left me well enough aware that I was the most unhappy of men and simply forced me, without a protest, to accept that condition. Moreover, I had always before me the vision of the dead body. Wherever I turned there it was, grinning at me, the black flies crawling in and out of its jaws, and behind it something that said to me: ‘There! now I have shown you what I can do.﻿ ﻿… To that you’re coming.’﻿ ﻿…”
 
 ===Chinese===
-他们在林子里一直搜到午后很晚，踏着湿泥，拨看一丛丛灌木，听着彼此的呼喊相寻，有时还寻着一件战利品：一只空榴霰弹壳，一顶奥地利军帽，或一把短刀。
+他们在林子里一直搜到午后很晚，踏着湿泥，拨看一丛丛灌木，听着彼此的呼喊相寻，有时还寻着一件战利品：一只空榴霰弹壳，一顶奥地利军帽，或一把短刀。随后，一名卫生员突然注意到，榴霰弹的爆炸声比午后早些时候近得多了。此刻它确乎已近在咫尺，他们有时能看见树丛间的火光闪烁。
 
 「这事有点蹊跷，长官，」一名卫生员不安地说；他们全都望着特伦查德，仿佛他们落到这步田地全得怪他似的。紧接着，就在他们背后不远，一声怒吼似的爆裂，一颗榴霰弹在树间炸开。此后他们便掉头往回赶，彼此一句话也不说，不是奔跑，却是红着脸急急赶路，仿佛背后有什么人追着似的。
 
@@ -2964,7 +2964,7 @@ That was the true beginning of the friendship between Nikitin and Trenchard.
 ===Chinese===
 他们赶到 T——、找到我们支队的时候，我相信，他已疲惫到了深处，对自己的举动全无知觉。他后来向我讲那时发生的事，讲得离奇而混乱。显然，他找到了我们住的那所房子；那时已是凌晨一点钟。人人都睡了。似乎没有他可待的地方，他又找不着蜡烛和火柴，便又踱回到大路上去了。然后，好像是，他站在了一个深水湖旁边。「除了那湖又黑又没有尽头，我什么都记不清了。我站在那儿望着它。我看得见林子里的那些尸体，只是此刻它们正贴着水面滑行，骷髅白森森地闪着光。我还有一个混沌的印象：俄国打败了，战争结束了。而我呢，生命也彻底到了头。……我记得我是存心去想玛丽的，因为那念头痛得那么钻心。我把前一天夜里的种种，一件不落，出声地讲给自己听。随后我打定了主意，要在这湖里淹死自己。这似乎是唯一可做的事。我脱掉了上衣，然后坐进泥里，脱掉靴子。我为什么这么做，我不知道。我望着水，想到它会冷，但很快就完了，因为我不会游泳。我听见蛙声，回头望了望我们车队中间闪烁的火光，然后走下了岸。……」
 
-尼基京（Nikitin）想必已观察了他好一阵子，因为就在那一刻，他走上前来，拉住特伦查德的胳膊，把他拽了回来。尼基京亲口告诉我，那天夜里他因为睡不着，正在大路上来来回回地踱步。他对特伦查德说话时，那人显得神志恍惚、满脸迷乱，说了句什么「生命对他已经全完了，还有——死是可怕的！」
+尼基京想必已观察了他好一阵子，因为就在那一刻，他走上前来，拉住特伦查德的胳膊，把他拽了回来。尼基京亲口告诉我，那天夜里他因为睡不着，正在大路上来来回回地踱步。他对特伦查德说话时，那人显得神志恍惚、满脸迷乱，说了句什么「生命对他已经全完了，还有——死是可怕的！」
 
 尼基京用胳膊搂住他，把他带回自己的房间，在地板上给他铺了个铺，让他喝下一剂安眠药水，守着他直到他睡着。
 
@@ -2997,7 +2997,7 @@ At that moment I cursed my lameness that would prevent me from ever being a sold
 他像是纵身一下就跨过了那段距离。接着他朝我们尖声喊道：
 「我们在撤退。……我们在撤退！」他用俄国人激动起来特有的那种高亢发颤的嗓音尖叫着。「我们只剩半个钟头，奥地利人眼看就要到了！」
 打那以后，我们便被抛进一阵仓皇的忙乱里，再没有工夫讲道理、争长短。谢苗诺夫出现了，趁莫洛佐夫不在，担起了指挥。他当然丝毫不动声色，而且——如今回想起来——他一面同我们说话，一面还用一把龟甲小梳子梳理他那部浅色胡须。「是啊，半个钟头之内必须动身。很可悲……全军都在撤退。为什么，天知道。……」
-院子里腾起了团团尘土，就在我们欢欢喜喜吃过午饭的地方。帐篷不见了。伤员们重新躺上颠簸的大车，忍着伤痛与苦难，仰望一爿火热、灰暗、漠然的天空。整个驻扎期间从未露面的一个老头儿，不知打哪儿突然冒了出来，拄着一把长扫帚，怡然自得地望着我们。我们还有各自的私产要收拾。我把最后几样东西往提包里塞，随后从自己那座凄凉的小帐篷前转过身，望过田野、花园、宅子、谷仓。……可这是我们的——是**我们的**，我心里激愤地想。我们刚刚才打赢一场浴血苦战；隔着那片紫雾蒙蒙的漫长田野，阵亡俄国人的尸身仿佛纷纷立起，谴责着我们。我们为你们赢下了那片土地——如今——就这样，你们竟能抛弃我们！
+院子里腾起了团团尘土，就在我们欢欢喜喜吃过午饭的地方。帐篷不见了。伤员们重新躺上颠簸的大车，忍着伤痛与苦难，仰望一爿火热、灰暗、漠然的天空。整个驻扎期间从未露面的一个老头儿，不知打哪儿突然冒了出来，拄着一把长扫帚，怡然自得地望着我们。我们还有各自的私产要收拾。我把最后几样东西往提包里塞，随后从自己那座凄凉的小帐篷前转过身，望过田野、花园、宅子、谷仓。……可这是我们的——是*我们的*，我心里激愤地想。我们刚刚才打赢一场浴血苦战；隔着那片紫雾蒙蒙的漫长田野，阵亡俄国人的尸身仿佛纷纷立起，谴责着我们。我们为你们赢下了那片土地——如今——就这样，你们竟能抛弃我们！
 那一刻，我咒骂自己的跛足，它叫我这辈子当不成兵。那个下午，不能亲手保卫那些田野、那些河流、那些山峦，显得多么无能啊！「啊，俄罗斯，为此我要忠心侍奉你！」那天下午，这就是我们所有人心中共同的祷告。……
 
 ===Original===
@@ -3472,7 +3472,7 @@ Then her voice changed. She came across to me. We talked of unimportant things f
 
 ===Chinese===
 
-玛丽·伊万诺夫娜（Marie Ivanovna）亲自向我谈起谢苗诺夫（Semyonov）来。她找到我时，我正独自一人等着喝早茶。我们比其余的人都到得早，听得见隔壁房间里莫洛佐夫（Molozov）把水泼得满地都是，一边喊着叫他的仆人米哈伊尔（Michail）往他头上浇——「*Yestsho! Yestsho!*」——「*Yestsho! Yestsho!*」——（俄语：再来点儿！再来点儿！）
+玛丽·伊万诺夫娜亲自向我谈起谢苗诺夫来。她找到我时，我正独自一人等着喝早茶。我们比其余的人都到得早，听得见隔壁房间里莫洛佐夫把水泼得满地都是，一边喊着叫他的仆人米哈伊尔（Michail）往他头上浇——「*Yestsho! Yestsho!*」——「*Yestsho! Yestsho!*」——（俄语：再来点儿！再来点儿！）
 
 她站在门口，那神情仿佛讨厌我在场似的。
 
@@ -3480,7 +3480,7 @@ Then her voice changed. She came across to me. We talked of unimportant things f
 
 「我看得出来，」她答道。「如今人人都闲着。」
 
-随后她的语调变了。她朝我走过来。我们先闲谈了一阵无关紧要的事。然后她说：「我很幸福，德沃德（Durward）先生。……请您宽厚地看待这件事。我和阿列克谢·彼得罗维奇（Alexei Petrovitch）。……」她迟疑着。
+随后她的语调变了。她朝我走过来。我们先闲谈了一阵无关紧要的事。然后她说：「我很幸福，德沃德先生。……请您宽厚地看待这件事。我和阿列克谢·彼得罗维奇。……」她迟疑着。
 
 ===Original===
 
@@ -3500,7 +3500,7 @@ I could say nothing.
 
 我说不出话来。
 
-「您当然认为我很坏——认为我对待——约翰（John）——太狠心了——是不是？……我不向您辩白。有什么可辩白的？约翰和我根本过不到一起，*根本*。这一点您自己也一定看得出来。」
+「您当然认为我很坏——认为我对待——约翰——太狠心了——是不是？……我不向您辩白。有什么可辩白的？约翰和我根本过不到一起，*根本*。这一点您自己也一定看得出来。」
 
 ===Original===
 
@@ -3514,7 +3514,7 @@ I could say nothing.
 
 ===Chinese===
 
-「我怎么想并不相干，」我回答说。「我是特伦查德（Trenchard）的朋友，而他既不懂生活，也不懂人性。他一开头就走了岔路。要是我把他看得比您重，您得原谅我，玛丽·伊万诺夫娜。」
+「我怎么想并不相干，」我回答说。「我是特伦查德的朋友，而他既不懂生活，也不懂人性。他一开头就走了岔路。要是我把他看得比您重，您得原谅我，玛丽·伊万诺夫娜。」
 
 「是啊，」她激烈地说。「你们大家心里想的都是约翰——约翰——约翰。可要是约翰认清了我真正的为人，他就不会爱我了。而如今，我终于可以做我自己了。我是个什么样的人，对阿列克谢·彼得罗维奇来说全不相干。」
 
@@ -3534,13 +3534,13 @@ And the next thing about Trenchard was that he had got his wish, and was lying o
 
 ===Chinese===
 
-安娜·彼得罗夫娜（Anna Petrovna）打断了我们。
+安娜·彼得罗夫娜打断了我们。
 
-「又是戈加（Goga）的胃，」她不动声色地说。「他疼了一整夜。都怪昨天那些甜食。亲爱的，把那只杯子递给我。他如今只喝得了淡茶。」
+「又是戈加的胃，」她不动声色地说。「他疼了一整夜。都怪昨天那些甜食。亲爱的，把那只杯子递给我。他如今只喝得了淡茶。」
 
 唉，我到底没对玛丽·伊万诺夫娜说什么。我本来又能说什么呢？
 
-至于特伦查德，接下来的事是：他如愿以偿，又一次仰面躺在我们那种又好又朴素又不舒服的干草车里，仰望着傍晚的天空。这是他同谢苗诺夫谈话之后的那个傍晚。战事冷不防又把我们搂进了它的怀抱。此刻它正在我们右边的树林里肆虐——那是涅斯托尔河（Nestor）对岸的树林，坐落在一条支流上。现在我要直接引用他的日记了：
+至于特伦查德，接下来的事是：他如愿以偿，又一次仰面躺在我们那种又好又朴素又不舒服的干草车里，仰望着傍晚的天空。这是他同谢苗诺夫谈话之后的那个傍晚。战事冷不防又把我们搂进了它的怀抱。此刻它正在我们右边的树林里肆虐——那是涅斯托尔河对岸的树林，坐落在一条支流上。现在我要直接引用他的日记了：
 
 ===Original===
 
@@ -3550,7 +3550,7 @@ And the next thing about Trenchard was that he had got his wish, and was lying o
 
 ===Chinese===
 
-> 我们那一长列大车渡过大河时，我听得见炮声沉闷的「嘣——嘣——」和机枪「嗒嗒嗒」的响动，如今这些声音已是司空见惯的老相识了。尼基京（Nikitin）默默躺在我身旁。我们身后跟着二十辆载着卫生员（sanitar）的大车；暮色极其宁静，树林里一片李子般的紫红，河上雾气蒙蒙；除了那「嘣——嘣——」和「嗒嗒嗒」，我们大车的吱嘎声是唯一的声响……
+> 我们那一长列大车渡过大河时，我听得见炮声沉闷的「嘣——嘣——」和机枪「嗒嗒嗒」的响动，如今这些声音已是司空见惯的老相识了。尼基京默默躺在我身旁。我们身后跟着二十辆载着卫生员的大车；暮色极其宁静，树林里一片李子般的紫红，河上雾气蒙蒙；除了那「嘣——嘣——」和「嗒嗒嗒」，我们大车的吱嘎声是唯一的声响……
 
 > 我仰面躺着，想着谢苗诺夫，也想着我自己。我心里有两幅图画。一幅是谢苗诺夫坐在十字架下的石头上，带着舒坦而讥诮的傲慢仰脸望着我——谢苗诺夫，那样强壮、那样果断、那样一帆风顺。谢苗诺夫，他要什么就得到什么，想做什么就做什么，想说什么就说什么。
 
@@ -3560,7 +3560,7 @@ And the next thing about Trenchard was that he had got his wish, and was lying o
 
 ===Chinese===
 
-> 另一幅图画是我自己，是前几天夜里我随大车去尼日涅夫（Nijnieff）接伤员时的那副样子。我看见自己站在镇外一条泥泞的小巷里，倾盆大雨浇在头上。大车在那里等候，马匹不时刨着蹄子，唯一载满了人的那辆车上的伤员们呻吟着、叫喊着。榴霰弹（shrapnel）在头顶呼啸而过——有时像回声一样在远处哭泣，有时又像受伤的野兽近在咫尺地嘶叫。一队队士兵疾步从我身旁跑过，全无声息，个个低着头。大路上的什么地方，我听得见汽车噗噗地喷气、嗡嗡地响。红十字队员隔一阵便抬着伤员来到，用一种毫无人味、把人硬生生隔开的耳语问我的车上还有没有空地方。随后那身体被抬起来；有人低声吩咐着，伤员叫喊起来，接着别的伤员也跟着叫喊——然后又是凄凉的寂静，只被榴霰弹和大雨沉闷的噼啪浇打声打破。可我的眼睛盯着的却是我自己，我自己，一个可怜巴巴的身影，雨水从我身上滴下来，顺着我脖子往下淌，在我靴子底下咕唧作响。我站在那里，心里害怕。这正是我如今看出来的。自我来到这场战争，那是头一回怕得那么厉害。我在包扎室里干了一整天，或许是我身体上的疲惫所致；但不管是什么缘故，我就在那儿，一个懦夫。每有榴霰弹的威胁我就低头耸肩，每听见伤员一声叫喊——有一个人发了谵妄，唱着一支小曲——一阵战栗便顺着我的全身发抖。我想着我和医疗支队（Otriad）之间的那座桥——它多么容易被炸断！再说，万一师里被击退了，那会是怎样一场屠戮！我想回家，想睡觉，想又安全又暖和——最要紧的是安全！我眼前浮现出我今天包扎过的一些伤员——没有了脸的人，或者下巴耷拉着、缠绷带时必须用手托住的人。一个瞎了，一个疯了（他以为自己正溺在热水里），一个用双手捧着自己的胃。我看见所有这些身影在小巷里朝我围拢——我还看见森林里的死人、骷髅、苍蝇、那条结实的蓝灰色裤子……我抖得牙齿打颤——一副非常可怜的景象。
+> 另一幅图画是我自己，是前几天夜里我随大车去尼日涅夫接伤员时的那副样子。我看见自己站在镇外一条泥泞的小巷里，倾盆大雨浇在头上。大车在那里等候，马匹不时刨着蹄子，唯一载满了人的那辆车上的伤员们呻吟着、叫喊着。榴霰弹在头顶呼啸而过——有时像回声一样在远处哭泣，有时又像受伤的野兽近在咫尺地嘶叫。一队队士兵疾步从我身旁跑过，全无声息，个个低着头。大路上的什么地方，我听得见汽车噗噗地喷气、嗡嗡地响。红十字队员隔一阵便抬着伤员来到，用一种毫无人味、把人硬生生隔开的耳语问我的车上还有没有空地方。随后那身体被抬起来；有人低声吩咐着，伤员叫喊起来，接着别的伤员也跟着叫喊——然后又是凄凉的寂静，只被榴霰弹和大雨沉闷的噼啪浇打声打破。可我的眼睛盯着的却是我自己，我自己，一个可怜巴巴的身影，雨水从我身上滴下来，顺着我脖子往下淌，在我靴子底下咕唧作响。我站在那里，心里害怕。这正是我如今看出来的。自我来到这场战争，那是头一回怕得那么厉害。我在包扎室里干了一整天，或许是我身体上的疲惫所致；但不管是什么缘故，我就在那儿，一个懦夫。每有榴霰弹的威胁我就低头耸肩，每听见伤员一声叫喊——有一个人发了谵妄，唱着一支小曲——一阵战栗便顺着我的全身发抖。我想着我和医疗支队之间的那座桥——它多么容易被炸断！再说，万一师里被击退了，那会是怎样一场屠戮！我想回家，想睡觉，想又安全又暖和——最要紧的是安全！我眼前浮现出我今天包扎过的一些伤员——没有了脸的人，或者下巴耷拉着、缠绷带时必须用手托住的人。一个瞎了，一个疯了（他以为自己正溺在热水里），一个用双手捧着自己的胃。我看见所有这些身影在小巷里朝我围拢——我还看见森林里的死人、骷髅、苍蝇、那条结实的蓝灰色裤子……我抖得牙齿打颤——一副非常可怜的景象。
 
 ===Original===
 
@@ -3576,7 +3576,7 @@ And the next thing about Trenchard was that he had got his wish, and was lying o
 
 > *那么*，倘若谢苗诺夫和我非得分个高下，我就必须拿出自己最好的状态。前几天傍晚那幅小小的图画，显示我拿出最好的状态了吗？这件事呈现出的是一场更大的战斗，比单纯同谢苗诺夫的那场较量大得多。我仰面躺在大车里，心里明明白白地知道：同谢苗诺夫的战斗和同……的战斗是搅在一起的，一仗的胜负系于另一仗——森林里那些死人与玛丽·伊万诺夫娜的安危、与谢苗诺夫那种轻蔑的劫掠行径，决不只是偶然的牵连。
 
-> 唉，*那么*……谢苗诺夫和我，我和我那位死了的老叔叔，还有前几天夜里在雨中站在路上瑟瑟发抖的我自己！这一切到头来会有个什么结局呢？
+> 唉，*那么*……谢苗诺夫和我，我和我那位死了的老伯父，还有前几天夜里在雨中站在路上瑟瑟发抖的我自己！这一切到头来会有个什么结局呢？
 
 ===Original===
 
@@ -3612,7 +3612,7 @@ And the next thing about Trenchard was that he had got his wish, and was lying o
 
 > 「是啊，」我说。
 
-> 「那我很高兴。你觉得安德烈·瓦西里耶维奇（Andrey Vassilievitch）这个人怎么样？」
+> 「那我很高兴。你觉得安德烈·瓦西里耶维奇这个人怎么样？」
 
 ===Original===
 
@@ -3760,7 +3760,7 @@ And the next thing about Trenchard was that he had got his wish, and was lying o
 
 ===Chinese===
 
-> 「哦，」我说，像人在梦里说话，「有哈代，有亨利·詹姆斯，有康拉德。我在彼得格勒（Petrograd）见过康拉德的译本。还有威尔斯——」
+> 「哦，」我说，像人在梦里说话，「有哈代，有亨利·詹姆斯，有康拉德。我在彼得格勒见过康拉德的译本。还有威尔斯——」
 
 > 「威尔斯我知道。可他写的是给男孩子看的故事。……还有杰克·伦敦，不过那是美国人的。我有时喜欢读一本英国小说。你们英国的生活多么安逸。你们在炉火前喝茶，样样都舒舒服服。在俄国，我们不懂什么叫舒适。」
 
@@ -3796,7 +3796,7 @@ And the next thing about Trenchard was that he had got his wish, and was lying o
 
 ===Chinese===
 
-> 我有一种奇异的窒息感，仿佛自己在一口井的井底，一口又黑又潮的井，天上的星星远在许多英里之外。带着一种近乎讥诮的感伤，家里波尔切斯特（Polchester）那间客厅的图景浮上我心头：钢琴立着的那个角落，琴后一只难看的铜盆里栽着一棵棕榈，门边一张桌上摆着一只印第安铜盘和一本带镀金搭扣的厚相册，壁炉上方挂着「基督受鞭笞」的画，夏天那幅画底下立着一架绿绸屏风。
+> 我有一种奇异的窒息感，仿佛自己在一口井的井底，一口又黑又潮的井，天上的星星远在许多英里之外。带着一种近乎讥诮的感伤，家里波尔切斯特那间客厅的图景浮上我心头：钢琴立着的那个角落，琴后一只难看的铜盆里栽着一棵棕榈，门边一张桌上摆着一只印度铜盘和一本带镀金搭扣的厚相册，壁炉上方挂着「基督受鞭笞」的画，夏天那幅画底下立着一架绿绸屏风。
 
 ===Original===
 
@@ -3900,7 +3900,7 @@ And the next thing about Trenchard was that he had got his wish, and was lying o
 
 ===Chinese===
 
-> 我洗了手，走出去。空气像凉水一样爱抚我的额头；后头的小花园里飘来花香；月光在荒地上是一片蓝。八名卫生员整装待发。他们带队的药剂医士（Feldsher）见了我，我看，似乎并不十分高兴，不过我这人常常蠢兮兮地神经过敏；谁也没说什么，我们就出发了。我们抬着两副担架，还有一名战壕里来的士兵给我们带路。
+> 我洗了手，走出去。空气像凉水一样爱抚我的额头；后头的小花园里飘来花香；月光在荒地上是一片蓝。八名卫生员整装待发。他们带队的药剂医士见了我，我看，似乎并不十分高兴，不过我这人常常蠢兮兮地神经过敏；谁也没说什么，我们就出发了。我们抬着两副担架，还有一名战壕里来的士兵给我们带路。
 
 > 我看得出这些人心里不痛快。我听见其中一个跟另一个嘀咕，说不该这会儿就派他们出来；该等进攻结束再说……「还有这满月。……谁见过这样的月亮？」
 
@@ -4020,7 +4020,7 @@ And the next thing about Trenchard was that he had got his wish, and was lying o
 
 ===Chinese===
 
-> 我们穿过月光照亮田野，有一小会儿四下里一片寂静，仿佛满场的看客都屏住呼吸望着我们。田野那一边是几座农舍，一座小小村落的边缘。就在这些农舍旁边，我们跌进了一个光怪陆离的世界。那座小村子从前想必是个可爱的地方，带着它的花园偎依在小山下的河边。此刻它似乎在炮声里摇晃、震颤。所有那些空地都在月光下白得像大理石，而这些空地上又是彻底的寂静和空无。这地方看似空无一人——然而每一处阴影里、农舍水井下一长溜一长溜的地方、树旁或废墟边一小堆一小堆的人群里，都有眼睛在瞪视，火枪的幽光在闪亮，一小点一小点的光，从这面墙跳到那面墙。到处是身体、腿、靴子、胳膊、脑袋，冷不丁一顶军帽，冷不丁一根手指，冷不丁一股滚烫喷涌的呼吸。这一切之上笼着那种地狱般的喧嚣，却又没有半点人声。梦中之梦的真正噩梦。一片片开阔的银色空地，一座座花木繁茂的小花园，高悬的月亮和繁星满天的穹庐，不见一个活人——然而到处都是窥伺者。「往农舍窗前那小块草皮上跨一步，你就是死人」——月光这样说。泥土里面藏着人，不在战壕里，而是在一个个坑里——我一脚踩在一蓬头发上，有个低低的声音咒骂了我。我想，到这时，我已被自己的这场奇遇弄得有点谵妄了。我知道，我此刻已分辨不出任何单独的声响——炮弹和子弹都不见了，取而代之的是耳语、尖叫、胜利的呐喊和一阵阵大笑。有合唱的歌，什么地方的矿工在地底下锤打，什么地方海上起了风暴，浪头砸在礁石上，风穿过桅索尖啸，什么地方有谁把一件件沉重的家具摔得漫不经心，气得我直咒骂他——而始终有这一小块一小块的月光，正因为遭了禁，才那么诱人……
+> 我们穿过月光照亮的田野，有一小会儿四下里一片寂静，仿佛满场的看客都屏住呼吸望着我们。田野那一边是几座农舍，一座小小村落的边缘。就在这些农舍旁边，我们跌进了一个光怪陆离的世界。那座小村子从前想必是个可爱的地方，带着它的花园偎依在小山下的河边。此刻它似乎在炮声里摇晃、震颤。所有那些空地都在月光下白得像大理石，而这些空地上又是彻底的寂静和空无。这地方看似空无一人——然而每一处阴影里、农舍水井下一长溜一长溜的地方、树旁或废墟边一小堆一小堆的人群里，都有眼睛在瞪视，火枪的幽光在闪亮，一小点一小点的光，从这面墙跳到那面墙。到处是身体、腿、靴子、胳膊、脑袋，冷不丁一顶军帽，冷不丁一根手指，冷不丁一股滚烫喷涌的呼吸。这一切之上笼着那种地狱般的喧嚣，却又没有半点人声。梦中之梦的真正噩梦。一片片开阔的银色空地，一座座花木繁茂的小花园，高悬的月亮和繁星满天的穹庐，不见一个活人——然而到处都是窥伺者。「往农舍窗前那小块草皮上跨一步，你就是死人」——月光这样说。泥土里面藏着人，不在战壕里，而是在一个个坑里——我一脚踩在一蓬头发上，有个低低的声音咒骂了我。我想，到这时，我已被自己的这场奇遇弄得有点谵妄了。我知道，我此刻已分辨不出任何单独的声响——炮弹和子弹都不见了，取而代之的是耳语、尖叫、胜利的呐喊和一阵阵大笑。有合唱的歌，什么地方的矿工在地底下锤打，什么地方海上起了风暴，浪头砸在礁石上，风穿过桅索尖啸，什么地方有谁把一件件沉重的家具摔得漫不经心，气得我直咒骂他——而始终有这一小块一小块的月光，正因为遭了禁，才那么诱人……
 
 ===Original===
 
@@ -4090,7 +4090,7 @@ And the next thing about Trenchard was that he had got his wish, and was lying o
 
 ===Chinese===
 
-> 「两个人抬太沉了，」他说。「他是个大块头，」说着望了望那士兵。这时不知什么地方，显然不远，步枪打得正热。噼啪声在空气里迸溅着火花，仿佛人正活在一个电全跑光了的世界里。别的炮火似乎已抽远了，我们面前的*嘭——嘭——嘭*是从山上传来的回声……
+> 「两个人抬太沉了，」他说。「他是个大块头，」说着望了望那士兵。这时不知什么地方，显然不远，步枪打得正热。噼啪声在空气里迸溅着火花，仿佛人正活在一个电流四处流窜的世界里。别的炮火似乎已抽远了，我们面前的*嘭——嘭——嘭*是从山上传来的回声……
 
 > 我们抬起担架，上路了。幸亏河边的这段难走的路是在行程一开头走掉的。我不知道我们是怎么走过来的，从那条没完没了的腿的长列上跨过去，每横挪一步，担架就朝左边一歪，眼看要把我们掀进河里。地面又那么滑，靴子根本咬不住地。担架上的人在说梦话，发出一种在两个音上来回的、不停歇的摇篮曲似的小声音——「呐……呐！呐……呐！呐……呐！」
 
@@ -4480,7 +4480,7 @@ He looked at her, and then with a gentleness and courtesy that I had never seen 
 
 「是的……我爱你。」她郑重地回答，「至少，我身上有一部分在爱。」
 
-「要不了多久，就整全是你了。」他答道。
+「要不了多久，就会是全部的你了。」他答道。
 
 ===Original===
 “If there’s time enough,” she replied.
@@ -4616,7 +4616,7 @@ He was shaking with anger, his head trembling and his hands quivering﻿—it wa
 
 「常听人说，认识她的人个个都爱她。」我说。
 
-「啊！这个您也听说了。……他们当然会谈起她。她永远不会被人忘记。」他的眼睛高兴得发亮。「是的，人人都爱她。我自己爱她，爱得无论什么都改变不了。可为什么？……我说不上来——除非是因为，她是我认识的唯一一个并不希望我变成另一种人的人。在她面前，我可以做我自己，并且知道她依然看重我。……我不想在您面前装假，伊万·安德烈耶维奇，装作自以为是个体面人物。」他接着往下说，「我从来不这样认为。我年纪很轻的时候，羡慕过高个子的男人、英俊的男人、还有那些不用想一想就知道最该做什么的男人。我一向心里明白，人们到我这里来，只为我拿得出来的东西，而我也装出一副满不在乎的样子。有一回，我家里来了一位英国商人做客。他待我十分殷勤客气——后来我却碰巧听见他说：『啊，安德烈·瓦西里耶维奇！一个俗气的小势利鬼！』我也许就是那样的人——我不知道——我们都是上帝乐意造就的样子。可我也有过情妇，有过朋友、熟人。他们看不起我。他们总是抛下我，奔着更体面的人去。人们说，我们俄国人太在乎别人怎么看我们——可是，当你自己家里的人们——你的朋友们——当面说出这种话来。……」
+「啊！这个您也听说了。……他们当然会谈起她。她永远不会被人忘记。」他的眼睛高兴得发亮。「是的，人人都爱她。我自己爱她，爱得无论什么都改变不了。可为什么？……我说不上来——除非是因为，她是我认识的唯一一个并不希望我变成另一种人的人。在她面前，我可以做我自己，并且知道她依然看重我。……我不想在您面前装假，伊万·安德烈耶维奇，装作自以为是个体面人物。」他接着往下说，「我从来不这样认为。我年纪很轻的时候，羡慕过高个子的男人、英俊的男人、还有那些不用想一想就知道最该做什么的男人。我一向心里明白，人们到我这里来，只为我拿得出来的东西，而我也装出一副满不在乎的样子。有一回，我家里来了一位英国商人做客。他待我十分殷勤客气——后来我却碰巧听见他说：『啊，安德烈·瓦西里耶维奇！一个俗气的小势利鬼！』我也许就是那样的人——我不知道——我们都是上帝乐意造就的样子。可我也有过情妇，有过朋友、熟人。他们看不起我。他们总是抛下我，奔着更体面的人去。人们说，我们俄国人太在乎别人怎么看我们——可是，当你自己家里的人们——你的朋友们——说出这种话来。……」
 
 ===Original===
 He broke off, then, smiling, continued:
@@ -4630,7 +4630,7 @@ He paused again, put his hand on my knee, then spoke, looking very serious with 
 
 「我的妻子来了。我这个人身上，就这样原封不动，偏偏有一样东西让她看中。她并没有热烈地爱我，可她真心爱我，因为她看出我需要爱。她看人，永远只看他们的本来面目。……而我懂。我从一开始就确切地懂得，我在她心里是什么。……」
 
-「我有一位朋友，伊万·安德烈耶维奇。是个出色的人物。……他爱我的妻子，我的妻子也爱他。他不俗气。他趣味高雅，人又英俊又聪明。我能怎么办呢？我知道我的妻子爱他，而她必须是幸福的。我知道我欠她一切，因为她为我做过的一切。我成全了他们的爱情。……整整五年，我一心盼他们好。您以为这对我容易吗？我受尽了苦，伊万·安德烈耶维奇，受的是地狱里的酷刑。我嫉妒过，上帝饶恕我！嫉妒得多么厉害啊！有时我一个人在房间里哭上一整夜——这可不是什么体面事。可我还能怎么做呢？她给他的，是她永远不能给我的。她爱他，爱得炽烈——对我，她只有好心女人待穷苦人的那份仁慈。我也许傻。我竭力学他们的样子，学他们的趣味、他们从容不迫的品鉴……我当然失败了。我一下子能变出个什么来呢？人从一开头，就是上帝乐意造就的样子。啊！那五年，我多么不幸啊！我盼他死，盼过又咒骂自己竟盼这个。然而我知道，我拥有一样他没有的东西。我比他更需要她，这一点她也知道。她于他的魅力，也许会随着岁月消褪。他是个多情的人，爱过许多女人。于我呢，她知道得清清楚楚，这永远不会消逝。」
+他又顿了顿，把手放在我的膝盖上，随后开了口，神情极其严肃，他那副滑稽的小鼻子和小嘴活像贵宾犬的鼻子和嘴。「我有一位朋友，伊万·安德烈耶维奇。是个出色的人物。……他爱我的妻子，我的妻子也爱他。他不俗气。他趣味高雅，人又英俊又聪明。我能怎么办呢？我知道我的妻子爱他，而她必须是幸福的。我知道我欠她一切，因为她为我做过的一切。我成全了他们的爱情。……整整五年，我一心盼他们好。您以为这对我容易吗？我受尽了苦，伊万·安德烈耶维奇，受的是地狱里的酷刑。我嫉妒过，上帝饶恕我！嫉妒得多么厉害啊！有时我一个人在房间里哭上一整夜——这可不是什么体面事。可我还能怎么做呢？她给他的，是她永远不能给我的。她爱他，爱得炽烈——对我，她只有好心女人待穷苦人的那份仁慈。我也许傻。我竭力学他们的样子，学他们的趣味、他们从容不迫的品鉴……我当然失败了。我一下子能变出个什么来呢？人从一开头，就是上帝乐意造就的样子。啊！那五年，我多么不幸啊！我盼他死，盼过又咒骂自己竟盼这个。然而我知道，我拥有一样他没有的东西。我比他更需要她，这一点她也知道。她于他的魅力，也许会随着岁月消褪。他是个多情的人，爱过许多女人。于我呢，她知道得清清楚楚，这永远不会消逝。」
 
 ===Original===
 “She died. For a time I was like a dead man. And she was not enough with me. I talked to her friends, but they had not known her﻿—not as she was. Only one had known her and he was the friend whom she had loved.
@@ -4669,7 +4669,7 @@ Over the wall a long row of interested Galician peasants and soldiers passing in
 
 ===Chinese===
 
-我头一回进入 S—— 森林，是 7 月 23 日。我记得，当时并没有把这件事特别放在心上。我同安娜·彼得罗夫娜（Anna Petrovna）一起到森林边上的霍乱村去了一趟，还记得我们匆匆赶了回来，因为那天晚上要庆祝我们医疗支队（Otriad）头六个月工作的圆满结束。关于我怎样走进森林，我一点儿也记不得了；我想，它在我眼里想必只是一片再寻常不过的森林罢了。倒是那天晚上的欢庆，我记得清清楚楚。我记得那是极可爱的夏日天气，不算太热，河上阵阵微风拂来，四面的绿意在身边闪闪发亮，带着流光颤动的水色。我们屋子外的小花园里临时搭起一张桌子，桌上供着一幅镀金的大圣像，一瓶花插在一只难看的紫色罐子里，还有两支高高的蜡烛，烛火在日光里显得单薄而不真实。神父站在那里，是个仪表堂堂的壮硕汉子，黑须长长的，头发披散到肩下，穿着金紫二色的绸衣，摇着香炉，用高亢的俄国男高音单调地诵着祷文，一只眼睛盯着卫生员（sanitar）们组成的唱诗班，一只眼睛盯着被风吹拂的蜡烛，而那微风，同时还在他那华美的金绸衣裾上大开玩笑，全无敬意。会众分作三群。第一群——两位将军、两位上校、四五名其他军官、护士们（K—— 护士不住地躬身画十字；安娜·彼得罗夫娜的心思显然在花园里一棵树后正炖着的晚饭上；玛丽·伊万诺夫娜（Marie Ivanovna）显得又可爱、又快活、又善良），还有我们自己——莫洛佐夫（Molozov）一副官派，谢苗诺夫（Semyonov）满脸讥诮，尼基京（Nikitin）神游梦里，安德烈·瓦西里耶维奇（Andrey Vassilievitch）忙着收拾他漂亮的军装，特伦查德（Trenchard）（忘了佩剑，蓝手绢从口袋里耷拉出来）全神贯注于仪式，我呢，心里想着特伦查德，还有戈加（Goga）——以及其余众人。第二群是唱歌的卫生员，约有十来个，个个壮实健康，唱得像俄国人那样浑然忘我，眼前一片欢腾的幸福；一个滑稽的小个子，戴眼镜、山羊尖胡，从前当过小学教师，如今做了卫生员，正用一根瘦骨嶙峋的长手指替他们指挥——他们应答的诵唱精准和谐，分毫不差。第三群是其余的卫生员，那是天底下最奇特的一堆面孔，粗野、狂悍而带东方气息：有鞑靼人，有立陶宛人，有蒙古人；有的温厚，近于北国；有的冷峻，近于西土；有的来自小俄罗斯，快活而有人情味；有的来自高加索，魁伟而凶悍；有的来自阿尔汉格尔斯克，矮小得像冻僵了似的；还有一两个来自彼得格勒和莫斯科，文明而自命不凡——*而且*——无趣得很。
+我头一回进入 S—— 森林，是 7 月 23 日。我记得，当时并没有把这件事特别放在心上。我同安娜·彼得罗夫娜一起到森林边上的霍乱村去了一趟，还记得我们匆匆赶了回来，因为那天晚上要庆祝我们医疗支队头六个月工作的圆满结束。关于我怎样走进森林，我一点儿也记不得了；我想，它在我眼里想必只是一片再寻常不过的森林罢了。倒是那天晚上的欢庆，我记得清清楚楚。我记得那是极可爱的夏日天气，不算太热，河上阵阵微风拂来，四面的绿意在身边闪闪发亮，带着流光颤动的水色。我们屋子外的小花园里临时搭起一张桌子，桌上供着一幅镀金的大圣像，一瓶花插在一只难看的紫色罐子里，还有两支高高的蜡烛，烛火在日光里显得单薄而不真实。神父站在那里，是个仪表堂堂的壮硕汉子，黑须长长的，头发披散到肩下，穿着金紫二色的绸衣，摇着香炉，用高亢的俄国男高音单调地诵着祷文，一只眼睛盯着卫生员们组成的唱诗班，一只眼睛盯着被风吹拂的蜡烛，而那微风，同时还在他那华美的金绸衣裾上大开玩笑，全无敬意。会众分作三群。第一群——两位将军、两位上校、四五名其他军官、护士们（K——修女不住地躬身画十字；安娜·彼得罗夫娜的心思显然在花园里一棵树后正炖着的晚饭上；玛丽·伊万诺夫娜显得又可爱、又快活、又善良），还有我们自己——莫洛佐夫一副官派，谢苗诺夫满脸讥诮，尼基京神游梦里，安德烈·瓦西里耶维奇忙着收拾他漂亮的军装，特伦查德（忘了佩剑，蓝手绢从口袋里耷拉出来）全神贯注于仪式，我呢，心里想着特伦查德，还有戈加——以及其余众人。第二群是唱歌的卫生员，约有十来个，个个壮实健康，唱得像俄国人那样浑然忘我，眼前一片欢腾的幸福；一个滑稽的小个子，戴眼镜、山羊尖胡，从前当过小学教师，如今做了卫生员，正用一根瘦骨嶙峋的长手指替他们指挥——他们应答的诵唱精准和谐，分毫不差。第三群是其余的卫生员，那是天底下最奇特的一堆面孔，粗野、狂悍而带东方气息：有鞑靼人，有立陶宛人，有蒙古人；有的温厚，近于北国；有的冷峻，近于西土；有的来自小俄罗斯，快活而有人情味；有的来自高加索，魁伟而凶悍；有的来自阿尔汉格尔斯克，矮小得像冻僵了似的；还有一两个来自彼得格勒和莫斯科，文明而自命不凡——*而且*——无趣得很。
 
 墙外，一长列看热闹的加利西亚农民和士兵，乘着大车或骑着马络绎经过。望见圣像、神父和飘摇的烛火，听见歌声，他们便摘下帽子，画个十字，有那么一瞬间，他们的眼神变得迷离、温和、忘乎所以；随后帽子重新扣上，又回身掉转马头，一路咒骂着把它们赶上坡去，同加利西亚的婆娘们逗趣打诨，重又深深沉回日常营生里去。
 
@@ -4680,7 +4680,7 @@ It was a very happy and innocent evening. For extracting the utmost happiness po
 
 ===Chinese===
 
-礼拜结束了。神父转向我们，金色的十字架高高举起，我们一个接一个走上前去：将军们、上校们、尉官们、护士们、谢苗诺夫、尼基京、戈加，然后是唱诗班，然后是卫生员们，连驼背的阿廖沙（Alesha）也在内——最脏的活计总是派给他干，他也只算得半个人。我们一个接一个吻过十字架，蜡烛吹灭了，圣像折起来收进一只纸板匣，人家把我们引见给将军们，众人寒暄交谈，星星和月亮出来了，「瞧那样子，仿佛是径直从涅斯托尔（Nestor）河的怀抱里吹上来的……」
+礼拜结束了。神父转向我们，金色的十字架高高举起，我们一个接一个走上前去：将军们、上校们、尉官们、护士们、谢苗诺夫、尼基京、戈加，然后是唱诗班，然后是卫生员们，连驼背的阿廖沙（Alesha）也在内——最脏的活计总是派给他干，他也只算得半个人。我们一个接一个吻过十字架，蜡烛吹灭了，圣像折起来收进一只纸板匣，人家把我们引见给将军们，众人寒暄交谈，星星和月亮出来了，「瞧那样子，仿佛是径直从涅斯托尔河的怀抱里吹上来的……」
 
 那是一个极快活、极单纯的夜晚。若论从最简单的材料里榨取出最大限度的幸福，俄国人确乎天下无双。我们的将军们和上校们那天晚上多么尽兴啊！花园里两块石头之间做出了一顿了不起的晚餐——乳猪、童子鸡、罗宋汤——汤品中最奢靡的一样——还有冰激凌——是的，还有冰激凌。然后是致辞，是一杯又一杯、许许多多杯的茶，是草莓酱和樱桃酱，是饼干和香烟。我们大家都非常、非常快活……
 
@@ -4721,7 +4721,7 @@ I have not wished during the progress of this book, which is the history of the 
 
 然而真正压倒我的，是他们那种奇幻色彩，那种染了色似的、叫人难以置信的不真实。那座建筑黑黢黢、歪歪扭扭地顶着坚硬的蓝天，在我们身后昂起头来，像一头心怀恶意的怪物。我们面前是这一群人，一袭袭破烂褪色的猩红、明黄、宝蓝的布片；男人们长着大鼻子、深眼窝、尖下巴、瘦长的手；女人们一张张脸硬邦邦、亮堂堂、死气沉沉；小孩子们的眼睛又害怕又冷漠，饿得发了狂。这一整群人在我们面前摇摇荡荡，墙外炮声咕哝着，送葬圣歌那细细的一线哀声像水一样从我们脚底下渗流过去……我把目光从他们身上移到谢苗诺夫和玛丽·伊万诺夫娜身上：他们穿着白色的罩衣，在肉食灶和大面包篮边忙碌着，在他们的爱情、他们的成功、他们的奋斗里容光焕发；这天早晨，他们俩都信心十足，仿佛生命的火焰就攥在他们手里，随他们高兴怎么处置。
 
-在这部书的进程中——它记的是别人的经历史，而不是我自己的——我本不愿着力强调我个人的历史；在这里我只想说一句：凡是被一种要陪伴终生的疾病或累赘压着的人，必定知道有些时刻，这重障碍会像魔鬼狞笑的脸一样朝他扑上来——那是一些叫人绝望的、狰狞的时刻！我说过，乘车赶路的当儿，我曾怀着笃定而快活的同乐之情，分享着身边那几个人的欢喜……可此刻，当我们站在那里给那一群稻草人分发吃食时，对我自己这条瘸腿的一阵突然的恐怖，一种突然的省悟——我与其说属于我另一侧那两个志得意满的身影，不如说属于那一伙凄惨、患病、饥饿的流亡者——把我压倒、把我击溃了。我低下了头；我感到一种羞耻、一种屈辱，仿佛我本该爬进什么阴影里躲藏起来……若不是后来回想起来，那一刻在我眼里成了一个凶兆，我原是不愿提它的。毕竟，生活并不总是归胜利者所有！……
+在这部书的进程中——它记的是别人的经历，而不是我自己的——我本不愿着力强调我个人的历史；在这里我只想说一句：凡是被一种要陪伴终生的疾病或累赘压着的人，必定知道有些时刻，这重障碍会像魔鬼狞笑的脸一样朝他扑上来——那是一些叫人绝望的、狰狞的时刻！我说过，乘车赶路的当儿，我曾怀着笃定而快活的同乐之情，分享着身边那几个人的欢喜……可此刻，当我们站在那里给那一群稻草人分发吃食时，对我自己这条瘸腿的一阵突然的恐怖，一种突然的省悟——我与其说属于我另一侧那两个志得意满的身影，不如说属于那一伙凄惨、患病、饥饿的流亡者——把我压倒、把我击溃了。我低下了头；我感到一种羞耻、一种屈辱，仿佛我本该爬进什么阴影里躲藏起来……若不是后来回想起来，那一刻在我眼里成了一个凶兆，我原是不愿提它的。毕竟，生活并不总是归胜利者所有！……
 
 ===Original===
 
@@ -4787,11 +4787,11 @@ How honest and straight and true with her impulses, her enthusiasms, her rebelli
 
 「不怎么疼，」我答道。
 
-「到这儿来，坐我旁边。」她在沙发上给我让出地方。「伊万·安德烈耶维奇（Ivan Andreievitch），你会永远做我的朋友吗？」
+「到这儿来，坐我旁边。」她在沙发上给我让出地方。「伊万·安德烈耶维奇，你会永远做我的朋友吗？」
 
 「永远，」我答道。
 
-「我相信你会的。我有点怕你，可我想，除了约翰（John），同你做朋友胜过同任何人。我的运气多好啊！两个英国人做我的朋友！你们可不像俄——俄国人那样变来变去！你们觉得我错了会生我的气，可那样我倒能信你们。我知道你们会对我说真话。」
+「我相信你会的。我有点怕你，可我想，除了约翰，同你做朋友胜过同任何人。我的运气多好啊！两个英国人做我的朋友！你们可不像俄——俄国人那样变来变去！你们觉得我错了会生我的气，可那样我倒能信你们。我知道你们会对我说真话。」
 
 ===Original===
 
@@ -4801,7 +4801,7 @@ I had an uneasy suspicion that perhaps she knew as little about Semyonov as she 
 
 ===Chinese===
 
-「也许吧，」我缓缓地说，「阿列克谢·彼得罗维奇（Alexei Petrovitch）可未必愿意我做你的朋友！」
+「也许吧，」我缓缓地说，「阿列克谢·彼得罗维奇可未必愿意我做你的朋友！」
 
 「阿列克谢？」她笑着说。「哦，多谢你费心，我自己的朋友自己挑。这永远是我自己的事。」
 
@@ -4875,7 +4875,7 @@ As I walked along the little paths through a tangle of wood and green that might
 
 ===Chinese===
 
-他们把我留下之后，我觉得非常孤单。房子寂静而荒凉，我取出一本随身带来的书——弗朗索瓦·雅姆（François Jammes）的《报春花的哀悼》（*Le Deuil des Primeveres*）。这是我头一回到战争里来时养成的习惯：不论出去办什么事，口袋里总要揣一本书；等待的时辰那么多、那么漫长磨人，神经绷得紧紧的，而一本书——安静、真实、超然于一切战争和一切战争的传闻之外——是一件顶要紧的必需品。《项狄传》（*Tristram Shandy*）之于我，是在尼日涅夫（Nijnieff）附近挨炮击的那一回；《红手套》（*Red-Gauntlet*）之于我，是在一个可怕的早晨，那天我们全支队都在琢磨，不等天黑我们会不会当俘虏——什么事也做不得，只能坐着干等！于是我带着雅姆先生到花园里去了。
+他们把我留下之后，我觉得非常孤单。房子寂静而荒凉，我取出一本随身带来的书——弗朗索瓦·雅姆（François Jammes）的《报春花的哀悼》（*Le Deuil des Primeveres*）。这是我头一回到战争里来时养成的习惯：不论出去办什么事，口袋里总要揣一本书；等待的时辰那么多、那么漫长磨人，神经绷得紧紧的，而一本书——安静、真实、超然于一切战争和一切战争的传闻之外——是一件顶要紧的必需品。《项狄传》（*Tristram Shandy*）之于我，是在尼日涅夫附近挨炮击的那一回；《红手套》（*Red-Gauntlet*）之于我，是在一个可怕的早晨，那天我们全支队都在琢磨，不等天黑我们会不会当俘虏——什么事也做不得，只能坐着干等！于是我带着雅姆先生到花园里去了。
 
 我顺着小径走去，穿过一片树木与绿意的纠结，那地方尽可以充当睡美人的花园；我不时听见一种声响，像飞鸟掠空，又像电报线突然的*嗡鸣*。奥地利人在自娱自乐；有时一颗子弹擦过一棵树，有时你会看见一片叶子蓦地脱开，在空中悠悠悬了一瞬，随即打着旋儿慢慢落到地上。除了这声响，花园紧锁在夏日午后温暖的静谧里。我寻到一小片被人遗忘的、其乐陶陶的果园，老苹果树虬结多瘤，深草起伏如浪。我便在这里仰面躺下，望着叶隙间漏下的金色，浸透在那一日的沉滞与困倦里，懒懒地沉入睡眠，浮起，又沉下，仿佛睡在吊床里让人摇着。我又回到了英国——不时传来一声脆响，同英国村子里夏日午后的那种声音一模一样，那时附近的田野上正有人打板球——自己则在花园里闲适自在，半睡半醒地幻想着空中楼阁，球板击球的脆响，屋顶上几只鸽子的咕咕声……又是那声清脆悦耳的响，又是一只飞鸟从头顶掠过，又是一阵叶子的窸窣在脑后……快要用茶了，有草莓和奶油，有人来唤你去打网球，然后信步穿过凉而幽暗的屋子，上老楼梯，沿窄过道回到自己房里，慢慢地、快快活活地换上法兰绒衣裳——敞开的窗外，还听得见远处田野上球板击球的声音……
 
@@ -5005,7 +5005,8 @@ That brought tranquillity back to me. I found another poem﻿—his “Amsterdam
 > 鲁滨逊·克鲁索曾路过阿姆斯特丹
 > （至少我相信他路过），在他
 > 从那绿荫青翠、结着鲜椰子的岛归来的途中。
-> 当他望见这座城挂着沉重门锤的巨门闪闪发亮，他该是怎样地心潮激荡！……
+> 当他望见那闪闪发亮的景象，该是怎样心潮激荡——
+> 这座城池那挂着沉重门锤的巨门！……
 > 他可曾好奇地张望那些夹层阁楼，
 > 那些伙计们誊写账簿的地方？
 > 他可曾心里一酸，想哭，当他重新想起
@@ -5095,7 +5096,7 @@ I remember very little of our return to Mittövo. We borrowed a cart upon which 
 
 「多谢您费心，」他彬彬有礼地说。随后，出于一种共同的本能，我们彼此没说一句话，全都走出屋子，把谢苗诺夫独自留在那里。
 
-回米托沃（Mittövo）的一路，我记得的很少。我们借来一辆大车，把遗体安放在上面。我同谢苗诺夫一起坐在马车里。我记得，我生怕他突然疯了。在当时那似乎全然可能：他那样安静，那样一动不动，呼吸都几乎没有了。我把全部心思都凝在这一件事上。我的手搭在他的手臂上；我记得，隔着袖子觉出那手臂那样粗壮有力，不知怎么使我安了些心。他一次也没有看我。
+回米托沃的一路，我记得的很少。我们借来一辆大车，把遗体安放在上面。我同谢苗诺夫一起坐在马车里。我记得，我生怕他突然疯了。在当时那似乎全然可能：他那样安静，那样一动不动，呼吸都几乎没有了。我把全部心思都凝在这一件事上。我的手搭在他的手臂上；我记得，隔着袖子觉出那手臂那样粗壮有力，不知怎么使我安了些心。他一次也没有看我。
 
 ===Original===
 
@@ -5129,7 +5130,7 @@ I felt desperately, as a man runs when he is afraid, that I must be alone. I sli
 
 我拼命地觉得——像人害怕时拔腿就跑那样地觉得——我必须独自待着。我溜进了从门厅通出去的那条过道。过道里黑极了，我正用双手摸索着方向，一个人端着蜡烛拐过弯来。是特伦查德。他把蜡烛高高举起，照着看我。
 
-「喂，德沃德（Durward），」他喊道。「你回来了。这一趟怎么样？……」
+「喂，德沃德，」他喊道。「你回来了。这一趟怎么样？……」
 
 ===Original===
 
@@ -5161,9 +5162,9 @@ I am waiting now for the return of my opportunity.
 
 如今我面临一个非常严重的困难。在战争这桩关乎生活与性情的整个勾当里，再没有比这更奇怪的事了：一种原本浓烈至极的氛围，竟会只随着一两步的推进或退却，便消散了，闭拢了，向那个片刻之前还洞穿了它的灵魂，摆出一副全然盲然的正面。这就好比人初次探访了一座房子。房子的内部有着最引人入胜、独一无二的意趣。其中显现的美与恐怖，现实得那样锋利，使人相信自己的一生已因目睹它们而永远改变。可人一走出那扇门，随手把它带上，跨进外面的世界，回头一望，眼前只剩一堵厚厚的冷墙——窗户死气沉沉，没有一点声响，只有一片温吞、沉闷、毫无表情的空旷。而且这堵沉闷的墙，几乎顷刻之间就说服了你：方才所见的一切都是不可信的。没有什么美，也没有什么恐怖。……日常生活把人重新围拢起来，琐屑之物恢复了旧日的重要，人不再相信荒诞的梦。
 
-我相信，凡有过战争阅历的人都会承认这是实情。我自己早就领教过类似的滋味，也曾诧异于仅仅跨过一两俄里（verst），旧日的生活便能重新把人裹住。在S——战役之中，在战役过后的那些日子里，在大撤退（the Retreat）的某些时刻，我都领教过——那时我们会突然有半个钟头又说又笑、无忧无虑，仿佛身在彼得格勒（Petrograd）。
+我相信，凡有过战争阅历的人都会承认这是实情。我自己早就领教过类似的滋味，也曾诧异于仅仅跨过一两俄里，旧日的生活便能重新把人裹住。在S——战役之中，在战役过后的那些日子里，在大撤退的某些时刻，我都领教过——那时我们会突然有半个钟头又说又笑、无忧无虑，仿佛身在彼得格勒。
 
-因此，当我回望我要如今如实记述其历史的这几个星期时，我怕的是我自己。我想给出的无非是事实，然而那某种比事实*更*多的东西，却是头等紧要的，也的确是唯一紧要的东西。况且我最不愿给人的印象，就是战争是一桩*歇斯底里*的勾当。我相信，在S——森林里接连度过的那些日子——尼基京（Nikitin）、谢苗诺夫（Semyonov）、安德烈·瓦西里耶维奇（Andrey Vassilievitch）、特伦查德（Trenchard）和我本人的那段经历——本可能落在任何人头上，也必定落在过许多别人头上；只是从我如今所站的这一凉爽而安全的根基上望回去，它免不了显得异乎寻常，甚至显得夸张。而夸张，我确实知道，它并不。然而这种生活——如此有条不紊，如此纪律严明，如此合乎理性——与**那种**生活——它们在哪里交会？……我只透进去一小段路；我的朋友们却透进了最深处……又因为我被留在了外面，我便成了唯一可能的记述者：一个只能提供种种征象、种种瞬间、透过一扇正在关拢的门所见的一瞥的记述者。……
+因此，当我回望如今要如实记述的这几个星期时，我怕的是我自己。我想给出的无非是事实，然而那某种比事实*更*多的东西，却是头等紧要的，也的确是唯一紧要的东西。况且我最不愿给人的印象，就是战争是一桩*歇斯底里*的勾当。我相信，在S——森林里接连度过的那些日子——尼基京、谢苗诺夫、安德烈·瓦西里耶维奇、特伦查德和我本人的那段经历——本可能落在任何人头上，也必定落在过许多别人头上；只是从我如今所站的这一凉爽而安全的根基上望回去，它免不了显得异乎寻常，甚至显得夸张。而夸张，我确实知道，它并不。然而这种生活——如此有条不紊，如此纪律严明，如此合乎理性——与*那种*生活——它们在哪里交会？……我只透进去一小段路；我的朋友们却透进了最深处……又因为我被留在了外面，我便成了唯一可能的记述者：一个只能提供种种征象、种种瞬间、透过一扇正在关拢的门所见的一瞥的记述者。……
 
 如今我正等着我的机会归来。
 
@@ -5175,9 +5176,9 @@ I dressed quickly and on going out found the wagons waiting, some fifteen or twe
 
 ===Chinese===
 
-玛丽·伊万诺夫娜（Marie Ivanovna）去世的那天夜里，我睡了一场沉甸甸的无梦的酣睡。第二天早晨六七点钟之间，尼基京（Nikitin）把我唤醒，告诉我，他同特伦查德（Trenchard）、安德烈·瓦西里耶维奇（Andrey Vassilievitch）还有我，必须立刻返回森林。我立刻觉察到大事临头时空气里那种难以形容的震颤。房子里静极了，夏日的清晨非常清新明澈，可空气里压着某种危机。萦绕在我们心头的，不只是玛丽·伊万诺夫娜的死，更是一种告诉我们此刻任何个人的生死都已无足轻重的东西……个人，个性，都被一场大结局席卷一切的急流吞没了。尼基京只简单告诉我，河对岸十俄里开外，一场恶战正打得火热；我们要即刻前往，在森林里战线后方设立一所临时医院；护士们和医疗支队（Otriad）其余的人留在米托沃（Mittövo）等候伤员的大股人流，而我们几个要顶上前去协助军医。他说得非常平静。关于玛丽·伊万诺夫娜，我们一个字也没有提。
+玛丽·伊万诺夫娜去世的那天夜里，我睡了一场沉甸甸的无梦的酣睡。第二天早晨六七点钟之间，尼基京把我唤醒，告诉我，他同特伦查德、安德烈·瓦西里耶维奇还有我，必须立刻返回森林。我立刻觉察到大事临头时空气里那种难以形容的震颤。房子里静极了，夏日的清晨非常清新明澈，可空气里压着某种危机。萦绕在我们心头的，不只是玛丽·伊万诺夫娜的死，更是一种告诉我们此刻任何个人的生死都已无足轻重的东西……个人，个性，都被一场大结局席卷一切的急流吞没了。尼基京只简单告诉我，河对岸十俄里开外，一场恶战正打得火热；我们要即刻前往，在森林里战线后方设立一所临时医院；护士们和医疗支队其余的人留在米托沃等候伤员的大股人流，而我们几个要顶上前去协助军医。他说得非常平静。关于玛丽·伊万诺夫娜，我们一个字也没有提。
 
-我匆匆穿好衣服，出门时只见大车已在等候，有十五到二十名卫生员（sanitar），还有特伦查德和安德烈·瓦西里耶维奇。我们四个爬上其中一辆大车，出发了。我没有见到谢苗诺夫（Semyonov）。特伦查德脸色苍白，眼睛底下压着浓重的黑影——但他似乎很平静，直勾勾地望着前面，仿佛整个人沉浸在某种凝紧的自制里。以我对他的阅历而论，这是头一回，他在我眼里成了一个坚强而独立的人物。
+我匆匆穿好衣服，出门时只见大车已在等候，有十五到二十名卫生员，还有特伦查德和安德烈·瓦西里耶维奇。我们四个爬上其中一辆大车，出发了。我没有见到谢苗诺夫。特伦查德脸色苍白，眼睛底下压着浓重的黑影——但他似乎很平静，直勾勾地望着前面，仿佛整个人沉浸在某种凝紧的自制里。以我对他的阅历而论，这是头一回，他在我眼里成了一个坚强而独立的人物。
 
 ===Original===
 
@@ -5241,7 +5242,7 @@ Nikitin came up to me. “Will you please set off at once with Mr. to Vulatch?�
 
 我把这整页照录于此，是因为它后来竟有了干系，尽管当时我只漫不经心地扫过一眼。但我记得，我曾对I·R·格拉斯牧师那篇论「痴人」的演讲悠然神往了一番，曾赞叹一场竞赛竟能扩及演说、议事规程与田径如此之广，还非常喜欢那幅「班级合影的雷斯达尔」、那「造价约 100 美元」，以及那些「来自外国、用以展示外邦人风俗习惯的制成品」。
 
-尼基京走到我跟前。「请您即刻同特伦查德先生动身去武拉奇（Vulatch），好吗？」他说。「到那里找到马克西莫夫上校（Colonel Maximoff），直接向他领受命令。尽快回来。他们说，伤员恐怕要到今天傍晚才来得了——这倒是好事，这地方有好多事等着收拾呢。快去吧，伊万·安德烈耶维奇（Ivan Andreievitch）。一刻也不能耽搁。」
+尼基京走到我跟前。「请您即刻同特伦查德先生动身去武拉奇（Vulatch），好吗？」他说。「到那里找到马克西莫夫上校（Colonel Maximoff），直接向他领受命令。尽快回来。他们说，伤员恐怕要到今天傍晚才来得了——这倒是好事，这地方有好多事等着收拾呢。快去吧，伊万·安德烈耶维奇。一刻也不能耽搁。」
 
 ===Original===
 
@@ -5265,7 +5266,7 @@ As we descended the hill we were surprised by the silence﻿—not a soul to be 
 
 镇里没有一丝声响，也辨不出一点动静。我看得见从镇子正中笔直挺立出来的，想必从前是一座漂亮的教堂。它原有四座绿色的小尖塔，像白塔上顶着的小小绿泡；其中三座还在，塔与塔之间立着这地方的白色空壳；从我们瞭望的地方，能看见点点蓝色的小火光在窟窿之间宝石似的闪烁。这一切之上罩着一层奇异的金属般的光泽，仿佛我们正隔着一层玻璃在看，一层微微泛绿的玻璃。在这片仿佛把空气轻轻浸染了的绿荫底下，这镇子真像一座沉落海底的迷失的城。我们屏住呼吸，一头扎进这奇幻的深处。……
 
-下坡进镇时，那片寂静叫我们诧异——一个人影也看不见。我们原以为这地方准是挤满了第六十五师的士兵。这天给我们赶车的是尼古拉（Nikolai），就是我先前提过的那个打从一开始便自顾自贴上特伦查德当差的人。他给特伦查德当非正式的仆人已有好一阵子，话极少，却总能用他自己那种悄没声儿的办法，跟着特伦查德一起出门办事。尼古拉是我平生所见最安静的人之一。他那张讨人喜欢的丑脸静下来时带点阴郁，与其说是若有所思，不如说是有所期待，也许近于出神，却又非常实际，绝不多情善感。他一笑，这一切就全变了；一转眼他的脸就快活起来，甚至快活得带点坏意，狐疑，还带几分讥诮。他有一副俄国庄稼汉敦敦实实的身板——那种磨炼得受得住任何忍耐、受得上帝高兴降下的任何灾殃的身板。他对特伦查德的依恋毫不惹眼，以致莫洛佐夫（Molozov）公事公办地准许了他，却根本不曾意识到自己准许了什么。也因为它毫不惹眼，连我自己在这几个星期里也不曾留意。今天我看见尼古拉一次又一次地瞟特伦查德。他的眼神焦灼而探询；他望着他的样子，倒像狗望着主人，虽说这里头没有一点哑忍的顺从，也没有一丝感伤的软弱。……我宁可这样说：尼古拉望特伦查德，像一个自由人望着另一个自由人。「您这是怎么了？」他的眼睛仿佛在说。「可我知道……一件可怕的事落在您头上了。不管怎样，我在这儿，能派什么用场就派什么用场。」
+下坡进镇时，那片寂静叫我们诧异——一个人影也看不见。我们原以为这地方准是挤满了第六十五师的士兵。这天给我们赶车的是尼古拉，就是我先前提过的那个打从一开始便自顾自贴上特伦查德当差的人。他给特伦查德当非正式的仆人已有好一阵子，话极少，却总能用他自己那种悄没声儿的办法，跟着特伦查德一起出门办事。尼古拉是我平生所见最安静的人之一。他那张讨人喜欢的丑脸静下来时带点阴郁，与其说是若有所思，不如说是有所期待，也许近于出神，却又非常实际，绝不多情善感。他一笑，这一切就全变了；一转眼他的脸就快活起来，甚至快活得带点坏意，狐疑，还带几分讥诮。他有一副俄国庄稼汉敦敦实实的身板——那种磨炼得受得住任何忍耐、受得上帝高兴降下的任何灾殃的身板。他对特伦查德的依恋毫不惹眼，以致莫洛佐夫公事公办地准许了他，却根本不曾意识到自己准许了什么。也因为它毫不惹眼，连我自己在这几个星期里也不曾留意。今天我看见尼古拉一次又一次地瞟特伦查德。他的眼神焦灼而探询；他望着他的样子，倒像狗望着主人，虽说这里头没有一点哑忍的顺从，也没有一丝感伤的软弱。……我宁可这样说：尼古拉望特伦查德，像一个自由人望着另一个自由人。「您这是怎么了？」他的眼睛仿佛在说。「可我知道……一件可怕的事落在您头上了。不管怎样，我在这儿，能派什么用场就派什么用场。」
 
 ===Original===
 
@@ -5299,7 +5300,7 @@ His eyes rested for a moment on Trenchard, then he turned to his horses.
 
 「是谁派你来给我们赶车的？」
 
-「弗拉基米尔·斯捷潘诺维奇（Vladimir Stepanovitch），长官。」
+「弗拉基米尔·斯捷潘诺维奇，长官。」
 
 「你要留在我们这儿吗？」
 
@@ -5317,9 +5318,9 @@ We stayed where we were, under the blazing sun, and held council. In every doorw
 
 ===Chinese===
 
-这时我们正在进镇，它呈现在我们面前的，确确实实是一片惨绝的荒凉。这地方原是顺着谷坡一级级往上盖的，主街尽头有台阶引上山去，接到一带带阳台的房子，从那里可以望见对面的山。这条街上几乎家家户户都成了废墟；有的毁得干干净净——只剩一段孤零零的烟囱或半堵破石墙；有的还立着空壳，窗子用木板钉死；也有的几乎整座俱在，屋顶上一个豁开的大洞是唯一的荒凉印记。而它先前生活的种种讥诮的痕迹还在。许多房子上还挂着字号。一处我看到律师的黑牌子，烟熏火燎，字迹几乎漫漶难辨；另一处是一大幅还颇新鲜的牙医广告；这边是大字招牌「烟草店」，那边一面摇摇欲坠的墙上，还贴着家具大拍卖告示的残片。有一处最是讥诮入骨：一栋门窗洞开、烟熏火燎的房子上，露出半幅撕破的电影海报——一位戴圆顶礼帽的胖绅士，左右各挽着一位女士，正走进一家油漆得花红柳绿的餐馆。海报上方，大字写着「**滑稽戏**」。
+这时我们正在进镇，它呈现在我们面前的，确确实实是一片惨绝的荒凉。这地方原是顺着谷坡一级级往上盖的，主街尽头有台阶引上山去，接到一带带阳台的房子，从那里可以望见对面的山。这条街上几乎家家户户都成了废墟；有的毁得干干净净——只剩一段孤零零的烟囱或半堵破石墙；有的还立着空壳，窗子用木板钉死；也有的几乎整座俱在，屋顶上一个豁开的大洞是唯一的荒凉印记。而它先前生活的种种讥诮的痕迹还在。许多房子上还挂着字号。一处我看到律师的黑牌子，烟熏火燎，字迹几乎漫漶难辨；另一处是一大幅还颇新鲜的牙医广告；这边是大字招牌「烟草店」，那边一面摇摇欲坠的墙上，还贴着家具大拍卖告示的残片。有一处最是讥诮入骨：一栋门窗洞开、烟熏火燎的房子上，露出半幅撕破的电影海报——一位戴圆顶礼帽的胖绅士，左右各挽着一位女士，正走进一家油漆得花红柳绿的餐馆。海报上方，大字写着「滑稽戏」。
 
-我们虽然见不到士兵，却并非全然孤独。在那一个个阳光普照的洞穴里进进出出的，是武拉奇市民们的影子——时而衬着黑暗显出轮廓，时而在骤然迸发的亮光里消隐。在我眼里，他们无一例外全是犹太人。加利西亚（Galicia）的城镇村庄，犹太人大都被驱逐了——唯独在这里，他们显然被留了下来。女人我几乎一个也没有见到——尽是老头儿，蓄着长长的、肮脏的黑胡须或花白胡须，蜡黄的皮肤，尖顶黑帽，污黑的长袍紧紧裹住瘦削的身子。他们望着我们，默不作声，不祥而恶毒。他们从一道门蹭到另一道门，蹑手蹑脚登上石阶便不见了，仿佛就出现在我们马蹄底下，一晃又没了。我们的目光若逮住他们，他们便躬身行礼，那份卑躬屈膝叫人厌恶，还哆哆嗦嗦。犹太小孩子很多，眼睛亮晶晶的，光着脚，剃得短短的头发，小脸苍白。尼古拉终于逮住一个老头儿，问他士兵们都上哪儿去了。老头儿用相当过得去的俄语回答，士兵们昨天夜里全走了——一个也不剩——不过他相信，过不多久还会有一批开到。他们总是来了又走，他说。
+我们虽然见不到士兵，却并非全然孤独。在那一个个阳光普照的洞穴里进进出出的，是武拉奇市民们的影子——时而衬着黑暗显出轮廓，时而在骤然迸发的亮光里消隐。在我眼里，他们无一例外全是犹太人。加利西亚的城镇村庄，犹太人大都被驱逐了——唯独在这里，他们显然被留了下来。女人我几乎一个也没有见到——尽是老头儿，蓄着长长的、肮脏的黑胡须或花白胡须，蜡黄的皮肤，尖顶黑帽，污黑的长袍紧紧裹住瘦削的身子。他们望着我们，默不作声，不祥而恶毒。他们从一道门蹭到另一道门，蹑手蹑脚登上石阶便不见了，仿佛就出现在我们马蹄底下，一晃又没了。我们的目光若逮住他们，他们便躬身行礼，那份卑躬屈膝叫人厌恶，还哆哆嗦嗦。犹太小孩子很多，眼睛亮晶晶的，光着脚，剃得短短的头发，小脸苍白。尼古拉终于逮住一个老头儿，问他士兵们都上哪儿去了。老头儿用相当过得去的俄语回答，士兵们昨天夜里全走了——一个也不剩——不过他相信，过不多久还会有一批开到。他们总是来了又走，他说。
 
 我们停在烈日底下，就地商议对策。每一道门口，每一片阴影里，都有眼睛在窥伺我们。整座镇子被那阴沉沉郁结酝酿着的森林压得不堪重负、压得垮塌了。从我们站立的地方，我看得见它在我们四面八方涌起，像一道颤动的、威逼而来的绿浪；在烈日狂暴的炙烤下，白色的废墟仿佛在蹦跳。
 
@@ -5377,7 +5378,7 @@ I told Nikolai to stay there and wait for us. I walked down the street, followed
 
 「好吧。」特伦查德说。
 
-我吩咐尼古拉留在原地等我们。我沿街走去，特伦查德跟在后面。在左手边，一小段台阶顶上，我发现一座房子，四邻八舍尽遭浩劫，它却大体温完好。楼下的窗玻璃裂了，门敞着大口，可门楣上竟还相当神气地留着新漆的「Restoration」（法语：餐馆）字样，楼上几扇窗子甚至都还挂着窗帘。穿过门口，里面是一间还算干净的屋子，小柜台后头站着一个红脸膛的胖子，加利西亚人，白衬衫，灰裤子，一个正常世界里的公民。那时节我们是他仅有的两位客人。我们向他要了茶，在屋角一张小桌旁坐下。他不跟我们搭话，只站在原处快活地自哼自唱，擦拭着玻璃杯。他是个滑头，我看他那一双小眼睛便知道，但无论如何是个快活的滑头；吞没了左邻右舍的那场普遍的死亡与荒凉，他肯定硬是给挡开了。我坐在特伦查德对面，琢磨着该对他说点什么。他的神情从来没有变过。我望着他，不能不想起他眼睛的力量、他嘴巴的力量、他那双手安静专注的样子……同彼得格勒（Petrograd）车站上那个满面笑容、捉摸不定的人相比，判若两人——那是多少年以前的事了？
+我吩咐尼古拉留在原地等我们。我沿街走去，特伦查德跟在后面。在左手边，一小段台阶顶上，我发现一座房子，四邻八舍尽遭浩劫，它却大体完好。楼下的窗玻璃裂了，门敞着大口，可门楣上竟还相当神气地留着新漆的「Restoration」（法语：餐馆）字样，楼上几扇窗子甚至都还挂着窗帘。穿过门口，里面是一间还算干净的屋子，小柜台后头站着一个红脸膛的胖子，加利西亚人，白衬衫，灰裤子，一个正常世界里的公民。那时节我们是他仅有的两位客人。我们向他要了茶，在屋角一张小桌旁坐下。他不跟我们搭话，只站在原处快活地自哼自唱，擦拭着玻璃杯。他是个滑头，我看他那一双小眼睛便知道，但无论如何是个快活的滑头；吞没了左邻右舍的那场普遍的死亡与荒凉，他肯定硬是给挡开了。我坐在特伦查德对面，琢磨着该对他说点什么。他的神情从来没有变过。我望着他，不能不想起他眼睛的力量、他嘴巴的力量、他那双手安静专注的样子……同彼得格勒车站上那个满面笑容、捉摸不定的人相比，判若两人——那是多少年以前的事了？
 
 ===Original===
 
@@ -5499,7 +5500,7 @@ Then, as though he had waked from sleep, he said to me, his voice trembling a li
 
 「这件事差不多把他整个人毁了，」我说得相当狠。「我说，特伦查德。别想你自己的事——也别想她的事。如今人人都卷在里头。这里头再没有什么个人不个人。我们只有尽力干，别去多想。想，才是压垮人的东西，你要是由着它去想。」
 
-「谢苗诺夫……谢苗诺夫，」他自言自语地念着，微笑起来。「不，*他*没有辖制她的力量。」随后他十分平静地望着我，说道：「这死亡啊，德沃德（Durward），您是知道的。……它压根儿不存在。它拦不住*她*。人只要打定了主意，它就拦不住*任何人*。我还会赶在谢苗诺夫前头找到她呢。」
+「谢苗诺夫……谢苗诺夫，」他自言自语地念着，微笑起来。「不，*他*没有辖制她的力量。」随后他十分平静地望着我，说道：「这死亡啊，德沃德，您是知道的。……它压根儿不存在。它拦不住*她*。人只要打定了主意，它就拦不住*任何人*。我还会赶在谢苗诺夫前头找到她呢。」
 
 随后，仿佛从酣睡中醒来似的，他对我说，声音微微发颤：「我是不是说话很古怪，德沃德？要是古怪，可别放在心上。是这暑热——还有这地方。我们回去吧。」此后他只又开过一次口。他说：「你还记得头一回坐车出去吗——好久好久以前，我们看见战壕、听见蛙鸣、我觉得那里面有个人的那一次？」
 
@@ -5609,7 +5610,7 @@ And so the three of us formed a kind of hedge about him to protect him, a hedge 
 
 这三天的结果，是我们四人之间生出了一种陌生的新亲密。尼基京和安德烈·瓦西里耶维奇待特伦查德的样子，是我平生所见最动人的。俄国人的好意有一种东西，比世上任何别的好意都更单纯，也更体贴。体贴往往是不诚恳的代名词，可俄国人的好心肠是俄国人灵魂里最诚实的冲动，是排在第一位的品性——排在怒气之前，不义之前，偏见之前，诽谤之前，背信之前——并且压倒这一切。他们当然明白，特伦查德的处境比他们自己的更糟。玛丽·伊万诺夫娜的死震动过他们，但她本在他们生活之外，如今已在他们心头渐渐淡去。特伦查德却是另一回事。以我对尼基京的了解，他这是头一回从他理想主义的迷梦里走下来。他照料特伦查德像个孩子，却从不显山露水。特伦查德似乎领受这份情，可他身上有一样东西我不喜欢。他的神经绷得紧紧的，干活时眼睛总定定地望着某种遥不可及的远处，我们同他说话，他常常听不见。
 
-于是我们三个围着他筑起一道篱笆保护他，一道他全然不觉的篱笆。他话极少，而我情愿付出很大的代价，再听一回那些我曾觉得那么腻烦的格利比郡（Glebeshire）故事。他脑袋里揣着什么计划或目的，这是谁也不能怀疑的。
+于是我们三个围着他筑起一道篱笆保护他，一道他全然不觉的篱笆。他话极少，而我情愿付出很大的代价，再听一回那些我曾觉得那么腻烦的格利比郡故事。他脑袋里揣着什么计划或目的，这是谁也不能怀疑的。
 
 ===Original===
 
@@ -5693,7 +5694,7 @@ Outside I had a desperate absurd thought that I would return and ask him to be k
 
 ===Chinese===
 
-别的人谁也没有说什么。我记得我当时多少有点想抗议，想求他准许我留下。可我斗不过谢苗诺夫。我设想着自己这么说会有多么徒劳：「可是说真的，阿列克谢·彼得罗维奇（Alexei Petrovitch），我们这儿不需要您。还是留我下来的好。您会把他们全都搅乱的。这地方闹神经，这地方。」我什么也没说，只说了一句：「好吧。我去。」他望着我。他望着我们大家。我猜想他笑了。
+别的人谁也没有说什么。我记得我当时多少有点想抗议，想求他准许我留下。可我斗不过谢苗诺夫。我设想着自己这么说会有多么徒劳：「可是说真的，阿列克谢·彼得罗维奇，我们这儿不需要您。还是留我下来的好。您会把他们全都搅乱的。这地方闹神经，这地方。」我什么也没说，只说了一句：「好吧。我去。」他望着我。他望着我们大家。我猜想他笑了。
 
 走到外面，我起了一个绝望而荒唐的念头：我要回去，求他待特伦查德客气些。我转身走开时，仿佛有谁在我耳边低语：
 
@@ -5720,14 +5721,14 @@ At times he sticks on to the other pages newspaper descriptions that have please
 I will give, on another page, my impression of him when I saw him on my return to the Forest. I am, of course, in no way responsible for inconsistencies or irrelevances. He had kept a diary since his first coming to the war and I have already given some extracts from it. The earlier diary, in one place only, namely his account of his adventure during his night with Nikitin, is of the full descriptive order. That one occasion I have already quoted in its entirety. With that exception the early diary is brief and concerned only with the dryest recital of events. After the death of Marie Ivanovna, however, its character entirely changes for reasons which he himself shows. I would have expected perhaps a certain solemnity or even pomposity in the style of it; he had never a strong sense of humour. But I find it written in the very simplest fashion; words here and there are misspelt and his handwriting is large and round like a schoolboy’s.
 
 ===Chinese===
-有时他还会把称心的报纸记闻粘贴到其他书页上。在我看来，他对森林的种种描写受了我与他谈话的影响；我还记得，说起那光像一只玻璃球、那绿像水一般的，正是尼基京（Nikitin）。从日记开头到结尾，他大体显出一种极务实的常识，而且我想，他正竭尽全力，要以最简单、甚至近乎天真的笔调，记下他眼见的真相。可另有一些时候，他也坦白得很：自己写得语无伦次。……
-我重返森林再见到他时所得的印象，将在别处再写。至于日记里的前后矛盾或枝蔓芜杂，我自然概不负责。他自投身这场战争之初便坚持记日记，此前我已从中摘录过若干段落。早期的日记只有一处是酣畅的整段描述，也就是他与尼基京共度一夜的奇遇记。那一节我已全文引过。除此之外，早期日记都很简短，只干巴巴地罗列事件。然而玛丽亚·伊万诺夫娜（Marie Ivanovna）死后，日记的性情完全变了，缘由他自己有所交代。我原以为字里行间会带上某种庄重、甚至浮夸的味道——他从来缺乏强烈的幽默感。可我发现日记写得极其朴素；个别词还有拼写错的地方，字体又大又圆，像个学童的手笔。
+有时他还会把称心的报纸记闻粘贴到其他书页上。在我看来，他对森林的种种描写受了我与他谈话的影响；我还记得，说起那光像一只玻璃球、那绿像水一般的，正是尼基京。从日记开头到结尾，他大体显出一种极务实的常识，而且我想，他正竭尽全力，要以最简单、甚至近乎天真的笔调，记下他眼见的真相。可另有一些时候，他也坦白得很：自己写得语无伦次。……
+我重返森林再见到他时所得的印象，将在别处再写。至于日记里的前后矛盾或枝蔓芜杂，我自然概不负责。他自投身这场战争之初便坚持记日记，此前我已从中摘录过若干段落。早期的日记只有一处是酣畅的整段描述，也就是他与尼基京共度一夜的奇遇记。那一节我已全文引过。除此之外，早期日记都很简短，只干巴巴地罗列事件。然而玛丽·伊万诺夫娜死后，日记的性情完全变了，缘由他自己有所交代。我原以为字里行间会带上某种庄重、甚至浮夸的味道——他从来缺乏强烈的幽默感。可我发现日记写得极其朴素；个别词还有拼写错的地方，字体又大又圆，像个学童的手笔。
 
 ===Original===
 > *Thursday, July 29th.* I intend to write this diary with great fullness for two reasons—in the first place because I can see that it is of the greatest importance, if one is to get through this business properly, to leave no hours empty. The trying thing in this affair is having nothing to do—nothing one can *possibly* do. They all, officers, soldiers, from Nikolai Nikolaievitch to my Nikolai here, will tell you that. No empty hours for me if I can help it. … Secondly, I really do wish to record exactly my experiences here. I am perfectly aware that when I’m out of it all, when it’s even a day’s march behind me, I shall regard it as frankly incredible—not the thing itself but the way I felt about it. When I come out of it into the world again I shall be overwhelmed with other people’s impressions of it, people far cleverer than I. There will be brilliant descriptions of battles, of what it feels like to be under fire, of marches, victories, retreats, wounds, death—everything. I shall forget what my own little tiny piece of it was like—and I don’t want to forget. I want intensely to remember the truth *always*, because the truth is bound up with Marie, and Marie with the truth. Why need I be shy now about her? Why should I hesitate, under the fear of my own later timidity, of saying exactly now what I feel? God knows what I *do* feel! I am confused, half-numb, half-dead, I believe, with moments of fiery biting realisation. I’m neither sad, nor happy—only breathlessly expectant. The only adventure I have ever had in my life is not—no, it is not—yet ended. And I know that Marie could not have left me like that, without a word, unless she were returning or were going to send for me.
 
 ===Chinese===
-> *7 月 29 日，星期四。*我打算把这本日记写得十分详尽，原因有二：首先，我看得出来，若要妥妥帖帖地熬过眼前这件事，头等要紧的便是不让任何一个钟头空着。这件事最磨人的，就是无事可做——没有一件*可能*做成的事。从尼古拉·尼古拉耶维奇（Nikolai Nikolaievitch）直到我这儿的尼古拉，军官也好，士兵也好，个个都会这样告诉你。只要做得到，我绝不让自己有空着的钟头。……其次，我确实想把我在这儿的经历原原本本记下来。我心里明白得很：一旦我脱身出来，哪怕只隔着一天行军的路程，我也会觉得这一切简直难以置信——倒不是事情本身，而是我对它的那番感受。等我重新回到外面的世界，别人的种种印象会将我淹没，那些人远比我聪明。会有许多精彩的战役描写，写炮火之下的滋味，写行军、胜利、退却、创伤、死亡——写尽一切。到那时，我会忘了自己那一小片微不足道的经历是什么滋味——而我不愿忘掉。我发疯般地想要*永远*记住真相，因为真相与玛丽亚连在一起，玛丽亚也与真相连在一起。事到如今，我对她还有什么可羞怯的？为什么还要因为害怕日后的畏缩，就不敢把此刻心里的感受照实说出来？天知道我*究竟*是什么感受！我心绪纷乱，半边麻木，半边已死，我想，只在某些瞬间才有火烧般咬人的清醒。我不悲伤，也不快乐——只是屏息期待。我此生唯一的一场奇遇还没有——不，还没有——结束。而且我知道，玛丽亚决不会那样一句话不留地撇下我，除非她是要回来，或是要派人来接我。
+> *7 月 29 日，星期四。*我打算把这本日记写得十分详尽，原因有二：首先，我看得出来，若要妥妥帖帖地熬过眼前这件事，头等要紧的便是不让任何一个钟头空着。这件事最磨人的，就是无事可做——没有一件*可能*做成的事。从尼古拉·尼古拉耶维奇（Nikolai Nikolaievitch）直到我这儿的尼古拉，军官也好，士兵也好，个个都会这样告诉你。只要做得到，我绝不让自己有空着的钟头。……其次，我确实想把我在这儿的经历原原本本记下来。我心里明白得很：一旦我脱身出来，哪怕只隔着一天行军的路程，我也会觉得这一切简直难以置信——倒不是事情本身，而是我对它的那番感受。等我重新回到外面的世界，别人的种种印象会将我淹没，那些人远比我聪明。会有许多精彩的战役描写，写炮火之下的滋味，写行军、胜利、退却、创伤、死亡——写尽一切。到那时，我会忘了自己那一小片微不足道的经历是什么滋味——而我不愿忘掉。我发疯般地想要*永远*记住真相，因为真相与玛丽连在一起，玛丽也与真相连在一起。事到如今，我对她还有什么可羞怯的？为什么还要因为害怕日后的畏缩，就不敢把此刻心里的感受照实说出来？天知道我*究竟*是什么感受！我心绪纷乱，半边麻木，半边已死，我想，只在某些瞬间才有火烧般咬人的清醒。我不悲伤，也不快乐——只是屏息期待。我此生唯一的一场奇遇还没有——不，还没有——结束。而且我知道，玛丽决不会那样一句话不留地撇下我，除非她是要回来，或是要派人来接我。
 
 ===Original===
 > Meanwhile today a beastly thing has happened, a thing that will make life much harder for me here. All the morning there was work. Bandaged twenty—had fifty in altogether—sent thirty-four on, kept the rest. Two died during the morning. This isn’t really a good place to be, it’s so hemmed in with trees. We ought to be somewhere more open. The Forest is unhealthy, too. There’s been fighting in and out of it almost since the war began—it *can’t* be healthy. In this hot weather the place *smells*. … Then there are the Flies. I write them with a capital letter because I’ve got to keep my head about the Flies. Does anyone at home or away from this infernal strip of fighting realise what flies are? Of course one’s read of the tropical sorts, all red and stinging, or white and bloated—what you like, evil and horrid, but these here are just the ordinary household kind. Quite ordinary, but sheets, walls of them. I came into the little larder place near our sitting-room this morning. I thought they’d painted the walls black during the night. Then, at my taking the cover off some sugar, it was exactly as though the walls hovered and then fell inward breaking into black dust as they fell. They’ll cluster over a drop of wine on the table just like an evil black flower with grey petals. With one’s body they can play tricks beyond belief. They *laugh* at one, hovering at a distance, waiting. They watch one with their wicked little eyes … yes, I shall have to be careful about flies.
@@ -5739,42 +5740,42 @@ I will give, on another page, my impression of him when I saw him on my return t
 > I’ve had a headache all day, but then in the afternoon there was a thunderstorm hovering somewhere near and there was no work to do. I feel tired, too, and yet I can’t sleep. Later in the afternoon we were all sitting together, very quiet, not talking. I was thinking about Semyonov then. I wondered whether he felt her death. How had he taken it? Durward would tell me so little. I was so glad, all the same, that he wasn’t here. And yet, in the strangest way, I would like to have spoken to him, to have asked him, if I had dared, a little about her. He was the only man to whom she really gave herself. I don’t grudge him that—but there’s so much that I want to know—and yet I’d die rather than ask him. Die! That’s an old phrase now—death would tell me much more than Semyonov ever could. Just when we were sitting there he came in. It was the most horrible shock. I don’t want to put it melodramatically but that was exactly what it was. I had been thinking of him, thinking even of speaking to him, but I had known at the time that he wasn’t here, that he couldn’t be here—then there he was in the doorway—square and solid and grave and scornful. Now the horrible thing is that the moment I realised him I felt afraid. I didn’t feel anger or hatred or fine desires for revenge—anything like that—simply a miserable contemptible fear. It seems that as soon as I climb out of one fear I tumble into another. They are not physical now, but *worse*!
 
 ===Chinese===
-> 我头疼了一整天，不过到了下午，附近什么地方酝酿起一场雷雨，倒没有活儿可干了。我也觉得乏，却偏偏睡不着。傍晚时分，我们大家都坐在一起，静悄悄的，谁也不说话。那时我正想着谢苗诺夫（Semyonov）。我不知道他是否感受到了她的死。他是怎样承受的？杜沃德（Durward）什么都不肯告诉我。尽管如此，我还是庆幸他不在这里。可同时又怀着最不可思议的心情，想同他说说话，若是敢的话，向他打听一点她的事。她真正倾心相许过的男人，只有他一个。这一点我并不记恨——只是我想知道的事情太多了——可我宁死也不肯问他。死！这话如今已经说旧了——死亡能告诉我的，远比谢苗诺夫能说的多。我们正坐在那里，他进来了。那一惊非同小可。我无意把它写得耸人听闻，可事实恰恰如此。我方才还在想他，甚至想着同他说话，可我那时明明知道他不在，知道他不可能在这里——转眼间他就站在了门口——方方正正，敦敦实实，神情阴沉而轻蔑。可怕的是，我一认出他，立刻感到了害怕。没有愤怒，没有仇恨，也没有什么报仇雪耻的豪情——全不是那么回事——只有一种可悲又可鄙的恐惧。看来我刚从一种恐惧里爬出来，就跌进了另一种。如今这些恐惧不再是肉体的了，反而*更糟*！
+> 我头疼了一整天，不过到了下午，附近什么地方酝酿起一场雷雨，倒没有活儿可干了。我也觉得乏，却偏偏睡不着。傍晚时分，我们大家都坐在一起，静悄悄的，谁也不说话。那时我正想着谢苗诺夫。我不知道他是否感受到了她的死。他是怎样承受的？德沃德什么都不肯告诉我。尽管如此，我还是庆幸他不在这里。可同时又怀着最不可思议的心情，想同他说说话，若是敢的话，向他打听一点她的事。她真正倾心相许过的男人，只有他一个。这一点我并不记恨——只是我想知道的事情太多了——可我宁死也不肯问他。死！这话如今已经说旧了——死亡能告诉我的，远比谢苗诺夫能说的多。我们正坐在那里，他进来了。那一惊非同小可。我无意把它写得耸人听闻，可事实恰恰如此。我方才还在想他，甚至想着同他说话，可我那时明明知道他不在，知道他不可能在这里——转眼间他就站在了门口——方方正正，敦敦实实，神情阴沉而轻蔑。可怕的是，我一认出他，立刻感到了害怕。没有愤怒，没有仇恨，也没有什么报仇雪耻的豪情——全不是那么回事——只有一种可悲又可鄙的恐惧。看来我刚从一种恐惧里爬出来，就跌进了另一种。如今这些恐惧不再是肉体的了，反而*更糟*！
 
 ===Original===
 > *Later.* The last bit seems rather silly. But I’ll leave it. … As to Semyonov. Of course he was very quiet and scornful with all of us. He told Durward that he’d come to take his place and Durward went without a word, Semyonov went off then with Nikitin, looking about, and making suggestions! He changed some things but not very much. We had been pretty intimate, all of us, before he came. I had really felt this last day that Vladimir Stepanovitch and Andrey Vassilievitch were understood by me. Russians come and go so. At one moment they are close to you, intimate, openhearted, then suddenly they shut up, are miles away, look at you with distrust and suspicion. So with these two. On Semyonov’s arrival they changed absolutely. *He* shut them up of course. We were all as gloomy at supper as though we were deadly enemies. But the worst thing was at night. Durward and I had slept in one little room, Vladimir Stepanovitch and Andrey Vassilievitch in another. Of course Semyonov took Durward’s bed. There was nowhere else for him to go. I don’t know what he thought about it. Of course he said nothing. He talked a little about ordinary things and I answered stupidly as I always do with him. I hated the solemn way he undressed. He was a long time cleaning his teeth, making noises in his mouth as though he were laughing at me. Then he sat on his bed, naked except for his shirt, combing his moustache and beard very carefully with a pocket-comb. He was so thick and solid and scornful, not looking at me exactly, just staring in front of him. There was no sound except his comb scraping through his beard. The room was so small and he seemed absolutely to fill it, so that I felt really *flattened* against the wall. It was as though he were showing me deliberately how much finer a man he was than I, how much stronger his body, that he could do *anything* with me if he liked. He asked me, very politely, whether I’d mind blowing out the candle and I did it at once. He watched me as I walked across the floor and I felt ashamed of my thinness and my ugliness and *I know that he knew that I was ashamed*. After the light was blown out I heard him settle into his bed with a great heavy plop. I couldn’t sleep for a long time, and at every movement that he made I felt as though he were laughing at me. And yet with all this I had also the strangest impulse to get up, there in the dark, to walk across the room, to put my hand on his shoulder and to ask him about her. What would he do? He’d refuse to speak, I suppose. I should only get insulted—and yet. … He must be thinking of her—all the time just as I am. He must *want* to talk of her and I know her better than anyone else did. And perhaps if I once broke down his pride … and yet every time that his body moved and the bed creaked I felt that I hated him, that I never wanted to speak to him again, that. … Oh! but I’m ashamed of myself. He is right to despise me. …
 
 ===Chinese===
-> *稍后。*上面这段似乎写得有点傻。但我留着不改。……至于谢苗诺夫。他对我们大家当然是一副沉默而轻蔑的架势。他对杜沃德说，他是来接替他的；杜沃德一言不发地走了。随后谢苗诺夫同尼基京一起出去，四处查看，还提这提那！他改动了一些东西，但不算多。他来之前，我们大家相处得已相当亲厚。就在这最后一天，我还真切地觉得自己懂得了弗拉基米尔·斯捷潘诺维奇（Vladimir Stepanovitch）和安德烈·瓦西里耶维奇（Andrey Vassilievitch）。俄国人就是这样反反复复。前一刻还同你亲近无间、推心置腹，转眼就闭紧了嘴，离你十万八千里，用猜忌狐疑的眼光打量你。这两位也正是如此。谢苗诺夫一到，他们就彻底变了样。当然是*他*让他们闭上了嘴。吃晚饭时，大家个个阴沉着脸，仿佛互相是不共戴天的仇敌。但最糟的是夜里。原先杜沃德和我睡一间小屋，弗拉基米尔·斯捷潘诺维奇和安德烈·瓦西里耶维奇睡另一间。谢苗诺夫自然占了杜沃德的床。他也别无可去之处。我不知道他心里作何感想。他自然什么也没说。他略略谈了些寻常事情，我像往常在他面前那样，应答得笨嘴拙舌。我讨厌他脱衣裳时那副郑重其事的做派。他刷牙刷了好半天，嘴里咕噜作响，好像在笑话我。然后他坐到床上，光着身子只穿一件衬衫，用一把小梳子仔仔细细地梳理唇髭和胡须。他那样敦实、强壮、轻蔑，并不正眼看我，只顾直勾勾望着前方。屋里没有别的声音，只有他的梳子刮过胡须的沙沙声。房间那么小，他仿佛把它塞得满满当当，把我挤得真像*贴*在了墙上。他仿佛在故意向我炫耀：他是个比我体面多少的男人，他的身体结实多少，只要他乐意，他可以对我*为所欲为*。他客客气气地问我，可否劳驾把蜡烛吹灭，我立刻照办了。我走过地板时，他注视着我；我为自己的瘦弱和丑陋感到羞愧，而且*我知道他知道我羞愧*。烛火吹灭之后，我听见他沉重地扑通一声躺进床铺。我久久不能入睡；他每动一下，我都觉得他在笑话我。然而与此同时，我心中又涌起一种最奇怪的冲动，想在那黑暗里爬起来，走过房间，把手搭上他的肩头，向他问起她。他会怎么样？我想他会拒绝开口。我只会自取其辱——然而。……他一定在想着她——无时无刻，同我一模一样。他一定*想*谈谈她，而我比世上任何人都更了解她。也许哪天我一旦摧垮了他的骄傲……然而每当他身子一动、床板一响，我便觉得我恨他，觉得我再不想同他说话，觉得。……哦！可我真为自己害臊。他瞧不起我，瞧得起得有理。……
+> *稍后。*上面这段似乎写得有点傻。但我留着不改。……至于谢苗诺夫。他对我们大家当然是一副沉默而轻蔑的架势。他对德沃德说，他是来接替他的；德沃德一言不发地走了。随后谢苗诺夫同尼基京一起出去，四处查看，还提这提那！他改动了一些东西，但不算多。他来之前，我们大家相处得已相当亲厚。就在这最后一天，我还真切地觉得自己懂得了弗拉基米尔·斯捷潘诺维奇和安德烈·瓦西里耶维奇。俄国人就是这样反反复复。前一刻还同你亲近无间、推心置腹，转眼就闭紧了嘴，离你十万八千里，用猜忌狐疑的眼光打量你。这两位也正是如此。谢苗诺夫一到，他们就彻底变了样。当然是*他*让他们闭上了嘴。吃晚饭时，大家个个阴沉着脸，仿佛互相是不共戴天的仇敌。但最糟的是夜里。原先德沃德和我睡一间小屋，弗拉基米尔·斯捷潘诺维奇和安德烈·瓦西里耶维奇睡另一间。谢苗诺夫自然占了德沃德的床。他也别无可去之处。我不知道他心里作何感想。他自然什么也没说。他略略谈了些寻常事情，我像往常在他面前那样，应答得笨嘴拙舌。我讨厌他脱衣裳时那副郑重其事的做派。他刷牙刷了好半天，嘴里咕噜作响，好像在笑话我。然后他坐到床上，光着身子只穿一件衬衫，用一把小梳子仔仔细细地梳理唇髭和胡须。他那样敦实、强壮、轻蔑，并不正眼看我，只顾直勾勾望着前方。屋里没有别的声音，只有他的梳子刮过胡须的沙沙声。房间那么小，他仿佛把它塞得满满当当，把我挤得真像*贴*在了墙上。他仿佛在故意向我炫耀：他是个比我体面多少的男人，他的身体结实多少，只要他乐意，他可以对我*为所欲为*。他客客气气地问我，可否劳驾把蜡烛吹灭，我立刻照办了。我走过地板时，他注视着我；我为自己的瘦弱和丑陋感到羞愧，而且*我知道他知道我羞愧*。烛火吹灭之后，我听见他沉重地扑通一声躺进床铺。我久久不能入睡；他每动一下，我都觉得他在笑话我。然而与此同时，我心中又涌起一种最奇怪的冲动，想在那黑暗里爬起来，走过房间，把手搭上他的肩头，向他问起她。他会怎么样？我想他会拒绝开口。我只会自取其辱——然而。……他一定在想着她——无时无刻，同我一模一样。他一定*想*谈谈她，而我比世上任何人都更了解她。也许哪天我一旦摧垮了他的骄傲……然而每当他身子一动、床板一响，我便觉得我恨他，觉得我再不想同他说话，觉得。……哦！可我真为自己害臊。他瞧不起我，瞧得有理。……
 ===Original===
 > *Saturday, July 31st.* It is just midnight. I am on duty tonight. Everything is quiet and there are not likely I think to be any more wounded until the morning. I am sitting in the room where they brought Marie. It’s strange to think of that, and when you’re sitting with a candle in a dark room you can imagine anything. It’s odd in this affair how little things affect one. There’s a book here, a “Report on New Mexico.” I looked at it idly the other day and now I’m forever picking it up. It always opens at the same page and I find myself thinking, speculating about it in a ridiculous manner. I shall throw the thing away tomorrow, but I know the page by heart anyway. It’s an account of the work of some school or other. Here are a few of the lectures that were given:
 
 ===Chinese===
-> *7 月 31 日，星期六。*此刻正是午夜。今晚我值夜。四下里一片安静，我想天亮之前多半不会再有伤员送来。我坐着的这间屋子，正是他们抬玛丽亚进来的那间。想到这一点，感觉很是奇异；当你独自举着一支蜡烛坐在黑屋子里，你什么都能想象出来。这件事里，小物件对人的影响真是奇妙。这里有一本书，《新墨西哥报告》（Report on New Mexico）。前几天我随手翻过一回，如今却总忍不住拿它起来。它总摊开在同一页上，我发觉自己正围着一个可笑的念头打转，对它想入非非。明天我要把这东西扔掉，反正那一页我已背得滚瓜烂熟。那是对某所或此类学校工作的记载。以下是那里开过的几次讲座：
+> *7 月 31 日，星期六。*此刻正是午夜。今晚我值夜。四下里一片安静，我想天亮之前多半不会再有伤员送来。我坐着的这间屋子，正是他们抬玛丽进来的那间。想到这一点，感觉很是奇异；当你独自举着一支蜡烛坐在黑屋子里，你什么都能想象出来。这件事里，小物件对人的影响真是奇妙。这里有一本书，《新墨西哥报告》。前几天我随手翻过一回，如今却总忍不住拿它起来。它总摊开在同一页上，我发觉自己正围着一个可笑的念头打转，对它想入非非。明天我要把这东西扔掉，反正那一页我已背得滚瓜烂熟。那是对某一所学校工作的记载。以下是那里开过的几次讲座：
 
 ===Original===
 > Then they acted *Othello*—The “Normal Students,” whoever they may be. Othello, E. F. Dunlavey. Iago—Douglas Giffard. Desdemona—Carrie Whitehill. Emilia—Gussie Rodgers. … Afterwards I see that Miss Gussie Rodgers gave a lecture on the Anglo-Saxon in Literature. She must have been a clever young woman. Then I see that they decorated one of their rooms with “a large number of carbon prints of celebrated paintings,” “the class picture being the most important and costing in the neighbourhood of $100—this is the hunting scene of Ruysdael. …” Also they added to their Museum “manufactured articles from abroad illustrative of the habits and customs of foreigners.”
 
 ===Chinese===
-> 后来他们还演出了《奥赛罗》（*Othello*）——演员是「师范生」，管他们究竟是什么人呢。奥赛罗，E.F.邓拉维（E. F. Dunlavey）；伊阿古——道格拉斯·吉法德（Douglas Giffard）；苔丝狄蒙娜——卡丽·怀特希尔（Carrie Whitehill）；爱米利娅——格西·罗杰斯（Gussie Rodgers）。……往后我又看到，格西·罗杰斯小姐作过一场讲座，题为「文学中的盎格鲁-撒克逊人」。她想必是位聪明的小姐。接着我还看到，他们用「大量名画的碳素照片」装饰了其中一间屋子，「其中以班级合影最为重要，价值约 100 美元——那是雷斯达尔（Ruysdael）的一幅狩猎图……」此外，他们还为自己的博物馆添置了一些「展示外国人风俗习惯的舶来制成品」。
+> 后来他们还演出了《奥赛罗》——演员是「师范生」，管他们究竟是什么人呢。奥赛罗，E·F·邓拉维；伊阿古——道格拉斯·吉法德；苔丝狄蒙娜——卡丽·怀特希尔；爱米利娅——格西·罗杰斯。……往后我又看到，格西·罗杰斯小姐作过一场讲座，题为「文学中的盎格鲁-撒克逊人」。她想必是位聪明的小姐。接着我还看到，他们用「大量名画的碳素照片」装饰了其中一间屋子，「其中以班级合影最为重要，价值约 100 美元——那是雷斯达尔的一幅狩猎图……」此外，他们还为自己的博物馆添置了一些「展示外国人风俗习惯的舶来制成品」。
 
 ===Original===
 > Now isn’t that *all* incredible after the day that I’ve had? Where do the things join? What’s all *that* got to do with the horrors I’ve been through today, with the Forest, the cholera, Marie, Semyonov. … With *all* that’s happening in Europe? With this mad earthquake of a catastrophe? And yet one thinks of such silly things. I can see them doing *Othello* with their cheap ermine, bad jewellery and impossible wigs. I expect Othello’s black came off as he got hotter and hotter; and the Rev. I. R. Glass on “Fools”. … There’d be all the cheap morality—“It’s better, my young friends, to be good than to be bad. It pays better in the end”—and there’d be little stories, sentimental some of them and humorous some of them. There’d be a general titter of laughter at the humorous ones. … And the carbon prints, the “Ruysdael” always pointed out to visitors … and after the war it will all be going on again. At Polchester, too, they’ll be having cheap lectures in the Town-Hall and Shakespeare Readings and High-School Prize-givings. … *Where’s* the Connection between That and This? *Where’s* the permanent thing in us that goes on whatever life may do to us? Is life still beautiful and noble in spite of whatever man may do with it, or is Semyonov right and there is no meaning in my love for Marie, nothing real and true except the things we see with our eyes, hear with our ears? Is Semyonov right, or are Nikitin, Andrey Vassilievitch and I? …
 
 ===Chinese===
-> 这一切，在我过了今天这样的日子之后，岂不是*全都*难以置信？这两下里的东西，究竟在哪里接得上头？*那一切*同我今天经历的种种恐怖——森林、霍乱、玛丽亚、谢苗诺夫——有什么相干？……同欧洲正在发生的*一切*？同这场疯癫大地震般的浩劫？可人偏偏就要去想这些蠢事。我看得见他们演《奥赛罗》的模样：廉价的貂皮、蹩脚的首饰、不像话的假发。我料想奥赛罗越演越热，脸上的黑油彩一道道往下淌；还有那位 I.R.格拉斯牧师（Rev. I. R. Glass）作的「痴人」演讲。……到时候必是一整套廉价的道德说教——「年轻的朋友们，做好人比做坏人强，归根到底更划算」——还会穿插些小故事，有的伤感，有的逗笑。讲到逗笑处，准会漾起一片窃窃的笑。……还有那些碳素照片，那幅「雷斯达尔」总要指给来客看……而战争过后，这一切还会照旧运转下去。在波尔切斯特也一样，市政厅里照旧有廉价的讲座、莎士比亚朗诵会、中学颁奖典礼。……那个世界同这个世界的关联，究竟*在哪里*？人身上那种不管生活怎样作践都照常运转的恒久之物，究竟*在哪里*？无论人对生命做出什么，生命依然美好而高贵吗？还是谢苗诺夫说得对——我对玛丽亚的爱本无意义，除了眼睛看得见、耳朵听得到的，再没有一样真实可靠的东西？谢苗诺夫对，还是尼基京、安德烈·瓦西里耶维奇和我对？……
+> 这一切，在我过了今天这样的日子之后，岂不是*全都*难以置信？这两下里的东西，究竟在哪里接得上头？*那一切*同我今天经历的种种恐怖——森林、霍乱、玛丽、谢苗诺夫——有什么相干？……同欧洲正在发生的*一切*？同这场疯癫大地震般的浩劫？可人偏偏就要去想这些蠢事。我看得见他们演《奥赛罗》的模样：廉价的貂皮、蹩脚的首饰、不像话的假发。我料想奥赛罗越演越热，脸上的黑油彩一道道往下淌；还有那位 I·R·格拉斯牧师作的「痴人」演讲。……到时候必是一整套廉价的道德说教——「年轻的朋友们，做好人比做坏人强，归根到底更划算」——还会穿插些小故事，有的伤感，有的逗笑。讲到逗笑处，准会漾起一片窃窃的笑。……还有那些碳素照片，那幅「雷斯达尔」总要指给来客看……而战争过后，这一切还会照旧运转下去。在波尔切斯特也一样，市政厅里照旧有廉价的讲座、莎士比亚朗诵会、中学颁奖典礼。……那个世界同这个世界的关联，究竟*在哪里*？人身上那种不管生活怎样作践都照常运转的恒久之物，究竟*在哪里*？无论人对生命做出什么，生命依然美好而高贵吗？还是谢苗诺夫说得对——我对玛丽的爱本无意义，除了眼睛看得见、耳朵听得到的，再没有一样真实可靠的东西？谢苗诺夫对，还是尼基京、安德烈·瓦西里耶维奇和我对？……
 
 ===Original===
 > And now let me stick to facts. I left this morning about six with twenty wagons to fetch wounded. *Such* a wonderful summer morning—the Forest quite incredibly beautiful, birds singing in thousands, and that strange little stream that runs near our house and can look so abominable when it pleases, was trembling and lovely as though it didn’t know what evil was. We got to the first Red Cross place about eight. Here was Krylov. What a good fellow! Always cheerful, always kindhearted, nothing can dismay him. A Russian type that’s common enough in spite of all the “profound pessimism of the Russian heart” that we’re always hearing of. There he was anyway, working like a butcher before a feast-day. Dirty looking barn they were working in and it smelt like hell. Cannon pretty close too. They say the Austrians are fearfully strong just here and of course our ammunition is climbing down to less than nothing—looks as though we were going to have a hot time soon. I turned in and helped Krylov all the morning and somehow his fat, ugly face, his little exclamations, his explosive comical rages, his sudden rough kindnesses did one a world of good. We filled the wagons and sent them back, then about midday, under a blazing hot sun, we went on with the others. Is there any place in the globe hot and suffocating quite as this Forest is? Even in the open spaces one can’t breathe and there’s never any proper shade under the trees. At first we were at a loss. No one seemed quite to know where the Vengrovsky *Polk* were. I had to go on alone and reconnoitre. I was right out in the open then and more alone than one could believe. Cannon were blazing away and one battery seemed just behind me—and yet I couldn’t see it. I could see nothing—only great ridges of hills with the Forest like gigantic torrents of green water under the mist, and just at my feet cornfields *thick* with cornflowers. Then I saw rather a wonderful thing. I came to the edge of my hill and looked down into a cup of a valley, quite a little valley with the green waves towering on every side of it. Through the mist there shimmered below me a blue lake. I was puzzled—there was no water here that I knew, but by this time the Forest has so bewitched my senses that I’m ready to believe anything of it. There it was, anyway, a blue lake, shifting a little under gold haze. I climbed down the hill a yard or two and then you can believe that I jumped! My blue lake was Austrian prisoners, nothing more nor less! Has anyone quite seen them like that before, I wonder, and isn’t this Forest really the old witch’s forest, able to do what it pleases with anything? There they were, hundreds of them, covering the whole floor of the little valley. I walked down into the middle of them, found an officer, asked him about wounded, and got directed some two versts in front of me. Then I climbed up the hill back to my wagons and we started off. We went down the hill round by the road and came to the prisoners, crossed a stream and plunged into a shining dazzling nightmare. *Where* the cannon were I don’t know—all a considerable distance away, I suppose, because the only sign of shell were the little breaking puffs of smoke in the blue sky with just a pin-flash of light as they broke; but really amongst that welter of wooded hill the sounds were uncanny. They’d be under one’s feet, over one’s head, in one’s ear, up against one’s stomach, straight in the small of one’s back. Since my night with Nikitin physical fear really seems to have left me—the whole outward paraphernalia of the war has become an entirely commonplace thing, but it was the Forest that I felt—exactly as though it were playing with me. Wasn’t there an old medieval torture when they shot arrows at their victim, always just missing him, first on one side, then on another, until at last, tired of the game, they fixed him through the head? Well, that’s what the old beast was trying to do to me, *anything* to doubt what’s real and what is not, *anything* to make me question my senses. … We tumbled quite suddenly on to some men, a small Red Cross shelter and two or three hundred soldiers sitting under the trees by the road resting—most of them sleeping. The doctor in the Red Cross place—a small fussy man—was ill-tempered and overworked. There were at least thirty dead men lying in a row outside the shelter, and the army sanitars were bringing in more wounded every minute. “Why weren’t there more wagons? What was the use of coming with so few? Where was the other doctor, someone or other who ought to have relieved him?” There he was, like a little monkey on wires, dancing up and down in the blazing road, his arms covered with blood, pincers in one hand and bandages in the other and the inside of his shelter with such a green, filthy smell coming out of it that you’d think the roof would burst! I filled seven of my wagons, sent them back and went forward with the remaining three. We were climbing now, up through the Forest road, the shell, very close, making a terrific noise, and in between the scream of the shell the birds singing like anything!
 
 ===Chinese===
-> 现在让我只谈事实。今天早晨六点钟光景，我带着二十辆大车出发去接伤员。*多么*美好的夏日清晨啊——森林美得叫人难以置信，千万只鸟儿在歌唱；我们家附近那条怪脾气的小溪，高兴起来能显得那么可憎，此刻却波光颤动、楚楚可爱，仿佛全然不知邪恶为何物。八点钟左右，我们到了第一处红十字救护站。克雷洛夫（Krylov）就在这里。多好的一个人！永远快活，永远好心肠，什么也吓不倒他。我们总听人念叨什么「俄罗斯心灵深处的悲观主义」，其实这种俄国人毫不足为奇。总之他就在那儿，忙得像节日前夜的屠夫。他们干活的那间谷仓脏兮兮的，气味臭得赛过地狱。炮声也离得相当近。据说奥地利人恰在这一带强大得吓人，而我们这边的弹药，自然正朝比零还少滑落——看来我们很快就要过上一段火热的日子了。我留下帮忙，同克雷洛夫一起干了一上午；不知怎么的，他那张又胖又丑的脸、他那声声惊叹、他那火爆又逗笑的怒气、他那突兀而粗鲁的好意，让人心里受用极了。我们把大车装满，打发它们回去，随后正午时分，顶着灼热的烈日，我们带着其余的大车继续前进。全球之上可还有第二个地方，热得、闷得赛过这森林？连空旷地上都透不过气来，树底下又永远没有像样的荫凉。起初我们一筹莫展。似乎谁也不大清楚文格罗夫斯基团（Vengrovsky Polk）在什么地方。我只好独自上前侦察。那时我整个儿暴露在旷野之中，孤单得叫人不敢相信。大炮轰个不停，有一路炮队仿佛就在我背后——可我偏偏看不见它。我什么也看不见——只有一道道高大的山梁，森林在雾气底下像一股股绿色的巨流，而就在我脚边，麦田里*密密*地开满了矢车菊。接着我看见了一桩妙不可言的事。我走到山坡边上，俯瞰一处碗状的谷地——一个小小的谷地，四面绿浪高高涌起。雾气之中，我脚下波光潋滟，竟是一片碧蓝的湖。我纳闷了——据我所知，这里并没有水；可事到如今，这森林早已把我的感官迷住了，它无论变出什么花样我都肯信。反正它就在那儿：一片蓝色的湖，在金色的雾霭下轻轻荡漾。我朝坡下爬了一两码远——随后你们尽可以相信，我蹦了起来！我那片蓝湖，竟是奥军战俘，不折不扣就是他们！不知可曾有人这样望见过战俘？这森林岂不当真是老妖婆的森林，想拿任何东西怎样就怎样？他们就在那里，成百上千，铺满了整座小谷的谷底。我走到他们中间，寻到一名军官，向他打听伤员，得人指点说就在我前方约两俄里（versts）处。于是我爬上山坡，回到我的车队，我们又出发了。我们顺大路绕下坡，到了战俘那里，蹚过一条溪水，一头扎进一场明晃晃、耀眼夺目的噩梦。大炮究竟在哪里，我不知道——想必都在相当远的地方，因为炮弹唯一的踪迹，是蓝天上那些迸裂的小团烟云，炸开的一瞬只夹一线针尖似的闪光；可是在那一团乱麻似的林山之间，声响实在邪门。它们会钻到你脚底下，罩到你头顶上，灌进你耳朵里，顶住你的胃口，直撞你的腰眼。自从与尼基京共度那一夜，肉体上的恐惧似乎真的离开了我——战争的整套外部行头已经变成再平常不过的东西；我感到的是森林本身——恰恰就像它在拿我玩耍。中世纪不是有一种酷刑么：朝受刑者放箭，回回只差一丝擦身而过，先从这一边，再从那一边，直到最后玩腻了，一箭把他钉穿脑袋？嘿，那头老畜生想加在我身上的正是这个——只要能叫我怀疑何为真实，只要能叫我质问自己的感官，它什么都干得出来。……我们冷不防撞见一些人、一座小小的红十字棚屋，还有两三百名士兵坐在路边树下歇息——大多数在睡觉。红十字棚里的医生——一个风风火火的小个子——脾气恶劣，劳累过度。棚子外头至少并排躺着三十具死尸，部队的卫生员每一分钟都在往里抬伤员。「为什么不多来些大车？来这么几辆顶什么用？另外那位医生——某位什么先生——本该来接他的班——人呢？」他就那样立在灼热的大路当中，像一只提线木偶猴上蹿下跳，两条手臂糊满血污，一手捏着钳子，一手攥着绷带，棚子里往外冒出一股那么绿、那么脏的恶臭，你会以为棚顶都要胀破了！我装满七辆大车，打发它们回去，带着剩下的三辆继续前进。这时我们在往上爬，沿着林间道路，炮弹近得吓人，轰鸣震耳欲聋，而在炮弹尖啸声的间隙里，鸟儿叫得欢天喜地！
+> 现在让我只谈事实。今天早晨六点钟光景，我带着二十辆大车出发去接伤员。*多么*美好的夏日清晨啊——森林美得叫人难以置信，千万只鸟儿在歌唱；我们家附近那条怪脾气的小溪，高兴起来能显得那么可憎，此刻却波光颤动、楚楚可爱，仿佛全然不知邪恶为何物。八点钟左右，我们到了第一处红十字救护站。克雷洛夫就在这里。多好的一个人！永远快活，永远好心肠，什么也吓不倒他。我们总听人念叨什么「俄罗斯心灵深处的悲观主义」，其实这种俄国人毫不足为奇。总之他就在那儿，忙得像节日前夜的屠夫。他们干活的那间谷仓脏兮兮的，气味臭得赛过地狱。炮声也离得相当近。据说奥地利人恰在这一带强大得吓人，而我们这边的弹药，自然正朝比零还少滑落——看来我们很快就要过上一段火热的日子了。我留下帮忙，同克雷洛夫一起干了一上午；不知怎么的，他那张又胖又丑的脸、他那声声惊叹、他那火爆又逗笑的怒气、他那突兀而粗鲁的好意，让人心里受用极了。我们把大车装满，打发它们回去，随后正午时分，顶着灼热的烈日，我们带着其余的大车继续前进。全球之上可还有第二个地方，热得、闷得赛过这森林？连空旷地上都透不过气来，树底下又永远没有像样的荫凉。起初我们一筹莫展。似乎谁也不大清楚文格罗夫斯基团在什么地方。我只好独自上前侦察。那时我整个儿暴露在旷野之中，孤单得叫人不敢相信。大炮轰个不停，有一路炮队仿佛就在我背后——可我偏偏看不见它。我什么也看不见——只有一道道高大的山梁，森林在雾气底下像一股股绿色的巨流，而就在我脚边，麦田里*密密*地开满了矢车菊。接着我看见了一桩妙不可言的事。我走到山坡边上，俯瞰一处碗状的谷地——一个小小的谷地，四面绿浪高高涌起。雾气之中，我脚下波光潋滟，竟是一片碧蓝的湖。我纳闷了——据我所知，这里并没有水；可事到如今，这森林早已把我的感官迷住了，它无论变出什么花样我都肯信。反正它就在那儿：一片蓝色的湖，在金色的雾霭下轻轻荡漾。我朝坡下爬了一两码远——随后你们尽可以相信，我蹦了起来！我那片蓝湖，竟是奥军战俘，不折不扣就是他们！不知可曾有人这样望见过战俘？这森林岂不当真是老妖婆的森林，想拿任何东西怎样就怎样？他们就在那里，成百上千，铺满了整座小谷的谷底。我走到他们中间，寻到一名军官，向他打听伤员，得人指点说就在我前方约两俄里处。于是我爬上山坡，回到我的车队，我们又出发了。我们顺大路绕下坡，到了战俘那里，蹚过一条溪水，一头扎进一场明晃晃、耀眼夺目的噩梦。大炮究竟在哪里，我不知道——想必都在相当远的地方，因为炮弹唯一的踪迹，是蓝天上那些迸裂的小团烟云，炸开的一瞬只夹一线针尖似的闪光；可是在那一团乱麻似的林山之间，声响实在邪门。它们会钻到你脚底下，罩到你头顶上，灌进你耳朵里，顶住你的胃口，直撞你的腰眼。自从与尼基京共度那一夜，肉体上的恐惧似乎真的离开了我——战争的整套外部行头已经变成再平常不过的东西；我感到的是森林本身——恰恰就像它在拿我玩耍。中世纪不是有一种酷刑么：朝受刑者放箭，回回只差一丝擦身而过，先从这一边，再从那一边，直到最后玩腻了，一箭把他钉穿脑袋？嘿，那头老畜生想加在我身上的正是这个——只要能叫我怀疑何为真实，只要能叫我质问自己的感官，它什么都干得出来。……我们冷不防撞见一些人、一座小小的红十字棚屋，还有两三百名士兵坐在路边树下歇息——大多数在睡觉。红十字棚里的医生——一个风风火火的小个子——脾气恶劣，劳累过度。棚子外头至少并排躺着三十具死尸，部队的卫生员每一分钟都在往里抬伤员。「为什么不多来些大车？来这么几辆顶什么用？另外那位医生——某位什么先生——本该来接他的班——人呢？」他就那样立在灼热的大路当中，像一只提线木偶猴上蹿下跳，两条手臂糊满血污，一手捏着钳子，一手攥着绷带，棚子里往外冒出一股那么绿、那么脏的恶臭，你会以为棚顶都要胀破了！我装满七辆大车，打发它们回去，带着剩下的三辆继续前进。这时我们在往上爬，沿着林间道路，炮弹近得吓人，轰鸣震耳欲聋，而在炮弹尖啸声的间隙里，鸟儿叫得欢天喜地！
 
 ===Original===
 > The road turned the corner and then we *were* in the middle of it! Now *here’s* the worst thing I’ve seen with my eyes since I came to the war—worst thing I shall ever see perhaps. One looks back, you know, to one of those old average afternoons at Polchester, my father coming back from golf, I myself going into the old red-walled garden for tea, with some novel under my arm, the cathedral bell ringing for Evensong just over the wall across the Green, then slowly dropping to its close, then the faint murmur of the organ. Some bird twittering in a tree overhead, buttered toast in a neat pile placed carefully over hot water to keep it warm; honey, heavy homemade cake, perhaps the local weekly paper with the “Do you know that …” column demanding one’s critical attention. One’s annoyed because tomorrow some tiresome fellow’s coming to luncheon, because one wishes to buy some china that one can’t afford, because the wife of the Precentor said to the Dean’s sister that young Trenchard would be an old man in a year or two. … One sips one’s tea, the organ leads the chants, the sun sinks below the wall. … That! This! … there’s the Forest road hot like red-hot iron under the sun; it winds away into the Forest, but so far as the eye can see it is covered with things that have been left by flying men—*such* articles! Swords, daggers, rifles, cartridge-cases, of course, but also books, letters, a hairbrush, underclothes, newspapers, these tilings in thick, tangled profusion, rifles in heaps, cartridge-cases by the hundred! Under the sun up and down the road there are dead and dying, Russians and Austrians together. The Forest is both above and below the road and from out of it there comes a continual screaming. There is every note in this babel of voices, mad notes, plaintive notes, angry notes, whimpering notes. One wounded man is very slowly trying to drag himself across the road, and his foot which is nearly severed from his leg waggles behind him. One path that leads from the road to the Forest is piled with bodies and is a stream of blood. Some of the dead are lying very quietly in the ditch, their heads pillowed on their arms—every now and then something that you had thought dead stirs. … And the screaming from the Forest is incessant so that you simply don’t hear the shell (now very close indeed). …
 
 ===Chinese===
-> 道路拐过弯去，我们便*当真*到了正中心！瞧吧，*这就是*我开战以来亲眼所见的最惨的景象——也许是我此生将见的最惨的一幕。你知道，人会回想起波尔切斯特（Polchester）那些旧日平平常常的午后：父亲打完高尔夫球归来，我自己腋下夹着一本小说，走进古老的红墙花园去喝茶，大教堂召唤晚祷的钟声正在墙外、绿茵广场的那一边鸣响，随后缓缓收梢，接着是风琴隐隐的低吟。头顶什么鸟儿在树间啁啾；抹了黄油的吐司整整齐齐码成一摞，小心搁在热水上面保温；蜂蜜，厚实的家常蛋糕，也许还有本地周报，那「你知道吗……」专栏正等着你品评一番。人还会为此恼火：因为明天有个讨厌的家伙要来吃午饭，因为想买一套买不起的瓷器，因为领唱牧师的太太对教长的妹妹说，小特伦查德用不了一两年就要变成个老头子了。……你呷着茶，风琴领起圣咏，太阳沉到墙下去了。……那是那边！这是这边！……这边呢，林间大道在烈日之下烫得像烧红的铁；它蜿蜒伸进森林深处，可极目所及，整条路都撒满了奔逃的人们丢下的东西——*好一片*家什！刀剑、匕首、步枪、弹壳，这些自然有，可还有书籍、信件、一把发刷、内衣、报纸——这些东西层层叠叠、乱作一团，步枪成堆，弹壳成百上千！烈日之下，大路上上下下躺着死人与垂死的人，俄国人同奥地利人混作一处。森林在道路上方和下方两面展开，从林子深处传出一阵接一阵的尖叫。这一片嘈杂鼎沸的人声里，什么调子都有：疯狂的调子、哀怨的调子、狂怒的调子、呜咽的调子。一个伤员正极其缓慢地往路对面拖拽自己的身子，那只几乎与腿断开的脚在他身后甩来甩去。一条从大路通向森林的小径被尸体垒满，淌成了一道血流。有些死人安安静静躺在路沟里，头枕着自己的手臂——时不时，一件你原以为死了的东西动了一动。……而森林里的尖叫不绝于耳，闹得你简直听不见炮弹声（此刻已真真是近在咫尺了）。……
+> 道路拐过弯去，我们便*当真*到了正中心！瞧吧，*这就是*我开战以来亲眼所见的最惨的景象——也许是我此生将见的最惨的一幕。你知道，人会回想起波尔切斯特那些旧日平平常常的午后：父亲打完高尔夫球归来，我自己腋下夹着一本小说，走进古老的红墙花园去喝茶，大教堂召唤晚祷的钟声正在墙外、绿茵广场的那一边鸣响，随后缓缓收梢，接着是风琴隐隐的低吟。头顶什么鸟儿在树间啁啾；抹了黄油的吐司整整齐齐码成一摞，小心搁在热水上面保温；蜂蜜，厚实的家常蛋糕，也许还有本地周报，那「你知道吗……」专栏正等着你品评一番。人还会为此恼火：因为明天有个讨厌的家伙要来吃午饭，因为想买一套买不起的瓷器，因为领唱牧师的太太对教长的妹妹说，小特伦查德用不了一两年就要变成个老头子了。……你呷着茶，风琴领起圣咏，太阳沉到墙下去了。……那是那边！这是这边！……这边呢，林间大道在烈日之下烫得像烧红的铁；它蜿蜒伸进森林深处，可极目所及，整条路都撒满了奔逃的人们丢下的东西——*好一片*家什！刀剑、匕首、步枪、弹壳，这些自然有，可还有书籍、信件、一把发刷、内衣、报纸——这些东西层层叠叠、乱作一团，步枪成堆，弹壳成百上千！烈日之下，大路上上下下躺着死人与垂死的人，俄国人同奥地利人混作一处。森林在道路上方和下方两面展开，从林子深处传出一阵接一阵的尖叫。这一片嘈杂鼎沸的人声里，什么调子都有：疯狂的调子、哀怨的调子、狂怒的调子、呜咽的调子。一个伤员正极其缓慢地往路对面拖拽自己的身子，那只几乎与腿断开的脚在他身后甩来甩去。一条从大路通向森林的小径被尸体垒满，淌成了一道血流。有些死人安安静静躺在路沟里，头枕着自己的手臂——时不时，一件你原以为死了的东西动了一动。……而森林里的尖叫不绝于耳，闹得你简直听不见炮弹声（此刻已真真是近在咫尺了）。……
 ===Original===
 > There *is*, you know, that world somewhere with the Rev. Someone lecturing on Fools and “the class ‘Ruysdael’ costing in the neighbourhood of $100.” At least, it’s very important if I’m to continue to keep my head steady that I should *know* that it is there!
 
@@ -5797,7 +5798,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 > We started for home at length. Our drive back was terrible. I find that I cannot linger any longer over this affair. Our carts drove over rough stones and ruts and we were four hours on the journey. Our wounded screamed all the way—one man died. … My candle is nearly out. I must find another. In one of its frantic leaps just now I fancied that I saw Marie standing near the door. She looked just as she always did, very kind though smiling. … Of course it was only the candle. I must be careful not to encourage these fancies. But God! how lonely I am tonight! I realise, I suppose, that there isn’t one single living soul in the world who cares whether I die tonight or not—not one. Durward will remember me, perhaps. No one else. And Marie would have cared. Yes, even married to Semyonov she would have cared—and remembered. And I could always have cared for her, been her friend, as she asked me. I’m pretty low tonight. If I could sleep. … Boof! … There goes the candle!
 
 ===Chinese===
-> 我们终于动身回家。回程可怕极了。我发觉，自己已无法再在这件事上多逗留笔墨。我们的车在乱石与车辙上颠簸，路上足足走了四个钟头。伤员们一路惨叫——又死了一个。……我的蜡烛快燃尽了。我得另找一支。方才烛火猛地一跳，我恍惚看见玛丽亚立在门边。她的模样一如往昔，虽含着笑意，却那样温柔。……当然，那不过是烛影作怪。我得当心，别纵容这些幻想。可是天哪！今夜我多么孤单！我想我算是明白了：这世上没有一个活人牵挂我今晚是死是活——一个也没有。杜沃德也许会记得我。再没有别人了。而玛丽亚本是会牵挂的。是的，哪怕嫁给了谢苗诺夫，她也会牵挂——也会记得。而我也本可以一直牵挂她，做她的朋友，正如她求过我的那样。今夜我情绪低落极了。要是能睡着就好了。……噗！……蜡烛灭了！
+> 我们终于动身回家。回程可怕极了。我发觉，自己已无法再在这件事上多逗留笔墨。我们的车在乱石与车辙上颠簸，路上足足走了四个钟头。伤员们一路惨叫——又死了一个。……我的蜡烛快燃尽了。我得另找一支。方才烛火猛地一跳，我恍惚看见玛丽立在门边。她的模样一如往昔，虽含着笑意，却那样温柔。……当然，那不过是烛影作怪。我得当心，别纵容这些幻想。可是天哪！今夜我多么孤单！我想我算是明白了：这世上没有一个活人牵挂我今晚是死是活——一个也没有。德沃德也许会记得我。再没有别人了。而玛丽本是会牵挂的。是的，哪怕嫁给了谢苗诺夫，她也会牵挂——也会记得。而我也本可以一直牵挂她，做她的朋友，正如她求过我的那样。今夜我情绪低落极了。要是能睡着就好了。……噗！……蜡烛灭了！
 
 ===Original===
 > *Wednesday, August 4th*. … I am growing accustomed, I suppose, to Semyonov’s company. After all, his contempt for me is an old thing, dating from the very first moment that he ever saw me. It has become now a commonplace to both of us. He is very silent now compared with the old days. There has been much work yesterday and today, but still last night I could not sleep. I think that he also did not sleep and we both lay there in the dark, thinking, I suppose, of the same thing. I thought even of myself, my sense of humour has never been very strong, but I can at any rate see that I am no very fine figure in life, and that whether such a man as I live or die can be of no great importance to anyone or anything, but I do most truly desire not to make more of the matter than is just. A man may have felt himself the most insignificant and useless of human creatures all his days, but face him with death and he becomes, by very force of the contrast, something of a figure.
@@ -5805,27 +5806,27 @@ I will give, on another page, my impression of him when I saw him on my return t
 
 ===Chinese===
 > *8 月 4 日，星期三。*……我想，我渐渐习惯同谢苗诺夫做伴了。毕竟，他对我的轻蔑是件老古董了，打他见我的头一眼起就有了。如今这在我们俩都已司空见惯。比起从前，他现在沉默多了。昨天和今天活儿都很繁重，可昨夜我仍睡不着。我想他也没睡着；我们两个就那样躺在黑暗里，想必想着同一件事。我甚至想到了自己：我的幽默感从来不强，可我至少看得出，我在生活中算不得什么了不起的人物，像我这样的人是死是活，对任何人、任何事都无足轻重；不过我也真真切切地不愿把这事看得过重。一个人也许一辈子都觉得自己是人类中最无足轻重、最无用的家伙，可一旦让他面对死亡，单凭这层反差，他也多少算个人物了。
-> 瞧瞧我吧：人生中唯一给过我欢乐与骄傲的东西，被夺走了。遭此剥夺之后，我本该滑回原先那种万念俱灰、无足轻重的老日子里去；可如今在这里，玛丽亚·伊万诺夫娜的死竟丝毫没有拦住我。我现在半信半疑：人的生死，可以任凭己意处置。倘若从一开始就知道这一点，我该能寻得多少东西啊！事已至此，我唯有善加利用。谢苗诺夫的轻蔑若在从前，准会吓得我魂飞魄散；可自他来此的那一夜之后，比起我们这段关系带来的亢奋——比起那件不由分说把我们拴在一处的东西，比起我确信此地这种局面正在他身上促成的种种奇异变化——那轻蔑就算不得什么了。两个月前，失去玛丽亚·伊万诺夫娜也许就把我毁掉了。如今同「我究竟是否失去了她」这个疑问、同这份追寻的自觉、同这*求知*的渴望相比，它又算得了什么？……
+> 瞧瞧我吧：人生中唯一给过我欢乐与骄傲的东西，被夺走了。遭此剥夺之后，我本该滑回原先那种万念俱灰、无足轻重的老日子里去；可如今在这里，玛丽·伊万诺夫娜的死竟丝毫没有拦住我。我现在半信半疑：人的生死，可以任凭己意处置。倘若从一开始就知道这一点，我该能寻得多少东西啊！事已至此，我唯有善加利用。谢苗诺夫的轻蔑若在从前，准会吓得我魂飞魄散；可自他来此的那一夜之后，比起我们这段关系带来的亢奋——比起那件不由分说把我们拴在一处的东西，比起我确信此地这种局面正在他身上促成的种种奇异变化——那轻蔑就算不得什么了。两个月前，失去玛丽·伊万诺夫娜也许就把我毁掉了。如今同「我究竟是否失去了她」这个疑问、同这份追寻的自觉、同这*求知*的渴望相比，它又算得了什么？……
 
 ===Original===
 > Durward and I have spoken sometimes of my dream of the Forest. It must seem to him now, as to myself, strangely fulfilled; but I believe that if I catch the beast it will only be to discover that there is a further quest beyond, and then another maybe beyond that. …
 > At the same time there’s the practical question of one’s nerve. If this strain of work continues, if the hot weather lasts, and if I don’t sleep, I shall have to take care. Three times during the last three days I have fancied that I have seen Marie Ivanovna, once in broad daylight in the Forest, once sitting on the sofa in our room, once at night near my bed. Of course this is the merest illusion, but I have hours now when I am not quite sure of things. Andrey Vassilievitch told me something of the same today—that he thought that he saw his wife and that Nikitin told him the same yesterday. The flies also are confusing and there’s a hot dry smell that’s disagreeable and prevents one from eating. I know that I must keep a clear head on these things. If only one could get away for an hour or two, right outside—but one is shut up in this Forest as though it were a green oven. … I ought to be sleeping now instead of writing all this. … I must say that I had a curious illusion ten minutes ago while I was writing this, that one of the wounded, in a bed near the door which is open, began to slip, bed and all, across the floor towards me. He did indeed come closer and closer to me, the bed moving in jerks as though it were pushed. This was, of course, simply because my eyes were tired. When I try to sleep they are hot and smarting. …
 
 ===Chinese===
-> 杜沃德和我有时谈起我那关于森林的梦。如今在他看来，想必也同在我看来一样，它离奇地应验了；可我相信，就算我逮住那头畜生，到头来也只会发现前面还有一重追寻，也许再过去，还有另一重。……
-> 与此同时，还有个神经撑不撑得住的实际问题。这样的工作压力若继续下去，炎热若持续不退，我若再睡不着，我就得当心了。最近三天里，我三次恍惚看见玛丽亚·伊万诺夫娜：一次是大白天在森林里，一次坐在我们屋里的沙发上，一次在夜里我的床边。这当然纯属幻象，可如今我有些时辰对事物把握不定了。安德烈·瓦西里耶维奇今天也对我说过类似的话——他觉得自己看见了亡妻，还说尼基京昨天对他讲过同样的事。苍蝇也搅得人昏头涨脑，还有一股燥热的干臭味，败人食欲。我知道，对这些我必须保持头脑清醒。哪怕能出去一两个钟头、到真正的外头去也好——可人被关在这森林里，就像关在一只绿色的烤炉里。……此刻我本该睡觉，而不是写这一切。……必须承认，十分钟前我写这些的时候，又生出一桩怪异的错觉：靠门那张床上的一个伤员——门正敞着——竟连人带床，开始朝我这边滑过地板来。他确确实实离我越来越近，床一颠一颠地挪动，仿佛被什么推着。这当然只是因为我的眼睛累了。想睡的时候，它们又热又刺痛。……
+> 德沃德和我有时谈起我那关于森林的梦。如今在他看来，想必也同在我看来一样，它离奇地应验了；可我相信，就算我逮住那头畜生，到头来也只会发现前面还有一重追寻，也许再过去，还有另一重。……
+> 与此同时，还有个神经撑不撑得住的实际问题。这样的工作压力若继续下去，炎热若持续不退，我若再睡不着，我就得当心了。最近三天里，我三次恍惚看见玛丽·伊万诺夫娜：一次是大白天在森林里，一次坐在我们屋里的沙发上，一次在夜里我的床边。这当然纯属幻象，可如今我有些时辰对事物把握不定了。安德烈·瓦西里耶维奇今天也对我说过类似的话——他觉得自己看见了亡妻，还说尼基京昨天对他讲过同样的事。苍蝇也搅得人昏头涨脑，还有一股燥热的干臭味，败人食欲。我知道，对这些我必须保持头脑清醒。哪怕能出去一两个钟头、到真正的外头去也好——可人被关在这森林里，就像关在一只绿色的烤炉里。……此刻我本该睡觉，而不是写这一切。……必须承认，十分钟前我写这些的时候，又生出一桩怪异的错觉：靠门那张床上的一个伤员——门正敞着——竟连人带床，开始朝我这边滑过地板来。他确确实实离我越来越近，床一颠一颠地挪动，仿佛被什么推着。这当然只是因为我的眼睛累了。想睡的时候，它们又热又刺痛。……
 
 ===Original===
 > I interrupt Trenchard’s diary to give a very brief account of the impression that was made on me by my visit to the three of them with some wagons four days after the date of the above entry. It must be remembered that I had not, of course, at this time read any of Trenchard’s diary, nor had I seen anything of him since the moment of Semyonov’s arrival. My chief impression during the interval had been my memory of Trenchard as I had last seen him, miserable, white-faced, unnerved. I had thought about him a good deal. Those days at the Otriad had been for the rest of us rather pleasantly tranquil. There was no question that we were relieved by the absence of Semyonov and Trenchard. Semyonov was no easy companion at any time and we had the very natural desire to throw off from us the weight of Marie Ivanovna’s unexpected death. I will not speak of myself in this matter, but for the others. She had not been very long in their company, she had been strange and unsettled in her behaviour, she had been engaged to a man, jilted him, and engaged herself to another—all within a very short period of time. I, myself, was occupied incessantly by my thoughts of her, but that was my own affair. The past week then with us had been tranquil and easy. On my arrival at the “Point” in the Forest I was met at once by a new atmosphere. For one thing the war here was on the very top of us. Only a few yards away, towards the end of the garden, they were digging trenches. Somewhere beyond the windows, in the Forest, a battery had established itself near a clearing at the edge of a hill, the guns disguised with leaves and branches. Soldiers were moving incessantly to and fro. The house seemed full of wounded, wagons coming and going. They were digging graves in the garden, and sheeted bodies were lying in the orchard.
 
 ===Chinese===
-> 这里暂且打断特伦查德的日记，简短记一笔：在上则日记的日期之后第四天，我带着几辆大车去看望他们三位，所得的印象如何。必须记住，那时我当然还没有读过特伦查德的任何日记，而且自谢苗诺夫到达的那一刻起，我再没见过他。这段日子里，盘踞我心头的主要印象，便是记忆中我最后见到的特伦查德：悲苦，面无人色，心神涣散。我时常惦记他。在支队（Otriad）的那几天，对我们其余的人来说倒是相当安宁惬意。毫无疑问，谢苗诺夫和特伦查德不在，我们都松了口气。谢苗诺夫无论什么时候都不是个好相处的伴儿，何况我们还有一个再自然不过的愿望：把玛丽亚·伊万诺夫娜猝然离世这份沉重，从肩上卸下去。这件事我不说自己，只说旁人。她同他们相处的时间并不长，举止古怪，心神不定；她与一位男士订过婚，甩了人家，又同另一位订了婚——这一切全发生在短短一段日子里。我自己倒是无时无刻不在想她，但那是我自己的事。总之，我们那边过去的一周平静而安逸。可我一抵达森林里那处「据点」，立刻迎面撞上一种全然不同的气氛。首先，战争在这里就骑在我们头顶上。离房子只有几码远、朝花园尽头去的地方，人们正在挖堑壕。窗外的森林里某处，一支炮队在山坡边上的林间空地扎了营，大炮都用枝叶伪装起来。士兵们不停地来来往往。屋里似乎挤满了伤员，大车来来去去。花园里正在挖坟，果园里停放着一具具蒙着床单的尸体。
+> 这里暂且打断特伦查德的日记，简短记一笔：在上则日记的日期之后第四天，我带着几辆大车去看望他们三位，所得的印象如何。必须记住，那时我当然还没有读过特伦查德的任何日记，而且自谢苗诺夫到达的那一刻起，我再没见过他。这段日子里，盘踞我心头的主要印象，便是记忆中我最后见到的特伦查德：悲苦，面无人色，心神涣散。我时常惦记他。在支队的那几天，对我们其余的人来说倒是相当安宁惬意。毫无疑问，谢苗诺夫和特伦查德不在，我们都松了口气。谢苗诺夫无论什么时候都不是个好相处的伴儿，何况我们还有一个再自然不过的愿望：把玛丽·伊万诺夫娜猝然离世这份沉重，从肩上卸下去。这件事我不说自己，只说旁人。她同他们相处的时间并不长，举止古怪，心神不定；她与一位男士订过婚，甩了人家，又同另一位订了婚——这一切全发生在短短一段日子里。我自己倒是无时无刻不在想她，但那是我自己的事。总之，我们那边过去的一周平静而安逸。可我一抵达森林里那处「据点」，立刻迎面撞上一种全然不同的气氛。首先，战争在这里就骑在我们头顶上。离房子只有几码远、朝花园尽头去的地方，人们正在挖堑壕。窗外的森林里某处，一支炮队在山坡边上的林间空地扎了营，大炮都用枝叶伪装起来。士兵们不停地来来往往。屋里似乎挤满了伤员，大车来来去去。花园里正在挖坟，果园里停放着一具具蒙着床单的尸体。
 
 ===Original===
 > My friends greeted me, seemed glad to see me for a moment, and then pursued their business. I was entirely outside their life. Only ten days before I had felt a closer intimacy with Trenchard, Andrey Vassilievitch and Nikitin than I had ever had with any of them. Now I simply did not exist for them. It was not the work that excluded me. The evening that passed then was an easy evening—very little to do. We spent most of the night in playing chemin-de-fer. No, it was not the work. It was quite simply that something was happening to all of them in which I had no concern. They were all changed and about them all—yes, even, I believe, about Semyonov—there was an air of suppressed excitement, rather the excitement that schoolboys have, when they have prepared some secret forbidden defiance or adventure. Trenchard, whom I had left in the depths of a lethargic depression, was most curiously preoccupied. He looked at me first as though he did not perfectly remember me. He, assuredly, was not well. His eyes were lined heavily, his white cheeks had a flush of red that burnt there feverishly, and he seemed extraordinarily thin. He was restless, his eyes were never still, and I saw him sometimes fix them, in a strange way, upon some object as though he would assure himself that it was there. He was obviously under the influence of some deep excitement. He told me that he was sleeping badly, that his head ached, and that his eyes hurt him, but he did not seem distressed by these things. He was too strongly absorbed by something to be depressed. He treated me and everything around him with impatience, as though he could not wait for something that he was expecting.
 
 ===Chinese===
-> 我的朋友们招呼我，有一瞬似乎很高兴见到我，随即又各自忙各自的事去了。我全然被隔在他们的生活之外。仅仅十天以前，我还感到与特伦查德、安德烈·瓦西里耶维奇和尼基京的亲密胜过以往任何时候。如今，我在他们眼里简直不存在。把我排除在外的并不是工作。那一晚过得很清闲——几乎无事可做。大半夜我们都在打铁路牌（chemin-de-fer）。不，不是工作的缘故。原因很简单：他们每个人身上都在发生着一件事，而我与那件事毫无干系。他们全都变了，而且他们所有人周围——是的，我相信，连谢苗诺夫周围也一样——都笼着一种强自按捺的亢奋，倒更像学童们的那种兴奋劲儿，当他们谋划好了什么背着人的、犯禁的反抗或冒险。我离开时，特伦查德还深陷在麻木的消沉里，此刻却出奇地心事重重。他起先望着我，仿佛记不太清我是谁了。他肯定身子不适。他眼圈乌黑，白皙的面颊上浮着一片红晕，在那里灼灼发烧，人瘦得吓人。他坐立不安，目光没有一刻安定；我看见他有时会怪异地把眼睛钉在某件东西上，仿佛要向自己确认那东西确实在那里。他显然正被某种深深的激动支配着。他告诉我他睡不好、头疼、眼睛疼，可他似乎并不为这些苦恼。他被某件事吸得太深，深得无暇消沉。他对待我、对待他周围的一切，都带着一股不耐烦，仿佛等不及某件他正盼着的事。
+> 我的朋友们招呼我，有一瞬似乎很高兴见到我，随即又各自忙各自的事去了。我全然被隔在他们的生活之外。仅仅十天以前，我还感到与特伦查德、安德烈·瓦西里耶维奇和尼基京的亲密胜过以往任何时候。如今，我在他们眼里简直不存在。把我排除在外的并不是工作。那一晚过得很清闲——几乎无事可做。大半夜我们都在打铁路牌。不，不是工作的缘故。原因很简单：他们每个人身上都在发生着一件事，而我与那件事毫无干系。他们全都变了，而且他们所有人周围——是的，我相信，连谢苗诺夫周围也一样——都笼着一种强自按捺的亢奋，倒更像学童们的那种兴奋劲儿，当他们谋划好了什么背着人的、犯禁的反抗或冒险。我离开时，特伦查德还深陷在麻木的消沉里，此刻却出奇地心事重重。他起先望着我，仿佛记不太清我是谁了。他肯定身子不适。他眼圈乌黑，白皙的面颊上浮着一片红晕，在那里灼灼发烧，人瘦得吓人。他坐立不安，目光没有一刻安定；我看见他有时会怪异地把眼睛钉在某件东西上，仿佛要向自己确认那东西确实在那里。他显然正被某种深深的激动支配着。他告诉我他睡不好、头疼、眼睛疼，可他似乎并不为这些苦恼。他被某件事吸得太深，深得无暇消沉。他对待我、对待他周围的一切，都带着一股不耐烦，仿佛等不及某件他正盼着的事。
 ===Original===
 > I have seen in this business of the war strange things that nerves can do with the human mind and body. I have seen many men who remain with their nerves as strong as steel from the first to the last, but this is, I should say, the exception and only to be found with men of a very unimaginative character. As regards Trenchard one must take into account his recent loss, the sudden stress of incessant exhausting work, the flaming weather and the constant companionship of the one human being of all others most calculated to disturb his tranquillity. But in varying degrees I think that everyone in this place was at this time working under a strain of something abnormal and uncalculated. The very knowledge that the attack was now being pressed severely and that we had so little ammunition with which to reply, was enough to strain the nerves of everyone. Trenchard told me, in the course of the conversation, that I had with him during my second day’s stay, that his visit to the lines some days earlier (this is the visit of which he speaks in his diary) had greatly upset him. He had been disturbed apparently by the fact that there were not sufficient wagons. The whole sense of the Forest, he told me, was a strain to him, the feeling that he could not escape from it, the thought of its colour and heat and at the same time its ugliness and horror, the cholera scarecrow in it, and the deserted town and all the horrors of the recent attacks. The dead Austrians and Russians. … But I repeat, most emphatically, that he was not depressed by this. It was rather that he wished to keep his energies fresh and clear for some purpose of his own, and was therefore disturbed by anything that threatened his health. He was not quite well, he told me—headaches, not sleeping—but that “he had it well in control.”
 
@@ -5836,7 +5837,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 > And here now is a strange thing. One of the chief purposes of my visit had been to persuade one of the four men to return with me to the Otriad. Molozov had asserted very emphatically that none of them should be compelled against their will to return to Mittövo, but he thought that it would be well if, considering the strain of the work and the Position, they were to take it in turns to have a day or two’s rest and so relieve one another. I had had no doubt that this would be very acceptable to them, but on my proposing it, was surprised to receive from each of them individually an abrupt refusal even to consider the matter. At the same time they assured me, severally, that the one or the other of them needed, very badly, a rest. After I had spoken, Nikitin, taking me aside, told me that he thought that Andrey Vassilievitch would be better at Mittövo. “He is a little in the way here,” he said. “Certainly he does his best, but this is not his place.” Nikitin wore the same preoccupied air as the others.—“Whatever you do,” he said, “don’t let Andrey know that I spoke to you.” Andrey Vassilievitch, on his side with much nervousness and self-importance, told me that he thought that Nikitin was suffering from overwork and needed a complete rest. “You know, Ivan Andreievitch, he is really not at all well; I sleep in the same room. He talks in his sleep, fancies that he sees things … very odd—although this hot weather … I myself for the matter of that …” and then he nervously broke off.
 
 ===Chinese===
-> 接下来是一桩怪事。我此行的主要目的之一，本是劝四人中的一位随我回支队去。莫洛佐夫（Molozov）曾斩钉截铁地主张，不得违逆他们任何人的意愿，强迫他们回米特沃（Mittövo）去；但他认为，考虑到工作的重压和眼下的阵地，他们最好轮流歇上一两天，彼此替换着喘口气。我原以为这提议正中他们下怀，谁知一经提出，竟吃惊地收到他们每个人不约而同的断然回绝，连考虑一下都不肯。可与此同时，他们又各自向我保证：他们当中的某一位，迫切需要休息。我说明来意之后，尼基京把我拉到一边，说他认为安德烈·瓦西里耶维奇还是回米特沃去比较好。「他在这儿有点碍事，」他说，「他确实是尽心尽力，可这里不是他该待的地方。」尼基京同旁人一样，一副心事重重的样子。——「无论如何，」他说，「别让安德烈知道我同您说过这话。」安德烈·瓦西里耶维奇呢，也带着一肚子紧张和自命不凡来告诉我，说尼基京劳累过度，需要彻底休整。「您是知道的，伊万·安德烈耶维奇（Ivan Andreievitch），他实在是一点都不好；我跟他睡同一间屋。他说梦话，总疑心自己看见了什么……非常古怪——虽说天气这么热……说到我自己，其实也……」说到这里，他紧张地收住了话头。
+> 接下来是一桩怪事。我此行的主要目的之一，本是劝四人中的一位随我回支队去。莫洛佐夫曾斩钉截铁地主张，不得违逆他们任何人的意愿，强迫他们回米托沃去；但他认为，考虑到工作的重压和眼下的阵地，他们最好轮流歇上一两天，彼此替换着喘口气。我原以为这提议正中他们下怀，谁知一经提出，竟吃惊地收到他们每个人不约而同的断然回绝，连考虑一下都不肯。可与此同时，他们又各自向我保证：他们当中的某一位，迫切需要休息。我说明来意之后，尼基京把我拉到一边，说他认为安德烈·瓦西里耶维奇还是回米托沃去比较好。「他在这儿有点碍事，」他说，「他确实是尽心尽力，可这里不是他该待的地方。」尼基京同旁人一样，一副心事重重的样子。——「无论如何，」他说，「别让安德烈知道我同您说过这话。」安德烈·瓦西里耶维奇呢，也带着一肚子紧张和自命不凡来告诉我，说尼基京劳累过度，需要彻底休整。「您是知道的，伊万·安德烈耶维奇，他实在是一点都不好；我跟他睡同一间屋。他说梦话，总疑心自己看见了什么……非常古怪——虽说天气这么热……说到我自己，其实也……」说到这里，他紧张地收住了话头。
 
 ===Original===
 > But with all this they did not seem to quarrel with one another. It is true that I discovered a kind of impatience, especially between Andrey Vassilievitch and Nikitin, the kind of restlessness that you see sometimes between two horses which are harnessed together. Semyonov (he paid no attention to me at all during my visit) treated Trenchard quite decently, and I observed on several occasions his look of puzzled curiosity at the man—a look to which I have alluded before. He spoke to him always in the tone of contemptuous banter that he had from the beginning used to him: “Well, Mr., I suppose that you couldn’t bring a big enough bandage however much you were asked to. But why choose the smallest possible. …”
@@ -5854,7 +5855,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 > It was, I suppose, the first time in his life that the fulfilment of his desire had been denied him. Had Marie Ivanovna lived, and had he attained with her his complete satisfaction, he would have tired of her perhaps as he had tired of many others, and have remained only the stronger cynic. But she had eluded him, eluded him at the very moment of her freshness and happiness and triumph. What defeat to his proud spirit was working now in him? What longing? What fierce determination to secure even now his ends? The change that I fancied in him was perhaps no more than his bracing of his strength and courage to face new conditions. Death had robbed him of his possession—so much the worse then for Death!
 
 ===Chinese===
-> 我想，这该是他生平头一遭，欲望的兑现遭到了拒绝。倘若玛丽亚·伊万诺夫娜活了下来，倘若他在她身上得到了全然的满足，他也许会像对许多别个那样对她生厌，到头来只剩一个更彻底的愤世者。可她从他身边溜走了，偏偏在她最鲜妍、最幸福、最得意的时刻溜走了。此刻，怎样的挫败正在他骄傲的心魂里翻搅？怎样的渴望？怎样一种哪怕到此地步也要达到目的的狠劲？我在他身上设想的那种变化，也许不过是他抖擞起气力与勇气，去迎接新的局面罢了。死亡抢走了他的所有物——那么，更倒霉的只能是死亡自己！
+> 我想，这该是他生平头一遭，欲望的兑现遭到了拒绝。倘若玛丽·伊万诺夫娜活了下来，倘若他在她身上得到了全然的满足，他也许会像对许多别个那样对她生厌，到头来只剩一个更彻底的愤世者。可她从他身边溜走了，偏偏在她最鲜妍、最幸福、最得意的时刻溜走了。此刻，怎样的挫败正在他骄傲的心魂里翻搅？怎样的渴望？怎样一种哪怕到此地步也要达到目的的狠劲？我在他身上设想的那种变化，也许不过是他抖擞起气力与勇气，去迎接新的局面罢了。死亡抢走了他的所有物——那么，更倒霉的只能是死亡自己！
 
 ===Original===
 > Upon this day of icy cold, as I write these words, I am afraid that my account may be taken as an extravagant and unjustified conceit. But that I do most honestly believe it not to be. I myself felt, during my two days’ stay in that place, the strangest contact with new experiences, new developments, new relationships. Normal life had been left utterly behind and there was nothing to remind one of it save perhaps that “Report on New Mexico” still there on the dusty table. But there was the heat; there were the wheeling, circling clouds of flies, now in lines, now in squares, now broken like smoke, now dim like vapour; there was that old familiar smell of dust and flesh, chemicals and blood; there were the men dying and broken, fighting like giants, defeating fears and terrors that hung like grey shadows about the doors and windows of the house. … Every incident and experience that we had had at the war, every incident and experience that I have related in these pages seemed to be gathered into this house. … As I look back upon it now it seems, without any extravagance at all, the very heart of the fortress of the enemy. I do not mean in the least that life was solemn or pretentious or heavy. It was careless, casual, as liable to the ridiculous intervention of unimportant things as ever it had been; but it was life pressed so close to the fine presence of Fate that you could hear the very beating of his heart. And *in* this Fortress it seemed to me that I, who was watching, outside the lives of these others, an observer only whom, perhaps, this same Fate despised, asked of God a sign. I saw suddenly here the connection, for which I had been waiting, between the four men: There they were, Nikitin and Andrey, Semyonov and Trenchard—Two Wise Men and Two Fools—surely the rivalry was ludicrous in its inequality … and yet God does not judge as men do. Nikitin and Semyonov or Andrey and Trenchard? Who would be taken and who left? I recalled Semyonov’s jesting words: “Even though it’s the wise men succeed in this world I don’t doubt it’s the fools have their way in the next.”
@@ -5870,7 +5871,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 ===Chinese===
 > 我等候着我的征兆。……
 > 最后，我听得见有人会如此反驳：大家忙成那样，哪里还顾得上什么关系、什么关系的深浅微妙。可恰恰是这一点助成了当时的局面：就在工作最吃紧的当口，却有许多钟头、许许多多钟头，简直无事可做。那时若是睡不着，日子就真是难熬了。况且，即便在工作自身的忙乱之中，人也会察觉，现实的全套行头正从自己身上滑落。它们一件件溜走，于是人晕头转向，开始怀疑自己眼睛、头脑、耳朵的见证，而疲惫一记又一记地捶打着人的知觉。……那种紧张是什么滋味，我是领教过的。
-> 到达后的第二个早晨，我离开那里，独自返回米特沃。
+> 到达后的第二个早晨，我离开那里，独自返回米托沃。
 
 ===Original===
 > *Trenchard’s Diary. Tuesday, August 10.* Durward has been here for two days. He’s a good fellow but I seem rather to have lost touch with him during these last days. Then he’s rather bloodless—a little more humour would cheer him up wonderfully. We’ve all been in mad spirits today as though we were drunk. The battery officers have got a gramophone that we turned on. We danced a bit although it’s hot as hell. … Then in the evening my spirits suddenly went; Andrey Vassilievitch gets on one’s nerves. His voice is tiresome and I’m tired of his wife. He tells me that he thinks he sees her at night. “Do I think it likely?” Silly little ass—just the way to rot his nerves. Funny thing tonight. We were playing chemin-de-fer. Suddenly Semyonov said:
@@ -5881,7 +5882,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 > “Suppose we play for it?”
 
 ===Chinese===
-> *特伦查德的日记。8 月 10 日，星期二。*杜沃德来两天了。他是个好人，可这些天我似乎同他疏远了些。再说他这人有点缺乏血气——多几分幽默，他准会痛快许多。今天我们个个兴高采烈得发狂，像喝醉了似的。炮队的军官们弄到一架留声机，我们打开了它。我们还跳了一会儿舞，尽管热得像地狱。……可到了晚上，我的兴致忽然没了；安德烈·瓦西里耶维奇真磨人的神经。他的嗓音叫人厌烦，他那位夫人我也听腻了。他对我说，他觉得自己夜里看得见她。「你说这可能吗？」小蠢货一个——这恰恰是作践自己神经的法子。今晚有桩趣事。我们在打铁路牌。谢苗诺夫忽然说：
+> *特伦查德的日记。8 月 10 日，星期二。*德沃德来两天了。他是个好人，可这些天我似乎同他疏远了些。再说他这人有点缺乏血气——多几分幽默，他准会痛快许多。今天我们个个兴高采烈得发狂，像喝醉了似的。炮队的军官们弄到一架留声机，我们打开了它。我们还跳了一会儿舞，尽管热得像地狱。……可到了晚上，我的兴致忽然没了；安德烈·瓦西里耶维奇真磨人的神经。他的嗓音叫人厌烦，他那位夫人我也听腻了。他对我说，他觉得自己夜里看得见她。「你说这可能吗？」小蠢货一个——这恰恰是作践自己神经的法子。今晚有桩趣事。我们在打铁路牌。谢苗诺夫忽然说：
 > 「假如莫洛佐夫说，我们中间只许留下一个呢。」随后是一片沉默。我们四人面面相觑。我只知道一件事：只要我做得了主，什么也别想把我从这里挪走。接着谢苗诺夫说：
 > 「那当然，留下来的只能是我。」
 > 我们立刻群起而攻之。真该听听尼基京是怎么说的！我简直不信他肚里还有这么一股火。谢苗诺夫自然不动声色，脸上挂着他那副可恶的笑。
@@ -5895,10 +5896,10 @@ I will give, on another page, my impression of him when I saw him on my return t
 > Meanwhile, the firing’s very close tonight. They say the Austrians have taken Vulatch. Shocking, our lack of ammunition. … God! The heat!
 
 ===Chinese===
-> 我们同意了。谁翻出红心A，谁就留下。此后屋里静得连根针落地都听得见。我从未体会过那一刻的心情。万一要我回去，把谢苗诺夫留在这里呢！他们都说，进攻随时可能朝这个方向发展。万一到时候谢苗诺夫在这里，而我不在。……可我到底想要什么？我要的是重新贴近玛丽亚，去到谢苗诺夫够不着我们的地方。我相信，若不是有他在，她本会一直惦记着我的。不管死亡是什么，我必须*弄个明白*。……倘若死后一无所有，也就罢了。倘若死后*另有所在*——那么她在，我也在，我会找到她，而且必须独自找到她。如今我的生命里，除这一件事外再无别物了。我坐在那里望着纸牌，把这一切都想得明明白白，清清楚楚地知道：我必须摆脱谢苗诺夫。这里头没有半点疯狂。有他在，我便什么都不是——可一旦没有他，倘若我能重新同她在一起——我这个人向来谁都轻易能把我压倒，唯独在这件事上，我至少能坚强一回。我不恨他，可我知道，只要我们在一起，他就永远占先。而如今，我们就像被尾巴拴在一处的狗，被各自对玛丽亚的思念拴在一起。……
+> 我们同意了。谁翻出红心A，谁就留下。此后屋里静得连根针落地都听得见。我从未体会过那一刻的心情。万一要我回去，把谢苗诺夫留在这里呢！他们都说，进攻随时可能朝这个方向发展。万一到时候谢苗诺夫在这里，而我不在。……可我到底想要什么？我要的是重新贴近玛丽，去到谢苗诺夫够不着我们的地方。我相信，若不是有他在，她本会一直惦记着我的。不管死亡是什么，我必须*弄个明白*。……倘若死后一无所有，也就罢了。倘若死后*另有所在*——那么她在，我也在，我会找到她，而且必须独自找到她。如今我的生命里，除这一件事外再无别物了。我坐在那里望着纸牌，把这一切都想得明明白白，清清楚楚地知道：我必须摆脱谢苗诺夫。这里头没有半点疯狂。有他在，我便什么都不是——可一旦没有他，倘若我能重新同她在一起——我这个人向来谁都轻易能把我压倒，唯独在这件事上，我至少能坚强一回。我不恨他，可我知道，只要我们在一起，他就永远占先。而如今，我们就像被尾巴拴在一处的狗，被各自对玛丽的思念拴在一起。……
 > 好了，反正红心A是我翻出来的。看见它那一刻，我的心简直整个儿翻了个个儿。旁人一言不发。半晌，只有谢苗诺夫开口：
 > 「好吧，先生，真到了那一步，我们就得让他们明白，此地非有我们*两个*人不可。你我二人若是分了开——那可万万不行——」
-> 还有，今晚炮火近得很。听说奥地利人攻下了武拉奇（Vulatch）。我们的弹药匮乏，骇人听闻。……天哪！这天气热得要命！
+> 还有，今晚炮火近得很。听说奥地利人攻下了武拉奇。我们的弹药匮乏，骇人听闻。……天哪！这天气热得要命！
 
 ## V The Door Closes Behind Them / 五 门在他们身后关上了
 
@@ -5911,7 +5912,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 ===Chinese===
 *特伦查德的日记。8 月 14 日，星期六。……*
 
-> T——上尉（Captain T———）今天下午四点半去世了。这对我是一大震动。他那么年轻，那么健壮。人人都说他前程远大。他在米特沃同我们一起吃过几顿饭，他的活力一直吸引着我——一种被约束着、被操练得指向某个明确目标的活力。他本可能成为一个了不起的人物。……我想，他腹部的伤并不怎么疼。到最后，他平静得出奇。说来奇怪：在国内，死亡是那么可怕，有它冗长的仪礼、成群的亲属、慢慢的凋零——而在这里，我见过的死亡，十之八九都是安宁的，甚至是快乐的。这是最实在的实情，凡在这里工作过的人都能作证。一次又一次，我看见那种惊讶的、近乎吃惊的兴味一闪而过；一次又一次，我觉察到——在眼睛*后面*，而不是*在*眼睛里面——那种神情，就像一个人面对新环境、一片好风景或一桩突然的消息时又惊又喜的样子。这不能拿来为宗教、为任何信条或教义作论证；我只想说，这里就是如此：死亡似乎是幸福的，是一桩崭新的、出乎意料的事情的开端。……我相信，就连谢苗诺夫这样死硬的愤世者，也会支持我这个说法。年轻的 T——上尉咽气时，只有我和谢苗诺夫守在他身边。谢苗诺夫喜欢这个人，为救他尽了全力。可此刻他被他的死吸引住了——全神*贯注*，仿佛要从那具骤然显得如此空洞、如此无意义的躯壳里，把这个秘密硬撕出来。
+> T——上尉（Captain T———）今天下午四点半去世了。这对我是一大震动。他那么年轻，那么健壮。人人都说他前程远大。他在米托沃同我们一起吃过几顿饭，他的活力一直吸引着我——一种被约束着、被操练得指向某个明确目标的活力。他本可能成为一个了不起的人物。……我想，他腹部的伤并不怎么疼。到最后，他平静得出奇。说来奇怪：在国内，死亡是那么可怕，有它冗长的仪礼、成群的亲属、慢慢的凋零——而在这里，我见过的死亡，十之八九都是安宁的，甚至是快乐的。这是最实在的实情，凡在这里工作过的人都能作证。一次又一次，我看见那种惊讶的、近乎吃惊的兴味一闪而过；一次又一次，我觉察到——在眼睛*后面*，而不是*在*眼睛里面——那种神情，就像一个人面对新环境、一片好风景或一桩突然的消息时又惊又喜的样子。这不能拿来为宗教、为任何信条或教义作论证；我只想说，这里就是如此：死亡似乎是幸福的，是一桩崭新的、出乎意料的事情的开端。……我相信，就连谢苗诺夫这样死硬的愤世者，也会支持我这个说法。年轻的 T——上尉咽气时，只有我和谢苗诺夫守在他身边。谢苗诺夫喜欢这个人，为救他尽了全力。可此刻他被他的死吸引住了——全神*贯注*，仿佛要从那具骤然显得如此空洞、如此无意义的躯壳里，把这个秘密硬撕出来。
 > 「唉，他走得快活，我很欣慰。」他对我说。随后他站在那里，好奇地打量我。我也回望他。我们俩谁也没有再说什么。我正在发现的这些，我想，都不过是些老生常谈。唯一要紧的是：这场战争里，大约有一千万人正像我一样，各自发现着这些道理。谁能说这会意味着什么？我在这里没有见过异象，也没有遇见过见过异象的人，可有些确凿无疑的事实——不是轻易就能打发掉的东西。
 
 ===Original===
@@ -5920,7 +5921,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 
 ===Chinese===
 > *8 月 15 日，星期日。*这里的情形相当不妙。奥地利人攻下了武拉奇。左右两翼，他们都在推进。他们随时可能抵达这里。俄国士兵的壮伟，实在非任何赞颂所能穷尽。我不知道法国和英国的人们可曾意识到：过去三个月里，他在这里是以一发子弹对十发子弹在作战。他站在战壕里，几乎手无寸铁地面对一个资源仿佛无穷无尽的敌人——可什么也不能让他后退。无论德国人可能取得怎样的进展，我看见俄国一次又一次地回来。我发自灵魂最深处地、而且更要紧的是，凭着我在这里亲眼所见的冷静见证相信：她新精神中诞生的那股冲力，没有任何东西能够阻挡。这场战争，对她而言是一部世界历史的开端。
-> 克雷洛夫今天下午说，他认为我们该离开此地，把大车弄出来，往后撤。可我们怎么能走？此时此刻，我们怎么能走？我们眼下正处在一个最要紧的岔路口——多退十二俄里回米特沃，对许多伤员也许就是生死之别，而师里的医生们，克雷洛夫自己也承认，早已忙得脱不开身。我们实在丢不下他们。……这里一直有些乱。似乎找不到一个负责的人来给我们下命令。我想，马克西莫夫上校（Colonel Maximoff）把我们忘了。不管怎样，我想我们必须在这里再坚守一天一夜。也许明天就能走。……
+> 克雷洛夫今天下午说，他认为我们该离开此地，把大车弄出来，往后撤。可我们怎么能走？此时此刻，我们怎么能走？我们眼下正处在一个最要紧的岔路口——多退十二俄里回米托沃，对许多伤员也许就是生死之别，而师里的医生们，克雷洛夫自己也承认，早已忙得脱不开身。我们实在丢不下他们。……这里一直有些乱。似乎找不到一个负责的人来给我们下命令。我想，马克西莫夫上校把我们忘了。不管怎样，我想我们必须在这里再坚守一天一夜。也许明天就能走。……
 
 ===Original===
 > I had a queer experience this afternoon. I don’t want to make too much of it but here it is. I went up to my room this afternoon at five to get some sleep, as I’m on duty tonight. I lay down and shut my eyes and then, of course, as I always do, immediately saw Marie Ivanovna. I know quite clearly that this present relationship to her cannot continue for long or I shall be off my head. I can see myself quite clearly as though I were outside myself, and I know that I’m madder now than I was a week ago. For instance in this business of Marie Ivanovna, I knew then that my seeing her was an illusion﻿—now I am not quite sure. I knew a week ago that I saw her because she is so much in my thoughts, because of the intolerable heat, because of the Flies and the Forest, because of Semyonov. I am not sure now whether it is not *her* wish that I should see her. She comes as she came on those last days before she left me﻿—with all the kindness in her eyes that no other human being has ever given me before, nor will ever give me again. Today I looked and was not sure whether she were gone or no. I was not sure of several things in the room and as I lay there I said to myself, “Is that really a looking-glass or no?” “If I tried could I touch it or would it fade from under my hand?” The room was intolerably close and there was a fly who persecuted me. As I lay there he came and settled on my hand. He waited, watching me with his wicked sneering eyes, then he crept forward, and waited again, rubbing his legs one against the other. Then very slyly, laughing to himself, he began to tickle me. I slashed with my hand at him, he flew into the air, sneering, then with a little *ping* settled on the back of my neck. I vowed that I would not mind him; I lay still. He began then to crawl very slowly forward towards my chin, and it was as though he were dragging spidery strands of nerves through my body, fitting them all on to stiff, tight wires. He reached my chin, and then again, sneering up into my eyes, he began to tickle. I thought once more that I had him, but once again he was in the air. Then, after waiting until I had almost sunk back into sleep, he did the worst thing that a fly can do, began, very slowly, to crawl down the inside of my pince-nez (I had been trying to read). He got between the glass and my eyelash and moved very faintly with his damnable legs. Then my patience went﻿—I did what during these last days I have vowed not to do, lost my control, jumped from my bed, and cursed with rage.﻿ ﻿…
@@ -5959,14 +5960,14 @@ I will give, on another page, my impression of him when I saw him on my return t
 > Meanwhile, for the good of my health, I’m figuring very clearly to myself all the physical features of this place. It’s a long white house, two-storied. The front door has broken glass over it and there’s a litter of tumbled bricks on the top step. After you’ve gone through the front door you come into the hall where the wounded are as thick as flies. You go through the hall and turn to the left. There’s a pantry place on your right all full of flies and when you open the door they unsettle with a great buzz and shift into all sorts of shapes and patterns. Next to them is our sitting-room, the horrid place always dirty and stifling. Then there’s the operating-room, then another room for beds, then the kitchen. Outside to the right there’s the garden, dry now with the heat, and the orchard smells of the men they’ve buried in it. To the left, after a little clearing, there’s the forest always green and glittering. The men are in the trenches now, the new ones that were made last week, so I suppose that we shall be in the thick of it very shortly. That battery at the edge of the hill has been banging away all the morning. What else is there? There’s an old pump just outside the sitting-room window. There’s a litter of dirty paper and refuse there, too, that the flies gather round. There’s an old barn away to the right where some horses are and two cows. I have to keep my mind on these things because I know they’re real. You can touch them with your hands and they’ll still be there even if you go away﻿—they won’t walk with you as you move. So I must fasten on to these things about which there can’t be any doubt. In the same way I like to remember that book in the sitting-room﻿—Mr. Glass who lectured on “Fools,” the Ruysdael, and the Normal Pupils who acted *Othello*. They’re real enough and are probably somewhere now quietly studying, or teaching, or sleeping﻿—I envy them.﻿ ﻿…
 
 ===Chinese===
-> *8 月 16 日，星期一。*……主啊！这没完没了的包扎，清洗污秽的伤口，削去烂肉参差的边缘，闻着、吸着、咽下血、灰与污垢——我实在厌倦透了。这些可怜的人！他们的勇敢不是我这支笔写得出的。这些天他们来的时候，眼睛发怔，耳朵震聋。炮声的确从昨天下午起就没有停过。据说奥地利人正竭尽全力，要突破到河边、渡过河去。我们在尽力阻拦他们，可我们能做什么呢？根本**没有弹药**！这里的军官们绝望得几乎要哭出来，士兵们心里明白，却照样往前去，带着他们的快活、他们的服从、他们温和的善良——走进那座绿色的地狱去遭屠戮，倘若走运，再从里面出来时，也已肢体残缺、扭曲变形，眼里盛满恐怖。我想，这件事怪不得任何人。在日报上写文章多么容易：德国人备战了而我们没有，过上一两个月，一切都会好起来。……一两个月！这话对我们这些困在这片森林里的人说说看，听听我们怎么笑！……
+> *8 月 16 日，星期一。*……主啊！这没完没了的包扎，清洗污秽的伤口，削去烂肉参差的边缘，闻着、吸着、咽下血、灰与污垢——我实在厌倦透了。这些可怜的人！他们的勇敢不是我这支笔写得出的。这些天他们来的时候，眼睛发怔，耳朵震聋。炮声的确从昨天下午起就没有停过。据说奥地利人正竭尽全力，要突破到河边、渡过河去。我们在尽力阻拦他们，可我们能做什么呢？根本*没有弹药*！这里的军官们绝望得几乎要哭出来，士兵们心里明白，却照样往前去，带着他们的快活、他们的服从、他们温和的善良——走进那座绿色的地狱去遭屠戮，倘若走运，再从里面出来时，也已肢体残缺、扭曲变形，眼里盛满恐怖。我想，这件事怪不得任何人。在日报上写文章多么容易：德国人备战了而我们没有，过上一两个月，一切都会好起来。……一两个月！这话对我们这些困在这片森林里的人说说看，听听我们怎么笑！……
 > 同时，为了我这身体起见，我正在心里清清楚楚地勾画这地方的一切形貌。这是一幢长长的白房子，两层。前门上方玻璃已经破碎，最上面一级台阶上散落着一堆塌落的砖块。穿过前门便是门厅，伤员在里面多得像苍蝇。穿过门厅向左拐。右手边有一间像是食品储藏室的小屋，满是苍蝇，一开门它们便嗡的一声大乱，变换出种种阵形与花样。挨着它的，是我们的起居室，那讨厌的屋子，总是又脏又闷。再过去是手术室，然后是另一间摆床铺的屋子，然后是厨房。外面右手边是花园，如今被暑气烤得干透，果园里散着一股埋在里头的那些人的气味。左手边，隔着一小片林间空地，就是那森林，永远苍翠、永远闪光。士兵们如今都在战壕里，就是上星期新挖的那些，所以我想，不久我们就会身处炮火的最中心。山脚边的那支炮队一上午都轰轰地打。还有什么？起居室窗外有一台旧水泵。那里还有一堆脏纸和垃圾，苍蝇围聚其上。右手边远处有一座旧谷仓，里面养着几匹马和两头奶牛。我必须把心思钉在这些东西上，因为我知道它们是真实的。你能用手摸到它们；哪怕你走开，它们也还待在原地——不会随着你的脚步跟你一起走。所以我必须紧紧抓住这些无可怀疑的东西。同样，我也乐意想起起居室里的那本书——讲「痴人」的格拉斯先生、雷斯达尔的画、演过《奥赛罗》的师范生们。他们够真实的了，此刻多半正在什么地方安安静静地读书、教书，或者睡觉——我羡慕他们。……
 
 ===Original===
 > A thing that happened this morning disturbed us all. Four soldiers came out of the Forest quite mad. They seemed rational enough at first and said that they’d been sent out of the first line trenches with contusion﻿—one of them had a bleeding finger, but the others were untouched. Then one of them, a middle-aged man with a black beard, began quite gravely to tell us that the Forest was moving. They had seen it with their own eyes. They had watched all the trees march slowly forward like columns of soldiers and soon the whole Forest would move and would crush everyone in it. It was all very well fighting Austrians, but whole forests was more than anyone could expect of them. Then suddenly one of them cried out, pointing with his finger: “See, Your Honour﻿—there it comes!﻿ ﻿… Ah! let us run! let us run!” One of them began to cry. It was very disagreeable. I saw Andrey Vassilievitch who was present glance anxiously through the window at the Forest and then gravely check himself and look at me nervously to see whether I had noticed. The men afterwards fell into a strange kind of apathy. We sent them off to Mittövo in the afternoon.
 
 ===Chinese===
-> 今天上午发生的一件事，让我们大家都不安。四个士兵从森林里出来，完全疯了。起初他们似乎还够清醒，说自己是因震伤从一线战壕里撤下来的——其中一个手指流着血，其余的人却毫发无损。接着，其中一个蓄黑胡子的中年人，一本正经地告诉我们：森林在移动。他们亲眼看见了。他们眼看着所有的树像一列列士兵似的缓缓前进，很快，整座森林就要动起来，把里面的每一个人都压垮。打奥地利人嘛好说，可要打整片森林，这就超出对任何人的合理指望了。随后，其中一个突然伸手指着外面叫喊起来：「长官您看——它来了！……啊！快跑吧！快跑吧！」有一个哭了起来。那场面叫人极不舒服。我看见在场的安德烈·瓦西里耶维奇焦急地朝窗外的森林望了一眼，随即又郑重地克制住自己，紧张地看我，想瞧我注意到了没有。后来，这几个人陷入一种奇怪的木然。下午，我们把他们送往米特沃去了。
+> 今天上午发生的一件事，让我们大家都不安。四个士兵从森林里出来，完全疯了。起初他们似乎还够清醒，说自己是因震伤从一线战壕里撤下来的——其中一个手指流着血，其余的人却毫发无损。接着，其中一个蓄黑胡子的中年人，一本正经地告诉我们：森林在移动。他们亲眼看见了。他们眼看着所有的树像一列列士兵似的缓缓前进，很快，整座森林就要动起来，把里面的每一个人都压垮。打奥地利人嘛好说，可要打整片森林，这就超出对任何人的合理指望了。随后，其中一个突然伸手指着外面叫喊起来：「长官您看——它来了！……啊！快跑吧！快跑吧！」有一个哭了起来。那场面叫人极不舒服。我看见在场的安德烈·瓦西里耶维奇焦急地朝窗外的森林望了一眼，随即又郑重地克制住自己，紧张地看我，想瞧我注意到了没有。后来，这几个人陷入一种奇怪的木然。下午，我们把他们送往米托沃去了。
 
 ===Original===
 > I want now to remember as exactly as possible a strange conversation I had this evening with Semyonov. I came up when it was getting dusk to the bedroom. One of the Austrian batteries was spitting away over the hill but we were not replying. Everything this afternoon has looked as though they were preparing for a heavy attack. Our little window was open and the sky beyond was a sort of very pale green, and against this you could see a flush of colour rising and falling like the opening and shutting of a door. Everything quite silent except the Austrian cannon and a soldier, delirious, downstairs, singing.
@@ -5989,7 +5990,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 > （我现在想尽量把我们的谈话一字一句复述出来。）
 > 「克雷洛夫又来过了。」我说。「他告诉尼基京，我们今晚就该走。尼基京问他师里大车够不够，克雷洛夫承认差得远。他承认，倘若这地方能支撑到明晚，情形会大不相同——尽管如此，他还是劝我们走。」
 > 「等到有人下命令叫我们走，我们再走。」谢苗诺夫说。「这也许关系到一百来个人。万一他们真朝这地方开炮，我们来得及用大车把伤员运走。」
-> 「要是大车已经回米特沃去了呢？」
+> 「要是大车已经回米托沃去了呢？」
 > 「那就只好等它们回来。」他答道。
 
 ===Original===
@@ -6095,7 +6096,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 ===Chinese===
 > 他给了我最后一句：
 > 「不过，我依旧不会把她让给你。」他说。
-> 我再下楼时，只见一片混乱与喧闹。首先，小小的安德烈·瓦西里耶维奇正同尼基京大声争吵。他俄语说得飞快，我没弄清他抱怨的是什么。只见他那小小的身躯耸起一场勃然大怒，胖乎乎的双手比划个不停，那双眼睛又焦灼又自负，一面还要竭力照看好自己的体面——这光景有几分滑稽。尼基京向我解释，他一直在劝安德烈·瓦西里耶维奇随大车回米特沃去。「用不着我们全都留下。」他说，「那只是白白多担风险——再说，总得有个人押车。」
+> 我再下楼时，只见一片混乱与喧闹。首先，小小的安德烈·瓦西里耶维奇正同尼基京大声争吵。他俄语说得飞快，我没弄清他抱怨的是什么。只见他那小小的身躯耸起一场勃然大怒，胖乎乎的双手比划个不停，那双眼睛又焦灼又自负，一面还要竭力照看好自己的体面——这光景有几分滑稽。尼基京向我解释，他一直在劝安德烈·瓦西里耶维奇随大车回米托沃去。「用不着我们全都留下。」他说，「那只是白白多担风险——再说，总得有个人押车。」
 > 「不是有费奥多尔·康斯坦丁诺维奇（Feodor Constantinovitch）么。」安德烈说，点了一位药剂医士的名，气得结结巴巴。「他、他也够负责的了。」随后，眼见自己闹得有点不成体统，他便摆出一副端庄严正的愠色，末了撂下一句他不走，昂首阔步地去了。
 > 此外还有许许多多纷扰：人们进进出出，一名炮队军官浑身尘土、衣冠不整地露了一面；伤员们照旧昏沉着或昏迷着，用呆滞的眼睛望着渐浓的暮色，在睡梦里激动地说着话。谢苗诺夫叫我去手术室帮忙。接下来的两个钟头里，他做了两台截肢手术，冷静沉着得令人赞叹。做第二台时，那条手臂脱落进盆里，躺在污秽的破布中间，脏白的手指弯曲着，指甲灰暗无光——我突然感到一阵剧烈的恶心。
 > 一名卫生员接替了我，我便走进森林的凉意里。此时，银色的星阵已在枝柯上方摇曳，一轮满月，红而冷，正从山那边升起。过了一阵，我觉得好些了，见一时用不着我，便写下了这篇日记。
@@ -6155,7 +6156,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 
 ===Chinese===
 > 许多波尔切斯特岁月里早已忘却的情景回来了。我看见早先那个身影时的清晰程度，着实让我吃惊——那个笨手笨脚、漫不经心的丑男孩，懒洋洋地听别人谈计划，躲在对美的一种模糊的爱恋和一份闲散的想象底下逃避生活；后来是那个男人，依旧笨拙依旧丑，因自知而敏感，因自轻自贱而蹉跎时日——那自轻自贱麻痹了一切努力——却仍旧指望那份闲散的对美的爱恋，能把他拽到某种超乎众人的境地，一味抱怨生活，却从不想法子胜过它；再后来，是战争初起时来到俄国的那个男人，依然以自我为中心，一味沉溺于怯懦的自我剖析，但对新的环境、新的气质、新的机缘，毕竟有了几分回应。然后是这个男人：自觉终于卸掉了前几年那些恼人的累赘，放开自己，堕入爱河，顶礼膜拜，做了几天奇妙的好梦——随后，生平第一次，开始战斗。
-> 我把这一级级台阶看得那样清楚，看见每一个细小的念头、每一个细小的举动、每一次错失或抓住的细小机缘，如何层层累积，直到四个钟头前那惊心动魄的一刻。我仿佛是把波尔切斯特驮在背上，带进了这场战争，而且我看得分明：我们每一个人——玛丽、谢苗诺夫、尼基京、德沃德，我们每一个人——都把*各自的*私史和旧景驮在了*各自的*背上。我相信，战争不是由炮弹和子弹组成的，不是由德国人的溃败与胜利、俄国人的凯旋与弃守、英国人和法国人在海上陆地的战事组成的，也不是由硝烟、创伤和血组成的，而是由亿万个往日的念头、往日的情景组成的：小城乡镇的街道，孤寂的丘冈，幽暗避风的谷地，海的辽阔空阔，纽约、伦敦、柏林的熙攘车马；是的，还有比这些更细小的东西：小小的口角，圣诞节的舞会，夜里的散步，赴宴前的更衣，清晨的醒来，与老友的重逢，疾病，剧院，礼拜，娼妓，贫民窟，板球比赛，孩子们，坐一趟电车，暑天早晨洗个澡，朋友一句突兀的逆耳真话，对上帝的刹那意识。……
+> 我把这一级级台阶看得那样清楚，看见每一个细小的念头、每一个细小的举动、每一次错失或抓住的细小机缘，如何层层累积，直到四个钟头前那惊心动魄的一刻。我仿佛是把波尔切斯特驮在背上，带进了这场战争，而且我看得分明：我们每一个人——玛丽、谢苗诺夫、尼基京、德沃德，我们每一个人——都把*各自的*私史和旧景驮在了*各自的*背上。我相信，战争不是由炮弹和子弹组成的，不是由德国人的溃败与胜利、俄国人的凯旋与弃守、英国人和法国人在海上陆地的战事组成的，也不是由硝烟、创伤和血组成的，而是由亿万个往日的念头、往日的情景组成的：小城乡镇的街道，孤寂的丘冈，幽暗避风的谷地，海的辽阔无垠，纽约、伦敦、柏林的熙攘车马；是的，还有比这些更细小的东西：小小的口角，圣诞节的舞会，夜里的散步，赴宴前的更衣，清晨的醒来，与老友的重逢，疾病，剧院，礼拜，娼妓，贫民窟，板球比赛，孩子们，坐一趟电车，暑天早晨洗个澡，朋友一句突兀的逆耳真话，对上帝的刹那意识。……
 > 还有死亡。……此刻它在我眼里多么清澈！这几个星期里，我一直在琢磨它，追索着死亡这个念头。是这个么？是那个么？是疼痛么？是恐怖么？我怕过它，比如在森林里看见那些尸体的时候，或在尼日涅夫站在雨里的时候。我笑过它，比如随卫生员们出去的那一回。我咒过它，比如玛丽·伊万诺夫娜死去的时候。我也求过它，就像昨夜那样——而每当我离它越来越近，总把它想象成某种高妙的寓意形象，某种可怖的、骇人的、毁天灭地的东西。……可当我自以为终于与它面对面时，我看见的，不过是人与自己面对面罢了。
 
 ===Original===
@@ -6166,7 +6167,7 @@ I will give, on another page, my impression of him when I saw him on my return t
 
 ===Chinese===
 > 我写了四个钟头，大车却毫无踪影。……我把一切都照着记忆写下来，因为这些事此刻在我心里这样清晰，可我知道，过后它们就会被改写、被扭曲。
-> 我困倦了。我看见了波尔切斯特的大街，罗泽兰的加思（Garth in Roselands），克林顿（Clinton），特鲁克斯（Truxe），还有最亲爱的拉菲尔（Rafiel）。我走下那座高高的白山冈，深深走进谷地，再沿溪边的路走——房子从那里开始：右边是那座丑陋的卫斯理宗礼拜堂，左边是「以便以谢别墅」，然后是带园子的村舍，然后是小街、邮局、肉铺、路的拐弯处，蓦地——那海湾，渔船泊在锚地，再往外便是海。……英格兰和俄罗斯！为了她们坚强而彼此信赖的联合，我想，我愿献出我的每一滴血、我的每一次心跳。我躺在那里，仿佛看见一边是拉菲尔深绿的巷陌，另一边是彼得格勒闪光的运河、小小的木屋、鞋匠和成团簇拥的树；一边是特鲁克斯之外的海岸，另一边是莫斯科之外积雪的辽阔平原；一边是波尔切斯特的大教堂，另一边是克里姆林宫——她们养育着各自的儿女，直到第一百代，为了同样的希望、同样的信念、同样的渴望。
+> 我困倦了。我看见了波尔切斯特的大街，罗泽兰（Roselands）的加斯，克林顿（Clinton），特鲁克斯（Truxe），还有最亲爱的拉菲尔（Rafiel）。我走下那座高高的白山冈，深深走进谷地，再沿溪边的路走——房子从那里开始：右边是那座丑陋的卫斯理宗礼拜堂，左边是「以便以谢别墅」，然后是带园子的村舍，然后是小街、邮局、肉铺、路的拐弯处，蓦地——那海湾，渔船泊在锚地，再往外便是海。……英格兰和俄罗斯！为了她们坚强而彼此信赖的联合，我想，我愿献出我的每一滴血、我的每一次心跳。我躺在那里，仿佛看见一边是拉菲尔深绿的巷陌，另一边是彼得格勒闪光的运河、小小的木屋、鞋匠和成团簇拥的树；一边是特鲁克斯之外的海岸，另一边是莫斯科之外积雪的辽阔平原；一边是波尔切斯特的大教堂，另一边是克里姆林宫——她们养育着各自的儿女，直到第一百代，为了同样的希望、同样的信念、同样的渴望。
 > 我在太阳底下睡着了，做了几个快乐的梦。
 > 我把最后这几页重读了一遍，发现里面有些相当漂亮的话——什么「献出每一滴血」等等等等。当然，我不是那种人。像我同德沃德这样的人——他在许多方面同我相像，虽然比我坚强，也不在乎别人怎么看他——都太爱剖析、太苛于自省，不会为谁献出多少血；就算献了，那血也值不了多少。
 
@@ -6193,7 +6194,7 @@ It was a very dark night, but the sky was simply on fire with searchlights and r
 ===Chinese===
 这些就是特伦查德日记里的最后几行字。日记占了第二本练习本大约一半的篇幅。最后几页的笔迹，比前面几页清楚得多，也稳当得多。
 现在，我要把我的记述写得尽量简短。
-8 月 16 日下午，我们都在米特沃，为我们的朋友们焦急万分。莫洛佐夫惊慌得厉害。下午四点钟左右，随大车来的卫生员们告诉我们，我们那座白房子左近地带随时可能遭到猛攻。大车要尽快赶回去，把所有人接走。五点钟左右，大车在莫洛佐夫和戈加的押送下出发了，两人兴奋得快要炸开。我知道，它们最早也要到九点钟才能再回到我们这里，可我实在心神不宁，七点钟光景便走到那座十字架跟前守望。
+8 月 16 日下午，我们都在米托沃，为我们的朋友们焦急万分。莫洛佐夫惊慌得厉害。下午四点钟左右，随大车来的卫生员们告诉我们，我们那座白房子左近地带随时可能遭到猛攻。大车要尽快赶回去，把所有人接走。五点钟左右，大车在莫洛佐夫和戈加的押送下出发了，两人兴奋得快要炸开。我知道，它们最早也要到九点钟才能再回到我们这里，可我实在心神不宁，七点钟光景便走到那座十字架跟前守望。
 那是个非常黑的黑夜，可天空简直烧成了一片：探照灯和信号弹交相辉映，在森林背后煞是壮观，又倒映在河面上。炮击连绵不绝，却听不出远近。到八点半左右，我终于按捺不住这不明就里的煎熬，便下山朝桥头走去。我在那里待了不到十分钟，刚刚望见一发炮弹在对面林子高处炸开，腾起一片壮丽的火光，我们的大车忽然从黑暗里辘辘地冲了上来。我立刻觉出事情不对。马被赶得飞奔，尽管照我想来，此刻已无须这样急。半明半暗里我刚辨认出谢苗诺夫，他就朝我喊了句什么。一辆大车驶过时，我一把抓住了它，险些把戈加撞翻。
 
 ===Original===
@@ -6217,7 +6218,7 @@ I touched him on the arm and he started, as though he had been very far away.
 “How did Trenchard die?”
 
 ===Chinese===
-随后而来的是一场噩梦，其中的情形我几乎记不得了。据说下午四点钟左右，奥军发起了一次猛攻。七点钟上下，我们的人后撤了、溃散了。他们被一步步压回河边。这时，莫斯科团（Moskovsky Polk）从米特沃出发，发起一场壮丽的反冲锋，把另一个溃散的师重新聚拢起来，终于把奥地利人一直赶回了他们原先的战壕。从九点到十二点，我们身处漩涡的中心。午夜过后，四下又归于沉寂。我们的种种经历，我就不细说了，它们并不全合我眼下的用意。
+随后而来的是一场噩梦，其中的情形我几乎记不得了。据说下午四点钟左右，奥军发起了一次猛攻。七点钟上下，我们的人后撤了、溃散了。他们被一步步压回河边。这时，莫斯科团从米托沃出发，发起一场壮丽的反冲锋，把另一个溃散的师重新聚拢起来，终于把奥地利人一直赶回了他们原先的战壕。从九点到十二点，我们身处漩涡的中心。午夜过后，四下又归于沉寂。我们的种种经历，我就不细说了，它们并不全合我眼下的用意。
 凌晨一点半左右，我看见尼基京站在花园里，望着面前的河对岸，河面上正开始泛起一线极淡的曙色。……
 我碰了碰他的手臂，他一惊，仿佛方才神游到了很远的地方。
 「特伦查德是怎么死的？」
@@ -6244,7 +6245,7 @@ We were both silent for a long time. Nikitin only once again. “Andrey!﻿ �
 「先生微笑着，望了望谢苗诺夫，轻轻叹了一口气，死了。
 「此刻，我还能听见谢苗诺夫嗓音里的调子。那里面，讥诮、苦涩与温存混在一起，何等奇怪——正是那种格外属于他的、带着几分可鄙的居高临下的温存。
 「那以后，我们没时间久留。我们奇迹般地把大车撤了出来，一个人也没损失。谢苗诺夫的自制与沉着，了不起极了。……」
-我们俩沉默了很久。尼基京后来只又开了一次口。「安德烈！……我的上帝，我会多么想他啊！」他说——而我，深知他曾多少次咒骂这个小个子男人、厌烦他的纠缠，此刻全然懂得了他。「我失去的，比安德烈多得多——多得多。」他说。「我曾经同您谈过一次，伊万·安德烈耶维奇。您会明白的：如今我身边再没有一个人，能把她带到我面前来了。我想，她决不会独自一人来找我。我从来不像他那样需要她。再没有梦了。……」
+我们俩沉默了很久。尼基京后来只又开了一次口。「安德烈！……我的上帝，我会多么想他啊！」他说——而我，深知他曾多少次咒骂这个小个子男人、厌烦他的纠缠，此刻全然懂得了他。「我失去的，远不止安德烈一个人——远不止。」他说。「我曾经同您谈过一次，伊万·安德烈耶维奇。您会明白的：如今我身边再没有一个人，能把她带到我面前来了。我想，她决不会独自一人来找我。我从来不像他那样需要她。再没有梦了。……」
 
 ===Original===
 We were interrupted by Semyonov, who, carrying a lantern, passed us. He saw us and turned back.
@@ -6265,7 +6266,7 @@ He gave us a careless nod and vanished into the darkness.
 
 ===Chinese===
 「一个也没有。」
-就在他转身之前，我的目光遇上了他的目光。在我眼里，他像一个正凭着全部自制力，强迫自己去迎受一场无可估量的毁灭性丧失迎头撞击的人。
+就在他转身之前，我的目光遇上了他的目光。在我眼里，他像一个正凭着全部自制力，强迫自己去迎受一场无可估量的毁灭性丧失的人。
 他朝我们随意点了点头，消失在黑暗里。
 
 ## Endnotes / 尾注

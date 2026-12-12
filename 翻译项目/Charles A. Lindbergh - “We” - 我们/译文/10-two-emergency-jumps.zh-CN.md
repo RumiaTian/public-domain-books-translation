@@ -82,61 +82,71 @@ Being caught in a fog at night was the cause of two of my forced jumps, the offi
 "I took off from Lambert-St. Louis Field at 4:25 p.m., September 16, 1926, and after an uneventful trip arrived at Springfield, IL, at 5:10 p.m., and Peoria, IL, at 5:55 p.m.
 
 ===Chinese===
-"我于1926年9月16日下午4点25分自兰伯特—圣路易斯机场起飞，一路无事，于下午5点10分抵达伊利诺伊州斯普林菲尔德，下午5点55分抵达伊利诺伊州皮奥里亚。
+
+“我于1926年9月16日下午4点25分自兰伯特—圣路易斯机场起飞，一路无事，于下午5点10分抵达伊利诺伊州斯普林菲尔德，下午5点55分抵达伊利诺伊州皮奥里亚。
 
 ===Original===
 "I left the Peoria Field at 6:10 p.m. There was a light ground haze, but the sky was practically clear with but scattered cumulus clouds. Darkness was encountered about 25 miles northeast of Peoria, and I took up a compass course, checking on the lights of the towns below until a low fog rolled in under me a few miles northeast of Marseilles and the Illinois River.
 
 ===Chinese===
-"我于下午6点10分离开皮奥里亚机场。地面薄雾轻笼，天空基本晴朗，只有零散的积云。约在皮奥里亚东北25英里处入夜，我转入罗盘航向，借着下方城镇的灯光核对位置，直到一团低雾在马赛利斯（Marseilles）和伊利诺伊河东北几英里处从我机下涌起。
+
+“我于下午6点10分离开皮奥里亚机场。地面薄雾轻笼，天空基本晴朗，只有零散的积云。约在皮奥里亚东北25英里处入夜，我转入罗盘航向，借着下方城镇的灯光核对位置，直到一团低雾在马赛利斯（Marseilles）和伊利诺伊河东北几英里处从我机下涌起。
 
 ===Original===
 "The fog extended from the ground up to about 600 feet, and, as I was unable to fly under it, I turned back and attempted to drop a flare and land. The flare did not function and I again headed for Maywood (Chicago's air mail port) hoping to find a break in the fog over the field. Examination disclosed that the cause of the flare failure was the short length of the release lever and that the flare might still be used by pulling out the release cable.
 
 ===Chinese===
-"雾从地面一直漫到约600英尺高。我无法从雾下飞过，便折返回来，试图投一枚照明弹后降落。照明弹没有点火，我只好再度朝梅伍德（芝加哥的航空邮政港）飞去，指望机场上空的雾有个豁口。检查发现，照明弹失灵的原因是释放杆过短，改用手拽释放钢索仍可将其使用。
+
+“雾从地面一直漫到约600英尺高。我无法从雾下飞过，便折返回来，试图投一枚照明弹后降落。照明弹没有点火，我只好再度朝梅伍德（芝加哥的航空邮政港）飞去，指望机场上空的雾有个豁口。检查发现，照明弹失灵的原因是释放杆过短，改用手拽释放钢索仍可将其使用。
 
 ===Original===
 "I continued on a compass course of 50 degrees until 7:15 p.m. when I saw a dull glow on top of the fog, indicating a town below. There were several of these light patches on the fog, visible only when looking away from the moon, and I knew them to be towns bordering Maywood. At no time, however, was I able to locate the exact position of the field, although I understand that the searchlights were directed upward and two barrels of gasoline burned in an endeavor to attract my attention. Several times I descended to the top of the fog, which was 800 to 900 feet high, according to my altimeter. The sky above was clear with the exception of scattered clouds, and the moon and stars were shining brightly. After circling around for 35 minutes I headed west to be sure of clearing Lake Michigan, and in an attempt to pick up one of the lights on the Transcontinental.
 
 ===Chinese===
-"我保持50度罗盘航向继续飞，到下午7点15分，看见雾顶泛出一团微光，表明下方有座城镇。雾面上这样的亮斑有好几处，只有背对月亮望去才看得见，我知道那是梅伍德周边的城镇。但我始终没能确定机场的确切位置——尽管听说地面把探照灯直指天空，还烧起两桶汽油，想引起我的注意。有好几次我下降到雾顶，按我的高度表，雾顶高800至900英尺。上面的天空除零散云外一派澄澈，月明星亮。盘旋35分钟后，我转向西飞，以确保避开密歇根湖，并试图找到横贯大陆航线上的一处灯光。
+
+“我保持50度罗盘航向继续飞，到下午7点15分，看见雾顶泛出一团微光，表明下方有座城镇。雾面上这样的亮斑有好几处，只有背对月亮望去才看得见，我知道那是梅伍德周边的城镇。但我始终没能确定机场的确切位置——尽管听说地面把探照灯直指天空，还烧起两桶汽油，想引起我的注意。有好几次我下降到雾顶，按我的高度表，雾顶高800至900英尺。上面的天空除零散云外一派澄澈，月明星亮。盘旋35分钟后，我转向西飞，以确保避开密歇根湖，并试图找到横贯大陆航线上的一处灯光。
 
 ===Original===
 "After flying west for fifteen minutes and seeing no break I turned southwest hoping to strike the edge of the fog south of the Illinois River. My engine stopped at 8:20 p.m., and I cut in the reserve. I was at that time only 1,500 feet high, and as the engine did not pick up as soon as I expected I shoved the flashlight in my belt and was about to release the parachute flare and jump when the engine finally took hold again. A second trial showed the main tank to be dry, and accordingly a maximum of twenty minutes' flying time left.
 
 ===Chinese===
-"向西飞了十五分钟仍不见豁口，我转向西南，指望在伊利诺伊河以南撞上雾的边缘。晚8点20分，发动机熄了火，我接通备用油箱。当时我只有1500英尺高，发动机却没有如我预期的那样迅速恢复，我把手电筒插进腰带，正要释放照明弹跳伞时，发动机终于又咬上了劲。再试一次，发现主油箱已经干了，至多还剩二十分钟的飞行时间。
+
+“向西飞了十五分钟仍不见豁口，我转向西南，指望在伊利诺伊河以南撞上雾的边缘。晚8点20分，发动机熄了火，我接通备用油箱。当时我只有1500英尺高，发动机却没有如我预期的那样迅速恢复，我把手电筒插进腰带，正要释放照明弹跳伞时，发动机终于又咬上了劲。再试一次，发现主油箱已经干了，至多还剩二十分钟的飞行时间。
 
 ===Original===
 "There were no openings in the fog and I decided to leave the ship as soon as the reserve tank was exhausted. I tried to get the mail pit open with the idea of throwing out the mail sacks, and then jumping, but was unable to open the front buckle. I knew that the risk of fire with no gasoline in the tanks was very slight and began to climb for altitude when I saw a light on the ground for several seconds. This was the first light I had seen for nearly two hours, and as almost enough gasoline for fifteen minutes' flying remained in the reserve, I glided down to 1,200 feet and pulled out the flare release cable as nearly as I could judge over the spot where the light had appeared. This time the flare functioned but only to illuminate the top of a solid bank of fog, into which it soon disappeared without showing any trace of the ground.
 
 ===Chinese===
-"雾里没有一丝空隙，我决意等备用油箱一耗尽就离机。我本想打开邮舱，把邮袋先抛出去再跳，却打不开前面的卡扣。我知道油箱空了以后起火的风险很小，便开始爬高，这时我看见地面上有一盏灯亮了几秒钟。这是近两个小时里我见到的第一盏灯；备用油箱里还剩差不多够飞十五分钟的汽油，我于是下滑到1200英尺，尽量对准那灯光出现过的地方，拉出了照明弹的释放钢索。这一回照明弹倒是燃了，却只照亮一团密实雾层的顶部，很快便隐入雾中，没有照出地面的半点踪影。
+
+“雾里没有一丝空隙，我决意等备用油箱一耗尽就离机。我本想打开邮舱，把邮袋先抛出去再跳，却打不开前面的卡扣。我知道油箱空了以后起火的风险很小，便开始爬高，这时我看见地面上有一盏灯亮了几秒钟。这是近两个小时里我见到的第一盏灯；备用油箱里还剩差不多够飞十五分钟的汽油，我于是下滑到1200英尺，尽量对准那灯光出现过的地方，拉出了照明弹的释放钢索。这一回照明弹倒是燃了，却只照亮一团密实雾层的顶部，很快便隐入雾中，没有照出地面的半点踪影。
 
 ===Original===
 "Seven minutes' gasoline remained in the gravity tank. Seeing the glow of a town through the fog I turned towards open country and nosed the plane up. At 5,000 feet the engine sputtered and died. I stepped up on the cowling and out over the right side of the cockpit, pulling the rip cord after about a 100-foot fall. The parachute, an Irving seat service type, functioned perfectly; I was falling head downward when the risers jerked me into an upright position and the chute opened. This time I saved the rip cord. I pulled the flashlight from my belt and was playing it down towards the top of the fog when I heard the plane's engine pick up. When I jumped it had practically stopped dead and I had neglected to cut the switches. Apparently when the ship nosed down an additional supply of gasoline drained to the carburetor. Soon she came into sight, about a quarter mile away and headed in the general direction of my parachute. I put the flashlight in a pocket of my flying suit preparatory to slipping the parachute out of the way if necessary. The plane was making a left spiral of about a mile diameter, and passed approximately 300 yards away from my chute, leaving me on the outside of the circle. I was undecided as to whether the plane or I was descending the more rapidly and glided my chute away from the spiral path of the ship as rapidly as I could. The ship passed completely out of sight, but reappeared in a few seconds, its rate of descent being about the same as that of the parachute. I counted the five spirals, each one a little further away than the last, before reaching the top of the fog bank.
 
 ===Chinese===
-"重力油箱里还剩七分钟的汽油。看见雾下透出一座城镇的光晕，我转向旷野，拉起机头。到5000英尺，发动机噗噗两声，停了。我蹬上整流罩，从座舱右侧翻出去，坠落约100英尺后拉开了开伞绳。这具欧文（Irving）座式军用降落伞工作得完美无缺；我正头朝下坠落，吊带猛地把我拽成直立，伞张开了。这一次我留住了开伞绳。我从腰带上拔出手电，正朝雾顶照下去，忽听飞机的发动机重新响了。跳伞时它实际上已经彻底停转，我却忘了切断电门。显然飞机一头俯下时，又有一股汽油流进了化油器。不多时它便映入眼帘，在约四分之一英里外，大体朝着我降落伞的方向飞来。我把手电揣进飞行服口袋，准备必要时把降落伞滑出它的航道。飞机正划着直径约一英里的左螺旋，从离我的伞约300码处掠过，把我留在了圈外。我一时拿不准是飞机降得快还是我降得快，便竭力操纵降落伞避开飞机的螺旋轨迹。飞机一度完全消失，几秒钟后又浮现出来，下降率与降落伞大体相当。在到达雾顶之前，我数完了它的五圈螺旋，一圈比一圈离我更远。
+
+“重力油箱里还剩七分钟的汽油。看见雾下透出一座城镇的光晕，我转向旷野，拉起机头。到5000英尺，发动机噗噗两声，停了。我蹬上整流罩，从座舱右侧翻出去，坠落约100英尺后拉开了开伞绳。这具欧文（Irving）座式军用降落伞工作得完美无缺；我正头朝下坠落，吊带猛地把我拽成直立，伞张开了。这一次我留住了开伞绳。我从腰带上拔出手电，正朝雾顶照下去，忽听飞机的发动机重新响了。跳伞时它实际上已经彻底停转，我却忘了切断电门。显然飞机一头俯下时，又有一股汽油流进了化油器。不多时它便映入眼帘，在约四分之一英里外，大体朝着我降落伞的方向飞来。我把手电揣进飞行服口袋，准备必要时把降落伞滑出它的航道。飞机正划着直径约一英里的左螺旋，从离我的伞约300码处掠过，把我留在了圈外。我一时拿不准是飞机降得快还是我降得快，便竭力操纵降落伞避开飞机的螺旋轨迹。飞机一度完全消失，几秒钟后又浮现出来，下降率与降落伞大体相当。在到达雾顶之前，我数完了它的五圈螺旋，一圈比一圈离我更远。
 
 ===Original===
 "When I settled into the fog I knew that the ground was within 1,000 feet and reached for the flashlight, but found it to be missing. I could see neither earth nor stars and had no idea what kind of territory was below. I crossed my legs to keep from straddling a branch or wire, guarded my face with my hands and waited. Presently I saw the outline of the ground and a moment later was down in a cornfield. The corn was over my head and the chute was lying on top of the corn stalks. I hurriedly packed it and started down a corn row. The ground visibility was about 100 yards. In a few minutes I came to a stubble field and some wagon tracks which I followed to a farmyard a quarter mile away. After reaching the farmyard I noticed auto headlights playing over the roadside. Thinking that someone might have located the wreck of the plane I walked over to the car. The occupants asked whether I had heard an airplane crash and it required some time to explain to them that I had been piloting the plane, and yet was searching for it myself. I had to display the parachute as evidence before they were thoroughly convinced. The farmer was sure, as were most others in a 3-mile radius, that the ship had just missed his house and crashed nearby. In fact, he could locate within a few rods the spot where he heard it hit the ground, and we spent an unsuccessful quarter hour hunting for the wreck in that vicinity before going to the farmhouse to arrange for a searching party and telephone St. Louis and Chicago.
 
 ===Chinese===
-"沉入雾中的那一刻，我知道地面就在1000英尺之内，伸手去掏手电，却发现手电不见了。我看不见大地也看不见星星，完全不知道下面是什么地形。我盘起双腿，免得跨坐在树枝或电线上，双手护住脸，等着。不多时，我看见了地面的轮廓，转眼便落进了一片玉米地。玉米高过头顶，降落伞摊在玉米秆上。我匆匆把伞收拢打包，顺着一条玉米垄走出去。地面能见度约100码。几分钟后，我走到一片茬地和几道车辙旁，循着车辙走到四分之一英里外的一处农院。到了农院，我注意到汽车前灯在路边扫来扫去。想着或许有人已经找到飞机残骸，我便朝那辆车走去。车上的人问我是否听见飞机坠毁，我费了好一番口舌才让他们明白：驾驶那架飞机的正是我，而我自己也正在找它。直到我把降落伞亮出来作证，他们才彻底信服。这位农夫——连同方圆3英里内的大多数人——都笃信飞机擦着他家房顶过去，就坠在附近。他甚至能在几杆地之内指出他听见飞机砸地的位置。我们在那一带徒劳地搜寻了一刻钟，才回农舍去组织搜寻队，并给圣路易斯和芝加哥挂电话。
+
+“沉入雾中的那一刻，我知道地面就在1000英尺之内，伸手去掏手电，却发现手电不见了。我看不见大地也看不见星星，完全不知道下面是什么地形。我盘起双腿，免得跨坐在树枝或电线上，双手护住脸，等着。不多时，我看见了地面的轮廓，转眼便落进了一片玉米地。玉米高过头顶，降落伞摊在玉米秆上。我匆匆把伞收拢打包，顺着一条玉米垄走出去。地面能见度约100码。几分钟后，我走到一片茬地和几道车辙旁，循着车辙走到四分之一英里外的一处农院。到了农院，我注意到汽车前灯在路边扫来扫去。想着或许有人已经找到飞机残骸，我便朝那辆车走去。车上的人问我是否听见飞机坠毁，我费了好一番口舌才让他们明白：驾驶那架飞机的正是我，而我自己也正在找它。直到我把降落伞亮出来作证，他们才彻底信服。这位农夫——连同方圆3英里内的大多数人——都笃信飞机擦着他家房顶过去，就坠在附近。他甚至能在几杆地之内指出他听见飞机砸地的位置。我们在那一带徒劳地搜寻了一刻钟，才回农舍去组织搜寻队，并给圣路易斯和芝加哥挂电话。
 
 ===Original===
 "I had just put in the long distance calls when the phone rang and we were notified that the plane had been found in a cornfield over two miles away. It took several minutes to reach the site of the crash, due to the necessity of slow driving through the fog, and a small crowd had already assembled when we arrived. The plane was wound up in a ball-shaped mass. It had narrowly missed one farmhouse and had hooked its left wing in a grain shock a quarter mile beyond. The ship had landed on the left wing and wheel and skidded along the ground for 80 yards, going through one fence before coming to rest in the edge of a cornfield about 100 yards short of a barn. The mail pit was laid open and one sack of mail was on the ground. The mail, however, was uninjured.
 
 ===Chinese===
-"长途电话刚挂通，铃就响了，有人通知说飞机已在两英里外的一片玉米地里找到。雾中只能缓行，赶了好几分钟才到坠机现场，我们抵达时已聚起一小群人。飞机绞成了一团球状残骸。它险险擦过一座农舍，左翼又钩在再过去四分之一英里处的一个禾捆堆上。飞机以左翼和机轮触地，贴着地面滑了80码，撞穿一道围栏，最后停在玉米地边上，离一座谷仓还差约100码。邮舱豁开，一袋邮件散在地上，但邮件本身安然无恙。
+
+“长途电话刚挂通，铃就响了，有人通知说飞机已在两英里外的一片玉米地里找到。雾中只能缓行，赶了好几分钟才到坠机现场，我们抵达时已聚起一小群人。飞机绞成了一团球状残骸。它险险擦过一座农舍，左翼又钩在再过去四分之一英里处的一个禾捆堆上。飞机以左翼和机轮触地，贴着地面滑了80码，撞穿一道围栏，最后停在玉米地边上，离一座谷仓还差约100码。邮舱豁开，一袋邮件散在地上，但邮件本身安然无恙。
 
 ===Original===
 "The sheriff from Ottawa arrived, and we took the mail to the Ottawa Post Office to be entrained at 3:30 a.m. for Chicago."
 
 ===Chinese===
-"渥太华（Ottawa）来的治安官到了，我们把邮件送进渥太华邮局，于凌晨3点30分转火车运往芝加哥。"
+
+“渥太华（Ottawa）来的治安官到了，我们把邮件送进渥太华邮局，于凌晨3点30分转火车运往芝加哥。”
 
 ===Original===
 When the wreck was inspected a few days later it was discovered that a mechanic had removed the 110 gallon gasoline tank to repair a leak and had replaced it with an 85 gallon tank without notifying anyone of the change. Consequently instead of being able to return to our field at Peoria, IL, and clear visibility, I ran out of fuel while still over the fog bank.
@@ -160,7 +170,8 @@ After circling in the vicinity of Peoria for 30 minutes, I decided to try and fi
 For the next half hour the flight northeast was at about 2,000 feet altitude and then at 600 feet. There were now numerous breaks in the clouds and occasionally ground lights could be seen from over 500 feet. After passing over the light of a small town a fairly clear space in the clouds was encountered. I pulled up to about 600 feet, released the parachute flare, whipped the ship around to get into the wind and under the flare which lit at once. Instead of floating down slowly, however, it dropped like a rock. I could see the ground for only an instant and then there was total darkness. Meantime the ship was in a steep bank, and being blinded by the intense light I had trouble righting it. An effort to find the ground with the wing lights was in vain as their glare was worse than useless in the haze.
 
 ===Chinese===
-此后半小时，东北航程先在约2000英尺高度、后在600英尺高度进行。这时云层出现了许多豁口，偶尔从500多英尺的高度也能看见地面灯光。飞过一座小镇的灯光之后，云中遇到了一片相当晴空。我拉起到约600英尺，放出照明弹，猛地掉头对风，钻到照明弹下方——它应声点亮。然而它并不缓缓飘降，而是像石头一样直坠而下。我只来得及看地面一眼，随即坠入一片漆黑。此时飞机正处于陡峭坡度中，我被强光晃得眼花，费了番周折才把它改平。想借翼灯找地面也是徒劳，它们的眩光在雾霭中非但无用，反而更糟。
+
+此后半小时，东北航程先在约2000英尺高度、后在600英尺高度进行。这时云层出现了许多豁口，偶尔从500多英尺的高度也能看见地面灯光。飞过一座小镇的灯光之后，云中遇到了一片相当晴朗的空隙。我拉起到约600英尺，放出照明弹，猛地掉头对风，钻到照明弹下方——它应声点亮。然而它并不缓缓飘降，而是像石头一样直坠而下。我只来得及看地面一眼，随即坠入一片漆黑。此时飞机正处于陡峭坡度中，我被强光晃得眼花，费了番周折才把它改平。想借翼灯找地面也是徒劳，它们的眩光在雾霭中非但无用，反而更糟。
 
 ===Original===
 When about ten minutes of gas remained in the pressure tank and still not the faintest outline of any object on the ground could be seen, I decided to leave the ship rather than attempt to land blindly. I turned back southwest toward less populated country and started climbing in an attempt to get over the clouds before jumping. The main tank went dry at 7:50 p.m. and the reserve twenty minutes later. The altimeter then registered approximately 14,000 feet, yet the top of the clouds was apparently several thousand feet higher. Rolling the stabilizer back, I cut out the switches, pulled the ship up into a stall and was about to go over the right side of the cockpit when the right wing began to drop. In this position the plane would gather speed and spiral to the right, possibly striking the parachute after its first turn. I returned to the controls, righted the plane and then dove over the left side of the cockpit while the air speed registered about 70 miles per hour and the altimeter 13,000 feet. The rip cord was pulled immediately after clearing the stabilizer. The Irving chute functioned perfectly. I left the ship head first and was falling in this position when the risers whipped me around into an upright position and the chute opened. The last I saw of the DH was as it disappeared into the clouds just after the chute opened. It was snowing and very cold. For the first minute or so the parachute descended smoothly and then commenced an excessive oscillation which continued for about five minutes and which could not be checked. The first indication of the nearness of the chute to the ground was a gradual darkening of the space below. The snow had turned to rain and, although the chute was thoroughly soaked, its oscillation had greatly decreased. I directed the beam from my 500 ft. spotlight downward, but the ground appeared so suddenly that I landed directly on top of a barbed wire fence without seeing it. The fence helped to break the fall and the barbs did not penetrate my heavy flying suit. The chute was blown over the fence and was held open for some time by the gusts of wind before collapsing.
@@ -250,4 +261,5 @@ Undoubtedly in a few years the United States will be covered with a network of p
 Transatlantic service is still in the future. Extensive research and careful study will be required before any regular schedule between America and Europe can be maintained. Multi-motored flying boats with stations along the route will eventually make transoceanic airlines practical but their development must be based on a solid foundation of experience and equipment.
 
 ===Chinese===
-跨大西洋航运尚在未来。要在美洲与欧洲之间维持任何定期班期，还需广泛的研究与审慎的筹划。多发动机飞船配上沿线航站，终将使跨洋航线成为现实，但其发展必须建立在经验与装备的坚实根基之上。
+
+跨大西洋航运尚在未来。要在美洲与欧洲之间维持任何定期班期，还需广泛的研究与审慎的筹划。多发动机水上飞机配上沿线航站，终将使跨洋航线成为现实，但其发展必须建立在经验与装备的坚实根基之上。

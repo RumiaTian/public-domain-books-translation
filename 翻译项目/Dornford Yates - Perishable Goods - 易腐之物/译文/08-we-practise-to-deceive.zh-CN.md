@@ -112,7 +112,7 @@ Mansel shrugged his shoulders.
 
 曼塞尔耸了耸肩。
 
-「咱们得设法弄清楚，」他说。「要是咱们能把它压得够重。……
+「咱们得设法弄清楚，」他说。「要是咱们能把它压得够重。……」
 
 ===Original===
 Then I saw that, with four counterweights, each, let us say, of the weight of the table and lift, these two would seem as much fixed as though they had beneath them a girder to hold them in place﻿—*until there was laid upon them a burden three times their own weight*; but that if we could manage to load them to this extent the table would sink through the floor and open a way of escape.
@@ -203,8 +203,6 @@ And on the hearth lay George Hanbury, with his wrists and his ankles bound and a
 这地方是一间厨房，只是多年不曾当厨房用了。巨大的壁炉还在，烤肉叉的链条垂着，炉栅大得像个草料架，供得起一打大块的肉。五扇上了护窗板的大窗朝向庭院，同一面墙上还有一道门洞，门前的台阶上沾着泥。
 
 而炉膛前的地上躺着乔治·汉伯里，手腕脚踝都被捆着，嘴里堵着布团。
-
----
 
 
 ===Original===
@@ -381,8 +379,6 @@ As we swung round﻿—
 
 「我看见枪火了，」汉伯里说。「*就在屋顶上。*」
 
----
-
 
 ===Original===
 I ran full tilt into Rowley, who was standing at the foot of the ladders, with a cord in his hand.
@@ -534,9 +530,9 @@ We, therefore, turned to the door in the western wall of the porch, for Casemate
 ===Chinese===
 不过，从门廊到阿黛尔那里怎么走，我们虽然几乎一无所知，手上却握着一条宝贵的线索。
 
-当初凯斯梅特被罗斯·诺布尔吆喝着去『把车开出来』的时候，他必定是以最快的速度赶到了门廊。而照书商那本指南，他最短的路径是下大楼梯（Grand Staircase）、横穿庭院。*可凯斯梅特没有穿过庭院。*因此事情明明白白：那条路是封死的。
+当初凯斯梅特被罗斯·诺布尔吆喝着去「把车开出来」的时候，他必定是以最快的速度赶到了门廊。而照书商那本指南，他最短的路径是下大楼梯（Grand Staircase）、横穿庭院。*可凯斯梅特没有穿过庭院。*因此事情明明白白：那条路是封死的。
 
-于是我们转向门廊西墙上的那道门，因为凯斯梅特正是从那里出来的，它便也就能领我们回到『石头回廊』。
+于是我们转向门廊西墙上的那道门，因为凯斯梅特正是从那里出来的，它便也就能领我们回到「石头回廊」。
 
 ===Original===
 I could set down our passage in detail, for I remember most clearly every step that we took. The hopes and fears which attended us, the sudden shocks of thankfulness and dismay, the waves of suspense, and relief﻿—all these are engraved upon my memory as letters cut upon a stone. But I think that such a recital would be out of place, for only those that were there could find it moving, and I have not the mind or the skill to trick it out.
@@ -562,7 +558,7 @@ The need for caution was now paramount.
 We stood at the enemy’s elbow, and he did not know we were there. We had our hand almost upon him; but he had his hand on Adèle. He was unready, but we did not know the ground. If we could strike before he could, the game was ours: but if we were to be behindhand, we had better be sitting at Lass with our hands in our lap.
 
 ===Chinese===
-这地方一副卫兵室的模样，而且我敢肯定它就是干这个用的，因为一扇小门直通一道旋梯，人若往上走便到屋顶，若往下走，*便到了『石头回廊』*。这正是西南塔楼的楼梯。
+这地方一副卫兵室的模样，而且我敢肯定它就是干这个用的，因为一扇小门直通一道旋梯，人若往上走便到屋顶，若往下走，*便到了「石头回廊」*。这正是西南塔楼的楼梯。
 
 就这样，我们破门闯进了那座戒备深严的主堡——长长六天来，它一直奚落着我们和我们的一切作为。
 
@@ -580,7 +576,7 @@ George stood fast in the lobby, ready to shoot at sight: Bell and Rowley stole t
 It was dark in the gallery, for all its five doors were shut, but a pale smear of light was betraying the threshold of the door which led to the terrace steps. That gave us our bearings at once, but, if there was someone there, we could not see him, and the silence all about us was that of death.
 
 ===Chinese===
-后来我们发现，塔楼里有三套居室，每套两间，卧室带浴室，修葺得十分齐整。阿黛尔发信号的那扇窗属于居中的那套，正如她告诉我们的，那套居室的门开进『石头回廊』。
+后来我们发现，塔楼里有三套居室，每套两间，卧室带浴室，修葺得十分齐整。阿黛尔发信号的那扇窗属于居中的那套，正如她告诉我们的，那套居室的门开进「石头回廊」。
 
 好半天我们像野兽一样蹲伏着，竖起耳朵；可什么声音也听不见。随后曼塞尔低声下令，我们开始行动。……
 
@@ -627,8 +623,6 @@ Two minutes later we had proved the truth to the hilt.
 两分钟后，我们把底细查了个透彻。
 
 *三套居室全都空着，通屋顶的门关着。罗斯·诺布尔带着囚徒和所有人马，撤到了对面的塔楼。*
-
----
 
 
 ===Original===
@@ -852,8 +846,6 @@ Before we had gained the Closet, the door had been shut.
 随后曼塞尔潜进通道，我跟在他身后。
 
 我们还没走到密室，那扇门已经关上了。
-
----
 
 
 ===Original===

@@ -1,4 +1,4 @@
-## I The Fifteenth Place / 一、第十五个名额
+## I The Fifteenth Place / 第一章 第十五个名额
 
 ===Original===
 “Outside!”
@@ -100,7 +100,8 @@ Clephane summed up.
 “All the same,” said Clephane, pursuing his subject, “if they don’t play him, I don’t see who they’re going to get. He’s the best of the second three-quarters, as far as I can see.”
 
 ===Chinese===
-既然学校进攻的毛病既不在前卫、前锋，也不在中锋身上，那么多半只能归咎于翼锋了。又由于大家一致判定左路的克劳斯（Clowes）打得不错，薄弱点的搜寻范围进一步收窄。一队更衣室里的六个人以漂亮的全体一致得出结论：那天拖累全队的，是右路那位——也就是西摩宿舍（Seymour’s）的兰德-布朗（Rand-Brown）。
+
+既然学校进攻的毛病既不在前卫、前锋，也不在中锋身上，那么多半只能归咎于翼锋了。又由于大家一致判定左路的克劳斯（Clowes）打得不错，薄弱点的搜寻范围进一步收窄。一队更衣室里的六个人以漂亮的全体一致得出结论：那天拖累全队的，是右路那位——也就是西摩宿舍（Seymour』s）的兰德-布朗（Rand-Brown）。
 
 「我打赌他在一队待不长，」克莱芬说——此刻他已接替卸任的奥特韦，进了浴缸。「我猜他们不得不试用他一下，谁让他是二队资历最老的翼锋呢，可他实在一无是处。」
 
@@ -130,7 +131,8 @@ It was this very problem that was puzzling Trevor, as he walked off the field wi
 “Let’s hope so,” Paget observed, “or we might as well scratch to Ripton at once. There’s a jolly sight too much of the mince-pie and Christmas pudding about their play at present.” There was a pause. Then Paget brought out the question towards which he had been moving all the time.
 
 ===Chinese===
-而特雷弗此刻为之伤脑筋的，正是这个难题。赛后换上运动夹克，他和佩吉特、克劳斯一起走出球场。克劳斯和特雷弗同宿舍——唐纳森宿舍（Donaldson’s）——佩吉特眼下也寄住那儿。到圣诞为止，他一直是唐纳森宿舍的舍长。
+
+而特雷弗此刻为之伤脑筋的，正是这个难题。赛后换上运动夹克，他和佩吉特、克劳斯一起走出球场。克劳斯和特雷弗同宿舍——唐纳森宿舍（Donaldson』s）——佩吉特眼下也寄住那儿。到圣诞为止，他一直是唐纳森宿舍的舍长。
 
 「要我说，」佩吉特道，「全校还没从假期里缓过劲儿来呢。我从没见过这么一帮懒骨头。今天对面那种水平的队，你们本该拿下三十分的。」
 

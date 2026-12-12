@@ -150,8 +150,6 @@ Then the screen went blank. In the telescopic screen, the other ship came on unf
 
 「好，扑上去！有什么家伙全给她！」
 
----
-
 ===Original===
 
 They didn’t need the order; Vann Larch was speaking rapidly into his hand-phone, and Alvyn Karffard was hurling his voice all over the *Nemesis*, warning of sudden deceleration and direction change, and while he was speaking, things in the command room began sliding. In the telescopic screen, the other ship was plainly visible; he could see the oval patch of black with the blue crescent, and in his screen Dunnan would be seeing the sword-impaled skull of the *Nemesis*.
@@ -177,10 +175,9 @@ A man in space armor was looking out of the screen. That was bad, if they had to
 
 ===Chinese===
 
-又一艘船，大小同奥托·哈卡曼的*「科丽桑德二世号」（Corisande II）*相仿，正逼近过来；她的舰徽是一只染着红指甲的纤纤素手，拈一根线吊着一颗行星。两船对冲，在彼此之间栽出一座转瞬即逝的火之花的花园；它们拿火炮互轰，随即又彼此掠开。与此同时，保罗·科雷夫正收到第三艘船——那艘残废的——发来的脉冲电码信号；是一组通联屏频率组合。特拉斯克边收边把组合敲了进去。
+又一艘船，大小同奥托·哈卡曼的*「科丽桑德二世号」*相仿，正逼近过来；她的舰徽是一只染着红指甲的纤纤素手，拈一根线吊着一颗行星。两船对冲，在彼此之间栽出一座转瞬即逝的火之花的花园；它们拿火炮互轰，随即又彼此掠开。与此同时，保罗·科雷夫正收到第三艘船——那艘残废的——发来的脉冲电码信号；是一组通联屏频率组合。特拉斯克边收边把组合敲了进去。
 
 一个穿太空装甲服的男人正从屏幕里望着这边。这可不是好兆头——万一连他们也得在指挥室里穿上密闭服的话。他们还有空气；他的头盔摘了，却仍连着，向后掀开在脑后。他的胸甲上有一枚徽记：一头龙状巨兽蜷着尾巴踞在一颗行星上，顶上一顶王冠。他有一张瘦削高颧的脸，两眼之间一道竖纹，唇上一撮修剪得整整齐齐的金黄短髭。
-
 
 ===Original===
 
@@ -230,8 +227,6 @@ Which made the *Victrix* practically a stationary target. He yelled over his sho
 「*「企业号」*过来了！」卡法德大吼，字缝里还夹着一串渎神辱圣的粗话作点缀。「她给我们甩了个发卡弯。」
 
 「那就想招收拾她！」
-
----
 
 ===Original===
 

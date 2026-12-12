@@ -93,7 +93,8 @@ It looked as if life forms were being coined so fast by Nature that there was no
 ===Original===
 Other creatures sported so wildly, in front of his very eyes, that they became of different “kingdoms” altogether. For example, a fruit was lying on the ground, of the size and shape of a lemon, but with a tougher skin. He picked it up, intending to eat the contained pulp; but inside it was a fully formed young tree, just on the point of bursting its shell. Maskull threw it away upstream. It floated back toward him; by the time he was even with it, its downward motion had stopped and it was swimming against the current. He fished it out and discovered that it had sprouted six rudimentary legs.
 ===Chinese===
-还有些生物就在他眼皮底下嬉闹变化得如此狂放，以至于干脆归入了别的“界”。例如，地上躺着一枚果实，大小形状似柠檬，皮却更韧。他拾起来，想吃完中之瓤；里面却是一株发育完全的小树，正要胀破外壳。马斯库尔把它往上游一抛。它又漂回他身边；等他与它并齐时，它已停止下漂，正逆水游动。他把它捞出来，发现它已萌出六条雏形的腿。
+
+还有些生物就在他眼皮底下嬉闹变化得如此狂放，以至于干脆归入了别的“界”。例如，地上躺着一枚果实，大小形状似柠檬，皮却更韧。他拾起来，想吃其中之瓤；里面却是一株发育完全的小树，正要胀破外壳。马斯库尔把它往上游一抛。它又漂回他身边；等他与它并齐时，它已停止下漂，正逆水游动。他把它捞出来，发现它已萌出六条雏形的腿。
 
 ===Original===
 Maskull sang no paeans of praise in honour of the gloriously overcrowded valley. On the contrary, he felt deeply cynical and depressed. He thought that the unseen power﻿—whether it was called Nature, Life, Will, or God﻿—that was so frantic to rush forward and occupy this small, vulgar, contemptible world, could not possess very high aims and was not worth much. How this sordid struggle for an hour or two of physical existence could ever be regarded as a deeply earnest and important business was beyond his comprehension. The atmosphere choked him, he longed for air and space. Thrusting his way through to the side of the ravine, he began to climb the overhanging cliff, swinging his way up from tree to tree.
@@ -158,7 +159,8 @@ He found himself incapable of grasping at first why the bodily peculiarities of 
 ===Original===
 As he continued staring into those strange, archaic eyes, he had an intuitive feeling that her lover was no other than Shaping himself. It came to him that the design of this love was not the continuance of the race but the immortality on Earth of the individual. No children were produced by the act; the lover aerself was the eternal child. Further, ae sought like a man, but received like a woman. All these things were dimly and confusedly expressed by this extraordinary being, who seemed to have dropped out of another age, when creation was different.
 ===Chinese===
-他继续凝视着那双奇异而古朴的眼睛，直觉地感到伊的恋人不是别人，正是塑形本身。他恍然悟到，这爱的图谋并非种族的延续，而是个体在大地上的不朽。此事不生子女；身为恋人的伊自己便是那永恒的孩子。再者，伊如男子般求索，又如女子般领受。这一切都由这个异乎寻常的存在含混而纷乱地表达出来——他仿佛是从另一个创世迥异的时代遗落下来的。
+
+他继续凝视着那双奇异而古朴的眼睛，直觉地感到伊的恋人不是别人，正是塑形本身。他恍然悟到，这爱的图谋并非种族的延续，而是个体在大地上的不朽。此事不生子女；身为恋人的伊自己便是那永恒的孩子。再者，伊如男子般求索，又如女子般领受。这一切都由这个异乎寻常的存在含混而纷乱地表达出来——伊仿佛是从另一个创世迥异的时代遗落下来的。
 
 ===Original===
 Of all the weird personalities Maskull had so far met in Tormance, this one struck him as infinitely the most foreign﻿—that is, the farthest removed from him in spiritual structure. If they were to live together for a hundred years, they could never be companions.

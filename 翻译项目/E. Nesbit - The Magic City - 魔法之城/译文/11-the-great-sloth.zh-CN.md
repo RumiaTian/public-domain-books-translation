@@ -328,6 +328,8 @@ So Philip and Max curled up together on the deck, warmly covered with the spare 
 
 于是菲利普和麦克斯在甲板上蜷作一堆，暖暖和和地盖着备用的万国旗。这一盹打出了整整一夜好觉的长度——实际上约莫十个钟头。于是十个钟头的等待轻轻松松就熬过去了。可他们醒来之后还有得等，那可就不这么轻松了。
 
+---
+
 ===Original===
 When Lucy, sitting in the bucket with Brenda in her lap, felt the bucket lifted from the deck and swung loose in the air, it was as much as she could do to refrain from screaming. Brenda *did* scream, as you know, but Lucy stifled the sound in the folds of her frock.
 
@@ -456,7 +458,7 @@ And as Lucy sat at the door of the hut and watched the people in these four colo
 
 那些棚屋又破又寒碜，是在一座曾经宏大美丽的城市的废墟里圈出来的小角落——这里原有过花园和流水；可如今溪流干涸，园子里除了荒草和菠萝，什么都不长。
 
-不过女人们——她们穿的绿短褂和男人们的一样古板——倒不象她们的丈夫那么困。她们给露西端来新鲜菠萝吃，朦朦胧胧地对她衣服的剪裁和布伦达作揖讨食的本领大感兴趣。从女人们那里，她打听出好几件关于索姆诺伦蒂亚人的事。大家都穿一个式样的短褂，只是颜色不同：女人穿绿的，打水人穿红的，伺候大树懒的穿黑的，采菠萝的穿黄的。
+不过女人们——她们穿的绿短褂和男人们的一样古板——倒不像她们的丈夫那么困。她们给露西端来新鲜菠萝吃，朦朦胧胧地对她衣服的剪裁和布伦达作揖讨食的本领大感兴趣。从女人们那里，她打听出好几件关于索姆诺伦蒂亚人的事。大家都穿一个式样的短褂，只是颜色不同：女人穿绿的，打水人穿红的，伺候大树懒的穿黑的，采菠萝的穿黄的。
 
 露西坐在棚屋门口，望着这四种颜色的人懒洋洋地在废墟间来来去去，忽然明白他们是什么人了，不由得喊出声来：
 

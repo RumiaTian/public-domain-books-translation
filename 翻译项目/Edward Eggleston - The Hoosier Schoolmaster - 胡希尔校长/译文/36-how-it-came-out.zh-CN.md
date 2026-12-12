@@ -1,4 +1,4 @@
-## XXXIV “How It Came Out” / 「结局如何」
+## XXXIV “How It Came Out” / 三十四 「结局如何」
 
 ===Original===
 We are all children in reading stories. We want more than all else to know how it all came out at the end, and, if our taste is not perverted, we like it to come out well. For my part, ever since I began to write this story, I have been anxious to know how it was going to come out.
@@ -16,7 +16,7 @@ Well, there were very few invited. It took place at ten in the morning. The “p
 And after Ralph and Hannah were married﻿—there was no trip, Ralph only changed his boarding-place and became head of the house at Mrs. Thomson’s thereafter﻿—after it was all over, Bud came to Mr. Hartsook, and, snickering just a little, said as how as him and Martha had fixed it all up, and now they wanted to ax his advice; and Martha proud but blushing, came up and nodded assent. Bud said as how as he hadn’t got no book-larnin’ nor nothin’, and as how as he wanted to be somethin’, and put in his best licks fer Him, you know. And that Marthy, she was of the same way of thinkin’, and that was a blessin’. And the Squire was a-goin’ to marry agin’, and Marthy would ruther vacate. And his mother and Mirandy was sech as he wouldn’t take no wife to. And he thought as how Mr. Hartsook might think of some way or some place where he and Marthy mout make a livin’ fer the present, and put in their best licks fer Him, you know.
 
 ===Chinese===
-拉尔夫和汉娜完婚之后——没有外出旅行，拉尔夫只是换了个搭伙的地方，从此做了汤姆森太太家的当家人——一切落定之后，巴德来到哈茨克先生跟前，嘿嘿憨笑了两声，说他和玛莎已经把事儿全都定妥了，如今想求他指点指点；玛莎又骄傲又脸红，走上前来点了点头。巴德说，他没啥书本学问，啥也不是，可他想做个有出息的人，想为他老人家卖尽力气，你懂的。玛莎呢，她想的是同一条道儿，这是天大的福气。乡绅又要续弦了，玛莎情愿腾屋子。他娘和米兰迪那种人，他可不能把媳妇往那家里领。他想，哈茨克先生兴许能想出个什么法子、寻个什么地方，让他和玛莎眼下能谋个生计，好为他老人家卖尽力气，你懂的。
+拉尔夫和汉娜完婚之后——没有外出旅行，拉尔夫只是换了个搭伙的地方，从此做了汤姆森太太家的当家人——一切落定之后，巴德来到哈茨克先生跟前，嘿嘿憨笑了两声，说他和玛莎已经把事儿全都定妥了，如今想求他指点指点；玛莎又骄傲又脸红，走上前来点了点头。巴德说，他没啥书本学问，啥也不是，可他想做个有出息的人，想为他老人家卖尽力气，你懂的。玛莎呢，她想的是同一条道儿，这是天大的福气。治安官又要续弦了，玛莎情愿腾屋子。他娘和米兰迪那种人，他可不能把媳妇往那家里领。他想，哈茨克先生兴许能想出个什么法子、寻个什么地方，让他和玛莎眼下能谋个生计，好为他老人家卖尽力气，你懂的。
 
 ===Original===
 Ralph thought a moment. He was about to make an allusion to Hercules and the Augean stables, but he remembered that Bud would not understand it, though it might remind Martha of something she had seen at the East, the time she was to Bosting.
@@ -32,7 +32,7 @@ And so Hercules cleaned the Augean stables.
 ===Chinese===
 拉尔夫想了一会儿。他正想引用赫拉克勒斯（Hercules）清扫奥吉亚斯牛圈（Augean stables）的典故，转念想起巴德听不懂，虽然这话没准儿能让玛莎想起她在东部、她去波士顿（Bosting）那阵子见过的什么场面。
 
-「巴德，我的好朋友，」拉尔夫说，「要你带着一位新媳妇——」说到这里，巴德爱慕地望了望玛莎——「去贫民院，这话是有点难出口。可我不知道还有哪个地方，能像主管那个院子一样，让你为基督做这么多好事。而且这份差事我能替你谋来。新上任的委员们正要找这样一个人。」
+「巴德，我的好朋友，」拉尔夫说，「要你带着一位新媳妇——」说到这里，巴德爱慕地望了望玛莎——「去济贫院，这话是有点难出口。可我不知道还有哪个地方，能像主管那个院子一样，让你为基督做这么多好事。而且这份差事我能替你谋来。新上任的委员们正要找这样一个人。」
 
 「你说咋样，玛莎？」巴德说。
 
@@ -52,4 +52,4 @@ P.S.﻿—A copy of the Lewisburg *Jeffersonian* came into my hands today, and I
 
 ---
 
-又及——今天一份刘易斯堡《杰斐逊报》（*Jeffersonian*）到了我手里，我从报上得知，拉尔夫·哈茨克如今是刘易斯堡学堂的校长。不过，我倒是花了好一阵子才认出来，本县治安官伊斯拉尔·W·米恩斯（Israel W. Means）先生，不是别人，正是我的老朋友巴德——「最尽力教会」（the Church of the Best Licks）的巴德。看到他的名字时我那份纳闷，几乎赶上看城里报纸那篇 W·J·汤姆森（W. J. Thomson）教授写的《论贫民院》时一样。若不是知道肖基素来把闲暇功夫都用来让弃儿们感到上帝没有忘掉，我是认不出执笔人来就是肖基的。
+又及——今天一份刘易斯堡《杰斐逊报》（*Jeffersonian*）到了我手里，我从报上得知，拉尔夫·哈茨克如今是刘易斯堡学堂的校长。不过，我倒是花了好一阵子才认出来，本县警长伊斯拉尔·W·米恩斯（Israel W. Means）先生，不是别人，正是我的老朋友巴德——「最卖力气的教会」的巴德。看到他的名字时我那份纳闷，几乎赶上看城里报纸那篇 W·J·汤姆森（W. J. Thomson）教授写的《论济贫院》时一样。若不是知道肖基素来把闲暇功夫都用来让弃儿们感到上帝没有忘掉，我是认不出执笔人来就是肖基的。

@@ -116,13 +116,13 @@ The little lawyer smiled.
 
 “What charming people we all are when our lives are laid bare!” he said, and Mr. Froyant resented the implied censure, for it was his boast that his life was a book. He might have added in truth a bankbook.
 ===Chinese===
-“一个怪人。”他说，“一个在许多方面都了不得的人物。他曾是那个专对法国银行行骗的团伙中的一员。我想您原先并不知道吧？他的律师今天来见过我。看样子，一位马尔太太现身出来，要认领他的财产，还把全部底细和盘托出。他跟一个名叫利特曼（Lightman）的人在法国发了一注大财，直到东窗事发。马尔本来要被送上断头台，只因他倒戈作了国王的证人。至于利特曼，我记得是上了铡刀。”
+“一个怪人。”他说，“一个在许多方面都了不得的人物。他曾是那个专对法国银行行骗的团伙中的一员。我想您原先并不知道吧？他的律师今天来见过我。看样子，一位马尔太太现身出来，要认领他的财产，还把全部底细和盘托出。他跟一个名叫利特曼的人在法国发了一注大财，直到东窗事发。马尔本来要被送上断头台，只因他倒戈作了国王的证人。至于利特曼，我记得是上了铡刀。”
 
 “马尔先生当年准是位可爱的人物！”弗鲁瓦扬先生讥诮道。
 
 小个子律师微微一笑。
 
-“把一生的底细统统摊开来，咱们谁不是体面人物啊！”他说。弗鲁瓦扬先生对这话里含沙射影的责难老大不痛快，因为他向来夸口，自己的一生是本书。其实他满可以如实再补上一句——还是本银行存折。
+“把一生的底细统统摊开来，咱们谁不是体面人物啊！”他说。弗鲁瓦扬先生对这话里含沙射影的责难老大不痛快，因为他向来夸口，自己的一生是本摊开的书。其实他满可以如实再补上一句——还是本银行存折。
 
 ===Original===
 So Brabazon was a dealer in stolen notes and Marl a convicted murderer! Mr. Froyant wondered how Marl managed to escape from his term of imprisonment, which must have been a severe one, and he inwardly rejoiced that his business relationships with the deceased had not ended even more disastrously than they had.

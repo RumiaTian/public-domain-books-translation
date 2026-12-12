@@ -10,7 +10,7 @@ It seemed as though he were in another world to that which he had left behind at
 ===Chinese===
 清晨六点，闹钟把吉姆从床上撵了起来，他睡眼惺忪，心里又难免犯悲观。可等脑子渐渐清醒，想到这一天的查访可能带来什么结果，他便怀着轻快了些的心情上路了。
 
-他赶上帕丁顿七点钟开出的火车，九点刚过便到了离韦瑟罗尔太太住处最近的车站。他没吃早饭，便把行程耽搁了半小时，等车站对面一家小客栈的女掌柜给他备下那顿——用她风趣的话说——英国人缺了就活不成的饭食：一碟鸡蛋煎咸肉。
+他赶上帕丁顿七点钟开出的火车，九点刚过便到了离韦瑟韦尔太太住处最近的车站。他没吃早饭，便把行程耽搁了半小时，等车站对面一家小客栈的女掌柜给他备下那顿——用她风趣的话说——英国人缺了就活不成的饭食：一碟鸡蛋煎咸肉。
 
 这里仿佛是另一个世界，同他留在帕丁顿的那个全然两样。树色更绿了几分，草场上丰茂的牧草是更鲜亮的翠玉色；头顶碧空高处，一只云雀放声啭鸣，叫人望不见踪影，地面上不知哪里又有一只应和着。披着鲜亮春毛的小小毛团，几乎是贴着他的脚边窜过白色的大路。他跨过一座斑驳的石桥，驻足俯望那条湍急的浅溪——溪水泛着白沫，翻着水泡，打着旋涡，一路奔向远方的海。
 
@@ -24,7 +24,7 @@ He shook the thought from him and climbed steadily to his destination.
 ===Chinese===
 当年凿琢这些粉白方石、垒砌扶壁上苔绿石块的老石匠们，早在魁梧的亨利王于威斯敏斯特发号施令的年代便已作古。这些石头眼看一个个时代流转而过；当年倚着桥栏、垂着眼听年轻情郎诉衷肠的姑娘们，也早已变成老妪、化作尘土，被人遗忘。
 
-吉姆叹了口气，重新迈开沉重的脚步。倘若尤妮丝……倘若能——那他这一生可就不够长了。
+吉姆叹了口气，重新迈开沉重的脚步。倘若尤妮斯……倘若能——那他这一生可就不够长了。
 
 他甩开这个念头，稳步朝目的地登去。
 
@@ -36,9 +36,9 @@ Jim strode out to what was to prove a pleasant walk through the glories of a Som
 “I don’t want to talk about Jane Groat,” she said decisively, when he broached the object of his visit. “I’ll never forgive that boy of hers for the trouble he gave me, apart from the insult. I gave up my work and had to hire a woman to take charge here and look after the boy—there’s my fare to London—”
 
 ===Chinese===
-希尔农场是一座小宅子，占地约三英亩，主要种着供应市场的菜蔬。韦瑟罗尔先生是没有的——吉姆在客栈里听说，此人已经死了十二年，不过老太太有个儿子，帮着料理农场。
+希尔农场是一座小宅子，占地约三英亩，主要种着供应市场的菜蔬。韦瑟韦尔先生是没有的——吉姆在客栈里听说，此人已经死了十二年，不过老太太有个儿子，帮着料理农场。
 
-吉姆大步出发，一路穿行萨默塞特乡间的锦绣风光，走着走着竟成了一次惬意的散步。到那里时，韦瑟罗尔太太正在制黄油。她有一片牧场、十二头奶牛——这是她后来告诉他的。
+吉姆大步出发，一路穿行萨默塞特乡间的锦绣风光，走着走着竟成了一次惬意的散步。到那里时，韦瑟韦尔太太正在制黄油。她有一片牧场、十二头奶牛——这是她后来告诉他的。
 
 他一说明来意，她便斩钉截铁地说：「我不想谈简·格罗特。她那个儿子给我添的那些麻烦，且不说他那份羞辱，我是永远不能原谅的。我撂下了自己的活计，还得雇个女人来照管这里、看顾那小子——还有我上伦敦的车钱呢——」
 
@@ -54,7 +54,7 @@ Jim strode out to what was to prove a pleasant walk through the glories of a Som
 She wiped her hands on her apron and led the way to the sunny little parlour.
 
 ===Chinese===
-「这些想必都可以安排妥当，韦瑟罗尔太太，」吉姆笑着说，「迪格比·格罗特先生肯定会赔给您的。」
+「这些想必都可以安排妥当，韦瑟韦尔太太，」吉姆笑着说，「迪格比·格罗特先生肯定会赔给您的。」
 
 「你是他的朋友？」她狐疑地问，「你要是的话——」
 
@@ -84,7 +84,7 @@ Mrs. Weatherwale shook her head.
 
 「我想了解一些简·格罗特年轻时的事，她当年都同哪些人来往，还有您对迪格比·格罗特知道多少？」
 
-韦瑟罗尔太太摇了摇头。
+韦瑟韦尔太太摇了摇头。
 
 ===Original===
 “I can’t tell you much about that, sir,” she said. “Her father was old Danton who owned Kennett Hall. You can see it from here”—she pointed across the country to a grey mass of buildings that showed above the hill-crest.
@@ -178,7 +178,7 @@ She took out a bundle of faded letters and fixing her large steel-rimmed spectac
 
 > 「今天我鞭打了迪格比。他把一挂爆竹拴在小猫脖子上，全点着了。那可怜的小东西只得弄死。」
 
-「迪格比就是这副德行，」韦瑟罗尔太太越过镜片望着他。「这儿没有一封信不说她为了这样那样的事不得不揍他。」她又往下念，半是念给自己听，吉姆听到了「娃娃」这个词。
+「迪格比就是这副德行，」韦瑟韦尔太太越过镜片望着他。「这儿没有一封信不说她为了这样那样的事不得不揍他。」她又往下念，半是念给自己听，吉姆听到了「娃娃」这个词。
 
 ===Original===
 “What baby was that?”
@@ -220,7 +220,7 @@ Jim dare not speak, and without encouragement Mrs. Weatherwale said:
 
 「是呀，就是玛丽·丹顿小姐那个可怜的小人儿——他对她也使过一桩狠毒的手段。」
 
-吉姆不敢作声；不必他催问，韦瑟罗尔太太便接着说：
+吉姆不敢作声；不必他催问，韦瑟韦尔太太便接着说：
 
 「听听这封，你要是想明白迪格比这个小恶魔是哪路货色。」
 

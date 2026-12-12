@@ -1,7 +1,4 @@
-## I
-In which the Little Nugget is introduced to the reader, and plans are made for his future by several interested parties. In which, also, the future Mr. Peter Burns is touched upon. The whole concluding with a momentous telephone call.
-
-## Part I / 第一部
+## I / 第一部
 
 ===Original===
 In which the Little Nugget is introduced to the reader, and plans are made for his future by several interested parties. In which, also, the future Mr. Peter Burns is touched upon. The whole concluding with a momentous telephone call.
@@ -971,10 +968,7 @@ Mrs. Ford capitulated.
 「我看你这是帮了我一个大忙，」她说。「你一定得上游艇来。」
 「我这就叫彼得马上到这儿来。」辛西娅爽快地说。她走向电话机。
 
-## II
-In which other interested parties, notably one Buck MacGinnis and a trade rival, Smooth Sam Fisher, make other plans for the Nugget’s future. Of stirring times at a private school for young gentlemen. Of stratagems, spoils, and alarms by night. Of journeys ending in lovers’ meetings. The whole related by Mr. Peter Burns, gentleman of leisure, who forfeits that leisure in a good cause.
-
-## Part II / 第二部
+## II / 第二部
 
 ===Original===
 In which other interested parties, notably one Buck MacGinnis and a trade rival, Smooth Sam Fisher, make other plans for the Nugget’s future. Of stirring times at a private school for young gentlemen. Of stratagems, spoils, and alarms by night. Of journeys ending in lovers’ meetings. The whole related by Mr. Peter Burns, gentleman of leisure, who forfeits that leisure in a good cause.
@@ -1102,11 +1096,10 @@ Ours was a friendship almost untouched by sex. Our minds fitted so smoothly into
 Yet at the Fletchers’ ball I asked Cynthia to marry me, and she consented.
 
 ===Chinese===
+
 我们之间的友谊，几乎不曾沾染男女之情的成分。我们的心智彼此咬合得如此顺畅，以至于我全无堕入情网的倾向。我把她了解得太透了。关于她，我已无任何可发现的了。她那诚实、单纯的灵魂，始终向我敞开着任我阅读。那种好奇心，那种总觉得另有未知天地的感觉——正是它们催生爱情——在我们之间一概没有。我们达到了一个同志情谊的境地，谁也不想再往前跨一步。
 
 然而在弗莱彻家的舞会上，我竟请求辛西娅嫁给我，而她答应了。
-
----
 
 ===Original===
 Looking back, I can see that, though the determining cause was Mr. Tankerville Gifford, it was Audrey who was responsible. She had made me human, capable of sympathy, and it was sympathy, primarily, that led me to say what I said that night.
@@ -2118,7 +2111,8 @@ He paused. I said I thought so, too.
 He folded the letter carefully and replaced it in his pocket.
 
 ===Chinese===
-「您是牛津出身，伯恩斯先生，我记得您是这么告诉我的？啊，您的信就在我这里。正是。您就读的是——啊，不错。一所好学院。那位教务长是我终生的朋友。也许您认得我从前的学生罗洛勋爵（Lord Rollo）？——不，那该是您离校之后的事了。一个讨人喜欢的孩子。十分讨人喜欢……您拿到了学位？正是。*而且*还代表大学参加过板球和橄榄球两项比赛？好极了。*Mens sana in*——啊——*corpore*，说到底，*sano*，正是！」
+
+「您是牛津出身，伯恩斯先生，我记得您是这么告诉我的？啊，您的信就在我这里。正是。您就读的是——啊，不错。一所好学院。那位教务长是我终生的朋友。也许您认得我从前的学生罗洛勋爵（Lord Rollo）？——不，那该是您离校之后的事了。一个讨人喜欢的孩子。十分讨人喜欢……您拿到了学位？正是。*而且*还代表大学参加过板球和橄榄球两项比赛？好极了。*Mens sana in*——啊——*corpore*，说到底，*sano*（健全的心智寓于健全的体魄），正是！」
 
 他把信仔仔细细折好，放回口袋。
 
@@ -2463,7 +2457,8 @@ He paused while he passed his handkerchief once more over his forehead.
 
 “Mr. Ford, the boy’s father, who struck me as a man of great ability, a typical American merchant prince, was singularly frank with me about his domestic affairs as they concerned his son. I cannot recall his exact words, but the gist of what he said was that, until now, Mrs. Ford had had sole charge of the boy’s upbringing, and﻿—Mr. Ford was singularly outspoken﻿—was too indulgent, in fact﻿—ah﻿—spoilt him. Indeed﻿—you will, of course, respect my confidence﻿—that was the real reason for the divorce which﻿—ah﻿—has unhappily come about. Mr. Ford regards this school as in a measure﻿—shall I say?﻿—an antidote. He wishes there to be no lack of wholesome discipline. So that I shall expect you, Mr. Burns, to check firmly, though, of course, kindly, such habits of his as﻿—ah﻿—cigarette-smoking. On our journey down he smoked incessantly. I found it impossible﻿—without physical violence﻿—to induce him to stop. But, of course, now that he is actually at the school, and subject to the discipline of the school﻿ ﻿…”
 ===Chinese===
-「从许多方面看，拿经过我手的那些少年做标准——当然，公平起见还得补一句，那些少年享有过一种格外文雅的家庭生活的种种好处——他可以说得上是——啊——有些古怪。尽管我毫不怀疑，au fond……au fond 他是个讨人喜欢的孩子，十分讨人喜欢，但眼下的他——我该怎么说呢？——是古怪的。我倾向于认为，他从小到大，是叫人有系统地惯出来的。我疑心他的生活里，管教几乎没有，或者竟是没有。结果便是把他造就得出奇地没有男孩样。那种羞怯，那种孩子气的、见什么都吃惊的能力——至少我个人在我们英国男孩身上觉得十分迷人的东西——在他身上荡然无存。小福特看样子对一切都腻烦透了。他的趣味和念头都早熟，而且——在一个他这般年纪的男孩身上——不同寻常。……他有时候表达自己的方式很奇特。……他似乎对——啊——既定的权威，几乎没有，或者说全然没有敬畏。」
+
+「从许多方面看，拿经过我手的那些少年做标准——当然，公平起见还得补一句，那些少年享有过一种格外文雅的家庭生活的种种好处——他可以说得上是——啊——有些古怪。尽管我毫不怀疑，骨子里……归根结底（au fond）他是个讨人喜欢的孩子，十分讨人喜欢，但眼下的他——我该怎么说呢？——是古怪的。我倾向于认为，他从小到大，是叫人有系统地惯出来的。我疑心他的生活里，管教几乎没有，或者竟是没有。结果便是把他造就得出奇地没有男孩样。那种羞怯，那种孩子气的、见什么都吃惊的能力——至少我个人在我们英国男孩身上觉得十分迷人的东西——在他身上荡然无存。小福特看样子对一切都腻烦透了。他的趣味和念头都早熟，而且——在一个他这般年纪的男孩身上——不同寻常。……他有时候表达自己的方式很奇特。……他似乎对——啊——既定的权威，几乎没有，或者说全然没有敬畏。」
 
 他顿了顿，把那方手帕又在前额上抹了一遍。
 
@@ -2799,13 +2794,12 @@ The whole machinery of the school was being held up by this legal infant. Any va
 
 I bent down, scooped the Little Nugget out of his chair like an oyster, and made for the door. Outside he screamed incessantly. He kicked me in the stomach and then on the knee. He continued to scream. He screamed all the way upstairs. He was screaming when we reached his room.
 ===Chinese===
+
 「我从没见过这样的孩子！」
 
 学校的全部机器，正被这个法定婴孩一个人卡在那里。这当口稍有摇摆，「权威」便要吃一记挫败，挫败得它很难缓过劲来。在我看来，这是一个亟须行动的局面。
 
 我弯下腰，像剜一只牡蛎似的，把小金块从椅子里剜了出来，径直朝门口走去。一出房门，他就尖叫个不停。他一脚踢在我肚子上，又一脚踢在我膝盖上。他继续尖叫。他一路尖叫上楼。等我们进了他的房间，他还在尖叫。
-
----
 
 ===Original===
 Half an hour later I sat in the study, smoking thoughtfully. Reports from the seat of war told of a sullen and probably only temporary acquiescence with Fate on the part of the enemy. He was in bed, and seemed to have made up his mind to submit to the position. An air of restrained jubilation prevailed among the elder members of the establishment. Mr. Abney was friendly and Mrs. Attwell openly congratulatory. I was something like the hero of the hour.
@@ -2842,11 +2836,10 @@ It was Ogden who introduced tobacco-chewing into the school, with fearful effect
 We had some difficult young charges at Sanstead House. Abney’s policy of benevolent toleration ensured that. But Ogden Ford stood alone.
 
 ===Chinese===
+
 正是奥格登，把嚼烟引进了这所学校，并在某个星期六夜里，对加特里奇勋爵（Lord Gartridge）、温德尔勋爵（Lord Windhall），以及可敬的埃德温·贝拉米（Edwin Bellamy）、希尔德布兰德·凯恩（Hildebrand Kyne）各位的贵族内脏，造成了可怕的后果。正是奥格登引进的那套别出心裁的赌钱玩意儿，眼看就要迅速蛀空二十四名清白英国男孩的道德感，被格拉索普扑了个正着。也正是奥格登，在阿布尼先生唯一一次不情愿地动用藤条、轻轻巧巧打了四下之后，上楼砸碎了所有卧室的所有窗户，以此平了胸中那口气。
 
 桑斯特德宅里，我们手上也过过几个难缠的小被监护人。阿布尼那套仁慈宽容的方针保证了这一点。可奥格登·福特，是独一份。
-
----
 
 ===Original===
 I have said that it is difficult for me to place the lesser events of my narrative in their proper order. I except three, however which I will call the Affair of the Strange American, the Adventure of the Sprinting Butler, and the Episode of the Genial Visitor.
@@ -5858,6 +5851,9 @@ I was shocked at the idea. I hastened to give further details.
 At this point Johnson returned with White. White told his story briefly, exhibited his bruise, showed the marks of the cords on his wrists, and was dismissed. I suggested that further conversation had better take place in the presence of Mr. Abney, who, I imagined, would have something to say on the subject of hushing the thing up.
 
 ===Chinese===
+
+只剩我跟骨头单独待在一处时，他变得和气多了，也少了几分官腔。
+
 「伯恩斯先生，这样离奇的开局，我还是头一回听说，」他说。「我干这一行二十年，这样的事从没出过。这可比斗鸡还稀奇。你说说，戴面具挎左轮的人究竟是图什么来的？我头一个念头，是你在寻我的开心。」
 
 这个念头令我震惊。我赶紧补充了更多细节。
@@ -5865,8 +5861,6 @@ At this point Johnson returned with White. White told his story briefly, exhibit
 「他们是一伙美国骗子，漂洋过海来绑架埃尔默·福特先生的儿子——那孩子是本校的学生。福特先生你听说过吧？他是美国百万富翁，过去这几年，绑架奥格登的图谋已经有过好几起了。」
 
 这时约翰逊带着怀特回来了。怀特简短地讲了经过，出示了他的淤伤，又亮出手腕上的绳痕，随后获准退下。我提议，接下去的谈话最好挪到阿布尼先生面前进行——我料想，在把这件事捂严实这个题目上，他会有几句话要说。
-
-我们上了楼。书房那扇破门耽搁了我们一阵，也惹得约翰逊的铅笔又痉挛了一回。处理完这项，我们便向阿布尼先生的房间进发。
 
 ===Original===
 We went upstairs. The broken door of the study delayed us a while and led to a fresh spasm of activity on the part of Johnson’s pencil. Having disposed of this, we proceeded to Mr. Abney’s room.
@@ -5880,6 +5874,8 @@ Mr. Abney was sitting up in bed, the blankets wrapped tightly about him. His ap
 “I ab glad to see you, Idspector,” he said. “Bister Burds, what is the expladation of this extraordinary affair?”
 
 ===Chinese===
+
+我们上了楼。书房那扇破门耽搁了我们一阵，也惹得约翰逊的铅笔又痉挛了一回。处理完这项，我们便向阿布尼先生的房间进发。
 骨头威严地叩了叩门，屋里传出一声惊慌的「是谁？」。我从钥匙孔里说明了来客的性质，屋内随即响起搬动家具的声音。同巴克那一场简短的会晤，显然已促使我的东家未雨绸缪：凡是屋里找得到的合用家什，全被他搬来堵了门，保险不再有第二次。过了好一会儿，门口方才疏通。
 
 「请近。」终于，里面传出一个声音。
@@ -9812,13 +9808,12 @@ I turned to walk to the station. I could not guess even remotely what time it wa
 It was half past five when I reached the station. A sleepy porter informed me that there would be a train to London, a slow train, at six.
 
 ===Chinese===
+
 想必是大约半个钟头之后，一套行动方案的最初端倪才来到我脑中。在这个奥黛丽的魔咒笼罩着万物的地方，我信不过自己，没法把我的处境清清楚楚、老老实实地推究明白。我身上那个挣扎着要忠于辛西娅的部分，在这里溃不成军。伦敦在向我呼唤。到了那边，我能思考，能安静地面对我的处境，能拿定主意。
 
 我转身向车站走去。此刻是什么时辰，我连个约数也估不出。太阳正透过树隙照耀，可园子外的大路上，还看不见上工的人们开始一天营生的动静。
 
 我走到车站时，是五点半。一个睡眼惺忪的搬运工告诉我，六点有一班去伦敦的火车，慢车。
-
----
 
 ===Original===
 I remained in London two days, and on the third went down to Sanstead to see Audrey for the last time. I had made my decision.

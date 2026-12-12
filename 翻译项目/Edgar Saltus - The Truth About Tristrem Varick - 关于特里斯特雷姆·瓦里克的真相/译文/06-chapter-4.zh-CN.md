@@ -26,9 +26,9 @@ Had she kissed him, Tristrem could not have revelled more. “There are any numb
 ===Chinese===
 事情凑巧，五月的一个早晨，有人给他送来一张短简，拉里坦小姐在简上说，她母亲和她本人一两天内就要下乡去，他能不能替她寻点路上读的东西。特里斯特雷姆花了一个钟头，怀着无微不至的深情，挑出一小捆外国文学。包裹里，他塞进了巴尔扎克（Balzac）的《皮埃蕾特》（*Pierrette*）和《图尔的本堂神父》（*Curé de Tours*），克拉沃夫人（Mme. Craven）的一本蠢书，弗朗索瓦·科佩（François Coppée）的一册押韵的陈词滥调，还有一本德·阿米契斯（De Amicis）在西班牙的无益漫游——总之，是 *pueris virginibusque*（少男少女）学派作品的几件样品。当天傍晚，他把那捆书夹在腋下，去见拉里坦小姐。
 
-姑娘扫了一眼书名，便把书搁到一边。“等我们在纳拉甘西特（Narragansett）安顿好，”她说，“望你能来。”
+姑娘扫了一眼书名，便把书搁到一边。「等我们在纳拉甘西特（Narragansett）安顿好，」她说，「望你能来。」
 
-哪怕她吻了他，特里斯特雷姆也不会比这更陶醉。随即她又补了一句，权当一盆冷水：“那边旅馆多得很。”
+哪怕她吻了他，特里斯特雷姆也不会比这更陶醉。随即她又补了一句，权当一盆冷水：「那边旅馆多得很。」
 
 ===Original===
 “Certainly, if you wish it, but﻿—but﻿—”
@@ -37,11 +37,11 @@ Had she kissed him, Tristrem could not have revelled more. “There are any numb
 
 “I don’t know. You see﻿—well, it’s this way: You know that I love you, and you know also that you care for me as for the snows of yesteryear. There is no reason why you should do otherwise. I don’t mean to complain. If I am unable to make you care, the fault is mine. I did think﻿—h’m﻿—no matter. What I wanted to say is this: there is no reason why you should care, and yet﻿—. See here; take two slips of paper, write on one, I will marry you, and, on the other, Put a bullet through your head, and let me draw. I would take the chance so gladly. But that chance, of course, you will not give. Why should you, after all? Why should I give everything I own to the first beggar I meet? But why should you have any other feeling for me than that which you have? And yet, sometimes I think you don’t understand. Any man you meet could be more attractive than I, and very easy he would find it to be so; but no one could care for you more﻿—no one﻿—”
 ===Chinese===
-“当然，只要你愿意，可是——可是——”
+「当然，只要你愿意，可是——可是——」
 
-“哦，可是什么？”
+「哦，可是什么？」
 
-“我不知道。你瞧——是这样：你知道我爱你，你也知道，你对我的情意，就好比对待去年的雪。这本没有理由要求你别的。我不是要抱怨。倘若我不能让你动心，错在我。我原以为——嗯——不提也罢。我想说的是：你没有理由非动心不可，然而——。听我说；拿两张纸条来，一张上写「我愿嫁你」，另一张上写「一枪打穿你的脑袋」，让我来抽。我会何等乐意冒这个险。可这个机会，你自然不会给。说到底，凭什么要你给呢？我又何曾把全部家当给过路上碰见的头一个乞丐？可是，除了你现有的这份情意，我又凭什么指望你对我有别的感情呢？然而，有时我想，你并不明白。你遇见的随便哪个男人都可以比我更有吸引力，而且他轻而易举就能做到；可是没有人能比我更在乎你——没有人——”
+「我不知道。你瞧——是这样：你知道我爱你，你也知道，你对我的情意，就好比对待去年的雪。这本没有理由要求你别的。我不是要抱怨。倘若我不能让你动心，错在我。我原以为——嗯——不提也罢。我想说的是：你没有理由非动心不可，然而——。听我说；拿两张纸条来，一张上写『我愿嫁你』，另一张上写『一枪打穿你的脑袋』，让我来抽。我会何等乐意冒这个险。可这个机会，你自然不会给。说到底，凭什么要你给呢？我又何曾把全部家当给过路上碰见的头一个乞丐？可是，除了你现有的这份情意，我又凭什么指望你对我有别的感情呢？然而，有时我想，你并不明白。你遇见的随便哪个男人都可以比我更有吸引力，而且他轻而易举就能做到；可是没有人能比我更在乎你——没有人——」
 
 ===Original===
 Miss Raritan was sitting opposite to him, her feet crossed, her head thrown back, her eyes fixed on the ceiling. One arm lay along the back of the lounge which she occupied, the other was pendant at her side. And while he still addressed her, she arose with the indolence of a panther, crossed the room, picked up a miniature from a table, eyed it as though she had never seen it before and did not particularly care to see it again, and then, seating herself at the piano, she attacked the “Il segreto per esser felice,” the *brindisi* from *Lucrezia Borgia*.
@@ -54,7 +54,7 @@ With a gesture coercive as a bit, she lifted one hand from the keys and stayed h
 
 她歌喉的奇妙使特里斯特雷姆忘了这一举动有多失礼。他虔诚地听着。听着听着，每一个音符都是一次电击。*Il segreto per esser felice*，可不是么！幸福的秘诀，普天之下唯有她一人能够传授。歌声的节拍起起落落，带给他一阵香槟似的短暂的兴奋，赋予他一股虚幻的力量，好教他重新奋争一回。于是，当最后一个音符荡出、姑娘的手指还在琴键上流连时，他走到她跟前，脸上神情那样雄辩，她只消瞥一眼，便知道他想说什么了。
 
-她从琴键上抬起一只手，像嚼环勒马一般不由分说，止住了他的嘴唇。随后她站起来，面对着他。“特里斯特雷姆，”她开口道，“初次见你时我便告诉过你，我已嫁给了我的艺术。而在我这样的艺术里，是没有离婚一说的。说不定我会登台演戏。说到底，我为什么不该去？社交场就那么诱人，值得我为它牺牲那件在我看来远胜于它的东西么？我至今没有那样做，是为着我母亲。可一旦我决意如此，面前还有多年的研习。那样的话我就不能嫁人，这是不言自明的——不单因为我决不肯嫁给一个容我当众卖唱的男人——别插嘴——也因为——嗯，你说过你懂得人声能有何等的可能，你一定明白后果会怎样。可即使撇开这层不谈，方才你说我不爱你。不错，我不爱。我不爱你。特里斯特雷姆，听我说。我不像你希望的那样爱你。但愿我爱。可我喜欢你。我喜欢你，胜过我所能喜欢的寥寥几个男人。特里斯特雷姆，除了我母亲，我在这个世界上没有一个朋友。女人们从不喜欢我；男人们呢——嗯，除了你这一例外，凡值得拥有的友谊，都属于了别的什么人。把你的一份给我吧。”
+她从琴键上抬起一只手，像嚼环勒马一般不由分说，止住了他的嘴唇。随后她站起来，面对着他。「特里斯特雷姆，」她开口道，「初次见你时我便告诉过你，我已嫁给了我的艺术。而在我这样的艺术里，是没有离婚一说的。说不定我会登台演戏。说到底，我为什么不该去？社交场就那么诱人，值得我为它牺牲那件在我看来远胜于它的东西么？我至今没有那样做，是为着我母亲。可一旦我决意如此，面前还有多年的研习。那样的话我就不能嫁人，这是不言自明的——不单因为我决不肯嫁给一个容我当众卖唱的男人——别插嘴——也因为——嗯，你说过你懂得人声能有何等的可能，你一定明白后果会怎样。可即使撇开这层不谈，方才你说我不爱你。不错，我不爱。我不爱你。特里斯特雷姆，听我说。我不像你希望的那样爱你。但愿我爱。可我喜欢你。我喜欢你，胜过我所能喜欢的寥寥几个男人。特里斯特雷姆，除了我母亲，我在这个世界上没有一个朋友。女人们从不喜欢我；男人们呢——嗯，除了你这一例外，凡值得拥有的友谊，都属于了别的什么人。把你的一份给我吧。」
 
 ===Original===
 “It will be hard, very hard.”
@@ -63,11 +63,11 @@ Miss Raritan moved from where she had been standing and glanced at the clock. �
 
 She held her hand to him, and Tristrem raised it to his lips and kissed the wrist. “You might as well ask me to increase my stature,” he answered. And presently he dropped the hand which he held and left the house.
 ===Chinese===
-“这会是很难的，很难很难。”
+「这会是很难的，很难很难。」
 
-拉里坦小姐从方才站立的地方挪开，瞥了一眼时钟。“你现在得走了，”她说，“不过你要答应我，你会试一试。”
+拉里坦小姐从方才站立的地方挪开，瞥了一眼时钟。「你现在得走了，」她说，「不过你要答应我，你会试一试。」
 
-她向他伸出手去，特里斯特雷姆把它举到唇边，吻了吻手腕。“你这就等于叫我把身量再长高一截，”他答道。随即他放开握着的手，离开了那座宅子。
+她向他伸出手去，特里斯特雷姆把它举到唇边，吻了吻手腕。「你这就等于叫我把身量再长高一截，」他答道。随即他放开握着的手，离开了那座宅子。
 
 ===Original===
 It was a perfect night. The moon hung like a yellow feather in the sky, and in the air was a balm that might have come from fields of tamaris and of thyme. The street itself was quiet, and as Tristrem walked on, something of the enchantment of the hour fell upon him. On leaving Miss Raritan, he had been irritated at himself. It seemed to him that when with her he was at his worst; that he stood before her dumb for love, awkward, embarrassed, and ineffectual of speech. It seemed to him that he lacked the tact of other men, and that, could she see him as he really was when unemotionalized by her presence, if the eloquence which came to him in solitude would visit him once at her side, if he could plead to her with the fervor with which he addressed the walls, full surely her answer would be other. She would make no proffer then of friendship, or if she did, it would be of that friendship which is born of love, and is better than love itself. But as he walked on the enchantment of the night encircled him. He declined to accept her reply; he told himself that in his eagerness he had been abrupt; that a girl who was worth the winning was slow of capture; that he had expected months to give him what only years could afford, and that Time, in which all things unroll, might yet hold this gift for him. He resolved to put his impatience aside like an unbecoming coat. He would pretend to be but a friend. As a friend he would be privileged to see her, and then, some day the force and persistence of his affection would do the rest. He smiled at his own cunning. It was puerile as a jackstraw, but it seemed shrewdness itself to him. Yes, that was the way. He had done wrong; he had unmasked his batteries too soon. And such batteries! But no matter, of his patience he was now assured. On the morrow he would go to her and begin the campaign anew.
@@ -91,7 +91,7 @@ On entering the Athenaeum on this particular evening, he put his hat and coat in
 ===Chinese===
 这天晚上走进雅典娜俱乐部，他把帽子和外衣存进衣帽间，正要点菜，「字母表」琼斯（Alphabet Jones）招呼起他来。
 
-“我说，瓦里克，”这位小说家嚷道——（一个冬天里他们过从甚密）——“你知道衣帽间是谁发明的吗？你自然不知道——我告诉你；你猜是谁？猜不着？波提乏太太（Mrs. Potiphar）！怎么样？够得上西奥多·胡克（Theodore Hook）的水准了吧？咱们一块儿吃饭，我再讲些别的给你听。”
+「我说，瓦里克，」这位小说家嚷道——（一个冬天里他们过从甚密）——「你知道衣帽间是谁发明的吗？你自然不知道——我告诉你；你猜是谁？猜不着？波提乏太太（Mrs. Potiphar）！怎么样？够得上西奥多·胡克（Theodore Hook）的水准了吧？咱们一块儿吃饭，我再讲些别的给你听。」
 
 「一块儿吃饭」是琼斯先生奉行的惯用语。照字面讲，它的意思是：我来点菜，你来付账。特里斯特雷姆明白这邀请该怎样看待，他先前也领教过；不过这位小说家虽属海绵一属，却难得叫人腻烦，常常还逗趣，况且特里斯特雷姆这人，付账比不付还情愿。俱乐部里这一类人寥寥无几，琼斯先生便拿他当特别的猎物。这天晚上，菜点好了，晚饭也通报了，他便得意洋洋地领着他走向电梯。
 
@@ -104,9 +104,9 @@ Weldon raised his eyebrows for all response. Evidently he was not in a conversat
 ===Chinese===
 两人正要跨进电梯，韦尔登却从里面跨了出来。他像是有急事，点个头就要过去，特里斯特雷姆却一把抓住他的胳膊。近来他很少见到韦尔登，而在特里斯特雷姆看来，若说有什么不是，那不是必在他自己。
 
-“我昨晚瞥见你了，是不是，罗亚尔？”他问道。
+「我昨晚瞥见你了，是不是，罗亚尔？」他问道。
 
-韦尔登扬了扬眉毛，权当回答。他显然没有谈兴。可随即他像是一下想起什么。“大概是吧，”他答道，“我也跟旁人一样，时不时四处走走。对了，你今晚去哪儿？何不去看看我太太？她说你把她冷落了。”
+韦尔登扬了扬眉毛，权当回答。他显然没有谈兴。可随即他像是一下想起什么。「大概是吧，」他答道，「我也跟旁人一样，时不时四处走走。对了，你今晚去哪儿？何不去看看我太太？她说你把她冷落了。」
 
 ===Original===
 “I would like it, Royal, but the fact is I am going to make a call.”
@@ -117,13 +117,13 @@ Tristrem looked at him much as a yokel at a fair might look at a wizard. He was 
 
 “You can save yourself the trouble then﻿—I happened to meet Miss Raritan this afternoon. She is dining at the Wainwarings. Look in at Gramercy Park.” And with that he turned on his heel and disappeared into the smoking room.
 ===Chinese===
-“我很乐意，罗亚尔，只是我今晚要去拜访一个人。”
+「我很乐意，罗亚尔，只是我今晚要去拜访一个人。」
 
-“在第三十九街（Thirty-ninth Street）？”
+「在第三十九街（Thirty-ninth Street）？」
 
 特里斯特雷姆望着他，那样子活像集市上的乡下人望着术士。他对韦尔登的先知先觉惊愕不已，只得点了点头。
 
-“那你可以省了这趟腿了——我今天下午碰巧遇见拉里坦小姐。她在温沃林家（the Wainwarings）吃饭。到格拉默西公园（Gramercy Park）那一带去找吧。”说完他脚跟一转，没进了吸烟室。
+「那你可以省了这趟腿了——我今天下午碰巧遇见拉里坦小姐。她在温沃林家（the Wainwarings）吃饭。去格拉默西公园（Gramercy Park）我家坐坐吧。」说完他脚跟一转，没进了吸烟室。
 
 ===Original===
 “Didn’t I hear Weldon mention Miss Raritan?” Jones asked, when he and Tristrem had finished the roast. “There’s a girl I’d like to put in a book. She has hell in her eyes and heaven in her voice. What a heroine she would make!” he exclaimed, enthusiastically; and then in a complete change of key, in a tone that was pregnant with suggestion, he added, “and what a wife!”
@@ -132,9 +132,9 @@ Tristrem looked at him much as a yokel at a fair might look at a wizard. He was 
 
 Whether or not Jones was a good sailor is a matter of small moment. In any event he tacked at once.
 ===Chinese===
-“我刚才是不是听见韦尔登提起拉里坦小姐？”烤肉吃完时，琼斯问道。“这姑娘，我真想写进书里去。她眼里有地狱，嗓子里有天堂。让她做女主角会多么出彩！”他热烈地嚷道；随即完全换了个调门，用一种意味深长的口气补了一句：“做妻子又多么出色！”
+「我刚才是不是听见韦尔登提起拉里坦小姐？」烤肉吃完时，琼斯问道。「这姑娘，我真想写进书里去。她眼里有地狱，嗓子里有天堂。让她做女主角会多么出彩！」他热烈地嚷道；随即完全换了个调门，用一种意味深长的口气补了一句：「做妻子又多么出色！」
 
-“我不懂你的意思。”特里斯特雷姆说，那口吻在他算是相当强硬了。
+「我不懂你的意思。」特里斯特雷姆说，那口吻在他算是相当强硬了。
 
 琼斯究竟是不是个好水手，无关紧要。无论如何，他立刻抢风转向了。
 
@@ -145,11 +145,11 @@ Whether or not Jones was a good sailor is a matter of small moment. In any event
 
 “Isn’t that odd now?” was Jones’ sarcastic reply. “Dr. Holmes says that no fellow can be a thoroughgoing swell unless he has three generations in oil. And mind you, daguerreotypes won’t do. There are any number of your ancestors strung along the walls of the Historical Society, and how many more you may have in that crypt of yours in Waverley Place, heaven only knows. Imprimis, if you accept Dr. Holmes as an authority, you are a thoroughgoing swell. In the second place, you look like a Greek shepherd. Third, you are the biggest catch in polite society. Certainly it’s odd that with such possibilities you should see no reason for not marrying a girl who will want higher-stepping horses than Elisha’s, and who, while there is a bandit of a dressmaker in Paris, will decline to imitate the lilies of the field. Certainly﻿—”
 ===Chinese===
-“呸！我说的是第一人称。我自己就不信婚姻这一套，我太穷了。再说，我只听说过一桩美满婚姻，那还是在一个瞎子和一个聋哑女人之间。不过即便那样，要弄清那女人在想什么，想必也够难的。至于拉里坦小姐，城里半数的男人都在追她——*pour le bon motif, s'entend*（动机端正，这还用说）；可一个姑娘既已把 *dessus du panier*（篮中最上层的精选）踩在脚下，哪个小子也供不起请她沿恩典堂（Grace Church）的中央走道走一趟，除非他一只口袋里装着化学银行（Chemical Bank），另一只里装着美国信托公司（United States Trust Company）。*Et avec ça!*（就这样，还未必够！）”琼斯晃了晃脑袋，仿佛对那两家机构的金库是否够用也没有十足把握。
+「呸！我说的是第一人称。我自己就不信婚姻这一套，我太穷了。再说，我只听说过一桩美满婚姻，那还是在一个瞎子和一个聋哑女人之间。不过即便那样，要弄清那女人在想什么，想必也够难的。至于拉里坦小姐，城里半数的男人都在追她——*pour le bon motif, s'entend*（动机端正，这还用说）；可一个姑娘既已把 *dessus du panier*（篮中最上层的精选）踩在脚下，哪个小子也供不起请她沿恩典堂（Grace Church）的中央走道走一趟，除非他一只口袋里装着化学银行（Chemical Bank），另一只里装着美国信托公司（United States Trust Company）。*Et avec ça!*（就这样，还未必够！）」琼斯晃了晃脑袋，仿佛对那两家机构的金库是否够用也没有十足把握。
 
-“我看不出这同那有什么相干。”特里斯特雷姆愤然插嘴。
+「我看不出这同那有什么相干。」特里斯特雷姆愤然插嘴。
 
-“这就怪了不是？”琼斯反唇相讥。“霍姆斯博士（Dr. Holmes）说过，一个人若没有三代人经营油类的家底，就成不了十足的纨绔。而且告诉你，银版照相可不算数。历史学会（the Historical Society）的墙上挂着你数不清的列祖列宗，韦弗利广场你家那座地下圣宫里还藏着多少，只有天知道。第一，倘若你认霍姆斯博士为权威，你便是个十足的纨绔。第二，你长得像希腊牧童。第三，你是上流社会里最大的一注好亲事。有了这许多可能，你竟看不出任何不该娶那位姑娘的理由——她要的马，步子得比以利沙（Elisha）那几匹跨得还高；只要巴黎还有一个强盗似的女裁缝，她就决不肯效法野地里的百合——这岂不奇怪？可不是——”
+「这就怪了不是？」琼斯反唇相讥。「霍姆斯博士（Dr. Holmes）说过，一个人若没有三代人的油画肖像，就成不了十足的纨绔。而且告诉你，银版照相可不算数。历史学会（the Historical Society）的墙上挂着你数不清的列祖列宗，韦弗利广场你家那座地下圣宫里还藏着多少，只有天知道。第一，倘若你认霍姆斯博士为权威，你便是个十足的纨绔。第二，你长得像希腊牧童。第三，你是上流社会里最大的一注好亲事。有了这许多可能，你竟看不出任何不该娶那位姑娘的理由——她要的马，步子得比以利沙（Elisha）那几匹跨得还高；只要巴黎还有一个强盗似的女裁缝，她就决不肯效法野地里的百合——这岂不奇怪？可不是——」
 
 ===Original===
 “I never said anything about it, I never said anything about marrying or not marrying﻿—”
@@ -160,10 +160,10 @@ Whether or not Jones was a good sailor is a matter of small moment. In any event
 
 Mr. Alphabet Jones looked after him a second and nodded sagaciously to himself. “Another man overboard,” he muttered, as he toyed with his empty glass. “*Ah! jeunesse, jeunesse!*”
 ===Chinese===
-“我根本没说过这话，我从没说过娶还是不娶——”
+「我根本没说过这话，我从没说过娶还是不娶——」
 
-“哦，没说过吗？我还以为说过呢。”琼斯往椅背上一靠，下巴一扬唤来侍者。“再拿一品脱这种酒来，劳驾。”
+「哦，没说过吗？我还以为说过呢。」琼斯往椅背上一靠，下巴一扬唤来侍者。「再拿一品脱这种酒来，劳驾。」
 
-“我想我不再喝了。”特里斯特雷姆说着，从桌边站起身。“这儿太热。待会儿楼下见。”说完他便出了那间屋子。
+「我想我不再喝了。」特里斯特雷姆说着，从桌边站起身。「这儿太热。待会儿楼下见。」说完他便出了那间屋子。
 
-「字母表」琼斯先生目送了他一秒钟，自作聪明地点了点头。“又一个人落水了。”他摆弄着空酒杯咕哝道。“*Ah! jeunesse, jeunesse!*（啊！青春，青春！）”
+「字母表」琼斯先生目送了他一秒钟，自作聪明地点了点头。「又一个人落水了。」他摆弄着空酒杯咕哝道。「*Ah! jeunesse, jeunesse!*（啊！青春，青春！）」

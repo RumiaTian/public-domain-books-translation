@@ -234,6 +234,7 @@ The detective inspector, who looked more like a policeman than seemed possible, 
 “Zeal, all zeal,” Reggie murmured, and went.
 
 ===Chinese===
+
 两个人风风火火地闯进来。一只手拍拍雷吉的肩。「好了，先生，请您让让。」
 
 雷吉站起身，面对一个神气活现、矮矮胖胖的男人。
@@ -248,7 +249,7 @@ The detective inspector, who looked more like a policeman than seemed possible, 
 
 「这个嘛，我还没拿定主意。」雷吉说。
 
-「别操心。别操心。」他挥手打发雷吉走，雷吉却不动。「您只会碍我们的事，知道吧。审讯要用到您，我们会通知的。不过走个形式作个证。」雷吉还是不走。「我是分区警医，先生。」矮个子大声说。
+「别操心。别操心。」他挥手打发雷吉走，雷吉却不动。「您只会碍我们的事，知道吧。审讯要用到您，我们会通知的。不过走个形式作个证。」雷吉还是不走。「我是警区法医，先生。」矮个子大声说。
 
 「我正纳闷您是哪位呢。」雷吉喃喃道。
 
@@ -898,6 +899,7 @@ The Inspector was visibly gratified. “I know my business, thank you,” he sai
 “Better get him to bite you, Mordan,” said the Superintendent.
 
 ===Chinese===
+
 可他对搜查兴趣寥寥，跟着他们的人在仆役的卧室里进进出出，发着怔，在角落里打哈欠。莫尔丹探长则直奔韦斯顿小姐的房间，出来时满面得胜的红光。他唤来警司，又收拢了雷吉和戈登。「两位先生可巧认得这个？」他摊开大手，掌上正是伯迪·博尔顿心爱的那枚大祖母绿戒指。
 
 「就是它，」戈登喊道，「这是伯迪的。嚯！多大的一颗，是不是？」
@@ -925,8 +927,6 @@ The Inspector was visibly gratified. “I know my business, thank you,” he sai
 「不是在那屋里——」探长瞪着他的背影。「老天爷，他疯了！」
 
 「最好让他咬你一口，莫尔丹。」警司说。
-
----
 
 ===Original===
 That party did not meet again till the day of the inquest. Before the court met, Superintendent Bell called on Reggie and found him in a bad temper. This was unusual, and equally unusual in the Superintendent’s experience was a pallor, a certain tension, across Reggie’s solid, amiable face. A civil question about his health brought a snappish answer. It seemed to the Superintendent that Dr. Fortune had been making a night of it.
@@ -1012,7 +1012,8 @@ The court rose. Reggie, with Gordon at his heels, went out by the solicitor’s 
 But a party of four, the Superintendent and the large Inspector, Reggie and the little Jew, packed themselves into a taxicab and drove into town. Reggie was full of elegant conversation. He grew iris, and told them all about iris, with appendices on the costumes in revue.
 
 ===Chinese===
-法庭挤到了最后一寸。验尸官自觉身份非同小可，在一篇冗长的训话里把它发挥到极致。分区警医比先前更加神气活现，还把使用高深术语当成关乎荣誉的大事，结果他全部的证词都得翻译给陪审团听，而他和验尸官又为译文争论不休。
+
+法庭挤到了最后一寸。验尸官自觉身份非同小可，在一篇冗长的训话里把它发挥到极致。警区法医比先前更加神气活现，还把使用高深术语当成关乎荣誉的大事，结果他全部的证词都得翻译给陪审团听，而他和验尸官又为译文争论不休。
 
 「多有意思的活法，是不是？」戈登先生在雷吉耳边嘀咕。
 

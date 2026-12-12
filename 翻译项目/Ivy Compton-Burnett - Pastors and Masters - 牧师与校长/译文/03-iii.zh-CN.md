@@ -122,9 +122,10 @@ Miss Lydia looked at the table.
 “I do envy you for retiring,” said Emily. “Fancy, if Nicholas could give up the school!”
 
 ===Chinese===
+
 「你架子不小，彼得，」邦珀斯说。
 
-「唉，就一场告别讲道而言，这只是光明磊落、不弄虚虚，」艾米丽说。
+「唉，就一场告别讲道而言，这只是光明磊落、不弄虚作假，」艾米丽说。
 
 「我才不为它操心呢，」特蕾莎说。「要听它的人可从没为你操过心。」
 
@@ -276,13 +277,14 @@ Theresa rose and rang the bell.
 “Let me go for you, Aunt Lyddie,” said Francis.
 
 ===Chinese===
+
 「指望别人手脚麻利，这可有失你的身份，」邦珀斯说。「这么一个冷冰冰、自尊自大的东西。」
 
 「我就是冷冰冰、自尊自大，」特蕾莎说。
 
 「我忽然想到，」弗朗西斯说着，坐回椅子里，「我母亲从前正是这样。倘若她真能惹我恼、令我愁的话——她常自己去做那些我本想替她做的小事，惹得我又恼又愁。我常为这事跟她讲道理，可她从来不肯听道理。」
 
-「我得赶紧跑一趟邮局，」莉迪亚小姐说。「我不得不给我们的男人们都写了信，告诉他们星期四的男人班不开了。亲爱的灵魂们，他们该多失望；可我没办法，有办法我还不么。」
+「我得赶紧跑一趟邮局，」莉迪亚小姐说。「我不得不给我们的男人们都写了信，告诉他们星期四的男人班不开了。亲爱的灵魂们，他们该多失望；可我实在没办法，若有办法我真会办的。」
 
 「我替您去跑一趟吧，莉迪姑妈，」弗朗西斯说。
 
@@ -364,6 +366,7 @@ Mr. Fletcher’s eyes took on a look of grateful content, as the door shut on t
 “No,” said Emily. “He knows what a good brother I have in him. How I should have had to go on the streets, or even be a governess, without him.”
 
 ===Chinese===
+
 「那是他想到自己就要出风头、受推崇，先乐上了，」艾米丽说。「这个他比寻常人还贪得多。尼古拉斯有些地方是按很大的规格造的。我真心盼着这事能成。我怎么盼的，几乎没法跟你说。要是不成，他会垮得厉害。」
 
 「唉，为什么不成？」特蕾莎说。「我倒奇怪他以前没做过。」
@@ -372,7 +375,7 @@ Mr. Fletcher’s eyes took on a look of grateful content, as the door shut on t
 
 「你哥哥可知道他有你这么个好妹妹？」特蕾莎说。
 
-「不知道，」艾米丽说。「他知道的是他有他那么个好哥哥。没有他，我就得上街讨生活，去当家庭女教师都算好的。」
+「不知道，」艾米丽说。「他知道的是我有他那么个好哥哥。没有他，我就得上街讨生活，去当家庭女教师都算好的。」
 
 ===Original===
 “You had your own income, dear,” said Theresa.
@@ -628,9 +631,10 @@ Miss Lydia went to her desk, and stood with her knuckles on it, her eyes looking
 “My dear, he felt it more than we did,” said Mr. Fletcher to his wife. “And we have been a happy old pair without it. Though I don’t know why I should call myself old, except that I like to be coupled with you, my dear.”
 
 ===Chinese===
+
 「我们就受不住，是不是，特蕾莎？」弗莱彻先生说。「我怕我们是抱怨过的。我怕真是这样。」
 
-「你们多自命不凡！当然抱怨过，」艾米丽说。「不知莉迪亚会不会把这事故在嘴上。若真是，那笔钱她没丢可真是好事！我们就不得不佩服她了。」
+「你们多自命不凡！当然抱怨过，」艾米丽说。「不知莉迪亚会不会把这事挂在嘴上。若真是，那笔钱她没丢可真是好事！我们就不得不佩服她了。」
 
 「死的时候留下一屁股债不还，倒是个好主意，」特蕾莎说。
 

@@ -69,9 +69,6 @@ He licked his full lips, leered to one side, muttered, “A curse on all lords�
 
 他舔了舔丰厚的嘴唇，斜眼溜了一遭，咕哝道：“愿灾殃降落到大大小小的门房头上，”便朝约翰·巴杰的便门走去。巴杰的住屋原是修士院腌腊坊的一部分，有几间像样的屋子，上下两层低矮楼层——可御玺大臣那道高高的园墙，偏偏贴着他侧面的窗户砌了起来。这事做得不声不响，连个招呼也不打。忽一日，工匠们拆了老巴杰的鸽舍，往里挪了二十码重新立起，划了一条线，便砌起这道高墙，墙贴着宅尾贴得那么紧，只容一个人侧身挤过。这道墙绵延半英里，吞掉了二十户小户人家的地皮。可是除了奸细的耳报，从无一句怨言送到御玺大臣耳中。然而这是老巴杰心头永不干涸的创痛。他为这事絮絮叨叨，两年没有间歇过。
 
-
----
-
 ===Original===
 The Badges’ room﻿—their houseplace﻿—was fair sized, but so low ceiled that it appeared long, dark and mysterious in the winter light There was a tall press of dark wood with a face minutely carved and fretted to represent the portal of Amiens Cathedral, and a long black table, littered with large sheets of printed matter in heavy black type, that diffused into the cold room a faint smell of ink. The old man sat quavering in the ingle. The light of the low fire glimmered on his silver hair, on his black square cap two generations old; and, in his old eyes that had seen three generations of changes, it twinkled starrily as if they were spinning round. In the cock forward of his shaven chin, and the settling down of his head into his shoulders, there was a suggestion of sinister and sardonic malice. He was muttering at his son:
 
@@ -654,7 +651,7 @@ The printer had a motion of convulsed rage:
 ===Chinese===
 “我要在那恶棍的脊梁上，拿膝盖把它折断。”
 
-“别，由他去，”老人说。“我以你父亲的身分命令你，这事由它去。”
+“别，由他去，”老人说。“我以你父亲的身份命令你，这事由它去。”
 
 “你要让他……”印刷匠咆哮着开了腔。
 
@@ -1079,7 +1076,7 @@ Going along the now dark corridors he was afraid that some ruffling boy might sp
 
 “您真是个十拿九稳的人，”大主教说。
 
-走在此时已一片漆黑的走廊里，他害怕会有哪个寻衅的少年从暗影里朝他扑上来。诺福克身为王室典礼官，把他的住所安置在宫中极偏远处，叫他每回奉召都要长途跋涉，哮喘被诱发，到得国王的房间时已气急败坏、浑身抽搐。
+走在此时已一片漆黑的走廊里，他害怕会有哪个寻衅的少年从暗影里朝他扑上来。诺福克身为王室典礼官，把他的住所安置在宫中极偏远处，叫他每回奉召都要长途跋涉，哮喘被诱发，到得国王的房间时已上气不接下气、浑身抽搐。
 
 ### III / 三
 
@@ -1258,7 +1255,7 @@ The face of the King grew suffused with purple blood.
 
 “别叫瘸子们挤撞我。”随即又道：“以上帝之名，放他们过来。”一夜睡得糟糕之后，他惯常如此：头一句话还没离开那两片肥厚的嘴唇，主意已经变了。他宽大的额头上沟壑纵横，那具腥红的庞大身躯——宽阔的胸前横绣着一朵硕大的重瓣犬蔷薇——右膝微微一个踉跄，那只脚便拖曳起来。他双眼布满血丝、滞重难睁，头颅前倾，仿佛正要用额头去冲撞整个世界。他不时痛苦地扬起眉毛，费力地吞咽，像噎住了似的。
 
-他身后，普拉森舍宫（Placentia）的三百扇窗子仿佛一只只眼睛窥伺着他，好奇的、怨毒的、凄怆的、骇异的。他狠狠扯开衣领，喃喃道：“我闷得慌。”他那只大手叫缀满珍珠的手套绷得肿胀，胀到了吓人的尺寸。
+他身后，普莱森希亚（Placentia）的三百扇窗子仿佛一只只眼睛窥伺着他，好奇的、怨毒的、凄怆的、骇异的。他狠狠扯开衣领，喃喃道：“我闷得慌。”他那只大手叫缀满珍珠的手套绷得肿胀，胀到了吓人的尺寸。
 
 侍从禀报了园囿中的骚乱，又讲起那个德意志路德派信徒的渎神行径：他高高举起一条腐烂的死狗，戏仿弥撒圣祭。
 
@@ -1283,7 +1280,7 @@ This Norfolk was that Earl of Surrey who had won Flodden Field. They all then es
 ===Chinese===
 腿上溃疡的锐痛一路啃噬上大腿，他颓然伫立，像个被追猎的人，头垂在胸前，那顶大软帽直指地面。他传谕御玺大臣与诺福克公爵即刻到那里见他。
 
-这位灰色而沉重的国王，当年曾是了不起的学者，如今却怕读拉丁文，因为拉丁文会把弥撒的语言带进他的心里；他曾是作曲的家、高明的鲁特琴手，可如今再没有任何音乐与人声能撩动他的耳朵。
+这位灰色而沉重的国王，当年曾是了不起的学者，如今却怕读拉丁文，因为拉丁文会把弥撒的语言带进他的心里；他曾是作曲家、高明的鲁特琴手，可如今再没有任何音乐与人声能撩动他的耳朵。
 
 当年他也曾深爱过女色。如今，当他渴望安宁、音乐、清谈与女子的爱恋之时，却被迫娶了一门亲——那活物的脸，活像一只插遍丁香的猪。他夜间暴怒了一场，可到了清晨，他看见自己正在老去，端坐在摇摇欲坠的王座上，遭着基督教世界全部旧教势力的围攻。叛乱如火，日日在他国土的各个角落里迸发。他没有可以信托的人：施恩于一党，那一党只消停一日，另一党便又起来作乱。如今他倚为支柱的，是他所憎恨的路德派；方才站在露台上，他曾阴郁地望着皇帝与法兰西两国大使的盛大御舫，威严煊赫地并排顺流而下，并排系泊在他水门的台阶旁。
 
@@ -1291,7 +1288,7 @@ This Norfolk was that Earl of Surrey who had won Flodden Field. They all then es
 
 终于，托马斯·克伦威尔站到了他面前：免冠、含笑、诙谐、柔顺，对自己、对主上的大业都满怀自信，是一位君王尽可托付之人。跟着，诺福克公爵那瘦长、阴郁而险恶的身影，迈着僵直的步子，从覆着白霜的紫杉树间走下来。他颈间垂落的裘皮飘到膝边，像乌鸦的双翼，他把王室典礼官的金杖狠狠捅进地里。他挥了挥缀宝的帽子，在稍远处站定。克伦威尔用一种阴险而警惕的兴味打量他；他也回瞪御玺大臣，那一腔黑毒把他蜡黄的面孔、鹰钩鼻子和紧抿的嘴，硬生生凝成一具仇恨的假面。
 
-这位诺福克，便是当年赢得弗洛登原野（Flodden Field）的那位萨里伯爵。那时众人都推他为当世第一名将——临阵不眠的统帅，诡诈、谨慎，而一旦挥兵突进，又是一员霍茨珀（Hotspur）式的猛将。
+这位诺福克，便是当年赢得弗洛登战场（Flodden Field）的那位萨里伯爵。那时众人都推他为当世第一名将——临阵不眠的统帅，诡诈、谨慎，而一旦挥兵突进，又是一员霍茨珀（Hotspur）式的猛将。
 
 
 ===Original===
@@ -1312,7 +1309,7 @@ In his rage Norfolk blurted out:
 
 前一夜，国王曾发誓要取御玺大臣的脑袋，只因克利维斯的安妮长得像一只插遍丁香的猪。此刻，公爵浑身打战，寒气直透脏腑，额头一片黑沉沉的痛楚，黄疸的眼睛前火星乱舞，直恨自己昨晚没有力主即刻逮捕御玺大臣。因为克伦威尔此刻正倨傲地侍立在国王身旁——国王还和颜悦色地命他戴上帽子，说天气很冷，而谁都知道克伦威尔大人害耳痛。
 
-“你是王室典礼官。”国王的声音淹没了诺福克的晨间问安。他猛地转向公爵，用力之猛，使他那腥红的庞大身躯几乎要整个儿倾倒在那高大佝偻的身影上。一股灼痛直蹿上体侧，他一把按住痛处，看去竟像在狂怒地拔他的匕首。他已经想象到两位大使查普伊斯（Chapuys）与马里拉克（Marillac）撞见被人打破头的卫兵，把书信发往巴黎，叫弗朗索瓦和他外甥对着信笺窃笑不止。
+“你是王室典礼官。”国王的声音淹没了诺福克的晨间问安。他猛地转向公爵，用力之猛，使他那腥红的庞大身躯几乎要整个儿倾倒在那高大佝偻的身影上。一股灼痛直蹿上体侧，他一把按住痛处，看去竟像在狂怒地拔他的匕首。他已经想象到两位大使查普伊斯（Chapuys）与马里利亚克（Marillac）撞见被人打破头的卫兵，把书信发往巴黎，叫弗朗索瓦和他外甥对着信笺窃笑不止。
 
 “你是王室典礼官。这些典礼全归你调度，你却容叛贼和恶棍在我的苑囿里打破人头，给普天下看！”
 
@@ -1798,7 +1795,7 @@ She raised her eyes to his face, steadfast, enquiring and unconcerned. He bent h
 
 她抬眼望向他的脸，目光沉定、探询而毫不在意。他俯下庞大的身躯，吻在她的鬓角上。
 
-“欢迎你到这地方来。”他笑了，既为着自己的和蔼可亲而得意，也因为她挨了胡须的扎，正揉着脸颊。卡尔佩珀道：
+“欢迎你到这地方来。”他笑了，既为着自己的和蔼可亲而得意，也因为她挨了胡须的扎，正揉着脸颊。
 
 卡尔佩珀道：“走吧。咱们耽搁国王陛下了。”
 
@@ -2073,7 +2070,7 @@ She had felt very quickly that insults to this man would be a useless folly. He 
 
 他把这幅图景愈描愈大，仿佛那是一注只有他一人能给能收的贿赂。他语调里那种既谨慎又带教士气的东西，让她敏捷的直觉明白：他既在警告她，又在试探她，要看看她那桀骜的心性能把她带出多远。有一回他说：“王国之内必得安宁。时世实在险恶！”
 
-他继续试探她。凡与谁交谈，便要洞悉谁心底的秘密——这是他帝王术这一行的本分。
+她很快觉出，侮辱这个人纯属徒劳的蠢举。他甚至感觉不到受了辱；于是她垂下眼帘望着地面，听他说下去。
 
 
 ===Original===
@@ -2088,6 +2085,8 @@ Cromwell said, with a hidden and encouraging meaning, her cousin was not her onl
 “Aye, but your lordship is not so old a friend as he.”
 
 ===Chinese===
+他继续试探她。凡与谁交谈，便要洞悉谁心底的秘密——这是他帝王术这一行的本分。
+
 “那么，您那位俊俏的表兄呢？”他顿了一顿。国王已下旨要给他安插一个位置。“他去了加来可好？那边要动刀兵。”
 
 她心里明白得很，他是要探出她爱表兄爱到几分，便低声答道：“我要他留在此地。在这地方，他是我唯一的朋友。”
@@ -2095,8 +2094,6 @@ Cromwell said, with a hidden and encouraging meaning, her cousin was not her onl
 克伦威尔说，话里藏着一个暗中鼓舞的意味：她表兄并非她在那里唯一的朋友。
 
 “是了，可大人您终不如他那般旧交。”
-
-“不敢当。称我一声您忠心的仆人吧。”
 
 
 ===Original===
@@ -2113,6 +2110,8 @@ She looked at Cromwell and thanked him for the warning, “*quia spicula praevis
 “I would have you read it: *gaudia plus laetificant*,” he answered gravely.
 
 ===Chinese===
+“不敢当。称我一声您忠心的仆人吧。”
+
 “那便还有我叔祖呢。”
 
 “从诺福克那里您得不着什么朋友的益处。那是一只苦苹果，一根烂透了的、倚不得的木头。”
@@ -2122,8 +2121,6 @@ She looked at Cromwell and thanked him for the warning, “*quia spicula praevis
 她望着克伦威尔，为这一番告诫道谢：“*quia spicula praevisa minus laedunt*”〔预见的箭，伤人较轻〕。
 
 “我劝您把它续读下去：*gaudia plus laetificant*〔喜悦之事，更增欢愉〕。”他郑重地答道。
-
-一个手擎螺形号角的汉子突然在拱道下吹起号来，七声空洞而嗡嗡回荡的浊响，盖过了他的话音。水门那边应来一声清亮的呼哨。
 
 
 ===Original===
@@ -2140,7 +2137,7 @@ Cromwell’s face grew calm and contented; the King was sending to meet Anne of 
 “You know all men in the land,” she said, with fear and surprise.
 
 ===Chinese===
-克伦威尔驻足谛听；又一人上前吹了四声，再一人六声，再一人三声。每一回那呼哨都有应答。这些人吹的是大员们召唤自家游舫的信号，呼哨则表示船只整装待发、正泊在潮水道上。拱道之外的四方院里，顿时起了一片奔走、呼喝、备旗的忙乱。
+一个手擎螺形号角的汉子突然在拱道下吹起号来，七声空洞而嗡嗡回荡的浊响，盖过了他的话音。水门那边应来一声清亮的呼哨。克伦威尔驻足谛听；又一人上前吹了四声，再一人六声，再一人三声。每一回那呼哨都有应答。这些人吹的是大员们召唤自家游舫的信号，呼哨则表示船只整装待发、正泊在潮水道上。拱道之外的四方院里，顿时起了一片奔走、呼喝、备旗的忙乱。
 
 克伦威尔的脸色变得安详而满足；国王正遣人去迎克利维斯的安妮。
 
@@ -2370,7 +2367,7 @@ Udal muttered:
 
 她避开他责备的目光，道：
 
-“我父亲的家宅上月烧掉了；表兄卡尔佩珀就在下面的院子里。亲爱的尼克·阿德姆（Nick Ardham），带着他的琉特琴，已作为亡命之徒死在海外；费里斯爵士（Sir Ferris）在唐卡斯特（Doncaster）上了绞架——都是去年叛乱之后的事。愿一切善人祈求上帝降罚于他们！”
+“我父亲的家宅上月烧掉了；表兄卡尔佩珀就在下面的院子里。亲爱的尼克·阿德姆（Nick Ardham），带着他的鲁特琴，已作为亡命之徒死在海外；费里斯爵士（Sir Ferris）在唐卡斯特（Doncaster）上了绞架——都是去年叛乱之后的事。愿一切善人祈求上帝宽恕他们！”
 
 尤达尔喃喃道：
 
@@ -2525,7 +2522,7 @@ He winced a little.
 
 他微微瑟缩了一下。
 
-“罢了，汝真严苛！这句经文该这么读：再没有别的，比贫穷逼人作可笑的窘态，更叫贫穷难挨的了。……*Quam quod ridiculos esse.*〔拉丁文残句：……莫过于令人显得可笑〕……
+“罢了，汝真严苛！这句经文该这么读：再没有别的，比贫穷逼人作可笑的窘态，更叫贫穷难挨的了。……*Quam quod ridiculos esse.*〔拉丁文残句：……莫过于令人显得可笑〕……”
 
 “是了，先生，汝到底比我更有学问，”她淡淡地说。她朝邻门挪了一步，他却拦在她面前，举起那双瘦手。
 
@@ -2578,9 +2575,6 @@ She gave him indifferently her cheek to kiss.
 她淡漠地递过脸颊，由他一吻。
 
 “发发慈悲，带我到个能歇脚的地方去吧，”她说，“我一条胳膊带着伤。”
-
-
----
 
 ===Original===
 He uttered her panegyric, after a model of Tibullus, to the Lady Rochford and the seven maids of honour under that lady’s charge. He was set upon Katharine’s enjoyment, and he invented a lie that the King had commanded a dress to be found for her to attend at the revels that night. The maids were already dressing themselves. Two of them were fairheaded, and four neither fair nor dark; but one was dark as night, and dressed all in black with a white coif, so that she resembled a magpie. Some were curling each other’s hair and others tightening stay-laces with little wheels set in their companions’ backs. Their bare shoulders were blue with the cold of the great room, and their dresses lay in heaps upon sheets that were spread about the clean floor﻿—brocades sewn with pearls, velvets that were inlaid with filagree work, indoor furs and coifs of fine lawn that were delicately edged with black thread.
@@ -3076,7 +3070,7 @@ She tripped towards the door, held her arms above her head, turned her long body
 
 “你的肌肤，比陛下往日垂青过的任何人都更白皙。”他若有所思地说，“然而论对国王口味的了解，谁也不及克伦威尔。”他一屁股坐进她那把高背椅里，忽然把那块树皮丢进火中。“我要你从屋子这头走到那头，双臂高举，扮作弗洛拉女神的模样。”
 
-她轻快地走向门口，双臂举过头顶，颕长的身子左右转动，向他深深行了个屈膝礼，而后双手安然落回裙兜。炉火照在她的裙裥上，照进她风帽的白色衬里。他倚着椅臂望她，蓝眼睛里凝着他新图谋的那股狠劲，坚硬如铁。
+她轻快地走向门口，双臂举过头顶，颀长的身子左右转动，向他深深行了个屈膝礼，而后双手安然落回裙兜。炉火照在她的裙裥上，照进她风帽的白色衬里。他倚着椅臂望她，蓝眼睛里凝着他新图谋的那股狠劲，坚硬如铁。
 
 “意大利幕间剧里的角色，你演得来么？假面剧呢？”
 
@@ -3148,7 +3142,7 @@ She pushed the girl in at the door. The serving man sat on his stool; his shock 
 The man raised expressionless blue eyes to her face.
 
 ===Chinese===
-“*Venio honoris causa*〔拉丁语：为荣誉之故而来〕。”他放涎地说道。玛戈则用一个大个子姑娘慌乱中粗哑失措的嗓音吐出一句：“他是要娶我。”大片大片的红晕，漫上了她丰满的脸颊。
+“*Venio honoris causa*〔拉丁语：为荣誉之故而来〕。”他放诞地说道。玛戈则用一个大个子姑娘慌乱中粗哑失措的嗓音吐出一句：“他是要娶我。”大片大片的红晕，漫上了她丰满的脸颊。
 
 凯瑟琳笑了。她身后的仆役叫她惧怕得很——那是个奸细，她确信是维里杜斯安插的——她心里正盘算一个法子，好试出他究竟认没认出主教。那尖细嗓音与假瘸腿，在她看来，出自一位教会大人物之手，未免卑劣而徒劳；他那阴谋反阴谋的痴狂也叫她沮丧、叫她厌倦，因为她原以为大人物必有智慧。但她仍尽本分，替他把戏演了下去。她对着双颊绯红的姑娘说：
 
@@ -3158,7 +3152,7 @@ The man raised expressionless blue eyes to her face.
 
 “你若看重你这份差事，我不在的时候，谁也不许进我的房。”凯瑟琳对他说，“只有方才来的那位亨利神父除外。”
 
-那人抬起身无表情的蓝眼睛，望向她的脸。
+那人抬起面无表情的蓝眼睛，望向她的脸。
 
 ===Original===
 “I know not his favours,” he said in a peasant’s mutter. “Maybe I should know him if I saw him again. I am main good at knowing people.”
@@ -3938,7 +3932,7 @@ He returned her gaze directly, for he was proud of himself and of his fame. He h
 
 凯瑟琳霍地整个转过身来，定睛打量他，想看出他这个人可堪不堪为她送信。
 
-他坦然迎接她的目光，因为他对自己、对自己的名声都很自负。自十八岁起，凡是一个人赶得上的战事他一场不落，都打过；有十五年，他统带一队人马，受枢密院差遣，防堵边境上的苏格兰人。他最出名的功业是在弗洛登大战之前建的，为此编了许多谣曲。一日在高高的树篱近旁被一伙苏格兰人围攻，坐骑又已失去，他便把脊背抵进一丛荆棘，孤身一人、单剑匹马，在苏格兰人马的后头厮杀了许多个钟头。为他编的那支谣曲里唱道：等英格兰人杀开血路到他跟前，那树篱前面横着十七具尸首。可是自从克伦威尔解散了北方政务会，用他自己那些毫无出身的人重新填满，老人便离开了边境——屠户的儿孙之流、甚而更不堪的东西发号施令，他耻于听命。他拥有大片田产，极为豪富；又因生在旧时代，那时的骑士身份还带着几分宗教般的神圣与严峻，他一向饮食极有节制，故而筋骨壮健、性情安和。盛年时他被誉为天下身姿最潇洒的开路武士：如今他只用重剑，因为他自己也变得沉重了。
+他坦然迎接她的目光，因为他对自己、对自己的名声都很自负。自十八岁起，凡是一个人赶得上的战事他一场不落，都打过；有十五年，他统带一队人马，受枢密院差遣，防堵边境上的苏格兰人。他最出名的功业是在弗洛登战场之前建的，为此编了许多谣曲。一日在高高的树篱近旁被一伙苏格兰人围攻，坐骑又已失去，他便把脊背抵进一丛荆棘，孤身一人、单剑匹马，在苏格兰人马的后头厮杀了许多个钟头。为他编的那支谣曲里唱道：等英格兰人杀开血路到他跟前，那树篱前面横着十七具尸首。可是自从克伦威尔解散了北方政务会，用他自己那些毫无出身的人重新填满，老人便离开了边境——屠户的儿孙之流、甚而更不堪的东西发号施令，他耻于听命。他拥有大片田产，极为豪富；又因生在旧时代，那时的骑士身份还带着几分宗教般的神圣与严峻，他一向饮食极有节制，故而筋骨壮健、性情安和。盛年时他被誉为天下身姿最潇洒的开路武士：如今他只用重剑，因为他自己也变得沉重了。
 
 ===Original===
 Katharine answered his gentle sneer at her cousin:
@@ -5248,7 +5242,7 @@ The Chancellor bleated, with amazed adulation, “Marvel that your lordship shou
 The King came to the revels at the Bishop of Winchester’s, for these too were given in honour of the Queen, and he had altered in his mind to let the Emperor and Francis know that he was inclined to weaken in his new alliances. Besides, there was the newest suitor for the hand of the Lady Mary, the young Duke Philip of Wittelsbach, who must be shown how great were the resources of the land. Young, gay, dark, a famous warrior and a good Catholic, he sat behind the Queen and speaking German of a sort he made her smile at times. The play was the *Menechmi* of Plautus, and Duke Philip interpreted it to her. She seemed at times so nearly human that the King, glancing back over his shoulder to note whether she disgraced him, could settle down into his chair and rest both his back and his misgivings. Seeing the frown leave his brow all the courtiers grew glad behind him; Cromwell talked with animation to Baumbach, the ambassador from the Schmalkaldner league, since he had not seen the King so gay for many days, and Gardiner in his bishop’s robes smiled with a black pleasure because his feast was so much more prosperous than Privy Seal’s had been. There was no one there of the Lady Mary’s household, because it was not seemly that she should be where her suitor was before he had been presented to her.
 
 ===Chinese===
-国王驾临温彻斯特主教府的游乐庆典——这一场也是为王后而设的；再者，他已改了主意，要让皇帝和法兰西国王知道，他有意松动新近结下的盟好。此外，向玛丽公主求婚的最新人选、年轻的维特尔斯巴赫公爵菲利普，也须让他看看这片国土的富藏何等丰厚。公爵年轻、快活、黝黑，是位名将，又是虔诚的旧教徒，坐在王后身后，说着将就的德语，不时逗得她莞尔。演的戏是普劳图斯的*《墨纳赫米》*，由菲利普公爵给她解说。她有时竟显得几乎近于常人，国王回头一瞥，见她不曾丢他的脸，便安然靠进椅中，让腰背和疑虑一并歇了下来。见他眉间的怒色散去，身后的廷臣个个欢喜；克伦威尔正与施马尔卡尔登同盟的使节鲍姆巴赫谈得起劲，他已多日没见国王这样快活了；加德纳穿着主教礼服，怀着阴沉沉的得意微笑，因为他的庆典比御玺大臣那一场兴旺得多。玛丽公主的内廷无一人到场，因为求婚者尚未经引见，公主不宜先与他同处一室。
+国王驾临温彻斯特主教府的游乐庆典——这一场也是为王后而设的；再者，他已改了主意，要让皇帝和法兰西国王知道，他有意松动新近结下的盟好。此外，向玛丽公主求婚的最新人选、年轻的维特尔斯巴赫公爵菲利普，也须让他看看这片国土的富藏何等丰厚。公爵年轻、快活、黝黑，是位名将，又是虔诚的旧教徒，坐在王后身后，说着将就的德语，不时逗得她莞尔。演的戏是普劳图斯的《麦奈克米》，由菲利普公爵给她解说。她有时竟显得几乎近于常人，国王回头一瞥，见她不曾丢他的脸，便安然靠进椅中，让腰背和疑虑一并歇了下来。见他眉间的怒色散去，身后的廷臣个个欢喜；克伦威尔正与施马尔卡尔登同盟的使节鲍姆巴赫谈得起劲，他已多日没见国王这样快活了；加德纳穿着主教礼服，怀着阴沉沉的得意微笑，因为他的庆典比御玺大臣那一场兴旺得多。玛丽公主的内廷无一人到场，因为求婚者尚未经引见，公主不宜先与他同处一室。
 
 ===Original===
 The large hall was lit with tapers at dusk and hung with ivy and with holly; dried woodruff, watermint and other sweet herbs were scattered about the floors to give an agreeable odour; the antlers of deer from the bishop’s chase in Winchester were like a forest of dead boughs, branching from the walls, some gilded, some silvered, some supporting shields emblazoned with the arms of the See, of the bishop, of the King or of Cleves; an army of wood-pigeons and stock-doves with silver collars about their necks was at one time let fly into the hall, and the swish of their wings and afterwards their cooing among the golden rafters of the high ceiling made pleasing sound and mingled with the voices of sweet singing from the galleries at each end of the hall, near the roof. The players spoke their parts bravely, and, because this play was beloved among all others at the Court, there was a great and general contentment.
@@ -5402,8 +5396,6 @@ In her relief to be free she stumbled on the sweet herbs.
 
 脱身得释的轻快里，她在香草上绊了一下。
 
----
-
 ===Original===
 It was a dark night into which they went out from the bishop’s palace. Cressets flared on his river steps, and there were torches down the long garden for those who went away by road. Because there would be a great crowd of embarkers at the bishop’s landing place, so that there might be many hours to wait until their barge should come, Katharine, by the office of old Sir Nicholas, had made a compact with some of the maids of honour of the Lady Elizabeth; a barge was to wait for them at the Cross Keys, a common stage some ten minutes down the river. Katharine, laughing, gay with relief and gladdened with words of praise, held Margot’s hand tight and kept her fingers on Sir Nicholas’ sleeve. It was raining a fine drizzle, so that the air of the gardens smelt moist even against the odour of the torches. The old knight pulled the hood of his gown up over his head, for he was hoarse with a heavy cold. It was pitch black beyond the gate house; in the open fields before the wall torches here and there appeared to burn in midair, showing beneath them the heads and the hoods of their bearers hurrying home, and, where they turned to the right along a narrow lane, a torch showed far ahead above a crowd packed thick between dark house-fronts and gables. They glistened with wet and sent down from their gutters spouts of water that gleamed, catching the light of the torch, like threads of opal fire on the pallid dove colour of the towering house-fronts. The torch went round a corner, its light withdrew along the walls by long jumps as its bearer stepped into the distance ahead. Then it was all black. Walking was difficult over the immense cobbles of the roadway, but in the pack of the crowd it was impossible to fall, for people held one another. But it was also impossible to speak, and, muffling her face in her hood, Katharine walked smiling and squeezing Margot’s hand out of pure pleasure with the world that was so fair in the midst of this blackness and this heavy cold.
 
@@ -5536,7 +5528,7 @@ In that black darkness she had seemed to feel his gloating over her helplessness
 “Infamous dog, I will have you shortened by the head for this rape.”
 
 ===Chinese===
-这人来自林肯郡，离她家乡不远。他原是一位仅有薄产的小绅士之子，还有过一个妹妹。天知道他犯了什么罪，父亲咒逐了斯罗克莫顿，把祖产留给了伊利的修士——但他的妹妹自缢了。斯罗克莫顿从此销声匿迹。
+这人来自林肯郡，离她家乡不远。他原是一位仅有薄产的小绅士之弟，还有过一个妹妹。天知道他犯了什么罪，父亲咒逐了斯罗克莫顿，把祖产留给了伊利的修士——但他的妹妹自缢了。斯罗克莫顿从此销声匿迹。
 
 在那一片漆黑里，她仿佛已觉出他对她孤立无援的幸灾乐祸，觉出他对自家可憎往昔种种恶行的一一狎笑。她憎恶他到了这地步：前一日他向她献殷勤、指给她御玺大臣房间的边门时，仅仅靠近他，她就要发抖。此刻他的呼吸声夺去了她呼吸的力气。她喘道：
 
@@ -5546,7 +5538,7 @@ In that black darkness she had seemed to feel his gloating over her helplessness
 “It is true I am a fool to play cat and mouse,” he answered. “But I was ever thus from a child: I have played silly pranks: listen to gravity. I bring you here because I would speak to you where no ear dare come to listen: this is a sanctuary of night robbers.” His voice took on fantastically and grotesquely the nasal tones of Doctors of Logic when they discuss abstract theses: “I am a bold man to dare come here; but some of these are in my pay. Nevertheless I am a bold man, though indeed the step from life into death is so short and so easily passed that a man is a fool to fear it. Nevertheless some do fear it; therefore, as men go, I am bold; tho’, since I set much store in the intervention of the saints on my behalf, may be I am not so bold. Yet I am a good man, or the saints would not protect me. On the other hand, I am fain to do their work for them: so may be, they would protect me whether I were virtuous or no. Maybe they would not, however: for it is a point still disputed as to whether a saint might use an evil tool to do good work. But, in short, I am here to tell you what Privy Seal would have of you.”
 
 ===Chinese===
-“不错，玩猫戏老鼠，我是个傻子，”他答道。“可我从小就是这样：爱搞愚蠢的恶作剧：现在听正题。我把你带到这里，是因为我要在一个任何耳朵都不敢来偷听的地方同你说话：这里是夜盗贼的庇护所。”他的嗓音古怪而怪诞地，换上了逻辑博士们辩析抽象命题时的鼻音：“我敢到这里来，是个大胆的人；不过这些人里有几个是拿我的钱话事的。话说回来，我确是个大胆的人，尽管从生到死这一步实在又短又容易跨，怕它的人未免愚蠢。然而也有人怕它；所以，就常人而论，我算大胆的；不过呢，我既然把圣徒代为转圜看得很重，也许我又不算那么大胆。然而我是个好人，不然圣徒们不会保佑我。另一方面，我又乐意替他们效劳：所以呀，无论我有德无德，他们兴许都会保佑我。也许又不尽然：因为圣徒可否用一件凶器去行善功，这至今还是个争而未决的题目。总而言之，我来是要告诉你：御玺大臣要你做什么。”
+“不错，玩猫戏老鼠，我是个傻子，”他答道。“可我从小就是这样：爱搞愚蠢的恶作剧：现在听正题。我把你带到这里，是因为我要在一个任何耳朵都不敢来偷听的地方同你说话：这里是夜盗贼的庇护所。”他的嗓音古怪而怪诞地，换上了逻辑博士们辩析抽象命题时的鼻音：“我敢到这里来，是个大胆的人；不过这些人里有几个是拿我钱办事的。话说回来，我确是个大胆的人，尽管从生到死这一步实在又短又容易跨，怕它的人未免愚蠢。然而也有人怕它；所以，就常人而论，我算大胆的；不过呢，我既然把圣徒代为转圜看得很重，也许我又不算那么大胆。然而我是个好人，不然圣徒们不会保佑我。另一方面，我又乐意替他们效劳：所以呀，无论我有德无德，他们兴许都会保佑我。也许又不尽然：因为圣徒可否用一件凶器去行善功，这至今还是个争而未决的题目。总而言之，我来是要告诉你：御玺大臣要你做什么。”
 
 ===Original===
 “God help the pair of you,” Katharine said. “Have ye descended to cellar work now?”
@@ -5584,7 +5576,7 @@ The sweat was cold upon her face; but Throckmorton was upbraiding her in a lofty
 “Why, enough of this talk,” he answered. “I offer you a service, will you take it? I am the son of a gentleman: I love wisdom for that she alone is good. Virtue I love for virtue’s sake, and I serve my King. What more goeth to the making of a proper man? You cannot tell me.”
 
 ===Chinese===
-“我是个有名誉的骑士，”他叫道，腔调又做作、又像是受了冒犯。“我若毁过人，那也是为了共和国。多少谋逆被我掐死在萌芽里。这片土地如今对正派人是安全的，全亏我的功劳。”
+“我是个有名誉的骑士，”他叫道，腔调又做作、又像是受了冒犯。“我若毁过人，那也是为了邦国。多少谋逆被我掐死在萌芽里。这片土地如今对正派人是安全的，全亏我的功劳。”
 
 “你是狼人，”她战栗道；“你连自己的兄弟都吃。”
 
@@ -6086,8 +6078,6 @@ At the entry of the tunnel some make of creature caught at her sleeve. She screa
 
 暗道口，有个什么活物来抓她的袖子。她尖叫一声，抡起十字架的柄头，朝一只亮晶晶的眼睛打去。随后再没有什么拦她；她一路奔到巷口——那里聚着好多人，执火把，持刀剑，朝通道的黑暗里张望。
 
----
-
 ===Original===
 In the barge Margot made an outcry of joy and relief, and the other ladies uttered civil speeches. The old man, whose fur near the neck had been slashed by a knife-thrust as he came away, explained pleasantly that he was able to strike good blows still. But he shook his head nevertheless. It was evil, he said, to have such lovers as this new one. Her cousin was bad, but this rapscallion must be worse indeed to harbour her in such a place.﻿ ﻿… Margot, who knew her London, had caught him at the barge, to which he had hurried.
 
@@ -6118,7 +6108,7 @@ It was quiet and warm in the long and light aisles: there was a faint smell of s
 The old knight was flustered because it was many days since the King had deigned to come in the morning, and there were many beasts to show him. In his steel armour, from which his old head stood out benign and silvery, he strutted stiffly from cage to cage, talking softly to his horses and cursing at the harnessers. Cicely Elliott sat on a high stool from which she could look out of window and gibed at him as he passed.
 
 ===Chinese===
-这马厩号称国王厩苑中最壮丽的所在：曾三度拆毁，又三度照画家荷尔拜因（Holbein）的设计重建。厩屋合成方庭的三面：第四面通向一片大围场，属御苑的一部，马匹在其中奔腾，母马领着马驹驰逐。那天早晨，乳白云间透出一抹日光：灰衣马童胸前绣着双玫瑰，正在大四方场上铺沙——四场夹在厩屋之间，围着白色栅栏，战马便在场中受驾驭调教。厩屋两翼各长四分之一英里，灰色石砌，顶上苫着灯心草——草料取自沿河连绵的大草滩——顺着每面山墙耸起一簇簇奇峰，状如灌木。右侧是母马、贵妇们骑用的乘用小马和马鞍房；左侧是驮兽、神父们骑的骡子和安放马饰的位置；正中，在储放草料的巨大谷仓两侧，是国王亲自骑乘或垂青的快步马与种马的厩位；这类巨兽共有两百匹：每匹各居厩舍中的一具笼子——因为许多巨兽撕人，也互相撕咬。每具笼门上写着马名，如布莱恩爵士、博尔斯爵士或老利奥——还有各马降生时对应的星座符号、由此推得的宜骑与凶险的月份，以及能防女巫、男巫或邪祟对巨兽施咒的五角符。马衣与厩甲涂着油脂防锈，用滑轮悬在各厩位前；磨亮的护颈甲自墙面一路伸出，长长一列，在门道上方起伏蜿蜒，直伸到远处；末端悬着额上带闪亮尖刺的面甲，眼孔雕空，鼻孔之处留白，望去宛如一列独角兽头骨排成的拱廊。
+这马厩号称国王厩苑中最壮丽的所在：曾三度拆毁，又三度照画家荷尔拜因（Holbein）的设计重建。厩屋合成方庭的三面：第四面通向一片大围场，属御苑的一部，马匹在其中奔腾，母马领着马驹驰逐。那天早晨，乳白云间透出一抹日光：灰衣马童胸前绣着双玫瑰，正在大四方场上铺沙——四方场夹在厩屋之间，围着白色栅栏，战马便在场中受驾驭调教。厩屋两翼各长四分之一英里，灰色石砌，顶上苫着灯心草——草料取自沿河连绵的大草滩——顺着每面山墙耸起一簇簇奇峰，状如灌木。右侧是母马、贵妇们骑用的乘用小马和马鞍房；左侧是驮兽、神父们骑的骡子和安放马饰的位置；正中，在储放草料的巨大谷仓两侧，是国王亲自骑乘或垂青的快步马与种马的厩位；这类巨兽共有两百匹：每匹各居厩舍中的一具笼子——因为许多巨兽撕人，也互相撕咬。每具笼门上写着马名，如布莱恩爵士、博尔斯爵士或老利奥——还有各马降生时对应的星座符号、由此推得的宜骑与凶险的月份，以及能防女巫、男巫或邪祟对巨兽施咒的五角符。马衣与厩甲涂着油脂防锈，用滑轮悬在各厩位前；磨亮的护颈甲自墙面一路伸出，长长一列，在门道上方起伏蜿蜒，直伸到远处；末端悬着额上带闪亮尖刺的面甲，眼孔雕空，鼻孔之处留白，望去宛如一列独角兽头骨排成的拱廊。
 
 漫长而明亮的通道里温暖而宁静：微微有一股马厩的鹿角粉气味，还有豆子被从容咀嚼的声响。远处的厩间不时传来一阵轰响——那是御玺大臣前一日进献国王的两匹未经调教的种马，正在各自的笼厩里踢踹滑门的大木横闩。
 
@@ -6462,7 +6452,7 @@ He leant back upon his rail. His round and boding eyes avoided her face.
 
 他向后倚在栏杆上。他那双圆而含着凶兆的眼睛避开了她的脸。
 
-“你们俩合夥毁了我的早晨，”他咕哝道。先是老罗奇福德不中用。一个人看看自己的马儿奔跑，难道就非得想起衰朽与死亡不成？他要这个做什么？“嗳呀，我请你来是要说些愉快的闲话，”他末了说。
+“你们俩合伙毁了我的早晨，”他咕哝道。先是老罗奇福德不中用。一个人看看自己的马儿奔跑，难道就非得想起衰朽与死亡不成？他要这个做什么？“嗳呀，我请你来是要说些愉快的闲话，”他末了说。
 
 ===Original===
 She pleaded: “Sir, I knew not that Pole was a traitor. Before God, I would now that he were caught up. But assuredly a way could be found with the Bishop of Rome.﻿ ﻿…”
@@ -6612,7 +6602,7 @@ He stood up to his full height, dressed all in black velvet.
 “您认定是正义的。”他重复道。“然而眼前这个人，狂怒于他就像一场酷刑。他青眼看着您。可是，一个生来为战的人，就必得去战，而且必得把错的一边叫作对的一边。”
 “愿上帝救助你，”凯瑟琳说。“与上帝的选民对垒列阵的东西，还有什么善可言？”
 “这些是豪言壮语，”他答道，“可十字军的时代已经过去了。眼前这位国王，与之交战的是一个半善半恶的世界。他一部分是为亲爱的圣徒而战；一部分，同他交战的人又是在为上帝的选民而战。所以他必须把自己这边的一切都称作好的，否则，无论有理之处还是无理之处，他都要一败涂地。”
-“我没听懂你的话，”凯瑟琳说。“就说当年拉栖代梦人同大王相争的时候。……
+“我没听懂你的话，”凯瑟琳说。“就说当年拉栖代梦人同大王相争的时候。……”
 “哎呀，亲爱的人儿，”他说，“那还是黑白分明的世界的年月；如今咱们全都成了灰色，或者花斑。”
 “那就告诉我，国王要把我怎么样。”她答道。
 
@@ -6626,7 +6616,7 @@ She opened her mouth, but he silenced her with his hand.
 
 ===Chinese===
 他做了个怪相。
-“您满腹的学问，终究改不了您是个十足的女人。您只会说：他要做什么？您只会说：废话少说。您只会说：快说正题。可正题是这个。……
+“您满腹的学问，终究改不了您是个十足的女人。您只会说：他要做什么？您只会说：废话少说。您只会说：快说正题。可正题是这个。……”
 “看在上天的份上，”她说，“我到底进不进监狱？”
 “那么，看在上天的份上，”他说，“您会的——下个月，或者明年，或者十年之后。这是千真万确的，因为您是在把一位国王逼向狂怒。”
 她张口欲言，他抬手止住了她。
@@ -6717,7 +6707,7 @@ He nodded his great head.
 ===Chinese===
 “哎呀，我说的全是心里的话，”他答道。“您细细想想吧，等到事情显豁的时候，就太迟了。喏，且让我给您画一画国王。”
 “陛下我可是亲眼见过的。”她抢白道。
-“可您的眼睛太清亮了，”他叹道。“它们只看得见一个人的黑与白，偏偏看不见那灰色。您学得又慢。不过，您已经明白，这里并不是一个非善即恶、一是一二是的世界了。……
+“可您的眼睛太清亮了，”他叹道。“它们只看得见一个人的黑与白，偏偏看不见那灰色。您学得又慢。不过，您已经明白，这里并不是一个非善即恶、一是一、二是二的世界了。……”
 “不，”她说，“这一点我没有明白，往后也永远不会明白。”
 “哦，明白啦，”他嘲弄她道。“您已经明白：温彻斯特主教虽站在您那一派天军诸圣一边，却是个恶棍兼傻瓜。您已经明白：我这个被您算作恶棍的人，倒是向着您的，还是个极有智慧的人。您已经明白：御玺大臣——这十年来您一直祷告求他倒台的那一位——若撇开他的行事不谈，竟是这震颤不宁的地方里唯一的好人。”
 “他的行事可恨到了极处。”凯瑟琳斩钉截铁地说。
@@ -6729,7 +6719,7 @@ Something seductive in his voice, and the good humour with which he called himse
 Whilst he had talked she had grown assured that the King meditated no imprisoning of her. The conviction had come so gradually that it had merely changed her terrified weariness into a soft languor. She lay back in her chair and felt a comfortable limpness in all her limbs.
 
 ===Chinese===
-“可如今不是普鲁塔克的时代了，”他答道，“况且我疑心，普鲁塔克的时代从来不曾有过。因为您已经明白：一个人行事可以恶到极处，就像御玺大臣那样，却仍旧是天底下最好的人。还有……”他朝她讥诮地一低他那大脑袋，“您已经明白：一个人可以恶到极处，行事却为您的益处办得漂亮之至。所以，还是让我来给您画一画国王吧。……
+“可如今不是普鲁塔克的时代了，”他答道，“况且我疑心，普鲁塔克的时代从来不曾有过。因为您已经明白：一个人行事可以恶到极处，就像御玺大臣那样，却仍旧是天底下最好的人。还有……”他朝她讥诮地一低他那大脑袋，“您已经明白：一个人可以恶到极处，行事却为您的益处办得漂亮之至。所以，还是让我来给您画一画国王吧。……”
 他话音里带着某种蛊惑，加上他自称恶棍时那副好脾气，叫凯瑟琳只回了一句：
 “哎呀，你这个不可救药的饶舌鬼！”
 听他讲着讲着，她渐渐确信，国王并无囚禁她的意思。这信念来得如此缓慢，不过把她那吓坏了的疲惫，换成了绵绵的慵困。她仰靠在椅中，觉出四肢一片舒坦的松软。
@@ -6738,7 +6728,7 @@ Whilst he had talked she had grown assured that the King meditated no imprisonin
 “His Highness,” Throckmorton said, “God preserve him and send him good fortune﻿—is a great and formidable club. His Highness is a most great and most majestic bull. He is a thunderbolt and a glorious light; he is a storm of hail and a beneficent sun. There are few men more certain than he when he is certain. There is no one so full of doubts when he doubteth. There is no wind so mighty as he when he is inspired to blow; but God alone, who directeth the wind in its flight, knoweth when he will storm through the world. His Highness is a balance of a pair of scales. Now he is up, now down. Those who have ruled him have taken account of this. If you had known the Sieur Cromwell as I have, you would have known this very well. The excellent the Privy Seal hath been beknaved by the hour, and hath borne it with a great composure. For, well he knew that the King, standing in midst of a world of doubts, would, in the next hour, the next week, or the next month, come in the midst of doubts to be of Privy Seal’s mind. Then Privy Seal hath pushed him to action. Now his Highness is a good lover, and being himself a great doubter, he loveth a simple and convinced nature. Therefore he hath loved Privy Seal.﻿ ﻿…”
 
 ===Chinese===
-“陛下，”斯罗克莫顿说，“愿上帝保佑他、赐他好运——是一根巨大而可畏的大棒。陛下是一头极其雄伟、极其堂皇的公牛。他是一道霹雳，又是一派荣光；他是一场冰雹，又是一轮慈惠的太阳。他拿定主意的时候，世上少有人比他更拿得定；他起疑的时候，又没有人比他疑心更重。他鼓起风来的时候，没有哪阵风比他更猛；可是他何时将挟着风雷扫过这个世界，唯有那位指引风之行踪的上帝知道。陛下是一座天平的两端，忽而翘起，忽而落下。凡驾驭过他的人，都算准了这一点。您若像我一样识得克伦威尔先生其人，便深知此中三昧。卓越的御玺大臣，时时刻刻被人骂作恶棍，他却以绝大的镇定受了。因为他深知：国王立在一个疑虑重重的世界中央，下一时辰、下一周、下个月，便会在重重疑虑之中，转到御玺大臣的心思上来。到那时，御玺大臣便推他行动。再者，陛下是个长于用情的人，他自己疑心重，便偏爱质朴而笃定的天性。所以他一向钟爱御玺大臣。……
+“陛下，”斯罗克莫顿说，“愿上帝保佑他、赐他好运——是一根巨大而可畏的大棒。陛下是一头极其雄伟、极其堂皇的公牛。他是一道霹雳，又是一派荣光；他是一场冰雹，又是一轮慈惠的太阳。他拿定主意的时候，世上少有人比他更拿得定；他起疑的时候，又没有人比他疑心更重。他鼓起风来的时候，没有哪阵风比他更猛；可是他何时将挟着风雷扫过这个世界，唯有那位指引风之行踪的上帝知道。陛下是一座天平的两端，忽而翘起，忽而落下。凡驾驭过他的人，都算准了这一点。您若像我一样识得克伦威尔先生其人，便深知此中三昧。卓越的御玺大臣，时时刻刻被人骂作恶棍，他却以绝大的镇定受了。因为他深知：国王立在一个疑虑重重的世界中央，下一时辰、下一周、下个月，便会在重重疑虑之中，转到御玺大臣的心思上来。到那时，御玺大臣便推他行动。再者，陛下是个长于用情的人，他自己疑心重，便偏爱质朴而笃定的天性。所以他一向钟爱御玺大臣。……”
 
 ===Original===
 “In the name of the saints,” Katharine laughed, “call you Privy Seal’s a simple nature?”
@@ -6751,9 +6741,9 @@ He answered imperturbably:
 ===Chinese===
 “凭诸位圣徒起誓，”凯瑟琳笑了，“你竟说御玺大臣是个质朴的天性？”
 他不动声色地答道：
-“那您说加图的天性就繁复么？此人成年累月、成年累月，翻来覆去只说一句话：‘迦太基必须毁灭！’
+“那您说加图的天性就繁复么？此人成年累月、成年累月，翻来覆去只说一句话：‘迦太基必须毁灭！’”
 “可这个人并不是什么高贵的罗马人。”凯瑟琳愤然叫道。
-“再没有比这更像罗马人的天性了，”斯罗克莫顿嘲弄她道。“加图喊了多年的 *Delenda est Carthago*〔迦太基必遭毁灭〕，克伦威尔也经营了多年的 *Floreat rex meus*〔愿吾王昌隆〕。加图不避任何手段，御玺大臣也不曾避过。霍华德小姐：御玺大臣当年还是红衣主教麾下一个无足轻重的仆役时，头一封信里便对国王写道：‘我托马斯·克伦威尔，只要陛下肯听我一言，便能叫陛下做古往今来最富、最强盛的王。’十年前他这样写；这十年来，他日日这样说、这样写。这才叫质朴的天性。……
+“再没有比这更像罗马人的天性了，”斯罗克莫顿嘲弄她道。“加图喊了多年的 *Delenda est Carthago*〔迦太基必遭毁灭〕，克伦威尔也经营了多年的 *Floreat rex meus*〔愿吾王昌隆〕。加图不避任何手段，御玺大臣也不曾避过。霍华德小姐：御玺大臣当年还是红衣主教麾下一个无足轻重的仆役时，头一封信里便对国王写道：‘我托马斯·克伦威尔，只要陛下肯听我一言，便能叫陛下做古往今来最富、最强盛的王。’十年前他这样写；这十年来，他日日这样说、这样写。这才叫质朴的天性。……”
 “可那些卑污的行径呢！”凯瑟琳说。
 
 ===Original===
@@ -6836,7 +6826,7 @@ She shook her head negligently, and he laughed:
 “Why, you will see it yet. A small, square thing upon a green hill. The noblest of our land kneel before it, by his Highness’ orders. Yet the worship of idols is contemned now.” He let his malicious eyes wander over her relaxed, utterly resting figure.
 
 ===Chinese===
-“不！不！因为陛下实在已经把他能给的都给了。是这冷酷的世界，把他推到与您敌对、也违逆他本心的地步。信我的话，论爱善的教义，陛下胜过您、胜过我、也胜过罗马主教。所以嘛。……
+“不！不！因为陛下实在已经把他能给的都给了。是这冷酷的世界，把他推到与您敌对、也违逆他本心的地步。信我的话，论爱善的教义，陛下胜过您、胜过我、也胜过罗马主教。所以嘛。……”
 他顿了顿，归结道：
 “这位克伦威尔勋爵，行走在一件小东西的阴影底下——那东西几乎不投什么影子。您见过它么？”
 她漫不经心地摇了摇头，他笑了：
@@ -6875,7 +6865,7 @@ The printer remained gloomily silent for a minute; the wind howled in the chimne
 
 “Even as ye are held here by the storm, so is the faith of God in these lands,” he said. “This is the rainy season.” More water came in beneath the door, and he added, “Pray God we be not all drowned in our holes.”
 ===Chinese===
-那一年三月，多的是豪雨的风暴天，泰晤士河的堤岸被泡得十分酥软。四月放晴，人们才得以在乡间走动；于是，将近月中的一天，来自肯特和埃塞克斯的七名新教徒、奥伯斯坦伯爵的两名德意志仆人，另有另外两名德意志人，聚在奥古斯丁修士区印刷匠巴杰家的堂屋里。那天恰逢下午四时涨潮，一个上午还只见阳光乍露，随后便大雨倾盆。于是，奥伯斯坦伯爵的人冒雨动身，半路只得折回，因为奥古斯丁修士区与河岸之间已是一片漫出的汪洋。他们回到屋里——倒也不见得多么不情愿——重续起那几桩争辩：因信称义、安妮王后的处境、国王对她的心意，还有法兰德斯的羊毛行情。
+那一年三月，多的是豪雨的风暴天，泰晤士河的堤岸被泡得十分酥软。四月放晴，人们才得以在乡间走动；于是，将近月中的一天，来自肯特和埃塞克斯的七名新教徒、奥伯斯坦伯爵的两名德意志仆人，另有两名德意志人，聚在奥古斯丁修士区印刷匠巴杰家的堂屋里。那天恰逢下午四时涨潮，一个上午还只见阳光乍露，随后便大雨倾盆。于是，奥伯斯坦伯爵的人冒雨动身，半路只得折回，因为奥古斯丁修士区与河岸之间已是一片漫出的汪洋。他们回到屋里——倒也不见得多么不情愿——重续起那几桩争辩：因信称义、安妮王后的处境、国王对她的心意，还有法兰德斯的羊毛行情。
 
 印刷匠本人则阴郁而心不在焉；关于因信称义的争辩引不起他多大兴致，及至话头落到羊毛行情上，他兀自站着，整个人沉入了阴郁的梦。天色阴沉，屋里暗了几分；忽然间，众声俱寂，门槛边响起汩汩的水声，一小股水从门槛与地板的缝里漫进来，仿佛伸出一根细小的作证的手指，探向他那双大脚。他兴味索然地朝下望了一眼，说道：
 
@@ -7072,7 +7062,7 @@ He choked in his throat. His companions muttered Harlot; Strumpet; Spouse of the
 
 “下贱东西，”印刷匠吼道，“眼睛盯着你，也盯着她。她把你搂到身边，是她一辈子干下的最坏的一桩事。我向上帝起誓，她的名字必在这片土地上受人咒诅。我向上帝起誓……”
 
-他喉咙里哽住了。他的同伴们低声念叨：淫妇；娼妇；魔王的配偶。
+他喉咙里哽住了。他的同伴们低声念叨：淫妇；娼妇；魔王的配偶。印刷匠忽然喊道：
 
 “你们瞧着吧；尤达尔便是她同国王之间的牵线人，收你做酬劳的正是他。他把她引到陛下跟前，她拿你的贞操付了他的账。贱丫头，这些话难道不真？”
 
@@ -7388,7 +7378,7 @@ Katharine fought a battle within herself. Here was treason to the King﻿—but 
 “上帝助我，”凯瑟琳喊道。
 “好哇，愿上帝助你，”她的女主人嘲弄道。“前两夜你发誓做我的人，不做任何别的男人的人。瞧瞧，这就着慌了。细想想吧。”
 她把那支白羽毛笔蘸进牛奶，开始在一张大纸上书写，头侧倾着，好辨出那汁液的反光。
-凯瑟琳在心里打了一场仗。这是对国王的谋逆——但这在她算不得什么。然而，国王是一位父亲，她要使他回到这女儿身边；而谋逆者是一个女儿，她发誓服侍她，也应承过要把她带回这父亲身边。那么，她若递送这封信。……”
+凯瑟琳在心里打了一场仗。这是对国王的谋逆——但这在她算不得什么。然而，国王是一位父亲，她要使他回到这女儿身边；而谋逆者是一个女儿，她发誓服侍她，也应承过要把她带回这父亲身边。那么，她若递送这封信。……
 
 ===Original===
 “Tell me,” she asked of the intent figure above the paper, “when, if ever, this plot shall burst?”
@@ -7424,7 +7414,7 @@ Katharine made no answer and her mistress spoke on.
 “Take now this paper ball, give it to thy maid Margot, bid thy maid Margot bear it to her brother Ned.” Her brother Ned should place it in his sleeve and walk with it to Herring Lane at Hampton. There, over against the house of the Sieur Chapuys, who was the Emperor’s ambassador to this Christian nation﻿—over against that house there was a cookshop to which resorted the servants of the ambassador. Passing it by, Katharine’s maid’s brother should thrust his hand in at the door and cry “a pox on all stinking Kaiserliks and Papists,”﻿—and he should cast the paper at that cook’s head. Then out would come master cook to his door and claim reparation. And for reparation Margot’s brother Ned should buy such viands as the cook should offer him. These viands he was to bring, as a good brother should, to his hungry sister, and these viands his sister should take to her room﻿—which was Katharine’s room. “And, of an evening,” she finished, “I shall come to thy room to commune with thee of the writers that be dead and yet beloved. Hast thou the lesson by heart? I will say it again.”
 
 ===Chinese===
-“现在拿上这团纸，交给你的侍女玛戈，叫你的侍女玛戈送到她弟弟内德手上。”她弟弟内德要把它塞进袖筒，带着它走到汉普顿的鲱鱼巷。在那里，正对着皇帝驻这个基督教国度的使节查普伊斯先生的宅子——正对着那宅子有一家小饭铺，大使的仆役们常去那里。路过那铺子时，凯瑟琳侍女的弟弟要把手从门口探进去，喊一声‘发臭的帝党崽子和教皇派统统遭瘟’——同时把那团纸朝厨子的脑袋掷去。掌勺师傅便会出到门口讨个赔偿。作为赔偿，玛戈的弟弟内德便要买下那厨子肯供应的各色吃食。这些吃食，他做一个好弟弟该做的，带给饿着的姐姐；这些吃食，姐姐便带进自己房里——那正是凯瑟琳的房间。“到了晚上，”她收尾道，“我会到你房里来，同你谈谈那些作古已久却仍受爱戴的作家。这门功课你记熟了没有？我再讲一遍。”
+“现在拿上这团纸，交给你的侍女玛戈，叫你的侍女玛戈送到她弟弟内德手上。”她弟弟内德要把它塞进袖筒，带着它走到汉普顿的鲱鱼巷。在那里，正对着皇帝驻这个基督教国度的使节查普伊斯先生的宅子——正对着那宅子有一家小饭铺，大使的仆役们常去那里。路过那铺子时，凯瑟琳侍女的弟弟要把手从门口探进去，喊一声“发臭的帝党崽子和教皇派统统遭瘟”——同时把那团纸朝厨子的脑袋掷去。掌勺师傅便会出到门口讨个赔偿。作为赔偿，玛戈的弟弟内德便要买下那厨子肯供应的各色吃食。这些吃食，他做一个好弟弟该做的，带给饿着的姐姐；这些吃食，姐姐便带进自己房里——那正是凯瑟琳的房间。“到了晚上，”她收尾道，“我会到你房里来，同你谈谈那些作古已久却仍受爱戴的作家。这门功课你记熟了没有？我再讲一遍。”
 
 ### III / 三
 
@@ -7511,7 +7501,7 @@ She was excited, troubled and amused﻿—and, indeed, the passing of those lett
 ===Original===
 So the young Poins cocked his bonnet more jauntily, and, setting out up river to Hampton, changed his scarlet clothes for a grey coat and puritan hose, and in the dark did his errand very well. He carried a large poke in which he put the larded capons and the round loaves that the cook sold to him. Later, following a reed path along the river, he came swiftly down to Isleworth with his bag on a cord and, in the darkness from beneath the walls, he slung bag and cord in at Katharine Howard’s open window. For several times this happened before the Lady Mary’s court was moved to Hampton. At first, Katharine had her tremors to put up with﻿—and it was only when, each evening, with a thump and swish, the bag, sweeping out of the darkness, sped across her floor﻿—it was only then that Katharine’s heart ceased from pulsing with a flutter. All the while the letters were out of her own hands she moved on tiptoe, as if she were a hunter intent on surprising a coy quarry. Nevertheless, it was impossible for her to believe that this was a dangerous game; it was impossible to believe that the heavy, unsuspicious and benevolent man who tried clumsily to gain his daughter’s love with bribes of cakes and kerchiefs﻿—that this man could be roused to order her to her death because she conveyed from one place to another a ball of paper. It was more like a game of passing a ring from hand to hand behind the players’ backs, for kisses for forfeits if the ring were caught. Nevertheless, this was treason-felony; yet it was furthering the dear cause of the saints.
 ===Chinese===
-于是小普因斯把帽子歪戴得愈发神气，沿河溯流而上去汉普顿时，脱下猩红号衣，换上灰色外衣和清教徒式的素净裤袜，趁黑把差使办得妥妥帖帖。他挎一只大布袋，把厨子卖给他的腌肥阉鸡和圆面包一一装进去。随后，他顺着河边的芦苇小径，飞快地下到艾尔斯沃思（Isleworth），袋子拴在绳上，在墙根的黑暗里，连袋带绳甩进凯瑟琳·霍华德敞开的窗口。这样的事，在玛丽公主的内廷迁往汉普顿之前，前后发生了好几回。起初，凯瑟琳还得忍受阵阵惊悸——每天傍晚，那袋子噗地带着风声从黑暗里飞来，掠过她的地板——唯有到那时，她那颗扑腾乱跳的心才安定下来。只要书信不在她自己手里，她便踮着脚尖走路，像个一心要惊起胆小猎物的猎人。然而，她无论如何无法相信这是场凶险的赌博；无法相信这个迟钝、不疑心而又仁厚的男人——他只会笨拙地拿糕点和头巾当贿赂，去博取女儿的爱心——这样一个男人，竟会被激起性子，下令处死她，只因为她把一团纸从一个地方传到了另一个地方。这更像玩家们背着手传来传去的戒指游戏，戒指被抓到，便罚一个吻。然而，这可是叛国重罪；可它又推进着圣徒们那可贵的事业。
+于是小普因斯把帽子歪戴得愈发神气，沿河溯流而上去汉普顿时，脱下猩红号衣，换上灰色外衣和清教徒式的素净裤袜，趁黑把差使办得妥妥帖帖。他挎一只大布袋，把厨子卖给他的腌肥阉鸡和圆面包一一装进去。随后，他顺着河边的芦苇小径，飞快地下到艾尔沃思（Isleworth），袋子拴在绳上，在墙根的黑暗里，连袋带绳甩进凯瑟琳·霍华德敞开的窗口。这样的事，在玛丽公主的内廷迁往汉普顿之前，前后发生了好几回。起初，凯瑟琳还得忍受阵阵惊悸——每天傍晚，那袋子噗地带着风声从黑暗里飞来，掠过她的地板——唯有到那时，她那颗扑腾乱跳的心才安定下来。只要书信不在她自己手里，她便踮着脚尖走路，像个一心要惊起胆小猎物的猎人。然而，她无论如何无法相信这是场凶险的赌博；无法相信这个迟钝、不疑心而又仁厚的男人——他只会笨拙地拿糕点和头巾当贿赂，去博取女儿的爱心——这样一个男人，竟会被激起性子，下令处死她，只因为她把一团纸从一个地方传到了另一个地方。这更像玩家们背着手传来传去的戒指游戏，戒指被抓到，便罚一个吻。然而，这可是叛国重罪；可它又推进着圣徒们那可贵的事业。
 
 ===Original===
 It was on the day on which her uncle Norfolk had sent for her that the King had his interview with the heretical Dr. Barnes﻿—nicknamed Antoninus Anglicanus.
@@ -7522,7 +7512,7 @@ The Lady Mary and Katharine Howard and her maid, Margot, were set in a tiny clos
 
 “Now goodly goodman Doctor, thou hast spoken certain words at Paul’s Cross. They touched on Justification; thou shalt justify them to me now.” There came a sound of a man who cleared his throat﻿—and then again the heavy voice:
 ===Chinese===
-就在她叔祖诺福克公爵派人传见她的那一天，国王与那个异端巴恩斯博士——诨名 Antoninus Anglicanus〔拉丁语，意为英格兰的安东尼努斯〕——会了面。
+就在她叔祖诺福克公爵派人传见她的那一天，国王与那个异端巴恩斯博士——诨名安东尼努斯·安格利卡努斯（Antoninus Anglicanus）〔拉丁语，意为英格兰的安东尼努斯〕——会了面。
 
 玛丽公主、凯瑟琳·霍华德连同她的侍女玛戈，被安置在一间小小的密室里；墙上开着一个洞龛，原是设国王忏悔师之位的地方。她们经过时，国王本人的寝宫空着，两屋之间的门便这样虚掩上。一阵人声骤起，温彻斯特主教本人疾步进了她们的密室。一见她们，他扬起两道黑眉，满意地搓着那双瘦手。
 
@@ -7709,7 +7699,7 @@ He touched her benevolently upon the cheek.
 
 “怎么讲？”
 
-“哦，教皇陛下心里再明白不过，”凯瑟琳说。“您本来差一点就能把克伦威尔扳倒了。”
+“哦，主教圣座心里再明白不过，”凯瑟琳说。“您本来差一点就能把克伦威尔扳倒了。”
 
 ===Original===
 His eyes flashed, and he swallowed with a bitter delight.
@@ -7734,7 +7724,7 @@ Gardiner shook himself like a dog that is newly out of the water.
 
 加德纳抖了抖身子，像一条刚从水里爬出来的狗。
 
-“霍华德夫人，”他说，“您的气焰未免太高。我看得分明，国王句句都只说给您一个人的耳朵。他的欲情，言语载不动，廉耻拦不住。”
+“霍华德小姐，”他说，“您的气焰未免太高。我看得分明，国王句句都只说给您一个人的耳朵。他的欲情，言语载不动，廉耻拦不住。”
 
 ===Original===
 The Lady Mary was almost out of the room, and he came close enough to speak in Katharine’s ears.
@@ -7800,7 +7790,7 @@ Gardiner swallowed in his throat, winked his eyes, and muttered:
 
 “Why, so you do what we will, it matters little in what spirit you shall do it.”
 ===Chinese===
-“霍华德夫人，您可真放肆。”
+“霍华德小姐，您可真放肆。”
 
 “嗐，愿上帝开导大人，”她说。“我瞧着哪里值得几分敬重，便敬重几分。您看见了，我与国王交好——所以，请您高抬贵手，放过我表兄。正因为我和这位国王交好——他是豺狼堆里的一个男人——我要恳求我的女主草拟一封信，替这位国王省下几分烦难。可您若拿我表兄来要挟我，或拿我去要挟我表兄，我便要把同国王的交情用来对付您，一如用来对付旁的任何人。”
 
@@ -7857,7 +7847,7 @@ Katharine brushed past her words with:
 
 “迦太基必须毁灭，哦，加图，”玛丽公主讥诮道。“您可真专断。”
 
-“上帝把我造是什么样，我就是什么样，”凯瑟琳答道。“我站在上帝的教会一边。……”她心头猛地一阵不耐。“明明有一件大事要做，这个人、那个人却像狗一般龇牙，各图各的私利。”
+“上帝把我造成什么样，我就是什么样，”凯瑟琳答道。“我站在上帝的教会一边。……”她心头猛地一阵不耐。“明明有一件大事要做，这个人、那个人却像狗一般龇牙，各图各的私利。”
 
 “哦，啦，啦，”玛丽公主笑了。
 
@@ -7918,7 +7908,7 @@ Katharine cast back the purple hood from over her forehead, she brushed her hand
 ===Chinese===
 “可我求您在此地给我们太平，好教国王得以向许多他深负亏欠的人弥补。您难道看不出国王的心正倾向上帝的教会？您难道看不出。……”
 
-“我看得清清楚楚：这一番好住处，我少不得要谢你，”玛丽答道。“若不是我父王想图个清闲、同你说话，他绝不会把我从艾尔斯沃思那口井边接出来。”
+“我看得清清楚楚：这一番好住处，我少不得要谢你，”玛丽答道。“若不是我父王想图个清闲、同你说话，他绝不会把我从艾尔沃思那口井边接出来。”
 
 凯瑟琳双唇因灼怒而张开，可不等她出声，这刻薄的姑娘已经平静地说：
 
@@ -7958,6 +7948,8 @@ The Lady Mary raised her eyebrows and snickered ironically.
 
 “Good wench,” Mary answered, “let us say for the sake of peace that thou art honest.﻿ ﻿… Yet I have sworn by other gods than thine that never will I do aught that shall be of aid, comfort or succour to my father’s cause.”
 ===Chinese===
+凯瑟琳垂下头，沉吟了片刻。
+
 “不，上帝在上，”她恳切地说，“我想您看错了我。我想我不是您料想的那种人。我想我确实不曾营谋一己的私图。”
 
 玛丽公主扬起眉，讥诮地嗤笑了一声。
@@ -7965,8 +7957,6 @@ The Lady Mary raised her eyebrows and snickered ironically.
 “可有一件事我万分确信，”凯瑟琳说。她说得更恳切了，几乎是哀求：“倘若我认定自己已长成一个营私之人——凭那把阿勒克特里翁（Alectryon）变成公鸡的玛尔斯，凭那把阿拉喀涅（Arachne）变成蜘蛛的帕拉斯·雅典娜（Pallas Athene）起誓——倘若我变了质，我必自行离开此地。可这里有一件我做得来的事。您若肯助我做成，我便留下。您若不肯，我便走。”
 
 “好丫头，”玛丽答道，“为了太平起见，就算你心术端正。……可我发的誓，奉的是别的神，不是你那几位：但凡于我父王之业有补益、有宽慰、有救助的事，我一概不做。”
-
-“收回您的誓言！”凯瑟琳喊道。
 
 ===Original===
 “Take back your oaths!” Katharine cried.
@@ -7979,6 +7969,8 @@ The Lady Mary raised her eyebrows and snickered ironically.
 
 “Now hold thy peace,” Mary said, between anger and irony. “Here is a matter of a farthing or two. Be the letter written, and kiss upon it.”
 ===Chinese===
+“收回您的誓言！”凯瑟琳喊道。
+
 “为你才肯么！”玛丽说。“丫头，你给我带过吃食：书信的事上，你也服侍过我。再寻一个这样服侍我的人，须得大费周章。可是，凭玛尔斯、帕拉斯和满天星宿的众神祇，你就是堕入地狱的烈焰，我也断不收回一句誓言。”
 
 “哦，疯狂，”凯瑟琳失声喊道。“哦，诸神欲毁之人的癫狂啊。”此前她已三次勒住怒火：此刻她伸出双手，摆出那惯常的哀怜而绝望的姿势。她的眼睛直望着前方，双膝缓缓屈下，灰裙的褶裥在地板上向她周身弯拢。
@@ -7986,8 +7978,6 @@ The Lady Mary raised her eyebrows and snickered ironically.
 “我在这里向您恳求，您却拿国王的爱来讥诮我。我在这里与您披肝沥胆，您却百般嘲弄。上帝救我！”她喉咙里哽了一下，呜咽道。“此刻，安宁、太平与上帝的祝福，正呈给这片国土。此刻，一省之地，正待奉还给天主之母和天上亲爱的众军。此刻，我们本可把迷途的国王领回正道，把有罪的人领回他的上帝面前。可您，为着自己那一包私怨。……”
 
 “好了，闭上嘴吧，”玛丽说，半是恼怒，半是讥诮。“不过一两个法新的小事。信照写，写完亲一记作数。”
-
-凯瑟琳在情感的震颤中强自镇定，玛丽公主干巴巴地说：
 
 ===Original===
 Katharine stayed herself in the tremor of her emotions, and the Lady Mary said drily:
@@ -8000,6 +7990,8 @@ Katharine stayed herself in the tremor of her emotions, and the Lady Mary said d
 
 “That were to write thyself,” Katharine said.
 ===Chinese===
+凯瑟琳在情感的震颤中强自镇定，玛丽公主干巴巴地说：
+
 “信是要写的。可落笔的须是你。我发过誓：凡是能给这国王宽解的事，我一概不为。”
 
 “可由我执笔。……”凯瑟琳开口道。
@@ -8007,8 +7999,6 @@ Katharine stayed herself in the tremor of her emotions, and the Lady Mary said d
 “由你来写，”玛丽粗暴地打断她。“你若要让这国王安分一个时期，好教克伦威尔倒台，那我和你正是一条心。因为这国王最会支吾迁延，若没有这恶棍在背后撑着，十年前我早把他扳倒了。所以，由你来写，我在字句下副署。”
 
 “那等于是您亲笔了，”凯瑟琳说。
-
-“好丫头，”玛丽公主说。“我做你的奴仆：不过，能到手几分便收几分吧。”
 
 ===Original===
 “Good wench,” the Lady Mary said. “I am thy slave: but take what thou canst get.”
@@ -8019,13 +8009,13 @@ Towards six of the next day young Poins clambered in at Katharine Howard’s win
 
 Going jauntily along the Hampton Street, he had been filled, that afternoon, with visions of advancement. Drifts of rain hid the osiers across the river and made the mud ooze in over the laces of his shoes. The tall white and black house, where the Emperor’s ambassador had his lodgings, leaned in all its newness over the path, and the water from its gutters fell right into the river, making a bridge above a passer’s head. The little cookshop, with its feet, as it were, in the water, made a small hut nestling down beneath the shadow of the great house. It was much used by Chapuys’ grooms, trencher boys and javelin men, because the cook was a Fleming, and had a comfortable hand in stewing eels.
 ===Chinese===
+“好丫头，”玛丽公主说。“我做你的奴仆：不过，能到手几分便收几分吧。”
+
 次日将近六点，小普因斯从凯瑟琳·霍华德的窗口爬了进来，站在西西莉·埃利奥特和她的老骑士中间，脸色发白，浑身雨淋，牙齿捉对儿打战。
 
 “信，”他说。“他们把您的信截走了。我的前程完了！”说完他扑倒在地板上。
 
 那天下午，他一路神气活现地走在汉普顿街上，满脑子都是高升的幻梦。一阵阵雨幕遮没了河对岸的柳丛，泥浆从鞋带上漫进来。皇帝大使下榻的那座高大的黑白两色楼房，通身簇新，俯临在小径上方，檐槽的水直落河中，在过路人头顶上架起一道水桥。那家小吃食铺仿佛双脚踏在水里，像间小屋，蜷伏在大宅的阴影底下。查普伊斯的马夫、端盘侍童和持矛侍从常来照顾生意，因为掌勺的厨子是个法兰德斯人，炖起鳗鱼来，有一手叫人舒坦的好功夫。
-
-内德·普因斯一路走去，少不得经过大使的宅子；可幽暗的拱门底下正立着四个避雨的人，灰斗篷直垂到脚面。他们踩着通向游船码头的砖道，小心翼翼地走过来，在这少年面前站定：三个并作一排，一个稍稍偏在一旁。他几乎没有看他们一眼，因为他心里正盘算着：“今天下午我要对玛戈妹妹说：‘我为你的那些大人物送了十五封信。我送得又机密又麻利。如今，凭老天，我要升掌旗官了。’”他已经预想好了妹妹劝他耐心、他自己跺着脚赌咒必须立刻升迁的光景。
 
 ===Original===
 Ned Poins must pass the ambassador’s house in his walk, but in under the dark archway there stood four men sheltering, in grey cloaks that reached to their feet. Stepping gingerly on the brick causeway that led down to the barge-steps, they came and stood before the young man, three being in a line together and one a little to the side. He hardly looked at them because he was thinking: “This afternoon I will say to my sister Margot: ‘Fifteen letters I have carried for thy great persons. I have carried them with secrecy and speed. Now, by Cock, I will be advanced to ancient.’ ” He had imagined his sister pleading with him to be patient, and himself stamping with his foot and swearing that he would be advanced instantly.
@@ -8034,11 +8024,11 @@ The solitary one of the four men barred his way, and said:
 
 “No further! You go back with us!”
 ===Chinese===
+内德·普因斯一路走去，少不得经过大使的宅子；可幽暗的拱门底下正立着四个避雨的人，灰斗篷直垂到脚面。他们踩着通向游船码头的砖道，小心翼翼地走过来，在这少年面前站定：三个并作一排，一个稍稍偏在一旁。他几乎没有看他们一眼，因为他心里正盘算着：“今天下午我要对玛戈姐姐说：‘我为你的那些大人物送了十五封信。我送得又机密又麻利。如今，凭老天，我要升掌旗官了。’”他已经预想好了姐姐劝他耐心、他自己跺着脚赌咒必须立刻升迁的光景。
+
 那四人中独站一旁的一个拦住去路，说：
 
 “走不得再远了！你跟我们回去！”
-
-普因斯把披风向肩后一甩，手按剑柄。
 
 ===Original===
 Poins swung his cape back and touched his sword-hilt.
@@ -8051,6 +8041,8 @@ The other loosened his cloak which had covered him up to the nose. He showed a m
 
 “Nick Throckmorton,” Poins answered, “I will slit thy weazand! I am on a greater errand than thine.”
 ===Chinese===
+普因斯把披风向肩后一甩，手按剑柄。
+
 “你敢拦我，管叫你脖颈吃绞索、拉得老长，”他说。
 
 对方解开一直掩到鼻端的斗篷，露出一张含讥带诮的嘴、一部让狂风吹向一边的火红长须，又亮出胸前的御玺大臣狮纹徽记。
@@ -8058,8 +8050,6 @@ The other loosened his cloak which had covered him up to the nose. He showed a m
 “你若不肯走，就被人抬着走！”他说。
 
 “尼克·斯罗克莫顿，”普因斯回声道，“我要割断你的咽喉！我身负的差使比你的大。”
-
-他心里笃定得很：他这是在替国王陛下送信。另外三人飞快地朝他下手，一条湿斗篷啪地罩上他的头。等他的眼睛重新看得见河水和泥泞的小路，他的双肘早已被反绑在背后。斯罗克莫顿讥诮地一咧嘴，他们押着他在泥里深一脚浅一脚。雨不停地下；他的披风也没了。这时，一阵巨大的恐惧钻进他单纯的头脑。那念头在脑子里转个不住：
 
 ===Original===
 It was strong in his mind that he was bearing a letter for the King’s Highness. The other three laid hands swiftly upon him, and a wet cloak flapped over his head. They had his elbows bound together behind his back before his eyes again had the river and the muddy path to look upon. Throckmorton grinned sardonically, and they forced him along in the mud. The rain fell down; his cloak was gone. And then a great dread entered into his simple mind. It kept running through his head:
@@ -8070,13 +8060,13 @@ Privy Seal stood before the fire; his eyes lifted a little but he said nothing a
 
 “Here is the great secret,” he said. “I took it even in the gates of Chapuys.”
 ===Chinese===
+他心里笃定得很：他这是在替国王陛下送信。另外三人飞快地朝他下手，一条湿斗篷啪地罩上他的头。等他的眼睛重新看得见河水和泥泞的小路，他的双肘早已被反绑在背后。斯罗克莫顿讥诮地一咧嘴，他们押着他在泥里深一脚浅一脚。雨不停地下；他的披风也没了。这时，一阵巨大的恐惧钻进他单纯的头脑。那念头在脑子里转个不住：
+
 “我是在给国王送信——我是在给国王送信！”可他那团乱麻似的脑子，再也驮不动别的念头，直到他被松了绑，扔进御玺大臣本人的房间。他们下手极粗，他踉跄着退到墙根，大口喘气，又怒又怕地哭了出来。
 
 御玺大臣立在炉火前；眼睛略抬了抬，却一言不发。斯罗克莫顿从颈间链子上取下一柄匕首，把布袋从少年腰间割下。他面上仍挂着讥诮的笑，把袋子搁进御玺大臣肥厚的手里。
 
 “天大的机密在这里了，”他说。“我就在查普伊斯的家门口把它截了下来。”
-
-御玺大臣微微一震，喊出一声“啊！”那少年想要说话，可他连喊都不敢喊；他双眼凸出眼眶，喘气一口接一口，浑身发颤。御玺大臣在炉边的大椅里坐下，沉吟了片刻。随后他缓缓抽出那团皱纸。到了这一步，玛丽公主终于全然落进他的掌心；到了这一步，在最后关头，他终于又得着一个新机会，可以向国王显一显自己的警觉、自己的权势，以及自己对这王国的安危何等要紧。他本来已经开始绝望；温彻斯特当夜就要去听国王的忏悔了。而此刻，他们全在他手里。……
 
 ===Original===
 Privy Seal started a little and cried, “Ah!” The boy would have spoken, but he feared even to cry out; his eyes were starting from his head, and his breath came in great gusts that shook him. Privy Seal sat down in a large chair by the fire and considered for a moment. Then he slowly drew out the crumpled ball of paper. Here at last he held the Lady Mary utterly in his power; here at last, at the eleventh hour, he had a new opportunity to show to the King his vigilance, his power, and how necessary he was to the safety of the realm. He had been beginning to despair; Winchester was to confess the King that night. Now he held them.﻿ ﻿…
@@ -8087,13 +8077,13 @@ Cromwell said, “Ah!” He had pulled the paper apart, smoothed it across his k
 
 In the warmth faint lines became visible on the paper; they darkened and darkened beneath his intent eyes. Behind his back Throckmorton, with his immense beard and sardonic eyes, rubbed his hands and smiled. Privy Seal’s fingers trembled, but he gave no further sign.
 ===Chinese===
+御玺大臣微微一震，喊出一声“啊！”那少年想要说话，可他连喊都不敢喊；他双眼凸出眼眶，喘气一口接一口，浑身发颤。御玺大臣在炉边的大椅里坐下，沉吟了片刻。随后他缓缓抽出那团皱纸。到了这一步，玛丽公主终于全然落进他的掌心；到了这一步，在最后关头，他终于又得着一个新机会，可以向国王显一显自己的警觉、自己的权势，以及自己对这王国的安危何等要紧。他本来已经开始绝望；温彻斯特当夜就要去听国王的忏悔了。而此刻，他们全在他手里。……
+
 “我办事勤谨，”斯罗克莫顿说。“我早让人把玛丽公主安置在那间屋里——天花板的玫瑰饰旁开着一个窥孔。这封信是怎样写下的，我都看在眼里。”
 
 克伦威尔说了声“啊！”。他已把纸摊开，在膝头抚平，细细端详。随后他把纸凑近炉火——区区一张白纸，可难不倒御玺大臣。这至多是孩童的把戏。
 
 热气一熏，纸上显出淡淡的字迹；在他专注的目光底下，颜色越烘越深。他背后，斯罗克莫顿搓着手直笑，一部浓髯，满眼讥诮。御玺大臣的手指发起颤来，却不露别的形迹。
-
-他突然喊出声：“什么！”接着又是一声：“两个女人！都是。……”
 
 ===Original===
 Suddenly he cried, “What!” and then, “Both women! both.﻿ ﻿…”
@@ -8104,13 +8094,13 @@ He fell back in the chair, and the sudden quaver of his face, the deep breath th
 
 The rain hurled itself with a great rustling against the casement. Though it was so early, it was already nearly dark. Cromwell sat up suddenly and pointed at the boy.
 ===Chinese===
+他突然喊出声：“什么！”接着又是一声：“两个女人！都是。……”
+
 他仰面倒回椅中，脸上骤然一颤，又深深吸进一口气，透出他巨大的欢喜。
 
 “我心中的上帝啊！两个女人！”他又说了一遍。
 
 雨挟着大片簌簌之声扑向窗扉。天时虽早，天色却已近乎昏黑。克伦威尔猛然坐直，手指着那少年。
-
-“把那耗子带走！”他说。“给他戴上镣铐，你再回这里来。”
 
 ===Original===
 “Take that rat away!” he said. “Set him in irons, and come back here.”
@@ -8121,13 +8111,13 @@ Throckmorton caught the quivering boy by the ear and led him out at the door. He
 
 Poins stood for a moment, wavering on his feet. He slipped miserably in the mud of the park, and suddenly he ran. His grey, straining form disappeared round the end of the dark buildings, and then Throckmorton waved a hand at the grey sky and laughed noiselessly. Thomas Cromwell was making notes in his tablets when his spy reentered the room, with the raindrops glistening in his beard.
 ===Chinese===
+“把那耗子带走！”他说。“给他戴上镣铐，你再回这里来。”
+
 斯罗克莫顿揪住打颤少年的耳朵，把他带出门去。他领他走下一道开在帘幔后的小楼梯，在梯脚拉开一扇沉重的小门。他手里仍握着匕首，割断了捆绑普因斯双肘的绳子，随即陡然一阵麻利，狞笑着狠狠踹了他一脚。
 
 “滚回你女主子那儿去，”他说。
 
 普因斯站了一会儿，脚下直晃。他可怜巴巴地在园子的泥地里打滑，忽然撒腿跑了起来。他那灰色的、拼命奔逃的身影绕过黑魆魆的建筑尽头不见了，斯罗克莫顿这才朝灰色的天空挥一挥手，无声地笑了。托马斯·克伦威尔正在记事板上写着记事，他的密探重新进屋来，髯须上雨珠闪亮。
-
-“这几条记事给你，”克伦威尔说。他浑身带着一股迅疾而炽烈的劲头，霍地立起。“我已赏了你五处田庄。现在我这就去见国王。”
 
 ===Original===
 “Here are some notes for you,” Cromwell said. He rose to his feet with a swift and intense energy. “I have given you five farms. Now I go to the King.”
@@ -8140,6 +8130,8 @@ Throckmorton spoke gently.
 
 “Sir,” Throckmorton urged, “consider that the King is much affected to this lady. Consider that this letter contains nothing that is treasonable; rather it urges peace upon the King’s enemies.”
 ===Chinese===
+“这几条记事给你，”克伦威尔说。他浑身带着一股迅疾而炽烈的劲头，霍地立起。“我已赏了你五处田庄。现在我这就去见国王。”
+
 斯罗克莫顿放软了声气。
 
 “您太心急了，”他说。“这时候就去见国王陛下，还早。咱们兴许还能再掘出许多来。”
@@ -8147,8 +8139,6 @@ Throckmorton spoke gently.
 “已经迟了，”克伦威尔说。
 
 “爵爷，”斯罗克莫顿进言道，“您想想，国王对这位贵妇迷恋得很。您想想，这封信里没有一句叛国的话；反倒是在劝国王的敌人息兵。”
-
-“是啊，”克伦威尔说，“可它终究是暗地里写给国王的敌人的。”
 
 ===Original===
 “Aye,” said Cromwell; “but it is written covertly to the King’s enemies.”
@@ -8161,15 +8151,15 @@ Throckmorton spoke gently.
 
 He paused and appeared to reflect.
 ===Chinese===
-“这确实算得叛国，”斯罗克莫顿说，“可千真万确，玛丽公主写过的信，罪过多比这重。把押在牢里的这小子提来一审，再把这位凯瑟琳贵妇下到狱里——嗐，咱们给她上拇指夹！——凭牢狱加刑具，管教她亲笔另招一份口供。到那时，您再去找国王陛下不迟。”
+“是啊，”克伦威尔说，“可它终究是暗地里写给国王的敌人的。”
+
+“这确实算得叛国，”斯罗克莫顿说，“可千真万确，玛丽公主写过的信，罪过比这重得多。把押在牢里的这小子提来一审，再把这位凯瑟琳贵妇下到狱里——嗐，咱们给她上拇指夹！——凭牢狱加刑具，管教她亲笔另招一份口供。到那时，您再去找国王陛下不迟。”
 
 “尼克·斯罗克莫顿，”克伦威尔说，“今夜国王的耳朵归温彻斯特。……”
 
 “爵爷，”斯罗克莫顿答道，平静的嗓音里一丝颤动泄露了他的急切，“求您把我的话放在心上掂量掂量。温彻斯特眼下占着国王的耳朵；可我能替您弄来书信，叫这两位贵妇亲手揭出温彻斯特——揭出那个我们心里有数的叛贼。您听我说。……”他顿住，让那双狡黠的眼睛在主人脸上溜了一遍。“这事且搁上一个钟头。您瞧着：您来签一道手令，把这位凯瑟琳贵妇拿问。”
 
 他顿了顿，像是思量。
-
-“一个钟头之内，她准到这里。请许我动用拇指夹。……”
 
 ===Original===
 “In an hour she shall be here. Give me leave to use my thumbscrews.﻿ ﻿…”
@@ -8182,6 +8172,8 @@ Cromwell said, “Well, well!”
 
 “There we have forty minutes,” Throckmorton said. He licked his lips and held his long beard in his hand carefully, as if it had been a bird. “But give me ten minutes to do my will upon this lady’s body, and ten to write down what she shall confess. Then, if it take your lordship ten minutes to dress yourself finely, you shall have still ten in which you shall show the King how his Winchester is traitor to him.”
 ===Chinese===
+“一个钟头之内，她准到这里。请许我动用拇指夹。……”
+
 “是啊，可温彻斯特那边呢，”克伦威尔说。
 
 “嗐，”斯罗克莫顿胸有成竹地答道，“一个钟头之后，温彻斯特也一样会同国王待在国王的御用礼拜堂里。须得行一通祈祷；那占去十分钟。接着是加德纳在国王面前数说大人；又十分钟。再者，温彻斯特是个懦夫，就算他真敢开这个口，从进谗走到向国王乞请大人的首级那一地步，还得再破费两个十分钟。可他万万不敢。”
@@ -8189,8 +8181,6 @@ Cromwell said, “Well, well!”
 克伦威尔说：“唔，好，好！”
 
 “这样我们手头就有四十分钟，”斯罗克莫顿说。他舔了舔嘴唇，小心翼翼地把长髯托在手里，像捧着一只鸟。“但请给我十分钟，让我在这位贵妇身上行我的手段；再给十分钟，录下她的口供。然后，大人若用十分钟把自己穿戴体面，您还整整剩下十分钟，正好向国王揭明：他的温彻斯特是怎样一个叛贼。”
-
-克伦威尔沉吟了一分钟；两片嘴唇小心地一上一下互相挪动。
 
 ===Original===
 Cromwell considered for a minute; his lips twitched cautiously the one above the other.
@@ -8203,6 +8193,8 @@ Cromwell considered again.
 
 “You are very certain,” he said; and then:
 ===Chinese===
+克伦威尔沉吟了一分钟；两片嘴唇小心地一上一下互相挪动。
+
 “这是件天大的事，”他说。他又顿了顿。“万一这贵妇不招呢！而国王宠爱她，这是千真万确的。”
 
 “给我十分钟同她相处，”密探答道。
@@ -8210,8 +8202,6 @@ Cromwell considered again.
 克伦威尔又沉吟起来。
 
 “你很有把握，”他说；接着又道：
-
-“你肯拿你自己的脑袋押上么？”
 
 ===Original===
 “Wilt thou stake thy head upon it?”
@@ -8569,7 +8559,7 @@ His heavy benevolence for a moment shed a calmness upon the place. She rose, and
 She said to herself pitifully: “What comes next?” She was too wearied to move again.
 
 ===Chinese===
-“这些黑过道会吓坏姑娘们。起来吧，漂亮的。我正想着你呢。
+“这些黑过道会吓坏姑娘们。起来吧，漂亮的。我正想着你呢。”
 “哪个魔鬼敢伤你一根毫毛？”他又喃喃道。“这是我自己的家。来，同我一起祈祷。祈祷是很能安神的东西。我是许过愿要祈祷的。每到黄昏我必定祈祷。起来吧。来——祈祷，祈祷，祈祷！”
 他那沉沉的慈和，一时间使这地方安静了下来。她站起身，把头发从额前往后拢了拢，看见长长的、静静的走廊，火把底下的卫士，还有礼拜堂的门。
 她可怜巴巴地自问：“接下来又是什么呢？”她已疲惫得不想再动了。
@@ -8586,7 +8576,7 @@ She leaned against the tapestry upon the wall to listen to him.
 国王忽然说：
 “孩子，那回你在马厩里来投我，来得对。”
 她倚着墙上的壁毯，听他说。
-“不错，”他承认道，“确有人恨你、恨你家族。温彻斯特主教给我看过一封你写的信。此事我宽赦了你。信号得好。”
+“不错，”他承认道，“确有人恨你、恨你家族。温彻斯特主教给我看过一封你写的信。此事我宽赦了你。信写得好。”
 “啊，”她倦怠地说，“你如今是这么说。可不到天亮，你就要变卦了。”
 “上帝的身体，不会，”他答道。“我的心意在你身上已经定了。这些事咱们就算休战。这是我祈祷的时辰了。去祈祷吧。”
 
@@ -8820,7 +8810,7 @@ Then, suddenly, with a light and brushing step, the Lord Privy Seal was coming t
 他一跃而起，她吓得缩到墙根。他的眼珠在硕大的头颅里乱转，猛可里他吼道：
 “忘恩负义的孩子。忘恩负义！”随后他找不着话了；他肿胀的眉宇一起一伏。她不敢再作声。
 这时，忽然间，御玺大臣大人迈着轻悄拂地的步子朝他们走来。他那双精明的眼睛把两人挨个儿扫过，嘴唇照旧斜斜地嚅动。
-“恶魔，”国王吐出一句。“把信给我，退到听不见的地方去。”趁克伦威尔向他御躬身，他又接着说：“我已经赦了这位小姐。我要你们两个握手。”
+“恶魔，”国王吐出一句。“把信给我，退到听不见的地方去。”趁克伦威尔向他躬身，他又接着说：“我已经赦了这位小姐。我要你们两个握手。”
 
 ===Original===
 Cromwell’s mouth fell open for a minute.

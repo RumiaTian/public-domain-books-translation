@@ -1,4 +1,4 @@
-### IV
+### IV / 第四章
 
 ===Original===
 The Queen was walking in the long gallery of Hampton Court. The afternoon was still new, but rain was falling very fast, so that through the windows all trees were blurred with mist, and all alleys ran with water, and it was very grey in the gallery. The Lady Mary was with her, and sat in a window-seat reading in a book. The Queen, as she walked, was netting a silken purse of a purple colour; her gown was very richly embroidered of gold thread worked into black velvet, and the heavy day pressed heavily on her senses, so that she sought that silence more willingly. For three days she had had no news of her lord, but that morning he was come back to Hampton, though she had not yet seen him, for it was ever his custom to put off all work of the day before he came to the Queen. Thus, if she were sad, she was tranquil; and, considering only that her work of bringing him to God must begin again that night, she let her thoughts rest upon the netting of her purse. The King, she had heard, was with his council. Her uncle was come to Court, and Gardiner of Winchester, and Cranmer of Canterbury, along with Sir A. Wriothesley, and many other lords, so that she augured it would be a very full council, and that night there would be a great banquet if she was not mistaken.
@@ -41,6 +41,7 @@ And then suddenly she poured forth a babble of lamentations, wringing her hands,
 
 “Ah,” she cried, “he threated that if I would not give evidence I must go back to Lincolnshire. You do not know what it is to go back to Lincolnshire. Ah, God! the old father, the old house, the wet. My clothes were all mouldered. I was willing to give true evidence to save myself, but they twisted it to false. It was the Duke of Norfolk﻿ ﻿…”
 ===Chinese===
+
 「开恩！」那妇人喊道。「开恩！」
 
 「那么，把汝的罪过说与我听，」王后说。
@@ -49,7 +50,7 @@ And then suddenly she poured forth a babble of lamentations, wringing her hands,
 
 随后她忽然倾泻出一串呜咽哀诉，绞着双手，两片嘴唇相互磨蹭。她是个年过三十的女人，却依然清瘦，脸庞和她兄弟一样俊秀，因为她与他是一胎孪生。
 
-「啊，」她哭道，「他吓唬我，说我不肯作证，就得回林肯郡去。您不知道回林肯郡是什么滋味。啊，天主！那老神父，那老宅子，那湿气。我的衣裳全霉烂了。我原情愿说真话救自己，可他们把真话拧成了假话。是诺福克公爵……」
+「啊，」她哭道，「他吓唬我，说我不肯作证，就得回林肯郡去。您不知道回林肯郡是什么滋味。啊，天主！那老父亲，那老宅子，那湿气。我的衣裳全霉烂了。我原情愿说真话救自己，可他们把真话拧成了假话。是诺福克公爵……」
 
 ===Original===
 The Lady Mary came slowly over the floor.

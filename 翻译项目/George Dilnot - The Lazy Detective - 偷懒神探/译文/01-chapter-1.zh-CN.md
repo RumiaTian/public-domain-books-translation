@@ -26,9 +26,10 @@ A slow rueful smile broke on Labar’s face. “You guessed it,” he said. “I
 Moreland’s levity vanished. “The old man’s bitten you as bad as that? Cheer up, and pull yourself together. Come and tell papa all about it.” He pulled Labar into an adjoining room, adjusted himself on a tall stool and lit a pipe. “Shoot,” he ordered.
 
 ===Chinese===
+
 飞行队（Flying Squad）的莫兰（Moreland）咧嘴一笑，快活得很。「瞧啊，葡萄街（Grape Street）的神童，一副忧郁使徒的做派。」他绕着拉巴尔踱步，满脸假惺惺的敬畏。「瞧他锃亮的靴子、熨出折线的长裤，再留意他起了褶子的额头、皱成一团的面孔。别开口，让我施展出我那遐迩闻名的推理神通。」他把手搭上额角。「他挨训了——没错，他挨训了。」
 拉巴尔脸上慢慢绽开一个苦笑。「让你猜着了。」他说，「你要想升官，葡萄街分区督察的位子早晚要空出来。趁早把申请写好吧。」
-莫兰的轻佻劲儿一扫而空。「老头子把你咬得这么狠？振作点儿，打起精神来。过来，把委屈一五一十讲给爸爸听。」他把拉巴拉进隔壁的房间，在一张高凳上安顿好自己，点起烟斗。「说吧。」他发令道。
+莫兰的轻佻劲儿一扫而空。「老头子把你咬得这么狠？振作点儿，打起精神来。过来，把委屈一五一十讲给爸爸听。」他把拉巴尔拉进隔壁的房间，在一张高凳上安顿好自己，点起烟斗。「说吧。」他发令道。
 
 ===Original===
 Harry Labar shrugged his shoulders. “There’s nothing to it,” he declared. “Winter says things are too loose in the division. I’ve got to tighten them up, or﻿—”
@@ -98,9 +99,10 @@ With that off his mind, he shed his coat, and was about to immerse himself in th
 It was at such a time that Detective Sergeant Malone, presuming on many years association, was wont to observe that he was no kid glove John. But at the moment he was too moved for remonstrance.
 
 ===Chinese===
+
 心里卸下这桩事，他脱去外套，正要一头扎进例行公文那片苦海——那可是他此生的大患——忽然电话铃骤然响成一片：听筒那头，一个面色红润、相貌爽朗的汉子正说得起劲，脸上泛出一层新添的紫红。他咒骂一声，撂下了听筒。
 「比尔，别骂了行不行，」拉巴尔烦躁地说，「我听着刺耳。」
-碰上这种时候，侦探警长马龙（Malone）往常总要倚仗多年的交情来上一句：他可不是戴羔皮手套的斯文人。可这会儿他激动过度，连嘴都顾不上还了。
+碰上这种时候，侦探警长马隆（Malone）往常总要倚仗多年的交情来上一句：他可不是戴羔皮手套的斯文人。可这会儿他激动过度，连嘴都顾不上还了。
 
 ===Original===
 “We’ve struck it, guv’nor,” he declared huskily. “This has put the tin hat on it this has.”

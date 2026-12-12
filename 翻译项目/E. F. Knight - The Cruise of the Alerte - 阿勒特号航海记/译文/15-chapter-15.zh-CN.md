@@ -196,7 +196,8 @@ There are other pirates here as well, of a meaner description, who, being able t
 But these other robbers have taken to dishonest ways from sheer laziness and lack of principle. Their favourite method is to seize a smaller fisher by the throat, and hold him under water until he is half drowned and has to disgorge his fish. Sometimes two or three plucky little birds will assist a neighbour in resisting the big bully, and often drive him off discomfited. We witnessed several most exciting combats of this description.
 
 ===Chinese===
-但这另一伙强盗走上不法之路，纯是出于懒惰和无行。它们惯用的手法，是咬住一只较小的捕鱼鸟的喉咙，把它按在水里呛得半死，逼它吐出鱼来。有时两三只有胆气的小鸟会帮着邻鸟抵抗那大恶霸，还常把杀得它铩羽而退。这样的鏖战我们目睹了好几场，回回惊心动魄。
+
+但这另一伙强盗走上不法之路，纯是出于懒惰和无行。它们惯用的手法，是咬住一只较小的捕鱼鸟的喉咙，把它按在水里呛得半死，逼它吐出鱼来。有时两三只有胆气的小鸟会帮着邻鸟抵抗那大恶霸，还常把它赶得铩羽而退。这样的鏖战我们目睹了好几场，回回惊心动魄。
 
 ===Original===
 We skinned the birds we killed, and I have brought these specimens home with me. Of fish we now caught plenty. We salted and sun-dried some, but these were not a great success, and had a rank flavour in consequence of their oily nature.

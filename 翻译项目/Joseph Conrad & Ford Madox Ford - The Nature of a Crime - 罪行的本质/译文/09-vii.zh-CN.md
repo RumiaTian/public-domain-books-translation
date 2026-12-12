@@ -12,7 +12,7 @@ Let me, then, finish with this earth: I told you, when I finished writing last n
 
 可我何必再关心这件事呢？这世上再没有什么能使我欢喜或使我烦恼了。因为我已下了决心：这是我在世上的最后一夜。当我再次放下这支笔，便再也不拿起任何一支笔了。因为我已把能对你说的话都说尽了。我已疲倦到了极点。今夜我要把所有这些信扎成一个包裹——我必须坐守通宵，因为要到明早我才能把这个包裹挂号寄给你——而挂号寄出它，便是我在有人居住的地球上所做的最后一桩举动。因为咬破戒指里的玻璃，将不是一桩行动，而是一连串新思绪的开端。或者，我最后的行动只有到了你在罗马读到这些字句时，才算终结。又或者，那不过是思想——那活着的部分的我——恳求你将你的思想给我做伴。我累得连这件事都想不清楚了！
 
-那么，让我与这尘世了结吧：昨晚搁笔时我告诉过你，罗伯特（Robert）几乎痊愈了。我之所以告诉你这件事，并非为了把救主的位置揽到自己头上。但我想你愿意这治疗继续下去，而万一在我死后出了什么意外，它也许会再度前功尽弃。那么简而言之：我做了两件事。其一，我说服了你们的药剂师，将氯醛（chloral）的浓度极缓慢地降低，使那些瓶子里装的近乎一半是水。而罗伯特觉察不出分别。当然，眼下至关重要的是，他不可知道这个如此善意地施于他的把戏——这样一来，万一他出远门，或因这样那样的缘故换了药剂师，就必须仔细安排好，让他拿到手的，是恰好按比例稀释过的混合药剂，而非纯氯醛。如此，他便可以被逐步带向饮用几乎纯净的水。
+那么，让我与这尘世了结吧：昨晚搁笔时我告诉过你，罗伯特（Robert）几乎痊愈了。我之所以告诉你这件事，并非为了把救主的位置揽到自己头上。但我想你愿意这治疗继续下去，而万一在我死后出了什么意外，它也许会再度前功尽弃。那么简而言之：我做了两件事。其一，我说服了你们常去药店的药剂师，将氯醛（chloral）的浓度极缓慢地降低，使那些瓶子里装的近乎一半是水。而罗伯特觉察不出分别。当然，眼下至关重要的是，他不可知道这个如此善意地施于他的把戏——这样一来，万一他出远门，或因这样那样的缘故换了药店，就必须仔细安排好，让他拿到手的，是恰好按比例稀释过的混合药剂，而非纯氯醛。如此，他便可以被逐步带向饮用几乎纯净的水。
 
 ===Original===
 But that alone would hardly be satisfactory: a comparatively involuntary cure is of little value in comparison with an effort of the will. You may, conceivably, expel nature with a fork, but nothing but a passion will expel a passion. The only point to be proved is whether there exists in your husband any other passion for the sake of which he might abandon his passion for the clearness of vision which he always says his chloral gives him. He has not, of course, the incentives usual to men: you cannot, in fact, “get” him along ordinary lines.… But apart from his physical craving for the drug he *has* that passion for clearness of intellect that he says the drug gives him—and it is through that, that at last, I have managed to hit his pride.

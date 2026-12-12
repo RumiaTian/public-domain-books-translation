@@ -151,15 +151,17 @@ He meditated again to protest that he loved not Katharine, but her quiet stolidi
 
 The magister waved his hand pleasantly.
 ===Chinese===
-“说的是英格兰的玛丽郡主（Lady Mary）需要一位业师、一名代笔人，好辅助她研习学问文字。”因为国王陛下这位千金学识渊博，正着手为普劳图斯（Plautus）的剧作撰写评注。可玛丽郡主还刻毒地憎恨着她的父王——个中缘由天下无人不知。而多年以来——自她母后薨逝以来——愿上帝保佑她在天国享福！——多年以来，玛丽郡主一直与国王的敌人们、与皇帝、与罗马主教保持着大逆不道的书信往来——
+
+“说的是英格兰的玛丽小姐（Lady Mary）需要一位业师、一名代笔人，好辅助她研习学问文字。”因为国王陛下这位千金学识渊博，正着手为普劳图斯（Plautus）的剧作撰写评注。可玛丽小姐还刻毒地憎恨着她的父王——个中缘由天下无人不知。而多年以来——自她母后薨逝以来——愿上帝保佑她在天国享福！——多年以来，玛丽小姐一直与国王的敌人们、与皇帝、与罗马主教保持着大逆不道的书信往来——
 
 “我们至圣的圣父教皇，”他的妻子说，在胸前画了个十字。
 
-“还有此地法兰西的这位国王，”乌达尔接着说，一边也挥动着棕色的手，姿态优雅地画了个十字。他接着禀道：玛丽郡主往海外递信的门路始终无人查得出来；克伦威尔曾接连委派三位业师，辅佐玛丽郡主读书。这三位一概被她挫得落花流水，逐出门墙，因为论学问她远在他们之上；于是，御玺大人虽然威势熏天，在全英格兰遍布七千密探，其中却找不出一个学问够用的人来补这个缺，替他把想探听的东西探出来。
+“还有此地法兰西的这位国王，”乌达尔接着说，一边也挥动着棕色的手，姿态优雅地画了个十字。他接着禀道：玛丽小姐往海外递信的门路始终无人查得出来；克伦威尔曾接连委派三位业师，辅佐玛丽小姐读书。这三位一概被她挫得落花流水，逐出门墙，因为论学问她远在他们之上；于是，御玺大人虽然威势熏天，在全英格兰遍布七千密探，其中却找不出一个学问够用的人来补这个缺，替他把想探听的东西探出来。
 
 “所以御玺大人才差人去请你——你是公认的基督世界顶有学问的博士。”妻子的双眼放光，因丈夫的名望而满面红光，好不骄傲。
 
 学士先生怡然挥了挥手。
+
 ===Original===
 “Therefore he did send for me.” Privy Seal had promised him seven hundred pounds, farms with sixty pounds by the year, or the headship of New College if the magister could discover how the Lady Mary wrote her letters abroad.
 
@@ -171,15 +173,17 @@ The magister waved his hand pleasantly.
 
 “Husband,” she uttered, with her face set expressionlessly, “knew ye that the Frenchman’s cook that made the pudding pies had been taken and cast into the Tower gaol?”
 ===Chinese===
-“所以他就差人请了我。”御玺大人许诺过：只要学士先生能查明玛丽郡主如何往海外递信，便给他七百磅，或年入六十磅的田庄，或新学院（New College）的院长之职。
 
-“于是我在玛丽郡主身边待了三年，”乌达尔说。“可是对天盟誓，”他再三申言，“虽然这二十九个月来我早知道她把书信藏在布丁派的酥皮里递出去，恶狗克拉姆克（Crummock）却始终未得着半点风声。”
+“所以他就差人请了我。”御玺大人许诺过：只要学士先生能查明玛丽小姐如何往海外递信，便给他七百镑，或年入六十镑的田庄，或新学院（New College）的院长之职。
+
+“于是我在玛丽小姐身边待了三年，”乌达尔说。“可是对天盟誓，”他再三申言，“虽然这二十九个月来我早知道她把书信藏在布丁派的酥皮里递出去，恶犬克拉姆罗克（Crummock）却始终未得着半点风声。”
 
 “派你去盯一条裙钗，他可真是个蠢材，”她愉快地答道。
 
 “女人，”他火辣辣地答道，“我给御玺大人递情报，挣过克朗。我派他手下的人去守那些无人进出的门窗；我告发过谋逆之人，他们的脑袋却早已落了斧头；我向他禀报女侍官们的言语，那些话骂的是谁，他心里早一清二楚。有时我得他一两枚克朗，有时更多些；可我的刺探不曾伤过一个好人。”
 
 “夫君，”她开口道，脸上摆出毫无表情的神色，“你可知道，做那些布丁派的那个法国厨子，已经给拿住，投进伦敦塔的监牢了？”
+
 ===Original===
 Udal’s arms flew above his head; his eyes started from their sockets; his tongue came forth from his pale mouth to lick his dry lips, and his legs failed him so that he sat himself down, wavering from side to side in the window-seat.
 
@@ -231,6 +235,7 @@ She shook her head.
 
 The report ran: a boy called Poins, a lady called Elliott, and a lady called Howard. Yet all three drank the free air before that day at nightfall.
 ===Chinese===
+
 “那也许是实话。可我看不是。事情的根由，是那厨子亲口告诉我的。”他被御玺大人的人拿住，投进了伦敦塔。可不出十个钟头，国王的人便到了；他们把他弄上一艘柯克船（cogger），柯克船载着他们到了加来（Calais）；在加来城的城门口，国王的人把他一脚踢进了法兰西的地界——他早已指天誓日，此生再不踏上英格兰的土。
 
 乌达尔呻吟一声。
@@ -239,7 +244,8 @@ The report ran: a boy called Poins, a lady called Elliott, and a lady called How
 
 她摇了摇头。
 
-外间的传说是：一个名叫普瓦因斯（Poins）的小子，一位姓埃利奥特（Elliott）的小姐，还有一位姓霍华德的小姐。可这三个人在那天天黑之前，就已经都呼吸上自由的空气了。
+外间的传说是：一个名叫庞兹（Poins）的小子，一位姓埃利奥特（Elliott）的小姐，还有一位姓霍华德的小姐。可这三个人在那天天黑之前，就已经都呼吸上自由的空气了。
+
 ===Original===
 Udal, huddled against the wall, took these blows of fate with a quiver for each. In the back of the kitchen the servers, come down from the meal of the Cleves envoy, made a great clatter with their dishes of pewter and alloy. The hostess, working with her comfortable sway of the hips, drove them gently through the door to let a silence fall; but gradually Udal’s jaw closed, his eyes grew smaller, he started suddenly and the muscles of his knees regained their tension. The hostess, swishing her many petticoats beneath her, sat down again on the stool.
 
@@ -251,15 +257,17 @@ Udal, huddled against the wall, took these blows of fate with a quiver for each.
 
 Udal, musing with his hand upon his chin, shook his head negligently.
 ===Chinese===
+
 乌达尔靠着墙缩作一团，一一受了这些命运的打击，每一记都叫他打个寒颤。厨房深处，刚侍候完克莱夫斯使节用膳、下楼来的仆役们，把白镴和杂铜的杯盘弄得叮当乱响。女店主扭着舒舒服服的腰胯，好声好气地把他们撵出门去，好教屋里静下来；乌达尔的下颌渐渐合拢，眼睛渐渐眯小，忽然一惊，膝头的筋肉重新绷紧了。女店主提着层层衬裙窸窣作响，重又坐上凳子。
 
 “*Insipiens et infacetus quin sum*（蠢而鄙陋者，舍我其谁）！”学士先生暗自思忖。“我好糊涂！怎么竟寻不出线索？”他垂下头；皱起眉；随即手按着腰肋，又猛然一震。
 
-“这里头我为何读不出十足的欢喜？”他说，“只因奥古斯丁（Austin）哀叹道：‘*Inter delicias semper aliquid saevi nos strangulat*’（纵在欢愉之中，亦有毒手扼住我们）。我本要欢喜——只因我害怕。”诺福克奉使到此；那么克伦威尔的权势必然衰微，否则绝不会派他这个仇家来充任这份荣耀的差使。厨子被投进伦敦塔，却被国王的人放了出来；小普瓦因斯也被抓了，却也放了出来——埃利奥特小姐——还有霍华德小姐。这说明什么？这说明什么？
+“这里头我为何读不出十足的欢喜？”他说，“只因奥古斯丁（Austin）哀叹道：‘*Inter delicias semper aliquid saevi nos strangulat*’（纵在欢愉之中，亦有毒手扼住我们）。我本要欢喜——只因我害怕。”诺福克奉使到此；那么克伦威尔的权势必然衰微，否则绝不会派他这个仇家来充任这份荣耀的差使。厨子被投进伦敦塔，却被国王的人放了出来；小庞兹也被抓了，却也放了出来——埃利奥特小姐——还有霍华德小姐。这说明什么？这说明什么？
 
 “夫君，”她说，“你可不曾忘了什么？”
 
 乌达尔手托着下巴寻思，心不在焉地摇了摇头。
+
 ===Original===
 “I keep more track of the King’s leman than thou, then,” she said. “What was it Longstaffe said of her?”
 
@@ -291,6 +299,7 @@ Udal gazed at her with a wondering patronage.
 
 “Why, what a wench it is,” he said, and he crooked his arm around her ample waist. His face shone with pleasure. “Angel!” he uttered; “for Angelos is the Greek for messenger, and signifieth more especially one that bringeth good tidings.” Out of all this holus bolus of envoys, ambassadors, cooks and prisoners one thing appeared plain to view: that, for the first time, *a solis ortus cardine*, Cromwell had loosened his grip of some that he held. “And if Crummock looseneth grip, Crummock’s power in the land waneth.”
 ===Chinese===
+
 乌达尔踮起脚尖，猛地向前一挺。
 
 “我必须上伦敦！”他喊道。她像看孩子似的朝他微笑。
@@ -299,7 +308,8 @@ Udal gazed at her with a wondering patronage.
 
 乌达尔又惊又佩地望着她，透着几分恩主式的宽容。
 
-“哎呀，好一个了不得的娘儿，”他说着，弯起胳膊搂住她丰盈的腰身。他满脸焕发着喜气。“安琪儿（Angel）！”他唤道；“因为Angelos在希腊文里便是信使，特指那报来喜讯的人。”这一大锅大杂烩——使节、大使、厨子、囚犯——里头，有一件事昭然可见：破天荒头一遭——*a solis ortus cardine*（自日出之方以来）——克伦威尔松开了攥在手心里的几个人。“克拉姆克既松了手，克拉姆克在国内的权势便衰了。”
+“哎呀，好一个了不得的娘儿，”他说着，弯起胳膊搂住她丰盈的腰身。他满脸焕发着喜气。“安琪儿（Angel）！”他唤道；“因为Angelos在希腊文里便是信使，特指那报来喜讯的人。”这一大锅大杂烩——使节、大使、厨子、囚犯——里头，有一件事昭然可见：破天荒头一遭——*a solis ortus cardine*（自日出之方以来）——克伦威尔松开了攥在手心里的几个人。“克拉姆罗克既松了手，克拉姆罗克在国内的权势便衰了。”
+
 ===Original===
 She looked up at him with a coy pleasure.
 
@@ -327,6 +337,7 @@ She began to fumble in beneath her apron, and then, as if she suddenly remembere
 
 The finger still upon her plump lips, she led him to a small door behind the chimney stack. They climbed up through cobwebs, ham, flitches of smoked beef, and darkness, and the reek of wood-smoke, until they came, high up, to a storeroom in the slope of a mansard roof. Light filtered dimly between the tiles, and many bales and sacks lay upon the raftered floor like huge monsters in a huge, dim cave.
 ===Chinese===
+
 “真的，”她在他盛怒面前微微失色，“我向来爱听你那希腊文、罗马文铿锵圆转的声调。”
 
 “把我的盘缠给我，”他说，“放我上路去英格兰。因为，凯瑟琳小姐若真得国王垂听，我的谋划兴许能大助她一臂之力。”
@@ -335,7 +346,8 @@ The finger still upon her plump lips, she led him to a small door behind the chi
 
 “夫君，”她说，“我有一样物事送你。它于你价值几何，我毫不知晓；可从前多少人苦苦哀求、许我重金，要买我如今送给你的这样东西。来吧。”
 
-她手指仍贴着丰润的嘴唇，领他来到烟囱背后的一扇小门前。两人向上攀去，穿过蛛网、火腿、一条条熏牛肉，穿过黑暗，还有柴烟的呛味，末了在高处来到复折式屋顶斜坡里的一间储藏室。天光从瓦缝间幽幽漏下，樑木架起的地板上堆着许多货包和麻袋，像巨大昏暗的洞穴里伏着的庞然巨物。
+她手指仍贴着丰润的嘴唇，领他来到烟囱背后的一扇小门前。两人向上攀去，穿过蛛网、火腿、一条条熏牛肉，穿过黑暗，还有柴烟的呛味，末了在高处来到复折式屋顶斜坡里的一间储藏室。天光从瓦缝间幽幽漏下，梁木架起的地板上堆着许多货包和麻袋，像巨大昏暗的洞穴里伏着的庞然巨物。
+
 ===Original===
 “Hearken! make no sound,” she whispered, and in the intense gloom they heard a sullen, stertorous, intermittent rumble.
 
@@ -379,9 +391,8 @@ Udal’s hands were in at the hole with the swift clutch of a miser visiting his
 ===Original===
 “Six hours ye have to read and to copy,” she said happily, “for, for six hours the poppy seed in his wine that he drank shall surely keep him snoring.” And, whilst they went again down the stairway, the papers secreted beneath the magister’s gown, she explained with her pride and happiness. The aumbry was so contrived that any envoy or secretary sleeping in her best room must needs put his papers therein, since there was in the room no other chest that locked. And the King of France’s chancellors allotted to all envoys her hostelry for a lodging; and once there, she made them heavy with wine and poppy seed after a receipt she had from an Egyptian, and at the appointed time the King of France’s men came to read through the papers and to pay her much money and many kisses.
 ===Chinese===
-“六个钟头，随你读随你抄，”她欢欢喜喜地说，“因为他喝的那酒里搀的罂粟籽，保准叫他足足鼾上六个钟头。”两人再下楼去，文书藏在学士先生的长袍底下，她一路讲说，又骄傲又欢喜。这壁柜造得如此巧妙：凡睡在她上房的使节或秘书，都不得不把文书搁在里面，因为房间里没有别处上锁的箱子。法王的宰相衙门把她的客栈指派给一切使节做馆舍；人一到，她便照一个埃及人传给她的方子，用搀了罂粟籽的酒叫他们昏沉睡倒；到了约定的时辰，法王的人便来把文书通读一遍，付她大把的银钱和许许多多的亲吻。
 
----
+“六个钟头，随你读随你抄，”她欢欢喜喜地说，“因为他喝的那酒里搀的罂粟籽，保准叫他足足鼾上六个钟头。”两人再下楼去，文书藏在学士先生的长袍底下，她一路讲说，又骄傲又欢喜。这壁柜造得如此巧妙：凡睡在她上房的使节或秘书，都不得不把文书搁在里面，因为房间里没有别处上锁的箱子。法王的宰相衙门把她的客栈指派给一切使节做馆舍；人一到，她便照一个埃及人传给她的方子，用搀了罂粟籽的酒叫他们昏沉睡倒；到了约定的时辰，法王的人便来把文书通读一遍，付她大把的银钱和许许多多的亲吻。
 
 ===Original===
 It was six hours later that the magister stood in his own room crushing a fillet of papers into the breast of his brown jerkin. The hostess, walking always calmly as if disorder of the mind were a thing she were a stranger to, had reclimbed the narrow stairway, replaced the papers in the envoy’s cupboard and returned to her husband. She sought, mutely, for commendations, and he gave her them.
@@ -392,13 +403,15 @@ She wiped the dust from her hands upon her apron.
 
 “See that ye make good use of the knowledge,” she said. She considered for a moment whilst he ferreted amongst his clothes in the great black press beside the great white bed. “I have long thought,” she said, “that greatly might I be of service to a man of laws and of policies. But I have long known that to serve a man is to have little reward unless a woman tie him up in fast bonds—” He made one of his broad gestures of negation, but she cut in upon his words: “Aye, so it is. A gossip may serve a man how she will, but once his occasion is past he shall leave her in the ditch for the first fairer face. So I made resolve to make such a man my husband, that his being advanced might advance me. For, for sure this shall not be the last spying service I shall do thee. Many envoys more shall be lodged in this house and many more secrets ye shall learn.”
 ===Chinese===
+
 六个钟头之后，学士先生站在自己房里，把一束文书塞进棕色短褂的怀里。女店主依旧步态从容，仿佛心神的纷乱于她是全然陌生之物；她重又爬上那道窄梯，把文书放回使节的壁柜，才回到丈夫身边。她默默等着夸奖，他便夸了她。
 
 “你把我变成了掌握英格兰前程之秘的那个人，”他说。“在克伦威尔脚下呻吟的整个英格兰，都在等着听克莱夫斯的猫往哪边跳。如今我知道克莱夫斯的猫往哪边跳了。”
 
 她在围裙上擦净手上的灰。
 
-“这见识，你可得好好受用，”她说。他在大白床旁的大黑立柜里翻拣衣裳，她端详了片刻。“我早就在想，”她说，“我原可以大大地有益于一个通法律、晓权谋的男人。可我也早就明白，光侍候一个男人，报偿是寥寥的，除非有个女人拿结实的带子把他捆牢——”他做了个他那种大手大脚的否分手势，她却截住他的话头：“哎，正是这样。一个相好任她怎样尽心侍候一个男人，他的时节一过，就会为头一张更标致的脸把她撇在沟里。所以我打定主意，要叫这样一个男人做我的丈夫，他高升，也便提携我高升。因为，包管这不会是我替你办的末一件刺探的功劳。往后还有许多使节要在这宅子里下榻，你还有许多秘密要学呢。”
+“这见识，你可得好好受用，”她说。他在大白床旁的大黑立柜里翻拣衣裳，她端详了片刻。“我早就在想，”她说，“我原可以大大地有益于一个通法律、晓权谋的男人。可我也早就明白，光侍候一个男人，报偿是寥寥的，除非有个女人拿结实的带子把他捆牢——”他做了个他那种大手大脚的否定手势，她却截住他的话头：“哎，正是这样。一个相好任她怎样尽心侍候一个男人，他的时节一过，就会为头一张更标致的脸把她撇在沟里。所以我打定主意，要叫这样一个男人做我的丈夫，他高升，也便提携我高升。因为，包管这不会是我替你办的末一件刺探的功劳。往后还有许多使节要在这宅子里下榻，你还有许多秘密要学呢。”
+
 ===Original===
 “Oh beloved Pandora!” he cried; “opener of all secret places, caskets, aumbries, caves of the winds, thrice blessed Sibyl of the keyhole!” She nodded her head with grave contentment.
 
@@ -512,6 +525,7 @@ And, as he left Paris gates behind him and speeded towards the black hills, bend
 
 He rode all through the night thinking of these things, for, because he carried letters from the English ambassador to the King of England, the gates of no small town could stay his passing through.
 ===Chinese===
+
 “你给我的这匹坐骑真不赖，”他说，快意震得四肢发颤。
 
 “我这也是给了一匹好马一个好骑手！”她喊道。他拨转马头到她跟前，深深俯下身去吻她的脸。他在鞍上稳当无比——马镫上的功夫是从老罗凡特（Rowfant）那里学来的，当年教国王骑马的正是此人。
@@ -520,6 +534,6 @@ He rode all through the night thinking of these things, for, because he carried 
 
 当他把巴黎的城门抛在身后、朝黑魆魆的群山疾驰，俯身迎向夜里寒冷的风，那黑沉沉的忧愁究竟坐在不坐在他身后，他说什么也不知道。只是，夜幕四垂，他策马向前，他知道自己正带着一桩天大的消息疾驰英格兰：克莱夫斯公爵正谋求与皇帝和教皇修好，经由法兰西国王居间斡旋。松软的大路上，马蹄声声，仿佛敲打出这句话的节拍：
 
-“克拉姆克倒台了：克伦威尔倒台了。克拉姆克倒台了：克伦威尔倒台了。”
+“克拉姆罗克倒台了：克伦威尔倒台了。克拉姆罗克倒台了：克伦威尔倒台了。”
 
 他通宵策马，一路想着这些事情；因为他携有英格兰大使致英格兰国王的信函，任何城镇的城门都拦不住他的通行。

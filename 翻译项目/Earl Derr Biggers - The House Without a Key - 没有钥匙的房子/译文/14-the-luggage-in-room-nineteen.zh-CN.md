@@ -88,7 +88,7 @@ She was silent for a time. “So Dan was a blackbirder,” she remarked at last.
 “Don’t deceive yourself. Newspapers will go to the ends of the earth for a good murder. I once wrote letters to all the editors in Boston urging them to print no more details about homicides. It hadn’t the slightest effect﻿—though I did get an acknowledgment of my favor from the *Herald*.”
 
 ===Chinese===
-「这个嘛，」他说，「头一件，我在船上结识了一位传教士。」他把弗兰克·厄普顿牧师讲的那个阿皮昂岛清晨的故事说给她听，又添上一条消息：一个名叫托马斯·梅肯·布雷德的人如今就在檀香山。
+「这个嘛，」他说，「头一件，我在船上结识了一位传教士。」他把弗兰克·厄普顿牧师讲的那个阿皮昂岛清晨的故事说给她听，又添上一条消息：一个名叫托马斯·马坎·布雷德的人如今就在檀香山。
 
 她沉默了片刻。「这么说，丹竟是个贩奴船员。」她终于开口道。「多么动人啊！还是这么一位讨人喜欢的男人。不过话说回来，这门功课我人生里学得早——笑容越亮，往昔越黑。这一切到了波士顿的报纸上，读起来才叫津津有味呢，约翰·昆西。」
 
@@ -244,7 +244,7 @@ The Chinaman set out on the table before his chief a small tin box, and removed 
 
 那华人在上司面前的桌上摆出一只小铁盒，揭开盖子。盒里装满了香烟。「科西嘉牌。」他欢欢喜喜地宣布道。
 
-「好。」哈利特说。「看来这位托马斯·梅肯·布雷德先生，要有一大篇话好解释了。」
+「好。」哈利特说。「看来这位托马斯·马坎·布雷德先生，要有一大篇话好解释了。」
 
 ===Original===
 They continued their researches, while John Quincy sat silent by the window. Presently Carlota Egan appeared outside. She walked slowly to a chair on the lanai, and sat down. For a moment she stared at the breakers, then she began to weep.

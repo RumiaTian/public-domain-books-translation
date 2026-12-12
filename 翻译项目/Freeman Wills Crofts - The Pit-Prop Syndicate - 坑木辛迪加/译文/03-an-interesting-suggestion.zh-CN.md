@@ -6,7 +6,8 @@ The evening was calm, and the sounds from the street below seemed to float up la
 The talk had turned on foreign travel, and more than one member had related experiences which he had undergone while abroad. Merriman was tired and had been rather silent, but it was suddenly borne in on him that it was his duty, as one of the hosts of the evening, to contribute somewhat more fully towards the conversation. He determined to relate his little adventure at the sawmill of the Pit-Prop Syndicate. He therefore lit a fresh cigar, and began to speak.
 
 ===Chinese===
-六月将尽的一个晴朗夜晚，十点钟左右——上一章所述之事过去约莫六个星期了——梅里曼（Merriman）正和几位年轻人围坐在罗弗俱乐部（Rovers’ Club）吸烟室敞开的窗前，这家俱乐部就开在克兰伯恩街（Cranbourne Street）。他们刚一同用过晚餐，正趁着一档闲空懒懒散散地聊着，过后便要各奔前程：有的赶火车去郊区，有的回城里的寓所，还有的要去寻些更热闹的消遣，好给这个晚上收个尾。罗弗俱乐部设在希波德罗姆剧院（the Hippodrome）附近一幢大楼的四层。会员主要是商界和专业界人士，不过也夹杂着几位下院议员、政界秘书和低级官员——地段虽算不得理想，但会费低廉、菜肴精美，倒也把他们吸引来了。
+
+六月将尽的一个晴朗夜晚，十点钟左右——上一章所述之事过去约莫六个星期了——梅里曼正和几位年轻人围坐在罗弗俱乐部（Rovers’ Club）吸烟室敞开的窗前，这家俱乐部就开在克兰伯恩街（Cranbourne Street）。他们刚一同用过晚餐，正趁着一档闲空懒懒散散地聊着，过后便要各奔前程：有的赶火车去郊区，有的回城里的寓所，还有的要去寻些更热闹的消遣，好给这个晚上收个尾。罗弗俱乐部设在希波德罗姆剧院（the Hippodrome）附近一幢大楼的四层。会员主要是商界和专业界人士，不过也夹杂着几位下院议员、政界秘书和低级官员——地段虽算不得理想，但会费低廉、菜肴精美，倒也把他们吸引来了。
 夜色宁静。楼下街上的声息，懒洋洋地飘进敞开窗前这一小圈人的耳中，恰如他们的烟斗和雪茄吐出的青烟，懒洋洋地飘向头顶的天花板。车辆往来低沉的嗡嗡声，为谈话添了一段悦耳的伴奏，就像轻轻踏住的弱音踏板，为缥缈的风琴乐声铺底托衬。除了凸窗里这六个年轻人，这间屋子再无旁人，只有一名侍者——他刚端上新添的酒水，这会儿正在邻桌上收拾空杯。
 话题转到了异邦游历上，已有不止一位会员讲起自己旅居国外的经历。梅里曼乏了，一直不大作声，可他忽然意识到：自己身为今晚做东者之一，总该多给谈话添些内容才是。他决定讲一讲自己在坑木辛迪加（the Pit-Prop Syndicate）锯木厂的那段小小奇遇。于是他点上一支新雪茄，开了口。
 
@@ -16,7 +17,8 @@ The talk had turned on foreign travel, and more than one member had related expe
 Jelfs was a stockbroker and the professional wit of the party. He was a good soul, but boring. Merriman took no notice of the interruption.
 
 ===Chinese===
-“诸位老兄，有谁熟悉波尔多（Bordeaux）以南那一带？”他问。见无人应声，他便接着说：“我略知一二，因为每年巡回走访葡萄酒出口商，都要打那儿过。今年，在离波尔多约莫半小时车程的地方，出了件挺蹊跷的事。诸位明白，纯粹是桩小事，无关紧要，可它让我犯了琢磨。兴许哪位能给我点拨一二？”
+
+“诸位老兄，有谁熟悉波尔多以南那一带？”他问。见无人应声，他便接着说：“我略知一二，因为每年巡回走访葡萄酒出口商，都要打那儿过。今年，在离波尔多约莫半小时车程的地方，出了件挺蹊跷的事。诸位明白，纯粹是桩小事，无关紧要，可它让我犯了琢磨。兴许哪位能给我点拨一二？”
 “请讲吧，亲爱的先生，说说您那段无关紧要的小故事。”坐在圈子一头的杰尔弗斯（Jelfs）怂恿道，“我们定当给予它理应享有的郑重考量。”
 杰尔弗斯是个证券经纪人，也是这一伙里的职业才子。人是好人，就是无趣。梅里曼没理会这番打岔。
 

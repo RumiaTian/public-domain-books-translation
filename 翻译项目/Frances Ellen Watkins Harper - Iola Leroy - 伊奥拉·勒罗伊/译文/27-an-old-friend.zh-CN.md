@@ -97,15 +97,16 @@ Dr. Gresham looked scrutinizingly at him and said: “Your face looks familiar,
 “They are right here. This is my mother,” said Robert, bending fondly over her, as she returned his recognition with an expression of intense satisfaction; “and this,” he continued, “is my sister, and Miss Leroy is my niece.”
 
 ===Chinese===
+
 “是的，”罗伯特说。
 
 “您养伤的时候我见过您。您那时告诉我，说自己有了线索，可以寻到失散多年的亲人。后来找得如何？”
 
-“好极了！我有幸找到了我的母亲、我的姐姐，还有姐姐的孩子们。”
+“好极了！我有幸找到了我的母亲、我的妹妹，还有妹妹的孩子们。”
 
 “啊，果然如此！听了真叫我高兴。他们在哪儿？”
 
-“就在这儿。这位是我母亲，”罗伯特说着，深情地俯下身去望她；她满面深切的欣慰，回应着儿子的招呼；“这一位，”他接着说，“是我姐姐，勒罗伊小姐是我的外甥女。”
+“就在这儿。这位是我母亲，”罗伯特说着，深情地俯下身去望她；她满面深切的欣慰，回应着儿子的招呼；“这一位，”他接着说，“是我妹妹，勒罗伊小姐是我的外甥女。”
 
 ===Original===
 “Is it possible? I am very glad to hear it. It has been said that every cloud has its silver lining, and the silver lining of our war cloud is the redemption of a race and the reunion of severed hearts. War is a dreadful thing; but worse than the war was the slavery which preceded it.”
@@ -133,13 +134,14 @@ Dr. Gresham looked scrutinizingly at him and said: “Your face looks familiar,
 “Yes,” said Dr. Gresham; “the application of that rule in dealing with the negro would solve the whole problem.”
 
 ===Chinese===
+
 “医生，我认为，”伊奥拉说，“我们国家要从奴隶制遗留给它的祸患里恢复过来，只有一味药。”
 
 “是什么？”罗伯特问。
 
 “就是更透彻地领会耶稣基督的福音有怎样的要求，并把这些要求运用到我们的国民生活中去。”
 
-“是啊，”罗伯特说；“当政客们还在烦躁争讼的荒山野岭上跌跌撞撞，追问‘我们该拿黑人怎么办？’的时候，我认为耶稣早在将近两千年前就回答了这个问题，那时他说：‘你们愿意人怎样待你们，你们也要怎样待人。’
+“是啊，”罗伯特说；“当政客们还在烦躁争讼的荒山野岭上跌跌撞撞，追问‘我们该拿黑人怎么办？’的时候，我认为耶稣早在将近两千年前就回答了这个问题，那时他说：‘你们愿意人怎样待你们，你们也要怎样待人。’”
 
 “是啊，”格雷沙姆医生说；“把那条准则用到对待黑人的事情上，整个问题便迎刃而解了。”
 

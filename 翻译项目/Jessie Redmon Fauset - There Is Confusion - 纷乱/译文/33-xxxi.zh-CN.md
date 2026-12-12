@@ -44,7 +44,7 @@ It was her first cry of penitence, and as she lay there day after day reviewing 
 ===Chinese===
 波托尔一筹莫展。她身体太弱，没法独自离家疗养。她母亲又离不开家——玛吉这场病实在把家里的进项耗损殆尽，她们又得靠招租房客维持生计了。
 
-有一回，波托尔跟她提起彼得，想安慰她，这话说反叫她更难过。「彼得！我那时还准备把他也毁掉呢。唉，一切多么可怕啊。要是我能再见他一面就好了！」
+有一回，波托尔跟她提起彼得，想安慰她，这话反倒叫她更难过。「彼得！我那时还准备把他也毁掉呢。唉，一切多么可怕啊。要是我能再见他一面就好了！」
 
 这一切太蹊跷了，哈里心想，不知乔安娜能不能解得开这个谜。这局面太复杂，他应付不来。
 
@@ -226,7 +226,7 @@ Before he could speak she had left him. His wound and the loss of Meriwether, hi
 They saw very little of each other in the five or six days before his departure. Maggie was rather glad of this. She wanted no reminders to spoil her feeling of having begun everything anew with a clean slate. Her newfound independence was a source of the greatest joy. Each night she mapped out afresh her future life. When she returned to America she would start her hair work again, she would inaugurate a chain of Beauty Shops. First-class ones. Of her ability to make a good living she had no doubt. And she would gather about her, friends, simple kindly people whom she liked for themselves: who would seek her company with no thought of patronage. She would stand on her two feet, Maggie Ellersley, serene, independent, self-reliant. The idea exalted her and she went about her work the picture of optimism and happiness.
 
 ===Chinese===
-听了这话她咬住嘴唇。她从前多么盲目啊！「这样吧，我来替你排掉一桩难处，彼得。我已决定不嫁——任何人了。我想我要独自试一试人生。不，什么都别说。你不便谢我，也不必假装修然。那是件糟糕事，彼得，我很高兴它结束了。」
+听了这话她咬住嘴唇。她从前多么盲目啊！「这样吧，我来替你排掉一桩难处，彼得。我已决定不嫁——任何人了。我想我要独自试一试人生。不，什么都别说。你不便谢我，也不必假装怅然。那是件糟糕事，彼得，我很高兴它结束了。」
 
 不等他开口，她已离他而去。他的创伤，梅里韦瑟的死，加上他不停的忧思，在他身上养成了一种习以为常的消沉。但他觉出罩在自己身上的那层黑纱略略掀起了一角，缠身的罗网松了一扣。
 

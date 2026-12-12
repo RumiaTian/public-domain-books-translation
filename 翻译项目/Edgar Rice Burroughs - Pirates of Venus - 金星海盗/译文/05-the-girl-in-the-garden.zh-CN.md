@@ -5,8 +5,9 @@ For some time I had been aware that I was in the house of Mintep, the king, and 
 They were not married, because the institution of marriage is unknown here. One could not say that they belonged to the men, because they were in no sense slaves or servants, nor had they been acquired by purchase or feat of arms. They had come willingly, following a courtship, and they were free to depart whenever they chose, just as the men were free to depart and seek other connections; but, as I was to learn later, these connections are seldom broken, while infidelity is as rare here as it is prevalent on earth.
 
 ===Chinese===
+
 早些时候起，我便知道我身在国王明特普（Mintep）的居所，而这个国度叫韦帕贾（Vepaja）。「君（Jong）」——我最初以为是他的名字——其实是他的头衔；它是阿姆托语里「国王」的意思。我得知杜兰出自扎尔（Zar）家族，奥尔塔和卡姆洛特是他的儿子；我在那里见过的女子之一祖罗，与杜兰相伴；另一位阿尔佐，与奥尔塔相伴；卡姆洛特没有女子相伴。我用「相伴」一词，一半是因为它相当贴切地译出了表达这种结合的阿姆托词，一半是因为再没有别的词能恰如其分地说明这些男女之间的关系。
-他们并非结发夫妻，因为此地不知婚姻这一制度。也不能说他们从属于那些男人，因为他们绝不是奴仆，也并非凭买卖或武力抢来。她们是经求爱之后自愿来的，也随时可自由离去，一如那些男人也可自由离去、另寻良缘；然而，我后来才知道，这种结合很少破裂，而忠贞不贰在这里的少见程度，一如它在地球上的泛滥程度。
+他们并非结发夫妻，因为此地不知婚姻这一制度。也不能说他们从属于那些男人，因为他们绝不是奴仆，也并非凭买卖或武力抢来。她们是经求爱之后自愿来的，也随时可自由离去，一如那些男人也可自由离去、另寻良缘；然而，我后来才知道，这种结合很少破裂，而不忠在这里的罕见程度，一如它在地球上的泛滥程度。
 
 ===Original===
 Each day I took exercise on the broad veranda that encircled the tree at the level upon which my apartment was located; at least, I assumed that it encircled the tree, but I did not know, as that portion assigned to me was but a hundred feet long, a fifteenth part of the circumference of the great tree. At each end of my little segment was a fence. The section adjoining mine on the right appeared to be a garden, as it was a mass of flowers and shrubbery growing in soil that must have been brought up from that distant surface of the planet that I had as yet neither set foot upon nor seen. The section on my left extended in front of the quarters of several young officers attached to the household of the king. I call them young because Danus told me they were young, but they appear to be about the same age as all the other Amtorians I have seen. They were pleasant fellows, and after I learned to speak their language we occasionally had friendly chats together.
@@ -82,16 +83,18 @@ One of the many things that puzzled me was why such an intelligent and cultured 
 “The people of Vepaja in those days were numbered in the millions; there were millions of merchants and millions of wage earners and millions of slaves, and there was a smaller class of brain workers. This class included the learned professions of science, medicine, and law, of letters and the creative arts. The military leaders were selected from all classes. Over all was the hereditary *jong*.
 
 ===Chinese===
+
 「说来话长，」达努斯答道，「其中很多你可以在我的书架上那些史书里找到，不过我可以给你简略地勾勒一下，至少能解答你的疑问。
 「数百年前，韦帕贾的国王们统治着一个大国。它并非你如今见到我们的这座森林岛屿，而是一个广袤的帝国，辖一千座岛屿，从斯特拉博尔一直延伸到卡博尔；它包括辽阔的陆地和浩瀚的大洋；它以雄伟的城池为荣，其富庶与商贸之盛，为古往今来所无出其右。
-「那时候的韦帕贾人民数以百万计；商人成百万，靠工钱过活的成百万，奴隶也成百万，此外还有一个较小的脑力劳动者阶层。这个阶层包括科学、医学、法律、文学和创作艺术这些学问行当。军事领袖则从各阶层选拔。凌驾于一切之上的，是世袭的「君」。
+「那时候的韦帕贾人民数以百万计；商人成百万，靠工钱过活的成百万，奴隶也成百万，此外还有一个较小的脑力劳动者阶层。这个阶层包括科学、医学、法律、文学和创作艺术这些学问行当。军事领袖则从各阶层选拔。凌驾于一切之上的，是世袭的『君』。
 
 ===Original===
 “The lines between the classes were neither definitely nor strictly drawn; a slave might become a free man, a free man might become anything he chose within the limits of his ability, short of *jong*. In social intercourse the four principal classes did not intermingle with each other, due to the fact that members of one class had little in common with members of the other classes and not through any feeling of superiority or inferiority. When a member of a lower class had won by virtue of culture, learning, or genius to a position in a higher class, he was received upon an equal footing, and no thought was given to his antecedents.
 “Vepaja was prosperous and happy, yet there were malcontents. These were the lazy and incompetent. Many of them were of the criminal class. They were envious of those who had won to positions which they were not mentally equipped to attain. Over a long period of time they were responsible for minor discord and dissension, but the people either paid no attention to them or laughed them down. Then they found a leader. He was a laborer named Thor, a man with a criminal record.
 
 ===Chinese===
-「各阶层之间的界限并不那么明确、那么严格；奴隶可以成为自由人，自由人只要能力所及，可以成为任何他想成为的人——除了「君」。在社交往来中，四个主要阶层彼此并不混迹一处，这是因为一阶层的人与另一阶层的人本就没什么共同语言，而并非出于什么高低贵贱之感。当较低阶层的一员凭教养、学识或才华攀升到较高阶层的位置时，他便以平等之姿被接纳，其出身无人置喙。
+
+「各阶层之间的界限并不那么明确、那么严格；奴隶可以成为自由人，自由人只要能力所及，可以成为任何他想成为的人——除了『君』。在社交往来中，四个主要阶层彼此并不混迹一处，这是因为一阶层的人与另一阶层的人本就没什么共同语言，而并非出于什么高低贵贱之感。当较低阶层的一员凭教养、学识或才华攀升到较高阶层的位置时，他便以平等之姿被接纳，其出身无人置喙。
 「韦帕贾富庶而安乐，然而也有心怀不满之人。他们便是那些懒惰而无能之辈。其中不少属于犯罪阶层。他们嫉妒那些凭本事赢得了他们智力所不及之高位的人。在漫长的岁月里，他们制造些小风波、小龃龉，可人们要么对他们置之不理，要么一笑置之把他们笑下去。后来他们找到了一个领袖。他是个名叫索尔（Thor）的劳工，一个有犯罪前科的人。
 
 ===Original===
@@ -100,9 +103,10 @@ One of the many things that puzzled me was why such an intelligent and cultured 
 “Their purpose was the absolute destruction of the cultured class. Those of the other classes who opposed them were to be subjugated or destroyed; the *jong* and his family were to be killed. These things accomplished, the people would enjoy absolute freedom; there would be no masters, no taxes, no laws.
 
 ===Chinese===
+
 「此人创立了一个名为索尔党（Thorists）的秘密组织，宣扬一套称为索尔主义（Thorism）的阶级仇恨福音。凭着一整套谎言式的宣传，他赢得了大批追随者；由于他的全部火力都指向单一阶层，他便可从其他三个阶层那成百上千万人中招兵买马——虽说在商人、雇主（也包括务农的阶层）中他自然发展不到几个信徒。
 「索尔党领袖们的唯一目的，是个人权势与扩张；他们的目标全然自私，然而正因为他们只在无知大众中间活动，要蒙骗那些上当的人并不难——这些人终于在那些伪领袖的带领下揭竿而起，发动了一场血腥革命，为一个世界的文明与进步敲响了丧钟。
-「他们的目的是彻底摧毁文化阶层。其他阶层中反对他们的人，要被征服或消灭；「君」及其家人要被处死。这些事一旦做成，人民便可享受绝对的自由；不再有主人，不再有赋税，不再有法律。
+「他们的目的是彻底摧毁文化阶层。其他阶层中反对他们的人，要被征服或消灭；『君』及其家人要被处死。这些事一旦做成，人民便可享受绝对的自由；不再有主人，不再有赋税，不再有法律。
 
 ===Original===
 “They succeeded in killing most of us and a large proportion of the merchant class; then the people discovered what the agitators already knew, that someone must rule, and the leaders of Thorism were ready to take over the reins of government. The people had exchanged the beneficent rule of an experienced and cultured class for that of greedy incompetents and theorists.
@@ -110,9 +114,10 @@ One of the many things that puzzled me was why such an intelligent and cultured 
 “Those of us who escaped with our *jong* sought out this distant, uninhabited island. Here we constructed tree cities, such as this, far above the ground, from which they cannot be seen. We brought our culture with us and little else; but our wants are few, and we are happy. We would not return to the old system if we might. We have learned our lesson, that a people divided amongst themselves cannot be happy. Where there are even slight class distinctions there are envy and jealousy. Here there are none; we are all of the same class. We have no servants; whatever there is to do we do better than servants ever did it. Even those who serve the *jong* are not servants in the sense that they are menials, for their positions are considered posts of honor, and the greatest among us take turns in filling them.”
 
 ===Chinese===
+
 「他们杀了我们中的大多数，也杀了商人阶层中的很大一部分；这时人民才发现，煽动者们早就知道的那件事：总得有人来统治。而索尔主义的领袖们早已蓄势待发，要接管政权。人民用一个有经验、有文化的阶层的仁政，换来了贪婪的无能之辈和空想家的统治。
 「如今他们全都沦为事实上的奴隶。一支密探大军监视着他们，一支武士大军阻止他们反咬主人一口；他们悲惨、无助、绝望。
-「我们这些随「君」逃出来的人，寻到了这座遥远而无人居住的岛屿。在这里，我们在远离地面的高处建造了像这样的树城，使他们看不见。我们把文化随身带来，除此之外所带无多；可我们所需甚少，且我们快乐。纵使我们能回去，我们也不愿再回到旧制度。我们吸取了教训：一个内部分裂的民族不可能幸福。哪里有哪怕些微的阶级之分，哪里就有嫉妒与眼红。这里没有；我们都是同一阶层。我们没有仆人；凡是要做的事，我们都做得比仆人更好。即便是侍奉「君」的人，也不是奴仆意义上的仆人——他们的职位被视为荣誉之职，我们中最了不起的人也轮流担任。」
+「我们这些随『君』逃出来的人，寻到了这座遥远而无人居住的岛屿。在这里，我们在远离地面的高处建造了像这样的树城，使他们看不见。我们把文化随身带来，除此之外所带无多；可我们所需甚少，且我们快乐。纵使我们能回去，我们也不愿再回到旧制度。我们吸取了教训：一个内部分裂的民族不可能幸福。哪里有哪怕些微的阶级之分，哪里就有嫉妒与眼红。这里没有；我们都是同一阶层。我们没有仆人；凡是要做的事，我们都做得比仆人更好。即便是侍奉『君』的人，也不是奴仆意义上的仆人——他们的职位被视为荣誉之职，我们中最了不起的人也轮流担任。」
 
 ===Original===
 “But I still do not understand why you choose to live in trees, far above the ground,” I said.

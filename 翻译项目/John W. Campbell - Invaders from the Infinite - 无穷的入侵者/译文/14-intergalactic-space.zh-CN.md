@@ -30,9 +30,10 @@ Space was suddenly black about them. Sirius was gone, all the jewels of the heav
 “Tried an experiment, and it was overly successful,” replied Arcot, a worried look on his face. “I tried combining the Thessian high speed *time* distortion with our high *speed* space distortion—both on low power. ‘There ain’t no sich animals,’ as the old agriculturist remarked of the giraffe. God knows what speed we hit, but it was plenty. We must be ten thousand light years beyond the galaxy.”
 
 ===Chinese===
+
 四周的空间骤然漆黑一片。天狼星不见了，满天珍宝般的星辰，尽数没入疾速飞驰的黑暗。十秒钟后，阿科特调低了空间控制装置（space-control）。身后，太空的黑夜中缀起点点光亮，那是无量数的星辰。而前方——空无一物。唯有星系与星系之间那片绝对空虚的空间。
 
-“Thlek Styrs！这是怎么回事？”莫里惊愕地问，情急之下，他那句挂在嘴边的金星式（Venerian）口头禅脱口而出。
+“斯莱克·斯泰尔斯（Thlek Styrs）！这是怎么回事？”莫里惊愕地问，情急之下，他那句挂在嘴边的金星式（Venerian）口头禅脱口而出。
 
 “做了个实验，结果成功得过了头。”阿科特答道，脸上一副忧色。“我试着把塞特人那种高速*时间*畸变，同我们自己的高*速*空间畸变合在一起——两边都只开了低功率。正如那位老农人看见长颈鹿时说的：‘压根儿没这种动物。’天知道我们冲到了什么速度，反正相当可观。我们此刻必定已在银河系之外一万光年了。”
 

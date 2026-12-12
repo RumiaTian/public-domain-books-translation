@@ -8,7 +8,7 @@
 “I did the last bit under the seat of the carriage,” grinned Rattar, “and when we got into the station I hopped out on the wrong side of the train. The way I paid my fare wasn’t bad either, considering I hadn’t half of the fare from London in my pocket when I started—or anything like it. However, the point is I got here and just as I’d come through the gates I had the luck to see both the maids going out. So the coast was clear.
 
 ===Chinese===
-“我动身南下、来投奔我兄弟西蒙（Simon）之前的种种历险，就不必劳烦诸位听了，反正你们都清楚得很，”犯人开口道，“大约一个月前的一个夜里，我摸到了这座宅子。”
+“我动身到这儿来投奔我兄弟西蒙（Simon）之前的种种历险，就不必劳烦诸位听了，反正你们都清楚得很，”犯人开口道，“大约一个月前的一个夜里，我摸到了这座宅子。”
 
 “你是怎么到这儿来的？”警司喝问。
 
@@ -50,7 +50,7 @@ He looked round the company, and Carrington answered:
 
 “‘西蒙，倘若这份章程叫你为难，出路倒是有一条。出路是什么，就请你自己掂量着说吧。’”
 
-“你们记着，这一招我原是满指望它成的。西蒙那人对体面啦、老规矩啦这些东西讲究到什么地步，我最清楚不过。你们就想想那画面吧：我们哥俩一同上街，相隔五码，穿戴得一般无二！街上的小顽童还不得乐疯了！我南下到这儿，就存了这一个念头，再无半点别的歹意，这个我可以赌咒！可惜呀，这主意想得入了迷，它的软肋反倒没顾上想。
+“你们记着，这一招我原是满指望它成的。西蒙那人对体面啦、老规矩啦这些东西讲究到什么地步，我最清楚不过。你们就想想那画面吧：我们哥俩一同上街，相隔五码，穿戴得一般无二！街上的小顽童还不得乐疯了！我大老远到这儿来，就存了这一个念头，再无半点别的歹意，这个我可以赌咒！可惜呀，这主意想得入了迷，它的软肋反倒没顾上想。
 
 ===Original===
 "Simon said not a word, but just looked at me—exactly as I've been looking at people since I took his place in society. And then he asked me if I was really very hard up.
@@ -60,7 +60,7 @@ He looked round the company, and Carrington answered:
 " "In that case you'll have a little difficulty in paying your board and lodging here, and still more in buying clothes. I tell you what I'll do," he said, "I'll buy a ticket back to London for you and leave it with the stationmaster, and that's every penny you'll ever get out of me!"
 
 ===Chinese===
-“西蒙一言不发，只管那么瞅着我——跟我顶了他的名分以来瞅人的模样，分毫不差。随后他问我，手头是不是当真紧得很。
+“西蒙一言不发，只管那么瞅着我——跟我顶了他的名分以来瞅人的模样，分毫不差。随后他问我，手头是不是当真紧得很。我像个傻瓜似的把实情一五一十都说了：口袋里统共不到五个先令，那是我在世上所有的钱。
 
 “他这才咧嘴一笑——那副笑模样，我眼前此刻还历历在目——他说：
 
@@ -142,7 +142,7 @@ The prisoner nodded.
 ===Chinese===
 犯人点了点头。
 
-“那是要有些胆量的，”他不无得意地说，“我也不索性瞒诸位——起先我总有一股子邪性的难受劲儿，老觉得背后有人盯着，专在嗅哪些地方瞧着不大对。可是，老天在上，像我那样把气沉到底，还有什么可愁的！谁会想到，星期三早晨踱进事务所、朝一帮职员闷哼两声的那位西蒙·拉塔，竟不是星期二早晨踱进去闷哼过的那一位？再者，我还有一桩天大的便宜：早年的门道我件件门儿清。西蒙是个守旧的人，什么都不肯变——连职员都不换一个，整套惯例，全在我指头上转。何况他那副做派本就一学就会，这又叫我捡了便宜。想来那一路的花招，我打娘胎里也承袭了几分。反正使起来毫不费力——那种瞪视、那份沉默、那几声闷哼，其余种种，无不如是。况且我脑子生来比西蒙好使，事务上手也快。你们真该见识见识，我是怎么哄得那个蠢驴马尔科姆·克罗玛蒂（Malcolm Cromarty）、法蒙德家的姑娘（the Farmond girl），还有这位带独眼的刽子手，把他们自家的底细、要办的勾当，一五一十全倒给我的——竟没一个疑心是在被我套话！你们记着，马尔科姆·克罗玛蒂和法蒙德家的姑娘，我这辈子此前连照面都没打过！不，顶难捱的还不曾在事务所，是那天夜里埋尸。”
+“那是要有些胆量的，”他不无得意地说，“我也不妨老实告诉诸位——起先我总有一股子邪性的难受劲儿，老觉得背后有人盯着，专在嗅哪些地方瞧着不大对。可是，老天在上，像我那样把气沉到底，还有什么可愁的！谁会想到，星期三早晨踱进事务所、朝一帮职员闷哼两声的那位西蒙·拉塔，竟不是星期二早晨踱进去闷哼过的那一位？再者，我还有一桩天大的便宜：早年的门道我件件门儿清。西蒙是个守旧的人，什么都不肯变——连职员都不换一个，整套惯例，全在我指头上转。何况他那副做派本就一学就会，这又叫我捡了便宜。想来那一路的花招，我打娘胎里也承袭了几分。反正使起来毫不费力——那种瞪视、那份沉默、那几声闷哼，其余种种，无不如是。况且我脑子生来比西蒙好使，事务上手也快。你们真该见识见识，我是怎么哄得那个蠢驴马尔科姆·克罗玛蒂（Malcolm Cromarty）、法蒙德家的姑娘，还有这位带独眼的刽子手，把他们自家的底细、要办的勾当，一五一十全倒给我的——竟没一个疑心是在被我套话！你们记着，马尔科姆·克罗玛蒂和法蒙德家的姑娘，我这辈子此前连照面都没打过！不，顶难捱的还不曾在事务所，是那天夜里埋尸。”
 
 ===Original===
 The boastful smile died off his lips and for a moment he shivered a little.
@@ -290,7 +290,7 @@ The prisoner stared at him with a wry face.
 
 犯人歪着脸，哭笑不得地盯住他。
 
-“你这魔鬼！”他咕哝一声，随即又颇为达观地补上一句：“说到底，与其戒烟，宁可怕绞。”说罢，他点着了烟斗。
+“你这魔鬼！”他咕哝一声，随即又颇为达观地补上一句：“说到底，与其戒烟，宁可上绞架。”说罢，他点着了烟斗。
 
 ===Original===
 "You want to know about old Cromarty," he resumed. "Well, I made my first bad break when I carried on a correspondence with him which Simon had begun, not knowing they had had a talk between whiles cancelling the whole thing. You know about it and about the letter Sir Reginald sent me after I'd written. Well, when I got that letter I admit it rattled me a bit. I've often wondered since whether he had really suspected anything or whether he would have sooner or later. Anyhow I got it into my head that the game was up if something didn't happen. And so it happened."

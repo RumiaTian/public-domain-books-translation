@@ -22,7 +22,8 @@ Yet the President exercises his authority in accordance with the Constitution an
 All situations that arise are likely to be simplified, and many of them completely solved, by an application of the Constitution and the law. If what they require to be done, is done, there is no opportunity for criticism, and it would be seldom that anything better could be devised. A Commission once came to me with a proposal for adopting rules to regulate the conduct of its members. As they were evenly divided, each side wished me to decide against the other. They did this because, while it is always the nature of a Commissioner to claim that he is entirely independent of the President, he would usually welcome Presidential interference with any other Commissioner who does not agree with him. In this case it occurred to me that the Department of Justice should ascertain what the statute setting up this Commission required under the circumstances. A reference to the law disclosed that the Congress had specified the qualifications of the members of the Commission and that they could not by rule either enlarge or diminish the power of their individual members. So their problem was solved like many others by simply finding out what the law required.
 
 ===Chinese===
-总统尽管不妨广求高明之见，最终的裁断却只能出于他自己。这份责任无人能与他分担，无人能替他作决定。他站在万事汇流的中心，那是别人谁也站不了的地方。旁人有了过失，可以撤换，往往还能补救；他却无从退避。他的决定是最终的，而且通常无可挽回。这便构成了他那令人骇然的担子。托付给他守护的，不仅是 120,000,000 同胞的福祉，还常常包括世界的和平交往。他手一翻，一支庞大舰队的炮火便会在世界上任何地方开动，携去死亡与毁灭的铁腕威力。他的任命权授予他执掌司法、科处刑罚、宣告各州议会与国会的立法无效的权力，并使他端坐于国家命脉的审判席上。政府的文武官员，除国会与法院之外，几乎全凭他的意旨而居其位。他可以任命，也可以罢免。政府岁入的数十亿美元，在他指挥下征收与开支。法律由国会制定，使法律得以施行的却是总统。牵涉如此之广的权力，从未授予过任何在位的君主。
+
+总统尽管不妨广求高明之见，最终的裁断却只能出于他自己。这份责任无人能与他分担，无人能替他作决定。他站在万事汇流的中心，那是别人谁也站不了的地方。旁人有了过失，可以撤换，往往还能补救；他却无从退避。他的决定是最终的，而且通常无可挽回。这便构成了他那令人骇然的担子。托付给他守护的，不仅是 120,000,000 同胞的福祉，还常常包括世界的和平交往。他手一翻，一支庞大舰队的炮火便会在世界上任何地方开动，携去死亡与毁灭的铁腕威力。他的任命赋予获任者执掌司法、科处刑罚、宣告各州议会与国会的立法无效之权，并使其端坐于国家命脉的审判席上。政府的文武官员，除国会与法院之外，几乎全凭他的意旨而居其位。他可以任命，也可以罢免。政府岁入的数十亿美元，在他指挥下征收与开支。法律由国会制定，使法律得以施行的却是总统。牵涉如此之广的权力，从未授予过任何在位的君主。
 
 然而总统行使权力，仍须依照宪法与法律。他实在是人民的代理人，履行人民托付给他的职能。宪法明确将行政权授予他。有些总统似乎把它解释成一种授权：凡宪法或法律未明文禁止的事，皆可施行。另一些总统则认为，他们的权力只及于宪法与法律明文许可之事。在我看来，这向来是个假设性的问题，预先妄下断语纯属徒劳。更好的做法，似乎是等问题出现，再就事论事地裁决。据说杰斐逊（Jefferson）曾认为，扩张合众国领土并无宪法依据；可当事真临头，他毫不迟疑地谈成了路易斯安那购地（Louisiana Purchase）。在一切寻常场合，赋予总统的各项特定权力，足以谋国家的福祉。有此，他已足够。
 
@@ -64,7 +65,8 @@ A competent man is assigned from the State Department to have the management of 
 These social functions are almost as much a part of the life of official Washington as a session of the Congress or a term of the Supreme Court. The season opens with the Cabinet dinner. Following this come the Diplomatic reception, the Diplomatic dinner, then the Judicial reception, the Supreme Court dinner, then the Congressional reception and the Speaker’s dinner, with the last reception of the year tendered to the Army and Navy. About fifty guests assemble at the dinners, except that given to the diplomats, when the presence of the Ambassadors or Ministers, with their wives, of all countries represented in Washington brings the number up to about ninety. The Marine Band is in attendance on all these occasions. Following the dinners a short musical recital by famous artists is given in the East Room, to which many additional guests are invited.
 
 ===Chinese===
-外国向总统的一切接洽，都经由国务院。大使或公使呈递国书时，由副国务卿将他带到白宫，引进绿厅（Green Room）。总统携副官在蓝厅（Blue Room）站定之后，外交官被引至驾前。他以一段简短的正式致辞呈上国书，总统致以同样的答词。双方表达过彼此的友好与善意，外交官的随员再被引进一一引见，随后礼成退下。除这类正式引见外国官员的场合外，白宫的礼节要求：在场宾客须待总统与白宫女主人退场之后，方可离去。
+
+外国向总统的一切接洽，都经由国务院。大使或公使呈递国书时，由副国务卿将他带到白宫，引进绿厅（Green Room）。总统携副官在蓝厅（Blue Room）站定之后，外交官被引至总统面前。他以一段简短的正式致辞呈上国书，总统致以同样的答词。双方表达过彼此的友好与善意，外交官的随员再被引进一一引见，随后礼成退下。除这类正式引见外国官员的场合外，白宫的礼节要求：在场宾客须待总统与白宫女主人退场之后，方可离去。
 
 国务院另派一位干员，负责打理白宫的官方社交事务。他手下有一支不小的班底，设在楼下一间地下室里，称为社交局（Social Bureau）。凡留下名帖的人、凡招待会应当邀请的官员，他们都细心造册，并不时修订，以应人事变迁。这些活动虽归总统督导，应付它们最有效的办法，却是备一位能干的白宫女主人。将近二十五年前我作的那番选择，常有人称许。这些社交事务大半握在柯立芝夫人手里，以致常常要到宴前在蓝厅迎宾、与客人见面时，我才知道今晚到场的都是哪些人。
 
@@ -190,9 +192,10 @@ The more experience I have had in making appointments, the more I am convinced t
 In determining upon all his actions, however, the President has to remember that he is dealing with two different minds. One is the mind of the country, largely intent upon its own personal affairs, and, while not greatly interested in the government, yet desirous of seeing it conducted in an orderly and dignified manner for the advancement of the public welfare. Those who compose this mind wish to have the country prosperous and are opposed to unjust taxation and public extravagance. At the same time they have a patriotic pride which moves them with so great a desire to see things well done that they are willing to pay for it. They gladly contribute their money to place the United States in the lead. In general, they represent the public opinion of the land.
 
 ===Chinese===
+
 谁都知道，财宝在哪里，心就在哪里。一个人既已把个人利益与名誉押在一项公职的作为上，他若失足，不会是因为旧日的关系，只会因为他是个坏人。能打动他的那些利害，也能打动任何一个坏人，与过往履历无关。任命职位上我们所需要的，是有学识、有阅历、更有足够的品格抵御诱惑的人。这一标准若能守住，他们先前的活动何妨之有；这一标准若守不住，凡能想出的对其过往职业的限制，都将无济于事。
 
-任命的经验愈多，我愈相信，给任命权设限的种种尝试都是错误。凡能觅得称职之人，皆应可以选用。一旦在居住地、行业或职业上设限，几乎总有这样的事：某个人人公认可谓最合适的人选，却被这些人为的条款刷掉。只要参议院握有驳回提名的权力，纵使总统的选择得到最大限度的自由，他滥用职权的危险也微乎其微。一切出缺，若都径直任命所能寻得的最佳才具与品格之士补任，公务必有大进。民间企业正是这样办的。改行他途，政府的各项运作都要受掣肘。
+任命的经验愈多，我愈相信，给任命权设限的种种尝试都是错误。凡能觅得称职之人，皆应可以选用。一旦在居住地、行业或职业上设限，几乎总有这样的事：某个人人公认最合适的人选，却被这些人为的条款刷掉。只要参议院握有驳回提名的权力，纵使总统的选择得到最大限度的自由，他滥用职权的危险也微乎其微。一切出缺，若都径直任命所能寻得的最佳才具与品格之士补任，公务必有大进。民间企业正是这样办的。改行他途，政府的各项运作都要受掣肘。
 
 然而总统在决定一切行动时，须记着自己面对的是两种不同的心智。一种是全国的心智：大体专注于各自的私事，对政府虽无大兴趣，却盼望它治理得井然、庄重，以增进公共福祉。构成这种心智的人们，愿国家昌盛，反对不公的赋税与公共靡费。同时，他们怀有爱国的自豪，巴不得诸事办得漂亮，为此甘愿出钱。他们乐于解囊，使合众国居于各国之先。大体而言，他们代表这块土地上的舆论。
 

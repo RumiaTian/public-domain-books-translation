@@ -88,7 +88,8 @@ He went to his work longing impatiently for the exercise hour, when he would be 
 On this particular day a new inmate made his appearance in the workroom. He was a Northerner; long and sinuous, with a grey, wrinkled face, and small, pale eyes. It was not easy to tell his age, but the men laughed when he announced himself as twenty-two. He began at once to complain of the heat and of the sickening smell of fish that filled the room. Ah, he was no cobbler; no, indeed! He was the only son of a wealthy wholesale shoe-dealer﻿—a gentleman, in fact. And thereupon he recounted his unfortunate history. He had, it appeared, been so unlucky as to kill a rival in love; there had been provocation and he had ripped him open in the back﻿—simply that! The woman who was the real cause of the crime had consumption, and now she was dying from grief﻿—dying, simply that! Moreover, there was a child in the question, a son of the prisoner’s by the sick woman. If she died, the boy would be left orphaned and abandoned. Costantino trembled at this; not, indeed, that the man’s story affected him particularly, but because the picture of the woman and the child reminded him of Giovanna and the sick Malthineddu.
 
 ===Chinese===
-偏偏这一天，工场里来了个新囚犯。他是个北方人，身量细长，举止扭捏，一张灰色皱纹脸，一双浅色的小眼睛。看不出他有多大年纪，可他自称二十二岁时，大家都笑了。他立刻抱怨起暑热和满屋子令人作呕的鱼腥味来。啊，他可不是什么修鞋匠；可不是嘛！他是一位富有的批发布商的独生子——一位正经的绅士呢。接着他便讲起了自己的不幸遭际。原来他倒了大霉，杀死了一个情敌；是对方挑衅在先，他从背后把那人开膛破腹——就这么回事！酿成这桩罪案的真正祸首、那个女人，害着痨病，如今正哀哀欲绝地死去——死去，就这么回事！再者，这事里头还有一个孩子，是囚犯和那病女人生的儿子。她若死了，这孩子就成了无依无靠的孤儿。科斯坦蒂诺听了直打颤；倒不是这人的故事特别打动了他，而是那女人和孩子的情景，让他想起了乔凡娜和病中的马尔蒂内杜。
+
+偏偏这一天，工场里来了个新囚犯。他是个北方人，身量细长，举止扭捏，一张灰色皱纹脸，一双浅色的小眼睛。看不出他有多大年纪，可他自称二十二岁时，大家都笑了。他立刻抱怨起暑热和满屋子令人作呕的鱼腥味来。啊，他可不是什么修鞋匠；可不是嘛！他是一位富有的批发鞋商的独生子——一位正经的绅士呢。接着他便讲起了自己的不幸遭际。原来他倒了大霉，杀死了一个情敌；是对方挑衅在先，他从背后把那人开膛破腹——就这么回事！酿成这桩罪案的真正祸首、那个女人，害着痨病，如今正哀哀欲绝地死去——死去，就这么回事！再者，这事里头还有一个孩子，是囚犯和那病女人生的儿子。她若死了，这孩子就成了无依无靠的孤儿。科斯坦蒂诺听了直打颤；倒不是这人的故事特别打动了他，而是那女人和孩子的情景，让他想起了乔凡娜和病中的马尔蒂内杜。
 
 ===Original===
 The newcomer, who was cutting a pair of soles with considerable skill, now became silent, and bent over, intent upon his work, his under-lip trembling like that of a child about to cry. Costantino, watching him, reflected that though he knew that this man must be suffering intensely he felt as indifferent as did any of the others: he too, then, had lost the power of sympathising with the sorrows of others! The thought filled him with dismay and made him more insanely anxious to get out than ever.
@@ -340,7 +341,8 @@ There was another brief interval of silence.
 “But you are a Christian, my friend; if she were to do it, would she not be in the right?”
 
 ===Chinese===
-“可你是个基督徒啊，我的朋友；她若真这样做了，难道亏理的不是你吗？”
+
+“可你是个基督徒啊，我的朋友；她若真这样做了，难道不是她有理吗？”
 
 ===Original===
 “But I am going back some day.”
@@ -946,7 +948,8 @@ Every day the King of Spades, waiting for his friend in the exercise hour, would
 “Well,” he would say uneasily, his sharp little demon-eyes snapping from out of the big, clean-shaven, yellow face. “Well, what news?” And when Costantino would seem to be surprised at the question, he too would look surprised, though he never would say at what.
 
 ===Chinese===
-“喂，”他会不安地说，那张刮得精光的大蜡黄脸上，一双尖利的小魔眼骨骨地闪着。“喂，有什么消息？”等科斯坦蒂诺露出诧异的神色，他也装出诧异的样子，虽然他从来不说在诧异什么。
+
+“喂，”他会不安地说，那张刮得精光的大蜡黄脸上，一双尖利的小魔眼骨碌碌地闪着。“喂，有什么消息？”等科斯坦蒂诺露出诧异的神色，他也装出诧异的样子，虽然他从来不说在诧异什么。
 
 ===Original===
 “It is warm weather,” he would observe.

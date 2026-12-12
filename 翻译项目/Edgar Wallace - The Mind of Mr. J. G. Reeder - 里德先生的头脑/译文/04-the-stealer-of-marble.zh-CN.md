@@ -792,7 +792,7 @@ Mr. Reeder took the inspector up to the little room and showed him its contents.
 “But the jugs are empty,” interrupted the officer.
 
 ===Chinese===
-里德先生领着巡官上了那间小屋，指给他看屋里的东西。
+里德先生领着探长上了那间小屋，指给他看屋里的东西。
 
 “这漏斗通到电话间——”他开口说。
 
@@ -816,8 +816,6 @@ J. G. 里德先生划了根火柴，等火苗烧旺，把它探进罐里。离�
 
 “到暖房来吧，”里德先生说，“也请您别指望看见什么骇人的场面：电炉能把一颗钻石都分解回它本来的元素。”
 
----
-
 ===Original===
 Mr. Reeder went home that night in a state of mental perturbation, and for an hour paced the floor of his large study in Brockley Road.
 
@@ -826,5 +824,5 @@ Over and over in his mind he turned one vital problem: did he owe an apology to 
 ===Chinese===
 那天夜里，里德先生心神不宁地回了家，在布罗克利路他那间大书房里来回踱了一个钟头。
 
-有个重大的问题在他心里翻来覆去：自己对玛格丽特·贝尔曼说她是自己的妻子，这笔账该不该赔个不是？
+有个重大的问题在他心里翻来覆去：自己曾说玛格丽特·贝尔曼是他的妻子，这事该不该向她赔个不是？
 

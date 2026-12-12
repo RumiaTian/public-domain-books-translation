@@ -34,7 +34,8 @@ The reliability of the modern air-cooled radial engine is so great that the chan
 After careful investigation I decided that a single motored monoplane was, for my purpose, the type most suited to a long distance flight, and after two more trips to the east coast and several conferences in St. Louis, an order was placed with the Ryan Airlines of San Diego, California, on February 28, 1927, for a plane equipped with a Wright Whirlwind J5-C 200 hp radial air-cooled motor and Pioneer navigating instruments including the Earth Inductor Compass.
 
 ===Chinese===
-经过仔细调研，我认定就我的目的而言，单发动机单翼机是最适合远程飞行的机型。又两度赴东海岸、并在圣路易斯开了几次会之后，1927 年 2 月 28 日，我们向加利福尼亚州圣迭戈的瑞安航空公司（Ryan Airlines）下了订单，订购一架飞机，配装莱特"旋风"J-5C 200 马力气冷星型发动机（Wright Whirlwind J5-C）和包括地磁感应罗盘（Earth Inductor Compass）在内的先锋牌（Pioneer）导航仪表。
+
+经过仔细调研，我认定就我的目的而言，单发动机单翼机是最适合远程飞行的机型。又两度赴东海岸、并在圣路易斯开了几次会之后，1927 年 2 月 28 日，我们向加利福尼亚州圣迭戈的瑞安航空公司（Ryan Airlines）下了订单，订购一架飞机，配装莱特“旋风”J-5C 200 马力气冷星型发动机（Wright Whirlwind J5-C）和包括地磁感应罗盘（Earth Inductor Compass）在内的先锋牌（Pioneer）导航仪表。
 
 ===Original===
 I went to San Diego to place the order and remained in California during the entire construction of the plane.
@@ -122,7 +123,8 @@ The following is a list of the equipment carried on the flight:
 Near the end of April the factory work was completed and early one morning, the 46 ft. wing was taken out of the second floor of the factory onto the top of a freight car and then lowered to a waiting truck by means of a gasoline crane. A few days later the plane was completely assembled in its hangar, and on April 28th, or sixty days after the order had been placed, I gave the *Spirit of St. Louis* her test flight. The actual performance was above the theoretical. The plane was off the ground in six and one-eighth seconds, or in 165 feet, and was carrying over 400 lbs. in extra gas tanks and equipment. The high speed was 130 mph and the climb excellent.
 
 ===Chinese===
-四月底，工厂的活儿完工了。一天清晨，46 英尺长的机翼从工厂二楼吊出，放到一节棚车顶上，再用一台汽油起重机放落到等候的卡车上。几天后，飞机在机库里完成总装。4 月 28 日，即下单后的第六十天，我驾驶"圣路易斯精神号"（Spirit of St. Louis）进行了试飞。实际表现超出了理论值。飞机在六又八分之一秒内、也就是 165 英尺内离地，此时还载着 400 多磅的副油箱和装备。最高速度为每小时 130 英里，爬升性能极佳。
+
+四月底，工厂的活儿完工了。一天清晨，46 英尺长的机翼从工厂二楼吊出，放到一节棚车顶上，再用一台汽油起重机放落到等候的卡车上。几天后，飞机在机库里完成总装。4 月 28 日，即下单后的第六十天，我驾驶“圣路易斯精神号”（Spirit of St. Louis）进行了试飞。实际表现超出了理论值。飞机在六又八分之一秒内、也就是 165 英尺内离地，此时还载着 400 多磅的副油箱和装备。最高速度为每小时 130 英里，爬升性能极佳。
 
 ===Original===
 The load tests were made from the old Camp Kearney parade-grounds near San Diego. At daybreak, one foggy morning, I took off from the field at Dutch Flats and headed for the Army's three kilometer speed course along Coronado Strand. The visibility became extremely bad over San Diego harbor and I was forced to land at Rockwell Field, North Island, and wait for the fog to lift before running the speed tests. The sun soon dispelled the fog and I took the plane four times over the speed course at an average of 128 mph in a slight cross wind. I was carrying about 25 gals. of gasoline and over 400 lbs. of extra tanks and equipment. On the way to Camp Kearney I ran a number of tests on the relation of motor rpm to air speed, and by the time I reached the old parade-grounds' field I had collected quite a bit of valuable test data.
@@ -134,7 +136,8 @@ The load tests were made from the old Camp Kearney parade-grounds near San Diego
 I decided to run one more test before landing and had it about halfway completed when I allowed the data board to come too close to the window where a gust of air carried it out of the cockpit. I was flying over mesquite, over five miles from Camp Kearney, at about a 1,200-foot altitude at the time, and could only spiral around and watch the board flutter down into the top of a mesquite bush. There was a small clearing about 200 yards from the bush, in which it was possible to land a slow ship. I landed at Camp Kearney and sent for one of the cabin Hisso Standards used by the Ryan Airlines for their passenger service between San Diego and Los Angeles. When the Standard arrived I flew over and landed in the clearing near the lost board which was clearly visible from the air; but, after a fifteen minute search, I was unable to locate it from the ground in the thick mesquite. So I took off my coat and spread it over the top of another bush, then took the air again with the Standard to locate the board in relation to the coat.
 
 ===Chinese===
-我决定落地前再做一个测试，做到一半时，我让数据板离舷窗太近，一阵风把它卷出了座舱。当时我正飞在牧豆树丛上空，离卡尼营五英里多，高度约 1,200 英尺，只能盘旋着，看那张板子飘飘荡荡落进一丛牧豆树的树冠。离那丛树约 200 码处有一小片空地，可以让一架低速飞机降落。我在卡尼营落地，派人去取瑞安公司用于圣迭戈—洛杉矶客运业务的一架舱式"希索"标准机（cabin Hisso Standard）。标准机一到，我就飞过去降落在遗失的数据板附近的空地上——从空中看它清清楚楚；可在茂密的牧豆树丛里，我找了十五分钟也没能从地面找到它。于是我脱下外套，铺在另一丛树的顶上，再驾着标准机升空，以外套为参照来确定数据板的位置。
+
+我决定落地前再做一个测试，做到一半时，我让数据板离舷窗太近，一阵风把它卷出了座舱。当时我正飞在牧豆树丛上空，离卡尼营五英里多，高度约 1,200 英尺，只能盘旋着，看那张板子飘飘荡荡落进一丛牧豆树的树冠。离那丛树约 200 码处有一小片空地，可以让一架低速飞机降落。我在卡尼营落地，派人去取瑞安公司用于圣迭戈—洛杉矶客运业务的一架舱式“希索”标准机（cabin Hisso Standard）。标准机一到，我就飞过去降落在遗失的数据板附近的空地上——从空中看它清清楚楚；可在茂密的牧豆树丛里，我找了十五分钟也没能从地面找到它。于是我脱下外套，铺在另一丛树的顶上，再驾着标准机升空，以外套为参照来确定数据板的位置。
 
 ===Original===
 I had no difficulty in locating them both and found them to be about fifty yards apart. I landed again but could not locate the board, so moved my coat to the spot where I thought it should be and took off again. This time I had placed the coat within twenty feet of the data board, but it required several minutes' search in the thick mesquite to finally locate it.
@@ -146,7 +149,8 @@ I had no difficulty in locating them both and found them to be about fifty yards
 After I returned to Camp Kearney with the Standard, we made preparations for the weight tests of the *Spirit of St. Louis*.
 
 ===Chinese===
-我驾标准机回到卡尼营后，我们着手准备"圣路易斯精神号"的重量测试。
+
+我驾标准机回到卡尼营后，我们着手准备“圣路易斯精神号”的重量测试。
 
 ===Original===
 The tests were to be made starting with a light load and increasing the weight carried by about fifty gallons of fuel for each test up to three hundred gallons, which was to be the maximum load tested. The plane passed its tests easily and took off with three hundred gallons in twenty seconds or 1,026 feet, and made a maximum speed of 124 miles per hour. The tests were made in a quartering wind varying from two to nine miles per hour and at an elevation of about six hundred feet above sea level.

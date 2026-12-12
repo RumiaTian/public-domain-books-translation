@@ -13,7 +13,8 @@ Sir Anthony pushed it towards him. “You’re very energetic, Charles,” he re
 
 “Oh, come now!” protested Mr. Belfort. “It’s past nine, man! The fact of the matter is, Orton offers me a hundred guineas for her, but I told him she was more than half promised to you. But if you think she’s not up to your weight﻿—”
 ===Chinese===
-安东尼·范肖爵士（Sir Anthony Fanshawe）正独自用着早餐，仆人来报贝尔福特（Belfort）先生到。尊贵的查尔斯（Charles）走进来时，他从一份煎得红嫩的牛里脊上抬起头，和颜悦色地招呼他分享这顿饭。
+
+安东尼·范肖爵士（Sir Anthony Fanshawe）正独自用着早餐，仆人来报贝尔福特（Belfort）先生到。尊敬的查尔斯（Charles）走进来时，他从一份煎得红嫩的牛里脊上抬起头，和颜悦色地招呼他分享这顿饭。
 
 「一个钟头前就用过啦。」贝尔福特先生爽利地说。「不过再来点那麦芽酒，我不推辞。」
 
@@ -113,15 +114,16 @@ He went leisurely to White’s, and found there a sprinkling of people, early in
 
 Sir Anthony returned to his paper, and did not look up again until a laughing voice said: “Oh, he’s gone off to take a lesson from Galliano! Belfort held out for swords, and of course Rensley wanted pistols.”
 ===Chinese===
+
 「唔，他听了倒是出奇地安静——不过这可算不得他什么把柄，托尼。老天，我敢说他跟您一个样，早饭没下肚，对什么都提不起兴致。」
 
 「多半是。」安东尼爵士应道，从镜子前走开。
 
-尊贵的查尔斯兴冲冲地辞别了他，跑去通知雷蒙德·奥顿爵士，说那匹灰母马已经许了人了。
+尊敬的查尔斯兴冲冲地辞别了他，跑去通知雷蒙德·奥顿爵士，说那匹灰母马已经许了人了。
 
 他走后，安东尼爵士还在屋子中央立了好一阵，神思一片彻底的空茫，凝望着对面的墙壁，和墙上挂着的祖父画像。随后他踱到写字台前坐下，从容不迫地拉过一张纸。他往墨水池里蘸了鹅毛笔，在纸上写下六七行字，末了笔锋豪放地一挥，签下自己的名字。他把写就的信从头读了一遍，往纸上撒了吸墨的细沙。信以一枚干胶封签封口，再滴上一大团红火漆，放进了写字台的一个抽屉。安东尼爵士起身，唤人取来帽子和手杖，出门上街去了。
 
-他慢悠悠地踱到怀特俱乐部（White's），虽说时辰尚早，里头已稀稀落落坐了些人。他在空壁炉边落座，取过一份报纸。人来人往，其中有梅里奥特先生，安东尼爵士同他愉快地寒暄了一两句。对那场悬在头上的决斗，他只字不提，只盼梅里奥特先生明晚来与他共进晚餐。普鲁登丝（Prudence）应承下来，外表平静得无可挑剔，胸中却揣着一颗往下沉的心。这一夜没带来什么高明的主意，随清晨一道登门的，是那位尊贵的查尔斯——在她眼里，他陡然成了个兴冲冲、没心没肺的小畜生。她自觉赴安东尼爵士之约的希望渺茫，可这千万不能让那位大块头绅士瞧出端倪。她淡淡做出一点想脱身的样子，不多时便随德弗罗（Devereux）先生出了门——那位正想请她参谋着挑一件绣花马甲。
+他慢悠悠地踱到怀特俱乐部（White's），虽说时辰尚早，里头已稀稀落落坐了些人。他在空壁炉边落座，取过一份报纸。人来人往，其中有梅里奥特先生，安东尼爵士同他愉快地寒暄了一两句。对那场悬在头上的决斗，他只字不提，只盼梅里奥特先生明晚来与他共进晚餐。普鲁登丝（Prudence）应承下来，外表平静得无可挑剔，胸中却揣着一颗往下沉的心。这一夜没带来什么高明的主意，随清晨一道登门的，是那位尊敬的查尔斯——在她眼里，他陡然成了个兴冲冲、没心没肺的小畜生。她自觉赴安东尼爵士之约的希望渺茫，可这千万不能让那位大块头绅士瞧出端倪。她淡淡做出一点想脱身的样子，不多时便随德弗罗（Devereux）先生出了门——那位正想请她参谋着挑一件绣花马甲。
 
 安东尼爵士回到他的报纸上，直到一个含笑的嗓音响起，才再度抬头：「哦，他找加利亚诺（Galliano）上课去啦！贝尔福特咬定要用剑，伦斯利嘛，自然巴不得用手枪。」
 

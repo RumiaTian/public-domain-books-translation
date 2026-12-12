@@ -75,6 +75,7 @@ The wind whipped the muted words away and Mr. Chambers grumbled to himself. Anot
 But he pushed speculation away, sniffed the clean, crisp air again, looked at the familiar things that materialized out of the late autumn darkness as he walked along. For there was nothing﻿ ﻿… absolutely nothing in the world﻿ ﻿… that he would let upset him. That was a tenet he had laid down twenty years ago.
 
 ===Chinese===
+
 街那头一台收音机正哇哇作响，它播报的内容有零碎几缕飘进钱伯斯先生的耳朵。
 
 「……仍在发生……帝国大厦消失……凭空……著名科学家埃德蒙·哈考特博士（Dr. Edmund Harcourt）。……」
@@ -82,8 +83,6 @@ But he pushed speculation away, sniffed the clean, crisp air again, looked at th
 风把这些含混的字句刮跑了，钱伯斯先生暗自嘀咕。多半又是那种稀奇古怪的广播剧。他记得多年前也有过一出，演的是火星人的事。还有哈考特！哈考特跟这有什么相干？他可是当年嘲笑过钱伯斯先生那本书的人之一。
 
 可他把这些猜想推开了，又嗅了嗅干净爽利的空气，望着他一路走来时从深秋的黑暗中显现出来的那些熟悉之物。因为这世上没有任何事情……绝对没有任何事情……能让他心烦。这是他二十年前就立下的一条戒律。
-
----
 
 ===Original===
 
@@ -96,7 +95,8 @@ One of the men half started forward as if to speak to him, but then stepped back
 Back at his own front door he stopped and as he had done a thousand times before drew forth the heavy gold watch from his pocket.
 
 ===Chinese===
-橡树街和林肯街拐角的药房前围着一群男人，正激动地谈论着。钱伯斯先生听到几句激愤的话：「到处都在发生。……你觉得那是什么。……科学家们没法解释。……」
+
+橡树街和林肯街拐角的药房前围着一群男人，正激动地谈论着。钱伯斯先生听到几句激动的话语：「到处都在发生。……你觉得那是什么。……科学家们没法解释。……」
 
 可钱伯斯先生一走近，他们便陷入一种似乎是难为情的沉默，看着他走过。他这一边呢，也没给他们任何认得的神色。多年来一直如此，自从人们认定他不愿与人交谈之后。
 
@@ -197,13 +197,12 @@ In another dream he was pursued by a horror which he could neither see nor hear,
 Then again the terror descended on him, a black, unimagined thing and he tried to scream and couldn’t. He opened his mouth and strained his vocal cords and filled his lungs to bursting with the urge to shriek﻿ ﻿… but not a sound came from his lips.
 
 ===Chinese===
+
 等他终于睡着，便一头栽进一连串骇人的梦。他先梦见自己是汪洋中一座小岛上的落难者，岛四周的海水里密密麻麻全是巨大的毒海蛇……水蛇（hydrophinnae）……而那些蛇正在一口一口吞食着这座岛。
 
 在另一个梦里，他被一种既看不见也听不见、只能想象的恐怖追逐。他拼命想逃，却始终停在原地。双腿疯狂地迈动，像活塞一样一起一落，却寸步难行。就像在一台踏车上奔跑。
 
 接着恐怖又一次压下来，一种黑色的、无法想象的东西，他想尖叫，却叫不出。他张开嘴，绷紧声带，憋得肺都要炸开，只想嘶喊出来……可唇间没有发出一点声音。
-
----
 
 ===Original===
 
@@ -266,6 +265,7 @@ A deathly silence had fallen, a silence still measured by the pendulum clock. An
 There was something back of this, Mr. Chambers told himself. Something that reached far back into one corner of his brain and demanded recognition. Something tied up with the fragments of talk he had heard on the drugstore corner, bits of news broadcasts he had heard as he walked along the street, the shrieking of the newsboy calling his papers. Something to do with the happenings in the world from which he had excluded himself.
 
 ===Chinese===
+
 他拖着两条死了一般的腿，踉踉跄跄地走回家。他砰地关上门，锁好，摇摇晃晃地挪到角落里他的椅子上。
 
 这是怎么回事？这意味着什么？一条铺好的街，连同房屋、树木和楼房，凭着什么匪夷所思的妖术被摄走了，它占过的空间还被严丝合缝地合上了？
@@ -277,8 +277,6 @@ There was something back of this, Mr. Chambers told himself. Something that reac
 死一般的寂静落了下来，仍旧由那座摆钟计量着的寂静。可这寂静里有一种他从未感觉过的不同调子。不是家常的、安适的寂静……而是一种暗示着空无与虚无的寂静。
 
 这背后有文章，钱伯斯先生对自己说。某个东西深深探进他脑中的一角，要求被他承认。某个东西，与他在药房拐角听到的只言片语、沿街走路时听到的零碎新闻广播、报童叫卖报纸的尖啸连在一起。某个与他拒之门外的那个世界正发生之事有关的东西。
-
----
 
 ===Original===
 
@@ -295,13 +293,14 @@ Mr. Chambers got to his feet, strode to the door, opened it and looked out.
 Moonlight tesselated the street in black and silver, etching the chimneys and trees against a silvered sky.
 
 ===Chinese===
+
 现在他把这些都回想起来，反复咀嚼着他偷听到的谈话里那个中心话题：战争与瘟疫。种种迹象表明，欧洲和亚洲几乎被扫荡得人烟断绝，瘟疫肆虐着非洲，又出现在南美洲，而美国正拼命设法阻止它越境传入。
 
 千百万人在欧洲、亚洲、非洲和南美洲死去。或许有上十亿。
 
 而这些骇人的数字，不知怎么，似乎和他自己的经历连在一起。某样东西，在某处，在他前半生的某一部分里，似乎藏着解释。可他怎么想，那颗昏乱的脑子也找不出答案。
 
-摆钟缓缓敲响，和往常一样，每逢隔一次报时，便震得壁炉台上的白镴花瓶嗡嗡共鸣。
+摆钟缓缓敲响，每逢隔次报时，照例震得壁炉台上的白镴花瓶嗡嗡共鸣。
 
 钱伯斯先生站起身，大步走到门口，拉开门向外望去。
 
@@ -360,6 +359,7 @@ But the tree was there﻿ ﻿… shadowy, indistinct in the gray, with a few w
 The tree was there now. But it hadn’t been when he first had looked. Mr. Chambers was sure of that.
 
 ===Chinese===
+
 窗外的光慢慢亮起来。钱伯斯先生溜下床，慢慢走到窗前，地板的寒气咬着他的光脚。他逼着自己往外看。
 
 窗外什么都没有。没有影子。像是有雾的样子。可再浓的雾，也遮不住那棵紧贴着房子生长的苹果树啊。
@@ -367,8 +367,6 @@ The tree was there now. But it hadn’t been when he first had looked. Mr. Chamb
 可树在那儿……灰蒙蒙的，影影绰绰，枝头还挂着几只干瘪的苹果，几片蜷缩的叶子恋着母枝不肯落下。
 
 现在树是在那儿。可他第一次望出去的时候，它并不在。这一点钱伯斯先生确信不疑。
-
----
 
 ===Original===
 
@@ -455,13 +453,12 @@ He stood astounded beside the bookcase, his eyes staring unseeing into the fire 
 A tumultuous idea hammered at him. Men had died by the millions all over the world. Where there had been thousands of minds there now were one or two. A feeble force to hold the form of matter intact.
 
 ===Chinese===
+
 他呆立在书柜旁，双眼茫然地瞪着炉膛里的火。
 
 写这话的正是*他*自己。正因为这些话，他被骂作异端，被迫辞去大学的职位，被迫过起这种隐士的生活。
 
 一个喧腾的念头锤打着他。全世界的人已数以百万计地死去。原本有千万颗心灵的地方，如今只剩下一两颗。靠这样微弱的力量，如何撑得住物质的形态完好无损。
-
----
 
 ===Original===
 
@@ -539,6 +536,7 @@ Thousands of eyes glaring down with but a single purpose.
 And as he continued to look, something else seemed to take form above that wall. A design this time, that swirled and writhed in the ribbons of radiance and rapidly coalesced into strange geometric features, without definite line or detail. A colossal face, a face of indescribable power and evil, it was, staring down with malevolent composure.
 
 ===Chinese===
+
 一座巨城衬在渐暗的天空下，朦胧而模糊，却带着立体的轮廓。那是一座奇诡之城：立方穹顶、尖塔、空中飞桥、飞扶壁。隧道般的街道，两侧排列着闪亮的金属坡道和跑道，无穷无尽地延伸向消隐点。一道道巨大的多彩光柱，在城的高处之上探出巨大的光带与椭圆。
 
 而在更远处，像最后一道背景幕，矗立着一堵庞大的墙。正是从那堵墙……从它雉堞累累的城垛与炮台上，钱伯斯先生感觉到有眼睛正在窥视他。
@@ -546,8 +544,6 @@ And as he continued to look, something else seemed to take form above that wall.
 千万只眼睛向下瞪视，只有一个意图。
 
 而随着他继续看，别的东西似乎又在墙的上方成形了。这一次是一个图形，在一条条光辉中盘旋扭动，迅速凝成一副怪异的几何形貌，没有明确的线条与细部。那是一张巨大的脸，一张透着难以言喻的力量与邪恶的脸，正怀着恶意的镇定向下凝视。
-
----
 
 ===Original===
 
@@ -587,6 +583,7 @@ But this room was his. He alone had furnished it. He alone, since he had first p
 This room would stay. It must stay on﻿ ﻿… it must.﻿ ﻿…
 
 ===Chinese===
+
 一切都原封不动。摆钟用它从容的滴答计量着寂静；它蓦地敲响，花瓶照例嗡嗡地共鸣起来。
 
 这是他的房间，他想。房间会沾染住在里面那个人的性情，变成他的一部分。这是他的世界，他私有的世界，正因如此，它会是最晚消失的一个。
@@ -597,7 +594,7 @@ This room would stay. It must stay on﻿ ﻿… it must.﻿ ﻿…
 
 可这个房间是他的。只有他一人布置了它。自他最初规划这座房子的建造以来，只有他一人住在这里。
 
-这个房间会留下。它一定撑下去……一定。……
+这个房间会留下。它一定会撑下去……一定。……
 
 ===Original===
 
@@ -713,6 +710,7 @@ These were the walls and floors and prints and lamps that had soaked up his will
 He looked out the window into a blank world. His neighbors’ houses already were gone. They had not lived with them as he had lived with this room. Their interests had been divided, thinly spread; their thoughts had not been concentrated as his upon an area four blocks by three, or a room fourteen by twelve.
 
 ===Chinese===
+
 街道没有了。房子的其余部分没有了。这个房间还维持着形态。
 
 这个房间，他知道，会支撑得最久。等房间的其余部分都消失了，这个摆着他心爱椅子的角落还会留着。因为这是他生活了二十年的地方。卧室是用来睡的，厨房是用来吃的。这个房间是用来活的。这是他最后的阵地。
@@ -720,8 +718,6 @@ He looked out the window into a blank world. His neighbors’ houses already wer
 正是这些墙壁、地板、版画和灯，浸透了他的意志，才成了墙壁、版画和灯。
 
 他望向窗外那个空茫的世界。邻居们的房子早已消失了。他们不曾像他住在这个房间里那样与它们相依而居。他们的兴趣分散而稀薄；他们的思想不像他那样，凝注在四乘三个街区的一小片地上，或一间十四乘十二英尺的房间里。
-
----
 
 ===Original===
 

@@ -170,6 +170,6 @@ And I took my departure. My blood rejoiced, with a strange fervor, in the summer
 ===Chinese===
 她说自然拦不住，只是不许我犯傻。
 
-「因此之故，」我道，「朱丽叶必将被我永志不忘。」我微笑着挥了挥手。「再会了，卡普莱特小姐（Signorina Capulet），」我说。
+「因此之故，」我道，「朱丽叶必将被我永志不忘。」我微笑着挥了挥手。「再会了，凯普莱特小姐（Signorina Capulet），」我说。
 
 于是我便动身离去。我的血液在这夏夜的月色里，怀着一种奇异的狂热欢欣鼓舞。活着，真好。

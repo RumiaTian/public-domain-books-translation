@@ -58,7 +58,7 @@ So did I, for that matter, and I didn’t have salary and expense account from a
 “So am I,” Murell said. “I want to get some kind of office opened, and get into business. What time will the *Cape Canaveral* be getting in? I want a big cargo, for the first time.”
 
 ===Chinese===
-「你们才不是什么客人，」乔·基维尔森（Joe Kivelson）驳道。「上船的时候兴许是客人，可如今你们俩都算船上的人了。我从没见过比沃尔特（Walt）那一炮更漂亮的猎怪射击——像剁砧板上的鸡头似的，一下就把那家伙的脑袋削了下来——宰割全程的报道，他也干得漂亮极了。而要不是穆雷尔把小艇操持得那么利落，这些活儿他一样也干不成，那可不是桩轻省差事。」
+「你们才不是什么客人，」乔·基维尔森（Joe Kivelson）驳道。「上船的时候兴许是客人，可如今你们俩都算船上的人了。我从没见过比沃尔特（Walt）那一炮更漂亮的猎怪射击——像剁砧板上的鸡头似的，一下就把那家伙的脑袋削了下来——宰割全程的掩护，他也干得漂亮极了。而要不是穆雷尔把小艇操持得那么利落，这些活儿他一样也干不成，那可不是桩轻省差事。」
 
 「这个嘛，等回了港再谈，」我说。「我们这就直接打道回府，还是再试着猎一头？」
 

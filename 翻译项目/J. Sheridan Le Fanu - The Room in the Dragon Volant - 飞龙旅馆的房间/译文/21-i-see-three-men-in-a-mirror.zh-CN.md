@@ -44,11 +44,12 @@ The innkeeper met me in the hall, to ask whether I should want a vehicle to Pari
 St. Clair took his leave, wishing me all happiness and no doubt promising himself some little amusement with my money. With my candle in my hand, I hastened upstairs. It wanted now but five minutes to the appointed time. I do not think there is anything of the coward in my nature; but I confess, as the crisis approached, I felt something of the suspense and awe of a soldier going into action. Would I have receded? Not for all this earth could offer.
 
 ===Chinese===
+
 回到房里，我唤来圣克莱尔。我对他说了与对店主所说几乎相同的一套话。我给了他五十英镑，吩咐他该花在自己身上的尽管花，并代付我到回来为止的房钱。然后我匆匆吃了顿简便的晚饭。我的目光不时落在壁炉架上那座神情肃穆的老钟上——在这桩伤天害理的冒险里，它是唯一与我共守约会的东西。天色也成全我的图谋，一片云海把万物都罩暗了。
 
 店主在大厅里迎住我，问我要不要雇车去巴黎？这个问题我早有准备，立刻答道：我打算步行到凡尔赛，在那里搭车。我唤来圣克莱尔。
 
-"去吧，"我说，"同你的朋友们喝瓶酒去。我要什么自会叫你；眼下，这是我房间的钥匙；我要写几封信，所以至少半个钟头之内，别让任何人来打搅我。半个钟头之后，你多半会发现我已经动身去凡尔赛了；你要是发现我不在房里，就这么认定好了；你把一切照管起来，把门锁上，明白吗？"
+「去吧，」我说，「同你的朋友们喝瓶酒去。我要什么自会叫你；眼下，这是我房间的钥匙；我要写几封信，所以至少半个钟头之内，别让任何人来打搅我。半个钟头之后，你多半会发现我已经动身去凡尔赛了；你要是发现我不在房里，就这么认定好了；你把一切照管起来，把门锁上，明白吗？」
 
 圣克莱尔告退了，祝愿我万事如意，无疑也盘算着拿我的钱给自己寻点小小的乐趣。我手执蜡烛，赶紧上楼。此刻离约定时间只差五分钟了。我不认为自己天性里有半点怯懦；但我承认，随着关键时刻临近，我尝到了几分士兵临阵时的紧张与肃然。我会退缩吗？把全世界能给的都给我，也不会。
 

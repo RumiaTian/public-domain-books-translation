@@ -372,7 +372,7 @@ At a quarter-past nine Carlin arrived and was shown upstairs by the butler, who 
 ===Chinese===
 那天晚上别处发生的事，最好用证人席上的平实话来讲。同里德先生晤谈后，塞林顿勋爵带着一身发热的重感冒回了家；据其秘书证言，他本有意推迟与侄子约定的那次会面。电话打到了卡林先生的旅馆，人却不在。到九点为止，勋爵一直在料理他那一摊子慈善事业的事务，拉萨德先生在旁伺候。塞林顿勋爵在一间小书房里办公，书房由他的卧室开出。
 
-九点一刻，卡林到了，由管家引上楼去；这位管家后来证称，听见楼上有怒气冲冲的说话声。九点钟声敲响时，卡林先生下楼，被送出门；几分钟后，铃声响起来，唤塞林顿勋爵的贴身男仆上楼，伺候主人就寝。
+九点一刻，卡林到了，由管家引上楼去；这位管家后来证称，听见楼上有怒气冲冲的说话声。九点半钟声敲响时，卡林先生下楼，被送出门；几分钟后，铃声响起来，唤塞林顿勋爵的贴身男仆上楼，伺候主人就寝。
 
 ===Original===
 At half-past seven the next morning, the valet, who slept in an adjoining apartment, went into his master’s room to take him a cup of tea. He found his employer lying face downward on the floor; he was dead, and had been dead for some hours. There was no sign of wounds, and at first glance it looked as though this man of sixty had collapsed in the night. But there were circumstances which pointed to some unusual happening. In Lord Sellington’s bedroom was a small steel wall-safe, and the first thing the valet noticed was that this was open, papers were lying on the floor, and that in the grate was a heap of paper which, except for one corner, was entirely burnt.
@@ -544,7 +544,7 @@ Mr. Reeder pursed his lips and his melancholy face grew longer.
 
 里德先生点点头。
 
-“塞林顿烧遗嘱的时候，毒性可能已经发作了；他连那四张票据也一并烧了——那是卡林伪造的，一直被老人攥在手里，当威胁他的把柄。卡林也许已经知道伯父死了；我们下车的时候，他干真万确认出了探长，自以为伪造票据的逮捕临头，便开枪自尽了。”
+“塞林顿烧遗嘱的时候，毒性可能已经发作了；他连那四张票据也一并烧了——那是卡林伪造的，一直被老人攥在手里，当威胁他的把柄。卡林也许已经知道伯父死了；我们下车的时候，他千真万确认出了探长，自以为伪造票据的逮捕临头，便开枪自尽了。”
 
 里德先生抿起嘴唇，那张忧郁的脸拉得更长了。
 

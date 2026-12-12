@@ -14,7 +14,7 @@ So he resigned himself to a brooding, astringent day when he woke up one morning
 
 可裁定者又不总是天气。有时他刚睁开眼，当天选定的同伴就已守在他身旁，而他对可见世界领会的，还不比那天花板的白色空茫和那几处熟悉的斑渍更多——它们到这时已经是他头脑的一部分了。当天的同伴他并不总是欢迎，尤其当那看不见的魂灵不过把他自己性情的色彩复读一遍、还加深几度的时候——正是为了逃离这色彩，他才那么乐于追随一种更明亮、更虎虎有生气的气质吹响的号角与凯歌。可他已经明白，想改写当天的命数，几乎是无用的。他固然能够轻而易举地、机械地把那一大群有福的人——那些能把他自己永远说不出的东西替他唱出来的人——唤许多个到心里来；可他听得见的，在他深心的核心里真正听得见的，只有那钦定的一个声音。
 
-于是，一天早晨他醒来，眼睛还没睁开，就听见——他便认了命，听凭这一天是个阴郁、苦涩的日子。
+于是，一天早晨他醒来，眼睛还没睁开，便认了命，听凭这一天是个阴郁、苦涩的日子，因为他听见：
 
 ===Original===
 
@@ -88,8 +88,6 @@ But he knew that he did not really believe this clean, trenchant ruthlessness, a
 
 可他知道，这套干净利落、刀刀见血的狠话，他自己并不真信；他把自己臭骂了一顿，骂的是那股他怎么也杀不死的、哭哭啼啼的多愁善感。
 
----
-
 ===Original===
 
 Then Stephen turned over and opened his eyes. Why, there was Father up and dressed already! He scrambled hastily to his knees, “You didn’t lace your shoes, did you?” he cried roughly and threateningly. That was a service to Father which he had taken for his very own. He would have killed Henry or Helen if they had dared to do it.
@@ -114,7 +112,7 @@ Father usually read aloud to them on such evenings, and they wouldn’t have mis
 
 ===Chinese===
 
-那天晚上，是伊万杰琳（Evangeline）接连第二天一吃过晚饭就上床了。她说她正设法靠加倍的睡眠和一剂剂奎宁，把一场流感压下去。母亲不在的时候，莱斯特和孩子们就不打惠斯特牌（whist）——不管是她累了、早早上床的晚上，还是她留在楼下商店里盘货、同威灵先生和太太（Mr. and Mrs. Willing）一道料理新到货品的晚上。惠斯特牌是同母亲连在一起的；她常对他们说，她不在的晚上不必白白虚度，还说她甚至乐意换换花样，拿个明手凑一局；可只要她不在场，他们从不把牌拿出来。
+那天晚上，是伊万杰琳（Evangeline）接连第二天一吃过晚饭就上床了。她说她正设法靠加倍的睡眠和一剂剂奎宁，把一场流感压下去。母亲不在的时候，莱斯特和孩子们就不打惠斯特牌（whist）——不管是她累了、早早上床的晚上，还是她留在楼下商店里盘货、同威灵先生和太太（Mr. and Mrs. Willing）一道料理新到货品的晚上。惠斯特牌是同母亲连在一起的；她常对他们说，她不在的晚上不必白白虚度，还说他们换换花样，拿个明手凑一局也会玩得开心；可只要她不在场，他们从不把牌拿出来。
 
 这样的晚上，父亲照例念书给他们听，这份乐趣他们拿什么都不肯换。那天晚上他念的是一个押韵的滑稽故事，讲一个农夫，一个冬夜里从自家谷仓边上被大风刮跑，提着一盏乱晃的风灯，一路出溜下两英里的山坡，才收得住脚。这是他们顶顶喜欢的一篇，每听一回，笑得比一回更凶。
 
@@ -234,8 +232,6 @@ Helen went to sleep that night, still feeling the great hug Father had given her
 
 那天夜里海伦入睡时，还感到父亲给她的那一个紧紧的拥抱。她从没觉得父亲这样爱过她。
 
----
-
 ===Original===
 
 Downstairs before he went to bed her father, turning over the pages of a book, was reading,
@@ -276,8 +272,6 @@ It caught in an instant. It flared up like guncotton, all over its surface. It c
 
 它一下子就着了。整幅布面腾地烧起来，像火棉一样。它一路坠下来……朝斯蒂芬那毫无知觉、仰着的脸可怕地坠下来……火焰落在那嫩肉上！
 
----
-
 ===Original===
 
 Stephen’s father found himself standing by the bed, snatching the curtain to one side, crushing out the flames between his hands. His wheel chair still stood by the open door.
@@ -289,8 +283,6 @@ The draught between the two open windows now blew out the candle abruptly. In th
 斯蒂芬的父亲发觉自己正站在床边，一把将窗帘拽向一旁，两只手把火攥灭。他的轮椅还停在那扇敞开的门边。
 
 两扇敞窗之间的穿堂风，这时猛地把蜡烛吹灭了。黑暗里，那扇门砰的一声巨响，关上了。
-
----
 
 ===Original===
 
@@ -348,8 +340,6 @@ Well, what was he to do, now that he knew he could get well?
 
 那么，既然知道了自己好得了，他该怎么办？
 
----
-
 ===Original===
 
 He knew beforehand that there was nothing he could do. Life had once more cast him out from the organization of things.
@@ -369,8 +359,6 @@ And Eva.﻿ ﻿… He gave a deep groan as he thought of Eva﻿—Eva who love
 他想起亨利同他的小狗蹦跳奔跑的样子，两个一路雀跃，抖落四射的青春的光芒。他又想起亨利躺在床上的样子，在旧生活的最后一个傍晚——白得吓人，缩作一团，被抽干了生气，正是他们全家从前都以为亨利命里逃不掉的那种光景。
 
 还有伊娃（Eva）……他一想到伊娃，就发出一声深深的呻吟——伊娃爱着他恨的那份活计，老老实实按世界标给它的那副一本正经的荒唐价钱，把它照单全收——再把那只高飞的强隼重新关回谷仓院子，眼睁睁看她发怒、委顿，撕她自己的心，也撕孩子们的心！
-
----
 
 ===Original===
 
@@ -408,8 +396,6 @@ Presently he struggled up to the air again and looked about him. There must be s
 
 过了一会儿，他又挣扎着浮上水面，四下张望。总得有一条出路。除了废物，谁都能想出个法子，把一家人全救下来。他必须什么都想到，一样不漏；必须按部就班，把所有的可能挨个儿巡一遍。他不能这样歇斯底里地失了方寸。他必须做个男子汉，驾驭住处境。
 
----
-
 ===Original===
 
 Would it be possible for both of them to work, he and Eva? Other parents did sometimes. The idea was that with the extra money you made you hired somebody to take care of the children. If before his accident anyone had dreamed of Eva’s natural gift for business, he would have thought the plan an excellent one. But it was only since his accident that he had had the faintest conception of what “caring for the children” might mean. Now, now that he had lived with the children, now that he had seen how it took all of his attention to make even a beginning of understanding them, how it took all of his intelligence and love to try to give them what they needed, spiritually and mentally﻿ ﻿… no!
@@ -434,7 +420,7 @@ And he did have bread for them. He did not pretend he had not. He had found that
 
 好吧，兴许不会是安德森太太。那就让他想想能想到的顶好的人吧。也许是一个好脾气的年轻家务女工，待孩子们和气，纵容，温柔。他想起自己把全部注意力弯向孩子们的那一个个漫长的钟头，为了懂得他们，看清他们是哪一样的孩子，想清楚他们此刻最需要什么——不是好脾气和纵容顺口给的那些过眼的小快活，而是给他们最深处的真粮食。他想起自己怎样把同他们一个钟头又一个钟头的贴身相处，当作望进他们头脑和心里的门径；怎样把同他们一起干活，当作科学家经营一座试验站，积累数据，好给他的智力去排比整理，使他的决定不光有爱，还公正而有远见。他想起自己怎样在琐碎机械活计带来的那种有福的心神闲暇里，翻来覆去琢磨这些数据，照着某样新到手的凭据想一遍、再想一遍——那个好脾气的、雇来的年轻姑娘如今在哪儿呢，随她多么纵容、多么温柔？“你没法*雇*个人来给你的孩子当爹娘！”他又想了一遍，激愤地。孩子生到世上，是问你要饼来的。你若递给他们一块石头，那块石头倒不如拴在你颈项上，连你一同沉进海里，于你还好些。
 
-伊娃没有饼给他们——在这个末日大审的时辰，他看清了这一点，也不再装作没看清。伊娃能给他们炽烈的爱和一片赤诚，却既没有耐心，也没有理解。世上再没有一样牺牲，是她不肯欢欢喜喜为孩子做出来的——只有一样除外：同他们一起生活。这个他们试过了，试了可怕的十四年，也尝够了它带来的一切。那句志得意满、从来无人质疑的通则——“母亲天生是持家的人”——在他们这一案里，成了怎样一辆扎格纳特神车（juggernaut）啊！可怜的伊娃，被那车信徒们的鼓噪灌了迷魂汤，把自己投到它碾压的车轮底下——还把孩子们也一同拽了进去。这并不是因为伊娃没有竭尽全力。她差一点儿把自己累死。可她就像一个有天分的数学家，被人派去画一张画。
+伊娃没有饼给他们——在这个末日大审的时辰，他看清了这一点，也不再装作没看清。伊娃能给他们炽烈的爱和一片赤诚，却既没有耐心，也没有理解。世上再没有一样牺牲，是她不肯欢欢喜喜为孩子做出来的——只有一样除外：同他们一起生活。这个他们试过了，试了可怕的十四年，也尝够了它带来的一切。那句志得意满、从来无人质疑的通则——“母亲天生是当家人”——在他们这一案里，成了怎样一辆扎格纳特神车（juggernaut）啊！可怜的伊娃，被那车信徒们的鼓噪灌了迷魂汤，把自己投到它碾压的车轮底下——还把孩子们也一同拽了进去。这并不是因为伊娃没有竭尽全力。她差一点儿把自己累死。可她就像一个有天分的数学家，被人派去画一张画。
 
 而他，是有饼给他们的。他不装作没有。他已经发现，自己手里握着一些奇迹的饼，越是分出去，越变越大。打未经世事的青年时代以来头一遭，莱斯特对自己起了片刻的自豪，为他做成的一件事感到满意。他想起亨利，正常，康健，像一株茁壮的幼树苗那样生长。他想起海伦，像一棵许下丰收的小果树，绽开喷香的花；想起斯蒂芬，像一个强健的男子汉那样生长，有主意，有干劲，为自己的力气欢喜，还知道爱，是的，爱。斯蒂芬待他多好啊！就是那天早晨替他系鞋带的时候，那一副仰起脸来、把守护的忠心都化开了的眼神！
 
@@ -454,7 +440,7 @@ He knew this was impossible. The instant he tried to consider it, he knew it was
 > “父亲，父亲，你要到哪里去？
 > 哦，别走那么快！”
 
-好吧，还有一条简单明了的可能，一件自然的、正当的、人该做的事……他可以继续待在家里，把这个家撑起来——既然家里需要一个持家的人。
+好吧，还有一条简单明了的可能，一件自然的、正当的、人该做的事……他可以继续待在家里，把这个家撑起来——既然家里需要一个当家人。
 
 他知道这不可能。他刚试着去考虑它，就知道它同赤手空拳把一座山从路上推走一样不可能。他知道，从开天辟地起，一切就都布置好了，专叫这件事办不成。整个社会的每一个单元都会加入进来，合力叫它办不成——从妇女公会（Ladies' Guild）到公立学堂的孩子们。他若去杀人，去抢一家银行，都比把自己的智力交到最需要它的地方——他自己的家里、他自己的孩子们身上——来得容易。
 
@@ -530,8 +516,6 @@ At this he caught a passing glimpse far below the surface. He knew that it was n
 
 想到这里，他向水面底下的深处，瞥见了一闪而过的东西。他知道他将惹起的，不只是轻蔑，还有疑忌和惊惶。有一瞬间他懂了：这“传统”为什么容不得对它应得的敬意有半点冒犯，为什么宁可把他和他一家撕成一千块，也不肯容许对它的标准有一样偏差。那是因为，他转过的这个念头，触犯了神圣财物的威望。一个四肢健全的印第安勇士，居然想去指点年轻的人类，怎样不靠大宗的物质财物，就能造出丰厚、深邃、快乐的人生——这不止有失他的身份，这简直是动摇了对财物应有的全心全意的崇拜。这是异端。必须不惜一切代价扑灭。莱斯特听见了那个从无人疑心、从无人质疑的“传统”那威胁的低吼——它惊异竟有人胆敢哪怕只是起意碰它一碰。而他也知道了：自己不是那种站出来、招架这根大棒和这声低吼的男子汉。
 
----
-
 ===Original===
 
 He had thought he had experienced all the possible ways in which a man can feel contempt for himself. But there was another depth before him. For﻿—he might as well have the poor merit of being honest about it, and not hide behind Eva and the children﻿—he knew that he could stand that “oh﻿ ﻿…” as little as they, that he would turn feebly sour and bitter under it, as he had before, and blame other people for what was his own lack of endurance.
@@ -556,8 +540,6 @@ That was the kind of miserable cur he was. And now he knew it. He wiped the swea
 
 他就是这么一条可怜的癞皮狗。如今他知道了。他抹去脸上的汗，咬紧牙关，免得牙齿打颤。
 
----
-
 ===Original===
 
 They were chattering like those of a man cast adrift in a boat with only a broken paddle between him and the roaring leap of a cataract. The roaring was louder and louder in his ears as he felt himself helplessly drifting towards the drop. He had not been willing to look at it, had kept his eyes on the shores which he had tried so vainly to reach, struggling pitifully with his poor broken tool.
@@ -577,8 +559,6 @@ There was nothing but a formless horror of yelling whirlpools, which sucked him 
 这个念头带着他，猛地滑过了深渊边上那道邪恶的、发亮的曲线……他在坠落……坠落……
 
 什么都没有了，只剩一片无形无状的、嚎叫的漩涡的恐怖，把他吸了下去……
-
----
 
 ===Original===
 
@@ -604,8 +584,6 @@ It was not fast he would be walking. Or at all.
 
 他要走的路，快是谈不上的。走，也是谈不上的。
 
----
-
 ===Original===
 
 A robin chirped sleepily in the maple. It would soon be day. Lester got up, shuffled over to his wheel chair and sat down in it.
@@ -613,8 +591,6 @@ A robin chirped sleepily in the maple. It would soon be day. Lester got up, shuf
 ===Chinese===
 
 枫树上一只知更鸟睡意未消地啁啾了一声。天快亮了。莱斯特起身，趿拉着挪到轮椅跟前，坐了进去。
-
----
 
 ===Original===
 

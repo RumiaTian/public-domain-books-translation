@@ -8,7 +8,7 @@ The number of stupid people who at this time stalked the streets unchecked was p
 ===Chinese===
 有位哲人曾指出：在某些时期，会有许许多多的蠢人手里攥着大把愚蠢的钱。这种可以名之为「泛滥」的状况，随后会被另一种名为「恐慌」的状况所接替。
 
-这个时期，在街头大摇大摆地晃来晃去的蠢人，数目之巨，堪称奇观。安南代尔便是其中之一。他名下的并非寒酸的年入两万五千，而是五万，此外还有更多要来。这虽然差强人意，却算不上显赫——「显赫」一词是按普莱斯太太的用法而言。但总算足以把他从她先前所归的那一栏「穷光蛋动物园」里挪出来。这一点既已确凿，普莱斯太太便把其余的异议揣进口袋，让了步。纳拉甘西特那几场风波之后，整整两个月，她出席了女儿与他的婚礼。不久，安南代尔在格拉默西公园（Gramercy Park）租下一幢宅子。
+这个时期，在街头大摇大摆地晃来晃去的蠢人，数目之巨，堪称奇观。安南代尔便是其中之一。他名下的并非寒酸的年入两万五千，而是五万，此外还有更多要来。这虽然差强人意，却算不上显赫——「显赫」一词是按普莱斯太太的用法而言。但总算足以把他从她先前所归的那一栏「穷光蛋动物园」里挪出来。这一点既已确凿，普莱斯太太便把其余的异议揣进口袋，让了步。纳拉甘西特那几场风波之后，整整两个月，她出席了女儿与他的婚礼。不久，安南代尔在格拉默西公园租下一幢宅子。
 
 ===Original===
 This house, leased fully furnished from November to June, Fanny selected. She liked the neighborhood. Annandale, whose bachelor quarters had, of course, been given up, liked it too. It was convenient. He had got an idea that he ought to have something to do. The something which he hit on consisted in going downtown every day and standing, in a broker’s office, over a ticker. Such were the quantities of stupid money afloat that the ticker was very loquacious. It talked and talked, generally in jumps. As it jumped Annandale bought. As it continued to jump, he made. Whereupon he regarded himself as a born financier. It was an illusion which that year very many men shared.
@@ -18,7 +18,7 @@ But the illusion was agreeable to him. It was equally so to Fanny. It took him o
 ===Chinese===
 这幢宅子，从十一月到六月连家具一并出租，是范妮挑的。她喜欢这一带。安南代尔——他单身时的住所自然早已退了——也喜欢这一带。这里方便。他起了一个念头，觉得自己该有点正经事做。他所想到的那桩正经事，便是每日下城去，在一家经纪人事务所里，站在一台股票行情机（ticker）前。其时市面上愚蠢的钱泛滥成灾，那台行情机叽叽呱呱说个不停。它说着说着，通常一蹦一跳地往上蹿。它一蹿，安南代尔便买进。它再蹿，他便赚了。于是他便把自己看成一个天生的金融家。这一年，抱同样幻觉的人多得很。
 
-可这幻觉于他是惬意的。于范妮也一样。它把他支开了，还催生出种种美梦。他谈起四马大马车（drag），谈起游艇。靠年入五万，这些是办不到的。可安南代尔既认定自己是天生的金融家，便也认定它们化作现实之日为时不远。在此期间，范妮则坐在自家马车里，向阿内特（Annette）、朱丽叶特（Juliette）以及其余那些店家，随心所欲地发号施令。
+可这幻觉于他是惬意的。于范妮也一样。它把他支开了，还催生出种种美梦。他谈起四马大马车（drag），谈起游艇。靠年入五万，这些是办不到的。可安南代尔既认定自己是天生的金融家，便也认定它们化作现实之日为时不远。在此期间，范妮则坐在自家马车里，向阿内特、朱丽叶特以及其余那些店家，随心所欲地发号施令。
 
 ===Original===
 It was in this carriage that Marie had seen her with Loftus. Others also saw her. Fanny being a little more than a bride and Loftus a good deal more than a beau, the spectacle caused comment. There were, though, other things that the future had in charge which were to cause more. But among those who beheld the particular spectacle was Fanny’s husband.

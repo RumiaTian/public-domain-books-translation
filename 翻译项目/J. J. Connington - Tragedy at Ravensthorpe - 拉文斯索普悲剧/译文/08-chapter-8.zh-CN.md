@@ -32,7 +32,7 @@ He shifted the switch of his telephone and spoke again.
 
 他扳过电话的切换开关，又开口说话。
 
-“阿玛代尔探长这会儿在吗？”他问接电话的警士。“告诉他我要他立刻到我房间里来一趟。”
+“阿玛代尔探长这会儿在吗？”他问接电话的警员。“告诉他我要他立刻到我房间里来一趟。”
 
 ===Original===
 While waiting for Armadale, Sir Clinton had a few moments in which to consider the information he had just received.
@@ -49,7 +49,7 @@ His cogitation was interrupted by the entry of Armadale, and in a few words Sir 
 
 阿玛代尔进来，打断了他的沉思；克林顿爵士三言两语，把刚到手的新消息告诉了他。
 
-“咱们这就坐我的车过去，探长。请把要用的东西收拾齐备。别忘了那台大照相机。兴许用得着。还有咱们队里管照相的那位警士，最好也一同前来。”
+“咱们这就坐我的车过去，探长。请把要用的东西收拾齐备。别忘了那台大照相机。兴许用得着。还有咱们队里管照相的那位警员，最好也一同前来。”
 
 ===Original===
 Inspector Armadale wasted no time. In a very few minutes they were on the road. As he drove, Sir Clinton was silent; and Armadale’s attempt to extract further information from him was a complete failure.
@@ -83,7 +83,7 @@ A cursory glance showed Foss’s body lying in one of the bays formed by the sho
 
 “死透了，先生，”过了片刻他报告道。
 
-“警局法医很快就到，”克林顿爵士示意道。“人既已死了，验看尸身可以缓上一缓。我们回来之前，一切保持原样。叫那警士把尸体的位置拍摄下来，万一要用——虽然我看用不着。蔡斯沃特（Chacewater）小姐在哪儿？咱们最好先听听她这边的说法。然后再盘问那位男仆。”
+“警局法医很快就到，”克林顿爵士示意道。“人既已死了，验看尸身可以缓上一缓。我们回来之前，一切保持原样。叫那警员把尸体的位置拍摄下来，万一要用——虽然我看用不着。蔡斯沃特（Chacewater）小姐在哪儿？咱们最好先听听她这边的说法。然后再盘问那位男仆。”
 
 ===Original===
 Without being acutely sensitive to atmosphere, Michael Clifton could not help noticing a fresh characteristic which had come into the Chief Constable’s manner. This was not the Sir Clinton with whom he was acquainted: the old friend of the Chacewater family, with his faintly whimsical outlook on things. Instead, Michael was now confronted by the head of the police in the district, engaged in a piece of official work and carrying it through in a methodical fashion, as though nothing mattered but the end in view.
@@ -127,7 +127,7 @@ She broke off and seemed to be trying to remember the transitions of the convers
 ===Chinese===
 她停了下来，像是在努力回想谈话是怎么过渡的。克林顿爵士耐心等着；可到头来她显然想不起接下来的话头是怎么个来龙去脉了。
 
-“我想不起这话题是怎么提起的。无非是泛泛闲谈，说些我们家收藏的东西、福斯先生在别处见过的东西，可不知怎么，最后谈到了美杜莎徽章上。福斯先生跟莫里斯说，干他们这行，买下这些东西再转手给藏家，心里有多熬人——他自己何尝不想留下，只是财力不许。后来又带出一条：他历来经手的钱币勋章，都要拓一张拓片。我记得他还就此打了个小小的趣，说是他的『穷人收藏』还是什么的。具体的来龙去脉我忘了，反正是要么他请莫里斯让他再看一眼达·芬奇（Leonardo）那几枚徽章，要么是莫里斯主动提出，就让他当场拓几张。话是怎么提起的，我记不清了。当时我没太留神。”
+“我想不起这话题是怎么提起的。无非是泛泛闲谈，说些我们家收藏的东西、福斯先生在别处见过的东西，可不知怎么，最后谈到了美杜莎徽章上。福斯先生跟莫里斯说，干他们这行，买下这些东西再转手给藏家，心里有多熬人——他自己何尝不想留下，只是财力不许。后来又带出一条：他历来经手的钱币勋章，都要拓一张拓片。我记得他还就此打了个小小的趣，说是他的‘穷人收藏’还是什么的。具体的来龙去脉我忘了，反正是要么他请莫里斯让他再看一眼达·芬奇（Leonardo）那几枚徽章，要么是莫里斯主动提出，就让他当场拓几张。话是怎么提起的，我记不清了。当时我没太留神。”
 
 ===Original===
 She looked up to see if Sir Clinton showed any sign of annoyance at incomplete information; but his face betrayed neither dissatisfaction nor approval. Inspector Armadale, though following the evidence keenly and making frequent notes, seemed to think that very little of her information was to the point.
@@ -136,7 +136,7 @@ She looked up to see if Sir Clinton showed any sign of annoyance at incomplete i
 ===Chinese===
 她抬眼看看克林顿爵士，不知他会不会因为情况不全而露出不耐；可他脸上既无不满，也无嘉许。阿玛代尔探长虽热切地循着证词听，不时记上一笔，看神气却觉得她的话多半文不对题。
 
-“后来，”琼接着说，“我记得福斯先生从椅子上起身，说：『稍等片刻，我去把东西取来。』他就走了，把莫里斯和我撂在一处。我问：『他取什么去了？』莫里斯说：『拓徽章用的纸，还有他擦拓用的什么料，油膏还是什么的。』没几分钟，福斯先生回来了，手里拿着几张纸，还有一团黑色的东西。我倒有点想看看他怎么个拓法，就跟着他们去了博物馆。”
+“后来，”琼接着说，“我记得福斯先生从椅子上起身，说：‘稍等片刻，我去把东西取来。’他就走了，把莫里斯和我撂在一处。我问：‘他取什么去了？’莫里斯说：‘拓徽章用的纸，还有他擦拓用的什么料，油膏还是什么的。’没几分钟，福斯先生回来了，手里拿着几张纸，还有一团黑色的东西。我倒有点想看看他怎么个拓法，就跟着他们去了博物馆。”
 
 ===Original===
 “And then?” Sir Clinton prompted. As they were evidently coming near the moment of the murder in Joan’s narrative, it was clear that he wished to leave her no time to think of the crime itself.
@@ -167,7 +167,7 @@ Sir Clinton invited her to continue.
 ===Original===
 “Maurice handed Mr. Foss one of the medallions and Mr. Foss took it over to the big central case﻿—the one with the flat top. Then he began to take a rubbing of the medallion with his paper and black stuff. He didn’t seem quite satisfied with his first attempt, so he had a second try at it. As we were watching him, he seemed to prick up his ears, and then he said: ‘There’s someone calling for you, Miss Chacewater.’ I couldn’t hear anything myself; but he explained that the voice was pretty far off. He had extra good hearing, I remember he said. He seemed very positive about it, so I went off to see what it was all about.”
 ===Chinese===
-“莫里斯递给福斯先生一枚徽章，福斯先生把它拿到中央那座大展柜那儿——就是平顶的那座。接着他就用纸和那黑色颜料拓起徽章来。头一回拓的他似乎不太满意，又试了第二回。我们正看着他拓，他忽然像是竖起了耳朵，随即说道：『有人在叫您，蔡斯沃特小姐。』我自己什么也没听见；可他解释说，那声音隔得相当远。他说自己耳朵格外灵——我记得他是这么说的。他一口咬定，我便去看看究竟。”
+“莫里斯递给福斯先生一枚徽章，福斯先生把它拿到中央那座大展柜那儿——就是平顶的那座。接着他就用纸和那黑色颜料拓起徽章来。头一回拓的他似乎不太满意，又试了第二回。我们正看着他拓，他忽然像是竖起了耳朵，随即说道：‘有人在叫您，蔡斯沃特小姐。’我自己什么也没听见；可他解释说，那声音隔得相当远。他说自己耳朵格外灵——我记得他是这么说的。他一口咬定，我便去看看究竟。”
 
 ===Original===
 “Was that the last time you saw him?”
@@ -197,7 +197,7 @@ Michael Clifton evidently thought it unnecessary that Joan should bear the whole
 
 迈克尔·克利夫顿显然觉得，不必让琼一个人担尽作证的担子。说到这里，他插了进来。
 
-“我和蔡斯沃特小姐正在温室里，忽听得一声『杀人啦！』的喊叫。当时我没听出那是谁的嗓音。我把蔡斯沃特小姐留在原地，自己朝声音那边尽快赶去。声音出自博物馆，我便直奔那里。只见福斯倒在地板上，胸口插着一把匕首模样的东西。依我看，没等我到场，人早就没了。那个叫马登的在屋里，正包扎自己的手。手上的血淌得很凶，他说是叫展柜的玻璃割的。我盯着他，直到找来两个看管人；然后才往局里给您挂了电话。”
+“我和蔡斯沃特小姐正在温室里，忽听得一声‘杀人啦！’的喊叫。当时我没听出那是谁的嗓音。我把蔡斯沃特小姐留在原地，自己朝声音那边尽快赶去。声音出自博物馆，我便直奔那里。只见福斯倒在地板上，胸口插着一把匕首模样的东西。依我看，没等我到场，人早就没了。那个叫马登的在屋里，正包扎自己的手。手上的血淌得很凶，他说是叫展柜的玻璃割的。我盯着他，直到找来两个看管人；然后才往局里给您挂了电话。”
 
 ===Original===
 “What had become of Mr. Chacewater?” Sir Clinton asked, without showing that he attached more than a casual interest to the question.
@@ -210,11 +210,11 @@ Sir Clinton saw that the Inspector wished to ask a question, but he silenced him
 ===Chinese===
 “蔡斯沃特先生那时去哪儿了？”克林顿爵士问道，语气里不显出对这个问题有什么超出寻常的关切。
 
-“这正是费解的地方，”迈克尔承认。“当时我在博物馆里哪儿也没见到他，此后我又四处找了个遍：可他始终没有露面。当然，他也许出到园子里去了，把福斯一个人撂在博物馆；也可能男仆喊『杀人啦』之前，他就已走出了听得见喊声的地方。我不知道。”
+“这正是费解的地方，”迈克尔承认。“当时我在博物馆里哪儿也没见到他，此后我又四处找了个遍：可他始终没有露面。当然，他也许出到园子里去了，把福斯一个人撂在博物馆；也可能男仆喊‘杀人啦’之前，他就已走出了听得见喊声的地方。我不知道。”
 
 克林顿爵士看出探长想发问，却用眼色止住了他。
 
-“再问一点，我想就问完了，”他转向琼说道。“『杀人啦』那一声喊起的大概时刻，你能给我个约数吗？我是说，距你自己离开博物馆过了多久？”
+“再问一点，我想就问完了，”他转向琼说道。“‘杀人啦’那一声喊起的大概时刻，你能给我个约数吗？我是说，距你自己离开博物馆过了多久？”
 
 ===Original===
 Joan thought for a few seconds.
@@ -424,7 +424,7 @@ The Inspector looked up gloomily. So far, he had not got much to go upon.
 
 探长阴郁地抬眼看了看。到这时为止，他手上还没摸着多少凭据。
 
-“你那句『跟寻常人差不多』，是什么意思？”
+“你那句‘跟寻常人差不多’，是什么意思？”
 
 “他每天都收几封信，有时一两封，有时五六封。跟寻常人收的差不多。”
 
@@ -764,7 +764,7 @@ Marden paused as though searching for an adjective.
 
 “像是吵架？”
 
-“就是那样。接着我听见蔡斯沃特先生说：『原来你打的是这个主意？』随后我听见一阵厮扭似的动静，还有一声抽气。我自然吃了一惊。谁个不吃惊？我攥着包裹在原地呆立了一两息。然后我回过神来，推开门冲进了屋里。”
+“就是那样。接着我听见蔡斯沃特先生说：‘原来你打的是这个主意？’随后我听见一阵厮扭似的动静，还有一声抽气。我自然吃了一惊。谁个不吃惊？我攥着包裹在原地呆立了一两息。然后我回过神来，推开门冲进了屋里。”
 
 ===Original===
 “Be careful here,” Sir Clinton interrupted. “Don’t try to force your memory. Tell us exactly what comes back into your mind.”
@@ -813,7 +813,7 @@ Marden shook his head.
 ===Chinese===
 马登举起那只草草缠着布的手，以为凭据。
 
-“我重新爬起来，走到福斯先生跟前。那时候他要不是已经死了，也差不多了。他一动不动。我没碰他，因为我看得很清楚，人是没救了。我便走到门口，拼尽全力喊『杀人啦！』喊着喊着，我忽然觉得不对劲：蔡斯沃特先生不见了。”
+“我重新爬起来，走到福斯先生跟前。那时候他要不是已经死了，也差不多了。他一动不动。我没碰他，因为我看得很清楚，人是没救了。我便走到门口，拼尽全力喊‘杀人啦！’喊着喊着，我忽然觉得不对劲：蔡斯沃特先生不见了。”
 
 “你背着身忙福斯先生那会儿，他就许溜出屋去了——你就没想到这个？”阿玛代尔探长带着敌意质问。
 
@@ -832,7 +832,7 @@ Marden shook his head.
 ===Chinese===
 “请继续讲你的经过，”克林顿爵士要求道。
 
-“再没什么可讲的了。我一路喊着『杀人啦』，一边喊一边把这屋子搜了一遍。什么也没找着。”
+“再没什么可讲的了。我一路喊着‘杀人啦’，一边喊一边把这屋子搜了一遍。什么也没找着。”
 
 “你初见保险柜时，柜门是关着的？”克林顿爵士问道。
 

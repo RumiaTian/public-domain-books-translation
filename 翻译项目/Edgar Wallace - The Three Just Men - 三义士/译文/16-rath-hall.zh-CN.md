@@ -147,7 +147,7 @@ Pfeiffer was looking at him now, a cold sneer on his face.
 “If he comes back, I do not,” he said. “This man is frightening me. Twice the police have been here—three times… you remember the woman. The man is a danger, Herr Doktor. I told you he was the day you brought him here.”
 
 ===Chinese===
-「他要是回来了，我就不去。」他说。「这个人叫我害怕。警察来过这儿两回——三回……你还记得那个女人的事。这个人是个祸胎，博士先生。你把他带到这儿来的那天，我就这么告诉过你。」
+「他要是回来，我就不回来了。」他说。「这个人叫我害怕。警察来过这儿两回——三回……你还记得那个女人的事。这个人是个祸胎，博士先生。你把他带到这儿来的那天，我就这么告诉过你。」
 
 ===Original===
 “He can dress in the gentleman-club manner,” said the doctor gently.
@@ -185,7 +185,6 @@ He said something in a low tone, that only Pfeiffer heard. The shadow who stood 
 ===Chinese===
 他又低声说了几句，只有法伊弗听得见。那个只穿着袜子、贴在门外偷听的影子，只听清了两个词。格瑟在黑暗里咧嘴一笑；一双亮眼睛灼灼放光。他听见他那位同伴朝门口走来，便悄没声儿地一溜烟上了楼。
 
----
 ===Original===
 Rath Hall was a rambling white building of two stories, set in the midst of a little park, so thickly wooded that the house was invisible from the road; and since the main entrance to the estate was a very commonplace gate, without lodge or visible drive beyond, Gonsalez would have missed the place had he not recognized the man who was sitting on the moss-grown and broken wall who jumped down as Leon stopped his car.
 

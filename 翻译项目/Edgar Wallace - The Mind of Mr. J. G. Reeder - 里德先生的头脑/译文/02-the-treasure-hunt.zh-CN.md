@@ -428,7 +428,7 @@ The legend of Reeder’s fortune was accepted even by so intelligent a man as Ko
 Reeder’s face was pathetic in its sadness. His untidy sandy-grey hair seemed to be standing on end; the large ears, that stood out at right angles to his face, gave the illusion of quivering movement.
 
 ===Chinese===
-“在达特穆尔有的是工夫想，”J. G. 里德先生鼓励地喃喃道，“你都快成世界的思想家了，科尔。罗丹那件杰作你知道吗——一座栩栩如生、脉博跳动的美丽雕像——”
+“在达特穆尔有的是工夫想，”J. G. 里德先生鼓励地喃喃道，“你都快成世界的思想家了，科尔。罗丹那件杰作你知道吗——一座栩栩如生、脉搏跳动的美丽雕像——”
 
 “就这些。”卢·科尔起身，嘴角那丝笑意还在颤动，“兴许你会翻来覆去想这件事，过一两天，你就乐不起来了。”
 
@@ -642,7 +642,7 @@ Lew’s homicidal urge had undergone considerable modification. He had been expe
 
 就这样，卢·科尔搬进了迪安街一个意大利人家的顶层新窝，在这里，他有闲也有兴咀嚼自己的怨毒，重新谋划毁灭仇人。新谋划也是非有不可的：那些在德文郡牢房的寂静里显得天衣无缝的计划，如今处处透光。
 
-卢那股杀人冲动已大打折扣。他被人拿一位很高明的心理学家做过的实验摆弄过——尽管他从不这样看里德先生，老实说，连这个词什么意思他都稀里糊涂。可除了杀人还有别的法子能让里德疼，他的心思便一而再、再而三地落回那个美梦上：挖出这个奸诈侦探的藏宝。
+卢那股杀人冲动已大打折扣。一位很高明的心理学家在他身上做过一场实验——尽管他从不这样看里德先生，老实说，连这个词什么意思他都稀里糊涂。可除了杀人还有别的法子能让里德疼，他的心思便一而再、再而三地落回那个美梦上：挖出这个奸诈侦探的藏宝。
 
 ===Original===
 It was nearly a week later that Mr. Reeder invited himself into the Director’s private sanctum, and that great official listened spellbound while his subordinate offered his outrageous theory about Sir James Tithermite and his dead wife. When Mr. Reeder had finished, the Director pushed back his chair from the table.
@@ -867,8 +867,6 @@ At twelve o’clock that night Sir James Tithermite was discussing matters with 
 “是我，上校，什么事？”从男爵问，脸上的肌肉抽动着。
 
 “你因蓄意谋杀你的妻子埃莉诺·玛丽·蒂瑟米特，被逮捕了。”
-
----
 
 ===Original===
 “The whole thing turned upon the question as to whether Lady Tithermite was a good or a bad sailor,” explained J. G. Reeder to his chief. “If she were a bad sailor, it was unlikely that she would be on the ship, even for five minutes, without calling for the stewardess. The stewardess did not see her ladyship, nor did anybody on board, for the simple reason that she was not on board! She was murdered within the grounds of the Manor; her body was buried beneath the hearthstone of the old lodge, and Sir James continued his journey by car to Dover, handing over his packages to a porter and telling him to take them to his cabin before he returned to put the car into the hotel garage. He had timed his arrival so that he passed on board with a crowd of passengers from the boat train, and nobody knew whether he was alone or whether he was accompanied, and, for the matter of that, nobody cared. The purser gave him his key, and he put the baggage, including his wife’s hat, into the cabin, paid the porter and dismissed him. Officially, Lady Tithermite was on board, for he surrendered her ticket to the collector and received her landing voucher. And then he discovered she had disappeared. The ship was searched, but of course the unfortunate lady was not found. As I remarked before—”

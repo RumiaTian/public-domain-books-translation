@@ -214,7 +214,7 @@ And where was this other world? On this, also, the alert intelligence of Mr. Wa
 ===Chinese===
 这桩离奇故事的基本事实，便到此为止。除非我们把这一切统统当作韦斯先生精心编造的谎话，否则我们就得相信二者之一：要么是凯夫先生那枚水晶同时存在于两个世界，在一个世界里被搬来搬去，而在另一个世界里却纹丝不动——这看起来简直荒谬；要么是它与另一个世界里的另一枚完全相同的水晶之间，存在着某种奇特的心灵感应般的关系，于是在这个世界里这枚水晶内部所看见的景象，在适当条件下，便能被另一个世界里那枚相应水晶前的观察者所看见，反之亦然。诚然，眼下我们并不知道两枚水晶如何才能达成这种心灵相通（en rapport），但如今我们已懂得不少，足以理解这件事并非完全不可能。把两枚水晶看作心灵相通，正是韦斯先生所想到的假设，而在我看来——至少——它似乎是极有道理的。
 
-那么，这个另一个世界又在哪里呢？对于这一点，韦斯先生敏锐的头脑也很快就给出了线索。日落之后，天色迅速暗下来——暮色时分的确非常短暂——繁星便开始闪耀。这些星子可以辨认出来，与我们平日所见并无二致，排列成同样的星座。凯夫先生认出了大熊座（the Bear）、昴宿星团（the Pleiades）、毕宿五（Aldebaran）和天狼星（Sirius）：可见那个另一个世界必在某处太阳系内，至多离我们这个世界不过几亿英里。顺此线索追查下去，韦斯先生得知，那里的子夜天空是比我们隆冬的天空还要深的蓝色，而太阳似乎也比我们的要小一些。而且，那里还有两颗小月亮！"像我们的月亮，但更小，表面的斑纹也全然不同"——其中一颗运行得极快，凝视之下能明显看出它在移动。这两颗月亮从不会升得很高，而是一升起来便消失：也就是说，它们每转一圈就会被所围绕的主星遮蔽，因为它们离主星太近了。而这一切，尽管凯夫先生并不知情，却与火星（Mars）上的状况完全吻合。
+那么，这个另一个世界又在哪里呢？对于这一点，韦斯先生敏锐的头脑也很快就给出了线索。日落之后，天色迅速暗下来——暮色时分的确非常短暂——繁星便开始闪耀。这些星子可以辨认出来，与我们平日所见并无二致，排列成同样的星座。凯夫先生认出了大熊座（the Bear）、昴宿星团（the Pleiades）、毕宿五（Aldebaran）和天狼星（Sirius）：可见那个另一个世界必在太阳系内某处，至多离我们这个世界不过几亿英里。顺此线索追查下去，韦斯先生得知，那里的子夜天空是比我们隆冬的天空还要深的蓝色，而太阳似乎也比我们的要小一些。而且，那里还有两颗小月亮！"像我们的月亮，但更小，表面的斑纹也全然不同"——其中一颗运行得极快，凝视之下能明显看出它在移动。这两颗月亮从不会升得很高，而是一升起来便消失：也就是说，它们每转一圈就会被所围绕的主星遮蔽，因为它们离主星太近了。而这一切，尽管凯夫先生并不知情，却与火星（Mars）上的状况完全吻合。
 
 ===Original===
 Indeed, it seems an exceedingly plausible conclusion that peering into this crystal Mr. Cave did actually see the planet Mars and its inhabitants. And, if that be the case, then the evening star that shone so brilliantly in the sky of that distant vision, was neither more nor less than our own familiar Earth.
@@ -264,7 +264,7 @@ Whether or not it will remain lost forever, with the material and origin of it, 
 ===Chinese===
 他的懊恼与失望自然极大。他又去了大波特兰街那位商人那里一趟（同样无济于事），并在一些有可能到古玩收藏者手中的刊物上刊登了广告。他还给《每日纪事报》（The Daily Chronicle）和《自然》（Nature）写了信，但两家刊物都怀疑这是一场恶作剧，请他在刊发之前三思；并且有人劝他，这样一则离奇的故事又不幸缺乏佐证，恐会危及他身为研究者的名声。况且他本职工作的催迫也很紧要。于是，大约一个月之后，除了偶尔向几位商人提个醒之外，他不得不无可奈何地放弃了对这枚水晶蛋的追寻；从那时至今，它依旧下落不明。不过他告诉我——我也完全相信他——他偶尔还会一阵心血来潮，撂下手中更要紧的事务，重新展开寻找。
 
-它是否会永远遗失，连同它的来历与材质如何，眼下都同样是悬案。倘若现在这位买主是一位收藏家，那么韦斯先生的打听想必早已通过商人们传到他那里了。韦斯先生倒是已经查出了凯夫先生那位牧师和"东方人"的身份——不是别人，正是詹姆斯·帕克牧师（the Rev. James Parker）和爪哇博索-库尼族年轻的王子（the young Prince of Bosso-Kuni in Java）。我从前二位那里得到了一些具体情况，在此谨致谢意。这位王子的动机无非是好奇——外加挥霍。凯夫越是古怪地不肯卖，他便越是要买。同样有可能的是，第二位买主不过是一位随手的顾客，压根儿就不是什么收藏家；这枚水晶蛋，据我所知，眼下说不定就在离我一英里之内，正装饰着某家的客厅，或者干脆被当作镇纸——它那些非同寻常的功能，全无人知晓。事实上，我之所以把这段故事整理成这样一种形式，让它有机会被读小说的寻常读者读到，某种程度上也正是出于对这种可能性的考虑。
+它是否会永远遗失，连同它的来历与材质如何，眼下都同样是悬案。倘若现在这位买主是一位收藏家，那么韦斯先生的打听想必早已通过商人们传到他那里了。韦斯先生倒是已经查出了凯夫先生那位牧师和"东方人"的身份——不是别人，正是詹姆斯·帕克牧师（the Rev. James Parker）和爪哇博索-库尼族年轻的王子（the young Prince of Bosso-Kuni in Java）。我从这两位那里得到了一些具体情况，在此谨致谢意。这位王子的动机无非是好奇——外加挥霍。凯夫越是古怪地不肯卖，他便越是要买。同样有可能的是，第二位买主不过是一位随手的顾客，压根儿就不是什么收藏家；这枚水晶蛋，据我所知，眼下说不定就在离我一英里之内，正装饰着某家的客厅，或者干脆被当作镇纸——它那些非同寻常的功能，全无人知晓。事实上，我之所以把这段故事整理成这样一种形式，让它有机会被读小说的寻常读者读到，某种程度上也正是出于对这种可能性的考虑。
 
 ===Original===
 My own ideas in the matter are practically identical with those of Mr. Wace. I believe the crystal on the mast in Mars and the crystal egg of Mr. Cave's to be in some physical, but at present quite inexplicable, way *en rapport*, and we both believe further that the terrestrial crystal must have been—possibly at some remote date—sent hither from that planet, in order to give the Martians a near view of our affairs. Possibly the fellows to the crystals in the other masts are also on our globe. No theory of hallucination suffices for the facts.

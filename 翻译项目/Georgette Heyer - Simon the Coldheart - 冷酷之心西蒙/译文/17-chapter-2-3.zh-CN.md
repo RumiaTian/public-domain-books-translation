@@ -302,8 +302,6 @@ Geoffrey nodded again and went out. Simon’s secretary entered from the inner t
 
 “好。等你备妥了，我再来看你，小子。”艾伦回头一笑，踱着步子回自己的营帐去了。
 
----
-
 ===Original===
 The night was very still and calm, the silence broken only within the camp where men moved stealthily about in preparation. The palisade had been undermined so that it would fall as soon as the supports were withdrawn. Away to the left Huntingdon was moving, with less stealth and more noise.
 
@@ -570,9 +568,9 @@ At last came Walter of Santoy, in green-and-russet, Beauvallet colours, riding a
 
 艾伦飞快地回头一瞥，兴冲冲地挥了挥剑，示意听见了；随即沿大街疾驰而去，直奔法军聚拢之处——他们已在那儿摆开了死守自家街巷的架势。
 
-西蒙默默看着他的士兵们从门洞奔涌而入，长矛放平，千百只脚踏地，齐整如一人。望着他们明亮的铠甲和严整的军容，他眼中精光一闪。他们的攻势里没有半点乱象；来得分迅疾而有序，个个都是好汉，装备精良。
+西蒙默默看着他的士兵们从门洞奔涌而入，长矛放平，千百只脚踏地，齐整如一人。望着他们明亮的铠甲和严整的军容，他眼中精光一闪。他们的攻势里没有半点乱象；来得迅疾而有序，个个都是好汉，装备精良。
 
-桑托伊的沃尔特终于到了，一身绿褐二色——那是博瓦莱的旗色——领着后卫队驰来，随行的甲士约有二十五骑。他们在城内勒马，听桑托伊一声令下，迅速散开守住吊桥。其中十一骑驰到西蒙立处，行礼，下马，牵定坐骑，候着随西蒙先入城的那班人马。一切如机械般运转，没有半点慌乱。
+桑托伊的沃尔特终于到了，一身绿褐二色——那是博瓦莱的旗色——领着后卫队驰来，随行的甲士约有三十骑。他们在城内勒马，听桑托伊一声令下，迅速散开守住吊桥。其中十一骑驰到西蒙立处，行礼，下马，牵定坐骑，候着随西蒙先入城的那班人马。一切如机械般运转，没有半点慌乱。
 
 ===Original===
 Then at last Simon moved. He turned, and called up the stairs of the gate-tower.

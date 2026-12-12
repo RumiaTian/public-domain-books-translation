@@ -1,4 +1,4 @@
-## XII / 十二、A Climax / 高潮
+## XII A Climax / 第十二章 高潮
 
 ===Original===
 One afternoon, about two weeks later, Kirk, returning to the studio from an unprofitable raid into the region of the dealers, found on the table a card bearing the name of Mrs. Robert Wilbur. This had been crossed out, and beneath it, in a straggly hand, the name Miss Wilbur had been written.
@@ -14,9 +14,10 @@ Ruth looked at the card.
 “Sybil Wilbur? I wonder what she wants.”
 
 ===Chinese===
-大约两个星期后的一天下午，柯克（Kirk）到画商们的地盘扫荡了一圈，一无所获，回到画室，发现桌上搁着一张名片，上面印着「罗伯特·威尔伯夫人（Mrs. Robert Wilbur）」的名号。这个名号被划掉了，底下用一手歪歪扭扭的字写着「威尔伯小姐」。
 
-两位隐士的洞府里竟然出现了访客，此等奇观实在罕见，以致他等候露丝（Ruth）回来时，比平日惯常的不耐烦又多添了几分。她准能道出这位访客的来历。就这一点盘问乔治·佩尼卡特（George Pennicut），他却提供不出任何有价值的情况。据乔治说，那是位十分标致的年轻小姐，做派嘛，你不妨称之为活泼。她发现家里没人，似乎很失望。没有，她什么口信也没留。
+大约两个星期后的一天下午，柯克到画商们的地盘扫荡了一圈，一无所获，回到画室，发现桌上搁着一张名片，上面印着「罗伯特·威尔伯夫人（Mrs. Robert Wilbur）」的名号。这个名号被划掉了，底下用一手歪歪扭扭的字写着「威尔伯小姐」。
+
+两位隐士的洞府里竟然出现了访客，此等奇观实在罕见，以致他等候露丝回来时，比平日惯常的不耐烦又多添了几分。她准能道出这位访客的来历。就这一点盘问乔治·佩尼卡特，他却提供不出任何有价值的情况。据乔治说，那是位十分标致的年轻小姐，做派嘛，你不妨称之为活泼。她发现家里没人，似乎很失望。没有，她什么口信也没留。
 
 过了片刻，露丝来了，柯克手里捏着那张名片迎上去。
 
@@ -66,9 +67,10 @@ Ruth went to the telephone. After a short conversation she turned to Kirk with s
 Kirk did not answer. His experiences of late had developed in him an unwonted mistrust of his powers. To this was added the knowledge that, except for an impressionist study of Ruth for private exhibition only, he had never attempted a portrait. To be called upon suddenly like this to show his powers gave him much the same feeling which he had experienced when called upon as a child to recite poetry before an audience. It was a species of stage fright.
 
 ===Chinese===
-「她跟贝利（Bailey）订婚啦！刚订下的！订婚头一件事，就是死活逼着他答应让她来找你画像，」露丝乐得直冒泡。「这张画算是送给贝利的生日礼物，而钱嘛，还得贝利自己掏。这可真是十足西比尔的做派。」
 
-「但愿这幅画像也能『快快订成』。她这可是在碰运气。」
+「她跟贝利订婚啦！刚订下的！订婚头一件事，就是死活逼着他答应让她来找你画像，」露丝乐得直冒泡。「这张画算是送给贝利的生日礼物，而钱嘛，还得贝利自己掏。这可真是十足西比尔的做派。」
+
+「但愿这幅画像也能像她本人。她这可是在冒大险呢。」
 
 「我觉得她这人心眼儿好极了。真正的朋友。」
 
@@ -144,9 +146,10 @@ Ruth felt the same. She was fond of Sybil, but she could not see her as the fore
 “I suppose she swept him off his feet,” she said. “It just shows that you never really get to know a person even if you’re their sister. Bailey must have all sorts of hidden sides to his character which I never noticed﻿—unless *she* has. But I don’t think there is much of that about Sybil. She’s just a child. But she’s very amusing, isn’t she? She enjoys life so furiously.”
 
 ===Chinese===
+
 「是吗？」柯克说。「那这就不知是更糟还是更好了。让我好好想想！」
 
-第二天中午，西比尔·威尔伯翩然飞进画室——一个小小的、片刻不得安宁的生灵，像蜂鸟似的在画室里飞来窜去。她浑身翻涌着生之欢乐的气泡。她看见样样东西都要发出一两声欢喜的尖叫。她搂抱露丝，朝柯克咧嘴直笑，对威廉·班尼斯特（William Bannister）喜欢得五体投地，认为这画室可爱得言语无法形容，非要人领着里里外外看个遍不可，嘴上一刻不停地说话。
+第二天中午，西比尔·威尔伯翩然飞进画室——一个小小的、片刻不得安宁的生灵，像蜂鸟似的在画室里飞来窜去。她浑身翻涌着生之欢乐的气泡。她看见样样东西都要发出一两声欢喜的尖叫。她搂抱露丝，朝柯克咧嘴直笑，对威廉·班尼斯特喜欢得五体投地，认为这画室可爱得言语无法形容，非要人领着里里外外看个遍不可，嘴上一刻不停地说话。
 
 挨到下午两点来钟，她才真正坐定开画，饶是坐着，她也绝非雕像。一个小念头钻进那颗小脑袋，她便倏地转过身去讲给露丝听，害得柯克苦熬十分钟才调摆妥帖的姿势，一秒钟里毁了个干净。
 
@@ -296,15 +299,14 @@ He had thought himself a fine, romantic fellow. He was a waster and a loafer who
 Suddenly through the chaos of his reflections there shone out clearly one coherent thought, the recollection of what Hank Jardine had offered to him. “If ever you are in a real tight corner﻿—”
 
 ===Chinese===
+
 起初他的头脑转得缓慢。随后，随着脑子清明起来，他的思路越转越快，直到那些念头如火舌般腾跃奔窜，灼得他遍体生疼。
 
 句句属实。伤人正在于此。贝利甩向他的每一个字，都公道得严丝合缝。
 
 他一向自命为高尚而浪漫的人物。实际上，他是个冒充艺术家的废物加懒汉。他把自己曾有过的那点才华白白糟蹋了。他对露丝的行为可耻透顶——一路逃避责任，闲散混世。如今他总算认清了，只是为时已晚。
 
-蓦然间，纷乱思绪的混沌深处亮出一个明晰的念头——他记起了汉克·贾丁（Hank Jardine）当初向他提过的提议。「哪天你真被逼进了死角落——」
-
----
+蓦然间，纷乱思绪的混沌深处亮出一个明晰的念头——他记起了汉克·贾丁当初向他提过的提议。「哪天你真被逼进了死角落——」
 
 ===Original===
 His brain cleared. He sat down calmly to wait for Ruth. His mind was made up. Hank’s offer was the way out, the only way out, and he must take it.

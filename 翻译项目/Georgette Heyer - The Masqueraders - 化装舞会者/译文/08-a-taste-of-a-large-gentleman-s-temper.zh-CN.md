@@ -90,11 +90,12 @@ Robin folded pious hands. “ ‘I believe my sense of propriety is offended,�
 The shot glanced off her armour. “You’ve none, child, rest assured.”
 
 ===Chinese===
+
 罗宾笑了。「他带你上怀特俱乐部（White's），嗯？我记得还有个小小的牌局，是也不是？」
 
 「星期四，在他府上。」
 
-罗宾把双手虔诚地叠在一起。「『我自觉我的礼数之心可要受冒犯了。』」他不怀好意地引述道。
+罗宾把双手虔诚地叠在一起。「『我看哪，是我的体统之心受了冒犯。』」他不怀好意地引述道。
 
 这一箭擦着她的铠甲滑了过去。「你放心好了，孩子，你压根儿就没有那玩意儿。」
 
@@ -124,7 +125,8 @@ Miss Grayson’s honoured brother at that moment made his entry and stayed some 
 Mr. Merriot must come in, Letty declared. Her greeting was scarcely less warm than had been her greeting to Robin. Sir Humphrey, reappearing, was cordial enough, and had to endure a rapturous hug from his daughter upon his announcement of an invitation but this instant received from my Lady Dorling, for a masked ball. My Lady Dorling begged the pleasure of the Misses Graysons’ company, and Sir Humphrey said that Letty might go.
 
 ===Chinese===
-年长的格雷森小姐出言严责：「莉蒂西娅（Letitia），放规矩些，孩子！」
+
+大格雷森小姐出言严责：「莉蒂西娅（Letitia），放规矩些，孩子！」
 
 罗宾朝那位夫人大大方方一屈膝。「哎哟，夫人，求您别训她。能受这样的欢迎，我才真是受宠若惊呢。」
 
@@ -286,7 +288,8 @@ My lord flushed angrily. As she followed in Fanshawe’s wake Prudence heard him
 Mr. Markham’s reply was lost to Prudence, but she had seen the scowl on his face when he had first perceived her. But a little while later he came up to her, and exchanged a greeting, and a smile had taken the place of the scowl. Prudence liked it no better; she had a notion Mr. Markham meant mischief. There was not a word spoken of the disastrous meeting on the road to Scotland; all was politeness and affability. Upon the approach of Sir Anthony, however, Mr. Markham fell back.
 
 ===Chinese===
-勋爵大人将这生客上下打量一番，微微颔首。显而易见，爵爷无意把客套浪费在一个来历不明的绅士身上；他转过一边宽厚的肩膀，对安东尼爵士没要没紧地搭了句话。
+
+勋爵大人将这生客上下打量一番，微微颔首。显而易见，勋爵大人无意把客套浪费在一个来历不明的绅士身上；他转过一边宽厚的肩膀，对安东尼爵士没要没紧地搭了句话。
 
 范肖睡眼惺忪地隔着单片眼镜望去：这位大块头绅士能摆出一副慵懒矜贵的气派，真叫人叹为观止。「你缺了点圆熟，伦斯利（Rensley）。」他用百无聊赖的声音说。「我看见我的朋友德弗罗（Devereux）在窗边，梅里奥特。来，我替你引见。」
 
@@ -358,7 +361,8 @@ Belfort called to her to come and throw a main with him. She moved across to his
 There was a hard look on his face; he met the grey eyes coolly, and Prudence saw the fine mouth unsmiling. She turned aside to the door, and heard his deep voice speak. “Oh, are you off, Merriot? Stay a moment, I’ll bear you company.”
 
 ===Chinese===
-贝尔福特喊她过去，同他掷一把骰子。她挪到他的桌边，眼角余光瞥见安东尼爵士在窗边坐下玩法罗。这之后再想挨近他，是休想了；她被巴勒姆勋爵缠住——爵爷竟肯屈尊认下她——她又觉出那道庇护的力量已然撤走。她不得不陪勋爵玩牌，输了个七零八落，而且深知其中缘故。好容易脱出身来，她又同那位天塌下来也乐观的乔利奥特（Jollyot）先生打了一局皮克牌，随后便向主人告辞，只说头痛。那双严肃的灰眼睛颇带几分怅惘地飘向法罗牌桌；安东尼爵士抬起了头。
+
+贝尔福特喊她过去，同他掷一把骰子。她挪到他的桌边，眼角余光瞥见安东尼爵士在窗边坐下玩法罗。这之后再想挨近他，是休想了；她被巴勒姆勋爵缠住——勋爵大人竟肯屈尊认下她——她又觉出那道庇护的力量已然撤走。她不得不陪勋爵玩牌，输了个七零八落，而且深知其中缘故。好容易脱出身来，她又同那位天塌下来也乐观的乔利奥特（Jollyot）先生打了一局皮克牌，随后便向主人告辞，只说头痛。那双严肃的灰眼睛颇带几分怅惘地飘向法罗牌桌；安东尼爵士抬起了头。
 
 他脸上罩着一层冷硬；他冷冷地迎住那双灰眼睛，普鲁登丝看见那张好看的嘴不带一丝笑意。她转身朝门口走去，听见他低沉的嗓音开了口。「哦，你要走了，梅里奥特？等一等，我陪你一段。」
 

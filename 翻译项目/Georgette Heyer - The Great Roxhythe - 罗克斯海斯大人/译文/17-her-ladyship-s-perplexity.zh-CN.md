@@ -26,8 +26,6 @@ Lady Frances frowned uncertainly.
 
 弗朗西丝夫人迟疑地蹙起眉头。
 
----
-
 ===Original===
 “I cannot understand how he should be in Roxhythe’s service.”
 
@@ -53,8 +51,6 @@ Montgomery laid down his quill.
 “我笑了么？”
 
 “你那神情像是就要笑出来。那孩子可是个老实人。”
-
----
 
 ===Original===
 “Yes?”
@@ -82,8 +78,6 @@ Montgomery laid down his quill.
 
 “可不是嘛！况且咱们俩差一点就嫁娶成了呢，你是知道的。不过这且不去提它；我要说的不是这个。是克里斯托弗的事。他在罗克斯海斯手底下快两年了，对他崇拜得五体投地！”
 
----
-
 ===Original===
 “Well?” asked her husband. “What of it?”
 
@@ -109,8 +103,6 @@ Lady Frances leant both elbows on the table. She rested her chin in her hands, a
 “我不明白这有什么可稀奇的，芬妮（Fanny）。罗克斯海斯又不是个耍阴谋的。”
 
 弗朗西丝夫人双肘支在桌上，两手托着下巴，定定地望住对面的丈夫。
-
----
 
 ===Original===
 “Do you really think that, Jasper?”
@@ -138,8 +130,6 @@ A curious smile curved her ladyship’s mouth.
 
 “那你当国王是傻子么？”
 
----
-
 ===Original===
 Montgomery fingered his quill.
 
@@ -165,8 +155,6 @@ Montgomery perceived whither this led.
 “那你想想，他会让一个傻子常伴左右么？”
 
 蒙哥马利听出了这话要把话头引向何处。
-
----
 
 ===Original===
 “Roxhythe amuses him.”
@@ -194,8 +182,6 @@ Montgomery perceived whither this led.
 
 “我没有。我敢拿我的名声打赌，大卫那副痴憨样儿不过是一张假面。”
 
----
-
 ===Original===
 “Your woman’s imagination runs away with you, my dear. If he were the clever man you say he is, why should he wish to hide his qualities?”
 
@@ -221,8 +207,6 @@ Lady Frances dropped her eyelids.
 弗朗西丝夫人垂下眼帘。
 
 “什么也不推想，”她不动声色地说，“我只知道，我决计信不过罗克斯海斯。”
-
----
 
 ===Original===
 “Trust him! No, nor I. But not because I think him clever.”
@@ -250,8 +234,6 @@ Lady Frances dropped her eyelids.
 
 “罗克斯海斯，还有旁人。但罗克斯海斯是断然少不了的。”
 
----
-
 ===Original===
 Montgomery sat silent for a while.
 
@@ -277,8 +259,6 @@ Lady Frances left the room. She went up to her own boudoir, and, from her escrit
 “也许吧，”蒙哥马利耸了耸肩，继续写他的字。
 
 弗朗西丝夫人走出房去。她上楼回到自己的闺房，从写字台里取出一封信——是她的至交好友、奥尔良夫人（Madame, Duchesse d’Orléans）殿下座前女官艾梅·德·圣莫尔尼（Aimée de St. Morny）写来的。
-
----
 
 ===Original===
 > “… I was Interested Yesterday, my dear Fanny, to Meet a Kinsman of Yrs. I mean le Marquis de Roxhythe, who is perhaps *épris de Madame*, who is *sans doute éprise de lui*. He is ever in Attendance on her, and Shows himself *très beau cavalier*. …”

@@ -28,7 +28,8 @@ We came to an anchor off this desolate spot on December 8, 1881, and we remained
 The descriptions of Trinidad in the *South Atlantic Directory* are all of an old date, and were supplied at different times by captains of vessels in want of water or with crews stricken with scurvy, who effected a landing in order to procure water or the purslain and other greens which abound on some portions of the shore. Halley in 1700, Amaso Delano in 1803, and Commodore Owen in 1822 visited the island, and it is from their accounts that most of the information concerning it has been gathered. All describe the landing as extremely difficult, and often quite impracticable, on account of the almost perpetual surf which breaks on the iron-bound coast. Consequently mariners avoided the coral reefs and sea-worn crags, and, though the masters of homeward-bound vessels from around Cape Horn often sighted the island from a safe distance in order to correct the rate of their chronometers, it was rare indeed that the foot of a human being trod its shores.
 
 ===Chinese===
-《南大西洋航海指南》里关于特林达迪的描述都很陈旧，是不同时期由一些船长提供的——他们或缺淡水，或船员染上坏血病，为了取水，或采集马齿苋和岸边某些地方繁茂生长的其他青绿植物，才设法登了岸。哈雷（Halley）于 1700 年、阿玛萨·德拉诺（Amaso Delano）于 1803 年、欧文海军准将（Commodore Owen）于 1822 年先后到过此岛，如今有关它的大部分资料便是从他们的记述中汇集而来的。他们无一例外地把登岸描述得极其困难，而且由于陡崖环抱的海岸上几乎终年拍打着激浪，登岸往往根本无从谈起。因此水手们都避而远之，不去招惹那里的珊瑚礁和海蚀峭壁；虽说绕合恩角返航的船长们为了校准天文钟的走时误差，常在安全距离外目测此岛，但人的足迹真正踏上它的海岸，实在是罕见之至。
+
+《南大西洋航海指南》里关于特林达迪的描述都很陈旧，是不同时期由一些船长提供的——他们或缺淡水，或船员染上坏血病，为了取水，或采集马齿苋和岸边某些地方繁茂生长的其他青绿植物，才设法登了岸。哈雷（Halley）于 1700 年、阿马索·德拉诺（Amaso Delano）于 1803 年、欧文海军准将（Commodore Owen）于 1822 年先后到过此岛，如今有关它的大部分资料便是从他们的记述中汇集而来的。他们无一例外地把登岸描述得极其困难，而且由于陡崖环抱的海岸上几乎终年拍打着激浪，登岸往往根本无从谈起。因此水手们都避而远之，不去招惹那里的珊瑚礁和海蚀峭壁；虽说绕合恩角返航的船长们为了校准天文钟的走时误差，常在安全距离外目测此岛，但人的足迹真正踏上它的海岸，实在是罕见之至。
 
 ===Original===
 But now the land-crabs and seabirds of Trinidad must be becoming almost familiarised with the sight of man, for the report of a vast treasure that is supposed to have been buried here some seventy years ago, has induced no less than five different bands of adventurers in the course of the last twelve years to fit out vessels for the purpose of seeking their fortunes among the volcanic ash.
@@ -90,13 +91,15 @@ The following is the substance of the story as I heard it from Mr. A﻿—﻿—
 "The man gave him this plan, and told him that at the place indicated on it﻿—that is, under the mountain known as the Sugarloaf﻿—there was an immense treasure buried, consisting principally of gold and silver plate and ornaments, the plunder of Peruvian churches which certain pirates had concealed there in the year 1821. Much of this plate, he said, came from the cathedral of Lima, having been carried away from there during the war of independence when the Spaniards were escaping the country, and that among other riches there were several massive golden candlesticks.
 
 ===Chinese===
-「那人把图交给他，对他说，在图上标明的地方——也就是名为甜面包山（Sugarloaf）的山下——埋着一笔巨宝，主要是金银祭器和饰物，是一伙海盗 1821 年劫掠秘鲁各教堂后藏在那里的。他说，这些金银器皿中有许多出自利马（Lima）大教堂，是独立战争期间西班牙人逃离该国时搬运一空的；在诸般财宝之中，还有几座分量十足的金烛台。
+
+「那人把图交给他，对他说，在图上标明的地方——也就是名为糖面包山（Sugarloaf）的山下——埋着一笔巨宝，主要是金银祭器和饰物，是一伙海盗 1821 年劫掠秘鲁各教堂后藏在那里的。他说，这些金银器皿中有许多出自利马（Lima）大教堂，是独立战争期间西班牙人逃离该国时搬运一空的；在诸般财宝之中，还有几座分量十足的金烛台。
 
 ===Original===
 "He further stated that he was the only survivor of the pirates, as all the others had been captured by the Spaniards and executed in Cuba some years before, and consequently it was probable that no one but himself knew of this secret. He then gave Captain P﻿—﻿— instructions as to the exact position of the treasure in the bay under the Sugarloaf, and enjoined him to go there and search for it, as it was almost certain that it had not been removed. The quartermaster died shortly afterwards."
 
 ===Chinese===
-「他还说，他是那伙海盗中唯一的幸存者，其余的人几年前已被西班牙人尽数擒获，在古巴处死了；因此这个秘密多半只有他一人知晓。接着，他向 P——船长交代了宝藏在甜面包山下海湾中的确切位置，叮嘱船长前去搜寻，因为宝藏几乎可以断定不曾被人移走。这位舵工不久便死了。」
+
+「他还说，他是那伙海盗中唯一的幸存者，其余的人几年前已被西班牙人尽数擒获，在古巴处死了；因此这个秘密多半只有他一人知晓。接着，他向 P——船长交代了宝藏在糖面包山下海湾中的确切位置，叮嘱船长前去搜寻，因为宝藏几乎可以断定不曾被人移走。这位舵工不久便死了。」
 
 ===Original===
 Now this story, so far, bears a strong family resemblance to many other stories of pirate treasure, mythical or otherwise, and, though there can be no doubt that great stores of valuable plunder are still lying hidden away in this fashion on many a West Indian cay and desert ocean island, the dying quartermaster's deposition was hardly enough by itself to warrant the expense of fitting out an expedition for Trinidad. But on making researches it was found that his story was corroborated in many remarkable ways.
@@ -202,7 +205,8 @@ The following extract from the letter of one of the expedition describes only th
 "We sighted the island on March 23, 1885, but, as it was very squally weather, we could do nothing until the next morning, when we got out the lifeboat, fitted her with mast and sail, and loaded her with provisions and baggage. The ship towed us as near to the shore as was deemed prudent, and then left us to make the best of our way there, while she stood on her course. The weather was very wet and squally, and, with our deeply-laden boat, we found we made no progress, either with the sails or oars, and, after toiling until after sunset, we found ourselves in a most deplorable position. We were all wet to the skin, and exhausted with pulling, and the seas were continually on the point of swamping our boat. Darkness then set in; our vessel was out of sight, and we scarcely knew what to do. However, I took a lantern from among the stores, and got one of the men to light it and hoist it at our boat's masthead as a signal to our vessel. It blew out almost as soon as it was up, but we succeeded at last in sighting the vessel's port light, and got safely on board. The next day we determined to take the ship's boat and small dinghy with us, and tow the lifeboat ashore. We started early in the morning, the ship towing the three boats as close as possible to the Sugarloaf, and as the weather was now fine we soon got into Southwest Bay, but found that the surf was much worse than we anticipated. We anchored the lifeboat with her cargo of stores close to the edge of the surf, and then Mr. D﻿—﻿—, the mate, myself, and two hands, pulled along the weather side of the island, seeking a landing-place; but found a heavy surf at all points, and the bottom sown with sunken rocks. We then pulled back to Southwest Bay, to consult with the others as to the best course to pursue. At last the mate volunteered to scull the dinghy ashore through the surf, if one man would go with him. One of the crew agreed to go, so they partly undressed, and took their places in the dinghy. A line was made fast to the stern, and as they pulled towards the shore we paid out, intending to haul the dinghy back again when they had reached the shore. All went well for a time, but when near the beach a tremendous roller caught the stern of the dinghy, drove the bow under, and turned her right over. The two men managed to get clear of the boat, and with some difficulty swam ashore."
 
 ===Chinese===
-「我们于 1885 年 3 月 23 日望见该岛，但天气狂风阵作，直到次日早晨才得行动：我们放出救生艇，给它装上桅和帆，载上给养和行李。大船把我们拖到被认为稳妥的、离岸最近的地方，随后便丢下我们，自己照航线驶去，任我们尽力赶路。天气又湿又多阵风，我们这条吃水深沉的小艇，张帆也罢，划桨也罢，都寸步难进；苦斗到日落之后，我们发觉自己陷入了极其可悲的境地。人人湿得透透的，划桨划得精疲力竭，海浪一次又一次险些把小艇灌翻。接着夜幕降临，我们的大船已无踪影，我们简直不知如何是好。幸而我从给养中取出一盏灯，叫一个人点亮，升到艇的桅顶，作为给我船的信号。灯刚升上去几乎马上就被吹灭，但我们终于望见了大船的左舷灯，平安登上了船。第二天，我们决定带上大船的艇和专用小划艇，把救生艇拖上岸去。我们一早出发，大船把三条艇尽可能拖近甜面包山；这时天气已经放晴，我们很快驶进西南湾（Southwest Bay），却发现碎浪比预想的凶猛得多。我们把满载给养的救生艇锚泊在碎浪边缘，然后由大副 D——先生（Mr. D——）、我和两名水手沿着岛的迎风一侧划行，寻找登岸之处；却见处处浪头沉重，水底密布暗礁。我们只得划回西南湾，与众人商量下一步该怎么办。最后大副自告奋勇，说只要再有一人同去，他就肯摇着小划艇穿过碎浪上岸。一名船员应允同往，于是两人脱去部分衣裳，在划艇里坐定。艇尾系牢一根缆绳，他们朝岸划去时我们便放绳，打算待他们到达后把小艇拽回。起初一切顺利，但临近海滩时，一个惊天动地的巨浪打中小艇的尾部，把艇首压进水里，整条艇登时翻了个底朝天。两人总算脱开了艇，费了些力气游上了岸。」
+
+「我们于 1885 年 3 月 23 日望见该岛，但天气狂风阵作，直到次日早晨才得行动：我们放出救生艇，给它装上桅和帆，载上给养和行李。大船把我们拖到被认为稳妥的、离岸最近的地方，随后便丢下我们，自己照航线驶去，任我们尽力赶路。天气又湿又多阵风，我们这条吃水深沉的小艇，张帆也罢，划桨也罢，都寸步难进；苦斗到日落之后，我们发觉自己陷入了极其可悲的境地。人人湿得透透的，划桨划得精疲力竭，海浪一次又一次险些把小艇灌翻。接着夜幕降临，我们的大船已无踪影，我们简直不知如何是好。幸而我从给养中取出一盏灯，叫一个人点亮，升到艇的桅顶，作为给我船的信号。灯刚升上去几乎马上就被吹灭，但我们终于望见了大船的左舷灯，平安登上了船。第二天，我们决定带上大船的艇和专用小划艇，把救生艇拖上岸去。我们一早出发，大船把三条艇尽可能拖近糖面包山；这时天气已经放晴，我们很快驶进西南湾（Southwest Bay），却发现碎浪比预想的凶猛得多。我们把满载给养的救生艇锚泊在碎浪边缘，然后由大副 D——先生（Mr. D——）、我和两名水手沿着岛的迎风一侧划行，寻找登岸之处；却见处处浪头沉重，水底密布暗礁。我们只得划回西南湾，与众人商量下一步该怎么办。最后大副自告奋勇，说只要再有一人同去，他就肯摇着小划艇穿过碎浪上岸。一名船员应允同往，于是两人脱去部分衣裳，在划艇里坐定。艇尾系牢一根缆绳，他们朝岸划去时我们便放绳，打算待他们到达后把小艇拽回。起初一切顺利，但临近海滩时，一个惊天动地的巨浪打中小艇的尾部，把艇首压进水里，整条艇登时翻了个底朝天。两人总算脱开了艇，费了些力气游上了岸。」
 
 ===Original===
 Eventually Mr. A﻿—﻿— and seven other men succeeded in landing, carrying with them a limited quantity of provisions and some of the tools. They remained on the island from March 25 to April 17, during which time the vessel had been blown out of sight. Insufficient food and exposure to rain dispirited the men, and their imaginations were dismayed by the dismal aspect of these barren volcanic crags, and by the loathsome appearance of the land-crabs, which swarmed everywhere and continually attacked them.
@@ -360,7 +364,8 @@ Notwithstanding this, if one is patient and bides one's opportunity, there are d
 When I visited Trinidad with the *Falcon* I discovered one especially safe landing-place on the lee side of the island, where a natural pier of coral projects into the sea beyond the breakers. I knew that it was possible to effect a landing here ten times to once that this could be done on the more exposed beach of the bay under the Sugarloaf, where the *Aurea* party landed. A considerable and, I believe, perennial stream of water runs down as a cascade into the sea close to my landing-place, and I knew that it would be easy to disembark here a quantity of provisions, and establish a depot to which the working-party in Sugarloaf Bay could repair in the case of their stores falling short and their communication with the vessel being cut off by bad weather. I had myself crossed the lofty mountains which separate this landing-place from the bay under the Sugarloaf, and knew that, though difficult, they were not inaccessible.
 
 ===Chinese===
-我乘「猎鹰号」造访特林达迪时，在岛的背风面发现了一处格外安全的登岸点：一道天然的珊瑚突堤从那里伸出海面，直达碎浪之外。我知道，在这里登岸的成功机会，比在甜面包山下海湾那片更暴露的海滩——「奥雷亚号」一行人登岸的地方——要多上十倍。离我的登岸点不远，有一股水量可观、想来常年不竭的溪水，化作一道瀑布注入海中；我知道在这里卸下相当数量的给养并非难事，还可以设立一个补给站，一旦甜面包山海湾里的工作队给养告罄、又因天气恶劣与船只断了来往，便可到那里去取用。分隔这处登岸点与甜面包山海湾的那几座高山，我自己也曾翻越过，知道它们虽然难走，却并非到不了。
+
+我乘「猎鹰号」造访特林达迪时，在岛的背风面发现了一处格外安全的登岸点：一道天然的珊瑚突堤从那里伸出海面，直达碎浪之外。我知道，在这里登岸的成功机会，比在糖面包山下海湾那片更暴露的海滩——「奥雷亚号」一行人登岸的地方——要多上十倍。离我的登岸点不远，有一股水量可观、想来常年不竭的溪水，化作一道瀑布注入海中；我知道在这里卸下相当数量的给养并非难事，还可以设立一个补给站，一旦糖面包山海湾里的工作队给养告罄、又因天气恶劣与船只断了来往，便可到那里去取用。分隔这处登岸点与糖面包山海湾的那几座高山，我自己也曾翻越过，知道它们虽然难走，却并非到不了。
 
 ===Original===
 My negotiations with Mr. A﻿—﻿— terminated in his furnishing me with the bearings of the hidden treasure, and handing over to me the copy of the pirate’s plan of the island, which the *Aurea* people had taken with them. This plan merely indicated the safest landing-place in the bay.
@@ -566,9 +571,8 @@ The following are extracts from some of the clauses of the agreement which was e
 “None of these rules apply to the paid hands on the vessel.”
 
 ===Chinese===
-「以上各款，一概不适用于船上的受雇水手。」
 
----
+「以上各款，一概不适用于船上的受雇水手。」
 
 ===Original===
 The paid hands received good wages and were entitled to no share of the treasure, though they, of course, knew well that, should our search prove successful and their conduct have been satisfactory, they would receive a substantial present.
@@ -646,7 +650,8 @@ I should not have alluded to our squabbles in this book had not the men who caus
 Only one other of my companions aft voluntarily left me, a very good fellow, who had undertaken a job the nature of which he had not fully realised; for the sea, at any rate as viewed from a yacht, had such terrors for him, and his health suffered to such an extent, that, under our doctor’s advice, he left us at St. Vincent. I believe that a good deal of his nervousness was due to the insinuations of the first mate’s evil tongue.
 
 ===Chinese===
-船尾伙伴当中，自愿离开我的只有再一位——一个很好的人，只是应承这份差事时，还没把它的底细掂量明白：大海——至少是乘游艇看出去的大海——令他惊惧到那步田地，他的健康又损耗到那步田地，只得听我们医生的劝，在圣维森特（St. Vincent）同我们分了手。我相信，他的惶惶不安，多半是大副那条毒舌搬弄是非搬出来的。
+
+船尾伙伴当中，自愿离开我的只有再一位——一个很好的人，只是应承这份差事时，还没把它的底细掂量明白：大海——至少是乘游艇看出去的大海——令他惊惧到那步田地，他的健康又损耗到那步田地，只得听我们医生的劝，在圣文森特（St. Vincent）同我们分了手。我相信，他的惶惶不安，多半是大副那条毒舌搬弄是非搬出来的。
 
 ===Original===
 Having rid ourselves of these two people at Bahia, everything went on much better, all work was done more promptly and smoothly, the old friction disappeared, a cloud seemed to have been lifted from the vessel, cheerfulness prevailed, and when we sailed to Trinidad and the real business and difficulties commenced all was got through in a most satisfactory fashion.
@@ -786,7 +791,8 @@ They had familiarised their minds to plans of resistance and outrage, but had no
 Captain Robinson gave at length, and in a quaint old-fashioned way, his impressions as to the bona fides of Cruise. He says:—“May he not have some interested object in fabricating this story? Why did he not tell it before? Is not the cold-blooded murder inconceivable barbarity, and the burying the body over the treasure too dramatic and buccaneer-like? or might not the Spaniard have lied from love of lying and mystifying his simple shipmate, or might he not have been raving?” Captain Robinson then thus satisfactorily replies to his own queries: “As to the first difficulty, I had the strongest conviction of the honesty of Christian Cruise, and I think I could hardly be grossly deceived as to his character, and his disclaiming any reward unless the discovery was made went to confirm my belief that he was an honest man. And then, as to his withholding his information for four or five years, be it remembered that the war with Denmark might truly have shut him out from any possibility of intercourse with England. Next, as to the wantonness and indifference with which the murder was perpetrated: I am afraid there is no great improbability in this; with self-interest in the scales, humanity is but as dust in the balance. I have witnessed a disregard of human life in matters of promotion in our service, etc., even among men of gentle blood, which makes the conduct of these Spaniards under vehement temptation, and when they could do as they pleased, sufficiently intelligible. But, certainly, the coffin over the treasure looked somewhat theatrical, had given it the air of Sadler’s Wells or a novel, rather than matter of fact. I inquired, therefore, from Christian why the body was thus buried, and he replied that he understood the object was, that in case any person should find the marks of their proceeding, and dig to discover what they had been about, they might come to the body and go no further. Then, as to the supposition of the Spaniard lying from mere *méchanceté*, this conduct would be utterly out of keeping in an ignorant Spanish seaman. But, lastly, he might have been raving, and on this point I was particular in my inquiries.” Cruise said, “Certainly not, he was quite clear in his mind; his conscience might be troubled, but his head was not disturbed, and it is conceivable enough that this dying criminal might have been able to bring into such correct review, as he was stated to have done, these portions of his dark history. The result of my inquiries and cogitations on the subject was, that the probability was strongly in favour of the substantial truth of this romance of real life, that I considered would be still further substantiated if the *locus in quo*, the Salvages (for to them alone the latitude and longitude pointed), corresponded with the account given of the tomb of the dollars.”
 
 ===Chinese===
-罗宾逊舰长以一种古雅的老派文笔，细细写下了他对克鲁斯供词可信程度的见解。他写道：——「他编造这个故事，会不会怀有某种图利的私心？他先前为何不讲？这桩冷血谋杀，岂非凶残得不可思议？把尸首葬在宝藏之上，岂非过于戏剧化、太像海盗派头？再不然，那西班牙人会不会出于嗜谎之癖、存心迷弄他那位头脑简单的同船伙计而撒谎？又或者，他会不会只是临终呓语？」接着，罗宾逊舰长对自己的疑问一一作了称心的解答：「先说第一重疑难：我对克里斯蒂安·克鲁斯的诚实怀着最坚定的信念，我想，我对他的人品总不至于错看得离谱；他声明非有所发现不领任何酬报，这一点更印证了我的看法：他是个诚实人。其次，至于他把情报扣了四五年才说出口——须知当时与丹麦交战，确实很可能断绝了他与英格兰往来的一切机会。再次，至于行凶时的肆无忌惮与漠然：恐怕这算不得多么不可能的事；天平上只要压进私利，人道不过如一粒尘埃。在我们海军里，我曾亲眼见过为了晋升等等而漠视人命的行径——连出身良善门第的人也在所难免——有此参照，这几个西班牙人处在强烈的诱惑之下、又可以为所欲为的时候，做出这等行径，便足够可以理解了。不过，棺木压在宝藏上头，确实瞧着有几分做戏的气味，倒像是萨德勒泉剧院（Sadler’s Wells）的戏码，或是小说家的笔墨，而不像实情。因此我特意问过克里斯蒂安，尸首为何要这样下葬；他回答说，据他理解，用意在于：万一有人看出他们动土的痕迹，挖开来查究他们干过什么，挖到尸首便会止步，不再往下深挖。至于那西班牙人纯粹出于 *méchanceté*（恶意）而撒谎的猜想——这般行径，与一个无知的西班牙水手全然不称。但最后一层，他会不会是在呓语？这一点我盘问得格外仔细。」克鲁斯答称：「绝无此事，他神志十分清明；他的良心或许不安，头脑却毫不紊乱；况且，这个垂死的罪人竟能如传闻所述的那样，把自己那段黑历史回溯得这般井井有条，也尽在情理之中。」罗宾逊续道：「我对此事反复究诘、再三思量的结果是：这段现实人生的传奇，其大体属实极有可能；我以为，倘若事发之地（*locus in quo*）——萨尔瓦任斯群岛（因为那经纬度唯独指向这几座岛）——与所述银元之墓的情形吻合无间，这一点便更可坐实。」
+
+罗宾逊舰长以一种古雅的老派文笔，细细写下了他对克鲁斯供词可信程度的见解。他写道：——「他编造这个故事，会不会怀有某种图利的私心？他先前为何不讲？这桩冷血谋杀，岂非凶残得不可思议？把尸首葬在宝藏之上，岂非过于戏剧化、太像海盗派头？再不然，那西班牙人会不会出于嗜谎之癖、存心迷弄他那位头脑简单的同船伙计而撒谎？又或者，他会不会只是临终呓语？」接着，罗宾逊舰长对自己的疑问一一作了称心的解答：「先说第一重疑难：我对克里斯蒂安·克鲁斯的诚实怀着最坚定的信念，我想，我对他的人品总不至于错看得离谱；他声明非有所发现不领任何酬报，这一点更印证了我的看法：他是个诚实人。其次，至于他把情报扣了四五年才说出口——须知当时与丹麦交战，确实很可能断绝了他与英格兰往来的一切机会。再次，至于行凶时的肆无忌惮与漠然：恐怕这算不得多么不可能的事；天平上只要压进私利，人道不过如一粒尘埃。在我们海军里，我曾亲眼见过为了晋升等等而漠视人命的行径——连出身良善门第的人也在所难免——有此参照，这几个西班牙人处在强烈的诱惑之下、又可以为所欲为的时候，做出这等行径，便足够可以理解了。不过，棺木压在宝藏上头，确实瞧着有几分做戏的气味，倒像是萨德勒泉剧院（Sadler’s Wells）的戏码，或是小说家的笔墨，而不像实情。因此我特意问过克里斯蒂安，尸首为何要这样下葬；他回答说，据他理解，用意在于：万一有人看出他们动土的痕迹，挖开来查究他们干过什么，挖到尸首便会止步，不再往下深挖。至于那西班牙人纯粹出于 恶意（*méchanceté*）而撒谎的猜想——这般行径，与一个无知的西班牙水手全然不称。但最后一层，他会不会是在呓语？这一点我盘问得格外仔细。」克鲁斯答称：「绝无此事，他神志十分清明；他的良心或许不安，头脑却毫不紊乱；况且，这个垂死的罪人竟能如传闻所述的那样，把自己那段黑历史回溯得这般井井有条，也尽在情理之中。」罗宾逊续道：「我对此事反复究诘、再三思量的结果是：这段现实人生的传奇，其大体属实极有可能；我以为，倘若事发之地（*locus in quo*）——萨尔瓦任斯群岛（因为那经纬度唯独指向这几座岛）——与所述银元之墓的情形吻合无间，这一点便更可坐实。」
 
 ===Original===
 Captain Robinson goes on to state that he inquired at Madeira whether anything had ever been picked up at the Salvages, and was informed that some years before the taffrail of a foreign ship had been found there and two boxes of dollars. Being unable to obtain any precise information, he then proceeded for the islands. On arriving off the Great Salvage, they found it was about a league in circumference, flat at top, and green with salsola or saltwort and other alcalescent plants; and on hauling round the east point opened up a sandy bay with white beach and the little level spot above high-water mark just as they wanted to find it. Captain Robinson asked Christian, “Will this do?” and the man replied, “No doubt, sir, it must be the place.” The captain then sent for the officers, and, pledging them to secrecy that others might not interfere with them, told them all the story, but desired them to announce only half the truth to the men—namely, that they were in search of a murdered man who was supposed to be buried somewhere above high-water mark. Fifty or sixty of the ship’s crew were then landed, provided with all the shovels there were on board, and boarding-pikes; and to encourage them they were told that the discoverer of the coffin should have a reward of one hundred dollars. Their embarrassment, however, was now extreme; the white sand extended round the bay, and a large area intervened between the high-water and the foot of the cliff, which a month would not turn up. They selected the centre of the beach and went beyond high-water mark to where Captain Robinson thought the breaking of the sea and the drainage through the sand might terminate, and where a man would be likely to drop his burden, and then they dug a deep hole, but with no greater success than finding some broken shells and rounded pebbles. The men in the meanwhile were probing with their boarding-pikes in all directions, and digging in every promising spot. This went on for several hours, and finally the captain abandoned the search and ordered the boats on board, and, as night was approaching, and the ship’s situation unsafe, hoisted them in, weighed, and stood out of the bay and shaped course for Madeira. On arriving at Funchal they found other orders and occupation, and had no opportunity of revisiting the spot before their return to England. Nor did the Admiralty of the day, on receiving Captain Robinson’s report, think it worth while to prosecute the matter further.
@@ -840,7 +846,8 @@ Seeing that the Salvages, adjacent as they are to both Madeira and the Canaries,
 I was unable to take a bill of health for our first port of call, as I did not myself know what it would be, our stoppages on the way out entirely depending on our necessities, such as want of water or repairs of any damage to the vessel. If it had been possible to have done so I would have called at no inhabited place until the termination of the expedition; but I was well aware that the lack of something or other would sooner or later drive us into port. I accordingly procured a bill of health for Sydney; not that I had the slightest intention of going there, but I knew that this document would satisfy the authorities of any place at which I was likely to call for stores: every harbour on either side of the Atlantic can be considered as being more or less on the way to Australia, and on entering a port a *visé* of our bill of health would be all that was necessary; for there is no law against zigzagging across the world to one’s destination in a leisurely fashion if one chooses to do so.
 
 ===Chinese===
-我没法为我们的第一停靠港领取健康证书，因为连我自己也不知道那将是哪一个港——去程中的停靠，全然取决于我们的需要，例如缺了淡水，或是船身受损需要修理。倘若办得到，我本打算直到远征终了都不在任何有人烟的地方靠港；但我深知，缺这样少那样，迟早会逼我们进港。于是我领取了一张以悉尼（Sydney）为目的地的健康证书；倒不是我有一丝一毫要去那里的意思，而是我知道，这份文书足以应付我可能前往补给的任何地方的官府：大西洋两岸的每一座港口，都可以说多多少少处在去澳大利亚的半道上；进港时，只消在我们的健康证书上加一道 *visé*（验讫签注）便万事齐备；因为世上并没有哪条法律，禁止一个人从从容容、之字形地绕遍天下再抵达目的地——只要他乐意这么走。
+
+我没法为我们的第一停靠港领取健康证书，因为连我自己也不知道那将是哪一个港——去程中的停靠，全然取决于我们的需要，例如缺了淡水，或是船身受损需要修理。倘若办得到，我本打算直到远征终了都不在任何有人烟的地方靠港；但我深知，缺这样少那样，迟早会逼我们进港。于是我领取了一张以悉尼（Sydney）为目的地的健康证书；倒不是我有一丝一毫要去那里的意思，而是我知道，这份文书足以应付我可能前往补给的任何地方的官府：大西洋两岸的每一座港口，都可以说多多少少处在去澳大利亚的半道上；进港时，只消在我们的健康证书上加一道验讫签注（*visé*）便万事齐备；因为世上并没有哪条法律，禁止一个人从从容容、之字形地绕遍天下再抵达目的地——只要他乐意这么走。
 
 ## V / 五
 
@@ -1070,7 +1077,8 @@ The chart seems to mark these rocks and breakers very correctly, and there is sm
 We rounded the northeast point and opened East Bay. We did not like the look of the anchorage here, which is in ten fathoms, and could see no good landing nor any signs of a sandy beach; so we sailed on and doubled the southeast point and the shoals that extend some way from it, suddenly opening out South Bay, the one in which it seems that the *Prometheus* came to an anchor.
 
 ===Chinese===
-我们绕过东北角，东湾豁然展开。这里的锚地在十英寻水深处，模样不讨我们喜欢，也望不见像样的登岸处和半点沙滩的迹象；于是我们继续行驶，绕过东南角和自那里向外伸出老远的一片浅滩，南湾蓦地展现在眼前——「普罗米修斯号」当年，看来到正是在这座湾里下的锚。
+
+我们绕过东北角，东湾豁然展开。这里的锚地在十英寻水深处，模样不讨我们喜欢，也望不见像样的登岸处和半点沙滩的迹象；于是我们继续行驶，绕过东南角和自那里向外伸出老远的一片浅滩，南湾蓦地展现在眼前——「普罗米修斯号」当年，看来倒正是在这座湾里下的锚。
 
 ===Original===
 And then, to our astonishment, we beheld a very unexpected sight. Rolling easily on the green ocean swell, at some three cables’ length from the shore, lay a small schooner at anchor; her crew﻿—a half-naked, bronzed, and savage-looking lot﻿—were engaged in stowing her mainsail. She was evidently the same schooner we had seen outside. While we had been coasting round the east side of the island, she had followed the west side, and here we had met again. But she was not the only surprise in store for us. There were no sandy dunes in this bay; its shores were steep and rocky, and on either side reefs, on which the sea broke, protected the anchorage to some extent. At the head of one picturesque cove, wherein was evidently the best landing-place, were two small huts, put together of rough stones from the beach, and from these a footpath wound up the bare volcanic cliffs to the green plateau some four hundred feet above. A quantity of barrels were being quickly landed here from one of the schooner’s boats, and several other wild-looking men were carrying these up to a cavern a little way up the rocks behind the huts. The whole formed a wild and fantastic picture. It was just such a scene as Salvator Rosa would have delighted to paint, it would have suited the savage austerity of his style. The rugged cove might well have been the haunt of smugglers or pirates. And who, we wondered, were these people, and what were they doing; these were mysterious proceedings for a desert island! The evident labour of the men while carrying the barrels proved to us that they were very heavy. “Perhaps,” suggested one of us﻿—“perhaps we have just arrived at the right moment to interrupt another band of pirates in the act of hiding another immense treasure.”
@@ -1234,7 +1242,8 @@ We saw many rabbits dodging among the rocks, and gulls and cormorants in quantit
 We walked round the downs, looking over the cliffs into every bay; but we could see no extensive sandy beach such as that described by Captain Robinson. There were small patches of sand here and there, and that was all. The shore was formed of rock and shingle. It is probable that many changes have taken place on this exposed islet since the visit of the *Prometheus*; the sands may have been washed away, and there is no doubt that rocks and rocky landslips are constantly falling from above.
 
 ===Chinese===
-我们绕丘原走了一周，凭崖俯瞰每一处海湾；却始终望不见罗宾逊船长（Captain Robinson）描述的那种大片沙滩。星星点点的小块沙地倒有几处，仅此而已。海岸尽由岩石与砾石构成。这座迎风裸露的小岛，自「普罗米修斯号」造访以来想必已历多变；沙或许早被冲刷殆尽，而且毫无疑问，岩石和崩落的岩块至今还在不断从上方坠落。
+
+我们绕丘原走了一周，凭崖俯瞰每一处海湾；却始终望不见罗宾逊舰长描述的那种大片沙滩。星星点点的小块沙地倒有几处，仅此而已。海岸尽由岩石与砾石构成。这座迎风裸露的小岛，自「普罗米修斯号」造访以来想必已历多变；沙或许早被冲刷殆尽，而且毫无疑问，岩石和崩落的岩块至今还在不断从上方坠落。
 
 ===Original===
 We saw clearly that it would be useless for us to dig in any of these bays; for none of them corresponded with the description given by the Spanish sailor; so we came to the conclusion that our search must be undertaken, if anywhere, on the middle island and not on the Great Salvage.
@@ -1354,7 +1363,8 @@ Picking our way through the outer shoals we made for what appeared to be the bes
 On a sandy slope above the rocks we found the ruined walls of a stone hut. By placing our sails over these we made a snug little house. “And now,” cried our medical adviser, “I suggest that, before doing anything else, we have breakfast.” Our early morning sail on the ocean had given us all a hearty appetite; so a fire was lit, cocoa made, and the ship biscuits and tinned beef were duly appreciated. Then we enjoyed our pipes, and leaving Arthur behind to make the camp as comfortable as he could, we set forth to explore the island. Our first discovery was that the corner on which we had landed became a separate islet at high-water; for it was divided from the bulk of the Great Piton by a broad depression, across which at about three-quarters flood the sea rushed with a violent current. This depression was of rock and lava, and it had been worn into a smooth and level floor by the action of innumerable tides. At low water it was several feet above the sea, so that one could then walk across dryshod.
 
 ===Chinese===
-在岩石上方一片沙坡上，我们发现一座石屋的残墙。把帆往墙上一盖，便成了个舒适的小屋。「我说，」我们的医务顾问嚷道，「我提议别的先别忙，先吃早饭。」清早在洋面上驶了这一程，我们个个胃口大开；于是生了火，煮了可可，船用硬饼干和罐头牛肉也吃得津津有味。随后我们悠然抽了烟斗，把阿瑟留下拾掇营地，让他尽量弄得舒坦，我们便动身探岛。我们的第一个发现是：我们登岸的这个岬角，到满潮时便成了独立的小岛；因为它同一大皮通的主体之间隔着一片宽阔的洼地，潮水涨到约四分之三时，海便裹着湍急的水流从那里奔涌而过。这片洼地由岩石和熔岩构成，经无数个潮汐打磨，磨成了光滑平整的一片底。低潮时它高出海面好几英尺，人可以干着鞋走将过去。
+
+在岩石上方一片沙坡上，我们发现一座石屋的残墙。把帆往墙上一盖，便成了个舒适的小屋。「我说，」我们的医务顾问嚷道，「我提议别的先别忙，先吃早饭。」清早在洋面上驶了这一程，我们个个胃口大开；于是生了火，煮了可可，船用硬饼干和罐头牛肉也吃得津津有味。随后我们悠然抽了烟斗，把阿瑟留下拾掇营地，让他尽量弄得舒坦，我们便动身探岛。我们的第一个发现是：我们登岸的这个岬角，到满潮时便成了独立的小岛；因为它同大皮通的主体之间隔着一片宽阔的洼地，潮水涨到约四分之三时，海便裹着湍急的水流从那里奔涌而过。这片洼地由岩石和熔岩构成，经无数个潮汐打磨，磨成了光滑平整的一片底。低潮时它高出海面好几英尺，人可以干着鞋走将过去。
 
 ===Original===
 We walked along the whole southern shore of the island, and it appeared to us that there were at least three coves to which the Spaniard’s description could apply equally well. We found no inhabitants, but there were frequent signs of the Portuguese fishermen who occasionally visit the islet. We saw many footprints on the sands, showing that some men had been here very recently. We came across their rough stone huts full of fleas, some of their fishing-tackle, mounds of coarse salt, the ashes of their fires, and in one cavern there were stored the large iron pots in which they cooked their food.
@@ -2056,7 +2066,8 @@ The loftiest peak is about three thousand feet above the sea, but on account of 
 As a consequence of the recoil of the rollers from the shore we found that, as we got nearer in, the ocean swell under us increased in height, and rose and fell in an uneasy confused fashion. The breakers were dashing up the cliffs with an ominous roar, showing us that, in all probability, landing would be out of the question for the present.
 
 ===Chinese===
-由于浪涛拍岸后反卷回来，我们发现越往里驶，脚下的洋涌越高，起伏动荡，紊乱不宁。碎浪带着不祥的怒吼冲上峭壁，这情形告诉我们：眼下滑岸多半是想也别想。
+
+由于浪涛拍岸后反卷回来，我们发现越往里驶，脚下的洋涌越高，起伏动荡，紊乱不宁。碎浪带着不祥的怒吼冲上峭壁，这情形告诉我们：眼下登岸多半是想也别想。
 
 ===Original===
 We passed North Point and opened out Northwest Bay. At the farther end of the bay we saw before us the Monument, or Ninepin, as it is called on the charts—a stupendous pinnacle of basaltic rock 850 feet in height, which rises from the edge of the surf, and is detached from the main cliffs.
@@ -2074,7 +2085,8 @@ The scenery was indescribably savage and grand, and its effect was heightened by
 My companions had expected, from what I had told them, to find this islet a strange, uncanny place, barren, torn by volcanic action and generally forbidding, and now they gazed at the shore with amazement, and confessed that my description of its scenery was anything but exaggerated. It would be impossible to convey in words a just idea of the mystery of Trinidad. The very colouring seems unearthly—in places dismal black, and in others the fire-consumed crags are of strange metallic hues, vermilion red and copper yellow. When one lands on its shores this uncanny impression is enhanced. It bears all the appearance of being an accursed spot, whereupon no creatures can live, save the hideous land-crabs and foul and cruel seabirds.
 
 ===Chinese===
-同伴们听我讲过，早料到这小岛是个古怪阴森的去处：荒瘠贫瘠，被火山作用撕扯得支离破碎，总之一派拒人千里的模样。此刻他们望着海岸，个个惊叹不已，承认我对景色的描述丝毫没有夸张。特林达迪的神秘，任凭怎样的文字也难以传达得恰如其分。单是那着色便恍非人间——有的地方一片死黑，有的地方烈火噬过的峰岩泛着奇异的金属色泽，朱红与铜黄。一旦踏上它的海岸，这种阴森之感愈发强烈。这里处处显出一副遭天谴的模样，除了丑陋的陆蟹和污秽凶残的海鸟，什么生灵也活不成。
+
+同伴们听我讲过，早料到这小岛是个古怪阴森的去处：荒凉贫瘠，被火山作用撕扯得支离破碎，总之一派拒人千里的模样。此刻他们望着海岸，个个惊叹不已，承认我对景色的描述丝毫没有夸张。特林达迪的神秘，任凭怎样的文字也难以传达得恰如其分。单是那着色便恍非人间——有的地方一片死黑，有的地方烈火噬过的峰岩泛着奇异的金属色泽，朱红与铜黄。一旦踏上它的海岸，这种阴森之感愈发强烈。这里处处显出一副遭天谴的模样，除了丑陋的陆蟹和污秽凶残的海鸟，什么生灵也活不成。
 
 ===Original===
 We were now coasting under the lee of the island and our progress was but slow, for the high mountains intercepted the wind from us, and we were often becalmed on the oily swell under the hottest sun we had yet experienced. Occasionally a violent squall, but of short duration, would sweep down on us from some ravine and help us along. What wind there was between the squalls came from every point of the compass in turns, and we were constantly taken aback.
@@ -2116,7 +2128,8 @@ But I knew where the safe landing-place was, and soon recognised it again, thoug
 Looking from our anchorage we could see the coast as far as West Point on one side of us, with the head of the Ninepin just visible above the cape; and on the other side as far as the promontory of basaltic columns which forms the western extremity of West Bay, and which I named the Ness.
 
 ===Chinese===
-从锚位望去，一侧的海岸一直看到西角，「九柱石」的顶端刚刚露出海角之上；另一侧则看到那道玄武岩石柱构成的海岬为止——它是西湾的西端，我给它起名叫「内斯」（the Ness）。
+
+从锚位望去，一侧的海岸一直看到西角，「九柱石」的顶端刚刚露出海角之上；另一侧则看到那道玄武岩石柱构成的海岬为止——它是西湾的西端，我给它起名叫「内斯岬」（the Ness）。
 
 ===Original===
 As soon as the sails were stowed I went below with the doctor to talk over our immediate plans. It was now five in the evening, so it was too late to attempt a landing, even if the conditions were favourable, which they were not; for every now and again a sea would break over the pier, sending showers of spray high into the air.
@@ -2236,7 +2249,8 @@ The doctor volunteered to accompany me, and I decided to take him with me. It wa
 After I had made the above explanations to my companions assembled in the saloon, our sportsman, who had been listening attentively, remarked: "Skipper, you have given us plenty of reason for taking Cloete-Smith with you tomorrow and teaching him the roads; but you have omitted the most important reason of all. Let me inform you that you won't get us to do any work on shore on Sundays; so on every Sunday afternoon we will put on our best clothes and the doctor will have to take us over the pass to the pier, where we can do a sort of church-parade, and listen to the band. I suppose there will be a bar there, too, with Theodosius as barman presiding over the rum-barrel."
 
 ===Chinese===
-我向聚在舱厅里的同伴们作完上述解释之后，我们的渔猎好手一直在洗耳恭听，这时开言道：「船长，您讲了一大堆理由，说明明天为什么该带上克卢特-史密斯、教他认路；可您漏掉了最要紧的一条。让我告诉您吧：礼拜天您可别想叫我们在岸上干活；所以每个礼拜天下午，我们都要穿上最好的衣裳，让医生领我们过隘口去码头，在那里来一场教堂游行，再听听乐队演奏。我想那儿多半还该有个酒馆，由西奥多西乌斯（Theodosius）当掌柜，看管那桶朗姆酒。」
+
+我向聚在舱厅里的同伴们作完上述解释之后，我们的渔猎好手一直在洗耳恭听，这时开言道：「船长，您讲了一大堆理由，说明明天为什么该带上克卢特-史密斯、教他认路；可您漏掉了最要紧的一条。让我告诉您吧：礼拜天您可别想叫我们在岸上干活；所以每个礼拜天下午，我们都要穿上最好的衣裳，让医生领我们过隘口去码头，在那里来一场教堂游行，再听听乐队演奏。我想那儿多半还该有个酒馆，由西奥多修斯（Theodosius）当掌柜，看管那桶朗姆酒。」
 
 ## X / 十
 
@@ -2382,13 +2396,15 @@ The following account of this wood is taken from the *Cruise of the Falcon*, and
 Some time after the publication of the *Cruise of the Falcon* I came across an excellent description of Trinidad in Captain Marryat’s novel, *Frank Mildmay*. It is obvious from the following passage, which I quote from that work, that the trees had been long dead at the date of its publication, 1829:﻿—
 
 ===Chinese===
-《猎鹰号巡航记》出版之后过了些时日，我偶然在马里亚特船长（Captain Marryat）的小说《弗兰克·米尔徳梅》（Frank Mildmay）里读到一段对特林达迪的出色描写。从下面引自该书的一段文字可以明白看出：在该书出版的 1829 年，这些树便已枯死多年了：——
+
+《猎鹰号巡航记》出版之后过了些时日，我偶然在马里亚特船长（Captain Marryat）的小说《弗兰克·米尔德梅》（Frank Mildmay）里读到一段对特林达迪的出色描写。从下面引自该书的一段文字可以明白看出：在该书出版的 1829 年，这些树便已枯死多年了：——
 
 ===Original===
 “Here a wonderful and most melancholy phenomenon arrested our attention. Thousands and thousands of trees covered the valley, each of them about thirty feet high; but every tree was dead, and extended its leafless boughs to another﻿—a forest of desolation, as if nature had at some particular moment ceased to vegetate! There was no underwood or grass. On the lowest of the dead boughs, the gannets, and other seabirds, had built their nests, in numbers uncountable. Their tameness, as Cowper says, ‘was shocking to me.’ So unaccustomed did they seem to man that the mothers brooding over their young only opened their beaks, in a menacing attitude, at us as we passed by them. How to account satisfactorily for the simultaneous destruction of this vast forest of trees was very difficult; there was no want of rich earth for nourishment of the roots. The most probable cause appeared to me a sudden and continued eruption of sulphuric effluvia from the volcano; or else by some unusually heavy gale of wind or hurricane the trees had been drenched with salt water to the roots. One or the other of these causes must have produced the effect. The philosopher or the geologist must decide.”
 
 ===Chinese===
-「这里有一桩奇妙而极其凄凉的现象攫住了我们的注意。千千万万棵树覆盖着山谷，每棵约三十英尺高；然而每一棵都是死的，光秃秃的枝桠伸向彼此——一片荒凉的森林，仿佛大自然在某个特定的时刻骤然停止了生发！没有下木，也没有青草。在最低的那些枯枝上，塘鹅和别的海鸟筑了巢，数目不可胜数。正如柯珀（Cowper）所说，它们不怕人的样子『真叫我惊骇』。它们似乎太不习惯于人，以致伏在幼鸟身上的母鸟只朝我们张开嘴，摆出一副恫吓的姿态，任我们从旁走过。要圆满解释这片浩大森林为何同时毁灭，颇为困难；滋养树根的沃土并不匮乏。依我看，最可能的缘故，一是火山突然而持续的硫磺喷气；不然便是一场异常猛烈的大风或飓风，把咸澀的海水一直浇到树根。二者必居其一，其因不出于此。这该留待哲学家或地质学家来裁断。」
+
+「这里有一桩奇妙而极其凄凉的现象攫住了我们的注意。千千万万棵树覆盖着山谷，每棵约三十英尺高；然而每一棵都是死的，光秃秃的枝桠伸向彼此——一片荒凉的森林，仿佛大自然在某个特定的时刻骤然停止了生发！没有下木，也没有青草。在最低的那些枯枝上，塘鹅和别的海鸟筑了巢，数目不可胜数。正如柯珀（Cowper）所说，它们不怕人的样子『真叫我惊骇』。它们似乎太不习惯于人，以致伏在幼鸟身上的母鸟只朝我们张开嘴，摆出一副恫吓的姿态，任我们从旁走过。要圆满解释这片浩大森林为何同时毁灭，颇为困难；滋养树根的沃土并不匮乏。依我看，最可能的缘故，一是火山突然而持续的硫磺喷气；不然便是一场异常猛烈的大风或飓风，把咸涩的海水一直浇到树根。二者必居其一，其因不出于此。这该留待哲学家或地质学家来裁断。」
 
 ===Original===
 Captain Marryat was evidently unaware that these dead trees are to be found on the heights 3,000 feet above the sea-level as well as in the valleys, or he would not have suggested salt water as the cause of their destruction.
@@ -2442,7 +2458,8 @@ The plateau we were on was covered with a luxuriant vegetation, for in addition 
 It seemed strange to find so beautiful a garden, high up, almost unapproachable for the perils that surround it, throned as it is on a wilderness of rock rising up to it in chaotic masses and sheer precipices from the shore far below. The sailors under Frank Mildmay discovered this grove before me. In all his descriptions of places and scenery Captain Marryat is singularly faithful to the truth, even in the minutest details. In this respect indeed he is more conscientious in his works of fiction than are most travellers in their presumedly true narratives. The most minute and accurate description of Trinidad that I have come across is in *Frank Mildmay*, and it is easy to identify every spot mentioned in that book. The author must himself have visited this strange place, and his imagination was strongly stirred by it. He gives us graphic pictures of “the iron-bound coast with high and pointed rocks, frowning defiance over the unappeasable and furious waves which break incessantly at their feet.” His hero also experiences the usual difficulty in landing; men and boat are nearly lost, and in all his thrilling narrative there is not the least exaggeration. All the events described might well have happened, and probably did happen.
 
 ===Chinese===
-在这样高的地方竟有如此美丽的一座花园，四围险象环生，几乎无从企及——它端坐在一片荒岩的宝座之上，那片荒岩从底下远远的海滩拔起，乱石成堆、绝壁直上，一路拥到它的脚下。弗兰克·米尔徳梅手下的水手们比我更早发现了这片树丛。马里亚特船长描写地方与景色时极其忠于真实，连最细枝末节之处也不含糊。在这一点上，他写虚构小说确实比大多数旅行家写号称纪实的游记更加诚实。我读到过的对特林达迪最细致、最准确的描述，就数《弗兰克·米尔徳梅》里那段，书中提到的每一处地点都容易对号入座。作者必定亲自到过这个奇异之地，他的想象力也为此深深激荡。他为我们绘声绘色地描画出「铁岸森然，高岩尖耸，对着脚下永不平息、狂怒不止、频频拍击的巨浪怒目相抗」。他笔下的主人公登岸时也尝了寻常的那份艰难，人与小艇几乎俱遭不测；而他通篇惊心动魄的叙述里，没有丝毫夸张。所写的一切事件都完全可能发生过，多半也确实发生过。
+
+在这样高的地方竟有如此美丽的一座花园，四围险象环生，几乎无从企及——它端坐在一片荒岩的宝座之上，那片荒岩从底下远远的海滩拔起，乱石成堆、绝壁直上，一路拥到它的脚下。弗兰克·米尔德梅手下的水手们比我更早发现了这片树丛。马里亚特船长描写地方与景色时极其忠于真实，连最细枝末节之处也不含糊。在这一点上，他写虚构小说确实比大多数旅行家写号称纪实的游记更加诚实。我读到过的对特林达迪最细致、最准确的描述，就数《弗兰克·米尔德梅》里那段，书中提到的每一处地点都容易对号入座。作者必定亲自到过这个奇异之地，他的想象力也为此深深激荡。他为我们绘声绘色地描画出「铁岸森然，高岩尖耸，对着脚下永不平息、狂怒不止、频频拍击的巨浪怒目相抗」。他笔下的主人公登岸时也尝了寻常的那份艰难，人与小艇几乎俱遭不测；而他通篇惊心动魄的叙述里，没有丝毫夸张。所写的一切事件都完全可能发生过，多半也确实发生过。
 
 ===Original===
 Of the grove he says:﻿—“The men reported that they had gained the summit of the mountain, where they had discovered a large plain, skirted by a species of fern-tree from twelve to eighteen feet high﻿—that on this plain they had seen a herd of goats; and among them could distinguish one of enormous size which appeared to be their leader. They also found many wild hogs.”
@@ -2516,7 +2533,8 @@ We crawled along the cliff-side for a long way, looking over at every point; but
 We attempted yet another ravine, which I did not recognise as *the* one, but which might prove to be it nevertheless, for I had to confess that I was quite at sea. This in time led us to a sloping shelf of rock overhanging another precipice. This shelf was extremely slippery, for the stream flowed over it in a thin film and it was covered with a short moss. This, too, exactly corresponds with a description in *Frank Mildmay*, that excellent guide to Trinidad, and what is said about the spot in that work may serve as a warning to any﻿—if such there ever be﻿—who may meditate a tour on this island. Two of Mildmay’s sailors had been lost while goat-hunting, so he sets forth in search of them. “I was some yards in advance of my companions,” he says, “and the dog a little distance from me, near the shelving part of a rock terminating in a precipice. The shelf I had to cross was about six or seven feet wide and ten or twelve long, with a very little inclined plane towards the precipice, so that I thought it perfectly safe. A small rill of water trickled down from the rock above it, and, losing itself among the moss and grass, fell over the precipice below, which, indeed, was of a frightful depth. This causeway was to all appearance safe, compared with many which we had passed, and I was just going to step upon it when my dog ran before me, jumped on the fatal pass﻿—his feet slipped from under him﻿—he fell and disappeared over the precipice! I started back﻿—I heard a heavy squelch and a howl; another fainter succeeded, and all was still. I advanced with the utmost caution to the edge of the precipice, where I discovered that the rill of water had nourished a short moss, close and smooth as velvet, and so slippery as not to admit of the lightest footstep; this accounted for the sudden disappearance and, as I concluded, the inevitable death of my dog.” Later on, far below, he found “the two dead bodies of our companions and that of my dog, all mangled in a shocking manner; both, it would appear, had attempted to cross the shelf in the same careless way which I was about to do when Providence interposed the dog in my behalf.” The adventures of Frank Mildmay and his crew on Trinidad are recorded with such realism and with﻿—as I have before said﻿—such accuracy of local colouring, that I suspect Captain Marryat in this portion of his work is recounting his personal experiences.
 
 ===Chinese===
-我们又试了一道裂谷。我说不清它究竟是不是那一条，但它说不定偏偏就是，因为我不得不承认，自己已经全然摸不着头脑了。这谷到头来把我们引到一方斜斜的石台上，台外又临着一道绝壁。石台滑得厉害，因为溪水在上面敷着薄薄一层流过，台上又生着短短的青苔。这一节恰与《弗兰克·米尔徳梅》——那部特林达迪绝好的指南——里的一段描写吻合；书中关于此处的记述，对任何当真想上这岛游历的人——倘若世上果真有这样的人——都可作一份鉴戒。米尔徳梅手下有两名水手猎山羊时走失了，他便动身去寻。「我走在同伴们前头几码，」他写道，「狗离我不远，在一方岩石的斜台近旁，那石台尽头便是绝壁。我要横穿的这道石台约六七英尺宽、十一二英尺长，朝绝壁那一面稍稍倾斜，因此我以为它万无一失。一缕细流从上方的岩石渗下来，隐没于苔藓与草间，再从下面的绝壁上跌落下去；那绝壁委实深得骇人。与我们已经走过的许多石台相比，这道路面上看去是安全的；我正要踏上去，我的狗抢在前面跑过，跳上了那条夺命通道——它脚下一滑——跌了下去，翻过绝壁没了踪影！我猛地缩回——听见一声沉闷的扑响和一声哀嚎；接着又是一声，弱了些，随后万籁俱寂。我极其小心地挪到绝壁边缘，才发现那缕细流滋养出一层短苔，密实平滑如天鹅绒，滑得连最轻的脚步也站不住；这一下才解释了它何以骤然消失，也正如我所推断的，解释了我的狗不可避免的死。」随后，在下方深处，他找到了「我们两名同伴的尸体和我那条狗的尸体，全都残破得骇人；看来两人都是想以我方才险些采用的同样漫不经心的方式横穿石台，而那时，是天意把狗遣来替我挡了灾」。弗兰克·米尔徳梅和他一伙人在特林达迪的历险，写得如此逼真，又——如我先前所说——带着如此精确的地方色彩，以致我疑心马里亚特船长在这一部分写的正是他本人的亲身经历。
+
+我们又试了一道裂谷。我说不清它究竟是不是那一条，但它说不定偏偏就是，因为我不得不承认，自己已经全然摸不着头脑了。这谷到头来把我们引到一方斜斜的石台上，台外又临着一道绝壁。石台滑得厉害，因为溪水在上面敷着薄薄一层流过，台上又生着短短的青苔。这一节恰与《弗兰克·米尔德梅》——那部特林达迪绝好的指南——里的一段描写吻合；书中关于此处的记述，对任何当真想上这岛游历的人——倘若世上果真有这样的人——都可作一份鉴戒。米尔德梅手下有两名水手猎山羊时走失了，他便动身去寻。「我走在同伴们前头几码，」他写道，「狗离我不远，在一方岩石的斜台近旁，那石台尽头便是绝壁。我要横穿的这道石台约六七英尺宽、十一二英尺长，朝绝壁那一面稍稍倾斜，因此我以为它万无一失。一缕细流从上方的岩石渗下来，隐没于苔藓与草间，再从下面的绝壁上跌落下去；那绝壁委实深得骇人。与我们已经走过的许多石台相比，这道路面上看去是安全的；我正要踏上去，我的狗抢在前面跑过，跳上了那条夺命通道——它脚下一滑——跌了下去，翻过绝壁没了踪影！我猛地缩回——听见一声沉闷的扑响和一声哀嚎；接着又是一声，弱了些，随后万籁俱寂。我极其小心地挪到绝壁边缘，才发现那缕细流滋养出一层短苔，密实平滑如天鹅绒，滑得连最轻的脚步也站不住；这一下才解释了它何以骤然消失，也正如我所推断的，解释了我的狗不可避免的死。」随后，在下方深处，他找到了「我们两名同伴的尸体和我那条狗的尸体，全都残破得骇人；看来两人都是想以我方才险些采用的同样漫不经心的方式横穿石台，而那时，是天意把狗遣来替我挡了灾」。弗兰克·米尔德梅和他一伙人在特林达迪的历险，写得如此逼真，又——如我先前所说——带着如此精确的地方色彩，以致我疑心马里亚特船长在这一部分写的正是他本人的亲身经历。
 
 ===Original===
 So, foiled once again, we reascended the ravine and walked along the edge of the mountains, till we came to a projecting rock that commanded an extensive view over the cliffs. Here we sat down and discussed the problem before us. I assured the doctor that my ravine was certainly close to us somewhere, but that I altogether failed to identify it among the ravines before us, though I carried in my mind’s eye a very vivid picture of its appearance.
@@ -2854,7 +2872,8 @@ As it would not take us much out of our way to satisfy our curiosity, we climbed
 We drank our fill, and found the water cool and delicious, but slightly fishy in flavour, for the large white gannets thronged the hills above. This is the most considerable stream on the island, and the only one that reaches the weather shore, all the others, as I have explained, being sucked up high above by the slopes of debris. This drains an extensive area, and several ravines meet at the head of the gully, each contributing its share of water. Among others was one of the ravines we had attempted to descend on the previous day, and which had led us to the brink of the precipice. From below we could now see the whole face of that precipice—a fearful wall of black rock, with a thin thread of water falling over it.
 
 ===Chinese===
-我们喝了个痛快，只觉水又清凉又甘美，只是略带鱼腥——上头的群山上正糜集着那种白色大塘鹅。这是全岛水量最足的一条溪，也是唯一流得到向风岸的一条；如我先前解释过的，其余各条都在高处便被碎石坡吸干了。它汇集一大片地域的来水，好几道谷在沟头上相聚，各自捐出一份水。其中就有我们前一天试图下去、结果被引到绝壁边缘的那道谷。此刻从下面望去，那面绝壁的整幅壁身尽收眼底——一堵骇人的黑岩高墙，一线细流贴着墙身跌落。
+
+我们喝了个痛快，只觉水又清凉又甘美，只是略带鱼腥——上头的群山上正云集着那种白色大塘鹅。这是全岛水量最足的一条溪，也是唯一流得到向风岸的一条；如我先前解释过的，其余各条都在高处便被碎石坡吸干了。它汇集一大片地域的来水，好几道谷在沟头上相聚，各自捐出一份水。其中就有我们前一天试图下去、结果被引到绝壁边缘的那道谷。此刻从下面望去，那面绝壁的整幅壁身尽收眼底——一堵骇人的黑岩高墙，一线细流贴着墙身跌落。
 
 ===Original===
 We walked down the gully, and found that the stream, not only crossed the down, but flowed right across the sands into the sea, the volume of water being too great to allow of its being all swallowed up by the thirsty soil on the way. We should have been more comfortable in our camp on the night before had we known there was a stream so near to us, and would have drunk our fill, instead of doling out to each other thimblefuls of water with a grudging hand. It was strange, too, that I had not discovered this river when I was here before. I had then, on descending from the mountains, turned to the right, even as we had done on the previous day, and suffered much from want of water; whereas, had I turned to the left, I should have come upon this generous supply after a few minutes' walk.
@@ -3024,7 +3043,8 @@ As it appeared that they were bent on sailing round the island, and might not be
 However, it produced the desired effect: we saw the yacht sail clear of the point again, on the starboard tack, bear away, and run down the coast towards us. And now, at the suggestion, as I afterwards learnt, of Arthur Cotton, who ought to have known better, but who, as having been here before with me, professed to be well acquainted with the pilotage of Trinidad, the anchor was let go, to my horror, quite close to the edge of the breakers. Our vessel was now in very convenient proximity to the end of the pier, it is true, but in a most perilous position: for no sea-room had been allowed her—a very necessary precaution under these cliffs, where the wind is never steady—and I saw that, when the anchor was weighed again, we should run great risk of being carried on to the rocks by the rollers before we could get the yacht under command.
 
 ===Chinese===
-不过，火到底收到了预期的效果：我们望见游艇重新驶出海岬，抢着右舷风，转舵顺浪，沿海岸朝我们驰来。这时——我后来才得知——是亚瑟·科顿（Arthur Cotton）出的主意把锚抛了下去；此人本该更明白些轻重，只因先前随我来过此地，便自诩深谙特林达迪的引航门道。锚落之处，竟紧贴着碎浪的边缘，吓得我魂飞魄散。不错，我们的船此刻离天然码头尽头确实近便得很，处境却凶险至极：没有给她留出半点回旋的水域——在这些崖壁之下，风从无定准，这一防范本是万不可省的——我看得分明，待到再度起锚，不等游艇受舵控制，我们便大有被滚浪掼上礁石之虞。
+
+不过，火到底收到了预期的效果：我们望见游艇重新驶出海岬，抢着右舷风，转舵顺浪，沿海岸朝我们驰来。这时——我后来才得知——是阿瑟·科顿出的主意把锚抛了下去；此人本该更明白些轻重，只因先前随我来过此地，便自诩深谙特林达迪的引航门道。锚落之处，竟紧贴着碎浪的边缘，吓得我魂飞魄散。不错，我们的船此刻离天然码头尽头确实近便得很，处境却凶险至极：没有给她留出半点回旋的水域——在这些崖壁之下，风从无定准，这一防范本是万不可省的——我看得分明，待到再度起锚，不等游艇受舵控制，我们便大有被滚浪掼上礁石之虞。
 
 ===Original===
 It may be imagined what was my condition of mind when I realised all this, and the doctor was naturally as savage as myself. We stood on the pier and watched the men as they lowered the sails and then launched the whaleboat in order to fetch us off. Powell, Pursell, and two of the paid hands manned the boat. The sea was now so high that they could not approach very near to the shore. The waves were dashing high up the sides of the pier, and, in recoiling, rushed across the end of it in the form of a cascade.
@@ -3048,7 +3068,8 @@ Once safe on the deck of the *Alerte* I listened to an explanation of the extrao
 It seemed that either the yacht had dragged her anchor, or it was supposed that she had dragged her anchor—for the opinions on the matter were at variance—so the anchor was weighed, and, of course, as the chain got short, the yacht, even if she had not done so before, began to drag at a merry pace. Then sail was hoisted. By this time she had drifted very close to the rocks, but, as far as I understand, she was filling and would soon have been in safety again, when, for some reason or other, down went the anchor, and she lay rolling about close under the rocky Ness and the dangerous islets that lie off it. Up came the anchor once more, and this time the yacht drove so very near to the rocks that everyone on board gave her up as lost, and some were looking out for the safest spot on shore to swim to. A high sea was breaking over the cliffs—one touch and she would have broken up. And now, as by a miracle—for I don’t know how it happened, and no one on board seems to have known—the vessel got way on her and forged ahead, so that she became manageable, and was steered out to sea, clear of danger.
 
 ===Chinese===
-原来，要么是游艇走了锚，要么是众人以为她走了锚——这桩公案众说纷纭——于是起了锚；自然，锚链一短，游艇便开始撒欢似的拖着锚疾漂，哪怕先前并未如此。接着又升起了帆。这时她已漂得离礁石极近；但据我理解，当时她帆已吃满风，眼看就要脱险归安，却不知出于什么缘故，锚又抛了下去，她便紧挨着嶙峋的尼斯岬（Ness）和岬外那几座凶险的小岛，横冲直撞地翻腾摇摆。锚再一度起了上来，这一回游艇直往礁石上逼，近得船上人人只道她完了，有些人已在物色岸上最稳妥、可以泅水逃命的去处。巨浪正扑过崖顶——只消碰上一下，她便粉身碎骨。就在这时，仿佛有神迹一般——因为我不知道这是怎么成的，船上似乎也没人知道——船身得了进速，硬是向前拱去，于是重新受了控，被驶出外海，脱离了险境。
+
+原来，要么是游艇走了锚，要么是众人以为她走了锚——这桩公案众说纷纭——于是起了锚；自然，锚链一短，游艇便开始撒欢似的拖着锚疾漂，哪怕先前并未如此。接着又升起了帆。这时她已漂得离礁石极近；但据我理解，当时她帆已吃满风，眼看就要脱险归安，却不知出于什么缘故，锚又抛了下去，她便紧挨着嶙峋的内斯岬和岬外那几座凶险的小岛，横冲直撞地翻腾摇摆。锚再一度起了上来，这一回游艇直往礁石上逼，近得船上人人只道她完了，有些人已在物色岸上最稳妥、可以泅水逃命的去处。巨浪正扑过崖顶——只消碰上一下，她便粉身碎骨。就在这时，仿佛有神迹一般——因为我不知道这是怎么成的，船上似乎也没人知道——船身得了进速，硬是向前拱去，于是重新受了控，被驶出外海，脱离了险境。
 
 ===Original===
 That she had been very nearly wrecked there can be no doubt, and that this had been due to very awkward handling was also certain. I was myself much to blame for the serious risk the poor old vessel had incurred. Had I left the doctor in charge on board, in his capacity of mate, while I was exploring the island, he would, no doubt, have extricated the yacht from her difficulty as soon as she began to drag—an easy task. I did not consider that there was anyone else among the volunteers capable of undertaking the responsibility of command, but I was under the impression—wrongly it seems—that the five paid hands on board would have had the common sense to give her more chain when they perceived that the wind was freshening. Ted, for instance, was bos’n, and might have taken it upon himself to do this, as was indeed his understood duty when no officers were on board.
@@ -3072,7 +3093,8 @@ I made up my mind never from this time to leave the vessel, even for a short tim
 But the danger was not all over yet. The vessel was now tumbling about in the high swell at the edge of the breakers, the wind had dropped, and to have weighed the anchor would have been to have run great risk of being carried on to the rocks by the rollers. So, as she was safe where she was for the time, I saw it was advisable to wait until the conditions should be more favourable, before shifting our anchorage. The doctor and myself enjoyed our square meal to which we had been looking forward, and then I turned in to sleep, giving orders that I should be called at four in the afternoon.
 
 ===Chinese===
-然而危险尚未全了过去。船此刻在碎浪边缘的高涌里翻腾颠簸，风已停息，此时起锚，便大有被滚浪掼上礁石之险。好在她暂泊原地还算安稳，我看还是等条件更有利些再换锚地为妥。我和医生美美享用了一路盼望的那顿饭菜，随后我便翻身睡下，吩咐下午四点叫醒我。
+
+然而危险尚未完全过去。船此刻在碎浪边缘的高涌里翻腾颠簸，风已停息，此时起锚，便大有被滚浪掼上礁石之险。好在她暂泊原地还算安稳，我看还是等条件更有利些再换锚地为妥。我和医生美美享用了一路盼望的那顿饭菜，随后我便翻身睡下，吩咐下午四点叫醒我。
 
 ===Original===
 At four the sea had gone down a good deal and there was a moderate breeze, so I decided to move to a safer berth. We hoisted the sails and, while we were getting the anchor up, I took the precaution, seeing what little sea-room we had, of putting the whaleboat in the water, with a long line fastened to the yacht’s bows, ready to pull her head round and tow her seawards should she not cant in the right direction.
@@ -3472,7 +3494,8 @@ There are other pirates here as well, of a meaner description, who, being able t
 But these other robbers have taken to dishonest ways from sheer laziness and lack of principle. Their favourite method is to seize a smaller fisher by the throat, and hold him under water until he is half drowned and has to disgorge his fish. Sometimes two or three plucky little birds will assist a neighbour in resisting the big bully, and often drive him off discomfited. We witnessed several most exciting combats of this description.
 
 ===Chinese===
-但这另一伙强盗走上不法之路，纯是出于懒惰和无行。它们惯用的手法，是咬住一只较小的捕鱼鸟的喉咙，把它按在水里呛得半死，逼它吐出鱼来。有时两三只有胆气的小鸟会帮着邻鸟抵抗那大恶霸，还常把杀得它铩羽而退。这样的鏖战我们目睹了好几场，回回惊心动魄。
+
+但这另一伙强盗走上不法之路，纯是出于懒惰和无行。它们惯用的手法，是咬住一只较小的捕鱼鸟的喉咙，把它按在水里呛得半死，逼它吐出鱼来。有时两三只有胆气的小鸟会帮着邻鸟抵抗那大恶霸，还常把它赶得铩羽而退。这样的鏖战我们目睹了好几场，回回惊心动魄。
 
 ===Original===
 We skinned the birds we killed, and I have brought these specimens home with me. Of fish we now caught plenty. We salted and sun-dried some, but these were not a great success, and had a rank flavour in consequence of their oily nature.
@@ -3728,7 +3751,8 @@ The turtle were now so plentiful that we could have caught in a fortnight suffic
 We did not neglect the other useful products of the island. We gathered the wild beans, and found them a very welcome addition to our diet. Of fish we always had plenty. Powell was our great fisherman, and was the inventor of the seine constructed of wire-fencing which I have already described. In addition to the edible fish I have mentioned as swarming in these waters there are several other species that we looked upon with some doubt, and refrained from eating. Some of these were of quaint forms and dazzling colours, so that their appearance seemed to warn us of their poisonous nature. There were fish of brilliant blue, others with stripes of white and purple, others with vermilion fins and yellow bands like those of a wasp. Sea-snakes abounded in the pools. These, according to an Italian cook we had on the *Falcon*, are edible; but we did not venture to try them. They attain the length of five feet and are of a grey colour, with yellow stripes. They appear to be of savage disposition, for, when harpooned, they twist about and bite with fury anything within their reach.
 
 ===Chinese===
-岛上其他有用的出产，我们也没有怠慢。我们采来野豆子，发觉它们很受欢迎，给伙食添了新花样。鱼则从来管够。鲍威尔是我们这里的钓鱼大家，我已描述过的那张铁丝围网做的拉网，发明人便是他。除了我提过在这片水域里成群洄游的可食鱼类之外，还有几种我们看着犯嘀咕、没敢吃的鱼。有的模样古怪、颜色晃眼，那副长相就像在警告我们它们有毒。有通体亮蓝的鱼，有带白紫条纹的，有长着朱红鳍、黄条纹黄得像胡蜂腰带的。水潭里海蛇成群。据我们在猎鹰号上时的一位意大利厨子说，这东西能吃；但我们没敢尝试。它们能长到五英尺长，灰色，带黄条纹。看那性情颇为凶悍，因为一旦被鱼叉叉中，它们便狂扭身子，够得着什么就狂咬什么。
+
+岛上其他有用的出产，我们也没有怠慢。我们采来野豆子，发觉它们很受欢迎，给伙食添了新花样。鱼则从来管够。鲍威尔是我们这里的钓鱼大家，我已描述过的那张铁丝围网做的拉网，发明人便是他。除了我提过在这片水域里成群洄游的可食鱼类之外，还有几种我们看着犯嘀咕、没敢吃的鱼。有的模样古怪、颜色晃眼，那副长相就像在警告我们它们有毒。有通体亮蓝的鱼，有带白紫条纹的，有长着朱红鳍、黄条纹黄得像胡蜂腰带的。水潭里海蛇成群。据我们在「猎鹰号」上时的一位意大利厨子说，这东西能吃；但我们没敢尝试。它们能长到五英尺长，灰色，带黄条纹。看那性情颇为凶悍，因为一旦被鱼叉叉中，它们便狂扭身子，够得着什么就狂咬什么。
 
 ===Original===
 I stayed on shore altogether for a fortnight, and kept a journal of our proceedings, which, together with several sketches, specimens of the flora, and other articles, were washed out of the lifeboat and lost when we abandoned the island. The loss of the journal, however, matters little, for our life on shore was almost devoid of incident, and was chiefly made up of monotonous work with pick, shovel, and wheelbarrow.
@@ -4254,9 +4278,8 @@ February 3.﻿—This morning very clear; so see distinctly for first time the t
 February 4.﻿—Sail into bay. Still high surf. A signal flying on shore which we cannot distinguish, so sail somewhat nearer in. Are becalmed under Sugarloaf. Then a squall﻿—then taken aback by another squall﻿—then calm again. We drift towards Noah’s Ark, up whose face the sea is breaking fifty or sixty feet high. Another squall; wear vessel and clear out of bay. A very squally day, with baffling winds making it more than usually dangerous to enter the bay.
 
 ===Chinese===
-2 月 4 日——驶入湾中。碎浪依然高猛。岸上飘着一面我们辨不出的信号旗，于是稍稍驶近了些。到了糖面包山脚下便陷入无风。接着一阵狂风——又被另一阵狂风顶反了帆——复归于无风。我们朝「诺亚方舟」漂去，海浪正扑上它那面崖壁，掀起五六十英尺高。又来一阵狂风；掉转船头，驶出湾去。这日狂风阵阵，乱风离谱，进湾比平常凶险得多。
 
----
+2 月 4 日——驶入湾中。碎浪依然高猛。岸上飘着一面我们辨不出的信号旗，于是稍稍驶近了些。到了糖面包山脚下便陷入无风。接着一阵狂风——又被另一阵狂风顶反了帆——复归于无风。我们朝「诺亚方舟」漂去，海浪正扑上它那面崖壁，掀起五六十英尺高。又来一阵狂风；掉转船头，驶出湾去。这日狂风阵阵，乱风离谱，进湾比平常凶险得多。
 
 ===Original===
 At last, on February 5, after having made three vain attempts to cross the barrier of tumbling surf, the whaleboat was successfully launched, and we saw her come out safely from the line of breakers at the end of the bay; then the men pulled away towards us, visible one moment as the boat rose to the top of the swell, and hidden the next moment from our sight by the rollers as she sank into the valleys between them.
@@ -4312,9 +4335,8 @@ The doctor told me that the surf had been exceedingly heavy recently, and that a
 The adventures of the shore-party during our absence, the visit of the man-of-war, and the marvellous escape from drowning of several of our men, were very interesting to hear. Mr. Pursell, as being one of those on shore, can tell the story better than I can, and he has kindly written for me the following account of all that occurred whilst the yacht was away. His narrative commences with our separation on December 30.
 
 ===Chinese===
-我不在的这段时间里岸上队伍的种种历险、军舰的来访、我们几个人从溺水边缘死里逃生的奇遇，听来津津有味。珀塞尔先生既是岸上的一员，讲这段故事自然比我更在行，他好心地替我写下下面这篇记述，把游艇离去期间发生的一切记录在案。他的叙述从我们 12 月 30 日分手讲起。
 
----
+我不在的这段时间里岸上队伍的种种历险、军舰的来访、我们几个人从溺水边缘死里逃生的奇遇，听来津津有味。珀塞尔先生既是岸上的一员，讲这段故事自然比我更在行，他好心地替我写下下面这篇记述，把游艇离去期间发生的一切记录在案。他的叙述从我们 12 月 30 日分手讲起。
 
 ===Original===
 After parting with our comrades on the *Alerte*, we made haste to get ashore again, as the weather looked threatening, and there was every prospect of a rough landing. As soon as we had turned the corner of Treasure Bay we found that the wind was blowing hard right on shore, and that the sea had begun to break heavily on the beach, throwing dense masses of spray into the air, which glistened like silver in the sunshine—a magnificent sight, but one which portended a good ducking for us. However, there was no help for it; we had to make the best of it and get ashore somehow.
@@ -4398,7 +4420,8 @@ For another fortnight we dug steadily on, gradually getting worn out with the ha
 The yacht had now been away three weeks, and we began to look forward to her return. We kept a good lookout, expecting to see her at any moment turn the corner of Treasure Bay. Just at this time we found considerable difficulty in obtaining fish. The weather had been bad for many days, the wind strong and squally from the northeast, and a heavy surf running on the shore. The effect of this on our sandy beach was to completely change its shape and appearance, and the little pool, in which we used to catch small fish with our wire-netting, entirely disappeared. Moreover, although Powell was energetic, and indeed very often rash, in venturing out on to the rocks with his bamboo rod, the seas now constantly broke right over them, so that another of our food-supplies was cut off.
 
 ===Chinese===
-游艇这时已经走了三个星期，我们开始盼她回来。我们时刻留意瞭望，只等地随时从宝藏湾的拐角转出来。偏在这当口，弄鱼成了大难事。连日天气恶劣，风从东北方刮得又猛又乱，岸上碎浪高涨。我们那片沙滩被折腾得面目全非，往常用来以铁丝网捞小鱼的水潭整个不见了。再说，鲍威尔虽然劲头十足——冒冒失失的时候也着实不少——肯拿着竹钓竿冒险上礁石，可如今海浪动不动就整个扑过礁顶，我们的又一宗吃食来源就这样断了。
+
+游艇这时已经走了三个星期，我们开始盼她回来。我们时刻留意瞭望，只等她随时从宝藏湾的拐角转出来。偏在这当口，弄鱼成了大难事。连日天气恶劣，风从东北方刮得又猛又乱，岸上碎浪高涨。我们那片沙滩被折腾得面目全非，往常用来以铁丝网捞小鱼的水潭整个不见了。再说，鲍威尔虽然劲头十足——冒冒失失的时候也着实不少——肯拿着竹钓竿冒险上礁石，可如今海浪动不动就整个扑过礁顶，我们的又一宗吃食来源就这样断了。
 
 ===Original===
 On Sunday, January 19, we had an unexpected and most welcome visit. As we turned out of our banqueting hall after breakfast, we saw, to our amazement, a large man-of-war standing right into the bay from the southeast. Our camp was instantly a scene of excitement. We got out our glasses and strained our eyes to make out her nationality.
@@ -4598,15 +4621,15 @@ The shore-party were glad of a holiday on the yacht after all their labours and 
 We sailed by the different points which we now knew so well—the Ness, the Pier, the Ninepin—and at last doubled North Point. This extremity of the island is extremely wild and desolate, and is utterly inaccessible. Many of the sharp pinnacles which cap the mountains are out of the perpendicular, and lean threateningly over the sea. I have already explained that the different species of birds occupy different portions of the island; the crags by North Point are inhabited by the frigate-birds and sea-hawks.
 
 ===Chinese===
-我们驶过一座座如今已熟稔之至的海岬——「内斯」、天然码头、「九柱石」——末了绕过北角。岛的这一端极其荒凉僻远，全然无法靠近。许多覆在山顶的尖峰都已偏离垂直，阴森森地朝大海倾侧过来。我早已说明过，不同种类的海鸟各占岛的一隅；北角一带的峭壁上，栖的是军舰鸟和海鹰。
+
+我们驶过一座座如今已熟稔之至的海岬——内斯岬、天然码头、「九柱石」——末了绕过北角。岛的这一端极其荒凉僻远，全然无法靠近。许多覆在山顶的尖峰都已偏离垂直，阴森森地朝大海倾侧过来。我早已说明过，不同种类的海鸟各占岛的一隅；北角一带的峭壁上，栖的是军舰鸟和海鹰。
 
 ===Original===
 We coasted along the weather side of the island, and when we were nearly opposite to the Portuguese settlement the wind dropped and we had to man the whaleboat and tow the yacht seaward; for we found that she was gradually sagging before the swell towards the reefs, on which the sea was breaking heavily. We could not get round the island, so sailed back, before a very light wind, to Southwest Bay, and hove to as usual for the night.
 
 ===Chinese===
-我们沿着岛的向风一岸行驶，待到差不多与葡萄牙人的屯居地遥遥相对时，风息了，只得派人上捕鲸艇，把游艇朝外海拖去；因为我们发觉她正被涌浪缓缓压向礁石，而礁上的浪崩得凶猛。环岛一周既然办不成，我们便乘着极微的风驶回西南湾，照例停船过夜。
 
----
+我们沿着岛的向风一岸行驶，待到差不多与葡萄牙人的屯居地遥遥相对时，风息了，只得派人上捕鲸艇，把游艇朝外海拖去；因为我们发觉她正被涌浪缓缓压向礁石，而礁上的浪崩得凶猛。环岛一周既然办不成，我们便乘着极微的风驶回西南湾，照例停船过夜。
 
 ===Original===
 Work was resumed the next day, and a boatload of stores was sent on shore. The newly-formed sandbank which I have mentioned appeared to increase and become a more serious obstacle to landing every day. On this occasion the boat again drove her stem into the sand as she crossed this shoal, and the next wave swamped and capsized her, so that boat, men, and stores were tumbling about in the deep water between the sandbank and the shore.
@@ -4690,9 +4713,8 @@ When the watering-party returned we had done with Trinidad; so both boats were h
 A tot of rum was served out to each hand, we bade farewell to Trinidad, the foresail was allowed to draw, and we sailed away.
 
 ===Chinese===
-每人分发了一盅朗姆酒，我们向特林达迪道了别，放开前帆兜风，扬帆而去。
 
----
+每人分发了一盅朗姆酒，我们向特林达迪道了别，放开前帆兜风，扬帆而去。
 
 ===Original===
 It had long since been decided that, whether the treasure was discovered or not, we should sail from our desert island to its wealthy namesake, Trinidad in the West Indies—a very different sort of a place. The distance between the two Trinidads is, roughly, 2,900 miles; but we knew that the voyage before us was not likely to be a lengthy one, for everything is in favour of a vessel bound the way we were going. In the first place, it was very unlikely that we should encounter head winds between our islet and Cape St. Roque, and from that point we should most probably have the wind right aft for the rest of the way, as the trade-winds blow regularly along the coasts of north Brazil and the Guianas. In the next place, by sailing at a certain distance from the land, we could keep our vessel in the full strength of the south equatorial current, which runs at the rate of two or three miles an hour in the direction of our course. We had, it is true, to cross the line once more, with its belt of doldrums; but we knew that we should not be much delayed by these tedious equatorial calms, as they do not prevail on the coast of Brazil to anything like the extent they do in mid-Atlantic; besides which, the favourable current would be carrying us along with it across the belt, and enable us to travel fifty miles or so a day, even in a flat calm.
@@ -4796,9 +4818,8 @@ Delighted as we had been to get all this water, we soon wearied of such excessiv
 Another peculiarity of this tract of broken water—out of which we soon emerged as quickly as we had got into it—was that it swarmed with fish and other forms of life. Shoals of small fish were dashing about merrily in the spray, while fleets of large pink Portuguese men-of-war—as the sailors call the Nautilus—were floating on the surface. Until we had got into this curious portion of the ocean we had seen very few fish.
 
 ===Chinese===
-这片乱水还有一个特点——我们闯出去跟闯进来一样快——便是鱼群和其他生灵多得成群结队。成群的小鱼在浪沫里欢蹦乱跳，一队队硕大的粉红色「葡萄牙军舰水母」——水手们管它们叫「鹦鹉螺」（Nautilus）——浮在水面上。在闯进大洋中这一带奇境之前，我们很少见到鱼。
 
----
+这片乱水还有一个特点——我们闯出去跟闯进来一样快——便是鱼群和其他生灵多得成群结队。成群的小鱼在浪沫里欢蹦乱跳，一队队硕大的粉红色「葡萄牙军舰水母」——水手们管它们叫「鹦鹉螺」（Nautilus）——浮在水面上。在闯进大洋中这一带奇境之前，我们很少见到鱼。
 
 ===Original===
 After some days of similar uncomfortable weather, we drifted or sailed—when the squalls allowed—into a respectable climate again, and ran before the trade-wind at a fair pace. Our best day’s run was on March 6, when we made 192 miles. On this day we got into soundings, the colour of the deep ocean changing to the dark green of comparatively shallow water; for we were nearing the coast, so as to make the entrance of the Gulf of Paria. We sighted the mountains of Trinidad right ahead of us at daybreak of March 8, about two leagues distant. We ran, before a light wind, between Galeota Point and Baja Point. The sun now blazed down out of a cloudless sky, the morning mists lifted and disclosed the scenery around us, which was of a very different nature from that we had left on the desert Trinidad.
@@ -4846,9 +4867,8 @@ We were anchored at about two-thirds of a mile from the jetty, and there was onl
 I had visited Trinidad before, and had many friends here, so was at once at home on shore, as, too, were, very soon, my companions. We were made honorary members of the pleasant Port of Spain Club, and were treated everywhere with that hearty hospitality for which the West Indies have always been noted.
 
 ===Chinese===
-我从前到过特立尼达，在这里有许多朋友，所以一上岸便如归故里，我的同伴们不久也个个如鱼得水。我们被推为西班牙港俱乐部（Port of Spain Club）的名誉会员，走到哪里都受到西印度群岛素来闻名的热诚款待。
 
----
+我从前到过特立尼达，在这里有许多朋友，所以一上岸便如归故里，我的同伴们不久也个个如鱼得水。我们被推为西班牙港俱乐部（Port of Spain Club）的名誉会员，走到哪里都受到西印度群岛素来闻名的热诚款待。
 
 ===Original===
 Our voyage was now over, and though most of my companions were anxious to sail away with me in search of any other treasure we might hear of on West Indian cays—or to turn our vessel’s head southward again, and make for Demerara, to travel inland to the gold districts of Upper Guiana on the Venezuelan frontier—or, in short, set sail for any part of the world that promised adventure and possible profit (I believe they would have turned filibusters if the chance had presented itself)—and though I had four paid hands on board also willing to have gone anywhere we should choose to lead them—still, I could not see my way to extending the voyage any further for the present, and decided to lay up the *Alerte* at Port of Spain.
@@ -4872,9 +4892,8 @@ Before leaving Trinidad—that cosmopolitan island of Britons, Frenchmen, Spania
 When the old vessel was dismantled and laid up, we last remaining three took passage on the Royal Mail Steamer *Dee*, which, being an extra-cargo boat, was bound on a sort of roving commission round the West Indies, in search of bags of cacao to complete her cargo. This was a most enjoyable voyage, thanks to the officers of the *Dee*. Pursell and myself were the only passengers. We visited several of the Windward Islands—old friends of mine, most of them—before sailing across the Atlantic to Havre, and thence to London Docks.
 
 ===Chinese===
-等老船卸下索具、封存停当，我们最后剩下的三个人便搭上了皇家邮轮「迪号」（Dee）——她是一条补载货船，正奉着一纸巡游差事，绕西印度群岛各处收揽一袋袋可可豆，以凑足货舱。多亏「迪号」的高级船员们，这是一趟极为惬意的航行。乘客只有珀塞尔和我两个。我们访问了好几座向风群岛（Windward Islands）——多半是我的旧相识——然后横渡大西洋驶往勒阿弗尔（Havre），再从那里前往伦敦码头。
 
----
+等老船卸下索具、封存停当，我们最后剩下的三个人便搭上了皇家邮轮「迪号」（Dee）——她是一条补载货船，正奉着一纸巡游差事，绕西印度群岛各处收揽一袋袋可可豆，以凑足货舱。多亏「迪号」的高级船员们，这是一趟极为惬意的航行。乘客只有珀塞尔和我两个。我们访问了好几座向风群岛（Windward Islands）——多半是我的旧相识——然后横渡大西洋驶往勒阿弗尔（Havre），再从那里前往伦敦码头。
 
 ===Original===
 Thus ended our treasure-hunting expedition—a vain search; but, as I have already said, my companions bore their disappointment well. It was amusing to hear them argue, like the grape-loving fox in the fable, but in a more good-natured way, that we were far better off without the treasure. I remember one favourite argument to this effect. It had been decided that, if the treasure was found, we should not return to England in the yacht, but insure our wealth and go home in the biggest mail steamer we could find. That was our great difficulty—how to find a suitable vessel. As we were now, we cared not much what sort of a craft we sailed in; but, once wealthy, how terribly valuable would our lives become! In anticipation even of it we became nervous. Would any vessel be large and safe enough for us then that we were millionaires? Well, indeed, was it for us that we had not found the pirates’ gold; for we seemed happy enough as we were, and if possessed of this hoard our lives would of a certainty have become a burden to us. We should be too precious to be comfortable. We should degenerate into miserable, fearsome hypochondriacs, careful of our means of transit, dreadfully anxious about what we ate or drank, miserably cautious about everything, “Better far, no doubt,” exclaimed these cheerful philosophers, “to remain the careless, happy paupers that we are.”

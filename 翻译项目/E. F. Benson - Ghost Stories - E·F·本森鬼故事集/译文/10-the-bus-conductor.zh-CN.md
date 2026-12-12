@@ -80,7 +80,7 @@ I put on more coal and poked up the fire. Hugh has got, so I have always conside
 
 「是，我想是的。你自己来评判吧。」
 
-我添了些煤，把火拨旺。休这人——我一向这么觉得——极有讲故事的天赋，也具备一个叙述者所必不可少的戏剧感。说真的，从前我还曾怂恿他以此为止生之道：赶上世道一如往常地艰难时，便去皮卡迪利广场（Piccadilly Circus）的喷泉旁边坐下，仿着阿拉伯人的式样，向过路的人讲故事讨赏钱。我知道，世人多半不爱听长故事；可对那少数几个——我把自己也算在里面——当真爱听冗长经历的人而言，休是个再理想不过的叙述者。我不在乎他那些理论，也不在乎他那些比喻，可一旦落到事实、落到真发生过的事情上，我倒巴不得他讲得长些。
+我添了些煤，把火拨旺。休这人——我一向这么觉得——极有讲故事的天赋，也具备一个叙述者所必不可少的戏剧感。说真的，从前我还曾怂恿他以此为谋生之道：赶上世道一如往常地艰难时，便去皮卡迪利广场（Piccadilly Circus）的喷泉旁边坐下，仿着阿拉伯人的式样，向过路的人讲故事讨赏钱。我知道，世人多半不爱听长故事；可对那少数几个——我把自己也算在里面——当真爱听冗长经历的人而言，休是个再理想不过的叙述者。我不在乎他那些理论，也不在乎他那些比喻，可一旦落到事实、落到真发生过的事情上，我倒巴不得他讲得长些。
 
 ===Original===
 “Go on, please, and slowly,” I said. “Brevity may be the soul of wit, but it is the ruin of storytelling. I want to hear when and where and how it all was, and what you had for lunch and where you had dined and what—”

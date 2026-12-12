@@ -14,14 +14,14 @@ In October the deadlock had to some extent been passed. The journeys to Paris be
 
 到了十月，僵局总算略有松动。巴黎之行又渐渐频繁起来。就其中一趟期间，时髦伦敦为一位人物的驾到起了场小小的骚动：弗朗西丝·蒙哥马利夫人（Lady Frances Montgomery）——已故罗什福尔公爵（Duke of Rochefort）之女，外交界贾斯珀·蒙哥马利爵士（Sir Jasper Montgomery）之妻。她自西班牙归来，此前三年一直待在那里。她是罗克斯海斯爵爷的表妹；未嫁蒙哥马利之前，她与爵爷结亲的议论曾一度甚嚣尘上。
 
----
-
 ===Original===
 Her father had wished it, but evidently she and Roxhythe had not, for London had been denied the thrill of seeing my lord caught at last. The Duke had not looked favourably on Montgomery. His daughter might have married the bluest blood in France or England had she liked. She had been bred in the French Court; she had beauty, wit and that mysterious something known as charm. She had had many suitors, but not one had she accepted. She preferred to remain single, and, as the Duke could refuse her nothing, single she did remain. When she came to the Restoration Court she made a huge success. Charles himself paid her extravagant compliments; the men fell at her feet. Rumour said that she was as astute as Madame, Duchesse d’Orléans, and had more than once had a finger in various intrigues. Then she met Sir Jasper and electrified Society by deciding to marry him. As usual she had her way. There was a magnificent wedding, and she went away with honest but dull Montgomery and was seen no more.
 
 Now she had returned because her husband had been ordered home. As soon as the news became general every scrap of gossip concerning her was retailed. A great many people wondered whether she had wearied of Montgomery and whether she would amuse herself with her cousin.
 
 It was said of her that she was the one woman with whom Roxhythe had not trifled. They had never been anything dearer than very good friends.
+
+When she had been in London for about a week she gave a reception to which all London flocked. She had not asked Roxhythe to come because she believed him to be in Paris, so she was considerably surprised when, midway through the evening, two gentleman were announced, one of whom was the Most Noble the Marquis of Roxhythe, and the other Mr. Dart.
 
 ===Chinese===
 她父亲原是乐见其成的，可显然她与罗克斯海斯两下里都无意，伦敦这才无缘一睹爵爷终于就擒的那份轰动。公爵瞧蒙哥马利并不顺眼。女儿若肯，法兰西或英格兰血统最尊贵的门第尽可以挑。她自幼养在法兰西宫廷；有颜色，有机锋，还有那样一种神秘的质素，人称魅力。求婚者不知凡几，她却一个也没点头。她宁可独身；公爵对她百依百顺，她便果然独身到底。待到她现身复辟宫廷，立时大红大紫。查理亲自对她备极夸赞；男人们纷纷拜倒在她的裙边。风传她机敏不让奥尔良夫人，且不止一回在种种阴谋里插过一手。后来她遇上了贾斯珀爵士，一口咬定要嫁他，惊得满城社交界目瞪口呆。一如既往，她要怎样便怎样。婚礼极尽铺张，她随老实却无趣的蒙哥马利去了，从此杳无踪影。
@@ -30,7 +30,7 @@ It was said of her that she was the one woman with whom Roxhythe had not trifled
 
 人说她是唯一一个罗克斯海斯不曾调弄过的女子。两人之间，从来止于至交，再不曾更近一步。
 
----
+她在伦敦住了约莫一周后，举办了一场盛大的招待会，满城名流趋之若鹜。她以为罗克斯海斯还在巴黎，故而并未相邀；因此当宴至半酣、门房高声通传有两位贵客驾到——一位是尊贵的罗克斯海斯侯爵大人，另一位是达特先生——她不禁大感意外。
 
 ===Original===
 Roxhythe was magnificent in purple and gold. Diamonds scintillated from his breast where his several orders hung, and from his long, thin fingers. He made his entry superbly and swept a glance round the room.
@@ -46,8 +46,6 @@ Christopher watched her, conscious of her fascination. He could not take his eye
 
 克里斯托弗凝望着她，分明觉出她的迷人。他的眼睛再离不开那张脸。吸引他的倒不是她的美貌，而是她那股勃勃生气。她谈笑间棕色眼睛流光四溢，笑靥在腮边浅浅颤动。她周身聚拢了足足一小圈朝臣般的仰慕者，字字句句听得入神，只待一瞥、一笑。
 
----
-
 ===Original===
 Roxhythe glanced at his secretary amusedly.
 
@@ -61,8 +59,6 @@ Christopher drew in his breath.
 “她实在迷人，不是么？”他问。
 
 克里斯托弗倒抽了一口气。
-
----
 
 ===Original===
 “Is﻿—that Lady Frances?” he said.
@@ -78,8 +74,6 @@ Frances had seen them. She came across the room, hands outstretched.
 
 弗朗西丝早望见他们了。她张开双手，穿过厅堂迎上前来。
 
----
-
 ===Original===
 “My very dear David! What an honour!”
 
@@ -93,8 +87,6 @@ Roxhythe kissed her hand.
 罗克斯海斯吻了吻她的手。
 
 “你并没有请我，”他说。“可我还是来了。”
-
----
 
 ===Original===
 “Of course I am delighted! I thought you away, else I should assuredly have asked you to come.”
@@ -110,8 +102,6 @@ My lady flashed her bright eyes at Christopher. She seemed to search his face fo
 
 夫人一双明眸朝克里斯托弗倏地一闪。她仿佛把他的脸端详了那么一瞬。随即莞尔一笑。那一笑妙不可言。克里斯托弗当场便坠入了情网。
 
----
-
 ===Original===
 “I must introduce you to someone very nice,” she decided. “Come with me! David, I want to talk to you, so you must not run to Lady Crewe’s side yet.” She bore Christopher off to the other end of the room. When she came back she found Roxhythe talking to Lord Buckhurst and one or two others.
 
@@ -125,8 +115,6 @@ Buckhurst grimaced.
 “不成，”她一口回绝。“你们谁也不许跟来。我与罗克斯海斯三年没见了，满肚子的话要对他说。查尔斯，你若真像你赌咒发誓的那样爱我，就得替我把道格拉斯小姐（Miss Douglas）陪好了。”
 
 巴克赫斯特扮了个鬼脸。
-
----
 
 ===Original===
 “That’s a poor substitute for you, Fanny!”
@@ -142,8 +130,6 @@ Buckhurst looked gloomy.
 
 巴克赫斯特面带愁容。
 
----
-
 ===Original===
 “It may. Thy will be done, Fanny!” He walked off.
 
@@ -157,8 +143,6 @@ Lady Frances and Roxhythe withdrew to a small room, adjoining the ballroom. Once
 弗朗西丝夫人与罗克斯海斯退到舞厅近旁的一间小室。一到那里，罗克斯海斯便把表妹搂进怀里，吻了她。弗朗西丝夫人并不推拒；非但不拒，还回吻了他，随后在一张蓝金两色的软榻上安顿下来。
 
 “大卫，你可知道，重又见着你，真叫人神清气爽？”她那双诙谐的眼睛向他发出挑战。
-
----
 
 ===Original===
 Roxhythe sat down beside her.
@@ -174,8 +158,6 @@ Roxhythe sat down beside her.
 
 “你一向就会撩拨人，”她回敬道。“可你见了我，当真不欢喜？”
 
----
-
 ===Original===
 “Superlatively. You never expect me to make love to you.”
 
@@ -189,8 +171,6 @@ His lordship was regarding her appraisingly.
 “那我自然受宠若惊，”她说。
 
 爵爷正上下打量着她，暗作品评。
-
----
 
 ===Original===
 “I was afraid the climate might spoil you,” he pronounced at length. “Thank heaven, you are as beautiful as ever!”
@@ -206,8 +186,6 @@ She tilted her head on one side.
 
 “我还道自己比从前更美了呢！”她说。
 
----
-
 ===Original===
 “My dear, Jasper is not the judge of beauty that I am. If he told you that, he lied. It were impossible for you to be more beautiful. Riper, perhaps.”
 
@@ -221,8 +199,6 @@ She tilted her head on one side.
 “这个词儿我不爱听，”她一本正经地答。“再往下，我就要熟烂了。”
 
 “再往后，便是朽坏了，”爵爷颔首。
-
----
 
 ===Original===
 “How ungallant of you!” cried Lady Frances, letting fall her fan. Then she laughed. “In truth, we are getting old, Roxhythe.”
@@ -238,8 +214,6 @@ She tilted her head on one side.
 
 “我想是吧。除非贾斯珀再被打发出国——多半不会。那位招人喜欢的少年是谁？”
 
----
-
 ===Original===
 “I don’t know,” replied Roxhythe. “Have you found one?”
 
@@ -253,8 +227,6 @@ She tilted her head on one side.
 “大卫，你休想拿你那套矫饰来唬我！我说的是你今晚带来的那位少年。”
 
 “哦，克里斯托弗！不错，他倒挺招人喜欢，是不是？”
-
----
 
 ===Original===
 “Who is he?” insisted Frances.
@@ -270,8 +242,6 @@ She tilted her head on one side.
 
 “你的秘书？他怎么当上的？”
 
----
-
 ===Original===
 “I really don’t remember. I seem to have had him some time.”
 
@@ -285,8 +255,6 @@ She tilted her head on one side.
 “我离开英格兰那会儿，他还不在你身边。”
 
 “没有。想来该是你走后不久。前头那个是个蠢材，又顶不可靠。”
-
----
 
 ===Original===
 “Aha? You wanted a discreet man for some intrigue, I suppose?”
@@ -302,8 +270,6 @@ Roxhythe looked at her in hurt wonderment.
 
 “亲爱的芬妮，你可曾听说，我办桩韵事还要人搭手？”
 
----
-
 ===Original===
 “I meant a political intrigue.”
 
@@ -317,8 +283,6 @@ She looked at him steadily for a moment.
 “哦，老天！”罗克斯海斯说着，笑得浑身直颤。“不错，芬，正是这样。我这把年纪，竟改行做起阴谋家来了。真是不堪。”
 
 她定定地看了他片刻。
-
----
 
 ===Original===
 “I wish you would not think me a fool, Roxhythe. How is your beloved King?”
@@ -334,8 +298,6 @@ She looked at him steadily for a moment.
 
 “我想他会的。礼拜四我随贾斯珀上白厅去。你也到么？”
 
----
-
 ===Original===
 “Since you are going, yes. The compliment granted.”
 
@@ -349,8 +311,6 @@ She looked at him steadily for a moment.
 “你知道么，我没嫁给你，真是谢天谢地，”她对他说。
 
 “我也是，”爵爷道。“咱们俩非吵翻了天不可。两下里都有急智，向来落得这个收场。想必你从不与贾斯珀口角？”
-
----
 
 ===Original===
 “Insufferable man! I shall go.” She rose, and held out her hand. “Come, David! You must make yourself very agreeable to everyone.”
@@ -366,8 +326,6 @@ She looked at him steadily for a moment.
 
 “那你可要大大地得罪我了。来！”
 
----
-
 ===Original===
 He suffered himself to be drawn to his feet.
 
@@ -381,8 +339,6 @@ He suffered himself to be drawn to his feet.
 “你若听凭闲气使性，便失了你顶要紧的动人之处，”他喟叹。“我若真把你得罪了，倒要兴味索然了。”
 
 “那我命里这场劫可真不轻！”她揶揄道。“哦，贾斯珀寻我来了！贾斯珀，罗克斯海斯比往常越发不像话了！”
-
----
 
 ===Original===
 Montgomery grasped my lord’s hand.
@@ -398,8 +354,6 @@ Montgomery grasped my lord’s hand.
 
 “你这话可说反了，”弗朗西丝回敬。“是我占住了他才对！他可是那位伟——大的罗克斯海斯！哦，呸！”她朝他丢来一个吻，衣裾窸窣地去了。
 
----
-
 ===Original===
 “She is remarkably fascinating,” reflected my lord. “But no doubt I should have wearied of her.”
 
@@ -414,8 +368,6 @@ My lord settled himself more comfortably in his corner of the coach.
 
 爵爷在马车一角把自己安顿得更舒坦了些。
 
----
-
 ===Original===
 “Minx,” he murmured. “So she has you in her toils? I had almost come to think you immune.”
 
@@ -429,8 +381,6 @@ My lord closed his eyes.
 “我对夫人满怀敬慕与敬重，”克里斯托弗郑重其事地说。
 
 爵爷阖上了双眼。
-
----
 
 ===Original===
 “Yes, that is always the way. Odso, I can scarce remember my calf-love! No doubt she was years older than I.”

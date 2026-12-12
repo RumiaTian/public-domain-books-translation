@@ -47,6 +47,7 @@ Vera had nothing to reply. Just for the moment she was incapable of speech. She 
 
 ===Chinese===
 薇拉无言以对，一时之间竟说不出话来。她心里嘀咕，莫非过一会儿自己就会醒来，发现这一切不过是一场梦。客厅里灯火通明。壁炉旁立着一位肤色黝黑的高个子女人。她那端正的五官看上去镇定自若；可薇拉尽管心绪激荡，还是没有漏看那双手局促不安的小动作。两人对视了片刻，随后，弗拉维奥伯爵夫人脸上掠过一丝近乎微笑的神情。
+
 ===Original===
 “So you are my daughter,” she said. “I am afraid I should not have recognised you. Come closer, so that I can look at your face. Thank Heaven, you are not in the least like your father. I cannot be sufficiently thankful for that.”
 
@@ -94,6 +95,7 @@ The Countess paused and bit her lips. A horrible suspicion flashed into Vera’s
 
 ===Chinese===
 “拉文斯珀勋爵是个恶棍，”伯爵夫人嚷道，“不错，等我把话说完，我自会向你证明这一点。哼，你可以一脸不信，可我是个深受伤害的女人，我受的种种折磨，全是那男人一手造成。”
+
 ===Original===
 A crimson wave stained Vera’s cheeks. Here was the old suspicion back again with redoubled force. She would have asked the direct question which was trembling on her lips, but the door opened, and Silva came in hurriedly.
 

@@ -80,9 +80,10 @@ The forestalling of his plans about the hiding-place in Paradise had upset Bryce
 And just before Mitchington and the detective came up the path to his door, Bryce had put his notions into clear phraseology. His aim was definite﻿—he wanted to get Ransford completely into his power, through suspicion of Ransford’s guilt in the affairs of Braden and Collishaw. He wanted, at the same time, to have the means of exonerating him﻿—whether by fact or by craft﻿—so that, as an ultimate method of success for his own projects he would be able to go to Mary Bewery and say “Ransford’s very life is at my mercy: if I keep silence, he’s lost: if I speak, he’s saved: it’s now for you to say whether I’m to speak or hold my tongue﻿—and you’re the price I want for my speaking to save him!” It was in accordance with his views of human nature that Mary Bewery would accede to his terms: he had not known her and Ransford for nothing, and he was aware that she had a profound gratitude for her guardian, which might even be akin to a yet unawakened warmer feeling. The probability was that she would willingly sacrifice herself to save Ransford﻿—and Bryce cared little by what means he won her, fair or foul, so long as he was successful. So now, he said to himself, he must make a still more definite move against Ransford. He must strengthen and deepen the suspicions which the police already had: he must give them chapter and verse and supply them with information, and get Ransford into the tightest of corners, solely that, in order to win Mary Bewery, he might have the credit of pulling him out again. That, he felt certain, he could do﻿—if he could make a net in which to enclose Ransford he could also invent a two-edged sword which would cut every mesh of that net into fragments. That would be﻿—child’s play﻿—mere statecraft﻿—elementary diplomacy. But first﻿—to get Ransford fairly bottled up﻿—that was the thing! He determined to lose no more time﻿—and he was thinking of visiting Mitchington immediately after breakfast next morning when Mitchington knocked at his door.
 
 ===Chinese===
+
 米钦顿对布赖斯起居习惯的描述一点不错——布赖斯极少在凌晨一点以前上床。他爱熬夜看书。他最对胃口的精神食粮，是政治家与外交官们的传记，其中大半是以权谋诡诈闻名的那一类——他不但仔细琢磨这些人物的手段，还把那些格外打动他的段落抄成笔记和摘录。米钦顿和杰蒂森望见他的窗口时，他的灯还亮着——可那一夜，布赖斯根本没在琢磨什么治国之术：他的心神全放在自己的事情上。他一回家就生了火，伸开两腿搁在炉挡上，坐了足足一个钟头，仔细地权衡着种种利害。今夜这一场变故让他确信，他眼下的这番冒险正到了一个紧要关头，他身为一名合格的统帅，理当检阅一番自己的兵力。
 
-他在「乐园」藏宝处一役被抢了先，这一来全套算盘便全被打乱了——他原盘算着，无论那秘密究竟是什么，总能拿来为己所用。此刻他一边琢磨，一边发觉自己其实从未想清楚到底指望从那秘密里得到什么——可他原本盼着，那会是某种能让他在兰斯福德周围慢慢织就的罗网上、再多上几道结实绷紧的网眼的东西。眼下摆在面前的事实却是：这事再不能给他任何助力了——那已经不成其为秘密，而且除了让他晓得约翰·布雷登——也就是真名叫约翰·布雷克的那人——曾把这秘密带到赖彻斯特、要在适当之处把它揭开来之外，什么也没留下。这事帮不了布赖斯——至少他想不出怎么帮。因此，他必须把自己的案情向自己重新陈述一遍；清点一番；看看自己身处何地——更要紧的，是清清楚楚地把自己到底要什么，摆到自己的心头。
+他在“乐园”藏宝处一役被抢了先，这一来全套算盘便全被打乱了——他原盘算着，无论那秘密究竟是什么，总能拿来为己所用。此刻他一边琢磨，一边发觉自己其实从未想清楚到底指望从那秘密里得到什么——可他原本盼着，那会是某种能让他在兰斯福德周围慢慢织就的罗网上、再多上几道结实绷紧的网眼的东西。眼下摆在面前的事实却是：这事再不能给他任何助力了——那已经不成其为秘密，而且除了让他晓得约翰·布雷登——也就是真名叫约翰·布雷克的那人——曾把这秘密带到赖彻斯特、要在适当之处把它揭开来之外，什么也没留下。这事帮不了布赖斯——至少他想不出怎么帮。因此，他必须把自己的案情向自己重新陈述一遍；清点一番；看看自己身处何地——更要紧的，是清清楚楚地把自己到底要什么，摆到自己的心头。
 
 就在米钦顿和那侦探沿着小径走到他家门口之前，布赖斯已经把自己的想法化作了清楚的措辞。他的目标十分明确——他要借布雷登和科利肖两桩案子，把兰斯福德涉嫌有罪的疑心攥在手里，使兰斯福德彻底落入他的掌心。与此同时，他还要握住替兰斯福德洗脱罪名的门径——无论是凭借事实还是凭借手腕——这样一来，作为他自己那盘棋最终取胜的手段，他便能走到玛丽·比尤里面前说：“兰斯福德的身家性命，捏在我手心里：我若不开口，他便完了；我一开口，他便得救；现在该由你来定，我是开口还是闭嘴——而我要的、替我开口救他的代价，就是你！”依他对人性的看法，玛丽·比尤里是会答应他的条件的：他和她、和兰斯福德打交道不是白打的，他深知她对那位监护人怀着深深的感激，这份感激甚至可能近乎一种尚未觉醒的、更炽热的情愫。十之八九，她会甘愿牺牲自己来救兰斯福德——而布赖斯全不在乎用什么法子赢取她，光明也好，卑鄙也罢，只要能成事便行。所以这会儿，他暗自盘算，他必须对兰斯福德再走一步更为明确的棋。他必须把警方已有的疑心加深加重：他得给他们确凿详尽的凭据，源源不断地递上情报，把兰斯福德逼到最窄的死胡同里去，唯一的目的，便是为了赢取玛丽·比尤里，好让自己担起把他从那胡同里搭救出来的功劳。这事，他笃定自己办得到——他既能织一张把兰斯福德兜进去的网，也就能造出一把双刃剑，把那网上的每一根网眼都斩成碎片。那不过是——小孩子的把戏——区区权术——入门级的外交手腕罢了。可头一桩——得先把兰斯福德结结实实地困进瓮里——这才是要紧的！他决心不再耽搁——正盘算着明早一吃过早饭便去拜访米钦顿，米钦顿便来敲他的门了。
 
@@ -116,15 +117,16 @@ Bryce gave the detective a half-sharp, half-careless look and nodded.
 “It came out,” continued Mitchington, “through a man who, with Braden﻿—Braden, mark you!﻿—got in possession of it﻿—it’s a long story﻿—and, with Braden, was going to reveal it to the Duke that very day Braden was killed. This man waited until this very morning and then told his Grace﻿—his Grace came with him to us this afternoon, and tonight we made a search and found﻿—everything! Buried﻿—there in Paradise! Dug ’em up, doctor!”
 
 ===Chinese===
+
 “确实不是一桩轻松的案子，先生，这是实在的，”杰蒂森附和道，“盘根错节哪！”
 
 “错综复杂极了！”布赖斯附和道。他打了个哈欠，瞟了探长一眼。“你带来什么消息，米钦顿？”他几乎漫不经心地问。
 
-“嗳，是这样！”米钦顿答道，“《先驱报》（*Herald*）明天要出的，您明儿就能在那上头瞧见，医生——我给这一周的报纸写了篇稿子；不长——可我想您还是乐意知道的。几年前公爵府上那桩轰动一时的珠宝盗案，您听说过吧？听说过？——好哇，今儿夜里我们把那一整包东西全找着了——就埋在「乐园」里！您猜这秘密是怎么露出来的？”
+“嗳，是这样！”米钦顿答道，“《先驱报》（*Herald*）明天要出的，您明儿就能在那上头瞧见，医生——我给这一周的报纸写了篇稿子；不长——可我想您还是乐意知道的。几年前公爵府上那桩轰动一时的珠宝盗案，您听说过吧？听说过？——好哇，今儿夜里我们把那一整包东西全找着了——就埋在“乐园”里！您猜这秘密是怎么露出来的？”
 
 “我可不擅猜谜，”布赖斯说。
 
-“是这样露出来的，”米钦顿接着说，“有个人，跟布雷登——您听着，是布雷登！——一道得了这个秘密——说来话长——本来和布雷登打算，就在布雷登被害的那天，去把这事儿告诉公爵。这人一直等到今儿早上才禀明了公爵大人——公爵大人今天下午陪他到了我们这儿，今夜我们就搜了一回，结果——一应俱全！全埋着——就在「乐园」里头！把它们挖出来啦，医生！”
+“是这样露出来的，”米钦顿接着说，“有个人，跟布雷登——您听着，是布雷登！——一道得了这个秘密——说来话长——本来和布雷登打算，就在布雷登被害的那天，去把这事儿告诉公爵。这人一直等到今儿早上才禀明了公爵大人——公爵大人今天下午陪他到了我们这儿，今夜我们就搜了一回，结果——一应俱全！全埋着——就在“乐园”里头！把它们挖出来啦，医生！”
 
 ===Original===
 Bryce showed no great interest. He took a leisurely sip at his liquor and set down the glass and pulled out his cigarette case. The two men, watching him narrowly, saw that his fingers were steady as rocks as he struck the match.

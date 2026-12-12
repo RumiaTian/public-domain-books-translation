@@ -6,10 +6,11 @@ As I stood there the grim, stone faces of the lions above me were somehow seen o
 So wrapped up was I in the folds of this agreeable reverie, that when I felt a heavy hand upon my shoulder and heard a masculine voice say joyfully in my ear, “Dick Hatteras, or I’m a Dutchman,” I started as if I had been shot.
 Brief as was the time given me for reflection, it was long enough for that voice to conjure up a complete scene in my mind. The last time I had heard it was on the bridge of the steamer *Yarraman*, lying in the landlocked harbour of Cairns, on the Eastern Queensland coast; a canoeful of darkies were jabbering alongside, and a cargo of bananas was being shipped aboard.
 ===Chinese===
+
 寻常人从一场危机跳进另一场危机，那份轻松、迅疾和浑然不觉，实在叫人惊奇——而那锅被他轻飘飘唤作“人生”的杂烩也是如此。我的情形便是如此。从伯恩茅斯回来的那两天里，我整个人埋在哈顿花园（Hatton Garden）的事务堆中，满脑子只有珍珠的销路与贝壳价格的起落；然而尽管如此，第三天下午，我已站在特拉法尔加广场（Trafalgar Square）的人行道上无聊地磕着脚跟，主意拿定，舱位订妥，那张去澳大利亚的船票好端端收在马甲口袋里。
 我站在那里，头顶石狮那一张张冷峻的石面孔在我眼里只是影影绰绰，纳尔逊纪念柱（Nelson's monument）同样没被放在心上，因为我的思绪早已随心灵之眼远走高飞，正跟着一艘远洋邮轮，看她曲曲折折驶过海口两岬，滑行在悉尼港平静的水面上。
-我正把自己裹在这团惬意遐想的褶皱里，忽觉肩头落下一只沉重的手，耳边有个男人嗓音欢畅地喊道：“迪克·哈特拉斯，准没错，不然我就不姓哈！”我惊得像挨了枪子儿似的跳起来。
-容我细想的工夫虽短，那嗓音却足以在我脑海里唤出一幅完整的图景。上一次听见它，是在昆士兰东海岸凯恩斯（Cairns）一处闭锁的港湾里、*「亚拉曼」号*（Yarraman）轮船的驾驶台上；一独木舟的黑人在船边叽里呱啦，一票香蕉货正往船上装。
+我正把自己裹在这团惬意遐想的褶皱里，忽觉肩头落下一只沉重的手，耳边有个男人嗓音欢畅地喊道：“迪克·哈特拉斯，准没错，不然我名字倒过来写！”我惊得像挨了枪子儿似的跳起来。
+容我细想的工夫虽短，那嗓音却足以在我脑海里唤出一幅完整的图景。上一次听见它，是在昆士兰东海岸凯恩斯（Cairns）一处闭锁的港湾里、“亚拉曼”号（*Yarraman*）轮船的驾驶台上；一独木舟的黑人在船边叽里呱啦，一票香蕉货正往船上装。
 
 ===Original===
 I turned and held out my hand.
@@ -18,11 +19,12 @@ I turned and held out my hand.
 We strolled down the Strand together, and at last had the good fortune to discover a “house of call” that met with even his critical approval. Here I narrated as much of my doings since we had last met, as I thought would satisfy his curiosity. My meeting with that mysterious individual at the French restaurant and my suspicions of Baxter particularly amused him.
 “What a rum beggar you are, to be sure!” was his disconcerting criticism when I had finished. “What earthly reason have you for thinking that this chap, Baxter, has any designs upon your young swell, Beckenham, or whatever his name may be?”
 ===Chinese===
+
 我转过身，伸出手去。
 “吉姆·珀西瓦尔（Jim Percival）！”我又惊又喜地叫道。“你究竟怎么会在这儿？”
 “三天前到的，”这位相貌堂堂的年轻人答道。“我们的船就泊在河上，紧挨着西印度码头（West India Docks）。老船长把我们当苦役船上的奴隶一般驱使，我都开始琢磨，这批货怕是一辈子也卸不完了。今儿上午去公司办事，回来看见你站在这儿发怔，一副神游万里之外的样子。不瞒你说，我惊得差点没蹦起来，心想绝不会有第二个人长着同样的脸、同样的身量，于是一巴掌拍上你的背，发觉果然没认错，便有了眼下这一幕。快讲讲你的经历吧。不过且慢，咱们先找个比这儿方便说话的地方。”
 我们便一同沿斯特兰德街漫步而下，终于有幸寻到一家连他那么挑剔的人都认可的“落脚酒馆”（house of call）。在这里，我把自上次分手以来的经历，拣足以满足他好奇心的部分讲了一遍。我在那家法国餐馆里遇到神秘人物的经过，以及我对巴克斯特的种种怀疑，尤其让他觉得有趣。
-“你可真是个天字第一号的怪人！”我讲完之后，他抛出这么一句让人泄气的评语。“你到底凭什么认定，这个叫巴克斯特的家伙对你那位年轻公子哥儿贝肯汉姆——还是随他叫什么吧——存着什么图谋？
+“你可真是个天字第一号的怪人！”我讲完之后，他抛出这么一句让人泄气的评语。“你到底凭什么认定，这个叫巴克斯特的家伙对你那位年轻公子哥儿贝肯汉姆——还是随他叫什么吧——存着什么图谋？”
 
 ===Original===
 “What makes you stand by to shorten sail when you see a suspicious look about the sky? Instinct, isn’t it?”
@@ -31,11 +33,12 @@ We strolled down the Strand together, and at last had the good fortune to discov
 “And what are you going to do now?”
 “I haven’t the remotest idea. My business is completed, and I’m just kicking my heels in idleness till Friday comes and it is time for me to set off for Plymouth.”
 ===Chinese===
+
 “你看见天色透着可疑，便守着收帆减速，凭的是什么？凭直觉，不是吗？”
 “要我说，拿这个来搪塞，可站不住脚。”
-“好吧，无论如何，时间自会证明我对了几分、错了几分；虽说我想这事不会再有下文传到我耳朵里，因为我下星期五就要乘*「萨拉托加」号*（Saratoga）回澳大利亚去了。”
+“好吧，无论如何，时间自会证明我对了几分、错了几分；虽说我想这事不会再有下文传到我耳朵里，因为我下星期五就要乘“萨拉托加”号（*Saratoga*）回澳大利亚去了。”
 “那你这几天打算做什么？”
-“我心里一点儿谱都没有。事务已了，如今只是闲得磕脚跟，等星期五一到，就动身去普利茅斯（Plymouth）。
+“我心里一点儿谱都没有。事务已了，如今只是闲得磕脚跟，等星期五一到，就动身去普利茅斯（Plymouth）。”
 
 ===Original===
 “Then I have it. You’ll just come along down to the docks with me; I’m due back at the old hooker at five sharp. You’ll dine with us﻿—pot luck, of course. Your old friend Riley is still chief officer; I’m second; young Cleary, whom you remember as apprentice, is now third; and, if I’m not very much mistaken, we’ll find old Donald Maclean aboard too, tinkering away at his beloved engines. I don’t believe that fellow could take a holiday away from his thrust blocks and piston rods if he were paid to. We’ll have a palaver about old times, and I’ll put you ashore myself when you want to go. There, what do you say?”
@@ -44,11 +47,12 @@ The truth was, I was delighted to have secured some sort of companionship, for L
 Accordingly, we made our way down to the Embankment, took the underground train at Charing Cross for Fenchurch Street, proceeding thence by “The London and Blackwall” to the West India Docks.
 The *Yarraman*, travel-stained, and bearing on her weather-beaten plates evidences of the continuous tramp-like life she had led, lay well out in the stream. Having chartered a waterman, we were put on board, and I had the satisfaction of renewing my acquaintance with the chief officer, Riley, at the yawning mouth of the for’ard hatch. The whilom apprentice, Cleary, now raised to the dignity of third officer, grinned a welcome to me from among the disordered raffle of the fo’c’stle head, while that excellent artificer, Maclean, oilcan and spanner in hand, greeted me affectionately in Gaelic from the entrance to the engine-room. The skipper was ashore, so I seated myself on the steps leading to the hurricane deck, and felt at home immediately.
 ===Chinese===
+
 “那这不就成了。你干脆随我一道去码头；我得在五点整回到那条老破船上。你就在我们船上用饭——家常便饭，恕不讲究。你的老朋友赖利（Riley）仍做大副；我做二副；你记得的那个见习生克利里（Cleary）如今升了三副；还有，要是我没大看错，唐纳德·麦克莱恩（Donald Maclean）那老伙计也在船上，正对他那些心爱的机器敲敲打打。我看这家伙就是花钱雇他去休假，他也离不了他那推力轴承和活塞杆。咱们畅畅快快聊聊往事，你想走时，我亲自送你上岸。怎么样，一句话？”
 “听你的，”我说，一口应下他的提议，那股爽快劲儿，想必很让他受用。
-实情是，能寻着个作伴的，我高兴还来不及；因为伦敦虽有五花八门的游乐场所、五百万人口，孤零零一个人撂在里面，也不过是一座凄凉的大车店。何况*「亚拉曼」号*的军官们与我都是旧交，而且说句实话，我这颗心，正渴望见一见轮船的模样，聊一聊逝去的岁月。
+实情是，能寻着个作伴的，我高兴还来不及；因为伦敦虽有五花八门的游乐场所、五百万人口，孤零零一个人撂在里面，也不过是一座凄凉的大车店。何况“亚拉曼”号的军官们与我都是旧交，而且说句实话，我这颗心，正渴望见一见轮船的模样，聊一聊逝去的岁月。
 于是我们踱下河堤（the Embankment），在查令十字（Charing Cross）搭地铁去芬乔奇街（Fenchurch Street），再从那里乘“伦敦—布莱克沃尔”铁路（The London and Blackwall）到西印度码头。
-*「亚拉曼」号*风尘仆仆，饱经风霜的船壳钢板上处处留着它常年跑不定期货船生涯的印迹，此刻远远地泊在河心。雇了一条接驳小艇，我们被送上船，我很满意地在前舱口张开的洞口边与大副赖利重叙旧谊。昔日的见习生克利里，如今升到三副的尊位，在水手舱面乱糟糟的一堆杂物中间朝我咧嘴一笑算是欢迎；而那位出色的机械匠麦克莱恩，一手油壶、一手扳手，站在机舱门口，用盖尔语（Gaelic）亲亲热热地招呼我。船长上岸去了，我便在通往驾驶甲板的舷梯踏级上坐下，立刻宾至如归。
+“亚拉曼”号风尘仆仆，饱经风霜的船壳钢板上处处留着它常年跑不定期货船生涯的印迹，此刻远远地泊在河心。雇了一条接驳小艇，我们被送上船，我很满意地在前舱口张开的洞口边与大副赖利重叙旧谊。昔日的见习生克利里，如今升到三副的尊位，在水手舱面乱糟糟的一堆杂物中间朝我咧嘴一笑算是欢迎；而那位出色的机械匠麦克莱恩，一手油壶、一手扳手，站在机舱门口，用盖尔语（Gaelic）亲亲热热地招呼我。船长上岸去了，我便在通往驾驶甲板的舷梯踏级上坐下，立刻宾至如归。
 
 ===Original===
 Upon the circumstances attending that reunion there is no necessity for me to dwell. Suffice it that we dined in the deserted saloon, and adjourned later to my friend Percival’s cabin in the alleyway just for’ard of the engine-room, where several bottles of Scotch whisky, a strange collection of glassware, and an assortment of excellent cigars, were produced. Percival and Cleary, being the juniors, ensconced themselves on the top bunk; Maclean (who had been induced to abandon his machinery in honour of our meeting) was given the washhandstand. Riley took the cushioned locker in the corner, while I, as their guest, was permitted the luxury of a canvas-backed deck-chair, the initials on the back of which were not those of its present owner. At first the conversation was circumscribed, and embraced Plimsoll, the attractions of London, and the decline in the price of freight; but, as the contents of the second bottle waned, speech became more unfettered, and the talk drifted into channels and latitudes widely different. Circumstances connected with bygone days were recalled; the faces of friends long hidden in the mists of time were brought again to mind; anecdotes illustrative of various types of maritime character succeeded each other in brisk succession, till Maclean, without warning, finding his voice, burst into incongruous melody. One song suggested another; a banjo was produced, and tuned to the noise of clinking glasses; and every moment the atmosphere grew thicker.
@@ -81,10 +85,11 @@ The night was dark and a thick rain was falling, presenting the mean-looking hou
 For some minutes I stood watching this melancholy picture, contrasting it with others in my mind. Then turning to my left hand I pursued my way in the direction I imagined the Stepney railway station to lie. It was not pleasant walking, but I was interested in the life about me﻿—the people, the shops, the costermongers’ barrows, and I might even say the public-houses.
 I had not made my way more than a hundred yards along the street when an incident occurred that was destined to bring with it a train of highly important circumstances. As I crossed the entrance to a small side street, the door of an ill-looking tavern was suddenly thrust open and the body of a man was propelled from it, with a considerable amount of violence, directly into my arms. Having no desire to act as his support I pushed him from me, and as I did so glanced at the door through which he had come. Upon the glass was a picture, presumably nautical, and under it this legend “The Green Sailor.” In a flash Bournemouth post office rose before my mind’s eye, the startled face of Baxter on the doorstep, the swinging pencil on the telegraph stand, and the imprint of the mysterious message addressed to “Nikola, Green Sailor Hotel, East India Dock Road.” So complete was my astonishment that at first I could do nothing but stand stupidly staring at it, then my curiosity asserted itself and, seeking the private entrance, I stepped inside. A short passage conducted me to a small and evil-smelling room abutting on the bar. On the popular side of the counter the place was crowded; in the chamber where I found myself I was the sole customer. A small table stood in the centre, and round this two or three chairs were ranged, while several pugnacious prints lent an air of decoration to the walls.
 ===Chinese===
+
 这曲多情的告别歌还在我耳边萦绕，我已踏上莱姆豪斯码头（Limehouse Pier）；与朋友道过别，我便取道埃米特街（Emmett Street）、制绳匠街（Ropemaker Street）和教堂巷（Church Row）那条绕来绕去的路线，奔向那条有“贵族通衢”之称的东印度码头路（East India Dock Road）。
 夜色深沉，大雨滂沱，把那些寒碜的房屋、泥泞的道路和被鞋底蹭污的人行道，浇淋出一副比它们平日更加晦暗的面目。然而尽管天气恶劣、夜色已深，街上依旧人头攒动；流氓恶汉和满嘴污言的泼妇——这一路人品，凭我阅遍粗人的全部经历也从没领教过——在人行道上毫不客气地推推搡搡；小贩吆喝着卖货，顽童在人群里全速地钻进钻出，灯火煌煌的金酒馆里，把一拨接一拨的受害人流吞进去又吐出来。
 有好几分钟，我站在那里望着这幅愁惨的图景，拿心目中别的景象与它对照。随后我朝左手一拐，顺着我以为斯特普尼火车站（Stepney railway station）所在的方向走去。这一路走得并不痛快，但我身边的众生百态却让我颇感兴趣——那些人、那些铺子、小贩的货车，甚至可以说，还有那些酒馆。
-我沿街走出不过一百码，一桩注定要牵出一连串重大变故的事便发生了。我穿过一条小横街的街口时，一家面目不善的酒馆的门忽然被推开，一个男人的身体被相当大的力道从里面搡了出来，笔直撞进我的怀里。我无意充当他的支撑，把他往外一推，顺势朝他出来的那扇门望了一眼。玻璃上有一幅画，想来是航海题材，画下有一行字——「绿衣水手」（The Green Sailor）。霎时间，伯恩茅斯的邮局浮现在我眼前：门阶上巴克斯特那张受惊的脸、电报架上晃动的铅笔，还有那封发给“尼古拉，东印度码头路「绿衣水手」酒馆”的神秘电文的印痕。我惊愕得如此彻底，起初竟只能傻站着呆望；随后好奇心占了上风，我寻着专用入口走了进去。一条短短的过道把我引到一间紧挨着酒吧的小屋里，气味浊臭。柜台外大众的那一侧拥挤不堪；我所在的这间雅座里，只我一位主顾。屋子正中摆一张小桌，四下错落着两三把椅子，墙上几幅拳斗题材的火气腾腾的版画，聊充装点。
+我沿街走出不过一百码，一桩注定要牵出一连串重大变故的事便发生了。我穿过一条小横街的街口时，一家面目不善的酒馆的门忽然被推开，一个男人的身体被相当大的力道从里面搡了出来，笔直撞进我的怀里。我无意充当他的支撑，把他往外一推，顺势朝他出来的那扇门望了一眼。玻璃上有一幅画，想来是航海题材，画下有一行字——“绿衣水手”（The Green Sailor）。霎时间，伯恩茅斯的邮局浮现在我眼前：门阶上巴克斯特那张受惊的脸、电报架上晃动的铅笔，还有那封发给“尼古拉，东印度码头路‘绿衣水手’酒馆”的神秘电文的印痕。我惊愕得如此彻底，起初竟只能傻站着呆望；随后好奇心占了上风，我寻着专用入口走了进去。一条短短的过道把我引到一间紧挨着酒吧的小屋里，气味浊臭。柜台外大众的那一侧拥挤不堪；我所在的这间雅座里，只我一位主顾。屋子正中摆一张小桌，四下错落着两三把椅子，墙上几幅拳斗题材的火气腾腾的版画，聊充装点。
 
 ===Original===
 On the other side, to the left of that through which I had entered, a curtained doorway hinted at a similar room beyond. A small but heavily-built man, whom I rightly judged to be the landlord, was busily engaged with an assistant, dispensing liquor at the counter, but when I rapped upon the table he forsook his customers, and came to learn my wishes. I called for a glass of whisky, and seated myself at the table preparatory to commencing my enquiries as to the existence of Baxter’s mysterious friend. But at the moment that I was putting my first question the door behind the half-drawn curtain, which must have been insecurely fastened, opened about an inch, and a voice greeted my ears that brought me up all standing with surprise. It was the voice of Baxter himself.
@@ -105,10 +110,11 @@ My curiosity was destined to be satisfied, and in a most unexpected fashion. For
 Whatever my surprise may have been, he was not in the least disconcerted, but rose calmly from his seat and proffered me his hand, saying as he did so:
 “Good evening, Mr. Hatteras. I am delighted to see you, and still more pleased to learn that you and my worthy old friend, Baxter, have met before. Won’t you sit down?”
 ===Chinese===
+
 我决意要攻他个措手不及，便抢上前去，热乎乎地握住他的手，同时留意到他已经脱下了那身教士装束。事到如今，他再想装作不认得我已来不及；而我又早有防备，把一只脚抵在了门后，他想关门也同样无望。见这光景，他觉得唯有缴械一途，而我得替他说句公道话：他这降输的姿态，倒也尽量做得体面。
 “巴克斯特先生，”我说，“天底下我最想不到会撞见你的，就是这个地方。我可以进来坐坐吗？”
 不给他答话的工夫，我便走进屋去，打定主意要看看他的同伴究竟是谁。当然，我心里早认定，那就是他从伯恩茅斯发电报的对象——换句话说，就是尼古拉。可尼古拉是谁？我又见过他没有？
-我的好奇心注定要得到满足，而且是以一种全然出乎意料的方式。只见那人坐在桌旁，指间夹着一支抽了一半的香烟，脸正朝着我——正是在餐馆里同人对弈的那个人，凭我口袋里的纸牌道出我姓名的那个人，以那般神秘的方式警告我心上人远行的那个人。他就是巴克斯特的通信对象！他就是尼古拉！
+我的好奇心注定要得到满足，而且是以一种全然出乎意料的方式。只见那人坐在桌旁，指间夹着一支抽了一半的香烟，脸正朝着我——正是在餐馆里同人对弈的那个人，凭我口袋里的名片道出我姓名的那个人，以那般神秘的方式警告我心上人远行的那个人。他就是巴克斯特的通信对象！他就是尼古拉！
 且不论我如何惊讶，他却丝毫不乱，从容自座位上立起，向我伸出手来，一面说道：
 “晚上好，哈特拉斯先生。见到您真高兴；得知您与我那位可敬的老朋友巴克斯特有过一面之缘，就更令人愉快了。请坐，可好？”
 
@@ -179,7 +185,8 @@ He stared fixedly at me for more than half a minute before he answered. There wa
 I roused myself with an effort, and sprang to my feet, crying as I did so:
 “And what right have you to forbid me to do anything? I’ll go on Friday, come what may. And I’d like to see the man who will prevent me.”
 ===Chinese===
-“好吧，我给您的警告是这样——您打算下星期五乘*「萨拉托加」号*去澳大利亚，对不对？那么，别去；爱惜您这条命的话，别去！”
+
+“好吧，我给您的警告是这样——您打算下星期五乘“萨拉托加”号去澳大利亚，对不对？那么，别去；爱惜您这条命的话，别去！”
 “老天爷！这到底是为什么？”我喊道。
 他直勾勾地盯了我半分多钟，方才作答。那双骇人的眼睛让人无处遁逃，那修长白皙的手指在猫的黑毛上一下一下匀整地摩挲，仿佛把一阵寒气顺着我的脊梁骨直送下去。一点一点地，我开始觉得一种奇异的眩晕悄悄爬上身来。
 “因为您不会去。您不能去。我禁止您去。”
@@ -193,10 +200,11 @@ I took his proffered hand, and wished him good night. Having done so, I left the
 When in the train, on my way back to town, I came to review the meeting in the “Green Sailor,” I found myself face to face with a series of problems very difficult to work out. How had Nikola first learned my name? How had he heard of the Wetherells? Was he the mysterious person his meeting with whom had driven Wetherell out of England? Why had Baxter telegraphed to him that “the train was laid?” Was I the new danger that had arisen? How had Baxter come to be at the “Green Sailor” in non-clerical costume? Why had he been so disturbed at my entry? Why had Nikola invented such a lame excuse to account for his presence there? Why had he warned me not to sail in the *Saratoga*? and, above all, why had he resorted to hypnotism to secure his ends?
 I asked myself these questions, but one by one I failed to answer them to my satisfaction. Whatever other conclusion I might have come to, however, one thing at least was certain: that was, that my original supposition was a correct one. There was a tremendous mystery somewhere. Whether or not I was to lose my interest in it after Friday remained to be seen.
 ===Chinese===
+
 尽管他必定明白，他对我施行催眠的企图（那确确实实是一次企图）已然落空，他却丝毫不显慌乱。
 “亲爱的朋友，”他柔声低语，一面把香烟的灰磕在桌沿上，“没有人要拦您。我给了您——是您自家求的，您会主持公道地承认——一点小小的忠告。您若不乐于听从，那是您的事，与我无干；只是请千万莫要见怪于我。现在当真要走了？那么晚安，再会，因为我想，赤道的这一边，我是再见不着您了。”
 我握住他伸来的手，道了晚安。随后我便离开那家酒馆，由衷庆幸总算同这个我平生唯一真正惧怕的人道过了别。
-坐在回城的火车上，回顾「绿衣水手」里的这场会面时，我发现自己面对着一连串极难索解的谜题。尼古拉起初是怎么打听到我的名字的？他又是怎么听说韦瑟雷尔一家人的？他是不是那个神秘人物——与他一晤竟将韦瑟雷尔逐出了英格兰？巴克斯特为什么打电报给他，说“圈套已经布好”？我是否就是新起的那重危险？巴克斯特怎么会脱下教士装束出现在「绿衣水手」？他见我进来，为何那般失措？尼古拉为什么编出那样一个站不住脚的借口，来解释自己在场？他为什么警告我不要乘*「萨拉托加」号*？而最要紧的是，他为什么要借催眠术来遂他的心愿？
+坐在回城的火车上，回顾“绿衣水手”里的这场会面时，我发现自己面对着一连串极难索解的谜题。尼古拉起初是怎么打听到我的名字的？他又是怎么听说韦瑟雷尔一家人的？他是不是那个神秘人物——与他一晤竟将韦瑟雷尔逐出了英格兰？巴克斯特为什么打电报给他，说“引线已经铺好”？我是否就是新起的那重危险？巴克斯特怎么会脱下教士装束出现在“绿衣水手”？他见我进来，为何那般失措？尼古拉为什么编出那样一个站不住脚的借口，来解释自己在场？他为什么警告我不要乘“萨拉托加”号？而最要紧的是，他为什么要借催眠术来遂他的心愿？
 我把这些问题一一自问，却一个也没能回答得让自己满意。然而，无论我还可能得出什么别的结论，至少有一件事是确定的：我原先的猜想并没有错。某处藏着一个天大的谜。至于过了星期五，我是否就此与它无缘，那还得走着瞧。
 
 ===Original===
@@ -225,13 +233,15 @@ I read the letter through a second time, and then sat down on my bed to think it
 I undressed and went to bed, but not to sleep. I had a problem to work out, and a more than usually difficult one it was. Here was the young Marquis of Beckenham, I told myself, only son of his father, heir to a great name and enormous estates, induced to travel by my representations. There was a conspiracy afoot in which, I could not help feeling certain, the young man was in some way involved. And yet I had no right to be certain about it after all, for my suspicions at best were only conjectures. Now the question was whether I ought to warn the Duke or not? If I did I might be frightening him without cause, and might stop his son’s journey; and if I did not, and things went wrong﻿—well, in that case, I should be the innocent means of bringing a great and lasting sorrow upon his house. Hour after hour I turned this question over and over in my mind, uncertain how to act. The clocks chimed their monotonous round, the noises died down and rose again in the streets, and daylight found me only just come to a decision. I would not tell him; but at the same time I would make doubly sure that I sailed aboard that ship myself, and that throughout the voyage I was by the young man’s side to guard him from ill.
 Breakfast time came, and I rose from my bed wearied with thought. Even a bath failed to restore my spirits. I went downstairs and crossing the hall again, examined the rack. Another letter awaited me. I passed into the dining-room and, seating myself at my table, ordered breakfast. Having done so, I turned to my correspondence. Fate seemed to pursue me. On this occasion the letter was from the lad’s father, the Duke of Glenbarth himself, and ran as follows:
 ===Chinese===
-> “我有天大的好消息要告诉您！这个星期对我而言真是个多事之秋，因为您猜怎么着？父亲大人突然决定让我出门游历。一切细节都是慌慌忙忙定下的。等我告诉您，巴克斯特先生和我下星期就要乘*「萨拉托加」号*轮船去悉尼，您就明白何以如此仓促了。父亲大人今晨打电报给身在伦敦的巴克斯特先生，让他订好我们的舱位、挑好我们的房间。我只想说，我最大的心愿就是您能与我们同行。这当真不可能吗？您就不能把自己的安排挪一挪、凑上这一程？我们将取道陆路去那不勒斯，在那里上船。这是巴克斯特先生的提议；您尽可相信，念及一路上我将见到的种种，我对它提不出半句异议。我们的行程将极为辽阔：先游澳大利亚与新西兰（New Zealand），再赴檀香山（Honolulu），转往旧金山（San Francisco），然后横跨合众国，取道加拿大（Canada）返回利物浦（Liverpool）。”您可以想见，我对这样的前景何等兴奋；而且我自觉我的好运大半是拜您所赐，所以我要第一个把它告诉您。
+
+> “我有天大的好消息要告诉您！这个星期对我而言真是个多事之秋，因为您猜怎么着？父亲大人突然决定让我出门游历。一切细节都是慌慌忙忙定下的。等我告诉您，巴克斯特先生和我下星期就要乘“萨拉托加”号轮船去悉尼，您就明白何以如此仓促了。父亲大人今晨打电报给身在伦敦的巴克斯特先生，让他订好我们的舱位、挑好我们的房间。我只想说，我最大的心愿就是您能与我们同行。这当真不可能吗？您就不能把自己的安排挪一挪、凑上这一程？我们将取道陆路去那不勒斯，在那里上船。这是巴克斯特先生的提议；您尽可相信，念及一路上我将见到的种种，我对它提不出半句异议。我们的行程将极为辽阔：先游澳大利亚与新西兰（New Zealand），再赴檀香山（Honolulu），转往旧金山（San Francisco），然后横跨合众国，取道加拿大（Canada）返回利物浦（Liverpool）。您可以想见，我对这样的前景何等兴奋；而且我自觉我的好运大半是拜您所赐，所以我要第一个把它告诉您。
 > “您永远的真挚的，
 > “贝肯汉姆。”
 
 我把这封信从头到尾又读了一遍，然后坐到床上，细细思量。有一点不言自明：我如今明白了，尼古拉何以知道我星期五要搭邮船启程——巴克斯特在乘客名单上看到了我的名字，通报了他。
 我宽衣上床，却不成眠。有一道难题要解，而且是一道格外难的题。我对自己说：这位年轻的贝肯汉姆侯爵，父亲的独子，鼎鼎门第与庞大产业的继承人，是被我的一番说辞劝动才去游历的。而眼下有一桩阴谋正在酝酿，我情不自禁地确信，这年轻人多少牵涉在内。可是说到底，我并无确信的权利，因为我的怀疑充其量只是揣测。于是问题来了：我究竟该不该向公爵示警？若是示警，我可能平白吓着他，还可能搅了他儿子的行程；若是不示警，而事情出了差池——那么到那时，我便成了给他家门招来一场巨大而绵长的伤痛的无心之媒。一个钟头又一个钟头，我把这个问题在心里翻来覆去，不知何去何从。时钟敲着一轮又一轮单调的时辰，街上的市声低了又起；待到天光破晓，我才刚刚拿定主意：不说；但与此同时，我要加倍确保我自己登上那条船，在整个航程中守在这位年轻人身边，护他免受灾殃。
 早餐时分到了，我带着思虑的疲惫离床起身。连洗个澡也没能提起我的精神。我下楼穿过门厅，又去查了信架。另一封信正等着我。我走进餐厅，在自己的桌旁落座，点了早餐；点罢，便转而去处理信件。命运像是存心缠住我不放。这一回，信是那少年的父亲、格伦巴斯公爵本人的手笔，内容如下：
+
 ===Original===
 > “My son tells me he has acquainted you with the news of his departure for Australia next week. I don’t doubt this will cause you some little surprise; but it has been brought about by a curious combination of circumstances. Two days ago I received a letter from my old friend, the Earl of Amberley, who, as you know, has for the past few years been Governor of the colony of New South Wales, telling me that his term of Office will expire in four months. Though he has not seen my boy since the latter was two years old, I am anxious that he should be at the head of affairs when he visits the colony. Hence this haste. I should have liked nothing better than to have accompanied him myself, but business of the utmost importance detains me in England. I am, however, sending Mr. Baxter with him, with powerful credentials, and if it should be in your power to do anything to assist them you will be adding materially to the debt of gratitude I already owe you.
 > “Believe me, my dear Mr. Hatteras, to be,
@@ -261,11 +271,12 @@ Though he must have known who his companion was, he affected great surprise.
 “Like yourself, I am also visiting Plymouth,” he answered, taking the basket, before mentioned, down from the rack, and drawing a French novel from his coat pocket. “I expect an old Indian friend home by the mail boat that arrives tonight. I am going down to meet him.”
 I felt relieved to hear that he was not thinking of sailing in the *Saratoga*, and after a few polite commonplaces, we both lapsed into silence. I was too suspicious, and he was too wary, to appear over friendly. Clapham, Wimbledon, Surbiton, came and went. Weybridge and Woking flashed by at lightning speed, and even Basingstoke was reached before we spoke again. That station behind us, Dr. Nikola took the basket before mentioned on his knee, and opened it. When he had done so, the same enormous black cat, whose acquaintance I had made in the East India Dock Road, stepped proudly forth. In the daylight the brute looked even larger and certainly fiercer than before. I felt I should have liked nothing better than to have taken it by the tail and hurled it out of the window. Nikola, on the other hand, seemed to entertain for it the most extraordinary affection.
 ===Chinese===
+
 他不可能不知道同车的是谁，却装出万分惊讶的样子。
 “哈特拉斯先生，”他叫道，“我想，这是我有生以来遇到的最不可思议的巧合。”
 “何以见得？”我问道。“您知道我今天要去普利茅斯；稍一思量便该明白，我的船八点起锚，我必然要搭清早那班下午五点把我送到那里的快车。恕我冒昧问一句，您这是要往哪里去？”
 “和您一样，我也去普利茅斯，”他答道，一面把先前提到的那只提篮从行架上取下，又从外衣口袋里抽出一本法国小说。“我等一位印度旧友今晚搭邮船归来，我下去接他。”
-听说他并不打算乘*「萨拉托加」号*，我松了一口气；彼此客气了几句套话之后，我们都归入沉默。我疑忌太深，他城府太重，谁也亲切不起来。克拉珀姆（Clapham）、温布尔登（Wimbledon）、苏比顿（Surbiton），一一掠过；韦布里奇（Weybridge）和沃金（Woking）以闪电般的速度飞逝，直到贝辛斯托克（Basingstoke）过了站，我们才重新开口。那一站抛在身后之后，尼古拉博士把先前说到的那只提篮搁上膝头，打了开来。篮盖一启，正是我在东印度码头路上结识的那只巨大的黑猫，趾高气扬地迈步而出。在大天光里，这畜生显得愈发庞大，也必定愈发凶悍。我觉得，天下再没有比揪住它的尾巴、把它掷出窗外更称心如愿的事了。尼古拉却正相反，对它似乎怀着一种异乎寻常的钟爱。
+听说他并不打算乘“萨拉托加”号，我松了一口气；彼此客气了几句套话之后，我们都归入沉默。我疑忌太深，他城府太重，谁也亲切不起来。克拉珀姆（Clapham）、温布尔登（Wimbledon）、苏比顿（Surbiton），一一掠过；韦布里奇（Weybridge）和沃金（Woking）以闪电般的速度飞逝，直到贝辛斯托克（Basingstoke）过了站，我们才重新开口。那一站抛在身后之后，尼古拉博士把先前说到的那只提篮搁上膝头，打了开来。篮盖一启，正是我在东印度码头路上结识的那只巨大的黑猫，趾高气扬地迈步而出。在大天光里，这畜生显得愈发庞大，也必定愈发凶悍。我觉得，天下再没有比揪住它的尾巴、把它掷出窗外更称心如愿的事了。尼古拉却正相反，对它似乎怀着一种异乎寻常的钟爱。
 
 ===Original===
 Now such was this marvellous man’s power of fascination that by the time we reached Andover Junction his conversation had roused me quite out of myself, had made me forget my previous distrust of him, and enabled me to tell myself that this railway journey was one of the most enjoyable I had ever undertaken.
@@ -274,10 +285,11 @@ As the train rolled along the charming valley, in which lie the miniature towns 
 I remember no more of that ill-fated journey; nor, indeed have I any recollection of anything at all, until I woke up in Room No. 37 of the Ship and Vulture Hotel in Plymouth.
 The sunshine was streaming in through the slats of the Venetian blinds, and a portly gentleman, with a rosy face, and grey hair, was standing by my bedside, holding my wrist in his hand, and calmly scrutinising me. A nurse in hospital dress stood beside him.
 ===Chinese===
+
 这位奇人的魅力竟有如此之大：待到车抵安多弗枢纽站（Andover Junction），他的谈吐已让我浑然忘我，把先前对他的戒心忘了个干净，竟能自认这是我所历旅程中最惬意的一次铁路之行。
 在索尔兹伯里（Salisbury），我们带了几篮午膳上车，外加两瓶香槟；任凭我极力抗辩，我这位同伴仍执意付了账。
 火车沿着一条秀美的山谷辘辘而行，威尔顿（Wilton）、丁顿（Dinton）、蒂斯伯里（Tisbury）这些小巧的市镇散落其间；我们推杯换盏，情谊笃睦，待到车抵埃克塞特（Exeter），已亲热得足可结伴环游世界了。埃克塞特一过，我开始昏昏欲睡，不等机车在奥克汉普顿（Okehampton）停稳，我已沉沉入梦。
-这场晦气的旅程，往后的事我一点儿也不记得了；说实在的，直到我在普利茅斯「船与秃鹫」旅馆（Ship and Vulture Hotel）的 37 号房间里醒来之前，我对任何事情都毫无印象。
+这场晦气的旅程，往后的事我一点儿也不记得了；说实在的，直到我在普利茅斯“船与秃鹫”旅馆（Ship and Vulture Hotel）的 37 号房间里醒来之前，我对任何事情都毫无印象。
 阳光从软百叶帘的帘缝里汩汩泻入；一位面色红润、头发花白的富态绅士站在我床边，一把握着我的手腕，从容地端详我。一名穿医院制服的护士立在他身旁。
 
 ===Original===
@@ -288,12 +300,13 @@ The sunshine was streaming in through the slats of the Venetian blinds, and a po
 “Saturday, to be sure.”
 “Saturday!” I cried. “You don’t mean that! Then, by Jove, I’ve missed the *Saratoga* after all. Here, let me get up! And tell them downstairs to send for the Inspector of Police. I have got to get to the bottom of this.”
 ===Chinese===
+
 “我看他现在没问题了，”他一面相互搓着那双丰腴的手掌，一面对她说；“不过下午稍晚的时候，我再来看视一趟。”
 “且慢，”我有气无力地说，因为我发觉自己虚弱得连高出耳语的话音也发不出。“可否劳驾告诉我，这是在哪里，我又出了什么事？”
 “我倒非常希望能够奉告，”医生答道。“您若要我说实话，我的看法是：您遭了暗算，被人下了药，险些毒死，下手的是个精明得出奇的药剂师。可那药、那毒究竟是什么，是谁给您的，又出于什么动机，我就无从奉告了。据旅馆的东家所言，昨夜有位先生碰巧在您从伦敦乘来的车厢里发现了您，雇了辆马车把您从火车站送到此处。您当时情形实在古怪，于是请了我来，又寻了这位护士。现在，您全知道了。”
 “您说今天是星期几来着？”
 “星期六，可不是。”
-“星期六！”我喊道。“您不是当真的吧！那么，天哪，我到底还是误了*「萨拉托加」号*。喂，让我起来！再叫楼下的人去请警察督察（Inspector of Police）来。这件事，我非得查个水落石出不可。”
+“星期六！”我喊道。“您不是当真的吧！那么，天哪，我到底还是误了“萨拉托加”号。喂，让我起来！再叫楼下的人去请警察督察（Inspector of Police）来。这件事，我非得查个水落石出不可。”
 
 ===Original===
 I sat up in bed, but was only too glad to lie down again, for my weakness was extraordinary. I looked at the doctor.

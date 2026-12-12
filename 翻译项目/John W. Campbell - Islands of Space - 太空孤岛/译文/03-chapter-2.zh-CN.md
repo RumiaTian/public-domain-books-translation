@@ -383,7 +383,7 @@ There was only one difficulty; the ship was invisible, all right, but it became 
 ===Original===
 "Is that all you need?" asked Fuller.
 
-"Nope," said Arcot, leaning back in his chair. "Now comes the kicker. I suggest that we make the hull of foot-thick lux metal and line it on the inside with relux wherever we want it to be opaque. And we want relux shutters on the windows. 光金属 is too doggone transparent; if we came too close to a hot star, we’d be badly burned."
+"Nope," said Arcot, leaning back in his chair. "Now comes the kicker. I suggest that we make the hull of foot-thick lux metal and line it on the inside with relux wherever we want it to be opaque. And we want relux shutters on the windows. Lux is too doggone transparent; if we came too close to a hot star, we’d be badly burned."
 
 ===Chinese===
 "这就是全部了？"富勒问。

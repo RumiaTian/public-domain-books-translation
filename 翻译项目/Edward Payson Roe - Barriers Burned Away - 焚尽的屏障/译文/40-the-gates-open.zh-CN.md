@@ -85,6 +85,8 @@ Mrs.
 
 “那我便知道您一定会，这份信念今后永远都会是我希望与力量的源泉。”
 
+弗利特太太
+
 ===Original===
 
 Fleet was now passing through the land of Beulah. To her strong spiritual vision, the glories of the other shore seemed present, and at times she thought that she really heard music; again it would seem as if her Saviour had entered the plain little room, as He did the humble home at Bethany.
@@ -95,7 +97,7 @@ Her thoughts ran much on Christine. One day she wrote, feebly:
 
 ===Chinese===
 
-弗利特太太此刻正行过比乌拉（Beulah）之地。在她澄明坚定的属灵视野里，彼岸的荣光仿佛近在咫尺，有时她甚至以为自己真切听见了天乐；又有些时候，仿佛救主已亲自踏入这间简朴的小屋，正如当年他步入伯大尼那座寒微的村舍一般。
+此刻正行过比乌拉（Beulah）之地。在她澄明坚定的属灵视野里，彼岸的荣光仿佛近在咫尺，有时她甚至以为自己真切听见了天乐；又有些时候，仿佛救主已亲自踏入这间简朴的小屋，正如当年他步入伯大尼那座寒微的村舍一般。
 
 她的心念总牵挂着克里斯蒂娜。有一天，她吃力地提笔写道：
 

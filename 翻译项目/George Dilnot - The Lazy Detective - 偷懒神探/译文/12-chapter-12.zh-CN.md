@@ -151,7 +151,8 @@ This was utter guess work. Labar, so far as he knew, had never seen Mrs. Gertst
 
 「带路。」他命令道。她迟疑了一下，引路前行。她在一扇门上轻轻叩击，听得里面一声传唤，便把门推开。
 
-「怎么样，丽娜（Rena），」一个柔和的声音说道，「他们走了吗？」
+「怎么样，蕾娜，」一个柔和的声音说道，「他们走了吗？」
+
 ===Original===
 
 Labar pushed by the maid into the room. “No, Mrs. Gertstein,” he replied. “We are still here.”

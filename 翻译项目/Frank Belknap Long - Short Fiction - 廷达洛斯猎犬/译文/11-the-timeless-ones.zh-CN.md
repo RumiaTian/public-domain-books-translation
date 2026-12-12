@@ -1,4 +1,4 @@
-## The Timeless Ones / 超脱时间的人
+## The Timeless Ones / 无时间者
 ===Original===
 
 “There will be a great many changes, Ned,” Cynthia Jackson said. She stared out the viewport at the little green world which the contact rocket *Star Mist* was swiftly approaching on warp-drive.

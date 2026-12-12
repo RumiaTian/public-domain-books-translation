@@ -82,11 +82,11 @@ To this the Philosopher replied:
 “I have attained to all the wisdom which I am fitted to bear. In the space of one week no new truth has come to me. All that I have read lately I knew before; all that I have thought has been but a recapitulation of old and wearisome ideas. There is no longer an horizon before my eyes. Space has narrowed to the petty dimensions of my thumb. Time is the tick of a clock. Good and evil are two peas in the one pod. My wife’s face is the same forever. I want to play with the children, and yet I do not want to. Your conversation with me, brother, is like the droning of a bee in a dark cell. The pine trees take root and grow and die.﻿—It’s all bosh. Goodbye.”
 
 ===Chinese===
-另一位哲学家点着烟斗，温和地答道：「兄弟，一切德性中最大的是好奇，一切欲望的尽头是智慧；那么请告诉我们，你是循着怎样的阶梯，登上这项可嘉的决心的。」
+另一位哲学家点着烟斗，温和地答道：“兄弟，一切德性中最大的是好奇，一切欲望的尽头是智慧；那么请告诉我们，你是循着怎样的阶梯，登上这项可嘉的决心的。”
 
 那位哲学家答道：
 
-「我承受得起的智慧已经全部到手。一个星期过去，没有一条新的真理来到我这里。近来读的一切，我先前早已知道；近来想的一切，不过是陈旧乏味的念头翻来覆去。我眼前再没有地平线。空间缩成了我拇指盖的尺寸。时间不过是时钟的滴答。善与恶是同一只豆荚里的两颗豆。我妻子的脸永远是一个模样。我想同孩子们玩，可我又不想同他们玩。兄弟，你同我的谈话，像暗巢里一只蜜蜂的嗡嗡。松树扎根、生长、死去。——全都是胡说。再见。」
+“我承受得起的智慧已经全部到手。一个星期过去，没有一条新的真理来到我这里。近来读的一切，我先前早已知道；近来想的一切，不过是陈旧乏味的念头翻来覆去。我眼前再没有地平线。空间缩成了我拇指盖的尺寸。时间不过是时钟的滴答。善与恶是同一只豆荚里的两颗豆。我妻子的脸永远是一个模样。我想同孩子们玩，可我又不想同他们玩。兄弟，你同我的谈话，像暗巢里一只蜜蜂的嗡嗡。松树扎根、生长、死去。——全都是胡说。再见。”
 
 ===Original===
 His friend replied:
@@ -98,9 +98,9 @@ His friend replied:
 ===Chinese===
 他的朋友答道：
 
-「兄弟，这些思考分量很重，我分明看出，你停下的时辰到了。我或许可以指出——并非要驳你的见解，只是想把这场有趣的谈话续下去——世上还有几样学问你没有消化：你还不大会敲铃鼓，不大会对妻子体贴，也不大会清早头一个起身去做早饭。你可学会了像我这样抽劲大的烟？你能在月光下同希神族的女人跳舞吗？只懂得万事底下的道理是不够的。兄弟，我忽然想到，智慧未必是一切的终点。善良与仁厚，说不定还在智慧之上。最后的终点，难道不可能是快活、音乐和一场欢乐的舞蹈吗？智慧是万物中最古老的东西。智慧只有脑袋，没有心。看哪，兄弟，你正被你自己脑袋的重量压垮。你还年幼，却已死于高龄。」
+“兄弟，这些思考分量很重，我分明看出，你停下的时辰到了。我或许可以指出——并非要驳你的见解，只是想把这场有趣的谈话续下去——世上还有几样学问你没有消化：你还不大会敲铃鼓，不大会对妻子体贴，也不大会清早头一个起身去做早饭。你可学会了像我这样抽劲大的烟？你能在月光下同希神族的女人跳舞吗？只懂得万事底下的道理是不够的。兄弟，我忽然想到，智慧未必是一切的终点。善良与仁厚，说不定还在智慧之上。最后的终点，难道不可能是快活、音乐和一场欢乐的舞蹈吗？智慧是万物中最古老的东西。智慧只有脑袋，没有心。看哪，兄弟，你正被你自己脑袋的重量压垮。你还年幼，却已死于高龄。”
 
-「兄弟，」另一位哲学家答道，「你的声音也像暗巢里一只蜜蜂的嗡嗡。倘若我临到末路，竟落到敲铃鼓、在月光下追着老妖婆跑、灰蒙蒙的清早给你做早饭的地步，那我的确该死了。再会了，兄弟。」
+“兄弟，”另一位哲学家答道，“你的声音也像暗巢里一只蜜蜂的嗡嗡。倘若我临到末路，竟落到敲铃鼓、在月光下追着老妖婆跑、灰蒙蒙的清早给你做早饭的地步，那我的确该死了。再会了，兄弟。”
 
 ===Original===
 So saying, the Philosopher arose and removed all the furniture to the sides of the room so that there was a clear space left in the centre. He then took off his boots and his coat, and standing on his toes he commenced to gyrate with extraordinary rapidity. In a few moments his movements became steady and swift, and a sound came from him like the humming of a swift saw; this sound grew deeper and deeper, and at last continuous, so that the room was filled with a thrilling noise. In a quarter of an hour the movement began to noticeably slacken. In another three minutes it was quite slow. In two more minutes he grew visible again as a body, and then he wobbled to and fro, and at last dropped in a heap on the floor. He was quite dead, and on his face was an expression of serene beatitude.
@@ -110,7 +110,7 @@ So saying, the Philosopher arose and removed all the furniture to the sides of t
 ===Chinese===
 说完，哲学家站起身，把家具统统挪到屋子四壁，当中腾出一块空地。接着他脱掉靴子和外衣，踮起脚尖，开始以惊人的速度旋转。片刻之间，他的动作又稳又快，身上发出一种像快锯锯木般的嗡嗡声；这声音越来越低沉，终于连成一片，满屋都是震颤的鸣响。一刻钟后，转动开始明显迟缓下来。又过三分钟，已经十分缓慢。再过两分钟，他又渐渐显出身形，随即摇摇晃晃，来回摆了几摆，末了瘫作一堆倒在地板上。他死透了，脸上带着一片安详的至福。
 
-「愿上帝与你同在，兄弟。」剩下的那位哲学家说。他点着烟斗，把目光聚在鼻尖上，开始深深冥想那句格言：善即一切，还是一切即善。再过一刻，他就要把屋子、众人和尸首统统忘掉了，偏偏邓戈尔坦的灰衣女人一声求教，打破了他的冥想——问她接下来该怎么办。哲学家费了些力气，才把眼睛从鼻子上、心思从格言上扯开。
+“愿上帝与你同在，兄弟。”剩下的那位哲学家说。他点着烟斗，把目光聚在鼻尖上，开始深深冥想那句格言：善即一切，还是一切即善。再过一刻，他就要把屋子、众人和尸首统统忘掉了，偏偏邓戈尔坦的灰衣女人一声求教，打破了他的冥想——问她接下来该怎么办。哲学家费了些力气，才把眼睛从鼻子上、心思从格言上扯开。
 
 ===Original===
 “Chaos,” said he, “is the first condition. Order is the first law. Continuity is the first reflection. Quietude is the first happiness. Our brother is dead﻿—bury him.” So saying, he returned his eyes to his nose, and his mind to his maxim, and lapsed to a profound reflection wherein nothing sat perched on insubstantiality, and the Spirit of Artifice goggled at the puzzle.
@@ -144,7 +144,7 @@ Who will gather pine cones now when the fire is going down, or call my name in t
 Now I am desolate indeed. I have no knowledge, I have no husband, I have no more to say.
 
 ===Chinese===
-「混沌，」他说，「是第一个条件。秩序，是第一条法则。绵延，是第一重思虑。安宁，是第一桩幸福。我们的兄弟死了——把他埋了吧。」说完，他把眼睛还给了鼻子，把心思还给了格言，沉入一片幽深的冥想——在那里，虚无栖在虚无之上，机巧之灵（the Spirit of Artifice）瞪着眼瞧这道难题。
+“混沌，”他说，“是第一个条件。秩序，是第一条法则。绵延，是第一重思虑。安宁，是第一桩幸福。我们的兄弟死了——把他埋了吧。”说完，他把眼睛还给了鼻子，把心思还给了格言，沉入一片幽深的冥想——在那里，虚无栖在虚无之上，机巧之灵（the Spirit of Artifice）瞪着眼瞧这道难题。
 
 邓戈尔坦的灰衣女人从鼻烟盒里捻了一撮鼻烟，对着亡夫唱起哀歌（keen）：
 
@@ -196,22 +196,22 @@ The Thin Woman of Inis Magrath smacked the children and put them to bed, next sh
 “The toxin generates the antitoxin. The end lies concealed in the beginning. All bodies grow around a skeleton. Life is a petticoat about death. I will not go to bed.”
 
 ===Chinese===
-「要是我还有更好的词儿，一定让给你，」她客客气气地对伊尼斯马格拉的瘦女人说。
+“要是我还有更好的词儿，一定让给你，”她客客气气地对伊尼斯马格拉的瘦女人说。
 
-「多谢，」瘦女人说，「唱得真好。现在轮到我了吗？我丈夫正在冥想，咱们没准能吵着他。」
+“多谢，”瘦女人说，“唱得真好。现在轮到我了吗？我丈夫正在冥想，咱们没准能吵着他。”
 
-「不必费心，」那一位答道，「我已过了寻乐的年纪，再说，我是个体面女人。」
+“不必费心，”那一位答道，“我已过了寻乐的年纪，再说，我是个体面女人。”
 
-「这话说得半点不假。」
+“这话说得半点不假。”
 
-「我一向在恰当的时候做恰当的事。」
+“我一向在恰当的时候做恰当的事。”
 
-「天底下我是最后一个不肯认这句话的人，」这一句答得热热乎乎。
+“天底下我是最后一个不肯认这句话的人，”这一句答得热热乎乎。
 
-「那就好。」灰衣女人说着，动手脱起靴子。她站到屋子中央，脚尖点地，稳住了身子。
+“那就好。”灰衣女人说着，动手脱起靴子。她站到屋子中央，脚尖点地，稳住了身子。
 
-「您真是个正派体面的太太，」伊尼斯马格拉的瘦女人说。于是灰衣女人开始旋转，越转越快，直到整个人化作一团狂热的旋涡。三刻钟后（她身子骨极硬朗），她开始慢下来，显出身形，晃了几晃，倒在亡夫身旁，脸上的至福几乎盖过了他。
+“您真是个正派体面的太太，”伊尼斯马格拉的瘦女人说。于是灰衣女人开始旋转，越转越快，直到整个人化作一团狂热的旋涡。三刻钟后（她身子骨极硬朗），她开始慢下来，显出身形，晃了几晃，倒在亡夫身旁，脸上的至福几乎盖过了他。
 
 伊尼斯马格拉的瘦女人掴了孩子们几巴掌，打发他们上床睡觉；随后她把两具尸首埋在炉石底下；然后又费了些力气，把丈夫从冥想里拽了出来。等他能应付寻常事态了，她便把方才发生的一切细说了一遍，还说这桩惨痛的丧事全得怪他一个人。他答道：
 
-「毒自生解毒之物。终点藏在起点之中。一切躯壳都围着骨架生长。生命是罩在死亡外面的一条衬裙。我不要上床。」
+“毒自生解毒之物。终点藏在起点之中。一切躯壳都围着骨架生长。生命是罩在死亡外面的一条衬裙。我不要上床。”

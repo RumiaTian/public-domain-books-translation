@@ -9,7 +9,7 @@ Clear weather followed the gale, and we had a series of mock suns and parhelia.
 
 三月以一场猛烈的东北大风开场。3月1日上午，我们在浮冰上射得五头威德尔海豹和两只食蟹海豹；拖雪橇的队伍正把猎获往回运时，风携着细密的吹雪骤起。人们不得不丢下一些海兽脂和肉，顶着风暴在崎岖的冰面上一路搏斗才回到船上。这场大风持续到3日，全员都在清理甲板间舱——那里将改造成军官和科学队员的生活室兼餐室。木匠在房间里安上了原定用于岸上木屋的那只炉子，住处顿时暖意融融。狗对暴风雪满不在乎。它们偶尔从吹雪里钻出来抖抖身子、叫上两声，其余时间都蜷成紧紧的雪球卧在雪下。2日夜间，老狗"Saint"死了，医生报告死因是阑尾炎。
 
-大风过后天气放晴，我们发现浮冰群已被从东北方向挤了进来，比先前凝结得更紧。北面地平线上出现了一座新冰山，可能有十五英里长。视野之内的冰山都成了熟面孔，我们还给其中几座起了名字。显然它们都随浮冰群一同漂移。新冰山的出现绝非小事，因为在那片较浅的海域，大冰山完全可能搁浅。届时这座冰岛将成为漂移浮冰群中巨大挤压与骚乱的中心。冰山与浮冰相争的粉碎性后果我们已领教过几分，绝不愿束手无策的坚忍号卷入这场巨人之战。3日这天，海豹肉和海兽脂被重新堆放到船周的冰丘上。那些冻成的重块正渐渐沉入浮冰。冰摸上去又硬又实，却从不堪重负。任何东西在浮冰上搁久了都可能陷入表层冰里，随后盐水渗入，物件便与浮冻结为一体。
+大风过后天气放晴，我们发现浮冰群已被从东北方向挤了进来，比先前凝结得更紧。北面地平线上出现了一座新冰山，可能有十五英里长。视野之内的冰山都成了熟面孔，我们还给其中几座起了名字。显然它们都随浮冰群一同漂移。新冰山的出现绝非小事，因为在那片较浅的海域，大冰山完全可能搁浅。届时这座冰岛将成为漂移浮冰群中巨大挤压与骚乱的中心。冰山与浮冰相争的粉碎性后果我们已领教过几分，绝不愿束手无策的坚忍号卷入这场巨人之战。3日这天，海豹肉和海兽脂被重新堆放到船周的冰丘上。那些冻成的重块正渐渐沉入浮冰。冰摸上去又硬又实，却从不堪重负。任何东西在浮冰上搁久了都可能陷入表层冰里，随后盐水渗入，物件便与浮冰冻结为一体。
 
 大风之后天气晴好，我们接连见到了幻日奇景。
 
@@ -110,7 +110,9 @@ The drift of the pack was not constant, and during the succeeding days the creva
 
 一座即将让我们大伤脑筋的新冰山在14日露面了。那是座大冰山；它卧在西北地平线上时，我们注意到它的东端起伏多丘、裂隙纵横。这一天里，它的视高度在增加，方位也在微微变动。显然它搁浅了，顶着漂移的浮冰群岿然不动。上午11时测深得197英寻，海底为坚硬的石质底。此后二十四小时，坚忍号稳步向那座裂冰逼近，它的高度也在这段时间里翻了一倍。从桅顶可以望见浮冰群在那巨大冰体上堆叠、叠压；不难想象，船若闯进那片骚乱之地将是什么下场。它会被当作蛋壳一样，在崩裂的冰块间碾得粉碎。
 
-15日傍晚，沃斯利在桅斗里守望着西面陆地的踪影，报告了一个有趣的现象。太阳在一线上云的棱镜色彩的光辉中落下，云线恰好贴着地平线。一分钟后，沃斯利看见一团金色的光，它在他注视下不断扩张，转眼太阳又出现了，升起半个视直径，悬在西地平线之上。他招呼克林来看——克林在桅斗之下90英尺的浮冰上也看到了这轮重生的太阳。一刻钟后，沃斯利从甲板上看见太阳第二次落下。这一奇象源于蜃景或折光。我们把它归因于西边的一道冰缝——那条开阔水带把一层空气烘暖了。
+15日傍晚，沃斯利在桅斗里守望着西面陆地的踪影，报告了一个有趣的现象。太阳在一线云彩的棱镜光辉中落下，云线恰好贴着地平线。一分钟后，沃斯利看见一团金色的光，它在他注视下不断扩张，转眼太阳又出现了，升起半个视直径，悬在西地平线之上。他招呼克林来看——克林在桅斗之下90英尺的浮冰上也看到了这轮重生的太阳。一刻钟后，沃斯利从甲板上看见太阳第二次落下。这一奇象源于蜃景或折光。我们把它归因于西边的一道冰缝——那条开阔水带把一层空气烘暖了。
+
+浮冰群的漂移并不恒定；随后几天里，随着坚忍号随浮冰移动，那座裂隙纵横的冰山时而逼近、时而退远。4月18日，星期日，它距船已只有七英里。
 
 ===Original===
 
@@ -142,17 +144,17 @@ Three emperor penguins made their appearance in a lead west of the ship on May 3
 
 ===Chinese===
 
-"向东走出三英里之后，"沃斯利记述这场猎豹时写道，"我们来回搜索却一无所获，直到我从一个冰丘上恍惚望见约一英里外有什么东西——实际多半只有一半距离。我朝它奔去，找到了海豹，一声呼喊，其余人跑步赶到。那是一头大威德尔海豹，长逾10英尺，重逾800磅。领队狗Soldier毫不犹豫直取它的咽喉，我们不得不先把狗群打退才能开枪。我们用铁皮罐接了五六加仑血给狗，又让队伍从海豹身上喝了顿新鲜血。回来的路上光线比来时更糟，我们摸黑回到了水道。沙克尔顿爵士提着灯来接我们，把我们引进船尾的水道，一路回到船上。"
+"向东走出三英里之后，"沃斯利记述这场猎豹时写道，"我们来回搜索却一无所获，直到我从一个冰丘上恍惚望见约一英里外有什么东西——实际多半只有一半距离。我朝它奔去，找到了海豹，一声呼喊，其余人跑步赶到。那是一头大威德尔海豹，长逾10英尺，重逾800磅。领队狗Soldier毫不犹豫直取它的咽喉，我们不得不先把狗群打退才能开枪。我们用铁皮罐接了五六加仑血给狗，又让队伍从海豹身上喝了顿新鲜血。回来的路上光线比来时更糟，我们摸黑归来。沙克尔顿爵士提着灯来接我们，把我们引进船尾的水道，一路回到船上。"
 
 这是3月19日以来我们猎得的第一只海豹，肉和海兽脂给储藏添了受欢迎的一笔。
+
+5月3日，船西的水道里出现了三只帝企鹅。两个人正站在水道旁，它们把头顶出新冰。两人模仿帝企鹅的叫声，学着企鹅的步态，慢慢走离水道。鸟儿接连腾空一跃——足有3英尺高——从水里跳上新冰，随即用肚皮滑到岸边，跟着人离开水道。它们的退路很快被一列人墙截断。
 
 ===Original===
 
 > “We walk up to them, talking loudly and assuming a threatening aspect. Notwithstanding our bad manners, the three birds turn towards us, bowing ceremoniously. Then, after a closer inspection, they conclude that we are undesirable acquaintances and make off across the floe. We head them off and finally shepherd them close to the ship, where the frenzied barking of the dogs so frightens them that they make a determined effort to break through the line. We seize them. One bird of philosophic mien goes quietly, led by one flipper. The others show fight, but all are imprisoned in an igloo for the night.﻿ ﻿… In the afternoon we see five emperors in the western lead and capture one. Kerr and Cheetham fight a valiant action with two large birds. Kerr rushes at one, seizes it, and is promptly knocked down by the angered penguin, which jumps on his chest before retiring. Cheetham comes to Kerr’s assistance; and between them they seize another penguin, bind his bill and lead him, muttering muffled protests, to the ship like an inebriated old man between two policemen. He weighs 85 lbs., or 5 lbs. less than the heaviest emperor captured previously. Kerr and Cheetham insist that he is nothing to the big fellow who escaped them.”
 
 ===Chinese===
-
-5月3日，船西的水道里出现了三只帝企鹅。两个人正站在水道旁，它们把头顶出新冰。两人模仿帝企鹅的叫声，学着企鹅的步态，慢慢走离水道。鸟儿接连腾空一跃——足有3英尺高——从水里跳上新冰，随即用肚皮滑到岸边，跟着人离开水道。它们的退路很快被一列人墙截断。
 
 > "我们凑上前去，高声说话，摆出凶神恶煞的模样。尽管我们如此无礼，三只鸟还是转向我们，郑重其事地鞠躬。端详一番之后，它们断定我们是不受欢迎的相识，转身穿浮冰而去。我们截住它们，最后把它们赶拢到船边；狗窝里的一片狂吠把它们吓得要命，它们下决心要突破人墙。我们逮住了它们。一只神情豁达的鸟被拎着一只鳍蹼安安静静地走了。另外两只奋起抵抗，但统统被关进一间冰屋过夜。……下午我们在西侧水道看见五只帝企鹅，捉住一只。克尔（Kerr）和奇塔姆与两只大鸟打了一场硬仗。克尔扑向其中一只，一把攥住，随即被恼怒的企鹅击倒——那鸟跳上他的胸口，方才扬长而去。奇塔姆赶来助战；两人合力又擒住一只，绑上它的嘴，像两个警察架着一个醉汉老头，听任它含混地嘟哝抗议，把它领回船上。它重85磅，比此前捉到的最重的帝企鹅还轻5磅。克尔和奇塔姆咬定，那只从他们手里逃脱的大家伙远不止这个数。"
 
@@ -168,14 +170,14 @@ The *Endurance* was drifting north-northeast under the influence of a succession
 
 七日前刚"演完真正意义上的最后一出"的太阳，5月8日竟又把半个以上的日轮举过地平线，让我们大吃一惊。那天上午11点，北地平线上一团光晕凝聚成太阳。一刻钟后，这位不速之客再度隐没，11点40分又升起，下午1点落下，1点10分再升，1点20分恋恋不舍地落山。这些奇特的现象归因于折光——下午1点20分折光达2°37′。气温华氏零下15度，我们算出折光超出正常2度。换言之，太阳比折光表给它的权利往南多显形了120英里。领航军官自然满腹委屈。他曾在5月1日告诉全员，此后七十天见不到太阳；如今却不得不忍受朋友们的揶揄——他们故作相信他的观测差了好几度。
 
+在接连不断的西风和西南风推动下，坚忍号向北北东漂移。与此同时，船首缓缓向左摆转，表明扣住船的那块浮冰正在打转。
+
 ===Original===
 
 During the night of the 14th a very pronounced swing occurred, and when daylight came at noon on the 15th we observed a large lead running from the northwest horizon towards the ship till it struck the western lead, circling ahead of the ship, then continuing to the south-southeast. A lead astern connected with this new lead on either side of the *Endurance*, thus separating our floe completely from the main body of the pack. A blizzard from the southeast swept down during the 16th. At 1 p.m. the blizzard lulled for five minutes; then the wind jumped round to the opposite quarter and the barometer rose suddenly. The centre of a cyclonic movement had passed over us, and the compass recorded an extraordinarily rapid swing of the floe. I could see nothing through the mist and snow, and I thought it possible that a magnetic storm or a patch of local magnetic attraction had caused the compass, and not the floe, to swing, Our floe was now about 2½ miles long north and south and 3 miles wide east and west.
 The month of May passed with few incidents of importance. Hurley, our handy man, installed our small electric-lighting plant and placed lights for occasional use in the observatory, the meteorological station, and various other points. We could not afford to use the electric lamps freely. Hurley also rigged two powerful lights on poles projecting from the ship to port and starboard. These lamps would illuminate the “dogloos” brilliantly on the darkest winter’s day and would be invaluable in the event of the floe breaking during the dark days of winter. We could imagine what it would mean to get fifty dogs aboard without lights while the floe was breaking and rafting under our feet. May 24, Empire Day, was celebrated with the singing of patriotic songs in the Ritz, where all hands joined in wishing a speedy victory for the British arms. We could not know how the war was progressing, but we hoped that the Germans had already been driven from France and that the Russian armies had put the seal on the Allies’ success. The war was a constant subject of discussion aboard the *Endurance*, and many campaigns were fought on the map during the long months of drifting. The moon in the latter part of May was sweeping continuously through our starlit sky in great high circles. The weather generally was good, with constant minus temperatures. The log on May 27 recorded:
 
 ===Chinese===
-
-在接连不断的西风和西南风推动下，坚忍号向北北东漂移。与此同时，船首缓缓向左摆转，表明扣住船的那块浮冰正在打转。
 
 14日夜间发生了一次非常明显的摆转；15日正午天光再现时，我们望见一道大水道从西北地平线奔船而来，撞上西面的水道，绕到船头前方，再继续奔向南南东。一道船尾方向的水道在坚忍号两侧与新水道接通，把我们的浮冰与浮冰群主体彻底分了家。16日，一场东南暴风雪席卷而至。下午1点，风雪平息了五分钟；随后风猛地跳到相反的象限，气压计骤升。一个气旋运动的中心刚从我们头顶经过，罗盘记录到浮冰一次异乎寻常的急速摆转。雾雪之中我什么也看不见，一度猜想或许是磁暴或某片局部磁异让罗盘——而不是浮冰——转了向。我们的浮冰如今南北长约2½英里，东西宽约3英里。
 
@@ -293,7 +295,7 @@ The weather on August 3 was overcast and misty. We had nine hours of twilight, w
 
 来自西南的大风刮了整夜，到2日下午减弱成一阵硬风。挤压几乎停了。看来是大风把南面的浮冰群驱赶到我们头上，在我们的区域造成拥塞；整个浮冰群动起来之后，挤压便停止了。大风给了我们一些北进的里程，却也可能给坚忍号造成了重伤。舵被狠狠推向右舷，舵叶已部分撕裂离舵头。沉重的冰块仍卡在船尾，当时无法查明损伤的程度。我感到无论如何都不可能在漂移的浮冰中修复它。船整夜安卧，持续挤压的唯一迹象是偶或一声轻微的隆隆震响。我们在船内为狗搭起了遮棚和窝。
 
-8月3日天气阴沉多雾。我们有九个小时的暮光，正午光线良好。从桅顶十里之内望不见陆地。目力所及，浮冰群一片混沌，叠压密结之处甚多，四面八方都是高大的冰脊。晚上9时，粗测老人星（Canopus）的高度，得出纬度为南纬71°55′17″。三天里我们因此已北漂约37英里。这一天，四只最羸弱的狗被枪杀。它们饱受蠕虫之苦，境况已变，我们养不起病狗了。4日，太阳在北面的地平线上穿云露了一小时的脸。从高处望，任何方向都没有开阔水域。从桅顶望见西南西方向约二十多英里外似有冰障、陆地或一座极长的冰山，但还没来得及判定其性质，地平线便阴云密布。那天我们两次尝试测深，两次都失败了。开尔文测深机（Kelvin machine）放线到头——370英寻——仍未见底。
+8月3日天气阴沉多雾。我们有九个小时的暮光，正午光线良好。从桅顶十英里之内望不见陆地。目力所及，浮冰群一片混沌，叠压密结之处甚多，四面八方都是高大的冰脊。晚上9时，粗测老人星（Canopus）的高度，得出纬度为南纬71°55′17″。三天里我们因此已北漂约37英里。这一天，四只最羸弱的狗被枪杀。它们饱受蠕虫之苦，境况已变，我们养不起病狗了。4日，太阳在北面的地平线上穿云露了一小时的脸。从高处望，任何方向都没有开阔水域。从桅顶望见西南西方向约二十多英里外似有冰障、陆地或一座极长的冰山，但还没来得及判定其性质，地平线便阴云密布。那天我们两次尝试测深，两次都失败了。开尔文测深机（Kelvin machine）放线到头——370英寻——仍未见底。
 
 ===Original===
 
@@ -315,9 +317,11 @@ A wonderful mirage of the Fata Morgana type was visible on August 20. The day wa
 
 ===Chinese===
 
-这一天我们注意到，我们相对于壁垒冰山的位置发生了相当大的变化。看来一道大水道已经裂开，浮冰群内部有过某种差速移动。开裂的动静也许预示着挤压重临。几小时后，遛狗归来的狗队跨过船前方出现的一道窄缝。这道缝迅速张到60英尺宽；倘若狗被留在错误的一侧，就麻烦了。25日它闭合，随后其周围发生了挤压。
+科学家们想就近考察几座邻近的冰山，但船旁踩熟的区域之外，雪橇旅行既困难又时带危险。比如8月20日，沃斯利、赫尔利和格林斯特里特（Greenstreet）出发去壁垒冰山，踏上了一条在脚下危险起伏的新冰水道。一个急转身救了他们。
 
-8月24日，我们在莫雷尔南行最远点纬度以北两英里、以西逾10个经度——即二百多英里。从桅顶望，二十英里内不见陆地；在西经52°我们这一侧，凡高逾500英尺的陆地都不可能逃过观测。8月25日1,900英寻的一次测深，进一步证明"新南格陵兰"（New South Greenland）并不存在。月末最后几天，船附近的冰有一些动静。8月26日夜里，挤压声之后跟着船旁冰面的开裂，全员被唤上甲板，但麻烦没有立刻发展。31日深夜，冰开始在船头前方和左舷一侧涌动。船木的吱嘎与呻吟，伴着船首船尾一声声脆响，诉说着应力的煎熬。挤压在次日继续，横梁与甲板木偶或应力弯拱。沉重的浮冰在风与流的驱动下彼此碾磨，我们的船一时似乎恰好处在骚乱中心这个不讨好的位置上；但它顽强顶住了，舱底不见丝毫渗水的迹象——尽管它已六个月没有抽水。浮冰群向四面八方延伸到天际。我算了算，我们距西面最近的已知陆地250英里，距文明世界最近的前哨威廉米娜湾（Wilhelmina Bay）五百多英里。但愿我们不必踏着移动的冰原行军。我们知道坚忍号坚固可靠；可是天下没有一条人手造出的船，能在这般被浮冰死死咬住、又被禁止上浮到碾磨的冰面之时存活。
+8月20日出现了一次美轮美奂的复杂蜃景（Fata Morgana）。那天晴朗明亮，头顶蓝天，高处有少许雾凇。
+
+> "远处的浮冰群被举成屏障般高耸的崖壁，崖脚映在蓝色的湖泊和水道里。这些崖顶上，一连串东方情调的白色与金色城市历历在目——那是远方的冰山，其中有些是我们前所未知的。漂浮其上的，是更远处冰山与浮冰的紫色和奶油色的摇曳线条。这些线条起起落落，颤动、消散、重现，一场变形的戏无穷无尽。南面的浮冰群和冰山沐着阳光，一片金黄；北面的冰体却是紫色。在这里，冰山变幻着形态：先是一座城堡，转瞬化作一具贴着地平线的气球，又飞快变成一朵巨大的蘑菇、一座清真寺或一座大教堂。最主要的特征是物体的纵向拉长——一道小小的挤压冰脊会被衬出一排城垛或高耸危崖的模样。这蜃景由折光生成，又因南北两面八至二十英里外新裂开的几道裂缝和水道里升起的相对温暖的空气柱而愈演愈烈。"
 
 ===Original===
 
@@ -326,11 +330,9 @@ On August 24 we were two miles north of the latitude of Morell’s farthest sout
 
 ===Chinese===
 
-科学家们想就近考察几座邻近的冰山，但船旁踩熟的区域之外，雪橇旅行既困难又时带危险。比如8月20日，沃斯利、赫尔利和格林斯特里特（Greenstreet）出发去壁垒冰山，踏上了一条在脚下危险起伏的新冰水道。一个急转身救了他们。
+这一天我们注意到，我们相对于壁垒冰山的位置发生了相当大的变化。看来一道大水道已经裂开，浮冰群内部有过某种差速移动。开裂的动静也许预示着挤压重临。几小时后，遛狗归来的狗队跨过船前方出现的一道窄缝。这道缝迅速张到60英尺宽；倘若狗被留在错误的一侧，就麻烦了。25日它闭合，随后其周围发生了挤压。
 
-8月20日出现了一次美轮美奂的复杂蜃景（Fata Morgana）。那天晴朗明亮，头顶蓝天，高处有少许雾凇。
-
-> "远处的浮冰群被举成屏障般高耸的崖壁，崖脚映在蓝色的湖泊和水道里。这些崖顶上，一连串东方情调的白色与金色城市历历在目——那是远方的冰山，其中有些是我们前所未知的。漂浮其上的，是更远处冰山与浮冰的紫色和奶油色的摇曳线条。这些线条起起落落，颤动、消散、重现，一场变形的戏无穷无尽。南面的浮冰群和冰山沐着阳光，一片金黄；北面的冰体却是紫色。在这里，冰山变幻着形态：先是一座城堡，转瞬化作一具贴着地平线的气球，又飞快变成一朵巨大的蘑菇、一座清真寺或一座大教堂。最主要的特征是物体的纵向拉长——一道小小的挤压冰脊会被衬出一排城垛或高耸危崖的模样。这蜃景由折光生成，又因南北两面八九至二十英里外新裂开的几道裂缝和水道里升起的相对温暖的空气柱而愈演愈烈。"
+8月24日，我们在莫雷尔南行最远点纬度以北两英里、以西逾10个经度——即二百多英里。从桅顶望，二十英里内不见陆地；在西经52°我们这一侧，凡高逾500英尺的陆地都不可能逃过观测。8月25日1,900英寻的一次测深，进一步证明"新南格陵兰"（New South Greenland）并不存在。月末最后几天，船附近的冰有一些动静。8月26日夜里，挤压声之后跟着船旁冰面的开裂，全员被唤上甲板，但麻烦没有立刻发展。31日深夜，冰开始在船头前方和左舷一侧涌动。船木的吱嘎与呻吟，伴着船首船尾一声声脆响，诉说着应力的煎熬。挤压在次日继续，横梁与甲板木偶或应力弯拱。沉重的浮冰在风与流的驱动下彼此碾磨，我们的船一时似乎恰好处在骚乱中心这个不讨好的位置上；但它顽强顶住了，舱底不见丝毫渗水的迹象——尽管它已六个月没有抽水。浮冰群向四面八方延伸到天际。我算了算，我们距西面最近的已知陆地250英里，距文明世界最近的前哨威廉米娜湾（Wilhelmina Bay）五百多英里。但愿我们不必踏着移动的冰原行军。我们知道坚忍号坚固可靠；可是天下没有一条人手造出的船，能在这般被浮冰死死咬住、又被禁止上浮到碾磨的冰面之时存活。
 
 ===Original===
 

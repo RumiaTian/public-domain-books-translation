@@ -176,7 +176,7 @@ John Charteris was talking to himself now.
 ===Original===
 “I wonder now if it is not at a price?” said Charteris, rather mirthlessly. “Either way, you have as yet the courage of the unconvicted. And you have managed, out of it all, to get together the makings of an honest book. I do not generally believe in heaping flattery upon young authors, but if I had written that last book of yours it would not grieve me. Even so, I wonder—? But it is dreary here, in this old house, with all my wife’s high-minded ancestors chilling the air. Come, let us concoct some curious sort of drink.”
 ===Chinese===
-「只是我如今犯疑，这怕不是不付代价的吧？」查特里斯说，笑得并不怎么欢。「无论哪条路，你到底还保有未定罪者的那份胆气（谐 the courage of one's convictions——坚持己见之胆量——的双关）。而且你竟从这一切里头，攒齐了一本老诚实实的书的坯子。我平素不赞成对年轻作者滥堆恭维，可你那本新书倘若出自我手，我不会引为憾事。虽是这么说，我还是犯疑——？罢了，这老宅子里凄清得很，我太太那一列志行高洁的祖先，把满屋的空气都熏凉了。来，咱们去调制一种古怪的饮料。」
+「只是我如今犯疑，这怕不是不付代价的吧？」查特里斯说，笑得并不怎么欢。「无论哪条路，你到底还保有未定罪者的那份胆气（谐 the courage of one's convictions——坚持己见之胆量——的双关）。而且你竟从这一切里头，攒齐了一本老老实实的书的坯子。我平素不赞成对年轻作者滥堆恭维，可你那本新书倘若出自我手，我不会引为憾事。虽是这么说，我还是犯疑——？罢了，这老宅子里凄清得很，我太太那一列志行高洁的祖先，把满屋的空气都熏凉了。来，咱们去调制一种古怪的饮料。」
 
 ===Original===
 I looked at him compassionately. “And have Bettie staying up to let me in and smelling it on me! You must be out of your head.”

@@ -40,10 +40,11 @@ Hunt nodded and drew slowly at his pipe.
 Willis nodded, and Hunt resumed.
 “Now, the essence of all fraud is that more stuff goes out of the works than is shown on the returns. That is, of course, another way of saying that stuff is sold upon which duty has not been paid. In the case of a rectifying house, where there is no illicit still, more also comes in than is shown. In the present instance you yourself have shown how the extra brandy enters. Our job is to find out how it leaves.”
 ===Chinese===
+
 两人已在旅馆里包下一间私人起居室，晚饭后便退到那里，商讨起作战方略来。
 谈了一阵之后，威利斯说：“我想请你给我讲讲，这酒类分销的营生是怎么个运转法。这不在我的职责范围，个中细节我不清楚。我要是弄懂了，或许能更好地帮上你。”
 亨特点点头，慢慢吸着烟斗。
-“这件事的原理，”他答道，“够简单的，只是细究起来有点复杂。首先得记住：我们这回打交道的，不是蒸馏酒商，而是精馏商。虽说在老百姓随口的说法里，两种营生都归在“蒸馏酿酒”一个名目底下，实际上两者大有分别。蒸馏酒商当真在自己的厂房里产出酒来，精馏商却不产。精馏商把蒸馏酒商产出的酒贩运进来，再加精炼，或调配作各种指定用途。因此，消费税局当局对两者所需的稽查各不相同。对精馏商，只消把进厂和出厂的酒计量清楚。对处理过程中的损耗作了应有的折算之后，这两个数目若能相抵，便一切无恙。”
+“这件事的原理，”他答道，“够简单的，只是细究起来有点复杂。首先得记住：我们这回打交道的，不是蒸馏酒商，而是精馏商。虽说在老百姓随口的说法里，两种营生都归在‘蒸馏酿酒’一个名目底下，实际上两者大有分别。蒸馏酒商当真在自己的厂房里产出酒来，精馏商却不产。精馏商把蒸馏酒商产出的酒贩运进来，再加精炼，或调配作各种指定用途。因此，消费税局当局对两者所需的稽查各不相同。对精馏商，只消把进厂和出厂的酒计量清楚。对处理过程中的损耗作了应有的折算之后，这两个数目若能相抵，便一切无恙。”
 威利斯点点头，亨特接着说下去。
 “要知道，一切舞弊的实质，就是出厂的酒比申报册上所载的多。这当然也就是换个说法：有未纳税的酒卖掉了。至于精馏作坊，既然没有私设蒸馏器，进厂的酒也必定比申报册所载的多。眼前这桩案子，多出来的白兰地是怎么进来的，你已经亲自查明了。我们的差事，是查出它是怎么出去的。”
 

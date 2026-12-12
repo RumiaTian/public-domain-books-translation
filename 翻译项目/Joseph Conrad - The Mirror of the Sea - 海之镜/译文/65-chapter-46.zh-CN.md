@@ -4,7 +4,7 @@
 "A fellow has now no chance of promotion unless he jumps into the muzzle of a gun and crawls out of the touchhole."
 
 ===Chinese===
-"一个家伙现在要想晋升，除非他跳进炮口，再从火门里爬出来。"
+“一个家伙现在要想晋升，除非他跳进炮口，再从火门里爬出来。”
 
 ===Original===
 He who, a hundred years ago, more or less, pronounced the above words in the uneasiness of his heart, thirsting for professional distinction, was a young naval officer. Of his life, career, achievements, and end nothing is preserved for the edification of his young successors in the fleet of today—nothing but this phrase, which, sailor-like in the simplicity of personal sentiment and strength of graphic expression, embodies the spirit of the epoch. This obscure but vigorous testimony has its price, its significance, and its lesson. It comes to us from a worthy ancestor. We do not know whether he lived long enough for a chance of that promotion whose way was so arduous. He belongs to the great array of the unknown—who are great, indeed, by the sum total of the devoted effort put out, and the colossal scale of success attained by their insatiable and steadfast ambition. We do not know his name; we only know of him what is material for us to know—that he was never backward on occasions of desperate service. We have this on the authority of a distinguished seaman of Nelson's time. Departing this life as Admiral of the Fleet on the eve of the Crimean War, Sir Thomas Byam Martin has recorded for us amongst his all too short autobiographical notes these few characteristic words uttered by one young man of the many who must have felt that particular inconvenience of a heroic age.
@@ -16,13 +16,13 @@ He who, a hundred years ago, more or less, pronounced the above words in the une
 The distinguished Admiral had lived through it himself, and was a good judge of what was expected in those days from men and ships. A brilliant frigate captain, a man of sound judgment, of dashing bravery and of serene mind, scrupulously concerned for the welfare and honour of the navy, he missed a larger fame only by the chances of the service. We may well quote on this day the words written of Nelson, in the decline of a well-spent life, by Sir T. B. Martin, who died just fifty years ago on the very anniversary of Trafalgar.
 
 ===Chinese===
-这位杰出的海军上将亲身经历过那个时代，对那个时代对人与船的期望有着精准的判断。他是一位出色的护卫舰（frigate）舰长，一位判断力扎实、勇猛果敢、心绪沉静的人，一丝不苟地关心着海军的福祉与荣誉，他只因服役中的机缘而未能享有更大的名声。我们今天很可以引用T. B. 马丁爵士在生命晚期、度过充实一生后写下的关于纳尔逊的话——他恰好在五十年前的特拉法加（Trafalgar）纪念日辞世。
+这位杰出的海军上将亲身经历过那个时代，对那个时代对人与船的期望有着精准的判断。他是一位出色的护卫舰（frigate）舰长，一位判断力扎实、勇猛果敢、心绪沉静的人，一丝不苟地关心着海军的福祉与荣誉，他只因服役中的机缘而未能享有更大的名声。我们今天很可以引用T. B. 马丁爵士在生命晚期、度过充实一生后写下的关于纳尔逊的话——他恰好在五十年前的特拉法尔加（Trafalgar）纪念日辞世。
 
 ===Original===
 "Nelson's nobleness of mind was a prominent and beautiful part of his character. His foibles—faults if you like—will never be dwelt upon in any memorandum of mine," he declares, and goes on—"he whose splendid and matchless achievements will be remembered with admiration while there is gratitude in the hearts of Britons, or while a ship floats upon the ocean; he whose example on the breaking out of the war gave so chivalrous an impulse to the younger men of the service that all rushed into rivalry of daring which disdained every warning of prudence, and led to acts of heroic enterprise which tended greatly to exalt the glory of our nation."
 
 ===Chinese===
-"纳尔逊心灵的高尚是他性格中一个显著而优美的部分。他的小缺点——如果你愿意称之为缺点的话——绝不会在我的任何回忆录中被提及，"他宣称，然后继续说——"他那辉煌无匹的功业，将随着英国人心中的感激、或随着一艘船漂浮在海上而被永远铭记；他那战争爆发时的榜样，给予军中年轻人如此骑士般的激励，以至于所有人都竞相争先，蔑视一切审慎的警告，投身于那些极大地提升了我们国家荣耀的英雄壮举。"
+“纳尔逊心灵的高尚是他性格中一个显著而优美的部分。他的小缺点——如果你愿意称之为缺点的话——绝不会在我的任何回忆录中被提及，”他宣称，然后继续说——“他那辉煌无匹的功业，将随着英国人心中的感激、或随着一艘船漂浮在海上而被永远铭记；他那战争爆发时的榜样，给予军中年轻人如此骑士般的激励，以至于所有人都竞相争先，蔑视一切审慎的警告，投身于那些极大地提升了我们国家荣耀的英雄壮举。”
 
 ===Original===
 These are his words, and they are true. The dashing young frigate captain, the man who in middle age was nothing loth to give chase single-handed in his seventy-four to a whole fleet, the man of enterprise and consummate judgment, the old Admiral of the Fleet, the good and trusted servant of his country under two kings and a queen, had felt correctly Nelson's influence, and expressed himself with precision out of the fullness of his seaman's heart.
@@ -34,4 +34,4 @@ These are his words, and they are true. The dashing young frigate captain, the m
 "Exalt," he wrote, not "augment." And therein his feeling and his pen captured the very truth. Other men there were ready and able to add to the treasure of victories the British navy has given to the nation. It was the lot of Lord Nelson to exalt all this glory. Exalt! the word seems to be created for the man.
 
 ===Chinese===
-"Exalt（提升）"，他写道，而非"augment（增加）"。在这一点上，他的感情与他的笔触捕捉到了真理本身。有其他人准备好并且有能力为英国海军献给国家的胜利宝藏添砖加瓦。提升所有这些荣耀，是纳尔逊勋爵（Lord Nelson）的命运。Exalt！这个词仿佛就是为这个人而生的。
+“Exalt（提升）”，他写道，而非“augment（增加）”。在这一点上，他的感情与他的笔触捕捉到了真理本身。有其他人准备好并且有能力为英国海军献给国家的胜利宝藏添砖加瓦。提升所有这些荣耀，是纳尔逊勋爵（Lord Nelson）的命运。Exalt！这个词仿佛就是为这个人而生的。

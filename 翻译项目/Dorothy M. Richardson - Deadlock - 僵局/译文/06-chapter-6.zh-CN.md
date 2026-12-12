@@ -204,7 +204,7 @@ But she turned swiftly leading the way down a winding side path and demanding an
 ===Chinese===
 「在某种程度上我同意这是不可能的。人首先是他自己。但危险在于与同类隔绝。」
 
-「为什么是*危险*？人们肯降格相会。你是社会主义者么？你相信平庸多数的意见么？」
+「为什么是*危险*？人们相会时总要降格。你是社会主义者么？你相信平庸多数的意见么？」
 
 「为什么用这个形容词？为什么是平庸？不，我宁愿把自己称作一个信仰*族类*（the race）的人。」
 

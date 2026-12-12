@@ -34,7 +34,7 @@ Ransford snapped his fingers.
 ===Chinese===
 “布赖斯那位少爷，”沉默了一阵之后，兰斯福德开口道，“在玩一套把戏！什么把戏，我不知道——可这一点我拿得准。嗯，咱们走着瞧！这一阵子你被这些事搅得心神不宁，”他顿了顿，又接着说，“而知道你心神不宁，也叫我忧心得不得了！不过，再稍微——只要再稍微——耐着点儿性子，事情便会水落石出——我心里盘算的种种，就是对你，我也不能和盘托出。”
 
-方才兰斯福德照着他每晚的习惯，把《泰晤士报》（*Times*）读给玛丽听，玛丽一直在做针线活；这时她低下头，看着自己手里的活计。
+方才兰斯福德照着他每晚的习惯，把《泰晤士报》读给玛丽听，玛丽一直在做针线活；这时她低下头，看着自己手里的活计。
 
 “我才不在乎呢，只要城里那些——关于你的——风言风语能被压下去！”她说，“这些话太狠毒、太下作了，叫人说这样的话——”
 
@@ -138,11 +138,12 @@ Mitchington glanced at the door and lowered his voice. “I may as well tell you
 “Well?” said Ransford.
 
 ===Chinese===
+
 米钦顿瞥了一眼门，压低了声音。“我不妨跟您说，医生，”他凑近了道，“今晚有了一桩极为惊人的发现，与布雷登一案有关。几年前萨克森斯蒂德公爵府上那桩失窃大案，至今仍是一桩悬案，我想您总听说过吧？”
 
 “我听说过。”兰斯福德答道。
 
-“那好——今晚，那些珠宝——整整一批！——在彼处的「乐园」里被发现了，正是当年案发时由那个窃贼埋在那儿的，”米钦顿接着说，“刚刚验看过，此刻已重新回到公爵本人手里了——隔了这么多年！还有——我不妨一并告诉您——我们现在知道了，布雷登此番来赖彻斯特，目的就是要把珠宝藏匿之处告诉公爵。布雷登——还有另一个人——是从真正的窃贼那里得知这个秘密的，那窃贼已经在澳大利亚死了。这些，医生，我都可以告诉您——因为到了明天，这就是满城皆知的事了。”
+“那好——今晚，那些珠宝——整整一批！——在彼处的“乐园”里被发现了，正是当年案发时由那个窃贼埋在那儿的，”米钦顿接着说，“刚刚验看过，此刻已重新回到公爵本人手里了——隔了这么多年！还有——我不妨一并告诉您——我们现在知道了，布雷登此番来赖彻斯特，目的就是要把珠宝藏匿之处告诉公爵。布雷登——还有另一个人——是从真正的窃贼那里得知这个秘密的，那窃贼已经在澳大利亚死了。这些，医生，我都可以告诉您——因为到了明天，这就是满城皆知的事了。”
 
 “然后呢？”兰斯福德说。
 
@@ -264,7 +265,7 @@ Ransford touched a bell and summoning the parlourmaid told her to fetch whisky, 
 “Very well,” continued Ransford. “Then—this is between ourselves, until such time as I say something more about it. First of all, I am not going to tell you anything whatever about Braden’s antecedents—at present! Secondly—I am not sure that your theory, Mr. Jettison, is entirely correct, though I think it is by way of coming very near to the right one—which is sure to be worked out before long. But—on the understanding of secrecy for the present I can tell you something which I should not have been able to tell you but for the events of tonight, which have made me put together certain facts. Now attention! To begin with, I know where Braden was for at any rate some time on the evening of the day on which he came to Wrychester. He was with the old man whom we all know as Simpson Harker.”
 
 ===Chinese===
-“现在，听我说！”他道，“我若是以警察官的身份，把我的底细向你们和盘托出，你们能不能向我保证：在我许可之前——或者在你们进一步与我商议之前——绝不利用我提供的这些情况？我可全指望你们一句话了，记住！”
+“现在，听我说！”他道，“鉴于二位的警官身份，我若是把秘密托付给你们，你们能不能向我保证：在我许可之前——或者在你们进一步与我商议之前——绝不利用我提供的这些情况？我可全指望你们一句话了，记住！”
 
 “我答应，医生，”米钦顿答道。
 
@@ -402,11 +403,12 @@ The boy went off again, and Mitchington shook his head.
 “Bryce it was who discovered Collishaw—in Paradise,” said Ransford. “That’s fact two. And fact three—Bryce evidently had a motive in fetching Harker tonight—to overlook your operations. What was his motive? And taking things altogether; what are, or have been, these secret affairs which Bryce and Harker have evidently been engaged in?”
 
 ===Chinese===
+
 “那么，容我请你们注意一两桩蹊跷的事实——而且是确凿无疑的事实，”兰斯福德接着说，“瓦纳去叫警察的那阵子，布赖斯独自和布雷登的尸体待了几分钟。这是其一。”
 
 “这倒不假，”米钦顿喃喃道，“他确实——待了好几分钟！”
 
-“在「乐园」里发现科利肖的，正是布赖斯，”兰斯福德说，“这是其二。其三——今夜布赖斯去叫哈克，分明是别有用心——好监视你们的举动。他的用意何在？再把种种事归到一处看：布赖斯和哈克分明一直在暗中进行的，究竟是怎样一些勾当，或曾经是些什么勾当？”
+“在“乐园”里发现科利肖的，正是布赖斯，”兰斯福德说，“这是其二。其三——今夜布赖斯去叫哈克，分明是别有用心——好监视你们的举动。他的用意何在？再把种种事归到一处看：布赖斯和哈克分明一直在暗中进行的，究竟是怎样一些勾当，或曾经是些什么勾当？”
 
 ===Original===
 Jettison suddenly rose, buttoning his light overcoat. The action seemed to indicate a newly-formed idea, a definite conclusion. He turned sharply to Mitchington.

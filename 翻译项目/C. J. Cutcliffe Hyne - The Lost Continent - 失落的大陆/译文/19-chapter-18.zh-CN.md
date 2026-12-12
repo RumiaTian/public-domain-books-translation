@@ -254,7 +254,7 @@ He nodded. “Phorenice has found the Great Secret, and I am to be the first tha
 
 ===Chinese===
 
-「福伦尼刻已经找到了大奥秘（the Great Secret），而我将是头一个与她共享的人。我们将如诸神一般立于世上，死亡再也无力碰我们。她给我生的一对孪生儿子，也将得成不死。」
+他点了点头。「福伦尼刻已经找到了大奥秘（the Great Secret），而我将是头一个与她共享的人。我们将如诸神一般立于世上，死亡再也无力碰我们。她给我生的一对孪生儿子，也将得成不死。」
 
 ===Original===
 

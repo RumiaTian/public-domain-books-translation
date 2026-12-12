@@ -36,8 +36,6 @@ Mr. Gravatt suggests to King’s College the exhibition of the Difference Engin
 格拉瓦特先生向国王学院提议展出第一台差分机，并自愿督办其运送与归还——分派给它的位置极不合适——1851 年未曾展出——借与纽约遭拒——1847 年拒予都柏林博览会——1855 年未送法国大展——1862 年的展出全亏格拉瓦特先生——其图纸的场地被拒——委员们拒绝每天付六先令雇一名合格的人讲解——英国工人仿制的瑞典差分机未展出——另有多件计算机器可供出借——斯特泽莱茨基伯爵的轶事——皇家委员们对儿童玩具的雅鉴——一项使此类博览会有利可图的方案——委员们对其宠儿的挥霍——他受的待遇同勤勉工人的对比——差分机的发明人在 1862 年博览会上被同胞当众羞辱。
 
 ### Circumstances Connected with the Exhibition of the Difference Engine No. 1 in the International Exhibition of 1862 / 第一台差分机在 1862 年国际博览会上展出的有关情形
-
-### Circumstances Connected with the Exhibition of the Difference Engine No. 1 in the International Exhibition of 1862 / 
 ===Original===
 
 When the construction of the Difference Engine No. 1 was abandoned by the Government in 1842, I was consulted respecting the place in which it should be deposited. Well aware of the unrivalled perfection of its workmanship, and conscious that it formed the first great step towards reducing the whole science of number to the absolute control of mechanism, I wished it to be placed wherever the greatest number of persons could see it daily.
@@ -90,7 +88,7 @@ These Commissioners reported that the English contribution was remarkably defici
 
 ===Chinese===
 
-3. 美国人民决计在纽约办一届博览会时，派了一名专员来欧洲作成事的安排。他受权申请借用差分机几个月，并有权提供安全归还所需的任何金钱担保。
+3. 美国人民决计在纽约办一届博览会时，派了一名专员来欧洲作筹办安排。他受权申请借用差分机几个月，并有权提供安全归还所需的任何金钱担保。
 
 那位专员一到，便为此事来找我。我向他讲明情形，劝他向政府申请，机器是政府的财产。我补说：若申请成功，我愿自费把机器修到完好的工作状态，并把安全运送和使用所需的一切知识给他。然而他的申请没有成功。
 
@@ -259,8 +257,6 @@ A small Difference Engine, made in London, in consequence of its author having r
 一台小差分机，因作者读过拉德纳博士 1834 年 7 月《爱丁堡评论》（第 120 期）的文章而在伦敦制成。
 
 ### List of Mechanical Notations Proposed to Be Lent for the Exhibition / 拟出借供展出的机械记法清单
-
-### List of Mechanical Notations Proposed to Be Lent for the Exhibition / 
 ===Original===
 
 -
@@ -303,7 +299,7 @@ But my greatest difficulty was with foreigners; no explanation I could devise, a
 
 舒茨先生瑞典计算机的完整机械记法。
 
-这后一套图纸，是我的幼子、现侨居印度的高炮兵少校亨利·P·巴贝奇，在格拉斯哥英国科学促进会年会、其后又在伦敦土木工程师学会的会上讲解机械记法原理时绘制并使用的。30
+这后一套图纸，是我的幼子、现侨居印度的亨利·P·巴贝奇少校，在格拉斯哥英国科学促进会年会、其后又在伦敦土木工程师学会的会上讲解机械记法原理时绘制并使用的。30
 
 -
 
@@ -459,11 +455,11 @@ The Commissioners might have made it one of the conditions that they should not 
 
 这个问题在下院被对立两党的议员们提起并痛斥过。格莱斯顿先生说过：——
 
-「关于公职，若有一条规矩比别的更该严格遵守，那就是：公职官员的薪俸——尤其是身居高位者——应当涵盖他可能被叫去效的一切劳。任何背离这条规矩的做法都必然危险。」《汉萨德》第 101 卷，第 138 页，1848 年。拔款案，1848 年 8 月 14 日。另见《1851 年博览会》，八开本，第 217 页。
+「关于公职，若有一条规矩比别的更该严格遵守，那就是：公职官员的薪俸——尤其是身居高位者——应当涵盖他可能被叫去效的一切劳。任何背离这条规矩的做法都必然危险。」《汉萨德》第 101 卷，第 138 页，1848 年。拨款案，1848 年 8 月 14 日。另见《1851 年博览会》，八开本，第 217 页。
 
 不久以前，《泰晤士报》32 在「海军消息」栏里登过这样一段：——
 
-「数日前在查塔姆船坞建造铁甲舰『阿喀琉斯』号的监理员们，曾向海军部星递请愿书，请求在加时津贴上，与同样加时工作的低级军官和技工同等待遇；今接得覆文。海军部诸位勋爵示知：不能照准请愿人所请；并提醒他们，作为领薪的本编制官员，其全部时间均由海军部支配。此项决定已引起相当不满。」
+「数日前在查塔姆船坞建造铁甲舰『阿喀琉斯』号的监理员们，曾向海军部呈递请愿书，请求在加时津贴上，与同样加时工作的低级军官和技工同等待遇；今接得覆文。海军部诸位勋爵示知：不能照准请愿人所请；并提醒他们，作为领薪的本编制官员，其全部时间均由海军部支配。此项决定已引起相当不满。」
 
 可见海军部明智地采纳了格莱斯顿先生阐明的原则。
 
@@ -527,7 +523,7 @@ Fortunately, however, the Exhibition took place during the long vacation; and a 
 
 有一次这样的场合，人群远处一个人高声传来无礼的问题，辱及我。我的音乐品味、尤其对风琴的品味，受到了盘问。我心地宽厚，只当这是偶发事件；不出一星期，又出了一回。有了这番经历，我自然就很少走近差分机了。格拉瓦特先生为公众的求知与受教慨然牺牲了大量宝贵时间，如今又被业务急务唤走；公众对他们真心渴望受教的一个题目，便一无所知了。
 
-所幸博览会正逢法院长假；我的一位朋友、大法官法庭律师威尔莫特·巴克斯顿先生常常陪我同志。我对机构所含的数学原理屡屡指点给他，他不久便领会得那样好，我觉得可以放心把我的一把机器钥匙交给他，好教我不在场时他也能进去。
+所幸博览会正逢法院长假；我的一位朋友、大法官法庭律师威尔莫特·巴克斯顿先生常常陪我同去。我对机构所含的数学原理屡屡指点给他，他不久便领会得那样好，我觉得可以放心把我的一把机器钥匙交给他，好教我不在场时他也能进去。
 
 ===Original===
 

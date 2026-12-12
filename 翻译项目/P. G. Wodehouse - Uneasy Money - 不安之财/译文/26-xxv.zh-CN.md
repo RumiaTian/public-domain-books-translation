@@ -232,9 +232,10 @@ The stout lady ceased to listen. They had lowered their voices and she was hard 
 “Jerry Nichols! How on earth﻿—Oh, I remember. He wrote to you, didn’t he?”
 
 ===Chinese===
+
 “尼科尔斯？”
 
-“杰·尼科尔斯。他说他认识你。他说，舅舅艾拉（Uncle Ira）把钱留给你的事，他早就告诉过你了。”
+“杰·尼科尔斯。他说他认识你。他说，艾拉舅舅（Uncle Ira）把钱留给你的事，他早就告诉过你了。”
 
 “杰里·尼科尔斯（Jerry Nichols）！这怎么可能——哦，我想起来了。他给你写过信，是不是？”
 
@@ -248,11 +249,12 @@ The stout lady ceased to listen. They had lowered their voices and she was hard 
 Their eyes met.
 
 ===Chinese===
+
 “写过。就在今天早上，你前脚刚出门，他后脚就到了。”
 
 “杰里·尼科尔斯登门了？”
 
-“来告诉我，舅舅艾拉临终之前又立了一份新遗嘱，把钱留给了我。”
+“来告诉我，艾拉舅舅临终之前又立了一份新遗嘱，把钱留给了我。”
 
 两人的目光碰在了一处。
 

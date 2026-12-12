@@ -76,10 +76,6 @@ For centuries, however, the flood-fear halted until, during the nineteenth, it w
 
 然而数百年间，惧水之情停滞了下来，直到十九世纪，才被某些地质学家赋予新生命。
 
----
-
-			
-
 ===Original===
 
 Gradually, through long ages, the continents will become level. Every valley shall be exalted, and every mountain and hill shall be made low. Then, there being more water than land﻿—enough of the former to cover the latter all over and have two inches to spare﻿—the land must finally vanish. We shall drown.

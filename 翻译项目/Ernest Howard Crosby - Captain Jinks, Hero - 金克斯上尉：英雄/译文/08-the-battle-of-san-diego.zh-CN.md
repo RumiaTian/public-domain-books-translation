@@ -76,13 +76,13 @@ One morning a fellow member of the staff, a young lieutenant whom he scarcely kn
 
 “但愿如此。”萨姆说，眼见建功立业的机会临头，心中大喜。
 
-“这事相当微妙，”中尉接着说，“而且我得说，选中您去办这件事，本身就是对您的一种抬举。事情是这样的：琼斯上尉（Captain Jones）遇上麻烦了。他的账上亏空了大约$3,000。”
+“这事相当微妙，”中尉接着说，“而且我得说，选中您去办这件事，本身就是对您的一种抬举。事情是这样的：琼斯上尉（Captain Jones）遇上麻烦了。他的账上亏空了大约三千美元。”
 
 “那是怎么弄出来的？”萨姆问。
 
-“哦，那不是问题的关键。我看这也不影响什么。反正我们得把他从这摊烂泥里捞出来。陆军的荣誉危在旦夕。平民百姓不理解我们，不懂得我们军人的荣誉标准。这件事一旦捅出去，他们什么罪名都会安到我们头上。我们必须凑出$3,000。就是这么回事。”
+“哦，那不是问题的关键。我看这也不影响什么。反正我们得把他从这摊烂泥里捞出来。陆军的荣誉危在旦夕。平民百姓不理解我们，不懂得我们军人的荣誉标准。这件事一旦捅出去，他们什么罪名都会安到我们头上。我们必须凑出三千美元。就是这么回事。”
 
-“老天爷！咱们怎么凑得出来？”萨姆嚷道，“我的薪饷也剩不下几个钱了，不过到下个发饷日，我大概还能捐个$25。”
+“老天爷！咱们怎么凑得出来？”萨姆嚷道，“我的薪饷也剩不下几个钱了，不过到下个发饷日，我大概还能捐个二十五美元。”
 
 ===Original===
 “We’re not going to pass the hat around. That would be beneath the dignity of the army. What we want you to do is this﻿—and, indeed, we have settled it that you should do it. You are to go tomorrow afternoon to Banks & Company, the army contractors, and have a confidential talk with Banks. Tell him you must have $3,000 at once. Here’s a letter of introduction to him. He will see that you represent the people that run things here. Tell him that his contracts will probably be preferred to Short & Co.’s, and tell him that for the future we shan’t inspect his things as closely as we have in the past. You needn’t go into particulars. He will understand. It’s an ordinary business matter.”
@@ -98,7 +98,7 @@ One morning a fellow member of the staff, a young lieutenant whom he scarcely kn
 “Then it must be all right, I suppose,” said Sam.
 
 ===Chinese===
-“我们可不打算四处凑份子。那样做有失陆军的体面。我们要您做的是这么一桩事——而且，说实话，我们已经商定由您去办。您明天下午到陆军承包商班克斯公司（Banks & Company）去一趟，同班克斯（Banks）本人密谈一次。告诉他，您必须立刻拿到$3,000。这是给他的一封介绍信。他自然会看出，您代表着此地当家主事的人物。告诉他，他的合同多半会优先于肖特公司（Short & Co.）的；再告诉他，往后我们查验他的货品，不会像从前那样苛刻。细节您不必多谈。他心里会明白的。这不过是一桩寻常的生意往来。”
+“我们可不打算四处凑份子。那样做有失陆军的体面。我们要您做的是这么一桩事——而且，说实话，我们已经商定由您去办。您明天下午到陆军承包商班克斯公司（Banks & Company）去一趟，同班克斯（Banks）本人密谈一次。告诉他，您必须立刻拿到三千美元。这是给他的一封介绍信。他自然会看出，您代表着此地当家主事的人物。告诉他，他的合同多半会优先于肖特公司（Short & Co.）的；再告诉他，往后我们查验他的货品，不会像从前那样苛刻。细节您不必多谈。他心里会明白的。这不过是一桩寻常的生意往来。”
 
 “这个主意我不大喜欢，”萨姆沉吟道，“你自己为什么不去？”
 
@@ -494,7 +494,7 @@ Here the same tactics were renewed, and in another half-hour Sam ordered his men
 ===Chinese===
 “他们现在占据的，就是今天早晨他们待过的那几条堑壕。”一名中尉解释道。
 
-老一套战法再来了一遍，又过了半个钟头，萨姆下令再度冲锋。这一回敌人坚持得久些，进攻一方倒下了不少人，可还没等他们冲到堑壕，古巴平人又飞跑了，萨姆眼见他的士兵把最后两三个敌人从背后捅死。堑壕里横七竖八躺着不少尸体，个个都是头部中弹。萨姆站在堑壕边缘，把老光荣旗（Old Gory）插在那儿，士兵们齐声欢呼——这是他得意已极的一刻。一个负伤的古巴平人正好躺在他面前，一名士兵朝那脑袋上踢了一脚，把他踢死了。萨姆看在眼里，心里微微一惊——却惊觉这在他看来竟没有什么不对。
+老一套战法再来了一遍，又过了半个钟头，萨姆下令再度冲锋。这一回敌人坚持得久些，进攻一方倒下了不少人，可还没等他们冲到堑壕，古巴平人又飞跑了，萨姆眼见他的士兵把最后两三个敌人从背后捅死。堑壕里横七竖八躺着不少尸体，个个都是头部中弹。萨姆站在堑壕边缘，把老血旗（Old Gory）插在那儿，士兵们齐声欢呼——这是他得意已极的一刻。一个负伤的古巴平人正好躺在他面前，一名士兵朝那脑袋上踢了一脚，把他踢死了。萨姆看在眼里，心里微微一惊——却惊觉这在他看来竟没有什么不对。
 
 “我倒有几分想踢下一个见到的伤兵，”他心想，“那想必挺好玩”；不过他没有这么做。
 

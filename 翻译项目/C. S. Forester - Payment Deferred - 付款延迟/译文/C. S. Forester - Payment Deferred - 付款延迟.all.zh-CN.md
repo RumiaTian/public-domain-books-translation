@@ -1,5 +1,4 @@
-## I
-
+## I / I
 ===Original===
 “Be quiet, children,” said Mrs. Marble. “Can’t you see that father’s busy?”
 So he was. He propped his aching forehead on his hand, and tugged at his reddish moustache in an unhappy attempt at concentration. It was difficult to keep thinking about these wretched figures all the time, and it would have been even if Winnie did not try to poke John with a ruler in the intervals of squirming and muttering over her geometry homework. Mr. Marble worried at his moustache while he peered at the column of figures on the scrap of paper before him. They seemed to be dancing in a faint mist under his eyes. He had been nerving himself for this effort for weeks now, and the instant that he began it he wanted to leave off. He was sure that looking at these figures would do no good. Nothing could do any good now.
@@ -14,8 +13,9 @@ There were some other items in the column too. The names of some of the men at t
 It was his fault, he supposed weakly. He had seen this coming as long ago as last summer, and he had decided then that if they did without a holiday and spent nothing at Christmas they could get straight again. But they had had their holiday, and they had spent more than they should have done at Christmas. No, that had been Annie’s fault. She had said that people would think it funny if they did not go to Worthing as she had told them they were going to do. And she had said it so often that in the end they had gone. And of course she had really been the cause of all those figures that were set against the names of men in the Bank on Mr. Marble’s little list. A man had to have a drink occasionally, when he slipped out of the office at half-past eleven, and of course he had to stand his friends one too, if they were with him. He could have paid for them easily if Annie had not spent all his money for him. And he had to smoke too, and have a good lunch occasionally. Mr. Marble resolutely refused to think of how much he had spent on his hobby of photography. He knew that it was more than he should have done, and somewhere inside his conscience there was a nasty feeling that there was another bill, unreckoned in his list, due to the chemist at the end of the road for things he had bought for this purpose. The shelves in the bathroom upstairs were full of materials, and Mr. Marble did not like to think of this, for he had never used half of them, having lately found more amusement in contemplating his hobby and buying things for it than in actually doing anything.
 It was all very annoying and exasperating. How his head ached, and how tired he felt! His mind was numb. The grim feeling of blank despair was swamped by complete lassitude of soul. He realized vaguely that his oft-repeated threat of sending the children to bed without any supper would soon be carried into effect despite himself. He would be sacked from the Bank, and he would never get another job. He knew that well enough. He supposed it would end like the cases one read about in the paper, with his children’s throats cut and himself and his wife dead of gas-poisoning. But at present he hardly cared. He wanted to relax. When those blessed kids had been packed off to bed he would drag the armchair up to the fire and put his feet up on the coalbox and read the paper and be comfortable for a bit. In the decanter in the sideboard there was a little drop of whisky left. Not much of course; three drinks perhaps, or maybe four. Mr. Marble hoped it was four. With a drink and a paper and the fire he could forget his troubles for a little, for he couldn’t do anything towards remedying them this evening. Mr. Marble hardly realized that he had said the same thing to himself every evening for months now. The prospect seemed ineffably alluring. He yearned towards the decanter in the sideboard. And the wind was shrieking outside, sending the rain spattering against the windows. That would make it seem even more comfortable when he was beside the fire.
 ===Chinese===
+
 栏里还记着别的项目。纸上有几个银行同事的名字，名字后面记着马布尔先生欠他们的数目。这些人里，有的进项比他还少，居然也能不欠账——有时甚至还能借钱给他这样的可怜虫。不过话得说回来，他们当然没成家；就算成了家，也没有安妮那样大手大脚的老婆。可是话说回来，安妮也算不上大手大脚。真的算不上。她只是不上心罢了。倒有点像他自己，马布尔先生想到这里，又疲惫地自我埋怨着，重新低头去看数字。他的债务加起来竟有整整三十英镑！资产那一栏他什么也没填。自己的家底他清楚得很，懒得去填。这一点他心里清楚得发疼：他在银行的账户上只剩五先令，口袋里还有两枚弗罗林。透支是万万不能的。那同样意味着卷铺盖走人。
-要说责任，大概也得怪他自己，他有气无力地这么想。早在去年夏天他就看出要出事，那时便打定了主意：全家不去度假，圣诞节一个子儿也不花，就能缓过劲来。可假照度了，圣诞节花的钱也过了头。不，那是安妮的错。安妮说，她逢人便讲他们要上沃辛（Worthing）去，到时候不去，人家要奇怪的。这话她说了一遍又一遍，到头来他们还是去了。自然，记在单子上、落在那些银行同事名下的一笔笔账，归根到底也都是她招来的。男人嘛，上午十一点半从办公室溜出来，总免不了要喝上一杯；朋友们要是在跟前，当然还得请他们一份。要不是安妮替他把钱花了个精光，这点账他轻轻松松就对付了。再说，烟总得抽，像样的午饭偶尔也得吃一顿。至于他在自己那门摄影癖好上到底花了多少钱，马布尔先生断然拒绝去想。他知道花得是多了些；而且在他良心深处的某个角落，有种说不出的别扭滋味——还有一笔账没记进单子里：欠街尾药店老板的，为这门癖好买的东西，月底就该结了。楼上浴室的架子上堆满了材料，马布尔先生不愿去想这些，因为其中一半他从没用过；近来他发现，空想这门癖好、为它买这买那，反倒比真动手干点什么更有乐趣。
+要说责任，大概也得怪他自己，他有气无力地这么想。早在去年夏天他就看出要出事，那时便打定了主意：全家不去度假，圣诞节一个子儿也不花，就能缓过劲来。可假照度了，圣诞节花的钱也过了头。不，那是安妮的错。安妮说，她逢人便讲他们要上沃辛（Worthing）去，到时候不去，人家要奇怪的。这话她说了一遍又一遍，到头来他们还是去了。自然，记在单子上、落在那些银行同事名下的一笔笔账，归根到底也都是她招来的。男人嘛，上午十一点半从办公室溜出来，总免不了要喝上一杯；朋友们要是在跟前，当然还得请他们一份。要不是安妮替他把钱花了个精光，这点账他轻轻松松就对付了。再说，烟总得抽，像样的午饭偶尔也得吃一顿。至于他在自己那门摄影癖好上到底花了多少钱，马布尔先生断然拒绝去想。他知道花得是多了些；而且在他良心深处的某个角落，有种说不出的别扭滋味——还有一笔账没记进单子里：欠街尾药店老板的，是为这门癖好买东西欠下的。楼上浴室的架子上堆满了材料，马布尔先生不愿去想这些，因为其中一半他从没用过；近来他发现，空想这门癖好、为它买这买那，反倒比真动手干点什么更有乐趣。
 这一切真叫人心烦意乱，叫人窝火。头好疼，人好乏！脑子已经木了。那股阴森森、一片空茫的绝望，早被灵魂彻头彻尾的倦怠淹了个透。他迷迷糊糊地意识到，他天天挂在嘴边的那句威胁——不许吃晚饭，直接上床——很快就要不由自主地兑现了。他会被银行开除，往后再也寻不到差事。这一点他清楚得很。他想，结局多半会同报上读到的那些案子一样：孩子们的喉咙被割断，他跟老婆煤气中毒死掉。不过眼下他几乎无所谓了。他只想松快松快。等这两个小祖宗打发上了床，他就把扶手椅拖到炉火跟前，两脚往煤箱上一架，看看报，舒舒服服待上一小会儿。餐柜的酒瓶里还剩一点点威士忌。当然不多了；大概够三杯，兴许四杯。马布尔先生但愿是四杯。有酒，有报，有炉火，他就能把烦恼忘掉一阵子——反正今天晚上，他对烦恼是无计可施的。马布尔先生几乎没意识到，同样这话，他每晚对自己念叨，已经念叨了好几个月。那前景美妙得难以言传。他一心惦记着餐柜里的那只酒瓶。外头风声凄厉，卷着雨点子噼噼啪啪直往窗玻璃上摔。这样一来，等他坐到炉火边，就更显出惬意来了。
 
 ===Original===
@@ -80,9 +80,10 @@ It was inevitable. Sullenly Winnie began to stack her books together. John stood
 The others heard her tugging at the latch, and then the gas suddenly flickered as a gust of wind came rushing in with the opening of the street door. A strange, loud, masculine voice made itself heard asking for Mr. Marble. He was about to go out too when Winnie reappeared.
 “Somebody for you, father,” she said, and even as she spoke the owner of the strange voice came in behind her.
 ===Chinese===
+
 约翰没有作声。他心里正犯愁：往后剩下的冲锋，没有他领着，燧发枪兵们可怎么打下去。就连马布尔太太也给这番狠辣的处置弄得想再争几句，可她那半心半意的恳求，两边谁都没有理会。
 “快点，我等着呢。”马布尔先生说。
-大势已去，无可挽回。温妮闷闷地开始把书本摞起来。约翰站起身，把《英国如何拯救欧洲》搁在桌上。就在这最后关头，忽然来了个岔子——临街的大门上响起咚咚的敲门声。一时间全家人惊得面面相觑：马尔科姆路这一带难得有客上门，何况是在七点半这种稀奇的钟点。温妮第一个回过神来。
+这事终究躲不过。温妮闷闷地开始把书本摞起来。约翰站起身，把《英国如何拯救欧洲》搁在桌上。就在这最后关头，忽然来了个岔子——临街的大门上响起咚咚的敲门声。一时间全家人惊得面面相觑：马尔科姆路这一带难得有客上门，何况是在七点半这种稀奇的钟点。温妮第一个回过神来。
 “我去。”她说着，一溜身钻进过道里去了。
 其余人听见她拽门闩的声音，跟着临街大门一开，一股风灌进来，煤气灯火苗忽地一暗。一个陌生的、响亮的男人嗓音嚷着要见马布尔先生。马布尔先生正要也出去，温妮回来了。
 “爸爸，有人找你。”她说。话音未落，那个陌生嗓音的主人已经跟着她走进屋来。
@@ -125,7 +126,8 @@ The new arrival was nearly as shy as was his hostess, but he suffered himself to
 Mr. Marble plunged heavily into conversation.
 “When did you arrive?” he asked.
 ===Chinese===
-两人再进饭厅时，马布尔先生嘴里还在嗫嚅着那套照例的吊唁话，可一逮着机会，就赶紧换上一副笨拙的欢喜劲儿。说实在的，他对妹妹温妮算不得挂心，打从给女儿取了她的名字抱去受洗，这十三年半里，他多半压根没想起过她。同时，对这个年轻人他还有几分恼火：偏偏这时候冒出来，搅了他一晚上的清净。可马布尔先生不是那种把心思挂在脸上的人。任何一种敌意——哪怕是对生人本能的戒心——都是无论何时都得小心藏好的感情。那是一辈子听人差遣、照人吩咐行事换来的教训。
+
+两人再进饭厅时，马布尔先生嘴里还在嗫嚅着那套照例的吊唁话，可一逮着机会，就赶紧换上一副笨拙的欢喜劲儿。说实在的，他对姐姐温妮算不得挂心，打从给女儿取了她的名字抱去受洗，这十三年半里，他多半压根没想起过她。同时，对这个年轻人他还有几分恼火：偏偏这时候冒出来，搅了他一晚上的清净。可马布尔先生不是那种把心思挂在脸上的人。任何一种敌意——哪怕是对生人本能的戒心——都是无论何时都得小心藏好的感情。那是一辈子听人差遣、照人吩咐行事换来的教训。
 “安妮，”马布尔先生说，“这是咱们的小外甥吉姆（Jim）。他还是个小娃娃、跟着温妮和汤姆（Tom）去澳大利亚那阵子，你还记得他吗？我想我还记得。你那时候穿的是水手服吧，呃——吉姆。来，温妮，这是给你新添的一位表哥，你从来不知道自己还有这么一位。好了，坐，快坐下，小伙子，把你的新鲜事都讲给我们听听。”
 “坐那把椅子，梅——吉姆先生，我是说，吉姆，”马布尔太太说。她窘得话都磕磕绊绊，因为不得不直呼一位衣着阔气、相貌堂堂的生人的教名。“您准是冻透了。”
 新来的客人差不多同女主人一样腼腆，可他还是由着人家把他按进全屋最好的一把椅子里——马布尔先生惦记了它一整晚——马布尔太太则搜肠刮肚，想寻出句把话来讲，孩子们缩在后头，又想凑得越近越好。
@@ -406,8 +408,7 @@ He turned again to the siphon, and it hissed into the tumblers. Then he passed M
 “好大的风。”梅德兰说。
 “喝吧。”马布尔答道，非常、非常平静。
 
-## II
-
+## II / II
 ===Original===
 When Annie Marble woke in the early morning she was oppressed with a headache﻿—a real headache, this time. She had had a restless night, although, true to his word, astonishingly enough, her husband had not disturbed her when he came up. At this very moment he was sleeping heavily at her side. She turned in the bed and looked at him in the half light that was straying through the untidy blinds. He lay on his back, his sparse hair standing on end, his eyes closed and his mouth open, his bristling red moustaches reinforced now by a coarse but scanty growth of beard. His hands clutched the sheets, and his breath passed in and out of his mouth with a stertorous sound. To most people he would have been an unpleasing picture, but Annie Marble did not think so. She was used to it in any case, and his present helpless attitude and appearance always roused the mother spirit within her which was almost her sole ordinary characteristic now. She would have liked to have taken him into her arms and hugged him a little, but she would not do so for fear of disturbing him.
 Instead, she began to wonder whether he had been successful in his management of his interview with the strange nephew last night. She hoped so. She knew he had been worried about money lately; he had told her so on occasions. And he had cut down the money he was accustomed to give her. That didn’t matter much, as Mr. Evans and the milkman and the others were all so obliging. But he had been bothered about it, she knew. So she hoped the nephew﻿—she was sure she would never learn to call such a splendid young man plain “Jim”﻿—had done something for them. He ought to have done, for he had stayed long enough. She had heard them talking long after she had settled herself to sleep. The remembrance brought a new rush of dim recollections to her mind. Will had come upstairs then, just when she was nearly asleep. She remembered wondering what he came for. He had gone into the bathroom; she had heard his keys rattle as he unlocked, she supposed, his photographic cupboard. It was probably to get something he wanted to show Jim. There, she had got it quite natural that time. Jim must be interested in photography too.
@@ -566,8 +567,7 @@ Mrs. Marble, reentering from the kitchen, saw her husband reach out greedily fo
 孩子们走了，马布尔先生如释重负，长出了一口气。他把扶手椅拖到炉火跟前，又把小桌摆在旁边搁酒杯。眼下这杯酒是稳稳到手了，他要耐下心来，规规矩矩地享用。他给自己斟了适量的一杯，一仰而尽。他顿时觉得好受了些，更平静，也更*安全*了。他又斟满一杯，搁在手边。然后他舒舒服服地在炉边坐下，凝望着跳动的火苗。昨天他图的就是这个，偏偏那个可恶的小子闯上门来，毁了他的夜晚。可今天比昨天还要好：昨天细颈瓶里统共只剩三杯的量，如今他有一整瓶，至少这一晚管够，不必掂斤播两地省着喝。不必省，真好。谢天谢地，至少还有两个星期，他哪一头都不必省了；只要把那几张五英镑的票子兑开，还远不止两个星期呢。说到底，他为什么不该兑？一镑的票子固然万无一失，五镑的照理也该一样稳妥。就算这些票子被追查到是从梅德兰（Medland）手里转到了他名下，也露不出马脚。何况只要他留神，只在不认识他的地方兑，压根儿就查不到他头上。反正，这又有什么要紧？他昨晚吃了那么多苦头，倘若只为清掉区区三十英镑的债，那才冤呢。偷只大羊是绞死，偷只小羊也是绞死。打住！他干吗想绞死不绞死的？
 马布尔太太从厨房回来，看见丈夫急不可耐地伸手，抓过手边桌上的酒杯，仰着脖子大口大口地灌了下去。她于是明白了：今晚剩下的时光，亲爱的威尔是谁也休想亲近了；她盼了一整天，想跟他舒心地聊聊吉姆帮了他们什么忙，这场聊天是落空了。马布尔太太好生失望。
 
-## III
-
+## III / III
 ===Original===
 Yet for some weeks Mr. Marble hesitated about changing those five-pound notes. He was of mixed character. When he had been a rat in a corner he had fought like one, desperately, to the last risk, but now he had escaped he thought of nothing except flight and covering his tracks.
 And he was paying heavily enough for those few Treasury notes. That heart of his which had thumped so heavily on that stormy evening thumped just as heavily at other times now. He could not keep his mind from working out possible occurrences in the future, and some new morbid thought of the arrival of the police, instigated by the officials of Medland’s hotel, or of some unexpected inquiry by the Bank as to whence had come the money which had so suddenly come into his possession, would set his heart pounding away until he could only lean back in his chair and gasp. He would wake sweating in the night too, with the fevered blood running hot under his skin, as some fantastic possibility developed in his sleeping mind. Then he would writhe and toss in his bed, muttering faintly to himself, tortured with fears of the known and of the unknown. And sometimes, when he had been sleeping very badly, one or two horrible memories returned to him: memories of a pair of staring eyes, and of a boyish face, the mouth smeared with foam. That was the worst of all.
@@ -575,9 +575,10 @@ He was not even happy sitting alone in the dining-room at Malcolm Road, with a f
 Security came back gradually. It was not a feeling of complete security; rather was it a feeling that anything would be welcome if only it would happen. No policeman came prying round 53 Malcolm Road; no official from the hotel came to ask as to the present whereabouts of one James Medland. Marble had paid his debts, every one of them, like a sensible man, and that had taken all the slender store of one-pound notes. But his personal expenses were much higher nowadays﻿—they were bound to be while he spent half a sovereign a day on whisky﻿—and nothing he could say to Annie had any effect in reducing household expenditure. The old rule became well established of spending a little more than his income. Under such circumstances it was inevitable that the five-pound notes should begin to melt away. He was very careful about it, as his bank clerk experience taught him to be. Not one of those rustling pieces of paper ever passed through the hands of one of the local tradesmen, and most certainly never did one go through Mr. Marble’s account at the Bank.
 Occasionally at the big, gilded, popular Corner Houses was to be seen a little round-faced man sitting alone. He ordered an expensive dinner, as expensive as the limited menu allowed, and he would eat it hurriedly and furtively, with never a glance from his pale-blue eyes at the people at the other tables, and having eaten he would call for his bill and hurry out. He paid the bill by means of a five-pound note, and, thrusting the change into his pocket, he would rush away as though pursued. So he was pursued, too. One pursuer was an impossible fear of one of the frock-coated floorwalkers stopping him and asking him whence came the note﻿—with a meaning glance to an attendant to fetch the waiting detective﻿—and the other was the haunting fear lest there might be someone casually finding out something in a desolate back garden in a dreary street in a southern suburb. Mr. Marble learned what it meant to walk down that street with that foolish heart of his pounding away in his breast, hot with impatience to reach home to ensure that all would be well, and yet standing hesitating at his front gate unable to go in to face what might be there﻿—police, or, what would be nearly as bad, a look in the eyes of his wife and children and words unspoken that meant that they *knew*. And still nothing happened.
 ===Chinese===
+
 然而接连几个星期，马布尔先生迟迟不敢把那几张五英镑的钞票兑开。他这个人性格本就驳杂。当初被逼进死角时，他当真像一只困鼠那样搏斗过，不顾死活，不惜押上最后一注；如今既然脱身出来，他心里盘算的便只剩下一件事——远走高飞，抹去踪迹。
 而为了区区几张国库券，他付出的代价也着实不轻。他那颗心，在那个风雨交加的夜晚擂得那样凶，如今在别的时辰也照样擂得厉害。他管不住自己的脑子，由着它一遍遍推演日后可能的种种变故——一会儿是梅德兰下榻旅馆的职员说动了警察找上门来，一会儿是银行突然查问那笔凭空落到他手里的钱财来路何方——每有这类病态的新念头冒出来，他的心便狂跳不止，直跳得他只能仰靠在椅中大口喘气。夜里他也会一身汗地惊醒，滚烫的血在皮肤底下奔涌，睡梦中的头脑正演化出某种荒诞不经的可能。于是他在床上翻来覆去，浑身扭动，气若游丝地喃喃自语，被已知的和未知的恐惧轮番煎熬。有时，本就睡得极坏的他，一两幅骇人的景象会重新浮上眼前：一双瞪圆的眼睛，一张少年的脸，嘴角糊满白沫。那才是最难熬的。
-就连独个儿坐在马尔科姆路的饭厅里，他也不得安生——身旁立着他唯一的朋友，满满一瓶威士忌，心里又笃定*花园里没有人翻寻*。起初，威士忌反倒叫他念头更多。得过上好一阵子，他的脑子才肯罢休，不再去想那些可能临头的祸事；而不久他便发现，最难熬的莫过傍晚开头那段时光，那时酒劲只会咬人，还麻醉不了。有时前景吓得他连这场入夜的先刑都不敢领受，宁可整晚滴酒不沾，尽管浑身上下每一根筋都像在尖声讨酒喝。偏是这种时候，他渴望妻儿做伴；会怂恿安妮作冗长的独白，絮絮讲她这一整天是怎么过的。马布尔靠在椅背上，听安妮在旁边嗡嗡絮语——说撞见了面包店的伙计，那伙计如今改去肉铺帮工了；说她怎么逛到赖巷，在大减价上买零头布料；说保险经纪人布朗（Brown）先生又讲了些什么——在他听来，竟难以相信出过什么非常之事。那一切想必只是一场荒唐大梦。若果有其事，他此刻又怎能这样安然坐在自家炉边？偶尔吐出一两个单音节的字眼，便够让安妮接着讲下去，马布尔先生有的是工夫细细思量这一切。这一切太像一场光怪陆离的噩梦了——就在这间屋子里，这间局促憋闷的郊区小饭厅里，真出过事；一个可怕的秘密，就藏在外头的花园里——这教人如何信得。被安妮的絮语、或是约翰温妮关于学校的闲话所麻醉，马布尔先生往往还真能说服自己：那的确是场梦。而他这样肯侧耳听她说话，安妮又是何等受宠若惊、心里发甜！可是夜幕一落，马布尔先生就得为这份松快还账。临到睡意将临的一刻，他会恍然醒悟：那不是梦——于是整夜焦灼，翻腾不休。
+就连独个儿坐在马尔科姆路的饭厅里，他也不得安生——身旁立着他唯一的朋友，满满一瓶威士忌，心里又笃定*花园里没有人翻寻*。起初，威士忌反倒叫他念头更多。得过上好一阵子，他的脑子才肯罢休，不再去想那些可能临头的祸事；而不久他便发现，最难熬的莫过傍晚开头那段时光，那时酒劲只会咬人，还麻醉不了。有时前景吓得他连这场入夜的先刑都不敢领受，宁可整晚滴酒不沾，尽管浑身上下每一根筋都像在尖声讨酒喝。偏是这种时候，他渴望妻儿做伴；会怂恿安妮作冗长的独白，絮絮讲她这一整天是怎么过的。马布尔靠在椅背上，听安妮在旁边嗡嗡絮语——说撞见了面包店的伙计，那伙计如今改去肉铺帮工了；说她怎么逛到赖巷，在大减价上买零头布料；说保险经纪人布朗先生又讲了些什么——在他听来，竟难以相信出过什么非常之事。那一切想必只是一场荒唐大梦。若果有其事，他此刻又怎能这样安然坐在自家炉边？偶尔吐出一两个单音节的字眼，便够让安妮接着讲下去，马布尔先生有的是工夫细细思量这一切。这一切太像一场光怪陆离的噩梦了——就在这间屋子里，这间局促憋闷的郊区小饭厅里，真出过事；一个可怕的秘密，就藏在外头的花园里——这教人如何信得。被安妮的絮语、或是约翰温妮关于学校的闲话所麻醉，马布尔先生往往还真能说服自己：那的确是场梦。而他这样肯侧耳听她说话，安妮又是何等受宠若惊、心里发甜！可是夜幕一落，马布尔先生就得为这份松快还账。临到睡意将临的一刻，他会恍然醒悟：那不是梦——于是整夜焦灼，翻腾不休。
 安全感是渐渐回来的。那并不是十足的安全感；倒不如说是一种“事情只要肯来，来什么都好”的心情。没有警察到马尔科姆路53号左近窥探；旅馆方面也没有人来打听一个叫詹姆斯·梅德兰的人眼下身在何处。马布尔像个明白人似的，把欠账一笔一笔还了个干净，那薄薄一叠一英镑的钞票也就此用罄。可如今他个人的花销大增——每天灌下半沙弗林金币（half a sovereign）的威士忌，想省也省不成——而无论他说什么，安妮也毫不见效，家用一文不减。那句老规矩又稳稳当当立住了：花的总比进的多出一星半点。处在这种境况下，那几张五英镑的钞票开始消融，原是势所必然。他办这事极为小心，银行职员的历练教会他非如此不可。那些窸窣作响的纸片，没有一张经本地商人的手转过一道；更万万不会有一张，走进马布尔先生在银行的账户。
 偶尔，在那些金碧辉煌、宾客盈门的大角屋餐厅（Corner Houses）里，可以见到一个圆脸的小个子男人独坐一桌。他点一份昂贵的晚餐——价钱之高，以那份有限的菜单所能容许为度——吃得匆匆忙忙、偷偷摸摸，一双淡蓝色的眼睛从不朝邻桌的人瞥一下；吃罢便唤账单，匆匆离席。他用一张五英镑的钞票会账，把找头往衣袋里一塞，便仓皇而去，仿佛身后有人追赶。他的确也有人追赶。一个追者，是那种绝无可能的恐惧：生怕哪位穿长礼服的巡场管事拦住他，盘问这张钞票来路何处——一面意味深长地递个眼色，叫侍者去请那位候着的侦探；另一个，是那种阴魂不散的恐惧：生怕在南郊某条灰暗的街上，一座荒凉的后花园里，正有人无意间刨出些什么。马布尔先生由此领教了那是什么滋味：走在那条街上，那颗愚蠢的心在胸腔里擂鼓般狂跳，急煎煎只想一步跨进家门，好确知一切无事；可站到自家院门前，却又踌躇却步，不敢进去面对里头可能有的一切——也许是警察，也许是那几乎同样糟糕的东西：妻子儿女眼中的一种神色，和那些没说出口、却分明表示他们*已经知道*的话语。然而，仍旧什么事也没有发生。
 
@@ -609,13 +610,13 @@ And the hair bristled on his head, and he experienced a horrible sensation of de
 One thing would give him security, and that would be the purchase of his house. That would give him security against disturbance for the rest of his life. Mr. Marble did not mind what happened after his death, as long as that death was not accelerated by process of law.
 But how could Mr. Marble possibly purchase his house? He was living beyond his income as it was, he told himself, with a grim recollection of five-pound notes changed in Popular Corner Houses. Yet he must, he must, he must. The blind panic of the earlier months had changed to a reasoned panic now; the one object of Mr. Marble’s life now was to raise enough money to buy that house. The covering letter to yesterday’s notice to quit had hinted that perhaps Mr. Marble would find it to his advantage to buy instead of continuing to rent; Mr. Marble went to bed, to toss and mutter at his wife’s side all night long as he framed impossible schemes for acquiring money, a great deal of money, enough to buy the freehold of 53 Malcolm Road.
 ===Chinese===
+
 然而那一夜，几个月来头一回，马布尔先生没有喝多。*《罪案与罪犯》*把他迷住了。这个题目他原本所知寥寥；连寻常刑事诉讼的种种细节，他也是懵然无知。在这本书里，他见到了被冠以“伟大”之名的罪犯；读到了一桩桩情杀与复仇的骇人故事；读到绞刑架上的临终一幕时，他专注得可怕，宛如小鸟盯住了蛇。
-他头上的头发根根倒竖，一股骇人的绝望攫住了他——他渐渐看清，书中提到的罪犯，三个里倒有两个，栽就栽在尸体无法处置上。有一个故事，讲一个女人用婴儿车推着一具尸体，在伦敦街头走了好几里地；有一篇记叙，讲克里平（Crippen）在伦敦的日子，被害妻子的尸身就埋在他家地窖里；可警察到头来把他们一个个都及时拿住了。书中以道貌岸然的兴味，对这个足以定罪的难题大书特书。午夜时分，马布尔先生把书撂到一边，心里发呕，怕得厉害。他眼下是安全的；说实在的，从好些方面看，他都是安然无事的。只要他能看住那块花坛，不容它受一点惊动，就没有人会想到世上竟还有任何可疑之处。他那位外甥已经消失得无影无踪——报纸上用寥寥数行便打发了的那些失踪者，正是消失在这同样的无影无踪里。没有任何东西，绝对没有任何东西，能把体面的马布尔先生同小梅德兰的毁灭联系起来。可是，一旦有哪个蠢货——哪怕是出于无心——在那块花坛里动起挖掘的念头，可就要捅破天了。马布尔先生不知道事到如今，尸身还辨认不辨认得出来——他心里暗暗记下一笔，回头得从图书馆另借一本书，把这一点查个明白——可就算辨认不出，也免不了要来一番不痛快的盘查，他准得陷进麻烦里去。无论如何，他要要不然就得把那块花坛牢牢攥在手心，要不然就得另作一番妥善的“安排”。而一想到那些安排——不管是什么样的安排——他的灵魂便吓得整个儿缩紧。那些安排准保毁了他。总会出点什么意料不到的岔子，就像书里那个人，赶着大车载受害人的残骸沿博罗高街（Borough High Street）走时出的那场意外一样。到那时他就会败露，然后呢——？监狱和绞架，马布尔先生对自己说，汗如泉涌，顺着脸颊往下淌。
+他头上的头发根根倒竖，一股骇人的绝望攫住了他——他渐渐看清，书中提到的罪犯，三个里倒有两个，栽就栽在尸体无法处置上。有一个故事，讲一个女人用婴儿车推着一具尸体，在伦敦街头走了好几里地；有一篇记叙，讲克里平（Crippen）在伦敦的日子，被害妻子的尸身就埋在他家地窖里；可警察到头来把他们一个个都及时拿住了。书中以道貌岸然的兴味，对这个足以定罪的难题大书特书。午夜时分，马布尔先生把书撂到一边，心里发呕，怕得厉害。他眼下是安全的；说实在的，从好些方面看，他都是安然无事的。只要他能看住那块花坛，不容它受一点惊动，就没有人会想到世上竟还有任何可疑之处。他那位外甥已经消失得无影无踪——报纸上用寥寥数行便打发了的那些失踪者，正是消失在这同样的无影无踪里。没有任何东西，绝对没有任何东西，能把体面的马布尔先生同小梅德兰的毁灭联系起来。可是，一旦有哪个蠢货——哪怕是出于无心——在那块花坛里动起挖掘的念头，可就要捅破天了。马布尔先生不知道事到如今，尸身还辨认不辨认得出来——他心里暗暗记下一笔，回头得从图书馆另借一本书，把这一点查个明白——可就算辨认不出，也免不了要来一番不痛快的盘查，他准得陷进麻烦里去。无论如何，他要不然就得把那块花坛牢牢攥在手心，要不然就得另作一番妥善的“安排”。而一想到那些安排——不管是什么样的安排——他的灵魂便吓得整个儿缩紧。那些安排准保毁了他。总会出点什么意料不到的岔子，就像书里那个人，赶着大车载受害人的残骸沿博罗高街（Borough High Street）走时出的那场意外一样。到那时他就会败露，然后呢——？监狱和绞架，马布尔先生对自己说，汗如泉涌，顺着脸颊往下淌。
 只有一件事能给他安全，那就是把这所房子买下来。买下它，他下半辈子就不怕任何惊扰了。马布尔先生并不在乎死后如何，只要那死期不至于被法律程序提前。
 可马布尔先生哪里买得起这所房子？他如今过的本就是入不敷出的日子，他对自己说，一面咬牙想起那些在角屋餐厅里兑开的五英镑钞票。然而他必须买，必须，必须。前几个月那种盲目的恐慌，如今已改头换面，成了一种有理有据的恐慌；马布尔先生此生唯一的目标，便是凑足一笔钱，把那所房子买下来。昨天那纸迁出通知所附的信函里暗示，比起继续租住，马布尔先生或许觉得干脆买下更合算。马布尔先生上了床，在妻子身边翻腾、咕哝了整整一夜，一门心思盘算着弄钱的路数——全是行不通的路数——要弄到很多很多钱，多到足够买下马尔科姆路53号的永久业权。
 
-## IV
-
+## IV / IV
 ===Original===
 At the Bank, as was only to be expected, they had noticed a slight change in Mr. Marble’s manner of late. He always looked worried, and clearly often he had been drinking. The head of the department to whom Mr. Marble acted as second-in-command noticed it frequently, but he took no drastic action. For one thing, he was glad to have an inefficient second, as that enabled him to keep the work more closely under his own hand, thereby making his retention of his job more probable, and for another he had a queer sort of liking for “poor old Marble,” with his worried expression, and his worried eyes, and his worried moustache. In fact, Mr. Henderson was heartily glad that Marble had apparently struggled out of the financial difficulties which had for many months before made him come to Henderson borrowing a fortnight before payday. What Henderson did not realize was that for all Marble’s looseness of fibre, and seeming incompetence to grapple with anything worth while, somewhere in Marble there was a keen mind﻿—razor keen still, despite too much whisky of late﻿—and a fount of potential fierce energy which might contrive wonderful things if only something were to rouse him sufficiently. Mr. Henderson, of course, knew nothing of a piece of work that Marble had performed marvellously efficiently some months ago.
 So far Mr. Marble had found no opportunity of making the money that he hankered after so pathetically. Yet money was in the air all the time that he was working, more so even than is usually the case in a bank department. For the department of the County National Bank, of which Mr. Henderson was executive chief, with Mr. Marble as his chief assistant, dealt solely with foreign exchange, buying and selling money all day, dollars for cotton spinners, francs for costumiers, pesetas for wine merchants, and dollars, francs, pesetas, and, above all, marks, for speculators of every trade or none. Gambling in foreign exchange was becoming a national habit by which the National County Bank profited largely. Here, if anywhere, would Mr. Marble win the money for which he thirsted. But Mr. Marble knew too much about foreign exchange operations, and he was afraid. There had been times when he had made a pound or two by well-timed buying and selling, but not many. He had the example before him of those who had bought marks at prices seemingly lower than they could ever be again, only to see them change from the absurd thousands to the still more absurd hundred thousands which meant the loss of nine-tenths of their investment. The wise man who speculated in foreign exchange would do well to sell, not buy, in most cases. And one could not sell without first buying unless one could arrange a “forward operation” with a bank. One can only profit by a falling market if one sells what one has not got. And no bank would allow anyone to arrange a forward operation unless he could show some sort of reason for wanting to do so. Not much reason, of course, but a good deal more than a mere bank clerk with sixty pounds only in his account could possibly show. There was another advantage about the forward operation, too. It was only necessary in this case to put up a margin of ten percent of one’s investment. In that case an increase of five percent in the value of the sum controlled meant an actual profit on the sum invested of fifty percent﻿—if one were lucky enough to have bought; if one had sold instead it meant a loss of fifty percent. If a man were to buy on a ten percent margin, and the money bought were to double in value, he would multiply the money invested not by two, but by twenty. Mr. Marble thought of the sixty pounds he had to invest, and his mouth watered.
@@ -662,8 +663,9 @@ He was a plump man of middle height, rosy and prosperous looking. He knew Marble
 Glass in hand, Saunders came across to the table just as Marble had done before him, and almost without knowing it he sat down opposite him. There was that in Marble’s manner which seemed to make it inevitable that he should sit down.
 “Well,” said Saunders cheerily, “how’s things?”
 ===Chinese===
+
 桑德斯手里已经端上了酒；他同吧台边认识的人一一打过招呼，正环顾室内，确信没有漏掉谁。
-他是个中等个子、白白胖胖的男人，面色红润，一副兴旺发达之相。他同马布尔只有几分头之交；也就是说，他在这家酒馆里同马布尔搭过十来次话。他知道马布尔在国民县银行做事——那家银行他自己也有往来——所知尽于此。马布尔朝他招手，他自然有点摸不着头脑，但桑德斯对每一个同他搭话的人都刻意热络，须知他的生计全系于公众的好感。桑德斯是个赛马赌注登记员，在老布罗德街附近一间五层楼上的小办公室里开业，生意几乎全凭电话，外加午间守候在街角附近兜转的那班人。
+他是个中等个子、白白胖胖的男人，面色红润，一副兴旺发达之相。他同马布尔只有点头之交；也就是说，他在这家酒馆里同马布尔搭过十来次话。他知道马布尔在国民县银行做事——那家银行他自己也有往来——所知尽于此。马布尔朝他招手，他自然有点摸不着头脑，但桑德斯对每一个同他搭话的人都刻意热络，须知他的生计全系于公众的好感。桑德斯是个赛马赌注登记员，在老布罗德街附近一间五层楼上的小办公室里开业，生意几乎全凭电话，外加午间守候在街角附近兜转的那班人。
 桑德斯端着酒杯，朝那张桌子走去，一如先前的马布尔，而且几乎不知不觉地在他对面坐了下来。马布尔的神态里自有一股东西，使他这一坐仿佛在所必然。
 “哟，”桑德斯喜眉笑眼地说，“近况如何？”
 
@@ -707,7 +709,8 @@ Saunders agreed. And the word of a bookmaker is accepted all over England.
 “Oh, I know a bit,” said Saunders, anxious to justify himself. “I know about how the mark has fallen to half nothing and﻿—and﻿—all that sort of thing, you know.”
 Somehow the moral tables had turned during those few minutes. Undoubtedly Marble was now in the ascendant. Largely, of course, this change was due to the fact that the conversation was about a subject of which he knew much and the other nothing. But on the other hand it must be admitted that the vague thing known as “Personality” was affecting the case, too. Marble was putting out all his strength to influence Saunders unobtrusively, and he was succeeding. Men can do much when they have to.
 ===Chinese===
-“赛马滴消息？”桑德斯的语声里含着一丝讥诮：他半数的进项就来自那些揣着赛马消息的人。
+
+“赛马的消息？”桑德斯的语声里含着一丝讥诮：他半数的进项就来自那些揣着赛马消息的人。
 “不是。是外汇。”
 “外汇嘛，那是个啥玩意儿，咱就不大知道了。”
 “可不是，”马布尔说，“不知道的人多着呢。”
@@ -735,7 +738,8 @@ Saunders only dimly understood.
 “But I don’t see now why you’re telling me all this,” he said. “Why don’t you get along and do it? Why tell anyone else at all?”
 “Because I’m not allowed to put a forward operation through for myself in the Bank. You have to have some legitimate reason for wanting to.”
 ===Chinese===
-“最好的办法，是把它做成一桩『远期交易』。那就是说，你只消缴一成。”
+
+“最好的办法，是把它做成一桩‘远期交易’。那就是说，你只消缴一成。”
 “缴保证金，”桑德斯插嘴道，对这句行话暗自得意——那是他在金融城各家酒馆里泡出来的。
 “一点不错。缴保证金。这就是说，法郎涨百分之五，你就赚百分之五十。我方才说了，这一回可能涨上一倍。那便是十倍的利——换句话说，一赔十。”马布尔补了一句，把桑德斯的招架顶了回去。
 桑德斯只懂得个模模糊糊。
@@ -765,8 +769,9 @@ Saunders scratched his head wildly.
 “Here, what are you drinking?” he asked, signalling agitatedly to the barman, and then leaning forward again to go over the details once more. Marble’s cold judgement had chosen his man well. A bookmaker earns his living by other people’s gambling, but even with this practical example always before him there is no one on earth so ready to gamble﻿—in anything not pertaining to the turf.
 Then Saunders made a last despairing effort to writhe out of the business. He said that, after all, he was unacquainted with Marble.
 ===Chinese===
+
 桑德斯还在抗拒那股正开始压倒他的催眠般的力量。
-“再给我讲讲这个『远期交易』的门道吧，”他央求道，摇摆不定，心里明白再过一分钟，自己就得或进或退做出决断，明白自己十有八九会依着马布尔的计划办，也明白自己实在并不情愿。“告诉我，我都得干些什么。”
+“再给我讲讲这个‘远期交易’的门道吧，”他央求道，摇摆不定，心里明白再过一分钟，自己就得或进或退做出决断，明白自己十有八九会依着马布尔的计划办，也明白自己实在并不情愿。“告诉我，我都得干些什么。”
 马布尔细细讲解，一丝不苟地把这门道往他物色的这个人脑袋里凿。随后他抛出最后一枚钓饵。他演算给他看：一个人若在利润才到本金五倍时便见好就收，又有胆量把本金利润一并再掷回这桩买卖里，那么待到所购货币的价格涨到起手价的两倍时，所得便不止十份，而是三十五份。
 桑德斯没命地挠起头来。
 “哎，你喝的什么？”他问，一边心浮气躁地朝酒保打手势，随即又俯身向前，把细节从头再过了一遍。马布尔那冷静的判断力，人挑得着实高明。赛马赌注登记员靠别人的赌瘾谋生，可即便这一活教材终日在眼皮底下，天底下再找不出比他更好赌的人了——只要赌的不沾赛马的边。
@@ -810,12 +815,13 @@ And Saunders weakly yielded to the man with the superior knowledge. He would hav
 Marble ended his instructions just as they reached the main door of the National County Bank.
 “Go in there and say you want to buy francs as a forward operation. They’ll send you along to my department, so don’t worry. I’ll be there. I may even do the business for you. But I expect it’ll be Henderson that you see. Oh, yes, and don’t forget, whatever you do, to ring me up two or three times today and tomorrow. Get through to Foreign Exchange and then ask for me. It doesn’t matter what you say. Just say﻿—what is that you always say when you see anyone in the bar?﻿—‘Hallo, old bean, how’s things?’ Keep it up for a bit; say ‘Doodle-oodle-oodle’ if you can’t think of anything else. That’s just to give me authority to move the account about when it’s necessary. Got it all? All right, then. Goodbye.”
 ===Chinese===
+
 “时候不早了，”马布尔先生看了一眼钟说。“咱们最好抓紧。走回去的路上，我可以把该怎么办理再从头教一遍。”
 桑德斯如同身在梦中，从桌边起身，随他走了出去。门外的新鲜空气一激，他总算缓过点儿神，想起要问问马布尔，凭什么这样笃定法郎必涨。
 “我就是知道。”马布尔轻描淡写地说。他有本钱这样轻描淡写——他对自己如此有把握，尤其对桑德斯，更是十拿九稳。
 于是桑德斯软软地屈服于这个学问高出自己一头的人。若是听说有谁打算押两百英镑，去赌一个萍水相逢者的心爱马匹，他准会报以一片嗤笑；若是听说此人还要再拿一百四十英镑替朋友押那匹马，他更要笑得满地打滚；可这不是赛马——赛马这一行他烂熟于心。这是生意——大生意——于是他肃然生畏，俯首帖耳。
 两人走到国民县银行正门前，马布尔的吩咐恰好说完。
-“进去就说，你要做远期交易买法郎。他们会把你送到我们部门，所以不用发愁。我会在那儿。这单生意说不定就由我亲手替你办。不过我料想你见到的是亨德森。哦，对了，千万别忘了，今天明天，无论如何要给我打上两三个电话。接通外汇部，然后指名找我。说什么都无所谓。就说——你们在酒馆里见了人常说的那句是怎么说的？——『喂，老伙计，近况如何？』多念叨几句；实在想不出词儿，就来一句『嘟噜—嘟噜—嘟噜』。这不过是要给我个由头，必要时好把那个户头挪动腾转。都记下了？好，就这样。回见。”
+“进去就说，你要做远期交易买法郎。他们会把你送到我们部门，所以不用发愁。我会在那儿。这单生意说不定就由我亲手替你办。不过我料想你见到的是亨德森。哦，对了，千万别忘了，今天明天，无论如何要给我打上两三个电话。接通外汇部，然后指名找我。说什么都无所谓。就说——你们在酒馆里见了人常说的那句是怎么说的？——‘喂，老伙计，近况如何？’多念叨几句；实在想不出词儿，就来一句‘嘟噜—嘟噜—嘟噜’。这不过是要给我个由头，必要时好把那个户头挪动腾转。都记下了？好，就这样。回见。”
 
 ===Original===
 Mr. Saunders, dazed and mazed, walked weakly into the National County Bank. Mr. Marble walked on to the side entrance where dwelt his own among other departments. The sweat was running off him in streams; for a brief space he had been a master of men; he had swayed a hardheaded man into doing something totally unexpected; he had gambled with fate and he had won; for a while he had known the wild exultation of success. He had done something that he would certainly not have done without the urgent impulse due to﻿—a slight indiscretion one stormy night some months ago, but reaction closed upon him with terrible swiftness. His steps dragged as he came into the department of Foreign Exchange. He felt, and he looked, inexpressibly weary. The junior clerks nudged each other again as he walked by.
@@ -826,8 +832,7 @@ And Marble, tired to death, weary with fear, worn out by the thumping of his hea
 “老马布尔又喝够量了。早晚有一天要吃炒鱿鱼，不信就走着瞧。”
 而马布尔，累得要死，怕得发慌，心跳得筋疲力尽，颓然挪到自己的办公桌前，把脸埋进了双手。
 
-## V
-
+## V / V
 ===Original===
 Mr. Marble was paying. He was paying by the feeling of weary misery from which he suffered as he walked that day across London Bridge, as he stood exhausted in the train, and in the bus which brought him from the station, and as he sat in the back room at 53 Malcolm Road.
 It was a new habit this of sitting in the tiny “drawing-room” instead of the dining-room. In the drawing-room the light was bad and the furnishing even more dreary than in the dining-room, while the fact that it was in the dining-room that during the winter they had their fire had habituated the family to passing all their time there. But Mr. Marble now sat in the drawing-room. He did little enough there. He read, it is true, in the books that he now chose regularly from the Free Library﻿—crime books, even the interminable *Lombroso*﻿—but he only read at intervals. Quite half the time he spent in looking out of the window across the barren flowerbed. That way he felt more comfortable. He did not have to worry then in case some stray dog from one of the neighbouring houses were there. Mr. Marble had read how dogs are employed to find truffles in Perigord, and he was afraid.
@@ -898,12 +903,14 @@ Marble went in and picked up the receiver.
 “That Mr. Marble?” said the receiver.
 “Hallo, old bean, how’s things?” said the receiver.
 ===Chinese===
+
 亨德森走了进来，径直进了自己那间屋。马布尔没有留意他。他正忙着盘算。他正给自己打气，要把这场投机接着做下去。此刻卖出，他能给桑德斯挣下三百来英镑——多半足够叫人家满足了。无论如何，眼下他是稳当的。行情他自然时刻盯着，一见跌势露头，立时便能出手。可要是照他昨天向桑德斯提过的那套——卖出再另行买进——那他就远没有这么稳当。跌上百分之十，利润连同本钱就会一齐化为乌有，桑德斯就会认定自己叫人坑了。可马布尔全部的判断都告诉他：这轮涨势必定继续。只要他胆子够大——或者够亡命——敢担这场风险，便有一大笔横财可发。亨德森出现在他房间的门口。
 “马布尔先生，”他说，“有人找您。”
 马布尔走进去拿起听筒。
 “喂，”他说。
 “是马布尔吗？”听筒里说。
-“喂，老伙计，近来可好？”听筒里说。
+“喂，老伙计，近况如何？”听筒里说。
+
 ===Original===
 It was Saunders. He had begun to regret his transaction of the previous day long ago, but he was determined on playing the game to the last. Marble might have got four hundred pounds out of him by some nefarious means, but he was not going to get a rise out of him as well. He would see the thing through to the bitter end.
 “Going well,” said Mr. Marble.
@@ -927,8 +934,9 @@ Mr. Saunders was unable to retain an exclamation of surprised unbelief.
 In the outer office the usual nerve-racking bustle was at its usual height. Mr. Marble sat at his desk, where the letters had now been put, and rallied himself. For nearly five minutes he fought with himself before he could turn to the telephone at his elbow and give the necessary orders to increase Saunders’ holding﻿—and the risk as well.
 There was apparently no need to worry. Mr. Marble sold at 95; he bought again at 93. Half an hour later the franc stood at 87, and the risk was past. It is an old story now, how the French Government had quietly appropriated other people’s credits the night before, how the franc rose all day long, while puzzled exchange brokers racked their brains to explain the mystery, and cursed their gods that they had not foreseen this action and bought all the francs that their credit would stand. And all day the franc rose, as men who had been caught hurried in to cover their losses, as the German speculators who had been hammering away so joyfully gave up the struggle in despair, as the small investors who follow the movements of the market far to the rear came panting in to steal a slice of profit as well. The men in the office who only a few days before had been confidently predicting that the franc would go the way of the mark had already changed their minds completely and were now saying that it would climb to its prewar value of twenty-five and a quarter. But Mr. Marble kept his head, just as he had kept it that fatal night when he knew that a single mistake meant ruin and violent death. The cold fear that had succeeded to the initial feeling of elated success vanished completely, and he was left calm, deadly calm. He watched the market with a fierce intensity. Once or twice it wavered, as the faint hearts took their profits, but each time it recovered, as it was bound to do with a genuine demand behind it. At 75 he resold and reinvested again, sitting lunchless in the office all day, so as to keep the business under his own hand, and when the franc touched 65 he sold out for good. It might well go a little higher, as indeed it did, reaching 60 for a brief space, but he had done all that was necessary and a good deal more.
 ===Chinese===
+
 “对不住，您说什么？我听不清。”马布尔先生说。
-“嘟——嘟——嘟，”听筒里说道；桑德斯先生这才醒悟，这是给他的暗号，他那一身老赌徒的劲头立时全回来了。
+“嘟噜—嘟噜—嘟噜，”听筒里说道；桑德斯先生这才醒悟，这是给他的暗号，他那一身老赌徒的劲头立时全回来了。
 “好。您这么做是明智的。”马布尔先生说，把听筒搁了回去。
 “是桑德斯先生，”马布尔对亨德森说，“昨天买了点法郎——走运的家伙——如今想卖掉，另换一桩做。”
 外间办公室里，惯常那阵磨人心的忙乱正闹到惯常的高峰。马布尔先生坐在办公桌前——信件这会儿已经摆上桌了——给自己鼓劲。他同自己较了将近五分钟的劲，才终于转向手边的电话，下达必要的指令，给桑德斯的头寸加码——连同风险一齐加码。
@@ -992,10 +1000,11 @@ Saunders was trying to be offhand in the presence of this magician who could mak
 “The money’ll come in soon. You’ll have it in less than a week. Might be tomorrow, but I doubt it. The Bank will let you know.”
 “Right. I’ll send you a cheque then. Your working agree with mine?” Saunders was trying his best to be the complete business man, although the largest cheque he had written in his life was for no more than five hundred pounds, and that occasion still haunted him in his worst nightmares.
 ===Chinese===
+
 “五万零三百二十九英镑，带几个先令。”桑德斯急急地核算起来。这笔账，马布尔心里早就算完了。
 “算下来，你那一小包是两万七千六百八十一英镑。哦，还有你先前给我的那六十英镑。我自己净落两万两千出头。三个电话挣下这些，不赖了吧。”
 面对这位一夜之间能叫几千英镑凭空长出来的魔术师，桑德斯竭力摆出一副满不在乎的架势。其实他肚子里，惊异和好奇早涨得要炸开了。
-“哪天结算？”他问。
+“结算日是哪天？”他问。
 “钱很快就进来。不出一个星期就到你手上。兴许明天就行，不过我不敢保。银行会通知你。”
 “好，那我就给你开支票。你算的跟我算的对得上？”桑德斯正拼命扮一个十足的买卖人，尽管他这辈子开过的最大一张支票不过五百英镑，那个数目至今还出没在他最凶的噩梦里。
 
@@ -1014,8 +1023,7 @@ And he went home, too. Although Mr. Marble was possessed of twenty-seven thousa
 “不，”马布尔先生说，“我得赶紧回家。”
 他也果真回家去了。马布尔先生虽然坐拥两万七千英镑，只要还没喝醉，他的夜晚照旧消磨在郊区那间凄凉的小客厅里，凭窗望着郊外一片荒凉的后园出神，生怕哪个擅闯的人、哪条野狗，会嗅出什么端倪来。
 
-## VI
-
+## VI / VI
 ===Original===
 Mr. Marble arrived home one evening lighter of step and of heart than he had been for some time previously. Even when the shadow of the gallows lies across one’s path one cannot help feeling a little elated when one has just received, and paid into a new account at a new bank, receiving the homage of a bank manager, the sum of twenty-seven thousand pounds odd.
 Mr. Marble was done with speculation. The money, as he had decided in a serious conference with the bank manager, was all going into gilt-edged investments﻿—save for a thousand pounds which was destined for the purchase of 53 Malcolm Road. Even with this deduction Mr. Marble would be in the possession of the comfortable income of twelve hundred pounds a year, although﻿—as the bank manager said deprecatingly﻿—the income-tax collector would have a fat slice out of it.
@@ -1054,11 +1062,12 @@ Mr. Marble was doomed to disappointment. John said nothing for a while. He was 
 It was this that made the sharpest appeal to John’s dumb but sensitive little soul. At Sydenham College he would be torn apart from the friends he had made during four long summers. He, too, would have to turn up his nose at Manton and Price and good old Jones, whose glasses were always bent the wrong way. He wouldn’t, of course, but﻿—he realized this with a flash of prophetic insight﻿—they would *expect* him to and that would be just as bad. For the moment John saw things very clearly. At the College he would be received and treated like a secondary boy, and at the School there would be instinctive hostility towards him. He would not be fish, nor fowl, nor good red herring.
 “Oh, say something, for goodness’ sake,” said Mr. Marble, pettishly. “Don’t sit there staring like a stuffed dummy.”
 ===Chinese===
+
 “当真？”他说。
 这回只有一个词了。不知怎么，马布尔先生心头直冒火。
 “当真。下学期我就给你注册，送你进学院（the College）去。”
 马布尔先生注定要失望。约翰半晌不吭声——他惊得说不出话来。在那所中学念了将近四年，那地方在他心里早已扎了根，他正盼着当上级长、赢得“校队色带”那叫人心里发痒的前程。这只杯子竟被人粗暴地从唇边夺走，他还要被打发到学院去。西德纳姆学院（Sydenham College）是一所公学，虽说只算二流——不过这层微妙的差别，对那个年纪的约翰并不打紧——那所中学与这座气派堂皇的学府之间素无好感，后者的学生们骑着摩托车，对世上其余的人类一概嗤之以鼻。
-正是这一下，扎得最深的，是约翰那沉默而敏感的小心灵。进了西德纳姆学院，他就得同四个漫长夏天里结识的朋友们生生拆散。连他也得对曼顿（Manton）、普赖斯（Price）和好老头琼斯（Jones）嗤之以鼻了——琼斯那副眼镜，两边总拧得不对劲。他当然不会，可是——他灵光一闪，带着先知般的洞见明白了——他们倒会*指望*他如此，而这一样糟糕。那一刻，约翰把事情看得透亮：在学院，他会被当作中学来的孩子接待、对待；在中学，等他的则是本能的敌意。他到头来非鱼非鸟、非驴非马，两头不是人。
+正是这一下，扎得最深的，是约翰那沉默而敏感的小心灵。进了西德纳姆学院，他就得同四个漫长夏天里结识的朋友们生生拆散。连他也得对曼顿（Manton）、普赖斯（Price）和好哥们儿琼斯（Jones）嗤之以鼻了——琼斯那副眼镜，两边总拧得不对劲。他当然不会，可是——他灵光一闪，带着先知般的洞见明白了——他们倒会*指望*他如此，而这一样糟糕。那一刻，约翰把事情看得透亮：在学院，他会被当作中学来的孩子接待、对待；在中学，等他的则是本能的敌意。他到头来非鱼非鸟、非驴非马，两头不是人。
 “唉，看在老天的份上，说句话吧。”马布尔先生烦躁地说，“别坐在那儿干瞪眼，活像个填絮的假人。”
 
 ===Original===
@@ -1129,11 +1138,12 @@ The children looked anxiously at their father. Was it after all just a game? It 
 “It isn’t a game, mother,” he said, “it isn’t, really.”
 But still Mrs. Marble looked her unbelief. Half buried in her tangled memory there were one or two recollections of times when her husband had cruelly taken advantage of her dimness of thought. And she was sensitive about it, and shrank from having it exposed once more.
 ===Chinese===
+
 连约翰到头来也被勾着搭了腔。建议你来我往——给家里添家具啦，买汽车啦，上剧院啦，礼拜天晚饭添只鸡啦。可是不知怎么，谁都不去碰那桩火烧眉毛的事：这房子早该重新装修了；也没有人提议雇个打零工的园丁，给后院添几分姿色。在座有三个人，并不知道自己是为什么。那全然是出于本能。
 马布尔先生兴致回暖，那副乐呵呵、亲热热的样子，是孩子们好几年没见过的。他掏出一个大笔记本，装模作样地把大家提的建议一条条记下来，逗得孩子们直乐。
 “可你的茶要凉了，威尔。”马布尔太太说，“不如这会儿先喝了，回头再接着玩？”
 孩子们不安地望着父亲。这到头来只是个游戏吗？要真只是游戏，那可太糟了。可他立刻让他们安了心。
-“这不是游戏，妈妈，”他说，“真不是，真的不是。”
+“这不是游戏，孩子妈，”他说，“真不是，真的不是。”
 可马布尔太太脸上仍挂着不信。在那团乱麻似的记忆深处，半埋着一两桩往事：她的丈夫曾狠心利用她脑子糊涂，占过她的便宜。她对此心存芥蒂，生怕这样的事再被揭开一回。
 
 ===Original===
@@ -1286,8 +1296,7 @@ Late that night Mr. Marble still sat in the drawing-room; he had lighted the ga
 哪怕到了那步田地，倘若马布尔先生肯俯下身去，向妻子赔个不是——用他偶尔用过的那种细声软语，安妮顶爱听的那种——一切或许还来得及。安妮也许就软了；她也许会伸出双臂搂住他的脖颈，把他拉向自己，那心碎的眼泪也许就在那样迟的时刻，化成了欢喜的泪。可马布尔先生没有这样做。他心慌意乱，方寸大乱，从床边退开，在屋里团团打转。等他终于踱回床前，安妮已把脸埋进枕头，他试探着搭上她肩头的那只手，也被她甩开了。马布尔先生磨蹭了片刻，可他眼前浮起楼下那只酒瓶里剩着一小洼威士忌的影子。还剩着一点呢；安妮把撞倒的酒瓶扶起来之后，他亲眼见着的。而此刻，威士忌正是马布尔在这世上比什么都更需要的东西。他转过身，踮着脚出了房门，下楼找那只酒瓶去了。
 夜深了，马布尔先生还坐在客厅里；他点上了煤气灯，因为他不喜欢下楼时发觉的那一片黑暗。他手里攥着一只空酒杯，坐在扶手椅里，眼睛直瞪到房间那头，恍恍惚惚地看见他那过分活跃的头脑，正一段一段推演出来的一连串因果。威士忌太少，刺激太甚，马布尔先生的大脑被撩拨到再也收不住缰，狂乱的想象全然拦不住。这一晚作为的种种后果，以一切可能的变相在他眼前轮番搬演。这一秒，他仿佛觉得警察的双手已经按上他的双肩；下一秒，他又觉出绞刑吏那黏滑的手指在他周身蠕动，把一切料理停当。不止一回，他从椅中惊跳起来，无声地翕动着嘴，吐出一串不成腔调的哀告。每回他都叹一声气跌回椅中，可紧接着，又立即跌进另一场骇人的幻梦。他把自己脚下的地皮挖空了；他犯下了每个凶手都必犯的那桩失着。他的秘密已经有人分享，而分享了的秘密，就是泄露了的秘密。安妮那个蠢货，决计撑不住他自己都觉着难熬的这份重压。她会说漏一句嘴，然后——骇人的幻象重新开演。马布尔先生需要的是威士忌，大量的威士忌，好把这一切逼人发狂的念头统统淹死。可威士忌偏偏是马布尔先生弄不到手的东西。他那两万七千英镑，不，普天之下想得出的万贯家财，那一刻也替马布尔先生买不来一口威士忌。在伦敦金融城里兴许还行，可在这样清静的郊外，在凌晨一点钟，是万万不能的。马布尔先生只能坐在椅子里呜呜咽咽地念叨，被折磨得几乎发疯。
 
-## VII
-
+## VII / VII
 ===Original===
 Mr. Marble was, of course, deceiving himself when he imagined that his wife could deduce all that had happened from his halfhearted exclamations that night. He realized this as time passed. She could do nothing of the sort. The situation between them was still strained; they said as little to each other as they could help, but it was not because Annie knew her husband for a murderer. Mr. Marble gradually regained his peace of mind in that respect.
 And other things were too exciting for him to brood over it just at present. As he had expected, Mr. Saunders had been unable to keep to himself the glorious fact that he had brought off a hundred to one success and had acquired the highly respectable sum of twenty-four thousand pounds. In two days the news was all over the City, and in three it had been brought to the official notice of the Bank. There had been a slight scene, in which Mr. Marble bore himself with the arrogance only to be expected of a man with a fortune at his back. The Bank suspected the worst; told him more in sorrow than in anger that they would not prosecute this time﻿—they had had no case anyway, and furthermore they would not expose their office routine to comment in a court of law﻿—and then accepted the resignation that he tendered with a sigh of relief.
@@ -1435,8 +1444,7 @@ And home they went, in a bus crowded with the Saturday morning rush, back to Mal
 “花得好啊。”马布尔先生说，“东西是他们送货上门，对吧？没把地址报错给他们吧？那就好。回家吧。”
 于是两人坐上挤满星期六上午人潮的公共汽车，回了马尔科姆路。不巧的是，两点钟到家时，家里没有一样现成可吃的东西，马布尔先生只好干等着妻子张罗一顿匆忙而难以克化的饭食——她的脑子还泡在雪纺绸和哔叽呢的狂欢晕眩里。其实最好的办法是在外头把午饭吃了，可马布尔先生压根儿没想到这一层。他的老心病又攥住了他；在公共汽车上他就一路闷着，一句闲话也懒得对妻子讲；他一心急着赶回家去看着，别让什么人动了他那宝贝花园。这种恐慌，越来越养成一阵阵说来就来的习惯了。
 
-## VIII
-
+## VIII / VIII
 ===Original===
 Next week kept all Malcolm Road on tiptoe. Various rumours had been flying round about Mr. Marble’s suddenly acquired wealth, stating its amount and its manner of coming in twenty different ways. Yet there were still some sceptics, who refused to believe the evidence presented to them, and who scornfully declared that they would give credit to the rumours only when they were proved beyond all doubt. Why, only a few months back there had been similar rumours, when the Marbles started to pay off their bills and Mrs. Marble had bought some new clothes. But in a short time they had been back to their old tricks again, owing money on all sides, while Mrs. Marble had been going about as dowdy as any of them.
 But this time the sceptics were confounded. At first the news had flown from lip to lip﻿—“Number 53’s moving out.” It looked like it, indeed. An empty furniture van stood outside, and men were moving furniture into it from Number 53. Everywhere, from upper windows behind curtains, housewives were watching the process. Some, overwhelmed with curiosity, put on their hats and went thither on hurriedly-composed errands of borrowing or restoring in order to have a word with Mrs. Marble to find out what was really going on. But they retired baffled. Mrs. Marble was in too great a state of hurry and bewilderment to give them any satisfaction at all. And, having retired, they were doomed to further mystification. For more vans drew up outside Number 53, and from these men began to bring other furniture and take it inside.
@@ -1586,16 +1594,16 @@ When he had gone, silent, wordless as when he had entered, Mrs. Marble sank int
 “走吧，走吧，走吧。”马布尔太太哀声催着，随即又拼尽全力添了一句：“没事的，约翰，没什么可担心的。你上楼睡去吧。晚安，好孩子。”
 他走了，同进来时一样，一言不发。马布尔太太跌坐进一把椅子，把脸伏在臂弯里，趴在那张镀金桌子上，伤心欲绝地呜咽了又呜咽；她丈夫阴沉沉地立在旁边，双手插在口袋里——满屋富丽家具射出的俗艳光焰嘲弄着他，嘲弄他对前程的指望，嘲弄他心底沉浮的那些对科林斯夫人的肉欲绮念。
 
-## IX
-
+## IX / IX
 ===Original===
 After this episode matters went for some time exactly as Mr. Marble would have wished. John’s application to enter Sydenham College was favourably received, and he went there without further demur. He was not quite sixteen. There was more trouble about Winnie. Mr. Marble obtained from scholastic agents a list of all the more expensive girls’ schools, but his endeavours to enter Winnie in one of them were baulked for some time. They displayed a not unnatural reluctance to receive in their midst a girl of nearly fifteen who hailed from an address in a dubious street in a south London suburb, and who had been educated so far at a Council school and at a secondary school. But at last a Berkshire school accepted her﻿—it was incidentally the most expensive of all﻿—and then there was a flurrying and a scurrying to get ready the vast outfit that the rules of the school demanded. There was a special type of gymnasium frock to be obtained, and day clothes and evening clothes and, crowning glory of all, a riding-habit and boots. Mr. Marble was delighted. He certainly seemed prouder of Winnie’s outfit than she was herself.
 And so, after Easter, the same day that Mr. and Mrs. Marble, he dressed in his very best to impress the other girls’ parents and the other girls, she rather tearful, with her appearance not justifying the amount spent on it, saw Winnie off from Paddington, John put on the blue and black cap of Sydenham College and set off on his two-mile walk thither, not feeling at all happy, with all the mysteries of Rugby football and the prevailing etiquette of the new school before him.
 True, his father had been jolly decent to him lately. He had given him nearly all the pocket-money he wanted, while in a tiny lockup garage at the end of Malcolm Road there reposed the giant two-cylinder motor-bicycle that his heart had yearned for. John had averaged a hundred miles a day on it for the last week, delighting in learning its mechanical whims, making gallant and occasionally successful attempts to climb hills in “top,” and finding all the wonderful bits of country that lie near London just out of reach of the ordinary bicycle. It was a good way of forgetting saying goodbye to the old school, where he had been happy for nearly five years﻿—and saying goodbye to his old friends, too.
 John was violently unhappy. It was not altogether the new school that made him so, not by any means. It was affairs at home. His father was drunk five nights out of seven, and that was the least of his troubles. Most times Mr. Marble’s drunkenness did not disturb the rest of the family as much as might be expected, for on those occasions he kept himself very strictly to himself﻿—shut up in the drawing-room gazing out over the backyard. Only twice had John to interfere actively between his mother and his father, fearing that he would do her an injury, but John knew in his soul that there was a far worse trouble than drunkenness in his house. His mother was looking pinched and thin, and he guessed repeatedly that she had been crying during the day. His father’s unaccountable moroseness probably caused that, combined with the fatigue resulting from his unreasonable refusal to allow her to have any help about the house. Yet John could not find any definite beginning to this moroseness and cross-grainedness, for Mr. Marble had drunk more than was good for him and had neglected his wife long before James Medland had made his solitary visit to 53 Malcolm Road. John looked upon the unpleasing traits in his father’s character as plants of slow growth and poisonous flowering.
 ===Chinese===
+
 这场风波过后，有一段时间，诸事都正合马布尔先生的心意。约翰申请入读西德纳姆学院（Sydenham College）得到了顺利的答复，他没有再推辞，便入学了。他还不到十六岁。温妮的事却费了些周折。马布尔先生从教育代理那里弄到一份收费较高的女子学校名单，可想把温妮送进其中一所的努力，却一度连连受挫。那些学校对于接收一个年近十五、家住伦敦南区一条名声可疑的街上、此前只在地方议会学校（Council school）和一所中学念过书的女孩，表现出一种不算不近人情的勉强。不过伯克郡（Berkshire）终于有一所学校肯收下她——顺带说一句，那恰恰是所有学校里收费最贵的一所——于是全家一阵手忙脚乱，赶置校规所要求的那一大套行头。要添置特制样式的体操裙，还有日间穿的、晚间穿的各色衣裳，而压轴的荣耀，是一套骑装和马靴。马布尔先生欢喜得很。说起温妮这身行头，他那股得意劲儿，简直比温妮本人还足。
-就这样，复活节过后，马布尔先生一身最好的衣裳，好震一震其他女生的家长和其他女生，马布尔太太则眼里含着泪——温妮那副模样，实在对不起花在她身上的那些钱——两口子到帕丁顿车站（Paddington）给温妮送了行。就在同一天，约翰戴上西德纳姆学院蓝黑两色的帽子，步行两英里上路去学校，心里一点也不痛快，眼前横着英式橄榄球的种种玄妙，还有新学校里通行的种种规矩。
+就这样，复活节过后，马布尔先生一身最好的衣裳，好震一震其他女生的家长和其他女生，马布尔太太则眼里含着泪——她自己那副模样，也实在衬不上花掉的这笔钱——两口子到帕丁顿车站（Paddington）给温妮送了行。就在同一天，约翰戴上西德纳姆学院蓝黑两色的帽子，步行两英里上路去学校，心里一点也不痛快，眼前横着英式橄榄球的种种玄妙，还有新学校里通行的种种规矩。
 诚然，父亲近来待他实在不坏。他要的零花钱，父亲差不多有求必应；马尔科姆路尽头一间小小的封闭车库里，还停放着他心心念念的那辆双缸大型摩托车。过去一个星期，约翰骑着它平均每天跑一百英里，津津有味地摸透它的种种机械小脾气，英勇地——偶尔也能成功——尝试挂最高挡爬坡，还把伦敦近郊那些普通自行车够不着的绝妙乡野寻访了个遍。这是个忘掉告别旧学校的好法子——在那所学校里，他快快活活过了将近五年——也忘掉告别那些老朋友。
 约翰心里苦得很。这绝不全是新学校的缘故，绝不是。是家里的事。父亲七天里倒有五个晚上喝得烂醉，而这还算他烦恼里最轻的一桩。大多数时候，马布尔先生的醉态并不像旁人料想的那样搅得全家不安，因为那些晚上，他总是把自己关得严严实实——锁在客厅里，望着后院出神。只有两次，约翰生怕父亲会伤着母亲，不得不出面强行隔开。可约翰心底清楚，他家里藏着一个比酗酒糟糕得多的祸根。母亲看上去一天天瘦削憔悴，他不止一次猜到她白天哭过。这多半是父亲那没来由的阴沉所致，再加上他不肯让母亲雇人帮佣、害她积劳的缘故。然而约翰理不出这份阴沉乖戾有个什么确切的起点，因为早在詹姆斯·梅德兰（James Medland）独自登门造访马尔科姆路53号之前很久，马布尔先生就已经饮酒过度、冷落妻子了。在约翰眼里，父亲性格中这些惹人厌的品性，就像生长缓慢、终而开出毒花的植物。
 
@@ -1724,8 +1732,7 @@ When he was sober, Mr. Marble had his suspicions, too, that his children were n
 马布尔先生朝她们挥手道别的时候，心里也怀着一种快活的兴奋。出于他自己的缘故，得知女儿走开了，他很高兴。有她在跟前，他就浑身不自在。那三个月——三个月的精美伙食，三个月同一帮咬字吐音、连一个 h 都从不吞掉的人们亲密过从——使她以惊人的速度同这家人疏远了。就是喝醉的时候，马布尔先生在女儿跟前也不自在。他无时无刻不提心吊胆，唯恐她开口要求搬进一幢更大更好的房子；退一步，也唯恐她要求把眼下这幢重新装修，布置得尽量像她在学校认识的那些女生家里的样子。马布尔先生怕的不是这笔开销。叫他吓到魂飞魄散的，是想到工匠们在他房子里东嗅西探，想到一堆堆梯子和木板垛在后院里。梯子脚往那块寸草不生的花圃松软的泥土里一戳，就是好几英寸深。
 清醒的时候，马布尔先生也犯嘀咕：儿女们对他堆到他们头上的种种好处，既不感激，也并不觉得了不起。他甚至疑心，他们连那张马赛克桌子都欠着应有的叹赏。他一阵阵自怜得心里翻腾：这一番抛掷，竟没收回十足的回报。能把这笔账推给境遇的时候，他还不太在意；可总有那么几个酸痛的时刻——威士忌下了肚，却没有像它应该的那样咬得上来——他被迫认清：错在他自己。平日里，他总还能把自己想象成得胜的罪犯，翻越一切困难，踏平一切障碍，从失败的牙缝里生生撕出成功来；可这样的时刻，有时竟想象不成了。取而代之的是另一些时刻，他看见了自己的真面目——一只被逼进绝境的老鼠，凭着亡命之勇，同那个迟早要罩落下来的命运挣扎。每逢这些黑暗的时刻袭来，他就慌忙抓过酒杯，渴也似的灌个见底。感谢上帝，他的钱总能换来威士忌——还有玛格丽特·科林斯（Marguerite Collins）。
 
-## X
-
+## X / X
 ===Original===
 Madame Collins was a highly successful intriguer, now that she had gained experience and the poise given by experience. To no one in the suburbs, not even to the milk roundsman, is given the opportunity for gossip which the suburban dressmaker enjoys. After the costume has been fitted, and changing naturally from the easy and fertile subject of clothes, there comes a time in every interview with every customer when local affairs must be discussed. Some merely talk parish shop, and with these Madame Collins had to walk warily, but most are only too willing to discuss neighbours, especially to a sympathetic audience of one, and that a woman. Madame Collins heard all about Mr. Marble’s newly acquired wealth almost as soon as he acquired it. She had noted the information mentally; rich men were always desirable acquaintances, especially to a woman utterly wearied of life in a suburb on very little money after the varied experiences she had enjoyed as a girl in a district occupied by English troops during the war.
 The historic meeting with Mr. Marble on the day that the furniture arrived was only partly planned. Madame Collins had been walking along Malcolm Road on perfectly legitimate business when she had seen all the massy gilt being carried in, and she had been impressed. They must have cost a great deal of money, even if they were in abominable taste, and then when she had seen Mr. Marble himself, tiepin, wristwatch, cigarette case, well-cut clothes and all, her mind was at once made up. There must be a great deal of truth in what she had heard about his money. It was the easiest thing in the world to scrape acquaintance with him after that.
@@ -1868,7 +1875,8 @@ That was a most enjoyable day for John. For once he was neither the hotel prison
 But he was lighthearted enough when he came down and started up the Giant Twin once more for the last run homeward. He still went slowly, partly of his own free will, partly because of the growing volume of Saturday traffic that he met. He turned away from Croydon, and the Giant Twin brought him triumphantly up the long hill to the Crystal Palace without an effort. Ten minutes later the motor-bicycle ran silently with the clutch out, down the slope of Malcolm Road, and pulled up gently outside Number 53. John dismounted slowly. It had been a glorious day. Even now it was not yet evening. There was nothing better than a late afternoon in August, at the end of a flaming day. The rather depressing little road looked positively heavenly to the exile after three weeks at the Grand Pavilion Hotel. There was just a touch of red in the sky, where the sun was beginning to sink. John was half smiling as he looked round him, while he fumbled in his pocket for his latchkey. He was even smiling as he put the key in the lock, and as he walked into the house.
 Mr. Marble had lately been looking forward to his Saturday afternoons. Following a lazy morning at the office, and a lazy lunch in town, he could travel quietly homeward after the rush. And at home, for in this case it was worth daring the watchfulness of the neighbours, especially considering that arriving as she did before he came back they might well think that she had come on some neighbourly errand in bringing shopping or to see that all was well in the house, there would be waiting for him Madame Collins, Marguerite﻿—Rita, he called her nowadays. And they would have the whole afternoon and evening before them. She would not be leaving before dark. It would be a wonderful day. Eat, drink, and be merry, for tomorrow you die. Mr. Marble ate, and most decidedly he drank, and he was merry as well, if such a term can be applied to his nightmare feeling of wild abandon. And the abandon was only possible because he was at 53 Malcolm Road, and able to make sure that there was no chance of his dying suddenly yet awhile.
 ===Chinese===
-对约翰来说，这是顶快活的一天。破天荒头一遭，他既不是酒店的囚徒，也不在家中陪着父亲。正是过渡的一段。他把这一天的光阴过得有滋有味、穷奢极欲。他独自在城子另一头下了海——动身回家前的最后一浴。这一浴费了些时候，因为他要受用个够。然后他回到大亭阁酒店，从车棚里推出“巨人双生”——它立在那里，对四周这些驯顺的家用轿车和豪华大轿车满心不耐、不屑与伍。启动杆应脚一荡，引擎便迸出那甜美而雷霆般的轰鸣。约翰翻身跨上鞍座，离合一松，“巨人双生”便急不可待地窜向前去。他们不费吹灰之力攀上侧街的陡坡，探着路钻出镇后贫民窟的龌龊，一刻钟后便驰上了空旷无羁的丘原。可约翰打定主意，这一天快活的光阴一分钟也不糟蹋。他把“巨人双生”的火性勒住，压到每小时区区十四英里——他对自己说，这是罗西南特（Rocinante）的速度，正配他那堂吉诃德式的心境。他们兴头十足地在大干道上信步溜达。风柔柔地拂过他，他把满肺的风吸饱，快活得直叹气。动身时十二点；到一点钟，还不足三十英里——一半路程还没走完。约翰在路边一家气派而家常的客店里独自用了午餐。比起大亭阁酒店的午餐，这分明换了个世界：那边乐队就在十英尺外大吹大擂，母亲净说些淡话——这她也没法子，可怜见儿的，可一两个星期听下来实在腻人——温妮则拿眼睛四下里有分寸地扫那些男人，更糟的是，还跟某个油头粉面的家伙聊个没完，那号人还是她连哄带骗撺掇母亲请来的。不知怎么，他们个个油头粉面，而且没一个懂得怎么跟小伙子说话，连年轻的也不然。至于那些老的！有个颤颤巍巍的老糊涂，居然问他还养不养小白鼠！约翰在桌子底下惬意地伸直双腿，点上一支烟。谢天谢地，那一切总算熬过去了。那地方他一天也再受不了。但愿他同父亲处得来。父亲如今是那样一个没准头的家伙。不过他显然只求个清净，而这恰恰也是约翰要的全部。所以他们应当合得来。就算合不来——嗯，横竖不能比酒店更糟，不会有人像母亲那样围着他啰嗦，也不会有温妮成天抬杠拌嘴。约翰这人，带着几分村气，也带着几分熊脾气。
+
+对约翰来说，这是顶快活的一天。破天荒头一遭，他既不是酒店的囚徒，也不在家中陪着父亲。正是过渡的一段。他把这一天的光阴过得有滋有味、穷奢极欲。他独自在镇子另一头下了海——动身回家前的最后一浴。这一浴费了些时候，因为他要受用个够。然后他回到大亭阁酒店，从车棚里推出“巨人双生”——它立在那里，对四周这些驯顺的家用轿车和豪华大轿车满心不耐、不屑与伍。启动杆应脚一荡，引擎便迸出那甜美而雷霆般的轰鸣。约翰翻身跨上鞍座，离合一松，“巨人双生”便急不可待地窜向前去。他们不费吹灰之力攀上侧街的陡坡，探着路钻出镇后贫民窟的龌龊，一刻钟后便驰上了空旷无羁的丘原。可约翰打定主意，这一天快活的光阴一分钟也不糟蹋。他把“巨人双生”的火性勒住，压到每小时区区十四英里——他对自己说，这是罗西南特（Rocinante）的速度，正配他那堂吉诃德式的心境。他们兴头十足地在大干道上信步溜达。风柔柔地拂过他，他把满肺的风吸饱，快活得直叹气。动身时十二点；到一点钟，还不足三十英里——一半路程还没走完。约翰在路边一家气派而家常的客店里独自用了午餐。比起大亭阁酒店的午餐，这分明换了个世界：那边乐队就在十英尺外大吹大擂，母亲净说些淡话——这她也没法子，可怜见儿的，可一两个星期听下来实在腻人——温妮则拿眼睛四下里有分寸地扫那些男人，更糟的是，还跟某个油头粉面的家伙聊个没完，那号人还是她连哄带骗撺掇母亲请来的。不知怎么，他们个个油头粉面，而且没一个懂得怎么跟小伙子说话，连年轻的也不然。至于那些老的！有个颤颤巍巍的老糊涂，居然问他还养不养小白鼠！约翰在桌子底下惬意地伸直双腿，点上一支烟。谢天谢地，那一切总算熬过去了。那地方他一天也再受不了。但愿他同父亲处得来。父亲如今是那样一个没准头的家伙。不过他显然只求个清净，而这恰恰也是约翰要的全部。所以他们应当合得来。就算合不来——嗯，横竖不能比酒店更糟，不会有人像母亲那样围着他啰嗦，也不会有温妮成天抬杠拌嘴。约翰这人，带着几分村气，也带着几分熊脾气。
 可等他下楼来、再次发动“巨人双生”跑完最后一程回家路时，他心里还是轻快得很。他仍旧骑得慢，一半出于自愿，一半因为迎面而来的星期六车流越来越稠。他绕开克罗伊登（Croydon）一线，“巨人双生”毫不费力地、凯旋似的驮他爬上通往水晶宫（Crystal Palace）的长坡。十分钟后，摩托车捏下离合，悄没声地滑下马尔科姆路的坡道，轻轻停在53号门外。约翰慢慢跨下车。这是光辉灿烂的一天。此刻天还没擦黑。八月里一个炽日炎炎的白昼行将收梢，再没有比这傍晚将临的下午更美好的时光了。这条平日里叫人提不起劲的小街，在大亭阁酒店流放三周归来的游子眼里，简直俨然天堂。太阳开始西沉的地方，天边正洇着一抹红。约翰一面四下环顾，一面在口袋里摸门钥匙，嘴角噙着笑。他把钥匙插进锁孔时在笑，走进家门时也还在笑。
 近来，马布尔先生总盼着他的星期六下午。在办公室里懒懒挨过一个上午，在城里慢悠悠用过午餐，他便可以避过人流，安安静静地回家。而家里——这一回，冒一冒邻居们警惕眼目的风险是值得的，何况她照例在他回宅之前先到，邻居们尽可以当作她是来走动走动：捎点采买的什物，或是来看看宅里是否安好——会有科林斯夫人、玛格丽特等着他；他如今唤她丽塔（Rita）。整个下午连整个晚上都在他们面前铺展着。天黑透之前她不会走。那将是美妙的一天。吃吧，喝吧，快活吧，因为明天你就得死。马布尔先生吃着，而且千真万确地喝着，也快活着——倘若“快活”二字也当得起他那种噩梦般狂乱放纵的心境的话。而这放纵之所以可能，只因他人在马尔科姆路53号，能够确证一时半刻还没有横死的危险。
 
@@ -1892,8 +1900,7 @@ It could not last. Not even the Giant Twin, ever loyal, could hold on those glas
 太阳隐进屋舍后面，血红斑驳的暮色漫上天际，可天气依旧闷热得叫人窒息。从约翰脸颊边呼啸而过的风，简直像从鼓风炉里直喷出来的一般。它掠过他的脸颊，扯他的头发，把他的肺灌得快要胀裂，却带不来一丝宽解。油门越开越大，“巨人双生”此刻在路上一路狂飙，仿佛那条条道路都是赛道。约翰不知道自己往哪儿去，也不在乎。他要的是空气，空气，更多的空气。他稳稳坐进鞍座深处，任凭那场他自己掀起的旋风用千万根手指撕扯着他。可即便如此，一想起那风信子气味的恶臭，他仍不寒而栗。油门已开到顶，他们贴着锐角呼啸着掠过一个个弯道，碾起一阵飞沙走石。空气，更多的空气！约翰的手摸向那根不许碰的拉杆，废气绕开消音口如雷般轰出，“巨人双生”向前窜得愈发快了。
 这势头撑不了多久。哪怕是永远忠诚的“巨人双生”，以那样的速度驶在镜面似的路面上，也抓附不住。最后一个弯道过后，轮胎便在那道几乎察觉不出的路拱上失了抓力。“巨人双生”疯狂地腾跃，横贯路面，冲过人行道。一堵无情的砖墙迎候着他们，等来的是天崩地裂的一声巨响。
 
-## XI
-
+## XI / XI
 ===Original===
 There was misery, misery undisguised and rampant, at 53 Malcolm Road. There were only two people living there now. Winnie had gone back to school, glad to escape from her mother’s helpless unhappiness and her father’s brooding gloom. But Mr. Marble and Mrs. Marble were there all the time. The blow of Mr. Marble’s dismissal from the new firm had fallen almost at once. He did not mind. He did not need the money, and it was such a terrible trouble to have to go up to the office every day. Unhappiness or no unhappiness, he preferred being at home, with his eye on the backyard and his pet books on crime and medical jurisprudence round him, to hanging about at the office all day, worrying about what was happening at home. And the sombre life of sitting solitary at home began to have a hideous fascination for him. There was no effort about it, no call for original thought or talent, and absence of effort was grateful to a man who habitually drank more than he should do, and whose mind was continually wandering down dark avenues, often traversed but always new. His wife was a nobody now, a phantom less real than the squint-eyed hangman that so often came tapping him on the shoulder; she was a soft-footed ghost that wandered about the house, coping ineffectually with the work that awaited her, and usually weeping, but so quietly that it did not disturb him. Sometimes Mrs. Marble wept at the memory of her dead son; sometimes she wept because her back hurt her. But she wept at other times, too, and she did not know why she did; actually she was weeping because her husband had ceased to love her. Very grey, very frail and very, very unhappy was Mrs. Marble at this time.
 It was a strange, mad life that the two of them led nowadays. There was money in plenty, and very little use for it. The walls of the sitting-room were by now completely lined with Mr. Marble’s collection of books on crime; all the other rooms were crowded with massive and incredibly costly furniture, whose elaborate carvings were a source of woe to Mrs. Marble when she came to dust them. The tradespeople had left off calling, nearly all of them, and all the shopping was done by Mrs. Marble in hurried little excursions to the poverty-stricken shops near. There was money for servants, money for expensive and delightful foods, money for comfortable and manageable furniture. But no servant ever entered 53 Malcolm Road; the elaborate furniture was Mrs. Marble’s most weary burden, and for food they began to depend more and more upon ready cooked food bought as each meal came round in turn to augment the neglected store of the empty larder. Mrs. Marble had begun to neglect her duty of housekeeping long ago. But she had only begun to show incapacity of this order since John’s death.
@@ -1925,18 +1932,20 @@ Round the room went Mrs. Marble. She gazed for a space out of the window throug
 
 > “Death is practically instantaneous. The patient utters a loud cry and falls heavily. There may be some foam at the lips, and after death the body often retains the appearance of life, the cheeks being red and the expression unaltered.”
 ===Chinese===
+
 正是经由科林斯夫人之手，她才摸到了所寻之物的头一条线索。那天傍晚，科林斯夫人照她惯常的老样子来串门，而马布尔先生恰好比平日清醒那么一丁点。于是那顿晚饭便在起居室里用的，夜宵——一顿七拼八凑的便饭，十足是马布尔太太的手笔——也摆在了那里。到科林斯夫人该动身告辞的时分，出人意料，马布尔先生竟慢吞吞站起身来，打算送她回家。马布尔太太没有反对；*那*还不是她此刻发愁的事——暂时还不是。中间耽搁了一小会儿，马布尔先生正把两只脚往靴子里塞——一双软塌塌的脚，整整一个星期除了绒毯拖鞋，再没受过更大的拘束——随后两人便一道出去了。马布尔太太留在起居室里。一旦独处，她那老毛病似的坐立不安又冒了上来。她开始在屋里团团转，摸一摸，翻一翻，放回原处。她在找一样什么东西，说不上具体是什么，就是一样什么东西。其实她要找的，是她那道难题的答案。
 马布尔太太绕着屋子打转。她对着窗外怔怔望了片刻——她丈夫成天死死盯着的正是这扇窗——可外头夜色已浓，除了自己的影子，什么也望不见。她拿起壁炉台上一两件摆设，又原样放了回去。她的手指顺着书架上一排书的书脊缓缓划过去。这些书提不起她的兴致。随后她走到丈夫椅子扶手上搁着的那本书跟前，那是他白天有一搭没一搭翻着的书。马布尔太太把它拿起来，让书页从指间哗哗掠过。这不是一本有趣的书。她连那书名——某位什么人写的*《法医学手册》*——是什么意思都看不懂。可是翻到一处，书页自行摊开了，摊开的那两页翻得起了毛边，可见比起书中其余部分，这一段下的功夫要多得多。那是“毒物”一章，段落的小标题是“氰化物——氰化钾、氰化钠”。读到这里，马布尔太太的眉心蹙起一道细纹。她的思绪回到好几个月前的那个早晨，梅德兰戏剧性登门之后的那个早晨。不错，正是她在威尔的架子上见到过的那个药瓶，标签上写的正是这个名字。氰化钾。她接着往下读，看这本书就这个问题还说些什么。
 
-> “死亡几乎在一瞬间发生。患者发出一声大叫，沉重栽倒。唇间可能有些泡沫，死后尸体往往仍带着生时的模样，双颊发红，表情如故。”
+> “死亡几乎是顷刻间的事。中毒者发出一声高叫，沉沉栽倒。唇边可能涌起一些泡沫，死后尸身往往还保留着生前的模样：双颊红润，神情如故。”
 
 ===Original===
 The wrinkle between Annie Marble’s brows was deeper now, and her breath was coming faster. She could remember what she had heard when she was half asleep the night of Medland’s coming. She had heard Will come up to the bathroom where his chemicals were kept, and she had heard him go down again. Then she had heard that loud cry.
 In her next deduction her memory was at fault, but it was a fault that, curiously enough, confirmed her suspicions. Annie thought she remembered hearing a heavy fall at the same time as that loud cry. Of course she had not done so; young Medland had been sitting in a chair at the time when Marble said “Drink up,” but Annie was not to know that. Influenced by what she had read, Annie was quite certain that she had heard that heavy fall. Now she knew what it was she had heard dragged through the passage down the stairs to the kitchen. And she guessed whither it had been taken from the kitchen. She knew why Will spent all his time watching through the window to see that the garden was not interfered with. The problem with which she had been wrestling for weeks was solved. She felt suddenly weak, and she sank into the chair. All her other memories, crowding up now unsummoned, confirmed her solution. She could remember how there was suddenly more money at their disposal, and how Will had comported himself the next morning. She was sure of it all.
 As she lay back in the chair, weak and wretched, she was startled to hear her husband’s key in the door. She made a spasmodic effort to hide what she was doing, but she was too weak to achieve anything. Her husband entered the sitting-room while she still held the book open in her hand. Her thumb was between the pages, at the point where there was that interesting description of the effects of potassium cyanide.
 ===Chinese===
+
 此刻，安妮·马布尔眉心的那道纹更深了，呼吸也急促起来。她还记得梅德兰来的那天夜里，自己半睡半醒之间听见的动静。她听见威尔上楼到浴室去——他的那些化学药剂便收在那里——又听见他下楼。然后，她听见了那声大叫。
-接下来的一步推断，她的记忆出了岔子，可说来也怪，这岔子偏偏坐实了她的怀疑。安妮自以为记得，就在那声大叫的同时，还听见了一记沉重的倒地声。她当然不曾听见；马布尔说“快把它喝了”的时候，小梅德兰还坐在椅子上呢，可安妮无从知道这一点。受了方才读到的文字的影响，安妮千真万确地认定自己听见过那记沉重的倒地声。如今她知道了，那天夜里被拖着走过走廊、拖下楼梯、拖进厨房的是什么。她也猜得到，那东西后来从厨房被弄到了哪里。她明白威尔为什么成天守在窗前，寸步不让地盯着那座花园。折磨了她好几个星期的难题，解开了。她只觉浑身骤然一软，跌坐进椅子里。其余的记忆此刻不召自来，纷纷涌上心头，桩桩件件都印证了她的答案。她记得家里怎么忽然多出了许多可供花销的钱，也记得威尔第二天早晨是怎样的言谈举止。这一切，她都确信不疑。
+接下来的一步推断，她的记忆出了岔子，可说来也怪，这岔子偏偏坐实了她的怀疑。安妮自以为记得，就在那声大叫的同时，还听见了一记沉重的倒地声。她当然不曾听见；马布尔说“喝吧”的时候，小梅德兰还坐在椅子上呢，可安妮无从知道这一点。受了方才读到的文字的影响，安妮千真万确地认定自己听见过那记沉重的倒地声。如今她知道了，那天夜里被拖着走过走廊、拖下楼梯、拖进厨房的是什么。她也猜得到，那东西后来从厨房被弄到了哪里。她明白威尔为什么成天守在窗前，寸步不让地盯着那座花园。折磨了她好几个星期的难题，解开了。她只觉浑身骤然一软，跌坐进椅子里。其余的记忆此刻不召自来，纷纷涌上心头，桩桩件件都印证了她的答案。她记得家里怎么忽然多出了许多可供花销的钱，也记得威尔第二天早晨是怎样的言谈举止。这一切，她都确信不疑。
 她虚弱而凄惶地瘫在椅子里，冷不丁听见丈夫的钥匙捅进门锁，吓了一跳。她手脚痉挛似的忙乱了一阵，想把手里的事遮掩过去，无奈浑身乏力，什么也没做成。丈夫走进起居室时，她手里还摊开着那本书。拇指夹在书页之间，正夹在那段关于氰化钾毒效的有趣描述上。
 
 ===Original===
@@ -1950,8 +1959,7 @@ Annie gave a little, inarticulate cry. The book fell to the ground from her hand
 两人谁也没做声；在那剑拔弩张的一刻，谁也说不出声来。两人对望着，姿势出奇地相像：她一手掩着胸口，心慌意乱、泪眼汪汪地窥觑着他；他也一手按在心口上。近来他倒不大留意那颗心爱这么狂跳乱撞的毛病，此刻它又结结实实给了他一番领教。那颗心在胸腔里擂鼓般轰响，抽走了他浑身的力气，逼得他不得不抓住一把椅背，才勉强撑得住身子。
 安妮发出一声细微的、含混不清的喊叫。书从她手里跌落在地，随后她抽抽噎噎地逃出了房间，再没有迎上他的目光。
 
-## XII
-
+## XII / XII
 ===Original===
 There is no solitude like that which one can find in a London suburb. It is desolate, appalling. The weeks that passed now found the Marbles lost in this solitude, and over them, like a constant menace, hung the unvoiced menace of a secret shared. The days they spent together in the tawdry rooms downstairs; the nights they spent together in the vast gilt bed in the front bedroom, but for all that they were each of them lonely and frightened. The weight of their secret prevented all conversation save that about the necessary commonplaces of housekeeping, and even this they restricted self-consciously to the uttermost minimum. They did not exchange a dozen words a day; they said nothing, did nothing; they thought about nothing save the one dreadful thing about which they dared not speak. The solitude of the suburbs which they experienced was theirs from choice; they had cut themselves off voluntarily from their neighbours, and the neighbours in turn withdrew from them, sneering to each other about Mrs. Marble’s unhappy new clothes and the gorgeous furniture that they could see through the lower windows at Number 53. But this isolation was hardly new and was easily borne; it was far otherwise with the spiritual separation that encompassed them each individually.
 They were living together alone in the tiny house; they were in each other’s society from choice﻿—they each soon found that they could not bear to have the other for long out of their sight﻿—but not once in weeks did their eyes meet. And never, never did they make any comment on their isolation.
@@ -2020,9 +2028,10 @@ Winnie sniffed.
 “No right,” she said, “when you’ve given me cold ham three times and pressed beef once in two days? Do you know tomorrow’s Christmas, and I don’t believe you’ve done anything yet towards it? And look at your clothes! It’s worse than the last time I came home. I’m sure that before I went back to school I left you all nicely rigged out. You had such a nice costumes, and﻿—and﻿—” This was a false step, for neither Winnie nor her mother was yet able to bear a reference to poor dead John, for whom Mrs. Marble had bought mourning with Winnie’s help last holiday.
 “Be quiet, do,” said Mrs. Marble, with tears in her eyes.
 ===Chinese===
+
 “这你不用管，”她说。“这是*我*的事，这是*我*的家，你无权过问。”
 温妮嗤了一声。
-“无权过问，”她说，“两天里你就给我吃了三顿冷火腿、一顿压制牛肉？你知道不知道，明天就是圣诞节了，我看你到如今什么都还没操办呢？再瞧瞧你这身衣裳！比我上回回家时还要糟。我敢说，我回学校之前，把你们个个都打扮得漂漂亮亮的。你们那时有那么好的衣裳，还有——还有——”这话可说岔了：一提起可怜的、死去的约翰（John），温妮和母亲如今都还承受不住——上个假期，马布尔太太还在温妮的参谋下为他置办过丧服呢。
+“无权过问，”她说，“两天里你就给我吃了三顿冷火腿、一顿压制牛肉？你知道不知道，明天就是圣诞节了，我看你到如今什么都还没操办呢？再瞧瞧你这身衣裳！比我上回回家时还要糟。我敢说，我回学校之前，把你从头到脚打扮得漂漂亮亮的。你那时有那么好的衣裳，还有——还有——”这话可说岔了：一提起可怜的、死去的约翰（John），温妮和母亲如今都还承受不住——上个假期，马布尔太太还在温妮的参谋下为他置办过丧服呢。
 “别说了，好不好，”马布尔太太说，眼里含着泪水。
 
 ===Original===
@@ -2083,9 +2092,9 @@ After all, Mr. Marble’s income was nearly twelve hundred a year; of that Winn
 到这时，无论马布尔先生还是马布尔太太，都不为她的离去惋惜了。她惹出的动荡毕竟太多了。于是他们以一种达观的态度同她道了别。马布尔先生又交出了一张支票——几分是纯粹的谢恩献礼，几分是因为温妮把这事视作理所当然，甚至还有几分旧日自豪的微光在闪：他的女儿竟要去一户人家做客留宿，而那户人家的整个地址，不过是一个宅名加一个郡名。生活于他们早已变得如此离奇而不真实，以致放任一个十六岁的女孩、拎着装了将近一百英镑的手提包、去素不相识的人家小住，他们竟看不出半点不寻常。
 说到底，马布尔先生的年收入将近一千二百英镑；其中温妮的学费一项就将近三百，剩下的九百，他连四分之一也花不掉。一个每年手握五百英镑却寻不出用途的男人，是不会为区区几百英镑操心的——尤其当他还把醒着的每一分钟，都浸泡在对绞刑的恐惧里的时候。
 
-## XIII
-
-===Original===The peace that had been so rudely disturbed was only with difficulty regained. The Marbles found it hard to settle down once more into the old groove. And no sooner had they begun to do so than another interruption to their peace﻿—if their panic-stricken existence can be so called﻿—occurred, this time at the hands of a more dangerous person, Madame Collins.
+## XIII / XIII
+===Original===
+The peace that had been so rudely disturbed was only with difficulty regained. The Marbles found it hard to settle down once more into the old groove. And no sooner had they begun to do so than another interruption to their peace﻿—if their panic-stricken existence can be so called﻿—occurred, this time at the hands of a more dangerous person, Madame Collins.
 
 She had come to the limit of her patience. Nearly six months had elapsed since she had paid into her account a little roll of banknotes which might have been traced, had anyone taken the trouble, to Mr. Marble. After that last terrible occurrence, when that silly boy John had met with the motorcycling accident, she had indeed been content to wait a while, until matters should be quieter again, but this wait was too long altogether. Dressmaking in a back street in Dulwich with an automaton of a husband began to annoy her exceedingly. Anything was better than that, she decided. Even at Christmas time she had meditated action, but Winnie had been there when she called, and Winnie had looked her up and down with cool insolence and even Marguerite Collins had been abashed﻿—or, rather, had decided that it would be better if Winnie were not her enemy. She bided her time awaiting a more favourable moment.
 
@@ -2102,7 +2111,8 @@ Marguerite Collins was determined to have no nonsense. As the door opened she st
 
 玛格丽特·科林斯打定主意，容不得半点含糊。门一开她就跨了进来，不等马布尔把门重新带上，人已经穿进客厅，坐下了。马布尔走到她跟前站定，一脸疲惫，一脸木然。眼见得要出乱子了，而马布尔先生实在没有应付乱子的心气。
 
-===Original===“Well, what is it?” asked Marble.
+===Original===
+“Well, what is it?” asked Marble.
 
 Marguerite did not answer at once. She threw back the fur from round her neck and drew off her gloves with slow, deliberate movements. With a gesture she made much of her round, white throat and her plump hands. Six months ago this alone would have stirred Marble into action, but now it left him unmoved. Those six months had been spent in sluggish over-drinking and in frothy anxiety. Besides, he had had his will of her, and Marguerite was not of the type to revive dead passion. All this Marguerite realized as she watched, keenly but covertly, his unshaved face and the expressionless blue eyes. It was as she feared. Well, it would have to be pure business, then, without the frail disguise of anything else.
 
@@ -2119,7 +2129,8 @@ Marguerite did not answer at once. She threw back the fur from round her neck an
 
 “不高兴。”马布尔说，懒得讲什么客套。说实在的，除了外面那个阴沉沉的后院泥土底下埋着的东西，他很快就要想不动任何别的事情了。
 
-===Original===But the monosyllable roused Madame Collins to fury. It hurt, the more so as she had realized it previously.
+===Original===
+But the monosyllable roused Madame Collins to fury. It hurt, the more so as she had realized it previously.
 
 “You are not polite,” she said, a faint flush appearing on her soft﻿—over-soft﻿—cheeks.
 
@@ -2140,7 +2151,8 @@ Marguerite did not answer at once. She threw back the fur from round her neck an
 
 “不记得。”马布尔说。
 
-===Original===“No, no, no! Have you nothing else to say to me except ‘no’?”
+===Original===
+“No, no, no! Have you nothing else to say to me except ‘no’?”
 
 “No,” said Marble. He could hardly be said to be intentionally rude; but a man whose mind chooses that particular moment to run off on its favourite track towards arrest and execution is in no fit state to argue any point whatever with a hot-tempered woman﻿—especially when he is in the wrong.
 
@@ -2161,7 +2173,8 @@ She spoke calmly, and she allowed just as much of the old sweetness to creep int
 
 “你听着，威尔（Will）。我有难处了。天大的难处。我丈夫——你知道他那个人，我对你讲过的，啊，讲了不知多少回——他简直叫人忍无可忍。我恨他。如今我想——他也恨我了。我必须离开他。我必须走。我要回诺曼底（Normandy）去，回鲁昂（Rouen）去。可我必须有钱。他一个子儿也没有。我也没有。威尔，亲爱的——”
 
-===Original===Marble made one of the greatest mistakes of his life when he said “no” for the fifth time that morning. The flush on Marguerite’s cheeks became deeper; she was scarlet with indignation. It is doubtful why Marble should have said it; a single one of those unspent hundreds from his annual income would have ended the matter for the time. But the refusal slipped out of his mouth before he was aware of it; he was only trying to temporize. City caution told him that this was blackmail, and that it is fatal to yield to a blackmailer; he also realized at the back of his mind that he most certainly had not in the house at that moment enough ready money to satisfy her, and he was not going to give her a cheque﻿—not he. So he said “no” really meaning “yes,” and had he not been so dull-witted that morning he would have bitten his tongue out rather than have said it.
+===Original===
+Marble made one of the greatest mistakes of his life when he said “no” for the fifth time that morning. The flush on Marguerite’s cheeks became deeper; she was scarlet with indignation. It is doubtful why Marble should have said it; a single one of those unspent hundreds from his annual income would have ended the matter for the time. But the refusal slipped out of his mouth before he was aware of it; he was only trying to temporize. City caution told him that this was blackmail, and that it is fatal to yield to a blackmailer; he also realized at the back of his mind that he most certainly had not in the house at that moment enough ready money to satisfy her, and he was not going to give her a cheque﻿—not he. So he said “no” really meaning “yes,” and had he not been so dull-witted that morning he would have bitten his tongue out rather than have said it.
 
 Marguerite condescended to use a threat or two.
 
@@ -2170,7 +2183,8 @@ Marguerite condescended to use a threat or two.
 Marble’s face had turned from pale to flushed and back again to pallor.
 
 ===Chinese===
-那天上午，马布尔第五次说出那个“不”字，铸成了他一生中最重大的错误之一。玛格丽特脸颊上的红晕加深了，她气得满脸通红。为什么马布尔偏要说这个“不”字，实在说不清；他年收入里还没动用的那几百英镑，只消随手拿出一张，就足以把眼下这桩事暂时了结。可是拒绝的话没等他省悟便溜出了口——他本只想拖延周旋。伦敦金融城（the City）式的谨慎告诫他：这是敲诈，而对敲诈者让步是致命的；他心底还明白，此刻家里断然凑不出够打发她的现钱，而支票他是决计不给的——他才不给呢。于是他嘴上说“不”，心里想的其实是“行”，倘若那天上午他不是那么昏聩，他宁可把舌头咬下来，也决不说出那个字。
+
+那天上午，马布尔第五次说出那个“不”字，铸成了他一生中最重大的错误之一。玛格丽特脸颊上的红晕加深了，她气得满脸通红。为什么马布尔偏要说这个“不”字，实在说不清；他年收入里还没动用的那几百英镑，只消随手拿出一百，就足以把眼下这桩事暂时了结。可是拒绝的话没等他省悟便溜出了口——他本只想拖延周旋。伦敦金融城（the City）式的谨慎告诫他：这是敲诈，而对敲诈者让步是致命的；他心底还明白，此刻家里断然凑不出够打发她的现钱，而支票他是决计不给的——他才不给呢。于是他嘴上说“不”，心里想的其实是“行”，倘若那天上午他不是那么昏聩，他宁可把舌头咬下来，也决不说出那个字。
 
 玛格丽特屈尊施展出那么一两句威胁。
 
@@ -2178,7 +2192,8 @@ Marble’s face had turned from pale to flushed and back again to pallor.
 
 马布尔的脸由白转红，又由红转回惨白。
 
-===Original===The stab had gone home. Anything rather than let Annie know. Annie held the key of his life in her hand; she had guessed his secret, he was sure of it. The knowledge had troubled him little up to the moment. She had been a cipher in his life for so long that he had hardly cared, save that it had made it uncomfortable to meet her eyes. But if Annie were to know of this! His drink-dazed mind realized for the first time how desperately necessary it was that Annie should be kept in a good humour. The terror in his breast made him lose control over himself.
+===Original===
+The stab had gone home. Anything rather than let Annie know. Annie held the key of his life in her hand; she had guessed his secret, he was sure of it. The knowledge had troubled him little up to the moment. She had been a cipher in his life for so long that he had hardly cared, save that it had made it uncomfortable to meet her eyes. But if Annie were to know of this! His drink-dazed mind realized for the first time how desperately necessary it was that Annie should be kept in a good humour. The terror in his breast made him lose control over himself.
 
 “All right, I’ll pay you,” he said. “How much is it?”
 
@@ -2199,7 +2214,8 @@ He had cut the ground from under his feet. He had shown her which was the best c
 
 “我——我可拿不出这么多！”
 
-===Original===The surprise in Mr. Marble’s voice was obvious and genuine; but Marguerite was quick-witted enough to see that he really could afford the huge sum.
+===Original===
+The surprise in Mr. Marble’s voice was obvious and genuine; but Marguerite was quick-witted enough to see that he really could afford the huge sum.
 
 “Three hundred pounds,” she said again.
 
@@ -2220,7 +2236,8 @@ Marble went over to the gilt bureau and wrote out the cheque.
 
 马布尔走到那架镀金写字台跟前，把支票开了出来。
 
-===Original===She was just re-clasping her handbag when they heard Annie Marble’s key in the door. When she entered the room Marble was the one that was obviously discomposed. She herself was honey-sweet as usual, calm and self-possessed.
+===Original===
+She was just re-clasping her handbag when they heard Annie Marble’s key in the door. When she entered the room Marble was the one that was obviously discomposed. She herself was honey-sweet as usual, calm and self-possessed.
 
 “I have come to say goodbye,” she said. “Tomorrow I go to France.”
 
@@ -2241,7 +2258,8 @@ With that she was gone. It was rather a pity that Mr. Marble should have been s
 
 说完这话她就走了。只是马布尔先生那副巴不得她快走的焦急未免太露骨，不能不说是一桩憾事。可不是么，她自己才急着离开这所房子呢，好赶紧抢在马布尔止付之前把那张支票兑成现钱——倘若他碰巧缓过劲儿来、真会去止付的话——不过她自己的这份急切，倒是一点儿也没有外露。当时马布尔太太确实没有留意丈夫的紧张，可是这一类小事，正如时间已经证明的那样，自有法子留在马布尔太太的记忆里，专挑不凑巧的当口重新浮上来。
 
-===Original===After Madame Collins’ departure Mr. Marble eyed his wife anxiously. He had realized now that she was a person of immense importance to his affairs, and, what was more, that she was, after all, someone who might, should it so happen, act independently. He had grown so used all his life to regarding her as the very reverse of a free agent, as obedient to himself almost as one of his own limbs, that the reflection that she might not be so startled him. There was only one thing, Marble knew, that would make her break out contrary to his wishes, but that was the least accountable of all factors. If Annie got to know that he had been unfaithful to her; if she had it forced home upon her that his love for her﻿—if ever it had existed; and it had in her imagination, which was all that mattered﻿—was dead, then she would be capable of doing the most unexpected things. She would not deliberately betray him﻿—not even terror-maddened Marble thought that﻿—but she might in her consternation allow something to escape her that would set in action that swarm of rumours and the resultant investigation that Mr. Marble so dreaded. It was of the first importance that she should continue to think he loved her. And the fact that he endowed this circumstance with its full importance was directly due to Madame Collins. At the moment he felt almost grateful to the latter for showing him this. But he eyed his wife anxiously, for all that. It was an added complication, and the burden of his troubles was already almost more than he could bear.
+===Original===
+After Madame Collins’ departure Mr. Marble eyed his wife anxiously. He had realized now that she was a person of immense importance to his affairs, and, what was more, that she was, after all, someone who might, should it so happen, act independently. He had grown so used all his life to regarding her as the very reverse of a free agent, as obedient to himself almost as one of his own limbs, that the reflection that she might not be so startled him. There was only one thing, Marble knew, that would make her break out contrary to his wishes, but that was the least accountable of all factors. If Annie got to know that he had been unfaithful to her; if she had it forced home upon her that his love for her﻿—if ever it had existed; and it had in her imagination, which was all that mattered﻿—was dead, then she would be capable of doing the most unexpected things. She would not deliberately betray him﻿—not even terror-maddened Marble thought that﻿—but she might in her consternation allow something to escape her that would set in action that swarm of rumours and the resultant investigation that Mr. Marble so dreaded. It was of the first importance that she should continue to think he loved her. And the fact that he endowed this circumstance with its full importance was directly due to Madame Collins. At the moment he felt almost grateful to the latter for showing him this. But he eyed his wife anxiously, for all that. It was an added complication, and the burden of his troubles was already almost more than he could bear.
 
 And yet perhaps, although Mr. Marble did not appreciate it, this new complication was for the time at least a blessing in disguise. It took Mr. Marble’s mind off the main point of his troubles, and that was more than anything else had done during the last year. The situation reacted upon him in such a way that for twenty-four hours Mr. Marble hardly drank any whisky at all.
 
@@ -2258,7 +2276,8 @@ He made no progress in his own estimation, that is to say. Thirty-six hours afte
 
 这是说，照他自己的估量，他没有进展。打定这个主意之后三十六个小时，马布尔先生在妻子面前仍旧感到近乎羞怯、近乎窘迫。可马布尔太太已经察觉出些什么了。首先，当然，她察觉出他没有喝醉。这是明摆着的。这份节制，一半出于有意，一半出于本能，全仗着马布尔先生心里明白：脑子最好保持清醒，在妻子眼里也要显得尽量有魅力。可还有一半是因为，心里挂着这个新难题，马布尔先生腾不出工夫去想别的烦恼，自然也就用不着拿酒把心思灌麻了。
 
-===Original===But Mrs. Marble noticed more than his soberness. She caught him repeatedly looking at her with an anxious air﻿—the same manner as a courting lover might display. And he made one or two tentative attempts at conversation with her too. Seeing that he had said nothing to her for months save the one or two words that had to be said this was an enormous difference. He looked at her, he spoke to her, with a shyness that set her fluttering, and more than once he opened his mouth as though to say something to her and then held back at the last minute, obviously embarrassed. Mrs. Marble felt strangely pleased. After all, dear Will was her whole life, especially now that John was no longer with her, and, secret or no secret, this new wooing in this strange shy fashion was grateful to her and gave her a warm, comforted, feeling.
+===Original===
+But Mrs. Marble noticed more than his soberness. She caught him repeatedly looking at her with an anxious air﻿—the same manner as a courting lover might display. And he made one or two tentative attempts at conversation with her too. Seeing that he had said nothing to her for months save the one or two words that had to be said this was an enormous difference. He looked at her, he spoke to her, with a shyness that set her fluttering, and more than once he opened his mouth as though to say something to her and then held back at the last minute, obviously embarrassed. Mrs. Marble felt strangely pleased. After all, dear Will was her whole life, especially now that John was no longer with her, and, secret or no secret, this new wooing in this strange shy fashion was grateful to her and gave her a warm, comforted, feeling.
 
 It was the evening after Madame Collins’ visit that it really began over again. They were sitting together in the back room, trying to talk, when Collins himself called. Mrs. Marble brought him in. He was a frail, pale, fair man, and he looked white and fagged. He sat down on the chair offered him with a sigh.
 
@@ -2275,7 +2294,8 @@ It was the evening after Madame Collins’ visit that it really began over again
 
 “怎么，玛格丽特？嗐，是啊，她昨天来过这儿。她说她正要去度假。她说她要去的是哪儿来着，威尔？”
 
-===Original===“Normandy, of course,” said Marble. He wanted to appear to know as little as possible about the business.
+===Original===
+“Normandy, of course,” said Marble. He wanted to appear to know as little as possible about the business.
 
 “I thought as much,” sighed Collins.
 
@@ -2296,7 +2316,8 @@ Neither of the Marbles spoke, and after a moment Collins went on:
 
 “可她没说她要上哪儿去吗？”这天晚上马布尔太太的话兴怎么也按不住，全是让丈夫的殷勤给抬起来的。
 
-===Original===“No. I didn’t know that she was going. She took good care of that. She has taken everything with her.”
+===Original===
+“No. I didn’t know that she was going. She took good care of that. She has taken everything with her.”
 
 “Everything?” Mrs. Marble did not understand.
 
@@ -2317,7 +2338,8 @@ The Marbles felt the uselessness of trying to console him. No word was said for 
 
 “对不起，打扰你们了。”他有气无力地说，“可是我——我就是想知道。”接着，心头一阵冲动，他又添上一句：“自己的妻子，倒要来问旁人，这滋味真不是人受的。可是——我本不想让她走的。我不想让她走啊。”
 
-===Original===He almost broke down, but turned away and began to stumble to the door. Marble followed him. Halfheartedly, but in a man-of-the-world tone, he offered his help.
+===Original===
+He almost broke down, but turned away and began to stumble to the door. Marble followed him. Halfheartedly, but in a man-of-the-world tone, he offered his help.
 
 “If there’s anything I can do, Collins﻿—”
 
@@ -2338,7 +2360,8 @@ The Marbles felt the uselessness of trying to console him. No word was said for 
 
 “不，我用不着钱。要用钱的是她。”
 
-===Original===Collins was feeling his way blindly, weakly, down the passage. His shoulders drooped. Clearly he was quite broken down by the desertion of his wife﻿—much more than Marble had expected. It became obvious that Marguerite’s tales of their unhappiness together had been one-sided.
+===Original===
+Collins was feeling his way blindly, weakly, down the passage. His shoulders drooped. Clearly he was quite broken down by the desertion of his wife﻿—much more than Marble had expected. It became obvious that Marguerite’s tales of their unhappiness together had been one-sided.
 
 “Well, if there *is* anything I can do﻿—” said Marble again.
 
@@ -2359,7 +2382,8 @@ Marble nodded.
 
 马布尔点了点头。
 
-===Original===“And what a hateful woman she must be!” she went on. “I thought the first time I saw her that she was﻿—well, you know, like that.”
+===Original===
+“And what a hateful woman she must be!” she went on. “I thought the first time I saw her that she was﻿—well, you know, like that.”
 
 Mrs. Marble had not thought anything of the kind; but she thought she did, after the event.
 
@@ -2376,7 +2400,8 @@ Mrs. Marble had not thought anything of the kind; but she thought she did, afte
 
 “他从前一定爱她爱得很深。可怜的人！如今她走了，把他孤零零一个人撂下了。蛇蝎心肠的女人！”
 
-===Original===The tears were even more imminent in her eyes now, as she stood by him, and there was a strange surge of emotion in her breast. Marble looked at her queerly. Both their hearts were throbbing tumultuously.
+===Original===
+The tears were even more imminent in her eyes now, as she stood by him, and there was a strange surge of emotion in her breast. Marble looked at her queerly. Both their hearts were throbbing tumultuously.
 
 “You wouldn’t do a thing like that, would you?” said Marble, his hands playing with her sleeves.
 
@@ -2397,8 +2422,7 @@ There was no more need for words. But as Marble kissed her﻿—her cheeks were 
 
 再不需要更多的话了。可是当马布尔吻她的时候——这时她的脸颊也已经被泪水打湿了——他心里却泛起一种古怪的、负罪般的滋味。然而这个吻是出自真心的，实实在在的真心。也许当年犹大（Judas）也曾有过同样的滋味。
 
-## XIV
-
+## XIV / XIV
 ===Original===
 And so, incredible as it might seem, sunshine had come again for a space to 53 Malcolm Road. The black pall of terror was lifted, and Annie Marble actually went singing in her high, cracked voice up and down the stairs as she did her housework. Not one word had passed between them concerning the shade of terrible danger that brooded over them, but now that each knew, and had shown that they could bear with the knowledge, the shade did not seem so black. It was a trouble shared, and a trouble shared *voluntarily* is a trouble robbed of half its weight.
 Singing, Annie Marble went up and down the stairs. Marble, sitting downstairs, could hear her thin voice and her light step. For the present the voice did not call up a scowl to his brow; nor did the step seem too stealthy to be tolerated, as once it did. Whisky had lost its savour for the time being; there was no pressing need for it to dull his mind. Most of the time Marble’s mouth was twisted with a queer smile﻿—and he had not smiled for months﻿—as he thought of the difference his taking notice of his wife had made. He was glad of it, too, and now he could not think of his wife without that smile. He felt glad and comforted as he thought of her. Her present high spirits might be pathetic; they might even seem a trifle ridiculous, but they were, nevertheless, infectious. Within Mr. Marble’s bosom there was a fondness, almost a fatherly fondness, springing up for the woman who loved him so well.
@@ -2582,8 +2606,7 @@ It was all very stupid and silly, and afterwards it seemed as if it might have b
 马布尔太太赶到院门口时，马车已在五十码开外——再也追不上了。
 这一切真是又糊涂又荒唐，事后回想，仿佛本可以避免——其实实在是避免不了的。
 
-## XV
-
+## XV / XV
 ===Original===
 And now began the darkest period in all Annie Marble’s unhappy life, the last few weeks before its unhappy end. The shadows had massed about 53 Malcolm Road, and as they clustered round ready for the last act of the tragedy poor Annie grew more and more conscious of their presence.
 Winnie was gone; of that they could be sure now. They had waited a week in suspense; then they had begun to advertise for her. Discreet little advertisements in the personal columns of the papers﻿—“Winnie. Come back to 53. Everything forgiven. Father and Mother.” That was the most they could do. For a brief half-second while they had been debating what to do there had arisen a hint that they might call in the police, but it vanished at once like a breath of cold air, leaving them looking dumbly at each other without meeting each other’s eyes.
@@ -2604,9 +2627,10 @@ Then one morning Annie was not well. She had a headache, and she was thirsty. At
 “Will,” she said, collapsing into a chair, “I don’t feel very well.”
 That roused her husband a little, to ask what he could do, and what was the matter. It ended in Mr. Marble going forth to do the shopping, leaving her to rest. It was tacitly understood between them, before he left her, that she was to rest in the sitting-room, whence she could keep an eye through the windows.
 ===Chinese===
+
 一天早晨，安妮身上不舒服起来。她头疼，口又渴。起初她还能不把它放在心上；她想，一上午也就熬过去了，再不然到明天总会好的。于是她动手开始一天的活计，可是干到一半，就觉得非坐下歇一阵不可。歇过之后似乎松快了些，她便想索性出门把东西买了，就此把这场不适了结。她穿上外衣、戴好帽子，可刚下到楼梯，一阵晕眩兜头袭来，她只得认输。她强撑着一口气走进起居室，丈夫正隔着玻璃窗阴沉沉地往外望着。
 “威尔，”她瘫坐进椅子里，说，“我有点儿不舒服。”
-这话多少惊动了丈夫，问是怎么回事，他能帮上什么忙。到头来是马布尔先生出门采买去了，留她在家里歇着。临走之前，两人心照不宣：她就在起居室里将息，从那儿隔着窗子还能留意门外的动静。
+这话多少惊动了丈夫，问是怎么回事，他能帮上什么忙。到头来是马布尔先生出门采买去了，留她在家里歇着。临走之前，两人心照不宣：她就在起居室里将息，从那儿隔着窗子还能留意后院的动静。
 
 ===Original===
 And the next day Annie felt worse than ever. But even in her illness she found something to comfort her. Marble was a little alarmed, and he showed it in the concern he evinced about her. He asked how she was very gently, and he tried to minister to her in a clumsy man’s fashion. Poor Annie was quite fluttered and pleased, despite her sickness, by the attention he paid her. As he guided her to a chair and propped her back with cushions where it hurt, and asked what else he could do, she was almost glad she was ill. For she had refused to stay in bed. That was like her. If she could stand, she would get out of bed. And she could not only stand, but she could walk, when her dizziness permitted it. She was in a high fever, but to that she did not pay much attention. But she agreed, nevertheless, that it might perhaps be advisable that Will should do the shopping that day. He even volunteered that he should, and sallied out, shopping basket in hand, and a little list of things that were needed. He had forgotten one or two items the day before.
@@ -2738,14 +2762,14 @@ She stood hesitating for a space, holding on to the edge of the bath. She did no
 The medicine glass stood on the floor beside the bed. It was as much as she could manage to pull herself half erect and fall across the bed. She had to lie and rest again, after that. But now at last she was ready. She must make everything neat and tidy first. With fumbling fingers she drew the bedclothes round her, and set her boudoir cap straight and settled the lace at her throat. Then she leaned over the side of the bed and took the glass in her hand. There was no hesitation in her raising it to her lips. She drained it, and the glass fell from her fingers to the floor and rolled under the bed.
 But even now things went hardly for her. That cyanide had been kept in solution for over a year, slowly reacting with itself and with the atmosphere. It was not an easy death, not a quick death.
 ===Chinese===
-也不知怎么，她竟还能想得清楚。她要的下一件是钥匙。威尔的钥匙都串在一个环上，搁在梳妆台上。她只得爬过去取。然后她又朝门外爬——往浴室爬，哦，爬得那样慢——爬到架子跟前，再站起来这一下几乎超出了她的力气，可她办到了。她站着听了片刻，只为准认威尔还在楼下忙着。这会儿他要是上来撞见她在这里，那就全盘完了。可四下里静悄悄的。她隐约听得见他还在厨房里窸窸窣窣。钥匙顺顺当当一转，她开了玻璃门。架子上，正像很久以前她见过的那样，立着那只瓶子——氰化钾。她把它握进手心，摩挲着，望着它，几乎要笑出来。
+
+也不知怎么，她竟还能想得清楚。她要的下一件是钥匙。威尔的钥匙都串在一个环上，搁在梳妆台上。她只得爬过去取。然后她又朝门外爬——往浴室爬，哦，爬得那样慢——爬到架子跟前，再站起来这一下几乎超出了她的力气，可她办到了。她站着听了片刻，只为确认威尔还在楼下忙着。这会儿他要是上来撞见她在这里，那就全盘完了。可四下里静悄悄的。她隐约听得见他还在厨房里窸窸窣窣。钥匙顺顺当当一转，她开了玻璃门。架子上，正像很久以前她见过的那样，立着那只瓶子——氰化钾。她把它握进手心，摩挲着，望着它，几乎要笑出来。
 浴缸沿上立着她的一只药杯。她斟了半杯，瓶颈在杯沿上磕得格格直响，然后把瓶子放回原处。瓶子立在架上的当儿，她朝它试了试屈膝礼，又试着对它道了一声“谢谢”。随后她把柜门重新锁好，锁得整整齐齐。
 她扶着浴缸边，迟疑地站了片刻。她不想死在这儿，死在这个冰冷的地方。她宁可死在自己那张气派的大床上，死在那些缠绕攀爬的小爱神中间。爬回去是冒险，可她想，这险值得冒。唉，可这有多难啊。她顺着地板往前爬，把药杯推在身前，钥匙环从一根手指上垂下来，一路拖得叮当响。真难啊，可她终究爬到了。一路上她几乎没洒出一滴。
 药杯立在床边的地板上。她能使出的全部力气，也只够把身子半支起来、扑倒在床上。过后她又只得躺下歇息。可如今她终于万事齐备了。她得先把一切收拾得妥妥帖帖。她用哆嗦的手指把被子掩好在周身，扶正闺房小帽，理妥喉前的花边。然后她侧身探出床沿，把药杯握在手里。把它举向唇边时，她没有一丝迟疑。她一饮而尽，杯子从指间滑落，掉在地板上，滚进了床底。
 可就是到了这会儿，事情依旧不肯轻饶她。那氰化物在溶液里搁了一年多，慢慢地同它自己、同空气起了反应。这不是一场省事的死，也不是一场利落的死。
 
-## XVI
-
+## XVI / XVI
 ===Original===
 Mr. Marble had just finished his preliminary morning’s work when Dr. Atkinson’s *rat-tat-tat* came at the door.
 “How is she this morning?” asked Atkinson as they went up the stairs together.
@@ -2754,9 +2778,10 @@ They entered the room, where Annie lay in the big gilt bed, with the other gilt 
 “She’s dead!” said Atkinson, moving forward.
 Marble was there before him, standing by the bed with his hands clasped in front of him. It is impossible to say whether he was moved or not; all that he was conscious of at the moment was that his heart was thumping and thudding within him the way it always did nowadays when anything unusual happened. It beat and it beat, and his hands shook with the vibrations.
 ===Chinese===
+
 马布尔先生（Mr. Marble）刚做完清晨的例行杂务，阿特金森医生（Dr. Atkinson）的*笃笃笃*敲门声便到了门口。
 “她今天早上怎么样？”两人一同上楼时，阿特金森问道。
-“我上回陪她的时候，她好像有点蔫。不过我已有好些日子没上她屋里去了。”马布尔说。
+“我上回陪她的时候，她好像有点蔫。不过我已有好一会儿没上她屋里去了。”马布尔说。
 两人进了屋。安妮（Annie）躺在那张镀金大床里，其余的镀金家具在她四周熠熠生辉。她躺卧的姿势自自然然，脸颊上还留着一抹血色。可有什么地方不一样了——阿特金森那双训练有素的眼睛刚一落到她身上，便立刻看了出来。
 “她死了！”阿特金森说着，抢步上前。
 马布尔比他抢先一步到了床边，站在那里，双手交握在身前。他心里究竟有无触动，谁也说不清；此刻他只意识到一件事：自己的心正在胸腔里咚咚狂跳——如今但凡出了什么不寻常的事，它总要这样跳。它一下又一下地跳，他的双手也随着那阵震动抖个不停。
@@ -2782,7 +2807,8 @@ Marble took it. The note was an order to the boy to fetch a policeman, but Marbl
 So they hanged William Marble for the murder of his wife. It was a simple case. They proved that she had died of cyanide poisoning, and they proved that Marble had cyanide in his possession. Dr. Atkinson swore that Annie Marble would be quite incapable of going into the bathroom to get it for herself. Everything else pointed towards the same end. He would not have a nurse for her, but had insisted on doing everything himself, against the urgent advice of his doctor. Neighbours came flocking in, eager to swear that there had been bad blood between Marble and his wife for a long time, and that they had often heard quarrels and cries. They even found downstairs a number of books on crime, and in one book on medical jurisprudence the page where cyanide poisoning was discussed was much thumbed and dirty, through constant study. And for a motive﻿—well, they found in a drawer a letter from a woman that amply proved a motive. It was a letter that Marble knew nothing about, but no one believed him when he said so. In fact, Marble went down through history as an extraordinarily clumsy murderer.
 And Winnie inherited twelve hundred a year.
 ===Chinese===
-“这个我也要带走，”他说，“麻烦你把这张字条送给外头我车上的那个小伙计，叫他径直回家去取来，行吗？”
+
+“我还得要这个，”他说，“麻烦你把这张字条送给外头我车上的那个小伙计，叫他径直回家去取来，行吗？”
 马布尔接了过来。那张字条是吩咐小伙计去叫一名警察，可马布尔对此毫不知情。
 于是，威廉·马布尔因杀妻罪被送上了绞架。这桩案子再简单不过。他们证明她死于氰化物中毒，又证明马布尔手中持有氰化物。阿特金森医生宣誓作证，说安妮·马布尔绝不可能自己走进浴室去取那东西。其余的一切也都指向同一个结局。他不肯为妻子请看护，不顾自己医生的一再力劝，坚持事事亲自照料。邻居们蜂拥而至，争相宣誓作证，说马布尔夫妇积怨已久，他们常常听见两口子吵嚷哭喊。他们甚至在楼下搜出了好几本犯罪学的书，其中一本论法医学的书里，讲到氰化物中毒的那一页因反复研读而翻得又脏又旧。至于作案动机——喏，他们在抽屉里搜出了一封女人写来的信，动机足足有余了。那封信马布尔毫不知情，可他这么说的时候，没有一个人肯信。事实上，马布尔作为一桩凶案里笨得出奇的凶手，就此留在了历史之中。
 而温妮（Winnie）则继承了每年一千二百英镑的进项。

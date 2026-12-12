@@ -130,7 +130,7 @@ Cheyne having reluctantly taken his departure, French made inquiries as to what 
 Next Lloyd’s had been approached, as to the direction the *L’Escaut* had taken, and a reply had shortly before come in from them. It stated that up to noon on that day, the vessel had not been reported from any of their stations. But this, French realized, might not mean so much. If she had gone south down the English Channel it would have been well on to dark before she reached the Straits of Dover. In any case, had she wished to slip through unseen, she had only to keep out to the middle of the passage, when in ordinary weather she would have been invisible from either coast. On the other hand, had she gone north, she would almost naturally have kept out of sight of land. It was true that in either case she would have been likely to pass some other vessel which would have spoken her, and the fact that no news of such a recognition had come to hand seemed to indicate that she was taking some unusual course out of the track of regular shipping.
 
 ===Chinese===
-第二件，已经向劳合社（Lloyd’s）查询莱斯考号驶往哪个方向，对方不久前刚作了答复：截至当天正午，他们的各处分站都没有报告见到这艘船。不过弗伦奇明白，这也未必说明什么。她若是沿英吉利海峡南下，驶到多佛海峡时天已擦黑。况且，她真想悄悄溜过去，只消走航道正中，天气平常的日子里，两岸都望不见她。反过来，她若是北上，那也自然会离岸远远的，不叫陆地上望见。诚然，无论南下北上，她都可能遇上别的船，同对方互通名号；而这种相遇的消息一条也没传来，看来倒表明她走的是某条不寻常的路线，避开了正规航线。
+第二件，已经向劳合社（Lloyd’s）查询*莱斯考*号驶往哪个方向，对方不久前刚作了答复：截至当天正午，他们的各处分站都没有报告见到这艘船。不过弗伦奇明白，这也未必说明什么。她若是沿英吉利海峡南下，驶到多佛海峡时天已擦黑。况且，她真想悄悄溜过去，只消走航道正中，天气平常的日子里，两岸都望不见她。反过来，她若是北上，那也自然会离岸远远的，不叫陆地上望见。诚然，无论南下北上，她都可能遇上别的船，同对方互通名号；而这种相遇的消息一条也没传来，看来倒表明她走的是某条不寻常的路线，避开了正规航线。
 
 ===Original===
 French wired this information to the Antwerp police, and then, his chief being disengaged, went in and gave him a detailed account of his adventures in Belgium.
@@ -220,7 +220,7 @@ He bent over his desk, and French, realizing that the interview had come to an e
 But contrary to his expectations, the next day passed without any news of the *L’Escaut*, and the next, and many days after that. Nor could all his efforts with the tracing throw any light on that mysterious document. As time passed he began to grow more and more despondent, and the fear that he was going to make a mess of the case grew steadily stronger. In vain he laid his difficulties before his wife. For once that final source of inspiration failed him. Mrs. French did not take even one illuminating notion. When the third week had gone by, something akin to despair seized upon the Inspector. The only possibility of hope now seemed to lie in the return of Arnold Price, and French began counting the days until his arrival.
 
 ===Chinese===
-可是与他的期望相反，第二天过去了，莱斯考号毫无消息；第三天又过去，此后一连许多天也是如此。他在描图上使尽浑身解数，也没能让那份神秘文书透出半点亮光。日子一天天过去，他越来越消沉，生怕这桩案子要砸在自己手里，这恐惧也一天强似一天。他把难处摊给妻子看，也是枉然。这最后一处灵感的源头，破天荒头一回没了用场——弗伦奇太太连半点有启发的念头也没能想出来。第三个星期过完，一种近乎绝望的情绪攫住了探长。如今唯一的一点指望，似乎就落在阿诺德·普赖斯回国这件事上，弗伦奇掰着指头数他到来的日子。
+可是与他的期望相反，第二天过去了，*莱斯考*号毫无消息；第三天又过去，此后一连许多天也是如此。他在描图上使尽浑身解数，也没能让那份神秘文书透出半点亮光。日子一天天过去，他越来越消沉，生怕这桩案子要砸在自己手里，这恐惧也一天强似一天。他把难处摊给妻子看，也是枉然。这最后一处灵感的源头，破天荒头一回没了用场——弗伦奇太太连半点有启发的念头也没能想出来。第三个星期过完，一种近乎绝望的情绪攫住了探长。如今唯一的一点指望，似乎就落在阿诺德·普赖斯回国这件事上，弗伦奇掰着指头数他到来的日子。
 
 ===Original===
 One night about three weeks after his return from Belgium he settled down with a cigar after dinner, his thoughts running in their familiar groove: What were these people engaged on? Was there any way in which he could find out? Had he overlooked any evidence or any inquiries? Had he neglected any possible line of research?
@@ -376,7 +376,7 @@ The other nodded.
 “I can’t tell you much,” Price returned, “and nothing that will clear up this blessed mystery that seems to have started up. But this is my story for what it’s worth. Before the war I was on one of the Hudson and Spence boats and I had the luck to get into the R.N.R. when hostilities broke out. I stayed on in my old ship till she was torpedoed a couple of years later, then I was appointed third officer on the *Maurania*. We were on a trip from South Africa to Brest with army stores, when one day, just as we came into the English Channel, we were attacked by a U-boat. We had an 18-pounder forward, and by a stroke of luck we gave old Fritz one on the knob that did him in. The boat went down and a dozen of the crew were left swimming. We put out a boat and picked one or two of them up. The skipper was clinging on to a lifebelt, but just as we came up he let go and began to sink. I was in charge of the boat, and some fool notion came over me﻿—I think in the hurry I forgot he was a U-boat skipper﻿—but anyhow like a fool I got overboard and got hold of him. It was nothing like a dramatic rescue﻿—there was no danger to me﻿—and we were back on board inside fifteen minutes.”
 
 ===Chinese===
-“我讲不出多少东西。”普赖斯答道，“也讲不出什么能解开这个凭空冒出来的鬼谜团的东西。不过我的经历就在这里，有用没用随它去。战前我在哈德逊-斯宾斯（Hudson and Spence）商行的船上做事，开战时有幸进了皇家海军后备队（R.N.R.）。我在原来那条船上接着干，直到两年后她被鱼雷击沉，随后我被派到毛拉尼亚号上任三副。我们载着军需品从南非开往布雷斯特，有一天刚进英吉利海峡，一艘U型潜艇袭击了我们。我们舰首有一门 18 磅炮，运气好，一炮正敲在老弗里茨的天灵盖上，结果了它。潜艇沉了，十来个艇员在水里挣扎。我们放下一只小艇，捞起来一两个。那个艇长抓着一只救生圈，可我们刚划到跟前，他一撒手就往下沉。当时我管那条小艇，也不知哪来的糊涂念头——我想是情急之下忘了他是U型潜艇的艇长——总之我像个傻瓜似的翻出船去，抓住了他。这算不上什么戏剧性的营救——我毫无危险——不到一刻钟，我们就回到了大船上。”
+“我讲不出多少东西。”普赖斯答道，“也讲不出什么能解开这个凭空冒出来的鬼谜团的东西。不过我的经历就在这里，有用没用随它去。战前我在哈德逊-斯宾斯（Hudson and Spence）商行的船上做事，开战时有幸进了皇家海军后备队（R.N.R.）。我在原来那条船上接着干，直到两年后她被鱼雷击沉，随后我被派到*毛拉尼亚*号上任三副。我们载着军需品从南非开往布雷斯特，有一天刚进英吉利海峡，一艘U型潜艇袭击了我们。我们舰首有一门 18 磅炮，运气好，一炮正敲在老弗里茨的天灵盖上，结果了它。潜艇沉了，十来个艇员在水里挣扎。我们放下一只小艇，捞起来一两个。那个艇长抓着一只救生圈，可我们刚划到跟前，他一撒手就往下沉。当时我管那条小艇，也不知哪来的糊涂念头——我想是情急之下忘了他是U型潜艇的艇长——总之我像个傻瓜似的翻出船去，抓住了他。这算不上什么戏剧性的营救——我毫无危险——不到一刻钟，我们就回到了大船上。”
 
 ===Original===
 French and Cheyne were listening intently to this familiar story. So far it was almost word for word that told by Dangle. Apparently, then, there was at least one point on which the latter had told the truth.
@@ -466,7 +466,7 @@ French spoke for the first time.
 “We found this Dangle a man of imagination, all through, and it is easy to see why he invented that particular yarn. By that time he had undoubtedly read the cipher, and he wanted something to mislead Mr. Cheyne as to its contents. The story of the hard copper would start a bias in Mr. Cheyne’s mind which would tend to keep him off the real scent.” He paused, but his companions not speaking, continued: “Now we have that bias cleared away, at least one interesting fact emerges. The whole business starts with the sea﻿—the U-boat commander, Schulz, and it looks as if it was going to end up with the sea, the tramp, the *L’Escaut*.”
 
 ===Chinese===
-“我们发现这个丹格尔自始至终都是个富于想象的人，他为什么要编那套瞎话，也不难明白。到那时他无疑已经读通了密码，需要点东西，好把切恩先生对密码内容的想法引上岔路。硬铜的故事会在切恩先生心里种下一个先入之见，把他引离真正的线索。”他顿了顿，见两位同伴没有言语，又接着说：“如今这个先入之见扫除了，至少有一桩有趣的事实显露出来。整件事从海上起头——U型潜艇艇长舒尔茨；而看样子，它还要在海上收场——那条货轮，莱斯考号。”
+“我们发现这个丹格尔自始至终都是个富于想象的人，他为什么要编那套瞎话，也不难明白。到那时他无疑已经读通了密码，需要点东西，好把切恩先生对密码内容的想法引上岔路。硬铜的故事会在切恩先生心里种下一个先入之见，把他引离真正的线索。”他顿了顿，见两位同伴没有言语，又接着说：“如今这个先入之见扫除了，至少有一桩有趣的事实显露出来。整件事从海上起头——U型潜艇艇长舒尔茨；而看样子，它还要在海上收场——那条货轮，*莱斯考*号。”
 
 ===Original===
 As French said these words an idea flashed into his mind, and he went on deliberately, but with growing excitement:

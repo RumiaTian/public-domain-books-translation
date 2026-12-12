@@ -10,13 +10,14 @@ If Spargo had upset the old gentlemen’s bowl of punch﻿—the second of the e
 “Know it! Recognize it!” exclaimed Mr. Quarterpage. “Yes, and so does every gentleman present. And it is just because I see you are a stranger to this town that I ask you where you got it. Not, I think, young gentleman, in this town.”
 
 ===Chinese===
+
 倘若斯帕戈打翻了老先生们的潘趣酒钵——今晚已是第二钵——或是往他们中间丢下一枚炸弹，只怕也造不出比他骤然亮出那枚银质票牌更惊人的效果。满屋的絮语顿时止息；有一位失手掉了烟斗；另一位把雪茄从嘴边拿开，仿佛猛然发现自己嘬着的竟是一根毒棍；人人抬起惊愕的脸，望着这位闯进来搅局的后生，目光从他身上移到他摊开的掌心里那件亮闪闪的物件上，又从那物件移回他脸上。末了，斯帕戈特意向他问话的那位夸特佩奇先生终于开了口，郑重其事地指着那枚票牌。
 
 “年轻绅士！”他说，那声调在斯帕戈听来微微发颤，“年轻绅士，您这东西是从哪儿弄来的？”
 
 “这么说，您认得它是什么？”斯帕戈问道，有心把这桩事稍吊一吊胃口，“您认得它？”
 
-“认得！认得！”夸特佩奇先生失声道，“何止认得，在座每一位绅士全认得。恰恰因为瞧出您是外乡人，我才要问您这东西从何而来。依我看，年轻绅士，它总不是在本镇到手的吧。
+“认得！认得！”夸特佩奇先生失声道，“何止认得，在座每一位绅士全认得。恰恰因为瞧出您是外乡人，我才要问您这东西从何而来。依我看，年轻绅士，它总不是在本镇到手的吧。”
 
 ===Original===
 “No,” replied Spargo. “Certainly not in this town. How should I get it in this town if I’m a stranger?”

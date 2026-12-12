@@ -313,7 +313,8 @@ The order was given, the cab faced round, and in less than a minute we were on o
 “Only that I believe I’ve got a clue,” I cried.
 I did not explain any further, and in five minutes we had brought the landlord downstairs again.
 ===Chinese===
-我拿起那份*《晚间信使报》*，向店主和酒柜伙计诚恳道了谢，跟着他出门上车。督察吩咐了车夫去向，我们便动身了。一路上我们商量着下一步怎么走，商量间我随手翻看手里那份报纸。车里点着一盏灯，灯光照出报纸右下角一枚圆形的蓝色橡皮图章：“W·E·马克斯韦尔（W. E. Maxwell），书报文具商，伍拉拉（Woolahra）伊普斯韦尔街（Ipswell Street）23 号。”
+
+我拿起那份《晚间信使报》，向店主和酒柜伙计诚恳道了谢，跟着他出门上车。督察吩咐了车夫去向，我们便动身了。一路上我们商量着下一步怎么走，商量间我随手翻看手里那份报纸。车里点着一盏灯，灯光照出报纸右下角一枚圆形的蓝色橡皮图章：“W·E·马克斯韦尔（W. E. Maxwell），书报文具商，伍拉拉（Woolahra）伊普斯韦尔街（Ipswell Street）23 号。”
 “停车！”我几乎喊出声来，“叫车夫掉头，多快赶回金丝雀鸟旅馆去！”
 命令传下去，马车掉过头，不到一分钟，我们已在回程路上。
 “又怎么了？”督察愕然问。
@@ -343,7 +344,8 @@ He came round and looked over my shoulder. I pointed to what was evidently part 
 “That’s so,” said the Inspector, who was struck with the force of my argument. “I know Mr. Maxwell’s shop, and our best plan will be to go on there as fast as we can.”
 Again thanking the landlord for his civility, we returned to our cab and once more set off, this time for Mr. Maxwell’s shop in Ipswell Street. By the time we reached it, it was nearly three o’clock, and gradually growing light.
 ===Chinese===
-“很好。那么照您自己这套推论，这半截信封和这份*《晚间信使报》*，就都是尼古拉的物件。倘若这一点坐实了，您瞧这个！”
+
+“很好。那么照您自己这套推论，这半截信封和这份《晚间信使报》，就都是尼古拉的物件。倘若这一点坐实了，您瞧这个！”
 他绕到我跟前，从我肩头上望下来。我指着信封上端封口胶边残存的那一小条。上面留着三个关键的字样：“—swell 街，伍拉拉”。
 “唔，”他说，“这又怎样？”
 “您瞧这儿！”我说着摊开《晚间信使报》，指给他看报尾的图章。“在马克斯韦尔先生铺子里买这份报纸的人，顺手也在那儿买了这个信封。‘街’字前头那几个字母 swell，正是 Ipswell——那条街名——的后半截。倘若那人真如我们所料是尼古拉，经手卖货的伙计必定记得他，而且没准儿还能知道他的住处，这希望虽小，却也并非全无可能。”
@@ -418,8 +420,9 @@ His face fell again. His information was not quite as helpful as he had expected
 “I’m obliged to you, Mr. Maxwell,” I said, shaking him by the hand. “But I’m sorry you can’t tell us something more definite about him.” Then turning to the Inspector: “I suppose we had better go off and find Podgers. But if we have to spend much more time in rushing about like this we shall be certain to lose them altogether.”
 “Let us be off to Podgers, then, as fast as we can go.”
 ===Chinese===
+
 他脸上又挂了下来。他掌握的情况，并不像他自己指望的那样顶用。
-“这我可帮不上忙了，抱歉得很。他买了一沓信纸信封，还有那份*《晚间信使报》*，就出了铺子。他那副容貌实在惹眼，我不由得走到门口，望着他穿过马路。”
+“这我可帮不上忙了，抱歉得很。他买了一沓信纸信封，还有那份《晚间信使报》，就出了铺子。他那副容貌实在惹眼，我不由得走到门口，望着他穿过马路。”
 “往哪边去了？”
 “到马路对过的波杰斯（Podgers）药房去了。那是我最后一次看见他。”
 “多谢您了，马克斯韦尔先生，”我握着他的手说，“只可惜您说不出更确实的消息。”说罢转向督察：“我看咱们还是赶紧去找波杰斯吧。只是照这么东奔西跑地耗下去，只怕终究要把他们跟丢了。”

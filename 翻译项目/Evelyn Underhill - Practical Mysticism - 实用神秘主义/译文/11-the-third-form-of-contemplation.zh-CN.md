@@ -7,7 +7,8 @@ But now, having achieved an awareness—obscure and indescribable indeed, yet ac
 
 You are therefore to let yourself go; to cease all conscious, anxious striving and pushing. Finding yourself in this place of darkness and quietude, this “Night of the Spirit,” as St. John of the Cross has called it, you are to dwell there meekly; asking nothing, seeking nothing, but with your doors flung wide open towards God. And as you do thus, there will come to you an ever clearer certitude that this darkness enveils the goal for which you have been seeking from the first; the final Reality with which you are destined to unite, the perfect satisfaction of your most ardent and most sacred desires. It is there, but you cannot by your efforts reach it. This realisation of your own complete impotence, of the resistance which the Transcendent—long sought and faithfully served—now seems to offer to your busy outgoing will and love, your ardour, your deliberate self-donation, is at once the most painful and most essential phase in the training of the human soul. It brings you into that state of passive suffering which is to complete the decentralisation of your character, test the purity of your love, and perfect your education in humility.
 ===Chinese===
-某些神秘主义作家执意要在「自然的」默观与「超性的」默观之间划出一道截然分明的界线，这种做法总的来说造成的是混乱，而非清明：因为「超性」一词，在寻常人的心灵中所惹起的联想颇为不祥。它立刻使他联想到异象与神魂超拔、迷信、鬼魂，以及其他种种搅扰他所谓「自然」秩序的不快之事；使他对一切神秘之物重新摆出往日那副疑忌的姿态。然而有个词总是不可少的，用来指明默观意识的发展中第二阶段与第三阶段之间那道真实的分野：指明那场真实的转变——倘若你愿意在这内在的路径上走得更远，它此刻必得发生在你领会实在的方式之中。迄今为止，你所获得的一切——至少在你看来——都是你自家辛勤努力的直接结果。一种艰难的自我训练，对游移不定的思虑与欲望慢慢取得的驾驭，日复一日稳步进行的收敛心神操练，一种勤勉的推展——把意识从表层推向根本——一种无私而含爱的注意；这一切都得了报偿：你的知觉渐渐拓宽、加深，你被引入一个更大生命的诸般运动。你一直是个叩门者、寻求者、祈求者：一直「以渴慕之爱的锐利短镖」敲打着《未知之云》。意志的持久努力，构成了你内在发展的印记。事实上，正如专家们会说的，你的默观一直是「主动的」（active），而非「倾注的」（infused）。
+
+某些神秘主义作家执意要在「自然的」默观与「超性的」默观之间划出一道截然分明的界线，这种做法总的来说造成的是混乱，而非清明：因为「超性」一词，在寻常人的心灵中所惹起的联想颇为不祥。它立刻使他联想到异象与神魂超拔、迷信、鬼魂，以及其他种种搅扰他所谓「自然」秩序的不快之事；使他对一切神秘之物重新摆出往日那副疑忌的姿态。然而有个词总是不可少的，用来指明默观意识的发展中第二阶段与第三阶段之间那道真实的分野：指明那场真实的转变——倘若你愿意在这内在的路径上走得更远，它此刻必得发生在你领会实在的方式之中。迄今为止，你所获得的一切——至少在你看来——都是你自家辛勤努力的直接结果。一种艰难的自我训练，对游移不定的思虑与欲望慢慢取得的驾驭，日复一日稳步进行的收敛心神操练，一种勤勉的推展——把意识从表层推向根本——一种无私而含爱的注意；这一切都得了报偿：你的知觉渐渐拓宽、加深，你被引入一个更大生命的诸般运动。你一直是个叩门者、寻求者、祈求者：一直「以渴慕之爱的锐利飞镖」击刺那未知之云。意志的持久努力，构成了你内在发展的印记。事实上，正如专家们会说的，你的默观一直是「主动的」（active），而非「倾注的」（infused）。
 
 然而如今，你既已获得一种对实在那拥裹一切的临在的觉知——诚然晦暗而难以言宣，却真切不虚——而且是循着神学家们称为神圣者的「内在」（immanence）与「超越」（transcendence）的那两种形式而获得的；于是，你那有限的人类心灵与那无限生命之间的关系，将发生一场转变——你终于知道，自己正是栖居于这无限生命之内。今后临到你的一切——或许会有许多临到——表面看来都将不费你自己一分力气：其实它仍是先前那长久的紧绷与训练的直接结果；正是它们使你得以感受到更深诸实在的微妙接触。它还将取决于你受训练而得的那份平衡能否稳定延续——也许要穿过漫长的黑暗与倦怠：那含爱而降服的意志向幽暗与寂静的伸展，灵魂信赖不疑地持续栖居于本体世界（Essential World）的氛围之中。你像一个抵达新邦的旅人。旅程漫长；途中经历的艰难险阻、那努力、那不断的自觉奋进，到头来竟成了你内在生活的主要面貌。如今这一切止息，你感到一种说不出的怅然若失，仿佛你存在的头等目标已被夺走。再无需奋力向前：然而，虽然再没有什么是你能凭自己做的，却有许多事可以并且必须做在你身上。你所抵达的地方显得陌生而令人迷惘，因为它远在人类思想的地平线之外。这里没有熟悉的地标，没有一样你可以把捉的东西。你如神秘主义者所言，「在这无底的幽境中往来游荡」；四围是寂静与黑暗，你挣扎着呼吸这稀薄的空气。如同迁往新纬度居住的人，你必须渐渐服习水土。因此，你如今的状态应当是明智的被动；好让那环绕你的诸般伟大影响得以握住并调适你的心灵，好让那不惯见的光——它如今在你眼中形同黑暗——得以澄明你的眼睛，好让你从访客变成那超凡之邦的居民；奥古斯丁曾描述它说：「绝非仅仅一种异象，而是一个家园。」
 
@@ -26,15 +27,10 @@ It is unlikely that agreeable emotions will accompany this utter self-surrender;
 
 says St. John of the Cross in the most wonderful of all mystical poems. “He who has had experience of this,” says St. Teresa of the same stage of apprehension, “will understand it in some measure: but it cannot be more clearly described because what then takes place is so obscure. All I am able to say is, that the soul is represented as being close to God; and that there abide a conviction thereof so certain and strong, that it cannot possibly help believing so.”
 ===Chinese===
+
 在这里，你必须比以往任何时候都更彻底地抵抗你那分离的、机巧的、精力充沛的自我的种种本能与暗示；这自我厌恶寂静与幽暗，总想把玛尔大（Martha）的作法搬进玛利亚（Mary）的领域，而且很少能分辨被动与怠惰。或许你会发现，当你试图达成这完全的自我弃绝时，还须有一番更进一层的、更彻底的自我探察，一番比你初历收敛心神状态时强加于你的净化更深、更彻骨的净化。自我的最后残片，那对灵性满足的渴望本身——人类那根本的倾向：把单纯的实在拖拽下来据为己有，而不把自己奉献给它——必须被搜寻出来，置于死地。在这深度的默观中，在这深邃的「宁静」（Quiet）里，你的灵魂渐渐意识到一种紧缩，一种人格的可怖狭窄；有某种东西仍自存自立，仍趋向向内收缩、归聚于自己的中心，使它无法达于那唯一的和平之路——绝对的降服。一种全然慷慨的姿态，彻底的顺服，对任何可能发生之事——甚至在失败与死亡中——的甘心默许，是你在此唯一的指望：因为与实在的合一只能是爱的合一，是在宇宙生命之中喜乐而谦卑的自我消融。你必须竭尽所能把自己交付出去，「死入」其中，熔化于整体之内；放弃一切把捉它的努力。更要紧的是，你必须甘愿让它来把捉你。陶勒尔（Tauler）试图描述此刻自我的感受，他说：「一种纯粹而赤裸的向外前行。」吕斯布鲁克把这同一经验——这惶惑心灵温顺的外溢——化作另一种语言表达出来，他说：「无人能确得永恒生命，除非他已带着自己的一切属性全然死于上帝之中。」
 
 这全然的自我弃绝，多半不会有愉快的情绪相伴；因为如今似乎一切都将从你身上取走，而无物给回。但你若能做到，随之而来的将是一场巨大的转变。你将从那作为过渡的黑暗平面重生，进入另一个「世界」、另一个体认的阶段：并且实实在在地发现，自己已不同于先前。苦修作家们告诉我们，如今成就的这一转变，其本质在于「上帝的*行动*取代了人的*活动*」——降服的自我「不再行动，只是领受」。他们借此想要描述的——在我们具体语言所容许的范围内——是那如今侵入默观者的崭新而鲜活的意识；是他所怀有的感觉：仿佛自己无助地被另一种力量握在手中，那力量如此全然是他的一部分，又与他全然不同——如此丰盈而多姿，如此贯透着生命与情感，如此急切，又如此超越一切——以致他只能把它认作上帝。「宁静」阶段的幽暗与与日俱增的被动，正是为此预备他；而新的经验，正是从这甘愿的静默与愈来愈深的晦暗中涌来。
-
-> “O night that didst lead thus,
-> O night more lovely than the dawn of light,
-> O night that broughtest us,
-> Lover to lover’s sight,
-> Lover with loved in marriage of delight!”
 
 > 「如此引路的夜啊，
 > 比晨曦初露更可爱的夜啊，

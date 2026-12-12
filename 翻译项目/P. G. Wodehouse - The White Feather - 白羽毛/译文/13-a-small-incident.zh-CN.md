@@ -122,8 +122,9 @@ Attell suddenly remembered having noticed that Sheen was wearing a black eye. Th
 And sure enough, when school-tune arrived, there was Sheen with his face in the condition described, and Stanning hastened to spread abroad this sequel to the story of Sheen’s failings in the town battle. By the end of preparation it had got about the school that Sheen had cheeked Attell, that Attell had hit Sheen, and that Sheen had been afraid to hit him back. At the precise moment when Sheen was in the middle of a warm two-minute round with Francis at the “Blue Boar,” an indignation meeting was being held in the senior day-room at Seymour’s to discuss this latest disgrace to the house.
 “This is getting a bit too thick,” was the general opinion. Moreover, it was universally agreed that something ought to be done. The feeling in the house against Sheen had been stirred to a dangerous pitch by this last episode. Seymour’s thought more of their reputation than any house in the school. For years past the house had led on the cricket and football field and off it. Sometimes other houses would actually win one of the cups, but, when this happened, Seymour’s was always their most dangerous rival. Other houses had their ups and downs, were very good one year and very bad the next; but Seymour’s had always managed to maintain a steady level of excellence. It always had a man or two in the School eleven and fifteen, generally supplied one of the School Racquets pair for Queen’s Club in the Easter vac., and when this did not happen always had one of two of the Gym. Six or Shooting Eight, or a few men who had won scholarships at the ’Varsities. The pride of a house is almost keener than the pride of a school. From the first minute he entered the house a new boy was made to feel that, in coming to Seymour’s, he had accepted a responsibility that his reputation was not his own, but belonged to the house. If he did well, the glory would be Seymour’s glory. If he did badly, he would be sinning against the house.
 ===Chinese===
+
 “我照他眼睛来了一下，”他说。“我打赌，到上课的时候准会乌出来。”
-果然，上课时希恩的脸便是上述那副模样，斯坦宁赶紧把这桩事四处传扬，当作希恩在镇上那场水战里丢丑的续篇。到晚自习结束时，全校已经传遍：希恩冲撞了阿特尔，阿特尔揍了希恩，而希恩不敢还手。就在希恩正在“蓝野猪”跟弗朗西斯热汗涔涔地打两分钟一回合的那个当口，西摩宿舍的高年级走读生自习室里正开着一场义愤大会，讨论这桩宿舍最新的耻辱。
+果然，上课时希恩的脸便是上述那副模样，斯坦宁赶紧把这桩事四处传扬，当作希恩在镇上那场水战里丢丑的续篇。到晚自习结束时，全校已经传遍：希恩冲撞了阿特尔，阿特尔揍了希恩，而希恩不敢还手。就在希恩正在“蓝野猪”跟弗朗西斯热汗涔涔地打两分钟一回合的那个当口，西摩宿舍的高年级活动室里正开着一场义愤大会，讨论这桩宿舍最新的耻辱。
 “这也欺人太甚了，”这是大家的一致看法。而且众人异口同声：总得想点办法。这最新一桩事，把宿舍里反希恩的情绪煽到了危险的高度。全校再没有哪个宿舍比西摩宿舍更爱惜名声。多年以来，这宿舍在板球场和足球场上——场下也一样——始终独占鳌头。偶尔别的宿舍也会真的捧走某座奖杯，但每逢这种时候，西摩宿舍永远是他们最危险的对手。别的宿舍起起落落，今年风光，明年稀烂；西摩宿舍却总能把优异保持在一个稳定的水平上。校板球队和橄榄球队里，它常年有一两个人；复活节假期代表学校去女王俱乐部（Queen's Club）打墙网球的搭档，一般也由它出上一人；即便这落了空，体操六人组或射击八人组里也总有它一两个名额，再不然就是有几位得了名牌大学奖学金的。宿舍的荣誉感，几乎比学校的荣誉感还要强烈。新生踏进宿舍的第一分钟起，大家就让他明白：进了西摩宿舍，就是领受了一分责任——他的名声不再属于他自己，而是属于宿舍。他若争气，光荣是西摩的光荣；他若丢脸，他就是对宿舍犯了罪。
 
 ===Original===
@@ -131,7 +132,7 @@ This second story about Sheen, therefore, stirred Seymour’s to the extent of g
 So even this fresh provocation did not result in any active interference with Sheen; but it was decided that he must be cut even more thoroughly than before.
 And about the time when this was resolved, Sheen was receiving the congratulations of Francis on having positively landed a blow upon him. It was an event which marked an epoch in his career.
 ===Chinese===
-于是，这第二桩关于希恩的传闻，把西摩宿舍搅得活像一只被人扔进了石头的马蜂窝。那天放学后，整座宿舍嗡嗡作响，两个走读生自习室议论此事的声浪，连外面的马路上都听得见。横在群情激愤的西摩子弟与希恩之间的唯一一道屏障，是德拉蒙德。和先前一样，德拉蒙德斩钉截铁地拒绝任何实际抗议行动，什么道理也搬不动他这“不讲理”的立场——至于他自己为什么持这个立场，他也说不上来。也许左右他的，是拳手对一切不公平行径本能的、根深蒂固的憎恶。全宿舍联手对付其中一个成员——这个念头让他打心里反感。
+
+于是，这第二桩关于希恩的传闻，把西摩宿舍搅得活像一只被人扔进了石头的马蜂窝。那天放学后，整座宿舍嗡嗡作响，两个活动室议论此事的声浪，连外面的马路上都听得见。横在群情激愤的西摩子弟与希恩之间的唯一一道屏障，是德拉蒙德。和先前一样，德拉蒙德斩钉截铁地拒绝任何实际抗议行动，什么道理也搬不动他这“不讲理”的立场——至于他自己为什么持这个立场，他也说不上来。也许左右他的，是拳手对一切不公平行径本能的、根深蒂固的憎恶。全宿舍联手对付其中一个成员——这个念头让他打心里反感。
 于是，连这新一轮的挑衅也没有招来对希恩什么实际的干涉；但大家议定，对他的抵制必须比先前更加彻底。
 而大约就在这项决议出台的当口，希恩正在接受弗朗西斯的道贺，因为他结结实实打中了对方一拳。这是他拳坛生涯中划时代的一件大事。
-

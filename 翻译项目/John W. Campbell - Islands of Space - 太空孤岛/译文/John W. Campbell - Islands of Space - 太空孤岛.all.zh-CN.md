@@ -10,7 +10,7 @@ The Pirate, Wade, was a brilliant but neurotic chemist who had discovered, among
 ===Chinese===
 二十二世纪初，理查德·阿科特博士（Richard Arcot）被誉为"在世最伟大的物理学家"，与他杰出的数学助手罗伯特·莫里（Robert Morey）共同发现了所谓的"分子运动驱动装置（molecular motion drive）"，该装置利用热量的随机运动能量来产生有用的推进力。
 
-设计工程师约翰·富勒（John Fuller）协助两人建造了一艘搭载该驱动装置的飞船，目的是打造一件武器，用以搜寻并捕获那个神秘的空中海盗（Air Pirate）——他的劫掠行径几乎毁掉了洲际航空公司（Transcontinental Airways）。
+设计工程师约翰·富勒（John Fuller）协助两人建造了一艘搭载该驱动装置的飞船，目的是打造一件武器，用以搜寻并捕获那个神秘的空中海盗（Air Pirate）——他的劫掠行径几乎毁掉了跨洲航空公司（Transcontinental Airways）。
 
 那个海盗名叫韦德（Wade），是个才华横溢却神经质的化学家，他发现的秘密中包括隐形术。经由现代精神医学技术治愈了性格缺陷后，韦德受雇于阿科特，协助建造一艘飞往金星的星际飞船。
 
@@ -128,7 +128,7 @@ Fuller tapped his fingers on the table. "Come on, you clowns, knock it off and t
 Fuller's eyes narrowed. He knew Arcot was kidding, but he also knew how far Arcot would go when he was kidding—and this sounded like he meant it. Fuller said: "Look, teacher, a man named Einstein said that the velocity of light was tops over two hundred years ago, and nobody's come up with any counter evidence yet. Has the Lord instituted a new speed law?"
 
 ===Chinese===
-"哦，那太遗憾了，"阿科特舒服地靠在椅背上说，"我们很抱歉你这么忙。我们正打算出去看看心宿二（Antares）、参宿四（Betelgeguese）或北极星（Polaris）近距离是什么样子。如果不太无聊的话，我们也许会顺道去仙女座（Andromeda）的大星云模型，或者其他星云看看。你太忙了真可惜；本来你可以帮我们设计飞船，赚点膳宿费的。可惜了。"阿科特忧伤地看着富勒。
+"哦，那太遗憾了，"阿科特舒服地靠在椅背上说，"我们很抱歉你这么忙。我们正打算出去看看心宿二（Antares）、参宿四（Betelguese）或北极星（Polaris）近距离是什么样子。如果不太无聊的话，我们也许会顺道去仙女座（Andromeda）的大星云模型，或者其他星云看看。你太忙了真可惜；本来你可以帮我们设计飞船，赚点膳宿费的。可惜了。"阿科特忧伤地看着富勒。
 
 富勒眯起眼睛。他知道阿科特在开玩笑，但他也知道阿科特开起玩笑来能走多远——而这次听起来他是认真的。富勒说："听着，老师，一个叫爱因斯坦的人两百多年前就说光速是极限了，至今没人拿出任何反证。难道上帝新颁了一条速度法？"
 
@@ -209,7 +209,7 @@ Arcot grinned and lit up his own pipe, joining Wade in an attempt to fill the ro
 
 "Sure," said Fuller. "One was transparent and the other was a perfect reflector. You said they were made of light—photons so greatly condensed that they were held together by their gravitational fields."
 
-"Right. We called them light-metal. But Wade said that was too confusing. With a specific gravity of 103.5, light-metal was certainly not a light metal! So Wade coined a couple of words. *光金属* is the Latin for light, so he named the transparent one lux and the reflecting one relux."
+"Right. We called them light-metal. But Wade said that was too confusing. With a specific gravity of 103.5, light-metal was certainly not a light metal! So Wade coined a couple of words. *Lux* is the Latin for light, so he named the transparent one lux and the reflecting one relux."
 
 "It sounds peculiar," Fuller observed, "but so does every coined word when you first hear it. Go on with your story."
 
@@ -220,7 +220,7 @@ Arcot grinned and lit up his own pipe, joining Wade in an attempt to fill the ro
 
 "当然，"富勒说，"一种是透明的，另一种是完美的反射体。你说它们是由光构成的——光子被极度压缩，以至于靠引力场结合在一起。"
 
-"对。我们管它们叫光金属（light-metal）。但韦德说这太容易混淆了。比重103.5的光金属，肯定不是轻金属！所以韦德造了几个词。*光金属*是拉丁语的'光'，所以他把透明的那种叫lux，反射的那种叫relux。"
+"对。我们管它们叫光金属（light-metal）。但韦德说这太容易混淆了。比重103.5的光金属，肯定不是轻金属！所以韦德造了几个词。*Lux*是拉丁语中的'光'，所以他把透明的那种叫光金属（lux），反射的那种叫反光金属（relux）。"
 
 "听起来很怪，"富勒说，"但每个新造的词第一次听到都很怪。继续说你的故事吧。"
 
@@ -264,7 +264,7 @@ Fuller said nothing; he just looked dazed. He was well beginning to believe that
 
 "环形感应线圈将其所有磁场封闭在内部；环形或'甜甜圈'线圈具有完全封闭的磁场。我们用莫里的原理制造了一个封闭线圈，打算在里面储存几瓦特的功率，看看能保持多久。
 
-"不幸的是，我们犯了个错误，把它接到了城市电线上，每千瓦时四分之一美分的电费花了我们一百五十美元。保险丝到处都烧断了。之后，我们改用光金属板（relux plate）发电机。
+"不幸的是，我们犯了个错误，把它接到了城市电线上，每千瓦时四分之一美分的电费花了我们一百五十美元。保险丝到处都烧断了。之后，我们改用反光金属板（relux plate）发电机。
 
 "不管怎样，这玩意儿能储存大量能量，而且能以同样的方式输出。"
 
@@ -314,7 +314,7 @@ Finally, Wade said: "I think we'll stand a much better chance if we show them a 
 
 "而且，那里有个湖，我们可以稍微回归一下鱼类进化阶段，享受一下。"
 
-"好极了，"阿科特爽快地同意，咧嘴大笑。"而且我们也需要那个湖。城里只有八十五华氏度，因为气垫车在吸收热量驱动分子发动机，但乡下会有九十多度。"
+"好极了，"阿科特爽快地同意，咧嘴大笑。"而且我们也需要那个湖。城里只有八十五华氏度，因为气垫车在吸收热量驱动分子驱动器，但乡下会有九十多度。"
 
 "那就上山去！收拾行李！"
 
@@ -703,7 +703,7 @@ There was only one difficulty; the ship was invisible, all right, but it became 
 ===Original===
 "Is that all you need?" asked Fuller.
 
-"Nope," said Arcot, leaning back in his chair. "Now comes the kicker. I suggest that we make the hull of foot-thick lux metal and line it on the inside with relux wherever we want it to be opaque. And we want relux shutters on the windows. 光金属 is too doggone transparent; if we came too close to a hot star, we’d be badly burned."
+"Nope," said Arcot, leaning back in his chair. "Now comes the kicker. I suggest that we make the hull of foot-thick lux metal and line it on the inside with relux wherever we want it to be opaque. And we want relux shutters on the windows. Lux is too doggone transparent; if we came too close to a hot star, we’d be badly burned."
 
 ===Chinese===
 "这就是全部了？"富勒问。
@@ -756,9 +756,9 @@ The two older men were seated before a huge eighty-inch three-dimensional televi
 "There can't be anyone in the room, because of radiation burns," explained Arcot, junior. "We could have surrounded the thing with relux, but then you couldn't have seen what's going on.
 
 ===Chinese===
-两周后，罗伯特·阿科特博士（Robert Arcot）和他老朋友、横贯大陆航空公司总裁阿瑟·莫里（Arthur Morey），终于受邀前来观看他们的儿子们一直在研究的东西。
+两周后，罗伯特·阿科特博士（Robert Arcot）和他老朋友、跨洲航空公司总裁阿瑟·莫里（Arthur Morey），终于受邀前来观看他们的儿子们一直在研究的东西。
 
-演示将在横贯大陆大厦地下室的辐射实验室进行。阿科特、韦德（Wade）、莫里和富勒（Fuller）把设备从佛蒙特州的乡间别墅搬来，安置在一间用于辐射实验的、衬有厚重屏蔽层的密封式实验舱中。
+演示将在跨洲航空大厦地下室的辐射实验室进行。阿科特、韦德（Wade）、莫里和富勒（Fuller）把设备从佛蒙特州的乡间别墅搬来，安置在一间用于辐射实验的、衬有厚重屏蔽层的密封式实验舱中。
 
 两位年长者坐在一个巨大的八十英寸三维电视屏幕前，位置比实际演示地点高出了好几层。
 
@@ -778,7 +778,7 @@ Arcot moved a switch on the control panel. Far below them, a heavy relay slammed
 
 他按下一个开关。摄像机开始运转，屏幕亮了起来。
 
-屏幕上显示一张厚重的桌子，桌上安装着一台小型投影仪，看起来像探照灯，几根粗电缆接入其中。投影仪的光路前方是一个大型光金属坩埚，坩埚外围着一圈反光金属环，还有一系列反光金属尖端对准坩埚内部。这些尖端和环圈都已接地。坩埚内放着一小块日冕金属锭，这种来自金星的金属坚硬强韧，熔点为两千五百摄氏度，沸点超过四千度。坩埚完全封闭在一个大型光金属外壳内，外壳内壁背向投影仪的一侧衬有粗糙处理过的反光金属。
+屏幕上显示一张厚重的桌子，桌上安装着一台小型投影仪，看起来像探照灯，几根粗电缆接入其中。投影仪的光路前方是一个大型光金属坩埚，坩埚外围着一圈反光金属环，还有一系列反光金属尖端对准坩埚内部。这些尖端和环圈都已接地。坩埚内放着一小块科罗尼金属（coronium）锭，这种来自金星的金属坚硬强韧，熔点为两千五百摄氏度，沸点超过四千度。坩埚完全封闭在一个大型光金属外壳内，外壳内壁背向投影仪的一侧衬有粗糙处理过的反光金属。
 
 阿科特在控制面板上扳动一个开关。在他们下方很远处，一个沉重的继电器猛然接通，突然一道明亮的蓝白色实心光束从投影仪射出，光束如此耀眼，整个屏幕都被强烈光芒照亮，观众们觉得自己几乎能感受到热量。
 
@@ -792,9 +792,9 @@ The crucible was filled now with a mass of molten metal that glowed intensely wh
 For perhaps ten seconds this went on, then suddenly a new factor was added to the performance. There was a sudden crashing arc and a blaze of blue flame that swept in a cyclonic twisting motion inside the crucible. The blaze of the arc, the intense brilliance of the incandescent metal, and the weird light of the beam of radiation shifted in a fantastic play of colors. It made a strange and impressive scene.
 
 ===Chinese===
-光束穿透了光金属外壳和日冕金属棒，却被反光金属内衬阻挡了。由于表面粗糙，内衬吸收了百分之九十九以上击中它的射线。
+光束穿透了光金属外壳和科罗尼金属棒，却被反光金属内衬阻挡了。由于表面粗糙，内衬吸收了百分之九十九以上击中它的射线。
 
-日冕金属棒迅速变红、变橙、变黄、变白，然后突然塌陷，在坩埚底部化为一滩熔融金属。
+科罗尼金属棒迅速变红、变橙、变黄、变白，然后突然塌陷，在坩埚底部化为一滩熔融金属。
 
 坩埚中现在充满了炽热的白色熔融金属，剧烈翻腾。缓缓升起的蒸汽说明金属正在快速沸腾，而蒸汽的回落则表明温度太高，无法让它们保持热度——热量辐射得太快了。
 
@@ -826,7 +826,7 @@ As soon as the connections were completed, the robot backed swiftly out of the r
 ===Chinese===
 小莫里正在操作机械手的控制器。屏幕上，一台机器沿着履带驶入，搬起光金属外壳及其内容物运走了。
 
-一分钟后，它带着一个大型电磁铁和一块反光金属板回来了，板上连接着一对巨大的银质母线。反光金属板被安置在投影仪正前方的支架上，大型电磁铁则安装在反光金属板正后方。电磁铁引线已接好，一个由两个直角相交的环形线圈组成的线圈组——封装在贴合形状的反光金属外壳中——已经连接到反光金属板的重载端子上。一个电流表和一个粗重的日冕金属导线线圈与线圈组串联，一个千伏电压表并联在反光金属板的端子两端。
+一分钟后，它带着一个大型电磁铁和一块反光金属板回来了，板上连接着一对巨大的银质母线。反光金属板被安置在投影仪正前方的支架上，大型电磁铁则安装在反光金属板正后方。电磁铁引线已接好，一个由两个直角相交的环形线圈组成的线圈组——封装在贴合形状的反光金属外壳中——已经连接到反光金属板的重载端子上。一个电流表和一个粗重的科罗尼金属导线线圈与线圈组串联，一个千伏电压表并联在反光金属板的端子两端。
 
 一旦连接完成，机器人迅速退出了房间。阿科特接通了电磁铁和射线投影仪的电源。立刻，千伏电压表指针出现了急剧偏转。
 
@@ -854,9 +854,9 @@ A relay snapped, and instantly the ammeter jumped to read 4500 amperes. The volt
 He paused a moment to make slight adjustments in the controls, then turned his attention back to the screen.
 
 ===Chinese===
-继电器咔嗒一声，电流表立刻跳升至四千五百安培的读数。电压表微微一跳，然后保持稳定。粗重的日冕金属弹簧变热，开始发出暗淡的光，而电流表因电阻增大而略微下降。反光金属板稍有冷却，电压表保持稳定。
+继电器咔嗒一声，电流表立刻跳升至四千五百安培的读数。电压表微微一跳，然后保持稳定。粗重的科罗尼金属弹簧变热，开始发出暗淡的光，而电流表因电阻增大而略微下降。反光金属板稍有冷却，电压表保持稳定。
 
-"你们看到的线圈正在储存流入其中的能量，"阿科特解释道，"注意日冕金属电阻器的电阻在增加，但除此之外反电动势几乎没有增大。能量来自击中偏振反光金属板的射线，由此产生电流。"
+"你们看到的线圈正在储存流入其中的能量，"阿科特解释道，"注意科罗尼金属电阻器的电阻在增加，但除此之外反电动势几乎没有增大。能量来自击中偏振反光金属板的射线，由此产生电流。"
 
 他暂停片刻，对控制装置做了些微调整，然后将注意力转回屏幕。
 
@@ -872,7 +872,7 @@ Indeed, the space within the twin coils was rapidly growing dark; it was darkeni
 ===Chinese===
 千伏电压表仍指向二十。
 
-"两千伏下四千五百安培，"老阿科特轻声说，"这些能量到哪里去了？"
+"两万伏下四千五百安培，"老阿科特轻声说，"这些能量到哪里去了？"
 
 "看看环形线圈直角内部的空间，"小阿科特说，"尽管电离空气发出强烈的光芒，那里面却越来越暗了。"
 
@@ -888,7 +888,7 @@ Indeed, the space within the twin coils was rapidly growing dark; it was darkeni
 ===Chinese===
 "根据仪表读数，"小阿科特说，"我们已经在这个线圈中储存了一万五千千瓦时的能量，而且似乎没有我们能装入的上限。单凭它所含的能量，按每千瓦时四分之一美分计算，这个线圈现在就值大约四十美元。"
 
-"我使用的功率还远远达不到这个装置能输出的最大功率。看好了。"他扳动另一个开关，短路了日冕金属电阻器和电流表，让电流直接从极板流入线圈。
+"我使用的功率还远远达不到这个装置能输出的最大功率。看好了。"他扳动另一个开关，短路了科罗尼金属电阻器和电流表，让电流直接从极板流入线圈。
 
 "我无法直接读取这个数据，"他解释道，"但那个房间里磁场的间接读数显示，电流接近*一亿安培*！"
 
@@ -962,7 +962,7 @@ At last, the elder Mr. Morey settled back and looked vacantly at the ceiling. Th
 "I hate to interrupt your exuberance," said the elder Dr. Arcot, "but I should like to know the name of this remarkable ship."
 
 ===Chinese===
-最终，老莫里先生向后一靠，茫然地望着天花板。他们现在坐在横贯大陆航空公司的会议室里。
+最终，老莫里先生向后一靠，茫然地望着天花板。他们现在坐在跨洲航空公司的会议室里。
 
 "好了，孩子们，"莫里先生说，"老样子，我处于不得不同意的境地。我也许可以拒绝资助，但你们可以把那些小玩意儿中的任何一个卖到将近十亿美元，然后自己资助远征；或者你们可以凭借自己的名声公开筹集资金。"他停顿了一下。"不过，比起钱，我更担心的是你们的安全。"又是一阵漫长的沉默，然后他朝四个年轻人微微一笑。
 
@@ -1043,7 +1043,7 @@ It was adopted unanimously.
 
 全票通过。
 
-## IV
+## IV / 第四章
 
 ===Original===
 The *Ancient Mariner* was built in the big Transcontinental shops in Newark; the power they needed was not available in the smaller shops.
@@ -1051,7 +1051,7 @@ The *Ancient Mariner* was built in the big Transcontinental shops in Newark; the
 Working twenty-four hours a day, in three shifts, skilled men took two months to finish the hull according to Fuller's specifications. The huge walls of lux metal required great care in construction, for they could not be welded; they had to be formed in position. And they could only be polished under powerful magnets, where the dense magnetic field softened the lux metal enough to allow a diamond polisher to do the job.
 
 ===Chinese===
-"古代水手号"（Ancient Mariner）是在纽瓦克的大陆航空大工厂里建造的；小工厂没有他们所需的动力。
+"古代水手号"（Ancient Mariner）是在纽瓦克的跨洲航空大工厂里建造的；小工厂没有他们所需的动力。
 
 工人们三班倒，二十四小时不停歇，花了两个月才按照富勒（Fuller）的规格造好船体。巨大的光金属（lux metal）壁板需要极为细致的施工——这种材料无法焊接，只能在原位成型。而且只有在强大磁场下才能抛光：密集的磁场使金属软化到足以让金刚石抛光器发挥作用。
 
@@ -1467,7 +1467,7 @@ The cosmic ray power generators were still charging the coils, preventing the us
 
 飞船此刻正以分子运动动力单元的拉力向前冲刺，以恒定的速率加速，飞船与地球之间的距离在迅速拉大。
 
-宇宙射线能量发生器仍在为线圈充电，空间形变驱动器暂时无法使用。事实上，他们还需要好几个小时才能远离太阳到足以将飞船投入超空间的程度。
+宇宙射线能量发生器仍在为线圈充电，空间应变驱动器暂时无法使用。事实上，他们还需要好几个小时才能远离太阳到足以将飞船投入超空间的程度。
 
 ===Original===
 In the meantime, Morey was methodically checking every control as Arcot called out the readings on the control panel. Everything was working to perfection. Their every calculation had checked out in practice so far. But the real test was yet to come.
@@ -1483,7 +1483,7 @@ Suddenly, a strange tingling feeling of power ran through them—space around th
 ===Chinese===
 与此同时，莫里（Morey）正有条不紊地检查每一项控制，阿科特则报出控制面板上的读数。一切运转完美。到目前为止，他们的每项计算都在实践中得到了验证。真正的考验尚未到来。
 
-当他们确信使用空间形变驱动器将飞船投入超空间已经安全时，飞船早已飞过了冥王星的轨道。
+当他们确信使用空间应变驱动器将飞船投入超空间已经安全时，飞船早已飞过了冥王星的轨道。
 
 莫里在超空间控制室里，注视着那里的仪表。他们准备好了！
 
@@ -1583,7 +1583,7 @@ The others reached for the handgrips in the walls while Arcot swung the ship gen
 
 其他人抓住墙壁上的扶手，而阿科特则轻轻调转船头，使船尾指向天狼星。由于天狼星亮度极高且相对太阳较近，从地球上看，它是天空中最亮的恒星。在这个远近的距离上，它闪耀成一个灿烂的光点，光芒四射。他们将远程望远镜对准它，但能看到的景象与月球大型天文台所见相差无几。
 
-"我觉得我们可以再靠近些，"莫里建议道，"看看近距离观测能发现什么。与此同时，把船头转回去，我从这个距离给太阳和它周围的星场拍些照片。我们回去的唯一凭据就是这组照片，所以最好拍得完整些。在第一个光年范围内，我们应该每十光年拍一张，之后每光年拍一张，直到我们只能看到本星团不断缩小的影像。再之后，我们可以等到抵达银河系边缘再说。"
+"我觉得我们可以再靠近些，"莫里建议道，"看看近距离观测能发现什么。与此同时，把船头转回去，我从这个距离给太阳和它周围的星场拍些照片。我们回去的唯一凭据就是这组照片，所以最好拍得完整些。在第一个光世纪（一百光年）范围内，我们应该每十光年拍一张，之后每一光世纪拍一张，直到我们只能看到本星团不断缩小的影像。再之后，我们可以等到抵达银河系边缘再说。"
 
 "我觉得没问题，"阿科特同意道，"毕竟你是天文学家，我不是。说实话，我得找一阵子才能再找到老太阳。我看不出它的确切位置。当然，我可以通过陀螺仪定位，但恐怕用肉眼没那么容易找到它。"
 
@@ -1609,7 +1609,7 @@ Arcot gazed out at the spot that was their immediate goal and said slowly: "How 
 
 新型自显影短曝光底片虽然色彩平衡不够完美，但更适合这项工作，因为曝光时间更短。
 
-莫里和其他人来到控制室与阿科特会合，系好了减震座椅的安全带。由于空间形变机构已经在第一次测试中证明了自身，他们觉得只需要从控制室仪表上观察就足够了。
+莫里和其他人来到控制室与阿科特会合，系好了减震座椅的安全带。由于空间应变机构已经在第一次测试中证明了自身，他们觉得只需要从控制室仪表上观察就足够了。
 
 阿科特凝望着他们当前的目标，缓缓说道："那颗星比太阳大多少，莫里？"
 
@@ -1620,7 +1620,7 @@ Arcot gazed out at the spot that was their immediate goal and said slowly: "How 
 
 "You sure have those statistics down pat!" said Fuller, laughing. "But I must say they're interesting. What's that star made of, anyway? Solid lux metal?"
 
-"Hardly!" Morey replied. "光金属 metal has a density of around 103, while this star has a density so high that one cubic inch of its matter would weigh a ton on Earth."
+"Hardly!" Morey replied. "Lux metal has a density of around 103, while this star has a density so high that one cubic inch of its matter would weigh a ton on Earth."
 
 "Wow!" Wade ejaculated. "I'd hate to drop a baseball on my toe on that star!"
 
@@ -1711,9 +1711,9 @@ Arcot gave Wade a long, withering stare and then pushed himself into the library
 
 "如果是这样的话，"富勒突然担心地问，"我们的时间与地球的时间关系是什么？"
 
-"如果我们始终使用空间形变驱动器，"阿科特解释道，"我们就会在离开的同一时刻返回。地球上的时间现在和我们的时间一样正常流逝，但每当我们使用空间形变，就地球和宇宙其余部分而言，我们是从一个点瞬间移动到另一个点的。在我们看来之所以需要时间，是因为我们身处力场的影响范围内。
+"如果我们始终使用空间应变驱动器，"阿科特解释道，"我们就会在离开的同一时刻返回。地球上的时间现在和我们的时间一样正常流逝，但每当我们使用空间应变，就地球和宇宙其余部分而言，我们是从一个点瞬间移动到另一个点的。在我们看来之所以需要时间，是因为我们身处力场的影响范围内。
 
-"假设我们要进行一次需要一周的旅行。换句话说，三天在空间形变中旅行，一天观察目的地，再用三天返回。当我们回到地球时，他们会坚持说我们只离开了一天，也就是我们在驱动器外度过的时间。明白吗？"
+"假设我们要进行一次需要一周的旅行。换句话说，三天在空间应变中旅行，一天观察目的地，再用三天返回。当我们回到地球时，他们会坚持说我们只离开了一天，也就是我们在驱动器外度过的时间。明白吗？"
 
 ===Original===
 "I catch," said Fuller. "By the way, shouldn't we take some photographs of this system? Otherwise, Earth won't get the news for several years yet."
@@ -1747,7 +1747,7 @@ Again he threw the little red tumbler that threw a flood of energy into the coil
 
 "好了，就是这样，"阿科特在拍完必要的照片后说，"现在我们可以轻松证明我们进行了超光速旅行。等我们回去，天文学家们就可以继续对行星进行分类，获取轨道细节的工作了。
 
-"既然尼格拉人现在有了自己的太阳，我们两个种族之间就没有理由敌对了。也许我们可以和他们开始商业贸易。想象一下！横跨数万亿英里的太空贸易！"
+"既然尼格拉人现在有了自己的太阳，我们两个种族之间就没有理由敌对了。也许我们可以和他们开始商业贸易。想象一下！横跨数亿亿英里的太空贸易！"
 
 "而且，"韦德插嘴道，"他们来到这个星系所用的时间，比去金星还短！"
 
@@ -1955,7 +1955,7 @@ Arcot shook his head. "Without a knowledge of nuclear physics, the invention of 
 
 "那么，"富勒若有所思地说，"他们只能等到某位科学家发明了远程望远镜（telectroscope）。"
 
-阿科特摇了摇头。"没有核物理知识，远程望远镜的发明是不可能的。缺乏观测恒星的机会——那些本可以教会他们一些东西的恒星——会延缓他们对原子结构的认识。他们可能在化学和牛顿物理学方面学到很多，在数学上也能走得很远，但即便在那里也会受到制约。比如说，莫里永远不可能发展出自积分演算，更不用说二十年前才发展出来的张量和旋量演算了——若非太空问题催生了这种需求的话。恐怕这样的种族在科学上会远远落后于我们。"
+阿科特摇了摇头。"没有核物理知识，远程望远镜的发明是不可能的。缺乏观测恒星的机会——那些本可以教会他们一些东西的恒星——会延缓他们对原子结构的认识。他们可能在化学和牛顿物理学方面学到很多，在数学上也能走得很远，但即便在那里也会受到制约。比如说，莫里永远不可能发展出自积分演算，更不用说两百年前才发展出来的张量和旋量演算了——若非太空问题催生了这种需求的话。恐怕这样的种族在科学上会远远落后于我们。"
 
 ===Original===
 Suppose, on the other hand, we visit a race that's far ahead of us. We'd better not stay there long; think what they might do to us. They might decide our ship was too threatening and simply wipe us out. Or they might even be so far advanced that we would mean nothing to them at all—like ants or little squalling babies." Arcot laughed at the thought.
@@ -2203,7 +2203,7 @@ For a moment more, Morey looked puzzled—then he was laughing as hard as Arcot.
 "If we'd shot at it, we would have really done ourselves in! The ray beam would go around and hit us from behind!"
 
 ===Chinese===
-"我们飞船的光回到了我们身边，这是因为包围我们的空间具有强烈的曲率。在正常空间中，一束光需要数亿年才能绕宇宙一圈回到起点。理论上，我们可以通过数千年前离开银河系并绕空间曲率走完全程的光线，拍摄到银河系远古时期的样子。"
+"我们飞船的光回到了我们身边，这是因为包围我们的空间具有强烈的曲率。在正常空间中，一束光需要数亿年才能绕宇宙一圈回到起点。理论上，我们可以通过数百万年前离开银河系并绕空间曲率走完全程的光线，拍摄到银河系远古时期的样子。"
 
 "但我们的空间曲率如此之大，光只需要不到一秒就能完成这趟旅程。它绕了我们这个小宇宙一圈，又回来了。"
 
@@ -2264,28 +2264,6 @@ Indeed, it was so thoroughly something to do that the six hours had almost elaps
 事实上，这件事做得太投入了，以至于六小时几乎过完了他们才意识到。很快，他们又回到了控制室，绑好安全带。
 
 ===Original===
-"Great idea," said Wade, "provided you can find room in that case."
-
-"I think we can. We won't need to add anything but a few tuning devices, really, and they don't take a whale of a lot of power."
-
-Arcot pointed out the places where they could be put; also, he replaced some of the old induction coils with one of his new storage cells and got far higher efficiency from the tubes.
-
-But principally, it was something to do.
-
-Indeed, it was so thoroughly something to do that the six hours had almost elapsed before they realized it. In a very short time, they returned again to the control room and strapped themselves in.
-
-===Chinese===
-"好主意，"韦德说，"只要你能在那个外壳里找到空间的话。"
-
-"我想可以。我们实际上只需要加几个调谐装置，它们不需要太大的功率。"
-
-阿科特指出了可以安装的位置；此外，他用一个新型储能电池替换了旧的感应线圈，大大提高了电子管的效率。
-
-但最主要的是，有事可做了。
-
-事实上，这件事做得太投入了，以至于六小时几乎过完了他们才意识到。很快，他们又回到了控制室，绑好安全带。
-
-===Original===
 Arcot reached toward the little red switch that controlled the titanic energies of the huge coil below and pulled it back a quarter of the way.
 
 "There go the ghosts!" he said. The images had quickly disappeared, seemingly leaping away from them at terrific speed as the space in which the ship was enclosed opened out more and more and the curvature decreased. They were further away from themselves!
@@ -2319,7 +2297,7 @@ Morey floated over to the cameras and began to take pictures.
 "Not enough to make any difference," Arcot contradicted. "We're moving away from it in a straight line, and that thing is three quintillion miles away. We're not moving fast enough to cause any measurable contraction in a time exposure. As for having a steady platform, this ship weighs a quarter of a million tons and is held by gyroscopes. We won't shake it."
 
 ===Chinese===
-透过光金属墙壁和漆黑空旷的太空，他们的视野如此清晰，以至于完全丧失了距离感。它更像是他们宇宙的微缩模型——一个漂浮在他们身后不远处的小东西，纹丝不动，散发着微弱的光芒，一种无热的照明，使黑暗观测室中的一切都微微发亮。那是三亿颗恒星在三十万亿亿英里外的光芒！它看起来很小，是因为没有任何东西可以与之比较。
+透过光金属墙壁和漆黑空旷的太空，他们的视野如此清晰，以至于完全丧失了距离感。它更像是他们宇宙的微缩模型——一个漂浮在他们身后不远处的小东西，纹丝不动，散发着微弱的光芒，一种无热的照明，使黑暗观测室中的一切都微微发亮。那是三亿颗恒星在三百亿亿英里外的光芒！它看起来很小，是因为没有任何东西可以与之比较。
 
 那漂浮的小光盘真是美得惊人。
 
@@ -2327,7 +2305,7 @@ Morey floated over to the cameras and began to take pictures.
 
 "我想给它拍张彩色照片，"几分钟后他说，"但这需要通过反射望远镜直接拍摄，还要长时间曝光。我做不到；飞船在移动。"
 
-"移动速度不足以产生任何影响，"阿科特反驳道。"我们正在直线远离它，而那东西在三十万亿亿英里外。我们的速度不够快，长时间曝光不会产生可测量的收缩。至于稳定的平台——这艘船重二十五万吨，由陀螺仪固定。我们不会摇晃它。"
+"移动速度不足以产生任何影响，"阿科特反驳道。"我们正在直线远离它，而那东西在三百亿亿英里外。我们的速度不够快，长时间曝光不会产生可测量的收缩。至于稳定的平台——这艘船重二十五万吨，由陀螺仪固定。我们不会摇晃它。"
 
 ===Original===
 While Morey took the time exposure, Arcot looked at the enlarged image in the telectroscope and tried to make angular measurements from the individual stars. This he found impossible. Although he could spot Betelgeuse and Antares because of their tremendous radiation, they were too close together for measurements; the angle subtended was too small.
@@ -2359,7 +2337,7 @@ The nebulae ahead were still invisible to the naked eye except as points, but th
 Arcot dived for the control room, while Morey shut off the telectroscope and put the latest photographs in the file.
 
 ===Chinese===
-前方的星云用肉眼仍然只是光点，但远程望远镜最终揭示出其中一个明显比其他的更近。它似乎是一个年轻的岛宇宙（Island Universe），因为在中心旋涡中仍有大片气体和尘埃云，恒星将从中诞生——一个巨大的气体云，延伸数十亿英里。
+前方的星云用肉眼仍然只是光点，但远程望远镜最终揭示出其中一个明显比其他的更近。它似乎是一个年轻的岛宇宙（Island Universe），因为在中心旋涡中仍有大片气体和尘埃云，恒星将从中诞生——一个巨大的气体云，延伸一千万亿英里。
 
 "我们朝那个飞去？"当莫里完成观测时，阿科特终于问道。
 
@@ -2403,7 +2381,7 @@ He had just begun his preparations in the kitchen when suddenly the *Ancient Mar
 ===Chinese===
 十小时后，阿科特完成了隐身装置在太空服中的安装，这让他很失望。他测试了一下，然后寻找其他事情做，同时韦德和莫里在为自己的太空服做最后的收尾工作。
 
-莫里下来了，韦德完成后（又花了十五分钟），他接替了值班。
+莫里下来了，韦德又花了十五分钟完成自己的安装后，便去轮休了。
 
 阿科特去了图书室，莫里在下面工作。富勒上来找事做，想到了一个绝妙的主意——准备一顿饭。
 
@@ -2441,7 +2419,7 @@ There was a sudden crash and a fuse went out below—a fuse made of a silver bar
 
 "**宇宙射线！**"阿科特大喊。"**高浓度！**"
 
-他猛拍开关，沉重的光金属（relux）屏蔽板瞬间覆盖了飞船的每一扇窗户。
+他猛拍开关，沉重的反光金属（relux）屏蔽板瞬间覆盖了飞船的每一扇窗户。
 
 突然一声巨响，下方一根保险丝烧断了——那是一根两英尺粗的银条保险丝！刹那间，燃烧的火花火焰腾起又熄灭。飞船疯狂地翻腾着，在包围它的巨大宇宙力量中剧烈摇晃——那是产生宇宙中最高能量形式的力量！
 
@@ -2551,7 +2529,7 @@ When Morey woke, some hours later, he found Arcot still at work on his calculati
 ===Chinese===
 "嘿！"他说着，一纵身坐到阿科特旁边的椅子上，"我还以为你会在盯着防备更多的宇宙射线呢！"
 
-"一个有趣的错觉，不是吗？"阿科特平静地反问，"事实上，我一直在忙着做些计算。我认为我们再遇到这样一个区域的概率大约是万亿亿亿亿分之一。考虑到这些概率，我认为我们不需要担心。我不明白我们怎么会碰上一个——但撞上一个的概率总比撞上两个的概率要高。"
+"一个有趣的错觉，不是吗？"阿科特平静地反问，"事实上，我一直在忙着做些计算。我认为我们再遇到这样一个区域的概率大约是一亿亿亿分之一。考虑到这些概率，我认为我们不需要担心。我不明白我们怎么会碰上一个——但撞上一个的概率总比撞上两个的概率要高。"
 
 ===Original===
 Just then Fuller stuck his head in the door.
@@ -2633,7 +2611,7 @@ The flashlights, equipped as they were with storage coils for power, were actual
 ===Chinese===
 几分钟后，阿科特、莫里和富勒走出气闸，开始工作，使用强光手电筒检查外壳是否有任何可能的应力迹象。
 
-这些手电筒实际上配备了储能线圈，是强力的探照灯，但在真空的太空中，光线是完全不可见的。只有当它们以特定角度照射到反射内壁并直接反射到观察者眼中时，才能被看到。光金属壁是透明的，自然不可见；而光滑的反光金属（relux）会百分之百地反射入射光，不会被照亮，因为照亮是光线散射的结果。
+这些手电筒实际上配备了储能线圈，是强力的探照灯，但在真空的太空中，光线是完全不可见的。只有当它们以特定角度照射到反光金属内壁并直接反射到观察者眼中时，才能被看到。光金属壁是透明的，自然不可见；而光滑的反光金属（relux）会百分之百地反射入射光，不会被照亮，因为照亮是光线散射的结果。
 
 ===Original===
 It was necessary to look closely and pass the beams over every square inch of the surface. However, a crack would be rough, and hence would scatter light and be even more readily visible than otherwise.
@@ -2649,7 +2627,7 @@ To their great relief, after an hour and a half of careful inspection, none of t
 Again they hurled through space, the twin ghost ships following them closely. Hour after hour the ship went on. Now they had something else to do. They were at work calculating some problems that Arcot had suggested in connection with the velocities of motion that had been observed in the stars at the edge of the island universe they were approaching. Since these stars revolved about the mass of the entire galaxy, it was possible to calculate the mass of the entire universe by averaging the values from several stars. Their results were not exact, but they were reliable enough. They found the universe to have a mass of two hundred and fifty million suns, only a little less than the home Galaxy. It was an average-sized nebula.
 
 ===Chinese===
-他们再次在太空中疾驰，两艘幽灵般的伴船紧随其后。飞船一小时又一小时地前进着。现在他们有其他事情要做。他们正在计算阿科特提出的关于他们正在接近的岛状宇宙边缘恒星观测到的运动速度的问题。由于这些恒星围绕整个星系的质量运转，因此可以通过对几颗恒星的数值取平均值来计算整个宇宙的质量。他们的结果不太精确，但足够可靠。他们发现这个宇宙的质量相当于两亿五千万个太阳，只比母星系（home Galaxy）略小。这是一个中等大小的星云。
+他们再次在太空中疾驰，两艘幽灵般的伴船紧随其后。飞船一小时又一小时地前进着。现在他们有其他事情要做。他们正在计算阿科特提出的关于他们正在接近的岛宇宙边缘恒星观测到的运动速度的问题。由于这些恒星围绕整个星系的质量运转，因此可以通过对几颗恒星的数值取平均值来计算整个宇宙的质量。他们的结果不太精确，但足够可靠。他们发现这个宇宙的质量相当于两亿五千万个太阳，只比母星系（home Galaxy）略小。这是一个中等大小的星云。
 
 ===Original===
 Still the hours dragged as they came gradually nearer their goal﻿—gradually, despite their speed of twenty-four light years per second!
@@ -2659,7 +2637,7 @@ At the end of the second day after their trouble with the cosmic ray field, they
 ===Chinese===
 时间依然过得很慢，尽管他们以每秒二十四光年的速度前进，他们还是在逐渐接近目标！
 
-在遭遇宇宙射线场后的第二天结束时，他们停下来进行观测。现在他们离岛状宇宙如此之近，恒星在前方展开成一个巨大的圆盘。
+在遭遇宇宙射线场后的第二天结束时，他们停下来进行观测。现在他们离岛宇宙如此之近，恒星在前方展开成一个巨大的圆盘。
 
 ===Original===
 "About three hundred thousand light years distant, I should guess," said Morey.
@@ -2779,7 +2757,7 @@ As they rushed through space, the distorted stars shining vividly before them, t
 
 "有多远？"阿科特问。
 
-"大约三十光年，"莫里回答，热切地注视着那颗恒星。
+"大约三十光世纪，"莫里回答，热切地注视着那颗恒星。
 
 ===Original===
 They drove on in silence. Then, suddenly, Morey cried out: "Look! It's gone!"
@@ -2901,7 +2879,7 @@ Morey and the others came back with their suits. Arcot donned his, and adjusted 
 ===Chinese===
 很难想象，那场将冰冷、荒凉的死亡带给这个世界居民的灾难是何等巨大——一个智慧种族的死亡。
 
-阿科特终于开口了。“我来降落飞船。我想我们离开船是安全的。把宇航服拿出来，确保所有储气罐都充好气，加热器正常工作。这里会比太空更冷。在外面，我们只受到辐射冷却，但那些溪流很可能是液态氮、氧和氩，还有一层稀薄的氢、氦和氖大气，温度大约冷却到了绝对零度五十度左右。我们会通过传导和对流被冷却。”
+阿科特终于开口了。“我来降落飞船。我想我们离开船是安全的。把宇航服拿出来，确保所有储气罐都充好气，加热器正常工作。这里会比太空更冷。在外面，我们只受到辐射冷却，但那些溪流很可能是液态氮、氧和氩，还有一层稀薄的氢、氦和氖大气，温度大约冷却到了绝对零度以上五十度左右。我们会通过传导和对流被冷却。”
 
 当其他人准备好宇航服时，他轻轻将飞船降到雪地上。它陷入了近十英尺深的积雪中。他打开强力探照灯，扫射飞船周围。在温暖的光束下，冻结的气体蒸发了，片刻之间，他清理出了飞船周围的区域。
 
@@ -3043,7 +3021,7 @@ They went back to the ship, floating through the last remnants of this world’s
 
 “那么，我们离开这座死城吧！”韦德说。
 
-这种压抑感甚至超过了太空广阔孤寂所引发的。没有人比与死者共处时更感孤独，人们开始意识到，最初的《古代水手号》（Ancient Mariner）中的主人公与陌生的同伴在一起，比他们身处千万光年太空深处时还要孤独。
+这种压抑感甚至超过了太空广阔孤寂所引发的。没有人比与死者共处时更感孤独，人们开始意识到，最初的“古代水手号”（Ancient Mariner）中的主人公与陌生的同伴在一起，比他们身处千万光年太空深处时还要孤独。
 
 他们回到飞船，飘浮着穿过这个世界最后的大气层，穿越冰冻气体的寒冷，回到飞船令人振奋、温暖的内部。
 
@@ -3165,7 +3143,7 @@ Arcot looked at him. “And where are your savages going to come from? There are
 “Oh.” Morey looked a little sheepish.
 
 ===Chinese===
-在下方，他绘制了这个冰冻世界的行星系，并将从他们所在的行星到中央恒星的距离标记为“u”。这样，发现者可以推断出他们来自两百亿单位之外，其中以三亿英里作为单位；也就是说，他们来自另一个银河系。任何有足够智慧到达这个冰冻世界的生物当然都能理解这一点！
+在下方，他绘制了这个冰冻世界的行星系，并将从他们所在的行星到中央恒星的距离标记为“u”。这样，发现者可以推断出他们来自两千亿单位之外，其中以三亿英里作为单位；也就是说，他们来自另一个银河系。任何有足够智慧到达这个冰冻世界的生物当然都能理解这一点！
 
 “由于这个行星的一年大约是我们八倍，”阿科特继续说道，“我表明我们是在灾难发生后大约五百年来到这里的。”他指着其他几幅图。
 
@@ -3199,7 +3177,7 @@ Gradually, Arcot lifted the ship, and, as they headed out into space, they could
 
 渐渐地，阿科特抬升飞船，当他们驶向太空时，可以看到冰冻的平原在身后逐渐远去。仿佛一种压抑的孤独感随着他们飞入永恒群星的广阔空间而消散了。
 
-## X
+## X / 第十章
 
 ===Original===
 Arcot looked speculatively at the star field in the great broad window before him. "We'll want to find another G-0 sun, naturally, but I don't think we ought to go directly from here. If we did, we'd have to do a lot of backtracking to get back to this dead star. I suggest we go back to the edge of this galaxy, taking pictures on the way out, so that any future investigators can come in directly. It'll only take a few hours."
@@ -3221,7 +3199,7 @@ Then out to the edge of the galaxy they went, out toward their own universe.
 ===Chinese===
 阿科特拨动红色开关，飞船以半速飞射而去。他们看着白矮星的绿色影像逐渐变暗，随后突然亮了起来——因为他们的速度超过了五百年前从那颗恒星发出的光。
 
-他们停下来拍更多照片，以便标记航路。每隔一光年就停一次，直到那颗恒星变成一个暗淡的光点，几乎淹没在周围无数星辰之中。
+他们停下来拍更多照片，以便标记航路。每隔一光世纪（一百光年）就停一次，直到那颗恒星变成一个暗淡的光点，几乎淹没在周围无数星辰之中。
 
 然后他们向银河系边缘飞去，朝着自己的宇宙前进。
 
@@ -3481,7 +3459,7 @@ Fuller whispered to Morey out of the corner of his sagging mouth. "What on Earth
 "It's a dead white dwarf—a 'black dwarf', you might say," Morey replied. "As the density of such matter increases, the volume of the star depends less and less on its temperature. In a dwarf with the mass of the sun, the temperature effect is negligible; it's the action of the forces within the electron-nucleon gas which makes up the star that reigns supreme.
 
 ===Chinese===
-"那是一颗死去的白矮星——或者说'黑矮星'，"莫里答道。"随着这类物质密度的增加，恒星的体积越来越不取决于温度。在一颗质量与太阳相当的矮星中，温度效应可以忽略不决；起主导作用的是构成恒星的电子-核子气体内部的力。
+"那是一颗死去的白矮星——或者说'黑矮星'，"莫里答道。"随着这类物质密度的增加，恒星的体积越来越不取决于温度。在一颗质量与太阳相当的矮星中，温度效应可以忽略不计；起主导作用的是构成恒星的电子-核子气体内部的力。
 
 ===Original===
 "It's been shown that if a white dwarf—or a black one—is increased in mass, it begins to decrease sharply in volume after a certain point is reached. In fact, no *cold* star can exist with a volume greater than about one and a half times the mass of the sun—as the mass increases and the pressure goes up, the star shrinks in volume because of the degenerate matter in it. At a little better than 1.4 times the mass of the sun—our sun, I mean: Old Sol—the star would theoretically collapse to a point.
@@ -3510,7 +3488,7 @@ And when they finally did, Wade looked at the sky above them and shouted: "Say, 
 轨道稳定后，韦德仰望天空喊道："嘿，快看！那些条纹是什么？"
 
 ===Original===
-Arcing up from the surface of the dull red plain below them and going over the ship, were several dim streaks of light across the sky. One of them was brighter than the rest, a bright white streak. The streaks didn't move; they seemed to have been painted on the sky overhead, glowing bands of unwavering稳定 light.
+Arcing up from the surface of the dull red plain below them and going over the ship, were several dim streaks of light across the sky. One of them was brighter than the rest, a bright white streak. The streaks didn't move; they seemed to have been painted on the sky overhead, glowing bands of unwavering light.
 
 ===Chinese===
 从下方暗红色平原的表面弧形升起，越过飞船上方，天空中有几道暗淡的光带。其中一道比其他的更亮，是一条明亮的白色光带。这些光带并不移动；它们仿佛被画在头顶的天空上，是恒定发光的稳定光带。
@@ -3703,7 +3681,7 @@ Morey nodded. "Check. And that gives us a distance of two million miles apart."
 ===Chinese===
 "你打算怎么做？"韦德恼怒地问，"打败约书亚吗？他让太阳停止不动，但这是要把它们扔来扔去的活儿！"
 
-"是的，"阿科特平静地同意道，"我打算以某种方式抛出那颗恒星，让我们能从双场之间逃脱！我们可以在锤子和铁砧之间逃脱，当数百万吨的物质相互撞击时。"
+"是的，"阿科特平静地同意道，"我打算以某种方式抛出那颗恒星，让我们能从双场之间逃脱！我们可以在锤子和铁砧之间逃脱，当数百亿亿吨的物质相互撞击时。"
 
 "你打算实现这一点？"韦德敬畏地问，想到两颗恒星相互坠落的景象，"好吧，我可不想待在附近。"
 
@@ -3769,7 +3747,7 @@ The work of readjusting the projectors for greater power was completed in an hou
 
 在太空中，漂浮在飞船周围，他们仍然失重，因为他们也受到离心力的支撑。
 
-重新调整投射器以获得更大功率的工作在一个半小时内完成，这仍然留出了二十多个小时才能使用它们。在接下来的十小时里，他们将巨大的储能线圈充满电，让通往它们的电路保持断开状态，只由继电器控制。这将使线圈保持充电状态，随时准备启动。
+重新调整投射器以获得更大功率的工作在一小时一刻钟内完成，这仍然留出了二十多个小时才能使用它们。在接下来的十小时里，他们将巨大的储能线圈充满电，让通往它们的电路保持断开状态，只由继电器控制。这将使线圈保持充电状态，随时准备启动。
 
 ===Original===
 Finally, Wade dusted off his hands and said: "We're all ready to go mechanically, and I think it would be wise if we were ready physically, too. I know we're not very tired, but if we sit around in suspense we'll be as nervous as cats when the time comes. I suggest we take a couple of sleeping tablets and turn in. If we use a mild shock to awaken us, we won't oversleep."
@@ -3873,9 +3851,9 @@ He reached out with an arm that seemed to be made of dry dust, ready to crumble;
 They were in hyperspace; beside them rode the twin ghost ships.
 
 ===Chinese===
-数小时后，阿科特（Arcot）恢复了知觉。飞船里一片寂静。他依然被安全带固定在控制室的座椅上。反光金属（relux screens）已经就位，一切完全平静。他不知道飞船是静止的，还是正以超光速在太空中疾驰，他半清醒时的第一个冲动就是想看看外面。
+数小时后，阿科特（Arcot）恢复了知觉。飞船里一片寂静。他依然被安全带固定在控制室的座椅上。反光金属（relux）屏蔽板已经就位，一切完全平静。他不知道飞船是静止的，还是正以超光速在太空中疾驰，他半清醒时的第一个冲动就是想看看外面。
 
-他伸出一只手臂，那手臂仿佛由干尘构成，随时可能碎裂；而且完全不听使唤。他的神经狂乱地跳动着。他拉下正在摸索的开关，电机启动，反光金属随之降下。
+他伸出一只手臂，那手臂仿佛由干尘构成，随时可能碎裂；而且完全不听使唤。他的神经狂乱地跳动着。他拉下正在摸索的开关，电机启动，反光金属屏蔽板随之降下。
 
 他们正处于超空间之中；旁边伴行着两艘幽灵般的孪生飞船。
 
@@ -3937,7 +3915,7 @@ They had already prepared a meal, and Arcot was promptly hustled to the galley. 
 “I have an idea,” said Arcot. “I’m hungry! You wait until after I’ve eaten, and I’ll talk.” He fell to on the food.
 
 ===Chinese===
-“这个嘛，”莫里严肃地回答，“正是我们想问你的。我们连一点头绪都没有。我们总共睡了两天，现在我们离所有的宇宙岛（Island Universes）都太远了，根本分辨不出哪个是哪个。我们完全不知道自己在哪儿。
+“这个嘛，”莫里严肃地回答，“正是我们想问你的。我们连一点头绪都没有。我们总共睡了两天，现在我们离所有的岛宇宙（Island Universes）都太远了，根本分辨不出哪个是哪个。我们完全不知道自己在哪儿。
 
 “我让船停了下来；我们只是在漂浮。我确实不知道发生了什么，但我希望你可能有点想法。”
 
@@ -4007,7 +3985,7 @@ The rest looked at the glowing point of the nebula. Out in space, a star is a ha
 It was as good a course as any, and the ship’s own inertia recommended it; they had only to redirect the ship with greater accuracy.
 
 ===Chinese===
-其他人望向那星云发光的点。在太空中，恒星是一个坚硬、明亮、没有维度的光点。但星云却带着微弱的雾气发光；它们太远了，从不会有恒星那样的明亮光芒，但它们如此巨大，尺度如此宏伟，以至于即使横跨数百万光年的空间，它们看起来也像是边缘模糊不清的小小发光圆盘。当人们透过透明的金属（lux metal）舷窗望出去时，他们看到了柔软的黑色太空帷幕上那模糊的光点。
+其他人望向那星云发光的点。在太空中，恒星是一个坚硬、明亮、没有维度的光点。但星云却带着微弱的雾气发光；它们太远了，从不会有恒星那样的明亮光芒，但它们如此巨大，尺度如此宏伟，以至于即使横跨数百万光年的空间，它们看起来也像是边缘模糊不清的小小发光圆盘。当人们透过透明的光金属（lux metal）舷窗望出去时，他们看到了柔软的黑色太空帷幕上那模糊的光点。
 
 这个方向跟其他方向一样好，而且飞船自身的惯性也推荐它；他们只需更精确地调整航向即可。
 
@@ -4159,7 +4137,7 @@ The planets were rather more massive than those of Sol. The innermost planet had
 The next, which Morey called Terra, was very much like Earth. At a distance of a hundred and twenty-four million miles from the sun, it must have received almost the same amount of heat that Earth does, for this sun was considerably brighter than Sol.
 
 ===Chinese===
-这些行星的质量比太阳系的行星要大得多。最内层行星的直径是水星的一又三分之一倍，距离主星四百万英里。他将其命名为赫尔墨斯（Hermes）。下一颗行星，他命名为阿佛洛狄忒（Aphrodite），即希腊神话中对应罗马维纳斯的女神，只比金星稍大一点，距离主星约八千万英里——离中心恒星七千五百万英里。
+这些行星的质量比太阳系的行星要大得多。最内层行星的直径是水星的一又三分之一倍，到主星的距离比水星远四百万英里。他将其命名为赫尔墨斯（Hermes）。下一颗行星，他命名为阿佛洛狄忒（Aphrodite），即希腊神话中对应罗马维纳斯的女神，只比金星稍大一点，到主星的距离比金星远约八百万英里——离中心恒星七千五百万英里。
 
 接下来的一颗，莫里称之为特拉（Terra），与地球非常相似。距离恒星一亿两千四百万英里，它接收的热量必然与地球几乎相同，因为这颗恒星比太阳明亮得多。
 
@@ -4285,7 +4263,7 @@ Arcot dropped the ship swiftly until they were hovering a bare hundred feet over
 
 阿科特迅速降低飞船高度，直到他们悬停在湖面上方仅一百英尺处。一条小溪蜿蜒从山坡流下，另一条则引导清澈的溢流水远去。
 
-"我怀疑这个湖里有什么大家伙，"阿科特缓缓说道，若有所思。"不过，即便是小鱼也可能是致命的。我们还是稳妥起见，把所有生命形式——细菌也好，其他也好——统统清除。稍稍调高分子运动射线，充分扩散，就能解决问题。"
+"我觉得这个湖里不太可能有什么大家伙，"阿科特缓缓说道，若有所思。"不过，即便是小鱼也可能是致命的。我们还是稳妥起见，把所有生命形式——细菌也好，其他也好——统统清除。稍稍调高分子运动射线，充分扩散，就能解决问题。"
 
 ===Original===
 Since the molecular ray directed the motion of the molecules of matter, it prevented chemical reactions from taking place, even when greatly diffused; all the molecules tend to go in the same direction to such an extent that the delicate balance of chemical reactions that is life is upset. It is too delicate a thing to stand any power that upsets the reactions so violently. All things are killed instantly.
@@ -4315,7 +4293,7 @@ Arcot was carrying a load of food in a box. He had neutralized his weight until,
 ===Chinese===
 每个人都穿着动力服来协助搬运物资，因为这里的重力略高于地球。气压的差异小到几乎难以察觉；他们甚至将飞船内部的气压也做了相应调整。
 
-他们打算在这里停留一阵。能再次躺在温暖的阳光下真是惬意——惬意得让人几乎忘记了自己身处距离家园星球数万亿光年之遥的异星。头顶那颗温暖耀眼的恒星并非老家的太阳（Old Sol），这一点实在难以意识到。
+他们打算在这里停留一阵。能再次躺在温暖的阳光下真是惬意——惬意得让人几乎忘记了自己身处距离家园星球数万亿英里之遥的异星。头顶那颗温暖耀眼的恒星并非老家的太阳（Old Sol），这一点实在难以意识到。
 
 阿科特搬着一箱食物。他将自身重量中和，连人带物大约只有一百磅。这样做是为了让他能拖着一根软管走向水面，好用作水泵的进水管。
 
@@ -4365,7 +4343,7 @@ Arcot grabbed Morey's leg and turned his power down until he had a weight of fif
 
 "只要你赶紧把这该玩艺儿拆下来——或者在我脚上绑块铅锭，我就不窜了！"莫里一边回答，一边开始拆卸装置的绑带。
 
-"你最好先别动，"阿科特说，"你现在要是把它拆了，我们肯定得用'古代水手号'去追它。它会产生一个人类根本承受不了的加速度——大概五千个重力加速度，如果箭管能撑住的话。而且那上面装有隐形装置，你就会损失一套宝贵的隐形服。克制一下，小伙子，我去给你弄个新的控制旋钮。
+"你最好先别动，"阿科特说，"你现在要是把它拆了，我们肯定得用'古代水手号'去追它。它会产生一个人类根本承受不了的加速度——大概五千个重力加速度，如果电子管能撑住的话。而且那上面装有隐形装置，你就会损失一套宝贵的隐形服。克制一下，小伙子，我去给你弄个新的控制旋钮。
 
 "韦德，给这小子找块石头压着。最好绑在他脖子上，免得他忘了又飘进太空。在太空中找那么个小东西可麻烦了，我答应过他父亲，如果还剩点什么东西的话会把遗体带回去。"他松开了莫里，韦德递给他一块大石头。
 
@@ -4577,7 +4555,7 @@ The alien ships slowed as they approached and spread out in a great fan-shaped c
 ===Chinese===
 "我们就安安静静地悬在这里，看看他们怎么做，"阿科特建议道。
 
-"古代水手号"号（Ancient Mariner）静静地悬停在逼近的庞大战斗舰队面前。在金色的阳光下，闪亮的船体如一件艺术品，等待着逼近的飞船。
+"古代水手号"（Ancient Mariner）静静地悬停在逼近的庞大战斗舰队面前。在金色的阳光下，闪亮的船体如一件艺术品，等待着逼近的飞船。
 
 外星飞船在接近时减速，展开成一个巨大的扇形新月阵。
 
@@ -4591,7 +4569,7 @@ The whole mighty fabric of the ship creaked as the titanic load came upon it. Th
 The mighty lux beams withstood the stress, however, and the ship came to a halt, then was swiftly backing away from the alien battle fleet.
 
 ===Chinese===
-突然，"古代水手号"号猛地一跃，以惊人的速度朝他们冲去，加速度之大，阿科特差点被震得失去意识。要不是飞船质量巨大，他早就晕过去了。要让如此巨大的质量产生那么大的加速度，需要巨大的力量——一股连敌方舰队都被震得摇晃的力量！
+突然，"古代水手号"猛地一跃，以惊人的速度朝他们冲去，加速度之大，阿科特差点被震得失去意识。要不是飞船质量巨大，他早就晕过去了。要让如此巨大的质量产生那么大的加速度，需要巨大的力量——一股连敌方舰队都被震得摇晃的力量！
 
 但尽管来得突然，阿科特还是成功将动力反转，利用分子驱动力抵消了外星人施加的引力。
 
@@ -4623,9 +4601,9 @@ Morey was startled for an instant as the ship and his companions disappeared aro
 Arcot turned and raced swiftly far off to one side, behind the strange ships, and hovered over the great cliff that made the edge of the cleft that was the river bed. Then he snapped the ship into full visibility.
 
 ===Chinese===
-"古代水手号"号突然向上跃起，速度快得敌舰上的人都看不清。然后，当他们转身追踪飞船的突然运动时——*它不见了！*
+"古代水手号"突然向上跃起，速度快得敌舰上的人都看不清。然后，当他们转身追踪飞船的突然运动时——*它不见了！*
 
-"古代水手号"号消失了！
+"古代水手号"消失了！
 
 当飞船和同伴在身边消失时，莫里一瞬间惊呆了，但他随即明白了发生了什么。阿科特启动了隐形装置！
 
@@ -4683,7 +4661,7 @@ The pale glow of the molecular beam reached out its ghostly finger and touched t
 Instantly, with the collapse of the beam that held it, the *Ancient Mariner* shot backward, away from the scene of the battle. Arcot snapped off the drive and turned on the invisibility apparatus. They hung motionless, silent and invisible in the air, awaiting developments.
 
 ===Chinese===
-突然，"古代水手号"号再次被猛烈地拉扯。显然，外星人没有被他们的力量展示吓倒，他们的射线再次抓住了地球人的飞船，以巨大的加速度拖拽着。但这次飞船朝城市方向飞去，被一座低矮坚固的建筑——保护射线投射器所在之处——的射线捕获。
+突然，"古代水手号"再次被猛烈地拉扯。显然，外星人没有被他们的力量展示吓倒，他们的射线再次抓住了地球人的飞船，以巨大的加速度拖拽着。但这次飞船朝城市方向飞去，被一座低矮坚固的建筑——保护射线投射器所在之处——的射线捕获。
 
 阿科特再次启动驱动飞船的强大动力单元，对抗射线的拉力。
 
@@ -4693,7 +4671,7 @@ Instantly, with the collapse of the beam that held it, the *Ancient Mariner* sho
 
 分子射线苍白的光芒伸出鬼魅般的手指，触碰了厚壁的射线投射器建筑。突然，一道能量释放的闪光，塔楼被高高抛向空中，只在地上留下一个巨大的坑洞。
 
-随着束缚射线的崩塌，"古代水手号"号立刻向后射出，远离战场。阿科特关闭驱动，启动隐形装置。他们一动不动地悬在空中，无声无息，隐形不见，等待事态发展。
+随着束缚射线的崩塌，"古代水手号"立刻向后射出，远离战场。阿科特关闭驱动，启动隐形装置。他们一动不动地悬在空中，无声无息，隐形不见，等待事态发展。
 
 ===Original===
 In close formation, one group of ships blocked the opening in the wall of rays that the removal of one projector building had caused. Three other ships went to investigate the wreck of the building that had fallen a mile away.
@@ -4761,7 +4739,7 @@ Arcot cut off the invisibility tubes. Instantly, all the enemy ships in the neig
 ===Chinese===
 阿科特看了看太阳。"我们现在在赤道以北很远的地方。我们飞到空气稀薄的高空，加速飞行，进入南温带。看看能不能在那里找到一些更倾向和平的人。"
 
-阿科特关闭了隐形管。瞬间，附近所有敌舰都转身以最高速度朝他们冲来。但闪闪发光的"古代水手号"号冲向深蓝色的天穹，片刻之后便消失在他们的视野中。
+阿科特关闭了隐形管。瞬间，附近所有敌舰都转身以最高速度朝他们冲来。但闪闪发光的"古代水手号"冲向深蓝色的天穹，片刻之后便消失在他们的视野中。
 
 "他们很有勇气，"阿科特俯瞰着沉入视线之外的城市说。"与已知的敌人作战，无论多么致命，所需要的勇气还不到与未知敌人力量——那种能拆山毁城、把堡垒像玩具一样抛向空中的力量——作战的四分之一。"
 
@@ -4931,7 +4909,7 @@ They had such cities. The *Ancient Mariner* had penetrated less than a hundred m
 
 “我要朝那里飞去，”他告诉其他人。“如果这些人正与另一个星球上我们极其敌对的朋友交战，他们很可能也会把城市建在山里。”
 
-他们确实有这样的城市。《古代水手号》（*Ancient Mariner*）沿着山脉的蜿蜒路线飞行了不到一百英里，就看到前方远处一座巨大的锥形城市。这座城市比另一个星球上的城市更高、更大，锥体从实际的城市建筑上方延伸得更高，为飞行器留下了更多空间。
+他们确实有这样的城市。“古代水手号”（*Ancient Mariner*）沿着山脉的蜿蜒路线飞行了不到一百英里，就看到前方远处一座巨大的锥形城市。这座城市比另一个星球上的城市更高、更大，锥体从实际的城市建筑上方延伸得更高，为飞行器留下了更多空间。
 
 ===Original===
 Arcot stopped and watched the city a long time through the telescope. It seemed similar to the others in all respects. The same type of needle-like ships floated in the air above it, and the same type of cone ray projectors nestled in the base of the city’s invisible protection.
@@ -4951,7 +4929,7 @@ Arcot kept the ship motionless. He knew that their only weapon was the magnetic 
 
 突然，没有任何明显的预警信号，所有空中交通都陷入混乱——然后消失了。每艘飞船似乎都躲进了某个看不见的避难所。
 
-几分钟内，一支战舰舰队正朝着无形屏障飞来。接着它出来了，形成一个巨大的半圆柱体，高四分之一英里，半径四分之一英里，他们向《古代水手号》逼近。
+几分钟内，一支战舰舰队正朝着无形屏障飞来。接着它出来了，形成一个巨大的半圆柱体，高四分之一英里，半径四分之一英里，他们向“古代水手号”逼近。
 
 阿科特保持飞船静止。他知道他们唯一的武器是磁力射线；否则他们早就赢得战争了。而且他知道自己能够应对磁力。
 
@@ -4969,7 +4947,7 @@ The pilot was a man much like Arcot; quite tall, and of tremendous girth, with a
 With equal curiosity, the man stared at Arcot, floating in the air without apparent means of support.
 
 ===Chinese===
-飞船缓慢前进。最终，它们在距离地球飞船四分之一英里的地方停了下来。一艘单独的飞船脱离舰队，向《古代水手号》靠近，距离不到几百英尺。
+飞船缓慢前进。最终，它们在距离地球飞船四分之一英里的地方停了下来。一艘单独的飞船脱离舰队，向“古代水手号”靠近，距离不到几百英尺。
 
 阿科特迅速站起身来。“莫里，你来操控。显然他们想谈判，而不是战斗。我要过去。”
 
@@ -5099,7 +5077,7 @@ A moment later, he was again back on the floor, rubbing his back. He shook his h
 
 阿科特将体重调至零，轻轻飘出舱口。他在舱口上方约六英尺处升起，然后示意托洛斯抓住他的双脚，一手一只。托洛斯用钢铁般的手握住他的脚踝，踏下了平台。
 
-他们立刻下坠，因为动力服没有调整以适应这个重量。阿科特痛苦地叫了一声，托洛斯因为没有飘起来而惊讶，不自觉地抓得更紧了。阿科特迅速开启更多动力，当感到重量迅速增加时，他倒吸一口气。他估计托洛斯的体重大约两百七十磅——实际上接近三百五十磅！不过很快，他就调整好了重量，他们轻松地飘向《古代水手号》。
+他们立刻下坠，因为动力服没有调整以适应这个重量。阿科特痛苦地叫了一声，托洛斯因为没有飘起来而惊讶，不自觉地抓得更紧了。阿科特迅速开启更多动力，当感到重量迅速增加时，他倒吸一口气。他估计托洛斯的体重大约两百七十磅——实际上接近三百五十磅！不过很快，他就调整好了重量，他们轻松地飘向“古代水手号”。
 
 他们飘进飞船的门，一进入内部，托洛斯就松开了手。阿科特立刻以三百五十磅的重量撞向了天花板！
 
@@ -5242,7 +5220,7 @@ In sudden anxiety and concern, Torlos stared into Arcot’s eyes. And in that lo
 
 “I understand,” Arcot thought. He turned to Morey and spoke in English, which Torlos could not understand. “Morey, we’re going to see the top man here. He rules the army, which runs everything. You and I will go, and leave Wade and Fuller behind as a rear guard. It may not be dangerous, but after being chased off one world, we ought to be as careful as possible.
 
-“我们将全副武装，并始终保持无线电联系。照看好自己；在了解他们是哪类人之前，我们甚至不能让他们碰这艘飞船。”
+“We’ll go fully armed, and we’ll stay in radio contact at all times. Watch yourselves; we don’t want them even to touch this ship until we know what kind of people they are.”
 
 ===Chinese===
 “我们首先访问了这个星系的第三个世界，”阿科特告诉外星人，“但他们拒绝了我们。我们试图表示友好，但他们立刻攻击了我们。为了避免受损，我们不得不摧毁他们一座城市防护光束建筑。”这最后一个想法很难传达；阿科特在脑海中描绘了一幅场景：光束建筑被从地面撕裂，抛向空中。
@@ -5269,7 +5247,7 @@ In sudden anxiety and concern, Torlos stared into Arcot’s eyes. And in that lo
 They had followed the Satorian ships toward the city. The giant magnetic ray barrier opened for them, and the *Ancient Mariner* followed. They were inside the alien city.
 
 ===Chinese===
-他们已经跟随萨托飞船朝城市飞去。巨大的磁力射线屏障为他们打开，《古代水手号》紧随其后。他们进入了这座外星城市。
+他们已经跟随萨托飞船朝城市飞去。巨大的磁力射线屏障为他们打开，“古代水手号”紧随其后。他们进入了这座外星城市。
 
 ## XVI / 第十六章
 
@@ -5365,7 +5343,7 @@ Arcot nodded. "Of course, the bones must be pure iron; their bones evidently don
 "We seem to be here," Morey interrupted. "Let's continue the discussion later."
 
 ===Chinese===
-"我猜对了，莫里！"阿科特惊呼道，"这些人长着*铁骨头*！难怪他能轻松弯弯撬棍！对他来说，就像你我折断一根人类臂骨一样容易！"
+"我猜对了，莫里！"阿科特惊呼道，"这些人长着*铁骨头*！难怪他能轻松弄弯撬棍！对他来说，就像你我折断一根人类臂骨一样容易！"
 
 "但是，等一下！"莫里反驳道，"铁怎么能长出来？"
 
@@ -5641,7 +5619,7 @@ Just then, the shining bulk of the *Ancient Mariner* drifted into view. They dre
 ===Chinese===
 更多勇敢但鲁莽的萨托人（Satorians）跳过缺口，当他们看到没有人移动时，困惑地瞪大了眼睛。阿科特、莫里和托洛斯正隐形悬在他们上方的空中。
 
-就在这时，闪闪发光的*古代水手号*的巨大身影漂移进视野。他们退到墙后寻找掩护。其中一人开始用压缩空气枪朝飞船射击，但毫无效果；厚重的金属壁挨上这一枪，就像被蚊子叮了一口。
+就在这时，闪闪发光的*古代水手号*的巨大身影漂移进视野。他们退到墙后寻找掩护。其中一人开始用压缩空气枪朝飞船射击，但毫无效果；厚重的光金属壁挨上这一枪，就像被蚊子叮了一口。
 
 ===Original===
 As the airlock swung open, Arcot and Morey headed out through the breach in the wall. A moment later, they were inside the ship. The heavy door hissed closed behind them as they settled to the floor.
@@ -5707,7 +5685,7 @@ Suddenly, giant pneumatic guns from below joined in the battle, hurling huge exp
 The magnetic rays touched them a few times, and each time Torlos was thrown violently to the floor, but the ship was in the path of the beams for so short a time that he was not badly injured. He more than made up for his injuries with the ray he used, and Morey was no mean gunner, either, judging from the work he was doing.
 
 ===Chinese===
-突然，下方巨大的气动炮也加入了战斗，将巨大的爆炸弹壳射向地球人的飞船。它们两次击中了*古代水手号*，每次爆炸的威力都让飞船剧烈摇晃，但一英尺厚的金属壁甲对爆炸置若罔闻。
+突然，下方巨大的气动炮也加入了战斗，将巨大的爆炸弹壳射向地球人的飞船。它们两次击中了*古代水手号*，每次爆炸的威力都让飞船剧烈摇晃，但一英尺厚的光金属壁甲对爆炸置若罔闻。
 
 磁力射线几次擦过他们，每次托洛斯都被狠狠地摔到地板上，但飞船处于射线路径上的时间太短，他伤得并不重。他用射线造成的破坏远远弥补了他的伤势，而从莫里的表现来看，他也绝非等闲炮手。
 
@@ -5738,7 +5716,7 @@ Torlos seemed to realize this. Moving quickly, he pushed Morey away from the mol
 ===Original===
 He did not realize the power of that ray; he did not know that these projectors could move whole suns out of their orbits. He only knew that they were destructive. They were several miles from the city when he turned the projector on it, after twisting the power control up.
 
-To his amagamamamamamama, he saw the entire city suddenly leap into the air and flash out into space, a howling meteor that vanished into the cloudbank overhead. Behind it was a deep hole in the planet’s surface, a mighty chasm lined with dark granite.
+To his amazement, he saw the entire city suddenly leap into the air and flash out into space, a howling meteor that vanished into the cloudbank overhead. Behind it was a deep hole in the planet’s surface, a mighty chasm lined with dark granite.
 
 ===Chinese===
 他没有意识到那射线的威力；他不知道这些投射器能将整颗恒星移出轨道。他只知道它们具有破坏性。当他把功率控制拧大并启动投射器时，他们离城市还有几英里远。
@@ -6157,7 +6135,7 @@ Very shortly, the Satorians were again at the mercy of Nansal. They could not fi
 And again they sued for peace.
 
 ===Chinese===
-然后天平再次向南萨尔倾斜。一名南萨尔科学家发现了一种紧凑的储能方法。奇怪的是，这种方法与理查德·阿科特博士（Dr. Richard Arcot）在十万光年之外发现的方法相似！它存储的能量远不及后者，效率也较低，但比他们在飞船上本身产生能量的旧方法有了很大改进。
+然后天平再次向南萨尔倾斜。一名南萨尔科学家发现了一种紧凑的储能方法。奇怪的是，这种方法与理查德·阿科特博士（Dr. Richard Arcot）在十万光世纪之外发现的方法相似！它存储的能量远不及后者，效率也较低，但比他们在飞船上本身产生能量的旧方法有了很大改进。
 
 南萨尔飞船可以造得更小、更轻、更灵活，同时可以配备更大、更强大的磁束发生器。
 
@@ -6495,7 +6473,7 @@ Torlos paused a moment, then asked: "Is there any message you wish me to give th
 ===Chinese===
 托洛斯停顿了片刻，然后问道："你们有什么想让我转达给最高三人议会的口信吗？"
 
-"有，"阿科特回答。"把我们曾愚蠢地向萨托指挥官提出的条件转告他们。我们会把将城市连根拔起的分子射线交给他们——正如你们亲眼所见，它还能把一座山轰塌。我们会把热光束交给它，它能融化除了这艘飞船材料以外的任何东西。我们还会把制造这种材料的知识也一并奉上。
+"有，"阿科特回答。"把我们曾愚蠢地向萨托指挥官提出的条件转告他们。我们会把将城市连根拔起的分子射线交给他们——正如你们亲眼所见，它还能把一座山轰塌。我们会把热光束交给他们，它能融化除了这艘飞船材料以外的任何东西。我们还会把制造这种材料的知识也一并奉上。
 
 ===Original===
 "Best of all, we will give them the secret of the most terrific energy source known to mankind; the energy of matter itself. With these in your hands, Sator will soon be peaceful.
@@ -6569,7 +6547,7 @@ Suddenly, Wade saw a slowly moving speck in the sky.
 "Look, Arcot! There's Torlos!"
 
 ===Chinese===
-"古代水手号"号在群山中隐藏了两天。在此期间它一直可见，但至少两人每时每刻都在监视天空。他们知道托洛斯（Torlos）本人完全可信，但不确定他的族人是否像他声称的那样守信。
+"古代水手号"在群山中隐藏了两天。在此期间它一直可见，但至少两人每时每刻都在监视天空。他们知道托洛斯（Torlos）本人完全可信，但不确定他的族人是否像他声称的那样守信。
 
 第二天下午——不是地球日，而是南萨尔（Nansal）的四十小时日——阿科特和韦德在控制室里，正安静地讨论他们与这颗星球居民之间的生物学差异。
 
@@ -6597,7 +6575,7 @@ Torlos smiled broadly. "I had difficulty in convincing the Council that my story
 
 "但有几个守卫看到我凭空出现，加上他们知道你们能隐形，这让他们相信我的故事是真的。
 
-"他们想和你们谈谈，并且说会很乐意答应你们的请求。但你们必须答应他们一件事——远离我们的人民，因为他们害怕疾病。对你们无害的细菌对我们可能致命。三人最高议会（Supreme Council of Three）愿意冒这个险，但不允许其他人暴露在风险中。"
+"他们想和你们谈谈，并且说会很乐意答应你们的请求。但你们必须答应他们一件事——远离我们的人民，因为他们害怕疾病。对你们无害的细菌对我们可能致命。最高三人议会（Supreme Council of Three）愿意冒这个险，但不允许其他人暴露在风险中。"
 
 ===Original===
 "We will keep apart from your people if the Council wishes," Arcot agreed, "but there is no real danger. We are so vastly different from you that it will be impossible for you to get our diseases, or for us to contract yours. However, if the Council wants it, we will do as they ask."
@@ -6615,7 +6593,7 @@ On the roofs of the buildings, men and women were collected, watching the shinin
 
 托洛斯立即回到他的飞船，朝城市飞去。
 
-阿科特驾驶"古代水手号"号跟在后面，保持大约三百英尺的距离。
+阿科特驾驶"古代水手号"跟在后面，保持大约三百英尺的距离。
 
 当他们到达城市的磁力屏障时，一座射线站暂时切断了电源，留下一个缺口让两艘飞船顺利通过。
 
@@ -6633,7 +6611,7 @@ Torlos led them to the great central building and dropped to the huge landing fi
 "I'm going to tell Torlos about our precautions. If the building shields the radio, I'll be listening for you and I'll retrace my steps until I can contact you again. Right? Then come on, Wade!" Arcot, fully equipped, strode down the corridor to the airlock.
 
 ===Chinese===
-托洛斯带领他们来到中央大楼，降落在旁边的巨型停机坪上。他们周围，南萨尔战舰巨大的船体整齐排列。阿科特降落"古代水手号"号，关闭了动力。
+托洛斯带领他们来到中央大楼，降落在旁边的巨型停机坪上。他们周围，南萨尔战舰巨大的船体整齐排列。阿科特降落"古代水手号"，关闭了动力。
 
 "我认为这次该韦德跟我去，"阿科特说。"他已经能很好地与托洛斯交流了。我们每人携带两把手枪，穿上动力服。我们会随时与你们保持无线电联系。
 
@@ -6667,9 +6645,9 @@ They went into the main entrance of the towering government building and stepped
 The whole hall was a thing of colored beauty; the color gave it life, as the yellow sunlight gave life to the trees of the mountains.
 
 ===Chinese===
-他们穿过巨大的庭院，地上覆盖着柔软而有弹性的绿色草坪。炽热的阳光照射着他们，建筑色彩绚丽，他们正在接近的宏伟建筑高耸的墙壁，以及身后停泊在深色针状南萨尔飞船中的"古代水手号"号闪亮的船体，共同构成了一幅将长久留在他们脑海中的画面。
+他们穿过巨大的庭院，地上覆盖着柔软而有弹性的绿色草坪。炽热的阳光照射着他们，建筑色彩绚丽，他们正在接近的宏伟建筑高耸的墙壁，以及身后停泊在深色针状南萨尔飞船中的"古代水手号"闪亮的船体，共同构成了一幅将长久留在他们脑海中的画面。
 
-在这里，没有守卫监视他们，他们被引领前往三人最高议会的会议。
+在这里，没有守卫监视他们，他们被引领前往最高三人议会的会议。
 
 他们走进高耸的政府大楼正门，踏入底层的大厅。这里像一座古老哥特式教堂的内部，美丽而庄严。巨大的绿色石柱以优雅的凹槽柱身矗立，像程式化树木的枝干一样平滑地向外弯曲，在四根柱子之间的高处汇合成优美的拱顶。墙壁以深绿色石材为背景；上面用彩色瓷砖勾勒出图案。
 
@@ -6703,7 +6681,7 @@ The officer was leading them down a green stone corridor toward a simple door. H
 ===Chinese===
 进入电梯时，托洛斯对两个地球人微笑。"这次我们会上升得更平缓些，这样加速度不会让你们太累。"他小心地操控，他们平稳地上升到这座巨型大楼的第六十三层。
 
-走出电梯时，托洛斯指向一面墙上宽敞的开放窗口。下方，他们可以看到"古代水手号"号。
+走出电梯时，托洛斯指向一面墙上宽敞的开放窗口。下方，他们可以看到"古代水手号"。
 
 "你们的无线电通讯应该没问题，"托洛斯评论道。
 
@@ -6725,7 +6703,7 @@ Judging by Earth standards, he was past middle age—whatever that might be on N
 
 托洛斯在门口停下敬礼。然后他用快速流畅的音节对桌边的人说话，过程中停顿了一两次，显然有些尴尬。
 
-他停了下来，三位主事人中的一位用悦耳的声音迅速回应，没有阿科特在萨托人指挥官声音中注意到的那种严厉命令感。阿科特喜欢这个声音和这个人。
+他停了下来，最高三人议会成员中的一位用悦耳的声音迅速回应，没有阿科特在萨托人指挥官声音中注意到的那种严厉命令感。阿科特喜欢这个声音和这个人。
 
 按地球标准判断，他已过中年——不管在南萨尔算什么年纪——黑色卷发略显灰白。他的脸上有着做出重大决定时总会留下的忧虑痕迹，但尽管面容威严，却有着一种仁慈力量带来的温和。
 
@@ -6741,11 +6719,11 @@ Torlos turned to Arcot. "The Supreme council asks that you be seated at the tabl
 "To whom do you wish to speak first?"
 
 ===Chinese===
-韦德正快速对着无线电说话，向莫里面前的场景描述。他描述了深色木材的大桌子，以及围坐在桌旁的人，有些穿着蓝色军装，有些穿着宽松柔软的便服。他们的彩色面料各自品味和谐，但与邻座的服装经常严重不搭，这是这种鲜艳色调服装带来的困扰。
+韦德正快速对着无线电说话，向莫里描述面前的场景。他描述了深色木材的大桌子，以及围坐在桌旁的人，有些穿着蓝色军装，有些穿着宽松柔软的便服。他们的彩色面料各自品味和谐，但与邻座的服装经常严重不搭，这是这种鲜艳色调服装带来的困扰。
 
-托洛斯转向阿科特。"最高议会请你们在桌旁就座，坐在为你们留的位置上。"他停顿了一下，然后迅速补充道："我已经告诉了他们你们的预防措施，他们说：'一个曾被背叛过一次的智者，不会再次落入陷阱。'他们赞同你们谨慎的政策。
+托洛斯转向阿科特。"最高三人议会请你们在桌旁就座，坐在为你们留的位置上。"他停顿了一下，然后迅速补充道："我已经告诉了他们你们的预防措施，他们说：'一个曾被背叛过一次的智者，不会再次落入陷阱。'他们赞同你们谨慎的政策。
 
-"坐在桌子抬高部分的是三人最高议会；其他人是他们的顾问，精通科学、商业和战争的细节。没有人能了解人类努力的所有领域，这里只是最了解各个领域的人的聚会场所。三人最高议会从顾问中选出，以备三人中有人去世时替补，他们担任其余人的协调者。
+"坐在桌子抬高部分的是最高三人议会；其他人是他们的顾问，精通科学、商业和战争的细节。没有人能了解人类努力的所有领域，这里只是最了解各个领域的人的聚会场所。最高三人议会从顾问中选出，以备三人中有人去世时替补，他们担任其余人的协调者。
 
 "科学家在你们左边；正前方是商业负责人，右边是军事指挥官。
 
@@ -6814,7 +6792,7 @@ Awed, the man translated the idea to his fellows.
 
 Then Arcot drew the heat pistol and explained how the annihilation of matter within it was converted into pure heat by the relux lens.
 
-"I will show you how they work," Arcot continued. "Could we have a lump of muscle of some kind?"
+"I will show you how they work," Arcot continued. "Could we have a lump of metal of some kind?"
 
 ===Chinese===
 阿科特拔出分子手枪，举起来让大家看到，同时将操作原理的总体概念投射给物理学家。
@@ -6823,9 +6801,9 @@ Then Arcot drew the heat pistol and explained how the annihilation of matter wit
 
 敬畏之余，这个人将这个想法翻译给他的同伴们。
 
-然后阿科特拔出热能手枪，解释了物质在其内部湮灭如何通过光金属透镜转化为纯热。
+然后阿科特拔出热能手枪，解释了物质在其内部湮灭如何通过反光金属透镜转化为纯热。
 
-"我来演示它们如何工作，"阿科特继续说。"能给我一块肌肉吗？"
+"我来演示它们如何工作，"阿科特继续说。"能给我一块金属吗？"
 
 ===Original===
 The Scientist spoke into an intercom microphone, and within a few minutes, a large lump of iron—a broken casting—was brought in. Arcot suspended it on the molecular beam while Wade melted it with the heat beam. It melted and collapsed into a ball that glowed brilliantly and flamed as its surface burned in the oxygen of the air. Wade cut off his heat ray, and the ball quickly cooled under the influence of the molecular beam until Arcot lowered it to the floor, a perfect sphere crusted with ice and frost.
@@ -6843,7 +6821,7 @@ He received his answer from the man of Business and Manufacturing. "We can give 
 
 阿科特花了近一个小时向议会详细解释他有什么、如何使用它们、以及制造它们需要什么材料和工艺。
 
-他讲完后，三人最高议会商议了几分钟。然后科学家通过托洛斯问道："我们如何报答你们给予我们的这些东西？"
+他讲完后，最高三人议会商议了几分钟。然后科学家通过托洛斯问道："我们如何报答你们给予我们的这些东西？"
 
 "首先，我们需要铅来为飞船提供燃料。"阿科特给了他们所需铅线的精确规格。
 
@@ -6907,7 +6885,7 @@ The Council decided that the Three would go on the trip. The Military Commander 
 ===Chinese===
 生物学家回以微笑，向他们保证不会考虑取走对地球人至关重要的设备。
 
-军事领导人是下一个要求关注的人。阿科特与他进行了长时间的会谈，他们认为军事领导人了解"古代水手号"号战争潜力的最佳方式是亲自观看其威力的演示。
+军事领导人是下一个要求关注的人。阿科特与他进行了长时间的会谈，他们认为军事领导人了解"古代水手号"战争潜力的最佳方式是亲自观看其威力的演示。
 
 议会决定三人将参加这次行程。军事指挥官选了两名助手同行，科学家选了天文学家和物理学家。商业和制造业负责人拒绝带任何顾问。
 
@@ -6930,10 +6908,10 @@ The ship was a constant source of wonder to them all. They investigated the labo
 这艘船对所有人来说都是一个持续的惊喜源泉。他们考察了实验室，然后上到二楼。莫里（Morey）和富勒（Fuller）在门口迎接他们，四位地球人每人带领一组人参观飞船，边走边讲解。
 
 ===Original===
-The library was a point of great interest, exceeded only by the control room. Arcot found some difficulty in taking care of all his visitors; there were only four chairs in the control room. The Three could sit down,但 Arcot needed the fourth chair to pilot the ship. The rest of the party had to hold on as best they could, which was not too difficult for men of such physical strength; they were accustomed to high accelerations in their elevators.
+The library was a point of great interest, exceeded only by the control room. Arcot found some difficulty in taking care of all his visitors; there were only four chairs in the control room. The Three could sit down, but Arcot needed the fourth chair to pilot the ship. The rest of the party had to hold on as best they could, which was not too difficult for men of such physical strength; they were accustomed to high accelerations in their elevators.
 
 ===Chinese===
-图书室是一个非常有趣的地点，仅次于控制室。阿科特（Arcot）发现要照顾好所有访客有些困难；控制室里只有四把椅子。三位领袖可以坐下，但阿科特需要第四把椅子来驾驶飞船。其余的人只能尽力扶稳，对于体格如此强壮的人来说这并不太难；他们习惯了电梯里的高加速度。
+图书室是一个非常有趣的地点，仅次于控制室。阿科特（Arcot）发现要照顾好所有访客有些困难；控制室里只有四把椅子。三人议会成员可以坐下，但阿科特需要第四把椅子来驾驶飞船。其余的人只能尽力扶稳，对于体格如此强壮的人来说这并不太难；他们习惯了电梯里的高加速度。
 
 ===Original===
 Morey, Wade, and Fuller strapped themselves into the seats at the ray projectors at the sides and stern.
@@ -7005,7 +6983,7 @@ The Military Leader of the Three pointed out that the Satorians still had a weap
 ===Chinese===
 莫里向天文学家萨拉诺展示了如何使用控制装置，他开始用这台仪器扫描天空，对其分辨能力和巨大的放大倍率感到非常满意。
 
-三位领袖中的军事领导人指出，萨托人（Satorians）仍然拥有一种据报致命的武器，除非立即应用阿科特的发明，否则他们将面临迫在眉睫的危险。在返回南萨尔（Nansal）的途中，他们一直在"古代水手号"的图书室里讨论这个问题。
+三人议会中的军事领导人指出，萨托人（Satorians）仍然拥有一种据报致命的武器，除非立即应用阿科特的发明，否则他们将面临迫在眉睫的危险。在返回南萨尔（Nansal）的途中，他们一直在"古代水手号"的图书室里讨论这个问题。
 
 ===Original===
 It was finally agreed that the necessary plans and blueprints were to be given to the Nansalians, who could start production at once. The biggest problem was in the supply of lux and relux, which, because of their vast energy-content, required the atomic converters of the *Ancient Mariner* to make them. The Earthmen agreed to supply the power and the necessary materials to begin operations.
@@ -7193,7 +7171,7 @@ Torlos looked amused and pulled. His smile vanished. He pulled harder. His huge 
 They returned to the capital at once. Arcot shoved the speed up as high as he dared, for Torlos felt there might be some significance in the attempt to remove Arcot and Morey. Wade and Fuller had already been warned by radio, and had immediately retired to the Council Room of the Three. The members of the Investigation Board joined them to question the prisoner upon his arrival.
 
 ===Chinese===
-他们立刻返回首都。阿科特将速度推到他敢开到的最大限度，因为托洛斯觉得试图除掉阿科特和莫里可能另有深意。韦德和富勒已经通过无线电接到了警告，立即退守到三位领袖的议会室。调查委员会的成员也加入了他们，准备在囚犯抵达时进行审问。
+他们立刻返回首都。阿科特将速度推到他敢开到的最大限度，因为托洛斯觉得试图除掉阿科特和莫里可能另有深意。韦德和富勒已经通过无线电接到了警告，立即退守到三人议会的议会室。调查委员会的成员也加入了他们，准备在囚犯抵达时进行审问。
 
 ===Original===
 When they arrived, Arcot and Morey went in with Torlos, who was carrying the struggling, shackled spy over his shoulder.
@@ -7283,9 +7261,9 @@ While Morey relayed this information to the Investigating Board and the Council,
 ===Chinese===
 "他们从我手臂上取了一片肉，一直分析到最后一个细节。由此，他们能够预测我们需要吃什么样的食物。他们实际上能够合成活的东西！
 
-"我尝了他们做的食物，味道非常好。他们保证它包含所有必要的成分，一直到最后一个微量元索！
+"我尝了他们做的食物，味道非常好。他们保证它包含所有必要的成分，一直到最后一个微量元素！
 
-"我们为长途旅行做好了充分储备。三位领袖说，他们首要考虑的是我们能够返回家园。"
+"我们为长途旅行做好了充分储备。三人议会说，他们首要考虑的是我们能够返回家园。"
 
 "他们的武器装备怎么样？"阿科特问道。他用双手抱着头以缓解内部的抽痛。
 
@@ -7321,7 +7299,7 @@ It was seven hours after they had gone to sleep that it came.
 Through the ship came the low hum that rose quickly to a screeching call of danger﻿—the warning! The city was under attack!
 
 ===Chinese===
-他们请托洛斯在他们进行急需的睡眠时守卫飞船，托洛斯在获得至高三人的许可后欣然同意。地球人在重兵护卫下被送回飞船，以防止进一步的暗杀企图。
+他们请托洛斯在他们进行急需的睡眠时守卫飞船，托洛斯在获得最高三人议会的许可后欣然同意。地球人在重兵护卫下被送回飞船，以防止进一步的暗杀企图。
 
 在他们入睡七小时后，它来了。
 
@@ -7523,7 +7501,7 @@ Twenty five thousand miles out in space, Arcot cut the acceleration. "We'll catc
 
 "古代水手号"以四个重力加速度追击逃跑的萨托船只，但敌舰很快从视野中急速消失。
 
-飞出两万五千英里后，阿科特切断了加速度。"我想现在能追上他们了，"他轻声说。他按下那个小红色开关一瞬间，然后松开。片刻之前，南萨尔行星还是他们身后的一巨大圆盘。现在它变成了一个小点，足有一百万英里远。
+飞出两万五千英里后，阿科特切断了加速度。"我想现在能追上他们了，"他轻声说。他按下那个小红色开关一瞬间，然后松开。片刻之前，南萨尔行星还是他们身后的一个巨大圆盘。现在它变成了一个小点，足有一百万英里远。
 
 ===Original===
 It took the Satorian fleet over an hour to reach them. They appeared as dim lights in the telectroscope. They rapidly became larger. Arcot had extinguished the lights, and since they were on the sunward side of the approaching ships, the *Ancient Mariner* was effectively invisible.
@@ -7585,7 +7563,7 @@ Torlos nodded. "They hit five other cities, but they didn't use as big a fleet a
 
 托洛斯点了点头。"他们袭击了另外五座城市，但没有投入像这里这么大规模的舰队。战斗计划似乎是让携带新武器的船只先攻击这里，然后依次攻击其他城市。他们没有足够的兵力发动全面进攻；显然，你们在这里让他们铤而走险了。
 
-"无论如何，其他城市用分子束投影器击退了磁射线船只。"
+"无论如何，其他城市用分子射线投射器击退了磁射线船只。"
 
 "很好，"阿科特心想。"那么南萨尔与萨托的战争实际上已经结束了！"
 
@@ -7635,7 +7613,7 @@ Morey lowered his book and looked at Arcot. "And just what have you been so busy
 "They located the negative charges on one ship and the positive charges on the one next to it. Their mutual attraction pulled them toward each other. As they got closer, the charges arced across, heating and fusing the two ships. But they still had enough motion toward each other to crash.
 
 ===Chinese===
-"你能想象如果一艘飞船带负电、旁边那艘带正电会发生什么吗！静电力的大小是惊人的！如果你在北极放两盎司带正电的铁离子，在南极放等量的带负氯离子，即使隔了那么远的距离，引力也能达到三百六十吨！
+"你能想象如果一艘飞船带负电、旁边那艘带正电会发生什么吗！静电力的大小是惊人的！如果你在北极放两盎司带正电的铁离子，在南极放等量的带负电的氯离子，即使隔了那么远的距离，引力也能达到三百六十吨！
 
 "他们把负电荷放在一艘飞船上，正电荷放在相邻的飞船上。两者之间的相互吸引使它们向彼此靠近。靠得越近，电荷之间就形成电弧，加热并熔化了两艘飞船。但它们仍然有足够的动量继续冲撞。
 
@@ -7765,7 +7743,7 @@ When the conference was ended, Arcot and his friends returned to their ship. Tor
 ===Chinese===
 会议结束后，阿科特和他的朋友们回到了飞船。托洛斯在气闸外等着他们。
 
-"About how soon you leave?"他用英语问道。
+"你们大概多久出发？"他用英语问道。
 
 "呃——明天，"阿科特惊讶地说。"你在练习我们的语言？"
 
@@ -7797,7 +7775,7 @@ The next day, amid great ceremony, the first of the new Nansalian ships came fro
 
 "准备好了吗，托洛斯？"阿科特咧嘴笑道。
 
-"Ready, Arcot. The sooner the better!"他用那口独特口音的英语说道。
+"完全没问题，阿科特。越快越好！"他用那口独特口音的英语说道。
 
 ===Original===
 Five hours saw them out of the galaxy. Twelve hours more, and they were heading for home at full speed, well out in space.
@@ -7807,7 +7785,7 @@ The Home Galaxy was looming large when they next stopped for observation. Old Th
 They were going home!
 
 ===Chinese===
-五个小时后他们飞出了银河系。又过了十二个小时，他们已经在太空深处全速朝家的方向飞去。
+五个小时后他们飞出了这个星系。又过了十二个小时，他们已经在太空深处全速朝家的方向飞去。
 
 当他们再次停下观察时，本星系已经在眼前变得巨大。老萨拉诺给他们指的路完全正确！
 

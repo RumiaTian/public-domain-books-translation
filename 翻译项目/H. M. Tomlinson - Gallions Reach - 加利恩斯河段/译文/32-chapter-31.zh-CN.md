@@ -22,11 +22,12 @@ The threshold of the cave was of dry sand strewn with fallen rock. The day, vent
 It was not easy to keep close to such erratic activity in the dark. Norrie, intently inspecting the floor at times, developed an insatiable curiosity and energy. He said little. He kept going. He might have forgotten that such a preferable enjoyment as daylight was now well behind them.
 
 ===Chinese===
+
 洞口一带是干沙，散落着崩坠的石块。天光壮着胆子往里探到力所能及的深处，隐约显出雕镂的柱子和一重重退远的廊道，到最末，那些形状便成了科利特愿意在那儿看见的东西。石山是空心的。它的深腔任性无常，入侵者惊动一块石头，便在望不见的高高耳堂和高高的穹顶里唤醒了回声。那尖锐的一响，把黑暗震成了漫天乱飞的微尘。千万只蝙蝠纷纷坠落，像夜被撕成了碎片在打旋。幽暗带着一阵尖叫的奔涌移动起来。不过诺里照直往前，仿佛毫无所觉，只是冲这些小兽的气味发作了一通。那股恶臭确实带着一股兽穴气；叫人忘不掉。
 
 「跟紧，」诺里说，「可要是把我跟丢了，就待在原地别动。」
 
-在黑暗里要紧跟住这么一种飘忽不定的活跃，可不容易。诺里时而专心察看地面，养成出一股不知餍足的好奇与精力。他话不多。他不停步。天光这样一种更可取的享受，如今已落在他们身后老远，这一点他兴许早忘了。
+在黑暗里要紧跟住这么一种飘忽不定的活跃，可不容易。诺里时而专心察看地面，生出一股不知餍足的好奇与精力。他话不多。他不停步。天光这样一种更可取的享受，如今已落在他们身后老远，这一点他兴许早忘了。
 
 ===Original===
 “Come here,” he said at last. He stood then, relaxed and indifferent, as though here they would turn back, and with his lamp illuminated black sand at his feet. He idly scraped the ground with his foot.

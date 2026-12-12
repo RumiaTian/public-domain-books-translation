@@ -6,10 +6,10 @@
 > — Virgil
 
 ===Chinese===
-> “历尽种种变故，阅遍万般艰危，
+> 「历尽种种变故，阅遍万般艰危，
 > 我们向拉丁姆（Latium）前行；命运在那方
 > 为我们昭示安宁的居所；在那里，特洛伊的王国理当重振。
-> 坚持下去，且为顺遂的时运保全己身。”
+> 坚持下去，且为顺遂的时运保全己身。」
 > ——维吉尔（Virgil）
 
 ===Original===
@@ -21,11 +21,11 @@
 > — Gwain Douglas’s translation
 
 ===Chinese===
-> “历诸般际遇，经多番危难与苦忍，
+> 「历诸般际遇，经多番危难与苦忍，
 > 我们意在奔赴意大利；在那方，命数
 > 已为我等铺就一处安歇的静港；
 > 凭着前定，特洛伊必将在彼重兴。
-> 且坚毅自持，以待昌隆之运。”
+> 且坚毅自持，以待昌隆之运。」
 > ——加文·道格拉斯（Gwain Douglas）译
 
 ## I The World Outside / 一、外面的世界
@@ -106,7 +106,7 @@ She thanked him; he took her hand, politely pressed it to his lips, and rode off
 「哪里的话。我叫梅特兰（Maitland）——梅特兰少校（Major Maitland），住奥尔巴尼（Albany）1A。再会。」
 他已走到楼梯口，忽又回过身来，望着科尔曼太太，若有所思地说：「我想我会打发我的医生来；您若容许，一两天内我再来拜访。」
 她道了谢；他执起她的手，恭恭敬敬地印上一吻，乘着那辆一直候着他的马车走了。
-「出什么事了，亲爱的？原原本本讲给我听。」她走回答厅问道，颊上恰泛起极淡的红晕，明眼人看得出，她比五分钟前快活了些许。她不过是把手搭上他的肩，他却顿时焕发了精神。他把事情讲给她听，讲完了便想躺下，喝点茶。
+「出什么事了，亲爱的？原原本本讲给我听。」她走回客厅问道，颊上恰泛起极淡的红晕，明眼人看得出，她比五分钟前快活了些许。她不过是把手搭上他的肩，他却顿时焕发了精神。他把事情讲给她听，讲完了便想躺下，喝点茶。
 
 ===Original===
 Emotion number two returned to Mrs. Coleman immediately. Tea at that time, the things having been all cleared away and washed up! She did not, however, like openly to object, but she did go so far as to suggest that perhaps cold water would be better, as there might be inflammation. Zachariah, although he was accustomed to give way, begged for tea; and it was made ready, but not with water boiled there. She would not again put the copper kettle on the fire, as it was just cleaned, but she asked to be allowed to use that which belonged to the neighbour downstairs who kept the shop. The tea-things were replaced when Zachariah had finished, and his wife returned to her duties, leaving him sitting in the straight-backed Windsor-chair, looking into the grate and feeling very miserable.
@@ -143,7 +143,7 @@ Zachariah and his wife started a moment at what they considered the profane intr
 撒迦利亚夫妇见他把上帝的名号这样轻口妄称，微微吃了一惊；不过这算不得正经的咒骂，况且梅特兰少校同他们的关系又非同一般，于是两人都没有作声。
 「卡特赖特少校是人民真正的朋友，」梅特兰接着说，「只是他走得还不够远，不合我的意。」
 「至于所谓的人民，」撒迦利亚道，「我怀疑他们值不值得拯救。瞧瞧前天我们见到的那群暴民。我心里想的可不是这些人。但确有一个真正的民，即便在这亚哈（Ahab）当道的日子，他们的脚也终要踏上仇敌的颈项。」
-「嘿，你倒是个贵族，」梅特兰微笑着说，「只不过你想废掉眼下的贵族，另换一批给我们罢了。你可不能凭在皮卡迪利看见的那一幕、凭你眼上还火辣辣作痛的那记重拳来评判我们。伦敦，我承认，不是、从来也不是个公道的样品。但即使在伦敦，你也别受蒙蔽。你不了解它真正的脾性；再说值不值得拯救——嗐，人越坏，才越需要拯救呢。不过在这上头咱们俩是一致的——那帮家伙：利物浦，摄政王，还有他那一伙。」一个硬邦邦的粗字眼险些抢在「那帮家伙」前头冲出口来，好在少校明白，在这样一户人家，那字眼不宜出口。
+「嘿，你倒是个贵族，」梅特兰微笑着说，「只不过你想废掉眼下的贵族，另换一批给我们罢了。你可不能凭在皮卡迪利看见的那一幕、凭你眼上还火辣辣作痛的那记重拳来评判我们。伦敦，我承认，不是、从来也不是个公道的样品。但即使在伦敦，你也别受蒙蔽。你不了解它真正的脾性；再说值不值得拯救——嗐，人越坏，才越需要拯救呢。不过在这上头咱们俩是一致的——那帮家伙：利物浦，摄政王，还有他那一伙。」一个硬邦邦的粗字眼险些抢在「那帮家伙」前头冲出口来，好在少校明白，在这样一户人家，那字眼不宜出口。「我真希望你加入我们的『人民之友』。我们需要两三个像你这样果决的汉子。我们大家都是可靠的。」
 「『人民之友』（Friends of the People）是什么？」
 
 ===Original===
@@ -222,13 +222,13 @@ Mrs. Zachariah smiled, and shifted one of her little white-stockinged feet over
 “I do my best; but as for dirt, you cannot be so badly off in the Albany as we are in Clerkenwell. Clerkenwell is very disagreeable, but we are obliged to live here.”
 
 ===Chinese===
-星期五傍晚，少校来探望撒迦利亚。他人还没回来，太太倒在家。茶具已经摆好，水壶坐在炉边的铁架上，她坐在窗前织毛线。客人敲了敲门，她便起身开门迎他进来。这一回他不那么拘礼了，鞠过一躬之后还同她握了手。她也不像先前那样端着，请他落座。
+星期五傍晚，少校来接撒迦利亚。他人还没回来，太太倒在家。茶具已经摆好，水壶坐在炉边的铁架上，她坐在窗前织毛线。客人敲了敲门，她便起身开门迎他进来。这一回他不那么拘礼了，鞠过一躬之后还同她握了手。她也不像先前那样端着，请他落座。
 
-“说实在的，夫人，”他开口道，“我要是能像科尔曼先生那样被照料得妥妥帖帖，恐怕就不至于像他那样急着想改变眼下的世道了。您要是见过我那住处的穷酸委屈，就该说我还有几分情有可原。没有一个人肯为我操半点心；至于灰尘和脏污，真能把人逼疯。”
+「说实在的，夫人，」他开口道，「我要是能像科尔曼先生那样被照料得妥妥帖帖，恐怕就不至于像他那样急着想改变眼下的世道了。您要是见过我那住处的穷酸委屈，就该说我还有几分情有可原。没有一个人肯为我操半点心；至于灰尘和脏污，真能把人逼疯。」
 
 撒迦利亚太太微微一笑，把一只穿白袜的小脚叠到另一只上。她脚上蹬着一双再素净不过的凉鞋，黑缎带在脚面上交叉系着。在她看来，撒迦利亚有个毛病：对干净似乎不够上心。他进门后有时手还没洗，就把那只黑手按在白茶巾上，或按在椅背上，留下一块油墨印子。害得她不得不总去擦门把手，这就够糟的了。
 
-“我尽力了；不过说到脏，您住着奥尔巴尼公寓（the Albany），总不至于像我们克拉肯韦尔（Clerkenwell）这儿这么受罪。克拉肯韦尔实在叫人恼火，可我们不得不住在这儿。”
+「我尽力了；不过说到脏，您住着奥尔巴尼公寓（the Albany），总不至于像我们克拉肯韦尔（Clerkenwell）这儿这么受罪。克拉肯韦尔实在叫人恼火，可我们不得不住在这儿。」
 
 ===Original===
 “If Clerkenwell is so bad, all the more honour to you for your triumph.”
@@ -240,13 +240,13 @@ Mrs. Zachariah smiled, and shifted one of her little white-stockinged feet over
 This was an abstract inquiry beyond Mrs. Zachariah’s scope. “It is some people’s nature to like to be tidy,” she contented herself with observing; “and others do not care for it.”
 
 ===Chinese===
-“克拉肯韦尔既然这么糟，您还能整治成这样，就愈发可敬了。”
+「克拉肯韦尔既然这么糟，您还能整治成这样，就愈发可敬了。」
 
-“哦，可敬谈不上；我丈夫说，这不过是我的天性。”
+「哦，可敬谈不上；我丈夫说，这不过是我的天性。」
 
-“天性！那更好。跟一个整天试啊熬啊挣扎个没完的人过日子，我可受不了。我信天性。您信不信？”
+「天性！那更好。跟一个整天试啊熬啊挣扎个没完的人过日子，我可受不了。我信天性。您信不信？」
 
-这一问太玄，超出了撒迦利亚太太的领悟范围。“有的人天生爱整洁，”她只满足于这样回答，“也有的人天生不在乎。”
+这一问太玄，超出了撒迦利亚太太的领悟范围。「有的人天生爱整洁，」她只满足于这样回答，「也有的人天生不在乎。」
 
 ===Original===
 “Oh, perhaps it is because I am a soldier, and accustomed to order, that I care for it above everything.”
@@ -258,13 +258,13 @@ Mrs. Zachariah started for a moment. She reflected. She had forgotten it﻿—t
 “Oh, well, for the matter of that, have had my share. I was at Talavera, and suffer a good deal now in damp weather, from having slept so much in the open air.”
 
 ===Chinese===
-“哦，也许因为我是个军人，习惯了井井有条，才把整洁看得比什么都重。”
+「哦，也许因为我是个军人，习惯了井井有条，才把整洁看得比什么都重。」
 
 撒迦利亚太太怔了一下。她想了想，才记起自己是在同英王陛下麾下的一位军官说话——方才竟把这茬给忘了。
 
-“您打过很多仗吗，长官？”
+「您打过很多仗吗，长官？」
 
-“哦，这个嘛，也算打过几仗。我上过塔拉韦拉（Talavera）战场，如今一到潮湿天就浑身受罪，都是当年露天睡得太多落下的。”
+「哦，这个嘛，也算打过几仗。我上过塔拉韦拉（Talavera）战场，如今一到潮湿天就浑身受罪，都是当年露天睡得太多落下的。」
 
 ===Original===
 “Dear me, that is very hard! My husband is rheumatic, and finds Tarver’s embrocation do him more good than anything. Will you try it if I give you some?”
@@ -280,17 +280,17 @@ Mrs. Zachariah smiled again.
 “Yes. Independents.”
 
 ===Chinese===
-“天哪，那可真受罪！我丈夫有风湿，觉得塔弗搽剂（Tarver’s embrocation）比什么都管用。我给您装一点儿，您试试好吗？”
+「天哪，那可真受罪！我丈夫有风湿，觉得塔弗搽剂（Tarver』s embrocation）比什么都管用。我给您装一点儿，您试试好吗？」
 
-“那就感激不尽了。”科尔曼太太装满一个空瓶，从壁炉旁的橱柜里取出一方叠好的牛皮纸，解开一卷麻绳，包成一个齐整的小包裹，递给少校。
+「那就感激不尽了。」科尔曼太太装满一个空瓶，从壁炉旁的橱柜里取出一方叠好的牛皮纸，解开一卷麻绳，包成一个齐整的小包裹，递给少校。
 
-“多谢多谢。要是信心真能治病，不出一个礼拜我就该痊愈了。”
+「多谢多谢。要是信心真能治病，不出一个礼拜我就该痊愈了。」
 
 撒迦利亚太太又笑了。
 
-“你们是不信国教者（Dissenters）么？”他突兀地问。
+「你们是不信国教者（Dissenters）么？」他突兀地问。
 
-“是的。我们是独立派（Independents）。”
+「是的。我们是独立派（Independents）。」
 
 ===Original===
 “I am not surprised. Ever since Cromwell’s days you have always been on the side of liberty; but are you strict﻿—I don’t know exactly what to call it﻿—go to the prayer-meetings﻿—and so on?”
@@ -300,9 +300,9 @@ Mrs. Zachariah smiled again.
 She looked out of the window, and saw him coming down the street. She placed the kettle nearer the fire, put the tea in the teapot, and sat down again. He came upstairs, went straight into his bedroom, cleaned himself as much as possible, changed his coat, and entered. The Major, being pressed, consented to take tea, and Mrs. Zachariah was a cheerful and even talkative hostess, to the surprise of at least one member of the company. She sat next to her husband, and the Major sat opposite. Three silver spoons and silver sugar-tongs had been put on the table. Ordinarily the spoons were pewter. Zachariah, fond of sugar, was in the habit of taking it with his fingers﻿—a practice to which Mrs. Zachariah strongly objected, and with some reason. It was dirty, and as his hands were none of the whitest, the neighbouring lumps became soiled, and acquired a flavour which did not add to their sweetness. She had told him of it a score of times; but he did not amend, and seemed to think her particularity rather a vice than a virtue. So it is that, as love gilds all defects, lack of love sees nothing but defect in what is truly estimable. Notwithstanding the sugar-tongs, Zachariah﻿—excusable, perhaps, this time, considering the warmth of the speech he was making against the late war﻿—pushed them aside, and helped himself after the usual fashion. A cloud came over Mrs. Zachariah’s face; she compressed her lips in downright anger, pushed the tongs towards him with a rattle, and trod on his foot at the same time. His oration came to an end; he looked round, became confused, and was suddenly silent; but the Major gallantly came to the rescue by jumping up to prevent Mrs. Zachariah from moving in order to put more water on the tea.
 
 ===Chinese===
-“这不奇怪。自克伦威尔的时代起，你们就一贯站在自由一边；不过你们持守得严不严——我不知道该怎么说才好——去不去祷告会——等等？”
+「这不奇怪。自克伦威尔的时代起，你们就一贯站在自由一边；不过你们持守得严不严——我不知道该怎么说才好——去不去祷告会——等等？」
 
-“我们夫妇都是教会的会友，科尔曼先生还是执事。”撒迦利亚太太答道，神情里添了一种先前未曾见过的庄重。
+「我们夫妇都是教会的会友，科尔曼先生还是执事。」撒迦利亚太太答道，神情里添了一种先前未曾见过的庄重。
 
 她往窗外一望，看见他正沿街走来。她把水壶挪得离火近一些，将茶叶放进茶壶，重新坐下。他上了楼，径直进了卧室，把自己尽量拾掇干净，换了件外衣，这才走进屋来。少校推让了一番，终于肯用茶；撒迦利亚太太做了一回兴致勃勃、甚至称得上健谈的主妇，叫在座至少一人暗暗吃惊。她挨着丈夫坐，少校坐在对面。桌上摆了三把银匙、一把银糖夹；平日用的匙子都是白镴的。撒迦利亚嗜甜，惯于直接伸手指拿糖——这个习惯撒迦利亚太太极其反对，而且不无道理：一来不干净，二来他的手又不算最白净，挨着的糖块便遭了殃，染上一股味道，甜得不再纯粹。这事她说过二十来次，他却不改，反倒觉得她这份讲究与其说是美德，不如说是毛病。世情正是如此：爱情给一切缺陷镀金；没有爱情，则连真正可敬的东西也只看得出缺陷来。这一回，尽管糖夹就在手边，撒迦利亚——或许情有可原，他正讲得慷慨激昂，抨击着刚打完的那场战争——却把它推到一旁，照老习惯伸指头拿糖。撒迦利亚太太脸上罩了一层阴云；她抿紧嘴唇，当真动了气，哗啦一声把糖夹朝他一推，同时在桌子底下踩了他一脚。他的宏论就此收场；他环顾左右，一时慌乱，猛地噤了声；亏得少校殷勤救场，一跃而起，抢在撒迦利亚太太前头去添开水，免得她起身。
 
@@ -318,15 +318,15 @@ At half-past seven o’clock the Major and Zachariah departed. They walked acros
 “Is that the cove? He looks all right. Here’s your health, guv’nor, and d﻿—﻿—﻿n all tyrants.” With that he took a pull at the beer.
 
 ===Chinese===
-“恕我失礼；”可他起身去够水壶时猛了些，膝盖带住了桌布，转眼间他的茶杯、茶碟连同盘子便摔在地板上，碎成二十来片，茶水泼得满地毯都是。撒迦利亚看看妻子，只当她要急得半疯。谁知竟没有；虽说摔的是她最好的细瓷，她却止住了少校的道歉，带着几分类似笑意的神气向他担保，这点事无足轻重。“茶水不染东西；但愿没溅到您外套上；”说着从橱柜里取出一块抹布，除了瓷器损失之外，这场祸事不出两分钟便收拾停当。
+「恕我失礼；」可他起身去够水壶时猛了些，膝盖带住了桌布，转眼间他的茶杯、茶碟连同盘子便摔在地板上，碎成二十来片，茶水泼得满地毯都是。撒迦利亚看看妻子，只当她要急得半疯。谁知竟没有；虽说摔的是她最好的细瓷，她却止住了少校的道歉，带着几分类似笑意的神气向他担保，这点事无足轻重。「茶水不染东西；但愿没溅到您外套上；」说着从橱柜里取出一块抹布，除了瓷器损失之外，这场祸事不出两分钟便收拾停当。
 
 七点半钟，少校同撒迦利亚一同出门。他们穿过哈顿花园（Hatton Garden）顶端，一路向前，来到红狮街。从一家小酒馆旁边一道低矮的过道进去，上了一段楼梯，面前是一扇上了锁的门。少校叩了三下，停了停；片刻之后又叩两下；里面转动锁眼，放他们进去。撒迦利亚发觉自己置身于一间宽敞的大阁楼。屋子正中纵摆着一张长桌，桌边围坐着十来个人，多半在抽烟喝啤酒。众人敲着桌子欢迎少校，他朝上首那把空椅子走去。
 
-“你来得晚啦，主席。”有人说道。
+「你来得晚啦，主席。」有人说道。
 
-“去接一位新同志了。”
+「去接一位新同志了。」
 
-“就是这位老兄？看着还行。祝您健康，老板，也叫那些暴君统统见鬼去。”说罢他端起啤酒灌了一大口。
+「就是这位老兄？看着还行。祝您健康，老板，也叫那些暴君统统见鬼去。」说罢他端起啤酒灌了一大口。
 
 ===Original===
 “Swear him,” said the Major.
@@ -340,15 +340,15 @@ The Secretary﻿—for he it was﻿—produced a memorandum-book, and began with
 “Stop!” cried Zachariah, “I don’t swear.”
 
 ===Chinese===
-“让他宣誓入会。”少校说。
+「让他宣誓入会。」少校说。
 
 一个长相不大讨喜的男人站起身来——圆头大鼻，一对细小的红眼睛，脸也没刮，说话嗓音微微发飘——他放下烟斗，朝撒迦利亚招了招手，撒迦利亚便走上前去。
 
 那人正是秘书。他掏出一本记事簿，开口便有些结巴：
 
-“以神圣的名义——”
+「以神圣的名义——」
 
-“且慢！”撒迦利亚喊道，“我不起誓。”
+「且慢！」撒迦利亚喊道，「我不起誓。」
 
 ===Original===
 “That will do,” shouted the Major across a hubbub which arose﻿—“religious. I’ll answer for him: let him sign; that’s enough.”
@@ -360,13 +360,13 @@ The Secretary﻿—for he it was﻿—produced a memorandum-book, and began with
 The minutes were read, and an adjourned debate was then renewed on a motion to organise public meetings to petition in favour of Parliamentary Reform. The reader must understand that politics in those days were somewhat different from the politics of fifty or sixty years later. Bread was thirteenpence a quartern loaf; the national debt, with a much smaller population, was what it is now; everything was taxed, and wages were very low. But what was most galling was the fact that the misery, the taxes, and the debt had been accumulated, not by the will of the people, but by a corrupt House of Commons, the property of borough-mongers, for the sake of supporting the Bourbons directly, but indirectly and chiefly the House of Hanover and the hated aristocracy. There was also a scandalous list of jobs and pensions. Years afterwards, when the Government was forced to look into abuses, the Reverend Thomas Thurlow, to take one example amongst others, was awarded, as compensation for the loss of his two offices, Patentee of Bankrupts and Keeper of Hanaper, the modest allowance annually until his death of £11,380 14s. 6d. The men and women of that time, although there were scarcely any newspapers, were not fools, and there was not a Nottingham weaver who put a morsel of bread in his hungry belly who did not know that two morsels might have gone there if there were no impost on foreign corn to maintain rents, and if there were no interest to pay on money borrowed to keep these sacred kings and lords safe in their palaces and parks. Opinion at the Red Lion Friends of the People Club was much divided. Some were for demonstrations and agitation, whilst others were for physical force. The discussion went on irregularly amidst much tumult.
 
 ===Chinese===
-“行了，”少校隔着骤然腾起的喧嚷喊道——“他信教。我替他担保：让他签名，这就够了。”
+「行了，」少校隔着骤然腾起的喧嚷喊道——「他信教。我替他担保：让他签名，这就够了。」
 
-“你担保，出了事就找你，”秘书低吼道，“他要是那号该死的奸细，我们就放他的血，就这么回事——连你的血也放，少校。”少校只当没听见。撒迦利亚在簿子上签下名字——那簿子便是红狮人民之友社（Red Lion Friends of the People）的名册。
+「你担保，出了事就找你，」秘书低吼道，「他要是那号该死的奸细，我们就放他的血，就这么回事——连你的血也放，少校。」少校只当没听见。撒迦利亚在簿子上签下名字——那簿子便是红狮人民之友社（Red Lion Friends of the People）的名册。
 
-“议事吧，秘书先生——念上次的会议记录。”
+「议事吧，秘书先生——念上次的会议记录。」
 
-会议记录念毕，随后重启上次搁下的辩论：一项动议，主张组织公众集会，请愿支持议会改革。读者须明白，那个年月的政治，同五六十年后的政治颇不相同。四磅一条的面包卖到十三便士；人口比现在少得多，国债却同如今一般大；样样东西都上了税，工钱却极低。而最扎心的是：这般穷困、这般捐税、这般国债，并不是出于民意的积累，而是出自一个腐败的下议院——选区贩子的私产——为着直接支撑波旁王朝，间接而主要地支撑汉诺威王室和人人切齿的贵族。此外还有一长串丑闻累累的闲差与恩俸。多年以后，政府被迫清查积弊，仅举一例：托马斯·瑟洛牧师（Reverend Thomas Thurlow）因失去“破产案专利官”与“汉纳珀保管官”两项官职，获给每年 11,380 镑 14 先令 6 便士的不算丰厚的津贴，直至身故。那个时代的男男女女虽没有几份报纸可读，却并不傻；诺丁汉哪一个织工往饥肠里塞进一口面包，会不晓得倘若没有为保地租而征的外国谷物税，倘若没有为供这些神圣的国王贵人们安坐宫苑而借的债要付利息，那口里本可以塞进两口？红狮人民之友社里意见纷纭：有人主张集会鼓动，有人主张诉诸武力。讨论东一句西一句，在一片喧闹里进行。
+会议记录念毕，随后重启上次搁下的辩论：一项动议，主张组织公众集会，请愿支持议会改革。读者须明白，那个年月的政治，同五六十年后的政治颇不相同。四磅一条的面包卖到十三便士；人口比现在少得多，国债却同如今一般大；样样东西都上了税，工钱却极低。而最扎心的是：这般穷困、这般捐税、这般国债，并不是出于民意的积累，而是出自一个腐败的下议院——选区贩子的私产——为着直接支撑波旁王朝，间接而主要地支撑汉诺威王室和人人切齿的贵族。此外还有一长串丑闻累累的闲差与恩俸。多年以后，政府被迫清查积弊，仅举一例：托马斯·瑟洛牧师（Reverend Thomas Thurlow）因失去「破产案专利官」与「汉纳珀保管官」两项官职，获给每年 11,380 镑 14 先令 6 便士的不算丰厚的津贴，直至身故。那个时代的男男女女虽没有几份报纸可读，却并不傻；诺丁汉哪一个织工往饥肠里塞进一口面包，会不晓得倘若没有为保地租而征的外国谷物税，倘若没有为供这些神圣的国王贵人们安坐宫苑而借的债要付利息，那口里本可以塞进两口？红狮人民之友社里意见纷纭：有人主张集会鼓动，有人主张诉诸武力。讨论东一句西一句，在一片喧闹里进行。
 
 ===Original===
 “How long would they have waited over the water if they had done nothing but jaw? They met together and tore down the Bastile, and that’s what we must do.”
@@ -380,15 +380,15 @@ The minutes were read, and an adjourned debate was then renewed on a motion to o
 “I am not a Methodist,” quietly replied the other; “unless you mean by Methodist a man who fears God and loves his Saviour. I am not ashamed to own that, and I am none the worse for it as far as I know. As for being a coward, we shall see.”
 
 ===Chinese===
-“当年海峡对岸那帮人要是光会磨嘴皮子，还得等到几时？人家聚拢起来，把巴士底狱掀翻了，咱们也得这么干。”
+「当年海峡对岸那帮人要是光会磨嘴皮子，还得等到几时？人家聚拢起来，把巴士底狱掀翻了，咱们也得这么干。」
 
-“这话兴许不假，”一个脸色苍白的小个子男人说——他烟酒不沾——“可后来呢？不先把道理想透，什么也真办不成。”
+「这话兴许不假，」一个脸色苍白的小个子男人说——他烟酒不沾——「可后来呢？不先把道理想透，什么也真办不成。」
 
-“依我看，牧师先生，”对方反唇相讥，“你是吓破了该死的胆。循道宗（Methodists）的人可不该来这种地方。”
+「依我看，牧师先生，」对方反唇相讥，「你是吓破了该死的胆。循道宗（Methodists）的人可不该来这种地方。」
 
-“肃静，肃静！”主席喊道。
+「肃静，肃静！」主席喊道。
 
-“我不是循道宗的人，”那人不动声色地答道，“除非你说的循道宗，是指一个敬畏上帝、爱戴救主的人。这一点我不耻于承认，据我所知也没有因此吃了什么亏。至于说我胆小，走着瞧吧。”
+「我不是循道宗的人，」那人不动声色地答道，「除非你说的循道宗，是指一个敬畏上帝、爱戴救主的人。这一点我不耻于承认，据我所知也没有因此吃了什么亏。至于说我胆小，走着瞧吧。」
 
 ===Original===
 The Secretary meanwhile had gone on with his beer. Despite his notorious failing, he had been chosen for the post because in his sober moments he was quick with his pen. He was not a working man; nay, it was said he had been at Oxford. His present profession was that of attorney’s clerk. He got up and began a harangue about Brutus.
@@ -404,7 +404,7 @@ The discussion continued irregularly, and Zachariah noticed that about half-a-do
 ===Chinese===
 这当口，秘书的啤酒一直没断。虽说他的毛病尽人皆知，大家仍选他当这个差，因为他清醒的时候笔头来得快。他不是做工的人；不，据说他还上过牛津。他眼下的营生是律师行的书记。他站起身，就布鲁图斯（Brutus）发了一通宏论。
 
-“对付暴君只有一个法子——老法子，主席先生。叫他们统统去死，我说；抄近道；少来那些废话；废话管什么用？”
+「对付暴君只有一个法子——老法子，主席先生。叫他们统统去死，我说；抄近道；少来那些废话；废话管什么用？」
 
 他身子有点儿晃，一把抓住椅背，坐下去的时候压断了烟斗。
 
@@ -426,11 +426,11 @@ Zachariah, it will be borne in mind, although he was a Democrat, had never reall
 ===Chinese===
 撒迦利亚走出来时，身边跟定一个人——整个晚上他几乎没留意过这人。一看便知是个鞋匠：他身上有股皮革气味，手和脸都黑黢黢的。他鼻子微微上翘，眼睛不大，半掩在两道极黑的浓眉底下，嘴唇又薄又直。他的嗓门尖得出奇，还带着点吱嘎声，像缺油的车轴在响。他说话铿锵有力，路数却不大像英国人；爱用头韵，还常常一句话说到半截，停下来寻摸一个称心的字眼；找到了，后半句便凝住神，像掷标枪一样甩出来。他的谈吐是外国腔的不完满与雄辩术的古怪混合——不过那雄辩绝非做作。搁在别人身上兴许是做作，搁在他身上却不是。
 
-“往东走？”他说。
+「往东走？」他说。
 
-“是。”
+「是。」
 
-“要个伴儿的话，我陪你走。你觉得‘人民之友’这班人怎么样？”
+「要个伴儿的话，我陪你走。你觉得『人民之友』这班人怎么样？」
 
 要知道，撒迦利亚虽然是个民主党人，却从不曾真正见过世面。他属于一个教门。他固然信仰人民，但那人民是克伦威尔式独立派的人民。他刻意躲开满口亵渎粗话的人，平生没有进过一回酒馆。他并不知道底层大众究竟是什么样子；因为虽说也靠双手吃饭，印刷工人算是体面些的一路人，而他那家老字号铺子接的又尽是同行里最上等的活计。如今当真同满口咒骂、酩酊大醉的爱国者与改革者打上交道，他心里的震动着实不小。
 
@@ -446,15 +446,15 @@ Zachariah, it will be borne in mind, although he was a Democrat, had never reall
 “That’s no reason for giving them votes.”
 
 ===Chinese===
-“不怎么样。”他说。
+「不怎么样。」他说。
 
-“总不比咱们那位德行无亏的代理君主更糟吧？”
+「总不比咱们那位德行无亏的代理君主更糟吧？」
 
-“当然不比。”
+「当然不比。」
 
-“您反对给他们选票，可最蠢的人的见解，难道还比不上西德茅斯勋爵（Lord Sidmouth）的高见么？”
+「您反对给他们选票，可最蠢的人的见解，难道还比不上西德茅斯勋爵（Lord Sidmouth）的高见么？」
 
-“这也算不上给他们选票的理由。”
+「这也算不上给他们选票的理由。」
 
 ===Original===
 “I should like to behold the experiment of a new form of misgovernment. If we are to be eternally enslaved to fools and swindlers, why not a change? We have had regal misrule and aristocratic swindling long enough.”
@@ -464,11 +464,11 @@ Zachariah, it will be borne in mind, although he was a Democrat, had never reall
 He stopped in the street, and with an oratorical air repeated the well-known lines, “Men are born and always continue free, and equal in respect of their rights.﻿ ﻿… Every citizen has a right, either by himself or by his representative, to a free voice in determining the necessity of public contributions, the appropriation of them, and their amount, mode of assessment, and duration.” He knew them by heart. “It is the truth,” he continued: “you must come to that, unless you believe in the Divine appointment of dynasties. There is no logical repose between Lord Liverpool and the Declaration. What is the real difference between him and you? None but a question of degree. He does not believe in absolute monarchy, and stays at this point. You go a little lower. You are both alike. How dare you say, ‘My brother, I am more honest and more religious than you; pay me half-a-crown and I will spend it for your welfare’? You cannot tell me that. You know I should have a *right* to reject you. I refuse to be coerced. I prefer freedom to﻿—felicity.”
 
 ===Chinese===
-“我倒想见识见识一种新式弊政的实验。横竖要永远给傻瓜和骗子当奴隶，何不换一换？君王的乱政、贵族的欺诈，咱们受得够久的了。”
+「我倒想见识见识一种新式弊政的实验。横竖要永远给傻瓜和骗子当奴隶，何不换一换？君王的乱政、贵族的欺诈，咱们受得够久的了。」
 
-“认真说吧，朋友，”他接着道，“去研读研读那份不朽的宪章——《人权宣言》（Declaration of the Rights of Man）。”
+「认真说吧，朋友，」他接着道，「去研读研读那份不朽的宪章——《人权宣言》（Declaration of the Rights of Man）。」
 
-他在街心站住，摆出演说家的架势，背诵起那几行有名的话：“人生而自由，并始终自由，在权利上一律平等。……每个公民，不论亲自出面或由代表代言，都有权自由发表意见，以决定公共捐税是否必要、其用途、数额、征收方式与期限。”这些他烂熟于心。“这是真理，”他接着说，“除非你相信王朝乃上天所命，否则你迟早要走到这一步。在利物浦勋爵（Lord Liverpool）与《宣言》之间，逻辑上没有歇脚的地方。他和你究竟有什么真正的分别？不过是程度之差罢了。他不信绝对的君主制，便停在这里；你往下多走了一小步。你们俩原本一路。你怎么敢说：‘我的兄弟，我比你更诚实、更虔诚；交给我半克朗，我替你把它花在你的福祉上’？这话你对我说不出口。你知道我有权拒绝你。我拒绝受人胁迫。比起幸福来——我更爱自由。”
+他在街心站住，摆出演说家的架势，背诵起那几行有名的话：「人生而自由，并始终自由，在权利上一律平等。……每个公民，不论亲自出面或由代表代言，都有权自由发表意见，以决定公共捐税是否必要、其用途、数额、征收方式与期限。」这些他烂熟于心。「这是真理，」他接着说，「除非你相信王朝乃上天所命，否则你迟早要走到这一步。在利物浦勋爵（Lord Liverpool）与《宣言》之间，逻辑上没有歇脚的地方。他和你究竟有什么真正的分别？不过是程度之差罢了。他不信绝对的君主制，便停在这里；你往下多走了一小步。你们俩原本一路。你怎么敢说：『我的兄弟，我比你更诚实、更虔诚；交给我半克朗，我替你把它花在你的福祉上』？这话你对我说不出口。你知道我有权拒绝你。我拒绝受人胁迫。比起幸福来——我更爱自由。」
 
 ===Original===
 Zachariah was puzzled. He was not one of those persons who can see no escape from an argument and yet are not convinced; one of those happy creatures to whom the operations of the intellect are a joke﻿—who, if they are shown that the three angles of a triangle are equal to two right angles, decline to disprove it, but act as if they were but one. To Zachariah the appeal “Where will you stop?” was generally successful. If his understanding told him he could not stop, he went on. And yet it so often happens that if we do go on we are dissatisfied; we cannot doubt each successive step, but we doubt the conclusion. We arrive serenely at the end, and lo! it is an absurdity which common sense, as we call it, demolishes with scoffs and laughter.
@@ -478,11 +478,11 @@ They had walked down to Holborn in order to avoid the rather dangerous quarter o
 Sunday came, and Zachariah and his wife attended the services at Pike Street Meetinghouse, conducted by that worthy servant of God, the Reverend Thomas Bradshaw. He was at that time preaching a series of sermons on the Gospel Covenant, and he enlarged upon the distinction between those with whom the covenant was made and those with whom there was none, save of judgment. The poorest and the weakest, if they were sons of God, were more blessed than the strongest who were not. These were nothing: “they should go out like the smoke of a candle with an ill favour; whereas the weak and simple ones are upholden, and go from strength to strength, and increase with the increasings of God.” Zachariah was rather confused by what had happened during the week, and his mind, especially during the long prayer, wandered a good deal much to his discomfort.
 
 ===Chinese===
-撒迦利亚被难住了。他不是那种人——明明寻不出反驳的路，心里却并不服气；也不是那种幸运儿，把理智的运作当作一场玩笑——三角形的三个角等于两个直角，证明摆在他面前，他也不打算推翻，行事却只当它们是一个。对撒迦利亚来说，“你要在哪里停下？”这一问向来灵验：倘若理智告诉他停不下来，他便继续走下去。然而我们一路走下去，又常常心怀不满：每一步都无法怀疑，结论却叫人起疑。我们安然抵达终点，瞧！竟是一团荒谬，被我们所谓的常识报以讥笑，轰然拆毁。
+撒迦利亚被难住了。他不是那种人——明明寻不出反驳的路，心里却并不服气；也不是那种幸运儿，把理智的运作当作一场玩笑——三角形的三个角等于两个直角，证明摆在他面前，他也不打算推翻，行事却只当它们是一个。对撒迦利亚来说，「你要在哪里停下？」这一问向来灵验：倘若理智告诉他停不下来，他便继续走下去。然而我们一路走下去，又常常心怀不满：每一步都无法怀疑，结论却叫人起疑。我们安然抵达终点，瞧！竟是一团荒谬，被我们所谓的常识报以讥笑，轰然拆毁。
 
-他们一路走到霍尔本（Holborn），为的是绕开格雷律师学院巷（Gray’s Inn Lane）那段颇不太平的地界。不多时，秘书从后面赶了上来，又被更多的酒灌得东倒西歪。他没有认出他们，摇摇晃晃自顾自去了。鞋匠立刻撇下撒迦利亚，跟上那位醉醺醺的官员。眼看他要拐进一家酒馆，他的朋友轻步凑上前去，从他口袋里抽出一本露着半截的书，一把挽住他的胳膊，架着他穿过街道，经大转栅巷（Great Turnstile）去了。
+他们一路走到霍尔本（Holborn），为的是绕开格雷律师学院巷（Gray』s Inn Lane）那段颇不太平的地界。不多时，秘书从后面赶了上来，又被更多的酒灌得东倒西歪。他没有认出他们，摇摇晃晃自顾自去了。鞋匠立刻撇下撒迦利亚，跟上那位醉醺醺的官员。眼看他要拐进一家酒馆，他的朋友轻步凑上前去，从他口袋里抽出一本露着半截的书，一把挽住他的胳膊，架着他穿过街道，经大转栅巷（Great Turnstile）去了。
 
-礼拜日到了，撒迦利亚携妻子去派克街礼拜堂（Pike Street Meetinghouse）做礼拜，主持圣职的是上帝那位可敬的仆人托马斯·布拉德肖牧师（Thomas Bradshaw）。其时他正在讲一组论“福音圣约”的道，细加分野：圣约是与哪些人立的，又与哪些人无份——同后者立的无非是审判之约。最贫苦、最软弱的人，只要是上帝的儿子，也比最强壮的外人更有福气。那些人算不得什么：“他们必如烛烟带着恶味散去；软弱纯良的人却蒙扶持，力上加力，随着上帝的增添而增添。”撒迦利亚被这一星期里的事搅得心神不宁，做礼拜时——尤其在长祷期间——心思一再飘远，令他好不难受。
+礼拜日到了，撒迦利亚携妻子去派克街礼拜堂（Pike Street Meetinghouse）做礼拜，主持圣职的是上帝那位可敬的仆人托马斯·布拉德肖牧师（Thomas Bradshaw）。其时他正在讲一组论「福音圣约」的道，细加分野：圣约是与哪些人立的，又与哪些人无份——同后者立的无非是审判之约。最贫苦、最软弱的人，只要是上帝的儿子，也比最强壮的外人更有福气。那些人算不得什么：「他们必如烛烟带着恶味散去；软弱纯良的人却蒙扶持，力上加力，随着上帝的增添而增添。」撒迦利亚被这一星期里的事搅得心神不宁，做礼拜时——尤其在长祷期间——心思一再飘远，令他好不难受。
 
 ## III The Theatre / 三、剧院
 
@@ -728,7 +728,9 @@ The Secretary after his brief explosion felt flaccid. He was subject to violent 
 ===Chinese===
 「喏，你听我说，亲爱的先生，容我把话跟你说个透亮，咱们达成个谅解。我们查过你的底细，相信你这人不坏，并不打算起诉你。不过我们诚心希望，倘若你听到什么——呃——真正够上叛国的动静，你能让我们知道。叛国这桩事，我敢保，在你听来同在我听来一样可怕。政府，正如我方才所言，极愿帮助那些真正值得帮助的人；为证此言不虚——听说你眼下没有活计——这点小意思，你就收下吧。」
 
-那五几尼递到了秘书先生手里，他迟疑地望着。随着啤酒下肚，他的良心也回来了，于是脱口发作：「你要是想叫我当那号该死的奸细，见鬼去，我才不干！」专员丝毫不曾慌乱。「奸细，我的朋友！——这话是谁提起的？给你这笔钱，不过因为你连六便士也拿不出。我不是告诉过你，一条原则也不必你放弃么？我可曾要你告发一个同伴？我请你去做的，无非是尽一个诚实公民的本分：倘若听到什么对你我同样凶险的事，给我递个风声罢了。」
+那五几尼递到了秘书先生手里，他迟疑地望着。随着啤酒下肚，他的良心也回来了，于是脱口发作：
+
+「你要是想叫我当那号该死的奸细，见鬼去，我才不干！」专员丝毫不曾慌乱。「奸细，我的朋友！——这话是谁提起的？给你这笔钱，不过因为你连六便士也拿不出。我不是告诉过你，一条原则也不必你放弃么？我可曾要你告发一个同伴？我请你去做的，无非是尽一个诚实公民的本分：倘若听到什么对你我同样凶险的事，给我递个风声罢了。」
 
 这通短暂的发作过后，秘书只觉得浑身发软。他的心绪素来剧烈摇摆，于是又朝那五几尼望了一眼。他非常软弱——天生软弱，长年的酒又给他更添一层软弱。因此他惯会弄些暧昧、歪斜、愚蠢的伎俩，至少在清醒时如此。半醉时他胆大包天；可肚里没有酒的时候，他却*干*不出堂堂正正的事来。每当面前摆着两条路，他总没有足够的气力，把那条理由又少又站不住的路抛开，径自踏上正路，仿佛眼前再无旁路一般。神志健全而坚强的人，不会沦为种种理由的猎物；像秘书先生这样的人，却永远挣脱不出它们的掌心，纵然打定了某种主意，仍旧拿捏不定，走两步又折回头。耳中轰响着平原诸城（Cities of the Plain）的烈焰，他停下脚来，心里还半存着畏惧：说不定留下来试着救那场火，到底才是他的本分。于是秘书又思量起来。这笔钱给得并不附带任何像样的条件。据他所知，说不定专员早把他的簿册文书搜到了手。这几尼他尽管收下，仍旧同先前一样自由。他甚至可以拿出一部分，捐给人民之友的基金。何况纽盖特（Newgate）的种种景象又一再闯到眼前，于是他的双手慢慢地挪向了那几枚金币。
 
@@ -800,7 +802,7 @@ Walking towards Clerkenwell that evening, the streets being clear, save for a nu
 “I?﻿—to go with the Lord Mayor and bless the good God for giving us back Louis Bourbon? No Mr. Coleman; if the good God did give us Louis back again, I wouldn’t bless Him for it, and I don’t think He had much to do with it. So there were two reasons why I didn’t go.”
 
 ===Chinese===
-鞋匠让·凯约（Jean Caillaud）——此人我们先前已经见过——人们通常叫他约翰·凯洛（John Kaylow），是少校的朋友、人民之友社（Society of the Friends of the People）的社员，生来是个法国人。他最初是在 1795 年来到这个国家的，随身带着一个女儿，名叫波琳（Pauline），大约四五岁。他为什么来，谁也不知道；这孩子的母亲是谁，也没有人知道。他很快便揽下了做不完的活计，因为他是位出色的工匠，英语也学得很好。波琳自然英语法语都会说。她的教育是颇费了些周折才完成的，不过还不像原本可能的那样吃力，因为让的营生把他拴在家里。他的家坐落在一带小胡同小巷盘根错节、大多数伦敦人全然不知晓的地方，却仍在圣布莱德教堂（St. Bride's）钟声可闻的范围之内，位于舰队街（Fleet Street）以北约一百码。若有人想探个究竟，从一条几乎正对布弗里街（Bouverie Street）的巷子走进去，便会由一条加盖的沟渠钻进一条露天的沟，宽约六英尺。走不多远，这条沟到了头，汇入另一条更宽的、东西走向的沟。西边那条折向北去，再折向西，给自己盖上顶，把自身一路挤窄，直到差不多只剩一根方形管道，末了从菲特巷（Fetter Lane）一家油漆颜料商的宅子底下钻出去。东边那条臂，说来奇怪，忽然放宽了，其中一侧无缘无故地往里收，前头空出一片场子，用矮栅栏隔开。再往前去，这条通道——或者叫檐沟——仿佛为方才那番奢侈猛然悔悟似的，把自己缩到最窄处，一个猛子扎进一家印刷所底下，到肖巷（Shoe Lane）才露出身来。这些沟槽里的房屋绝不是最糟的那一等。在方才说的那处放宽的地方，它们甚至称得上体面，或者至少存着体面的想望，家家有自家的黄铜门环，前门关得端端正正、规矩而缄默。让·凯约和波琳便寄居在其中一幢楼房的顶层。他们两个合着三间屋：一间是让的卧室，一间是波琳的，还有一间做工兼起居，让在这里制做舞鞋和轻巧活计——这一支是他的专门行当——波琳从旁帮忙。工作间朝北，恰好同一大片数不清的红色烟囱管子平齐，那些烟囱喷吐着恶臭的烟，一连六个月冬天，往往整日把天空熏得昏暗。不过造化偶尔也要收回她的权利，令人还能感到天空、星辰、太阳和月亮依然存在，并没有被所谓文明生活的重重障蔽涂抹干净。十月或十一月间，偶尔会碰上几个狂野的夜晚，西南风大作；这时节，待到几乎人人都已上床、炉火尽熄，被月亮照亮的云朵便在长天上疾驰而过，大熊星座悬在乌黑瓦顶那片阴惨惨的荒野之上，其庄严，一如它悬在群山、大海或荒漠之上时。夏日清晨也一样——六月里三点到四点之间——有些景致值得一看。远处的景物清朗可辨，一望好几英里，连海格特（Highgate）的高地也望得见，它们传扬着一篇「墙外有天、天外更有天」的福音，这福音甚至一直传到了肯特巷（Kent's Court），并且宣示：这巷子四近的周遭，托天之福，并非漫无际涯。那晨光把近在咫尺、被煤烟熏黑、歪扭朽坏的一段砖墙也照得美丽起来；偶尔——虽然隔得极久——伦敦的气味也会被击溃，从布里克斯顿（Brixton）田野上吹来的一口真气息，得以不带污染地渡河而来。总的说来，让和波琳都喜欢这条巷子。他们时常想着还是乡下好，也常把这话挂在嘴边；不过很可怀疑：倘若把他们放到德文郡（Devonshire）去，过上一阵，他们会不会又心神不宁地折返回自家的阁楼。他们俩都喜欢城市里的那股振奋劲儿，喜欢那种感觉自己同人们头脑里一切翻腾着的东西近在咫尺。绵延荒凉的一片孤岸自有它的好处，很美，对许多人兴许还很有教益；但对大多数人来说，半个钟头有条有理的谈话，益处要大得多。波琳并不是个特别美的姑娘。她的头发乌黑，虽然长得浓密，却又粗又乱。她的肤色发黄——不及本可以有的那样明净——颧骨底下微微下陷。据她父亲所知，她长大至今不曾钟情过谁；据她自己所知，也确乎如此。她有一桩足以补赎诸般缺点的美德——于让尤为难得，因为他与她单独厮守的时辰实在太多。她有一副头脑，而且是时时刻刻寻求出口来表达的头脑；因此她从不乏味。她若乏味了，那便是病了。她全然没有那种可怕的心灵拘挛——正是它，叫某些英国妇人乏味得令人无法忍受。她读到的最后一件事、想到的最后一件事，都会带着生气与力量倾倒出来；并不需要什么大兴奋来刺激，才肯显出胸中之所有。她整天同父亲并肩做工，过着这样的日子，他的全部思想她都知道，他的全部书她都读过。他们父女俩从不上教堂。他们不是无神论者，也未曾把那些折磨人心的宗教问题全然推开。他们信一位他们所谓的「至高存在」，认他为公正而良善；但也仅此为止。他们是革命的一派。让加入「人民之友」之后，他同少校还有另外一个人，便结成了一种内部秘密委员会，实际操纵着分部的事务。除了少校和一两个同胞，他们没有什么伴侣；可是在撒迦利亚入社后不久，他们便亲近起他来，他也亲近起他们。他头一回跟让到肯特巷去，是在一次集会后的一个晚上。两人结伴走回去，撒迦利亚进去坐了一个钟头，因为那时才不过十点。那天，圣保罗大教堂（St. Paul's）里刚举行过一场盛大的感恩礼拜。摄政王为和平的恢复，向全能的上帝献了感恩。议会两院人士都到了，还有各国使节、伦敦市市政当局、威灵顿公爵（Duke of Wellington）、布吕歇尔元帅（Field-Marshal Blucher）、诰命贵妇，以及整个上流社会。萨塞克斯、肯特、约克、格洛斯特几位王家公爵，每一位都由六匹马拉着，各有一队卫兵护从。光是把亲王本人拖去作礼拜，就用了八匹马，他也被士兵们团团围住。到了大教堂，他被引领到一处特设的席位，席子上头罩着一顶高高的绯红镶金华盖。他在那里独自坐着，敬拜他的造物主，听切斯特主教（Bishop of Chester）讲道。让和波琳都懒得费神出门，其实就算想去，也没有多大用处；因为那位好心地替世人除掉了拿破仑的全能上帝，究竟会不会容许街头闹出一场乱子，谁也说不准。于是，凡是通往游行队伍经过路线的道路，一律严严实实地封锁了。他们远远听见了乐声；尽管他们父女都恨波拿巴（Bonaparte），那乐声在他们耳中却并不好听。那是压倒法国人的凯歌；再说，任凭他们如何憎恶那暴君，对他的天才，他们到底是引以为傲的。
+鞋匠让·凯约（Jean Caillaud）——此人我们先前已经见过——人们通常叫他约翰·凯洛（John Kaylow），是少校的朋友、人民之友社（Society of the Friends of the People）的社员，生来是个法国人。他最初是在 1795 年来到这个国家的，随身带着一个女儿，名叫波琳（Pauline），大约四五岁。他为什么来，谁也不知道；这孩子的母亲是谁，也没有人知道。他很快便揽下了做不完的活计，因为他是位出色的工匠，英语也学得很好。波琳自然英语法语都会说。她的教育是颇费了些周折才完成的，不过还不像原本可能的那样吃力，因为让的营生把他拴在家里。他的家坐落在一带小胡同小巷盘根错节、大多数伦敦人全然不知晓的地方，却仍在圣布莱德教堂（St. Bride's）钟声可闻的范围之内，位于舰队街（Fleet Street）以北约一百码。若有人想探个究竟，从一条几乎正对布弗里街（Bouverie Street）的巷子走进去，便会由一条加盖的沟渠钻进一条露天的沟，宽约六英尺。走不多远，这条沟到了头，汇入另一条更宽的、东西走向的沟。西边那条折向北去，再折向西，给自己盖上顶，把自身一路挤窄，直到差不多只剩一根方形管道，末了从菲特巷（Fetter Lane）一家油漆颜料商的宅子底下钻出去。东边那条臂，说来奇怪，忽然放宽了，其中一侧无缘无故地往里收，前头空出一片场子，用矮栅栏隔开。再往前去，这条通道——或者叫檐沟——仿佛为方才那番奢侈猛然悔悟似的，把自己缩到最窄处，一个猛子扎进一家印刷所底下，到肖巷（Shoe Lane）才露出身来。这些沟槽里的房屋绝不是最糟的那一等。在方才说的那处放宽的地方，它们甚至称得上体面，或者至少存着体面的想望，家家有自家的黄铜门环，前门关得端端正正、规矩而缄默。让·凯约和波琳便寄居在其中一幢楼房的顶层。他们两个合着三间屋：一间是让的卧室，一间是波琳的，还有一间做工兼起居，让在这里制作舞鞋和轻巧活计——这一支是他的专门行当——波琳从旁帮忙。工作间朝北，恰好同一大片数不清的红色烟囱管子平齐，那些烟囱喷吐着恶臭的烟，一连六个月冬天，往往整日把天空熏得昏暗。不过造化偶尔也要收回她的权利，令人还能感到天空、星辰、太阳和月亮依然存在，并没有被所谓文明生活的重重障蔽涂抹干净。十月或十一月间，偶尔会碰上几个狂野的夜晚，西南风大作；这时节，待到几乎人人都已上床、炉火尽熄，被月亮照亮的云朵便在长天上疾驰而过，大熊星座悬在乌黑瓦顶那片阴惨惨的荒野之上，其庄严，一如它悬在群山、大海或荒漠之上时。夏日清晨也一样——六月里三点到四点之间——有些景致值得一看。远处的景物清朗可辨，一望好几英里，连海格特（Highgate）的高地也望得见，它们传扬着一篇「墙外有天、天外更有天」的福音，这福音甚至一直传到了肯特巷（Kent's Court），并且宣示：这巷子四近的周遭，托天之福，并非漫无际涯。那晨光把近在咫尺、被煤烟熏黑、歪扭朽坏的一段砖墙也照得美丽起来；偶尔——虽然隔得极久——伦敦的气味也会被击溃，从布里克斯顿（Brixton）田野上吹来的一口真气息，得以不带污染地渡河而来。总的说来，让和波琳都喜欢这条巷子。他们时常想着还是乡下好，也常把这话挂在嘴边；不过很可怀疑：倘若把他们放到德文郡（Devonshire）去，过上一阵，他们会不会又心神不宁地折返回自家的阁楼。他们俩都喜欢城市里的那股振奋劲儿，喜欢那种感觉自己同人们头脑里一切翻腾着的东西近在咫尺。绵延荒凉的一片孤岸自有它的好处，很美，对许多人兴许还很有教益；但对大多数人来说，半个钟头有条有理的谈话，益处要大得多。波琳并不是个特别美的姑娘。她的头发乌黑，虽然长得浓密，却又粗又乱。她的肤色发黄——不及本可以有的那样明净——颧骨底下微微下陷。据她父亲所知，她长大至今不曾钟情过谁；据她自己所知，也确乎如此。她有一桩足以补赎诸般缺点的美德——于让尤为难得，因为他与她单独厮守的时辰实在太多。她有一副头脑，而且是时时刻刻寻求出口来表达的头脑；因此她从不乏味。她若乏味了，那便是病了。她全然没有那种可怕的心灵拘挛——正是它，叫某些英国妇人乏味得令人无法忍受。她读到的最后一件事、想到的最后一件事，都会带着生气与力量倾倒出来；并不需要什么大兴奋来刺激，才肯显出胸中之所有。她整天同父亲并肩做工，过着这样的日子，他的全部思想她都知道，他的全部书她都读过。他们父女俩从不上教堂。他们不是无神论者，也未曾把那些折磨人心的宗教问题全然推开。他们信一位他们所谓的「至高存在」，认他为公正而良善；但也仅此为止。他们是革命的一派。让加入「人民之友」之后，他同少校还有另外一个人，便结成了一种内部秘密委员会，实际操纵着分部的事务。除了少校和一两个同胞，他们没有什么伴侣；可是在撒迦利亚入社后不久，他们便亲近起他来，他也亲近起他们。他头一回跟让到肯特巷去，是在一次集会后的一个晚上。两人结伴走回去，撒迦利亚进去坐了一个钟头，因为那时才不过十点。那天，圣保罗大教堂（St. Paul's）里刚举行过一场盛大的感恩礼拜。摄政王为和平的恢复，向全能的上帝献了感恩。议会两院人士都到了，还有各国使节、伦敦市市政当局、威灵顿公爵（Duke of Wellington）、布吕歇尔元帅（Field-Marshal Blucher）、诰命贵妇，以及整个上流社会。萨塞克斯、肯特、约克、格洛斯特几位王家公爵，每一位都由六匹马拉着，各有一队卫兵护从。光是把亲王本人拖去作礼拜，就用了八匹马，他也被士兵们团团围住。到了大教堂，他被引领到一处特设的席位，席子上头罩着一顶高高的绯红镶金华盖。他在那里独自坐着，敬拜他的造物主，听切斯特主教（Bishop of Chester）讲道。让和波琳都懒得费神出门，其实就算想去，也没有多大用处；因为那位好心地替世人除掉了拿破仑的全能上帝，究竟会不会容许街头闹出一场乱子，谁也说不准。于是，凡是通往游行队伍经过路线的道路，一律严严实实地封锁了。他们远远听见了乐声；尽管他们父女都恨波拿巴（Bonaparte），那乐声在他们耳中却并不好听。那是压倒法国人的凯歌；再说，任凭他们如何憎恶那暴君，对他的天才，他们到底是引以为傲的。
 
 那天晚上朝克拉肯韦尔走去，街道已经清静，只剩下一群群的醉汉醉妇——他们以在街沟里东倒西歪、深浅不一的醉态，见证着自家宗教信条与政治信仰的正统——让便再三拉撒迦利亚同他上楼去坐坐。波琳为父亲和自己备下了晚饭，那是极清简的一餐，因为父女俩啤酒烧酒都喝不得，葡萄酒又喝不起。波琳和撒迦利亚按礼引见了，撒迦利亚便四下里打量。这屋子不算脏，却同他自家的屋子极不相像。制鞋的家什和没做完的活计东一件西一件地摊着，从不「归置」起来。一张旧长沙发权充座位，上面搁着一双鞋楦、一角法国报纸，还有满满一盘小洋葱和生菜——小桌子上已容不下它们了。撒迦利亚在罗索曼街（Rosoman Street）自家的楼上，就常常有那样的感觉，仿佛自己穿着节日礼服、蹬着新靴子。他始终琢磨不出这是什么缘故。有些屋子，我们待在里面永远不自在。我们的自由被上了镣，就像在玻璃瓷器铺子里一样无法安闲。我们呼吸都带着压迫之感，四周的陈设活像拒人千里的拒马尖桩。在让这里，撒迦利亚却全无这些感觉。凌乱固然是凌乱；可另一面，也没有什么擦得锃亮的茶叶罐瞪着他，对他主张平等权利，公然挑衅他动一动试试。人家请他在沙发上坐，他这一坐，便把那盘沙拉掀翻在地。波琳微微一笑，不等他来得及拦阻，眨眼便跪了下去，把蔬菜一一拾起，放回盘里。说实话，那些菜已经相当脏了；于是她又用洗脸盆把它们洗了一遍。撒迦利亚问她今天可曾出门。
 
@@ -866,7 +868,7 @@ There was no English Bible in the house. It was a book not much used; but Paulin
 
 「圣经上的；给我一部，我指给你看。」
 
-家里没有英文圣经。那不是一部常用的书；但波琳随即取出一部法文译本，让念了那一段——「*Qui forme la lumière, et qui crée les ténèbres; qui fait la paix, et qui crée l'adversité; c'est moi, l'Eternel, qui fais toutes ces choses là.*」（造光又造暗，施平安又降灾祸；做成这一切的，是我耶和华。）
+家里没有英文圣经。那不是一部常用的书；但波琳随即取出一部法文译本，让念了那一段——「*Qui forme la lumière, et qui crée les ténèbres; qui fait la paix, et qui crée l'adversité; c'est moi, l'Eternel, qui fais toutes les choses là.*」（造光又造暗，施平安又降灾祸；做成这一切的，是我耶和华。）
 
 ===Original===
 Pauline bent over her father and read it again.
@@ -944,7 +946,7 @@ He walked home with many unusual thoughts. It was the first time he had ever bee
 
 「真是奇妙极了，」撒迦利亚嗫嚅道，「只是我们不惯看那样的东西。」
 
-「『我们』是谁呀？」波琳说。「啊，当然，你们是清教徒。我是个——你们管那叫什么来着？——是个女儿……不对，不是这个字——是个魔鬼的孩子。不过这个名目我可不领。我父亲又不是魔鬼。连*你*也不会这么说的，科尔曼先生。啊，我不该拿这个开玩笑，瞧你神色这样郑重；你以为我这些把戏出自撒旦；可你那本书上是怎么说的？『C'est moi, l'Eternel, qui fais toutes ces choses là』——『做成了这一切的，是我耶和华』。」撒迦利亚走向门口时，她向他行了一礼，那份优雅，任何一位名门贵妇也无法胜过。
+「『我们』是谁呀？」波琳说。「啊，当然，你们是清教徒。我是个——你们管那叫什么来着？——是个女儿……不对，不是这个字——是个魔鬼的孩子。不过这个名目我可不领。我父亲又不是魔鬼。连*你*也不会这么说的，科尔曼先生。啊，我不该拿这个开玩笑，瞧你神色这样郑重；你以为我这些把戏出自撒但；可你那本书上是怎么说的？『C'est moi, l'Eternel, qui fais toutes les choses là』——『做成了这一切的，是我耶和华』。」撒迦利亚走向门口时，她向他行了一礼，那份优雅，任何一位名门贵妇也无法胜过。
 
 他一路走回家去，怀着许多平素未有的念头。这是他头一回同一位性情活泼、才智堪与男子分庭抗礼的女子相处。在他自己那个加尔文宗的不信国教团体里，身为教会成员的虔敬妇人，对丈夫的精神生活少有兴趣，甚或全无兴趣。她们不读书，不知政治，无知得惊人，一门心思过活在家务里。同一个顶得住他的女子相处，是一番全新的经验。眼前便是一个姑娘，父亲胸中的每一个念头，她无不了然！
 
@@ -1102,7 +1104,7 @@ For some time nothing remarkable was said. The weather was very hot, and Mrs. Co
 ===Chinese===
 一切终于安排停当，科尔曼太太坐了桌子的主位，背朝壁炉，脸上微有热意，人却依旧齐整，依旧动人；少校坐在她右手，让（Jean）在她左手，波琳挨着让，撒迦利亚坐在波琳对面。撒迦利亚夫妇用饭向来要求祝福；但说来也怪，到了 1814 年，连最严苛的教友中间也成了这样的规矩：早饭和茶点不求祝福，只有正餐才求——虽说那个年头的早饭和茶点实实在在同正餐一样需要祝福，因为它们都是扎实饱腹的一餐。唯公开的茶会例外。公开茶会上，祝福总归是要求的，赞美诗也总归是要唱的。
 
-有一阵子，席间没有说什么特别的话。天气很热，科尔曼太太抱怨起来：为了烧那把水壶，不得不一直生着炉火。她一说头晕乏力，少校立刻把窗子推大些，又取来一条披肩搭在她椅背上；这些小小的殷勤，她报以微笑，外加对他的盘盏杯盏格外留心照应。到后来，他和让谈起下月一日将举行的百年庆典，庆祝「显赫的不伦瑞克（Brunswick）家族登临王位」一百周年——公告上便是这么写的。各处公园将有盛大的演出，蛇形湖（the Serpentine）上有一场模拟海战，还有气球升空。
+有一阵子，席间没有说什么特别的话。天气很热，科尔曼太太抱怨起来：为了烧那把水壶，不得不一直生着炉火。她一说头晕乏力，少校立刻把窗子推大些，又取来一条披肩搭在她椅背上；这些小小的殷勤，她报以微笑，外加对他的盘碟杯盏格外留心照应。到后来，他和让谈起下月一日将举行的百年庆典，庆祝「显赫的不伦瑞克（Brunswick）家族登临王位」一百周年——公告上便是这么写的。各处公园将有盛大的演出，蛇形湖（the Serpentine）上有一场模拟海战，还有气球升空。
 
 「凯约（Caillaud），你去吗？那天可是个假日。」少校说。
 
@@ -1532,7 +1534,7 @@ The constables, after putting the corpse in a hackney coach, proceeded to the ro
 
 「哪儿都行！」她人已经去了。
 
-巡警们把尸首抬上一辆出租马车，随即直奔那间屋子；屋里黑沉沉、空荡荡。当夜他们没奉到别的差遣，便回了弓街（Bow Street）。然而第二天一早天刚放亮，一纸国务大臣的手令，带上足够的人手，便递到了凯约和撒迦利亚的寓所。鸟儿早已飞了，没有一个人说得出他们去向何方。撒迦利亚住的那条街颇为激进派的一块地盘，官府的盘问没得到多少好声气，一名巡警头顶上还结结实实挨了一桶盛着泔水的旧提桶。至于那桶究竟是谁家的，任凭查问得再细，也终究查不出来。
+巡警们把尸首抬上一辆出租马车，随即直奔那间屋子；屋里黑沉沉、空荡荡。当夜他们没奉到别的差遣，便回了弓街（Bow Street）。然而第二天一早天刚放亮，一纸国务大臣的手令，带上足够的人手，便递到了凯约和撒迦利亚的寓所。鸟儿早已飞了，没有一个人说得出他们去向何方。撒迦利亚住的那条街颇为激进派的一块地盘，官府的盘问没得到多少好声气，一名巡警头顶上还结结实实挨了一只盛着泔水的旧提桶。至于那桶究竟是谁家的，任凭查问得再细，也终究查不出来。
 
 ## IX A Strain on the Cable / 九、缆绳吃紧
 
@@ -1842,7 +1844,7 @@ The Major, however, interposed, and said that it would perhaps be better if noth
 
 「当然，」少校答道。「一来，巴黎不像从前那么惬意了；伦敦也没什么吸引人之处；我们通盘想想，还是曼彻斯特可取。再者，往后这一年里头有许多事要办，而曼彻斯特正是办事的地方。等你们俱乐部下次聚会，自会听到原委。」
 
-「你们去过巴黎？」撒迦利亚太太说。「那地方不是邪恶性得很吗？」
+「你们去过巴黎？」撒迦利亚太太说。「那地方不是邪恶得很吗？」
 
 ===Original===
 "Well, that depends on what you call wicked."
@@ -2164,7 +2166,7 @@ They were his friends﻿—he felt they were﻿—and they were dear to him; but
 
 「那可不行，」他说。「再说，凯约准会带上他的女儿。」
 
-「不清她，她不至于放肆到自己找上门来。难道我不受人邀请，就会跟你到什么地方去吗？」
+「不请她，她不至于放肆到自己找上门来。难道我不受人邀请，就会跟你到什么地方去吗？」
 
 「她一向惯了，父亲到哪儿，她就跟到哪儿。他的一切事务她都知道，对他很有用处。」
 
@@ -2280,7 +2282,7 @@ Mrs. Carter was one of those healthy, somewhat red-faced, gay creatures whom no
 
 贫穷单单那些熬人的苦处就够受的了——挨饿，受冻——但比一切都糟的是：人穷了，连像样地生一场病、像样地死去都办不到，也顾不上那些说病就病、说死就死的亲人。日子过得去的人，妻子卧床时好歹还能替她寻些帮手；她大限将至时，还能守在身旁，受她最后一吻、领她临终的祝福。砌砖工的帮工却不然。妻子病在床上，他只得仰仗慈善来讨药、求人照看。他明知这一世再也见不着她了，还是被逼着去上那份工；因为不去便要丢掉活计，只得求教区来办丧事。所幸穷人帮起穷人来从不迟疑。笔者就认识一些整日操劳的女人，一连数夜守着邻人的病榻，照看得无微不至。撒迦利亚这回也遇上了这样的人。一位同院而居的房客——六个孩子的母亲，一个科尔曼夫妇原本心存偏见、一直避而远之的女人——走上前来，怯生生地问撒迦利亚，能不能容她在他外出时「照看」科尔曼太太。他一时想起自己曾说过的关于她的种种难听话，随即脑子里浮起那个尽人皆知的比喻，讲某个撒玛利亚人的那一个；她这一开口，他欢喜得险些要拥抱她。
 
-卡特太太属于那种健旺的、脸膛红扑扑的、快快活活的人物，什么也压她们不住。她从不对着受苦的人愁眉苦脸——倒不是她没有同情心，她的同情心深厚得很——而是因为她那份生性天生能把愁闷压下去。她脉搏快，心脏健全，那血液又浓又壮——血里从不带一丝毛病——时时刻刻都在更新她脑中的每一根纤维。在灰心丧气的人眼里，她这个人本身便是一股磁石般的魅力，一句爽朗话便能把成群的疑病妄想驱得四散。旁人议论说，她把丈夫管得服服帖帖；可是被这样管着，哪个丈夫不乐意？他回到家已困乏不堪，本就不想当家；他巴不得受人调排，乐见缰绳握在他的「太太」手里，并且理所应当地为她自豪。一切应酬谈吐都由她出面；她花他的钱，连他自己的衣裳也由她置办；她虽然时不时说一两句尖刻话，却从没真跟他拌过嘴。她六个孩子里最大的才十二岁，她又不大讲究条理，几间屋子便难免凌乱。不过她并不脏，连男孩子身上的脏也容不得——顺带一说，她教训起儿子来，手段又快又辣。哪个孩子带着脏爪子上桌，他头一个知道自己被母亲察觉的信号，便是手背上挨了刀柄一敲，黄油面包从指缝里飞了出去。她不读书，而且在那个年头算是桩稀罕事——也不上礼拜堂或教堂；可是用她自己的话说，她对世上一切热闹事都有她的「见解」，消息从来不肯落人后。待到发觉自己必须照看科尔曼太太，她反倒真心更高兴了。她忙里忙外，听医生吩咐——并非没有几分将信将疑，因为在疾病这桩事上她自有主张——又不停地上楼下楼，看她的病人进展如何。说来奇怪，她人这么胖大，行动却这般利索。她从早到晚没有一刻安坐，也从不显得疲乏。真的，叫她安安静静坐着，她反倒难受；这便是她的短处，因为她这份安不下来的性子误了针线缝补——那正是她深恶痛绝的活计。
+卡特太太属于那种健旺的、脸膛红扑扑的、快快活活的人物，什么也压她们不住。她从不对着受苦的人愁眉苦脸——倒不是她没有同情心，她的同情心深厚得很——而是因为她天生压不垮。她脉搏快，心脏健全，那血液又浓又壮——血里从不带一丝毛病——时时刻刻都在更新她脑中的每一根纤维。在灰心丧气的人眼里，她这个人本身便是一股磁石般的魅力，一句爽朗话便能把成群的疑病妄想驱得四散。旁人议论说，她把丈夫管得服服帖帖；可是被这样管着，哪个丈夫不乐意？他回到家已困乏不堪，本就不想当家；他巴不得受人调排，乐见缰绳握在他的「太太」手里，并且理所应当地为她自豪。一切应酬谈吐都由她出面；她花他的钱，连他自己的衣裳也由她置办；她虽然时不时说一两句尖刻话，却从没真跟他拌过嘴。她六个孩子里最大的才十二岁，她又不大讲究条理，几间屋子便难免凌乱。不过她并不脏，连男孩子身上的脏也容不得——顺带一说，她教训起儿子来，手段又快又辣。哪个孩子带着脏爪子上桌，他头一个知道自己被母亲察觉的信号，便是手背上挨了刀柄一敲，黄油面包从指缝里飞了出去。她不读书，而且在那个年头算是桩稀罕事——也不上礼拜堂或教堂；可是用她自己的话说，她对世上一切热闹事都有她的「见解」，消息从来不肯落人后。待到发觉自己必须照看科尔曼太太，她反倒真心更高兴了。她忙里忙外，听医生吩咐——并非没有几分将信将疑，因为在疾病这桩事上她自有主张——又不停地上楼下楼，看她的病人进展如何。说来奇怪，她人这么胖大，行动却这般利索。她从早到晚没有一刻安坐，也从不显得疲乏。真的，叫她安安静静坐着，她反倒难受；这便是她的短处，因为她这份安不下来的性子误了针线缝补——那正是她深恶痛绝的活计。
 
 ===Original===
 The time for the march was close at hand. The Habeas Corpus Act had meanwhile been suspended and every reformer had to walk very warily. Ogden, in whose office it will be remembered that Zachariah was engaged, had issued a handbill informing all the inhabitants of Manchester and its neighbourhood that on the 10th March a meeting would be held near St. Peter’s Church of those persons who had determined to carry their petitions to London. Zachariah, going to his shop, as usual, on the morning of the 10th﻿—a Monday﻿—was astonished to find that Ogden was arrested and in prison.
@@ -2290,7 +2292,7 @@ We must, however, for a time, follow the fortunes of Caillaud and the Major on t
 “My friends,” he said, “we have been told to go back; that we are too few to accomplish the task to which we have set ourselves. What said the Lord unto Gideon, Judges 7: ‘The people that are with thee are too many for me to give the Midianites into their hands lest Israel vaunt themselves against me, saying, Mine own hand hath saved me. Now therefore go to, proclaim in the ears of the people, saying, Whosoever is fearful and afraid, let him return and depart early from Gilead.’ Well, twenty-two thousand went back and at last Gideon had only the three hundred who lapped the water. By those three hundred Israel was saved from the Midianites. Our thousands have left us; but we shall triumph. It may be the Lord’s will that more should depart. It may be that there are yet too many. I say, then, in the words of Gideon, ‘Whosoever is fearful and afraid, let him return.’ Is there anybody?” (Loud shouts answered “None.”) “The Lord is with us,” continued the speaker﻿—“the sword of the Lord and of Gideon!” Everyone shouted again.
 
 ===Chinese===
-进军的日期近在眼前。《人身保护法》其间已被中止，每个改革派都不得不步步走得极稳。奥格登——读者当还记得，撒迦利亚便是在他铺子里做事——发了一张传单，告知曼彻斯特及四郊全体居民：3 月 10 日（10th March），凡决意亲手把请愿书送往伦敦的人，将在圣彼得教堂（St. Peter's Church）附近集会。到了 10 日那天清早——是个星期一——撒迦利亚照常去铺子上工，却惊闻奥格登已被拿住，下了狱。
+进军的日期近在眼前。《人身保护法》其间已被中止，每个改革派都不得不步步走得极稳。奥格登——读者当还记得，撒迦利亚便是在他铺子里做事——发了一张传单，告知曼彻斯特及四郊全体居民：3 月 10 日，凡决意亲手把请愿书送往伦敦的人，将在圣彼得教堂（St. Peter's Church）附近集会。到了 10 日那天清早——是个星期一——撒迦利亚照常去铺子上工，却惊闻奥格登已被拿住，下了狱。
 
 不过，我们得暂时按下这头，去追看那天凯约与少校的际遇。两人五点钟便起了身，在俱乐部碰头。全体会员约定七点到齐。少校从来没有那样灰心过。说到组织，根本谈不上；他提的每一项主张都遭了掣肘。身为军人，他看得分明：就算他手中的热忱再添十倍，也断不能在这样的严寒天气里把一百人带到伦敦；倘若两万人开了头，人数本身反倒会成为难题。义勇骑兵已奉命拦阻他们，一群毫无纪律的乱民，拿什么去抵挡一支半军事的队伍？到头来无非是请愿的人马迅速溃散、大业跟着蒙羞。虽然如此，他和凯约都已打定主意，决不背弃这桩事业。这些可怜的背毯队竟全无准备，其实正叫人感动，因为这显出他们对自身主张的正当怀着天真的信赖。他们公开声明的目的，是要亲自向摄政王递呈请愿书，好叫他「明白过来」——仿佛这样的事真有可能，又仿佛纵然可能，还有分毫用处似的。全国都会奋起相助；这一路将是凯旋的游行；他们不是一支敌军；妇女们会拥到门口，捧给他们面包和牛奶；他们会抵达伦敦；利物浦勋爵会辞职；他们将打着旌旗回到曼彻斯特，拯救了国家。九点钟，俱乐部的人马到了圣彼得广场（St. Peter's fields），那里搭起了一座简陋的讲台，预备有人登台致辞。凯约和少校站在台下。两人都被眼前的景象吓住了。到场好几千人，他们一个也不认识，都是被奥格登那张传单引来的；有的穿着外衣，有的没有外衣；有的拄着棍子，有的拿着请愿书；最多的却是带着毯子，卷得像行军背囊。少校的心往下一沉。他究竟还能有什么办法？什么办法也没有，只有跟着走，设法避免他们与军队冲突。地方治安官们却没有半点迟疑之烦。他们宣读了《骚乱法》（Riot Act）——尽管并无骚乱，连骚乱的影子也没有——随即围上讲台，把台上的人一概捉进狱去。人群接着被士兵和特别警察（special constables）驱赶，直到再无结伙聚力的可能。然而约有三百人重新聚拢，辗转到了阿德威克绿地（Ardwick Green）。路上又有人加入，少校便非正式地检阅了他的人马。从来没有过这样一支队伍！也从来没有一支队伍肩负过这样的使命！他们衣衫褴褛者众，无知者全体，狂热盲信，囊空如洗，却不顾一切劝阻，决意前进。他指出，他们数千之众尚且那样轻易就被驱散，如今上路走不出二十英里，便要一个个被砍翻或被生擒。回答他的照旧是轻蔑，加上疑他怯懦的冷言。一个循道宗信徒——饿得半死、头发花白、眼圈乌黑、面色蜡黄——对他们发表了一篇演说。
 
@@ -2304,9 +2306,9 @@ The route of the three hundred was towards Stockport; but when they reached the 
 We will spend no time over the death of Major Maitland. The tragic interest, as one of our greatest masters has said, lies not with the corpse but with the mourners, and we turn back to Zachariah. Ogden’s office was shut. On the night after the breakdown at Stockport a note in pencil was left at Zachariah’s house, in Pauline’s handwriting. It was very short:﻿—“Fly for your life﻿—they will have you tonight﻿—P.”
 
 ===Chinese===
-背毯队集会的时候，体面的曼彻斯特吓坏了；待他们被驱散，又把他们嘲笑个够。这嘲笑也难怪。天下还有比这更荒唐的事吗？然而，当我们想起当年端坐宝座的那头**东西**；想起那头为一袭晚礼服花去一百八十镑（£180）、亏下巨额债账、却任百姓成批倒毙的**东西**；想起那头酗酒、撒谎、嫖妓的**东西**；想起那头从未做过、说过、想过一件不全是兽性、不全是卑劣之事的**东西**——当我们想到这头**东西**竟是一位君王，据说是受命于天的——荒唐究竟落在哪一边呢？实在说，不但这世界的智慧一如既往是愚拙，连这世上被看为愚拙的，那位永恒的仲裁者也断为智慧。阿德威克绿地上瑟瑟发抖的背毯队，日后在兰开夏荒野上操练、终于依律被绞死、或在彼得卢（Peterloo）被杀的那些织工，都不如那些绞死他们、刀劈他们的人可笑，也不如克里米亚战争（Crimean war）、不如人类史上无数桩冠冕堂皇的事件——欧洲列国君主与内阁同心合力的成就——那样可笑。
+背毯队集会的时候，体面的曼彻斯特吓坏了；待他们被驱散，又把他们嘲笑个够。这嘲笑也难怪。天下还有比这更荒唐的事吗？然而，当我们想起当年端坐宝座的那头**东西**；想起那头为一袭晚礼服花去一百八十镑、亏下巨额债账、却任百姓成批倒毙的**东西**；想起那头酗酒、撒谎、嫖妓的**东西**；想起那头从未做过、说过、想过一件不全是兽性、不全是卑劣之事的**东西**——当我们想到这头**东西**竟是一位君王，据说是受命于天的——荒唐究竟落在哪一边呢？实在说，不但这世界的智慧一如既往是愚拙，连这世上被看为愚拙的，那位永恒的仲裁者也断为智慧。阿德威克绿地上瑟瑟发抖的背毯队，日后在兰开夏荒野上操练、终于依律被绞死、或在彼得卢（Peterloo）被杀的那些织工，都不如那些绞死他们、刀劈他们的人可笑，也不如克里米亚战争（Crimean war）、不如人类史上无数桩冠冕堂皇的事件——欧洲列国君主与内阁同心合力的成就——那样可笑。
 
-这三百人取道往斯托克波特（Stockport）去；可是到了桥边，发现桥已被义勇骑兵和一队王室近卫骑兵（Life Guards）占住。想强行夺路是不可能的；但仍有一批人扑进河里，就此渡了过去。士兵随后退入斯托克波特城中，桥便让给了大队人马。待他们过了河走进街面，士兵和警察又朝他们猛扑过来，逢人便抓。少校走在人前，想维持住一点队形，一名义勇骑兵疑心他是首领，拍马过来，俯身一把揪住他的衣领。他手无寸铁，可他力气过人，挣脱了。那士兵拔出刀来，凯约虽近在身旁，举棒想格开那一刀，少校却已倒在地上，成了一具尸身。说时迟那时快，那士兵自己也死了——死于凯约手起一枪。凯约当即被擒，交到卫兵手里，同另外二十来人一起被押往曼彻斯特监狱。背毯队从斯托克波特逃出来的只剩一小股，逃到麦克斯菲尔德（Macclesfield）的又是一小股里更小的一股。那里无人收留他们，许多人整夜卧在街头。天亮时，只有二十人续往斯塔福德郡（Staffordshire）去，不久也散了伙，各自流落回曼彻斯特。唉！基甸的刀终究不是耶和华的刀；在那苦寒的三月天气里，一颗颗作痛的心觉出：挣扎着还乡，要扛的还有比寒冷更重的东西。另有一些人——我们那位循道宗演说家也在其中——却不气馁。一门宗教若对灾难、甚至对表面上看定的终局毫无预备，那便是门贫乏的宗教。信仰的试金石，正在败北之下的力量；这些傻气而敬畏神的灵魂自忖：他们主的时候，不是他们的时候；兴许他们正因自身的罪受罚；到他喜悦的时候，他们终要得胜。他们本质上是对的，样样都对——也许只除了一点：这回临到他们身上的严罚，并不是为他们的罪。这确是一场因罪而降的惩罚，却是为旁人的罪降的——天道的行径从来如此，自开天辟地以来便是这般，叫许多好深思的人惊愕不置。你把我们众人的罪孽都归在祂身上，被钉上十字架的竟是耶稣，而不是文士和法利赛人！然而我们果真愿意事情换个样吗？倘若到头来是该亚法（Caiaphas）和众长老被钉上各各他（Calvary），耶稣则寿高德劭、在荣光中终老，那样当真更好么？1817 年还不是神的时候；但神的时候，一如往常，被这场早产的举事朝前催了一把。人人都说，早产的举事会让时钟倒拨，是一着错棋。十之八九这话不确：一场顷刻间被血扑灭的起义，不只是成功的先驱，简直是成功的生父。
+这三百人取道往斯托克波特（Stockport）去；可是到了桥边，发现桥已被义勇骑兵和一队王室近卫骑兵（Life Guards）占住。想强行夺路是不可能的；但仍有一批人扑进河里，就此渡了过去。士兵随后退入斯托克波特城中，桥便让给了大队人马。待他们过了河走进街面，士兵和警察又朝他们猛扑过来，逢人便抓。少校走在人前，想维持住一点队形，一名义勇骑兵疑心他是首领，拍马过来，俯身一把揪住他的衣领。他手无寸铁，可他力气过人，挣脱了。那士兵拔出刀来，凯约虽近在身旁，举棒想格开那一刀，少校却已倒在地上，成了一具尸身。说时迟那时快，那士兵自己也死了——死于凯约手起一枪。凯约当即被擒，交到卫兵手里，同另外二十来人一起被押往曼彻斯特监狱。背毯队从斯托克波特逃出来的只剩一小股，逃到麦克斯菲尔德（Macclesfield）的又是一小股里更小的一股。那里无人收留他们，许多人整夜卧在街头。天亮时，只有二十人续往斯塔福德郡（Staffordshire）去，不久也散了伙，各自流落回曼彻斯特。唉！基甸的刀终究不是耶和华的刀；在那苦寒的三月天气里，一颗颗作痛的心觉出：挣扎着还乡，要扛的还有比寒冷更重的东西。另有一些人——我们那位循道宗演说家也在其中——却不气馁。一门宗教若对灾难、甚至对表面上看定的终局毫无预备，那便是门贫乏的宗教。信仰的试金石，正在败北之下的力量；这些傻气而敬畏神的灵魂自忖：他们主的时候，不是他们的时候；兴许他们正因自身的罪受罚；到祂喜悦的时候，他们终要得胜。他们本质上是对的，样样都对——也许只除了一点：这回临到他们身上的严罚，并不是为他们的罪。这确是一场因罪而降的惩罚，却是为旁人的罪降的——天道的行径从来如此，自开天辟地以来便是这般，叫许多好深思的人惊愕不置。你把我们众人的罪孽都归在祂身上，被钉上十字架的竟是耶稣，而不是文士和法利赛人！然而我们果真愿意事情换个样吗？倘若到头来是该亚法（Caiaphas）和众长老被钉上各各他（Calvary），耶稣则寿高德劭、在荣光中终老，那样当真更好么？1817 年还不是神的时候；但神的时候，一如往常，被这场早产的举事朝前催了一把。人人都说，早产的举事会让时钟倒拨，是一着错棋。十之八九这话不确：一场顷刻间被血扑灭的起义，不只是成功的先驱，简直是成功的生父。
 
 梅特兰少校之死，我们不必多费笔墨。正如我们最伟大的作家之一所言，悲剧的动人处不在尸身，而在哀恸的人；我们且回到撒迦利亚这里。奥格登的铺子关了门。斯托克波特溃散后的当夜，撒迦利亚家里收到一张铅笔写的字条，出自波琳的手笔。字条极短：——「逃命要紧——他们今夜就要来拿你——波。」
 
@@ -2569,7 +2571,7 @@ A letter was accordingly written to Mrs. Carter, at her sister’s address, tell
 ===Chinese===
 「哦，会，我会写字，」他说；有人请他去施展一种在这四堵墙里几乎被人遗忘了的手艺，他脸上仿佛掠过一丝光亮。
 
-于是给卡特太太写了一封信，寄到她姐姐的地址，简要告诉她出了什么事，又说不必惊慌，写信人正在迅速康复。他还能亲手签上名字；可是信写完了，他才想起口袋里连一枚付邮资的硬币也没有。好在济贫院里有一项「院制」，是一个被唤作「下级管事」的人开的小当铺，撒迦利亚当掉一把小刀，预支了一先令。信总算如期发出，他付给这位「秘书」一便士，酬谢他的辛苦。这一来两人又亲近了几分，撒迦利亚问他是怎么进到这里来的。
+于是给卡特太太写了一封信，寄到她妹妹的地址，简要告诉她出了什么事，又说不必惊慌，写信人正在迅速康复。他还能亲手签上名字；可是信写完了，他才想起口袋里连一枚付邮资的硬币也没有。好在济贫院里有一项「院制」，是一个被唤作「下级管事」的人开的小当铺，撒迦利亚当掉一把小刀，预支了一先令。信总算如期发出，他付给这位「秘书」一便士，酬谢他的辛苦。这一来两人又亲近了几分，撒迦利亚问他是怎么进到这里来的。
 
 「说不清，」他答道。「我生在乡下，十四岁那年，爹送我去当学徒，学的钟表手艺。爹家境不坏——我爹——我满师以后，他出钱叫我在利物浦（Liverpool）开了间铺子。那是个开了有些年头的买卖，生意也还过得去。可我一到利物浦，心里就觉得发闷。」
 
@@ -2753,7 +2755,7 @@ Another day passed, and he was lying half asleep when a visitor was announced, a
 
 又过了一天，他正半睡半醒，有人通报来了客，话音未落，客已站到他跟前——你道是谁？——不是别人，正是卡特太太，气喘吁吁，红光满面，健旺泼辣。
 
-「上帝保佑这可怜的好人儿哪！」她脱口嚷道。「想想看，竟叫我在这么个地方找着了你，先前也不给我们捎个信儿。不过我琢磨你也是没法子。你那封信一寄出去我就动身来了，这不，我到了。」
+「上帝保佑这可怜的好人儿哪！」她脱口嚷道。「想想看，竟叫我在这么个地方找着了你，先前也不给我们捎个信儿。不过我琢磨你也是没法子。我一收到你的信就动身来了，这不，我到了。」
 
 ===Original===
 Her presence was like the southwest wind and sunlight after long northeasterly gloom and frost. Astonishing is that happy power which some people possess which enables them at once to dispel depression and even disease. A woman like Mrs. Carter comes into a house where there is misery and darkness; where the sufferer is possessed by demons; unnameable apprehensions, which thicken his blood and make him cry for death, and they retreat precipitately, as their brethren were fabled to retreat at the sign of the cross. No man who is so blessed as to have a friend with that magnetic force in him need disbelieve in much of what is recorded as miraculous. Zachariah felt as if a draught of good wine had been poured down his throat. But he instantly asked:
@@ -2771,7 +2773,7 @@ Her presence was like the southwest wind and sunlight after long northeasterly g
 
 「我妻子怎么样？」
 
-「她好着呢；你可不许为她操心。你得马上搬出去。眼下先别回曼彻斯特——倒不是他们如今还把你放在心上；纳丁（Nadin）手头有的是事要忙，顾不上理会你——只是你身子还没好，离开那边更好。听我说——我告诉你我都办了些什么。我有个表妹就住在这利物浦，天底下再没有比她心眼更好的人。我这就去找她，跟她说你必须住到她那儿去。」
+「她好着呢；你可不许为她操心。你得马上搬出去。眼下先别回曼彻斯特——倒不是他们如今还把你放在心上；纳丁（Nadin）手头有的是事要忙，顾不上理会你——只是你身子还没好，离开那边更好。听我说——我告诉你我都办了些什么。我有个表妹就住在这利物浦，天底下再没有比她心眼更好的人。我跑去找她，跟她说你必须住到她那儿去。」
 
 「可我怎么能呢？想想这要给人添多少麻烦、多少花费。我连认都不认识她。」
 
@@ -3137,7 +3139,7 @@ As for Zoar, it was a place apart. Its minister was a big, large-jawed, heavy-ey
 Many of us have felt that we would give all our books if we could but see with our own eyes how a single day was passed by a single ancient Jewish, Greek, or Roman family; how the house was opened in the morning; how the meals were prepared; what was said; how the husband, wife, and children went about their work; what clothes they wore, and what were their amusements. Would that the present historian could do as much for Cowfold! Would that he could bring back one blue summer morning, one afternoon and evening, and reproduce exactly what happened in Cowfold Square, in one of the Cowfold shops, in one of the Cowfold parlours, and in one Cowfold brain and heart. Could this be done with strictest accuracy, a book would be written, although Cowfold was not Athens, Rome, nor Jerusalem, which would live for many many years longer than much of the literature of this century. But alas! the preliminary image in the mind of the writer is faint enough, and when he comes to trace it, the pencil swerves and goes off into something utterly unlike it. An attempt, however, to show what the waking hours in Cowfold Square were like may not be out of place. The shopkeeper came into his shop at half-past seven, about half an hour after the shutters had been taken down by his apprentice. At eight o’clock breakfast was ready; but before breakfast there was family worship, and a chapter was read from the Bible, followed by an extempore prayer from the head of the household. If the master happened to be absent, it was not considered proper that the mistress should pray extempore, and she used a book of “Family Devotions.” A very solid breakfast followed, and business began. It was very slow, but it was very human—much more so than business at the present day in the City. Every customer had something to say beyond his own immediate errand, and the shop was the place where everything touching Cowfold interests was abundantly discussed. Cowfold too, did much trade in the country round it. Most of the inhabitants kept a gig, and two or three times, perhaps, in a week a journey somewhere or other was necessary which was not in the least like a journey in a railway train. Debts in the villages were collected by the creditor in person, who called and invited his debtors to a most substantial dinner at the inn. At one o’clock Cowfold dined. Between one and two nobody was to be seen in the streets, and the doors were either fastened or a bell was put upon them. After dinner the same duties returned in the shop; but inside the house dinner was the turning-point of the day. When the “things were washed, up,” servant and mistress began to smarten themselves, and disappearing into their bedrooms, emerged at four, to make preparations for tea, the meal most enjoyed in all Cowfold. If any spark of wit slept in any Cowfoldian male or female, it appeared then. No invitations to dinner were ever heard of; but tea was the opportunity for hospitality, especially amongst women. The minister, when he visited, invariably came to tea. The news circulated at tea, and, in fact, at tea between five and six, Cowfold, if its intellect could have been measured by a properly constructed gauge, would have been found many degrees higher in the scale than at any other hour. Granted that the conversation was personal, trivial, and even scandalous, it was in a measure philosophical. Cowfold, though it knew nothing, or next to nothing of abstractions, took immense interest in the creatures in which they were embodied. It would have turned a deaf ear to any debate on the nature of ethical obligation; but it was very keen indeed in apportioning blame to its neighbours who had sinned, and in deciding how far they had gone wrong. Cowfold in other words believed that flesh and blood, and not ideas, are the school and the religion for most of us, and that we learn a language by the examples rather than by the rules. The young scholar fresh from his study is impatient at what he considers the unprofitable gossip about the people round the corner; but when he gets older he sees that often it is much better than his books, and that distinctions are expressed by a washerwoman, if the objects to be distinguished eat and drink and sleep, which he would find it difficult to make with his symbols. Moreover, the little Cowfold clubs and parties understood what they were saying, and so far had an advantage over the clubs and parties which, since the days of penny newspapers, now discuss in Cowfold the designs of Russia, the graduation of the Income Tax, or the merits and demerits of the administration. The Cowfold horizon has now been widened, to use the phrase of an enlightened gentleman who came down and lectured there on the criminality of the advertisement duty; but unfortunately the eyes remain the same. Cowfold now looks abroad, and is very eloquent upon the fog in the distance, and the objects it thinks it sees therein; but, alas! what it has gained in inclusive breadth it has lost in definition. Politics, however, were not unknown in Cowfold; for before 1832 it was a borough, and after 1832 it was one of the principal polling-places for the county. Nevertheless it was only on the eve of an election that anybody dabbled in them, and even then they were very rudimentary. The science to most of the voters meant nothing more than a preference of blue to yellow, or yellow to blue; and women had nothing whatever to do with it, excepting that wives always, of course, took their husbands’ colours. Politics, too, as a rule, were not mentioned in private houses. They were mostly reserved for the Angel, and for the brandies and water and pipes which collected there in the evening.
 
 ===Chinese===
-我们许多人都有过这样的感慨：只要能亲眼看见古时一户犹太人家、希腊人家或罗马人家怎样度过一天——清晨怎样开宅门；饭食怎样操持；说了些什么话；丈夫、妻子、儿女怎样各司其业；穿的什么衣裳，寻的什么乐子——我们情愿把全部藏书都舍出去。但愿眼下的这位史家也能为考福尔德做到这一步！但愿他能召回一个晴蓝的夏日清晨、一个午后、一个夜晚，把考福尔德广场上、考福尔德某家铺子里、某间客堂里，以及某一副考福尔德的头脑和心肠里发生的事，分毫不差地复现出来。这件事若能以最严格的精确做成，那么纵然考福尔德不是雅典、罗马，也不是耶路撒冷，写出来的书也会比本世纪的许多文字多活许多许多年。无奈啊！写作者心中那幅底样的影像已经够黯淡了，待要落笔追摹，笔锋一滑，便走出一副全然不像的形状来。不过，试着展示一下考福尔德醒着的时辰是何等光景，或许还不算离题。店主七点半进店，那时学徒卸下门板已有约莫半个钟头。八点钟早饭齐备；饭前先有家庭礼拜，读一章圣经，再由家长作一篇即席的祷告。倘若主人碰巧不在，太太作即席祷告便被认为不合规矩，于是她用一本《家庭灵修篇》。随后是一顿极扎实的早饭，然后开始营业。生意做得极慢，却极有人味——比今日伦敦城里的买卖有人味得多。每一位顾客，除了自己手头那点事，总还有别的话要讲；铺子正是考福尔德一切利害得到充分议论的场所。考福尔德同四乡也做许多交易。居民大多备一辆双轮轻马车，一星期里也许总有两三回，不得不出门跑一趟什么地方——这样的赶路，同坐火车旅行没有一点相像。村子里的欠账由债主亲自去讨，登门之后，还要请他的欠户到客栈吃一顿非常丰盛的正餐。一点钟，考福尔德用正餐。一点到两点之间街上不见人影，各家的大门不是闩死，便是挂上一只铃。饭后铺子里照旧回到原先的营生；但在宅子里，正餐是一天的转折点。「碗盏洗完」，女仆和太太便开始收拾打扮，各自进了卧房不见踪影，到四点钟再出来，动手预备茶点——那是全考福尔德最受用的一餐。考福尔德的男男女女，不论谁身上睡着几星机智的火花，都在这个时辰显出来。请人吃正餐的事从未有所耳闻；茶点才是款待的机会，尤其是在女眷中间。传道人出门探访，一概是来吃茶的。新闻在茶桌上流传。说实在的，五点到六点之间的茶桌上，考福尔德的智力倘若能拿一支制做得法的量表来量，准会发现比一天里任何别的时辰都高出许多度。就算这时的谈话无非个人琐屑、甚至搬弄是非，它在相当的程度上仍是哲学的。考福尔德虽然对抽象概念一无所知，或几乎一无所知，却对体现这些概念的活人怀着天大的兴味。若有人辩论伦理义务的本性，它必掉头不顾；可是给犯了过的邻人分派罪责、判定他们越轨到了哪一步，它来劲得很。换句话说，考福尔德相信：对我们大多数人而言，血肉之躯，而非观念，才是学校与宗教；这门语言，从实例里学，胜过从规则里学。初出书斋的年轻学者，最不耐烦听他认为无益的闲话——拐角那几户人家的长短；年事渐长他才明白，那些闲话往往比他的书强得多——只要所要分辨的对象是会吃会喝会睡的活物，一个洗衣妇口里道出的分别，他拿自己那一套符号反倒做不出来。再者，考福尔德这些小小的聚会与圈子，说的是自己懂得的话，单凭这一点，便胜过了便士报时代以来如今在考福尔德高谈俄国的图谋、所得税的等第、政府施政优劣的那些集会。考福尔德的地平线如今是放宽了——这话借用一位开明绅士的说法，他曾莅临本镇演讲，痛陈广告税之罪——可惜眼睛还是原先那一双。考福尔德如今放眼海外，对远方的雾、对雾中自以为望见的物象，议论得滔滔雄辩；可是唉！它包容愈广，轮廓愈失。不过政治在考福尔德也并非无人知晓；因为 1832 年以前它是一个选邑，1832 年以后又是本郡主要的投票站之一。然而也只有在选举前夜才有人来沾一沾，而且即便那时，也粗浅得很。对大多数选民来说，这门学问无非是爱蓝过于爱黄，或者爱黄过于爱蓝；妇女们同它毫无干系——当然，做太太的照例要随丈夫的颜色。政治照例也不在私宅里谈起。它多半留给天使旅馆，留给傍晚聚在那里的掺水白兰地和烟斗。
+我们许多人都有过这样的感慨：只要能亲眼看见古时一户犹太人家、希腊人家或罗马人家怎样度过一天——清晨怎样开宅门；饭食怎样操持；说了些什么话；丈夫、妻子、儿女怎样各司其业；穿的什么衣裳，寻的什么乐子——我们情愿把全部藏书都舍出去。但愿眼下的这位史家也能为考福尔德做到这一步！但愿他能召回一个晴蓝的夏日清晨、一个午后、一个夜晚，把考福尔德广场上、考福尔德某家铺子里、某间客堂里，以及某一副考福尔德的头脑和心肠里发生的事，分毫不差地复现出来。这件事若能以最严格的精确做成，那么纵然考福尔德不是雅典、罗马，也不是耶路撒冷，写出来的书也会比本世纪的许多文字多活许多许多年。无奈啊！写作者心中那幅底样的影像已经够黯淡了，待要落笔追摹，笔锋一滑，便走出一副全然不像的形状来。不过，试着展示一下考福尔德醒着的时辰是何等光景，或许还不算离题。店主七点半进店，那时学徒卸下门板已有约莫半个钟头。八点钟早饭齐备；饭前先有家庭礼拜，读一章圣经，再由家长作一篇即席的祷告。倘若主人碰巧不在，太太作即席祷告便被认为不合规矩，于是她用一本《家庭灵修篇》。随后是一顿极扎实的早饭，然后开始营业。生意做得极慢，却极有人味——比今日伦敦城里的买卖有人味得多。每一位顾客，除了自己手头那点事，总还有别的话要讲；铺子正是考福尔德一切利害得到充分议论的场所。考福尔德同四乡也做许多交易。居民大多备一辆双轮轻马车，一星期里也许总有两三回，不得不出门跑一趟什么地方——这样的赶路，同坐火车旅行没有一点相像。村子里的欠账由债主亲自去讨，登门之后，还要请他的欠户到客栈吃一顿非常丰盛的正餐。一点钟，考福尔德用正餐。一点到两点之间街上不见人影，各家的大门不是闩死，便是挂上一只铃。饭后铺子里照旧回到原先的营生；但在宅子里，正餐是一天的转折点。「碗盏洗完」，女仆和太太便开始收拾打扮，各自进了卧房不见踪影，到四点钟再出来，动手预备茶点——那是全考福尔德最受用的一餐。考福尔德的男男女女，不论谁身上睡着几星机智的火花，都在这个时辰显出来。请人吃正餐的事从未有所耳闻；茶点才是款待的机会，尤其是在女眷中间。传道人出门探访，一概是来吃茶的。新闻在茶桌上流传。说实在的，五点到六点之间的茶桌上，考福尔德的智力倘若能拿一支制作得法的量表来量，准会发现比一天里任何别的时辰都高出许多度。就算这时的谈话无非个人琐屑、甚至搬弄是非，它在相当的程度上仍是哲学的。考福尔德虽然对抽象概念一无所知，或几乎一无所知，却对体现这些概念的活人怀着天大的兴味。若有人辩论伦理义务的本性，它必掉头不顾；可是给犯了过的邻人分派罪责、判定他们越轨到了哪一步，它来劲得很。换句话说，考福尔德相信：对我们大多数人而言，血肉之躯，而非观念，才是学校与宗教；这门语言，从实例里学，胜过从规则里学。初出书斋的年轻学者，最不耐烦听他认为无益的闲话——拐角那几户人家的长短；年事渐长他才明白，那些闲话往往比他的书强得多——只要所要分辨的对象是会吃会喝会睡的活物，一个洗衣妇口里道出的分别，他拿自己那一套符号反倒做不出来。再者，考福尔德这些小小的聚会与圈子，说的是自己懂得的话，单凭这一点，便胜过了便士报时代以来如今在考福尔德高谈俄国的图谋、所得税的等第、政府施政优劣的那些集会。考福尔德的地平线如今是放宽了——这话借用一位开明绅士的说法，他曾莅临本镇演讲，痛陈广告税之罪——可惜眼睛还是原先那一双。考福尔德如今放眼海外，对远方的雾、对雾中自以为望见的物象，议论得滔滔雄辩；可是唉！它包容愈广，轮廓愈失。不过政治在考福尔德也并非无人知晓；因为 1832 年以前它是一个选邑，1832 年以后又是本郡主要的投票站之一。然而也只有在选举前夜才有人来沾一沾，而且即便那时，也粗浅得很。对大多数选民来说，这门学问无非是爱蓝过于爱黄，或者爱黄过于爱蓝；妇女们同它毫无干系——当然，做太太的照例要随丈夫的颜色。政治照例也不在私宅里谈起。它多半留给天使旅馆，留给傍晚聚在那里的掺水白兰地和烟斗。
 
 ===Original===
 To return. After tea the master went back once more to his counter, and the shutters were put up at eight. From eight to nine was an hour of which no account can be given: The lights were left burning in the shops, and the neighbour across the way looked in and remained talking till his supper was ready. Supper at nine, generally hot, was an institution never omitted, and, like tea, was convivial; but the conviviality was of a distinctly lower order. Everybody had whisky, gin, or brandy afterwards, and every male person who was of age smoked. There was, as a rule, no excess, but the remarks were apt to be disconnected and woolly; and the wife, who never had grog for herself, but always sipped her husband’s went to sleep. Eleven o’clock saw all Cowfold in bed, and disturbed only by such dreams as were begotten of the previous liver and bacon and alcohol.
@@ -3225,7 +3227,7 @@ The minister looked grave and perplexed, for Mr. Allen was in trade, and was a d
 “Well, my dear, Fanny Allen came here to tea the day before yesterday. When she went away she could not find her clogs. I was on the landing, and saw what happened, though they did not think it. Fanny’s brother was waiting outside. Priscilla had gone somewhere far the moment—I don’t know where—and Tryphosa was upstairs. Thomas said he would look for the clogs, and presently I saw him fastening them for her. Then he walked with her down the garden. I just went into the front bedroom and looked. It was not very dark, and—well, I may be mistaken, but I do believe—” The rest of the sentence was wanting. Mrs. Broad stopped at this point. She felt it was more becoming to do so. She shifted on her chair with a fidgety motion, threw her head back a little, looked up at the portrait of Dr. Flavel in gown and bands which hung over the fireplace, straightened her gown upon her knees, and pushed it forward over her feet so as to cover them altogether—a mute protest against the impropriety of the scene she had partly described. Mr. Broad inwardly would have liked her to go on; but he always wore his white neckerchief, except when he was in bed, and he was still the Reverend John Broad, although nobody but his wife was with him. He therefore refrained, but after a while slowly observed:
 
 ===Chinese===
-「唉，亲爱的，前天范妮·艾伦（Fanny Allen）来家里吃茶。她走的时候，找不着她的木屐了。我当时在楼梯平台上，看见了事情的经过，只是他们没有料到。范妮的兄弟在外头等着。普丽西拉那工夫一下跑到老远的地方去了——我不知道在哪儿——特里福莎在楼上。托马斯说他去找木屐，不多时我就看见他在替她系木屐带子。随后他送着她一路走过园子。我索性走进前面的卧室，往外瞧了一眼。天色不算很暗，而且——嗯，我兴许看岔了，可我实在相信——」下半句话没有说出来。布罗德太太说到这里便停住了。她觉得就此打住才更合乎体统。她在椅子上烦躁地挪了挪身子，头微微向后一仰，抬眼望着壁炉上方弗拉维尔博士身披圣袍、颈垂职带的画像，把裙子在膝上抻平，又往前拢了拢，把双脚整个遮住——这是对她方才半吐半露描述的那幕不雅光景的无声抗议。布罗德先生心里巴不得她讲下去；但他除了上床睡觉，从不摘下那条白颈巾，而且纵然身边只有妻子一人，他也仍旧是约翰·布罗德牧师。于是他忍住了，隔了片刻才慢条斯理地说：
+「唉，亲爱的，前天范妮·艾伦（Fanny Allen）来家里吃茶。她走的时候，找不着她的木屐了。我当时在楼梯平台上，看见了事情的经过，只是他们没有料到。范妮的兄弟在外头等着。普丽西拉那工夫走开了——我不知道去哪儿了——特里福莎在楼上。托马斯说他去找木屐，不多时我就看见他在替她系木屐带子。随后他送着她一路走过园子。我索性走进前面的卧室，往外瞧了一眼。天色不算很暗，而且——嗯，我兴许看岔了，可我实在相信——」下半句话没有说出来。布罗德太太说到这里便停住了。她觉得就此打住才更合乎体统。她在椅子上烦躁地挪了挪身子，头微微向后一仰，抬眼望着壁炉上方弗拉维尔博士身披圣袍、颈垂职带的画像，把裙子在膝上抻平，又往前拢了拢，把双脚整个遮住——这是对她方才半吐半露描述的那幕不雅光景的无声抗议。布罗德先生心里巴不得她讲下去；但他除了上床睡觉，从不摘下那条白颈巾，而且纵然身边只有妻子一人，他也仍旧是约翰·布罗德牧师。于是他忍住了，隔了片刻才慢条斯理地说：
 
 ===Original===
 “Thomas has not made much progress in systematic theology.”
@@ -3337,7 +3339,7 @@ In the chaise behind pretty much the same story was told, but with a difference.
 
 ===Chinese===
 
-后面那辆马车里演的几乎是同一出戏，只是略有不同。坐在后座的是托马斯·布罗德先生（Mr. Thomas Broad）和范妮·艾伦小姐（Miss Fanny Allen）。这个把两人凑作一处的座位安排，最惹布罗德太太的嫌；无奈她动身晚了一步，安排在她赶到之前已经定下了。要改动，就免不了开罪艾伦家；她只得自宽自解，暗暗起誓：回程趁着暮色赶路，断不容这安排再成立。牧师的儿子竟坐在自己身旁，范妮小姐受宠若惊；而那份压着他姐姐、拘束着他姐姐的责任重负，却丝毫吓不住这位牧师之子，他照样同范妮小姐厮闹。他不常出声大笑；他不是生来会爽朗发笑的人，只是嗤嗤地乐，抻长嘴唇，把眼睛眯起一半；问同座的姑娘车栏硌不硌着她；把胳膊搭在栏顶上，好让她倚着；又絮絮地说话，那副腔调，若不是他那攻读神学、预备当牧师的身分给他罩上一圈那样的荣光，连她自己也要觉得有几分傻气、几分古怪。
+后面那辆马车里演的几乎是同一出戏，只是略有不同。坐在后座的是托马斯·布罗德先生（Mr. Thomas Broad）和范妮·艾伦小姐（Miss Fanny Allen）。这个把两人凑作一处的座位安排，最惹布罗德太太的嫌；无奈她动身晚了一步，安排在她赶到之前已经定下了。要改动，就免不了开罪艾伦家；她只得自宽自解，暗暗起誓：回程趁着暮色赶路，断不容这安排再成立。牧师的儿子竟坐在自己身旁，范妮小姐受宠若惊；而那份压着他姐姐、拘束着他姐姐的责任重负，却丝毫吓不住这位牧师之子，他照样同范妮小姐厮闹。他不常出声大笑；他不是生来会爽朗发笑的人，只是嗤嗤地乐，抻长嘴唇，把眼睛眯起一半；问同座的姑娘车栏硌不硌着她；把胳膊搭在栏顶上，好让她倚着；又絮絮地说话，那副腔调，若不是他那攻读神学、预备当牧师的身份给他罩上一圈那样的荣光，连她自己也要觉得有几分傻气、几分古怪。
 
 ===Original===
 
@@ -3505,7 +3507,7 @@ Pauline regretted very much that she had no wine in the house; neither had they 
 ===Chinese===
 波琳深为懊恼，家里没有酒，啤酒也没有。他们父女并非滴酒不沾的人，只是那只小小的储藏柜里从不备这一类东西。
 
-「哦，多谢；不必费心。」他从壁炉台上拿起一瓶嗅盐来嗅了嗅。谈话有些冷场。波琳坐在窗边，托马斯先生坐在桌旁。末了他开言道。
+「哦，多谢；不必费心。」他从壁炉台上拿起一瓶嗅盐来嗅了嗅。谈话有些冷场。波琳坐在窗边，托马斯先生坐在桌旁。末了他开言道：
 
 「您整天都一个人在家吗？」
 
@@ -3527,7 +3529,7 @@ Pauline became impatient. She rose. “When you come again,” she said, “I ho
 
 「哦，这个嘛，」他嗤嗤地笑道，「闷——呃，年轻小姐们，您知道，通常是爱交际的。至少，」他为自己的俏皮话发出一声油腻腻的笑，「我们爱慕她们的交际。再说——害怕——唔，倘若我妹妹生得这样动人」——他瞟了一眼，看这句漂亮的恭维是否奏效——「我就不愿意让她独自一人守着屋子。」
 
-波琳不耐烦起来。她站起身。「您下回来的时候，」她说，「望我父亲能在家里。」
+波琳不耐烦起来。她站起身。「您下回来的时候，」她说，「但愿我父亲能在家里。」
 
 ===Original===
 Mr. Thomas rose too. He had begun to feel awkward. For want of something better to say, he asked whose was the portrait over the mantelpiece.
@@ -3547,7 +3549,7 @@ Pauline returned, opened the window and door for ten minutes, and went upstairs.
 
 「卡特赖特少校。」
 
-「卡特赖特少校！哎呀，这就是卡特赖特少校么？」他从未听说过这个人，却又不肯在一位于少校面前自认无知。
+「卡特赖特少校！哎呀，这就是卡特赖特少校么？」他从未听说过这个人，却又不肯在一位少校面前自认无知。
 
 「那么这位年轻绅士的肖像呢？」他侧眼觑着波琳，唇边挂着一抹可憎的傻笑，问道，「想来总不是我认得的人吧？」
 
@@ -3647,7 +3649,7 @@ A sudden thought struck her. He was shaky, and was holding on by the table. “I
 He was so amazed and terrified, not only at the sight of the blood, but at her extraordinary behaviour, that he turned ghastly white. The pain, however, recalled him to his senses; he rolled the handkerchief over the wound, twisted his own round it too, for the red stain came through Pauline’s cambric, and departed. The account current in the college was, that he had torn himself against a nail in a fence. The accident was a little inconvenient on the following Sunday, when he had to preach at Hogsbridge Corner; but as he reproduced the sermon on the carnal mind, which he knew pretty well by heart, he was not nervous. He had made it much simpler, in accordance with the advice given on a former occasion. He had struck out the metaphysics and had put in a new head—“Neither indeed *can* be.” “The apostle did not merely state a fact that the carnal mind was not subject to the law of God; he said, ‘Neither indeed *can* be.’ Mark, my brethren, the force of the neither can.”
 
 ===Chinese===
-「哦，求求您，科尔曼小姐，千万别声张，千万别向我父亲提起；我不知道会有什么后果；我真的没有别的意思；真的没有」——这话倒完完全全是真的。
+「哦，求求您，科尔曼小姐，千万别声张，千万别向您父亲提起；我不知道会有什么后果；我真的没有别的意思；真的没有」——这话倒完完全全是真的。
 
 「你这样的人，竟还打算教导世人宗教！我本该拦住你；可是不，我不愿被拖进泥潭里去。」
 
@@ -3939,7 +3941,7 @@ Suddenly she released herself. “What shall we do tonight, George, the bedroom 
 
 埃伦站在那里，望着这片残局。
 
-「这儿用不着你，」乔治狠狠地说，「到厨房去。」说着关上了餐室的门。
+「这儿用不着你，」乔治狠狠地说，「到厨房去。」说着关上了餐室的门。夫妻二人就这样面对面站着，耳边仍是滴答、滴答、滴答的水声，眼前是毁了的灰泥，还有糟蹋了的家具。
 
 「这一切，」他迸出一句，「我半个铜法新也不心疼；我心疼的只是，你竟连捅开那根管子的头脑都没有。」
 
@@ -4335,7 +4337,7 @@ After dinner the conversation turned upon politics and Mr. Allen described his 
 
 「你们这些女人哪，」撒迦利亚含着笑说，「或者说你们这些姑娘家，就是这样说一不二。倒好像世界当真像福音书里的山羊绵羊那样分作两栏。那一段经文我从来没能十分明白。山羊也罢，绵羊也罢，我几乎从没见过纯种。我从没见过谁配直上天堂，也没见过谁配直下地狱。审判的日子来到，那可是一桩难办的差事。嗳，波琳，我亲爱的，我自己就是个招摇撞骗的家伙。」
 
-「嗐，这一套我早听过了；可是我说的依然不错。有些人，把言语用在上帝要人用处用的正道上，仍是撒谎的；有些则不是。当然不是彻头彻尾地撒谎，也不是时时刻刻地撒谎。纯粹的真话我们说不出；我们造出来就不是说纯真话的。话虽如此，你却不是个撒谎的人。」
+「嗐，这一套我早听过了；可是我说的依然不错。有些人，把言语用在上帝要人使用的正道上，仍是撒谎的；有些则不是。当然不是彻头彻尾地撒谎，也不是时时刻刻地撒谎。纯粹的真话我们说不出；我们造出来就不是说纯真话的。话虽如此，你却不是个撒谎的人。」
 
 「不管怎样，我还是要干下去，」艾伦先生说。「有一场恶战要打，多半要输；可是只要我拦得住，托利党人就休想坐上我们郡的议席。」
 
@@ -4658,7 +4660,7 @@ At the end of the three months the Reverend John Broad received a brief note fro
 ===Chinese===
 三个月过去了，这三个月里，艾伦家在坦纳斯巷的包座一直空着。乔治或守着独子待在家里，或是在他母亲那边，或者——说来骇人——干脆待在田野里，只是不上礼拜堂去；他一家人也一个都没去。这整整三个月里，有一个身影始终浮在他眼前。多少痛切的自责！他有什么亏待她的事没做过？当时不曾留意的种种小事——她侧头的模样、她的微笑、她披垂的头发——啊，那甜蜜蜜、甜蜜蜜的棕色秀发！——如今全都回到他眼前，真切得就像花园的围墙。他想到她躺在坟墓里——他曾经抚爱过的她——想到草皮底下正在进行着的一切，他怕自己要发疯。她在哪里？去了，永远地去了——他还来不及让她明白他实在爱她有多深、好让她安然长眠，她就去了。可是她不是在天上么？他不是还能再见她么？他不知道。说来奇怪，却又是实情：他，坦纳斯巷教会的一名会友，平生从未读过一本怀疑派的书，却不得不承认——也许并非有意识地承认，却千真万确地承认——他不知道。
 
-在那黑暗的三个月里，坦纳斯巷所传的那套福音帮不了他分毫，他被撇在一边，独自去同自己的苦难角力。每逢亚当的每个子孙不得不与疾病、厄运、死亡交战，而一种宗教体系竟既不给它的信众甲胄、也不给他们兵器——这罪名加在这样的体系头上，委实是可怕的。一种真正的宗教，一代又一代传下来，总该积攒下一批安慰人的真理，在我们急难之时能帮上一把。倘若它无一言可告，倘若有了它，我们面对任何一场灾祸也不见得从容一分，倘若我们困厄之时做梦也想不到向它求告，那它还有什么价值？不过，有一位宗教教师，凡是身体康健的人它很少辜负，到头来也果真没有辜负他。没有牧师帮得了他，也没有哲学帮得了他；帮了他的是大自然，是那治愈灼伤的瘢痕、又给它覆上新皮的仁慈力量。
+在那黑暗的三个月里，坦纳斯巷所传的那套福音帮不了他分毫，他被撇在一边，独自去同自己的苦难角力。每逢亚当的每个子孙不得不与疾病、厄运、死亡交战，而一种宗教体系竟既不给它的信众甲胄、也不给他们兵器——这罪名加在这样的体系头上，委实是可怕的。一种真正的宗教，一代又一代传下来，总该积攒下一批安慰人的真理，在我们急难之时能帮上一把。倘若它无一言可告，倘若有了它，我们面对任何一场灾祸也不见得从容一分，倘若我们困厄之时做梦也想不到向它求告，那它还有什么价值？不过，有一位宗教教师，凡是身体康健的人它很少辜负，到头来也果真没有辜负他。没有牧师帮得了他，也没有哲学帮得了他；帮了他的是大自然，是那治愈灼伤或瘢痕、又给它覆上新皮的仁慈力量。
 
 三个月期满，约翰·布罗德牧师收到艾伦先生一封简短的便函，告知他们家在礼拜堂的包座可以视作空出，认捐也将一并停缴。不出一个星期，布罗德先生便邀了布舍尔弟兄、造大车兼打铁的韦恩赖特弟兄（Wainwright）和拍卖商斯科顿弟兄（Scotton），到自己家里来开一次私下会议。布罗德先生作了一篇短短的致辞，说他请诸位来，是要先开一场预备会议，把艾伦家眼下同坦纳斯巷教会所处的关系摆到大家面前。他们已正式不再来听他讲道，不过当然，此刻他们的名字还留在教会的名册上。这件事，他作为羊群的牧者，觉得再不能置之不问。至于艾伦家在近来搅得全城不宁的那场不幸争端里所扮演的角色，他不欲置评，只说他认为，他们所表露的火气与敌意，既不合乎他们的信仰告白，也有损于圣工的最大利益。
 
@@ -4858,7 +4860,7 @@ Just before Mr. Broad’s last illness, the secession of the Allens was imitated
 ===Chinese===
 然而考福尔德意难平。若只是这样一桩小小的失检，像艾伦先生这般深谙世道的人，本不至于如此大做文章。托马斯先生到底为何误了时辰？考福尔德受不了把判断悬而不决。任何说法，再怎么离谱，也比承认事实不足以定夺来得好受；于是舆论众口一词——据说还有最确凿的见证为凭——认定托马斯先生是看戏去了。这故事没有一丝一毫的证据，人人却都确信不疑。人人辗转相传，而不断的重复，能把最松散的传闻淬成一条信条，比人对万有引力定律的信心还要不可动摇。
 
-就在布罗德先生染上最后那场病之前，艾伦家退出教会的举动，被约莫二十名较为年轻的会众起而效法：每逢礼拜日，他们在艾伦先生带领下自行聚会敬拜，轮流试着讲解一段圣经、作一篇短讲。到布罗德先生去世时，坦纳斯巷已衰落到极低处；可到了推举继任者的时候，那些退出的人仍行使了自己的权利，并且人数据足，选出了一名刚出校门的年轻人——他已在伦敦大学得了文学硕士学位。他头一篇讲道取的经文是「我已经与基督同钉十字架」，并以流利的自信告诉听众：救恩意谓着与基督完全的同情共感——「现在活着的不再是我，乃是基督在我里面活着」；基督的职分不是使神与人和好，而是使人与神和好；而基督住在我们里面愈深，此事便成全得愈多，把我们愈发带进与那神性的和谐里。救赎（Atonement）诚然是中心教义，是基督教的枢纽；但它原是一种「合而为一」（at-*one*-ment），是使万心同归于一。这些话，坦纳斯巷听得满心惊异，心里也不无不安的搅扰；年长的会友尤其抱怨说，这不是那简明的福音，号筒发的声音无定。可是反对渐渐平息了；礼拜堂翻建一新，改称拉蒂默礼拜堂（Latimer Chapel）。下午的礼拜撤去了，改为主日学儿童的聚会；置了一架风琴，训了一班诗班；牧师平日开讲世俗学问的讲座，还当上了考福尔德慈善学校的董事——那学校新近依着新章程扩了规模。有一天他领回家一位能读德文的太太；他加入了郡考古学会，就火车站修建时的发现写了一篇论文——那站址，据说原是一处古不列颠人的营垒。因为考福尔德行将成为北行新线上一处要紧的枢纽站；而布舍尔先生眼见测量线路横贯自家的田亩，郁愤攻心，死期也因此提前了。
+就在布罗德先生染上最后那场病之前，艾伦家退出教会的举动，被约莫二十名较为年轻的会众起而效法：每逢礼拜日，他们在艾伦先生带领下自行聚会敬拜，轮流试着讲解一段圣经、作一篇短讲。到布罗德先生去世时，坦纳斯巷已衰落到极低处；可到了推举继任者的时候，那些退出的人仍行使了自己的权利，并且人数足够，选出了一名刚出校门的年轻人——他已在伦敦大学得了文学硕士学位。他头一篇讲道取的经文是「我已经与基督同钉十字架」，并以流利的自信告诉听众：救恩意谓着与基督完全的同情共感——「现在活着的不再是我，乃是基督在我里面活着」；基督的职分不是使神与人和好，而是使人与神和好；而基督住在我们里面愈深，此事便成全得愈多，把我们愈发带进与那神性的和谐里。救赎（Atonement）诚然是中心教义，是基督教的枢纽；但它原是一种「合而为一」（at-*one*-ment），是使万心同归于一。这些话，坦纳斯巷听得满心惊异，心里也不无不安的搅扰；年长的会友尤其抱怨说，这不是那简明的福音，号筒发的声音无定。可是反对渐渐平息了；礼拜堂翻建一新，改称拉蒂默礼拜堂（Latimer Chapel）。下午的礼拜撤去了，改为主日学儿童的聚会；置了一架风琴，训了一班诗班；牧师平日开讲世俗学问的讲座，还当上了考福尔德慈善学校的董事——那学校新近依着新章程扩了规模。有一天他领回家一位能读德文的太太；他加入了郡考古学会，就火车站修建时的发现写了一篇论文——那站址，据说原是一处古不列颠人的营垒。因为考福尔德行将成为北行新线上一处要紧的枢纽站；而布舍尔先生眼见测量线路横贯自家的田亩，郁愤攻心，死期也因此提前了。
 
 ===Original===
 As for Mrs. Broad and Tryphosa, they left Cowfold and went into Lancashire, to be near uncle Flavel. George, notwithstanding the new doctrine in Latimer Chapel and the improvement in the Cowfold atmosphere, was restless, and before the revolution just described was completed, had been entirely overcome with a desire to emigrate with his child. His father and mother not only did not oppose, but decided to accompany. Mr. Allen had saved money, and though he and his wife were getting on in years, there was nothing in either of them of that subsidence into indifferent sloth which is the great mistake of advancing age. Both were keen in their desire to know the last new thing, eager to recognise the last new truth, forgetful of the past, dwelling in the present, and, consequently, they remained young. They were younger, at any rate, just now than George; and it was his, not exactly melancholy, but lack of zest for life, which mainly induced them so readily to assent to his plans. One bright June morning, therefore, saw them, with their children, on the deck of the Liverpool vessel which was to take them to America. Oh day of days, when after years of limitation, monotony, and embarrassment, we see it all behind us, and face a new future with an illimitable prospect! George once more felt his bosom’s lord sit lightly on his throne; once more felt that the sunlight and blue sky were able to cheer him. So they went away to the West, and we take leave of them.
@@ -4898,7 +4900,7 @@ Sum tyme thereon to think may help perchance.”
 —Gawin Douglas.
 
 ===Chinese===
-1. 「哦你们（ye），我的同伴们（companions）和亲爱的朋友们，」他说，
+1. 「哦你们（ye），我的同伴们（companions）和亲爱的朋友们，」他说，「
 
 往昔经历的危难，我们并非无知，
 
@@ -4918,7 +4920,7 @@ Sum tyme thereon to think may help perchance.”
 
 把这凄惨的恐惧驱散、抛开。
 
-有时回想一番，或许不无助益。
+有时回想一番，或许不无助益。」
 
 ——加文·道格拉斯（Gawin Douglas）。
 

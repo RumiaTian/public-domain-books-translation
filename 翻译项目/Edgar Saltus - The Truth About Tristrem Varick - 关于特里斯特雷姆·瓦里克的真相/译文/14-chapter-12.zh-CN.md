@@ -7,7 +7,7 @@ Tristrem, unaffected by the gossip of the smoking room, to which, indeed, he len
 ===Chinese===
 这趟旅程同别的任何一趟并无二致，只有一点例外：旅行的潮流正朝着相反方向，舱位客人寥寥。这些人里没有一个特里斯特雷姆从前见过；然而开船两天之后，几乎没有谁不被他的容貌与风度吸引，不由自主地要来攀一层更深的交情。其中，一位在餐桌上坐在他旁边的英国人，和一位坐在他对面的年轻小姐，格外得了他的注意。后者的眼睛里有一种早慧男孩的淘气神情。她极其漂亮；金发白肤，一张嘴仿佛在说「吻我吧」——正是法国人所谓的*frimousse frottée de champagne*（一副香槟搓出来的小脸儿）；她谈吐之活泼，尤为出众。陪伴她的是一位年长的人，只在餐桌旁露过一回面，航程其余的时间里都裹着披肩待在女士舱里，想必是有人把茶点给她送进去。
 据传，这位小姐曾是欢乐剧院（Gaiety）的当红演员，不久前又属于一个在美国散了班的滑稽剧团。还有传言——可是话说回来，谁的背后没人说坏话呢？您，先生，还有您，夫人，正读着这一页的诸位，自然从没被人议论过半句不敬的话；可旁人怎么说您的邻人？您自己又说过些什么？
-特里斯特雷姆不为吸烟室里的流言所动——那些话他其实也只漫不经心地听了半耳朵——任凭这位小姐领着他在甲板上走了个来回，并且一如既往地，任由自己被人通用。倘若女士舱里那位年长的人也要他这样殷勤，他也会同样爽快而殷勤地奉上。他并不是一个好的听众，虽然看着像；但这位小姐谈话里有一股爽利的海风气息，帮他把海上旅行的种种不适忘掉了不少。于是他陪她一英里又一英里地走；等她走腻了这项消遣，他便把她舒舒服服安顿好，等再需要他的时候，自己到吸烟室里消磨时光。
+特里斯特雷姆不为吸烟室里的流言所动——那些话他其实也只漫不经心地听了半耳朵——任凭这位小姐领着他在甲板上走了个来回，并且一如既往地，任由自己被人使唤。倘若女士舱里那位年长的人也要他这样殷勤，他也会同样爽快而殷勤地奉上。他并不是一个好的听众，虽然看着像；但这位小姐谈话里有一股爽利的海风气息，帮他把海上旅行的种种不适忘掉了不少。于是他陪她一英里又一英里地走；等她走腻了这项消遣，他便把她舒舒服服安顿好，等再需要他的时候，自己到吸烟室里消磨时光。
 
 ===Original===
 It was there that he became acquainted with the Englishman who sat next to him at table. His name, he learned, was Ledyard Yorke. He was an artist by profession, and in the course of a symposium or two Tristrem discovered that he was a very cultivated fellow besides. He seemed to be well on in the thirties, and it was evident that there were few quarters of the globe with which he was not familiar. He was enthusiastic on the subject of French literature, but the manufactures of the pupils of the Beaux Arts he professed to abominate.
@@ -60,7 +60,7 @@ Soon after, Tristrem turned, too, and found his way to the smoking room. In some
 “**The Sphinx.** I am guarding my secret, I calculate and I dream.
 ===Chinese===
 「**斯芬克斯。**你这般匆忙，要去往何处？
-「**喀迈拉。**我在迷宫的回廊里驰骋。我腾上山顶。我掠过浪尖。我在绝壁脚下吠叫。我攀住云的裙裾。我用驯练的尾巴扫过海岸。群山的曲线取自我双肩的形状。可你呢——我看你永远纹丝不动，再不就用爪尖在沙上画字母。
+「**喀迈拉。**我在迷宫的回廊里驰骋。我腾上山顶。我掠过浪尖。我在绝壁脚下吠叫。我攀住云的裙裾。我用拖曳的尾巴扫过海岸。群山的曲线取自我双肩的形状。可你呢——我看你永远纹丝不动，再不就用爪尖在沙上画字母。
 「**斯芬克斯。**我守着我的秘密，我计算，我梦想。
 
 ===Original===

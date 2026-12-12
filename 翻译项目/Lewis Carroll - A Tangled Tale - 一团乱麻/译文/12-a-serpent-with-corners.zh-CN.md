@@ -104,7 +104,7 @@ The boys did *not* know the proverb, but they accepted it in perfect good faith,
 
 「首尾相接吗？」休问。
 
-「*不*首尾相接，年轻人。就在快要接上之前，它拐个弯，沿着头一段的外侧再绕花园一圈，然后再在那圈里面又绕一圈，一圈圈盘旋而入，每一圈都贴着上一圈，直到把整个花园的地面全部占满为止。」
+「*不*首尾相接，年轻人。就在快要接上之前，它拐个弯，沿着头一段的内侧再绕花园一圈，然后再在那圈里面又绕一圈，一圈圈盘旋而入，每一圈都贴着上一圈，直到把整个花园的地面全部占满为止。」
 
 ===Original===
 “Like a serpent with corners?” said Lambert.

@@ -40,7 +40,8 @@ I awoke one morning with the usual perplexity of mind which accompanies the retu
 To solve my speculations, and to dispel the awe which was fast gathering around me as if the dead were drawing near, I approached the secretary; and having found the key that fitted the upper portion, I opened it with some difficulty, drew near it a heavy high-backed chair, and sat down before a multitude of little drawers and slides and pigeonholes. But the door of a little cupboard in the center especially attracted my interest, as if there lay the secret of this long-hidden world. Its key I found. One of the rusty hinges cracked and broke as I opened the door: it revealed a number of small pigeonholes. These, however, being but shallow compared with the depth of those around the little cupboard, the outer ones reaching to the back of the desk, I concluded that there must be some accessible space behind; and found, indeed, that they were formed in a separate framework, which admitted of the whole being pulled out in one piece. Behind, I found a sort of flexible portcullis of small bars of wood laid close together horizontally. After long search, and trying many ways to move it, I discovered at last a scarcely projecting point of steel on one side. I pressed this repeatedly and hard with the point of an old tool that was lying near, till at length it yielded inwards; and the little slide, flying up suddenly, disclosed a chamber—empty, except that in one corner lay a little heap of withered rose-leaves, whose long-lived scent had long since departed; and, in another, a small packet of papers, tied with a bit of ribbon, whose color had gone with the rose-scent. Almost fearing to touch them, they witnessed so mutely to the law of oblivion, I leaned back in my chair, and regarded them for a moment; when suddenly there stood on the threshold of the little chamber, as though she had just emerged from its depth, a tiny woman-form, as perfect in shape as if she had been a small Greek statuette roused to life and motion. Her dress was of a kind that could never grow old-fashioned, because it was simply natural: a robe plaited in a band around the neck, and confined by a belt about the waist, descended to her feet. It was only afterwards, however, that I took notice of her dress, although my surprise was by no means of so overpowering a degree as such an apparition might naturally be expected to excite. Seeing, however, as I suppose, some astonishment in my countenance, she came forward within a yard of me, and said, in a voice that strangely recalled a sensation of twilight, and reedy river banks, and a low wind, even in this deathly room,
 
 ===Chinese===
-为了解开这些悬想，也为了驱散那正迅速在我四周聚拢的敬畏——仿佛亡者正在走近——我走向那只书桌。找到配得上层的钥匙之后，我费了些气力把它打开，拖近一把沉重的高背椅，在一群小抽屉、滑板与格子小柜之前坐下。但正中一扇小橱的门尤其引动我的兴致，仿佛这个久被封锁的世界的秘密就藏在里面。它的钥匙我也找到了。我开那扇门时，一枚锈蚀的铰链咔然裂断：里面露出若干小小的格架。然而这些格架比起小橱四周的那些来浅得多——外围的几格一直通到桌背——我便断定后面必还有可以开启的空处；果然发现，它们是做在一只单独的框架里的，整框可以一并抽出。框的后方，是一道仿佛柔韧吊闸的东西，由许多横排密接的小木条构成。摸索良久，试过许多方法去动它，我终于在一边找到一个几乎不显的钢质凸尖。我拿近旁放着的一件旧工具的尖端，一下又一下用力去按，它终于向内陷落；小滑板倏然飞起，露出一个小小的暗格——里面空无一物，只在一角有一小撮枯萎的玫瑰花瓣，那长久不散的芬芳早已逝去；另一角有一小包文件，用一截丝带系着，丝带的颜色也随玫瑰的香气一同褪尽了。它们如此默默地为遗忘之法作证，我几乎不敢触碰，便向椅背一靠，对它们凝视了片刻；忽然，那小暗格的门槛上立着一个小小的女子身影，仿佛她刚从那深处走出来——体态之完美，恰似一尊小小的希腊雕像被唤醒了生命与动作。她的衣裙属于永远不会过时的那一种，因为它纯乎自然：一件长袍，颈间打褶成一圈饰带，腰间束一条带子，直垂到她脚面。不过，我是在事后才留意到她的衣裙的，虽然我的惊异，按理说远不似这样一个幻象现前所当激起的那般难以自持。然而，她想必是从我脸上看出了几分惊愕，便走上前来，走到离我一码之内，开口说话——就在这死气沉沉的屋子里，那嗓音却奇异地唤回一种薄暮时分、芦苇夹岸的河滨与低回的微风的感觉，
+
+为了解开这些悬想，也为了驱散那正迅速在我四周聚拢的敬畏——仿佛亡者正在走近——我走向那只书桌。找到配得上层的钥匙之后，我费了些气力把它打开，拖近一把沉重的高背椅，在一群小抽屉、滑板与格子小柜之前坐下。但正中一扇小橱的门尤其引动我的兴致，仿佛这个久被封锁的世界的秘密就藏在里面。它的钥匙我也找到了。我开那扇门时，一枚锈蚀的铰链咔然裂断：里面露出若干小小的格架。然而这些格架比起小橱四周的那些来浅得多——外围的几格一直通到桌背——我便断定后面必还有可以开启的空处；果然发现，它们是做在一只单独的框架里的，整框可以一并抽出。框的后方，是一道仿佛柔韧吊闸的东西，由许多横排密接的小木条构成。摸索良久，试过许多方法去动它，我终于在一边找到一个几乎不显的钢质凸尖。我拿近旁放着的一件旧工具的尖端，一下又一下用力去按，它终于向内陷落；小滑板倏然飞起，露出一个小小的暗格——里面空无一物，只在一角有一小撮枯萎的玫瑰花瓣，那长久不散的芬芳早已逝去；另一角有一小包文件，用一截丝带系着，丝带的颜色也随玫瑰的香气一同褪尽了。它们如此默默地为遗忘之法作证，我几乎不敢触碰，便向椅背一靠，对它们凝视了片刻；忽然，那小暗格的门槛上立着一个袖珍女子的身影，仿佛她刚从那深处走出来——体态之完美，恰似一尊小小的希腊雕像被唤醒了生命与动作。她的衣裙属于永远不会过时的那一种，因为它纯乎自然：一件长袍，颈间打褶成一圈饰带，腰间束一条带子，直垂到她脚面。不过，我是在事后才留意到她的衣裙的，虽然我的惊异，按理说远不似这样一个幻象现前所当激起的那般难以自持。然而，她想必是从我脸上看出了几分惊愕，便走上前来，走到离我一码之内，开口说话——就在这死气沉沉的屋子里，那嗓音却奇异地唤回一种薄暮时分、芦苇夹岸的河滨与低回的微风的感觉，
 
 ===Original===
 “Anodos, you never saw such a little creature before, did you?”
@@ -50,7 +51,8 @@ To solve my speculations, and to dispel the awe which was fast gathering around 
 “Ah! that is always the way with you men; you believe nothing the first time; and it is foolish enough to let mere repetition convince you of what you consider in itself unbelievable. I am not going to argue with you, however, but to grant you a wish.”
 
 ===Chinese===
-「阿诺多斯（Anodos），你以前从来没有见过这样的小生灵，对吧？」
+
+「阿诺多斯（Anodos，出自希腊语 ἄνοδος，意为『无路可通／上行』），你以前从来没有见过这样的小妇人，对吧？」
 
 「没有，」我说；「说真的，就连此刻我也几乎不敢相信自己见到了。」
 
@@ -64,9 +66,10 @@ Here I could not help interrupting her with the foolish speech, of which, howeve
 “Is that all the philosophy you have gained in one-and-twenty years?” said she. “Form is much, but size is nothing. It is a mere matter of relation. I suppose your six-foot lordship does not feel altogether insignificant, though to others you do look small beside your old Uncle Ralph, who rises above you a great half-foot at least. But size is of so little consequence with me, that I may as well accommodate myself to your foolish prejudices.”
 
 ===Chinese===
+
 听到这里，我忍不住插了一句傻话打断她——不过对这句傻话，我从来没有理由追悔：
 
-「像你这样一个小小的生灵，怎么能许予或回绝什么呢？」
+「像你这样一个袖珍女子，怎么能许予或回绝什么呢？」
 
 「你活了二十一年，就悟出这么一点道理？」她说。「形体关系甚大，大小却算不得什么，那不过是相对而言。我想，你这六英尺高的老爷，总不至于觉得自己全然渺小吧——虽说站在你家拉尔夫叔父（Uncle Ralph）身旁，在旁人眼里你确实显得矮小，他起码高出你足有半英尺。不过大小之于我实在无关紧要，我不妨就迁就你这愚蠢的成见好了。」
 

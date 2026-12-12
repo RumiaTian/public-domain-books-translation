@@ -394,8 +394,6 @@ He hurried from the room without looking back. He had made a decision which he f
 ===Chinese===
 他匆匆走出房去，没有回头。他已做了一个决定；那决定在他觉来，恰似四面上涨的洪水中一块干地——因为他灵魂的每一隅，正涌集起一股股幽暗而深不可测的潮水。
 
----
-
 ===Original===
 As he mounted, the Spainneach spoke: “He has gone by Milford and the Ernshawbank. Likely he will sleep an hour or two at the Pegtop. You might find him there if you haste.”
 

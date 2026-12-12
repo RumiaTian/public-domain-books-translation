@@ -10,9 +10,9 @@ We were not able to make much of the Fourth of July. Bobsey and Winnie had some 
 ===Chinese===
 从上文讲述的种种经历可以看出，这一年间的紧张操劳，大半都汇聚在七月里。园子里的作物几乎样样都等着照料；草场上的青草得翻晒成干草，醋栗和樱桃得摘下来，还有冬卷心菜、芜菁、芹菜这类秋季作物得下地栽种。最后说的这种蔬菜，我只栽了短短的几行，把它当成一种难得的美味，舍不得多破费工夫。
 
-琼斯先生（Mr. Jones）和小琼斯（Junior），说实在的，还有我们所有的邻居，都同我们一样起早贪黑地忙着。各家的谷仓渐渐装满，远处草场上竖起一座座圆锥形的干草垛，人人都在忙着收获大自然的丰饶馈赠。
+琼斯先生和小琼斯，说实在的，还有我们所有的邻居，都同我们一样起早贪黑地忙着。各家的谷仓渐渐装满，远处草场上竖起一座座圆锥形的干草垛，人人都在忙着收获大自然的丰饶馈赠。
 
-七月四日独立日，我们也没能好好庆祝一番。鲍勃西（Bobsey）和温妮（Winnie）得了些鞭炮；到了晚上，默顿（Merton）和小琼斯放了几支烟花，看着它们拖着短短的火尾窜上天去，我们都赞叹地“啊”出了声；可这一天的大半光阴，还是不得不花在采摘渐渐熟透的黑树莓和红树莓上。不过，我好歹设法安排了一下，让默顿和小琼斯到溪边脆岩（Brittle Rock）旁畅畅快快地游了一回泳，小耗子（Mousie）、温妮和鲍勃西则在溪水下游的浅水沙滩上蹚水玩耍。果子季节一过，就许他们全体放假，因此他们颇为识大体，顺顺当当地接受了这几乎不间断劳作的境况。
+七月四日独立日，我们也没能好好庆祝一番。鲍勃西和温妮得了些鞭炮；到了晚上，默顿和小琼斯放了几支烟花，看着它们拖着短短的火尾窜上天去，我们都赞叹地“啊”出了声；可这一天的大半光阴，还是不得不花在采摘渐渐熟透的黑树莓和红树莓上。不过，我好歹设法安排了一下，让默顿和小琼斯到溪边脆岩（Brittle Rock）旁畅畅快快地游了一回泳，小耗子、温妮和鲍勃西则在溪水下游的浅水沙滩上蹚水玩耍。果子季节一过，就许他们全体放假，因此他们颇为识大体，顺顺当当地接受了这几乎不间断劳作的境况。
 
 ===Original===
 The results of our labor were cheering. Our table was supplied with delicious vegetables, which, in the main, it was Mousie’s task to gather and prepare. The children were as brown as little Indians, and we daily thanked God for health. Checks from Mr. Bogart came regularly, the fruit bringing a fair price under his good management. The outlook for the future grew brighter with the beginning of each week; for on Monday he made his returns and sent me the proceeds of the fruit shipped previously. I was able to pay all outstanding accounts for what had been bought to stock the place, and I also induced Mr. Jones to receive the interest in advance on the mortgage he held. Then we began to hoard for winter.
@@ -22,9 +22,9 @@ The Bagleys did as well as we could expect, I suppose. The children did need the
 As July drew to a close, my wife and I felt that we were succeeding better than we had had reason to expect. In the height of the season we had to employ more children in gathering the raspberries, and I saw that I could increase the yield in coming years, as I learned the secrets of cultivation. I also decided to increase the area of this fruit by a fall planting of some varieties that ripened earlier and later, thus extending the season and giving me a chance to ship to market for weeks instead of days. My strawberry plants were sending out a fine lot of new runners, and our hopes for the future were turning largely toward the cultivation of this delicious fruit.
 
 ===Chinese===
-我们辛劳的成果着实令人振奋。饭桌上不断有鲜美的蔬菜，而采回来、烹制出来，多半是小耗子的差事。孩子们晒得黑黝黝的，活像一群小印第安人，我们天天感谢上帝赐下健康。博加特先生（Mr. Bogart）的支票按时寄到，果子经他一手妥善操办，卖出了公道的价钱。前途的光景一星期比一星期亮堂；因为每逢星期一，他便结一回账，把先前发运果子的货款寄给我。置办庄园家什所欠下的账目，我已能一一付清；我还劝得琼斯先生把他手上那笔抵押借款的利息提前收下。这之后，我们便开始为过冬囤聚了。
+我们辛劳的成果着实令人振奋。饭桌上不断有鲜美的蔬菜，而采回来、烹制出来，多半是小耗子的差事。孩子们晒得黑黝黝的，活像一群小印第安人，我们天天感谢上帝赐下健康。博加特先生的支票按时寄到，果子经他一手妥善操办，卖出了公道的价钱。前途的光景一星期比一星期亮堂；因为每逢星期一，他便结一回账，把先前发运果子的货款寄给我。置办庄园家什所欠下的账目，我已能一一付清；我还劝得琼斯先生把他手上那笔抵押借款的利息提前收下。这之后，我们便开始为过冬囤聚了。
 
-巴格利（Bagley）一家干得同我们所能指望的一样好，我想可以这样评说。孩子们偶尔也确实需要“鞭策”一下，当父亲的也有过几天懒散乖戾、借酒消磨的日子；不过，我认定这个人是真心实意想学好，便发现只要稍稍施点婉转、加点和气，总能让他回心转意，重新卖力气。指望他们那样的人性立刻改过自新、一贯向善，未免要求太高了。
+巴格利一家干得同我们所能指望的一样好，我想可以这样评说。孩子们偶尔也确实需要“鞭策”一下，当父亲的也有过几天懒散乖戾、借酒消磨的日子；不过，我认定这个人是真心实意想学好，便发现只要稍稍施点婉转、加点和气，总能让他回心转意，重新卖力气。指望他们那样的人性立刻改过自新、一贯向善，未免要求太高了。
 
 七月将尽，我和妻子都觉得，我们的光景比当初有理由指望的还要好。收获最盛的时节，我们不得不多雇些孩子来摘树莓；我看出，随着我渐渐摸到栽培的诀窍，往后几年的产量还能提高。我还拿定主意，秋季再栽种几个成熟期或早或晚的品种，扩大这种果子的种植面积，这样便拉长了上市的季节，让我向市场发货的机会从几天变成几个星期。我们的草莓秧正抽出一大批茁壮的新匍匐茎，我们对前途的指望，也就大多转到了这种可口果子的栽培上。
 
@@ -36,7 +36,7 @@ Late one afternoon, he was helping me gather up almost the last load down by the
 Then we gathered in our sitting room, where Mousie and my wife had prepared supper; but we all were too oppressed with awe of the coming tempest to sit down quietly, as usual. There was a deathlike stillness in the sultry air, broken only at intervals by the heavy rumble of thunder. The strange, dim twilight soon passed into the murkiest gloom, and we had to light the lamp far earlier than our usual hour. I had never seen the children so affected before. Winnie and Bobsey even began to cry with fear, while Mousie was pale and trembling. Of course, we laughed at them and tried to cheer them; but even my wife was nervously apprehensive, and I admit that I felt a disquietude hard to combat.
 
 ===Chinese===
-老杰科克斯（Jacox）扛着长柄大镰刀，一步一个脚印、忠忠实实地把草场割完了；如今谷仓已经装得满满当当，我想，即便到了田野光秃或大雪盖地的月份，我们那匹枣红马和那头花斑牛的草料也有了下落。
+老杰科克斯扛着长柄大镰刀，一步一个脚印、忠忠实实地把草场割完了；如今谷仓已经装得满满当当，我想，即便到了田野光秃或大雪盖地的月份，我们那匹枣红马和花斑儿的草料也有了下落。
 
 一天傍晚，天色已晚，他正帮我在溪边收拾差不多最后一车干草，忽然雷声沉沉，滚滚而来，催我们赶快。等我们上了房舍近旁的高地，两人都被西边升起的一团乌云震住了——那黑色透着不祥。我心想，眼下唯一该做的，就是学那风暴当前的海船船长，把样样东西都弄得“严严实实、稳稳当当”。那车干草径直赶进谷仓，卸在仓底；老马连挽具一起牵到下面的厩里。巴格利带着孩子们，还有老杰科克斯，都被打发即刻动身，好赶在骤雨之前到家；门窗一一闩牢，一切都布置得尽量稳妥。
 

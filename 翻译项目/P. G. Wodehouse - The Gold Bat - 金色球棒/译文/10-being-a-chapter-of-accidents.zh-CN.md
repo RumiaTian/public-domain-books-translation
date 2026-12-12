@@ -4,7 +4,8 @@
 On the evening following O’Hara’s adventure in the vaults, Barry and McTodd were in their study, getting out the tea-things. Most Wrykinians brewed in the winter and Easter terms, when the days were short and lockup early. In the summer term there were other things to do﻿—nets, which lasted till a quarter to seven (when lockup was), and the baths﻿—and brewing practically ceased. But just now it was at its height, and every evening, at a quarter past five, there might be heard in the houses the sizzling of the succulent sausage and other rare delicacies. As a rule, one or two studies would club together to brew, instead of preparing solitary banquets. This was found both more convivial and more economical. At Seymour’s, studies numbers five, six, and seven had always combined from time immemorial, and Barry, on obtaining study six, had carried on the tradition. In study five were Drummond and his friend De Bertini. In study seven, which was a smaller room and only capable of holding one person with any comfort, one James Rupert Leather-Twigg (that was his singular name, as Mr. Gilbert has it) had taken up his abode. The name of Leather-Twigg having proved, at an early date in his career, too great a mouthful for Wrykyn, he was known to his friends and acquaintances by the euphonious title of Shoeblossom. The charm about the genial Shoeblossom was that you could never tell what he was going to do next. All that you could rely on with any certainty was that it would be something which would have been better left undone.
 
 ===Chinese===
-奥哈拉在地窖里历险的第二天晚上，巴里（Barry）和麦克托德（McTodd）正在书房里往外拿茶具。冬天学期和复活节学期白昼短、锁门早，多数里金人（Wrykinians）都要烧茶。到了夏天学期，另有别的事可忙——网练要练到六点三刻（正是锁门时间），还有浴室——烧茶便几乎绝迹。可眼下正是烧茶的最旺季，每天傍晚五点一刻，各宿舍里都能听见滋滋作响的香肠和别的好些珍馐美馔。按惯例，烧茶总是三两个书房拼伙，不兴各自单开筵席。这样既热闹，又省钱，两全其美。在西摩宿舍（Seymour’s），五号、六号、七号书房自古以来就联合烧茶，巴里一住进六号书房，便把传统延续了下来。五号书房里住着德拉蒙德（Drummond）和他的朋友德·贝尔蒂尼（De Bertini）。七号书房是间小屋，舒舒服服只容得下一个人，被一位詹姆斯·鲁珀特·莱瑟-特威格（James Rupert Leather-Twigg）占了（用吉尔伯特先生（Mr. Gilbert）的话说，这便是他那独一无二的大名）。莱瑟-特威格这个姓氏，在他学生生涯早期就被证明对里金来说过于拗口，于是亲朋故旧都管他叫那个响亮动听的称号——休布洛瑟姆（Shoeblossom）。这位好性儿的休布洛瑟姆身上的妙处在于，你永远说不准他下一步要干什么。你唯一能打包票的是，那准是件不做为妙的事。
+
+奥哈拉在地窖里历险的第二天晚上，巴里和麦克托德正在书房里往外拿茶具。冬天学期和复活节学期白昼短、锁门早，多数里金人（Wrykinians）都要烧茶。到了夏天学期，另有别的事可忙——网练要练到六点三刻（正是锁门时间），还有浴室——烧茶便几乎绝迹。可眼下正是烧茶的最旺季，每天傍晚五点一刻，各宿舍里都能听见滋滋作响的香肠和别的好些珍馐美馔。按惯例，烧茶总是三两个书房拼伙，不兴各自单开筵席。这样既热闹，又省钱，两全其美。在西摩宿舍（Seymour』s），五号、六号、七号书房自古以来就联合烧茶，巴里一住进六号书房，便把传统延续了下来。五号书房里住着德拉蒙德和他的朋友德·贝尔蒂尼（De Bertini）。七号书房是间小屋，舒舒服服只容得下一个人，被一位詹姆斯·鲁珀特·莱瑟-特威格（James Rupert Leather-Twigg）占了（用吉尔伯特先生（Mr. Gilbert）的话说，这便是他那独一无二的大名）。莱瑟-特威格这个姓氏，在他学生生涯早期就被证明对里金来说过于拗口，于是亲朋故旧都管他叫那个响亮动听的称号——休布洛瑟姆（Shoeblossom）。这位好性儿的休布洛瑟姆身上的妙处在于，你永远说不准他下一步要干什么。你唯一能打包票的是，那准是件不做为妙的事。
 
 ===Original===
 It was just five o’clock when Barry and McTodd started to get things ready. They were not high enough up in the school to have fags, so that they had to do this for themselves.
@@ -26,11 +27,12 @@ Barry was still in football clothes. He had been out running and passing with th
 “Now construe,” said Barry, looking at the linguist with a bewildered expression. It was a source of no little inconvenience to his friends that De Bertini was so very fixed in his determination to speak English. He was a trier all the way, was De Bertini. You rarely caught him helping out his remarks with the language of his native land. It was English or nothing with him. To most of his circle it might as well have been Zulu.
 
 ===Chinese===
+
 「喂，」德拉蒙德说，「茶好了吗？」
 
 「好什么好，」巴里苦涩地答道，「照这个速度，也别指望能好了。水壶刚烧上，麦克托德那头蠢驴就一头撞上桌子，把一壶全泼在我裤子上。幸好那该死的东西还没开。我浑身都湿透了。」
 
-「趁我们等——香肠——对吧？——好主意——麦克托德，他在楼下——可是要等？不，不。让我们来。好不好？是不是这样？对吧？」伯蒂（Bertie）发表了一通明白晓畅的见解。
+「趁我们等——香肠——对吧？——好主意——麦克托德，他在楼下——可是要等？不，不。让我们来。好不好？是不是这样？对吧？」伯蒂发表了一通明白晓畅的见解。
 
 「来来，翻译翻译。」巴里说，一脸茫然地望着这位语言大师。德·贝尔蒂尼铁了心非说英语不可，这给他的朋友们添了数不清的麻烦。他可是一路死磕到底的人，这位德·贝尔蒂尼。你难得逮住他用祖国的语言给自己的话搭个台阶。在他这儿，不是英语就干脆不言语。对交游圈子里的多数人来说，那英语跟祖鲁语也差不了多少。
 
@@ -110,11 +112,12 @@ By the time Drummond had extinguished the mantelpiece, Barry had also done good 
 “Go up on to the roof and heave water down,” said Drummond, the strategist. “You can get out from Milton’s dormitory window. And take care not to chuck it down the wrong chimney.”
 
 ===Chinese===
+
 万物皆热而他独冷，德拉蒙德一言不发，走到壁炉台边，用一件橄榄球衫把火扑打熄灭。伯蒂正用法语飞快地自言自语。没人听得懂他在说什么，这兴许是件幸事。
 
 德拉蒙德把壁炉台的火扑灭时，巴里也战果颇丰，用火钩把火捣进了炉膛。麦克托德此前一直站在屋子最远的角落里，茫然地对着万物张嘴呆看，这时也行动起来了。多半是习惯的力量提醒他，打翻水壶的时候到了。反正他是打翻了——大半泼进炉膛里那团烧得正旺的火堆，剩下的泼在巴里身上。书房有史以来不得不忍受的最大、最可憎的一股气味，登时直冲众人的鼻孔。书房里的火这下灭了，烟囱里的火却还在欢快地烧着。
 
-「上屋顶，往烟囱里灌水，」战略家德拉蒙德说，「可以从弥尔顿（Milton）宿舍的寝室窗户爬出去。留神别浇错了烟囱。」
+「上屋顶，往烟囱里灌水，」战略家德拉蒙德说，「可以从弥尔顿宿舍的寝室窗户爬出去。留神别浇错了烟囱。」
 
 ===Original===
 Barry was starting for the door to carry out these excellent instructions, when it flew open.
@@ -148,6 +151,7 @@ The silence was broken by a hollow, sepulchral voice with a strong Cockney accen
 Shoeblossom collapsed into a chair, and began to sob feebly.
 
 ===Chinese===
+
 巴里去了。不一会儿，炉膛里哗啦一响，宣告无畏的赫伯特正干得热火朝天。接着又是一下，又一下。随后停顿了。西摩先生想抬头看看火灭了没有。他俯身朝黑暗里张望，就在他凝望的当口，第四桶水哗啦浇了下来，还带着一路搭伴而下的旅伴——煤烟。西摩先生踉跄后退，浑身乌黑，滴滴答答淌着水。书房里死一般沉寂。休布洛瑟姆的脸抽搐个不停，有目共睹。
 
 打破沉寂的是一个空洞洞、坟腔儿一般的声音，带着浓重的伦敦土腔。
@@ -155,8 +159,6 @@ Shoeblossom collapsed into a chair, and began to sob feebly.
 「您瞧见有没有水下来吗，先生？」那声音说。
 
 休布洛瑟姆瘫进椅子里，开始有气无力地抽噎。
-
----
 
 ===Original===
 “﻿—disgraceful﻿ ﻿… scandalous﻿ ﻿… get *up*, Leather-Twigg﻿ ﻿… not to be trusted﻿ ﻿… *babies﻿*… three hundred lines, Leather-Twigg﻿ ﻿… abominable﻿ ﻿… surprised﻿ ﻿… ought to be ashamed of yourselves﻿ ﻿… *double*, Leather-Twigg﻿ ﻿… not fit to have studies﻿ ﻿… atrocious﻿ ﻿… —”

@@ -314,7 +314,7 @@ French was somewhat puzzled by this information. The whole story had what he cal
 
 「那倒说不上。就是那两个钟点，冬夏一律。反正厨娘是这么同我讲的。这事我们议论过不知多少回。她觉得他脑子有毛病。」
 
-这份情报叫弗伦奇有些犯疑。照他那种全然不顾比喻纯度的说法，这整桩事透着一股『鱼腥味』。起初看来，极像是文恩先生在偷偷摸摸回自个儿的家；倘若如此，他说不定正是那年迈的舞台门房提起过的人，在别处另有一处宅第。可最后这个回答，似乎又提示文恩行踪诡秘另有缘故。弗伦奇顿了顿，接着问道：
+这份情报叫弗伦奇有些犯疑。照他那种全然不顾比喻纯度的说法，这整桩事透着一股「鱼腥味」。起初看来，极像是文恩先生在偷偷摸摸回自个儿的家；倘若如此，他说不定正是那年迈的舞台门房提起过的人，在别处另有一处宅第。可最后这个回答，似乎又提示文恩行踪诡秘另有缘故。弗伦奇顿了顿，接着问道：
 
 ===Original===
 “Did it ever strike you he was trying to keep his visits secret?”
@@ -392,7 +392,7 @@ One of the drivers said that he and the man next on the rank were called to Crew
 
 下一桩事，是寻到载文恩太太去尤斯顿的那个司机。步行几分钟便到加德纳街，他很快寻着了出租车候车站。五辆车一字排开，他把司机们唤拢来，说明来意。他态度强硬，以刑事调查部（C.I.D.）警官的身份，理直气壮地索要情报。这一着立见功效。
 
-其中一个司机说，出事那天下午 4:30 前后，他和站上排他次位的同班，被一个模样挺俊的姑娘唤到克鲁别墅。看那光景，宅子像是要封。一位太太——想必是女主人——上了他同伴的车，先行开走；随后叫车的那姑娘和另一个同伴——他揣度是仆人——上了他的车跟在后头。他把姑娘放在梅达谷（Maida Vale）岔出的哪条街上——西索路（Thistle Road）还是米斯特尔托路，他拿不大准——又载另一位妇人去了帕丁顿。载那位太太的同行当时不在站上，但已走了一大会子，随时可能转回来。探长是愿意等等，还是等那人回来，打发他上苏格兰场去？
+其中一个司机说，那天下午 4:30 前后，他和站上排他次位的同班，被一个模样挺俊的姑娘唤到克鲁别墅。看那光景，宅子像是要封。一位太太——想必是女主人——上了他同伴的车，先行开走；随后叫车的那姑娘和另一个同伴——他揣度是仆人——上了他的车跟在后头。他把姑娘放在梅达谷（Maida Vale）岔出的哪条街上——西索路（Thistle Road）还是米斯特尔托路，他拿不大准——又载另一位妇人去了帕丁顿。载那位太太的同行当时不在站上，但已走了一大会子，随时可能转回来。探长是愿意等等，还是等那人回来，打发他上苏格兰场去？
 
 ===Original===
 French decided to wait, and in less than half an hour he was rewarded by the appearance of the car. Taximan James Tucker remembered the evening in question. He had followed his confrère to Crewe Lodge, and a lady whom he took to be the mistress of the house had entered his vehicle. The girl who had called him from the stand had told him to drive to Euston, and he had started off through North Gate and along Albert Road. But when he had nearly reached the station the lady had spoken to him through the tube. She had said that she had changed her mind, and would go on to St. Pancras. He had accordingly driven to the latter station, where the lady had paid him off.
@@ -408,7 +408,7 @@ In the nature of the case—a woman making a hurried flight from the attentions 
 He looked up the tables and was struck at once by the fact that an important express left at 5:00 p.m. It called at Nottingham, Chesterfield, Sheffield, and Leeds, and there were connections to Harrogate, Bradford, Morecambe, and Heysham for the Belfast boat. But any one of these places might be the starting-point of some further journey, and unless he got a lead of some kind it was quite hopeless to try to follow the traveller. Besides, she might not have gone by this train. There was a 5:05 stopping train to Northampton, a 5:35 to Nottingham, stopping at a number of intermediate places, and a 6:15 express to the north, not to mention local trains. No, he did not see that much was to be gained from the timetables.
 
 ===Chinese===
-弗伦奇决定等。不到半个钟头，那辆车果然露面，不负所望。出租车司机詹姆斯·塔克（James Tucker）记得出事那个傍晚。他随着同行到了克鲁别墅，一位他认作宅子女主人的太太上了他的车。在站上唤他的那个姑娘吩咐开往尤斯顿，他便经北门（North Gate）取道艾伯特路（Albert Road）出发。可快到车站时，太太隔着传话管开了腔，说临时改了主意，要改去圣潘克拉斯（St. Pancras）。他便依言开到后一座车站，太太付罢车钱下车。
+弗伦奇决定等。不到半个钟头，那辆车果然露面，不负所望。出租车司机詹姆斯·塔克（James Tucker）记得那个傍晚。他随着同行到了克鲁别墅，一位他认作宅子女主人的太太上了他的车。在站上唤他的那个姑娘吩咐开往尤斯顿，他便经北门（North Gate）取道艾伯特路（Albert Road）出发。可快到车站时，太太隔着传话管开了腔，说临时改了主意，要改去圣潘克拉斯（St. Pancras）。他便依言开到后一座车站，太太付罢车钱下车。
 
 「她带行李没有？」弗伦奇问。
 

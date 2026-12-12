@@ -24,7 +24,7 @@ I have myself seen the old farmhouse, with its orchard of huge moss-grown apple 
 
 我得知他早年曾在都柏林三一学院（Trinity College, Dublin）做过领资助学金的减费生（Sizar）。他如今靠教书糊口，我想，我所研习的这桩特别的学问，大约正合了他那偏爱自己民族的心意，他便把久藏胸中的种种念头与回忆，关于他的故国、他的少年时光，向我倾吐了出来。这故事便是他讲给我听的，我打算尽量照他的原话，转述如下。
 
-那座旧农舍，连同园子里一株又一株长满青苔的大苹果树，我是亲眼见过的。我也环顾过那一带独特的景致：那座没了屋顶、爬满常春藤的古塔，两百年前曾是乡人躲避劫掠与" rapparee "——即爱尔兰匪寇——的藏身之所，如今仍立在仓院一角的老位置上；那草木丛生的"利斯"（liss，即古环丘坟冢），不过一百五十步开外，记录着一个早已逝去的民族的劳作；背景里是古老的基珀山幽暗而高耸的轮廓；近处则是一道道荆豆与石楠覆盖的孤寂山岭，结成更近一道屏障，其间错落着一道道灰色岩脊、一簇簇矮橡或桦树。那种无处不在的孤寂之感，使此地的景色恰好宜于一个荒诞而诡异的传说。我也颇能想象：若是在冬晨的灰光里看见它，四下里茫茫盖着雪；或是在秋日夕阳那萧瑟的辉煌里；或是在月夜那清冷的壮丽之中——此情此景，大约很能使像老实的丹·多诺万（Dan Donovan）那样爱幻想的心性，渐趋于迷信、易于为想象的幻象所惑。然而有一点是确定的：我平生从未在任何地方遇见过心思比他更单纯的人，也从未遇见过一个其诚信更能令我完全信赖的人。
+那座旧农舍，连同园子里一株又一株长满青苔的大苹果树，我是亲眼见过的。我也环顾过那一带独特的景致：那座没了屋顶、爬满常春藤的古塔，两百年前曾是乡人躲避劫掠与爱尔兰匪寇（rapparee）的藏身之所，如今仍立在仓院一角的老位置上；那草木丛生的"利斯"（liss，即古环丘坟冢），不过一百五十步开外，记录着一个早已逝去的民族的劳作；背景里是古老的基珀山幽暗而高耸的轮廓；近处则是一道道荆豆与石楠覆盖的孤寂山岭，结成更近一道屏障，其间错落着一道道灰色岩脊、一簇簇矮橡或桦树。那种无处不在的孤寂之感，使此地的景色恰好宜于一个荒诞而诡异的传说。我也颇能想象：若是在冬晨的灰光里看见它，四下里茫茫盖着雪；或是在秋日夕阳那萧瑟的辉煌里；或是在月夜那清冷的壮丽之中——此情此景，大约很能使像老实的丹·多诺万（Dan Donovan）那样爱幻想的心性，渐趋于迷信、易于为想象的幻象所惑。然而有一点是确定的：我平生从未在任何地方遇见过心思比他更单纯的人，也从未遇见过一个其诚信更能令我完全信赖的人。
 
 ===Original===
 When I was a boy, said he, living at home at Drumgunniol, I used to take my Goldsmith’s *Roman History* in my hand and go down to my favourite seat, the flat stone, sheltered by a hawthorn tree beside the little lough, a large and deep pool, such as I have heard called a tarn in England. It lay in the gentle hollow of a field that is overhung toward the north by the old orchard, and being a deserted place was favourable to my studious quietude.
@@ -38,7 +38,7 @@ I was ready to faint from sheer terror. I was only thirteen years old then, and 
 The figure passed through the gap at the far corner of the field, and there I lost sight of it. I had hardly strength to walk home, and was so nervous, and ultimately so ill, that for three weeks I was confined to the house, and could not bear to be alone for a moment. I never entered that field again, such was the horror with which from that moment every object in it was clothed. Even at this distance of time I should not like to pass through it.
 
 ===Chinese===
-他说：我年少时住在德鲁姆甘尼奥尔（Drumgunniol）的家中，常手里拿着戈德史密斯（Goldsmith）的那部《罗马史》，下到我顶喜爱的座位去——那是山楂树掩映下的一方平石，紧挨着那片小湖——一个又大又深的水潭，我在英国曾听人把这种潭叫做"tarn"。水潭卧在一块田地的缓坡凹处，那田的北面被老果园遮蔽过来，因地僻人稀，正宜我静心读书。
+他说：我年少时住在德鲁姆甘尼奥尔（Drumgunniol）的家中，常手里拿着戈德史密斯（Goldsmith）的那部《罗马史》，下到我顶喜爱的座位去——那是山楂树掩映下的一方平石，紧挨着那片小湖——一个又大又深的水潭，我在英国曾听人把这种潭叫做"冰斗湖"（tarn）。水潭卧在一块田地的缓坡凹处，那田的北面被老果园遮蔽过来，因地僻人稀，正宜我静心读书。
 
 一日，我照旧在那里读书，读到后来倦了，便四下张望起来，心里想的是方才读到的那些英雄场景。我那时神志清醒，正如此刻我与您说话时一般无二，就看见一个女人在果园的拐角处现身，顺着斜坡走下来。她身穿一件长长的浅灰衣裙，那衣裙长得似乎拖在她身后的草上。在女人衣着一向为习俗牢牢定死的这一方天地里，她这副模样实在惹眼，我目不转睛地盯着她。她的路线从田地这一角斜穿到对角——那是一方大田——她一路笔直走去，毫不偏移。
 
@@ -174,7 +174,7 @@ Now, what was it, in so simple an incident, that agitated my father, my mother, 
 The omen had never failed hitherto. It did not fail now. In a week after my father took the fever that was going, and before a month he was dead.
 
 ===Chinese===
-"我骑着马走上那条'bohereen'——爱尔兰话指通到农家的那种小路——的时候，心里盘算着：赶牲口的人已经在路上了，除了我，没人照管这匹马，我想不如把他放在下面那块弯田里，便把他牵了去；那马身上不热，一根毛也没乱——我一路都是轻轻骑的。等我撒开他、回过身来——手里提着马鞍和缰绳——就在那时我看见了它：它从路边深草里钻出来，在小路上横穿过去，走到我前面，又照样折回来，走到我前面；一会儿在我这一侧，一会儿又到了那一侧，拿那双亮闪闪的眼睛瞧着我。我好像还听见它一边挨着我走——近得不能再近——一边发出呼噜呼噜的低吼，一直跟到我来到这儿门口，敲门、喊你们，就像你们听见的那样。"
+"我骑着马走上那条小路（bohereen，爱尔兰话指通到农家的那种小路）的时候，心里盘算着：赶牲口的人已经在路上了，除了我，没人照管这匹马，我想不如把他放在下面那块弯田里，便把他牵了去；那马身上不热，一根毛也没乱——我一路都是轻轻骑的。等我撒开他、回过身来——手里提着马鞍和缰绳——就在那时我看见了它：它从路边深草里钻出来，在小路上横穿过去，走到我前面，又照样折回来，走到我前面；一会儿在我这一侧，一会儿又到了那一侧，拿那双亮闪闪的眼睛瞧着我。我好像还听见它一边挨着我走——近得不能再近——一边发出呼噜呼噜的低吼，一直跟到我来到这儿门口，敲门、喊你们，就像你们听见的那样。"
 
 那么，这样一桩简单的小事，究竟是什么，竟叫我父亲、我母亲、我，乃至这庄户人家每一个人，都陷入了一种可怕的预感之中？是这样的：我们一家人，无一例外，都相信我父亲这一回撞见白猫，乃是收到了一桩死期将至的警告。
 
@@ -200,7 +200,7 @@ My granduncle, Connor Donovan, had the old farm of Drumgunniol in his day. He wa
 
 事情是这样的。
 
-我那位伯祖，康纳·多诺万（Connor Donovan），在世的时候经营着德鲁姆甘尼奥尔这座老农庄。他比我父亲，比我祖父，都更殷实，因为他还短期租下了巴尔拉根（Balraghan）那块地，从中挣了钱。但钱财软不了一颗硬心肠；我这位伯祖，我怕是个狠心的人——他 surely 是个浪荡的人，而浪荡的人，心底里大抵是狠的。他也好酒，发起恼来咒天骂地，比灵魂得救所需要的可多得多——我怕是这样。
+我那位伯祖，康纳·多诺万（Connor Donovan），在世的时候经营着德鲁姆甘尼奥尔这座老农庄。他比我父亲，比我祖父，都更殷实，因为他还短期租下了巴尔拉根（Balraghan）那块地，从中挣了钱。但钱财软不了一颗硬心肠；我这位伯祖，我怕是个狠心的人——他准是个浪荡的人，而浪荡的人，心底里大抵是狠的。他也好酒，发起恼来咒天骂地，比灵魂得救所需要的可多得多——我怕是这样。
 
 ===Original===
 At that time there was a beautiful girl of the Colemans, up in the mountains, not far from Capper Cullen. I’m told that there are no Colemans there now at all, and that family has passed away. The famine years made great changes.
@@ -252,7 +252,7 @@ When he had recovered sufficiently to talk with the people about him—speaking,
 ===Chinese===
 突然之间，马一纵便窜了过去；康·多诺万从那棵橡树宽大的枝桠下经过时，分明看见一个女人立在身旁的土埂上，伸着胳膊，在他飞驰而过的刹那，用那只手在他肩头拍了一掌。这一掌把他推得扑在马脖子上；那马惊骇万状，一路狂奔到家门口，站在那里浑身颤抖、热气蒸腾。
 
-我伯祖半死不活地进了屋。他把事情讲了一遍——至少，讲了他愿意讲的那一点。他妻子一时也不知该怎么想。但一定出了什么大事，她毫不怀疑。他虚弱病弱得很，央人立刻去请神父。他们扶他上床时，分明看见他肩上——就是那鬼魂的一掌落下的地方——留着五个指头的印子。这些奇异的印记——他们说那颜色，像是被雷劈过的尸身上的青紫——就那样印在他肉上，至死不褪，与他一同下了葬。
+我伯祖半死不活地进了屋。他把事情讲了一遍——至少，讲了他愿意讲的那一点。他妻子一时也不知该怎么想。但一定出了什么大事，她毫不怀疑。他虚弱得很，央人立刻去请神父。他们扶他上床时，分明看见他肩上——就是那鬼魂的一掌落下的地方——留着五个指头的印子。这些奇异的印记——他们说那颜色，像是被雷劈过的尸身上的青紫——就那样印在他肉上，至死不褪，与他一同下了葬。
 
 等到他略微缓过劲来，能与身边的人说话了——像一个临终之人那样，从一颗负累沉重的心、一个不安的良心里说出话来——他把事情又讲了一遍，只是说，他没看清，至少是不认得，那守在豁口里的身影的脸。没人信他。这事他对神父讲的比对旁人都多。他确乎有一桩秘密要讲。他本不妨痛痛快快地讲出来，因为左邻右舍全都心知肚明：他所见的，正是死去的埃伦·科尔曼的脸。
 

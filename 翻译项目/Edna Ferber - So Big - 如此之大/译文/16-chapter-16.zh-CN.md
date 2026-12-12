@@ -106,7 +106,7 @@ Paula had said, “Theodore, why don’t you take Dirk up to the Noon Club some 
 Dirk went in some trepidation. The great grilled elevator, as large as a room, whisked them up to the roof of the fortress of gold. The club lounge furnished his first disappointment. It looked like a Pullman smoker. The chairs were upholstered in black leather or red plush. The woodwork was shiny red imitation mahogany. The carpet was green. There were bright shining brass cuspidors in the hall near the cigar counter. The food was well cooked. Man’s food. Nine out of every ten of these men possessed millions. Whenever corned beef and cabbage appeared on the luncheon menu nine out of ten took it. These were not at all the American Big Business Man of the comic papers and of fiction﻿—that yellow, nervous, dyspeptic creature who lunches off milk and pie. They were divided into two definite types. The older men of between fifty and sixty were great high-coloured fellows of full habit. Many of them had had a physician’s warning of high blood pressure, hardening arteries, overworked heart, rebellious kidneys. So now they waxed cautious, taking time over their substantial lunches, smoking and talking. Their faces were impassive, their eyes shrewd, hard. Their talk was colloquial and frequently illiterate. They often said “was” for “were.” “Was you going to see Baldwin about that South American stuff or is he going to ship it through without?” Most of them had known little of play in their youth and now they played ponderously and a little sadly and yet eagerly as does one to whom the gift of leisure had come too late. On Saturday afternoon you saw them in imported heather green golf stockings and Scotch tweed suits making for the links or the lake. They ruined their palates and livers with strong cigars, thinking cigarette smoking undignified and pipes common. “Have a cigar!” was their greeting, their password, their open sesame. “Have a cigar.” Only a few were so rich, so assured as to smoke cheap light panatellas. Old Aug Hempel was one of these. Dirk noticed that when he made one of his rare visits to the Noon Club his entrance was met with a little stir, a deference. He was nearing seventy-five now; was still straight, strong, zestful of life; a magnificent old buccaneer among the pettier crew. His had been the direct and brutal method﻿—swish! swash! and his enemies walked the plank. The younger men eyed him with a certain amusement and respect.
 
 ===Chinese===
-德克去时心里颇有点打鼓。那部带格栅的大电梯，大得像间屋子，把他们径直送上黄金堡垒的顶楼。俱乐部的休息厅给了他头一个失望。它活像普尔曼火车的吸烟车厢（Pullman smoker）。椅子蒙的是黑皮或红长毛绒。木装是亮闪闪的红漆假红木。地毯是绿的。雪茄柜旁的过厅里摆着黄铜痰盂，锃光瓦亮。菜烧得好。男人的饭食。这些人十个有九个身家百万。午餐菜单上一出现咸牛肉煮卷心菜，十个有九个必点。他们同滑稽画报和小说里那个美国大企业家毫不相干——那种面黄、神经质、消化不良的家伙，午饭只吃牛奶和馅饼。他们分明是两类人。五六十岁上下的年长者，个个红光满面、体态丰硕。其中不少人得过医生的警告：血压高了，血管硬了，心脏过劳了，肾脏造反了。于是如今他们学得谨慎了，对着丰盛的午饭细嚼慢咽，抽烟，谈话。他们的脸不动声色，眼睛精明、冷酷。他们谈吐俚俗，还常常不合文法。他们爱把 were 说成 was。「Was you going to see Baldwin about that South American stuff or is he going to ship it through without?」（你到底打算去见鲍德温谈那批南美货，还是他不经接头就直接发运？）他们大多数人年轻时几乎没怎么玩过，如今玩起来沉甸甸的、有点伤怀，却又急切，就像闲暇这份礼物来得太迟的人那样。星期六下午，你看得见他们穿着进口的石南绿高尔夫长袜、苏格兰粗花呢衣裤，奔高尔夫球场或者湖边去。烈性雪茄毁了他们的味蕾和肝脏，他们却嫌抽纸烟有失身份、抽烟斗失之俗气。「来支雪茄！」是他们的见面礼，他们的口令，他们的芝麻开门。「来支雪茄。」只有寥寥几位，才阔气到、笃定到抽那种便宜清淡的小雪茄（panatellas）。老奥格·亨佩尔便是其一。德克注意到，他难得来一回午间俱乐部，一进门便激起一阵小小的骚动、一片敬意。他年近七十五了；腰板仍直，筋骨仍壮，对生活仍兴味盎然；在一群小喽罗中间，是位威风凛凛的老海盗。他的路数素来是直截了当、血淋淋的那一套——唰！嚓！他的对头便一个个走了跳板。年轻一辈看他，目光里带着几分好笑，也有几分敬重。
+德克去时心里颇有点打鼓。那部带格栅的大电梯，大得像间屋子，把他们径直送上黄金堡垒的顶楼。俱乐部的休息厅给了他头一个失望。它活像普尔曼火车的吸烟车厢（Pullman smoker）。椅子蒙的是黑皮或红长毛绒。木装是亮闪闪的红漆假红木。地毯是绿的。雪茄柜旁的过厅里摆着黄铜痰盂，锃光瓦亮。菜烧得好。男人的饭食。这些人十个有九个身家百万。午餐菜单上一出现咸牛肉煮卷心菜，十个有九个必点。他们同滑稽画报和小说里那个美国大企业家毫不相干——那种面黄、神经质、消化不良的家伙，午饭只吃牛奶和馅饼。他们分明是两类人。五六十岁上下的年长者，个个红光满面、体态丰硕。其中不少人得过医生的警告：血压高了，血管硬了，心脏过劳了，肾脏造反了。于是如今他们学得谨慎了，对着丰盛的午饭细嚼慢咽，抽烟，谈话。他们的脸不动声色，眼睛精明、冷酷。他们谈吐俚俗，还常常不合文法。他们爱把 were 说成 was。「你到底打算去见鲍德温谈那批南美货，还是他不经接头就直接发运？」（原文把 were 误作 was：Was you going to see Baldwin about that South American stuff or is he going to ship it through without?）他们大多数人年轻时几乎没怎么玩过，如今玩起来沉甸甸的、有点伤怀，却又急切，就像闲暇这份礼物来得太迟的人那样。星期六下午，你看得见他们穿着进口的石南绿高尔夫长袜、苏格兰粗花呢衣裤，奔高尔夫球场或者湖边去。烈性雪茄毁了他们的味蕾和肝脏，他们却嫌抽纸烟有失身份、抽烟斗失之俗气。「来支雪茄！」是他们的见面礼，他们的口令，他们的芝麻开门。「来支雪茄。」只有寥寥几位，才阔气到、笃定到抽那种便宜清淡的小雪茄（panatellas）。老奥格·亨佩尔便是其一。德克注意到，他难得来一回午间俱乐部，一进门便激起一阵小小的骚动、一片敬意。他年近七十五了；腰板仍直，筋骨仍壮，对生活仍兴味盎然；在一群小喽罗中间，是位威风凛凛的老海盗。他的路数素来是直截了当、血淋淋的那一套——唰！嚓！他的对头便一个个走了跳板。年轻一辈看他，目光里带着几分好笑，也有几分敬重。
 
 ===Original===
 These younger men whose ages ranged from twenty-eight to forty-five were disciples of the new system in business. They were graduates of universities. They had known luxury all their lives. They were the second or third generation. They used the word “psychology.” They practised restraint. They knew the power of suggestion. Where old Aug Hempel had flown the black flag they resorted to the periscope. Dirk learned that these men did not talk business during meal time except when they had met definitely for that purpose. They wasted a good deal of time, Dirk thought, and often, when they were supposed to be “in conference” or when their secretaries said primly that they were very busy and not to be disturbed until three, they were dozing off for a comfortable half hour in their private offices. They were the sons or grandsons of those bearded, rugged, and rather terrible old boys who, in 1835 or 1840, had come out of County Limerick or County Kilkenny or out of Scotland or the Rhineland to mold this new country in their strong hairy hands; those hands whose work had made possible the symphony orchestras, the yacht clubs, the golf clubs through which their descendants now found amusement and relaxation.
@@ -310,7 +310,7 @@ Dirk grinned. “Gosh!”
 “Live with you, you mean?” Pure mischievousness.
 
 ===Chinese===
-「您的意思是，跟您一起住？」纯属调皮。
+「你的意思是，跟你一起住？」纯属调皮。
 
 ===Original===
 “Oh, no. You wouldn’t like that,” hastily. “Besides, I’d never be there. At the office all day, and out somewhere in the evening.”
@@ -322,7 +322,7 @@ Dirk grinned. “Gosh!”
 “When do you do your reading, Dirk?”
 
 ===Chinese===
-「您如今什么时候读书呢，德克？」
+「你如今什么时候读书呢，德克？」
 
 ===Original===
 “Why﻿—uh﻿—”
@@ -604,7 +604,7 @@ They found Dirk fair game, resented Paula’s proprietorship. Susans and Janes a
 “A dirk’s a sort of sword, isn’t it, or poniard? Anyway, it sounds very keen and cruel and fatal﻿—Dirk.”
 
 ===Chinese===
-「dirk 不就是一柄短剑吗，还是匕首？反正，听着又锋利、又狠辣、又致命——德克。」
+「『德克』（dirk）不就是一柄短剑吗，还是匕首？反正，听着又锋利、又狠辣、又致命——德克。」
 
 ===Original===
 He would flush a little (one of his assets) and smile, and look at them, and say nothing. He found that to be all that was necessary.

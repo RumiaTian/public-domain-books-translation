@@ -10,7 +10,7 @@ Suddenly, Wade saw a slowly moving speck in the sky.
 "Look, Arcot! There's Torlos!"
 
 ===Chinese===
-"古代水手号"号在群山中隐藏了两天。在此期间它一直可见，但至少两人每时每刻都在监视天空。他们知道托洛斯（Torlos）本人完全可信，但不确定他的族人是否像他声称的那样守信。
+"古代水手号"在群山中隐藏了两天。在此期间它一直可见，但至少两人每时每刻都在监视天空。他们知道托洛斯（Torlos）本人完全可信，但不确定他的族人是否像他声称的那样守信。
 
 第二天下午——不是地球日，而是南萨尔（Nansal）的四十小时日——阿科特和韦德在控制室里，正安静地讨论他们与这颗星球居民之间的生物学差异。
 
@@ -38,7 +38,7 @@ Torlos smiled broadly. "I had difficulty in convincing the Council that my story
 
 "但有几个守卫看到我凭空出现，加上他们知道你们能隐形，这让他们相信我的故事是真的。
 
-"他们想和你们谈谈，并且说会很乐意答应你们的请求。但你们必须答应他们一件事——远离我们的人民，因为他们害怕疾病。对你们无害的细菌对我们可能致命。三人最高议会（Supreme Council of Three）愿意冒这个险，但不允许其他人暴露在风险中。"
+"他们想和你们谈谈，并且说会很乐意答应你们的请求。但你们必须答应他们一件事——远离我们的人民，因为他们害怕疾病。对你们无害的细菌对我们可能致命。最高三人议会（Supreme Council of Three）愿意冒这个险，但不允许其他人暴露在风险中。"
 
 ===Original===
 "We will keep apart from your people if the Council wishes," Arcot agreed, "but there is no real danger. We are so vastly different from you that it will be impossible for you to get our diseases, or for us to contract yours. However, if the Council wants it, we will do as they ask."
@@ -56,7 +56,7 @@ On the roofs of the buildings, men and women were collected, watching the shinin
 
 托洛斯立即回到他的飞船，朝城市飞去。
 
-阿科特驾驶"古代水手号"号跟在后面，保持大约三百英尺的距离。
+阿科特驾驶"古代水手号"跟在后面，保持大约三百英尺的距离。
 
 当他们到达城市的磁力屏障时，一座射线站暂时切断了电源，留下一个缺口让两艘飞船顺利通过。
 
@@ -74,7 +74,7 @@ Torlos led them to the great central building and dropped to the huge landing fi
 "I'm going to tell Torlos about our precautions. If the building shields the radio, I'll be listening for you and I'll retrace my steps until I can contact you again. Right? Then come on, Wade!" Arcot, fully equipped, strode down the corridor to the airlock.
 
 ===Chinese===
-托洛斯带领他们来到中央大楼，降落在旁边的巨型停机坪上。他们周围，南萨尔战舰巨大的船体整齐排列。阿科特降落"古代水手号"号，关闭了动力。
+托洛斯带领他们来到中央大楼，降落在旁边的巨型停机坪上。他们周围，南萨尔战舰巨大的船体整齐排列。阿科特降落"古代水手号"，关闭了动力。
 
 "我认为这次该韦德跟我去，"阿科特说。"他已经能很好地与托洛斯交流了。我们每人携带两把手枪，穿上动力服。我们会随时与你们保持无线电联系。
 
@@ -108,9 +108,9 @@ They went into the main entrance of the towering government building and stepped
 The whole hall was a thing of colored beauty; the color gave it life, as the yellow sunlight gave life to the trees of the mountains.
 
 ===Chinese===
-他们穿过巨大的庭院，地上覆盖着柔软而有弹性的绿色草坪。炽热的阳光照射着他们，建筑色彩绚丽，他们正在接近的宏伟建筑高耸的墙壁，以及身后停泊在深色针状南萨尔飞船中的"古代水手号"号闪亮的船体，共同构成了一幅将长久留在他们脑海中的画面。
+他们穿过巨大的庭院，地上覆盖着柔软而有弹性的绿色草坪。炽热的阳光照射着他们，建筑色彩绚丽，他们正在接近的宏伟建筑高耸的墙壁，以及身后停泊在深色针状南萨尔飞船中的"古代水手号"闪亮的船体，共同构成了一幅将长久留在他们脑海中的画面。
 
-在这里，没有守卫监视他们，他们被引领前往三人最高议会的会议。
+在这里，没有守卫监视他们，他们被引领前往最高三人议会的会议。
 
 他们走进高耸的政府大楼正门，踏入底层的大厅。这里像一座古老哥特式教堂的内部，美丽而庄严。巨大的绿色石柱以优雅的凹槽柱身矗立，像程式化树木的枝干一样平滑地向外弯曲，在四根柱子之间的高处汇合成优美的拱顶。墙壁以深绿色石材为背景；上面用彩色瓷砖勾勒出图案。
 
@@ -144,7 +144,7 @@ The officer was leading them down a green stone corridor toward a simple door. H
 ===Chinese===
 进入电梯时，托洛斯对两个地球人微笑。"这次我们会上升得更平缓些，这样加速度不会让你们太累。"他小心地操控，他们平稳地上升到这座巨型大楼的第六十三层。
 
-走出电梯时，托洛斯指向一面墙上宽敞的开放窗口。下方，他们可以看到"古代水手号"号。
+走出电梯时，托洛斯指向一面墙上宽敞的开放窗口。下方，他们可以看到"古代水手号"。
 
 "你们的无线电通讯应该没问题，"托洛斯评论道。
 
@@ -166,7 +166,7 @@ Judging by Earth standards, he was past middle age—whatever that might be on N
 
 托洛斯在门口停下敬礼。然后他用快速流畅的音节对桌边的人说话，过程中停顿了一两次，显然有些尴尬。
 
-他停了下来，三位主事人中的一位用悦耳的声音迅速回应，没有阿科特在萨托人指挥官声音中注意到的那种严厉命令感。阿科特喜欢这个声音和这个人。
+他停了下来，最高三人议会成员中的一位用悦耳的声音迅速回应，没有阿科特在萨托人指挥官声音中注意到的那种严厉命令感。阿科特喜欢这个声音和这个人。
 
 按地球标准判断，他已过中年——不管在南萨尔算什么年纪——黑色卷发略显灰白。他的脸上有着做出重大决定时总会留下的忧虑痕迹，但尽管面容威严，却有着一种仁慈力量带来的温和。
 
@@ -182,11 +182,11 @@ Torlos turned to Arcot. "The Supreme council asks that you be seated at the tabl
 "To whom do you wish to speak first?"
 
 ===Chinese===
-韦德正快速对着无线电说话，向莫里面前的场景描述。他描述了深色木材的大桌子，以及围坐在桌旁的人，有些穿着蓝色军装，有些穿着宽松柔软的便服。他们的彩色面料各自品味和谐，但与邻座的服装经常严重不搭，这是这种鲜艳色调服装带来的困扰。
+韦德正快速对着无线电说话，向莫里描述面前的场景。他描述了深色木材的大桌子，以及围坐在桌旁的人，有些穿着蓝色军装，有些穿着宽松柔软的便服。他们的彩色面料各自品味和谐，但与邻座的服装经常严重不搭，这是这种鲜艳色调服装带来的困扰。
 
-托洛斯转向阿科特。"最高议会请你们在桌旁就座，坐在为你们留的位置上。"他停顿了一下，然后迅速补充道："我已经告诉了他们你们的预防措施，他们说：'一个曾被背叛过一次的智者，不会再次落入陷阱。'他们赞同你们谨慎的政策。
+托洛斯转向阿科特。"最高三人议会请你们在桌旁就座，坐在为你们留的位置上。"他停顿了一下，然后迅速补充道："我已经告诉了他们你们的预防措施，他们说：'一个曾被背叛过一次的智者，不会再次落入陷阱。'他们赞同你们谨慎的政策。
 
-"坐在桌子抬高部分的是三人最高议会；其他人是他们的顾问，精通科学、商业和战争的细节。没有人能了解人类努力的所有领域，这里只是最了解各个领域的人的聚会场所。三人最高议会从顾问中选出，以备三人中有人去世时替补，他们担任其余人的协调者。
+"坐在桌子抬高部分的是最高三人议会；其他人是他们的顾问，精通科学、商业和战争的细节。没有人能了解人类努力的所有领域，这里只是最了解各个领域的人的聚会场所。最高三人议会从顾问中选出，以备三人中有人去世时替补，他们担任其余人的协调者。
 
 "科学家在你们左边；正前方是商业负责人，右边是军事指挥官。
 
@@ -255,7 +255,7 @@ Awed, the man translated the idea to his fellows.
 
 Then Arcot drew the heat pistol and explained how the annihilation of matter within it was converted into pure heat by the relux lens.
 
-"I will show you how they work," Arcot continued. "Could we have a lump of muscle of some kind?"
+"I will show you how they work," Arcot continued. "Could we have a lump of metal of some kind?"
 
 ===Chinese===
 阿科特拔出分子手枪，举起来让大家看到，同时将操作原理的总体概念投射给物理学家。
@@ -264,9 +264,9 @@ Then Arcot drew the heat pistol and explained how the annihilation of matter wit
 
 敬畏之余，这个人将这个想法翻译给他的同伴们。
 
-然后阿科特拔出热能手枪，解释了物质在其内部湮灭如何通过光金属透镜转化为纯热。
+然后阿科特拔出热能手枪，解释了物质在其内部湮灭如何通过反光金属透镜转化为纯热。
 
-"我来演示它们如何工作，"阿科特继续说。"能给我一块肌肉吗？"
+"我来演示它们如何工作，"阿科特继续说。"能给我一块金属吗？"
 
 ===Original===
 The Scientist spoke into an intercom microphone, and within a few minutes, a large lump of iron—a broken casting—was brought in. Arcot suspended it on the molecular beam while Wade melted it with the heat beam. It melted and collapsed into a ball that glowed brilliantly and flamed as its surface burned in the oxygen of the air. Wade cut off his heat ray, and the ball quickly cooled under the influence of the molecular beam until Arcot lowered it to the floor, a perfect sphere crusted with ice and frost.
@@ -284,7 +284,7 @@ He received his answer from the man of Business and Manufacturing. "We can give 
 
 阿科特花了近一个小时向议会详细解释他有什么、如何使用它们、以及制造它们需要什么材料和工艺。
 
-他讲完后，三人最高议会商议了几分钟。然后科学家通过托洛斯问道："我们如何报答你们给予我们的这些东西？"
+他讲完后，最高三人议会商议了几分钟。然后科学家通过托洛斯问道："我们如何报答你们给予我们的这些东西？"
 
 "首先，我们需要铅来为飞船提供燃料。"阿科特给了他们所需铅线的精确规格。
 
@@ -348,7 +348,7 @@ The Council decided that the Three would go on the trip. The Military Commander 
 ===Chinese===
 生物学家回以微笑，向他们保证不会考虑取走对地球人至关重要的设备。
 
-军事领导人是下一个要求关注的人。阿科特与他进行了长时间的会谈，他们认为军事领导人了解"古代水手号"号战争潜力的最佳方式是亲自观看其威力的演示。
+军事领导人是下一个要求关注的人。阿科特与他进行了长时间的会谈，他们认为军事领导人了解"古代水手号"战争潜力的最佳方式是亲自观看其威力的演示。
 
 议会决定三人将参加这次行程。军事指挥官选了两名助手同行，科学家选了天文学家和物理学家。商业和制造业负责人拒绝带任何顾问。
 

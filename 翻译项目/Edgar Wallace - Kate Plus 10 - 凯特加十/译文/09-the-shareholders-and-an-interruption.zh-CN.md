@@ -239,7 +239,8 @@ He produced the document.
 “Yes, sir,” said the man and led away the first of his victims which happened to be the docile Mr. Mulberry.
 
 ===Chinese===
-“我猜你带了拘捕令？”韦斯特汉杰上校质问。
+
+“我猜你带了搜查令？”韦斯特汉杰上校质问。
 
 “亲爱的上校！”迈克尔说，“您以为我会连这道小小的手续都免了就来？”
 

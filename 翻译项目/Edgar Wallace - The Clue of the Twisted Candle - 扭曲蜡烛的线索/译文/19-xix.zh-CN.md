@@ -52,6 +52,8 @@ T. X. waited up very late that night and at twelve o’clock his patience was re
 > “No. 847. Yours 63952 of yesterday’s date. Begins. Hussein Effendi a prosperous merchant of this city left for Italy to place his daughter in convent Marie Theressa, Florence Hussein being Christian. He goes on to Paris. Apply Ralli Theokritis et Cie., Rue de l’Opera. Ends.”
 
 ===Chinese===
+---
+
 这天夜里T.X.一直熬到很晚，到十二点钟，他的耐心得了报偿——外交部的信差给他送来一封电报。电报是拍给首席秘书的，全文如下：
 
 > 「第 847 号。复贵方昨日 63952 号电。开始。侯赛因·埃芬迪，本市殷实商人，已赴意大利，因其为基督徒，送其女入佛罗伦萨玛丽·特蕾莎女修道院（convent Marie Theressa）寄读。此人续赴巴黎。请洽拉利·塞奥克雷蒂斯公司（Ralli Theokritis et Cie.），歌剧院街（Rue de l'Opera）。完毕。」

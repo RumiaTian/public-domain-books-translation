@@ -48,9 +48,10 @@ The steamer ploughed her almost silent course, and three-quarters of an hour lat
 “Oh, I have no fear of that,” he answered confidently. “As you know, I have been out in my boat in some pretty rough weather and never felt in the least ill, so I don’t think it is likely that I shall begin to be a bad sailor on a vessel the size of the *Saratoga*. By the way, when are we due to reach Port Said?”
 “Next Thursday afternoon, I believe, if all goes well.”
 ===Chinese===
+
 轮船几乎悄无声息地犁开航路，三刻钟后，我们已同卡普里岛（Capri）并舷而行。我正望着它，贝肯汉姆侯爵沿甲板走来，站到我身旁。他一开口我就听出，他还浸沉在兴奋里；的确，他眉飞色舞地历数这趟旅行预料中的种种乐处，语调狂喜不已。
 “可你敢保自己经得起风浪、不晕船吗？”我问。
-“噢，这我倒不怕，”他满有把握地答道，“您知道，我乘自己的小船出过海，遇过相当恶劣的天气，从没觉得半点不适，所以我想，在*「萨拉托加」号*（Saratoga）这样大小的船上，我不至于忽然晕起船来。对了，我们该什么时候到塞得港（Port Said）？”
+“噢，这我倒不怕，”他满有把握地答道，“您知道，我乘自己的小船出过海，遇过相当恶劣的天气，从没觉得半点不适，所以我想，在“萨拉托加”号（*Saratoga*）这样大小的船上，我不至于忽然晕起船来。对了，我们该什么时候到塞得港（Port Said）？”
 “要是顺当，我想是下星期四下午。”
 
 ===Original===
@@ -70,10 +71,11 @@ The steamer ploughed her almost silent course, and three-quarters of an hour lat
 When I was alone I returned to my thoughts of Phyllis and the future, and as soon as my pipe was finished, went below to my bunk. My berth mate I had discovered earlier in the evening was a portly English merchant of the old school, who was visiting his agents in Australia; and, from the violence of his snores, I should judge had not much trouble on his mind. Fortunately mine was the lower bunk, and, when I had undressed, I turned into it to sleep like a top until roused by the bathroom steward at half-past seven next morning. After a good bathe I went back to my cabin and set to work to dress. My companion by this time was awake, but evidently not much inclined for conversation. His usual jovial face, it struck me, was not as rosy as when I had made his acquaintance the night before, and from certain signs I judged that his good spirits were more than half assumed.
 All this time a smart sea was running, and, I must own, the *Saratoga* was rolling abominably.
 ===Chinese===
+
 “在下面睡觉呢。他今天跑东跑西忙了一整天，想趁开船之前先躺下。我看我现在也该走了。晚安。”
 “晚安，”我应了一声，他便又离开了我。
 独自一人时，我又回到对菲莉斯和今后的遐想里；一斗烟抽完，便下舱上了床铺。当天傍晚早些时候我已弄清，与我同舱的是一位老派的胖胖的英国商人，此行是去澳大利亚巡视他的代理商；听他那鼾声之响，我断定他心里没什么大心事。所幸我睡的是下铺，脱了衣服躺下便睡得香甜，直到次日早晨七点半被浴室侍者唤醒。痛快洗了个澡，我回舱动手穿衣。这会儿同伴已经醒了，却显然不大想攀谈。我瞧着他那平日快活的红脸膛，比昨晚初识时差了几分血色，而且从种种迹象判断，他那份好兴致多半是硬装出来的。
-这一路上风浪不小，我得承认，*「萨拉托加」号*摇晃得实在不像话。
+这一路上风浪不小，我得承认，“萨拉托加”号摇晃得实在不像话。
 
 ===Original===
 “A very good morning to you, my dear sir,” my cabin mate said, with an air of enjoyment his pallid face belied, as I entered the berth. “Pray how do you feel today?”
@@ -90,7 +92,8 @@ It was indeed a glorious morning; bright sunshine streamed upon the decks, the s
 “I am glad to hear it. And pray how is your charge?” I asked, more puzzled than ever by this display of affability.
 “Not at all well, I am sorry to say.”
 ===Chinese===
-这的确是个壮丽的早晨；灿烂的阳光泻在甲板上，海水蓝得纯粹，空气又那般澄澈，意大利的海岸线虽然离我们还有数英里之遥，从左舷舷墙上方仍能望得清清楚楚。这时我已盘问过事务长，确信尼古拉不在船上。他不在，叫我大惑不解。难道说这整桩事从头起就是我看岔了，巴克斯特的动机终究是清白的？可若是那样，尼古拉为什么用药麻翻我？又为什么警告我别乘*「萨拉托加」号*？为把这事想个透彻，我沿遮阳甲板快步兜起圈子来；心里还在翻来覆去地盘算，一转弯到了吸烟室入口，却同巴克斯特本人打了个照面。他一见我，便含笑迎上来，伸出了手。
+
+这的确是个壮丽的早晨；灿烂的阳光泻在甲板上，海水蓝得纯粹，空气又那般澄澈，意大利的海岸线虽然离我们还有数英里之遥，从左舷舷墙上方仍能望得清清楚楚。这时我已盘问过事务长，确信尼古拉不在船上。他不在，叫我大惑不解。难道说这整桩事从头起就是我看岔了，巴克斯特的动机终究是清白的？可若是那样，尼古拉为什么用药麻翻我？又为什么警告我别乘“萨拉托加”号？为把这事想个透彻，我沿遮阳甲板快步兜起圈子来；心里还在翻来覆去地盘算，一转弯到了吸烟室入口，却同巴克斯特本人打了个照面。他一见我，便含笑迎上来，伸出了手。
 “早安，哈特拉斯先生，”他脆快地说，“今儿早晨可真够美的。您猜不出我有多受用。这海上的空气，好像已经叫我脱胎换骨了。”
 “听你这么说我很高兴。那么，您照管的那位少爷怎样了？”我问——他这一番亲热，更叫我摸不着头脑了。
 “很遗憾，他一点儿也不舒服。”
@@ -251,9 +254,10 @@ Following the direction of his eyes, I observed a young man putting down his sta
 Thereupon we passed out into the street, and without further ado proceeded in the direction in which I imagined the *Saratoga* to lie. A youth of about eighteen chequered summers requested, in broken English, to be permitted the honour of piloting us, but feeling confident of being able to find my way I declined his services.
 For fully a quarter of an hour we plodded on, until I began to wonder why the harbour did not heave in sight. It was a queer part of the town we found ourselves in; the houses were perceptibly meaner and the streets narrower. At last I felt bound to confess that I was out of my reckoning, and did not know where we were.
 ===Chinese===
+
 顺着他的目光望去，我看见一个年轻人正把赌注押上台面。他的脸背着我们，可我朝右挪一步便能看清。那不是别人，正是那个把自己的父母说成一贫如洗的跛脚青年——两个钟头之前，贝肯汉姆才那样慷慨地接济过他。我们望着时，他押下了最后一枚钱币，输掉之后，便转身离场。这必须打我们站的地方近旁经过。他的眼睛撞上了恩人的眼睛，脸上带着一种几乎可算羞惭的神情，溜下台阶，出了那座建筑。
 “走吧，我们离开这地方，”同伴不耐烦地喊道，“在这儿待久了，我看我要发疯的。”
-于是我们出门上街，不再耽搁，径直朝我估摸*「萨拉托加」号*停泊的方向走去。一个年约十八、身着花格衣的少年，用结结巴巴的英语请求赏光，由他来给我们引路；但我自信认得路，便谢绝了他的好意。
+于是我们出门上街，不再耽搁，径直朝我估摸“萨拉托加”号停泊的方向走去。一个年约十八、历经沧桑的少年，用结结巴巴的英语请求赏光，由他来给我们引路；但我自信认得路，便谢绝了他的好意。
 我们闷头闷脑走了足足一刻钟，我开始纳闷，怎么港口老不见露面。我们发现自己身处城中一片古怪地界；房屋明显寒酸了，街道也窄了。末了我只得承认，我算错了方向，不知道自己身在何处。
 
 ===Original===
@@ -263,9 +267,9 @@ The words were hardly out of my mouth before that personage appeared round the c
 We must have walked for at least ten minutes without speaking a word. The streets were still small and ill-favoured, but, as this was probably a shortcut to the harbour, such minor drawbacks were not worth considering.
 From one small and dirty street we turned into another and broader one. By this time not a soul was to be seen, only a vagrant dog or two lying asleep in the road. In this portion of the town gas lamps were at a discount, consequently more than half the streets lay in deep shadow. Our guide walked ahead, we followed half-a-dozen paces or so behind him. I remember noticing a Greek cognomen upon a signboard, and recalling a similar name in Thursday Island, when something very much resembling a thin cord touched my nose and fell over my chin. Before I could put my hand up to it, it had begun to tighten round my throat. Just at the same moment I heard my companion utter a sharp cry, and after that I remember no more.
 ===Chinese===
+
 “我们怎么办？”大人看了看表，问道，“差二十分十一点了，我答应过巴克斯特先生，不迟于十一点回船。”
 “我真是个傻瓜，怎么没把那向导留下！”
 话音未落，那位人物就从拐角转了出来，朝我们走来。我见他来了喜出望外，竟没留意他脸上那副恶毒得意的神情，便把我们想寻的那条船的名字告诉了他。他像是听明白了；转眼间，我们便已在他的引领下，朝一个截然相反的方向开步走去。
 我们一言不发地走了至少十分钟。街道依旧又窄又破，可这多半是通往港口的近路，这点小小的不便也就不值一顾了。
-从一条又窄又脏的街，我们拐进另一条宽些的街。这时已不见一个人影，只有一两只野狗躺在路当中睡觉。城的这一带煤气灯稀罕，多半条街都沉在浓影里。向导走在前头，我们跟在他身后约六步远。我记得瞥见一块招牌上写着个希腊文的店名，还想起点星期四岛上的一个类似名字——就在这时，一件极像细绳的东西碰上我的鼻子，垂过我的下巴。不等我抬手去碰，它已经收紧，勒住了我的咽喉。就在同一瞬间，我听见同伴发出一声尖叫，此后的事，我什么也不记得了。
-
+从一条又窄又脏的街，我们拐进另一条宽些的街。这时已不见一个人影，只有一两只野狗躺在路当中睡觉。城的这一带煤气灯稀罕，多半条街都沉在浓影里。向导走在前头，我们跟在他身后约六步远。我记得瞥见一块招牌上写着个希腊文的店名，还想起星期四岛上的一个类似名字——就在这时，一件极像细绳的东西碰上我的鼻子，垂过我的下巴。不等我抬手去碰，它已经收紧，勒住了我的咽喉。就在同一瞬间，我听见同伴发出一声尖叫，此后的事，我什么也不记得了。

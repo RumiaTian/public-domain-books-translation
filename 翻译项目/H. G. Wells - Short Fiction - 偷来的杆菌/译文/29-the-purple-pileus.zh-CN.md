@@ -128,8 +128,6 @@ He rolled over and sat up with a look of astonishment on his face. His carefully
 ===Chinese===
 他翻了个身坐起来，脸上是一副吃惊的神情。他那顶仔细刷过的大礼帽滚到了沟边。他伸手按住额头。是发生了什么事，可他说不大准到底是什么。无论如何，他不再烦闷了——他觉得轻快、欢畅。他的嗓子眼火烧火燎的。他心里一阵突如其来的高兴，便笑了出来。他方才烦闷过吗？他不知道；可无论如何，他再也不烦闷了。他站起身，摇摇晃晃地立着，带着惬意的微笑打量这天地万物。他开始回忆。他记不大真切，因为脑子里头正有一座蒸汽旋转木马转了起来。而他知道自己在家里不招人喜欢，就因为他们想快活。他们一点没错；人生本该尽可能地欢畅。他要回家去跟他们和好，叫他们放心。何不带些这种妙不可言的毒蕈回去，给他们也尝尝呢？少说也得装满一帽子。再带上几朵那种带白斑的红伞菌，还有几朵黄的。自己一向是个闷葫芦，是欢乐的仇敌；这回他要好好弥补。把大衣袖子翻过来反穿在身上，再在外衣口袋里插上几枝黄色的荆豆，那才叫热闹。然后回家去——一路唱着歌——过个快活的夜晚。
 
----
-
 ===Original===
 After the departure of Mr. Coombes, Jennie discontinued playing, and turned round on the music-stool again. "What a fuss about nothing!" said Jennie.
 
@@ -170,7 +168,7 @@ After the departure of Mr. Coombes, Jennie discontinued playing, and turned roun
 So Mrs. Coombes. But we will not follow this unedifying conversation further. Suffice it that Mr. Coombes was very satisfactorily disposed of, and they had a snug little time round the fire. Then Mrs. Coombes went to get the tea, and Jennie sat coquettishly on the arm of Mr. Clarence's chair until the tea-things clattered outside. "What was that I heard?" asked Mrs. Coombes playfully, as she entered, and there was badinage about kissing. They were just sitting down to the little circular table when the first intimation of Mr. Coombes' return was heard.
 
 ===Chinese===
-"你都想不到的，"库姆斯太太说，"我当初嫁给他真是犯傻。我早该如何道的。要不是我父亲，咱们结婚连辆马车都混不上。"
+"你都想不到的，"库姆斯太太说，"我当初嫁给他真是犯傻。我早该知道的。要不是我父亲，咱们结婚连辆马车都混不上。"
 
 "天哪！连这他都不肯？"克拉伦斯先生吃了一惊。
 
@@ -196,7 +194,7 @@ Something fell over in the shop: a chair, it sounded like. Then there was a soun
 
 "咱家老爷回来了，"库姆斯太太说，"出去的时候像头狮子，回来准像只绵羊，我敢打赌。"
 
-店里头什么东西倒了下来：听声音像是一把椅子。接着过道里响起了一阵像是繁复踏步操练的声音。然后门开了，库姆斯现身了。但这是一位脱胎换骨的库姆斯。那无可挑剔的硬领已被胡乱地从脖子上撕了下来。他那顶仔细刷过的大礼帽，塞了半帽子挤成一堆的菌子，夹在一只腋下；他的外套里朝外反穿着，背心上缀着一簇簇开黄花的荆豆。然而，这些礼拜天装束上的小小古怪，比起他脸上的变化都不算什么了；那张脸是惨白的，眼睛异乎寻常地又大又亮，淡蓝色的嘴唇朝后咧着，露出一个毫无欢愉的笑。"快活！"他说。他方才一直在跳舞，为的是来开门。"合情合理的消遣。跳。"他古怪地迈了三步走进屋，站定，连连鞠躬。
+店里头什么东西倒了下来：听声音像是一把椅子。接着过道里响起了一阵像是繁复踏步操练的声音。然后门开了，库姆斯现身了。但这是一位脱胎换骨的库姆斯。那无可挑剔的硬领已被胡乱地从脖子上撕了下来。他那顶仔细刷过的大礼帽，塞了半帽子挤成一堆的菌子，夹在一只腋下；他的外套里朝外反穿着，背心上缀着一簇簇开黄花的荆豆。然而，这些礼拜天装束上的小小古怪，比起他脸上的变化都不算什么了；那张脸是惨白的，眼睛异乎寻常地又大又亮，淡蓝色的嘴唇朝后咧着，露出一个毫无欢愉的笑。"快活！"他说。他停下舞步来开门。"合情合理的消遣。跳。"他古怪地迈了三步走进屋，站定，连连鞠躬。
 
 "吉姆（Jim）！"库姆斯太太尖叫起来，克拉伦斯先生呆若木鸡地坐着，下巴都耷拉了下来。
 
@@ -218,7 +216,7 @@ Mrs. Coombes followed her. Clarence tried to dodge. Over went the tea-table with
 
 那一刻他是和蔼的。随即一见到他们受惊的脸，他便以疯子那种瞬息之间的转换，变得狂暴蛮横起来。他似乎猛地想起了出门前那场争吵。他用一种库姆斯太太从未听过的、洪大无比的嗓门吼道："我的家。我是这儿的主人。我给你吃什么，你就吃什么！"他嚷这话时，似乎毫不费力，不带一个猛烈的姿势，站在那儿纹丝不动，像低语的人一样，却伸出满满一把菌子。
 
-克拉伦斯自认是个懦夫。他不敢迎上库姆斯眼中那疯狂的怒火；他站起身来，把椅子往后一推，转身弯下腰。库姆斯便朝他扑了过去。珍妮瞧见时机到了，发出一声若有若无的尖叫，朝门口奔去。
+克拉伦斯证明自己是个懦夫。他不敢迎上库姆斯眼中那疯狂的怒火；他站起身来，把椅子往后一推，转身弯下腰。库姆斯便朝他扑了过去。珍妮瞧见时机到了，发出一声若有若无的尖叫，朝门口奔去。
 
 库姆斯太太跟着她。克拉伦斯想躲。茶几哗啦一声被掀翻了，库姆斯一把揪住他的领子，要把菌子往他嘴里塞。克拉伦斯宁可把领子留下，便一溜烟窜进了过道，脸上还粘着一星半点红色的毒蝇伞。"把他关起来！"库姆斯太太喊道，本想关上门，可她的援军都散了；珍妮看见店门开着，便从那儿溜了出去，顺手锁上了门，而克拉伦斯则急匆匆地闯进了厨房。库姆斯先生重重地撞在门上，库姆斯太太一看钥匙插在门里，便逃上楼去，把自己锁在了那间备用的卧室里。
 
@@ -324,4 +322,4 @@ And that was as much thanks as the purple pileus ever got for maddening this abs
 
 库姆斯先生瞧了瞧。"我猜它们是派了什么有用的用场才来到世上的吧，"库姆斯先生说。
 
-而这一句话，便是那朵紫色的伞菌所能得到的全部谢意了——为的可是它把这个荒唐的小人物激怒到果敢行动的地步，从而彻底改变了他一生的走向。
+而这一句话，便是那朵紫色的伞菌所能得到的全部谢意了——为的可是它把这个荒唐的小人物发狂到果敢行动的地步，从而彻底改变了他一生的走向。

@@ -20,11 +20,10 @@ It was Ogden who introduced tobacco-chewing into the school, with fearful effect
 We had some difficult young charges at Sanstead House. Abney’s policy of benevolent toleration ensured that. But Ogden Ford stood alone.
 
 ===Chinese===
+
 正是奥格登，把嚼烟引进了这所学校，并在某个星期六夜里，对加特里奇勋爵（Lord Gartridge）、温德尔勋爵（Lord Windhall），以及可敬的埃德温·贝拉米（Edwin Bellamy）、希尔德布兰德·凯恩（Hildebrand Kyne）各位的贵族内脏，造成了可怕的后果。正是奥格登引进的那套别出心裁的赌钱玩意儿，眼看就要迅速蛀空二十四名清白英国男孩的道德感，被格拉索普扑了个正着。也正是奥格登，在阿布尼先生唯一一次不情愿地动用藤条、轻轻巧巧打了四下之后，上楼砸碎了所有卧室的所有窗户，以此平了胸中那口气。
 
 桑斯特德宅里，我们手上也过过几个难缠的小被监护人。阿布尼那套仁慈宽容的方针保证了这一点。可奥格登·福特，是独一份。
-
----
 
 ===Original===
 I have said that it is difficult for me to place the lesser events of my narrative in their proper order. I except three, however which I will call the Affair of the Strange American, the Adventure of the Sprinting Butler, and the Episode of the Genial Visitor.

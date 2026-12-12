@@ -150,7 +150,7 @@ Dickie felt an odd sensation of fixedness. He had expected when he went to sleep
 
 「一点不错，」她答道。
 
-迪基心里起了一种奇怪的感觉，仿佛什么东西定了根。他本来以为，睡着以后，梦就会在睡眠里结束，醒来会发现自己独自待在纽克罗斯（New Cross）那座空房子里。可他一睁眼，又落进了同一个梦；于是他开始纳闷：自己是不是真的属于这里，是不是这才是真实的生活，而另一样——那又寒酸又肮脏的旧纽克罗斯生活——只是一场可怕的梦，是他害热害出来的结果。他躺着，一面想，一面看这间富丽宜人的屋子，看奶妈那张和善清朗的脸，看树上绿了又绿的枝叶，看挂毯和铺在地上的灯芯草。末了他开口了。
+迪基心里起了一种奇怪的感觉，仿佛什么东西定了根。他本来以为，睡着以后，梦就会在睡眠里结束，醒来会发现自己独自待在纽克罗斯（New Cross）那座空房子里。可他一睁眼，又落进了同一个梦；于是他开始纳闷：自己是不是真的属于这里，是不是这才是真实的生活，而另一样——那又寒酸又肮脏的旧纽克罗斯生活——只是一场可怕的梦，是他害热病害出来的结果。他躺着，一面想，一面看这间富丽宜人的屋子，看奶妈那张和善清朗的脸，看树上绿了又绿的枝叶，看挂毯和铺在地上的灯芯草。末了他开口了。
 
 ===Original===
 "Nurse," said he.
@@ -247,7 +247,7 @@ Quite soon came the day when the nurse dressed him in clothes strange, but stran
 ===Chinese===
 打那以后，又是更多的吃食，更多的睡眠，一夜连一夜，一天接一天，有说话的时候，也有静默的时候；迪基就这样一点一点地、却又快得很地，弄清了这个新的男孩的事——那既是、又不是他自己的男孩。他老老实实告诉奶妈，他自己的事什么都不记得；说定之后，她就能一连几个钟头坐在他身旁，给他讲那个他顶了位置的男孩短短一生里的事——那个名字*不*叫迪基·哈丁的男孩。她讲过一件事，迪基立刻就发现自己记起来了——不是像记住一个听来的故事那样，而是像记住一桩实实在在发生过的事那样。
 
-日子接着过，他越来越笃定：他真的就是这个理查德，先前那一切——跟姨妈在纽克罗斯过的旧日子，跟比尔先生在可爱的乡间大道上过的日子——不过是他做过的梦。他只是奇怪，自己怎么会梦见那些东西。
+日子接着过，他越来越笃定：他真的就是这个理查德，先前那一切——跟婶婶在纽克罗斯过的旧日子，跟比尔先生在可爱的乡间大道上过的日子——不过是他做过的梦。他只是奇怪，自己怎么会梦见那些东西。
 
 没过多久就到了那一天：奶妈给他换上一身陌生的衣裳，穿在身上却出奇地舒坦、出奇地体面，然后抱他到窗前。他坐在一把大橡木椅上，从窗口望出去，看见碧绿的田野一路斜到河边，看得见上上下下的船只的索具和桅杆。索具瞧着眼熟，船的样子却全然不同。它们比迪基·哈丁看惯的那些船又短又宽，而且大多数从水里拔出来高得多。
 
@@ -490,7 +490,7 @@ At last the boats came to a pretty little town among trees.
 
 「格雷夫森德？」迪基跟着念了一遍，声音全变了。
 
-「来吧，孩子们，」姑妈说——哦，这是多不一样的一位姑妈呀，不是那个在德普特福德掴迪基耳光、卖掉兔笼、赖掉房租半夜溜走的姨妈！——「男孩子们记得我教过你们怎么替我提裙裾。我的小姑娘也忘不了，国王和王后走下台阶的时候，怎么从镀金的花篮里撒花。」
+「来吧，孩子们，」姑妈说——哦，这是多不一样的一位姑妈呀，不是那个在德普特福德掴迪基耳光、卖掉兔笼、赖掉房租半夜溜走的婶婶！——「男孩子们记得我教过你们怎么替我提裙裾。我的小姑娘也忘不了，国王和王后走下台阶的时候，怎么从镀金的花篮里撒花。」
 
 ===Original===
 The grandfather's house and garden—the stately, white-haired grandfather, whom they called My Lord, and who was, it seemed, the aunt's father—the banquet, the picture-gallery, the gardens lit up by little colored oil lamps hung in festoons from tree to tree, the blazing torches, the music, the Masque—a sort of play without words in which everyone wore the most wonderful and beautiful dresses, and the Queen herself took a part dressed all in gauze and jewels and white swan's feathers—all these things were like a dream to Dickie, and through it all the words kept on saying themselves to him very gently, very quietly, and quite without stopping—
@@ -599,10 +599,10 @@ He did so. A thick, sweet smoke rose from the little fire in the silver plate, a
 That was all he heard, though he heard confusedly that there was more.
 
 ===Chinese===
-> "世人会死，
+> 「世人会死，
 > 人类不死。
 > 时日会飞，
-> 时间不飞。"
+> 时间不飞。」
 
 他听到的就这几句；不过他恍恍惚惚地听得出，后头还有。
 
@@ -805,7 +805,7 @@ So he came to Gravesend and the common lodging-house, and a weary, sad, and very
 "Then I'm glad I came," said Dickie. But in his heart he was not glad. In his heart he longed for that pleasant house where he was the young master, and was not lame any more. But in his soul he was glad, because the soul is greater than the heart, and knows greater things. And now Dickie loved Beale more than ever, because for him he had sacrificed his dream. So he had gained something. Because loving people is the best thing in the world—better even than being loved. Just think this out, will you, and see if I am not right.
 
 ===Chinese===
-「要我你来着？」比尔应道，把他搂得紧紧的，眼睛看着他，那样子就像人看着什么千金难买、寻了许久才寻到的宝物。「要我？那还用问！我*怎么会*不要呢，」说着把他拉进门，关上了门。
+「要你来着？」比尔应道，把他搂得紧紧的，眼睛看着他，那样子就像人看着什么千金难买、寻了许久才寻到的宝物。「要你来？那还用问！我*怎么会*不要呢，」说着把他拉进门，关上了门。
 
 「那我很高兴我来了，」迪基说。可在他心里，他并不高兴。他心里恋着那座可爱的宅子，那儿他是小主人，腿也不再瘸了。可在他的灵魂里，他是高兴的，因为灵魂比心大，懂得更大的事。如今迪基爱比尔，比从前更甚，因为他为比尔牺牲了自己的梦。这样，他也就得到了一点什么。因为爱人，是天底下最好的事——甚至比被爱还好。请你好好想一想这句话，看我说的对不对。
 

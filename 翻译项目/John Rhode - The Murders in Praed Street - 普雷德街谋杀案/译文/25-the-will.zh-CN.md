@@ -59,8 +59,6 @@ He flashed his lamp upon the features of the figure lying upon the floor. The Pr
 
 「那是莫兰德森医生。」他神色凝重地答道。
 
----
-
 ===Original===
 Dr. Priestley was removed to Westbourne Terrace, at his own urgent request, but it was a couple of days before his doctor would allow him to receive visitors. He was pretty badly shaken, and the poison which he had inhaled was having its usual after effects. But his brain was as active as ever, and he insisted that Hanslet, who had been waiting with what patience he could summon, should be admitted without further delay.
 
@@ -160,8 +158,6 @@ Hanslet smiled. “One of them is Elizabeth Cooper, his charwoman. The other is 
 「见证人是哪两位？」教授问。
 
 汉斯莱特笑了。「一位是伊丽莎白·库珀，替他打扫屋子的女工。另一位是塞缪尔·科珀多克；文件的落款日期，在那位不幸者死去之前一个星期。我想您会承认，这最后一笔，正见得黑水手手段的本色。」
-
----
 
 ===Original===
 A few weeks later, when the Professor had sufficiently recovered to resume his normal occupations, Mary the parlourmaid announced to him that a lady and gentleman wished to see him on business.

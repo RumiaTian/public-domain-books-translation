@@ -27,9 +27,6 @@ Roxhythe smiled.
 “说真的，陛下，您一直蒙在鼓里。如今是要让您知道了。”
 
 “那就快讲给我听！你是要把罗素和埃塞克斯给我除掉么？”
-
----
-
 ===Original===
 
 “Also Grey, and Sydney, and Hampden. And Ferguson.”
@@ -57,9 +54,6 @@ Charles looked at him anxiously.
 “蒙茅斯呢，大卫？”
 
 “他谋划在全国遍地举事，但凡提到行刺您的主意，他一概断然不听。”
-
----
-
 ===Original===
 
 The King started.
@@ -87,9 +81,6 @@ The King started.
 “其实并没有，陛下。不过把它装得像真的，便能让您的敌人自投罗网。”
 
 “明白说来，罗克斯海斯！凡是该知道的，都让我知道。”
-
----
-
 ===Original===
 
 “Very well, Sir.” Roxhythe moved to a chair. “Some time ago I came across one Keyling, a salter, and one who was embroiled in a certain quarrel with the Lord Mayor some while back. He goes in fear of his skin on account of it. He was also so unwise as to enter a plot ’gainst your life. He is a very thorough Whig, you see.”
@@ -109,9 +100,6 @@ The King started.
 “奥尔德门（Aldgate）有家酒馆，这几位先生时常在那里聚首，我便是那里的常客。我把他们一个个都盯得仔仔细细。余下的，是从伦姆西那里得来的。”
 
 “伦姆西是谁？”
-
----
-
 ===Original===
 
 “We shall come to him, Sir. Well, this Keyling is not too scrupulous, and not too loyal. A little bribery, and voilà! he was my man. He was more than ever my man when I hinted at the affair with the Lord Mayor. He turned informer to save himself. From him I gathered that there was a party of men engaged to dispose of Your Majesty and the Duke of York. A certain fellow, Rumbald, headed them. They planned to shoot you on your way from Newmarket. The appointed spot was Rye House, near Hoddesdon, which is where Rumbald lives. I counselled you to leave Newmarket two days before the appointed time, and the plot came to naught. But they continue to scheme, and this time they seek to kill you in London. They hold lengthy meetings at a certain Devil Tavern. They are joined by Rumsey and Ferguson, possibly Sydney.”
@@ -119,9 +107,6 @@ The King started.
 ===Chinese===
 
 “伦姆西嘛，陛下，回头就说到他。且说这个基林，不怎么讲操守，也不怎么讲忠心。稍稍使些银钱，*Voilà*——就是这样，他便成了我的人。待我点一点他跟市长大人的那桩公案，他更是死心塌地做我的人了。为了自保，他做了告密人。从他嘴里我得知，有一伙人受雇，要结果掉陛下与约克公爵的性命。领头的是个叫朗博尔德的家伙。他们打算在您从纽马克特回程的路上开枪打您。约定的地点是霍兹登附近的黑麦屋（Rye House），朗博尔德就住在那里。是我劝您提前两天离开纽马克特，那桩密谋才落了空。可他们仍在密议，这回要在伦敦下手杀您。他们常在一家叫魔鬼酒馆（Devil Tavern）的地方一聚就是几个钟头。入伙的还有伦姆西和弗格森，兴许还有西德尼。”
-
----
-
 ===Original===
 
 “You’re very cool!” said Charles, half-laughing.
@@ -141,9 +126,6 @@ The King started.
 “上帝的血！另一桩阴谋又是什么？”
 
 “就是我方才说的蒙茅斯举事。蒙茅斯手底下党羽甚众：罗素、埃塞克斯、阿姆斯特朗、格雷、西德尼、特伦查德，还有二十来号人。蒙茅斯、罗素和埃塞克斯无非想举兵逼您立蒙茅斯为储，可西德尼和弗格森却想置您于死地。必要的话，弗格森连蒙茅斯也照样杀。此人绝非善类。他们常在一家姓谢泼德（Shepherd）的宅子里集会。罗素勋爵去过多回，席间大谈逆谋。这一切我都是从伦姆西那里得来的——照他自己的说法，他如今是被我攥在钳子里了。”
-
----
-
 ===Original===
 
 Charles uncrossed his legs and sat upright.
@@ -167,9 +149,6 @@ The King leaned back again with a sigh of relief.
 “一个无足轻重的小人物，”他说。“蒙茅斯手底下的一个党羽。”
 
 国王如释重负地吁了口气，又靠回椅背。
-
----
-
 ===Original===
 
 “At last! Why have you him in a vice?”
@@ -189,9 +168,6 @@ The King leaned back again with a sigh of relief.
 “他会攀咬罗素？”
 
 “我要他攀咬谁，他就攀咬谁。”
-
----
-
 ===Original===
 
 Charles was openly admiring.
@@ -215,9 +191,6 @@ Charles was openly admiring.
 “还能一并甩脱那班一心要促成排斥案的人。这些人几时递他们的密告？”
 
 “要想把埃塞克斯也装进网里，还有一两处细枝末节须得查明。大约再有一个星期。”
-
----
-
 ===Original===
 
 “Meanwhile I shall be murdered,” said Charles cheerfully.
@@ -237,9 +210,6 @@ Charles was openly admiring.
 “这都因为蒙茅斯生就不是统御众人的材料。上阵冲锋倒还行，只是心志没有个定准。可惜。”
 
 “在这桩事上，陛下，倒是桩好事。”
-
----
-
 ===Original===
 
 Charles rested his head in his hand.
@@ -255,9 +225,6 @@ Charles rested his head in his hand.
 “但愿他没有这样跟我作对。这——伤人，大卫——虽说细想起来，是我自己纵容了他。那些名分我原就不该给他。这一来，倒把他脑壳里的念头养得高了。……他信你么？”
 
 “信得死心塌地。我给他出过些一眼便能看穿的浅主意，他便认定我是全心全意向着他。西德尼疑心我，格雷却替我说话，因为我特意句句附和他。伦姆西向众人担保我的忠诚。他们见约克公爵恨我入骨，便以为拿得住我。他们做梦也想不到，我办事单单只为您一人。”
-
----
-
 ===Original===
 
 “I see. Does it irk you, I wonder?”
@@ -281,9 +248,6 @@ Roxhythe’s eyes flashed suddenly.
 罗克斯海斯的双眼倏地一亮。
 
 “陛下，凡是关系您的，我决不心慈手软。”
-
----
-
 ===Original===
 
 And so, at last Roxhythe having all the threads at his fingertips, started to pull them, so that the Great Whig Plot fell in ruins about its makers. Roxhythe worked still in the shadows, and so deftly did he play his part that his name was never mentioned. One by one he set his hapless tools to do his bidding, secure in the knowledge that they dared not refuse. Keyling and Rumsey disclosed all that they knew, but they were carefully coached by Roxhythe, and on every occasion they denied that Monmouth had ever countenanced the idea of assassinating the King or the Duke. Very skilfully was the betrayal done, bit by bit, till at last the network of information was complete, woven together by a master-hand.
@@ -291,9 +255,6 @@ And so, at last Roxhythe having all the threads at his fingertips, started to pu
 ===Chinese===
 
 就这样，罗克斯海斯终把千头万绪尽数攥于指掌，开始一根根收线，辉格党大阴谋便在炮制它的人们中间土崩瓦解。罗克斯海斯依旧在暗处行事，这一手演得娴熟至极，以致始终无人提起他的名字。他把那班倒霉的工具一个个差遣开去为他的意旨奔走，深知他们断不敢违拗。基林和伦姆西把所知的一切和盘托出，但两人都经罗克斯海斯细细调教，每一回都矢口否认蒙茅斯曾有半分容许行刺国王或公爵的意思。这桩出卖做得极为高明，一星半点，逐次进行，直到最后，一张密报之网经一双妙手织得经纬完密。
-
----
-
 ===Original===
 
 Proclamation was issued, ordering the arrest of Monmouth and his chief followers: Grey, Russell, Ferguson and others. My lord’s work was well done, and so thoroughly that no loophole was left through which the incriminated men, save Monmouth, might creep. All that Roxhythe had striven for since first he joined Shaftesbury and Holles was accomplished. It had entailed endless toil, constant alertness of brain and unfailing perseverance. And now it was finished, the task that had been so colossal, and which, to any other man, would have seemed impossible. Step by step my lord had entered into almost every plot for over a year, and had gradually drawn those implicated into a cunning net whose strings were held by a relentless, merciless hand. My lord’s quick brain was moving all the time, linking each tiny plot into one whole, leading on the men he was tricking, until, by their actions, they gave him damning evidence against themselves. Not until the evidence was complete did he draw the strings tight. To act too early would have meant failure, to act too late might have meant disaster. Coolly Roxhythe awaited the right moment, never losing patience, never relaxing his vigilance. The moment had come, and at last his task was over. The King’s enemies were smashed, and the King sat firm upon his throne. Only one thing remained to be done. Because Charles wished it, Monmouth must be saved.
@@ -301,9 +262,6 @@ Proclamation was issued, ordering the arrest of Monmouth and his chief followers
 ===Chinese===
 
 缉拿蒙茅斯及其主要党羽的告示业已颁下：格雷、罗素、弗格森等一干人。爵爷的差事办得漂亮，而且办得滴水不漏，除蒙茅斯之外，被控诸人竟寻不出一丝空子可钻。自打投效沙夫茨伯里和霍利斯以来，罗克斯海斯殚精竭虑所求的一切，至此悉数功成。其间费尽了无穷的劳作、脑中片刻不懈的警醒与始终不堕的坚忍。如今大功告成——这桩浩大的工程，换作旁人，只怕早已视作绝无可能。一年有余，爵爷一步步混入了几乎每一桩密谋，把牵连其中的人渐次引入一张巧网，网绳攥在一只冷酷无情、不肯宽贷的手里。爵爷那颗捷敏的头脑无时无刻不在运转，将一桩桩小小密谋串联为一，牵引着他所愚弄的人们，直到他们亲自动手，交出足以致自身死命的铁证。铁证齐备，他才收紧网绳。动得过早便是功败垂成，动得过迟又恐酿成大祸。罗克斯海斯冷冷守候时机，耐心从不稍减，警觉从不稍弛。时机既至，差事终于完毕。国王的敌人被打得粉碎，国王安稳端坐于王座之上。只剩一件事待办。只因查理心愿如此，蒙茅斯便非救不可。
-
----
-
 ===Original===
 
 Thus it was that my Lord Roxhythe went to wait upon His Grace of Monmouth.
@@ -331,9 +289,6 @@ Roxhythe looked at him thoughtfully.
 “我该怎么办？”蒙茅斯接着说。“国王疑心你么？”
 
 “不，”罗克斯海斯含笑说。“他没有。”
-
----
-
 ===Original===
 
 Lord Grey had entered the room. He spoke now with suppressed fury.
@@ -361,9 +316,6 @@ My lord ate a comfit.
 爵爷拈起一粒蜜饯吃了。
 
 “我当场就能宰了你，你这撒谎的魔鬼！”格雷说。
-
----
-
 ===Original===
 
 “No, you could not,” replied his lordship tranquilly.
@@ -384,16 +336,13 @@ Roxhythe shut his comfit-box.
 
 “罗克斯海斯，罗克斯海斯，这不是真的！上帝啊，你不至于出卖我的！”
 
-“他是不会么，大人？您忘了西德尼的警告了？唉，怪我当初没把它们当回事！伦姆西做了告密人，可伦姆西背后又是谁？是谁唆使他，把真话假话掺和得这般精心诱人？他那颗脑袋可想不出这个，我知道！”
+“他是不会么，大人？您忘了西德尼的警告了？唉，怪我当初没把它们当回事！伦姆西做了告密人，可伦姆西背后又是谁？是谁唆使他，把真话假话掺和得这般精巧？他那颗脑袋可想不出这个，我知道！”
 
 蒙茅斯死死攀住桌沿。
 
 “罗克斯海斯，说话呀！”他几乎要落泪了。
 
 罗克斯海斯合上了蜜饯盒。
-
----
-
 ===Original===
 
 “Gently, sir. Do not agitate yourself. Lord Grey, either leave the room or behave sanely.”
@@ -421,9 +370,6 @@ Monmouth caught at Grey’s arm.
 蒙茅斯一把抓住格雷的胳膊。
 
 “蠢货，蠢货！你若杀了罗克斯海斯，我们定然完蛋！把剑收起来！我命令你！”
-
----
-
 ===Original===
 
 Reluctantly Grey obeyed. Monmouth sat down limply.
@@ -451,9 +397,6 @@ Reluctantly Grey obeyed. Monmouth sat down limply.
 “那你们可真蠢得可以。你们指望着我对约克公爵的嫌恶，却忘了我对国王的一腔忠爱。”
 
 “哦，我的上帝！”蒙茅斯哽咽道。“你怎么下得了手？你把我毁了！”
-
----
-
 ===Original===
 
 Roxhythe’s smile was sarcastic.
@@ -481,9 +424,6 @@ Grey watched the smile come again, sick at heart.
 “我说，别想给自己开脱！”
 
 格雷眼看着那笑意又浮了上来，心中作呕。
-
----
-
 ===Original===
 
 “I most certainly shall not excuse myself,” said my lord haughtily. “Had it been necessary I would have ruined Your Grace. As it is I have saved you. It was not my deliberate intention.”
@@ -511,9 +451,6 @@ Grey watched the smile come again, sick at heart.
 “断然不会。这正是我今天登门寻您的缘故。只因纵然您行止如斯，陛下对您仍怀着一腔深挚的爱护，我便须助您避开国法的追究。”
 
 “别信他，大人！”格雷厉声道。
-
----
-
 ===Original===
 
 “I shall not. I’ll listen to no more of his advice!”
@@ -537,9 +474,6 @@ Up started Monmouth.
 蒙茅斯一跃而起。
 
 “不，不！回来，罗克斯海斯！回来！我究竟该做什么？”
-
----
-
 ===Original===
 
 “Highness, pray do not﻿—”
@@ -563,9 +497,6 @@ Up started Monmouth.
 “你这遭瘟的！这我难道不知道么？”
 
 “——发出，缉拿于您。所以我劝您先躲藏起来，莫在伦敦。等这场风浪平息，便向陛下自首归案，哀恳他的开恩。”
-
----
-
 ===Original===
 
 “I shall surrender myself now! at once!”
@@ -589,9 +520,6 @@ Monmouth stood irresolute.
 “我怎么知道你不是存心把我毁个彻底？我——”
 
 “您自然不知道。不过格雷勋爵会告诉您，我这一席话，凭的是我一贯的清明见识。”
-
----
-
 ===Original===
 
 Monmouth looked helplessly at Grey who shrugged.
@@ -611,9 +539,6 @@ Roxhythe looked at his hands.
 罗克斯海斯垂目看着自己的双手。
 
 “我只好答一声‘不是’，”他回道。
-
----
-
 ===Original===
 
 “That is a curious way of saying it! Are you﻿—bidden to﻿—say no?”

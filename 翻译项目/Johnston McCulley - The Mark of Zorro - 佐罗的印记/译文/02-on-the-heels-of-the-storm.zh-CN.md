@@ -148,7 +148,7 @@ The landlord quickly filled the mugs. Don Diego sipped at his wine slowly, as a 
 
 「我护送您平安冒雨回家！」冈萨雷斯中士嚷道，因为他心里十分清楚，唐·迭戈家中藏着上好的陈年佳酿。
 
-「你就乖乖守在这呼呼作响的炉火前！」唐·迭戈斩钉截铁地对他说。「横穿一个广场，还用不着要塞（presidio）派兵护送。我要同我的秘书对账，对完说不定还回答栈来。要那罐蜂蜜，就是为了我们边理账边吃。」
+「你就乖乖守在这呼呼作响的炉火前！」唐·迭戈斩钉截铁地对他说。「横穿一个广场，还用不着要塞（presidio）派兵护送。我要同我的秘书对账，对完说不定还回客栈来。要那罐蜂蜜，就是为了我们边理账边吃。」
 
 ===Original===
 “Ha! And why did you not send that secretary of yours for the honey, caballero? Why be wealthy and have servants, if a man cannot send them on errands on such a stormy night?”

@@ -269,7 +269,7 @@ He woke to find an unpleasant warmth below his nose and to hear a cackle as of a
 The shock thoroughly awakened him. As he sprang to his feet he saw a knot of flushed giggling faces. One of the group had been holding a red-hot poker to his face, while another had drawn away the chair from beneath him.
 
 ===Chinese===
-「那儿炉火旺，眼下作伴的不过五六个客人。老爷先去暖暖身，等您脚还暖过来，晚饭就得齐了。一盘雏鸡烩蛋、羊排、一只上等火腿、一块好牛肉，还有顶好的双重格洛斯特（double Gloucester）干酪。您说这成不成？喝的呢，来一碗老板娘的加香十月酿，再配一瓶陈年波特酒佐干酪。」
+「那儿炉火旺，眼下作伴的不过五六个客人。老爷先去暖暖身，等您脚还没暖过来，晚饭就齐了。一盘雏鸡烩蛋、羊排、一只上等火腿、一块好牛肉，还有顶好的双重格洛斯特（double Gloucester）干酪。您说这成不成？喝的呢，来一碗老板娘的加香十月酿，再配一瓶陈年波特酒佐干酪。」
 
 阿拉斯泰尔饿得可以，照单全收；又乏又冷，正巴不得有一炉熊熊的厨房旺火。这间阔大幽暗的屋子里，椽子上挂满火腿，墙上的铜暖床盘熠熠生光，眼下只有寥寥几个酒客，因为外头的热闹还正浓着。店主言而有信，不到半个钟头，旅人已在那张厚重的长案前坐下来，用一顿丰盛至极的晚餐。老板娘的加香十月酿清醇而后劲绵长；随后的波特酒——店主自家也蹭了两杯——更是慷慨的陈年佳酿。年轻人末了把椅子从桌边拖到炉边，向火光伸直了两腿，肚里充实，浑身舒坦，心里安恬，只是有点迷糊。……不多时，柴火上跳跃的火苗幻出种种奇形；角落里人语的嗡嗡变成拍岸的浪涛：他看见沙滩上的一堆篝火，火后是黑黢黢的群山，还听见族人们柔软的盖尔语。……他的头垂到胸前，沉沉睡熟了。
 
@@ -333,7 +333,7 @@ But it was not told, for the leader of the hobbledehoys, the fellow with the mas
 “Gentlefolk all, there are vipers among us tonight. This man who calls himself a duke’s agent, and the hedge schoolmaster at his elbow. They are naught but lousy Jacobites and ’tis our business as good Englishmen to strip and search them.”
 
 ===Chinese===
-他把肘边那位高人忘在了脑后。猛一回头，正撞上查斯特科特（Chastlecote）那位家庭教师的古怪身影——他正在大桌旁吃完一顿面包就奶酪的简朴晚饭。此人的衣衫比先前更加寒酸，面容身形却比在科恩伯里那时健旺了。他脸颊上添了一层风吹日晒的薄色，脖颈不那么松垂了，身架子也端方了许多。阿拉斯泰尔一转身，他也跟着旋过身来，左手在膝盖上敲着一串急促的点子。他一眼睛都是按捺不住的心腹话。
+他把肘边那位高人忘在了脑后。猛一回头，正撞上查斯特科特（Chastlecote）那位家庭教师的古怪身影——他正在大桌旁吃完一顿面包就奶酪的简朴晚饭。此人的衣衫比先前更加寒酸，面容身形却比在科恩伯里那时健旺了。他脸颊上添了一层风吹日晒的薄色，脖颈不那么松垂了，身架子也端方了许多。阿拉斯泰尔一转身，他也跟着旋过身来，左手在膝盖上敲着一串急促的点子。他一双眼睛都是按捺不住的心腹话。
 
 「我们又见面了，」他悄声道。「自分别那天起，我就预感到必有此遇。我有许多话，只说与您一人听。」
 

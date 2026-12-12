@@ -1,4 +1,4 @@
-## XXXI The Honourable Robin Tremaine / XXXI 尊贵的罗宾·特雷梅因
+## XXXI The Honourable Robin Tremaine / XXXI 尊敬的罗宾·特雷梅因
 
 ===Original===
 People flocked to offer their congratulations to my Lord Barham, and to tell him how delighted they were that his claim﻿—which they had always felt to be true﻿—had been successfully proved. He received these visitors with his usual smile, and deprecated the suggestion that he had made a most handsome settlement on his cousin Rensley. How this news got about no one knew, for certainly Rensley said nothing about it. Rensley went abroad almost immediately, for his health. He cherished no kind feelings whatsoever towards my lord: he even talked wildly of bringing an action against him. Mr. Clapperly dissuaded him from so foolish a proceeding, and ventured to say that my lord had behaved towards the usurper with positive magnificence.
@@ -26,9 +26,10 @@ If he had been sought out before he was now inundated with invitations from all 
 It was not many days before a post-chaise, piled high with baggage, came to the house in Grosvenor Square, and drew up before the door. A slight young gentleman sprang out, followed by a French valet. One of my lord’s servants opened the door to this young gentleman, and inquired politely who he might be. The young gentleman said briskly: “My name’s Tremaine. I must suppose I am expected.”
 
 ===Chinese===
+
 过了些时日，勋爵大人接收了格罗夫纳广场（Grosvenor Square）的宅邸，又下乡去巴勒姆小住一两日，知会那边的仆人，说他随后要携宾客前来。他向朋友们宣布，自己只等一双儿女到京，便要摆足仪仗，进宫朝觐。
 
-从前还不过有人登门求见，如今四面八方的请帖已把他淹没。他没有一个晚上是独自消磨的：要么出门赴会，要么在自家宅子里开精选的小牌局。一大帮做母亲的明目张胆地巴结他，一心指望他儿子的到来；德弗罗先生（Mr. Devereux）告诉他的朋友贝尔福特（Belfort），既然他那位姑母方方面面都显出长命百岁的势头，他很有心去向尊贵的普鲁登丝·特雷梅因（the Honourable Prudence Tremaine）碰碰运气。查尔斯·贝尔福特则断言，她保准是个斜眼，再不然就是一张出过天花的麻脸。他说，除了莱蒂·格雷森（Letty Grayson），天下的女继承人没一个生得好看。彼得·梅里奥特（Peter Merriot）的弃他而去，叫贝尔福特先生懊恼不已，至今开口闭口还是这一桩。他说，巴勒姆勋爵的儿女，他毫无兴趣。
+从前还不过有人登门求见，如今四面八方的请帖已把他淹没。他没有一个晚上是独自消磨的：要么出门赴会，要么在自家宅子里开精选的小牌局。一大帮做母亲的明目张胆地巴结他，一心指望他儿子的到来；德弗罗先生（Mr. Devereux）告诉他的朋友贝尔福特（Belfort），既然他那位姑母方方面面都显出长命百岁的势头，他很有心去向尊敬的普鲁登丝·特雷梅因（the Honourable Prudence Tremaine）碰碰运气。查尔斯·贝尔福特则断言，她保准是个斜眼，再不然就是一张出过天花的麻脸。他说，除了莱蒂·格雷森（Letty Grayson），天下的女继承人没一个生得好看。彼得·梅里奥特（Peter Merriot）的弃他而去，叫贝尔福特先生懊恼不已，至今开口闭口还是这一桩。他说，巴勒姆勋爵的儿女，他毫无兴趣。
 
 没过几天，一辆驿车堆着高高的行李，来到格罗夫纳广场的宅邸，在门前停稳。一位清瘦的年轻绅士跳下车来，身后跟着一名法国贴身男仆。勋爵大人的一名仆人替这位年轻绅士开了门，客客气气地请教他尊姓大名。年轻绅士脆生生地答道：「我姓特雷梅因。想必府上是在等我吧。」
 
@@ -390,6 +391,7 @@ He shook his head; he was no longer smiling.
 Letty was staring at him in amazement. “It was not fair!” she said. “You might have told me!”
 
 ===Chinese===
+
 「我就是凯特·梅里奥特。」罗宾说，随即静候着，目光落在她脸上。
 
 莱蒂此刻的脸色，白得同方才的红润恰成一对。「你——你？女的？你原来是在演——可这不可能！凯特分明是个女的呀！」
@@ -398,7 +400,7 @@ Letty was staring at him in amazement. “It was not fair!” she said. “You m
 
 「哦！」莱蒂叫道。「哦，我从前必定说过不知多少话——」她难过地说不下去了。
 
-「我以名誉为誓，你对凯特说过的话，没有一句是你不会对一个男人才说的！」他赶忙道。
+「我以名誉为誓，你对凯特说过的话，没有一句是不能对男人说的！」他赶忙道。
 
 莱蒂惊愕地瞪着他。「这不公平！」她说。「你本可以告诉我的！」
 

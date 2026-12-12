@@ -58,13 +58,15 @@ Vera rose as if to go, but Ravenspur stretched out a hand and detained her. Ther
 “Yes, where the man is concerned,” the Countess said coldly. “Let us hope in this case the same remark will apply to the woman﻿—that is, if you are prepared to admit that I *am* a woman.”
 
 ===Chinese===
-“是啊，轮到男人的时候总有两面，”伯爵夫人冷冷地说，“但愿这件事上，这话对女人也同样适用——也就是说，只要您肯承认我*确实*是个女人。”
+
+“是啊，轮到男人的时候总有两面，”伯爵夫人冷冷地说，“但愿这件事上，这话对女人也同样适用——也就是说，只要您肯承认我确实是个女人。”
 
 ===Original===
 Ravenspur murmured something in reply. It seemed to him only right that mother and daughter should be alone. And, besides, he wanted to think the situation over. He had formed his own opinion of the Countess. He had implicitly believed all that his late friend Flavio had told him about his wife. He had anticipated something quite different to this. The woman was cold and self-contained and haughty, and yet Ravenspur could see nothing in her face to which he could take exception. Flavio had spoken of her as a fiend, a creature who had no title to the name of woman. His pictures had been glowing and full of colour. And now, before a word had been spoken, Ravenspur began to have his doubts. And how like the Countess was to Mrs. Delahay. As Ravenspur paced up and down the lawn, he began to see a little light in dark places. He was still turning the matter over in his mind when Walter and Venables came out of the house.
 
 ===Chinese===
-拉文斯珀低声含糊地应了一句。在他看来，母女俩正该单独待在一起。再说，他也想把这局面好好掂量掂量。他对伯爵夫人自有自己的一套看法。他已故的朋友弗拉维奥生前对他讲过自己妻子的种种，他向来是深信不疑的。他原本料想的完全是另一副光景。这女人冷漠、矜持、傲慢，然而拉文斯珀在她脸上竟找不出一丝可供指摘之处。弗拉维奥说起她来，简直是个恶魔，一个压根儿不配冠以「女人」之名的东西。他的那番描绘浓墨重彩、有声有色。而如今，还没等对方开口说上一句话，拉文斯珀心里已开始犯起嘀咕。再者，这位伯爵夫人同德拉海夫人长得多像啊。拉文斯珀在草坪上来回踱着步子，开始从一片黑暗中窥见些许微光。他还在心里翻来覆去琢磨这件事，沃尔特和维纳布斯就从屋里走了出来。
+
+拉文斯珀低声含糊地应了一句。在他看来，母女俩正该单独待在一起。再说，他也想把这局面好好掂量掂量。他对伯爵夫人自有自己的一套看法。他已故的朋友弗拉维奥生前对他讲过自己妻子的种种，他向来是深信不疑的。他原本料想的完全是另一副光景。这女人冷漠、矜持、傲慢，然而拉文斯珀在她脸上竟找不出一丝可供指摘之处。弗拉维奥说起她来，简直是个恶魔，一个压根儿不配冠以“女人”之名的东西。他的那番描绘浓墨重彩、有声有色。而如今，还没等对方开口说上一句话，拉文斯珀心里已开始犯起嘀咕。再者，这位伯爵夫人同德拉海夫人长得多像啊。拉文斯珀在草坪上来回踱着步子，开始从一片黑暗中窥见些许微光。他还在心里翻来覆去琢磨这件事，沃尔特和维纳布斯就从屋里走了出来。
 
 ===Original===
 “Where are you going now?” Ravenspur asked. “What is that thing that you have in your hand?”

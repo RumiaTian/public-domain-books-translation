@@ -26,6 +26,7 @@ Sheridan turned upon him, uttering a sound like a howl. “For God’s sake, sin
 “You were sittin’ up there tellin’ me I got ‘hysterical’﻿—‘hysterical,’ oh Lord! You sat up there and told me I got ‘hysterical’ over nothin’! You sat up there tellin’ me I didn’t have as heavy burdens as many another man you knew. I just want you to hear *this*. Now listen!” He swung toward the quiet figure waiting in the doorway. “Bibbs, will you come downtown with me Monday morning and let me start you with two vice-presidencies, a directorship, stock, and salaries? I ask you.”
 
 ===Chinese===
+
 “*瞧*，咱们家的小太阳来了！”比布斯一露面他就嚷道。“*瞧*，这一家的指望——我一辈子的骄傲和欢喜！我要——”
 
 “把你手放回吊带里去，”格尼厉声说。
@@ -34,7 +35,7 @@ Sheridan turned upon him, uttering a sound like a howl. “For God’s sake, sin
 
 “唉，说点儿正经的吧，”医生说着，故意打了个哈欠。“你要比布斯说什么呢？”
 
-“你坐在楼上对我讲，说我‘歇斯底里’了——歇斯底里，老天爷！你坐在楼上对我讲，说我是为着一点儿小事就‘歇斯底里’了！你坐在楼上对我讲，说我挑的担子，没有你认得的好些别的男人挑的重。我就是要你听听*这个*。现在你听着！”他猛地转向在门口等候的那个安静的身影。“比布斯，礼拜一早上，你肯不肯跟我下市区去，让我给你起个头：两个副总裁的位子、一个董事的席位、股票，还有薪水？我问你。”
+“你端坐在那儿对我讲，说我‘歇斯底里’了——歇斯底里，老天爷！你端坐在那儿对我讲，说我是为着一点儿小事就‘歇斯底里’了！你端坐在那儿对我讲，说我挑的担子，没有你认得的好些别的男人挑的重。我就是要你听听*这个*。现在你听着！”他猛地转向在门口等候的那个安静的身影。“比布斯，礼拜一早上，你肯不肯跟我下市区去，让我给你起个头：两个副总裁的位子、一个董事的席位、股票，还有薪水？我问你。”
 
 ===Original===
 “No, father,” said Bibbs, gently.

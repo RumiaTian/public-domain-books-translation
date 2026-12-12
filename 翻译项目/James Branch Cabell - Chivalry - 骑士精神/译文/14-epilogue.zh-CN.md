@@ -22,13 +22,13 @@ But, if by any miracle that glorious, strong fortress of the weak consider it ad
 
 勇敢地出发吧，我的小书，去到那位最显赫的夫人面前——正是她命我编纂了你。在她的审判前俯首。若她的判决是火刑，我劝你不必为那不可避免之事悲伤。
 
-然而，倘若奇迹发生，那弱者之光荣而坚固的堡垒认为将你留存不焚更为妥当，那就去吧，我的小书，去到每一个愿意购买你的人身边，在这些极度轻信的人中间度过你短短的时辰；然后在注定的时节消亡并被遗忘。如此你便可与那些更伟大的作品共享命运，与希腊剧作家米南德（Menander）那些著名的喜剧、与萨福（Sappho）所有凄婉的歌谣合为一体。*Et quid Pandoniae*——小书啊，我命你以此敷贴你那更应得的遗忘——*quid Pandoniae restat nisi nomen Athenae*（潘多尼亚还剩下什么，除了雅典之名）？
+然而，倘若奇迹发生，那弱者之光荣而坚固的堡垒认为将你留存不焚更为妥当，那就去吧，我的小书，去到每一个愿意购买你的人身边，在这些极度轻信的人中间度过你短短的时光；然后在注定的时节消亡并被遗忘。如此你便可与那些更伟大的作品共享命运，与希腊剧作家米南德（Menander）那些著名的喜剧、与萨福（Sappho）所有凄婉的歌谣合为一体。*Et quid Pandoniae*——小书啊，我命你以此敷贴你那更应得的遗忘——*quid Pandoniae restat nisi nomen Athenae*（潘多尼亚还剩下什么，除了雅典之名）？
 
 ===Original===
 Yet even in your brief existence you may chance to meet with those who will affirm that the stories you narrate are not true and protest assertions which are only fables. To these you will reply that I, your maker, was in my youth the quite unworthy servant of the most high and noble lady, Dame Jehane, and in this period, at and about her house of Havering-Bower, conversed in my own person with Dame Katharine, then happily remarried to a private gentleman of Wales; and so obtained the matter of the ninth story and of the tenth authentically. You will say also that Messire de Montbrison afforded me the main matter of the sixth and seventh stories, and many of the songs which this book contains; and that, moreover, I once journeyed to Caer Idion and talked for some two hours with Richard Holland (whom I found a very old and garrulous and cheery person), and got of him the matter of the eighth tale in this dizain, together with much information as concerns the sixth and the seventh. And you will add that the matter of the fourth and fifth tales was in every detail related to me by my most illustrious mistress, Madame Isabella of Portugal, who had this information from her mother, an equally veracious and immaculate lady, and one that was in youth Dame Philippa's most dear associate. For the rest you must admit, unwillingly, the first three stories in this book to be a thought less solidly confirmed; although (as you will say) even in these histories I have not ever deviated from what was at odd times narrated to me by the aforementioned persons, and have always endeavored honestly to piece together that which they told me.
 
 ===Chinese===
-然而即便在你短暂的存在中，你或许会遇见那些声称你所叙述的故事不真实、抗议那些不过是寓言之说的人。对这些人你将如此回应：我，你的制造者，在年轻时曾是最高贵的珍夫人（Dame Jehane）——一位极其尊崇而高尚的女士——的卑微仆从，在那段时期，在她的哈弗林-鲍尔（Havering-Bower）庄园内外，我曾亲自与凯瑟琳夫人（Dame Katharine）交谈——她当时已幸福地改嫁给一位威尔士的乡绅——由此如实获得了第九则与第十则故事的素材。你还将说道，蒙布里松阁下（Messire de Montbrison）向我提供了第六则与第七则故事的主要素材，以及本书所收的许多歌谣；而且，我曾前往卡尔·伊迪恩（Caer Idion），与理查·霍兰（Richard Holland）——我发现他是一位极为年迈、健谈而快活的人——交谈了约两个小时，从他那里获得了本韵集中第八则故事的素材，以及大量关于第六则与第七则故事的信息。你还将补充道，第四则与第五则故事的每一个细节均由我最显赫的女主人葡萄牙的伊莎贝拉夫人（Madame Isabella of Portugal）亲口讲述给我，她从她的母亲——一位同样诚实而纯洁的女士，年轻时是菲莉帕夫人（Dame Philippa）最亲密的伴侣——那里获得了这些信息。至于其余的，你必须不情愿地承认，本书前三则故事的依据稍欠扎实；尽管（正如你所言）即便在这些历史中，我也从未偏离前述诸人不时向我叙述的内容，始终诚实地努力将他们告诉我的东西拼合在一起。
+然而即便在你短暂的存在中，你或许会遇见那些声称你所叙述的故事不真实、抗议那些不过是寓言之说的人。对这些人你将如此回应：我，你的制造者，在年轻时曾是最高贵的珍娜夫人（Dame Jehane）——一位极其尊崇而高尚的女士——的卑微仆从，在那段时期，在她的哈弗林-鲍尔（Havering-Bower）庄园内外，我曾亲自与凯瑟琳夫人（Dame Katharine）交谈——她当时已幸福地改嫁给一位威尔士的乡绅——由此如实获得了第九则与第十则故事的素材。你还将说道，蒙布里松阁下（Messire de Montbrison）向我提供了第六则与第七则故事的主要素材，以及本书所收的许多歌谣；而且，我曾前往凯尔·伊迪恩（Caer Idion），与理查·霍兰（Richard Holland）——我发现他是一位极为年迈、健谈而快活的人——交谈了约两个小时，从他那里获得了本韵集中第八则故事的素材，以及大量关于第六则与第七则故事的信息。你还将补充道，第四则与第五则故事的每一个细节均由我最显赫的女主人葡萄牙的伊莎贝拉夫人（Madame Isabella of Portugal）亲口讲述给我，她从她的母亲——一位同样诚实而纯洁的女士，年轻时是菲利帕夫人（Dame Philippa）最亲密的伴侣——那里获得了这些信息。至于其余的，你必须不情愿地承认，本书前三则故事的依据稍欠扎实；尽管（正如你所言）即便在这些历史中，我也从未偏离前述诸人不时向我叙述的内容，始终诚实地努力将他们告诉我的东西拼合在一起。
 
 ===Original===
 I have pieced together these tales about the women who intermarried, not very enviably, with the demon-tainted blood of Edward Longshanks, because it seems to me that these tales, when they are rightly considered, compose the initial portion of a troubling history. Whether (as some declare) the taint came from Manuel of Poictesme, or whether (as yet others say) this poison was inherited from the demon wife whom Foulques Plantagenet fetched out of hell, the blood in these men was not all human. These men might not tread equally with human beings: their wives suffered therefor, just as they that had inherited this blood suffered therefor, and all England suffered therefor. And the upshot of it I have narrated elsewhere, in the book called and entitled *The Red Cuckold*, which composes the final portion of this history, and tells of the last spilling and of the extinction of this blood.
@@ -110,7 +110,7 @@ And counts all else impertinence!
 
 我写的书便是我本想写成的那本，
 
-因此无法公正地评判你。
+只因那幻影而无法评判你。
 
 但请宽恕我若将你造得太拙劣，
 
@@ -151,5 +151,3 @@ And counts all else impertinence!
 日复一日做着他选择的活计，
 
 视余者皆为无关紧要之事！
-
-Explicit Decas Reginarum / 《十女王集》终

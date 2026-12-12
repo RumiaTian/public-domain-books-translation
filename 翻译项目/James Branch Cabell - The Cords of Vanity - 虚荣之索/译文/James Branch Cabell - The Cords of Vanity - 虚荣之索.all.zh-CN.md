@@ -12,7 +12,7 @@ Plus sapit vulgus, quia tantum, quantum opus est, sapit.
 ===Chinese===
 献给
 
-		**加布里埃尔·布鲁克·蒙丘尔（Gabrielle Brooke Moncure）**
+加布里埃尔·布鲁克·蒙丘尔（Gabrielle Brooke Moncure）
 
 庸众反而更有智慧，因为他只懂得需要懂得的那么多。（Plus sapit vulgus, quia tantum, quantum opus est, sapit.）
 
@@ -105,7 +105,7 @@ Which Deals with the Essentials / 略论几桩根本之事
 
 ## I / 一
 
-Writing / 写作
+### Writing / 写作
 
 ===Original===
 It appeared to me that my circumstances clamored for betterment, because never in my life have I been able to endure the contact of unhappiness. And my mother was always crying now, over (though I did not know it) the luckiest chance which had ever befallen her; and that made me cry too, without understanding exactly why.
@@ -179,7 +179,7 @@ Today, though, while acutely conscious of that awful inspection, and painstaking
 
 ## II / 二
 
-Reading / 阅读
+### Reading / 阅读
 
 ===Original===
 I lay flat upon my stomach, having found that posture most conformable to the practice of reading, and I considered the cover of this slim, green book; the name of John Charteris, stamped thereon in fat-bellied letters of gold, meant less to me than it was destined to signify thereafter.
@@ -379,7 +379,7 @@ That in our Garden nod and say,
 
 ## III / 三
 
-Arithmetic / 算术
+### Arithmetic / 算术
 
 ===Original===
 In such disconnected fashion, as hereafter, I record the moments of my life which I most vividly remember. For it is possible only in the last paragraphs of a book, and for a book’s people only, to look back upon an ordered and proportionate progression to what one has become; in life the thing arrives with scantier dignity; and one appears, in retrospection, less to have marched toward any goal than always to have jumped and scrambled from one stepping-stone to another because, however momentarily, “just this or that poor impulse seemed the sole work of a lifetime.”
@@ -424,7 +424,7 @@ As for myself, I was nine days younger than Stella, and so I was at this time ve
 ===Chinese===
 我初识斯特拉（Stella）时，她离满十五岁还差一个月——对女人来说，那是个不讨人喜欢的年纪。她那时周身的棱角多得惊人，而对于如何打理自己的手和脚，也只有十分模糊的概念。于是那双手脚总是出其不意地在料想不到的地方冒出来，以其体积和数量叫它们的主人大吃一惊。是啊，她那时是彻头彻尾、无可救药的十五岁；她惯于没来由地发笑，神经质地，近乎马嘶一般；与人交谈的时候，她每分钟要把裙子抚平六次。
 
-每当我想起罗瑟琳（Rosalind）——“被放逐的公爵的女儿”——还有斯特拉、特洛伊的海伦，以及历史上所有别的著名美人，都曾在各自的某段时期是那副模样，总不免觉得难以置信，而且透着古怪。
+每当我想起罗瑟琳（Rosalind）——「被放逐的公爵的女儿」——还有斯特拉、特洛伊的海伦，以及历史上所有别的著名美人，都曾在各自的某段时期是那副模样，总不免觉得难以置信，而且透着古怪。
 
 至于我自己，我比斯特拉小九天，因此在当时算得上非常老成——比日后任何人被准许活到的岁数都老成得多。我对那蓄势待发的小胡子怀抱着最乐观的想头，还惯于背着人拿修甲剪去鼓励它。我仍旧持有一种见解，认为女孩子总的说来是多余累赘的家伙，但已开始领悟到把这见解藏起来的明智，哪怕是同最贴心的密友私下交谈也不例外——在我们兴高采烈地交换种种异端邪说的时候，谈到动物界的这一特定分支总是轻轻带过，而且——我如今疑心——还带着几分扭捏。
 
@@ -438,7 +438,7 @@ Stella has since sworn the girls liked it. I suspect in this statement a certain
 We danced together, Stella and I, to the strains of the last Sousa two-step (it was the “Washington Post”), and we conversed, meanwhile, with careful disregard of the amenities of life, since each feared lest the other might suspect in some common courtesy an attempt at﻿—there is really no other word﻿—spooning. And spooning was absurd.
 
 ===Chinese===
-这一切都发生在一家避暑胜地，那地方名叫“绿铁泉”（Green Chalybeate）。一到晚上，斯特拉和我，还有其他同龄的孩子，便怀着宗教般的准时去赴旅馆的舞会，因为好心的长辈们一口咬定这些舞会让我们快活，而去的麻烦总比争辩的麻烦小。至少，男孩子们是这么觉得的。
+这一切都发生在一家避暑胜地，那地方名叫「绿铁泉」（Green Chalybeate）。一到晚上，斯特拉和我，还有其他同龄的孩子，便怀着宗教般的准时去赴旅馆的舞会，因为好心的长辈们一口咬定这些舞会让我们快活，而去的麻烦总比争辩的麻烦小。至少，男孩子们是这么觉得的。
 
 斯特拉后来赌咒发誓，说女孩子们是喜欢的。我疑心这话在对真相的供奉上未免有些吝啬。她们咯咯笑得太勤，而且从来没有彻底摆脱那萦绕于心、有涉裙裾的隐忧。
 
@@ -472,11 +472,11 @@ For the trees, mostly maples of slight stature, clustered thickly about the hote
 Taking it all in all, we had blundered upon a very beautiful place. And there we sat for a while and talked in an aimless fashion. We did not know quite how one ought to “sit out” a dance, you conceive.﻿ ﻿…
 
 ===Chinese===
-那是一个甜香与异光构成的世界，淹没在一片温厚的寂静里；说也奇怪，那寂静又是由许多细碎的低语、悸动和稀薄的回声汇成的。夜是暖的，天空澄澈至极。倘若这个比方不算明显荒唐，我愿把记忆中那片天空的浅淡颜色，比作逆着绒毛蹭过的蓝丝绒。群星就在它的光辉里沐浴，又大又亮，亲近可掬，却略带晕影，像隔着磨砂玻璃望见的店灯；月亮浮在其上，鲜明洁净，宛如一枚新铸的钱币。这是仲夏的满月，庄重而辉煌，令人不能不移开又移回目光；它的盾面上隐约有痕，仿佛哪个泰坦巨人曾对着它冰冷的表面呵过一口气。月光弥漫天际，大块大块地泼洒在我们脚下的大地上；四周的枝叶被它镀得斑斑点点，唯有开阔的东边例外——那里起伏的低丘披着光辉，如同披着一件斗篷。
+那是一个甜香与异光构成的世界，淹没在一片温厚的寂静里；说也奇怪，那寂静又是由许多细碎的低语、悸动和稀薄的回声汇成的。夜是暖的，天空澄澈至极。倘若这个比方不算明显荒唐，我愿把记忆中那片天空的浅淡颜色，比作逆着绒毛蹭过的蓝丝绒。群星就在它的光辉里沐浴，又大又亮，亲近可掬，却略带晕影，像隔着磨砂玻璃望见的店灯；月亮浮在其上，鲜明洁净，宛如一枚新铸的钱币。这是仲夏的满月，庄重而辉煌，令人移不开目光；它的盾面上隐约有痕，仿佛哪个泰坦巨人曾对着它冰冷的表面呵过一口气。月光弥漫天际，大块大块地泼洒在我们脚下的大地上；四周的枝叶被它镀得斑斑点点，唯有开阔的东边例外——那里起伏的低丘披着光辉，如同披着一件斗篷。
 
 因为旅馆四周密密丛丛地簇拥着树木，多半是个头矮小的枫树，枝柯交叠，织成黑、银与暗绿不安变幻的图样，恍如四月风里大海的笑声。从游廊上凭栏俯瞰那一片树冠，这一切出奇地像海；它莫名给人一种同样的感觉——遥远而无边的空阔，还有一分隐隐带着凶险的美。三声夜鹰不时彼此啼唤，凄厉而尖细；远处的舞曲成了空气里的一阵震颤。空气沉甸甸的，饱含草木被折损后的气息，又盛满了月光清凉而疗愈的魔力。
 
-总而言之，我们误打误撞闯进了一个非常美丽的地方。于是我们在那里坐了一会儿，漫无目的地聊着。你可以想见，我们并不十分清楚“坐着歇一支舞”究竟该是怎么个歇法。……
+总而言之，我们误打误撞闯进了一个非常美丽的地方。于是我们在那里坐了一会儿，漫无目的地聊着。你可以想见，我们并不十分清楚「坐着歇一支舞」究竟该是怎么个歇法。……
 
 ### IV / IV
 
@@ -494,13 +494,13 @@ Then, moved by some queer impulse, I stared over the railing for a little at thi
 ===Chinese===
 随后，被某种古怪的冲动所驱使，我凭栏望了一会儿这个宏大、奇妙而暧昧不明的世界，郑重其事地说：
 
-“真好。”
+「真好。」
 
-“是啊，”斯特拉用一种古怪、轻悄而细小的嗓音应道，“它——它非常大，不是吗？”她朝树冠之外望了片刻。“它让我觉得自己像个又小又老、微不足道的玩意儿，”她终于说道，“星星那么大，却——那么漠不关心。”斯特拉顿了一顿，又带着一丝没有把握的笑开了口：“我想我是有点儿害怕。”
+「是啊，」斯特拉用一种古怪、轻悄而细小的嗓音应道，「它——它非常大，不是吗？」她朝树冠之外望了片刻。「它让我觉得自己像个又小又老、微不足道的玩意儿，」她终于说道，「星星那么大，却——那么漠不关心。」斯特拉顿了一顿，又带着一丝没有把握的笑开了口：「我想我是有点儿害怕。」
 
-“害怕？”我跟着问。
+「害怕？」我跟着问。
 
-“嗯，”她含含糊糊地说，“怕——怕这一切。”
+「嗯，」她含含糊糊地说，「怕——怕这一切。」
 
 ===Original===
 I understood. Even then I knew something of the occasional insufficiency of words.
@@ -516,13 +516,13 @@ I understood. Even then I knew something of the occasional insufficiency of word
 ===Chinese===
 我懂了。即便在那时，我也已略知言语偶尔是怎样地不敷使用。
 
-“这世界是挺大的，”我表示同意，“这会儿就有好多人在里头熬着苦日子呢。我估摸着，就在这一分钟，不远的地方就有什么人正在咽气。”
+「这世界是挺大的，」我表示同意，「这会儿就有好多人在里头熬着苦日子呢。我估摸着，就在这一分钟，不远的地方就有什么人正在咽气。」
 
-“这一切——都在等着我们哪！”斯特拉已经把我的存在忘在了脑后。“它要带给我们那么多东西——而我们连它们是什么都不知道。可不管愿意不愿意，我们都得照单全收。这不公平。我们不得不——唉，不得不长大，然后——结婚，然后——死掉，不管愿意不愿意。我们别无选择。不过说到底，也许全都无关紧要。一切照旧运转不息；星星不会在意；我们做下的和落在我们身上的，其实都算不得什么！”
+「这一切——都在等着我们哪！」斯特拉已经把我的存在忘在了脑后。「它要带给我们那么多东西——而我们连它们是什么都不知道。可不管愿意不愿意，我们都得照单全收。这不公平。我们不得不——唉，不得不长大，然后——结婚，然后——死掉，不管愿意不愿意。我们别无选择。不过说到底，也许全都无关紧要。一切照旧运转不息；星星不会在意；我们做下的和落在我们身上的，其实都算不得什么！」
 
-“可是，斯特拉，不管怎么说，只要你躲开丑东西、躲开大惊小怪的人，你总归可以先痛痛快快地快活一场。而且我估摸着，只要你没坏到家，往后是真上得了天堂的——你说是不是？”
+「可是，斯特拉，不管怎么说，只要你躲开丑东西、躲开大惊小怪的人，你总归可以先痛痛快快地快活一场。而且我估摸着，只要你没坏到家，往后是真上得了天堂的——你说是不是？」
 
-“罗布（Rob）——你可曾怕过死？”斯特拉问，“怕得厉害——哦，你懂我的意思。”
+「罗布（Rob）——你可曾怕过死？」斯特拉问，「怕得厉害——哦，你懂我的意思。」
 
 ===Original===
 I did. I was about ten once more. It was dark, and I was passing a drugstore, with huge red and green and purple bottles glistening in the gas-lit windows; and it had just occurred to me that I, too, must die, and be locked up in a box, and let down with trunk-straps into a hole, like Father was.﻿ ﻿… So I said, “Yes.”
@@ -536,15 +536,15 @@ I did. I was about ten once more. It was dark, and I was passing a drugstore, wi
 “It’s the only sensible thing to do, far as I can see.”
 
 ===Chinese===
-我懂的。我又变回了十岁上下。天黑着，我正走过一家药房，煤气灯照亮的橱窗里，红红绿绿紫的大瓶子闪闪发亮；而就在那一刻，我刚刚醒悟到，我自己也终有一死，也要被锁进一个匣子里，用捆行李的皮带缒进一个坑，像父亲那样。……于是我说：“嗯，怕。”
+我懂的。我又变回了十岁上下。天黑着，我正走过一家药房，煤气灯照亮的橱窗里，红红绿绿紫的大瓶子闪闪发亮；而就在那一刻，我刚刚醒悟到，我自己也终有一死，也要被锁进一个匣子里，用捆行李的皮带缒进一个坑，像父亲那样。……于是我说：「嗯，怕。」
 
-“可我们终究躲不掉！哦，我不明白，那件事无时无刻不在逼近，人们明明知道自己不久就得死，怎么还能装作万事太平地照常活下去。他们照样跳舞、照样野餐、照样买帽子，仿佛要活到地老天荒。我——唉，我就是不明白。”
+「可我们终究躲不掉！哦，我不明白，那件事无时无刻不在逼近，人们明明知道自己不久就得死，怎么还能装作万事太平地照常活下去。他们照样跳舞、照样野餐、照样买帽子，仿佛要活到地老天荒。我——唉，我就是不明白。」
 
-“他们是习惯了那个念头，我估摸。咱们就跟家里马厩那只捕鼠笼里的老鼠差不多，”我颇有诗意地献策，“咱们高兴的话，可以咬啃铁丝、把自己逼疯，它们里头许多就是这么干的；不然呢，就吃奶酪，想法子尽量别去想它。横竖哪条路都出不去，直等到清早他们来结果咱们。”
+「他们是习惯了那个念头，我估摸。咱们就跟家里马厩那只捕鼠笼里的老鼠差不多，」我颇有诗意地献策，「咱们高兴的话，可以咬啃铁丝、把自己逼疯，它们里头许多就是这么干的；不然呢，就吃奶酪，想法子尽量别去想它。横竖哪条路都出不去，直等到清早他们来结果咱们。」
 
-“是啊，”斯特拉叹道，“我看咱们只能尽量往好里过了。”
+「是啊，」斯特拉叹道，「我看咱们只能尽量往好里过了。」
 
-“就我看来，这是唯一明白事理的做法。”
+「就我看来，这是唯一明白事理的做法。」
 
 ===Original===
 “But it is all so big﻿—and so careless about us!” she said, after a little. “And we don’t know﻿—we can’t know!﻿—what is going to happen to you and me. And we can’t stop its happening!”
@@ -558,13 +558,13 @@ Stella sighed again, “I hope so,” she assented; “still, I’m scared of it
 There was now an even longer pause. Pitiable, ridiculous infants were pondering, somewhat vaguely but very solemnly, over certain mysteries of existence, which most of us have learned to accept with stolidity. We were young, and to us the miraculous insecurity and inconsequence of human life was still a little impressive, and we had not yet come to regard the universe as a more or less comfortable place, well-meaningly constructed anyhow﻿—by Somebody﻿—for us to reside in.
 
 ===Chinese===
-“可这一切这么大——又这么不把我们放在心上！”过了一小会儿，她说。“而且咱们不知道——也不可能知道！——你我往后会碰上什么事。咱们又拦也拦不住！”
+「可这一切这么大——又这么不把我们放在心上！」过了一小会儿，她说。「而且咱们不知道——也不可能知道！——你我往后会碰上什么事。咱们又拦也拦不住！」
 
-“那也一样，咱们只好尽量往好里想，”我怏怏地抗议道。
+「那也一样，咱们只好尽量往好里想，」我怏怏地抗议道。
 
-斯特拉又叹了口气。“我希望是这样，”她表示赞同，“不过，我心里还是怕。”
+斯特拉又叹了口气。「我希望是这样，」她表示赞同，「不过，我心里还是怕。」
 
-“我想我也怕——有那么一点儿，”思忖之后，我让了步，“不管怎么着，我能玩多痛快就要玩多痛快。”
+「我想我也怕——有那么一点儿，」思忖之后，我让了步，「不管怎么着，我能玩多痛快就要玩多痛快。」
 
 这时是一段更长的静默。两个可怜又可笑的小娃娃，正有些懵懂、却又极其郑重地思索着生存的某些奥秘——而这些奥秘，我们多数人日后都学会了麻木地接受。我们那时年轻，人间那不可思议的无常与虚无，在我们眼里尚有几分慑人的力量；我们还不曾把宇宙看作一个多少还算舒适的地方——不管造得怎么样，总归是某位什么人出于好意、造出来给我们住的。
 
@@ -582,17 +582,17 @@ It was a matter out of my volition, out of my planning. And, oh, the wonder, and
 Stella was not angry, as I had half expected. “That was dear of you,” she said, impulsively, “but don’t try to do it again.” There was the wisdom of centuries in this mandate of Stella’s as she rose from the bench. The spell was broken, utterly. “I think,” said Stella, in the voice of a girl of fifteen, “I think we’d better go and dance some more.”
 
 ===Chinese===
-于是，我和斯特拉相互挪近了一点点，一同在那份“世界之苦”（weltschmerz）里愁眉苦脸。过了一小会儿，远处一只三声夜鹰把我从混沌的遐想中唤醒；我转向斯特拉，隐隐觉得这世上只剩下了我们两个，并且觉得，我非常非常喜欢她。
+于是，我和斯特拉相互挪近了一点点，一同在那份「世界之苦」（weltschmerz）里愁眉苦脸。过了一小会儿，远处一只三声夜鹰把我从混沌的遐想中唤醒；我转向斯特拉，隐隐觉得这世上只剩下了我们两个，并且觉得，我非常非常喜欢她。
 
 斯特拉的头向后仰着。她的双唇微启，月光在她的眼睛里闪动。她的眼睛是蓝的。
 
-“别！”斯特拉轻声说。
+「别！」斯特拉轻声说。
 
 我还是做了。……
 
 那桩事全然出于我的意志之外、我的筹划之外。哦，那一刻的奇妙、甜蜜与神圣！即便在那一瞬，我也这样想着；哦，只可惜，说到底，它竟有几分叫人失望。……
 
-斯特拉并没有像我半心半意料着的那样动怒。“你真亲。”她冲动地说，“不过别想再来一回。”斯特拉从长凳上起身时，这道懿旨里蕴着千百年积攒下来的智慧。魔咒破灭了，彻彻底底破灭了。“我想，”斯特拉用十五岁姑娘的嗓音说，“我想咱们还是回去，再多跳一会儿舞的好。”
+斯特拉并没有像我半心半意料着的那样动怒。「你真亲。」她冲动地说，「不过别想再来一回。」斯特拉从长凳上起身时，这道懿旨里蕴着千百年积攒下来的智慧。魔咒破灭了，彻彻底底破灭了。「我想，」斯特拉用十五岁姑娘的嗓音说，「我想咱们还是回去，再多跳一会儿舞的好。」
 
 ### V / V
 
@@ -610,7 +610,7 @@ And she stamped her foot in a fine rage.
 
 我局促不安起来。
 
-“要是，”她全然不带个人感情地说，“要是你以为那是因为*你*，那你可就大错特错了。换谁都一样。你不明白，我也不明白。反正我觉得你是个窝囊废，我恨你。从我身边走开！”
+「要是，」她全然不带个人感情地说，「要是你以为那是因为*你*，那你可就大错特错了。换谁都一样。你不明白，我也不明白。反正我觉得你是个窝囊废，我恨你。从我身边走开！」
 
 说罢，她怒气十足地跺了跺脚。
 
@@ -624,13 +624,13 @@ Thereupon I﻿—wisely﻿—departed without delay. A rock struck me rather for
 “You can’t fight girls with fists,” I reflected. “You’ve just got to talk to them in the right way.”
 
 ===Chinese===
-那一刻，我心里怀着一个有违基督教教义的愿望：但愿斯特拉生来是个男孩。果真如此，我觉得，我当场定会实实在在地受用一番——坐上她的后脑勺，把她的鼻子碾进草皮，再辅以别的手段，劝得她叫出一声“服了”。这等雄性的赏心乐事既然与我无缘，我便转而在无礼的言辞里寻求安慰。
+那一刻，我心里怀着一个有违基督教教义的愿望：但愿斯特拉生来是个男孩。果真如此，我觉得，我当场定会实实在在地受用一番——坐上她的后脑勺，把她的鼻子碾进草皮，再辅以别的手段，劝得她叫出一声「服了」。这等雄性的赏心乐事既然与我无缘，我便转而在无礼的言辞里寻求安慰。
 
-“哼——哈！”我说，“你自个儿还觉得挺聪明，是不是？告诉你，我也不乐意你再在我身上扒来扒去。我不答应，你懂不懂！反正这话我本来就要跟你说的，你这偷吻虫，就算你方才没这么逞能也一样。这事儿你自己搁进烟斗里，慢慢抽去吧，你这自作聪明的老小姐。”
+「哼——哈！」我说，「你自个儿还觉得挺聪明，是不是？告诉你，我也不乐意你再在我身上扒来扒去。我不答应，你懂不懂！反正这话我本来就要跟你说的，你这偷吻虫，就算你方才没这么逞能也一样。这事儿你自己搁进烟斗里，慢慢抽去吧，你这自作聪明的老小姐。」
 
 于是我——明智地——毫不耽搁地走开了。一块石头颇有力道地砸在我两块肩胛骨之间，但我不屑俯就，没有理会这一现象。
 
-“跟姑娘们较量是不能动拳头的，”我思忖道，“只消用对路的话去对付她们。”
+「跟姑娘们较量是不能动拳头的，」我思忖道，「只消用对路的话去对付她们。」
 
 ## II / II
 
@@ -652,7 +652,7 @@ It was a signal feature of my mother’s conversation that you never understood,
 ===Chinese===
 此后有很长一段时间，我再没有见到斯特拉，因为在所述诸事发生之后不出两天，我母亲便雅兴大发，要另觅一处避暑胜地。
 
-“因为到了九月，”她说，“我实在必须享有彻底的清静、无可指摘的黄油、飘坠的落叶，还有寥寥几位可以一同伤感的意气相投之士——诸如此类，你是知道的。我觉得这样一来，人过冬就提得起精神了。”
+「因为到了九月，」她说，「我实在必须享有彻底的清静、无可指摘的黄油、飘坠的落叶，还有寥寥几位可以一同伤感的意气相投之士——诸如此类，你是知道的。我觉得这样一来，人过冬就提得起精神了。」
 
 我母亲谈话的一大显著特征是：你从来弄不清楚，她说的究竟是什么。
 
@@ -664,7 +664,7 @@ I fancy that at bottom I was without suspecting it lonely. I was an only child; 
 ===Chinese===
 于是，这位痴傻的美人便拖着她那半大不小的笨拙儿子另赴他方——正如当年克莱尔·布尔默·汤森（Claire Bulmer Townsend）曾拖带着一支更为成熟、更为木然的男性人马一样。我一向为自己的美貌母亲感到骄傲，却从不存半点亲近之念——哪怕理论上的向往也没有；她那尽本分而含含糊糊的慈爱，每隔一段时日，当她想起这正是体面所系，便会对我发作一阵，我都安然领受，心里还怀着一种聊以自慰的先见之明：一段行将到来、更惬意的遭冷落的日子，已经不远了。
 
-我猜想，我骨子里其实是孤独的，只是自己不曾察觉。我是独生子；如前文所暗示的，父亲在我还穿苏格兰短裙的年纪就去世了。……不对，利奇菲尔德（Lichfield）的民主党人庆祝格罗弗·克利夫兰（Grover Cleveland）首次当选总统的时候，我必定已经从短裙升级为“及膝裤”了，因为那年我七岁，家里人破例许我晚饭后熬到很晚很晚，去看火炬游行。我记得那些行进人群的呐喊，记得火把忽明忽暗、高高低低地晃过时，他们脸上油亮亮的光泽，让我害怕得相当惬意；我还记得，夜晚的冷空气里带着煤油味儿，多么好闻。无论如何，正是在那个普天同庆的十一月之夜，我父亲又喝多了，快天亮时才回到家，往我家大门和外层防风门之间的门斗里一躺，睡着了；五天之后，便死于肺炎。……在那个年代，我被看作一个古怪的男孩：耽于读书，行迹诡秘，而且——据他们记载——常常久久地沉默，沉默间嘴唇无声地翕动。“不过是跟我的一个朋友说说话。”他们告诉我，我当时惯于这样解释；不过，直到进入国王学院（King’s College）之后，才谈得上说，我曾与什么人有过佯装的亲密。
+我猜想，我骨子里其实是孤独的，只是自己不曾察觉。我是独生子；如前文所暗示的，父亲在我还穿苏格兰短裙的年纪就去世了。……不对，利奇菲尔德（Lichfield）的民主党人庆祝格罗弗·克利夫兰（Grover Cleveland）首次当选总统的时候，我必定已经从短裙升级为「及膝裤」了，因为那年我七岁，家里人破例许我晚饭后熬到很晚很晚，去看火炬游行。我记得那些行进人群的呐喊，记得火把忽明忽暗、高高低低地晃过时，他们脸上油亮亮的光泽，让我害怕得相当惬意；我还记得，夜晚的冷空气里带着煤油味儿，多么好闻。无论如何，正是在那个普天同庆的十一月之夜，我父亲又喝多了，快天亮时才回到家，往我家大门和外层防风门之间的门斗里一躺，睡着了；五天之后，便死于肺炎。……在那个年代，我被看作一个古怪的男孩：耽于读书，行迹诡秘，而且——据他们记载——常常久久地沉默，沉默间嘴唇无声地翕动。「不过是跟我的一个朋友说说话。」他们告诉我，我当时惯于这样解释；不过，直到进入国王学院（King’s College）之后，才谈得上说，我曾与什么人有过佯装的亲密。
 
 ### II / II
 
@@ -676,7 +676,7 @@ Not but that I had my friends. In particular I remember those four of us who alw
 ===Chinese===
 当然，在古老的费尔黑文（Fairhaven），我也如我的父辈四代人先前那样，度过了一段名义上的求学时光。但在那座闲散、邋遢而古老的城市里，我收获的（相对）无害的吃吃喝喝，远比货真价实的学问要多；到毕业时，从那地方带走的要紧东西寥寥无几，除了关于贝蒂·哈姆林（Bettie Hamlyn）的许多记忆。……她父亲在国王学院教我拉丁文，而贝蒂教我何为人间亲昵——差一点儿就教会了。回望前尘，我从来不曾与任何人真正亲密过。……
 
-倒不是说我没有朋友。我尤其记得我们四个，总自称“三个火枪手”——同大仲马（Dumas）如出一辙，公然无视简单的算术。我想，在我们青春年少、共同度过的那四年里，我们彼此相爱得非常深。我乐于相信我们确实如此，乐于直到今天还记得那几个曾经没来由地快活的少年。不知怎么，如今这一切似乎都算不得数了：听说阿拉米斯（Aramis）已经酗酒，还沾染了种种不检点的行径，今日倘若我们两人偶然相遇，我也认不出他来——我想阿托斯（Athos）也一样，他在菲律宾待了这么久了。
+倒不是说我没有朋友。我尤其记得我们四个，总自称「三个火枪手」——同大仲马（Dumas）如出一辙，公然无视简单的算术。我想，在我们青春年少、共同度过的那四年里，我们彼此相爱得非常深。我乐于相信我们确实如此，乐于直到今天还记得那几个曾经没来由地快活的少年。不知怎么，如今这一切似乎都算不得数了：听说阿拉米斯（Aramis）已经酗酒，还沾染了种种不检点的行径，今日倘若我们两人偶然相遇，我也认不出他来——我想阿托斯（Athos）也一样，他在菲律宾待了这么久了。
 
 ===Original===
 And as for D’Artagnan﻿—or Billy Woods, if you prefer the appellation which his sponsors gave him﻿—why we are still good friends and always will be, I suppose. But we are not particularly intimate; and very certainly we will never again read *Chastelard* together and declaim the more impassioned parts of it﻿—and in fine, I cannot help seeing, nowadays, that, especially since his marriage, Billy has developed into a rather obvious and stupid person, and that he considers me to be a bit of a bad egg. And in a phrase, when we are together, just we two, we smoke a great deal and do not talk any more than is necessary.
@@ -686,7 +686,7 @@ And once I would have quite sincerely enjoyed any death, however excruciating, w
 And during this period they of Fairhaven assumed I was in love with Bettie Hamlyn; and for a very little while, at the beginning, had I assumed as much. More lately was my error flagrantly apparent when I fell in love with someone else, and sincerely in love, and found to my amazement that, upon the whole, I preferred Bettie’s companionship to that of the woman I adored. By and by, though, I learned to accept this odd, continuing phenomenon much as I had learned to accept the sunrise.
 
 ===Chinese===
-至于达达尼昂（D’Artagnan）——或者叫比利·伍兹（Billy Woods），倘若你更喜欢你教父母给他取的那个名字——这个嘛，我想我们仍是好朋友，而且永远都会是。但我们并不特别亲密；而且千真万确，我们再也不会一起读《查斯特拉德》（Chastelard）、朗诵其中最热烈奔放的段落了——总而言之，如今我不由得看得分明：尤其自他结婚以来，比利已经长成一个相当浅薄愚蠢的人物，而他则认为我多少是个坏蛋。一言以蔽之，如今当我们两人单独在一起时，我们抽很多烟，话却说得能省则省。
+至于达达尼昂（D’Artagnan）——或者叫比利·伍兹（Billy Woods），倘若你更喜欢他教父母给他取的那个名字——这个嘛，我想我们仍是好朋友，而且永远都会是。但我们并不特别亲密；而且千真万确，我们再也不会一起读《查斯特拉德》（Chastelard）、朗诵其中最热烈奔放的段落了——总而言之，如今我不由得看得分明：尤其自他结婚以来，比利已经长成一个相当浅薄愚蠢的人物，而他则认为我多少是个坏蛋。一言以蔽之，如今当我们两人单独在一起时，我们抽很多烟，话却说得能省则省。
 
 曾经有一度，只要能促成比利·伍兹的福祉，无论怎样痛苦的死法，我都会真心实意地乐于一享；我相信，他对我的看法也相去不远。……然而，毕竟那是很久很久以前的事了，几乎是大洪水以前的太古年代。
 
@@ -704,13 +704,13 @@ I meditated, and presently began, with leisure:
 Miss Hamlyn sniffed. “This is, perhaps, the inevitable effect of twenty cigarettes a day,” was her cryptic comment. “Nevertheless, it does affect me with ennui.”
 
 ===Chinese===
-有一次，贝蒂盘问我：“我常常纳闷，你心里到底是怎么看我的？我说的是童叟无欺的实话。”
+有一次，贝蒂盘问我：「我常常纳闷，你心里到底是怎么看我的？我说的是童叟无欺的实话。」
 
 我沉吟了一会儿，然后不慌不忙地开了口：
 
-“哈姆林小姐是一位姿容相当动人的年轻小姐，而且除了一项例外，不受任何才艺之累。不错，她会弹钢琴，但她弹得出神入化，况且她既不钩编织物，也不刺绣了物件送人，不画素描，不朗诵，不唱歌，总之绝不以任何方式搅扰公众。她的仇人否认她漂亮，但连她的朋友也承认她别有一种古雅动人的画意之美，而且她自己深谙此道。她的洞察力委实不可小觑；她甚至已经领会到这样一层道理：男人们对女人说话时固然是那副腔调，却未必个个都是傻子。然而必须承认，她的情感惯于抢在她的理智前面：因此，除了她所爱的人之外，谁也不容易诱使她偏离她想得到的东西，因为在争论里，她虽然永远不合逻辑，却永远令人信服——”
+「哈姆林小姐是一位姿容相当动人的年轻小姐，而且除了一项例外，不受任何才艺之累。不错，她会弹钢琴，但她弹得出神入化，况且她既不钩编织物，也不刺绣了物件送人，不画素描，不朗诵，不唱歌，总之绝不以任何方式搅扰公众。她的仇人否认她漂亮，但连她的朋友也承认她别有一种古雅动人的画意之美，而且她自己深谙此道。她的洞察力委实不可小觑；她甚至已经领会到这样一层道理：男人们对女人说话时固然是那副腔调，却未必个个都是傻子。然而必须承认，她的情感惯于抢在她的理智前面：因此，除了她所爱的人之外，谁也不容易诱使她偏离她想得到的东西，因为在争论里，她虽然永远不合逻辑，却永远令人信服——」
 
-哈姆林小姐嗤了嗤鼻子。“这大概是一天二十支香烟的必然结果，”她隐晦地评说道。“尽管如此，它确实叫我心生倦怠。”
+哈姆林小姐嗤了嗤鼻子。「这大概是一天二十支香烟的必然结果，」她隐晦地评说道。「尽管如此，它确实叫我心生倦怠。」
 
 ===Original===
 “﻿—For, the mere facts of the case she plainly demonstrates, with the abettance of her dimples, to be an affair of unimportance; the real point is what she wishes done about it. Yet the proffering of any particular piece of advice does not necessarily signify that she either expects or wishes it to be followed, since had she been present at the Creation she would have cheerfully pointed out to the Deity His various mistakes, and have offered her cooperation toward bettering matters, and have thought a deal less of Him had He accepted it; but this is merely a habit﻿—”
@@ -722,13 +722,13 @@ Miss Hamlyn sniffed. “This is, perhaps, the inevitable effect of twenty cigare
 “Unless we come to a better understanding,” Miss Hamlyn crisply began, “we had better stop right here before we come to a worse﻿—”
 
 ===Chinese===
-“——因为，凭着那一对酒窝从旁襄助，她总能明明白白地论证：事情本身的是非曲直无关紧要；真正的要点，在于她希望对此作何处置。然而，她献上任何一条具体的建议，都未必表明她期待或者希望人家照办；因为倘若创世之时她曾在场，她准会兴高采烈地向上帝指出祂的种种失误，主动提出合作以资改进，而倘若祂竟然接受了，她对祂的敬重便要大打折扣；不过这不过是个习惯——”
+「——因为，凭着那一对酒窝从旁襄助，她总能明明白白地论证：事情本身的是非曲直无关紧要；真正的要点，在于她希望对此作何处置。然而，她献上任何一条具体的建议，都未必表明她期待或者希望人家照办；因为倘若创世之时她曾在场，她准会兴高采烈地向上帝指出祂的种种失误，主动提出合作以资改进，而倘若祂竟然接受了，她对祂的敬重便要大打折扣；不过这不过是个习惯——」
 
-“是吗？”贝蒂打着哈欠说；随即又补上一句：“你知道吗，罗宾（Robin），世上最悲惨、最凄凉的事，是练习一首带九个降号的舒曼练习曲；其次呢，是发觉一个爱过你的男人已经一劳永逸地痊愈了。”
+「是吗？」贝蒂打着哈欠说；随即又补上一句：「你知道吗，罗宾（Robin），世上最悲惨、最凄凉的事，是练习一首带九个降号的舒曼练习曲；其次呢，是发觉一个爱过你的男人已经一劳永逸地痊愈了。」
 
-“——然而切莫以为哈姆林小姐不诚实，因为当她被无礼的追问逼进死角时，她会把真实想法一本正经、原原本本地说出来，仿佛是在说笑，以此将它掩藏过去。于是你便归功于她惯用反讽，兼有一切想象得到的、胜似天使的品性——”
+「——然而切莫以为哈姆林小姐不诚实，因为当她被无礼的追问逼进死角时，她会把真实想法一本正经、原原本本地说出来，仿佛是在说笑，以此将它掩藏过去。于是你便归功于她惯用反讽，兼有一切想象得到的、胜似天使的品性——」
 
-“除非我们达成更好的谅解，”哈姆林小姐干脆利落地开口道，“否则最好就在此处打住，免得闹到更僵的地步——”
+「除非我们达成更好的谅解，」哈姆林小姐干脆利落地开口道，「否则最好就在此处打住，免得闹到更僵的地步——」
 
 ===Original===
 “﻿—Miss Hamlyn, in a word, is possessed of no insufferable virtues and of many endearing faults; and in common with the rest of humanity, she regards her disapproval of any proceeding as clear proof of its impropriety.” This was largely apropos of a fire-new debate concerning the deleterious effects of cigarette-smoking; and when I had made an end, and doggedly lighted another one of them, Bettie said nothing.﻿ ﻿… She minded chiefly that one of us should have thought of the other without bias. She said it was not fair. And I know now that she was right.
@@ -736,7 +736,7 @@ Miss Hamlyn sniffed. “This is, perhaps, the inevitable effect of twenty cigare
 But of Bettie Hamlyn, for reasons you may learn hereafter if you so elect, I honestly prefer to write not at all. Four years, in fine, we spent to every purpose together, and they were very happy years. To record them would be desecration.
 
 ===Chinese===
-“——总而言之，哈姆林小姐没有任何叫人消受不了的美德，倒有许多招人怜爱的毛病；而且与全人类一样，她把自己对任何行径的不以为然，视为该行径不体面的确凿证明。”这番话，大半是冲着一场崭新出炉的、关于吸香烟之害处的辩论而发的；待我说完，又执拗地点起了一支，贝蒂一言不发。……她计较的主要是一点：我们两人之中，竟然有一个能不带偏见地想着对方。她说这不公平。如今我明白，她是对的。
+「——总而言之，哈姆林小姐没有任何叫人消受不了的美德，倒有许多招人怜爱的毛病；而且与全人类一样，她把自己对任何行径的不以为然，视为该行径不体面的确凿证明。」这番话，大半是冲着一场崭新出炉的、关于吸香烟之害处的辩论而发的；待我说完，又执拗地点起了一支，贝蒂一言不发。……她计较的主要是一点：我们两人之中，竟然有一个能不带偏见地想着对方。她说这不公平。如今我明白，她是对的。
 
 至于贝蒂·哈姆林——其中的缘由，你若有心，日后自会得知——说实话，我宁愿对她一字不写。总而言之，四年之间，我们为着种种目的形影相共，那是些非常幸福的年头。要把它们记录下来，无异于亵渎。
 
@@ -758,9 +758,9 @@ Outside the elevated orbits of rhyme she was called Elizabeth Hamlyn; and it aft
 And the upshot of all this heartburning is most succinctly given in my own far from impeccable verse, as Bettie Hamlyn heard the summing-up one evening in May. It was the year I graduated from King’s College, and the exact relation of the date to the Annos Domini is trivial. But the battle of Manila had just been fought, and off Santiago Captain Sampson and Commander Schley were still hunting for Cervera’s “phantom fleet.” And in Fairhaven, as I remember it, although there was a highly-colored picture of Commodore Dewey in the barbershop window, nobody was bothering in the least about the war except when Colonel Snawley and Dr. Jeal foregathered at Clarriker’s Emporium to denounce the colossal errors of “imperialism.”﻿ ﻿…
 
 ===Chinese===
-在韵文那崇高的轨道之外，她的名字是伊丽莎白·哈姆林（Elizabeth Hamlyn）；后来我才看明白，实际上，我这一时期写的全部诗篇，都只是为了念给贝蒂听的那一点乐趣，因为除了给菲莉达看过一两首——她是个“文学”的人——之外，我确实从未向任何人透露过这些诗的存在。
+在韵文那崇高的轨道之外，她的名字是伊丽莎白·哈姆林（Elizabeth Hamlyn）；后来我才看明白，实际上，我这一时期写的全部诗篇，都只是为了念给贝蒂听的那一点乐趣，因为除了给菲莉达看过一两首——她是个「文学」的人——之外，我确实从未向任何人透露过这些诗的存在。
 
-这一番心火煎熬的结局，用我自己远非无懈可击的诗句来交代最为简捷，那是五月的一个夜晚，贝蒂·哈姆林听到的这篇总结陈词。那年我正从国王学院毕业，这日期与公元纪年的确切关系无关宏旨。但马尼拉海战刚刚打完，在圣地亚哥（Santiago）外海，桑普森海军上校（Captain Sampson）和施莱海军中校（Commander Schley）还在搜寻塞尔维拉（Cervera）的“幽灵舰队”。而在费尔黑文，据我记忆所及，理发店的橱窗里固然摆着一幅色彩浓艳的杜威海军准将（Commodore Dewey）画像，却谁也不为这场战争操半点儿心——只有斯诺利上校（Colonel Snawley）和吉尔医生（Dr. Jeal）在克拉里克商行（Clarriker’s Emporium）聚首、怒斥“帝国主义”滔天大错的时候除外。……
+这一番心火煎熬的结局，用我自己远非无懈可击的诗句来交代最为简捷，那是五月的一个夜晚，贝蒂·哈姆林听到的这篇总结陈词。那年我正从国王学院毕业，这日期与公元纪年的确切关系无关宏旨。但马尼拉海战刚刚打完，在圣地亚哥（Santiago）外海，桑普森海军上校（Captain Sampson）和施莱海军中校（Commander Schley）还在搜寻塞尔维拉（Cervera）的「幽灵舰队」。而在费尔黑文，据我记忆所及，理发店的橱窗里固然摆着一幅色彩浓艳的杜威海军准将（Commodore Dewey）画像，却谁也不为这场战争操半点儿心——只有斯诺利上校（Colonel Snawley）和吉尔医生（Dr. Jeal）在克拉里克商行（Clarriker’s Emporium）聚首、怒斥「帝国主义」滔天大错的时候除外。……
 
 ===Original===
 “Thus, then, I end my calendar
@@ -803,18 +803,18 @@ Unmarred in these more wistful days﻿—
 Yet love for each loved lass endures.”
 
 ===Chinese===
-“就这样，我终卷了这部编年，
+「就这样，我终卷了这部编年，
 记着旧日比空气还轻的爱恋；——
-而今‘少年爱’，它曾领人远行，
+而今『少年爱』，它曾领人远行，
 在四月里何其明媚的田野，
 已然飞逝；我再不能分享
 静谧得难以言说的日子，
-与‘心之渴望’，再不能颂扬
+与『心之渴望』，再不能颂扬
 费莉丝，或映写出斯特拉
 或西尔维娅眼波的诱引，
 然而对每一位爱过的姑娘，爱意长存。
 
-“克洛丽丝嫁了人，埃塔尔
+「克洛丽丝嫁了人，埃塔尔
 已然忘情；约兰德别有所爱，
 蛆虫们早就斗胆去作践
 多萝西的嘴唇，还一路穿行
@@ -825,7 +825,7 @@ Yet love for each loved lass endures.”
 菲莉达昔日的信誓——
 然而对每一位爱过的姑娘，爱意长存。
 
-“那少年已经死了，同山鲁亚尔、
+「那少年已经死了，同山鲁亚尔、
 提格拉特帕拉沙尔或克洛泰尔一般，
 他曾从爱情里落得遍体瘢痕。
 而他那些无可比拟的恋人呢？——
@@ -836,11 +836,11 @@ Yet love for each loved lass endures.”
 我任这些女人各走各的路，
 然而对每一位爱过的姑娘，爱意长存。
 
-“我心之心，荣耀都归于你，
+「我心之心，荣耀都归于你，
 若我身上有半点好处，泄露了
 你调教的功绩——你的爱成熟了，
 在这些更怅惘的日子里无损无瑕——
-然而对每一位爱过的姑娘，爱意长存。”
+然而对每一位爱过的姑娘，爱意长存。」
 
 ===Original===
 For this was the year that I graduated, and Chloris﻿—I violate no confidence in stating that her actual name was Aurelia Minns, and that she had been, for a greater number of years than it would be courteous to remember, the undisputed belle of Fairhaven﻿—had that very afternoon married a promising young doctor; and I was draining the cup of my misery to the last delicious drop, and was of course inspired thereby to the perpetration of such melancholy bathos as only a carefree youth of twenty is capable of evolving.
@@ -860,13 +860,13 @@ This much I noticed as I glanced upward from my manuscript, and mustered a Spart
 “Oh﻿—? But I don’t count.” The girl continued, with composure: “Or rather, I have always counted your affairs, so that I know precisely what it all amounts to.”
 
 ===Chinese===
-“亲爱的孩子，”等我朗读完毕，贝蒂说道，“你现在很不好受吧？”
+「亲爱的孩子，」等我朗读完毕，贝蒂说道，「你现在很不好受吧？」
 
 她的十指交扣着，枕在她乌黑的小脑袋后面；她望着我的那一副怜惜之态，温柔里掺着几分好笑。
 
-从手稿上抬眼向上望时，我注意到的便是这些，于是拼出一抹斯巴达式的微笑。“苦难既然爱找伴儿，那我就是天下活人里最不苦的一个了。因为我除了你谁也不要，而且我相信我永远不会要别人。”
+从手稿上抬眼向上望时，我注意到的便是这些，于是拼出一抹斯巴达式的微笑。「苦难既然爱找伴儿，那我就是天下活人里最不苦的一个了。因为我除了你谁也不要，而且我相信我永远不会要别人。」
 
-“哦——？可我不算数。”姑娘不动声色地接着说，“或者说，你的那些情事，我从来都是一笔一笔记着数的，所以这一切总计起来是什么成色，我知道得一清二楚。”
+「哦——？可我不算数。」姑娘不动声色地接着说，「或者说，你的那些情事，我从来都是一笔一笔记着数的，所以这一切总计起来是什么成色，我知道得一清二楚。」
 
 ===Original===
 “Sum total?”
@@ -880,15 +880,15 @@ This much I noticed as I glanced upward from my manuscript, and mustered a Spart
 “You are doing me,” I observed, “an injustice. And however tiny they may be, I hate ’em.”
 
 ===Chinese===
-“总计是什么？”
+「总计是什么？」
 
-“一大宗仿制的感情。”她赶忙又添上一句：“哦，仿得相当地道，亲爱的；你手脚够圆滑，这一点自然办得到。想当年，我记得有一回——你给我念那第一首十四行诗，整个人蜷在那张小凳子上，还假装不知道我知道你打算让我明白那诗是为谁写的，念到末尾，来了一声着实见效的、气咽声丝的抽噎——还抓住我的手，在你额头上按了片刻——哎呀，那一回我可真是方寸大乱，差一点儿就信了——连我都信了——信——”她耸了耸肩。“要是我再年轻一点儿的话——！”她半带惋惜地说，因为这时贝蒂差不多快满二十二岁了。
+「一大宗仿制的感情。」她赶忙又添上一句：「哦，仿得相当地道，亲爱的；你手脚够圆滑，这一点自然办得到。想当年，我记得有一回——你给我念那第一首十四行诗，整个人蜷在那张小凳子上，还假装不知道我知道你打算让我明白那诗是为谁写的，念到末尾，来了一声着实见效的、气咽声丝的抽噎——还抓住我的手，在你额头上按了片刻——哎呀，那一回我可真是方寸大乱，差一点儿就信了——连我都信了——信——」她耸了耸肩。「要是我再年轻一点儿的话——！」她半带惋惜地说，因为这时贝蒂差不多快满二十二岁了。
 
-“是啊。”那一声着实见效、气咽声丝的抽噎，应答了这几乎是再来一遍的重演。“我没有忘记。”
+「是啊。」那一声着实见效、气咽声丝的抽噎，应答了这几乎是再来一遍的重演。「我没有忘记。」
 
-“不过也只乱了一小会儿。”哈姆林小姐思忖片刻，随即明快地补充道：“要知道，大多数姑娘都会喜欢那一套的，因为它听上去十足是真货。她们会如你所愿地投入进去，有一阵子非常、非常幸福。然后，过些时候——等你从里头榨出了一两首十四行诗，也说够了相当分量的漂亮话——你便会去作一次自我欣赏的散步，检阅一番自己的种种感受，还会起劲地为它们鼓掌，末了实际上说一句：‘太太，多谢您的垂注。尚祈将此段小事视作了结。’”
+「不过也只乱了一小会儿。」哈姆林小姐思忖片刻，随即明快地补充道：「要知道，大多数姑娘都会喜欢那一套的，因为它听上去十足是真货。她们会如你所愿地投入进去，有一阵子非常、非常幸福。然后，过些时候——等你从里头榨出了一两首十四行诗，也说够了相当分量的漂亮话——你便会去作一次自我欣赏的散步，检阅一番自己的种种感受，还会起劲地为它们鼓掌，末了实际上说一句：『太太，多谢您的垂注。尚祈将此段小事视作了结。』」
 
-“你这可是，”我发表意见道，“冤枉了我。再说，不公之事，无论多么细小，我都痛恨。”
+「你这可是，」我发表意见道，「冤枉了我。再说，不公之事，无论多么细小，我都痛恨。」
 
 ===Original===
 “But, Robin, can’t you see,” she said, with an odd earnestness, “that to be fond of you is quite disgracefully easy, even though﻿—” Bettie Hamlyn said, presently: “Why, your one object in life appears to be to find a girl who will allow you to moon around her and make verses about her. Oh, very well! I met today just the sort of pretty idiot who will let you do it. She is visiting Kathleen Eppes for the Finals. She has a great deal of money, too, I hear.” And Bettie mentioned a name.
@@ -898,9 +898,9 @@ This much I noticed as I glanced upward from my manuscript, and mustered a Spart
 For the name which Bettie had mentioned was that of Stella Musgrave, and I was, somehow, curiously desirous to come again to Stella, and nervous about it, too, even then.﻿ ﻿…
 
 ===Chinese===
-“可是，罗宾，你难道看不出来吗，”她带着一种异样的认真劲儿说道，“喜爱你，是件容易得丢脸的事，哪怕——”贝蒂·哈姆林顿了顿，又道：“哎呀，你人生在世的头号目标，似乎就是物色一位肯让你围着她恍恍惚惚打转、好供你写诗的姑娘。哦，好极了！我今天正好遇见了这么一个肯让你这么办的漂亮小傻瓜。她来凯瑟琳·埃普斯（Kathleen Eppes）家做客，赶上期末庆典。听说她还有一大笔钱呢。”于是贝蒂说出一个名字。
+「可是，罗宾，你难道看不出来吗，」她带着一种异样的认真劲儿说道，「喜爱你，是件容易得丢脸的事，哪怕——」贝蒂·哈姆林顿了顿，又道：「哎呀，你人生在世的头号目标，似乎就是物色一位肯让你围着她恍恍惚惚打转、好供你写诗的姑娘。哦，好极了！我今天正好遇见了这么一个肯让你这么办的漂亮小傻瓜。她来凯瑟琳·埃普斯（Kathleen Eppes）家做客，赶上期末庆典。听说她还有一大笔钱呢。」于是贝蒂说出一个名字。
 
-“那倒有点怪，”我说。“我从前认识那个姑娘。我猜，明天晚上 K.A. 舞会上她会在场，”——说着，我摆出一副宽宏大量的气派，收拾起我的手稿。“我敢说，归根结底，我把事情夸张了一点儿。像奥蕾莉亚小姐那样待我的女人，实在不值得惋惜。何况无论如何，我从她身上得了一首三节联韵诗（ballade），外加六首——不，七首——别的诗。”
+「那倒有点怪，」我说。「我从前认识那个姑娘。我猜，明天晚上 K.A. 舞会上她会在场，」——说着，我摆出一副宽宏大量的气派，收拾起我的手稿。「我敢说，归根结底，我把事情夸张了一点儿。像奥蕾莉亚小姐那样待我的女人，实在不值得惋惜。何况无论如何，我从她身上得了一首三节联韵诗（ballade），外加六首——不，七首——别的诗。」
 
 因为贝蒂说出的那个名字，正是斯特拉·马斯格罗夫（Stella Musgrave）；不知怎的，我当时就异样地渴望重新回到斯特拉身边去，而且为此心慌意乱——甚至在当时便已如此。……
 
@@ -996,7 +996,7 @@ Stella promised to place my name upon her waiting list, and to take up the matte
 ===Chinese===
 于是在随后的整个夏天里，我追随着斯特拉·马斯格罗夫，从一处避暑胜地辗转到另一处，对自己的欲求抱着一种讨人喜欢的、彻头彻尾的坦白。我眼看就要届临成年——按家父遗嘱的条款，届时我将继承他那笔祖产中他没来得及挥霍掉的零星残余。此后我打算在这一行或那一行里大放异彩——究竟哪一行尚未板上钉钉，但首选是做一位不朽的诗人；而在这个时期，我惯于极其动情、极其频繁地大发议论，谈婚姻对一个怀有艺术气质的人所施加的约束是何等有益。
 
-斯特拉答应把我的名字排上她的候补名单，并说到了适当的时节自会着手处理此事；她带着一个细小的、预先排演过的呵欠叹道：身为制度之仆，她不得不把『那些小小的情人与求婚者按字母顺序登记造册，汤森先生。再说，不出一年你多半就会把我掐死的。』
+斯特拉答应把我的名字排上她的候补名单，并说到了适当的时节自会着手处理此事；她带着一个细小的、预先排演过的呵欠叹道：身为制度之仆，她不得不把「那些小小的情人与求婚者按字母顺序登记造册，汤森先生。再说，不出一年你多半就会把我掐死的。」
 
 「我会非常乐意干的，」我狠狠地说，「现在就动手。」
 
@@ -1008,11 +1008,11 @@ And I began to plead. It does not matter what I said. It never mattered.
 And persons more sensible than I found then far more important things to talk about, such as General Alger’s inefficiency, and General Shafter’s hammock, and “embalmed beef,” and the folly of taking over the Philippines, and Admiral von Diedrich’s behavior, and the yellow fever in our camps and the comparative claims of Messrs. Sampson and Schley to be made rear-admiral; and everybody more or less was demanding “an investigation,” as the natural aftermath of a war.
 
 ===Chinese===
-她端详了我半晌。「你真干得出来，」她终于说道，带着一种不相称的郑重，「这正是为什么——哦，亲爱的罗宾，你超出了我的维度。我有点怕你。我是个可怜的、晕头转向的三角形，竟被一个立方体追求着！」姑娘哀叹道——只有一半是在说笑。
+她端详了我半晌。「你真干得出来，」她终于说道，带着一种不相称的郑重，「这正是为什么——哦，亲爱的罗布，你超出了我的维度。我有点怕你。我是个可怜的、晕头转向的三角形，竟被一个立方体追求着！」姑娘哀叹道——只有一半是在说笑。
 
 于是我开口恳求起来。我说了些什么，无关紧要。从来都无关紧要。
 
-而那些比我明白事理的人，当时自有重要得多的话题可谈，例如：阿尔杰（Alger）将军的庸碌无能，沙夫特（Shafter）将军的吊床，「防腐牛肉」的公案，接管菲律宾是何等愚蠢，冯·迪德里希（von Diedrich）海军上将的行止，我们军营里的黄热病，还有桑普森先生与施莱先生孰先晋衔海军少将之争；总之，人人都在或多或少地嚷着要『来一场调查』，仿佛这是每场战争顺理成章的余波。
+而那些比我明白事理的人，当时自有重要得多的话题可谈，例如：阿尔杰（Alger）将军的庸碌无能，沙夫特（Shafter）将军的吊床，「防腐牛肉」的公案，接管菲律宾是何等愚蠢，冯·迪德里希（von Diedrich）海军上将的行止，我们军营里的黄热病，还有桑普森先生与施莱先生孰先晋衔海军少将之争；总之，人人都在或多或少地嚷着要「来一场调查」，仿佛这是每场战争顺理成章的余波。
 
 ### V / 五
 
@@ -1024,11 +1024,11 @@ But I suppose I had never any real chance against Peter Blagden. To begin with�
 Besides Peter was eminently likeable. At times I almost liked him myself, for all my fervent envy of his recognized depravity and of the hateful ease with which he thought of something to say in those uncomfortable moments when he and I and Stella were together. At most other times I could talk glibly enough, but before this seasoned scapegrace I was dumb, and felt my reputation to be hopelessly immaculate … If only Stella would believe me to be just the tiniest bit depraved! I blush to think of the dark hints I dropped as to entirely fictitious women who “had been too kind to me. But then”—as I would feelingly lament—“we could never let women alone, we Townsends, you know—”
 
 ===Chinese===
-不过，斯特拉的母亲已经把贝尔米德（Bellemeade）的宅子封了整年，她们要在利奇菲尔德（Lichfield）过冬；于是斯特拉——容我照搬她的原话——答应要『非常非常认真地考虑考虑』。
+不过，斯特拉的母亲已经把贝尔米德（Bellemeade）的宅子封了整年，她们要在利奇菲尔德（Lichfield）过冬；于是斯特拉——容我照搬她的原话——答应要「非常非常认真地考虑考虑」。
 
-但我想，对着彼得·布拉格登（Peter Blagden），我从来就没有过什么真正的机会。首先——虽说斯特拉本人日后自然也会从她母亲名下继承大笔钱财——彼得却是一位膝下无子的伯父独一无二的侄儿，而这位伯父据传正『在钱堆里打滚』；其次，彼得比我年长七岁，又是有名的荒唐阔少。随便哪个二十岁的姑娘，在我们两个之间犹豫，也绝没有斯特拉这么久的。她足足犹豫了一整个冬天；即便到今天，「斯特拉曾经犹豫过」这个事实，仍是一种古怪而微薄的安慰。……
+但我想，对着彼得·布拉格登（Peter Blagden），我从来就没有过什么真正的机会。首先——虽说斯特拉本人日后自然也会从她母亲名下继承大笔钱财——彼得却是一位膝下无子的伯父独一无二的侄儿，而这位伯父据传正「在钱堆里打滚」；其次，彼得比我年长七岁，又是有名的荒唐阔少。随便哪个二十岁的姑娘，在我们两个之间犹豫，也绝没有斯特拉这么久的。她足足犹豫了一整个冬天；即便到今天，「斯特拉曾经犹豫过」这个事实，仍是一种古怪而微薄的安慰。……
 
-再说，彼得这人委实讨人喜欢。有几次连我自己也几乎喜欢上他了——尽管我火热地妒羡他那公认的荒唐败行，也妒羡他那可恨的本事：每当他、我和斯特拉三人同处、冷场难堪的当口，他总能毫不费力地想出一句什么话来。在大多数别的场合，我本也能言善辩，可在这个老练的浪荡子面前，我就哑口无言，只觉得自己那清白无瑕的名声无可救药……要是斯特拉肯相信我也有那么一丁点儿堕落就好了！一想起我那些含沙射影的暗示，我至今还脸红——我影射的是一些全然子虚乌有的女人，说她们『对我实在太好了。不过话说回来』——我总要情深意切地哀叹一声——『我们汤森家的男人，你是知道的，从来丢不下女人——』
+再说，彼得这人委实讨人喜欢。有几次连我自己也几乎喜欢上他了——尽管我火热地妒羡他那公认的荒唐败行，也妒羡他那可恨的本事：每当他、我和斯特拉三人同处、冷场难堪的当口，他总能毫不费力地想出一句什么话来。在大多数别的场合，我本也能言善辩，可在这个老练的浪荡子面前，我就哑口无言，只觉得自己那清白无瑕的名声无可救药……要是斯特拉肯相信我也有那么一丁点儿堕落就好了！一想起我那些含沙射影的暗示，我至今还脸红——我影射的是一些全然子虚乌有的女人，说她们「对我实在太好了。不过话说回来」——我总要情深意切地哀叹一声——「我们汤森家的男人，你是知道的，从来丢不下女人——」
 
 ### VI / 六
 
@@ -1046,7 +1046,7 @@ One woman at least I was beginning to “let alone,” in that I was writing Bet
 So I wrote to Bettie Hamlyn on the seventh of every month—because that was her birthday—and again on the twenty-third, because that was mine. The rest of my time I gave wholeheartedly to Stella. …
 
 ===Chinese===
-至少有一个女人，我开始学着『丢得下』了——我写给贝蒂·哈姆林的信，一封比一封短。……我离开大学后不久，她母亲病倒了；如今母女俩远在科罗拉多，老太太在那边拖着一口气慢慢咽，那份磨蹭劲儿自私透顶，害得我陷入没完没了的通信。……至少，我给贝蒂写信从没误过日子，虽说写得短——自那个月亮又红又大、凶邪非常的夜晚之后，我再没见过她。我非写不可，因为她坚持要我写。
+至少有一个女人，我开始学着「丢得下」了——我写给贝蒂·哈姆林的信，一封比一封短。……我离开大学后不久，她母亲病倒了；如今母女俩远在科罗拉多，老太太在那边拖着一口气慢慢咽，那份磨蹭劲儿自私透顶，害得我陷入没完没了的通信。……至少，我给贝蒂写信从没误过日子，虽说写得短——自那个月亮又红又大、凶邪非常的夜晚之后，我再没见过她。我非写不可，因为她坚持要我写。
 
 「可是信说明不了什么呀，贝蒂。再说，我讨厌写信。」
 
@@ -1140,7 +1140,7 @@ And subsequently they were Mendelssohned out of church to the satisfaction of a 
 Yes, it was quite like other weddings. I only wonder for what conceivable reason I remember its least detail, and so vividly. For it all happened a great while ago, when—of such flimsy stuff is glory woven—Emilio Aguinaldo and Captain Coghlan were the persons most talked of in America; and when the Mazet committee was “investigating” I forget what, but with column after column about it in the papers every day; and when “Me und Gott” was a famous poem, and “to hobsonize” was the most popular verb; and when I was twenty-one. Sic transit gloria mundi, as it says in the back of the dictionary.
 
 ===Chinese===
-是的，那场婚礼同别的婚礼毫无二致。我只是纳闷，究竟为了哪门子想得出来的缘故，我竟连它最微末的细节都记得，还如此鲜活。因为这一切都发生在很久很久以前，那时候——世间的荣耀原来就是用这种薄纱货色织成的——埃米利奥·阿吉纳尔多（Emilio Aguinaldo）和科格伦舰长（Captain Coghlan）正是美洲大地上谈得最热闹的人物；那时候马泽特委员会（the Mazet committee）正『调查』着一桩什么案子——我已忘了是什么——只是报上天天连篇累牍；那时候《Me und Gott》还是一首名诗，『霍布森化』（to hobsonize，谓争相亲吻战斗英雄霍布森）还是最风行的动词；那时候，我二十一岁。尘世荣耀，转瞬即逝（Sic transit gloria mundi）——正如字典末页上印着的那句话。
+是的，那场婚礼同别的婚礼毫无二致。我只是纳闷，究竟为了哪门子想得出来的缘故，我竟连它最微末的细节都记得，还如此鲜活。因为这一切都发生在很久很久以前，那时候——世间的荣耀原来就是用这种薄纱货色织成的——埃米利奥·阿吉纳尔多（Emilio Aguinaldo）和科格伦舰长（Captain Coghlan）正是美洲大地上谈得最热闹的人物；那时候马泽特委员会（the Mazet committee）正「调查」着一桩什么案子——我已忘了是什么——只是报上天天连篇累牍；那时候《我与上帝》（Me und Gott）还是一首名诗，「霍布森化」（to hobsonize，谓争相亲吻战斗英雄霍布森）还是最风行的动词；那时候，我二十一岁。尘世荣耀，转瞬即逝（Sic transit gloria mundi）——正如字典末页上印着的那句话。
 
 ## IV / IV
 
@@ -1244,7 +1244,7 @@ And with an appreciative chuckle, Charteris sank beside me upon the bench.
 
 「我可爱的小朋友！原来你脑袋上也长着一条舌头。」
 
-「可你难道想象不出来么——圆桌骑士们聚在亚瑟王时代相当于俱乐部的地方，怎样议论兰斯洛特与圭内维尔的风流案子？还一边偷偷嗤笑？拉莫拉克还煞有见地地指出，利奥德格朗斯家的人骨子里历来有一股歪劲儿？又或者，一位罗马主妇在鸡贩摊前捅了捅鸡肋，对身旁的邻居搭话：『唉，格拉古太太，人家都说，安东尼迷那位出了名的埃及女王，简直迷得魂儿都没了。瞧那厚脸皮的货色，听说法色还泥糊糊的；当然啦，她跟凯撒闹过那么一场之后，名声也差不多荡然无存了。哦，这倒提醒我，听说你家小盖乌斯又犯哮吼了。要说*我*的家常法子呢』——如此这般，她们再摇摇摆摆地前去问芦笋的价钱。
+「可你难道想象不出来么——圆桌骑士们聚在亚瑟王时代相当于俱乐部的地方，怎样议论兰斯洛特与圭内维尔的风流案子？还一边偷偷嗤笑？拉莫拉克还煞有见地地指出，利奥德格朗斯家的人骨子里历来有一股歪劲儿？又或者，一位罗马主妇在鸡贩摊前捅了捅鸡肋，对身旁的邻居搭话：『唉，格拉古太太，人家都说，安东尼迷那位出了名的埃及女王，简直迷得魂儿都没了。瞧那厚脸皮的货色，听说肤色还泥糊糊的；当然啦，她跟凯撒闹过那么一场之后，名声也差不多荡然无存了。哦，这倒提醒我，听说你家小盖乌斯又犯哮吼了。要说*我*的家常法子呢』——如此这般，她们再摇摇摆摆地前去问芦笋的价钱。」
 
 ===Original===
 Charteris said: “Well! we need not go out of our way to meddle with the affairs of others; the entanglement is most disastrously apt to come about of itself quite soon enough. Yet a little while and Lancelot will be running Lamoracke through the body, while the King storms Joyeuse Garde; a few months and your Roman matron will weep quietly on her unshared pillow﻿—not aloud, though, for fear of disturbing the children﻿—while Gracchus is dreadfully seasick at Actium.”
@@ -1260,7 +1260,7 @@ Charteris said: “Well! we need not go out of our way to meddle with the affair
 “Nor does anything else. This fact is the chief charm of life. You will presently find, I think, that living means a daily squandering of interest upon the first half of a number of two-part stories which have not ever any sequel. Oh, my adorable boy, I envy you tonight’s misery so profoundly I am half unwilling to assure you that in the ultimate one finds a broken heart rather fattening than otherwise; and that a blighted life has never yet been known to prevent queer happenings in conservatories and suchlike secluded places or to rob a solitude à deux of possibilities. I grant you that love is a wonderful thing; but there are a many emotions which stand toward love much as the makers of certain marmalades assert their wares to stand toward butter﻿—‘serving as an excellent occasional substitute.’ At least, so you will find it. And unheroic as it is, within the month you will forget.”
 
 ===Chinese===
-「别的事也一样说不通。这个事实，正是人生头一份的魅力。你很快就会发现，依我看，所谓活着，就是天天把兴致挥霍在一连串两段式故事的前半段上，而这些故事从来就没有过下半段。哦，我可爱的小朋友，今晚你这场愁苦真叫我艳羡不已，害我几乎不忍心向你担保：到了头，人会发现一颗破碎的心与其说败人，不如说养人；一段凋残的生平，也从来没能挡住花房里以及诸如此类幽僻去处发生古怪事儿，更没能叫二人独处的幽静失去种种可能。我承认，爱是件妙东西；可是有那么许多种情感，它们之于爱，恰如某些果酱厂商夸称自家货色之于黄油——『用作偶一为之的代用品，再好不过』。至少，你会发觉如此。再说，尽管这不大英雄气概，不出一个月，你就忘了。
+「别的事也一样说不通。这个事实，正是人生头一份的魅力。你很快就会发现，依我看，所谓活着，就是天天把兴致挥霍在一连串两段式故事的前半段上，而这些故事从来就没有过下半段。哦，我可爱的小朋友，今晚你这场愁苦真叫我艳羡不已，害我几乎不忍心向你担保：到了头，人会发现一颗破碎的心与其说败人，不如说养人；一段凋残的生平，也从来没能挡住花房里以及诸如此类幽僻去处发生古怪事儿，更没能叫二人独处的幽静失去种种可能。我承认，爱是件妙东西；可是有那么许多种情感，它们之于爱，恰如某些果酱厂商夸称自家货色之于黄油——『用作偶一为之的代用品，再好不过』。至少，你会发觉如此。再说，尽管这不大英雄气概，不出一个月，你就忘了。」
 
 ===Original===
 “No﻿—I shall not quite forget,” said I.
@@ -1270,7 +1270,7 @@ Charteris said: “Well! we need not go out of our way to meddle with the affair
 ===Chinese===
 「不——我不会全然忘掉的，」我说。
 
-「那你就是加倍的不明智了。忘却，而且要快、要勤，是叫人把日子过下去的唯一法门。人在这儿；这件事在万物的永恒格局里有多要紧，兴许比人肯承认的还要更无关紧要一层；可不管怎样，人在这儿；而且在这儿，在青春短短的一小段光阴里，人有本事得到幸福。因为这是个五光十色的世界，汤森先生，总的说来，颇有许多足以迷住眼目与口胃的东西；这个世界，是用夭折于青春的人那不再可爱的尸身沤肥培沃起来的。哦，他们的棺材就层层叠叠躺在我们脚下每一寸土地里，密得像布丁里的葡萄干，我们走到哪儿便踩到哪儿。然而这些可怜的遗蜕，每一具从前都是男孩或女孩，都曾穿戴着一副能容纳这么多欢愉的身体！如今，这些白皙、颀长的身体——来不及领受那份欢愉的圆满，如今也永远领受不上了——躺在下面，躺在各自的棺材里，像一柄柄未经出鞘、在鞘中生锈的剑。与此同时，四下里处处触目都是那件还没用坏的兵器，人自然要心生好奇——于是人的手指和鼻翼时时抽动，哪怕正处在最愁苦的时刻，就跟你这会儿的动静一模一样。
+「那你就是加倍的不明智了。忘却，而且要快、要勤，是叫人把日子过下去的唯一法门。人在这儿；这件事在万物的永恒格局里有多要紧，兴许比人肯承认的还要更无关紧要一层；可不管怎样，人在这儿；而且在这儿，在青春短短的一小段光阴里，人有本事得到幸福。因为这是个五光十色的世界，汤森先生，总的说来，颇有许多足以迷住眼目与口胃的东西；这个世界，是用夭折于青春的人那不再可爱的尸身沤肥培沃起来的。哦，他们的棺材就层层叠叠躺在我们脚下每一寸土地里，密得像布丁里的葡萄干，我们走到哪儿便踩到哪儿。然而这些可怜的遗蜕，每一具从前都是男孩或女孩，都曾穿戴着一副能容纳这么多欢愉的身体！如今，这些白皙、颀长的身体——来不及领受那份欢愉的圆满，如今也永远领受不上了——躺在下面，躺在各自的棺材里，像一柄柄未经出鞘、在鞘中生锈的剑。与此同时，四下里处处触目都是那件还没用坏的兵器，人自然要心生好奇——于是人的手指和鼻翼时时抽动，哪怕正处在最愁苦的时刻，就跟你这会儿的动静一模一样。」
 
 ===Original===
 For a long while I meditated. Then I said: “I am not really miserable, because, all in all, one is content to pay the price of happiness. I have been very happy sometimes during the past year; and whatever the blind Fate that mismanages the world may elect to demand in payment, I shall not haggle. No, by heavens! I would have nothing changed, and least of all would I forget; having drunk nectar neat, one would not qualify it with the water of Lethe.”
@@ -1316,7 +1316,7 @@ And the little man wheeled and departed, leaving me to reflect, with appropriate
 
 「我倒几乎想不到您已经这般高龄。好吧，我为你预言一生：成就不会有，滋味却管够。是的，你将带着一副吃透了世味的老舌头进坟墓——这一点，我真羡慕你。我们下星期开放威洛比庄园（Willoughby Hall），你自然要来做客队伍里的一员。因为我知道你写东西；你会缠着我聊编辑们的事，还要把你那些要命的诗统统念给我听。再没有比这更叫我高兴的了。晚安，你这光彩照人的孩子。」
 
-这位小个子一个转身，径自走了，留下我怀着恰如其分的心潮细细回味：我已蒙正式邀请，即将登门造访『经济学家派』（Economist school）作家的开山鼻祖了。
+这位小个子一个转身，径自走了，留下我怀着恰如其分的心潮细细回味：我已蒙正式邀请，即将登门造访「经济学家派」（Economist school）作家的开山鼻祖了。
 
 ### IV / IV
 
@@ -1324,7 +1324,7 @@ And the little man wheeled and departed, leaving me to reflect, with appropriate
 “He said it,” I more lately observed﻿—“yes, he undoubtedly said it. And he wrote ‘Ashtaroth’s Lackey’ and ‘In Old Lichfield’ and ‘The Foolish Prince,’ and he knows all the magazine editors personally, and they are probably only too glad to oblige him about anything, and﻿—Oh, may be, it is only a dream, after all.” My heart was pounding, but not with sorrow or despair or any other maudlin passion; and Stella was now as remote from my thoughts as was Joan of Arc or Pharaoh’s daughter.
 
 ===Chinese===
-「这话是他说的，」我在许久之后回想道——「是的，千真万确是他说的。他写过《阿斯塔罗特的听差》（Ashtaroth’s Lackey），写过《古老的利奇菲尔德》（In Old Lichfield），写过《愚蠢的王子》（The Foolish Prince）；他跟所有的杂志编辑都私交甚笃，他们多半巴不得为他效任何的劳；还有——哦，说不定说到底，这只是一场梦罢了。」我的心怦怦直跳，却不是因为悲伤、绝望或任何别的自伤自怜的激情；此刻斯特拉在我的思绪里，已经遥远得同圣女贞德或法老的女儿没有两样。
+「这话是他说的，」我在许久之后回想道——「是的，千真万确是他说的。他写过《亚斯他录的跟班》（Ashtaroth’s Lackey），写过《古老的利奇菲尔德》（In Old Lichfield），写过《愚蠢的王子》（The Foolish Prince）；他跟所有的杂志编辑都私交甚笃，他们多半巴不得为他效任何的劳；还有——哦，说不定说到底，这只是一场梦罢了。」我的心怦怦直跳，却不是因为悲伤、绝望或任何别的自伤自怜的激情；此刻斯特拉在我的思绪里，已经遥远得同圣女贞德或法老的女儿没有两样。
 
 ## V / V
 
@@ -1342,9 +1342,9 @@ So I went to Willoughby Hall, which stands, as you may be aware, upon the easter
 So much had happened since then, and I felt so much older—with my existence so delightfully blighted, too—that it seemed droll to find Colonel Snawley and Dr. Jeal still sitting in arm chairs before Clarriker's Emporium, very much as I had left them there ten months ago.
 
 ===Chinese===
-于是我去了威洛比府（Willoughby Hall）——你或许知道，它坐落在费尔黑文的东郊。我的重新露面，在高年级学生和城中人士中间引起了一阵轰动；不过没过多久，他们便异口同声地宣称我"傲气得一无是处"，因为我把他们统统晾在一边，一心只顾混迹于查特里斯（Charteris）家的乡居宾客之中——当然啦，礼拜堂我还是去了一趟的：那一趟我去得未免有点儿张扬，一副王公驾临的气派（en prince），和和气气地同全体教师一一握手，而且心里完全明白，当年我自己也做学生的时候，这类场面曾给我们怎样的印象。
+于是我去了威洛比庄园（Willoughby Hall）——你或许知道，它坐落在费尔黑文的东郊。我的重新露面，在高年级学生和城中人士中间引起了一阵轰动；不过没过多久，他们便异口同声地宣称我「傲气得一无是处」，因为我把他们统统晾在一边，一心只顾混迹于查特里斯（Charteris）家的乡居宾客之中——当然啦，礼拜堂我还是去了一趟的：那一趟我去得未免有点儿张扬，一副王公驾临的气派（en prince），和和气气地同全体教师一一握手，而且心里完全明白，当年我自己也做学生的时候，这类场面曾给我们怎样的印象。
 
-从那以后，发生了这么多的事，我又自觉苍老了这么多——何况我这条命还被摧残得如此令人心醉——以至于看见斯诺利上校和吉尔医生依旧坐在克拉里克商行门前的扶手椅上，同我十个月前把他们撇在那里时几乎分毫不差，我只觉得滑稽得很。
+从那以后，发生了这么多的事，我又自觉苍老了这么多——何况我这条命还被摧残得如此令人心醉——以至于看见斯诺利上校和吉尔医生依旧坐在克拉里克商场门前的扶手椅上，同我十个月前把他们撇在那里时几乎分毫不差，我只觉得滑稽得很。
 
 ### II / II
 
@@ -1352,7 +1352,7 @@ So much had happened since then, and I felt so much older—with my existence so
 By a disastrous chance did Bettie Hamlyn spend that spring, as well as the preceding year, in Colorado with her mother, who died there that summer; and to me Fairhaven proper without Bettie Hamlyn seemed a tawdry and desolate place; and I know that but for Mrs. Hamlyn's illness—a querulous woman for whom I never cared a jot—my future life had been quite otherwise. For, as I told Bettie once, and it was true, I have found in the world but three sorts of humanity—"Myself, and Bettie Hamlyn, and the other people."
 
 ===Chinese===
-偏偏是造化作祟：贝蒂·哈姆林把那年春天——连同此前的一年——都用来在科罗拉多（Colorado）陪伴她母亲，而她母亲就在那年夏天死在了那里；于我而言，少了贝蒂·哈姆林的费尔黑文本城，便成了一处俗艳而荒凉的地方；而且我知道，倘若不是哈姆林太太害了病——那是个爱嘟囔抱怨的女人，我从来没把她放在心上——我此后的生涯本会是截然不同的另一番光景。因为正如我有一次对贝蒂说的，而且这话千真万确：我在人世间只发现过三种人类——"我自己，贝蒂·哈姆林，以及其他的人。"
+偏偏是造化作祟：贝蒂·哈姆林把那年春天——连同此前的一年——都用来在科罗拉多（Colorado）陪伴她母亲，而她母亲就在那年夏天死在了那里；于我而言，少了贝蒂·哈姆林的费尔黑文本城，便成了一处俗艳而荒凉的地方；而且我知道，倘若不是哈姆林太太害了病——那是个爱嘟囔抱怨的女人，我从来没把她放在心上——我此后的生涯本会是截然不同的另一番光景。因为正如我有一次对贝蒂说的，而且这话千真万确：我在人世间只发现过三种人类——「我自己，贝蒂·哈姆林，以及其他的人。」
 
 ===Original===
 So I still wrote to Bettie Hamlyn on the seventh of every month—because that was her birthday—and again on the twenty-third, because that was mine.
@@ -1372,9 +1372,9 @@ Meanwhile, this was the first time for many years that Willoughby Hall had been 
 And meanwhile I enjoyed myself tremendously. It was the first time I was ever thrown with people who were unanimously agreed that, after all, nothing is very serious. Mrs. Charteris, of course, was different; but she, like the others, found me divertingly naive and, in consequence, petted and cosseted me. I like petting; and since everyone seemed agreed to regard me as "the Child in the House"—that was Alicia Wade's nickname, and it clung—and to like having a child in the house, I began a little to heighten my very real boyishness. There was no harm in it; and if people were fonder of me because I sat upon the floor by preference, and drolly exaggerated what I really thought, it became a sort of public duty to do these things. So I did, and found it astonishingly pleasant.
 
 ===Chinese===
-与此同时，这还是多年以来威洛比府头一回住进了看守人以外的什么人；说句实话，面对如今住进这座古老宅邸的一班时髦人物，费尔黑文人心里颇有几分局促；于是便依照亘古相沿的老例，靠背后说人坏话来聊以自慰。
+与此同时，这还是多年以来威洛比庄园头一回住进了看守人以外的什么人；说句实话，面对如今住进这座古老宅邸的一班时髦人物，费尔黑文人心里颇有几分局促；于是便依照亘古相沿的老例，靠背后说人坏话来聊以自慰。
 
-与此同时，我自己则快活到了极点。这是我生平头一回被抛进这样一群人中间：他们异口同声地认定，归根结底，天下没有什么是了不得的大事。查特里斯太太（Mrs. Charteris）当然与此不同；但她也同旁人一样，觉得我天真得有趣，于是便宠我、惯我。我喜欢受宠；既然大家似乎一致把我看作"屋中孩童"（The Child in the House）——这是艾丽西娅·韦德（Alicia Wade）给我起的绰号，而且一叫就叫住了——又都喜欢家里有个孩子，我便开始着手稍稍渲染自己那千真万确的孩子气。这并无害处；倘若因为我偏爱坐在地板上、又滑稽地夸大自己的真实想法，人们便更加喜欢我，那么做这些事情便几乎成了一种公益义务。于是我照办不误，并且发现这样做快活得出奇。
+与此同时，我自己则快活到了极点。这是我生平头一回被抛进这样一群人中间：他们异口同声地认定，归根结底，天下没有什么是了不得的大事。查特里斯太太（Mrs. Charteris）当然与此不同；但她也同旁人一样，觉得我天真得有趣，于是便宠我、惯我。我喜欢受宠；既然大家似乎一致把我看作「屋中孩童」（The Child in the House）——这是艾丽西娅·韦德（Alicia Wade）给我起的绰号，而且一叫就叫住了——又都喜欢家里有个孩子，我便开始着手稍稍渲染自己那千真万确的孩子气。这并无害处；倘若因为我偏爱坐在地板上、又滑稽地夸大自己的真实想法，人们便更加喜欢我，那么做这些事情便几乎成了一种公益义务。于是我照办不误，并且发现这样做快活得出奇。
 
 ### IV / IV
 
@@ -1384,9 +1384,9 @@ And meanwhile too, John Charteris could never see enough of me, whom, as I today
 I went under protest; I had witnessed the butchery of so many dramas within these walls during my college days, that I knew what I must anticipate, I said. I had, as a matter of fact, always enjoyed the Opera House "shows," but I did not wish to acknowledge the harboring of such crude tastes to Charteris. In any event, at the conclusion of the second act—
 
 ===Chinese===
-与此同时，约翰·查特里斯（John Charteris）对我也是怎么看也看不够——如今我疑心，查特里斯当时是在一丝不苟地对我做研究，好把我加工成"写作素材"。至于我呢，我正狡黠地等着他哪一天当真开口，要看我带到威洛比府来的那几部手稿，等着他帮我设法刊行。所以说，我们俩是一对儿。……总之，就在斯特拉成婚之后刚刚三个星期，查特里斯把我哄进了费尔黑文的歌剧院，去看帝国剧团演出的《罗密欧与朱丽叶》（Romeo and Juliet）。
+与此同时，约翰·查特里斯（John Charteris）对我也是怎么看也看不够——如今我疑心，查特里斯当时是在一丝不苟地对我做研究，好把我加工成「写作素材」。至于我呢，我正狡黠地等着他哪一天当真开口，要看我带到威洛比庄园来的那几部手稿，等着他帮我设法刊行。所以说，我们俩是一对儿。……总之，就在斯特拉成婚之后刚刚三个星期，查特里斯把我哄进了费尔黑文的歌剧院，去看帝国剧团演出的《罗密欧与朱丽叶》（Romeo and Juliet）。
 
-我是抗议着去的；我说，大学时代我在这四堵墙里目睹过太多戏剧惨遭屠戮，早知道自己该作何指望了。事实上，歌剧院的"玩意儿"我一向是喜欢的，只是不愿向查特里斯承认，自己竟藏着这等粗俗的趣味。总之，到了第二幕落幕的时候——
+我是抗议着去的；我说，大学时代我在这四堵墙里目睹过太多戏剧惨遭屠戮，早知道自己该作何指望了。事实上，歌剧院的「玩意儿」我一向是喜欢的，只是不愿向查特里斯承认，自己竟藏着这等粗俗的趣味。总之，到了第二幕落幕的时候——
 
 ===Original===
 "By Jove!" said I, in a voice that shook a little. "She's a stunner!" I jolted out, as I proceeded to applaud, vigorously, with both hands and feet. "And who would have thought it! Good Lord, who would have thought it!"
@@ -1394,9 +1394,9 @@ I went under protest; I had witnessed the butchery of so many dramas within thes
 Charteris smiled, in that infernally patronizing way he had sometimes. "A beautiful woman, my dear boy—an inordinately beautiful woman, in fact, but entirely lacking in temperament."
 
 ===Chinese===
-"老天在上！"我用微微发颤的嗓音喊道。"她真是个绝色！"我迸出这一句，一面手脚并用地起劲鼓掌跺脚。"谁想得到呢！我的老天，谁想得到呢！"
+「老天在上！」我用微微发颤的嗓音喊道。「她真是个绝色！」我迸出这一句，一面手脚并用地起劲鼓掌跺脚。「谁想得到呢！我的老天，谁想得到呢！」
 
-查特里斯微微一笑，用的是他有时会摆出的那副可恶的屈尊俯就的架势。"是个美人，我亲爱的孩子——事实上是美得过分的女人，可惜全无气质。"
+查特里斯微微一笑，用的是他有时会摆出的那副可恶的屈尊俯就的架势。「是个美人，我亲爱的孩子——事实上是美得过分的女人，可惜全无气质。」
 
 ===Original===
 "Temperament!" I scoffed; "what's temperament to two eyes like those? Why, they're as big as golf-balls! And her voice—why, a violin—a very superior violin—if it could talk, would have just such a voice as that woman has! Temperament! Oh, you make me ill! Why, man, just look at her!" I said, conclusively.
@@ -1404,9 +1404,9 @@ Charteris smiled, in that infernally patronizing way he had sometimes. "A beauti
 Charteris looked, I presume. In any event, the Juliet of the evening stood before the curtain, smiling, bowing to right and left. The citizens of Fairhaven were applauding her with a certain conscientious industry, for they really found Romeo and Juliet a rather dull couple. The general opinion, however, was that Miss Montmorenci seemed an elegant actress, and in some interesting play, like *The Two Orphans* or *Lady Audley's Secret*, would be well worth seeing. Upon those who had witnessed her initial performance, she had made a most favorable impression in *The Lady of Lyons*; while at the Tuesday matinee, as Lady Isabel in *East Lynne*, she had wrung the souls of her hearers, and had brought forth every handkerchief in the house. Moreover, she was very good-looking—quite the lady, some said; and, after all, one cannot expect everything for twenty-five cents; considering which circumstances, Fairhaven applauded with temperate ardor, and made due allowance for Shakespeare as being a classic, and, therefore, of course, commendable, but not necessarily interesting.
 
 ===Chinese===
-"气质！"我嗤之以鼻，"跟那样一双眼睛比起来，气质算得了什么？嚯，那双眼睛有高尔夫球那么大！还有她的嗓音——嚯，一把小提琴——一把上上品的小提琴——若是会说话，准就是那个女人这样的嗓音！气质！噢，你真叫我恶心！嗨，老兄，你就瞧瞧她吧！"我作了总结。
+「气质！」我嗤之以鼻，「跟那样一双眼睛比起来，气质算得了什么？嚯，那双眼睛有高尔夫球那么大！还有她的嗓音——嚯，一把小提琴——一把上上品的小提琴——若是会说话，准就是那个女人这样的嗓音！气质！噢，你真叫我恶心！嗨，老兄，你就瞧瞧她吧！」我作了总结。
 
-我想查特里斯是瞧了。总之，当晚的朱丽叶正立在幕前，微笑着，向左右两旁鞠躬。费尔黑文的公民们正带着某种恪尽职守的勤勉为她鼓掌，因为他们实在觉得，罗密欧与朱丽叶是一对相当乏味的情侣。不过，众议一致认为，蒙莫朗西小姐（Montmorenci）看去是位优雅的女演员，倘若换一出有意思的戏，比如《两个孤儿》（The Two Orphans）或者《奥德利夫人的秘密》（Lady Audley's Secret），必定很值得一看。在看过她头一场演出的人们心里，她已经凭《里昂的女郎》（The Lady of Lyons）留下了极好的印象；而在周二的日场上，她扮演《东林怨》（East Lynne）中的伊莎贝尔夫人，更是绞拧住了满场听众的魂灵，把人人的手帕都引了出来。何况她人又生得很美——有人说，十足一位大家闺秀；再说，两毛五分钱的票价，总不能指望样样俱全；考虑到这些情形，费尔黑文便以有节制的热情鼓了掌，并对莎士比亚作了应有的宽宥——他是个经典作家，因此固然可敬可佩，却未必引人入胜。
+我想查特里斯是瞧了。总之，当晚的朱丽叶正立在幕前，微笑着，向左右两旁鞠躬。费尔黑文的公民们正带着某种恪尽职守的勤勉为她鼓掌，因为他们实在觉得，罗密欧与朱丽叶是一对相当乏味的情侣。不过，众议一致认为，蒙特莫伦西小姐（Montmorenci）看去是位优雅的女演员，倘若换一出有意思的戏，比如《两个孤儿》（The Two Orphans）或者《奥德利夫人的秘密》（Lady Audley's Secret），必定很值得一看。在看过她头一场演出的人们心里，她已经凭《里昂的女郎》（The Lady of Lyons）留下了极好的印象；而在周二的日场上，她扮演《东林怨》（East Lynne）中的伊莎贝尔夫人，更是绞拧住了满场听众的魂灵，把人人的手帕都引了出来。何况她人又生得很美——有人说，十足一位大家闺秀；再说，两毛五分钱的票价，总不能指望样样俱全；考虑到这些情形，费尔黑文便以有节制的热情鼓了掌，并对莎士比亚作了应有的宽宥——他是个经典作家，因此固然可敬可佩，却未必引人入胜。
 
 ### V / V
 
@@ -1418,11 +1418,11 @@ Charteris assumed a virtuous expression. "I don't dare tell you," said he; "you 
 Then I frowned a little. I often resented Charteris's flippant allusion to a wife whom I considered, with some reason, to be vastly too good for her husband. And I considered how near I had come to remaining with the others at Willoughby Hall—for that new game they called bridge-whist! And I decided I would never care for bridge. How on earth could presumably sensible people be content to coop themselves in a drawing-room on a warm May evening, when hardly a mile away was a woman with perfectly unfathomable eyes and a voice which was a love-song? Of course, she couldn't act, but, then, who wanted her to act? I indignantly demanded of my soul.
 
 ===Chinese===
-"怎么样？"等她隐入幕后，我问道。我说话是借着"乐队"的掩护——那是对一架非常老迈、非常虚弱的钢琴所奉上的一个客气的头衔。"怎么样，你觉得她如何——我是说，她那模样儿？谁在乎女人有没有气质呢！"
+「怎么样？」等她隐入幕后，我问道。我说话是借着「乐队」的掩护——那是对一架非常老迈、非常虚弱的钢琴所奉上的一个客气的头衔。「怎么样，你觉得她如何——我是说，她那模样儿？谁在乎女人有没有气质呢！」
 
-查特里斯装出一副道貌岸然的表情。"我可不敢说，"他说，"你忘了，我是个成了家的人。"
+查特里斯装出一副道貌岸然的表情。「我可不敢说，」他说，「你忘了，我是个成了家的人。」
 
-于是我微微皱起了眉。查特里斯动辄轻佻地提起他的太太，常叫我着恼——依我看（这看法也不无道理），她实在比她丈夫好出十万八千里。我又想到，自己方才差一点儿就跟其余的人一起留在威洛比府了——为的就是他们叫做"桥牌惠斯特"的那门新牌戏！于是我断定，桥牌这种东西，我一辈子也不会喜欢。在温暖的五月之夜，那些想必通情达理的人们，怎么竟能甘心把自己关在客厅里，而此刻不到一英里之外，便有一位眼睛深不可测、嗓音本身就是一支情歌的女人？当然啦，她不会演戏，可是——谁又要她演戏呢？我愤愤然质问自己的灵魂。
+于是我微微皱起了眉。查特里斯动辄轻佻地提起他的太太，常叫我着恼——依我看（这看法也不无道理），她实在比她丈夫好出十万八千里。我又想到，自己方才差一点儿就跟其余的人一起留在威洛比庄园了——为的就是他们叫做「桥牌惠斯特」的那门新牌戏！于是我断定，桥牌这种东西，我一辈子也不会喜欢。在温暖的五月之夜，那些想必通情达理的人们，怎么竟能甘心把自己关在客厅里，而此刻不到一英里之外，便有一位眼睛深不可测、嗓音本身就是一支情歌的女人？当然啦，她不会演戏，可是——谁又要她演戏呢？我愤愤然质问自己的灵魂。
 
 ===Original===
 One simply wanted to look at her, and hear her speak. Charteris, with his prattle about temperament, was an ass; when a woman is born with such eyes and with a voice like that, she has done her full duty by the world, and has prodigally accomplished all one has the tiniest right to expect of her.
@@ -1440,7 +1440,7 @@ I consulted my programme. It informed me, in large type at the end, that Juliet 
 And I sighed. I admitted to myself that from a woman who wilfully assumed such a name little could be hoped. Still, I would like to see her off the stage … without all those gaudy fripperies and gewgaws … merely from curiosity. … Then too, they said those actresses were pretty gay. …
 
 ===Chinese===
-我看了看节目单。它在末尾用大号字体告知我：朱丽叶是"老凯普莱特之女"，该角色由安娜贝勒·艾利斯·蒙莫朗西小姐（Annabelle Alys Montmorenci）饰演。
+我看了看节目单。它在末尾用大号字体告知我：朱丽叶是「老凯普莱特之女」，该角色由安娜贝尔·艾莉丝·蒙特莫伦西小姐（Annabelle Alys Montmorenci）饰演。
 
 于是我叹了口气。我暗自承认：一个存心给自己安上这种名字的女人，指望不得。不过，我还是愿意见见她下了台的模样……卸去那一身花里胡哨的绸衫和亮闪闪的零碎……纯粹出于好奇。……再说，人家都说，那种女演员是顶放荡的。……
 
@@ -1452,7 +1452,7 @@ And I sighed. I admitted to myself that from a woman who wilfully assumed such a
 Thereupon he paused to shake hands with Mrs. Adrian Rabbet, wife to the rector of Fairhaven.
 
 ===Chinese===
-"一场最赏心悦目的演出，"走出歌剧院时，查特里斯先生说道。"对滑稽戏，我一向怀有一种偷偷的喜爱。"
+「一场最赏心悦目的演出，」走出歌剧院时，查特里斯先生说道。「对滑稽戏，我一向怀有一种偷偷的喜爱。」
 
 说着他停下脚步，同阿德里安·拉贝特太太（Mrs. Adrian Rabbet）握手，她是费尔黑文教区牧师的太太。
 
@@ -1462,7 +1462,7 @@ Thereupon he paused to shake hands with Mrs. Adrian Rabbet, wife to the rector o
 I said that, as I remembered, it was a fox, which he hid under his cloak until the beast bit him.
 
 ===Chinese===
-"多惨的一出戏啊，"她啁啾似的说，"而且你知道吗，我怕它对年轻人的心术颇有几分败坏之虞。不，当然啦，我压根儿没想到要带孩子们来，查特里斯先生——你知道，莎士比亚的语言并不总是晦涩得足以叫人放心。再说了，正如我常常对拉贝特先生说的，一想到我们最伟大的剧作家竟是个贪杯之人，实在叫人痛心。整场戏看下来，一想到他同约翰逊博士在塔巴德客栈称兄道弟，缔结那样不合规矩的婚姻，还偷羊——呃，偷的到底是羊还是别的什么来着？——我就郁闷得不得了。"
+「多惨的一出戏啊，」她啁啾似的说，「而且你知道吗，我怕它对年轻人的心术颇有几分败坏之虞。不，当然啦，我压根儿没想到要带孩子们来，查特里斯先生——你知道，莎士比亚的语言并不总是晦涩得足以叫人放心。再说了，正如我常常对拉贝特先生说的，一想到我们最伟大的剧作家竟是个贪杯之人，实在叫人痛心。整场戏看下来，一想到他同约翰逊博士在塔巴德客栈称兄道弟，缔结那样不合规矩的婚姻，还偷羊——呃，偷的到底是羊还是别的什么来着？——我就郁闷得不得了。」
 
 我说，据我记忆所及，那是一只狐狸，他把它藏在大氅底下，直到那畜生咬了他一口。
 
@@ -1472,7 +1472,7 @@ I said that, as I remembered, it was a fox, which he hid under his cloak until t
 And she did. This led naturally to Matilda's recent and blasphemous comments on George Washington, and her observations as to the rector's dog, and little Adey's personal opinion of Elisha. And so on, in a manner not unfamiliar to fond parents. Mrs. Rabbet said toward the end that it was a most enjoyable chat, although to me it appeared to partake rather of the nature of a monologue. It consumed perhaps a half-hour; and when we two at last relinquished Mrs. Rabbet to her husband's charge, it was with a feeling not altogether unakin to relief.
 
 ===Chinese===
-"呃，无论如何，那总归是件极其可叹、又极见天才本色的事，我很是同情他的太太。"拉贝特太太叹了口气，随后——我想——还在竭力回想，莎士比亚写的究竟是《英格马尔》（Ingomar）还是《斯巴达克斯》（Spartacus）。"不过，"她收尾道，"星期四他们演《酒馆十夜》（Ten Nights in a Barroom），到时候我一定带孩子们来，因为能看到一出真正有道德、有教益的戏，我总是高兴的。这么一提我倒想起来了！我非得告诉你不可，前几天汤姆说起演员来的那些话——"
+「呃，无论如何，那总归是件极其可叹、又极见天才本色的事，我很是同情他的太太。」拉贝特太太叹了口气，随后——我想——还在竭力回想，莎士比亚写的究竟是《英格马尔》（Ingomar）还是《斯巴达克斯》（Spartacus）。「不过，」她收尾道，「星期四他们演《酒馆十夜》（Ten Nights in a Barroom），到时候我一定带孩子们来，因为能看到一出真正有道德、有教益的戏，我总是高兴的。这么一提我倒想起来了！我非得告诉你不可，前几天汤姆说起演员来的那些话——」
 
 她果真讲了。于是自然而然又引到了玛蒂尔达新近关于乔治·华盛顿的大不敬之论、她对牧师家那条狗的观察，还有小阿迪对以利沙（Elisha）的个人见解。如此等等，其套路为慈爱的父母们所司空见惯。临了，拉贝特太太说，这次谈话令人愉快之至，尽管依我看，它毋宁说更近乎一场独白。它耗去了约莫半个钟头；等到我们二人终于把拉贝特太太交还给她的丈夫照管时，心头怀着的那份感觉，已经同如释重负相去无几。
 
@@ -1486,7 +1486,7 @@ Our route from the Opera House thus led through the major part of Fairhaven, whi
 Then it befell that I made a sudden exclamation.
 
 ===Chinese===
-我们缓步走下费尔黑文唯一一条名副其实的大街。这条街从学院一路正东延伸出去，足有一英里，到头来不了了之地终结在几处精心保存的房基前——那座建筑如今也只剩下这几块房基了，殖民时代曾有若干重大事项在那里面尘埃落定。剑桥街（Cambridge Street）在那里分作一个 Y 形，其中一条岔路通往威洛比府。
+我们缓步走下费尔黑文唯一一条名副其实的大街。这条街从学院一路正东延伸出去，足有一英里，到头来不了了之地终结在几处精心保存的房基前——那座建筑如今也只剩下这几块房基了，殖民时代曾有若干重大事项在那里面尘埃落定。剑桥街（Cambridge Street）在那里分作一个 Y 形，其中一条岔路通往威洛比庄园。
 
 如此说来，我们从歌剧院回去的路，便穿过了费尔黑文的大半个城。度过了一个不寻常的纵情行乐的夜晚之后，全城此刻大都正忙着议论这出戏，忙着把猫放出去过夜。家家的屋子多半已熄了灯，将近满月的月亮，把一排又一排空茫的窗子镀上了银。四下里浮动着一股草木生长的气息，因为在费尔黑文，园子是很多的。
 
@@ -1500,9 +1500,9 @@ Then it befell that I made a sudden exclamation.
 It may be mentioned, however, that we were, at this moment, passing a tall hedge of box, set about a large garden. The hedge was perhaps five feet six in height; Charteris was also five feet six, whereas I was an unusually tall young man, and topped my host by a good half-foot.
 
 ===Chinese===
-"嗯？"查特里斯说。
+「嗯？」查特里斯说。
 
-"哦，没什么，"我明明白白地解释道。
+「哦，没什么，」我明明白白地解释道。
 
 不过不妨在此一提：此刻我们正走过一道高高的黄杨树篱，它环绕着一座大园子。那树篱约莫五英尺六英寸高；查特里斯的身高也是五英尺六英寸，而我却是个身量出奇之高的青年，比我的主人足足高出半英尺。
 
@@ -1514,11 +1514,11 @@ It may be mentioned, however, that we were, at this moment, passing a tall hedge
 "I prefer it," I insisted, "oh, yes, I really prefer it. So much milder and more wholesome, you know. I never smoke any other sort. My doctor insists on my smoking the very rankest tobacco I can get. It is much better for the heart, he says, because you don't smoke so much of it, you know. Besides," I concluded, virtuously, "it is infinitely cheaper; you can get twenty cigarettes all for five cents at some places. I really must economize, I think."
 
 ===Chinese===
-"我说，"过了一小会儿，我发话道，"我的香烟全抽光了。我要回药店去一趟，"我提议道，仿佛灵机一动，"再买一些。我留意到它还开着门呢。千万别想着等我，"我体贴入微地敦促道。
+「我说，」过了一小会儿，我发话道，「我的香烟全抽光了。我要回药店去一趟，」我提议道，仿佛灵机一动，「再买一些。我留意到它还开着门呢。千万别想着等我，」我体贴入微地敦促道。
 
-"哎呀，我的老天爷！"查特里斯脱口喊道，"拿我的抽嘛。我可以向你担保，我这烟尽可推荐——再说，家里我想各样总有的是。那家店里只卖国产烟草里头最冲的那种劣等货。"
+「哎呀，我的老天爷！」查特里斯脱口喊道，「拿我的抽嘛。我可以向你担保，我这烟尽可推荐——再说，家里我想各样总有的是。那家店里只卖国产烟草里头最冲的那种劣等货。」
 
-"我偏偏喜欢那种，"我执意道，"哦，是的，我真心喜欢。你知道，那种烟要温和得多，也有益健康得多。别的烟我从来不抽。我的医生坚持要我抽能弄到手的最冲的劣等烟。他说，那对心脏好得多，因为那样你就抽不了那么多，你懂的。再说了，"我一脸高洁地总结道，"那还便宜得没法比；有的地方五分钱就能买足二十支。我想，我实在该节俭一点儿了。"
+「我偏偏喜欢那种，」我执意道，「哦，是的，我真心喜欢。你知道，那种烟要温和得多，也有益健康得多。别的烟我从来不抽。我的医生坚持要我抽能弄到手的最冲的劣等烟。他说，那对心脏好得多，因为那样你就抽不了那么多，你懂的。再说了，」我一脸高洁地总结道，「那还便宜得没法比；有的地方五分钱就能买足二十支。我想，我实在该节俭一点儿了。」
 
 ===Original===
 Charteris turned, and with great care stared in every direction. He discovered nothing unusual. "Very well!" assented Mr. Charteris; "I, too, have an eye for bargains. I will go with you."
@@ -1528,11 +1528,11 @@ Charteris turned, and with great care stared in every direction. He discovered n
 Charteris grinned. "Immoral young rip!" said he; "I warn you, before entering the ministry, Mr. Rabbet was accounted an excellent shot."
 
 ===Chinese===
-查特里斯转过身，极其郑重地朝四面八方瞪眼望了一通。他没有发现任何异常。"很好！"查特里斯先生应道，"我也识得捡便宜的门道。我陪你同去。"
+查特里斯转过身，极其郑重地朝四面八方瞪眼望了一通。他没有发现任何异常。「很好！」查特里斯先生应道，「我也识得捡便宜的门道。我陪你同去。」
 
-"你要是真去，"我万分老实地说，"那我就虔诚地祈愿：老天为罚我没有先拧断你的脖子，叫种种倒霉事都落到我头上来吧。"
+「你要是真活着去，」我万分老实地说，「那我就虔诚地祈愿：老天为罚我没有先拧断你的脖子，叫种种倒霉事都落到我头上来吧。」
 
-查特里斯咧嘴一笑。"缺德的小坏蛋！"他说，"我警告你，拉贝特先生进教会当牧师之前，可是公认的一把神枪。"
+查特里斯咧嘴一笑。「缺德的小坏蛋！」他说，「我警告你，拉贝特先生进教会当牧师之前，可是公认的一把神枪。」
 
 ===Original===
 "Get out!" said I.
@@ -1542,9 +1542,9 @@ And the fervour of my utterance was such that Charteris proceeded to obey. "Don'
 Thereupon he turned on his heel, and went down the deserted street, singing sweetly.
 
 ===Chinese===
-"滚你的！"我说。
+「滚你的！」我说。
 
-而我这话说得又如此情辞恳切，查特里斯便当真遵命照办了。"早饭别迟到，能不迟就尽量不迟，"他和善地叮嘱道。"当然啦，你反正又在酝酿什么新花样的疯癫，明儿早上多半要派人去请我，把你从拘留所里保释出来。"
+而我这话说得又如此情辞恳切，查特里斯便当真遵命照办了。「早饭别迟到，能不迟就尽量不迟，」他和善地叮嘱道。「当然啦，你反正又在酝酿什么新花样的疯癫，明儿早上多半要派人去请我，把你从拘留所里保释出来。」
 
 说罢他脚跟一转，沿着空无一人的街道走远了，一路婉转地唱着歌。
 
@@ -1564,7 +1564,7 @@ Wait till you've come to forty year!
 ===Chinese===
 查特里斯先生唱道：
 
-"金色的鬈发盖着愚蠢的脑袋，
+「金色的鬈发盖着愚蠢的脑袋，
 
 唧唧哝哝谈情，便是你全部的快活，
 
@@ -1586,7 +1586,7 @@ Then you know the worth of a lass,
 Once you have come to forty-year."
 
 ===Chinese===
-"且让米迦勒节过去四十遭，
+「且让米迦勒节过去四十遭，
 
 灰白的头发会把头脑打扫；
 
@@ -1594,7 +1594,7 @@ Once you have come to forty-year."
 
 那时你才知道姑娘何等好，
 
-一旦你自己也挨到了四十岁才知晓。"
+一旦你自己也挨到了四十岁才知晓。」
 
 ## VI / 六
 
@@ -1768,7 +1768,7 @@ And I took my departure. My blood rejoiced, with a strange fervor, in the summer
 ===Chinese===
 她说自然拦不住，只是不许我犯傻。
 
-「因此之故，」我道，「朱丽叶必将被我永志不忘。」我微笑着挥了挥手。「再会了，卡普莱特小姐（Signorina Capulet），」我说。
+「因此之故，」我道，「朱丽叶必将被我永志不忘。」我微笑着挥了挥手。「再会了，凯普莱特小姐（Signorina Capulet），」我说。
 
 于是我便动身离去。我的血液在这夏夜的月色里，怀着一种奇异的狂热欢欣鼓舞。活着，真好。
 
@@ -1800,7 +1800,7 @@ Unaccountably, her face saddened. Then, "Signorina? Signorina?" she appraised th
 ===Chinese===
 「这么说，你不喜欢我的艺名？」我在她身旁坐下时，她问道。「呃，说到这个，我自己也不喜欢呢。」
 
-「这名字配不上你，」我抗议道——「半点儿也配不上。可话说回来，你分明当得起『意大利某家某户的一位小姐』，这你是知道的。你生得黝黑、端庄，还有——唉，你到底是何等样人，我简直没法一样样说给你听，」我抱怨道，「因为英语这东西贫乏得可恨。不过，总的说来，我愿意相信戏单上的话——是的，我十分乐意承认，你就是卡普莱特小姐（Signorina Capulet）。我记得，她就有个夜里坐在园子里的习惯。对了，」我思忖之后断言，「我确实认为，你十有八九真就是老凯普莱特的女儿。我这就打定主意，要尽早同那个放肆无礼、擅闯园子的蒙太古家小子寻衅吵上一架。说真的，他实在配不上你，你是知道的。」
+「这名字配不上你，」我抗议道——「半点儿也配不上。可话说回来，你分明当得起『意大利某家某户的一位小姐』，这你是知道的。你生得黝黑、端庄，还有——唉，你到底是何等样人，我简直没法一样样说给你听，」我抱怨道，「因为英语这东西贫乏得可恨。不过，总的说来，我愿意相信戏单上的话——是的，我十分乐意承认，你就是凯普莱特小姐（Signorina Capulet）。我记得，她就有个夜里坐在园子里的习惯。对了，」我思忖之后断言，「我确实认为，你十有八九真就是老凯普莱特的女儿。我这就打定主意，要尽早同那个放肆无礼、擅闯园子的蒙太古家小子寻衅吵上一架。说真的，他实在配不上你，你是知道的。」
 
 不知怎的，她的脸黯淡了下来。随后：「小姐？小姐？」她掂量着这个名目。「这称呼倒真有几分好听。另外那个名字才可怕呢。好吧，你若喜欢，就管我叫小姐好了。」
 
@@ -1910,7 +1910,7 @@ She gave a sobbing laugh. "Oh, the great, brave, stupid boy!" she said, and, for
 "The world," said I, in an equable tone—"My dear, I may as well warn you I am shockingly given to short and expressive terms, and as we are likely to see a deal of each other for the future, you will have to be lenient with them—accordingly, I repeat, the world may be damned."
 
 ===Chinese===
-「亲爱的，」她答道，「你乐意见我说自己是老凯普莱特的女儿——可我若真是个凯普莱特，你若真是个蒙太古，你难道看不出，事情会好办多少么？可我们并不属于两个敌对的家族，我们属于两个敌对的世界，属于两个毫无共同之处、也永不会有共同之处的世界。同它们相比，我们太弱小了，博比——我这个广大、黑暗、卑污的世界，你永远沉沦不进去；你那个欢快的小世界，我也永远攀不上去——你的世界容不下我，哪怕——哪怕——」可那后半句终究没有说出来。
+「亲爱的，」她答道，「你乐意管我叫老凯普莱特的女儿——可我若真是个凯普莱特，你若真是个蒙太古，你难道看不出，事情会好办多少么？可我们并不属于两个敌对的家族，我们属于两个敌对的世界，属于两个毫无共同之处、也永不会有共同之处的世界。同它们相比，我们太弱小了，博比——我这个广大、黑暗、卑污的世界，你永远沉沦不进去；你那个欢快的小世界，我也永远攀不上去——你的世界容不下我，哪怕——哪怕——」可那后半句终究没有说出来。
 
 「至于那个世界，」我用平心静气的口吻说——「亲爱的，我不妨预先警告你，我这人糟糕透顶地爱用些简短有力的话儿，既然往后咱们少不得要多多彼此厮守，你只得对它们宽容些——因此之故，我再说一遍，世界就让它见鬼去吧。」
 
@@ -1924,7 +1924,7 @@ There was a long silence. Then, "I belonged to your world once, you know."
 "And yet—you never asked—"
 
 ===Chinese===
-我怀着难以言喻的满足，放声笑了。「他们谁都不要你！」我喊道。「我的老天，我倒真想见识见识一个容不下你的世界！啊，小姐，我再明白不过：你根本不知道自己是个怎样的美人，怎样的——怎样的——老天爷，当初发明英语的那个人，想象力可真是贫乏得可以！嗐，你只消让人瞧上一眼，心肝儿——只消让人瞧上一眼，世界便拜倒在你脚下了——我的世界，你本来就理应属于它；我的世界，你即将住进去、为它增光；我的世界，过不了多久，就要为了我这个笨手笨脚、蠢头蠢脑、偏又鸿运当头的家伙，妒忌得发狂！」随后我笑着，把她嘲弄了一番。
+我怀着难以言喻的满足，放声笑了。「容不下你！」我喊道。「我的老天，我倒真想见识见识一个容不下你的世界！啊，小姐，我再明白不过：你根本不知道自己是个怎样的美人，怎样的——怎样的——老天爷，当初发明英语的那个人，想象力可真是贫乏得可以！嗐，你只消让人瞧上一眼，心肝儿——只消让人瞧上一眼，世界便拜倒在你脚下了——我的世界，你本来就理应属于它；我的世界，你即将住进去、为它增光；我的世界，过不了多久，就要为了我这个笨手笨脚、蠢头蠢脑、偏又鸿运当头的家伙，妒忌得发狂！」随后我笑着，把她嘲弄了一番。
 
 接着是长长的沉默。随后：「我从前也是属于过你的世界的，你知道。」
 
@@ -2122,7 +2122,7 @@ The garden noises lisped about us in the long silence that fell. Then the far-of
 ===Chinese===
 「小姐，」我又说了一遍，毅然微笑着，「我想我明白。」我把她的双手握进我手里，轻轻笑了一声。「可是，哦，亲爱的，亲爱的，」我说，「你原该告诉我，你爱着另一个男人；因为你已由着我爱了你整整一个礼拜，而如今我想，我恐怕要一直爱你，爱到我死。」
 
-「爱他！」她应声道。「哦，亲爱的男孩，亲爱的男孩，好一位加拉哈德（Galahad）呀！我不认为内德除了父亲的钱，还曾把心上过别的什么；而我——哎呀，你也见过他了。我*怎么可能*爱他呢？」她问，简单得像个孩子。
+「爱他！」她应声道。「哦，亲爱的男孩，亲爱的男孩，好一位加拉哈德（Galahad）呀！我不认为内德除了父亲的钱，还曾把别的什么放在心上过；而我——哎呀，你也见过他了。我*怎么可能*爱他呢？」她问，简单得像个孩子。
 
 ===Original===
 I bowed my head. “And yet—” said I. Then I laughed again, somewhat bitterly. “Don’t let’s tell stories, Mrs. Lethbury,” I said; “it is kindly meant, I know, but I remember you now. I even danced with you once, some seven years ago—yes, at the Green Chalybeate. I remember the night, for a variety of reasons. You are Alfred Van Orden’s daughter; your father is a wealthy man, a very wealthy man; and yet, when your—your husband disappeared you followed him—to become a strolling actress. Ah, no, a woman doesn’t sacrifice everything for a man in the way you have done, unless she loves him.”
@@ -2172,13 +2172,13 @@ I was remembering many things. I remembered Lethbury, a gross man, superfluously
 ===Chinese===
 「你丈夫，」我赶忙说，「他不爱你？他——他对你不忠？」
 
-「不，」她答道；「有一位福特斯库小姐（Fortescue）——她演二路角色——」
+「不，」她答道；「有一位福特斯丘小姐（Fortescue）——她演二路角色——」
 
 ===Original===
 “Ah, my dear, my dear!” I cried, with a shaking voice; “come away, Signorina—come away with me! He *doesn’t* need you—and, oh, my dear, I need you so! You can get your divorce and marry me. Ah, Signorina, come away—come away from this squalid life that is killing you, to the world you are meant for, to the life you hunger for! Come back to the clean, lighthearted world you love, the world that is waiting to pet and caress you just as it used to do—our world, Signorina! You don’t belong here with—with the Fortescues. You belong to us.”
 
 ===Chinese===
-「啊，亲爱的，亲爱的！」我喊道，嗓音发颤；「跟我走吧，小姐——跟我一起走吧！他*并不*需要你——而，哦，亲爱的，我多么需要你！你可以离婚，然后嫁给我。啊，小姐，走吧——离开这桩正把你折磨至死的污糟生活，到那个生来属于你的世界里去，到你所渴望的那种生活里去！回到你爱的那个干净、无忧无虑的世界里来吧，那个世界正等着宠你疼你，一如它从前那样——我们的世界，小姐！你不属于这里，不同——不同福特斯库之流在一起。你属于我们。」
+「啊，亲爱的，亲爱的！」我喊道，嗓音发颤；「跟我走吧，小姐——跟我一起走吧！他*并不*需要你——而，哦，亲爱的，我多么需要你！你可以离婚，然后嫁给我。啊，小姐，走吧——离开这桩正把你折磨至死的污糟生活，到那个生来属于你的世界里去，到你所渴望的那种生活里去！回到你爱的那个干净、无忧无虑的世界里来吧，那个世界正等着宠你疼你，一如它从前那样——我们的世界，小姐！你不属于这里，不同——不同福特斯丘之流在一起。你属于我们。」
 
 ===Original===
 I sprang to my feet. “Come now!” said I. “There’s Anne Charteris; she is a good woman, if ever lived one. She used to know you, too, didn’t she? Well, then, come with me to her, dearest—and tonight! You shall see your father tomorrow. Your father—why, think how that old man loves you, how he has longed for you, his only daughter, all these years. And I?” I spread out my hands, in the tiniest, impotent gesture. “I love you,” I said, simply. “I cannot do without you, heart’s dearest.”
@@ -2474,7 +2474,7 @@ And a number of persons, in fine, were so misguided as to enthuse over the resul
 ===Chinese===
 换句话说，这本书是天字第一号脱缰野马似的胡话，根基是我对绿铁泉的那点稚嫩回忆——日后我才发现，半点也谈不上准确——书里的好人个个雄辩滔滔，坏人则一概妙语如珠、放浪而且愚钝。当然，我还安插了一位堕落的贵族，凑足上流社会必需的那一笔点缀；再用些法文、些植物学，加一小撮「多莉对话」（Dolly Dialogues）式的俏皮来给这一锅调味；又在得体的间隔处，插进顶顶诗意的写景，好教读者跳读它们的时候，眼睛也能怡然小憩。书中还备足了在不高雅题目上打滚的份量，保准赢得女学生们的选票。
 
-总而言之，竟有一批人糊涂到为这个成果『兴奋若狂』的地步。这个动词是我斟酌再三才选定的，因为他们无一例外，正是那种惯会『兴奋若狂』的人。
+总而言之，竟有一批人糊涂到为这个成果「兴奋若狂」的地步。这个动词是我斟酌再三才选定的，因为他们无一例外，正是那种惯会「兴奋若狂」的人。
 
 ### V / 五
 
@@ -2618,7 +2618,7 @@ And whose weak mouth so many men have kissed.”
 I shook hands. “I trust you had not entirely stripped me of my reputation?”
 
 ===Chinese===
-「我们正说起你呢，」我到达那天下午，哈德雷斯太太对我说——「布朗什（Blanche）同我正谈论你，汤森先生，恰恰在我们听见你车轮声的那一刻。」
+「我们正说起你呢，」我到达那天下午，哈德雷斯太太对我说——「布兰奇（Blanche）同我正谈论你，汤森先生，恰恰在我们听见你车轮声的那一刻。」
 
 我同她握了握手。「但愿你们还没有把我的名声剥夺得一干二净？」
 
@@ -3052,7 +3052,7 @@ I was uncomfortable. Yet at bottom it was the theatric value of this scene which
 ===Chinese===
 我很局促。然而说到底，给我印象最深的，倒是这一幕的戏剧价值——她的愁苦四周，处处是欢声与光彩。我果然不看她。她怎么吩咐，我便怎么做。
 
-「我从前也是骄傲的。如今我一点骄傲也没有了。你说你必须离开我。哦，最亲爱的孩子，你若知道没有你我会多么不快活，你就走不成了。心肝儿，你总该如何我爱你。我时时刻刻盼着同你在一起，哪怕远远看你一眼也是桩乐事。我知道，要求你、指望你永远爱我，是不应该的；可是这实在太难了。」
+「我从前也是骄傲的。如今我一点骄傲也没有了。你说你必须离开我。哦，最亲爱的孩子，你若知道没有你我会多么不快活，你就走不成了。心肝儿，你总该知道我有多爱你。我时时刻刻盼着同你在一起，哪怕远远看你一眼也是桩乐事。我知道，要求你、指望你永远爱我，是不应该的；可是这实在太难了。」
 
 「没有用的，吉尔——」
 
@@ -3068,9 +3068,9 @@ Then Armitage came smirking for his dance. Gillian Hardress rose, and her fan sh
 She was gone. I felt that I had managed affairs rather crudely, but it was the least unpleasant way out, and I simply had not dared to trust myself alone with her. So I made the best of an ill bargain, and remodeled the episode more artistically when I used it later, in *Afield*.
 
 ===Chinese===
-她的声音就这样絮絮不已，而我始终不看她。那声音里没有任何一种激情。那不过是某只受伤的牲口冗长而单调的哀鸣。……记得那晚乐队奏的是《蓝色圆舞曲》（Valse Bleu）。它奏了不知多少个世纪，那低低的声音则始终在向我哀求。不错，那是说不出的难受；可在我心底，始终有另一个并非我自己的存在，在逐条记录着我的确切感受，因为将来某一天，它们或许用得上——用在我已拟好评纲的那本书上。「没有用的，吉尔。」我只顾固执地一遍遍重复。
+她的声音就这样絮絮不已，而我始终不看她。那声音里没有任何一种激情。那不过是某只受伤的牲口冗长而单调的哀鸣。……记得那晚乐队奏的是《蓝色圆舞曲》（Valse Bleu）。它奏了不知多少个世纪，那低低的声音则始终在向我哀求。不错，那是说不出的难受；可在我心底，始终有另一个并非我自己的存在，在逐条记录着我的确切感受，因为将来某一天，它们或许用得上——用在我已拟好提纲的那本书上。「没有用的，吉尔。」我只顾固执地一遍遍重复。
 
-这时阿米蒂奇（Armitage）含着傻笑，来请她跳属于他的那支舞。吉莲·哈德雷斯站起身来，扇子啪地一合，像一声明快的枪响。她通身缟素，那一整刻里，她比我此生见过的任何女人都美。
+这时阿米蒂奇（Armitage）含着傻笑，来请她跳属于他的那支舞。吉莲·哈德雷斯站起身来，扇子啪地一合，像一声明快的枪响。她通身一袭黑衣，那一整刻里，她比我此生见过的任何女人都美。
 
 「是啊，这支是我们的舞，」她容光焕发地说。「我还当你把我忘了呢，阿米蒂奇先生。好啦！再会，汤森先生。咱们这番小小的交谈十分有意思——是不是？哦，这条裙子*老是*碍我的事——」
 
@@ -3222,7 +3222,7 @@ But I looked down moodily, “That,” said I, as a series of small explosions p
 ===Chinese===
 「妈妈在那儿呢！」她激动地喊道；「在那儿！」她指着一个健硕的妇人。那妇人头上裹着条紫披巾，正绞着双手，绞得那般起劲，全不顾其中一只手里还提着一只鸟笼。「她还救出了比尔·布莱恩（Bill Bryan）呢！」
 
-「既然如此，」我说，「那把这一家剩下的成员救出来，分明便是我的本分了。」「你瞧，」我接着说，一面俯身探进天窗口，去拽那道梯子，「这玩意儿不过二十英尺上下；旅馆厨房那一翼，同它背后那座房子的后墙，相距比这还短那么一点儿；拿它当桥，我想我们过得去。横竖再过半个钟头，这屋顶就要完蛋，所以极值得一试。」我把梯子往上抽。
+「既然如此，」我说，「那把这一家剩下的成员救出来，分明便是我的本分了。你瞧，」我接着说，一面俯身探进天窗口，去拽那道梯子，「这玩意儿不过二十英尺上下；旅馆厨房那一翼，同它背后那座房子的后墙，相距比这还短那么一点儿；拿它当桥，我想我们过得去。横竖再过半个钟头，这屋顶就要完蛋，所以极值得一试。」我把梯子往上抽。
 
 ===Original===
 Then I dragged this ladder down the gentle slant of the roof, through a maze of ghostly chimneys and dim skylights, to the kitchen wing, which was a few feet lower than the main body of the building. I skirted the chimney and stepped lightly over the eaves, calling, “Now then!” when a muffled cry, followed by a crash in the courtyard beneath, shook my heart into my mouth. I turned, gasping; and found the girl lying safe, but terrified, on the verge of the roof.
@@ -3434,7 +3434,7 @@ For she is to each man the one woman that he might have loved perfectly. She is 
 “And why not? as the March Hare very sensibly demanded.” But now my voice was earnest. “Yes, I believe that Helen always comes. Is it simply a proof that I, too, am qualified to sit next to the Hatter?” I spread out my hands in a helpless little gesture. “I do not know. But I believe that she will come—and by and by pass on, of course, as Helen always does.”
 
 ===Chinese===
-「是啊——像毕达哥拉斯（Pythagoras）。」她说，有点信口胡谄。「哦，我懂的。这里头一定真有些名堂，我时常想，因为有的时候，你确实记得自己从前干过某件事。」
+「是啊——像毕达哥拉斯（Pythagoras）。」她说，有点信口胡诌。「哦，我懂的。这里头一定真有些名堂，我时常想，因为有的时候，你确实记得自己从前干过某件事。」
 
 「为什么不呢？——三月兔（March Hare）当年便问得极有见地。」不过此刻，我的语气是恳切的。「是的，我相信海伦总会来。那么，这是不是恰好证明，我也够资格坐到帽匠（Hatter）旁边去了呢？」我摊开双手，做了个无可奈何的小手势。「我不知道。可是我相信她会来——然后，当然，过些时便又过去了，海伦向来如此。」
 
@@ -3674,7 +3674,7 @@ I wheeled at the door.
 ===Chinese===
 我在门口转过身来。
 
-「顺便说一句，我同你也到此为止了，约翰。我喜欢你，诸如此类的话自然还有；我也真心倾慕我那位大礼帽底下卖弄风情的姑娘（chimney-pot coquette）——这人你还没听说过——可是说到底，大洋那头有的是活生生的人。而且老天在上，哪怕在酒里泡了两年、追了两年早被人追惯了的女人——喏，即便到如今，我也还是那活生生的人里头的一个。所以我同你、同这套没完没了的游戏人间，一并到此为止——！」
+「顺便说一句，我同你也到此为止了，约翰。我喜欢你，诸如此类的话自然还有；我也真心倾慕我那位屋顶烟囱丛里卖弄风情的姑娘（chimney-pot coquette）——这人你还没听说过——可是说到底，大洋那头有的是活生生的人。而且老天在上，哪怕在酒里泡了两年、追了两年早被人追惯了的女人——喏，即便到如今，我也还是那活生生的人里头的一个。所以我同你、同这套没完没了的游戏人间，一并到此为止——！」
 
 ===Original===
 “The Declaration of Independence,” Charteris observed, “is undoubtedly the best thing in imaginative literature that we Americans have as yet accomplished; but I am sufficiently familiar with it, thank you, and I find, with age, that only the more untruthful platitudes are endurable. Oh, I predicted for you, at our first meeting, a life without achievements but of gusto! Now, it would appear, you plan to prance among an interminable saturnalia of the domestic virtues. So be it! but I warn you that the house of righteousness is but a wayside inn upon the road to being a representative citizen.”
@@ -3988,7 +3988,7 @@ I said nothing. It seemed expedient.
 “Well, he isn’t the least bit dissipated now. You know he isn’t. That is the first big thing I have done.” Stella checked it off with a small, spear-pointed, glinting fingernail. “Then—oh, I have helped him in lots of ways. He is doing splendidly in consequence; and it is my part to see that the proper people are treated properly.”
 
 ===Chinese===
-「喏，他如今一星半点儿也不放荡了。你知道他不放了。这是我办成的头一件大事。」斯特拉扳着一根小小的、尖如矛头、莹莹发亮的指甲，把它记上了账。「然后——哦，我在好些方面都帮衬过他。他因此干得有声有色；而我的本分，便是看着该受礼遇的人，都得到应有的礼遇。」
+「喏，他如今一星半点儿也不放荡了。你知道他不放荡了。这是我办成的头一件大事。」斯特拉扳着一根小小的、尖如矛头、莹莹发亮的指甲，把它记上了账。「然后——哦，我在好些方面都帮衬过他。他因此干得有声有色；而我的本分，便是看着该受礼遇的人，都得到应有的礼遇。」
 
 ===Original===
 Stella reflected a moment. “There was the last appointment, for instance. I found that the awarding of it lay with that funny old Judge Willoughby, with the wart on his nose, and I asked him for it—not the wart, you understand—and got it. We simply had him to dinner, and I was specially butterfly; I fluttered airily about, was as silly as I knew how to be, looked helpless and wore my best gown. He thought me a pretty little fool, and gave Peter the appointment. That is only an instance, but it shows how I help.” Stella regarded me, uncertainly. “Why, but an authorman ought to understand!”
@@ -5504,7 +5504,7 @@ She preserved a discreet silence.
 
 「可我不能——」我斩钉截铁地说。
 
-「不能，」她应声念了一遍。前文还不曾提到，罗瑟琳生得标致。而此刻她正噘着嘴，标致得格外分明。于是——「——假装总行，」我补了一句。
+「不能，」她应声念了一遍。前文还不曾提到，罗瑟琳生得标致。而此刻她正噘着嘴，标致得格外分明。于是——「——假装，」我补了一句。
 
 她谨慎地保持了沉默。
 
@@ -5586,7 +5586,7 @@ I dodged exactly in time; and the pine-cone splashed into the hazard.
 "Letters," Rosalind confided, to one of the pines, "are so unsatisfactory. They mean so little."
 
 ===Chinese===
-「事情是这样的，」我接着讲，「由于男方身体欠安，在——在事情还没有多少长进之前，他们足有整整一年天各一方。后来事情果真长进了，长进又多半是靠书信。所以这故事才收梢在那么大的一包东西上。
+「事情是这样的，」我接着讲，「由于男方身体欠安，在——在事情还没有多少长进之前，他们足有整整一年天各一方。后来事情果真长进了，长进又多半是靠书信。所以这故事才收梢在那么大的一包东西上。」
 
 「书信啊，」罗瑟琳向其中一株松树吐露心曲，「实在寡淡得很。它们的分量太轻了。」
 
@@ -6014,7 +6014,7 @@ The Indulgences of Ole-Luk-Oie
 ===Chinese===
 「『它们一左一右，立在壁炉架的两角上，』我说；『蓝的一只里，她装火柴，另一只里——』
 
-「『红的一只里她装扣子，』斯特拉说——『又大又亮的白扣子，带四个孔的，都是从你的内衣上掉下来的，等着重新钉回去。有一天你吞了其中一颗，我记得，因为你荡吊床的时候，偏要把它含在嘴里。你当真以为这下必死无疑了，便跪在枯叶子里，求上帝别让它要了你的命。』」
+「『红的一只里她装扣子，』斯特拉说——『又大又亮的白扣子，带四个孔的，都是从你的内衣上掉下来的，等着重新钉回去。有一天你吞了其中一颗，我记得，因为你荡吊床的时候，偏要把它含在嘴里。你当真以为这下必死无疑了，便跪在枯叶子里，求上帝别让它要了你的命。』
 
 ===Original===
 “ ‘But you weren’t there,’ I protested; ‘nobody was there. So nobody ever knew anything about it, though may be you﻿—’ For I had just remembered that Stella was dead, only I knew it was against some rule to mention it.
@@ -6024,7 +6024,7 @@ The Indulgences of Ole-Luk-Oie
 ===Chinese===
 「『可你当时并不在场，』我提出异议；『谁也不在场。所以这件事从来无人知晓半点风声，虽说兴许你——』因为我恰好想起斯特拉已经死了，只是我知道，提起这事触犯了某条规矩。
 
-「『嗯，不管怎么说，我如今*是*在这儿了，』斯特拉说，『而且睡梦神心肠好；依我想，咱们最好这就去把那头大野猪猎了，因为芥末罐上画的人，干的向来就是这个。』」
+「『嗯，不管怎么说，我如今*是*在这儿了，』斯特拉说，『而且睡梦神心肠好；依我想，咱们最好这就去把那头大野猪猎了，因为芥末罐上画的人，干的向来就是这个。』
 
 ===Original===
 “ ‘But how did you come hither, O my dear﻿—?’
@@ -6062,7 +6062,7 @@ The Indulgences of Ole-Luk-Oie
 “It is a picture of the Royal Hotel, you may remember, as it used to be a good ten years ago. Both fountains were playing in the sunlight﻿—they were torn down when I was at college, and I had almost forgotten their existence; and elegant and languid ladies were riding by, in victorias, and under tiny parasols trimmed with fringe, and all these ladies wore those preposterously big sleeves they used to wear then; and men in little visored skull caps were passing on tall old-fashioned bicycles, just as they do in the picture. Even the silk-hatted gentleman in the corner, pointing out the beauties of the building with his cane, was there.
 
 ===Chinese===
-「那是一幅皇家旅馆的画，你或许记得，画的是足足十年前的旧观。两座喷泉都在日光里喷着水——它们在我上大学那年拆掉了，我几乎忘了它们的存在；优雅而慵懒的太太们乘着维多利亚式敞篷马车驶过，顶着镶流苏的小阳伞，这些太太个个穿着当年那种大得离谱的袖子；戴小帽檐便帽的男人们骑着高大的老式自行车经过，同画上画的分毫不差。连角落里那位戴大礼帽的绅士——正用手杖指点着这座建筑的种种好处——也在原处。」
+「那是一幅皇家旅馆的画，你或许记得，画的是足足十年前的旧观。两座喷泉都在日光里喷着水——它们在我上大学那年拆掉了，我几乎忘了它们的存在；优雅而慵懒的太太们乘着维多利亚式敞篷马车驶过，顶着镶流苏的小阳伞，这些太太个个穿着当年那种大得离谱的袖子；戴小帽檐便帽的男人们骑着高大的老式自行车经过，同画上画的分毫不差。连角落里那位戴大礼帽的绅士——正用手杖指点着这座建筑的种种好处——也在原处。
 
 ===Original===
 “And Stella and I walked past the margin of the picture, and so on down the boardwalk to the other hotel, to look for our parents. And we agreed not to tell anyone that we had ever grown up, but just to let it be a secret between us two; and we were to stay in the picture forever, and grow up all over again, only we would arrange everything differently. And Stella was never to go driving on the twenty-seventh of April, so that we would be quite safe, and would live together for a long, long while.
@@ -6106,7 +6106,7 @@ But those lights had made an astonishing difference. And so, “But why not?” 
 ===Chinese===
 「她决计到不了那步田地——上天保佑她！——只要那男人没出息得够格。」
 
-「我很高兴，我们俩在这上头竟如此彻底地一致。因为凭我的名誉说，我相信这种对女人高深莫测的普遍信仰，正是较弱的那一性别串通密谋的结果；而且每一位做母亲的，都不知怎么负着一纸盟约，要把这信仰灌输进尚未成熟的男性头脑。这套伎俩显然发源于中世纪，因为在那以前，似乎谁也不曾想到女人有什么特别复杂之处。虽说呢，说句公道话，卡图卢斯（Catullus）如今——」
+「我很高兴，我们俩在这上头竟如此彻底地一致。因为凭我的名誉说，我相信这种对女人高深莫测的普遍信仰，正是较弱的那一性别串通密谋的结果；而且每一位做母亲的，都不知怎么负着一纸盟约，要把这信仰灌输进尚未成熟的男性头脑。这套伎俩显然发源于中世纪，因为在那以前，似乎谁也不曾想到女人有什么特别复杂之处。虽说呢，说句公道话，卡图卢斯（Catullus）嘛——」
 
 ===Original===
 “This is not a time for pedantry. I don’t in the least care what Catullus or anyone else observed concerning anything﻿—”
@@ -6794,7 +6794,7 @@ I am abysmally sure she never grew accustomed to being waited on by any servant 
 Finally Mrs. Vokins considered that “a good woman’s place was right in her own home, with a nice clean kitchen,” and was used to declare that the fummadiddles of Mrs. Carrie Nation—who was in New York that winter, you may remember, advocating Prohibition—would never have been stood for where Mrs. Vokins was riz. Them Yankee hussies, she estimated, did beat her time.
 
 ===Chinese===
-末了，沃金斯太太持这样的见解：「好女人的本分，就在自己家里，守着一间干净的好厨房」；她还惯常宣称，卡丽·内申太太（Mrs. Carrie Nation）那套瞎折腾的名堂——你或许记得，那年冬天她正在纽约鼓吹禁酒——倘在沃金斯太太从小长大的地方，是断断容不下的。照她估量，「那些北佬浪娘们儿，还真比她有两下子」。
+末了，沃金斯太太持这样的见解：「好女人的本分，就在自己家里，守着一间干净的好厨房」；她还惯常宣称，卡丽·内申太太（Mrs. Carrie Nation）那套瞎折腾的名堂——你或许记得，那年冬天她正在纽约鼓吹禁酒——倘在沃金斯太太从小长大的地方，是断断容不下的。照她估量，「那些北佬浪娘们儿，可真是叫她大开眼界」。
 
 ### III / 三
 
@@ -7328,7 +7328,7 @@ Mrs. Hardress said: “You have planned to marry. It is time the prodigal marry
 
 ===Chinese===
 
-「仿佛我在乎那个造物似的！她的事早了结了。可如今我们到了美国，汤森先生眼下不想沾什么纠葛，免得碍了一门有利可图的亲事。于是他懊悔之情发作了——发作得真是恰到好处。这一点我不是从头到尾一清二楚么，杰克？」吉莲笑了起来。
+「仿佛我在乎那个造物似的！她的事早了结了。可如今我们到了美国，汤森先生眼下不想沾什么纠葛，免得碍了一门有利可图的亲事。于是他懊悔之情发作了——发作得真是恰到好处。」吉莲笑了起来。「而且他发现，贾斯珀·哈德雷斯是个比他强得多的男人。这一点我不是从头到尾一清二楚么，杰克？」
 
 ===Original===
 
@@ -7824,7 +7824,7 @@ I was down—as the phrase runs—in the twinkling of a bedpost. On which side o
 “—For I am sure,” the girl continued, “that I—that Margaret, I should say—would not object in the least to your seeing the gardens, since they interest you so tremendously. I’m Avis Beechinor, you know—Miss Hugonin’s cousin. So, if you like, we will consider that a proper introduction, Mr. Townsend, and I will show you the gardens, if—if you really care to see them.”
 
 ===Chinese===
-「——因为我确信，我——呃，该说玛格丽特（Margaret）——准不会有一丝一毫介意您来游园，既然您对园子的兴味这样浓。我是艾维斯·比奇诺（Avis Beechinor），您知道——休戈宁小姐的表妹。那么，您若愿意，咱们便不妨把方才这番话当作一场正式的引见，汤森先生，由我领您游园——倘若——倘若您当真想看的话。」
+「——因为我确信，我——呃，该说玛格丽特（Margaret）——准不会有一丝一毫介意您来游园，既然您对园子的兴味这样浓。我是艾维斯·比奇诺（Avis Beechinor），您知道——休戈宁小姐的表亲。那么，您若愿意，咱们便不妨把方才这番话当作一场正式的引见，汤森先生，由我领您游园——倘若——倘若您当真想看的话。」
 
 ===Original===
 My face, I must confess, had fallen slightly. Up to this moment, I had not a suspicion but that it was Miss Hugonin I was talking to: and I now reconsidered, with celerity, the information Byam had brought me from Selwoode.
@@ -7836,7 +7836,7 @@ My face, I must confess, had fallen slightly. Up to this moment, I had not a sus
 “For, when I come to think of it,” I reflected, “he simply said she was older than Miss Hugonin. I embroidered the tale so glibly for Peter’s benefit that I was deceived by my own ornamentations. I had looked for corkscrew ringlets and false teeth agleam like a new bathtub in Miss Hugonin’s cousin—not an absolutely, supremely, inexpressibly unthinkable beauty like this!” I cried, in my soul. “Older! Why, good Lord, Miss Hugonin must be an infant in arms!”
 
 ===Chinese===
-「因为细想起来，」我反省道，「他分明只说了她比休戈宁小姐年长。这段话我为了说给彼得听，添枝加叶编得那样顺溜，到头来竟连自己也着了自家花巧的道。我原只当休戈宁小姐这位表妹，该顶着螺旋卷的发圈，一口假牙亮得赛过新浴缸——哪里想得到，竟是这样一位绝对、超绝、难以言传、不可思议的美人！」我在心里喊道。「年长！嗐，老天爷，那位休戈宁小姐岂不还得裹在襁褓里！」
+「因为细想起来，」我反省道，「他分明只说了她比休戈宁小姐年长。这段话我为了说给彼得听，添枝加叶编得那样顺溜，到头来竟连自己也着了自家花巧的道。我原只当休戈宁小姐这位表亲，该顶着螺旋卷的发圈，一口假牙亮得赛过新浴缸——哪里想得到，竟是这样一位绝对、超绝、难以言传、不可思议的美人！」我在心里喊道。「年长！嗐，老天爷，那位休戈宁小姐岂不还得裹在襁褓里！」
 
 ===Original===
 But my audible discourse was prefaced with an eloquent gesture. “If I’d care!” I said. “Haven’t I already told you I was a connoisseur in gardens? Why, simply look, Miss Beechinor!” I exhorted her, and threw out my hands in a large pose of admiration. “Simply regard those yew-hedges, and parterres, and grassy amphitheatres, and palisades, and statues, and cascades, and everything—*everything* that goes to make a formal garden the most delectable sight in the world! Simply feast your eyes upon those orderly clipped trees and the fantastic patterns those flowers are laid out in! Why, upon my word, it looks as if all four books of Euclid had suddenly burst into blossom! And you ask me if I would *care*! Ah, it is evident *you* are not a connoisseur in gardens, Miss Beechinor!”
@@ -8082,7 +8082,7 @@ But she did come. She was very much surprised to see me.
 ===Original===
 She reached for it. Our hands touched, with the usual result to my pulses. Also, there were the customary manual tinglings.
 ===Chinese===
-她伸手来接。我们的手碰到了一处，我的脉搏照例起了照例的动静。此外，指掌之间，也照例窜过那一阵熟悉的酥麻。
+她伸手来接。我们的手碰到了一处，我的脉搏照例起了惯常的动静。此外，指掌之间，也照例窜过那一阵熟悉的酥麻。
 
 ===Original===
 “You are very kind,” was her observation, “for I am wondering which one of the two he will marry.”
@@ -8107,7 +8107,7 @@ Afterward she opened the book, and turned over its pages expectantly, and flushe
 ===Original===
 And then, and not till then, my heart consented to resume its normal functions. And then, also, “These iron spikes—” said its owner.
 ===Chinese===
-直到这时，也直到这时，我那颗心才肯重新履行它正常的职能。也是到这时，「这些铁刺——」它的主人开口了。
+直到这时，也只有到这时，我那颗心才肯重新履行它正常的职能。也是到这时，「这些铁刺——」它的主人开口了。
 
 ===Original===
 “Yes?” she queried, innocently.
@@ -8749,7 +8749,7 @@ And the next day after this I really did.
 When I had done so, Bettie shook her head. "Oh, Robin, Robin!" she said, "how did I ever come to raise a child that doesn't know his own mind for as much as two minutes? And how dared that Barry-Smith person to slap you, I would like to know."
 
 ===Chinese===
-待我讲完，贝蒂摇了摇头。「哦，罗宾哪，罗宾！」她说，「我到底是怎么养出这么个孩子来的，自己的主意连两分钟都拿不稳？还有，那位巴里-史密斯君怎敢掴你耳光，我倒要问个明白。」
+待我讲完，贝蒂摇了摇头。「哦，罗宾哪，罗宾！」她说，「我到底是怎么养出这么个孩子来的，自己的主意连两分钟都拿不稳？还有，那位巴里-史密斯其人怎敢掴你耳光，我倒要问个明白。」
 
 ===Original===
 "Now you're jealous, Bettie. You are thinking she infringed upon an entirely personal privilege, and you resent it."
@@ -8811,7 +8811,7 @@ Nothing had changed; not even I was changed. For I had soon discovered that Bett
 And I did it. For I knew how difficult it was to deceive Bettie, and in consequence all my faculties rose to the challenge. I did not merely mimic my former self, I was compelled, almost, to believe I was indeed that former self, because not otherwise could I get Bettie Hamlyn's toleration. Had I paused even momentarily to reflect upon the excellence of my acting, she would have known. So I resolutely believed I was being perfectly candid; and with constant use those older tricks of speech and gesture and almost of thought, at first laborious mimicry, became well-nigh involuntary.
 
 ===Chinese===
-而我也当真这么办了。因为我知道，要瞒过贝蒂是何等不易，于是我浑身的本领都被这一挑战激发了起来。我岂止是模仿从前的自己，我简直是被逼着——几乎可说是被逼着——相信我当真就是从前那个自己，因为不如此，我便得不到贝蒂·哈姆林的宽容。倘若我哪怕只停顿一瞬，暗自赞一声自己演技之高明，她便立刻识破了。于是我斩钉截铁地相信，自己坦诚得不能再坦诚；而那些旧日的言语做派、乃至几乎连思绪的路数，起初还是费力的模拟，用的久了，竟渐渐成了不由自主。
+而我也当真这么办了。因为我知道，要瞒过贝蒂是何等不易，于是我浑身的本领都被这一挑战激发了起来。我岂止是模仿从前的自己，我简直是被逼着——几乎可说是被逼着——相信我当真就是从前那个自己，因为不如此，我便得不到贝蒂·哈姆林的宽容。倘若我哪怕只停顿一瞬，暗自赞一声自己演技之高明，她便立刻识破了。于是我斩钉截铁地相信，自己坦诚得不能再坦诚；而那些旧日的言语做派、乃至几乎连思绪的路数，起初还是费力的模拟，用得久了，竟渐渐成了不由自主。
 
 ===Original===
 In fine, we could not wipe away five years, but with practice we found that you would very often forget them, and for quite a while.…
@@ -9017,7 +9017,7 @@ Then we discussed the illness of Pope Leo and what everybody knew about those de
 Then half a block farther on, Mrs. Rabbet wanted to know if I had ever seen such weather, and to tell me exactly what Adrian, Junior—no longer little Adey, no indeed, sir, but ready to start right in at the College session after next, and as she often said to Mr. Rabbet you could hardly believe it—had observed the other day, and quick as a flash too, because it would make such a funny story. Only she could never quite decide whether it happened on a Tuesday or a Wednesday, so that, after precisely seven digressions on this delicate point, the denouement of the tale, I must confess, fell rather flat.
 
 ===Chinese===
-再往前走了半条街，拉贝特太太（Mrs. Rabbet）先要考考我可曾见过这样的天气，再要原原本本讲给我听，小阿德里安（Adrian, Junior）——早不是从前的小阿迪（Adey）了，可不是嘛，先生，再隔一个学期一开学就要进学院念书了，而且正如她常对拉贝特先生说的，你简直不敢相信——前两天观察到的一桩事，脑筋还转得飞快，因为这故事保管好笑。只是，那桩事究竟出在星期二还是星期三，她永远拿不大定主意；于是，在这个微妙的节骨眼上足足绕了七回弯子之后，恕我直言，故事的结局倒是落得相当平淡。
+再往前走了半条街，拉贝特太太（Mrs. Rabbet）先要考考我可曾见过这样的天气，再要原原本本讲给我听，小阿德里安（Adrian, Junior）——早不是从前的小阿迪（Adey）了，可不是嘛，先生，再隔一个学期一开学就要进学院念书了，而且正如她常对拉贝特先生说的，你简直不敢相信——前两天脱口而出的一句话，脑筋还转得飞快，因为这故事保管好笑。只是，那桩事究竟出在星期二还是星期三，她永远拿不大定主意；于是，在这个微妙的节骨眼上足足绕了七回弯子之后，恕我直言，故事的结局倒是落得相当平淡。
 
 ===Original===
 And then Mab Spessifer demanded that I come up on the porch and draw some pictures for her. The child was waiting with three sheets of paper and a chewed pencil all ready, just on the chance that I might pass; and you cannot very well refuse a cripple who adores you and is not able to play with the other brats. You get instead into a kind of habit of calling every day and trying to make her laugh, because she is such a helpless little nuisance.
@@ -9067,7 +9067,7 @@ I was in the act of writing to Avis when the letter came; and I put it aside uno
 “It will be what they call a newsy letter, of course. I do wish that Avis would not write to me as if she were under oath to tell the entire truth. She communicates so many things which actually happened that it reads like a ‘special correspondent’ in some country town writing for a Sunday morning’s paper—and with, to a moral certainty, the word ‘separate’ lurking somewhere spelt with three *E*’s, and an ‘always’ with two *L*’s, and at least one ‘alright.’ No, my dear, I am at present too busy expressing my adoration for you to be exposed to such inharmonious jars.”
 
 ===Chinese===
-「这封信，不用问，准是他们所谓的『满纸新闻』。我真心希望艾维斯给我写信时，别摆出一副如宣誓庭上、非把全部实话倒尽不可的架势。她汇报的事千真万确、全然发生过，读上去倒活像外省小镇某位给星期日晨报写稿的『特派记者』——而且十有八九，信里某处潜伏着拼成三个 *E* 的 seperate（『分装』之误拼），一个两个 *L* 的 allways（『永远』之误拼），外加至少一处 alright（all right 之讹体）。不，亲爱的，我眼下倾吐对你的爱慕还忙不过来，可经不起这等不谐和的刺耳之声。」
+「这封信，不用问，准是他们所谓的『满纸新闻』。我真心希望艾维斯给我写信时，别摆出一副如宣誓庭上、非把全部实话倒尽不可的架势。她汇报的事千真万确、全然发生过，读上去倒活像外省小镇某位给星期日晨报写稿的『特派记者』——而且十有八九，信里某处潜伏着拼成三个 *E* 的 seperate（separate「分开」之误拼），一个两个 *L* 的 allways（『永远』之误拼），外加至少一处 alright（all right 之讹体）。不，亲爱的，我眼下倾吐对你的爱慕还忙不过来，可经不起这等不谐和的刺耳之声。」
 
 ===Original===
 Then I wrote my dithyrambs and sealed them. Subsequently I poised the unopened letter between my fingers.
@@ -9239,7 +9239,7 @@ And that jessamine blossom at her breast.’ ”
 “Well—! Anyhow, Meredith is full of very beautiful sentiments,” said Mr. Clarriker, “and I have always been particularly fond of that piece. It is called ‘Ox Italians.’ ”
 
 ===Chinese===
-「这个——！不管怎么说，梅瑞狄斯满纸都是极美的情操，」克拉里克先生说，「而那一篇我一向格外喜爱。它的名字叫做《奥克斯·意大利人》（Ox Italians——原诗题实为法文 Aux Itaux，被这位店主人讹读成了『牛·意大利人』）。」
+「这个——！不管怎么说，梅瑞狄斯满纸都是极美的情操，」克拉里克先生说，「而那一篇我一向格外喜爱。它的名字叫做《奥克斯·意大利人》（Ox Italians——原诗题实为法文 Aux Italiens，被这位店主人讹读成了『牛·意大利人』）。」
 
 ===Original===
 “Yes, I have been previously affected by it,” said I, “and very deeply moved.”
@@ -9295,7 +9295,7 @@ I laid one hand on each of Bettie’s shoulders; and it was in my mind at the ti
 “But I don’t intend to ask you, for I have not a single bribe to offer. I merely intend to marry you. I am a ne’er-do-well, a debauchee, a tippler, a compendium of all the vices you care to mention. I am not a bit in love with you, and as any woman will forewarn you, I am sure to make you a vile husband. Your solitary chance is to bully me into temperance and propriety and common sense, with precisely seven million probabilities against you, because I am a seasoned and accomplished liar. Can you do that bullying, Bettie—and keep it up, I mean?”
 
 ===Chinese===
-「可我并不打算求你，因为我拿不出半点贿赂。我不过打算娶你。我是个不成器的东西，一个酒色之徒，一个贪杯之徒，一部你想列举什么恶德便有什么恶德的大全。我对你说不上有一丝一毫的爱，而且随便哪个女人都会预先警告你：我准会叫你守上一个顶恶劣的丈夫。你唯一的机会，就是把我欺压节制、改邪归正、逼出常识来——而赔率恰好是七百万比一，全不利于你，因为我是个老练而登峰造极的说谎家。这份欺压的差事，你干得了么，贝蒂——我是说，还能长年累月地干下去么？」
+「可我并不打算求你，因为我拿不出半点贿赂。我不过打算娶你。我是个不成器的东西，一个酒色之徒，一个贪杯之徒，一部你想列举什么恶德便有什么恶德的大全。我对你说不上有一丝一毫的爱，而且随便哪个女人都会预先警告你：我准会叫你守上一个顶恶劣的丈夫。你唯一的机会，就是把我逼得节制、改邪归正、逼出常识来——而赔率恰好是七百万比一，全不利于你，因为我是个老练而登峰造极的说谎家。这份欺压的差事，你干得了么，贝蒂——我是说，还能长年累月地干下去么？」
 
 ===Original===
 And she was silent for a while. “Robin,” she said, at last, “you’ll never understand why women like you. You will always think it is because they admire you for some quality or another. It is really because they pity you. You are such a baby, riding for a fall—No, I don’t mean the boyishness you trade upon. I have known for a long while all that was just put on. And, oh, how hard you’ve tried to be a boy of late!”
@@ -9331,7 +9331,7 @@ And she was silent for a while. “Robin,” she said, at last, “you’ll neve
 Then, and only then, my hands were lifted from her shoulders. And we began to talk composedly of more impersonal matters.
 
 ===Chinese===
-直到这时，也直到这时，我的双手才从她肩上放了下来。于是我们开始心平气和地谈起些更不带个人色彩的事来。
+直到这时，也只有到这时，我的双手才从她肩上放了下来。于是我们开始心平气和地谈起些更不带个人色彩的事来。
 
 ### V / 五
 
@@ -9339,7 +9339,7 @@ Then, and only then, my hands were lifted from her shoulders. And we began to ta
 It was two days later that John Charteris came to Fairhaven; and I met him the same afternoon upon Cambridge street. The little man stopped short and in full view of the public achieved what, had he been a child, were most properly describable as making a face at me.
 
 ===Chinese===
-两天之后，约翰·查特里斯来到了费尔黑文；当天下午，我就在剑桥街（Cambridge Street）上遇见了他。这小个子猛地站住，当着大庭广众，摆出了一副——他若是个孩子，最名正言顺的形容便是『冲我做鬼脸』——的表情。
+两天之后，约翰·查特里斯来到了费尔黑文；当天下午，我就在剑桥街（Cambridge Street）上遇见了他。这小个子猛地站住，当着大庭广众，摆出了一副——他若是个孩子，最名正言顺的形容便是「冲我做鬼脸」——的表情。
 
 ===Original===
 “That,” he explained, “expresses the involuntary confusion of Belial on re-encountering the anchorite who escaped his diabolical machinations. But, oh, dear me! haven’t you been translated yet? Why, I thought the carriage would have called long ago, just as it did for Elijah.”
@@ -9383,19 +9383,19 @@ The man was sincere. And I was very much pleased, and remembered what invaluable
 It was excellent to have Charteris to talk against. The little man had many tales to tell me of those dissolute gay people we had known and frolicked with; indeed, I think that he was trying to allure me back to the old circles, for he preoccupied his life by scheming to bring about by underhand methods some perfectly unimportant consummation, which very often a plain word would have secured at once. But now he swore he was not “making tea.”
 
 ===Chinese===
-有查特里斯在旁边可供抬杠，实在是妙事一桩。这小个子有许多故事讲给我听，讲的是我们从前结识、一同厮混过的那班放浪快活人；说实在的，我看他是想诱我回到旧日那些圈子里去，因为他平生的要务，便是用迂回隐蔽的手段，去促成某件全然无关紧要的结局——而这种结局，往往一句开门见山的直话便手到擒来。不过这一回他赌咒发誓，说他并没有在『沏茶』。
+有查特里斯在旁边可供抬杠，实在是妙事一桩。这小个子有许多故事讲给我听，讲的是我们从前结识、一同厮混过的那班放浪快活人；说实在的，我看他是想诱我回到旧日那些圈子里去，因为他平生的要务，便是用迂回隐蔽的手段，去促成某件全然无关紧要的结局——而这种结局，往往一句开门见山的直话便手到擒来。不过这一回他赌咒发誓，说他并没有在「沏茶」。
 
 ===Original===
 That had always been a byword between us, by the way, since I applied to him the phrase first used of Alexander Pope—“that he could not make tea without a conspiracy.” And it may be that in this case Charteris spoke the truth, and had come to Fairhaven just for the pleasure of seeing me, for certainly he must have had some reason for leaving the Musgraves’ house-party so abruptly.
 
 ===Chinese===
-顺便说一句，『沏茶』向来是我们之间的一句口头禅，因为当年我把人家最初形容亚历山大·蒲柏（Alexander Pope）的那句话用在了他身上——说他「连沏一壶茶也非要密谋一场不可」。而这一回，查特里斯说的兴许倒是实话，他到费尔黑文来，就只为见我一面的乐趣；因为不客气地说，他离开马斯格罗夫家那场庄园聚会走得那样突然，总得有个缘故。
+顺便说一句，「沏茶」向来是我们之间的一句口头禅，因为当年我把人家最初形容亚历山大·蒲柏（Alexander Pope）的那句话用在了他身上——说他「连沏一壶茶也非要密谋一场不可」。而这一回，查特里斯说的兴许倒是实话，他到费尔黑文来，就只为见我一面的乐趣；因为不客气地说，他离开马斯格罗夫家那场庄园聚会走得那样突然，总得有个缘故。
 
 ===Original===
 “You are very well rid of the Hardresses,” he adjudged. “Did I tell you of the male one’s exhibition of jealousy last year! I can assure you that the fellow now entertains for me precisely the same affection I have always borne toward cold lamb. It is the real tragedy of my life that Anne is ethically incapable of letting a week pass without partaking of a leg of mutton. She is not particularly fond of it, and indeed I never encountered anybody who was; she has simply been reared with the notion that ‘people’ always have mutton once a week. What, have you never noticed that with ‘people,’ to eat mutton once a week is a sort of guarantee of respectability? I do not refer to chops of course, which are not wholly inconsistent with depravity. But the ability to eat mutton in its roasted form, by some odd law of nature, connotes the habit of paying your pew-rent regularly and of changing your flannels on the proper date. However, I was telling you about Jasper Hardress—” And Charteris repeated the story of their imbroglio in such a fashion that it sounded farcical.
 
 ===Chinese===
-「你把哈德雷斯夫妇甩脱了，甩得大妙，」他断言道。「那家子男性那一位醋劲大发作，去年那一出，我同你讲过没有！我可以向你担保，那家伙如今待我的那份感情，同一我一向待冷羊肉的感情丝毫不差。我此生真正的悲剧在于：安妮在道义上做不到让一个星期过去而不吃一顿羊腿。她并不是特别爱吃羊腿，说实话，爱吃这东西的人我生平一个也没遇到过；她只不过是从小被人灌输了这么个观念：『人家』每星期总要吃一回羊肉。怎么，你从没留意过么——在『人家』那里，一星期吃一回羊肉，简直是体面的一种保票？我当然不是说羊排，羊排同堕落败德并非全然不能相容。可是有本事把羊肉以烘烤之形吃下去，依自然界某条古怪的法则，便意味着按时缴纳教堂座租、按节气如日更换法兰纶内衣的习惯。不过，我方才是要给你讲贾斯珀·哈德雷斯——」于是查特里斯把他们那场纠葛又讲了一遍，讲得像一出闹剧。
+「你把哈德雷斯夫妇甩脱了，甩得大妙，」他断言道。「那家子男性那一位醋劲大发作，去年那一出，我同你讲过没有！我可以向你担保，那家伙如今待我的那份感情，同我一向待冷羊肉的感情丝毫不差。我此生真正的悲剧在于：安妮在道义上做不到让一个星期过去而不吃一顿羊腿。她并不是特别爱吃羊腿，说实话，爱吃这东西的人我生平一个也没遇到过；她只不过是从小被人灌输了这么个观念：『人家』每星期总要吃一回羊肉。怎么，你从没留意过么——在『人家』那里，一星期吃一回羊肉，简直是体面的一种保票？我当然不是说羊排，羊排同堕落败德并非全然不能相容。可是有本事把羊肉以烘烤之形吃下去，依自然界某条古怪的法则，便意味着按时缴纳教堂座租、按节气如日更换法兰纶内衣的习惯。不过，我方才是要给你讲贾斯珀·哈德雷斯——」于是查特里斯把他们那场纠葛又讲了一遍，讲得像一出闹剧。
 
 ===Original===
 “But, after all, John, you *did* make love to her.”
@@ -9637,7 +9637,7 @@ John Charteris was talking to himself now.
 ===Original===
 “I wonder now if it is not at a price?” said Charteris, rather mirthlessly. “Either way, you have as yet the courage of the unconvicted. And you have managed, out of it all, to get together the makings of an honest book. I do not generally believe in heaping flattery upon young authors, but if I had written that last book of yours it would not grieve me. Even so, I wonder—? But it is dreary here, in this old house, with all my wife’s high-minded ancestors chilling the air. Come, let us concoct some curious sort of drink.”
 ===Chinese===
-「只是我如今犯疑，这怕不是不付代价的吧？」查特里斯说，笑得并不怎么欢。「无论哪条路，你到底还保有未定罪者的那份胆气（谐 the courage of one's convictions——坚持己见之胆量——的双关）。而且你竟从这一切里头，攒齐了一本老诚实实的书的坯子。我平素不赞成对年轻作者滥堆恭维，可你那本新书倘若出自我手，我不会引为憾事。虽是这么说，我还是犯疑——？罢了，这老宅子里凄清得很，我太太那一列志行高洁的祖先，把满屋的空气都熏凉了。来，咱们去调制一种古怪的饮料。」
+「只是我如今犯疑，这怕不是不付代价的吧？」查特里斯说，笑得并不怎么欢。「无论哪条路，你到底还保有未定罪者的那份胆气（谐 the courage of one's convictions——坚持己见之胆量——的双关）。而且你竟从这一切里头，攒齐了一本老老实实的书的坯子。我平素不赞成对年轻作者滥堆恭维，可你那本新书倘若出自我手，我不会引为憾事。虽是这么说，我还是犯疑——？罢了，这老宅子里凄清得很，我太太那一列志行高洁的祖先，把满屋的空气都熏凉了。来，咱们去调制一种古怪的饮料。」
 
 ===Original===
 I looked at him compassionately. “And have Bettie staying up to let me in and smelling it on me! You must be out of your head.”
@@ -9685,7 +9685,7 @@ There were two cheques from magazines. Life was very pleasant, in a quiet uneven
 ===Original===
 I looked again. The President was explaining that he had intended no discourtesy to Sir Thomas Lipton by declining to attend the Seawanhaka-Corinthian Yacht Club dinner; Major Delmar had failed to beat Lou Dillon’s time, on the same track; the National Dressmakers’ Association had declared that the kangaroo walk and Gibson shoulders would shortly be eschewed by all really fashionable women; and these matters were more interesting, of course, but certainly no cause for excitement. Well, I reflected, no news was good news proverbially; and I was content to let the axiom pass.
 ===Chinese===
-我又看了一眼。校长正在解释：他谢绝出席西瓦纳卡-科林斯游艇俱乐部的晚宴，对托马斯·立顿爵士实无半分不敬之意；德尔马少校在同一跑道上，仍未能跑赢卢·狄龙创下的纪录；全国女服裁缝协会已经宣布：凡真正时髦的女性，不久都将摒弃袋鼠步态与吉布森肩膀；这些事情自然更有意趣，却断然算不上激动的理由。好吧，我心想，俗话说的，没有消息便是好消息；这条公理，我也乐得放它过关。
+我又看了一眼。总统正在解释：他谢绝出席西瓦纳卡-科林斯游艇俱乐部的晚宴，对托马斯·立顿爵士实无半分不敬之意；德尔马少校在同一跑道上，仍未能跑赢卢·狄龙创下的纪录；全国女服裁缝协会已经宣布：凡真正时髦的女性，不久都将摒弃袋鼠步态与吉布森肩膀；这些事情自然更有意趣，却断然算不上激动的理由。好吧，我心想，俗话说的，没有消息便是好消息；这条公理，我也乐得放它过关。
 
 ===Original===
 In fine, there was nothing to worry over anywhere. And the book was going to be good, quite astonishingly good. …
@@ -9900,7 +9900,7 @@ I must tell Bettie, and abide what followed. For living seemed somehow to have r
 
 我必须告诉贝蒂，并承受随之而来的一切。她宽恕过许多。说不定连这一桩她也会宽恕——「因为我本来不想坦白，却还是对她坦白了」。而且无论如何——哪怕她厌恶已极——贝蒂总会明白，总会知道我至少守住了对她的信义。……
 
-我必须告诉贝蒂，并承受随之而来的一切。因为生活仿佛已经一点一点地在我四周筑起了壁垒，害得我不得不与我的一切同类越来越隔膜地相望、交谈，而且可以说，除了贝蒂，我简直触碰不到任何人。对其余所有的人，我不过是隔着一场无形的屏障，装腔作态地扮着一副假面。而如今，恰恰是这样一道屏障，正在贝蒂与我之间升起——这一点，我怀着几分惊惶看得分明。是的，它正无可抗拒地升起来，像一场越积越浓、再也拨不开的雾，除非立刻一头扎进若干时辰、或者若干天、甚至也许若干个月的难堪与不适里去。……
+我必须告诉贝蒂，并承受随之而来的一切。因为生活仿佛已经一点一点地在我四周筑起了壁垒，害得我不得不与我的一切同类越来越隔膜地相望、交谈，而且可以说，除了贝蒂，我简直触碰不到任何人。对其余所有的人，我不过是隔着一道无形的屏障，装腔作态地扮着一副假面。而如今，恰恰是这样一道屏障，正在贝蒂与我之间升起——这一点，我怀着几分惊惶看得分明。是的，它正无可抗拒地升起来，像一场越积越浓、再也拨不开的雾，除非立刻一头扎进若干时辰、或者若干天、甚至也许若干个月的难堪与不适里去。……
 ===Original===
 It was the season of harvest. The leaves were not yet turned, and upon my face the heatless, sun-steeped air was like a caress. The whole world was at full-tide, ineffably sweet and just a little languorous: and bees were audible, as in a humorous pretence of vexation.﻿ ﻿…
 

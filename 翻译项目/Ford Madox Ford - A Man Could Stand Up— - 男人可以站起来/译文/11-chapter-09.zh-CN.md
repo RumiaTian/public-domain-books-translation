@@ -50,7 +50,8 @@ Now: what the Hell was he? A sort of Hamlet of the Trenches? No, by God he was n
 He ought to write her a letter. What in the world would she think of this gentleman who had once made improper proposals to her; balked; said “So long!” or perhaps not even “So long!” And then walked off. With never a letter! Not even a picture postcard! For two years! A sort of a Hamlet all right! Or a swine!
 
 ===Chinese===
-万恶的德国佬！他们横在他和瓦伦丁·万诺普之间。他们若是肯回家，他就可以整个下午整个下午地坐着跟她谈话。年轻女子就是干这个用的。你诱拐一个年轻女子，为的是能把和她的谈话谈完。不跟她同居，你就谈不完。不同居就办不到；可诱拐只是副产品。要害在于：不这样你们就没法谈话。街头拐角谈不成；博物馆里谈不成；连客厅里也谈不成。她来了兴致你没兴致——那种促膝的密谈，意味着两颗灵魂最后的交融。你们得一起等——等一个星期，等一年，等一辈子，等那场最后的密谈终于实现……并且谈尽。所以说。……
+
+万恶的德国佬！他们横在他和瓦伦丁·万诺普之间。他们若是肯回家，他就可以整个下午整个下午地坐着跟她谈话。年轻女子就是干这个用的。你诱拐一个年轻女子，为的是能把和她的谈话谈完。不跟她同居，你就谈不完。不诱拐她，你就没法跟她同居；可诱拐只是副产品。要害在于：不这样你们就没法谈话。街头拐角谈不成；博物馆里谈不成；连客厅里也谈不成。她来了兴致你没兴致——那种促膝的密谈，意味着两颗灵魂最后的交融。你们得一起等——等一个星期，等一年，等一辈子，等那场最后的密谈终于实现……并且谈尽。所以说。……
 
 这实际上就是爱。他为此愕然。这个词在他的词汇表里是如此生僻。……爱，野心，发财的欲望。这些事物他从来不晓得存在——不晓得能在自己心里存在。他一直是次子，游手好闲，睥睨一切，干练，闲看人生，但死神若如此安排，随时准备接任家族之长的位置。他一直是某种终身制的二把手。
 
@@ -198,7 +199,8 @@ The actual report of the gun or guns—they fired every three minutes, so that m
 Reprehensible!… He snorted! If you don’t obey the rules of your club you get hoofed out, and that’s that! If you retire from the post of Second-in-Command of Groby, you don’t have to… oh, attend battalion parades! He had refused to take any money from Brother Mark on the ground of a fantastic quarrel. But he had not any quarrel with Brother Mark. The sardonic pair of them were just matching obstinacies. On the other hand you had to set to the tenantry an example of chastity, sobriety, probity, or you could not take their beastly money. You provided them with the best Canadian seed corn; with agricultural experiments suited to their soils; you sat on the head of your agent; you kept their buildings in repair; you apprenticed their sons; you looked after their daughters when they got into trouble and after their bastards, your own or another man’s. But you must reside on the estate. *You must reside on the estate.* The money that comes out of those poor devil’s pockets must go back into the land so that the estate and all on it, down to the licensed beggars, may grow richer and richer and richer. So he had invented his fantastic quarrel with Brother Mark: because he was going to take Valentine to live with him. You could not have a Valentine Wannop having with you in a Groby the infinite and necessary communings. You could have a painted doxy from the servants’ hall, quarrelling with the other maids, who would want her job, and scandalising the parsons for miles round. In their sardonic way the tenants appreciated that: it was in the tradition and all over the Riding they did it themselves. But not a lady: the daughter of your father’s best friend! They wanted Quality women to *be* Quality and they themselves would go to ruin, spend their dung-and-seed-money on whores and wreck the fortunes of the Estate, sooner than that you should indulge in infinite conversations.… So he hadn’t taken a penny of their money from his brother, and he wouldn’t take a penny when he in turn became Groby. Fortunately, there was the heir.… Otherwise he could not have gone with that girl!
 
 ===Chinese===
-要不得！……他嗤了一声！不守俱乐部的规矩，就得被轰出去，就这么回事！你既然辞了格罗比二把手的职，就不必……哦，就不必参加营级阅兵了！他曾以一场异想天开的争吵为名，拒绝从马克兄弟手里拿一分钱。可他和马克兄弟并无争吵。他们那对冷嘲客不过是卯上了犟劲。另一方面，你得给佃户们做出贞洁、清醒、正直的榜样，否则你拿他们那点讨厌钱拿得不安生。你要给他们提供最好的加拿大种玉米；提供合他们土质的农业试验；你要坐镇在你地产代理人的头上；你要让他们的房舍修葺不辍；你要把他们的儿子送去学徒；他们的女儿出了事你要照应，他们的私生子——你自己的或别人种的——你也要照应。但你必须住在庄园里。*你必须住在庄园里。*从那些可怜虫口袋里掏出来的钱，必须回到土地里去，好让庄园和庄园上的一切，直到那些领了执照的叫花子，都变得越来越富、越来越富、越来越富。于是他发明了与马克兄弟的那场异想天开的争吵：因为他要带瓦伦丁去同居。在格罗比，你可没法同一个瓦伦丁·万诺普进行那无穷而必需的心灵交通。你可以从下房里弄来个涂脂抹粉的浪蹄子，跟想抢她差事的女仆们吵翻天，把方圆几英里的牧师们都吓坏。佃户们以他们冷嘲的方式欣赏这个：这是老传统，整个北赖丁的庄主们自己都这么干。可不能是一位淑女：你父亲至交的女儿！他们要上等女人*就得上等女人*，宁可自己败家，把买粪肥种子的钱扔进窑子，把家业搅得倾家荡产，也不能容你沉溺于无穷无尽的谈话。……所以他没从兄弟手里拿他们一分钱，等他日后轮上格罗比，也一分不拿。所幸还有继承人。……不然他可没法跟那姑娘走！
+
+要不得！……他嗤了一声！不守俱乐部的规矩，就得被轰出去，就这么回事！你既然辞了格罗比二把手的职，就不必……哦，就不必参加营级阅兵了！他曾以一场异想天开的争吵为名，拒绝从马克兄弟手里拿一分钱。可他和马克兄弟并无争吵。他们那对冷嘲客不过是卯上了犟劲。另一方面，你得给佃户们做出贞洁、清醒、正直的榜样，否则你拿他们那点讨厌钱拿得不安生。你要给他们提供最好的加拿大麦种；提供合他们土质的农业试验；你要坐镇在你地产代理人的头上；你要让他们的房舍修葺不辍；你要把他们的儿子送去学徒；他们的女儿出了事你要照应，他们的私生子——你自己的或别人种的——你也要照应。但你必须住在庄园里。*你必须住在庄园里。*从那些可怜虫口袋里掏出来的钱，必须回到土地里去，好让庄园和庄园上的一切，直到那些领了执照的叫花子，都变得越来越富、越来越富、越来越富。于是他发明了与马克兄弟的那场异想天开的争吵：因为他要带瓦伦丁去同居。在格罗比，你可没法同一个瓦伦丁·万诺普进行那无穷而必需的心灵交通。你可以从下房里弄来个涂脂抹粉的浪蹄子，跟想抢她差事的女仆们吵翻天，把方圆几英里的牧师们都吓坏。佃户们以他们冷嘲的方式欣赏这个：这是老传统，整个北赖丁的庄主们自己都这么干。可不能是一位淑女：你父亲至交的女儿！他们要上等女人*就得是上等女人*，宁可自己败家，把买粪肥种子的钱扔进窑子，把家业搅得倾家荡产，也不能容你沉溺于无穷无尽的谈话。……所以他没从兄弟手里拿他们一分钱，等他日后轮上格罗比，也一分不拿。所幸还有继承人。……不然他可没法跟那姑娘走！
 
 ===Original===
 Two pangs went through him. His son had never written to him: the girl might have married a War Office clerk! On the rebound! That was what it would be: a civilian War Office clerk would be the most exact contrast to himself!… But the son’s letters would have been stopped by the mother. That was what they did to people who were where *he* was. As the C.O. had said! And Valentine Wannop, who had listened to his conversation, would never want to mingle intimately in another’s! Their communion was immutable and not to be shaken!
@@ -314,7 +316,8 @@ He knelt and felt along the boy’s back. His spine might have been damaged. The
 He could not stop there.
 
 ===Chinese===
-他的手在泥浆之下，连同前臂。他的双手顺着油布往下摸，摸进油布底下。是*滑腻*的泥，不是油！他往外推。小伙子的手和胳膊露出来了。事情会好办些了。他的脸此刻凑得极近，可小伙子说什么根本听不见。也许他已经昏了过去。蒂金斯说：「感谢上帝，给了我这一身蛮力！」这是他平生头一回不得不感谢自己气力过人。他把小伙子的双臂搭上自己的肩，好让那双手在他脖后扣拢。那双手黏糊糊的，很不舒服。他气短了。他往后拽。小伙子上来了一点。他肯定正在晕过去。他一点也帮不上忙。泥浆污秽不堪。这是对一个文明的控诉：他蒂金斯空有这一身蛮力，从前竟然一次也不曾需要用过。他看着像一堆粗粉麻袋；可好歹，他能把一副纸牌撕成两半。要是他的肺不……就好了
+
+他的手在泥浆之下，连同前臂。他的双手顺着油布往下摸，摸进油布底下。是*滑腻*的泥，不是油！他往外推。小伙子的手和胳膊露出来了。事情会好办些了。他的脸此刻凑得极近，可小伙子说什么根本听不见。也许他已经昏了过去。蒂金斯说：「感谢上帝，给了我这一身蛮力！」这是他平生头一回不得不感谢自己气力过人。他把小伙子的双臂搭上自己的肩，好让那双手在他脖后扣拢。那双手黏糊糊的，很不舒服。他气短了。他往后拽。小伙子上来了一点。他肯定正在晕过去。他一点也帮不上忙。泥浆污秽不堪。这是对一个文明的控诉：他蒂金斯空有这一身蛮力，从前竟然一次也不曾需要用过。他看着像一堆粗粉麻袋；可好歹，他能把一副纸牌撕成两半。要是他的肺不……就好了。
 
 科克肖特——那个汤米——和下士到了他身旁。咧着嘴笑。扛着那两把本不该立在胸墙上的铁锹。他恼火透了。他打手势本想指明，要他们挖出来的是达克特下士。现在多半已不是达克特下士了。这会儿多半已是「那东西」了。尸体！他说不定终究还是折了一个人！
 
@@ -546,12 +549,13 @@ It would be better, if he were going to base his appeal on the grounds of person
 “Of course he will lose his eye. In fact it… it is not practically there. But he’ll get through.”
 
 ===Chinese===
+
 诺丁那双圆眼睛里含着一丝痛苦。他说：
 「他们说您中了一下的时候，长官，我以为我要疯了。公务我们*实在*忙不过来！」
 
 蒂金斯正在琢磨，给旅部的信该在老家伙接任前写还是接任后写。诺丁正说：
 「军医说阿兰胡埃斯能挺过来，没事。」
 
-这样更好——倘若他打算把申诉立在个人偏见的理由上的话。
+这样更好——倘若他打算把申诉立在个人偏见的理由上的话。诺丁正说：
 
 「当然，他会失去那只眼睛。其实它……它实际上已经不在了。可他会挺过来的。」

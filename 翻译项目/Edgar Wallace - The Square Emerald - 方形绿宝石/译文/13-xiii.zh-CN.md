@@ -11,7 +11,7 @@ Old letters, old bills, a receipt or two, a few ancient telegrams about nothing 
 Presently she came to an old letter typewritten on plain paper—Anita, like her dependent, used a small portable typewriter for years. The letter was unfinished; halfway through the Princess had changed her mind, or probably substituted this for another, and had tossed the rejected scrap aside, to be gathered to the heap which had accumulated and was now being sorted.
 
 ===Chinese===
-旧信件、旧账单、一两收据、几封年代久远且无关紧要的电报、数十封认真处理早已遗忘账目的信函、安妮塔与房产中介之间没完没了的通信——她一页页翻过去，把有用的挑出来，没用的丢一边。
+旧信件、旧账单、一两张收据、几封年代久远且无关紧要的电报、数十封认真处理早已遗忘账目的信函、安妮塔与房产中介之间没完没了的通信——她一页页翻过去，把有用的挑出来，没用的丢一边。
 翻着翻着，她看到一封用普通纸张打印的旧信——安妮塔和她的依附者一样，多年来一直用一台小型便携打字机。信没写完，中途公主改了主意，或许是用另一封替掉了这封，然后把这页废纸随手一扔，混入了堆积如山的文件堆里，如今她正在这些文件中翻拣。
 
 ===Original===
@@ -49,10 +49,10 @@ Peter heard the heavy *rat-tat* of the postman, and, going downstairs, opened th
 "That is my name," said Peter, in surprise. He took the letter and closed the door. Had he followed the practice of Severall Street and its people, which is never to go to the door without making a scrutiny up and down the street, he could not have failed to see Leslie on her way home.
 
 ===Chinese===
-西弗拉尔街（Severall Street）的房子没有信箱，邮差凭经验知道，把信塞进背面垫着粗纤维门垫的门缝是一项艰难且有时根本不可能的任务。
+塞弗拉尔街（Severall Street）的房子没有信箱，邮差凭经验知道，把信塞进背面垫着粗纤维门垫的门缝是一项艰难且有时根本不可能的任务。
 彼得听到邮差沉重的"咚咚"敲门声，下楼打开了门。
 "道利什？"邮差问。
-"正是我的名字。"彼得惊讶地说。他接过信，关上了门。要是他遵循西弗拉尔街居民的习惯——每次走到门口都要先左右张望一番，他不可能看不到正走在回家路上的莱斯利（Leslie）。
+"正是我的名字。"彼得惊讶地说。他接过信，关上了门。要是他遵循塞弗拉尔街居民的习惯——每次走到门口都要先左右张望一番，他不可能看不到正走在回家路上的莱斯利（Leslie）。
 
 ===Original===
 His first thought was that it was a letter from her, but when he brought it to the light of his room, he saw that it was typewritten and had been posted in the City. He opened the envelope and took out a sheet of typewriting paper. It was discoloured, and one corner had been torn off. He looked at the date and had a mild shock.
@@ -190,7 +190,7 @@ She shook her head.
 
 ===Chinese===
 "那件可怕的事——是什么？"他终于开口。
-"她说"——想到这件事需要勇气；说出口更是一种折磨——"连她也不知道孩子在哪里；她把男孩交给了第一个出钱要收养他的人；而我一直在安慰自己，说——说至少他被养得很好，不管他的养父是个多么卑劣的人。"
+"她说"——想到这件事需要勇气；说出口更是一种折磨——"连她也不知道孩子在哪里；她把男孩交给了第一个收了报酬就愿意收养他的人；而我一直在安慰自己，说——说至少他被养得很好，不管他的养父是个多么卑劣的人。"
 "你什么意思？"他追问。
 "我一直在付钱，大笔大笔的钱，"她终于说道，"我以为是付给那个收养了他的人，那人得知我和雷瑟姆结婚后，多年来一直在勒索我。后来我才发现，那个勒索者根本不存在，一直是德鲁兹在偷我的钱。"
 

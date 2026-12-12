@@ -418,7 +418,7 @@ They finished and went to the parlor. Joanna sang one or two of her songs to his
 She had to sing in Orange that night and did not intend to return until the next morning.
 
 ===Chinese===
-「玛吉·尼尔对付她的男性朋友，自有她的一套办法。就我本人而言，我宁可让我的女朋友伺候我。」
+「玛吉·尼尔对付她的男性朋友，自有她的一套办法。就我本人而言，我更喜欢让我身边的男性朋友伺候我。」
 
 他站起身来。「哦，是了，乔安娜女王是必须有人伺候的。」
 
@@ -448,7 +448,7 @@ She couldn’t believe her ears. “Peter Bye, you *are* spoilt,” she flamed. 
 
 他在琴凳上拧过身子。「你明天早上从奥兰治回来，正好顺路进城。干吗你不顺道把票取了？」
 
-她简直不敢相信自己的耳朵。「彼得·拜，你真是给惯坏了，」她冒起火来。「你——哼，你简直叫人恶心。要是指望我去取票，咱们就永远别想听上《阿依达》。只要他身子好好的、事情不忙，天底下没有哪个男人，是我不肯为他取票的。」
+她简直不敢相信自己的耳朵。「彼得·拜，你真是给惯坏了，」她冒起火来。「你——哼，你简直叫人恶心。要是指望我去取票，咱们就永远别想听上《阿依达》。只要他身子好好的、事情不忙，天底下绝没有哪个男人值得我替他跑腿取票。」
 
 「结了婚的女人倒会替丈夫取。」
 

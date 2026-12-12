@@ -128,7 +128,7 @@ He himself was at the centre of the line and was the first to enter the tiny woo
 ===Chinese===
 “那家伙多半带着枪；进林子后都留神着点自己，”队伍到达林子边界时，迈克尔告诫众人。“别急。还有，千万保持彼此联络。”
 
-他自己处在线列中央，头一个进了这片小林子。推进得很慢；因为这里有些下层灌木，可能给逃犯藏身；每挪一步之前，都得一丛一丛地仔细搜过，整条线才能齐进。迈克尔打定了主意要稳稳拿住这窃贼；如今尽好整以暇、从容行事。松林那边，增援的人还在三三两两源源不断地涌来。
+他自己处在线列中央，头一个进了这片小林子。推进得很慢；因为这里有些下层灌木，可能给逃犯藏身；每挪一步之前，都得一丛一丛地仔细搜过，整条线才能齐进。迈克尔打定了主意要稳稳拿住这窃贼；如今尽可好整以暇、从容行事。松林那边，增援的人还在三三两两源源不断地涌来。
 
 ===Original===
 It took only a few minutes, however, to draw his screen through the spinney; for the belt of trees was a narrow one. Every instant he expected to hear a shout indicating that the quarry had been run to earth; but none came. His line emerged intact from the trees, forming an arc of which the cliff-face was the chord; and as his men came out into the moonlight Michael had to admit to himself that no one could well have crept through any gap in the cordon.
@@ -444,7 +444,7 @@ Michael looked at him in amazement.
 
 迈克尔惊愕地望着他。
 
-“看来到头来，我要摊上一位够『快活』的内兄了，”他心里暗想。
+“看来到头来，我要摊上一位够‘快活’的内兄了，”他心里暗想。
 
 ===Original===
 “Can I do anything for you, Maurice?”

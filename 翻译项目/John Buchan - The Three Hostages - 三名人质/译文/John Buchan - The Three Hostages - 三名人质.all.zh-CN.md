@@ -6,7 +6,8 @@ To
 
 ===Chinese===
 献给
-伊顿公学的一位年轻绅士
+伊顿公学的
+一位年轻绅士
 
 ===Original===
 **Honoured Sir,**
@@ -157,7 +158,7 @@ It was a cold night and very pleasant by the fireside, where some scented logs f
 “Well, imagine anything you like. Let us take three things a long way apart﻿—” He paused for a second to consider﻿—“say, an old blind woman spinning in the Western Highlands, a barn in a Norwegian saeter, and a little curiosity shop in North London kept by a Jew with a dyed beard. Not much connection between the three? You invent a connection﻿—simple enough if you have any imagination, and you weave all three into the yarn. The reader, who knows nothing about the three at the start, is puzzled and intrigued and, if the story is well arranged, finally satisfied. He is pleased with the ingenuity of the solution, for he doesn’t realise that the author fixed upon the solution first, and then invented a problem to suit it.”
 
 ===Chinese===
-“呃，随你怎么想都行。让我们取三件相距遥远的东西——”他顿了一秒钟，想了想——“就说：西部高地上一位纺线的盲眼老妪，挪威一座夏季牧场（saeter）里的谷仓，还有北伦敦一家小古玩铺，铺主是个染了胡子的犹太人。这三者之间没多少关联吧？你便发明出一个关联来——只要有点想象力，这再容易不过——再把三者一齐编进故事。读者起初对这三样一无所知，于是困惑，好奇，倘若故事编排得当，最后心满意足。他为解谜的巧思而欢喜，却没有意识到，作者是先定下了谜底，再倒回来编造谜面。”
+“呃，随你怎么想都行。让我们取三件相距遥远的东西——”他顿了一秒钟，想了想——“就说：西部高地上一位纺线的盲眼老妪，挪威一座山间牧场（saeter）里的谷仓，还有北伦敦一家小古玩铺，铺主是个染了胡子的犹太人。这三者之间没多少关联吧？你便发明出一个关联来——只要有点想象力，这再容易不过——再把三者一齐编进故事。读者起初对这三样一无所知，于是困惑，好奇，倘若故事编排得当，最后心满意足。他为解谜的巧思而欢喜，却没有意识到，作者是先定下了谜底，再倒回来编造谜面。”
 
 ===Original===
 “I see,” I said. “You’ve gone and taken the gilt off my favourite light reading. I won’t be able any more to marvel at the writer’s cleverness.”
@@ -1085,7 +1086,7 @@ Mary was down in time for breakfast, and busy with her letters. She spoke little
 I caught him in the act of starting on his rounds, and made him sit down and listen to me. I had to give him the gist of Macgillivray’s story, with extracts from those of Victor and Sir Arthur. Before I was halfway through he had flung off his overcoat, and before I had finished he had lit a pipe, which was a breach of his ritual not to smoke before the evening. When I stopped he had that wildish look in his light eyes which you see in a cairn terrier’s when he is digging out a badger.
 
 ===Chinese===
-我赶上他正要动身出诊，硬拉他坐下听我讲。我只得把麦吉利夫雷那番话的要旨讲给他听，还从维克多和阿瑟·沃克利夫爵士两家的陈述里摘了几段。我还没讲到一半，他已把大衣甩脱；还没讲完，他已点上一斗烟——这可是破了他的规矩，他向来晚间之前不吸烟的。我住口时，他那只浅色的眼睛里泛出一股狂野劲儿，就像凯恩梗（cairn terrier）刨獾洞时你见到的那样。
+我赶上他正要动身出诊，硬拉他坐下听我讲。我只得把麦吉利夫雷那番话的要旨讲给他听，还从维克多和阿瑟·沃克利夫爵士两家的陈述里摘了几段。我还没讲到一半，他已把大衣甩脱；还没讲完，他已点上一斗烟——这可是破了他的规矩，他向来晚间之前不吸烟的。我住口时，他那双浅色的眼睛里泛出一股狂野劲儿，就像凯恩梗（cairn terrier）刨獾洞时你见到的那样。
 
 ===Original===
 “You’ve taken on this job?” he asked brusquely.
@@ -1614,7 +1615,7 @@ Then he showed me specimens of their work. It was sheer unmitigated crime, a sor
 Their motive, as I have said, was gain but that was not the motive of the people they worked through. Their cleverness lay in the fact that they used the fanatics, the moral imbeciles as Macgillivray called them, whose key was a wild hatred of something or other, or a reasoned belief in anarchy. Behind the smug exploiters lay the whole dreary wastes of half-baked craziness. Macgillivray gave me examples of how they used these tools, the fellows who had no thought of profit, and were ready to sacrifice everything, including their lives, for a mad ideal. It was a masterpiece of cold-blooded, devilish ingenuity. Hideous, and yet comic too; for the spectacle of these feverish cranks toiling to create a new heaven and a new earth and thinking themselves the leaders of mankind, when they were dancing like puppets at the will of a few scoundrels engaged in the most ancient of pursuits, was an irony to make the gods laugh.
 
 ===Chinese===
-如我所说，他们的动机是逐利，但被他们借刀使的那些人却不是为这个。他们的高明之处在于，驱使的是狂热之徒——麦吉利夫雷管他们叫“道德白痴”——这些人身上有一把钥匙，或是狂乱的仇恨，或是经过一番推演的无政府主义信仰。在这些志得意满的剥削者背后，横亘着大片阴沉荒芜的夹生疯狂。麦吉利夫雷给我举了他们如何使用这些工具的例子：那些家伙全无利禄之心，甘愿为一个疯狂的理想牺牲一切，包括性命。这是冷血而恶魔般的天才手笔。可怖，却又可笑；因为这些发热的怪人辛辛苦苦要缔造新天新地，自命为人类的领袖，实际上却像木偶一样任几个歹徒牵线摆布，供其从事最古老的营生——这景象是一桩足以令诸神失笑的讽刺。
+如我所说，他们的动机是逐利，但被他们借刀使的那些人却不是为这个。他们的高明之处在于，驱使的是狂热之徒——麦吉利夫雷管他们叫“道德低能儿”——这些人身上有一把钥匙，或是狂乱的仇恨，或是经过一番推演的无政府主义信仰。在这些志得意满的剥削者背后，横亘着大片阴沉荒芜的夹生疯狂。麦吉利夫雷给我举了他们如何使用这些工具的例子：那些家伙全无利禄之心，甘愿为一个疯狂的理想牺牲一切，包括性命。这是冷血而恶魔般的天才手笔。可怖，却又可笑；因为这些发热的怪人辛辛苦苦要缔造新天新地，自命为人类的领袖，实际上却像木偶一样任几个歹徒牵线摆布，供其从事最古老的营生——这景象是一桩足以令诸神失笑的讽刺。
 
 ===Original===
 I asked who was their leader.
@@ -1950,7 +1951,7 @@ But later, in a corner of the upstairs smoking-room, Sandy was serious enough wh
 Then very lamely and shyly I began on the rhymes and Greenslade’s memory. That interested him acutely. “Just the sort of sensible-nonsensical notion you’d have, Dick. Go on. I’m thrilled.”
 
 ===Chinese===
-于是我又笨拙又腼腆地讲起那些童谣和格林斯莱德的记忆。这让他大感兴趣。“迪克，亏你想得出这种又在理又荒唐的念头。接着讲。我都听入迷了。”
+于是我又笨拙又腼腆地讲起那些押韵歪诗和格林斯莱德的记忆。这让他大感兴趣。“迪克，亏你想得出这种又在理又荒唐的念头。接着讲。我都听入迷了。”
 
 ===Original===
 But when I came to Medina he exclaimed sharply.
@@ -2299,7 +2300,7 @@ As I was putting on my coat, Sandy came up. “Come to the Club, Dick,” he sai
 I wasn’t feeling very pleased with Sandy, especially as Medina was near enough to hear what he said. So I told him rather coldly that I didn’t intend to go back on my arrangement. He turned and marched out, cannoning at the doorway into Burminster, to whom he did not apologise. That nobleman rubbed his shoulder ruefully. “Old Sandy hasn’t got used to his corn yet,” he laughed. “Looks as if the madeira had touched up his liver.”
 
 ===Chinese===
-我对桑迪正有气，何况梅迪纳站得不远，他说的话全听得见。于是我冷冷地告诉他，我不打算食言。他一转身大步走了出去，在门口同伯明斯特撞了个满怀，也不道歉。那位贵族懊恼地揉着肩膀。“老桑迪脚上的鸡眼还没长好呢，踩不得，”他笑道。“看样子是马德拉酒冲了他的肝火。”
+我对桑迪正有气，何况梅迪纳站得不远，他说的话全听得见。于是我冷冷地告诉他，我不打算食言。他一转身大步走了出去，在门口同伯明斯特撞了个满怀，也不道歉。那位贵族懊恼地揉着肩膀。“老桑迪骤享厚遇，那股躁劲儿还没磨平稳呢，”他笑道。“看样子是马德拉酒冲了他的肝火。”
 
 ===Original===
 It was a fine still March night with a good moon, and as we walked along Piccadilly I was feeling cheerful. The good dinner I had eaten and the good wine I had drunk played their part in this mood, and there was also the satisfaction of having dined with good fellows and having been admitted into pretty select company. I felt my liking for Medina enormously increase, and I had the unworthy sense of superiority which a man gets from seeing an old friend whom he greatly admires behave rather badly. I was considering what had ailed Sandy when Medina raised the subject.
@@ -2499,8 +2500,6 @@ I think I must have slept for a little, for my last recollection of that queer s
 ===Chinese===
 我想我必定是打了一会儿盹，因为对那场古怪的夜坐（sederunt），我最后的记忆是：那难忍的光已不复存在，屋里寻常的灯全亮了。梅迪纳站在熄透的炉火旁，身边另有一个人——一个背驼的瘦子，一张灰白的瘦脸。第二个人只在场一瞬，但他把我细细打量了一番，我记得梅迪纳对他说了句什么，还笑了。……随后梅迪纳帮我穿上外套，引我下楼。街上有两盏刺眼的灯，叫我想在路缘上躺下就睡。……
 
----
-
 ===Original===
 I woke about ten o’clock next morning in my bedroom at the Club, feeling like nothing on earth. I had a bad headache, my eyes seemed to be backed with white fire, and my legs were full of weak pains as if I had influenza. It took me several minutes to realise where I was, and when I wondered what had brought me to such a state I could remember nothing. Only a preposterous litany ran in my brain﻿—the name “Dr. Newhover,” and an address in Wimpole Street. I concluded glumly that that for a man in my condition was a useful recollection, but where I had got it I hadn’t an idea.
 
@@ -2595,7 +2594,7 @@ I fancy that the fact that I had resisted the influence brought to bear on me wi
 I had got thus far in my reflections, when I recollected that which put a different complexion on the business. Suddenly I remembered the circumstances in which I had made Medina’s acquaintance. From him Tom Greenslade had heard the three facts which fitted in with the jingle which was the key to the mystery that I was sworn to unravel. Hitherto I had never thought of this dazzling figure except as an ally. Was it possible that he might be an enemy? The turnabout was too violent for my mind to achieve it in one movement. I swore to myself that Medina was straight, that it was sheer mania to believe that a gentleman and a sportsman could ever come within hailing distance of the hideous underworld which Macgillivray had revealed to me.﻿ ﻿… But Sandy had not quite taken to him.﻿ ﻿… I thanked my stars that anyhow I had said nothing to him about my job. I did not really believe that there was any doubt about him, but I realised that I must walk very carefully.
 
 ===Chinese===
-我正想到这一步，忽然记起了一件让整桩事改换颜色的事。我猛然想起自己结识梅迪纳的那些情形。汤姆·格林斯莱德听来的那三件事实，正是出自他口，而那三件事恰好扣上了那首童谣——我起誓要解开的谜的钥匙。在此之前，我从未把这个耀眼的人物当作过别的，只当他是盟友。他有没有可能是敌人？这个掉头太猛，我的心智没法一步转过来。我对自己赌咒，梅迪纳是正派的；相信一位绅士、一位运动家竟能同麦吉利夫雷向我揭示的那个狰狞的地下世界搭上界，纯属失心疯。……可桑迪又偏偏没有同他投缘。……我谢天谢地，好歹没向他透露过我的差事。我并非当真疑心他，但我明白，自己脚下必须走得极稳。
+我正想到这一步，忽然记起了一件让整桩事改换颜色的事。我猛然想起自己结识梅迪纳的那些情形。汤姆·格林斯莱德听来的那三件事实，正是出自他口，而那三件事恰好扣上了那首押韵歪诗——我起誓要解开的谜的钥匙。在此之前，我从未把这个耀眼的人物当作过别的，只当他是盟友。他有没有可能是敌人？这个掉头太猛，我的心智没法一步转过来。我对自己赌咒，梅迪纳是正派的；相信一位绅士、一位运动家竟能同麦吉利夫雷向我揭示的那个狰狞的地下世界搭上界，纯属失心疯。……可桑迪又偏偏没有同他投缘。……我谢天谢地，好歹没向他透露过我的差事。我并非当真疑心他，但我明白，自己脚下必须走得极稳。
 
 ===Original===
 And then another idea came to me. Hypnotism had been tried on me, and it had failed. But those who tried it must believe from my behaviour that it had succeeded. If so, somehow and somewhere they would act on that belief. It was my business to encourage it. I was sure enough of myself to think that, now I was forewarned, no further hypnotic experiments could seriously affect me. But let them show their game, let me pretend to be helpless wax in their hands. Who “they” were I had still to find out.
@@ -2709,7 +2708,7 @@ I walked down to Oxford Street and had tea in a teashop. As I sat among the chat
 I was rather short of exercise, so I decided to walk, since I had plenty of time. Strangely enough, the road was pretty much that which I had taken on that June day of 1914 when I had been waiting on Bullivant and the Black Stone gentry, and had walked clean out of London to pass the time.1 Then, I remembered, I had been thrilling with wild anticipation, but now I was an older and much wiser man, and though I was sufficiently puzzled I could curb my restlessness with philosophy. I went up Portland Place, past the Regent’s Park, till I left the houses of the well-to-do behind me, and got into that belt of mean streets which is the glacis of the northern heights. Various policemen directed me, and I enjoyed the walk as if I had been exploring, for London is always to me an undiscovered country. I passed yards which not so long ago had been patches of market-garden, and terraces, sometime pretentious, and now sinking into slums; for London is like the tropical bush﻿—if you don’t exercise constant care the jungle, in the shape of the slums, will break in. The streets were full of clerks and shopgirls waiting for buses, and workmen from the St. Pancras and Clerkenwell factories going home. The wind was rising, and in the untidy alleys was stirring up a noisome dust; but as the ground rose it blew cleaner and seemed to bring from Kentish fields and the Channel the tonic freshness of spring. I stopped for a little and watched behind me the plain of lights, which was London, quivering in the dark-blue windy dusk.
 
 ===Chinese===
-我正缺运动，时间又充裕，便决定步行前往。说来也怪，这条路竟同1914年6月的那一天我走的那条大同小异——那时我为布利文特和黑石那帮家伙奔走，为了消磨时光，一口气徒步走出了伦敦城。1我记得，当年我浑身沸腾着狂野的期盼，如今我年纪长了，人也世故得多，虽说满腹狐疑，却还能用哲理按捺住性子里的躁动。我走上波特兰街（Portland Place），经过摄政公园（Regent's Park），把殷实人家的宅第一一甩在身后，走进那一带穷街陋巷——它们是北面高地脚下的一道斜堤。好几位警察为我指路，这一路我走得津津有味，仿佛在探险，因为伦敦于我永远是一片未知的国土。我经过一座座院场，不久前它们还是一方方菜园；经过一排排联排住宅，当年想必也曾气派，如今正沦入贫民窟；伦敦就像热带丛林——若不时时经心，丛林便会化作贫民窟破门而入。街上满是等公共汽车的职员和女店员，还有圣潘克拉斯（St. Pancras）和克勒肯维尔（Clerkenwell）各厂坊下工回家的工人。风越刮越紧，在凌乱的小巷里卷起一股呛人的尘土；可随着地势渐高，风也变得干净起来，仿佛把肯特郡（Kent）田野和英吉利海峡上那股提振精神的春日清新都吹了过来。我停步回望，身后那一片灯的平原便是伦敦，在深蓝多风的暮色里微微颤动。
+我正缺运动，时间又充裕，便决定步行前往。说来也怪，这条路竟同1914年6月的那一天我走的那条大同小异——那时我为布利文特和黑石那帮家伙奔走，为了消磨时光，一口气徒步走出了伦敦城。我记得，当年我浑身沸腾着狂野的期盼，如今我年纪长了，人也世故得多，虽说满腹狐疑，却还能用哲理按捺住性子里的躁动。我走上波特兰街（Portland Place），经过摄政公园（Regent's Park），把殷实人家的宅第一一甩在身后，走进那一带穷街陋巷——它们是北面高地脚下的一道斜堤。好几位警察为我指路，这一路我走得津津有味，仿佛在探险，因为伦敦于我永远是一片未知的国土。我经过一座座院场，不久前它们还是一方方菜园；经过一排排联排住宅，当年想必也曾气派，如今正沦入贫民窟；伦敦就像热带丛林——若不时时经心，丛林便会化作贫民窟破门而入。街上满是等公共汽车的职员和女店员，还有圣潘克拉斯（St. Pancras）和克勒肯维尔（Clerkenwell）各厂坊下工回家的工人。风越刮越紧，在凌乱的小巷里卷起一股呛人的尘土；可随着地势渐高，风也变得干净起来，仿佛把肯特郡（Kent）田野和英吉利海峡上那股提振精神的春日清新都吹了过来。我停步回望，身后那一片灯的平原便是伦敦，在深蓝多风的暮色里微微颤动。
 
 ===Original===
 It was almost dark when at last, after several false casts, I came into Palmyra Square. It was a square only in name, for one side was filled with a warehouse of sorts, and another straggled away in nests of small brick houses. One side was a terrace of artisans’ dwellings, quite new, each with a tiny bow-window and names like “Chatsworth” and “Kitchener Villa.” The fourth side, facing south, had once had a certain dignity, and the builder who had designed the place seventy years ago had thought, no doubt, that he was creating a desirable residential quarter. There the houses stood apart, each in a patch of garden, which may at one time have had lawns and flowers. Now these gardens were mere dusty yards, the refuge of tin cans and bits of paper, and only a blackened elm, an ill-grown privet hedge, and some stunted lilacs told of the more cheerful past. On one house was the brass plate of a doctor, on another that of a teacher of music; several advertised lodgings to let; the steps were untidy, the gates askew on their hinges, and over everything was written the dreary legend of a shabby gentility on the very brink of squalor.
@@ -3077,7 +3076,7 @@ I can’t say I liked the prospect, for I have no love for playacting, but I am 
 I didn’t see Sandy again, for he took the night train for Paris next evening, and I had to go down to Oxford that day to appear as a witness in a running-down case. But I found a note for me at the Club when I got back the following morning. It contained nothing except these words: “*Coverts drawn blank, no third person in house.*” I had not really hoped for anything from Sandy’s expedition to Palmyra Square, and thought no more about it.
 
 ===Chinese===
-我没再见到桑迪，因为第二天晚上他乘夜车去巴黎了，而我那天也得南下牛津，为一桩汽车撞人案出庭作证。第二天早晨回到俱乐部，我发现他给我留了一张字条，上面只有一句话：“围场搜遍无获，宅中并无第三人。”说实话，我本就没指望桑迪这趟帕尔米拉广场（Palmyra Square）之行能查出什么，看过也就丢开了。
+我没再见到桑迪，因为第二天晚上他乘夜车去巴黎了，而我那天也得去一趟牛津，为一桩汽车撞人案出庭作证。第二天早晨回到俱乐部，我发现他给我留了一张字条，上面只有一句话：“围场搜遍无获，宅中并无第三人。”说实话，我本就没指望桑迪这趟帕尔米拉广场（Palmyra Square）之行能查出什么，看过也就丢开了。
 
 ===Original===
 He didn’t return in a week, nor yet in a fortnight, and, realising that I had only a little more than two months to do my job in, I grew very impatient. But my time was pretty well filled with Medina, as you shall hear.
@@ -3483,7 +3482,7 @@ For the better part of a week we were very little separate. I lunched with him t
 
 ===Chinese===
 回望那段等待的日子，我把它们列为此生最恶劣的时日之一。如今我已确信梅迪纳是整个谜团的钥匙，可到那时为止，我还什么值得一提的发现都没有，只好像毕士大池边的病人那样干等，直到有什么东西搅动池水。唯一令我宽慰的，是我此刻对这人所怀的那股地道的老派憎恶。我不敢假装看得懂他的全人，充其量只看清一角，但看清的那一角，我深恶痛绝。我被他当奴隶吞并了，血管里每一滴自由的血都在造反；可我也打定主意，要做有史以来在暴君脚前吻地的奴隶里最驯顺的一个。有朝一日我的报复终会到来，我给自己许下：那报复必将彻底。与此同时，我感谢上苍，幸亏他有着虚荣这个盲点，正是它叫他看不见我伪装上的裂缝。
-有大半个星期，我们俩几乎不曾分开。三天里我总有两天同他共进午餐，我们还不止一次驱车去布莱顿（Brighton）换换空气。他带我去出席他在下议院为一位来英访问的加拿大政治家设的晚宴，又拉我陪他参加艾米斯福特夫人（Lady Amysfort）府上一场极气派的舞会，还替我谋到了威勒尔斯登（Wirlesdon）一场周末聚会的邀请，因为他自己要去。整套节目我尽职尽责地走了下来，而且走得并不乏味。我必须说，当着旁人的面，他待我周到极了——一副快活亲热的朋友做派，时时问我的意见，事事让我三分，引我开口说话，以致我遇到的几个旧相识都纳闷我这是中了什么邪。玛丽收到她一位表亲的来信，说我似乎踏进了社交界，而且混得风生水起——她把信转寄给我，末尾用铅笔添了几句道贺。在这种场合我并不觉得差事难挨，因为我会不知不觉落进这人的魔力，顺着他的调子凑戏，毫不费力。……可等到只剩我们两个，他的做派就变了。嗓音里渗进铁的成分；虽然照样客客气气，他越来越多的事情视作理所当然，那股发号施令的腔调日渐成了习惯。每逢这种时候过后，我总是咬着牙回家。自愿屈从于那副傲慢的庇护，是我这辈子干过的最难受的差事。
+有大半个星期，我们俩几乎不曾分开。三天里我总有两天同他共进午餐，我们还不止一次驱车去布莱顿（Brighton）换换空气。他带我去出席他在下议院为一位来英访问的加拿大政治家设的晚宴，又拉我陪他参加艾米斯福特夫人（Lady Amysfort）府上一场极气派的舞会，还替我谋到了威勒尔斯登（Wirlesdon）一场周末聚会的邀请，因为他自己要去。整套节目我尽职尽责地走了下来，而且走得并不乏味。我必须说，当着旁人的面，他待我周到极了——一副快活亲热的朋友做派，时时问我的意见，事事让我三分，引我开口说话，以致我遇到的几个旧相识都纳闷我这是中了什么邪。玛丽收到她一位表亲的来信，说我似乎踏进了社交界，而且混得风生水起——她把信转寄给我，末尾用铅笔添了几句道贺。在这种场合我并不觉得差事难挨，因为我会不知不觉落进这人的魔力，顺着他的调子凑戏，毫不费力。……可等到只剩我们两个，他的做派就变了。嗓音里渗进铁的成分；虽然照样客客气气，他把越来越多的事情视作理所当然，那股发号施令的腔调日渐成了习惯。每逢这种时候过后，我总是咬着牙回家。自愿屈从于那副傲慢的庇护，是我这辈子干过的最难受的差事。
 
 ===Original===
 Repeatedly in my bedroom at the Club I tried to put together the meagre handful of ascertained facts, but they were like a lot of remnants of different jigsaw puzzles and nothing fitted in to anything else. Macgillivray reported that so far he had drawn a blank in the case of Odell; and that the watchers at Palmyra Square had noted very few visitors except tradesmen and organ-grinders. Nothing resembling a gentleman had been seen to enter or leave, so it appeared that my estimate of Madame Breda’s flourishing business was wrong. A woman frequently went out and returned, never walking but always in a taxi or a motorcar﻿—probably the same woman, but so hooded and wrapped up as to make details difficult to be clear about. There were a host of little notes﻿—coal or firewood had been delivered one day, twice the wrapped-up lady had gone out in the evening, to come back in a couple of hours, but mostly she made her visits abroad in daylight, the household woke late and retired to bed early, once or twice a sound like weeping had been heard but it might have been the cat. Altogether it was a poor report, and I concluded that I was either barking up the wrong tree, or that Macgillivray’s agents were a pretty useless crowd.
@@ -3799,7 +3798,7 @@ Then I went on to see Macgillivray, with whom I had made an appointment by telep
 “Because the gang are planning themselves to liquidate by midsummer, and, if you don’t hurry, you may draw the net tight and find nothing in it.”
 
 ===Chinese===
-“因为这伙人自己正盘算着在仲夏前收摊了结，你要是不抓紧，等把网拉紧，兴许会发现里面空空如也。”
+“因为这伙人自己正盘算着在仲夏前进行大清算，你要是不抓紧，等把网拉紧，兴许会发现里面空空如也。”
 
 ===Original===
 “Now how on earth did you find that out?” he asked, and his usually impassive face was vivid with excitement.
@@ -4679,7 +4678,7 @@ I ransacked my memory and remembered about Odell. He wrote down the name of the 
 He shook his head. “It is far subtler than that. Did no one ever tell you that the best way of hiding a person is to strip him of his memory? Why is it that when a man loses his memory he is so hard to find? You see it constantly in the newspapers. Even a well-known figure, if he loses his memory and wanders away, is only discovered by accident. The reason is that the human personality is identified far less by appearance than by its habits and mind. Loss of memory means the loss of all true marks of identification, and the physical look alters to correspond. Medina has stolen these three poor souls’ memories and set them adrift like waifs. David Warcliff may at this moment be playing in a London gutter along with a dozen guttersnipes and his own father could scarcely pick him out from the rest. Mercot may be a dock labourer or a deck hand, whom you wouldn’t recognise if you met him, though you had sat opposite him in a college hall every night for a year. And Miss Victor may be in a gaiety chorus or a milliner’s assistant or a girl in a dancing saloon.﻿ ﻿… Wait a minute. You saw Odell at a dance-club? There may be something in that.” I could see his eyes abstracted in thought.
 
 ===Chinese===
-他摇了摇头。“这事情远比那微妙。可曾有人告诉过你，藏匿一个人最好的法子，就是剥掉他的记忆？为什么一个人失了记忆，就那么难找？报上这类事屡见不鲜。就连名人，一旦失忆走失，也多半靠偶然才被寻见。道理在于：人的身份，靠容貌来辨认的少，靠习性与心智来辨认的多。失去了记忆，就失去了全部真正的辨识标记，连相貌也会随之改变。梅迪纳偷走了这三个可怜灵魂的记忆，把他们像弃儿一样放漂出去。戴维·沃克利夫此刻也许正同十来个街头野孩子在伦敦的一条阴沟边玩耍，他亲生父亲也未必能从人堆里把他挑出来。默科特也许做了码头工人或舱面水手，哪怕你曾在学院饭厅里同他夜夜对坐了一年，迎面遇上也认他不出。维克托小姐也许进了歌舞剧团的合唱队，也许做了女帽店的店员，或是跳舞场里的姑娘。……慢着。你是在一家舞蹈俱乐部见到奥德尔的？这里头兴许有名堂。”我看得出他两眼出神，正沉在思索里。
+他摇了摇头。“这事情远比那微妙。可曾有人告诉过你，藏匿一个人最好的法子，就是剥掉他的记忆？为什么一个人失了记忆，就那么难找？报上这类事屡见不鲜。就连名人，一旦失忆走失，也多半靠偶然才被寻见。道理在于：人的身份，靠容貌来辨认的少，靠习性与心智来辨认的多。失去了记忆，就失去了全部真正的辨识标记，连相貌也会随之改变。梅迪纳偷走了这三个可怜灵魂的记忆，把他们像弃儿一样放漂出去。戴维·沃克利夫此刻也许正同十来个街头野孩子在伦敦的一条阴沟边玩耍，他亲生父亲也未必能从人堆里把他挑出来。默科特也许做了码头工人或舱面水手，哪怕你曾在学院饭厅里同他夜夜对坐了一年，迎面遇上也认他不出。维克多小姐也许进了歌舞剧团的合唱队，也许做了女帽店的店员，或是跳舞场里的姑娘。……慢着。你是在一家舞蹈俱乐部见到奥德尔的？这里头兴许有名堂。”我看得出他两眼出神，正沉在思索里。
 
 ===Original===
 “There’s another thing I forgot to mention,” I said. “Miss Victor’s fiancé is over here, staying in Carlton House Terrace. He is old Turpin, who used to be with the division﻿—the Marquis de la Tour du Pin.”
@@ -4689,7 +4688,7 @@ Sandy wrote the name down. “Her fiancé. He may come in useful. What sort of f
 “Brave as a lion, but he’ll want watching, for he’s a bit of a Gascon.”
 
 ===Chinese===
-“还有一件事我忘了提，”我说。“维克托小姐的未婚夫到了英国，住在卡尔顿府台街。就是老特平，从前在师里干过的那个——拉图尔·迪潘侯爵。”
+“还有一件事我忘了提，”我说。“维克多小姐的未婚夫到了英国，住在卡尔顿府台街。就是老特平，从前在师里干过的那个——拉图尔·迪潘侯爵。”
 
 桑迪把名字记下。“她的未婚夫。兴许用得着。是个什么样的人？”
 
@@ -4721,7 +4720,7 @@ I asked whom he was talking about, and he said “Medina.”
 ===Chinese===
 “记得吗，你有一回对我说他没有虚荣心？你这话错得厉害。他的虚荣，已烈到谵妄的程度。
 
-“我是这样解读他的，”他接着说。首先，他身上有一缕遥远的拉丁血统，但主体是爱尔兰人，而这种杂交从来育不出好种。他是无根的（*déraciné*）爱尔兰人，就是你在美洲见到的那一类。依我看，他是从那个可怕的老妇人身上——我从未见过她，可我清清楚楚看得见她，也知道她可怕——从她身上，吮足了那种对臆想之物的毒恨：一个臆想的英格兰，一个臆想的文明，他们管这叫爱国。这里头没有一点爱。他们以为有，还对着一种古老的纯朴多愁善感——纺车呀，泥炭火呀，还有一种粗陋的语言呀——可这全是空壳。爱尔兰有的是正派的平民百姓，可他这一类无根的人，是一场骇人的返祖，退回到你在历史的黎明时分才见得到的那种东西，空洞而残忍，正像他们自己神话里那些怪诞的神。喏，你便从这股根深蒂固的恨出发。
+“我是这样解读他的，”他接着说。“首先，他身上有一缕遥远的拉丁血统，但主体是爱尔兰人，而这种杂交从来育不出好种。他是无根的（*déraciné*）爱尔兰人，就是你在美洲见到的那一类。依我看，他是从那个可怕的老妇人身上——我从未见过她，可我清清楚楚看得见她，也知道她可怕——从她身上，吮足了那种对臆想之物的毒恨：一个臆想的英格兰，一个臆想的文明，他们管这叫爱国。这里头没有一点爱。他们以为有，还对着一种古老的纯朴多愁善感——纺车呀，泥炭火呀，还有一种粗陋的语言呀——可这全是空壳。爱尔兰有的是正派的平民百姓，可他这一类无根的人，是一场骇人的返祖，退回到你在历史的黎明时分才见得到的那种东西，空洞而残忍，正像他们自己神话里那些怪诞的神。喏，你便从这股根深蒂固的恨出发。”
 
 ===Original===
 “I agree about the old lady. She looked like Lady Macbeth.”
@@ -4733,7 +4732,7 @@ I asked whom he was talking about, and he said “Medina.”
 “But hate soon becomes conceit. If you hate, you despise, and when you despise you esteem inordinately the self which despises. This is how I look at it, but remember, I’m still in the dark and only feeling my way to an understanding. I see Medina growing up﻿—I don’t know in what environment﻿—conscious of great talents and immense good looks, flattered by those around him till he thinks himself a god. His hatred does not die, but it is transformed into a colossal egotism and vanity, which, of course, is a form of hate. He discovers quite early that he has this remarkable hypnotic power﻿—Oh, you may laugh at it, because you happen to be immune from it, but it is a big thing in the world for all that. He discovers another thing﻿—that he has an extraordinary gift of attracting people and making them believe in him. Some of the worst scoundrels in history have had it. Now, remember his vanity. It makes him want to play the biggest game. He does not want to be a king among pariahs; he wants to be the ruler of what is most strange to him, what he hates and in an unwilling bitter way admires. So he aims at conquering the very heart, the very soundest part of our society. Above all he wants to be admired by men and admitted into the innermost circle.”
 
 ===Chinese===
-“可是恨很快会变成自负。恨，就必轻蔑；而一旦轻蔑，你便把那个轻蔑旁人的自我，抬举到无以复加。我是这么看的；不过记住，我仍在黑暗里，只是朝理解一步步摸索。我看见梅迪纳长大成人——不知在什么环境里——自知天纵之才、仪表非凡，受尽左右奉承，直到自视为神。他的恨没有死，只是转化成一种狂妄的自我中心与虚荣，而那当然也是恨的一种形态。他很早就发现，自己身上有这种异乎寻常的催眠之力——哦，你尽可以笑话它，因为你恰好免疫，可它在世上终究是件了不得的东西。他还发现了另一件事——他有一种异禀，能吸引人，让人信他。历史上若干最坏的恶棍就有这种本事。现在，记住他的虚荣。这虚荣驱使他去玩最大的一局。他不屑做贱民堆里的王；他要统治的，恰恰是对他最陌生的东西，是他所恨、又在一种不情愿的苦涩里暗自佩服的东西。于是他立志征服的，正是咱们社会的心脏、最健全的内核。尤其是，他渴望受人仰慕，渴望被接引进最内层的圈子。
+“可是恨很快会变成自负。恨，就必轻蔑；而一旦轻蔑，你便把那个轻蔑旁人的自我，抬举到无以复加。我是这么看的；不过记住，我仍在黑暗里，只是朝理解一步步摸索。我看见梅迪纳长大成人——不知在什么环境里——自知天纵之才、仪表非凡，受尽左右奉承，直到自视为神。他的恨没有死，只是转化成一种狂妄的自我中心与虚荣，而那当然也是恨的一种形态。他很早就发现，自己身上有这种异乎寻常的催眠之力——哦，你尽可以笑话它，因为你恰好免疫，可它在世上终究是件了不得的东西。他还发现了另一件事——他有一种异禀，能吸引人，让人信他。历史上若干最坏的恶棍就有这种本事。现在，记住他的虚荣。这虚荣驱使他去玩最大的一局。他不屑做贱民堆里的王；他要统治的，恰恰是对他最陌生的东西，是他所恨、又在一种不情愿的苦涩里暗自佩服的东西。于是他立志征服的，正是咱们社会的心脏、最健全的内核。尤其是，他渴望受人仰慕，渴望被接引进最内层的圈子。”
 
 ===Original===
 “He has succeeded all right,” I said.
@@ -5238,7 +5237,7 @@ Light broke in on me.
 “Don’t you worry, old chap,” I said soothingly. “You’re going back with me, but not to that infernal saeter. We’ve met before, you know. You’re Lord Mercot, and I saw you ride ‘Red Prince’ last year at the ‘House’ Grind.”
 
 ===Chinese===
-“别怕，老弟，”我温声说。“你是要跟我回去，可不是回那座该死的山间牧场。我们从前见过面，你是知道的。你是默科特勋爵，去年在“豪斯”逐猎会（the 'House' Grind）上，我看见你骑“红王子”（Red Prince）来着。”
+“别怕，老弟，”我温声说。“你是要跟我回去，可不是回那座该死的山间牧场。我们从前见过面，你是知道的。你是默科特勋爵，去年在‘豪斯’逐猎会（the 'House' Grind）上，我看见你骑‘红王子’（Red Prince）来着。”
 
 ===Original===
 He was sitting up, staring at me like a ghost.
@@ -5902,7 +5901,7 @@ Then I got a modern map, and fixed the location on it. The place had been quite 
 I spent the rest of the afternoon making a very thorough examination of a not very interesting neighbourhood. What I wanted was a curiosity shop, and at first I thought I was going to fail. Apwith Lane was a kind of slum, with no shops but a disreputable foreign chemist’s and a small dirty confectioner’s, round the door of which dirty little children played. The inhabitants seemed to be chiefly foreigners. The mews at the back of Royston Square were of course useless; it was long since any dweller in that square had kept a carriage, and they seemed to be occupied chiefly with the motor vans of a steam laundry and the lorries of a coal merchant. Wellesley Street, at least the part of it in my area, was entirely occupied with the showrooms of various American automobile companies. Little Fardell Street was a curious place. It had one odd building which may have been there when the Fields of Eden flourished, and which now seemed to be a furniture repository of a sort, with most of the windows shuttered. The other houses were perhaps forty years old, most of them the offices of small wholesale businesses, such as you find in back streets in the City. There was one big French baker’s shop at the corner, a picture-framer’s, a watchmaker’s and a small and obviously decaying optician’s. I walked down the place twice, and my heart sank, for I could see nothing in the least resembling an antique-shop.
 
 ===Chinese===
-下午余下的时间，我用来把那一带乏味的街坊里外外查了个透。我要找的是一家古玩铺，起初我以为要空手而归了。阿普威思巷是条贫民窟似的巷子，除了一家名声不佳的外国药剂铺和一间小而龌龊的糖果铺，再无别的铺面，糖果铺门口还围着脏兮兮的小孩子玩耍。住户看上去以外国人为主。罗伊斯顿广场后身的马厩巷自然派不上用场；广场里早没有人家养马车了，巷里停的大半是一家蒸汽洗衣房的运货车，和一个煤商的卡车。韦尔斯利街——至少我那片区里的那一段——清一色是各家美国汽车公司的展销厅。小法德尔街是条古怪的街。街上有幢奇怪的老屋，或许还是伊甸田亩鼎盛时就立在原处的，如今像是充作家具寄存库之类，大部分窗户都钉了板。其余的房子约莫四十年光景，多半是小批发行的写字间，同你在伦敦城背街上见到的那些一样。街角上有一家大法国面包房，一家配画框铺，一家钟表铺，还有一间眼见着日薄西山的巴掌大的眼镜铺。这条街我来回走了两趟，心直往下沉，因为我看不出半点像古玩铺的影子。
+下午余下的时间，我用来把那一带乏味的街坊里里外外查了个透。我要找的是一家古玩铺，起初我以为要空手而归了。阿普威思巷是条贫民窟似的巷子，除了一家名声不佳的外国药剂铺和一间小而龌龊的糖果铺，再无别的铺面，糖果铺门口还围着脏兮兮的小孩子玩耍。住户看上去以外国人为主。罗伊斯顿广场后身的马厩巷自然派不上用场；广场里早没有人家养马车了，巷里停的大半是一家蒸汽洗衣房的运货车，和一个煤商的卡车。韦尔斯利街——至少我那片区里的那一段——清一色是各家美国汽车公司的展销厅。小法德尔街是条古怪的街。街上有幢奇怪的老屋，或许还是伊甸田亩鼎盛时就立在原处的，如今像是充作家具寄存库之类，大部分窗户都钉了板。其余的房子约莫四十年光景，多半是小批发行的写字间，同你在伦敦城背街上见到的那些一样。街角上有一家大法国面包房，一家配画框铺，一家钟表铺，还有一间眼见着日薄西山的巴掌大的眼镜铺。这条街我来回走了两趟，心直往下沉，因为我看不出半点像古玩铺的影子。
 
 ===Original===
 I patrolled the street once more, and then I observed that the old dwelling, which looked like a furniture depository, was also some kind of shop. Through a dirty lower window I caught a glimpse of what seemed to be Persian rugs and the bland face of a soapstone idol. The door had the air of never having been used, but I tried it and it opened, tinkling a bell far in the back premises. I found myself in a small dusty place, littered up like a lumber room with boxes and carpets and rugs and bric-a-brac. Most of the things were clearly antiques, though to my inexpert eye they didn’t look worth much. The Turcoman rugs, especially, were the kind of thing you can buy anywhere in the Levant by the dozen.
@@ -6023,8 +6022,6 @@ I said no. I thought I had better explore the place alone, but I wanted somebody
 
 ===Chinese===
 “只好碰碰运气了，”我说。这一点我倒不担心。那地方要么是空的，要么住的就是那种决不会请警察来帮忙的人。
-
----
 
 
 ===Original===
@@ -6693,7 +6690,7 @@ It was Mary; she was speaking from Great Charles Street and her voice was sharp 
 “There’s been an awful mishap, Dick,” she said breathlessly. “Are you alone? You’re sure there’s no one there?﻿ ﻿… Archie Roylance has made a dreadful mess of things.﻿ ﻿… He came to that dancing-place tonight, and Adela Victor was there, and Odell with her. Archie had seen her before, you know, and apparently was much attracted. No! He didn’t recognise me, for when I saw him I kept out of range. But of course he recognised the Marquis. He danced with Adela, and I suppose he talked nonsense to her﻿—anyhow he made himself conspicuous. The result was that Odell proposed to take her away﻿—I suppose he was suspicious of anybody of Archie’s world﻿—and, well, there was a row. The place was very empty﻿—only about a dozen, and mostly a rather bad lot. Archie asked what right he had to carry off the girl, and lost his temper, and the manager was called in﻿—the man with the black beard. He backed up Odell, and then Archie did a very silly thing. He said he was Sir Archibald Roylance and wasn’t going to be dictated to by any Jew, and, worse, he said his friend was the Marquis de la Tour du Pin, and that between them they would burst up this show, and that he wouldn’t have a poor girl ordered about by a third-rate American bully.﻿ ﻿… I don’t know what happened afterwards. The women were hustled out, and I had to go with the rest.﻿ ﻿… But, Dick, it’s bad trouble. I’m not afraid so much for Archie, though he has probably had a bad mauling, but the Marquis. They’re sure to know who he is and all about him and remember his connection with Adela. They’re almost certain to make certain in some horrible way that he can’t endanger them again.
 
 ===Chinese===
-“出了大祸了，迪克，”她气喘吁吁地说。“你一个人吗？你敢肯定那儿没有人？……阿奇·罗伊伦斯把事情搅得一塌糊涂。……他今晚到那家舞场去了，阿德拉·维克多在那儿，奥德尔也陪着她。你是知道的，阿奇从前见过她，而且显然大为倾倒。不！他没认出我来，因为我一望见他，就躲出了他的视界。可他当然认出了侯爵。他同阿德拉跳了舞，我猜他还对她讲了些傻话——反正他把自己弄得很扎眼。结果是奥德尔提出带她走——我猜他对阿奇那个世界里的人都存着戒心——接着呢，就吵起来了。那地方人很少——拢共一打上下，且大半是相当不三不四的一路人。阿奇质问他有什么权利带走那姑娘，动了火气，经理也被叫了来——就是那个蓄黑胡子的。他给奥德尔撑腰，于是阿奇干了一件天大的蠢事。他报出自己是阿奇博尔德·罗伊伦斯爵士，说不受任何犹太人的号令；更糟的是，他还说他的朋友是拉图尔·迪潘侯爵，说他们两个联手就要把这场戏砸个稀烂，说他容不得一个可怜的姑娘被一个三流的美国恶霸呼来喝去。……后来的事，我就不知道了。女眷们都被轰了出去，我只得随大伙儿一道走。……可是迪克，这是大麻烦。阿奇倒不怎么叫我为难——虽说他说不定挨了顿好揍——我为难的是侯爵。他们必定查得出他是谁、他的全部底细，也记得他同阿德拉的关系。他们几乎必定会用什么可怕的法子做个了断，叫他再不能危及他们。”
+“出了大祸了，迪克，”她气喘吁吁地说。“你一个人吗？你敢肯定那儿没有人？……阿奇·罗伊伦斯把事情搅得一塌糊涂。……他今晚到那家舞场去了，阿德拉·维克多在那儿，奥德尔也陪着她。你是知道的，阿奇从前见过她，而且显然大为倾倒。不！他没认出我来，因为我一望见他，就躲出了他的视界。可他当然认出了侯爵。他同阿德拉跳了舞，我猜他还对她讲了些傻话——反正他把自己弄得很扎眼。结果是奥德尔提出带她走——我猜他对阿奇那个世界里的人都存着戒心——接着呢，就吵起来了。那地方人很少——拢共一打上下，且大半是相当不三不四的一路人。阿奇质问他有什么权利带走那姑娘，动了火气，经理也被叫了来——就是那个蓄黑胡子的。他给奥德尔撑腰，于是阿奇干了一件天大的蠢事。他报出自己是阿奇博尔德·罗伊伦斯爵士，说不受任何犹太人的号令；更糟的是，他还说他的朋友是拉图尔·迪潘侯爵，说他们两个联手就要把这场戏砸个稀烂，说他容不得一个可怜的姑娘被一个三流的美国恶霸呼来喝去。……后来的事，我就不知道了。女眷们都被轰了出去，我只得随大伙儿一道走。……可是迪克，这是大麻烦。阿奇倒不怎么叫我担心——虽说他说不定挨了顿好揍——我担心的是侯爵。他们必定查得出他是谁、他的全部底细，也记得他同阿德拉的关系。他们几乎必定会用什么可怕的法子做个了断，叫他再不能危及他们。”
 
 ===Original===
 “Lord,” I groaned, “what a catastrophe! And what on earth can I do? I daren’t take any part!”
@@ -7279,7 +7276,7 @@ The only course was the bold one, though I pursued it with a quaking heart.
 “Hullo,” I cried, “here’s a cable from a pal of mine in Norway. Did I tell you I had been trying to get a beat on the Leardal for July? I had almost forgotten about the thing. I started inquiring in March, and here’s my first news.”
 
 ===Chinese===
-“嘿，”我叫道，“我这儿有封电报，我一个挪威哥们儿拍来的。我跟你说没说过，我一直想租勒达尔河7月里的一段钓场？这事我自己都差点忘了。3月里我开始打听，这是头一回升信儿。”
+“嘿，”我叫道，“我这儿有封电报，我一个挪威哥们儿拍来的。我跟你说没说过，我一直想租勒达尔河7月里的一段钓场？这事我自己都差点忘了。3月里我开始打听，这是头一回有信儿。”
 
 ===Original===
 I handed him the two sheets and he glanced at the place of dispatch.
@@ -7321,7 +7318,7 @@ But all the time I was scribbling this nonsense, I was reading the code correctl
 > “Our friend has quarrelled with keeper and beaten him soundly. I have taken charge at farm and frightened latter into docility. He will remain prisoner in charge of ally of mine till I give the word to release. Meantime, think it safer to bring friend to England and start on Monday. Will wire address in Scotland and wait your instructions. No danger of keeper sending message. Do not be anxious, all is well.”
 
 ===Chinese===
-> “我们那位朋友同看守闹翻了，把他着实揍了一顿。我已接管农庄，把后者吓服了帖。在我发话放人之前，将由我的一名盟友看押着他。同时，我想先把朋友带回英国更稳妥，星期一动身。届时电告在苏格兰的地址，听候你的指示。看守绝无送出消息之虞。勿虑，诸事平安。”
+> “我们那位朋友同看守闹翻了，把他着实揍了一顿。我已接管农庄，把后者吓得服服帖帖。在我发话放人之前，将由我的一名盟友看押着他。同时，我想先把朋友带回英国更稳妥，星期一动身。届时电告在苏格兰的地址，听候你的指示。看守绝无送出消息之虞。勿虑，诸事平安。”
 
 ===Original===
 Having got that clear in my head, I tore the cable into small pieces and flung them into the wastepaper basket.
@@ -7907,7 +7904,7 @@ Once in the Square she looked sharply about her, cast a glance back at No. 4, a
 The last two days of May were spent by me in the most miserable restlessness and despondency. I was cut off from all communications with my friends and I did not see how I could reopen them. For Medina, after his late furious busyness, seemed to have leisure again, and he simply never let me out of his sight. I dare say I might have managed a visit to the Club and a telephone message to Mary, but I durst not venture it, for I realised as I had never done before how delicate was the ground I walked on and how one false step on my part might blow everything sky-high. It would have mattered less if I had been hopeful of success, but a mood of black pessimism had seized me. I could count on Mary passing on my news to Macgillivray and on Macgillivray’s taking the necessary steps to hasten the rounding-up; by the second of June Mercot would be restored to his friends, and Miss Victor too, if Mary had got on her track again. But who was arranging all that? Was Mary alone in the business, and where was Sandy? Mercot and Gaudian would be arriving in Scotland, and telegraphing to me any moment, and I could not answer them. I had the maddening feeling that everything was on a knife edge, that the chances of a blunder were infinite, and that I could do nothing. To crown all, I was tortured by the thought of David Warcliff. I had come to the conclusion that Mary’s farewell words at Hill Street had meant nothing: indeed, I couldn’t see how she could have found out anything about the little boy, for as yet we had never hit on the faintest clue, and the thought of him made success with the other two seem no better than failure. Likewise I was paying the penalty for the assurance about Medina which I had rashly expressed to Mary. I felt the terror of the man in a new way; he seemed to me impregnable beyond the hope of assault; and while I detested him I also shuddered at him﻿—a novel experience, for hitherto I had always found that hatred drove out fear.
 
 ===Chinese===
-五月的最后两天，我是在最凄惶的心绪不宁与沮丧里熬过的。我同一切朋友的联络都被切断，又看不出怎样才能重新打通。梅迪纳先前那阵发疯似的奔忙过后，似乎又得了闲，索性一刻不让我离开他的视线。我敢说，我本可以设法去一趟俱乐部，给玛丽捎个口信，可我不敢冒险，因为我前所未有地意识到自己脚下的地皮何等微妙，我这边一步踏错，便可能把全盘炸上天。倘若我对成功还怀着指望，倒也罢了，偏偏一阵漆黑的悲观攫住了我。我可以指望玛丽把我的消息转给麦吉利夫雷，指望麦吉利夫雷采取必要步骤加快收网；到六月二日，默科特勋爵当可回到亲友身边，维克托小姐也一样——只要玛丽重新咬住了她的踪迹。可这一切是谁在张罗？这摊事是玛丽独自撑着么？桑迪又在哪里？默科特和高迪安随时会抵达苏格兰，随时会给我拍来电报，而我无从作答。一切悬在刀口上的感觉逼得我快要发狂：出岔子的机会无穷无尽，而我什么也做不了。雪上加霜，戴维·沃克利夫的念头还在折磨我。我已得出结论：玛丽那天在希尔街的临别之语并无深意；说实话，我也看不出她怎能查到那小男孩的任何眉目，因为直到此刻，我们连一丝最模糊的线索都不曾摸到，而一想到他，救出另外两人纵算成功，也形同失败。同样，我还在为我鲁莽地向玛丽夸下的、关于梅迪纳的那番海口付出代价。我以一种全新的方式感到了那人的可怕：他在我眼里固若金汤，全无可以攻打的指望；我憎恶他，同时又为他战栗——这是一种全新的体验，因为在此以前，我总发现憎恨能把恐惧赶跑。
+五月的最后两天，我是在最凄惶的心绪不宁与沮丧里熬过的。我同一切朋友的联络都被切断，又看不出怎样才能重新打通。梅迪纳先前那阵发疯似的奔忙过后，似乎又得了闲，索性一刻不让我离开他的视线。我敢说，我本可以设法去一趟俱乐部，给玛丽捎个口信，可我不敢冒险，因为我前所未有地意识到自己脚下的地皮何等微妙，我这边一步踏错，便可能把全盘炸上天。倘若我对成功还怀着指望，倒也罢了，偏偏一阵漆黑的悲观攫住了我。我可以指望玛丽把我的消息转给麦吉利夫雷，指望麦吉利夫雷采取必要步骤加快收网；到六月二日，默科特勋爵当可回到亲友身边，维克多小姐也一样——只要玛丽重新咬住了她的踪迹。可这一切是谁在张罗？这摊事是玛丽独自撑着么？桑迪又在哪里？默科特和高迪安随时会抵达苏格兰，随时会给我拍来电报，而我无从作答。一切悬在刀口上的感觉逼得我快要发狂：出岔子的机会无穷无尽，而我什么也做不了。雪上加霜，戴维·沃克利夫的念头还在折磨我。我已得出结论：玛丽那天在希尔街的临别之语并无深意；说实话，我也看不出她怎能查到那小男孩的任何眉目，因为直到此刻，我们连一丝最模糊的线索都不曾摸到，而一想到他，救出另外两人纵算成功，也形同失败。同样，我还在为我鲁莽地向玛丽夸下的、关于梅迪纳的那番海口付出代价。我以一种全新的方式感到了那人的可怕：他在我眼里固若金汤，全无可以攻打的指望；我憎恶他，同时又为他战栗——这是一种全新的体验，因为在此以前，我总发现憎恨能把恐惧赶跑。
 
 ===Original===
 He was abominable during those two days﻿—abominable but also wonderful. He seemed to love the sight of me, as if I were a visible and intimate proof of his power, and he treated me as an Oriental tyrant might treat a favourite slave. He unbent to me as a relief to his long spiritual tension, and let me see the innermost dreams of his heart. I realised with a shudder that he thought me a part of that hideous world he had created, and﻿—I think for the first time in the business﻿—I knew fear on my own account. If he dreamed I could fail him he would become a ravening beast.﻿ ﻿… I remember that he talked a good deal of politics, but, ye gods! what a change from the respectable conservative views which he had once treated me to﻿—a Tory revival owing to the women and that sort of thing! He declared that behind all the world’s creeds, Christianity, Buddhism, Islam and the rest, lay an ancient devil-worship and that it was raising its head again. Bolshevism, he said, was a form of it, and he attributed the success of Bolshevism in Asia to a revival of what he called Shamanism﻿—I think that was the word. By his way of it the War had cracked the veneer everywhere and the real stuff was showing through. He rejoiced in the prospect, because the old faiths were not ethical codes but mysteries of the spirit, and they gave a chance for men who had found the ancient magic. I think he wanted to win everything that civilisation would give him, and then wreck it, for his hatred of Britain was only a part of his hatred of all that most men hold in love and repute. The common anarchist was a fool to him, for the cities and temples of the whole earth were not sufficient sacrifice to appease his vanity. I knew now what a Goth and a Hun meant, and what had been the temper of scourges like Attila and Timour.﻿ ﻿… Mad, you will say. Yes, mad beyond doubt, but it was the most convincing kind of madness. I had to fight hard by keeping my mind firm on my job, to prevent my nerve giving.
@@ -8005,8 +8002,6 @@ That evening I shaved, I remember, very carefully, as if I were decking myself o
 ===Chinese===
 那天晚上，我记得，我刮脸刮得极其仔细，仿佛在盛装打扮，去充当一场祭礼的牺牲。我不知道下一次再拿起剃刀时，我会是怎样的心境。我不知道玛丽和桑迪此刻正在做什么。……
 
----
-
 ===Original===
 What Mary and Sandy were doing at that precise moment I do not know, but I can now unfold certain contemporary happenings which were then hid from me.﻿ ﻿… Mercot and Gaudian were having a late tea in the Midland express, having nearly broken their necks in a furious motor race to catch the train at Hawick. The former was clean and shaven, his hair nicely cut, and his clothes a fairly well-fitting ready-made suit of flannels. He was deeply sunburnt, immensely excited, and constantly breaking in on Gaudian’s study of the works of Sir Walter Scott.
 
@@ -8030,8 +8025,6 @@ The young man’s face lighted up pleasantly. “If I live to be a hundred,” h
 
 ===Chinese===
 年轻人的脸愉快地亮了起来。“就算我活到一百岁，”他说，“世上无论什么事，给我的乐趣都及不上我给他的下巴那一拳的一半。”
-
----
 
 ===Original===
 In a room in a country house on the Middlesex and Bucks borders Turpin was talking to a girl. He was in evening dress, a very point-device young man, and she was wearing a wonderful gown, grass-green in colour and fantastically cut. Her face was heavily made up, and her scarlet lips and stained eyebrows stood out weirdly against the dead white of her skin. But it was a different face from that which I first saw in the dancing-hall. Life had come back to it, the eyes were no longer dull like pebbles, but were again the windows of a soul. There was still fear in those eyes and bewilderment, but they were human again, and shone at this moment with a wild affection.
@@ -8075,15 +8068,11 @@ The wooden-faced valet entered and signed to the young man, who kissed the girl 
 ===Chinese===
 那张木头脸的贴身男仆进来，朝年轻人打了个手势；年轻人吻过姑娘，随他而去。几分钟后，特平已在自己房里，房门在身后锁上。接着，外面响起汽车轮子的声音，他含着笑聆听。他站在镜子前，为光滑的头发做最后的修整，嘴角仍挂着笑——一个不祥的笑。
 
----
-
 ===Original===
 Other things, which I did not know about, were happening that evening. From a certain modest office near Tower Hill a gentleman emerged to seek his rooms in Mayfair. His car was waiting for him at the street corner, but to his surprise as he got into it someone entered also from the other side, and the address to which the car ultimately drove was not Clarges Street. The office, too, which he had left locked and bolted was presently open, and men were busy there till far into the night﻿—men who did not belong to his staff. An eminent publicist, who was the special patron of the distressed populations of Central Europe, was starting out to dine at his club, when he was unaccountably delayed, and had to postpone his dinner. The Spanish copper company in London Wall had been doing little business of late, except to give luncheons to numerous gentlemen, but that night its rooms were lit, and people who did not look like city clerks were investigating its documents. In Paris a certain French count of royalist proclivities, who had a box that night for the opera and was giving a little dinner beforehand, did not keep his appointment, to the discomfiture of his guests, and a telephone message to his rooms near the Champs Élysées elicited no reply. There was a gruff fellow at the other end who discouraged conversation. A worthy Glasgow accountant, an elder of the kirk and a prospective candidate for Parliament, did not return that evening to his family, and the police, when appealed to, gave curious answers. The office, just off Fleet Street, of the *Christian Advocate* of Milwaukee, a paper which cannot have had much of a circulation in England, was filled about six o’clock with silent preoccupied people, and the manager, surprised and rather wild of eye, was taken off in a taxi by two large gentlemen who had not had previously the honour of his acquaintance. Odd things seemed to be happening up and down the whole world. More than one ship did not sail at the appointed hour because of the interest of certain people in the passenger lists; a meeting of decorous bankers in Genoa was unexpectedly interrupted by the police; offices of the utmost respectability were occupied and examined by the blundering minions of the law; several fashionable actresses did not appear to gladden their admirers, and more than one pretty dancer was absent from the scene of her usual triumphs; a Senator in Western America, a high official in Rome, and four deputies in France found their movements restricted, and a Prince of the Church, after receiving a telephone message, fell to his prayers. A mining magnate in Westphalia, visiting Antwerp on business, found that he was not permitted to catch the train he had settled on. Five men, all highly placed, and one woman, for no cause apparent to their relatives, chose to rid themselves of life between the hours of six and seven. There was an unpleasant occurrence in a town on the Loire, where an Englishman, motoring to the south of France﻿—a typical English squire, well known in hunting circles in Shropshire﻿—was visited at his hotel by two ordinary Frenchmen, whose conversation seemed unpalatable to him. He was passing something from his waistcoat pocket to his mouth, when they had the audacity to lay violent hands on him, and to slip something over his wrists.
 
 ===Chinese===
-那天晚上还发生着另一些我并不知道的事。一位绅士从塔丘附近某间不起眼的办公室里出来，回梅费尔（Mayfair）的寓所去。他的汽车正在街角等他，可他上车时吃惊地发现，另一侧也上了人，而那辆车最终驶去的地址，并不是克拉格斯街（Clarges Street）。他方才锁好门、上了闩的那间办公室，不多时也被打开，一些人一直忙到深夜——那些人不属于他的属员。一位显赫的政论家——中欧受难民众的特别庇护人——正要动身去俱乐部赴宴，忽然莫明其妙地被耽搁，只好推迟晚饭。伦敦墙那家西班牙铜业公司，近来没做什么正经生意，只频频宴请诸位先生，可那天夜里它的各个房间灯火通明，一些瞧着不像城里小职员的人正在查验它的文件。在巴黎，某位具有保王倾向的法国伯爵，当晚订了歌剧院包厢，还在看戏前设一小宴，却爽约未到，害得宾客们狼狈不堪；往他香榭丽舍（Champs Élysées）大街附近的寓所挂电话，也问不出回音——听筒另一端是个粗声粗气的家伙，不让人多话。格拉斯哥（Glasgow）一位可敬的会计师，教会的一位长老、有希望提名的议员候选人，当晚没有回家；有人去求助警察，得到的答话蹊跷得很。密尔沃基（Milwaukee）《基督教倡导者报》（Christian Advocate）——这报在英国想来销路有限——设在舰队街（Fleet Street）不远处的编辑部，六点钟前后坐满了沉默而心事重重的人；经理又惊又急，眼神发直，被两位素昧平生的魁伟先生用出租汽车带走了。怪事似乎正在全世界各处接连发生。不止一艘船，因某些人对乘客名单的兴趣，未按班期启航；热那亚（Genoa）一群规行矩步的银行家开会，被警察出其不意地打断；几家体面至极的事务所，被执法的蠢爪牙们占用查验；几位当红的时髦女演员没有去给捧场客增色，不止一位俏丽的舞娘缺席了她惯常献技凯旋的场合；美国西部的一位参议员、罗马的一位高级官员、法国的四位议员，都发现自己的行动受到了限制；一位教会亲王接了一通电话之后，跪下去祈祷了。威斯特伐利亚（Westphalia）的一位矿业巨头到安特卫普（Antwerp）洽公，发现自己上不了早已择定的那班火车。五个男人，个个身居高位，外加一个女人，在亲属看来毫无来由地，选定在六点到七点之间了结了自己的性命。卢瓦尔河（Loire）畔一座城里出了桩不愉快的事：一个英国人——正驱车南下法国，是个道地的英国乡绅，在什罗普郡猎场上颇有名声——在旅馆里接待了两位平平常常的法国人，那场谈话他似乎听得颇不受用。他正把背心口袋里的什么东西往嘴边送，那两人竟斗胆对他动了武，把什么东西套上了他的手腕。
-
----
+那天晚上还发生着另一些我并不知道的事。一位绅士从塔丘附近某间不起眼的办公室里出来，回梅费尔（Mayfair）的寓所去。他的汽车正在街角等他，可他上车时吃惊地发现，另一侧也上了人，而那辆车最终驶去的地址，并不是克拉格斯街（Clarges Street）。他方才锁好门、上了闩的那间办公室，不多时也被打开，一些人一直忙到深夜——那些人不属于他的属员。一位显赫的政论家——中欧受难民众的特别庇护人——正要动身去俱乐部赴宴，忽然莫名其妙地被耽搁，只好推迟晚饭。伦敦墙那家西班牙铜业公司，近来没做什么正经生意，只频频宴请诸位先生，可那天夜里它的各个房间灯火通明，一些瞧着不像城里小职员的人正在查验它的文件。在巴黎，某位具有保王倾向的法国伯爵，当晚订了歌剧院包厢，还在看戏前设一小宴，却爽约未到，害得宾客们狼狈不堪；往他香榭丽舍（Champs Élysées）大街附近的寓所挂电话，也问不出回音——听筒另一端是个粗声粗气的家伙，不让人多话。格拉斯哥（Glasgow）一位可敬的会计师，教会的一位长老、有希望提名的议员候选人，当晚没有回家；有人去求助警察，得到的答话蹊跷得很。密尔沃基（Milwaukee）《基督教倡导者报》（Christian Advocate）——这报在英国想来销路有限——设在舰队街（Fleet Street）不远处的编辑部，六点钟前后坐满了沉默而心事重重的人；经理又惊又急，眼神发直，被两位素昧平生的魁伟先生用出租汽车带走了。怪事似乎正在全世界各处接连发生。不止一艘船，因某些人对乘客名单的兴趣，未按班期启航；热那亚（Genoa）一群规行矩步的银行家开会，被警察出其不意地打断；几家体面至极的事务所，被执法的蠢爪牙们占用查验；几位当红的时髦女演员没有去给捧场客增色，不止一位俏丽的舞娘缺席了她惯常献技凯旋的场合；美国西部的一位参议员、罗马的一位高级官员、法国的四位议员，都发现自己的行动受到了限制；一位教会亲王接了一通电话之后，跪下去祈祷了。威斯特伐利亚（Westphalia）的一位矿业巨头到安特卫普（Antwerp）洽公，发现自己上不了早已择定的那班火车。五个男人，个个身居高位，外加一个女人，在亲属看来毫无来由地，选定在六点到七点之间了结了自己的性命。卢瓦尔河（Loire）畔一座城里出了桩不愉快的事：一个英国人——正驱车南下法国，是个道地的英国乡绅，在什罗普郡猎场上颇有名声——在旅馆里接待了两位平平常常的法国人，那场谈话他似乎听得颇不受用。他正把背心口袋里的什么东西往嘴边送，那两人竟斗胆对他动了武，把什么东西套上了他的手腕。
 
 ===Original===
 It was a heavenly clear evening when Medina and I set out to walk the half-mile to Mervyn Street. I had been so cloistered and harassed during the past weeks that I had missed the coming of summer. Suddenly the world seemed to have lighted up, and the streets were filled with that intricate odour of flowers, scent, hot wood pavements and asphalt which is the summer smell of London. Cars were waiting at house-doors, and women in pretty clothes getting into them; men were walking dinner-wards, with some of whom we exchanged greetings; the whole earth seemed full of laughter and happy movement. And it was shut off from me. I seemed to be living on the other side of a veil from this cheerful world, and I could see nothing but a lonely old man with a tragic face waiting for a lost boy. There was one moment at the corner of Berkeley Square when I accidentally jostled Medina, and had to clench my hands and bite my lips to keep myself from throttling him there and then.
@@ -8265,8 +8254,6 @@ As the door closed on him I had a sense of the blackest depression and lonelines
 ===Chinese===
 门在他身后合上，我心中涌起一阵至深的沮丧与孤独。他是我的一大盟友，却像夜航的船，来了又去了，不曾对我留下一言。我自觉像只瞎蝙蝠，而这心事必定已写在我脸上，因为梅迪纳看在了眼里——我敢说——把它归之于我对桑迪的嫌恶。他请帕利泽-耶茨替他执掌主席之位。“我不像阿巴思诺特那样赶苏格兰快车，不过我不久也要外出度假，眼下还有个非赴不可的约会。”这倒正中下怀，因为我正愁怎样给自己去伊甸田亩编个由头。他问我什么时候回来，我有气无力地答，个把钟头之内。他点点头。“那时我也就到家了；要是奥德尔已上了床，我可以放你进门。”随后他同伯明斯特打趣两句，走了，那份从容自若叫我确信他没有得到坏消息。我等了五分钟，如法炮制，跟着离席。时间是十点一刻。
 
----
-
 ===Original===
 At the entrance to the Club in Wellesley Street I expected to have some difficulty, but the man in the box at the head of the stairs, after a sharp glance at me, let me pass. He was not the fellow who had been there on my visit with Archie Roylance and yet I had a queer sense of having seen his face before. I stepped into the dancing-room with its heavy flavour of scent and its infernal din of mountebank music, sat down at a side table and ordered a liqueur.
 
@@ -8277,7 +8264,7 @@ At the entrance to the Club in Wellesley Street I expected to have some difficul
 There was a difference in the place, but at first I could not put my finger on it. Everything seemed the same; the only face I knew was Miss Victor’s, and that had the same mask-like pallor; she was dancing with a boy, who seemed to be trying to talk to her and getting few replies. Odell I did not see, nor the Jew with the beard. I observed with interest the little casement above from which I had looked when I burgled the curiosity shop. There were fewer people tonight, but apparently the same class.
 
 ===Chinese===
-这地方有了些不同，起初我指不出来。样样似乎照旧：我认得的面孔唯有维克托小姐那张，还是那副面具似的苍白；她正同一个男孩共舞，那男孩像是在竭力同她攀谈，应者寥寥。奥德尔我没看见，那个留胡子的犹太人也没看见。我怀着兴致打量头顶那扇小窗——当初我夜盗古玩铺时，便是从它那儿张望的。今晚人少了些，但看去仍是同一路人。
+这地方有了些不同，起初我指不出来。样样似乎照旧：我认得的面孔唯有维克多小姐那张，还是那副面具似的苍白；她正同一个男孩共舞，那男孩像是在竭力同她攀谈，应者寥寥。奥德尔我没看见，那个留胡子的犹太人也没看见。我怀着兴致打量头顶那扇小窗——当初我夜盗古玩铺时，便是从它那儿张望的。今晚人少了些，但看去仍是同一路人。
 
 ===Original===
 No, not quite the same class. The women were the same, but the men were different. They were older and more﻿—how shall I put it?﻿—responsible-looking, and had not the air of the professional dancing partner or the young man on the spree. They were heavier footed, too, though good enough performers. Somehow I got the notion that most of them were not habitués of this kind of place and were here with a purpose.
@@ -8313,7 +8300,7 @@ As she stood there, very still and poised like a runner, the music stopped sudde
 Suddenly Odell reappeared. He must have had some warning which required instant action. I shall never know what it was, but it may have announced the roundup, and the course to be followed towards the hostages. He signed peremptorily to Miss Victor and went forward as if to take her arm. “You gotta come along,” I heard, when my eyes were occupied with a new figure.
 
 ===Chinese===
-奥德尔突然重新露面。他必是得了什么警讯，须要即刻动手。那是什么，我永远无从知晓，但它宣告的也许是收网的消息，以及对人质们处置的方针。他专横地朝维克托小姐打了个手势，抢上一步，像要去挽她的胳膊。“你给我一块儿来，”我听见他说——我的眼睛这时已被一个新出现的人影勾走了。
+奥德尔突然重新露面。他必是得了什么警讯，须要即刻动手。那是什么，我永远无从知晓，但它宣告的也许是收网的消息，以及对人质们处置的方针。他专横地朝维克多小姐打了个手势，抢上一步，像要去挽她的胳膊。“你给我一块儿来，”我听见他说——我的眼睛这时已被一个新出现的人影勾走了。
 
 ===Original===
 Turpin was there, a pale taut young man with his brows knit, as I remembered them in tight corners in France. The green girl had darted to Mary’s side, and Turpin strode up to her.
@@ -8331,7 +8318,7 @@ Turpin was there, a pale taut young man with his brows knit, as I remembered the
 The next I saw was Miss Victor’s hand clutching his arm and Odell advancing with a flush on his sallow face.
 
 ===Chinese===
-接着我看见维克托小姐的手抓住了他的手臂，奥德尔灰黄的脸上泛起红潮，逼上前来。
+接着我看见维克多小姐的手抓住了他的手臂，奥德尔灰黄的脸上泛起红潮，逼上前来。
 
 ===Original===
 “You letta go that goil,” he was saying. “You got no business with her. She’s my goil.”
@@ -8367,7 +8354,7 @@ Smiling wickedly, he moved round the pug, who had his fists up. “*Fiche-moi la
 I stepped towards Mary, for I wanted to get the women outside, but she was busy attending to Miss Victor, whom the strain of the evening had left on the verge of swooning. So I only saw bits of the fight. Turpin kept Odell at long range, for in-fighting would have been fatal, and he tired him with his lightning movements, till the professional’s bad training told and his wind went. When the Frenchman saw his opponent puffing and his cheeks mottling he started to sail in. That part I witnessed, and I hope that Mary and Miss Victor did not understand old Turpin’s language, for he spoke gently to himself the whole time, and it was the quintessence of all the esoteric abuse that the French poilu accumulated during the four years of war. His tremendous reach gave him an advantage, he was as light on his legs as a fencer, and his arms seemed to shoot out with the force of a steam-hammer. I realised what I had never known before, that his slimness was deceptive, and that stripped he would be a fine figure of sinew and bone. Also I understood that a big fellow, however formidable, if he is untrained and a little drunk, will go down before speed and quick wits and the deftness of youth.
 
 ===Chinese===
-我朝玛丽那边挪过去，因为我想把女眷们弄出场外，可她正忙着照料维克托小姐——这一晚的紧张，已把后者逼到了晕厥的边缘。于是这场打斗我只看到些零碎片段。特平始终把奥德尔挡在长距离之外，因为近身短打会要他的命；他以闪电般的移动消耗对方，直到那职业拳手蹩脚的底子暴露出来，气息也散了。等法国人看见对手直喘、腮帮子上起了斑，他开始全线压上。那一段我是亲眼看的；我只盼玛丽和维克托小姐听不懂老特平口中的话，因为他一路柔声自语，说的全是法国大兵（poilu）四年大战里攒下的秘传咒骂的精华。他那惊人的臂展大占便宜，双腿轻捷如剑手，两条胳膊出击时带着蒸汽锤般的力道。我这才明白一件从前不曾明白的事：他的瘦削具有欺骗性，脱了衣裳，他准是副筋骨俱佳的好身架。我也懂得了：一个大个子，不管多么唬人，只要没受过训练、又带着几分酒意，在速度、急智和青春的灵巧面前，终归要倒。
+我朝玛丽那边挪过去，因为我想把女眷们弄出场外，可她正忙着照料维克多小姐——这一晚的紧张，已把后者逼到了晕厥的边缘。于是这场打斗我只看到些零碎片段。特平始终把奥德尔挡在长距离之外，因为近身短打会要他的命；他以闪电般的移动消耗对方，直到那职业拳手蹩脚的底子暴露出来，气息也散了。等法国人看见对手直喘、腮帮子上起了斑，他开始全线压上。那一段我是亲眼看的；我只盼玛丽和维克多小姐听不懂老特平口中的话，因为他一路柔声自语，说的全是法国大兵（poilu）四年大战里攒下的秘传咒骂的精华。他那惊人的臂展大占便宜，双腿轻捷如剑手，两条胳膊出击时带着蒸汽锤般的力道。我这才明白一件从前不曾明白的事：他的瘦削具有欺骗性，脱了衣裳，他准是副筋骨俱佳的好身架。我也懂得了：一个大个子，不管多么唬人，只要没受过训练、又带着几分酒意，在速度、急智和青春的灵巧面前，终归要倒。
 
 ===Original===
 They fought for just over six minutes. Turpin’s deadliest blows were on Odell’s body, but the knockout came with one on the point of the chin. The big man crumpled up in a heap, and the back of his head banged on the floor. Turpin wrapped a wisp of a handkerchief round his knuckles, which had suffered from Odell’s solitaire, and looked about him.
@@ -8451,13 +8438,11 @@ Within, in a back room, a furious woman was struggling with a telephone, from wh
 
 宅子里，后屋中，一个怒气冲天的女人正摆弄着电话，却怎么也叫不通——线路早被切断了。壁炉旁的椅子上坐着一个老妇人，喃喃地呓语着，满脸死灰。
 
----
-
 ===Original===
 When I got to Hill Street, I waited till the taxi had driven off before I entered. There was a man standing in the porch of the house opposite, and as I waited another passed me, who nodded. “Good evening, Sir Richard,” he said, and though I did not recognise him I knew where he came from. My spirits were at their lowest ebb, and not even the sight of these arrangements could revive them. For I knew that, though we had succeeded with Miss Victor and Mercot, we had failed with the case which mattered most. I was going to try to scare Medina or to buy him, and I felt that both purposes were futile, for the awe of him was still like a black fog on my soul.
 
 ===Chinese===
-我到希尔街时，等出租汽车开走了才进门。街对面那所宅子的门廊里站着一个人；我等候的当口，又有一个从我跟前走过，朝我点了点头。“晚上好，理查德爵士，”他说。我虽不认得他，却知道他是哪里来的。我的心绪正落到最低潮，便是望见这些布置，也提不起半点精神。因为我知道，维克托小姐和默科特这边我们虽然得手，最要紧的那桩案子却败了。我此行是要试着吓唬梅迪纳，或是收买他，而我觉得这两条路都是徒劳，因为对他的畏惧仍像一团黑雾罩在我心头。
+我到希尔街时，等出租汽车开走了才进门。街对面那所宅子的门廊里站着一个人；我等候的当口，又有一个从我跟前走过，朝我点了点头。“晚上好，理查德爵士，”他说。我虽不认得他，却知道他是哪里来的。我的心绪正落到最低潮，便是望见这些布置，也提不起半点精神。因为我知道，维克多小姐和默科特这边我们虽然得手，最要紧的那桩案子却败了。我此行是要试着吓唬梅迪纳，或是收买他，而我觉得这两条路都是徒劳，因为对他的畏惧仍像一团黑雾罩在我心头。
 
 ===Original===
 I let myself in with Odell’s latchkey and left the heavy door ajar. Then I switched on the staircase lights and mounted to the library. I left the lights burning behind me, for they would be needed by those who followed.
@@ -8503,7 +8488,7 @@ A great tide of disillusion must have swept over his mind, but his face gave no 
 ===Chinese===
 “你到底在胡说些什么？”他说。
 
-“奥德尔被击倒了。要知道，特平已经把维克托小姐送还她父亲身边。”我看了看表。“这时候默科特勋爵也该到伦敦了——只要苏格兰快车不误点。”
+“奥德尔被击倒了。要知道，特平已经把维克多小姐送还她父亲身边。”我看了看表。“这时候默科特勋爵也该到伦敦了——只要苏格兰快车不误点。”
 
 一阵幻灭的狂潮想必从他心头扫过，可他脸上不见一丝痕迹。那张脸变得严峻了，却仍像法官一样镇定。
 
@@ -8515,7 +8500,7 @@ A great tide of disillusion must have swept over his mind, but his face gave no 
 “I insist that you explain this nonsense,” was his reply. One thing he must have realised by now, that he had no power over me, for his jaw was set and his eyes stern, as if he were regarding not a satellite, but an enemy and an equal.
 
 ===Chinese===
-“你这做派像是发了疯。你到底中了什么邪？默科特勋爵的事我一无所知——你是说奥尔斯特家那孩子？还是维克托小姐。”
+“你这做派像是发了疯。你到底中了什么邪？默科特勋爵的事我一无所知——你是说奥尔斯特家那孩子？还是维克多小姐。”
 
 “哦不，你一清二楚，”我倦怠地说。我不知道从何说起，因为我想立刻同他摊开真正的正题。“说来话长。既然你早已了然于胸，还要我从头讲一遍么？”我相信自己打了个哈欠；我累得几乎连一句话都串不拢。
 
@@ -8525,7 +8510,7 @@ A great tide of disillusion must have swept over his mind, but his face gave no 
 “Well, you and your friends for your own purposes took three hostages, and I have made it my business to free them. I let you believe that your tomfoolery had mastered me﻿—your performance in this room and Newhover and Madame Breda and the old blind lady and all the rest of it. When you thought I was drugged and demented I was specially wide awake. I had to abuse your hospitality﻿—rather a dirty game, you may say, but then I was dealing with a scoundrel. I went to Norway when you thought I was in bed at Fosse, and I found Mercot, and I expect at this moment Newhover is feeling rather cheap.﻿ ﻿… Miss Victor, too. She wasn’t very difficult, once we hit on the Fields of Eden. You’re a very clever man, Mr. Medina, but you oughtn’t to circulate doggerel verses. Take my advice and stick to good poetry.”
 
 ===Chinese===
-“好吧。你和你的朋友们为着一己之图，掳走了三名人质，而我便把解救他们当作我的本分。我任你相信你那套愚弄的把戏已经降伏了我——你在这间屋子里的表演、纽霍弗、布雷达夫人、那位盲眼老太太，以及其余的一切。你以为我被麻醉了、被逼疯了的时候，我偏偏格外清醒。我不得不糟蹋你的款待——你可以说是相当下作的一手，可我周旋的本来就是个恶棍。你当我在福斯卧床不起的时候，我去了挪威，我找到了默科特；我料想此刻纽霍弗正自觉灰头土脸呢。……还有维克托小姐。她也不算很难——一旦我们摸到了伊甸田亩的门道。你是个绝顶聪明的人，梅迪纳先生，只是不该四处散布歪诗。听我一句劝，还是只读好诗吧。”
+“好吧。你和你的朋友们为着一己之图，掳走了三名人质，而我便把解救他们当作我的本分。我任你相信你那套愚弄的把戏已经降伏了我——你在这间屋子里的表演、纽霍弗、布雷达夫人、那位盲眼老太太，以及其余的一切。你以为我被麻醉了、被逼疯了的时候，我偏偏格外清醒。我不得不糟蹋你的款待——你可以说是相当下作的一手，可我周旋的本来就是个恶棍。你当我在福斯卧床不起的时候，我去了挪威，我找到了默科特；我料想此刻纽霍弗正自觉灰头土脸呢。……还有维克多小姐。她也不算很难——一旦我们摸到了伊甸田亩的门道。你是个绝顶聪明的人，梅迪纳先生，只是不该四处散布歪诗。听我一句劝，还是只读好诗吧。”
 
 ===Original===
 By this time the situation must have been clear to him, but there was not a quiver in that set hard face. I take off my hat to the best actor I have ever met﻿—the best but one, the German count who lies buried at the farm of Gavrelle. “You’ve gone off your head,” he said, and his quiet considerate voice belied his eyes.
@@ -8537,7 +8522,7 @@ For a moment I had a blessed thought that he was about to go for me, for I would
 ===Chinese===
 到这时，局势在他必定已经一目了然，可那张绷紧的硬脸上竟连一丝颤动也没有。我向平生所见最出色的演员脱帽致敬——不，是第二出色的；最出色的那位，是葬在加夫雷尔（Gavrelle）农庄的德国伯爵。“你脑子出毛病了，”他说，那安静周到的嗓音，同他的眼睛两不相称。
 
-“哦，没有！我倒宁愿自己疯了。一想到世上竟能有像你这样卑劣的东西，我就恨得心口发痛。一副诸神般的头脑，活着却只为饜足那腐烂的虚荣！真该像斩蛇一般把你除掉。”
+“哦，没有！我倒宁愿自己疯了。一想到世上竟能有像你这样卑劣的东西，我就恨得心口发痛。一副诸神般的头脑，活着却只为餍足那腐烂的虚荣！真该像斩蛇一般把你除掉。”
 
 有一瞬我生出个可庆幸的念头，以为他就要扑上来了，因为一场肉搏正是我求之不得的事。他心里也许闪过一丝激怒，但立刻压了下去。他的眼睛变得庄重而含着责备。
 
@@ -8617,8 +8602,6 @@ I got to my feet with a blind notion of closing with him. He divined my intentio
 
 “收起来吧，”我绝望地说。“我这边你是安全的。老天在上，但愿世上真有一座地狱。”我觉得自己虚弱得像个婴孩，而那小男孩的念头一直在把我逼疯。
 
----
-
 ===Original===
 Suddenly I saw Medina’s eyes look over my shoulder. Someone had come into the room, and I turned and found Kharáma.
 
@@ -8689,7 +8672,7 @@ Medina made no answer. The tables were turning, and his eyes were chained to the
 “All that is very interesting,” Sandy went on, “but it is not quite germane to the subject before us. Kharáma, whom we both remember in his pride, unfortunately died last year. It was kept very secret for obvious reasons﻿—the goodwill of his business was very valuable and depended upon his being alive﻿—and I only heard of it by a lucky accident. So I took the liberty of borrowing his name, Mr. Medina. As Kharáma I was honoured with your confidence. Rather a cad’s trick, you will say, and I agree, but in an affair like this one has no choice of weapons.﻿ ﻿… You did more than confide in me. You trusted me with Miss Victor and the Marquis de la Tour du Pin, when it was important that they should be in safe keeping.﻿ ﻿… I have a good deal of evidence to support Dick.”
 
 ===Chinese===
-“这些都很有趣味，”桑迪接着说，“但同我们眼前的事不甚相干。卡拉玛——你我二人都记得他志得意满时的模样——不幸已于去年亡故。出于显见的缘故，这事瞒得铁桶一般：他那门生意的字号信誉极值钱，而信誉全系于他在人世。我只是碰上一桩侥幸的意外，才得了信儿。于是我僭借了他的大名，梅迪纳先生。顶着卡拉玛的名头，我荣幸地得到了你的信任。你准会说，这手段未免下作，我认账；只是干这样一桩事，本来就没有挑拣兵器的余地。……你何止是信任我。你把维克托小姐和拉图尔·迪潘侯爵都托付给了我，而那时节，这两人正需要妥当的看管。……我手里支持迪克的证据，着实不少。”
+“这些都很有趣味，”桑迪接着说，“但同我们眼前的事不甚相干。卡拉玛——你我二人都记得他志得意满时的模样——不幸已于去年亡故。出于显见的缘故，这事瞒得铁桶一般：他那门生意的字号信誉极值钱，而信誉全系于他在人世。我只是碰上一桩侥幸的意外，才得了信儿。于是我僭借了他的大名，梅迪纳先生。顶着卡拉玛的名头，我荣幸地得到了你的信任。你准会说，这手段未免下作，我认账；只是干这样一桩事，本来就没有挑拣兵器的余地。……你何止是信任我。你把维克多小姐和拉图尔·迪潘侯爵都托付给了我，而那时节，这两人正需要妥当的看管。……我手里支持迪克的证据，着实不少。”
 
 ===Original===
 “Moonshine!” said Medina. “Two lunacies do not make sense. I deny every detail of your rubbish.”
@@ -8723,7 +8706,7 @@ Medina’s face had become like a mask, and the colour had gone out of it. He ma
 “Let’s talk business anyhow,” said Sandy. “The case against you is proven to the hilt, but let us see how the world will regard it. The strong point on your side is that people don’t like to confess they have been fools. You have been a very popular man, Mr. Medina, and your many friends will be loath to believe that you are a scoundrel. You’ve the hedge of your reputation to protect you. Again, our story is so monstrous that the ordinary Englishman may call it unbelievable, for we are not an imaginative nation. Again we can get no help from the principal sufferers. Miss Victor and Lord Mercot can tell an ugly story of kidnapping, which may get a life-sentence for Odell, and for Newhover if he is caught, but which does not implicate you. That will be a stumbling-block to most juries, who are not as familiar with occult science as you and I.﻿ ﻿… These are your strong points. But consider what we can bring on the other side. You are a propagandist of genius, as I once told Dick, and I can explain just how you have fooled the world﻿—your exploits with Denikin and suchlike. Then the three of us can tell a damning story, and tell it from close quarters. It may sound wild, but Dick has some reputation for good sense, and a good many people think that I am not altogether a fool. Finally we have on our side Scotland Yard, which is now gathering in your associates, and we have behind us Julius Victor, who is not without influence.﻿ ﻿… I do not say we can send you to prison, though I think it likely, but we can throw such suspicion on you that for the rest of your days you will be a marked man. You will recognise that for you that means utter failure, for to succeed you must swim in the glory of popular confidence.”
 
 ===Chinese===
-“咱们还是谈正事吧，”桑迪说。“指控你的案子已证据确凿，铁案如山，不过且看看世人会作何观感。你这一边最硬的一条是：人们不愿承认自己当过傻瓜。你一向广得人心，梅迪纳先生，你那许多朋友，将极不情愿相信你是个恶棍。你有名声的树篱护身。再者，我们这套故事骇人听闻，寻常的英国人兴许会斥为不可信——我们这个民族，原不富于想象力。再者，我们得不到主要苦主的助力。维克托小姐和默科特勋爵能讲出一桩绑架的丑闻，这桩丑闻或许够判奥德尔终身监禁，纽霍弗若被拿住也一并抵罪，却牵连不到你头上。这对多数陪审团都是块绊脚石——他们不像你我这般通晓神秘学。……这些是你的强处。可也掂量掂量我们这边能端出什么。你是位天才的宣传家，我从前对迪克说过；我能原原本本讲清你是怎样愚弄了世人——你在邓尼金（Denikin）麾下的那些功业，诸如此类。再说，我们三个能讲出一个要命的故事，而且是贴着第一手内情讲的。听去兴许荒诞，可迪克素来颇有清明之名，也有相当多的人认为我并非全然一个傻瓜。末了，我们这边有苏格兰场，此刻正在收拢你的党羽；我们背后还有朱利叶斯·维克多，此公并非没有势力。……我不说定能送你进监狱——尽管我看大有可能——但我们能往你身上泼洒这样的疑点，叫你后半世永远是个被盯了梢的人。你自己明白，这于你就意味着彻底的失败，因为你要成事，就必须浸沐在众望所归的荣光里泅泳。”
+“咱们还是谈正事吧，”桑迪说。“指控你的案子已证据确凿，铁案如山，不过且看看世人会作何观感。你这一边最硬的一条是：人们不愿承认自己当过傻瓜。你一向广得人心，梅迪纳先生，你那许多朋友，将极不情愿相信你是个恶棍。你有名声的树篱护身。再者，我们这套故事骇人听闻，寻常的英国人兴许会斥为不可信——我们这个民族，原不富于想象力。再者，我们得不到主要苦主的助力。维克多小姐和默科特勋爵能讲出一桩绑架的丑闻，这桩丑闻或许够判奥德尔终身监禁，纽霍弗若被拿住也一并抵罪，却牵连不到你头上。这对多数陪审团都是块绊脚石——他们不像你我这般通晓神秘学。……这些是你的强处。可也掂量掂量我们这边能端出什么。你是位天才的宣传家，我从前对迪克说过；我能原原本本讲清你是怎样愚弄了世人——你在邓尼金（Denikin）麾下的那些功业，诸如此类。再说，我们三个能讲出一个要命的故事，而且是贴着第一手内情讲的。听去兴许荒诞，可迪克素来颇有清明之名，也有相当多的人认为我并非全然一个傻瓜。末了，我们这边有苏格兰场，此刻正在收拢你的党羽；我们背后还有朱利叶斯·维克多，此公并非没有势力。……我不说定能送你进监狱——尽管我看大有可能——但我们能往你身上泼洒这样的疑点，叫你后半世永远是个被盯了梢的人。你自己明白，这于你就意味着彻底的失败，因为你要成事，就必须浸沐在众望所归的荣光里泅泳。”
 
 ===Original===
 I could see that Medina was shaken at last. “You may damage me with your lies,” he said slowly, “but I will be even with you. You will find me hard to beat.”
@@ -8776,8 +8759,6 @@ Medina stood on the hearthrug like an animal at bay, and upon my soul I couldn�
 梅迪纳站在炉前的地毯上，像一头被困的野兽，说句良心话，我不能不佩服他。他脸上那团火焰，足以把大多数人烤成卑怯的惊恐。
 
 “见鬼去吧，你们这一伙！滚出这所宅子！你们休想从我嘴里听到一个字，除非你们像羊羔般哀哀乞怜。滚！……”
-
----
 
 ===Original===
 His eyes must have been dimmed by his rage, for he did not see Mary enter. She had advanced right up to Sandy’s chair before even I noticed her. She was carrying something in her arms, something which she held close as a mother holds a child.
@@ -8905,7 +8886,7 @@ I obeyed, not knowing what she meant, and in a minute the dry faggots were roari
 Then I saw her meaning, and both Sandy and I cried out. Neither of us had led the kind of life which makes a man squeamish, but this was too much for us. But our protests died half-born, after one glance at Mary’s face. She was my own wedded wife, but in that moment I could no more have opposed her than could the poor bemused child. Her spirit seemed to transcend us all and radiate an inexorable command. She stood easily and gracefully, a figure of motherhood and pity rather than of awe. But all the same I did not recognise her; it was a stranger that stood there, a stern goddess that wielded the lightnings. Beyond doubt she meant every word she said, and her quiet voice seemed to deliver judgment as aloof and impersonal as Fate. I could see creeping over Medina’s sullenness the shadow of terror.
 
 ===Chinese===
-这时我才恍然她的用意，桑迪和我齐声叫了出来。我们俩谁过的都不是叫人心慈手软的日子，可这一手实在叫我们消受不起。然而我们的抗议才起了个头便咽了回去——只消看一眼玛丽的脸色。她是我明媒正娶的妻子，可在那一刻，我同那可怜的痴孩子一样，再也无法违逆她。她的精神仿佛超拔于我们众人之上，辐射出一道绝不容情的号令。她从容优雅地立着，与其说是一尊威凛的神明，不如说是一副母性与怜悯的化身。可尽管如此，我已认不出她了；立在那里的分明是个陌生人，一位执掌雷霆的严厉女神。毫无疑问，她说出的每一个字都出自真心，她那平静的嗓音宣下的裁断，像命运一般冷峻，一般不徇私情。我看得见，恐怖的阴影正悄悄爬上梅迪纳的阴沉的脸。
+这时我才恍然她的用意，桑迪和我齐声叫了出来。我们俩谁过的都不是叫人心慈手软的日子，可这一手实在叫我们消受不起。然而我们的抗议才起了个头便咽了回去——只消看一眼玛丽的脸色。她是我明媒正娶的妻子，可在那一刻，我同那可怜的痴孩子一样，再也无法违逆她。她的精神仿佛超拔于我们众人之上，辐射出一道绝不容情的号令。她从容优雅地立着，与其说是一尊威凛的神明，不如说是一副母性与怜悯的化身。可尽管如此，我已认不出她了；立在那里的分明是个陌生人，一位执掌雷霆的严厉女神。毫无疑问，她说出的每一个字都出自真心，她那平静的嗓音宣下的裁断，像命运一般冷峻，一般不徇私情。我看得见，恐怖的阴影正悄悄爬上梅迪纳阴沉的脸。
 
 ===Original===
 “You are a desperate man,” she was saying. “But I am far more desperate. There is nothing on earth that can stand between me and the saving of this child. You know that, don’t you? A body for a soul﻿—a soul for a body﻿—which shall it be?”
@@ -9003,8 +8984,6 @@ He opened his eyes and sat up. When he found himself on Mary’s knee, he began 
 
 “是的，先生，”他说着，把手放进了我的手心。
 
----
-
 ===Original===
 To my dying day I shall not forget my last sight of that library﻿—the blazing lights which made the books, which I had never seen before except in shadow, gleam like a silk tapestry, the wood-fire dying on the hearth, and the man sunk in the chair. It may sound odd after all that had happened, but my chief feeling was pity. Yes, pity! He seemed the loneliest thing on God’s earth. You see he had never had any friends except himself, and his ambitions had made a barrier between him and all humanity. Now that they were gone he was stripped naked, and left cold and shivering in the arctic wilderness of his broken dreams.
 
@@ -9062,8 +9041,6 @@ I refused to go in﻿—I was not fit for any more shocks﻿—so I sat in the c
 我不肯进去——我已受不起更多的刺激了——便坐在车里，由玛丽和戴维进了那所小宅子。约莫三分钟后，玛丽回来了。她在哭，却又同时在笑。
 
 “我让戴维在前厅里等着，独自走进阿瑟爵士的书房。他气色很坏——哦，那么苍老，那么憔悴。我说：‘我把戴维带来了。别在意他的衣裳。他全好了！’随后我把他领了进去。哦，迪克，那是个奇迹。那位老宝贝像是还了阳。……爷儿俩没有奔进彼此的怀抱……他们握了握手……小男孩低下头，阿瑟爵士吻了吻他的头顶，说：‘亲爱的小鼠脑袋，你回到我身边来了。’……随后我便悄悄退了出来。”
-
----
 
 ===Original===
 There was another scene that night in which I played a part, for we finished at Carlton House Terrace. Of what happened there I have only a confused recollection. I remember Julius Victor kissing Mary’s hand, and the Duke shaking mine as if he would never stop. I remember Mercot, who looked uncommonly fit and handsome, toasting me in champagne, and Adela Victor sitting at a piano and singing to us divinely. But my chief memory is of a French nobleman whirling a distinguished German engineer into an extemporised dance of joy.
@@ -9137,7 +9114,7 @@ I asked why, though I guessed his reason.
 “Because I’m not very happy about you here. You’ve insulted to the marrow the vainest and one of the cleverest men in the world. Don’t imagine he’ll take it lying down. You may be sure he is spending sleepless nights planning how he is to get even with you. It’s you he is chiefly thinking about. Me he regards as a rival in the same line of business﻿—he’d love to break me, but he’ll trust to luck for the chance turning up. Lavater has been his slave and has escaped﻿—but at any rate he once acknowledged his power. *You* have fooled him from start to finish and left his vanity one raw throbbing sore. He won’t be at ease till he has had his revenge on you﻿—on you and your wife.”
 
 ===Chinese===
-“因为你不在这儿我不放心。你把世上最虚荣、也数得着最聪明的人之一，侮辱到了骨髓里。别以为他会忍气吞声。你尽管相信，他正夜夜失眠，盘算怎样同你算账。他心里主要惦记的就是你。我嘛，他看作同一行当里的对手——他很想扳倒我，但会指望运气把机会送上门。拉瓦特尔做过他的奴隶，如今逃了——可至少他一度承认过他的力量。*你*却把他从头到尾耍了个透，把他的虚荣心变成了一道血淋淋、突突跳痛的伤。不报了仇他不会安生——要报在你身上，报在你和你妻子身上。”
+“因为你待在这儿我不放心。你把世上最虚荣、也数得着最聪明的人之一，侮辱到了骨髓里。别以为他会忍气吞声。你尽管相信，他正夜夜失眠，盘算怎样同你算账。他心里主要惦记的就是你。我嘛，他看作同一行当里的对手——他很想扳倒我，但会指望运气把机会送上门。拉瓦特尔做过他的奴隶，如今逃了——可至少他一度承认过他的力量。*你*却把他从头到尾耍了个透，把他的虚荣心变成了一道血淋淋、突突跳痛的伤。不报了仇他不会安生——要报在你身上，报在你和你妻子身上。”
 
 ===Original===
 “Peter John!” I exclaimed.
@@ -9257,13 +9234,13 @@ We had few gales, and the last week of July was a very fair imitation of the Tro
 The reader must bear with me while I explain the lie of the land. The twenty thousand acres of Machray extend on both sides of the Aicill glen, but principally to the south. West lies the Machray sea-loch, where the hills are low and green and mostly sheep-ground. East, up to the river-head, is Glenaicill Forest, the lodge of which is beyond the watershed on the shore of another sea-loch, and on our side of the divide there is only a stalker’s cottage. Glenaicill is an enormous place, far too big to be a single forest. It had been leased for years by Lord Glenfinnan, an uncle of Archie Roylance, but he was a frail old gentleman of over seventy who could only get a stag when they came down to the low ground in October. The result was that the place was ridiculously undershot, and all the western end, which adjoined Machray, was virtually a sanctuary. It was a confounded nuisance, for it made it impossible to stalk our northern beat except in a southwest wind, unless you wanted to shift the deer on to Glenaicill, and that beat had all our best grazing and seemed to attract all our best heads.
 
 ===Chinese===
-请读者耐着性子，容我把这一带的地势交代一番。马赫雷的两万英亩地向艾基尔峡谷两侧铺展，但主要在南侧。西边是马赫雷的海湾（sea-loch），那里山低而青翠，多半是牧羊地。东边直到河源是格伦艾基尔大林场，其猎舍在分水岭那一边、另一处海湾的岸边，我们这一侧的分水岭上只有一座猎鹿手的小屋。格伦艾基尔是个大得惊人的地方，远非一座猎林所宜。多年来它一直由格伦芬南勋爵（Lord Glenfinnan）——阿奇·罗伊伦斯的一位伯父——租着，可他是个年过七旬的孱弱老绅士，只有等到十月鹿群下到低地时才能猎着一头公鹿。结果是，那地方被猎杀得少得可笑，整个同马赫雷接壤的西端，实际上成了一处圣所。这真是天大的烦心事，因为它弄得我们北面的猎区唯有在西南风里才能潜猎——除非你存心把鹿往格伦艾基尔那边赶——而那片猎区囊括了我们最好的草场，似乎也招徕着我们最好的角相。
+请读者耐着性子，容我把这一带的地势交代一番。马赫雷的两万英亩地向艾基尔峡谷两侧铺展，但主要在南侧。西边是马赫雷的海湾（sea-loch），那里山低而青翠，多半是牧羊地。东边直到河源是格伦艾基尔大林场，其猎舍在分水岭那一边、另一处海湾的岸边，我们这一侧的分水岭上只有一座猎鹿手的小屋。格伦艾基尔是个大得惊人的地方，远非一座猎林所宜。多年来它一直由格伦芬南勋爵（Lord Glenfinnan）——阿奇·罗伊伦斯的一位伯父——租着，可他是个年过七旬的孱弱老绅士，只有等到十月鹿群下到低地时才能猎着一头公鹿。结果是，那地方被猎杀得少得可笑，整个同马赫雷接壤的西端，实际上成了鹿群的禁猎区。这真是天大的烦心事，因为它弄得我们北面的猎区唯有在西南风里才能潜猎——除非你存心把鹿往格伦艾基尔那边赶——而那片猎区囊括了我们最好的草场，似乎也招徕着我们最好的角相。
 
 ===Original===
 Haripol Forest to the south was not so large, but I should think it was the roughest ground in Scotland. Machray had good beats south of the Aicill right up to the watershed, and two noble corries, the Corrie-na-Sidhe and the Corrie Easain. Beyond the watershed was the glen of the Reascuill, both sides of which were Haripol ground. The Machray heights were all over the 3,000 feet, but rounded and fairly easy going, but the Haripol peaks beyond the stream were desperate rock mountains﻿—Stob Bán, Stob Coire Easain, Sgurr Mor﻿—comprising some of the most difficult climbing in the British Isles. The biggest and hardest top of all was at the head of the Reascuill﻿—Sgurr Dearg, with its two pinnacle ridges, its three prongs, and the awesome precipice of its eastern face. Machray marched with Haripol on its summit, but it wasn’t often that any of our stalkers went that way. All that upper part of the Reascuill was a series of cliffs and chasms, and the red deer﻿—who is no rock-climber﻿—rarely ventured there. For the rest these four southern beats of ours were as delightful hunting-ground as I have ever seen, and the ladies could follow a good deal of the stalking by means of a big telescope in the library window of the Lodge. Machray was a young man’s forest, for the hills rose steep almost from the sea-level, and you might have to go up and down 3,000 feet several times in a day. But Haripol﻿—at least the north and east parts of it﻿—was fit only for athletes, and it seemed to be its fate to fall to tenants who were utterly incapable of doing it justice. In recent years it had been leased successively to an elderly distiller, a young racing ne’er-do-well who drank, and a plump American railway king. It was now in the hands of a certain middle-aged Midland manufacturer, Lord Claybody, who had won an easy fortune and an easier peerage during the War. “Ach, he will be killed,” Angus said. “He will never get up a hundred feet of Haripol without being killed.” So I found myself, to my disgust, afflicted with another unauthorised sanctuary.
 
 ===Chinese===
-南面的哈里波尔猎林没有这么大，可我想它是全苏格兰最崎岖的一片地。马赫雷在艾基尔以南直到分水岭有几片上好的猎区，还有两座堂皇的圈谷——科里纳希（Corrie-na-Sidhe）和伊森圈谷（Corrie Easain）。分水岭之外是雷亚斯库尔河（the Reascuill）的峡谷，两岸都是哈里波尔的地界。马赫雷诸峰高程全在3,000 英尺以上，却浑圆而相当好走；溪流对岸的哈里波尔群峰则是险恶的岩石大山——斯托布班（Stob Bán）、斯托布科里伊森（Stob Coire Easain）、斯古尔莫尔（Sgurr Mor）——囊括了不列颠群岛几段最难攀的路线。最大最难登的顶在雷亚斯库尔河的源头——斯古尔迪尔格（Sgurr Dearg），带着它那两道尖塔般的岩岭、三根岩指和东面那面慑人的峭壁。马赫雷在峰顶同哈里波尔接壤，但我们的猎鹿手很少走那条路。雷亚斯库尔河上游那整段全是峭壁与深壑相连，马鹿——它不是攀岩家——绝少冒险到那里去。除此之外，我们南面这四片猎区是我平生所见的最好玩的猎场，女眷们还能凭猎舍书房窗前那架大望远镜，把大半场潜猎看在眼里。马赫雷是年轻人的猎林，因为群山几乎从海平面就拔地陡起，一天里你也许得上上下下好几回3,000 英尺。可哈里波尔——至少它的北部和东部——只配运动员消受，而它的命数似乎就是落到根本无福消受它的租户手里。近些年它先后租给过一位上了年纪的制酒商、一个酗酒的年轻赛马败家子、一位胖乎乎的美国铁路大王。如今它握在一位中年的英格兰中部制造商——克莱博迪勋爵（Lord Claybody）——手里，大战期间他轻轻松松发了财，又更轻轻松松弄到了爵位。“唉，他会没命的，”安格斯说。“哈里波尔的山他爬不到一百英尺，就非没命不可。”于是我发现——令我作呕的是——又一处擅自设立的圣所落到了我的头上。
+南面的哈里波尔猎林没有这么大，可我想它是全苏格兰最崎岖的一片地。马赫雷在艾基尔以南直到分水岭有几片上好的猎区，还有两座堂皇的圈谷——科里纳希（Corrie-na-Sidhe）和伊森圈谷（Corrie Easain）。分水岭之外是雷亚斯库尔河（the Reascuill）的峡谷，两岸都是哈里波尔的地界。马赫雷诸峰高程全在3,000 英尺以上，却浑圆而相当好走；溪流对岸的哈里波尔群峰则是险恶的岩石大山——斯托布班（Stob Bán）、斯托布科里伊森（Stob Coire Easain）、斯古尔莫尔（Sgurr Mor）——囊括了不列颠群岛几段最难攀的路线。最大最难登的顶在雷亚斯库尔河的源头——斯古尔迪尔格（Sgurr Dearg），带着它那两道尖塔般的岩岭、三根岩指和东面那面慑人的峭壁。马赫雷在峰顶同哈里波尔接壤，但我们的猎鹿手很少走那条路。雷亚斯库尔河上游那整段全是峭壁与深壑相连，马鹿——它不是攀岩家——绝少冒险到那里去。除此之外，我们南面这四片猎区是我平生所见的最好玩的猎场，女眷们还能凭猎舍书房窗前那架大望远镜，把大半场潜猎看在眼里。马赫雷是年轻人的猎林，因为群山几乎从海平面就拔地陡起，一天里你也许得上上下下好几回3,000 英尺。可哈里波尔——至少它的北部和东部——只配运动员消受，而它的命数似乎就是落到根本无福消受它的租户手里。近些年它先后租给过一位上了年纪的制酒商、一个酗酒的年轻赛马败家子、一位胖乎乎的美国铁路大王。如今它握在一位中年的英格兰中部制造商——克莱博迪勋爵（Lord Claybody）——手里，大战期间他轻轻松松发了财，又更轻轻松松弄到了爵位。“唉，他会没命的，”安格斯说。“哈里波尔的山他爬不到一百英尺，就非没命不可。”于是我发现——令我作呕的是——又一处擅自设立的鹿群禁猎区落到了我的头上。
 
 ===Original===
 Angus was very solemn about it. He was a lean anxious man, just over fifty, with a face not unlike a stag’s, amazingly fast on the hills, a finished cragsman, and with all the Highlander’s subtle courtesy. Kennedy, the second stalker, was of Lowland stock; his father had come to the North from Galloway in the days of the boom in sheep, and had remained as a keeper when sheep prices fell. He was a sturdy young fellow, apt to suffer on steep slopes on a warm day, but strong as an ox and with a better head than Angus for thinking out problems of weather and wind. Though he had the Gaelic, he was a true Lowlander, plainspoken and imperturbable. It was a contrast of new and old, for Kennedy had served in the War, and learned many things beyond the other’s ken. He knew, for example, how to direct your eye to the point he wanted, and would give intelligent directions like a battery observer, whereas with Angus it was always “D’ye see yon stone? Ay, but d’ye see another stone?”﻿—and so forth. Kennedy, when we sat down to rest, would smoke a cigarette in a holder, while Angus lit the dottle in a foul old pipe.
@@ -9299,7 +9276,7 @@ Angus was ready to talk deer till all hours. I had fixed the 21st for the start 
 When he heard he exclaimed delightedly. “I know old Claybody. Rather a good old fellow in his way, and uncommon freehanded. Rum old bird, too! He once introduced his son to me as ‘The Honourable Johnson Claybody.’ Fairly wallows in his peerage. You know he wanted to take the title of Lord Oxford, because he had a boy goin’ up to Magdalen, but even the Heralds’ College jibbed at that. But he’ll never get up those Haripol hills. He’s a little fat puffin’ old man. I’m not very spry on my legs now, but compared to Claybody I’m a gazelle.”
 
 ===Chinese===
-他一听便欢喜得叫出声来。“我认识老克莱博迪。论他那一号人，倒是个不坏的老家伙，出手也出奇地大方。还是个怪老头儿！有一回他把儿子介绍给我，说是‘尊敬的约翰逊·克莱博迪’。简直成天在他的爵位里打滚。你可知道，他曾想领‘牛津勋爵’的封号，因为他有个儿子要上莫德林学院，可连纹章院都在这上头勒住了马。可哈里波尔那些山，他是上不去的。他是个矮胖喘气的小老头儿。我如今腿脚也不大灵便了，可比起步莱博迪来，我就是一头瞪羚。”
+他一听便欢喜得叫出声来。“我认识老克莱博迪。论他那一号人，倒是个不坏的老家伙，出手也出奇地大方。还是个怪老头儿！有一回他把儿子介绍给我，说是‘尊敬的约翰逊·克莱博迪’。简直成天在他的爵位里打滚。你可知道，他曾想领‘牛津勋爵’的封号，因为他有个儿子要上莫德林学院，可连纹章院都在这上头勒住了马。可哈里波尔那些山，他是上不去的。他是个矮胖喘气的小老头儿。我如今腿脚也不大灵便了，可比起克莱博迪来，我就是一头瞪羚。”
 
 ===Original===
 “He’ll maybe have veesitors,” said Angus.
@@ -9371,7 +9348,7 @@ When I returned I was greeted by Mary with the news that Archie had got a stag, 
 I replied that if anything of the sort happened a second time I would certainly protest, but I pretended to make light of it, as a thing only possible with that particular brand of wind. But I realised now what Medina’s plans were. He had been tramping about Haripol, getting a notion of the lie of the land, and I knew that he had a big-game hunter’s quick eye for country. He had fostered the legend of wild shooting among the Haripol guests, and probably he made himself the wildest of the lot. The bullet which sang over Archie’s head was a proof, but he waited on the chance of a bullet which would not miss. If a tragedy happened, everyone would believe it was a pure accident, there would be heartbroken apologies, and, though Sandy and one or two others would guess the truth, nothing could be proved, and in any case it wouldn’t help *me*.﻿ ﻿… Of course I could stalk only on the north beats of Machray, but the idea no sooner occurred to me than I dismissed it. I must end this hideous suspense. I must accept Medina’s challenge and somehow or other reach a settlement.
 
 ===Chinese===
-我回答说，这类事若再发生一次，我一定提出抗议，但我装出看轻它的样子，只当它是唯有那一路怪风里才可能出的岔子。可此刻我明白梅迪纳的计画了。他一直在哈里波尔四处跋涉，摸地形的底细，而我知道，他对山野有着猎巨兽的猎人那种一眼见底的眼力。他在哈里波尔客人中间养着枪法狂野的传说，多半还把自己扮成其中最野的一个。掠过阿奇头顶的那颗子弹便是一证，而他等的是一颗不会失手的。惨事一旦发生，人人都会当它是纯粹的意外，会有肝肠寸断的道歉；桑迪和一两个别的人虽会猜到真相，却什么也证明不了，况且无论如何也帮不了*我*。……我当然可以只守着马赫雷北面的猎区潜猎，可这念头一冒头就被我撵开了。我必须了结这可憎的悬心。我必须接下梅迪纳的挑战，好歹求一个了断。
+我回答说，这类事若再发生一次，我一定提出抗议，但我装出看轻它的样子，只当它是唯有那一路怪风里才可能出的岔子。可此刻我明白梅迪纳的计划了。他一直在哈里波尔四处跋涉，摸地形的底细，而我知道，他对山野有着猎巨兽的猎人那种一眼见底的眼力。他在哈里波尔客人中间养着枪法狂野的传说，多半还把自己扮成其中最野的一个。掠过阿奇头顶的那颗子弹便是一证，而他等的是一颗不会失手的。惨事一旦发生，人人都会当它是纯粹的意外，会有肝肠寸断的道歉；桑迪和一两个别的人虽会猜到真相，却什么也证明不了，况且无论如何也帮不了*我*。……我当然可以只守着马赫雷北面的猎区潜猎，可这念头一冒头就被我撵开了。我必须了结这可憎的悬心。我必须接下梅迪纳的挑战，好歹求一个了断。
 
 ===Original===
 When Angus came in for orders, I told him that I was going stalking on the Corrie-na-Sidhe beat the day after tomorrow, and I asked him to send word privately to Alan Macnicol at Haripol.
@@ -9477,7 +9454,7 @@ It was easier said than done, for there were the hinds to be circumvented, so we
 We had to make a cautious descent of the hillside in case of deer lying in pockets, for the place was seamed with gullies. Before we were halfway down I got my telescope on one of the lots, and picked out a big stag with a poor head, which clearly wanted shooting. Angus agreed, and we started down a sheltering ravine to get to the burnside. The sight of a quarry made me forget everything else, and for the next hour and a half I hadn’t a thought in the world except how to get within range of that beast. One stalk is very much like another, and I am not going to describe this. The only trouble came from a small stag in our rear, which had come over Clonlet and got the scent of our track on the hill-face. This unsettled him and he went off at a great pace towards the top of the burn. I thought at first that the brute would go up Bheinn Fhada and carry off our lot with him, but he came to a halt, changed his mind, and made for the Haripol march and the col.
 
 ===Chinese===
-我们只得小心翼翼地下山坡，提防有鹿卧在洼地里，因为这地方沟壑纵横。还没下到半坡，我的望远镜就锁定其中一群，挑出一头大公鹿，角相甚劣，明摆着该打。安格斯同意，我们便顺着一条有遮蔽的沟壑往溪边下去。一见了猎物，我便把其余一切忘了个干净，此后一个半钟头里，满脑子只剩一件事：怎样进入那畜生的射程。一次潜猎同另一次大同小异，我不打算细讲。唯一的麻烦来自我们背后的一只小公鹿——它翻过克朗利特，在山坡上嗅到了我们留下的踪迹。这一惊，它便撒开腿朝溪头飞奔而去。我起初还怕这畜生会蹿同比恩法达，把我们要的那群也一并卷走，谁知它跑到半路收住脚，改了主意，直奔哈里波尔的地界和山坳去了。
+我们只得小心翼翼地下山坡，提防有鹿卧在洼地里，因为这地方沟壑纵横。还没下到半坡，我的望远镜就锁定其中一群，挑出一头大公鹿，角相甚劣，明摆着该打。安格斯同意，我们便顺着一条有遮蔽的沟壑往溪边下去。一见了猎物，我便把其余一切忘了个干净，此后一个半钟头里，满脑子只剩一件事：怎样进入那畜生的射程。一次潜猎同另一次大同小异，我不打算细讲。唯一的麻烦来自我们背后的一只小公鹿——它翻过克朗利特，在山坡上嗅到了我们留下的踪迹。这一惊，它便撒开腿朝溪头飞奔而去。我起初还怕这畜生会蹿上比恩法达，把我们要的那群也一并卷走，谁知它跑到半路收住脚，改了主意，直奔哈里波尔的地界和山坳去了。
 
 ===Original===
 After that it was plain sailing. We crawled up the right of the Alt-na-Sidhe, which was first-class cover, and then turned up a tributary gully which came down from Bheinn Fhada. Indeed the whole business was too simple to be of much interest to anyone, except the man with the rifle. When I judged I was about the latitude of my stag, I crept out of the burn and reached a hillock from which I had a good view of him. The head, as I suspected, was poor﻿—only nine points, though the horns were of the rough, thick, old Highland type, but the body was heavy, and he was clearly a back-going beast. After a wait of some twenty minutes he got up and gave me a chance at about two hundred yards, and I dropped him dead with a shot in the neck, which was the only part of him clear.
@@ -9683,7 +9660,7 @@ With my face in a clump of louse-wort I raked the place with my glass; and to my
 But as I lay there I thought of another plan. Medina, I was pretty certain, would try the corrie first, and would not see the deer till he was well inside it, for they were on a kind of platform which hid them from below. Opposite me across the narrow corrie rose the great black wall of the Pinnacle Ridge, with the wind blowing from me towards it. I remembered a trick which Angus had taught me﻿—how a stalker might have his wind carried against the face of an opposite mountain and then, so to speak, reflected from it and brought back to his own side, so that deer below him would get it and move away from it up *towards him*. If I let my scent be carried to the Pinnacle Ridge and diverted back, it would move the deer on the platform up the corrie towards me. It would be a faint wind, so they would move slowly away from it﻿—no doubt towards a gap under the tower of Sgurr Dearg which led to the little corrie at the head of the Red Burn. We never stalked that corrie, because it was impossible to get a stag out of it without cutting him up, so the place was a kind of sanctuary to which disturbed deer would naturally resort.
 
 ===Chinese===
-可我伏在那里，又想出了另一个主意。我十拿九稳，梅迪纳会先试圈谷，而且不走到谷里相当深的地方发现不了那些鹿，因为鹿站在一种平台上，下方望不见它们。隔着窄窄的圈谷，我对面矗着尖塔岭巨大的黑墙，风正从我这边向它吹。我想起安格斯教过我的一手——潜猎者的气味如何被风送上对面山壁，再好比说从那里折返回他自己这一侧，使得他下方的鹿嗅着气味，便躲开气味*朝他*往上方移动。若我把我的气味送上尖塔岭再折回来，就会把平台上的鹿顺着圈谷朝我这边赶。那将是淡淡的一缕风，所以它们会慢慢地躲——多半是躲向斯古尔迪尔格岩塔下方的一个缺口，那缺口通向红溪源头的小圈谷。那个圈谷我们从不进去潜猎，因为不把公鹿肢解开就根本拖不出来，于是那地方成了一种圣所，受了惊扰的鹿天然要往那里去。
+可我伏在那里，又想出了另一个主意。我十拿九稳，梅迪纳会先试圈谷，而且不走到谷里相当深的地方发现不了那些鹿，因为鹿站在一种平台上，下方望不见它们。隔着窄窄的圈谷，我对面矗着尖塔岭巨大的黑墙，风正从我这边向它吹。我想起安格斯教过我的一手——潜猎者的气味如何被风送上对面山壁，再好比说从那里折返回他自己这一侧，使得他下方的鹿嗅着气味，便躲开气味*朝他*往上方移动。若我把我的气味送上尖塔岭再折回来，就会把平台上的鹿顺着圈谷朝我这边赶。那将是淡淡的一缕风，所以它们会慢慢地躲——多半是躲向斯古尔迪尔格岩塔下方的一个缺口，那缺口通向红溪源头的小圈谷。那个圈谷我们从不进去潜猎，因为不把公鹿肢解开就根本拖不出来，于是那地方成了一种避难所，受了惊扰的鹿天然要往那里去。
 
 ===Original===
 I stood on the skyline, being confident that Medina could not yet be within sight, and let the wind, which was now stronger and nearly due north, ruffle my hair. I did this for about five minutes, and then lay down to watch the result, with my glass on the deer. Presently I saw them become restless, first the hinds and then the small stags lifting their heads and looking towards the Pinnacle Ridge. Soon a little fellow trotted a few yards uphill; then a couple of hinds moved after him; and then by a sudden and simultaneous impulse the whole party began to drift up the corrie. It was a quiet steady advance; they were not scared, only a little doubtful. I saw with satisfaction that their objective seemed to be the gap which led over to the Red Burn.
@@ -10011,7 +9988,7 @@ The rope was grating on the sharp brink beyond the chimney and might at any mome
 I slipped the belay from the gendarme, and hideously difficult it was. Then I moved farther down to a little platform nearer the chimney. This gave me about six extra yards.
 
 ===Chinese===
-我把保护点从岩塔上卸下来——那活计难得要命。随后我挪到更低处、离烟囱道更近的一个小平台上。这多给了我校六码的绳。
+我把保护点从岩塔上卸下来——那活计难得要命。随后我挪到更低处、离烟囱道更近的一个小平台上。这多给了我约六码的绳。
 
 ===Original===
 “Now,” I cried, when I had let him slip down, “a little to your left. Do you feel the ledge?”
@@ -10042,8 +10019,6 @@ I still believe that I could have saved him if I had had the use of both my hand
 
 ===Chinese===
 我至今相信，倘若我两只手都使得上，我本可以救他，因为我能引着绳子躲开那道致命的刀刃棱。我知道无望了，可我还是把每一分气力、每一分意志都压进去，想连人带绳把他悠进烟囱道。他一点忙也帮不上——因为我想，我也盼——他已失去了知觉。下一瞬，绳股断了，我仰面跌回，耳中留着一片我求上帝今生今世别再听见的声响——一具躯体从岩到岩闷闷弹落的声响，随后是长长一阵轻软的碎石滚动，像一场雪滑。
-
----
 
 ===Original===
 I managed to crawl the few yards to the anchorage of the gendarme before my senses departed. There in the morning Mary and Angus found me.

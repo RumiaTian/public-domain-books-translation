@@ -1,4 +1,4 @@
-## XVIII
+## XVIII / 第十八章
 
 ===Original===
 
@@ -107,8 +107,6 @@ Running as silently as they could in the darkness, they reached the deadend cave
 「走！」
 
 两人在黑暗里尽力悄无声息地奔跑，未被察觉便到了那处死路的洞窟。他们弄出的些微声响，都淹没在别的脚步声里——那些脚步正穿过相连的洞穴，四处作响、回荡。一进洞，他们便在一道石脊后寻得掩蔽，等着。结局是注定的。
-
----
 
 ===Original===
 

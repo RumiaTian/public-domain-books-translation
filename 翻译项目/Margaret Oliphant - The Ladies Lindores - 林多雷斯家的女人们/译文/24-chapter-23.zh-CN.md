@@ -4,17 +4,7 @@
 The summer went over without any special incident. August and the grouse approached, or rather the Twelfth approached, August having already come. Every bit of country not arable or clothed with pasture, was purple and brilliant with heather; and to stand under the columns of the fir-trees on a hillside, was to be within such a world of “murmurous sound” as you could scarcely attain even under the southern limes, or by the edge of the sea. The hum of the bees among the heather﻿—the warm luxurious sunshine streaming over that earth-glow of heather-bells﻿—what is there more musical, more complete? These hot days are rare, and the sportsman does not esteem them much; but when they come, the sun that floods the warm soil, the heather that glows back again in endless warmth and bloom, the bees that never intermit their hum “numerous” as the lips of any poet, the wilder mystic note that answers from the boughs of the scattered firs, make up a harmony of sight and sound to which there are few parallels. So Lord Millefleurs thought when he climbed up the hill above Dalrulzian, and looking down on the other side, saw the sea of brilliant moorland, red and purple and golden, with gleams here and there of the liveliest green﻿—fine knolls of moss upon the grey-green of the moorland grass. He declared it was “a new experience,” with a little lisp, but a great deal of feeling. Lady Lindores and Edith were of the party with John Erskine. They had lunched at Dalrulzian, and John was showing his poor little place with a somewhat rueful civility to the Duke of Lavender’s son. Millefleurs was all praise and admiration, as a visitor ought to be; but what could he think of the handful of a place, the small house, the little wood, the limited establishment? They had been recalling the Eton days, when John was, the little Marquis declared, far too kind a fag-master. “For I must have been a little wretch,” said the little fat man, folding his hands with angelical seriousness and simplicity. Lady Lindores, who had once smiled at his absurdities with such genial liking, could not bear them now, since she had taken up the idea that Edith might be a duchess. She glanced at her daughter to see how she was taking it, and was equally indignant with Millefleurs for making himself ridiculous, and with Edith for laughing. “I have no doubt you were the best fag that ever was,” she said.
 
 ===Chinese===
-
-夏天平平静静地过去了。八月和松鸡一起临近了——或者不如说，「十二号」临近了，八月本来已经到了。
-凡是不曾耕种、不曾铺满牧草的乡野，处处石楠，紫得绚烂；站在山坡上枞树的廊柱底下，便置身于那样一个「嘤嘤嗡嗡」的世界——连在南方的菩提树下、在海边上，也难得这样。
-蜜蜂在石楠间的嗡营——暖洋洋、丰腴腴的阳光，泻在那遍地石楠花的红光上——还有什么比这更悦耳、更圆满？
-这样炎热的日子不多，打猎的人也不大稀罕它们；可它们一来，漫灌暖土的太阳，回以无穷暖意与花焰的石楠，从不间歇、比任何诗人的唇舌更「繁密」的蜂鸣，还有散生的枞树枝上应和的那一缕更野更神秘的调子，合起来便是一场视听的和声，少有其匹。
-米勒弗勒勋爵爬上达尔鲁尔齐恩上方那座山，从另一面俯望，看见那一片绚烂荒原的海——红、紫、金，这里那里闪着一星星最鲜活的绿——荒原灰绿的草色上，一座座细巧的苔冈——他心里的正是这个想法。
-他咬着一点舌头，宣称这是「一番新体验」，感情却充沛得很。
-同行的还有林多雷斯夫人、伊迪丝，和约翰·厄斯金。他们在达尔鲁尔齐恩用了午餐，约翰正带着几分自嘲的客气，把他这份可怜的小产业指给拉文德公爵的公子看。
-米勒弗勒满口称赏叹服——做客人的本该如此；可对这一把大小的产业、小小的宅子、小小的树林、有限的排场，他心里能怎么想呢？
-他们方才正回忆伊顿的日子——小侯爵宣称，当年约翰这位跑腿差主管人，实在好心得过了头。「因为我准是个小坏蛋，」小胖子说，天使般一本正经、毫无心机地交叠起双手。
-林多雷斯夫人从前带着那样亲热的喜欢，对他的荒唐付之一笑；如今却受不住了——自从她认定伊迪丝可能做公爵夫人。她瞥一眼女儿，看她听着作何反应，一气米勒弗勒自甘出丑，一气伊迪丝发笑。「我毫不怀疑，你是古往今来最好的跑腿小厮，」她说。
+夏天平平静静地过去了。八月和松鸡一起临近了——或者不如说，「十二号」临近了，八月本来已经到了。凡是不曾耕种、不曾铺满牧草的乡野，处处石楠，紫得绚烂；站在山坡上枞树的廊柱底下，便置身于那样一个「嘤嘤嗡嗡」的世界——连在南方的菩提树下、在海边上，也难得这样。蜜蜂在石楠间的嗡嗡——暖洋洋、丰腴腴的阳光，泻在那遍地石楠花的红光上——还有什么比这更悦耳、更圆满？这样炎热的日子不多，打猎的人也不大稀罕它们；可它们一来，漫灌暖土的太阳，回以无穷暖意与花焰的石楠，从不间歇、比任何诗人的唇舌更「繁密」的蜂鸣，还有散生的枞树枝上应和的那一缕更野更神秘的调子，合起来便是一场视听的和声，少有其匹。米勒弗勒勋爵爬上达尔鲁尔齐恩上方那座山，从另一面俯望，看见那一片绚烂荒原的海——红、紫、金，这里那里闪着一星星最鲜活的绿——荒原灰绿的草色上，一座座细巧的苔冈——他心里的正是这个想法。他咬着一点舌头，宣称这是「一番新体验」，感情却充沛得很。同行的还有林多雷斯夫人、伊迪丝，和约翰·厄斯金。他们在达尔鲁尔齐恩用了午餐，约翰正带着几分自嘲的客气，把他这份可怜的小产业指给拉文德公爵的公子看。米勒弗勒满口称赏叹服——做客人的本该如此；可对这一把大小的产业、小小的宅子、小小的树林、有限的排场，他心里能怎么想呢？他们方才正回忆伊顿的日子——小侯爵宣称，当年约翰这位跑腿差主管人，实在好心得过了头。「因为我准是个小坏蛋，」小胖子说，天使般一本正经、毫无心机地交叠起双手。林多雷斯夫人从前带着那样亲热的喜欢，对他的荒唐付之一笑；如今却受不住了——自从她认定伊迪丝可能做公爵夫人。她瞥一眼女儿，看她听着作何反应，一气米勒弗勒自甘出丑，一气伊迪丝发笑。「我毫不怀疑，你是古往今来最好的跑腿小厮，」她说。
 
 ===Original===
 
@@ -52,7 +42,7 @@ The summer went over without any special incident. August and the grouse approac
 
 ===Chinese===
 
-「亲爱的伙计，我不是挑你的错。你的处境我看得透透的。这是你们一向干惯的事。是一桩营生，同时又是一桩兴奋、一桩乐趣。我在加利福尼亚赶牛，也有过同样的体会。可它逗不乐我，而且我的枪法也不高明。若是林多雷斯夫人肯容我，我愿帮着背你们的午餐，观赏这么多健康快活的人——个个觉得这顿饭是自己挣来的。这一层我全然同情。请原谅我说『饭』，」米勒弗勒说，深情款款。「干了一早晨活之后得着吃食，我们从来管它叫正餐。许多事上我已经完全回归文明了；可有些细处我还要露馅——饒恕我。咱们可以在这石楠上坐下讲故事吗？我从前在这方面颇有名气。我的故事你不会爱听的，伊迪丝小姐；你全都背得出了。这才叫赏心乐事，」小米勒弗勒说，细心在意地在石楠上安顿下来，摘了帽子。「你若是美国人，就会说这真可爱。」
+「亲爱的伙计，我不是挑你的错。你的处境我看得透透的。这是你们一向干惯的事。是一桩营生，同时又是一桩兴奋、一桩乐趣。我在加利福尼亚赶牛，也有过同样的体会。可它逗不乐我，而且我的枪法也不高明。若是林多雷斯夫人肯容我，我愿帮着背你们的午餐，观赏这么多健康快活的人——个个觉得这顿饭是自己挣来的。这一层我全然同情。请原谅我说『饭』，」米勒弗勒说，深情款款。「干了一早晨活之后得着吃食，我们从来管它叫正餐。许多事上我已经完全回归文明了；可有些细处我还要露馅——饶恕我。咱们可以在这石楠上坐下讲故事吗？我从前在这方面颇有名气。我的故事你不会爱听的，伊迪丝小姐；你全都背得出了。这才叫赏心乐事，」小米勒弗勒说，细心在意地在石楠上安顿下来，摘了帽子。「你若是美国人，就会说这真可爱。」
 
 「你是说这荒原？我也觉得它真可爱，满眼的石楠和荆豆，还有溪涧和蜜蜂。出了苏格兰，还有这样的地方吗？」伊迪丝说。
 
@@ -99,10 +89,7 @@ John could not help smiling. The position into which he was being urged, as a so
 “About﻿—Lady Edith?” John said, faltering, with a look of intense surprise and anxiety on his face.
 
 ===Chinese===
-
-约翰禁不住笑了。人家这样劝他去当的差——给林图尔当一名太傅——在他自己的意识里，荒唐透了。
-
-「你笑了，」林多雷斯夫人急急地喊；「你在想：这女人凭什么要求这么多？我甚至算不上多老的朋友。」
+约翰禁不住笑了。人家这样劝他去当的差——给林图尔当一名太傅——在他自己的意识里，荒唐透了。「你笑了，」林多雷斯夫人急急地喊；「你在想：这女人凭什么要求这么多？我甚至算不上多老的朋友。」
 
 「我笑的是林图尔居然要归我管；他比我更见过世面。」
 
@@ -151,26 +138,14 @@ Meanwhile Millefleurs purled on like the softest little stream, smooth English b
 “It would be no liberty; it would be an honour. I wish you would do it. They called me Tommy over there. Now, my respectable name is Julian. Imagine what a downfall. I knew you would laugh: but they meant no harm. I acknowledge myself that it was very appropriate. When a man has the misfortune to be plump and not very tall﻿—I am aware that is a pretty way of putting it; but then, you don’t expect me to describe my personal appearance in the coarsest terms﻿—it is so natural to call him Tommy. I was the nurse when any of them were ill. You have no notion how grateful they were, these rough fellows. They used to curse me, you know﻿—that was their way of being civil﻿—and ask where I had got such soft hands.” Here Millefleurs produced those articles, and looked at them with a certain tenderness. “I was always rather vain of my hands,” he said, with the most childlike naivete, “but never so much as when Jack and Tim d﻿—﻿—﻿d them, in terms which I couldn’t repeat in a lady’s presence, and asked me where the something I had learned to touch a fellow like that? It occurred to me after that I might have studied surgery, and been of some use that way; but I was too old,” he said, a soft little sigh agitating his plump bosom﻿—“and then I have other duties. Fortune has been hard upon me,” he added, raising pathetically the eyes, which were like beads, yet which languished and became sentimental as they turned upwards. It was when he spoke of Jack and Tim that Edith had looked at him so prettily, bending forward, touched by his tale; but now she laughed without concealment, with a frank outburst of mirth in which the little hero joined with great good-humour, notwithstanding the pathos in his eyes.
 
 ===Chinese===
-
-「那不算放肆；那是抬举。我巴不得你们叫。在那边他们管我叫汤米。可我体面的名字是朱利安。想想这落差。我就知道你们要笑：可他们没有恶意。我自己也承认，这名字贴切得很。一个人不幸长得圆胖、个头又不高——我知道这说法已经好听的了；再说，你们总不指望我用最粗的字眼描画我自己的仪表——叫他汤米，是多顺理成章的事。他们谁病了，我就当看护。你们想象不出那些粗人多感激。他们惯常咒骂我，你懂吗——那是他们表示亲热的法子——还问我这双软乎乎的手是哪儿来的。」
-
-说着米勒弗勒把那两件物什亮出来，带着几分温存端详。「我一向有点为自己的手得意，」他说，一副孩子气的天真，「可从没有像杰克和蒂姆咒它们骂它们——用的字眼我没法当着太太小姐复述——又问我到底从哪儿学的、竟能那样摆弄一条汉子——的时候那样得意。我事后想起，自己本可以学外科，在那行当里派点用场；可我年纪太大了，」他说，一声轻软的小叹激动着他丰腴的胸口——「再说，我还有别的本分。命运待我是严苛的，」他补了一句，凄楚地抬起那双珠子似的眼睛——一抬起来，便含了情、缠绵伤感起来。
-
-正是他讲杰克和蒂姆的时候，伊迪丝才那样好看地望着他，身子前倾，被他的故事打动；可这时她笑开了，不加掩饰，一阵坦率的大笑，小主人公也极好脾气地跟着笑，全不顾自己眼里的凄楚。
+「那不算放肆；那是抬举。我巴不得你们叫。在那边他们管我叫汤米。可我体面的名字是朱利安。想想这落差。我就知道你们要笑：可他们没有恶意。我自己也承认，这名字贴切得很。一个人不幸长得圆胖、个头又不高——我知道这说法已经好听的了；再说，你们总不指望我用最粗的字眼描画我自己的仪表——叫他汤米，是多顺理成章的事。他们谁病了，我就当看护。你们想象不出那些粗人多感激。他们惯常咒骂我，你懂吗——那是他们表示亲热的法子——还问我这双软乎乎的手是哪儿来的。」说着米勒弗勒把那两件物什亮出来，带着几分温存端详。「我一向有点为自己的手得意，」他说，一副孩子气的天真，「可从没有像杰克和蒂姆咒它们骂它们——用的字眼我没法当着太太小姐复述——又问我到底从哪儿学的、竟能那样摆弄一条汉子——的时候那样得意。我事后想起，自己本可以学外科，在那行当里派点用场；可我年纪太大了，」他说，一声轻软的小叹激动着他丰腴的胸口——「再说，我还有别的本分。命运待我是严苛的，」他补了一句，凄楚地抬起那双珠子似的眼睛——一抬起来，便含了情、缠绵伤感起来。正是他讲杰克和蒂姆的时候，伊迪丝才那样好看地望着他，身子前倾，被他的故事打动；可这时她笑开了，不加掩饰，一阵坦率的大笑，小主人公也极好脾气地跟着笑，全不顾自己眼里的凄楚。
 
 ===Original===
 
 This pair were on the happiest terms, fully understanding each other; but it was very different with the others, between whom conversation had wholly ceased. Lady Lindores now drew her shawl round her, and complained that it was getting chilly. “That is the worst of Scotland,” she said﻿—“you can never trust the finest day. A sharp wind will come round a corner all in a moment and spoil your pleasure.” This was most unprovoked slander of the northern skies, which were beaming down upon her at the moment with the utmost brightness, and promising hours of sunshine; but after such a speech there was nothing to be done but to go down hill again to the house, where the carriage was waiting. John, who lingered behind to pull himself together after his downfall, found, to his great surprise, that Edith lingered too. But it seemed to him that he was incapable of saying anything to her. To point the contrast between himself and Millefleurs by a distracted silence, that, of course, was the very thing to do to take away any shadow of a chance he might still have! But he had no chance. What possibility was there that an obscure country gentleman, who had never done anything to distinguish himself, should be able to stand for a moment against the son of a rich duke, a marquis, a millionaire, and a kind of little hero to boot, who had been very independent and original, and made himself a certain reputation, though it was one of which some people might be afraid? There was only one thing in which he was Millefleurs’s superior, but that was the meanest and poorest of all. John felt inclined to burst out into savage and brutal laughter at those soft curves and flowing outlines, as the little man, talking continuously, as he had talked to Edith, walked on in front with her mother. The impulse made him more and more ashamed of himself, and yet he was so mean as to indulge it, feeling himself a cad, and nothing else. Edith laughed too, softly, under her breath. But she said quickly﻿—“We should not laugh at him, Mr. Erskine. He is a very good little man. He has done more than all of us put together. They called him Tommy in America,” said the traitress, with another suppressed laugh. John was for a moment softened by the “we” with which she began, and the gibe with which she ended. But his ill-humour and jealous rage were too much for him.
 
 ===Chinese===
-
-这一对处得再快活没有，彼此知音；可另外那两位就全然两样了，两人之间的谈话彻底断了。林多雷斯夫人这时把披肩裹紧，抱怨说起了凉意。「苏格兰就糟在这儿，」她说——「再好的天也信不得。一阵利风一拐弯就到了，扫你的兴。」这是对北地天空全无来由的诽谤——那天空此刻正以极度的明澈照临着她，许下几个钟头的日头；可话既出口，就只有下山回宅子去，马车正候着。
-
-约翰落在后头，想在垮台之后定一定神，却万分惊讶地发觉，伊迪丝也落在了后头。可他觉得，自己连一句话也对她说不出了。用心不在焉的沉默，把自己同米勒弗勒的反差再加一层——这当然是他绝不该做的事，除非把自己剩下的一星半点机会也抹掉！可他本来就没有机会。一个无名的乡绅，从没干出过一件露脸的事，同一个豪富公爵之子、一位侯爵、一位百万富翁、外加半个小英雄较量——那人又独来独往、别开生面，挣下了一份名声，虽说那份名声有人想想也要怕——他有一瞬站得住的可能吗？
-
-只有一样，他胜过米勒弗勒，可那一样偏偏最卑下、最寒碜。那小人一路不停地说着话——同对伊迪丝说话那样——陪着夫人走在前头；约翰瞧着那些软软的弧线、流水的轮廓，直想放出一阵野蛮粗暴的大笑。这冲动叫他越发自惭，可他偏偏下作得由着它，只觉得自己是个下流坯，别的什么都不是。伊迪丝也在笑，轻轻地压在嗓底。可她很快说——
-
-「咱们不该笑他，厄斯金先生。他是个顶好的小人儿。他做的事，比咱们大伙儿加起来还多。在美国人家管他叫汤米，」这叛徒说，又忍住一笑。她起头那个「咱们」、收梢那句打趣，一时叫约翰心软了。可他的坏心绪和妒火，压过了他。
+这一对处得再快活没有，彼此知音；可另外那两位就全然两样了，两人之间的谈话彻底断了。林多雷斯夫人这时把披肩裹紧，抱怨说起了凉意。「苏格兰就糟在这儿，」她说——「再好的天也信不得。一阵利风一拐弯就到了，扫你的兴。」这是对北地天空全无来由的诽谤——那天空此刻正以极度的明澈照临着她，许下几个钟头的日头；可话既出口，就只有下山回宅子去，马车正候着。约翰落在后头，想在垮台之后定一定神，却万分惊讶地发觉，伊迪丝也落在了后头。可他觉得，自己连一句话也对她说不出了。用心不在焉的沉默，把自己同米勒弗勒的反差再加一层——这当然是他绝不该做的事，除非把自己剩下的一星半点机会也抹掉！可他本来就没有机会。一个无名的乡绅，从没干出过一件露脸的事，同一个豪富公爵之子、一位侯爵、一位百万富翁、外加半个小英雄较量——那人又独来独往、别开生面，挣下了一份名声，虽说那份名声有人想想也要怕——他有一瞬站得住的可能吗？只有一样，他胜过米勒弗勒，可那一样偏偏最卑下、最寒碜。那小人一路不停地说着话——同对伊迪丝说话那样——陪着夫人走在前头；约翰瞧着那些软软的弧线、流水的轮廓，直想放出一阵野蛮粗暴的大笑。这冲动叫他越发自惭，可他偏偏下作得由着它，只觉得自己是个下流坯，别的什么都不是。伊迪丝也在笑，轻轻地压在嗓底。可她很快说——「咱们不该笑他，厄斯金先生。他是个顶好的小人儿。他做的事，比咱们大伙儿加起来还多。在美国人家管他叫汤米，」这叛徒说，又忍住一笑。她起头那个「咱们」、收梢那句打趣，一时叫约翰心软了。可他的坏心绪和妒火，压过了他。
 
 ===Original===
 
@@ -181,16 +156,9 @@ Edith turned and looked at him with astonished eyes. It was a revelation to her 
 “No, I don’t know,” said John, abruptly. “It never occurs to me to talk about myself. I can’t see what interest anybody can have in things that happen to me. Besides, few things do happen for that matter,” he added, in an undertone.
 
 ===Chinese===
-
 「他是米勒弗勒侯爵，将来是拉文德公爵，」他说，那股狠劲儿近乎狂暴，脚下把韧生生的石楠踩得稀烂。
 
-伊迪丝回过头，用吃惊的眼睛看他。这对她也是一桩天启，虽然头一瞬她几乎不知天启的是什么。「你以为我们喜欢他，为的是这个吗，厄斯金先生？多奇怪！」她说，骄傲地一甩头，把目光挪开，满腔的愤慨与轻蔑。
-
-约翰感到了自己方才那点小气与赌气的罪过；可他委实不快活，又觉得无论说什么做什么，都讨不回赦免。于是他闷闷地走在她身旁，一言不发，米勒弗勒勋爵就在前头几步开讲。同伴既一味沉默，伊迪丝便俯身去听他说什么——这于约翰又是一剂新斟的苦艾和胆汁，虽说这是他自己招的。
-
-他把太太们送上车、看着车走远，总算松了口气；可这口气随即化作恼怒的不耐——他发现米勒弗勒留了下来，存心步行，而且分明打定主意要他作伴。小侯爵果然亲亲热热、毫不生分地挽住他的胳膊，温存而不容分说地把他引向林荫道。
-
-「你这就陪我走走，」他说。「苏格兰有一样好处：天再热也走得动路，连我这样的都走得动。来聊一聊。我净讲我自己的故事了。你的一点还没听着呢。头一个题目多省事。一个人总有自己的一点小经历，同谁的都不同；而凡是厚道的女人们在场，你就有了听众，你懂吗。」
+伊迪丝回过头，用吃惊的眼睛看他。这对她也是一桩天启，虽然头一瞬她几乎不知天启的是什么。「你以为我们喜欢他，为的是这个吗，厄斯金先生？多奇怪！」她说，骄傲地一甩头，把目光挪开，满腔的愤慨与轻蔑。约翰感到了自己方才那点小气与赌气的罪过；可他委实不快活，又觉得无论说什么做什么，都讨不回赦免。于是他闷闷地走在她身旁，一言不发，米勒弗勒勋爵就在前头几步开讲。同伴既一味沉默，伊迪丝便俯身去听他说什么——这于约翰又是一剂新斟的苦艾和胆汁，虽说这是他自己招的。他把太太们送上车、看着车走远，总算松了口气；可这口气随即化作恼怒的不耐——他发现米勒弗勒留了下来，存心步行，而且分明打定主意要他作伴。小侯爵果然亲亲热热、毫不生分地挽住他的胳膊，温存而不容分说地把他引向林荫道。「你这就陪我走走，」他说。「苏格兰有一样好处：天再热也走得动路，连我这样的都走得动。来聊一聊。我净讲我自己的故事了。你的一点还没听着呢。头一个题目多省事。一个人总有自己的一点小经历，同谁的都不同；而凡是厚道的女人们在场，你就有了听众，你懂吗。」
 
 「不，我不懂，」约翰突兀地说。「我从来想不到谈自己。我看不出我身上发生的事，对谁能有什么趣味。再说，真发生的事也没几件，」他低声补了一句。
 
@@ -216,7 +184,7 @@ This question took John entirely by surprise. It was so sudden, both in form and
 
 「真的！」约翰喊道，带着微弱的讥诮，觉得这句无心的惊叹简直是一句咒骂。「那么那位小姐呢？」他补上一句，笑声更狠了。
 
-米勒弗勒轻轻捾了捾他的胳膊。「还没定，」他说——「还没定。我见过的多了。社交界可爱的人儿这样多。她们中间随便哪一位肯要我，我准保十全十美地幸福；只是挑选总是件苦差。美国也一……样，」他添了一句，带着几分凄婉，「有很多很多可爱的人儿：而且她们喜欢爵衔。这园地宽着呢。咱们换个省力点的题目吧。博福特要来你这儿吗？」
+米勒弗勒轻轻捏了捏他的胳膊。「还没定，」他说——「还没定。我见过的多了。社交界可爱的人儿这样多。她们中间随便哪一位肯要我，我准保十全十美地幸福；只是挑选总是件苦差。美国也一……样，」他添了一句，带着几分凄婉，「有很多很多可爱的人儿：而且她们喜欢爵衔。这园地宽着呢。咱们换个省力点的题目吧。博福特要来你这儿吗？」
 
 「他的回信难解得很，」约翰说。「他到底来不来，我不知道。」
 
@@ -279,11 +247,4 @@ Millefleurs laughed a soft rich laugh, not loud. “My dear fellow,” he said, 
 “Don’t be brutal, Erskine,” he said with his little lisp; “such things are never said.” John would have liked to take him in his teeth and shake him as a dog does, so angry was he, and furious. But little Millefleurs meant no harm. He drew his old schoolfellow along with him, as long as John’s civility held out. Then, to see him strolling along with his little hat pushed on the top of his little round head, and all the curves of his person repeating the lines of that circle! John stopped to look after him with a laugh which he could scarcely restrain so long as Millefleurs was within hearing. It was an angry laugh, though there was nothing in the young man to give occasion for it. There was nothing really in him that was contemptible, for to be plump is not an offence by any code. But John watched him with the fiercest derision going along the country road with his cane held in two fingers, his hat curling in the brim, his locks curling the other way. And this was the man whom even Lady Lindores﻿—even she, a woman so superior to worldly motives﻿—condescended to scheme about. And Edith? was it possible that she, too﻿—even she? Everything seemed to have turned to bitterness in John’s soul. Tinto before him in the distance, with its flaunting flag, gave emphasis to the discovery he had made. For mere money, nothing else, one had been sacrificed. The other, was she to be sacrificed, too? Was there nothing but wealth to be thought of all the world over, even by the best people, by women with every tender grace and gift? When he thought of the part in the drama allotted to himself﻿—to entertain Beaufort, who was the keeper of Millefleurs, in order that Millefleurs might be at liberty to follow his present pursuit, John burst into a laugh not much more melodious than that of Torrance. Beaufort and he could condole with each other. They could communicate, each to each, their several disappointments. But to bring to the neighbourhood this man whom Carry dared not see, whom with such tragic misery in her face she had implored John to keep at a distance﻿—and that it should be her parents who were bringing him in cold blood in order to advance their schemes for her sister﻿—was it possible that anything so base or cruel could be?
 
 ===Chinese===
-
-「别这么凶，厄……斯金，」他带着那点小咬舌说；「这种话是从来不说出口的。」
-
-约翰气得、恼得真想一口衔住他，像狗那样甩他几个来回。可小米勒弗勒没有恶意。他拽着老同学一路同行，直拽到约翰的客气撑不住为止。随后，看他晃晃悠悠走远，小帽子扣在小圆头顶上，浑身上下的曲线处处重演着那个圆！约翰停下脚，望着他的背影笑出声来——只要米勒弗勒还在听得见的地方，这笑他几乎憋不住。那是含怒的笑，虽然这年轻人身上并无一处招它。他身上实在没有一点可鄙之处——因为长得圆胖，按任何法典都不算罪名。可约翰带着最凶狠的讥嘲，目送他走上乡路：手杖用两根指头捾着，帽檐朝里卷，鬈发朝外卷。
-
-而这个人，连林多雷斯夫人——连她，一个如此超乎世俗算计之上的女人——都肯屈尊为他设谋。那么伊迪丝呢？难道连她也可能——连她？约翰灵魂里的一切仿佛都化成了苦。远处眼前的廷托，招摇着那面旗，给他这场发现加了重音。单为了钱，不为别的，已经牺牲了一个。另一个，也要被牺牲掉吗？普天之下，难道除了财富再没有别的可想——连最好的人、连占尽温柔才具的女人们，也是如此？
-
-想到分派给他自己的戏份——款待博福特，那位米勒弗勒的看守，好让米勒弗勒得以放开手脚追逐他眼下的猎物——约翰放声一笑，那笑声的悦耳程度，比托伦斯的好不了多少。博福特和他正好可以彼此吊慰。他们可以一个对一个，互通各人的失意。可是，把这个人引到左近来——卡丽不敢见他的人、她脸上带着那样惨痛、求约翰把他挡在远处的人——而且引他来的，竟是她的亲生父母，冷冷静静地，为着推进他们对另一个女儿的筹谋——世上真可能有这样卑劣、这样残忍的事吗？
+「别这么凶，厄……斯金，」他带着那点小咬舌说；「这种话是从来不说出口的。」约翰气得、恼得真想一口衔住他，像狗那样甩他几个来回。可小米勒弗勒没有恶意。他拽着老同学一路同行，直拽到约翰的客气撑不住为止。随后，看他晃晃悠悠走远，小帽子扣在小圆头顶上，浑身上下的曲线处处重演着那个圆！约翰停下脚，望着他的背影笑出声来——只要米勒弗勒还在听得见的地方，这笑他几乎憋不住。那是含怒的笑，虽然这年轻人身上并无一处招它。他身上实在没有一点可鄙之处——因为长得圆胖，按任何法典都不算罪名。可约翰带着最凶狠的讥嘲，目送他走上乡路：手杖用两根指头捏着，帽檐朝里卷，鬈发朝外卷。而这个人，连林多雷斯夫人——连她，一个如此超乎世俗算计之上的女人——都肯屈尊为他设谋。那么伊迪丝呢？难道连她也可能——连她？约翰灵魂里的一切仿佛都化成了苦。远处眼前的廷托，招摇着那面旗，给他这场发现加了重音。单为了钱，不为别的，已经牺牲了一个。另一个，也要被牺牲掉吗？普天之下，难道除了财富再没有别的可想——连最好的人、连占尽温柔才具的女人们，也是如此？想到分派给他自己的戏份——款待博福特，那位米勒弗勒的看守，好让米勒弗勒得以放开手脚追逐他眼下的猎物——约翰放声一笑，那笑声的悦耳程度，比托伦斯的好不了多少。博福特和他正好可以彼此吊慰。他们可以一个对一个，互通各人的失意。可是，把这个人引到左近来——卡丽不敢见他的人、她脸上带着那样惨痛、求约翰把他挡在远处的人——而且引他来的，竟是她的亲生父母，冷冷静静地，为着推进他们对另一个女儿的筹谋——世上真可能有这样卑劣、这样残忍的事吗？

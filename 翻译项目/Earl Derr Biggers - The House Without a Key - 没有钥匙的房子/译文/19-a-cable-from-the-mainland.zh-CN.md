@@ -402,37 +402,37 @@ John Quincy stood up. “Mr. Egan,” he said. “I’ll leave the room, if you 
 Egan nodded. “Back in the ’eighties I was teller in a bank in Melbourne, Australia,” he said. “One day a young man came to my window—Williams or some such name he called himself. He had a green hide bag full of gold pieces—Mexican, Spanish and English coins, some of them crusted with dirt—and he wanted to exchange them for banknotes. I made the exchange for him. He appeared several times with similar bags, and the transaction was repeated. I thought little of it at the time, though the fact that he tried to give me a large tip did rather rouse my suspicion.
 
 ===Chinese===
-伊根点点头。「早在十九世纪八十年代，我在澳大利亚墨尔本一家银行当出纳员。」他说。「有一天，一个年轻人来到我的窗口——他自称姓威廉斯还是别的什么来着。他带来一只生牛皮口袋，装满了金币——墨西哥的、西班牙的、英国的硬币都有，有几枚还结着泥土的硬壳——他想把它们换成钞票。我替他换了。他后来又拿过几回同样的口袋来，交易一次次做成。当时我没怎么在意，只是他曾想给我一大笔赏钱，这件事倒着实引起过我的疑心。
+伊根点点头。「早在十九世纪八十年代，我在澳大利亚墨尔本一家银行当出纳员。」他说。「有一天，一个年轻人来到我的窗口——他自称姓威廉斯还是别的什么来着。他带来一只生牛皮口袋，装满了金币——墨西哥的、西班牙的、英国的硬币都有，有几枚还结着泥土的硬壳——他想把它们换成钞票。我替他换了。他后来又拿过几回同样的口袋来，交易一次次做成。当时我没怎么在意，只是他曾想给我一大笔赏钱，这件事倒着实引起过我的疑心。」
 
 ===Original===
 “A year later, when I had left the bank and gone to Sydney, I heard rumors of what Dan Winterslip had done on the *Maid of Shiloh*. It occurred to me that Williams and Winterslip were probably the same man. But no one seemed to be prosecuting the case, the general feeling was that it was blood money anyhow, that Tom Brade had not come by it honestly himself. So I said nothing.
 
 ===Chinese===
-「一年之后，我已离开那家银行去了悉尼，听说了丹·温特斯利普在希洛少女号上干下的事的传闻。我想到，那威廉斯和温特斯利普多半是同一个人。可似乎没有人要追究此案，众人都觉得那反正是笔血钱，汤姆·布雷德自己得来也不干净。于是我什么也没说。
+「一年之后，我已离开那家银行去了悉尼，听说了丹·温特斯利普在希洛少女号上干下的事的传闻。我想到，那威廉斯和温特斯利普多半是同一个人。可似乎没有人要追究此案，众人都觉得那反正是笔血钱，汤姆·布雷德自己得来也不干净。于是我什么也没说。」
 
 ===Original===
 “Twelve years later I came to Hawaii, and Dan Winterslip was pointed out to me. He was Williams, right enough. And he knew me, too. But I’m not a blackmailer—I’ve been in some tight places, Arthur, but I’ve always played fair—so I let the matter drop. For more than twenty years nothing happened.
 
 ===Chinese===
-「十二年后我来到夏威夷，有人指给我看，那就是丹·温特斯利普。他正是那个威廉斯，错不了。他也认出了我。可我不是敲诈勒索之徒——阿瑟，我也落难过几回，可我做事向来正派——于是我把这事搁下了。此后二十多年，风平浪静。
+「十二年后我来到夏威夷，有人指给我看，那就是丹·温特斯利普。他正是那个威廉斯，错不了。他也认出了我。可我不是敲诈勒索之徒——阿瑟，我也落难过几回，可我做事向来正派——于是我把这事搁下了。此后二十多年，风平浪静。」
 
 ===Original===
 “Then, a few months ago, my family located me at last, and Arthur here wrote me that he was coming to Honolulu and would look me up. I’d always felt that I’d not done the right thing by my girl—that she was not taking the place in the world to which she was entitled. I wanted her to visit my old mother and get a bit of English training. I wrote to Arthur and it was arranged. But I couldn’t let her go as a charity child—I couldn’t admit I’d failed and was unable to do anything for her—I said I’d pay her way. And I—I didn’t have a cent.
 
 ===Chinese===
-「后来，几个月前，我家里的人终于寻到了我，这位阿瑟写信告诉我，说他要来檀香山，会来看我。我一向觉得，我亏待了我的女儿——她在这个世界上，没有得到她应得的地位。我想让她去看看我的老母亲，受一点英国的教育。我给阿瑟去了信，事情便定了下来。可我不能让她像个受施舍的孩子那样去——我不能承认自己一事无成、什么都给不了她——我说，她的路费我来出。而我——我连一分钱也没有。
+「后来，几个月前，我家里的人终于寻到了我，这位阿瑟写信告诉我，说他要来檀香山，会来看我。我一向觉得，我亏待了我的女儿——她在这个世界上，没有得到她应得的地位。我想让她去看看我的老母亲，受一点英国的教育。我给阿瑟去了信，事情便定了下来。可我不能让她像个受施舍的孩子那样去——我不能承认自己一事无成、什么都给不了她——我说，她的路费我来出。而我——我连一分钱也没有。」
 
 ===Original===
 “And then Brade came. It seemed providential. I might have sold my information to him, but when I talked with him I found he had very little money, and I felt that Winterslip would beat him in the end. No, Winterslip was my man—Winterslip with his rotten wealth. I don’t know just what happened—I was quite mad, I fancy—the world owed me that, I figured, just for my girl, not for me. I called Winterslip up and made an appointment for that Monday night.
 
 ===Chinese===
-「就在这时，布雷德来了。那简直像是上天的安排。我本可以把我知道的事卖给他，可同他一谈，我发现他钱很少，而且我料定，到头来温特斯利普会赢他。不，我的人是温特斯利普——带着他那腐朽家财的温特斯利普。我自己也说不清当时是怎么回事——我想我是疯了——我认定这世界欠我这一笔，只为我的女儿，不为我自己。我打电话给温特斯利普，约在了那个星期一的晚上。
+「就在这时，布雷德来了。那简直像是上天的安排。我本可以把我知道的事卖给他，可同他一谈，我发现他钱很少，而且我料定，到头来温特斯利普会赢他。不，我的人是温特斯利普——带着他那腐朽家财的温特斯利普。我自己也说不清当时是怎么回事——我想我是疯了——我认定这世界欠我这一笔，只为我的女儿，不为我自己。我打电话给温特斯利普，约在了那个星期一的晚上。」
 
 ===Original===
 “But somehow—the standards of a lifetime—it’s difficult to change. The moment I had called him, I regretted it. I tried to slip out of it—I told myself there must be some other way—perhaps I could sell the Reef and Palm—anyhow, I called him again and said I wasn’t coming. But he insisted, and I went.
 
 ===Chinese===
-「可是不知怎么——一辈子做人的规矩——改起来难。电话一挂，我就后悔了。我想法子推掉——我告诉自己，总还有别的路子——没准儿我可以把『礁石棕榈』卖掉——总之，我又给他打了电话，说我不去了。可他执意要我过去，我就去了。
+「可是不知怎么——一辈子做人的规矩——改起来难。电话一挂，我就后悔了。我想法子推掉——我告诉自己，总还有别的路子——没准儿我可以把『礁石棕榈』卖掉——总之，我又给他打了电话，说我不去了。可他执意要我过去，我就去了。」
 
 ===Original===
 “I didn’t have to tell him what I wanted. He knew. He had a check ready for me—a check for five thousand dollars. It was Cary’s happiness, her chance. I took it, and came away—but I was ashamed. I’m not trying to excuse my action; however, I don’t believe I would ever have cashed it. When Cary found it in my desk and brought it to me, I tore it up. That’s all.” He turned his tired eyes toward his daughter. “I did it for you, Cary, but I didn’t want you to know.” She went over and put her arm about his shoulder, and stood smiling down at him through her tears.
@@ -608,7 +608,7 @@ She moved hastily away through the garden, and John Quincy looked after her with
 
 米纳瓦小姐把自己的手覆在小伙子的手上。她开口时，那副他一向觉得坚定而干脆的嗓音，微微颤抖起来。「少女时代，在这片海滩上，」她说，「幸福曾近在我的掌握之中。我只要伸出手，就能拿到它。可不知怎么——波士顿——是波士顿拖住了我。我眼看着自己的幸福溜走了。」
 
-「现在还为时不晚。」约翰·昆西提声道。
+「现在还为时不晚。」约翰·昆西提议道。
 
 她摇了摇头。「那个星期一下午，他也想这么告诉我。可他话音里有种什么东西——我人虽在夏威夷，脑子还没全疯。青春，约翰·昆西，青春是一去不返的，任凭这边的人把话说得多么好听。」她按了按他的手，站起身来。「要是机会来到你面前，好孩子，」她添了一句，「可别做那样的傻瓜。」
 

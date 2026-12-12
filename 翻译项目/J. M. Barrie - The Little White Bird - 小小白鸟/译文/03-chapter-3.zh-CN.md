@@ -58,7 +58,7 @@ When they had left the street I examined the house leisurely, and a droll house 
 
 随你怎么想吧；但我得告诉你，我戴上帽子，五分钟后就看到玛丽和她的丈夫从那栋房子里走了出来——我算准了那座花园属于那栋房子。你说我聪明不聪明？
 
-他们走后，我从容地打量了一番那栋房子，那真是一栋滑稽的房子。从正面看，它好像只有一扇门和一扇窗，不过训练有素的眼睛能在上方发现另一扇窗，那是某个房间的气窗——按照玛丽的夸张作风，她大概会把自己的卧室叫作"套房"。这栋锡盒般的房子两边都是高楼，后来我才知道，这里曾经是一条通往后面花园的通道。这栋一层半的房子是廉价搭建的，我该说是木匠而非泥瓦匠的手艺，整体效果就像一辆色彩鲜艳的货车，在穿越通道时永远地卡住了。
+他们走后，我从容地打量了一番那栋房子，那真是一栋滑稽的房子。从正面看，它好像只有一扇门和一扇窗，不过训练有素的眼睛能在上方发现另一扇窗，那是某个房间的气窗——按照玛丽的夸张作风，她大概会把那间屋子叫作她的卧室。这栋锡盒般的房子两边都是高楼，后来我才知道，这里曾经是一条通往后面花园的通道。这栋一层半的房子是廉价搭建的，我该说是木匠而非泥瓦匠的手艺，整体效果就像一辆色彩鲜艳的货车，在穿越通道时永远地卡住了。
 
 ===Original===
 The low houses of London look so much more homely than the tall ones that I never pass them without dropping a blessing on their builders, but this house was ridiculous; indeed it did not call itself a house, for over the door was a board with the inscription "This space to be sold," and I remembered, as I rang the bell, that this notice had been up for years. On avowing that I wanted a space, I was admitted by an elderly, somewhat dejected looking female, whose fine figure was not on scale with her surroundings. Perhaps my face said so, for her first remark was explanatory.
@@ -124,11 +124,11 @@ I really thought that I was safe this time, for could I not see the drawers with
 
 "不过，"我说，"这间客厅一定花了不少钱吧。"
 
-"全是她自己弄的，"我的新朋友答道，语气中满是不屑。
+"全是她自个儿倒腾的，"我的新朋友答道，语气中满是不屑。
 
 "可是这绿色的地板，染得这么漂亮——"
 
-"滚油，"她说，脸上掠过一丝诚实的羞愧，"再加一先令的油漆。"
+"滚油，"她说，脸上掠过一丝诚实的羞愧，"外加一先令买来的漆。"
 
 "那些地毯——"
 
@@ -216,7 +216,7 @@ I would have turned away from it, had not an inscription on the picture drawn me
 
 "危险的女人，"我打了个寒战说道，随即开始打量壁炉架上方的一幅画。那是一幅男人的肖像画，令我心生好感，因为它有画框。
 
-"她的一个朋友，"我的向导告诉我，"但我从没见过他。"
+"她的一个朋友，"我的向导告诉我，"可我压根儿没见过他。"
 
 我本想转身走开，但画上的一行题字吸引了我。那是女士的笔迹，上面写着："我们亲爱的无名者的想象肖像。"这是画我的吗？我无法告诉你，我突然变得多么感兴趣。
 
@@ -258,13 +258,13 @@ I looked at the maid, but her face was expressionless. "Put it back," I said, as
 
 多好、多贴心的姑娘啊，没让我头顶秃掉。
 
-"我见过她对着那幅画飞吻，"女仆说。
+"我亲眼瞧见她冲着那幅画飞吻呢，"女仆说。
 
 想想玛丽对着我飞吻！哦，多可爱的深情！
 
 呸！
 
-我正盯着那幅画，盘算着能在上面写句什么侮辱性的话，这时又听见了那个女人的声音。"我觉得她从很小的时候就认识他了，"她正说道，"因为这件东西是他送给她的。"
+我正盯着那幅画，盘算着能在上面写句什么侮辱性的话，这时又听见了那个女人的声音。"我寻思她打小娃那会儿就认得他了，"她正说道，"因为这玩意儿就是他送她的。"
 
 她跪在地上，从沙发底下拉出了那座玩具屋——它一直藏在那里。我立刻想到："我把那句侮辱的话塞进去好了。"但我没有这么做，我来告诉你为什么。因为这座迷人的小屋已被充满爱意的双手重新装饰过了——所有居民都穿上了新衣裳，家具上的油漆几乎还没干透。这座小小的玩具屋几乎已准备好再次投入使用了。
 

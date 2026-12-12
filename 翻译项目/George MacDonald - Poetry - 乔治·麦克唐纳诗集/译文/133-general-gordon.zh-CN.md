@@ -39,7 +39,7 @@ His one wing Death, his other, Heart’s-desire.
 
 I
 
-借失败而得胜！忠信的主（Lord）啊，
+借失败而得胜！忠信的主啊，
 当年你不肯从永恒白昼的故乡
 求遣十二营天使前来护卫，
 救你脱离那手执灯火的叛党之众，

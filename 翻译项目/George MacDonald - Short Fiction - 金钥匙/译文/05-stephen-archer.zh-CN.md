@@ -30,7 +30,7 @@ To Stephen Archer, for instance, when I saw him first, his chapel was the sole d
 
 ===Chinese===
 斯蒂芬·阿彻是一个不从国教聚会（dissenting congregation）的执事，在该教派里算年轻的了。那座小礼拜堂是这一带最古老的一座，丑陋得堪称登峰造极，却拥有一段为它挣得声望的历史，使常去做礼拜的人对它格外看重。历代曾登上其讲坛的牧师们的名字，仿佛在他们四壁间萦绕着一缕神圣的气息——这些名字在会堂之外无人知晓，可在那些以这会堂为整个世界的人眼里，却如星辰般闪耀。人们多半不晓得，这些小小的聚会所在世人的教育中究竟有多大的力量。单是作为一条宣泄口，让那些出身寒微、地位不高、倘若投到国教（the Establishment）大多数教会麾下便无用武之地的男男女女得以施展其精力，它们便已价值连城、无可估量。
-譬如对斯蒂芬·阿彻而言——我初见他时——他的那座小礼拜堂便是从凡俗世界通向无限唯一的门。他一踏入其中，那圣地所生的敬畏与肃静便实实在在地临罩在他的灵魂之上，仿佛他置身的是一座宏伟的大教堂，被哥特拱拱掌相托、凌空擎起。这位主（the Master）比世人所想的更为真切，正如布朗宁（Browning）在《圣诞前夜》（"Christmas Eve"）里所精辟道出的那样：祂的同在之力，就在两三个人奉祂之名聚集之处。正因斯蒂芬不是一个富于想象力的人，他才格外需要那地方说不清、道不明的潜移默化。
+譬如对斯蒂芬·阿彻而言——我初见他时——他的那座小礼拜堂便是从凡俗世界通向无限唯一的门。他一踏入其中，那圣地所生的敬畏与肃静便实实在在地临罩在他的灵魂之上，仿佛他置身的是一座宏伟的大教堂，被哥特式拱券相托、凌空擎起。这位主（the Master）比世人所想的更为真切，正如布朗宁（Browning）在《圣诞前夜》（"Christmas Eve"）里所精辟道出的那样：祂的同在之力，就在两三个人奉祂之名聚集之处。正因斯蒂芬不是一个富于想象力的人，他才格外需要那地方说不清、道不明的潜移默化。
 
 ===Original===
 He had been chief in establishing a small mission amongst the poor in the neighbourhood, with the working of which he occupied the greater part of his spare time. I will not venture to assert that his mind was pure from the ambition of gathering from these to swell the flock at the little chapel; nay, I will not even assert that there never arose a suggestion of the enemy that the pence of these rescued brands might alleviate the burden upon the heads and shoulders of the poorly prosperous caryatids of his church; but I do say that Stephen was an honest man in the main, ever ready to grow honester: and who can demand more?
@@ -72,7 +72,7 @@ The girl stared. “I don’t know about that,” she said. “What I want is to
 ===Chinese===
 他正走下一道窄得两人勉强才能交身而过的楼梯，恰好遇见那位年轻女子上楼来。他庆幸有这机会，便极有礼貌地侧身站定，说道：
 "今儿傍晚冒犯了您，我很是过意不去。我原不知那孩子是您弟弟。"
-"哦，先生！"她应道——在像她这般身份的人眼里，斯蒂芬·阿彻便是一位绅士了：人家岂不是有自己的铺子么？——"您也没把他打得多疼；只不过我太想把他就出来了。"
+"哦，先生！"她应道——在像她这般身份的人眼里，斯蒂芬·阿彻便是一位绅士了：人家岂不是有自己的铺子么？——"您也没把他打得多疼；只不过我太想把他救出来了。"
 "那自然，"斯蒂芬回道，"这才是那一件必不可少的事。"
 "是呵，先生，"她接道，"我费尽了力气，可男孩子总归是男孩子。"
 "您要知道，救人只有一条路。"斯蒂芬说着，跟着念了一句某种套话，这我便不复述了。
@@ -126,7 +126,7 @@ Stephen obeyed; and she, taking a key from her pocket, and unlocking a door on t
 *A place* was her heaven, a prison her hell. Stephen looked at her more attentively. No one who merely glanced at her could help seeing her eyes first, and no one who regarded them could help thinking her nice-looking at least, all in a shabby cotton dress and black shawl as she was. It was only the “penury and pine” that kept her from being beautiful. Her features were both regular and delicate, with an anxious mystery about the thin tremulous lips, and a beseeching look, like that of an animal, in her fine eyes, hazy with the trouble that haunted her mouth. Stephen had the good sense not to press the Sabbath question, and by degrees drew her story from her.
 
 ===Chinese===
-"您说的把他就*出来*，是什么意思？"
+"您说的把他*救*出来，是什么意思？"
 "自然是别让他进监狱呀。要是我能给他谋上个事做，我自己进济贫院（workus，即 workhouse 济贫院）倒也不在乎。"
 *一个事做*便是她的天堂，监狱便是她的地狱。斯蒂芬愈发留神地打量她。凡是瞥过她一眼的人，都免不了先看见她的眼睛；而凡是端详过那双眼睛的人，都不免觉得她至少算得上清秀——尽管她身上不过穿着一件寒碜的布裙、披着一条黑披肩。只因那"贫穷与消瘦"（penury and pine），才挡住了她成为一个美人。她五官既端正又秀气，那薄薄的、微微颤抖的唇上含着一种忧心忡忡的神秘，一双秀目里则带着一种像牲畜那般的恳求之色，蒙蒙地罩着盘踞她唇边的愁苦。斯蒂芬还算有见识，没有在安息日一事上深究下去，便渐渐地引她说出了自己的身世。
 
@@ -173,7 +173,9 @@ Sara returned to her seat, and her needle went almost as fast as her sewing-mach
 ===Chinese===
 "那么，"他带着几分迟疑重新开口——他这决心是几经周折才下的，那周折所生的雾气此刻仍萦绕在他身上——"只要他肯做一个诚实、用心的孩子，我就自己收下他。"
 "查理！查理！"萨拉喊道，全然顾不得这恩典是从何而来；她站起身，走到床边，一把将他搂住。
-"别这样，萨拉！"查理赌气说，"我才不要丫头们来挤我。放开我，听见没有。你管好补我的裤子，*我*自己会照顾*我自己*。"
+"别这样，萨拉！"查理赌气说。
+
+"我才不要丫头们来挤我。放开我，听见没有。你管好补我的裤子，*我*自己会照顾*我自己*。"
 "这小畜生！"斯蒂芬心想。
 萨拉回到座位上，她手里的针几乎跑得和缝纫机一般快。一抹红晕此时升起，驻在她苍白的脸颊上：斯蒂芬发觉自己正怔怔望着一种近乎变形的光景——从幽魂般的苍白回到了人间的血色。他的赞叹延及她那双灵巧纤细的手指，在那里盘桓不去，直到良心提醒他：他竟是在赞美别人犯安息日；他这才站起身来。可是，在他到教区其他人家走动的整段时间里，心思总是一再溜回那间凄清的屋子、那个不知感恩的男孩，以及那位尽心服侍的女子身上。不过临走前，他已与萨拉约好，让她次日把弟弟带到店里来。
 
@@ -219,7 +221,7 @@ The pastor was preaching upon the saying of St. Paul, that he could wish himsel
 
 ===Chinese===
 可阿彻的心情却不是他所预料的那样。他带她来，原是想叫她得益处；可讲道尚未终了，他倒情愿没带她来。这心情他抗拒了好一阵，最后却彻底地向它投降了；而他这般牵挂的对象，则始终只觉出那灯火通明的肃静，以及横在查理与纽盖特（Newgate，伦敦著名监狱）之间的那道新的屏障。关于斯蒂芬，真情是这样的：他心田里有一层硬土壳，是因年复一年地被犁到同样的深度、再不肯深一寸所致；就在这一夜，这层硬壳开始从里头被破开了，而促成这事的是一位年轻女子，她自己呢，整篇讲道里连凑得齐两个字的头绪都搭不起来。
-那牧师讲的是圣保罗（St. Paul）那句话——他说自己情愿为弟兄的缘故、被与基督隔绝。讲道的大半篇幅，是在力证保罗嘴上这话并不指其字面所含之意。因为这位讲道人的心里装满了所谓"拯救自己灵魂乃是头等大事"的念头，以至于使徒那份激昂的热情，在他看来简直不可理喻。身旁坐着那位女子，斯蒂芬头一回对他牧师的明智生出了怀疑。他也不能容忍，从自己口中传入萨拉耳中的头一条道理竟是这般。他这份善心，便已得到了何等壮丽的酬报；因为身边这位女子，虽无任何自觉的宗教信仰，于自己却是一部爱的律法——正是她的同在，把他带得与圣保罗那颗伟大的心灵如此相通，以至于从那一刻起，怀疑之福便在他心里开工，悄悄凿着那监狱的高墙。
+那牧师讲的是圣保罗（St. Paul）那句话——他说自己情愿为弟兄的缘故、被与基督隔绝。讲道的大半篇幅，是在力证保罗嘴上这话并不指其字面所含之意。因为这位讲道人的心里装满了所谓"拯救自己灵魂乃是头等大事"的念头，以至于使徒那份激昂的热情，在他看来简直不可理喻。身旁坐着那位女子，斯蒂芬头一回对他牧师的明智生出了怀疑。他也不能容忍，从牧师口中传入萨拉耳中的头一条道理竟是这般。他这份善心，便已得到了何等壮丽的酬报；因为身边这位女子，虽无任何自觉的宗教信仰，于自己却是一部爱的律法——正是她的同在，把他带得与圣保罗那颗伟大的心灵如此相通，以至于从那一刻起，怀疑之福便在他心里开工，悄悄凿着那监狱的高墙。
 
 ===Original===
 He walked home with Sara almost in silence, for he found it impossible to impress upon her those parts of the sermon with which he had no fault to find, lest she should retort upon that one point. The arrows which Sara escaped, however, could from her ignorance have struck her only with their feather end.

@@ -12,7 +12,8 @@ What could he do? He was committed—Cyril only knew how deeply. What might not 
 "Keep in monks? as well keep in rats! No; we must send off a counter-report, instantly."
 
 ===Chinese===
-那天傍晚，俄瑞斯忒斯（Orestes）的总督府里是一片可怖的景象。他那失望、狂怒与惊恐交加的煎熬，既如此可耻，又如此骇人，以致他的奴仆没有一个敢走近他；直到夜深，他那心腹秘书——那个迦勒底人（the Chaldean eunuch）太监——被激怒的天主教徒吓得没了法子，才斗胆闯进这虎穴，向他陈述必须立即行事的紧要。
+
+那天傍晚，俄瑞斯忒斯（Orestes）的总督府里是一片可怖的景象。他那失望、狂怒与惊恐交加的煎熬，既如此可耻，又如此骇人，以致他的奴仆没有一个敢走近他；直到夜深，他那心腹秘书——那个迦勒底太监——被激怒的大公教会信徒吓得没了法子，才斗胆闯进这虎穴，向他陈述必须立即行事的紧要。
 
 他能做什么呢？他已经陷进去了——只有区利罗（Cyril）知道陷得有多深。那位狡黠的宗主教可能已发现了多少秘密？他又可能假装发现了多少？他岂不能当场就向拜占庭朝廷递上一纸怎样的控告？
 
@@ -66,15 +67,16 @@ The secretary purred delighted approval, and scribbled away now with right good 
 "We, therefore, as civil magistrates, felt bound to confine ourselves to those means which were already allowed by law and custom to our jurisdiction; and accordingly made use of those largesses, spectacles, and public execution of rebels, which have unhappily appeared to his holiness the patriarch (too ready, perhaps, to find a cause of complaint against faithful adherents of the Byzantine See) to partake of the nature of those gladiatorial exhibitions, which are equally abhorrent to the spirit of the Catholic Church, and to the charity of the sainted emperors by whose pious edicts they have been long since abolished."
 
 ===Chinese===
+
 「我们自当竭尽所能，使亚历山大城的百姓心满意足；又按本分所当为，在此等危急之时，以一切合法之法，激发他们对凯撒宝座（管它上面坐的是谁）的忠忱。」
 
 「此等危急之时。……」
 
-「然我等既为忠信之天主教徒，即便在万分不得已之际，亦深恶乌撒（Uzzah）之罪，断不敢以平俗未圣别之手，擅触教会那已分别为圣之约柜，纵为保全其安亦所不欲。……」
+「然我等既为忠信之大公教会信徒，即便在万分不得已之际，亦深恶乌撒（Uzzah）之罪，断不敢以平俗未圣别之手，擅触教会那已分别为圣之约柜，纵为保全其安亦所不欲。……」
 
 「保全其安，阁下。……」
 
-「故此，我等身为世俗之官长，唯有自限于律法与惯例所已归于我等权限之内的种种手段；相应地，便用上了那些赏赐、那些表演、以及处决叛逆示众之于民等措施——这些措施，不幸地，在宗主教圣座看来（他老人家或许太乐于在拜占庭宗座忠信之附庸身上找出攻讦之由了），似乎带上了几分角斗表演的性质；而角斗一事实为天主教会之精神、亦为那几位曾以虔敬诏令将其久远废除之受封圣的皇帝之仁心，所同样深恶痛绝。」
+「故此，我等身为世俗之官长，唯有自限于律法与惯例所已归于我等权限之内的种种手段；相应地，便用上了那些赏赐、那些表演、以及处决叛逆示众之于民等措施——这些措施，不幸地，在宗主教圣座看来（他老人家或许太乐于在拜占庭宗座忠信之附庸身上找出攻讦之由了），似乎带上了几分角斗表演的性质；而角斗一事实为大公教会之精神、亦为那几位曾以虔敬诏令将其久远废除之受封圣的皇帝之仁心，所同样深恶痛绝。」
 
 ===Original===
 "Your Excellency is indeed great … but—pardon your slave's remark—my simplicity is of opinion that it may be asked why you did not inform the Augusta Pulcheria of Cyril's conspiracy?"

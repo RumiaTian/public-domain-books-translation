@@ -6,7 +6,8 @@ When the morning came, I began to doubt whether my wakefulness had not been part
 At breakfast there was no Lady Alice—nor at dinner. I grew uneasy, but what could I do? I soon learned that she was ill; and a weary fortnight passed before I saw her again. Mrs. Wilson told me that she had caught cold, and was confined to her room. So I was ill at ease, not from love alone, but from anxiety as well. Every night I crept up through the deserted house to the stair where she had vanished, and there sat in the darkness or groped and peered about for some sign. But I saw no light even, and did not know where her room was. It might be far beyond this extremity of my knowledge; for I discovered no indication of the proximity of the inhabited portion of the house. Mrs. Wilson said there was nothing serious the matter; but this did not satisfy me, for I imagined something mysterious in the way in which she spoke.
 
 ===Chinese===
-清晨到来时，我开始怀疑，我那彻夜未眠究竟是不是梦境的一部分，而我自以为经历的一切奇遇，是否全不过是一场梦。房间里没有留下任何女子来过的痕迹。——又怎么会有呢？——可是当我掀开盖在身上的那条格子呢毯（plaid），我的手却被一根极细的丝线缠住了；那丝线细到天光未亮之前我根本看不见它。我把它在手指上一圈又一圈地缠绕起来，便再也不怀疑了。
+
+清晨到来时，我开始怀疑，我那彻夜未眠究竟是不是梦境的一部分，而我自以为经历的一切奇遇，是否全不过是一场梦。房间里没有留下任何女子来过的痕迹。——又怎么会有呢？——可是当我掀开盖在身上的那条格子呢披肩，我的手却被一根极细的丝线缠住了；那丝线细到天光未亮之前我根本看不见它。我把它在手指上一圈又一圈地缠绕起来，便再也不怀疑了。
 
 早餐时不见爱丽丝小姐（Lady Alice）——晚餐时也不见。我渐渐不安起来，可我又能怎样呢？不久我便听说她病了；整整难熬的两个星期过去，我才重又见到她。威尔逊太太（Mrs. Wilson）告诉我，她着了凉，卧病房中不能出来。于是我心神不宁，不仅是因为爱情，更因为忧虑。每天夜里，我都穿过那座空寂无人的宅子，悄悄爬上她消失的那段楼梯，在黑暗中坐着，或是摸索着四下窥视，想寻出一点踪迹。可是我连一星灯光也看不见，更不知她的房间在哪里。那房间也许远在我所知的这一头之外；因为我察觉不到丝毫迹象，表明宅中有人居住的那一部分就在近旁。威尔逊太太说她没有什么大碍；但这并不能令我安心，因为我觉得她说话的语气里有某种神秘。
 

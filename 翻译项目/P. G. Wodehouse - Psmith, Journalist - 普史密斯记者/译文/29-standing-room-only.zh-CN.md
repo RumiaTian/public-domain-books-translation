@@ -193,13 +193,14 @@ Mr. Wilberfloss, eyeing Bat and the silent Otto with disgust, intervened.
 “Poisson yourself,” rejoined Bat, justly incensed. “Who’s de little guy wit de peeled breezer, Mr. Smith?”
 
 ===Chinese===
+
 「我向您保证，纯属意外。这牲口——」
 
 威尔伯弗洛斯先生嫌恶地扫了巴特和闷声不响的奥托一眼，插了进来。
 
 「这几位是什么人，史密斯先生？」他质问。
 
-「你才是那号人。」巴特义愤填膺地回敬。「那个帽子脱了皮的小个子又是谁，史密斯先生？」
+「你才是那号人。」巴特义愤填膺地回敬。「那个鼻子脱了皮的小个子又是谁，史密斯先生？」
 
 ===Original===
 Psmith waved his hands.

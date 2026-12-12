@@ -22,7 +22,7 @@ And this recollection of a personal wish, experienced upon several oceans, where
 I had been some time at sea before I became aware of the fact that hearing plays a perceptible part in gauging the force of the wind. It was at night. The ship was one of those iron wool-clippers that the Clyde had floated out in swarms upon the world during the seventh decade of the last century. It was a fine period in shipbuilding, and also, I might say, a period of over-masting. The spars rigged up on the narrow hulls were indeed tall then, and the ship of which I think, with her coloured-glass skylight ends bearing the motto, "Let Glasgow Flourish," was certainly one of the most heavily-sparred specimens. She was built for hard driving, and unquestionably she got all the driving she could stand.
 
 ===Chinese===
-我出海已有相当一段时日，才意识到听觉在估测风力时所起的显著作用。那是一个夜晚。那条船是克莱德河（the Clyde）在上世纪七十年代成群结队地漂向世界的铁质运羊毛快帆船（iron wool-clipper）之一。那是一个造船的黄金时代，同时也可以说是一个桅杆过剩的时代。架在狭窄船体上的桅桁确实高得惊人，而我此刻想起的那条船，其彩色玻璃天窗端部镌刻着格言"愿格拉斯哥繁荣"（Let Glasgow Flourish），无疑是桅杆最为繁密的标本之一。她是为苦干而生的，而她也确实吃尽了一切她能承受的苦干。
+我出海已有相当一段时日，才意识到听觉在估测风力时所起的显著作用。那是一个夜晚。那条船是克莱德河（the Clyde）在上世纪七十年代成群结队地漂向世界的铁质运羊毛快帆船（iron wool-clipper）之一。那是一个造船的黄金时代，同时也可以说是一个桅杆过剩的时代。架在狭窄船体上的桅桁确实高得惊人，而我此刻想起的那条船，其彩色玻璃天窗端部镌刻着格言“愿格拉斯哥繁荣”（Let Glasgow Flourish），无疑是桅杆最为繁密的标本之一。她是为苦干而生的，而她也确实吃尽了一切她能承受的苦干。
 
 ===Original===
 Our captain was a man famous for the quick passages he had been used to make in the old *Tweed*, a ship famous the world over for her speed. The *Tweed* had been a wooden vessel, and he brought the tradition of quick passages with him into the iron clipper. I was the junior in her, a third mate, keeping watch with the chief officer; and it was just during one of the night watches in a strong, freshening breeze that I overheard two men in a sheltered nook of the main deck exchanging these informing remarks. Said one:
@@ -34,7 +34,7 @@ Our captain was a man famous for the quick passages he had been used to make in 
 "Should think 'twas time some of them light sails were coming off her."
 
 ===Chinese===
-"我看是时候把那些轻帆收几面下来了。"
+“我看是时候把那些轻帆收几面下来了。”
 
 ===Original===
 And the other, an older man, uttered grumpily:
@@ -46,13 +46,13 @@ And the other, an older man, uttered grumpily:
 "No fear! not while the chief mate's on deck. He's that deaf he can't tell how much wind there is."
 
 ===Chinese===
-"想都别想！只要大副还在甲板上。他聋得根本不知道风有多大。"
+“想都别想！只要大副还在甲板上。他聋得根本不知道风有多大。”
 
 ===Original===
 And, indeed, poor P——, quite young, and a smart seaman, was very hard of hearing. At the same time, he had the name of being the very devil of a fellow for carrying on sail on a ship. He was wonderfully clever at concealing his deafness, and, as to carrying on heavily, though he was a fearless man, I don't think that he ever meant to take undue risks. I can never forget his naive sort of astonishment when remonstrated with for what appeared a most daredevil performance. The only person, of course, that could remonstrate with telling effect was our captain, himself a man of daredevil tradition; and really, for me, who knew under whom I was serving, those were impressive scenes. Captain S—— had a great name for sailor-like qualities—the sort of name that compelled my youthful admiration. To this day I preserve his memory, for, indeed, it was he in a sense who completed my training. It was often a stormy process, but let that pass. I am sure he meant well, and I am certain that never, not even at the time, could I bear him malice for his extraordinary gift of incisive criticism. And to hear *him* make a fuss about too much sail on the ship seemed one of those incredible experiences that take place only in one's dreams.
 
 ===Chinese===
-确实，可怜的P先生（Mr. P——）年纪虽轻，却是个出色的水手，只是耳朵很背。与此同时，他又以猛撑帆的"亡命徒"名声著称。他隐藏耳聋的本事令人叹服，而关于猛撑帆——虽然他确实是个无所畏惧的人——我倒不认为他有意冒不必要的风险。我永远忘不了他那种天真的惊愕：有人对他那看似玩命的行径提出抗议时，他竟一脸莫名其妙。当然，唯一能有效劝阻他的人便是我们的船长（Captain S——）——他自己也是一个有着亡命徒传统的人；而对我来说，知道自己在谁手下当差，那些场面实在令人刻骨铭心。S船长以水手本色著称——那是一种令我年轻时肃然起敬的名声。时至今日我仍铭记着他，因为在某种意义上，正是他完成了我的训练。那常常是一个暴风骤雨般的过程，但暂且不提。我相信他本意是好的，我也确信，即便在当时，我也从未因他那令人叹服的犀利批评天赋而对他怀恨在心。而听到*他*因为船上帆挂得太多而大动肝火，简直就像是只在梦中才会发生的不可思议的经历。
+确实，可怜的P先生（Mr. P——）年纪虽轻，却是个出色的水手，只是耳朵很背。与此同时，他又以猛撑帆的“亡命徒”名声著称。他隐藏耳聋的本事令人叹服，而关于猛撑帆——虽然他确实是个无所畏惧的人——我倒不认为他有意冒不必要的风险。我永远忘不了他那种天真的惊愕：有人对他那看似玩命的行径提出抗议时，他竟一脸莫名其妙。当然，唯一能有效劝阻他的人便是我们的船长（Captain S——）——他自己也是一个有着亡命徒传统的人；而对我来说，知道自己在谁手下当差，那些场面实在令人刻骨铭心。S船长以水手本色著称——那是一种令我年轻时肃然起敬的名声。时至今日我仍铭记着他，因为在某种意义上，正是他完成了我的训练。那常常是一个暴风骤雨般的过程，但暂且不提。我相信他本意是好的，我也确信，即便在当时，我也从未因他那令人叹服的犀利批评天赋而对他怀恨在心。而听到*他*因为船上帆挂得太多而大动肝火，简直就像是只在梦中才会发生的不可思议的经历。
 
 ===Original===
 It generally happened in this way: Night clouds racing overhead, wind howling, royals set, and the ship rushing on in the dark, an immense white sheet of foam level with the lee rail. Mr. P——, in charge of the deck, hooked on to the windward mizzen rigging in a state of perfect serenity; myself, the third mate, also hooked on somewhere to windward of the slanting poop, in a state of the utmost preparedness to jump at the very first hint of some sort of order, but otherwise in a perfectly acquiescent state of mind. Suddenly, out of the companion would appear a tall, dark figure, bareheaded, with a short white beard of a perpendicular cut, very visible in the dark—Captain S——, disturbed in his reading down below by the frightful bounding and lurching of the ship. Leaning very much against the precipitous incline of the deck, he would take a turn or two, perfectly silent, hang on by the compass for a while, take another couple of turns, and suddenly burst out:
@@ -64,7 +64,7 @@ It generally happened in this way: Night clouds racing overhead, wind howling, r
 "What are you trying to do with the ship?"
 
 ===Chinese===
-"你到底想把这条船怎么样？"
+“你到底想把这条船怎么样？”
 
 ===Original===
 And Mr. P——, who was not good at catching what was shouted in the wind, would say interrogatively:
@@ -76,7 +76,7 @@ P大副——他不擅长在风中听清喊话——会试探性地问：
 "Yes, sir?"
 
 ===Chinese===
-"什么事，先生？"
+“什么事，先生？”
 
 ===Original===
 Then in the increasing gale of the sea there would be a little private ship's storm going on in which you could detect strong language, pronounced in a tone of passion and exculpatory protestations uttered with every possible inflection of injured innocence.
@@ -88,7 +88,7 @@ Then in the increasing gale of the sea there would be a little private ship's st
 "By Heavens, Mr. P-! I used to carry on sail in my time, but—"
 
 ===Chinese===
-"天哪，P先生！我当年也是猛撑帆的主儿，可——"
+“天哪，P先生！我当年也是猛撑帆的主儿，可——”
 
 ===Original===
 And the rest would be lost to me in a stormy gust of wind.
@@ -106,7 +106,7 @@ Then, in a lull, P——'s protesting innocence would become audible:
 "She seems to stand it very well."
 
 ===Chinese===
-"她似乎扛得很好。"
+“她似乎扛得很好。”
 
 ===Original===
 And then another burst of an indignant voice:
@@ -118,7 +118,7 @@ And then another burst of an indignant voice:
 "Any fool can carry sail on a ship—"
 
 ===Chinese===
-"随便哪个傻瓜都能往船上挂帆——"
+“随便哪个傻瓜都能往船上挂帆——”
 
 ===Original===
 And so on and so on, the ship meanwhile rushing on her way with a heavier list, a noisier splutter, a more threatening hiss of the white, almost blinding, sheet of foam to leeward. For the best of it was that Captain S—— seemed constitutionally incapable of giving his officers a definite order to shorten sail; and so that extraordinarily vague row would go on till at last it dawned upon them both, in some particularly alarming gust, that it was time to do something. There is nothing like the fearful inclination of your tall spars overloaded with canvas to bring a deaf man and an angry one to their senses.

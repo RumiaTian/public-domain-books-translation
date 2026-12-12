@@ -197,9 +197,10 @@ She leant back in the chair with her hands clasped behind her head and looked at
 “You were once a gentleman, uncle,” she said in that direct way of hers and Colonel Westhanger flushed and frowned.
 
 ===Chinese===
+
 “‘让逝去的往事去埋葬死者吧。’”上校引了一句，“新计划进展如何？”
 
-“比你想的先进得多。还有一两条路要铺平，一两个前哨要强攻，几道铁丝网要剪开。”
+“进展得比你想的远得多。还有一两条路要铺平，一两个前哨要强攻，几道铁丝网要剪开。”
 
 “天哪！”上校赞叹道，“你本该去当兵的，凯特。”
 
@@ -421,6 +422,7 @@ He deftly unrolled and rolled a Spanish cigarette, licked its edges and fumbled 
 “There is no end to her energy,” he went on; “sometimes I think she is dangerous and then when I come to consider all things it is impossible to say that she can be. After all, hers is only the plan. The responsibility for the bungling is with us﻿—the plan is so perfect that you can hardly pick a hole in it. She works out to the last minute detail the chronology of a coup, she dresses it, rehearses it. She never fails. Yes, it was Rahboulla,” he agreed, “and I was wrong to kick. What was it she called me, a ‘centre forward’ and a ‘dago,’ ” he laughed softly.
 
 ===Chinese===
+
 西班牙人在姑娘空出来的座位上坐下。
 
 “我知道您在想什么。”他点点头，“几年前她还是个乖乖听话的孩子，吸收着我们的行规——今天她已经是说一不二的主宰了。”
@@ -429,7 +431,7 @@ He deftly unrolled and rolled a Spanish cigarette, licked its edges and fumbled 
 
 “咱们这位凯特，满脑袋都是头脑。”他赞叹道，“可她的心嘛——呸！”他喷出一口烟，给这个词加重分量。
 
-“她的精力没有个完。”他接着说，“有时我觉得她危险，可等我把方方面面一想，又没法说她能危险到哪儿去。说到底，计划只是她出的。办砸了，板子打在我们身上——那计划完美得你几乎挑不出一根刺。她把一桩大案的日程推演到分秒不差，给它装扮排练。她从不失手。是的，是拉布利亚的错，”他承认，“我发牢骚发得不对。她管我来着——‘中锋’，还有‘西班牙佬’。”他轻轻笑了。
+“她的精力没有个完。”他接着说，“有时我觉得她危险，可等我把方方面面一想，又没法说她能危险到哪儿去。说到底，计划只是她出的。办砸了，板子打在我们身上——那计划完美得你几乎挑不出一根刺。她把一桩大案的日程推演到分秒不差，给它装扮排练。她从不失手。是的，是拉布利亚的错，”他承认，“我发牢骚发得不对。她管我叫什么来着——‘中锋’，还有‘西班牙佬’。”他轻轻笑了。
 
 ===Original===
 “She is very young,” said the Colonel apologetically, “and a little impetuous of speech﻿—she talks too much, I think.”

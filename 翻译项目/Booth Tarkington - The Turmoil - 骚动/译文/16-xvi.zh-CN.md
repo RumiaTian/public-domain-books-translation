@@ -8,11 +8,12 @@ But when she asked him what it meant, on their homeward way, he was silent. They
 “Yes,” he said. “It seems odd, doesn’t it, that people downtown are hurrying to trains and hanging to straps in trolley-cars, weltering every way to get home and feed and sleep so they can get downtown tomorrow. And yet there isn’t anything down there worth getting to. They’re like servants drudging to keep the house going, and believing the drudgery itself is the great thing. They make so much noise and fuss and dirt they forget that the house was meant to live in. The housework has to be done, but the people who do it have been so overpaid that they’re confused and worship the housework. They’re overpaid, and yet, poor things! they haven’t anything that a chicken can’t have. Of course, when the world gets to paying its wages sensibly that will be different.”
 
 ===Chinese===
+
 可是在归途上，当她问他那是什么意思时，他沉默了。两人已经从教堂走出几步远，一路无话，缓缓地走着。
 
-“我来告诉你它对我是什么意思，”她说，因为他没有立刻作声。“几乎凡是亨德尔（Handel）的乐曲，对我总有一层意思高过其余一切：勇气！就是这么回事。它使哭哭啼啼的怯懦显得那么微不足道——它使我们这忙忙乱乱的小小人生里的*大多数*事情，都显得微不足道。”
+“我来告诉你它对我是什么意思，”她说，因为他没有立刻作声。“几乎凡是亨德尔的乐曲，对我总有一层意思高过其余一切：勇气！就是这么回事。它使哭哭啼啼的怯懦显得那么微不足道——它使我们这忙忙乱乱的小小人生里的*大多数*事情，都显得微不足道。”
 
-“是啊，”他说。“说来也怪，是不是？市中心的人赶着去搭火车，在电车车里吊着带子，千般翻腾地往家赶，好吃饱睡足，好明天再到市中心去。可那边其实并没有什么值得赶去的东西。他们像一伙仆役，操劳苦役好叫这座宅子维持下去，还相信苦役本身就是头等大事。他们闹出的响动、忙乱和肮脏太多，倒忘了这宅子本来是住人的。家务总得有人做，可做家务的人得的报酬太过了，过到晕头转向，竟崇拜起家务来。报酬是过多了，可是，可怜的人哪！他们有的一切，一只鸡也照样能有。当然喽，等这世上发工钱发得合乎情理了，情形就不一样了。”
+“是啊，”他说。“说来也怪，是不是？市中心的人赶着去搭火车，在电车里吊着拉手，千般翻腾地往家赶，好吃饱睡足，好明天再到市中心去。可那边其实并没有什么值得赶去的东西。他们像一伙仆役，操劳苦役好叫这座宅子维持下去，还相信苦役本身就是头等大事。他们闹出的响动、忙乱和肮脏太多，倒忘了这宅子本来是住人的。家务总得有人做，可做家务的人得的报酬太过了，过到晕头转向，竟崇拜起家务来。报酬是过多了，可是，可怜的人哪！他们有的一切，一只鸡也照样能有。当然喽，等这世上发工钱发得合乎情理了，情形就不一样了。”
 
 ===Original===
 “Do you mean ‘communism’?” she asked, and she made their slow pace a little slower﻿—they had only three blocks to go.
@@ -78,11 +79,12 @@ Mary laughed. “I? I strum! Piano. A little Chopin﻿—Grieg﻿—Chaminade. Y
 Bibbs drew a deep breath. “I’m frightened again,” he said, in an unsteady voice. “I’m afraid you’ll think I’m pushing, but﻿—” He paused, and the words sank to a murmur.
 
 ===Chinese===
+
 “厚道？怎么说？”
 
 “你当我是个孤零零的流浪汉——还是个病人——”
 
-“不是，”她斩钉截铁地说。“我只是想，你也许愿意听听克拉夫特医生（Dr. Kraft）弹琴。你也确实愿意来着。”
+“不是，”她斩钉截铁地说。“我只是想，你也许愿意听听克拉夫特博士弹琴。你也确实愿意来着。”
 
 “说来奇怪；有时候我觉得，弹琴的倒是你。”
 

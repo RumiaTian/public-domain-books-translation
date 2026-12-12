@@ -52,7 +52,7 @@
 “He was brought to me in January, 1902, and I saw at once that any attempt to instil education into this unpromising receptacle was foredoomed to failure. I had many consultations with Mr. Havelock and Dr. Stalletti, who was also in bad odour with the authorities, and it was at one of these conferences that Dr. Stalletti put forward his theory﻿—namely, that supposing he had a child in his care of sufficiently tender age, he could destroy its identity, not by any act of cruelty, but by suggestion or by some kind of hypnotism. Dr. Stalletti’s theory was that, if the vital forces are inhibited in one direction, they will find abnormal expression in another, and it was his desire to create what he called the perfect man, strong, obedient, having no will of his own, but subservient to the will of another. To this conclusion, he said, the biologists of the world were tending, and just as the bee delegated its reproductive functions to one queen bee, so the time would come when the world would be populated by unthinking workers, dominated by a number of select brains, reared and cultured for the purpose of exercising that authority. He promised that he would destroy the identity of the young Lord Selford so that, to all intents and purposes, he would cease to exist as a human unit, without actually endangering the life and safety of the conspirators, as would be the case if the child were made away with.
 
 ===Chinese===
-“1902年1月，孩子被送到我这里。我一眼便看出，想往这件毫无指望的容器里灌输教育，注定是徒劳。我同哈夫洛克先生和斯塔莱蒂医生磋商过许多次——后者在官府那边同样名声不佳——正是在其中一次会议上，斯塔莱蒂医生亮出了他的理论：假使有一个年纪足够幼小的孩子归他调教，他能够摧毁这孩子的自我人格，不用任何残暴的手段，只凭暗示或某种催眠之术。斯塔莱蒂医生的理论是：生命的活力若在一个方向上受到抑制，便会在另一个方向上寻得异常的发泄；他的抱负，是造出他所谓的「完人」——强壮、驯顺、没有自己的意志，唯他人之命是从。他说，世界的生物学家们正趋向这一结论；正如蜜蜂把生殖的职能托付给唯一的蜂后，总有一天，世界将由不假思索的劳动者充盈，受若干为行使此种统治权而培养陶冶出来的杰出头脑支配。他保证，他能够摧毁小塞尔福德勋爵的自我人格，使他无论从哪方面看都不再作为一个人的个体存在，却又不像把孩子干掉那样，真正危及同谋者们的性命与安全。
+“1902年1月，孩子被送到我这里。我一眼便看出，想往这件毫无指望的容器里灌输教育，注定是徒劳。我同哈夫洛克先生和斯塔莱蒂医生磋商过许多次——后者在官府那边同样名声不佳——正是在其中一次会议上，斯塔莱蒂医生亮出了他的理论：假使有一个年纪足够幼小的孩子归他调教，他能够摧毁这孩子的自我人格，不用任何残暴的手段，只凭暗示或某种催眠之术。斯塔莱蒂医生的理论是：生命的活力若在一个方向上受到抑制，便会在另一个方向上寻得异常的发泄；他的抱负，是造出他所谓的‘完人’——强壮、驯顺、没有自己的意志，唯他人之命是从。他说，世界的生物学家们正趋向这一结论；正如蜜蜂把生殖的职能托付给唯一的蜂后，总有一天，世界将由不假思索的劳动者充盈，受若干为行使此种统治权而培养陶冶出来的杰出头脑支配。他保证，他能够摧毁小塞尔福德勋爵的自我人格，使他无论从哪方面看都不再作为一个人的个体存在，却又不像把孩子干掉那样，真正危及同谋者们的性命与安全。
 
 ===Original===
 “I confess I was in favour of this scheme, but Mr. Havelock was for a long time opposed, because, as he told us, he was not satisfied that the experiment would be a success. Dr. Stalletti undertook, if he had a suitable subject, to prove it within three months; and after we had discussed the matter, Mrs. Cawler said she would put at the doctor’s disposal one of her two nephews. Mrs. Cawler herself was childless, but she had the care of two children which had been put in her charge by her dead brother, who had also left a small sum for their maintenance. The child was transferred to Gallows Hill Cottage, and at the end of three months, though I did not see the result of the experiment, Mr. Havelock told me that it had been successful and he had agreed to Selford leaving my care.
@@ -82,13 +82,13 @@
 “At the moment of writing, Lord Selford is ‘under tuition’ at Gallows Hill, and from my own observation it seems that, both in the case of Mrs. Cawler’s nephew and in that of Lord Selford, the experiment has been highly successful. Already these boys come and go at the doctor’s wish, make no complaint, and can endure even the rigours of a severe winter with the lightest clothes without any apparent discomfort. Since this first line was written, I have married Mrs. Cawler, such an arrangement commending itself to Havelock and Stalletti﻿ ﻿…’
 
 ===Chinese===
-“执笔之际，塞尔福德勋爵正在绞架山「受课」。依我亲眼观察，无论考勒太太的侄儿还是塞尔福德勋爵，实验都可谓大获成功。这两个孩子如今全凭医生的意旨招之即来、挥之即去，毫无怨言，甚至隆冬腊月身着最单薄的衣衫，也能安然挨过，不见半点苦楚。自写下这头一行字以来，我已娶了考勒太太为妻——这层安排正合哈夫洛克与斯塔莱蒂的心意……”
+“执笔之际，塞尔福德勋爵正在绞架山‘受课’。依我亲眼观察，无论考勒太太的侄儿还是塞尔福德勋爵，实验都可谓大获成功。这两个孩子如今全凭医生的意旨招之即来、挥之即去，毫无怨言，甚至隆冬腊月身着最单薄的衣衫，也能安然挨过，不见半点苦楚。自写下这头一行字以来，我已娶了考勒太太为妻——这层安排正合哈夫洛克与斯塔莱蒂的心意……”
 
 ===Original===
 (The next few words were half obliterated by a savage black line that had been drawn through them, but Dick managed to decipher: ‘… although I had other plans for my future, I agreed.’)
 
 ===Chinese===
-（接下来的几个字被一道狠狠划下的黑线涂抹了大半，但迪克还是辨认了出来：「……尽管我对自己的前程另有打算，我还是同意了。」）
+（接下来的几个字被一道狠狠划下的黑线涂抹了大半，但迪克还是辨认了出来：“……尽管我对自己的前程另有打算，我还是同意了。”）
 
 ===Original===
 “It is extremely unlikely that our scheme will ever be detected. The Selfords are without relatives, the nearest heir to the property being a distant cousin; but he is a rich man and is unlikely to inquire too closely into the whereabouts of his lordship. Mr. Havelock intends when the boy reaches a maturer age, to announce that he has gone abroad on an extensive tour.

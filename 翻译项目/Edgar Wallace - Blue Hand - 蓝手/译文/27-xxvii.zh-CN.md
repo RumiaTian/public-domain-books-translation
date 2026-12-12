@@ -356,7 +356,7 @@ He went out and returned again in a few minutes with Eunice.
 
 「好惊人的锲而不舍！」迪格比低声说。「没准儿我能把她找出来。」
 
-他出去了一趟，几分钟后带着尤妮丝回来了。
+他出去了一趟，几分钟后带着尤妮斯回来了。
 
 ===Original===
 “The maid was quite misinformed,” he said urbanely. “Miss Weldon had not gone out.”

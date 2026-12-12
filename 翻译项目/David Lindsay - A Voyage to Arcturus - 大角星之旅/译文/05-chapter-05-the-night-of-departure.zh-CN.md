@@ -423,7 +423,8 @@ Maskull beheld with awe the torpedo of crystal that was to convey them through t
 ===Original===
 Krag flashed the light on to the door of the car, to enable them to enter. Before doing so, Maskull gazed sternly once again at the gigantic, far-distant star, which was to be their sun from now onward. He frowned, shivered slightly, and got in beside Nightspore. Krag clambered past them onto his pilot’s seat. He threw the flashlight through the open door, which was then carefully closed, fastened, and screwed up.
 ===Chinese===
-克拉格把电筒的光打在舱门上，好让他们进去。进舱之前，马斯库尔又凛然凝望了一眼那颗巨大而遥远的星——从今往后，它将是他们的太阳。他皱起眉头，微微一颤，钻进去在夜孢子身边坐下。克拉格从他们身边爬过去，坐上他领航员的座位。他把电筒从敞开的门里扔了进去，那扇门随即被小心地关上、扣牢、拧紧。
+
+克拉格把电筒的光打在舱门上，好让他们进去。进舱之前，马斯库尔又凛然凝望了一眼那颗巨大而遥远的星——从今往后，它将是他们的太阳。他皱起眉头，微微一颤，钻进去在夜孢子身边坐下。克拉格从他们身边爬过去，坐上他领航员的座位。他把电筒顺着敞开的门扔了出去，那扇门随即被小心地关上、扣牢、拧紧。
 
 ===Original===
 He pulled the starting lever. The torpedo glided gently from its platform, and passed rather slowly away from the tower, seaward. Its speed increased sensibly, though not excessively, until the approximate limits of the Earth’s atmosphere were reached. Krag then released the speed valve, and the car sped on its way with a velocity more nearly approaching that of thought than of light.

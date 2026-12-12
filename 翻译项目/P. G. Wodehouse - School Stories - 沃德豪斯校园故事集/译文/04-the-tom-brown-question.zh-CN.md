@@ -242,13 +242,12 @@ He leant forward impressively, and whispered. “Only the actual fight is the wo
 “But—”
 
 ===Chinese===
+
 「可是，」我说，「与斯洛格·威廉姆斯那场打斗，您又作何解释？」
 
 「会长临到末了略发了一点善心，允准休斯先生插进一章他本人手笔，条件是那一章须由协会来收尾。协会也确实收了尾。明白了吗？」
 
 「可是——」
-
----
 
 ===Original===
 “Ticket.”

@@ -52,7 +52,8 @@ I now know that I must have slept for near fifty minutes before I was awakened b
 “Partners?” said the other. He laughed lightly. “Let me refresh your memory. For five years I led you, Ellis﻿—you and the other four. I gave you two-thirds of every cent we took. Then, one day, you struck. You demanded five-sixths. When I refused, you swore you’d work on your own﻿—with what result we know.” He laughed again. “So much for partnership. Add, then, two points,” he continued: “first﻿—that I had the secret before ever I saw your face, and, second﻿—that at your trial *you tried to save yourself by letting me in*.”
 
 ===Chinese===
-如今我知道，我必定睡了将近五十分钟，才叫两个月人的说话声吵醒；他们就在离我很近的地方。他们说英语；从其中一人的言语和腔调听来，他分明是怒气再也约束不住了。
+
+如今我知道，我必定睡了将近五十分钟，才叫两个人的说话声吵醒；他们就在离我很近的地方。他们说英语；从其中一人的言语和腔调听来，他分明是怒气再也约束不住了。
 
 「*你*，见鬼，」他喊道；我想，正是他往这个代词上一处处灌注的怨毒与仇意，把我惊得彻底醒了。「*你*。你又是*谁*？*你*来挑，是吧？那我们呢？我干了七年——七年，从我这条命里挖走的七年。还有那几位——」
 
@@ -70,11 +71,12 @@ I cannot describe the contempt with which these last words were uttered, and Ell
 I had at first been astonished that I could hear so perfectly, for I was sure that the speakers were upon the opposite side of the bank. Then I perceived that I had my ear to a drain which must give directly into the wood beyond, and that, if I was minded to listen, I was ideally placed. But I could, of course, see nothing, and to hear, yet not see, these two fellows was more than I could endure. I therefore rose from my gully and made my way by inches to the grass which was growing long upon the top of the bank. Into this I passed, like a snake, with the utmost caution, for I could now hear the voices almost as loud as before, and in a moment I was looking down upon two men, who were standing in a miniature glade, with the wood thick about them, and the bank upon which I was lying blocking the hither end.
 
 ===Chinese===
+
 这末一句出口时含着怎样的轻蔑，我无法形容；埃利斯分明被刺痛了，因为他喷出一连串抗议，声辩那不是他干的，是报馆把事情登错了。
 
 「我当时就在法庭上，」另一个说，又笑了。随后我听见他打了个哈欠。「所以你瞧，」他接着说，「我不肯抓住这个机会，让你白享一份由我破费的家财，你总不至于诧异吧。」
 
-起初我惊异自己竟能听得这样真切，因为我断定说话的人就在土坎的那一面。随后我看明白了：原来我一只耳朵正贴着一个涵洞，涵洞必定直通后面那片树林；我若存心偷听，天底下再没有比这更称心的位置了。可我自然什么也看不见；这两个家伙，听得见却看不见，叫我实在熬不住。于是我爬出自己那条沟，一寸一寸挪向坎顶上长长了的野草。我像一条蛇，万分小心地钻了进去，因为说话声如今听起来几乎同先前一样响；转眼之间，我已俯瞰着两个月人了：他们立在一小块林间空地上，四围树林密密的，而我方才躺卧的那道土坎，正挡住空地的这一头。
+起初我惊异自己竟能听得这样真切，因为我断定说话的人就在土坎的那一面。随后我看明白了：原来我一只耳朵正贴着一个涵洞，涵洞必定直通后面那片树林；我若存心偷听，天底下再没有比这更称心的位置了。可我自然什么也看不见；这两个家伙，听得见却看不见，叫我实在熬不住。于是我爬出自己那条沟，一寸一寸挪向坎顶上长长了的野草。我像一条蛇，万分小心地钻了进去，因为说话声如今听起来几乎同先前一样响；转眼之间，我已俯瞰着两个人了：他们立在一小块林间空地上，四围树林密密的，而我方才躺卧的那道土坎，正挡住空地的这一头。
 
 ===Original===
 The one was dressed in old tweeds, that had been well cut: he was a slight, handsome man, and wore a fair, close-cut beard: his eyes were grey and steady: he looked a gentleman. His arms were folded, and he was leaning against a tree, lazily regarding the other as though he were unclean.
@@ -192,7 +194,8 @@ He smiled again.
 “I will.”
 
 ===Chinese===
-「他想要你的秘密，」我说。「你管它叫瓦根斯堡的财宝。可你并不觉得这有什么了不得。」
+
+「他想要你的秘密，」我说。「你管它叫瓦根斯堡的财宝。可你没看出其中的利害。」
 
 他又笑了。
 
@@ -260,9 +263,8 @@ Indeed more than once I came within an ace of dropping it overboard.
 It was in my mind to say that I had found the dog collarless on the highway, and that was the tale I told at Newhaven as carelessly as I could. But, while I told it, I sweated, and the collar in my pocket felt like a packing-case.
 
 ===Chinese===
-我心里打定的话是：狗是我在公路上拾的，拾来时项圈也没有；到了纽黑文（Newhaven），我便把这番话装出满不在乎的样子说了。只是说的时候，我汗出如浆，口袋里那只项圈沉得像一只货箱。
 
----
+我心里打定的话是：狗是我在公路上拾的，拾来时项圈也没有；到了纽黑文（Newhaven），我便把这番话装出满不在乎的样子说了。只是说的时候，我汗出如浆，口袋里那只项圈沉得像一只货箱。
 
 ===Original===
 It was late when I reached London, for there was no one at Newhaven who was licensed to receive the dog, and, though I might have left her in her hutch to await the coming of the carrier for whom I had sent, I had not the heart to do so. I have never seen a dumb animal, that was not bodily sick, in such evident distress. She would neither eat nor lie down, but sat for the most part with her head drooped, staring upon the ground. If ever I made to leave her, she would look at me so miserably that I spent the whole of the morning seated on a box by her side, and, when at length the carrier took her in charge, I could not meet her gaze, but, muttering some words of comfort, patted her hanging head and hurried away.
@@ -408,13 +410,12 @@ To him I said nothing, except that I had an engagement that night for both of us
 Looking back, it seems more than strange to me that upon such a little matter as a couple of similar overcoats, hung up upon neighbouring pegs, should have depended life and death and fortune. But so it fell out. For Jonathan Mansel was, I think, the only man in the world who could have captained our enterprise and brought it through such vicissitudes to a triumphant end.
 
 ===Chinese===
+
 我们随即分手，我便去赴同乔治的晚饭。
 
 对他我一个字没提，只说那晚有个约，须我们两个都去。他把我盯得相当紧，却什么也没问；十点差一刻，我们动身往克利夫兰街去了。
 
 如今回想，像两件相似的大衣挂在相邻的衣帽钩上这样一桩小事，竟系着生死、系着一生的财运——这在我看来真是奇上加奇。可事情就这样发生了。因为乔纳森·曼塞尔（Jonathan Mansel），我想，是普天之下唯一能把我们这番事业带在手上、历尽万般变故而终成大功的人。
-
----
 
 ===Original===
 Mansel and George Hanbury listened to my tale without a word.
@@ -474,11 +475,12 @@ Mansel read it aloud, while Hanbury and I peered, one over either arm.
 > “June, 1910.”
 
 ===Chinese===
+
 > 「我的曾祖父挖过瓦根斯堡那口大井。他和他的兄弟，是同他们的父亲一道挖的，三个人在17——年的大旱里合力干成。井深九十英尺。第一道泉在三十英尺深处涌出，所以寻常总有六十英尺的水。这一带没有第二口井比得上它。若不是那场大旱，他们决不能挖得这样深。井里的活计，全是我曾祖父和他兄弟、他们的父亲三个人做的。石匠照吩咐把石头凿好，把石头连同木料、灰浆运上井口；下井的却只有父亲和他的两个儿子。这是奉了伯爵的令。干这活的时候，他们吃睡都在堡里。井里通出一条竖井。竖井在井深约八十英尺处岔出去，斜着往上，通进一间石室。石室恰在第一道泉的水位之上。竖井的事，除了我曾祖父、他的父亲、他的兄弟和伯爵，谁也不知道。竖井开凿极难。伯爵名声很坏，人人怕他。他要下到井里去察看活计。活计没完，雨先来了；伯爵急得发狂，生怕水进来之前干不完。到了末了，他们日夜赶工。这是因为伯爵不许别人下井。竖井和石室完工之后，一天夜里，趁着旁人都在熟睡，他们四个下了井。伯爵带着两只皮袋。皮袋很沉。他们把它们顺着竖井搬上搬下，弄进了石室。那时大雨滂沱，水已经涨到竖井口，第二天便漫过了。井的砌石是那三个人完工的，只是伯爵如今许他们雇人帮着压水了。他们在堡里住的末一夜，伯爵亲手杀了三个中的两个。我曾祖父逃脱了；虽然搜捕了很久，却始终没有寻见。他逃进意大利，两年之后回来，那时伯爵已经死了。他一心想下井去取出那些皮袋，可再没有一场大旱厉害得能把井淘空。他临终把这事告诉了我祖父；祖父告诉了我父亲；父亲又告诉了我。竖井朝哪边去，我不知道。竖井里有石阶。伯爵决不能已经起出了那些皮袋，因为大旱之后接连着三个多雨的年头，泉水本来又旺，他若不雇一大批人手，决不能把井掏干。我没有娶亲，这件事我从未告诉过任何人。
 > **附记。** 这位伯爵显然就是恶名昭著的红发阿克塞尔（Axel the Red），说到底不过是个寻常的劫盗，据说积攒下一宗庞大的家财。1760 年瓦根斯堡焚毁，他葬身火窟。城堡收归王室，二十年后变卖，其后经过修缮。
 > 瓦根斯堡在克恩滕（Carinthia），距菲拉赫（Villach）二十九英里，距勒拉（Lerai）四英里。
 > 1904 年 9 月。
-> **附记。** W 于 1910 年上市。
+> **附记。** W.（瓦根斯堡）于 1910 年上市。
 > 未成。埃利斯知情。
 > 1910 年 6 月。」
 
@@ -602,6 +604,7 @@ Indeed I had made up my mind to seek him the moment I found anywhere a report of
 Nor was there at any time, so far as I saw. I never read the French papers, but I often doubt that the murder was reported at all. The venue was lonely; the victim was foreign and had probably few friends; and, if no great search was made, the body may well have escaped notice, until there was little for an unpractised eye to find irregular.
 
 ===Chinese===
+
 「还有一句，」我们立在他家门厅里时，他补上一句。「那只狗或是那只项圈，也许会把你们同这案子连起来。我想不会。可麻烦的风才起一丝，就径直来找我。」
 
 这样叮嘱原是不必的。曼塞尔已经成了我安身立命的柱石。
@@ -609,8 +612,6 @@ Nor was there at any time, so far as I saw. I never read the French papers, but 
 实话实说，我早已拿定主意，不管在哪里一见登出凶案的消息，立刻便去寻他。可我虽然天天忠实地翻检报纸，那桩案子却始终无人提及。
 
 据我所见，以后也始终没有。法国报纸我从不读，可我常常疑心，这桩凶案到底登没登过报。出事的地方僻远；死者又是外邦人，交游想必寥寥；倘若不曾大举搜寻，那尸首尽可以一直无人过问，直到外行的眼睛再也看不出什么不妥为止。
-
----
 
 ===Original===
 The next day I visited the dog and found her in good hands. The home to which she had been taken was a famous establishment, with special quarters for dogs in quarantine, and from the condition and spirits of the many dogs I saw it was plain that everything possible was done to lighten their confinement.

@@ -156,8 +156,6 @@ He closed the door on her, and turned to Mr. Pawle.
 他随手带上门，把她关在了门内，然后转向波尔先生。
 “劳驾，波尔，您那老牌鼻烟借我一撮！”他说。“嗯——哎呀呀！咱们经历的这是些什么样的时刻啊！维纳，亲爱的伙计，我知道您是位藏书家。为了——呃——消磨时光，把您的宝贝拿几件给我瞧瞧。”
 
----
-
 ===Original===
 
 Ten minutes, twenty minutes, thirty minutes, went by, while Viner showed some of his most treasured possessions in the way of print and binding to the two old lawyers. They were both past masters in the art of make-believe, and they contrived to show great interest in what was exhibited to them, but Viner knew very well that when Mr. Pawle was expatiating on the merits of an Elzevir or Mr. Carless on the beauties of a Grolier, they were really wondering what the two young people in the next room, so strangely thrown together, were saying to each other. And then, as he was about to unlock a cabinet, and bring out a collection of autograph letters, the door of the inner room was opened, and the two appeared on the threshold, one looking extremely confident, and the other full of blushes and surprise. And﻿—they were holding each other’s hands.
@@ -166,6 +164,6 @@ He drew the girl back into the room and closed the door, and the three men, once
 
 ===Chinese===
 
-十分钟过去了，二十分钟过去了，三十分钟过去了，维纳一路把自己在版本与装帧方面最珍爱的几件藏品捧给两位老律师过目。两位都是装模作样的老手，面对展现在眼前的藏品，居然也煞有介事地兴致盎然；可维纳心里透亮：波尔先生高谈阔论一部埃尔泽维尔（Elzevir）版本的妙处，或是卡利斯先生激赏一格罗里埃（Grolier）装帧的华美时，他们心里真正惦记的，是隔壁屋里那对如此离奇地被撮合到一处的年轻人，此刻正彼此说些什么。后来，他正要打开一座橱柜，取出一批名人手迹信札，里间的门开了，两人一同出现在门口——一个神情笃定极了，另一个满脸红晕和惊喜。而且——他们彼此手牵着手。
+十分钟过去了，二十分钟过去了，三十分钟过去了，维纳一路把自己在版本与装帧方面最珍爱的几件藏品捧给两位老律师过目。两位都是装模作样的老手，面对展现在眼前的藏品，居然也煞有介事地兴致盎然；可维纳心里透亮：波尔先生高谈阔论一部埃尔泽维尔（Elzevir）版本的妙处，或是卡利斯先生激赏一件格罗里埃（Grolier）装帧的华美时，他们心里真正惦记的，是隔壁屋里那对如此离奇地被撮合到一处的年轻人，此刻正彼此说些什么。后来，他正要打开一座橱柜，取出一批名人手迹信札，里间的门开了，两人一同出现在门口——一个神情笃定极了，另一个满脸红晕和惊喜。而且——他们彼此手牵着手。
 “诸位先生——我们的至交好友，”埃灵厄姆勋爵说，“我们理当立刻向你们交底。官司不必打了，卡利斯先生——也不会有什么为难，波尔先生。我坚决主张把——本不属于我的一切——让给我的堂妹、埃灵厄姆伯爵夫人。而且——绝非作为任何报偿，诸位！——她已答应给我一样东西，那在我心里，远比任何爵位、任何产业都贵重——你们可明白？现在，维纳先生若肯恕我失陪，我们俩还有几句话要说，说完就——”
 他把姑娘又领回屋里，关上了门。三个男人再度被撇在一处，郑重其事地彼此握了手，胸中涌起说不尽的欢喜与欣慰，长长地舒出气来。

@@ -235,8 +235,6 @@ I got on to my hands and knees to pick up the paper, of course. What I did not u
 ===Chinese===
 我自然是以双手双膝着地，去拾那份报纸的。我不明白的只是，那水是从哪儿来的。除此之外都相当清楚。像是有人发了病。不，他不是喝醉了；瞧他的牙齿。他们要瞧他的牙齿做什么？他是匹马吗？
 
----
-
 ===Original===
 It must have been I that was in the fit. There were a lot of men round me, the front row on their knees﻿—holding me, some of them. A man in a red coat and plush breeches﻿—a waiter﻿—was holding a glass of water; another had a small bottle. They were talking about me under their breaths. At one end of the horseshoe someone said:
 ===Chinese===

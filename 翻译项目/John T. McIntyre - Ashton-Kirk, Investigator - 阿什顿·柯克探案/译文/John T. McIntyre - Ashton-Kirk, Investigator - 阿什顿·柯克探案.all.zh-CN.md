@@ -18,9 +18,9 @@ He has never courted notoriety; indeed, his life has been more or less secluded.
 Those who have found their way to Ashton-Kirk’s door have been of many races and interests. Men of science have often been surprised to find him in touch with the latest discoveries, scholars searching among strange tongues and dialects, and others deep in tattered scrolls, ancient tablets and forgotten books have been his frequent visitors. But among them come many who seek his help in solving problems in crime.
 
 ===Chinese===
-阿什顿·柯克（Ashton-Kirk）破解过那么多的谜案，可他本人，即使在最了解他的人看来，也多少算个令人费解的问题。他虽然年轻、富有、社会地位显赫，却是自己选定的领域里一个不知疲倦的实干家。人们叫他侦探，他听了只是微微一笑。"不；我只是一名调查者，"他说。
+阿什顿·柯克（Ashton-Kirk）破解过那么多的谜案，可他本人，即使在最了解他的人看来，也多少算个令人费解的问题。他虽然年轻、富有、社会地位显赫，却是自己选定的领域里一个不知疲倦的实干家。人们叫他侦探，他听了只是微微一笑。“不；我只是一名调查者，”他说。
 
-他从不猎取名望；实际上，他的生活一直相当与世隔绝。然而，一个人只要在任何一个行当里干出了非凡的业绩，正如爱默生（Emerson）所言，"世人自会踏出一条常走的路，直抵他的门前。"
+他从不猎取名望；实际上，他的生活一直相当与世隔绝。然而，一个人只要在任何一个行当里干出了非凡的业绩，正如爱默生（Emerson）所言，“世人自会踏出一条常走的路，直抵他的门前。”
 
 寻到阿什顿·柯克门下来的，人种不同，志趣各殊。科学界人士常常惊讶地发现，他对最新的发现了如指掌；在陌生的语言与方言之间搜求的学者，以及埋首于残破卷轴、古代泥版和佚失古籍中的人们，都是他家的常客。但他们中间，有许多人是来求他协助破解罪案难题的。
 
@@ -32,7 +32,7 @@ There are many strange things to be written of this remarkable man﻿—but this
 A second volume that shows the investigator deep in another mystery, even more intricate and puzzling than this, is entitled *Ashton-Kirk and the Scarlet Scapular*.
 
 ===Chinese===
-"我不过比别的家伙好奇心更重一些，仅此而已，"他就是这样为自己解释的。"一个谜摆在我面前，不知道答案，我就安不下心来。"无论如何，他的天性向来是把神秘化为分明；一桩罪案在作案过程中的每一个隐藏得极深的环节，对他始终都是一种令人心痒的诱饵；而顺着一条被情势或他人心智搅乱的线索一路追索下去——他承认——正是他最大的乐事。
+“我不过比别的家伙好奇心更重一些，仅此而已，”他就是这样为自己解释的。“一个谜摆在我面前，不知道答案，我就安不下心来。”无论如何，他的天性向来是把神秘化为分明；一桩罪案在作案过程中的每一个隐藏得极深的环节，对他始终都是一种令人心痒的诱饵；而顺着一条被情势或他人心智搅乱的线索一路追索下去——他承认——正是他最大的乐事。
 
 这位非凡人物的身上，可写的奇事还有很多——但选作开卷第一篇的，是钱币学家休姆（Hume）的案子，因为它属于最简单的案子之列，却又清清楚楚地显示出阿什顿·柯克独有的才具。对于人们常常提出的一个问题——他的案子究竟是怎样找上门来的——它也将给出几分说明。
 
@@ -66,9 +66,9 @@ A grave-faced German, in dark livery, opened the door.
 Coming in from the littered street, with its high smells and crowding, gesticulating people, the house impressed one by its quiet, its spaciousness, and the evident means and culture of its owner. Pendleton turned off at the first landing, proceeded along a passage and finally knocked at a door. Without waiting for a reply, he walked in.
 
 ===Chinese===
-「阿什顿·柯克先生愿意见您，先生，」他说。「他一下楼，我就把您的电话口信递给他了。」
+“阿什顿·柯克先生愿意见您，先生，”他说。“他一下楼，我就把您的电话口信递给他了。”
 
-「多谢你，斯图姆夫（Stumph），」彭德尔顿说。他带着一副对这宅子了如指掌的神气，登上一座装有粗壮栏杆的楼梯。墙壁镶着深色护壁板；从幽暗的凹处，一幅幅男女画像俯视着他。
+“多谢你，斯图姆夫（Stumph），”彭德尔顿说。他带着一副对这宅子了如指掌的神气，登上一座装有粗壮栏杆的楼梯。墙壁镶着深色护壁板；从幽暗的凹处，一幅幅男女画像俯视着他。
 
 从满地杂物、气味刺鼻、人群摩肩接踵又比手画脚的街上进来，这宅子以其静谧、其宽敞、以及主人显然的财力与教养，给人深深的印象。彭德尔顿在第一处楼梯口转出去，沿一条过道前行，最后敲响了一扇门。不等回音，他便走了进去。
 
@@ -84,11 +84,11 @@ One by one Pendleton lifted the books and glanced at the titles.
 ===Chinese===
 一间又长又高敞的房间尽头，一个年轻人懒洋洋地靠在安乐椅里。手边是一罐烟丝、一叠褐色卷烟纸，还有散放着的几本书。他抬起一张机敏的黝黑脸孔，一双分外明亮的眼睛使它熠熠生辉。
 
-「喂，佩恩，」他招呼道。「你来得正是时候，来帮我抽掉点这希腊烟丝。把那些书从椅子上扔开，随便坐。」
+“喂，佩恩，”他招呼道。“你来得正是时候，来帮我抽掉点这希腊烟丝。把那些书从椅子上扔开，随便坐。”
 
 彭德尔顿把书一本一本拿起来，扫视着书名。
 
-「如果你这算晨读的话，你这晨读真是广博得惊人。《普鲁塔克》、《斯纳利欧》、《鸦片吸食者》、《马丁·瞿述伟》。」接着又是一大把破破烂烂的小册子，封面纸色刺眼，说话人格外小心地拿着它们。「《安东·普罗布斯特的罪行》，」他继续念道，「《哈珀一家的行径》、《——谋杀案》」念到这里他停住了，不屑地把小册子往旁边一扔，坐下身来，把烟丝罐拉到自己跟前。
+“如果你这算晨读的话，你这晨读真是广博得惊人。《普鲁塔克》、《斯纳利欧》、《鸦片吸食者》、《马丁·瞿述伟》。”接着又是一大把破破烂烂的小册子，封面纸色刺眼，说话人格外小心地拿着它们。“《安东·普罗布斯特的罪行》，”他继续念道，“《哈珀一家的行径》、《——谋杀案》”念到这里他停住了，不屑地把小册子往旁边一扔，坐下身来，把烟丝罐拉到自己跟前。
 
 ===Original===
 “Some of the results of your forays into the basements of old booksellers, I suppose,” he added, rolling a cigarette with delicate ease. “But what value you see in such things is beyond me.”
@@ -98,11 +98,11 @@ Ashton-Kirk smiled good-humoredly. He took up some of the pamphlets and fluttere
 “They are not beautiful,” he admitted; “the paper could not be worse and the wood cuts are horrors. But they are records of actual things﻿—striking things, as a matter of fact﻿—for a murder which so lifts itself above the thousands of homicides that are yearly occurring, as to gain a place outside the court records and newspapers, must have been one of exceptional execution.”
 
 ===Chinese===
-「我猜，这些是你袭掠旧书商地下室的几件战果吧，」他添上一句，手指轻巧从容地卷着香烟。「可你在这种东西里看出了什么价值，我就不明白了。」
+“我猜，这些是你袭掠旧书商地下室的几件战果吧，”他添上一句，手指轻巧从容地卷着香烟。“可你在这种东西里看出了什么价值，我就不明白了。”
 
 阿什顿·柯克和气地笑了笑。他拿起几本小册子，抖动那些印刷低劣的书页。
 
-「它们并不美，」他承认；「纸张坏得不能再坏，木刻插图更是惨不忍睹。可它们是实际发生过的事情的记录——事实上还是惊人的事情——一桩凶案若能从每年发生的成千上万起杀人案中超拔出来，在法庭记录和报纸之外赢得一席之地，那必定是一桩干得非同寻常的案子。」
+“它们并不美，”他承认；“纸张坏得不能再坏，木刻插图更是惨不忍睹。可它们是实际发生过的事情的记录——事实上还是惊人的事情——一桩凶案若能从每年发生的成千上万起杀人案中超拔出来，在法庭记录和报纸之外赢得一席之地，那必定是一桩干得非同寻常的案子。”
 
 ===Original===
 “There is a public which delights in being horrified,” said Pendleton with a grimace. “The things are put out to get their nickels and dimes.”
@@ -112,11 +112,11 @@ Ashton-Kirk smiled good-humoredly. He took up some of the pamphlets and fluttere
 “Countless writers have dwelt upon the taking of human life; some of them were rather commercial gentlemen who always gave an ear to the demands of their public, and their screeds were written for the money that they would put in their pockets; but others, and by long odds the greatest, were fascinated by their subjects. Both Stevenson and Henley were powerfully drawn by deeds of blood. Did you know they planned a great book which was to contain a complete account of the world’s most remarkable homicides? I’m sorry they never carried the thing out; for I cannot conceive of two minds more fitted to the task. They would have dressed every event in the grimmest and most subtle horror; why, the soul would have shuddered at each enormity as shaped and presented by such masters.”
 
 ===Chinese===
-「世上有一种以受惊吓为乐的公众，」彭德尔顿做了个鬼脸说。「把这些东西印出来，为的就是赚他们的五分镍币、一角银币。」
+“世上有一种以受惊吓为乐的公众，”彭德尔顿做了个鬼脸说。“把这些东西印出来，为的就是赚他们的五分镍币、一角银币。”
 
-「毫无疑问，」对方表示同意。「而他们肯掏出五分镍币、一角银币这件事，依我看，恰恰证明了所记述的罪行非同寻常。」说话的人把那些印张扔在地板上，重新懒懒地靠回大椅子。「就拿普鲁塔克说，」他接着讲；「恺撒（Caesar）遇刺的记述，在他为那位政治家所作的传记里，绝不是最乏味的篇章。的确，我毫不怀疑，记述者是把恺撒之死看作他生平最惊人的一桩插曲的；罗马公众也这样看，那是有历史为证的。
+“毫无疑问，”对方表示同意。“而他们肯掏出五分镍币、一角银币这件事，依我看，恰恰证明了所记述的罪行非同寻常。”说话的人把那些印张扔在地板上，重新懒懒地靠回大椅子。“就拿普鲁塔克说，”他接着讲；“恺撒（Caesar）遇刺的记述，在他为那位政治家所作的传记里，绝不是最乏味的篇章。的确，我毫不怀疑，记述者是把恺撒之死看作他生平最惊人的一桩插曲的；罗马公众也这样看，那是有历史为证的。
 
-「数不清的作家写过剥夺人命的事；其中有些是十足商人气的先生，耳朵总是朝着公众的要求，那些文字货色是为了装进自己口袋的钱才写的；但另一些人——而且是远远更为伟大的那些——却被自己的题材迷住了。史蒂文森（Stevenson）和亨利（Henley）两人都曾被血腥的事迹强烈地吸引过。你可知道，他们曾计划写一部大书，要把世界上最骇人听闻的凶杀案做一个完备的记录？可惜他们没把这桩事做出来；因为我实在想不出还有两副头脑比他们更适合这件差事。他们本会给每一桩案子都披上最阴森、最幽微的恐怖外衣；唉，经这样的巨匠塑形呈现，每一桩滔天罪行都会叫灵魂战栗。」
+“数不清的作家写过剥夺人命的事；其中有些是十足商人气的先生，耳朵总是朝着公众的要求，那些文字货色是为了装进自己口袋的钱才写的；但另一些人——而且是远远更为伟大的那些——却被自己的题材迷住了。史蒂文森（Stevenson）和亨利（Henley）两人都曾被血腥的事迹强烈地吸引过。你可知道，他们曾计划写一部大书，要把世界上最骇人听闻的凶杀案做一个完备的记录？可惜他们没把这桩事做出来；因为我实在想不出还有两副头脑比他们更适合这件差事。他们本会给每一桩案子都披上最阴森、最幽微的恐怖外衣；唉，经这样的巨匠塑形呈现，每一桩滔天罪行都会叫灵魂战栗。”
 
 ===Original===
 Pendleton regarded his friend with candid distaste.
@@ -130,11 +130,11 @@ The strong, white teeth of Ashton-Kirk showed in a quick smile.
 ===Chinese===
 彭德尔顿带着毫不掩饰的嫌恶望着他的朋友。
 
-「你今天真叫人毛骨悚然，」他说。「要是你觉得是希腊烟丝的缘故，告诉我一声。因为我还得同别的人类往来，我可不大想沾上你这种心境。」
+“你今天真叫人毛骨悚然，”他说。“要是你觉得是希腊烟丝的缘故，告诉我一声。因为我还得同别的人类往来，我可不大想沾上你这种心境。”
 
 阿什顿·柯克一口坚实洁白的牙齿在一闪即逝的微笑里露了出来。
 
-「这烟丝是老霍斯科（Hosko）推荐的，」他说，「不管你在我这番谈话里找出什么激烈的东西，这烟丝里可没有。」
+“这烟丝是老霍斯科（Hosko）推荐的，”他说，“不管你在我这番谈话里找出什么激烈的东西，这烟丝里可没有。”
 
 ===Original===
 “What put you into such a frame of mind, anyway? Something happened?”
@@ -146,11 +146,11 @@ But Ashton-Kirk shook his head.
 A volume of the Poe and the Albertus-Magnus were lying at hand; Pendleton ignored the dumpy, stained little Latin volume; its strong-smelling leather binding and faded text had no attractions for him. But he took up the Poe and began idly turning its leaves.
 
 ===Chinese===
-「究竟是什么把你弄成这副心境？出了什么事吗？」
+“究竟是什么把你弄成这副心境？出了什么事吗？”
 
 阿什顿·柯克却摇了摇头。
 
-「我说不上，」他说。「事实上，近两个星期我一直闲得出奇。在我个人的视野里露过头的最令人兴奋的东西，不过是一版古怪的小开本阿尔伯图斯·马格努斯（Albertus-Magnus）——十六世纪初佛罗伦萨一家无名印书铺子印出来的——还有一部华美的大开纸本爱伦·坡（Poe），我碰巧有幸是它的订户。」
+“我说不上，”他说。“事实上，近两个星期我一直闲得出奇。在我个人的视野里露过头的最令人兴奋的东西，不过是一版古怪的小开本阿尔伯图斯·马格努斯（Albertus-Magnus）——十六世纪初佛罗伦萨一家无名印书铺子印出来的——还有一部华美的大开纸本爱伦·坡（Poe），我碰巧有幸是它的订户。”
 
 一卷爱伦·坡和那部阿尔伯图斯·马格努斯就摆在手边；彭德尔顿对那本矮墩墩、带着污渍的小拉丁文书不屑一顾；那股冲鼻的皮革装帧气味和褪色的文字引不起他半点兴趣。可他拿起了那卷爱伦·坡，信手翻起书页来。
 
@@ -164,11 +164,11 @@ Pendleton threw away his cigarette and proceeded to roll another.
 Lighting the cigarette, he turned the tall leaves of the beautiful volume upon his knee.
 
 ===Chinese===
-「以为一个行动或一串思绪，必定有一件具体的东西作原因，那是一种误解，」对方从椅子的舒适深处接着说。「有时候，千百件事合起来造就一个念头，另有无数件事合起来成就一桩行为。而再有一种情形是，一件与结果毫不相干的东西，姑且这么说吧，倒可能是结果的发端。比如说，我昨夜读的一卷亨利·詹姆斯（Henry James），可能就是我今晨转向刺杀文学的缘由；你这次友好的来访，也许会让我碰上一桩凶杀案，叫散在周围的这些东西，」他朝那些散放的书卷点了点头，「相形之下都显得平淡无奇。」
+“以为一个行动或一串思绪，必定有一件具体的东西作原因，那是一种误解，”对方从椅子的舒适深处接着说。“有时候，千百件事合起来造就一个念头，另有无数件事合起来成就一桩行为。而再有一种情形是，一件与结果毫不相干的东西，姑且这么说吧，倒可能是结果的发端。比如说，我昨夜读的一卷亨利·詹姆斯（Henry James），可能就是我今晨转向刺杀文学的缘由；你这次友好的来访，也许会让我碰上一桩凶杀案，叫散在周围的这些东西，”他朝那些散放的书卷点了点头，“相形之下都显得平淡无奇。”
 
 彭德尔顿扔掉手里的香烟，接着又卷一支。
 
-「我诚心诚意想同你保持交情，柯克，」他微笑着说。「所以我什么评语也不加，只说一句：你这最后的高论，完全是多余的。」
+“我诚心诚意想同你保持交情，柯克，”他微笑着说。“所以我什么评语也不加，只说一句：你这最后的高论，完全是多余的。”
 
 他点着香烟，翻动着搁在膝头那卷华美书册的阔大纸页。
 
@@ -180,9 +180,9 @@ Lighting the cigarette, he turned the tall leaves of the beautiful volume upon h
 Ashton-Kirk took up the *Confessions of an English Opium-Eater* and turned the leaves until he came to “Murder Considered as One of the Fine Arts.”
 
 ===Chinese===
-「这个版本真是尽善尽美，」他赞叹着说。「可惜当年没人请我订书。不过，」彭德尔顿风趣地瞥了朋友一眼，「我猜今天吸引你的可不是它的美。是因为有那几页摊满了罪案的记录。我注意到，这一卷里既有《莫格街凶杀案》，也有《玛丽·罗热疑案》。」
+“这个版本真是尽善尽美，”他赞叹着说。“可惜当年没人请我订书。不过，”彭德尔顿风趣地瞥了朋友一眼，“我猜今天吸引你的可不是它的美。是因为有那几页摊满了罪案的记录。我注意到，这一卷里既有《莫格街凶杀案》，也有《玛丽·罗热疑案》。”
 
-「不错，」阿什顿·柯克微笑道。「你进来的时候，我承认我正在那两部杰作的细节里徜徉。坡是个了不起的人。他那独特的想象力，使他对犯罪的可能性有一种奇妙的把握。」
+“不错，”阿什顿·柯克微笑道。“你进来的时候，我承认我正在那两部杰作的细节里徜徉。坡是个了不起的人。他那独特的想象力，使他对犯罪的可能性有一种奇妙的把握。”
 
 阿什顿·柯克拿起《一个英国鸦片吸食者的自白》，一页一页翻过去，翻到《论谋杀作为一门精美艺术》。
 
@@ -194,11 +194,11 @@ Ashton-Kirk took up the *Confessions of an English Opium-Eater* and turned the l
 “You must not forget, however,” complained Pendleton, “that De Quincey’s assassin, John Williams, was a real person, and his killings actual occurrences. Poe’s workmen were creatures of his imagination, their crimes, with the possible exception of ‘Marie Roget,’ were purely fanciful. The creator of the doer and the deed had a clear field; and in that, perhaps, lies the superiority of Poe.”
 
 ===Chinese===
-「在某些方面，我发现德·昆西（De Quincey）和坡的作品有一种奇特的相似。注意，我说的是某些方面。至于构成一桩构想精妙的谋杀须要哪些东西，他们则相去如两极。『谋杀鉴赏家协会』的那套理想，在坡心里激起的想必只是鄙夷。一场粗野的屠戮——一桩不加拣择的大屠杀，竟受到这个协会的热烈欢呼；一个浅色眼珠、橙红头发的莽汉，外套底下藏着造船木匠的木槌，竟被尊为艺术家。
+“在某些方面，我发现德·昆西（De Quincey）和坡的作品有一种奇特的相似。注意，我说的是某些方面。至于构成一桩构想精妙的谋杀须要哪些东西，他们则相去如两极。‘谋杀鉴赏家协会’的那套理想，在坡心里激起的想必只是鄙夷。一场粗野的屠戮——一桩不加拣择的大屠杀，竟受到这个协会的热烈欢呼；一个浅色眼珠、橙红头发的莽汉，外套底下藏着造船木匠的木槌，竟被尊为艺术家。
 
-「你不会看见坡把时间浪费在那种像老虎般咆哮、砰砰摔门、满屋子涂抹鲜血的粗野怪物身上。他笔下的凶手，不但在行凶时感到快意，谋划时也一样兴味盎然。他们聪慧、隐秘、笃定。而且每一次都办完了差事，逃脱了追缉。」
+“你不会看见坡把时间浪费在那种像老虎般咆哮、砰砰摔门、满屋子涂抹鲜血的粗野怪物身上。他笔下的凶手，不但在行凶时感到快意，谋划时也一样兴味盎然。他们聪慧、隐秘、笃定。而且每一次都办完了差事，逃脱了追缉。”
 
-「不过你可别忘啦，」彭德尔顿抱怨道，「德·昆西笔下的凶手约翰·威廉姆斯（John Williams）是真有其人，他的杀戮也是实有其事。坡的工匠却是他想象的产物，他们的罪行——或许《玛丽·罗热》除外——纯属虚构。行凶者与行凶之事的创造者面前是一片自由的天地；坡的优越性，或许正系于此。」
+“不过你可别忘啦，”彭德尔顿抱怨道，“德·昆西笔下的凶手约翰·威廉姆斯（John Williams）是真有其人，他的杀戮也是实有其事。坡的工匠却是他想象的产物，他们的罪行——或许《玛丽·罗热》除外——纯属虚构。行凶者与行凶之事的创造者面前是一片自由的天地；坡的优越性，或许正系于此。”
 
 ===Original===
 Ashton-Kirk sighed humorously.
@@ -210,7 +210,7 @@ Pendleton arose and opened one of the windows.
 ===Chinese===
 阿什顿·柯克风趣地叹了口气。
 
-「或许吧，」他说。「不管怎样，那些精选的罪行，通常都出自压根无意付诸实行的人的构想。想一想，这对社会倒是一件幸运的事。可同时呢，对一个偏好玄想的人，这又是最叫人恼火不过的。小说里满是辉煌壮丽的谋杀。马里亚特舰长（Captain Marryat）在《斯纳利欧》里造出了一个近乎完美的恐怖场面：凡斯莱珀肯的老妖婆母亲要宰杀男孩斯莫尔博恩斯（Smallbones）；那孩子反手扭转了局面，把刺刀捅进那条皱纹密布的喉咙，使这一章成了一项难以取代的成就。还记得吗？」
+“或许吧，”他说。“不管怎样，那些精选的罪行，通常都出自压根无意付诸实行的人的构想。想一想，这对社会倒是一件幸运的事。可同时呢，对一个偏好玄想的人，这又是最叫人恼火不过的。小说里满是辉煌壮丽的谋杀。马里亚特舰长（Captain Marryat）在《斯纳利欧》里造出了一个近乎完美的恐怖场面：凡斯莱珀肯的老妖婆母亲要宰杀男孩斯莫尔博恩斯（Smallbones）；那孩子反手扭转了局面，把刺刀捅进那条皱纹密布的喉咙，使这一章成了一项难以取代的成就。还记得吗？”
 
 彭德尔顿站起身，推开了一扇窗。
 
@@ -224,7 +224,7 @@ Everything exhaled a thick, semi-oriental smell. Dully painted fire-escapes clun
 A splendidly spired church stood almost shoulder to shoulder with the Ashton-Kirk house. Once it had been a place of dignified Episcopal worship; but years of neglect had made it unwholesome and cavern-like; and finally it was given over to a tribe of stolid Lithuanians who stuck a cheaply gilded Greek cross over the door and thronged the street with their wedding and christening processions.
 
 ===Chinese===
-「听了我方才那些话之后，就连你这街上的嘈杂和气味也叫人觉得可亲，」他说。然后打量了一会儿窗外的近处，又用诧异的声调添上一句。「我说，柯克，这地方住着真真是个鬼地方！你怎么不搬家？」
+“听了我方才那些话之后，就连你这街上的嘈杂和气味也叫人觉得可亲，”他说。然后打量了一会儿窗外的近处，又用诧异的声调添上一句。“我说，柯克，这地方住着真真是个鬼地方！你怎么不搬家？”
 
 对方站起来，走到窗边同他作伴。老式街道在几代名门望族迁走之后，变化已经够奇妙的了；可一旦东欧开始把它那些鬼鬼祟祟的成群人马往里倾倒，那变化就格外触目。在这条街上，昔日光鲜的马车换成了货郎的大车——套着骨节粗大的马，赶车的是络腮胡子的男人，用古怪的、喉音沉重的嗓音吆喝着货物。
 
@@ -242,11 +242,11 @@ A splendidly spired church stood almost shoulder to shoulder with the Ashton-Kir
 He curled himself up upon the deep window sill while Pendleton went back to his chair and the tobacco.
 
 ===Chinese===
-「也许，」阿什顿·柯克把眼前的景象打量了片刻，说道，「是的，也许它*确实*是个住着的鬼地方。可你要知道，独立革命之后没几年，这宅子就归了我们家；四代人都在这儿出生。我没有摩登的太太，又是独身过活，便甘心住在这里。再说，这宅子合我的心意；一切都照我的趣味安排。周围环境也许算不上顶理想；不过，我的访客很少有嫌外观不外观的那种人。」
+“也许，”阿什顿·柯克把眼前的景象打量了片刻，说道，“是的，也许它*确实*是个住着的鬼地方。可你要知道，独立革命之后没几年，这宅子就归了我们家；四代人都在这儿出生。我没有摩登的太太，又是独身过活，便甘心住在这里。再说，这宅子合我的心意；一切都照我的趣味安排。周围环境也许算不上顶理想；不过，我的访客很少有嫌外观不外观的那种人。”
 
-「呃，你眼前就有这么一位，谈不上喜欢这样的街坊，」彭德尔顿说。「还有，」他看了看表，「用不了多久，你还会有另一位，说不定印象还要更糟。」
+“呃，你眼前就有这么一位，谈不上喜欢这样的街坊，”彭德尔顿说。“还有，”他看了看表，“用不了多久，你还会有另一位，说不定印象还要更糟。”
 
-「哦！」阿什顿·柯克说。
+“哦！”阿什顿·柯克说。
 
 他把身子蜷在深深的窗台上，彭德尔顿则回到椅子和烟丝那里。
 
@@ -262,15 +262,15 @@ He curled himself up upon the deep window sill while Pendleton went back to his 
 “Yes. It is Miss Edyth Vale, daughter of James Vale, the ‘Structural Steel King,’ you remember they used to call him before he died a few years ago. She was an only child, and except for the four millions which he left to found a technical school, she inherited everything. And when you say everything in a case like this, it means considerable.”
 
 ===Chinese===
-「是位女士，」彭德尔顿接着说，手指间的褐色卷烟纸窸窣作响，「一位有钱、有门第、有姿色的女士。」
+“是位女士，”彭德尔顿接着说，手指间的褐色卷烟纸窸窣作响，“一位有钱、有门第、有姿色的女士。”
 
-「听上去够令人愉快的，」对方微笑道。「可她来做什么？」
+“听上去够令人愉快的，”对方微笑道。“可她来做什么？”
 
-「来向你请教——呃——我想我们不妨称之为——业务上的请教。不，我不知道为的什么事；但从她的神气看，那是件非同小可的事。」
+“来向你请教——呃——我想我们不妨称之为——业务上的请教。不，我不知道为的什么事；但从她的神气看，那是件非同小可的事。”
 
-「那么，是她派你先来替她铺路的？」
+“那么，是她派你先来替她铺路的？”
 
-「正是。是伊迪丝·维尔（Edyth Vale）小姐，詹姆斯·维尔（James Vale）的女儿，那位『结构钢大王』——你记得吧，他几年前去世以前，人家一向这么称呼他。她是独生女，除了他留作创办一所技术学校的四百万，其余全由她继承。在这种事上，一说到『其余全归她』，那就是相当可观的一笔了。」
+“正是。是伊迪丝·维尔（Edyth Vale）小姐，詹姆斯·维尔（James Vale）的女儿，那位‘结构钢大王’——你记得吧，他几年前去世以前，人家一向这么称呼他。她是独生女，除了他留作创办一所技术学校的四百万，其余全由她继承。在这种事上，一说到‘其余全归她’，那就是相当可观的一笔了。”
 
 ===Original===
 Ashton-Kirk nodded.
@@ -282,9 +282,9 @@ Ashton-Kirk nodded.
 ===Chinese===
 阿什顿·柯克点了点头。
 
-「她是我的远房亲戚，」彭德尔顿接着说；「她母亲同我母亲沾着一点说不清的亲；就因为这点不明确的姻缘，我们一直是」——说到这里他迟疑了一瞬——「嗯，算是相当友好吧。昨天晚上，我们碰巧在阿普顿（Upton）家遇上，我便带她入席。伊迪丝是个好姑娘，可近来我发觉她话少得很。你晓得，就是那种安安静静、睁着一双大眼睛，诸如此类的样子。看上去蛮健康，可就是想得很多，眼睛望着空处出神。我同她一口气谈上十分钟，结果发现她一字也没听进去。
+“她是我的远房亲戚，”彭德尔顿接着说；“她母亲同我母亲沾着一点说不清的亲；就因为这点不明确的姻缘，我们一直是”——说到这里他迟疑了一瞬——“嗯，算是相当友好吧。昨天晚上，我们碰巧在阿普顿（Upton）家遇上，我便带她入席。伊迪丝是个好姑娘，可近来我发觉她话少得很。你晓得，就是那种安安静静、睁着一双大眼睛，诸如此类的样子。看上去蛮健康，可就是想得很多，眼睛望着空处出神。我同她一口气谈上十分钟，结果发现她一字也没听进去。
 
-「所以，你明白，我对她在席间本没有抱多大指望。可我们正对面坐着小卡特赖特（Cartwright）——」
+“所以，你明白，我对她在席间本没有抱多大指望。可我们正对面坐着小卡特赖特（Cartwright）——”
 
 ===Original===
 “Employed in the Treasury Department?”
@@ -294,11 +294,11 @@ Ashton-Kirk nodded.
 “Ah!” said Ashton-Kirk. “That’s very pleasant. It is not given to every man that the mention of him should stir a melancholy young lady into animation.”
 
 ===Chinese===
-「在财政部任职的那位？」
+“在财政部任职的那位？”
 
-「就是他。好，他跟桌子那头靠下的什么人谈起部里的事务来——你知道这些一本正经的年轻人有些是那样的——既然似乎再没有别的事可做，我便把全副心思放在阿普顿太太的厨子那场有趣的表演上。我一定是渐渐坠入了一种梦样的出神；不管怎样，可以说我突然惊醒了。叫我吃惊的是，伊迪丝正同卡特赖特谈得——相当起劲——谈的正是你。」
+“就是他。好，他跟桌子那头靠下的什么人谈起部里的事务来——你知道这些一本正经的年轻人有些是那样的——既然似乎再没有别的事可做，我便把全副心思放在阿普顿太太的厨子那场有趣的表演上。我一定是渐渐坠入了一种梦样的出神；不管怎样，可以说我突然惊醒了。叫我吃惊的是，伊迪丝正同卡特赖特谈得——相当起劲——谈的正是你。”
 
-「哦！」阿什顿·柯克说。「那可太好了。不是人人都有这份福气：一提起他的名字，就能叫一位忧郁的小姐活跃起来。」
+“哦！”阿什顿·柯克说。“那可太好了。不是人人都有这份福气：一提起他的名字，就能叫一位忧郁的小姐活跃起来。”
 
 ===Original===
 “Have you done anything in your line for the Treasury Department lately?” asked Pendleton.
@@ -310,13 +310,13 @@ Ashton-Kirk nodded.
 “But when he answered ‘No’ to Edyth’s earnest question as to whether he were acquainted with you, she lost interest; and when I promptly furnished the information that I was, he was forgotten. During the remainder of the dinner I had time for little else but Edyth’s questions. When she learned that you had taken up investigation as a sort of profession, she was quite delighted, and before we parted I was asked to arrange a consultation.”
 
 ===Chinese===
-「近来你在你这行当里，替财政部办过什么事吗？」彭德尔顿问。
+“近来你在你这行当里，替财政部办过什么事吗？”彭德尔顿问。
 
-「哦，一桩关于几块复制的印版的小事，」阿什顿·柯克说。「有点趣味，但也没有什么出奇之处。」
+“哦，一桩关于几块复制的印版的小事，”阿什顿·柯克说。“有点趣味，但也没有什么出奇之处。”
 
-「呃，卡特赖特可不这么想。我惊醒得不够早，没听清你那手本领是什么名堂，可他似乎对你的高明佩服得神魂颠倒。他得了伊迪丝的注意，也十分得意。你要晓得，这可是他几乎不敢指望的事。于是他把听到过的关于你的一切，都讲了出来。你知道，那桩林肯死亡面模的怪事，还有比利时领事和伪造的凡·戴克（Van Dyke）那一案。他甚至听说过你大学四年级时干的几件事。他讲你寻回那尊作为1902年马拉松赛奖品的希腊赛跑者银像，真叫满座喝彩，我跟你说。
+“呃，卡特赖特可不这么想。我惊醒得不够早，没听清你那手本领是什么名堂，可他似乎对你的高明佩服得神魂颠倒。他得了伊迪丝的注意，也十分得意。你要晓得，这可是他几乎不敢指望的事。于是他把听到过的关于你的一切，都讲了出来。你知道，那桩林肯死亡面模的怪事，还有比利时领事和伪造的凡·戴克（Van Dyke）那一案。他甚至听说过你大学四年级时干的几件事。他讲你寻回那尊作为1902年马拉松赛奖品的希腊赛跑者银像，真叫满座喝彩，我跟你说。
 
-「可是当伊迪丝一本正经地问他认不认识你，他答了个『不』，她便没了兴致；而我随即供出我认识你，他立刻就被忘掉了。那顿饭剩下的工夫，我除了应付伊迪丝的问题，几乎没有旁的心思。她得知你把侦查当作一种职业来做，大为高兴；席散之前，我就受托安排一次会面。」
+“可是当伊迪丝一本正经地问他认不认识你，他答了个‘不’，她便没了兴致；而我随即供出我认识你，他立刻就被忘掉了。那顿饭剩下的工夫，我除了应付伊迪丝的问题，几乎没有旁的心思。她得知你把侦查当作一种职业来做，大为高兴；席散之前，我就受托安排一次会面。”
 
 ===Original===
 “She will be here this morning, then?” asked Ashton-Kirk.
@@ -326,11 +326,11 @@ Pendleton once more looked at his watch.
 “Within a very few minutes,” said he.
 
 ===Chinese===
-「这么说，她今天上午就来？」阿什顿·柯克问。
+“这么说，她今天上午就来？”阿什顿·柯克问。
 
 彭德尔顿又看了一眼表。
 
-「就在这几分钟之内了，」他说。
+“就在这几分钟之内了，”他说。
 
 ## II Miss Edyth Vale States Her Case / 第二章 伊迪丝·维尔小姐陈述案情
 
@@ -516,9 +516,9 @@ For another moment she seemed to be turning her thoughts over and seeking the be
 ===Chinese===
 “我天生缺乏耐性；而作为一个巨富的独女被抚养长大，或许又助长了我的急躁。一天我大发脾气，退掉了婚约，把戒指退还给他，还做了好些别的相当傻气的事。可他绝望得那样惨烈——心碎欲绝，面色煞白——我立刻心软了，我们把这事重新弥合起来。他爱我，是明摆着的；可他不能娶我——为了某种隐秘的缘故——还要更明摆着些。
 
-“打那以后，我注意到他变了。他变得相当沉默，好作冥想；难得笑一笑。有时候他形容枯槁，而且显然激动得几乎按捺不住自己。他会在地板上踱来踱去，分明不甚知道自己在于什么。有一回他真个激动得可怕。我尽力安抚他，他坐了好半晌，深深思索着。就在我望着他的时候，他一跃而起，一拳砸在桌上，激愤地喊道：
+“打那以后，我注意到他变了。他变得相当沉默，好作冥想；难得笑一笑。有时候他形容枯槁，而且显然激动得几乎按捺不住自己。他会在地板上踱来踱去，分明不甚知道自己在干什么。有一回他真个激动得可怕。我尽力安抚他，他坐了好半晌，深深思索着。就在我望着他的时候，他一跃而起，一拳砸在桌上，激愤地喊道：
 
-“ ‘这个黑心肠的恶棍！他在耍弄我！’
+“‘这个黑心肠的恶棍！他在耍弄我！’
 
 “随即他霎时间意识到自己的举动何等乖张，脸上带着惶急惊惧的神色，求我原谅。我觉得这是一个了结那日渐难忍的局面的机会。我追问不舍，倒也问出了一些东西，但总的说来，并不算多。
 
@@ -600,9 +600,9 @@ Ashton-Kirk leaned forward with keen interest.
 
 “我原没想过在这种情况下该说什么、该编什么托词。可几乎立刻我就打定了主意。屋里顶显眼的东西，是一件矮墩墩的日本神像——一个肥硕、咧嘴而笑、丑陋不堪的玩意儿，蹲在门边一个类似座台的东西上。于是我把手搭在了它身上。
 
-“ ‘有人跟我提起这个，’我说着，细细端详那神像，‘便进来看看。’
+“‘有人跟我提起这个，’我说着，细细端详那神像，‘便进来看看。’
 
-“ ‘啊，是的。’他说。可再明显不过，他并不信我的话。
+“‘啊，是的。’他说。可再明显不过，他并不信我的话。
 
 “我问那神像的价钱。他开了个高价；而我想，我一言不发就把它买了下来，叫他吃了一惊。当天傍晚神像送到了。我叫人立刻开箱，把它摆在莫里斯先生来访时绝不可能看不见的地方。”
 
@@ -714,15 +714,15 @@ There was another pause; the smile now disappeared and a thoughtful look came in
 ===Chinese===
 那天晚上，阿什顿·柯克（Ashton-Kirk）看戏归来——他去看的是一出宣传得沸沸扬扬的新戏——便夹着一支雪茄，在书房里坐了下来；他舒舒服服地伸直了身子，一边抽烟，一边含笑回味着方才的所见所闻。
 
-"戏剧作为一种表达手段，必然有其局限，"年轻人暗自思忖，"当然，要把人间百态塞进那方寸之地，剧作家有时难免省略掉人性的某些成分。戏里有几处，剧中人的一举一动活像提线木偶；我实打实地数过，足有七回，只要有人把心里的想法痛痛快快说出来，整件事便可水落石出。可他偏不说，事情便因此纠缠成一团乱麻，再也无法收拾。"
+“戏剧作为一种表达手段，必然有其局限，”年轻人暗自思忖，“当然，要把人间百态塞进那方寸之地，剧作家有时难免省略掉人性的某些成分。戏里有几处，剧中人的一举一动活像提线木偶；我实打实地数过，足有七回，只要有人把心里的想法痛痛快快说出来，整件事便可水落石出。可他偏不说，事情便因此纠缠成一团乱麻，再也无法收拾。”
 
 他弹掉雪茄上的烟灰，唇边浮起一丝笑意。
 
-"我想，那就不合剧作家的心意了；他的戏会戛然而止，离规定的时长还差得远。他想讲一个人间故事，却挑了个不近人情的法子。"
+“我想，那就不合剧作家的心意了；他的戏会戛然而止，离规定的时长还差得远。他想讲一个人间故事，却挑了个不近人情的法子。”
 
 又停了片刻；这回笑意消散了，他脸上现出沉思的神色。
 
-"可是话又说回来，"他暗暗琢磨，"剧作家果真错得那么离谱吗？他的舞台故事，说到底离现实究竟有多远呢？就说伊迪丝·维尔（Edyth Vale）小姐吧，我们眼前这位姑娘性情极不寻常，教养显然又极好。然而在编排自己这出戏的时候，她的优柔寡断，连这位舞台剧的鼻祖也要甘拜下风。她的天性催促她站稳立场；可别的情愫终究更胜一筹，她便把话咽了回去，活脱脱一副戏里那位小姐的做派。"
+“可是话又说回来，”他暗暗琢磨，“剧作家果真错得那么离谱吗？他的舞台故事，说到底离现实究竟有多远呢？就说伊迪丝·维尔（Edyth Vale）小姐吧，我们眼前这位姑娘性情极不寻常，教养显然又极好。然而在编排自己这出戏的时候，她的优柔寡断，连这位舞台剧的鼻祖也要甘拜下风。她的天性催促她站稳立场；可别的情愫终究更胜一筹，她便把话咽了回去，活脱脱一副戏里那位小姐的做派。”
 
 ===Original===
 He was puffing at a second cigar when there came a knock on the door, and Fuller entered.
@@ -738,13 +738,13 @@ He was puffing at a second cigar when there came a knock on the door, and Fuller
 ===Chinese===
 他正吞云吐雾地抽着第二支雪茄，门上响起敲击声，富勒（Fuller）走了进来。
 
-"怎么样？"阿什顿·柯克说。
+“怎么样？”阿什顿·柯克说。
 
-"我想您也许愿意赶在天亮之前把这份材料过一过目，"年轻人说着，把几页打字纸和一张照片放到阿什顿·柯克手边。"您要的是雷厉风行，所以中午之前我就派伯吉斯（Burgess）去查休姆（Hume）那条线；午饭后，莫里斯（Morris）这条线是我亲自查的。"
+“我想您也许愿意赶在天亮之前把这份材料过一过目，”年轻人说着，把几页打字纸和一张照片放到阿什顿·柯克手边。“您要的是雷厉风行，所以中午之前我就派伯吉斯（Burgess）去查休姆（Hume）那条线；午饭后，莫里斯（Morris）这条线是我亲自查的。”
 
-"多谢。"对方说。
+“多谢。”对方说。
 
-"莫里斯这个人，"他朝照片点点头，"就其本人而论，相当平淡无奇。要摸清他的底细，也不算什么难事。可伯吉斯那边就有趣得多了。休姆这个角色似乎很有几分戏剧色彩。倒不是已经查出了多少名堂——时间太短。但种种迹象颇令人期待。"
+“莫里斯这个人，”他朝照片点点头，“就其本人而论，相当平淡无奇。要摸清他的底细，也不算什么难事。可伯吉斯那边就有趣得多了。休姆这个角色似乎很有几分戏剧色彩。倒不是已经查出了多少名堂——时间太短。但种种迹象颇令人期待。”
 
 ===Original===
 When Fuller had gone, Ashton-Kirk took up the sheets and began to read them carefully. They were brief, pointed and evidently the work of men who were familiar enough with their business to eliminate all non-essentials. The first one ran:
@@ -758,11 +758,11 @@ When Fuller had gone, Ashton-Kirk took up the sheets and began to read them care
 ===Chinese===
 富勒走后，阿什顿·柯克拿起那几页纸，用心读了起来。报告写得简洁中肯，显然出自熟谙此道之人笔下，一切无关紧要的东西都被剔除干净了。第一份的内容如下：
 
-> "艾伦·巴尼特·莫里斯（Allan Barnett Morris），顾问工程师。专长：海事工程。住克朗普顿公寓（Crompton Apartments）。生于 1879 年 10 月 15 日。康奈尔大学（Cornell）毕业，1900 届。曾获特别荣誉。才华出众的学生。旋即受聘于新英格兰造船公司（New England Ship Building Company）。不久便成为该公司的得力干将。1905 年辞职，在布莱克大楼（Blake Building）开设事务所。承办大量政府业务。在同行中素有后起之秀的声名，内行人士公认其为专家。
+> “艾伦·巴尼特·莫里斯（Allan Barnett Morris），顾问工程师。专长：海事工程。住克朗普顿公寓（Crompton Apartments）。生于 1879 年 10 月 15 日。康奈尔大学（Cornell）毕业，1900 届。曾获特别荣誉。才华出众的学生。旋即受聘于新英格兰造船公司（New England Ship Building Company）。不久便成为该公司的得力干将。1905 年辞职，在布莱克大楼（Blake Building）开设事务所。承办大量政府业务。在同行中素有后起之秀的声名，内行人士公认其为专家。
 
-> "他未婚，无亲属。最后一位去世的亲属是他的父亲——三年多以前。这位父亲素以才华横溢、纵酒无度闻名。他是个小有名气的发明家。参见莫里斯消烟器——莫里斯推进器——莫里斯自动制动器。但这些东西没一样让他发过财。嗜酒的胃口迫使他以微不足道的代价，出让了那些日后为他人造出滚滚财源的权益。
+> “他未婚，无亲属。最后一位去世的亲属是他的父亲——三年多以前。这位父亲素以才华横溢、纵酒无度闻名。他是个小有名气的发明家。参见莫里斯消烟器——莫里斯推进器——莫里斯自动制动器。但这些东西没一样让他发过财。嗜酒的胃口迫使他以微不足道的代价，出让了那些日后为他人造出滚滚财源的权益。
 
-> "小莫里斯不沾杯中之物，是个勤恳而坚韧的实干家。他是大学俱乐部和布鲁克代尔田野俱乐部（the Brookdale Field Clubs）的会员；出入社交界，据悉是结构钢制造商、已故詹姆斯·维尔（James Vale）之女伊迪丝·维尔小姐应允了的求婚者。"
+> “小莫里斯不沾杯中之物，是个勤恳而坚韧的实干家。他是大学俱乐部和布鲁克代尔田野俱乐部（the Brookdale Field Clubs）的会员；出入社交界，据悉是结构钢制造商、已故詹姆斯·维尔（James Vale）之女伊迪丝·维尔小姐应允了的求婚者。”
 
 ===Original===
 “A clean bill of health, as far as it goes,” commented Ashton-Kirk. “However, surface inquiries tell very little, sometimes.”
@@ -782,21 +782,21 @@ He turned to the remaining pages.
 > “He is a free liver, spends much money and has a passion for music.”
 
 ===Chinese===
-"就目前所及，总算是一份清清白白的记录，"阿什顿·柯克评道。"不过，表面功夫的调查，有时候说明不了什么。"
+“就目前所及，总算是一份清清白白的记录，”阿什顿·柯克评道。“不过，表面功夫的调查，有时候说明不了什么。”
 
 他翻到余下的几页。
 
-> "戴维·珀特尔·休姆（David Purtell Hume），钱币商、集邮家，兼营艺术品与古玩。住其营业处，克里斯蒂广场（Christie Place）478 号二楼。
+> “戴维·珀特尔·休姆（David Purtell Hume），钱币商、集邮家，兼营艺术品与古玩。住其营业处，克里斯蒂广场（Christie Place）478 号二楼。
 
-> "休姆于 1899 年在本市落脚。其来历无人确知，但有若干细微迹象，令人猜测他是个久居海外的美国人。然而，查遍 1898 至 99 年的轮船旅客名单，均未见其名。
+> “休姆于 1899 年在本市落脚。其来历无人确知，但有若干细微迹象，令人猜测他是个久居海外的美国人。然而，查遍 1898 至 99 年的轮船旅客名单，均未见其名。
 
-> "在本行业中名声颇响，据称家底殷实。街坊四邻与同业中人无不厌恶他。就连惠顾他的客人也对他心存反感；只因他是行内权威，货源中又总不乏珍品，众人才没把生意转到别处。
+> “在本行业中名声颇响，据称家底殷实。街坊四邻与同业中人无不厌恶他。就连惠顾他的客人也对他心存反感；只因他是行内权威，货源中又总不乏珍品，众人才没把生意转到别处。
 
-> "休姆曾多次受到怀疑。但警方始终未能掌握任何指控他的确凿证据。伦敦海尔斯伯里画廊（Hailesbury gallery）失窃一案——名画家惠斯勒（Whistler）所绘温特顿公爵夫人（Duchess of Winterton）的著名肖像被人从画框上割走——追查的线索几乎延伸到他的门前。可就在案子可以坐实之前，线索断了，他得以脱身。一般认为此案由他策划，由一名同伙执行。另有几起性质类似、但分量较轻的事件，也都记在他的名下。不过，即便他插手其中，也总有本事狡猾地抹去自己的行踪。
+> “休姆曾多次受到怀疑。但警方始终未能掌握任何指控他的确凿证据。伦敦海尔斯伯里画廊（Hailesbury gallery）失窃一案——名画家惠斯勒（Whistler）所绘温特顿公爵夫人（Duchess of Winterton）的著名肖像被人从画框上割走——追查的线索几乎延伸到他的门前。可就在案子可以坐实之前，线索断了，他得以脱身。一般认为此案由他策划，由一名同伙执行。另有几起性质类似、但分量较轻的事件，也都记在他的名下。不过，即便他插手其中，也总有本事狡猾地抹去自己的行踪。
 
-> "他嗜酒成性，脾气暴烈，据称有一种十足的天赋：善于发觉相识者痛处的所在，继而加以撩拨，纯粹以看人辗转难堪为乐。克里斯蒂广场一带人人厌憎他，正是因为这个习性。
+> “他嗜酒成性，脾气暴烈，据称有一种十足的天赋：善于发觉相识者痛处的所在，继而加以撩拨，纯粹以看人辗转难堪为乐。克里斯蒂广场一带人人厌憎他，正是因为这个习性。
 
-> "他生活放纵，一掷千金，痴迷音乐。"
+> “他生活放纵，一掷千金，痴迷音乐。”
 
 ===Original===
 Ashton-Kirk laid down the sheets and threw away his cigar.
@@ -810,11 +810,11 @@ He arose to his feet, a pleased light in his eye, and began walking up and down 
 ===Chinese===
 阿什顿·柯克放下那几页纸，把雪茄扔了。
 
-"正如富勒所说，休姆先生似乎是个有声有色的角色。而且显然，他若在艾伦·莫里斯先生身上抓住了什么把柄，多半会搅得人家鸡犬不宁。"
+“正如富勒所说，休姆先生似乎是个有声有色的角色。而且显然，他若在艾伦·莫里斯先生身上抓住了什么把柄，多半会搅得人家鸡犬不宁。”
 
 他一跃而起，眼中闪着欣喜的光，开始在屋里踱来踱去。
 
-"多半到头来不过是桩小事，被莫里斯的恐惧抬举到了悲剧的高度。可是不知怎的，这案子的各个环节似乎拼合得颇有指望。一想到可能要与戴维·珀特尔·休姆先生交一交手，我心里就有几分快意。"
+“多半到头来不过是桩小事，被莫里斯的恐惧抬举到了悲剧的高度。可是不知怎的，这案子的各个环节似乎拼合得颇有指望。一想到可能要与戴维·珀特尔·休姆先生交一交手，我心里就有几分快意。”
 
 ===Original===
 For a full hour, Ashton-Kirk moved up and down the library, his eyes half closed, varying expressions appearing and disappearing upon his face. At length there came a smile of satisfaction and he paused in his pacing.
@@ -832,15 +832,15 @@ The dull gray of a damp spring morning was peering in at his window when he awok
 ===Chinese===
 足足有一个钟头，阿什顿·柯克在书房里踱来踱去，双眼半阖，种种神情在他脸上此起彼伏。末了，一丝满意的微笑浮了上来，他停住了脚步。
 
-"多半就是这么回事，"他说，"无论如何，这也是个十分有利的巧合。不过，要坐实这一点，光凭伯吉斯和富勒那份仓促写就的报告还不够，我还得掌握更多情况。是的，这桩事看来会很有意思。"
+“多半就是这么回事，”他说，“无论如何，这也是个十分有利的巧合。不过，要坐实这一点，光凭伯吉斯和富勒那份仓促写就的报告还不够，我还得掌握更多情况。是的，这桩事看来会很有意思。”
 
 说罢，他回房安歇去了。
 
 他一觉醒来，窗外正探进春天潮湿清晨的暗灰色光。就着这光线他知道，离平日起身还有好几个钟头。有什么东西把他惊醒了；却又说不上是什么。他在床上坐起身来，就在这时，一阵压抑而绵长的铃声传了过来。
 
-"是电话。"他说。
+“是电话。”他说。
 
-"铃儿——铃儿！"它执拗地响个不停。接着又是一阵："铃儿铃儿——铃铃铃！铃儿——铃儿！"
+“铃儿——铃儿！”它执拗地响个不停。接着又是一阵：“铃儿铃儿——铃铃铃！铃儿——铃儿！”
 
 ===Original===
 Ashton-Kirk heard a door open and close softly on the floor above; then slippered feet came pat-patting down the stairs. The wild rattle of the bell suddenly stopped; a muffled voice could be heard protesting dismally against the din. But suddenly the vague complaint gave way to a higher note.
@@ -858,15 +858,15 @@ The padded steps swiftly approached his door; a sharp knock sounded on the panel
 ===Chinese===
 阿什顿·柯克听见楼上一扇门轻轻地开了又关；随后，趿着拖鞋的脚步啪嗒啪嗒下了楼梯。铃声的狂噪戛然而止；一个含混的声音在低声嘟囔，苦巴巴地抱怨这番吵闹。可忽然间，那含糊的诉苦变了调门，陡然拔高。
 
-"是报警，"阿什顿·柯克说，"出事了。"
+“是报警，”阿什顿·柯克说，“出事了。”
 
 他抬手拧亮了悬在头顶的那只电灯泡；然后像土耳其人那样盘腿坐定，静静地等着。
 
 拖鞋的脚步声迅速来到他门前；门板上响起急促的敲击。
 
-"什么事？"年轻人问。
+“什么事？”年轻人问。
 
-"先生，有紧急电话，"斯图姆夫（Stumph）的声音传来，"在电话里。是昨天打来过的那位小姐——维尔小姐。"
+“先生，有紧急电话，”斯图姆夫（Stumph）的声音传来，“在电话里。是昨天打来过的那位小姐——维尔小姐。”
 
 ===Original===
 Ashton-Kirk slipped from the bed; a step brought him to the door, which he threw open.
@@ -884,15 +884,15 @@ There was a small, gasping exclamation from the wire, a sort of breath-catching 
 ===Chinese===
 阿什顿·柯克翻身下床；一步跨到门前，把门猛地拉开。
 
-"很好，斯图姆夫，"他平静地说，"你可以回去睡了。"
+“很好，斯图姆夫，”他平静地说，“你可以回去睡了。”
 
 那位面孔严肃的德国人木然地顺着走廊走开了；年轻人趿上一双毡拖鞋；走进书房，他把分离式听筒贴在耳边，语气平稳地说：
 
-"喂，维尔小姐？"
+“喂，维尔小姐？”
 
 线路那头传来一声细弱的、透不过气的惊呼，那种屏住呼吸的颤音，像剧烈奔跑过后的喘息。随后，伊迪丝·维尔开口了，声音发颤，满含恐惧：
 
-"哦！是您吗！我真高兴——真高兴！"
+“哦！是您吗！我真高兴——真高兴！”
 
 ===Original===
 “Get a firm grip on yourself,” advised Ashton-Kirk. “If anything has happened we can no doubt remedy it.”
@@ -908,17 +908,17 @@ The investigator felt the blood prickle beneath his skin. However, his voice was
 “The man whom I told you about yesterday﻿—the numismatist, Hume.”
 
 ===Chinese===
-"先牢牢稳住自己，"阿什顿·柯克劝道，"不管出了什么事，我们多半都有办法补救。"
+“先牢牢稳住自己，”阿什顿·柯克劝道，“不管出了什么事，我们多半都有办法补救。”
 
 线路上传来一串呜呜咽咽的抽泣；姑娘显然已经撑不住，哭出声来。阿什顿·柯克没有作声；他耐心地等着。终于，她再一次开了口。
 
-"出了的事*永远*无法补救。"接着，她的声音低得几乎接不住那上气不接下气的话语。"有人被谋杀了。"
+“出了的事*永远*无法补救。”接着，她的声音低得几乎接不住那上气不接下气的话语。“有人被谋杀了。”
 
 侦探觉得血在皮下发麻。不过，他回答时声音依然平稳；他冷静运转的头脑，把她极力传导过来的恐惧甩脱了。
 
-"谁被谋杀了？"他问。
+“谁被谋杀了？”他问。
 
-"就是我昨天跟您讲过的那个人——那个钱币商，休姆。"
+“就是我昨天跟您讲过的那个人——那个钱币商，休姆。”
 
 ===Original===
 “Ah!” Ashton-Kirk drew in a long breath and his eyes began to glow. There was an instant’s pause, then he said: “The hour is rather unconventional; but if you will receive me, I’ll have you tell me about this matter privately and at once.”
@@ -934,17 +934,17 @@ He hung up the receiver and touched one of the buttons. When Stumph came, he sai
 “Yes, sir.”
 
 ===Chinese===
-"啊！"阿什顿·柯克长吸一口气，两眼开始放光。片刻的停顿之后，他说："这个钟点实在不合常轨；不过，您若肯见我，我想请您立刻私下里把这件事讲给我听。"
+“啊！”阿什顿·柯克长吸一口气，两眼开始放光。片刻的停顿之后，他说：“这个钟点实在不合常轨；不过，您若肯见我，我想请您立刻私下里把这件事讲给我听。”
 
-"务必请来，"她急切地答道，"我正要央求您来呢。"
+“务必请来，”她急切地答道，“我正要央求您来呢。”
 
-"半小时后到，"他简短地说，"再见。"
+“半小时后到，”他简短地说，“再见。”
 
 他挂上听筒，按了一下其中一只按钮。斯图姆夫来了，他说：
 
-"往我的浴缸里放冷水。然后赶紧吩咐备车。"
+“往我的浴缸里放冷水。然后赶紧吩咐备车。”
 
-"是，先生。"
+“是，先生。”
 
 ===Original===
 “Afterwards you can lay out a rough suit, heavy shoes and a soft hat.”
@@ -958,13 +958,13 @@ Within twenty minutes Ashton-Kirk ran down the steps and sprang into the powerfu
 She sat down and motioned him to a chair; he studied her with some surprise; the transition from wild terror to her present calm was most notable.
 
 ===Chinese===
-"回头再给我摆出一身便装、一双厚底鞋和一顶软帽。"
+“回头再给我摆出一身便装、一双厚底鞋和一顶软帽。”
 
-"马上照办，先生。"
+“马上照办，先生。”
 
 二十分钟之内，阿什顿·柯克奔下台阶，一跃坐进那辆等候他的、外形威猛的汽车；半小时的期限还绰绰有余，他已按响了那座大理石宫殿的门铃——那是那位钢铁大亨在生命最后几年里建造的宅邸。一个睡眼惺忪的男仆又惊又恼地放他进来。维尔小姐在门厅迎住他，显得格外高挑，脸色十分苍白。尽管苍白，她看上去却相当镇定，甚至还面带微笑。
 
-"哦，这么一大早，又赶上这么个阴沉沉的早晨，把您折腾出来，真是过意不去，"她轻快地说着，把他领进旁边的一个房间。"这天气肯定潮得厉害。"
+“哦，这么一大早，又赶上这么个阴沉沉的早晨，把您折腾出来，真是过意不去，”她轻快地说着，把他领进旁边的一个房间。“这天气肯定潮得厉害。”
 
 她坐下来，示意他落座；他有些惊异地端详着她；从极度惊恐到此刻的平静，这转变实在惹眼。
 
@@ -980,15 +980,15 @@ She held up her hand for him to stop. A strong shudder seemed to run through her
 “Yes, yes,” she said, her voice perfectly under control. “He is dead﻿—shockingly murdered. What I mean is, that while the event is very dreadful﻿—still, it does not really concern me more than any other crime of the same nature which we see staring at us from the columns of the newspapers every day. This man’s being in my mind so much of late caused me to become unnerved when I heard the news.”
 
 ===Chinese===
-"显然，镇定已经恢复了，"阿什顿·柯克暗自想道，"她仍在害怕，但不知为了什么，一心想把它藏起来。"
+“显然，镇定已经恢复了，”阿什顿·柯克暗自想道，“她仍在害怕，但不知为了什么，一心想把它藏起来。”
 
-"今天早晨，"维尔小姐说，笑声听来毫无破绽，"我发觉自己终究不过是个女人。这桩——这桩可怕的事把我吓坏了，一时竟不知如何是好。我的头一个冲动就是给您打电话，我也照着做了。可是，"她做了个优美的手势，表示歉意，"等我多少镇定下来，便发觉自己白白打扰了您。"
+“今天早晨，”维尔小姐说，笑声听来毫无破绽，“我发觉自己终究不过是个女人。这桩——这桩可怕的事把我吓坏了，一时竟不知如何是好。我的头一个冲动就是给您打电话，我也照着做了。可是，”她做了个优美的手势，表示歉意，“等我多少镇定下来，便发觉自己白白打扰了您。”
 
-"您该不是说，休姆终究并没有——"
+“您该不是说，休姆终究并没有——”
 
 她抬手止住了他的话。一阵剧烈的战栗似乎贯穿了她的全身；她低下头去，不让灯光太强烈地照在自己脸上。但片刻之后，她便恢复了过来。
 
-"是的，是的，"她说，嗓音控制得滴水不漏。"他是死了——被人残忍地谋杀了。我的意思是，这件事固然可怕——可说到底，它同我们每天从报纸栏目里瞪眼望着我们的其他同类罪行一样，跟我并没有更深的干系。只因近来这个人老在我心里盘桓，我听到消息时才乱了方寸。"
+“是的，是的，”她说，嗓音控制得滴水不漏。“他是死了——被人残忍地谋杀了。我的意思是，这件事固然可怕——可说到底，它同我们每天从报纸栏目里瞪眼望着我们的其他同类罪行一样，跟我并没有更深的干系。只因近来这个人老在我心里盘桓，我听到消息时才乱了方寸。”
 
 ===Original===
 “When did it occur?”
@@ -1004,17 +1004,17 @@ There was a scarcely perceptible hesitancy; then she answered:
 “Through the newspapers. We were returning from Mrs. Barron’s about three o’clock. The papers had just come out, and I felt a curiosity to see them wet from the press. When I reached home the first thing that caught my eye was the account of Hume’s death.”
 
 ===Chinese===
-"事情是什么时候发生的？"
+“事情是什么时候发生的？”
 
-"午夜之后的某个时候。"
+“午夜之后的某个时候。”
 
 一阵沉默。维尔小姐站起身，开始在屋里踱步。披在身上的白色长斗篷滑落下来；她穿着一身舞会礼服，裸露的双臂和肩膀在灯光下闪着耀眼的光。
 
-"您是怎么听说的？"阿什顿·柯克问。
+“您是怎么听说的？”阿什顿·柯克问。
 
 几乎难以察觉地迟疑了一下；随后她答道：
 
-"看报纸知道的。我们大约三点钟从巴伦太太（Mrs. Barron）家回来。报纸刚刚印出来，我起了好奇心，想看看油墨未干的报纸。一到家，头一样撞进眼帘的，就是休姆死讯的报道。"
+“看报纸知道的。我们大约三点钟从巴伦太太（Mrs. Barron）家回来。报纸刚刚印出来，我起了好奇心，想看看油墨未干的报纸。一到家，头一样撞进眼帘的，就是休姆死讯的报道。”
 
 ===Original===
 “Did you call me up at once?”
@@ -1030,17 +1030,17 @@ She paused in her pacing, and turned upon him a startled look.
 “You do not mean to go there﻿—to Christie Place,” she said.
 
 ===Chinese===
-"您立刻就给我打电话了吗？"
+“您立刻就给我打电话了吗？”
 
-"是的。正如我所说，这是我脑子里冒出的头一个念头。再一次请您原谅，我白白打扰了您。"
+“是的。正如我所说，这是我脑子里冒出的头一个念头。再一次请您原谅，我白白打扰了您。”
 
 阿什顿·柯克摆摆手，把这话挡了回去。
 
-"说不定这件事到头来会有几处有意思的地方，"他说，"考虑到这种可能，能这么早赶到现场，我倒是喜多于憾。"
+“说不定这件事到头来会有几处有意思的地方，”他说，“考虑到这种可能，能这么早赶到现场，我倒是喜多于憾。”
 
 她踱步的动作停住了，朝他投来一记惊惶的目光。
 
-"您不会是要去那里——去克里斯蒂广场吧，"她说。
+“您不会是要去那里——去克里斯蒂广场吧，”她说。
 
 ===Original===
 “I may as well. I may be of use.” He looked at her for a moment steadily, then asked: “Do you know of any reason why I should not go?”
@@ -1054,15 +1054,15 @@ She laughed lightly; a smile flitted across his keen face, as he rose and said:
 “What has happened may make a change in the affairs of Allan Morris.”
 
 ===Chinese===
-"我是要去。也许能派上用场。"他目不转睛地看了她片刻，然后问道："您可知道有什么理由，叫我不该去？"
+“我是要去。也许能派上用场。”他目不转睛地看了她片刻，然后问道：“您可知道有什么理由，叫我不该去？”
 
 那惊惶的神色霎时消散；一抹淡淡的微笑点亮了苍白的脸。
 
-"当然没有，"她嚷道，"您对可怕的事情感兴趣——我把这个忘了。我想您*确实*相当高兴呢；我不该讨您的原谅，倒该等着受您的夸奖，因为我给您送上了这么一桩案子。"
+“当然没有，”她嚷道，“您对可怕的事情感兴趣——我把这个忘了。我想您*确实*相当高兴呢；我不该讨您的原谅，倒该等着受您的夸奖，因为我给您送上了这么一桩案子。”
 
 她轻轻笑了；一缕笑影掠过他敏锐的面孔，他站起身来说：
 
-"出了的这件事，说不定会改变艾伦·莫里斯的境况。"
+“出了的这件事，说不定会改变艾伦·莫里斯的境况。”
 
 ===Original===
 She came to him and laid a hand upon his arm. Her coolness won his admiration.
@@ -1078,13 +1078,13 @@ But behind all this, Ashton-Kirk could detect something else. The almost swoonin
 ===Chinese===
 她走到他跟前，一只手搭上他的手臂。她的沉着令他钦佩。
 
-"我求您忘掉我昨天对您说的一切，"她说，"我忧思得太久了，竟开始臆想出种种绝无可能的事情。如今我看得非常清楚，这个姓休姆的人，同莫里斯先生绝没有什么要紧的牵连。那不过是场想入非非——一种相当愚蠢的幻觉，而且荒诞不经。"
+“我求您忘掉我昨天对您说的一切，”她说，“我忧思得太久了，竟开始臆想出种种绝无可能的事情。如今我看得非常清楚，这个姓休姆的人，同莫里斯先生绝没有什么要紧的牵连。那不过是场想入非非——一种相当愚蠢的幻觉，而且荒诞不经。”
 
 她的神态里有种甜美的认真；那潜藏的微笑仍在唇边流连。仿佛理性的回归驱走了前一天的恐惧——那个惊惶的姑娘，已经让位给一位明理的女子。
 
 但在这一切的背后，阿什顿·柯克察觉到了别的东西。电话里那位姑娘那近乎昏厥的恐怖依然存在——固然被牢牢地压制着，却确凿无疑地存在。她唇边含着笑，眼睛有时却泄露了底细；她周身绷着一股几乎要尖叫出来的紧张。她道别时语气轻柔亲切；她落落大方地伸出手，感谢他的关心。她的举止没有一丝匆促；一切都从容而舒缓。然而他感觉得到，倘若她任凭满心的冲动行事，她会一把抓住他的肩膀，把他推出房间去，好让自己独自留下。
 
-"独自留下——去想心事，"他在路边上车时说道，"可想的是什么呢？"他大声吩咐司机："克里斯蒂广场。"
+“独自留下——去想心事，”他在路边上车时说道，“可想的是什么呢？”他大声吩咐司机：“克里斯蒂广场。”
 
 ===Original===
 By this time the early workers were beginning to thicken in the street; street cars were more frequent; the dull night hum of the city was growing in volume. The spark had set the car’s engine throbbing heavily, and the driver was about to start when a second vehicle drew up and Ashton-Kirk found himself looking into the alarmed face of young Pendleton.
@@ -1102,13 +1102,13 @@ A look of relief crossed Pendleton’s face.
 ===Chinese===
 这时候，早班做工的人开始在街上稠密起来；有轨电车也更频繁了；这座城市夜晚低沉的嗡嗡声正渐渐变响。火星一打，汽车的引擎便沉重地突突跳动起来，司机正要发车，第二辆车驶到了旁边，阿什顿·柯克发觉自己正对上年轻的彭德尔顿（Pendleton）一张惊惶的脸。
 
-"天哪，柯克！"来人跳下车嚷道，"出了什么要紧的事吗？"
+“天哪，柯克！”来人跳下车嚷道，“出了什么要紧的事吗？”
 
-"对谁出了事？"侦探平静地问，双眼盯住年轻人的脸。
+“对谁出了事？”侦探平静地问，双眼盯住年轻人的脸。
 
-"当然是伊迪丝啦。有人见到过她吗？"
+“当然是伊迪丝啦。有人见到过她吗？”
 
-"我刚从她那儿离开；她好像有点心绪不宁，但人完全好好的。"
+“我刚从她那儿离开；她好像有点心绪不宁，但人完全好好的。”
 
 一副宽慰的神色掠过彭德尔顿的脸。
 
@@ -1126,17 +1126,17 @@ Ashton-Kirk looked at him keenly.
 “I haven’t had breakfast,” said Pendleton; “but there’s always something piquant to your little affairs. I’ll go you.”
 
 ===Chinese===
-"哦！"他说，"那就好。我正开始疑心出了事。您瞧，"说到这里他压低了声音，"午夜前后我还在巴伦太太家同她跳舞；两点钟光景，她的姨妈佩奇太太（Mrs. Page）焦灼不安地来找我，说她奇怪地不见了。她一句话没留，就悄悄躲到什么地方去了。"
+“哦！”他说，“那就好。我正开始疑心出了事。您瞧，”说到这里他压低了声音，“午夜前后我还在巴伦太太家同她跳舞；两点钟光景，她的姨妈佩奇太太（Mrs. Page）焦灼不安地来找我，说她奇怪地不见了。她一句话没留，就悄悄躲到什么地方去了。”
 
 阿什顿·柯克锐利地看了他一眼。
 
-"不用说，找回她是我的本分，"彭德尔顿说；"可我白费了力气。她的车已经开走了，司机说维尔小姐一点钟光景叫了车；还说她是独自一人乘车走的。
+“不用说，找回她是我的本分，”彭德尔顿说；“可我白费了力气。她的车已经开走了，司机说维尔小姐一点钟光景叫了车；还说她是独自一人乘车走的。
 
-"听了这个消息，佩奇太太难受得不行，我便用自己的车把她送回了这里的家。接着我出门做了一番茫无头绪的搜寻。这事又要守口如瓶，我又不许向任何人打听，您可以想象，我还能有多大作为。不过她既然在家，那就没事了。一看见您，我还当事情证明果真出了可怕的变故，是他们把您请来的。"
+“听了这个消息，佩奇太太难受得不行，我便用自己的车把她送回了这里的家。接着我出门做了一番茫无头绪的搜寻。这事又要守口如瓶，我又不许向任何人打听，您可以想象，我还能有多大作为。不过她既然在家，那就没事了。一看见您，我还当事情证明果真出了可怕的变故，是他们把您请来的。”
 
-"倒*确实*是有人请我，"阿什顿·柯克淡淡地说，"不过不是去寻维尔小姐。快上车，跟我一道走；我有一件小事，你兴许会感兴趣。"
+“倒*确实*是有人请我，”阿什顿·柯克淡淡地说，“不过不是去寻维尔小姐。快上车，跟我一道走；我有一件小事，你兴许会感兴趣。”
 
-"我还没吃早饭呢，"彭德尔顿说；"不过您那些小事，向来都有滋有味。我奉陪。"
+“我还没吃早饭呢，”彭德尔顿说；“不过您那些小事，向来都有滋有味。我奉陪。”
 
 ===Original===
 He dismissed his own car and climbed into that of his friend. As they whirled up the street, Ashton-Kirk suddenly directed his driver to stop. Then he called to a man with a great bundle of newspapers who stood calling them monotonously upon a corner.
@@ -1156,13 +1156,13 @@ Pendleton looked at him with mock disapproval.
 
 车子重新开动，侦探埋头翻看他买下的那摞报纸。他目光老练，一页页扫过去却一无所获；末了他把报纸往车底板上一拂。他的唇边浮着微笑——那是仿佛得到际遇之神颔首嘉许的人的微笑。
 
-"早晨日报的第一版没什么看头，"他说，"一桩不小的罪行可以在午夜与黎明之间犯下，而直到后出的几版，报上才见得着一行有关的铅字。"
+“早晨日报的第一版没什么看头，”他说，“一桩不小的罪行可以在午夜与黎明之间犯下，而直到后出的几版，报上才见得着一行有关的铅字。”
 
 彭德尔顿佯作不以为然地看着他。
 
-"照这么说，"他说，"人家还当您本来指望在这些东西里找到一段这样的罪案记述呢，"他指了指扔在一旁的报纸。
+“照这么说，”他说，“人家还当您本来指望在这些东西里找到一段这样的罪案记述呢，”他指了指扔在一旁的报纸。
 
-"我本来是有理由这么指望的，"阿什顿·柯克答道，"而且是十分充足的理由。可是，"他轻轻一笑，"尽管如此，我总有一种说不清的预感，觉得自己*不会*找到。这话听来也许有点玄；却是千真万确。"
+“我本来是有理由这么指望的，”阿什顿·柯克答道，“而且是十分充足的理由。可是，”他轻轻一笑，“尽管如此，我总有一种说不清的预感，觉得自己*不会*找到。这话听来也许有点玄；却是千真万确。”
 
 ===Original===
 “The account was to have been of a murder,” accused Pendleton. “I can see it in your face, so don’t take the trouble to deny it. I had hoped that your plunge into what you styled the ‘literature of assassination’ would not last﻿—that a good night’s rest would turn your thoughts into another groove.”
@@ -1178,17 +1178,17 @@ He crossed his legs and pursed up his lips.
 “There is not a great deal to tell,” said Ashton-Kirk. “A man has been murdered in Christie Place. It happens that I have an interest in the matter; otherwise I would not think of dipping into it.”
 
 ===Chinese===
-"您指望看到的是一篇凶杀案的记述，"彭德尔顿指控道，"您脸上写着呢，不必费神否认了。我本来希望，您一头扎进您所谓的‘刺杀文学’不过是三分钟热度——睡上一夜好觉，您的念头就会拐进另一条辙里。"
+“您指望看到的是一篇凶杀案的记述，”彭德尔顿指控道，“您脸上写着呢，不必费神否认了。我本来希望，您一头扎进您所谓的‘刺杀文学’不过是三分钟热度——睡上一夜好觉，您的念头就会拐进另一条辙里。”
 
-"也许本来会是这样，"阿什顿·柯克说，"可这中间偏偏出了事。"
+“也许本来会是这样，”阿什顿·柯克说，“可这中间偏偏出了事。”
 
-"而事已至此，您竟没有丝毫不快。这大概正是整件事里最叫人难受的地方。非但如此，您看上去还挺高兴。当然啦，出一两桩稀奇古怪的凶杀案，本是世事常情；可谁也不会料到自己亲近的人会牵连进去。这叫人心神不定。"
+“而事已至此，您竟没有丝毫不快。这大概正是整件事里最叫人难受的地方。非但如此，您看上去还挺高兴。当然啦，出一两桩稀奇古怪的凶杀案，本是世事常情；可谁也不会料到自己亲近的人会牵连进去。这叫人心神不定。”
 
 他跷起二郎腿，噘起了嘴唇。
 
-"要是您不介意，"他又说，"既然我已经把话表明，接下来就请讲讲您心中所谋这件事的详情吧。"
+“要是您不介意，”他又说，“既然我已经把话表明，接下来就请讲讲您心中所谋这件事的详情吧。”
 
-"可讲的并不算多，"阿什顿·柯克说，"克里斯蒂广场死了一个人，是被谋杀的。碰巧我对这件事有几分关切；不然，我才不会想到去插手。"
+“可讲的并不算多，”阿什顿·柯克说，“克里斯蒂广场死了一个人，是被谋杀的。碰巧我对这件事有几分关切；不然，我才不会想到去插手。”
 
 ===Original===
 Pendleton looked at him reproachfully.
@@ -1206,15 +1206,15 @@ About midway in the block a small group stood about a doorway; from a window abo
 ===Chinese===
 彭德尔顿带着责备的神气望着他。
 
-"这么说到底，"他嚷道，"您不过是个半吊子！抽象的凶杀倒还罢了，可一碰上实实在在的例子，您就打退堂鼓。我可真是看错了人！"
+“这么说到底，”他嚷道，“您不过是个半吊子！抽象的凶杀倒还罢了，可一碰上实实在在的例子，您就打退堂鼓。我可真是看错了人！”
 
 克里斯蒂广场在西边隔着一段距离，从一条行人熙攘的大街岔出去。它最惹眼之处，是两侧张扬开去、多如荒草的广告招牌。那些楼房显然按楼层出租，各家租户都想在向过往路人昭示营生上压过邻居一头。底层楼面大都开着小杂货铺、小百货店、理发店、糖果铺之类。
 
-"好一个拥挤狭窄的小地方，"彭德尔顿在车子拐进这条街时评道。街上的空气，在他觉来沉甸甸的。
+“好一个拥挤狭窄的小地方，”彭德尔顿在车子拐进这条街时评道。街上的空气，在他觉来沉甸甸的。
 
 街区中段，一小群人围在一个门口；上方的一扇窗外，悬挂着一块招牌，写着休姆的名号。汽车在此停下；阿什顿·柯克和朋友下了车；门口的人群闪开一条缝，一个大个子迎上前来。
 
-"哎呀，你好啊，"他热络地说，"真没想到会是你。这消息你是怎么听来的？"
+“哎呀，你好啊，”他热络地说，“真没想到会是你。这消息你是怎么听来的？”
 
 ===Original===
 “Good morning, Osborne,” said Ashton-Kirk, shaking the big man’s hand. “I’m glad to find you in charge. I got it in an unusual sort of way, and came down to have a look.”
@@ -1230,17 +1230,17 @@ Ashton-Kirk looked vastly pleased.
 “Sure,” answered the other readily. “Only don’t pull things around any. That young fellow that they’ve elected coroner is awful touchy about such things. He wants to be first always.”
 
 ===Chinese===
-"早上好，奥斯本（Osborne），"阿什顿·柯克握住大个子的手说，"很高兴主持其事的正是你。我从一个不寻常的渠道得了信儿，特意下来看看。"
+“早上好，奥斯本（Osborne），”阿什顿·柯克握住大个子的手说，“很高兴主持其事的正是你。我从一个不寻常的渠道得了信儿，特意下来看看。”
 
 奥斯本虽穿着便衣，却浑身透着警察的气派。他那四方的脸膛、高大的身架、倔强的神情，不知怎的，把这一点表白得同言语一样明白。
 
-"那一定很不寻常，"他说，"因为连记者们都还没得到信儿；局长没到之前，总局一直瞒着这事。"
+“那一定很不寻常，”他说，“因为连记者们都还没得到信儿；局长没到之前，总局一直瞒着这事。”
 
 阿什顿·柯克显得大为受用。
 
-"好极了，"他对彭德尔顿说，"趁现场还没失掉罪案的气氛，咱们先去看一看。"然后转向奥斯本："可以上去吗？"
+“好极了，”他对彭德尔顿说，“趁现场还没失掉罪案的气氛，咱们先去看一看。”然后转向奥斯本：“可以上去吗？”
 
-"当然，"对方爽快地答道，"只是别把东西翻来挪去。他们新选出来的那位验尸官，年纪轻轻的，对这类事情挑剔得很。他凡事都要抢头一份。"
+“当然，”对方爽快地答道，“只是别把东西翻来挪去。他们新选出来的那位验尸官，年纪轻轻的，对这类事情挑剔得很。他凡事都要抢头一份。”
 
 ===Original===
 “Nothing of importance shall be disturbed,” promised Ashton-Kirk. Then motioning Pendleton to follow, he ascended the flight that led to the second floor.
@@ -1256,7 +1256,7 @@ It was narrow and dusty, as Miss Vale had said. The walls were smutted, the hand
  Art Curiosities
 
 ===Chinese===
-"要紧的东西一概不会惊动，"阿什顿·柯克保证道。随后他示意彭德尔顿跟上，登上了通往二楼的楼梯。
+“要紧的东西一概不会惊动，”阿什顿·柯克保证道。随后他示意彭德尔顿跟上，登上了通往二楼的楼梯。
 
 楼梯正如维尔小姐所说，又窄又满是灰尘。墙上蒙着污迹，扶手摸上去发黏，空气陈腐。一条昏暗无窗的过道直通楼身深处；前头一扇磨砂玻璃门透进一方天光。就在这扇门上，可以清清楚楚读到几行字：
 
@@ -1284,13 +1284,13 @@ Ashton-Kirk turned the knob of the door nearest, the one with the lettering upon
 ===Chinese===
 楼梯口站着一名警察，散漫自在地抽着雪茄。
 
-"行啊，"他说，"既然奥斯本放你们上来，我没话说。他是头儿。"
+“行啊，”他说，“既然奥斯本放你们上来，我没话说。他是头儿。”
 
-"这地方你们查看过了吗？"
+“这地方你们查看过了吗？”
 
-"只大致看了一眼。这一层布置成了公寓。所有的房间都归休姆一人住。尸体，"他指了指前面那间屋，"在里头。"
+“只大致看了一眼。这一层布置成了公寓。所有的房间都归休姆一人住。尸体，”他指了指前面那间屋，“在里头。”
 
-"多谢。"
+“多谢。”
 
 阿什顿·柯克拧开了最近那扇门的把手，就是写着字的那扇。房间没有窗户；侦探关上门，点亮了煤气灯。
 
@@ -1306,15 +1306,15 @@ Pictures hung about upon the walls and stood packed in corners; statues of bronz
 “I had heard that Hume was wealthy,” commented Ashton-Kirk. “And this seems to prove it. This room contains value enough to satisfy a fairly reasonable person.”
 
 ===Chinese===
-"稍等一下，"他说。
+“稍等一下，”他说。
 
 通向前面那间屋的那扇门敞开着。他穿过门去，片刻不见；回来时，脸上的神情绷紧了，目光迅疾而热切。
 
-"要我说，这是一间储藏室，"彭德尔顿说。
+“要我说，这是一间储藏室，”彭德尔顿说。
 
 墙上四处挂着画，墙角堆着装箱打捆的画；青铜的、大理石的、石膏的雕像随处可见；黄铜浅浮雕、东方图样而价值不菲的地毯、古代盔甲、钱币柜、厚重的集邮册、日本的绘画和雕刻，还有一大堆新奇贵重的物件，把每一寸地方都塞得满满当当。
 
-"我早就听说休姆有钱，"阿什顿·柯克评道，"看来这屋子便是明证。这一间里的货色，足够让一个相当知道好歹的人心满意足了。"
+“我早就听说休姆有钱，”阿什顿·柯克评道，“看来这屋子便是明证。这一间里的货色，足够让一个相当知道好歹的人心满意足了。”
 
 ===Original===
 The two young men passed through into what appeared to be a kitchen. There was an ill kept range upon one side cluttered with cooking things. A bare oaken table of the Jacobean period held the remains of a meal. A massive Dutch sideboard, covered with beautiful carving, stood facing them; every inch of available space upon it was crowded with bottles, decanters and glasses.
@@ -1330,11 +1330,11 @@ But Ashton-Kirk was paying little attention to the things that appalled Pendleto
 ===Chinese===
 两个年轻人穿过去，走进一间看似厨房的屋子。一侧有一座打理得潦草的炉灶，炊具堆得乱七八糟。一张光素的詹姆斯一世时代（Jacobean）橡木桌上，残留着一顿饭的狼藉。一只雕工精美的荷兰式大餐具柜迎面而立；柜面上每一寸可用之地，都挤满了酒瓶、细颈瓶和玻璃杯。
 
-"至少看得出来，这位先生并不反对时不时抿上一口，"彭德尔顿说。"而且他的品味还相当内行呢，"他仔细检视着餐具柜里的东西。"再好的酒，于他也不嫌好。"
+“至少看得出来，这位先生并不反对时不时抿上一口，”彭德尔顿说。“而且他的品味还相当内行呢，”他仔细检视着餐具柜里的东西。“再好的酒，于他也不嫌好。”
 
 再往里是一间卧室。床是一张大得出格的佛兰德斯式样，同样雕工繁复；床上张着一顶铺开的热那亚式华盖，因久失照料，已经积灰破旧。疏于打理的地板上铺着华贵的旧地毯；一张漂亮的路易十五式（Louis Quinze）桌子，桌面上满是杯底烙下的变色圆印，雪茄点燃的烟头还在上面烫出点点焦疤。
 
-"王侯的床，公爵的地毯，"彭德尔顿义愤填膺地说，"却糟蹋得像运煤工在使唤它们。瞧这张桌子，真正是造孽。它的主人若是遭了谋杀，我一点不奇怪。说不定是哪位痛心疾首的雅物爱好者，自己动手执行了法律的裁决。"
+“王侯的床，公爵的地毯，”彭德尔顿义愤填膺地说，“却糟蹋得像运煤工在使唤它们。瞧这张桌子，真正是造孽。它的主人若是遭了谋杀，我一点不奇怪。说不定是哪位痛心疾首的雅物爱好者，自己动手执行了法律的裁决。”
 
 可阿什顿·柯克对那些叫彭德尔顿惊骇的东西，并没有多少留意。
 
@@ -1350,15 +1350,15 @@ The pictures, mostly engravings, but with here and there a painting, were strewn
 “General Anthony Wayne,” said Ashton-Kirk, softly.
 
 ===Chinese===
-"瞧，"他说。
+“瞧，”他说。
 
 他指的是墙壁。到处都有灰泥破损，仿佛钉在上面的什么东西被人猛地扯了下来。有一处，一只空画框歪歪斜斜地挂在钩子上，玻璃已经粉碎。彭德尔顿又看见屋里四处散落着别的空画框，每一只的玻璃都已破碎，画都被人扯走，不由得惊呼出声：
 
-"哎呀！有人把它们扯下来砸了个稀烂。这可真是桩怪事！"
+“哎呀！有人把它们扯下来砸了个稀烂。这可真是桩怪事！”
 
 那些画散落一地，多为版画，间或也夹着一两幅油画。阿什顿·柯克小心翼翼地把它们拾起来，摊在桌上。这些画出自各家手笔，但描绘的无疑是同一个人——一个英俊而刚毅的男子，身穿华盛顿麾下军官的军装。
 
-"安东尼·韦恩将军（General Anthony Wayne），"阿什顿·柯克轻声说。
+“安东尼·韦恩将军（General Anthony Wayne），”阿什顿·柯克轻声说。
 
 ===Original===
 There was something in the tone that made Pendleton look at him swiftly. The splendid head was bent over the portraits; eagerness blazed in the dark eyes; the keen face was rigid with interest.
@@ -1376,15 +1376,15 @@ Pendleton gazed at the pictures that remained upon the walls. Two were of fine l
 ===Chinese===
 这语气里的某种东西，让彭德尔顿迅速看了他一眼。那颗高贵的头颅正俯在画像上；黑眼睛里燃着渴望；敏锐的面孔因兴味而绷得紧紧的。
 
-"你以为是哪个酒鬼一时发疯干的？"彭德尔顿问，多半是想听听朋友的见解。
+“你以为是哪个酒鬼一时发疯干的？”彭德尔顿问，多半是想听听朋友的见解。
 
 可阿什顿·柯克摇了摇头。
 
-"恰恰相反，这件事透着一层隐约的意味，"他说，"这间屋子的墙上原有十七幅画；十四幅已被扯下毁掉；另外三幅原封未动。"
+“恰恰相反，这件事透着一层隐约的意味，”他说，“这间屋子的墙上原有十七幅画；十四幅已被扯下毁掉；另外三幅原封未动。”
 
 彭德尔顿凝视着留在墙上的那几幅画。两幅是殖民时期式样的漂亮宅邸；第三幅是一个男子的肖像——一张面目可憎、带着讥诮的脸，布满邪恶的纹路，一双眼睛小得出奇。
 
-"毁掉的若是这一幅，我倒还能咂摸出点意思，"彭德尔顿评道。"可照眼下这样，我想我实在跟不上你的思路。"
+“毁掉的若是这一幅，我倒还能咂摸出点意思，”彭德尔顿评道。“可照眼下这样，我想我实在跟不上你的思路。”
 
 ===Original===
 “The meaning that I find,” replied Ashton-Kirk, “lies in the fact that the pictures violently used were those of General Wayne only. Mark that fact. That they were deliberately selected for destruction is beyond question.”
@@ -1398,15 +1398,15 @@ Pendleton nodded.
 “That’s true,” said he. “Whoever did this was after the Revolutionary hero alone. But why?”
 
 ===Chinese===
-"我寻出的意味，"阿什顿·柯克答道，"在于这样一个事实：遭到粗暴对待的，只有韦恩将军的画像。记住这个事实。它们是被人刻意挑出来加以摧毁的，这毫无疑问。"
+“我寻出的意味，”阿什顿·柯克答道，“在于这样一个事实：遭到粗暴对待的，只有韦恩将军的画像。记住这个事实。它们是被人刻意挑出来加以摧毁的，这毫无疑问。”
 
-"这你怎么见得？"
+“这你怎么见得？”
 
-"道理很简单。倘若不过是随手把屋里的画胡乱扯一遍，那就该幅幅遭殃。瞧，"他指了指墙上一处，"这里有一块灰泥破损。当年在这里钉过一只挂钩，挂的是其中一幅画像；灰泥的破损表明，要把这幅画扯下来，非下一番狠心不可。可是——就在它旁边——一幅老宅邸的版画却纹丝未动。再往下四幅又是将军的画像，全部被毁。"
+“道理很简单。倘若不过是随手把屋里的画胡乱扯一遍，那就该幅幅遭殃。瞧，”他指了指墙上一处，“这里有一块灰泥破损。当年在这里钉过一只挂钩，挂的是其中一幅画像；灰泥的破损表明，要把这幅画扯下来，非下一番狠心不可。可是——就在它旁边——一幅老宅邸的版画却纹丝未动。再往下四幅又是将军的画像，全部被毁。”
 
 彭德尔顿点点头。
 
-"这话不假，"他说。"干这件事的人，单单是冲着那位独立战争的英雄来的。可是为什么呢？"
+“这话不假，”他说。“干这件事的人，单单是冲着那位独立战争的英雄来的。可是为什么呢？”
 
 ===Original===
 Ashton-Kirk smiled.
@@ -1422,13 +1422,13 @@ They repassed through the other rooms; with his hand upon the frame of the door 
 ===Chinese===
 阿什顿·柯克微微一笑。
 
-"咱们再把事情往深里查一查，"他说，"说不定还能收集到一些事实，好照亮我们已经见过的种种情形。"
+“咱们再把事情往深里查一查，”他说，“说不定还能收集到一些事实，好照亮我们已经见过的种种情形。”
 
 他们从其余几间屋子折返穿行；行至通向陈列室的那扇门前，阿什顿·柯克手扶门框，停了下来。
 
-"最好先稳住心神，里头可不是什么好看的场面，"他对朋友说。
+“最好先稳住心神，里头可不是什么好看的场面，”他对朋友说。
 
-"进去吧，"彭德尔顿平静地说。
+“进去吧，”彭德尔顿平静地说。
 
 ## IV Stillman’s Theory / 第四章 斯蒂尔曼的理论
 
@@ -1492,7 +1492,7 @@ The volume, as far as Pendleton could see, was a sort of scrap book in which had
 
 在彭德尔顿看来，这部书像是某种剪贴簿，里面粘贴着大量画像。在他们看得见的那两页上，六张画像以四角贴牢；其中四张已被撕下，散落在地板上。
 
-“甘必大（Gambetta）和约翰·布莱特（John Bright）总算是留下了，”阿什顿·柯克指着册子说，“可是，”他把那些被糟蹋的画像碎片拾了起来，“对『疯子安东尼』，他们前后下过四次毒手。”
+“甘必大（Gambetta）和约翰·布莱特（John Bright）总算是留下了，”阿什顿·柯克指着册子说，“可是，”他把那些被糟蹋的画像碎片拾了起来，“对‘疯子安东尼’，他们前后下过四次毒手。”
 
 ===Original===
 Pendleton wrinkled his brow.
@@ -2008,7 +2008,7 @@ Stillman smiled.
 
 “那地方你可注意到什么异样？”
 
-“只有通店堂的那扇门开着，先生。休姆先生关铺上闩，向来一丝不苟，先生。像他那样好抿一口酒的人，先生，我要说，他关得*顶*一丝不苟的。”
+“只有通储藏室的那扇门开着，先生。休姆先生关铺上闩，向来一丝不苟，先生。像他那样好抿一口酒的人，先生，我要说，他关得*顶*一丝不苟的。”
 
 “你一发现那门开着，想必就立刻进去了？”
 
@@ -2296,7 +2296,7 @@ The clerk smiled.
 ===Chinese===
 “哈！”验尸官说。
 
-“那一回，休姆先生管他叫‘疯狂安东尼’。我还记得，休姆先生把帘子拉开，让他瞧那幅韦恩将军的大画像，一面笑，告诉他那也是另一位疯狂安东尼。那一天他把斯帕托拉撩拨得如此成功，此后每逢喝醉，他就管那意大利人叫‘疯狂安东尼’，而这一叫，从没有不把斯帕托拉气得七窍生烟的。
+“那一回，休姆先生管他叫‘疯子安东尼’。我还记得，休姆先生把帘子拉开，让他瞧那幅韦恩将军的大画像，一面笑，告诉他那也是另一位疯子安东尼。那一天他把斯帕托拉撩拨得如此成功，此后每逢喝醉，他就管那意大利人叫‘疯子安东尼’，而这一叫，从没有不把斯帕托拉气得七窍生烟的。
 
 “你可知道这个斯帕托拉住在哪儿？”
 
@@ -2314,7 +2314,7 @@ Once more the discontented crease showed itself upon the coroner’s forehead; a
 ===Chinese===
 斯蒂尔曼似乎被这话打动了。
 
-“鉴于那座房子是打屋顶舱口进出的，”他对阿什顿·柯克说，“我认为这是一条极有意思的消息。”
+“鉴于那座房子是打屋顶天窗盖进出的，”他对阿什顿·柯克说，“我认为这是一条极有意思的消息。”
 
 “日后也许当真见分晓，”回答不置可否。
 
@@ -3118,7 +3118,7 @@ There were three gas branches at intervals along the length of the dim hall, eac
 ===Chinese===
 守在过道里的警察把他们细细盘查了一遍。
 
-“行了，”待两人说明来意，他又朝守临街门的同伴喊话核实之后，他说道。“干你们的活去吧，二位先生。我在这儿是盯着不让有人从上头经屋顶舱口进来，我想我不会碍着你们的事。”
+“行了，”待两人说明来意，他又朝守临街门的同伴喊话核实之后，他说道。“干你们的活去吧，二位先生。我在这儿是盯着不让有人从上头经屋顶天窗盖进来，我想我不会碍着你们的事。”
 
 昏暗的过道里，隔开一段距离装着三处煤气灯枝，每枝有一簇四个灯头。阿什顿·柯克把三处全都点亮，开始细细检查这条过道。靠后端有一道通上楼的楼梯。紧挨着楼梯是一间小屋，里面有个水龙头。过道最尽头有一扇窗，绿色的卷帘一直拉到底。
 
@@ -3196,7 +3196,7 @@ The storage room was entered first as upon the earlier visit, but Ashton-Kirk wa
 
 他去了不过一小会儿，回来时脸上带着满意的神情。
 
-“屋顶舱口的插销断了，跟奥斯本（Osborne）说的一致，”他报告说。“凡是能上到屋顶的人，要钻进来都不会有什么难处。”他领着路沿过道走去，边走边说：“现在咱们先在几个房间里随便看看，然后就去吃饭。”
+“屋顶天窗盖的插销断了，跟奥斯本（Osborne）说的一致，”他报告说。“凡是能上到屋顶的人，要钻进来都不会有什么难处。”他领着路沿过道走去，边走边说：“现在咱们先在几个房间里随便看看，然后就去吃饭。”
 
 同前次来访时一样，先看的是那间储藏室，但阿什顿·柯克没在上面多费工夫。不过在前面那间屋里，他却以一种令彭德尔顿叹服的细致查验起来。然而样样都做得飞快；侦探像一只嗅觉犀利的猎犬，从一件东西转到另一件东西；似乎什么也逃不过他，什么也小得引不起他的注意。他最先做的事当中，有一件是搬来一把椅子，顶在那扇直通过道、钉着字牌的门上。门顶上装着一面带弹簧锤的警铃，门一开就会敲响示警的就是这一种；侦探仔仔细细地把它检查了一遍。
 
@@ -3224,11 +3224,11 @@ Pendleton looked at the tiny red fragment, and then at the desk.
 “Exactly,” said Ashton-Kirk. “And now, if you don’t mind, just step out into the hall and ask Paulson to come up.”
 
 ===Chinese===
-阿什顿·柯克把那粒红色碎屑放在掌心里，伸出手去。它的形状像一块拱心石，显然是从某种印过字的东西上剪下来的。
+阿什顿·柯克把那粒红色碎屑放在掌心里，伸出手去。它的形状像一块拱顶石，显然是从某种印过字的东西上剪下来的。
 
 “这是火车票上被查票员的打孔钳咬掉的那一小块，也就是撒落在车厢地板和座位上的那种纸屑。坐完火车，你难道从来没有一小块从衣服上掉下来？”
 
-彭德尔顿看了看那片细小的红色纸屑，又看了看书桌。
+彭德尔顿看了看那片细小的红色纸屑，又看了看书桌。“如果休姆果真像你刚才说的那样扑倒在书桌上，”他缓缓说道，“把这些别的东西全都一起拖到了地上——那么，柯克，这块落在光洁桌面正中央的小纸片，一定是在那之后掉上去的。”
 
 “一点不错，”阿什顿·柯克说。“现在，要是你不介意，请到过道里去一趟，请保尔森上来。”
 
@@ -3286,13 +3286,15 @@ As Ashton-Kirk and Pendleton sat in the former’s library that evening after di
 “Yes, sir. He recognized it at once as that of the person in question.”
 
 ===Chinese===
+
+
 晚饭后，阿什顿·柯克（Ashton-Kirk）和彭德尔顿（Pendleton）坐在前者的书房里，这时响起了敲门声，富勒（Fuller）脚步轻快地走了进来。他手里拿着一个纸包，把它放在侦探手边的小几上。
 
-"是那把刺刀，先生，"他说，"验尸官斯蒂尔曼（Stillman）先生起初不肯把它交给我，可经我再三同他谈了谈之后，他就改了主意。
+“是那把刺刀，先生，”他说，“验尸官斯蒂尔曼（Stillman）先生起初不肯把它交给我，可经我再三同他谈了谈之后，他就改了主意。”
 
-"照片送到克里斯蒂广场（Christie Place）的贝格（Berg）那儿去了吗？
+“照片送到克里斯蒂广场（Christie Place）的伯格（Berg）那儿去了吗？”
 
-"送去了，先生。他一眼就认出，照片上正是要找的那个人。
+“送去了，先生。他一眼就认出，照片上正是要找的那个人。”
 
 ===Original===
 “And you made inquiries upon the other point?”
@@ -3304,11 +3306,13 @@ As Ashton-Kirk and Pendleton sat in the former’s library that evening after di
 The brisk young man had reached the door when the investigator added:
 
 ===Chinese===
-"另外那一点，你也去查问过了？
 
-"查问过了。一星期之内，斯蒂尔曼先生和搬运休姆（Hume）遗体的那几个人，都没有出过城。我也问过了奥斯本（Osborne）先生，他的回答相同。布罗拉斯基（Brolatsky）的回答也是一样；他还说，休姆已有好几年没坐过火车了。
 
-"没有别的事了，富勒；谢谢你。
+“另外那一点，你也去查问过了？”
+
+“查问过了。一星期之内，斯蒂尔曼先生和搬运休姆（Hume）遗体的那几个人，都没有出过城。我也问过了奥斯本（Osborne）先生，他的回答相同。布罗拉斯基（Brolatsky）的回答也是一样；他还说，休姆已有好几年没坐过火车了。”
+
+“没有别的事了，富勒；谢谢你。”
 
 这位利落的年轻人已经走到了门口，侦探却又补了一句：
 
@@ -3324,15 +3328,17 @@ Fuller took the paper, glanced at it and then replied:
 “Very well, sir.”
 
 ===Chinese===
-"等一等。
+
+
+“等一等。”
 
 他在便笺簿上匆匆写了几笔，撕下那一页，递给他的助手。
 
-"把这些东西立刻去查一查。
+“把这些东西立刻去查一查。”
 
 富勒接过纸条，扫了一眼，随即答道：
 
-"好的，先生。
+“好的，先生。”
 
 ===Original===
 Seated in his big chair with the jar of Greek tobacco and sheaf of brown paper wrappers before him, Ashton-Kirk did not display any haste in removing the covering from the bayonet that had let the life out of the art dealer. Rather he sank deeper into the arms of the chair; the cigarette end became gray and dead between his fingers; the strangely brilliant eyes closed as though he had fallen asleep.
@@ -3342,6 +3348,8 @@ But Pendleton, who understood his friend’s ways, knew better; the keen, swift-
 And as Pendleton waited he, too, fell into a musing state and also began marshaling the facts as *he* saw them. Ashton-Kirk, during dinner, had told him those regarding the visit of Edyth Vale the day before.
 
 ===Chinese===
+
+
 阿什顿·柯克坐在那张大椅子里，面前摆着一罐希腊烟丝和一叠褐色卷烟纸，却丝毫不见急于拆开那纸包的样子——包里裹着的，正是那把夺去了美术商性命的刺刀。他反倒往椅子的扶手里陷得更深；香烟的火头在他指间变得灰白，熄灭了；那双异常明亮的眼睛闭了起来，仿佛他已经睡着了。
 
 但深知老友习性的彭德尔顿心里有数；那副敏锐而飞转的头脑，只是在把这一天的事态发展梳理归置，一一掂量，给每一项都估定它应有的分量。再过一会儿，那双眼睛便会睁开，多半还会闪动着某种新的想法、某种由沉思引出的新的打算。
@@ -3356,11 +3364,13 @@ And now Pendleton, as he rolled and consumed cigarette after cigarette, went ove
 “And Morris,” said he to himself, as he reached the end of his friend’s recital; “now what sort of a mess has Allan Morris got himself into? And after he had got into it, why in heaven’s name didn’t he keep quiet about it? What good could come from Edyth’s knowing it?”
 
 ===Chinese===
-"彭，你知道我平时并不这么办，"侦探当时这样告诉他，"可你已经知道得这么多了，加上你在这件事上的心情又是如此，我想最好还是让你多知道一些。
+
+
+“佩恩，你知道我平时并不这么办，”侦探当时这样告诉他，“可你已经知道得这么多了，加上你在这件事上的心情又是如此，我想最好还是让你多知道一些。”
 
 此刻，彭德尔顿一边卷烟、一支接一支地抽着，一边把摆在他面前的那些事实重新过了一遍。
 
-"还有莫里斯，"他在心里说，这时他已把朋友的讲述听到了末尾；"如今这个艾伦·莫里斯（Allan Morris）究竟把自己搅进了一摊什么样的乱子？搅进去之后，老天在上，他又为什么不守口如瓶？让伊迪丝知道了，能有什么好处？
+“还有莫里斯，”他在心里说，这时他已把朋友的讲述听到了末尾；“如今这个艾伦·莫里斯（Allan Morris）究竟把自己搅进了一摊什么样的乱子？搅进去之后，老天在上，他又为什么不守口如瓶？让伊迪丝知道了，能有什么好处？”
 
 ===Original===
 Then the fact that Morris had apparently tried to keep his secret from Miss Vale presented itself. But Pendleton dismissed it with contempt.
@@ -3372,13 +3382,15 @@ He roused himself for a moment, lighted a fresh cigarette and settled back once 
 “I’m not Kirk by any means,” he reflected, “and this sort of thing is altogether out of my line. But it seems clear that Edyth﻿—after leaving here yesterday﻿—received some unexpected news. When she was here, consulting Kirk, she was, to all appearances, in a quandary﻿—helpless. She did not know how to proceed; she understood nothing. But her darting off alone that way after midnight proves that some sort of a crisis had come up. She had heard something﻿—more than likely through Morris. He probably,” with great contempt, “became hysterical again, couldn’t contain himself and blabbed everything﻿—whatever it was.”
 
 ===Chinese===
+
+
 随后，莫里斯显然曾极力想把秘密瞒住维尔小姐（Miss Vale）这个事实浮上了心头。但彭德尔顿对这种说法嗤之以鼻。
 
-"极力！"他暗自说道，"那还用说；可怎么瞒的？靠在屋里踱来踱去。靠把悲剧式的绝望大肆铺张一番；靠长吁短叹、绞扭双手。我向来疑心莫里斯有点儿做戏——如今我可确定了。
+“极力！”他暗自说道，“那还用说；可怎么瞒的？靠在屋里踱来踱去。靠把悲剧式的绝望大肆铺张一番；靠长吁短叹、绞扭双手。我向来疑心莫里斯有点儿做戏——如今我可确定了。”
 
 他振作了一下，点着一支新烟，重新靠回椅背。
 
-"我可比不了柯克，"他思忖道，"这种事情压根儿不归我管。可有这一点似乎很清楚：伊迪丝——昨天离开这里之后——得到了什么料想不到的消息。她在这儿向柯克请教的时候，分明是左右为难——束手无策。她不知道该怎么进行；她什么都不明白。可她半夜之后那样独自飞奔而去，就证明出了某种紧要关头。她听到了什么风声——多半是通过莫里斯。他八成，"他满怀轻蔑地想，"又歇斯底里发作起来，按捺不住，把事情——不管是什么事——全都抖搂了出去。
+“我可比不了柯克，”他思忖道，“这种事情压根儿不归我管。可有这一点似乎很清楚：伊迪丝——昨天离开这里之后——得到了什么料想不到的消息。她在这儿向柯克请教的时候，分明是左右为难——束手无策。她不知道该怎么进行；她什么都不明白。可她半夜之后那样独自飞奔而去，就证明出了某种紧要关头。她听到了什么风声——多半是通过莫里斯。他八成，”他满怀轻蔑地想，“又歇斯底里发作起来，按捺不住，把事情——不管是什么事——全都抖搂了出去。”
 
 ===Original===
 Then he burst out aloud, angrily.
@@ -3392,15 +3404,17 @@ Then he burst out aloud, angrily.
 “Fuller, with a report which he recently made upon Morris, handed me a photograph of that gentleman. While we were at dinner, Berg identified the portrait as being that of Hume’s secret visitor.”
 
 ===Chinese===
+
+
 接着，他忍不住怒冲冲地高声说了出来。
 
-"她昨夜去休姆家，是因为她有理由认为莫里斯会在那里。而倘若实情为人所知，莫里斯*确实*在那里。
+“她昨夜去休姆家，是因为她有理由认为莫里斯会在那里。而倘若实情为人所知，莫里斯*确实*在那里。”
 
-"我亲爱的朋友，"响起的是阿什顿·柯克的声音，"实情——至少就那一点而言——是已经为人所知的。艾伦·莫里斯昨夜正在休姆家。贝格看见的那个跟在乐师后面进去的人，就是他。
+“我亲爱的朋友，”响起的是阿什顿·柯克的声音，“实情——至少就那一点而言——是已经为人所知的。艾伦·莫里斯昨夜正在休姆家。伯格看见的那个跟在乐师后面进去的人，就是他。”
 
-"这你是怎么知道的？"彭德尔顿吃惊地问。
+“这你是怎么知道的？”彭德尔顿吃惊地问。
 
-"富勒最近呈上一份他所作的关于莫里斯的报告，并随报告附来了那位先生的一张照片。我们吃饭的时候，贝格认出那张相片，正是休姆家的秘密来客。
+“富勒最近呈上一份他所作的关于莫里斯的报告，并随报告附来了那位先生的一张照片。我们吃饭的时候，伯格认出那张相片，正是休姆家的秘密来客。”
 
 ===Original===
 “I was right, then. Edyth *did* go there expecting to meet him﻿—to protect him, perhaps. If you knew her as well as I do, Kirk, you’d realize that it’s just the sort of thing she’d do. But,” positively, “she did not find him there.”
@@ -3410,11 +3424,13 @@ Then he burst out aloud, angrily.
 “It was Spatola,” answered Pendleton, with conviction. “The scream of the cockatoo which came from Hume’s rooms when the pistol was discharged proves it. When Spatola went in, Berg said he was carrying something under his coat. Brolatsky told the coroner this morning that the Italian sometimes brought his trained birds with him when he called at Hume’s. That’s what he had last night.”
 
 ===Chinese===
-"这么说，我判断对了。伊迪丝*的确*是奔着他去的——或许，是想护住他。柯克，你要是像我这样了解她，就会明白，这正是她干得出来的事。不过，"他斩钉截铁地说，"她在那儿并没有找到他。
 
-"你凭什么这么想？她到那儿的时候，休姆家的来客里还剩下一个没走。那可能是莫里斯。
 
-"那是斯帕托拉（Spatola），"彭德尔顿深信不疑地答道，"手枪响的时候，休姆屋里传出的凤头鹦鹉的尖叫就是证明。斯帕托拉进去的时候，贝格说他外套底下掖着一样东西。今天早晨，布罗拉斯基对验尸官说，那个意大利人去休姆家串门时，有时会带着他那几只训练有素的鸟。他昨夜带的就是这个。
+“这么说，我判断对了。伊迪丝*的确*是奔着他去的——或许，是想护住他。柯克，你要是像我这样了解她，就会明白，这正是她干得出来的事。不过，”他斩钉截铁地说，“她在那儿并没有找到他。”
+
+“你凭什么这么想？她到那儿的时候，休姆家的来客里还剩下一个没走。那可能是莫里斯。”
+
+“那是斯帕托拉（Spatola），”彭德尔顿深信不疑地答道，“手枪响的时候，休姆屋里传出的凤头鹦鹉的尖叫就是证明。斯帕托拉进去的时候，伯格说他外套底下掖着一样东西。今天早晨，布罗拉斯基对验尸官说，那个意大利人去休姆家串门时，有时会带着他那几只训练有素的鸟。他昨夜带的就是这个。”
 
 ===Original===
 But Ashton-Kirk shook his head.
@@ -3426,13 +3442,15 @@ Pendleton discontentedly hitched forward in his chair.
 “I thought,” said he, “that you worked entirely by putting this and that together.”
 
 ===Chinese===
+
+
 可阿什顿·柯克摇了摇头。
 
-"到了眼下这个地步，"他说，"有些事情还武断不得。迹象有的是，但必须一一做实。恰恰在你方才谈到的那一点上，我自己也有几种猜想，但不把它们验证到底，我决不肯贸然下断语。这是唯一稳妥的路子。
+“到了眼下这个地步，”他说，“有些事情还武断不得。迹象有的是，但必须一一做实。恰恰在你方才谈到的那一点上，我自己也有几种猜想，但不把它们验证到底，我决不肯贸然下断语。这是唯一稳妥的路子。”
 
 彭德尔顿老大不情愿地在椅子里朝前挪了挪。
 
-"我还当，"他说，"你完全是靠把这件那件拼到一块儿来办案的呢。
+“我还当，”他说，“你完全是靠把这件那件拼到一块儿来办案的呢。”
 
 ===Original===
 “That is precisely what I do,” returned Ashton-Kirk. “But I have found, through experience, that there must be no loose ends left to hang. Such things are treacherous; you never know when they’ll trip you up and upset all your calculations.” He paused a moment and regarded his friend steadfastly. Then he continued. “But, just now, I think we had better not trouble ourselves about Edyth Vale and Allan Morris. To be sure, the latter’s connection with the affair is peculiar; Miss Vale’s visit to Hume’s last night, the sounds which Sams heard immediately after she had gone in﻿—her turning out of the gas and hurried flight, are also strange and significant enough. But they are perhaps the very end of the story; and it is best never to begin at the end.”
@@ -3444,13 +3462,15 @@ Ashton-Kirk took up the parcel which Fuller had laid at his elbow.
 “Here is one way,” he answered. “Let us see where it leads us.”
 
 ===Chinese===
-"我正是这么办案的，"阿什顿·柯克回答。"不过经验告诉我，绝不能留下没头没尾的线头挂着。这种东西靠不住；你不知道它们什么时候会绊你一跤，把你全盘的推算都掀翻。"他停了片刻，目不转睛地望着朋友，然后接着说了下去。"不过眼下，我看我们最好先别去为伊迪丝·维尔和艾伦·莫里斯操心。诚然，后者同这案子的牵扯很蹊跷；维尔小姐昨夜的休姆家之行，她进去之后萨姆斯（Sams）随即听见的声响——她关掉煤气灯、仓皇奔逃——也都够离奇、够意味深长的。但它们也许正是整个故事的末尾；而切记永远不要从末尾讲起。
 
-"有没有什么法子，能让你从你认为的开头入手呢？"对方问。
+
+“我正是这么办案的，”阿什顿·柯克回答。“不过经验告诉我，绝不能留下没头没尾的线头挂着。这种东西靠不住；你不知道它们什么时候会绊你一跤，把你全盘的推算都掀翻。”他停了片刻，目不转睛地望着朋友，然后接着说了下去。“不过眼下，我看我们最好先别去为伊迪丝·维尔和艾伦·莫里斯操心。诚然，后者同这案子的牵扯很蹊跷；维尔小姐昨夜的休姆家之行，她进去之后萨姆斯（Sams）随即听见的声响——她关掉煤气灯、仓皇奔逃——也都够离奇、够意味深长的。但它们也许正是整个故事的末尾；而切记永远不要从末尾讲起。”
+
+“有没有什么法子，能让你从你认为的开头入手呢？”对方问。
 
 阿什顿·柯克拿起富勒放在他手边的那个纸包。
 
-"这儿就有一个法子，"他答道，"咱们且看它把我们引向何处。
+“这儿就有一个法子，”他答道，“咱们且看它把我们引向何处。”
 
 ===Original===
 He stripped off the wrapper, and the bayonet which had killed the numismatist was revealed, blood-clotted and ugly. Carefully the investigator examined the broad, powerful blade and heavy bronze hilt.
@@ -3464,15 +3484,17 @@ But the other shook his head.
 “No,” said he. “But it happens that I have given some attention to arms, and the bayonet, though a weapon that is passing, came in for its share.”
 
 ===Chinese===
+
+
 他剥去包纸，那把杀死钱币学家的刺刀露了出来，血迹凝结，模样狰狞。侦探仔细察看那宽阔有力的刀身和沉甸甸的青铜刀柄。
 
-"一把施瓦茨-迈克尔（Schwartz-Michael）刺刀，跟我料想的一样，"他说。
+“一把施瓦茨-迈克尔（Schwartz-Michael）刺刀，跟我料想的一样，”他说。
 
-"这么说，上面有制造者的名字了？"彭德尔顿说。
+“这么说，上面有制造者的名字了？”彭德尔顿说。
 
 可对方摇了摇头。
 
-"没有，"他说，"不过碰巧，我平日对兵器下过一点功夫，刺刀这种兵器虽已渐遭淘汰，也曾被我留意过。
+“没有，”他说，“不过碰巧，我平日对兵器下过一点功夫，刺刀这种兵器虽已渐遭淘汰，也曾被我留意过。”
 
 ===Original===
 He balanced the murderous-looking thing in his hand and proceeded.
@@ -3484,13 +3506,15 @@ He laid the weapon upon the table and settled himself back in his chair.
 “It struck me when I first saw the thing,” he went on, “that it was a little singular that a Schwartz-Michael should even find its way into the United States. Now, it would not surprise me to find an English revolver in Patagonia, or an American rifle in Tibet, because they are universally known and used. Anyone might carry them. But a bayonet is different, of course; it is a strictly military arm, and its utility is limited. That a criminal should select one with which to commit a murder is unusual; and, further; the fact that the make is one never introduced into the United States is rather remarkable.”
 
 ===Chinese===
+
+
 他把这件杀气腾腾的东西在手里掂了掂，继续说了下去。
 
-"刺刀的式样并不多。最早的一种，人称「插塞式」（Plug），因为它制成是为了塞进燧发枪或火绳枪的枪口。后来又有套筒刺刀、环式刺刀，以及一位名叫奇林沃思（Chillingworth）的英国军官发明的一种改进型兵器，它在欧洲各国军队中大受欢迎。而最新的发展则是剑形刺刀，眼前这把便是一例。它的形制较之旧式是一大改进；它同时还是一件近乎完美的随身武器，既有刃口，又有锋尖，握柄也与剑柄一模一样。这种式样的制造厂家有好几家；施瓦茨-迈克尔是其中最不出名的一家。它一上市，便为三个政府所采用——玻利维亚、塞尔维亚和土耳其——再往后便止步不前了。
+“刺刀的式样并不多。最早的一种，人称‘插塞式’（Plug），因为它制成是为了塞进燧发枪或火绳枪的枪口。后来又有套筒刺刀、环式刺刀，以及一位名叫奇林沃思（Chillingworth）的英国军官发明的一种改进型兵器，它在欧洲各国军队中大受欢迎。而最新的发展则是剑形刺刀，眼前这把便是一例。它的形制较之旧式是一大改进；它同时还是一件近乎完美的随身武器，既有刃口，又有锋尖，握柄也与剑柄一模一样。这种式样的制造厂家有好几家；施瓦茨-迈克尔是其中最不出名的一家。它一上市，便为三个政府所采用——玻利维亚、塞尔维亚和土耳其——再往后便止步不前了。”
 
 他把这件兵器放在桌上，重新靠进椅背。
 
-"我头一回见到这东西，"他接着说，"就觉得有点蹊跷：一把施瓦茨-迈克尔刺刀，居然会辗转流入美国。喏，要是在巴塔哥尼亚见到一把英国左轮手枪，或是在西藏见到一支美国步枪，我不会吃惊，因为它们众所周知、使用极广。谁都可能带着它们。可刺刀就不同了，自然；它是地地道道的军用兵器，用途有限。一个罪犯挑中这样一件东西去行凶杀人，已经少见；再者，选中的又是这种从未输入美国的牌号，就更加引人注意了。
+“我头一回见到这东西，”他接着说，“就觉得有点蹊跷：一把施瓦茨-迈克尔刺刀，居然会辗转流入美国。喏，要是在巴塔哥尼亚见到一把英国左轮手枪，或是在西藏见到一支美国步枪，我不会吃惊，因为它们众所周知、使用极广。谁都可能带着它们。可刺刀就不同了，自然；它是地地道道的军用兵器，用途有限。一个罪犯挑中这样一件东西去行凶杀人，已经少见；再者，选中的又是这种从未输入美国的牌号，就更加引人注意了。”
 
 ===Original===
 “It is﻿—a little,” agreed Pendleton.
@@ -3502,13 +3526,15 @@ He laid the weapon upon the table and settled himself back in his chair.
 “When a nation makes such a change, the discarded arms are usually bought up by some large speculator or dealer in such things. And in the course of time they find their way to the military goods dealers who exist all over the world.”
 
 ===Chinese===
-"是有点——少见，"彭德尔顿附和道。
 
-"这事情虽小，可一切线索原本都是小事。这样一件兵器流入本国的途径有许多条；但我挑了其中最有可能的一条作为起点。晚餐换装之前，我把平日保存的一套相当完备的卡片索引翻检了一遍；不出几分钟便查明，玻利维亚共和国在过去一年里，把陆军使用的步枪和刺刀都更换了。
 
-"哦？"彭德尔顿兴致勃勃地问。
+“是有点——少见，”彭德尔顿附和道。
 
-"一个国家做了这样的更换，淘汰下来的枪械通常会被某个做这路生意的大投机商或大商人收购一空。假以时日，它们便会辗转流入遍布世界各地的军用品商人之手。
+“这事情虽小，可一切线索原本都是小事。这样一件兵器流入本国的途径有许多条；但我挑了其中最有可能的一条作为起点。晚餐换装之前，我把平日保存的一套相当完备的卡片索引翻检了一遍；不出几分钟便查明，玻利维亚共和国在过去一年里，把陆军使用的步枪和刺刀都更换了。”
+
+“哦？”彭德尔顿兴致勃勃地问。
+
+“一个国家做了这样的更换，淘汰下来的枪械通常会被某个做这路生意的大投机商或大商人收购一空。假以时日，它们便会辗转流入遍布世界各地的军用品商人之手。”
 
 ===Original===
 Here Fuller entered the room, and Ashton-Kirk turned to him inquiringly.
@@ -3522,15 +3548,17 @@ Here Fuller entered the room, and Ashton-Kirk turned to him inquiringly.
 “They considered it important that high-power modern rifles were to be sold at a very small price. And they also lay some stress upon the fact that the stuff had been in use by the Bolivian army.”
 
 ===Chinese===
+
+
 这时富勒走进屋来，阿什顿·柯克带着询问的神气朝他转过身。
 
-"怎么样？
+“怎么样？”
 
-"在4月9日的晨版《标准报》（Standard）上，"年轻人通报说，"我找到一则伯恩斯坦兄弟公司（Bernstine Brothers）的广告，是关于一批报废军用品出售的。
+“在4月9日的晨版《标准报》（Standard）上，”年轻人通报说，“我找到一则伯恩斯坦兄弟公司（Bernstine Brothers）的广告，是关于一批报废军用品出售的。”
 
-"可有什么具体名目？
+“可有什么具体名目？”
 
-"他们着意标榜，有一批大威力新式步枪将以极低的价格出售。他们还特别强调，这批货曾为玻利维亚军队所使用。
+“他们着意标榜，有一批大威力新式步枪将以极低的价格出售。他们还特别强调，这批货曾为玻利维亚军队所使用。”
 
 ===Original===
 Pendleton saw a look of satisfaction come into his friend’s eyes. But there was no other evidence of anything unusual.
@@ -3542,11 +3570,13 @@ Pendleton saw a look of satisfaction come into his friend’s eyes. But there wa
 The satisfaction in Ashton-Kirk’s singular eyes deepened.
 
 ===Chinese===
+
+
 彭德尔顿看见一抹满意的神色涌进朋友的眼睛。但除此之外，再没有任何异乎寻常的迹象。
 
-"现在，"侦探不动声色地说，"谈谈另一件事。
+“现在，”侦探不动声色地说，“谈谈另一件事。”
 
-"我查明，这一带有两所聋哑学校，"富勒回答，"不过两所都离城有一段路。
+“我查明，这一带有两所聋哑学校，”富勒回答，“不过两所都离城有一段路。”
 
 阿什顿·柯克那双奇特的眼睛里，满意的神色更深了。
 
@@ -3560,11 +3590,13 @@ The satisfaction in Ashton-Kirk’s singular eyes deepened.
 And when the door had once more closed behind his aid, the investigator continued to Pendleton:
 
 ===Chinese===
-"好极了，"他说。
 
-"一所设在干线上——基特里奇站（Kittridge Station）；另一所设在哈蒙兹维尔支线（Hammondsville Branch）一个叫科尔多瓦（Cordova）的地方。
 
-"谢谢，"阿什顿·柯克说。
+“好极了，”他说。
+
+“一所设在干线上——基特里奇站（Kittridge Station）；另一所设在哈蒙兹维尔支线（Hammondsville Branch）一个叫科尔多瓦（Cordova）的地方。”
+
+“谢谢，”阿什顿·柯克说。
 
 待助手身后那扇门再一次关上，侦探便接着对彭德尔顿说：
 
@@ -3576,11 +3608,13 @@ He went to his bookshelves and took down two faded volumes. With eager hands Pen
 “Original covers!” cried he. “Binding unbroken; in perfect condition inside; not a spot or a stain anywhere.” Then he regarded his friend with undisguised envy. “Kirk,” said he, “you’re a lucky dog. You can dig up more good things than anybody else that I know.”
 
 ===Chinese===
-"我算定这批装备会有一部分来到本地。像伯恩斯坦铺子这样的军用品商行，通常每收到一批货都要登广告；我认为凶手完全可能被这则启事吸引，从他们手里弄到了这件凶器。倘若果真如此，我们去伯恩斯坦铺子打听，或许能查到他的些许踪迹。不过，"他张开双臂，打了个哈欠，仿佛已对这个话题感到厌倦，"那是明天的事了。今夜咱们休息，养精蓄锐，以备来日。不过趁着这会儿，"他兴冲冲地站起身来，"让我给你看看我近来淘到的一部初版《纽约外史》（Knickerbocker's History of New York）。
+
+
+“我算定这批装备会有一部分来到本地。像伯恩斯坦铺子这样的军用品商行，通常每收到一批货都要登广告；我认为凶手完全可能被这则启事吸引，从他们手里弄到了这件凶器。倘若果真如此，我们去伯恩斯坦铺子打听，或许能查到他的些许踪迹。不过，”他张开双臂，打了个哈欠，仿佛已对这个话题感到厌倦，“那是明天的事了。今夜咱们休息，养精蓄锐，以备来日。不过趁着这会儿，”他兴冲冲地站起身来，“让我给你看看我近来淘到的一部初版《纽约外史》（Knickerbocker's History of New York）。”
 
 他走到书架前，取下两卷颜色褪尽的旧书。彭德尔顿急切地伸手把它们接了过去。
 
-"原装书衣！"他嚷道，"装订未损；内里完好；处处没有一个污点、一块斑渍。"接着，他毫不掩饰地满眼艳羡地望着朋友。"柯克，"他说，"你真是个有福气的人。你能掏弄到的好东西，比我所认识的任何人都多。
+“原装书衣！”他嚷道，“装订未损；内里完好；处处没有一个污点、一块斑渍。”接着，他毫不掩饰地满眼艳羡地望着朋友。“柯克，”他说，“你真是个有福气的人。你能掏弄到的好东西，比我所认识的任何人都多。”
 
 ## VIII The Newspapers Begin to Play Their Part / 第八章 报纸开始发挥作用
 
@@ -3596,7 +3630,7 @@ The pictured face was that of a young man with a great head of curling hair. The
 
 画上的脸属于一个年轻人，满头鬈发又浓又密。五官端正，神情热切而动人。
 
-"就算没听说他是乐师，我也会断定他是干这一行的，"阿什顿·柯克说，"这头型和脸相，样样都够格。"接着，他把斯帕托拉被捕的报道及其前因匆匆看了一遍。看到末尾，他笑了。"他们在第一版上就审结定罪了。只要办得到，他们准会在晚刊上把他处决，再在体育号外上登出他的临终遗言。不过，"他赞赏地点了点头，"话说回来，奥斯本手里这案子对付他，倒是有几分分量的。"
+“就算没听说他是乐师，我也会断定他是干这一行的，”阿什顿·柯克说，“这头型和脸相，样样都够格。”接着，他把斯帕托拉被捕的报道及其前因匆匆看了一遍。看到末尾，他笑了。“他们在第一版上就审结定罪了。只要办得到，他们准会在晚刊上把他处决，再在体育号外上登出他的临终遗言。不过，”他赞赏地点了点头，“话说回来，奥斯本手里这案子对付他，倒是有几分分量的。”
 
 ===Original===
 Both the clerk, Isidore Brolatsky, and Berg seemed to have talked freely to the newspapermen. The character of Hume was treated in a highly colored manner. The visits of the Italian musician to the numismatist, his ambition to shine as another Kubelik, his ungovernable temper, the high words that followed Hume’s frequent sneers at his ambition and the fact that he once drew a knife upon his tormentor, were presented in full. But what appealed to the space-writers most was Brolatsky’s story of how Hume had once called Spatola “Mad Anthony,” and afterward showed him the portrait of General Wayne.
@@ -3606,9 +3640,9 @@ Both the clerk, Isidore Brolatsky, and Berg seemed to have talked freely to the 
 Fuller came in with another newspaper just about this time and Ashton-Kirk showed him the story.
 
 ===Chinese===
-店员伊西多尔·布罗拉斯基（Isidore Brolatsky）和贝格（Berg）两人，看来都同新闻记者畅谈过。休姆（Hume）其人被描绘得浓墨重彩、绘声绘色。意大利乐师如何常去钱币商家中登门，他如何一心想成为又一个库贝利克（Kubelik）而大放异彩，他那管不住的火爆脾气，休姆屡次讥讽他的抱负之后随之而来的激烈口角，以及他有一次竟拔刀相向、对付那个折磨他的人——种种情形都登了个淋漓尽致。不过最合那班靠篇幅吃饭的撰稿人胃口的，还是布罗拉斯基讲的一桩事：休姆曾管斯帕托拉叫"疯子安东尼"（"Mad Anthony"），过后又拿韦恩将军（General Wayne）的画像给他看。
+店员伊西多尔·布罗拉斯基（Isidore Brolatsky）和伯格（Berg）两人，看来都同新闻记者畅谈过。休姆（Hume）其人被描绘得浓墨重彩、绘声绘色。意大利乐师如何常去钱币商家中登门，他如何一心想成为又一个库贝利克（Kubelik）而大放异彩，他那管不住的火爆脾气，休姆屡次讥讽他的抱负之后随之而来的激烈口角，以及他有一次竟拔刀相向、对付那个折磨他的人——种种情形都登了个淋漓尽致。不过最合那班靠篇幅吃饭的撰稿人胃口的，还是布罗拉斯基讲的一桩事：休姆曾管斯帕托拉叫“疯子安东尼”（Mad Anthony），过后又拿韦恩将军（General Wayne）的画像给他看。
 
-"这显然把他逼疯了，"一位记者写道，"休姆注意到这一点，便屡屡用这个名号称呼他，多半还拿出那张画像来展示。斯帕托拉最后一次登休姆的门，是在凶案发生的当夜。他显然是去给钱币商演奏取乐的；因为熟食商贝格看见他外套底下鼓着的东西，分明是把小提琴。在演奏进行当中，休姆多半又旧调重弹、出言讥讽；意大利人再也忍受不住，显然就把他打倒了，随后又在狂怒之下，把能找到的韦恩将军画像统统砸毁，不留一副完样。"
+“这显然把他逼疯了，”一位记者写道，“休姆注意到这一点，便屡屡用这个名号称呼他，多半还拿出那张画像来展示。斯帕托拉最后一次登休姆的门，是在凶案发生的当夜。他显然是去给钱币商演奏取乐的；因为熟食商伯格看见他外套底下鼓着的东西，分明是把小提琴。在演奏进行当中，休姆多半又旧调重弹、出言讥讽；意大利人再也忍受不住，显然就把他打倒了，随后又在狂怒之下，把能找到的韦恩将军画像统统砸毁，不留一副完样。”
 
 差不多就在这个时候，富勒（Fuller）拿着又一份报纸走了进来，阿什顿·柯克把那篇报道拿给他看。
 
@@ -3622,13 +3656,13 @@ Fuller considered a moment.
 “I don’t think I quite get that,” said he.
 
 ===Chinese===
-"这么说，《标准报》（the *Standard*）似乎不理会奥斯本和斯蒂尔曼所持的那种看法了——他们认为，凶案是有人企图偷那幅画像时下的手，而那幅画像被发现时已有一半从画框里割了出来，"这位助手把报道研究了一番后说。接着又带着探询的口气补了一句："先生，您怎么看？"
+“这么说，《标准报》（the *Standard*）似乎不理会奥斯本和斯蒂尔曼所持的那种看法了——他们认为，凶案是有人企图偷那幅画像时下的手，而那幅画像被发现时已有一半从画框里割了出来，”这位助手把报道研究了一番后说。接着又带着探询的口气补了一句：“先生，您怎么看？”
 
-"单作为一篇耸动视听的文章，我挑不出它的毛病，"侦探说，"可《标准报》这位年轻人不是个有深度头脑的思想家。单凭休姆是个真正爱好音乐的人这一件事实，他就该看出自己的推论站不住脚。"
+“单作为一篇耸动视听的文章，我挑不出它的毛病，”侦探说，“可《标准报》这位年轻人不是个有深度头脑的思想家。单凭休姆是个真正爱好音乐的人这一件事实，他就该看出自己的推论站不住脚。”
 
 富勒琢磨了一会儿。
 
-"这个我不大明白，"他说。
+“这个我不大明白，”他说。
 
 ===Original===
 “It is simple enough. Hume being sensitive to harmony, asked Spatola very frequently to play for him; and, according to Brolatsky, paid him rather well for each performance. To furnish good music, Spatola must have not only talent, but also a violin that was at least fairly good.”
@@ -3642,15 +3676,15 @@ Fuller nodded.
 “I think that’s very good,” said he.
 
 ===Chinese===
-"道理很简单。休姆对和音很敏感，经常请斯帕托拉为他演奏；而且据布罗拉斯基说，每演奏一场，报酬给得相当可观。要奏出好音乐，斯帕托拉非但得有才华，还得有一把至少相当不错的小提琴。"
+“道理很简单。休姆对和音很敏感，经常请斯帕托拉为他演奏；而且据布罗拉斯基说，每演奏一场，报酬给得相当可观。要奏出好音乐，斯帕托拉非但得有才华，还得有一把至少相当不错的小提琴。”
 
-"是的，先生，这我明白。"
+“是的，先生，这我明白。”
 
-"既然有了一把至少相当不错的小提琴，斯帕托拉又是个穷人，自然就会爱惜它。他会把它装在琴盒里带着走——遇上潮湿阴雨的天气，尤其会这样。而凶案当晚正下着雨。他要是把琴装在盒里，就没有必要再把它揣进外套底下了。况且，还有一层，琴盒那样大的尺寸，根本没法这样揣着走，对不对？"
+“既然有了一把至少相当不错的小提琴，斯帕托拉又是个穷人，自然就会爱惜它。他会把它装在琴盒里带着走——遇上潮湿阴雨的天气，尤其会这样。而凶案当晚正下着雨。他要是把琴装在盒里，就没有必要再把它揣进外套底下了。况且，还有一层，琴盒那样大的尺寸，根本没法这样揣着走，对不对？”
 
 富勒点点头。
 
-"我觉得这个说法很过硬，"他说。
+“我觉得这个说法很过硬，”他说。
 
 ===Original===
 “It would have been a very easy thing for the *Standard*’s man to have made a few inquiries as to whether Spatola used a violin case or no. If he had done so, I am inclined to think that the answers would have been in the affirmative. But there is another and more vital point upon which I would base an objection to the reporter’s theory. He says that, goaded into a rage, Spatola struck his tormentor down. But he forgets that if the murderer did not visit Hume’s with the intention of doing murder, it was rather a freakish thing for him to provide himself with a bayonet. However, that is a point that I discussed with Mr. Stillman yesterday; at first he was inclined to assume a somewhat similar position.”
@@ -3662,13 +3696,13 @@ Ashton-Kirk smiled a little.
 “Probably I shall be able to properly account for them when I return from a little trip that I am about to take today,” said he. “That is,” as a sort of afterthought, “if some things turn out as I think they will.”
 
 ===Chinese===
-"《标准报》那位写手原本很容易去打听打听，斯帕托拉到底用不用琴盒。他要是去问了，我倾向于认为，得到的回答会是肯定的。不过，我之所以要驳这位记者的理论，还有另外一条更要紧的理由。他说斯帕托拉是被激得怒火中烧，才把折磨他的人打倒的。可他忘了，凶手倘若上休姆家去时并没有杀人的打算，那他随身带上一把刺刀，可就是桩十分古怪的举动了。不过，这一点昨天我已同斯蒂尔曼先生讨论过；起初他倾向于持大体相近的立场。"
+“《标准报》那位写手原本很容易去打听打听，斯帕托拉到底用不用琴盒。他要是去问了，我倾向于认为，得到的回答会是肯定的。不过，我之所以要驳这位记者的理论，还有另外一条更要紧的理由。他说斯帕托拉是被激得怒火中烧，才把折磨他的人打倒的。可他忘了，凶手倘若上休姆家去时并没有杀人的打算，那他随身带上一把刺刀，可就是桩十分古怪的举动了。不过，这一点昨天我已同斯蒂尔曼先生讨论过；起初他倾向于持大体相近的立场。”
 
-"可那些被砸坏、割破的画像又怎么说？"富勒问道。
+“可那些被砸坏、割破的画像又怎么说？”富勒问道。
 
 阿什顿·柯克微微一笑。
 
-"等我今天出一趟小差回来，多半就能把它们原原本本地解释清楚了，"他说，"我是说，"他像事后想起似的补了一句，"倘若有些事情的结果，同我预想的一样。"
+“等我今天出一趟小差回来，多半就能把它们原原本本地解释清楚了，”他说，“我是说，”他像事后想起似的补了一句，“倘若有些事情的结果，同我预想的一样。”
 
 ===Original===
 Fuller unfolded the newspaper that he had brought in.
@@ -3685,14 +3719,14 @@ Ashton-Kirk took the sheet, and as he glanced at the flaring headlines, he whist
 ===Chinese===
 富勒把带来的那份报纸展开。
 
-"这是《星报》（the *Star*）的晚版，"他说，"这家报纸像是抢到了一条独家新闻，上面登了些新进展，说不定会让整件事换一副面目。"
+“这是《星报》（the *Star*）的晚版，”他说，“这家报纸像是抢到了一条独家新闻，上面登了些新进展，说不定会让整件事换一副面目。”
 
 阿什顿·柯克接过报纸，扫了一眼那几行触目的大字标题，轻轻打了个呼哨。标题写的是：
 
-> "**汽车里的神秘女子！**
-> "凶案当夜她造访克里斯蒂广场 478 号！
-> "**致命一击，可是出自美丽女子的纤手？**
-> "休姆案风波又添新要素！"
+> “**汽车里的神秘女子！**
+> “凶案当夜她造访克里斯蒂广场 478 号！
+> “**致命一击，可是出自美丽女子的纤手？**
+> “休姆案风波又添新要素！”
 
 ===Original===
 “The *Star* man seems to have struck up an acquaintance with Sams,” said Ashton-Kirk, with interest. He thought for a moment, and then added to Fuller:
@@ -3704,13 +3738,13 @@ Ashton-Kirk took the sheet, and as he glanced at the flaring headlines, he whist
 “No: I have not. But I am now.”
 
 ===Chinese===
-"《星报》这位老兄像是已经同萨姆斯（Sams）攀上了交情，"阿什顿·柯克饶有兴致地说。他思索了片刻，又对富勒吩咐道：
+“《星报》这位老兄像是已经同萨姆斯（Sams）攀上了交情，”阿什顿·柯克饶有兴致地说。他思索了片刻，又对富勒吩咐道：
 
-"告诉斯图姆夫（Stumph），伊迪丝·维尔小姐（Miss Edyth Vale）一到，就立刻请她到这里来。"
+“告诉斯图姆夫（Stumph），伊迪丝·维尔小姐（Miss Edyth Vale）一到，就立刻请她到这里来。”
 
-"哦，这么说您一直在等她？"
+“哦，这么说您一直在等她？”
 
-"不：我并没有等。不过现在等了。"
+“不：我并没有等。不过现在等了。”
 
 ===Original===
 After Fuller left the room, the investigator turned eagerly to the *Star*’s leaded narrative. This laid great stress upon the evident wealth and dazzling beauty of the mysterious midnight visitor in Christie Place; and second only to her did they feature the well-dressed stranger whom Berg had seen enter at Hume’s door before he had closed his own place for the night. The revolver shot that had followed the woman’s entrance and the parrot-like scream which had, in turn, followed that, lost nothing in the telling.
@@ -3720,11 +3754,11 @@ After Fuller left the room, the investigator turned eagerly to the *Star*’s le
 “As to the second man whom the fancy grocer, Berg, saw go into Hume’s, there is a well-founded belief that he is very well known in select circles and had called at Hume’s frequently upon a matter concerning which both he and Hume were always very secretive. The *Star* called up both his apartments and his office, but he had not been seen at either place on the day after the murder. The clubs of which he is a member were resorted to, but with no more success. As this gentleman is known to be engaged to the beautiful heiress of a huge fortune, the *Star*’s well-known special writer, Nancy Prindeville, was detailed to get her statement. But a manservant stated that his mistress had given positive orders that she could not be seen.”
 
 ===Chinese===
-富勒出去之后，侦探迫不及待地埋头去看《星报》那篇行距疏朗的长篇报道。报道极力渲染那位子夜时分造访克里斯蒂广场的神秘女访客如何显然富有、如何光彩照人；排在其次、大书特书的，则是那个衣着讲究的陌生男子——贝格在自家店铺打烊关门前，亲眼看见他进了休姆家的门。女人进门之后响起的那一声左轮枪响，以及紧随枪响而来的那声鹦鹉般的尖叫，在报上更是被渲染得淋漓尽致。
+富勒出去之后，侦探迫不及待地埋头去看《星报》那篇行距疏朗的长篇报道。报道极力渲染那位子夜时分造访克里斯蒂广场的神秘女访客如何显然富有、如何光彩照人；排在其次、大书特书的，则是那个衣着讲究的陌生男子——伯格在自家店铺打烊关门前，亲眼看见他进了休姆家的门。女人进门之后响起的那一声左轮枪响，以及紧随枪响而来的那声鹦鹉般的尖叫，在报上更是被渲染得淋漓尽致。
 
-"这个女人是谁？这正是谜团所在，"报纸在结尾处写道，"出租马车夫只瞥见了她一眼，情急慌乱之间，没能记下汽车的牌号。不过那辆车是辆美拉德（Maillard），这一点他确信无疑。就在本文付印之际，总部仍有几名警探在追查这条线索；惊人的进展随时可期。
+“这个女人是谁？这正是谜团所在，”报纸在结尾处写道，“出租马车夫只瞥见了她一眼，情急慌乱之间，没能记下汽车的牌号。不过那辆车是辆美拉德（Maillard），这一点他确信无疑。就在本文付印之际，总部仍有几名警探在追查这条线索；惊人的进展随时可期。
 
-"至于那位高档杂货商贝格看见走进休姆家的第二个男人，有相当可靠的推测认为，此人在上流圈子里颇有名声，并且时常造访休姆家，所办何事，他与休姆两人向来讳莫如深。《星报》往他的寓所和事务所都打了电话，可是凶案次日在两处都没有人见过他。他又所属的几个俱乐部也都去过了，同样一无所获。由于人人都知道这位先生同一位拥有巨额家产的美貌女继承人订了婚，《星报》那位大名鼎鼎的特派记者南希·普林德维尔（Nancy Prindeville）便奉派去取她的声明。可一名男仆却表示，女主人已有明确吩咐，她谁也不见。"
+“至于那位高档杂货商伯格看见走进休姆家的第二个男人，有相当可靠的推测认为，此人在上流圈子里颇有名声，并且时常造访休姆家，所办何事，他与休姆两人向来讳莫如深。《星报》往他的寓所和事务所都打了电话，可是凶案次日在两处都没有人见过他。他所属的几个俱乐部也都去过了，同样一无所获。由于人人都知道这位先生同一位拥有巨额家产的美貌女继承人订了婚，《星报》那位大名鼎鼎的特派记者南希·普林德维尔（Nancy Prindeville）便奉派去取她的声明。可一名男仆却表示，女主人已有明确吩咐，她谁也不见。”
 
 ===Original===
 The investigator threw down the paper.
@@ -3736,7 +3770,7 @@ He sat for some time in the midst of the scattered sheets thinking deeply; then 
 ===Chinese===
 侦探把报纸往下一扔。
 
-"唉，"他耸了耸肩，自言自语道，"这下可要叫那位年轻小姐有点难堪了。凡是看到报上讲那个'上流圈子里颇有名声'的年轻人，谁都会明白指的是莫里斯（Morris），因为他登门拜访的种种情形，其他各家报纸早已渲染得相当充分。新闻记者们猜测起来向来不乏胆量，我不知道还要多久，就会有人公然把那位'美丽的无名女子'同艾伦·莫里斯（Allan Morris）的未婚妻扯到一起。依我看，天黑之前这桩事就会被人影射出来，这一点我敢下一赔一的注。"
+“唉，”他耸了耸肩，自言自语道，“这下可要叫那位年轻小姐有点难堪了。凡是看到报上讲那个‘上流圈子里颇有名声’的年轻人，谁都会明白指的是莫里斯（Morris），因为他登门拜访的种种情形，其他各家报纸早已渲染得相当充分。新闻记者们猜测起来向来不乏胆量，我不知道还要多久，就会有人公然把那位‘美丽的无名女子’同艾伦·莫里斯（Allan Morris）的未婚妻扯到一起。依我看，天黑之前这桩事就会被人影射出来，这一点我敢下一赔一的注。”
 
 他在散乱的报纸堆里坐了半晌，深深思索着；随后按了叫人铃，富勒应声而来。
 
@@ -3752,13 +3786,13 @@ He sat for some time in the midst of the scattered sheets thinking deeply; then 
 As the young man went out at one door, Stumph knocked upon another; then Miss Edyth Vale, very pale, but entirely composed, was shown into the room.
 
 ===Chinese===
-"我要你把那天搁下的对休姆和艾伦·莫里斯的调查接着搞下去。把伯吉斯（Burgess）、奥尼尔（O'Neill）以及你想要的其他人手都调到这件事上。我要*详尽*的情报，而且要得*急*。"
+“我要你把那天搁下的对休姆和艾伦·莫里斯的调查接着搞下去。把伯吉斯（Burgess）、奥尼尔（O'Neill）以及你想要的其他人手都调到这件事上。我要*详尽*的情报，而且要得*急*。”
 
-"是，先生，"富勒应道。
+“是，先生，”富勒应道。
 
-"凡是莫里斯父亲身上有望查出结果的线索，都要追下去。尤其要查明他是否认识休姆。凡能收集到的关于休姆的事实，一条也不要放过。你——更确切地说是伯吉斯——在初步报告里暗示过，据认为他一度住在国外。如果可能，就把这个事实坐实。无论如何，要把他的历史挖到多深就挖多深。"
+“凡是莫里斯父亲身上有望查出结果的线索，都要追下去。尤其要查明他是否认识休姆。凡能收集到的关于休姆的事实，一条也不要放过。你——更确切地说是伯吉斯——在初步报告里暗示过，据认为他一度住在国外。如果可能，就把这个事实坐实。无论如何，要把他的历史挖到多深就挖多深。”
 
-"很好，"富勒说，神态从容，一副惯于执行棘手命令的样子。
+“很好，”富勒说，神态从容，一副惯于执行棘手命令的样子。
 
 年轻人从一扇门走出去，斯图姆夫便在另一扇门上敲了敲；接着，伊迪丝·维尔小姐被领进了屋子，她面色十分苍白，神色却极为镇定。
 
@@ -3780,7 +3814,7 @@ She sat down quietly and for a few moments did not speak. A slight trembling of 
 
 “您的仆人告诉我说，您在等我，”她说。“您怎么知道我今天早上会来？”
 
-“我知道你一定会看报纸，”他说。“而且我对《明星报》（*Star*）那篇报道会产生的效果，相当有把握。”
+“我知道你一定会看报纸，”他说。“而且我对《星报》（*Star*）那篇报道会产生的效果，相当有把握。”
 
 她安静地坐下，好一阵子没有说话。下唇轻微地颤抖着，是她心理重压之下仅有的流露。末了她说：
 
@@ -4036,7 +4070,7 @@ Miss Vale reared her head proudly.
 
 “我是要查出真正的实情，”阿什顿·柯克庄重地回答。
 
-“警方，”维尔小姐说，“照报纸的说法，认为罪犯是从屋顶进屋的。这或许对，或许不对；可我以为，相当明显，他就是循着那条路出去的。他还在过道里的时候，我在楼梯上。他逃了，可他既不曾从我身旁经过，就必定是往上走的。倘若这桩凶杀是艾伦·莫里斯干的，他不会想到这一层；不熟悉那一带的街坊，他根本无从知道屋顶会通到哪里。可要是留下来的那个人是斯帕托拉（Spatola），情形就不同了。报上不是说了么，他就住在同一个街区的一间顶楼，或者搁楼里？犯了案，从 478 号的屋顶出去，再沿着整个街区的屋顶走过去，直到碰上一扇天窗——它说不定恰好通到他自己那间阁楼——这有多容易？”
+“警方，”维尔小姐说，“照报纸的说法，认为罪犯是从屋顶进屋的。这或许对，或许不对；可我以为，相当明显，他就是循着那条路出去的。他还在过道里的时候，我在楼梯上。他逃了，可他既不曾从我身旁经过，就必定是往上走的。倘若这桩凶杀是艾伦·莫里斯干的，他不会想到这一层；不熟悉那一带的街坊，他根本无从知道屋顶会通到哪里。可要是留下来的那个人是斯帕托拉（Spatola），情形就不同了。报上不是说了么，他就住在同一个街区的一间顶楼，或者阁楼里？犯了案，从 478 号的屋顶出去，再沿着整个街区的屋顶走过去，直到碰上一扇天窗——它说不定恰好通到他自己那间阁楼——这有多容易？”
 
 “这个设想，”阿什顿·柯克说，“构想得很好。可它有一个弱点。凶手犯了案之后*究竟*上没上屋顶，你并没有把握。他或许就潜伏在那些暗影里——你说它们密密地积在过道的尽头。你发现尸体的时候，他或许正望着你；望着你再度奔过过道、奔下楼梯。不错，你砰地关上了身后的门，于是把它锁上了。可它同一切弹簧锁或闩锁一样，从里面轻而易举便能打开。车夫等候期间再没有旁人出来；可照他自己的说法，那也不过是再等十五分钟的事。凶手尽可以等到他走掉，然后溜出去，出门之后照样把门锁上。”
 
@@ -4126,11 +4160,11 @@ Then Pendleton came. He was burdened with newspapers and wore an excited look.
 “Well, don’t neglect the morning issues, if you are going to mention any. In tomorrow’s *Star* there will be a portrait of Edyth four columns wide and eight inches high. I’ll expect such expressions as ‘beautiful society girl,’ ‘a recent debutante,’ ‘heiress to the vast fortune of the late structural steel king,’ ‘charming manner and brilliant mind.’ And at those odd times when they are not praising her gowns, her wealth or her good looks, they’ll be rather worse than insinuating that she knows all about the crime﻿—if she didn’t commit it herself!”
 
 ===Chinese===
-“当然！在我眼里，眼下这世界上再没有别的要紧事了。”接着他一拳砸在桌上。“这全是那个无赖的过错——艾伦·莫里斯（Allan Morris）！一丝一毫都不假！此刻，城里哪一家报纸上没有一版面记者或者业余侦探把鼻子贴在地上，追寻着线索。他们全都出动了。我来这儿之前在维尔家停了一下，可他们告诉我她不在家。出门的时候，从最高一级台阶到路边，我一路上被拦了四次，全是些板着脸的年轻人，个个急于在他们的本市编辑跟前立功。‘我是不是这家的朋友？维尔小姐有没有为此事显得不安？艾伦·莫里斯在哪儿？用布罗拉斯基的话说，是什么让他那么频繁地去见休姆？’我相信，要是我哪怕露出一丝鼓励的神色，他们在我车子开动之后都会从车尾扑上来。”
+“当然！在我眼里，眼下这世界上再没有别的要紧事了。”接着他一拳砸在桌上。“这全是那个无赖的过错——艾伦·莫里斯（Allan Morris）！一丝一毫都不假！此刻，城里哪一家报纸上没有版面记者或者业余侦探把鼻子贴在地上，追寻着线索。他们全都出动了。我来这儿之前在维尔家停了一下，可他们告诉我她不在家。出门的时候，从最高一级台阶到路边，我一路上被拦了四次，全是些板着脸的年轻人，个个急于在他们的本市编辑跟前立功。‘我是不是这家的朋友？维尔小姐有没有为此事显得不安？艾伦·莫里斯在哪儿？用布罗拉斯基的话说，是什么让他那么频繁地去见休姆？’我相信，要是我哪怕露出一丝鼓励的神色，他们在我车子开动之后都会从车尾扑上来。”
 
 “往后几天，晚报对维尔小姐来说将是场煎熬。”
 
-“嗯，你既然要提报纸，可别漏了早报。在明天的《明星报》（*Star*）上，会有一张伊迪丝（Edyth）的肖像，宽四栏，高八英寸。我料想会有这一类的字眼：‘美丽的社交名媛’、‘初入社交界的新人’、‘已故结构钢业大王的巨额财产继承人’、‘仪态迷人、才思敏捷’。而在他们不夸她的裙裾、她的财富或她的容貌的那些空当里，他们就要影射她对这桩罪案无所不知——甚至不如直说她本人就是凶手！”
+“嗯，你既然要提报纸，可别漏了早报。在明天的《星报》（*Star*）上，会有一张伊迪丝（Edyth）的肖像，宽四栏，高八英寸。我料想会有这一类的字眼：‘美丽的社交名媛’、‘初入社交界的新人’、‘已故结构钢业大王的巨额财产继承人’、‘仪态迷人、才思敏捷’。而在他们不夸她的裙裾、她的财富或她的容貌的那些空当里，他们就要影射她对这桩罪案无所不知——甚至不如直说她本人就是凶手！”
 
 ===Original===
 He paced up and down the floor, his huge motoring coat flapping distressfully about his legs. His face was flushed.
@@ -4182,7 +4216,7 @@ Mr. Bernstine wrinkled his smooth forehead in reflection.
 “Bolivia?” said he. “Now let me see.” He pondered heavily for a few moments and then sighed. “You see,” he explained, “we sell so many lots, from so many different places, that we can hardly keep the run of them. But our books will show,” proudly; “everything we do is in our books.”
 
 ===Chinese===
-不出半个小时，阿什顿·柯克便领着路朝汽车走去。他穿一套剪裁合身、熨烫平整的灰色西装，黄褐色皮鞋，戴一顶浅色的粗戴便帽。上车的时候，他说：
+不出半个小时，阿什顿·柯克便领着路朝汽车走去。他穿一套剪裁合身、熨烫平整的灰色西装，黄褐色皮鞋，戴一顶浅色的耐磨便帽。上车的时候，他说：
 
 “我们最好先去伯恩斯坦（Bernstine）的店。那儿最近，而且顺路去车站。”
 
@@ -4736,7 +4770,7 @@ Pendleton bent over the result under the flare of the gas light; and as he looke
 
 “咦，”他喊道，“它们看着像速记员的简字符号。”
 
-“好！”阿什顿·柯克说。“我亲爱的伙计，它们恰恰就是。那里，用滴落的油脂歪歪扭扭涂下的，是一个以皮特曼速记法（Benn Pitman phonetic characters）的表音符号写成的三词句子。手法粗率，也许花了几分钟工夫；可写得颇为到家，而且是一手地道的德语。我给你写出来。”
+“好！”阿什顿·柯克说。“我亲爱的伙计，它们恰恰就是。那里，用滴落的油脂歪歪扭扭涂下的，是一个以贝恩·皮特曼（Benn Pitman）的表音符号写成的三词句子。手法粗率，也许花了几分钟工夫；可写得颇为到家，而且是一手地道的德语。我给你写出来。”
 
 ===Original===
 
@@ -4752,11 +4786,11 @@ Then he wrote on the pad in big, plain Roman letters:
 
 随后他用大而清晰的罗马字母在纸垫上写道：
 
-> **在
+> **Hinter（在）**
 
- 韦恩的
+**Wayne’s（韦恩的）**
 
- 画像背后**
+**Bildnisse（画像背后）**
 
 ===Original===
 
@@ -5006,13 +5040,13 @@ But Bernstine leaned over and said something in a low tone; and the smile instan
 
 奥斯本一瞧见阿什顿·柯克，脸上便绽开一个心满意足的宽大笑容。
 
-"喂！"他招呼道，"见到你们真高兴。你们来得正是时候，正赶上我要使出新的一招。这几位就是把刺刀卖给斯帕托拉（Spatola）的人。你们觉得这怎么样？"
+“喂！”他招呼道，“见到你们真高兴。你们来得正是时候，正赶上我要使出新的一招。这几位就是把刺刀卖给斯帕托拉（Spatola）的人。你们觉得这怎么样？”
 
 可伯恩斯坦俯过身去，低声说了句什么；那笑容顿时收敛了。
 
-"哦，"奥斯本懊恼地说，"来见过你的就是*这位*，是吧？"接着他转向阿什顿·柯克问道："你是怎么打听到这桩刺刀的案子的？"
+“哦，”奥斯本懊恼地说，“来见过你的就是*这位*，是吧？”接着他转向阿什顿·柯克问道：“你是怎么打听到这桩刺刀的案子的？”
 
-"不过是稍微琢磨了一下，仅此而已。"侦探答道。
+“不过是稍微琢磨了一下，仅此而已。”侦探答道。
 
 ===Original===
 Mr. Bernstine now approached the speaker, a hurt look upon his face.
@@ -5026,11 +5060,11 @@ Mr. Bernstine now approached the speaker, a hurt look upon his face.
 ===Chinese===
 这时伯恩斯坦先生朝说话的人走近前来，脸上一副受了委屈的神情。
 
-"阿什顿·柯克先生，"他说，"这桩事情您为什么不告诉我们？为什么不来指点我们？您怎么能一走了之，把我们蒙在鼓里？我们忙得不可开交，几乎没有时间看报纸。赛姆（Sime）不过是碰巧才看到了一份。"他压低嗓音，又补了一句："给您介绍介绍，这才叫机灵人；他一下子就把整件事情看透了。所以我们径直上这儿来，尽我们所能帮司法一把。"说罢，他煞有介事地端起了肩膀。
+“阿什顿·柯克先生，”他说，“这桩事情您为什么不告诉我们？为什么不来指点我们？您怎么能一走了之，把我们蒙在鼓里？我们忙得不可开交，几乎没有时间看报纸。赛姆（Sime）不过是碰巧才看到了一份。”他压低嗓音，又补了一句：“给您介绍介绍，这才叫机灵人；他一下子就把整件事情看透了。所以我们径直上这儿来，尽我们所能帮司法一把。”说罢，他煞有介事地端起了肩膀。
 
-"他见过那把刺刀，并且愿意起誓作证。"奥斯本得意洋洋地说。
+“他见过那把刺刀，并且愿意起誓作证。”奥斯本得意洋洋地说。
 
-"那报上斯帕托拉的照片呢？"侦探问，"他认得出来吗？"
+“那报上斯帕托拉的照片呢？”侦探问，“他认得出来吗？”
 
 ===Original===
 Osborne’s face fell once more.
@@ -5044,7 +5078,7 @@ Osborne turned to Sime.
 ===Chinese===
 奥斯本的脸又一次垮了下来。
 
-"这种用粗网屏印出来的照相版从来就不顶用，"他说，"能把格莱斯顿（Gladstone）印成本丢·彼拉多（Pontius Pilate）。他要当面看一看这个人，那就一清二楚了。"
+“这种用粗网屏印出来的照相版从来就不顶用，”他说，“能把格莱斯顿（Gladstone）印成本丢·彼拉多（Pontius Pilate）。他要当面看一看这个人，那就一清二楚了。”
 
 说到这里，一名狱警便被打发去了；不多时他回来了，身后跟着六七个囚犯；其中一个是瘦削的、肤色黝黑的年轻人，神情紧张而富于表现力，一头鬈曲的黑发乱蓬蓬地纠结在一起。他面容憔悴枯槁，眼里透着惊惶；这人的一举一动，都带着一种令人怜惜的哀恳意味。
 
@@ -5060,13 +5094,13 @@ Osborne put his fingers under his collar and pulled as though to breathe more fr
 “I see,” said he. “He was too foxy to buy the thing himself. He sent someone else.” Then he fixed his eye on the prisoner and continued: “We’ve got the bayonet on you; so you might as well tell us all about it.”
 
 ===Chinese===
-"把他们仔细辨认一遍，"他吩咐道，"慢慢来，不用急。"
+“把他们仔细辨认一遍，”他吩咐道，“慢慢来，不用急。”
 
-"用不着。"雀斑脸的发货员答道。他指了指那个黝黑的年轻人。"照片上那个人就是他；不过他这个人我以前从来没有见过，在哪儿都没见过。"
+“用不着。”雀斑脸的发货员答道。他指了指那个黝黑的年轻人。“照片上那个人就是他；不过他这个人我以前从来没有见过，在哪儿都没见过。”
 
 奥斯本把手指伸到衣领底下拽了拽，仿佛想呼吸得畅快些；随后他示意另一名看守把其余的囚犯带走。
 
-"我明白了，"他说，"他滑头得很，不肯自己去买这东西，就派了别人来。"接着他把目光钉在囚犯身上，继续说："刺刀这案子已经坐实在你头上了；你索性把事情原原本本都讲了吧。"
+“我明白了，”他说，“他滑头得很，不肯自己去买这东西，就派了别人来。”接着他把目光钉在囚犯身上，继续说：“刺刀这案子已经坐实在你头上了；你索性把事情原原本本都讲了吧。”
 
 ===Original===
 “I don’t understand,” said Spatola, anxiously.
@@ -5078,13 +5112,13 @@ Osborne put his fingers under his collar and pulled as though to breathe more fr
 “There is,” said Osborne, grimly. “That’s what I’m trying to tell you about. Now, who bought the bayonet?”
 
 ===Chinese===
-"我不明白。"斯帕托拉焦急地说。
+“我不明白。”斯帕托拉焦急地说。
 
-"你让我们办得越省事，你自己的日子就越好过。"奥斯本对他说，"要是你让我们费九牛二虎之力，才能把这桩罪对上你，我们就给你顶格重判。别忘了这一点。"
+“你让我们办得越省事，你自己的日子就越好过。”奥斯本对他说，“要是你让我们费九牛二虎之力，才能把这桩罪对上你，我们就给你顶格重判。别忘了这一点。”
 
-"我什么也没有做，"斯帕托拉恳切地说，"我什么也没有做。可你们却把我关在这里。难道就没有法律了吗？"
+“我什么也没有做，”斯帕托拉恳切地说，“我什么也没有做。可你们却把我关在这里。难道就没有法律了吗？”
 
-"有，"奥斯本冷冷地说，"我正要跟你说的就是它。那么，刺刀是谁买的？"
+“有，”奥斯本冷冷地说，“我正要跟你说的就是它。那么，刺刀是谁买的？”
 
 ===Original===
 “The bayonet?” Spatola stared.
@@ -5096,13 +5130,13 @@ With a truly Latin gesture of despair, the Italian put his hands to his forehead
 “Always Hume,” he said. “Always Hume! I can not be free of him. He was evil!” in a sort of shrill whisper. “Even when he is dead, I am mocked by him. He was all evil! I believe he was a devil!”
 
 ===Chinese===
-"刺刀？"斯帕托拉瞪着眼睛。
+“刺刀？”斯帕托拉瞪着眼睛。
 
-"就是杀死休姆（Hume）的那把刺刀。"
+“就是杀死休姆（Hume）的那把刺刀。”
 
 这个意大利人做出一个十足拉丁式的绝望手势，把双手按到了额头上。
 
-"总是休姆，"他说，"总是休姆！我怎么也摆脱不了他。他是邪恶的！"他用一种近乎尖厉的耳语说道，"他死了还要捉弄我。他浑身都是邪恶！我相信他是个魔鬼！"
+“总是休姆，”他说，“总是休姆！我怎么也摆脱不了他。他是邪恶的！”他用一种近乎尖厉的耳语说道，“他死了还要捉弄我。他浑身都是邪恶！我相信他是个魔鬼！”
 
 ===Original===
 “That was no reason why you should kill him,” said Osborne in the positive manner of the third degree.
@@ -5114,13 +5148,13 @@ With a truly Latin gesture of despair, the Italian put his hands to his forehead
 “Just a moment,” interposed Ashton-Kirk. “I came here to have a few words with this prisoner, and by your leave, I’ll speak to him now.”
 
 ===Chinese===
-"这可不是你杀他的理由，"奥斯本用第三度审讯里那种一口咬定的口吻说。
+“这可不是你杀他的理由，”奥斯本用第三度审讯里那种一口咬定的口吻说。
 
-"我没有杀他，"斯帕托拉抗辩道，"有很多次，我心里是动过念头的。可我没有下手！"
+“我没有杀他，”斯帕托拉抗辩道，“有很多次，我心里是动过念头的。可我没有下手！”
 
-"这套话我先前就听你说过了。"奥斯本疲惫地说。接着他吩咐狱警："把他带下去，柯蒂斯（Curtis）。"
+“这套话我先前就听你说过了。”奥斯本疲惫地说。接着他吩咐狱警：“把他带下去，柯蒂斯（Curtis）。”
 
-"且慢，"阿什顿·柯克插言道，"我到这儿来，本来就是要跟这个囚犯谈几句话；承你许可，我现在就同他谈。"
+“且慢，”阿什顿·柯克插言道，“我到这儿来，本来就是要跟这个囚犯谈几句话；承你许可，我现在就同他谈。”
 
 ===Original===
 “All right,” replied Osborne. “Help yourself.”
@@ -5132,11 +5166,11 @@ He led Bernstine and Sime out of the cell room; the turnkey, with professional c
 An eager look came into the prisoner’s face.
 
 ===Chinese===
-"行啊，"奥斯本答道，"请自便。"
+“行啊，”奥斯本答道，“请自便。”
 
 他领着伯恩斯坦和赛姆走出了拘留室；那狱警出于职业上的客气，退到了一段稳妥的距离之外；阿什顿·柯克则转身面向这个意大利人。
 
-"你从前在卡尔森（Karlson）手下当过首席小提琴，"他说，"我记得很清楚。我一向赞赏你的艺术。"
+“你从前在卡尔森（Karlson）手下当过首席小提琴，”他说，“我记得很清楚。我一向赞赏你的艺术。”
 
 囚犯的脸上现出热切的神色。
 
@@ -5150,13 +5184,13 @@ Sadly the young Italian tapped his forehead with one long finger.
 “The fault,” he declared, “is here. I have not the﻿—what do you call it﻿—sense? What happened with Karlson happened a dozen times before﻿—in Italy, in France, in Spain. I have not the good sense!”
 
 ===Chinese===
-"多谢，"他说，"如今还肯记得我曾经是个做过些有价值的事情的人，实在不多。我还年轻，"他绝望地说，"却已经沦落到了这般田地。"
+“多谢，”他说，“如今还肯记得我曾经是个做过些有价值的事情的人，实在不多。我还年轻，”他绝望地说，“却已经沦落到了这般田地。”
 
-"这一跤确实摔得不轻，"阿什顿·柯克承认道，"从卡尔森手下首席小提琴的位置，跌到街头卖艺的乐师。这是怎么发生的？"
+“这一跤确实摔得不轻，”阿什顿·柯克承认道，“从卡尔森手下首席小提琴的位置，跌到街头卖艺的乐师。这是怎么发生的？”
 
 年轻的意大利人忧伤地用一根细长的手指敲着自己的额头。
 
-"毛病，"他宣称，"就在这里。我没有那种——你们管它叫什么来着——常识？在卡尔森那里发生的这种事，从前已经发生过十几回了——在意大利，在法国，在西班牙。我就是没有这点常识！"
+“毛病，”他宣称，“就在这里。我没有那种——你们管它叫什么来着——常识？在卡尔森那里发生的这种事，从前已经发生过十几回了——在意大利，在法国，在西班牙。我就是没有这点常识！”
 
 ===Original===
 But justification came into his eyes, and his hands began to gesticulate eloquently.
@@ -5170,11 +5204,11 @@ But justification came into his eyes, and his hands began to gesticulate eloquen
 ===Chinese===
 可他的眼睛里随即现出了为自己辩白的神色，双手也开始滔滔不绝地比划起来。
 
-"卡尔森是个瑞典人，"他带着轻蔑说，"瑞典人懂得音乐的科学；可他们生性冷硬；他们难得称得上是艺术家；他们不会表达。当这么一个国度的人——一个灵魂里结着本国寒冰的人——竟想来指点我，教我怎样演奏我自己意大利的热烈音乐时，我就骂他是傻瓜！"
+“卡尔森是个瑞典人，”他带着轻蔑说，“瑞典人懂得音乐的科学；可他们生性冷硬；他们难得称得上是艺术家；他们不会表达。当这么一个国度的人——一个灵魂里结着本国寒冰的人——竟想来指点我，教我怎样演奏我自己意大利的热烈音乐时，我就骂他是傻瓜！”
 
-"我明白了。"侦探说。
+“我明白了。”侦探说。
 
-"过错在我，"斯帕托拉悔恨地说，"可我实在忍不住。他*确实*是个傻瓜，而傻瓜向来不爱听真话。"
+“过错在我，”斯帕托拉悔恨地说，“可我实在忍不住。他*确实*是个傻瓜，而傻瓜向来不爱听真话。”
 
 ===Original===
 “The Germans, now,” said Ashton-Kirk, insinuatingly, “are somewhat different from the Swedes. Were you ever employed under a German conductor?”
@@ -5186,13 +5220,13 @@ But justification came into his eyes, and his hands began to gesticulate eloquen
 “I have read it,” cried Spatola. “I have read it! It is like that,” and he snapped his fingers impatiently.
 
 ===Chinese===
-"说到德国人嘛，"阿什顿·柯克旁敲侧击地说，"他们跟瑞典人多少有些不同。你可曾在德国指挥手下做过事？"
+“说到德国人嘛，”阿什顿·柯克旁敲侧击地说，“他们跟瑞典人多少有些不同。你可曾在德国指挥手下做过事？”
 
-"两回，"小提琴手耸了耸肩答道，"谁也不能否认德国人的艺术。可他们也有他们的毛病。他们说他们懂小提琴。他们确实懂；可那是意大利人教会的。小提琴属于意大利。它曾是克雷莫纳（Cremona）的荣耀，不是吗？是阿马蒂家族（the Amatis）、约瑟夫·瓜尔内里（Josef Guarnerius）和老安东尼奥·斯特拉迪瓦里（Antonio Stradivari）的温柔之手，把一个灵魂放进了那只木匣子里；而那灵魂，就是意大利的灵魂！"
+“两回，”小提琴手耸了耸肩答道，“谁也不能否认德国人的艺术。可他们也有他们的毛病。他们说他们懂小提琴。他们确实懂；可那是意大利人教会的。小提琴属于意大利。它曾是克雷莫纳（Cremona）的荣耀，不是吗？是阿马蒂家族（the Amatis）、约瑟夫·瓜尔内里（Josef Guarnerius）和老安东尼奥·斯特拉迪瓦里（Antonio Stradivari）的温柔之手，把一个灵魂放进了那只木匣子里；而那灵魂，就是意大利的灵魂！”
 
-"德国人豪普特（Haupt）写过一部论小提琴的专著，"阿什顿·柯克说，"你若肯读一读那部书——"
+“德国人豪普特（Haupt）写过一部论小提琴的专著，”阿什顿·柯克说，“你若肯读一读那部书——”
 
-"我读过，"斯帕托拉嚷道，"我读过！它也就不过如此，"他不耐烦地打了个响指。
+“我读过，”斯帕托拉嚷道，“我读过！它也就不过如此，”他不耐烦地打了个响指。
 
 ===Original===
 “But you’ve probably read a translation in the English or Italian,” insisted the investigator, smoothly. “And all translations lose something of their vitality, you know.”
@@ -5204,13 +5238,13 @@ Pendleton looked at Ashton-Kirk admiringly; the manner in which his friend had e
 “A race that has given the world such musicians as Wagner, Beethoven and Mozart,” said he, “must possess in a tremendous degree the musical sense. The German knowledge of tone and its combinations is extraordinary; and their music in turn is as complex as their psychology and as simple as the improvisation of a child.”
 
 ===Chinese===
-"不过你读的多半是英文或意大利文的译本吧，"侦探不动声色地坚持道，"而一切译本总要失去几分原作的生气，这你是知道的。"
+“不过你读的多半是英文或意大利文的译本吧，”侦探不动声色地坚持道，“而一切译本总要失去几分原作的生气，这你是知道的。”
 
-"我读的是德文本，"这个意大利人宣称，"用他自己的语言，就照他写下的原样。它算不得什么。"
+“我读的是德文本，”这个意大利人宣称，“用他自己的语言，就照他写下的原样。它算不得什么。”
 
 彭德尔顿钦佩地望着阿什顿·柯克；他的朋友用这种办法证实了斯帕托拉懂得德语这一事实，在他看来实在高明。但阿什顿·柯克除了对他们谈论的话题表示出的那种兴味之外，并未流露出任何别的神色。
 
-"一个给世界贡献了瓦格纳（Wagner）、贝多芬（Beethoven）和莫扎特（Mozart）这样一些音乐家的民族，"他说，"必定在极大的程度上具备音乐感。德国人对于音及其组合的见识是非凡的；而他们的音乐，反过来，既复杂得如同他们的心理，又单纯得如同孩童的即兴弹奏。"
+“一个给世界贡献了瓦格纳（Wagner）、贝多芬（Beethoven）和莫扎特（Mozart）这样一些音乐家的民族，”他说，“必定在极大的程度上具备音乐感。德国人对于音及其组合的见识是非凡的；而他们的音乐，反过来，既复杂得如同他们的心理，又单纯得如同孩童的即兴弹奏。”
 
 ===Original===
 Spatola seemed surprised at this apparent warmth; he looked at Ashton-Kirk questioningly.
@@ -5224,11 +5258,11 @@ A sullen look of suspicion came into Spatola’s face; he regarded the speaker f
 ===Chinese===
 对这番显见的热情，斯帕托拉似乎感到意外；他用探询的目光望着阿什顿·柯克。
 
-"而且，德国人虽有满腹学问，却又那么讲求实用，"后者接着说，"就在前几天，我偶然看到一本在莱比锡（Leipzig）出版的小册子，谈的是作曲家有时碰到的一种困难：当一支旋律掠过他的脑海时，怎样把音符落到纸上。作者声称，世界因此已经失去了成千上万的灵感；为了防止进一步的损失，他提出了一项发明——一套——不妨这么说吧——音乐速记法。"
+“而且，德国人虽有满腹学问，却又那么讲求实用，”后者接着说，“就在前几天，我偶然看到一本在莱比锡（Leipzig）出版的小册子，谈的是作曲家有时碰到的一种困难：当一支旋律掠过他的脑海时，怎样把音符落到纸上。作者声称，世界因此已经失去了成千上万的灵感；为了防止进一步的损失，他提出了一项发明——一套——不妨这么说吧——音乐速记法。”
 
 斯帕托拉的脸上现出一副阴沉而多疑的神情；他耷拉着眼眉，从眉底下打量着说话的人。
 
-"你或许不大明白这样一种发明的价值，"阿什顿·柯克接着说，"可要是你懂速记，懂它带来的那些捷径——"
+“你或许不大明白这样一种发明的价值，”阿什顿·柯克接着说，“可要是你懂速记，懂它带来的那些捷径——”
 
 ===Original===
 But the Italian interrupted him brusquely.
@@ -5242,11 +5276,11 @@ At this sudden display of resentment, the turnkey approached.
 ===Chinese===
 可这个意大利人粗鲁地打断了他。
 
-"这类东西我一无所知，"他说，"而且我也不想对它们有丝毫了解。"接着他用尖利而愤怒的语调又道："你们想从我这里得到什么？我并不认识你们。为什么要这样来烦扰我？是不是永远都要这样——一个接着又一个？"
+“这类东西我一无所知，”他说，“而且我也不想对它们有丝毫了解。”接着他用尖利而愤怒的语调又道：“你们想从我这里得到什么？我并不认识你们。为什么要这样来烦扰我？是不是永远都要这样——一个接着又一个？”
 
 见他突然露出这股怨气，狱警走近前来。
 
-"我要回我的牢房去，"斯帕托拉对他说，"请别再把我带出来了。我的神经很不好。近来我一直忧心忡忡，我受不了了。"
+“我要回我的牢房去，”斯帕托拉对他说，“请别再把我带出来了。我的神经很不好。近来我一直忧心忡忡，我受不了了。”
 
 ===Original===
 The turnkey looked at Ashton-Kirk, who nodded his head. And, as Spatola was led gesticulating away, Pendleton said in a low tone of conviction:
@@ -5260,11 +5294,11 @@ The turnkey looked at Ashton-Kirk, who nodded his head. And, as Spatola was led 
 ===Chinese===
 狱警望了望阿什顿·柯克，后者点了点头。于是，当斯帕托拉打着手势被带走时，彭德尔顿以低沉而深信不疑的语气说道：
 
-"我告诉你，柯克，你要找的人就是他。除了那些对他不利的其他事情之外，他还懂德语。"
+“我告诉你，柯克，你要找的人就是他。除了那些对他不利的其他事情之外，他还懂德语。”
 
-"可那些速记符号又怎么解释？"
+“可那些速记符号又怎么解释？”
 
-"他也懂。他的举止证明了这一点。你一提到速记，他立刻起了疑心，流露出不安和恼怒。我再说一遍，"他带着一锤定音的神气说，"他就是你要找的人。"
+“他也懂。他的举止证明了这一点。你一提到速记，他立刻起了疑心，流露出不安和恼怒。我再说一遍，”他带着一锤定音的神气说，“他就是你要找的人。”
 
 ## XIII A New Light on Allan Morris / 第十三章 艾伦·莫里斯的新线索
 
@@ -5294,15 +5328,15 @@ Ashton-Kirk nodded; the man took the wooden pipe from his mouth, blew out a jet 
 "Been acquainted with him ever since he's been living here—and that's going on three years."
 
 ===Chinese===
-"找那个意大利佬？"他咧嘴笑着问，一面朝楼梯的方向翘了翘脏兮兮的大拇指。
+“找那个意大利佬？”他咧嘴笑着问，一面朝楼梯的方向翘了翘脏兮兮的大拇指。
 
 阿什顿·柯克点点头；那人从嘴里拿下木烟斗，喷出一股气味冲鼻的烟，说道：
 
-"我就知道他早晚有一天会拿刀子或是别的什么捅人。这些坏脾气的家伙就该拿链子拴短点儿。"
+“我就知道他早晚有一天会拿刀子或是别的什么捅人。这些坏脾气的家伙就该拿链子拴短点儿。”
 
-"你跟他熟吗？"侦探问。
+“你跟他熟吗？”侦探问。
 
-"打他住到这儿起我就认识他了——快三年了。"
+“打他住到这儿起我就认识他了——快三年了。”
 
 ===Original===
 "Did he have many visitors, do you know?"
@@ -5324,23 +5358,23 @@ The man grinned at this.
 "Take a cigar," said Ashton-Kirk. "That pipe seems out of commission." Then, as the man put the pipe away in the pocket of his jumper and lighted the proffered cigar, he added: "What do you mean by 'funny kind of people?' "
 
 ===Chinese===
-"你知道他访客多吗？"
+“你知道他访客多吗？”
 
 戴布帽的男人若有所思地抽着烟斗。
 
-"这我说不准，"他答道，"不过我一直在琢磨——"他顿了顿，带着探询的目光把两个年轻人打量了一番，然后问道："你们是侦探，对吧？"
+“这我说不准，”他答道，“不过我一直在琢磨——”他顿了顿，带着探询的目光把两个年轻人打量了一番，然后问道：“你们是侦探，对吧？”
 
-"差不多是干这行的。"阿什顿·柯克答道。
+“差不多是干这行的。”阿什顿·柯克答道。
 
 那人听了咧嘴一笑。
 
-"哦，行，"他说，"不愿意明说也没关系。我可不是那种非得拿木槌敲脑袋才明白事儿的笨蛋。"说到这里，木烟斗似乎堵住了；他从耳朵后面抽出一根草秆，仔仔细细地通起烟斗杆来，一边又补了一句："就像我方才说的，我一直在琢磨。"
+“哦，行，”他说，“不愿意明说也没关系。我可不是那种非得拿木槌敲脑袋才明白事儿的笨蛋。”说到这里，木烟斗似乎堵住了；他从耳朵后面抽出一根草秆，仔仔细细地通起烟斗杆来，一边又补了一句：“就像我方才说的，我一直在琢磨。”
 
-"这，"阿什顿·柯克又拉了一下没人应的门铃，说道，"值得称道。"
+“这，”阿什顿·柯克又拉了一下没人应的门铃，说道，“值得称道。”
 
-"说来也怪，我琢磨的正是这儿的访客，"那人用草秆指了指门洞，"而且对这样一栋房子来说，来的还都是些怪人。"
+“说来也怪，我琢磨的正是这儿的访客，”那人用草秆指了指门洞，“而且对这样一栋房子来说，来的还都是些怪人。”
 
-"抽支雪茄吧，"阿什顿·柯克说，"你那烟斗像是罢了工。"等那人把烟斗塞进工作服口袋、点着递过去的雪茄后，他接着问道："你说的'怪人'是什么意思？"
+“抽支雪茄吧，”阿什顿·柯克说，“你那烟斗像是罢了工。”等那人把烟斗塞进工作服口袋、点着递过去的雪茄后，他接着问道：“你说的‘怪人’是什么意思？”
 
 ===Original===
 The cigar well lighted, the man in the overalls drew at it with gentle relish.
@@ -5364,21 +5398,21 @@ Ashton-Kirk, followed by Pendleton, stepped inside and advanced down the entry.
 ===Chinese===
 雪茄点好了，穿工装的男人带着几分悠然的味道吸着。
 
-"怪人分好多种，"他说，"有的让你发笑，有的不。我说的这种是笑不出来的那种。就说马克斯太太（Mrs. Marx）吧，就是管这栋房子的那个女人，她这人还算不错，可这地方怎么也算不上什么体面去处。她的房客大多是四处兜售各类货品的推销员；穿的外套磨得发亮，鞋跟也大多磨偏了。所以当我看见衣着体面、一副生意人派头的人上这儿来，我就纳闷他们是谁。这再自然不过了，对吧？"
+“怪人分好多种，”他说，“有的让你发笑，有的不。我说的这种是笑不出来的那种。就说马克斯太太（Mrs. Marx）吧，就是管这栋房子的那个女人，她这人还算不错，可这地方怎么也算不上什么体面去处。她的房客大多是四处兜售各类货品的推销员；穿的外套磨得发亮，鞋跟也大多磨偏了。所以当我看见衣着体面、一副生意人派头的人上这儿来，我就纳闷他们是谁。这再自然不过了，对吧？”
 
 阿什顿·柯克点点头，但还没来得及开口作答，过道尽头那截摇摇晃晃的楼梯上传来一阵杂沓的脚步声。一个瘦削、拖沓的女人，头发蓬乱，面相尖刻，在下面一级台阶上停住，朝他们望来。
 
-"你们要干什么？"她尖声问道。
+“你们要干什么？”她尖声问道。
 
 阿什顿·柯克由彭德尔顿（Pendleton）跟着，走进门洞，朝里面走去。
 
-"您是马克斯太太吗？"他问。
+“您是马克斯太太吗？”他问。
 
-"是的，"女人没好气地说，"你们要干什么？"
+“是的，”女人没好气地说，“你们要干什么？”
 
-"打听一点消息。"
+“打听一点消息。”
 
-"你们是记者！"尖脸女人指责道，"我告诉你们，我跟记者已经没话可说了。"
+“你们是记者！”尖脸女人指责道，“我告诉你们，我跟记者已经没话可说了。”
 
 ===Original===
 But Ashton-Kirk soothingly denied the accusation.
@@ -5400,19 +5434,19 @@ At this point, Pendleton, who looked discreetly away, caught the rustle of a cri
 ===Chinese===
 但阿什顿·柯克好言好语地否认了这一指责。
 
-"我敢说您被报社的人烦得够呛，"他说，"但我们向您保证——"
+“我敢说您被报社的人烦得够呛，”他说，“但我们向您保证——”
 
-"那也一样，"女人昂起头，直到长下巴直直地指向他们，"我跟谁都没话可说。我不想惹上麻烦。"
+“那也一样，”女人昂起头，直到长下巴直直地指向他们，“我跟谁都没话可说。我不想惹上麻烦。”
 
-"在这件事上，您可能惹上麻烦的唯一途径，"侦探说，"就是隐瞒您所知道的情况。企图掩盖事实，警方一向视之为某种同谋的招认。"
+“在这件事上，您可能惹上麻烦的唯一途径，”侦探说，“就是隐瞒您所知道的情况。企图掩盖事实，警方一向视之为某种同谋的招认。”
 
 听了这话，女人掀起脏围裙的一角，按了按眼睛。
 
-"事情都闹成什么样了，"她说，一面徒劳地想从那双早已同泪水绝缘的眼睛里挤出点泪来，"一个规规矩矩的女人，在自己家里管管自己的事都不行。"
+“事情都闹成什么样了，”她说，一面徒劳地想从那双早已同泪水绝缘的眼睛里挤出点泪来，“一个规规矩矩的女人，在自己家里管管自己的事都不行。”
 
 这时，正谨慎地望向别处的彭德尔顿，听见了一阵挺括钞票的窸窣声；等马克斯太太再开口时，她的语气已经大为改观。
 
-"不过当然啦，"她说，"既然法律要问我什么，我一定尽力配合。二位先生，我经营包租房这么多年了，这还是头一回闹出坏名声。真的，我向您保证。"
+“不过当然啦，”她说，“既然法律要问我什么，我一定尽力配合。二位先生，我经营包租房这么多年了，这还是头一回闹出坏名声。真的，我向您保证。”
 
 ===Original===
 As Ashton-Kirk had seen at a second glance, Mrs. Marx was a lady fully competent to confront any situation that might arise; so he wasted no time in soothing her injured feelings.
@@ -5428,13 +5462,13 @@ Here she made another effort with the corner of her apron; but it was even more 
 ===Chinese===
 正如阿什顿·柯克第二眼就看出来的，马克斯太太是位完全有能力应对任何局面的女士；所以他不再浪费时间，去安抚她那受了伤的感情。
 
-"我们想请您提供有关您房客安东尼奥·斯帕托拉（Antonio Spatola）的一切情况，"他说，"把您知道的都讲给我们听。"
+“我们想请您提供有关您房客安东尼奥·斯帕托拉（Antonio Spatola）的一切情况，”他说，“把您知道的都讲给我们听。”
 
-"他不是个心眼坏的年轻人，"女房东说，"可尽管如此，我还是宁愿从没见过他。要是没见过，也就不会有这桩丢脸的事落到我头上了。"
+“他不是个心眼坏的年轻人，”女房东说，“可尽管如此，我还是宁愿从没见过他。要是没见过，也就不会有这桩丢脸的事落到我头上了。”
 
 说着她又用围裙角按了一回眼睛；但比头一回更不成功。她索性作罢，口气尖酸地继续说下去。
 
-"斯帕托拉先生差不多是三年前来的。他在附近一家杂耍剧场做事——在乐队里——以每周六块钱租下了我的二楼前屋。要不是他*偏*要在深更半夜拉那种叫人毛骨悚然的曲子，我倒挺乐意有他这么个房客。他安静又有礼貌；付钱也准时，而且，"她把蓬乱的头发向后拢了拢，"他给这房子添了一种格调。
+“斯帕托拉先生差不多是三年前来的。他在附近一家杂耍剧场做事——在乐队里——以每周六块钱租下了我的二楼前屋。要不是他*偏*要在深更半夜拉那种叫人毛骨悚然的曲子，我倒挺乐意有他这么个房客。他安静又有礼貌；付钱也准时，而且，”她把蓬乱的头发向后拢了拢，“他给这房子添了一种格调。
 
 ===Original===
 "But then he lost his position. Had a fight, I understand, with somebody. For a long time he had no work; he moved from the second story-front at six dollars a week into the attic at two. When he could get no place, he went on the street and played; afterwards he got the trained birds. I didn't like this much. It didn't do the house no good to have a street fiddler living in it; and then the birds were a regular nuisance with their noise. But he paid regular, and after a while he took to keeping the birds in a box in the loft, so I put up with it."
@@ -5446,13 +5480,13 @@ Complainingly, the woman led the way up the infirm staircase. At the fourth floo
 "Them's the cockatoos," said the landlady. "They miss Mr. Spatola very much. When I go to feed them with the stale bread and seed he has here for them, would you believe it, they'll hardly eat a thing."
 
 ===Chinese===
-"可后来他丢了差事。听说是跟什么人打了一架。很长一段时间没活儿干；他从每周六块钱的二楼前屋搬进了每周两块钱的阁楼。实在找不到演出的地方时，他就上街头去拉；再后来他弄来了那些驯好的鸟。我不大喜欢这个。让一个街头拉琴的住在家里，于房子的名声无益；再说那些鸟吵吵闹闹，实在讨厌。不过他付钱倒也准时，后来他又把鸟关进屋顶阁里的一个箱子，我也就忍下了。"
+“可后来他丢了差事。听说是跟什么人打了一架。很长一段时间没活儿干；他从每周六块钱的二楼前屋搬进了每周两块钱的阁楼。实在找不到演出的地方时，他就上街头去拉；再后来他弄来了那些驯好的鸟。我不大喜欢这个。让一个街头拉琴的住在家里，于房子的名声无益；再说那些鸟吵吵闹闹，实在讨厌。不过他付钱倒也准时，后来他又把鸟关进屋顶阁里的一个箱子，我也就忍下了。”
 
-"请带我们看看他的房间。"侦探说。
+“请带我们看看他的房间。”侦探说。
 
 女人一路抱怨着，领他们登上那道不结实的楼梯。到了四楼，她推开一扇门，领他们进了一间仓房似的长屋子，天花板很高，装着复折式屋顶窗。他们进去时，头顶上某个地方传来一阵鸟的尖叫和扑翅声。
 
-"那些是凤头鹦鹉，"女房东说，"它们可想斯帕托拉先生了。我拿他留在这儿喂鸟的陈面包和鸟食去喂它们，你们信不信，它们简直什么都不肯吃。"
+“那些是凤头鹦鹉，”女房东说，“它们可想斯帕托拉先生了。我拿他留在这儿喂鸟的陈面包和鸟食去喂它们，你们信不信，它们简直什么都不肯吃。”
 
 ===Original===
 The room was without a floor covering. Upon some rough shelves, nailed to the wall, were heaps of music. A violin case also lay there. There were a few chairs, a cot-bed, and a neat pile of books upon a table. Ashton-Kirk ran over these quickly; they were mostly upon musical subjects, and in Italian. But some were Spanish, English, German and French.
@@ -5468,13 +5502,13 @@ Ashton-Kirk opened the violin case and looked at the instrument within.
 ===Chinese===
 屋里没有铺任何地板。钉在墙上的几排粗陋架子上，堆着成堆的乐谱。那儿还躺着一只小提琴盒。屋里有几把椅子、一张行军床，桌上整整齐齐码着一摞书。阿什顿·柯克很快翻检了一遍：大多是音乐类的书，意大利文的；但也有西班牙文、英文、德文和法文的。
 
-"他最会说各国话、读各国书了，"马克斯太太惊奇地说，"我看就没有哪一国人他没法交谈。住在楼下的萨贡（Sagon）先生说，他的法语漂亮极了；我那位住前厅的房客赫兹（Hertz）先生，也特别爱跟他讲德语，说他的德语'高雅'得很。"
+“他最会说各国话、读各国书了，”马克斯太太惊奇地说，“我看就没有哪一国人他没法交谈。住在楼下的萨贡（Sagon）先生说，他的法语漂亮极了；我那位住前厅的房客赫兹（Hertz）先生，也特别爱跟他讲德语，说他的德语‘高雅’得很。”
 
 阿什顿·柯克打开琴盒，端详着里面的琴。
 
-"斯帕托拉出门的时候，总是用这只琴盒装小提琴，对吧？"他探询地问。
+“斯帕托拉出门的时候，总是用这只琴盒装小提琴，对吧？”他探询地问。
 
-"哦，是的；*这把*他是这样的。可墙上那把，"她指了指挂在木钉上的另一把琴，"他从来不大爱惜。那是他上街头卖艺时拉的，您知道。"
+“哦，是的；*这把*他是这样的。可墙上那把，”她指了指挂在木钉上的另一把琴，“他从来不大爱惜。那是他上街头卖艺时拉的，您知道。”
 
 ===Original===
 Her visitors followed the gesture with interest.
@@ -5494,17 +5528,17 @@ The woman nodded positively.
 ===Chinese===
 两位来客饶有兴致地顺着她指的方向望去。
 
-"这不过是把今早我和富勒（Fuller）谈定的一点坐实罢了，"侦探向彭德尔顿解释道。接着他又对马克斯太太说："斯帕托拉先生时不时有客人来，对吧？"
+“这不过是把今早我和富勒（Fuller）谈定的一点坐实罢了，”侦探向彭德尔顿解释道。接着他又对马克斯太太说：“斯帕托拉先生时不时有客人来，对吧？”
 
 但女人摇了摇头。
 
-"有时有几个学琴的学生，晚上来。可他们至多来过一两次；不多会儿他就会骂他们是笨蛋，叫他们最好回杂货铺或肉铺去，那才是他们待的地方。"
+“有时有几个学琴的学生，晚上来。可他们至多来过一两次；不多会儿他就会骂他们是笨蛋，叫他们最好回杂货铺或肉铺去，那才是他们待的地方。”
 
-"您敢肯定，从来没有别人来找过他？"
+“您敢肯定，从来没有别人来找过他？”
 
 女人斩钉截铁地点点头。
 
-"我敢肯定，"她说，"我记得不止一次跟各层楼的房客们讲，斯帕托拉先生有时候一定孤单得很。克劳福德（Crawford）先生常上他这儿来，陪他抽烟，打上一两局佩德罗牌。赫兹先生也试过两回；可他和斯帕托拉先生合不太来。"
+“我敢肯定，”她说，“我记得不止一次跟各层楼的房客们讲，斯帕托拉先生有时候一定孤单得很。克劳福德（Crawford）先生常上他这儿来，陪他抽烟，打上一两局佩德罗牌。赫兹先生也试过两回；可他和斯帕托拉先生合不太来。”
 
 ===Original===
 "How many lodgers have you?"
@@ -5518,15 +5552,15 @@ The woman shook her head.
 "No," she said, "and I don't want none, if this is the way they carry on."
 
 ===Chinese===
-"您这儿有几位房客？"
+“您这儿有几位房客？”
 
-"我这里有可住九个人的房间。眼下住着七个。不过只有四位是长住的——赫兹先生、克劳福德先生、萨贡先生和斯帕托拉先生。赫兹先生是给市名录做兜售员的督查；斯帕托拉先生退掉前厅之后，那间就由他接了。他有点儿贪杯，尽管如此仍是个十足的绅士。克劳福德先生是跑外埠的推销员，难得在家；可他预付房钱，所以我从不为他操心。萨贡先生就是人们说的那种'鉴定专家'。他英语还讲不大来，可有时连政府，"她说这话时带着敬畏，"都会派人请他去海关，告诉他们人们带进来的钻石值多少钱。他给鲍姆兄弟和赖特公司（Baum Brothers and Wright）做事。其余那些，"她把那几号人一概视作无足轻重，"都是在市名录公司做事、归赫兹先生管的先生们。"
+“我这里有可住九个人的房间。眼下住着七个。不过只有四位是长住的——赫兹先生、克劳福德先生、萨贡先生和斯帕托拉先生。赫兹先生是给市名录做兜售员的督查；斯帕托拉先生退掉前厅之后，那间就由他接了。他有点儿贪杯，尽管如此仍是个十足的绅士。克劳福德先生是跑外埠的推销员，难得在家；可他预付房钱，所以我从不为他操心。萨贡先生就是人们说的那种‘鉴定专家’。他英语还讲不大来，可有时连政府，”她说这话时带着敬畏，“都会派人请他去海关，告诉他们人们带进来的钻石值多少钱。他给鲍姆兄弟和赖特公司（Baum Brothers and Wright）做事。其余那些，”她把那几号人一概视作无足轻重，“都是在市名录公司做事、归赫兹先生管的先生们。”
 
-"除了斯帕托拉先生，您还有别的意大利房客吗？"
+“除了斯帕托拉先生，您还有别的意大利房客吗？”
 
 女人摇了摇头。
 
-"没有，"她说，"要是他们都这么行事，我也一个都不想要。"
+“没有，”她说，“要是他们都这么行事，我也一个都不想要。”
 
 ===Original===
 "Are there any other rooming houses in the street?"
@@ -5544,19 +5578,19 @@ Mrs. Marx again shook her head positively.
 "Oh, he's French, but he's lived a long time in Antwerp. That's where he learned the diamond business. And he must have lived in other places in Europe; Mr. Spatola says he has spoken of them often."
 
 ===Chinese===
-"这条街上还有别的包租房吗？"
+“这条街上还有别的包租房吗？”
 
-"没有，先生。街就一个街区长，里头每栋房子我都认得。收房客的只有我一家。"
+“没有，先生。街就一个街区长，里头每栋房子我都认得。收房客的只有我一家。”
 
-"这个街区里，有没有意大利人开店，或在哪家铺子里做事？"
+“这个街区里，有没有意大利人开店，或在哪家铺子里做事？”
 
 马克斯太太又斩钉截铁地摇了摇头。
 
-"一个也没有。"
+“一个也没有。”
 
-"您提到萨贡先生。他是哪国人？"
+“您提到萨贡先生。他是哪国人？”
 
-"哦，他是法国人，可在安特卫普住过很久。他的钻石行当就是在那儿学的。他八成在欧洲别的地方也待过；斯帕托拉先生说他常常提起那些地方。"
+“哦，他是法国人，可在安特卫普住过很久。他的钻石行当就是在那儿学的。他八成在欧洲别的地方也待过；斯帕托拉先生说他常常提起那些地方。”
 
 ===Original===
 Just then there came from below the sound of a heavy voice, singing. The words were French and the intonation here and there was strange to Ashton-Kirk.
@@ -5576,17 +5610,17 @@ A narrow, ladder-like flight of stairs was upon one side. Ashton-Kirk mounted th
 ===Chinese===
 就在这时，楼下传来一个低沉的嗓音在唱歌。唱的是法语，语调有几处让阿什顿·柯克听着陌生。
 
-"那是谁？"他问。
+“那是谁？”他问。
 
-"是萨贡先生，"女人答道，"他就最爱哼那些法国小曲儿。"
+“是萨贡先生，”女人答道，“他就最爱哼那些法国小曲儿。”
 
-"啊，我明白了，"阿什顿·柯克过了一会儿说，"他是巴斯克人，错不了。我刚才一下子没听出那口音来。"
+“啊，我明白了，”阿什顿·柯克过了一会儿说，“他是巴斯克人，错不了。我刚才一下子没听出那口音来。”
 
 一侧有一道窄得像梯子似的楼梯。阿什顿·柯克攀了上去，发现自己置身于一个更小的屋顶阁里；一笼笼养得很好的凤头鹦鹉一见他就发出刺耳的尖叫。他推开一扇矮门，走上铁皮屋顶。马克斯太太和彭德尔顿跟着上来了，前者说道：
 
-"警察上这儿来看过。他们说，斯帕托拉先生那天夜里是从休姆家那边的天窗洞钻出来的，顺着屋顶走过来，下到他自己屋里。"
+“警察上这儿来看过。他们说，斯帕托拉先生那天夜里是从休姆家那边的天窗洞钻出来的，顺着屋顶走过来，下到他自己屋里。”
 
-"这很容易办到，"阿什顿·柯克答道，一面用目光扫过那一大片平缓相连的屋顶。
+“这很容易办到，”阿什顿·柯克答道，一面用目光扫过那一大片平缓相连的屋顶。
 
 ===Original===
 After a little more questioning to make sure that the landlady had missed nothing, they thanked her and left the house. At his door they saw the man in the cloth cap and overalls. A second and very unwieldy man, with a flushed, unhealthy looking face, had just stopped to speak to him.
@@ -5610,17 +5644,17 @@ The unwieldy man swayed to and fro, an expression of cunning gathering in his fa
 
 那人一只手扶着墙，支撑着身体。
 
-"喂！"机修工朝阿什顿·柯克喊道；等两人走近，他对那个臃肿的男人说："我拦住你，就是想告诉你，这几位先生进去过了。他们是侦探。"
+“喂！”机修工朝阿什顿·柯克喊道；等两人走近，他对那个臃肿的男人说：“我拦住你，就是想告诉你，这几位先生进去过了。他们是侦探。”
 
-"哦，"那人应道，游移的目光里透出兴趣，"是嘛。"他拿不定主意地打量了两个年轻人一阵，然后问道："马克斯太太跟你们说什么了？"
+“哦，”那人应道，游移的目光里透出兴趣，“是嘛。”他拿不定主意地打量了两个年轻人一阵，然后问道：“马克斯太太跟你们说什么了？”
 
-"她好像知道得不多。"侦探答道。
+“她好像知道得不多。”侦探答道。
 
 臃肿的男人前后摇晃着，脸上渐渐聚起一副狡黠的神情。机修工眨了眨眼，对彭德尔顿低声说：
 
-"我不知道他叫什么，可他是房客之一。"
+“我不知道他叫什么，可他是房客之一。”
 
-"马克斯，"臃肿的男人宣称，"是位贵妇人。不过嘛，"他煞有介事地挤了挤眼，"她有时候知道的可比她讲的多。"那双游移的眼睛想盯住侦探，却彻底落了空。"凡事，"他又聪明地补了一句，"不能全说出去。"
+“马克斯，”臃肿的男人宣称，“是位贵妇人。不过嘛，”他煞有介事地挤了挤眼，“她有时候知道的可比她讲的多。”那双游移的眼睛想盯住侦探，却彻底落了空。“凡事，”他又聪明地补了一句，“不能全说出去。”
 
 ===Original===
 Ashton-Kirk agreed to this.
@@ -5638,15 +5672,15 @@ Ashton-Kirk agreed to this.
 ===Chinese===
 阿什顿·柯克对这话表示赞同。
 
-"马克斯兴许能告诉你们点什么，"那人说，"兴许又不能。可我知道，*我*要是乐意，能给你们出上几个点子——说不定还是很值钱的点子呢。"说到这里，他极有尊严地挺直身子，还想挺起胸膛。"我是位绅士，"他宣称，"名叫赫兹。既然是绅士，我行事就总得像个绅士。可马克斯家里有些人，就不这样了。"
+“马克斯兴许能告诉你们点什么，”那人说，“兴许又不能。可我知道，*我*要是乐意，能给你们出上几个点子——说不定还是很值钱的点子呢。”说到这里，他极有尊严地挺直身子，还想挺起胸膛。“我是位绅士，”他宣称，“名叫赫兹。既然是绅士，我行事就总得像个绅士。可马克斯家里有些人，就不这样了。”
 
-"哦？"
+“哦？”
 
-"是的，先生。人家绅士表示友好，我总是以礼相待。可那家伙，"他朝包租房的门摇着一根指头以示告诫，"自以为高人一等。而且你们记住，"他斜睨着说，"没准儿他还不如呢。"
+“是的，先生。人家绅士表示友好，我总是以礼相待。可那家伙，”他朝包租房的门摇着一根指头以示告诫，“自以为高人一等。而且你们记住，”他斜睨着说，“没准儿他还不如呢。”
 
-"你指谁——那个意大利佬？"机修工问。
+“你指谁——那个意大利佬？”机修工问。
 
-"不；我说的是克劳福德。一个推销员，呃？"说话的人做了个手势，仿佛满怀轻蔑地把什么东西推开。"呸！他跑外埠，是吗？扯淡！他骗不了我。再说，"他来了劲头，"他从前干吗老往斯帕托拉的阁楼里钻，啊？他们背着人干吗谈那么多？我可不是说谁什么坏话，你们记着。我是绅士，名叫赫兹。我不想叫谁惹上麻烦。可要是克劳福德真那么体面，体面到不愿在公开场合跟一位绅士搭话，那他干吗跟斯帕托拉私下里开了那么多小会？这正是我想知道的。"
+“不；我说的是克劳福德。一个推销员，呃？”说话的人做了个手势，仿佛满怀轻蔑地把什么东西推开。“呸！他跑外埠，是吗？扯淡！他骗不了我。再说，”他来了劲头，“他从前干吗老往斯帕托拉的阁楼里钻，啊？他们背着人干吗谈那么多？我可不是说谁什么坏话，你们记着。我是绅士，名叫赫兹。我不想叫谁惹上麻烦。可要是克劳福德真那么体面，体面到不愿在公开场合跟一位绅士搭话，那他干吗跟斯帕托拉私下里开了那么多小会？这正是我想知道的。”
 
 ===Original===
 Seeing that the man's befogged intellect would be likely to carry him on in this strain for an indefinite time, Ashton-Kirk and Pendleton were about to move on. But they had not gone more than a few yards when the investigator paused as though struck with an idea. He stepped back once more and drew a photograph from his pocket.
@@ -5660,11 +5694,11 @@ The unwieldy man swayed gently and waveringly regarded the portrait.
 ===Chinese===
 见这个醉糊涂了的家伙照这个调子说下去没个完，阿什顿·柯克和彭德尔顿正要走开。但还没走出几步，侦探便停住脚，像是被一个念头击中。他再次折回来，从口袋里抽出一张照片。
 
-"你知道这是谁吗？"他猛地举起照片问道。
+“你知道这是谁吗？”他猛地举起照片问道。
 
 臃肿的男人轻轻摇晃着，游移不定地端详着那张相片。
 
-"当然！"他惊讶地说，"是克劳福德呀。"
+“当然！”他惊讶地说，“是克劳福德呀。”
 
 ===Original===
 Ashton-Kirk rejoined his friend; and as they made their way to the waiting automobile, the latter said;
@@ -5678,11 +5712,11 @@ By way of an answer the investigator held up the photograph once more. Pendleton
 ===Chinese===
 阿什顿·柯克回到朋友身边；朝等候的汽车走去时，后者说道：
 
-"我想，这一点你比我先走了一步，柯克。你从哪儿弄来这个克劳福德的相片？"
+“我想，这一点你比我先走了一步，柯克。你从哪儿弄来这个克劳福德的相片？”
 
 作为回答，侦探又把那张照片举了起来。彭德尔顿惊得倒抽一口冷气。
 
-"艾伦·莫里斯（Allan Morris），"他说，"*老天爷，是艾伦·莫里斯！*"
+“艾伦·莫里斯（Allan Morris），”他说，“*老天爷，是艾伦·莫里斯！*”
 
 ## XIV Miss Vale Unexpectedly Appears / 第十四章 维尔小姐不期而至
 
@@ -6676,7 +6710,7 @@ At a small and not very firm-looking bridge the Maillard slowed down; apparently
 ===Chinese===
 意大利人俯身向前，把风的阻力减到最小；见此情景，他那黝黑的面容舒展开来，一口漂亮的白牙绽出笑容。
 
-"我想，是科尔多瓦（Cordova），"他用一口相当地道的英语喃喃自语，"就算不是，也准在它紧近的地方。"
+“我想，是科尔多瓦（Cordova），”他用一口相当地道的英语喃喃自语，“就算不是，也准在它紧近的地方。”
 
 一上了这条坚硬、平坦、几乎杳无人迹的大公路，美拉德车便加快了速度。尘土的漩涡在车后卷起；它的嗡鸣活像一只巨大的陀螺；闪亮的黄铜件和光滑的车身光泽使它看上去像一道流光。而那辆摩托车也是头等的；其机件紧凑、动力强劲，车座上那个黑脸的男人提出什么要求，它都勇猛地一一应承；它的爆响已汇成一阵悠长的连射。
 
@@ -6714,7 +6748,7 @@ Leaning against his machine he waited and listened. From around the bend came th
 
 再往前一点，眼前出现了一根柱子，上面钉着一排指路的白色招牌，表明这里是个岔路口。离岔路口还差一百码，汽车又一次停下；意大利人又一次飞驰而过；又一次消失了，这一次是消失在岔路口之外的弯道后面。可一被弯道遮住，他便停车下了地；脸上又浮出笑容，一口亮白的牙齿和善地闪着光。
 
-"一个小小的简单把戏，"他自言自语道，"而且我不止一次见它奏过效。显而易见，维尔小姐是很有头脑的。"
+“一个小小的简单把戏，”他自言自语道，“而且我不止一次见它奏过效。显而易见，维尔小姐是很有头脑的。”
 
 他倚着机器，边等边听。弯道后面传来美拉德车低沉的声响；一时间越来越近；随后却开始远去。见此，意大利人重新跨上车；他沿来路疾驶回去，发动机的爆响压得低低的。到了岔路口，他放慢速度，察看地面。尘土深处印着宽宽的轮胎压痕，表明汽车已向左转弯。于是摩托车迅速拐进同一条路，重新循迹追踪。
 
@@ -6730,7 +6764,7 @@ But upon finally reaching the highway, he increased his speed until he sighted t
 ===Chinese===
 又前行了约莫三英里，车辙沿一条坎坷不平的土路折回大公路。
 
-"重车走这样的路可快不了，"追踪者平静地说，"用不了多久，我就会再望见它。"
+“重车走这样的路可快不了，”追踪者平静地说，“用不了多久，我就会再望见它。”
 
 路的一侧有一条踩得硬实的小径；骑摩托车的人转到小径上，觉得跑起来相当轻快。不多时，他听见了美拉德车在粘脚的车辙里艰难挣行的声响；于是他放慢速度，轻松地沿小径行驶，显然心满意足，只要听得见追踪目标的声音便够了。
 
@@ -6766,11 +6800,11 @@ The building was almost buried in a thick growth of trees; its white sides and r
 Suddenly, in the midst of her labor, Miss Vale paused; her manner changed, the tools were dropped, the parts lost interest. Facing the house, she yawned, with arms thrown wide after the manner of one much wearied with a task; then she took off the gloves, unpinned her hat and smoothed her hair. This was gone through with careful elaboration and afterwards there was a pause; the girl then gathered up the things, got into the machine, placed the hat upon the seat beside her, went careening away with never a backward glance.
 
 ===Chinese===
-"而且总是朝右边，"过了一小会儿，树顶上的人低声说道。
+“而且总是朝右边，”过了一小会儿，树顶上的人低声说道。
 
 那副大望远镜随即朝那个方向扫了过去。
 
-"一座房子，"观察者万分满意地补上一句。
+“一座房子，”观察者万分满意地补上一句。
 
 那座建筑几乎被茂密的树丛所掩没；透过缀满四月芽苞的枝叶，白色的墙面和红色的屋顶在阳光下闪亮。
 
@@ -6794,7 +6828,7 @@ Studying this for a moment, the Italian made a copy of it. Then he slipped it ba
 
 等他走得没了踪影，意大利人便溜下树来，轻快地沿路跑到手套躺着的地方。他拾起一只，往里面看看；里面是空的。不过，另一只的拇指套里有一张纸条，上面写着一行字：
 
-> "托宾·兰格瑙（Tobin Rangnow）。"
+> “托宾·兰格瑙（Tobin Rangnow）。”
 
 意大利人端详了片刻，把它抄录了一份。随后他把纸条塞回手套的拇指套里，把两只手套原样放回；然后他回到摩托车旁，跨上车，朝城里飞驰而去。
 
@@ -6878,7 +6912,7 @@ By way of an answer the other burst into a laugh that showed his brilliant teeth
 
 对方放声大笑，算作回答，笑出一口雪亮的牙齿；随即他甩掉那顶压瘪了的软帽和那条色彩鲜亮的手帕，一屁股坐进彭德尔顿方才起身让出的那把椅子里。
 
-“彭，”他换了副嗓音说，“你要是还把我这份情谊放在心上，就把那边柜子里颜色最黑的雪茄给我来一支。”
+“佩恩，”他换了副嗓音说，“你要是还把我这份情谊放在心上，就把那边柜子里颜色最黑的雪茄给我来一支。”
 
 ===Original===
 Pendleton stared for a moment; then a grin crept over his face and he said:
@@ -6896,7 +6930,7 @@ Pendleton sat down and regarded his friend with questioning eyes.
 
 “哦，原来是你啊。”他走到柜边，取出一盒。“这儿有种牌子，瞧着就像黑色哈瓦那，”他说。“那么说吧，你弄这么一身行头，到底是要演哪一出？”
 
-“我去乡下兜了个大圈子——骑摩托车，”阿什顿·柯克答道，一面翘起裹在破衣烂衫里的腿，擦亮一根火柴。“彭，哪天你不想规规矩矩坐下来用饭了，我由衷劝你也照样来一回。这是更灵的提神妙法。此刻我当真相信，哪怕是我们那位默瑟医生（Dr. Mercer）最上乘的烹调构思，我也能十足领受，点滴不剩。”
+“我去乡下兜了个大圈子——骑摩托车，”阿什顿·柯克答道，一面翘起裹在破衣烂衫里的腿，擦亮一根火柴。“佩恩，哪天你不想规规矩矩坐下来用饭了，我由衷劝你也照样来一回。这是更灵的提神妙法。此刻我当真相信，哪怕是我们那位默瑟医生（Dr. Mercer）最上乘的烹调构思，我也能十足领受，点滴不剩。”
 
 彭德尔顿坐下来，用探询的目光望着朋友。
 
@@ -7114,11 +7148,11 @@ A short man with remarkable breadth of shoulder and depth of chest entered; he w
 ===Chinese===
 晚饭过后，两个年轻人在书房里安顿下来：斯图姆夫（Stumph）端来咖啡，他们又同希腊烟丝重叙旧谊。过了一小会儿，门上传来敲击声。
 
-"进来。"阿什顿·柯克（Ashton-Kirk）叫道。
+“进来。”阿什顿·柯克（Ashton-Kirk）叫道。
 
 进来的是个矮个子，肩膀出奇地宽阔，胸膛出奇地厚实；他脸刮得精光，下颌前突，浑身上下带着一股气派，仿佛不管着手什么事情，都绝不会轻易善罢甘休。
 
-"你好啊，伯吉斯（Burgess）。"侦探说。
+“你好啊，伯吉斯（Burgess）。”侦探说。
 
 ===Original===
 “Good evening,” returned Burgess. He advanced and laid some neatly folded sheets at the elbow of his employer. “Fuller was busy and I thought I’d bring these in myself. It’s my report on Hume.”
@@ -7130,11 +7164,11 @@ Ashton-Kirk took up the sheets and began running his eye through them. “As you
 Burgess smiled.
 
 ===Chinese===
-"晚上好。"伯吉斯应道。他走上前来，把几页叠得整整齐齐的纸放在雇主的臂肘旁。"富勒正忙着，我想还是自己送进来吧。这是我关于休姆（Hume）的报告。"
+“晚上好。”伯吉斯应道。他走上前来，把几页叠得整整齐齐的纸放在雇主的臂肘旁。“富勒正忙着，我想还是自己送进来吧。这是我关于休姆（Hume）的报告。”
 
-"啊，谢谢。"
+“啊，谢谢。”
 
-阿什顿·柯克拿起那几页纸，目光在上面来回扫视。"你越往这份记录的深处查，休姆兑现他的诺言了吗？"
+阿什顿·柯克拿起那几页纸，目光在上面来回扫视。“你越往这份记录的深处查，休姆兑现他的诺言了吗？”
 
 伯吉斯微微一笑。
 
@@ -7148,13 +7182,13 @@ Burgess smiled.
 “Please tell him to bring it in as soon as it is finished.”
 
 ===Chinese===
-"您是说可能性方面的诺言？呃，兑现了。说实在的，我倒觉得他还超额有余。"这人点着侦探递给他的雪茄，美滋滋地吸了一口。"头一天是我单枪匹马；打那以后，我把奥尼尔（O'Neill）和珀维斯（Purvis）也拉了进来。我们仨合力，总算摸到了一些相当确凿的东西。"
+“您是说可能性方面的诺言？呃，兑现了。说实在的，我倒觉得他还超额有余。”这人点着侦探递给他的雪茄，美滋滋地吸了一口。“头一天是我单枪匹马；打那以后，我把奥尼尔（O'Neill）和珀维斯（Purvis）也拉了进来。我们仨合力，总算摸到了一些相当确凿的东西。”
 
-"富勒那边，莫里斯的案子办完了吗？"
+“富勒那边，莫里斯的案子办完了吗？”
 
-"他此刻正在打他的报告。我想再过半个钟头就能弄好。"
+“他此刻正在打他的报告。我想再过半个钟头就能弄好。”
 
-"请转告他，报告一打好就送进来。"
+“请转告他，报告一打好就送进来。”
 
 ===Original===
 Burgess nodded and went out. Ashton-Kirk continued to dip into the report here and there.
@@ -7168,11 +7202,11 @@ As Ashton-Kirk continued to scan the pages, a peculiar expression slowly came in
 ===Chinese===
 伯吉斯点点头出去了。阿什顿·柯克继续东一段西一段地翻看那份报告。
 
-"三个人合力，"彭德尔顿（Pendleton）说，"这家伙的生平经历，总该被他们筛了个差不离。"
+“三个人合力，”彭德尔顿（Pendleton）说，“这家伙的生平经历，总该被他们筛了个差不离。”
 
 阿什顿·柯克继续翻阅那几页纸，一种异样的神情慢慢浮上他的眼睛。
 
-"看来他们确实筛过了。而且我觉得干得还相当漂亮。你可愿意听听这份报告？"
+“看来他们确实筛过了。而且我觉得干得还相当漂亮。你可愿意听听这份报告？”
 
 ===Original===
 “By all means,” eagerly.
@@ -7188,17 +7222,17 @@ The sheets were shifted into their proper order once more. Then Ashton-Kirk read
 > “ ‘But the drink habit caused him to frequent certain resorts, and it was at one of these that he first met Richard Morris, father to Allan Morris!’ ”
 
 ===Chinese===
-"求之不得。"他急不可待地说。
+“求之不得。”他急不可待地说。
 
 那几页纸重新按次序理好。随后，阿什顿·柯克朗读起来：
 
-> "'除了休姆 1899 年在本市落脚定居之外，他的记录再无从查起。我们着力盘问了同行业的各色人等；凡对他稍有了解的，全都咬定他是个侨居国外多年的美国人。
-> "'于是我们回头再去翻各轮船公司的旧旅客名单；不过这一回往更早的年月里查。我们清楚，用个假名的简单把戏就足以把休姆遮得严严实实；但除此似乎也别无良策，我们便系统地查了起来。在荷兰轮船公司（Netherlands Steamship Company）波罗的海号（*Baltic*）轮 1897 年的档案里，我们发现了"D. 帕特尔（D. Purtell）"这个名字。时隔如此之久，本没抱多大指望能查出什么确凿的东西，我还是探问起了这位旅客。
-> "'运气站在我们这一边，化身为一个记性极佳的老职员。他依稀记得此人的一点情形，交谈几句之后，又搬出了另外一本簿子。这回可找着了！看样子，D. 帕特尔曾卷入一桩走私大宗钻石的未遂案。
-> "'下一步我们去拜访了海关的人。他们的档案极其完备。他们那里甚至还存着帕特尔的一张肖像，毫无疑义地证明此人就是休姆。当年落到他头上的罪证只有一星半点——不足以定罪——海关只得将他释放。这看来正是休姆的拿手好戏。
-> "'不过，经由其他国家的海关部门，他们摸到了他不少底细。荷兰、西班牙和法国的当局都知道，他是那个活动多年的走私体系中的头面人物之一。休姆有一回被查出在安特卫普（Antwerp），一回在汉堡（Hamburg），还有很长一段时间待在巴约讷（Bayonne）。这个走私团伙恰在他被美国缉私机关拿获之前不久被破获。若干案犯已定罪判刑；可休姆凭着往常那副好运气，因证据不足，又一次逍遥法外。
-> "'至于休姆在波罗的海号上被拘捕之后，直到他在此地以古玩艺术品商人的身份露面之间那段行踪，一概无从查考。而他在此地开业之后，也深居简出，不大与人来往。
-> "'不过，贪杯的毛病叫他常去某些销金窟，也正是在其中一处，他头一回遇见了理查德·莫里斯（Richard Morris）——艾伦·莫里斯（Allan Morris）的父亲！'"
+> “‘除了休姆 1899 年在本市落脚定居之外，他的记录再无从查起。我们着力盘问了同行业的各色人等；凡对他稍有了解的，全都咬定他是个侨居国外多年的美国人。
+> “‘于是我们回头再去翻各轮船公司的旧旅客名单；不过这一回往更早的年月里查。我们清楚，用个假名的简单把戏就足以把休姆遮得严严实实；但除此似乎也别无良策，我们便系统地查了起来。在荷兰轮船公司（Netherlands Steamship Company）波罗的海号（*Baltic*）轮 1897 年的档案里，我们发现了“D. 帕特尔（D. Purtell）”这个名字。时隔如此之久，本没抱多大指望能查出什么确凿的东西，我还是探问起了这位旅客。
+> “‘运气站在我们这一边，化身为一个记性极佳的老职员。他依稀记得此人的一点情形，交谈几句之后，又搬出了另外一本簿子。这回可找着了！看样子，D. 帕特尔曾卷入一桩走私大宗钻石的未遂案。
+> “‘下一步我们去拜访了海关的人。他们的档案极其完备。他们那里甚至还存着帕特尔的一张肖像，毫无疑义地证明此人就是休姆。当年落到他头上的罪证只有一星半点——不足以定罪——海关只得将他释放。这看来正是休姆的拿手好戏。
+> “‘不过，经由其他国家的海关部门，他们摸到了他不少底细。荷兰、西班牙和法国的当局都知道，他是那个活动多年的走私体系中的头面人物之一。休姆有一回被查出在安特卫普（Antwerp），一回在汉堡（Hamburg），还有很长一段时间待在巴约讷（Bayonne）。这个走私团伙恰在他被美国缉私机关拿获之前不久被破获。若干案犯已定罪判刑；可休姆凭着往常那副好运气，因证据不足，又一次逍遥法外。
+> “‘至于休姆在波罗的海号上被拘捕之后，直到他在此地以古玩艺术品商人的身份露面之间那段行踪，一概无从查考。而他在此地开业之后，也深居简出，不大与人来往。
+> “‘不过，贪杯的毛病叫他常去某些销金窟，也正是在其中一处，他头一回遇见了理查德·莫里斯（Richard Morris）——艾伦·莫里斯（Allan Morris）的父亲！’”
 
 ===Original===
 “Ah!” said Pendleton. “So Hume knew Morris’s father.”
@@ -7213,16 +7247,16 @@ The sheets were shifted into their proper order once more. Then Ashton-Kirk read
 > “ ‘Thinking that Locke might be able to throw some light on this phase of the case, we have endeavored to locate him. Up to this time we have met with no success; but we hope to learn something of him at an early date.’ ”
 
 ===Chinese===
-"啊！"彭德尔顿说，"这么说，休姆认识莫里斯的父亲。"
+“啊！”彭德尔顿说，“这么说，休姆认识莫里斯的父亲。”
 
-"我给富勒下达指示的时候，特意叮嘱他把这层关系查实，若办得到的话，"阿什顿·柯克说，"休姆和老莫里斯都嗜酒贪杯，这叫我觉着有此可能。"
+“我给富勒下达指示的时候，特意叮嘱他把这层关系查实，若办得到的话，”阿什顿·柯克说，“休姆和老莫里斯都嗜酒贪杯，这叫我觉着有此可能。”
 
-"报告就这些了吗？"
+“报告就这些了吗？”
 
-"差不多就这些。"侦探重新翻到那几页，接着念道：
+“差不多就这些。”侦探重新翻到那几页，接着念道：
 
-> "'休姆和老莫里斯过从甚密，常常被人看见他们厮混在一处。至于究竟是什么结成了两人之间的这条纽带，无人知晓，除非要数一个名叫洛克（Locke）的聋哑人——人们常看见他同二人作伴，跟两人似乎都交情匪浅。然而相识不出一年，休姆便同莫里斯绝了交。这场决裂想必相当严重，因为两人之间就此生出显豁的仇怨。不少人记得，理查德·莫里斯屡屡放话威胁对方——既有动私刑的威胁，也有诉诸法律的威胁。可这些话倘若他当真存了心，也还没等闹出什么结果，他便死了。
-> "'我们琢磨着洛克或许能就案情的这一层提供些线索，便着力寻访他的下落。到眼下为止尚无所获；但我们希望近日便能打听到他的一点消息。'"
+> “‘休姆和老莫里斯过从甚密，常常被人看见他们厮混在一处。至于究竟是什么结成了两人之间的这条纽带，无人知晓，除非要数一个名叫洛克（Locke）的聋哑人——人们常看见他同二人作伴，跟两人似乎都交情匪浅。然而相识不出一年，休姆便同莫里斯绝了交。这场决裂想必相当严重，因为两人之间就此生出显豁的仇怨。不少人记得，理查德·莫里斯屡屡放话威胁对方——既有动私刑的威胁，也有诉诸法律的威胁。可这些话倘若他当真存了心，也还没等闹出什么结果，他便死了。
+> “‘我们琢磨着洛克或许能就案情的这一层提供些线索，便着力寻访他的下落。到眼下为止尚无所获；但我们希望近日便能打听到他的一点消息。’”
 
 ===Original===
 Ashton-Kirk laid the sheets down upon the table.
@@ -7236,9 +7270,9 @@ There was discontent in Pendleton’s voice as he asked this question, and the i
 ===Chinese===
 阿什顿·柯克把那几页纸搁在桌上。
 
-"报告后头还附有一份名单，列着提供这些消息的人的姓名和住址，"他说，"伯吉斯做事向来一丝不苟。"
+“报告后头还附有一份名单，列着提供这些消息的人的姓名和住址，”他说，“伯吉斯做事向来一丝不苟。”
 
-"除了休姆是个无赖——这我们早先就知道——以及他认识洛克和艾伦·莫里斯的父亲这两件事之外，这份报告还告诉了你什么？"
+“除了休姆是个无赖——这我们早先就知道——以及他认识洛克和艾伦·莫里斯的父亲这两件事之外，这份报告还告诉了你什么？”
 
 彭德尔顿问这话时，语气里带着几分不痛快；侦探含笑答道：
 
@@ -7254,15 +7288,15 @@ There was discontent in Pendleton’s voice as he asked this question, and the i
 “That Hume once lived in the French town of Bayonne.”
 
 ===Chinese===
-"休姆认识老莫里斯这个事实，给我们提供了一个说法，可以解释小莫里斯在这出戏里可能扮演的角色。休姆同那位父亲之间发生过的事情，多半已被儿子接了过去。"
+“休姆认识老莫里斯这个事实，给我们提供了一个说法，可以解释小莫里斯在这出戏里可能扮演的角色。休姆同那位父亲之间发生过的事情，多半已被儿子接了过去。”
 
-"咦，可不是，"彭德尔顿说，"这个我倒没想到。"
+“咦，可不是，”彭德尔顿说，“这个我倒没想到。”
 
-"还有一桩，"阿什顿·柯克补了一句："这份报告像罗盘的指针一般转了过来，印证了几天前我凭想象提出的那个事实。"
+“还有一桩，”阿什顿·柯克补了一句：“这份报告像罗盘的指针一般转了过来，印证了几天前我凭想象提出的那个事实。”
 
-"那就是——"
+“那就是——”
 
-"休姆一度住在法国的巴约讷城。"
+“休姆一度住在法国的巴约讷城。”
 
 ===Original===
 Pendleton frowned impatiently.
@@ -7278,13 +7312,13 @@ Pendleton was about to say something more, but just then Fuller knocked and ente
 ===Chinese===
 彭德尔顿不耐烦地皱起眉头。
 
-"我真不知道是什么让你凭空想出这个来的，"他说，"可如今你查明确有其事，这又顶什么用呢？"
+“我真不知道是什么让你凭空想出这个来的，”他说，“可如今你查明确有其事，这又顶什么用呢？”
 
-"这个咱们回头再说。"阿什顿·柯克答道。
+“这个咱们回头再说。”阿什顿·柯克答道。
 
 彭德尔顿正要再说什么，恰在此时富勒敲门走了进来。
 
-"艾伦·莫里斯的报告。"他说。
+“艾伦·莫里斯的报告。”他说。
 
 ===Original===
 “Ah, thanks.” The investigator took the compactly typed sheets, and then he continued: “Tell Burgess that he need not bother about the man Locke whom he mentions. Say that I have already located him.”
@@ -7303,20 +7337,20 @@ For a space there was no sound save that which came from the street and the rust
 > “ ‘As Burgess will already have told you, Richard Morris knew Hume. The latter was a frequent visitor to a shop which the inventor maintained in the outskirts, as was the mute Locke. I have talked with an old mechanic who worked for Morris at the time; he told me that the inventor had made a stubborn fight against the drink habit and seemed likely to conquer it up to the time that he became acquainted with Hume. After this, however, he became as much a slave to it as ever. The invention, or whatever it was, never got beyond the paper stage; for thereafter Richard Morris spent his days in sleep and his nights at the once famous Coffin Club.’ ”
 
 ===Chinese===
-"啊，多谢。"侦探接过打得密密实实的几页纸，接着说道："告诉伯吉斯，他提到的那个人洛克，不必再去费心了。就说我已经找到了他。"
+“啊，多谢。”侦探接过打得密密实实的几页纸，接着说道：“告诉伯吉斯，他提到的那个人洛克，不必再去费心了。就说我已经找到了他。”
 
-"好的。"富勒便离开了屋子。
+“好的。”富勒便离开了屋子。
 
 一时间，屋里别无声息，唯有街上传来的市声，以及阿什顿·柯克翻动纸页的窸窣声。
 
-"喂，"彭德尔顿终于问道，"现在怎么说？"
+“喂，”彭德尔顿终于问道，“现在怎么说？”
 
-"莫里斯这个人，"他的朋友答道，"不像休姆那样有戏。富勒本来疑心他这人平淡无奇，结果不出所料。不过，他写的话我还是念给你听。开头是：
+“莫里斯这个人，”他的朋友答道，“不像休姆那样有戏。富勒本来疑心他这人平淡无奇，结果不出所料。不过，他写的话我还是念给你听。开头是：
 
-> "'经过极其细致的查访，这位年轻人的私人事务方面，凡我首次报告未曾提到的，再没有查出任何别的情况。他一直过着十分平稳、波澜不惊的生活，恪守本分地经营业务，使自己的每一举措都朝着成为出类拔萃的轮机工程师的方向发挥作用。
-> "'然而最近这几年，他的举止中有某种东西，引起了熟识他或与他打过交道之人的注意。其表现形式形形色色：神情的急切、烦躁易怒、长阵的出神遐想、狂热的工作渴望。在他办公的地方我得知，一段时期以来，他对专利局（Patent Office）的公报怀有浓厚的兴趣。他的几个职员说，他常常一连几个钟头捧着这些公报读；其中一个告诉我，有一回他（那个职员）忘了提醒莫里斯公报已到，隔了一天他才想起来。莫里斯对待雇员向来宽容，那天却勃然大怒，威胁要把他们统统辞掉。
-> "'艾伦的父亲理查德·莫里斯，正如我首次报告所指出的，是个古怪难测的天才。他的螺旋桨、他的消烟器、他的自动刹车，都是有价值的商业性产业，却全都从他手中滑脱了。到了晚年，他埋头完善一项发明，把这件事逢人便讲，并且宣称唯独他一人将坐收其利。
-> "'伯吉斯想必已经向你报过，理查德·莫里斯认识休姆。后者是那位发明家在城郊所设一间工场的常客，聋哑人洛克也是如此。我曾同当年给莫里斯做工的一位老机匠谈过；他告诉我，这位发明家曾同酒瘾作过顽强的搏斗，直到结识休姆为止，眼看着就要把它降服。然而自此之后，他又同先前一样做了酒的奴隶。那项发明——不管它究竟是什么——始终停留在纸面上；因为打那以后，理查德·莫里斯白天睡觉，夜里便泡在那个一度赫赫有名的棺材俱乐部（Coffin Club）里。'"
+> “‘经过极其细致的查访，这位年轻人的私人事务方面，凡我首次报告未曾提到的，再没有查出任何别的情况。他一直过着十分平稳、波澜不惊的生活，恪守本分地经营业务，使自己的每一举措都朝着成为出类拔萃的轮机工程师的方向发挥作用。
+> “‘然而最近这几年，他的举止中有某种东西，引起了熟识他或与他打过交道之人的注意。其表现形式形形色色：神情的急切、烦躁易怒、长阵的出神遐想、狂热的工作渴望。在他办公的地方我得知，一段时期以来，他对专利局（Patent Office）的公报怀有浓厚的兴趣。他的几个职员说，他常常一连几个钟头捧着这些公报读；其中一个告诉我，有一回他（那个职员）忘了提醒莫里斯公报已到，隔了一天他才想起来。莫里斯对待雇员向来宽容，那天却勃然大怒，威胁要把他们统统辞掉。
+> “‘艾伦的父亲理查德·莫里斯，正如我首次报告所指出的，是个古怪难测的天才。他的螺旋桨、他的消烟器、他的自动刹车，都是有价值的商业性产业，却全都从他手中滑脱了。到了晚年，他埋头完善一项发明，把这件事逢人便讲，并且宣称唯独他一人将坐收其利。
+> “‘伯吉斯想必已经向你报过，理查德·莫里斯认识休姆。后者是那位发明家在城郊所设一间工场的常客，聋哑人洛克也是如此。我曾同当年给莫里斯做工的一位老机匠谈过；他告诉我，这位发明家曾同酒瘾作过顽强的搏斗，直到结识休姆为止，眼看着就要把它降服。然而自此之后，他又同先前一样做了酒的奴隶。那项发明——不管它究竟是什么——始终停留在纸面上；因为打那以后，理查德·莫里斯白天睡觉，夜里便泡在那个一度赫赫有名的棺材俱乐部（Coffin Club）里。’”
 
 ===Original===
 Ashton-Kirk arose eagerly.
@@ -7330,11 +7364,11 @@ Ashton-Kirk arose eagerly.
 ===Chinese===
 阿什顿·柯克兴奋地站起身来。
 
-"还有一些，"他说，"不过几乎没什么趣味。"他把报告放在桌上，又说："棺材俱乐部的事，你听说过吧，彭？"
+“还有一些，”他说，“不过几乎没什么趣味。”他把报告放在桌上，又说：“棺材俱乐部的事，你听说过吧，佩恩？”
 
-"当然。他们是在一处地下场所聚会的，是不是？我记得没错的话，里面陈设得跟巴黎的死亡咖啡馆（Café Au Mort）一个样。"
+“当然。他们是在一处地下场所聚会的，是不是？我记得没错的话，里面陈设得跟巴黎的死亡咖啡馆（Café Au Mort）一个样。”
 
-"差不多是那么回事。"侦探走到一架庞大的卡片索引柜前，拉出一个标着"**To.**"的抽屉。"不过这家俱乐部全盛的时候，报上引得最多的，是那里一个侍者的处世妙语和爱尔兰腔调的俏皮话，我对他的印象最深。你还记得他叫什么吗？"
+“差不多是那么回事。”侦探走到一架庞大的卡片索引柜前，拉出一个标着“**To.**”（托宾 Tobin 的缩写）的抽屉。“不过这家俱乐部全盛的时候，报上引得最多的，是那里一个侍者的处世妙语和爱尔兰腔调的俏皮话，我对他的印象最深。你还记得他叫什么吗？”
 
 ===Original===
 “I know whom you mean,” answered Pendleton, “but the name has slipped me.”
@@ -7344,11 +7378,11 @@ Ashton-Kirk paused in the fingering of the cards.
 “It was Tobin,” said he. “It came to me that it was, but I wanted to be sure.” He pushed the drawer into place, looked at his friend inquiringly, and added: “Suppose we go around to the ‘Rangnow’ and see him?”
 
 ===Chinese===
-"我知道你说的是谁，"彭德尔顿答道，"可名字一时想不起来了。"
+“我知道你说的是谁，”彭德尔顿答道，“可名字一时想不起来了。”
 
 阿什顿·柯克拨弄卡片的手停住了。
 
-"他叫托宾（Tobin），"他说，"我心里已经想到了是他，只是想拿个准。"他把抽屉推回原位，用探询的目光望着朋友，接着说："咱们不妨上兰格瑙公寓（Rangnow）走一趟去见见他，你看怎么样？"
+“他叫托宾（Tobin），”他说，“我心里已经想到了是他，只是想拿个准。”他把抽屉推回原位，用探询的目光望着朋友，接着说：“咱们不妨上兰格瑙公寓（Rangnow）走一趟去见见他，你看怎么样？”
 
 ## XX One of the Old Sort / 第二十章 老派人物
 
@@ -7393,7 +7427,7 @@ Here they saw a dozen or more men seated in tilted chairs; all wore their hats a
 ===Original===
 “And what,” demanded he, placing his hands upon the shining top of the counter and shoving his head forward inquiringly, “is all this that we do be hearing about your suffragette? Who is she? What is she? The newspapers are filled to the top with her, but sorra the sight of her did I ever see. If she has any existence outside of the comic supplement, gentlemen, I’d like to have ye show me where. Did ye ever hear a whisper of her till she began to send herself by registered mail and chain herself to lamp posts? Niver the one of ye! Is your wife a suffragette? She’s not. Is your mother? No. Your sister? Again it’s no. Then who is it that composes the great army of female ballot seekers? Is it the cook? The chambermaid? The woman that does the plain sewing? I’ll wager ’tis not. They have too much to do already; it’s not looking for additional burdens they are. Then where does this advanced woman flourish and have her being?” Here one hand went up and descended with a slap. “In the mansions of the rich,” he declaimed positively; “in the lap of luxury. Among the feminine descendants of successful gum shoe men!”
 ===Chinese===
-“那这是什么话，”他双手按在亮晃晃的柜台面上，探着脑袋追问，“我们听来听去，净是关于你们那位女参政论者（suffragette）的事——究竟都是怎么一回事？她是谁？她算什么人？报纸上把她登得满满登登，可她的面影，我却一眼也没瞧见过。诸位先生，她若除了滑稽画副刊之外还有个真身，就请你们指给我瞧瞧在哪儿。在她开始拿挂号邮件把自己寄来寄去、把自己拴到路灯柱子上以前，你们哪个听人念叨过她半个字？你们谁也没有！你们的太太是女参政论者吗？不是。你们的母亲呢？不是。你们的姐妹呢？还不是。那么，这支浩浩荡荡的女人拉票大军，究竟由什么人组成？是厨娘吗？是女侍吗？是做粗针线活的女人吗？我打赌绝不是。她们手头的活计已经干不过来了，可不是在寻摸额外的负担。那么，这号新潮女子究竟在哪儿兴旺发达、在哪儿存身立命呢？”说到这里，他一只手扬起，啪地一声拍下来。“在富人的深宅大院里，”他斩钉截铁地高声道，“在富贵温柔乡里。在发了财的密探（gum shoe men）们的千金中间！
+“那这是什么话，”他双手按在亮晃晃的柜台面上，探着脑袋追问，“我们听来听去，净是关于你们那位女参政论者（suffragette）的事——究竟都是怎么一回事？她是谁？她算什么人？报纸上把她登得满满登登，可她的面影，我却一眼也没瞧见过。诸位先生，她若除了滑稽画副刊之外还有个真身，就请你们指给我瞧瞧在哪儿。在她开始拿挂号邮件把自己寄来寄去、把自己拴到路灯柱子上以前，你们哪个听人念叨过她半个字？你们谁也没有！你们的太太是女参政论者吗？不是。你们的母亲呢？不是。你们的姐妹呢？还不是。那么，这支浩浩荡荡的女人拉票大军，究竟由什么人组成？是厨娘吗？是女侍吗？是做粗针线活的女人吗？我打赌绝不是。她们手头的活计已经干不过来了，可不是在寻摸额外的负担。那么，这号新潮女子究竟在哪儿兴旺发达、在哪儿存身立命呢？”说到这里，他一只手扬起，啪地一声拍下来。“在富人的深宅大院里，”他斩钉截铁地高声道，“在富贵温柔乡里。在发了财的密探（gum shoe men）们的千金中间！”
 
 ===Original===
 Here the man with the flushed face attempted to speak; but an eloquent sweep of both hands silenced him.
@@ -7402,7 +7436,7 @@ Here the man with the flushed face attempted to speak; but an eloquent sweep of 
 ===Chinese===
 这时那张涨红的脸想要开口，却被对方双手雄辩地一挥，给止住了。
 
-“她们闲来无事，”演说家说，“只剩下变着法子寻开心。猴子宴、钻石、汽车、大剧院的头等包厢，统统失去了吸引力；私家游艇和别人的丈夫也都玩腻了。她们要一件新玩具，而老天在上，除了国家的命运，再没有什么能讨得她们的欢心。她们的道理简单又直截。倘若一个在高炉边推废铁的汉子也有本领摆弄——
+“她们闲来无事，”演说家说，“只剩下变着法子寻开心。猴子宴、钻石、汽车、大剧院的头等包厢，统统失去了吸引力；私家游艇和别人的丈夫也都玩腻了。她们要一件新玩具，而老天在上，除了国家的命运，再没有什么能讨得她们的欢心。她们的道理简单又直截。倘若一个在高炉边推废铁的汉子也有本领摆弄——”
 
 ===Original===
 At this point the speaker was interrupted by Ashton-Kirk advancing to the counter.
@@ -7423,7 +7457,7 @@ A look of great dignity came upon the face of the other; and he drew himself up 
 
 “先生，您此刻正跟他讲话，”他答道。
 
-“我一猜就是，”阿什顿·柯克微笑道，“我的老朋友丹·奥康纳（Dan O'Connor）提起您提得太多，我有把握一见面就认出这股气派。
+“我一猜就是，”阿什顿·柯克微笑道，“我的老朋友丹·奥康纳（Dan O'Connor）提起您提得太多，我有把握一见面就认出这股气派。”
 
 ===Original===
 The dignity vanished from Mr. Tobin’s face, and the stiffness of demeanor fell from him instantly.
@@ -7457,7 +7491,7 @@ Tobin shook his white head sadly.
 
 托宾难过地摇了摇满头白发。
 
-“啧，啧，啧，”他说。“你竟跟我说这个！老天在上，他还是个年轻人呢——不过六十出头——哪有道理学起老年人的做派来？直到棺材俱乐部的最后一年，他还快得跟闪电似的。
+“啧，啧，啧，”他说。“你竟跟我说这个！老天在上，他还是个年轻人呢——不过六十出头——哪有道理学起老年人的做派来？直到棺材俱乐部的最后一年，他还快得跟闪电似的。”
 
 ===Original===
 “He frequently spoke of that club to me,” observed the other. “A queer place, I understand.”
@@ -7470,7 +7504,7 @@ Tobin nodded.
 
 托宾点点头。
 
-“古怪得很，”他答道，“而且那些会员在某些方面也同样古怪。他们非要在地底下消磨时光不可，坐在棺材形的桌子旁，用骷髅形的杯子喝酒。我在那儿当了好些年的管事，工钱不薄；可我从不赞成这套名堂。在我眼里，那始终是恶魔的把戏，就是这么回事。
+“古怪得很，”他答道，“而且那些会员在某些方面也同样古怪。他们非要在地底下消磨时光不可，坐在棺材形的桌子旁，用骷髅形的杯子喝酒。我在那儿当了好些年的管事，工钱不薄；可我从不赞成这套名堂。在我眼里，那始终是恶魔的把戏，就是这么回事。”
 
 ===Original===
 “Some very well known people frequented it, did they not?”
@@ -7487,7 +7521,7 @@ Tobin nodded.
 
 “这一点恐怕没人能否认得了，”侦探承认道。“有些非常杰出的人物，已经用惨痛的代价证明了它。”
 
-“你这话说得对，”托宾说。“我怎会不知道？我们那儿有过演员、作家、编辑——都是各自行当里的精华人物——一个个都可以说献身于酒神巴克斯（Bacchus）。真的，头脑越精明，只要沾酒，好酒对他们的诱惑就越大。俱乐部里最常来的贵客之一，是这么一个人：他的发明，”他夸张地一挥手，“把世界上的各种工业都革了一场命。等他喝得醺醺然的时候，乖乖，那议论起来可真是口若悬河！他姓莫里斯，”说话人补充道，“也就是眼下这桩搅得万众瞩目的休姆（Hume）案里、名字被牵连在内的那位年轻人的父亲。
+“你这话说得对，”托宾说。“我怎会不知道？我们那儿有过演员、作家、编辑——都是各自行当里的精华人物——一个个都可以说献身于酒神巴克斯（Bacchus）。真的，头脑越精明，只要沾酒，好酒对他们的诱惑就越大。俱乐部里最常来的贵客之一，是这么一个人：他的发明，”他夸张地一挥手，“把世界上的各种工业都革了一场命。等他喝得醺醺然的时候，乖乖，那议论起来可真是口若悬河！他姓莫里斯，”说话人补充道，“也就是眼下这桩搅得万众瞩目的休姆（Hume）案里、名字被牵连在内的那位年轻人的父亲。”
 
 ===Original===
 “Indeed.”
@@ -7512,7 +7546,7 @@ Tobin nodded.
 
 托宾点点头。
 
-“我从来没见过，”他说，“比理查德·莫里斯（Richard Morris）和刚被杀的那家伙更能说明这一点的了。再没有两个男人比他们更不相同；可像他俩之间那样的亲密交情，我从前真是一回也没见过。莫里斯灌下酒去便成了诗人。他的思想直冲星斗满天的高空；他乘着风的翅膀四处翱翔；真的，我相信他自认为连太阳也伸手可及。可休姆是个恶魔！上帝保佑，我竟说一个活人有这等话；可他身上确实藏着个小鬼，多少回我都瞧见那小鬼龇牙咧嘴，从他那两只眼睛里往外张望。
+“我从来没见过，”他说，“比理查德·莫里斯（Richard Morris）和刚被杀的那家伙更能说明这一点的了。再没有两个男人比他们更不相同；可像他俩之间那样的亲密交情，我从前真是一回也没见过。莫里斯灌下酒去便成了诗人。他的思想直冲星斗满天的高空；他乘着风的翅膀四处翱翔；真的，我相信他自认为连太阳也伸手可及。可休姆是个恶魔！上帝保佑，我竟说一个活人有这等话；可他身上确实藏着个小鬼，多少回我都瞧见那小鬼龇牙咧嘴，从他那两只眼睛里往外张望。”
 
 ===Original===
 “I’ve heard it said that he was an unpleasant sort of chap,” agreed the other.
@@ -7525,7 +7559,7 @@ Tobin nodded.
 
 “‘不讨人喜欢’，”托宾说，“这个字眼儿还够不上他的本事，虽然也算个不坏的词。我在那儿的五年里，进过棺材俱乐部的人当中，看上去与那地方严丝合缝的，只有休姆一个。别的人好比坏小子，全凭赌着一口气才敢犯浑；休姆却天造地设地对路。看他端起一只石头骷髅凑到唇边，再从杯沿上朝你咧嘴一笑，能叫你脊梁骨发凉。诸位先生，老天保佑，他又是讥诮、又是咆哮、又是大笑，全在同一个当口。多少回我听着可怜的莫里斯口出狂言，描画他来日要干的大事；而在棺材桌的另一边，休姆就给他煽风点火，像撒旦似的斜眼媚笑、咧嘴狞笑，把他耍弄个遍。真的，我不止一回看得倒胃口，好容易才忍住没揪住他的后脖颈，把他扔到街上去。”
 
-“几乎每个人的天性里都有一点善的火星，无论多么微弱，”阿什顿·柯克说。“休姆或许也有一星，虽然似乎从没有人发现过。
+“几乎每个人的天性里都有一点善的火星，无论多么微弱，”阿什顿·柯克说。“休姆或许也有一星，虽然似乎从没有人发现过。”
 
 ===Original===
 Tobin smiled and returned:
@@ -7542,7 +7576,7 @@ Tobin smiled and returned:
 
 “而作为一个地道的凯尔特人，你就把这个当作一项加分的美德了，”阿什顿·柯克笑道。
 
-“我是这么看的。而且说实话，他自己似乎也这样看，虽然他这人压根不在乎别人怎么想。不过他常常夸耀自己的出身门第。他说，他们祖上个个是彻头彻尾的斗士，是从来不知道服输二字怎么写的斗士，只要还有一条腿站着、一只眼睛看得见、一条胳膊抡得动，就要打下去。
+“我是这么看的。而且说实话，他自己似乎也这样看，虽然他这人压根不在乎别人怎么想。不过他常常夸耀自己的出身门第。他说，他们祖上个个是彻头彻尾的斗士，是从来不知道服输二字怎么写的斗士，只要还有一条腿站着、一只眼睛看得见、一条胳膊抡得动，就要打下去。”
 
 ===Original===
 Tobin here paused and stroked his smooth-shaven chin, reflectively.
@@ -7559,7 +7593,7 @@ Pendleton, listening with dwindling interest, saw Ashton-Kirk’s hand clench, a
 
 彭德尔顿听着听着，兴趣渐渐淡了，却看见阿什顿·柯克的手攥紧了，眼里射出一道亮光。接着，他看见他朝托宾俯过身去，两肘支在膝上，攥紧的双手抵着下巴。
 
-“哦，”侦探说，那声音平静得出奇，彭德尔顿记不起以前曾听他这样平静过，“他自称有一门好家谱，是吗？还是独立战争的一位军官。这类事情总是有意思的。可惜你想不起那位军人的名字了。
+“哦，”侦探说，那声音平静得出奇，彭德尔顿记不起以前曾听他这样平静过，“他自称有一门好家谱，是吗？还是独立战争的一位军官。这类事情总是有意思的。可惜你想不起那位军人的名字了。”
 
 ===Original===
 Tobin pondered.
@@ -7576,7 +7610,7 @@ Ashton-Kirk laughed suddenly, and leaned back in his chair. The gleam died out o
 
 阿什顿·柯克忽然笑出声来，向椅背一仰。眼中的亮光熄了，换上一星得意的闪动。
 
-“这个嘛，”他说，“听着有趣，倒像是真事。休姆先生的先祖至少算得上贯彻始终。不过，”他的口气一变，“我们不能耽误你办正事，托宾先生，这就来谈手头的正事吧。
+“这个嘛，”他说，“听着有趣，倒像是真事。休姆先生的先祖至少算得上贯彻始终。不过，”他的口气一变，“我们不能耽误你办正事，托宾先生，这就来谈手头的正事吧。”
 
 ===Original===
 “If it is not hurrying you,” agreed Tobin.
@@ -7618,7 +7652,7 @@ Ashton-Kirk laughed suddenly, and leaned back in his chair. The gleam died out o
 
 “没有，”对方回答得干脆利落，令人信服。
 
-“那么，你很快就会得到的。”阿什顿·柯克站起身来，立在那里端详老人的脸。“也许就在今晚；最迟也不过明晚。到那时候，你能对他表示交情的最好法子，就是劝他别犯傻。
+“那么，你很快就会得到的。”阿什顿·柯克站起身来，立在那里端详老人的脸。“也许就在今晚；最迟也不过明晚。到那时候，你能对他表示交情的最好法子，就是劝他别犯傻。”
 
 ===Original===
 “You mean,” said Tobin, shrewdly, “that I’m to advise him to give over hiding?”
@@ -7854,7 +7888,7 @@ While the investigator was speaking to the sergeant, one of the alert-looking yo
 
 侦探同警长说话的当口，其中一个神情机灵的年轻人走了过来。
 
-“对不起，”他说。“不过，有什么话您愿意对《明星报》（*Star*）讲吗？”
+“对不起，”他说。“不过，有什么话您愿意对《星报》（*Star*）讲吗？”
 
 “没有，”阿什顿·柯克答道。
 
@@ -8302,7 +8336,7 @@ The other rose up instantly.
 
 “那样的话，”彭德尔顿有点没精打采地说，“这些吃的可就金贵了。不过我盼着，咱们不必待到把它们吃完的地步。”
 
-“彭，”阿什顿·柯克说，“这一回，我该不会是让你揽了件太苦的差事吧？”
+“佩恩，”阿什顿·柯克说，“这一回，我该不会是让你揽了件太苦的差事吧？”
 
 对方霍地坐直了身子。
 
@@ -8370,7 +8404,7 @@ Pendleton shook his head in the gloom.
 “May induce her to do her utmost to see him through this trouble,” interrupted Ashton-Kirk. “But it may not carry her much further. When once the thing is over, a reaction may set in. Who knows?”
 
 ===Chinese===
-“我想，”阿什顿·柯克说，“她至少在一定程度上已经看清了他的处境。他这个人软弱，这一点，我想她早已心知肚明；他那明摆着的自私，兴许不用多久她也会看在眼里。倘若真到那一天——嘿，彭，你不就还有几分指望吗？”
+“我想，”阿什顿·柯克说，“她至少在一定程度上已经看清了他的处境。他这个人软弱，这一点，我想她早已心知肚明；他那明摆着的自私，兴许不用多久她也会看在眼里。倘若真到那一天——嘿，佩恩，你不就还有几分指望吗？”
 
 彭德尔顿在暗影里摇了摇头。
 
@@ -8410,7 +8444,7 @@ Pendleton did not expect anything, either, but he said:
 
 过了午夜好一阵，彭德尔顿打起了呵欠。阿什顿·柯克便说：
 
-“彭，把毯子解开几条，躺下吧。今晚用不着两个人守；我几乎不指望会有什么事。”
+“佩恩，把毯子解开几条，躺下吧。今晚用不着两个人守；我几乎不指望会有什么事。”
 
 彭德尔顿其实也不指望会有什么，可他还是说：
 
@@ -8460,11 +8494,11 @@ Ashton-Kirk took his cigar from his mouth.
 “Yes,” said Pendleton, “those, I think, were the points.”
 
 ===Chinese===
-“*为什么下此毒手。
+“*为什么下此毒手。*
 
-“*洛克的同伙是什么人。
+“*洛克的同伙是什么人。*
 
-“*此人还会回到凶案现场。”
+“*此人还会回到凶案现场。*”
 
 “对，”彭德尔顿说，“我想，就是这几点。”
 
@@ -8732,7 +8766,7 @@ Then he stepped swiftly through the hall; a moment later they heard him throw up
 “Paulson is on duty,” said the investigator, returning. “He’ll be here in a jiffy.”
 
 ===Chinese===
-“这一拳真漂亮，彭，”他赞赏地说。“时机恰到好处，距离判断更是一流。”
+“这一拳真漂亮，佩恩，”他赞赏地说。“时机恰到好处，距离判断更是一流。”
 
 他把散落的文件塞进自己口袋，接着说：“看住他一会儿。”
 
@@ -8770,9 +8804,9 @@ The investigator was seated in his usual big chair, buried to the knees in newsp
 
 侦探坐在他惯常坐的那张大椅子里，双膝以下都埋在报纸堆里，正起劲地大抽其希腊烟丝。彭德尔顿进来时，富勒（Fuller）刚要离开屋子；阿什顿·柯克朝那道正在消失的身影点点头，说道：
 
-"有件相当有意思的消息。洛克（Locke）这个人，你或许知道，我留意他已有一段时间了。昨夜他在科尔多瓦（Cordova）上了火车，伯吉斯（Burgess）尾随其后。他进了城，便径直去了克里斯蒂广场（Christie Place），有人看见他在暗影里鬼鬼祟祟地转悠。"
+“有件相当有意思的消息。洛克（Locke）这个人，你或许知道，我留意他已有一段时间了。昨夜他在科尔多瓦（Cordova）上了火车，伯吉斯（Burgess）尾随其后。他进了城，便径直去了克里斯蒂广场（Christie Place），有人看见他在暗影里鬼鬼祟祟地转悠。”
 
-"哼，"彭德尔顿说，"这是几点钟的事？"
+“哼，”彭德尔顿说，“这是几点钟的事？”
 
 ===Original===
 "Perhaps about eleven o'clock. Burgess, so Fuller tells me, never lost sight of him. He acted in a queerly hesitating sort of way; finally, however, he seemed to form a resolution and went to the door of the Marx house. He was about to pull the bell, then paused and tried the door instead. It was evidently not locked. He seemed both surprised and pleased at this; he lost no time, however, but went in at once."
@@ -8784,13 +8818,13 @@ Pendleton sat down.
 "Well, we can't be too sure," replied Ashton-Kirk, "but I think it probable that he, also, saw the news of the withdrawal of the police in the papers. Perhaps he came to Christie Place with the intention of informing Sagon of the opportunity that then presented itself. Or it might be that he had hopes of somehow overreaching his companion in crime."
 
 ===Chinese===
-"大概十一点钟上下。据富勒告诉我，伯吉斯始终没让他离开过视线。他的一举一动透着一种古怪的迟疑；不过到了后来，他似乎打定了主意，走向马克斯（Marx）家的门。他正要拉铃，却又停住，改而试着推了推门。门显然没有上锁。他见状又惊又喜；但他毫不耽搁，立刻走了进去。"
+“大概十一点钟上下。据富勒告诉我，伯吉斯始终没让他离开过视线。他的一举一动透着一种古怪的迟疑；不过到了后来，他似乎打定了主意，走向马克斯（Marx）家的门。他正要拉铃，却又停住，改而试着推了推门。门显然没有上锁。他见状又惊又喜；但他毫不耽搁，立刻走了进去。”
 
 彭德尔顿坐了下来。
 
-"你猜这一切是什么意思？"他问。
+“你猜这一切是什么意思？”他问。
 
-"呃，这事说不准，"阿什顿·柯克答道，"不过我想，他多半也在报上看到了警方撤走的新闻。也许他来克里斯蒂广场，就是打算把这个送到眼前的机会告诉萨贡（Sagon）。也可能，他抱着几分指望，想设法瞒过他的作案同伙，占个上风。"
+“呃，这事说不准，”阿什顿·柯克答道，“不过我想，他多半也在报上看到了警方撤走的新闻。也许他来克里斯蒂广场，就是打算把这个送到眼前的机会告诉萨贡（Sagon）。也可能，他抱着几分指望，想设法瞒过他的作案同伙，占个上风。”
 
 ===Original===
 "His lurking about would seem to point rather in that direction," said Pendleton.
@@ -8802,13 +8836,13 @@ Pendleton sat down.
 "Exactly. But I very much doubt his gaining the roof. Perhaps, after all, he was detected; for a few minutes later Burgess saw him leave the house."
 
 ===Chinese===
-"他那样鬼鬼祟祟地转悠，倒更像是奔着这个去的，"彭德尔顿说。
+“他那样鬼鬼祟祟地转悠，倒更像是奔着这个去的，”彭德尔顿说。
 
-"他不按铃就进包租房，也表明他有类似的想法。依我看，他指望不被人察觉地摸上屋顶。这栋房子和住户们的习性他都摸得很熟。毫无疑问，他有计划，而且是条好计。洛克先生是个有头脑的人。"
+“他不按铃就进包租房，也表明他有类似的想法。依我看，他指望不被人察觉地摸上屋顶。这栋房子和住户们的习性他都摸得很熟。毫无疑问，他有计划，而且是条好计。洛克先生是个有头脑的人。”
 
-"万一被人瞧见，他还可以推说是来拜访萨贡先生的。"
+“万一被人瞧见，他还可以推说是来拜访萨贡先生的。”
 
-"一点不错。不过我十分怀疑他到底上没上得了屋顶。说不定，他终究还是被察觉了；因为几分钟之后，伯吉斯就看见他离开了那栋房子。"
+“一点不错。不过我十分怀疑他到底上没上得了屋顶。说不定，他终究还是被察觉了；因为几分钟之后，伯吉斯就看见他离开了那栋房子。”
 
 ===Original===
 "Humph!" said Pendleton. Then after some few moments spent in the examination of his paper he threw it down. "It's full of all sorts of allusions to monoplanes and suchlike," grumbled he. "As I had to take Edyth home last night, and you went bravely away with the police and Sagon, I find myself, as usual, trailing some distance in the rear."
@@ -8820,13 +8854,13 @@ Ashton-Kirk regarded the litter of newspapers ruefully:
 "If you think I am going to wait until the evening papers are issued to get to the bottom of this thing, you're much mistaken," declared Pendleton. "I demand a full and detailed explanation immediately."
 
 ===Chinese===
-"哼！"彭德尔顿说。接着，他把报纸翻检了片刻，便把它扔在了一边。"满篇净是些单翼机（monoplane）之类的提法，"他咕哝道，"昨晚我得送伊迪丝（Edyth）回家，而你威风凛凛地跟着警方和萨贡走了，我发觉自己照例远远落在后面。"
+“哼！”彭德尔顿说。接着，他把报纸翻检了片刻，便把它扔在了一边。“满篇净是些单翼机（monoplane）之类的提法，”他咕哝道，“昨晚我得送伊迪丝（Edyth）回家，而你威风凛凛地跟着警方和萨贡走了，我发觉自己照例远远落在后面。”
 
 阿什顿·柯克哭笑不得地望着满地乱扔的报纸：
 
-"我把案子的梗概给他们讲得明明白白，"他说，"可那时差不多到了付印的钟点，我猜他们没能领会我意思里的精微之处。有几家已经把它搅得一塌糊涂。不过我想，晚报上总会登出一篇条理分明的报道吧。"
+“我把案子的梗概给他们讲得明明白白，”他说，“可那时差不多到了付印的钟点，我猜他们没能领会我意思里的精微之处。有几家已经把它搅得一塌糊涂。不过我想，晚报上总会登出一篇条理分明的报道吧。”
 
-"你要是以为我会等到晚报印出来才来弄清这件事的底细，那你就大错特错了，"彭德尔顿宣称，"我要你立刻给我一个详详细细的解释。"
+“你要是以为我会等到晚报印出来才来弄清这件事的底细，那你就大错特错了，”彭德尔顿宣称，“我要你立刻给我一个详详细细的解释。”
 
 ===Original===
 Here a tap came upon the door; Stumph entered and handed Ashton-Kirk a card.
@@ -8840,9 +8874,9 @@ The investigator laughed.
 ===Chinese===
 就在这时，门上传来轻轻的敲击声；斯图姆夫（Stumph）走进来，递给阿什顿·柯克一张名片。
 
-"请他上来，"后者说；待人出去后，他接着对彭德尔顿说："这会儿咱们俩多半都要大长见识了。是艾伦·莫里斯（Allan Morris）。"
+“请他上来，”后者说；待人出去后，他接着对彭德尔顿说：“这会儿咱们俩多半都要大长见识了。是艾伦·莫里斯（Allan Morris）。”
 
-"正像你说的，"彭德尔顿说，"这简直跟未卜先知差不离了。"
+“正像你说的，”彭德尔顿说，“这简直跟未卜先知差不离了。”
 
 侦探笑了。
 
@@ -8856,13 +8890,13 @@ Pendleton looked at him questioningly.
 "So you did," agreed Pendleton. "That *is* rather remarkable, Kirk."
 
 ===Chinese===
-"不过是一点小小的推理功夫罢了，没有别的，"他说，"不过，热心人或许能从约莫一星期前我们在这间屋里的谈话中，找出几分未卜先知的成分来。"
+“不过是一点小小的推理功夫罢了，没有别的，”他说，“不过，热心人或许能从约莫一星期前我们在这间屋里的谈话中，找出几分未卜先知的成分来。”
 
 彭德尔顿一脸疑问地望着他。
 
-"那是你来告知维尔小姐（Miss Vale）将要来访的那个早晨。我们当时正谈到，有时候极无伤大雅的事情会引出极重大的后果；你要是还记得，我说过，你那次来访说不定会让我牵连进一桩凶案，其分量会叫我们谈过的某些案子相形见绌。"
+“那是你来告知维尔小姐（Miss Vale）将要来访的那个早晨。我们当时正谈到，有时候极无伤大雅的事情会引出极重大的后果；你要是还记得，我说过，你那次来访说不定会让我牵连进一桩凶案，其分量会叫我们谈过的某些案子相形见绌。”
 
-"你确实说过，"彭德尔顿附和道，"那*的确*非同寻常，柯克。"
+“你确实说过，”彭德尔顿附和道，“那*的确*非同寻常，柯克。”
 
 ===Original===
 "And further," smiled the investigator, "I recall that I expressed great admiration for Marryat's conception of a homicide in the matter of Smallbones and the hag. The weapon used by Smallbones, it turns out, was identical in character to the one used by Sagon."
@@ -8874,9 +8908,9 @@ Just then Stumph announced Allan Morris.
 The latter was pale and haggard; his clothes were neglected, and there were some days' beard upon his chin. He seemed astonished at sight of Pendleton; however, he only nodded. Then he said inquiringly to the investigator:
 
 ===Chinese===
-"还有呢，"侦探含笑说，"我记得我还对马里亚特（Marryat）在斯莫尔博恩斯（Smallbones）和老巫婆那一节里对凶杀的构思大为叹赏。事实证明，斯莫尔博恩斯用的那件凶器，同萨贡所用的一模一样。"
+“还有呢，”侦探含笑说，“我记得我还对马里亚特（Marryat）在斯莫尔博恩斯（Smallbones）和老巫婆那一节里对凶杀的构思大为叹赏。事实证明，斯莫尔博恩斯用的那件凶器，同萨贡所用的一模一样。”
 
-"一把刺刀，"彭德尔顿嚷道，"老天爷！可不是嘛。"
+“一把刺刀，”彭德尔顿嚷道，“老天爷！可不是嘛。”
 
 就在这时，斯图姆夫通报说艾伦·莫里斯到了。
 
@@ -8892,13 +8926,13 @@ Morris sat down dejectedly.
 "Tobin advised me to come see you," he said. "I refused at first; but in view of what the newspapers contain this morning, I reconsidered it."
 
 ===Chinese===
-"您就是阿什顿·柯克先生？"
+“您就是阿什顿·柯克先生？”
 
-"我是。请坐，莫里斯先生。"
+“我是。请坐，莫里斯先生。”
 
 莫里斯垂头丧气地坐下了。
 
-"是托宾（Tobin）劝我来见您的，"他说，"起初我回绝了；但看到今天早晨报上登的东西，我又重新考虑过了。"
+“是托宾（Tobin）劝我来见您的，”他说，“起初我回绝了；但看到今天早晨报上登的东西，我又重新考虑过了。”
 
 ===Original===
 Ashton-Kirk nodded.
@@ -8912,11 +8946,11 @@ Ashton-Kirk nodded.
 ===Chinese===
 阿什顿·柯克点点头。
 
-"您当初要是头一个就来找我，"他说，"多半就不会陷进这团乱麻，还能省去自己许多苦楚。"他把年轻人打量了片刻，接着说道："维尔小姐想必已经把同我打交道的事告诉您了。"
+“您当初要是头一个就来找我，”他说，“多半就不会陷进这团乱麻，还能省去自己许多苦楚。”他把年轻人打量了片刻，接着说道：“维尔小姐想必已经把同我打交道的事告诉您了。”
 
-"她说了，"莫里斯说，"她对我事事都很坦白。我要是对她也这样，"他苦涩地说，"行事也就更像一个正常人了。您瞧，我们本是要结婚的；她很富有，而我几乎没有家底。可单凭这一点，还不至于让我们的婚期拖了这么久。实情是我搞投机买卖惹上了麻烦；我甚至担心，从某些角度看，我的处境可能会被认为触犯了刑律。我为此把自己弄得神经紧张。
+“她说了，”莫里斯说，“她对我事事都很坦白。我要是对她也这样，”他苦涩地说，“行事也就更像一个正常人了。您瞧，我们本是要结婚的；她很富有，而我几乎没有家底。可单凭这一点，还不至于让我们的婚期拖了这么久。实情是我搞投机买卖惹上了麻烦；我甚至担心，从某些角度看，我的处境可能会被认为触犯了刑律。我为此把自己弄得神经紧张。
 
-"不过，有一条路，我本有可能借此脱身。要说明这一点，我得把话头拉回到几年以前。"
+“不过，有一条路，我本有可能借此脱身。要说明这一点，我得把话头拉回到几年以前。”
 
 ===Original===
 "Take your own time," said Ashton-Kirk.
@@ -8928,13 +8962,13 @@ Ashton-Kirk nodded.
 "Was it not possible for your father to duplicate the plans?"
 
 ===Chinese===
-"您慢慢说，不必急。"阿什顿·柯克说。
+“您慢慢说，不必急。”阿什顿·柯克说。
 
-"呃，我父亲花了多年心血，不断完善一种重于空气的飞行器的设计图样，"莫里斯接着说，"他临终时告诉我，万事俱备，只差把它建造出来，还说我有数百万财富唾手可得。可图纸在休姆（Hume）手里——我父亲曾向他借钱——数目可观——并把图纸交给了他作抵押。
+“呃，我父亲花了多年心血，不断完善一种重于空气的飞行器的设计图样，”莫里斯接着说，“他临终时告诉我，万事俱备，只差把它建造出来，还说我有数百万财富唾手可得。可图纸在休姆（Hume）手里——我父亲曾向他借钱——数目可观——并把图纸交给了他作抵押。
 
-"休姆向来讥笑单翼机这个想法。托宾同他们父子俩都相熟，他告诉我，休姆在这件事上没少挖苦我父亲。等到了图纸可以赎回的时候，休姆却矢口否认图纸在他手里。没有收条，没有任何东西能证明这笔交易发生过。那人一口咬定，说整件事不过是一场醉后的梦。他从没见过什么图纸；他从没付出过什么钱；他对这件事一无所知。这套话他翻来覆去地重申；而每说一回，据我所闻，他都要纵声大笑一番。我毫不怀疑，他这一整套表演，正是为了给自己制造这种取乐的机会；他似乎就爱来这一手。"
+“休姆向来讥笑单翼机这个想法。托宾同他们俩都相熟，他告诉我，休姆在这件事上没少挖苦我父亲。等到了图纸可以赎回的时候，休姆却矢口否认图纸在他手里。没有收条，没有任何东西能证明这笔交易发生过。那人一口咬定，说整件事不过是一场醉后的梦。他从没见过什么图纸；他从没付出过什么钱；他对这件事一无所知。这套话他翻来覆去地重申；而每说一回，据我所闻，他都要纵声大笑一番。我毫不怀疑，他这一整套表演，正是为了给自己制造这种取乐的机会；他似乎就爱来这一手。”
 
-"令尊难道不能照原样复制一套图纸？"
+“令尊难道不能照原样复制一套图纸？”
 
 ===Original===
 "At an earlier time it would have meant but a few weeks' application at most. But at this period the thing was impossible. The last long debauch seemed to have sapped his intellect; it also was the direct cause of his death."
@@ -8946,13 +8980,13 @@ Ashton-Kirk nodded.
 "There were some scattered drawings of the monoplane in father's office; I began a study of these, thinking to chance upon the principal idea. But I was unsuccessful.
 
 ===Chinese===
-"要搁在早些时候，至多不过几个星期的用功罢了。可到了那个时候，这事已万万办不到了。最后那场旷日持久的纵酒，似乎抽干了他的才智；也正是它直接要了他的命。"
+“要搁在早些时候，至多不过几个星期的用功罢了。可到了那个时候，这事已万万办不到了。最后那场旷日持久的纵酒，似乎抽干了他的才智；也正是它直接要了他的命。”
 
-"我明白了。"阿什顿·柯克说。
+“我明白了。”阿什顿·柯克说。
 
-"我当即就此事找休姆交涉，"年轻人接着说，"可我和父亲一样一无所获。在那人眼里，我不过是接替了父亲；我是他嘲弄、讥诮和辱骂的又一个现成对象。
+“我当即就此事找休姆交涉，”年轻人接着说，“可我和父亲一样一无所获。在那人眼里，我不过是接替了父亲；我是他嘲弄、讥诮和辱骂的又一个现成对象。
 
-"父亲的办公室里还留着几张单翼机的零散图样；我开始钻研它们，想着兴许能碰巧撞见那个主要构想。但没有成功。
+“父亲的办公室里还留着几张单翼机的零散图样；我开始钻研它们，想着兴许能碰巧撞见那个主要构想。但没有成功。
 
 ===Original===
 "All this, you understand, was before I had met Miss Vale, and before I was tangled up in the trouble I have just mentioned.
@@ -8964,13 +8998,13 @@ Ashton-Kirk nodded.
 "It was about this time that I met Miss Vale and asked her to be my wife; a very little later, in an effort to raise money, I got into the financial trouble which I have referred to. After a little the question of a time for our marriage came up; I was filled with fear and put it off; this occurred several times, and I was at my wits' end. I could not marry with that thing hanging over me. Suppose it should turn out as I feared; imagine the shock to a high spirited girl to discover that she had married a defaulter.
 
 ===Chinese===
-"这一切，您要明白，都发生在我结识维尔小姐之前，也发生在我陷入方才提到的那桩麻烦之前。
+“这一切，您要明白，都发生在我结识维尔小姐之前，也发生在我陷入方才提到的那桩麻烦之前。
 
-"我心里渐渐生出一种忧惧：休姆是打算拿这批图纸为自己谋利；我知道他同洛克早就过从甚密，而洛克素有机械天才的名声，我料想他们两人会联手行事。我开始盯着专利局（Patent Office）的公报，心想那终究会给我一点实打实的东西，好用来对付他们。不过，我从未停止登休姆的门，也从未停止逼他承认占有着父亲的财产。
+“我心里渐渐生出一种忧惧：休姆是打算拿这批图纸为自己谋利；我知道他同洛克早就过从甚密，而洛克素有机械天才的名声，我料想他们两人会联手行事。我开始盯着专利局（Patent Office）的公报，心想那终究会给我一点实打实的东西，好用来对付他们。不过，我从未停止登休姆的门，也从未停止逼他承认占有着父亲的财产。
 
-"就在这样一次登门的时候，我头一回遇见了斯帕托拉（Spatola）；他那几只凤头鹦鹉的表演使我大为着迷。我父亲向来坚信，飞行难题终须靠研究鸟类才能破解；这番话点醒了我，我便开始常去克里斯蒂广场斯帕托拉的住处拜访。他让凤头鹦鹉在那间大阁楼里慢慢地一圈圈盘旋，我就在一旁观察，做笔记。
+“就在这样一次登门的时候，我头一回遇见了斯帕托拉（Spatola）；他那几只凤头鹦鹉的表演使我大为着迷。我父亲向来坚信，飞行难题终须靠研究鸟类才能破解；这番话点醒了我，我便开始常去克里斯蒂广场斯帕托拉的住处拜访。他让凤头鹦鹉在那间大阁楼里慢慢地一圈圈盘旋，我就在一旁观察，做笔记。
 
-"大约就在这段时候，我认识了维尔小姐，向她求婚；没过多久，我为了筹款，惹下了方才提到的那桩财务麻烦。过了一阵，婚期的问题提了出来；我满心恐惧，一推再推；这样拖了好几回，我已是一筹莫展。头顶悬着那样一桩事，我不能结婚。万一事情果真照我怕的那样败露；想想吧，一个心高气傲的姑娘，发现自己嫁了个亏空公款的人，那打击该有多大。
+“大约就在这段时候，我认识了维尔小姐，向她求婚；没过多久，我为了筹款，惹下了方才提到的那桩财务麻烦。过了一阵，婚期的问题提了出来；我满心恐惧，一推再推；这样拖了好几回，我已是一筹莫展。头顶悬着那样一桩事，我不能结婚。万一事情果真照我怕的那样败露；想想吧，一个心高气傲的姑娘，发现自己嫁了个亏空公款的人，那打击该有多大。
 
 ===Original===
 "It was then that I turned to the matter of the plans as my only hope; with a perfected idea I could readily secure a large sum of money in advance. So I redoubled my efforts to have a settlement with Hume; but he only derided me as usual. Continued visits to Spatola to study the flight of the birds, showed me that the Italian was a fine fellow, well educated and with much feeling and appreciation. We became fast friends and so, little by little, I told him my story."
@@ -8982,11 +9016,11 @@ Ashton-Kirk nodded.
 The investigator turned to Pendleton.
 
 ===Chinese===
-"就在那时，我把图纸的事当成了唯一的指望；只要拿到一个完善的构想，我就能轻而易举地预先筹到一大笔款子。于是我加倍努力，想同休姆了结此事；可他照例只把我奚落一番。继续去斯帕托拉那里观察鸟的飞行，让我看出这个意大利人是个极好的人，受过良好教育，重情义而有见识。我们成了莫逆之交，就这样，我一点一点地把自己的经历讲给了他。"
+“就在那时，我把图纸的事当成了唯一的指望；只要拿到一个完善的构想，我就能轻而易举地预先筹到一大笔款子。于是我加倍努力，想同休姆了结此事；可他照例只把我奚落一番。继续去斯帕托拉那里观察鸟的飞行，让我看出这个意大利人是个极好的人，受过良好教育，重情义而有见识。我们成了莫逆之交，就这样，我一点一点地把自己的经历讲给了他。”
 
-"讲的是那项发明？"阿什顿·柯克问。
+“讲的是那项发明？”阿什顿·柯克问。
 
-"是的。"
+“是的。”
 
 侦探转向彭德尔顿。
 
@@ -9000,13 +9034,13 @@ Pendleton nodded.
 "As you no doubt know," went on Morris, after the investigator had once more given him his attention, "Spatola liked Hume none too well. And he had reason for his hatred, poor fellow. Well, he became interested in what I told him; and when he learned that I believed my father's papers were in all probability somewhere in Hume's apartments, he suggested that I come to live in Christie Place under an assumed name. He thought that in time an opportunity would present itself to cross the roofs some night, enter Hume's place by the scuttle and so possess myself of the plans.
 
 ===Chinese===
-"我想，"他说，"我现在明白了，斯帕托拉在市政厅那次谈话快结束时，为什么变得那么寡言少语、疑神疑鬼。我们俩都以为是因为我提到了速记。可多半是因为我提到一种*发明*，是关于记谱法的。他恐怕我是想设法让莫里斯先生背上罪名。"
+“我想，”他说，“我现在明白了，斯帕托拉在市政厅那次谈话快结束时，为什么变得那么寡言少语、疑神疑鬼。我们俩都以为是因为我提到了速记。可多半是因为我提到一种*发明*，是关于记谱法的。他恐怕我是想设法让莫里斯先生背上罪名。”
 
 彭德尔顿点点头。
 
-"这个，"他说，"我想是说到点子上了。"
+“这个，”他说，“我想是说到点子上了。”
 
-"您想必清楚，"侦探重新把注意力转回他身上之后，莫里斯接着说，"斯帕托拉对休姆没有多少好感。他恨之有因，可怜的人。唉，他对我讲的事上了心；待他得知我相信父亲的图纸十有八九就在休姆寓所的什么地方，他便建议我化名搬进克里斯蒂广场来住。他想着，时候一到，自会有机会在某个夜里翻越屋顶，从天窗洞钻进休姆家，把图纸弄到我手里。
+“您想必清楚，”侦探重新把注意力转回他身上之后，莫里斯接着说，“斯帕托拉对休姆没有多少好感。他恨之有因，可怜的人。唉，他对我讲的事上了心；待他得知我相信父亲的图纸十有八九就在休姆寓所的什么地方，他便建议我化名搬进克里斯蒂广场来住。他想着，时候一到，自会有机会在某个夜里翻越屋顶，从天窗洞钻进休姆家，把图纸弄到我手里。
 
 ===Original===
 "On the day preceding the murder, I had made up my mind to have one more try with Hume; and if that failed I intended to follow Spatola's advice, break in and take the plans by force. I was so full of this resolution that I could not contain myself; I hinted at it to Miss Vale; and the result of that hint, you know."
@@ -9018,11 +9052,11 @@ He leaned his face forward in his hands and seemed to give way to a bitter train
 Morris raised his head and nodded.
 
 ===Chinese===
-"凶案发生的前一天，我已打定主意，再跟休姆试一回；倘若再不成，我就打算照斯帕托拉的主意行事，破门进去，强行把图纸夺过来。我心里装满了这个决心，再也按捺不住；便向维尔小姐露了一点口风；那点口风招来的后果，您是知道的。"
+“凶案发生的前一天，我已打定主意，再跟休姆试一回；倘若再不成，我就打算照斯帕托拉的主意行事，破门进去，强行把图纸夺过来。我心里装满了这个决心，再也按捺不住；便向维尔小姐露了一点口风；那点口风招来的后果，您是知道的。”
 
 他双手捧着脸，朝前俯下身去，似乎陷入了一串苦涩的思绪。他显然灰心丧气。
 
-"她去默瑟医生（Dr. Mercer）家看洛克，也是因为你露了类似的口风，是不是？"
+“她去默瑟医生（Dr. Mercer）家看洛克，也是因为你露了类似的口风，是不是？”
 
 莫里斯抬起头来，点了点头。
 
@@ -9036,13 +9070,13 @@ Morris raised his head and nodded.
 "But why did Sagon do it?—he must have had it in mind when he bought the bayonet at Bernstine's," said Pendleton, looking at Ashton-Kirk.
 
 ===Chinese===
-"是的，"他说，"凶案一出，我立刻疑心洛克与此有牵连。我告诉了维尔小姐；她便背着我去了那里——因为我没有胆量自己去，"他苦涩地补上一句——"向洛克索要图纸。"
+“是的，”他说，“凶案一出，我立刻疑心洛克与此有牵连。我告诉了维尔小姐；她便背着我去了那里——因为我没有胆量自己去，”他苦涩地补上一句——“向洛克索要图纸。”
 
-"她也由此得知图纸还在休姆家——就藏在画像后面？"
+“她也由此得知图纸还在休姆家——就藏在画像后面？”
 
-"是的。是洛克告诉她的——那桩凶案吓得他惊骇万分。他不过是想弄到图纸——不知怎么打听到了图纸藏匿的地方。他根本没有杀死休姆的打算。"
+“是的。是洛克告诉她的——那桩凶案吓得他惊骇万分。他不过是想弄到图纸——不知怎么打听到了图纸藏匿的地方。他根本没有杀死休姆的打算。”
 
-"可萨贡为什么下这个手？——他在伯恩斯坦（Bernstine）铺子里买刺刀的时候，心里必定早有盘算，"彭德尔顿望着阿什顿·柯克说。
+“可萨贡为什么下这个手？——他在伯恩斯坦（Bernstine）铺子里买刺刀的时候，心里必定早有盘算，”彭德尔顿望着阿什顿·柯克说。
 
 ===Original===
 "He had. Do you recall how Burgess' report spoke of a league of smugglers in Europe of which Hume was a leading spirit, and also of how they had been captured and nearly all but Hume were tried and convicted?"
@@ -9054,13 +9088,13 @@ Morris raised his head and nodded.
 "Sagon has told you this?" queried Pendleton.
 
 ===Chinese===
-"他必定有。你可记得，伯吉斯的报告里怎么讲欧洲那个走私团伙的：休姆是其中的头面人物；还说他们如何被拿获，除了休姆，几乎人人受审定罪？"
+“他必定有。你可记得，伯吉斯的报告里怎么讲欧洲那个走私团伙的：休姆是其中的头面人物；还说他们如何被拿获，除了休姆，几乎人人受审定罪？”
 
-"记得。"
+“记得。”
 
-"萨贡就是被判罪的人之一。休姆试图走私进这个国家的那批钻石，本打算在团伙被拿获时变卖成现款，用这笔钱给他们作辩护的费用。可休姆没有这样做，他撇下同伴任凭发落，自己卷款逃跑了。萨贡恢复自由之后，便着手搜寻休姆，图谋报复。这番搜寻最终把他引到洛克身上，认定洛克是个认识休姆、多半说得出他下落的人。"
+“萨贡就是被判罪的人之一。休姆试图走私进这个国家的那批钻石，本打算在团伙被拿获时变卖成现款，用这笔钱给他们作辩护的费用。可休姆没有这样做，他撇下同伴任凭发落，自己卷款逃跑了。萨贡恢复自由之后，便着手搜寻休姆，图谋报复。这番搜寻最终把他引到洛克身上，认定洛克是个认识休姆、多半说得出他下落的人。”
 
-"这些是萨贡亲口告诉你的？"彭德尔顿问道。
+“这些是萨贡亲口告诉你的？”彭德尔顿问道。
 
 ===Original===
 "Yes; he talked freely, after he saw that his case was hopeless; and he, too, insisted that Locke did not intend to commit murder. Locke, even at the time of his meeting Sagon, was looking for someone to aid him in gaining possession of the Morris plans. The workshop which we saw beside Locke's house contained a monoplane in course of construction; but there was something lacking which he felt Morris's plans could supply; and so he was anxious to get hold of it by hook or crook.
@@ -9072,11 +9106,11 @@ Morris raised his head and nodded.
 There was a pause after this, and then young Morris got up slowly and painfully.
 
 ===Chinese===
-"是的；他看到自己的案子已无指望，便和盘托出；他也一口咬定，洛克本无意杀人。洛克早在结识萨贡的时候，就在物色人手，帮他弄到莫里斯家的图纸。我们在洛克宅旁看到的那间工场里，摆着一架制造中的单翼机；可还缺着点什么，他觉得莫里斯家的图纸恰好能补上；于是他不择手段，一心想把它弄到手。
+“是的；他看到自己的案子已无指望，便和盘托出；他也一口咬定，洛克本无意杀人。洛克早在结识萨贡的时候，就在物色人手，帮他弄到莫里斯家的图纸。我们在洛克宅旁看到的那间工场里，摆着一架制造中的单翼机；可还缺着点什么，他觉得莫里斯家的图纸恰好能补上；于是他不择手段，一心想把它弄到手。
 
-"萨贡从一开始目的就是杀人，可他一点也不反对把别的事情跟这一起捎带着干。他察觉到从天窗洞多半可以潜入休姆家之后，才在马克斯太太（Mrs. Marx）那里租下了房间。一楼那个机修工对我们说起的那些衣着体面、一副生意人派头的家伙，无疑就是常来拜访萨贡的洛克，以及眼前这位莫里斯先生——那人根本没疑心他是房客。
+“萨贡从一开始目的就是杀人，可他一点也不反对把别的事情跟这一起捎带着干。他察觉到从天窗洞多半可以潜入休姆家之后，才在马克斯太太（Mrs. Marx）那里租下了房间。一楼那个机修工对我们说起的那些衣着体面、一副生意人派头的家伙，无疑就是常来拜访萨贡的洛克，以及眼前这位莫里斯先生——那人根本没疑心他是房客。
 
-"为了验证我早已形成、并且曾隐约提到过的一个想法，"阿什顿·柯克接着说，"我问萨贡为什么用刺刀。结果同我料想的分毫不差。萨贡和休姆初次相识是在巴约讷（Bayonne）；他们的营生大半在那里进行；这伙人最终也是在那里被一网打尽、定罪判刑的。据传说，刺刀最初就是在巴约讷打制的，萨贡心想，让叛徒死在一件与他的背叛之地紧密相连的兵器之下，也算一种诗意的报应。"
+“为了验证我早已形成、并且曾隐约提到过的一个想法，”阿什顿·柯克接着说，“我问萨贡为什么用刺刀。结果同我料想的分毫不差。萨贡和休姆初次相识是在巴约讷（Bayonne）；他们的营生大半在那里进行；这伙人最终也是在那里被一网打尽、定罪判刑的。据传说，刺刀最初就是在巴约讷打制的，萨贡心想，让叛徒死在一件与他的背叛之地紧密相连的兵器之下，也算一种诗意的报应。”
 
 这番话过后，静了片刻，随后年轻的莫里斯缓缓地、艰难地站起身来。
 
@@ -9090,13 +9124,13 @@ Ashton-Kirk nodded kindly; the young man's position evidently appealed to him. B
 "Broken!" exclaimed Pendleton.
 
 ===Chinese===
-"我不愿意让人以为，"他说，"维尔小姐昨夜的冒险要直接怪在我头上——其实其余那几回也一样。无论是凶案当晚，还是昨夜，我若是当时就知道她提出要去洛克家，或是休姆家，我一定会拦住她。"
+“我不愿意让人以为，”他说，“维尔小姐昨夜的冒险要直接怪在我头上——其实其余那几回也一样。无论是凶案当晚，还是昨夜，我若是当时就知道她提出要去洛克家，或是休姆家，我一定会拦住她。”
 
 阿什顿·柯克和气地点点头；年轻人的处境显然打动了他。可彭德尔顿在椅子里坐得相当僵直，神情始终没有变化。
 
-"我如今就要得到父亲这项发明的全部价值所在了，"莫里斯接着说，"而且，还有一层，我一直极为惧怕的那——那桩别的事，结果也顺遂。可是，"他意气消沉地说，"如今我跟维尔小姐的婚约已经解除，这些我都提不起多大兴致了。"
+“我如今就要得到父亲这项发明的全部价值所在了，”莫里斯接着说，“而且，还有一层，我一直极为惧怕的那——那桩别的事，结果也顺遂。可是，”他意气消沉地说，“如今我跟维尔小姐的婚约已经解除，这些我都提不起多大兴致了。”
 
-"解除了！"彭德尔顿失声叫道。
+“解除了！”彭德尔顿失声叫道。
 
 ===Original===
 "I saw her this morning," said Morris. "During the past week," he continued, "it gradually came to me that I was not the sort of man to make her a fitting husband. I hid like a squirrel while she faced the dangers that should have been mine. I knew that she realized the situation as well as I, and I did what I could by making it easy for her."
@@ -9106,11 +9140,11 @@ He paused at the door.
 "If there is anything that I can do, or say in the final settlement of this case," he added, to Ashton-Kirk, "I will gladly place myself at your services, sir. Goodbye."
 
 ===Chinese===
-"我今天早晨见过她了，"莫里斯说。"过去这一个星期，"他接着说，"我渐渐明白，我这样的人，做不成她的般配丈夫。我像松鼠一样躲了起来，她却去直面那些本该由我承担的危险。我知道，她同我一样清楚这层处境，我便尽我所能，让她走得轻松些。"
+“我今天早晨见过她了，”莫里斯说。“过去这一个星期，”他接着说，“我渐渐明白，我这样的人，做不成她的般配丈夫。我像松鼠一样躲了起来，她却去直面那些本该由我承担的危险。我知道，她同我一样清楚这层处境，我便尽我所能，让她走得轻松些。”
 
 他在门口停住了脚。
 
-"在这桩案子最后了结的时候，若有什么我能出力去做的，或是我该说的话，"他又对阿什顿·柯克说，"先生，我都乐于听凭您的差遣。再见。"
+“在这桩案子最后了结的时候，若有什么我能出力去做的，或是我该说的话，”他又对阿什顿·柯克说，“先生，我都乐于听凭您的差遣。再见。”
 
 ## XXVI The Finish / 第二十六章 终局
 
@@ -9126,15 +9160,15 @@ But Ashton-Kirk only nodded; he had arisen upon the departure of Morris, and was
 "To be sure. We can scarcely call this case complete until something has been done in the matter of Locke."
 
 ===Chinese===
-门在艾伦·莫里斯（Allan Morris）身后关上时，彭德尔顿（Pendleton）说："我这还是头一回可怜起他来。失去伊迪丝·维尔（Edyth Vale）这样的姑娘，实在是场大祸。想想她表现出的勇气——想想她甘愿去做的事。哎呀，柯克，她真是万里挑一。"
+门在艾伦·莫里斯（Allan Morris）身后关上时，彭德尔顿（Pendleton）说：“我这还是头一回可怜起他来。失去伊迪丝·维尔（Edyth Vale）这样的姑娘，实在是场大祸。想想她表现出的勇气——想想她甘愿去做的事。哎呀，柯克，她真是万里挑一。”
 
 可阿什顿·柯克（Ashton-Kirk）只是点了点头；莫里斯一走他便站起身来，此刻正往手上套一副手套。维尔小姐的那些优秀品质，显然引不起他此刻多少兴致。
 
-"准备好了吗？"他公事公办地问道。
+“准备好了吗？”他公事公办地问道。
 
-"准备？"彭德尔顿吃惊地重复道。
+“准备？”彭德尔顿吃惊地重复道。
 
-"那当然。洛克（Locke）的事没有个了结，这桩案子就很难说得上圆满。"
+“那当然。洛克（Locke）的事没有个了结，这桩案子就很难说得上圆满。”
 
 ===Original===
 "That's so. But, somehow, I had the notion that your men had already attended to him."
@@ -9148,13 +9182,13 @@ Pendleton clapped on his hat.
 Ashton-Kirk rang for Stumph and ordered the car; then he replied:
 
 ===Chinese===
-"这话不错。可不知怎么，我一直以为你的人已经把他料理妥当了。"
+“这话不错。可不知怎么，我一直以为你的人已经把他料理妥当了。”
 
-"我一向喜欢按自己的方式了结手头的活儿，"侦探说，"奥斯本（Osborne）一从萨贡（Sagon）嘴里听说洛克，便想去接手追这条线索。可我说服了他，让他最好把这事留给我。"
+“我一向喜欢按自己的方式了结手头的活儿，”侦探说，“奥斯本（Osborne）一从萨贡（Sagon）嘴里听说洛克，便想去接手追这条线索。可我说服了他，让他最好把这事留给我。”
 
 彭德尔顿把帽子往头上一扣。
 
-"我跟你去，"他说，"可你打算上哪儿找他？"
+“我跟你去，”他说，“可你打算上哪儿找他？”
 
 阿什顿·柯克按铃唤来斯图姆夫（Stumph），吩咐备车；然后答道：
 
@@ -9170,15 +9204,15 @@ A little distance from the Mercer Institute they came upon a compact looking man
 "Burgess," echoed Pendleton. He looked at the man upon the fence in surprise; except for the very broad shoulders there was no resemblance.
 
 ===Chinese===
-"多半能在家里找到他。昨夜伯吉斯（Burgess）一路跟着他回了科尔多瓦（Cordova）。"
+“多半能在家里找到他。昨夜伯吉斯（Burgess）一路跟着他回了科尔多瓦（Cordova）。”
 
 两人下楼，爬进车子，很快便上了路。
 
 离默瑟学院（Mercer Institute）不远，他们看见一个体格结实的男人坐在栅栏最上头的一根横木上，嘴里嚼着一根草茎。他脚上穿着笨重、溅满泥点的靴子，身上是一套被太阳晒得发白的衣服。
 
-"啊，"阿什顿·柯克说，"看来伯吉斯还在守着呢。"
+“啊，”阿什顿·柯克说，“看来伯吉斯还在守着呢。”
 
-"伯吉斯？"彭德尔顿跟着念了一声。他吃惊地打量栅栏上那个人；除了那对格外宽的肩膀，简直没有一处相像。
+“伯吉斯？”彭德尔顿跟着念了一声。他吃惊地打量栅栏上那个人；除了那对格外宽的肩膀，简直没有一处相像。
 
 ===Original===
 However, Burgess grinned amiably through a rather neglected growth of beard.
@@ -9194,13 +9228,13 @@ However, Burgess grinned amiably through a rather neglected growth of beard.
 ===Chinese===
 不过，伯吉斯隔着一蓬久未打理的胡须，和气地咧嘴一笑。
 
-"我估摸着你们这个当口也该到了，"他对侦探说。
+“我估摸着你们这个当口也该到了，”他对侦探说。
 
-"一切都还好？"阿什顿·柯克问。
+“一切都还好？”阿什顿·柯克问。
 
-"他还在那儿，"伯吉斯答道，朝岔路上走出去不远处一座尖顶石板瓦房点了点头。前几天夜里，彭德尔顿就是从这栋房子的一扇窗里望见伊迪丝·维尔的；可不知怎么，在白天里它显得那么陌生、那么眼生。
+“他还在那儿，”伯吉斯答道，朝岔路上走出去不远处一座尖顶石板瓦房点了点头。前几天夜里，彭德尔顿就是从这栋房子的一扇窗里望见伊迪丝·维尔的；可不知怎么，在白天里它显得那么陌生、那么眼生。
 
-"打这儿起，那房子的三面尽收我眼底，"伯吉斯接着说，"他要是从第四面哪扇窗户里跳出来，跑不出五十码我就能瞄见他。放心吧，他准在里头，错不了。"
+“打这儿起，那房子的三面尽收我眼底，”伯吉斯接着说，“他要是从第四面哪扇窗户里跳出来，跑不出五十码我就能瞄见他。放心吧，他准在里头，错不了。”
 
 ===Original===
 "You've heard of what took place last night, I suppose?"
@@ -9214,11 +9248,11 @@ Just then Ashton-Kirk noted far up the road upon which Locke's house stood, a ve
 Ashton-Kirk looked at his assistant.
 
 ===Chinese===
-"昨晚出的事，想必你已经听说了？"
+“昨晚出的事，想必你已经听说了？”
 
 伯吉斯拍了拍胸前口袋里一份折起来的报纸。
 
-"洛克也听说了，"他说，"看样子，他吩咐过，报纸一到就给他送去。一个多钟头以前，学院楼里就有个人给他送来了一份。"
+“洛克也听说了，”他说，“看样子，他吩咐过，报纸一到就给他送去。一个多钟头以前，学院楼里就有个人给他送来了一份。”
 
 正在这时，阿什顿·柯克望见洛克房子所在的那条路远远驶来一辆很小很小的轻便马车，拉车的也是一匹同样矮小的马。车里坐着一个人，那庞大的身躯似乎要从车帮两边鼓出去。到了洛克家门前，小马停住脚，像出于习惯似的。随后，那胖子费了好大的劲从车里滚出来，摇摇摆摆地朝大门挪去。他把门铃按了又按，却没有人应门。
 
@@ -9236,15 +9270,15 @@ The fat man now entered at the gate and going to the front door, tried it. But i
 "You recognize him, do you not?" smiled Ashton-Kirk.
 
 ===Chinese===
-"你十分肯定我们要找的人就在里面？"他问。
+“你十分肯定我们要找的人就在里面？”他问。
 
 伯吉斯不慌不忙地嚼着草茎。
 
-"我敢打包票，"他说。
+“我敢打包票，”他说。
 
 胖子这会儿进了大门，走到前门前试着推了推。门显然闩得死死的，他只得转身走开。迟疑了片刻，他又吃力地朝工场挪去，工场的屋顶从树隙间隐约可见。看来这里也是同样的结果，因为没过几分钟，就见他摇摇摆摆地挪回马车，费了九牛二虎之力爬进车里。随后小马慢悠悠地往前走，胖子却苦不堪言地向后仰靠着。
 
-"你认出他了吧？"阿什顿·柯克含笑说。
+“你认出他了吧？”阿什顿·柯克含笑说。
 
 ===Original===
 "I do, now," returned Pendleton. "It's our friend Dr. Mercer."
@@ -9258,15 +9292,15 @@ Painfully, gaspingly the other answered this in kind. The round white face wore 
 "I am pleased to see you once more," said he.
 
 ===Chinese===
-"这会儿认出来了，"彭德尔顿答道，"正是我们的朋友默瑟医生（Dr. Mercer）。"
+“这会儿认出来了，”彭德尔顿答道，“正是我们的朋友默瑟医生（Dr. Mercer）。”
 
 马车行到汽车停着的地方，博士有些意外地打量车上的人。
 
-"早上好。"阿什顿·柯克招呼道。
+“早上好。”阿什顿·柯克招呼道。
 
 对方好不痛苦、气喘吁吁地照样回了礼。那张滚圆的白脸上，一副受尽折磨的表情。
 
-"很高兴又一次见到二位，"他说。
+“很高兴又一次见到二位，”他说。
 
 ===Original===
 "You like driving in the morning, then?" said the investigator.
@@ -9280,11 +9314,11 @@ Here the small horse stretched its neck and shook itself until the harness rattl
 There was a short pause; then Dr. Mercer bent his head toward them.
 
 ===Chinese===
-"这么说，您喜欢在早晨驾车出行？"侦探说。
+“这么说，您喜欢在早晨驾车出行？”侦探说。
 
 院长浑身肥肉嫌恶得直颤。
 
-"这是我的医师吩咐的锻炼，"他答道，"我强烈抗议过，可他毫不动摇。而且还非得逼我在早饭前做，"他声音发空地说，"这简直近乎野蛮。"
+“这是我的医师吩咐的锻炼，”他答道，“我强烈抗议过，可他毫不动摇。而且还非得逼我在早饭前做，”他声音发空地说，“这简直近乎野蛮。”
 
 这时，小马伸长脖子，浑身一抖，抖得挽具叮当作响。彭德尔顿看看主人，又看看牲口，心想它们俩倒不妨换个个儿，到头来对主人的健康只怕大有好处。
 
@@ -9302,15 +9336,15 @@ Ashton-Kirk nodded.
 "It has occurred to me," went on the doctor, not without shrewdness, "that something happened that night which unsettled him." The eyes seemingly floating in fat, turned themselves first to Pendleton, then to Ashton-Kirk. "I suppose, though, you know nothing of it?"
 
 ===Chinese===
-"前几天晚上你们来学院的时候，"他说，"应我的请求，也拜访过洛克教授（Professor Locke）。"
+“前几天晚上你们来学院的时候，”他说，“应我的请求，也拜访过洛克教授（Professor Locke）。”
 
 阿什顿·柯克点了点头。
 
-"有一阵子了，"对方接着说，"我总觉得他有点不对劲。不是身体上的毛病——不幸的是我自己正犯着这种——而更像是精神上的。可打那天夜里起，我就*确信*，某种精神失常已经缠上了他，或者正在成形。他几乎可以说已判若两人。我不止一次担心，"说到这里，说话人把嗓音压成沙哑的低语，"他的神智已经失常了。"
+“有一阵子了，”对方接着说，“我总觉得他有点不对劲。不是身体上的毛病——不幸的是我自己正犯着这种——而更像是精神上的。可打那天夜里起，我就*确信*，某种精神失常已经缠上了他，或者正在成形。他几乎可以说已判若两人。我不止一次担心，”说到这里，说话人把嗓音压成沙哑的低语，“他的神智已经失常了。”
 
-"这可是很严重的事。"阿什顿·柯克说。
+“这可是很严重的事。”阿什顿·柯克说。
 
-"我倒想到过，"博士接着说，不无机敏，"那天夜里出了什么事，搅得他心神不宁。"那双仿佛浮在肥肉里的眼睛，先转向彭德尔顿，又转向阿什顿·柯克。"不过，我想你们对此一无所知吧？"
+“我倒想到过，”博士接着说，不无机敏，“那天夜里出了什么事，搅得他心神不宁。”那双仿佛浮在肥肉里的眼睛，先转向彭德尔顿，又转向阿什顿·柯克。“不过，我想你们对此一无所知吧？”
 
 ===Original===
 "We noticed that he seemed greatly agitated," replied the investigator. "And we are alarmed to hear that he seems disturbed."
@@ -9324,11 +9358,11 @@ He indicated the house as he spoke. The small figure of Locke was seen emerging 
 With great labor and much catching of breath Dr. Mercer had turned sufficiently to see these things. He seemed greatly astonished.
 
 ===Chinese===
-"我们注意到，他当时似乎极为激动，"侦探答道，"听说他至今心绪不宁，我们也很担忧。"
+“我们注意到，他当时似乎极为激动，”侦探答道，“听说他至今心绪不宁，我们也很担忧。”
 
-"我们院里有规矩，天黑以后谁也不许离开院区，"默瑟医生声音不安地说，"昨夜我有事派人去叫他，人却不在。今天早晨我顺路停下，想为他不在的事说他几句；可看来他根本没有回来。"
+“我们院里有规矩，天黑以后谁也不许离开院区，”默瑟医生声音不安地说，“昨夜我有事派人去叫他，人却不在。今天早晨我顺路停下，想为他不在的事说他几句；可看来他根本没有回来。”
 
-"这一点您可弄错了，"伯吉斯插嘴道，"您瞧！"
+“这一点您可弄错了，”伯吉斯插嘴道，“您瞧！”
 
 他说话间朝那房子一指。只见洛克那小小的身影正从前门里出来；他停了一停，以他那近视的姿势这里看看、那里瞧瞧，随即匆匆朝工场走去。显然，他没有看见他们。
 
@@ -9346,15 +9380,15 @@ Panting he sought to turn the small horse, but in a moment Ashton-Kirk was out i
 "I beg your pardon," said the investigator, "but it would probably be more beneficial to yourself and others, if you continued your drive and left Professor Locke to us."
 
 ===Chinese===
-"原来他一直在屋里，"他说，"他不可能没觉出蜂鸣器的震动，他对这类东西灵敏得很。"
+“原来他一直在屋里，”他说，“他不可能没觉出蜂鸣器的震动，他对这类东西灵敏得很。”
 
 一股义愤上来，他那身躯眼见比先前又膨胀了几分。
 
-"这是侮辱，"他哽着嗓子说，"是蓄意的侮辱。他觉出了蜂鸣器，也知道按铃的是我。可他嫌我不值得他费神理会。"
+“这是侮辱，”他哽着嗓子说，“是蓄意的侮辱。他觉出了蜂鸣器，也知道按铃的是我。可他嫌我不值得他费神理会。”
 
 他喘着气想调转那匹小马，可转眼间阿什顿·柯克已经到了路上，一把攥住了马头。
 
-"抱歉了，"侦探说，"您要是继续兜您的风，把洛克教授留给我们，多半对您自己对旁人都更有好处。"
+“抱歉了，”侦探说，“您要是继续兜您的风，把洛克教授留给我们，多半对您自己对旁人都更有好处。”
 
 ===Original===
 Amazed beyond ability to stir, the doctor sat and stared. But finally he found his tongue.
@@ -9370,13 +9404,13 @@ Amazed beyond ability to stir, the doctor sat and stared. But finally he found h
 ===Chinese===
 博士惊得动弹不得，呆坐在那里直瞪眼。不过，他终于找回了舌头。
 
-"我的老天爷！"他长长地喘出一口粗气，嚷道，"先生，这我可全然摸不着头脑。"
+“我的老天爷！”他长长地喘出一口粗气，嚷道，“先生，这我可全然摸不着头脑。”
 
-"我亲爱的博士，"阿什顿·柯克安抚道，"您完全不必弄明白。实情是——简而言之——洛克教授同国家当局之间，有一桩小小的事端需要了结。"
+“我亲爱的博士，”阿什顿·柯克安抚道，“您完全不必弄明白。实情是——简而言之——洛克教授同国家当局之间，有一桩小小的事端需要了结。”
 
-"国家当局！"博士失声叫道，浑身像一大团冻子似的直晃。
+“国家当局！”博士失声叫道，浑身像一大团冻子似的直晃。
 
-"一点不假，正是国家当局。所以您瞧，您还是照我说的办为好。"接着，阿什顿·柯克转向彭德尔顿继续说："我看剩下的路我们最好走着去；不然，恐怕会在不合适的当口惊动洛克。"
+“一点不假，正是国家当局。所以您瞧，您还是照我说的办为好。”接着，阿什顿·柯克转向彭德尔顿继续说：“我看剩下的路我们最好走着去；不然，恐怕会在不合适的当口惊动洛克。”
 
 ===Original===
 Pendleton jumped down, and without another word to Dr. Mercer, they set off toward the slate-roofed house by the roadside. However, after they had gone about fifty yards, Pendleton turned and looked back. He saw the small horse jogging away, while behind it, helplessly fat and hopelessly befogged, sat Dr. Mercer, swaying dispiritedly from side to side.
@@ -9394,11 +9428,11 @@ As Ashton-Kirk and Pendleton advanced upon the house, they bore in mind the poss
 
 阿什顿·柯克和彭德尔顿朝那房子逼近时，心里记着洛克可能正警戒着四周，所以他们尽可能不让身子露出来。
 
-"依我看，挺奇怪的，他明知自己在休姆（Hume）凶杀案里扮演的角色如今必然已经败露，却还守在这儿，"彭德尔顿说，"我倒满以为他会想法子逃走呢。"
+“依我看，挺奇怪的，他明知自己在休姆（Hume）凶杀案里扮演的角色如今必然已经败露，却还守在这儿，”彭德尔顿说，“我倒满以为他会想法子逃走呢。”
 
-"那也许还在后头，"侦探冷峻地说，"这类事情的结局，向来难以逆料。我见过亡命之徒像羔羊一样束手就擒；也见过另一路人，抓他们能让一队警察足足忙上一整天。"
+“那也许还在后头，”侦探冷峻地说，“这类事情的结局，向来难以逆料。我见过亡命之徒像羔羊一样束手就擒；也见过另一路人，抓他们能让一队警察足足忙上一整天。”
 
-"您认为洛克有可能是后面这种人？"
+“你认为洛克有可能是后面这种人？”
 
 ===Original===
 "There is no knowing. But I am inclined to believe that he is."
@@ -9412,7 +9446,7 @@ It was now past ten o'clock and the sun was shining brightly; a little patch of 
 "We had better not use the gate," suggested the investigator. "There might be an attachment of some sort that will give him warning."
 
 ===Chinese===
-"难说。不过我倾向于认为他是。"
+“难说。不过我倾向于认为他是。”
 
 彭德尔顿摇了摇头。这个衣冠楚楚的小个子，带着那双窥探似的近视眼睛，一旦被逼进死角，竟还能拿出什么坚决的行动逃脱警方，这似乎不可思议。然而，彭德尔顿有充分的理由敬重阿什顿·柯克的判断；所以，当后者认为必须小心逼近时，他便依计而行。
 
@@ -9420,7 +9454,7 @@ It was now past ten o'clock and the sun was shining brightly; a little patch of 
 
 这时已过十点钟，阳光明媚；房子与树林之间有一小片园子，种满了早开的花木；工场四周，全是他们前次来访时就留意到的那片高树。
 
-"我们最好别走大门，"侦探提议，"那儿也许装着什么机关，会给他报警。"
+“我们最好别走大门，”侦探提议，“那儿也许装着什么机关，会给他报警。”
 
 ===Original===
 So under cover of the trees they scaled the fence; then they carefully made their way toward the shop. The windows and door of this were closed, nothing was stirring. Near the door was scattered some rubbish and loose paper. The place had an utterly deserted look.
@@ -9436,9 +9470,9 @@ The building was in one great room. It had some windows at the side, but the gre
 ===Chinese===
 于是，他们借着树木的掩护翻过栅栏，然后小心翼翼地朝工场摸过去。工场的门窗都关着，毫无动静。门边散落着一些垃圾和散页的纸。这地方透着一股彻底荒废的气息。
 
-"你觉得他在里面吗？"彭德尔顿问。
+“你觉得他在里面吗？”彭德尔顿问。
 
-"过几分钟就知道了，"对方答道，"在这儿等着。"
+“过几分钟就知道了，”对方答道，“在这儿等着。”
 
 彭德尔顿满以为阿什顿·柯克会继续小心翼翼地逼近。可让他吃惊的是，侦探沉着而笃定地从一棵树后走出来，径直朝那座外屋走去；到了门口，他推开门，从容地跨了进去。
 
@@ -9462,7 +9496,7 @@ This he held up so that the investigator might read it. Ashton-Kirk nodded. Agai
 
 接着，他在一张蓝图的背面用粗大的笔迹潦草地写了起来。
 
-"我在等一位客人，心想兴许就是你。"
+“我在等一位客人，心想兴许就是你。”
 
 他把这张纸举起来，好让侦探读。阿什顿·柯克点了点头。又一张图纸的背面派上了用场，这一回换作侦探来读。
 
@@ -9478,15 +9512,15 @@ Ashton-Kirk acknowledged this with a grave nod. The pencil was instantly at work
 "As I have said, I expected a visitor; but I will now add that I did not expect to be here to receive him."
 
 ===Chinese===
-"所发生的事极为不幸。此事我毫无干系，不过，当然啦，我也不指望有谁会信我。"
+“所发生的事极为不幸。此事我毫无干系，不过，当然啦，我也不指望有谁会信我。”
 
 这时，阿什顿·柯克从口袋里掏出笔记本正要写，对方做了个手势止住了他。然后那人又写了起来；写得仔细而用力，好让对方隔着这段距离读起来毫不费力。
 
-"请恕我直言！您犯不着费这个神。再者——务请不要以为我失礼——此事您有何高见，我毫无兴趣。"
+“请恕我直言！您犯不着费这个神。再者——务请不要以为我失礼——此事您有何高见，我毫无兴趣。”
 
 阿什顿·柯克郑重地点头，权作领受。铅笔随即又动了起来。
 
-"我已经说过，我在等一位客人；不过我现在还要补一句，我没打算待在这儿迎他。"
+“我已经说过，我在等一位客人；不过我现在还要补一句，我没打算待在这儿迎他。”
 
 ===Original===
 Ashton-Kirk looked swiftly into Locke's face as he read this; the expression was unmistakable, and the investigator leaped to his feet. But the mute uttered a strange parrot-like cry—evidently the same that Edyth heard that night in Christie Place—and Ashton-Kirk saw his hand go swiftly to a button at one side of the workbench. Instantly the investigator paused; once more a gesture bade him be seated.
@@ -9504,11 +9538,11 @@ Ashton-Kirk, when he had finished reading, nodded quietly. Again the mute began 
 
 他缓缓从命；洛克再度在那硬挺的厚纸上写下一行行粗大的字。这一回的讯息写道：
 
-"你是个聪明人。你进来之前，我已把一切安排停当，正坐下来给它收尾。我手边这枚电钮，从前启动的是一套电气装置；如今它连着相当数量的炸药——我自己的发明，威力骇人。信我一句，只消一按，这座房子里的一切都会四分五裂。"
+“你是个聪明人。你进来之前，我已把一切安排停当，正坐下来给它收尾。我手边这枚电钮，从前启动的是一套电气装置；如今它连着相当数量的炸药——我自己的发明，威力骇人。信我一句，只消一按，这座房子里的一切都会四分五裂。”
 
 阿什顿·柯克读完，平静地点了点头。聋哑人又写了起来。
 
-"我对你并无恶意，"字句写道，"给你两分钟离开此地，安然脱身。"
+“我对你并无恶意，”字句写道，“给你两分钟离开此地，安然脱身。”
 
 ===Original===
 When he saw that this had been read, Locke threw down the paper and took out his watch. Then he pointed toward the door and sat waiting.
@@ -9528,9 +9562,9 @@ Pendleton, patiently watching among the trees, saw him emerge and at once moved 
 
 彭德尔顿在树间耐心守望，一见他出来，立刻迎上前去；让他大为惊讶的是，侦探一把抓住他的胳膊，撒腿就跑。
 
-"这回又出什么鬼事了？"两人出了大门、沿路狂奔时，彭德尔顿问道。
+“这回又出什么鬼事了？”两人出了大门、沿路狂奔时，彭德尔顿问道。
 
-"再过几分钟你就知道了。"阿什顿·柯克冷冷地答道。
+“再过几分钟你就知道了。”阿什顿·柯克冷冷地答道。
 
 ===Original===
 He permitted no pause until they reached the car, the engine of which had not been stopped.
@@ -9546,13 +9580,13 @@ The evening papers were glaring with the news from Cordova by the time the two f
 ===Chinese===
 他不容他们有半点停步，直到跑到汽车跟前——引擎一直没有熄火。
 
-"快上车，逃命要紧！"他一边跳上车一边下令。
+“快上车，逃命要紧！”他一边跳上车一边下令。
 
 彭德尔顿和伯吉斯立刻跟上。汽车刚往前一冲，一声可怕的崩裂巨震就撼得他们摇晃起来。在他们疾驰而去时，聋哑人那座工场的残骸碎瓦正从四面八方纷纷坠落。
 
 两位朋友重新单独坐在阿什顿·柯克的书房里时，晚报上已经触目地登满了来自科尔多瓦的新闻。彭德尔顿像是在沉思。
 
-"我说，"他终于开口，"凶案那晚留在休姆家里的，究竟是莫里斯还是斯帕托拉（Spatola）？"
+“我说，”他终于开口，“凶案那晚留在休姆家里的，究竟是莫里斯还是斯帕托拉（Spatola）？”
 
 ===Original===
 "I spoke to Spatola about that," answered Ashton-Kirk. "He said it was Morris who left first and whom Hume pursued by jeers through the open window. Morris had, according to his resolve, called at the place to demand the plans; but Hume was mad with liquor and was even worse in his manner than usual. Unable to bear it, Morris had rushed out. Spatola later made his way out by way of the scuttle and across the roof, as he frequently did.
@@ -9564,13 +9598,13 @@ The evening papers were glaring with the news from Cordova by the time the two f
 "Some time passed, and while they were still talking they heard a step upon the stairs leading to the attic. As no one lived there but himself, Spatola looked and in the semidarkness saw two men descending. He called and asked who they were, and Sagon's voice replied that it was he and a friend. They had gone up to have a talk and smoke a cigar with him; but seeing that he was not in, they had come down at once. And now, as he was apparently engaged, they would not trouble him, and with that they disappeared within Sagon's room."
 
 ===Chinese===
-"这件事我问过斯帕托拉，"阿什顿·柯克答道，"他说，先走的是莫里斯，休姆隔着敞开的窗子用奚落追骂的就是他。莫里斯本着自己的决心，登门去索要图纸；可休姆醉得发了狂，做派比平日还要恶劣。莫里斯忍受不住，夺门而出。斯帕托拉后来照他惯常的路数，从天窗钻出去，翻过屋顶走了。
+“这件事我问过斯帕托拉，”阿什顿·柯克答道，“他说，先走的是莫里斯，休姆隔着敞开的窗子用奚落追骂的就是他。莫里斯本着自己的决心，登门去索要图纸；可休姆醉得发了狂，做派比平日还要恶劣。莫里斯忍受不住，夺门而出。斯帕托拉后来照他惯常的路数，从天窗钻出去，翻过屋顶走了。
 
-"那天晚上，斯帕托拉外套底下揣的，是一张罗马一所音乐学院（musical conservatory）颁给他的文凭。文凭装着框子，所以占了好大一块地方。那天下午，休姆一口咬定斯帕托拉从没在那所音乐学院念过书；这个意大利人怒不可遏——虽也明知这么做是犯傻——便把文凭带在身上作凭据。
+“那天晚上，斯帕托拉外套底下揣的，是一张罗马一所音乐学院（musical conservatory）颁给他的文凭。文凭装着框子，所以占了好大一块地方。那天下午，休姆一口咬定斯帕托拉从没在那所音乐学院念过书；这个意大利人怒不可遏——虽也明知这么做是犯傻——便把文凭带在身上作凭据。
 
-"莫里斯化名克劳福德（Crawford），住在斯帕托拉楼下的一个房间里；乐师一从天窗钻进来，他就下楼，径直去了朋友的房间，安慰他，给他打气。
+“莫里斯化名克劳福德（Crawford），住在斯帕托拉楼下的一个房间里；乐师一从天窗钻进来，他就下楼，径直去了朋友的房间，安慰他，给他打气。
 
-"过了一阵，两人正谈着，忽听得通往阁楼的楼梯上有脚步声。那层楼上除他自己外没有别人住，斯帕托拉便抬头去看，在半明半暗里瞧见两个人正往下走。他喊了一声，问是谁，萨贡的声音应道，是他和一位朋友。他们本来上去想同他聊聊，抽支雪茄；可见他不在，就马上下来了。这会儿见他显然有事，不便打扰，说完这话，两人便闪进了萨贡的房间。"
+“过了一阵，两人正谈着，忽听得通往阁楼的楼梯上有脚步声。那层楼上除他自己外没有别人住，斯帕托拉便抬头去看，在半明半暗里瞧见两个人正往下走。他喊了一声，问是谁，萨贡的声音应道，是他和一位朋友。他们本来上去想同他聊聊，抽支雪茄；可见他不在，就马上下来了。这会儿见他显然有事，不便打扰，说完这话，两人便闪进了萨贡的房间。”
 
 ===Original===
 "Then," said Pendleton, "they had gone up through the attic, across the roofs, committed the deed, and returned while Spatola was with Morris?"
@@ -9584,15 +9618,15 @@ The evening papers were glaring with the news from Cordova by the time the two f
 "But here's a thing I've not been able to puzzle out. According to your notion—and you may have proved it since, for all I know—Locke was not in the showroom during or after the murder. And yet it should have been he who dropped the little particle from the railroad ticket upon the desk."
 
 ===Chinese===
-"这么看来，"彭德尔顿说，"他们是打阁楼上去的，越过屋顶，下了手，又趁斯帕托拉同莫里斯在一起的当口折了回来？"
+“这么看来，”彭德尔顿说，“他们是打阁楼上去的，越过屋顶，下了手，又趁斯帕托拉同莫里斯在一起的当口折了回来？”
 
-"看来是如此。"
+“看来是如此。”
 
-"可要是他们回来时走到阁楼，正撞上斯帕托拉在那儿呢？"
+“可要是他们回来时走到阁楼，正撞上斯帕托拉在那儿呢？”
 
-"这一切萨贡都算计得精到家了。每星期有一个晚上，斯帕托拉要到两位同胞的住处去合奏；钢琴、竖琴加小提琴，把他们胸中的和声尽情倾泻出来。那一晚正是三人组的固定之夜，萨贡心里有数。可斯帕托拉在盛怒之下，又急于向休姆证明自己的身份，把这茬给忘了。他下到莫里斯房间的时候，那两个罪犯只当他照例访友去了。萨贡说，那个意大利人在楼梯上同他们打了个照面，他差点儿就沉不住气了。"
+“这一切萨贡都算计得精到家了。每星期有一个晚上，斯帕托拉要到两位同胞的住处去合奏；钢琴、竖琴加小提琴，把他们胸中的和声尽情倾泻出来。那一晚正是三人组的固定之夜，萨贡心里有数。可斯帕托拉在盛怒之下，又急于向休姆证明自己的身份，把这茬给忘了。他下到莫里斯房间的时候，那两个罪犯只当他照例访友去了。萨贡说，那个意大利人在楼梯上同他们打了个照面，他差点儿就沉不住气了。”
 
-"可有件事我一直想不透。照你的看法——说不定你后来已经证实了，也未可知——凶案发生时和发生后的那阵子，洛克都不在陈列室。可把那张火车票上掉下的一点小碎屑落在书桌上的，按理又该是他。"
+“可有件事我一直想不透。照你的看法——说不定你后来已经证实了，也未可知——凶案发生时和发生后的那阵子，洛克都不在陈列室。可把那张火车票上掉下的一点小碎屑落在书桌上的，按理又该是他。”
 
 ===Original===
 "It would seem that way," admitted Ashton-Kirk, "but the fact is that Sagon visited Locke at the Institute and rode to the city with him that afternoon. The particle may be accounted for in that way."
@@ -9606,13 +9640,13 @@ The evening papers were glaring with the news from Cordova by the time the two f
 Ashton-Kirk drew a flat packet from his pocket. Opening it he showed that it contained nothing but blank paper.
 
 ===Chinese===
-"看上去像是那样，"阿什顿·柯克承认，"可实情是，那天下午萨贡到学院拜访过洛克，还同他一道坐车进了城。那点碎屑，这样也就有了解释。"
+“看上去像是那样，”阿什顿·柯克承认，“可实情是，那天下午萨贡到学院拜访过洛克，还同他一道坐车进了城。那点碎屑，这样也就有了解释。”
 
-"是啊，"对方沉吟道，"是这样。不过还有一件事。要不是莫里斯那副狼狈可怜的样子，这话我本该问他本人的。凶案一过，他为什么立刻藏了起来？"
+“是啊，”对方沉吟道，“是这样。不过还有一件事。要不是莫里斯那副狼狈可怜的样子，这话我本该问他本人的。凶案一过，他为什么立刻藏了起来？”
 
-"凶案当晚他住在克里斯蒂广场自己的寓所；第二天，报纸告诉他，他成了嫌疑犯。他知道，一露面就会被捕；而他一心要赶在凶手带着图纸逃走之前把它夺回来，觉得被捕这事会断送他的一切机会。当然，这一点我不能确定；但我看十有八九是如此。"
+“凶案当晚他住在克里斯蒂广场自己的寓所；第二天，报纸告诉他，他成了嫌疑犯。他知道，一露面就会被捕；而他一心要赶在凶手带着图纸逃走之前把它夺回来，觉得被捕这事会断送他的一切机会。当然，这一点我不能确定；但我看十有八九是如此。”
 
-"说到拿图纸冒险，"彭德尔顿说，"昨天晚上你可真够胆大的，赌注下得不小。嘿，图纸可实实在在攥在萨贡手里呢。"
+“说到拿图纸冒险，”彭德尔顿说，“昨天晚上你可真够胆大的，赌注下得不小。嘿，图纸可实实在在攥在萨贡手里呢。”
 
 阿什顿·柯克从口袋里摸出一个扁扁的小包。打开来，里面装的不过是几张白纸。
 
@@ -9628,15 +9662,15 @@ Here Pendleton dropped the completed cigarette and listened.
 "You may consider yourself very fortunate to escape with a slight headache," said Ashton-Kirk. Then there was a pause, and he said, apparently in answer to a question: "Oh, yes, he's with me now. Will you speak with him?"
 
 ===Chinese===
-"这就是萨贡从画像后面找到的东西，"他微笑着说，"真正的图纸，我两天前就已经小心翼翼地取走了。稍等——是电话。"
+“这就是萨贡从画像后面找到的东西，”他微笑着说，“真正的图纸，我两天前就已经小心翼翼地取走了。稍等——是电话。”
 
 彭德尔顿坐着卷烟，满腹狐疑；阿什顿·柯克取下了听筒。
 
-"喂？"他说。转眼之间，他的神情变了。"哦，是你呀？怎么样，经历了那场惊险，感觉还好吧？"
+“喂？”他说。转眼之间，他的神情变了。“哦，是你呀？怎么样，经历了那场惊险，感觉还好吧？”
 
 这工夫，彭德尔顿撂下卷好的香烟，侧耳听起来。
 
-"只落得一场轻微的头痛就逃了出来，你可以算是万幸了，"阿什顿·柯克说。接着是一阵停顿，然后，像是在回答什么问话似的，他说道："哦，是的，他这会儿正同我在一起。你要同他讲话吗？"
+“只落得一场轻微的头痛就逃了出来，你可以算是万幸了，”阿什顿·柯克说。接着是一阵停顿，然后，像是在回答什么问话似的，他说道：“哦，是的，他这会儿正同我在一起。你要同他讲话吗？”
 
 ===Original===
 Pendleton arose and took a step toward the stand. But he halted as if shot when his friend continued in the transmitter:
@@ -9656,15 +9690,15 @@ Then the door slapped behind him, and Ashton-Kirk heard him bounding down the st
 ===Chinese===
 彭德尔顿起身，朝电话机迈出一步。可朋友对着话筒继续说下去时，他却像挨了一枪似的猛地站住了：
 
-"不？"停顿。"哦，那好。再见。"
+“不？”停顿。“哦，那好。再见。”
 
 阿什顿·柯克挂上听筒，转向他的朋友。
 
-"这么说，"彭德尔顿用一种怪怪的声调说，"她不愿同我讲话。"
+“这么说，”彭德尔顿用一种怪怪的声调说，“她不愿同我讲话。”
 
-"在电话里——不愿。可她要你到她那儿去——立刻。她想听听这桩案子我们办得有多高明——这是她的说法——而且她要听——听你亲口讲。"阿什顿·柯克看了看表。"现在是十点四十五分。你抓紧些，十一点前能赶到。"
+“在电话里——不愿。可她要你到她那儿去——立刻。她想听听这桩案子我们办得有多高明——这是她的说法——而且她要听——听你亲口讲。”阿什顿·柯克看了看表。“现在是十点四十五分。你抓紧些，十一点前能赶到。”
 
-"那点路要走十五分钟也配叫抓紧？"年轻人满面红光，一边说一边朝门口走去。"我要是不能把工夫省下一半赶到，就自认是个大笨蛋。"
+“那点路要走十五分钟也配叫抓紧？”年轻人满面红光，一边说一边朝门口走去。“我要是不能把工夫省下一半赶到，就自认是个大笨蛋。”
 
 随后，门在他身后啪地合上，阿什顿·柯克听见他一阵风似的奔下楼去。
 

@@ -1,4 +1,4 @@
-## I Sounds from a Distant “C” / 一、来自远方「C」的声音
+## I Sounds from a Distant “C” / 第一章 来自远方「C」的声音
 
 ===Original===
 > –··· – –  ·–·· –·–2
@@ -34,7 +34,8 @@ A little, out-of-the-way, country office, some fifty miles down the line, was �
 For who but an operator very green in the profession would stay *there*?
 
 ===Chinese===
-这同四个神秘字母，翻译过来意思 是：她此刻独自坐镇主持的那座电报局，其名号——用行话说，呼号（call）——是「B m」；而电线路上另一座呼号为「X n」的报局，正在找「B m」。
+
+这同四个神秘字母，翻译过来意思是：她此刻独自坐镇主持的那座电报局，其名号——用行话说，呼号（call）——是「B m」；而电线路上另一座呼号为「X n」的报局，正在找「B m」。
 
 「X n」是线路下方约五十英里处一座偏僻的小乡村报局；纳蒂应答「呼号」、示意随时可以接收对方发来的任何讯息时，心里自觉对那套机器里「人力部分」的能耐，多少存着几分轻视。
 
@@ -108,11 +109,12 @@ With a determined endeavor not to “break,” Nattie replied only with a frown.
 With despair in her heart, once more Nattie interrupted “X n,” took the impatient gentleman’s message, studied out its illegible characters, and changed a bill, the owner of the nose looking on attentively meanwhile; this done, she bade the really much-abused “X n” to proceed, or in telegraphic terms, to “G. A.—the.”
 
 ===Chinese===
+
 纳蒂横下心来不肯「断线」，只皱了皱眉作答。可命运分明存心不让她在「X n」那里挣得一个好报务员的名声。
 
 「喂，请快点儿处理这个！」一个新的嗓音喊道，一位高个子先生一只手不耐烦地敲着小窗外面的搁板，另一只手递过来一份电报。
 
-纳蒂带着满心绝望，再一次打断「X n」，收下那位不耐烦先生的电报，辨认出那笔潦草的字迹，又兑了一张钞票——鼻子主人全程专注围观；诸事完毕，她吩咐这位实在被折磨惨了的「X n」继续，用電报行话说，就是「G. A.——the」。
+纳蒂带着满心绝望，再一次打断「X n」，收下那位不耐烦先生的电报，辨认出那笔潦草的字迹，又兑了一张钞票——鼻子主人全程专注围观；诸事完毕，她吩咐这位实在被折磨惨了的「X n」继续，用电报行话说，就是「G. A.——the」。
 
 ===Original===
 “G. A.” being the telegraphic abbreviation for “go ahead,” and “the” the last word she had received of the message.
@@ -392,7 +394,8 @@ Biting her lip with secret mortification, but determined to make the best of the
 “I suppose I never shall hear the last of that hearse! But at all events it took the surliness out of you.”
 
 ===Chinese===
-「恰恰相反，是 我 给您添了麻烦。我知道必定如此，否则您绝变不出刚才那样的戏法。试想发报人的心情吧，他若发现等他的是一辆灵车，而不是一匹马！」
+
+「恰恰相反，是我给您添了麻烦。我知道必定如此，否则您绝变不出刚才那样的戏法。试想发报人的心情吧，他若发现等他的是一辆灵车，而不是一匹马！」
 
 纳蒂暗暗咬牙，羞恼攻心，面上却打定主意把事情往好处撑，答道：
 

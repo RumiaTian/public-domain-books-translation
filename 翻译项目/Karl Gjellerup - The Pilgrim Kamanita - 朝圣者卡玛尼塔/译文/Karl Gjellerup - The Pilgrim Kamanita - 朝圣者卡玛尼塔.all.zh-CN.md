@@ -712,7 +712,7 @@ A little behind the eastern wall of Kosambi lies a beautiful sinsapa wood which 
 Next day I started with my ox-wagons, and took care that it should be at the hour when people were on their way to the bazaar or to the law-courts. In doing so, I intentionally chose the most frequented streets, so that my departure could not possibly remain hidden from my enemy Satagira. After but a few hours’ travel, however, I halted in a large village and had my caravan go into night quarters there, to the no small delight of my people. Shortly before sunset, I myself mounted a fresh horse, and, wrapped in the coarse mantle of one of my servants, rode back to Kosambi, over the road we had just come.
 
 ===Chinese===
-第二天，我便带着牛车队启程了，还特意挑了人们正赶往集市、赶往法庭的时辰动身，而且存心拣最熙攘的大街走，好教我的仇敌萨塔吉罗决计瞒不过我的离去。然而才行了几个时辰，我便在一座大村子里停驻下来，叫商队在那里宿夜——我的仆从们自是喜出望外。日落前不久，我独自跨上一匹新换的健马，裹着一名仆人的粗呢斗篷，循着来路，折返憍赏弥。
+第二天，我便带着牛车队启程了，还特意挑了人们正赶往集市、赶往法庭的时辰动身，而且存心拣最熙攘的大街走，好教我的离去决计瞒不过我的仇敌萨塔吉罗。然而才行了几个时辰，我便在一座大村子里停驻下来，叫商队在那里宿夜——我的仆从们自是喜出望外。日落前不久，我独自跨上一匹新换的健马，裹着一名仆人的粗呢斗篷，循着来路，折返憍赏弥。
 
 ===Original===
 Night had fallen, and it was quite dark by the time I reached the sinsapa wood. As I carefully guided my horse between the tree-trunks, I was welcomed by the splendid odour of the blossoms of the night-lotus, which rose to greet me from the ancient Krishna pond. Very soon the crumbling roof of the temple, with its swarming images of the gods, and its jagged and tangled outlines, began to show against the starlit heavens. I was at the appointed place. Scarcely had I swung myself out of the saddle when my friends were at my side. With a cry of rapture, Vasitthi and I rushed into one another’s arms, half beside ourselves with the joy of meeting again, and all my recollections now are of caresses, stammered words of endearment, and assurances of love and fidelity, which absorbed us utterly, till I was rudely startled by the unexpected feeling of a wing that softly fanned my check as it brushed lightly past. This, with the hoot of an owl, and the hateful clang of a cracked bronze bell which immediately followed, had the effect of completely rousing me from my love-trance. Medini had pulled the old prayer-bell, and so scared the owl from the recess in which she dwelt. The good-hearted girl had done it, not so much to summon the saintly woman, as because she saw that formidable person already coming out of the sanctuary, plainly indignant that she should hear voices within the sacred precincts, although no one had either rung or knocked.
@@ -830,7 +830,7 @@ A great outcry brought me abruptly back to rude reality. As though a wicked magi
 At that time, unfortunately, the jargon of the robbers had not been added to my many accomplishments﻿—from which one may see how little human beings can discern what acquirements are likely to be of most service to them. How more than glad I should have been to be able to comprehend the gist of their loud talk, for I could not doubt that it concerned me and my fate! Their faces and gestures showed me so much, with gruesome plainness; and veritable tongues of flame, which from time to time flashed over to me from beneath the thick, bushy brows of the robber captain, brought home with much bitterness the loss of my amulet against the evil eye, which I could now see gleaming on the shaggy breast of the monster himself. My feeling was not at fault, for, as I later learned, I had cut down a pet of Angulimala’s﻿—one who was, moreover, the best swordsman in the whole band﻿—before his very eyes, and the captain had only refrained from killing me on the spot, for the reason that he wanted to still his thirst for vengeance, by seeing me slowly tortured to death. But the others were not inclined to see a rich prize, which belonged of right to the whole band, uselessly squandered in any such way. A bald-headed, smooth-shaven robber, who looked as though he might be a priest, struck me as the man who chiefly differed from Angulimala, and the only one who understood how to curb the savage. He was also the only one whose face during the drinking retained its paleness. After a long dispute, in the course of which Angulimala sprang up a couple of times and reached for his sword, victory fell﻿—fortunately for me﻿—to the professional aspect of the case.
 
 ===Chinese===
-一声震天的大呼小叫，猛地把我拽回到粗暴的现实中来。仿佛有个邪恶的魔法师，容许他们从土里凭空长出来一般，持械的汉子在我们四周蜂拥而出，邻近的树丛还在不断给他们增添人手。他们已经扑到车旁——我早已下令把车马围着大树排成一圈——同我的人交起手来；我这些伙计惯于操弄兵器，都奋勇自卫。我旋即便杀入了战团。好几名强盗倒在我的剑下。蓦地，我看见面前立着一个高大的络腮胡汉子，面目狰狞可怖，上身赤裸，颈间挂着三行人的手指。电光一闪间，我登时省悟：「这就是鸯掘魔罗（Angulimala），那个凶残嗜血的强盗——村庄经他一过，只留下烧焦的屋梁；城镇遭他一劫，尽成冒着烟的废墟；广袤的田土，化作荒凉的废地；他害死无辜的人，把他们的手指挂在自己颈上。」我只道自己最后的时辰到了。事实也真是如此：那魔王抬手一击，便打飞了我手中的剑——这一手功夫，我原不会相信任何血肉之躯能有。不多时，我便被撂倒在地，手脚都戴上了镣铐。我周围的人全遭杀戮，只留得一个——我父亲的一名老仆——他寡不敌众，也同我一样，不曾带伤便被活捉了。强盗们三五成群，围坐在我们四周巨树的荫盖底下，恣意行乐，畅快到了心满意足。那条坠着虎眼石的水晶珠链——就是我早已对你说起过、在与萨塔吉罗那场争斗中绷断过的——我的好母亲临别时当护身符挂在我颈上的那条——被鸯掘魔罗那双凶杀的手从我身上扯了去。然而更使我痛心的，是无忧花的失落；自台上那一夜起，我一直把它贴心口带着。我记得，就在不远处，践踏过的草地上，我仿佛还望得见它——一点小小的红焰——恰在那班最年轻的强盗奔来奔去的地方；他们给狂欢的众盗送上匆匆宰杀、烤炙的牛肉，还淌着汁水，另有一件更合那群畜生的狂渴脾胃的东西——盛满烈酒的葫芦。每当我眼见我那可怜的无忧花在他们的脏脚底下隐没，隔一会儿才又露出来，光焰比先前更黯淡，到后来终于再也望不见，我便觉得，他们践踏的好像就是我的心。我暗自寻思，此刻瓦西提会不会正立在那株无忧树下，向它恳求着消息。倘若真如此，那树说不出我如今身在何方，倒是一件好事；因为她若是见我身处这般境地，她那柔弱的魂灵必会就此断送。不出十几步远的地方，威风凛凛的鸯掘魔罗本人，正同几个心腹酒友开怀畅饮。酒瓶飞快地轮转，强盗们的脸——唯独有一个是例外，这人我后面还要讲到——越喝越红；他们高声谈笑，喧腾亢奋，不时还公然争吵起来。
+一声震天的大呼小叫，猛地把我拽回到粗暴的现实中来。仿佛有个邪恶的魔法师，容许他们从土里凭空长出来一般，持械的汉子在我们四周蜂拥而出，邻近的树丛还在不断给他们增添人手。他们已经扑到车旁——我早已下令把车马围着大树排成一圈——同我的人交起手来；我这些伙计惯于操弄兵器，都奋勇自卫。我旋即便杀入了战团。好几名强盗倒在我的剑下。蓦地，我看见面前立着一个高大的络腮胡汉子，面目狰狞可怖，上身赤裸，颈间挂着三行人的拇指。电光一闪间，我登时省悟：「这就是鸯掘魔罗（Angulimala），那个凶残嗜血的强盗——村庄经他一过，只留下烧焦的屋梁；城镇遭他一劫，尽成冒着烟的废墟；广袤的田土，化作荒凉的废地；他害死无辜的人，把他们的拇指挂在自己颈上。」我只道自己最后的时辰到了。事实也真是如此：那魔王抬手一击，便打飞了我手中的剑——这一手功夫，我原不会相信任何血肉之躯能有。不多时，我便被撂倒在地，手脚都戴上了镣铐。我周围的人全遭杀戮，只留得一个——我父亲的一名老仆——他寡不敌众，也同我一样，不曾带伤便被活捉了。强盗们三五成群，围坐在我们四周巨树的荫盖底下，恣意行乐，畅快到了心满意足。那条坠着虎眼石的水晶珠链——就是我早已对你说起过、在与萨塔吉罗那场争斗中绷断过的——我的好母亲临别时当护身符挂在我颈上的那条——被鸯掘魔罗那双凶杀的手从我身上扯了去。然而更使我痛心的，是无忧花的失落；自台上那一夜起，我一直把它贴心口带着。我记得，就在不远处，践踏过的草地上，我仿佛还望得见它——一点小小的红焰——恰在那班最年轻的强盗奔来奔去的地方；他们给狂欢的众盗送上匆匆宰杀、烤炙的牛肉，还淌着汁水，另有一件更合那群畜生的狂渴脾胃的东西——盛满烈酒的葫芦。每当我眼见我那可怜的无忧花在他们的脏脚底下隐没，隔一会儿才又露出来，光焰比先前更黯淡，到后来终于再也望不见，我便觉得，他们践踏的好像就是我的心。我暗自寻思，此刻瓦西提会不会正立在那株无忧树下，向它恳求着消息。倘若真如此，那树说不出我如今身在何方，倒是一件好事；因为她若是见我身处这般境地，她那柔弱的魂灵必会就此断送。不出十几步远的地方，威风凛凛的鸯掘魔罗本人，正同几个心腹酒友开怀畅饮。酒瓶飞快地轮转，强盗们的脸——唯独有一个是例外，这人我后面还要讲到——越喝越红；他们高声谈笑，喧腾亢奋，不时还公然争吵起来。
 
 遗憾的是，那时强盗的黑话还没有列进我的诸多才艺之中——由此可见，人们对于何种才学最合实用，眼力是何等短浅。倘使能听懂他们喧哗谈论的要旨，我真不知要多欢喜才好，因为我毫不怀疑，那谈的正是我，和我的命运！他们的脸色与手势，已把这一点以可怖的明白昭示于我；而一道道真正的火舌，不时从强盗头子浓密丛杂的眉毛底下向我这边射来，更叫我痛切地意识到失去了那避凶眼的护身符——此刻我眼看它正在那魔王毛茸茸的胸膛上闪闪发光。我的直觉并没有错：因为——这是我后来才得知的——我曾当着他的面砍翻了鸯掘魔罗跟前得宠的一个人，何况那人还是全帮最好的剑手；那头子之所以不曾当场取我性命，只因他要亲眼看着我受尽折磨、慢慢死去，好解他复仇之渴。可其余的人却不愿眼看着一份理当归全帮共有的丰厚油水，就这般白白糟蹋掉。有个秃头、面皮剃得精光的强盗，瞧模样像个祭司，依我看正是与鸯掘魔罗最不相同的人，也是唯一懂得如何驾驭这头野兽的人。他还是众人酒酣耳热之际，唯一面容始终保持着苍白的一个。一场长久的争执之后——其间鸯掘魔罗两回跳起身来，伸手去摸剑——胜利终于落在了照行规办事的一边，于我实为万幸。
 
@@ -927,7 +927,7 @@ The worshipful Vajaçravas comments upon this as follows:
 ===Chinese===
 「说理至此；接下来是*圣典*。
 
-「神圣的《吠陀》教导我们：唯一具有真实存在的，唯有至高神格——梵（Brahman）。此言若真，则一切杀戮皆是空虚的幻妄。《吠陀》更以明文道及此意，即在死神阎摩（Yama）向少年纳奇凯塔斯（Naçiketes）讲说此梵的那一节里，其中有言——
+「神圣的《吠陀》教导我们：唯一具有真实存在的，唯有至高神格——梵（Brahman）。此言若真，则一切杀戮皆是空虚的幻妄。《吠陀》更以明文道及此意，即在死神阎摩（Yama）向少年纳奇凯塔斯（Naçiketas）讲说此梵的那一节里，其中有言——
 
 > 「『信己杀人者，
 > 信己被杀者，
@@ -1054,12 +1054,10 @@ These were the very words, as thou must know, of the Highest God himself when, i
 > 领你远去此地的公羊是谁？
 > 看！就是我，以此形现身；
 > 看！就是我，我现身于一切形中。
->
 > 『人若有所畏，无论所畏者何，
 > 看！畏惧属我，令人畏惧者亦是我；
 > 唯伟大之中，自有分际——
 > 我尽食彼等，而彼等不能食我。
->
 > 『谁能识我？谁能唤我以名？
 > 我击尽众仇敌，无人曾击我。』」
 
@@ -1200,7 +1198,7 @@ It was my Vasitthi.
 
 ===Chinese===
 
-当我在那名假充侍女的少女身上认出——梅迪尼时，一阵冰冷的恐惧几乎使我周身瘫软。不等这骤然惊醒的预感在我心里来得及变得清晰，萨塔吉罗的新娘已经抬起了头。
+当我在那名我原以为是侍女的少女身上认出——梅迪尼时，一阵冰冷的恐惧几乎使我周身瘫软。不等这骤然惊醒的预感在我心里来得及变得清晰，萨塔吉罗的新娘已经抬起了头。
 
 那是我的瓦西提。
 
@@ -1639,7 +1637,7 @@ In the middle of the house I took my station to the left of my wife, on a red bu
 We were finally obliged, as I have indicated, to do without this crown of the whole function, and to content ourselves with the hastily procured son of a mother who had borne only sons. But my father was in such a state of excitement at the failure of this precaution, on which he had built his highest hopes, that I feared a fit of apoplexy would suddenly put an end to his precious life. True, he would, under no circumstances, have committed the indiscretion of dying at that moment, in order not to interrupt the ceremonies in the worst of all possible ways. But this comforting reflection did not occur to me at the time. Martyred by the most horrible fears, I was obliged, in order that no interval might ensue, to pass the time of waiting for the substitute in reciting appropriate sentences, without a pause.
 
 ===Chinese===
-屋宅正中，我在妻子左侧的位子上落了座，身下是一张红色公牛皮——牛皮颈端朝东，有毛的一面朝上。原来我父亲经多方寻访、费了无数周折，觅得一位男童中的异数：他只有兄弟，没有姐妹——连夭折的姐妹也没有；而且他父亲当年也是这般光景，只生过兄弟。更有甚者，据说他祖父的情形也确实如此；而这三代陈述的每一桩，都有合法的见证可以稽考。这个小男孩要被安放到我新娘的膝上。她身旁已经摆好盛着沼泽莲花的铜盘，她要把莲花放进孩子合拢的双手里；万事俱备，忽然——那可怜的小家伙竟四处寻不见了！直到事后（那时已经太迟），才有个男仆发现：这孩子只当两火之间的祭床太诱人，在柔软的草里打起滚来，滚得几乎整个人埋进了草里。于是祭床自然只得重新铺过，还为此新割了吉祥草（kuça）——这本身又颠倒了事物的正当秩序，因为这草本该在日出之时分割取。
+屋宅正中，我在妻子左侧的位子上落了座，身下是一张红色公牛皮——牛皮颈端朝东，有毛的一面朝上。原来我父亲经多方寻访、费了无数周折，觅得一位男童中的异数：他只有兄弟，没有姐妹——连夭折的姐妹也没有；而且他父亲当年也是这般光景，只生过兄弟。更有甚者，据说他祖父的情形也确实如此；而这三代陈述的每一桩，都有合法的见证可以稽考。这个小男孩要被安放到我新娘的膝上。她身旁已经摆好盛着沼泽莲花的铜盘，她要把莲花放进孩子合拢的双手里；万事俱备，忽然——那可怜的小家伙竟四处寻不见了！直到事后（那时已经太迟），才有个男仆发现：这孩子只当两火之间的祭床太诱人，在柔软的草里打起滚来，滚得几乎整个人埋进了草里。于是祭床自然只得重新铺过，还为此新割了吉祥草（kuça）——这本身又颠倒了事物的正当秩序，因为这草本该在日出之时割取。
 
 正如我方才所说，我们末了只得省去这全场仪典的冠冕，满足于仓促寻来的另一个男孩——他母亲只生养过儿子。可是，这项父亲寄予最高期望的防备竟告落空，他激动到那般田地，我真怕一阵中风会骤然结果了他宝贵的性命。诚然，无论如何，他决计不会在当时犯下撒手死去这样失礼的事，免得用天下最糟的法子打断仪节。只是这个宽慰的念头，我当时并没有想起。我被最可怕的恐惧折磨着，为了不让仪程出现一刻空档，只得把等候替补男童的时间，全部用来不间断地诵读相应的祷句。
 
@@ -1845,7 +1843,7 @@ Meantime the work went on, and I was on the point of making a stirring speech to
 The first dragged her two little daughters, the second my little son, with her. No sooner had they reached me than they pointed each at the other, and shrieked simultaneously﻿—
 
 ===Chinese===
-其间诸事照常进行，我正要对武装起来的仆役们发表一通激励人心的讲话——这是商队旅途上遇到危险时我的老规矩，回回都收极佳效——忽见我的两位夫人不约而同、仿佛事先商定了一般，从两扇不同的门里冲进院子，满面惊惶，尖声喊叫，引得人人侧目，我那篇话还没怎么起头，就不得不半途打住了。
+其间诸事照常进行，我正要对武装起来的仆役们发表一通激励人心的讲话——这是商队旅途上遇到危险时我的老规矩，回回都收极佳之效——忽见我的两位夫人不约而同、仿佛事先商定了一般，从两扇不同的门里冲进院子，满面惊惶，尖声喊叫，引得人人侧目，我那篇话还没怎么起头，就不得不半途打住了。
 
 头一位拖着她两个小女儿，第二位拖着我的小儿子。她们一到我面前，便各自指着对方，齐声尖嚷道——
 
@@ -1881,7 +1879,7 @@ Several resolute fellows from the town, attracted almost more by the prospect of
 
 与此同时，我全然忽略了这番话在我仆役们身上可能生的效力。而这效力，我不久便发现，实在糟得很。因为当他们听说，正是那个可怕的、久已被人当作死人的鸯掘魔罗，把我宅子的底细侦察了去、夜里必定来攻，先是这一个、后是那一个，悄悄地溜了，到后来竟成打成打地撂下兵器，声言这样的魔头他们概不沾边——谁也不能开口强求他们这号事。那些在城里招募来的人里，头一批恰好在这时赶到，一听事情的原委，也说他们应承的可不是这一号买卖，便告退了。只有我自家的仆役约莫二十来名，为首的是我宅里那位勇敢的管家，声言决不离我而去，甘愿为守卫这处宅院流尽最后一滴血；因为他们都看得出来，我已拿定主意，决不牺牲这份系着我全部心血的华美产业，必要时不惜与它同归于尽。
 
-城里又有几条亡命的好汉来投——他们与其说是为赏金、不如说是为一场恶战的前景所吸引；这些人非但不惧鸯掘魔罗的名头，反倒把自家说动了自家，笃信只要好好打上一场、再当俘虏被擒，便可入伙——几条这等亡命之徒投到我们这边来，于是我手头终于有了约莫四十名装备精良、勇悍敢战的汉子。
+城里又有几条亡命的好汉来投——他们与其说是为赏金、不如说是为一场恶战的前景所吸引；这些人非但不惧鸯掘魔罗的名头，反倒自己说服了自己，笃信只要好好打上一场、再当俘虏被擒，便可入伙——几条这等亡命之徒投到我们这边来，于是我手头终于有了约莫四十名装备精良、勇悍敢战的汉子。
 
 ---
 
@@ -2070,11 +2068,11 @@ Upon which, the house-steward approached me.
 “Even so, Kolita, I go abroad, and of that very matter I desired to speak with thee. For I go the way now, that men call the way of the noblest birds of passage. From this way, however, Kolita, there is, for one who perseveres in it, no return﻿—no return to this world after death, how much less to this house during life. But the house I give into thy care, for thou hast been faithful unto death. Administer house and fortune until my son attains to manhood. Give my love to my father and my wives, and﻿—farewell!”
 
 ===Chinese===
-「鸯掘魔罗和他的强盗们这会儿是不会再来了，大师，是么？」
+「鸯掘魔罗和他的强盗们这会儿是不会再来了，主人，是么？」
 
 「不会了，柯利塔，他们这会儿不会来了。」
 
-「可是怎么说，大师——您这就出远门了？」
+「可是怎么说，主人——您这就出远门了？」
 
 「正是，柯利塔，我要出远门了，而且我正要就这件事同你交代几句。因为我如今走的这条路，就是人们所说的最高贵的候鸟所走的那条路。不过柯利塔，这条路，凡在上面坚持走到头的人，是没有回程的——死后尚且不回这个世界，何况生前，更别提回这座宅子了。但这宅子，我交托给你照管，因为你忠心至死。请你掌管着这份家宅家产，直到我儿子长大成人。替我把爱带给我的父亲和我的妻子们，还有——别了！」
 
@@ -2531,7 +2529,7 @@ It happens seldom that the perfect smile. But at this question a smile did play 
 “No, brother, I cannot say I have.”
 
 ===Chinese===
-这时，大师把这个譬喻讲究完毕，便住口不再作声了。卡玛尼塔坐在那里，被驳得哑口无言，心绪大乱，身子伛偻，头垂胸前，满面涨红，一言不发，苦楚的汗珠从额上滴落，又顺着腋下涔涔淌下。因为他岂不分明觉得，自己被这位可敬的师尊比作了一个蠢孩子，而且是与蠢孩子等量齐观了么？他使尽气力也寻不出一句答话来，几乎要落下泪来。
+这时，大师把这个譬喻讲述完毕，便住口不再作声了。卡玛尼塔坐在那里，被驳得哑口无言，心绪大乱，身子伛偻，头垂胸前，满面涨红，一言不发，苦楚的汗珠从额上滴落，又顺着腋下涔涔淌下。因为他岂不分明觉得，自己被这位可敬的师尊比作了一个蠢孩子，而且是与蠢孩子等量齐观了么？他使尽气力也寻不出一句答话来，几乎要落下泪来。
 
 末了，等到能把声音拿稳了，他才低声问道：「尊者，这些话，您都是从大师口中、从圆满的佛陀本人口中听来的么？」
 
@@ -3998,7 +3996,7 @@ Satagira’s palace lay close to the same ravine from which thou hast so often c
 
 萨塔吉罗一旦达到了他为自己立下的目标——占有我，让我做他的妻子——他的爱情便迅速冷却；而由于在我这一边得不到丝毫回应，冷却得愈发快了。我答应过要做他忠实的妻子，他也深知我会信守诺言。但更多的，便不在我的能力之内了——纵然我愿意，也无可如何。
 
-由于我给他生的只是一个女儿，而且两岁上便夭折了，他便再娶了一房，对此谁也不以为怪——我本人自然是头一个不怪的。那第二位妻子给他生下了称心如意的儿子。于是她便得了家中的首位，并且有本事把这份我甘愿让出的爱，乖巧地一点点笼络到自己身上。除此之外，商务也日益占据我丈夫的心神，因为父亲死后，他继任父亲做了国务大臣。
+由于我给他生的只是一个女儿，而且两岁上便夭折了，他便再娶了一房，对此谁也不以为怪——我本人自然是头一个不怪的。那第二位妻子给他生下了称心如意的儿子。于是她便得了家中的首位，并且有本事把这份我甘愿让出的爱，乖巧地一点点笼络到自己身上。除此之外，公务也日益占据我丈夫的心神，因为他父亲去世后，他继任了国务大臣之职。
 
 就这样，好几年悄然流逝，我大半被撇下独自过活，而这正合我的心愿。我沉溺于自己的哀伤，只与回忆交谈，怀着在这上界幸福重逢的希望活着——这希望，也终究不曾落空。
 
@@ -4216,7 +4214,7 @@ I saw the rising sun gild the towers and cupolas of Kosambi as I had seen this r
 ===Chinese===
 
 那么，这是真的么——我竟愿与一个强盗、一个身负千百条人命的凶手结伙，好把那个曾经牵着我绕婚礼圣火走过的男人除掉？
-然而，丈夫究竟何时动身，我那时还毫无所知。倘若他把这些瞒得严严实实，我又怎能查明他启程的时刻、查明他打算取道的准确路线？「对一个美貌的女人来说，从丈夫嘴里探出一个秘密，从来不是难事」——强盗的这句话犹在我耳中回响，把这样一种行径的种种卑劣，明明白白地摆在我眼前。要我拿温情去钻进他的信任、然后把他出卖给他的死敌，我永远也下不了这个决心。可恰恰因为这一点我感得如此分明，随之也就清楚了：我所深恶痛绝的，其实只是那奸诈虚伪、逐步套出他秘密的手段。倘若我已经掌握了它——倘若我知道该往何处去，能寻到一块把这一切统统写着在上面的字板——那我必定早把这致命的消息供给鸯掘魔罗了。
+然而，丈夫究竟何时动身，我那时还毫无所知。倘若他把这些瞒得严严实实，我又怎能查明他启程的时刻、查明他打算取道的准确路线？「对一个美貌的女人来说，从丈夫嘴里探出一个秘密，从来不是难事」——强盗的这句话犹在我耳中回响，把这样一种行径的种种卑劣，明明白白地摆在我眼前。要我拿温情去钻进他的信任、然后把他出卖给他的死敌，我永远也下不了这个决心。可恰恰因为这一点我感得如此分明，随之也就清楚了：我所深恶痛绝的，其实只是那奸诈虚伪、逐步套出他秘密的手段。倘若我已经掌握了它——倘若我知道该往何处去，能寻到一块把这一切统统写在上面的字板——那我必定早把这致命的消息供给鸯掘魔罗了。
 这一点在我心里清楚之后，我恐怖得颤抖起来，仿佛我已经是害死萨塔吉罗的罪人。我感谢命运，这消息根本无从到手；因为纵使我打听到了他们几点钟启程，可究竟定了走哪些大路小径，也只有萨塔吉罗本人知道，至多，再添一位心腹。
 我望着冉冉上升的太阳，把憍赏弥的塔楼和穹顶镀成金色——这令人心醉的景象，我在无忧台上不知看过多少回——可是啊！此刻的心情，比起当年同你一起在那里消磨那些有福的夜晚时，已是多么不同！我空前地不幸，疲惫而凄惶，仿佛这一夜之间老去了几十年，就这样回到宫里去了。
 
@@ -4317,6 +4315,8 @@ He showed a tenderness that seemed to have arisen from the grave of a long-forgo
 萨塔吉罗注意到，我在画板上绘图的那只手在颤抖，便问我是不是发热了。我回答说，不过是一夜未眠、有点疲乏罢了。可他却握住我的手，并且不胜忧虑地发觉它又冷又潮；待我要把手抽回、说这不算什么的时候，他仍旧把它握在自己手里，一面叮嘱我凡事谨慎、多多保重。在他的眼神和语声里，我怀着说不出的怨愤、甚至怀着恐怖，认出了几分当年他向我求亲而不得时那种爱慕的温存。我赶紧说，我实在觉得不太舒服，打算立刻上床歇息。
 可萨塔吉罗却跟着我出来，走进画廊；在那里，在我们独处的地方，他开始替自己剖白。他说，诚然，他为了他儿子的母亲，长久冷落了我，可等他回来，情形就会两样；我将不必再独自一人在无忧台上消磨一个个长夜了。
 他流露出一番温存，仿佛是从一座久被遗忘的青春之爱的坟墓里升起来的；那份爱，正如我不能不承认的，甚至还怀着某种执拗的忠贞，始终只为我一人而存在。这固然不能不使我的心对他多少偏向几分，以致有一瞬间，我在自己的打算里动摇了；然而他临别的那几句话——就着甜腻的微笑、带着可憎的狎昵说出来的——却必定要再度摧毁这份倾向，因为它们提醒我的，正是那些被他的怯懦奸计从我身上窃走的权利。
+
+---
 
 ## XXXIII Angulimala / 三十三、鸯掘魔罗
 
@@ -4746,6 +4746,8 @@ Thus, then, I am now come to thee Vasitthi, not the robber Angulimala, but the d
 当日圆满者进入森林，就像骑着驯象的捕象人进了林子；他离开森林，也像捕象人出林那样——身后跟着一头被他的技艺驯服了的野象。
 就这样，瓦西提，如今我来到你面前的，已不是强盗鸯掘魔罗，而是弟子鸯掘魔罗了。瞧，我已把长矛与重棍、木杖与皮鞭一概抛却，誓绝了杀戮与刑虐；在我面前，一切众生都得享平安。
 
+---
+
 ## XXXV A Pure Offering / 三十五、清净供养
 
 ===Original===
@@ -5006,7 +5008,7 @@ The Master now went on to speak of Krishna as the “Sixteen-thousand-one-hundre
 
 听着这段讲述，我怎能不想起鸯掘魔罗——凶残者中最凶残的那一个——就在昨天还想毁灭佛陀，却被佛陀人格那不可抗拒的力量不仅驯服、而且度化，以致此刻我看见他虔敬地坐在比丘们的行列里、坐在我对面——连外貌都变了，变成另一个人。于是，大师的话仿佛尤其是特意说给我听的：因为唯有我一人——至少在僧团的圈子之外——知道这桩事，能领会他这番言语的意义。
 
-大师接着又说起那位「一万六千一百重的新郎」黑天——我们的祖先在这里便是这样崇奉他的——我再一次感到，仿佛有甚么暗暗地指涉着我；因为我记起，在我们最后一次相会的那个夜晚，那可憎的老巫婆就是这样称呼这位神圣的英雄的；当日我听到这称呼，心里便不无一阵悸动。于是，大师带着一丝淡淡的幽默，讲起黑天如何收取了他从魔王那罗迦的城堡里掠来的全部财宝。「据说，在一个吉祥的日子里，他娶了所有的少女，而且全在同一时刻，向每一位单独显现为她的丈夫。一万六千一百，是这些女子的数目；这神明也恰恰化出这么多各别的身形，以致每一位少女心里都想：『唯独选中了我一个人的，是夫君。』」
+大师接着又说起那位「一万六千一百重的新郎」黑天——我们的祖先在这里便是这样崇奉他的——我再一次感到，仿佛有什么暗暗地指涉着我；因为我记起，在我们最后一次相会的那个夜晚，那可憎的老巫婆就是这样称呼这位神圣的英雄的；当日我听到这称呼，心里便不无一阵悸动。于是，大师带着一丝淡淡的幽默，讲起黑天如何收取了他从魔王那罗迦的城堡里掠来的全部财宝。「据说，在一个吉祥的日子里，他娶了所有的少女，而且全在同一时刻，向每一位单独显现为她的丈夫。一万六千一百，是这些女子的数目；这神明也恰恰化出这么多各别的身形，以致每一位少女心里都想：『唯独选中了我一个人的，是夫君。』」
 
 ===Original===
 
@@ -5096,7 +5098,7 @@ And as I thought of it, my heart grew sad; but I could trace no desire in myself
 
 其间，夜已经降下。月亮在神殿背后升起，惨白的光把殿影投过林间空地的整个宽度。说话人的身形几乎辨认不出了。这些超乎人间的言语，仿佛是从圣殿本身发出来的；殿已把那千百个狂乱纠缠、模拟生命的形相重又吞进它团团的暗影里，如今以质朴而庄严的线条拔地高耸，成了一座尘世与天界全部生命的纪念碑。
 
-我双手拢着膝头，坐在那里听着，仰望高天：巨大的星斗在深色的树梢上方闪烁，天上的恒河横陈着，像一条光之河。于是我记起了那一刻：也是在这个地方，我们两人向它肃然举手，指着她那滋养这些莲池的银色水流互立誓言——我们要在这西方净土里重逢——在一个类似黑天那欢乐天国的乐园里；方才大师说起它，正是把它说成信众们努力要到达的地方。
+我双手拢着膝头，坐在那里听着，仰望高天：巨大的星斗在深色的树梢上方闪烁，天上的恒河横陈着，像一条光之河。于是我记起了那一刻：也是在这个地方，我们两人向它肃然举手，指着它那滋养这些莲池的银色水流互立誓言——我们要在这西方净土里重逢——在一个类似黑天那欢乐天国的乐园里；方才大师说起它，正是把它说成信众们努力要到达的地方。
 
 这样想着，我的心忧伤起来；但我在自己心里，已寻不出对那种净土生活的渴望，因为有某种无限更高之物的微光，已经照进过我的眼睛。
 
@@ -5315,6 +5317,8 @@ This imperceptible passage of time was their eternity. And this eternity was a d
 在这整个光明的梵天世界里，时间如今无声无息、无从察觉地流逝着。正如一条全然清澈的溪流，静静地、平顺地滑行而去，它的水不因任何阻抗而受阻、而碎裂，便显不出丝毫动静；在这里，时间的流逝也同样是无可察觉的，因为它不曾受到思想与情感起伏的丝毫阻抗。
 
 这无可察觉的时间流逝，便是他们的永恒。而这永恒，是一场迷妄。它所怀抱的一切亦然——他们的认识、他们的虔诚、他们的存在之乐、他们的世界生命、他们的爱之生命，以及他们各自的个体生命——一切都浸透了迷妄——都蒙上了迷妄的颜色。
+
+---
 
 ## XXXIX The Dusk of the Worlds / 三十九、诸世界之暮
 
@@ -5981,6 +5985,8 @@ That discouraged me yet more, shame and despair laid hold upon me, and at last I
 
 这话使我愈加气馁，羞惭与绝望攫住了我；终于，我觉得这种情形再也容忍不下去了。
 
+---
+
 ## XLII The Sick Nun / 四十二、病尼
 
 ===Original===
@@ -6091,7 +6097,7 @@ I confided my intention to the good Medini, who at once adopted the unexpected s
 ===Chinese===
 我的心死了，我的梦散了。那句严苛的苦行者格言——「家居生活，是贱妇的一隅」——一遍又一遍地回响在我荒凉的心里。在那壮丽的无忧台上，在敞开的、缀满繁星、洒着月华的天穹之下，我的爱情自有家园。我这个痴人，怎么竟会想到把它打发到邬阇衍那那种腌臜的家常起居里去乞食，好教那些泼妇用她们的詈骂来玷污它！
 
-我艰难地爬回寮房，颓然倒在病榻上。我那些在热狂里烧起来的希望骤然间被扑灭净尽，这对于已被数月内心交战耗弱了的抵抗力，实在是难以承受的。梅迪尼以无可比拟的舍己精神，日日夜夜地看护我。而一旦我的精神——被她温柔的照料托举着——能够从热病的疼痛与灼炙里超拔出来，我为旅程拟定的计划便转了方向。我想去朝圣的，不是我打发鸯掘魔罗去的那一处，而是他如今出于自己的意愿所奔赴的那一处。我要循着大师的足迹而行，直到追上他。我应服的刑罚，难道还没有期满么？「爱若来临，苦亦随之来临」——这个道理，我不是已在最深处学到了么？那么，我便可以去寻佛陀，从圣者的力中获得新的生命，好继续向那至高的目标奋进了。
+我艰难地爬回寮房，颓然倒在病榻上。我那些在热狂里烧起来的希望骤然间被扑灭净尽，这对于已被数月内心交战耗弱了的抵抗力，实在是难以承受的。梅迪尼以无可比拟的舍己精神，日日夜夜地看护我。而一旦我的精神——被她温柔的照料托举着——能够从热病的疼痛与灼炙里超拔出来，我为旅程拟定的计划便转了方向。我想去朝圣的，不是我打发鸯掘魔罗去的那一处，而是他如今出于自己的意愿所奔赴的那一处。我要循着大师的足迹而行，直到追上他。我那句箴言，难道还没有参透么？「爱若来临，苦亦随之来临」——这个道理，我不是已在最深处学到了么？那么，我便可以去寻佛陀，从圣者的力中获得新的生命，好继续向那至高的目标奋进了。
 
 我把这个打算吐露给了好心的梅迪尼；她当即怀着炽烈的兴头采纳了这意想不到的提议，用她孩子气的幻想描绘起来：漫游于一个个秀美的国度，像空中的飞鸟那样自由——当迁徙的季节召唤它们飞往另一方辽远的天空。
 
@@ -6496,6 +6502,8 @@ These were the Master’s last words.
 
 这就是大师最后的遗教。
 
+---
+
 ## XLIV Vasitthi’s Bequest / 四十四、瓦西提的遗赠
 
 ===Original===
@@ -6634,11 +6642,11 @@ And as one answers in a dream, Vasitthi responded﻿—
 
 “I am finished with it, O Master.”
 ===Chinese===
-「你来了，我的女儿。你应服的刑罚满了么？」
+「你来了，我的女儿。你那句箴言参透了么？」
 
 瓦西提如同梦中答话一般，应声道——
 
-「满了，大师。」
+「参透了，大师。」
 
 ===Original===
 “Right so, my daughter! And the long way has not tired thee? Dost thou still need the help of the Perfect One?”
@@ -6957,7 +6965,7 @@ Karl Gjellerup.
 
 ===Chinese===
 
-6. 有关这个奇特名字的传说，见题为《佛陀与黑天》（“Buddha and Khrishna”）的一章。 ↩︎
+6. 有关这个奇特名字的传说，见题为《佛陀与黑天》（Buddha and Khrishna）的一章。 ↩︎
 7. 吠陀祭祀的咏歌祭司。 ↩︎
 8. 关于印度经文（Sutras）的文体及其与下一章的关联，请参看书末的附注。 ↩︎
 9. 鸯掘魔罗（Angulimala），义为「指鬘」，即手指串成的花环。 ↩︎

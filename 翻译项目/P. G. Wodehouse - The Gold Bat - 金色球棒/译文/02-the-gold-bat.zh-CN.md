@@ -1,4 +1,4 @@
-## II The Gold Bat / 二、金色球棒
+## II The Gold Bat / 第二章 金色球棒
 
 ===Original===
 Trevor did not take long to resume a garb of civilisation. He never wasted much time over anything. He was gifted with a boundless energy, which might possibly have made him unpopular had he not justified it by results. The football of the school had never been in such a flourishing condition as it had attained to on his succeeding to the captaincy. It was not only that the first fifteen was good. The excellence of a first fifteen does not always depend on the captain. But the games, even down to the very humblest junior game, had woken up one morning—at the beginning of the previous term—to find themselves, much to their surprise, organised going concerns. Like the immortal Captain Pott, Trevor was “a terror to the shirker and the lubber.” And the resemblance was further increased by the fact that he was “a toughish lot,” who was “little, but steel and india-rubber.” At first sight his appearance was not imposing. Paterfamilias, who had heard his son’s eulogies on Trevor’s performances during the holidays, and came down to watch the school play a match, was generally rather disappointed on seeing five feet six where he had looked for at least six foot one, and ten stone where he had expected thirteen. But then, what there was of Trevor was, as previously remarked, steel and india-rubber, and he certainly played football like a miniature Stoddart. It was characteristic of him that, though this was the first match of the term, his condition seemed to be as good as possible. He had done all his own work on the field and most of Rand-Brown’s, and apparently had not turned a hair. He was one of those conscientious people who train in the holidays.
@@ -22,13 +22,14 @@ When he had changed, he went down the passage to Clowes’ study. Clowes was in 
 In the winter term the baths were always boarded over and converted into a sort of extra gymnasium where you could go and box or fence when there was no room to do it in the real gymnasium. Socker and stump-cricket were also largely played there, the floor being admirably suited to such games, though the light was always rather tricky, and prevented heavy scoring.
 
 ===Chinese===
+
 换好衣服，他顺着走廊去克劳斯的书房。克劳斯正摆着天气好时惯摆的姿势——以坐姿嵌在窗框里，一条腿在书房内，另一条悬在窗外的半空。室内那条腿没穿靴子，可见其主人至少还有力气开始换衣服。至于换了这一半便筋疲力尽、就此作罢，那正是克劳斯意料中事。他本可以成为一名出色的演员：他太擅长休息了。
 
 「快点穿上衣服，」特雷弗说，「我要你陪我去趟浴场。」
 
 「你去浴场干什么？」
 
-「我要见奥哈拉（O’Hara）。」
+「我要见奥哈拉（O』Hara）。」
 
 「哦，对，我想起来了。德克斯特宿舍的人正扎营住那儿呢，是不是？我听说是。怎么回事？」
 
@@ -48,13 +49,14 @@ When Dexter’s won the final for the cricket cup in the summer term of two year
 That sort of thing definitely stamps a master.
 
 ===Chinese===
+
 「照我对德克斯特那帮宝贝的观察，」克劳斯说，「德克斯特巴不得他们一年到头扎营在浴场池底。他们要是全淹死了，对他倒是愉快的解脱。而倘若非挑一个横死不可，我猜他会挑奥哈拉。奥哈拉对舍监来说真是份厚礼。我见过有人一时兴起犯规的，可全天候犯规、一直犯到深夜、纯粹当消遣的，我只见过他一个。我常想为这事给防止虐待动物协会（S.P.C.A.）写信。德克斯特总归可以算一头动物吧？」
 
 「奥哈拉其实不坏。德克斯特那种人换谁来都得逼疯。再说奥哈拉先就是个爱尔兰人，这就不一样了。」
 
 每所学校通常总有一个害群之马式的宿舍，而追根究底，你多半会发现毛病出在那个宿舍的舍监身上。一位舍监若能融入宿舍的生活，是运动员便指导各项比赛，不是运动员便到场观赛，板球赛当裁判、橄榄球赛做执法，他从不会觉得维持秩序有多难。可以当作定论的是：一个宿舍的低年级生绝不会自愿守规矩，可低年级活动室的骚乱并不等于宿舍无纪律。标准在级长。倘若你发现他们也跟着起哄捣乱，甚至自作主张另开新局，那你尽可断言：这位舍监该从这行退休，改行养鸡去了。德克斯特宿舍正是这副光景。它是各宿舍中最无法无天的一个。德克斯特先生属于公学里几乎绝迹的一类教员——私塾助教型。在私立预备学校他也许还过得去，在里金他纯属错位。在他看来，舍监的全部天职，就是同自己的宿舍开战。
 
-两年前的夏季学期，德克斯特宿舍打进板球杯决赛并最终捧杯，那场球打了四个下午——整整四个下午辉煌拉锯、跌宕起伏的板球。德克斯特先生却连一个投出的球都没看着。他正在界外的幽僻小巷和破败谷仓间巡行，指望侥幸逮住他宿舍的某个人在那儿抽烟。仿佛当时全宿舍从舍长到最小的跑腿生不是都在球场上，看戴氏宿舍（Day’s）的最佳击球手在亨德森（Henderson）的投球面前土崩瓦解，看莫里亚蒂（Moriarty）在第二局末尾敲出那记惊天动地、出人意料的五十三分似的！
+两年前的夏季学期，德克斯特宿舍打进板球杯决赛并最终捧杯，那场球打了四个下午——整整四个下午辉煌拉锯、跌宕起伏的板球。德克斯特先生却连一个投出的球都没看着。他正在界外的幽僻小巷和破败谷仓间巡行，指望侥幸逮住他宿舍的某个人在那儿抽烟。仿佛当时全宿舍从舍长到最小的跑腿生不是都在球场上，看戴氏宿舍（Day』s）的最佳击球手在亨德森（Henderson）的投球面前土崩瓦解，看莫里亚蒂（Moriarty）在第二局末尾敲出那记惊天动地、出人意料的五十三分似的！
 
 这号做派，足以给一位教员定性。
 

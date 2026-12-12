@@ -201,3 +201,5 @@ That discouraged me yet more, shame and despair laid hold upon me, and at last I
 「昔日国务大臣的夫人瓦西提——连严峻的舍利弗都时常称赞她领悟教法，连艰难的教义要点也把握得又快又准——如今竟参不透她那句话，而那句话明明这样简单。」
 
 这话使我愈加气馁，羞惭与绝望攫住了我；终于，我觉得这种情形再也容忍不下去了。
+
+---

@@ -10,7 +10,7 @@ A voice from one of the speakers shouted that a second ship had been detected co
 
 ===Chinese===
 
-他飞快地瞥了一眼屏幕上方的回像小屏，确认自己的脸色没有露出破绽。他身旁，奥托·哈卡曼正放声大笑。
+他飞快地瞥了一眼屏幕上方的回像屏，确认自己的脸色没有露出破绽。他身旁，奥托·哈卡曼正放声大笑。
 
 「哎呀，瓦尔肯海恩船长，这真是意想不到的荣幸。您乘坐的想必就是*「太空天罚号」*吧？您到塔尼丝来做什么？」
 
@@ -220,8 +220,6 @@ Trask shook his head. “Who are they?”
 
 「我们往后打探到的邓南的消息，就都是这副成色。等我们赶到有人报称他到过的地方，他早又在几千光年之外了，」他厌恶地说。「我同意；我们该让弟兄们在这儿下船松快松快。跟这一对敷衍着周旋一阵，不会有什么麻烦。」
 
----
-
 ===Original===
 
 The three ships were slowly converging toward a point fifteen thousand miles off-planet and over the sunset line. The *Space Scourge* bore the device of a mailed fist clutching a comet by the head; it looked more like a whisk broom than a scourge. The *Lamia* bore a coiled snake with the head, arms and bust of a woman. Valkanhayn and Spasso were taking their time about screening back, and he began to wonder if they weren’t maneuvering the *Nemesis* into a crossfire position. He mentioned this to Harkaman and Alvyn Karffard; they both laughed.
@@ -336,7 +334,7 @@ That had been during one of the long after-dinner bull sessions on the way out f
 
 ===Chinese===
 
-那是驶出格拉姆的路上，一次餐后长谈里说的。有个人——*「企业号」*劫案和那桩凶案之后入伙的贵族绅士冒险家之一——问道：
+那是驶出格拉姆的路上，一次餐后长谈里说的。有个人——*「企业号」*劫案和那桩凶案之后入伙的贵族绅士冒险者（gentlemen-adventurers）之一——问道：
 
 「可是他们当中有人活了下来。他们不知道出过什么事吗？」
 

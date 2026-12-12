@@ -70,7 +70,7 @@ She was leaning against the window, playing with the strings of the blinds, and 
 “But,” I said, irresolutely. I could not speak to her; to this new conception of her, in the way I had planned; in the way one would talk to a brilliant, limpid﻿—oh, to a woman of sorts. But I had to take something of my old line. “How would flirting with that man help you?”
 
 ===Chinese===
-“可是，”我说，迟疑不决。我没法照原先打算的那样对她说话；对这个新的她，没法照我盘算的方式说；没法像同比一个光彩焕发、澄澈见底——哦，同比一个好歹算是女人的女人——那样去说。可我又不得不捡回几分我的老套子。“同那个男人调情，对你能有什么帮助？”
+“可是，”我说，迟疑不决。我没法照原先打算的那样对她说话；对这个新的她，没法照我盘算的方式说；没法像同一个光彩焕发、澄澈见底——哦，同一个好歹算是女人的女人——那样去说。可我又不得不捡回几分我的老套子。“同那个男人调情，对你能有什么帮助？”
 
 ===Original===
 “It’s quite simple,” she answered, “he’s to show Callan all Greenland, and Callan is to write﻿ ﻿… Callan has immense influence over a great class, and he will have some of the prestige of﻿—of a Commissioner.”

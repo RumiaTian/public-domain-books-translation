@@ -22,7 +22,7 @@ On her way down the corridor she met a young man with a long neck above a low co
 “The progress of philosophy,” went the words, in letters of gold across the dark void “is by a series of systems; that of science by the constant addition of small facts to accumulated knowledge.” In the slight pause Miriam held back from the thoughts flying out in all directions round the glowing words, they would come again, if she could memorise the words from which they were born, coolly, registering the shape and length of the phrases and the leading terms. Before the voice began again she had read and reread many times; driving back an exciting intruder trying, from the depths of her mind to engage her on the subject of the time-expanding swiftness of thought.
 
 ===Chinese===
-「哲学的进展，」那些词句行进着，如金字横过黑暗的虚空，「在于一系列的体系；科学的进展，则在于往积累的知识上不断添加细小的事实。」在这小小的停顿里，米丽亚姆勒住自己，不去追随那些绕着发亮的词句向四面飞散的念头；它们还会回来的，只要她能把这些生出念头的词句冷冷地记牢，记下短语的形状与长短，还有那些关键词。
+「哲学的进展，」那些词句行进着，如金字横过黑暗的虚空，「在于一系列的体系；科学的进展，则在于往积累的知识上不断添加细小的事实。」在这小小的停顿里，米丽亚姆勒住自己，不去追随那些绕着发亮的词句向四面飞散的念头；它们还会回来的，只要她能把这些生出念头的词句冷冷地记牢，记下短语的形状与长短，还有那些关键词。在那声音再度响起之前，她已反复读了许多遍；击退一个令人兴奋的不速之客——那企图从她心灵深处引诱她去探讨『思维能扩展时间的迅疾』这一题目的念头。
 
 ===Original===
 “A system,” pursued the voice “very generally corrects the fallacy of the preceding system, and leans perhaps in the opposite direction.” She flushed warm beneath the pressure of her longing to remain cool﻿ ﻿… “Thus the movements of philosophic thought may be compared to the efforts of a drunken man to reach his home.” The blue eyes remained unaltered, while the large fresh face expanded with a smiling radiance. He was a darling. “He reels against the wall to his right and gains an impetus which sends him staggering to the left and so on; his progress being a series of zigzags. But in the end he gets home. And we may hope that philosophy will do the same, though the road seems at times unnecessarily broad.”
@@ -448,7 +448,7 @@ She could not remember whether she had first seen him rise or heard the deep ton
 “It is a dream, far-off. In England hardly even that.” There was a blankness before him. Unconscious of his youth, and his radiating charm, distilled from the modern world; Frenchman, Russian, philosophical German-brained, he sat there white-faced, an old old Jew, immeasurably old, cut off, alone with his conviction, facing the blank spaces of the future. Why could he not be content to be a European? She swayed, dragging at the knot. In his deeply saturated intelligence there still was a balance on the side from which he had declared to his father, that he was first a man; then a Jew. By the accidents of living, this might be cherished. The voices of the night cried out against the treachery. She glanced remorsefully across at him and recognised with a sharp pang of pity, in his own eyes, the well-known eyes wide open towards the darkness where she sat invisible, the look he had described﻿ ﻿… *wehmütig*; in spite of his sheltered happy prosperous youth it was there; he *belonged* to those millions whose sufferings he had revealed to her, a shadow lying forever across the bright unseeing confidence of Europe, hopeless. And now, at this moment, standing out from their midst the strange beautiful Old Testament figure in modern clothes; the fine beautifully moulded Hebrew head, so like his own.﻿ ﻿…
 
 ===Chinese===
-「那是一场梦，遥遥的。在英国，连梦都几乎算不上。」他面前是一片空白。他不知道自己的青春，不知道自己那份从现代世界里蒸馏出来、四下辐射的魅力；法国人、俄国人、德国哲学脑，他坐在那里，脸色苍白，一个老而又老的犹太人，无可计量的老，被隔绝，独自守着他的信念，面对着未来的空白地带。他为什么不能安于做一个欧洲人呢？她晃了一晃，拽着那个死结。在他那深深浸透的智识里，天平依然倾向他曾据以向父亲宣告的那一边：他先是人，然后才是犹太人。凭着生活的种种偶然，这一点或许还能珍护住。夜的各种声音呐喊着反对这背叛。她悔疚地瞥过他那边，带着一阵尖锐的怜惜，在他自己的眼睛里——那双朝她隐身坐着的黑暗睁大的、熟知的眼睛里——认出了他曾描述过的那种神情……*wehmütig*（德语：悒郁）；尽管他有荫庇、幸福而丰足的青春，它还是在那里；他*属于*那几百万人，属于他向她揭示过的那些苦难，一道永远横在明亮而不自知的欧洲信心上的阴影，无望。而此刻，从他们中间凸显出来的，是那个穿现代衣服的、奇异而美丽的《旧约》身影；那颗塑造精美的希伯来头颅，那么像他自己的。……
+「那是一场梦，遥遥的。在英国，连梦都几乎算不上。」他面前是一片空白。他不知道自己的青春，不知道自己那份从现代世界里蒸馏出来、四下辐射的魅力；法国人、俄国人、德国哲学脑，他坐在那里，脸色苍白，一个老而又老的犹太人，无可计量的老，被隔绝，独自守着他的信念，面对着未来的空白地带。他为什么不能安于做一个欧洲人呢？她晃了一晃，拽着那个死结。在他那深深浸透的智识里，天平依然倾向他曾据以向父亲宣告的那一边：他先是人，然后才是犹太人。凭着生活的种种偶然，这一点或许还能珍护住。夜的各种声音呐喊着反对这背叛。她悔疚地瞥过他那边，带着一阵尖锐的怜惜，在他自己的眼睛里——那双朝她隐身坐着的黑暗睁大的、熟知的眼睛里——认出了他曾描述过的那种神情……悒郁（*wehmütig*）；尽管他有荫庇、幸福而丰足的青春，它还是在那里；他*属于*那几百万人，属于他向她揭示过的那些苦难，一道永远横在明亮而不自知的欧洲信心上的阴影，无望。而此刻，从他们中间凸显出来的，是那个穿现代衣服的、奇异而美丽的《旧约》身影；那颗塑造精美的希伯来头颅，那么像他自己的。……
 
 ===Original===
 “But it *is* extraordinary; that just when everything is at its worst, this idea should have arisen.﻿ ﻿… It’s all very well for people to laugh at Micawber.”
@@ -648,8 +648,6 @@ She could not remember whether she had first seen him rise or heard the deep ton
 ===Chinese===
 「我才不管它叫什么名字。它是确定性。你*必须*从个体开始。我们又回到这儿了。」这段无法分享的谈话到了尽头。它的话已经成形，无形地候着，随时会消散，只等她独自一人，好把它们读到一块干净的底子上去。她若再待下去，它们就会不可挽回地消散。她起了身，匆匆向他道了晚安，忽然意识到那忙碌睡熟的一家人——这场宽绰从容的夜生活的友善守卫。他也有此意识，且心怀感激，小心翼翼地拣着路穿过大屋子的阴影，得了荫蔽、免于他的孤独，又被那句等候着的、无法传达的陈述无形地围拢——那陈述却仍把他撇在那样残忍的外面，指控他存心失明。
 
----
-
 ===Original===
 “Materialism,” scribbled Miriam eagerly, “has the recommendation of being a Monism, and therefore a more perfect explanation of the universe than a Dualism can be.﻿ ﻿… And Matter forms one great whole, persisting through many ages. Mind appears in the form of separate individuals, isolated from each other by Matter, and each ceasing, so far as observation goes, after a very few years. Also the changes which we can observe Mind to make in Matter are comparatively insignificant, while a very slight change in Matter will either destroy mind, or, at least, remove it from the only circumstances in which we can observe its existence. All these characteristics make matter appear much more powerful and important than mind.”
 
@@ -690,7 +688,7 @@ She could not remember whether she had first seen him rise or heard the deep ton
 “It still remains the belief to which most people tend on first leaving an unreflecting position. And many remain there. Science is a large element in our lives now, and if we try to make science serve as metaphysic, we get materialism. Nor is it to be wished﻿—even by idealists﻿—that materialism should become too weak. For idealism is seldom really vigorous except in those who have had a serious struggle with materialism.﻿ ﻿… It would be very difficult to disprove materialism, if we once accepted the reality of matter as a thing in itself. But, as we saw when considering dualism, such a reality of matter is untenable. And this conclusion is obviously more fatal to materialism than it was to dualism. And again, if materialism is true, all our thoughts are produced by purely material antecedents. These are quite blind, and are just as likely to produce falsehood as truth. We have thus no reason for believing any of our conclusions﻿—including the truth of materialism, which is therefore a self-contradictory hypothesis.”
 
 ===Chinese===
-「它仍然是大多数人初离不假思索的立场后倾向相信的东西。而许多人就停在那里。如今科学是我们生活中的一大成分，而如果我们试图让科学充任形而上学，我们得到的就是唯物主义。但唯物主义变得太弱，也并非可愿之事——哪怕对唯心主义者而言。——因为唯心主义很少真正旺盛，除了在那些与唯物主义认真搏斗过的人身上。……唯物主义会很难驳倒，倘若我们一旦接受物质作为自在之物的实在性。可是，正如我们考察二元论时看到的那样，物质的这样一种实在性是站不住的。而这个结论对唯物主义显然比对二元论更为致命。再者，倘若唯物主义为真，我们的一切思想便都由纯粹物质的前因产生。这些前因全然盲目，产生谬误与产生真理的可能性一样大。于是我们便没有理由相信我们的任何结论——包括唯物主义之真——因此它是一个自相矛盾的假设。」
+「它仍然是大多数人初离不假思索的立场后倾向相信的东西。而许多人就停在那里。如今科学是我们生活中的一大成分，而如果我们试图让科学充任形而上学，我们得到的就是唯物主义。但唯物主义变得太弱，也并非可愿之事——哪怕对唯心主义者而言——因为唯心主义很少真正旺盛，除了在那些与唯物主义认真搏斗过的人身上。……唯物主义会很难驳倒，倘若我们一旦接受物质作为自在之物的实在性。可是，正如我们考察二元论时看到的那样，物质的这样一种实在性是站不住的。而这个结论对唯物主义显然比对二元论更为致命。再者，倘若唯物主义为真，我们的一切思想便都由纯粹物质的前因产生。这些前因全然盲目，产生谬误与产生真理的可能性一样大。于是我们便没有理由相信我们的任何结论——包括唯物主义之真——因此它是一个自相矛盾的假设。」
 
 ===Original===
 “I find this too easily stated.”
@@ -750,7 +748,7 @@ Everybody was so *calm*. The calmness of insanity. Nobody quite all there. Yet i
 He drove home his question on a note of reproachful expostulation and sat down drawn together, with bent head and eye downcast, but listening intently with his serenely singing child’s brow. Miriam was instantly sorry that his words had got through, their naked definiteness changing the eloquent tone, sharpening it to a weapon, a borrowed weapon.
 
 ===Chinese===
-他把问题钉在一声责怨诘问的音调上，坐下时身子缩作一团，垂着头，眼望着地，却仍在凝神细听，凭着那片安详歌唱的孩子般的额头。
+他把问题钉在一声责怨诘问的音调上，坐下时身子缩作一团，垂着头，眼望着地，却仍在凝神细听，凭着那片安详歌唱的孩子般的额头。米丽亚姆立刻为他的话竟然传了过去感到遗憾，那赤裸裸的明确改变了雄辩的音调，把它磨成了一件武器，一件借来的武器。
 
 ===Original===
 “That’s it,” she breathed, hoping the lecturer’s answer would throw some light on the meaning of the fascinating phrase, floating before her, fresh from far-off philosophical battlefields, bright from centuries of contemplation, flashing out now, today, in Europe triumphantly, in desperate encounters. The lecturer was on his feet, gleaming towards their centre of the audience his recognition of the clean thrust.

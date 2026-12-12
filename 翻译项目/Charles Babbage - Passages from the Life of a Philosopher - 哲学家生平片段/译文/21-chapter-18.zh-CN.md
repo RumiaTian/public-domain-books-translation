@@ -174,13 +174,27 @@ acre
 
 从中又编出几部词典，专收挪移字母可成变位词的词。有几条挺有趣：——
 
-相对。							相似。							讥诮的。
+相对。
+							相似。
+							讥诮的。
 
-vote							veto							fuel
-							flue							does
+vote
+							veto
+							fuel
+	
+							flue
+	
+							odes
+	
+							dose
 
-acre							care							taps
-							pats							bard
+acre
+							care
+							taps
+	
+							pats
+							bard
+	
 							drab
 
 ===Original===
@@ -352,21 +366,61 @@ n
 
 ===Chinese===
 
-evil							veil							tubs							buts							poem							mope
+evil
+							veil
+							tubs
+							buts
+							poem
+							mope
 
-ever							veer							vast							vats							poet							tope
+ever
+							veer
+							vast
+							vats
+							poet
+							tope
 
-lips							slip							note							tone							trio							riot
+lips
+							slip
+							note
+							tone
+							trio
+							riot
 
-cask							sack							cold							clod							star							rats
+cask
+							sack
+							cold
+							clod
+							star
+							rats
 
-fowl							wolf							evil							vile							wive							view
+fowl
+							wolf
+							evil
+							vile
+							wive
+							view
 
-gods							dogs							arms							mars							nabs							bans
+gods
+							dogs
+							arms
+							mars
+							nabs
+							bans
 
-tory							tyro							rove							over							tame							mate
+tory
+							tyro
+							rove
+							over
+							tame
+							mate
 
-tars							rats							lips							lisp							acts							cats
+tars
+							rats
+							lips
+							lisp
+							acts
+							cats
 
 有些文字谜，费很多时间才能解开，凭这些词典可以一望便知。例如这句：
 
@@ -376,51 +430,70 @@ I tore ten Persian MSS.,
 
 第一步是在每个字母旁写下它出现的次数，即：——
 
-i							2
+i
+							2
 
-t						2
+t
+							2
 
-o							1
+o
+							1
 
-r							2
+r
+							2
 
-e							3
+e
+							3
 
-n							2
+n
+							2
 
-p							1
+p
+							1
 
-s							3
+s
+							3
 
-a							1
+a
+							1
 
-m							1
+m
+							1
 
 18
 
 它含——
 
-2							组三连。
+2
+							组三连。
 
-4							pair（对）。
+4
+							对。
 
-4							single letters（单个字母）。
+4
+							单个字母。
 
 18
 
 现在查十八字母词那部词典，可以看到它们共二十七个，可分六类：——
 
-7							个含五个相同字母。
+7
+							个含五个相同字母。
 
-5							个含四个相同字母。
+5
+							个含四个相同字母。
 
-3							个含三组三连。
+3
+							个含三组三连。
 
-7							个含两组三连。
+7
+							个含两组三连。
 
-3							个含一组三连。
+3
+							个含一组三连。
 
-2							个含七对。
+2
+							个含七对。
 
 27
 
@@ -438,13 +511,25 @@ Art is not in, but Satan.
 
 这些词典还能大有助于另一种有趣的谜。它叫词的方阵，玩法如下：——设要成阵的词是 Dean。把它横写，再竖写，即：——
 
-D							e							a							n
+D
+							e
+							a
+							n
 
-e							.							.							.
+e
+							.
+							.
+							.
 
-a							.							.							.
+a
+							.
+							.
+							.
 
-n							.							.							.
+n
+							.
+							.
+							.
 
 ===Original===
 
@@ -497,13 +582,25 @@ In fact there are upwards of sixty substitutes: possibly some of these might ren
 
 再用适当的字母填满空格，使每一直行同它对应的横行相同，即：——
 
-D							e							a							n
+D
+							e
+							a
+							n
 
-e							a							s							e
+e
+							a
+							s
+							e
 
-a							s							k							s
+a
+							s
+							k
+							s
 
-n							e							s							t
+n
+							e
+							s
+							t
 
 教会的各级圣职都容易成阵；但据说——我不知道根据什么——还没有人把 bishop 一词成过阵。
 
@@ -511,10 +608,19 @@ n							e							s							t
 
 于是 Dean 可以换成诸如
 
-dear							peas							weak							beam
+dear
+							peas
+							weak
+							beam
 
-fear							seas							lead							seal
+fear
+							seas
+							lead
+							seal
 
-deaf							bear							real							team
+deaf
+							bear
+							real
+							team
 
 一类的词。事实上有六十多个替身：其中或许有几个，能叫两条对角线 d、a、k、t 与 n、s、s、n 也都成英语词。

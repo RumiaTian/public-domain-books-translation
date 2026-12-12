@@ -237,10 +237,11 @@ Fragrant essences of morn,
 Bathe humanity—new-born!
 
 ===Chinese===
+
 拖曳着夜之流沙筛落的星辰，
 彩虹横扫，当白昼开启门闩，
 清晨芬芳的精粹，
-沐浴人类——新生的的人类！
+沐浴人类——新生的人类！
 
 ## Elevation / 升华
 
@@ -1064,7 +1065,8 @@ I call through the days, through the long weary years,
 And slumber at night-fall, refreshed by my tears.
 
 ===Chinese===
-随着清晨第一抹红晕，我的灵魂生出敬畏，
+
+随着清晨第一抹红晕，我的灵魂振翅飞起，
 远远飞向幻影之邦，自由地游荡，
 我在村落、林地与厅堂中寻你，
 直到夜色垂落，裹住我疲惫的心。
@@ -2539,6 +2541,7 @@ Are crucified!
 *And yet*—
 
 ===Chinese===
+
 软弱者失去信心，
 当他们的一切被放进坟墓，
 而坟外再没有
@@ -2552,8 +2555,7 @@ Are crucified!
 
 我们是世界之中
 一个小小的世界，
-每天，我们心中高远的渴念
-褪色，
+每天，我们心中高远的渴念褪色，
 被埋葬！
 新的又生出——
 又被钉上十字架！
@@ -3085,6 +3087,7 @@ Their homage as a rising incense sweet
 Shall permeate the heavens at your feet!
 
 ===Chinese===
+
 当时间把当今的时代摇入酣眠，
 更轻盈的心正随那诗律
 愈发昂扬的曲调轻快荡漾，
@@ -3097,7 +3100,7 @@ Shall permeate the heavens at your feet!
 谁也不会忘记你那彻骨深重的辛劳，
 是它开启了歌的黄金大道，
 那时你像一位骑士，游侠般
-英勇地携披篷的孩子们前行，
+英勇地携蒙纱的孩子们前行，
 他们的敬慕如一炷升起的甜香，
 将弥漫于你脚下的诸天！
 
@@ -3122,11 +3125,12 @@ Lead, lead us on o’er the furthermost stair—
 Light of our impotence! Joy of our tongue!
 
 ===Chinese===
+
 庄严而孤绝，如白昼之神——
 在雾晨的阴湿与幽暗中
 燃出一道轨道，你远远地、明亮地显现，
 以你的金光漫过这片昏沉——
-在荆棘丛生之途上鼓舞披篷的人们，
+在荆棘丛生之途上鼓舞蒙纱的人们，
 在坟墓之上讲授信仰与希望，
 二者虽被埋葬，却绽出新的花朵——
 自腐朽的土丘中汲得力量与芬芳。
@@ -3442,8 +3446,9 @@ Then may our souls view tranquilly
 The low-light o’er the hill!
 
 ===Chinese===
-生命的小时疾逝，如此疾逝，
-而爱的小时更是匆匆，
+
+生命短暂的时辰疾逝，如此疾逝，
+而爱的时辰更是匆匆，
 那就让我们举起亲爱的高杯，
 饮吧，饮吧，直到
 影子拉长、归于安歇，
@@ -3977,7 +3982,8 @@ While whispering: “Await, await
 Your golden, perfect hour.”
 
 ===Chinese===
-昨夜我匆匆关紧百叶窗，
+
+昨夜我紧紧关上百叶窗，
 迟疑而缓慢，
 那紫色的天空如此恳求，
 低垂着万点灯火；
@@ -3992,8 +3998,8 @@ Your golden, perfect hour.”
 带回我孤寂的心，
 用平静的爱抚
 把它送回掩蔽的闺房，
-一面低语：「等待吧，等待
-你那金色的、圆满的时辰。」
+一面低语：“等待吧，等待
+你那金色的、圆满的时辰。”
 
 ## Footsteps / 脚步
 
@@ -4213,12 +4219,13 @@ While Love’s low light still burns
 Within the heart!
 
 ===Chinese===
-让我们说「再见」，
+
+让我们说“再见”，
 不必等爱咽下最后一口气，
 它此刻正轻轻栖在死亡的翼上，
 趁我们眼中还有一束炽热的微光，
 尚可为这一场过眼的梦祝圣：
-是的，是的，「再见」，
+是的，是的，“再见”，
 因为最好就此别离，
 趁爱的低焰还在
 心中燃烧！
@@ -4513,17 +4520,18 @@ my
 heart!
 
 ===Chinese===
+
 我平静地直视死亡的脸，
 把我的手放进他的手里，
 说道：
-「来吧，来吧，我们走吧，
+“来吧，来吧，我们走吧，
 因为我已丢失那把魔钥，
 打不开欲望的门扉——
 我的愿望在尘土里朽坏，
 而生命已经停滞，
 在
 我
-心里！
+心里！”
 
 ## Ivy / 常春藤
 
@@ -4888,6 +4896,7 @@ Oh, who would care to live,
 And nothing more to give.
 
 ===Chinese===
+
 我要在你还爱我的时候死去，
 趁你还觉得我美，
 趁笑意还栖在我的唇上，
@@ -4896,7 +4905,7 @@ And nothing more to give.
 我要在你还爱我的时候死去，
 把你的吻——滚烫而未用尽的——
 带进那张静止的床，
-在我死后为我保温。
+在我死后温暖我。
 
 我要在你还爱我的时候死去，
 哦，谁还愿意活下去，
@@ -4917,13 +4926,14 @@ With every rose in Eden
 Abloom for me and you.
 
 ===Chinese===
+
 不少于这些，亲爱的，
 这束照临的、至高的光，
 它以王者的华彩
 掠过我们圆满的一天。
 
 不少于这些——更愿是
-我们说一声「再见」之时，
+我们说一声“再见”之时，
 伊甸的每一朵玫瑰
 都为你我盛开。
 
@@ -5220,11 +5230,12 @@ Between your heart—and mine
 Today.
 
 ===Chinese===
+
 你最轻的呼吸也能拂动我的脸颊，
-你的低语在你开口时也能撩动我，然而——
+你的低语在你开口时也能撩动我，
+然而——
 繁密的行星
-正在你的心——与我的心
-之间运转，
+在你的心——与我的心之间运转，
 就在今天。
 
 ## Return / 归返
@@ -5439,10 +5450,11 @@ For crumbs of happiness we fend,
 And struggle, struggle—to the end!
 
 ===Chinese===
+
 当一个人已经活过，
 那便不难
 合拢双手，
-道一声「晚安」，
+道一声“晚安”，
 悄悄退到
 黑暗背后；
 

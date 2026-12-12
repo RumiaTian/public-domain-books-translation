@@ -52,7 +52,7 @@ Sir Clinton’s gesture assured him that he had made himself sufficiently clear.
 “I have nothing to say against my brother-in-law, you follow me?” Renard went on. “It was a case of ‘Marry in haste and repent at leisure,’ as your English proverb says. They were unsuited to each other, but that was no fault of theirs. When they discovered each other—their real selves—it is clear that they decided to make the best of it. I had nothing to say. I was sorry that my sister had not found a husband more suited to her temperament; but I am not one who would make trouble by sympathising too much.”
 
 ===Chinese===
-“舍妹伊冯娜·勒纳尔，您是知道的，1923 年嫁给了西尔弗代尔先生。这桩姻缘我本不算称心，心里不大踏实，您明白吗？哦，西尔弗代尔先生本人并没有什么可指摘的！可我了解我妹妹，西尔弗代尔不是配她的合适人选：他太严肃，太一门心思扑在本行上。他缺少做伊冯娜丈夫所必需的那种天生快活的性情。早在成婚那一刻，我心里就已在犯嘀咕。两人脾性上本有合不来之处，您明白吗。……？”
+“舍妹伊冯娜·勒纳尔，您是知道的，1923 年嫁给了西尔弗代尔先生。这桩姻缘我本不算称心，心里不大踏实，您明白吗？哦，西尔弗代尔先生本人并没有什么可指摘的！可我了解我妹妹，西尔弗代尔不是配她的合适人选：他太严肃，太一门心思扑在本行上。他缺少做伊冯娜丈夫所必需的那种天生快活的性情。早在成婚那一刻，我心里就已在犯嘀咕。两人脾性上本有合不来之处，您明白吗……？”
 
 克林顿爵士做了个手势，向他示意：他的意思已经表达得够清楚了。
 
@@ -536,6 +536,6 @@ And young Hassendean, from all accounts, was hardly the lad to suicide by shooti
 
 他拿铅笔把那一行字划掉了。
 
-“这样一来，就只剩两种可能：
+“这样一来，就只剩两种可能：【表：哈森丁 / 西尔弗代尔太太——X—自杀 / 意外；Y—谋杀 / 意外】
 
 再说，照各方面的说法，年轻的哈森丁绝不是那种朝自己身上连开两枪自尽的愣小子——那对他太疼了。所以这事瞧着实在很像情形Y。比起我原先预想的，这到底是更快地逼到要害了。”

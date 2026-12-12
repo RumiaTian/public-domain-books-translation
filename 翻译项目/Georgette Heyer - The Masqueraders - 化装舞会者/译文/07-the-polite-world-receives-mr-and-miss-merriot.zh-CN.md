@@ -278,9 +278,10 @@ The wine was brought; one or two gentlemen had wandered towards the table, and s
 “The same as ever. It always is.” Belfort shook his head. “Bad, very bad, but I have a notion that my luck will turn tomorrow, at about eight o’clock.”
 
 ===Chinese===
+
 「多谢，来一点加那利酒（canary），爵士。」
 
-酒取来了；有一两位绅士踱到桌边，正站在那儿叙话。安东尼爵士把梅里奥特先生引见给他们。普鲁登丝发觉自己已应承下来，明早同一位面庞圆润、脾性和善的年轻绅士到公园骑马。这位便是尊贵的查尔斯·贝尔福特（Charles Belfort），此公一手热着掷骰子，一手握着几乎神乎其神的坏运气，偏还能在这坏运气底下乐乐呵呵。
+酒取来了；有一两位绅士踱到桌边，正站在那儿叙话。安东尼爵士把梅里奥特先生引见给他们。普鲁登丝发觉自己已应承下来，明早同一位面庞圆润、脾性和善的年轻绅士到公园骑马。这位便是尊敬的查尔斯·贝尔福特（Charles Belfort），此公一手热着掷骰子，一手握着几乎神乎其神的坏运气，偏还能在这坏运气底下乐乐呵呵。
 
 「怎么样，查尔斯，手气如何？」安东尼爵士抬眼看着这个浪荡的年轻人，眼里带着几分好笑。
 
@@ -296,9 +297,10 @@ There was a shout of laughter.
 “Nonsense, Charles, they were prophesying your entry into a sponging house!” This was my Lord Kestrel, leaning on the back of Fanshawe’s chair.
 
 ===Chinese===
+
 「老天爷，贝尔（Bel），为什么偏是八点？」莫利纽克斯先生（Mr. Molyneux）追问道。
 
-尊贵的查尔斯神色郑重起来。「天使们在异象里告诉我的。」他说。
+尊敬的查尔斯神色郑重起来。「天使们在异象里告诉我的。」他说。
 
 哄堂大笑。
 
@@ -328,9 +330,10 @@ So she was to become a member of a club for gentlemen of quality? Egad, where wo
 “I do, very gladly, sir.”
 
 ===Chinese===
+
 安东尼爵士挽着梅里奥特先生的手臂出了门。走到宽阔楼梯的半中央，他说：「我忽然想到，你在怀特俱乐部（White’s）兴许正需要一位引荐人，我亲爱的孩子。你知道的，尽管差遣我。可否容我把你的名字递进去？」
 
-这么说，她竟要跻身一家上流绅士的俱乐部了？哎呀，这一切到哪儿才算个头？没法子：这位大块头绅士的盛情教人无从招架。她优雅地应承下来，随即又带着一股在年轻人身上并不讨嫌的迟疑，抬眼望进那张方正的脸，讷讷地说——「我想，您为我是有些费心了，安东尼爵士。凭我听到的一切，我原不曾指望在伦敦寻到这么多善意。」
+这么说，她竟要跻身一家上流绅士的俱乐部了？哎呀，这一切到哪儿才算个头？没法子：这位大块头绅士的盛情教人无从招架。她优雅地应承下来，随即又带着一股在年轻人身上并不讨嫌的迟疑，抬眼望进那张方正的脸，讷讷地说：「我想，您为我是有些费心了，安东尼爵士。凭我听到的一切，我原不曾指望在伦敦寻到这么多善意。」
 
 「乐意效劳的人多着呢，孩子——比方我那位朋友乔利奥特。不过，你的引荐人还是挑我更妥当。」
 

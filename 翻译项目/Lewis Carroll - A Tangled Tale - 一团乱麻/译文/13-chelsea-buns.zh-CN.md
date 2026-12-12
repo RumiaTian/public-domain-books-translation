@@ -50,7 +50,7 @@ Clara did not see her way out of it. Logic had never been her forte.
 “Give her a Chelsea bun, Miss! That’s what most young ladies likes best!” The voice was rich and musical, and the speaker dexterously whipped back the snowy cloth that covered his basket, and disclosed a tempting array of the familiar square buns, joined together in rows, richly egged and browned, and glistening in the sun.
 
 ===Chinese===
-「回到算术上来。」疯癫数学（Mad Mathesis）重新开了口——这位古怪的老太太从不肯放过任何把外甥女逼进一场计算的机会——「你猜，有多大比例的人必定四样俱全损——腿、胳膊、眼睛、耳朵？」
+「回到算术上来。」疯癫数学（Mad Mathesis）重新开了口——这位古怪的老太太从不肯放过任何把外甥女逼进一场计算的机会——「你猜，有多大比例的人必定四样俱损——腿、胳膊、眼睛、耳朵？」
 
 「我*怎么*知道呀？」吓坏了的姑娘倒抽一口气。她太清楚接下来是什么了。
 
@@ -74,7 +74,7 @@ Clara sighed, and there was a hungry look in her eyes as she watched the basket 
 
 克拉拉叹了口气，望着篮子在远处越缩越小，眼里透着一副馋相：但她还是乖乖听着那位毫不留情的老太太的话——后者已经扳着手指头，把数据一一数了出来。
 
-「就说有 70％ 的人瞎了一只眼——75％ 聋了一只耳——80％ 断了一条胳膊——85％ 少了一条腿——这就齐了。好了，亲爱的，*至少*有多大比例的人必定四样俱全损？」
+「就说有 70％ 的人瞎了一只眼——75％ 聋了一只耳——80％ 断了一条胳膊——85％ 少了一条腿——这就齐了。好了，亲爱的，*至少*有多大比例的人必定四样俱损？」
 
 ===Original===
 No more conversation occurred﻿—unless a smothered exclamation of “Piping hot!” which escaped from Clara’s lips as the basket vanished round a corner could be counted as such﻿—until they reached the old Chelsea mansion, where Clara’s father was then staying, with his three sons and their old tutor.
@@ -162,7 +162,7 @@ Her father sat at the head of the table, and mutely signed to the ladies to take
 “Sister, daughter, sons﻿—and Balbus﻿—,” the old man began, so nervously, that Balbus put in a gentle “Hear, hear!” while Hugh drummed on the table with his fists. This disconcerted the unpractised orator. “Sister﻿—” he began again, then paused a moment, moved the bag to the other side, and went on with a rush, “I mean﻿—this being﻿—a critical occasion﻿—more or less﻿—being the year when one of my sons comes of age﻿—” he paused again in some confusion, having evidently got into the middle of his speech sooner than he intended: but it was too late to go back. “Hear, hear!” cried Balbus. “Quite so,” said the old gentleman, recovering his self-possession a little: “when first I began this annual custom﻿—my friend Balbus will correct me if I am wrong﻿—” (Hugh whispered “with a strap!” but nobody heard him except Lambert, who only frowned and shook his head at him) “﻿—this annual custom of giving each of my sons as many guineas as would represent his age﻿—it was a critical time﻿—so Balbus informed me﻿—as the ages of two of you were together equal to that of the third﻿—so on that occasion I made a speech﻿—” He paused so long that Balbus thought it well to come to the rescue with the words “It was a most﻿—” but the old man checked him with a warning look: “yes, made a speech,” he repeated. “A few years after that, Balbus pointed out﻿—I say pointed out﻿—” (“Hear, hear”! cried Balbus. “Quite so,” said the grateful old man.) “﻿—that it was *another* critical occasion. The ages of two of you were together *double* that of the third. So I made another speech﻿—another speech. And now again it’s a critical occasion﻿—so Balbus says﻿—and I am making﻿—” (Here Mad Mathesis pointedly referred to her watch) “all the haste I can!” the old man cried, with wonderful presence of mind. “Indeed, sister, I’m coming to the point now! The number of years that have passed since that first occasion is just two-thirds of the number of guineas I then gave you. Now, my boys, calculate your ages from the data, and you shall have the money!”
 
 ===Chinese===
-「妹妹，女儿，儿子们——还有巴尔布斯——」老人开口了，紧张得很，巴尔布斯便温声捧了一句「说得好，说得好」，休则用双拳在桌上敲起了鼓点。这下子把这位缺乏演练的演说家敲慌了神。「妹妹——」他重新起头，顿了一顿，把袋子挪到另一边，又一口气冲下去，「我是说——眼下这个——紧要关头——或多或少——正赶上我哪个儿子成年的一年——」他又窘迫地停住，显然比原计划提前闯进了演说的中段：可是回头已经来不及了。「说得好，说得好！」巴尔布斯喊道。「正是如此。」老绅士稍稍恢复了一点镇定：「当年我初次立下这个一年一度的惯例——倘若我说错了，我的朋友巴尔布斯会纠正我——」（休低声接了半句「用皮带抽！」幸好除了兰伯特谁也没听见，而兰伯特只朝他皱眉摇头）「——这个一年一度的惯例：给我每个儿子若干几尼，数目恰等于他的岁数——那年正是紧要关头——巴尔布斯这么告诉我的——因为你们中有两个的年龄加起来恰等于第三个的——所以在那个场合我发表了一篇演说——」他停顿得太久，巴尔布斯觉得该救个场，刚说了个「那真是一篇最——」，老人一个警告的眼色止住了他：「对，发表了一篇演说。」他重复道。「又过了几年，巴尔布斯指了出来——我说，指了出来——」（「说得好，说得好！」巴尔布斯喊道。「正是如此。」感激的老先生说。）「——说那*又*是一个紧要关头。你们中有两个的年龄加起来恰是第三个的*两倍*。于是我又发表了一篇演说——又一篇演说。而如今又到了紧要关头——巴尔布斯这么说——而我正在——」（这时疯癫数学意味深长地看了看表）「竭尽全力地快说！」老人喊道，镇定得惊人。「真的，妹妹，我这就说到正题了！自那头一个场合以来逝去的年数，恰好是我当年给你的几尼数的三分之二。好了，孩子们，根据这些数据算出你们的年龄，钱就是你们的了！」
+「妹妹，女儿，儿子们——还有巴尔布斯——」老人开口了，紧张得很，巴尔布斯便温声捧了一句「说得好，说得好」，休则用双拳在桌上敲起了鼓点。这下子把这位缺乏演练的演说家敲慌了神。「妹妹——」他重新起头，顿了一顿，把袋子挪到另一边，又一口气冲下去，「我是说——眼下这个——紧要关头——或多或少——正赶上我哪个儿子成年的一年——」他又窘迫地停住，显然比原计划提前闯进了演说的中段：可是回头已经来不及了。「说得好，说得好！」巴尔布斯喊道。「正是如此。」老绅士稍稍恢复了一点镇定：「当年我初次立下这个一年一度的惯例——倘若我说错了，我的朋友巴尔布斯会纠正我——」（休低声接了半句「用皮带抽！」幸好除了兰伯特谁也没听见，而兰伯特只朝他皱眉摇头）「——这个一年一度的惯例：给我每个儿子若干几尼，数目恰等于他的岁数——那年正是紧要关头——巴尔布斯这么告诉我的——因为你们中有两个的年龄加起来恰等于第三个的——所以在那个场合我发表了一篇演说——」他停顿得太久，巴尔布斯觉得该救个场，刚说了个「那真是一篇最——」，老人一个警告的眼色止住了他：「对，发表了一篇演说。」他重复道。「又过了几年，巴尔布斯指了出来——我说，指了出来——」（「说得好，说得好！」巴尔布斯喊道。「正是如此。」感激的老先生说。）「——说那*又*是一个紧要关头。你们中有两个的年龄加起来恰是第三个的*两倍*。于是我又发表了一篇演说——又一篇演说。而如今又到了紧要关头——巴尔布斯这么说——而我正在——」（这时疯癫数学意味深长地看了看表）「竭尽全力地快说！」老人喊道，镇定得惊人。「真的，妹妹，我这就说到正题了！自那头一个场合以来逝去的年数，恰好是我当年给你们的几尼数的三分之二。好了，孩子们，根据这些数据算出你们的年龄，钱就是你们的了！」
 
 ===Original===
 “But we *know* our ages!” cried Hugh.

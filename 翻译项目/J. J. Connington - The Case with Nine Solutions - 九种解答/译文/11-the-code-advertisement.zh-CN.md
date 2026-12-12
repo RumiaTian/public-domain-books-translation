@@ -268,8 +268,7 @@ He rearranged the lettering, and the inspector read the complete message:
 
 他把字母重新排过，探长读出了完整的信文：
 
-> Who had access to hyoscine at the Croft-Thornton Institute. Justice.
-> （谁能接触到克罗夫特-索顿研究所的东莨菪碱。正义。）
+> Who had access to hyoscine at the Croft-Thornton Institute. Justice.（谁能接触到克罗夫特-索顿研究所的东莨菪碱。正义。）
 
 ===Original===
 “The chances of an anagram working out so sensibly as that are pretty small,” Sir Clinton said, with satisfaction. “It’s a few million to one that we’ve got the correct version. H’m! I don’t know that Mr. Justice has really given us much help this time, for the Croft-Thornton was an obvious source of the drug. Still, he’s doing his best, evidently; and he doesn’t mean to let us overlook even the obvious, this time. I’m prepared to bet that we get the key to this thing by the next post. Mr. Justice wouldn’t leave the matter to the mere chance of our working the thing out. Still it’s some satisfaction to feel that we’ve done without his assistance.”
@@ -305,7 +304,7 @@ He put his paper down on the table and Sir Clinton read the following:
 
 “您若把意外这一种从哈森丁一案里排除掉，”他接着说道，“这事便收进这几条界限之内了。”
 
-他把纸放在桌上，克林顿爵士读了如下内容：
+他把纸放在桌上，克林顿爵士读了如下内容：【表：哈森丁 / 西尔弗代尔太太——甲—自杀 / 自杀；乙—谋杀 / 谋杀；丙—自杀 / 意外；丁—谋杀 / 意外；戊—自杀 / 谋杀；己—谋杀 / 自杀】
 
 ===Original===
 “Now I think it’s possible to eliminate even further than that, sir, for this reason. There’s a third death—the maid’s at Heatherfield—which on the face of it is connected in some way with these others. I don’t see how you can cut the Heatherfield business away from the other two.”
@@ -399,7 +398,7 @@ He picked up his paper and read out the residual scheme, putting fresh identifyi
 
 “好啦，至少可能性收窄了些，”他宽慰地说道。“您起初摆出九种可能的解答——把想得出的组合一网打尽。如今只剩三种了。”
 
-他拿起那张纸，把剩下的方案念出来，给这三种情形另行标上了识别字母：
+他拿起那张纸，把剩下的方案念出来，给这三种情形另行标上了识别字母：【表：哈森丁 / 西尔弗代尔太太——X—自杀 / 意外；Y—谋杀 / 意外；Z—自杀 / 谋杀】
 
 ===Original===
 “You agree to that, sir?” Flamborough demanded.
@@ -436,13 +435,12 @@ He unfolded the sheet and glanced over the advertisement pages in search of a ma
 > 24. 8. 14.
 
 ===Chinese===
-> **Clinton**: Take the letters in the following order.
+> **Clinton**: Take the letters in the following order.（克林顿：按下列顺序取字母。）
 > 55. 16. 30. 17. 1. 9. 2. 4. 5. 10. 38. 39. 43. 31.
 > 18. 56. 32. 40. 6. 21. 26. 11. 3. 44. 45. 19. 12. 7.
 > 36. 33. 15. 46. 47. 20. 34. 37. 27. 48. 35. 28. 22.
 > 29. 41. 49. 23. 50. 53. 51. 13. 25. 54. 42. 52.
 > 24. 8. 14.
-> （克林顿：按下列顺序取字母。）
 
 ===Original===
 Now that was why he split up his letters into groups of five in the first advertisement—to make it easy for us to count. I really like this fellow more and more. A most thoughtful cove.”
@@ -456,7 +454,7 @@ Flamborough ploughed through the whole series and ended with the same solution a
 “Well, it’s pleasant to hit the mark,” the Chief Constable confessed. “By the way, you had better send someone down to the *Courier* and *Gazette* offices to pick up the originals of these advertisements. But I’m sure it’ll be just the same old telegram stunt; and the address which has to be given as a guarantee of good faith will be a fake one.”
 
 ===Chinese===
-这正是他头一则广告里把字母分成五个一组的原因——为的是让咱们数起来省事。这位老兄，我真是越看越喜欢。一个想得极其周到的家伙。”
+“这正是他头一则广告里把字母分成五个一组的原因——为的是让咱们数起来省事。这位老兄，我真是越看越喜欢。一个想得极其周到的家伙。”
 
 他把两则广告并排摆在桌上。
 

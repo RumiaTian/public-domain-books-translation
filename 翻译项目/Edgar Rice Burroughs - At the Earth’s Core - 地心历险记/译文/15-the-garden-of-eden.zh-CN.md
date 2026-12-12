@@ -81,7 +81,7 @@ Hissing like the escape valve of a steam engine, the mighty creature fell turnin
 ===Chinese===
 她直直地望进我的眼睛。
 「我恨你。」她说。我正要请求她给我一个申辩的机会，她却指向我的肩后。「提普达（thipdar）来了。」她说。我转过身去，再度迎战那爬虫。
-原来这就是提普达。我本该想到的。玛哈尔人（Mahars）的残忍猎犬。外层世界早已绝迹的翼手龙。不过这一次，我用一件它从未领教过的武器迎战。我选了最长的一支箭，使出全身力气把弓拉弯，直到箭杆尾端抵在我左手的拇指上；随后，趁那巨兽扑向我们之际，我照着它那坚韧的胸膛径直射去。
+原来这就是提普达。我本该想到的。玛哈尔人（Mahars）的残忍猎犬。外层世界早已绝迹的翼手龙。不过这一次，我用一件它从未领教过的武器迎战。我选了最长的一支箭，使出全身力气把弓拉弯，直到箭杆前端抵在我左手的拇指上；随后，趁那巨兽扑向我们之际，我照着它那坚韧的胸膛径直射去。
 那庞然大物像蒸汽机的泄气阀一样嘶嘶作响，翻着滚、拧着身栽进下方的大海，我的箭整个没进它的躯壳。我转向姑娘。她的目光越过我，望向别处。显然，提普达毙命的经过她已经看见了。
 
 ===Original===
@@ -131,7 +131,7 @@ Dian certainly was candid. There was no gainsaying that. In fact I found candor 
 This is how it happened. I had led Dian back along the ledge the way she had come, searching for a path that would lead us to the top of the cliff, for I knew that we could then cross over to the edge of my own little valley, where I felt certain we should find a means of ingress from the cliff top. As we proceeded along the ledge I gave Dian minute directions for finding my cave against the chance of something happening to me. I knew that she would be quite safely hidden away from pursuit once she gained the shelter of my lair, and the valley would afford her ample means of sustenance.
 
 ===Chinese===
-黛安的坦率毋庸置疑，这一点没得辩驳。事实上，我发现坦率与直截了当，正是佩卢西达尔穴居人十分鲜明的一种特质。最后我提议，我们设法回我的洞穴去，在那里或许能躲开四下搜索的朱巴尔——我坦白承认，我并不怎么渴望会见那可怕而凶残的家伙；黛安初见我时，曾对我讲过他那惊人的武艺。正是他，凭着一把小小的刀，在徒手相搏中会猎并杀死过一头洞熊。正是朱巴尔，能在五十步开外把长矛整个掷穿萨多克的披甲躯体。也正是他，只用战棒一击，便砸碎了迎面冲来的德里思（dyryth）的头骨。不，我并不渴望与「丑八怪」会面——而且可以肯定，我也绝不会外出寻他；可这件事很快就不再由我做主了——世事往往如此——我终究同丑陋的朱巴尔面对面遇上了。
+黛安的坦率毋庸置疑，这一点没得辩驳。事实上，我发现坦率与直截了当，正是佩卢西达尔穴居人十分鲜明的一种特质。最后我提议，我们设法回我的洞穴去，在那里或许能躲开四下搜索的朱巴尔——我坦白承认，我并不怎么渴望会见那可怕而凶残的家伙；黛安初见我时，曾对我讲过他那惊人的武艺。正是他，凭着一把小小的刀，在徒手相搏中会猎并杀死过一头洞熊。正是朱巴尔，能在五十步开外把长矛整个掷穿萨多克的披甲躯体。也正是他，只用战棒一击，便砸碎了迎面冲来的德里思（dyryth）的头骨。不，我并不渴望与「丑八怪」会面——而且可以肯定，我也绝不会外出寻他；可这件事很快就不再由我做主了——世事往往如此——我终究同「丑八怪」朱巴尔面对面遇上了。
 事情是这样发生的。我领着黛安沿着她来时的岩架往回走，寻找一条能带我们登上崖顶的路，因为我知道，上去之后便可以横穿到我那小山谷的边上，我确信在那儿能找到从崖顶下谷的入口。沿岩架走的时候，我把找到我洞穴的详细路径一一告诉了黛安，以防我有个三长两短。我知道，她一旦进了我的巢穴藏身，追兵便休想找到她，而山谷也足以为她提供充裕的生计。
 
 ===Original===
@@ -193,7 +193,7 @@ He was bleeding very profusely now from the wound in his lungs, and presently a 
 
 ===Chinese===
 他像一头大熊般朝我扑来，我又一次低头闪过他张开的手臂，起身时，在他下巴上结结实实送上了一记干净利落的重拳，那样漂亮的拳，你未必亲眼见过。那座肉山轰然倒塌，四仰八叉瘫在地上。他又惊又懵，躺了好几秒才想起身，我便立在他上方，等他撑起膝盖，好再补他一剂。
-他终于爬了起来，恼羞成怒，几乎要咆哮出声；可他没能站多久——我对准他下巴尖公平地赏了一记左拳，把他打得仰面翻倒。到这时，我想朱巴尔已被仇恨逼疯了，因为任何神志清醒的人，都不会像他那样一次次回来讨打。他刚摇摇晃晃爬起，我便把他再次打翻，如此周而复始，直到后来，他两拳之间躺在地上的时间越来越久，每一次爬起来都比前一次更加虚弱。
+他终于爬了起来，恼羞成怒，几乎要咆哮出声；可他没能站多久——我对准他下巴尖不偏不倚地赏了一记左拳，把他打得仰面翻倒。到这时，我想朱巴尔已被仇恨逼疯了，因为任何神志清醒的人，都不会像他那样一次次回来讨打。他刚摇摇晃晃爬起，我便把他再次打翻，如此周而复始，直到后来，他两拳之间躺在地上的时间越来越久，每一次爬起来都比前一次更加虚弱。
 这时，他肺部的伤口血流如注，不久，对准心口的一记可怕重拳把他打得踉跄着重重倒地，躺在那里一动不动。不知怎的，我当下便明白，丑八怪朱巴尔再也起不来了。可即便望着那具庞大的躯体躺在那里，死状如此狰狞可怖，我仍难以相信，我凭一己之力，竟战胜了这位屠戮猛兽的杀手——这石器时代的巨人妖魔。
 
 ===Original===
@@ -356,7 +356,7 @@ To me it was a revelation of the things my early forebears must have endured tha
 ===Chinese===
 「你个小罪人！」我嚷道，「你害我白白受了这一场煎熬！」
 「我受的苦只多不少，」她简单地答道，「因为我以为你不爱我，而我毫无办法。我可不能像你方才那样，跑到你面前去，要求你回报我的爱。方才你一走，希望也跟着你走了。我又凄惶，又惊惧，又痛苦，我的心都要碎了。我哭了——自打母亲死后，我还从来没有哭过。」这时我才看见，她的眼眶里还噙着泪痕。想到这可怜的姑娘经历过的一切，我自己也险些落泪。无母无靠，被那个人面兽心的丑类追得穿越蛮荒的原始世界亡命奔逃，暴露在山岭、平原和丛林中无数可怕生灵的攻击之下——她竟能全部熬过来，实在是个奇迹。
-在我看来，这桩事揭示了我的远古祖先们为了外层地壳的人类得以延续，必定经受过的种种磨难。想到我赢得了这样一个女人的爱情，我自豪得很。当然，她不识字，也不会写字；若照你们评判教养与文雅的标准，她身上没有半点教养或文雅可言；可她是女人一切至善品性的精华，因为她善良、勇敢、高尚、贞洁。而她之所以兼有这些品德，全然不顾恪守它们意味着受苦、涉险、乃至可能的死亡。
+在我看来，这桩事揭示了我的远古祖先们为了外层地壳的人类得以延续，必定经受过的种种磨难。想到我赢得了这样一个女人的爱情，我自豪得很。当然，她不识字，也不会写字；若照你们评判教养与文雅的标准，她身上没有半点教养或文雅可言；可她是女人一切至善品性的精华，因为她善良、勇敢、高尚、贞洁。而且哪怕恪守这些品德意味着受苦、涉险乃至可能的死亡，她依然始终如一。
 
 ===Original===
 How much easier it would have been to have gone to Jubal in the first place! She would have been his lawful mate. She would have been queen in her own land﻿—and it meant just as much to the cave woman to be a queen in the Stone Age as it does to the woman of today to be a queen now; it’s all comparative glory any way you look at it, and if there were only half-naked savages on the outer crust today, you’d find that it would be considerable glory to be the wife of a Dahomey chief.

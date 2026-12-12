@@ -89,7 +89,7 @@ As they descended, the dogfish sank down too, each on one side of the brazen ste
 
 岛子中央有一个洞口，一道黄铜阶梯直通下去，通往一间华丽的舱房。他站在那儿略一思量的当口，看见两条沉甸甸的角鲨在近旁游弋——少说也有十二到十四厄尔（ell）长。
 
-他们往下走时，那两条角鲨也跟着下沉，一边一条护在铜阶两侧。说来也怪，那岛子看上去竟是透明的。姑娘见他被吓着了，便告诉他，这两条不过是他父亲卫队里的两名护卫，话音落后不久，它们便不见了。她接着说，要带他去见父亲，父亲正等着他们。她又补了一句：要是他没觉得老先生全然如自己指望的那般体面，也大可不必害怕，对他看见的东西，也不必太过惊奇。
+他们往下走时，那两条角鲨也跟着下沉，一边一条护在铜阶两侧。说来也怪，那岛子看上去竟是透明的。姑娘见他被吓着了，便告诉他，这两条不过是她父亲卫队里的两名护卫，话音落后不久，它们便不见了。她接着说，要带他去见父亲，父亲正等着他们。她又补了一句：要是他没觉得老先生全然如自己指望的那般体面，也大可不必害怕，对他看见的东西，也不必太过惊奇。
 ===Original===
 He now perceived that he was under water, but, for all that, there was no sign of moisture. He was on a white sandy bottom, covered with chalk-white, red, blue, and silvery-bright shells. He saw meadows of sea-grass, mountains thick with woods of bushy seaweed and sea-wrack, and the fishes darted about on every side just as the birds swarm about the rocks that sea-fowl haunt.
 
@@ -183,7 +183,7 @@ The girl flung her long dark hair about him like a curtain, and it seemed to him
 ===Chinese===
 这时姑娘又站到埃勒特身边，叫他跟上自己。
 
-他们顺原路返回，又上到那座礁岛。这时她才向他吐露：父亲之所以那样记恨他，是因为她想上教堂的时候，他竟拿教堂净化的挖苦话羞辱了她——底下那些人打听的那个名字，人鱼原想，说不定就珍藏在埃勒特的记忆里；可在下去见父亲的一路上，从言谈话语中她已察觉，他也把它忘了。如今他可得把性命当心了。
+他们顺原路返回，又上到那座礁岛。这时她才向他吐露：父亲之所以那样记恨他，是因为她想上教堂的时候，他竟拿教堂净化礼的挖苦话羞辱了她——底下那些人打听的那个名字，人鱼原想，说不定就珍藏在埃勒特的记忆里；可在下去见父亲的一路上，从言谈话语中她已察觉，他也把它忘了。如今他可得把性命当心了。
 
 还得过好半天，那老家伙才会问起他来。在那之前，他埃勒特得睡一觉，攒足逃命的力气——她会守着他。
 

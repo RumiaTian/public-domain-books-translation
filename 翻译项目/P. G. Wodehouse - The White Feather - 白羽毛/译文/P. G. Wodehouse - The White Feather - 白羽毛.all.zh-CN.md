@@ -96,11 +96,12 @@ For Wrykyn had fallen for the time being on evil days. It was experiencing the r
 Allardyce resumed his melancholy remarks. “But, as I was saying, it’s not only that the footer’s rotten. That you can’t help, I suppose. It’s the general beastliness of things that I bar. Rows with the town, for instance. We’ve been having them on and off ever since you left. And it’ll be worse now, because there’s an election coming off soon. Are you fellows stopping for the night in the town? If so, I should advise you to look out for yourselves.”
 “Thanks,” said Clowes. “I shouldn’t like to see Trevor sandbagged. Nor indeed, should I﻿—for choice﻿—care to be sandbagged myself. But, as it happens, the good Donaldson is putting us up, so we escape the perils of the town.
 ===Chinese===
+
 “那滋味一定够呛，”特雷弗同情地说，“幸亏我当队长没赶上荒年。”
 “怪就怪在人越臭，架子越大。你会看见一些家伙——搁在好年景连三队都进不去——穿着一队的运动外套、一队的围巾、一队的长袜满街晃，毛衣边上还滚着一队的校色。我就纳闷，他们怎么不干脆拿一队校色往脸上刺花。”
 “那倒能给其中几位增色。”克洛斯说。
 阿拉代斯继续发他的牢骚：“不过，正如我方才所说，问题不光是足球烂——这个嘛，也算没法子。我受不了的是样样都烂。比如说，跟镇上打架。自打你们走后，这种事就没断过。往后还会更糟，因为竞选马上就要开始了。你们两位今晚要在镇上过夜吗？要是在，我劝你们自己当心点。”
-“多谢，”克洛斯说，“我可不愿看见特雷弗吃闷棍。说实在的，要依我挑，我自己也不乐意吃闷棍。不过赶巧好心的唐纳森（Donaldson）先生留我们住，镇上的种种凶险便与我们无缘了。
+“多谢，”克洛斯说，“我可不愿看见特雷弗吃闷棍。说实在的，要依我挑，我自己也不乐意吃闷棍。不过赶巧好心的唐纳森（Donaldson）先生留我们住，镇上的种种凶险便与我们无缘了。”
 
 ===Original===
 “Everybody seems so beastly slack now,” continued Allardyce. “It’s considered the thing. You’re looked on as an awful blood if you say you haven’t done a stroke of work for a week. I shouldn’t mind that so much if they were some good at anything. But they can’t do a thing. The footer’s rotten, the gymnasium six is made up of kids an inch high﻿—we shall probably be about ninetieth at the Public Schools’ Competition﻿—and there isn’t anyone who can play racquets for nuts. The only thing that Wrykyn’ll do this year is to get the Lightweights at Aldershot. Drummond ought to manage that. He won the Feathers last time. He’s nearly a stone heavier now, and awfully good. But he’s the only man we shall send up, I expect. Now that O’Hara and Moriarty are both gone, he’s the only chap we have who’s up to Aldershot form. And nobody else’ll take the trouble to practice. They’re all too slack.”
@@ -561,12 +562,13 @@ Sergeant Cook, the six-foot proprietor of the shop, was examining a broken windo
 “Hullo!” said Dunstable, “what’s this? New idea for ventilation? Golly, massa, who frew dat brick?”
 “Done it at ar-parse six last night, he did,” said Sergeant Cook, “the red’eaded young scallywag. Ketch ’im﻿—I’ll give ’im﻿—”
 ===Chinese===
+
 库克店是镇上一家铺子，学校的人想吃点什么的时候，最爱光顾这里。
 “不知会不会撞见阿尔伯特。”
 林顿舔了舔那颗本该有牙的地方，说他盼着呢。
 他们到时，店主库克中士（Sergeant Cook）——六英尺的大个子——正对着一块打碎的玻璃察看，嘴里喃喃自语。
 “喂！”邓斯特布尔说，“这是什么？通风换气的新招？乖乖，老板儿，哪位扔滴砖头哇？”
-“昨晚六点半干的，这小子，”库克中士说，“红头发的下手的小流氓。逮住他——我非给他——”
+“昨晚六点半干的，这小子，”库克中士说，“红头发的小流氓。逮住他——我非给他——”
 
 ===Original===
 “Sounds like dear old Albert,” said Linton. “Who did it, sergeant?”
@@ -1120,7 +1122,8 @@ Mr. Bevan cut in on his reflections as if he had heard them by some process of 
 “Now, look here, sir,” he said, “you should let me give you a few lessons. You’re plucky, but you don’t know the game as yet. And boxing’s a thing everyone ought to know. Supposition is, you’re crossing a field or going down a street with your sweetheart or your wife”﻿—
 Sheen was neither engaged nor married, but he let the point pass.
 ===Chinese===
-“不打了，”贝文先生说，“我撂下了。俗话说，人一上年纪，自己就觉出来了，这行干得太久不行。如今我教拳、做训练指导，可不上场打了。
+
+“不打了，”贝文先生说，“我撂下了。俗话说，人一上年纪，自己就觉出来了，这行干得太久不行。如今我教拳、做训练指导，可不上场打了。”
 一个念头倏地闪过希恩的脑海。惯于脑力劳动的人，一旦老老实实干了番体力活，会泛起一股自豪的暖意——此刻他正被这股暖意烘炙着。这会儿他觉得自己能跟全世界打一架，而且能打赢。至于那个小小的事实——阿尔伯特不到一分钟就把他打得不省人事——丝毫没有扫他的兴。他已经走上正路。他干成了点什么。他挺身面对对手，一直挺到再也站不住为止。无限宽广的行动前景在他面前铺开。他尝到了打斗的乐趣，还想要更多。
 何不，他想，借乔·贝文的指点，帮自己在宿舍众人眼里把名声扳回来呢？学期末，奥尔德肖特公学锦标赛前不久，雷金要举行宿舍间拳击杯赛。倘若他能为宿舍捧回轻量级奖杯，那将是对宿舍何等漂亮的补偿。他的想象力一步跨过重重沟壑，压根不容许“自己本事不够、赢不了”这种可能。在他脑中幻出的那幕场景里，他轻取胜利。毕竟，还有大半个学期可以学，而且教他的将是一位世界冠军。
 贝文先生打断了他的思绪，仿佛借着某种无线电报听见了它们似的。
@@ -1216,8 +1219,9 @@ To him, later on in the afternoon, when he had finished half his task, entered P
 “Mopped them up,” said the terse and epigrammatic Painter. “Made rings round them. Haven’t you finished yet? Well, chuck it, and come out.”
 “What’s on?” asked Jackson.
 ===Chinese===
+
 两点钟比赛重新开张时，记分牌上已经积了四百行。下午上课期间，他打了一场漂亮潇洒的比赛，而德克斯特先生最反对在上课时间打漂亮潇洒的比赛——其实什么比赛都反对——于是到这一天鸣金收兵时，他把总分追加到了六百。
-于是，在一个阳光灿烂的星期六下午，本该到运动场上为宿舍队助威、看他们击败学校宿舍（School House）的杰克逊，却坐在德克斯特宿舍的低年级自习室里，抄写维吉尔（Virgil）《埃涅阿斯纪》第二卷的选段。
+于是，在一个阳光灿烂的星期六下午，本该到运动场上为宿舍队助威、看他们击败学校宿舍（School House）的杰克逊，却坐在德克斯特宿舍的低年级活动室里，抄写维吉尔（Virgil）《埃涅阿斯纪》第二卷的选段。
 下午晚些时候，任务刚完成一半，佩因特（Painter）进来找他，带来消息说，中场休息刚过，德克斯特宿舍就从学校宿舍身上砍下了三十分。
 “把他们收拾得干干净净，”言简意赅、妙语如珠的佩因特说。“耍得他们团团转。你还没抄完？行了，撂下别管，出来吧。”
 “有什么热闹？”杰克逊问。
@@ -1229,9 +1233,10 @@ To him, later on in the afternoon, when he had finished half his task, entered P
 “He can’t row for nuts,” said Jackson. “He doesn’t know which end of the oar to shove into the water. I’ve seen cats that could row better than Tomlin.”
 “That’s what I told him. At least, I said he couldn’t row for toffee, so he said all right, I bet I can lick you, and I said I betted he couldn’t, and he said all right, then, let’s try, and then the other chaps wanted to join in, so we made an inter-house thing of it. And I want you to come and stroke us.”
 ===Chinese===
+
 “我们要赛一场船。”
 “你就吹吧。”
-“是真的，不骗你。千真万确。学校宿舍那帮小子对这场比赛气得要命，就来挑战我们。那个叫汤姆林（Tomlin）的家伙自以为会划船。
+“是真的，不骗你。千真万确。学校宿舍那帮小子对这场比赛气得要命，就来挑战我们。那个叫汤姆林（Tomlin）的家伙自以为会划船。”
 “他划船的本事一文不值，”杰克逊说。“他连桨该把哪一头插进水里都分不清。我见过的猫里头，随便哪只都比汤姆林划得好。”
 “我就是这么跟他说的。至少，我说他连划船的半点门道都没有，于是他说，好啊，我打赌我能揍赢你；我说我打赌你赢不了；他说那好，试试就试试；接着其余的家伙也想掺和进来，我们就把它办成了一场宿舍对抗赛。我想请你来给我们当领桨手。”
 
@@ -1281,11 +1286,12 @@ There were three of them, and not even the spray which played over him like a fo
 At the same moment the School House oarsmen ceased pulling. The two boats came to a halt a few yards from the enemy.
 “What’s up?” panted Jackson, crimson from his exertions. “Hullo, it’s the Judies!”
 ===Chinese===
+
 偏偏就在这当口，出了一件不走运的事。两队人马都把桨频提到了极限，两条船差不多已经改装成了潜水艇，两位互相较劲的舵手正对着空旷的河面恨恨地申明，这回绝对、绝对是他们最后一次自讨这种苦吃——就在这时，小岛另一侧驶出一小队船只，正好横在赛道的必经之路上。
-那船队一共三条。浪花像喷泉似的朝克劳尔兜头浇下，可他仍旧看清了船上满载的全是朱迪们（Judies，镇立中学的学生）。这帮被社会放逐的家伙即使到了河上，头上也还端端正正扣着他们的方帽。
+那船队一共三条。浪花像喷泉似的朝克劳尔兜头浇下，可他仍旧看清了船上满载的全是犹大崽子们（Judies，圣犹大学校的学生）。这帮被社会放逐的家伙即使到了河上，头上也还端端正正扣着他们的方帽。
 “当心！”克劳尔尖声大叫，死命拉住右边的舵绳。“别划了，伙计们。要撞上他们了。”
 同一瞬间，学校宿舍的桨手们也停了桨。两条船在离敌人几码远的地方停了下来。
-“出什么事了？”杰克逊喘着粗气问，一通猛划把他挣得满脸通红。“哟，是朱迪们！”
+“出什么事了？”杰克逊喘着粗气问，一通猛划把他挣得满脸通红。“哟，是犹大崽子们！”
 
 ===Original===
 Tomlin was parleying with the foe.
@@ -1294,9 +1300,10 @@ But the Judies, it seemed, were not prepared to wait even for that short space o
 “Splash them!” he said.
 Instantly, amid shrieks of approval, oars began to strike the water, and the water began to fly over the Wrykyn boats, which were now surrounded. The latter were not slow to join battle with the same weapons. Homeric laughter came from the bridge above. The town bridge was a sort of loafers’ club, to which the entrance fee was a screw of tobacco, and the subscription an occasional remark upon the weather. Here gathered together day by day that section of the populace which resented it when they “asked for employment, and only got work instead.” From morn till eve they lounged against the balustrades, surveying nature, and hoping it would be kind enough to give them some excitement that day. An occasional dogfight found in them an eager audience. No runaway horse ever bored them. A broken-down motorcar was meat and drink to them. They had an appetite for every spectacle.
 ===Chinese===
+
 汤姆林正在与敌方交涉。
 “你们就不能让让路吗？搅了我们的比赛。等着，等上了岸再跟你们算账。”
-可朱迪们似乎连这么短的工夫都等不得。一个块头比寻常朱迪大出一号的小恶棍，向他的人马发表了一篇简短而大得人心的演说。
+可犹大崽子们似乎连这么短的工夫都等不得。一个块头比寻常犹大崽子大出一号的小恶棍，向他的人马发表了一篇简短而大得人心的演说。
 “泼他们！”他说。
 说时迟那时快，在一阵阵喝彩的尖叫声中，船桨纷纷拍向水面，河水开始朝雷金学院的船泼去——此刻它们已被团团围住。后者也不怠慢，立刻操起同样的武器应战。桥的上空腾起荷马式的大笑。镇上这座桥俨然是个懒汉俱乐部：入会费是一小撮烟草，会费则是偶尔就天气发表几句高见。天天聚集在这里的，正是市民中那一批心怀怨愤的人——他们抱怨“想找份差事（employment），到头来只捞到苦活（work）干”。从早到晚，他们倚着栏杆消磨时光，饱览自然风光，巴望着老天爷开恩，当天能赏点热闹。偶尔一场斗狗，便能让观众里三层外三层围个水泄不通。脱缰的野马从来不会让他们感到无聊。趴了窝的汽车对他们来说更是美酒佳肴。凡有奇观，他们无不胃口大开。
 
@@ -1307,10 +1314,11 @@ The next moment both boats were bottom upwards and drifting sluggishly down towa
 Every Wrykinian had to learn to swim before he was allowed on the river; so that the peril of Jackson and his crew was not extreme: and it was soon speedily evident that swimming was also part of the Judy curriculum, for the shipwrecked ones were soon climbing drippingly on board the surviving ships, where they sat and made puddles, and shrieked defiance at their antagonists.
 This was accepted by both sides as the end of the fight, and the combatants parted without further hostilities, each fleet believing that the victory was with them.
 ===Chinese===
+
 于是，等到水花开始在船与船之间穿梭飞舞，那些好心人便从附近酒馆里唤来朋友，同他们一起扒着桥栏探头张望，一面观战一面评点。正是这些评点引来了德克斯特先生的注意。他骑车过桥，发觉桥南侧堵得水泄不通，又听见嘶哑的嗓音在给一群看不见的“小家伙”打气，一会儿喊“加油”，一会儿喊“投佩德（Pedder）一票”，不由得好奇心大起。他下了车，从人堆里挤过去，直到把桥下正在发生的一切看得清清楚楚。
-他来得恰是时候，赶上了这场水战中最激动人心的一幕。朱迪船队里最大的一条，被水流推得离德克斯特这艘“阿尔戈号”（Argo）越来越近。它刚一进入够得着的距离，杰克逊便丢下船桨，一把抓住对方的船舷，朝自己这边猛拖。两条船轰然相撞，剧烈摇晃，两队的船员纷纷从座位上跃起，扭作一团。桥上的观众顿时爆发出飓风般的笑声和喝彩。
+他来得恰是时候，赶上了这场水战中最激动人心的一幕。犹大崽子船队里最大的一条，被水流推得离德克斯特这艘“阿尔戈号”（Argo）越来越近。它刚一进入够得着的距离，杰克逊便丢下船桨，一把抓住对方的船舷，朝自己这边猛拖。两条船轰然相撞，剧烈摇晃，两队的船员纷纷从座位上跃起，扭作一团。桥上的观众顿时爆发出飓风般的笑声和喝彩。
 紧接着，两条船双双船底朝天，慢悠悠地朝小岛漂去，船员们则如落水的老鼠一般，朝其余的船只逃窜而去。
-凡雷金学院的学生，未学会游泳不得下河；因此杰克逊一行人并无大险。而且很快就明摆着，游泳同样是朱迪们课程表上的一门——那批遭了海难的家伙很快便浑身滴水地爬上幸存的船只，坐在船上积出一汪汪水洼，朝着对手尖声叫骂不休。
+凡雷金学院的学生，未学会游泳不得下河；因此杰克逊一行人并无大险。而且很快就明摆着，游泳同样是犹大崽子们课程表上的一门——那批遭了海难的家伙很快便浑身滴水地爬上幸存的船只，坐在船上积出一汪汪水洼，朝着对手尖声叫骂不休。
 双方都把这当作战斗的终局，交战者就此别过，未再大动干戈，而且各自的船队都坚信胜利握在自己手里。
 
 ===Original===
@@ -1655,8 +1663,9 @@ Attell suddenly remembered having noticed that Sheen was wearing a black eye. Th
 And sure enough, when school-tune arrived, there was Sheen with his face in the condition described, and Stanning hastened to spread abroad this sequel to the story of Sheen’s failings in the town battle. By the end of preparation it had got about the school that Sheen had cheeked Attell, that Attell had hit Sheen, and that Sheen had been afraid to hit him back. At the precise moment when Sheen was in the middle of a warm two-minute round with Francis at the “Blue Boar,” an indignation meeting was being held in the senior day-room at Seymour’s to discuss this latest disgrace to the house.
 “This is getting a bit too thick,” was the general opinion. Moreover, it was universally agreed that something ought to be done. The feeling in the house against Sheen had been stirred to a dangerous pitch by this last episode. Seymour’s thought more of their reputation than any house in the school. For years past the house had led on the cricket and football field and off it. Sometimes other houses would actually win one of the cups, but, when this happened, Seymour’s was always their most dangerous rival. Other houses had their ups and downs, were very good one year and very bad the next; but Seymour’s had always managed to maintain a steady level of excellence. It always had a man or two in the School eleven and fifteen, generally supplied one of the School Racquets pair for Queen’s Club in the Easter vac., and when this did not happen always had one of two of the Gym. Six or Shooting Eight, or a few men who had won scholarships at the ’Varsities. The pride of a house is almost keener than the pride of a school. From the first minute he entered the house a new boy was made to feel that, in coming to Seymour’s, he had accepted a responsibility that his reputation was not his own, but belonged to the house. If he did well, the glory would be Seymour’s glory. If he did badly, he would be sinning against the house.
 ===Chinese===
+
 “我照他眼睛来了一下，”他说。“我打赌，到上课的时候准会乌出来。”
-果然，上课时希恩的脸便是上述那副模样，斯坦宁赶紧把这桩事四处传扬，当作希恩在镇上那场水战里丢丑的续篇。到晚自习结束时，全校已经传遍：希恩冲撞了阿特尔，阿特尔揍了希恩，而希恩不敢还手。就在希恩正在“蓝野猪”跟弗朗西斯热汗涔涔地打两分钟一回合的那个当口，西摩宿舍的高年级走读生自习室里正开着一场义愤大会，讨论这桩宿舍最新的耻辱。
+果然，上课时希恩的脸便是上述那副模样，斯坦宁赶紧把这桩事四处传扬，当作希恩在镇上那场水战里丢丑的续篇。到晚自习结束时，全校已经传遍：希恩冲撞了阿特尔，阿特尔揍了希恩，而希恩不敢还手。就在希恩正在“蓝野猪”跟弗朗西斯热汗涔涔地打两分钟一回合的那个当口，西摩宿舍的高年级活动室里正开着一场义愤大会，讨论这桩宿舍最新的耻辱。
 “这也欺人太甚了，”这是大家的一致看法。而且众人异口同声：总得想点办法。这最新一桩事，把宿舍里反希恩的情绪煽到了危险的高度。全校再没有哪个宿舍比西摩宿舍更爱惜名声。多年以来，这宿舍在板球场和足球场上——场下也一样——始终独占鳌头。偶尔别的宿舍也会真的捧走某座奖杯，但每逢这种时候，西摩宿舍永远是他们最危险的对手。别的宿舍起起落落，今年风光，明年稀烂；西摩宿舍却总能把优异保持在一个稳定的水平上。校板球队和橄榄球队里，它常年有一两个人；复活节假期代表学校去女王俱乐部（Queen's Club）打墙网球的搭档，一般也由它出上一人；即便这落了空，体操六人组或射击八人组里也总有它一两个名额，再不然就是有几位得了名牌大学奖学金的。宿舍的荣誉感，几乎比学校的荣誉感还要强烈。新生踏进宿舍的第一分钟起，大家就让他明白：进了西摩宿舍，就是领受了一分责任——他的名声不再属于他自己，而是属于宿舍。他若争气，光荣是西摩的光荣；他若丢脸，他就是对宿舍犯了罪。
 
 ===Original===
@@ -1664,7 +1673,8 @@ This second story about Sheen, therefore, stirred Seymour’s to the extent of g
 So even this fresh provocation did not result in any active interference with Sheen; but it was decided that he must be cut even more thoroughly than before.
 And about the time when this was resolved, Sheen was receiving the congratulations of Francis on having positively landed a blow upon him. It was an event which marked an epoch in his career.
 ===Chinese===
-于是，这第二桩关于希恩的传闻，把西摩宿舍搅得活像一只被人扔进了石头的马蜂窝。那天放学后，整座宿舍嗡嗡作响，两个走读生自习室议论此事的声浪，连外面的马路上都听得见。横在群情激愤的西摩子弟与希恩之间的唯一一道屏障，是德拉蒙德。和先前一样，德拉蒙德斩钉截铁地拒绝任何实际抗议行动，什么道理也搬不动他这“不讲理”的立场——至于他自己为什么持这个立场，他也说不上来。也许左右他的，是拳手对一切不公平行径本能的、根深蒂固的憎恶。全宿舍联手对付其中一个成员——这个念头让他打心里反感。
+
+于是，这第二桩关于希恩的传闻，把西摩宿舍搅得活像一只被人扔进了石头的马蜂窝。那天放学后，整座宿舍嗡嗡作响，两个活动室议论此事的声浪，连外面的马路上都听得见。横在群情激愤的西摩子弟与希恩之间的唯一一道屏障，是德拉蒙德。和先前一样，德拉蒙德斩钉截铁地拒绝任何实际抗议行动，什么道理也搬不动他这“不讲理”的立场——至于他自己为什么持这个立场，他也说不上来。也许左右他的，是拳手对一切不公平行径本能的、根深蒂固的憎恶。全宿舍联手对付其中一个成员——这个念头让他打心里反感。
 于是，连这新一轮的挑衅也没有招来对希恩什么实际的干涉；但大家议定，对他的抵制必须比先前更加彻底。
 而大约就在这项决议出台的当口，希恩正在接受弗朗西斯的道贺，因为他结结实实打中了对方一拳。这是他拳坛生涯中划时代的一件大事。
 
@@ -1864,11 +1874,12 @@ Passing through the inn on his way to the road, he made inquiries. It appeared t
 “Do you remember anything about them?” asked Sheen.
 Further details came out. One of the pair had worn a cap like Sheen’s. The other’s headgear, minutely described, showed him that its owner was a member of the school second eleven.
 ===Chinese===
+
 “路可不近。你要迟到了，是不是？”贝文先生说。
 “没法子。大概是要迟了。”顿了顿他又说，“真不知是谁砸了那条船。”
 上大路前穿过客栈时，他打听了一番。据说有两位学校的年轻绅士来喝过下午茶，坐船来，又坐船走的。此外没有别人进过客栈。嫌疑显然落在这两位身上。
 “关于他们，你们还记得什么吗？”希恩问。
-又问出了更多细节。两人中有一个戴的帽子与希恩的那顶相仿；另一人的头上穿戴，经仔细描述，表明其主人是学校乙组足球队的队员。
+又问出了更多细节。两人中有一个戴的帽子与希恩的那顶相仿；另一人的头上穿戴，经仔细描述，表明其主人是学校板球二线队的队员。
 
 ===Original===
 Sheen pursued the inquiry. He would be so late in any case that a minute or so more or less would make no material difference; and he was very anxious to find out, if possible, who it was that had placed him in this difficulty. He knew that he was unpopular in the school, but he had not looked for this sort of thing.
@@ -1890,8 +1901,9 @@ He stopped and listened. No sound of horse’s hoof broke the silence. He walked
 Then, faint at first, but growing stronger every instant, there came from some point in the road far behind him a steady droning sound. He almost shouted with joy. A motor! Even now he might do it.
 But could he stop it? Would the motorist pay any attention to him, or would he flash past and leave him in the dust? From the rate at which the drone increased the car seemed to be travelling at a rare speed.
 ===Chinese===
+
 正是这个。
-希恩道了谢，满腹狐疑地离开了。就他所知，林顿不是干这种事的人。另一个，那个乙组队的人，准是邓斯特布尔。他们俩总在一处晃。他对邓斯特布尔知之甚少，但很难相信这等行径也是他的路数。罢了，这事只好回头再想。眼下他必须心无旁骛，用最短的时间赶完这段路。他看了看表：还剩二十分钟。要是抓紧，也许不至于迟到得太离谱。他盼着有谁能赶辆大车路过，捎他一程。
+希恩道了谢，满腹狐疑地离开了。就他所知，林顿不是干这种事的人。另一个，那个板球二线队的人，准是邓斯特布尔。他们俩总在一处晃。他对邓斯特布尔知之甚少，但很难相信这等行径也是他的路数。罢了，这事只好回头再想。眼下他必须心无旁骛，用最短的时间赶完这段路。他看了看表：还剩二十分钟。要是抓紧，也许不至于迟到得太离谱。他盼着有谁能赶辆大车路过，捎他一程。
 他停下侧耳细听。寂静中没有半点马蹄声。他又走了下去。
 就在这时，从身后远处路面的某一点，传来一阵平稳的嗡嗡声，起初微弱，随即一刻比一刻响亮。他险些欢呼出声。汽车！事到如今说不定还来得及。
 可他拦得住吗？开车的人会理会他吗，还是会一闪而过，把他撇在尘土里？听那嗡声增大的速度，车似乎正以罕见的高速行驶。
@@ -2533,10 +2545,11 @@ It was maddening not to be able to make inquiries. He had almost decided to go a
 He could not help seeing that this made his position a great deal more difficult. In ten minutes he could have explained matters to Drummond if he had found him in his study. But it would be a more difficult task to put the thing clearly in a letter.
 Meanwhile, it was bedtime, and he soon found his hands too full with his dormitory to enable him to think out the phrasing of that letter. The dormitory, which was recruited entirely from the junior day-room, had heard of Drummond’s departure with rejoicings. They liked Drummond, but he was a good deal too fond of the iron hand for their tastes. A night with Sheen in charge should prove a welcome change.
 ===Chinese===
+
 晚自习开始后，希恩去了德拉蒙德的书房，却惊愕地发现人不在。由于跟全宿舍没有一个人说话的交情，凡学校里的新闻，他向来是最后知道的那批。通常总要等杰克·布鲁斯讲给他听，他才能得知任何值得一提的事。他根本没想到腮腺炎是德拉蒙德缺席的原因，便坐在人家书房里耐心干等，一直等到晚祷的钟响。他所能想到的唯一可能的解释，是德拉蒙德在别人书房里，而这猜想又没法登门验证。直到晚祷时德拉蒙德仍然没有露面，希恩才开始疑心出了什么事。
 打听不着消息，简直叫人发疯。他几乎已经打定主意去找林顿问，豁出去这一步可能招来什么后果算了，忽然想起护士长（matron）必定知情。他去找了她，得知德拉蒙德进了医务室。
 他不能不看到，这使他的处境难办了许多。倘若在书房里堵到德拉蒙德，十分钟他便能把事情讲清。可是要在信里把话说明白，这难度就大得多了。
-这时已到就寝时间，他很快便发现，宿舍里的事已经够他忙得四脚朝天，根本腾不出脑子去斟酌那封信的措辞。这间宿舍的成员清一色来自低年级走读生自习室，他们听说德拉蒙德走了，一片欢腾。他们喜欢德拉蒙德，只是依他们的口味，他太爱用铁腕了些。换希恩来管一晚上，理当是个受欢迎的变化。
+这时已到就寝时间，他很快便发现，宿舍里的事已经够他忙得四脚朝天，根本腾不出脑子去斟酌那封信的措辞。这间宿舍的成员清一色来自低年级活动室，他们听说德拉蒙德走了，一片欢腾。他们喜欢德拉蒙德，只是依他们的口味，他太爱用铁腕了些。换希恩来管一晚上，理当是个受欢迎的变化。
 
 ===Original===
 A deafening uproar was going on when Sheen arrived, and as he came into the room somebody turned the gas out. He found some matches on the chest of drawers, and lit it again just in time to see a sportive youth tearing the clothes off his bed and piling them on the floor. A month before he would not have known how to grapple with such a situation, but his evenings with Joe Bevan had given him the habit of making up his mind and acting rapidly. Drummond was wont to keep a swagger-stick by his bedside for the better observance of law and order. Sheen possessed himself of this swagger-stick, and reasoned with the sportive youth. The rest of the dormitory looked on in interested silence. It was a critical moment, and on his handling of it depended Sheen’s victory or defeat. If he did not keep his head he was lost. A dormitory is merciless to a prefect whose weakness they have discovered.
@@ -2715,10 +2728,11 @@ And the conversation turned to the prospects of Jack Bruce’s father in the for
 The car drew up at the door of the “Blue Boar.” Sheen got out and ran upstairs to the gymnasium. Joe Bevan was sparring a round with Francis. He watched them while he changed, but without the enthusiasm of which he had been conscious on previous occasions. The solid cleverness of Joe Bevan, and the quickness and cunning of the bantamweight, were as much in evidence as before, but somehow the glamour and romance which had surrounded them were gone. He no longer watched eagerly to pick up the slightest hint from these experts. He felt no more interest than he would have felt in watching a game of lawn tennis. He *had* been keen. Since his disappointment with regard to the House Boxing he had become indifferent.
 Joe Bevan noticed this before he had been boxing with him a minute.
 ===Chinese===
+
 “你老子知道吗？”
 “哦，知道。他拿这事笑话我笑话得不行，不过话说回来，我相信他心里其实挺得意，因为我拢来了足足一打选民——要不是我上门，他们一码路也懒得挪。这正是我们得分的地方。佩德还没有汽车，这一带的老顽固们又绝不肯离开椅子去坐普通马车跑一趟。可一听说坐汽车，他们拐棍一扔，麻利地就往车里钻。”
 “这差事想必挺好玩，”希恩说。
-汽车在“蓝野猪”门口停住。希恩下了车，跑上楼进健身房。乔·贝文正陪弗朗西斯练一个回合。他一边换衣服一边看，却没了先前几回的那股热乎劲儿。乔·贝文那份扎实精到的功夫，那位最轻量级拳手的疾速与狡黠，都还和从前一样一望即知，可不知怎么，罩在他们周身的那圈光环和传奇色彩，消失殆尽。他不再眼巴巴地盯着这行家高手，想偷学一星半点的诀窍。他此刻的兴致，不比看一场草地网球赛更多。他原本*是*着迷过的。自打宿舍拳击赛那场失意起，他心灰了。
+汽车在“蓝野猪”门口停住。希恩下了车，跑上楼进健身房。乔·贝文正陪弗朗西斯练一个回合。他一边换衣服一边看，却没了先前几回的那股热乎劲儿。乔·贝文那份扎实精到的功夫，那位雏量级拳手的疾速与狡黠，都还和从前一样一望即知，可不知怎么，罩在他们周身的那圈光环和传奇色彩，消失殆尽。他不再眼巴巴地盯着这行家高手，想偷学一星半点的诀窍。他此刻的兴致，不比看一场草地网球赛更多。他原本*是*着迷过的。自打宿舍拳击赛那场失意起，他心灰了。
 跟他对练还不到一分钟，乔·贝文就察觉了。
 
 ===Original===
@@ -3078,8 +3092,9 @@ The usual crowd was gathered in the seats round the ring when Sheen came out of 
 The boxing had begun with a bout between two featherweights, both obviously suffering from stage-fright. They were fighting in a scrambling and unscientific manner, which bore out Mr. Bevan’s statements on the subject of losing one’s head. Sheen felt that both were capable of better things. In the second and third rounds this proved to be the case and the contest came to an end amidst applause.
 The next pair were lightweights, and Sheen settled himself to watch more attentively. From these he would gather some indication of what he might expect to find when he entered the ring. He would not have to fight for some time yet. In the drawing for numbers, which had taken place in the dressing-room, he had picked a three. There would be another lightweight battle before he was called upon. His opponent was a Tonbridgian, who, from the glimpse Sheen caught of him, seemed muscular. But he (Sheen) had the advantage in reach, and built on that.
 ===Chinese===
-奥尔德肖特的女王大道健身房（Queen's Avenue Gymnasium）是个宽敞的所在，可公学比赛日那天总是挤得满满当当。参赛者的姐妹、表亲、婶娘们蜂拥而至，来看汤米或博比“献艺”，想必是把他要参加的东西，当成了什么愉快的嬉戏、一种客厅里的欢乐游戏。等他热汗涔涔地打满三回合钻出来之后，她们作何感想，就不得而知了。其次还有成群结队的士兵。他们把拳击当作运动的看法，简练而明确：他们要的是见血。观众里还有一些老校友，是来看看母校临危表现如何的，顺便查访校内是否还有琼斯（Jones）那样的行家——“ 96 年”的中量级冠军——或者罗宾逊（Robinson）那样的好手——同一年羽量级的亚军；再不然，就是来证实他们阴暗地怀疑了许久的那件事：学校自打他们一走，就一路败坏到底了。
-希恩从更衣室出来，在栏障尽头的僻静角落坐下——每逢这种日子，栏障把健身房隔成两半——看台围绳四周已聚起照例的人群。他感到说不出的孤单。斯彭斯先生和学校的体操教官正在看体操比赛，那冗长的赛程才刚刚开始。今年没指望雷金的双人组在榜单上名列前茅。他本可以凑到斯彭斯先生身边去，可眼下他不想说话。他若是个更热心些的板球迷，就会认出这感觉：正是击球手上场之前袭击他的那一种。那算不得地道的怯场。那更近似一种愿望——盼时间快飞，好赶紧办事。该来的迟早会来，而等来的一切之中，就有那股难受劲儿：仿佛一只冰冷的手，按在了背心上第三颗纽扣正后头的那块地方。
+
+奥尔德肖特的女王大道体育馆（Queen's Avenue Gymnasium）是个宽敞的所在，可公学比赛日那天总是挤得满满当当。参赛者的姐妹、表亲、婶娘们蜂拥而至，来看汤米或博比“献艺”，想必是把他要参加的东西，当成了什么愉快的嬉戏、一种客厅里的欢乐游戏。等他热汗涔涔地打满三回合钻出来之后，她们作何感想，就不得而知了。其次还有成群结队的士兵。他们把拳击当作运动的看法，简练而明确：他们要的是见血。观众里还有一些老校友，是来看看母校临危表现如何的，顺便查访校内是否还有琼斯（Jones）那样的行家——“96年”的中量级冠军——或者鲁滨逊（Robinson）那样的好手——同一年羽量级的亚军；再不然，就是来证实他们阴暗地怀疑了许久的那件事：学校自打他们一走，就一路败坏到底了。
+希恩从更衣室出来，在栏障尽头的僻静角落坐下——每逢这种日子，栏障把体育馆隔成两半——看台围绳四周已聚起照例的人群。他感到说不出的孤单。斯彭斯先生和学校的体操教官正在看体操比赛，那冗长的赛程才刚刚开始。今年没指望雷金的双人组在榜单上名列前茅。他本可以凑到斯彭斯先生身边去，可眼下他不想说话。他若是个更热心些的板球迷，就会认出这感觉：正是击球手上场之前袭击他的那一种。那算不得地道的怯场。那更近似一种愿望——盼时间快飞，好赶紧办事。该来的迟早会来，而等来的一切之中，就有那股难受劲儿：仿佛一只冰冷的手，按在了背心上第三颗纽扣正后头的那块地方。
 拳赛以两位羽量级选手的较量开场，两人显然都害着怯场病。他们打得乱作一团、毫无章法，恰恰印证了贝文先生关于“沉不住气”的高论。希恩觉得两人本可以打得好些。第二、第三回合里果然如此，比赛在掌声中收了场。
 第二对是轻量级，希恩坐直了身子，看得更专注。从他们身上，他能约略估出自己进围绳后可能遇到什么。离他上场还有一阵子。更衣室里抽签排序，他抽了个三号。轮到他之前，还有一场轻量级的较量。他的对手是汤布里奇公学（Tonbridge School）的学生，希恩瞥了一眼，此人看着挺壮。但就臂展而言，他希恩占优，他也就指望这个。
 
@@ -3388,8 +3403,9 @@ He strolled into the senior day-room after breakfast.
 “Anyone seen the *Sporter* this morning?” he inquired.
 No one had seen it.
 ===Chinese===
+
 林顿茫然地瞪望着校园操场。随即他爆出一阵狂笑。
-就在今天早晨，高年级公共活动室（senior day-room）还要为败坏宿舍名誉一事开“军事法庭”审判希恩。决议是前一天下午通过的，多半恰在他为“当日赛程中最得人心的胜利”收尾的那一刻。“这下可太妙了。”林顿说。
+就在今天早晨，高年级活动室还要为败坏宿舍名誉一事开“军事法庭”审判希恩。决议是前一天下午通过的，多半恰在他为“当日赛程中最得人心的胜利”收尾的那一刻。“这下可太妙了。”林顿说。
 他在西摩先生的一块花坛里刨出个小坑，让《体育人报》入土为安。到九点钟，这消息就会传遍全校，可要是他能瞒住高年级活动室，一直瞒到早餐后上课前那一小段工夫，那就万事大吉，他便能痛痛快快地看着宿舍的这根顶梁柱出尽洋相。他灵机一动，又把《体育人报》挖了出来，塞进口袋。
 早饭后，他溜溜达达地走进高年级活动室。
 “今儿早上有人瞧见《体育报儿》了吗？”他问道。
@@ -3613,9 +3629,10 @@ This tremendous announcement quite eclipsed the court-martial as an object of po
 There was a blank silence. Linton whistled softly to himself.
 The gaze of the senior day-room was concentrated on that ridge of purple beneath Sheen’s left eye.
 ===Chinese===
+
 “那这到底什么意思？‘圣保罗、哈罗与雷金荣膺殊荣。’”
 “多半说的是拳击。”林顿提示道。
-“可咱们没派人去啊。你看。重量级是哈罗得的。中量级归了圣保罗。*咦！*
+“可咱们没派人去啊。你看。重量级是哈罗得的。中量级归了圣保罗。*咦！*”
 “我的老天！”高年级活动室齐声道。
 一片茫然的寂静。林顿独自轻轻吹起口哨。
 高年级活动室众人的目光，齐刷刷聚焦在希恩左眼底下那道青紫上。
@@ -3658,11 +3675,12 @@ Respectful attention from the senior day-room.
 “Especially men like Stanning,” said Linton. “The same thing occurred to me. It’s lucky Drummond wasn’t here. Remember the last time, you chaps?”
 The chaps did. Stanning became an object of critical interest. After all, who *was* Stanning? What right had he to come and sit on tables in Seymour’s and interfere with the affairs of the house?
 ===Chinese===
+
 “这事怕是黄了，希恩，”林顿说，“真可惜。开头还那么多好呢。克莱顿办事从来就是一团糟。”
 “那我只想说一件事。”希恩说。
 高年级活动室恭恭敬敬地洗耳恭听。
 “我只想知道，这种事你们为什么自己不能了断，非要拉别宿舍的人进来。”
-尤其是斯坦宁这种人，”林顿说，“我也正想到这茬。幸亏德拉蒙德不在。上回那事还记得吧，各位？”
+“尤其是斯坦宁这种人，”林顿说，“我也正想到这茬。幸亏德拉蒙德不在。上回那事还记得吧，各位？”
 各位都记得。斯坦宁顿时成了众目审视的对象。说到底，斯坦宁*算老几*？他凭什么跑到西摩宿舍来往桌上一坐，插手本宿舍的事务？
 
 ===Original===
@@ -3686,7 +3704,8 @@ He opened the door.
 “Some are born with sprained wrists,” continued the speaker, “some achieve sprained wrists﻿—like Stanning﻿—”
 Stanning took a step towards him.
 ===Chinese===
-“可惜他们不是，”林顿说，“不然咱们在奥尔德肖特可就大获全胜了。再说他到底也没那么可怕，是不是，希恩？你两个半回合就把他打发了，对吧？想想看，斯坦宁要不是那手腕扭伤得那么是时候，他本来能有多大战绩啊。
+
+“可惜他们不是，”林顿说，“不然咱们在奥尔德肖特可就大获全胜了。再说他到底也没那么可怕，是不是，希恩？你两个半回合就把他打发了，对吧？想想看，斯坦宁要不是那手腕扭伤得那么是时候，他本来能有多大战绩啊。”
 “我说，林顿——”
 “有的人天生手腕就是扭的，”这位演说家继续道，“有的人是挣来扭的手腕——比如斯坦宁——（仿莎翁名句）”
 斯坦宁朝他跨上一步。

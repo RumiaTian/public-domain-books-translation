@@ -1,4 +1,4 @@
-## XII
+## XII / 第十二章
 
 ===Original===
 On Brion’s desk when he came in, were two neat piles of paper. As he sat down and reached for them he was conscious of an arctic coldness in the air, a frigid blast. It was coming from the air-conditioner grill, which was now covered by welded steel bars. The control unit was sealed shut. Someone was either being very funny or very efficient. Either way, it was cold. Brion kicked at the cover plate until it buckled, then bent it aside. After a careful look into the interior he disconnected one wire and shorted it to another. He was rewarded by a number of sputtering cracks and a quantity of smoke. The compressor moaned and expired.

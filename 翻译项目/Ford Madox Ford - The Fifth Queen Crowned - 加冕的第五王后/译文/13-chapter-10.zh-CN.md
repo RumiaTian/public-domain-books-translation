@@ -1,4 +1,4 @@
-### II
+### II / 第二章
 
 ===Original===
 In the part of Lincolnshire that is a little to the northeastward of Stamford was a tract of country that had been granted to the monks of St. Radigund’s at Dover by William the Conqueror. These monks had drained this land many centuries before, leaving the superintendence of the work at first to priors by them appointed, and afterwards, when the dykes, ditches, and flood walls were all made, to knights and poor gentlemen, their tenants, who farmed the land and kept up the defences against inundations, paying scot and lot to a bailiff and water-wardens and jurats, just as was done on the Romney marshes by the bailiff and jurats of that level.
@@ -22,13 +22,12 @@ Most of the land was granted to the Sieur Throckmorton with the abbey’s buildi
 Then Mary Lascelles’ case was a very miserable one; for she had to fend for the aged father and bedridden mother of Edward Hall, and there were no beasts left but only a few geese and ducks that the rebels could not lay their hands on. And the only home that they had was the farmhouse that was upon Edward Hall’s other farm, and that they had let fall nearly into ruin. And for a long time no men would work for her.
 
 ===Chinese===
+
 然而，因为爱德华·霍尔把正在酝酿的事报给了斯罗克莫顿，一支缉捕队开进了那片乡野，人大多被绞死，土地尽数夺走。那些下狱留得性命的流落道途，成了身强力壮的游丐，于是他们中不少人终究也上了绞架。
 
 大部分土地，连同修道院的房舍与什一税谷仓，都封给了斯罗克莫顿老爷（the Sieur Throckmorton）。但霍尔家的田庄和另一处近三百英亩的地，封给了爱德华·霍尔。爱德华·霍尔这才娶得起亲，把妻子玛丽·拉塞尔斯接回林肯郡的尼茨恩德。然而恩典朝圣事起，林肯郡遍地举乱，乱民很早便打到尼茨恩德：他们烧了田庄和牛棚，牲畜或杀或赶，踩倒了庄稼，毁尽了亚麻田。又在大堤边两株柳树之间竖起一根长杆，把爱德华·霍尔吊在水面上空，让他像一只火腿那样，在自家谷堆飘出的烟里慢慢风干腌熟。
 
 这一来，玛丽·拉塞尔斯的处境凄惨已极：她得养活爱德华·霍尔年迈的父亲和卧床不起的母亲；牲畜一头不剩，只剩几只叛党未能下手的鹅和鸭。一家人唯一的栖身之处，是爱德华·霍尔另一处田庄上的农舍，早已任其破败，几乎塌尽。好长一段日子，没有一个汉子肯替她做工。
-
----
 
 ===Original===
 But at last, after the rebellion was pitifully ended, a few hinds came to her, and she made a shift. And it was better still after Privy Seal fell, for then came Throckmorton the spy into his lands, and he brought with him carpenters and masons and joiners to make his house fair, and some of these men he lent to Mary Hall. But it had been prophesied by a wise woman in those parts that no land that had been taken from the monks would prosper. And, because all the jurats, bailiffs, and water-wardens had been hanged either on the one part or the other and no more had been appointed, at about that time the sewers began to clog up, the lands to swamp, murrain and fluke to strike the beasts and the sheep, and night mists to blight the grain and the fruit blossoms. So that even Throckmorton had little good of his wealth and lands.
@@ -52,13 +51,12 @@ Each time that Mary Hall came into this home of hers her heart sank lower; for e
 “And surely,” she would cry out at times, “God created me for other guesswork than this!”
 
 ===Chinese===
+
 那座老农舍是木构的，东一处西一处披挂着瓦，底下衬着砖基；她在旁边添盖了一间堂屋，好让老人家们整日安坐。堂屋编枝为壁，外敷泥土，外面刷得雪白，茅草几乎苫到地皮，同垦荒汉的窝棚没有两样；四壁几乎绕了一圈全是木橱，橱下设着坐柜，柜面教常坐的人磨得溜光——此乃荷兰式样，因为林肯郡那地方同荷兰人往来极多。屋里有一张巨桌，用的是波士顿（Boston）附近一株大橡树的整块板材，一家人都在这里用饭；炉膛上方，另悬着同一株橡树的又一块板材。她那瘦小年迈的继婆母坐在一把蒙着羊皮的绒椅里，日夜坐在那里，因震颤麻痹症浑身发抖；她时不时发出一声凄厉怪异的尖叫，活像刺猬的叫唤，却从不说话，由爱德华·霍尔的一个矮小畸陋的私生子用勺子喂食。老继公公总坐在她对面；他的两腿不听使唤，脑袋却永远僵直地拧向门口，仿佛在张望，其实那不过是风湿作祟。为了补上老伴的哑，只要这层屋里有个人影，他便絮叨个没完；可他说的永远是林肯郡土话，玛丽·霍尔几乎听不懂，说实话，她也早已不去听了。他讲那些被遗忘的洪水与耕作、古老的集市、早已没入水底的田界，讲爱德华四世到波士顿的那一回巡幸，讲自己如何因为口舌便给、家世古老，被圣拉德贡德会众众人推举出来，把三只银马掌捧到国王手里。他背后立着一座带围栏搁板的大碗橱，搁板上摆着少许白镴器皿和许多供雇农吃饭的木碗。右手一扇漆成黑色的门，下去通到老宅底下的地窖。另一扇门由铁条做成，挂着从老修道院拆来的大锁，通进老宅，丫头们和雇农们睡在里面。这门白日总敞着，天黑便落锁。因为雇农们被看作畜生般的莽汉，一到夜里便野性发作，如同野兽；所以哪怕他们肯饶过主人的喉咙——这多半靠不住——那寒碜地窖里的腌肉、干鱼、蜂蜜酒、蜜白酒和苹果酒，他们断然是不会放过的。地面是夯实的黏土，湿漉漉地渗着潮气，上头铺了灯芯草，满屋一股霉烂气味。厚重的门后是防贼的粗大门闩与横杠；椽木的顶棚低得她走过屋地时头发便扫着它。窗上没有玻璃，绷着薄薄的发红羊皮，像羊皮纸似的。楼梯口立着一道小栅门，为的是拦狗——家里狗多，又大又凶，防强盗也防雇农——不让它们上楼进屋。
 
 玛丽·霍尔每回走进自己这个家，心便再往下沉一分：屋角的柱子一日比一日歪斜，木橱鼓胀，门懒怠得不肯关也不肯开。屋外的田地越淹越广，土性越种越酸，羊不肯吃食，或是死于肝蛭。
 
-「千真万确，」她有时会失声喊道，「上帝造我，原为的是另一种营生，断不是这般光景！」
-
----
+「千真万确，」她有时会失声喊道，「天主造我，原为的是另一种营生，断不是这般光景！」
 
 ===Original===
 At nights she was afraid, and shivered at the thought of the fens and the black and trackless worlds all round her; and the ravens croaked, nighthawks screamed, the dog-foxes cried out, and the flames danced over the swampy grounds. Her mirror was broken on the night that they hanged her husband: she had never had another but the water in her buckets, so that she could not tell whether she had much aged or whether she were still brown-haired and pink-cheeked, and she had forgotten how to laugh, and was sure that there were crow’s-feet about her eyelids.

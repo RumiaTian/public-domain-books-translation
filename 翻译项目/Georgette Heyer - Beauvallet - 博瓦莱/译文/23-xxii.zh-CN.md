@@ -58,7 +58,7 @@ Joshua did good work there while Sir Nicholas washed the travel-stains from his 
 ===Chinese===
 “咱们的路呢？”尼古拉斯爵士把胡子梳出个尖，插口问道。“你可探出路线了？”
 
-“您只管放心，主人。往后还得翻山越岭走些野路，不过我打听下来，有一条还算像样的道，能一直通到比利亚诺瓦（Villanova）。您问我怎样探出这消息，又不泄露不该让酒保听去的事？简单得很，老爷。我扯着嗓子抱怨，说这一带除了这条道再没第二条。我说，在南方，路可就方便多啦。这话把咱们那位呆子激得来了劲，我敢担保。‘嗬！’他说，‘我告诉你，大宅以东十来英里有条路，一头接上驿道；还有一条，打林中那座猎庄边上过，直通比利亚诺瓦。’
+“您只管放心，主人。往后还得翻山越岭走些野路，不过我打听下来，有一条还算像样的道，能一直通到比利亚诺瓦（Villanova）。您问我怎样探出这消息，又不泄露不该让酒保听去的事？简单得很，老爷。我扯着嗓子抱怨，说这一带除了这条道再没第二条。我说，在南方，路可就方便多啦。这话把咱们那位呆子激得来了劲，我敢担保。‘嗬！’他说，‘我告诉你，大宅以东十来英里有条路，一头接上驿道；还有一条，打林中那座猎庄边上过，直通比利亚诺瓦。’”
 
 ===Original===
 “We found Villanova on the map,” said Sir Nicholas. “What is this hunting-lodge?”
@@ -86,7 +86,7 @@ Joshua shook his head severely. “This is no way to go to work, master. What, d
 
 尼古拉斯爵士从椅子上站起来。他眼睛一亮。“嗐，我也想知道呢，约书亚，”他坦白地说。
 
-约书亚严厉地摇头。“这可不是办事的章法，主人。什么，您莫非想今夜就把那位高贵的夫人拐走，肚里却连个准主意都没有？”
+约书亚严厉地摇头。“这可不是办事的章法，主人。什么，您莫非想今夜就把那位高贵的小姐拐走，肚里却连个准主意都没有？”
 
 ===Original===
 “I know not. I’ve a-many plans, but I move in the dark, my friend, and I have need to nose about a little. Maybe I shall get her off tonight, if opportunity serves; maybe I shall hold my hand for a while. We will take the horses in case of need. See a fresh pair saddled, and tell what lie leaps most readily to your tongue.”

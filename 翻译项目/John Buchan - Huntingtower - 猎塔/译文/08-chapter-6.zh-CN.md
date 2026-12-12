@@ -58,13 +58,15 @@ Meantime Dickson was bumping along the moor-road on the back of the post-cart. H
 “Ay, the kist is no’ mine. It’s my auntie’s. She’s a kind body, and nothing would serve but she must pack a box for me to take back. Let me see. There’s a baking of scones; three pots of honey and one of rhubarb jam﻿—she was aye famous for her rhubarb jam; a mutton ham, which you can’t get for love or money in Glasgow; some homemade black puddings and a wee skim-milk cheese. I doubt I’ll have to take a cab from the station.”
 
 ===Chinese===
-“可不，箱子不是俺的，是俺姨妈的。她是个热心人，非要给俺装一箱东西叫俺带回去不可。俺数数啊。一炉烤饼；三罐蜂蜜、一罐大黄酱——她的大黄酱向来是有名的；一只羊腿火腿，这玩意儿在格拉斯哥出多大价钱也买不着；几根自家做的血肠，还有一小块脱脂奶奶酪。俺看俺到了车站，怕是得叫辆车才行。”
+
+“可不，箱子不是俺的，是俺姨妈的。她是个热心人，非要给俺装一箱东西叫俺带回去不可。俺数数啊。一炉烤饼；三罐蜂蜜、一罐大黄酱——她的大黄酱向来是有名的；一只羊腿火腿，这玩意儿在格拉斯哥出多大价钱也买不着；几根自家做的血肠，还有一小块脱脂奶酪。俺看俺到了车站，怕是得叫辆车才行。”
 
 ===Original===
 Dobson appeared satisfied, lit a short pipe and relapsed into meditation. The long uphill road, ever climbing to where far off showed the tiny whitewashed buildings which were the railway station, seemed interminable this morning. The aged postman addressed strange objurgations to his aged horse and muttered reflections to himself, the innkeeper smoked, and Dickson stared back into the misty hollow where lay Dalquharter. The southwest wind had brought up a screen of rain clouds and washed all the countryside in a soft wet grey. But the eye could still travel a fair distance, and Dickson thought he had a glimpse of a figure on a bicycle leaving the village two miles back. He wondered who it could be. Not Heritage, who had no bicycle. Perhaps some woman who was conspicuously late for the train. Women were the chief cyclists nowadays in country places.
 
 ===Chinese===
-多布森像是信了，点上一只短烟斗，重新陷入沉思。那条长长的上坡路一路攀升，通向远处那一小片刷白的房子——那就是火车站——今天早晨它显得漫长得没有尽头。年老的邮夫对他那匹同样年老的骂出一串古怪的粗话，又自顾自咕哝着盘算；客栈店主吸着烟，迪克森则回望雾气迷蒙的洼地，达尔夸特就卧在那里面。西南风送来一道雨幕，把整个乡野洗成一片柔和的湿灰。但目力仍能望出好远，迪克森觉得，他瞥见两英里外有个人影骑着自行车出了村子。他纳闷那会是谁。不会是赫里蒂奇，他没有自行车。也许是哪个赶火车眼看要迟到的女人。如今在乡下，骑自行车的主力就是女人家。
+
+多布森像是信了，点上一只短烟斗，重新陷入沉思。那条长长的上坡路一路攀升，通向远处那一小片刷白的房子——那就是火车站——今天早晨它显得漫长得没有尽头。年老的邮夫对他那匹同样年老的马骂出一串古怪的粗话，又自顾自咕哝着盘算；客栈店主吸着烟，迪克森则回望雾气迷蒙的洼地，达尔夸特就卧在那里面。西南风送来一道雨幕，把整个乡野洗成一片柔和的湿灰。但目力仍能望出好远，迪克森觉得，他瞥见两英里外有个人影骑着自行车出了村子。他纳闷那会是谁。不会是赫里蒂奇，他没有自行车。也许是哪个赶火车眼看要迟到的女人。如今在乡下，骑自行车的主力就是女人家。
 
 ===Original===
 Then he forgot about the bicycle and twisted his neck to watch the station. It was less than a mile off now, and they had no time to spare, for away to the south among the hummocks of the bog he saw the smoke of the train coming from Auchenlochan. The postman also saw it and whipped up his beast into a clumsy canter. Dickson, always nervous about being late for trains, forced his eyes away and regarded again the road behind them. Suddenly the cyclist had become quite plain﻿—a little more than a mile behind﻿—a man, and pedalling furiously in spite of the stiff ascent.﻿ ﻿… It could only be one person﻿—Léon. He must have discovered their visit to the House yesterday and be on the way to warn Dobson. If he reached the station before the train, there would be no journey to Glasgow that day for one respectable citizen.

@@ -236,7 +236,7 @@ Why, if things were like this, had remorse and anxiety for Miriam been implanted
 “One does,” said Mr.-Polly, and she left him to his thoughts.
 
 ===Chinese===
-「我想来一只鸡蛋，」波利先生说。「我来两只吧。我有种说不出的感觉——像是需要人扶一把、提提气似的。……这位波利先生，不是个特别好的种吧？」
+「我想来一只鸡蛋，」波利先生说。「我来两只吧。我有种说不出的感觉——像是得吃点东西撑撑身子、提提气似的。……这位波利先生，不是个特别好的种吧？」
 
 「他是个*磨人*的丈夫，」安妮说。「我常可怜我姐姐。他就是那一号的——」
 
@@ -616,7 +616,7 @@ They said no more, but sat on in the warm twilight until at last they could scar
 
 波利先生隔了好一会儿才答话。「等我成了鬼，我就时时来这里。」他答道。
 
-「那可要坏了别处人的兴致。」胖女人说着，撇下她的道德操心，换了个更投缘的角度。
+「那可要坏了别人的兴致。」胖女人说着，撇下她的道德操心，换了个更投缘的角度。
 
 「我那种鬼，坏不了。」波利先生从又一阵长沉默里冒出来说。「我会是一种半透亮的感觉——就是温温软软、暖暖和和的那样。……」
 

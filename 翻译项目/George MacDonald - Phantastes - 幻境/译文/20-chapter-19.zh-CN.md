@@ -49,12 +49,13 @@ As I continued to weep, she gently disengaged herself, and, taking a spoon, put 
 > *All alone I lie:*
 
 ===Chinese===
+
 > 阿格洛维尔爵士（Sir Aglovaile）骑行过教堂墓地；
-> *唱吧，我孤零零地躺着：*
+> 唱吧，我孤零零地躺着：
 > 他一路纵辔前行，全不在意
-> *孤零零地，在高天之上。*
+> 孤零零地，在高天之上。
 > 他的骏马惊侧，惶恐腾跃；
-> *我孤零零地躺着：*
+> 我孤零零地躺着：
 
 ===Original===
 > His cry might have wakened the dead men near,
@@ -65,8 +66,9 @@ As I continued to weep, she gently disengaged herself, and, taking a spoon, put 
 > Still in his place, like a horse of wood,
 
 ===Chinese===
+
 > 它的嘶鸣简直能惊醒近旁的死人，
-> *孤零零地，在高天之上。*
+> 孤零零地，在高天之上。
 > 正是那些躺在他脚边的死人，
 > 一个个裹着霉烂的裹尸布；
 > 但他勒住马、踢上马刺，直到那马
@@ -97,12 +99,13 @@ As I continued to weep, she gently disengaged herself, and, taking a spoon, put 
 > *A sigh too much, or a kiss too long,*
 
 ===Chinese===
+
 > 上面是影子，下面是尸身，
 > 都在迟缓的月光里躺着睡沉。
 > 于是她唱起来，像一阵秋风的呜咽
 > 掠过收割后剩下的麦茬：
-> *唉，事情多么容易走错！*
-> *一声叹息多了，或一个吻长了，*
+> 唉，事情多么容易走错！
+> 一声叹息多了，或一个吻长了，
 
 ===Original===
 > *And there follows a mist and a weeping rain,*
@@ -113,12 +116,13 @@ As I continued to weep, she gently disengaged herself, and, taking a spoon, put 
 > *And the summer night is a winter day.*
 
 ===Chinese===
-> *便有一片迷雾、一场哭泣的雨跟随而来，*
-> *而人生再不复从前。*
-> *唉，事情要走得对又是多么艰难！*
-> *在夏夜里守望是难的，*
-> *因为叹息总要来，吻总要停留，*
-> *而夏夜原是一个冬日。*
+
+> 便有一片迷雾、一场哭泣的雨跟随而来，
+> 而人生再不复从前。
+> 唉，事情要走得对又是多么艰难！
+> 在夏夜里守望是难的，
+> 因为叹息总要来，吻总要停留，
+> 而夏夜原是一个冬日。
 
 ===Original===
 > "Oh, lovely ghosts my heart is woe,
@@ -443,10 +447,11 @@ As I continued to weep, she gently disengaged herself, and, taking a spoon, put 
 > *And life is never the same again.*
 
 ===Chinese===
-> *唉，事情多么容易走错！*
-> *一声叹息多了，或一个吻长了，*
-> *便有一片迷雾、一场哭泣的雨跟随而来，*
-> *而人生再不复从前。*
+
+> 唉，事情多么容易走错！
+> 一声叹息多了，或一个吻长了，
+> 便有一片迷雾、一场哭泣的雨跟随而来，
+> 而人生再不复从前。
 
 ===Original===
 This was one of the simplest of her songs, which, perhaps, is the cause of my being able to remember it better than most of the others.
@@ -537,8 +542,9 @@ I stood in a lordly hall, where, by a blazing fire on the hearth, sat a lady, wa
 Her soft fingers speedily overcame the hard clasp of his helmet; one by one she undid the buckles of his armor; and she toiled under the weight of the mail, as she *would* carry it aside. Then she unclasped his greaves, and unbuckled his spurs; and once more she sprang into his arms, and laid her head where she could now feel the beating of his heart. Then she disengaged herself from his embrace, and, moving back a step or two, gazed at him. He stood there a mighty form, crowned with a noble head, where all sadness had disappeared, or had been absorbed in solemn purpose. Yet I suppose that he looked more thoughtful than the lady had expected to see him, for she did not renew her caresses, although his face glowed with love, and the few words he spoke were as mighty deeds for strength; but she led him towards the hearth, and seated him in an ancient chair, and set wine before him, and sat at his feet.
 
 ===Chinese===
+
 「哦，我的爱人，你回来了，我真是有福。」
-她柔软的手指很快就胜过了他头盔上坚硬的搭扣；她一件一件解开他铠甲的扣环；她在锁子甲的重压下吃力地撑着，仿佛她*定*要把它搬到一旁。然后她解开他的胫甲，褪下他的马刺；再一次扑进他的怀里，把头贴在她此刻能听见他心跳的地方。随后她从他怀抱里脱出身来，退后一两步，凝视着他。他站在那里，一个伟岸的身形，顶着高贵的头颅，一切悲哀都已消失，或者已被庄严的决心吸收。不过我想，他看上去比贵妇预想的更多了几分沉思，因为她没有重新爱抚他，虽然他脸上焕发着爱，而他说的寥寥数语，其力量堪比赫赫战功；她把他引到炉边，让他在一把古旧的椅子上坐下，把酒摆在他面前，自己坐在他的脚边。
+她柔软的手指很快就胜过了他头盔上坚硬的搭扣；她一件一件解开他铠甲的扣环；她在锁子甲的重压下吃力地撑着，仿佛她定要把它搬到一旁。然后她解开他的胫甲，褪下他的马刺；再一次扑进他的怀里，把头贴在她此刻能听见他心跳的地方。随后她从他怀抱里脱出身来，退后一两步，凝视着他。他站在那里，一个伟岸的身形，顶着高贵的头颅，一切悲哀都已消失，或者已被庄严的决心吸收。不过我想，他看上去比贵妇预想的更多了几分沉思，因为她没有重新爱抚他，虽然他脸上焕发着爱，而他说的寥寥数语，其力量堪比赫赫战功；她把他引到炉边，让他在一把古旧的椅子上坐下，把酒摆在他面前，自己坐在他的脚边。
 
 ===Original===
 "I am sad," he said, "when I think of the youth whom I met twice in the forests of Fairy Land; and who, you say, twice, with his songs, roused you from the death-sleep of an evil enchantment. There was something noble in him, but it was a nobleness of thought, and not of deed. He may yet perish of vile fear."
@@ -601,10 +607,11 @@ Now I could weep. When she saw me weeping, she sang:
 > 'Tis—*To love, and love, and love.*
 
 ===Chinese===
+
 > 但对那冰冷灰暗的灵魂，
 > 对那像受伤鸽子哀鸣的灵魂，
 > 还剩下什么？残破的碗里剩着一种酒——
-> 那就是——*去爱，再去爱，永远爱。*
+> 那就是——去爱，再去爱，永远爱。
 
 ===Original===
 > Better to sit at the waters' birth,
@@ -635,8 +642,9 @@ I rose from the earth, loving the white lady as I had never loved her before.
 Then I walked up to the door of Dismay, and opened it, and went out. And lo! I came forth upon a crowded street, where men and women went to and fro in multitudes. I knew it well; and, turning to one hand, walked sadly along the pavement. Suddenly I saw approaching me, a little way off, a form well known to me (*well-known!*—alas, how weak the word!) in the years when I thought my boyhood was left behind, and shortly before I entered the realm of Fairy Land. Wrong and Sorrow had gone together, hand-in-hand, as it is well they do. Unchangeably dear was that face. It lay in my heart as a child lies in its own white bed; but I could not meet her.
 
 ===Chinese===
+
 我从地上起来，爱着那位白衣女郎，比从前任何时候都爱她。
-随后我走向那扇畏惧之门，打开它，走了出去。看哪！我出来站在一条拥挤的街上，男男女女成群结队地来来往往。那条街我十分熟悉；我转向一边，郁郁地沿着人行道走去。忽然，我看见不远处的路上，有一个身影朝我走来——那是我十分熟识的身影（*熟识！*——唉，这词多么无力！），那时我自以为少年时代已被抛在身后，不久之后我便踏入了仙境的国度。过错与哀伤曾一同前来，手牵着手——它们本该如此同行。那张脸亲爱如初，永不改变。它安卧在我心里，如一个孩子躺在自己洁白的小床上；可我不能与她相见。
+随后我走向那扇畏惧之门，打开它，走了出去。看哪！我出来站在一条拥挤的街上，男男女女成群结队地来来往往。那条街我十分熟悉；我转向一边，郁郁地沿着人行道走去。忽然，我看见不远处的路上，有一个身影朝我走来——那是我十分熟识的身影（熟识！——唉，这词多么无力！），那时我自以为少年时代已被抛在身后，不久之后我便踏入了仙境的国度。过错与哀伤曾一同前来，手牵着手——它们本该如此同行。那张脸亲爱如初，永不改变。它安卧在我心里，如一个孩子躺在自己洁白的小床上；可我不能与她相见。
 
 ===Original===
 "Anything but that," I said, and, turning aside, sprang up the steps to a door, on which I fancied I saw the mystic sign. I entered—not the mysterious cottage, but her home. I rushed wildly on, and stood by the door of her room.
@@ -650,7 +658,8 @@ Then I walked up to the door of Dismay, and opened it, and went out. And lo! I c
 I opened the door gently, and stood in a great solemn church. A deep-toned bell, whose sounds throbbed and echoed and swam through the empty building, struck the hour of midnight. The moon shone through the windows of the clerestory, and enough of the ghostly radiance was diffused through the church to let me see, walking with a stately, yet somewhat trailing and stumbling step, down the opposite aisle, for I stood in one of the transepts, a figure dressed in a white robe, whether for the night, or for that longer night which lies too deep for the day, I could not tell. Was it she? and was this her chamber? I crossed the church, and followed. The figure stopped, seemed to ascend as it were a high bed, and lay down. I reached the place where it lay, glimmering white. The bed was a tomb. The light was too ghostly to see clearly, but I passed my hand over the face and the hands and the feet, which were all bare. They were cold—they were marble, but I knew them. It grew dark. I turned to retrace my steps, but found, ere long, that I had wandered into what seemed a little chapel. I groped about, seeking the door. Everything I touched belonged to the dead. My hands fell on the cold effigy of a knight who lay with his legs crossed and his sword broken beside him. He lay in his noble rest, and I lived on in ignoble strife. I felt for the left hand and a certain finger; I found there the ring I knew: he was one of my own ancestors. I was in the chapel over the burial-vault of my race. I called aloud: "If any of the dead are moving here, let them take pity upon me, for I, alas! am still alive; and let some dead woman comfort me, for I am a stranger in the land of the dead, and see no light." A warm kiss alighted on my lips through the dark. And I said, "The dead kiss well; I will not be afraid." And a great hand was reached out of the dark, and grasped mine for a moment, mightily and tenderly. I said to myself: "The veil between, though very dark, is very thin."
 
 ===Chinese===
-我轻轻推开门，站在一座庄严的大教堂里。一口深沉的钟正敲响午夜——钟声悸动着、回荡着、漂游着，穿过空旷的殿堂。月光从高侧窗照进来，幽灵般的光辉弥漫在教堂里，恰好让我看见——因为我站在一侧的翼廊里——对面长廊上，一个身穿白袍的身影正款款走来，步态庄严，却有些拖沓蹒跚；那白袍是为今夜而穿，还是为那沉在白昼之下更深处的更长的夜而穿，我说不上来。是她吗？这里是她的寝房吗？我穿过教堂，跟了上去。那身影停下，仿佛登上了一张高床，躺了下来。我来到它躺着的地方，那里隐隐闪着白光。那床是一座坟墓。光太幽惨，看不清楚，但我用手抚过那张脸、那双手、那双脚——它们都裸露着。它们是冷的——它们是大理石，可我认得它们。四周黑了下来。我转身原路折返，但不久便发觉自己已走入一处仿佛是小礼拜堂的地方。我摸索着，寻找门。我摸到的一切都属于死者。我的手落在一位骑士冰冷的卧像上，他双腿交叠躺着，断剑横在身旁。他躺在高贵的安息里，我却在不名誉的纷争中活着。我去摸那只左手和某个指头；我摸到了我认得的那个戒指：他是我自己的先祖。我正站在我家宗族墓穴之上的礼拜堂里。我高声呼唤：「若有什么死人在这里走动，求他们可怜可怜我，因为唉！我还活着；求哪一位死去的女妇人安慰安慰我，因为我在死者的国度里是个异乡人，看不见光。」黑暗中，一个温暖的吻落在我的唇上。我说：「死人吻得多好；我不再害怕了。」一只大手从黑暗中伸出来，握住我的手，片刻，既有力又温柔。我对自己说：「那隔在中间的帷幕，虽然极暗，却也极薄。」
+
+我轻轻推开门，站在一座庄严的大教堂里。一口深沉的钟正敲响午夜——钟声悸动着、回荡着、漂游着，穿过空旷的殿堂。月光从高侧窗照进来，幽灵般的光辉弥漫在教堂里，恰好让我看见——因为我站在一侧的翼廊里——对面长廊上，一个身穿白袍的身影正款款走来，步态庄严，却有些拖沓蹒跚；那白袍是为今夜而穿，还是为那沉在白昼之下更深处的更长的夜而穿，我说不上来。是她吗？这里是她的寝房吗？我穿过教堂，跟了上去。那身影停下，仿佛登上了一张高床，躺了下来。我来到它躺着的地方，那里隐隐闪着白光。那床是一座坟墓。光太幽惨，看不清楚，但我用手抚过那张脸、那双手、那双脚——它们都裸露着。它们是冷的——它们是大理石，可我认得它们。四周黑了下来。我转身原路折返，但不久便发觉自己已走入一处仿佛是小礼拜堂的地方。我摸索着，寻找门。我摸到的一切都属于死者。我的手落在一位骑士冰冷的卧像上，他双腿交叠躺着，断剑横在身旁。他躺在高贵的安息里，我却在不名誉的纷争中活着。我去摸那只左手和某个指头；我摸到了我认得的那个戒指：他是我自己的先祖。我正站在我家宗族墓穴之上的礼拜堂里。我高声呼唤：「若有什么死人在这里走动，求他们可怜可怜我，因为唉！我还活着；求哪一位死去的妇人安慰安慰我，因为我在死者的国度里是个异乡人，看不见光。」黑暗中，一个温暖的吻落在我的唇上。我说：「死人吻得多好；我不再害怕了。」一只大手从黑暗中伸出来，握住我的手，片刻，既有力又温柔。我对自己说：「那隔在中间的帷幕，虽然极暗，却也极薄。」
 
 ===Original===
 Groping my way further, I stumbled over the heavy stone that covered the entrance of the vault: and, in stumbling, descried upon the stone the mark, glowing in red fire. I caught the great ring. All my effort could not have moved the huge slab; but it opened the door of the cottage, and I threw myself once more, pale and speechless, on the couch beside the ancient dame. She sang once more:—

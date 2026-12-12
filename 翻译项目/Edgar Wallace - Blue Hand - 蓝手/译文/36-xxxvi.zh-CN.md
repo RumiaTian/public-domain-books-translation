@@ -22,8 +22,6 @@ Digby nodded. Bronson was an army aviator who had left the service under a cloud
 
 「布朗森会在拉格比城外一块田野里等着。我吩咐他假装作了一次误降。」
 
----
-
 ===Original===
 “Good,” said Digby. “Now you understand that I shall be travelling north in the disguise of an old woman. A car must be waiting a mile short of the station and Fuentes must reach the line with a red hand-lamp and signal the train to stop. When it stops he can clear and by that time I shall be well away. I know Rugby well and this sketch-map will tell you everything.” He handed a sheet of paper to Villa. “The car must be waiting at the end of the lane marked ‘B’ on the plan—the house—is it in good condition?”
 
@@ -34,15 +32,13 @@ Digby nodded. Bronson was an army aviator who had left the service under a cloud
 “What about Bronson?”
 
 ===Chinese===
-「好，」迪格比说，「现在你要明白，我将扮成一个老太太北上车。一辆汽车必须在离车站还有一英里的地方候着，富恩特斯得提着红色手提信号灯到铁路边，打信号叫火车停下。车一停他就可以抽身走人，到那时我早已去得远了。拉格比这地方我很熟，这张草图会把一切都告诉你。」他把一页纸递给比利亚。「汽车必须停在图上标着『B』的那条小巷尽头——那座房子——状况还好吗？」
+「好，」迪格比说，「现在你要明白，我将扮成一个老太太北上。一辆汽车必须在离车站还有一英里的地方候着，富恩特斯得提着红色手提信号灯到铁路边，打信号叫火车停下。车一停他就可以抽身走人，到那时我早已去得远了。拉格比这地方我很熟，这张草图会把一切都告诉你。」他把一页纸递给比利亚。「汽车必须停在图上标着『B』的那条小巷尽头——那座房子——状况还好吗？」
 
 「那块地上倒有一座房子，」比利亚说，「不过是个快塌的破烂架子。」
 
 「再破也破不过肯尼特庄园，」迪格比说，「那正好太合适了。你可以把那姑娘在那儿扣一整夜，第二天早晨再把她带到肯尼特庄园来。我会到场接应。明天下午，就在日落之前，我们就做最后一次飞行，飞往海边。」
 
 「那布朗森怎么办？」
-
----
 
 ===Original===
 “Bronson will have to be settled with,” said Digby, “but you can leave that to me.”
@@ -62,8 +58,6 @@ He had his own views about Bronson which it was not expedient at the moment to d
 
 「这也留给我好了，」迪格比皱着眉说。「你何必这么好奇？我只告诉你一句：我打算把那辆车接上手，连夜赶路。」
 
----
-
 ===Original===
 “Why not take the girl by the car?” demanded the persistent Villa.
 
@@ -82,8 +76,6 @@ He had his own views about Bronson which it was not expedient at the moment to d
 
 「钱就在这儿，」迪格比拍拍腰间说，「你没有理由抱怨。要办的事还多着呢——咱们这场历险，最凶险的还在后头。」
 
----
-
 ===Original===
 For Eunice Weldon the worst was, for the moment, a splitting headache which made it an agony to lift her head from the pillow. She seemed to have passed through the day in a condition which was neither wakefulness nor sleep. She tried to remember what had happened and where she was, but the effort was so painful that she was content to lie with her throbbing head, glad that she was left alone. Several times the thought of Digby Groat came through her mind, but she was so inexplicably confused with Jim Steele that she could not separate the two personalities.
 
@@ -97,8 +89,6 @@ At last it became so unendurable that she groaned, and a voice near her—an anx
 她身在何处，既不知道，也不在乎。她躺着，安安静静——这就够使她满足了。有一回她觉出右臂上一阵尖锐的刺痛，不久想必又睡着了，醒来时头痛如锥刺火烙，仿佛有人正把烧红的钉子一根根钉进她的脑袋。
 
 终于痛得再难忍受，她呻吟出声，身旁响起一个声音——她觉得是个焦灼的声音——说道：
-
----
 
 ===Original===
 “Have you any pain?”
@@ -126,8 +116,6 @@ She swallowed a bitter draught and made a grimace of distaste.
 
 「真难喝。」她说。
 
----
-
 ===Original===
 “Don’t talk,” said the voice. Digby was seriously alarmed at the condition in which he found her when he had returned from a visit of reconnaissance. Her colour was bad, her breathing difficult and her pulse almost imperceptible. He had feared this, and yet he must continue his “treatment.”
 
@@ -146,8 +134,6 @@ Digby heaved a sigh of relief and went back to his work. It was very pleasant wo
 
 迪格比如释重负地舒了口气，回去干他的活计。这活计于他实在愉快：桌上摆满一小包一小包五千元面额的美国金币券——十三匪帮的款项他已顺利提了出来，统统换成了美国钱。他可不想到了巴西，手里攥着一沓因号码已被通报而无处兑现的英国钞票。
 
----
-
 ===Original===
 His work finished, he strapped the belt about his waist and proceeded leisurely to prepare for the journey. A grey wig changed the appearance of his face, but he was not relying upon that disguise. Locking the door, he stripped himself of his clothes and began to dress deliberately and carefully.
 
@@ -161,8 +147,6 @@ It was nearly eight o’clock that night when Eunice returned to consciousness. 
 那天夜里快八点钟，尤妮斯才回过神来。除了一种怎么也解不了的干渴，她倒没有别的苦楚。洗脸架上点着一盏小油灯，屋里光线昏暗；她从床边桌上那杯水里急切地喝了个痛快，随后头一眼惹她注目的，是搭在椅背上的一件银纱晚礼服，美丽极了。接着她看见枕头旁别着一张卡片。那灰色，同她和迪格比初识那阵子收到的不完全一样——迪格比在当地文具店里没能配到十足相像的颜色，可他把黑衣神秘女人传递警讯所用的那种印刷体笔迹，模仿得一丝不差。姑娘读着卡片上的信息，先是茫然不解，继而心口狂跳：有了这张卡片，她自觉安全有了着落。
 
 > 「穿上你在这里找得到的衣服。只要你毫不质疑地服从我，我就保你免遭一场不体面的下场。我会来叫你，但你绝不可同我说话。我们要到北边去，好逃脱迪格比·格罗特。」
-
----
 
 ===Original===
 The message was signed with a rough drawing of the Blue Hand.
@@ -182,8 +166,6 @@ She forgot her raging thirst, almost forgot her weakness, as with trembling hand
 
 「幸好吉姆看不见你这副模样，尤妮斯·韦尔登。」她自语道。一想到吉姆，她便如服了一剂补药，如受了一记鞭策。
 
----
-
 ===Original===
 Her man! How she had hurt him. She stopped suddenly in the act of brushing her hair. She remembered their last interview. Jim said she was the daughter of Lady Mary Danton! It couldn’t be true, and yet Jim had said it, and that gave it authority beyond question. She stared at her reflection, and then the effort of thought made her head whirl again and she sat down.
 
@@ -194,15 +176,13 @@ Her man! How she had hurt him. She stopped suddenly in the act of brushing her h
 The door opened but the visitor did not enter, and she saw, standing on the little landing, a woman in black, heavily veiled, who beckoned to her to follow. She rose unsteadily and moved towards her.
 
 ===Chinese===
-他的人！她伤他伤得多深啊。梳发的手蓦地停住了。她想起他们最后一次会面。吉姆说，她是玛丽·丹顿小姐的女儿！这不可能是真的，可这话是吉姆说的，便不容置疑地有了分量。她怔怔地望着镜中的自己，一番思索又搅得她头晕目眩，只得坐下来。
+她的男人！她伤他伤得多深啊。梳发的手蓦地停住了。她想起他们最后一次会面。吉姆说，她是玛丽·丹顿小姐的女儿！这不可能是真的，可这话是吉姆说的，便不容置疑地有了分量。她怔怔地望着镜中的自己，一番思索又搅得她头晕目眩，只得坐下来。
 
 「不能想，不能想，」她喃喃自语，可种种念头和疑虑、问题和猜测，还是一齐朝她涌来。玛丽·丹顿小姐是她的母亲！她就是到过吉姆公寓的那个女人。门上响起叩门声，她一惊。是迪格比·格罗特？是把她弄到这儿来的迪格比？
 
 「进来。」她有气无力地说。
 
 门开了，来人却没有进门。她看见小楼梯口站着个黑衣女人，罩着厚厚的面纱，正招手唤她跟上。她摇摇晃晃地站起身，朝她走去。
-
----
 
 ===Original===
 “Where are we going?” she asked, and then, “Thank you, thank you a thousand times, for all you are doing for me!”
@@ -222,8 +202,6 @@ It was a dark night; rain was falling heavily and the mews was deserted except f
 
 「不许问话。」她低声道，「你外套上有顶兜帽，拉起来罩住头。」
 
----
-
 ===Original===
 What did it mean? Eunice wondered.
 
@@ -241,8 +219,6 @@ Lady Mary, in her restlessness, had come to Euston to supplement the watch of th
 留心十一点四十五分北行班车的那两个人，见一个穿晚礼服的姑娘由一位服丧的妇人陪着，坐进一节包订的车厢，并不觉得有什么蹊跷。这班车很受那些临行前想看一场戏的伦敦游客欢迎；月台上守望的侦探，专打量每一个有女伴同行的男人，对这晚礼服姑娘和（在他们想来）她的母亲毫不在意。倘若她不是这身装束，他们或许还会看得更仔细些——迪格比·格罗特深谙人性，是个中高手。
 
 玛丽小姐心神不定，也赶到尤斯顿来补侦探们的守望不足；就在尤妮斯入座之前，她刚把一节节车厢连同车里的人挨个检视过一遍。
-
----
 
 ===Original===
 “Sit in the corner,” whispered the “woman,” “and do not look at the platform. I am afraid Groat will be on the lookout for me.”
@@ -262,8 +238,6 @@ The girl obeyed and Lady Mary, walking back, seeing the young girl in evening dr
 
 「如今条条大路都有人盯守，」玛丽小姐平静地说，「他们休想从陆路出伦敦。」
 
----
-
 ===Original===
 At the moment the train, with a shrill whistle, began to move slowly out of the station.
 
@@ -281,8 +255,6 @@ Eunice turned her head to the platform and then with a cry, started up.
 尤妮斯转头望向月台，随即一声惊呼，霍地站了起来。
 
 「哎呀，哎呀，」她失声狂喊，「那不是范恩太太——玛丽小姐吗！我的母亲！」
-
----
 
 ===Original===
 Another instant, and she was dragged back to her seat, and a hateful voice hissed in her ear:

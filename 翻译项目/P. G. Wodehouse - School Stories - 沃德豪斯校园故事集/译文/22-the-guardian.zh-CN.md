@@ -92,6 +92,7 @@ Tom (comprehensively): “G’bye.”
 The train left the station.
 
 ===Chinese===
+
 「好的。」
 
 「埃克尔顿跟哈利伯里（Haileybury）比赛的时候言语一声，我来看你。这场比赛我是要看的。」
@@ -109,8 +110,6 @@ The train left the station.
 汤姆（一总地）：「再会。」
 
 火车驶出了车站。
-
----
 
 ===Original===
 Kennedy, the head of Dencroft’s, said that when he wanted his study turned into a beastly furnace, he would take care to let Spencer know. He pointed out that just because it was his habit to warm the study during the winter months, there was no reason why Spencer should light the gas stove on an afternoon in the summer term when the thermometer was in the eighties. Spencer thought he might want some muffins cooked for tea, did he? Kennedy earnestly advised Spencer to give up thinking, as Nature had not equipped him for the strain. Thinking necessitated mental effort, and Spencer, in Kennedy’s opinion, had no mind, but rubbed along on a cheap substitute of mud and putty.
@@ -174,6 +173,7 @@ Spencer perpended.
 And the trivial matter of Thomas B. A. Shearne was shelved.
 
 ===Chinese===
+
 「那你最好这就去见见他，也算把差事交代过去了。」
 
 斯宾塞默运神思。
@@ -189,8 +189,6 @@ And the trivial matter of Thomas B. A. Shearne was shelved.
 「我说，菲普斯，」斯宾塞哀声说道，「犯不着装傻，你知道的。」
 
 于是，托马斯·B·A·谢恩这桩无足轻重的小事，便被束之高阁了。
-
----
 
 ===Original===
 Thomas, as he had stated in his letter to his mother, was exceedingly happy at Eckleton, and getting on very nicely indeed. It is true that there had been one or two small unpleasantnesses at first, but those were over now, and he had settled down completely. The little troubles alluded to above had begun on his second day at Blackburn’s. Thomas, as the reader may have gathered from his glimpse of him at the station, was not a diffident youth. He was quite prepared for anything Fate might have up its sleeve for him, and he entered the junior day-room at Blackburn’s ready for emergencies. On the first day nothing happened. One or two people asked him his name, but none inquired what his father was—a question which, he had understood from books of school life, was invariably put to the new boy. He was thus prevented from replying “coolly, with his eyes fixed on his questioner’s”: “A gentleman. What’s yours?” and this, of course, had been a disappointment. But he reconciled himself to it, and on the whole enjoyed his first day at Eckleton.
@@ -246,6 +244,7 @@ Yes, said Burge, interrogated on the point five minutes later, he *had* had enou
 That evening he wrote to his mother and, thanking her for kind inquiries, stated that he was not being bullied. He added, also in answer to inquiries, that he had not been tossed in a blanket, and that—so far—no Hulking Senior (with scowl) had let him down from the dormitory window after midnight by a sheet, in order that he might procure gin from the local public-house. As far as he could gather, the seniors were mostly teetotallers. Yes, he had seen Spencer several times. He did not add that he had seen him from a distance.
 
 ===Chinese===
+
 至此，这件事可以说正式开场了。
 
 是的——五分钟后被问及这一节时，伯奇承认，他*确实*是受够了。
@@ -253,8 +252,6 @@ That evening he wrote to his mother and, thanking her for kind inquiries, stated
 「很好，」托马斯和颜悦色地说。「要手帕吗？」
 
 那天晚上他给母亲写信，多谢慈亲关怀备至的垂问，并声明自己并未受人欺凌。他还补充——同样作为对垂问的答复——说自己没有被兜在毯子里抛荡过，而且——迄今为止——也不曾有哪位凶巴巴的高年级学长（蹙眉状）在半夜过后用一条床单把他从宿舍窗口缒下去，好让他去本地酒馆沽杜松子酒。据他所能探得的风声，高年级生大多是滴酒不沾的。是的，斯宾塞他倒是见过好几回。他没有补充说明：自己都是打老远见的。
-
----
 
 ===Original===
 “I’m so glad I asked Mrs. Davy to get her nephew to look after Tom,” said Mrs. Shearne, concluding the reading of the epistle at breakfast. “It makes such a difference to a new boy having somebody to protect him at first.”

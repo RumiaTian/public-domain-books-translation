@@ -29,7 +29,7 @@ There were two cheques from magazines. Life was very pleasant, in a quiet uneven
 ===Original===
 I looked again. The President was explaining that he had intended no discourtesy to Sir Thomas Lipton by declining to attend the Seawanhaka-Corinthian Yacht Club dinner; Major Delmar had failed to beat Lou Dillon’s time, on the same track; the National Dressmakers’ Association had declared that the kangaroo walk and Gibson shoulders would shortly be eschewed by all really fashionable women; and these matters were more interesting, of course, but certainly no cause for excitement. Well, I reflected, no news was good news proverbially; and I was content to let the axiom pass.
 ===Chinese===
-我又看了一眼。校长正在解释：他谢绝出席西瓦纳卡-科林斯游艇俱乐部的晚宴，对托马斯·立顿爵士实无半分不敬之意；德尔马少校在同一跑道上，仍未能跑赢卢·狄龙创下的纪录；全国女服裁缝协会已经宣布：凡真正时髦的女性，不久都将摒弃袋鼠步态与吉布森肩膀；这些事情自然更有意趣，却断然算不上激动的理由。好吧，我心想，俗话说的，没有消息便是好消息；这条公理，我也乐得放它过关。
+我又看了一眼。总统正在解释：他谢绝出席西瓦纳卡-科林斯游艇俱乐部的晚宴，对托马斯·立顿爵士实无半分不敬之意；德尔马少校在同一跑道上，仍未能跑赢卢·狄龙创下的纪录；全国女服裁缝协会已经宣布：凡真正时髦的女性，不久都将摒弃袋鼠步态与吉布森肩膀；这些事情自然更有意趣，却断然算不上激动的理由。好吧，我心想，俗话说的，没有消息便是好消息；这条公理，我也乐得放它过关。
 
 ===Original===
 In fine, there was nothing to worry over anywhere. And the book was going to be good, quite astonishingly good. …

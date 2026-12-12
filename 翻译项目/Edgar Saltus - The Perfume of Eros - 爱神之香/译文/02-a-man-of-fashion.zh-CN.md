@@ -53,7 +53,7 @@ Again the portière was drawn. A voice announced:
 
 ===Chinese===
 一位年轻女子以地道纽约姑娘那般迷人的仪态走了进来。她高挑、苗条，一张脸是往昔纪念册里才见得着的那种——那些可爱之物，如今正如许许多多别的可爱之物一样，再也见不着了。
-她走向起身相迎的洛夫特斯太太时，浅浅行了個礼。
+她走向起身相迎的洛夫特斯太太时，浅浅行了个礼。
 「西尔维娅，你能来真是太好了。你母亲身体可好？」
 门帷又被拉开。一个声音通报：
 「普莱斯小姐。」
@@ -71,7 +71,7 @@ On the heels of Annandale came a cousin of Miss Waldron, a lawyer by trade, a ma
 洛夫特斯如食人族一般，把这道可口的倩影上上下下打量了一番。他恨不得把它吃了。
 「安南代尔先生。」那声音通报。
 一个高大、金发的男子走了进来，唇上一抹骑兵式的髭，神情和蔼而漫无目的。
-「梅兰希吞·奥尔（Melanchthon Orr）先生。」
+「梅兰希顿·奥尔（Melanchthon Orr）先生。」
 紧随安南代尔之后进来的，是沃尔德伦小姐的一位表兄——以律师为业，一张斗牛犬般的脸，却偏偏生得讨人喜欢。
 
 ===Original===
@@ -92,7 +92,7 @@ Bombarded by sudden questions Orr gazed calmly about.
 “Did she say whom I am to marry?” Fanny Price asked, smiling, as she spoke, at Royal.
 
 ===Chinese===
-「我怎么知道？米兰达告诉我的。通灵师米兰达。这条消息她收了我五块钱。你们若肯补给我，我一点不介意。相反，还求之不得。您瞧，洛夫特斯太太，」奥尔转向女主人补道，「我去她那儿时，碰巧口袋里揣着您今夜这份盛情邀请，她正想要件什么东西来感应，我便把它给了她。她把它贴在额头上，说：『我看见你在一位置高雅致的太太家』——那就是您了，洛夫特斯太太；是的，毫无疑问——『在座有两位年轻小姐，一白一黑，两位先生；其中一位先生永不娶亲，但那位肤色深的年轻小姐两年内出嫁，肤色浅的一年之内。五块钱。谢谢。下一位。』」
+「我怎么知道？米兰达告诉我的。通灵师米兰达。这条消息她收了我五块钱。你们若肯补给我，我一点不介意。相反，还求之不得。您瞧，洛夫特斯太太，」奥尔转向女主人补道，「我去她那儿时，碰巧口袋里揣着您今夜这份盛情邀请，她正想要件什么东西来感应，我便把它给了她。她把它贴在额头上，说：『我看见你在一位雅致的太太家』——那就是您了，洛夫特斯太太；是的，毫无疑问——『在座有两位年轻小姐，一白一黑，两位先生；其中一位先生永不娶亲，但那位肤色深的年轻小姐两年内出嫁，肤色浅的一年之内。五块钱。谢谢。下一位。』」
 「除了说我是『雅致的太太』之外，她没再说我别的？」洛夫特斯太太带着一丝痛苦的笑、声音尖尖地问。
 「她可说我要嫁的是谁？」范妮·普莱斯问，说这话时朝罗伊尔笑着。
 
@@ -105,7 +105,7 @@ Bombarded by sudden questions Orr gazed calmly about.
 Orr raised a finger. “Jest if you will. But beliefs are a great comfort, or would be among people like you who have none except in fashion, and there is the oddity of it, for belief in this sort of thing is very fashionable now, particularly in London. Yes, indeed, Lady Cloden—you remember her, she was Clara Hastings—well, she went to a spook in Tottenham Court Road, and the spook told her that she would have twins. Immediately she had herself insured. In London, you know, you can be insured against anything. The twins appeared and she got £5,000. Belief in this sort of thing is therefore not merely fashionable but convenient.”
 
 ===Chinese===
-「可是，梅兰希吞，你总不至于信这些罢？」西尔维娅正色道。
+「可是，梅兰希顿，你总不至于信这些罢？」西尔维娅正色道。
 「他当然不信。」洛夫特斯叫起来，「他什么都不信。你信么，奥尔？」
 「我信的事情可多了。」这位律师答，「我恰好有三百六十五条信念——一年里每天一条。」
 「那二月二十九日来的时候你怎么办？」范妮说。

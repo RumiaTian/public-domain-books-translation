@@ -129,7 +129,7 @@ For now the untuneful trump shall grate no more;
 
 我起步迎候，怡人的和平，欢呼你的欣然重归。
 
-盖因刺耳喧嚣的军号此刻不再刺耳嘶鸣；
+盖因失调喧嚣的军号此刻不再刺耳嘶鸣；
 
 ===Original===
 
@@ -1291,7 +1291,7 @@ When your own self-excited sense affords
 
 直至某座巍峨的潘巴马卡山峰终现，
 
-成为水汪洋荒原上一座隐约孤独的孤岛，
+成为汪洋荒原上一座隐约孤寂的岛屿，
 
 哀悼他所有化作碎屑抛掷的次级山峦，
 
@@ -1953,7 +1953,7 @@ Tobago’s plant its leaf expanding yields,
 
 商旅队伍运送着沉重的货物；
 
-皮毛、毛皮、药材以及内陆疆域
+裘皮、生皮、药材以及内陆疆域
 
 一切土生物资皆顺流运往滩岸。
 
@@ -2133,7 +2133,7 @@ So the bright galaxy o’er heaven displays
 
 哈佛、耶鲁与普林斯顿使大地生辉，
 
-佩恩的殿堂以欢欣迎候其青年学子，
+宾恩的殿堂以欢欣迎候其青年学子，
 
 在詹姆斯河畔弗吉尼亚的缪斯诗神聚首，
 
@@ -2401,7 +2401,7 @@ Breaks down the former frightful bounds of Art;
 
 为指引水手漫游的航程，
 
-看戈弗雷之镜（glass45）反转白昼的光束。
+看戈弗雷之镜45反转白昼的光束。
 
 他举起的象限仪向眼眸呈现
 
@@ -2411,7 +2411,7 @@ Breaks down the former frightful bounds of Art;
 
 距离固定地极的每处精微刻度。
 
-韦斯特（West46）以自身伟大灵魂温暖画布，
+韦斯特46以自身伟大灵魂温暖画布，
 
 创造、启发并赋人类形体以激情，
 

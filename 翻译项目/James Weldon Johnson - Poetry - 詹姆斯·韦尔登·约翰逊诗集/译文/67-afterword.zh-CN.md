@@ -1,3 +1,5 @@
+## Afterword / 跋
+
 ===Original===
 If homely virtues draw from me a tune
 In happy jingle or a half-sad croon;
@@ -11,7 +13,7 @@ Or burn like beacon fires from out the dark,
 Or speed like arrows, swift and sure, to the mark.
 
 ===Chinese===
-若是朴素的德行引我从胸中引出一支曲调，
+若是朴素的德行从我胸中引出一支曲调，
 或作欢快的短歌，或作半含忧伤的低吟；
 或是阴燃不熄的未来激励我的手，
 去拨响先知的预言之琴；

@@ -112,7 +112,7 @@ I was down—as the phrase runs—in the twinkling of a bedpost. On which side o
 “—For I am sure,” the girl continued, “that I—that Margaret, I should say—would not object in the least to your seeing the gardens, since they interest you so tremendously. I’m Avis Beechinor, you know—Miss Hugonin’s cousin. So, if you like, we will consider that a proper introduction, Mr. Townsend, and I will show you the gardens, if—if you really care to see them.”
 
 ===Chinese===
-「——因为我确信，我——呃，该说玛格丽特（Margaret）——准不会有一丝一毫介意您来游园，既然您对园子的兴味这样浓。我是艾维斯·比奇诺（Avis Beechinor），您知道——休戈宁小姐的表妹。那么，您若愿意，咱们便不妨把方才这番话当作一场正式的引见，汤森先生，由我领您游园——倘若——倘若您当真想看的话。」
+「——因为我确信，我——呃，该说玛格丽特（Margaret）——准不会有一丝一毫介意您来游园，既然您对园子的兴味这样浓。我是艾维斯·比奇诺（Avis Beechinor），您知道——休戈宁小姐的表亲。那么，您若愿意，咱们便不妨把方才这番话当作一场正式的引见，汤森先生，由我领您游园——倘若——倘若您当真想看的话。」
 
 ===Original===
 My face, I must confess, had fallen slightly. Up to this moment, I had not a suspicion but that it was Miss Hugonin I was talking to: and I now reconsidered, with celerity, the information Byam had brought me from Selwoode.
@@ -124,7 +124,7 @@ My face, I must confess, had fallen slightly. Up to this moment, I had not a sus
 “For, when I come to think of it,” I reflected, “he simply said she was older than Miss Hugonin. I embroidered the tale so glibly for Peter’s benefit that I was deceived by my own ornamentations. I had looked for corkscrew ringlets and false teeth agleam like a new bathtub in Miss Hugonin’s cousin—not an absolutely, supremely, inexpressibly unthinkable beauty like this!” I cried, in my soul. “Older! Why, good Lord, Miss Hugonin must be an infant in arms!”
 
 ===Chinese===
-「因为细想起来，」我反省道，「他分明只说了她比休戈宁小姐年长。这段话我为了说给彼得听，添枝加叶编得那样顺溜，到头来竟连自己也着了自家花巧的道。我原只当休戈宁小姐这位表妹，该顶着螺旋卷的发圈，一口假牙亮得赛过新浴缸——哪里想得到，竟是这样一位绝对、超绝、难以言传、不可思议的美人！」我在心里喊道。「年长！嗐，老天爷，那位休戈宁小姐岂不还得裹在襁褓里！」
+「因为细想起来，」我反省道，「他分明只说了她比休戈宁小姐年长。这段话我为了说给彼得听，添枝加叶编得那样顺溜，到头来竟连自己也着了自家花巧的道。我原只当休戈宁小姐这位表亲，该顶着螺旋卷的发圈，一口假牙亮得赛过新浴缸——哪里想得到，竟是这样一位绝对、超绝、难以言传、不可思议的美人！」我在心里喊道。「年长！嗐，老天爷，那位休戈宁小姐岂不还得裹在襁褓里！」
 
 ===Original===
 But my audible discourse was prefaced with an eloquent gesture. “If I’d care!” I said. “Haven’t I already told you I was a connoisseur in gardens? Why, simply look, Miss Beechinor!” I exhorted her, and threw out my hands in a large pose of admiration. “Simply regard those yew-hedges, and parterres, and grassy amphitheatres, and palisades, and statues, and cascades, and everything—*everything* that goes to make a formal garden the most delectable sight in the world! Simply feast your eyes upon those orderly clipped trees and the fantastic patterns those flowers are laid out in! Why, upon my word, it looks as if all four books of Euclid had suddenly burst into blossom! And you ask me if I would *care*! Ah, it is evident *you* are not a connoisseur in gardens, Miss Beechinor!”

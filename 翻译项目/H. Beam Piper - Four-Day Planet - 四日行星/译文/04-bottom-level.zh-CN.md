@@ -12,7 +12,7 @@ We borrowed a small handling-lifter and one of the spaceport roustabouts to tow 
 
 按常理，我们本该上去到主城层（Main City Level）等，可汤姆（Tom）的吉普车就停在底层（Bottom Level），他也绝口不提让我们走开、等他把车开上来的话。我也没有提。毕竟那是他的车，他又不是我们雇的司机。再说，我心里已经开始犯好奇了。一颗大得出格的好奇心，本就是每个新闻记者的基本装备之一。
 
-我们借来一辆小型搬运升降车（handling-lifter），又叫了太空港的一个杂工帮我们拖车，把穆雷尔的行李和我的物件装上去，便朝底部的货舱口出发——飞船正在那儿卸货。要装船的货一样也没有，只有邮件，外加阿道夫·洛蒂埃（Adolf Lautier）那类人的旧影片和音乐磁带之类的东西。我们唯一的出口货就是脂蜡（tallow-wax），而且全部运往特拉（地球，Terra）。这批货要等五百小时后，卡纳维拉尔角号（*Cape Canaveral*）从奥丁星（Odin）驶抵时装运。不过除了少数几样奥丁星来的奢侈品，我们进口的一切都来自特拉，佩内明德号（*Peenemünde*）已经开始卸这批货了。我们是搭一块装满弹药的反重力载板（contragravity skid）下来的。我看见穆雷尔好奇地打量那些方形弹药箱，箱子上印着**特拉联邦武装部队**（terran federation armed forces）、**50 毫米，608 型，反车辆兼反人员用，25 发**（50 mm, mk. 608, antivehicle and antipersonnel, 25 rounds）、**超期弹药，仅供练习，不得发放服役**（Overage. Practice only. Not to be issued for service），还有**已检验报废**（inspected and condemned）。猎怪手们通过合作社（Coop）买进这种货色。价钱只有新弹药的一半，可这半点也便宜不到他们头上——差价到史蒂夫·拉维克（Steve Ravick）那儿就戛然而止。穆雷尔没作评论，我和汤姆也没吭声。
+我们借来一辆小型搬运升举车（handling-lifter），又叫了太空港的一个杂工帮我们拖车，把穆雷尔的行李和我的物件装上去，便朝底部的货舱口出发——飞船正在那儿卸货。要装船的货一样也没有，只有邮件，外加阿道夫·洛蒂埃（Adolf Lautier）那类人的旧影片和音乐磁带之类的东西。我们唯一的出口货就是脂蜡（tallow-wax），而且全部运往特拉（地球，Terra）。这批货要等五百小时后，卡纳维拉尔角号（*Cape Canaveral*）从奥丁星（Odin）驶抵时装运。不过除了少数几样奥丁星来的奢侈品，我们进口的一切都来自特拉，佩内明德号（*Peenemünde*）已经开始卸这批货了。我们是搭一块装满弹药的反重力载板（contragravity skid）下来的。我看见穆雷尔好奇地打量那些方形弹药箱，箱子上印着**特拉联邦武装部队**（terran federation armed forces）、**50 毫米，608 型，反车辆兼反人员用，25 发**（50 mm, mk. 608, antivehicle and antipersonnel, 25 rounds）、**超期弹药，仅供练习，不得发放服役**（Overage. Practice only. Not to be issued for service），还有**已检验报废**（inspected and condemned）。猎怪手们通过合作社（Coop）买进这种货色。价钱只有新弹药的一半，可这半点也便宜不到他们头上——差价到史蒂夫·拉维克（Steve Ravick）那儿就戛然而止。穆雷尔没作评论，我和汤姆也没吭声。
 
 ===Original===
 We got off at the bottom of the pit, a thousand feet below the promenade from which I had come aboard, and stopped for a moment. Murell was looking about the great amphitheater in amazement.
@@ -78,7 +78,7 @@ That seemed to interest him more. Maybe his book, if he was really writing one, 
 ===Chinese===
 「哦，不用。我们要去的是底层，那主要是仓储区；不过第二层、第三层上有种蔬菜的水培农场（hydroponic farm），还有产肉的肉培工厂（carniculture plant）——这是从主城层往下数。木材我们也自产，原料是日出后从沼泽里收割的芦苇，加工成纸浆材；本地树木每年只在四个各长两百小时的时段里生长，能出一些好硬木。那种木头我们只用来做家具、枪托一类东西。大陆那边还有几处采矿营地和冶炼厂，雇了我们大约一千人。但在这颗行星上花掉的每一个毫索尔（millisol），追根究底都是从脂蜡的销路里来的——即使不是直接的，也是辗转了二手三手。」
 
-这个话题似乎更让他来劲。也许他那本书——如果他真是在写书的话——打算写成一部芬尼斯经济研究。又或者，他那门不知什么名堂的营生，靠的是跟我们本地生产沾边的东西。我接着给他讲我们的水培农场，讲肉培工厂——想要什么动物组织，那里就能培养什么：特拉的猪牛家禽，弗雷亚星（Freyan）的皱米肉（*zhoumy*），扎拉图斯特拉星的草原兽（*veldtbeest*）……他早已知道，这颗行星上的本土生物，无论动植，特拉人一概没法食用。
+这个话题似乎更让他来劲。也许他那本书——如果他真是在写书的话——打算写成一部芬尼斯经济研究。又或者，他那门不知什么名堂的营生，靠的是跟我们本地生产沾边的东西。我接着给他讲我们的水培农场，讲肉培工厂——想要什么动物组织，那里就能培养什么：特拉的猪牛家禽，弗蕾亚星（Freyan）的卓米肉（*zhoumy*），查拉图斯特拉星的草原兽（*veldtbeest*）……他早已知道，这颗行星上的本土生物，无论动植，特拉人一概没法食用。
 
 「在这儿，鹅肝酱（*paté de foie gras*）你要多少有多少，」我说。「我们的培养槽里就长着一大块鹅肝，直径差不多五十英尺。」
 
@@ -116,11 +116,11 @@ Murell nodded, and we went on. The roustabout who had been following us with the
 Then there was a gun going off in his hand. I didn’t see him reach for it, or where he drew it from. It was just in his hand, firing, and the empty brass flew up and came down on the concrete with a jingle on the heels of the report. We had all stopped short, and the roustabout who was towing the lifter came hurrying up. Murell simply stood gaping at Bish.
 
 ===Chinese===
-穆雷尔点了点头，我们接着往前走。方才拖着升降车跟我们的那个杂工已经停下来，跟几个同行闲聊上了。我们慢慢往前去，不时有一辆车——多是载货卡车——从头顶上方驶过。接着我看见前面比什·韦尔（Bish Ware）坐在一根蜡肠上，正跟一名太空港警察（Spaceport Police）说话。两人都抽着烟，不过这没什么要紧。脂蜡能烧，蜡着起火来也确实是要人命的大事，可它的燃点是 750 摄氏度，比谁的雪茄烟头都烫得多。他准是跟我们走同一条道出来的，我把这一条也记进了「疑点档案」（wonder-why file）。要不了多久，我心里积攒的疑问就会多到互相解答的地步。他看见我们，朝我们挥了挥手，紧接着那太空港警察的脸唰地白得跟我衬衫一个色，一把抓住了比什的胳膊。比什面不改色，只是甩开警察的手，站起身，扔掉雪茄，侧身一纵，跳进了通道。
+穆雷尔点了点头，我们接着往前走。方才拖着升举车跟我们的那个杂工已经停下来，跟几个同行闲聊上了。我们慢慢往前去，不时有一辆车——多是载货卡车——从头顶上方驶过。接着我看见前面比什·韦尔（Bish Ware）坐在一根蜡肠上，正跟一名太空港警察（Spaceport Police）说话。两人都抽着烟，不过这没什么要紧。脂蜡能烧，蜡着起火来也确实是要人命的大事，可它的燃点是 750 摄氏度，比谁的雪茄烟头都烫得多。他准是跟我们走同一条道出来的，我把这一条也记进了「疑点档案」（wonder-why file）。要不了多久，我心里积攒的疑问就会多到互相解答的地步。他看见我们，朝我们挥了挥手，紧接着那太空港警察的脸唰地白得跟我衬衫一个色，一把抓住了比什的胳膊。比什面不改色，只是甩开警察的手，站起身，扔掉雪茄，侧身一纵，跳进了通道。
 
 「穆雷尔！」他厉声大喝。「别动！性命交关，一丝一毫都别动！」
 
-紧接着，他手里就响起了枪声。我没看见他伸手，也没看清他从哪儿拔的枪。枪就那么到了他手里，噼啪开着火，空弹壳飞起，枪声余音未落便叮的一声落在水泥地上。我们全都猛地站住，拖升降车的杂工慌忙赶了上来。穆雷尔只是站在那里，张着嘴呆望比什。
+紧接着，他手里就响起了枪声。我没看见他伸手，也没看清他从哪儿拔的枪。枪就那么到了他手里，噼啪开着火，空弹壳飞起，枪声余音未落便叮的一声落在水泥地上。我们全都猛地站住，拖升举车的杂工慌忙赶了上来。穆雷尔只是站在那里，张着嘴呆望比什。
 
 ===Original===
 “All right,” Bish said, slipping his gun back into a shoulder holster under his coat. “Step carefully to your left. Don’t move right at all.”
@@ -168,7 +168,7 @@ The pilot and his helper were both jackleg medics, at least as far as first aid.
 By this time, between the shot and the siren, quite a crowd had gathered, and everybody was having a nice little recrimination party. The labor foreman was chewing the cop out. The warehouse superintendent was chewing him out. And somebody from the general superintendent’s office was chewing out everybody indiscriminately, and at the same time mentioning to me that Mr. Fieschi, the superintendent, would be very much pleased if the *Times* didn’t mention the incident at all. I told him that was editorial policy, and to talk to Dad about it. Nobody had any idea how the thing had gotten in, but that wasn’t much of a mystery. The Bottom Level is full of things like that; they can stay active all the time because the temperature is constant. I supposed that eventually they’d pick the dumbest day laborer in the place and make him the patsy.
 
 ===Chinese===
-穆雷尔皮肤上已经有几点小斑，开始转成生猪肝的颜色。生毒液没进他的血液，但其中一部分裹着杂质渗过了布料，他经皮肤吸进去的量，已足够叫他大病一场。警察又对着电台哇啦了一阵，拖升降车的杂工把车拉过来放低，穆雷尔在自己的行李上坐了下来。汤姆点了一支烟递给他，叮嘱他务必保持一动不动。不消几分钟，一辆救护车就吼着汽笛赶来了。
+穆雷尔皮肤上已经有几点小斑，开始转成生猪肝的颜色。生毒液没进他的血液，但其中一部分裹着杂质渗过了布料，他经皮肤吸进去的量，已足够叫他大病一场。警察又对着电台哇啦了一阵，拖升举车的杂工把车拉过来放低，穆雷尔在自己的行李上坐了下来。汤姆点了一支烟递给他，叮嘱他务必保持一动不动。不消几分钟，一辆救护车就吼着汽笛赶来了。
 
 司机和他的助手都算半吊子郎中，至少急救这一门还算在行。他们用小酒瓶给他灌了一口，往斑上抹了一大摊药糊，啪啪贴上几块膏药，然后扶他上了救护车——这之前我已告诉他，我们会把他的东西送到《时报》（*Times*）大楼去。
 
@@ -182,7 +182,7 @@ Bish walked along with us, drawing his pistol and replacing the fired round in t
 “You know,” he said, sliding the gun back under his coat, “I would be just as well pleased as Mr. Fieschi if this didn’t get any publicity. If you do publish anything about it, I wish you’d minimize my own part in it. As you have noticed, I have some slight proficiency with lethal hardware. This I would prefer not to advertise. I can usually avoid trouble, but when I can’t, I would like to retain the advantage of surprise.”
 
 ===Chinese===
-汤姆站在那里，望着救护车载着穆雷尔飞驰而去，兀自进退两难地拿不定主意。穆雷尔中毒这件事，对他似乎是一记意想不到的打击。这跟我心里已经开始形成的想法正对得上。末了，他招呼杂工抬起升降车，我们便朝太空港区外他停吉普车的地方走去。
+汤姆站在那里，望着救护车载着穆雷尔飞驰而去，兀自进退两难地拿不定主意。穆雷尔中毒这件事，对他似乎是一记意想不到的打击。这跟我心里已经开始形成的想法正对得上。末了，他招呼杂工抬起升举车，我们便朝太空港区外他停吉普车的地方走去。
 
 比什跟我们一路同行，边走边拔出手枪，往弹匣里补上一发打空掉的子弹。我注意到那是一支 10 毫米柯尔特-阿根廷联邦勤务型（Colt-Argentine Federation Service），民用版。这种枪芬尼斯上没有几支。10 毫米的枪倒是不少，但多半是南非的斯特贝格（Sterberg）或者维克斯-博塔（Vickers-Botha），再不然就是火星联合警察特型（Mars-Consolidated Police Special）。我自己那支——当时没带在身上——是斯特贝格 7.7 毫米奥林匹克比赛型。
 
@@ -194,7 +194,7 @@ We all got into the jeep. Tom, not too graciously, offered to drop Bish wherever
 Before long, I began noticing stacks of tallow-wax, put up in the regular outside sausage skins but without the Coop markings. They just had the names of hunter-ships—*Javelin*, *Bulldog*, *Helldiver*, *Slasher*, and so on.
 
 ===Chinese===
-我们都上了吉普车。汤姆不太客气地表示，可以顺路把比什捎到他要去的任何地方。比什说他要去《时报》，于是汤姆把吉普升起来，接通水平驱动。我们汇入一条繁忙的单向通道，满是从运送食品去冷藏区的卡车，挤挤挨挨。他顺着这条路走了一小段，便拐进一片灯光昏暗的废弃地段。
+我们都上了吉普车。汤姆不太客气地表示，可以顺路把比什捎到他要去的任何地方。比什说他要去《时报》，于是汤姆把吉普升起来，接通水平驱动。我们汇入一条繁忙的单向通道，满是运送食品去冷藏区的卡车，挤挤挨挨。他顺着这条路走了一小段，便拐进一片灯光昏暗的废弃地段。
 
 没过多久，我就开始注意到一堆堆的脂蜡，外皮照旧是那种香肠式的封装，却不见合作社的标记。上面只有一条条猎怪船的船名——标枪号（*Javelin*）、斗牛犬号（*Bulldog*）、地狱潜水员号（*Helldiver*）、砍杀者号（*Slasher*），等等。
 

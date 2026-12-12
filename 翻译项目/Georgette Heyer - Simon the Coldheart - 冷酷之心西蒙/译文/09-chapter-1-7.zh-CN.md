@@ -498,7 +498,7 @@ When Simon told Charles of Granmere what had befallen him, Granmere clapped him 
 
 “这个嘛，我自信还配得上这个称呼。”格雷曼说。
 
-“哦，配得上，”西蒙答道。“你，还有我同母异父的哥哥、马尔瓦莱的杰弗里（Geoffrey of Malvallet），还有蒙利斯大人。艾伦（Alan）也算一个吧，虽然他更情愿做我的奴仆。”
+“哦，配得上，”西蒙答道。“你，还有我同父异母的哥哥、马尔瓦莱的杰弗里（Geoffrey of Malvallet），还有蒙利斯大人。艾伦（Alan）也算一个吧，虽然他更情愿做我的奴仆。”
 
 “你的朋友不多。”格雷曼评道。
 
@@ -518,7 +518,7 @@ When Simon told Charles of Granmere what had befallen him, Granmere clapped him 
 
 “富尔克大人和我相安无事地同处了三年有余。我们两人之间若没有情谊，断不能如此。”
 
-“我看那可算不得情谊！”格雷曼说着笑了起来。“你这平步青云，他准有一番话说？”
+“可不是嘛，断不能如此！”格雷曼说着笑了起来。“你这平步青云，他准有一番话说？”
 
 ===Original===
 “He is like to say much,” Simon answered placidly. “He knows that I go mine own road.”

@@ -44,8 +44,6 @@ She longed to scream out and butt her head on the wall, so God could see that sh
 
 她多想放声喊出来，多想拿脑袋往墙上撞，好让上帝看见，她知道他已经对她翻脸了。可当着这一屋子的人、这一屋子的女人，她必须死死撑住自己。
 
----
-
 			
 
 ===Original===

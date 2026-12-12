@@ -6,8 +6,6 @@
 ===Chinese===
 > 给我一个立足之点，我便能撬动整个世界。（译注：阿基米德语。）
 
----
-
 ===Original===
 Bruce’s voice had a faraway touch and he was looking up left at the Void as he said, “Have you ever really wondered why the two sides of this war are called the Snakes and the Spiders? Snakes may be clear enough—you always call the enemy something dirty. But Spiders—our name for ourselves? Bear with me, Ilhilihis; I know that no being is created dirty or malignant by Nature, but this is a matter of anthropoid feelings and folkways. Yes, Mark, I know that some of your legions have nicknames like the Drunken Lions and the Snails, and that’s about as insulting as calling the British Expeditionary Force the Old Contemptibles.
 
@@ -40,8 +38,6 @@ Spiders and Snakes. *Spinne und Schlange*, as Erich called them. S. & S. But S.S
 
 蜘蛛和蛇。用埃里希的话说，*Spinne und Schlange*（蜘蛛与蛇）。S.&S.。可 S.S. 代表的是纳粹的党卫军（Schutzstaffel），那些黑衫队——万一那帮残忍疯癫的德国佬里有哪些发现了时间旅行，而且——我一个急刹把自己拽住，问自己：格蕾塔，你还能疯到什么份上？
 
----
-
 ===Original===
 From where he was on the floor, the front of the bar his sounding board, Doc shrieked up at Bruce like one of the damned from the pit, “Don’t speak against the Spiders! Don’t blaspheme! They can hear the Unborn whisper. Others whip only the skin, but they whip the naked brain and heart,” and Erich called out, “That’s enough, Bruce!”
 
@@ -65,8 +61,6 @@ The cut on his cheek had opened again and was oozing a little, but he didn’t p
 他脸颊上的刀口又裂开了，渗着一点血，可他毫不在意，我们也没在意，只听他嘴唇讥诮地抿薄了，说：「可我忘了，这是场宇宙战争，蜘蛛们正在亿万颗行星、数以万亿计的宜居气体云上、贯穿千百万个纪元地指挥作战，而我们不过是一个小小世界——一个小小的太阳系，七观——我们实在不能指望咱们那些高深莫测的老爷，在他们千头万绪的操劳和遍地开花的职责之余，对咱们心爱的书册和世纪、咱们中意的先知和时代，表现出格外的体恤或温柔，也不好指望他们过分操心去保全任何一件咱们碰巧珍视的小玩意儿。
 
 「也许有些多愁善感之辈，宁可永远死去，也不愿活在一个没有《大全》（*Summa*）、没有场方程、没有《过程与实在》（*Process and Reality*）、没有《哈姆雷特》（*Hamlet*）、没有《马太福音》、没有济慈、没有《奥德赛》（*Odyssey*）的世界里，可咱们的老爷是务实的生灵，他们侍奉的，是那些不管天塌地陷也要活下去的硬汉的需求。」
-
----
 
 ===Original===
 Erich’s “Bruce, I’m telling you that’s enough,” was lost in the quickening flow of the New Boy’s words. “I won’t spend much time on the minor signs of our major crack-up—the canceling of leaves, the sharper shortages, the loss of the Express Room, the use of Recuperation Stations for ops and all the other frantic patchwork—last operation but one, we were saddled with three Soldiers from outside the Galaxy and, no fault of theirs, they were no earthly use. Such little things might happen at a bad spot in any war and are perhaps only local. But there’s a big thing.”
@@ -100,8 +94,6 @@ I didn’t get to ask her me, too, what? Crush on Bruce? Nuts!—because just th
 
 「照这么下去，宇宙难道不会塌缩成它自己的一副轮廓，然后归于乌有？现实被剜出越来越多的二重身，还能消瘦到几分？每次行动还有一桩——它把僵尸们再唤醒一点，待它的变更之风平息，它留给他们的，是更多一分的惶惑、噩梦和憔悴。去过被反复翻整的时间区行动的人，都懂我的意思——他们拿眼角瞟你的那一眼，仿佛在说：『又是你？看在基督份上，走开吧。我们是死人。我们是不想醒来的那些，不想当魔鬼，也恨当幽灵。别再折磨我们了。』」
 
----
-
 ===Original===
 I looked around at the Ghostgirls; I couldn’t help it. They’d somehow got together on the control divan, facing us, their backs to the Maintainers. The Countess had dragged along the bottle of wine Erich had fetched her earlier and they were passing it back and forth. The Countess had a big rose splotch across the ruffled white lace of her blouse.
 
@@ -130,8 +122,6 @@ But I didn’t turn back to Bruce right away. Phryne’s chiton had slipped off 
 
 「蜘蛛们还告诉我们：虽然战争的硝烟让『现在』难以精确定位，但随着蛇方无条件投降、宇宙和平确立，它会回来，会像从前一样庄严地滚向未来，以它的过境催动连续体。你们真信吗？还是跟我一样相信：我们把未来连同过去都挥霍尽了，糟蹋在早到的体验里；真正的现在已经被涂毁、被永远偷走了——那真正成长的宝贵现在，一切生命所卧的赤子时刻，那像新生婴儿一样的时刻，是希望唯一的家？」
 
----
-
 ===Original===
 He let that start to sink in, then took a couple of quick steps and went on, his voice rising over Erich’s “Bruce, for the last time—” and seeming to pick up a note of hope from the very word he had used, “But although things look terrifyingly black, there remains a chance—the slimmest chance, but still a chance—of saving the cosmos from Change Death and restoring reality’s richness and giving the Ghosts good sleep and perhaps even regaining the real now. We have the means right at hand. What if the power of time traveling were used not for war and destruction, but for healing, for the mutual enrichment of the ages, for quiet communication and growth, in brief, to bring a peace message—”
 
@@ -152,7 +142,7 @@ He had got my attention, but I had much rather have him black my eye.
 ===Chinese===
 过了一会儿，莫德正不出声地给我看她肘弯上方那一圈白痕——我掐的——伊尔利正把一小把触手从我另一只手里轻轻抽出去，带着责备吱吱道：「格蕾塔姑娘，可别再这么干了。」
 
-埃里希站在箱顶上，我注意到他的靴子小心地跨开在那圈骷髅两侧——再说我本来也该如何道，跳上去可没法按对顺序踩它们——他直指着布鲁斯说：「——而这就意味着叛变，我年轻的朋友。*Um Gottes willen*（看在上帝份上），布鲁斯，听我的，趁你还没说出更糟的话，先下来。我比你老，布鲁斯。马克也比你老。信你的*Kameraden*（战友们）。拿他们的见识当你的指南。」
+埃里希站在箱顶上，我注意到他的靴子小心地跨开在那圈骷髅两侧——再说我本来也该知道，跳上去可没法按对顺序踩它们——他直指着布鲁斯说：「——而这就意味着叛变，我年轻的朋友。*Um Gottes willen*（看在上帝份上），布鲁斯，听我的，趁你还没说出更糟的话，先下来。我比你老，布鲁斯。马克也比你老。信你的*Kameraden*（战友们）。拿他们的见识当你的指南。」
 
 他赢得了我的注意，可我宁可他把我眼眶打青。
 
@@ -169,8 +159,6 @@ He had got my attention, but I had much rather have him black my eye.
 「我是英国人，来自一个总体战还算是亵渎、思想的花朵和蓓蕾还没被敲掉或冻伤的时代。我是诗人，而诗人比谁都智慧，因为他们是唯一有胆量同时思考和感受的人。对不对，西德？我对你们大家谈和平讯息的时候，我要你们具体地想：用各场所跨过时间的大山，送去真正需要的援手；不送去不该得的帮助，不送去早熟或带污染的知识；有时候干脆什么都不送，只带着无限的温柔和挂念去确认一下——一切都安好，宇宙的诸般荣光，正按它们本来的意图铺展——」
 
 「不错，你是诗人，布鲁斯，」埃里希插进来。「你能对着长笛如泣如诉，吹得我们滴眼泪。你能放开大管风琴的全部音栓，震得我们发抖，仿佛听见了耶和华的脚步。过去这二十分钟，你一直在给我们朗诵非常*charmante*（动听）的诗。可你是干什么的？一个招待员？还是一名士兵？」
-
----
 
 ===Original===
 Right then—I don’t know what it was, maybe Sid clearing his throat—I could sense our feelings beginning to turn against Bruce. I got the strangest feeling of reality clamping down and bright colors going dull and dreams vanishing. Yet it was only then I also realized how much Bruce had moved us, maybe some of us to the verge of mutiny, even. I was mad at Erich for what he was doing, but I couldn’t help admiring his cockiness.
@@ -204,8 +192,6 @@ I was still under the spell of Bruce’s words and the more-than-words behind th
 
 「你到底把女人当成什么？」布鲁斯怒不可遏。「当成你闲暇时搓两把的消遣？」
 
----
-
 ===Original===
 Erich kept on humming “Two Hearts in Waltz Time”—and jigging around to it, damn him—but he slipped in a nod to Bruce and a “Precisely.” So I knew where I stood, but it was no news to me.
 
@@ -228,7 +214,7 @@ That stopped Erich’s jig and got enough of a gasp from some of us to make it s
 “Babble on,” Bruce said, giving him a loose downward wave of his hand without looking. “I made you people a proposal.” He paused. “How do you stand, Sidney Lessingham?”
 
 ===Chinese===
-「布鲁斯！我们让你把这场蠢剧演得太过了。你似乎以为，因为场子里百无禁忌——决斗、酗酒，*und so weiter*（等等等等）——你就可以想说什么说什么，宿醉一过全都烟消云散。没那么便宜。诚然，在咱们这样一群怪物兼自由不羁之徒里，干的又是密探的营生，自然没有地球军队里那种明面上的军纪。
+「布鲁斯！我们让你把这场蠢剧演得太过了。你似乎以为，因为场所里百无禁忌——决斗、酗酒，*und so weiter*（等等等等）——你就可以想说什么说什么，宿醉一过全都烟消云散。没那么便宜。诚然，在咱们这样一群怪物兼自由不羁之徒里，干的又是密探的营生，自然没有地球军队里那种明面上的军纪。
 
 「可我告诉你，布鲁斯，让我把它碾进你脑子里——西德、卡比和马克会为我作证，作为同级军官——蜘蛛的指挥链照样伸进、穿过这个场所，就跟*der Führer*（元首）的号令统治着芝加哥一样确凿。而且无需我向你强调，布鲁斯，蜘蛛们的刑罚，会叫我在贝尔森和布痕瓦尔德的同胞——嗯，也黯然失色几分。所以，趁我们还有一丝理由把你的话解读成毫无品位的插科打诨——」
 
@@ -295,8 +281,6 @@ And Doc didn’t collapse then, though I could see he was hanging onto the bar t
 紧跟着他的话音，博飞快用英语唱了出来：「杀了蜘蛛——还有德国人！」
 
 大夫这一次没有瘫倒，虽然我看得出他另一只手死死抠着吧台，而场所，里里外外，静得超出了我认知的极限，布鲁斯的目光终于移回西德。
-
----
 
 ===Original===
 But the eyes stopped short of Sid and I heard Bruce say, “Miss Forzane?” and I thought, “That’s funny,” and I started to look around at the Countess, and felt all the eyes and I realized, “Hey, that’s me! But this can’t happen to me. To the others, yes, but not to me. I just work here. Not to Greta, no, no, no!”

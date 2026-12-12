@@ -5,13 +5,8 @@
 
 ===Chinese===
 
-（本节仅含标题。）
 
 ### XII / 十二
-
-### XII /
-
-### XII / 
 ===Original===
 
 Vance turned over slowly, opened his eyes, pushed back his rumpled hair, and did not at first make out where he was.

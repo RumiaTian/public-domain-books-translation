@@ -76,7 +76,7 @@ You are to remember that the tale is pieced together, in part from social knowle
 
 自从费利克斯·肯纳斯顿（Felix Kennaston）那卓异的身影从当代作家的行伍中消隐之后，批评文字已经写得不少；而弗罗泽（Froser）先生的《传记》（*Biography*）里，凡属肯纳斯顿生平非知不可的事实，也一应齐备。然而我想，多数《传记》读者想必都有过这样的感触：肯纳斯顿在「行年四十」之后不久发生的那场巨变——这场骤然的、几乎无可比拟的蜕变，把一种尚堪一读的诗才，一变而为《爱慕艾莉森的男人们》（*Men Who Loved Alison*）那种羽翼已丰的天才——到头来，终究还是无人解说。……
 
-以下便是肯纳斯顿自己的解释。我说不定它猎倒了一个谜，反倒又惊起一群新的；但至不济，它总算站在他的立场，老老实实交代了这场变化是怎么来的。
+以下便是肯纳斯顿自己的解释。我怕它扑倒了一个谜，反倒又惊起一群新的；但至不济，它总算站在他的立场，老老实实交代了这场变化是怎么来的。
 
 你要记得，这个故事是拼缀而成的：一部分来自我对这个人的日常相识，一部分来自我笔录的笔记——在本篇所纪念的那些事件过后一两年，费利克斯·肯纳斯顿本人才一点一点亲口讲给我听的。在肯纳斯顿头一回提起——用他对那东西的称呼——那枚符印（sigil）之前，我同肯纳斯顿一家相识已有些时日了，正是机缘硬加给乡野近邻的那种流于表面、没完没了的亲昵。即便到了那时，他讲起来也仿佛全不经意，说着发生的事——或者说看去发生过的事——答着我的问话，那份事不关己的淡漠，简直叫人瞠目。这一切显得说不出的不成体统：我记得，我一面记笔记，一面着实诧异了好一阵。……
 
@@ -264,13 +264,13 @@ Began Horvendile straightway: “*Quan vey la laudeta mover*”﻿—or in other
 
 ===Chinese===
 
-霍文迪尔随即开口吟道：“*Quan vey la laudeta mover*”——换一种说法便是：
+霍文迪尔随即开口吟道：「*Quan vey la laudeta mover*」——换一种说法便是：
 
-“当我看见云雀满怀至乐，向着它的情人太阳飞去，因极乐而沉醉，忘了双翼的用处，从天宇高处一头栽落，我便艳羡这鸟儿的命运。我也愿尝一尝那毁灭性的、癫狂的交契时刻，就在天国之中——我的心在渴望里消融。
+「当我看见云雀满怀至乐，向着它的情人太阳飞去，因极乐而沉醉，忘了双翼的用处，从天宇高处一头栽落，我便艳羡这鸟儿的命运。我也愿尝一尝那毁灭性的、癫狂的交契时刻，就在天国之中——我的心在渴望里消融。
 
-“唉！爱情，我知道得何其少！——我，曾一度被自负所惑，自以为在情爱之中无所不晓。因为我竟无法抛开对一个女子的渴念，而我对她的爱注定永远徒劳。她剥夺了我的希望。她劫走了我的心，劫走了她自己，劫走了人世间的一切欢愉，只给我留下梦幻与悔恨。
+『唉！爱情，我知道得何其少！——我，曾一度被自负所惑，自以为在情爱之中无所不晓。因为我竟无法抛开对一个女子的渴念，而我对她的爱注定永远徒劳。她剥夺了我的希望。她劫走了我的心，劫走了她自己，劫走了人世间的一切欢愉，只给我留下梦幻与悔恨。
 
-“自她初次容许我在她明亮的眼眸里照见自己，那一刻起，我便再不曾完全清醒过来。嘿，致命的明镜！你们把我奉承得太过了！自从我在你们之中照见自己的形象，便叹息至今。我在你们里面失落了自己，恰如那喀索斯（Narcissus）失落于他的泉水之中。”
+『自她初次容许我在她明亮的眼眸里照见自己，那一刻起，我便再不曾完全清醒过来。嘿，致命的明镜！你们把我奉承得太过了！自从我在你们之中照见自己的形象，便叹息至今。我在你们里面失落了自己，恰如那喀索斯（Narcissus）失落于他的泉水之中。」
 
 ===Original===
 
@@ -286,11 +286,11 @@ So Horvendile descended, still poetizing: “*Pus ab mi dons no m pot valer*”�
 
 他就这样哀吟着，独自伫立在斯托里森德的塔楼之间。这时，一队游吟艺人（jongleurs）正朝城堡走来——从这个高处望去，那些流浪艺人仿佛是一群欢快的玩偶，被无形的丝线牵动着。
 
-“婚宴上又来了一批作乐的宾客。合宜的典礼，我们一样也不可省。瞧那边，埃默里克伯爵（Count Emmerick）正吩咐总管去备办塞满小莺雀的孔雀，还有一座筑成宫殿模样的糕点。哈，我美丽而奇幻的小人们，我爱你们，拿你们戏耍，随我的高兴摆布你们——如今正是你们的主子该换一个傀儡的时候了。”
+「婚宴上又来了一批作乐的宾客。合宜的典礼，我们一样也不可省。瞧那边，埃默里克伯爵（Count Emmerick）正吩咐总管去备办塞满小莺雀的孔雀，还有一座筑成宫殿模样的糕点。哈，我美丽而奇幻的小人们，我爱你们，拿你们戏耍，随我的高兴摆布你们——如今正是你们的主子该换一个傀儡的时候了。」
 
-于是霍文迪尔一边吟咏一边走下塔来：“*Pus ab mi dons no m pot valer*”——换一种说法便是：
+于是霍文迪尔一边吟咏一边走下塔来：「*Pus ab mi dons no m pot valer*」——换一种说法便是：
 
-“既然什么都打动不了我的贵妇——无论祈祷、正当的名分还是哀恳——既然她如今已不再要我的崇敬，我对爱情便再无话可说。我必须弃绝爱情，把它彻底戒除。我必须把所爱的她当作已不在人世。总而言之，我必须去做我准备要做的事；随后便动身走入永恒的流放。”
+「既然什么都打动不了我的贵妇——无论祈祷、正当的名分还是哀恳——既然她如今已不再要我的崇敬，我对爱情便再无话可说。我必须弃绝爱情，把它彻底戒除。我必须把所爱的她当作已不在人世。总而言之，我必须去做我准备要做的事；随后便动身走入永恒的流放。」
 
 ## IV / 四
 
@@ -308,11 +308,11 @@ Maugis sprawled listless in his chair, wrapped in a mantle of soiled and faded g
 
 论两面人与一个恶徒的勾当
 
-霍文迪尔离开堡垒，不久便见到了莫吉斯·德·埃格雷蒙（Maugis d’Aigremont）。这名盗匪屯驻在佩尔迪贡（Perdigon）山地候待时机，霍文迪尔便在那里同他说上了话。他舍不得离开斯托里森德，因为城中住着他如此渴念的埃塔尔，怎奈部众太少，不敢贸然进攻。
+霍文迪尔离开堡垒，不久便见到了莫吉斯·德·埃格雷蒙（Maugis d』Aigremont）。这名盗匪屯驻在佩尔迪贡（Perdigon）山地候待时机，霍文迪尔便在那里同他说上了话。他舍不得离开斯托里森德，因为城中住着他如此渴念的埃塔尔，怎奈部众太少，不敢贸然进攻。
 
 莫吉斯没精打采地瘫坐在椅中，裹着一件污渍斑斑、褪了色的绿呢斗篷，仿佛怕冷似的。他手中握着一柄出鞘的剑，郁郁地戳点着散落在身边的碎纸。他整个人一动不动，只有那双阴沉的眼睛抬了起来。
 
-“你如今打的什么主意，霍文迪尔？”
+「你如今打的什么主意，霍文迪尔？」
 
 ===Original===
 
@@ -330,17 +330,17 @@ Horvendile shrugged, and asked: “Have I not served you constantly in the past,
 
 ===Chinese===
 
-“背叛，大人。”
+「背叛，大人。」
 
-“背叛本是你们这班耍笔杆之徒仅有的武器。它于我有何用处？”
+「背叛本是你们这班耍笔杆之徒仅有的武器。它于我有何用处？」
 
 于是霍文迪尔说了起来。莫吉斯坐着倾听。他一只手的拇指搭在剑柄上方，细细摩挲着另一只手的指节。那张瘦削蜡黄的脸始终纹丝不变。
 
-莫吉斯道：“这是一步大胆的棋——不错。可我怎么知道它不是给我设下的圈套？”
+莫吉斯道：「这是一步大胆的棋——不错。可我怎么知道它不是给我设下的圈套？」
 
-霍文迪尔耸了耸肩，问道：“过去我不曾始终如一地为你效力吗，大人？”
+霍文迪尔耸了耸肩，问道：「过去我不曾始终如一地为你效力吗，大人？」
 
-“你出的权宜之计确确实实不少。可它们把我弄到了什么田地！我在这儿像只饿鹰似的栖着，消遣唯有在晴朗的午后望一望斯托里森德的塔楼。”
+「你出的权宜之计确确实实不少。可它们把我弄到了什么田地！我在这儿像只饿鹰似的栖着，消遣唯有在晴朗的午后望一望斯托里森德的塔楼。」
 
 ===Original===
 
@@ -358,17 +358,17 @@ The clerk was oddly moved. “Do you not know I love you as I never loved Guiron
 
 ===Chinese===
 
-“在那塔楼里，埃塔尔正准备嫁给吉龙爵士。”霍文迪尔提点道。
+「在那塔楼里，埃塔尔正准备嫁给吉龙爵士。」霍文迪尔提点道。
 
-“我想着这个呢。……她很美，不是吗，霍文迪尔？她爱着那个端庄和善的傻瓜——他把那颗俊美的头颅昂得那么高，也没有半点须向她隐瞒的事。是啊，她很美；上天怀着神圣的恶意把她造得十全十美，好教她去毁掉男人。我这样爱过她，而她不曾爱我，因为我不配得到她的爱。吉龙却样样都配得上她。这一点我永远不能饶恕他，霍文迪尔。”
+「我想着这个呢。……她很美，不是吗，霍文迪尔？她爱着那个端庄和善的傻瓜——他把那颗俊美的头颅昂得那么高，也没有半点须向她隐瞒的事。是啊，她很美；上天怀着神圣的恶意把她造得十全十美，好教她去毁掉男人。我这样爱过她，而她不曾爱我，因为我不配得到她的爱。吉龙却样样都配得上她。这一点我永远不能饶恕他，霍文迪尔。」
 
-“而我正要给大人指出一条路来，循着它，你大有指望随心处置吉龙爵士——嗬，还有埃默里克与佩里翁（Perion）两位伯爵，连同埃塔尔——恰恰随你所择。”
+「而我正要给大人指出一条路来，循着它，你大有指望随心处置吉龙爵士——嗬，还有埃默里克与佩里翁（Perion）两位伯爵，连同埃塔尔——恰恰随你所择。」
 
-随后莫吉斯倦怠地开了口：“看来我只能信你了。只是如今我对自己的判断已没有多少鲜活的信心。我跟太多的人反复无常过，他们血的腥臭熏在我鼻中，将我麻醉。我在半睡半醒间行动，人们的言语听来遥远而愚蠢。唯有想到埃塔尔的肌肤何等柔嫩，我才能把事情想清楚。嘿，一道可爱而灼灼闪亮的凶险，正穿过这些雾蒙蒙的日子引诱着我，我便只好信你。死亡是丑的，我知道；可生命也是丑的，而我自己的所作所为，于我竟都陌生。”
+随后莫吉斯倦怠地开了口：「看来我只能信你了。只是如今我对自己的判断已没有多少鲜活的信心。我跟太多的人反复无常过，他们血的腥臭熏在我鼻中，将我麻醉。我在半睡半醒间行动，人们的言语听来遥远而愚蠢。唯有想到埃塔尔的肌肤何等柔嫩，我才能把事情想清楚。嘿，一道可爱而灼灼闪亮的凶险，正穿过这些雾蒙蒙的日子引诱着我，我便只好信你。死亡是丑的，我知道；可生命也是丑的，而我自己的所作所为，于我竟都陌生。」
 
-文书闻言，异样地动了情。“你不知道么？我爱你，用一种我从未爱过吉龙的爱。”
+文书闻言，异样地动了情。「你不知道么？我爱你，用一种我从未爱过吉龙的爱。」
 
-“我怎么说得准？你是个外乡人。你的行事不是我们的行事。”盗匪郁郁说道。“况且爱情与我何干？”
+「我怎么说得准？你是个外乡人。你的行事不是我们的行事。」盗匪郁郁说道。「况且爱情与我何干？」
 
 ===Original===
 
@@ -380,9 +380,9 @@ Thus Horvendile returned to Storisende before twilight had thickened into nightf
 
 ===Chinese===
 
-“等你坐上伯爵的席位开怀畅饮、让埃塔尔坐在你膝上的时候，你说话就不是这个口气了。”霍文迪尔思忖道。“请注意，我并不向你许诺成功！不过我要你记起：佩里翁伯爵当年赢得埃塔尔的妹妹，靠的差不多正是这同一套手段。”
+「等你坐上伯爵的席位开怀畅饮、让埃塔尔坐在你膝上的时候，你说话就不是这个口气了。」霍文迪尔思忖道。「请注意，我并不向你许诺成功！不过我要你记起：佩里翁伯爵当年赢得埃塔尔的姐姐，靠的差不多正是这同一套手段。」
 
-“嘿，倘若我们败了，”莫吉斯答道，“我至少可以从此了却记忆……”随后他们把眼下的这桩买卖细细商定。
+「嘿，倘若我们败了，」莫吉斯答道，「我至少可以从此了却记忆……」随后他们把眼下的这桩买卖细细商定。
 
 就这样，霍文迪尔赶在暮色尚未凝成黑夜之前回到了斯托里森德。他于是来到一个同那形容枯槁的亡命徒营地事事迥异的地方，因为埃默里克伯爵当夜正设一场盛大的欢宴。席间有谈笑、诙谐与舞蹈，还有人们所能想出的种种欢乐。
 
@@ -402,11 +402,11 @@ Ettarre stood between the bed-curtains, which were green hangings worked with bi
 
 两面人如何心持两端
 
-正是深夜万籁俱寂之时，霍文迪尔走进埃塔尔睡卧的房间。“出去！出去！”霍文迪尔喊道。“这里要多些光，好让人看见男人们为之而死的美！”他执着一支火把，从一盏灯走到另一盏灯，把它们尽数点亮。
+正是深夜万籁俱寂之时，霍文迪尔走进埃塔尔睡卧的房间。「出来！出来！」霍文迪尔喊道。「这里要多些光，好让人看见男人们为之而死的美！」他执着一支火把，从一盏灯走到另一盏灯，把它们尽数点亮。
 
 埃塔尔伫立在床帏之间；床帏是绿色的帷幔，织绣着田野间的禽鸟与走兽，各具本色。少女一身白衣；胸前闪耀着斯科泰亚（Scoteia）那枚碎裂的符印——那件从不离身的著名法宝。她腰间束一条猩红腰带，解开的金发沉甸甸地四垂。她那姣好而高傲的脸庞默默地质询着文书，没有一丝惧色。
 
-“此刻我们须得等待，”霍文迪尔说道，“耐心等待随后到来的事情。因为就在斯托里森德众人酣睡之时——就在你那俊美得宠的情人酣睡之时，埃塔尔，你的两位壮健兄长埃默里克与佩里翁酣睡之时，所有侍奉你、祝佑你的人酣睡之时——我，正是我，这换弄傀儡的人，把莫吉斯·德·埃格雷蒙和他的人马放进了这座城堡。他们此刻正使足全力大干，好决定谁来做斯托里森德和你的主人。”
+「此刻我们须得等待，」霍文迪尔说道，「耐心等待随后到来的事情。因为就在斯托里森德众人酣睡之时——就在你那俊美得宠的情人酣睡之时，埃塔尔，你的两位壮健兄长埃默里克与佩里翁酣睡之时，所有侍奉你、祝佑你的人酣睡之时——我，正是我，这换弄傀儡的人，把莫吉斯·德·埃格雷蒙和他的人马放进了这座城堡。他们此刻正使足全力大干，好决定谁来做斯托里森德和你的主人。」
 
 ===Original===
 
@@ -420,13 +420,13 @@ Then, as if on a sudden, Dame Ettarre seemed to understand that the clerk’s br
 
 ===Chinese===
 
-在这样的时刻，她的第一句话会让你觉得离奇。“可是，啊，出卖我们的不会是你吧，霍文迪尔——不会是你，吉龙所爱的那个人！”
+在这样的时刻，她的第一句话会让你觉得离奇。「可是，啊，出卖我们的不会是你吧，霍文迪尔——不会是你，吉龙所爱的那个人！」
 
-“你忘了，”他答道，“我这个全无指望赢得你的人，必须力求不偏不倚地看待你其余情人间的争吵。全能者向来惯于如此，埃塔尔。我已给了莫吉斯·德·埃格雷蒙与吉龙爵士同等的机会。全能者也向来惯于如此，埃塔尔。你会记得，早在约伯（Job）那遥远的年代，这道理便已陈腐：人生的甜头并不总是落到清白无瑕之人的手里。”
+「你忘了，」他答道，「我这个全无指望赢得你的人，必须力求不偏不倚地看待你其余情人间的争吵。全能者向来惯于如此，埃塔尔。我已给了莫吉斯·德·埃格雷蒙与吉龙爵士同等的机会。全能者也向来惯于如此，埃塔尔。你会记得，早在约伯（Job）那遥远的年代，这道理便已陈腐：人生的甜头并不总是落到清白无瑕之人的手里。」
 
 随后，仿佛陡然间，埃塔尔夫人明白了：这文书的神智早已因对她无望的爱而颠倒。她一阵眩晕地诧异，追想他往日言行种种乖谬无绪，自己竟这么久对他的疯癫视而不见；可更沉重急迫的事已到眼前。在此地，与这个分明疯癫的人同处，她正踏在凶险之地；可偏偏此刻，门外又掀起了一场可怖的厮杀；那里的尖叫声、那里的兵刃交击声，正以粗粝的雄辩诉说着一处甚至更不可取的栖身之地。
 
-“上天会护卫正道！”埃塔尔勇敢地说。
+「上天会护卫正道！」埃塔尔勇敢地说。
 
 ===Original===
 
@@ -440,9 +440,9 @@ Horvendile chuckled.
 
 ===Chinese===
 
-“我可拿不准上天可曾在这桩事里插过指头。一幅花帏遮住了一切。它顷刻便要掀起，那时或是善，或是恶——或是吉龙，或是莫吉斯——将从那帏后走出来做你的主人。我还不确定该放哪一个进来；而这件事由我做主，埃塔尔。”
+「我可拿不准上天可曾在这桩事里插过指头。一幅花帏遮住了一切。它顷刻便要掀起，那时或是善，或是恶——或是吉龙，或是莫吉斯——将从那帏后走出来做你的主人。我还不确定该放哪一个进来；而这件事由我做主，埃塔尔。」
 
-“上天会护卫正道！”埃塔尔勇敢地说。
+「上天会护卫正道！」埃塔尔勇敢地说。
 
 话音方落，那花帏便颤动、鼓涌起来，厚重的绣纹化作一泓流光的金浪，在重重灯焰照耀下明丽夺目，恰似落日时分的海面波光闪烁；有一屏息的刹那——仿佛久久长长的一刹——霍文迪尔与埃塔尔的眼中再看不见别的。随后花帏分开，交出了莫吉斯·德·埃格雷蒙。
 
@@ -653,7 +653,7 @@ Horvendile closed the door, and so left Storisende forever. Without he came into
 
 「管她是什么——
 
-那高不可即的「她」，
+那高不可即的『她』，
 
 君临着我的心，与我：
 
@@ -835,8 +835,6 @@ Yet it was a territory which tempted exploration with alluring vistas. Kennaston
 
 然而这地界却以诱人的远景引人探胜。肯纳斯顿向来是「很爱读书的」——只要有空的话——他太太惯于用一种半是屈尊、半是抱歉的口吻如此宣称。凯思琳·肯纳斯顿在从前穷困的岁月里，高声背诵过太多东挪西借来的文学格言，对文学这档子事早已不存好感。
 
-你或许还记得：她前夫去世后的那几年，凯思琳·埃普斯·索马雷兹（Kathleen Eppes Saumarez）曾在各妇女俱乐部之间当讲师，挣一点朝不保夕的面包黄油，又多少算投身过新闻业，主要是当当代文学的评论者。对一切书籍，她由此养成了经久不消的厌恶。尤其是，我想，她痛恨那两卷「林间故事」——那是她在窘迫岁月里，从自己为《利奇菲尔德信使先驱报》（*Lichfield Courier-Herald*）主持的妇女版上辑成的，专为那见异思迁的大众读者而辑；那时的读者，曾以一种无可估量的万众一心，追读棕熊巴祖（Bazoo the Bear）、貂穆什瓦（Mooshwa the Mink）及其他「荒野公民们」的生平——那种举世一致的齐整，今天也许专留给乐观孤儿的传记，明天又转向心灵高尚、揣着金子般心的名妓们的私密内史（*vies intimes*）了。……总而言之，出于种种缘故，肯纳斯顿太太对于书籍这种艺术的表现，坦白说，比一般还算诚实的、不把书当财源的女人，还要更不放在心上。
-
 ===Original===
 
 As possibly you may recall, for some years after the death of her first husband, Kathleen Eppes Saumarez had earned precarious bread and butter as a lecturer before women’s clubs, and was more or less engaged in journalism, chiefly as a reviewer of current literature. For all books she had thus acquired an abiding dislike. In particular, I think, she loathed the two volumes of “woodland tales” collected in those necessitous years, from her Woman’s Page in the *Lichfield Courier-Herald*, for the fickle general reading-public, which then used to follow the life-histories of Bazoo the Bear and Mooshwa the Mink, and other “citizens of the wild,” with that incalculable unanimity which today may be reserved for the biographies of optimistic orphans, and tomorrow veers to *vies intimes* of high-minded courtesans with hearts of gold.﻿ ﻿… In fine, through a variety of reasons, Mrs. Kennaston quite frankly cared even less for books, as manifestations of art, than does the average tolerably honest woman to whom books do not represent a source of income.
@@ -851,11 +849,12 @@ And you may or may not remember, likewise, what Kennaston wrote, about this time
 
 ===Chinese===
 
+你或许还记得：她前夫去世后的那几年，凯思琳·埃普斯·索马雷兹（Kathleen Eppes Saumarez）曾在各妇女俱乐部之间当讲师，挣一点朝不保夕的面包黄油，又多少算投身过新闻业，主要是当当代文学的评论者。对一切书籍，她由此养成了经久不消的厌恶。尤其是，我想，她痛恨那两卷「林间故事」——那是她在窘迫岁月里，从自己为《利奇菲尔德信使先驱报》（*Lichfield Courier-Herald*）主持的妇女版上辑成的，专为那见异思迁的大众读者而辑；那时的读者，曾以一种无可估量的万众一心，追读棕熊巴祖（Bazoo the Bear）、貂穆什瓦（Mooshwa the Mink）及其他「荒野公民们」的生平——那种举世一致的齐整，今天也许专留给乐观孤儿的传记，明天又转向心灵高尚、揣着金子般心的名妓们的私密内史（*vies intimes*）了。……总而言之，出于种种缘故，肯纳斯顿太太对于书籍这种艺术的表现，坦白说，比一般还算诚实的、不把书当财源的女人，还要更不放在心上。
 你或许记得、也或许不记得，肯纳斯顿大约就在这时候，在《爱慕艾莉森的男人们》（*Men Who Loved Alison*）的卷尾跋语里写下的那些话。如今我对作者的了解加深了，那里面的有些句子，至少在我读来，有了更重的分量：
 
 「我以为，谁也消受不起没有书的日子，除非他十分确信，他自己的时代和他自己的人格，便是可以想见的最好；而对于这一类人，最迫切的需要当然不是幽居图书馆，而是幽居疗养院。」
 
-「相反，正是为了那广大的多数——他们既嗜好旅行，又厌恶离家——书才被天大的凑巧发明了出来，好驳倒地理与历书的种种限制。于是，从托勒密诸王到卡佩诸王，从西西里春晓的微明，到蒙福孔绞架更丑陋的阴影，中间只隔一页书的翻动，一次在忒奥克里托斯（Theocritus）与维庸（Villon）之间的取舍。从希罗多图（Herodotus）笔下的雅典到圣西门（St.-Simon）笔下的凡尔赛，从内沙布尔（Naishapur）到《克兰福德》（*Cranford*），旅行得一样快。的确，凡曾沐过日光的一切时代与一切国土，都托古腾堡（Gutenberg）的恩典，向探胜者同样敞开；移身希腊或罗马或波斯或芝加哥，同样都只是一转眼的事。再说，阿瓦隆、俄古癸亚（Ogygia）与泰莱姆（Theleme）诸岛也永远可通，魔法窗扉随手便开，正开向海滨波希米亚的浪涛。因为唯有扶手椅上的旅行者，独自享有纪年与地理的解放——那纪年与地理，从未因实际存在过而遭磨损。……
+「相反，正是为了那广大的多数——他们既嗜好旅行，又厌恶离家——书才被天大的凑巧发明了出来，好驳倒地理与历书的种种限制。于是，从托勒密诸王到卡佩诸王，从西西里春晓的微明，到蒙福孔绞架更丑陋的阴影，中间只隔一页书的翻动，一次在忒奥克里托斯（Theocritus）与维庸（Villon）之间的取舍。从希罗多图（Herodotus）笔下的雅典到圣西门（St.-Simon）笔下的凡尔赛，从内沙布尔（Naishapur）到《克兰福德》（*Cranford*），旅行得一样快。的确，凡曾沐过日光的一切时代与一切国土，都托古腾堡（Gutenberg）的恩典，向探胜者同样敞开；移身希腊或罗马或波斯或芝加哥，同样都只是一转眼的事。再说，阿瓦隆、俄古癸亚（Ogygia）与泰莱姆（Theleme）诸岛也永远可通，魔法窗扉随手便开，正开向海滨波希米亚的浪涛。因为唯有扶手椅上的旅行者，独自享有纪年与地理的解放——那纪年与地理，从未因实际存在过而遭磨损。
 
 「漫游黄金的国度，还有一样全然无可估量的好处：在那边，一个人的人格是违禁品。但丁（Dante）放我们自由出入地狱与天堂，是附有定规的条件的：我们须对形形色色的文艺复兴时代的意大利人付出真实的爱憎——这些人的血肉功业，如今已需脚注三言两语的考释了；同样，雪莱（Shelley）引我们登临的那些高级欢乐，其门票便是把一种临时的重要性记在云朵与云雀的账上——让我们清醒地承认——若不带偏心，我们是决不会给它们这份重要性的。旅行者在这半个钟头里，已把自己的人格换成了向导的人格：文学大路上的规矩便是如此，一条极必要的交通条例；况且，只要我们中间的许多人，总的说来，确实不及但丁或雪莱——或索福克勒斯（Sophocles），或萨克雷（Thackeray），甚至莎士比亚（Shakespeare）——这番掉换也未必全然是亏本的买卖。……」
 
@@ -897,7 +896,7 @@ Then Kennaston knew he had unwittingly spoken magic words, for at once, just as 
 
 她穿过雾向他走来，一路哀声抱怨着：「真叫人恼，这些荒野从来也不好好点个灯。」
 
-「啊，你可不能怪奥勒·卢克·奥伊（Ole-Luk-Oie），」他抗辩道。「这全是贝阿特丽切·钦契（Beatricê Cenci）的错。……
+「啊，你可不能怪奥勒·卢克·奥伊（Ole-Luk-Oie），」他抗辩道。「这全是贝阿特丽切·钦契（Beatricê Cenci）的错。……」
 
 随即肯纳斯顿明白了：自己无意间念出了有魔力的字眼。因为立刻，正如他在戏院里见人这样变过戏法似的，一片玫瑰色的光里，那姑娘的脸清清楚楚地显现在他眼前。那是埃塔尔的脸。
 
@@ -1147,7 +1146,7 @@ Then Kennaston began to laugh also. He knew that what she said was tolerably tru
 
 ===Chinese===
 
-「原来你要我写的，就是这一路乱糟糟的事！」他扬声道。「写汽油机又罢了工，写德雷克（Drake）直到星期六深夜才想起告诉你，家里的糖早见底了！不打紧，肯纳斯顿太太！你总有后悔的一天；等你哪天坐上前排的汽车，同州长一道去给我那一座座纪念像揭幕，又已步入一位伟人遗孀的掌故之年，你就要淌下那追悔莫及、徒唤奈何的苦泪来了。」他说得轻快，心里却在想：凯思琳不读他的书，实情是她从来不把他营的任何营生当多大正经。「这个星期，早饭吃鲱鱼是不是已经是第三回了？」他愉快地问。「我想我还是缓一缓，叫她们给我炒两个鸡蛋吧。我居然不吃鲱鱼，这件事，亲爱的，显然在我们多年幸福婚姻生活里，是一桩逃过了你明察的小事。不过当然啰，正像你说的，你有一大堆比丈夫要紧得多的事情要操心。我不愿为着自己叫任何人多费手脚；只是不巧，今天上午我有一大堆工作要做，空着肚子，实在应付不过去。」
+「原来你要我写的，就是这一路乱糟糟的事！」他扬声道。「写汽油机又罢了工，写德雷克（Drake）直到星期六深夜才想起告诉你，家里的糖早见底了！不打紧，肯纳斯顿太太！你总有后悔的一天；等你哪天坐上前排的汽车，同州长一道去给我那一座座纪念像揭幕，又已步入一位伟人遗孀的掌故之年，你就要淌下那追悔莫及、徒唤奈何的苦泪来了。」他说得轻快，心里却在想：凯思琳不读他的书，实情是她从来不把他干的任何营生当多大正经。「这个星期，早饭吃鲱鱼是不是已经是第三回了？」他愉快地问。「我想我还是缓一缓，叫她们给我炒两个鸡蛋吧。我居然不吃鲱鱼，这件事，亲爱的，显然在我们多年幸福婚姻生活里，是一桩逃过了你明察的小事。不过当然啰，正像你说的，你有一大堆比丈夫要紧得多的事情要操心。我不愿为着自己叫任何人多费手脚；只是不巧，今天上午我有一大堆工作要做，空着肚子，实在应付不过去。」
 
 「星期六以后就没有吃过了，费利克斯。」随即她倦倦地吩咐女仆：「科拉（Cora），看看能不能给肯纳斯顿先生弄几个鸡蛋来。……我劝你别这么样折腾，费利克斯。你的咖啡要凉透了；如今要留住仆人，本来就够难的。再说，你明知道今天是星期四，书房该来一次彻底大扫除。」
 
@@ -1475,10 +1474,6 @@ But Kennaston’s thoughts were vaguely dental. And there is no denying Kennasto
 
 「啊，原来如此，」要人说，会心地点一点头，齿间闪过一道亮光，「您行使的是我们人人共有的一项特权——我想打的比方也就落了空。无论如何，能结识您真是万分荣幸。再来见我，肯纳斯顿先生——这期间呢，把我这话细细想一想。」
 
----
-
-			
-
 ===Original===
 
 And that was all. Kennaston returned to Alcluid in a whirl of formless speculations. The mirror and the insane query as to white pigeons could not, he considered, but constitute some password to which Kennaston had failed to give the proper response.
@@ -1559,7 +1554,7 @@ She kept silence; and he went on in lightheaded wonder as to what this dream, so
 
 「你是个窃贼？」她问道，若有所思。
 
-「不如这么说吧：在人生的严酷学堂里，我证明了自己是个不高明的拉丁文学生，时不时会把「我的」（*meum*）同「你的」（*tuum*）混为一谈。」
+「不如这么说吧：在人生的严酷学堂里，我证明了自己是个不高明的拉丁文学生，时不时会把『我的』（*meum*）同『你的』（*tuum*）混为一谈。」
 
 「杀人凶手呢？」
 
@@ -1637,10 +1632,6 @@ This much he heard and saw as her hand went out gladly toward him. Then as she t
 
 她的手欣然向他伸来，他听到、看到的便是这么多。随后她一触到他，宇宙便仿佛围着费利克斯·肯纳斯顿合拢过来，恰似一只手握拢了一般，于是他已坐在书房的写字台前，面前搁着一片闪着微光的金属。
 
----
-
-			
-
 ===Original===
 
 He sat thus for a long while.
@@ -1674,7 +1665,7 @@ But even as he made this compact it was without much lively faith in his promise
 
 ===Chinese===
 
-“到我的梦里来吧，那时
+「到我的梦里来吧，那时
 
 白昼里我便重获安康！
 
@@ -1697,13 +1688,13 @@ But even as he made this compact it was without much lively faith in his promise
 
 ===Chinese===
 
-“来吧，就像你曾千百次降临，
+「来吧，就像你曾千百次降临，
 
 做更美疆土的信使，
 
 来对我们沉闷的人世微笑，并且
 
-待旁人也一如待我！”
+待旁人也一如待我！」
 
 ## XVI / 十六
 
@@ -2129,7 +2120,7 @@ It pleased him, too, to be able to have done with such sensations and emotions a
 
 ===Chinese===
 
-“可是从前有过梦可卖，
+「可是从前有过梦可卖，
 
 你却买得失策：
 
@@ -2163,7 +2154,7 @@ It pleased him, too, to be able to have done with such sensations and emotions a
 
 能唤起埋骨之人——那么，
 
-我会唤起哪一个？”
+我会唤起哪一个？」
 
 ## XXIII / 二十三
 
@@ -2183,10 +2174,6 @@ But most books﻿—even Felix Kennaston’s own little books﻿—did not seem 
 
 然而如今，大多数书——连费利克斯·肯纳斯顿自己的那几本小书也不例外——似乎都算不得如何沉重的要事了。一上床，攥紧那块闪着微光的碎金属，曾经发生过的一切的真实历史，才是肯纳斯顿的藏书室。从哪一卷里读、又读其中的哪一页，由不得他挑选；做主的，看来是偶然；只是那偶然翻开的一页，毫无翳障地摊在他眼前，他看得清清楚楚，那份清明，是他这一代的其他人所无缘享有的。
 
----
-
-			
-
 ===Original===
 
 Kennaston stood by the couch of Tiberius Caesar as he lay ill at Capreae. Beside him hung a memorable painting, by Parrhasius, which represented the virgin Atalanta in the act of according very curious assuagements to her lover’s ardor. Charicles, a Greek physician, was telling the Emperor of a new religious sect that had arisen in Judea, and of the persecutions these disciples of Christus were enduring. Old Caesar listened, made grave clucking noises of disapproval.
@@ -2197,7 +2184,7 @@ So he ran on, devising the reception of Christ into the Roman pantheon, as a min
 
 ===Chinese===
 
-肯纳斯顿立在提比略·凯撒（Tiberius Caesar）的卧榻之侧，其时皇帝卧病于卡普里岛（Capreae）。榻畔挂着一幅帕拉西乌斯（Parrhasius）的名画，画的是贞女阿塔兰忒（Atalanta），正以种种极其新奇的宽解，慰帖她情郎的炽情。希腊医生查里克勒斯（Charicles）正向皇帝讲起犹太地（Judea）新兴的一门教派，讲起这些基督（Christus）的门徒们正遭受的种种迫害。老凯撒一面听，一面发出不以为然的、庄重的啧啧声。
+肯纳斯顿立在提比略·凯撒（Tiberius Caesar）的卧榻之侧，其时皇帝卧病于卡普雷埃（Capreae）。榻畔挂着一幅帕拉西乌斯（Parrhasius）的名画，画的是贞女阿塔兰忒（Atalanta），正以种种极其新奇的宽解，慰帖她情郎的炽情。希腊医生查里克勒斯（Charicles）正向皇帝讲起犹太地（Judea）新兴的一门教派，讲起这些基督（Christus）的门徒们正遭受的种种迫害。老凯撒一面听，一面发出不以为然的、庄重的啧啧声。
 
 「恰恰相反，这是一门应当加以扶植的宗教。那人宣讲的是和平。这是我先父生前力争的，是我一生力争的，也是我的后继者所必须力争的。唯有和平能保全罗马：帝国太大了，像一只吹得太大太薄的气泡，头一次震动便会把它震成一汪皂沫。彼拉多把那人钉上十字架，做得好，不然我们便无法把他造成一位神；但对这些基督信众的迫害必须停止。这位拿撒勒人宣讲的，正是我一向宣讲的教义。我要为他建一座神庙。关于他的传闻确实缺些新意：这位由凡间女子所生的神，无非是狄俄尼索斯（Dionysos）、密特拉（Mithra）与赫拉克勒斯（Hercules）的旧日传说，稍稍拉扯改装了一番；乔达摩（Gautama）也曾在旷野中受试探；普罗米修斯（Prometheus）久已在神怒之下充当人类的替罪羊；而对波吕克斯（Pollux）与卡斯托耳（Castor）的崇拜、对阿多尼斯（Adonis）的崇拜，早把这些死而复生的故事弄得陈烂了。总而言之，查里克勒斯，你带给我的是一堆艺术性糟糕透顶的旧故事杂拌儿；可平民百姓偏喜欢旧故事，他们最爱听人讲自己早已听过的事物。我必定要给基督建一座神庙。」
 
@@ -2214,10 +2201,6 @@ So Charicles mingled poison in Caesar’s drink, that Caesar might die, and craz
 而查里克勒斯听得毛骨悚然，因为他暗地里是个基督徒，深知殉道者的血乃是教会的种子。他预见到，若没有一番有益的挫抑，对基督的崇拜至多不过是一季的社交风尚，恰如库柏勒（Cybele）之祭与埃拉伽巴路斯（Heliogabalus）之祭，各在不同的年份里风行过一时；此后便要衰微下去，恰恰如那些崇拜一般，沦为惹人耸肩的老古董。再说，岂不是写着，唯有为义受逼迫的人有福了？——可不是么，殉道是通往天国的唯一稳当的路；而一门被权势者眷顾扶持的宗教，明摆着，是生不出殉道者的。
 
 于是查里克勒斯往凯撒的饮剂里和入了毒，好教凯撒死去，疯癫的卡里古拉（Caligula）继位，将所有基督徒尽付刀剑。而青年盖乌斯·凯撒·卡里古拉——军营之子、众军之父、诸神所钟——头一个杀掉的，便是查里克勒斯。
-
----
-
-			
 
 ===Original===
 
@@ -2361,10 +2344,6 @@ Seeking to find the means of making life perpetual, he had accidentally discover
 
 他寻求使生命永驻之法，却偶然间发现了火药。
 
----
-
-			
-
 ===Original===
 
 Then at Valladolid an age-stricken seaman, wracked with gout, tossed in a mean bed and grumbled to bare walls. He, “the Admiral,” was neglected by King Philip, the broth was unfit for a dog’s supper, his son Diego was a laggard fool. Thus the old fellow mumbled.
@@ -2380,10 +2359,6 @@ Thus the broken adventurer, Cristoforo Colombo, mumbled. He had doubled the worl
 到处是忘恩负义！想他——他带着一阵愠怒的自怜呜咽道——想他，「那位上将」，那被可诅咒的市井小曲错唤作「蚊子国上将（Admiral of Mosquito Land）」的人——想他不正是终于找出了一条海路，通向大汗（the Great Khan）的诸行省和日本国（Cipango）的珍宝吗？再给他一支舰队，他就会证明他的仇敌们是何等恶毒的蠢货。他要使大汗改宗，脱离希腊异端；要不然，就让神圣宗教裁判所在日本国建立起来，让拇指夹和火刑柱在那里得到得体的运用，一切为了天主更大的光荣（*ad majorem Dei gloriam*）——凡此种种，都将为腓力国王增光，属世的光，也属天的光。再者，一个得力的密使将为陛下带回怎样的财富啊——怎样的生丝、黄金与宝石的船货，从汗八里（Kanbalu）和大都（Taidu）那两座遐迩闻名的奇城劫掠而来！……可四下里只有忘恩负义和愚妄，而且汤也凉了。……
 
 这个身心俱败的冒险家克里斯托福罗·科隆博（Cristoforo Colombo），就这样喃喃抱怨着。他一心想找一个无力自卫、可以不受惩罚地劫掠的民族，在这番寻求中，他把世界的幅员和资源翻了一倍；而他正渐渐死去，对自己种种努力所成就的一切一无所知。
-
----
-
-			
 
 ===Original===
 
@@ -2424,7 +2399,7 @@ So, between lust and greed, the King was persuaded. In the upshot, “because”
 
 「我的心肝，」她说，「您若想让我这个人也像我的心一样任凭您处置，我们就得同罗马一刀两断。再说，只消破费几句拉丁文、一点掐烛花的傻气和一阵摇铃铛，您便可把这些岛屿上丰腴的修道院田产统统收归己有，再卖上一大笔钱，」她指点道。
 
-就这样，在肉欲与贪婪的双重夹攻下，国王被说服了。最终的结局是——「因为」，正如正式向他的臣民阐明的那样，「一位贤德的君主理应让两性之中许许多多最可敬的贵人们环侍御座」——安妮·波琳夫人（Mistress Anne Boleyn）以她本人的权利受封为彭布罗克侯爵夫人（Marchioness of Pembroke），爵位与产业复归她的子嗣承受，无论那子嗣碰巧合法与否。每年 1,000 镑的年金，连同价值 1,188 镑的银器与局部镀金银器，也一并颁给了她：而国王呢，凭着这一番对罗马谬误的虔诚反抗，赚得了修道院的田产，也赚得了某间卧房的钥匙，还赚得了热忱的新教徒们永恒的赞许——因为他就此开创了宗教自由。
+就这样，在肉欲与贪婪的双重夹攻下，国王被说服了。最终的结局是——「因为」，正如正式向他的臣民阐明的那样，「一位贤德的君主理应让两性之中许许多多最可敬的贵人们环侍御座」——安妮·波琳夫人（Mistress Anne Boleyn）以她本人的权利受封为彭布罗克侯爵夫人（Marchioness of Pembroke），爵位与产业复归她的子嗣承受，无论那子嗣碰巧合法与否。每年 1,000 镑的年金，连同价值 1,188 镑的金器、银器与局部镀金器皿，也一并颁给了她：而国王呢，凭着这一番对罗马谬误的虔诚反抗，赚得了修道院的田产，也赚得了某间卧房的钥匙，还赚得了热忱的新教徒们永恒的赞许——因为他就此开创了宗教自由。
 
 ## XXVI / 二十六
 
@@ -2466,11 +2441,7 @@ What was it that life sought to rear?﻿—what was the purpose of this endless 
 
 生命想要营筑的究竟是什么？——这无尽的努力目的何在？一只蚂蚁的孵化或一位皇帝的孕育，在它都同样是副产品；而费利克斯·肯纳斯顿的存在，更是它的一次显形，其无足轻重到了无法设想的地步。生命向往的是什么？——那股在费利克斯·肯纳斯顿身内推动的力量，它因此也使费利克斯·肯纳斯顿成了一个闯入者、一个暂时的过客，置身于水陆、行星、太阳与层层相扣的诸太阳系所构成的那巨大而无魂的运转机构之中。
 
-「解答这个问题，就权当我的微薄尝试吧，」他决意道。「总而言之——为什么会有一个肯纳斯顿？这问句无疑带着诙谐的声口，因为它颇叫人联想到那只旋转的老鼠——『越少就越高』——可是归根结底，它道出的正是我本人唯一关心的问题。……」
-
----
-
-			
+「解答这个问题，就权当我的微薄尝试吧，」他决意道。「总而言之——为什么会有一个肯纳斯顿？这问句无疑带着诙谐的声口，因为它颇叫人联想到那只旋转的老鼠——『越高就越少』——可是归根结底，它道出的正是我本人唯一关心的问题。……」
 
 ===Original===
 
@@ -2603,10 +2574,6 @@ So, as nearly as one can phrase the matter, it was really as a proof of confiden
 
 于是，姑且勉力把这事说个明白：费利克斯·肯纳斯顿不久便在我们那座小小的乡村教堂行了坚振礼，实在是把他对自己那位作者文学才具的信心，拿来做了一回明证；妻子为之欢喜，邻里为之称许。人人都觉得再妥帖不过：这样一位安静富足、有其年纪与身份的绅士，居然还不是领圣餐的信徒，委实要被公认为不合常情。次年秋天，威廉·T·瓦特雷（William T. Vartrey）（利奇菲尔德铁工厂的那位）归返列祖列宗，肯纳斯顿先生便顺理成章地当选，接替他进了教区委员会。肯纳斯顿是真心欢喜，且觉得很有面子。
 
----
-
-			
-
 ===Original===
 
 To the discerning it is easy enough to detect in all this fantastic theorizing the man’s obsessing love of ordered beauty and his abhorrence of slovenliness﻿—of shapelessness﻿—which make his writings so admirable, here alluring him to believe that such ideals must also be cherished by Omnipotence. This poet loved his formal art to the extent of coming to assume it was the purpose and the origin of terrestrial life. Life seemed to him, in short, a God’s chosen form of artistic self-expression; and as a confrère, Kennaston found the result praiseworthy. Even inanimate nature, he sometimes thought, might be a divine experiment in *vers libre*.﻿ ﻿… But neither the justice of Kennaston’s airdrawn surmises, nor their wildness, matters; the point is that they made of him a vestryman who in appearance and speech and actions, and in essential beliefs, differed not at all from his associates in office, who had comfortably acquired their standards by hearsay. So that the moral of his theorizing should be no less obvious than salutary.
@@ -2673,7 +2640,7 @@ Through such airdrawn surmises, then, as I have just recorded did Felix Kennasto
 
 ===Chinese===
 
-“这便是我灵魂欢愉的度量；
+「这便是我灵魂欢愉的度量；
 
 它没有白日奋飞的欢悦之力，
 
@@ -2694,9 +2661,9 @@ Through such airdrawn surmises, then, as I have just recorded did Felix Kennasto
 
 ===Chinese===
 
-“至于人们醒着时所能有的那种人生的凯旋，
+「至于人们醒着时所能有的那种人生的凯旋，
 
-它却无从领受，来滋养它微弱的欢愉。”
+它却无从领受，来滋养它微弱的欢愉。」
 
 ## XXIX / 二十九
 
@@ -2724,10 +2691,6 @@ All mortal women either loved some other man, and went with him somewhither beyo
 
 凡尘女子，要么爱着另一个男人，随他到你日常生活天地之外的什么地方去，久而久之便被忘却；要么便是她们爱你，把她们的心和身体都向你袒露——而冷静看来，这两样到手之物从来没有出色到哪里，足以叫人把痴迷继续下去。至少，费利克斯·肯纳斯顿（Felix Kennaston）一向发现的无非如此：爱并不像恋人们那样靠喂养过活；恰恰说反了，它靠挨饿长力气。只是应当记住：费利克斯·肯纳斯顿是个诗人。……
 
----
-
-			
-
 ===Original===
 
 He would sometimes think of the women who had loved him; and would speculate, with some wistfulness, if it was invariably true, as with his own amorous traffic, that love both kept and left its victims strangers to each other? He knew so little of these soft-lipped girls and women, when everything was said.﻿ ﻿…
@@ -2747,10 +2710,6 @@ The giggle and chatter of young girls Kennaston had always esteemed unalluring, 
 大体而论，他向来是对有夫之妇求爱的——这也是又受了书本标准的引诱；那标准把兰斯洛特（Lancelot）同圭尼维尔（Guinevere）的私通，或者保罗·马拉泰斯塔（Paolo Malatesta）同他嫂子的情好，尊为浪漫激情的最高典型。出于更实际的缘由，肯纳斯顿也偏爱有夫之妇：一半因为同她们交谈一般不那么愚蠢，而且尤其不会提起嫁娶你的问题；一半因为背景里立着的那位丈夫，使场面平添画意——这念头如今看来也像是文学出身——此外还供给一个永不枯竭的谈资。因为据肯纳斯顿的发现，不贞或动摇的妻子们，格外喜欢谈论自己的丈夫；而在这样的絮叨里，她们对所谈论的那位「另一半」，既拿不出惯常的悔恨，也提不出什么重大的怨责。这种前后不一，本会搅扰肯纳斯顿的正义感——若不是这些丈夫们向来对肯纳斯顿的无足轻重信得那般透彻。……虽然势必只能凭一己的经验下判断，肯纳斯顿凭良心也无法赞成偷情的韵事：它们太早便趋于乏味；有夫之妇们对私情中种种细目的态度，似乎快得可怕地实际起来，几乎要把你同丈夫混为一人。
 
 少女们的咯咯笑语与喋喋闲话，肯纳斯顿向来觉得不堪入耳，即便在自己年轻的时候。他曾对好些个她们心仪备至，但只当她们是些装饰品——只不过极失策地也被赋予了说话的天赋。如今他有时也怅然回望——我们谁又不曾这样——回望那个头一个问他「你敢肯定你还像从前一样尊重我么」的姑娘：可心里总不免批注一句，说她如今已是七个孩子的母亲，而且照凯思琳（Kathleen）的说法，连一丝好看的影子也不剩了。他会细想，自己当年确实喜欢过玛格丽特·休戈宁（Margaret Hugonin），尽管起初吸引他的是她的钱；也想，玛丽安·温伍德（Marian Winwood）虽然背地里使了报复的手段，把他写给她的信印行出来，可是在那个阴雨连绵的古老夏天里，她实在是最可人的伴侣。此外还有高挑的阿涅丝·法鲁瓦（Agnés Faroy），像一尊黄金象牙的雕像；基蒂·普罗维斯（Kitty Provis），有她那双奇妙的大绿眼睛；还有西莉亚·雷恩丹（Celia Reindan），就是额前箍着那条古怪银带的她；还有海伦·斯特朗（Helen Strong）；布朗什·德鲁罗（Blanche Druro）；还有缪里尔（Muriel）。……在记忆里，她们一个个浮起，如色彩绚丽、仪态可亲的幽灵，远比她们在世时更可爱——当年她们每一个，都曾把犹疑的软手和友好的嘴唇，借给一个已半被忘却的费利克斯·肯纳斯顿，借过一季。所有这些，还有别的，很久以前，都曾是披着温柔人肉的最可爱造物：于是她们吻过，说过久经风雅的痴话，也洒过合乎规矩的眼泪；而——同样是很久以前——她们死了，或是嫁给了照例的那个别人：这对费利克斯·肯纳斯顿后来变成的那个虚胖浮肿的男人来说，抵不上一根洋葱须。他曾占有过，或者出于自愿不曾占有过，所有这些色彩鲜亮、脑子像飞蛾一样的姑娘：可他一个也没有爱过——不像他一贯自知能够的那样去爱：而如今，往好里说，这些姑娘都已死了；往坏里说，她们都变成了些莫名其妙的人物。……
-
----
-
-			
 
 ===Original===
 
@@ -2892,10 +2851,6 @@ The man was young for just that one wonderful moment of inexplicable yearning an
 
 就在那奇妙的一瞬——那莫可名状的渴慕与自憎的一瞬——这男人又年轻了。随后：「我——我怕我太太不会乐意，」他心平气和地说。「那么再见了，缪里尔。再见到你，非常愉快。」
 
----
-
-			
-
 ===Original===
 
 “I was mistaken, though, of course. It was the top of a vanity-box, or of a toilet water flask, or of something else, that she took out of the bag, when she was looking for her handkerchief. It was just a silly coincidence. I was mistaken, of course.﻿ ﻿… And here is Kathleen’s train. Thank goodness, it was late enough.﻿ ﻿…”
@@ -2929,10 +2884,6 @@ Sometimes, however, this law would lead to odd results, and left the dream an en
 而对于埃塔尔——她身上凝聚了肯纳斯顿所能设想的一切美、一切无畏与奇异的纯洁，一切圆满，一言以蔽之，凡他微薄的人类官能所能领会的神性品质，无不在她身上体现——他却永远注定渴慕而不可得。无论情形如何，埃塔尔始终无从亲近，连在梦里也是：她的美，只容他观望而已；而每当他过于迫近那属于埃塔尔的光艳之美——那完美的美，满含着令人不安的缄默，因而也染着一丝凶邪——梦便就此终结，宇宙便仿佛围拢过来把他包住，恰似一只手合拢。肯纳斯顿如今相信，这便是那条法则，那条仁慈的法则：赖着它，爱情才得以在诗人干涸的心田里滋长。
 
 然而，这法则有时也会引出古怪的结果，使梦成为一个谜。譬如，在与缪里尔·阿拉代斯（Muriel Allardyce）交谈过的那一日的当夜，他便有过一段离奇的经历。……
-
----
-
-			
 
 ===Original===
 
@@ -3006,10 +2957,6 @@ And Kennaston, awake, was pleading, with meaningless words: “Valentia! forgive
 
 肯纳斯顿醒了过来，嘴里正用无意义的言语哀告着：「瓦伦蒂娅（Valentia）！饶恕我，瓦伦蒂娅！……」
 
----
-
-			
-
 ===Original===
 
 And that was all. This dream remained an enigma. Kennaston could never know what events had preceded this equivocal instant, or how Ettarre came to be disguised as a man, or what were their relations in this dream, nor, above all, why he should have awakened crying upon the name of Valentia. It was simply a law that always when he was about to touch Ettarre﻿—even unconsciously﻿—everything must vanish; and through the workings of that law this dream, with many others, came to be just a treasured moment of unexplainable but poignant emotion.
@@ -3038,7 +2985,7 @@ To Kennaston the Lord Protector was saying, with grave unction: “You will, I d
 
 「可是先生，议员们多半心怀不善；而伯克利——持平而论——倒也不乏胆气——」
 
-「有上天扶助，梅杰先生，我近来才对付过一位不缺乏胆气的国王。不，您放心，有朝一日，我自会给威廉·伯克利（William Berkeley）一个全然的公道——就像我给他那位主子、那个骄傲的鬈发汉子查理·斯图亚特（Charles Stuart）的公道一样。」这时，护国公的脸色变了，那严厉的面容微微透出不安。「是啊，这一切我都办得到，有上天扶助，我想。可是凭良心说，我老了，梅杰先生。我行在雾中，我的所作所为，于我自己都成了陌生。……
+「有上天扶助，梅杰先生，我近来才对付过一位不缺乏胆气的国王。不，您放心，有朝一日，我自会给威廉·伯克利（William Berkeley）一个全然的公道——就像我给他那位主子、那个骄傲的鬈发汉子查理·斯图亚特（Charles Stuart）的公道一样。」这时，护国公的脸色变了，那严厉的面容微微透出不安。「是啊，这一切我都办得到，有上天扶助，我想。可是凭良心说，我老了，梅杰先生。我行在雾中，我的所作所为，于我自己都成了陌生。……」
 
 ===Original===
 
@@ -3074,7 +3021,7 @@ And he laughed merrily. “What does it matter? I am perfectly content. That is 
 
 「是的，那面镜子助他们成事。在那面镜子里，他们只能看见他们自己。于是，那镜子便睁着眼睛，助他们走向自选的目的。……可是如今，你再也无法参透这些奥秘了，霍文迪尔。镜子的秘密，从前向你提供过一回，而你不肯交易。镜子的秘密，从不向任何人提供第二回。」
 
-随后他快活地笑了。「那又何妨？我心满意足。这一点，方才那位假正经的胖老无赖可就说不上了：他方才告诉我，他此去爱尔兰，是『为了传播基督的福音，确立真理与和平，使那流血的民族恢复昔日的幸福与安宁』。为什么有实干才干的人，脑筋似乎总多少有点欠缺？你我可都知道，事实上，他此去爱尔兰，是要烧毁村庄，屠杀妇女，绞死主教，总而言之，是要让他的名字千秋万代，成为爱尔兰语里恶行的同义词。噢，不，尊荣的买价太大了；在这世上自行加冕的人，行加冕之举时，手上必不可免地带些污秽。不过，我还是恨不得早知道，今夜要到十七世纪的英格兰来作客，」肯纳斯顿若有所思地说；「那样我就可以预先补一点课。我连弗吉尼亚后来有没有归顺于他，都一概不知。这正好说明，懒散能引出什么后果！倘若我当年学史用功些，今夜我便能向奥利弗·克伦威尔（Oliver Cromwell）预言他爱尔兰诸役的结局等等，还能凭我的本领叫他大为叹服。如今呢，我错失了一个机会，一个多半再也不会落到我这辈任何人头上的机会。……
+随后他快活地笑了。「那又何妨？我心满意足。这一点，方才那位假正经的胖老无赖可就说不上了：他方才告诉我，他此去爱尔兰，是『为了传播基督的福音，确立真理与和平，使那流血的民族恢复昔日的幸福与安宁』。为什么有实干才能的人，脑筋似乎总多少有点欠缺？你我可都知道，事实上，他此去爱尔兰，是要烧毁村庄，屠杀妇女，绞死主教，总而言之，是要让他的名字千秋万代，成为爱尔兰语里恶行的同义词。噢，不，尊荣的买价太大了；在这世上自行加冕的人，行加冕之举时，手上必不可免地带些污秽。不过，我还是恨不得早知道，今夜要到十七世纪的英格兰来作客，」肯纳斯顿若有所思地说；「那样我就可以预先补一点课。我连弗吉尼亚后来有没有归顺于他，都一概不知。这正好说明，懒散能引出什么后果！倘若我当年学史用功些，今夜我便能向奥利弗·克伦威尔（Oliver Cromwell）预言他爱尔兰诸役的结局等等，还能凭我的本领叫他大为叹服。如今呢，我错失了一个机会，一个多半再也不会落到我这辈任何人头上的机会。……」
 
 ## XXXII / 三十二
 
@@ -3096,7 +3043,7 @@ Horvendile to Ettarre: At Vaux-le-Vicomte
 
 「殿下的剧团（the Troupe of Monsieur）就要上演一出露天喜剧，名叫《讨厌鬼》（*Les Facheux*，英译 The Bores）。据说它把好好先生们靠闲聊絮语打发一生的那副琐碎乏味的做派，讽刺得妙极了。不过，埃塔尔，那其实更宜作一出悲剧的题材。人被判处永生永世互相烦腻。自今日起再过二百年乃至更多——也许直到永远——人都将缺乏手段，或者缺乏勇气，没法把自己的真实思想说个透彻。他还得谈天气的阴晴，谈见到了某君某君，谈这类对他毫无意义的琐事——甚至对至亲至熟的人，也须拿这些絮叨个不了。是的，每一个体面人都得拼死命地讲应酬空话，把无意义的词句回声般应了又应，直到末日的霹雳炸响。他将永远不敢袒露自己真实的思想与兴致，去冒同伴颦眉的风险：又或者，这不过是人类一种可悯的狂癖。无论如何，对这场由人亲自上演的、加于人类智力的万古诽谤与滑稽戏，总不该付之一笑。……
 
-「这出戏还新得很。一位侯爵告诉我——他花边裤筒（canions）华丽夺目，假发薰得香喷喷的，堆得像一座建筑物——说它出自一个名叫科克兰（Coquelin）的室内装潢匠之手：那人是个私逃出家的跑码头戏子，在外省东撞西碰了将近二十年也没混出个名堂。我的小侯爵直纳闷：总监大人（Monsieur le Surintendent）竟同这路人厮混，这世道究竟要落到什么地步。我这位小侯爵滑稽不滑稽？——因为他说的其实是波克兰（Poquelin），不久就要改称波克兰·德·莫里哀（Poquolin de Molière）的那一位，这自然不用说。莫里哀（Molière）这个名字，眼下也还没有名气。可再过个把月，它便将名垂千古；而总监大人却要锒铛入狱，被人忘掉。……
+「这出戏还新得很。一位侯爵告诉我——他花边裤筒（canions）华丽夺目，假发薰得香喷喷的，堆得像一座建筑物——说它出自一个名叫科克兰（Coquelin）的室内装潢匠之手：那人是个私逃出家的跑码头戏子，在外省东撞西碰了将近二十年也没混出个名堂。我的小侯爵直纳闷：总监大人（Monsieur le Surintendent）竟同这路人厮混，这世道究竟要落到什么地步。我这位小侯爵滑稽不滑稽？——因为他说的其实是波克兰（Poquelin），不久就要改称波克兰·德·莫里哀（Poquelin de Molière）的那一位，这自然不用说。莫里哀（Molière）这个名字，眼下也还没有名气。可再过个把月，它便将名垂千古；而总监大人却要锒铛入狱，被人忘掉。……
 
 ===Original===
 
@@ -3270,10 +3217,6 @@ A remote music resounded in his ears, and cloying perfumes were about him. Turni
 
 「我终于来到你这里，正如我来到一切人那里，」她答道，「在我合宜的时辰。」于是埃塔尔（Ettarre）的双手——珠光闪烁、半掩在宝石之下的双手——伸向他的手，伸向那双如此欣然地迎向她的手；宇宙便仿佛围拢过来把他包住，恰似一只手合拢。
 
----
-
-			
-
 ===Original===
 
 Was it as death she came to him in this dream?﻿—as death made manifest as man’s liberation from much vain toil? Kennaston, at least, preferred to think his dreams were not degenerating into such hackneyed crude misleading allegories. Or perhaps it was as ghost of the dead woman he had loved she came, now that he was age-stricken and nearing death, for in this one dream alone he had seemed to be an old man.
@@ -3436,10 +3379,6 @@ And we obeyed her, and﻿—somehow﻿—got to talking of the recent thundersto
 
 于是我们依了她，随后——不知怎么一来——就谈起近来的几场雷雨，谈起收干草，以及诸如此类的话题。
 
----
-
-			
-
 ===Original===
 
 Yes, it was much the usual sort of late-afternoon call customarily exchanged by country neighbors. I remember Moira’s yawning as she closed the cellarette, and her wondering how Mrs. Kennaston could keep on rouging and powdering at her age, and why Kennaston never had anything in particular to say for himself?
@@ -3481,7 +3420,7 @@ Yes, it was much the usual sort of late-afternoon call customarily exchanged by 
 
 ===Chinese===
 
-唉！萦绕我们的精灵，
+「唉！萦绕我们的精灵，
 
 诓骗我们轻率的欲望；
 
@@ -3495,7 +3434,7 @@ Yes, it was much the usual sort of late-afternoon call customarily exchanged by 
 
 星辰拿一个谜嘲弄我们，
 
-我们却无学识将它解读。
+我们却无学识将它解读。」
 
 ## XXXVI / 三十六
 
@@ -3533,7 +3472,7 @@ He went into the library, and lifted the little pile of unused bookplates; and p
 
 后来，就在《染色面纱》出版之前，出了一桩意外。
 
-命运之神一如既往，不事铺张，动用的工具再简单不过。肯纳斯顿穿衣穿到一半，发觉漱口水用完了。他便走进妻子的浴室，另找一瓶新的。凯思琳（Kathleen）下午进城打牌去了；于是便有了这一遭：肯纳斯顿在她浴室柜橱的角落里发现，被一瓶「哈罗比七号牙悦」（Harrowby’s No. 7 Dental Delight）遮着的，正是斯科泰亚的符印（the sigil of Scoteia）失落的那一半——埃塔尔留下自留的那一半。这错不了。它就握在他手里。
+命运之神一如既往，不事铺张，动用的工具再简单不过。肯纳斯顿穿衣穿到一半，发觉漱口水用完了。他便走进妻子的浴室，另找一瓶新的。凯思琳（Kathleen）下午进城打牌去了；于是便有了这一遭：肯纳斯顿在她浴室柜橱的角落里发现，被一瓶「哈罗比七号牙悦」（Harrowby’s No. 7 Dental Delight）遮着的，正是斯科泰亚的符印（the sigil of Scoteia）失落的那一半——埃塔尔自己留下的那一半。这错不了。它就握在他手里。
 
 「这可真是，」费利克斯·肯纳斯顿出声说道，「相当蹊跷了。」
 
@@ -3577,10 +3516,6 @@ Kennaston snapped his fingers. “Aha, my old acquaintance!” he said, “but n
 
 肯纳斯顿打了个响指。「啊哈，我的老相识！」他说，「只是如今我再也不羡慕你了！」随后他继续前行，一路想着。……
 
----
-
-			
-
 ===Original===
 
 “What did I think of?” he said, long afterward﻿—“oh, of nothing with any real clarity. You see﻿—I touched mystery everywhere.﻿ ﻿…
@@ -3595,7 +3530,7 @@ Kennaston snapped his fingers. “Aha, my old acquaintance!” he said, “but n
 
 「可我想起了凯思琳（Kathleen）的初吻，想起婚后我头一回单独到她身边去，想起我们那个生下来便死了的孩子。……我比在任何梦里都更快活。……我看出，我们在这血肉之躯里过着的平常日子，种种牵系自有其神秘的力量与神圣。我懂得了，为什么在我们最高的圣事里，我们怀着神圣的敬畏所预表的，不是心智与性灵之物，而是血与肉。……你瞧，一个男人和他的妻子，除非彻底仳离，随着岁月便长成同一个人；而要紧的与其说是长成了怎样的人，不如说是那份不可分。……
 
-「我还想到，在唤出书中出场的那个埃塔尔（Ettarre）的可怜影子时，我原是有意识地照我亲爱的妻子——照我们年轻一同时我记得的她——来写的。我的词汇和我的墨水，都用来造书中那个埃塔尔了：可随它们一同进去的，还有凯思琳的青春、纯真、温柔、宁静，以及她对一切受造之物的仁爱——唯独饶不过我调情过的那些女人——所以她的贡献比我更大。……
+「我还想到，在唤出书中出场的那个埃塔尔（Ettarre）的可怜影子时，我原是有意识地照我亲爱的妻子——照我们一同年轻时我记得的她——来写的。我的词汇和我的墨水，都用来造书中那个埃塔尔了：可随它们一同进去的，还有凯思琳的青春、纯真、温柔、宁静，以及她对一切受造之物的仁爱——唯独饶不过我调情过的那些女人——所以她的贡献比我更大。……
 
 ===Original===
 
@@ -3675,10 +3610,6 @@ He shrugged and gave it up.
 
 他耸了耸肩，由她去了。
 
----
-
-			
-
 ===Original===
 
 So they dined alone together, sharing a taciturn meal, and duly witnessed the drolleries of *The Gutta-Percha Girl*. Kennaston’s sleep afterward was sound and dreamless.
@@ -3705,10 +3636,6 @@ Thereafter Felix Kennaston, as the world knows, wrote no more books, save to col
 
 此后，费利克斯·肯纳斯顿——正如世人所知——再没有写过别的书，只把晚近的诗作辑成一卷。「我怕是写不过《染色面纱》的作者了，」他惯常这样轻俏地宣称。而我们中间有几个人，当时便已疑心他说的是千真万确的实话。
 
----
-
-			
-
 ===Original===
 
 Meanwhile, Mr. and Mrs. Kennaston continued their round of decorous social duties: their dinner-parties were chronicled in the *Lichfield Courier-Herald*; and Kennaston delivered, by request, two scholarly addresses before the Lichfield Woman’s Club, was duly brought forward to shake hands with all celebrities who visited the city, and served acceptably in the vestry of his church.
@@ -3724,10 +3651,6 @@ Was Felix Kennaston content?﻿—that is a question he alone could have answere
 费利克斯·肯纳斯顿心满意足么？——这个问题，只有他一个人答得上来。
 
 「可我有什么不该满足的呢？」稍后，被这么劈面一问时，他答道。「我有一所漂亮的宅子，两辆汽车，四家银行里的存款，还有一位又好看、又疼我惯我的太太。随便哪个童话的结尾，第三个王子到头所得的也不过如此。不过，那老太婆说的自然是实情——人出门时总得付账。……哦，是的，总得付账！——这是一条免不了的规矩；可是通盘算来，要付的也并不算太破费。……所以，收起你那套粗陋的悲观主义吧，哈罗比（Harrowby）！」
-
----
-
-			
 
 ===Original===
 
@@ -3756,10 +3679,6 @@ For you are married, you and she: and you live, contentedly enough, in a foursqu
 手按着心口说，亲爱的格伦迪先生，您婚前写下的那些信，当年寄与的那个人，可就是如今这一位么？您尽管放心，您的妻子把那些书简妥妥实实收藏在什么地方呢：可究竟为着人间哪一样好处，您肯把它们念给她听？有朝一日，你们中的一个死了，那些信会重新变得字字真切，唤起一种高贵的哀愁；念信的那位未亡人，也会因重读而大有好处。可如今，它们只能证明您从前得以自由行走于一片高地，一片您如今不再登临的高地：而这桩彼此心照的事，是每一个做妻子的都得半带愧意与丈夫分享的秘密——哪怕在您最得意的姻缘里也不例外——正如它也恰恰是夫妻永远谈不出个好处来的唯一话题。
 
 因为你们结了婚，您同她：你们相当心满意足地住在一个四平八稳的世界里，那里有房租、有您的社交义务、有孩子们的贴身内衣要操心，都远在先要操心之列，很久很久以前便在先了，轮不到人再纵情去攀那种轻狂虚浮的高山。如今人们随口把您二位唤作格伦迪夫妇，几乎当成一个单位：可是，那位夫人，她那轻柔的呼吸——我们犯不上粗鲁地管它叫鼾声——您夜里随时都听得见的，您当真知道得很多么？不妨放肆地悬想一回：万一她待您的诚实，也不比您待她的多呢？
-
----
-
-			
 
 ===Original===
 
@@ -3823,10 +3742,6 @@ He showed me the sigil of Scoteia, having told this tale.﻿ ﻿…
 
 讲完这段故事，他把斯科泰亚（Scoteia）的符印拿给我看。……
 
----
-
-			
-
 ===Original===
 
 I had thought from the first there would prove to be supernal double-dealing back of all this. The Wardens of Earth sometimes unbar strange windows, I suspect﻿—windows which face on other worlds than ours; and They permit this-or-that man to peer out fleetingly, perhaps, just for the joke’s sake; since always They humorously contrive matters so this man shall never be able to convince his fellows of what he has seen, or of the fact that he was granted any peep at all. The Wardens without fail arrange what we call﻿—gravely, too﻿—“some natural explanation.”
@@ -3871,13 +3786,9 @@ But there is the faith that moves mountains, as we glibly acknowledge with uncon
 
 因为肯纳斯顿拿给我看的，原来是一只冷霜罐的金属盖。这一点我拿得准，因为哈罗比「埃及艳后面霜」（Crême Cleopatre）正是本公司制造的最畅销的产品之一。有多少千名丈夫，能在他们妻子的物件里随手翻出一件恰如肯纳斯顿所发现的护符，我真不好意思告诉你数目。当初这东西首次投放市场时，罐盖上那图样还是我亲自选定的。你也许记得，盖子是用灰蜡封上的，为的是坐实那个笼统的观感：我们卖的乃是古埃及的美容秘辛。而罐盖上的图样——这一点我后来特意费心查证过——不属于任何已知的字母。P. N. 弗莱厄蒂（P. N. Flaherty，受牵连的美术师）告诉我，那是他「凭脑袋现编的」——用一只漫不经心的手，把毫无意义的花体涡卷、圆点和圈圈搅在一起，又在整体正中画上一道裂纹，「好让它看着古旧些」。当初肯纳斯顿捡起的第一片盖子，正是顺着这道形似裂缝的纹路断开的——因为脆薄的金属恰恰在那里最薄。他拿给我看的那个盖子，自然已是完好的一片。……弗莱厄蒂先生在这桩事里的分儿，不过如此；至于圣书体的学问，或者除了从电影里拾得的皮毛之外的任何异教知识，我是世上最后一个会疑心到他头上的人。
 
-肯纳斯顿太太惯用哈罗比的埃及艳后面霜，本在情理之中；说实在的，正如我妻子时常指出的，肯纳斯顿太太用的化妆用品数量可观。至于阿拉代斯太太（Mrs. Allardyce）的手提包里恰有一罐埃及艳后面霜，那几乎是势所必然：火车旅途中蒙了一路尘土之后，再没有比它更好的养颜清面之品了——这一点，哈罗比父子公司的广告是众口一辞予以承认的。
+肯纳斯顿太太惯用哈罗比的埃及艳后面霜，本在情理之中；说实在的，正如我妻子时常指出的，肯纳斯顿太太用的化妆用品数量可观。至于阿拉代斯太太（Mrs. Allardyce）的手提包里恰有一罐埃及艳后面霜，那几乎是势所必然：火车旅途中蒙了一路尘土之后，再没有比它更好的养颜清面之品了——这一点，哈罗比父子公司的广告是众口一词予以承认的。
 
 然而，世上自有那移山的信心——这话我们说得溜顺，却全不理会这话里骇人的真实；而费利克斯·肯纳斯顿从最初一刻起，便对这件护符深信不疑。就这样，凭着他的信心，也凭着天知道是怎样的一种灵魂的饥渴，他这血肉之躯的生命里，那么多个漫长的钟头——而且，讥诮之处正在于此——那么多心满意足、艺事上大有收成的钟头，都献给了对一座蜃楼的凝望。他不止一次在妻子眼中撞见怜悯与讶异，这无足诧异：的确，她几乎不可能不疑心他的头脑出了毛病；只是因为爱他，她便设法护着他——这正是女人的做法。……我发觉这整桩事情滑稽得很，又实在令人心碎。但就我所能证明的而言，尘世的看守者依旧全身而退。无论那些窗曾不曾开启过，总之没有留下任何证据。……
-
----
-
-			
 
 ===Original===
 

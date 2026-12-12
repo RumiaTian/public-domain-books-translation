@@ -40,7 +40,8 @@ Isidoro, who had stayed in case the little widow might have need of him, heard t
 At the same instant Giacobbe observed the round little visage of his sister appear above the other edge of the bed, enveloped in the folds of a large white kerchief.
 
 ===Chinese===
-就在这同一瞬间，贾科贝看见妹妹那张圆圆的小脸从床的另一沿探了出来，裹在一大幅白头巾的褶子里。
+
+就在这同一瞬间，贾科贝看见姐姐那张圆圆的小脸从床的另一沿探了出来，裹在一大幅白头巾的褶子里。
 
 ===Original===
 Then a curious thing happened: the face of the sick man contracted, his mouth opened, his eyes closed, and a deep sob broke the stillness of the room. Instantly memory carried the woman back to a far-distant day when her brother, a tiny lad, had sat weeping on this very bed; and opening her arms just as she had done then, she took him to her kind bosom, murmuring words of loving remonstrance.
@@ -256,9 +257,8 @@ The widow, who appeared not to have been listening to what the two men were sayi
 A sudden atmosphere of relief fell on the dimly lighted room. The patient, with a sigh, stretched himself quietly out, remained still for a few moments, and finally fell asleep. The little widow, likewise following Isidoro’s advice, went back to bed. The ponderous front of the great red wardrobe seemed to be brooding over the scene; and the shadowy ceiling to overhang it like the sky above a deserted hamlet. All those inanimate objects seemed to repeat gravely to one another the old fisherman’s words: “It is the way of the world!”
 
 ===Chinese===
-一股如释重负的气氛，蓦地降临到灯光昏暗的房间里。病人叹了口气，安安静静地把身子放平，一动不动地躺了一会儿，终于睡着了。小寡妇也听从伊西多罗的劝告，回自己床上去了。那只大红衣柜沉沉的柜身正面，仿佛正对着这一幕冥想；阴影幢幢的天花板低低压下来，恰似荒村上空的天空。所有那些无生命的东西，仿佛都在彼此郑重地复述老渔人的那句话：“人世就是这个样子！”
 
----
+一股如释重负的气氛，蓦地降临到灯光昏暗的房间里。病人叹了口气，安安静静地把身子放平，一动不动地躺了一会儿，终于睡着了。小寡妇也听从伊西多罗的劝告，回自己床上去了。那只大红衣柜沉沉的柜身正面，仿佛正对着这一幕冥想；阴影幢幢的天花板低低压下来，恰似荒村上空的天空。所有那些无生命的东西，仿佛都在彼此郑重地复述老渔人的那句话：“人世就是这个样子！”
 
 ===Original===
 The Orlei physician, Dr. Puddu, was a coarse, fat beast of a man. Once upon a time he, too, had had his high ideals; but Fate having cast him into this out-of-the-way corner of the world where the people were rarely, if ever, ill, he had taken to drink; at first, because, being from the South, he felt the cold; and afterwards because he found that wine and liquor were very much to his taste. In these days, in addition to his intemperate habits, he had become a Free Thinker, so that even the villagers had lost all respect for him. Giacobbe had complained of a pain in his side, and Doctor Puddu, after cauterising the tarantula bite, had said roughly:

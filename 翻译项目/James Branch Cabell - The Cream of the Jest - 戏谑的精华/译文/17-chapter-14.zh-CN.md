@@ -276,10 +276,6 @@ But Kennaston’s thoughts were vaguely dental. And there is no denying Kennasto
 
 「啊，原来如此，」要人说，会心地点一点头，齿间闪过一道亮光，「您行使的是我们人人共有的一项特权——我想打的比方也就落了空。无论如何，能结识您真是万分荣幸。再来见我，肯纳斯顿先生——这期间呢，把我这话细细想一想。」
 
----
-
-			
-
 ===Original===
 
 And that was all. Kennaston returned to Alcluid in a whirl of formless speculations. The mirror and the insane query as to white pigeons could not, he considered, but constitute some password to which Kennaston had failed to give the proper response.

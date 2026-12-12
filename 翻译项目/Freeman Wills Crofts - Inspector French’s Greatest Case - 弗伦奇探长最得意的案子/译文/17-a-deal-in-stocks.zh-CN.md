@@ -60,13 +60,13 @@ Hewett shrugged his shoulders.
 “I suppose if I said in every way, I shouldn’t be far wrong. First place, there are no dates for the transactions. Of course if the statement was only intended to show the net result of the deals the dates wouldn’t so much matter, but a stockbroker would have put them in. Then it’s impossible to get at any idea back of the sales. You see here that 4% War Loan was sold and 5% War Loan was bought; Great Westerns were sold and North-Easterns bought, while Australian 6% was sold and British East Africa 6% bought. These stocks are all pretty much the same in value, and there was nothing to be gained by selling one and buying another. Same way no sensible man would sell Alliance Assurance and buy Amalgamated Oils. You get what I mean?”
 
 ===Chinese===
-“见鬼，我还真看不懂，弗伦奇。这分明是某人金融市场交易的一份记录，可格式不是行里人用的那一套。说实话，这样的东西我平生头一回见。”
+「见鬼，我还真看不懂，弗伦奇。这分明是某人金融市场交易的一份记录，可格式不是行里人用的那一套。说实话，这样的东西我平生头一回见。」
 
-“哦？”弗伦奇追问道，“跟我看惯了的有什么不同？”
+「哦？」弗伦奇追问道，「跟你看惯了的有什么不同？」
 
 休伊特耸了耸肩。
 
-“我要是说处处不同，大概也不算离谱。第一，交易没有日期。当然，如果这份单子只想显示各笔买卖的净结果，日期无关紧要，可换了个股票经纪人，一定会把日期写上。其次，完全看不出这些卖出背后有什么名堂。你看这儿：卖了四厘战时公债，买进五厘战时公债；卖了大西部铁路股，买进东北铁路股；又卖了澳大利亚六厘公债，买进英属东非六厘公债。这几样股票价值都差不多，卖一样再买一样，毫无油水可捞。同样，没有一个明白人会卖掉联合保险，转头去买联合石油。你明白我的意思吧？”
+「我要是说处处不同，大概也不算离谱。第一，交易没有日期。当然，如果这份单子只想显示各笔买卖的净结果，日期无关紧要，可换了个股票经纪人，一定会把日期写上。其次，完全看不出这些卖出背后有什么名堂。你看这儿：卖了四厘战时公债，买进五厘战时公债；卖了大西部铁路股，买进东北铁路股；又卖了澳大利亚六厘公债，买进英属东非六厘公债。这几样股票价值都差不多，卖一样再买一样，毫无油水可捞。同样，没有一个明白人会卖掉联合保险，转头去买联合石油。你明白我的意思吧？」
 
 ===Original===
 “Quite. But mightn’t the operator have been ignorant or misled as to the values?”
@@ -78,13 +78,13 @@ Hewett shrugged his shoulders.
 “Which ones?”
 
 ===Chinese===
-“完全明白。可做这些交易的人，会不会原本就不懂行市，或是让人给误导了呢？”
+「完全明白。可做这些交易的人，会不会原本就不懂行市，或是让人给误导了呢？」
 
-“当然可能，而且十有八九就是这样。可就算把这一点算进去，此人对证券交易所的买卖也有一套古怪透顶的想法。还有，这些小项目也不寻常：‘结余’是什么意思？‘电报费’为什么记在卖出而不是买进名下？我不妨直说，弗伦奇，这东西把我难住了。这种生意，倒像是贝德拉姆疯人院里的交易所才做得出来的——倘若那儿真有一家交易所的话。”
+「当然可能，而且十有八九就是这样。可就算把这一点算进去，此人对证券交易所的买卖也有一套古怪透顶的想法。还有，这些小项目也不寻常：『结余』是什么意思？『电报费』为什么记在卖出而不是买进名下？我不妨直说，弗伦奇，这东西把我难住了。这种生意，倒像是贝德拉姆疯人院里的交易所才做得出来的——倘若那儿真有一家交易所的话。」
 
-“我想通过其中几家公司的秘书查出操盘的人，但毫无结果。”
+「我想通过其中几家公司的秘书查出操盘的人，但毫无结果。」
 
-“哪几家？”
+「哪几家？」
 
 ===Original===
 “*The Daily Looking Glass*, James Barker, and the Picardie Hotel.”
@@ -96,13 +96,13 @@ Hewett shrugged his shoulders.
 “I don’t think so.” Hewett pored in silence over the paper for some seconds, then he turned and faced his visitor. “Look here,” he went on deliberately, “do you want to know what I think?”
 
 ===Chinese===
-“《每日明镜报》、詹姆斯·巴克，还有皮卡第旅馆。”
+「《每日明镜报》、詹姆斯·巴克，还有皮卡第旅馆。」
 
-“他们都帮不上忙？”
+「他们都帮不上忙？」
 
-“他们说没有金额分毫不差的交易，最接近的也和我所要查的差着几英镑。我琢磨着，那些数目会不会把经纪人佣金、印花税或什么税都算在里面了，所以才有这个差额？”
+「他们说没有金额分毫不差的交易，最接近的也和我所要查的差着几英镑。我琢磨着，那些数目会不会把经纪人佣金、印花税或什么税都算在里面了，所以才有这个差额？」
 
-“我看不是。”休伊特默不作声地盯着那张纸看了几秒，然后转过身来，面对着客人。“我说，”他不紧不慢地开口道，“你想不想听听我的看法？”
+「我看不是。」休伊特默不作声地盯着那张纸看了几秒，然后转过身来，面对着客人。「我说，」他不紧不慢地开口道，「你想不想听听我的看法？」
 
 ===Original===
 “That’s what I came for,” French reminded him.
@@ -116,15 +116,15 @@ French shook his head.
 French cursed himself for his oversight, then suddenly a startling idea flashed into his mind. Suppose this list of sales and purchases had nothing whatever to do with finance. Suppose it conveyed a hidden message by means of some secret code or cipher. Was that a possibility? His voice trembled slightly, as with a haste verging on something very different from his usual Soapy Joe politeness he took his leave.
 
 ===Chinese===
-“我就是为这个来的。”弗伦奇提醒他。
+「我就是为这个来的。」弗伦奇提醒他。
 
-“那好，我就告诉你。我看这整张单子压根就是个天大的骗局。你知道是什么让我这么肯定吗？”
+「那好，我就告诉你。我看这整张单子压根就是个天大的骗局。你知道是什么让我这么肯定吗？」
 
 弗伦奇摇了摇头。
 
-“嘿，这一层你自己本来也该看得出来。它加不拢。底下那几个总数跟各行加起来对不上。这玩意儿就是个彻头彻尾的骗局。”
+「嘿，这一层你自己本来也该看得出来。它加不拢。底下那几个总数跟各行加起来对不上。这玩意儿就是个彻头彻尾的骗局。」
 
-弗伦奇暗骂自己竟漏看了这一层，紧接着，一个惊人的念头闪过脑际。假如这张买卖清单跟金融毫不相干呢？假如它是以某种密电码或密码传递的一封密信呢？有没有这种可能？他的声音微微发颤，匆匆起身告辞，那副急切劲儿，同他平日“肥皂乔”（Soapy Joe）式的殷勤客套判若两人。
+弗伦奇暗骂自己竟漏看了这一层，紧接着，一个惊人的念头闪过脑际。假如这张买卖清单跟金融毫不相干呢？假如它是以某种密电码或密码传递的一封密信呢？有没有这种可能？他的声音微微发颤，匆匆起身告辞，那副急切劲儿，同他平日「肥皂乔」（Soapy Joe）式的殷勤客套判若两人。
 
 ===Original===
 He hurried back to the Yard, eagerly anxious to get to work on his new inspiration, and reaching his office he spread the list on his desk and sat down to study it. It read:
@@ -250,112 +250,112 @@ Ord.
 1
 
 ===Chinese===
-他赶回苏格兰场，急不可待地要循着这突如其来的灵感干起来。回到办公室，他把清单摊在桌上，坐下来细细研究。清单如下（表中股票名目与金额即密码原文，照原样录列）：
-1. War Loan 5%
+他赶回苏格兰场，急不可待地要循着这突如其来的灵感干起来。回到办公室，他把清单摊在桌上，坐下来细细研究。清单如下：
+1. 五厘战时公债（War Loan 5%）
 328
 4
 2
-2. Australia 6%
+2. 澳大利亚六厘公债（Australia 6%）
 568
 5
 0
-3. Great Western Ord.
+3. 大西部铁路普通股（Great Western Ord.）
 1,039
 1
 3
-4. Associated News Ord.
+4. 联合新闻普通股（Associated News Ord.）
 936
 6
 3
-5. Aerated Bread
+5. 充气面包公司（Aerated Bread）
 713
 9
 2
-6. Barclay’s Bank
+6. 巴克利银行（Barclay's Bank）
 991
 18
 1
-7. Alliance Assurance
+7. 联合保险公司（Alliance Assurance）
 394
 10
 19
-8. Lyons
+8. 莱昂斯公司（Lyons）
 463
 17
 5
-9. Picardie Hotel
+9. 皮卡第旅馆（Picardie Hotel）
 205
 14
 11
-10. Anglo-American Oil
+10. 英美石油公司（Anglo-American Oil）
 748
 3
 9
-11. War Loan 4%
+11. 四厘战时公债（War Loan 4%）
 403
 18
 10
-12. British East Africa 6%
+12. 英属东非六厘公债（British East Africa 6%）
 401
 3
 9
-13. L. & N.E.
+13. 伦敦及东北铁路（L. & N.E.）
 292
 1
 1
-14. Brit. American Tobacco
+14. 英美烟草公司（Brit. American Tobacco）
 898
 5
 7
-15. Army & Navy Stores
+15. 陆海军百货商店（Army & Navy Stores）
 1,039
 0
 4
-16. Lloyd’s Bank
+16. 劳埃德银行（Lloyd's Bank）
 586
 10
 10
-17. Atlas Assurance
+17. 阿特拉斯保险公司（Atlas Assurance）
 922
 4
 5
-18. Telegrams
+18. 电报费（Telegrams）
 16
 7
-19. Maple
+19. 梅普尔公司（Maple）
 90
 19
 6
-20. Mappin & Webb
+20. 麦平与韦布公司（Mappin & Webb）
 463
 4
 5
-21. Amalgamated Oils
+21. 联合石油公司（Amalgamated Oils）
 748
 5
 7
-22. War Loan 4½%
+22. 四厘半战时公债（War Loan 4½%）
 568
 2
 3
-23. Canadian Govt. 3½%
+23. 加拿大政府三厘半公债（Canadian Govt. 3½%）
 958
 5
 6
-24. Balances
+24. 结余（Balances）
 17
 3
-25. Metropolitan Railway
+25. 大都会铁路（Metropolitan Railway）
 812
 10
 4
 26.
-*Daily Looking Glass*
-Ord.
+*《每日明镜报》*（Daily Looking Glass）
+普通股（Ord.）
 895
 19
 8
-27. J. Barker
+27. 詹姆斯·巴克公司（J. Barker）
 371
 18
 11
@@ -540,9 +540,9 @@ Without waiting to consider whether this might refer to himself, in which case h
 
 在苏格兰场，无论什么东西，一句话就能在顷刻间办妥。他打电话给一名下属，急令立刻搞来一本《简明牛津词典》，马上送到他这里。
 
-五分钟后，他已经迫不及待地翻动书页。找到第 328 页只费了一两秒，再花一秒往下数到第 6 个词。那个词是“French”（弗伦奇）。
+五分钟后，他已经迫不及待地翻动书页。找到第 328 页只费了一两秒，再花一秒往下数到第 6 个词。那个词是「弗伦奇」（French）。
 
-他顾不上琢磨这个词会不会正指他自己——若是指他，谜底便已揭开；若是巧合，那就还没戏——便急急地转向下一个数字。第 568 页，第 5 个词，是“On”（在）。
+他顾不上琢磨这个词会不会正指他自己——若是指他，谜底便已揭开；若是巧合，那就还没戏——便急急地转向下一个数字。第 568 页，第 5 个词，是「在」（On）。
 
 ===Original===
 “French on.” Still it might make sense or it might not. He looked up No. 3.
@@ -554,13 +554,13 @@ The remaining words came easily until he came to number 17, Atlas Assurance £92
 > “French on your track rendezvous victory hotel lee d s if i fail take your own ticket boat leave s on twenty six t h.”
 
 ===Chinese===
-“French on”（弗伦奇在）。这样成不成话，还说不定。他接着查第 3 项。
+「弗伦奇在」（French on）。这样成不成话，还说不定。他接着查第 3 项。
 
-第 1,039 页上第 4 个词是“Your”（你的）。“French on your”（弗伦奇在……你）顺顺当当地连了下来；等他查到第 4 项，发现第 936 页上第 9 个词是“Track”（踪迹），一切疑虑烟消云散。“French on your track”——弗伦奇盯上你了。他可真是把谜底抓了个正着！
+第 1,039 页上第 4 个词是「你的」（Your）。「弗伦奇在你的」（French on your）顺顺当当地连了下来；等他查到第 4 项，发现第 936 页上第 9 个词是「踪迹」（Track），一切疑虑烟消云散。「弗伦奇盯上你了」（French on your track）。他可真是把谜底抓了个正着！
 
-余下的词一个个水到渠成，直到第 17 项——阿特拉斯保险 922 英镑 4 先令 5 便士——卡了壳。第 922 页第 9 个词讲不通。但他已经走了这么远，这个小障碍难不住他多久。没过几秒他就看出，把紧随其后的那一行——英镑栏没有数字的那一行——的先令便士数加到 922 英镑那项上，就找到了他要的词。道理很简单：在词典的那一页上，所要的词前面不止三十个词。19 加 11 等于 30，这是先令便士一行所能显示的最大数，因此大于 30 的数就需要两行先令便士合配一行英镑。“电报费”一项显然是写来遮人耳目的，他很快又看出“结余”一项也是出于同样的目的。此后只消几分钟便把所有的词都查了出来，不一会儿，他向后一靠，端详着自己这番劳动大功告成的成果。
+余下的词一个个水到渠成，直到第 17 项——阿特拉斯保险 922 英镑 4 先令 5 便士——卡了壳。第 922 页第 9 个词讲不通。但他已经走了这么远，这个小障碍难不住他多久。没过几秒他就看出，把紧随其后的那一行——英镑栏没有数字的那一行——的先令便士数加到 922 英镑那项上，就找到了他要的词。道理很简单：在词典的那一页上，所要的词前面不止三十个词。19 加 11 等于 30，这是先令便士一行所能显示的最大数，因此大于 30 的数就需要两行先令便士合配一行英镑。「电报费」一项显然是写来遮人耳目的，他很快又看出「结余」一项也是出于同样的目的。此后只消几分钟便把所有的词都查了出来，不一会儿，他向后一靠，端详着自己这番劳动大功告成的成果。
 
-> “弗伦奇 在 你的 踪迹 会合 胜利 旅馆 利 d s 如果 我 失手 拿 你 自己的 票 船 开 s 在 二十 六 t h”
+> 「弗伦奇 在 你的 踪迹 会合 胜利 旅馆 利兹（lee-d-s） 如果 我 失手 拿 你 自己的 票 船 启航（leave-s） 在 二十六日（twenty-six-t-h）」
 
 ===Original===
 This as it stood was clear, but he rewrote it, putting in stops and capitals, and joining the broken words.
@@ -572,7 +572,7 @@ So they were trying to escape by sea, Mrs. Vane and the person who had sent her
 ===Chinese===
 这一串词原样看下来意思已经清楚，但他仍重新誊写一遍，加上标点和大写，把拆散的碎词拼合起来。
 
-> “弗伦奇盯上你了。会合地点：利兹胜利旅馆。若我失手，你自己拿票。船二十六日启航。”
+> 「弗伦奇盯上你了。会合地点：利兹胜利旅馆。若我失手，你自己拿票。船二十六日启航。」
 
 原来他们打算走海路逃跑——文恩太太，还有给她递警告的那个人！那人是谁，弗伦奇几乎没有疑问。十有八九是文恩先生；倘若果真如此，那么在他看来，文恩先生是凶手这一点也基本毋庸置疑了。无论如何，用密码向文恩太太发出共同出逃指令的那个人，正是他要找的人。想到自己很快就能把内情查个水落石出，他不禁暗自得意。用不了多久他就能查明他们乘坐的轮船，到那时，他们就攥在他的手心里了。
 
@@ -588,7 +588,7 @@ Late though it was, French stuck to his task. A study of the shipping news revea
 ===Chinese===
 可是当真能攥到手里吗？他的目光落到壁炉架上方挂着的年历上，他不禁骂了一声。年历无情地提醒他：今天正是二十六日。轮船当天就已经开走了！
 
-但无论如何，下一步怎么做已经清清楚楚：他必须找到那条船。他坐下来盘算了一会儿办法，随即，密信末句的措辞引起了他的注意：“船二十六日启航。”这无疑提示着一条线索——班期并非每日一班。倘若船是天天都开，那句密信就该写成“乘下星期四的那班船”之类的话。如果这个推断不错，那就意味着这艘轮船是远洋海轮，而不只是横渡海峡的邮船。再者，逃亡的人十有八九会逃往远邦而非近邻之国，这一点也在某种程度上支持上述看法。
+但无论如何，下一步怎么做已经清清楚楚：他必须找到那条船。他坐下来盘算了一会儿办法，随即，密信末句的措辞引起了他的注意：「船二十六日启航。」这无疑提示着一条线索——班期并非每日一班。倘若船是天天都开，那句密信就该写成「乘下星期四的那班船」之类的话。如果这个推断不错，那就意味着这艘轮船是远洋海轮，而不只是横渡海峡的邮船。再者，逃亡的人十有八九会逃往远邦而非近邻之国，这一点也在某种程度上支持上述看法。
 
 那么，利兹附近有哪些港口的轮船驶往远洋呢？答案显而易见是利物浦，但未必非利物浦不可。从赫尔和格里姆斯比，甚至曼彻斯特和古尔，都有船开往外国港口。他必须把当天从利兹附近各港启航的所有远洋轮船列成一张清单。
 
@@ -602,8 +602,8 @@ French was a trifle hazy about the Booth Line. He knew that Manáos was in South
 He telephoned to have the information sent up to him. “The last lap!” he thought contentedly, as he pictured the arrival of the steamer at Manáos and the descent of the fugitives on to the wharf into the clutches of the waiting police. And for him it would mean not only the completion of a peculiarly worrying and difficult case, but undoubted kudos, if not actual promotion.
 
 ===Chinese===
-他给各家轮船公司总部分别打了电话，问当天启航的船上有没有姓文恩的人订过舱位；倘若没有，能否告诉他有没有一对男女符合他所描述的模样，订下了舱位。答复迟迟不来，但等接到布斯轮船公司的回音，他觉得这点时间花得不冤。对方答复说：圣约翰伍德路克鲁别墅的一位文恩先生和文恩太太，订了“伊诺克号”（Enoch）去马瑙斯的舱位，该船当天下午 3:00 离开利物浦；而且这两个人已经在利物浦上了船，据总部所知，确已起航。
+他给各家轮船公司总部分别打了电话，问当天启航的船上有没有姓文恩的人订过舱位；倘若没有，能否告诉他有没有一对男女符合他所描述的模样，订下了舱位。答复迟迟不来，但等接到布斯轮船公司的回音，他觉得这点时间花得不冤。对方答复说：圣约翰伍德路克鲁别墅的一位文恩先生和文恩太太，订了「伊诺克号」（Enoch）去马瑙斯的舱位，该船当天下午 3:00 离开利物浦；而且这两个人已经在利物浦上了船，据总部所知，确已起航。
 
 弗伦奇对布斯轮船公司的航线不甚了了。他知道马瑙斯在南美洲——想来是在巴西，但这班轮船是直达那里，还是中途停靠若干口岸——兴许还能在那些口岸追上它、就地拿人——他就不清楚了。
 
-他打电话吩咐把有关资料送上来。“最后一程了！”他心满意足地想，眼前浮现出轮船抵达马瑙斯、逃亡的人步下码头、落入恭候多时的警察之手的情景。对他来说，这不仅意味着一桩格外挠头、格外棘手的案子即将了结，还意味着无可置疑的赞誉——弄得好，还能升上一级。
+他打电话吩咐把有关资料送上来。「最后一程了！」他心满意足地想，眼前浮现出轮船抵达马瑙斯、逃亡的人步下码头、落入恭候多时的警察之手的情景。对他来说，这不仅意味着一桩格外挠头、格外棘手的案子即将了结，还意味着无可置疑的赞誉——弄得好，还能升上一级。

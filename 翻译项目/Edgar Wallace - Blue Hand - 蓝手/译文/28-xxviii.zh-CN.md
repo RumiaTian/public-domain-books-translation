@@ -10,8 +10,6 @@ For two years he had been in negotiation with a land agent in San Paulo and had 
 
 两年来他一直在与圣保罗（San Paulo）的一个地产经纪接洽，一座庄园的购置实际上已经办得八九不离十。他手段隐秘，巧妙地把买主的身份遮掩得严严实实；在那座气派非凡的大牧场上，他打算过一种不算不惬意的生活。也许到不了亡命出逃那一步——果真如此，那牧场便是英国单调日子之外的一桩消遣。而他比以往任何时候都更打定了主意：尤妮斯·韦尔登务必要随他同行，好歹分享上他一年的生活。往后嘛——他耸了耸肩。女人先前也进入过他的生活，起初令他着迷，继而叫他生厌，末了从他眼界里消失得无影无踪。尤妮斯多半也是这个下场，虽说此刻他还无从细想这种可能。
 
----
-
 ===Original===
 The hours of the morning passed all too slowly for Jim Steele. The partner brothers had said that their “Mr. Harry” would arrive at one o’clock, and punctually at that hour Jim was waiting in the outer office.
 
@@ -32,7 +30,7 @@ Mr. Harry, whom he had thought of as a boy, was a grave man of fifty, and appare
 
 他原以为哈里先生是个年轻人，眼前却是一位神情严肃的五十岁男子，看样子是大合伙人兄弟里年纪较小的那位。
 
-「我们把巴特尔多号（Battledore）的航海日志找到了，」那位先生说，「只是日子我记不清了。」
+「我们把板羽球号（Battledore）的航海日志找到了，」那位先生说，「只是日子我记不清了。」
 
 ===Original===
 “June 21st,” said Jim.
@@ -50,7 +48,7 @@ For Jim it was a moment of intense drama. The partner was reading some prelimina
 
 航海日志摊开在大桌上；它一摆在这里，便给这间安静规整的办公室带来了一股传奇气息。
 
-「在这儿呢。」合伙人说。「巴特尔多号乘早潮于上午九时驶离蒂尔伯里（Tilbury）。风向东偏南，海面平静，天有薄雾。」他手指顺着日志一行行往下捋。「我想您要找的，就是这一条。」
+「在这儿呢。」合伙人说。「板羽球号乘早潮于上午九时驶离蒂尔伯里（Tilbury）。风向东偏南，海面平静，天有薄雾。」他手指顺着日志一行行往下捋。「我想您要找的，就是这一条。」
 
 对吉姆来说，这一刻紧张得如同大戏正酣。合伙人先念了几行例行记载，忽然念到了那一条——正是它，将彻底改变他爱之胜于生命的那个女人的命运。
 

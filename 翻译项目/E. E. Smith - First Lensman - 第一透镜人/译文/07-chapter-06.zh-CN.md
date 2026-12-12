@@ -64,7 +64,8 @@ Herkimer Third, although no little of a Don Juan, was a highly polished, smoothl
 There were some things, however, that Herkimer Herkimer Third did not know. That Virgilia Samms was the most accomplished muscle-reader of her times. That she was so close to him, not because of his manly charm, but because only in that position could she do her prodigious best. That she could work with her eyes alone, but in emergencies, when fullest possible results were imperative, she had to use her exquisitely sensitive fingers and her exquisitely tactile skin. That she had studied intensively, and had tabulated the reactions of, each of the entities on her list. That she was now, with his help, fitting those reactions into a pattern. And finally, that that pattern was beginning to assume the grim shape of **murder**!
 
 ===Chinese===
-然而，有几件事，是赫基默·赫基默三世不知道的。不知道维吉莉亚·萨姆斯是她那个时代造诣最深的肌读大师（muscle-reader）。不知道她贴他这么近，并非贪图他的须眉魅力，而是唯有贴到这个位置，她才能施展她的浑身绝解。不知道她单凭一双眼睛也能行事，但遇上紧急关头、非要榨出最完全的结果不可时，还须动用那双敏锐至极的手指，和那身触感至敏的肌肤。不知道她早已对单子上每一位人物下过苦功，将各人的反应一一制成表格。不知道她此刻正借着他这条臂膀，把那些反应一一拼进一幅图样。而最后一件他不知道的是：那幅图样，正开始显出**谋杀**的狰狞轮廓！
+
+然而，有几件事，是赫基默·赫基默三世不知道的。不知道维吉莉亚·萨姆斯是她那个时代造诣最深的肌读大师（muscle-reader）。不知道她贴他这么近，并非贪图他的须眉魅力，而是唯有贴到这个位置，她才能施展她的浑身解数。不知道她单凭一双眼睛也能行事，但遇上紧急关头、非要榨出最完全的结果不可时，还须动用那双敏锐至极的手指，和那身触感至敏的肌肤。不知道她早已对单子上每一位人物下过苦功，将各人的反应一一制成表格。不知道她此刻正借着他这条臂膀，把那些反应一一拼进一幅图样。而最后一件他不知道的是：那幅图样，正开始显出**谋杀**的狰狞轮廓！
 
 ===Original===
 And Virgilia Samms, working now for something far more urgent and vastly more important than a figmental Galactic Patrol, hoped desperately that this Herkimer was not a muscle-reader too; for she knew that she was revealing her secrets even more completely than was he. In fact, if things got much worse, he could not help but feel the pounding of her heart﻿ ﻿… but she could explain that easily enough, by a few appropriate wiggles﻿ ﻿… No, he wasn’t a reader, definitely not. He wasn’t watching the right places; he was looking where that gown had been designed to make him look, and nowhere else﻿ ﻿… and no telltale muscles lay beneath any part of either of his hands.
@@ -808,7 +809,8 @@ There was a pause, broken by the Martian, but not by a thought directed at any o
 “One more question, Miss Samms?” DalNalten asked. “Have you detected any indications that there may be some connection between either Ossmen or Morgan and any officer or executive of Interstellar Spaceways?”
 
 ===Chinese===
-「再问一问，萨姆斯小姐？」达尔纳尔滕问。「您可曾测得任何迹象，显示奥斯门或摩根两人中无论哪一位，同星际航线公司的任何军官或主管之间，可能有什么瓜葛？」
+
+「再问一问，萨姆斯小姐？」达尔纳尔滕问。「您可曾测得任何迹象，显示奥斯门或摩根两人中无论哪一位，同星际航线公司的任何高管或主管之间，可能有什么瓜葛？」
 
 ===Original===
 “*Spaceways!* Isaacson?” Jill caught her breath. “Why﻿ ﻿… nobody even thought of such a thing﻿—at least, nobody ever mentioned it to me﻿—I never thought of making any such tests.”

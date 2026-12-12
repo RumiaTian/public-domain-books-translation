@@ -28,13 +28,14 @@ The brown bodies of these partly nude little savages glistened against the sun a
 “Ho! Little White-chest!” exclaimed Ga-imʻ-ba-zhe. “Have you come home?”
 
 ===Chinese===
+
 “哟！吓我一跳！”她说，“你叔叔跟别的男孩上马棚去了；他留了话，你来了就到那儿找他。”
 
 她话音未落，我已一阵风似的跑掉了。火堆旁的地上坐着 Ga-imʻ-ba-zhe 和男孩们，都在忙着做游戏棒——它的印第安名字，我们传教所的男孩们把它译成英文，叫“滑骨”（bone slides）。这些游戏棒用柳树苗做成。把棒砍到合适的长度后，剥去外皮，再取一条窄窄的树皮缠在去皮的棒上，然后把棒举在火苗上燎，直到裸露的部分烤焦。解去缠皮之后，游戏棒便现出斑驳的花纹，有点像一条蛇。
 
 这些半裸的棕色小野蛮人干着活，棕色的身体在太阳底下发亮，微风拂弄着他们乌黑的、依图腾留出的发绺。直到我把一块玉米芯扔进他们中间，他们才发觉我来了，全都抬起头看是谁来了。
 
-“嗬！小白胸（White-chest）！”Ga-imʻ-ba-zhe 喊道，“你回家啦？”
+“嗬！小白胸人（White-chest）！”Ga-imʻ-ba-zhe 喊道，“你回家啦？”
 
 ===Original===
 “Yes, I have come home,” I replied; “but I don’t want you to call me White-chest.”
@@ -48,11 +49,12 @@ I was familiar with the game, and by practice had acquired some skill in throwin
 “Woo-hoo!” exclaimed the boys, “he has beaten us all; he’s won all our sticks!”
 
 ===Chinese===
-“是的，我回家了，”我答道，“可我不许你再叫我白胸。”
+
+“是的，我回家了，”我答道，“可我不许你再叫我白胸人。”
 
 “坐下吧，”一个棕色小家伙说，“等我们做完了，分你几根，你就能跟我们一块儿玩了。”
 
-棒做好后，分了我五六根。个子最高的男孩开局面。他右手攥住游戏棒的细端，用一根手指抵住顶端，接着侧身疾跨两三步，使出他能调动起来的全部力气把棒朝地上掷去；棒弹起来，像箭一样穿过空中。下一个男孩以同样的姿势、在同一位置掷出他的一根棒。其余的人依次各掷一回。然后一个男孩喊道：“该你了，小白胸。使劲掷！”
+棒做好后，分了我五六根。个子最高的男孩开局面。他右手攥住游戏棒的细端，用一根手指抵住顶端，接着侧身疾跨两三步，使出他能调动起来的全部力气把棒朝地上掷去；棒弹起来，像箭一样穿过空中。下一个男孩以同样的姿势、在同一位置掷出他的一根棒。其余的人依次各掷一回。然后一个男孩喊道：“该你了，小白胸人。使劲掷！”
 
 这游戏我熟，练习中也练出了几分掷棒的功夫。我挑了一根分量和手感都合适的，摆好惯常的姿势，身子几乎蹲到地上，使出我能集聚的全部力气把棒掷了出去。我们望着它飞行，直到它落地又滑出去老远，把所有掷过的棒都远远甩在后面。
 
@@ -122,9 +124,10 @@ I winced at this accusation. He could accuse me of almost anything; but of this 
 Those at the door made way for me; I passed out and entered my mother’s room. She looked up at me with a kindly smile; but I flung myself down on her bed, buried my face in the pillows, sobbing. My mother did not speak, but went on with her work. When I had regained my composure, she bade me come and sit beside her. I did so. She put an arm around me, and said in a caressing tone, “What is it that makes my little boy cry?” I told her. She sat in silence for a while, and then spoke:
 
 ===Chinese===
+
 “就在今天，有一个被饥饿驱赶到我家门前的穷孩子；我吩咐人给了他饭食。他一时填饱了辘辘饥肠，欢欢喜喜地走了。可他刚出村子，一群暴徒就围上去迫害他。他们朝他扔泥，用手指着他讥笑，粗暴地嘲笑他的贫穷；而你，E-staʻ-ma-za 的儿子，竟然加入了这些折磨他的人，对着穷孩子的眼泪微笑。”
 
-听到这指控，我浑身一缩。他几乎可以指控我任何事；唯独这件事我是无辜的。门口一个犹犹豫豫的细小声音说：“他没有加入他们！”说话的是平时跟着我的那个小男孩。我很感激这番辩白，可父亲像没有听见似的，继续说道：
+听到这指控，我浑身一缩。他几乎可以指控我任何事；唯独这件事我是无辜的。门口一个犹犹豫豫的细小声音说：“他没有加入他们！”说话的是刚才来叫我的那个小男孩。我很感激这番辩白，可父亲像没有听见似的，继续说道：
 
 “你在场，就是给那些恶少帮腔壮胆。眼见恶行发生而不抬手阻止的人，与作恶者同罪。迫害穷人、讥笑其贫穷，是怎样的罪过——对它再重的惩罚也不为过。我说完了。去吧，好好想想我的话。”
 

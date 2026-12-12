@@ -147,13 +147,15 @@ In another matter also has navigation vastly improved. It is not necessary now, 
 Still, it is amusing to see these tarry fellows, even in this modern day, take their last farewell of the harbour town. The ship is stowed, and all ready for sea, and they wash and put on all their bravery of attire. Ashore they go, their faces long with piety, and seek some obscure temple whose God has little flavour with shore folk, and here they make sacrifice with clamour and lavish outlay. And, finally, there follows a feast in honour of the God, and they arrive back on board, and put to sea for the most part drunken, and all heavy and evil-humoured with gluttony and their other excesses.
 
 ===Chinese===
-舰队的修整办得飞快。据说，为跨洋远航而重新补给我养、捻缝塞漏、重募水手，从未有过这般迅速。果然，从它们进港那一日算起，前后才一个多月，它们便驶出城墙之外，循着海洋的丘峦与谷壑，开始向东进发。
+
+舰队的修整办得飞快。据说，为跨洋远航而重新补给给养、捻缝塞漏、重募水手，从未有过这般迅速。果然，从它们进港那一日算起，前后才一个多月，它们便驶出城墙之外，循着海洋的丘峦与谷壑，开始向东进发。
 
 欧洲来的划桨奴隶，如今在这等漫长的海路上已不带用了，缘由是给他们供粮太难措置——如今的人道，容不得按他们大陆上老家的风俗，听任他们彼此吞食；而单靠帆，又只是个靠不大住的备手；好在近代的学术已懂得如何从太阳神主那里汲取动力——只要他不曾被云翳遮蔽——再以一种水手们秘而不宣的法门，令海水从船首吸入，自船尾以大力喷出，如此一来，纵使风头不顺，船也分明被推着前行。
 
 在另一件事上，航海之术亦大有长进。如今已不必像往昔那样，在望不见陆地之时，全然仰赖星光之夜来辨认方向。人们造出一尊小小的像，平衡安放在每条船的船首，一臂前伸，永恒地指向天上南十字（Southern Cross）所在的方位。如此，取定一个角度，便可正确驾驭端直的航向。他们另有种种仪器，用以在这汪洋荒海之上测定真实的方位，因为新一代的水手一到海上，对诸神便信得甚少，对自己周身的筋骨与胸中的智巧，却倚恃得紧。
 
 不过，看这些满身柏油气的汉子，即便在这等开化的年代，同港城作最后的道别，仍是一桩趣事。船上货已装载停当，万事俱备，他们沐了浴，把压箱底的鲜亮衣饰尽数穿戴起来。他们上岸去，一脸拉长了的虔诚，寻一座冷僻的庙——庙里供的那位神，在岸上人中间并不怎么吃得开——便在此处喧喧嚷嚷、大把破费地献祭。到末了，照例再设一场敬神的宴席；待他们回到船上，大半都已醉醺醺，人人被饕餮与种种纵欲撑得沉重滞涩、脾气乖戾，就此出海。
+
 ===Original===
 The voyage was very different to my previous seagoing. There was no creeping timorously along in touch with the coasts. We stood straight across the open gulf in the direction of home, came up with the band of the Carib Islands, and worked confidently through them, as though they had been signposts to mark the sea highway; and stopped only twice to replenish with wood, water, and fruit. These commodities, too, the savages brought us freely, so great was their subjection, and in neither place did we have even the semblance of a fight. It was a great certificate of the growing power of Atlantis and her finest oversea colony.
 

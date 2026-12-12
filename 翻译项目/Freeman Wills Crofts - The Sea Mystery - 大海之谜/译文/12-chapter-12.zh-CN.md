@@ -134,7 +134,7 @@ They passed on to the part store and across it to a line of bins labelled “Dup
 
 ===Chinese===
 
-两人接着进零件库，穿过库房，来到一排标着「Duplicators」（复印机）字样的料箱前。头一只箱子里码着一排排支脚铸件。弗伦奇的目光顺着扫过去。
+两人接着进零件库，穿过库房，来到一排标着「复印机（Duplicators）」字样的料箱前。头一只箱子里码着一排排支脚铸件。弗伦奇的目光顺着扫过去。
 
 ===Original===
 
@@ -422,7 +422,7 @@ The girl nodded. “That’s right,” was her original reply.
 
 ===Chinese===
 
-「他不肯说。我告诉他，您正在四处问话，他好像来了点兴致。『想打听伯林和派克、还有伯林太太跟派克那档子事，是吧？』他说。『我早想着，过不了多久就该有人来打听这个了。哼，我能告诉他点东西。』他说。
+「他不肯说。我告诉他，您正在四处问话，他好像来了点兴致。『想打听伯林和派克、还有伯林太太跟派克那档子事，是吧？』他说。『我早想着，过不了多久就该有人来打听这个了。哼，我能告诉他点东西。』他说。」
 
 ===Original===
 
@@ -817,7 +817,9 @@ Berlyn in all probability was consumed by jealousy, one of the strongest of huma
 
 ===Chinese===
 
-- 伯林十之八九正受妒火煎熬，而妒忌正是驱人犯罪的最强烈动机之一。
+-
+
+伯林十之八九正受妒火煎熬，而妒忌正是驱人犯罪的最强烈动机之一。
 
 ===Original===
 
@@ -828,7 +830,9 @@ Berlyn had an unparalleled opportunity for the deed, which only he could have ar
 
 ===Chinese===
 
-- 伯林握有作案的无双良机，而这机会唯有他安排得出来。
+-
+
+伯林握有作案的无双良机，而这机会唯有他安排得出来。
 
 ===Original===
 
@@ -839,7 +843,9 @@ It was not easy to see how anyone but Berlyn could have handled the magneto affa
 
 ===Chinese===
 
-- 磁电机那桩手脚，除伯林之外，很难想见还有何人操办得来。
+-
+
+磁电机那桩手脚，除伯林之外，很难想见还有何人操办得来。
 
 ===Original===
 
@@ -850,7 +856,9 @@ Berlyn had the necessary position in the Veda Works to carry out the watchman an
 
 ===Chinese===
 
-- 伯林在维达工厂的身份地位，才办得成守卫失守与库存卡做假这两桩事。
+-
+
+伯林在维达工厂的身份地位，才办得成守卫失守与库存卡做假这两桩事。
 
 ===Original===
 
@@ -861,7 +869,9 @@ Berlyn answered the description of the man who had called for the crate.
 
 ===Chinese===
 
-- 前来提取板条箱的那名男子的相貌，与伯林相吻合。
+-
+
+前来提取板条箱的那名男子的相貌，与伯林相吻合。
 
 ===Original===
 
@@ -872,7 +882,9 @@ Berlyn had disappeared, an incomprehensible action if he were innocent.
 
 ===Chinese===
 
-- 伯林失踪了——他若清白，此举便无从索解。
+-
+
+伯林失踪了——他若清白，此举便无从索解。
 
 ===Original===
 
@@ -960,7 +972,7 @@ This gave French his lead. When he left the office he had obtained all the detai
 
 ===Chinese===
 
-这话正给了弗伦奇入手之处。走出办公室时，那场聚会的种种详情他已尽收囊中。案发前一天，福格登先生接到伯林太太的电话，说伯林先生第二天晚上要出门，她一人在家，问他可愿约上一两位同事过来陪陪她。到场的共八位：除了他自己，有厂里的考尔斯和利科克，有兰开斯特医生夫妇，还有镇上皮姆家两位小姐（the Miss Pyms）和一位内斯比特小姐（Miss Nesbitt）。这几位彼此都极熟，聚会也全无客套。有人打了台球，其余的人打桥牌。
+这话正给了弗伦奇入手之处。走出办公室时，那场聚会的种种详情他已尽收囊中。案发前一天，福格登先生接到伯林太太的电话，说伯林先生第二天晚上要出门，她一人在家，问他可愿约上一两位同事过来陪陪她。到场的共八位：除了他自己，有厂里的考尔斯和利科克，有兰开斯特博士夫妇，还有镇上皮姆家两位小姐（the Miss Pyms）和一位内斯比特小姐（Miss Nesbitt）。这几位彼此都极熟，聚会也全无客套。有人打了台球，其余的人打桥牌。
 
 ===Original===
 

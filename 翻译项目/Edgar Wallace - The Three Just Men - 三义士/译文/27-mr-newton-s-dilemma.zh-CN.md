@@ -370,8 +370,6 @@ Dr. Oberzohn witnessed the reunion unmoved.
 
 「这光景于我真是好看得很，」他说，「于一个转眼便要成婚的人。」说罢，便撂下他们两人走了。
 
----
-
 ===Original===
 “Monty, I can’t possibly go back to that beastly place tonight. She’ll have to stay by herself. And she’s not a bad kid, Monty, but she doesn’t know she’s worth a lot of money.”
 
@@ -668,7 +666,7 @@ He fixed the second of the traps on the path between the factory and the wall.
 Monty was waiting for her impatiently. The Rolls had been turned out in her honour, and the sulky-looking driver was already in his place at the wheel.
 
 ===Chinese===
-蒙蒂等她等得早不耐烦了。那辆劳斯莱斯已特意为她开出动过，那副哭丧着脸的司机早已端坐方向盘前。
+蒙蒂等她等得早不耐烦了。那辆劳斯莱斯已特意为她备妥开出，那副哭丧着脸的司机早已端坐方向盘前。
 
 ===Original===
 “What is the matter with that chauffeur?” she asked, as they bumped up the lane towards easier going. “He looks so happy that I shouldn’t be surprised to hear that his mother was hanged this morning.”

@@ -976,6 +976,7 @@ He married Miss Jameson, the lady with the red hair and the green garments. She 
 The Major and she are living as happily as birds, in an absurd villa, and the former has taken to smoking. Otherwise he is unchanged—except, perhaps, there are moments when, alert and full of feminine unselfishness as the Major is by nature, he falls into a trance of abstraction. Then his wife recognizes with a concealed smile, by the blind look in his blue eyes, that he is wondering what were the title-deeds, and why he was not allowed to mention jackals. But, like so many old soldiers, Brown is religious, and believes that he will realize the rest of those purple adventures in a better world.
 
 ===Chinese===
+
 后来他娶了詹姆森小姐，就是那位红头发、绿衣裳的女士。她是个演员，（连同许多同行一起）受雇于浪漫代理公司；她与这位古板老兵的婚事，在她那个慵懒而满座知识分子的圈子里激起了一阵骚动。她总是安安静静地回答：在诺斯欧弗为他们编排的字谜戏里演得有声有色的男人，她见过一打又一打；可她只见过一个男人，在当真以为煤窖里藏着杀人犯的时候，肯下去。
 
-少校和她如今像一对鸟儿似的快快活活，住在那座滑稽的小别墅里，少校还学会了抽烟。除此之外，他一切如旧——只是，兴许在某些时刻，尽管少校生性警醒、满怀着女性式的无私，他也会陷入一阵出神的恍惚。那时他妻子便从他那含笑不露的微笑里、从他蓝眼睛里茫然的眼神中认出来：他还在琢磨那地契究竟是什么，还有为什么不许他提豺狼。不过，同许许多多老兵一样，布朗是信教的，他相信到了那个更美好的世界，他自会亲历那紫色奇遇的其余部分。
+少校和她如今像一对鸟儿似的快快活活，住在那座滑稽的小别墅里，少校还学会了抽烟。除此之外，他一切如旧——只是，兴许在某些时刻，尽管少校生性警醒、满怀着女性式的无私，他也会陷入一阵出神的恍惚。那时他妻子便暗自含笑，从他蓝眼睛里茫然的眼神中认出来：他还在琢磨那地契究竟是什么，还有为什么不许他提豺狼。不过，同许许多多老兵一样，布朗是信教的，他相信到了那个更美好的世界，他自会亲历那紫色奇遇的其余部分。

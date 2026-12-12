@@ -13,9 +13,9 @@ And now, apparently as a result of the perfect combustion effected by Marek’s 
 If the whole cosmos at once were to undergo complete combustion, the first act of creation might be repeated; for that would indeed be the end of the world, a complete liquidation which would make possible the establishment of a new world-firm, Cosmos the Second. Meanwhile, as you know, Marek’s Karburators were only burning up the material world by kilogrammes at a time. Being thus released in small quantities only, the Absolute either did not feel sufficiently strong to begin creating again at once, or perhaps did not wish to repeat itself. Anyhow, it decided to express itself in two ways, one of them to some extent traditional and the other distinctly modern.
 
 ===Chinese===
-您已经知道，马雷克发明的完全燃烧过程，实际上证明了绝对存在于一切形态的物质之中。不妨这样说（当然只作为一种假说）：在万物创生之前，绝对存在以无限自由能量的形态存在着。出于某种有力的物理或道德上的理由，这自由能量开始了创造。它变成做工的能量，遵循逆转的法则，转化为一种无限被囚能量的状态。它不知怎么迷失在了自己的作品、亦即被创造的物质里，潜留在其中，仿佛中了魔法。如果这难以理解，我也帮不了您。
-而现在，显然是马雷克的原子发动机所实现的完全燃烧的结果，这种被囚的能量被解放了出来，挣脱了牢牢缚住它的物质的镣铐。它重新变成自由能量，或者说活动着的绝对存在，同创世之前一样自由。这就是那股不可测度、永不安歇的力量骤然间的释放，它此前已在世界的创造中显过一次身手。
-倘若整个宇宙一下子经受完全燃烧，创世的第一幕也许就会重演；因为那的确将是世界的末日，一场彻底的清算，使开设一家新的世界商号——“宇宙第二”——成为可能。而在此期间，如您所知，马雷克的各台卡布拉托每次只以公斤为单位烧掉物质世界。绝对存在既然只以小量释放，要么是觉得自己还不够强大、无法立刻重新开始创造，要么或许是不愿重复自己。总而言之，它决定以两种方式表现自己，其中一种在某种程度上是传统的，另一种则分明是现代的。
+您已经知道，马雷克发明的完全燃烧过程，实际上证明了绝对物存在于一切形态的物质之中。不妨这样说（当然只作为一种假说）：在万物创生之前，绝对物以无限自由能量的形态存在着。出于某种有力的物理或道德上的理由，这自由能量开始了创造。它变成做工的能量，遵循逆转的法则，转化为一种无限被囚能量的状态。它不知怎么迷失在了自己的作品、亦即被创造的物质里，潜留在其中，仿佛中了魔法。如果这难以理解，我也帮不了您。
+而现在，显然是马雷克的原子发动机所实现的完全燃烧的结果，这种被囚的能量被解放了出来，挣脱了牢牢缚住它的物质的镣铐。它重新变成自由能量，或者说活动着的绝对物，同创世之前一样自由。这就是那股不可测度、永不安歇的力量骤然间的释放，它此前已在世界的创造中显过一次身手。
+倘若整个宇宙一下子经受完全燃烧，创世的第一幕也许就会重演；因为那的确将是世界的末日，一场彻底的清算，使开设一家新的世界商号——“宇宙第二”——成为可能。而在此期间，如您所知，马雷克的各台卡布拉托每次只以公斤为单位烧掉物质世界。绝对物既然只以小量释放，要么是觉得自己还不够强大、无法立刻重新开始创造，要么或许是不愿重复自己。总而言之，它决定以两种方式表现自己，其中一种在某种程度上是传统的，另一种则分明是现代的。
 
 ===Original===
 The traditional manner in which it began to exert itself was, as you already know, the religious one. This embraced all varieties of illumination, conversion, moral effects, miracles, levitations, ecstasies, predictions, and, above all, religious faith. Here the Absolute burst into the personal and social life of the people over paths already well trodden, but to an extent hitherto unheard of. After a few months of its activity there was practically not a single person on earth who had not experienced, if only for a moment, that religious shock by which the Absolute made known its presence to his soul. We will return to the subject of this psychological onset of the Absolute later on, when it will be necessary to depict its catastrophic consequences.
@@ -23,9 +23,9 @@ The other form of manifestation of the existence of the Absolute at large was so
 Suppose that some factory or other, say a place where tacks were manufactured, had installed a Perfect Karburator in place of a steam-engine as the cheapest form of plant. The Absolute constantly emanating from the atomic motor learnt the whole process of manufacture in a single day, by virtue of its innate intelligence, and flung itself with all its uncontrollable energy or, perhaps, ambition into this occupation. It began to manufacture tacks on its own account. Once it started, nothing could stop it. Without anyone in control of it, the machine vomited forth tacks. The supplies of iron ready to be manufactured into tacks raised themselves of their own accord, one piece after another, thrust themselves through the air, and inserted themselves in the proper machines. It was at first an uncanny thing to see. When these supplies were exhausted iron sprouted out of the earth, the ground round about the factory exuded pure iron as if it were being drawn by suction from the depths of the earth. This iron then raised itself into the air to the height of about one metre and slid jerkily into the machinery *as if it were being pushed in*. Please note this carefully; I may have said “the iron raised itself” or “the iron slid,” but all eyewitnesses give it as their impression that the iron was *lifted* by sheer force by an inexorable but invisible power, and with a might so manifest and concentrated that they were seized with horror. It was plain to the eye that it was being done by the exercise of *terrific effort*.
 
 ===Chinese===
-它开始发挥自己的那种传统方式，正如您已经知道的，是宗教的方式。这里面包罗了形形色色的灵启、皈依、道德感化、奇迹、浮升、狂喜、预言，尤其是宗教信仰。在这条路上，绝对存在沿着早已踩熟的路径闯入人们的个人生活与社会生活，只是规模前所未闻。它活动了几个月之后，地球上几乎找不出一个人不曾体验过——哪怕只体验过一瞬——绝对存在借以向他的灵魂宣示自己在场的那种宗教震骇。关于绝对存在的这场心理攻势，我们稍后再谈，届时将不得不描绘它那灾难性的后果。
-绝对存在大行其道的另一种显现形式则完全是新鲜事物。这位曾经忙于创世的无限能量，显然认清了条件已经改变，于是投身于制造业。它不再无中生有地造物，而是用原料制造成品。它不耽于纯粹的创造，而是站到了机器旁边。它变成了无限的工匠。
-且设想某家工厂，比如说一家制造图钉的工厂，装了一台完全燃烧卡布拉托来代替蒸汽机，因为这是最省钱的动力设备。从原子发动机里不断散发出来的绝对存在，凭它天生的智力，一天之内就学会了整个制造流程，便以它全部不可控制的能量——或者说是野心——扑进了这项营生。它开始为自己制造图钉。它一开手，就什么也拦不住了。没有任何人操纵，机器大口大口吐出图钉。备好待制的铁料自动立起来，一块接一块，穿过空气，自己塞进相应的机器里。起初这是很吓人的景象。这些备料用尽之后，铁从地里冒了出来，工厂四周的地面渗出纯铁，仿佛正被从地底深处吸吮上来。这铁随后升到大约一米高的空中，一颠一颠地滑进机器，*仿佛被推了进去*。请注意这一点；我也许说过“铁自己升起来”或“铁滑进去”，但所有目击者的印象都是：铁是被一股纯然的力*提起来*的，被一种无情而看不见的力量，用的力气那么昭彰、那么集中，把他们吓得魂飞魄散。明眼人都看得出，这是在付出*骇人的力气*之下完成的。
+它开始发挥自己的那种传统方式，正如您已经知道的，是宗教的方式。这里面包罗了形形色色的灵启、皈依、道德感化、奇迹、浮升、狂喜、预言，尤其是宗教信仰。在这条路上，绝对物沿着早已踩熟的路径闯入人们的个人生活与社会生活，只是规模前所未闻。它活动了几个月之后，地球上几乎找不出一个人不曾体验过——哪怕只体验过一瞬——绝对物借以向他的灵魂宣示自己在场的那种宗教震骇。关于绝对物的这场心理攻势，我们稍后再谈，届时将不得不描绘它那灾难性的后果。
+绝对物大行其道的另一种显现形式则完全是新鲜事物。这位曾经忙于创世的无限能量，显然认清了条件已经改变，于是投身于制造业。它不再无中生有地造物，而是用原料制造成品。它不耽于纯粹的创造，而是站到了机器旁边。它变成了无限的工匠。
+且设想某家工厂，比如说一家制造图钉的工厂，装了一台完全燃烧卡布拉托来代替蒸汽机，因为这是最省钱的动力设备。从原子发动机里不断散发出来的绝对物，凭它天生的智力，一天之内就学会了整个制造流程，便以它全部不可控制的能量——或者说是野心——扑进了这项营生。它开始为自己制造图钉。它一开手，就什么也拦不住了。没有任何人操纵，机器大口大口吐出图钉。备好待制的铁料自动立起来，一块接一块，穿过空气，自己塞进相应的机器里。起初这是很吓人的景象。这些备料用尽之后，铁从地里冒了出来，工厂四周的地面渗出纯铁，仿佛正被从地底深处吸吮上来。这铁随后升到大约一米高的空中，一颠一颠地滑进机器，*仿佛被推了进去*。请注意这一点；我也许说过“铁自己升起来”或“铁滑进去”，但所有目击者的印象都是：铁是被一股纯然的力*提起来*的，被一种无情而看不见的力量，用的力气那么昭彰、那么集中，把他们吓得魂飞魄散。明眼人都看得出，这是在付出*骇人的力气*之下完成的。
 
 ===Original===
 Probably some of you have toyed with spiritualism and have seen something of “table-lifting.” If so, you will bear me out in this﻿—that the table certainly did not rise as though it had lost its material weight, but rather moved with a sort of spasmodic effort; it creaked in all its joints, and quivered, and fairly reared, until finally it leaped up in the air as if lifted by a power which was struggling with it for mastery.
@@ -34,8 +34,8 @@ Let us stick to this instance of the tacks for the time being. It shows you the 
 
 ===Chinese===
 你们中间大概有人玩过通灵术，见识过“抬桌子”。若是如此，您会替我作证——桌子升起来的时候，肯定不像失掉了物质的重量，倒像是在痉挛般使劲；它浑身关节咯吱作响，颤抖着，简直人立而起，最后腾空跃起，仿佛被一种正与它角力争胜的力量提了起来。
-可是，那迫使铁从地底深处自己升起来、把它压成铁条、扔进机器、砸碎成图钉的可怖而无声的搏斗，我又该怎么描摹呢？铁条像柳条一样拧绞着，反抗那推它们向前的运动，在与之角力者的寂静之中——那角力者无声无质——格格作响。当时的一切报道都讲到这一景象的恐怖。这是不折不扣的奇迹，但请别以为奇迹是什么轻松省力的奇谈；看起来倒不如说，真正的奇迹的施行，伴随着紧张而令人精疲力竭的努力。尽管绝对存在的劳作可能极大地耗费它的力量，它的新营生最令人骇异之处，还是产量的丰厚。仍拿刚才说的那个部门来说，被绝对存在掌控的独一无二的那家图钉厂，夜以继日地倾泻出那么多图钉，以至于它们在院子里堆成了山，最后挤倒了围栏，堵塞了街道。
-姑且让我们暂时守着图钉这个例子。它把绝对存在的整个本性展示给您看：同创世之时一样地取之不尽，一样地挥霍无度。它一旦投身生产，就不过问销售、消费、市场或最终目的；它什么也不过问：只顾把它巨人般的能量全数倾泻到倾吐图钉上去。它本质上是无限的，所以在任何事情上都既不知道尺度，也不知道限制，在图钉的事情上也不例外。
+可是，那迫使铁从地底深处自己升起来、把它压成铁条、扔进机器、砸碎成图钉的可怖而无声的搏斗，我又该怎么描摹呢？铁条像柳条一样拧绞着，反抗那推它们向前的运动，在与之角力者的寂静之中——那角力者无声无质——格格作响。当时的一切报道都讲到这一景象的恐怖。这是不折不扣的奇迹，但请别以为奇迹是什么轻松省力的奇谈；看起来倒不如说，真正的奇迹的施行，伴随着紧张而令人精疲力竭的努力。尽管绝对物的劳作可能极大地耗费它的力量，它的新营生最令人骇异之处，还是产量的丰厚。仍拿刚才说的那个部门来说，被绝对物掌控的独一无二的那家图钉厂，夜以继日地倾泻出那么多图钉，以至于它们在院子里堆成了山，最后挤倒了围栏，堵塞了街道。
+姑且让我们暂时守着图钉这个例子。它把绝对物的整个本性展示给您看：同创世之时一样地取之不尽，一样地挥霍无度。它一旦投身生产，就不过问销售、消费、市场或最终目的；它什么也不过问：只顾把它巨人般的能量全数倾泻到倾吐图钉上去。它本质上是无限的，所以在任何事情上都既不知道尺度，也不知道限制，在图钉的事情上也不例外。
 
 ===Original===
 You can well imagine how the workmen in such a factory were startled by the performances of the new motive power. For them it was a case of wholly unexpected and unfair competition, something that made their labour altogether superfluous; and they would quite rightly have protected themselves against this assault of the capitalism of the Manchester School on the working classes by at least demolishing the factory and hanging its proprietors, if the Absolute had not surprised and overpowered them by its first method of attack, religious illumination of every form and degree. Meantime they experienced levitations, prophecies, miracle-working, visions, supernatural cures, sanctification, love for their neighbours, and other conditions equally unnatural, not to say miraculous.
@@ -43,8 +43,8 @@ On the other hand, you can easily guess how the proprietor of such a tack-factor
 It is true that the workmen no longer had to stand at the machines and carry bars of iron, and were part-proprietors of the factory besides. But in a few days’ time it became evident that it was necessary to get rid, somehow or other, of the hundred-ton mountains of tacks which had ceased to be saleable goods. At first some attempts were made to send the tacks off in wagon-loads to imaginary addresses; later on, there was nothing for it but to cart them off to huge dumps outside the city. This removal of the tacks kept all the workmen busy for a full fourteen hours a day, but they did not grumble, being illuminated by the divine spirit of love and of mutual service.
 
 ===Chinese===
-您不难想象，这样一家工厂里的工人，被新动力源的种种表演吓成了什么样。对他们来说，这是一场全然出乎意料又不公平的竞争，一种使他们的劳动彻底变得多余的东西；他们本来满可以——而且完全在理——通过至少拆毁工厂、吊死厂主来自卫，抵御曼彻斯特学派资本主义对工人阶级的这一进攻，可惜绝对存在用它第一种攻击手段——形形色色、各种程度的宗教灵启——出其不意地制服了他们。其间他们体验到了浮升、预言、行奇迹、异象、超自然的疗治、成圣、对邻人的爱，以及其他同样不自然——更不用说奇迹般——的境况。
-另一方面，您也容易猜到，这样一家图钉厂的厂主会怎样迎接这场神圣的大批量生产。他满可以高兴，把工人们统统解雇——反正他们早就快把他烦死了——再对着这火山般喷涌、分文不费的图钉搓手。可是一来，他自己肯定也会沦为绝对存在的心理效应的牺牲品，当场把整座工厂交给他的工人们、他在上帝里的弟兄们，作为他们共同的财产；二来，他很快就明白过来，那几座图钉山毫无价值，因为他找不到销路。
+您不难想象，这样一家工厂里的工人，被新动力源的种种表演吓成了什么样。对他们来说，这是一场全然出乎意料又不公平的竞争，一种使他们的劳动彻底变得多余的东西；他们本来满可以——而且完全在理——通过至少拆毁工厂、吊死厂主来自卫，抵御曼彻斯特学派资本主义对工人阶级的这一进攻，可惜绝对物用它第一种攻击手段——形形色色、各种程度的宗教灵启——出其不意地制服了他们。其间他们体验到了浮升、预言、行奇迹、异象、超自然的疗治、成圣、对邻人的爱，以及其他同样不自然——更不用说奇迹般——的境况。
+另一方面，您也容易猜到，这样一家图钉厂的厂主会怎样迎接这场神圣的大批量生产。他满可以高兴，把工人们统统解雇——反正他们早就快把他烦死了——再对着这火山般喷涌、分文不费的图钉搓手。可是一来，他自己肯定也会沦为绝对物的心理效应的牺牲品，当场把整座工厂交给他的工人们、他在上帝里的弟兄们，作为他们共同的财产；二来，他很快就明白过来，那几座图钉山毫无价值，因为他找不到销路。
 诚然，工人们再也不用站在机器旁边搬运铁条了，而且还当上了工厂的股东。可是没过几天就看明白了：那几座百吨重、已经不再是可售商品的图钉山，总得想个法子打发掉。起初还有人试着把整车厢整车厢的图钉运往凭空捏造的地址；后来毫无办法，只好把它们拉到城外巨大的垃圾场去。搬运图钉的活计让全体工人一天足足忙十四个钟头，可他们毫无怨言，因为他们被爱与互相服事的神圣精神照亮着。
 
 ===Original===
@@ -53,7 +53,7 @@ The miraculous multiplication of the loaves and fishes in the desert was repeate
 Thus there ruled in the world a state of boundless plenty of all that men could need. But men need everything, everything but boundless plenty.
 
 ===Chinese===
-原谅我在这些图钉上花了这么多时间。绝对存在不懂得工业的专业分工。它以同样的热情侵入了纺纱厂，在那里不仅行了把沙子做成绳子的奇迹，甚至把它纺成了线。在织造厂、缩绒厂和制袜厂里，它把整个纺织部门抓在手里，毫不停歇地绕出几百万公里一切能用剪刀剪断的东西。它占领了炼铁厂、轧钢厂、铸造厂、农业机械厂、锯木厂、木材厂、橡胶厂、制糖厂、化工厂、化肥厂、氮气厂和石脑油厂、印刷厂、造纸厂、染坊、玻璃厂、陶器厂、制靴鞋厂、织带厂、锻造场、矿山、啤酒厂、酿酒厂、奶油厂、面粉厂、造币厂、汽车厂和研磨厂。它一天二十四到二十六个小时地织、纺、编、锻、铸、装配、缝纫、刨削、切割、挖掘、煅烧、印刷、漂白、精炼、熬煮、过滤、压榨。套在农业机械上代替拖拉机，它耕地、播种、耙地、除草、收割、脱粒。它在每一个部门里增殖原料，把产量提高几百倍。它取之不尽。它简直是在挥霍自己的活动。它为自己的无限性找到了一个数量上的表达：生产过剩。
+原谅我在这些图钉上花了这么多时间。绝对物不懂得工业的专业分工。它以同样的热情侵入了纺纱厂，在那里不仅行了把沙子做成绳子的奇迹，甚至把它纺成了线。在织造厂、缩绒厂和制袜厂里，它把整个纺织部门抓在手里，毫不停歇地绕出几百万公里一切能用剪刀剪断的东西。它占领了炼铁厂、轧钢厂、铸造厂、农业机械厂、锯木厂、木材厂、橡胶厂、制糖厂、化工厂、化肥厂、氮气厂和石脑油厂、印刷厂、造纸厂、染坊、玻璃厂、陶器厂、制靴鞋厂、织带厂、锻造场、矿山、啤酒厂、酿酒厂、奶油厂、面粉厂、造币厂、汽车厂和研磨厂。它一天二十四到二十六个小时地织、纺、编、锻、铸、装配、缝纫、刨削、切割、挖掘、煅烧、印刷、漂白、精炼、熬煮、过滤、压榨。套在农业机械上代替拖拉机，它耕地、播种、耙地、除草、收割、脱粒。它在每一个部门里增殖原料，把产量提高几百倍。它取之不尽。它简直是在挥霍自己的活动。它为自己的无限性找到了一个数量上的表达：生产过剩。
 荒野里饼和鱼倍增的奇迹，以宏大的规模重演于图钉、木板、硝酸盐、充气轮胎、纸卷和各式制成品的奇迹倍增之中。
 于是世界上盛行着一种状态：人们可能需要的一切，都无边地丰足。可是人是什么都需要的，什么都需要，唯独不需要无边的丰足。
 

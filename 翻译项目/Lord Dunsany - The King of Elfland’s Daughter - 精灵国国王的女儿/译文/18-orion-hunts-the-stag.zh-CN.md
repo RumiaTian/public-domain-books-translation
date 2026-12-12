@@ -8,11 +8,11 @@ And so he grew to know the very mood of the woods, and could enter their shadowy
 And he came to have a pile of skins like Oth, that he won with his bow in the wood; and he hung great horns of stags in the hall of the castle, high up among old horns where the spider had lived for ages. And this was one of the signs whereby the people of Erl came to know him now for their lord, for no news came of Alveric, and all the old lords of Erl had been hunters of deer. And another sign was the departing of the witch Ziroonderel when she went back to her hill; and Orion lived in the castle now by himself, and she dwelt in her cottage again where her cabbages grew on the high land near to the thunder.
 
 ===Chinese===
-十年光阴从我们所知的原野上流逝；奥利安长大了，习得了奥斯（Oth）的手艺，得了斯瑞尔（Threl）的狡黠，熟谙那些林地、丘陵的坡陀与谷地，正如别的许多孩子熟知如何以数字与数字相乘，或从一种非他母语的语言里抽出思想、再用自己母语的字词重新写下。至于墨水所能成就之事，他几乎一无所知——墨水如何能为后世之惊叹而记下一个死者的思想，如何讲述早已消逝无踪的往事，如何替我们从时间的幽暗中发出声音，如何将许多脆弱之物从沉重世纪之捣毁下抢救下来；又如何越过翻滚的几个世纪，送到我们这里的，竟是一首早已在被人遗忘的山冈上、由死去已久的嘴唇所唱过的歌。对于墨水他几乎一无所知；然而一只獐鹿的脚在干地上踏过、已过去了三个钟头，对他仍是一条清晰的来路，凡从林中经过之物，奥利安没有不识得它来历的。林中的一切声响对他而言，都如同数学家将自己那成百万的数字以十、以十一、以十二去除时所写下的符号与数字一般，含义分明。他凭日月与风便能预知将有何种鸟入林，他能预知将临的四季是和煦还是酷烈，只不过比林中的走兽自己略迟一步罢了——那些走兽既无人类的理智亦无灵魂，所知的却远比我们为多。
+十年光阴从我们所知的原野上流逝；奥利安长大了，习得了奥斯的手艺，得了斯瑞尔的狡黠，熟谙那些林地、丘陵的坡陀与谷地，正如别的许多孩子熟知如何以数字与数字相乘，或从一种非他母语的语言里抽出思想、再用自己母语的字词重新写下。至于墨水所能成就之事，他几乎一无所知——墨水如何能为后世之惊叹而记下一个死者的思想，如何讲述早已消逝无踪的往事，如何替我们从时间的幽暗中发出声音，如何将许多脆弱之物从沉重世纪之捣毁下抢救下来；又如何越过翻滚的几个世纪，送到我们这里的，竟是一首早已在被人遗忘的山冈上、由死去已久的嘴唇所唱过的歌。对于墨水他几乎一无所知；然而一只獐鹿的脚在干地上踏过、已过去了三个钟头，对他仍是一条清晰的来路，凡从林中经过之物，奥利安没有不识得它来历的。林中的一切声响对他而言，都如同数学家将自己那成百万的数字以十、以十一、以十二去除时所写下的符号与数字一般，含义分明。他凭日月与风便能预知将有何种鸟入林，他能预知将临的四季是和煦还是酷烈，只不过比林中的走兽自己略迟一步罢了——那些走兽既无人类的理智亦无灵魂，所知的却远比我们为多。
 
 于是他渐渐识得了林之深处那种种心绪，能如林中之兽一般进入它们那幽荫的庇护之中。他还不满十四岁便能如此；而许多人活尽一生，进一回林子也不能不搅乱那幽荫路径的整个心境。因为人们进林子，或许身后带着风，他们蹭过枝桠、踩断细枝；或说话、抽烟，或脚步沉重；于是松鸦冲他们尖叫，鸽子离了树，兔子悄悄溜往安全之处，比他们所知远为众多的走兽踮着柔软的脚底从他们来处悄然遁去。但奥利安像斯瑞尔一般行动，穿着鹿皮鞋，踏着猎人的步子。林中的走兽无一知晓他何时已至。
 
-他渐渐积下了一堆兽皮，一如当年奥斯的那一堆，是他凭弓在林中赢来的；他把巨大的鹿角挂上了城堡的大厅，高悬于旧鹿角之间，那是蜘蛛世代栖居之处。这便是厄尔之民如今得以认他作领主的一个征象，因为再无阿尔韦里克（Alveric）的消息传来，而厄尔历代老领主无不曾是猎鹿之人。另一个征象则是女巫齐龙德尔泽尔（Ziroonderel）之离去——她回到她的山上去；奥利安如今独自住在城堡里，她又住回了自己的小屋，那小屋在靠近雷霆的高地上，她的卷心菜便长在那里。
+他渐渐积下了一堆兽皮，一如当年奥斯的那一堆，是他凭弓在林中赢来的；他把巨大的鹿角挂上了城堡的大厅，高悬于旧鹿角之间，那是蜘蛛世代栖居之处。这便是厄尔之民如今得以认他作领主的一个征象，因为再无阿尔韦里克的消息传来，而厄尔历代老领主无不曾是猎鹿之人。另一个征象则是女巫齐龙德尔泽尔之离去——她回到她的山上去；奥利安如今独自住在城堡里，她又住回了自己的小屋，那小屋在靠近雷霆的高地上，她的卷心菜便长在那里。
 
 ===Original===
 And all that winter Orion hunted the stags in the wood, but when spring came he put his bow away. Yet all through the season of song and flowers his thoughts were still with the chase; and he went from house to house wherever a man had one of the long thin dogs that hunt. And sometimes he bought the dog, and sometimes the man would promise to lend it on days of hunting. Thus Orion formed a pack of brown long-haired hounds and yearned for the spring and summer to go by. And one spring evening when Orion was tending his hounds, when villagers were mostly at their doors to notice the length of the evening, there came a man up the street whom nobody knew. He came from the uplands, wrapped in the most aged of clothes, which clung to him as though they had clung forever, and were somehow a part of him and yet part of the Earth, for they were mellowed by the clay of the high fields to its own deep brown. And folk noticed the easy stride of a mighty walker, and a weariness in his eyes: and none knew who he was.
@@ -40,7 +40,7 @@ There are events and seasons to suit the mood of every man, though few indeed co
 ===Chinese===
 那一整个冬天，奥利安在林中猎鹿，可春天一到，他便收起了弓。然而在那歌与花的季节里，他的心念仍离不开追逐；他挨家挨户地走，凡有人养着一只那种又长又瘦的猎犬的，他都去寻。有时他把犬买下，有时那人便答应逢猎犬之日将它借出。如此奥利安凑成了一群棕色长毛的猎犬，巴望着春夏两季早早过去。一个春日的傍晚，奥利安正在照看他的群犬，村人大半都倚在自家门口留意着傍晚天光渐长的情形，这时街上走来一个谁也不认得的人。他从高地上来，裹着一件最是古旧的衣裳，那衣裳贴在他身上，仿佛从来便如此贴着，已成了他身体的一部分，又仿佛是大地的局部，因为那上面的黏土已将它浸润成了与高地同样深重的褐色。人们注意到他步履之间有一种惯于长途跋涉者才有的从容，眼里却带着一种倦意：谁也不知道他是谁。
 
-这时一个妇人开口道：「是范德（Vand）啊，当年还只是个少年。」众人便都围了上来，因为这确是范德——十多年前他抛下了羊群，随阿尔韦里克而去，去了厄尔无人知晓之地。「我们的主人可好？」他们问。范德的眼中便浮现出一丝倦意。
+这时一个妇人开口道：「是范德啊，当年还只是个少年。」众人便都围了上来，因为这确是范德——十多年前他抛下了羊群，随阿尔韦里克而去，去了厄尔无人知晓之地。「我们的主人可好？」他们问。范德的眼中便浮现出一丝倦意。
 
 「他仍在追寻。」他说。
 
@@ -52,7 +52,7 @@ There are events and seasons to suit the mood of every man, though few indeed co
 
 「我失了那指望。」他说。
 
-他们便不再追问下去，因为众人都明白，要寻觅精灵国非有一腔强烈的指望不可，若无它，便看不见那以不变的湛蓝之色而宁静的精灵山脉之一缕辉光。这时尼夫（Niv）的母亲跑了过来。「当真是范德么？」她说。众人皆道：「是的，是范德。」
+他们便不再追问下去，因为众人都明白，要寻觅精灵国非有一腔强烈的指望不可，若无它，便看不见那以不变的湛蓝之色而宁静的精灵山脉之一缕辉光。这时尼夫的母亲跑了过来。「当真是范德么？」她说。众人皆道：「是的，是范德。」
 
 当众人围着范德低声议论，说岁月与流浪如何改变了他时，她对他说：「告诉我关于我儿子的事。」范德答道：「他领着那一队追寻的人。我的主人所信赖者，再无出其右。」众人皆以为奇，却也无需以为奇，因为这本就是一桩疯狂的追寻。
 
@@ -72,13 +72,13 @@ And then one day as Orion was waiting for the summer to go by, with his heart on
 And though some looked to the uplands through many an evening, till the long days wore away and a strange wind touched the leaves, and some peered over the further curves of the downs, yet they saw none more of the followers of Alveric's quest coming back by the path that Vand and Rannok had trod. And by the time that the leaves were a wonder of scarlet and gold men spoke no more of Alveric but obeyed Orion his son.
 
 ===Chinese===
-在与范德深夜的交谈中，厄尔之民听了许多扎营的故事，许多行军的故事，听了一段徒然流浪的故事——阿尔韦里克如幽灵一般一年又一年地徘徊在天际之畔。有时，从范德因那些徒然的年岁而生的哀愁之中，会闪出一丝笑意，那是当他讲到营中发生的某桩蠢事的时候。然而这一切皆出自一个已对那追寻失了指望之人之口。这便不是讲述它的正法，不该带着疑虑，也不该带着笑意。因为这样的追寻，只能由那些为其荣光所点燃的人来讲述：从尼夫那痴狂的头脑里，或从曾德（Zend）那为月之所摄的心智里，我们或许能听到那追寻的某些消息，从而以它的意义的一缕微光照亮我们的心智；却绝不能从那已被这追寻再也不能引诱之人所讲的故事里听到——无论那故事是由事实还是由嘲讽编织而成。星辰悄悄地钻了出来，范德仍在讲他的故事，人们却一个接一个地回了自家屋中去，再无心听那无望的追寻。倘若这故事由一个仍执守着那仍在引领阿尔韦里克一行流浪者前行的信念的人来讲述，那么在那些人离开讲述者之前，星辰也会黯然失色，天空在他们离开他之前会亮得那样开阔，以致有人终会说道：「哎呀！天亮了。」非到那时他们才会散去。
+在与范德深夜的交谈中，厄尔之民听了许多扎营的故事，许多行军的故事，听了一段徒然流浪的故事——阿尔韦里克如幽灵一般一年又一年地徘徊在天际之畔。有时，从范德因那些徒然的年岁而生的哀愁之中，会闪出一丝笑意，那是当他讲到营中发生的某桩蠢事的时候。然而这一切皆出自一个已对那追寻失了指望之人之口。这便不是讲述它的正法，不该带着疑虑，也不该带着笑意。因为这样的追寻，只能由那些为其荣光所点燃的人来讲述：从尼夫那痴狂的头脑里，或从曾德那为月之所摄的心智里，我们或许能听到那追寻的某些消息，从而以它的意义的一缕微光照亮我们的心智；却绝不能从那已被这追寻再也不能引诱之人所讲的故事里听到——无论那故事是由事实还是由嘲讽编织而成。星辰悄悄地钻了出来，范德仍在讲他的故事，人们却一个接一个地回了自家屋中去，再无心听那无望的追寻。倘若这故事由一个仍执守着那仍在引领阿尔韦里克一行流浪者前行的信念的人来讲述，那么在那些人离开讲述者之前，星辰也会黯然失色，天空在他们离开他之前会亮得那样开阔，以致有人终会说道：「哎呀！天亮了。」非到那时他们才会散去。
 
 第二天范德便回了丘陵与羊群，再不为自己招惹那些浪漫的追寻了。
 
-那个春天里人们又谈论起阿尔韦里克，一时惊叹于他的追寻，一时又谈起莉拉泽尔（Lirazel），猜她去了何处，又猜是为了什么；他们猜不出来的地方，便编出一些故事来解释这一切，那故事口口相传，直到他们终于信以为真。春天过去了，他们便忘了阿尔韦里克，转而听从奥利安的意志。
+那个春天里人们又谈论起阿尔韦里克，一时惊叹于他的追寻，一时又谈起莉拉泽尔，猜她去了何处，又猜是为了什么；他们猜不出来的地方，便编出一些故事来解释这一切，那故事口口相传，直到他们终于信以为真。春天过去了，他们便忘了阿尔韦里克，转而听从奥利安的意志。
 
-后来有一天，奥利安正等着夏天过去，心却挂着那些凝霜的日子，梦已随他的群犬上了高地，这时多情的兰诺克（Rannok）沿着范德来时所走的那条路越过丘陵，走进了厄尔。兰诺克终于卸下了心事，一切的忧郁都已消散，兰诺克不再有哀愁，无忧无虑、无所牵挂、心满意足，只想在漫长的流浪之后寻一处安歇，再不叹息。而唯其如此，才使维丽娅（Vyria）——他当年曾追求过的那个姑娘——动了收留他的念头。于是这事的结果便是她嫁给了他，他也从此不再踏上那些奇幻的追寻之途去漂泊了。
+后来有一天，奥利安正等着夏天过去，心却挂着那些凝霜的日子，梦已随他的群犬上了高地，这时多情的兰诺克沿着范德来时所走的那条路越过丘陵，走进了厄尔。兰诺克终于卸下了心事，一切的忧郁都已消散，兰诺克不再有哀愁，无忧无虑、无所牵挂、心满意足，只想在漫长的流浪之后寻一处安歇，再不叹息。而唯其如此，才使维丽娅——他当年曾追求过的那个姑娘——动了收留他的念头。于是这事的结果便是她嫁给了他，他也从此不再踏上那些奇幻的追寻之途去漂泊了。
 
 虽然有些人曾一连许多个傍晚望着高地，直到长长的白昼耗尽、一阵陌生的风拂动了树叶；虽然有些人曾越过丘陵那更远的曲线极目眺望，他们却再没看见阿尔韦里克那追寻的追随者中有谁循着范德与兰诺克所走的小径归来。等到树叶化作一片猩红与金黄的奇景之时，人们便不再提起阿尔韦里克，而听命于他的儿子奥利安了。
 

@@ -42,7 +42,7 @@ Doris turned aside with a giggle. She was embarrassed by the presence of the min
 
 “圣诞布丁该搅起来了，”有一回，汉娜对他说。“要不要现在就把您那一下搅了？”
 
-“您的那一下？”
+“我那一下？”
 
 “人人都得搅一下，图个吉利。”
 

@@ -174,7 +174,7 @@ I wheeled at the door.
 ===Chinese===
 我在门口转过身来。
 
-「顺便说一句，我同你也到此为止了，约翰。我喜欢你，诸如此类的话自然还有；我也真心倾慕我那位大礼帽底下卖弄风情的姑娘（chimney-pot coquette）——这人你还没听说过——可是说到底，大洋那头有的是活生生的人。而且老天在上，哪怕在酒里泡了两年、追了两年早被人追惯了的女人——喏，即便到如今，我也还是那活生生的人里头的一个。所以我同你、同这套没完没了的游戏人间，一并到此为止——！」
+「顺便说一句，我同你也到此为止了，约翰。我喜欢你，诸如此类的话自然还有；我也真心倾慕我那位屋顶烟囱丛里卖弄风情的姑娘（chimney-pot coquette）——这人你还没听说过——可是说到底，大洋那头有的是活生生的人。而且老天在上，哪怕在酒里泡了两年、追了两年早被人追惯了的女人——喏，即便到如今，我也还是那活生生的人里头的一个。所以我同你、同这套没完没了的游戏人间，一并到此为止——！」
 
 ===Original===
 “The Declaration of Independence,” Charteris observed, “is undoubtedly the best thing in imaginative literature that we Americans have as yet accomplished; but I am sufficiently familiar with it, thank you, and I find, with age, that only the more untruthful platitudes are endurable. Oh, I predicted for you, at our first meeting, a life without achievements but of gusto! Now, it would appear, you plan to prance among an interminable saturnalia of the domestic virtues. So be it! but I warn you that the house of righteousness is but a wayside inn upon the road to being a representative citizen.”

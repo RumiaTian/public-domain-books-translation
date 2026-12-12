@@ -62,7 +62,7 @@ The gentlemen were going to Alta Lauria to the Palazzo, not a doubt. Now had the
 Violante dead! Sefton’s face grew white. He rose a little unsteadily from the table and walked away to the window. The landlord seemed to feel that he had somehow conveyed unwelcome news, and, after asking Clive if he would like to see the guides so soon as they arrived, he discreetly left the room.
 
 ===Chinese===
-店主进来禀报，说已为他们请到了本地能拿得出的最好的两名向导——迪塔·卡佩利和安德烈亚·卡佩利。他已打发人把他们从睡梦中叫醒，太阳一露头他们就能上路。可是骡子！全村只有两匹绅士骑得的骡子，其中一匹昨天刚拐了腿，一个多礼拜都派不上用场。他只好派人四下里再找。两位先生可肯趁这工夫歇息等候？
+店主进来禀报，说已为他们请到了本地能拿得出的最好的两名向导——迪塔·卡佩利和安德烈亚·卡佩利。他已打发人把他们从睡梦中叫醒，太阳一露头他们就能上路。可是骡子！全村只有两匹绅士骑得的骡子，其中一匹昨天刚跛了腿，一个多礼拜都派不上用场。他只好派人四下里再找。两位先生可肯趁这工夫歇息等候？
 
 接着，为平息客人脸上那份愠怒的焦躁，小个子店主又絮絮说起几条闲话，心想兴许能讨两位的欢心。
 

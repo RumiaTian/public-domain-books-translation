@@ -88,7 +88,7 @@ She said, out of pity for him, "I shall give you a kiss if you like," but though
 But you must not think that Peter Pan was a boy to pity rather than to admire; if Maimie began by thinking this, she soon found she was very much mistaken. Her eyes glistened with admiration when he told her of his adventures, especially of how he went to and fro between the island and the Gardens in the Thrush's Nest.
 
 ===Chinese===
-但你千万别以为彼得·潘是个令人怜悯而非令人钦佩的男孩；如果梅米一开始这么想，她很快就发现自己大错特错了。当彼得告诉她自己的冒险经历，尤其是他怎样乘着画眉鸟的巢（Thrush's Nest）在小岛和花园之间来来往往时，她的眼睛闪烁着钦佩的光芒。
+但你千万别以为彼得·潘是个令人怜悯而非令人钦佩的男孩；如果梅米一开始这么想，她很快就发现自己大错特错了。当彼得告诉她自己的冒险经历，尤其是他怎样乘着画眉鸟巢（Thrush's Nest）在小岛和花园之间来来往往时，她的眼睛闪烁着钦佩的光芒。
 
 ===Original===
 "How romantic," Maimie exclaimed, but it was another unknown word, and he hung his head thinking she was despising him.
@@ -286,7 +286,7 @@ He said it, but he could no longer look her in the face.
 "Then," said Peter, not without grimness, "step in, if you feel so sure of her," and he helped Maimie into the Thrush's Nest.
 
 ===Chinese===
-"那好，"彼得不无冷峻地说，"既然你对她那么有把握，就请上船吧。"他扶梅米登上了画眉鸟的巢。
+"那好，"彼得不无冷峻地说，"既然你对她那么有把握，就请上船吧。"他扶梅米登上了画眉鸟巢。
 
 ===Original===
 "But why don't you look at me?" she asked, taking him by the arm.
@@ -376,7 +376,7 @@ Then he pressed a last thimble on her sweet little mouth, and covered his face w
 She leapt into his arms, so that it was a sort of fairy wedding, and then she hurried away. Oh, how she hastened to the gates! Peter, you may be sure, was back in the Gardens that night as soon as Lockout sounded, but he found no Maimie, and so he knew she had been in time. For long he hoped that some night she would come back to him; often he thought he saw her waiting for him by the shore of the Serpentine as his bark drew to land, but Maimie never went back. She wanted to, but she was afraid that if she saw her dear Betwixt-and-Between again she would linger with him too long, and besides the ayah now kept a sharp eye on her. But she often talked lovingly of Peter and she knitted a kettle-holder for him, and one day when she was wondering what Easter present he would like, her mother made a suggestion.
 
 ===Chinese===
-她扑进他的怀抱，这算是一场童话婚礼，然后她匆匆走了。哦，她是多么急切地朝大门奔去啊！你尽可放心，那天晚上关门声一响，彼得就回到了花园里，但他没有找到梅米，于是知道她及时赶到了。很久以来，他一直盼着有天晚上她会回到他身边；他常常以为自己看到她在蛇形湖岸边等他，而他的小船正靠岸，但梅米再也没有回来。她想回去，但她害怕如果再见到亲爱的"非此非彼"，就会在他身边待得太久，而且如今那个保姆（ayah）也严密地看管着她了。但她常常深情地谈起彼得，还给他织了一个水壶垫。有一天，她正想着复活节该送他什么礼物，她的母亲提出了一个建议。
+她扑进他的怀抱，这算是一场童话婚礼，然后她匆匆走了。哦，她是多么急切地朝大门奔去啊！你尽可放心，那天晚上禁园时间一到，彼得就回到了花园里，但他没有找到梅米，于是知道她及时赶到了。很久以来，他一直盼着有天晚上她会回到他身边；他常常以为自己看到她在蛇形湖岸边等他，而他的小船正靠岸，但梅米再也没有回来。她想回去，但她害怕如果再见到亲爱的"非此非彼"，就会在他身边待得太久，而且如今那个阿妈（ayah）也严密地看管着她了。但她常常深情地谈起彼得，还给他织了一个水壶垫。有一天，她正想着复活节该送他什么礼物，她的母亲提出了一个建议。
 
 ===Original===
 "Nothing," she said thoughtfully, "would be so useful to him as a goat."
@@ -418,7 +418,7 @@ She leapt into his arms, so that it was a sort of fairy wedding, and then she hu
 Her mother knew a way, and next day, accompanied by Tony (who was really quite a nice boy, though of course he could not compare), they went to the Gardens, and Maimie stood alone within a fairy ring, and then her mother, who was a rather gifted lady, said,
 
 ===Chinese===
-她母亲知道一个办法。第二天，在托尼（他其实是个挺不错的孩子，虽然当然不能和彼得相比）的陪同下，他们去了花园。梅米独自站在一个仙人圈里，然后她母亲——一位相当有天赋的女士——说道：
+她母亲知道一个办法。第二天，在托尼（他其实是个挺不错的孩子，虽然当然不能和彼得相比）的陪同下，他们去了花园。梅米独自站在一个仙子环里，然后她母亲——一位相当有天赋的女士——说道：
 
 ===Original===
 "My daughter, tell me, if you can,
@@ -426,9 +426,9 @@ Her mother knew a way, and next day, accompanied by Tony (who was really quite a
 What have you got for Peter Pan?"
 
 ===Chinese===
-"我的女儿，请你告诉我，
+"我的女儿，快快讲一番，
 
-你给彼得·潘带了什么？"
+你带了什么给彼得·潘？"
 
 ===Original===
 To which Maimie replied,
@@ -442,9 +442,9 @@ To which Maimie replied,
 Observe me cast it far and wide."
 
 ===Chinese===
-"我有一只山羊给他骑，
+"我有山羊给他骑着跑，
 
-看我把它远远抛去。"
+看我把它远远往下抛。"
 
 ===Original===
 She then flung her arms about as if she were sowing seed, and turned round three times.
@@ -464,9 +464,9 @@ Next Tony said,
 Wilt ne'er again make me to fear?"
 
 ===Chinese===
-"若潘（P.）在此寻得此物，
+"若潘（P.）在此寻得这礼物，
 
-你可愿永不再令我惧？"
+你可愿永不再令我惊怖？"
 
 ===Original===
 And Maimie answered,
@@ -480,9 +480,9 @@ And Maimie answered,
 Never to see goats anywhere."
 
 ===Chinese===
-"我郑重起誓无论明暗，
+"不论黑夜白昼我愿起誓言，
 
-绝不再见山羊在任何地方。"
+绝不再让山羊出现在眼前。"
 
 ===Original===
 She also left a letter to Peter in a likely place, explaining what she had done, and begging him to ask the fairies to turn the goat into one convenient for riding on. Well, it all happened just as she hoped, for Peter found the letter, and of course nothing could be easier for the fairies than to turn the goat into a real one, and so that is how Peter got the goat on which he now rides round the Gardens every night playing sublimely on his pipe. And Maimie kept her promise and never frightened Tony with a goat again, though I have heard that she created another animal. Until she was quite a big girl she continued to leave presents for Peter in the Gardens (with letters explaining how humans play with them), and she is not the only one who has done this. David does it, for instance, and he and I know the likeliest place for leaving them in, and we shall tell you if you like, but for mercy's sake don't ask us before Porthos, for were he to find out the place he would take every one of them.
@@ -506,7 +506,7 @@ And the little house? Every lawful night (that is to say, every night except bal
 But you must not think that, because somewhere among the trees the little house is twinkling, it is a safe thing to remain in the Gardens after Lockout Time. If the bad ones among the fairies happen to be out that night they will certainly mischief you, and even though they are not, you may perish of cold and dark before Peter Pan comes round. He has been too late several times, and when he sees he is too late he runs back to the Thrush's Nest for his paddle, of which Maimie had told him the true use, and he digs a grave for the child and erects a little tombstone and carves the poor thing's initials on it. He does this at once because he thinks it is what real boys would do, and you must have noticed the little stones and that there are always two together. He puts them in twos because it seems less lonely. I think that quite the most touching sight in the Gardens is the two tombstones of Walter Stephen Matthews and Phoebe Phelps. They stand together at the spot where the parishes of Westminster St. Mary's is said to meet the parish of Paddington. Here Peter found the two babes, who had fallen unnoticed from their perambulators, Phoebe aged thirteen months and Walter probably still younger, for Peter seems to have felt a delicacy about putting any age on his stone. They lie side by side, and the simple inscriptions read
 
 ===Chinese===
-但你千万别以为，因为小屋在树林某处闪烁着光芒，在关门之后留在花园里就是安全的。如果仙子里的坏家伙们碰巧那晚出门，它们一定会捉弄你，即便它们不在，你也可能在彼得·潘赶来之前冻死或在黑暗中丧命。他已经迟到过好几次了，当他发现自己来迟了，就跑回画眉鸟的巢去拿他的船桨——梅米曾告诉过他船桨的真正用途——然后他为那个孩子掘一个坟墓，竖起一块小小的墓碑，刻上那可怜的小东西的姓名首字母。他立刻就做这些，因为他认为这是真正的男孩会做的事。你一定注意到那些小石碑了，而且总是两块放在一起。他把它们成双成对地放，因为这样看起来不那么孤单。我觉得花园里最令人动容的景象，就是沃尔特·斯蒂芬·马修斯（Walter Stephen Matthews）和菲比·菲尔普斯（Phoebe Phelps）的两块墓碑。它们并肩矗立在据说威斯敏斯特圣玛丽教区（Westminster St. Mary's）与帕丁顿教区（Paddington）交界的地方。彼得在这里发现了这两个从婴儿车里无声无息跌落的孩子，菲比十三个月大，沃尔特大概还更小，因为彼得似乎不太愿意在石碑上刻年龄。他们并肩而卧，简朴的碑文写着：
+但你千万别以为，因为小屋在树林某处闪烁着光芒，在禁园时间之后留在花园里就是安全的。如果仙子里的坏家伙们碰巧那晚出门，它们一定会捉弄你，即便它们不在，你也可能在彼得·潘赶来之前冻死或在黑暗中丧命。他已经迟到过好几次了，当他发现自己来迟了，就跑回画眉鸟巢去拿他的船桨——梅米曾告诉过他船桨的真正用途——然后他为那个孩子掘一个坟墓，竖起一块小小的墓碑，刻上那可怜的小东西的姓名首字母。他立刻就做这些，因为他认为这是真正的男孩会做的事。你一定注意到那些小石碑了，而且总是两块放在一起。他把它们成双成对地放，因为这样看起来不那么孤单。我觉得花园里最令人动容的景象，就是沃尔特·斯蒂芬·马修斯（Walter Stephen Matthews）和菲比·菲尔普斯（Phoebe Phelps）的两块墓碑。它们并肩矗立在据说威斯敏斯特圣玛丽教区（Westminster St. Mary's）与帕丁顿教区（Paddington）交界的地方。彼得在这里发现了这两个从婴儿车里无声无息跌落的孩子，菲比十三个月大，沃尔特大概还更小，因为彼得似乎不太愿意在石碑上刻年龄。他们并肩而卧，简朴的碑文写着：
 
 ===Original===
 W.

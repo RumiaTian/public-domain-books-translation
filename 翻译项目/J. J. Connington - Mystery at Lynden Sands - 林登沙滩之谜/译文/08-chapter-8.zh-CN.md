@@ -110,11 +110,10 @@ Wendover nodded a gloomy assent to this view.
 He broke off abruptly. Wendover, glancing round, saw that Mme. Laurent-Desrousseaux had come into the room and was moving in the direction of their table. As she came towards them, he compared her, half unconsciously, with Cressida Fleetwood. Both of them would have been conspicuous in any group; but Cressida’s looks were a gift of Nature, whereas Mme. Laurent-Desrousseaux was obviously a more artificial product. Everything about her proclaimed that the utmost care had been spent upon her appearance; and even the reined-in manner of her walk suggested a studied movement in contrast to Cressida’s lithe and natural step. Wendover noted that the wave in her red-brown hair was a permanent one, obviously too well designed to be anything but artificial.
 
 ===Chinese===
-“我给过他机会和盘托出，只要他有一套说得过去的故事，”克林顿爵士指出，语气里带着一丝不耐。“换来的却是一句街头瘪三式的放肆无礼。他显然自以为斗得过我们；可真到了紧要关头，我看——
+
+“我给过他机会和盘托出，只要他有一套说得过去的故事，”克林顿爵士指出，语气里带着一丝不耐。“换来的却是一句街头瘪三式的放肆无礼。他显然自以为斗得过我们；可真到了紧要关头，我看——”
 
 他猛然打住。温多弗环顾一眼，看见洛朗-德鲁索夫人走进了餐厅，正朝他们这桌的方向过来。她走近时，他半是不自觉地把她同克瑞西达·弗利特伍德作了个比较。这两位无论在什么圈子里都会出挑；只是克瑞西达的容貌是天赋的自然，洛朗-德鲁索夫人却一望而知是更人工的制成品。她周身上下处处宣告：这张容颜曾蒙受最精心的栽培；就连她那收着步子的走相，也透着经过研习的做作，与克瑞西达轻盈自然的步态恰成对照。温多弗还留意到，她红棕色头发里的波纹是烫定的型，做得太精致了，除了人工别无来路。
-
-
 
 ===Original===
 “Now, why the deuce does one say ‘foreigner’ as soon as one sees her?” he inquired of himself. “Heaps of English girls wear dresses like that in the morning, though they may not carry them so well. And they have their hair waved, too. And her face isn’t particularly Continental-looking; I’ve seen types like that often enough in this country. It must be the way she moves, or else the way she looks at one.”
@@ -954,19 +953,18 @@ He broke off, glanced at Wendover’s stormy countenance, and evidently amended 
 “So that’s your notion of the motive, is it?” Sir Clinton commented. “Well, it’s ingenious, I admit. I didn’t quite see how you were going to work up a case on the strength of a mere accidental bigamy, for nobody would think much about that. But one can’t tell how it might look from the point of view of a mother, of course. Anything’s possible, then. Go ahead.”
 
 ===Chinese===
-“再下一步，斯塔夫利又冒出来了。我想他没有公开露面。那不合他的路数。这些福丁布里奇家的人有的是钱；而就咱们听来的话，把别人的钱挪进自己腰包，斯塔夫利干起来并不手软。
+
+“再下一步，斯塔夫利又冒出来了。我想他没有公开露面。那不合他的路数。这些福丁布里奇家的人有的是钱；而就咱们听来的话，把别人的钱挪进自己腰包，斯塔夫利干起来并不手软。”
 
 “到目前为止，还没有站不住脚的地方，”克林顿爵士给他打气。“往下讲。”
 
-“很好，”探长接着说。“他给她写了封信，明摆着是要拿这个拧她的螺丝，约她悄悄见上一面。她想必挨了当头一棒。她同小弗利特伍德同居，至今将近一年。很可能她——
+“很好，”探长接着说。“他给她写了封信，明摆着是要拿这个拧她的螺丝，约她悄悄见上一面。她想必挨了当头一棒。她同小弗利特伍德同居，至今将近一年。很可能她——”
 
 他收住话头，瞥了一眼温多弗风云变色的脸，显然把原先那句话修正了一番：
 
 “我是说，这件事一旦败露，可能挨砸的不止小弗利特伍德和她两个。”
 
 “这就是您对动机的设想喽？”克林顿爵士评道。“好吧，我承认够巧。我原先还真想不出，您单凭一场阴差阳错的重婚，怎么把案子立得起来——这种事没谁会太当回事。不过，从一个做母亲的眼里看出去是副什么光景，谁说得准呢。到了那步田地，什么事都可能。往下讲。”
-
-
 
 ===Original===
 “She writes him a letter making an appointment at an out-of-the-way place﻿—Neptune’s Seat﻿—at a time when it’s sure to be quiet﻿—11 p.m. That was the note we found on the body. Secrecy’s written all over it, as any jury would see.”
@@ -1206,11 +1204,10 @@ Wendover felt the ground cut away from under his feet. He could think of nothing
 “I got the chambermaid to lift these while she was tidying up Fleetwood’s room this morning. Put your finger on the soles: they’re still quite damp. Naturally; for you know how water oozes from sand if you stand long on the one spot. What’s more, if you look at the place between the soles and the uppers﻿—at the join﻿—you’ll see some grains of sand sticking. That’s good enough for me. Fleetwood was the man behind the groyne. Now you won’t persuade me that Fleetwood was off last night helping anyone except his wife﻿—any woman, I mean﻿—in that affair at the rock.”
 
 ===Chinese===
+
 温多弗只觉脚下的地面叫人抽走了。探长摆出的这一项项，他再也想不出一句还嘴的话。可即便到这地步，阿玛代尔似乎还有存货。他把刀放回包里，又扒拉了一遍，取出一双浅口便鞋（pumps），摆到桌上。
 
-“这是今早打扫弗利特伍德房间时，我请那位客房女佣顺手提拎下来的。您把手指按在鞋底上：还潮着呢。这不奇怪；您知道，人要是在沙滩上一处站得久了，水会从沙里渗出来。更有甚者，您看鞋底与鞋帮相接的地方——那道接缝——还粘着几粒沙子。这在我这儿就尽够了。防波堤背后那个人，就是弗利特伍德。这一来，您总不能叫我相信，昨夜弗利特伍德出去照应的，不是他太太——我是说，不是哪个女人——插手了岩石那桩事吧。”
-
-
+“这是今早打扫弗利特伍德房间时，我请那位客房女佣顺手提拎下来的。您把手指按在鞋底上：还潮着呢。这不奇怪；您知道，人要是在沙滩上一处站得久了，水会从沙里渗出来。更有甚者，您看鞋底与鞋帮相接的地方——那道接缝——还粘着几粒沙子。这在我这儿就尽够了。防波堤背后那个人，就是弗利特伍德。这一来，您总不能叫我相信，昨夜弗利特伍德出去帮忙的，除了他太太之外还能是别的什么人——我是说，还能是别的什么女人——干了岩石那桩事。”
 
 ===Original===
 Wendover scrutinised the pumps minutely and had to admit that the inspector’s statements were correct. Armadale watched him scornfully and then concluded his exposition.
@@ -1278,11 +1275,10 @@ Sir Clinton seemed undecided for a moment.
 “I mean we’ll have to eliminate other possibilities. Billingford is one. I hope to throw some light on that point tonight, inspector, about midnight. And that reminds me, you might get the light ready to throw﻿—a couple of good flash-lamps will be enough, I think. Bring them along here about 11:30 p.m. and ask for me. Then there’s the dame with the neat shoe. She’s a loose end in the tangle.﻿ ﻿…”
 
 ===Chinese===
+
 “您是指，爵士？”
 
-“我是说，咱们必须把其他的可能性一一排除。比林福德就是一个。这一点，我指望今晚能照出些光亮，探长，午夜前后。哦，这倒提醒我了，您不妨把照亮的家伙备好——我想，两盏好手电就尽够了。晚上 11:30 过后，带到这里来找我。再有，便是那位穿秀气小鞋的太太。她是这团乱麻里散着的一根线头。……
-
-
+“我是说，咱们必须把其他的可能性一一排除。比林福德就是一个。这一点，我指望今晚能照出些光亮，探长，午夜前后。哦，这倒提醒我了，您不妨把照亮的家伙备好——我想，两盏好手电就尽够了。晚上 11:30 左右，带到这里来找我。再有，便是那位穿秀气小鞋的太太。她是这团乱麻里散着的一根线头。……”
 
 ===Original===
 “I’ve been looking into that, sir.”

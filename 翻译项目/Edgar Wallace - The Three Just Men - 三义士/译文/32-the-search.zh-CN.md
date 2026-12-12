@@ -356,8 +356,6 @@ He hesitated a second. Again the pistol exploded and a bullet ricochetted from t
 
 他迟疑了一秒。枪又响了一声，一颗子弹从门上弹飞。莱昂开不得枪。欧伯佐恩蜷得那样低，除非打出绝活的巧枪，才能绕过姑娘打中他。就在这时，趁着博士甩脱那只攥住他手腕的手，他跃下台阶，遁入黑暗。又过一秒，大门砰然关死。他听见门闩一根根捅进槽里，又听见那根大铁闩落位时的一声铿然。不知怎的，他心头生出一种感觉，仿佛一座堡垒的大门，正对着他轰然关闭。
 
----
-
 ===Original===
 
 Dr. Oberzohn had returned unobserved, though the night was clear. Passing through the open water-gate he had tied up to the little quay and landed his unwilling passenger. Digby, according to instructions, had been making a careful circuit of the property, and at the moment was as far away from the barge as it was humanly possible to be. Unchallenged, the doctor had worked his way back to the house. The light in the hall warned him that somebody was there. How many? He could not guess.

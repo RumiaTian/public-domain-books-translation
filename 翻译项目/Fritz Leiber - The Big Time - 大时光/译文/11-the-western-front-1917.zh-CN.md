@@ -26,8 +26,6 @@
 > 他们离开战壕，爬向坡顶，
 > 而时间在他们腕上空白而忙碌地走着。（译注：西格夫里德·萨松《序曲：部队》。）
 
----
-
 ===Original===
 “Please don’t, Lili.”
 
@@ -50,7 +48,7 @@ She took a deep breath and stuck out her chin and said in a voice that was even 
 
 「我偏要，我亲爱的。」
 
-「小甜心，醒醒！打起战来了？」
+「小甜心，醒醒！打起颤来了？」
 
 我睁开一条眼缝，冲西迪撒了个谎还带着笑，把双手死死扣在一起，看布鲁斯和莉莉在控制躺椅附近进行一场高贵的争吵，心里巴望自己也有场伟大的恋爱，好晕开我的愁苦，给我当一剂过得去的变更之风代用品。
 
@@ -76,8 +74,6 @@ There was a rasp of laughter from the bar. The militarists were reacting. Erich 
 
 吧台那边响起一声锉刀似的笑。军国主义者们开始反攻。埃里希跨出来，一脸快活。「这下咱们还得听女人演讲了，」他喊道，「这场所到底算什么？悉尼·莱辛厄姆的『星期六晚邮』缝纫会吗？」
 
----
-
 ===Original===
 Beau and Sevensee, who’d stopped their pacing halfway between the bar and the control divan, turned toward Erich, and Sevensee looked a little burlier, a little more like half a horse, than satyrs in mythology book illustrations. He stamped—medium hard, I’d say—and said, “Ahh, go flya kite.” I’d found out he’d learned English from a Demon who’d been a longshoreman with syndicalist-anarchist sympathies. Erich shut up for a moment and stood there grinning, his hands on his hips.
 
@@ -101,8 +97,6 @@ Lili nodded to the satyr and cleared her throat, looking scared. But she didn’
 「我又成了年轻姑娘，十七岁，我猜哪个女人都想回到十七岁，可我脑袋里装的并不是十七岁——我是一个 1929 年在纽约死于布赖特氏病的女人，同时，因为一场大变更把我的生命线吹进了新的矿层，也是一个 1955 年在纳粹占领下的伦敦死于同一种病的女人，而且死得慢得多，因为你们可以想见，那儿的酒紧缺得多。我只好抱着两套记忆活，而变更世界并没有把它们涂掉——据我所知，对哪个魔鬼它都不涂——甚至也没像我希望的那样，把它们推到背景里去。
 
 「每逢哪位变更世界的爷们儿对我说：『嗨，美人儿，给个笑？』或者『这件裙子真阔气，小丫头』，我就一下回到贝尔维尤医院，低头看自己肿胀的身子和那变得像冰凌辐条一样的光；或者回到斯特普尼那间泡透了杜松子味的卧室，菲莉丝在我旁边咳嗽着把自己咳死；顶好也不过是恍惚一刻，变回格拉摩根的一个小姑娘，望着罗马古道，憧憬着铺在前头的锦绣人生。」
-
----
 
 ===Original===
 I looked at Erich, remembering he had a long nasty future back in the cosmos himself, and at any rate he wasn’t smiling, and I thought maybe he’s getting a little humility, knowing someone else has two of those futures, but I doubted it.
@@ -133,8 +127,6 @@ I looked at Erich, remembering he had a long nasty future back in the cosmos him
 「再过几分钟，他就要爬出战壕，那边的野灰军装、平头的机枪手已经贴上了瞄具，枪口正缓缓地摇。可她今天不会死。她要死在 1929 年和 1955 年。
 
 「而就在她快要疯掉的时候，吱呀一响，阴影里踮脚走出一个日本人，梳着女人的发式，一张顶白的脸，两道顶黑的眉。他穿玫瑰色长袍，黑腰带上左右别着两把武士刀，右手却握着一支古怪的银色手枪。他朝她微笑，仿佛两人既是兄妹又是恋人，他说：『*Voulez-vous vivre, mademoiselle?*（小姐，您愿意活吗？）』她怔住，他点点头，说：『小姐想活，是，不是？』」
-
----
 
 ===Original===
 Sid’s paw closed quietly around my shaking hands. It always gets me to hear about anyone’s Resurrection, and although mine was crazier, it also had the Krauts in it. I hoped she wouldn’t go through the rest of the formula and she didn’t.
@@ -172,7 +164,7 @@ And she went on, “And then the Change Winds died when the Snakes vaporized the
 ===Chinese===
 「莉莲·福斯特就是这样走进了变更世界，连同它钢版蚀刻的噩梦、它致命的节奏和更致命的倦怠。我比以往任何时候都更有生气，可那是尸体从无休止的电击里得到的那种生气，我召集不起半点目的或希望，而布鲁斯·马钱特似乎比任何时候都更遥远。
 
-「然后，不到六个钟头之前，一名黑军装的士兵跨门而入，我心想：『不可能，可真像照片上的他，』接着我好像听见有人叫出「布鲁斯」这个名字，随后他向全世界似的喊出他是布鲁斯·马钱特，于是我知道，复活之外还有复活，一场真正的复活。哦，布鲁斯——」
+「然后，不到六个钟头之前，一名黑军装的士兵跨门而入，我心想：『不可能，可真像照片上的他，』接着我好像听见有人叫出『布鲁斯』这个名字，随后他向全世界似的喊出他是布鲁斯·马钱特，于是我知道，复活之外还有复活，一场真正的复活。哦，布鲁斯——」
 
 她望着他，他正又哭又笑，而青春的美丽尽数涌回她的脸，我心想：「这一定是变更之风，可又不可能是。别哭丧着面对它，格蕾塔——有一种东西，行的神迹比变更更大。」
 

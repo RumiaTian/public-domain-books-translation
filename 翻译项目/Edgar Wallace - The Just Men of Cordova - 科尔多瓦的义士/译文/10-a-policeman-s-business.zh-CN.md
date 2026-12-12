@@ -9,11 +9,12 @@ There were moments when he lived like a lord﻿—again he had his own standard�
 A fortunate man was he, never short of a copper for a half-pint of ale, thought no more of spending a shilling on a race than would you or I, was even suspected of taking his breakfast in bed, a veritable hallmark of luxury and affluence by all standards.
 
 ===Chinese===
+
 那时候，萨默斯镇（Somers Town）住着个矮个子，名叫雅各布斯（Jakobs）。
 此人颇有些来历，虽说是个「有点案底」的不幸人物。不过他的案底，还够不上一次「长判」。「毯子」（黑话：三个月劳役）他挨过数不清多少回，长判却从来没轮到过他。
 他一脸干瘪的小个子，一双锐利的黑眼睛，举止麻利，穿得干净利落，给人的印象仿佛正在歇班享清闲；可要论正经活计，雅各布斯的班是永远歇不完的。
 雅各布斯先生（Mr. Jakobs）当布莱克上校（Colonel Black）的年金食客已有好些年。在那段岁月里，威利·雅各布斯（Willie Jakobs）过的是绅士日子。也就是说，他按自己心中更合理想的那一套过活，而不理会阔人阶层普遍认可的那一套。
-他也有过着得像勋爵一般的时候——他的标准向来自成一套——只是这种时期难得一见，因为威利天生节制。但他确确实实过着绅士生活，这一点萨默斯镇全镇公认，因为他爱几点睡就几点睡，清早跟着当时在外头欢唱的云雀一同起身，或者干脆赖在床上读他心爱的报纸。
+他也有过得像勋爵一般的时候——他的标准向来自成一套——只是这种时期难得一见，因为威利天生节制。但他确确实实过着绅士生活，这一点萨默斯镇全镇公认，因为他爱几点睡就几点睡，清早跟着当时在外头欢唱的云雀一同起身，或者干脆赖在床上读他心爱的报纸。
 他是个有福气的人，喝半品脱啤酒的铜子儿从不短少，在赛马上押一先令同你我一样不当回事，甚至有人疑心他连早饭都在床上吃——无论按什么标准，这都是奢侈与富足的真凭实据。
 
 ===Original===

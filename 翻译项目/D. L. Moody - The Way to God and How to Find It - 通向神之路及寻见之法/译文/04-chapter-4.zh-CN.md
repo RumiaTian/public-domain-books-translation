@@ -19,9 +19,10 @@ Another may say, "I cannot see." Christ says, "I am the Light of the world" (Joh
 Another may say, "I do not think a man can be saved all at once." A person holding that view was in the Enquiry-room one night; and I drew his attention to Romans 6:23. "The wages of sin is death; but the *gift* of God is eternal life through Jesus Christ our Lord." How long does it take to accept a gift? There must be a moment when you have it not, and another when you have it﻿—a moment when it is another’s, and the next when it is yours. It does not take six months to get eternal life. It may however in some cases be like the mustard seed, very small at the commencement. Some people are converted so gradually that, like the morning light, it is impossible to tell when the dawn began; while, with others, it is like the flashing of a meteor, and the truth bursts upon them suddenly.
 
 ===Chinese===
+
 另一个人也许会说：「我看不见。」基督说：「我是世界的光」（约翰福音 8:12）。祂来，不仅要赐下光，更要「睁开瞎子的眼」（以赛亚书 42:7）。
 
-又有人也许会说：「我不信人能顷刻之间就得救。」一天夜里，有位持这看法的人在询道室里；我便把他的注意力引到罗马书 6:23。「因为罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生。」接受一份礼物要用多久？必有一刻你还没有它，又有另一刻你已经有了——前一刻它还是别人的，下一刻它就是你的了。得着永生，用不着六个月。只是有些情形下，它或许像一粒芥菜种，起先极小。有些人的归正是那样渐进，如同晨光，无法说清破晓始于何时；又有些人，却如同流星一闪，真理忽然之间照亮了他们。
+又有人也许会说：「我不信人能顷刻之间就得救。」一天夜里，有位持这看法的人在询道室里；我便把他的注意力引到罗马书 6:23。「因为罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生。」接受一份礼物要用多久？必有一刻你还没有它，又有另一刻你已经有了——前一刻它还是别人的，下一刻它就是你的了。得着永生，用不着六个月。只是有些情形下，它或许像一粒芥菜种，起先极小。有些人的归主是那样渐进，如同晨光，无法说清破晓始于何时；又有些人，却如同流星一闪，真理忽然之间照亮了他们。
 
 ===Original===
 I would not go across the street to prove when I was converted; but what is important is for me to know that I really have been.
@@ -117,7 +118,8 @@ Let those who fear that they will not hold out turn to the 24th verse of the Epi
 Then look at Isaiah 41:10: "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of My righteousness."
 
 ===Chinese===
-那怕自己不能坚持到底的人，当翻到犹大书第 24 节：「那能保守你们不失脚，叫你们无瑕无疵、欢欢喜喜站在他荣耀之前的我们的救主独一的神」
+
+那怕自己不能坚持到底的人，当翻到犹大书第 24 节：「那能保守你们不失脚，叫你们无瑕无疵、欢欢喜喜站在他荣耀之前的我们的救主独一的神。」
 
 再看以赛亚书 41:10：「你不要害怕，因为我与你同在；不要惊惶，因为我是你的神。我必坚固你，我必帮助你，我必用我公义的右手扶持你。」
 

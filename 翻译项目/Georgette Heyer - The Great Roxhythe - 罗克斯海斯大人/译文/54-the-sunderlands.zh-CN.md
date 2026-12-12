@@ -27,9 +27,6 @@ James pulled at his lip.
 “陛下，他话里带出几分意思，说是留在伦敦于他更为相宜。”
 
 詹姆斯扯着自己的下唇。
-
----
-
 ===Original===
 
 “What means he?”
@@ -57,9 +54,6 @@ Sunderland looked at him significantly.
 “谁肯信这个？”詹姆斯沉下了脸。
 
 桑德兰意味深长地望着他。
-
----
-
 ===Original===
 
 “It may be, Sir, that he hath that which will prove it.”
@@ -87,9 +81,6 @@ There was a pause.
 一阵沉默。
 
 “这么说，我就该由着他密谋算计、与我作对了？”国王的声音里透出一丝委屈恼怒的调子。
-
----
-
 ===Original===
 
 Sunderland was deprecating.
@@ -113,9 +104,6 @@ Sunderland was deprecating.
 “陛下无疑早已想过，罗克斯海斯是位何等强有力的盟友。”
 
 “你竟敢旁敲侧击，暗示我该去笼络此人？”詹姆斯勃然大怒，喝道。
-
----
-
 ===Original===
 
 My lord was shocked.
@@ -143,9 +131,6 @@ My lord was shocked.
 “一个靠不住的人！”
 
 “陛下说得千真万确。话虽如此，陛下尽可用他一用。”
-
----
-
 ===Original===
 
 “I dislike him!”
@@ -161,9 +146,6 @@ The weeks passed slowly by. It was one day in March that Lady Sunderland met Rox
 “既然如此……”桑德兰摊开双手。“又何必劳神去理会世上还有这么一个人？”他暗暗觑着国王的脸色，满意地看出这粒种子大有生根之势。詹姆斯不再言语。
 
 光阴捱得缓慢。三月里的某一天，桑德兰夫人（Lady Sunderland）遇上了罗克斯海斯。
-
----
-
 ===Original===
 
 She went to Lady Duncannon’s soirée. Lady Duncannon welcomed Whigs and Tories alike, so Wharton met Halifax, and the Sunderlands, true Tories, rubbed shoulders with every Whig who came. To wit, Lady Sunderland, who sat in close conversation with Lord Macclesfield, lately concerned in the Monmouth plot.
@@ -191,9 +173,6 @@ Macclesfield nodded.
 “他哪儿都去。”
 
 “好大的胆子！”夫人从扇沿上方斜睨着麦克尔斯菲尔德。
-
----
-
 ===Original===
 
 “He is brave,” admitted my lord grudgingly. “Hostesses still welcome him.”
@@ -221,9 +200,6 @@ Trenchard came up to her.
 特伦查德走上前来。
 
 “我瞧见的可是夫人您，还是我这两只眼睛骗了我？”
-
----
-
 ===Original===
 
 “You see me. What do you in town?”
@@ -251,9 +227,6 @@ Lady Sunderland toyed with her fan.
 桑德兰夫人把玩着扇子。
 
 “什么结果？”
-
----
-
 ===Original===
 
 “How can I say, madam? It is for you to prompt me.”
@@ -281,9 +254,6 @@ She laid a finger on her lips.
 “兴许吧。我不过是我家老爷的传声筒。”
 
 “那么您家老爷便是小心过了头。他当真不肯拿定主意么？”
-
----
-
 ===Original===
 
 She looked down at her white hands.
@@ -311,9 +281,6 @@ She looked down at her white hands.
 “那位咱们不便提名道姓的，快来了。”
 
 “嗐，那咱们就等到那一天！”
-
----
-
 ===Original===
 
 “And after?”
@@ -341,9 +308,6 @@ He frowned.
 他眉头一皱。
 
 “瞧见了。一朝被蛇咬，十年怕井绳。”
-
----
-
 ===Original===
 
 “But the King is dead,” said my lady.
@@ -371,9 +335,6 @@ She leaned towards him.
 “我知道。可他干过那样的事，往后还有谁信得过他？”
 
 “我不是说过了么？——国王已经死了。”
-
----
-
 ===Original===
 
 He shrugged.
@@ -393,9 +354,6 @@ Later in the evening Roxhythe passed Lady Sunderland’s couch. She beckoned to 
 “过来陪我说话，”她相邀。“我这人顶爱饶恕人的，是不是？”
 
 “是么？”罗克斯海斯说着坐下。“饶恕了什么？”
-
----
-
 ===Original===
 
 “You did not answer my note.”
@@ -416,16 +374,13 @@ He regarded her languidly.
 
 “是么？”
 
-“您定要说我全忘了曾给您去信这回事！我本有意同您开诚相见。唉，只是那时节早已经过去啦！”
+“您定要说您全忘了我曾给您去信这回事！我本有意同您开诚相见。唉，只是那时节早已经过去啦！”
 
 他懒懒地端详着她。
 
 “诚实这门美德，原不配你们女人家，我亲爱的。”
 
 “正是！”她眼波一转。“正凭着咱们这点甜丝丝的做假，才招人爱呢。唉嗨！您可去过白厅了，大人？”
-
----
-
 ===Original===
 
 Up went his brows.
@@ -453,9 +408,6 @@ She bit her lip.
 “他倒是不由分说，硬往人眼前凑。一个直筒子。”
 
 “这个我也看出来了。可他谈吐有物。您该同他谈谈；他会叫您吃惊的。”
-
----
-
 ===Original===
 
 “Very little surprises me, madam.”
@@ -483,9 +435,6 @@ He looked at her gravely.
 “啊哈！可有些地方，我到底同别的女人不一样。”
 
 “不一样的地方多着呢。有头脑经纬大事的女人，实在寥寥无几。”
-
----
-
 ===Original===
 
 She cast down her eyes.
@@ -513,9 +462,6 @@ At that she raised her eyes, deep wells of innocence.
 “咱们坦诚一回吧！”
 
 “咱们不是方才说定，坦诚于夫人不相宜么？”
-
----
-
 ===Original===
 
 “But let us essay it. Do you dislike my poor Sunderland?”
@@ -543,9 +489,6 @@ She laughed.
 “嗬，这样算来，夫人劝在下结识的已有两位了。您家老爷，还有特伦查德。好一对奇怪的搭档。”
 
 她笑了。
-
----
-
 ===Original===
 
 “Are they not? But I do not think I bade you speak with both at once.”
@@ -573,9 +516,6 @@ She laughed.
 “依您看，他们两位说的会是一套话？”
 
 “夫人既劝我两位都见，想必说的也相差无几。”
-
----
-
 ===Original===
 
 “So you will eschew their company?”
@@ -603,9 +543,6 @@ She laughed.
 “您这话究竟是什么用意，我倒想捉摸捉摸？”她说。
 
 “我也是，”罗克斯海斯微微一笑，抽身走了。
-
----
-
 ===Original===
 
 My lady was thoughtful. She went home early to meet her lord.
@@ -633,9 +570,6 @@ She curled her lip at him.
 她冲他撇了撇嘴角。
 
 “你放一百二十个心，斯宾塞（Spencer），我还不至于一夜之间变得哭哭啼啼。今晚我可做成了事。”
-
----
-
 ===Original===
 
 He sat down.
@@ -663,9 +597,6 @@ He sat down.
 “可不，还候着一句回话呢。”
 
 “你怎么答的？”
-
----
-
 ===Original===
 
 “I told him that we should wait until we might clearly see the result. He asked for hope. I gave him that.” She smiled slowly. “Monmouth desires to treat with Roxhythe.”
@@ -693,9 +624,6 @@ Sunderland tapped his teeth with one fingernail.
 “另眼相看的还大有人在。罗克斯海斯那份冷静的精明，恰是蒙茅斯所缺。他一插手，整桩事情的成色都要变。”
 
 桑德兰用一个指甲笃笃敲着自己的牙齿。
-
----
-
 ===Original===
 
 “H’m. I do not think he will join Monmouth.”
@@ -723,9 +651,6 @@ My lady rose, drawing her wrapper about her.
 “我留给你一道绞脑汁的好题，”她说着笑了。“要不是我嫁了你，你也成不了今日这号人物。”
 
 “你的精明，我从不抵赖，”他回敬道。
-
----
-
 ===Original===
 
 When Mr. Trenchard waited on Lord Roxhythe he went straight to the point.
@@ -753,9 +678,6 @@ Roxhythe paused. He was in the act of pouring out a glass of wine.
 “我也不是。您把我们卖给了您那位主子。或许，这我也怪不着您。”
 
 “好宽宏的气度！”罗克斯海斯把酒杯递过去。
-
----
-
 ===Original===
 
 “Thank you. Well, now you have no master. Things have changed. Papist James was never to your taste.” He paused. Roxhythe was sipping his wine, and did not speak. “Things have changed. His Highness remembers that you aided him to escape when our plot was exploded. Have you still a fondness for him?”
@@ -783,9 +705,6 @@ Roxhythe paused. He was in the act of pouring out a glass of wine.
 “那么同他——合谋一回，或许于您大大有利，这个可想过？”
 
 “没想过，”罗克斯海斯答得干巴巴的。
-
----
-
 ===Original===
 
 “But then you do not consider the obvious, do you?”
@@ -813,9 +732,6 @@ Trenchard flushed.
 特伦查德涨红了脸。
 
 “殿下愿给您——一个领兵的位子，只要您肯入伙。”
-
----
-
 ===Original===
 
 “Delightfully vague,” commented my lord.
@@ -843,9 +759,6 @@ Trenchard flushed.
 “那他何必这样急吼吼地要我？”
 
 “他谁都要。”
-
----
-
 ===Original===
 
 “Oh? You take quite the wrong tone with me, you know. I do not like the offer.”
@@ -873,9 +786,6 @@ Trenchard flushed.
 “只怕那地方的水土养不惯我。”
 
 “难道英格兰的水土就这么称您的意？”
-
----
-
 ===Original===
 
 “I think it will.” Roxhythe played with his rings.
@@ -900,12 +810,9 @@ Trenchard curbed his impatience.
 
 “嫌它整个儿太含糊。公爵大人的前程究竟如何？”
 
-“这话也指望我说与你听？”
+“这话也指望我说与您听？”
 
 “那您想叫我两眼一抹黑地入伙？桑德兰尚且不肯，我又怎么会肯？”
-
----
-
 ===Original===
 
 The chance shot found its mark. Trenchard sprang up.
@@ -933,9 +840,6 @@ Again my lord smiled. If the weight within him were less he could enjoy this gam
 爵爷又是一笑。心口那副重压若轻上几分，这场博弈他原可玩得津津有味。他又发出一刺。
 
 “我或许可以提一位苏格兰人的名字，”他说。
-
----
-
 ===Original===
 
 “If you know that Argyle is with us, what more do you want?”
@@ -963,9 +867,6 @@ He had flung away that last chance; his master had not wished Monmouth to come t
 他把客人送出门去，回到藏书室。
 
 那最后一线机会，他已随手抛却；他的主子本就不愿看蒙茅斯登上王位。至于桑德兰——呸！寄人篱下的权势，他半点不稀罕；他的好时候已经完了。他如今不过在等，等可以去追随他的国王的那一天。
-
----
-
 ===Original===
 
 His glance fell on his gold comfit-box, given him by Charles. In diamonds was written on the lid:﻿—
@@ -993,9 +894,6 @@ He picked it up, a smile that was more terrible than tears upon his lips. Slowly
 “永远如此，陛下。臣与您同起同落。”
 
 “而你也永远有我的疼爱，大卫……”
-
----
-
 ===Original===
 
 There was a long, long silence. The proud head sank over my lord’s hands; the comfit-box was pressed to his lips.

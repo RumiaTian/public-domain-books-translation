@@ -16,7 +16,7 @@ They had had tea in the farm sitting room and Dallas had made a little moaning o
 Selina made a circle with thumb and forefinger. The General groaned with envy and despair. He was very comfortable, the General. He partook largely of tea and cakes. He flattered Selina with his eyes. She actually dimpled, flushed, laughed like a girl. But it was to Roelf she turned; it was on Roelf that her eyes dwelt and rested. It was with him she walked when she was silent and the others talked. It was as though he were her one son, and had come home. Her face was radiant, beautiful.
 
 ===Chinese===
-塞莉娜用拇指和食指圈了个圆。将军羡慕得绝望，呻吟了一声。将军在这儿舒坦极了。他大大地享用了茶和糕点。他用眼睛奉承塞莉娜。她竟然笑了酒窝，红了脸，像个小姑娘似的笑出声来。可她的脸转向的，是鲁尔夫；她的目光栖止流连的，也是鲁尔夫。别人谈笑而她默然的时候，与她并肩同走的，也是他。仿佛他就是她那唯一的儿子，如今回家了。她的脸庞焕发着光，美丽极了。
+塞莉娜用拇指和食指圈了个圆。将军羡慕得绝望，呻吟了一声。将军在这儿舒坦极了。他大大地享用了茶和糕点。他用眼睛奉承塞莉娜。她竟然笑出了酒窝，红了脸，像个小姑娘似的笑出声来。可她的脸转向的，是鲁尔夫；她的目光栖止流连的，也是鲁尔夫。别人谈笑而她默然的时候，与她并肩同走的，也是他。仿佛他就是她那唯一的儿子，如今回家了。她的脸庞焕发着光，美丽极了。
 
 ===Original===
 Seated next to Dirk, Dallas said, in a low voice: “There, that’s what I mean. That’s what I mean when I say I want to do portraits. Not portraits of ladies with a string of pearls and one lily hand half hidden in the folds of a satin skirt. I mean character portraits of men and women who are really distinguished looking﻿—distinguishedly American, for example﻿—like your mother.”

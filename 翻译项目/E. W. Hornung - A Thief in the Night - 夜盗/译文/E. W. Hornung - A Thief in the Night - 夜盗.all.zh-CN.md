@@ -15,7 +15,7 @@ Suffice it that I had been engaged to her before that mad March deed. True, her 
 And at the Café Royal I incontinently told him of the trouble I was in. It was the first he had ever heard of my affair, and I told him all, though not before our bottle had been succeeded by a pint of the same exemplary brand. Raffles heard me out with grave attention. His sympathy was the more grateful for the tactful brevity with which it was indicated rather than expressed. He only wished that I had told him of this complication in the beginning; as I had not, he agreed with me that the only course was a candid and complete renunciation. It was not as though my divinity had a penny of her own, or I could earn an honest one. I had explained to Raffles that she was an orphan, who spent most of her time with an aristocratic aunt in the country, and the remainder under the repressive roof of a pompous politician in Palace Gardens. The aunt had, I believed, still a sneaking softness for me, but her illustrious brother had set his face against me from the first.
 
 ===Chinese===
-「咱们得吃顿饭，庆祝庆祝这桩稀罕事，」他说，「一个百分，到了我这把年纪，最耗精神；还有你，邦尼（Bunny），瞧你那副模样，也同样亟需一瓶像样的好酒中属于你的那一半。就定皇家咖啡馆（Café Royal）如何？八点整？我先到，去张罗桌子和酒。」
+「咱们得吃顿饭，庆祝庆祝这桩稀罕事，」他说，「一个百分，到了我这把年纪，最耗精神；还有你，邦尼（Bunny），瞧你那副模样，也同样亟需一瓶像样的好酒分你一半。就定皇家咖啡馆（Café Royal）如何？八点整？我先到，去张罗桌子和酒。」
 就在皇家咖啡馆，我按捺不住，把自己的难处一股脑儿倒给了他。我的这段情事，他此前从未听闻，我原原本本讲了个干净——不过那已是在这一瓶之后，又添了一品脱同一牌子的上等好酒之后的事了。拉夫尔斯神情凝重，专注地听我讲完。他的体恤点到即止、不明言道破，正因这份得体，越发令人感激。他只是惋惜，我没在一开始便把这桩纠葛告诉他；既然事已至此，他同意我的看法：唯一的出路，便是坦诚而彻底的放弃。何况我的女神自己没有一个便士，我也挣不来一个干净的便士。我向拉夫尔斯交代过她的身世：她是个孤儿，大半时光在乡间一位贵族气派的姑母处度过，其余的日子，则消磨在宫殿花园（Palace Gardens）某位浮华政客的压抑屋檐之下。那位姑母，我相信，私心里对我尚存几分温情；可她那位显赫的兄弟，打从一开始就坚决看我不入眼。
 
 ===Original===
@@ -73,7 +73,7 @@ As it happened, I could, since I knew from his niece that it was one on which Mr
 “It was rather clever of you to notice the kind of locks on the inner doors,” he remarked as he put it in his pocket. “I suppose you don’t remember if it was a Yale on the front door as well?”
 
 ===Chinese===
-说来也巧，这一点我还真指点得了，因为他那位侄女告诉过我：在这个题目上，卡拉瑟斯先生当年是个偏执的痴人。他把窃贼的手艺钻研了个透，立志以自家的机关克敌制胜。我自家也记得，底层的窗户装着繁复的插销和窗板，各房间的门都开向方形内厅，门上一律加配了耶鲁锁（Yale locks），装在不大寻常的高度，屋里的人轻易察觉不到。每晚睡前逐一上锁、收齐钥匙，本是管家的差事。但书房保险柜的钥匙，据说由一家之主亲自严加掌管。那口保险柜本身又藏得如此巧妙，单凭我自己，是万万寻不出来的。我记得清清楚楚，指给我看的那一位（她一片天真）笑着向我担保，连她那些小小的首饰，每晚也要一本正经地锁进柜里。保险柜嵌在书架一端后面的墙里，专为保藏卡拉瑟斯太太那蛮豪的华彩而设；毫无疑问，这几位洛克马本家也会派上同样的用场；时移事往，我便毫不迟疑地把拉夫尔斯想要的信息和盘托出。我甚至在菜单卡背面，给他画了一张底层平面草图。
+说来也巧，这一点我还真指点得了，因为他那位侄女告诉过我：在这个题目上，卡拉瑟斯先生当年是个偏执的痴人。他把撬锁贼的手艺钻研了个透，立志以自家的机关克敌制胜。我自家也记得，底层的窗户装着繁复的插销和窗板，各房间的门都开向方形内厅，门上一律加配了耶鲁锁（Yale locks），装在不大寻常的高度，屋里的人轻易察觉不到。每晚睡前逐一上锁、收齐钥匙，本是管家的差事。但书房保险柜的钥匙，据说由一家之主亲自严加掌管。那口保险柜本身又藏得如此巧妙，单凭我自己，是万万寻不出来的。我记得清清楚楚，指给我看的那一位（她一片天真）笑着向我担保，连她那些小小的首饰，每晚也要一本正经地锁进柜里。保险柜嵌在书架一端后面的墙里，专为保藏卡拉瑟斯太太那蛮豪的华彩而设；毫无疑问，这几位洛克马本家也会派上同样的用场；时移事往，我便毫不迟疑地把拉夫尔斯想要的信息和盘托出。我甚至在菜单卡背面，给他画了一张底层平面草图。
 「内门上的锁是什么样式，你居然留意到了，真是机敏，」他把草图放进口袋时说道。「前门是不是也装了耶鲁锁，你还记得吗？」
 
 ===Original===
@@ -489,7 +489,7 @@ Raffles regarded me with that tantalizing smile of his which might mean nothing,
 
 “Should you?” said Raffles coldly, with as cold an eye looking into mine. “Then you had better prepare to repel princes when I’m gone.”
 ===Chinese===
-「老克劳肖才不会呢！」我说。「他是把好手，好到不会被抓第二回。要我说，他简直是职业撬贼行当里的亲王。」
+「老克劳肖才不会呢！」我说。「他是把好手，好到不会被抓第二回。要我说，他简直是职业撬锁贼行当里的亲王。」
 
 「是吗？」拉夫尔斯冷冷地说，一双同样冷淡的眼睛直望进我的眼底。「那么等我走了，你最好备好迎战各路亲王。」
 
@@ -659,7 +659,7 @@ I could have rent my garments in mortification and annoyance with myself and Raf
 ===Original===
 For my own part, I must confess that its weight concerned me less than the vast size of that infernal chest, as I drove with it past club and park at ten o’clock in the morning. Sit as far back as I might in the four-wheeler, I could conceal neither myself nor my connection with the huge iron-clamped case upon the roof: in my heated imagination its wood was glass through which all the world could see the guilty contents. Once an officious constable held up the traffic at our approach, and for a moment I put a bloodcurdling construction upon the simple ceremony. Low boys shouted after us﻿—or if it was not after us, I thought it was﻿—and that their cry was “Stop thief!” Enough said of one of the most unpleasant cab-drives I ever had in my life. *Horresco referens.*
 ===Chinese===
-至于我自己，得承认一路上叫我悬心的倒不是它的分量，而是那口天杀的箱子大得出奇的体量——早晨十点钟，我载着它驶过俱乐部和公园。任我在四轮马车里坐得多么靠后，也没法把我自己遮住，更没法把我同车顶上那口铁箍紧扣的大箱子的干系掩去分毫：在我发烧般的想象里，那箱子的木板成了玻璃，全世界都能看透里面装的赃物。有一回，一位好事的警察在我们驶近时拦下往来车辆，毕恭毕敬行了个礼，那一瞬间，我竟把这寻常的礼数往叫人血液凝固的方向解读。街上的顽童追着我们叫喊——就算喊的不是我们，我也当是——喊的又是「抓贼！」。我此生坐过的最不痛快的一段马车之旅，就此少叙为妙。*思之犹寒*（Horresco referens）。
+至于我自己，得承认一路上叫我悬心的倒不是它的分量，而是那口天杀的箱子大得出奇的体量——早晨十点钟，我载着它驶过俱乐部和公园。任我在四轮马车里坐得多么靠后，也没法把我自己遮住，更没法把我同车顶上那口铁箍紧扣的大箱子的干系掩去分毫：在我发烧般的想象里，那箱子的木板成了玻璃，全世界都能看透里面装的赃物。有一回，一位多事的警察在我们驶近时挥手拦下往来车辆，那一瞬间，我竟把这寻常的举动往叫人血液凝固的方向解读。街上的顽童追着我们叫喊——就算喊的不是我们，我也当是——喊的又是「抓贼！」。我此生坐过的最不痛快的一段马车之旅，就此少叙为妙。*思之犹寒*（Horresco referens）。
 
 ===Original===
 At the bank, however, thanks to the foresight and liberality of Raffles, all was smooth water. I paid my cabman handsomely, gave a florin to the stout fellow in livery whom he helped with the chest, and could have pressed gold upon the genial clerk who laughed like a gentleman at my jokes about the Liverpool winners and the latest betting on the Family Plate. I was only disconcerted when he informed me that the bank gave no receipts for deposits of this nature. I am now aware that few London banks do. But it is pleasing to believe that at the time I looked﻿—what I felt﻿—as though all I valued upon earth were in jeopardy.
@@ -825,7 +825,7 @@ I did not mind driving through the streets with the thing this time. My present 
 ===Original===
 At Mount Street it just went into the lift; that was a stroke of luck; and the lift-man and I between us carried it into my flat. It seemed a featherweight to me now. I felt a Samson in the exaltation of that hour. And I will not say what my first act was when I found myself alone with my white elephant in the middle of the room; enough that the siphon was still doing its work when the glass slipped through my fingers to the floor.
 ===Chinese===
-到了芒特街（Mount Street），它恰好塞得进电梯——算是一桩走运；电梯工和我两人合力，把它抬进了我的公寓。此刻它在我手里轻若鸿毛。在那时刻的高扬里，我自觉是一员参孙（Samson）。至于独自与我的「白象」同处一室、站在屋子正中时，我的头一件事是什么，我就不说了；只说一句：玻璃杯从我指间滑落、摔在地板上的时候，虹吸苏水瓶还在履行它的职责。
+到了芒特街（Mount Street），它恰好塞得进电梯——算是一桩走运；电梯工和我两人合力，把它抬进了我的公寓。此刻它在我手里轻若鸿毛。在那时刻的高扬里，我自觉是一员参孙（Samson）。至于独自与我的「白象」同处一室、站在屋子正中时，我的头一件事是什么，我就不说了；只说一句：玻璃杯从我指间滑落、摔在地板上的时候，虹吸苏打水瓶还在履行它的职责。
 
 ===Original===
 “Bunny!”
@@ -1098,7 +1098,7 @@ I felt it high time to wedge in a word about my own far less satisfactory affair
 It was ever such a quiet little street, turning out of one of those which climb right over the pleasant hill. One side was monopolized by the garden wall of an ugly but enviable mansion standing in its own ground; opposite were a solid file of smaller but taller houses; on neither side were there many windows alight, nor a solitary soul on the pavement or in the road. Raffles led the way to one of the small tall houses. It stood immediately behind a lamppost, and I could not but notice that a love-lock of Virginia creeper was trailing almost to the step, and that the bow-window on the ground floor was closely shuttered. Raffles admitted himself with his latchkey, and I squeezed past him into a very narrow hall. I did not hear him shut the door, but we were no longer in the lamplight, and he pushed softly past me in his turn.
 
 ===Chinese===
-那真是条僻静之极的小街，从一条翻越那座宜人山丘的大道上岔出来。一侧被一幢独占地皮、丑陋却令人艳羡的巨宅的花园墙占尽；对面是一列矮些却更高、结结实实的房子；两侧亮着灯的窗户寥寥无几，人行道上、街心路中，不见一个孤影。拉夫尔斯领头走向其中一幢瘦高的房子。房子正处在一根路灯柱背后，我不由得注意到，一绺垂发似的爬山虎几乎垂到了台阶，底层的凸窗百叶紧闭。拉夫尔斯用弹簧锁钥匙放自己进去，我侧身从他身边挤进一条极窄的门厅。我没听见他关门，但我们已不在灯光里，接着，他又轻轻从我身边挤了过去。
+那真是条僻静之极的小街，从一条翻越那座宜人山丘的大道上岔出来。一侧被一幢独占地皮、丑陋却令人艳羡的巨宅的花园墙占尽；对面是一列小巧却更高、结结实实的房子；两侧亮着灯的窗户寥寥无几，人行道上、街心路中，不见一个孤影。拉夫尔斯领头走向其中一幢瘦高的房子。房子正处在一根路灯柱背后，我不由得注意到，一绺垂发似的爬山虎几乎垂到了台阶，底层的凸窗百叶紧闭。拉夫尔斯用弹簧锁钥匙放自己进去，我侧身从他身边挤进一条极窄的门厅。我没听见他关门，但我们已不在灯光里，接着，他又轻轻从我身边挤了过去。
 
 ===Original===
 “I’ll get a light,” he muttered as he went; but to let him pass I had leaned against some electric switches, and while his back was turned I tried one of these without thinking. In an instant hall and staircase were flooded with light; in another Raffles was upon me in a fury, and, all was dark once more. He had not said a word, but I heard him breathing through his teeth.
@@ -1186,7 +1186,7 @@ Raffles laughed as he struck a match. I had followed him into what would have be
 Raffles shook his head in the dim light to which my sight was growing inured.
 
 ===Chinese===
-「就像你们当初进来那样，我猜？」
+「就像你当初进来那样，我猜？」
 
 拉夫尔斯在我已渐渐看惯的昏暗光线里摇了摇头。
 
@@ -1438,7 +1438,7 @@ I thought I had never seen a man better bound or better gagged. But the humanity
 It was Raffles at his worst, Raffles as I never knew him before or after﻿—a Raffles mad with pain and rage, and desperate as any other criminal in the land. Yet he had struck no brutal blow, he had uttered no disgraceful taunt, and probably not inflicted a tithe of the pain he had himself to bear. It is true that he was flagrantly in the wrong, his victim as laudably in the right. Nevertheless, granting the original sin of the situation, and given this unforeseen development, even I failed to see how Raffles could have combined greater humanity with any regard for our joint safety; and had his barbarities ended here, I for one should not have considered them an extraordinary aggravation of an otherwise minor offence. But in the broad daylight of the bathroom, which had a ground-glass window but no blind, I saw at once the serious nature of his wound and of its effect upon the man.
 
 ===Chinese===
-这是拉夫尔斯最不堪的样子，是我此前此后都未曾识得的拉夫尔斯——一个痛疯、怒疯了的拉夫尔斯，同这片国土上任何别的罪犯一样亡命。然而他没有下毒手，没有吐一句下流的嘲弄，他施加的痛楚，多半不及他自己须承受的十分之一。诚然，他错得昭彰，而他的受害者正对得可敬。尽管如此，即便认下这处境中原初的罪孽，即便算上这未曾预见的变局，连我也看不出，拉夫尔斯还能怎样把更大的仁慈，同保全你我共同的安危两全起来；倘若他的暴虐到此为止，单就我而论，还不至于把它看作一桩本属轻罪的案子里格外加重的情节。
+这是拉夫尔斯最不堪的样子，是我此前此后都未曾识得的拉夫尔斯——一个痛疯、怒疯了的拉夫尔斯，同这片国土上任何别的罪犯一样亡命。然而他没有下毒手，没有吐一句下流的嘲弄，他施加的痛楚，多半不及他自己须承受的十分之一。诚然，他错得昭彰，而他的受害者正对得可敬。尽管如此，即便认下这处境中原初的罪孽，即便算上这未曾预见的变局，连我也看不出，拉夫尔斯还能怎样把更大的仁慈，同保全你我共同的安危两全起来；倘若他的暴虐到此为止，单就我而论，还不至于把它看作一桩本属轻罪的案子里格外加重的情节。然而到了大天白日的浴室里——那里有扇毛玻璃窗，却没装百叶帘——我立时看清了他伤势的严重，以及这伤对他本人造成的影响。
 
 ===Original===
 “It will maim me for a month,” said he; “and if the V.C. comes out alive, the wound he gave may be identified with the wound I’ve got.”
@@ -1446,7 +1446,7 @@ It was Raffles at his worst, Raffles as I never knew him before or after﻿—a 
 The V.C.! There, indeed, was an aggravation to one illogical mind. But to cast a moment’s doubt upon the certainty of his coming out alive!
 
 ===Chinese===
-「这伤要叫我瘸上一个月，」他说，「倘若那位勋章得主活着出来，他这伤，兴许会同我这处对得上号。」
+「这伤要叫我瘸上一个月，」他说，「倘若那位勋章得主活着出来，他留下的这处伤，兴许会同我身上的伤对得上号。」
 
 维多利亚十字勋章！在一颗不讲逻辑的头脑里，这确是个更教人窝火的节外之枝。可居然有一瞬间，怀疑起他必定活着出来的成算！
 
@@ -2122,7 +2122,7 @@ We rallied round him in a seemly silence. I thought our scribe would put in his 
 “You may say it was a rum place to keep ’em,” continued Lord Thornaby. “But where would you gentlemen stable your white elephants? And these were elephants as white as snow; by Jove, I’ll job them for the future!”
 
 ===Chinese===
-「你们尽可以笑话，搁那地方也真怪，」索恩比勋爵接着说。「可诸位先生，你们会把自家的白象安置在哪儿呢？何况这是白得像雪的白象；老天在上，往后我可要好好摆布它们了！」
+「你们尽可以笑话，搁那地方也真怪，」索恩比勋爵接着说。「可诸位先生，你们会把自家的白象安置在哪儿呢？何况这是白得像雪的白象；老天在上，往后需要时我就去租！」
 
 ===Original===
 And he made merrier over his loss than any of us could have imagined the minute before; but the reason dawned on me a little later, when we all trooped downstairs, leaving the police in possession of the theatre of crime. Lord Thornaby linked arms with Raffles as he led the way. His step was lighter, his gayety no longer sardonic; his very looks had improved. And I divined the load that had been lifted from the hospitable heart of our host.
@@ -2520,7 +2520,7 @@ Nipper Nasmyth had been head of our school when Raffles was captain of cricket. 
 ===Original===
 It was, however, no ordinary occasion. The bicentenary loomed but a year ahead, and a movement was on foot to mark the epoch with an adequate statue of our pious founder. A special meeting was to be held at the schoolhouse, and Raffles had been specially invited by the new head master, a man of his own standing, who had been in the eleven with him up at Cambridge. Raffles had not been near the old place for years; but I had never gone down since the day I left; and I will not dwell on the emotions which the once familiar journey awakened in my unworthy bosom. Paddington was alive with Old Boys of all ages﻿—but very few of ours﻿—if not as lively as we used to make it when we all landed back for the holidays. More of us had moustaches and cigarettes and “loud” ties. That was all. Yet of the throng, though two or three looked twice and thrice at Raffles, neither he nor I knew a soul until we had to change at the junction near our journey’s end, when, as I say, it was I who recognized Nipper Nasmyth at sight.
 ===Chinese===
-然而，这一回却不是寻常日子。两百周年校庆在望，只隔一年，一场运动已在酝酿，要为我们那位虔诚的创校人立一座相称的雕像。校舍里将召开一次特别会议，拉夫尔斯受了新校长的专门邀请——新校长与他身份相当，当年在剑桥（Cambridge）还同他一个校队里打过球。拉夫尔斯多年不曾踏近这老地方；而我，自离校那天起就从没回去过；这一趟旧日熟悉的旅程，在我这不争气的胸中唤醒了怎样的情绪，我就不多流连了。帕丁顿（Paddington）活络着各年龄段的老校友——只是我们那拨的寥寥无几——虽不及当年大家放假一同杀回时闹得那样欢，也尽够热闹的了。我们这些人里，更多的是蓄了小胡子、抽上了香烟、系起了『招摇』领带的。如此而已。然而那一大群人里，虽说有两三位对拉夫尔斯多看了一两眼，他和我却一个熟人也认不出，直到在临近旅程终点的联轨站换车时——正如我所说，一眼认出尼珀·纳斯密斯的，又是我。
+然而，这一回却不是寻常日子。两百周年校庆在望，只隔一年，一场运动已在酝酿，要为我们那位虔诚的创校人立一座相称的雕像。校舍里将召开一次特别会议，拉夫尔斯受了新校长的专门邀请——新校长与他身份相当，当年在剑桥（Cambridge）还同他一个校队里打过球。拉夫尔斯多年不曾踏近这老地方；而我，自离校那天起就从没回去过；这一趟旧日熟悉的旅程，在我这不争气的胸中唤醒了怎样的情绪，我就不多流连了。帕丁顿（Paddington）活络着各年龄段的老校友——只是我们那拨的寥寥无几——虽不及当年大家放假一同杀回时闹得那样欢，也尽够热闹的了。我们这些人里，更多的是蓄了小胡子、抽上了香烟、系起了「招摇」领带的。如此而已。然而那一大群人里，虽说有两三位对拉夫尔斯多看了一两眼，他和我却一个熟人也认不出，直到在临近旅程终点的联轨站换车时——正如我所说，一眼认出尼珀·纳斯密斯的，又是我。
 
 ===Original===
 The man was own son of the boy we both remembered. He had grown a ragged beard and a moustache that hung about his face like a neglected creeper. He was stout and bent and older than his years. But he spurned the platform with a stamping stride which even I remembered in an instant, and which was enough for Raffles before he saw the man’s face.
@@ -2672,7 +2672,7 @@ And I dare say, in all the circumstances of the case, his really was a rather vu
 ===Original===
 I leaned forward not to lose a word. I knew my Raffles so well that I felt almost capable of reporting his speech before I heard it. Never was I more mistaken, even in him! So far from a gibe for a gibe and a taunt for a taunt, there never was softer answer than that which A. J. Raffles returned to Nipper Nasmyth before the staring eyes and startled ears of all assembled. He courteously but firmly refused to believe a word his old friend Nasmyth had said﻿—about himself. He had known Nasmyth for twenty years, and never had he met a dog who barked so loud and bit so little. The fact was that he had far too kind a heart to bite at all. Nasmyth might get up and protest as loud as he liked: the speaker declared he knew him better than Nasmyth knew himself. He had the necessary defects of his great qualities. He was only too good a sportsman. He had a perfect passion for the weaker side. That alone led Nasmyth into such excesses of language as we had all heard from his lips that night. As for Raffles, he concluded his far too genial remarks by predicting that, whatever Nasmyth might say or think of the new fund, he would subscribe to it as handsomely as any of us, like “the generous good chap” that we all knew him to be.
 ===Chinese===
-我前倾着身子，一个字也不肯漏。我太了解我的拉夫尔斯，几乎觉得不等开讲，就能替他拟出讲词。哪知连在他身上，我也从没错得这样厉害！哪里谈得上以讥还讥、以刺还刺，A. J. 拉夫尔斯当着全场圆睁的眼睛和竖起的耳朵，答复尼珀·纳斯密斯的，是再软和不过的答话。他客气而坚定地拒不相信他的老朋友纳斯密斯说过的一个字——关于他自己的那部分。他认识纳斯密斯二十年，从没见过一条狗叫得这般响、咬得这般少。实情是，他那副心肠太好，压根儿咬不下去口。纳斯密斯尽可以站起来，爱抗议多响抗议多响：演讲人宣称，他比纳斯密斯本人还了解纳斯密斯。他的伟大品质，带着必不可少的缺陷。他只是运动家风太足了。他对弱势的一方怀有一种十足的热忱。单凭这一条，纳斯密斯才说出了我们当晚人人听见的那些过头话。至于拉夫尔斯，他末了用好得过分的口吻预言：无论纳斯密斯对新基金说什么、想什么，他都会像我们中间随便哪一位一样大手笔认捐——因为他原就是我们都知道的那位『慷慨的好人』。
+我前倾着身子，一个字也不肯漏。我太了解我的拉夫尔斯，几乎觉得不等开讲，就能替他拟出讲词。哪知连在他身上，我也从没错得这样厉害！哪里谈得上以讥还讥、以刺还刺，A. J. 拉夫尔斯当着全场圆睁的眼睛和竖起的耳朵，答复尼珀·纳斯密斯的，是再软和不过的答话。他客气而坚定地拒不相信他的老朋友纳斯密斯说过的一个字——关于他自己的那部分。他认识纳斯密斯二十年，从没见过一条狗叫得这般响、咬得这般少。实情是，他那副心肠太好，压根儿咬不下去口。纳斯密斯尽可以站起来，爱抗议多响抗议多响：演讲人宣称，他比纳斯密斯本人还了解纳斯密斯。他的伟大品质，带着必不可少的缺陷。他只是运动家风太足了。他对弱势的一方怀有一种十足的热忱。单凭这一条，纳斯密斯才说出了我们当晚人人听见的那些过头话。至于拉夫尔斯，他末了用好得过分的口吻预言：无论纳斯密斯对新基金说什么、想什么，他都会像我们中间随便哪一位一样大手笔认捐——因为他原就是我们都知道的那位「慷慨的好人」。
 
 ===Original===
 Even so did Raffles disappoint the Old Boys in the evening as he had disappointed the school by day. We had looked to him for a noble raillery, a lofty and loyal disdain, and he had fobbed us off with friendly personalities not even in impeccable taste. Nevertheless, this light treatment of a grave offence went far to restore the natural amenities of the occasion. It was impossible even for Nasmyth to reply to it as he might to a more earnest onslaught. He could but smile sardonically, and audibly undertake to prove Raffles a false prophet; and though subsequent speakers were less merciful the note was struck, and there was no more bad blood in the debate. There was plenty, however, in the veins of Nasmyth, as I was to discover for myself before the night was out.
@@ -2682,7 +2682,7 @@ Even so did Raffles disappoint the Old Boys in the evening as he had disappointe
 ===Original===
 You might think that in the circumstances he would not have attended the head master’s ball with which the evening ended; but that would be sadly to misjudge so perverse a creature as the notorious Nipper. He was probably one of those who protest that there is “nothing personal” in their most personal attacks. Not that Nasmyth took this tone about Raffles when he and I found ourselves cheek by jowl against the ballroom wall; he could forgive his franker critics, but not the friendly enemy who had treated him so much more gently than he deserved.
 ===Chinese===
-处此情形，你或许以为他总不会出席校长为这一夜收尾的舞会了；可若这么想，就大大看错了『尼珀』这么个出了名的拧种。他多半是那种人：口口声声自己最人身的人身攻击里『绝无个人意气』。倒不是说他同我肩挨着肩靠在舞厅墙边时，对拉夫尔斯用的就是这副腔调；他能原谅批评得直白的论敌，却原谅不了这个把他款待得远比他应得的更温存的友好之敌。
+处此情形，你或许以为他总不会出席校长为这一夜收尾的舞会了；可若这么想，就大大看错了「尼珀」这么个出了名的拧种。他多半是那种人：口口声声自己最人身的人身攻击里「绝无个人意气」。倒不是说他同我肩挨着肩靠在舞厅墙边时，对拉夫尔斯用的就是这副腔调；他能原谅批评得直白的论敌，却原谅不了这个把他款待得远比他应得的更温存的友好之敌。
 
 ===Original===
 “I seem to have seen you with this great man Raffles,” began Nasmyth, as he overhauled me with his fighting eye. “Do you know him well?”
@@ -3083,7 +3083,7 @@ But Raffles himself had abandoned the flight on hearing my downfall, and I was o
 ===Original===
 “As it is, however, we will all let the other fellow do so,” said old Nab in a genial growl. “And you two had better turn into my house and have something to keep the morning cold out.”
 ===Chinese===
-「不过事到如今，那位的『追』，就让他自己去追个够吧。」老纳布宽厚地低吼道。「你们俩最好到我屋里去转一转，喝点什么，把清晨的寒气挡在外面。」
+「不过事到如今，咱们大家就放那位自生自灭、由他去吧。」老纳布宽厚地低吼道。「你们俩最好到我屋里去转一转，喝点什么，把清晨的寒气挡在外面。」
 
 ===Original===
 You may imagine with what alacrity we complied; and yet I am bound to confess that I had never liked Nab at school. I still remember my term in his form. He had a caustic tongue and fine assortment of damaging epithets, most of which were levelled at my devoted skull during those three months. I now discovered that he also kept a particularly mellow Scotch whiskey, an excellent cigar, and a fund of anecdote of which a mordant wit was the worthy bursar. Enough to add that he kept us laughing in his study until the chapel bells rang him out.
@@ -3093,7 +3093,7 @@ You may imagine with what alacrity we complied; and yet I am bound to confess th
 ===Original===
 As for Raffles, he appeared to me to feel far more compunction for the fable which he had been compelled to foist upon one of the old masters than for the immeasurably graver offence against society and another Old Boy. This, indeed, did not worry him at all; and the story was received next day with absolute credulity on all sides. Nasmyth himself was the first to thank us both for our spirited effort on his behalf; and the incident had the ironic effect of establishing an immediate entente cordiale between Raffles and his very latest victim. I must confess, however, that for my own part I was thoroughly uneasy during the Old Boys’ second innings, when Raffles made a selfish score, instead of standing by me to tell his own story in his own way. There was never any knowing with what new detail he was about to embellish it: and I have still to receive full credit for the tact that it required to follow his erratic lead convincingly. Seldom have I been more thankful than when our train started next morning, and the poor, unsuspecting Nasmyth himself waved us a last farewell from the platform.
 ===Chinese===
-至于拉夫尔斯，据我看来，他被迫哄给一位老师听的那套瞎话，远比那桩对社会、对另一位老校友犯下的、重得不可计量的罪过，更叫他过意不去。后者，说实在的，竟丝毫没搅扰过他；到了第二天，那故事四面八方都信得实实的。纳斯密斯本人头一个感谢我们二人代他出力的那番豪举；这件事还落下一个讽刺的结果：拉夫尔斯同他这位最新的受害者之间，随即结成了亲善协约。只是我必须招认，老校友赛第二局轮到拉夫尔斯打出他那份自私的比分、而不肯站在我身边照他自己的路数亲口讲述这故事时，我心里着实七上八下。谁也说得准他下一刻又要往这故事里装点什么新的枝节；而要我令人信服地跟上他那天马行空的引路，这中间需要的急智，我到今天还没领足功劳。第二天早晨火车开动、可怜的、毫无察觉的纳斯密斯本人在站台上向我们挥手送别时，我很少那样庆幸过。
+至于拉夫尔斯，据我看来，他被迫哄给一位老师听的那套瞎话，远比那桩对社会、对另一位老校友犯下的、重得不可计量的罪过，更叫他过意不去。后者，说实在的，竟丝毫没搅扰过他；到了第二天，那故事四面八方都信得实实的。纳斯密斯本人头一个感谢我们二人代他出力的那番豪举；这件事还落下一个讽刺的结果：拉夫尔斯同他这位最新的受害者之间，随即结成了亲善协约。只是我必须招认，老校友赛第二局轮到拉夫尔斯打出他那份自私的比分、而不肯站在我身边照他自己的路数亲口讲述这故事时，我心里着实七上八下。谁也说不准他下一刻又要往这故事里装点什么新的枝节；而要我令人信服地跟上他那天马行空的引路，这中间需要的急智，我到今天还没领足功劳。第二天早晨火车开动、可怜的、毫无察觉的纳斯密斯本人在站台上向我们挥手送别时，我很少那样庆幸过。
 
 ===Original===
 “Lucky we weren’t staying at Nab’s,” said Raffles, as he lit a Sullivan and opened his *Daily Mail* at its report of the robbery. “There was one thing Nab would have spotted like the downy old bird he always was and will be.”
@@ -3112,7 +3112,7 @@ As for Raffles, he appeared to me to feel far more compunction for the fable whi
 ===Original===
 It was but a little over a hundred sovereigns that Raffles had taken, and, of course, he had resolutely eschewed any and every form of paper money. He posted his own first contribution of twenty-five pounds to the Founder’s Fund immediately on our return to town, before rushing off to more first-class cricket, and I gathered that the rest would follow piecemeal as he deemed it safe. By an odd coincidence, however, a mysterious but magnificent donation of a hundred guineas was almost simultaneously received in notes by the treasurer of the Founder’s Fund, from one who simply signed himself “Old Boy.” The treasurer happened to be our late host, the new man at our old house, and he wrote to congratulate Raffles on what he was pleased to consider a direct result of the latter’s speech. I did not see the letter that Raffles wrote in reply, but in due course I heard the name of the mysterious contributor. He was said to be no other than Nipper Nasmyth himself. I asked Raffles if it was true. He replied that he would ask old Nipper point-blank if he came up as usual to the Varsity match, and if they had the luck to meet. And not only did this happen, but I had the greater luck to be walking round the ground with Raffles when we encountered our shabby friend in front of the pavilion.
 ===Chinese===
-拉夫尔斯拿走的，不过一百零几枚金镑；而且自然而然，纸币的这样那样，他一概坚决不沾。一回到城里，他立即把自己头一笔二十五镑的认捐汇给了创校基金，随后便赶去打更多的甲级板球；我私下忖度，余下的款项，会随他觉得稳妥，零敲碎打地跟上去。然而说来也怪，几乎同一时间，创校基金的司库收到一笔一百几尼的神秘而豪阔的捐款，以钞票付讫，署名单单一个「老校友」。这位司库，恰好便是我们新近的那位主人、我们老宅里的新当家；他写信向拉夫尔斯道贺，庆他欣然视作后者那篇演说的直接成果。拉夫尔斯的回信我没有见着，不过时候一到，那位神秘捐客的名姓，还是传到了我耳朵里。据说不是别人，正是尼珀·纳斯密斯本人。我问拉夫尔斯这是不是真的。他答道，老尼珀若照例上来打大学对抗赛（Varsity match），他们又有幸相逢，他便直截了当去问他。这话不但应了验，我还走了更大的运：正同拉夫尔斯绕场漫步，就在球员亭前，迎面撞上了我们这位寒酸的朋友。
+拉夫尔斯拿走的，不过一百零几枚金镑；而且自然而然，纸币的这样那样，他一概坚决不沾。一回到城里，他立即把自己头一笔二十五镑的认捐汇给了创校基金，随后便赶去打更多的甲级板球；我私下忖度，余下的款项，会随他觉得稳妥，零敲碎打地跟上去。然而说来也怪，几乎同一时间，创校基金的司库收到一笔一百几尼的神秘而豪阔的捐款，以钞票付讫，署名单单一个「老校友」。这位司库，恰好便是我们新近的那位主人、我们老宅里的新当家；他写信向拉夫尔斯道贺，庆他欣然视作后者那篇演说的直接成果。拉夫尔斯的回信我没有见着，不过时候一到，那位神秘捐客的名姓，还是传到了我耳朵里。据说不是别人，正是尼珀·纳斯密斯本人。我问拉夫尔斯这是不是真的。他答道，老尼珀若照例上城来看大学对抗赛（Varsity match），他们又有幸相逢，他便直截了当去问他。这话不但应了验，我还走了更大的运：正同拉夫尔斯绕场漫步，就在球员亭前，迎面撞上了我们这位寒酸的朋友。
 
 ===Original===
 “My dear fellow,” cried Raffles, “I hear it was you who gave that hundred guineas by stealth to the very movement you denounced. Don’t deny it, and don’t blush to find it fame. Listen to me. There was a great lot in what you said; but it’s the kind of thing we ought all to back, whether we strictly approve of it in our hearts or not.”
@@ -3158,7 +3158,7 @@ But Nasmyth detained us a second more. His hesitation was at an end. There was a
 ===Chinese===
 可纳斯密斯又把我们多留了一秒。他的踌躇到头了。他脸上忽然亮起一道新的光。
 
-「我是这么个人？」他喊道。「那我就凑成*两*百，去他的赔率！」
+「我是这么个人？」他喊道。「那我就凑成*两*百，管他呢！」
 
 ===Original===
 Raffles was a thoughtful man as we went to our seats. He saw nobody, would acknowledge no remark. Neither did he attend to the cricket for the first half-hour after lunch; instead, he eventually invited me to come for a stroll on the practice ground, where, however, we found two chairs aloof from the fascinating throng.
@@ -3335,7 +3335,7 @@ I have seen old men look half their age, and young men look double theirs; but n
 “I shouldn’t have come down﻿—made me worse,” he began whispering in spurts. “Worse still going up again. You must give me an arm. You will come up? That’s right! Not as bad as I look, you know. Got some good whiskey, too. Presents are all right; but if they aren’t you’ll hear of it indoors sooner than out. Now I’m ready﻿—thanks! Mustn’t make more noise than we can help﻿—wake my mother.”
 
 ===Chinese===
-「我本不该下来的——下这一趟更糟，」他一阵一阵地悄声说。「回头再上去，更是雪上加霜。你得扶我一把。你肯上来的，对吧？这就对了！我没有看上去那么不济，你放心。家里还有上好的威士忌。礼物都好好的；万一不好好的，你在屋里头也比我在这外头早听见动静。好了，我这就齐了——多谢！能不弄响就不弄响——别吵醒我母亲。」
+「我本不该下来的——下这一趟更糟，」他一阵一阵地悄声说。「回头再上去，更是雪上加霜。你得扶我一把。你肯上来的，对吧？这就对了！我没有看上去那么不济，你放心。家里还有上好的威士忌。礼物都好好的；万一出了岔子，你在屋里头也比在外头早听见动静。好了，我这就齐了——多谢！能不弄响就不弄响——别吵醒我母亲。」
 
 ===Original===
 It must have taken us minutes to climb that single flight of stairs. There was just room for me to keep his arm in mine; with the other he hauled on the banisters; and so we mounted, step by step, a panting pause on each, and a pitched battle for breath on the half-landing. In the end we gained a cozy library, with an open door leading to a bedroom beyond. But the effort had deprived my poor companion of all power of speech; his laboring lungs shrieked like the wind; he could just point to the door by which we had entered, and which I shut in obedience to his gestures, and then to the decanter and its accessories on the table where he had left them overnight. I gave him nearly half a glassful, and his paroxysm subsided a little as he sat hunched up in a chair.
@@ -3451,7 +3451,7 @@ I rushed into his room, and returned with a little tin of tiny cylinders done up
 “It takes the blood from the heart,” he murmured, “and clears the whole show for the moment. If it only lasted! But you can’t take two without a doctor; one’s quite enough to make you smell the brimstone﻿ ﻿… I say, what’s up? You’re listening to something! If it’s the policeman we’ll have a word with him.”
 
 ===Chinese===
-我冲进他的卧室，取回来一小铁罐细管，一支支像袖珍爆竹似的，用零头卡其布裹着；这耗尽了的青年折断一支，包进手帕，随即把整张脸埋了进去。一股奇异的气味钻上我的鼻端，我目不转睛地盯着他；那景象，好比平息怒涛的圣油显灵。他的双肩卸下了久拖的苦役；那嘶响的喘鸣渐次消歇，化作急促却自然的呼吸；这场残酷较量戛然而止，一片异样的寂静罩上全场。与此同时，那张埋着不露的脸直红到耳根，待它终于抬起来对着我的脸，那红得安详的容色，竟像一桩视错觉般的不相称。
+我冲进他的卧室，取回来一小铁罐细管，一支支像袖珍爆竹似的，用零头细棉布裹着；这耗尽了的青年折断一支，包进手帕，随即把整张脸埋了进去。一股奇异的气味钻上我的鼻端，我目不转睛地盯着他；那景象，好比平息怒涛的圣油显灵。他的双肩卸下了久拖的苦役；那嘶响的喘鸣渐次消歇，化作急促却自然的呼吸；这场残酷较量戛然而止，一片异样的寂静罩上全场。与此同时，那张埋着不露的脸直红到耳根，待它终于抬起来对着我的脸，那红得安详的容色，竟像一桩视错觉般的不相称。
 
 「它把血从心上引开，」他喃喃道，「一时间满眼都清亮了。只可惜药力不长久！可没有医生跟着，第二支是用不得的；一支就尽够教你闻见硫磺味了……我说，怎么啦？你在听什么动响！要真是那警察，咱们倒得同他说句话。」
 
@@ -3595,7 +3595,7 @@ Raffles had picked himself up between his mutterings, and I had followed him to 
 Knowing *my* Raffles as I did, I was not surprised when he dived under one end of this bridge, and came up with his Inverness cape and opera hat, which he had hidden there on his way to the house. The thick socks were peeled from his patent-leathers, the ragged trousers stripped from an evening pair, bloodstains and Newgate fringe removed at the water’s edge, and the whole sepulchre whited in less time than the thing takes to tell. Nor was that enough for Raffles, but he must alter me as well, by wearing my overcoat under his cape, and putting his Zingari scarf about my neck.
 
 ===Chinese===
-我深知我的拉夫尔斯，所以见他一头钻进这桥一头的桥洞，再冒出来时手里多了他的因弗内斯斗篷（Inverness cape）和歌剧礼帽，我丝毫不奇——那是他上宅子去的路上预先藏下的。厚袜从漆皮鞋上剥下，破烂长裤剥去，露出底下一条晚装裤，血渍和那副纽盖特式刘海（Newgate fringe），都在水边洗净抹去，整座坟墓的粉刷功夫，比讲述一遍还快便告完成。而这还不够，拉夫尔斯偏要把我一并改装：把我那件大衣穿在他斗篷底下，再把他的辛加里围巾（Zingari）围上我的脖子。
+我深知我的拉夫尔斯，所以见他一头钻进这桥一头的桥洞，再冒出来时手里多了他的因弗内斯斗篷（Inverness cape）和歌剧礼帽，我丝毫不奇——那是他上宅子去的路上预先藏下的。厚袜从漆皮鞋上剥下，破烂长裤剥去，露出底下一条晚装裤，血渍和那副纽盖特式颌下胡（Newgate fringe），都在水边洗净抹去，整座坟墓的粉刷功夫，比讲述一遍还快便告完成。而这还不够，拉夫尔斯偏要把我一并改装：把我那件大衣穿在他斗篷底下，再把他的辛加里围巾（Zingari）围上我的脖子。
 
 ===Original===
 “And now,” said he, “you may be glad to hear there’s a 3:12 from Surbiton, which we could catch on all fours. If you like we’ll go separately, but I don’t think there’s the slightest danger now, and I begin to wonder what’s happening to old blowpipes.”
@@ -3611,7 +3611,7 @@ But at the time I had other thoughts, and they lay too deep for idle words, for 
 ===Chinese===
 我确实也好奇，且挂心得不轻，直到后来在报纸上读到他的历险（连同我们的一桩）。看来他好一场英雄气概的冲刺，冲上了大路，却就在那里为孟浪付出了代价——突然之间，一寸也挪不动了。他足足花了二十分钟才爬回那几扇上锁的门前，又花十分钟才把屋里的人唤起。他对我的相貌的一番描述，据报上所载，是那半个钟头他的苦楚留给我的唯一慰藉。
 
-可在当时，我另有一番心事，藏得太深，不是闲话打得到的，因为那一时，于我也是苦时。我不但在自己寻来的差事上砸了锅；还几乎搭上了搭挡的性命，算作添头。我对朋友、对仇家，先后都存着好心，到头来对两边都办下了最糟的事。这不能全怪我，可我的软弱在这笔账里占了几成，我心里有数。我还得同那个一手造成这局面的人并肩走——他连夜赶了两百英里路，就为给我的软弱讨来这最后一纸凭证，当面交到我手上，教我们的交情从那一刻起再也难以忍受。我必须同他一路走到瑟比顿，却不必同他说话；穿过泰晤士迪顿（Thames Ditton）一路，他的连番打趣我概不理会；及至到了河畔、望得见车站了，他伸过胳膊来挽我，我仍不肯撕开我的自尊贴在我唇上的封条。
+可在当时，我另有一番心事，藏得太深，不是闲话打得到的，因为那一时，于我也是苦时。我不但在自己寻来的差事上砸了锅；还几乎搭上了搭档的性命，算作添头。我对朋友、对仇家，先后都存着好心，到头来对两边都办下了最糟的事。这不能全怪我，可我的软弱在这笔账里占了几成，我心里有数。我还得同那个一手造成这局面的人并肩走——他连夜赶了两百英里路，就为给我的软弱讨来这最后一纸凭证，当面交到我手上，教我们的交情从那一刻起再也难以忍受。我必须同他一路走到瑟比顿，却不必同他说话；穿过泰晤士迪顿（Thames Ditton）一路，他的连番打趣我概不理会；及至到了河畔、望得见车站了，他伸过胳膊来挽我，我仍不肯撕开我的自尊贴在我唇上的封条。
 
 ===Original===
 “Come, Bunny,” he said at last, “I have been the one to suffer most, when all’s said and done, and I’ll be the first to say that I deserved it. You’ve broken my head; my hair’s all glued up in my gore; and what yarn I’m to put up at Manchester, or how I shall take the field at all, I really don’t know. Yet I don’t blame you, Bunny, and I do blame myself. Isn’t it rather hard luck if I am to go unforgiven into the bargain? I admit that I made a mistake; but, my dear fellow, I made it entirely for your sake.”
@@ -3713,7 +3713,7 @@ Raffles was smiling under the double lamps of the first-class compartment that w
 Nor were these the only pretty things that Raffles set out in twinkling array upon the opposite cushions. But I do not pretend that this was one of our heavy hauls, or deny that its chief interest still resides in the score of the Second Test Match of that Australian tour.
 
 ===Chinese===
-「亲爱的邦尼，」拉夫尔斯答道，「你该记得，那桩小小的犯法计划，我孕育了有多久；不得不把它转手交给你，于我是怎样一记闷棍；我又赶了多远的路，就为看着你把它——也把你这个人——办得周全。我看见了什么，又明白到什么田地，如今你都知道了。我再说一遍：换了我坐在你的位子上，我也会一步不差地这么做。可我并不在你的位子上，邦尼。我的双手，不像你那样叫人捆着。可惜的是，大半的珠宝都随那对幸福人儿度蜜月去了；可这几对翡翠袖扣完好无损；这位新娘又是什么缘故，把这支钻石发梳落在了后头。这儿还有那支老银簪，我惦记了好些年——世上最惹人爱的裁纸刀，非它们莫属——这只金烟盒嘛，正好装你的小号沙利文。」
+「亲爱的邦尼，」拉夫尔斯答道，「你该记得，那桩小小的犯法计划，我孕育了有多久；不得不把它转手交给你，于我是怎样一记闷棍；我又赶了多远的路，就为看着你把它——也把你这个人——办得周全。我看见了什么，又明白到什么田地，如今你都知道了。我再说一遍：换了我坐在你的位子上，我也会一步不差地这么做。可我并不在你的位子上，邦尼。我的双手，不像你那样叫人捆着。可惜的是，大半的珠宝都随那对幸福人儿度蜜月去了；可这几对翡翠袖扣完好无损；这位新娘又是什么缘故，把这支钻石发梳落在了后头。这儿还有那支老银签，我惦记了好些年——世上最惹人爱的裁纸刀，非它们莫属——这只金烟盒嘛，正好装你的小号沙利文。」
 
 拉夫尔斯在对面坐垫上亮晶晶摆开一列的漂亮东西，也不止这几件。可我不冒充这一票是我们什么大宗的进项，也不否认：这桩买卖最要紧的兴味，至今仍寄在那次澳大利亚巡回赛（Australian tour）第二场对抗赛的比分里。
 
@@ -3951,7 +3951,7 @@ After this it required less courage to join the others in the inner room; and fo
 “I should judge,” observed the secretary, “that it’s for Mr. Maguire to say, or not to say, just as he darn pleases.”
 
 ===Chinese===
-「依我看，」秘书说，「该说、还是不该说，那是马圭尔先生的事，全看他老人家高兴。
+「依我看，」秘书说，「该说、还是不该说，那是马圭尔先生的事，全看他老人家高兴。」
 
 ===Original===
 But the celebrated Barney stood upon a Persian hearthrug, beaming upon us all in a triumph too delicious for immediate translation into words. The room was furnished as a study, and most artistically furnished, if you consider outlandish shapes in fumed oak artistic. There was nothing of the traditional prizefighter about Barney Maguire, except his vocabulary and his lower jaw. I had seen over his house already, and it was fitted and decorated throughout by a high-art firm which exhibits just such a room as that which was the scene of our *tragedietta*. The person in the sequins lay glistening like a landed salmon in a quaint chair of enormous nails and tapestry compact. The secretary leaned against an escritoire with huge hinges of beaten metal. The pugilist’s own background presented an elaborate scheme of oak and tiles, with inglenooks green from the joiner, and a china cupboard with leaded panes behind his bullet head. And his bloodshot eyes rolled with rich delight from the decanter and glasses on the octagonal table to another decanter in the quaintest and craftiest of revolving spirit tables.
@@ -3963,7 +3963,7 @@ But the celebrated Barney stood upon a Persian hearthrug, beaming upon us all in
 “Isn’t it bully?” asked the prizefighter, smiling on us each in turn, with his black and bloodshot eyes and his bloated lip. “To think that I’ve only to invent a trap to catch a crook, for a blamed crook to walk right into! You, Mr. Man,” and he nodded his great head at me, “you’ll recollect me telling you that I’d gotten one when you come in that night with the other sport? Say, pity he’s not with you now; he was a good boy, and I liked him a lot; but he wanted to know too much, and I guess he’d got to want. But I’m liable to tell you now, or else bu’st. See that decanter on the table?”
 
 ===Chinese===
-「妙不妙？」拳王问，用他那双乌黑充血的眼睛和那片肿嘴唇，挨个儿朝我们微笑。「想想看，我不过发明了一副逮毛贼的陷阱，就真有个该死的毛贼一头撞了进来！你，这位先生，」他朝我点动他那颗大脑袋，「你还记得吧，那天晚上你跟另一位好汉一块儿进来的时候，我告诉过你我有一副？可惜呀，他这会儿没跟你同来；他是个好小子，我很喜欢他；可他想知道的太多了，我猜他这一回是心想事成了。不过这会儿我憋不住要告诉你了，再憋就要憋炸。瞧见桌上那只酒瓶了吗？」
+「妙不妙？」拳王问，用他那双乌黑充血的眼睛和那片肿嘴唇，挨个儿朝我们微笑。「想想看，我不过发明了一副逮毛贼的陷阱，就真有个该死的毛贼一头撞了进来！你，这位先生，」他朝我点动他那颗大脑袋，「你还记得吧，那天晚上你跟另一位好汉一块儿进来的时候，我告诉过你我有一副？可惜呀，他这会儿没跟你同来；他是个好小子，我很喜欢他；可他想知道的太多了，我看他只好干馋着了。不过这会儿我憋不住要告诉你了，再憋就要憋炸。瞧见桌上那只酒瓶了吗？」
 
 ===Original===
 “I was just looking at it,” said the person in sequins. “You don’t know what a turn I’ve had, or you’d offer me a little something.”
@@ -4401,7 +4401,7 @@ I took out my watch and showed it to Raffles without a word. It was three o’cl
 “Not yet, Bunny, but I shall. It may not be wanted for a day or so, and after all it isn’t for you to give the explanation. It would be highly suspicious if you did.”
 
 ===Chinese===
-「你想出理由了吗——他们当你正是那样一个窃贼，凭什么要打电话给他们知道的你这样一个人？」
+「你想出理由了吗——他们当你正是那样一个窃贼，凭什么要打电话给他们知道的我这样一个人？」
 
 「还没有，邦尼，但我会想出来的。兴许一两天内还用不上；再说，这番解释毕竟不该由你来给。你一给，就疑云重重了。」
 
@@ -4521,7 +4521,7 @@ Old Raffles opened his own door to me. I cannot remember finding him fresher, mo
 ===Chinese===
 「这正是我们想不通的地方。」
 
-「告诉你吧，我一离开你们就想通了。他把*你*叫出去，自然是为了把你也偷了！」
+「告诉你吧，我一离开你就想通了。他把*你*叫出去，自然是为了把你也偷了！」
 
 ===Original===
 And Raffles stood smiling upon me in all his incomparable radiance and audacity.
@@ -4921,7 +4921,7 @@ So I panted as I rushed on tiptoe to the dressing-room. Raffles had the working 
 And, as I leaned against the bedroom door, handle in hand, while Raffles stooped to unscrew the gimlet and withdraw the wedge, I hit upon the ideal port in the storm that was evidently about to burst on our devoted heads. It was the last place in which they would look for a couple of expert cracksmen with no previous knowledge of the house. If only we could gain my haven unobserved, there we might lie in unsuspected hiding, and by the hour, if not for days and nights.
 
 ===Chinese===
-我手握把手，倚在卧室门上，趁拉夫尔斯弯腰旋出手锥、抽走楔子的工夫，想出了这场眼看要当头炸开的横祸里最理想的避风港。那是他们最不会去搜寻的地方——他们眼中的我们，是两个事先不识这宅子门径的老练窃贼，谁想得到往那儿去找。只要不被察觉地摸进我那处避难所，我们便可藏得无人起疑，藏上一两个钟头，藏上几天几夜也未可知。
+我手握把手，倚在卧室门上，趁拉夫尔斯弯腰旋出手锥、抽走楔子的工夫，想出了这场眼看要当头炸开的横祸里最理想的避风港。那是他们最不会去搜寻的地方——他们眼中的我们，是两个事先不识这宅子门径的老练撬锁贼，谁想得到往那儿去找。只要不被察觉地摸进我那处避难所，我们便可藏得无人起疑，藏上一两个钟头，藏上几天几夜也未可知。
 
 ===Original===
 Alas for that sanguine dream! The wedge was out, and Raffles on his feet behind me. I opened the door, and for a second the pair of us stood upon the threshold.
@@ -5009,7 +5009,7 @@ His magnanimity took me by the throat; without a word I led him to the one windo
 “You didn’t hit him?” I gasped, as the head disappeared, and we heard a crash in the corridor.
 
 ===Chinese===
-「给他们一记惊吓！」拉夫尔斯咬牙切齿地说。转瞬之间，他已拔出左轮，用枪柄砸碎那扇天窗，又一枪打在那颗探出的脑袋不到一码远的石板瓦上。而我相信，这是拉夫尔斯身为午夜响马的整个生涯里，放过的唯一一枪。
+「给他们一记惊吓！」拉夫尔斯咬牙切齿地说。转瞬之间，他已拔出左轮，用枪柄砸碎窗玻璃，又一枪打在那颗探出的脑袋不到一码远的石板瓦上。而我相信，这是拉夫尔斯身为午夜响马的整个生涯里，放过的唯一一枪。
 
 「你没打中他吧？」我倒抽一口气问，那颗脑袋已经缩了回去，走廊里又传来一声碎响。
 
@@ -5184,7 +5184,7 @@ We came out by the opposite gate to that by which we had stolen in. Sharp to the
 “Magnificent! They’ll scour every inch of that before they come back to their own garden. Come, Bunny, give me a leg up, and I’ll pull you after me in two ticks!”
 
 ===Chinese===
-「妙极！他们不回到自己园子里搜个底朝天，准会先把那林子的每一寸都犁一遍。来，邦尼，托我一把，两眨眼的工夫我就拉你上来！」
+「妙极！他们准会先把那林子的每一寸都犁一遍，才会回到自己园子里来搜。来，邦尼，托我一把，两眨眼的工夫我就拉你上来！」
 
 ===Original===
 There was indeed nothing better to be done; and, much as I loathed and dreaded entering the place again, I had already thought of a second sanctuary of old days, which might as well be put to the base uses of this disgraceful night. In a far corner of the garden, over a hundred yards from the house, a little ornamental lake had been dug within my own memory; its shores were shelving lawn and steep banks of rhododendrons; and among the rhododendrons nestled a tiny boathouse which had been my childish joy. It was half a dock for the dingy in which one plowed these miniature waters and half a bathing-box for those who preferred their morning tub among the goldfish. I could not think of a safer asylum than this, if we must spend the night upon the premises; and Raffles agreed with me when I had led him by sheltering shrubbery and perilous lawn to the diminutive chalet between the rhododendrons and the water.
@@ -5230,7 +5230,7 @@ I leaped to my feet, and the huge man clapped me playfully on the shoulder.
 The early train leaves the station in question at 6:20 a.m.; and that fine spring morning there was a police officer in a peaked cap to see it off; but he was too busy peering into the compartments for a pair of very swell mobsmen that he took no notice of the huge man in riding-clothes, who was obviously intoxicated, or the more insignificant but not less horsy character who had him in hand. The early train is due at Victoria at 8:28, but these worthies left it at Clapham Junction, and changed cabs more than once between Battersea and Piccadilly, and a few of their garments in each four-wheeler. It was barely nine o’clock when they sat together in the Albany, and might have been recognized once more as Raffles and myself.
 
 ===Chinese===
-这趟早班车，清晨 6 点 20 分自那个车站发车；那个明媚的春晨，站台上有位戴大檐帽的警官来送行；可他只顾往一格格车厢里张望，搜寻两个好生体面的飞贼，竟没留意那个分明醉了酒的骑装大汉，也没留意看住他的那个不起眼、却同样满身马味的角色。早班车 8 点 28 分应抵维多利亚（Victoria）站，可这两位爷在克拉珀姆枢纽站（Clapham Junction）便下了车，在巴特西（Battersea）与皮卡迪利（Piccadilly）之间不止换过一次马车，每乘一段四轮马车，便卸下几件行头。不到九点，两人已并肩坐在奥尔巴尼公寓里，重又能被认作拉夫尔斯和我了。
+这趟早班车，清晨 6 点 20 分自那个车站发车；那个明媚的春晨，站台上有位戴大檐帽的警官来送行；可他只顾往一格格车厢里张望，搜寻两个好生体面的衣冠窃贼，竟没留意那个分明醉了酒的骑装大汉，也没留意看住他的那个不起眼、却同样满身马味的角色。早班车 8 点 28 分应抵维多利亚（Victoria）站，可这两位爷在克拉珀姆枢纽站（Clapham Junction）便下了车，在巴特西（Battersea）与皮卡迪利（Piccadilly）之间不止换过一次马车，每乘一段四轮马车，便卸下几件行头。不到九点，两人已并肩坐在奥尔巴尼公寓里，重又能被认作拉夫尔斯和我了。
 
 ===Original===
 “And now,” said Raffles, “before we do anything else, let us turn out those little cases that we hadn’t time to open when we took them. I mean the ones I handed to you, Bunny. I had a look into mine in the garden, and I’m sorry to say there was nothing in them. The lady must have been wearing their proper contents.”
@@ -5334,7 +5334,7 @@ I shook my head. I had no idea, nor was I very eager for enlightenment.
 He withdrew a hand from either pocket of his crumpled dinner-jacket, and opened the pair under my nose. In one was a diamond tiara, and in the other a necklace of fine emeralds set in clusters of brilliants.
 
 ===Chinese===
-他从揉皱的晚宴上衣两只口袋里，各抽出一只手，在我鼻子底下把那对盒子打开。一只里，是钻石头冠；另一只里，是一条上好的绿宝石项链，一簇簇辉钻环着绿宝攒嵌。
+他从揉皱的晚宴上衣两只口袋里，各抽出一只手，在我鼻子底下摊开双手。一只手里，是钻石头冠；另一只手里，是一条上好的绿宝石项链，一簇簇辉钻环着绿宝攒嵌。
 
 ===Original===
 “You must try to forgive me, Bunny,” continued Raffles before I could speak. “I don’t say a word against what you did, or undid; in fact, now it’s all over, I am rather glad to think that you did try to undo it. But, my dear fellow, we had both risked life, limb, and liberty; and I had not your sentimental scruples. Why should I go empty away? If you want to know the inner history of my second visit to that good fellow’s dressing-room, drive home for a fresh kit and meet me at the Turkish bath in twenty minutes. I feel more than a little grubby, and we can have our breakfast in the cooling gallery. Besides, after a whole night in your old haunts, Bunny, it’s only in order to wind up in Northumberland Avenue.”
@@ -5347,7 +5347,7 @@ He withdrew a hand from either pocket of his crumpled dinner-jacket, and opened 
 ===Original===
 It was in one of the magazines for December, 1899, that an article appeared which afforded our minds a brief respite from the then consuming excitement of the war in South Africa. These were the days when Raffles really had white hair, and when he and I were nearing the end of our surreptitious second innings, as professional cracksmen of the deadliest dye. Piccadilly and the Albany knew us no more. But we still operated, as the spirit tempted us, from our latest and most idyllic base, on the borders of Ham Common. Recreation was our greatest want; and though we had both descended to the humble bicycle, a lot of reading was forced upon us in the winter evenings. Thus the war came as a boon to us both. It not only provided us with an honest interest in life, but gave point and zest to innumerable spins across Richmond Park, to the nearest paper shop; and it was from such an expedition that I returned with inflammatory matter unconnected with the war. The magazine was one of those that are read (and sold) by the million; the article was rudely illustrated on every other page. Its subject was the so-called Black Museum at Scotland Yard; and from the catchpenny text we first learned that the gruesome show was now enriched by a special and elaborate exhibit known as the Raffles Relics.
 ===Chinese===
-一八九九年十二月的一份杂志上登出一篇文章，让我们的头脑得以从彼时吞没一切的南非战事之亢奋里，偷得片刻喘息。那正是拉夫尔斯（Raffles）当真白了头发的时候，也是他和我的秘密第二局将近终场的时候——以职业撬锁贼而论，我们已是其中最致命的一色。皮卡迪利（Piccadilly）和奥尔巴尼公寓（Albany）都不再认得我们。但我们仍旧照心性的驱使照常开工，据点是我们最新也最富田园诗意的一处，在哈姆公地（Ham Common）边上。娱乐消遣是我们最大的匮乏；虽说我们俩都已屈尊降贵骑上寒酸的自行车，冬夜里仍被迫读了许多书。于是这场战争对我们两个成了恩物：它不但供给我们一种体面的人生兴味，还给无数次穿越里士满公园（Richmond Park）直奔最近报摊的疾驰添了由头与滋味；而正是从这样一趟出征归来，我带回了一份与战争无关的煽动性材料。那是销量以百万计（也是以百万计卖掉）的杂志之一；文章每隔一页配一幅粗劣的插图。它的题目，就是所谓苏格兰场（Scotland Yard）的黑色博物馆（Black Museum）；而正是从这篇迎合廉趣的文字里，我们头一回得知，那座阴森的陈列如今又添了一套精心布置的特别展品，名曰「拉夫尔斯遗物」。
+一八九九年十二月的一份杂志上登出一篇文章，让我们的头脑得以从彼时吞没一切的南非战事之亢奋里，偷得片刻喘息。那正是拉夫尔斯（Raffles）当真白了头发的时候，也是他和我的秘密第二局将近终场的时候——以职业撬锁贼而论，我们已是其中最致命的一色。皮卡迪利（Piccadilly）和奥尔巴尼公寓（Albany）都不再认得我们。但我们仍旧照心性的驱使照常开工，据点是我们最新也最富田园诗意的一处，在哈姆公地（Ham Common）边上。娱乐消遣是我们最大的匮乏；虽说我们俩都已屈尊降贵骑上寒酸的自行车，冬夜里仍被迫读了许多书。于是这场战争对我们两个成了恩物：它不但供给我们一种体面的人生兴味，还给无数次穿越里士满公园（Richmond Park）直奔最近报摊的疾驰添了由头与滋味；而正是从这样一趟出征归来，我带回了一份与战争无关的煽动性材料。那是读者（连同销量）以百万计的杂志之一；文章每隔一页配一幅粗劣的插图。它的题目，就是所谓苏格兰场（Scotland Yard）的黑色博物馆（Black Museum）；而正是从这篇迎合廉趣的文字里，我们头一回得知，那座阴森的陈列如今又添了一套精心布置的特别展品，名曰「拉夫尔斯遗物」。
 
 ===Original===
 “Bunny,” said Raffles, “this is fame at last! It is no longer notoriety; it lifts one out of the ruck of robbers into the society of the big brass gods, whose little delinquencies are written in water by the finger of time. The Napoleon Relics we know, the Nelson Relics we’ve heard about, and here are mine!”
@@ -5485,7 +5485,7 @@ We entered the forbidding precincts; we looked relentless officers in the face, 
 ===Original===
 But even I could see at a glance that there was nothing of the detective and everything of the clerk about the very young man who had joined us at last upon the landing. His collar was the tallest I have ever seen, and his face was as pallid as his collar. He carried a loose key, with which he unlocked a door a little way along the passage, and so ushered us into that dreadful repository which perhaps has fewer visitors than any other of equal interest in the world. The place was cold as the inviolate vault; blinds had to be drawn up, and glass cases uncovered, before we could see a thing except the row of murderers’ death-masks﻿—the placid faces with the swollen necks﻿—that stood out on their shelves to give us ghostly greeting.
 ===Chinese===
-可就连我也一眼看出，末了终于到楼梯口来同我们会合的那位非常年轻的人，身上没有半分侦探气，倒十足是个文牍先生。他的领子浆得高到我平生仅见，脸色也白得同领子一般。他手里拎着一把万能钥匙，用它打开走廊那头不远的一扇门，就这样把我们让进了那座可怕的收藏库——世上恐怕再没有哪座同等趣味的收藏库，来访者比它更少。那地方冷得像一座从未启封的地窖；卷帘要拉起，玻璃罩要揭开，我们才看得见东西——只有那排杀人犯的死刑面模除外——一张张安详的脸、一条条肿胀的脖颈——从架子上凸现出来，给我们一个鬼气森森的迎迓。
+可就连我也一眼看出，末了终于到楼梯口来同我们会合的那位非常年轻的人，身上没有半分侦探气，倒十足是个文牍先生。他的领子浆得高到我平生仅见，脸色也白得同领子一般。他手里拎着一把单独的钥匙，用它打开走廊那头不远的一扇门，就这样把我们让进了那座可怕的收藏库——世上恐怕再没有哪座同等趣味的收藏库，来访者比它更少。那地方冷得像一座从未启封的地窖；卷帘要拉起，玻璃罩要揭开，我们才看得见东西——只有那排杀人犯的死刑面模除外——一张张安详的脸、一条条肿胀的脖颈——从架子上凸现出来，给我们一个鬼气森森的迎迓。
 
 ===Original===
 “This fellow isn’t formidable,” whispered Raffles, as the blinds went up; “still, we can’t be too careful. My little lot are round the corner, in the sort of recess; don’t look till we come to them in their turn.”
@@ -5749,7 +5749,7 @@ And in my nervous anxiety to allay any suspicions aroused by my companion’s ex
 ===Original===
 Twilight was falling when I reached the street; the sky behind St. Stephen’s had flushed and blackened like an angry face; the lamps were lit, and under every one I was unreasonable enough to look for Raffles. Then I made foolishly sure that I should find him hanging about the station, and hung thereabouts myself until one Richmond train had gone without me. In the end I walked over the bridge to Waterloo, and took the first train to Teddington instead. That made a shorter walk of it, but I had to grope my way through a white fog from the river to Ham Common, and it was the hour of our cosy dinner when I reached our place of retirement. There was only a flicker of firelight on the blinds: I was the first to return after all. It was nearly four hours since Raffles had stolen away from my side in the ominous precincts of Scotland Yard. Where could he be? Our landlady wrung her hands over him; she had cooked a dinner after her favorite’s heart, and I let it spoil before making one of the most melancholy meals of my life.
 ===Chinese===
-我走到街上时，暮色四垂；圣斯蒂芬（St. Stephen’s）背后的天，红一阵黑一阵，像一张动怒的脸；路灯点亮了，每一盏底下，我都不可理喻地巴望找到拉夫尔斯。随后我又蠢不可及地认定，他准在车站左近徘徊，便自己也一直在那左近打转，直到一班去里士满（Richmond）的火车丢下我开走。末了我只得过桥走到滑铁卢（Waterloo），改乘去泰丁顿（Teddington）的头一班车。这样走回去近些，可从河边到哈姆公地，我一路在白茫茫的浓雾里摸索，赶到我们的隐居之所时，正是我们安享用晚饭的时辰。百叶窗上只有一点火光的微闪：到底还是我头一个到家。拉夫尔斯在苏格兰场那不祥的界域里从我身边遁走，算来已近四个钟头。他能上哪儿去呢？我们的房东太太为他直搓手；她按着她那位心尖儿的口味做好了一桌晚饭，我却任它冷掉，将就吃了此生最凄凉的一顿饭。
+我走到街上时，暮色四垂；圣斯蒂芬（St. Stephen’s）背后的天，红一阵黑一阵，像一张动怒的脸；路灯点亮了，每一盏底下，我都不可理喻地巴望找到拉夫尔斯。随后我又蠢不可及地认定，他准在车站左近徘徊，便自己也一直在那左近打转，直到一班去里士满（Richmond）的火车丢下我开走。末了我只得过桥走到滑铁卢（Waterloo），改乘去泰丁顿（Teddington）的头一班车。这样走回去近些，可从河边到哈姆公地，我一路在白茫茫的浓雾里摸索，赶到我们的隐居之所时，正是我们安享晚饭的时辰。百叶窗上只有一点火光的微闪：到底还是我头一个到家。拉夫尔斯在苏格兰场那不祥的界域里从我身边遁走，算来已近四个钟头。他能上哪儿去呢？我们的房东太太为他直搓手；她按着她那位心尖儿的口味做好了一桌晚饭，我却任它冷掉，将就吃了此生最凄凉的一顿饭。
 
 ===Original===
 Up to midnight there was no sign of him; but long before this time I had reassured our landlady with a voice and face that must have given my words the lie. I told her that Mr. Ralph (as she used to call him) had said something about going to the theatre; that I thought he had given up the idea, but I must have been mistaken, and should certainly sit up for him. The attentive soul brought in a plate of sandwiches before she retired; and I prepared to make a night of it in a chair by the sitting-room fire. Darkness and bed I could not face in my anxiety. In a way I felt as though duty and loyalty called me out into the winter’s night; and yet whither should I turn to look for Raffles? I could think of but one place, and to seek him there would be to destroy myself without aiding him. It was my growing conviction that he had been recognized when leaving Scotland Yard, and either taken then and there, or else hunted into some new place of hiding. It would all be in the morning papers; and it was all his own fault. He had thrust his head into the lion’s mouth, and the lion’s jaws had snapped. Had he managed to withdraw his head in time?
@@ -5955,7 +5955,7 @@ I asked why I had never heard of the improvement before, not so much at the time
 ===Original===
 “My dear Bunny, I am not always a very genial man,” he answered; “but when you let me have a key of your rooms I could not very well refuse you one of mine, although I picked your pocket of it in the end. I will only say that when I had no wish to see you, Bunny, I must have been quite unfit for human society, and it was the act of a friend to deny you mine. I don’t think it happened more than once or twice. You can afford to forgive a fellow after all these years?
 ===Chinese===
-「亲爱的邦尼，我并不是个时时和蔼可亲的人。」他答道；「不过，你既让我配过一把你房间的钥匙，我实在不好不回你一把我的，虽说那把钥匙末了又叫我顺手从你兜里摸了回去。我只想说一句：每逢我不愿见你的时候，邦尼，我必定已经全然不宜见人，而把你自己挡在我的门外，正是朋友当为之事。我想这种事，统共不过一两回。这些年都过来了，你总担待得起，饶老朋友这一回了吧？」
+「亲爱的邦尼，我并不是个时时和蔼可亲的人。」他答道；「不过，你既让我配过一把你房间的钥匙，我实在不好不回你一把我的，虽说那把钥匙末了又叫我顺手从你兜里摸了回去。我只想说一句：每逢我不愿见你的时候，邦尼，我必定已经全然不宜见人，而把你挡在我的门外，正是朋友当为之事。我想这种事，统共不过一两回。这些年都过来了，你总担待得起，饶老朋友这一回了吧？」
 
 ===Original===
 “That, yes,” I replied bitterly; “but not this, Raffles.”
@@ -6010,7 +6010,7 @@ I denied the thought with all energy, though it perished only as I spoke.
 ===Original===
 “Have you forgotten the duster that was over these things, Bunny? Have you forgotten all the other revolvers and life preservers that there were to choose from? I chose most carefully, and I replaced my relics with a mixed assortment of other people’s which really look just as well. The rope-ladder that now supplants mine is, of course, no patch upon it, but coiled up on the chest it really looks much the same. To be sure, there was no second velvet bag; but I replaced my stick with another quite like it, and I even found an empty cartridge to understudy the setting of the Polynesian pearl. You see the sort of fellow they have to show people round: do you think he’s the kind to see the difference next time, or to connect it with us if he does? One left much the same things, lying much as he left them, under a dust-sheet which is only taken off for the benefit of the curious, who often don’t turn up for weeks on end.”
 ===Chinese===
-「你忘了原先蒙在这些东西上的那块防尘布了么，邦尼？你忘了那儿还有别的多少支转轮枪、多少根护身短棒，尽你挑拣了么？我挑得极其仔细，又拿别人的物件七拼八凑，换下了我的遗物，瞧着实在也一般无二。如今顶掉我那张的绳梯，自然没得比，可盘在箱盖上，瞧着真也差不太多。诚然，天鹅绒袋子没有第二只；可我拿一根极相像的手杖换下了我的，甚至还寻出一枚空弹壳，替那枚安放过波利尼西亚珍珠（Polynesian pearl）的凑数。你也见着他们派来领人参观的是哪一号角色了：你说他下回瞧得出这分别么？便算瞧出了，想得起同咱们相连么？留下的东西大同小异，摆得也同他撂下时差不多，上头蒙一块防尘布——那布也只为准备看的人揭一揭，而这类人，往往一连几个星期也不上门。」
+「你忘了原先蒙在这些东西上的那块防尘布了么，邦尼？你忘了那儿还有别的多少支转轮枪、多少根护身短棒，尽你挑拣了么？我挑得极其仔细，又拿别人的物件七拼八凑，换下了我的遗物，瞧着实在也一般无二。如今顶掉我那张的绳梯，自然没得比，可盘在箱盖上，瞧着真也差不太多。诚然，天鹅绒袋子没有第二只；可我拿一根极相像的手杖换下了我的，甚至还寻出一枚空弹壳，替那枚安放过波利尼西亚珍珠（Polynesian pearl）的凑数。你也见着他们派来领人参观的是哪一号角色了：你说他下回瞧得出这分别么？便算瞧出了，想得起同咱们相连么？留下的东西大同小异，摆得也同他撂下时差不多，上头蒙一块防尘布——那布也只为好奇的访客揭一揭，而这类人，往往一连几个星期也不上门。」
 
 ===Original===
 I admitted that we might be safe for three or four weeks. Raffles held out his hand.
@@ -6090,7 +6090,7 @@ The letter was my first healing after a chance encounter and a sleepless night; 
 
 ===Chinese===
 
-『因为另一个人就是我，』他说得十分平静；『因为是我蒙上他的眼睛，把他引进这整桩事里来的；这笔账我宁可自己来付，也不忍看可怜的邦尼替我受过。』
+「因为另一个人就是我，」他说得十分平静；「因为是我蒙上他的眼睛，把他引进这整桩事里来的；这笔账我宁可自己来付，也不忍看可怜的邦尼替我受过。」
 
 ===Original===
 
@@ -6098,7 +6098,7 @@ The letter was my first healing after a chance encounter and a sleepless night; 
 
 ===Chinese===
 
-他说的就是这些话；可话一出口，他便走到唤人铃旁，手指搭在铃上候着，只要我想要什么救助或保护，随时可以摇铃——如此一来，话中之意已经再明白不过。当然，我绝不肯让他摇铃；说实话，起初我根本不肯相信他。于是他领我走到露台上，把他怎样爬上来、怎样进屋的，原原本本指给我看。他已经一连两夜闯入这宅子，而这一切，只为告诉我：头一夜，他是编着借口把你带来的。他还不得不对我说了许许多多，我才算完全信了他。但在他离去（一如他来时）之前，我已是天底下唯一一个知道这件事的女人：大名鼎鼎的板球手阿·杰·拉夫尔斯，与那个名声同样响亮的所谓『业余撬锁贼』，本是同一个人。
+他说的就是这些话；可话一出口，他便走到唤人铃旁，手指搭在铃上候着，只要我想要什么救助或保护，随时可以摇铃——如此一来，话中之意已经再明白不过。当然，我绝不肯让他摇铃；说实话，起初我根本不肯相信他。于是他领我走到露台上，把他怎样爬上来、怎样进屋的，原原本本指给我看。他已经一连两夜闯入这宅子，而这一切，只为告诉我：头一夜，他是编着借口把你带来的。他还不得不对我说了许许多多，我才算完全信了他。但在他离去（一如他来时）之前，我已是天底下唯一一个知道这件事的女人：大名鼎鼎的板球手阿·杰·拉夫尔斯，与那个名声同样响亮的所谓「业余撬锁贼」，本是同一个人。
 
 ===Original===
 
@@ -6114,7 +6114,7 @@ The letter was my first healing after a chance encounter and a sleepless night; 
 
 ===Chinese===
 
-他向我谈起他的生涯，谈得极其坦白、极其直率。在当时，他竟能那样谈起自己，已令我称奇；而我竟还能坐在那里、像那样听他讲下去，更令我称奇。可后来我时常想起那一夜，早已不再为自己的举止诧异了。拉夫尔斯先生身上有一种绝对的磁性，你我谁都抗拒不得。他有人格的力量——这与品格的力量是两回事；可两者若在一人身上兼备，便能将寻常凡人整个儿卷得双脚离地。你不要以为，只有你一个人肯那样地侍奉他、追随他。他告诉我，这一切于他不过是一场游戏，是他所知道的唯一一场永远刺激、永远充满危险与戏剧性的游戏；那一刻，我心底里竟寻得出一份冲动，想亲自去试一试这游戏！这并不是说他向我兜售了什么精巧的诡辩、什么似是而非的奇谈。打动人的，只是他天生的魅力与风趣，再加上贯穿其间的一缕哀愁——它们诉诸的，是比理智、比是非之心更深的地方。我想，『魅惑』二字，说的便是这个了。然而他身上所有的，远不止于此。那里有深渊，与深渊相应和；当我说，我想——一个女人竟能像我那样、在那样一种境况下听他倾诉，此事想必也触动了他——我想你不会误会我的意思。而我知道，一想到这样一条性命竟这样度过，我心里是何等触动；我清醒过来，恳求他把这一切全都抛开。我不记得自己可曾为此跪下哀求。可恐怕我的确哭了；而那便是终局。他装作什么也没有察觉，随即又在转瞬之间，用一句轻浮话把一切都冻结了——那话当时听来刺耳至极，此后却比其余的一切都更令我动容。我记得，末了我想要同他握手。可拉夫尔斯先生只是摇了摇头；有那么一瞬，他脸上的凄然，一如其余时候的英气与欢快。随后他怎么来的，便怎么去了，用的是他自己那套骇人的方式，宅子里没有一个人知道他来过。连你，也从没有人告诉过！
+他向我谈起他的生涯，谈得极其坦白、极其直率。在当时，他竟能那样谈起自己，已令我称奇；而我竟还能坐在那里、像那样听他讲下去，更令我称奇。可后来我时常想起那一夜，早已不再为自己的举止诧异了。拉夫尔斯先生身上有一种绝对的磁性，你我谁都抗拒不得。他有人格的力量——这与品格的力量是两回事；可两者若在一人身上兼备，便能将寻常凡人整个儿卷得双脚离地。你不要以为，只有你一个人肯那样地侍奉他、追随他。他告诉我，这一切于他不过是一场游戏，是他所知道的唯一一场永远刺激、永远充满危险与戏剧性的游戏；那一刻，我心底里竟寻得出一份冲动，想亲自去试一试这游戏！这并不是说他向我兜售了什么精巧的诡辩、什么似是而非的奇谈。打动人的，只是他天生的魅力与风趣，再加上贯穿其间的一缕哀愁——它们诉诸的，是比理智、比是非之心更深的地方。我想，「魅惑」二字，说的便是这个了。然而他身上所有的，远不止于此。那里有深渊，与深渊相应和；当我说，我想——一个女人竟能像我那样、在那样一种境况下听他倾诉，此事想必也触动了他——我想你不会误会我的意思。而我知道，一想到这样一条性命竟这样度过，我心里是何等触动；我清醒过来，恳求他把这一切全都抛开。我不记得自己可曾为此跪下哀求。可恐怕我的确哭了；而那便是终局。他装作什么也没有察觉，随即又在转瞬之间，用一句轻浮话把一切都冻结了——那话当时听来刺耳至极，此后却比其余的一切都更令我动容。我记得，末了我想要同他握手。可拉夫尔斯先生只是摇了摇头；有那么一瞬，他脸上的凄然，一如其余时候的英气与欢快。随后他怎么来的，便怎么去了，用的是他自己那套骇人的方式，宅子里没有一个人知道他来过。连你，也从没有人告诉过！
 
 ===Original===
 

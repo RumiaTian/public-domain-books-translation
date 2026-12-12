@@ -19,20 +19,20 @@
 
 ===Chinese===
 > "他述说这一切时，颇为慌乱、
->
-> 惶遽——这是那类令人不快之梦
->
-> 常有的余绪；而身旁又无人
->
-> 可为那些虚妄、幻影般的微光作解。
->
-> 我也曾识得几桩奇异的梦，仿佛
->
-> 当真是有预言之安排，恰如人们
->
-> 所谓的'奇妙的巧合'——
->
-> 如今世事皆以此语作结。"
+
+惶遽——这是那类令人不快之梦
+
+常有的余绪；而身旁又无人
+
+可为那些虚妄、幻影般的微光作解。
+
+我也曾识得几桩奇异的梦，仿佛
+
+当真是有预言之安排，恰如人们
+
+所谓的'奇妙的巧合'——
+
+如今世事皆以此语作结。"
 
 ===Original===
 Dreams! What age, or what country of the world, has not felt and acknowledged the mystery of their origin and end? I have thought not a little upon the subject, seeing it is one which has been often forced upon my attention, and sometimes strangely enough; and yet I have never arrived at anything which at all appeared a satisfactory conclusion. It does appear that a mental phenomenon so extraordinary cannot be wholly without its use. We know, indeed, that in the olden times it has been made the organ of communication between the Deity and His creatures; and when, as I have seen, a dream produces upon a mind, to all appearance hopelessly reprobate and depraved, an effect so powerful and so lasting as to break down the inveterate habits, and to reform the life of an abandoned sinner, we see in the result, in the reformation of morals which appeared incorrigible, in the reclamation of a human soul which seemed to be irretrievably lost, something more than could be produced by a mere chimera of the slumbering fancy, something more than could arise from the capricious images of a terrified imagination; but once presented, we behold in all these things, and in their tremendous and mysterious results, the operation of the hand of God. And while Reason rejects as absurd the superstition which will read a prophecy in every dream, she may, without violence to herself, recognise, even in the wildest and most incongruous of the wanderings of a slumbering intellect, the evidences and the fragments of a language which may be spoken, which *has* been spoken, to terrify, to warn, and to command. We have reason to believe too, by the promptness of action which in the age of the prophets followed all intimations of this kind, and by the strength of conviction and strange permanence of the effects resulting from certain dreams in latter times, which effects we ourselves may have witnessed, that when this medium of communication has been employed by the Deity, the evidences of His presence have been unequivocal. My thoughts were directed to this subject, in a manner to leave a lasting impression upon my mind, by the events which I shall now relate, the statement of which, however extraordinary, is nevertheless *accurately correct*.
@@ -80,7 +80,7 @@ As we mounted flight after flight towards the garret-floor, I heard more and mor
 "This way, your honour," said my little conductress; at the same time, pushing open a door of patched and half-rotten plank, she admitted me into the squalid chamber of death and misery. But one candle, held in the fingers of a scared and haggard-looking child, was burning in the room, and that so dim that all was twilight or darkness except within its immediate influence. The general obscurity, however, served to throw into prominent and startling relief the deathbed and its occupant. The light was nearly approximated to, and fell with horrible clearness upon, the blue and swollen features of the drunkard. I did not think it possible that a human countenance could look so terrific. The lips were black and drawn apart; the teeth were firmly set; the eyes a little unclosed, and nothing but the whites appearing. Every feature was fixed and livid, and the whole face wore a ghastly and rigid expression of despairing terror such as I never saw equalled. His hands were crossed upon his breast, and firmly clenched; while, as if to add to the corpse-like effect of the whole, some white cloths, dipped in water, were wound about the forehead and temples.
 
 ===Chinese===
-可怜的孩子！我心下想，多少年岁更长之人，可要从你这儿学些智慧——多少养尊处优的哲士，长于坐而论道，却短于身体力行，岂不要被你这一句耐性的话羞得无地自容！这孩子的举止言谈，皆远逾她的年纪与身份；诚然，凡人生忧患与悲苦早于其常时而至，如有时那般沉重地过早压在童稚的肩上，我所见之结局几乎一例皆同。一颗自幼与欢愉、放纵无涉，而与苦楚、克己相伴的心灵，会生出一种任何旁的历练所不能赋的沉稳与高致，于今此例之中，更赋予这孩子的举止——乃至声音——一种触目而令人心酸的独特气质。我们在一道窄狭、歪斜的门前立定，她用一记门栓推开门，我们便立刻登上那又陡又破、通向病者之室的楼梯。
+可怜的孩子！我心下想，多少年岁更长之人，可要从你这儿学些智慧——多少养尊处优的哲士，长于坐而论道，却短于身体力行，岂不要被你这一句耐性的话羞得无地自容！这孩子的举止言谈，皆远逾她的年纪与身份；诚然，凡人生忧患与悲苦早于其常时而至，如有时那般沉重地过早压在童稚的肩上，我所见之结局几乎一例皆同。一颗自幼与欢愉、放纵无涉，而与苦楚、克己相伴的心灵，会生出一种任何旁的历练所不能赋的沉稳与高致，于今此例之中，更赋予这孩子的举止——乃至声音——一种触目而令人心酸的独特气质。我们在一道窄狭、歪斜的门前立定，她拨开门闩推开门，我们便立刻登上那又陡又破、通向病者之室的楼梯。
 
 我们一级一级登向顶层那间阁楼，便越听得分明许多人声杂沓地交谈。我也能辨出一个女子低低的啜泣。到了最上一层的过厅，这些声响便听得分明无遗。
 
@@ -262,7 +262,7 @@ The circumstances which marked the event of his death were somewhat strange﻿�
 But oh! who can describe the inveterate tenacity with which a drunkard's habits cling to him through life? He may repent﻿—he may reform﻿—he may look with actual abhorrence upon his past profligacy; but amid all this reformation and compunction, who can tell the moment in which the base and ruinous propensity may not recur, triumphing over resolution, remorse, shame, everything, and prostrating its victim once more in all that is destructive and revolting in that fatal vice?
 
 ===Chinese===
-数月过去，他改过之志仍不见有丝毫动摇。他是个好工匠，随着旧习的复返，昔日那广泛而获利的营生亦随之而复。一切似都预示着安乐与体面。我所余要补的已不多，且可匆匆道尽。某日傍晚，我遇见帕特·康奈尔从工地上回来；彼此寒暄——他照例恭而敬之——之后，我如常说了几句勉励嘉许之语。我离开他时，他勤勉、活泼、康健——待我下次见他，不出三日，他已是一具尸首。
+数月过去，他改过之志仍不见有丝毫动摇。他是个好工匠，随着好习惯的养成，昔日那广泛而获利的营生亦随之而复。一切似都预示着安乐与体面。我所余要补的已不多，且可匆匆道尽。某日傍晚，我遇见帕特·康奈尔从工地上回来；彼此寒暄——他照例恭而敬之——之后，我如常说了几句勉励嘉许之语。我离开他时，他勤勉、活泼、康健——待我下次见他，不出三日，他已是一具尸首。
 
 标识他身亡一事的几桩情形，颇有些奇异——我几乎可以说可怖。这不幸的人，偶然遇见一位阔别多年、方才归来的旧友；一时情动，忘乎所以，竟应了他殷殷之邀，陪他走进近旁一家酒肆——就在相遇之地紧隔壁。然而康奈尔未入座之前，已先声言：他此次所饮，绝不超过最严格之节制所许的限度。
 

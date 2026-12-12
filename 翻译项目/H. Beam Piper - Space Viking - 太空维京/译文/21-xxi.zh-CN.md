@@ -128,8 +128,6 @@ Trask nodded approvingly. “That’s the way a Sword-World noble would talk, Co
 
 特拉斯克赞许地点头。「剑世界的贵族就是这么说话的，史蒂文伯爵。」他说。
 
----
-
 ===Original===
 
 The Board of Inquiry, that afternoon, was more like a small and very sedate cocktail party. An Admiral Shefter, who seemed to be very high high-brass, presided while carefully avoiding the appearance of doing so. Alvyn Karffard and Vann Larch and Paytrik Morland were there from the *Nemesis*, and Bentrik and several of the officers from the *Victrix*, and there were a couple of Naval Intelligence officers, and somebody from Operational Planning, and from Ship Construction and Research & Development. They chatted pleasantly and in a deceptively random manner for a while. Then Shefter said:
@@ -270,8 +268,6 @@ He tried to explain the Sword-World feudal system to them. It was hard, he found
 
 他试着向他们解释剑世界的封建制度。他发现，把一件你一辈子习以为常的事物，讲给一个对它全然陌生的人听，实在不容易。
 
----
-
 ===Original===
 
 “But the government﻿—the sovereignty, since you don’t like the other word﻿—doesn’t do anything for the people!” one of the professors objected. “It leaves all the social services to the whim of the individual lord or baron.”
@@ -359,8 +355,6 @@ When the Crown Prince assented, he snapped on the screen and twiddled at the sel
 「他此刻正在德雷普林的人民福利党（People's Welfare Party）群众集会上讲话，」他说。「我可以打开给大家看看，好明白我的意思吗？」
 
 王储点头应允，他便啪地打开屏幕，拧动选择器。
-
----
 
 ===Original===
 

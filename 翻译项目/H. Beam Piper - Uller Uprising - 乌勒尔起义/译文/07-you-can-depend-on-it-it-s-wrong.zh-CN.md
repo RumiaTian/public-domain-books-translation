@@ -1,4 +1,4 @@
-## V You Can Depend on It It’s Wrong / 五 你可以放心，它准是错的
+## V You Can Depend on It It’s Wrong / 第五章 你可以放心，它准是错的
 
 ===Original===
 Gongonk Island, with its blue-gray Company buildings, and the Terran green of the farms, and the spaceport with its ring of mooring-pylons empty since the *City of Pretoria* had lifted out, two days before, for Terra, was dropping away behind. Von Schlichten held his lighter for Paula Quinton, then lit his own cigarette.
@@ -116,7 +116,7 @@ Von Schlichten was scanning the horizon ahead. He pulled over a pair of fifty-po
 
 冯·施利希滕正扫视前方地平线。他拉过一具吊在活动臂上的五十倍双筒望远镜，摆到她方便观看的位置。
 
-“正前方那儿；稍稍偏左。看见沼泽靠陆地那一边的灰褐色斑点吗？那就是坎卡德王的城。它在那里已经几千年了，而且一直就是坎卡德家的城。你甚至可以说，连坎卡德都是同一位。克拉冈诸王历来靠自体受精生育自己的继承人。那是个复杂的过程，须同时进行雄性与雌性的自体刺激，但产出的后代是单亲的精确复制品，分毫不差。如今这位坎卡德管他的继承人叫「小我」，这说法相当贴切。”
+“正前方那儿；稍稍偏左。看见沼泽靠陆地那一边的灰褐色斑点吗？那就是坎卡德王的城。它在那里已经几千年了，而且一直就是坎卡德家的城。你甚至可以说，连坎卡德都是同一位。克拉冈诸王历来靠自体受精生育自己的继承人。那是个复杂的过程，须同时进行雄性与雌性的自体刺激，但产出的后代是单亲的精确复制品，分毫不差。如今这位坎卡德管他的继承人叫‘小我’，这说法相当贴切。”
 
 ===Original===
 He knew what she was seeing through the glasses﻿—a massive butte of flint, jutting out into the swamp on the end of a sharp ridge, with a city on top of it. All the buildings were multi-storied, some piling upward from the top and some clinging to the sides. The high watchtower at the front now carried a telecast-director, aimed at an automatic relay-station on an unmanned orbiter two thousand miles off-planet.
@@ -176,7 +176,7 @@ He took out his geek-speaker and crammed it into his mouth. Before any other rac
 ===Chinese===
 “问候你，冯！”他用克拉冈语嘎声说，随即看见保拉，改用塔卡德海地区的通用语。“见到你使快乐产生。你将与我们同留多久？”
 
-“等「毕宿五」号从孔克鲁克过来运步枪，就走。”冯·施利希滕用地球语答道。他看了看表。“两个半钟头……坎卡德，这位是保拉·昆顿；保拉，这位是坎卡德王。”
+“等「毕宿五」号从孔克鲁克过来接来复枪团，就走。”冯·施利希滕用地球语答道。他看了看表。“两个半钟头……坎卡德，这位是保拉·昆顿；保拉，这位是坎卡德王。”
 
 他取出土佬语发声器，塞进嘴里。在乌勒尔任何别的种族面前，这都算无礼到极点的行为——还不用手帕象征性地遮一遮。坎卡德却毫不以为意。冯·施利希滕絮絮地讲了半天，说明保拉社会志工作的性质、她与地外种族权利协会的关系，以及她要去北极矿区的打算。坎卡德点头。
 
@@ -210,7 +210,7 @@ He led the way past a pair of long 90 mm guns to a stone stairway. Von Schlicht
 Half an hour before the ship from Konkrook was due, they had arrived at the airport, where a gang of Kragans were clearing a berth for the *Aldebaran*. From somewhere, Kankad produced two cold bottles of Cape Town beer for Paula and von Schlichten, and a bowl of some boiling-hot black liquid for himself. Von Schlichten and Paula lit cigarettes; between sips of his bubbling hell-brew, Kankad gnawed on the stalk of some swamp-plant. Paula seemed as much surprised at Kankad’s disregard for the eating taboo as she had been at von Schlichten’s open flouting of the convention of concealment when he had put in his geek-speaker.
 
 ===Chinese===
-他在前面引路，经过一对长长的90毫米炮，走上一道石阶。下台阶时冯·施利希滕解释说，坎卡德王的城防炮是乌勒尔上非地球人手中唯一的超过75毫米的火炮。他们登上一辆敞篷机枪运载车，系好座位带，坎卡德王用了两个钟头带她游览全城。他们参观了学校——年轻的克拉冈人正在那里学读地球语，用的课本是在约翰内斯堡、悉尼和布宜诺斯艾利斯印的。坎卡德带她看了修理车间——四十来名克拉冈劫掠队头目的后代正在那里检修反重力装备，监督他们的是一位苏格兰-布尔人和他的马来-葡萄牙裔妻子；轻武器厂——那里正源源产出相当像样的地球步枪、手枪和自动武器仿制品；机械车间；物理和化学实验室；医院；装药厂；一营155毫米「长汤姆」炮——坎卡德自家工厂所造，封锁着城市后面斜坡石梁上的那条上山路；印刷所和装订所；天文台——里面有一架大望远镜和一台精巧的水蛇座β星系行星仪；还有核电厂——那是当年放弃劫掠营生时价款的一部分。
+他在前面引路，经过一对长长的90毫米炮，走上一道石阶。下台阶时冯·施利希滕解释说，坎卡德王的城防炮是乌勒尔上非地球人手中唯一的超过75毫米的火炮。他们登上一辆敞篷机枪运载车，系好座位带，坎卡德王用了两个钟头带她游览全城。他们参观了学校——年轻的克拉冈人正在那里学读地球语，用的课本是在约翰内斯堡、悉尼和布宜诺斯艾利斯印的。坎卡德带她看了修理车间——四十来名克拉冈劫掠队头目的后代正在那里检修反重力装备，监督他们的是一位苏格兰-布尔人和他的马来-葡萄牙裔妻子；轻武器厂——那里正源源产出相当像样的地球步枪、手枪和自动武器仿制品；机械车间；物理和化学实验室；医院；装药厂；一个炮连的155毫米“长汤姆”炮——坎卡德自家工厂所造，封锁着城市后面斜坡石梁上的那条上山路；印刷所和装订所；天文台——里面有一架大望远镜和一台精巧的水蛇座β星系行星仪；还有核电厂——那是当年放弃劫掠营生时价款的一部分。
 
 孔克鲁克来的船预定抵达前半个钟头，他们到了机场，一伙克拉冈人正在为「毕宿五」号清理泊位。坎卡德不知从哪里变出两瓶冰镇的开普敦啤酒，给保拉和冯·施利希滕，自己则端着一碗滚烫的黑色液体。冯·施利希滕和保拉点上烟；坎卡德一边啜着咕嘟冒泡的地狱酿，一边嚼着一根沼泽植物的茎。保拉看到坎卡德全然不顾饮食禁忌，其吃惊程度，不亚于先前看到冯·施利希滕塞入土佬语发声器时对遮掩习俗的公然冒犯。
 

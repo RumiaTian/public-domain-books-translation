@@ -134,7 +134,7 @@ Again Philpot’s start indicated that the shot had told, but he answered steadi
 
 ===Chinese===
 
-菲尔波特又是一惊，可见这一箭射中了，但他稳稳地答道：——
+菲尔波特又是一惊，可见这一箭射中了，但他稳稳地答道：
 
 ===Original===
 
@@ -326,7 +326,7 @@ The doctor paused for a moment as if to collect his thoughts, then still speakin
 
 ===Chinese===
 
-医生停顿了片刻，像是在收拢思绪，随后依旧急切、却已较为平静地开始说道：——
+医生停顿了片刻，像是在收拢思绪，随后依旧急切、却已较为平静地开始说道：
 
 ===Original===
 
@@ -414,7 +414,7 @@ Philpot had by this time mastered his emotion and now he was speaking quietly an
 
 ===Chinese===
 
-「这时，他那张恶人脸上露出了得色：他知道把我拿捏住了。他表面殷勤、话里裹着轻慢，说道：虽说我的一句口头承诺在他听来同立据画押一般可靠，但这终究是一桩买卖，就该按买卖的规矩来办。为确保我按期付钱，他必须握有一份担保。担保的形式，是由我亲笔写就、签名画押的一纸文书，写明——其实那确切的字句我还记得。它是这样说的：——
+「这时，他那张恶人脸上露出了得色：他知道把我拿捏住了。他表面殷勤、话里裹着轻慢，说道：虽说我的一句口头承诺在他听来同立据画押一般可靠，但这终究是一桩买卖，就该按买卖的规矩来办。为确保我按期付钱，他必须握有一份担保。担保的形式，是由我亲笔写就、签名画押的一纸文书，写明——其实那确切的字句我还记得。它是这样说的：
 
 ===Original===
 
@@ -510,7 +510,7 @@ Dr. Philpot’s face looked more gray and weary than ever and his eyes took on 
 
 ===Chinese===
 
-菲尔波特医生说这番话时，脸色比先前愈发灰暗疲惫，眼里也蒙上一层更深的阴郁。他停了下来，像是等弗伦奇开口，弗伦奇却纹丝不动，他便接着说下去：——
+菲尔波特医生说这番话时，脸色比先前愈发灰暗疲惫，眼里也蒙上一层更深的阴郁。他停了下来，像是等弗伦奇开口，弗伦奇却纹丝不动，他便接着说下去：
 
 ===Original===
 

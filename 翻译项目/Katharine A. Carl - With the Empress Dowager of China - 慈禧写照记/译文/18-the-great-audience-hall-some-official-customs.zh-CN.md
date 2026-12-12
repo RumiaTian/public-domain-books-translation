@@ -1,4 +1,4 @@
-## XVI The Great Audience Hall—Some Official Customs / 十六 大朝殿——若干官场礼制
+## XVI The Great Audience Hall—Some Official Customs / 第十六章 大朝殿——若干官场礼制
 
 ===Original===
 When His Majesty the Emperor reigned alone, he was in the habit of holding his Audiences as early as three o'clock a.m. It is said, however, that this custom was owing as much to his personal shyness as to his love of early rising, for at these Audiences he would allow but two candles on the Throne-table in front of him, and the Great Hall was lighted elsewhere only by the beautiful Chinese lanterns, which shine with but a dim brilliancy and are not very effective as lights. Thus his face could not be seen if an official should so forget the Proprieties as to raise his eyes to the Imperial Person.

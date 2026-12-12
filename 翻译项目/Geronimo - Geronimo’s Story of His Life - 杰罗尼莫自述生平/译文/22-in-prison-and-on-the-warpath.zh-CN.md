@@ -52,7 +52,7 @@ We went on toward Old Mexico, but on the second day after this United States sol
 Troops did not follow us any longer, so we went south almost to Casa Grande and camped in the Sierra de Sahuaripa Mountains. We ranged in the mountains of Old Mexico for about a year, then returned to San Carlos, taking with us a herd of cattle and horses.
 
 ===Chinese===
-部队不再追了，我们便南行，几乎到了卡萨格兰德（Casa Grande），在萨瓦里帕山脉（Sierra de Sahuaripa）扎了营。我们在老墨西哥的群山里往来盘桓了约一年，随后赶着一群牛马，回到圣卡洛斯。
+部队不再追了，我们便南行，几乎到了卡萨格兰德（Casa Grande），在萨乌里帕山脉（Sierra de Sahuaripa）扎了营。我们在老墨西哥的群山里往来盘桓了约一年，随后赶着一群牛马，回到圣卡洛斯。
 
 ===Original===
 Soon after we arrived at San Carlos the officer in charge, General Crook, took the horses and cattle away from us. I told him that these were not white men’s cattle, but belonged to us, for we had taken them from the Mexicans during our wars. I also told him that we did not intend to kill these animals, but that we wished to keep them and raise stock on our range. He would not listen to me, but took the stock. I went up near Fort Apache and General Crook ordered officers, soldiers, and scouts to see that I was arrested; if I offered resistance they were instructed to kill me.

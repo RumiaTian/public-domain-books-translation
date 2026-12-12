@@ -22,13 +22,13 @@ Et accomplir je ne le puis."
 The sixth novel.﻿—Anne of Bohemia has one sole friend, and by him plays the friend's part; and in doing so achieves their common anguish, as well as the confusion of statecraft and the poulticing of a great disease.
 
 ===Chinese===
-第六部小说。——安妮（Anne）在世上只有一个朋友，而她以友人之身为他行事；由此成就了二人共同的苦痛，搅乱了国政，也敷治了沉疴。
+第六篇传奇。——安妮（Anne）在世上只有一个朋友，而她以友人之身为他行事；由此成就了二人共同的苦痛，搅乱了国政，也敷治了沉疴。
 
 ===Original===
 In the year of grace 1381 (Nicolas begins) was Dame Anne magnificently fetched from remote Bohemia, and at Westminster married to Sire Richard, the second monarch of that name to reign in England. This king, I must tell you, had succeeded while he was yet an infant, to the throne of his grandfather, the third King Edward, about whom I have told you in the story preceding this.
 
 ===Chinese===
-主历一三八一年（尼古拉（Nicolas）如此记述），安妮夫人自遥远的波西米亚被隆重迎娶，于威斯敏斯特（Westminster）与理查大人（Richard）成婚。这位理查乃是以此名号君临英格兰的第二位国王。须知此王尚在襒褒之中，便已继其祖父——即我前篇所述的第三位爱德华（Edward）国王——之位登基。
+主历一三八一年（尼古拉如此记述），安妮夫人自遥远的波希米亚被隆重迎娶，于威斯敏斯特（Westminster）与理查陛下（Sire Richard）成婚。这位理查乃是以此名号君临英格兰的第二位国王。须知此王尚在襁褓之中，便已继其祖父——即我前篇所述的第三位爱德华（Edward）国王——之位登基。
 
 ===Original===
 Queen Anne had presently noted a certain priest who went forbiddingly about her court, where he was accorded a provisional courtesy, and who went also into many hovels, where pitiable wrecks of humankind received his alms and ministrations.
@@ -40,13 +40,13 @@ Queen Anne had presently noted a certain priest who went forbiddingly about her 
 Queen Anne made inquiries. This young cleric was amanuensis to the Duke of Gloucester, she learned, and was notoriously a by-blow of the Duke's brother, dead Lionel of Clarence. She sent for this Edward Maudelain. When he came her first perception was, "How wonderful is his likeness to the King!" while the thought's commentary ran, unacknowledged, "Yes, as an eagle resembles a falcon!" For here, to the observant eye, was a more zealous person, already passion-wasted, and a far more dictatorial and stiff-necked person than the lazy and amiable King; also, this Maudelain's face and nose were somewhat too long and high: the priest was, in a word, the less comely of the pair by a very little, and to an immeasurable extent the more kinglike.
 
 ===Chinese===
-王后暗中打探。这位年轻教士乃格洛斯特公爵（Duke of Gloucester）的文书，据说系公爵亡弟克莱伦斯的莱昂内尔（Lionel of Clarence）的私生子。她召来这位爱德华·莫德莱恩（Edward Maudelain）。他到来时，她的第一个念头是："他与国王何其相似！"而暗中默然的评注则是："不错，恰如鹰隼之别！"——因为在明眼人看来，此人远比那位慵懒温厚的国王更热忱，已被激情耗损，也更为专横倔强；况且莫德莱恩的面容与鼻梁略嫌长而高耸：一言以蔽之，论容貌，此人与国王仅稍逊一筹，论气度，却远为更具王者之象。
+王后暗中打探。这位年轻教士乃格洛斯特公爵（Duke of Gloucester）的文书，据说系公爵亡弟克莱伦斯的里昂内尔（Lionel of Clarence）的私生子。她召来这位爱德华·莫德莱恩（Edward Maudelain）。他到来时，她的第一个念头是："他与国王何其相似！"而暗中默然的评注则是："不错，恰如鹰隼之别！"——因为在明眼人看来，此人远比那位慵懒温厚的国王更热忱，已被激情耗损，也更为专横倔强；况且莫德莱恩的面容与鼻梁略嫌长而高耸：一言以蔽之，论容貌，此人与国王仅稍逊一筹，论气度，却远为更具王者之象。
 
 ===Original===
 "You are my cousin now, messire," the Queen told him, and innocently offered to his lips her own.
 
 ===Chinese===
-"你现在是我的表亲了，先生，"王后对他说，天真地将自己的唇送上他的唇前。
+"你现在是我的表亲了，阁下，"王后对他说，天真地将自己的唇送上他的唇前。
 
 ===Original===
 He never moved; but their glances crossed, and for that instant she saw the face of a man who has just stepped into a quicksand. She grew red, without knowing why. Then he spoke, composedly, of trivial matters.
@@ -138,33 +138,35 @@ Nobis donet gaudium
 Beatorum omnium!"
 
 ===Chinese===
+
 莫德莱恩唱道：
 
 "万福玛利亚！吾等今呼唤，
 夜色方醒，白昼将逝。
 圣母与童贞女，无处不圆满，
-今夜之光，较暮色之踉跄步履更迅捷——
-*Agentes semper uno animo*。
+今夜渐浓的夜色更轻快迅捷，
+胜过总在暮色中踉跄独行，
+*Agentes semper uno animo*（恒常同心而行）。
 
-吾等触碰那不敢取之奖赏！
-吾等知晓那不敢解之渴！
+吾等总触碰那不敢取之奖赏！
+吾等总知晓那不敢解之渴！
 却始终向着梦中之境进发——
-*Est tui coeli in palatio!*
+*Est tui coeli in palatio!*（就在你天国的宫殿中！）
 
 路漫漫，路漫漫，沿途陷阱密布；
 吾等所继承的确知何其微小，
 盲目行走，四野皆是暮色——
-*Volo in toto; sed non valeo!*
+*Volo in toto; sed non valeo!*（我全心向往，却力不能及！）
 
 路漫漫，路漫漫，吾等何其脆弱，
 不能轻易克制必死之躯，
 亦不能轻易同行于恒常之途——
-*Et parvum carmen unum facio:*
-母亲，为你的儿子祈求，
-*Ut post hoc exilium*
-*Ut post hoc exilium*
-*Ut post hoc exilium*
-*Beatorum omnium!*"
+*Et parvum carmen unum facio:*（遂作此小诗一首：）
+
+母亲，请向你的圣子祈求，
+*Ut post hoc exilium*（愿在此流放之后）
+*Nobis donet gaudium*（赐予我们欢乐）
+*Beatorum omnium!*（赐予众蒙福者之乐！）"
 
 ===Original===
 Dame Anne had risen. She said nothing. She stayed in this posture for a lengthy while, one hand yet clasping each breast. Then she laughed, and began to speak of Long Simon's recent fever. Was there no method of establishing him in another cottage? No, the priest said, the peasants, like the cattle, were always deeded with the land, and Simon could not lawfully be taken away from his owner.
@@ -176,7 +178,7 @@ Dame Anne had risen. She said nothing. She stayed in this posture for a lengthy 
 One day, about the hour of prime, in that season of the year when fields smell of young grass, the Duke of Gloucester sent for Edward Maudelain. The court was then at Windsor. The priest came quickly to his patron. He found the Duke in company with the King's other uncle Edmund of York and bland Harry of Derby, who was John of Gaunt's oldest son, and in consequence the King's cousin. Each was a proud and handsome man: Derby alone (who was afterward King of England) had inherited the squint that distinguished this family. Today Gloucester was gnawing at his finger nails, big York seemed half-asleep, and the Earl of Derby appeared patiently to await something as yet ineffably remote.
 
 ===Chinese===
-一天，在初祷时分，正值田野弥漫新草气息的时节，格洛斯特公爵召见爱德华·莫德莱恩。彼时宫廷在温莎（Windsor）。教士迅速赶来见他的庇护人。他发现公爵正与国王的另一位叔父约克的埃德蒙（Edmund of York）以及温厚的德比的哈利（Harry of Derby）同在——后者是约翰·冈特（John of Gaunt）的长子，因此也是国王的表亲。三人皆是骄傲而英俊的男子：唯有德比（后来成为英格兰国王）继承了这一家族特有的斜视。今日格洛斯特在啃指甲，大个子约克似半睡半醒，而德比伯爵则耐心地等待着某件尚且不可名状之事。
+一天，在初祷时分，正值田野弥漫新草气息的时节，格洛斯特公爵召见爱德华·莫德莱恩。彼时宫廷在温莎（Windsor）。教士迅速赶来见他的庇护人。他发现公爵正与国王的另一位叔父约克的埃德蒙（Edmund of York）以及温厚的德比的哈里（Harry of Derby）同在——后者是约翰·冈特（John of Gaunt）的长子，因此也是国王的表亲。三人皆是骄傲而英俊的男子：唯有德比（后来成为英格兰国王）继承了这一家族特有的斜视。今日格洛斯特在啃指甲，大个子约克似半睡半醒，而德比伯爵则耐心地等待着某件尚且不可名状之事。
 
 ===Original===
 "Sit down!" snarled Gloucester. His lean and evil countenance was that of a tired devil. The priest obeyed, wondering that so high an honor should be accorded him in the view of three great noblemen. Then Gloucester said, in his sharp way: "Edward, you know, as England knows, the King's intention toward us three and our adherents. It has come to our demolishment or his. I confess a preference in the matter. I have consulted with the Pope concerning the advisability of taking the crown into my own hands. Edmund here does not want it, and my brother John is already achieving one in Spain. Eh, in imagination I was already King of England, and I had dreamed﻿—Well! today the prosaic courier arrived. Urban﻿—the Neapolitan swine!﻿—dares give me no assistance. It is decreed I shall never reign in these islands. And I had dreamed﻿—Meanwhile, de Vere and de la Pole are at the King day and night, urging revolt. As matters go, within a week or two, the three heads before you will be embellishing Temple Bar. You, of course, they will only hang."
@@ -212,7 +214,7 @@ Maudelain recoiled, for he thought this twitching man insane.
 Openly Gloucester sneered. "Listen!" he rapped out toward Maudelain; "when they were drawing up the Great Peace at Brétigny, it happened, as is notorious, that the Black Prince, my brother, wooed in this town the Demoiselle Alixe Riczi, whom in the outcome he abducted. It is not so generally known, however, that, finding this sister of the Vicomte de Montbrison a girl of obdurate virtue, my brother had prefaced the action by marriage."
 
 ===Chinese===
-格洛斯特公然嗤笑。"听着！"他转向莫德莱恩厉声说；"当年在布列塔尼签署《大和约》之际，众所周知，我的兄弟黑太子在这座城镇向阿里克丝·里奇小姐（Demoiselle Alixe Riczi）求爱，最终将她劫走。然而不那么广为人知的是，我兄弟发现蒙布里松子爵（Vicomte de Montbrison）的这位姐妹贞烈不屈，遂先以婚姻为铺垫。"
+格洛斯特公然嗤笑。"听着！"他转向莫德莱恩厉声说；"当年在布雷蒂尼（Brétigny）签署《大和约》之际，众所周知，我的兄弟黑太子在这座城镇向阿里克丝·里齐小姐（Demoiselle Alixe Riczi）求爱，最终将她劫走。然而不那么广为人知的是，我兄弟发现蒙布里松子爵（Vicomte de Montbrison）的这位姐妹贞烈不屈，遂先以婚姻为铺垫。"
 
 ===Original===
 "And what have I to do with all this?" said Edward Maudelain.
@@ -224,7 +226,7 @@ Openly Gloucester sneered. "Listen!" he rapped out toward Maudelain; "when they 
 Gloucester retorted: "More than you think. For this Alixe was conveyed to Chertsey, here in England, where at the year's end she died in childbirth. A little before this time had Sir Thomas Holland seen his last day﻿—the husband of that Joane of Kent whom throughout life my brother loved most marvellously. The disposition of the late Queen-Mother is tolerably well known. I make no comment save that to her moulding my brother was as so much wax. In fine, the two lovers were presently married, and their son reigns today in England. The abandoned son of Alixe Riczi was reared by the Cistercians at Chertsey, where some years ago I found you."
 
 ===Chinese===
-格洛斯特反驳道："关系远超你想象。因为这位阿里克丝被送往英格兰境内的切特西（Chertsey），在年末分娩时死去。此前不久，托马斯·霍兰爵士（Sir Thomas Holland）寿终——此人正是那位肯特的琼安（Joane of Kent）的丈夫，我兄弟终生对她怀有至为奇妙的爱慕。先王太后的倾向已是众所周知。我不置评论，仅说她对我兄弟的塑造，如同蜡在模中。总之，这对恋人不久便结了婚，他们的儿子如今在英格兰为王。阿里克丝·里奇所遗弃的幼子由切特西的熙笃会士抚养，数年前我在那里找到了你。"
+格洛斯特反驳道："关系远超你想象。因为这位阿里克丝被送往英格兰境内的切特西（Chertsey），在年末分娩时死去。此前不久，托马斯·霍兰爵士（Sir Thomas Holland）寿终——此人正是那位肯特的琼安（Joane of Kent）的丈夫，我兄弟终生对她怀有至为奇妙的爱慕。先王太后的倾向已是众所周知。我不置评论，仅说她对我兄弟的塑造，如同蜡在模中。总之，这对恋人不久便结了婚，他们的儿子如今在英格兰为王。阿里克丝·里齐所遗弃的幼子由切特西的熙笃会士抚养，数年前我在那里找到了你。"
 
 ===Original===
 He spoke with a stifled voice, wrenching forth each sentence; and now with a stiff forefinger flipped a paper across the table. "*In extremis* my brother did more than confess. He signed﻿—your Majesty," said Gloucester. The Duke on a sudden flung out his hands, like a wizard whose necromancy fails, and the palms were bloodied where his nails had cut the flesh.
@@ -260,7 +262,7 @@ Now Maudelain twisted the paper between his long, wet fingers and appeared to me
 "It would be advisable, your Grace," observed the Earl of Derby, suavely, and breaking his silence for the first time, "that you yourself should wed Dame Anne, once the Apostolic See has granted the necessary dispensation. Treading too close upon the fighting requisite to bring about the dethronement and death of our nominal lord the so-called King, a war with Bohemia, which would be only too apt to follow this noble lady's assassination, would be highly inconvenient, and, lacking that, we would have to pay back her dowry."
 
 ===Chinese===
-"大人，"德比伯爵圆滑地开口，打破了他此前的沉默，"明智的做法是，一旦宗座授予必要的特许，您亲自迎娶安妮夫人。在为推翻并处死我们名义上的君主——那位所谓的国王——而必须进行的战争之后，紧接着与波西米亚开战——暗杀这位高贵的女士极易引来这样的战争——将极不方便；况且若不如此，我们还得退还她的嫁妆。"
+"大人，"德比伯爵圆滑地开口，打破了他此前的沉默，"明智的做法是，一旦宗座授予必要的特许，您亲自迎娶安妮夫人。在为推翻并处死我们名义上的君主——那位所谓的国王——而必须进行的战争之后，紧接着与波希米亚开战——暗杀这位高贵的女士极易引来这样的战争——将极不方便；况且若不如此，我们还得退还她的嫁妆。"
 
 ===Original===
 Then these three princes rose and knelt before the priest; they were clad in long bright garments, and they glittered with gold and many jewels. He standing among them shuddered in his sombre robe. "Hail, King of England!" cried these three.
@@ -272,7 +274,7 @@ Then these three princes rose and knelt before the priest; they were clad in lon
 "Hail, ye that are my kinsmen!" he answered; "hail, ye that spring of an accursed race, as I! And woe to England for that hour wherein Manuel of Poictesme held traffic with the Sorceress of Provence, and the devil's son begot an heir for England! Of ice and of lust and of hellfire are all we sprung; old records attest it; and fickle and cold and ravenous and without shame are all our race until the end. Of your brother's dishonor ye make merchandise today, and today fratricide whispers me, and leers, and, Heaven help me! I attend. O God of Gods! wilt Thou dare bid a man live stainless, having aforetime filled his veins with such a venom? Then haro, will I cry from Thy deepest hell.﻿ ﻿… Oh, now let the adulterous Redeemer of Poictesme rejoice in his tall fires, to note that his descendants know of what wood to make a crutch! You are very wise, my kinsmen. Take your measures, messieurs who are my kinsmen! Though were I of any other race, with what expedition would I now kill you, I that recognize within me the strength to do it! Then would I slay you! without any animosity, would I slay you then, just as I would kill as many splendid snakes!"
 
 ===Chinese===
-"万岁，我的亲族！"他应道；"万岁，你们这些与我一样出自被诅咒血脉的后裔！英格兰当悲号，因为那一日——当普瓦图的曼努埃尔（Manuel of Poictesme）与普罗旺斯的女巫（Sorceress of Provence）媾合，那恶魔之子为英格兰孕育了继承人！我们皆源于冰霜、淫欲与地狱之火；古籍为证；而我们全族，自始至终，皆是轻浮、冷酷、贪饕且不知羞耻之辈。你们今日以兄长的耻辱为买卖，今日弑亲的念头在我耳边低语、谄笑，而——天助我也！——我在倾听。哦，万神之神！您竟敢要求一个人活得一尘不染，此前却往他的血管里灌满了此等毒液？那么我要从您最深的地狱发出控诉！……哦，现在就让那普瓦图的通奸救赎者在他的高火中欢欣吧，看看他的后裔懂得用什么木头来做拐杖！你们真是聪明，我的亲族。采取你们的措施吧，先生们——你们是我的亲族！若我并非此族血脉，此刻我何等迅捷地杀掉你们——我认出了自己身上有此力量！那么我便要杀你们！毫无怨恨地杀你们，就像杀几条华美的毒蛇一样！"
+"万岁，我的亲族！"他应道；"万岁，你们这些与我一样出自被诅咒血脉的后裔！英格兰当悲号，因为那一日——当普瓦图的曼努埃尔（Manuel of Poictesme）与普罗旺斯的女巫（Sorceress of Provence）媾合，那恶魔之子为英格兰孕育了继承人！我们皆源于冰霜、淫欲与地狱之火；古籍为证；而我们全族，自始至终，皆是轻浮、冷酷、贪饕且不知羞耻之辈。你们今日以兄长的耻辱为买卖，今日弑亲的念头在我耳边低语、谄笑，而——天助我也！——我在倾听。哦，万神之神！您竟敢要求一个人活得一尘不染，此前却往他的血管里灌满了此等毒液？那么我要从您最深的地狱发出控诉！……哦，现在就让那普瓦图的通奸救赎者在他的高火中欢欣吧，看看他的后裔懂得用什么木头来做拐杖！你们真是聪明，我的亲族。采取你们的措施吧，诸位大人——你们是我的亲族！若我并非此族血脉，此刻我何等迅捷地杀掉你们——我认出了自己身上有此力量！那么我便要杀你们！毫无怨恨地杀你们，就像杀几条华美的毒蛇一样！"
 
 ===Original===
 He went away, laughing horribly. Gloucester drummed upon the table, his brows contracted. But the lean Duke said nothing; big York seemed to drowse; and Henry of Derby smiled as he sounded a gong for that scribe who would draw up the necessary letters. The Earl's time was not yet come, but it was nearing.
@@ -498,23 +500,24 @@ That sing, and heartily sing we,
 '*Gloria Tibi, Domine!*' "
 
 ===Chinese===
+
 莫德莱恩唱道：
 
 "基督拯救我等，尽其能，
-*A solis ortus cardine!*
+*A solis ortus cardine!*（自日出之地起！）
 因祂既是神又是人，
-*Qui natus est de virgine,*
+*Qui natus est de virgine,*（由童贞女所生，）
 我等仅是祂宏大计划的一部分，
 歌唱，我等纵情歌唱，
-'Gloria Tibi, Domine!'
+'Gloria Tibi, Domine!'（荣耀归于主！）
 
 在母牛与驴之间，
-*Enixa est puerpera;*
+*Enixa est puerpera;*（圣母诞下圣婴；）
 祂身着粗毛衣而来，
-*Qui régnât super aethera,*
+*Qui régnât super aethera,*（祂于苍穹之上作王，）
 而我等当耐心度过，
 歌唱，我等纵情歌唱，
-'Gloria Tibi, Domine!'"
+'Gloria Tibi, Domine!'（荣耀归于主！）"
 
 ===Original===
 The Queen shivered in the glad sunlight. "I am, it must be, pitiably weak," she said at last, "because I cannot sing as he does. And, since I am not very wise, were he to return even now﻿—But he will not return. He will never return," the Queen repeated, carefully. "It is strange I cannot comprehend that he will never return! Ah, Mother of God!" she cried, with a steadier voice, "grant that I may weep! nay, of thy infinite mercy let me presently find the heart to weep!" And about the Queen of England many birds sang joyously.
@@ -532,7 +535,7 @@ She sent for the King that evening, after supper, and they may well have talked 
 "Your Grace is in your twenty-second year," said the uneasy Gloucester, who was now with reason troubled, since he had been vainly seeking everywhere for the evanished Maudelain.
 
 ===Chinese===
-"陛下正值二十二岁，"神色不安的格洛斯特答道。他此时确有理由忧心，因为他一直在四处寻找消失的莫德莱恩，一无所获。
+"陛下已满二十一岁，行将二十二岁，"神色不安的格洛斯特答道。他此时确有理由忧心，因为他一直在四处寻找消失的莫德莱恩，一无所获。
 
 ===Original===
 "Then I have been under tutors and governors longer than any other ward in my dominion. My lords, I thank you for your past services, but I need them no more." They had no check handy, and Gloucester in particular foreread his death-warrant, but of necessity he shouted with the others, "Hail, King of England!"

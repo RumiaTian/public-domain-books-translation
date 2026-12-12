@@ -52,17 +52,19 @@ I should have ill endured, the day before, to be called “boy”; but now the m
 I thanked her very warmly for her solution, though it was but partial; wondering much that in her, as in woman I met on my first entering the forest, there should be such superiority to her apparent condition.
 
 ===Chinese===
+
 「可请告诉我，她怎么会全然没有心，却还能那样美——甚至没有一处可供心居住的地方。」
 
 「这个我也说不十分清楚，」她说；「但我确信，倘若她不是有法子把自己弄得比本来更美，她是不会显得那样美的。况且你要知道，你在看见她的美之前，就已经先爱上了她，把她错当成了那位大理石少女——我以为那完全是另一类存在。而使她显得美的最主要的原因是这个：她虽然谁也不爱，却爱着任何人的爱；一旦发现有人落入她的掌控，她那种想要蛊惑他、赢得他的爱的渴望（却也并非为了他的爱本身，而是要借他所表露的爱慕，对自己的美重新有所自觉），便使她变得非常可爱——尽管那是一种自我毁灭的美；因为正是这种渴望，在不断从内里消损她，直到最后，衰朽终于侵及她的脸、她的整个表面，那时，这『虚无』的可爱假面将整个碎裂，她也将永远消散。几年前，她在林中遇见过一位智者；我想，此人智慧虽高，遭际却并不比你强；他像你一样，也在此地宿了翌夜，向我讲述他的历险；这番道理便是那时他告诉我的。」
 
-我非常热忱地谢过她的这一番解释，虽然它也只是部分的；心中深自诧异：她同我初入森林时遇见的那位妇人一样，竟能如此超拔于她表面上的身份境况。
+我非常热忱地谢过她的这一番解释，虽然它也只是部分的；心中深自诧异：她同我初入森林时遇见的那位妇人一样，竟能如此超拔于她表面上的身份境况。这时她让我歇息片刻；可我实在太过激动，所谓休息，也不过是不再动弹而已。
 
 ===Original===
 In half an hour, I heard a heavy step approach and enter the house. A jolly voice, whose slight huskiness appeared to proceed from overmuch laughter, called out “Betsy, the pigs’ trough is quite empty, and that is a pity. Let them swill, lass! They’re of no use but to get fat. Ha! ha! ha! Gluttony is not forbidden in their commandments. Ha! ha! ha!” The very voice, kind and jovial, seemed to disrobe the room of the strange look which all new places wear—to disenchant it out of the realm of the ideal into that of the actual. It began to look as if I had known every corner of it for twenty years; and when, soon after, the dame came and fetched me to partake of their early supper, the grasp of his great hand, and the harvest-moon of his benevolent face, which was needed to light up the rotundity of the globe beneath it, produced such a reaction in me, that, for a moment, I could hardly believe that there was a Fairy Land; and that all I had passed through since I left home, had not been the wandering dream of a diseased imagination, operating on a too mobile frame, not merely causing me indeed to travel, but peopling for me with vague phantoms the regions through which my actual steps had led me. But the next moment, my eye fell upon a little girl who was sitting in the chimney-corner, with a little book open on her knee, from which she had apparently just looked up to fix great inquiring eyes upon me. I believed in Fairy Land again. She went on with her reading, as soon as she saw that I observed her looking at me. I went near, and peeping over her shoulder, saw that she was reading *The History of Graciosa and Percinet*.
 
 ===Chinese===
-半个钟点之后，我听见一个沉重的脚步走近，进了屋子。一个快活的声音喊了起来，那微微的沙哑，看来是笑得太多所致：「贝茜，猪食槽全空了，这可是桩憾事。给它们倒食吧，丫头！它们除了长膘别无用处。哈！哈！哈！暴饮暴食在它们的诫命里可不禁。哈！哈！哈！」这嗓音本身，亲切而欢畅，仿佛霎时剥去了这房间在一切陌生之地都带着的那种异样神情——把它从理想之国祛魅而出，送回现实之境。它看上去竟像是我已熟识了二十年的一个角落；不久，女主人来领我去同吃他们开得颇早的晚饭，他那大手的一握，还有他慈和脸面上那轮收获月——要照亮脸面底下那个圆球的浑圆，正少不了它——在我身上激起这样一股反作用，以致有那么一刻，我几乎不能相信世上有仙境；不能相信我离家以来所经历的一切，并非一种病态的想象在过于易感的躯体上所做的游荡的梦——那想象非但实实在在地引我远行，还为我双足实际踏过的地域布满了虚幻的幽灵。但下一刻，我的目光落在一个小女孩身上，她正坐在烟囱角落里，膝上摊开一本小书；她显然刚从书上抬起头来，把一双大大的、好奇的眼睛定在我身上。我又相信仙境了。她一见我察觉她在望我，便又低头读她的书。我走近些，从她肩头望过去，见她读的是《格蕾西奥莎与珀西内的故事》（*The History of Graciosa and Percinet*）。
+
+半个钟点之后，我听见一个沉重的脚步走近，进了屋子。一个快活的声音喊了起来，那微微的沙哑，看来是笑得太多所致：「贝茜，猪食槽全空了，这可是桩憾事。给它们倒食吧，丫头！它们除了长膘别无用处。哈！哈！哈！暴饮暴食在它们的诫命里可不禁。哈！哈！哈！」这嗓音本身，亲切而欢畅，仿佛霎时剥去了这房间在一切陌生之地都带着的那种异样神情——把它从理想之国祛魅而出，送回现实之境。它看上去竟像是我已熟识了二十年的一个角落；不久，女主人来领我去同吃他们开得颇早的晚饭，他那大手的一握，还有他慈和脸面上那轮收获月——要照亮脸面底下那个圆球的浑圆，正少不了它——在我心里激起那样一阵反应，以致有那么一刻，我几乎不能相信世上有仙境；不能相信我离家以来所经历的一切，并非一种病态的想象在过于易感的躯体上所做的游荡的梦——那想象非但实实在在地引我远行，还为我双足实际踏过的地域布满了虚幻的幽灵。但下一刻，我的目光落在一个小女孩身上，她正坐在烟囱角落里，膝上摊开一本小书；她显然刚从书上抬起头来，把一双大大的、好奇的眼睛定在我身上。我又相信仙境了。她一见我察觉她在望我，便又低头读她的书。我走近些，从她肩头望过去，见她读的是《格蕾西奥莎与珀西内的故事》（The History of Graciosa and Percinet）。
 
 ===Original===
 “Very improving book, sir,” remarked the old farmer, with a good-humored laugh. “We are in the very hottest corner of Fairy Land here. Ha! ha! Stormy night, last night, sir.”

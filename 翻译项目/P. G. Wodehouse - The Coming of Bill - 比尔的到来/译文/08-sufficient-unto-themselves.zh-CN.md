@@ -88,8 +88,6 @@ In a word, he was very young, very much in love, and for the first time in his l
 而他心里始终存着一份感激，感激她为他所做的一切。她舍弃了一切来分享他的生活。她曾把他放上天平，同财富、安逸、同她在世间大人物中间的位置一起称量，然后选中了他。有时，这念头使他充满一种忘乎所以的骄傲；有时，他又感到一种感恩的谦卑，恨不得拜倒在地，崇拜这位肯屈尊俯就他的女神。
 一句话：他非常年轻，非常在恋爱，而且生平头一回，全身血管里的每一滴血都在活着。
 
----
-
 ===Original===
 
 Hank returned to New York in due course. He came to the studio the same night, and he had not been there five minutes before a leaden weight descended on Kirk’s soul. It was as he had feared. Ruth did not like him.
@@ -193,8 +191,6 @@ Since then the picture had been laid aside, but Kirk’s desire to be up and at 
 他实际说的是：「好吧，亲爱的。我写信告诉她别来了。」
 他知道自己软弱得可憎，可他不在乎。他甚至在这投降里尝到了几分甜。块头大、筋节粗的男人，偏偏容易在女人面前犯这种软病。当年赫拉克勒斯（Hercules）替翁法勒（Omphale）纺线的时候，八成也挂着这么一副傻呵呵的笑脸。
 打那以后，那幅画就搁下了，可柯克要起身大干的念头却越闲越长。懒汉一旦当真打定主意朝一件活计扑上去，就像一条咬住骨头的狗。
-
----
 
 ===Original===
 
@@ -366,8 +362,6 @@ She pressed her head contentedly against his arm.
 「你真乖！我要当你有生以来最好的模特。我一根肌肉都不动，站到倒下为止。」
 「你可不许来这一套。你只要觉出一点点的累，就得立刻从那座模特宝座上下来。」
 
----
-
 ===Original===
 
 The picture which Kirk was painting was one of those pictures which thousands of young artists are working on unceasingly every day. Kirk’s ideas about it were in a delightfully vague state. He had a notion that it might turn out in the end as “Carmen.” On the other hand, if anything went wrong and he failed to insert a sufficient amount of wild devilry into it, he could always hedge by calling it *A Reverie* or *The Spanish Maiden*.
@@ -450,8 +444,6 @@ The doctor took him by the shoulders. He had to stretch to do it.
 医生抓住他的双肩。要够得着，他还得踮脚伸胳膊。
 「你走开，年轻人。」他说。「绕着街区遛一圈去。这场戏里没你的戏份。」
 
----
-
 ===Original===
 
 Kirk was waiting in the hall when he left a few minutes later.
@@ -491,8 +483,6 @@ Kirk looked at him in utter astonishment. His words seemed meaningless. And then
 柯克目瞪口呆地望着他。他的话似乎毫无意义。接着，突然间，他懂了，他的心仿佛停止了跳动。
 「你该不是说——」他声音发哑地说。
 「我就是说。」医生说。「再见，我的孩子。我得赶紧走了。你找我时，我正要动身去医院。」
-
----
 
 ===Original===
 

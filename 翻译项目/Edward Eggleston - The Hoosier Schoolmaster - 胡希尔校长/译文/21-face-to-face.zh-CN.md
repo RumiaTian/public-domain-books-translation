@@ -1,4 +1,4 @@
-## XIX Face to Face / 面对面
+## XIX Face to Face / 十九 面对面
 
 ===Original===
 In the lane, in the dark, under the shadow of the barn, Ralph met Hannah carrying her bucket of milk (they have no pails in Indiana).22 He could see only the white foam on the milk, and Hannah’s white face. Perhaps it was well that he could not see how white Hannah’s face was at that moment when a sudden trembling made her set down the heavy bucket. At first neither spoke. The recollection of all the joy of that walk together in the night came upon them both. And a great sense of loss made the night seem supernaturally dark to Ralph. Nor was it any lighter in the hopeless heart of the bound girl. The presence of Ralph did not now, as before, make the darkness of her life light.
@@ -6,7 +6,7 @@ In the lane, in the dark, under the shadow of the barn, Ralph met Hannah carryin
 “Hannah﻿—” said Ralph presently, and stopped. For he could not finish the sentence. With a rush there came upon him a consciousness of the suspicions that filled Hannah’s mind. And with it there came a feeling of guilt. He saw himself from her standpoint, and felt a remorse almost as keen as it could have been had he been a criminal. And this sudden and morbid sense of his guilt as it appeared to Hannah paralyzed him. But when Hannah lifted her bucket with her hand, and the world with her heavy heart, and essayed to pass him, Ralph rallied and said:
 
 ===Chinese===
-在小巷里，黑暗中，谷仓的影子底下，拉尔夫迎面碰上了提着奶桶的汉娜（印第安纳那地方不兴说「提桶」）。22 他只看得见奶面上的白沫，和汉娜那张苍白的脸。她忽然一阵发颤，放下了沉重的奶桶——幸而他看不清那一刻汉娜的脸色有多白。起初两人都没作声。那一夜同路而行的种种欢愉，一齐涌上两人的心头。而一种巨大的失落感，让拉尔夫觉得这黑夜黑得超乎自然。在这位契约帮工的姑娘那颗绝望的心里，夜色也不见得亮些。拉尔夫的到来，已不像从前那样，能让她生活的黑暗透进光来。
+在小巷里，黑暗中，谷仓的影子底下，拉尔夫迎面碰上了提着奶桶的汉娜（印第安纳那地方不兴说「提桶」）。22 他只看得见奶面上的白沫，和汉娜那张苍白的脸。她忽然一阵发颤，放下了沉重的奶桶——幸而他看不清那一刻汉娜的脸色有多白。起初两人都没作声。那一夜同路而行的种种欢愉，一齐涌上两人的心头。而一种巨大的失落感，让拉尔夫觉得这黑夜黑得超乎自然。在这位抵债姑娘那颗绝望的心里，夜色也不见得亮些。拉尔夫的到来，已不像从前那样，能让她生活的黑暗透进光来。
 
 「汉娜——」拉尔夫终于开了口，又停住了。这句话他没法说下去。汉娜心里满装的疑团，猛地涌上他的心头。随之而来的是一种负疚之感。他站到她的立场看自己，心里泛起一种几近罪人的痛悔。这种突然袭来的、病态的自我罪责感，让他说不出话来。可当汉娜一手提起奶桶、一颗沉重的心提起整个世界，想要从他身边走过去时，拉尔夫定了定神，说：
 
@@ -88,7 +88,7 @@ As Ralph walked away he tried to comfort himself by calling to his aid the bulld
 And it was a good thing for Ralph that the danger hanging over Shocky made immediate action necessary.
 
 ===Chinese===
-而斯莫尔医生——他方才正在谷仓里安顿他的马——走了出来，悄悄进了屋，那副模样，就好像没有竖着耳朵把这场谈话一字不漏地听进去似的。
+而斯莫尔大夫——他方才正在谷仓里安顿他的马——走了出来，悄悄进了屋，那副模样，就好像没有竖着耳朵把这场谈话一字不漏地听进去似的。
 
 拉尔夫走开时，试着唤起自己性格里那条斗牛犬来宽慰自己。可不知怎么，这回不管用了。斗牛犬不就是一位坚忍的哲人么？坚忍自有它的价值，可拉尔夫已经走到了坚忍无济于事的境地。坚忍失效之时，那位救助者的音容——他的忧患、他勇敢而得胜的坚忍——浮上心头。幸福尽可以从生活里消失，但在基督生命之光的照耀下，幸福本来也不过是件小东西。女人的爱也许与他无缘，可还有远为珍贵、远为圣洁的东西留了下来：上帝之爱。英雄式地活着，仍然可能。做工、受苦、坚忍，都还在。能为上帝做工、为上帝坚忍的人，无疑仍握着人生最好的那一份。就像那些骑士，唯有忘掉自己才寻得圣杯；哈茨克把幸福从账上勾销，反倒寻得了至纯的幸福——一种灵魂战胜人生忧患的胜利之感。懂得这种胜利的人，几乎用不着靠将来幸福的指望来给自己打气。勇敢地扛起自己的忧愁与劳作，这本身就是实实在在的天堂。
 

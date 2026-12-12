@@ -1,4 +1,4 @@
-## XVII Maida’s Nuptials / 第十七章 玛伊达的婚礼
+## XVII Maida’s Nuptials / 第十七章 玛伊达的新婚之夜
 
 ===Original===
 

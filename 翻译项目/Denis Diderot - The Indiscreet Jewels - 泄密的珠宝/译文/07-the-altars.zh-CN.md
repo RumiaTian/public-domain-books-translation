@@ -1,4 +1,4 @@
-## VII Second Trial of the Ring / 戒指的第二次试验
+## VII Second Trial of the Ring / 指环的第二次试验
 ===Original===
 
 The next evening there was to be a private supper in Mirzoza’s apartment. The persons invited came early. Before the prodigy of the preceding day, people came by inclination; this night they came purely out of politeness. All the ladies had an air of constraint, and spoke in monosyllables. They were upon the watch, and expected every moment, that some Toy would join in conversation. Notwithstanding their itch of bringing Alcina’s odd adventure on the carpet, none of them dared to undertake opening the topic. Not that they were restrained by her presence: though included in the supper-list, she did not appear; it was judged that she had a swimming in her head. However, whether it was that they became less apprehensive of danger, as the whole day long they had heard nobody speak but from the mouth; or whether they affected to appear courageous, the conversation revived, the women most suspected composed their countenances, put on an air of assurance, and Mirzoza ask’d the courtier Zegris, if he knew any entertaining news. “Madam,” replied Zegris, “you have been informed of a match between the Aga Chazour and young Siberina: I assure you it is broke off.”
@@ -12,7 +12,7 @@ The next evening there was to be a private supper in Mirzoza’s apartment. The 
 
 ===Chinese===
 
-第二天晚上，米尔佐扎房里有一场小宴。被邀的客人们来得早。前一天那桩奇事之后，人是出于好奇而来；这一晚，纯是出于客气了。太太们个个带着拘束的神气，说话只说单音节。人人竖着耳朵，时时提防哪只玩具插进话来。阿尔奇娜那桩奇事，个个心痒想提，却没人敢开这个头。倒不是阿尔奇娜本人在座掣肘：名单上虽 有她，人却没有露面；都说她头晕。然而，许是因为一整天听人说话都只从嘴里出来、胆子大了些，许是众人故意装出勇敢，谈话终于活了过来；嫌疑最重的几位太太整了整脸色，摆出一副笃定的神气，米尔佐扎便问朝臣泽格里斯（Zegris），可有什么有趣的新闻。“夫人，”泽格里斯回道，“阿加·查祖尔同年轻的西贝丽娜的婚约，您想必听说了：我告诉您，吹了。”
+第二天晚上，米尔佐莎房里有一场小宴。被邀的客人们来得早。前一天那桩奇事之后，人是出于兴致而来；这一晚，纯是出于客气了。太太们个个带着拘束的神气，说话只说单音节。人人竖着耳朵，时时提防哪只玩意插进话来。阿尔奇娜那桩奇事，个个心痒想提，却没人敢开这个头。倒不是阿尔奇娜本人在座掣肘：名单上虽有她，人却没有露面；都说她头晕。然而，许是因为一整天听人说话都只从嘴里出来、胆子大了些，许是众人故意装出勇敢，谈话终于活了过来；嫌疑最重的几位太太整了整脸色，摆出一副笃定的神气，米尔佐莎便问朝臣泽格里斯（Zegris），可有什么有趣的新闻。“夫人，”泽格里斯回道，“阿加·查祖尔同年轻的西贝丽娜的婚约，您想必听说了：我告诉您，吹了。”
 
 “为什么？”宠妃插问。“为着一个奇怪的声音，”泽格里斯接着说，“查祖尔说，在他未婚妻的梳妆台前听见的。打昨天起，苏丹宫里到处是竖着耳朵的人，指望不知怎么也能偷听到几句话——那种话，当事的人们是千万不肯自己讲的。”
 
@@ -22,9 +22,9 @@ The next evening there was to be a private supper in Mirzoza’s apartment. The 
 
 “死！”泽格里斯回道。“别的祸事，人不也都活下来了么。”
 
-“什么！”泽尔迈达叫道。“难道还有比玩具的失口更可怕的祸事？好了，中间的路没有了。要么从此与风月绝缘，要么索性打定主意，让人当个荡妇。”
+“什么！”泽尔迈达叫道。“难道还有比玩意的失口更可怕的祸事？好了，中间的路没有了。要么从此与风月绝缘，要么索性打定主意，让人当个荡妇。”
 
-“说真的，”米尔佐扎说，“这抉择够严酷的。”
+“说真的，”米尔佐莎说，“这抉择够严酷的。”
 
 “不，不，夫人，”另一位太太回道，“您等着瞧吧，太太们自会打定主意。
 
@@ -42,23 +42,23 @@ The Sultan, taking the advantage of this incertainty, and addressing the ladies,
 
 ===Chinese===
 
-她们会随玩具爱怎么叨叨就怎么叨叨；自己走自己的路，世人爱说什么说什么去。说到底，泄密的不管是女人的玩具还是她的情人，有什么两样？事情难道就少暴露一分么？”
+她们会随玩意爱怎么叨叨就怎么叨叨；自己走自己的路，世人爱说什么说什么去。说到底，泄密的不管是女人的玩意还是她的情人，有什么两样？事情难道就少暴露一分么？”
 
-“把这桩事从头至尾正正经经一想，”第三位接着说，“女人的艳遇既注定要泄露，倒不如出在玩具嘴里，强过出在情人嘴里。”
+“把这桩事从头至尾正正经经一想，”第三位接着说，“女人的艳遇既注定要泄露，倒不如出在玩意嘴里，强过出在情人嘴里。”
 
 “这见解倒新鲜。”宠妃说。
 
-“而且是真的，”出主意的那位回道：“因为请您想想，情人多半是先不满意了，才变得不严口，所以忍不住添油加醋地报复；玩具说话却不带火气，真相之外一个字不加。”
+“而且是真的，”出主意的那位回道：“因为请您想想，情人多半是先不满意了，才变得不严口，所以忍不住添油加醋地报复；玩意说话却不带火气，真相之外一个字不加。”
 
 “我可不这么看，”泽尔迈达说。“这种案子，坏掉罪人的，与其说罪供的分量，不如说证据的硬。一个情人，亲口糟蹋他献过祭的祭坛，那是一种亵渎之徒，谁也不该信他：可若是祭坛自己开了口，还有什么可答的？”
 
 “可以答：祭坛不知道自己在说什么。”第二位回道。一直没作声的莫尼玛（Monima）开了腔，拖着一个又懒又慢的调子说：“啊！我那祭坛——你们既这么叫它——爱说就说，爱闭就闭，它说什么我也不怕。”
 
-曼戈古尔恰在这时进来，莫尼玛末了的话没逃过他。他把戒指对准她，只听她的玩具喊：“别信她，她撒谎。”她左右的女客面面相觑，问这是谁的玩具在回话。
+曼戈古尔恰在这时进来，莫尼玛末了的话没逃过他。他把指环对准她，只听她的玩意喊：“别信她，她撒谎。”她左右的女客面面相觑，问这是谁的玩意在回话。
 
 “不是我的，”泽尔迈达说；“不是我的，”另一位说；“不是我的，”莫尼玛说；“不是我的，”苏丹说。人人——宠妃也在其内——咬定不是自己的。
 
-苏丹趁这片慌乱，向众太太发话道：“这么说，诸位都有祭坛了？请问，祭坛都怎么供奉？”他一面说，一面灵巧地把戒指挨个转向所有女人，独绕过米尔佐扎；她们的玩具挨个应声，只听见七高八低的一串话：“我香火旺——我被冷落——我被撇下——我被熏香——我累坏了——我没人侍候——我淢透了”等等。个个都报了自己那一句，只是报得太急，谁也对不上号。
+苏丹趁这片慌乱，向众太太发话道：“这么说，诸位都有祭坛了？请问，祭坛都怎么供奉？”他一面说，一面灵巧地把指环挨个转向所有女人，独绕过米尔佐莎；她们的玩意挨个应声，只听见七高八低的一串话：“我香火旺——我被冷落——我被撇下——我被熏香——我累坏了——我没人侍候——我腻透了”等等。个个都报了自己那一句，只是报得太急，谁也对不上号。
 
 ===Original===
 
@@ -67,6 +67,6 @@ Their jargon, sometimes rumbling, sometimes yelping, accompanied with loud laugh
 
 ===Chinese===
 
-它们那套腔调，有时輔輔作响，有时尖声吠叫，配上曼戈古尔和他朝臣们的大笑，闹出一种前所未闻的声浪。太太们一个个板起极郑重的脸，一致认为这真是滑稽得很。
+它们那套腔调，有时隆隆作响，有时尖声吠叫，配上曼戈古尔和他朝臣们的大笑，闹出一种前所未闻的声浪。太太们一个个板起极郑重的脸，一致认为这真是滑稽得很。
 
-“你们瞧，”苏丹说，“玩具们肯赏脸说咱们的语言，还替谈话出一半的力，咱们实在太有福了。器官这样一样添一套，交际场上必定大赚。说不定哪天轮到咱们男人，也用嘴以外的东西说话。谁知道呢？同玩具这样般配的东西，说不定天生就是安排来同玩具一问一答的：不过我的解剖学家可不这么看。”
+“你们瞧，”苏丹说，“玩意们肯赏脸说咱们的语言，还替谈话出一半的力，咱们实在太有福了。器官这样一样添一套，交际场上必定大赚。说不定哪天轮到咱们男人，也用嘴以外的东西说话。谁知道呢？同玩意这样般配的东西，说不定天生就是安排来同玩意一问一答的：不过我的解剖学家可不这么看。”

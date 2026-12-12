@@ -114,7 +114,7 @@ Rand nodded in return. Being thoroughly conscious of the fact that he could only
 “You shouldn’t be, if you want your money in a hurry,” Rand told her. “He’d take at least five years to get everything sold. He wouldn’t dump the whole collection on the market at once, upset prices, and spoil his future business. You know, two thousand five hundred pistols of the sort Mr. Fleming had, coming on the market in a lot, could do just that. The old-arms market isn’t so large that it couldn’t be easily saturated.”
 
 ===Chinese===
-「您要是想尽快把现钱拿到手，就不该热乎不起来，」兰德对她说，「他至少得花上五年，才能把手里的货色出清。他决不会把整批收藏一古脑儿砸进市场，搅垮行情，砸了自己往后的生意。您想想，弗莱明先生藏的那种手枪，两千五百支一齐涌上市面，后果正是如此。古董兵器这个市场本就不大，很容易就撑饱了。」
+「您要是想尽快把现钱拿到手，确实不该热乎，」兰德对她说，「他至少得花上五年，才能把手里的货色出清。他决不会把整批收藏一古脑儿砸进市场，搅垮行情，砸了自己往后的生意。您想想，弗莱明先生藏的那种手枪，两千五百支一齐涌上市面，后果正是如此。古董兵器这个市场本就不大，很容易就撑饱了。」
 
 ===Original===
 “That’s what I’d been thinking.﻿ ﻿… And then, there are some private collectors, mostly friends of Lane’s﻿—Mr. Fleming’s﻿—who are talking about forming a pool to buy the collection for distribution among themselves,” she continued.
@@ -441,8 +441,6 @@ Ritter looked at him blankly for a half-second, then grinned ruefully.
 
 ===Chinese===
 「想过，很短暂；几乎立刻就撇开了，」兰德告诉她，「理由有两条。其一，倘若真是自杀，弗莱明太太断不愿让人往深里捅咕；顺水推舟当作意外了结，她求之不得。其二，我怀疑，一个像弗莱明那样自负于枪械学问的人，肯不肯让自己那一枪被认作意外。反正我敢打包票，我是不愿让朋友们满处念叨：『好个糊涂蛋，居然不知道枪里有子弹！』我甚至怀疑，他连指望旁人相信那是场意外，都不肯。」他摇了摇头。「不。我所能得出的唯一推断是：有人谋杀了弗莱明，然后伪造出证据，意在表明这是一场意外。」他站起身。「我去去就回；我不在的这阵子，你们俩好好琢磨琢磨。」
-
----
 
 ===Original===
 Carter Tipton had his law-office on the floor above the Tri-State Detective Agency. He handled all Rand’s not infrequent legal involvements, and Rand did all his investigating and witness-chasing; annually, they compared books to see who owed whom how much. Tipton was about five years Rand’s junior, and had been in the Navy during the war. He was frequently described as New Belfast’s leading younger attorney and most eligible bachelor. His dark, conservatively cut clothes fitted him as though they had been sprayed on, he wore gold-rimmed glasses, and he was so freshly barbered, manicured, valeted and scrubbed as to give the impression that he had been born in cellophane and just unwrapped. He leaned back in his chair and waved his visitor to a seat.
@@ -1192,7 +1190,7 @@ As Rand went toward the rear, a young man rose from one of the chairs, laid asid
 There was a whole table devoted to Colts. No spurious Whitneyville Walkers; after all, a dealer can sell just so many of such top-drawer rarities before the finger of suspicion begins leveling itself in his direction, and Arnold Rivers had long ago passed that point. There were several of the commoner percussion models, however, with lovely, perfect bluing that was considerably darker than that applied at the Colt factory during the ’fifties and ’sixties of the last century. The silver plating on backstraps and trigger-guards was perfect, too, but the naval-battle and stagecoach-holdup engravings on the cylinders were far from clear﻿—in one case, completely obliterated. The cylinder of one 1851 Navy bore serial numbers that looked as though they had been altered to conform to the numbers on other parts of the weapon. Many of the Colts, however, were entirely correct, and all were in reasonably good condition.
 
 ===Chinese===
-有一整张桌子专门陈列柯尔特。没有假冒的惠特尼维尔沃克（Whitneyville Walker）；毕竟，这种顶级行情的稀罕货，一个商人卖出那么几件，怀疑的手指就该开始指到他身上了，而阿诺德·里弗斯早在多年前就越过了那道坎。不过，桌上倒有几支较常见的火帽击发型，一身漂亮完好的烤蓝，比上世纪五六十年代柯尔特工厂所上的原蓝深了不少。握把背板和扳机护圈上的镀银也毫无瑕疵，只是转轮上那些海战和劫驿车的雕纹远算不得清晰——有一支干脆磨蚀殆尽。一支 1851 型海军转轮枪的转轮上，编号瞧着像是被动过，改得与枪身其他部件的编号对上了榫。话虽如此，这批柯尔特多数件件原装真确，且品相都还过得去。
+有一整张桌子专门陈列柯尔特。没有假冒的惠特尼维尔·沃克（Whitneyville Walker）；毕竟，这种顶级行情的稀罕货，一个商人卖出那么几件，怀疑的手指就该开始指到他身上了，而阿诺德·里弗斯早在多年前就越过了那道坎。不过，桌上倒有几支较常见的火帽击发型，一身漂亮完好的烤蓝，比上世纪五六十年代柯尔特工厂所上的原蓝深了不少。握把背板和扳机护圈上的镀银也毫无瑕疵，只是转轮上那些海战和劫驿车的雕纹远算不得清晰——有一支干脆磨蚀殆尽。一支 1851 型海军转轮枪的转轮上，编号瞧着像是被动过，改得与枪身其他部件的编号对上了榫。话虽如此，这批柯尔特多数件件原装真确，且品相都还过得去。
 
 ===Original===
 Rand saw something that interested him, and picked it up.
@@ -1818,7 +1816,7 @@ Geraldine rose, not too steadily, her glass still in her hand, and took Rand’s
 There was a brief discussion of drinks. The butler received his instructions and went down the stairway; Rand broke up the feminine formation around him and ushered the ladies ahead of him into the gunroom.
 
 ===Chinese===
-关于酒水略作了一番商议。管家领了吩咐，下楼去了；兰德解散了环绕自己身边的娘儿们编队，请两位女士先行，进了枪房。
+关于酒水略作了一番商议。管家领了吩咐，下楼去了；兰德解散了环绕自己身边的娘儿们编队，请几位女士先行，进了枪房。
 
 ===Original===
 It was much as he remembered it from his visit of two years before. There was a desk in one corner, and back of it a short workbench and tool-cabinet. There was a long table in the middle of the room, its top covered with green baize, upon which many flat rectangular boxes of hardwood rested—some walnut, some rosewood, some quartered oak. Each would contain a pistol or pair of pistols, with cleaning and loading tools. In the corner farthest from the desk, he saw the head of the spiral stairway from the library below, mentioned by Gladys Fleming. There were ashstands and a couple of cocktail-tables, and a number of chairs, and the old maple cobbler’s bench on which Lane Fleming had died. The only books in the room were in a small case over the workbench; they were all arms-books.
@@ -1878,7 +1876,7 @@ Rand tasted his whiskey and looked around. “It’s one of the finest collectio
 They spent about fifteen minutes over their drinks, talking about the collection. Rand and Gladys did most of the talking, in spite of Nelda’s best efforts to monopolize the conversation. Geraldine, after a few minutes, retired into her private world and only roused herself when her sister and stepmother were about to leave. When they went out, Gladys promised to send Walters up directly; Rand heard her speaking to him at the foot of the main stairway.
 
 ===Chinese===
-三人就着酒谈了约莫一刻钟的收藏。尽管内尔达使出浑身解数要独揽话头，说话的主要还是兰德和格拉迪斯。杰拉尔丁搭了几分钟话，便退回她的私人世界里去了，直到她妹妹和继母将要离开时才回过神来。两人出门时，格拉迪斯答应即刻打发沃尔特斯上来；兰德听见她在主楼梯脚下同他说话。
+他们就着酒谈了约莫一刻钟的收藏。尽管内尔达使出浑身解数要独揽话头，说话的主要还是兰德和格拉迪斯。杰拉尔丁搭了几分钟话，便退回她的私人世界里去了，直到她姐姐和继母将要离开时才回过神来。两人出门时，格拉迪斯答应即刻打发沃尔特斯上来；兰德听见她在主楼梯脚下同他说话。
 
 ## VII / 七
 
@@ -2054,7 +2052,7 @@ Rand looked out the window. The rain-soaked lawn of the Fleming residence ended 
 The servant looked at him seriously. "No, sir; I'm not," he replied. "I've thought about it a great deal, since it happened, sir, and I just can't believe that Mr. Fleming would have that revolver, and start working on it, without knowing that it was loaded. That just isn't possible, if you'll pardon me, sir. And I can't understand how he would have shot himself while removing the charges. The fact is, when I came up here at quarter of seven, to call him for cocktails, he had the whole thing apart and spread out in front of him." The butler thought for a moment. "I believe Mr. Dunmore had something like that in mind when he called Mr. Goode."
 
 ===Chinese===
-仆人神情郑重地望着他。「不，先生；我不信，」他答道，「自出事以来，我把这事想了又想，先生，我就是不能相信，弗莱明先生会拿着那支转轮枪动手拆弄，却不知它膛里有子弹。恕我直言，先生，这根本不可能。我也想不通，他退弹药时怎么会打中自己。事实是，七点差一刻我上楼来请他用鸡尾酒时，那支枪已被他拆了个七零八落，摊了满满一桌。管家想了想。「我相信，邓莫尔先生去请古德先生时，心里转的多少就是这样的念头。」
+仆人神情郑重地望着他。「不，先生；我不信，」他答道，「自出事以来，我把这事想了又想，先生，我就是不能相信，弗莱明先生会拿着那支转轮枪动手拆弄，却不知它膛里有子弹。恕我直言，先生，这根本不可能。我也想不通，他退弹药时怎么会打中自己。事实是，七点差一刻我上楼来请他用鸡尾酒时，那支枪已被他拆了个七零八落，摊了满满一桌。」管家想了想。「我相信，邓莫尔先生去请古德先生时，心里转的多少就是这样的念头。」
 
 ===Original===
 "Well, what happened?" Rand asked. "Did the coroner or the doctor choke on calling it an accident?"
@@ -2066,7 +2064,7 @@ The servant looked at him seriously. "No, sir; I'm not," he replied. "I've thoug
 "Oh no, sir; there was no trouble of any sort about that. You see, Dr. Yardman called the coroner, as soon as he arrived, but Mr. Goode was here already. He'd come over by that path you saw, to the rear of the house, and in through the garage, which was open, since Mrs. Dunmore was out with the coupé. They all talked it over for a while, and the coroner decided that there would be no need for any inquest, and the doctor wrote out the certificate. That was all there was to it."
 
 ===Chinese===
-「哦，没有，先生；那上头没起半点波澜。您瞧，雅德曼医生（Dr. Yardman）一到便报了验尸官，可那时古德先生已经在场了。他是打您刚才望见的那条小径过来的，到宅子后头，再从车库进来——车库门开着，因为邓莫尔太太开双门轿车出门去了。几位先生商量了一阵，验尸官便认定无须开庭验尸，医生开出了证明。事情就这么了结了。」
+「哦，没有，先生；那上头没起半点波澜。您瞧，亚德曼医生一到便报了验尸官，可那时古德先生已经在场了。他是打您刚才望见的那条小径过来的，到宅子后头，再从车库进来——车库门开着，因为邓莫尔太太开双门轿车出门去了。几位先生商量了一阵，验尸官便认定无须开庭验尸，医生开出了证明。事情就这么了结了。」
 
 ===Original===
 Rand looked at the section of pistol-rack devoted to Colts.
@@ -2234,7 +2232,7 @@ Gwinnett's eyes shifted over the rows of horizontal barrels on the walls. He was
 Rand looked at the typed and signed statement to the effect that Carl Gwinnett agreed to pay the sum of fifteen thousand dollars for the Lane Fleming pistol-collection, in its entirety, within thirty days of date. That was an average of six dollars a pistol. There had been a time, not too long ago, when a pistol-collection with an average value of six dollars, particularly one as large as the Fleming collection, had been something unusual. For one thing, arms values had increased sharply in the meantime. For another, Lane Fleming had kept his collection clean of the two-dollar items which dragged down so many collectors' average values. Except for the two-dozen-odd mysterious interlopers, there wasn't a pistol in the Fleming collection that wasn't worth at least twenty dollars, and quite a few had values expressible in three figures.
 
 ===Chinese===
-兰德看着那份打字誊清、落款署名的声明，大意谓：卡尔·格温内特同意以一万五千美元总价，于三十日内买下莱恩·弗莱明手枪收藏的全部。折算下来，平均每支枪六美元。就在不算太久之前，一支平均身价六美元的手枪收藏——尤其是弗莱明这样规模的收藏——还算得上一桩稀罕物。一来，这期间古董枪身价早已暴涨。二来，莱恩·弗莱明守住了收藏的干净，没让那些两美元一档的地摊货进来拉低均价——多少藏家的平均身价，正是被这类货色拖垮的。除开那二十几件神秘的杂牌闯入货，弗莱明收藏里没有一支枪不值二十美元上下，身价须用三位数来表示的也为数不少。
+兰德看着那份打字誊清、落款署名的声明，大意谓：卡尔·格温内特同意以一万五千美元总价，于三十日内买下莱恩·弗莱明手枪收藏的全部。折算下来，平均每支枪六美元。就在不算太久之前，一支平均身价六美元的手枪收藏——尤其是弗莱明这样规模的收藏——还算得上一桩稀罕物。一来，这期间古董枪身价早已暴涨。二来，莱恩·弗莱明守住了收藏的干净，没让那些两美元一档的地摊货进来拉低均价——多少藏家的平均身价，正是被这类货色拖垮的。除开那二十几件神秘的杂牌闯入货，弗莱明收藏里没有一支枪不值至少二十美元，身价须用三位数来表示的也为数不少。
 
 ===Original===
 "Well, your offer is duly received and filed, Mr. Gwinnett," Rand told him, folding the sheet and putting it in his pocket. "This is better than an unwitnessed verbal statement that somebody is willing to pay twenty-five thousand. I'll certainly bear you in mind."
@@ -3398,7 +3396,7 @@ Rivers’s carved ivory cigarette-holder was lying beside the body, crushed at t
 Yet, apparently, Rivers had been unaware of his visitor’s murderous intentions, even while the rifle was being taken from the rack. Rand strolled back through the shop, looking about. Someone had been here with Rivers for some time; the dealer and another man had sat by the fire, drinking and smoking. On the low table was a fifth of Haig & Haig, a siphon, two glasses, a glass bowl containing water that had evidently melted from ice-cubes, and an ashtray. In the ashtray were a number of River’s cigarette butts, all holder-crimped, and a quantity of ash, some of it cigar-ash. There was no cigar-butt, and no band or cellophane wrapper.
 
 ===Chinese===
-然而，显而易见，直到步枪被人从架上取下那一刻，里弗斯都还未察觉来客的杀机。兰德在店堂里缓步往里踱，四下打量。有人同里弗斯在此处盘桓了不短的工夫；这位店主和另一个男人曾在炉边对坐，一边喝着一边抽着。矮桌上摆着一瓶海格海格（Haig & Haig）威士忌、一只苏打水虹吸瓶、两只杯子、一只盛着水的玻璃碗——那水显然是冰块化出来的——还有一只烟灰缸。烟灰缸里有一撮里弗斯的烟头，个个带着烟嘴夹出的印子；另有不少烟灰，其中有些是雪茄灰。雪茄头却没有，烟环和玻璃纸也没有。
+然而，显而易见，直到步枪被人从架上取下那一刻，里弗斯都还未察觉来客的杀机。兰德在店堂里缓步往里踱，四下打量。有人同里弗斯在此处盘桓了不短的工夫；这位店主和另一个男人曾在炉边对坐，一边喝着一边抽着。矮桌上摆着一瓶海格与海格（Haig & Haig）威士忌、一只苏打水虹吸瓶、两只杯子、一只盛着水的玻璃碗——那水显然是冰块化出来的——还有一只烟灰缸。烟灰缸里有一撮里弗斯的烟头，个个带着烟嘴夹出的印子；另有不少烟灰，其中有些是雪茄灰。雪茄头却没有，烟环和玻璃纸也没有。
 
 ===Original===
 The fire on the hearth had burned out and the ashes were cold. They were not all wood-ashes; a considerable amount of paper﻿—no, cardboard﻿—had been burned there also. Poking gently with the point of a sword he took from a rack, Rand discovered that what had been burned had been a number of cards, about six inches by four, one of which had, somehow, managed to escape the flames with nothing more than a charred edge. Improvising tweezers from a pipe-cleaner, he picked this up and looked at it. It had been typewritten:
@@ -3442,7 +3440,7 @@ Rand laid the card on the cocktail-table, along with the drinking equipment. At 
 Picking up the phone in an awkward, unnatural manner, he used a pencil from his pocket to dial a number with which he was familiar, a number that meant the same thing on any telephone exchange in the state.
 
 ===Chinese===
-他拿起诉筒，姿势别扭而生硬，又用口袋里的一支铅笔拨了个他烂熟于心的号码——一个在本州任何电话交换台上含义都相同的号码。
+他拿起话筒，姿势别扭而生硬，又用口袋里的一支铅笔拨了个他烂熟于心的号码——一个在本州任何电话交换台上含义都相同的号码。
 
 ===Original===
 “State Police, Corporal Kavaalen,” a voice singsonged out of the receiver.
@@ -3748,7 +3746,7 @@ Another flash lit the front of the shop. Rand nodded.
 “Well, let’s skip Fleming, for a minute,” McKenna suggested. “You think this butler, at the Fleming place, was robbing the collection. And you say he could’ve sold the stuff he stole to Rivers. Well, when the family gets you in to work on the collection, Jeeves, or whatever his name is, realizes that you’re going to spot what’s been going on, and will probably suspect him. He knows you’re no ordinary arms-expert; you’re an agency dick. So he gets scared. If you catch up with Rivers, Rivers’ll talk. So he comes over here, last night, and kills Rivers off before you can get to him. And while Rivers may not keep a record of the stuff he got from Jeeves, or whatever his name is﻿—”
 
 ===Chinese===
-「好吧，弗莱明的事先搁一搁，」麦肯纳提议，「你认为弗莱明家那个管家在偷收藏。你又说他偷的东西可能销给了里弗斯。这么着：等那家人把你请去料理收藏，那位吉夫斯（Jeeves）——不管他名姓为何——就明白你迟早看穿这出戏，多半还会疑到他头上。他知道你不是寻常的枪械专家；你是吃侦探饭的。于是他慌了神。你若追到里弗斯头上，里弗斯会开口。于是他昨晚摸到这儿，抢在你前头把里弗斯灭了口。而里弗斯从吉夫斯——不管他名姓为何——手里收下的货，兴许不入账，可是——
+「好吧，弗莱明的事先搁一搁，」麦肯纳提议，「你认为弗莱明家那个管家在偷收藏。你又说他偷的东西可能销给了里弗斯。这么着：等那家人把你请去料理收藏，那位吉夫斯（Jeeves）——不管他名姓为何——就明白你迟早看穿这出戏，多半还会疑到他头上。他知道你不是寻常的枪械专家；你是吃侦探饭的。于是他慌了神。你若追到里弗斯头上，里弗斯会开口。于是他昨晚摸到这儿，抢在你前头把里弗斯灭了口。而里弗斯从吉夫斯——不管他名姓为何——手里收下的货，兴许不入账，可是——」
 
 ===Original===
 “Walters,” Rand supplied.
@@ -4694,7 +4692,7 @@ Silence fell with a heavy thump in the car.
 “The M.E. says around ten to two,” McKenna said.
 
 ===Chinese===
-「法医说，两点差十分前后，」麦肯纳说。
+「法医说，大概在夜里十点到两点之间，」麦肯纳说。
 
 ===Original===
 “He could be wrong; them guys only guess, half the time,” Olsen argued. “And besides, Gresham had it in for Rivers. And that ain’t all, neither; he knew how to use a bayonet, too. I seen him, myself, during the war, showin’ the Home Guard how to do it, just the way Rivers was killed!” he produced triumphantly.
@@ -4766,7 +4764,7 @@ McKenna turned slowly in his seat, to face Olsen.
 “Ten to two, you say,” Rand considered. “Look. A couple of days ago, Rivers put out a new price-list to his regular customers. A lot of them, in different parts of the country, order by telephone, and some of them live in the West, where there’s a couple of hours’ time-difference. One of them, calling at, say, eight o’clock, local time, would get his call in at ten, Eastern Standard. If you checked the long-distance calls to Rivers’s number last night, now, you might get something.”
 
 ===Chinese===
-「两点差十分，你说的是，」兰德沉吟，「听我说。前两天，里弗斯给他那些老主顾发了一份新价目单。他们散在全国各地，好些个靠电话订货，有几个住在西部，那儿同这里差着两个钟头。比如说其中一位，当地时间八点打电话，打到这儿就是东部标准时间十点。你去查一查昨夜打到里弗斯号码上的长途电话，说不定能查出点东西。」
+「十点到两点，你说的是，」兰德沉吟，「听我说。前两天，里弗斯给他那些老主顾发了一份新价目单。他们散在全国各地，好些个靠电话订货，有几个住在西部，那儿同这里差着两个钟头。比如说其中一位，当地时间八点打电话，打到这儿就是东部标准时间十点。你去查一查昨夜打到里弗斯号码上的长途电话，说不定能查出点东西。」
 
 ===Original===
 “Yeah. And if he took a call after nine twenty-two, that would let Gresham out. Even Farnsworth could figure that out. Sure. I’ll check right away.”
@@ -6078,8 +6076,6 @@ He looked at his watch. It was ten minutes to nine. It was hard to say where Car
 ===Chinese===
 他看了看表。九点差十分。卡特·蒂普顿此刻人在哪里，很难说；他的贴身男仆多半知道。卡伦把电话指给他，他开始拨一通叫人电话。
 
----
-
 ===Original===
 It was eleven o’clock before he backed his car into the Fleming garage, and the rain had turned to a wet, sticky snow. All the Fleming cars were in, but Rand left the garage doors open. He also left his hat and coat in the car.
 
@@ -6848,7 +6844,7 @@ Walters turned to McKenna. “Sergeant, I am willing to accept the penalty of th
 Nelda let out an inarticulate howl of fury and sprang at him, nails raking. Corporal Kavaalen caught her wrist before she could claw the prisoner.
 
 ===Chinese===
-内尔达进出一声不成腔调的怒嚎，指甲作爪，朝他扑去。没等她挠着囚犯，卡瓦伦下士便攥住了她的手腕。
+内尔达迸出一声不成腔调的怒嚎，指甲作爪，朝他扑去。没等她挠着囚犯，卡瓦伦下士便攥住了她的手腕。
 
 ===Original===
 “That’s enough, you!” he told her. “You stop that, or you’ll spend a night in jail yourself.”
@@ -8024,7 +8020,7 @@ A lance of yellow fire jumped out of the shadows of the stairway, and there was 
 He managed, somehow, to get down the steep spiral. The little .25 Webley & Scott was lying on the bottom step; he pushed it aside with his foot, and cautioned Varcek, who was following, to avoid it. Ritter, still looking like the Perfect Butler in spite of the .380 Beretta in his hand, was standing in the hall doorway. On the floor, midway between the stairway and the door, lay Fred Dunmore. His tan coat and vest were turning dark in several places, and Rand’s own Detective Special was lying a few inches from his left hand.
 
 ===Chinese===
-他好歹设法下了那道陡峭的螺旋楼梯。那支小小的 .25 韦伯利—斯科特躺在最底一级台阶上；他用脚把它拨到一边，又提醒跟在后面的瓦尔切克留神避开。里特手里握着一支 .380 贝雷塔，模样却依旧是那位完美管家，正立在通走廊的门洞里。地板上，在楼梯与门洞的正中间，躺着弗雷德·邓莫尔。他的驼色外衣和马甲有好几处正洇成深色，兰德本人的那支警探特型，就躺在他左手边几英寸外。
+他好歹设法下了那道陡峭的螺旋楼梯。那支小小的 .25 韦伯利—斯科特躺在最底一级台阶上；他用脚把它拨到一边，又提醒跟在后面的瓦尔切克留神避开。里特手里握着一支 .380 伯莱塔，模样却依旧是那位完美管家，正立在通走廊的门洞里。地板上，在楼梯与门洞的正中间，躺着弗雷德·邓莫尔。他的驼色外衣和马甲有好几处正洇成深色，兰德本人的那支警探特型，就躺在他左手边几英寸外。
 
 ===Original===
 “He came in here and shut the door,” Ritter reported. “I couldn’t follow him in, so I took a plant in the hall. When I heard you blasting upstairs, I came in, just in time to see him coming down. You winged him in the right shoulder; he’d dropped the .25, and he had your gat in his left hand. When he saw mine, he threw one at me and missed; I gave him three back for it. See result on floor.”
@@ -8054,7 +8050,7 @@ He managed, somehow, to get down the steep spiral. The little .25 Webley & Scot
 Varcek regarded the dead man with more distaste than surprise. Evidently his experiences in Hitler’s Europe had left him with few illusions about the sanctity of human life or the extent of human perfidy. Ritter holstered the Beretta and got out a cigarette.
 
 ===Chinese===
-瓦尔切克打量着死人，嫌恶多于惊讶。显然，他在希特勒治下的欧洲的种种经历，早叫他不再对生命的神圣、对人能无耻到什么地步，抱多少幻想。里特把贝雷塔插回枪套，摸出一支烟。
+瓦尔切克打量着死人，嫌恶多于惊讶。显然，他在希特勒治下的欧洲的种种经历，早叫他不再对生命的神圣、对人能无耻到什么地步，抱多少幻想。里特把伯莱塔插回枪套，摸出一支烟。
 
 ===Original===
 “I hope you didn’t leave your lighter upstairs,” he told Rand.
@@ -8170,9 +8166,7 @@ The *Evening Mercury*, which sheet the said Jefferson Davis Rand had once cost t
 Then, at the other end of the state, the professor of Moral Science at a small theological seminary caught his wife in flagrante delicto with one of the fourth-year students and opened fire upon them, at a range of ten feet, with a 12-gauge pump-gun. The Rosemont Bayonet Murder, already pretty well withered on the vine, passed quietly into limbo.
 
 ===Chinese===
-随后，在本州的另一头，一所小小神学院的伦理学教授，把妻子同一门四年级学生当场堵在了床上，随即端起一支 12 号口径泵动霰弹枪，隔着十英尺朝两人开了火。罗斯蒙特刺刀谋杀案本已在枝头蔫得七七八八，就此悄没声息地进了被人遗忘的角落。
-
----
+随后，在本州的另一头，一所小小神学院的伦理学教授，把妻子同一名四年级学生当场堵在了床上，随即端起一支 12 号口径泵动霰弹枪，隔着十英尺朝两人开了火。罗斯蒙特刺刀谋杀案本已在枝头蔫得七七八八，就此悄没声息地进了被人遗忘的角落。
 
 ===Original===
 Summer, almost a month before its official opening, was already a fait accompli. The trees were in full leaf and invaded by nesting birds, the air was fragrant with flower scents, and the mercury column of the thermometer was stretching itself up toward the ninety mark.

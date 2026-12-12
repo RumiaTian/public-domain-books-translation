@@ -6,9 +6,10 @@ Andrews woke to a surge of gold light. He lay for a little in unconsciousness of
 He got up and shook himself hopelessly, like a rumpled dog just escaped from a pond who knows his master intends to drive him back into the water many times more. I will go to Lewes, he thought, but I will leave again before the Assizes open. He tried to calculate what day of the month it was. He had dated his letter to the Shoreham Customs, he knew, on the third of February and a week passed before the betrayal was made absolute. On the night of the tenth they had tried to run a cargo, for the last time. Then this was the fourth day of his flight, and only a few days before the Assizes opened. He must not wait in Lewes long. Too many local people would come in to watch the smugglers’ fate—or triumph, as likely as not, with a local jury to try them. Every man is against me, he thought. None are on my side save outcasts and the hoard of strangers who will come from London. Judge, counsel, officers. Must I always stand alone on one side? And his heart protested against the necessity which drove him from his present shelter.
 
 ===Chinese===
+
 安德鲁斯（Andrews）醒来时，一片金色的光正涌在眼前。他躺了片刻，除了温暖，对一切都还浑然不觉。在心神之外很远的地方，有些恼人的事实像一窝小鼠，窸窸窣窣地啃啮着。可他把它们拨在一旁，两眼盯住那道凝止的金色光波，把自己催眠得心里一片空茫。然而那些小鼠必定还在啃个不停，因为现实忽然间排山倒海地闯进了他的意识。我就要离开这里了，他想，我答应过要走；他把刘易斯（Lewes）想成一个阴森可怖的仇敌，埋伏在半路等着绊他一跤，好把他重新掼回死亡里去。可我只消到刘易斯走一遭就够了，他对自己说。我答应的不过如此。这样一想，他便琢磨，能否索性把这承诺整个儿毁掉——他管这叫“规避”。可那样我就再也不能回来了，他说；在他看来，永远失去伊丽莎白（Elizabeth）——不如说，永远失去她的声音，那把他裹在安宁里的声音——是一种无从承受、不可思议的损失。
 
-他站起来，绝望地抖了抖身子，像一只湿毛乱糟糟、刚从池塘里爬出来的狗，它知道主人还打算一次又一次把它赶回水里去。我会去刘易斯，他想，但巡回法庭（the Assizes）开庭之前，我就会再离开。他竭力盘算今天是这个月的几号。他知道，他写给肖勒姆（Shoreham）海关的那封信，落款是二月三日；此后又过了七天，背叛才真正成为定局。十日那夜，他们试着走私一批货（run a cargo）——那是最后一回。这么算来，今天是他出逃的第四天，离开庭不过几天了。他在刘易斯不能久待。到时会有太多本地人拥进城来，看走私者们的下场——或者说得一样可能，看他们的得胜，因为审他们的将是本地陪审团。人人都与我为敌，他想。站在我一边的，除了弃儿和将从伦敦涌来的成群外乡人，再没有谁。法官，辩护律师，缉私官员。难道我永远得孤零零地站在一边？他的心抗议着这番不得已——正是它把他从眼下的庇身之所赶出去。
+他站起来，绝望地抖了抖身子，像一只湿毛乱糟糟、刚从池塘里爬出来的狗，它知道主人还打算一次又一次把它赶回水里去。我会去刘易斯，他想，但巡回法庭（the Assizes）开庭之前，我就会再离开。他竭力盘算今天是这个月的几号。他知道，他写给肖勒姆（Shoreham）缉私局的那封信，落款是二月三日；此后又过了七天，背叛才真正成为定局。十日那夜，他们试着走私一批货（run a cargo）——那是最后一回。这么算来，今天是他出逃的第四天，离开庭不过几天了。他在刘易斯不能久待。到时会有太多本地人拥进城来，看走私者们的下场——或者说得一样可能，看他们的得胜，因为审他们的将是本地陪审团。人人都与我为敌，他想。站在我一边的，除了弃儿和将从伦敦涌来的成群外乡人，再没有谁。法官，辩护律师，缉私官员。难道我永远得孤零零地站在一边？他的心抗议着这番不得已——正是它把他从眼下的庇身之所赶出去。
 
 ===Original===
 The room where Elizabeth and he had told their stories the previous night was empty. He looked round for some scrap of paper on which he could write his gratitude, but there was none, nor had he any pen or ink. He did not dare to go up to where she slept, feeling that if he saw her face again he could not leave her. And yet to go without a word or sign seemed impossible. He felt in his pockets. They were empty, save for some ancient crumbs, hard as shot, and his knife. He stared at his knife hesitatingly. His heart told him to leave it as a gift which might help her, a sign that he was grateful; his mind told him that very soon in Lewes he would need it. He opened the blade and stroked it. It was clean and sharp and on it, very roughly engraved, a schoolboy’s first experiment with acids, was his name. It’s my only weapon, he thought. It’s of more use to me than to her. What could she use it for but toasting and cutting bread? I shall be defenceless without it. Leave it for that very reason, his heart appealed. A sacrifice. But to his fingers running along the blade it was so comfortingly sharp.
@@ -80,7 +81,8 @@ His shoulder falling from force of habit into a self-pitying droop, Andrews move
 Andrews, to his own surprise, smote the wall against which he stood with his fist and said aloud with a crazy fury, “You damned lechers,” walked on weeping with anger and loneliness. “I’ll be drunk if I can’t be content in any other way,” he thought. “I’ve still enough money for that, thank God.”
 
 ===Chinese===
-影子已经罩住全城，城堡再也望不见了，只剩一个模糊的隆起，或是一道耸起的肩。他开始顺一条小径下山，这条路在银色光里看着近，走起来却长。走到城头第一批七零八落的房屋时，夜色已经四合，各处点破它的，是油灯黄的闪焰；灯芯越燃越长，顶上翘起一撮撮污暗的烟塔。他小心翼翼地摸进大道（the High Street），在一家门洞的阴影里站了片刻，在心里探摸各家客栈的方位。街上行人寥寥，这条街像一艘熟睡大船的甲板，船头船尾各点着一盏灯，两侧则骤然跌进黑色的海。他对面，两座老屋癫狂地彼此倾靠，几乎在一条窄巷上空碰着——巷子叫基里街（Keerie Street），乱糟糟地扎进夜里：几块横七竖八、方方长长的客栈招牌，六英尺陡峭的鹅卵石坡，再往前便是空无。再往外，是他望不见的纽黑文（Newhaven），是英吉利海峡，是法兰西。即便在那里，也没有他的完全自由。沿海一带尽是些干瘦的小个子，斜眼，腕硬，对英国钱币的门道一清二楚——念起钱名来却音都念不正——他们认得他的脸，认卡莱昂的脸更熟。
+
+影子已经罩住全城，城堡再也望不见了，只剩一个模糊的隆起，或是一道耸起的肩。他开始顺一条小径下山，这条路在银色光里看着近，走起来却长。走到城头第一批七零八落的房屋时，夜色已经四合，各处点破它的，是油灯黄的闪焰；灯芯越燃越长，顶上翘起一撮撮污暗的烟塔。他小心翼翼地摸进大街（the High Street），在一家门洞的阴影里站了片刻，在心里探摸各家客栈的方位。街上行人寥寥，这条街像一艘熟睡大船的甲板，船头船尾各点着一盏灯，两侧则骤然跌进黑色的海。他对面，两座老屋癫狂地彼此倾靠，几乎在一条窄巷上空碰着——巷子叫基里街（Keerie Street），乱糟糟地扎进夜里：几块横七竖八、方方长长的客栈招牌，六英尺陡峭的鹅卵石坡，再往前便是空无。再往外，是他望不见的纽黑文（Newhaven），是英吉利海峡，是法兰西。即便在那里，也没有他的完全自由。沿海一带尽是些干瘦的小个子，斜眼，腕硬，对英国钱币的门道一清二楚——念起钱名来却音都念不正——他们认得他的脸，认卡莱昂的脸更熟。
 
 肩膀出于习惯又垮成那副自怜的耷拉相，安德鲁斯沿街继续往下走。三三两两还有铺子没打烊，亮着灯的橱窗里，白胡子老头儿们凑着账本细看，眼角边挤出一圈圈满足的细纹。安德鲁斯从来没有觉得这样孤单，在学校里没有过，在走私者们那层遮不严的轻蔑底下也没有过。他走过去。一个门洞里轻轻说话的两个声音让他停了脚。说话的人看不见。“今晚来吧。”“我去吗？我不该去的。”“我爱你，爱你，爱你。”
 
@@ -236,11 +238,12 @@ Mr. Farne’s laugh suddenly ceased. He stared at the scrap of paper in front of
 A tall loose-jointed man with a scrubby beard began to clear a circle on a table. “Look, folks,” he said, “here’s an artist. He’s going to draw us a woman, a peach of a woman.”
 
 ===Chinese===
+
 “女人引不起我的兴趣，”法恩先生冷冷地说。
 
 “有一位就引得动你。”安德鲁斯用一本正经的忧郁眼睛盯着他。“你可曾见过一位圣女，四周环绕着白鸟？可她又是个你知道的女人，能给男人快活。只是她太好了，不配受那个。你不许笑。我是当真的。我管她叫格蕾特尔（Gretel）。我不信天底下会有哪个男人碰得了她。”
 
-“您真是位非常古怪的年轻人，”法恩先生不以为然地说。安德鲁斯引来了注意。人们在盯着他们瞧。几个月人往跟前挤，一个胖女人开始又尖又长地笑个不停。
+“您真是位非常古怪的年轻人，”法恩先生不以为然地说。安德鲁斯引来了注意。人们在盯着他们瞧。几个人往跟前挤，一个胖女人开始又尖又长地笑个不停。
 
 “你不信我，”安德鲁斯说。“见了她你就信了。不过我可以画给你看。把铅笔和纸给我，我画她。”
 
@@ -342,13 +345,14 @@ He found himself walking down the High Street, held upright by a steady arm. Out
 “The Assizes,” said Mr. Farne. They stayed for a moment outside a square building above the window of which a fat female justice held the inevitable scales. “Here,” Mr. Farne said, “is where your friends the smugglers will be dealt with.”
 
 ===Chinese===
+
 “没有，该死的。少管我的闲事。”安德鲁斯睁开眼睛，冲法恩先生皱眉瞪眼；后者一脸惶惑地站着，望着他。
 
 “我没有恶意，”法恩先生说。“肯同我一道用饭吗，押沙龙先生？”
 
 安德鲁斯不由自主地笑了。这上了当的傻瓜当真信了，他想，当真信我叫押沙龙。“我去，”他说，“只要你不介意搀着我一条胳膊，我的腿软。一饿上来我就这样。”
 
-他发觉自己正被一条稳当的胳膊架直了身子，沿着大道往下走。一家酒馆门外，三个穿红马甲的鲍街探员（Bow-street runners）带着居高临下的轻蔑，目送他们走过。“这镇上到处都是红胸脯的知更鸟，”他扮了个鬼脸说。
+他发觉自己正被一条稳当的胳膊架直了身子，沿着大街往下走。一家酒馆门外，三个穿红马甲的鲍街探员（Bow-street runners）带着居高临下的轻蔑，目送他们走过。“这镇上到处都是红胸脯的知更鸟，”他扮了个鬼脸说。
 
 “为了巡回法庭，”法恩先生说。他们在一座四方房子外稍停了片刻，窗子上方，一尊肥胖的女性正义像捧着那杆少不了的天平。“这儿，”法恩先生说，“就是要发落你那些朋友——走私者——的地方。”
 
@@ -364,13 +368,14 @@ Andrews shook off his arm and turned to face him. “What in hell do you mean,�
 Andrews looked down at his muddy clothes. “Drunk and dirty,” he said, and added with a laugh a little self-consciously forlorn, “and damnably hungry.”
 
 ===Chinese===
+
 安德鲁斯甩开他的胳膊，转过身来面对他。“你究竟是什么意思，”他说，“我的朋友？他们才不是我的什么朋友。”
 
 “不过是个比喻罢了，”法恩先生辩白道。
 
 “为了我起见，随你把他们全绞了，”安德鲁斯嚷道。疑心让他一时清醒了大半。
 
-“我们也正指望如此，”法恩先生温声说。他伸出胳膊搂住安德鲁斯的肩。“我就住在对面『白鹿』（the White Hart）客栈，”他说。“肯赏光同我到那儿用饭吗？”
+“我们也正指望如此，”法恩先生温声说。他伸出胳膊搂住安德鲁斯的肩。“我就住在对面「白鹿」（the White Hart）客栈，”他说。“肯赏光同我到那儿用饭吗？”
 
 安德鲁斯低头看看自己一身泥污的衣裳。“又醉又脏，”他说，又笑着添了一句，那笑里带着点自觉寒酸的意味，“还饿得要死。”
 

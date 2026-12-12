@@ -1,4 +1,4 @@
-## XVI The Ripton Match / 里普顿之战
+## XVI The Ripton Match / 第十六章 里普顿之战
 
 ===Original===
 It was a curious thing in connection with the matches between Ripton and Wrykyn, that Ripton always seemed to be the bigger team. They always had a gigantic pack of forwards, who looked capable of shoving a hole through one of the pyramids. Possibly they looked bigger to the Wrykinians than they really were. Strangers always look big on the football field. When you have grown accustomed to a person’s appearance, he does not look nearly so large. Milton, for instance, never struck anybody at Wrykyn as being particularly big for a school forward, and yet today he was the heaviest man on the field by a quarter of a stone. But, taken in the mass, the Ripton pack were far heavier than their rivals. There was a legend current among the lower forms at Wrykyn that fellows were allowed to stop on at Ripton till they were twenty-five, simply to play football. This is scarcely likely to have been based on fact. Few lower form legends are.
@@ -6,7 +6,8 @@ It was a curious thing in connection with the matches between Ripton and Wrykyn,
 Jevons, the Ripton captain, through having played opposite Trevor for three seasons﻿—he was the Ripton left centre-three-quarter﻿—had come to be quite an intimate of his. Trevor had gone down with Milton and Allardyce to meet the team at the station, and conduct them up to the school.
 
 ===Chinese===
-说起里普顿（Ripton）和里金之间的比赛，有桩怪事：里普顿的队伍看上去总似乎块头更大。他们总有一大群巨人般的前锋，瞧那架势，简直能把金字塔顶出个窟窿。也许在里金人眼里，他们比实际个头显得大。球场上，生面孔看着总显大。等你看惯了一个人的模样，他就远不那么魁梧了。就拿弥尔顿来说，在里金从没人觉得他这个校队前锋块头格外惊人，可今天他却是全场最重的人，还多出四分之一英石。不过就整体而论，里普顿的前锋集团确实远比对手沉重。里金低年级中流传着一个传说，说里普顿允许家伙们留校读到二十五岁，专门为了踢球。这话恐怕不大可能有什么事实根据。低年级的传说，本就少有根据。
+
+说起里普顿和里金之间的比赛，有桩怪事：里普顿的队伍看上去总似乎块头更大。他们总有一大群巨人般的前锋，瞧那架势，简直能把金字塔顶出个窟窿。也许在里金人眼里，他们比实际个头显得大。球场上，生面孔看着总显大。等你看惯了一个人的模样，他就远不那么魁梧了。就拿弥尔顿来说，在里金从没人觉得他这个校队前锋块头格外惊人，可今天他却是全场最重的人，还多出四分之一英石。不过就整体而论，里普顿的前锋集团确实远比对手沉重。里金低年级中流传着一个传说，说里普顿允许家伙们留校读到二十五岁，专门为了踢球。这话恐怕不大可能有什么事实根据。低年级的传说，本就少有根据。
 
 杰维斯（Jevons）是里普顿队长，因为连续三个赛季与特雷弗对位交锋——他打的是里普顿的左中锋——两人已相当熟稔。特雷弗同弥尔顿和阿拉代斯一起到车站迎接客队，再领他们上学校去。
 
@@ -20,13 +21,14 @@ Jevons, the Ripton captain, through having played opposite Trevor for three seas
 “Yes.”
 
 ===Chinese===
-“圣诞以来过得怎么样？”杰维斯问。
 
-“还不错。我们丢了佩吉特，你大概听说了吧？”
+「圣诞以来过得怎么样？」杰维斯问。
 
-“就是翼锋线上那个快家伙，对吧？”
+「还不错。我们丢了佩吉特，你大概听说了吧？」
 
-“对。”
+「就是翼锋线上那个快家伙，对吧？」
+
+「对。」
 
 ===Original===
 “Well, we’ve lost a man, too.”
@@ -38,13 +40,14 @@ Jevons, the Ripton captain, through having played opposite Trevor for three seas
 “Bit greasy, I should think. We had some rain late last night.”
 
 ===Chinese===
-“嗯，我们也折了一员。”
 
-“哦，对，那个红头发前锋。我记得他。”
+「嗯，我们也折了一员。」
 
-“这样一来咱们就算半斤八两了。场地怎么样？”
+「哦，对，那个红头发前锋。我记得他。」
 
-“有点滑，我看是。昨天后半夜下了点雨。”
+「这样一来咱们就算半斤八两了。场地怎么样？」
+
+「有点滑，我看是。昨天后半夜下了点雨。」
 
 ===Original===
 The ground *was* a bit greasy. So was the ball. When Milton kicked off up the hill with what wind there was in his favour, the outsides of both teams found it difficult to hold the ball. Jevons caught it on his twenty-five line, and promptly handed it forward. The first scrum was formed in the heart of the enemy’s country.
@@ -54,9 +57,10 @@ A deep, swelling roar from either touchline greeted the school’s advantage. A 
 The scrum was a long one. For two minutes the forwards heaved and strained, now one side, now the other, gaining a few inches. The Wrykyn pack were doing all they knew to heel, but their opponents’ superior weight was telling. Ripton had got the ball, and were keeping it. Their game was to break through with it and rush. Then suddenly one of their forwards kicked it on, and just at that moment the opposition of the Wrykyn pack gave way, and the scrum broke up. The ball came out on the Wrykyn side, and Allardyce whipped it out to Deacon, who was playing half with him.
 
 ===Chinese===
+
 场地*确实*有点滑。球也一样。弥尔顿趁着那点顺风朝坡上开球之后，两队翼锋都觉得球不好拿。杰维斯在自家二十五码线上接住球，二话不说往前方递了一手。第一个并列争球，在敌方腹地结成了。
 
-两侧边线同时响起一阵深沉而渐涨的吼声，庆贺学校占了上风。大赛的一大特色，向来是呐喊。整场比赛它难得停歇——五百条嗓子齐吼同一个词，单调却气势逼人。这声音值得一听。有时，校队某个三分卫突围而出，或校队最后卫以一记漂亮的防守化解攻势，那均匀的声浪便会陡然转为激动的渐强。有时，校队被围攻、有人一记长踢将球开出边线解围，呐喊又会让位于掌声。但更多的时候，被逼到围绳边挨打的那一方，只是平稳地、一刻不停地、用足肺活量吼着那个词：“*里金*！”
+两侧边线同时响起一阵深沉而渐涨的吼声，庆贺学校占了上风。大赛的一大特色，向来是呐喊。整场比赛它难得停歇——五百条嗓子齐吼同一个词，单调却气势逼人。这声音值得一听。有时，校队某个三分卫突围而出，或校队最后卫以一记漂亮的防守化解攻势，那均匀的声浪便会陡然转为激动的渐强。有时，校队被围攻、有人一记长踢将球开出边线解围，呐喊又会让位于掌声。但更多的时候，被逼到围绳边挨打的那一方，只是平稳地、一刻不停地、用足肺活量吼着那个词：「*里金*！」
 
 这个并列争球持续了很久。整整两分钟，前锋们你推我挤、较劲发力，一会儿这边、一会儿那边，各推进几寸。里金前锋们想尽法子要把球往回勾，可对手的体重优势渐渐占了上风。里普顿得了球，并且把它牢牢控住。他们的打法是带球突破、集团冲锋。忽然，他们一个前锋把球往前一踢，正在这时，里金前锋集团的对抗垮了下来，争球散了。球从里金一侧出来，阿拉代斯一把将它甩给与他搭档打前卫的迪肯（Deacon）。
 
@@ -66,7 +70,8 @@ The scrum was a long one. For two minutes the forwards heaved and strained, now 
 And his colleague on the left darted across to stop Trevor, who had taken Deacon’s pass, and was running through on the right.
 
 ===Chinese===
-“球出来了，”参与争球的里普顿前卫喊道，“散开。出来了。”
+
+「球出来了，」参与争球的里普顿前卫喊道，「散开。出来了。」
 
 他在左侧的队友一个箭步横蹿过来拦特雷弗——特雷弗已接过迪肯的传球，正从右路突进。
 
@@ -88,11 +93,12 @@ The touch-judge ran up with his flag waving in the air, but the referee had othe
 “Here” was, Trevor saw with unspeakable disgust, some three yards from the goal-line. Rand-Brown had only had to take the pass, and he must have scored.
 
 ===Chinese===
+
 巡边员挥着旗子跑了上来，裁判却另有见解。
 
-“阵线之内前掉球，”他说，“在这儿争球。”
+「阵线之内前掉球，」他说，「在这儿争球。」
 
-特雷弗怀着难以言表的厌恶看到，“这儿”离球门线只有三码左右。兰德-布朗原本只需接住那记传球，就必得分无疑。
+特雷弗怀着难以言表的厌恶看到，「这儿」离球门线只有三码左右。兰德-布朗原本只需接住那记传球，就必得分无疑。
 
 ===Original===
 The Ripton forwards were beginning to find their feet better now, and they carried the scrum. A truculent-looking warrior in one of those ear-guards which are tied on by strings underneath the chin, and which add fifty percent to the ferocity of a forward’s appearance, broke away with the ball at his feet, and swept down the field with the rest of the pack at his heels. Trevor arrived too late to pull up the rush, which had gone straight down the right touchline, and it was not till Strachan fell on the ball on the Wrykyn twenty-five line that the danger ceased to threaten.
@@ -104,13 +110,14 @@ He was just getting round for the tenth time to bottle his opponent as before, w
 This was the man Rand-Brown was supposed to be marking, and once again did Barry’s substitute prove of what stuff his tackling powers were made. After his customary moment of hesitation, he had at the Riptonian’s neck. The Riptonian handed him off in a manner that recalled the palmy days of the old Prize Ring﻿—handing off was always slightly vigorous in the Ripton v. Wrykyn match﻿—and dashed over the line in the extreme corner.
 
 ===Chinese===
-此刻里普顿前锋们渐渐找到状态，把争球压着打。一个面目凶悍的武士——头上戴着那种用带子在下巴底下系牢的护耳，凭这物件，一个前锋的凶相能添上五成——带球突围，沿球场直冲而下，其余的前锋集团紧随其后。特雷弗赶到时已经太迟，没能拦住这波冲锋；它顺着右边边线一路碾压，直到斯特拉坎（Strachan）在里金二十五码线上扑住球，险情才算解除。
+
+此刻里普顿前锋们渐渐找到状态，把争球压着打。一个面目凶悍的武士——头上戴着那种用带子在下巴底下系牢的护耳，凭这物件，一个前锋的凶相能添上五成——带球突围，沿球场直冲而下，其余的前锋集团紧随其后。特雷弗赶到时已经太迟，没能拦住这波冲锋；它顺着右边边线一路碾压，直到斯特拉坎在里金二十五码线上扑住球，险情才算解除。
 
 即便此刻，学校的处境也不妙。对方攻势正猛，他们的三分卫只要来一回像样的配合，就极可能以一次达阵收场。所幸阿拉代斯和迪肯这对前卫，比他们对位盯防的那两个高出一筹。再者，里普顿前锋勾球迟缓，往往球还没传出去，阿拉代斯已把他盯的人妥妥地按进了泥里。
 
 他正第十度绕过去、打算照旧把他那对手罩在原地，脚下一滑。球出来的时候，他正四肢着地，而那位里普顿好手发现自己居然没人盯防，大喜过望，抡起球就往左边甩，那边正有本方一个翼锋三分卫游弋接应。
 
-这正是兰德-布朗本该盯住的人；而巴里（Barry）的替补再一次向世人展示了他擒抱功夫是何等材质。照例先迟疑了那么一瞬，他才朝那里普顿人的脖颈扑去。那一位一记推挡把他搡开，那手法直叫人想起旧日裸拳拳坛的全盛岁月——里普顿对里金一战里，推挡从来格外用力——随即从最远的边角处一跃冲过了阵线。
+这正是兰德-布朗本该盯住的人；而巴里的替补再一次向世人展示了他擒抱功夫是何等材质。照例先迟疑了那么一瞬，他才朝那里普顿人的脖颈扑去。那一位一记推挡把他搡开，那手法直叫人想起旧日裸拳拳坛的全盛岁月——里普顿对里金一战里，推挡从来格外用力——随即从最远的边角处一跃冲过了阵线。
 
 ===Original===
 There was anguish on the two touchlines. Trevor looked savage, but made no comment. The team lined up in silence.
@@ -160,13 +167,14 @@ Barry joined in the revels as well as his ankle would let him, but he was not fe
 At about eight, when things were beginning to grow really lively, and the noise seemed likely to crack the window at any moment, the door was flung open and Milton stalked in.
 
 ===Chinese===
+
 这一回，斯特拉坎轻而易举地补上了追加的两分。
 
 里普顿在剩下的几分钟里拼尽了全力，却毫无结果。比赛结束，里金领先一次攻门——一次攻门加一次达阵，对一次达阵。一个赛季里第二次，对里普顿之战以胜利告终——这种事，它可不习惯常有。
 
 ---
 
-当晚，西摩宿舍的高年级活动室欢腾了很久。满屋坐垫乱飞，天昏地暗；偶尔更暗——每当那位照例出面的活宝把煤气灯拧灭的时候。弥尔顿不在，他去参加里普顿之战后的晚宴了，代管宿舍的是米尔（Mill）。而高年级活动室对米尔没有半点敬意。
+当晚，西摩宿舍的高年级活动室欢腾了很久。满屋坐垫乱飞，天昏地暗；偶尔更暗——每当那位照例出面的活宝把煤气灯拧灭的时候。弥尔顿不在，他去参加里普顿之战后的晚宴了，代管宿舍的是米尔。而高年级活动室对米尔没有半点敬意。
 
 巴里也随着脚踝许可的程度加入了狂欢，但他心里并不痛快。无缘一队的失落，仍沉甸甸地压在心头。
 
@@ -184,12 +192,13 @@ As a matter of fact, the row *had* stopped﻿—directly he came in.
 “Congratulate you on your first, Barry. We’ve just had a meeting and given you your colours. Trevor told me to tell you.”
 
 ===Chinese===
-“这是闹的哪出？”他质问道，“立刻给我停下。”
+
+「这是闹的哪出？」他质问道，「立刻给我停下。」
 
 事实上，喧闹*确实*停了——就在他进门的那一刻。
 
-“巴里在这儿吗？”他问。
+「巴里在这儿吗？」他问。
 
-“在。”那位少年说。
+「在。」那位少年说。
 
-“恭喜你进了一队，巴里。我们刚开了会，决定授你队色。特雷弗让我来告诉你。”
+「恭喜你进了一队，巴里。我们刚开了会，决定授你队色。特雷弗让我来告诉你。」

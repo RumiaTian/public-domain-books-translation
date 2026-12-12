@@ -109,7 +109,7 @@ Charlie introduced himself. "My name's Gordon," he said, "and this is a friend o
 「不过，嘿，我说，先生！」他焦急地继续说，「你没让阿刘（Ah Loy）碰那酒吧？他可是个祸害，我那个中国佬（Chow）。你进来时看见他了吗？」
 「看见了，我们看见他了。他好像一句英语也不会说。」
 「就是他，」老人说。「就是他！他不大懂英语。不过他想要的都懂。他喝起朗姆酒来，比我见过的任何基督徒都厉害。千万别让他沾手任何带酒精的东西。酒瓶回来时准剩一半。好了，厨子，」他吼道，在粗糙的厚板桌旁坐下，用刀子敲着桌子，「快给点吃的，你就能喝一小口朗姆酒。这个新老板是你的，明白吗？牧场的所有事都归他管。我去猎水牛。我穷得叮当响。可怜的我啊！在这个上帝遗忘的地方待了十五年，」他追忆地说，手肘撑在桌子上，凝视着面前的墙。「十五年了，大部分时间和黑人、中国人在一起，活得像个黑人或中国人。可我得到了什么？我得背着我的铺盖卷离开这儿，像其他垮掉的老背包客一样上路。」
-「是挺惨的，」查理说。「你怎么会破产的？
+「是挺惨的，」查理说。「你怎么会破产的？」
 
 ===Original===
 "Oh, I came out here with a big mob of cattle," said the old man, filling his pipe, as Ah Loy placed some tin plates, a tin dish, and a bottle of Worcester sauce on the table, and withdrew to the kitchen for the provender. "I lived here, and I spent nothing, and I let 'em breed. I just looked on, and let 'em breed. Oh, there was no waste about my management. I hadn't an overseer at two pounds ten a week, to boss a lot of flash stockmen at two pounds. I jest got my own two gins and three good black boys, and I watched them cattle like a blessed father. I never saw a stranger's face from year's end to year's end. I rode all over the face of the earth, keepin' track of 'em. I kep' the wild blacks from scarin' 'em to death, and spearin' of 'em, as is their nature to, and I got speared myself in one or two little shootin' excursions I had."

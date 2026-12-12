@@ -376,7 +376,7 @@ This was a new idea to Daunt, and he had to admit its possibility.
 “I’ve thought of that, too, and there seems to be one way we might get at it. Mr. Cosgrove said he took three drives during that time﻿—first, from King’s Cross to Knightsbridge; second, from Knightsbridge to the Empire; and third, from the Follies’, to King’s Cross. Could we not find the cabmen, or at least one of them?”
 
 ===Chinese===
-「这一层我也想到了，倒似乎有一条路走得通。科斯格罗夫先生说，那段时间他坐了三趟车——头一趟，从国王十字到骑士桥；第二趟，从骑士桥到帝国剧院；第三趟，从「福利斯」回国王十字。我们何不去找找那些车夫，哪怕只找到其中一个也好？」
+「这一层我也想到了，倒似乎有一条路走得通。科斯格罗夫先生说，那段时间他坐了三趟车——头一趟，从国王十字到骑士桥；第二趟，从骑士桥到帝国剧院；第三趟，从『福利斯』回国王十字。我们何不去找找那些车夫，哪怕只找到其中一个也好？」
 
 ===Original===
 “By Jove, Lois, you should have been a detective,” Daunt said with half-unwilling admiration. “I believe it’s a good notion.”
@@ -808,7 +808,7 @@ They reached the town in about quarter of an hour. There they paid off their tax
 At the first and second garages they drew blank, but at the third they had success. It appeared that late on the Monday evening before the murder, a man, whom the proprietor instantly identified from the photograph as Cosgrove, called and asked for a car to be sent to the same crossroads near Luce Manor. It was to be there on the following Wednesday evening at 10:15, and was to wait for him and run him into Hitchin. He gave no explanation of his movements, but he turned up at the place a few minutes after the hour named, and was duly brought to Hitchin and set down near the George Hotel. Daunt had the driver sent for, and he stated he had seen his fare’s face in the light of a street lamp when he was being paid, and he also unhesitatingly selected Cosgrove’s photograph as that of the man.
 
 ===Chinese===
-头两家车行都扑了空，第三家却有了收获。据称，案发前的那个星期一晚上，夜深时分，有位客人来访——车行老板一眼就从相片里认出是科斯格罗夫——要一辆车开到卢斯庄园近旁同一个十字路口去，在次日即星期三晚上 10:15 到达那里，候着他，再把他载回希钦。他对自己的行踪未作任何解释，不过在约定的钟点过后几分钟，他果然在约定地点现身，被如约载回希钦，在「乔治」旅馆附近下了车。多恩特叫人把那位司机找来，司机说付钱时他曾借路灯看清了乘客的脸，也毫不迟疑地选中了科斯格罗夫的相片，认定就是此人。
+头两家车行都扑了空，第三家却有了收获。据称，案发前的那个星期一晚上，夜深时分，有位客人来访——车行老板一眼就从相片里认出是科斯格罗夫——要一辆车开到卢斯庄园近旁同一个十字路口去，在随后的星期三晚上 10:15 到达那里，候着他，再把他载回希钦。他对自己的行踪未作任何解释，不过在约定的钟点过后几分钟，他果然在约定地点现身，被如约载回希钦，在「乔治」旅馆附近下了车。多恩特叫人把那位司机找来，司机说付钱时他曾借路灯看清了乘客的脸，也毫不迟疑地选中了科斯格罗夫的相片，认定就是此人。
 
 ===Original===
 “How far is it from the George Hotel to the station?” asked Daunt.

@@ -16,9 +16,10 @@ It may well be said that to follow such a doubt was to inquire too curiously; bu
 My saving angel glided blind into my room, lay down upon her bier, and awaited the resurrection. I sat and awaited mine, panting to untwine from my heart the cold death-worm that twisted around it, yet picturing to myself the glow of love on the averted face of the beautiful spirit—averted from me, and bending on a radiant companion all the light withdrawn from the lovely form beside me. That light began to return. “She is coming, she is coming,” I said within me. “Back from its glowing south travels the sun of my spring, the glory of my summer.” Floating slowly up from the infinite depths of her being, came the conscious woman; up—up from the realms of stillness lying deeper than the plummet of self-knowledge can sound; up from the formless, up into the known, up into the material, up to the windows that look forth on the embodied mysteries around. Her eyelids rose. One look of love all but slew my fear. When I told her my grief, she answered with a smile of pity, yet half of disdain at the thought.
 
 ===Chinese===
+
 人尽可以说，去追随这样一个疑念，未免打探得太过好奇了；然而这念头一旦萌生、滋长、降生，我又怎能将这头妖兽斩杀，从它那可憎的纠缠中脱身？它难道不有可能是真的吗？——可即便她，又怎能助我？她对这事一无所知啊。她怎能替那未知之事作保？月亮那张沉静的脸，于我们永远是同一副模样；可它那隐没的另一半，永远朝着在我们看来不过是一片盲目无底的幽暗——然而那幽暗之中，也自有其光、自有其生——这沉静的月面，又能向我们透露些什么消息呢？我所能盼望的，不过是见她一面，向她倾诉，至少从她的微笑中寻得几分宽慰。
 
-我的救赎天使，目无所视地悄然滑入我的房间，在她的灵床上躺下，静候复活。我坐着，等候我自己的复活，喘息着想从心头解开那缠绕其上的冰冷的死亡之虫，却又在脑海中描摹那美丽之灵转过脸庞时其上爱的光辉——她把脸从我这边转开，将自身旁这可爱形躯上抽走的所有光华，都倾注在一个光辉灿烂的同伴身上。那光开始回归。"她来了，她来了，"我在心里说。"我春日的太阳、我夏日的荣光，正从它那光辉灿烂的南方向此归返。"那有知觉的女子，从她存在的无穷深处缓缓浮升而来；浮升——从那比自我认知之测锤所能探及的更深的寂静之域，浮升上来；从无形之中浮升，升入已知，升入有形之质，升到那扇朝向四下里具身诸般奥秘的窗前。她的眼皮抬起。那一眼爱意，几乎将我的恐惧尽数击灭。当我把我的苦楚告诉她时，她以一抹怜悯的微笑作答，那笑意之中却还半带着对这念头的轻蔑。
+我的救赎天使，目无所视地悄然滑入我的房间，在她的灵床上躺下，静候复活。我坐着，等候我自己的复活，喘息着想从心头解开那缠绕其上的冰冷的死亡之虫，却又在脑海中描摹那美丽之灵转过脸庞时其上爱的光辉——她把脸从我这边转开，将自身旁这可爱形躯上抽走的所有光华，都倾注在一个光辉灿烂的同伴身上。那光开始回归。“她来了，她来了，”我在心里说。“我春日的太阳、我夏日的荣光，正从它那光辉灿烂的南方向此归返。”那有知觉的女子，从她存在的无穷深处缓缓浮升而来；浮升——从那比自我认知之测锤所能探及的更深的寂静之域，浮升上来；从无形之中浮升，升入已知，升入有形之质，升到那扇朝向四下里具身诸般奥秘的窗前。她的眼皮抬起。那一眼爱意，几乎将我的恐惧尽数击灭。当我把我的苦楚告诉她时，她以一抹怜悯的微笑作答，那笑意之中却还半带着对这念头的轻蔑。
 
 ===Original===
 “If ever I find it so, I will kill myself there, that I may go to my Hades with you. But if I am dreaming of another, how is it that I always rise in my vision and come to you? You will go crazy if you fancy such foolish things,” she added, with a smile of reproof.
@@ -26,7 +27,8 @@ My saving angel glided blind into my room, lay down upon her bier, and awaited t
 The spectral thought vanished, and I was free.
 
 ===Chinese===
-"倘若我当真发觉那是如此，我便在那里寻了自尽，好与你同赴我的冥府（Hades）。可我若是在梦见另一个人，怎会每次都在我的异象中起身，来到你身边？你要是再胡想这些蠢事，可是要发疯的，"她补了一句，含着责备的笑意。
+
+“倘若我当真发觉那是如此，我便在那里寻了自尽，好与你同赴我的冥府（Hades）。可我若是在梦见另一个人，怎会每次都在我的异象中起身，来到你身边？你要是再胡想这些蠢事，可是要发疯的，”她补了一句，含着责备的笑意。
 
 那鬼魅般的念头消散了，我重获自由。
 
@@ -36,6 +38,7 @@ The spectral thought vanished, and I was free.
 It was indeed long before she came to my room again.
 
 ===Chinese===
-"要不要我告诉你，"她重又开口，双手掩面，"自你踏进这宅子的头一天起，我为何待你那般倨傲？那是因为——在你尚未进门之前，我在草坪上与你擦身而过时，便觉出一种古怪的、说不清道不明的吸引，朝你而去；这感觉一直不曾断绝，尽管我既说不清它的来由，又不肯向它低头。我为此着实恼恨。可你瞧，到底无济于事——我到底还是来了。当初我头一回发觉自己竟在你房中时，之所以那般凶，缘由也正为此。"
+
+“要不要我告诉你，”她重又开口，双手掩面，“自你踏进这宅子的头一天起，我为何待你那般倨傲？那是因为——在你尚未进门之前，我在草坪上与你擦身而过时，便觉出一种古怪的、说不清道不明的吸引，朝你而去；这感觉一直不曾断绝，尽管我既说不清它的来由，又不肯向它低头。我为此着实恼恨。可你瞧，到底无济于事——我到底还是来了。当初我头一回发觉自己竟在你房中时，之所以那般凶，缘由也正为此。”
 
 的确，过了许久，她才再度来到我的房间。

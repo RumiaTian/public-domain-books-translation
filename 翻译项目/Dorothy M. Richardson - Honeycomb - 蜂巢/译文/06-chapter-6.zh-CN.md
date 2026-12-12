@@ -6,15 +6,11 @@ The West End street﻿ ﻿… grey buildings rising on either side, feeling aw
 ===Chinese===
 西区的街……灰色的高楼在两侧拔起，摸索着退远，退进迎面而来的远方——棱角锐利地衬着天空……楼与楼相叠处柔下来的棱角……高高的塑出线脚的檐角，酥软得像面包屑，底下藏着重重的暗影……爬藤从阳台上披散下来……一带一带的窗花横过高楼，猩红的，明黄的，高高在上；一溜淡紫和雪白，鼓鼓囊囊挤在一道下斜的窗台上……一面刷白的前墙上漫过一片绿藤……一块一块的阴影和亮光。……近处那些看得见的东西的声响，随着它们移动，被碎光描了一道道、刻了一痕痕，引出去，接上无从追踪的远方的声响……叮叮地合在一起。
 
----
-
 ===Original===
 Wide golden streaming Regent Street was quite near. Some near narrow street would lead into it.
 
 ===Chinese===
 宽阔的、金色的、奔流的摄政街就在近旁。随便哪条近旁的窄街都会通进它去。
-
----
 
 ===Original===
 Flags of pavement flowing along﻿—smooth clean grey squares and oblongs, faintly polished, shaping and drawing away﻿—sliding into each other.﻿ ﻿… I am part of the dense smooth clean paving stone﻿ ﻿… sunlit; gleaming under dark winter rain; shining under warm sunlit rain, sending up a fresh stony smell﻿ ﻿… always there﻿ ﻿… dark and light﻿ ﻿… dawn, stealing.﻿ ﻿…
@@ -22,23 +18,17 @@ Flags of pavement flowing along﻿—smooth clean grey squares and oblongs, fain
 ===Chinese===
 人行道的一面面石板流淌过去——平滑干净的灰色方块和长方，微微磨出光，成着形、引着路退开去——你滑进我、我滑进你。……我是这密实、平滑、干净的路石的一部分……阳光晒着；深色的冬雨下泛着光；暖和的太阳雨里亮闪闪，蒸起一股新鲜的石头的气味……永远在那里……暗了又亮……黎明，悄悄地来。……
 
----
-
 ===Original===
 Life streamed up from the close dense stone. With every footstep she felt she could fly.
 
 ===Chinese===
 生命从密实的石头里涌上来。每踩下一步，她都觉得自己能飞。
 
----
-
 ===Original===
 The little dignified high-built cut-through street, with its sudden walled-in church, swept round and opened into brightness and a clamour of central sounds ringing harshly up into the sky.
 
 ===Chinese===
 那条小小的、气派的、高楼夹峙的近道，带着它那座突然围出墙来的教堂，一转弯，豁然开朗，涌进一片亮光和一阵当中心的喧声，刺耳地震上天去。
-
----
 
 ===Original===
 The pavement of heaven.
@@ -50,23 +40,17 @@ To walk along the radiant pavement of sunlit Regent Street forever.
 
 在阳光照耀的摄政街那灿烂的人行道上，永远走下去。
 
----
-
 ===Original===
 She sped along looking at nothing. Shops passed by, bright endless caverns screened with glass﻿ ﻿… the bright teeth of a grand piano running along the edge of its darkness, a cataract of light pouring down its raised lid; forests of hats; dresses, shining against darkness, bright headless crumpling stalks; sly, silky, ominous furs; metals, cold and clanging, brandishing the light; close prickling fire of jewels﻿ ﻿… strange people who bought these things, touched and bought them.
 
 ===Chinese===
-她一路疾走，什么也不看。铺子一间间过去，明亮的、无尽的洞穴，隔着玻璃挡着……一架大钢琴亮亮的琴齿沿着它黑沉沉的边缘跑，掀起的地板上倾下一道光的瀑布；帽子的森林；裙衫，衬着黑暗发亮，一茎茎亮亮的、没有头的、簌簌皱缩的花茎；狡猾的、丝滑的、不祥的皮草；金属，又冷又铿锵，挥舞着光；珠宝密密匝匝、刺刺扎扎的火……买这些东西的奇怪人们，摸一摸，就买了。
-
----
+她一路疾走，什么也不看。铺子一间间过去，明亮的、无尽的洞穴，隔着玻璃挡着……一架大钢琴亮亮的琴齿沿着它黑沉沉的边缘跑，掀起的琴盖上倾下一道光的瀑布；帽子的森林；裙衫，衬着黑暗发亮，一茎茎亮亮的、没有头的、簌簌皱缩的花茎；狡猾的、丝滑的、不祥的皮草；金属，又冷又铿锵，挥舞着光；珠宝密密匝匝、刺刺扎扎的火……买这些东西的奇怪人们，摸一摸，就买了。
 
 ===Original===
 She pulled up sharply in front of a window. The pavement round it was clear, allowing her to stand rooted where she had been walking, in the middle of the pavement, in the midst of the tide flowing from the clear window, a soft fresh tide of sunlit colours﻿ ﻿… clear green glass shelves laden with shapes of fluted glass, glinting transparencies of mauve and amber and green, rose-pearl and milky blue, welded to a flowing tide, freshening and flowing through her blood, a sea rising and falling with her breathing.
 
 ===Chinese===
 她在一扇橱窗前猛地收住脚。橱窗四周的人行道空空的，由得她把脚扎在她正走着的地方，站在人行道正中，站在从那扇明净的橱窗里流出来的潮水当中，一道柔和新鲜的、阳光颜色的潮水……明净的绿玻璃架子，满载着一件件车出凹槽的玻璃，紫红的、琥珀的、绿的、玫瑰珠光的和乳蓝的，一泓泓莹莹的透明，焊进一道流动的潮水里，一阵阵新起来，流过她的血，一片海，随她的呼吸一起一落。
-
----
 
 ===Original===
 The edge had gone from the keenness of the light. The street was a happy, sunny, simple street﻿—small. She was vast. She could gather up the buildings in her arms and push them away, clearing the sky﻿ ﻿… a strange darkling and she would sleep. She felt drowsy, a drowsiness in her brain and limbs and great strength, and hunger.
@@ -78,23 +62,17 @@ A clock told her she had been away from Brook Street ten minutes. Twenty minutes
 
 一座钟告诉她，她离开布鲁克街（Brook Street）已经十分钟了。还富余二十分钟。她该拿她的力气做什么用呢？同谁说说话，要不写点什么……鲍勃；鲍勃在哪儿呢？西区里的什么地方。她要从西区，给人在西区的他，写一张便条。
 
----
-
 ===Original===
 There were no cheap shops in Regent Street. She looked about. Across the way a little side street showing a small newspaper shop offered help.
 
 ===Chinese===
 摄政街上没有便宜的铺子。她四下张望。街对面一条小横巷里露着一爿小报店，递上了援手。
 
----
-
 ===Original===
 Thoroughly frightened she hurried with clenched hands down the little mean street ready to give up her scheme at the first sight of an unfriendly eye. “We went through those *awful* side streets off the West End; I was *terrified*; I didn’t know *where* he was driving us,” Mrs. Poole had said about a cabman driving to the theatre﻿ ﻿… and her face as she sat in her thick pink dress by the dining-room fire had been cunning and mean and full of terror. A small shop appeared close at hand, there were newspaper posters propped outside it and its window was full of flyblown pipes, toilet requisites, stationery and odd-looking books. “Letters may be left here,” said a dirty square of cardboard in the corner of the window. “That’s all right,” thought Miriam, “it’s a sort of agency.” She plunged into the gloomy interior. “*Yes!*” shouted a tall stout man with a red coarse face coming forward, as if she had asked something that had made him angry. “I want some notepaper, just a little, the smallest quantity you have and an envelope,” said Miriam, quivering and panic-stricken in the hostile atmosphere. The man turned and whisked a small packet off a shelf, throwing it down on the counter before her. “One penny!” bellowed the man as she took it up. “Oh, thank you,” murmured Miriam ingratiatingly putting down twopence. “Do you sell pencils?” The man’s great fingers seemed an endless time wrenching a small metal-sheathed pencil from its card. The street outside would have closed in and swallowed her up forever if she did not quickly get away.
 
 ===Chinese===
 她吓得透透的，攥紧两手，急匆匆顺着那条寒碜的小街走，一眼望见不友善的眼色就准备放弃她的计划。“我们穿过西区外面那些*可怕*的横街；我*吓坏*了；我*根本不知道*他要把我们拉到哪儿去，”普尔太太（Mrs. Poole）说过这么一句，说的是马车夫拉她们去戏院……她穿着厚厚的粉红裙坐在饭厅炉火边的那张脸，又精、又刻薄、又盛满了恐惧。一爿小店在近旁出现了，门外支着报纸招贴，橱窗里摆满落了蝇屎的烟斗、盥洗用品、文具和样子古怪的书。“信件可留存此处，”橱窗角落里一块脏兮兮的方纸板说。“这就妥了，”米丽亚姆想，“算是半个代办所。”她一头扎进幽暗的店堂。“*要什么！*”一个高大粗壮、红脸膛粗皮肤的男人迎上来吼道，仿佛她问了什么惹恼了他的话。“我要点信纸，就要一点，要你们最小的一份，再加一个信封，”米丽亚姆说，在敌意的空气里发着抖、慌了神。男人转过身，从架子上唰地抽下一小包，撂在她面前的柜台上。“一个便士！”她刚拿起来，男人就吼。“哦，谢谢您，”米丽亚姆低声下气地咕哝，放下两便士。“你们卖铅笔吗？”男人巨大的手指似乎花了无穷的时间，才把一支小小的金属壳铅笔从它的纸卡上拧下来。外头的街道眼看就要合拢过来，把她一口吞下、永不吐还，要是她不赶紧走脱的话。
-
----
 
 ===Original===
 “Dear Mr. Greville,” she wrote in a clear bold hand.﻿ ﻿… He won’t expect me to have that kind of handwriting, like his own, but stronger. He’ll admire it on the page and then hear a man’s voice, Pater’s voice talking behind it and not like it. Me. He’d be a little afraid of it. She felt her hard self standing there as she wrote, and shifted her feet a little, raising one heel from the ground, trying to feminise her attitude; but her hat was hard against her forehead, her clothes would not flow.﻿ ﻿… “Just imagine that I am in town﻿—I could have helped you with your shopping if I had known I was coming.﻿ ﻿…” The first page was half filled. She glanced at her neighbours, a woman on one side and a man on the other, both bending over telegram forms in a careless preoccupied way﻿—wealthy, with expensive clothes with West End lines.﻿ ﻿… Regent Street was Salviati’s. It was Liberty’s and a music shop and the shop with the chickens. But most of all it was Salviati’s. She feared the officials behind the long grating could see by the expression of her shoulders that she was a scrubby person who was breaking the rules by using one of the little compartments with its generosity of ink and pen and blotting paper, for letter writing. Someone was standing impatiently just behind her, waiting for her place. “*Telle est la vie*,” she concluded with a flourish, “yours sincerely,” and addressed the envelope in almost illegible scrawls. Guiltily she bought a stamp and dropped the letter with a darkening sense of guilt into the box. It fell with a little muffled plop that resounded through her as she hurried away towards Brook Street. She walked quickly, to make everything surrounding her move more quickly. London revelled and clamoured softly all round her; she strode her swiftest heightening its clamorous joy. The West End people, their clothes, their carriages and hansoms, their clean bright spring-filled houses, their restaurants and the theatres waiting for them this evening, their easy way with each other, the mysterious something behind their faces, was hers. She, too, now had a mysterious secret face﻿—a West End life of her own.﻿ ﻿…

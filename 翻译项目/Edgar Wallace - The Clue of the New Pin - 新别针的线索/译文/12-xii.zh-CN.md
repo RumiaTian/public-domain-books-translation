@@ -58,7 +58,8 @@ He sailed for Naples the next afternoon, and Tab went down to the boat to see hi
 He had asked this question about Ursula’s jewels so many times before, that Tab could not keep count of them. Therefore, he did not attempt to supply a satisfactory solution.
 
 ===Chinese===
-第二天下午，他登船去那不勒斯（Naples），塔布到码头送行。直到登船铃响起，才有人提起乌苏拉·阿德芬。
+
+第二天下午，他登船去那不勒斯（Naples），塔布到码头送行。直到离船铃响起，才有人提起乌苏拉·阿德芬。
 
 “塔布，你答应过引见我认识阿德芬小姐，这诺言我可要你兑现的。”他说着皱起眉头，像是想起什么不愉快的旧事。“老天作证，她压根儿就不该被卷进这桩事里来。她的珠宝匣究竟怎么会跑到可怜的杰西叔叔的保险库里，你到底怎么解释？对了，那间鬼屋的钥匙在我的皮箱里，警察要就给他们。我看不会，因为另一把钥匙如今在他们手里了。”
 

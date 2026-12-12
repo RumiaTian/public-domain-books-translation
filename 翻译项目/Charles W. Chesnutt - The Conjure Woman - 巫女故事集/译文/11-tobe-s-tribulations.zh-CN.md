@@ -88,9 +88,10 @@ I had never heard the vocal expression of a lost soul, but I tried, without succ
 “But Tobe kep’ on studyin’ ’bout runnin’ ’way ’tel fin’lly he ’lowed he’d go en see ole Aun’ Peggy, de cunjuh ’oman down by de Wim’l’ton Road, en ax her w’at wuz de bes’ way fer him ter sta’t. So he tuk a pa’r er pullets down ter Aun’ Peggy one night en tol’ her all ’bout his hank’in’s en his longin’s, en ax’ her w’at he’d hafter do fer ter run ’way en git free.
 
 ===Chinese===
+
 「可是托比听说了这黑人的事，也动了心思，想要逃跑上北方去，做个自由人，一天也挣它一块五。可这事他越琢磨，越觉得难办。头一条，北方远得没边儿，猎狗兴许会追着他的味儿，巡逻队（patteroles）兴许会拿住他，他也兴许一路上讨不着吃的，活活饿死；万一真叫人逮住，多半要被卖到南边老远的地界去，往后休想有解放的一天，也休想再见着老朋友们。
 
-「可托比翻来覆去琢磨逃跑这件事，末了拿定主意，去见老佩姬大娘——威尔明顿大道边上的那个巫女——问问她自己顶好怎么起头。于是一天夜里，他提了一对小母鸡下到佩姬大娘那儿，把自己的念想和巴望一五一十说给她听，问她要想逃跑得自由，该做些什么。
+「可托比翻来覆去琢磨逃跑这件事，末了拿定主意，去见老佩姬大娘——威明顿大道边上的那个巫女——问问她自己顶好怎么起头。于是一天夜里，他提了一对小母鸡下到佩姬大娘那儿，把自己的念想和巴望一五一十说给她听，问她要想逃跑得自由，该做些什么。
 
 ===Original===
 “‘W’at you wanter be free fer?’ sez Aun’ Peggy. ‘Doan you git ernuff ter eat?’
@@ -126,11 +127,12 @@ I had never heard the vocal expression of a lost soul, but I tried, without succ
 “‘Well,’ sez Aun’ Peggy, ‘I’s feared dey ain’ no easy way. De bes’ way fer you ter do is ter fix yo’ eye on de Norf Stah en sta’t. You kin put some tar on yo’ feet ter th’ow de houn’s off’n de scent, en ef you come ter a crick you mought wade ’long fer a mile er so. I sh’d say you bettah sta’t on Sad’day night, fer den mos’ lakly you won’ be miss’ ’tel Monday mawnin’, en you kin git a good sta’t on yo’ jou’ney. En den maybe in a mont’ er so you’ll retch de Norf en you’ll be free, en whar you kin eat all you want, ef you kin git it, en sleep ez long ez you mineter, ef you kin ’ford it, en whar you won’t hafter wuk ef you’d ruther go to jail.’
 
 ===Chinese===
+
 「佩姬大娘摇了摇头。『俺说不准，黑小子，』她说，『你寻摸的东西，你到底找得着找不着，还两说呢。可你要俺替你做点儿什么？』
 
 「『俺要您告诉俺，上北方去得自由，顶好走、顶省事的路子。』
 
-「『唉，』佩姬大娘说，『俺怕压根就没有省事的路子。你顶好的办法，是把眼睛盯住北极星，抬脚就走。你可以在脚上抹点儿柏油，好叫猎狗闻不着你的味儿；碰上小溪，就顺着溪水膛上一英里上下。依俺说，你顶好礼拜六夜里动身，那样多半到礼拜一早上人家才发觉你没了，你就能在道儿上抢出一个好开头。再过个把月，兴许你就到了北方，自由了；在那儿，你想吃多少吃多少——只要你弄得到；想睡多久睡多久——只要你养得起；在那儿你还可以不干活——要是你宁可蹲班房的话。』
+「『唉，』佩姬大娘说，『俺怕压根就没有省事的路子。你顶好的办法，是把眼睛盯住北极星，抬脚就走。你可以在脚上抹点儿柏油，好叫猎狗闻不着你的味儿；碰上小溪，就顺着溪水蹚上一英里上下。依俺说，你顶好礼拜六夜里动身，那样多半到礼拜一早上人家才发觉你没了，你就能在道儿上抢出一个好开头。再过个把月，兴许你就到了北方，自由了；在那儿，你想吃多少吃多少——只要你弄得到；想睡多久睡多久——只要你养得起；在那儿你还可以不干活——要是你宁可蹲班房的话。』
 
 ===Original===
 “‘But w’at is I gwine ter eat dyo’in’ er dis yer mont’ I’s trabblin’?’ ax’ Tobe. ‘It makes me sick ef I doan git my reg’lar meals.’
@@ -238,7 +240,8 @@ I had never heard the vocal expression of a lost soul, but I tried, without succ
 “‘You must ’a s’pected me ter trabbel monst’us fas’ den,’ sez Tobe, ‘fer I des sta’ted fum heah yistiddy mawnin’, en heah I is turnt back ter a nigger ag’in befo’ I’d ha’dly got useter walkin’ on all-fours. Dey’s sump’n de matter wid dat goopher er yo’n, fer yo’ cunj’in’ ain’ wuk right dis time. I crawled in a holler tree ’bout six o’clock en went ter sleep, en wen I woke up in de mawnin’ I wuz tu’nt back ag’in, en bein’ ez I hadn’ got no fu’ther ’n Rockfish Crick, I des ’lowed I’d come back en git dat goopher w’at I paid fer fix’ right.’
 
 ===Chinese===
-「『那你准是把俺当成飞毛腿了，』托比说，『因为俺不过昨天早上才打您这儿动身，俺这儿就又变回黑人啦——四条腿走路俺还没怎么走惯呢。您那副咒药准是出了岔子，您这一回的巫术没灵验。俺大概六点钟钻进一棵空心树睡了觉，早上醒来俺就变回来了；俺一想，俺统共才走到罗克菲什溪（Rockfish Crick），就寻思还是回来，叫您把这副俺花了钱的咒药给修正喽。』
+
+「『那您准是把俺当成飞毛腿了，』托比说，『因为俺不过昨天早上才打您这儿动身，俺这儿就又变回黑人啦——四条腿走路俺还没怎么走惯呢。您那副咒药准是出了岔子，您这一回的巫术没灵验。俺大概六点钟钻进一棵空心树睡了觉，早上醒来俺就变回来了；俺一想，俺统共才走到罗克菲什溪（Rockfish Crick），就寻思还是回来，叫您把这副俺花了钱的咒药给修正喽。』
 
 ===Original===
 “Aun’ Peggy scratched her head en studied a minute, en den sez she:—
@@ -256,9 +259,10 @@ I had never heard the vocal expression of a lost soul, but I tried, without succ
 “Now, Tobe had be’n monst’s fon’ er chick’n befo’ he wuz tu’nt ter a fox, but he hadn’ nebber had ez much ez he could eat befo’. En bein’ ez dere wuz so many chick’ns in dis naberhood, en dey mought be ska’ce whar he wuz gwine, he ’lowed he better stay ’roun’ dere ’tel he got kinder fat, so he could stan’ bein’ hongry a day er so ef he sh’d fin’ slim pickings fu’ther ’long. So he dug hisse’f a nice hole under a tree in de woods, en des stayed dere en eat chick’n fer a couple er weeks er so. He wuz so comf’table, eatin’ w’at he laked, en restin’ wen he wa’n’t eatin’, he des kinder los’ track er de time, ’tel befo’ he notice’ it his th’ee weeks wuz mos’ up.
 
 ===Chinese===
+
 「于是佩姬大娘把托比变成了一只狐狸。他顺着大路急匆匆出发，走了十来英里，就开始觉得有点饿。碰上一座鸡舍，他抓了一只母鸡吃了，就到树林里躺下歇夜。早上醒来，他寻思早饭不妨再来一只鸡，于是又抓了只肥嫩的小母鸡吃掉。
 
-「话说托比没变成狐狸以前，本来就馋鸡馋得没治，只是从前从来没有敞开肚皮吃过。这一带的鸡又多，他要去的兴许地方倒未必有；他就寻思，不如先在这一带盘桓些日子，把自己养得肥些，往后道上要是寻不着什么可入口的，也能扛上一两天的饿。于是他在树林里一棵树底下给自己刨了个称心如意的洞，就那么住下，吃了两个来礼拜的鸡。吃的是自己中意的，不吃了就歇着，他舒坦得很，不知不觉把日子过忘了，等他回过神来，他的三个礼拜差不多已经到头。
+「话说托比没变成狐狸以前，本来就馋鸡馋得没治，只是从前从来没有敞开肚皮吃过。这一带的鸡又多，他要去的地方兴许倒未必有；他就寻思，不如先在这一带盘桓些日子，把自己养得肥些，往后道上要是寻不着什么可入口的，也能扛上一两天的饿。于是他在树林里一棵树底下给自己刨了个称心如意的洞，就那么住下，吃了两个来礼拜的鸡。吃的是自己中意的，不吃了就歇着，他舒坦得很，不知不觉把日子过忘了，等他回过神来，他的三个礼拜差不多已经到头。
 
 ===Original===
 “But bimeby de people w’at own dese yer chick’ns ’mence’ ter miss ’em, en dey ’lowed dey wuz a fox som’ers roun’. So dey got out dey houn’s en dey hawns en dey hosses, en sta’ted off fer a fox-hunt. En sho’ nuff de houn’s got de scent, en wuz on po’ Tobe’s track in a’ hour er so.

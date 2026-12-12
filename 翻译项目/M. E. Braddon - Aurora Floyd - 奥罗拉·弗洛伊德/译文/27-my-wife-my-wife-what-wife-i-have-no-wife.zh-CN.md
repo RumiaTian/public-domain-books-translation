@@ -1,4 +1,4 @@
-## XXVII “My Wife! My Wife! What Wife? I Have No Wife.” / XXVII 「我的妻子！我的妻子！什么妻子？我没有妻子。」
+## XXVII “My Wife! My Wife! What Wife? I Have No Wife.” / 二十七 「我的妻子！我的妻子！什么妻子？我没有妻子。」
 ===Original===
 
 The Golden Lion had reassumed its accustomed air of rustic tranquillity when John Mellish returned to it. The jurymen had gone back to their different avocations, glad to have finished the business so easily; the villagers, who had hung about the inn to hear what they could of the proceedings, were all dispersed; and the landlord was eating his dinner, with his wife and family, in the comfortable little bar-parlour. He put down his knife and fork as John entered the sanded bar, and left his meal to receive such a distinguished visitor.
@@ -112,7 +112,7 @@ It was a certificate of marriage. The certificate of a marriage which had been s
 
 ===Chinese===
 
-『说不出的』难过——『说不出的』少打一个 s——还『怀着难言的焦灼期待翁斯洛广场的舞会，在那儿我将再一次望进那双温柔的蓝眼睛』的，当真是我？翁斯洛广场什么舞会？我不记得了。『那双温柔的蓝眼睛』镶的是白睫毛；那位收信的小姐后来甩了我，嫁了个有钱的皂商。」连法律也认得这场奇妙的蜕变。史密斯一八五〇年欠下的债，到一八五七年一概无效。五〇年的史密斯也许是个挥霍的无赖；五七年的史密斯也许是位良善君子，一个子儿也不肯赖账主的。难道要第二个史密斯替第一个史密斯还债么？这个问题我留给史密斯的良心和形而上学家们。毁婚之约想必也该依同一条法。第一个史密斯也许热恋过布朗小姐；第二个史密斯也许嫌恶她。难道要一八五七年的史密斯，去履行一八五〇年那位史密斯订下的婚约么？法兰西的刑律走得更远。杀人犯的罪十年无人察觉，第十一年警探查出真相，他只管笑。这必定是因为：真正那个杀人犯已不受法律的制裁；因为挥拳的那只手、主谋的那颗脑，都已不在了。
+『说不出的』难过——『说不出的』少打一个 s——还『怀着难言的焦灼期待翁斯洛广场的舞会，在那儿我将再一次望进那双温柔的蓝眼睛』的，当真是我？翁斯洛广场什么舞会？我不记得了。『那双温柔的蓝眼睛』镶的是白睫毛；那位收信的小姐后来甩了我，嫁了个有钱的皂商。」连法律也认得这场奇妙的蜕变。史密斯 1850 年欠下的债，到 1857 年一概无效。50 年的史密斯也许是个挥霍的无赖；57 年的史密斯也许是位良善君子，一个子儿也不肯赖账主的。难道要第二个史密斯替第一个史密斯还债么？这个问题我留给史密斯的良心和形而上学家们。毁婚之约想必也该依同一条法。第一个史密斯也许热恋过布朗小姐；第二个史密斯也许嫌恶她。难道要 1857 年的史密斯，去履行 1850 年那位史密斯订下的婚约么？法兰西的刑律走得更远。杀人犯的罪十年无人察觉，第十一年警探查出真相，他只管笑。这必定是因为：真正那个杀人犯已不受法律的制裁；因为挥拳的那只手、主谋的那颗脑，都已不在了。
 可怜的约翰·梅利什，过去的世界塌碎在脚边，望着空茫茫的前程，哀悼那些已死已逝的人。
 他直挺挺扑倒在矮草上，从怀里掏出那团揉皱的纸，摊开抚平在面前。
-那是一张结婚证书。一桩婚事的证书：一八五六年七月二日，在多佛的教区教堂举行；新郎詹姆斯·康耶斯，单身汉，驯马师，伦敦人，系约瑟夫·康耶斯——公共马车车夫——与其妻苏珊之子；新娘奥罗拉·弗洛伊德，闺女，系肯特郡费尔登伍德银行家阿奇博尔德·弗洛伊德之女。
+那是一张结婚证书。一桩婚事的证书：1856 年 7 月 2 日，在多佛的教区教堂举行；新郎詹姆斯·康耶斯，单身汉，驯马师，伦敦人，系约瑟夫·康耶斯——公共马车车夫——与其妻苏珊之子；新娘奥罗拉·弗洛伊德，闺女，系肯特郡费尔登伍德银行家阿奇博尔德·弗洛伊德之女。

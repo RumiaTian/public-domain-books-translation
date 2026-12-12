@@ -74,7 +74,7 @@ Paddy lay on his oars within a few strokes of her. She was floating as placidly 
 A few strokes brought them under the stern. The name of the ship was there in faded letters, also the port to which she belonged. “*Shenandoah*. Martha’s Vineyard.”
 
 ===Chinese===
-这条小双桅船吃水极浅地浮着，那模样够凄凉的；动索全都松垮着，帆桁上挂着破布条啪啪地飘，吊柱上一条小艇也没有。一望便知她是条运木材的船，箍缝开了岔，自己灌满了水，被人弃了。
+这条小双桅船吃水极深地浮着，那模样够凄凉的；动索全都松垮着，帆桁上挂着破布条啪啪地飘，吊柱上一条小艇也没有。一望便知她是条运木材的船，箍缝开了岔，自己灌满了水，被人弃了。
 
 帕迪把桨一收，停在离她几桨远的地方。她浮得安安静静，仿佛正泊在旧金山的港湾里；她的影子里的水是绿的，绿水里摇着热带的水草，那草是从她的铜船底上长出来的。她的油漆起了泡、烤得焦透，像被烧红的烙铁烫过一遍，艉栏杆上垂着一条大缆，缆头没在水里，望不见了。
 
@@ -98,7 +98,7 @@ A few strokes brought them under the stern. The name of the ship was there in fa
 
 「我认得，」迪克说。
 
-「俺也认得，」埃米琳小声说。
+「我也认得，」埃米琳小声说。
 
 「*S*-*H*-*E*-*N*-*A*-*N*-*D*-*O*-*A*-*H*，」迪克一个字母一个字母拼。
 
@@ -116,7 +116,7 @@ Mr. Button secured the boat by passing the painter through a channel plate, then
 ===Chinese===
 「这不结了！」摇桨的人一脸嫌弃地嚷道，把艇划到双桅船的右舷。「他们口口声声说学校教孩子认字，念书把眼睛都念瞎了，这会儿字有俺的脸那么大，他们俩倒认不出个头尾——让念书见鬼去吧！」
 
-这条双桅船装着老式的宽舷侧撑架，简直是两座小平台；她吃水吃得那么浅，撑架离小艇的艇舷几乎不到一英尺。
+这条双桅船装着老式的宽舷侧撑架，简直是两座小平台；她吃水吃得那么深，撑架离小艇的艇舷几乎不到一英尺。
 
 巴顿先生把系艇绳穿进撑架的孔板里系好小艇，然后抱着埃米琳和她的包裹——或者毋宁说一条胳膊夹着——翻过撑架，把她越过栏杆递上甲板。然后轮到迪克，孩子们站着等，老水手把水罐、饼干和罐头一样样搬上船。
 

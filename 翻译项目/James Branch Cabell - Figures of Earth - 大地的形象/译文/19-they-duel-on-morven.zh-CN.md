@@ -24,7 +24,8 @@ Whereupon she laughed, merrily and sweetly and scornfully, and replied that neve
 
 “Very well, then,” said Manuel, “I have ready the means to compel you.” He showed this lovely woman the instruments of her torture. His handsome young face was very grave, as though already his heart were troubled. He thrust her hand into the cruel vise which was prepared. “Now, sorceress, whom all men dread save me, you shall tell me the Tuyla incantation as the reward of my endeavors, or else a little by a little I shall destroy the hand that has wrought so many mischiefs.”
 ===Chinese===
-曼努埃尔给她看她捏的那三尊泥像，它们一列排开。「我需要你帮这些忙。」
+
+曼努埃尔给她看他捏的那三尊泥像，它们一列排开。「我需要你帮这些忙。」
 
 弗蕾迪丝女王看了看它们，弗蕾迪丝笑了。「这些冻僵的怪胎捏得倒是煞费苦心。除此之外，谁还能要求什么呢？」
 
@@ -121,9 +122,10 @@ She turned to Manuel. She said:
 
 “I would that such women appeared more often,” said Manuel.
 ===Chinese===
+
 她转向曼努埃尔。她说：
 
-奥德拉的土地是我的王国。可你领受了我的罚则，把我变成了一个凡人女子。于是我行走在幽灵中间，因为唯有我失去的国度才是真实的。在这里，一切不过是行将消逝的影子无休无止的争斗；在这里，一切可见的东西、世人知晓的一切颜色，都是遮暗真彩的影子；在这里，时间和死亡——世人所知最黑暗的影子——用虚假的表象哄骗你们：因为凡世人据以为无可争辩的一切——只因它们显现在目力与感官之前——都不过是一片令人倦怠的雾霭漂流，遮掩着那不再属于我的世界。所以在你们这暮色朦胧的世界里，我们奥德拉之民看上去不过是些凡男凡女。
+「奥德拉的土地是我的王国。可你领受了我的罚则，把我变成了一个凡人女子。于是我行走在幽灵中间，因为唯有我失去的国度才是真实的。在这里，一切不过是行将消逝的影子无休无止的争斗；在这里，一切可见的东西、世人知晓的一切颜色，都是遮暗真彩的影子；在这里，时间和死亡——世人所知最黑暗的影子——用虚假的表象哄骗你们：因为凡世人据以为无可争辩的一切——只因它们显现在目力与感官之前——都不过是一片令人倦怠的雾霭漂流，遮掩着那不再属于我的世界。所以在你们这暮色朦胧的世界里，我们奥德拉之民看上去不过是些凡男凡女。」
 
 「但愿这样的女人出现得更勤些。」曼努埃尔说。
 
@@ -136,11 +138,12 @@ She turned to Manuel. She said:
 
 “No; we applaud you as the most beautiful,” says Manuel.
 ===Chinese===
-奥德拉的土地是我的王国，在那里，我是女王，君临人类目力与感官这层帷幕背后的一切。这层帷幕永远不许揭开；但它常常被戳破，人们认出那破口，便称之为火。透过这些撕裂之处，人们得以窥见那个真实的世界：这一瞥晃花他们昏花的眼睛和孱弱的官能，这一瞥嘲弄着他们那干瘦的膂力。透过这些破口，待开口裂得够大，东一处西一处总有那么几个男人——不像他们的同类那样没头没脑——懂得趁月亮空虚无力的那一个时辰，召唤我们奥德拉之民：我们为一桩古老的缘由而来：我们以男人女人的模样而来。
+
+「奥德拉的土地是我的王国，在那里，我是女王，君临人类目力与感官这层帷幕背后的一切。这层帷幕永远不许揭开；但它常常被戳破，人们认出那破口，便称之为火。透过这些撕裂之处，人们得以窥见那个真实的世界：这一瞥晃花他们昏花的眼睛和孱弱的官能，这一瞥嘲弄着他们那干瘦的膂力。透过这些破口，待开口裂得够大，东一处西一处总有那么几个男人——不像他们的同类那样没头没脑——懂得趁月亮空虚无力的那一个时辰，召唤我们奥德拉之民：我们为一桩古老的缘由而来：我们以男人女人的模样而来。」
 
 「啊，可你说话用的不是男人的嗓音，也不是女人的嗓音，」曼努埃尔答道，「因为你的声音是音乐。」
 
-奥德拉的土地是我的王国，而我和我的仆役们，常常单单为了取乐，悄悄走到你们中间。我们化作凡人，在你们这暗沉沉的影子世界里跌跌撞撞，受着目力与感官之律的束缚，心里却永远藏着奥德拉的种种奥秘，藏着我们怎样回到那边去的奥秘。有时，也是为了取乐，我们把奥德拉真实生命的一星火花囚进泥像：于是你们这些小人物——你们本没有真正的生命，只靠一缕受搅扰的影子明灭闪烁，支撑着你们短促的烦躁——便说这真是好看极了；便漫不经心地给我们鼓掌，把我们当作男人女人中最不足道的一类。
+「奥德拉的土地是我的王国，而我和我的仆役们，常常单单为了取乐，悄悄走到你们中间。我们化作凡人，在你们这暗沉沉的影子世界里跌跌撞撞，受着目力与感官之律的束缚，心里却永远藏着奥德拉的种种奥秘，藏着我们怎样回到那边去的奥秘。有时，也是为了取乐，我们把奥德拉真实生命的一星火花囚进泥像：于是你们这些小人物——你们本没有真正的生命，只靠一缕受搅扰的影子明灭闪烁，支撑着你们短促的烦躁——便说这真是好看极了；便漫不经心地给我们鼓掌，把我们当作男人女人中最不足道的一类。」
 
 「不；我们鼓掌，是因为你是最美丽的。」曼努埃尔说道。
 
@@ -195,13 +198,14 @@ But Manuel told her wherein her eyes were different from the eyes of any other p
 
 “For, in comparison with that alien clear beauty, there is no beauty in this world. He that has beheld the loveliness of Freydis must go henceforward as a hungry person, because of troubling memories: and his fellows deride him enviously. All the world is fretted by his folly, knowing that his faith in the world’s might is no longer firm-set, and that he aspires to what is beyond the world’s giving. In his heart he belittles the strong stupid lords of earth; and they, being strong, plan vengeance, the while that in a corner he makes images to commemorate what is lost: and so for him who has beheld the loveliness of Freydis there is no hope at all.
 ===Chinese===
+
 「咦，你竟然喜欢我的眼睛！」弗蕾迪丝说道——「你啊，一旦造得出活的泥像，从此就再不会把任何女人放在心上了，不是么？」
 
 可曼努埃尔却对她讲，她的眼睛同任何旁人的眼睛有怎样的不同，又怎样的更加危险；她听着，听得相当情愿，因为弗蕾迪丝并不是凡人女子。随后看得出，一桩忧伤、一重心头的大烦恼，已经因弗蕾迪丝的美落到曼努埃尔身上，因为他发出了这样的哀叹：
 
 「这世上多有损失：在这里，人们同哀愁无休无止地交战，时间像一个强壮的贼，把人人珍视的一切都剥抢了去。然而皇帝打了败仗、广袤的国土沦丧了，他耸耸肩，说：『下一仗我也许能赢。』蓄须的商人在海上折了船，他说：『下一趟航程，多半会是顺遂的。』就连老乞丐的性命在阴沟里离开了他，他也说：『我信得过，明天就能在乐园里做一个欢欢喜喜的小炽天使。』就这样，希望给每一处创伤当提神的药酒：可凡见过弗蕾迪丝之美的人，就再也没有任何指望了。」
 
-「因为，同那异样澄澈的美一比，这世上便再没有美。凡见过弗蕾迪丝之美的人，从此只得像个饿汉似的行走，只因那些搅扰不休的回忆：他的同伴们怀着嫉妒讥笑他。整个世界都被他的痴愚弄得意乱心烦，因为世人知道，他对这世间伟力的信仰已不再坚牢，知道他渴求着超出这世界所能给予的东西。他心里看轻世上那些强壮而愚蠢的领主；他们呢，仗着强壮，筹划着复仇；他却躲在一个角落里捏泥像，追纪念念那失去的一切：于是凡见过弗蕾迪丝之美的人，就再也没有任何指望了。」
+「因为，同那异样澄澈的美一比，这世上便再没有美。凡见过弗蕾迪丝之美的人，从此只得像个饿汉似的行走，只因那些搅扰不休的回忆：他的同伴们怀着嫉妒讥笑他。整个世界都被他的痴愚弄得意乱心烦，因为世人知道，他对这世间伟力的信仰已不再坚牢，知道他渴求着超出这世界所能给予的东西。他心里看轻世上那些强壮而愚蠢的领主；他们呢，仗着强壮，筹划着复仇；他却躲在一个角落里捏泥像，追念那失去的一切：于是凡见过弗蕾迪丝之美的人，就再也没有任何指望了。」
 
 ===Original===
 “He that has willed to look upon Queen Freydis does not dread to consort with serpents nor with swine; he faces the mirror wherein a man beholds himself without self-deceiving; he views the blood that drips from his soiled hands, and knows that this, too, was needed: yet these endurings purchase but one hour. The hour passes, and therewith passes also Freydis, the high Queen. Only the memory of her hour remains, like a cruel gadfly, for which the crazed beholder of Queen Freydis must build a lodging in his images, madly endeavoring to commingle memories with wet mud: and so for him who has beheld the loveliness of Freydis there is no hope at all.”

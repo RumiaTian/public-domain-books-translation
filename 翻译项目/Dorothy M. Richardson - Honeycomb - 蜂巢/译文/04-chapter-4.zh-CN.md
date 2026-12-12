@@ -9,15 +9,11 @@ She had felt instinctively and at once that she could not use their lesson hours
 
 她凭本能、当下就觉出，她不能把课时当作用来高谈阔论种种观念的机会，像她在班伯里园学校里对孩子们做过的那样。那些孩子——多半是生意人家的孩子——尽可以让他们接触观念的萌芽；“理想”，现代改革的意识，尽可以让他们从任何角度讨论任何问题、采取立场、发表意见。在这间只有两个孩子的安静房间里，讨论的机会、鼓励一种明确人生态度的机会要大得多；可要是乘机利用这个机会，米丽亚姆觉得，就卑鄙了；除了严格保持中立、警惕概括，做别的任何事都卑鄙。那本会是多么容易的事。也许一个真正“有良心”的女人就会这么干，“感化”他们，给姑娘灌输一种偏向，偏向某种献身的生活，医院护理或贫民窟传教，再给男孩灌满关于“激进党人”本质优越的种种观念。他们的头脑那么柔软、那么未经触碰。……到头来成了一场共谋：大家坐着演一出假面戏，把一个早晨演完，筋疲力尽，如释重负。孩子们知道，功课折磨着她、让她不自在；他们困惑，却不责怪。透过这一切，她感觉到他们对她的感激——感激她不像邦尼金那样“头脑简单”。
 
----
-
 ===Original===
 There was to be another weekend. Again there would be the sense of being a visitor amongst other visitors; visitor was not the word; there was a French word which described the thing, “*convive*,” “*les convives*”﻿ ﻿… people sitting easily about a table with flushed faces﻿ ﻿… someone standing drunkenly up with eyes blazing with friendliness and a raised wineglass﻿ ﻿… women and wine, the roses of Heliogabalus; but he was a Greek and dreadful in some way, *convives* were Latin, Roman; fountains, water flowing over marble, white-robed strong-faced people reclining on marble couches, feasting﻿ ﻿… taking each fair mask for what it shows itself; that was what this kind of wealthy English people did, perhaps what all wealthy people did﻿ ﻿… the maimed, the halt, the blind, *compel* them to come in﻿ ﻿… but that was after the others had refused. The thing that made you feel jolliest and strongest was to forget the maimed, to *be* a fair mask, to keep everything else out and be a little circle of people knowing that everything was kept out. Suppose a skeleton walked in? Offer it a glass of wine. People have no right to be skeletons, or if they are to make a fuss about it. These people would be all the brighter if they happened to have neuralgia; some strong pain or emotion made you able to do things. Taking each fair mask was a fine grown-up game. Perhaps it could be kept up to the end? Perhaps *that* was the meaning of the man playing cards on his deathbed. Defying God. That was what Satan did. He was brave; defying a tyrant﻿ ﻿… “nothing to do but curse God and die.” Who said that? there was something silly about it; giving in, not real defiance. It didn’t settle anything; if the new ideas were true; the thing went on. The love of God was like the love of a mother; always forgiving you, ready to die for you, always waiting for you to be good. Why? It was mean. The things one wanted one could not have if one were just tame and good.﻿ ﻿… It is morbid to think about being good; better the fair mask﻿—anything. But it did not make people happy. These people were not happy. They were not real.
 
 ===Chinese===
 又一个周末要到了。又会有那种感觉：做宾客中的一个宾客；宾客这个词不对；有一个法语词说中了这件事，“*convive*（同席之客）”、“*les convives*（同席的众客）”……一张桌边自在围坐、脸膛发红的人们……有人醉醺醺地站起来，眼里烧着友善的光，举着一只斟满的酒杯……女人和美酒，埃拉伽巴路斯（Heliogabalus）的玫瑰；可他是个希腊人，某种意义上可怕；convives 是拉丁的、罗马的；喷泉，流水漫过大理石，白袍裹身、面孔刚强的人们斜倚在大理石卧榻上，宴饮……且将美面假面照其所示而受之；这类富裕的英国人干的就是这个，也许所有富裕的人干的都是这个……残废的、瘸腿的、瞎眼的，*勉强*他们进来……可那是在别人拒绝了之后。让人觉得自己最快活、最强壮的事，就是忘掉那些残废的，自己*当*一面美面假面，把其余一切挡在外面，当一小圈人，知道一切都被挡在了外面。假如走进来一具骷髅呢？请它喝杯酒。人没有权利做骷髅；就算做了，也没有权利为此大惊小怪。这些人哪怕碰巧神经痛，也只会更加神采奕奕；某种强烈的疼痛或情绪，能让人有本事做事。且将美面假面照其所示而受之，是一场精彩的成人游戏。也许它能一直撑到最后？也许*那*才是那个在临终床上打牌的人的意味。违抗上帝。撒但干的就是这个。他勇敢；违抗一个暴君……“除了咒诅上帝然后死去，没有别的可做。”这是谁说的？这话里有点蠢；是屈服，不是真正的违抗。它什么也没解决；要是那些新观念是真的；这事情就还在继续。上帝的爱像母亲的爱；永远宽恕你，随时为你去死，永远等你变好。为什么？这卑鄙。人要是乖乖的、好好的，想要的东西就一样也到不了手。……想着变好是病态；宁可要美面假面——什么都行。可它并不让人幸福。这些人并不幸福。他们不真实。
-
----
 
 ===Original===
 Spring; everywhere, inside and outside the house. The spring outside had a meaning here. It came in through the windows without obstruction and passed into everything. At home it had sent one nearly mad with joy and anticipation and passed and left you looking for it for the rest of the year; in Germany it had brought music and wild joy﻿—the secret had passed from eye to eye; all the girls had known it. At Wordsworth House it had stood far away, like a picture in a dream, something that could be seen from windows, and found for a moment in the park, but powerless to get into the house. Here it came in; you could not forget it for a moment; and it was a background for something more wonderful than itself; something that made it wonderful; something there were no words for; voices, movements from room to room, strange food, the soft chink of Venetian glass, amber wine, the light drowned in wine, through the window a sharp gleam on things that reflected, day and night, into everything, even into one’s thoughts. Why was the spring suddenly so real? Why was it that you could stand as it were in a shaft of it all the time, feeling in your breathing, hearing in your voice the sound of the spring, the blood in your fingertips seeming like the roses that they would touch soon in the garden?
@@ -28,8 +24,6 @@ How ignorant the man was who said, “each fair mask for what it shows itself.�
 春天；无处不在，屋里屋外。屋外的春天在这里有一种意义。它无遮无拦地从窗口进来，渗进每一样东西。在家时，它曾让人欢喜、盼望得几乎发疯，随即过去，让你在这一年余下的日子里四处找它；在德国，它带来过音乐和狂喜——秘密曾从一只眼睛传到另一只眼睛；姑娘们个个都晓得。在华兹华斯楼（Wordsworth House），它曾远远站着，像梦中的一幅画，一种可以从窗口望见、可以在园中相逢片刻、却无力走进屋子里来的东西。在这里它进来了；你一刻也忘不了它；而且它是某种比它自身更奇妙的东西的背景；某种使它奇妙的东西；某种没有词语的东西；人声，一间屋到另一间屋的动静，奇怪的食物，威尼斯玻璃轻轻的叮当，琥珀色的酒，淹死在酒里的光，窗口一道锐利的微光落在那些反光的东西上，日日夜夜，进到一切里面，甚至进到人的思想里。春天为什么突然这么真实？为什么你仿佛时时站在它的一道竖井似的光里，在自己的呼吸里感觉到它，在自己的嗓音里听见春天的声音，指尖里的血仿佛就是园子里它们不久就要碰到的那些玫瑰？
 
 那个说“且将美面假面照其所示而受之”的人，多么无知。生活不是假面，它本身就是美的；人头发里的金子是真的。
-
----
 
 ===Original===
 Friday brought an atmosphere of expectation. Mr. Kronen, an old friend of the Corries, was coming down, with a new Mrs. Kronen.
@@ -70,15 +64,11 @@ Miriam had not patience to follow her as she went to survey the floor ruefully c
 
 “反正我敢说，不该拖到我回来那么晚，还往上头再刷。”她大胆地数落。科里先生该多恼火啊。……
 
----
-
 ===Original===
 As she was going down the quiet road past the high oak garden palings of the nearest house she heard the bumping and scrabbling of a heavy body against the palings and a dog leapt into the road almost at her feet, making the dust fly. It was an Irish terrier. It smiled and barked a little, waiting, looking up into her face and up and down the road. “It thought it knew me,” she pondered; “it mistook me for someone else.” She patted its head and went forward thinking of the joyful scrabbling, its headlong determination. The dog jerked back its head with a wide smile, tore down the road and came back leaping and smiling. Something disappeared from the vista of the roadway as the dog rushed along it nosing after scents, looking round now and again, and now and again rushing back to greet her. It brought back the sense of the house and the strange gay life she had just left to go on her errand to the little unknown town. It wore a smart collar; it belonged to that life. People in it were never alone; when they went out there was always a dog with them. “It thinks I’m one of them.” But it liked the wild; when they came out on to the common it rushed up a sandy pathway and disappeared amongst the gorse bushes. For a while Miriam hoped it would come back and kept looking about for it; then she gave it up and went ahead with the commons drifting slowly by on either side; she wished that the action of walking were not so jerky, that the expanses on either side might pass more smoothly and easily by: “that’s why people drive,” she thought; “you can only really see the country when you are not moving yourself.” Standing still for a moment she looked across the open stretch to her left and smiled at it and went on again, walking more quickly; the soft beauty that had retreated to the horizon when the dog was with her was spreading back again across the whole expanse and coming towards her; she hurried on singing softly at random, “Scorn such a *foe*﻿ ﻿… though I could fell thee at a blow, though I‑i, cou‑uld fe‑ell thee‑ee a‑at a‑a *blow*”﻿ ﻿… people walking and thinking and fussing, people driving somewhere in victorias were always coming along the road, to them it was a sort of suburb, quite ordinary, the bit near home. But it was big enough to be full of waves and waves of something real, something cool and true and unchanging. Had anybody seen it, did the people who lived there know it? Did anybody know this strange thing? She almost ran; *my* “commons,” she said. “I know how beautiful you are; if only I knew whether you know that I know. I know, I know,” she said, “I shan’t forget you.” “True, true till death; bear it, oh wind, on thy lightning breath.”
 
 ===Chinese===
 她沿着安静的马路往前走，经过最近一户人家高高的橡木园圃栅栏时，忽然听见栅栏那边一个沉甸甸的身体砰砰蹭蹭，一条狗几乎跳到她脚边，落在路上，蹬得尘土飞扬。那是条爱尔兰㹴犬。它微微笑着，汪汪叫了两声，等着，仰头望她的脸，又望望马路两头。“它以为它认识我。”她思量；“它把我错当成别人了。”她拍拍它的头，继续往前走，心里想着那欢天喜地的扒挠，那股一头撞到底的执拗劲儿。狗咧着大嘴猛地一甩头，顺着马路一路狂奔，又蹦蹦跳跳、笑嘻嘻地跑回来。狗顺着马路飞跑，嗅着气味，时时回头张望，又时时奔回来迎她，这时便有什么东西从马路望不到头的远景里消失了。它带回了那座宅子的感觉，带回她刚刚离开的那种奇异的快活生活——她正是离开它们，到这个陌生的小镇来办事的。它戴着神气的项圈；它属于那种生活。那种生活里的人从不孤单；他们出门总有狗跟着。“它当我是他们一伙的。”可它也喜欢荒野；他们一走上荒原，它就冲上一条沙径，消失在荆豆丛里。有一阵子，米丽亚姆盼着它回来，一路四下张望；后来她放弃了，只管往前走，荒原在两侧缓缓漂移而过；她但愿走路的动作别这么一顿一顿，但愿两侧的旷野能更平顺、更轻省地滑过去：“所以人们才坐车。”她想；“只有自己不动的时候，才真正看得见乡野。”她站住片刻，望过左边开阔的平野，朝它笑了笑，又继续走，走得更快了；狗跟着她时退到天边去的柔和之美，正重新漫过整个旷野，向她涌来。她急急赶路，随口轻声唱着：“蔑视这样的*对手*……虽然一击便能放倒你，虽——我——能——一击——把——你——放——倒——”……走着、想着、忙忙碌碌的人们，坐着四轮敞篷马车赶到什么地方去的人们，总在这条路上来来去去；对他们来说，这不过是某种郊区，平平常常，是离家近的这一截。可它够大，大得盛满一波又一波某种真实的东西，某种清凉、真实、不变的东西。有谁看见过它么，住在那儿的人知道它么？有谁知道这桩奇事么？她几乎跑起来；*我的*荒原，她说。“我知道你有多美；只要我能知道你是不是知道我知道。我知道，我知道。”她说，“我不会忘了你。”“真实，真实到死；承负它吧，哦风，凭你闪电的呼吸。”
-
----
 
 ===Original===
 The sun was very warm; before she reached the end of the long road the sandy pathways were beginning to glare. There was the river and the little bridge and the first shop just beyond it, where her purchase was to be made. Its woodwork was very bright white; it had a seaside look. She stood still on the slight ascent of the bridge mopping her face and preparing to represent Mrs. Corrie in the shop. Scrambling up the shallow bank from the common came the yellow dog. “Oh, hooray﻿—you duck,” she breathed, patting the warm stubbly head and listening to his breathless snortings. A piano-organ broke into loud music in the little street. It was not a mysterious little town, there was nothing of the village about it. The white framed windows held things you would see in a Regent Street confectioner’s; it was a special shop for the kind of people who lived here. Miriam felt for her three and six and asked for her pound of coffee creams with a bored air, wishing she knew the dog’s name so that she could claim him familiarly. She contented herself with telling him to lie down in an angry whisper repeatedly, as the creams were being weighed. He stood panting and gazing at her wagging his stump. “ ’Ullo, Bushy,” said the shopwoman languidly; the dog faced round panting more loudly. “There you are, Bush,” she said, as the scales balanced, and flung the dog a chocolate wafer which he caught with a snap. Miriam gazed vaguely at the unfamiliar spectacle, angrily feeling that the shopwoman was observing her. “You’re not going to take him through the town?” said the shopwoman severely.
@@ -98,8 +88,6 @@ The sun was very warm; before she reached the end of the long road the sandy pat
 
 “谢谢。”米丽亚姆说着，接过她那袋咖啡奶油巧克力。“狗*真是*惹人厌，对不对？”她又添上一句，用一种着重表示同情的口气，从弹簧门里脱身出去，几乎恨透了那具从她身边挤过去、热切地面朝集市方向站定、专等她动身的黄色身体。
 
----
-
 ===Original===
 She hurried up over the bridge calling to the dog without looking round, listening fearfully for sounds of conflict with a brown collie she had caught sight of standing with head high and ears pricked, twenty yards down the street. The piano-organ jingled angrily. The dog came thoughtfully trotting over the bridge and ambled off across the common﻿—safe. He might have been killed, or killed another dog; how cruel dogs were, without knowing better. She looked to the common asking consolation for her beating heart. The bag of creams was safe and heavy in her hand, the dog had gone, the little town was behind, it had hurt her; it was spoiled; she would never like it. It had done nothing but remind her that she was a helpless dingy little governess. She toiled along, feeling dreadfully tired; the sounds of her boot soles on the firm, sand-powdered road mocked her, telling her she must go on. If she could be quite sure of finding a kind woman, not a hard-featured woman with black and grey hair, like the shopwoman, but kind, knowing and understanding everything, in a large print apron with her sleeves rolled up to the elbows, living in a large cottage with a family, who would look at her and smile a quiet short certain smile, as if she had been waiting for her, and take her in and let her help and stay there forever, she would put down the bag of coffee creams on the edge of the common and go straight across it to her; but there would not be a woman like that here; all that the women round here would think about her would be to wonder which of the families she belonged to. If a victoria came along and in it a delicate, lonely old gentleman who had a large empty house with deep quiet rooms and a large sunny garden with high walls and wanted someone to be about there singing and happy till he died she would go. He would drive away with her and shut her up in the quiet beautiful house, protecting her and keeping people off, and she would sing all day in the garden and the house and play to him and read sometimes aloud, and he would forget he was old and ill, and they would share the great secret, dying of happiness. Die of happiness. People ought to be able to die of happiness if they were able to admit how happy they were. If they admitted it aloud they would pass straight out of their bodies, alive; unhappiness was the same as death, not suffering; but letting suffering make you unhappy﻿—curse God and die, curse life, that was letting life beat you; letting God beat you. God did not want that. No one admitted it. No one seemed to know anything about it. People just went on fussing.
 
@@ -109,8 +97,6 @@ The violent beating of her heart died down. The sun was behind her; the commons 
 她匆匆上了桥，唤着狗，头也不回，提心吊胆地听有没有同那条棕色柯利犬打起来的动静——她瞥见它立在街那头二十码开外，高昂着头，竖着耳朵。手摇风琴气冲冲地叮当乱响。狗若有所思地小跑过桥，又缓步跑开，穿过荒原去了——平安了。它可能被咬死，也可能咬死别的狗；狗多么残忍，自己却浑然不知。她望向荒原，为怦怦跳的心讨一点慰藉。糖袋安然地、沉甸甸地在她手里，狗走了，小镇落在身后；它伤了她；它毁了；她再也不会喜欢它了。它什么也没做，只是提醒她：她是个无助的、灰扑扑的小家庭教师。她苦苦赶路，觉得累极了；靴底踏在结实的、蒙着沙粉的路上的声音嘲弄着她，说她必须走下去。假如她能十分有把握找到一位好心的女人——不像女店主那种黑灰头发、面目冷硬的，而是好心肠的，什么都懂、什么都体谅，系一条大印花围裙，袖子卷到臂肘，住在一座带着一家人家的大村舍里，会看她一眼，静静笑一个短短的、笃定的笑，仿佛一直在等她，把她迎进去，让她帮忙，从此永远待下——她就会把那袋咖啡奶油巧克力搁在荒原边上，径直穿过荒原去找她。可这里不会有那样的女人；这一带的女人想到她，只会纳闷她属于哪一户人家。假如来一辆四轮敞篷马车，车里坐着一位娇弱、孤单的老先生，有一座空旷的大宅，房间深静，还有一座高墙围着的大向阳花园，想有个人在宅子里唱着歌、快快活活，直到他死去，她就跟了去。他会带她驱车而去，把她关进那座安静美丽的宅子，护着她，把人们挡开，她就整日在花园里、宅子里唱歌，为他弹琴，有时读书给他听，他会忘了自己又老又病，他们会共享那个大大的秘密，幸福至死。幸福至死。人若能承认自己有多幸福，就该能幸福得死掉。若是把这话大声承认出来，他们就会活着直接脱离自己的身体；不幸福与死是一回事，不是受苦；而是任凭受苦使你不幸福——咒诅上帝然后死去，咒诅生命，那是任由生命打败你；任由上帝打败你。上帝不要这个。没有人承认它。似乎没有人对此懂得什么。人们只是继续忙乱。
 
 心头的狂跳平息了下去。太阳在她身后；荒原发着光。她一定已经望了它们好一阵子了，因为她闭上眼睛，就能丝毫不差地看见它们的样子，全是活的，颜色沉静，莹润而新鲜。远处手摇风琴的咚咚与啭鸣，平等地献给每一个人。它晓得那个秘密，把一切忙乱卷进一支曲子里，旋着、扫着，一扫而空。小镇教堂的钟轻轻敲了四下。她喝茶要迟了。孩子们会同科里太太一起用茶。她到家时威格森会给她新沏一壶。她那安静的房间里会有一只小托盘，一杯一碟，那只小小的绣枝花纹绸保温壶套，还有《人间文献》（A Human Document）。那将是周末的开端。它会重新把她同午后早段连在一起，同那满是玫瑰的客厅、那兴奋的饭厅、台球室地板上的清漆气味连在一起。
-
----
 
 ===Original===
 Mrs. Corrie and the children were dancing in a lingering patch of sunlight at the far end of the lawn as Miriam came up the drive with her chocolates. They waved and shouted to her, trumpeting questions through their hands. She held up the bag. “Go and have *tea*, you poor soul,” sang Mrs. Corrie. How excited they were. In the flower-filled hall Stokes, muttering excitedly to herself, was lighting the fire. The crackling of wood came from the dining-room.
@@ -122,8 +108,6 @@ Wiggerson was swishing about in the dining-room clearing away tea.
 
 威格森在饭厅里窸窸窣窣地收拾茶具。
 
----
-
 ===Original===
 Sitting in her low basket chair with her dismantled tea-tray at her side and a picture in her mind of the new Mrs. Kronen coming down from London in the train in bright new clothes and a dust-cloak, Miriam was startled by hearing frightened footsteps rush across the landing and a frightened voice calling for Wiggerson.
 
@@ -134,11 +118,9 @@ Opening the door she found the landing empty and quiet, the setting sun streamed
 ===Chinese===
 米丽亚姆坐在她那把低低的篮椅里，撤下的茶盘搁在身边，脑子里想着新任克罗嫩太太从伦敦坐火车下来的样子——一身鲜亮的新衣裳，罩一件防尘斗篷——忽然，她听见惊惶的脚步冲过平台，一个惊惶的声音在喊威格森，吓了一跳。
 
-“出事了。”她恼恼地对自己说，“人人这么兴奋的时候就总要出事——‘tel qui rit vendredi dimanche pleurera’（周五笑者周日哭）。
+“出事了。”她恼恼地对自己说，“人人这么兴奋的时候就总要出事——‘tel qui rit vendredi dimanche pleurera’（周五笑者周日哭）。”
 
 开门一看，平台空空荡荡、静悄悄的，落日淌过它彩色的地面，那些花灼灼发亮，仿佛栽在花园里。……乔伊若是觉得自己又肥又沉，总要去散步，总要作一次长走；上衣和裙子是成套的料子；一身套装；从不穿一件短上衣配另一条裙子……通往科里先生房门的那条长长的、凉凉的过道——门是看不见的——已经满是盘绕的烟。威格森冲过平台奔进过道，科里太太跟着，头昂着，手帕捂着鼻子，整个身形绷紧、嶙峋、坚强。两人都无声地过去了；楼梯上却有尖叫，孩子们喊着、叫着朝米丽亚姆扑来。“罗洛会*没命*的”；“到她那儿去”；“去救救他们”；孩子们尖叫着，在她面前蹦上蹦下。男孩白白的五官抽动着，仿佛要脱了节；他的眼睛吓得发黑；他绞着双手。西比尔的脸，猩红、走了形、淌满泪水，透过绿眼睛向米丽亚姆喷出怒火。“安静。”米丽亚姆大声说。“你们不安静，我什么都不做。”女孩尖叫一声，挥起狗鞭朝她抽来。“救救他们，*救救*他们。”男孩尖叫着，双臂在空中乱扭。“你们俩*马上*给我安静！”米丽亚姆喝道，血涌上头，一把抓住男孩抱住。两个孩子嚎哭、噎住；西比尔嚎着一头扑上来，米丽亚姆觉出她的牙齿咬进了自己的手腕。烟从那间隐蔽的小屋里滚滚涌出，迎着过道的空气把自己盘绕起来，像某种迷人的、无声的、不可避免的怪相。威格森的身影飞掠而过，奇异地把它搅动，烟又在她身后合拢，骇人地朝着科里太太翻涌漫去——她站得刚好避开烟锋，手帕按着脸，安静，不朝威格森喊，就在她消失的地方等着。米丽亚姆动弹不得。西比尔的身子手脚缠绕着，死死挂在她身上……“丛林里的一场搏斗”，一只老虎像水蛭一样死死钉在一头尖叫的大象胸前……男孩抢到了鞭子，隔着薄裙子抽打她的腿，发出刺耳的尖叫。
-
----
 
 ===Original===
 “Stokes is an idjut,” said Mrs. Corrie, going gaily downstairs with the two exhausted white-faced children followed by Wiggerson flitting along with bloodshot blinking eyes.
@@ -149,8 +131,6 @@ Stokes, sullenly brooding, lighting Mr. Corrie’s fire without putting back th
 “斯托克斯是个小蠢货。”科里太太说，快活地带着两个筋疲力尽、脸色发白的孩子下楼去，威格森跟在后面轻步飘行，眨着充血的眼睛。
 
 斯托克斯，阴沉沉地出着神，生科里先生的炉火，却不把风门装回去。是什么让斯托克斯这样阴沉出神，才出了事故、来了烟？斯托克斯看见过什么，什么人，像那烟的可怕的、弯弯逼近的凝视。科里太太和威格森不那样出神。她们笑，她们哭，她们把东西从危险里一把抢出来。她们的脸是瘦的。科里太太是孤单的，像一株在无风的空气里簌簌抖叶的山杨。她知道她孤单。威格森……威格森是……？在春天的落日里梳洗时，米丽亚姆自始至终看见威格森高高的身子在她小小的配膳室里横冲直撞，飞快地挑拣、往托盘上码东西——脚下一绊时眼睛的飞快下瞥，身子敏捷的一弯，从裙裾上撕下滚边带时嘶啦、嘶啦的两声，把它甩开、蛇一样袅袅立直时那张专注的脸，还有那双镇定如初的手，又回到它们飞快的活计上。
-
----
 
 ===Original===
 What a strange photograph﻿ ﻿… a woman in Grecian drapery seated on a stonework chair with a small harp on her knees, one hand limply tweaking the strings of her harp; her head thrown back, her eyes, hard and bright, staring up into the sky, “Inspiration” printed in ink on the white margin under the photograph. It was an Englishwoman, a large stiff square body, a coil of carefully crimped hair and a curled fringe, pretending. There were people who would say, “What a pretty photograph,” and mean it﻿ ﻿… the draperies and the attitude. How easy it was to take people in, just by acting. Not the real people. There were real people. Where were they? That horrid thing could get itself on to Mrs. Corrie’s drawing-room table and sit there unbroken. All women were inspired in a way. It was true enough. But it was a secret. Men ought not to be told. They must find it out for themselves. To dress up and try to make it something to attract somebody. She was not a woman, she was a *woman*﻿ ﻿… oh, curse it all. But men liked actresses. They liked being fooled.
@@ -166,15 +146,11 @@ Mrs. Kronen came suddenly in with Mrs. Corrie, talking in a rich deep thick vo
 
 克罗嫩太太同科里太太突然进来了，用一副丰厚深沉的嗓音说着话，那嗓音带着大大的间隔，沿一副长音阶上下起伏，却又产生一种古怪的、没有调性的平板效果，仿佛她说的是一口窄窄的鼻音伦敦腔。她的嗓音里某处藏着一个伦敦音。她立刻高声赞美起房间里的每一样东西，米丽亚姆被引见给她时几乎不停顿，也没有一点看见她的表示。要是我同她单独在一起，米丽亚姆想，我会想说“’Ullo, ’ow’s yourself?（喂，你自个儿好吗？）”再咧嘴一笑。那会是一个人唯一能真心做得出来的事。克罗嫩太太每感叹一声，科里太太几乎都要咯咯笑出来，不过她非常快活、活跃，科里先生同克罗嫩先生进来时也一样。他们高声谈笑着进去吃饭。一顿晚饭从头到尾，他们就这样笑着、逗着、大声抢着说话。
 
----
-
 ===Original===
 Mr. and Mrs. Corrie looked thin and small and very young. Once or twice they laughed at the same moment and glanced at each other. Mr. Corrie’s face was flushed. Mr. and Mrs. Kronen looked like brother and sister﻿—only that she said South Africa as if it were a phrase in a tragic recitative from an oratorio and he as if it were something he had behind him that gave him a sort of advantage over everyone. It seemed to be all he had. They had both been in South Africa, travelling in bullock wagons blinded by the fierce light and choked with sand. It seemed to linger in the curious brickish look of their complexions and the hard yellow of their hair. The talk about South Africa lasted all dinnertime. It seemed to interest Mr. Corrie. His eyes gleamed strangely as he talked about I.D.B.’s. Everybody at the table said, “Illicit dahmond bah” at least once with a little thrill of the face. Why was it illicit to buy diamonds?﻿—strange people out there in the glare buying gleaming stones from miners and this curious feeling about it all round the table, everybody with hot glinting excited eyes﻿—and somebody, some man, a business man who had handed round diamonds like chocolates to his friends in his box at the opera, a Stock Exchange man in a frock-coat throwing himself into the sea somewhere between England and South Africa﻿—ah, what a pity, worried to death, with an excited head. He wanted diamonds. And when Mr. Corrie handed Mrs. Kronen a dish of fruit and said, “A banana? A bite of a barnato?” they all laughed, so comfortably. Something illicit seemed to creep into the very pictures and flow over the walls. The poor man’s body falling desperately into the sea. He could not endure his own excited eyes.
 
 ===Chinese===
 科里先生和科里太太显得又瘦又小、非常年轻。有一两次他们同时笑起来，彼此对望一眼。科里先生的脸红着。克罗嫩先生和克罗嫩太太长得像兄妹——只是她说起“南非”来，像清唱剧里一句悲怆的宣叙调，而他说起来，像那是他身后的一样东西，给了他一种压过所有人的优势。那似乎是他仅有的一切。他们俩都待过南非，坐着牛车旅行，被烈光刺得睁不开眼，被沙尘呛得透不过气。那似乎还留驻在他们肤色古怪的砖红里，留驻在他们头发的硬黄里。关于南非的谈话持续了整顿晚饭。科里先生似乎听得津津有味。谈起非法钻石交易（I.D.B.）时，他的眼睛异样地发亮。桌上每个人至少要把“Illicit dahmond bah”（伦敦腔：非法钻石买卖）说上一遍，脸上带着一点小小的震栗。买钻石为什么是非法的？——那边烈光下的怪人们从矿工手里买进闪亮的石头，满桌人又对这件事怀着这种古怪的感觉，人人眼睛灼灼发亮、兴奋——还有某个人，某个男人，一个生意人，曾在歌剧院自己的包厢里像分巧克力一样给朋友们分钻石，一个穿长礼服的证券交易所男人，在英格兰和南非之间的某处投了海——啊，多可惜，愁死的，顶着一颗兴奋的脑袋。他想要钻石。科里先生递给克罗嫩太太一碟水果，说“来根香蕉？来一口巴纳托（barnato）？”——与“香蕉”谐音，指钻石大亨巴纳托——的时候，他们都笑了，笑得那么舒坦。某种非法的东西仿佛爬进了那些画里，漫过墙壁。那可怜的男人绝望地坠进海里的身体。他受不了自己那双兴奋的眼睛。
-
----
 
 ===Original===
 Early on Monday morning Miriam heard Mrs. Kronen singing in the bathroom. She tried not to listen and listened. The bold sound had come in through her open door when Stokes brought her breakfast tray. With it had come the smell of a downstairs breakfast, coffee, a curious fresh, sustaining odour of coffee and freshly frying rashers. There was coffee on her own tray this morning and a letter addressed to her in a bold unknown hand. She sipped her coffee at once and put the overwhelming letter aside on her blue coverlet. It was an overweight, something thrown in on the surface of the tide on which she had awakened in the soft fresh harmonies of rose and blue of her curtained room. It could wait. It had come out of the world for her; but she felt independent of it. It did not disturb her. Its overwhelming quality was in the fact that she had called it to her out of the world. It was as if she had herself addressed the large bold envelope. She left it. Her sipped coffee steered her into the tide of the downstairs life. There was breakfast downstairs, steaming coffee and entrée dishes for Mr. Corrie and the Kronens, and they were all going off by the early train.
@@ -184,9 +160,7 @@ Early on Monday morning Miriam heard Mrs. Kronen singing in the bathroom. She t
 ===Chinese===
 星期一一早，米丽亚姆听见克罗嫩太太在浴室里唱歌。她不想听，还是听了。斯托克斯端来她的早餐托盘时，那大胆的声音从她敞开的房门进来了。随它一起来的，还有楼下早饭的气味，咖啡，一种古怪而新鲜的、给人添力的气味，咖啡和现煎咸肉片的气味。这天早晨她自己的托盘上也有咖啡，还有一封写给她的信，一手豪放的、陌生的笔迹。她立刻呷起咖啡来，把那封势不可当的信搁到一边，放在蓝色床罩上。它是一件超重的东西，抛在她醒来的那道潮水的面上——她是在垂帘房间玫瑰与蓝的柔新和声里醒来的。它可以等。它是从世界那头为她来的；可她觉得自己并不倚赖它。它不打扰她。它那势不可当的性质在于：是她自己把它从世界里召来的。仿佛那只又大又豪放的信封上的一行字，是她亲手写的。她随它去。呷下的咖啡把她引进楼下生活的潮水。楼下有早饭，冒着热汽的咖啡和给科里先生与克罗嫩夫妇的热菜，他们都要乘早班火车走。
 
-“*C’est si bon*,（这多么好），”克罗嫩太太用深沉的男中音唱道，米丽亚姆正喝着她的咖啡；“*de con‑fon‑dre en un, deu‑eux bai‑sers.*（把两个吻融作一个）。”她唱着它，穿过楼上安静的各个房间，又带着它迎向楼下准备的忙乱。那是一个她住在里面的世界，让她能把这些事从容办妥而不为它们所扰，一个玫瑰色的秘密世界，她在其中安然无恙。万物的中心有一种丰厚。她就在那里。她以她那高大强健的砖红与玫瑰白的身架和她那硬黄色的头发占有着它。真的么，她占有？无论如何，她想要人这么想——想要人想那秘密的丰厚就是万物的中心。她大胆地亮出：是如此，她就在那里；可她嗓音里某种软软的、可怕的、含混平板的调子暗示着恶，仿佛对某种恶的一种不安的领受，正是她那份漫不经心的代价。也许事情就是如此。也许那正是且将美面假面照其所示而受之的一部分。她让其余所有人都显得浑浊、干瘪、晦暗。克罗嫩太太唱个不停，米丽亚姆拿起那只惊人的大信封，把那结结实实的分量握在手里。“好吧。”她说，朝它微笑，觉得自己又胆大又强壮。要是克罗嫩太太不在场，它的到来会全然是另一回事；没有克罗嫩太太，这玫瑰蓝房间里这个古怪、强大、自主的早晨，就不会这样发生。……活着，别忧愁。……我一直又忧又扰。我要像克罗嫩太太那样；可又全然不同，因为她对事物真正有多美，没有一丝一毫的概念。她不知道，每个人都正过着一种美丽的、从前无人过过的陌生生活。她要是知道，就不会为自己羞愧了。米丽亚姆长叹一声，笑了。
-
----
+“*C’est si bon*（这多么好），”克罗嫩太太用深沉的男中音唱道，米丽亚姆正喝着她的咖啡；“*de con‑fon‑dre en un, deu‑eux bai‑sers.*（把两个吻融作一个）。”她唱着它，穿过楼上安静的各个房间，又带着它迎向楼下准备的忙乱。那是一个她住在里面的世界，让她能把这些事从容办妥而不为它们所扰，一个玫瑰色的秘密世界，她在其中安然无恙。万物的中心有一种丰厚。她就在那里。她以她那高大强健的砖红与玫瑰白的身架和她那硬黄色的头发占有着它。真的么，她占有？无论如何，她想要人这么想——想要人想那秘密的丰厚就是万物的中心。她大胆地亮出：是如此，她就在那里；可她嗓音里某种软软的、可怕的、含混平板的调子暗示着恶，仿佛对某种恶的一种不安的领受，正是她那份漫不经心的代价。也许事情就是如此。也许那正是且将美面假面照其所示而受之的一部分。她让其余所有人都显得浑浊、干瘪、晦暗。克罗嫩太太唱个不停，米丽亚姆拿起那只惊人的大信封，把那结结实实的分量握在手里。“好吧。”她说，朝它微笑，觉得自己又胆大又强壮。要是克罗嫩太太不在场，它的到来会全然是另一回事；没有克罗嫩太太，这玫瑰蓝房间里这个古怪、强大、自主的早晨，就不会这样发生。……活着，别忧愁。……我一直又忧又扰。我要像克罗嫩太太那样；可又全然不同，因为她对事物真正有多美，没有一丝一毫的概念。她不知道，每个人都正过着一种美丽的、从前无人过过的陌生生活。她要是知道，就不会为自己羞愧了。米丽亚姆长叹一声，笑了。
 
 ===Original===
 Her breakfast was a feast. Sitting back under the softly tinted canopy with the soft folds of the bed curtains hanging near on either side she stared at the bright light pouring in through the lattices. Her room was a great square of happy light﻿ ﻿… happy, happy. She gathered up all the sadness she had ever known and flung it from her. All the dark things of the past flashed with a strange beauty as she flung them out. The light had been there all the time; but she had known it only at moments. Now she knew what she wanted. Bright mornings, beautiful bright rooms, a wilderness of beauty all round her all the time﻿—at any cost. Any life that had not these things she would refuse.﻿ ﻿… Roses in her blood and gold in her hair﻿ ﻿… it was something belonging to them, something that made them gleam. It was her right; even if they gleamed only for her. They gleamed, she knew it. Youth, the glory of youth. So strong. She had got herself into this beautiful life, found her way to it; she would stay in it forever, work in it, make money and when she was old, have soft, pink curtains and fragrant things to remind her, as long as she could lift her hand. No more ugliness, no more schools or mean little houses. Luxuries, beautiful gleaming things﻿ ﻿… a secret happy life.
@@ -198,8 +172,6 @@ She smiled securely, with her eyes, the strange happy smile that had come in the
 
 她安然地微笑了，用她的眼睛，那在轿式马车里来过的、奇怪的快乐的笑。……
 
----
-
 ===Original===
 How strong Mrs. Kronen was.﻿ ﻿… How huge and strong she had looked standing in the hall while Mr. Corrie said cruel laughing little things about the billiard-room floor.﻿ ﻿… “She’ll paint Madonna lilies on the table next.”﻿ ﻿… Mrs. Kronen saying nothing, smiling more and more without moving her face, growing bigger and stronger and taller as Mr. Corrie grumbled and Mr. Kronen fidgeted, cross and disappointed by the hall fire and then suddenly lifting her head and singing, a great flourish of clear strong notes filling the hall and pealing up through the house as she swept into the drawing-room.
 
@@ -210,8 +182,6 @@ Singing song after song to her own loud accompaniment, great emphatic sweeps of 
 
 一首接一首地唱，自己给自己响亮的伴奏，大笔挥洒、重重着色的歌，于是每个人都来到客厅里，四下坐着，听着，等着，男人们盯着她坐在钢琴前的后脑勺。等待，等音乐——他们不知道自己在等音乐，等她停止挡在他们和音乐中间。他们佩服她，佩服她壮丽的歌唱，却又等得不满足，在那灯光甜美的满屋花气里等着，那屋子她的音乐没有碰过。她一首接一首唱下去，他们在声音的大海里越缩越小，越来越无望地等着。
 
----
-
 ===Original===
 And Mrs. Corrie had sat deep in her large chair, dead and drowned. Dead because of something she had never known. Dead in ignorance and living bravely on﻿—her sweet thin voice rising above the gloom where she lay hid﻿—a gloom where there were no thoughts. Nearly all women were like that, living in a gloom where there were no thoughts. If anyone could persuade her that she was alive she would do nothing but rush about and dance and sing﻿ ﻿… how irritating that would be﻿ ﻿… making men smile and trot about and look silly﻿ ﻿… no room for ideas; except in smoking-rooms﻿—and﻿—laboratories.﻿ ﻿… She was a good woman; a God woman; the sweetness of her bones and her thin sweet voice of tears and laughter were of God. Everyone knew that and worshipped her. Men’s ideas were devilish; clever and mean.﻿ ﻿… Was God a woman? Was God really irritating? No one could endure God really.﻿ ﻿… Men could not.﻿ ﻿… Women were of God in some way. That is what men could never forgive; the superiority of women.﻿ ﻿… “Perhaps I can’t stand women because I’m a sort of horrid man.”
 
@@ -220,9 +190,7 @@ Mrs. Kronen was a sort of man too. She was not perplexed. But she was a woman t
 ===Chinese===
 而科里太太呢，一直深陷在她的大圈椅里，死了，淹死了。死于她从未知晓的某样东西。死于无知，却又勇敢地活着——她那甜而细的嗓音从她藏身的幽暗之上扬起来——一种没有思想的幽暗。几乎所有的女人都是那样，活在一种没有思想的幽暗里。若有人能说服她相信她活着，她就只会到处跑、跳舞、唱歌……那该多么气人……逗得男人们微笑、小跑、一脸傻气……没有给思想留地方；除了在吸烟室——还有——实验室里。……她是个好女人；一个属上帝的女人；她骨头的甜，她那又含泪又带笑的甜甜细嗓音，都属于上帝。人人知道这个，人人崇拜她。男人们的思想是恶魔式的；聪明而卑鄙。……上帝是个女人么？上帝真的很气人么？真的谁也受不了上帝。……男人们受不了。……女人以某种方式属于上帝。这正是男人们永远不能原谅的；女人的优越。……“也许我受不了女人，是因为我自己是某种可怕的男人。”
 
-克罗嫩太太也是某种男人。她不困惑。可她也是女人——因为她不像男人们那样卑鄙、小气、婆婆妈妈……高大方正地坐在钢琴前，她丈夫方方正正的高大身形立在旁边，随时准备翻谱——她那强健的男中音滚滚而出：“*Ai‑me‑moi﻿ ﻿… car ton charme‑est étrange﻿ ﻿… et‑je‑t’ai‑me.*”（爱我一爱……因为你的魅力是奇异的……而我一爱一你）
-
----
+克罗嫩太太也是某种男人。她不困惑。可她也是女人——因为她不像男人们那样卑鄙、小气、婆婆妈妈……高大方正地坐在钢琴前，她丈夫方方正正的高大身形立在旁边，随时准备翻谱——她那强健的男中音滚滚而出：“*Ai‑me‑moi﻿ ﻿… car ton charme‑est étrange﻿ ﻿… et‑je‑t’ai‑me.*”（爱我——爱……因为你的魅力是奇异的……而我——爱——你）
 
 ===Original===
 Recalling the song as she sat back in the alcove of her bed motionless, keeping the brightness of her room at its first intensity, Miriam remembered that it had brought her a moment when the flower-filled drawing-room had seemed to be lit, from within herself, a sudden light that had kept her very still and made the bowls of roses blaze with deepening colours. In her mind she had seen garden beyond garden of roses, sunlit, brighter and brighter and had made a rapturous prayer. She remembered the words﻿ ﻿… God.﻿ ﻿… I’m not afraid of you. Look at the gardens﻿ ﻿… and something had smiled through the lit gardens exultantly, and Mrs. Kronen’s voice had raged through the room like a storm, “*Ai‑me‑moi!﻿ ﻿…*” and Mr. Corrie’s eyes were strange and hard with shadows.﻿ ﻿… He knew, in some strange way men knew there were gardens everywhere, not always visible. Women did not seem to know.﻿ ﻿…
@@ -230,6 +198,6 @@ Recalling the song as she sat back in the alcove of her bed motionless, keeping 
 The letter on her tray was a sort of response to her prayer.
 
 ===Chinese===
-回想着那支歌，米丽亚姆一动不动地向后坐在床的凹室里，让房间的明亮保持在最初的强度。她记起那歌曾带给她一个时刻：满屋花的客厅仿佛被点亮了，从她自己内部点亮，一道突然的光让她纹丝不动，让一钵钵玫瑰带着渐深的颜色灼灼燃烧。她在心里看见一园连着一园的玫瑰，阳光照耀，越来越亮，于是做了一个狂喜的祷告。她记得那些话……上帝。……我不怕你。看那些花园……有某样东西曾穿过点亮的花园狂喜地微笑，而克罗嫩太太的声音像一场暴风雨在房间里狂卷，“*Ai‑me‑moi!﻿ ﻿…*（爱我一爱！……）”科里先生的眼睛带着阴影，又陌生又硬。……他知道，用男人们特有的某种奇怪方式知道，处处都有花园，不总是看得见。女人们似乎不知道。……
+回想着那支歌，米丽亚姆一动不动地向后坐在床的凹室里，让房间的明亮保持在最初的强度。她记起那歌曾带给她一个时刻：满屋花的客厅仿佛被点亮了，从她自己内部点亮，一道突然的光让她纹丝不动，让一钵钵玫瑰带着渐深的颜色灼灼燃烧。她在心里看见一园连着一园的玫瑰，阳光照耀，越来越亮，于是做了一个狂喜的祷告。她记得那些话……上帝。……我不怕你。看那些花园……有某样东西曾穿过点亮的花园狂喜地微笑，而克罗嫩太太的声音像一场暴风雨在房间里狂卷，“*Ai‑me‑moi!﻿ ﻿…*（爱我——爱！……）”科里先生的眼睛带着阴影，又陌生又硬。……他知道，用男人们特有的某种奇怪方式知道，处处都有花园，不总是看得见。女人们似乎不知道。……
 
 她托盘上的那封信，是对她祷告的一种回应。

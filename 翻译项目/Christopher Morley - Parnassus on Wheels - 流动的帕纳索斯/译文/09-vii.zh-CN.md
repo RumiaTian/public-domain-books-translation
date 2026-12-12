@@ -44,11 +44,12 @@ Andrew paid absolutely no attention to the Professor, and I saw a slow flush tin
 “Look here, Helen,” said Andrew, “do you think I propose to have my sister careering around the state with a strolling vagabond? Upon my soul you ought to have better sense﻿—and at your age and weight! I got home yesterday and found your ridiculous note. I went to Mrs. Collins, and she knew nothing. I went to Mason’s, and found him wondering who had bilked his telephone. I suppose you did that. He had seen this freight car of yours and put me on the track. But my God! I never thought to see a woman of forty abducted by gypsies!”
 
 ===Chinese===
+
 “亲爱的先生，”米夫林说，“这桩事看着有些出格，可事实说起来简单。令妹买下了这辆车和车里的货，我一路在向她传授我那套好书传播论。您身为文人……”
 
 安德鲁对教授理都不理，我眼见一股慢慢泛起的红晕，染上了米夫林灰黄的面颊。
 
-“你听着，海伦，”安德鲁说，“你以为我会答应让妹妹跟着一个游方的流浪汉满州乱跑吗？我发誓你该更明白事理——都你这年纪和分量了！昨天我到家，看见你那张荒唐的条子。我去柯林斯（Collins）太太那儿，她一问三不知。我去梅森（Mason）家，他正纳闷谁蹭用了他的电话。我猜是你干的。他见过你这么一节货车，给我指了道。可是老天爷！我万没想到会看见一个四十岁的女人让吉卜赛人拐了跑！”
+“你听着，海伦，”安德鲁说，“你以为我会答应让妹妹跟着一个游方的流浪汉满州乱跑吗？我发誓你该更明白事理——都你这年纪和分量了！昨天我到家，看见你那张荒唐的条子。我去柯林斯（Collins）太太那儿，她一问三不知。我去梅森（Mason）家，他正纳闷谁弄坏了他的电话。我猜是你干的。他见过你这么一节货车，给我指了道。可是老天爷！我万没想到会看见一个四十岁的女人让吉卜赛人拐了跑！”
 
 ===Original===
 Mifflin was about to speak but I waved him back.
@@ -94,11 +95,12 @@ I tried to insert a word of protest, but matters had gone too far. The Professor
 “Look here sir,” he said, with his little red beard bristling, “your sister is over age and acting of her own free will. By the bones of the Baptist, I don’t blame her for wanting a vacation if this is the way you treat her. She is nothing to me, sir, and I am nothing to her, but I propose to be a teacher to you. Put up your hands and I’ll give you a lesson!”
 
 ===Chinese===
+
 我想插一句打圆场，可事情已经闹过了头。教授如今跟安德鲁一样火冒三丈。
 
-“凭皮尔斯·普洛曼（Piers Plowman）的骨头起誓，”他说，“我本指望见到一位文人，见到这本书的作者”——他举起《幸福与乡巴佬》——“可见我是看走眼了。我告诉你，先生，一个当着外人的面羞辱自己妹妹的男人，就像你方才干的，是头蠢牛，是个下流胚。”他把书扔过树篱，我一句话还没来得及说，他已翻过右边的车轮，绕到车厢后面去了。
+“凭皮尔斯·普洛曼（Piers Plowman）的骸骨起誓，”他说，“我本指望见到一位文人，见到这本书的作者”——他举起《幸福与乡巴佬》——“可见我是看走眼了。我告诉你，先生，一个当着外人的面羞辱自己妹妹的男人，就像你方才干的，是头蠢牛，是个下流胚。”他把书扔过树篱，我一句话还没来得及说，他已翻过右边的车轮，绕到车厢后面去了。
 
-“你听着，先生，”他说，红色小胡子根根乍起，“令妹早已成年，行事全凭自愿。凭施洗约翰的骨头起誓，你既然这么待她，她想休假，我半点不怪她。她于我什么也不是，先生，我于她也是一样，可我打算给你当一回老师。举起手来，我给你上一课！”
+“你听着，先生，”他说，红色小胡子根根乍起，“令妹早已成年，行事全凭自愿。凭施洗约翰的骸骨起誓，你既然这么待她，她想休假，我半点不怪她。她于我什么也不是，先生，我于她也是一样，可我打算给你当一回老师。举起手来，我给你上一课！”
 
 ===Original===
 This was too much for me. I believe I screamed aloud, and started to clamber from the van. But before I could do anything the two fanatics had begun to pummel each other. I saw Andrew swing savagely at Mifflin, and Mifflin hit him square on the chin. Andrew’s hat fell on the road. Peg stood placidly, and Bock made as if to grab Andrew’s leg, but I hopped out and seized him.
@@ -144,7 +146,8 @@ Parnassus rumbled on with its pleasant creak, and the mellow sun and sweep of th
 I finished mending the cap in high good humour.
 
 ===Chinese===
-我一路气到了家。我气这两个男人，行事像小学生。我气安德鲁蛮不讲理，可又有点佩服他这一点；我气米夫林打得安德鲁鼻子流血，可又欣赏他下手时那股气性。我气自己惹出这一切麻烦，也气帕纳索斯号。当时路边要是有一座现成的悬崖，我准会把这老古董推下去。可事已至此，只好走一步是一步。我慢慢碾上一道长坡，随后望见波特维戈卧在前方，还有海峡那一大片舒展的蓝。
+
+我一路气到了家。我气这两个男人，行事像小学生。我气安德鲁蛮不讲理，可又有点佩服他这一点；我气米夫林打得安德鲁鼻子流血，可又欣赏他下手时那股气性。我气自己惹出这一切麻烦，也气帕纳索斯号。当时路边要是有一座现成的悬崖，我准会把这老古董推下去。可事已至此，只好走一步是一步。我慢慢碾上一道长坡，随后望见波特维戈卧在前方，还有长岛海峡那一大片舒展的蓝。
 
 帕纳索斯号带着那悦耳的吱呀声隆隆前行，醇厚的阳光和浩荡的清风很快把我抚平了。我开始尝到风里的咸味，草场上空有两三只海鸥在盘旋。跟所有女人一样，我的怒气化开，转成一腔夸张的柔情，我开始在心里夸起安德鲁和米夫林两个人来。有位哥哥这样牵挂妹妹的名声和安危，多好啊！可话说回来，那干瘦的小个子教授又是多么出色！闻辱即怒，复仇何勇！他那顶荒唐的小花呢帽躺在座位上，我几乎带着伤感把它拾起来。帽子衬里磨破了，绽了口子。我从车里的手提箱中取出一只小针线包，把缰绳挂上钩子，趁着佩格一路缓行，缝起那些破绽来。想到米夫林先生在他那辆“文化大篷车”里过的古雅生活，我不觉莞尔。我想象他对着卡姆登那帮惠特曼门徒演讲的样子，不知那场风波怎么收的场。我想象他在心爱的布鲁克林，在展望公园里溜达，向凑巧遇上的人布他好书福音。他对文学那股战斗的爱，跟安德鲁静静的自得多么不同。可他们真正的相通之处又何其多！一想到米夫林方才还在朗读《幸福与乡巴佬》里的段落，赞不绝口，转眼就跟作者动起手来，打得人家鼻子流血，我就直乐。我记起本该跟安德鲁交代喂母鸡的事，还该提醒他换冬日内衣。男人到底是些没办法的可怜虫！
 

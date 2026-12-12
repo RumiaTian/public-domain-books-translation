@@ -202,7 +202,7 @@ Nesta made no answer. She continued to look steadily at the man who evidently ha
 “You can do this,” he said. “To start with—and it’ll go a long way—just try and think better of me. I told you, you don’t understand me. Try to! I’m not a bad lot. I’ve great abilities. I’m a hard worker. Eldrick & Pascoe could tell you that I’m scrupulously honest in money matters. You’ll see that I’ll look after your mother’s affairs in a fashion that’ll commend itself to any firm of auditors and accountants who may look into my accounts every year. I’m only taking the salary from her that I was to have had for the stewardship. So—why not leave it at that? Let things be! Perhaps—in time you’ll come to see that—I’m to be trusted.”
 
 ===Chinese===
-“您可以这样做，”他说。“头一件——这一件顶要紧——就是试着把我想得好一些。我说过，您不理解我。试试看！我不是什么坏坯子。我有大本事。我是个肯下苦力气的人。埃尔德里克—帕斯科可以告诉您，我在银钱事务上干净得一丝不苟。您往后会看到，我打理令堂事务的那套做法，任凭哪一家审计师、会计师行逐年查我的账，都挑得出挑不出错处。我从她那里领的薪水，也不过就是原先总管职位上说定给我的那一份。那么——何不就这样算了？让一切照旧！说不定——假以时日，您终会明白——我这个人，是信得过的。”
+“您可以这样做，”他说。“头一件——这一件顶要紧——就是试着把我想得好一些。我说过，您不理解我。试试看！我不是什么坏坯子。我有大本事。我是个肯下苦力气的人。埃尔德里克—帕斯科可以告诉您，我在银钱事务上干净得一丝不苟。您往后会看到，我打理令堂事务的那套做法，任凭哪一家审计师、会计师行逐年查我的账，都挑不出半点错处。我从她那里领的薪水，也不过就是原先总管职位上说定给我的那一份。那么——何不就这样算了？让一切照旧！说不定——假以时日，您终会明白——我这个人，是信得过的。”
 
 ===Original===
 “How can I trust a man who deliberately tells me that he holds a secret and a document over a woman’s head?” demanded Nesta. “You’ve admitted a previous hold on my mother. You say you’re in possession of a secret that would ruin her—quite apart from recent events. Is that honest?”

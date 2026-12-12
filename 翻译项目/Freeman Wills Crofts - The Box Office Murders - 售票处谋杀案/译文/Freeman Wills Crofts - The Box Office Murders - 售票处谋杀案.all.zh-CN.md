@@ -444,7 +444,7 @@ In spite of himself French became more interested. The story, he felt, was old�
 
 「莱斯特兰奇小姐的钱，就是这样挣来的？」
 
-「是。」显然，达克小姐对这一点从未起过疑。「她说，这买卖平常一星期能让她赚上两镑。我说她真有福气，要是我也有一位肯帮忙的朋友，领我入一桩这样的好事就好了。她好一阵没有作声，随后才说，她想不出我要是想入伙，有什么入不得的。要是她肯，她就去同她的朋友提一提。
+「是。」显然，达克小姐对这一点从未起过疑。「她说，这买卖平常一星期能让她赚上两镑。我说她真有福气，要是我也有一位肯帮忙的朋友，领我入一桩这样的好事就好了。她好一阵没有作声，随后才说，她想不出我要是想入伙，有什么入不得的。要是我愿意，她就去同她的朋友提一提。
 
 ===Original===
 “I wasn’t very keen at first for at one time or another I had seen a deal of trouble coming through gambling. But I thought a little fling wouldn’t do me any harm so I thanked her and asked her to go ahead. If she won, why shouldn’t I?”
@@ -686,7 +686,7 @@ Though Miss Darke was now telling her story as clearly and collectedly as French
 
 「后来，」达克小姐激动地又说了一遍，不自觉地使出几分戏剧性的劲头，「后来他抬起手臂，我看见了他的手腕。弗伦奇先生，那手腕的内侧，有一道镰刀似的紫色疤痕！」
 
-## II French Makes an Assignation / 二 弗伦奇定下约会
+## II French Makes an Assignation / II 弗伦奇定下约会
 
 ===Original===
 If Thurza Darke had surprised French by her dramatic declaration, he surprised her even more by his reply.
@@ -1082,7 +1082,7 @@ The remains lay on a table in a room off the yard of the police station. The mom
 “What, sir? You mean murder?”
 
 ===Chinese===
-两人迈步走去，弗伦奇一路愉快地攀谈，恪守他一成不变的方针：把每一个同他打交道的人都变成朋友和帮手。警士显然满腹好奇：这姑娘的死里究竟有什么名堂，竟能叫堂堂的「苏格兰场」如此热切关注？可是弗伦奇按住不表，不肯满足他的好奇心，直到他亲自弄明白，此行究竟是不是一场追野鹅式的徒劳。
+两人迈步走去，弗伦奇一路愉快地攀谈，恪守他一成不变的方针：把每一个同他打交道的人都变成朋友和帮手。警士显然满腹好奇：这姑娘的死里究竟有什么名堂，竟能叫堂堂的「苏格兰场」如此热切关注？可是弗伦奇按住不表，不肯满足他的好奇心，直到他亲自弄明白，此行究竟是不是一场白费力气的徒劳。
 
 遗体停放在警察局场院旁一间屋子里的一张台子上。弗伦奇一掀起盖在死者头上的白布，便认出了他所寻找的那位姑娘的面貌。可怜而娟秀的小瑟扎静静地躺在那里，安详平和；她那些小小的过失和烦恼，她的希望和欢乐，全都了结了。弗伦奇凝视着她那凄楚的面容，怒火升腾——那班人自私自利，趁这条年轻的生命还未来得及施展、还不曾尝到人生的滋味，便把它扑灭了。她是被人蓄意谋害的，这一点几乎无可怀疑；他默默立誓：不替她报仇雪恨，决不罢休。他短促地叹了一口气，把激愤的心情排出脑海，重新变成了那个干练冷静、不动声色的苏格兰场警官。
 
@@ -1204,7 +1204,7 @@ French was considerably impressed.
 
 「溺死在海里。肺里是淡水。好个难题。归您了。」他耸了耸肩膀，飞快地露出一个亲切的微笑，吼了一声「回见！」，走了。
 
-## III The Inquest / 三 验尸讯问
+## III The Inquest / III 验尸讯问
 
 ===Original===
 
@@ -1222,7 +1222,6 @@ Eventually French came to the conclusion that it would be best to let matters ta
 
 ===Chinese===
 
-@@@
 希尔斯医生（Dr. Hills）摆在弗伦奇（French）面前的这道难题，其实并不像乍一看上去那样棘手。答案固然只能有一个，可这个答案附带证实了弗伦奇此前仅止于怀疑的事：瑟扎·达克（Thurza Darke）之死既非出于意外，亦非出于自尽，而确凿是谋杀所致。
 
 可怜的姑娘咽下去的若是淡水，显而易见的推论便是：她是溺死在淡水里的，尸体随后才被抛入大海。那三个恶棍为什么用这种方式犯下这桩令人发指的罪行，弗伦奇并不知道；但有一点明白无疑：把尸体放进海里，只能出于一个目的——制造意外的假象，以掩盖谋杀的事实。倘若不是弗伦奇掌握了那点特殊的知识，这个花招十有八九就得逞了。
@@ -1607,7 +1606,7 @@ Contrary to French’s opinion, the jury elected to retire. For half an hour the
 
 同弗伦奇的料想相反，陪审团却决定退庭合议。他们把这件事斟酌了半个钟头，末了终于作出了在他看来本是不言自明的裁决——死者系身份不明之某人或某些人所蓄意谋杀。
 
-## IV French Makes a Start / 四 弗伦奇开局
+## IV French Makes a Start / IV 弗伦奇开局
 
 
 
@@ -1953,7 +1952,7 @@ When the train ran into Portsmouth station French was smiling contentedly. He wa
 
 火车驶进朴茨茅斯车站的时候，弗伦奇正满面快慰地微笑着。他对自己的进展十分满意。他从一片空白之中，推演出一个明确的概念：一辆汽车，在 6 月 19 日星期二凌晨约莫 3 点至 5 点之间的某个时刻，驶抵李-昂-索伦特近旁的一点；再把尸体从这一点搬运入海。说不定，对海岸与水流的研究，能使他把那一点确定在很小的范围之内。果真如此，要是他还找不出进一步的线索，那才真是咄咄怪事。他怀着满怀希望的心情，在南海城（Southsea）的斯普兰迪德旅馆（the Splendid）住了下来，次日的计划已然定妥。
 
-## V Lee-on-the-Solent / 五 李-昂-索伦特
+## V Lee-on-the-Solent / V 李-昂-索伦特
 
 ===Original===
 When French woke next morning he found a brilliant sun pouring in through his window. A good omen, he thought, as he gazed out on a sea just as blue and sparkling as the Mediterranean had looked from the hotel in Nice at which he had stayed when investigating the wanderings of the Pyke cousins. With luck he would make progress today.
@@ -2203,7 +2202,7 @@ Caught in a splinter of one of the stern bottom boards was a tiny scrap—little
 
 他上了船，开始做他那种一丝不苟的检查。几乎立刻就得了报偿。
 
-挂在船尾一块舱底板的木刺上的，是一小片浅黄褐色的织物——比线头大不了多少。那色调正是达克小姐（Miss Darke）上装裙套装的色调；他先前留意到裙子上有道小口子，这一小片准能对上，对此他没有半点怀疑。
+挂在船尾一块舱底板的木刺上的，是一小片浅黄褐色的织物——比线头大不了多少。那色调正是达克小姐（Miss Darke）那身上衣和裙子的色调；他先前留意到裙子上有道小口子，这一小片准能对上，对此他没有半点怀疑。
 
 「依我看，这一来事情就定下来了，」他一面说，一面把这点收获小心收进一只信封。「是遇害姑娘裙子上的。我注意到裙子撕破过。现在再看看还有没有别的东西。」
 
@@ -2439,7 +2438,7 @@ And yet the second day began well. On reaching the Portsmouth police station the
 
 头一天建了功劳之后，跟着来的是一段停滞的时期。这并不是说他不曾显出干劲和勤勉。恰恰相反，谁也不可能比他做得更多。倒不如说，仿佛命运女神看不惯他那份心绪，把他那份努力应得的成效扣住不发了。
 
-可是第二天开头倒好。次日一早，他一到朴茨茅斯（Portsmouth）警察局，便有消息在等着他，而且乍一看还是满有分量的消息。出事那天凌晨将进 4 点钟的时候，有人看见一辆汽车驶过蒂奇菲尔德（Titchfield），朝李-昂-索伦特（Lee）方向开去；那辆车在各方面都同他通令里描述的那辆毫无二致。车开得很快，却还没有快到会招致那个望见它的警员出面干预的地步。既然没有什么引起那人特别注意，他不幸没有记下车的号码。但他注意到左侧踏脚板上放着一个物件，长约四五英尺，直径约六英寸，用帆布捆扎着，颇像一包大号高尔夫球杆。
+可是第二天开头倒好。次日一早，他一到朴茨茅斯（Portsmouth）警察局，便有消息在等着他，而且乍一看还是满有分量的消息。出事那天凌晨将近 4 点钟的时候，有人看见一辆汽车驶过蒂奇菲尔德（Titchfield），朝李-昂-索伦特（Lee）方向开去；那辆车在各方面都同他通令里描述的那辆毫无二致。车开得很快，却还没有快到会招致那个望见它的警员出面干预的地步。既然没有什么引起那人特别注意，他不幸没有记下车的号码。但他注意到左侧踏脚板上放着一个物件，长约四五英尺，直径约六英寸，用帆布捆扎着，颇像一包大号高尔夫球杆。
 
 ===Original===
 A second report had come in from Fareham. At about five or a little later a similar car had passed through the town. It had been seen twice, first approaching from the direction of Gosport, and a few moments later leaving on the road towards Bishop’s Waltham. Both the men who had seen it believed that it contained two persons besides the driver, and both had seen the canvas package.
@@ -2457,7 +2456,7 @@ The clue of the car number had also petered out, though as French had not expect
 
 那辆车出了法勒姆之后，仿佛消失在稀薄的空气里了。任凭弗伦奇怎样锲而不舍地追索，再没找到它一丝一毫的踪迹。而在那支四出守望的浩浩大军里，也没有一个人能指认出谁可能是这场可怕戏剧里的一个角色。
 
-车牌号码这条线索也渐渐枯竭了；不过弗伦奇对它本来期望不高，失望也就轻一些。查询表明：挂着拉平医生所见号码的那辆车，属于萨里郡（Surrey）一位品行无可指摘的知名居民。何况还有充分的证据表明，出事的整个夜里，那辆车都停在车主的车库里。
+车牌号码这条线索也渐渐枯竭了；不过弗伦奇对它本来期望不高，失望也就轻一些。查询表明：挂着拉平医生所见号码的那辆车，属于萨里郡（Surrey）一位品行无可指摘的知名居民。何况还有充分的证据表明，出事的整个夜里，那辆车都停在车主的汽车房里。
 
 ===Original===
 As soon as he was satisfied that every agency which could be directed towards the tracing of the car or the gang was working at highest pressure, French went down to Arundel and made exhaustive inquiries into the tragic death of Agatha Frinton. But though he was untiring in his efforts, he found out nothing more than the local police had already reported.
@@ -2785,7 +2784,7 @@ He realized that he had not gained much from his visits. Even the first two girl
 
 他明白，这几趟走下来所得无几。就连头两位姑娘也未必就算出了局，因为她们若是已落入这伙人的掌握，满可以轻易编出女房东口中的那些故事，免得自己的举止招人起疑。不过这不大可能；于是弗伦奇决定，先去调查另外三个姑娘的生活——就是那三位连各自的女房东都不肯谈及她们忧郁情形的姑娘。她们是干草市场（the Haymarket）世界电影院（the Cosmopolitan Cinema）的莉莲·伯吉斯小姐（Miss Lillian Burgess），莱斯特广场（Leicester Square）万花筒电影院（the Panopticon）的莫莉·莫兰小姐（Miss Molly Moran），以及斯特兰德大街（the Strand）威尼斯电影院（the Venetian）的埃丝特·艾萨克斯小姐（Miss Esther Isaacs）。这或许希望不大，可从她们中间的哪一位身上，他*说不定*能打听到点什么。
 
-## VII Fair Passengers / 七 秀丽的乘客
+## VII Fair Passengers / VII 秀丽的乘客
 
 
 ===Original===
@@ -3070,7 +3069,7 @@ At Harrow the man got out. French noted that he was evidently a “season” and
 
 他等了足足大半个钟头，多半坐在出租车里，司机则忙着摆弄他的发动机。突然，猎物重新出现，照旧迈着那种强而果断的步子走了。弗伦奇把他盯到滑铁卢，又跟下贝克卢线（Bakerloo）地铁站。他买了一张到沃特福德（Watford）的票——他盘算，这一站总该罩得住那无名氏可能去的任何地方——随后跟他上了月台。那人登上北行的列车；弗伦奇照他的老规矩溜进隔邻车厢，安顿下来，静候发展。
 
-到了哈罗（Harrow），那人下了车。弗伦奇注意到，他分明是个持「季票」的人物，而且小有身份——检票员恭恭敬敬地朝他碰了碰帽檐。他出站来到线路的下坡一侧，朝山冈（the Hill）那边去了。
+到了哈罗（Harrow），那人下了车。弗伦奇注意到，他分明是个持「季票」的人物，而且小有身份——检票员恭恭敬敬地朝他碰了碰帽檐。他从车站靠下行线的一侧出站，朝山冈（the Hill）那边去了。
 
 ===Original===
 “Can you tell me if that is Mr. Pointer?” French asked the collector as he gave up his own ticket.
@@ -3136,7 +3135,7 @@ It would not be his fault, he resolved grimly, if before long Scotland Yard did 
 
 他狠狠地下了决心：要不了多久，苏格兰场就会把个中底细知道个一清二楚——倘若到头来还有该知道而不知道的，那可不是他的过错。
 
-## VIII The Grey Car’s Round / 八 灰色轿车的巡回
+## VIII The Grey Car’s Round / VIII 灰色轿车的巡回
 
 ===Original===
 The remainder of that day came to French as a sort of anticlimax. He put in a wearisome afternoon’s work with, so far as he could see, no result whatever.
@@ -3244,7 +3243,7 @@ The third girl, who had been picked up in Tachbrook Street on the previous day, 
 Shortly before three Welland reappeared and walked, precisely as on the previous day, to the tube station at Waterloo. After a momentary hesitation French, on seeing him enter the Harrow train, gave up the chase. He thought he could do better elsewhere.
 
 ===Chinese===
-第三个姑娘——前一天是在塔奇布鲁克街（Tachbrook Street）接的——正在罗切斯特街（Rochester Row）等候，离那里走路不过五分钟。她坐了三分钟的车，在摄政街（Regency Street）下了车。她一走开，哈维便没精打采地跟了上去。随后汽车过了河，在上格兰奇路（Upper Grange Road）停住接第四个姑娘，又是紧挨着砖匠臂（Bricklayers’ Arms）车站。五分钟后，她和皮克福德警士下了车；弗伦奇则小心翼翼地跟着那辆车折回泰特巷，再从那里跟着柯蒂斯·韦兰先生去吃了午饭，然后回到他的事务所。
+第三个姑娘——前一天是在塔奇布鲁克街（Tachbrook Street）接的——正在罗切斯特街（Rochester Row）等候，离那里走路不过五分钟。她坐了三分钟的车，在摄政街（Regency Street）下了车。她一走开，哈维便没精打采地跟了上去。随后汽车过了河，在上格兰奇路（Upper Grange Road）停住接第四个姑娘，又是紧挨着砖瓦匠臂（Bricklayers’ Arms）车站。五分钟后，她和皮克福德警士下了车；弗伦奇则小心翼翼地跟着那辆车折回泰特巷，再从那里跟着柯蒂斯·韦兰先生去吃了午饭，然后回到他的事务所。
 
 快 3 点的时候，韦兰重新露面，同前一天分毫不差地朝滑铁卢的地铁车站走去。弗伦奇踌躇了片刻；看见他上了开往哈罗的列车，便放弃了跟踪。他觉得到别处去能干出更多的名堂。
 
@@ -3352,7 +3351,7 @@ The result of these inquiries left French more than ever determined to probe the
 
 这些查访的结果，使弗伦奇比先前更下决心要把这桩案子追查到底。可等到考虑下一步该怎么做时，他发现路子并不那么明显。最后他决定把那些姑娘一个一个找来，设法逼出她们吐露真情。这当然有个严重的毛病：等于实际向那伙人递了话，说警方已经盯上他们的行踪。可他想不出别的路子，能有这么大的指望。
 
-## IX French Makes a Second Assignation / 九 弗伦奇再定约会
+## IX French Makes a Second Assignation / IX 弗伦奇再定约会
 
 ===Original===
 About ten o’clock the next day French knocked at the door of No. 27 Nelson Street, and sending in a card inscribed “Mr. Joseph French,” asked if he could see Miss Molly Moran.
@@ -3370,7 +3369,7 @@ She was a prettier girl than he had realized. Rather below middle height, she ha
 
 「是莫兰小姐吧？」他问道，脸上带着他最和悦的笑容。「我的事不多，不会耽搁您太久。请坐。」
 
-她比他原先料想的还要标致。个子略低于中等身材，体态袅娜，一双纤手和小巧的脚都生得秀气。头发和眼睛都是黑的，鼻子俏皮地微微上翘，而那一下颌微微显出执拗的小下巴，说明她并非没有主见。
+她比他原先料想的还要标致。个子略低于中等身材，体态袅娜，一双纤手和小巧的脚都生得秀气。头发和眼睛都是黑的，鼻子俏皮地微微上翘，而那只微微显出执拗的小下巴，说明她并非没有主见。
 
 ===Original===
 “First,” French went on in low tones, glancing at the door, “I must tell you that I am a detective officer from Scotland Yard,” and he handed her his official card.
@@ -3678,7 +3677,7 @@ Though he did not see just how he was going to manage it, he decided that the ve
 ===Chinese===
 剩下的便只有搜查那辆汽车了。要安排一个机会，可不是一件容易的事。有一阵子，他曾琢磨过把车弄到苏格兰场的办法，比如「误抓」韦兰，接着道歉，随即放人。可他想，只要还有别的路子可走，他的上司们是不会容忍这种做法的。况且，万一——哪怕万中有一——那几位姑娘没有把他的活动报给韦兰，这一来反倒会叫这人警觉起来。
 
-末了他断定，如今别无他法，只有让他再一次去充当窃贼。他必须设法在夜里钻进那间车库，那时他有的是时间，可以把车翻个底朝天。
+末了他断定，如今别无他法，只有让他再一次去充当窃贼。他必须设法在夜里钻进那间汽车房，那时他有的是时间，可以把车翻个底朝天。
 
 虽然他还没看准究竟怎么个干法，他却打定了主意：就在明天，动手一试。
 
@@ -4033,7 +4032,7 @@ The house and links he decided he would tackle himself, and he settled down to t
 
 至于住宅和高尔夫球场，他决定亲自出马，于是坐定下来，细细筹划行动方案。
 
-## XI The Happy Paterfamilias / 十一 幸福的家长
+## XI The Happy Paterfamilias / XI 幸福的家长
 
 ===Original===
 Some fifteen minutes later he sent once more for Sergeant Ormsby.
@@ -4313,9 +4312,9 @@ French was more than ever worried as he returned to the Yard. Almost in despair 
 
 「那么，先生，」弗伦奇微笑着说，「您什么也不知道，这事情不就了结了吗？」随后他说出了自己真正的来意。「不过，有一样毫不碍事的消息，您或许可以告诉我。就是韦兰先生在会员中有哪些特别的朋友，或者说，他都固定跟谁打球。这算不得泄露什么，因为您想必看得出，我单靠观察自己也能查出来。」
 
-阿伦答话时明显松了口气。他很乐意帮探长的忙，可是并没有这样的人。韦兰先生的牌友不拘一格，谁有空他便跟谁打，并不专跟哪一位。
+阿伦答话时明显松了口气。他很乐意帮探长的忙，可是并没有这样的人。韦兰先生的球友不拘一格，谁有空他便跟谁打，并不专跟哪一位。
 
-回苏格兰场的路上，弗伦奇比先前更加发愁了。他近乎绝望地加倍卖力：派了几个人盯住韦兰的住宅，又另派了几个人趁他打球和其他闲暇时跟踪他，却全都毫无结果。日子一天天过去，他查明没有一个人去过那间修车行或那间事务所，韦兰除那四个售票姑娘之外，同任何人都毫无定期的接触，他急得几乎生起病来。平日那份乐天的劲头、那份和气圆滑、那份对下属的和颜悦色，都不见了踪影。「肥皂乔」又肥皂不起来了。
+回苏格兰场的路上，弗伦奇比先前更加发愁了。他近乎绝望地加倍卖力：派了几个人盯住韦兰的住宅，又另派了几个人趁他打球和其他闲暇时跟踪他，却全都毫无结果。日子一天天过去，他查明没有一个人去过那间汽车房或那间事务所，韦兰除那四个售票姑娘之外，同任何人都毫无定期的接触，他急得几乎生起病来。平日那份乐天的劲头、那份和气圆滑、那份对下属的和颜悦色，都不见了踪影。「肥皂乔」又肥皂不起来了。
 
 ===Original===
 And then quite suddenly, as he lay one night racking his brains over the problem, an explanation of the whole business shot into his mind. Tremulously he considered the idea, and the more he thought over it the more certain he grew that he was right.
@@ -4475,9 +4474,9 @@ In truth the girl’s appearance left no doubt on the point. French, pausing for
 “Now I must tell you something that had happened before. A very great friend of Miss Darke’s, a young lady also employed in the box office of a cinema, had recently died. She was a jolly, gay young thing, but for several weeks she had appeared to be in trouble. Then one day she disappeared and later her body was found in a pool in a quarry. There was a verdict of suicide, but Miss Darke never believed she had committed suicide. She said she was not that kind of girl, and she was convinced that she had been murdered.
 
 ===Chinese===
-「还有没有让我讲下去的必要呢，莫兰小姐？」他温和地说。「下文的情形，您难道想象不出？达克小姐起先赢了几笔像样的钱，只道自己就要发财了。接着她开始输；到头来欠下了韦斯汀豪斯的债；这人便换了一副凶面孔，赌咒发誓要到影院当局跟前告发她；又是控告，又是坐监，一句句地吓，直吓得那可怜的姑娘魂儿都快出窍了。这一幕您描想得出吧，描想不出吗，莫兰小姐？」
+「还有没有让我讲下去的必要呢，莫兰小姐？」他温和地说。「下文的情形，您难道想象不出？达克小姐起先赢了几笔像样的钱，只道自己就要发财了。接着她开始输；到头来欠下了韦斯汀豪斯的债；这人便换了一副凶面孔，赌咒发誓要到影院当局跟前告发她；又是控告，又是坐监，一句句地吓，直吓得那可怜的姑娘魂儿都快出窍了。这一幕您想象得出吧，莫兰小姐？」
 
-她描想得何等真切，是显而易见的：双眼越睁越大，脸上也褪了血色。
+她想象得何等真切，是显而易见的：双眼越睁越大，脸上也褪了血色。
 
 「余下的事，我相信您也不难想见，」弗伦奇接着说。「危难当头，莱斯特兰奇小姐竟意想不到地露了面；她满怀怜惜，关切达克小姐那副愁眉苦脸的样儿，随即指点她去找自己的表哥，说这位表哥从前搭救过她，帮她渡过同样的难关。接着，这人便拿达克小姐的恐惧心做文章，好把她诱进他的罪恶圈套里去。啊，我看得出来，不必再往下讲了。这中间的底细，您知道得同我一样多。」
 
@@ -4719,7 +4718,7 @@ Here, thought French in high delight, was something tangible at last! A gleam of
 
 「于是您便应承下传递这些钱来了？」
 
-「不然还能怎样呢，弗伦奇先生？这两个人里头，一个我欠他十五镑，另一个欠他十镑，两个都撂下话，说我不还钱就叫我自己砸饭碗。我又一个子儿也没有，他们又不肯宽限时日。」
+「不然还能怎样呢，弗伦奇先生？这两个人里头，一个我欠他十五镑，另一个欠他十镑，两个都撂下话，说我不还钱就叫我丢掉饭碗。我又一个子儿也没有，他们又不肯宽限时日。」
 
 弗伦奇满心欢喜地想：这一下总算抓着了实打实的东西！一线亮光开始照进这一连串神秘的变故里来。他兴致更浓，接着问下去。
 
@@ -4825,7 +4824,7 @@ If so he must get hold of some samples without delay.
 
 「好吧，赠您的临别赠言是三诫：不要害怕，不要让韦兰先生疑心我们这次会面，也不要行事鲁莽。」道了一声日安，祝她午后愉快，他便踱出花园去了。
 
-## XIII The Transport of Supplies / 十三 补给品的运送
+## XIII The Transport of Supplies / XIII 补给品的运送
 
 ===Original===
 Inspector French continued his stroll along the Embankment until he reached the Yard. There, after an interview with his chief, he got a cheque for ten pounds, and going to the nearest bank, asked for the money to be paid in half crowns. With his pockets weighted down with the silver he went on to the Panopticon and asked for the manager. As a result of his conversation he was shown into a waiting room, where presently he was joined by Molly Moran.
@@ -4905,7 +4904,7 @@ He simply could not do it! He had been watched too carefully. French did not bel
 
 紧接着，弗伦奇发现自己出了个错。这番推想并没有回答他的问题。韦兰每交给姑娘们一枚半克朗，便换回一枚。那换回来的这些，他怎么脱手？他究竟*怎样*脱手？
 
-他根本脱不了手！他被人盯得太紧了。弗伦奇不相信他连「白雪」那样的小包都递不出去，更何况体积大得多的成袋半克朗！弗伦奇又咒骂了一声，这回是半出声的。
+他根本脱不了手！他被人盯得太紧了。弗伦奇不相信他连「白雪」那样的小包也递得出去，更何况体积大得多的成袋半克朗！弗伦奇又咒骂了一声，这回是半出声的。
 
 「您说什么，弗伦奇先生？」
 
@@ -5051,7 +5050,7 @@ A wave of excitement swept over French. “Style!” he thought, in high delight
 The manager nodded and in a few moments the young man returned with a voluminous ledger.
 
 ===Chinese===
-「不是，长官，」那个职员答道。「韦兰先生身材瘦小，面包苍白，蓄着浅色的小胡子。他的眼睛很特别，是浅蓝色的，有一种怪里怪气的凝视。」
+「不是，长官，」那个职员答道。「韦兰先生身材瘦小，面色苍白，蓄着浅色的小胡子。他的眼睛很特别，是浅蓝色的，有一种怪里怪气的凝视。」
 
 一阵兴奋掠过弗伦奇全身。「斯泰尔！」他满心欢喜地想道。事情终于开始转动了！
 
@@ -5285,7 +5284,7 @@ They removed the traces of their visit, and shutting off their torches, crept ou
 
 两人抹掉了来过的痕迹，熄了手电，再一次蹑手蹑脚，没入了沉沉夜色。
 
-## XIV The Property Adjoining / 十四 毗邻的产业
+## XIV The Property Adjoining / XIV 毗邻的产业
 
 ===Original===
 The two men halted when they had relocked the door behind them, looking around and listening.
@@ -5373,7 +5372,7 @@ The entrance stood beside a shop, and when French read its signboard he felt ama
 ===Chinese===
 两人照这个办法办了。确信没有留下任何来过的痕迹之后，他们锁上汽车房，把那枚铜板从大门底下推了出去，然后翻墙回去，先回到营造商的场院，再回到泰特巷。接着，他们绕过街区，走到平行的那条街上——金雀花街（Killowen Street）——开始寻找像是入口的门道。这样的门道有好几处，可在第三处，他们找到了那枚铜板，知道目的地到了。
 
-入口紧挨着一家店铺。弗伦奇读着招牌，不禁又惊又疑。上面写着：「西奥博尔德-格鲁金公司。精制银器。」
+入口紧挨着一家店铺。弗伦奇读着招牌，不禁又惊又疑。上面写着：「西奥博尔德-格鲁金公司。银器制作工匠。」
 
 「老天爷！难道他们当真是在铸假币？」他愕然低语。倘若如此，皇家造币厂那份报告又怎么说？那份报告几乎等于确凿证明假币并没有在流通。可如今这里至少摆着极具暗示性的证据，表明假币正在流通！他照例把那句包罗万象的咒骂骂了一遍，却几乎没能像往常那样消心头之火。
 
@@ -5401,7 +5400,7 @@ Scarcely had French returned to the Yard when the blow fell. As he sat down at h
 ===Chinese===
 他一直在忙着与本案有关的例行公事。他先打电话给约克路警区的探长，索要有关西奥博尔德-格鲁金公司及其经营的一切可得资料。随后他前往皇家造币厂，报告自己的发现，并尽量委婉地问了一句：他们对半克朗所作的判断，会不会出了差错。
 
-接待他的是一位资历极深的警官，回答斩钉截铁。绝不可能出错。检验结果绝对确凿。管它有没有银器作坊，他送去的那批银币是如假包换的真币。
+接待他的是一位资历极深的官员，回答斩钉截铁。绝不可能出错。检验结果绝对确凿。管它有没有银器作坊，他送去的那批银币是如假包换的真币。
 
 弗伦奇刚回到苏格兰场，当头一棒就落了下来。他刚在办公桌前坐下，电话铃响了。
 
@@ -5417,7 +5416,7 @@ Nelson Street! Of course, the proprietor of Molly Moran’s boarding house.
 ===Chinese===
 「是弗伦奇探长吗？」一个女人的声音问道，弗伦奇依稀记得这嗓音，却一时想不起是谁。「我是克鲁斯太太（Mrs. Creuse），纳尔逊街 27 号。」
 
-纳尔逊街！当然，是莫莉·莫兰那家包饭公寓的老板娘。
+纳尔逊街！当然，是莫莉·莫兰那家寄宿公寓的老板娘。
 
 「是的，克鲁斯太太。我是弗伦奇探长。有什么事我能效劳吗？」
 
@@ -5449,7 +5448,7 @@ His first step was to hurry to Chief Inspector Mitchell’s room, tell him the n
 
 每逢危急关头，弗伦奇总能当机立断。他只耽搁了打电话给万花筒电影院、核实老板娘那番话的工夫，便干了起来。有那么约莫三十秒钟，他一动不动地坐着，两眼发直地盯着办公桌上打磨得光亮的木面，脑子里飞快地盘算着该采取哪些措施。随后，他从容不迫、却又一刻不耽误地开始把计划付诸实施。
 
-他做的第一件事，是赶到米切尔探长的房间，把消息告诉他，并大致说明自己应付局面的方案。弗伦奇手里已经握有对团伙三名已查明成员的逮捕令，但现在他还要搜查令：搜韦兰的住宅和事务所，也要搜银器作坊——西奥博尔德-格鲁金公司的 premises。对他提出的全部方案，米切尔都表示同意。
+他做的第一件事，是赶到米切尔探长的房间，把消息告诉他，并大致说明自己应付局面的方案。弗伦奇手里已经握有对团伙三名已查明成员的逮捕令，但现在他还要搜查令：搜韦兰的住宅和事务所，也要搜银器作坊——西奥博尔德-格鲁金公司的厂房。对他提出的全部方案，米切尔都表示同意。
 
 ===Original===
 French next summoned a number of men to his room.
@@ -5473,7 +5472,7 @@ Again the men nodded, and French went on with his directions.
 “You, Carter, will take two men and bring in Curtice Welland. Here is a warrant which I have had ready for some time. Here is his description and the places, so far as we know, where he is likely to be found. I leave all the details to you. But no bungling! Bring him in, and quickly.”
 
 ===Chinese===
-「据我得到的报告，昨天早上，她照平常的时间离开纳尔逊街的包饭公寓，从此音讯全无。要是这伙人已经把她抓到了手，你们都明白，咱们是一分钟也耽误不得的。」
+「据我得到的报告，昨天早上，她照平常的时间离开纳尔逊街的寄宿公寓，从此音讯全无。要是这伙人已经把她抓到了手，你们都明白，咱们是一分钟也耽误不得的。」
 
 众人又点了点头，弗伦奇继续下达指令。
 
@@ -5495,7 +5494,7 @@ Harvey disappeared in his turn, and French resumed.
 
 哈维也相继离去，弗伦奇接着说。
 
-「你，皮克福德，去查那家包饭公寓。地址和详情都在这儿。用不着我多提醒。你知道该怎么办。」
+「你，皮克福德，去查那家寄宿公寓。地址和详情都在这儿。用不着我多提醒。你知道该怎么办。」
 
 ===Original===
 So the wheels of the ponderous machine of the C.I.D. began to creak and relentlessly the great trap was set. In addition to Carter and his helpers, men were sent to watch all the places which Welland was known to frequent: his house, his office, the garage, his golf club. Inquiries were to be made from his housekeeper, the other occupiers of the office buildings, the staff in the coachbuilder’s yard and the secretary and other members of the golf club. The three other girls known to be in the clutches of the gang were to be shadowed and any member of the gang seen approaching them was instantly to be secured. Men were despatched to each of the six banks at which Style had lodged half crowns, in case he should be seized with a desire to withdraw his money. The last inquiry French reserved for himself. “Ormsby,” he concluded, “you and I will go and have a look round that silversmiths’ yard. I’ve got a search warrant, but I’ll not use it if I can avoid it. Better get a couple of men to watch the door while we’re inside.”
@@ -5559,7 +5558,7 @@ The man from the gas oven turned off a tap and slowly approached.
 “Blowed if I could tell. ’E ain’t never asked me ’ome to dinner.”
 
 ===Chinese===
-「我可以等，不着急。」弗伦奇掏出烟盒递过去。「你那位老板，我好像认得，」他闲聊似的接着说，「可我竟把他的名字忘了，真见鬼。他是个中等偏瘦的个子，脸色发白，蓄着一小撮淡色髭须，是不是？眼睛有点外凸？」
+「我可以等，不着急。」弗伦奇掏出烟盒递过去。「你那位老板，我好像认得，」他闲聊似的接着说，「可我竟把他的名字忘了，真见鬼。他是个中等偏瘦的个子，脸色发白，蓄着一小撮淡色髭须，是不是？目光有点直勾勾的？」
 
 「正是他，先生。您学得真是像极了。他姓韦兰，人家都叫他韦兰先生，柯蒂斯·韦兰先生。」
 
@@ -5823,7 +5822,7 @@ More anxious than ever as to Molly’s fate, French returned to the Yard, hoping
 
 对莫莉下落的担忧愈发沉重，弗伦奇回到了苏格兰场，明知渺茫，仍抱着一丝希望：但愿会有什么有用的消息进来。
 
-## XV Mr. Cullimore Expounds / 十五 卡利莫尔先生高谈阔论
+## XV Mr. Cullimore Expounds / XV 卡利莫尔先生高谈阔论
 
 ===Original===
 French was profoundly worried by the disappearance of Molly Moran. He could not get out of his mind the thought that if anything happened to her he was by no means free from responsibility. There could be no doubt that it was through him that she had incurred the suspicion of the gang, and he had led her to believe that she could confide in him with perfect safety. Bitterly he regretted his oversight in not having her shadowed so that her kidnapping would have been impossible. Again and again he cursed his mistake and again and again he swore to leave no stone unturned to save her, and if unhappily he failed in that, to bring her murderers to justice.
@@ -6149,7 +6148,7 @@ French grinned.
 ===Chinese===
 「莫蒂默爵士，您说苏格兰场惯于避而不答，我开始体会到这话的分量了，」卡利莫尔先生不动声色地说。「不过弗伦奇先生的论点我不大明白。弗伦奇先生，您说是姑娘们把方案泄了密。可我记得，她们并没有？」
 
-「不是直接的，长官。可那伙人怕她们说出去，就用杀人来保全自己。恰恰是杀人叫他们败了露。」
+「不是直接的，长官。可那伙人怕她们说出去，就用杀人来保全自己。恰恰是杀人叫他们败露了。」
 
 「哦，不错，我明白你的意思了。」卡利莫尔先生轻描淡写地把这一层撇开，转到一个新话题上。「我想，没办法估算这种伪造半克朗如今有多少枚在外面吧？」
 
@@ -6305,7 +6304,7 @@ Next day at the Yard there was the same blank silence. He fretted and fumed thro
 
 第二天在苏格兰场，依旧是同样的死寂一片。他在那难以忍受的钟点里烦躁煎熬，直到最后他对自己说，希望必须放弃了，并开始担心，他所能等的唯一消息，就是那可怜姑娘的尸体被发现的噩耗。可就在傍晚时分，他的倦怠萎靡忽然化作炽烈的干劲与兴奋。有消息来了！
 
-## XVI In the Net / 十六 落入网中
+## XVI In the Net / XVI 落入网中
 
 ===Original===
 French’s conversation with Molly Moran had given that young lady very seriously to think. From the beginning she had realized that the undertaking in which she was assisting was unlawful, if not actually criminal. She was not making a bid for French’s sympathy when she told him that since she had become involved she had been miserable and in terror. This was the literal truth. Continually she had felt as if she were living on the edge of a volcano which might break out and overwhelm her at any moment. Visions of dismissal, of imprisonment, of ruin were constantly before her and in spite of the money she was earning she would have been thankful if she could have given up the whole thing and removed its evil shadow from her life.
@@ -6456,8 +6455,6 @@ The voice suddenly trailed away into silence, as a sickening blow crashed down o
 「请稍候片刻，莫兰小姐，马上就来伺候您，」他拿起话筒，连声致歉。跟着他开了口。「詹金斯（Jenkins）……是詹金斯吗？……哦，詹金斯，你把上个月给哈格雷夫斯先生（Mr. Hargreaves）做的那面奖盾取出来。我已经把它卖给了奥特韦（Otway）家的人，如今只消把题字改一改就是。你不妨——」
 
 话音突然低了下去，归于沉寂——一记令人作呕的重击，砰然砸在莫莉的头上。她倒抽了一口气，眼前金星乱迸；跟着，巨大的黑暗仿佛化作浪涛，从她四周滚滚涌起，她觉得自己不住地往下沉、沉、沉，沉进了不省人事的黑渊里。
-
----
 
 ===Original===
 Aeons of time passed, and then slowly sensation began to return to Molly Moran. First she realized only pain, indefinite but terrible pain. Then this seemed to localize in her head and to pass from there down through her whole body. Still she was in darkness, still a roaring sounded in her ears, but gradually she became conscious of movement. The place that she was in was shaking. At first she knew it only as something which added to her misery, but as she slowly regained her senses she realized where she was.
@@ -6641,7 +6638,7 @@ He walked to the door, let himself and Gwen out and locked it. Molly heard their
 
 他走到门口，放自己和格温出去，锁上了门。莫莉听见两人的脚步下楼梯去，随后四下里便再无声息。
 
-## XVII The Shadows Loom Nearer / 十七 阴影步步逼近
+## XVII The Shadows Loom Nearer / XVII 阴影步步逼近
 
 ===Original===
 For a few minutes after she had been left alone Molly lay motionless, too full of horror even to think. She felt herself near death, and with all the intensity of her being she longed to live. Never had life seemed so sweet. She wanted to get out of this awful room, to see the sun, the fields, the trees, to feel the fresh air blowing on her cheeks, to hear the birds and the sounds of life around her. More than that she wanted to see her friends and to be once again amid her familiar surroundings in London. Even to be back in her box office, weary of it though she often had been, would now be heaven! But death was before her and at the very idea she grew once more sick and faint.
@@ -6729,7 +6726,7 @@ Slowly the interminable hours dragged away, while the square of sunshine from th
 
 看来她是什么法子也没有了。她慢慢把椅子和箱子搬下来，把床推回原处。她躺下，心里的念头比被掳以来的任何时候都更接近绝望。她多么懊悔没把弗伦奇的警告放在心上！她竟自以为能同一伙这样的匪徒对抗，多么蠢！她凭什么认定自己比瑟扎·达克更能干、更机灵？唉，当初见到斯泰尔的时候，她要是鞠一躬、笑一笑，径直走过去该多好！只要那么做了，此刻她说不定正坐在她的售票窗里——在万花筒！那只售票窗她腻味过不知多少回，可如今她多想念它！她情愿拿出自己所有的一切，只求再回到那熟悉的四壁之中。可再怎么盼也盼不回去了。
 
-漫长得知没有尽头的钟点慢慢地挨过去，天窗漏进来的那方阳光在墙上爬过，缩成一条线，随即消失了。不一会儿她发觉自己饿得厉害。她午饭没吃，此刻已过了五点。他们总不至于要饿死她吧？
+漫长得没有尽头的钟点慢慢地挨过去，天窗漏进来的那方阳光在墙上爬过，缩成一条线，随即消失了。不一会儿她发觉自己饿得厉害。她午饭没吃，此刻已过了五点。他们总不至于要饿死她吧？
 
 ===Original===
 While she was considering the idea she dropped into a light sleep. She was roused by the rattling of the key in the door and sat up blinking as Style entered with a tray on which was set out a plain but sufficient supper.
@@ -6905,7 +6902,7 @@ Mass production was now the order of the day. There were thirty-seven clean doub
 ===Chinese===
 她按捺不住地激动起来，从床上一跃而下，拿起克里斯蒂娜·怀亚特那本旧手稿簿，剪断装订的线，小心地抽出几张没用过的纸页。双页纸相当大，约莫 15 英寸乘 9 英寸。可是，她还记得怎么折吗？先顺着长边对折；再把两个角折回中间的折缝；然后……她试验了一阵，终于，眼前躺着一只纸镖，同她上学时代折过成百上千的那种一模一样。她急切地站起来，掷了出去。纸镖轻飘飘地飞过了屋子。
 
-如今该大批赶制了。本子里还有三十七张干净的双页纸，几分钟工夫，床上便齐齐整整地摞起三十七只纸镖。折的时候，莫莉就想好了纸上要写的话，所以等纸镖备齐，词句她也定了下来。她拿出自来水笔，在每一只的顶端写道：「拾到者：求求你打电话给维多利亚7000，告知莫莉·莫兰被关在这栋大宅里。性命攸关。」
+如今该大批赶制了。本子里还有三十七张干净的双页纸，几分钟工夫，床上便齐齐整整地摞起三十七只纸镖。折的时候，莫莉就想好了纸上要写的话，所以等纸镖备齐，词句她也定了下来。她拿出自来水笔，在每一只的顶端写道：「拾到者：求求你打电话给维多利亚 7000，告知莫莉·莫兰被关在这栋大宅里。性命攸关。」
 
 ===Original===
 By this time it was getting dusk. As quickly and silently as possible Molly rebuilt her tower beneath the skylight, withdrew the screw and opened the frame. Then taking up a bunch of darts, she began to launch them one by one.
@@ -6949,7 +6946,7 @@ She had not fully undressed, and almost sick with terror, she put on the remaind
 
 她还没有完全脱掉衣服，她怕得几乎要吐，还是把剩下的衣裳穿上了。可她没有多少工夫想。还没等她收拾停当，格温回来了，身后跟着斯泰尔。两人一言不发地抓住她，她还没明白过来是怎么回事，手腕和脚踝已被重新捆上，塞口的布团塞进了嘴里，一方手帕蒙住了她的眼睛。她觉得自己被抱起来，抬下六段楼梯，穿过一条条过道，来到一扇显然是门的跟前——因为夜风吹在她脸上。随后她被放到一个座位上，她想该还是先前那辆车，发动机响起来，他们出发了。走了没几码，车停了，她听见在发动机的轰响之上传来铁门的哐啷声，有人上了车，在她身旁坐下，他们又动了。
 
-## XVIII When Greek Meets Greek / 十八 棋逢对手
+## XVIII When Greek Meets Greek / XVIII 棋逢对手
 
 ===Original===
 It was shortly after eleven o’clock on that same night that news came to Inspector French. Fed up with the whole business and tired out, he was actually on his way upstairs when his telephone rang.
@@ -7051,7 +7048,7 @@ A couple of minutes brought them to the place. As they drew up at the entrance t
 “At what hour was that?”
 
 ===Chinese===
-夜里无风，只是黑。本该由半轮月洒下的光，全叫云遮住了。此刻天已放晴，可是先前下过一阵雨，路面湿重难行。驶离苏格兰场 25 分钟后，他们穿过了金斯顿（Kingston），又过 20 分钟，把里普利（Ripley）甩在了身后。从里普利到吉尔福德一路畅通，车跑得嗡嗡直响，快极了；只是穿过城中那一段慢得叫人着急。随后在剩下的 3 英里上，他们又猛加了一脚油门，出发后 1 小时零 3 分钟，抵达了埃尔姆福德警察局。
+夜里无风，只是黑。本该由半轮月洒下的光，全叫云遮住了。此刻天已放晴，可是先前下过一阵雨，路面湿重难行。驶离苏格兰场 25 分钟后，他们穿过了金斯顿（Kingston），又过 20 分钟，把里普利（Ripley）甩在了身后。从里普利到吉尔福德一路畅通，车跑得嗡嗡直响，快极了；只是穿过城中那一段慢得叫人着急。随后在剩下的 3 英里上，他们又猛加了一脚油门，出发后 1 小时零 3 分钟，抵达了埃尔姆福德警察局。一名警员快步迎出来，敬了个礼。
 
 「是弗伦奇探长吧，长官？」他说。「警士上特雷维连先生宅子那边去了。第一个路口向左拐，过去左手第一座房子就是。」他朝街那头指了指。
 
@@ -7121,11 +7118,11 @@ Style! That made four, including Welland. French would have betted long odds it 
 
 斯泰尔！连韦兰算在内，恰好四个。弗伦奇敢押上很大的赌注：这就是人马的全部。他转向卡特。
 
-「卡特，由你主持，」他吩咐道。「把宅子围起来，进去搜查。他们要是不立刻开门，就破门。弄出响动不必顾忌，只管动作利索。好了，博兰德先生，您说令郎是在 8 点到 9 点之间发现这些纸飞镖的，可您直到 11 点过后才来电话。长官，我不是挑您的错，可这件事您总该能办得更妥帖些吧？」
+「卡特，由你主持，」他吩咐道。「把宅子围起来，进去搜查。他们要是不立刻开门，就破门。弄出响动不必顾忌，只管动作利索。好了，博兰德先生，您说令郎是在 8 点到 9 点之间发现这些纸飞镖的，可您直到 11 点过后才来电话。先生，我不是挑您的错，可这件事您总该能办得更妥帖些吧？」
 
 「实在抱歉，探长，可您明白，我先前根本不知情。我和太太在外面吃饭，佣人又告了假，家里只留着孩子一个人。他才八岁。他不听嘱咐，硬撑着不睡等我回来；我虽然觉得那多半是场恶作剧，还是立刻给您打了电话。」
 
-「我明白，长官。这不怪您，可终究是桩憾事。好了，警士，」他接着对比格尔说，「我要你回到局里去，向四周所有警察局发一个普遍呼叫。把那辆车的样子、这一伙人的模样描述清楚，就我们已知的情形给出他们的去向。穿过法勒姆再往前，会走到什么地方？」
+「我明白，先生。这不怪您，可终究是桩憾事。好了，警士，」他接着对比格尔说，「我要你回到局里去，向四周所有警察局发一个普遍呼叫。把那辆车的样子、这一伙人的模样描述清楚，就我们已知的情形给出他们的去向。穿过法勒姆再往前，会走到什么地方？」
 
 ===Original===
 “Southampton or Salisbury, I should think, sir.”
@@ -7223,7 +7220,7 @@ Here was another problem for French. The road down which they had come debouched
 “Just to Netley town and the hospital, sir, though you can get on to Hamble. But they wouldn’t have gone that way because there’s a direct road from Winchester to Hamble through Hound.”
 
 ===Chinese===
-「内特利（Netley）！对得严丝合缝！」弗伦奇叫了一声，一转身又钻回了汽车。
+「去内特利！能开多快就开多快！」弗伦奇叫了一声，一转身又钻回了汽车。
 
 幸而他们那位向导从前驻防过南安普敦，熟悉那一带。他们全速赶到博特利，随即掉头折向西，再转向南，穿过海奇恩德。在那里他们离开大路，以不得不放慢的速度驶过老内特利，一直下到内特利小镇尽头、南安普敦湾的岸边。
 
@@ -7401,7 +7398,7 @@ And the abandoned creature, instead of indignantly protesting against his conduc
 
 而这个「伤风败俗」的小东西呢，非但没有对他这般行径提出义愤填膺的抗议、要求就全部情由成立一个调查委员会，反而仰起脸朝他微笑，并且表示，把种种情形都考虑在内，她的确好得很。
 
-## XIX Conclusion / 十九 结局
+## XIX Conclusion / XIX 结局
 
 ===Original===
 Little more remains to be told.
@@ -7423,7 +7420,7 @@ It seemed that Jim Sibley had long been convinced as to the possibility of profi
 He was up, however, against one overwhelming difficulty. He had no capital and the inception of his scheme required what was to him a big sum. For a time his plans hung fire and then he saw his way.
 
 ===Chinese===
-原来，吉姆·西布利早就有数，伪造银币是可以有利可图的。就算硬币近乎纯银，他也相信此事可行；而 1920 年法案把纯银比例降到百分之五十，随后银价又一跌，他便再没有一丝疑虑。因此，当他发现自己被皇家造币厂辞退时，便觉得一个检验自己信念的吉时已到。
+原来，吉姆·西布利早就有数，伪造银币是可以有利可图的。就算硬币近乎纯银，他也相信此事可行；而 1920 年法令把纯银比例降到百分之五十，随后银价又一跌，他便再没有一丝疑虑。因此，当他发现自己被皇家造币厂辞退时，便觉得一个检验自己信念的吉时已到。
 
 然而，他面前横着一道压倒一切的难题。他没有本钱，而计划的起步需要一笔在他看来数目可观的钱。一时间他的计划迟迟无法发动，后来才见到了门路。
 
@@ -7461,7 +7458,7 @@ Every morning and night, while passing along a quiet stretch of byroad, Style ch
 It was part of Style’s duty to spend a good part of his time in shadowing the four box office girls whom they had made their dupes. French’s inquiries were thus early known to the gang. Welland instantly saw through the trick of the broken window and this convinced the gang that they were in dangerous waters. The manufacture of coins was suspended while Sibley and his wife, both disguised, shadowed the girls. French’s interview with Molly in the Charing Cross Gardens thus became known to them and they saw that they were on the eve of discovery. At once a message was got through to Style to supply Welland with “good” coins for the girls. Style kept a supply in his safe for this purpose, and he passed good bundles to Welland, replacing them with the four faked lots he had brought to town. It was in this way that the coins obtained by French from Molly proved to be good, while those which he found in Style’s safe were faked.
 
 ===Chinese===
-斯泰尔分内的一项差事，就是花大量时间盯梢他们诱入彀中的那四个售票姑娘。弗伦奇的调查于是很早就传进了团伙的耳朵。韦兰一眼便看破了砸窗的把戏，这让他们确信自己已身处险境。铸币就此停工，西布利夫妇双双乔装，改去盯梢那几个姑娘。弗伦奇同莫莉在查令十字花园的会面因此也被他们探知，他们明白，败露已在旦夕。他们立刻给斯泰尔递了话，要他供出「真」币给韦兰，好交给那几个姑娘。斯泰尔的保险柜里正为此备着一笔存货，他把真币成捆交给韦兰，再用他从城里带来的那四捆伪币补上空缺。正因如此，弗伦奇从莫莉那里得到的硬币经查是真币，而他在斯泰尔保险柜里找到的那些却是伪币。
+斯泰尔分内的一项差事，就是花大量时间盯梢他们诱入彀中的那四个售票姑娘。弗伦奇的调查于是很早就传进了团伙的耳朵。韦兰一眼便看破了砸窗的把戏，这让他们确信自己已身处险境。铸币就此停工，西布利夫妇双双乔装，改去盯梢那几个姑娘。弗伦奇同莫莉在查令十字花园的会面因此也被他们探知，他们明白，败露已在旦夕。他们立刻给斯泰尔递了话，要他供出「真」币给韦兰，好交给那几个姑娘。斯泰尔的保险柜里正为此备着一笔存货，他把真币成捆交给韦兰，再用他带进城来的那四捆伪币补上空缺。正因如此，弗伦奇从莫莉那里得到的硬币经查是真币，而他在斯泰尔保险柜里找到的那些却是伪币。
 
 ===Original===
 The eventuality which the quartet found themselves up against they had long foreseen and provided against. Their idea was that if England should get too hot to hold them, they would transfer their activities to France. Welland had therefore bought the launch, storing it at Ryde. They were determined, however, not to go without their plant, and preparations for the removal of this were in hand when the whole situation was altered by Molly’s recognition of Style at the silversmiths’.
@@ -7469,7 +7466,7 @@ The eventuality which the quartet found themselves up against they had long fore
 Style instantly saw that if Molly were allowed to see French again they were done for. French would get on his trail and would find the house at Guildford before the plant had been got away. He therefore decided to kidnap her, so as to gain the necessary time for this operation.
 
 ===Chinese===
-四人班底如今撞上的这个结局，其实他们早就料到，也早有防备。他们的盘算是，倘若英格兰让他们待得太烫手，就把活动转移到法国去。韦兰为此购置了那艘汽艇，存放在赖德。但他们打定主意，机器设备不带走就不走；正当搬运设备的准备紧锣密鼓进行时，莫莉在银器作坊认出斯泰尔，把整个局面彻底改变了。
+四人班底如今撞上的这个结局，其实他们早就料到，也早有防备。他们的盘算是，倘若英格兰让他们待得太烫手，就把活动转移到法国去。韦兰为此购置了那艘汽艇，存放在里德。但他们打定主意，机器设备不带走就不走；正当搬运设备的准备紧锣密鼓进行时，莫莉在银器作坊认出斯泰尔，把整个局面彻底改变了。
 
 斯泰尔立刻看出，若让莫莉再去见弗伦奇，他们就全完了。弗伦奇会循迹追来，赶在设备运走之前找到吉尔福德那座宅子。于是他决定绑架她，好为搬运之举挣得必要的时间。
 
@@ -7481,7 +7478,7 @@ By the evening of the day on which Molly was kidnapped all the preparations for 
 ===Chinese===
 要不要像前几任那样，凡流露过向苏格兰场通风报信之意便惨遭毒手，把她也杀掉灭口——这个问题经过了仔细权衡，最后留她一命，算是留一手孤注一掷的指望。万一弗伦奇竟在他们脱身之前察觉了他们的逃跑，就把莫莉亮出来，告诉弗伦奇：他若胆敢阻拦他们逃走，就地一枪，冷酷地结果她。他们以为，这或许能让弗伦奇犹豫得足够久，好叫他们从容达到目的。
 
-莫莉被绑架的那天傍晚，出逃的准备已全部就绪；倘若团伙当夜便动身，多半早已远走高飞。可最后关头出了节外生枝的岔子，把他们耽搁了两天，也就断送了他们。韦兰发现汽艇的发动机打不着火，在赖德白白耗掉了要命的两天，才把毛病修好。
+莫莉被绑架的那天傍晚，出逃的准备已全部就绪；倘若团伙当夜便动身，多半早已远走高飞。可最后关头出了节外生枝的岔子，把他们耽搁了两天，也就断送了他们。韦兰发现汽艇的发动机打不着火，在里德白白耗掉了要命的两天，才把毛病修好。
 
 ===Original===
 The working out of a method of transshipping their plant from car to launch proved one of their most difficult problems. The need for secrecy forbade the use of a wharf and crane and they knew of no natural harbour or rock from which the machines could be embarked. They therefore chose the position on Southampton Water, one of the rare “hards” on a shore of soft and sedgy flats. At low water they ran the car down on the beach, unloaded and buoyed the machines, and when the tide rose floated the launch to the place and hoisted the machines on board. Two journeys of the car had been necessary to transport all the plant, the second being that by which Molly had been taken. On reaching the shore for the second time the balance of the machines had been unloaded and the whole of the party except Style had gone on board. Style utilized the time until the tide rose high enough to lift the machines in attempting a further safeguard. With the object of confusing the chase, should one materialize, he had run the car into Southampton, and it was when walking back after abandoning it there that French and his party met him.
@@ -7495,7 +7492,7 @@ Though French found out all these details without much difficulty, he was at mor
 Before his death Welland made a full confession. In it he admitted that he and Sibley had murdered all three girls in the horrible and revolting way with which Style had threatened Molly. Following the example of Smith, the “brides in the bath” murderer, they had drowned their unfortunate victims in the bath in the house at Guildford before disposing of their bodies in the quarry hole, the river, and the sea respectively.
 
 ===Chinese===
-这些细节弗伦奇没费多大周折便查了个水落石出，可要证明瑟扎·达克的谋杀确系这伙人所为，他却一度颇感棘手。但最终这件事也办成了。米兰电影院的看门人指认格温·莱斯特兰奇，说瑟扎失踪当晚来叫走她的正是这个年轻女人；李-昂-索伦特的拉平医生则起誓，斯泰尔的相貌同山岬附近路上俯身修理灰色轿车发动机的那个人的特征完全吻合。这些证据同弗伦奇搜集的其余证据加在一起，把罪名坐实了。最终四人全都为罪行付出了代价：韦兰和西布利上了绞架，另外两人判处终身监禁。
+这些细节弗伦奇没费多大周折便查了个水落石出，可要证明瑟扎·达克的谋杀确系这伙人所为，他却一度颇感棘手。但最终这件事也办成了。米兰电影院的服务员指认格温·莱斯特兰奇，说瑟扎失踪当晚来叫走她的正是这个年轻女人；李-昂-索伦特的拉平医生则起誓，斯泰尔的相貌同山岬附近路上俯身修理灰色轿车发动机的那个人的特征完全吻合。这些证据同弗伦奇搜集的其余证据加在一起，把罪名坐实了。最终四人全都为罪行付出了代价：韦兰和西布利上了绞架，另外两人判处终身监禁。
 
 临刑之前，韦兰作了彻底招供。供词里他承认，三个姑娘全是他和西布利杀的，用的正是斯泰尔恫吓莫莉时说的那套骇人而残忍的手段。他们仿照「浴缸新娘杀手」史密斯的先例，在吉尔福德那座宅子的浴缸里溺死了不幸的受害人，然后把尸体分别抛进采石坑、河里和大海。
 
@@ -7521,7 +7518,7 @@ As for French, the consciousness of work well (if slowly) done was his reward. T
 
 2. 《海上疑云》（*The Sea Mystery*），1928 年出版，弗伦奇探长凭着一具被海水冲上岸的男性裸体这唯一的线索，破获了一桩手法惊人巧妙的罪行。↩︎
 
-## List of Illustrations / 插图清单
+## List of Illustrations / 插图说明
 
 ===Original===
 1. A schematic diagram showing a cross section of the petrol tank. The entire shape is square, but the actual tank is a trapezoid, leaving a small triangular space at the front, with a hinge on that side allowing access. Inside the triangular space is a large container, or pocket.

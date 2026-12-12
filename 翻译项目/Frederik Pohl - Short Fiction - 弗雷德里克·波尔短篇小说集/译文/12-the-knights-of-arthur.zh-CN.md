@@ -116,8 +116,6 @@ I crossed it with paper. “One other thing,” I said. “I need to buy an elec
 
 “谢了。”这又花了我一百，但值。话说回来，钱不是问题——刚从费城来的人，钱从来不是问题。
 
----
-
 ===Original===
 The big sign read “P.X.,” but it wasn’t big enough to hide an older sign underneath that said “Macy’s.” I looked it over from across the street.
 
@@ -176,7 +174,7 @@ Inside, the store smelled pretty bad. It wasn’t just rot, though there was ple
 
 “行，”我说，“你说了算。”
 
-这就说得通了——不是拿回扣，就是跟所有人一样，靠顺手牵马过活。我记下了，容后再想。
+这就说得通了——不是拿回扣，就是跟所有人一样，靠顺手捞外快过活。我记下了，容后再想。
 
 店堂里气味相当糟糕。倒不纯是腐臭，虽然腐臭有的是；是霉味、馊味、陈年老味。光线昏暗，或者说近乎无光。为了省电，二十盏灯才开一盏。扶梯之类自然全停着。
 

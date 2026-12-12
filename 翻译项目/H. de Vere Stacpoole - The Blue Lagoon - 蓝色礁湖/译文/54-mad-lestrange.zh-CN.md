@@ -50,7 +50,7 @@ A time reckoning from the Horn told little, for there was no record of the log. 
 In Le Farge’s brain lay for a certainty the position, and Lestrange went to see the captain in the “Maison de Sante,” where he was being looked after, and found him quite recovered from the furious mania that he had been suffering from. Quite recovered, and playing with a ball of coloured worsted.
 
 ===Chinese===
-「诺森伯兰号」的水手们夺路奔逃时，把军官们推搡开，抢着放艇下海，纵身跳进大洋，船上的文书全丢了；海图，两本航海日志——凡是能指明出事地点经纬度的东西，一概没了。大副、二副和一名见习生随艇尾艇同遭不测；获救的水手中，当然没有一个人能对出事地点给出半点线索。
+「诺森伯兰号」的水手们夺路奔逃时，把军官们推搡开，抢着放艇下海，纵身跳进大洋，船上的文书全丢了；海图，两本航海日志——凡是能指明出事地点经纬度的东西，一概没了。大副、二副和一名见习生随舷侧艇同遭不测；获救的水手中，当然没有一个人能对出事地点给出半点线索。
 
 从合恩角起算的航时推算说明不了什么，因为计程仪的记录无存。所能说的只有一句：灾难发生在赤道以南的某处。
 

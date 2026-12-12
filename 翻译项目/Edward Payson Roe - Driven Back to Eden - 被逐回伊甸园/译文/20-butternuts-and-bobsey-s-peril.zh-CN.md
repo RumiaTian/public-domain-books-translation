@@ -8,7 +8,7 @@ I restrained the children until after dinner, which my wife hastened. By that ti
 I told her that she was wiser than the queen of Sheba and did not need to go to Solomon.
 
 ===Chinese===
-我按捺住孩子们，一直等到午饭过后——这顿午饭是妻子赶着张罗出来的。到那时，小琼斯（Junior）已经带着满满一小车的桶盆罐锅到了。
+我按捺住孩子们，一直等到午饭过后——这顿午饭是妻子赶着张罗出来的。到那时，小琼斯已经带着满满一小车的桶盆罐锅到了。
 
 “哎呀，我还指望你们下午帮我干活呢，”妻子方才这样说过；可一看见孩子们满脸的沮丧，她又添了一句：“嗯，我想这事也不急。咱们家里过得挺舒坦，往后总会有刮风下雨的日子，那时你们想出门也出不成。”
 
@@ -24,9 +24,9 @@ Away we went, down the lane, Junior and Merton in the shafts, playing horses. I 
 ===Chinese===
 马被牵进了谷仓——那又长又松软塌陷的车道，再加上我们必得穿过的草甸，非把它陷进泥里不可。于是大家决定，把轻便马车用手推下去。
 
-小琼斯带着一把钻子，好往树上钻孔。“去年那些树就是我钻的眼儿，老贾米森先生（Mr. Jamison）懒得费那个事，”这孩子说，“后来我又把一锅树汁搁在林子里熬；不过那活儿又慢又冻人。去年用的小木槽我都留着呢，就搁在其中一个桶里。我还捎来一口大铁锅，是我妈准我拿的。只要咱们把我这口和你们那口一齐烧上，很快就能熬出糖来。”
+小琼斯带着一把钻子，好往树上钻孔。“去年那些树就是我钻的眼儿，老贾米森先生懒得费那个事，”这孩子说，“后来我又把一锅树汁搁在林子里熬；不过那活儿又慢又冻人。去年用的小木槽我都留着呢，就搁在其中一个桶里。我还捎来一口大铁锅，是我妈准我拿的。只要咱们把我这口和你们那口一齐烧上，很快就能熬出糖来。”
 
-我们动身了，顺着车道往下走，小琼斯和默顿（Merton）套在车辕里扮马；有的地方我上前帮着推，有的地方我又拽住车往后带，温妮（Winnie）和鲍勃西（Bobsey）则在泥塘水洼之间挑着道儿走。积雪已经化得差不多了，只有北坡上还剩着一点。整整一上午，我们都听见穆德纳溪（Moodna Creek）深沉的轰鸣，本打算一吃过早饭就去看它；可给鸡张罗个窝这件事，对孩子们吸引力更大，对我也是更划算的时光投资。这会儿，从最后一道山坡顶上，我们望见一股大水奔腾而过，发出嘶哑汹涌的喧声。
+我们动身了，顺着车道往下走，小琼斯和默顿套在车辕里扮马；有的地方我上前帮着推，有的地方我又拽住车往后带，温妮和鲍勃西则在泥塘水洼之间挑着道儿走。积雪已经化得差不多了，只有北坡上还剩着一点。整整一上午，我们都听见穆德纳溪（Moodna Creek）深沉的轰鸣，本打算一吃过早饭就去看它；可给鸡张罗个窝这件事，对孩子们吸引力更大，对我也是更划算的时光投资。这会儿，从最后一道山坡顶上，我们望见一股大水奔腾而过，发出嘶哑汹涌的喧声。
 
 ===Original===
 “Winnie, Bobsey, if you go near the water without me you march straight home,” I cried.
@@ -96,7 +96,7 @@ Mrs. Jones had been over to see my wife, and they promised to become good friend
 
 “今儿夜里要结霜，明儿一早树汁准流得顶欢。”这是他临动身前撂下的鼓劲话。
 
-琼斯太太（Mrs. Jones）过来串过门，见过我妻子，两人许诺要做一对好朋友。我着手把屋里的东西拾掇得更像样，又搬进好大一堆柴火。不多时，默顿提着满满一桶出现了。一口锅挂上了炉边的吊架，可树汁还没架上火，人人就都得先尝一口——尝一尝大自然亲手蒸馏出来的原汁。大家很快都尝过了。连小耗子（Mousie）都说它“太水了”，温妮更是做了个鬼脸，嚷道：“我说默顿，我敢说你这些桶是从小溪里灌来的！”
+琼斯太太（Mrs. Jones）过来串过门，见过我妻子，两人许诺要做一对好朋友。我着手把屋里的东西拾掇得更像样，又搬进好大一堆柴火。不多时，默顿提着满满一桶出现了。一口锅挂上了炉边的吊架，可树汁还没架上火，人人就都得先尝一口——尝一尝大自然亲手蒸馏出来的原汁。大家很快都尝过了。连小耗子都说它“太水了”，温妮更是做了个鬼脸，嚷道：“我说默顿，我敢说你这些桶是从小溪里灌来的！”
 
 ===Original===
 “Patience, youngsters; sap, as well as some other things, is better for boiling down.”
@@ -122,7 +122,7 @@ I laughed, and then stood still in the middle of the floor, lost in thought.
 By the time it was dark, we had both the kettles boiling and bubbling over the fire, and fine music they made. With Junior for guest, we enjoyed our supper, which consisted principally of baked apples and milk.
 
 ===Chinese===
-“又发愣啦！你这回又琢磨出什么理论来了，罗伯特（Robert）？”
+“又发愣啦！你这回又琢磨出什么理论来了，罗伯特？”
 
 “我在琢磨，有些女人怎么凭着嘴尖舌辣，就把自己丈夫的心拴得牢牢的。这法子古怪，可看来挺管用。”
 
@@ -142,7 +142,7 @@ By the time it was dark, we had both the kettles boiling and bubbling over the f
 
 “可‘祸事’还是值得一说的，”妻子说，“不过我想，它迟早要来。”
 
-“我们决不会半路迎上去接它，温妮弗蕾德（Winifred）。”
+“我们决不会半路迎上去接它，温妮弗蕾德。”
 
 ===Original===
 When the meal was over, Junior went out on the porch and returned with a mysterious sack.

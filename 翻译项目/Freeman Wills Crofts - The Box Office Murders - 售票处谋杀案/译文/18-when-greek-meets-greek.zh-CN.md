@@ -1,4 +1,4 @@
-## XVIII When Greek Meets Greek / 十八 棋逢对手
+## XVIII When Greek Meets Greek / XVIII 棋逢对手
 
 ===Original===
 It was shortly after eleven o’clock on that same night that news came to Inspector French. Fed up with the whole business and tired out, he was actually on his way upstairs when his telephone rang.
@@ -100,7 +100,7 @@ A couple of minutes brought them to the place. As they drew up at the entrance t
 “At what hour was that?”
 
 ===Chinese===
-夜里无风，只是黑。本该由半轮月洒下的光，全叫云遮住了。此刻天已放晴，可是先前下过一阵雨，路面湿重难行。驶离苏格兰场 25 分钟后，他们穿过了金斯顿（Kingston），又过 20 分钟，把里普利（Ripley）甩在了身后。从里普利到吉尔福德一路畅通，车跑得嗡嗡直响，快极了；只是穿过城中那一段慢得叫人着急。随后在剩下的 3 英里上，他们又猛加了一脚油门，出发后 1 小时零 3 分钟，抵达了埃尔姆福德警察局。
+夜里无风，只是黑。本该由半轮月洒下的光，全叫云遮住了。此刻天已放晴，可是先前下过一阵雨，路面湿重难行。驶离苏格兰场 25 分钟后，他们穿过了金斯顿（Kingston），又过 20 分钟，把里普利（Ripley）甩在了身后。从里普利到吉尔福德一路畅通，车跑得嗡嗡直响，快极了；只是穿过城中那一段慢得叫人着急。随后在剩下的 3 英里上，他们又猛加了一脚油门，出发后 1 小时零 3 分钟，抵达了埃尔姆福德警察局。一名警员快步迎出来，敬了个礼。
 
 「是弗伦奇探长吧，长官？」他说。「警士上特雷维连先生宅子那边去了。第一个路口向左拐，过去左手第一座房子就是。」他朝街那头指了指。
 
@@ -170,11 +170,11 @@ Style! That made four, including Welland. French would have betted long odds it 
 
 斯泰尔！连韦兰算在内，恰好四个。弗伦奇敢押上很大的赌注：这就是人马的全部。他转向卡特。
 
-「卡特，由你主持，」他吩咐道。「把宅子围起来，进去搜查。他们要是不立刻开门，就破门。弄出响动不必顾忌，只管动作利索。好了，博兰德先生，您说令郎是在 8 点到 9 点之间发现这些纸飞镖的，可您直到 11 点过后才来电话。长官，我不是挑您的错，可这件事您总该能办得更妥帖些吧？」
+「卡特，由你主持，」他吩咐道。「把宅子围起来，进去搜查。他们要是不立刻开门，就破门。弄出响动不必顾忌，只管动作利索。好了，博兰德先生，您说令郎是在 8 点到 9 点之间发现这些纸飞镖的，可您直到 11 点过后才来电话。先生，我不是挑您的错，可这件事您总该能办得更妥帖些吧？」
 
 「实在抱歉，探长，可您明白，我先前根本不知情。我和太太在外面吃饭，佣人又告了假，家里只留着孩子一个人。他才八岁。他不听嘱咐，硬撑着不睡等我回来；我虽然觉得那多半是场恶作剧，还是立刻给您打了电话。」
 
-「我明白，长官。这不怪您，可终究是桩憾事。好了，警士，」他接着对比格尔说，「我要你回到局里去，向四周所有警察局发一个普遍呼叫。把那辆车的样子、这一伙人的模样描述清楚，就我们已知的情形给出他们的去向。穿过法勒姆再往前，会走到什么地方？」
+「我明白，先生。这不怪您，可终究是桩憾事。好了，警士，」他接着对比格尔说，「我要你回到局里去，向四周所有警察局发一个普遍呼叫。把那辆车的样子、这一伙人的模样描述清楚，就我们已知的情形给出他们的去向。穿过法勒姆再往前，会走到什么地方？」
 
 ===Original===
 “Southampton or Salisbury, I should think, sir.”
@@ -272,7 +272,7 @@ Here was another problem for French. The road down which they had come debouched
 “Just to Netley town and the hospital, sir, though you can get on to Hamble. But they wouldn’t have gone that way because there’s a direct road from Winchester to Hamble through Hound.”
 
 ===Chinese===
-「内特利（Netley）！对得严丝合缝！」弗伦奇叫了一声，一转身又钻回了汽车。
+「去内特利！能开多快就开多快！」弗伦奇叫了一声，一转身又钻回了汽车。
 
 幸而他们那位向导从前驻防过南安普敦，熟悉那一带。他们全速赶到博特利，随即掉头折向西，再转向南，穿过海奇恩德。在那里他们离开大路，以不得不放慢的速度驶过老内特利，一直下到内特利小镇尽头、南安普敦湾的岸边。
 

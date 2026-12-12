@@ -166,13 +166,14 @@ The singing ceased gradually, very gradually. It was some time before Mr. Kay c
 “… unendurable noise. What is the meaning of it? I will not have it. Do you hear? It is disgraceful. Every boy in this room will write me two hundred lines by tomorrow evening. It is abominable, Fenn.” He wheeled round towards the head of the house. “Fenn, I am surprised at you standing here and allowing such a disgraceful disturbance to go on. Really, if you cannot keep order better﻿—It is disgraceful, disgraceful.”
 
 ===Chinese===
+
 正当那句大家耳熟能详的歌词——「这——就是咱们公——学——学——校——的老规矩」——在各路人马的调门里回荡之际，一个小巧而精力充沛的身影，从站在门口徒劳地试图制止这场大合唱的芬恩身边一擦而过。
 
 来者正是凯先生。
 
 歌声渐渐停了，停得非常之慢。过了好一阵子，凯先生才让别人听见他说话。不过两三分钟后，屋里总算静了下来，舍监的训话开始清晰可闻。
 
-「……不堪忍受的喧闹。这是什么意思？我绝不允许。听见没有？太不成体统了。这屋里每个学生，明天晚上以前给我抄两百行罚抄行。真是岂有此理，芬恩。」他倏地转向舍长，「芬恩，你就站在这儿，任凭这样丢人的骚乱继续下去，我真对你感到失望。说真的，你要是连秩序都维持得不能更好一点——太不像话了，太不像话了。」
+「……不堪忍受的喧闹。这是什么意思？我绝不允许。听见没有？太不成体统了。这屋里每个学生，明天晚上以前给我罚抄两百行。真是岂有此理，芬恩。」他倏地转向舍长，「芬恩，你就站在这儿，任凭这样丢人的骚乱继续下去，我真对你感到失望。说真的，你要是连秩序都维持得不能更好一点——太不像话了，太不像话了。」
 
 ===Original===
 Mr. Kay shot out of the room. Fenn followed in his wake, and the procession made its way to the housemasters’ study. It had been a near thing, but the last straw had arrived before the holidays.

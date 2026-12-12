@@ -170,13 +170,14 @@ George gazed stonily at this manifestation, responding neither by word nor sign.
 She pressed her bouquet to her face again, and laughed into it, not displeased. She made no other comment, and for another period neither spoke. Meanwhile the music stopped; loud applause insisted upon its renewal; an encore was danced; there was an interlude of voices; and the changing of partners began.
 
 ===Chinese===
+
 “什么放肆？”摩根小姐问。
 
 “那只模样古怪的鸭子，冲我那么扬手。要不是他是莎伦家姐妹的舅舅，我跟他是谁都不认得。”
 
 “那倒不必认得，”她说。“他扬手又不是冲你：他那是跟我打招呼。”
 
-“哦，是跟我打招呼？”这番解释并没有消他的气。“看样子人人都冲着你！你到这儿的一个礼拜，敢情真是忙得不亦乐乎啊！”
+“哦，是冲你打招呼？”这番解释并没有消他的气。“看样子人人都冲着你！你到这儿的一个礼拜，敢情真是忙得不亦乐乎啊！”
 
 她又把花束贴到脸上，对着花束笑，倒不气恼。此外没有一句评语，又一程子两人都没作声。这当口，乐声停了；响亮的掌声非再来一遍不可；于是加跳了一曲；接着是一阵人语的穿插；然后便换起舞伴来。
 

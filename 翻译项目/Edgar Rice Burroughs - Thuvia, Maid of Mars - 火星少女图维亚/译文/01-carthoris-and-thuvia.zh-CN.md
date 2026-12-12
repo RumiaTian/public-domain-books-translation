@@ -154,13 +154,14 @@ That night he took formal leave of Thuvan Dihn, and though no mention was made o
 Carthoris was not present at the leave-taking, nor was Thuvia. The ceremony was as stiff and formal as court etiquette could make it, and when the last of the Dusarians clambered over the rail of the battleship that had brought them upon this fateful visit to the court of Ptarth, and the mighty engine of destruction had risen slowly from the ways of the landing stage, a note of relief was apparent in the voice of Thuvan Dihn as he turned to one of his officers with a word of comment upon a subject foreign to that which had been uppermost in the minds of all for hours.
 
 ===Chinese===
+
 阿斯托克立在皮马利亚旁，压低的眉弓下，一双黑眼睛眯成两道仇恨的细缝，望着那女人和那男人远去的背影——女人激起了他天性中最狂烈的情欲，而那男人，他此刻认定正是横在他爱情与得偿所愿之间的祸根。
 
 两人的身影没入大厦，阿斯托克耸了耸肩，低声咒骂一句，穿过御苑，朝他和随从下榻的宫殿另一翼走去。
 
 当夜，他向图万·丁正式辞行。虽然花园里那桩事无人提起，但透过杰达克礼数那层冷冰冰的面纱，看得出唯有王室待客的规矩，才压住了他对杜萨尔王子满心的轻蔑，没让它脱口而出。
 
-辞行仪式上卡托里斯不在场，图维亚也不在。典礼办得要多拘泥刻板有多拘泥刻板。当最后一个杜萨尔人翻过战舰的栏杆——正是这艘战舰载着他们来普塔斯宫廷作此凶多吉少的一访——那台庞大的毁灭机器也从停机台的滑道上缓缓升起，这时图万·丁转向一名军官，说了句题外话，题外到与几小时来压在所有人心头的事毫不相干，而他话音里那一丝如释重负，谁都听得出来。
+辞行仪式上卡托里斯不在场，图维亚也不在。典礼办得要多拘泥刻板有多拘泥刻板。当最后一个杜萨尔人翻过战舰的栏杆——正是这艘战舰载着他们来普塔斯宫廷作此凶多吉少的一访——那台庞大的毁灭机器也从起降台的滑道上缓缓升起，这时图万·丁转向一名军官，说了句题外话，题外到与几小时来压在所有人心头的事毫不相干，而他话音里那一丝如释重负，谁都听得出来。
 
 ===Original===
 But, after all, was it so foreign?
@@ -296,9 +297,10 @@ Had he returned at once he would have found her prone upon the ersite bench, her
 Carthoris of Helium had come all unannounced to the court of his father’s friend that day. He had come alone in a small flier, sure of the same welcome that always awaited him at Ptarth. As there had been no formality in his coming there was no need of formality in his going.
 
 ===Chinese===
+
 卡托里斯缓缓退开。他一手抚在心口，一手按在长剑的剑柄圆头上。
 
-「这颗心是你的——永远。」他说。片刻之后，他已走进宫殿，从姑娘的视线里消失了。
+「这颗心与这柄剑都是你的——永远。」他说。片刻之后，他已走进宫殿，从姑娘的视线里消失了。
 
 他若是立刻回头，便会看见她伏在厄尔赛特长凳上，脸埋在臂弯里。她在哭吗？无人看见。
 
@@ -312,11 +314,12 @@ Carthoris’ improvement upon this consisted of an auxiliary device which steere
 “You readily discern the advantages of this invention,” he was saying to Thuvan Dihn, who had accompanied him to the landing stage upon the palace roof to inspect the compass and bid his young friend farewell.
 
 ===Chinese===
+
 他向图万·丁解释说，他不过是在试验自己的一项发明——那艘飞船上装着的一件东西：普通火星航空罗盘的一项巧妙改进。这种罗盘一旦对准某个目的地，便会始终锁定不动，只消让船首恒指罗盘针的方向，便能沿最短路线抵达巴苏姆上的任何一点。
 
 卡托里斯的改进在于一套辅助装置，它能使飞船机械地朝罗盘所向行驶；待飞船到达罗盘所设定地点的正上方，装置便让飞船停住，并同样自动地将其降至地面。
 
-「您一眼就能看出这项发明的好处。」他对图万·丁说。杰达克伴他登上宫殿顶上的停机台，来察看这罗盘，也为年轻的朋友送行。
+「您一眼就能看出这项发明的好处。」他对图万·丁说。杰达克伴他登上宫殿顶上的起降台，来察看这罗盘，也为年轻的朋友送行。
 
 ===Original===
 A dozen officers of the court with several body servants were grouped behind the jeddak and his guest, eager listeners to the conversation﻿—so eager on the part of one of the servants that he was twice rebuked by a noble for his forwardness in pushing himself ahead of his betters to view the intricate mechanism of the wonderful “controlling destination compass,” as the thing was called.
@@ -326,9 +329,10 @@ A dozen officers of the court with several body servants were grouped behind the
 “Provided,” suggested Thuvan Dihn, “you do not chance to collide with some other night wanderer in the meanwhile.”
 
 ===Chinese===
+
 十几名宫廷军官带着几名贴身仆从围在杰达克与贵客身后，竖着耳朵听他们交谈——其中一个仆人听得尤其入神，为了抢到贵人前头细看那件奇妙玩意儿——所谓「目的地控制罗盘」——的复杂构造，竟两次挤到主子们前面，挨了贵族的呵斥。
 
-「举个例子，」卡托里斯接着说，「比如今晚，我要作一整夜的飞行。我把指针拨到右手这只刻度盘上——它代表巴苏姆的东半球——让针尖恰好落在赫利乌姆的经纬度上。然后我发动引擎，裹进睡觉用的丝绸与毛皮里，亮着灯，朝赫利乌姆疾飞而去，深信到了预定时刻，无论我还睡着没有，飞船都会缓缓降向我自家宫殿的停机台。」
+「举个例子，」卡托里斯接着说，「比如今晚，我要作一整夜的飞行。我把指针拨到右手这只刻度盘上——它代表巴苏姆的东半球——让针尖恰好落在赫利乌姆的经纬度上。然后我发动引擎，裹进睡觉用的丝绸与毛皮里，亮着灯，朝赫利乌姆疾飞而去，深信到了预定时刻，无论我还睡着没有，飞船都会缓缓降向我自家宫殿的起降台。」
 
 「前提是，」图万·丁提了一句，「你在半道上别撞上别的夜游人。」
 

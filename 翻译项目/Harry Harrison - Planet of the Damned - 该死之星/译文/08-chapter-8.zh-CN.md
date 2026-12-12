@@ -1,4 +1,4 @@
-## VIII
+## VIII / 第八章
 
 ===Original===
 With each second the noise grew louder, coming their way. The tracks squeaked as the car turned around the rock spire, obviously seeking them out. A large carrier, big as a truck, it stopped before them in a cloud of its own dust and the driver kicked the door open.
@@ -8,7 +8,7 @@ With each second the noise grew louder, coming their way. The tracks squeaked as
 Ignoring the driver’s nervous instructions, Brion carefully placed Lea on the rear seat before he pulled the door shut. The car surged forward instantly, a blast of icy air pouring from the air-cooling vents. It wasn’t cold in the vehicle—but the temperature was at least forty degrees lower than the outer air. Brion covered Lea with all their extra clothing to prevent any further shock to her system. The driver, hunched over the wheel and driving with an intense speed, hadn’t said a word to them since they had entered.
 
 ===Chinese===
-噪声一秒比一秒响，径直朝他们而来。车声吱呀作响地绕过岩塔转过弯来，显然是在寻他们。那是一辆大型运载车，有卡车那么大，在一团自己卷起的尘雾里停到他们面前，司机一脚踹开了车门。
+噪声一秒比一秒响，径直朝他们而来。履带吱呀作响地绕过岩塔转过弯来，显然是在寻他们。那是一辆大型运载车，有卡车那么大，在一团自己卷起的尘雾里停到他们面前，司机一脚踹开了车门。
 
 「上车——快点！」那人吼道，「你们把热气全放进来了。」他轰着油门，随时准备挂挡起步，恼火地打量着他们。
 

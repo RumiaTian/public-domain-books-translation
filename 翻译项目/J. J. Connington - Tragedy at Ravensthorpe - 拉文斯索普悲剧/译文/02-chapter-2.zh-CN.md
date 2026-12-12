@@ -1,4 +1,4 @@
-## II. Mr. Polegate's Sense of Humour / 二、波尔盖特先生的幽默感
+## II. Mr. Polegate's Sense of Humour / 第二章 波尔盖特先生的幽默感
 
 ===Original===
 “How time flies!” said Joan Chacewater, in mock despondency. “Tonight I’m in my prime. Tomorrow I shall be twenty-one, with all my bright youth behind me. Five years after that, I shall quite possibly be married to Michael here, if I’m still alive and he hasn’t died in the meantime. Then I shall sit o’ nights darning his socks in horn-rimmed spectacles, and sadly recalling those glad days when I was young and still happy. It’s dreadful! I feel I want to cry over it. Give me something to cry into, Michael; I seem to have mislaid my bag.”
@@ -210,7 +210,7 @@ His face lighted up.
 ===Chinese===
 他的脸一下子亮了。
 
-“我刚想出一个点子。多妙的一场玩笑！咱们要是照着郡警察总长（Chief Constable）的提示，明晚安排一场假抢劫，怎么样？绝了吧？办得有板有眼、漂漂亮亮。让莫里斯坐卧不安个一两天，嗯？他要真有件事操操心，对他那肝脏反倒有好处。”
+“我刚想出一个点子。多妙的一场玩笑！咱们要是照着郡警察局长（Chief Constable）的提示，明晚安排一场假抢劫，怎么样？绝了吧？办得有板有眼、漂漂亮亮。让莫里斯坐卧不安个一两天，嗯？他要真有件事操操心，对他那肝脏反倒有好处。”
 
 ===Original===
 Cecil’s face showed indecision.
@@ -446,7 +446,7 @@ Foxy made a note of this and then went on:
 ===Chinese===
 对完表，他接着说：
 
-“ 11:40，尤娜去总闸那儿。塞西尔，你得过给她指明地方，今晚或明早都行。同样在 11:40，塞西尔和我各自溜达着进博物馆。徽章放在哪儿，我记得清清楚楚。”
+“11:40，尤娜去总闸那儿。塞西尔，你得给她指明地方，今晚或明早都行。同样在 11:40，塞西尔和我各自溜达着进博物馆。徽章放在哪儿，我记得清清楚楚。”
 
 “等一下。”塞西尔打断道。“千万记住，三枚真徽章和你的三枚电铸复制品并排放在玻璃柜里。真徽章在上一排；你的电铸复制品在下一排。”
 

@@ -301,7 +301,7 @@ Stretch their new standards and oppose the war,
 
 游民众生如暮色暗影般俯冲而下，
 
-恶狼与猛虎随其足迹尾随四散。
+恶狼与兀鹰随其足迹尾随四散。
 
 宛如东方羽翼驱策的风暴，
 
@@ -1343,9 +1343,9 @@ And Penn’s throng’d city cast a cheerful gleam;
 
 难道我们英勇的子嗣如此迅疾便走向终结？
 
-应许的恩典究竟何在？“你不久便将得见
+应许的恩典究竟何在？「你不久便将得见
 
-半个人类都将归功于你给予的家园。”
+半个人类都将归功于你给予的家园。」
 
 圣者答道：不消多时，在你眼前
 
@@ -1377,7 +1377,7 @@ And Penn’s throng’d city cast a cheerful gleam;
 
 特拉华繁忙通商的明澈河流
 
-与佩恩喧闹的城池再度闪烁欢欣的光彩；
+与宾恩喧闹的城池再度闪烁欢欣的光彩；
 
 ===Original===
 
@@ -1497,7 +1497,7 @@ Rome’s hoary Genius rose and mournful stood
 
 凡广袤哥伦比亚冠以不列颠之名处，
 
-凡自由之子追溯其高贵血统（lineage34）之处，
+凡自由之子追溯其高贵血统34之处，
 
 本土孕育的英勇气概依然使该族类崇高：
 
@@ -3163,7 +3163,7 @@ Till back recoiling from the ranks of slain,
 
 少数英勇的爱国志士已屹立于彼处，
 
-因劳顿而疲惫，因饥谨而半数屈服；
+因劳顿而疲惫，因饥馑而半数屈服；
 
 虽未在城前修筑壕沟，却敢以
 
@@ -3183,7 +3183,7 @@ Till back recoiling from the ranks of slain,
 
 否则，何等高亢狂喜的音调本该唱响
 
-如此骁勇统帅的首场伟大功勋（action37）！
+如此骁勇统帅的首场伟大功勋37！
 
 正是他与你们，敢于抗击罕见的暴风，
 
@@ -3401,7 +3401,7 @@ Each day the decimated ranks forgo
 
 兵力三倍于稚嫩的殖民地民兵；
 
-平原与哈莱姆在炮火下沦陷，
+弗拉特布什与哈莱姆在炮火下沦陷，
 
 英勇的斯特林屈服，沙利文退守。
 

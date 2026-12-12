@@ -89,7 +89,7 @@ Froggatt was surprised to see the party.
 ===Chinese===
 弗罗加特见了这一行人，好生诧异。
 
-“听着，弗罗加特，”郡警察局长吩咐道。“你这就跟蔡斯沃特（Chacewater）先生走。他会指给你该站的位子。你只须钉在那个岗位上，直到有人来换班。前后不过十来分钟的事。不出岔子，就别弄出半点声响。你的职责，是不放任何人下那道楼梯。不会有什么乱子。要是瞧见有人，只管喊一声：『什么人？』这就尽够了。”
+“听着，弗罗加特，”郡警察局长吩咐道。“你这就跟蔡斯沃特（Chacewater）先生走。他会指给你该站的位子。你只须钉在那个岗位上，直到有人来换班。前后不过十来分钟的事。不出岔子，就别弄出半点声响。你的职责，是不放任何人下那道楼梯。不会有什么乱子。要是瞧见有人，只管喊一声：‘什么人？’这就尽够了。”
 
 ===Original===
 The Inspector and Sir Clinton waited on the threshold of the museum until Cecil came back.

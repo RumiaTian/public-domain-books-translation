@@ -60,8 +60,6 @@ He wanted Pursuivant to stay. The judge gazed at him with big blue eyes, decepti
 
 他是想留普瑟文特住下。法官用那双蓝汪汪的大眼睛打量他，眼神天真得骗人。随后他点头道：“多谢。我很乐意住下。”
 
----
-
 ===Original===
 After stowing the car, he returned through the snow. The little man still waited at the door to usher him in. “What did you say your name was?”
 
@@ -116,8 +114,6 @@ Another dab at the forelock. “To tell the truth, I don’t know either.” He,
 
 “呃，后来打起仗来了。磨坊主带着儿子投了华盛顿的军队。英国人占了纽约，接着是一场漫长艰苦的恶斗，要看他们是就在那儿收手，还是索性把全国其余的地方也一并吞掉。”
 
----
-
 ===Original===
 Pursuivant nodded. He knew that dark, desperate phase of his nation’s history. After the first disaster to American arms, the fighting had taken on the somber complexion of raids, ambuscades, betrayals. Considerable savagery on both sides. Nathan Hale and John Andre﻿—two fine gentlemen﻿—hanged like felons. Thousands of other tragedies. All the New York area﻿—including this part of New Jersey﻿—stock full of grim deeds, giving rise to creepy tales.
 
@@ -150,7 +146,7 @@ Scribbling in his book, the judge could see in his mind one of those fancy-portr
 
 “这可难叫人相信，”普瑟文特应道。“华盛顿麾下有些人是跟印第安人摸爬滚打出来的老硬汉。”
 
-“这个黑森兵比印第安人还厉害。他能剥个精光——大冬天也照剥不误——浑身涂上莫霍克人（Mohawk）的花纹出外杀人。他是百步穿杨的神枪手，使起刀剑、战斧、匕首来更是个煞星。”斯克罗普停下来，咬掉雪茄的烟头。“论追踪潜伏，什么猎物也逃不过他，他一个人能同时对付两个兵，有时候更多。他袭掠农场，屠戮平民，连女人孩子也不放过。他手上血债累累。
+“这个黑森兵比印第安人还厉害。他能剥个精光——大冬天也照剥不误——浑身涂上莫霍克人（Mohawk）的花纹出外杀人。他是百步穿杨的神枪手，使起刀剑、战斧、匕首来更是个煞星。”斯克罗普停下来，咬掉雪茄的烟头。“论追踪潜伏，什么猎物也逃不过他，他一个人能同时对付两个兵，有时候更多。他袭掠农场，屠戮平民，连女人孩子也不放过。他手上血债累累。”
 
 法官一面在本子上刷刷地记，脑海里已浮出那类往往鲜活如真的想象画像——一个赤裸的巨汉，涂着红黑相间的条纹，颧骨粗重的一张脸，浓白的眉毛压着眯缝的眼。腰带上插满兵器。那黑森兵就是这副模样吗？普瑟文特装上烟斗，把烟嘴送到胡子底下。“讲下去。”他催道。
 
@@ -170,7 +166,7 @@ Strange that Hessian butcher would look in full dress﻿—white small-clothes a
 
 “她们请他吃饭，”斯克罗普继续道。“他穿上了最好的军礼服——”
 
-那黑森屠夫盛装起来该是什么光景——白色的紧身裤袜和绑腿箍着两条粗壮的腿，红呢军装配白领亮扣，紧箍着桶一样的胸膛。扑了粉的头发，掷弹兵的高帽，多么不伦不类！
+那黑森屠夫盛装起来该是什么光景——白色的紧身裤袜和绑腿箍着两条粗壮的腿，红呢军装配白领亮扣，紧箍着桶一样的胸膛。扑了粉的头发，掷弹兵的高帽，多么不伦不类！不过斯克罗普已经讲到了紧要关头：
 
 ===Original===
 “When he sat down at the table, one of the women﻿—mother or daughter, the stories disagree﻿—stuck a serving knife into his back. They got rid of the body somehow﻿—walled it up or buried it in the cellar. But the spirit returned.”
@@ -244,8 +240,6 @@ He finished, and Scrope’s face showed a sudden thankful relief﻿—which went
 
 “放开我！放开我！”
 
----
-
 ===Original===
 He staggered backward to the door, turned halfway and braced himself against the jamb. He seemed to struggle with something beyond. Pursuivant sprang toward him, and at that instant Scrope was walking shakily back toward the center of the room. His eyes were glassy, his lips slack, his face pale.
 
@@ -280,7 +274,7 @@ Pursuivant filled Scrope’s glass again. Plainly Scrope was trying to save his 
 Scrope looked blank, and Pursuivant continued, “I take nothing for granted. This looks like the beginning of one of my adventures.”
 
 ===Chinese===
-斯克罗普顺从地喝了。脸色稍稍回暖。他急急地说，像一个人硬要说自己信下一件有望的好事：“是我自己的想象脱了缰，对不对？”
+斯克罗普顺从地喝了。脸色稍稍回暖。他急急地说，像一个人硬要说服自己相信一件有望的好事：“是我自己的想象脱了缰，对不对？”
 
 “是吗？”
 
@@ -311,8 +305,6 @@ He went to the inner door and peered. There was a dim hallway to a kitchen, an o
 “卧室，”斯克罗普答道，勉强稳住嗓音。“要开个灯吗？”
 
 “不必了，谢谢。”普瑟文特走进过道。
-
----
 
 ===Original===
 It was like stepping into a fog﻿—into the vapor, for instance, of many damp, filthy coats in a sealed closet. Pursuivant snorted, and walked quickly through to the kitchen, turning on a light. Breathing was comfortable there. The sweat dried on his brow and his tawny mustache.
@@ -652,8 +644,6 @@ Scrope looked wide-eyed, scared. Pursuivant elaborated:
 
 “咒语的最后一遍，就到那东西的巢穴里去念——可以说是念到它自家的粪堆上去。咱们要把它就地永远除掉，叫它没法从咱们手底下躲出去。”
 
----
-
 ===Original===
 Again an hour was passed. The two rose from their chairs in the kitchen.
 
@@ -738,8 +728,6 @@ Strong hands seized him, hands as cold as marsh ice. He had a sense of filth and
 
 一双强有力的大手扼住了他，冷得像沼泽里的冰。他觉出一股污秽和凶暴劈头砸来。他回手还击。
 
----
-
 ===Original===
 Judge Keith Pursuivant was big, strong and cunning, but here was his match. It worked those cold hands to his throat, striving to shut off his breath and the words he spoke. He heard it panting and snarling, like the unknown animals of which one dreams. His own fists struck for that featureless face, battering it backward upon its cloudy shoulders, but the thing wrestled closer and closer, trying to throttle him.
 
@@ -771,8 +759,6 @@ Scrope, set on his feet again, seemed ready to faint. Pursuivant shook sense and
 斯克罗普重新落了地，眼看就要晕过去。普瑟文特连摇带撼，把理智和镇定摇回他身上。
 
 “走，”他下令。“别停下。到外头去。这地方烧得像只柳条筐。”
-
----
 
 ===Original===
 They reached the outside, and Pursuivant let Alvin Scrope lean against a tree for support. He himself hurried to the double garage. He started and brought out first one, then the other of the cars, parking them at a point safe from any flying sparks or embers.

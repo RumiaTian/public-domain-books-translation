@@ -4,14 +4,7 @@
 
 
 ===Chinese===
-
-不信神的半个世纪
-
 ### The Dawn of Darwinism / 达尔文主义的黎明
-
-### The Dawn of Darwinism /
-
-### The Dawn of Darwinism / 
 ===Original===
 
 One day early in the eighteen hundred and sixties, I, being then a small boy, was with my nurse, buying something in the shop of a petty newsagent, bookseller, and stationer in Camden Street, Dublin, when there entered an elderly man, weighty and solemn, who advanced to the counter, and said pompously, “Have you the works of the celebrated Buffoon?”
@@ -22,9 +15,9 @@ Ten years elapsed. The celebrated Buffoon was forgotten; I had doubled my years 
 
 ===Chinese===
 
-十九世纪六十年代初的一天，我还是个小男孩，跟着保姆在都柏林卡姆登街一家小书报文具店里买东西，进来一位上了年纪的先生，气度沉沉，一板一眼，踱到柜台前，拿腔拿调地问：“有那位鼎鼎大名的布丰（Buffoon）的全集吗？”
+十九世纪六十年代初的一天，我还是个小男孩，跟着保姆在都柏林卡姆登街一家小书报文具店里买东西，进来一位上了年纪的先生，气度沉沉，一板一眼，踱到柜台前，拿腔拿调地问：「有那位鼎鼎大名的布丰（Buffoon）的全集吗？」
 那时我自己的著作还没有写出来；不然的话，那位店员小姐说不定会把我的意思误会到拿出一册《人与超人》来的地步。事实上，她完全清楚他要的是什么；因为这是1870年教育法案制造出那种识字而别无所知的店员之前的事。鼎鼎大名的布丰不是什么滑稽家，而是那位著名的博物学家布丰。当时凡识字的孩子都同熟悉《伊索寓言》一样熟悉布丰的《博物学》。而没有一个活着的孩子听见过那个日后在大众意识里把布丰的名字抹掉的名字：达尔文。
-十年过去了。鼎鼎大名的布丰被忘掉了；我的年纪翻了一倍，个头也翻了一倍；我把祖宗的宗教也丢掉了。有一天，我那几位叔叔里最有钱、因而也最武断的那位，走进一家我正在吃饭的餐馆，很不情愿地发现自己在同他最不成器的侄子说话。为了讨他喜欢，我谈起现代思想和达尔文。他说：“哦，就是那个家伙，想说我们都长着猴子似的尾巴。”我竭力解释，达尔文在这个问题上坚持的其实是：有些猴子没有尾巴。可我这位叔叔对达尔文真正说了什么，同今天任何一位新达尔文主义者一样充耳不闻。他至死不悟，遗嘱里也没提到我。
+十年过去了。鼎鼎大名的布丰被忘掉了；我的年纪翻了一倍，个头也翻了一倍；我把祖宗的宗教也丢掉了。有一天，我那几位叔叔里最有钱、因而也最武断的那位，走进一家我正在吃饭的餐馆，很不情愿地发现自己在同他最不成器的侄子说话。为了讨他喜欢，我谈起现代思想和达尔文。他说：「哦，就是那个家伙，想说我们都长着猴子似的尾巴。」我竭力解释，达尔文在这个问题上坚持的其实是：有些猴子没有尾巴。可我这位叔叔对达尔文真正说了什么，同今天任何一位新达尔文主义者一样充耳不闻。他至死不悟，遗嘱里也没提到我。
 
 ===Original===
 
@@ -32,13 +25,9 @@ Twenty years elapsed. If my uncle had been alive, he would have known all about 
 
 ===Chinese===
 
-又过了二十年。倘若我那位叔叔还活着，他会把达尔文知道个底朝天，而且知道得全不对。尽管有格兰特·艾伦的努力想纠正他，他仍旧会把达尔文当作进化、遗传和物种经由选择而变异这三大发现的发现者。因为达尔文之前的时代，已经被当作一个黑暗时代：人们那时还相信《创世记》是一部标准的科学论著，此后仅有的增补，不过是伽利略对列奥纳多·达·芬奇一句简单话——地球是太阳的一颗月亮——的证明、牛顿的万有引力学说、汉弗莱·戴维爵士发明安全灯、电的发现、蒸汽之应用于工业，还有便士邮政。别的科目也一样。譬如尼采，在那两三个碰巧读过他著作的人看来，竟被当成头一个想到“单靠道德、合法和客气走不到哪儿去”的人，仿佛班扬从来没写过《坏人》似的。叔本华被记在名下发明了恩典之约与行为之约的区分——那可是让克伦威尔临终不得安生的难题。人们谈起来，好像瓦格纳之前没有戏剧性和描绘性的音乐，惠斯勒之前没有印象派绘画；至于我自己，我则发现，要制造大胆创新、独出心裁的效果，最稳当的法子，莫过于复兴冗长的雄辩演说的古老魅力；紧紧遵循莫里哀的手法；再把人物整个儿从查尔斯·狄更斯的书页里搬出来。
+又过了二十年。倘若我那位叔叔还活着，他会把达尔文知道个底朝天，而且知道得全不对。尽管有格兰特·艾伦的努力想纠正他，他仍旧会把达尔文当作进化、遗传和物种经由选择而变异这三大发现的发现者。因为达尔文之前的时代，已经被当作一个黑暗时代：人们那时还相信《创世记》是一部标准的科学论著，此后仅有的增补，不过是伽利略对列奥纳多·达·芬奇一句简单话——地球是太阳的一颗月亮——的证明、牛顿的万有引力学说、汉弗莱·戴维爵士发明安全灯、电的发现、蒸汽之应用于工业，还有便士邮政。别的科目也一样。譬如尼采，在那两三个碰巧读过他著作的人看来，竟被当成头一个想到「单靠道德、合法和客气走不到哪儿去」的人，仿佛班扬从来没写过《坏人》似的。叔本华被记在名下发明了恩典之约与行为之约的区分——那可是让克伦威尔临终不得安生的难题。人们谈起来，好像瓦格纳之前没有戏剧性和描绘性的音乐，惠斯勒之前没有印象派绘画；至于我自己，我则发现，要制造大胆创新、独出心裁的效果，最稳当的法子，莫过于复兴冗长的雄辩演说的古老魅力；紧紧遵循莫里哀的手法；再把人物整个儿从查尔斯·狄更斯的书页里搬出来。
 
 ### The Advent of the Neo-Darwinians / 新达尔文主义者的登场
-
-### The Advent of the Neo-Darwinians /
-
-### The Advent of the Neo-Darwinians / 
 ===Original===
 
 This particular sort of ignorance does not always or often matter. But in Darwin’s case it did matter. If Darwin had really led the world at one bound from the book of Genesis to Heredity, to Modification of Species by Selection, and to Evolution, he would have been a philosopher and a prophet as well as an eminent professional naturalist, with geology as a hobby. The delusion that he had actually achieved this feat did no harm at first, because if people’s views are sound, about evolution or anything else, it does not make two straws difference whether they call the revealer of their views Tom or Dick. But later on such apparently negligible errors have awkward consequences. Darwin was given an imposing reputation as not only an Evolutionist, but as *the* Evolutionist, with the immense majority who never read his books. The few who never read any others were led by them to concentrate exclusively on Circumstantial Selection as the explanation of all the transformations and adaptations which were the evidence for Evolution. And they presently found themselves so cut off by this specialization from the majority who knew Darwin only by his spurious reputation, that they were obliged to distinguish themselves, not as Darwinians, but as Neo-Darwinians.
@@ -47,14 +36,10 @@ Before ten more years had elapsed, the Neo-Darwinians were practically running c
 
 ===Chinese===
 
-这一路的无知并不总有关系，也不常有关系。可在达尔文这件事上，它有关系。倘若达尔文当真一跃而把世界从《创世记》带到遗传、带到物种经由选择而变异、带到进化，那他就不仅是位杰出的职业博物学家、业余玩玩地质学，还是一位哲人兼先知。说他当真成就了这桩伟业的错觉，起初并无害处；因为人们的见解只要站得住，不管是进化还是别的，管这见解的揭示者叫汤姆还是迪克，不差两根稻草的轻重。可后来，这类看似无足轻重的错误就出了别扭的后果。在从来不读他书的广大人群里，达尔文得了一个了不得的名声：不仅是一位进化论者，而且是*那位*进化论者。那几个除了他的书什么也不读的人，则被这些书引得把“环境选择”当作一切变化与适应——也就是进化的全部证据——的唯一解释，一门心思钻了进去。他们不久便发现，这样的专门化把他们同那大多数只知道达尔文的虚假名声的人隔断了，只好自称不是达尔文主义者，而是新达尔文主义者。
-不出十年，新达尔文主义者实际上主持了时下的科学。那是1906年；我五十岁；我在一出名叫《人与超人》的戏里发表了我自己对进化的看法；我发现大多数人不明白：我怎么既是进化论者、又不是新达尔文主义者；不明白我为什么惯于讥诮新达尔文主义是一场可怕的愚蠢，在公开讨论中动辄对它的教授们大开杀戒。费边社当时正组织一个“十九世纪的先知们”系列讲座，大约就是想叫我把这件事讲讲清楚，请我主讲先知达尔文。我讲了；那次从未刊行的讲演的零章断句，点缀在这几页文字里。
+这一路的无知并不总有关系，也不常有关系。可在达尔文这件事上，它有关系。倘若达尔文当真一跃而把世界从《创世记》带到遗传、带到物种经由选择而变异、带到进化，那他就不仅是位杰出的职业博物学家、业余玩玩地质学，还是一位哲人兼先知。说他当真成就了这桩伟业的错觉，起初并无害处；因为人们的见解只要站得住，不管是进化还是别的，管这见解的揭示者叫汤姆还是迪克，不差两根稻草的轻重。可后来，这类看似无足轻重的错误就出了别扭的后果。在从来不读他书的广大人群里，达尔文得了一个了不得的名声：不仅是一位进化论者，而且是*那位*进化论者。那几个除了他的书什么也不读的人，则被这些书引得把「环境选择」当作一切变化与适应——也就是进化的全部证据——的唯一解释，一门心思钻了进去。他们不久便发现，这样的专门化把他们同那大多数只知道达尔文的虚假名声的人隔断了，只好自称不是达尔文主义者，而是新达尔文主义者。
+不出十年，新达尔文主义者实际上主持了时下的科学。那是1906年；我五十岁；我在一出名叫《人与超人》的戏里发表了我自己对进化的看法；我发现大多数人不明白：我怎么既是进化论者、又不是新达尔文主义者；不明白我为什么惯于讥诮新达尔文主义是一场可怕的愚蠢，在公开讨论中动辄对它的教授们大开杀戒。费边社当时正组织一个「十九世纪的先知们」系列讲座，大约就是想叫我把这件事讲讲清楚，请我主讲先知达尔文。我讲了；那次从未刊行的讲演的零章断句，点缀在这几页文字里。
 
 ### Political Inadequacy of the Human Animal / 人类这种动物在政治上的不称职
-
-### Political Inadequacy of the Human Animal /
-
-### Political Inadequacy of the Human Animal / 
 ===Original===
 
 Ten more years elapsed. Neo-Darwinism in politics had produced a European catastrophe of a magnitude so appalling, and a scope so unpredictable, that as I write these lines in 1920, it is still far from certain whether our civilization will survive it. The circumstances of this catastrophe, the boyish cinema-fed romanticism which made it possible to impose it on the people as a crusade, and especially the ignorance and errors of the victors of Western Europe when its violent phase had passed and the time for reconstruction arrived, confirmed a doubt which had grown steadily in my mind during my forty years public work as a Socialist: namely, whether the human animal, as he exists at present, is capable of solving the social problems raised by his own aggregation, or, as he calls it, his civilization.
@@ -64,17 +49,13 @@ Ten more years elapsed. Neo-Darwinism in politics had produced a European catast
 又是十年。新达尔文主义在政治上结出的，是一场规模骇人、范围莫测的欧洲大灾难；直到1920年我写下这几行字的时候，我们的文明能否熬过它，仍远无定论。这场灾难的种种情状——那种使它得以作为一场圣战强加给人民的、喂电影长大、孩子气的浪漫主义，尤其是暴力阶段过去、重建的时辰到来之后西欧胜利者的无知与过失——坐实了一个疑心；这疑心在我作为社会主义者从事公众工作的四十年里不断增长着：人类这种动物，照他现在的样子，究竟有没有能力解决他自己的聚集——他所谓的文明——所提出的社会问题。
 
 ### Cowardice of the Irreligious / 无信仰者的怯懦
-
-### Cowardice of the Irreligious /
-
-### Cowardice of the Irreligious / 
 ===Original===
 
 Another observation I had made was that goodnatured unambitious men are cowards when they have no religion. They are dominated and exploited not only by greedy and often half-witted and half-alive weaklings who will do anything for cigars, champagne, motor cars, and the more childish and selfish uses of money, but by able and sound administrators who can do nothing else with them than dominate and exploit them. Government and exploitation become synonymous under such circumstances; and the world is finally ruled by the childish, the brigands, and the blackguards. Those who refuse to stand in with them are persecuted and occasionally executed when they give any trouble to the exploiters. They fall into poverty when they lack lucrative specific talents. At the present moment one half of Europe, having knocked the other half down, is trying to kick it to death, and may succeed: a procedure which is, logically, sound Neo-Darwinism. And the goodnatured majority are looking on in helpless horror, or allowing themselves to be persuaded by the newspapers of their exploiters that the kicking is not only a sound commercial investment, but an act of divine justice of which they are the ardent instruments.
 
 ===Chinese===
 
-我还有一条观察：性情和善、没有野心的人，一旦没了宗教，便成了懦夫。他们不但被那些贪得无厌、往往半呆半死的软骨头支配和盘剥——这班人为了雪茄、香槟、汽车和金钱更孩子气、更自私的用途什么都肯干——而且也被那些干练正当的管理者支配和盘剥，因为除了支配和盘削，后者拿他们也没有别的办法。在这种情势下，政府和剥削成了同义语；世界终于由孩童、土匪和恶棍统治。不肯同他们同流的人，一旦给剥削者添了麻烦，便遭迫害，偶尔还被处决。他们缺少挣钱的专门本事，便陷于贫穷。眼下，半个欧洲把另外半个打翻在地，正要把它踢死，而且可能得手：这套程序，逻辑上，是地道的新达尔文主义。而和善的大多数在一旁束手地看着，满脸恐怖，或者听凭剥削者的报纸说服，相信这番踢打不但是一桩稳妥的商业投资，而且是一桩神圣的正义之举，而自己正是那踊跃的工具。
+我还有一条观察：性情和善、没有野心的人，一旦没了宗教，便成了懦夫。他们不但被那些贪得无厌、往往半呆半死的软骨头支配和盘剥——这班人为了雪茄、香槟、汽车和金钱更孩子气、更自私的用途什么都肯干——而且也被那些干练正当的管理者支配和盘剥，因为除了支配和盘剥，后者拿他们也没有别的办法。在这种情势下，政府和剥削成了同义语；世界终于由孩童、土匪和恶棍统治。不肯同他们同流的人，一旦给剥削者添了麻烦，便遭迫害，偶尔还被处决。他们缺少挣钱的专门本事，便陷于贫穷。眼下，半个欧洲把另外半个打翻在地，正要把它踢死，而且可能得手：这套程序，逻辑上，是地道的新达尔文主义。而和善的大多数在一旁束手地看着，满脸恐怖，或者听凭剥削者的报纸说服，相信这番踢打不但是一桩稳妥的商业投资，而且是一桩神圣的正义之举，而自己正是那踊跃的工具。
 
 ===Original===
 
@@ -82,26 +63,18 @@ But if Man is really incapable of organizing a big civilization, and cannot orga
 
 ===Chinese===
 
-可是，倘若人当真组织不起一个大文明，连一个村子一个部落也组织不好，给他宗教又有什么用？宗教可以使他饥渴慕义；可它能赋予他满足这胃口实际的本领吗？好意里不含一粒政治学——那是一门顶复杂的学问。据我所知，在英国，这门科学最献身最不知疲倦、最能干最无私的学生，就是我的朋友西德尼·韦伯和比阿特丽斯·韦伯。他们做了四十年的准备工作，其间出版了几部堪与亚当·斯密的《国富论》相比的论著，才拟出一份适合当前需要的政治宪章。倘若这就是非凡的才具、天生的敏锐、特殊的机会、外加不必为糊口操劳，在一个人一生里所能办到的极限，那么我们又能指望那班议员什么呢——政治学之于他们，同微积分一样遥远而倒胃口，像经济地租定律这样一个初等却性命攸关的要点，对他们是一座永远不会走近、更不用说跨过去的“愚人桥”？又能指望那普通选民什么呢——他们大多成天为生计苦干，捧起书来五分钟都熬不住？
+可是，倘若人当真组织不起一个大文明，连一个村子一个部落也组织不好，给他宗教又有什么用？宗教可以使他饥渴慕义；可它能赋予他满足这胃口实际的本领吗？好意里不含一粒政治学——那是一门顶复杂的学问。据我所知，在英国，这门科学最献身最不知疲倦、最能干最无私的学生，就是我的朋友西德尼·韦伯和比阿特丽斯·韦伯。他们做了四十年的准备工作，其间出版了几部堪与亚当·斯密的《国富论》相比的论著，才拟出一份适合当前需要的政治宪章。倘若这就是非凡的才具、天生的敏锐、特殊的机会、外加不必为糊口操劳，在一个人一生里所能办到的极限，那么我们又能指望那班议员什么呢——政治学之于他们，同微积分一样遥远而倒胃口，像经济地租定律这样一个初等却性命攸关的要点，对他们是一座永远不会走近、更不用说跨过去的「愚人桥」？又能指望那普通选民什么呢——他们大多成天为生计苦干，捧起书来五分钟都熬不住？
 
 ### Is There Any Hope in Education / 教育可有希望
-
-### Is There Any Hope in Education /
-
-### Is There Any Hope in Education / 
 ===Original===
 
 The usual answer is that we must educate our masters: that is, ourselves. We must teach citizenship and political science at school. But must we? There is no must about it, the hard fact being that we must *not* teach political science or citizenship at school. The schoolmaster who attempted it would soon find himself penniless in the streets without pupils, if not in the dock pleading to a pompously worded indictment for sedition against the exploiters. Our schools teach the morality of feudalism corrupted by commercialism, and hold up the military conqueror, the robber baron, and the profiteer, as models of the illustrious and the successful. In vain do the prophets who see through this imposture preach and teach a better gospel: the individuals whom they convert are doomed to pass away in a few years; and the new generations are dragged back in the schools to the morality of the fifteenth century, and think themselves Liberal when they are defending the ideas of Henry VII, and gentlemanly when they are opposing to them the ideas of Richard III. Thus the educated man is a greater nuisance than the uneducated one: indeed it is the inefficiency and sham of the educational side of our schools (to which, except under compulsion, children would not be sent by their parents at all if they did not act as prisons in which the immature are kept from worrying the mature) that save us from being dashed on the rocks of false doctrine instead of drifting down the midstream of mere ignorance. There is no way out through the schoolmaster.
 
 ===Chinese===
 
-惯常的回答是：我们必须教育我们的主人，也就是教育我们自己。必须在学校里教公民课和政治学。可是非教不可吗？没有这个“必须”；硬邦邦的事实是，我们*切不可*在学校里教政治学和公民课。谁敢这么教，那位教师很快就会落到分文不名、流落街头、没了学生的地步——弄不好还要站上被告席，听人拿一份措辞冠冕堂皇的起诉书，控他煽动叛乱、开罪剥削者。我们的学校教的是被商业主义腐蚀了的封建主义道德，把军事征服者、强盗男爵和发战争财的人捧为显赫与成功的楷模。看穿这套把戏的先知们宣讲更好的福音，也是枉然：他们感化的个人，命里注定不出几年便凋零了；新的一代在学校里被拖回十五世纪的道德，自己捍卫着亨利七世的观念，还自以为是自由派；拿理查三世的观念去对抗那些观念，还自以为绅士。这样，受过教育的人反倒比没受过教育的更是个祸害：说实在的，幸亏我们学校教育的一面那样无效、那样虚假（若不是它们兼作监狱、把未成年者关起来免得搅扰成年者，家长要不是被迫，根本不会把孩子送去），我们才免于撞上邪说的礁石，只在单纯无知的中流漂着。学校教师这条路走不通。
+惯常的回答是：我们必须教育我们的主人，也就是教育我们自己。必须在学校里教公民课和政治学。可是非教不可吗？没有这个「必须」；硬邦邦的事实是，我们*切不可*在学校里教政治学和公民课。谁敢这么教，那位教师很快就会落到分文不名、流落街头、没了学生的地步——弄不好还要站上被告席，听人拿一份措辞冠冕堂皇的起诉书，控他煽动叛乱、开罪剥削者。我们的学校教的是被商业主义腐蚀了的封建主义道德，把军事征服者、强盗男爵和发战争财的人捧为显赫与成功的楷模。看穿这套把戏的先知们宣讲更好的福音，也是枉然：他们感化的个人，命里注定不出几年便凋零了；新的一代在学校里被拖回十五世纪的道德，自己捍卫着亨利七世的观念，还自以为是自由派；拿理查三世的观念去对抗那些观念，还自以为绅士。这样，受过教育的人反倒比没受过教育的更是个祸害：说实在的，幸亏我们学校教育的一面那样无效、那样虚假（若不是它们兼作监狱、把未成年者关起来免得搅扰成年者，家长要不是被迫，根本不会把孩子送去），我们才免于撞上邪说的礁石，只在单纯无知的中流漂着。学校教师这条路走不通。
 
 ### Homeopathic Education / 顺势疗法式的教育
-
-### Homeopathic Education /
-
-### Homeopathic Education / 
 ===Original===
 
 In truth, mankind cannot be saved from without, by schoolmasters or any other sort of masters: it can only be lamed and enslaved by them. It is said that if you wash a cat it will never again wash itself. This may or may not be true: what is certain is that if you teach a man anything he will never learn it; and if you cure him of a disease he will be unable to cure himself the next time it attacks him. Therefore, if you want to see a cat clean, you throw a bucket of mud over it, when it will immediately take extraordinary pains to lick the mud off, and finally be cleaner than it was before. In the same way doctors who are up-to-date (say .00005 percent of all the registered practitioners, and 20 percent of the unregistered ones), when they want to rid you of a disease or a symptom, inoculate you with that disease or give you a drug that produces that symptom, in order to provoke you to resist it as the mud provokes the cat to wash itself.
@@ -116,7 +89,7 @@ Now an acute person will ask me why, if this be so, our false education does not
 
 ===Chinese===
 
-于是机灵人要问我：倘若如此，我们的虚假教育怎么没有激起学子们去找出真理？我的回答是：有时候激起了。伏尔泰是耶稣会士的学生；塞缪尔·巴特勒是一位绝望地守旧又守错的乡下教区牧师的学生。可伏尔泰到底是伏尔泰，巴特勒到底是巴特勒：就是说，他们的头脑强得反常，能甩掉那些麻痹寻常头脑的毒剂。医生给你接种、顺势疗法者给你下药，给的都是稀释到极小的剂量。倘若把全毒给你，它会压倒你的抵抗力，直接发作。公立学校和大学里下的邪说剂量大得很，把小剂量所能激起的抵抗力整个淹没了。寻常的学生腐化得不可救药，还要是有本事，就把那抵抗的天才赶出国门。拜伦和雪莱只好逃往意大利，让卡斯尔雷和埃尔登在国内称王称霸；卢梭被从一道国境追到另一道国境；卡尔·马克思流亡在索霍的寓所里挨饿；罗斯金的文章被杂志退掉（他太有钱，没法再往狠里迫害）；与此同时，一群没头脑的、被遗忘的无名之辈治理着国土，把人送上监狱和绞架，罪名是渎神和煽动（也就是关于教会与国家的真相）；还勤勤恳恳地积攒着社会的疾病与腐败，让它们隔三差五爆成巨大的疖子，得用一百万把刺刀来切开。这就是对抗疗法式教育的成果。顺势疗法式的教育还没被正式试过；真要试，显然也是件精细事。一伙教师引诱学生犯无穷小的过失，好激得他们喊“撒但，退我后边去”，或者为了挨反驳、受抢白、被驳倒而对学生讲些善意的史谎——这当然比我们眼下的教育对抗疗法者闯的祸小；可是没有谁会主张顺势疗法式的教育。对抗疗法制造了一个有毒的错觉：它以为自己在启蒙，其实在蒙昧。
+于是机灵人要问我：倘若如此，我们的虚假教育怎么没有激起学子们去找出真理？我的回答是：有时候激起了。伏尔泰是耶稣会士的学生；塞缪尔·巴特勒是一位绝望地守旧又守错的乡下教区牧师的学生。可伏尔泰到底是伏尔泰，巴特勒到底是巴特勒：就是说，他们的头脑强得反常，能甩掉那些麻痹寻常头脑的毒剂。医生给你接种、顺势疗法者给你下药，给的都是稀释到极小的剂量。倘若把全毒给你，它会压倒你的抵抗力，直接发作。公立学校和大学里下的邪说剂量大得很，把小剂量所能激起的抵抗力整个淹没了。寻常的学生腐化得不可救药，还要是有本事，就把那抵抗的天才赶出国门。拜伦和雪莱只好逃往意大利，让卡斯尔雷和埃尔登在国内称王称霸；卢梭被从一道国境追到另一道国境；卡尔·马克思流亡在索霍的寓所里挨饿；罗斯金的文章被杂志退掉（他太有钱，没法再往狠里迫害）；与此同时，一群没头脑的、被遗忘的无名之辈治理着国土，把人送上监狱和绞架，罪名是渎神和煽动（也就是关于教会与国家的真相）；还勤勤恳恳地积攒着社会的疾病与腐败，让它们隔三差五爆成巨大的疖子，得用一百万把刺刀来切开。这就是对抗疗法式教育的成果。顺势疗法式的教育还没被正式试过；真要试，显然也是件精细事。一伙教师引诱学生犯无穷小的过失，好激得他们喊「撒但，退我后边去」，或者为了挨反驳、受抢白、被驳倒而对学生讲些善意的史谎——这当然比我们眼下的教育对抗疗法者闯的祸小；可是没有谁会主张顺势疗法式的教育。对抗疗法制造了一个有毒的错觉：它以为自己在启蒙，其实在蒙昧。
 
 ===Original===
 
@@ -127,17 +100,13 @@ The suggestion may, however, explain why, whilst most people’s minds succumb t
 不过，这个说法或许可以解释：为什么大多数人的头脑向灌输和环境屈服，少数人却起而猛反——诚正的人出自窃贼横行的贫民窟，怀疑论者和现实主义者出自乡下牧师住宅。
 
 ### The Diabolical Efficiency of Technical Education / 技术教育那魔鬼般的效率
-
-### The Diabolical Efficiency of Technical Education /
-
-### The Diabolical Efficiency of Technical Education / 
 ===Original===
 
 But meanwhile﻿—and here comes the horror of it﻿—our technical instruction is honest and efficient. The public schoolboy who is carefully blinded, duped, and corrupted as to the nature of a society based on profiteering, and is taught to honor parasitic idleness and luxury, learns to shoot and ride and keep fit with all the assistance and guidance that can be procured for him by the most anxiously sincere desire that he may do these things well, and if possible superlatively well. In the army he learns to fly; to drop bombs; to use machine-guns to the utmost of his capacity. The discovery of high explosives is rewarded and dignified: instruction in the manufacture of the weapons, battleships, submarines, and land batteries by which they are applied destructively, is quite genuine: the instructors know their business, and really mean the learners to succeed. The result is that powers of destruction that could hardly without uneasiness be entrusted to infinite wisdom and infinite benevolence are placed in the hands of romantic schoolboy patriots who, however generous by nature, are by education ignoramuses, dupes, snobs, and sportsmen to whom fighting is a religion and killing an accomplishment; whilst political power, useless under such circumstances except to militarist imperialists in chronic terror of invasion and subjugation, pompous tufthunting fools, commercial adventurers to whom the organization by the nation of its own industrial services would mean checkmate, financial parasites on the money market, and stupid people who cling to the status quo merely because they are used to it, is obtained by heredity, by simple purchase, by keeping newspapers and pretending that they are organs of public opinion, by the wiles of seductive women, and by prostituting ambitious talent to the service of the profiteers, who call the tune because, having secured all the spare plunder, they alone can afford to pay the piper. Neither the rulers nor the ruled understand high politics. They do not even know that there is such a branch of knowledge as political science; but between them they can coerce and enslave with the deadliest efficiency, even to the wiping out of civilization, because their education as slayers has been honestly and thoroughly carried out.
 
 ===Chinese===
 
-可是与此同时——可怕之处就在这里——我们的技术教育却是诚实而高效的。公立学校的学生，关于这个建立在发战争财之上的社会的性质，被细心地蒙蔽、哄骗、腐蚀，被教导去敬仰寄生的闲散和奢侈，可他学射击、学骑马、学健身，却有人怀着最诚挚的盼他学好的心愿，为他置办得来的一切辅助和指导，而且但愿他不但好、还要顶好地学会。进了军队，他学开飞机，学投弹，学把机枪使出他全部的本事。烈性炸药的发现受到奖励和尊崇：教人制造应用这些炸药的武器——战列舰、潜艇、陆上炮台——的功课，是货真价实的：教官懂行，真心要学员学成。结果，那种连无限的智慧和无限的仁慈掌管起来都要捏一把汗的毁灭力量，落到了一批浪漫的、学生腔的爱国者手里——他们天性再慷慨，受了这样的教育，也是无知者、受骗者、势利鬼，把打架当宗教、把杀人是本事；与此同时，政治权力——在这样的情势下，只对下列人等有用：慢性地害怕入侵和征服的军国帝国主义分子，妄自尊大的攀附权贵的蠢货，视国家自办工业为死棋的商业冒险家，金融市场上的寄生者，还有仅仅因为习惯了而死抱现状不放的蠢人——则通过世袭、通过赤裸裸的收买、通过豢养报纸而冒充舆论喉舌、通过妖娆女人的手腕、通过把野心勃勃的人才卖身给发战争财者（他们点曲子，因为独吞了全部浮财，只有他们出得起乐师的钱）而获得。统治者和被统治者都不懂高等政治。他们甚至不知道世上还有政治学这样一门学问；可是他们合起伙来，能够以致命的效率强制和奴役，直至抹掉整个文明，因为他们作为杀手的功课，教得诚实，学得彻底。
+可是与此同时——可怕之处就在这里——我们的技术教育却是诚实而高效的。公立学校的学生，关于这个建立在发战争财之上的社会的性质，被细心地蒙蔽、哄骗、腐蚀，被教导去敬仰寄生的闲散和奢侈，可他学射击、学骑马、学健身，却有人怀着最诚挚的盼他学好的心愿，为他置办得来的一切辅助和指导，而且但愿他不但好、还要顶好地学会。进了军队，他学开飞机，学投弹，学把机枪使出他全部的本事。烈性炸药的发现受到奖励和尊崇：教人制造应用这些炸药的武器——战列舰、潜艇、陆上炮台——的功课，是货真价实的：教官懂行，真心要学员学成。结果，那种连无限的智慧和无限的仁慈掌管起来都要捏一把汗的毁灭力量，落到了一批浪漫的、学生腔的爱国者手里——他们天性再慷慨，受了这样的教育，也是无知者、受骗者、势利鬼，把打架当宗教、把杀人当本事；与此同时，政治权力——在这样的情势下，只对下列人等有用：慢性地害怕入侵和征服的军国帝国主义分子，妄自尊大的攀附权贵的蠢货，视国家自办工业为死棋的商业冒险家，金融市场上的寄生者，还有仅仅因为习惯了而死抱现状不放的蠢人——则通过世袭、通过赤裸裸的收买、通过豢养报纸而冒充舆论喉舌、通过妖娆女人的手腕、通过把野心勃勃的人才卖身给发战争财者（他们点曲子，因为独吞了全部浮财，只有他们出得起乐师的钱）而获得。统治者和被统治者都不懂高等政治。他们甚至不知道世上还有政治学这样一门学问；可是他们合起伙来，能够以致命的效率强制和奴役，直至抹掉整个文明，因为他们作为杀手的功课，教得诚实，学得彻底。
 
 ===Original===
 
@@ -148,10 +117,6 @@ Essentially the rulers are all defectives; and there is nothing worse than gover
 本质上，统治者全是些有缺陷的人；再没有比一群挥着无可抗拒的物理强制力量的有缺陷者实行统治更糟的了。平庸而健全的人们屈服了，还强迫其余的人屈服，因为他们受的教育把屈服当作信条和名誉攸关。那些天然的开明反抗了人为教育的人屈服，是因为被迫；可他们倘若不是懦夫，是会抵抗的，而且终将有效地抵抗。他们之所以是懦夫，是因为他们既没有一种官方认可、业已确立的宗教，又没有一个公认的名誉准则，各自揣着私人的玄想，乱作一团，只好仍旧把孩子送进那些学校——因为没有别的学校，孩子在那里受腐蚀。统治者同样被杀戮和毁灭手段的极大扩展与廉价吓破了胆。如今潜艇、炸弹和毒气又便宜又好造，英国政府比战前面对德意志帝国时更怕爱尔兰；于是，那条靠制海权维持均势的老英国惯例，恶性膨胀成一种恐怖，认定除非取得全球范围的绝对军事主宰便无安全可言：也就是说，认定一桩不可能的事——而这桩不可能的事，在军人和眼界狭隘、岛民心态的爱国平民看来，却又分明一步步地可能。
 
 ### Flimsiness of Civilization / 文明之薄脆
-
-### Flimsiness of Civilization /
-
-### Flimsiness of Civilization / 
 ===Original===
 
 This situation has occurred so often before, always with the same result of a collapse of civilization (Professor Flinders Petrie has let out the secret of previous collapses), that the rich are instinctively crying “Let us eat and drink; for tomorrow we die,” and the poor, “How long, O Lord, how long?” But the pitiless reply still is that God helps those who help themselves. This does not mean that if Man cannot find the remedy no remedy will be found. The power that produced Man when the monkey was not up to the mark, can produce a higher creature than Man if Man does not come up to the mark. What it means is that if Man is to be saved, Man must save himself. There seems no compelling reason why he should be saved. He is by no means an ideal creature. At his present best many of his ways are so unpleasant that they are unmentionable in polite society, and so painful that he is compelled to pretend that pain is often a good. Nature holds no brief for the human experiment: it must stand or fall by its results. If Man will not serve, Nature will try another experiment.
@@ -160,34 +125,26 @@ What hope is there then of human improvement? According to the Neo-Darwinists, t
 
 ===Chinese===
 
-这样的局面从前也出现过，回回都是文明崩溃收场（弗林德斯·皮特里教授早把前几次崩溃的底细漏了出来）；于是富人们本能地喊：“我们吃喝快乐吧，因为明天要死了”；穷人们喊：“还要多久，主啊，还要多久？”可那无情的回答依旧是：自助者天助。这并不是说，人若找不着药方，药方就永远找不着了。猴子不成器的时候造出人的那股力量，人若不成器，也照样能造出比人更高的造物。这句话的意思是：人若要得救，必须自救。似乎并没有什么非救他不可的道理。他远不是什么理想的造物。就在他眼下的最佳状态，他的许多行径已如此不雅，体面社会提都提不得；又如此痛苦，他只好硬说痛苦往往是好事。大自然并不替人类这场实验辩护：它成也罢败也罢，全看结果。人若不肯效力，大自然自会另试一场实验。
+这样的局面从前也出现过，回回都是文明崩溃收场（弗林德斯·皮特里教授早把前几次崩溃的底细漏了出来）；于是富人们本能地喊：「我们吃喝快乐吧，因为明天要死了」；穷人们喊：「还要多久，主啊，还要多久？」可那无情的回答依旧是：自助者天助。这并不是说，人若找不着药方，药方就永远找不着了。猴子不成器的时候造出人的那股力量，人若不成器，也照样能造出比人更高的造物。这句话的意思是：人若要得救，必须自救。似乎并没有什么非救他不可的道理。他远不是什么理想的造物。就在他眼下的最佳状态，他的许多行径已如此不雅，体面社会提都提不得；又如此痛苦，他只好硬说痛苦往往是好事。大自然并不替人类这场实验辩护：它成也罢败也罢，全看结果。人若不肯效力，大自然自会另试一场实验。
 那么人类进步还有什么指望？照新达尔文主义者、照机械论者说来，毫无指望，因为进步只能来自某种无意义的偶然，而按偶然的统计平均，它迟早要被另一次同样无意义的偶然一笔勾销。
 
-### Creative Evolution / 创造进化
-
-### Creative Evolution /
-
-### Creative Evolution / 
+### Creative Evolution / 创造进化论
 ===Original===
 
 But this dismal creed does not discourage those who believe that the impulse that produces evolution is creative. They have observed the simple fact that the will to do anything can and does, at a certain pitch of intensity set up by conviction of its necessity, create and organize new tissue to do it with. To them therefore mankind is by no means played out yet. If the weight lifter, under the trivial stimulus of an athletic competition, can “put up a muscle,” it seems reasonable to believe that an equally earnest and convinced philosopher could “put up a brain.” Both are directions of vitality to a certain end. Evolution shows us this direction of vitality doing all sorts of things: providing the centipede with a hundred legs, and ridding the fish of any legs at all; building lungs and arms for the land and gills and fins for the sea; enabling the mammal to gestate its young inside its body, and the fowl to incubate hers outside it; offering us, we may say, our choice of any sort of bodily contrivance to maintain our activity and increase our resources.
 
 ===Chinese===
 
-可是这门阴郁的教义，吓不倒那些相信推动进化的冲动是创造性的人。他们观察到一件简单的事实：做一件事的意志，在确信其必要而激发的一定强度上，能够、而且确实会创造出新的组织来做这件事。因此在他们看来，人类绝没有到山穷水尽的地步。倘若举重运动员凭着运动比赛这一点微不足道的刺激便能“练起一块肌肉”，那么一位同样认真、同样确信的哲学家能“练起一副头脑”，似乎也就合乎情理。两者都是把生命力导向某个目标。进化给我们看的，正是这股生命力的导向干出来的种种事：给蜈蚣置办一百条腿，又把鱼的腿一条不留地收走；为陆地造肺和臂，为海洋造鳃和鳍；叫哺乳动物把幼崽怀在体内，叫飞禽把蛋孵在体外；可以说，任凭我们在种种身体装置里挑选，以维持我们的活动、扩充我们的资源。
+可是这门阴郁的教义，吓不倒那些相信推动进化的冲动是创造性的人。他们观察到一件简单的事实：做一件事的意志，在确信其必要而激发的一定强度上，能够、而且确实会创造出新的组织来做这件事。因此在他们看来，人类绝没有到山穷水尽的地步。倘若举重运动员凭着运动比赛这一点微不足道的刺激便能「练起一块肌肉」，那么一位同样认真、同样确信的哲学家能「练起一副头脑」，似乎也就合乎情理。两者都是把生命力导向某个目标。进化给我们看的，正是这股生命力的导向干出来的种种事：给蜈蚣置办一百条腿，又把鱼的腿一条不留地收走；为陆地造肺和臂，为海洋造鳃和鳍；叫哺乳动物把幼崽怀在体内，叫飞禽把蛋孵在体外；可以说，任凭我们在种种身体装置里挑选，以维持我们的活动、扩充我们的资源。
 
 ### Voluntary Longevity / 自愿的长寿
-
-### Voluntary Longevity /
-
-### Voluntary Longevity / 
 ===Original===
 
 Among other matters apparently changeable at will is the duration of individual life. Weismann, a very clever and suggestive biologist who was unhappily reduced to idiocy by Neo-Darwinism, pointed out that death is not an eternal condition of life, but an expedient introduced to provide for continual renewal without overcrowding. Now Circumstantial Selection does not account for natural death: it accounts only for the survival of species in which the individuals have sense enough to decay and die on purpose. But the individuals do not seem to have calculated very reasonably: nobody can explain why a parrot should live ten times as long as a dog, and a turtle be almost immortal. In the case of man, the operation has overshot its mark: men do not live long enough: they are, for all the purposes of high civilization, mere children when they die; and our Prime Ministers, though rated as mature, divide their time between the golf course and the Treasury Bench in parliament. Presumably, however, the same power that made this mistake can remedy it. If on opportunist grounds Man now fixes the term of his life at three score and ten years, he can equally fix it at three hundred, or three thousand, or even at the genuine Circumstantial Selection limit, which would be until a sooner-or-later-inevitable fatal accident makes an end of the individual. All that is necessary to make him extend his present span is that tremendous catastrophes such as the late war shall convince him of the necessity of at least outliving his taste for golf and cigars if the race is to be saved. This is not fantastic speculation: it is deductive biology, if there is such a science as biology. Here, then, is a stone that we have left unturned, and that may be worth turning. To make the suggestion more entertaining than it would be to most people in the form of a biological treatise, I have written *Back to Methuselah* as a contribution to the modern Bible.
 
 ===Chinese===
 
-在显然可以随意更改的事项中，有一项是个人寿命的长短。魏斯曼——一位非常聪明、富于启发的生物学家，不幸被新达尔文主义弄成了痴人——指出，死并不是生命的永恒条件，而是为不至拥挤、又能不断更新而引入的一种权宜。环境选择解释不了自然死亡：它只解释得了一种物种的存活，条件是其中的个体懂事，懂得故意衰败、故意死掉。可这些个体的算盘似乎打得并不高明：谁也解释不了，为什么鹦鹉该活狗的十倍长，乌龟几乎不死。至于人，这一手做得过了头：人活得不够长：死的时候，就高等文明的一切目的而言，还不过是孩子；我们的首相们，虽被当作成年人，光阴却平分在高尔夫球场和议会的前座上。不过想来，把这件事办错了的那股力量，也能把它纠正过来。人如今出于权宜，把寿数定在七十岁；他同样可以定在三百岁，三千岁，甚至定到环境选择真正的极限——直到一场迟早难免的致命事故给个体收了场。要他延长眼下的年限，需要的只是：几场如上次大战那样的大灾难，叫他确信，倘若人种要得救，至少得活得比他对高尔夫和雪茄的爱好更久。这可不是异想天开：这是演绎的生物学——倘若真有生物学这门科学的话。那么，这就是一块我们还没翻过的石头，也许值得翻一翻。为了让这个建议比写成一部生物学论著更叫大多数人爱读，我把《回到梅土撒拉》写成了献给现代圣经的一篇文字。
+在显然可以随意更改的事项中，有一项是个人寿命的长短。魏斯曼——一位非常聪明、富于启发的生物学家，不幸被新达尔文主义弄成了痴人——指出，死并不是生命的永恒条件，而是为不至拥挤、又能不断更新而引入的一种权宜。环境选择解释不了自然死亡：它只解释得了一种物种的存活，条件是其中的个体懂事，懂得故意衰败、故意死掉。可这些个体的算盘似乎打得并不高明：谁也解释不了，为什么鹦鹉该活狗的十倍长，乌龟几乎不死。至于人，这一手做得过了头：人活得不够长：死的时候，就高等文明的一切目的而言，还不过是孩子；我们的首相们，虽被当作成年人，光阴却平分在高尔夫球场和议会的前座上。不过想来，把这件事办错了的那股力量，也能把它纠正过来。人如今出于权宜，把寿数定在七十岁；他同样可以定在三百岁，三千岁，甚至定到环境选择真正的极限——直到一场迟早难免的致命事故给个体收了场。要他延长眼下的年限，需要的只是：几场如上次大战那样的大灾难，叫他确信，倘若人种要得救，至少得活得比他对高尔夫和雪茄的爱好更久。这可不是异想天开：这是演绎的生物学——倘若真有生物学这门科学的话。那么，这就是一块我们还没翻过的石头，也许值得翻一翻。为了让这个建议比写成一部生物学论著更叫大多数人爱读，我把《回到玛士撒拉》写成了献给现代圣经的一篇文字。
 
 ===Original===
 
@@ -195,20 +152,16 @@ Many people, however, can read treatises and cannot read Bibles. Darwin could no
 
 ===Chinese===
 
-然而，许多人读得下论著，读不下圣经。达尔文就读不懂莎士比亚。有些两者都读得下的人，喜欢了解自己思想的历史。还有些人，因为对历史的无知，深深纠缠在时下把创造进化同环境选择混作一团的混乱里，分不清两者的区别就犯迷糊。为了他们大家的缘故，我必须在这里讲一讲两派进化观冲突的简史：一派是达尔文主义者（虽不全是达尔文本人的）的进化观，称为自然选择；另一派正在以“创造进化”的名义兴起，成为一切明智者正焦灼期待的、真正科学的宗教。
+然而，许多人读得下论著，读不下圣经。达尔文就读不懂莎士比亚。有些两者都读得下的人，喜欢了解自己思想的历史。还有些人，因为对历史的无知，深深纠缠在时下把创造进化论同环境选择混作一团的混乱里，分不清两者的区别就犯迷糊。为了他们大家的缘故，我必须在这里讲一讲两派进化观冲突的简史：一派是达尔文主义者（虽不全是达尔文本人的）的进化观，称为自然选择（Natural Selection）；另一派正在以「创造进化论」的名义兴起，成为一切明智者正焦灼期待的、真正科学的宗教。
 
 ### The Early Evolutionists / 早期的进化论者
-
-### The Early Evolutionists /
-
-### The Early Evolutionists / 
 ===Original===
 
 The idea of Evolution, or Transformation as it is now sometimes called, was not first conceived by Charles Darwin, nor by Alfred Russel Wallace, who observed the operation of Circumstantial Selection simultaneously with Charles. The celebrated Buffoon was a better Evolutionist than either of them; and two thousand years before Buffoon was born, the Greek philosopher Empedocles opined that all forms of life are transformations of four elements, Fire, Air, Earth, and Water, effected by the two innate forces of attraction and repulsion, or love and hate. As lately as 1860 I myself was taught as a child that everything was made out of these four elements. Both the Empedocleans and the Evolutionists were opposed to those who believed in the separate creation of all forms of life as described in the book of Genesis. This “conflict between religion and science,” as the phrase went then, did not perplex my infant mind in the least: I knew perfectly well, without knowing that I knew it, that the validity of a story is not the same as the occurrence of a fact. But as I grew up I found that I had to choose between Evolution and Genesis. If you believed that dogs and cats and snakes and birds and beetles and oysters and whales and men and women were all separately designed and made and named in Eden garden at the beginning of things, and have since survived simply by reproducing their kind, then you were not an Evolutionist. If you believed, on the contrary, that all the different species are modifications, variations, and elaborations of one primal stock, or even of a few primal stocks, then you were an Evolutionist. But you were not necessarily a Darwinian; for you might have been a modern Evolutionist twenty years before Charles Darwin was born, and a whole lifetime before he published his *Origin of Species*. For that matter, when Aristotle grouped animals with backbones as blood relations, he began the sort of classification which, when extended by Darwin to monkeys and men, so shocked my uncle.
 
 ===Chinese===
 
-进化——如今有时叫作转化——这个观念，不是查尔斯·达尔文头一个想出来的，也不是阿尔弗雷德·拉塞尔·华莱士——他与查尔斯同时观察到环境选择的运作——想出来的。鼎鼎大名的布丰，就是比他们两位更好的进化论者；而在布丰出世前两千年，希腊哲人恩培多克勒便发表意见说，一切生命形态都是四种元素——火、气、土、水——由吸引与排斥这也就是爱与恨这两种内力促成的转化。迟至1860年，我小时候受的教养还说，万事万物都由这四种元素做成。恩培多克勒派和进化论者，都反对那些相信《创世记》所描述的一切生命形态分别受造的人。这场当时所谓的“宗教与科学之争”，一点也没难住我那颗幼小的心灵：我清清楚楚地知道——虽然不知道自己知道——一个故事的有效，同一件事实的发生，不是一回事。可等我长大，我发觉我必须在进化和《创世记》之间择一而从。倘若你相信狗、猫、蛇、鸟、甲虫、牡蛎、鲸、男人和女人，都在太初时于伊甸园里分别设计、制造、命名，此后仅靠繁殖各自的种类存活，那你就不是进化论者。反过来，倘若你相信所有不同的物种，都是同一始祖血统、或哪怕少数几支始祖血统的变异、变体和加工，那你就是进化论者。可你未必是达尔文主义者；因为你在查尔斯·达尔文出世前二十年，就能做一名现代意义上的进化论者，比他发表《物种起源》早整整一辈子。说起来，亚里士多德把有脊骨的动物归作血亲时，他已开了这种分类法的头——待到达尔文把它推及猴子和人，就吓坏了我那位叔叔。
+进化——如今有时叫作转化——这个观念，不是查尔斯·达尔文头一个想出来的，也不是阿尔弗雷德·拉塞尔·华莱士——他与查尔斯同时观察到环境选择的运作——想出来的。鼎鼎大名的布丰，就是比他们两位更好的进化论者；而在布丰出世前两千年，希腊哲人恩培多克勒便发表意见说，一切生命形态都是四种元素——火、气、土、水——由吸引与排斥这也就是爱与恨这两种内力促成的转化。迟至1860年，我小时候受的教养还说，万事万物都由这四种元素做成。恩培多克勒派和进化论者，都反对那些相信《创世记》所描述的一切生命形态分别受造的人。这场当时所谓的「宗教与科学之争」，一点也没难住我那颗幼小的心灵：我清清楚楚地知道——虽然不知道自己知道——一个故事的有效，同一件事实的发生，不是一回事。可等我长大，我发觉我必须在进化和《创世记》之间择一而从。倘若你相信狗、猫、蛇、鸟、甲虫、牡蛎、鲸、男人和女人，都在太初时于伊甸园里分别设计、制造、命名，此后仅靠繁殖各自的种类存活，那你就不是进化论者。反过来，倘若你相信所有不同的物种，都是同一始祖血统、或哪怕少数几支始祖血统的变异、变体和加工，那你就是进化论者。可你未必是达尔文主义者；因为你在查尔斯·达尔文出世前二十年，就能做一名现代意义上的进化论者，比他发表《物种起源》早整整一辈子。说起来，亚里士多德把有脊骨的动物归作血亲时，他已开了这种分类法的头——待到达尔文把它推及猴子和人，就吓坏了我那位叔叔。
 
 ===Original===
 
@@ -216,7 +169,7 @@ Genesis had held the field until the time (1707﻿–﻿1778) of Linnaeus the fa
 
 ===Chinese===
 
-《创世记》称雄于世，直到著名植物学家林奈（1707–1778）的时代。其间显微镜发明了，揭示出一个前所未见的生灵的新世界，名为纤毛虫——寻常的水被发现原是一剂它们的浸液。十八世纪的博物学家热心于纤毛虫纲的变形虫，深为这一古老家族成员的行为和发育所动。可林奈仍能在论著开篇写下“物种之数，恰如太初所造之形之数”，尽管当时活着的成百上千个寻常的苏格兰园丁、养鸽迷和家畜育种者都明白不是这么回事。林奈本人临死前也明白了。在他《自然系统》的最后一版里，他开始怀疑，物种经由变异而发生转化，说不定是可能的。随后来了那位一跃跨过事实、直扑结论的大诗人。歌德说，万物的形态都是表亲；必有一支共同的血统，一切物种由之而生；是空气的环境造出了鹰，水的环境造出了海豹，泥土的环境造出了鼹鼠。他说不出这是怎样发生的；可他凭直觉悟到它确乎发生。查尔斯的祖父伊拉斯谟斯·达尔文把环境学说推进得更远，一例又一例地指出物种为适应处境和环境而生的变易：譬如豹子那身华丽的斑纹，在摄政公园里何等显眼，在热带丛林里却正好藏身。末了，他写下他的信经：“世界是演化而来，不是受造而来：它从一个小小的开端一点一点长起，凭自身内蕴的种种基本力量而增长，与其说是凭一句全能的话语凭空而有，不如说是长成的。对那伟大的建筑师、万因之因、万父之父、‘存在之存在’（Ens Entium）的无限权能，这是何等崇高的观念！因为若要比较无限，那么，使诸因得以成立的那个无限，必然比直接造出诸果的那个无限更大。”这段发表于1794年的话，把十九世纪的进化论说得毫厘不爽。伊拉斯谟斯·达尔文绝非它唯一的使徒。它当时就在空气中。
+《创世记》称雄于世，直到著名植物学家林奈（1707–1778）的时代。其间显微镜发明了，揭示出一个前所未见的生灵的新世界，名为纤毛虫——寻常的水被发现原是一剂它们的浸液。十八世纪的博物学家热心于纤毛虫纲的变形虫，深为这一古老家族成员的行为和发育所动。可林奈仍能在论著开篇写下「物种之数，恰如太初所造之形之数」，尽管当时活着的成百上千个寻常的苏格兰园丁、养鸽迷和家畜育种者都明白不是这么回事。林奈本人临死前也明白了。在他《自然系统》的最后一版里，他开始怀疑，物种经由变异而发生转化，说不定是可能的。随后来了那位一跃跨过事实、直扑结论的大诗人。歌德说，万物的形态都是表亲；必有一支共同的血统，一切物种由之而生；是空气的环境造出了鹰，水的环境造出了海豹，泥土的环境造出了鼹鼠。他说不出这是怎样发生的；可他凭直觉悟到它确乎发生。查尔斯的祖父伊拉斯谟斯·达尔文把环境学说推进得更远，一例又一例地指出物种为适应处境和环境而生的变易：譬如豹子那身华丽的斑纹，在摄政公园里何等显眼，在热带丛林里却正好藏身。末了，他写下他的信经：「世界是演化而来，不是受造而来：它从一个小小的开端一点一点长起，凭自身内蕴的种种基本力量而增长，与其说是凭一句全能的话语凭空而有，不如说是长成的。对那伟大的建筑师、万因之因、万父之父、『存在之存在』（Ens Entium）的无限权能，这是何等崇高的观念！因为若要比较无限，那么，使诸因得以成立的那个无限，必然比直接造出诸果的那个无限更大。」这段发表于1794年的话，把十九世纪的进化论说得毫厘不爽。伊拉斯谟斯·达尔文绝非它唯一的使徒。它当时就在空气中。
 
 ===Original===
 
@@ -224,20 +177,16 @@ A German biologist named Treviranus, whose book was published in 1802, wrote, �
 
 ===Chinese===
 
-一位名叫特雷维拉努斯的德国生物学家，他的书出版于1802年，他写道：“每一个活物身上，都存在形态无限多样的能力。每一个体都拥有使自己的构造适应外部世界变化的力量；正是这股被宇宙变化唤起的力量，使太初世界里的简单动植物爬向一级又一级更高的构造，给自然带来了无限的多样。”瞧，人自变形虫而来的进化，早在纳尔逊还在海上活着的时候，就已全套备齐了。而1809年，滑铁卢之役以前，一个名叫拉马克的法国士兵——他把火枪打成了显微镜，转行做了动物学家——宣告：物种是一种错觉，是我们个体生命短暂造成的；物种在不断变化、不断互相融和、融进新的形态，正如钟表的针在不停走动，只是走得慢，看着像静止。我们后来倒认为它的勤劳不那么连续：钟停了很久很久，然后被一根神秘的手指猛然“拨快”。不过眼下先不去管它。
+一位名叫特雷维拉努斯的德国生物学家，他的书出版于1802年，他写道：「每一个活物身上，都存在形态无限多样的能力。每一个体都拥有使自己的构造适应外部世界变化的力量；正是这股被宇宙变化唤起的力量，使太初世界里的简单动植物爬向一级又一级更高的构造，给自然带来了无限的多样。」瞧，人自变形虫而来的进化，早在纳尔逊还在海上活着的时候，就已全套备齐了。而1809年，滑铁卢之役以前，一个名叫拉马克的法国士兵——他把火枪打成了显微镜，转行做了动物学家——宣告：物种是一种错觉，是我们个体生命短暂造成的；物种在不断变化、不断互相融和、融进新的形态，正如钟表的针在不停走动，只是走得慢，看着像静止。我们后来倒认为它的勤劳不那么连续：钟停了很久很久，然后被一根神秘的手指猛然「拨快」。不过眼下先不去管它。
 
 ### The Advent of the Neo-Lamarckians / 新拉马克主义者的登场
-
-### The Advent of the Neo-Lamarckians /
-
-### The Advent of the Neo-Lamarckians / 
 ===Original===
 
 I call your special attention to Lamarck, because later on there were Neo-Lamarckians as well as Neo-Darwinians. I was a Neo-Lamarckian. Lamarck passed on from the conception of Evolution as a general law to Charles Darwin’s department of it, which was the method of Evolution. Lamarck, whilst making many ingenious suggestions as to the reaction of external causes on life and habit, such as changes of climate, food supply, geological upheavals and so forth, really held as his fundamental proposition that living organisms changed because they wanted to. As he stated it, the great factor in Evolution is use and disuse. If you have no eyes, and want to see, and keep trying to see, you will finally get eyes. If, like a mole or a subterranean fish, you have eyes and don’t want to see, you will lose your eyes. If you like eating the tender tops of trees enough to make you concentrate all your energies on the stretching of your neck, you will finally get a long neck, like the giraffe. This seems absurd to inconsiderate people at the first blush; but it is within the personal experience of all of us that it is just by this process that a child tumbling about the floor becomes a boy walking erect; and that a man sprawling on the road with a bruised chin, or supine on the ice with a bashed occiput, becomes a bicyclist and a skater. The process is not continuous, as it would be if mere practice had anything to do with it; for though you may improve at each bicycling lesson *during* the lesson, when you begin your next lesson you do not begin at the point at which you left off: you relapse apparently to the beginning. Finally, you succeed quite suddenly, and do not relapse again. More miraculous still, you at once exercise the new power unconsciously. Although you are adapting your front wheel to your balance so elaborately and actively that the accidental locking of your handle bars for a second will throw you off; though five minutes before you could not do it at all, yet now you do it as unconsciously as you grow your finger nails. You have a new faculty, and must have created some new bodily tissue as its organ. And you have done it solely by willing. For here there can be no question of Circumstantial Selection, or the survival of the fittest.
 
 ===Chinese===
 
-我请你特别注意拉马克，因为后来不仅有新达尔文主义者，也有新拉马克主义者。我就是个新拉马克主义者。拉马克从进化这一通律，进而研究查尔斯·达尔文分管的那部分——进化的方法。拉马克在就外部原因对生命和习性的反应提出许多巧妙猜想（如气候变化、食物供给、地壳剧变等等）的同时，真正奉为根本命题的，是活的有机体之所以变化，是因为它们想要变。照他的表述，进化的大因子是用与不用。你若没有眼睛，又想看见，一个劲儿想看见，你终会长出眼睛。你若像鼹鼠或地下鱼那样有眼睛而不想看，你会失去眼睛。你若爱吃苦口树顶的嫩叶爱到肯把全副精力集中在拉长脖子上，你终会得到长颈鹿那样的长脖子。这在不动脑筋的人乍听自然荒唐；可我们人人亲历过：一个满地打滚的娃娃变成直立行走的男孩，一个下巴磕破、趴在路上的、或后脑勺磕扁、仰在冰上的人，变成自行车手和溜冰者，靠的正是这个过程。这过程并不连续——倘若单凭练习就能成事，它本该连续：因为学车那一课里你也许*课内*确有长进，可下一课开始时，你并不从上回停下的地方接着来：你显然又跌回了起点。末了，你忽然一下子成了，而且再不跌回去。更奇的是，你立刻就在不知不觉中运用这新本事。尽管你精细而主动地把前轮调节到你的平衡上，车把偶然锁死一秒钟就会把你甩出去；尽管五分钟前你还全然不会，如今你做它，就像长指甲一样全不自觉。你有了一项新的官能，就必定造出了某种新的身体组织作它的器官。而你办成这件事，全凭意愿。因为这里谈不上环境选择，谈不上适者生存。
+我请你特别注意拉马克，因为后来不仅有新达尔文主义者，也有新拉马克主义者。我就是个新拉马克主义者。拉马克从进化这一通律，进而研究查尔斯·达尔文分管的那部分——进化的方法。拉马克在就外部原因对生命和习性的反应提出许多巧妙猜想（如气候变化、食物供给、地壳剧变等等）的同时，真正奉为根本命题的，是活的有机体之所以变化，是因为它们想要变。照他的表述，进化的大因子是用与不用。你若没有眼睛，又想看见，一个劲儿想看见，你终会长出眼睛。你若像鼹鼠或地下鱼那样有眼睛而不想看，你会失去眼睛。你若爱吃树顶的嫩叶爱到肯把全副精力集中在拉长脖子上，你终会得到长颈鹿那样的长脖子。这在不动脑筋的人乍听自然荒唐；可我们人人亲历过：一个满地打滚的娃娃变成直立行走的男孩，一个下巴磕破、趴在路上的、或后脑勺磕扁、仰在冰上的人，变成自行车手和溜冰者，靠的正是这个过程。这过程并不连续——倘若单凭练习就能成事，它本该连续：因为学车那一课里你也许*课内*确有长进，可下一课开始时，你并不从上回停下的地方接着来：你显然又跌回了起点。末了，你忽然一下子成了，而且再不跌回去。更奇的是，你立刻就在不知不觉中运用这新本事。尽管你精细而主动地把前轮调节到你的平衡上，车把偶然锁死一秒钟就会把你甩出去；尽管五分钟前你还全然不会，如今你做它，就像长指甲一样全不自觉。你有了一项新的官能，就必定造出了某种新的身体组织作它的器官。而你办成这件事，全凭意愿。因为这里谈不上环境选择，谈不上适者生存。
 
 ===Original===
 
@@ -248,10 +197,6 @@ The man who is learning how to ride a bicycle has no advantage over the non-cycl
 学骑自行车的人在生存斗争中对不会骑车的人没有优势：恰恰相反。他获得了一个新习惯，一个自动的、无意识的习惯，仅仅因为他想要它，并且不断尝试，直到它被加给了他。
 
 ### How Acquirements Are Inherited / 习得如何遗传
-
-### How Acquirements Are Inherited /
-
-### How Acquirements Are Inherited / 
 ===Original===
 
 But when your son tries to skate or bicycle in his turn, he does not pick up the accomplishment where you left it, any more than he is born six feet high with a beard and a tall hat. The setback that occurred between your lessons occurs again. The race learns exactly as the individual learns. Your son relapses, not to the very beginning, but to a point which no mortal method of measurement can distinguish from the beginning. Now this is odd; for certain other habits of yours, equally acquired (to the Evolutionist, of course, all habits are acquired), equally unconscious, equally automatic, are transmitted without any perceptible relapse. For instance, the very first act of your son when he enters the world as a separate individual is to yell with indignation: that yell which Shakespeare thought the most tragic and piteous of all sounds. In the act of yelling he begins to breathe: another habit, and not even a necessary one, as the object of breathing can be achieved in other ways, as by deep sea fishes. He circulates his blood by pumping it with his heart. He demands a meal, and proceeds at once to perform the most elaborate chemical operations on the food he swallows. He manufactures teeth; discards them; and replaces them with fresh ones. Compared to these habitual feats, walking, standing upright, and bicycling are the merest trifles; yet it is only by going through the wanting, trying process that he can stand, walk, or cycle, whereas in the other and far more difficult and complex habits he not only does not consciously want nor consciously try, but actually consciously objects very strongly. Take that early habit of cutting the teeth: would he do that if he could help it? Take that later habit of decaying and eliminating himself by death﻿—equally an acquired habit, remember﻿—how he abhors it! Yet the habit has become so rooted, so automatic, that he must do it in spite of himself, even to his own destruction.
@@ -277,17 +222,13 @@ Let us fix the Lamarckian evolutionary process well in our minds. You are alive;
 让我们把拉马克式的进化过程牢牢记在心里。你活着；你想更活着。你想要意识和力量的扩展。于是你想要额外的器官，或现有器官的额外用途：也就是额外的习惯。你得到它们，因为你热切地想要，一直试到它们到来。谁也不知道怎么来的：谁也不知道为什么：我们只知道这事情确乎发生。从一次努力到一次努力，我们悲惨地跌回去，直到旧器官被改造或新器官被造出，那一刻，不可能忽然成为可能，习惯成了。习惯一成，我们便想摆脱对它的意识，好把意识省下来，去作生活的新征服；因为一切意识都意味着牵挂和阻碍。倘若我们得惦记呼吸、消化、血液循环，就再没有注意力匀给别的了——这些运转一旦出了岔子，我们便吃这个苦头。我们想对它们无知无觉，正如我们当初想获得它们；我们终归如愿。可是我们赢得习惯的无意识，付出的代价是失去了对它们的控制；我们又在一个习惯和它相应的器官机能改造之上，再筑一个习惯，于是变得依赖我们的旧习惯。结果，哪怕它们伤害我们，我们也只得坚持下去。我们不能靠停止呼吸来躲开哮喘发作，或逃脱溺死。我们能够丢掉一个习惯、废弃一个器官，当我们不再需要它们，正如当初获得它们一样；可这过程缓慢，且不断被倒退打断；器官和习惯的残余，在其用途消失之后还长久存活。而倘若另有不可缺少的、仍然必需的习惯和改造，恰恰筑在我们想废弃的那些之上，我们就必须先给它们另造地基，再拆旧的。这也是一个缓慢而十分奇特的过程。
 
 ### The Miracle of Condensed Recapitulation / 压缩重演的奇迹
-
-### The Miracle of Condensed Recapitulation /
-
-### The Miracle of Condensed Recapitulation / 
 ===Original===
 
 The relapses between the efforts to acquire a habit are important because, as we have seen, they recur not only from effort to effort in the case of the individual, but from generation to generation in the case of the race. This relapsing from generation to generation is an invariable characteristic of the evolutionary process. For instance, Raphael, though descended from eight uninterrupted generations of painters, had to learn to paint apparently as if no Sanzio had ever handled a brush before. But he had also to learn to breathe, and digest, and circulate his blood. Although his father and mother were fully grown adults when he was conceived, he was not conceived or even born fully grown: he had to go back and begin as a speck of protoplasm, and to struggle through an embryonic lifetime, during part of which he was indistinguishable from an embryonic dog, and had neither a skull nor a backbone. When he at last acquired these articles, he was for some time doubtful whether he was a bird or a fish. He had to compress untold centuries of development into nine months before he was human enough to break loose as an independent being. And even then he was still so incomplete that his parents might well have exclaimed “Good Heavens! have you learnt nothing from our experience that you come into the world in this ridiculously elementary state? Why can’t you talk and walk and paint and behave decently?” To that question Baby Raphael had no answer. All he could have said was that this is how evolution or transformation happens. The time may come when the same force that compressed the development of millions of years into nine months may pack many more millions into even a shorter space; so that Raphaels may be born painters as they are now born breathers and blood circulators. But they will still begin as specks of protoplasm, and acquire the faculty of painting in their mother’s womb at quite a late stage of their embryonic life. They must recapitulate the history of mankind in their own persons, however briefly they may condense it.
 
 ===Chinese===
 
-获得一个习惯的努力之间的倒退很重要，因为如我们所见，它不仅在个体身上从一次努力到一次努力地重现，在种族身上还从一代到一代地重现。这代代之间的倒退，是进化过程一个一成不变的特征。譬如拉斐尔，虽是八代不间断的画家之后，学起画来，显然还得像桑齐奥家从没人拿过画笔那样从头学起。可他还得学呼吸，学消化，学血液循环。虽然他受孕时父母都是完全长成的成年人，他受孕时、连出生时，都不是完全长成的：他得退回去，从一粒原生质做起，挣扎着度过一段胚胎的生涯——其间有一段，他同一只胚胎的狗难分彼此，既没有头盖骨，也没有脊柱。等他终于添齐了这些家什，有段时间他还拿不准自己是鸟是鱼。他不得不把数不清的世纪的发展压缩进九个月，才够得上人，破茧而出，成为独立的生灵。而即便到那时，他仍旧那样不完整，做父母的很可以惊呼：“天哪！我们的经验你一点没学到，怎么还这么可笑地一身原始地来到世上？你怎么就不会说话、走路、画画、规规矩矩做人？”对这个问题，拉斐尔宝宝无从回答。他至多只能说：进化、或者说转化，就是这么发生的。时候一到，那股把千百万年的发展压缩进九个月的力量，也可能把更多个千百万年压进更短的期限；于是拉斐尔们可以生来就是画家，正如他们如今生来就是呼吸者、血液循环者。但他们仍旧要从一粒原生质开始，在胚胎生涯相当晚的阶段，于母亲的子宫里获得绘画的官能。不管压缩得多么简短，他们必须在自己的身体里，把人类的历史重演一遍。
+获得一个习惯的努力之间的倒退很重要，因为如我们所见，它不仅在个体身上从一次努力到一次努力地重现，在种族身上还从一代到一代地重现。这代代之间的倒退，是进化过程一个一成不变的特征。譬如拉斐尔，虽是八代不间断的画家之后，学起画来，显然还得像桑齐奥家从没人拿过画笔那样从头学起。可他还得学呼吸，学消化，学血液循环。虽然他受孕时父母都是完全长成的成年人，他受孕时、连出生时，都不是完全长成的：他得退回去，从一粒原生质做起，挣扎着度过一段胚胎的生涯——其间有一段，他同一只胚胎的狗难分彼此，既没有头盖骨，也没有脊柱。等他终于添齐了这些家什，有段时间他还拿不准自己是鸟是鱼。他不得不把数不清的世纪的发展压缩进九个月，才够得上人，破茧而出，成为独立的生灵。而即便到那时，他仍旧那样不完整，做父母的很可以惊呼：「天哪！我们的经验你一点没学到，怎么还这么可笑地一身原始地来到世上？你怎么就不会说话、走路、画画、规规矩矩做人？」对这个问题，拉斐尔宝宝无从回答。他至多只能说：进化、或者说转化，就是这么发生的。时候一到，那股把千百万年的发展压缩进九个月的力量，也可能把更多个千百万年压进更短的期限；于是拉斐尔们可以生来就是画家，正如他们如今生来就是呼吸者、血液循环者。但他们仍旧要从一粒原生质开始，在胚胎生涯相当晚的阶段，于母亲的子宫里获得绘画的官能。不管压缩得多么简短，他们必须在自己的身体里，把人类的历史重演一遍。
 
 ===Original===
 
@@ -295,7 +236,7 @@ Nothing was so astonishing and significant in the discoveries of the embryologis
 
 ===Chinese===
 
-在胚胎学家们的发现里，再没有比这个如今叫作“重演”的现象更惊人、更有分量的了，也没有比它更可笑地不受赏识的：这股把一个曾经漫长乏味到、以人那区区七十年寿数根本无法忍受的过程，催促成几个月的力。它把人类的可能性拓宽到这样的地步：我们尽可以希望，我们头脑中最漫长最艰难的运作，有朝一日变成瞬时的，或者照我们的说法，变成本能的。它还把我们引向那些“把世纪打包成几秒”的例子——它们本来四面八方地瞪着我们。我写下这几行的时候，报上正热闹着一位八岁神童的事迹：他刚刚同时下了二十盘棋，战胜了二十位成年棋手，事后还能不费什么明显的记忆气力，把二十盘棋一概复盘。大多数人，连我在内，下棋（要下的话）都是走一步看一步，上一步都未必记得，更看不见下两步。同样，逢到要做算术，我只得拿铅笔和纸一步一步来，又慢又勉强，对结果那样没把握，不“验算”一遍——再算一回、添上更多笔算——就不敢照它行事。可有些人，读、写、算都不会，我做得出的那类题，答案却毫不经意识地计算、当场显现，而且绝无差错。然而这班天生的算术家里，有的词汇量小得很；稍离开最简单的日常场合就找不着词；每天做惯的行当里的机械操作，打死也描述不出来；而对我来说，从莎士比亚到最新版《不列颠百科全书》的整个英国文学词汇，随叫随到、分秒不误，除了偶尔想要第三第四个同义词，我连辞书都没查过一两回。再者，我画我天天见面的人的像，试了多年也画不像，而
+在胚胎学家们的发现里，再没有比这个如今叫作「重演」的现象更惊人、更有分量的了，也没有比它更可笑地不受赏识的：这股把一个曾经漫长乏味到、以人那区区七十年寿数根本无法忍受的过程，催促成几个月的力。它把人类的可能性拓宽到这样的地步：我们尽可以希望，我们头脑中最漫长最艰难的运作，有朝一日变成瞬时的，或者照我们的说法，变成本能的。它还把我们引向那些「把世纪打包成几秒」的例子——它们本来四面八方地瞪着我们。我写下这几行的时候，报上正热闹着一位八岁神童的事迹：他刚刚同时下了二十盘棋，战胜了二十位成年棋手，事后还能不费什么明显的记忆气力，把二十盘棋一概复盘。大多数人，连我在内，下棋（要下的话）都是走一步看一步，上一步都未必记得，更看不见下两步。同样，逢到要做算术，我只得拿铅笔和纸一步一步来，又慢又勉强，对结果那样没把握，不「验算」一遍——再算一回、添上更多笔算——就不敢照它行事。可有些人，读、写、算都不会，我做得出的那类题，答案却毫不经意识地计算、当场显现，而且绝无差错。然而这班天生的算术家里，有的词汇量小得很；稍离开最简单的日常场合就找不着词；每天做惯的行当里的机械操作，打死也描述不出来；而对我来说，从莎士比亚到最新版《不列颠百科全书》的整个英国文学词汇，随叫随到、分秒不误，除了偶尔想要第三第四个同义词，我连辞书都没查过一两回。再者，我画我天天见面的人的像，试了多年也画不像，而
 
 ===Original===
 
@@ -314,13 +255,9 @@ The time phenomena involved are curious, and suggest that we are either wrong ab
 
 ===Chinese===
 
-这里头的时间现象很古怪，它提示我们：要么我们把历史搞错了，要么我们大大高估了产前习得习惯所需的时间。十九世纪里，我们张口闭口地质纪，拿几百万个纪元大把大把地往外撒，用来反叛阿舍尔大主的编年。我们有一种大数字的狂热，甚至乐于相信孩子在子宫里一个月的进步，在史前时代对应着千秋万代。我们一口咬定进化比任何蜗牛爬得都慢，咬定自然决不跳跃。这在谈呼吸、消化这类习得习惯时，倒也罢了。相信几十个世代慢慢筑成这些习惯，是可能的。可当我们面对这样一个人：生下来不仅是位炉火纯青的新陈代谢者，还带着速记和键盘操作的天资，以致他能理智地管住双手的时候，至少六分之五已经现成——我们就不得不疑心：要么键盘和速记是比我们以为的更古老的发明，要么习得的东西，能在比我们想的更短的时间里被同化、储存为先天的资能；如此说来，在赖尔与阿舍尔大主教之间，笑得未必还像五十年前那样，那样毫无保留地归赖尔了。
+这里头的时间现象很古怪，它提示我们：要么我们把历史搞错了，要么我们大大高估了产前习得习惯所需的时间。十九世纪里，我们张口闭口地质纪，拿几百万个纪元大把大把地往外撒，用来反叛阿舍尔大主教的编年。我们有一种大数字的狂热，甚至乐于相信孩子在子宫里一个月的进步，在史前时代对应着千秋万代。我们一口咬定进化比任何蜗牛爬得都慢，咬定自然决不跳跃。这在谈呼吸、消化这类习得习惯时，倒也罢了。相信几十个世代慢慢筑成这些习惯，是可能的。可当我们面对这样一个人：生下来不仅是位炉火纯青的新陈代谢者，还带着速记和键盘操作的天资，以致他能理智地管住双手的时候，至少六分之五已经现成——我们就不得不疑心：要么键盘和速记是比我们以为的更古老的发明，要么习得的东西，能在比我们想的更短的时间里被同化、储存为先天的资能；如此说来，在赖尔与阿舍尔大主教之间，笑得未必还像五十年前那样，那样毫无保留地归赖尔了。
 
 ### Heredity an Old Story / 遗传是桩旧事
-
-### Heredity an Old Story /
-
-### Heredity an Old Story / 
 ===Original===
 
 It is evident that the evolutionary process is a hereditary one, or, to put it less drily, that human life is continuous and immortal. The Evolutionists took heredity for granted. So did everybody. The human mind has been soaked in heredity as long back as we can trace its thought. Hereditary peers, hereditary monarchs, hereditary castes and trades and classes were the best known of social institutions, and in some cases of public nuisances. Pedigree men counted pedigree dogs and pedigree horses among their most cherished possessions. Far from being unconscious of heredity, or sceptical, men were insanely credulous about it: they not only believed in the transmission of qualities and habits from generation to generation, but expected the son to begin mentally where the father left off.
@@ -338,17 +275,13 @@ This belief in heredity led naturally to the practice of Intentional Selection. 
 这份对遗传的信仰，自然引出了有意选择的做法。人类的婚配热切地追求好血统、好门第。在花草和牲畜上，着眼于培育新品种、改良和修改物种的选择，自人开始栽培它们起就一直在做。我那位达尔文之前的叔叔同达尔文一样清楚：赛马和拉车马不是伊甸园里分别受造的两造，而是中世纪的战马，经人有意的选择，改造来适应现代的赛跑和工业运输。他知道狗有将近两百个品种，彼此都能交配，能生出亚当不曾见过的杂交变种。他知道鸽子也是这样。他知道园丁们一生一世地试着育黑郁金香、绿康乃馨和闻所未闻的兰花，而且当真培育出了夏娃见了也要称奇的花。他同进化论者争的，不是进化证据这一仗：那些证据他消化的尽够把进化证明上十遍，远在他听说进化之前。他拒不接受的，是同猿猴的表亲关系，是那条隐含的、退化尾巴的嫌疑：因为这冒犯他对自己尊严的自许，又因为他认为猿猴可笑，尾巴一旦同直立姿势沾边更是魔鬼的东西。他还相信进化是桩异端，势必毁了基督教——作为爱尔兰教会（那冒牌新教的教会）的一员，他自认是教会的一根柱子。可这不过是他无知；因为人尽可以否认自己源出猿猴、照旧够格当教堂执事，同时又是十足的进化论者。
 
 ### Discovery Anticipated by Divination / 先于发现的直觉
-
-### Discovery Anticipated by Divination /
-
-### Discovery Anticipated by Divination / 
 ===Original===
 
 What is more, the religious folk can claim to be among the pioneers of Evolutionism. Weismann, Neo-Darwinist though he was, devoted a long passage in his *History of Evolution* to the Nature Philosophy of Lorenz Oken, published in 1809. Oken defined natural science as “the science of the everlasting transmutations of the Holy Ghost in the world.” His religion had started him on the right track, and not only led him to think out a whole scheme of Evolution in abstract terms, but guided his aim in a significantly good scientific shot which brought him within the scope of Weismann. He not only defined the original substance from which all forms of life have developed as protoplasm, or, as he called it, primitive slime (*Urschleim*), but actually declared that this slime took the form of vesicles out of which the universe was built. Here was the modern cell morphology guessed by a religious thinker long before the microscope and the scalpel forced it on the vision of mere laboratory workers who could not think and had no religion. They worked hard to discover the vital secrets of the glands by opening up dogs and cutting out the glands, or tying up their ducts, or severing their nerves, thereby learning, negatively, that the governors of our vital forces do not hold their incessant conversations through the nerves, and, positively, how miserably a horribly injured dog can die, leaving us to infer that we shall probably perish likewise if we grudge our guineas to Harley Street. Lorenz Oken *thought* very hard to find out what was happening to the Holy Ghost, and thereby made a contribution of extraordinary importance to our understanding of uninjured creatures. The man who was scientific enough to see that the Holy Ghost is a scientific fact got easily in front of the blockheads who could only sin against it. Hence my uncle was turning his back on very respectable company when he derided Evolution, and would probably have recanted and apologized at once had anybody pointed out to him what a solecism he was committing.
 
 ===Chinese===
 
-更有甚者，信教的人尽可以自称进化论的先驱。魏斯曼虽是新达尔文主义者，也在他的《进化史》里用长长的篇幅论述洛伦兹·奥肯1809年出版的自然哲学。奥肯把自然科学定义为“圣灵在世上永恒变化的科学”。他的宗教引他上了正路，不但领他用抽象的词句想出了一整套进化方案，还指引他放出一记科学上漂亮的好箭，把他射进了魏斯曼的射程。他不但把一切生命形态由之发展的原始物质定义为原生质——他称之为原生黏液（*Urschleim*）——而且当真宣告这黏液取小泡的形态，宇宙便是由这些小泡筑成的。这就是现代的细胞形态学：一位宗教思想家早在显微镜和解剖刀把它强加给一班不会思想、没有宗教、只会实验室的操作工之前，就把它猜中了。那些操作工勤勤恳恳，要发现腺体的生命秘密，就剖开狗，割掉腺体，或扎住腺管，或切断神经，从而从反面学到：我们生命力的主管们并不经由神经进行它们不停的对话；又从正面学到：一条惨遭摧残的狗能死得多惨——留给我们去推想：倘若我们舍不得把几尼奉送给哈利街，我们多半也会照样完蛋。洛伦兹·奥肯为弄清圣灵的动静而*拼命思想*，从而对我们理解未受摧残的生灵，作出了极端重要的贡献。那个科学到看出圣灵是桩科学事实的人，轻而易举地跑到了那班只会对它犯罪的死脑筋前头。可见我叔叔讥笑进化，是把背朝着一群非常可敬的人；倘若有人向他指出他犯下的这个语病，他多半会当场悔过道歉。
+更有甚者，信教的人尽可以自称进化论的先驱。魏斯曼虽是新达尔文主义者，也在他的《进化史》里用长长的篇幅论述洛伦兹·奥肯1809年出版的自然哲学。奥肯把自然科学定义为「圣灵在世上永恒变化的科学」。他的宗教引他上了正路，不但领他用抽象的词句想出了一整套进化方案，还指引他放出一记科学上漂亮的好箭，把他射进了魏斯曼的射程。他不但把一切生命形态由之发展的原始物质定义为原生质——他称之为原生黏液（*Urschleim*）——而且当真宣告这黏液取小泡的形态，宇宙便是由这些小泡筑成的。这就是现代的细胞形态学：一位宗教思想家早在显微镜和解剖刀把它强加给一班不会思想、没有宗教、只会实验室的操作工之前，就把它猜中了。那些操作工勤勤恳恳，要发现腺体的生命秘密，就剖开狗，割掉腺体，或扎住腺管，或切断神经，从而从反面学到：我们生命力的主管们并不经由神经进行它们不停的对话；又从正面学到：一条惨遭摧残的狗能死得多惨——留给我们去推想：倘若我们舍不得把几尼奉送给哈利街，我们多半也会照样完蛋。洛伦兹·奥肯为弄清圣灵的动静而*拼命思想*，从而对我们理解未受摧残的生灵，作出了极端重要的贡献。那个科学到看出圣灵是桩科学事实的人，轻而易举地跑到了那班只会对它犯罪的死脑筋前头。可见我叔叔讥笑进化，是把背朝着一群非常可敬的人；倘若有人向他指出他犯下的这个语病，他多半会当场悔过道歉。
 
 ===Original===
 
@@ -356,20 +289,16 @@ The metaphysical side of Evolution was thus no novelty when Darwin arrived. Had 
 
 ===Chinese===
 
-可见，进化在形而上学方面，到达尔文来时早已不是新闻。就算没有奥肯，也还有千百万从小受教养相信我们被一股叫作“上帝的意志”的力量不断向上推的人。1819年，叔本华发表了他的《作为意志的世界》，那是拉马克自然史在形而上学上的对应物：它证明进化背后的推动力是一种求生的意志——而且，如基督早已说过的，求更丰盛地活。更早的哲学家们，从柏拉图到莱布尼茨，则一直使人心胸敞开，容得下“宇宙是同一个观念，隐在它一切可感知的形变背后”这个思想。
+可见，进化在形而上学方面，到达尔文来时早已不是新闻。就算没有奥肯，也还有千百万从小受教养相信我们被一股叫作「上帝的意志」的力量不断向上推的人。1819年，叔本华发表了他的《作为意志的世界》，那是拉马克自然史在形而上学上的对应物：它证明进化背后的推动力是一种求生的意志——而且，如基督早已说过的，求更丰盛地活。更早的哲学家们，从柏拉图到莱布尼茨，则一直使人心胸敞开，容得下「宇宙是同一个观念，隐在它一切可感知的形变背后」这个思想。
 
 ### Corrected Dates for the Discovery of Evolution / 进化发现日期的勘正
-
-### Corrected Dates for the Discovery of Evolution /
-
-### Corrected Dates for the Discovery of Evolution / 
 ===Original===
 
 All this, remember, is the state of things in the pre-Darwin period, which so many of us still think of as a pre-evolutionary period. Evolutionism was the rage before Queen Victoria came to the throne. To fix this chronology, let me repeat the story told by Weismann of the July revolution in Paris in 1830, when the French got rid of Charles the Tenth. Goethe was then still living; and a French friend of his called on him and found him wildly excited. “What do you think of the great event?” said Goethe. “The volcano is in eruption; and all is in flames. There can no longer be discussion with closed doors.” The Frenchman replied that no doubt it was a terrible business; but what could they expect with such a ministry and such a king? “Stuff!” said Goethe: “I am not thinking of these people at all, but of the open rupture in the French Academy between Cuvier and St. Hilaire. It is of the utmost importance to science,” The rupture Goethe meant was about Evolution, Cuvier contending that there were four species, and St. Hilaire that there was only one.
 
 ===Chinese===
 
-要知道，这一切都还是达尔文之前那个时期的行情——我们当中有许多人至今还把那个时期当成进化论之前的时期。早在维多利亚女王登基以前，进化论就风行过一阵。为了把这张年表钉牢，让我把魏斯曼讲的一个故事再说一遍：1830年巴黎的七月革命，法国人在那一年赶走了查理十世。歌德当时还在世。他的一位法国朋友去看他，发现他激动得几乎发狂。“您怎么看这件大事？”歌德说。“火山喷发了；四处一片火海。再不能关起门来讨论了。”法国人回答说，这无疑是一桩可怕的事；可是有这样一届内阁、这样一位国王，还能指望什么呢？“胡扯！”歌德说，“我压根儿不是在想这些人，我想的是法兰西科学院里居维叶同圣伊莱尔的公开决裂。这事对科学至关重要。”歌德说的那场决裂，正是为了进化问题：居维叶坚称有四个物种，圣伊莱尔坚称只有一个。
+要知道，这一切都还是达尔文之前那个时期的行情——我们当中有许多人至今还把那个时期当成进化论之前的时期。早在维多利亚女王登基以前，进化论就风行过一阵。为了把这张年表钉牢，让我把魏斯曼讲的一个故事再说一遍：1830年巴黎的七月革命，法国人在那一年赶走了查理十世。歌德当时还在世。他的一位法国朋友去看他，发现他激动得几乎发狂。「您怎么看这件大事？」歌德说。「火山喷发了；四处一片火海。再不能关起门来讨论了。」法国人回答说，这无疑是一桩可怕的事；可是有这样一届内阁、这样一位国王，还能指望什么呢？「胡扯！」歌德说，「我压根儿不是在想这些人，我想的是法兰西科学院里居维叶同圣伊莱尔的公开决裂。这事对科学至关重要。」歌德说的那场决裂，正是为了进化问题：居维叶坚称有四个物种，圣伊莱尔坚称只有一个。
 
 ===Original===
 
@@ -379,22 +308,18 @@ With all his attention bent in this new direction, Darwin soon noticed that a go
 
 ===Chinese===
 
-从1830年——那一年达尔文还是个看上去毫不起眼的二十一岁小伙子——直到1859年他凭《物种起源》把世界翻转过来，进化论闹了一场萧条。第一代热心人上了年纪，相继凋零；他们的后继者所受的教导，和爱德华六世当年所受的一样出自《创世记》（说起来，爱德华七世又何尝不是）。知道这套理论的人当中，没有谁再往里添过一点东西。这场萧条不但加深了达尔文重新把这门学问推到前台时那种全然崭新的印象，多半还使他看不出前人——连他自己的祖父——已经做下了多少，以致被人指责对祖父不公。再说，他也并不真是在继承家业。他是个全然独创的研究者；而且他走的是一条新路子，这一点我们随后就会看到。何况，身为一个务实的博物学家，他对1790至1830年间自然神论者那类多少带点神秘气的智识玄想，本来也不大会放在眼里。那时的科学工作者早对自然神论厌倦透顶。他们已把“伟大第一因”这个谜当作无解而撇下，并且据此自称不可知论者。他们已从“事物为何存在”这个无从索解的问题上转过身去，改做实证的苦工：查明世界上真正在发生着什么，以及它究竟是怎样发生的。
+从1830年——那一年达尔文还是个看上去毫不起眼的二十一岁小伙子——直到1859年他凭《物种起源》把世界翻转过来，进化论闹了一场萧条。第一代热心人上了年纪，相继凋零；他们的后继者所受的教导，和爱德华六世当年所受的一样出自《创世记》（说起来，爱德华七世又何尝不是）。知道这套理论的人当中，没有谁再往里添过一点东西。这场萧条不但加深了达尔文重新把这门学问推到前台时那种全然崭新的印象，多半还使他看不出前人——连他自己的祖父——已经做下了多少，以致被人指责对祖父不公。再说，他也并不真是在继承家业。他是个全然独创的研究者；而且他走的是一条新路子，这一点我们随后就会看到。何况，身为一个务实的博物学家，他对1790至1830年间自然神论者那类多少带点神秘气的智识玄想，本来也不大会放在眼里。那时的科学工作者早对自然神论厌倦透顶。他们已把「伟大第一因」这个谜当作无解而撇下，并且据此自称不可知论者。他们已从「事物为何存在」这个无从索解的问题上转过身去，改做实证的苦工：查明世界上真正在发生着什么，以及它究竟是怎样发生的。
 
-把全部注意力转向这个新方向之后，达尔文很快就注意到：有不少事情正在以全然不带神秘、甚至毫无意义的方式发生着，而上一辈好作思辨的自然神论进化论者对这些几乎全无理会。如今，当我们怀着厌倦的憎恶和幻灭，从新达尔文主义和机械论转向活力论和创造进化时，实在难以想象，达尔文的这一新转向当年怎么会叫他的同代人觉得刺激、觉得惬意，尤其是觉得有望。因此，让我来描述一个场面，多少唤回一点那时的空气——这场面极能代表当年种种迷信，而我在其中扮演了一个当时被认为说不出口地骇人的角色。
+把全部注意力转向这个新方向之后，达尔文很快就注意到：有不少事情正在以全然不带神秘、甚至毫无意义的方式发生着，而上一辈好作思辨的自然神论进化论者对这些几乎全无理会。如今，当我们怀着厌倦的憎恶和幻灭，从新达尔文主义和机械论转向活力论和创造进化论时，实在难以想象，达尔文的这一新转向当年怎么会叫他的同代人觉得刺激、觉得惬意，尤其是觉得有望。因此，让我来描述一个场面，多少唤回一点那时的空气——这场面极能代表当年种种迷信，而我在其中扮演了一个当时被认为说不出口地骇人的角色。
 
 ### Defying the Lightning: A Frustrated Experiment / 向闪电叫板：一次受挫的实验
-
-### Defying the Lightning: A Frustrated Experiment /
-
-### Defying the Lightning: A Frustrated Experiment / 
 ===Original===
 
 One evening in 1878 or thereabouts, I, being then in my earliest twenties, was at a bachelor party of young men of the professional class in the house of a doctor in the Kensingtonian quarter of London. They fell to talking about religious revivals; and an anecdote was related of a man who, having incautiously scoffed at the mission of Messrs. Moody and Sankey, a then famous firm of American evangelists, was subsequently carried home on a shutter, slain by divine vengeance as a blasphemer. A timid minority, without quite venturing to question the truth of the incident﻿—for they naturally did not care to run the risk of going home on shutters themselves﻿—nevertheless showed a certain disposition to cavil at those who exulted in it; and something approaching to an argument began. At last it was alleged by the most evangelical of the disputants that Charles Bradlaugh, the most formidable atheist on the Secularist platform, had taken out his watch publicly and challenged the Almighty to strike him dead in five minutes if he really existed and disapproved of atheism. The leader of the cavillers, with great heat, repudiated this as a gross calumny, declaring that Bradlaugh had repeatedly and indignantly contradicted it, and implying that the atheist champion was far too pious a man to commit such a blasphemy. This exquisite confusion of ideas roused my sense of comedy. It was clear to me that the challenge attributed to Charles Bradlaugh was a scientific experiment of a quite simple, straightforward, and proper kind to ascertain whether the expression of atheistic opinions really did involve any personal risk. It was certainly the method taught in the Bible, Elijah having confuted the prophets of Baal in precisely that way, with every circumstance of bitter mockery of their god when he failed to send down fire from heaven. Accordingly I said that if the question at issue were whether the penalty of questioning the theology of Messrs. Moody and Sankey was to be struck dead on the spot by an incensed deity, nothing could effect a more convincing settlement of it than the very obvious experiment attributed to Mr. Bradlaugh, and that consequently if he had not tried it, he ought to have tried it. The omission, I added, was one which could easily be remedied there and then, as I happened to share Mr.
 
 ===Chinese===
 
-1878年前后一个晚上，我那年才二十出头，在伦敦肯辛顿一带一位医生家里参加职业阶层青年的一场单身汉聚会。他们谈起宗教复兴运动；有人讲了一桩轶闻，说有个人不慎嘲笑了穆迪与桑基两位先生的布道事业——那是当年一家大名鼎鼎的美国福音派商号——随后便被人用百叶窗抬回家，作为渎神者被天雷殛毙了。一小撮胆子小的，虽不敢当真质疑这件事的真假——他们自然不想冒自己也被人用百叶窗抬回家的风险——却对那些乐得拍手的人露出几分想挑刺的意思；于是一场近乎争论的东西开场了。到后来，争论者当中最福音派的一位断言：查尔斯·布拉德洛（Charles Bradlaugh）——世俗主义讲坛上最厉害的无神论者——曾当众掏出怀表，向全能者叫板：倘若他真存在、真不赞成无神论，就请在五分钟内把他打死。挑刺一伙的首领大为激愤，斥之为无耻谰言，说布拉德洛已一再愤然辟谣，并暗示这位无神论主将是个极其虔诚的人，断不会犯这等渎神之罪。这团精妙的观念乱麻唤起了我的喜剧感。在我看来，安到查尔斯·布拉德洛头上的那个挑战，是一次十分简单、直截了当而且正当的科学实验，为的是查明发表无神论见解是否当真伴有人身危险。这无疑也是《圣经》里教的方法：以利亚正是这样驳倒巴力众先知的，而且当他们的神未能从天上降火时，还把他们的神狠狠挖苦了个够。于是我说，倘若争的是“质疑穆迪与桑基两位先生的神学，会不会当场被一位盛怒的神明打死”这个问题，那么天下再没有比那个安在布拉德洛先生头上的、一望而知的实验更能叫人心服的了；所以，他若没有试过，他就该试。这个缺漏，我又说，当场就可以补上，因为碰巧在这件事上，我同布拉德洛先生的看法完全一致。
+1878年前后一个晚上，我那年才二十出头，在伦敦肯辛顿一带一位医生家里参加职业阶层青年的一场单身汉聚会。他们谈起宗教复兴运动；有人讲了一桩轶闻，说有个人不慎嘲笑了穆迪与桑基两位先生的布道事业——那是当年一家大名鼎鼎的美国福音派商号——随后便被人用百叶窗抬回家，作为渎神者被天雷殛毙了。一小撮胆子小的，虽不敢当真质疑这件事的真假——他们自然不想冒自己也被人用百叶窗抬回家的风险——却对那些乐得拍手的人露出几分想挑刺的意思；于是一场近乎争论的东西开场了。到后来，争论者当中最福音派的一位断言：查尔斯·布拉德洛（Charles Bradlaugh）——世俗主义讲坛上最厉害的无神论者——曾当众掏出怀表，向全能者叫板：倘若他真存在、真不赞成无神论，就请在五分钟内把他打死。挑刺一伙的首领大为激愤，斥之为无耻谰言，说布拉德洛已一再愤然辟谣，并暗示这位无神论主将是个极其虔诚的人，断不会犯这等渎神之罪。这团精妙的观念乱麻唤起了我的喜剧感。在我看来，安到查尔斯·布拉德洛头上的那个挑战，是一次十分简单、直截了当而且正当的科学实验，为的是查明发表无神论见解是否当真伴有人身危险。这无疑也是《圣经》里教的方法：以利亚正是这样驳倒巴力众先知的，而且当他们的神未能从天上降火时，还把他们的神狠狠挖苦了个够。于是我说，倘若争的是「质疑穆迪与桑基两位先生的神学，会不会当场被一位盛怒的神明打死」这个问题，那么天下再没有比那个安在布拉德洛先生头上的、一望而知的实验更能叫人心服的了；所以，他若没有试过，他就该试。这个缺漏，我又说，当场就可以补上，因为碰巧在这件事上，我同布拉德洛先生的看法完全一致。
 
 ===Original===
 
@@ -409,17 +334,13 @@ The effect was electrical. Neither sceptics nor devotees were prepared to abide 
 效果如同电击。怀疑派也好，虔信派也好，谁都没打算听任实验做出结果来。我劝虔信的人放心信赖他们那位神明掷雷的准头，信赖他明辨无辜与有罪的公道：白费唇舌。我呼吁怀疑的人接受怀疑主义的逻辑结论：也白费唇舌——很快就见分晓了：一牵扯到霹雳，世上就没有怀疑派了。主人眼见这句大不敬的挑战一出口，客人们就要夺门而散，撇下他独自陪着一个已判死刑、五分钟后就要伏诛的孤零零的异教徒，急忙出面禁止这项实验，同时恳请大家换个话题。我自然从命，却忍不住议论了一句：可怕的话虽不曾出口，可这个念头既已在我心里成形，封住嘴巴是不是就能免掉后果，实在大可怀疑。不过其余诸位似乎都觉得，这局牌到底还是会照规矩打，只要我什么都不说，我心里想些什么无关紧要。只有那位福音派的首领，我看，有点神不守舍，直到五分钟过去，天色依旧风平浪静。
 
 ### In Quest of the First Cause / 追寻第一因
-
-### In Quest of the First Cause /
-
-### In Quest of the First Cause / 
 ===Original===
 
 Another reminiscence. In those days we thought in terms of time and space, of cause and effect, as we still do; but we do not now demand from a religion that it shall explain the universe completely in terms of cause and effect, and present the world to us as a manufactured article and as the private property of its Manufacturer. We did then. We were invited to pity the delusion of certain heathens who held that the world is supported by an elephant who is supported by a tortoise. Muhammad decided that the mountains are great weights to keep the world from being blown away into space. But we refuted these orientals by asking triumphantly what the tortoise stands on? Freethinkers asked which came first: the owl or the egg. Nobody thought of saying that the ultimate problem of existence, being clearly insoluble and even unthinkable on causation lines, could not be a causation problem. To pious people this would have been flat atheism, because they assumed that God must be a Cause, and sometimes called him The Great First Cause, or, in still choicer language, The Primal Cause. To the Rationalists it would have been a renunciation of reason. Here and there a man would confess that he stood as with a dim lantern in a dense fog, and could see but a little way in any direction into infinity. But he did not really believe that infinity was infinite or that the eternal was also sempiternal: he assumed that all things, known and unknown, were caused.
 
 ===Chinese===
 
-再讲一段回忆。那些年月，我们用时间与空间、原因与结果来思考，今天也还是如此；只是今天我们不再要求一种宗教用因果把宇宙解释个通透，不再要它把世界当作一件制成品、当作其制造者的私产呈交给我们。当年我们却要。人家还请我们去怜悯某些异教徒的妄想，他们说世界由一头大象驮着，象又由一只龟驮着。穆罕默德断定群山是压分量的大秤砣，免得世界被吹进太空里去。可我们用一声得胜的反问驳倒了这些东方人：那龟站在什么上头？自由思想家们问：先有猫头鹰还是先有蛋？谁也不曾想到这样说：存在的终极问题，既然明明白白循因果的思路既无解又无从想起，那它压根儿就不是一个因果问题。在虔敬的人听来，这话等于赤裸裸的无神论，因为他们认定上帝必定是一个原因，有时还称他为“伟大第一因”，或者用更考究的字眼，“元初因”。在理性主义者听来，这话则是背弃理性。偶尔有一个人肯承认：自己好比提着一盏昏暗的灯笼站在浓雾里，朝哪个方向都只能望进无穷里的一小段。可他并不真信无穷是无穷的，也不真信永恒同时是无尽绵延的：他认定万事万物，无论已知的未知的，都各有其因。
+再讲一段回忆。那些年月，我们用时间与空间、原因与结果来思考，今天也还是如此；只是今天我们不再要求一种宗教用因果把宇宙解释个通透，不再要它把世界当作一件制成品、当作其制造者的私产呈交给我们。当年我们却要。人家还请我们去怜悯某些异教徒的妄想，他们说世界由一头大象驮着，象又由一只龟驮着。穆罕默德断定群山是压分量的大秤砣，免得世界被吹进太空里去。可我们用一声得胜的反问驳倒了这些东方人：那龟站在什么上头？自由思想家们问：先有猫头鹰还是先有蛋？谁也不曾想到这样说：存在的终极问题，既然明明白白循因果的思路既无解又无从想起，那它压根儿就不是一个因果问题。在虔敬的人听来，这话等于赤裸裸的无神论，因为他们认定上帝必定是一个原因，有时还称他为「伟大第一因」，或者用更考究的字眼，「元初因」。在理性主义者听来，这话则是背弃理性。偶尔有一个人肯承认：自己好比提着一盏昏暗的灯笼站在浓雾里，朝哪个方向都只能望进无穷里的一小段。可他并不真信无穷是无穷的，也不真信永恒同时是无尽绵延的：他认定万事万物，无论已知的未知的，都各有其因。
 
 ===Original===
 
@@ -427,7 +348,7 @@ Hence it was that I found myself one day towards the end of the eighteen-seventi
 
 ===Chinese===
 
-因此，七十年代末的一天，我发现自己坐在老布朗普顿礼拜堂的一间小室里，同阿迪斯神父辩论；他是被羊群里的某一位请来设法劝我皈依罗马天主教的。宇宙存在着，神父说：总得有人把它造出来。倘若那“有人”存在着，我说，也总得有人把他造出来。为了辩论起见，这我承认，那位奥拉托利会士说。我给你承认一个造上帝的。我给你承认一个造“造上帝者”的。你要多长一串制造者，我都给你承认；可是无穷的制造者既不可思议又嫌浪费：信第一号并不比信第五万号或五千万号容易；既然你想绕到他背后去也除不掉你的逻辑困难，何不干脆接受第一号，就此打住？恕我直言，我说，我相信宇宙自己造出了自己，同相信宇宙的制造者自己造出了自己一样容易；说实在的还容易得多；因为宇宙明明白白存在着，而且一边走下去还一边不断造着自己，而它的制造者不过是一个假设。当然，顺着这些思路我们再也走不下去了。他站起身来，说我们像两个拉大锯的人，他把锯推过去，我把锯拉回来，什么也没锯着；可是等话题丢开、我们正穿过食堂的时候，他又回头补了一句：他要是丢了信仰，就会发疯。我呢，正仗着青年人那种结实的没心没肺和一副喜剧心肠，只觉得浑身舒坦，也照实说了；虽然他那显而易见的诚恳，也叫我为之一动。
+因此，七十年代末的一天，我发现自己坐在老布朗普顿礼拜堂的一间小室里，同阿迪斯神父辩论；他是被羊群里的某一位请来设法劝我皈依罗马天主教的。宇宙存在着，神父说：总得有人把它造出来。倘若那「有人」存在着，我说，也总得有人把他造出来。为了辩论起见，这我承认，那位奥拉托利会士说。我给你承认一个造上帝的。我给你承认一个造「造上帝者」的。你要多长一串制造者，我都给你承认；可是无穷的制造者既不可思议又嫌浪费：信第一号并不比信第五万号或五千万号容易；既然你想绕到他背后去也除不掉你的逻辑困难，何不干脆接受第一号，就此打住？恕我直言，我说，我相信宇宙自己造出了自己，同相信宇宙的制造者自己造出了自己一样容易；说实在的还容易得多；因为宇宙明明白白存在着，而且一边走下去还一边不断造着自己，而它的制造者不过是一个假设。当然，顺着这些思路我们再也走不下去了。他站起身来，说我们像两个拉大锯的人，他把锯推过去，我把锯拉回来，什么也没锯着；可是等话题丢开、我们正穿过食堂的时候，他又回头补了一句：他要是丢了信仰，就会发疯。我呢，正仗着青年人那种结实的没心没肺和一副喜剧心肠，只觉得浑身舒坦，也照实说了；虽然他那显而易见的诚恳，也叫我为之一动。
 
 ===Original===
 
@@ -435,13 +356,9 @@ These two anecdotes are superficially trivial and even comic; but there is an ab
 
 ===Chinese===
 
-这两段轶事，表面上是琐屑的，甚至是滑稽的；底下却是一口恐怖的深渊。它们揭示出一种境况，其非宗教达到了这步田地：宗教只剩下一个育儿室妖怪的信仰，而其不济又由一件逻辑上的小玩具来演示——妖怪也罢，两难推理也罢，都同宗教毫不相干，也都不够分量，蒙不倒也搅不乱任何一个受过像样教育的六岁以上的孩子。你简直不知道哪一样更骇人：是轻信之卑贱，还是怀疑之轻浮。结局是必然的。凡是头脑够硬、吓不倒的人，都被撇在空洞而鄙夷的否定里搁了浅，真要同人争起来，便同我同阿迪斯神父那样争。可他们的处境在理智上并不舒服。有位议员反对查尔斯·布拉德洛进入议会时，道出了这种不安：“见鬼，一个人总得信点什么，或者信什么人。”把妖怪扔进垃圾箱是容易的；可世界——我们这一角宇宙——看上去仍不像一场纯粹的偶然：它四面八方都摆着设计的证据。它背后有心思，有目的。用那位反布拉德洛议员的话来说：那个“什么”背后总得有个“谁”：哪个无神论者也迈不过这道坎。
+这两段轶事，表面上是琐屑的，甚至是滑稽的；底下却是一口恐怖的深渊。它们揭示出一种境况，其非宗教达到了这步田地：宗教只剩下一个育儿室妖怪的信仰，而其不济又由一件逻辑上的小玩具来演示——妖怪也罢，两难推理也罢，都同宗教毫不相干，也都不够分量，蒙不倒也搅不乱任何一个受过像样教育的六岁以上的孩子。你简直不知道哪一样更骇人：是轻信之卑贱，还是怀疑之轻浮。结局是必然的。凡是头脑够硬、吓不倒的人，都被撇在空洞而鄙夷的否定里搁了浅，真要同人争起来，便同我同阿迪斯神父那样争。可他们的处境在理智上并不舒服。有位议员反对查尔斯·布拉德洛进入议会时，道出了这种不安：「见鬼，一个人总得信点什么，或者信什么人。」把妖怪扔进垃圾箱是容易的；可世界——我们这一角宇宙——看上去仍不像一场纯粹的偶然：它四面八方都摆着设计的证据。它背后有心思，有目的。用那位反布拉德洛议员的话来说：那个「什么」背后总得有个「谁」：哪个无神论者也迈不过这道坎。
 
 ### Paley’s Watch / 佩利的钟表
-
-### Paley’s Watch /
-
-### Paley’s Watch / 
 ===Original===
 
 Paley had put the argument in an apparently unanswerable form. If you found a watch, full of mechanism exquisitely adapted to produce a series of operations all leading to the fulfilment of one central purpose of measuring for mankind the march of the day and night, could you believe that it was not the work of a cunning artificer who had designed and contrived it all to that end? And here was a far more wonderful thing than a watch, a man with all his organs ingeniously contrived, cords and levers, girders and kingposts, circulating systems of pipes and valves, dialysing membranes, chemical retorts, carburettors, ventilators, inlets and outlets, telephone transmitters in his ears, light recorders and lenses in his eye: was it conceivable that this was the work of chance? that no artificer had wrought here? that there was no purpose in this, no design, no guiding intelligence? The thing was incredible. In vain did Helmholtz declare that “the eye has every possible defect that can be found in an optical instrument, and even some peculiar to itself,” and that “if an optician tried to sell me an instrument which had all these defects I should think myself quite justified in blaming his carelessness in the strongest terms, and sending him back his instrument.” To discredit the optician’s skill was not to get rid of the optician. The eye might not be so cleverly made as Paley thought, but it was made somehow, by somebody.
@@ -450,22 +367,18 @@ And then my argument with Father Addis began all over again. It was easy enough 
 
 ===Chinese===
 
-佩利曾把这套论证摆成一个看似无法驳倒的形式。假如你捡到一块表，里面满是机关，件件精巧地配合起来，做出一连串动作，全部引向一个中心目的——替人类量度昼夜的行程——你能相信它不是一位巧匠为着这个目的设计筹划出来的作品吗？而这儿有一件比钟表奇妙得多的东西：一个人，一身器官安排得处处见巧思——索缆与杠杆、桁架与主柱、循环不息的管道阀门系统、渗析的薄膜、化学蒸馏釜、汽化器、通风机、进气口与出气口、耳朵里的电话送话器、眼睛里的感光器和镜片：说这是偶然的作品，可想得到吗？说这里没有匠人动过手？说这里面没有目的、没有设计、没有指引的智力？这无法令人相信。亥姆霍兹宣称“眼睛具备光学仪器可能有的全部缺陷，甚至还有几种为它所独有的缺陷”，还说“倘若一位光学仪器商想卖给我一台毛病一应俱全的仪器，我会认为自己完全有理由用最严厉的字句责备他的粗心大意，并把仪器退还给他”——全都白说。抹黑光学师的手艺，除不掉光学师。眼睛也许不像佩利想的造得那么巧，可它总归是造出来的，总有某个谁来造。
+佩利曾把这套论证摆成一个看似无法驳倒的形式。假如你捡到一块表，里面满是机关，件件精巧地配合起来，做出一连串动作，全部引向一个中心目的——替人类量度昼夜的行程——你能相信它不是一位巧匠为着这个目的设计筹划出来的作品吗？而这儿有一件比钟表奇妙得多的东西：一个人，一身器官安排得处处见巧思——索缆与杠杆、桁架与主柱、循环不息的管道阀门系统、渗析的薄膜、化学蒸馏釜、汽化器、通风机、进气口与出气口、耳朵里的电话送话器、眼睛里的感光器和镜片：说这是偶然的作品，可想得到吗？说这里没有匠人动过手？说这里面没有目的、没有设计、没有指引的智力？这无法令人相信。亥姆霍兹宣称「眼睛具备光学仪器可能有的全部缺陷，甚至还有几种为它所独有的缺陷」，还说「倘若一位光学仪器商想卖给我一台毛病一应俱全的仪器，我会认为自己完全有理由用最严厉的字句责备他的粗心大意，并把仪器退还给他」——全都白说。抹黑光学师的手艺，除不掉光学师。眼睛也许不像佩利想的造得那么巧，可它总归是造出来的，总有某个谁来造。
 
-于是，我同阿迪斯神父的那场辩论又从头开了场。说人人自己造自己的眼睛，这话足够容易：胚胎学家们实际上还当场捉过他现行。可是，怂恿他去造的那个明明白白的目的，又怎么说？他若不是为了扩展自己的意识、知识和力量，为什么要看？那个目的到处都在起作用，必定比那个单枪匹马造眼睛的人大。只有最蠢的揭黑幕者们才会看不见这一点，甚至不能把它当作自己意识的一部分加以体认。然而一承认它，就好像要把妖怪请回来似的：我们竟把“妖怪存在”的信仰，同“宇宙中存在设计”的信仰，缠到了如此难分难解的地步。
+于是，我同阿迪斯神父的那场辩论又从头开了场。说人人自己造自己的眼睛，这话足够容易：胚胎学家们实际上还当场捉过他现行。可是，怂恿他去造的那个明明白白的目的，又怎么说？他若不是为了扩展自己的意识、知识和力量，为什么要看？那个目的到处都在起作用，必定比那个单枪匹马造眼睛的人大。只有最蠢的揭黑幕者们才会看不见这一点，甚至不能把它当作自己意识的一部分加以体认。然而一承认它，就好像要把妖怪请回来似的：我们竟把「妖怪存在」的信仰，同「宇宙中存在设计」的信仰，缠到了如此难分难解的地步。
 
 ### The Irresistible Cry of Order, Order! / “秩序，秩序！”的不可抗拒呼声
-
-### The Irresistible Cry of Order, Order! /
-
-### The Irresistible Cry of Order, Order! / 
 ===Original===
 
 Our scornful young scientific and philosophic lions of today must not blame the Church of England for this confusion of thought. In 1562 the Church, in convocation in London “for the avoiding of diversities of opinions and for the establishment of consent touching true religion,” proclaimed in their first utterance, and as an Article of Religion, that God is “without body, parts, or passions,” or, as we say, an *Elan Vital* or Life Force. Unfortunately neither parents, parsons, nor pedagogues could be induced to adopt that article. St. John might say that “God is spirit” as pointedly as he pleased; our Sovereign Lady Elizabeth might ratify the Article again and again; serious divines might feel as deeply as they could that a God with body, parts, and passions could be nothing but an anthropomorphic idol: no matter: people at large could not conceive a God who was not anthropomorphic: they stood by the Old Testament legends of a God whose parts had been seen by one of the patriarchs, and finally set up as against the Church a God who, far from being without body, parts, or passions, was composed of nothing else, and of very evil passions too. They imposed this idol in practice on the Church itself, in spite of the First Article, and thereby homeopathically produced the atheist, whose denial of God was simply a denial of the idol and a demonstration against an unbearable and most unchristian idolatry. The idol was, as Shelley had been expelled from Oxford for pointing out, an almighty fiend, with a petty character and unlimited power, spiteful, cruel, jealous, vindictive, and physically violent. The most villainous schoolmasters, the most tyrannical parents, fell far short in their attempts to imitate it. But it was not its social vices that brought it low. What made it scientifically intolerable was that it was ready at a moment’s notice to upset the whole order of the universe on the most trumpery provocation, whether by stopping the sun in the valley of Ajalon or sending an atheist home dead on a shutter (the shutter was indispensable because it marked the utter unpreparedness of the atheist, who, unable to save himself by a deathbed repentance, was subsequently roasted through all eternity in blazing brimstone). It was this disorderliness, this refusal to obey its own laws of nature, that created a scientific need for its destruction.
 
 ===Chinese===
 
-今天我们这些傲视一切的青年科学界与哲学界雄狮，可别把这团思想混乱记在英国国教会账上。1562年，教会在伦敦的教士会议上，“为避免意见纷歧，并为确立关乎真宗教的一致同意”，在头一篇文告里、以一条宗教信条的身份宣布：上帝“无形体、无部分、无激情”——或者照我们的说法，是一种生命冲力（Elan Vital），即生命力。不幸的是，做父母的、做牧师的、做教书先生的，一个也不肯采纳那一条。圣约翰尽可以随他喜欢，要多着力就多着力地说“上帝是灵”；我们至尊的伊丽莎白女主尽可以一再批准那条信纲；严肃的神学家们尽可以深深地觉得，一位有身体、有部分、有激情的上帝只能是拟人的偶像：全然无用：大众设想不出一位不拟人的上帝：他们死守着旧约的传说——有位族长亲眼见过上帝的部分——终于竖起了一位与教会作对的上帝：他非但谈不上无形体、无部分、无激情，简直除了形体、部分、激情之外一无所有，而且激情还坏得很。他们实际上把这尊偶像强加给了教会本身，全然不顾第一条信纲，从而以顺势疗法的方式制造出无神论者——无神论者否认上帝，无非是否认这尊偶像，是对一种叫人无法忍受、极不基督徒的偶像崇拜的抗议。这尊偶像，正如雪莱因指出这一点而被牛津开除的那样，是一位全能的恶魔：器量褊狭而权力无限，怀恨、残忍、嫉妒、眦睚必报，还动辄动粗。最恶毒的校长、最暴虐的父母，模仿起他来都差得远。可是把它拉下马的，并不是它在世风上的这些恶德。使它在科学上无法容忍的是：单为一点最不值钱的口实，它就随时准备把整个宇宙的秩序掀翻，不论是叫太阳停在亚雅仑谷，还是叫一个无神论者死在百叶窗上抬回家（百叶窗必不可少，因为它标明那位无神论者毫无准备，来不及用临终忏悔自救，随后便在熊熊燃烧的硫磺火里永世被烤）。正是这种无秩序、这种拒不遵守自己立下的自然法则，造成了科学上必须除掉它的需要。
+今天我们这些傲视一切的青年科学界与哲学界雄狮，可别把这团思想混乱记在英国国教会账上。1562年，教会在伦敦的教士会议上，「为避免意见纷歧，并为确立关乎真宗教的一致同意」，在头一篇文告里、以一条宗教信条的身份宣布：上帝「无形体、无部分、无激情」——或者照我们的说法，是一种生命冲力（*Elan Vital*），即生命力（Life Force）。不幸的是，做父母的、做牧师的、做教书先生的，一个也不肯采纳那一条。圣约翰尽可以随他喜欢，要多着力就多着力地说「上帝是灵」；我们至尊的伊丽莎白女主尽可以一再批准那条信纲；严肃的神学家们尽可以深深地觉得，一位有身体、有部分、有激情的上帝只能是拟人的偶像：全然无用：大众设想不出一位不拟人的上帝：他们死守着旧约的传说——有位族长亲眼见过上帝的部分——终于竖起了一位与教会作对的上帝：他非但谈不上无形体、无部分、无激情，简直除了形体、部分、激情之外一无所有，而且激情还坏得很。他们实际上把这尊偶像强加给了教会本身，全然不顾第一条信纲，从而以顺势疗法的方式制造出无神论者——无神论者否认上帝，无非是否认这尊偶像，是对一种叫人无法忍受、极不基督徒的偶像崇拜的抗议。这尊偶像，正如雪莱因指出这一点而被牛津开除的那样，是一位全能的恶魔：器量褊狭而权力无限，怀恨、残忍、嫉妒、睚眦必报，还动辄动粗。最恶毒的校长、最暴虐的父母，模仿起他来都差得远。可是把它拉下马的，并不是它在世风上的这些恶德。使它在科学上无法容忍的是：单为一点最不值钱的口实，它就随时准备把整个宇宙的秩序掀翻，不论是叫太阳停在亚雅仑谷，还是叫一个无神论者死在百叶窗上抬回家（百叶窗必不可少，因为它标明那位无神论者毫无准备，来不及用临终忏悔自救，随后便在熊熊燃烧的硫磺火里永世被烤）。正是这种无秩序、这种拒不遵守自己立下的自然法则，造成了科学上必须除掉它的需要。
 
 ===Original===
 
@@ -473,13 +386,9 @@ Science could stand a cruel and unjust god; for nature was full of suffering and
 
 ===Chinese===
 
-科学受得了一位残忍而不公的上帝；因为自然界本来就满是苦难与不公。可是一位无秩序的上帝就受不下了。中世纪曾达成一项妥协，承认宗教与科学两种并行的真理秩序，好让一位经院学者说“二加二等于四”而不至于当异端烧死。可是十九世纪浸泡在一种好管闲事、僭越自大、人人能读能写、在社会与政治上强大得可怕的无知里——那种无知，托马斯·阿奎那想象不到，连罗吉尔·培根也想象不到——根本做不出这么便宜的一项安排；于是科学被一帮顽固的蠢货扼住了喉咙，他们宣称自己对《圣经》的解释绝无谬误，而《圣经》那时不被当作一部文学、甚至不被当作一部书，倒是一半被当作一尊有问必答、一答了结的神谕，一半被当作一件护身符——士兵揣在胸前口袋里，怕鬼的人压在枕头底下。小册子铺子的橱窗里陈列着给弹头打出凹痕的《新约》，那是母亲们送给当兵的儿子、靠它保住性命的礼物；因为当年的前膛枪没法把一颗弹丸射穿那么厚一沓纸页。
+科学受得了一位残忍而不公的上帝；因为自然界本来就满是苦难与不公。可是一位无秩序的上帝就受不下了。中世纪曾达成一项妥协，承认宗教与科学两种并行的真理秩序，好让一位经院学者说「二加二等于四」而不至于当异端烧死。可是十九世纪浸泡在一种好管闲事、僭越自大、人人能读能写、在社会与政治上强大得可怕的无知里——那种无知，托马斯·阿奎那想象不到，连罗吉尔·培根也想象不到——根本做不出这么便宜的一项安排；于是科学被一帮顽固的蠢货扼住了喉咙，他们宣称自己对《圣经》的解释绝无谬误，而《圣经》那时不被当作一部文学、甚至不被当作一部书，倒是一半被当作一尊有问必答、一答了结的神谕，一半被当作一件护身符——士兵揣在胸前口袋里，怕鬼的人压在枕头底下。小册子铺子的橱窗里陈列着给弹头打出凹痕的《新约》，那是母亲们送给当兵的儿子、靠它保住性命的礼物；因为当年的前膛枪没法把一颗弹丸射穿那么厚一沓纸页。
 
 ### The Moment and the Man / 时势与英雄
-
-### The Moment and the Man /
-
-### The Moment and the Man / 
 ===Original===
 
 This superstition of a continual capricious disorder in nature, of a lawgiver who was also a lawbreaker, made atheists in all directions among clever and lightminded people. But atheism did not account for Paley’s watch. Atheism accounted for nothing; and it was the business of science to account for everything that was plainly accountable. Science had no use for mere negation: what was desired by it above all things just then was a demonstration that the evidences of design could be explained without resort to the hypothesis of a personal designer. If only some genius, whilst admitting Paley’s facts, could knock the brains out of Paley by the discovery of a method whereby watches could happen without watchmakers, that genius was assured of such a welcome from the thought of his day as no natural philosopher had ever enjoyed before.
@@ -488,7 +397,7 @@ The time being thus ripe, the genius appeared; and his name was Charles Darwin. 
 
 ===Chinese===
 
-这一种迷信——迷信自然里有一种接连不断、任性使气的无秩序，迷信一位自己便是违法者的立法者——在聪明人和轻浮人当中四处制造出无神论者。可是无神论解释不了佩利的表。无神论什么也解释不了；而把一切显然可以解释的东西都解释出来，正是科学的本分。科学用不着纯粹的否定：它当时最渴望的，是一份证明：证明设计的种种证据，无须求助“存在一位人格化设计者”这一假设，也能解释得通。只要有一位天才，一面承认佩利的事实，一面靠发现一种不用钟表匠也能生出钟表的办法，把佩利的脑袋敲掉，那么这位天才必能享受当世思想界空前未有的欢迎。
+这一种迷信——迷信自然里有一种接连不断、任性使气的无秩序，迷信一位自己便是违法者的立法者——在聪明人和轻浮人当中四处制造出无神论者。可是无神论解释不了佩利的表。无神论什么也解释不了；而把一切显然可以解释的东西都解释出来，正是科学的本分。科学用不着纯粹的否定：它当时最渴望的，是一份证明：证明设计的种种证据，无须求助「存在一位人格化设计者」这一假设，也能解释得通。只要有一位天才，一面承认佩利的事实，一面靠发现一种不用钟表匠也能生出钟表的办法，把佩利的脑袋敲掉，那么这位天才必能享受当世思想界空前未有的欢迎。
 
 时机既已成熟，天才应运而出；他的名字叫查尔斯·达尔文。那么，达尔文到底发现了什么呢？
 
@@ -498,7 +407,7 @@ Here, I am afraid, I shall require once more the assistance of the giraffe, or, 
 
 ===Chinese===
 
-说到这里，恐怕我又得请长颈鹿帮忙了；在鼎鼎大名的布丰的时代，它叫作“驼豹”（孩子们叫它“骆驼豹”）。我不记得这头牲畜是怎样在进化论战里自封了例证的；反正当年谁也躲不开它；而我又老派得可以，如今照样躲不开它。它那长脖子是怎么来的？拉马克会说：靠一心够树上高处的嫩叶，试着试着，直到把需要的那段脖子“想”了出来。另一个答案也有可能：某位史前畜牧人想造出一件天然奇物，专挑他寻得到的脖子最长的牲口配种，直到最后靠有意选择育出一种脖子长得反常的动物，正如赛马或扇尾鸽就是这般育出来的。这两种解释，你会注意到，都离不开意识、意志、设计、目的——要么在动物自己身上，要么在支配它命运的一个更高智慧身上。达尔文指出——达尔文那桩著名的发现，有此而已，别无其他——还有第三种解释可以成立：它既不必动物有意志，也不必任何人有目的或设计。你的脖子若短得够不着吃的，你就死。一切以树叶为生的幸存动物，脖子或躯干都长到够得着食物——这个事实的解释，可能就这么简单。于是你那个“脖子必是被设计来够食物”的信仰，砰的一声砸了锅。可是拉马克原也不信脖子起初便是这般设计出来的：他信长脖子是靠想要和尝试进化出来的。未必然，达尔文说。试想动物数目的自然增殖——马尔萨斯强调的那回事——加在长颈鹿身上的作用。假定食叶动物的平均高度是四英尺，并且不断增殖，直到有一天，所有的树离地四英尺以下都啃光了。那么，碰巧比平均高度矮上一两寸的动物就会饿死。碰巧比平均高度高出一两寸的动物，就会吃得比别人更足，长得比别人更壮。
+说到这里，恐怕我又得请长颈鹿帮忙了；在鼎鼎大名的布丰的时代，它叫作「驼豹」（孩子们叫它「骆驼豹」）。我不记得这头牲畜是怎样在进化论战里自封了例证的；反正当年谁也躲不开它；而我又老派得可以，如今照样躲不开它。它那长脖子是怎么来的？拉马克会说：靠一心够树上高处的嫩叶，试着试着，直到把需要的那段脖子「想」了出来。另一个答案也有可能：某位史前畜牧人想造出一件天然奇物，专挑他寻得到的脖子最长的牲口配种，直到最后靠有意选择育出一种脖子长得反常的动物，正如赛马或扇尾鸽就是这般育出来的。这两种解释，你会注意到，都离不开意识、意志、设计、目的——要么在动物自己身上，要么在支配它命运的一个更高智慧身上。达尔文指出——达尔文那桩著名的发现，有此而已，别无其他——还有第三种解释可以成立：它既不必动物有意志，也不必任何人有目的或设计。你的脖子若短得够不着吃的，你就死。一切以树叶为生的幸存动物，脖子或躯干都长到够得着食物——这个事实的解释，可能就这么简单。于是你那个「脖子必是被设计来够食物」的信仰，砰的一声砸了锅。可是拉马克原也不信脖子起初便是这般设计出来的：他信长脖子是靠想要和尝试进化出来的。未必然，达尔文说。试想动物数目的自然增殖——马尔萨斯强调的那回事——加在长颈鹿身上的作用。假定食叶动物的平均高度是四英尺，并且不断增殖，直到有一天，所有的树离地四英尺以下都啃光了。那么，碰巧比平均高度矮上一两寸的动物就会饿死。碰巧比平均高度高出一两寸的动物，就会吃得比别人更足，长得比别人更壮。
 
 ===Original===
 
@@ -509,17 +418,13 @@ They will secure the strongest and tallest mates; and their progeny will survive
 它们会赢得最强壮、最高大的配偶；它们的后代将存活，而中等的、中等以下的将死绝。这个让物种够得着的范围增加——比方说——一寸的过程，会一而再、再而三地重演，直到长颈鹿的脖子长到随处在够得着的高度里找得到足够的食料；到那一点，选择过程自然停摆，长颈鹿脖子的长度也就随之停住。不然，它会长到能啃着月亮里的树梢。而这一切，请注意，没有任何畜牧人插手，无论尘世的还是神明的；也没有意志、目的、设计，甚至没有意识——除了那条盲目充饥的欲念。不错，这条盲目的意志，既然实质上是一条求生的意志，其实早已把全部底细泄露了；不过，比起拉马克那种睁着眼、有心智的想要和尝试来，达尔文式的程序仍旧不妨说成一章偶然。这样看它似乎简单，因为你起初意识不到它牵连的全部。可当它的全部意义豁然照临你时，你的心便沉作腹中一堆散沙。这里面有一种骇人的宿命论，一种把美丽与智慧、力量与目的、荣誉与抱负，都可憎而该咒地化作了雪崩之于山色、车祸之于人身的那类偶然点缀的变化。管这个叫自然选择，是一句渎神的话：对那些把自然只看作一堆惰性死物的偶然聚合的人，这话还说得出口；对义人们的性灵与魂魄，则万世说不出口。倘若这不是渎神，而是科学的真理，那么天上的星辰、霖雨甘露、寒冬炎夏、火光暑热、群山冈陵，便再不得被请来同我们一起称颂主、尊主为大；它们的差事，是在那场争夺猪食的普遍斗争里，盲目地饿杀一切运气不够好、没能活下来的东西，以此修改万物。
 
 ### The Brink of the Bottomless Pit / 无底坑的边缘
-
-### The Brink of the Bottomless Pit /
-
-### The Brink of the Bottomless Pit / 
 ===Original===
 
 Thus did the neck of the giraffe reach out across the whole heavens and make men believe that what they saw there was a gloaming of the gods. For if this sort of selection could turn an antelope into a giraffe, it could conceivably turn a pond full of amoebas into the French Academy. Though Lamarck’s way, the way of life, will, aspiration, and achievement, remained still possible, this newly shown way of hunger, death, stupidity, delusion, chance, and bare survival was also possible: was indeed most certainly the way in which many apparently intelligently designed transformations had actually come to pass. Had I not preluded with the apparently idle story of my revival of the controversial methods of Elijah, I should be asked how it was that the explorer who opened up this gulf of despair, far from being stoned or crucified as the destroyer of the honor of the race and the purpose of the world, was hailed as Deliverer, Savior, Prophet, Redeemer, Enlightener, Rescuer, Hope Giver, and Epoch Maker; whilst poor Lamarck was swept aside as a crude and exploded guesser hardly worthy to be named as his erroneous forerunner. In the light of my anecdote, the explanation is obvious. The first thing the gulf did was to swallow up Paley, and the Disorderly Designer, and Shelley’s Almighty Fiend, and all the rest of the pseudo-religious rubbish that had blocked every upward and onward path since the hopes of men had turned to Science as their true Savior. It seemed such a convenient grave that nobody at first noticed that it was nothing less than the bottomless pit, now become a very real terror. For though Darwin left a path round it for his soul, his followers presently dug it right across the whole width of the way. Yet for the moment, there was nothing but wild rejoicing: a sort of scientific mafficking. We had been so oppressed by the notion that everything that happened in the world was the arbitrary personal act of an arbitrary personal god of dangerously jealous and cruel personal character, so that even the relief of the pains of childbirth and the operating table by chloroform was objected to as an interference with his arrangements which he would probably resent, that we just jumped at Darwin. When Napoleon was asked what would happen when he died, he said that Europe would express its intense relief with a great “Ouf!”
 
 ===Chinese===
 
-长颈鹿的脖子就这样伸过了整个天穹，叫人们相信自己在那里望见的是诸神的黄昏。因为这种选择既然能把一头羚羊变成长颈鹿，也就想见能把一池变形虫变成法兰西科学院。拉马克的路——生命、意志、抱负与成就的路——固然仍走得通；这条新开出来的路——饥饿、死亡、愚蠢、错觉、偶然与苟活的路——也同样走得通：而且十有八九，许多看上去出于巧妙设计的变形，实际上正是循着这条路来的。倘若不是先头讲了我复兴以利亚论战方法那段看似闲文的故事，人家准会问我：这个凿开绝望深渊的人，怎么非但没有作为玷辱种族荣誉、毁灭世界目的的罪人被人用石头打死、钉上十字架，反倒被奉为解救者、救主、先知、赎罪者、启蒙者、救星、授希望者、开新纪元者；而可怜的拉马克却被扫到一旁，当作一个粗陋而过时的瞎猜家，几乎不配提作他那位走错了的前驱。有了我那段轶事，解释就一望而知了。这深渊干的第一件事，便是吞掉佩利，吞掉那位无秩序的设计者，吞掉雪莱的全能恶魔，连同自人类的希望转向科学这位真正救主以来，堵塞住每一条向上向前去路的其余全部伪宗教垃圾。这坑看上去如此方便，以致起初谁也没有留意到，它不是别的，正是无底坑——如今它成了实实在在的恐怖。因为达尔文虽然还给自己灵魂在坑边留了一条绕行的路，他的追随者们不久便把那条路拦腰挖断，横贯了整个通途。然而在当时，只剩得一片狂欢：一场科学界的“马弗京式狂欢”。我们被那个观念压迫得太久了——世上发生的一切，都是一位任性之神任性的人格行为，那位神明兼有危险地嫉妒而残忍的性情，以致连用氯仿解除分娩之痛与手术台之苦，都有人反对，说是干涉了他的安排、多半要惹他怀恨——于是我们一见达尔文便扑了上去。有人问拿破仑，他死后会怎么样；他答道，欧洲会发出一声响亮的“呼——！”，一吐如释重负之情。
+长颈鹿的脖子就这样伸过了整个天穹，叫人们相信自己在那里望见的是诸神的黄昏。因为这种选择既然能把一头羚羊变成长颈鹿，也就想见能把一池变形虫变成法兰西科学院。拉马克的路——生命、意志、抱负与成就的路——固然仍走得通；这条新开出来的路——饥饿、死亡、愚蠢、错觉、偶然与苟活的路——也同样走得通：而且十有八九，许多看上去出于巧妙设计的变形，实际上正是循着这条路来的。倘若不是先头讲了我复兴以利亚论战方法那段看似闲文的故事，人家准会问我：这个凿开绝望深渊的人，怎么非但没有作为玷辱种族荣誉、毁灭世界目的的罪人被人用石头打死、钉上十字架，反倒被奉为解救者、救主、先知、赎罪者、启蒙者、救星、授希望者、开新纪元者；而可怜的拉马克却被扫到一旁，当作一个粗陋而过时的瞎猜家，几乎不配提作他那位走错了的前驱。有了我那段轶事，解释就一望而知了。这深渊干的第一件事，便是吞掉佩利，吞掉那位无秩序的设计者，吞掉雪莱的全能恶魔，连同自人类的希望转向科学这位真正救主以来，堵塞住每一条向上向前去路的其余全部伪宗教垃圾。这坑看上去如此方便，以致起初谁也没有留意到，它不是别的，正是无底坑——如今它成了实实在在的恐怖。因为达尔文虽然还给自己灵魂在坑边留了一条绕行的路，他的追随者们不久便把那条路拦腰挖断，横贯了整个通途。然而在当时，只剩得一片狂欢：一场科学界的「马弗京式狂欢」。我们被那个观念压迫得太久了——世上发生的一切，都是一位任性之神任性的人格行为，那位神明兼有危险地嫉妒而残忍的性情，以致连用氯仿解除分娩之痛与手术台之苦，都有人反对，说是干涉了他的安排、多半要惹他怀恨——于是我们一见达尔文便扑了上去。有人问拿破仑，他死后会怎么样；他答道，欧洲会发出一声响亮的「呼——！」，一吐如释重负之情。
 
 ===Original===
 
@@ -527,20 +432,16 @@ Thus did the neck of the giraffe reach out across the whole heavens and make men
 
 ===Chinese===
 
-可不是：当达尔文把那位反对氯仿的上帝杀死之后，凡是想过这问题的人，都喊了一声“呼——！”。佩利连同他的表被埋进了几英寻深的水底，那块表如今无须任何神圣工匠，就被解释得干干净净。我们庆幸把两位一并摆脱，根本无暇想到后果。囚犯一见牢门洞开，便夺门而出，顾不得想出去以后上哪儿吃饭。我们一发现自己可以不必靠雪莱那位全能恶魔来维持理智，那位恶魔便一头栽进了那个看上去不过是垃圾桶的深渊，栽得那么突然，使我们自己的一生成了历史上最叫人惊异的时期之一。倘若当年我告诉我那位叔叔：从我们那次谈话算起，不出三十年，我就会因为质疑达尔文的充分性而招来最粗暴的迷信的嫌疑；就会坚持圣灵的真实；就会宣称“道成肉身”的现象每天都在发生——他准会把我看作我们家族出产过的最离谱的疯子。然而事实如此。1906年，我可以把耶和华骂得比雪莱任何时候都狠，也不会招来任何一个思想家圈子里的抗议，也不会吓坏任何听惯了现代讨论的公众；可是当我说达尔文是“一位聪明勤勉的鸽子迷”时，那句看似轻薄的渎神之言，却被人报以骇然与义愤。如今风向转了；随便哪个不入流的碎嘴子都可以对达尔文说三道四；可谁要知道在十九世纪最后四分之一年代里当一名拉马克主义者是什么滋味，只消读一读费斯廷·琼斯先生写的塞缪尔·巴特勒的传记，就会明白：一个天才，一面开罪达尔文、一面开罪教会，能把自己孤立到何等彻底的地步。
+可不是：当达尔文把那位反对氯仿的上帝杀死之后，凡是想过这问题的人，都喊了一声「呼——！」。佩利连同他的表被埋进了几英寻深的水底，那块表如今无须任何神圣工匠，就被解释得干干净净。我们庆幸把两位一并摆脱，根本无暇想到后果。囚犯一见牢门洞开，便夺门而出，顾不得想出去以后上哪儿吃饭。我们一发现自己可以不必靠雪莱那位全能恶魔来维持理智，那位恶魔便一头栽进了那个看上去不过是垃圾桶的深渊，栽得那么突然，使我们自己的一生成了历史上最叫人惊异的时期之一。倘若当年我告诉我那位叔叔：从我们那次谈话算起，不出三十年，我就会因为质疑达尔文的充分性而招来最粗暴的迷信的嫌疑；就会坚持圣灵的真实；就会宣称「道成肉身」的现象每天都在发生——他准会把我看作我们家族出产过的最离谱的疯子。然而事实如此。1906年，我可以把耶和华骂得比雪莱任何时候都狠，也不会招来任何一个思想家圈子里的抗议，也不会吓坏任何听惯了现代讨论的公众；可是当我说达尔文是「一位聪明勤勉的鸽子迷」时，那句看似轻薄的渎神之言，却被人报以骇然与义愤。如今风向转了；随便哪个不入流的碎嘴子都可以对达尔文说三道四；可谁要知道在十九世纪最后四分之一年代里当一名拉马克主义者是什么滋味，只消读一读费斯廷·琼斯先生写的塞缪尔·巴特勒的传记，就会明白：一个天才，一面开罪达尔文、一面开罪教会，能把自己孤立到何等彻底的地步。
 
 ### Why Darwin Converted the Crowd / 达尔文为何使大众皈依
-
-### Why Darwin Converted the Crowd /
-
-### Why Darwin Converted the Crowd / 
 ===Original===
 
 I am well aware that in describing the effect of Darwin’s discovery on naturalists and on persons capable of serious reflection on the nature and attributes of God, I am leaving the vast mass of the British public out of account. I have pointed out elsewhere that the British nation does not consist of atheists and Plymouth Brothers; and I am not now going to pretend that it ever consisted of Darwinians and Lamarckians. The average citizen is irreligious and unscientific: you talk to him about cricket and golf, market prices and party politics, not about evolution and relativity, transubstantiation and predestination. Nothing will knock into his head the fateful distinction between Evolution as promulgated by Erasmus Darwin, and Circumstantial (so-called Natural) Selection as revealed by his grandson. Yet the doctrine of Charles reached him, though the doctrine of Erasmus had passed over his head. Why did not Erasmus Darwin popularize the word Evolution as effectively as Charles?
 
 ===Chinese===
 
-我很清楚，在描述达尔文的发现对博物学家们、对那些能够认真思考上帝的本性与属性的人们所起的作用时，我把英国大众撇在了一边。我在别处已经指出过，不列颠民族并不由无神论者和普利茅斯弟兄会组成；我现在也不打算装作它曾经由达尔文主义者和拉马克主义者组成。普通公民既不虔信宗教，也不沾科学：你跟他谈的是板球和高尔夫、市价和党派政治，不是进化和相对论、变体论和预定论。把老埃拉斯谟·达尔文所宣布的进化，同他孙子所揭示的环境选择（所谓自然选择）这二者之间的重大区别，是怎么也敲不进他的脑袋的。然而查尔斯的学说传到了他那里，虽然埃拉斯谟的学说从他头顶飘了过去。为什么埃拉斯谟·达尔文没能像查尔斯那样把“进化”这个词普及开来呢？
+我很清楚，在描述达尔文的发现对博物学家们、对那些能够认真思考上帝的本性与属性的人们所起的作用时，我把英国大众撇在了一边。我在别处已经指出过，不列颠民族并不由无神论者和普利茅斯弟兄会组成；我现在也不打算装作它曾经由达尔文主义者和拉马克主义者组成。普通公民既不虔信宗教，也不沾科学：你跟他谈的是板球和高尔夫、市价和党派政治，不是进化和相对论、变体论和预定论。把老伊拉斯谟斯·达尔文所宣布的进化，同他孙子所揭示的环境选择（所谓自然选择）这二者之间的重大区别，是怎么也敲不进他的脑袋的。然而查尔斯的学说传到了他那里，虽然伊拉斯谟斯的学说从他头顶飘了过去。为什么伊拉斯谟斯·达尔文没能像查尔斯那样把「进化」这个词普及开来呢？
 
 ===Original===
 
@@ -559,17 +460,13 @@ That was the secret of Darwin’s popularity. He never puzzled anybody. If very 
 这便是达尔文得人心的秘密。他从不让任何人犯难。如果我们当中很少有人把《物种起源》从头读到尾，那不是因为它的内容超出了我们的脑力，而是因为远在读到那书主要内容的无数例证和图解之前，我们就把整个案子领教完了，准备照单全收。达尔文的啰嗦，像一个人在被宣判无罪之后还坚持继续自证清白。你向他担保他的名誉毫无污点，恳求他离开法庭；可他不满足于足够的证据：他非要你听尽世上现存的全部证据不可。达尔文的勤勉是惊人的。他的耐心、坚忍、认真达到了人类的极限。可是他钻到事实底下、或者升到事实之上的地方，从来没有深过一个普通人跟得上的程度。他没有意识到自己掀起了一个天大的问题，因为问题虽然立刻就冒了出来，却不是他的本行。他意识到的是自己发现了一个变化与变异的过程，它解释了博物学里的一大堆事情。可他没有把它端出来当作整个博物学的解释。他把它归在进化的名目之下，虽然它至多只能算伪进化；但他把它公之于众时，说的是进化的一种方法，不是进化的唯一方法。他没有假装它排除了别的方法，也没有说它是首要的方法。虽然他证明了有许多向来被当作机能性适应（拉马克式进化的通行说法）的变化，要么确实出于、要么可能出于环境选择，他却小心地不去宣称自己已经取代拉马克、驳倒机能适应。总而言之，他不是什么达尔文主义者，而是一位老老实实的博物学家，埋头做自己的本行，对神学思辨全不上心，以至从不曾同他生来便信奉的有神论一位论闹翻，到老还是小时候那个讨人喜欢、随和好处的性子——那时候他的长辈们都怀疑他将来在这世上能不能有什么出息。
 
 ### How We Rushed Down a Steep Place / 我们怎样冲下陡坡
-
-### How We Rushed Down a Steep Place /
-
-### How We Rushed Down a Steep Place / 
 ===Original===
 
 Not so the rest of us intellectuals. We all began going to the devil with the utmost cheerfulness. Everyone who had a mind to change, changed it. Only Samuel Butler, on whom Darwin had acted homeopathically, reacted against him furiously; ran up the Lamarckian flag to the topgallant peak; declared with penetrating accuracy that Darwin had “banished mind from the universe”; and even attacked Darwin’s personal character, unable to bear the fact that the author of so abhorrent a doctrine was an amiable and upright man. Nobody would listen to him. He was so completely submerged by the flowing tide of Darwinism that when Darwin wanted to clear up the misunderstanding on which Butler was basing his personal attacks, Darwin’s friends, very foolishly and snobbishly, persuaded him that Butler was too ill-conditioned and negligible to be answered. That they could not recognize in Butler a man of genius mattered little: what did matter was that they could not understand the provocation under which he was raging. They actually regarded the banishment of mind from the universe as a glorious enlightenment and emancipation for which he was ignorantly ungrateful. Even now, when Butler’s eminence is unchallenged, and his biographer, Mr. Festing Jones, is enjoying a vogue like that of Boswell or Lockhart, his memoirs show him rather as a shocking example of the bad controversial manners of our country parsonages than as a prophet who tried to head us back when we were gaily dancing to our damnation across the rainbow bridge which Darwinism had thrown over the gulf which separates life and hope from death and despair. We were intellectually intoxicated with the idea that the world could make itself without design, purpose, skill, or intelligence: in short, without life. We completely overlooked the difference between the modification of species by adaptation to their environment and the appearance of new species: we just threw in the word “variations” or the word “sports” (fancy a man of science talking of an unknown factor as a sport instead of as *x*!) and left them to “accumulate” and account for the difference between a cockatoo and a hippopotamus.
 
 ===Chinese===
 
-我们这班知识分子却不然。我们都开始以最高的兴致奔向堕落。凡是有主意可换的人，都把主意换了。只有塞缪尔·巴特勒——达尔文在他身上起了顺势疗法的作用——对他狂怒地反戈一击；把拉马克的旗子升上了上桅顶；以犀利的确切宣称达尔文“把心智逐出了宇宙”；甚至攻击达尔文的个人品格，因为他忍受不了这样一个事实：一种如此可憎的学说的作者，竟是一位和善正直的人。谁也不肯听他。他被达尔文主义的滚滚潮流整个淹没，以致当达尔文想要澄清巴特勒人身攻击所依据的那场误会时，达尔文的朋友们非常愚蠢而势利地劝他说，巴特勒那人品行太差、无足轻重，不值得答理。他们认不出巴特勒是个天才，这还不要紧；要紧的是他们不明白是什么惹得他那样暴怒。他们竟把“心智逐出宇宙”看作一场光辉的启蒙和解放，而巴特勒对之不知感恩。甚至在今天，巴特勒的地位已无可争议，他的传记作者费斯廷·琼斯先生正享受着鲍斯韦尔或洛克哈特式的流行，他的回忆录却仍把他显示为一个乡下牧师住宅里坏论战风气的骇人样板，而不是一位先知——当我们兴高采烈地跳着舞、跨过达尔文主义架在生与希望同死与绝望之间的深渊上的那道彩虹桥、一路跳向自己的沉沦时，他曾试图把我们唤回头。我们在理智上陶醉于这样一个念头：世界可以无须设计、目的、技巧或智能而自己把自己造出来：简而言之，无须生命。我们全然忽略了“物种因适应环境而变异”与“新物种的出现”之间的分别：我们只把“变异”呀、“突变异种”呀这类字眼（想想看，一位科学界的人管一个未知因子叫“异种”而不叫x！）扔进去，随它们去“累积”，去解释鹦鹉同河马之间的全部区别。
+我们这班知识分子却不然。我们都开始以最高的兴致奔向堕落。凡是有主意可换的人，都把主意换了。只有塞缪尔·巴特勒——达尔文在他身上起了顺势疗法的作用——对他狂怒地反戈一击；把拉马克的旗子升上了上桅顶；以犀利的确切宣称达尔文「把心智逐出了宇宙」；甚至攻击达尔文的个人品格，因为他忍受不了这样一个事实：一种如此可憎的学说的作者，竟是一位和善正直的人。谁也不肯听他。他被达尔文主义的滚滚潮流整个淹没，以致当达尔文想要澄清巴特勒人身攻击所依据的那场误会时，达尔文的朋友们非常愚蠢而势利地劝他说，巴特勒那人品行太差、无足轻重，不值得答理。他们认不出巴特勒是个天才，这还不要紧；要紧的是他们不明白是什么惹得他那样暴怒。他们竟把「心智逐出宇宙」看作一场光辉的启蒙和解放，而巴特勒对之不知感恩。甚至在今天，巴特勒的地位已无可争议，他的传记作者费斯廷·琼斯先生正享受着鲍斯韦尔或洛克哈特式的流行，他的回忆录却仍把他显示为一个乡下牧师住宅里坏论战风气的骇人样板，而不是一位先知——当我们兴高采烈地跳着舞、跨过达尔文主义架在生与希望同死与绝望之间的深渊上的那道彩虹桥、一路跳向自己的沉沦时，他曾试图把我们唤回头。我们在理智上陶醉于这样一个念头：世界可以无须设计、目的、技巧或智能而自己把自己造出来：简而言之，无须生命。我们全然忽略了「物种因适应环境而变异」与「新物种的出现」之间的分别：我们只把「变异」呀、「突变异种」呀这类字眼（想想看，一位科学界的人管一个未知因子叫「异种」而不叫x！）扔进去，随它们去「累积」，去解释鹦鹉同河马之间的全部区别。
 
 ===Original===
 
@@ -581,7 +478,7 @@ And the Darwinians went far beyond denying consciousness to trees. Weismann insi
 
 这些字眼放了我们的大假，任凭我们向活力论者和《圣经》崇拜者们得意洋洋地证明：只要我们承认存在任何一种力——无论多么没有智能——再把过去拉伸成无限长的时间，任凭这种力在其中偶然地起作用，那么这种力便可以想见地、靠着环境选择的作用，造出一个世界来，其中每一种官能都配有一件完美合用的器官，因而处处显出像佩利的表那样、由一位有意识有智慧的匠人抱着那个目的设计出来的样子。我们以乖张的乐趣争辩说，大英博物馆图书馆里所有的书，可以一字不差地照着书架上的样子写成，哪怕从来没有任何一个人有过意识，正如林中的树木毫无意识却做着奇妙的事情。——争辩时丝毫没有疑心我们正在把自己逼进荒谬。
 
-达尔文主义者走得远不止否认树木有意识。魏斯曼坚持说，小鸡破壳是自动的；蝴蝶腾空避开蜥蜴的扑击，“并不是想躲死；对死一无所知”，事情不过是：环境选择演化出的一种飞行本能，对蜥蜴的动作所产生的视觉印象做出了迅速的反应。他的证据是：蝴蝶随即又落回花上，蜥蜴每扑一次它就重演一次，可见它没有从经验学到任何东西，因而——魏斯曼断定——它对自己做的事并无意识。
+达尔文主义者走得远不止否认树木有意识。魏斯曼坚持说，小鸡破壳是自动的；蝴蝶腾空避开蜥蜴的扑击，「并不是想躲死；对死一无所知」，事情不过是：环境选择演化出的一种飞行本能，对蜥蜴的动作所产生的视觉印象做出了迅速的反应。他的证据是：蝴蝶随即又落回花上，蜥蜴每扑一次它就重演一次，可见它没有从经验学到任何东西，因而——魏斯曼断定——它对自己做的事并无意识。
 
 ===Original===
 
@@ -592,23 +489,15 @@ It should hardly have escaped so curious an observer that when the cat jumps up 
 像魏斯曼这样好奇的观察者，本不该看不见：猫跳上餐桌，你把它放下去，它立刻又跳上来，末了终于叫你信了它上桌布的权利——你放下去一百回，它就跳上来一百零一回；所以你若想请它共进晚餐，只能按它开的条件。倘若魏斯曼当真以为猫这样做全无意识、全无目的——不论眼前的还是日后的——那他对猫一定知道得很少。可是，倘若那些疯狂的日子里还有哪位彻头彻尾的魏斯曼信徒幸存至今，他会争辩说：我此刻未必意识得到自己在做什么；我写下这几行字，你读这几行字，都是环境选择的结果；我对达尔文主义不必比一只蝴蝶对蜥蜴的胃口知道得更多；而证明我确实是在无意识地做这件事的是：我写这类文字已经写了四十年，据我看来没有对公众舆论产生任何可见的效果，可见我必定无从从经验中学习，因而只是一架自动机。当然，那位魏斯曼信徒对这一点的论证，本身也同样是环境选择的一个无意识结果。
 
 ### Darwinism Not Finally Refutable / 达尔文主义无法彻底驳倒
-
-### Darwinism Not Finally Refutable /
-
-### Darwinism Not Finally Refutable / 
 ===Original===
 
 Do not too hastily say that this is inconceivable. To Circumstantial Selection all mechanical and chemical reactions are possible, provided you accept the geologists’ estimates of the great age of the earth, and therefore allow time enough for the circumstances to operate. It is true that mere survival of the fittest in the struggle for existence plus sexual selection fail as hopelessly to account for Darwin’s own life work as for my conquest of the bicycle; but who can prove that there are not other soulless factors, unnoticed or undiscovered, which only require imagination enough to fit them to the evolution of an automatic Jesus or Shakespeare? When a man tells you that you are a product of Circumstantial Selection solely, you cannot finally disprove it. You can only tell him out of the depths of your inner conviction that he is a fool and a liar. But as this, though British, is uncivil, it is wiser to offer him the counter-assurance that you are the product of Lamarckian evolution, formerly called Functional Adaptation and now Creative Evolution, and challenge him to disprove *that*, which he can no more do than you can disprove Circumstantial Selection, both forces being conceivably able to produce anything if you only give them rope enough. You may also defy him to act for a single hour on the assumption that he may safely cross Oxford Street in a state of unconsciousness, trusting to his dodging reflexes to react automatically and promptly enough to the visual impression produced by a motor bus, and the audible impression produced by its hooter. But if you allow yourself to defy him to explain any particular action of yours by Circumstantial Selection, he should always be able to find some explanation that will fit the case if only he is ingenious enough and goes far enough to find it. Darwin found several such explanations in his controversies. Anybody who really wants to believe that the universe has been produced by Circumstantial Selection cooperating with a force as inhuman as we conceive magnetism to be can find a logical excuse for his belief if he tries hard enough.
 
 ===Chinese===
 
-先别急着说这不可思议。对环境选择来说，一切机械反应和化学反应都是可能的，只要你接受地质学家们对地球高龄的估计，因而给种种境遇留出足够的运作时间。不错，单凭生存斗争中的适者生存再加上性选择，要解释达尔文毕生的工作，同要解释我之征服自行车一样无望；可是谁能证明，不存在别的无灵魂的因子——未被注意的或未被发现——只要有足够的想象力，把它们安到一位自动的耶稣或莎士比亚的进化上就行？当一个人对你说，你纯粹是环境选择的产物，你无法彻底驳倒他。你只能从内心信念的深处告诉他，他是傻瓜和说谎者。可是这话虽是英国脾气，终究失礼，更聪明的办法是回敬他一句：你是拉马克式进化的产物——旧称机能适应、今称创造进化——然后请他来驳倒这个：他驳不倒，正如你驳不倒环境选择；两种力，只要你给足绳子，都可想见地能造出任何东西。你还可以激他：请他按“可以放心地昏迷着穿过牛津街”的假设行动哪怕一个钟头，只靠他躲避的反应机能，对公共汽车造成的视觉印象和它的喇叭造成的听觉印象自动而及时地做出反应。可要是你放任自己激他用环境选择来解释你的任何一个具体动作，那么只要他够灵巧、肯走得够远，他总能找到某种说得通的解释。达尔文在论战中就找到过好几个这样的解释。谁要是当真愿意相信宇宙是环境选择同一种像我们所设想的磁力那样无人的力合作造出来的，只要他下足够的功夫，总能给自己的信仰找到逻辑上的借口。
+先别急着说这不可思议。对环境选择来说，一切机械反应和化学反应都是可能的，只要你接受地质学家们对地球高龄的估计，因而给种种境遇留出足够的运作时间。不错，单凭生存斗争中的适者生存再加上性选择，要解释达尔文毕生的工作，同要解释我之征服自行车一样无望；可是谁能证明，不存在别的无灵魂的因子——未被注意的或未被发现——只要有足够的想象力，把它们安到一位自动的耶稣或莎士比亚的进化上就行？当一个人对你说，你纯粹是环境选择的产物，你无法彻底驳倒他。你只能从内心信念的深处告诉他，他是傻瓜和说谎者。可是这话虽是英国脾气，终究失礼，更聪明的办法是回敬他一句：你是拉马克式进化的产物——旧称机能适应、今称创造进化论——然后请他来驳倒这个：他驳不倒，正如你驳不倒环境选择；两种力，只要你给足绳子，都可想见地能造出任何东西。你还可以激他：请他按「可以放心地昏迷着穿过牛津街」的假设行动哪怕一个钟头，只靠他躲避的反应机能，对公共汽车造成的视觉印象和它的喇叭造成的听觉印象自动而及时地做出反应。可要是你放任自己激他用环境选择来解释你的任何一个具体动作，那么只要他够灵巧、肯走得够远，他总能找到某种说得通的解释。达尔文在论战中就找到过好几个这样的解释。谁要是当真愿意相信宇宙是环境选择同一种像我们所设想的磁力那样无人的力合作造出来的，只要他下足够的功夫，总能给自己的信仰找到逻辑上的借口。
 
 ### Three Blind Mice / 三只瞎老鼠
-
-### Three Blind Mice /
-
-### Three Blind Mice / 
 ===Original===
 
 The stultification and damnation which ensued are illustrated by a comparison of the ease and certainty with which Butler’s mind moved to humane and inspiring conclusions with the grotesque stupidities and cruelties of the idle and silly controversy which arose among the Darwinians as to whether acquired habits can be transmitted from parents to offspring. Consider, for example, how Weismann set to work on that subject. An Evolutionist with a live mind would first have dropped the popular expression “acquired habits,” because to an Evolutionist there are no other habits and can be no others, a man being only an amoeba with acquirements. He would then have considered carefully the process by which he himself had acquired his habits. He would have assumed that the habits with which he was born must have been acquired by a similar process. He would have known what a habit is: that is, an Action voluntarily attempted until it has become more or less automatic and involuntary; and it would never have occurred to him that injuries or accidents coming from external sources against the will of the victim could possibly establish a habit; that, for instance, a family could acquire a habit of being killed in railway accidents.
@@ -617,7 +506,7 @@ And yet Weismann began to investigate the point by behaving like the butcher’s
 
 ===Chinese===
 
-接下来的自愚和沉沦，可以这样看：把巴特勒的心智何等轻易、何等确然地走向仁厚而振奋人心的结论，同达尔文主义者之间那场关于“获得性习性能否由父母传给子女”的闲而愚蠢的争论里种种荒唐的蠢行与残行，比一比。且看魏斯曼是怎样着手研究这个题目的。一位头脑活络的进化论者，首先就会丢掉“获得性习性”这个流行说法，因为对进化论者来说，习性没有不是获得的，也不可能有不是获得的，人不过是一只有了种种习得的变形虫。他接着会仔细考量自己获得自己那些习性的过程。他会假定，自己生来便有的那些习性，必定也是经类似的过程获得的。他会知道习性是什么：一种自愿尝试的动作，直到它变得或多或少自动化、不随意；他绝不会想到，来自外界的、违背当事者意愿的伤害或事故竟能确立一种习性；比如，一家人能养成一种在铁路事故中丧命的习惯。
+接下来的自愚和沉沦，可以这样看：把巴特勒的心智何等轻易、何等确然地走向仁厚而振奋人心的结论，同达尔文主义者之间那场关于「获得性习性能否由父母传给子女」的闲而愚蠢的争论里种种荒唐的蠢行与残行，比一比。且看魏斯曼是怎样着手研究这个题目的。一位头脑活络的进化论者，首先就会丢掉「获得性习性」这个流行说法，因为对进化论者来说，习性没有不是获得的，也不可能有不是获得的，人不过是一只有了种种习得的变形虫。他接着会仔细考量自己获得自己那些习性的过程。他会假定，自己生来便有的那些习性，必定也是经类似的过程获得的。他会知道习性是什么：一种自愿尝试的动作，直到它变得或多或少自动化、不随意；他绝不会想到，来自外界的、违背当事者意愿的伤害或事故竟能确立一种习性；比如，一家人能养成一种在铁路事故中丧命的习惯。
 
 然而魏斯曼着手考察这个论点时，却行得像那支老滑稽轮唱曲里的屠夫娘子。他弄到一窝老鼠，把尾巴剁掉。然后等着看它们的崽子会不会生来就没尾巴。没有——这巴特勒本可以事先告诉他。他再把崽子们的尾巴剁掉，等着看孙辈会不会生来至少尾巴短些。没有——这我可以事先告诉他。于是，凭着科学人士引以自豪的耐心与勤勉，他把孙辈的尾巴也剁了，满怀希望地等着看断尾的重孙辈出世。可它们的尾巴完全达标——随便哪个傻子都能事先告诉他。魏斯曼于是郑重地推出结论：获得性习性不能遗传。然而魏斯曼并非天生的低能。他是个异常聪明、异常好学的人，并非没有想象力和哲学的根苗，只是被达尔文主义当作杂草除了。
 
@@ -639,7 +528,7 @@ The objection to this experiment is not that it seems too funny to be taken seri
 
 ===Chinese===
 
-这项实验的可议之处，不在它滑稽得叫人没法认真对待，也不在它不够残酷、镇不住众人，而单纯在于它办不到：人间的实验者够不着老鼠的心思。而这正是一切实验室里徒劳的暴行之病根。达尔文的追随者们想不到这一层。他们做研究的唯一念头，就是靠施行狂暴而无意义的残害来模仿“自然”，然后带着一种叫人瘫痪的宿命论旁观其效果——这种宿命论禁止他们付出最微小的努力去用脑子，而不用刀子和眼睛，还立下了一条可憎的传统：谁对下不去像环境选择本身那样狠的手迟疑，谁就是科学的叛徒。因为魏斯曼对老鼠的实验，比起别的达尔文主义者为证明残割不能遗传而犯下的种种暴行，不过是一句玩笑。无疑，其中最坏的那些根本算不上实验，而是残忍的人犯下的残行——实验室之所以招引他们，正因为它在法律和公众的迷信庇护下，仍是留给热衷酷刑的业余者的一处秘密避难所。但没有理由怀疑魏斯曼有虐待狂。剁掉好几代老鼠的尾巴，还不够香艳，诱惑不了一位科学界的尼禄。那不过是一种独眼之盲；而戳瞎魏斯曼那只人道的、明白的眼睛的，正是达尔文。他还戳瞎了许多别的眼睛，麻痹了许多别的意志。自他把环境选择立为宇宙的创造者和主宰以来，科学界一直是愚蠢与残暴的正牌堡垒。希伯来人的部落之神尽管可怕，可人们走过他哪怕最寒酸的小礼拜堂、最骄傲的祝圣大教堂，也从来没有像我们今天走过一间生理实验室时那样不寒而栗。我们惧怕又提防牧师，至少还能把他挡在门外；可是现代的达尔文主义外科医生，我们惧怕提防十倍，却还得时时把自己交到他手里，这又怎么说呢？宗教虽然被败坏得不成样子，至少还宣告过：我们彼此的关系是一种情谊，在共同的天父的审判座前，人人平等，互为肢体。
+这项实验的可议之处，不在它滑稽得叫人没法认真对待，也不在它不够残酷、镇不住众人，而单纯在于它办不到：人间的实验者够不着老鼠的心思。而这正是一切实验室里徒劳的暴行之病根。达尔文的追随者们想不到这一层。他们做研究的唯一念头，就是靠施行狂暴而无意义的残害来模仿「自然」，然后带着一种叫人瘫痪的宿命论旁观其效果——这种宿命论禁止他们付出最微小的努力去用脑子，而不用刀子和眼睛，还立下了一条可憎的传统：谁对下不去像环境选择本身那样狠的手迟疑，谁就是科学的叛徒。因为魏斯曼对老鼠的实验，比起别的达尔文主义者为证明残割不能遗传而犯下的种种暴行，不过是一句玩笑。无疑，其中最坏的那些根本算不上实验，而是残忍的人犯下的残行——实验室之所以招引他们，正因为它在法律和公众的迷信庇护下，仍是留给热衷酷刑的业余者的一处秘密避难所。但没有理由怀疑魏斯曼有虐待狂。剁掉好几代老鼠的尾巴，还不够香艳，诱惑不了一位科学界的尼禄。那不过是一种独眼之盲；而戳瞎魏斯曼那只人道的、明白的眼睛的，正是达尔文。他还戳瞎了许多别的眼睛，麻痹了许多别的意志。自他把环境选择立为宇宙的创造者和主宰以来，科学界一直是愚蠢与残暴的正牌堡垒。希伯来人的部落之神尽管可怕，可人们走过他哪怕最寒酸的小礼拜堂、最骄傲的祝圣大教堂，也从来没有像我们今天走过一间生理实验室时那样不寒而栗。我们惧怕又提防牧师，至少还能把他挡在门外；可是现代的达尔文主义外科医生，我们惧怕提防十倍，却还得时时把自己交到他手里，这又怎么说呢？宗教虽然被败坏得不成样子，至少还宣告过：我们彼此的关系是一种情谊，在共同的天父的审判座前，人人平等，互为肢体。
 
 ===Original===
 
@@ -650,10 +539,6 @@ Darwinism proclaimed that our true relation is that of competitors and combatant
 达尔文主义却宣告：我们的真正关系，是一场单纯求生存的斗争中的竞争者和角斗士；而对旧日情谊的每一分怜悯或忠诚，都是徒劳而有害的企图，想减轻斗争的严酷，掩护劣等品种逃脱自然除莠的努力。甚至在那些专为以情谊之法取代竞争之法、以审慎明智之法取代一头栽下陡坡冲进海里之法而存在的社会主义团体里，我也发现自己被当作渎神者和无知的滥情者，因为每逢新达尔文主义在那里被宣讲，我从不掩饰我理智上对其盲目粗鄙、逻辑浅薄的不屑，和我天性上对其令人作呕的不人道的憎恶。
 
 ### The Greatest of These Is Self-Control / 其中最大的是自制
-
-### The Greatest of These Is Self-Control /
-
-### The Greatest of These Is Self-Control / 
 ===Original===
 
 As there is no place in Darwinism for free will, or any other sort of will, the Neo-Darwinists held that there is no such thing as self-control. Yet self-control is just the one quality of survival value which Circumstantial Selection must invariably and inevitably develop in the long run. Uncontrolled qualities may be selected for survival and development for certain periods and under certain circumstances. For instance, since it is the ungovernable gluttons who strive the hardest to get food and drink, their efforts would develop their strength and cunning in a period of such scarcity that the utmost they could do would not enable them to overeat themselves. But a change of circumstances involving a plentiful supply of food would destroy them. We see this very thing happening often enough in the case of the healthy and vigorous poor man who becomes a millionaire by one of the accidents of our competitive commerce, and immediately proceeds to dig his grave with his teeth. But the self-controlled man survives all such changes of circumstance, because he adapts himself to them, and eats neither as much as he can hold nor as little as he can scrape along on, but as much as is good for him. What is self-control? It is nothing but a highly developed vital sense, dominating and regulating the mere appetites. To overlook the very existence of this supreme sense; to miss the obvious inference that it is the quality that distinguishes the fittest to survive; to omit, in short, the highest moral claim of Evolutionary Selection: all this, which the Neo-Darwinians did in the name of Natural Selection, showed the most pitiable want of mastery of their own subject, the dullest lack of observation of the forces upon which Natural Selection works.
@@ -663,10 +548,6 @@ As there is no place in Darwinism for free will, or any other sort of will, the 
 达尔文主义里既然没有自由意志的位置，也没有任何别的意志的位置，新达尔文主义者便主张根本没有自制这回事。然而自制恰恰是一种具有生存价值的品质，从长远看，环境选择必定一成不变、不可避免地把它发展出来。不受节制的品质，可能在某些时期、某些境况下被选中而得以生存和发展。比如，既然拼死拼活抢吃喝的是那些管不住嘴的馋鬼，那么在一个匮乏到他们使出浑身解数也吃不撑的时期，他们的气力和狡黠便会得到发展。可是一旦境况改变、食物充足，他们便完了。这种事我们见得够多了：一个健壮而精力充沛的穷人，靠竞争性商业的一场意外成了百万富翁，立刻动手用牙齿给自己掘墓。可是自制的人经得起这一切境况之变，因为他随机应变，吃既不吃到撑，也不省到刮，只吃到于他相宜的分量。什么是自制？不过是一种高度发达的生命感，统辖并调节单纯的口腹之欲。看不见这种至高官能的存在；错过那个一望而知的推论——它正是区分谁最配生存的品质；一句话，漏掉进化选择的最高道德主张：这一切，新达尔文主义者都在自然选择的名义下干了出来，足见他们对本行何等可怜地缺乏掌握，对自然选择赖以起作用的种种力量，观察得何等迟钝。
 
 ### A Sample of Lamarcko-Shavian Invective / 一段拉马克—萧伯纳式谩骂的标本
-
-### A Sample of Lamarcko-Shavian Invective /
-
-### A Sample of Lamarcko-Shavian Invective / 
 ===Original===
 
 The Vitalist philosophers made no such mistakes. Nietzsche, for example, thinking out the great central truth of the *Will to Power* instead of cutting off mouse-tails, had no difficulty in concluding that the final objective of this Will was power over self, and that the seekers after power over others and material possessions were on a false scent.
@@ -677,17 +558,13 @@ The stultification naturally became much worse as the first Darwinians died out.
 
 ===Chinese===
 
-活力论哲学家们没有犯这类错误。比如尼采，他不去剁老鼠尾巴，而是把“权力意志”这个伟大的中心真理想了个透，于是轻而易举地得出结论：这种意志的最终目标是支配自己；而追求支配他人和物质财货的人，则找错了方向。
+活力论哲学家们没有犯这类错误。比如尼采，他不去剁老鼠尾巴，而是把「权力意志」这个伟大的中心真理想了个透，于是轻而易举地得出结论：这种意志的最终目标是支配自己；而追求支配他人和物质财货的人，则找错了方向。
 
 随着第一代达尔文主义者相继凋零，这自愚自然愈演愈烈。那些开路人自有较早的进化文化可作根基，事实上也并不比达尔文本人更具有现代意义上的达尔文主义色彩；赫胥黎、廷德尔、斯宾塞和达尔文相继去世之后，他们名望的光环不再眩惑我们，我们身边只剩下些小一号的人物，从达尔文起步，旁的什么也没吸收。于是我发现，1906年，我曾用下面这样的字句冲新达尔文主义者发泄我的火气，聊以快意。
 
-“我实在不愿恶语伤人；可是一想到这班可怜的小庸才，他们摇摇晃晃抓着的，只是进化里连一只蟑螂都能懂的那个角落——他们身后跟着一群不值几个钱的托尔克马达，在活体解剖实验室的种种丑行里打滚，还郑重其事地把他们的‘划时代发现’端给我们：狗不给吃的会变弱、会死；剧痛叫老鼠出汗；剁掉狗一条腿，三条腿的狗会生出四条腿的小狗——我免不了问自己：究竟是什么咒落到了聪明而仁厚的人们头上，叫他们任由这帮蠢货、恶棍、骗子、庸医、说谎者，还有最糟的、轻信而凭良心办事的傻子牵着鼻子走？宁可让摩西和司布真（当年一位有名的布道家）再回来一千次。毕竟，没有想象力你懂不了摩西，没有形而上学你懂不了司布真；可是没有想象力、没有形而上学、没有诗、没有良心、没有体面，你照样可以当一个彻头彻尾的新达尔文主义者。因为‘自然选择’没有任何道德意义：它处理的是进化中没有目的、没有智能的那一部分，把它叫作偶然选择其实更贴切，或者更干脆叫作非自然选择，因为没有比偶然更不自然的东西了。倘若能证明整个宇宙就是由这种选择造出来的，那就只有傻瓜和恶棍才受得了活下去。”
+「我实在不愿恶语伤人；可是一想到这班可怜的小庸才，他们摇摇晃晃抓着的，只是进化里连一只蟑螂都能懂的那个角落——他们身后跟着一群不值几个钱的托尔克马达，在活体解剖实验室的种种丑行里打滚，还郑重其事地把他们的『划时代发现』端给我们：狗不给吃的会变弱、会死；剧痛叫老鼠出汗；剁掉狗一条腿，三条腿的狗会生出四条腿的小狗——我免不了问自己：究竟是什么咒落到了聪明而仁厚的人们头上，叫他们任由这帮蠢货、恶棍、骗子、庸医、说谎者，还有最糟的、轻信而凭良心办事的傻子牵着鼻子走？宁可让摩西和司布真（当年一位有名的布道家）再回来一千次。毕竟，没有想象力你懂不了摩西，没有形而上学你懂不了司布真；可是没有想象力、没有形而上学、没有诗、没有良心、没有体面，你照样可以当一个彻头彻尾的新达尔文主义者。因为『自然选择』没有任何道德意义：它处理的是进化中没有目的、没有智能的那一部分，把它叫作偶然选择其实更贴切，或者更干脆叫作非自然选择，因为没有比偶然更不自然的东西了。倘若能证明整个宇宙就是由这种选择造出来的，那就只有傻瓜和恶棍才受得了活下去。」
 
 ### The Humanitarians and the Problem of Evil / 人道主义者与恶的问题
-
-### The Humanitarians and the Problem of Evil /
-
-### The Humanitarians and the Problem of Evil / 
 ===Original===
 
 Yet the humanitarians were as delighted as anybody with Darwinism at first. They had been perplexed by the Problem of Evil and the Cruelty of Nature. They were Shelleyists, but not atheists. Those who believed in God were at a terrible disadvantage with the atheist. They could not deny the existence of natural facts so cruel that to attribute them to the will of God is to make God a demon. Belief in God was impossible to any thoughtful person without belief in the Devil as well. The painted Devil, with his horns, his barbed tail, and his abode of burning brimstone, was an incredible bogey; but the evil attributed to him was real enough; and the atheists argued that the author of evil, if he exists, must be strong enough to overcome God, else God is morally responsible for everything he permits the Devil to do. Neither conclusion delivered us from the horror of attributing the cruelty of nature to the workings of an evil will, or could reconcile it with our impulses towards justice, mercy, and a higher life.
@@ -696,9 +573,9 @@ A complete deliverance was offered by the discovery of Circumstantial Selection:
 
 ===Chinese===
 
-人道主义者们起初同样为达尔文主义欢欣鼓舞。他们本来被恶的问题和自然的残忍折磨得不知所措。他们是雪莱派，但不是无神论者。信神的人在无神论者面前吃大亏。他们无法否认那些残酷得骇人的自然事实——把它们归于上帝的意志，就等于把上帝说成魔鬼。对任何有思想的人来说，信上帝而不连带信魔鬼，是不可能的。画上那个长角、拖着带刺的尾巴、住在燃烧硫磺里的魔鬼，固然是叫人难以相信的妖怪；可记在他名下的恶却千真万确；无神论者于是争辩说：恶的作者倘若存在，必定强得过上帝，否则上帝就得为他容许魔鬼做的一切在道义上负责。两个结论都救不了我们：既不能使我们摆脱“把自然的残忍归之于一个邪恶意志的作为”这一恐怖，也无法叫它与我们对正义、仁慈和更高生活的冲动相调和。
+人道主义者们起初同样为达尔文主义欢欣鼓舞。他们本来被恶的问题和自然的残忍折磨得不知所措。他们是雪莱派，但不是无神论者。信神的人在无神论者面前吃大亏。他们无法否认那些残酷得骇人的自然事实——把它们归于上帝的意志，就等于把上帝说成魔鬼。对任何有思想的人来说，信上帝而不连带信魔鬼，是不可能的。画上那个长角、拖着带刺的尾巴、住在燃烧硫磺里的魔鬼，固然是叫人难以相信的妖怪；可记在他名下的恶却千真万确；无神论者于是争辩说：恶的作者倘若存在，必定强得过上帝，否则上帝就得为他容许魔鬼做的一切在道义上负责。两个结论都救不了我们：既不能使我们摆脱「把自然的残忍归之于一个邪恶意志的作为」这一恐怖，也无法叫它与我们对正义、仁慈和更高生活的冲动相调和。
 
-环境选择的发现提供了一种彻底的解脱：也就是说，它发现了一种方法，靠它，那些处处显得由某个聪明的谋划者精心布置出来的恐怖，原来不过是全无道德意义的意外。设想一位从星辰上俯瞰的旁观者，看见两列满载的火车全速相撞，酿成一场可怕的事故！他怎么能设想这样一场灾祸——凭着那么精巧的机械、那么费心的准备、那么娴熟的指挥、那么不解的勤勉做成的——竟是完全无心的？他难道不会断定那些扳道工是魔鬼吗？
+环境选择的发现提供了一种彻底的解脱：也就是说，它发现了一种方法，靠它，那些处处显得由某个聪明的谋划者精心布置出来的恐怖，原来不过是全无道德意义的意外。设想一位从星辰上俯瞰的旁观者，看见两列满载的火车全速相撞，酿成一场可怕的事故！他怎么能设想这样一场灾祸——凭着那么精巧的机械、那么费心的准备、那么娴熟的指挥、那么不懈的勤勉做成的——竟是完全无心的？他难道不会断定那些扳道工是魔鬼吗？
 
 ===Original===
 
@@ -710,13 +587,9 @@ And they were right; for the problem of evil yields very easily to Creative Evol
 
 可不是嘛，环境选择很大程度上正是一门相撞的理论：也就是一种理论，证明许多表面上出于设计的恶魔行径其实无罪。就这样，达尔文给人道主义者们带来了强烈的宽慰，也带来了扩充了的事实知识。他为他们摧毁了上帝的全能；可他也替上帝洗脱了一桩骇人听闻的残忍罪名。诚然这宽慰是浅薄的，深一层的反思必定会指出：比一切想得到的恶魔神祇更糟的，是一伙又瞎又聋又哑、无心无肺、无知无觉的力，它们打下来，如同树被风刮倒时打下来一样，也如同树本身挨雷劈一样。人道主义者们当时没有想到这一层：人们刚从不堪忍受的重压下逃出来、正处在头一阵欢喜里的时候，是不作深思的。他们像班扬笔下的香客，还望不见那扇小门，望不见绝望泥潭，望不见绝望巨人的城堡；可是他们望见了小路尽头那盏发亮的灯，于是便以进化论者的身份，欢欢喜喜地朝它走去。
 
-他们走得对；因为恶的问题，到了创造进化手里便迎刃而解。倘若进化背后的推动力只是在“它的最终成就看来没有止境”这个意义上全能；倘若它同时还必须用尝试与犯错的方法同物质与境遇搏斗，那么世界上必定满是它不成功的实验。基督可能遇上一只老虎，或者遇上一位和罗马总督挽臂而行的大祭司，在那样的境况下最不适于生存。莫扎特可能有一种天才，斗得过皇帝们和大主教们，却有一叶肺，败给了污浊空气里某种阴暗有毒的成分。倘若我们的一切灾祸不是意外便是诚心悔过的失误，那么自然的残忍里便没有恶意，维多利亚时代意义上的恶的问题也就根本不存在了。那些坐在孩子摇篮边、眼看他们被上帝之手扼死、便就此成了无神论者的妇女们的神学，如今让位给了布兰科·波斯奈特的神学——“我想，他造哮吼的时候还是早期的日子。那是他当时想得出的最好的办法；可是等它在手里做坏了，他就造了你和我，来替他跟哮吼作战。”
+他们走得对；因为恶的问题，到了创造进化论手里便迎刃而解。倘若进化背后的推动力只是在「它的最终成就看来没有止境」这个意义上全能；倘若它同时还必须用尝试与犯错的方法同物质与境遇搏斗，那么世界上必定满是它不成功的实验。基督可能遇上一只老虎，或者遇上一位和罗马总督挽臂而行的大祭司，在那样的境况下最不适于生存。莫扎特可能有一种天才，斗得过皇帝们和大主教们，却有一叶肺，败给了污浊空气里某种阴暗有毒的成分。倘若我们的一切灾祸不是意外便是诚心悔过的失误，那么自然的残忍里便没有恶意，维多利亚时代意义上的恶的问题也就根本不存在了。那些坐在孩子摇篮边、眼看他们被上帝之手扼死、便就此成了无神论者的妇女们的神学，如今让位给了布兰科·波斯奈特的神学——「我想，他造哮吼的时候还是早期的日子。那是他当时想得出的最好的办法；可是等它在手里做坏了，他就造了你和我，来替他跟哮吼作战。」
 
 ### How One Touch of Darwin Makes the Whole World Kin / 一点达尔文，四海皆亲
-
-### How One Touch of Darwin Makes the Whole World Kin /
-
-### How One Touch of Darwin Makes the Whole World Kin / 
 ===Original===
 
 Another humanitarian interest in Darwinism was that Darwin popularized Evolution generally, as well as making his own special contribution to it. Now the general conception of Evolution provides the humanitarian with a scientific basis, because it establishes the fundamental equality of all living things. It makes the killing of an animal murder in exactly the same sense as the killing of a man is murder. It is sometimes necessary to kill men as it is always necessary to kill tigers; but the old theoretic distinction between the two acts has been obliterated by Evolution. When I was a child and was told that our dog and our parrot, with whom I was on intimate terms, were not creatures like myself, but were brutal whilst I was reasonable, I not only did not believe it, but quite consciously and intellectually formed the opinion that the distinction was false; so that afterwards, when Darwin’s views were first unfolded to me, I promptly said that I had found out all that for myself before I was ten years old; and I am far from sure that my youthful arrogance was not justified; for this sense of the kinship of all forms of life is all that is needed to make Evolution not only a conceivable theory, but an inspiring one. St. Anthony was ripe for the Evolution theory when he preached to the fishes, and St. Francis when he called the birds his little brothers. Our vanity, and our snobbish conception of Godhead as being, like earthly kingship, a supreme class distinction instead of the rock on which Equality is built, had led us to insist on God offering us special terms by placing us apart from and above all the rest of his creatures. Evolution took that conceit out of us; and now, though we may kill a flea without the smallest remorse, we at all events know that we are killing our cousin. No doubt it shocks the flea when the creature that an almighty Celestial Flea created expressly for the food of fleas, destroys the jumping lord of creation with his sharp and enormous thumbnail; but no flea will ever be so foolish as to preach that in slaying fleas Man is applying a method of Natural Selection which will finally evolve a flea so swift that no man can catch him, and so hardy of constitution that Insect Powder will have no more effect on him than strychnine on an elephant.
@@ -726,17 +599,13 @@ Another humanitarian interest in Darwinism was that Darwin popularized Evolution
 人道主义者们对达尔文主义的另一重兴趣在于：达尔文普及了进化这个总概念，同时也作出了他自己的特殊贡献。而进化这个总概念，给仁爱精神提供了一个科学基础，因为它确立了一切生物的根本平等。它使杀一只动物成为谋杀，同杀一个人是谋杀在完全相同的意义上。杀人有时是必要的，正如杀虎总是必要的；可是这两桩行为之间旧日的理论区分，已被进化抹掉了。我小时候听人说，同我亲密相处的我们的狗和我们的鹦鹉并非和我一样的生灵，它们是畜生而我是理性的，我不但不信，还相当自觉、相当理智地形成了一种看法：这个区分是假的；所以后来初次听人讲解达尔文的观点时，我脱口便说，这一切我在十岁以前就自己发现了；而且我远不敢断定我少年人的这份狂妄没有道理；因为对一切生命形态的亲缘感，正是使进化不仅成为一种可信的理论、而且成为一种催人奋起的理论所需要的一切。圣安东尼向鱼儿布道的时候，已经到了成熟待收于进化论的时节；圣法兰西斯称鸟儿为小兄弟的时候也是。我们的虚荣心，加上我们那种势利的神性观——把神格看成同尘世的王位一样，是一种至高的等级区分，而不是平等所赖建立的那块磐石——曾经引得我们坚持：上帝必须给我们特殊的待遇，把我们放在、并且高抬到其余一切受造物之外之上。进化把这份自负从我们身上拿掉了；如今，我们尽管可以毫不懊悔地捏死一只跳蚤，至少我们知道：我们杀的是自己的表亲。毫无疑问，当那只被全能的天上跳蚤特地为跳蚤们造出来当食物的动物，用他那又尖又大的拇指甲捏死这位蹦蹦跳跳的受造物之王时，跳蚤们是震惊的；可是没有一只跳蚤会蠢到宣讲：人在杀跳蚤时是在运用一种自然选择的方法，最终会进化出一只跳蚤，快得没有一个人捉得住它，体格壮得杀虫粉对它不比马钱子碱对大象更管用。
 
 ### Why Darwin Pleased the Socialists / 达尔文为何讨社会主义者喜欢
-
-### Why Darwin Pleased the Socialists /
-
-### Why Darwin Pleased the Socialists / 
 ===Original===
 
 The Humanitarians were not alone among the agitators in their welcome to Darwin. He had the luck to please everybody who had an axe to grind. The Militarists were as enthusiastic as the Humanitarians, the Socialists as the Capitalists. The Socialists were specially encouraged by Darwin’s insistence on the influence of environment. Perhaps the strongest moral bulwark of Capitalism is the belief in the efficacy of individual righteousness. Robert Owen made desperate efforts to convince England that her criminals, her drunkards, her ignorant and stupid masses, were the victims of circumstance: that if we would only establish his new moral world we should find that the masses born into an educated and moralized community would be themselves educated and moralized. The stock reply to this is to be found in Lewes’s *Life of Goethe*. Lewes scorned the notion that circumstances govern character. He pointed to the variety of character in the governing rich class to prove the contrary. Similarity of circumstance can hardly be carried to a more desolating dead level than in the case of the individuals who are born and bred in English country houses, and sent first to Eton or Harrow, and then to Oxford or Cambridge, to have their minds and habits formed. Such a routine would destroy individuality if anything could. Yet individuals come out from it as different as Pitt from Fox, as Lord Russell from Lord Gurzon, as Mr. Winston Churchill from Lord Robert Cecil. This acceptance of the congenital character of the individual as the determining factor in his destiny had been reinforced by the Lamarckian view of Evolution. If the giraffe can develop his neck by wanting and trying, a man can develop his character in the same way. The old saying, “Where there is a will, there is a way,” condenses Lamarck’s theory of functional adaptation into a proverb. This felt bracingly moral to strong minds, and reassuringly pious to feeble ones. There was no more effective retort to the Socialist than to tell him to reform himself before he pretends to reform society. If you were rich, how pleasant it was to feel that you owed your riches to the superiority of your own character! The industrial revolution had turned numbers of greedy dullards into monstrously rich men.
 
 ===Chinese===
 
-在欢迎达尔文的鼓动家当中，人道主义者们并不孤单。他的运气好，凡有私事要办的人都叫他称了心。军国主义者同人道主义者一样起劲，社会主义者同资本家一样起劲。社会主义者尤其受到达尔文对环境影响的强调的鼓舞。资本主义最坚固的道德壁垒，也许要数“个人德行自有其效验”这个信仰。罗伯特·欧文曾拼命想叫英国相信：她的罪犯、她的酒鬼、她愚昧愚蠢的民众，都是境遇的受害者；只要我们肯建立他的新道德世界，就会发现生在一个受了教育、有了道德的共同体里的民众，自己也就会有教育、有道德。对这一套，现成的反驳见刘易斯的《歌德传》。刘易斯嗤笑境遇决定性格之说。他指着统治的富人阶级里性格的五花八门来反证。境遇的雷同，再也难得比这更荒凉死平的了：生在英国乡间巨宅里、长在英国乡间巨宅里，先送伊顿或哈罗，再送牛津或剑桥，让他们的头脑和习惯在那里成形。这样的规程倘若真有什么能磨掉个性，它早就磨掉了。可是从里面走出来的人，个个不同：皮特不同于福克斯，罗素勋爵不同于寇松勋爵，温斯顿·丘吉尔先生不同于罗伯特·塞西尔勋爵。这种把个人的天生性格认作其命运决定因素的意见，又被拉马克式的进化观加固了。长颈鹿既然能靠想要和尝试长出脖子，人也能照此长出自己的性格。那句老话“有志者事竟成”，把拉马克的机能适应说浓缩成了一句谚语。这在强者听来提气提德，在弱者听来安心安魄。对社会主义者最有效的回敬，莫过于劝他先改造自己，再假装改造社会。倘若你有钱，想到自己的财富是出于自己品格的优越，那该多么惬意！工业革命已经把成群的贪心蠢汉变成了富得骇人的富翁。
+在欢迎达尔文的鼓动家当中，人道主义者们并不孤单。他的运气好，凡有私事要办的人都叫他称了心。军国主义者同人道主义者一样起劲，社会主义者同资本家一样起劲。社会主义者尤其受到达尔文对环境影响的强调的鼓舞。资本主义最坚固的道德壁垒，也许要数「个人德行自有其效验」这个信仰。罗伯特·欧文曾拼命想叫英国相信：她的罪犯、她的酒鬼、她愚昧愚蠢的民众，都是境遇的受害者；只要我们肯建立他的新道德世界，就会发现生在一个受了教育、有了道德的共同体里的民众，自己也就会有教育、有道德。对这一套，现成的反驳见刘易斯的《歌德传》。刘易斯嗤笑境遇决定性格之说。他指着统治的富人阶级里性格的五花八门来反证。境遇的雷同，再也难得比这更荒凉死平的了：生在英国乡间巨宅里、长在英国乡间巨宅里，先送伊顿或哈罗，再送牛津或剑桥，让他们的头脑和习惯在那里成形。这样的规程倘若真有什么能磨掉个性，它早就磨掉了。可是从里面走出来的人，个个不同：皮特不同于福克斯，罗素勋爵不同于寇松勋爵，温斯顿·丘吉尔先生不同于罗伯特·塞西尔勋爵。这种把个人的天生性格认作其命运决定因素的意见，又被拉马克式的进化观加固了。长颈鹿既然能靠想要和尝试长出脖子，人也能照此长出自己的性格。那句老话「有志者事竟成」，把拉马克的机能适应说浓缩成了一句谚语。这在强者听来提气提德，在弱者听来安心安魄。对社会主义者最有效的回敬，莫过于劝他先改造自己，再假装改造社会。倘若你有钱，想到自己的财富是出于自己品格的优越，那该多么惬意！工业革命已经把成群的贪心蠢汉变成了富得骇人的富翁。
 
 ===Original===
 
@@ -751,17 +620,13 @@ Now Darwinism made a clean sweep of all such self-righteousness. It more than ju
 而达尔文主义把这一切自义一扫而光。它在一个生物体的环境里发现了一种对生物的影响，其效力远超欧文曾经声言的一切，这就比正当还多地成全了罗伯特·欧文。它意味着：街头野孩子是贫民窟的产物，不是原罪的产物；妓女是饥饿工资的产物，不是女性淫欲的产物。它把科学的权威扔到了这样说的社会主义者一边：谁要改造自己，必先改造社会。它提示：我们要健康而富足的公民，就必须有健康而富足的城镇；而这样的城镇只能存在于健康而富足的国家里。它还能引到这样的结论：那种只求填饱自家肚皮、对邻人福祉漠不关心的性格类型，是致祸的类型；而那种对自身环境深切挂怀的类型，才是一个长治久安的共同体唯一可能的类型。它表明：罗伯特·欧文靠改变境遇——那改变在今天的我们看来还说不上怎样慷慨——在工厂童工身上引起的惊人变化，同环境可能做出的变化相比简直不算什么：那变化不但及于习惯，而且及于物种；不但及于物种，而且及于目——环境作用在毫无性格、毫无理智意识的个体身上，也未尝不能做出这等事来。难怪社会主义者们张开双臂迎接达尔文。
 
 ### Darwin and Karl Marx / 达尔文与卡尔·马克思
-
-### Darwin and Karl Marx /
-
-### Darwin and Karl Marx / 
 ===Original===
 
 Besides, the Socialists had an evolutionary prophet of their own, who had discredited Manchester as Darwin discredited the Garden of Eden. Karl Marx had proclaimed in his *Communist Manifesto* of 1848 (now enjoying Scriptural authority in Russia) that civilization is an organism evolving irresistibly by circumstantial selection; and he published the first volume of his *Das Kapital* in 1867. The revolt against anthropomorphic idolatry, which was, as we have seen, the secret of Darwin’s success, had been accompanied by a revolt against the conventional respectability which covered not only the brigandage and piracy of the feudal barons, but the hypocrisy, inhumanity, snobbery, and greed of the bourgeoisie, who were utterly corrupted by an essentially diabolical identification of success in life with big profits. The moment Marx showed that the relation of the bourgeoisie to society was grossly immoral and disastrous, and that the whited wall of starched shirt fronts concealed and defended the most infamous of all tyrannies and the basest of all robberies, he became an inspired prophet in the mind of every generous soul whom his book reached. He had said and proved what they wanted to have proved; and they would hear nothing against him. Now Marx was by no means infallible: his economics, half borrowed, and half homemade by a literary amateur, were not, when strictly followed up, even favorable to Socialism. His theory of civilisation had been promulgated already in Buckle’s *History of Civilization*, a book as epoch-making in the minds of its readers as *Das Kapital*. There was nothing about Socialism in the widely read first volume of *Das Kapital*: every reference it made to workers and capitalists showed that Marx had never breathed industrial air, and had dug his case out of bluebooks in the British Museum. Compared to Darwin, he seemed to have no power of observation: there was not a fact in *Das Kapital* that had not been taken out of a book, nor a discussion that had not been opened by somebody else’s pamphlet. No matter: he exposed the bourgeoisie and made an end of its moral prestige. That was enough: like Darwin he had for the moment the World Will by the ear.
 
 ===Chinese===
 
-况且，社会主义者们自己还有一位进化论的先知，他已把曼彻斯特搞臭，正像达尔文把伊甸园搞臭一样。卡尔·马克思在1848年的《共产党宣言》（如今在俄罗斯享受着圣经般的权威）里宣告：文明是一个有机体，靠环境选择不可抗拒地进化着；1867年，他又出版了《资本论》第一卷。那场对拟人偶像崇拜的反叛——我们已经看到，那正是达尔文成功的秘密——是同另一场反叛相伴而来的：对循规蹈矩的体面的反叛，那体面不但遮掩着封建男爵们的打劫与海盗行径，还遮掩着资产阶级的伪善、非人、势利与贪婪——资产阶级被一种本质上是恶魔式的“人生成功等同于巨额利润”的观念彻底腐化了。马克思一指出资产阶级同社会的关系在道义上是彻头彻尾的不道德和灾难性的，一指出浆硬的衬衫前胸那道粉墙后面，遮掩并保卫着一切暴政中最臭名昭著的暴政、一切抢劫中最卑劣的抢劫，他在每一本他的书所抵达的慷慨灵魂的心目中，便成了一位得到神启的先知。他说出了、证明了他们正想有人来证明的东西；于是谁说他半句坏话，他们都不听。其实马克思绝非无谬：他的经济学，一半借来的，一半由一位文学业余家自己炮制，认真推敲起来，甚至并不利于社会主义。他的文明学说，早就在巴克尔那部《文明史》里发布过了——那部书在它的读者心目中，同《资本论》一样开了一个纪元。读者甚众的《资本论》第一卷里其实没有一个字讲到社会主义：它提到工人和资本家的每一处，都表明马克思从未呼吸过工业的空气，他的案卷是从大英博物馆的蓝皮书里掘出来的。同达尔文一比，他似乎毫无观察力：《资本论》里没有一个事实不是从书里抄来的，没有一场论证不是由别人的小册子先开的头。都不要紧：他揭露了资产阶级，终结了它的道德威望。这就够了：像达尔文一样，他一时抓住了世界意志的耳朵。
+况且，社会主义者们自己还有一位进化论的先知，他已把曼彻斯特搞臭，正像达尔文把伊甸园搞臭一样。卡尔·马克思在1848年的《共产党宣言》（如今在俄罗斯享受着圣经般的权威）里宣告：文明是一个有机体，靠环境选择不可抗拒地进化着；1867年，他又出版了《资本论》第一卷。那场对拟人偶像崇拜的反叛——我们已经看到，那正是达尔文成功的秘密——是同另一场反叛相伴而来的：对循规蹈矩的体面的反叛，那体面不但遮掩着封建男爵们的打劫与海盗行径，还遮掩着资产阶级的伪善、非人、势利与贪婪——资产阶级被一种本质上是恶魔式的「人生成功等同于巨额利润」的观念彻底腐化了。马克思一指出资产阶级同社会的关系在道义上是彻头彻尾的不道德和灾难性的，一指出浆硬的衬衫前胸那道粉墙后面，遮掩并保卫着一切暴政中最臭名昭著的暴政、一切抢劫中最卑劣的抢劫，他在每一本他的书所抵达的慷慨灵魂的心目中，便成了一位得到神启的先知。他说出了、证明了他们正想有人来证明的东西；于是谁说他半句坏话，他们都不听。其实马克思绝非无谬：他的经济学，一半借来的，一半由一位文学业余家自己炮制，认真推敲起来，甚至并不利于社会主义。他的文明学说，早就在巴克尔那部《文明史》里发布过了——那部书在它的读者心目中，同《资本论》一样开了一个纪元。读者甚众的《资本论》第一卷里其实没有一个字讲到社会主义：它提到工人和资本家的每一处，都表明马克思从未呼吸过工业的空气，他的案卷是从大英博物馆的蓝皮书里掘出来的。同达尔文一比，他似乎毫无观察力：《资本论》里没有一个事实不是从书里抄来的，没有一场论证不是由别人的小册子先开的头。都不要紧：他揭露了资产阶级，终结了它的道德威望。这就够了：像达尔文一样，他一时抓住了世界意志的耳朵。
 
 ===Original===
 
@@ -772,17 +637,13 @@ Marx had, too, what Darwin had not: implacability and a fine Jewish literary gif
 马克思还有一样达尔文没有的东西：绝不宽容的脾性，和一份出色的犹太文学天才，带着可怕的仇恨、谩骂、讥讽的力量，以及一切由苦水泡出来的刻毒——先是在一个与他不合的社会制度下，一位备受娇惯的少年天才（马克思是个殷实人家宠坏的孩子）受的压抑，随后是流亡与贫穷。就这样，马克思和达尔文联手掀翻了两尊血脉相通的偶像，成了两个新信条的先知。
 
 ### Why Darwin Pleased the Profiteers Also / 达尔文为何也讨牟利者喜欢
-
-### Why Darwin Pleased the Profiteers Also /
-
-### Why Darwin Pleased the Profiteers Also / 
 ===Original===
 
 But how, at this rate, did Darwin succeed with the capitalists too? It is not easy to make the best of both worlds when one of the worlds is preaching a Class War, and the other vigorously practising it. The explanation is that Darwinism was so closely related to Capitalism that Marx regarded it as an economic product rather than as a biological theory. Darwin got his main postulate, the pressure of population on the available means of subsistence, from the treatise of Malthus on Population, just as he got his other postulate of a practically unlimited time for that pressure to operate from the geologist Lyell, who made an end of Archbishop Ussher’s Biblical estimate of the age of the earth as 4004 BC plus AD. The treatises of the Ricardian economists on the Law of Diminishing Return, which was only the Manchester School’s version of the giraffe and the trees, were all very fiercely discussed when Darwin was a young man. In fact the discovery in the eighteenth century by the French Physiocrats of the economic effects of Commercial Selection in soils and sites, and by Malthus of a competition for subsistence which he attributed to pressure of population on available subsistence, had already brought political science into that unbreathable atmosphere of fatalism which is the characteristic blight of Darwinism. Long before Darwin published a line, the Ricardo-Malthusian economists were preaching the fatalistic Wages Fund doctrine, and assuring the workers that Trade Unionism is a vain defiance of the inexorable laws of political economy, just as the Neo-Darwinians were presently assuring us that Temperance Legislation is a vain defiance of Natural Selection, and that the true way to deal with drunkenness is to flood the country with cheap gin and let the fittest survive. Cobdenism is, after all, nothing but the abandonment of trade to Circumstantial Selection.
 
 ===Chinese===
 
-可是照这么说，达尔文怎么又连资本家也讨好了呢？两个世界一个宣讲阶级战争、一个起劲地实践阶级战争，要两头讨好可不容易。解释是：达尔文主义同资本主义的关系太密切了，以致马克思干脆把它看作一个经济学产物，而非生物学理论。达尔文的主要公设——人口对可用的生存资料的压力——得自马尔萨斯的《人口论》，正如他的另一条公设——那个压力有实际上无限的时间可以运作——得自地质学家赖尔，是赖尔了结了厄谢尔大主教以《圣经》推算的地球年龄：公元前4004年加上公元后。达尔文青年时代，李嘉图派经济学家们关于报酬递减律的种种论著——那不过是曼彻斯特学派版的长颈鹿和树木——正吵得火热。事实上，早在十八世纪，法国重农派已经发现了商业选择在土壤和区位上的经济效应，马尔萨斯发现了对生存资料的竞争——他把它归因于人口对可用生存资料的压力——政治学从此便被带进了那股叫人窒息的宿命论空气里，那正是达尔文主义特有的瘴疠。远在达尔文发表一行字以前，李嘉图—马尔萨斯派的经济学家们已经在宣讲宿命论的工资基金学说，向工人们保证：工联主义是对政治经济学铁律的徒然挑衅；正如新达尔文主义者们不久向我们保证：禁酒立法是对自然选择的徒然挑衅，对付酗酒的正道，是让廉价杜松子酒淹满全国，让适者生存。科布登主义，说到底，不过是把贸易丢给环境选择而已。
+可是照这么说，达尔文怎么又连资本家也讨好了呢？两个世界一个宣讲阶级战争、一个起劲地实践阶级战争，要两头讨好可不容易。解释是：达尔文主义同资本主义的关系太密切了，以致马克思干脆把它看作一个经济学产物，而非生物学理论。达尔文的主要公设——人口对可用的生存资料的压力——得自马尔萨斯的《人口论》，正如他的另一条公设——那个压力有实际上无限的时间可以运作——得自地质学家赖尔，是赖尔了结了阿舍尔大主教以《圣经》推算的地球年龄：公元前4004年加上公元后。达尔文青年时代，李嘉图派经济学家们关于报酬递减律的种种论著——那不过是曼彻斯特学派版的长颈鹿和树木——正吵得火热。事实上，早在十八世纪，法国重农派已经发现了商业选择在土壤和区位上的经济效应，马尔萨斯发现了对生存资料的竞争——他把它归因于人口对可用生存资料的压力——政治学从此便被带进了那股叫人窒息的宿命论空气里，那正是达尔文主义特有的瘴疠。远在达尔文发表一行字以前，李嘉图—马尔萨斯派的经济学家们已经在宣讲宿命论的工资基金学说，向工人们保证：工联主义是对政治经济学铁律的徒然挑衅；正如新达尔文主义者们不久向我们保证：禁酒立法是对自然选择的徒然挑衅，对付酗酒的正道，是让廉价杜松子酒淹满全国，让适者生存。科布登主义，说到底，不过是把贸易丢给环境选择而已。
 
 ===Original===
 
@@ -790,20 +651,16 @@ It is hardly possible to exaggerate the importance of this preparation for Darwi
 
 ===Chinese===
 
-一场庞大的政治与教士的宣传，预先替达尔文主义布置好了这股道德空气——这一准备工作的重要性，怎么夸张也不过分。据我们所知，历史上还从不曾有过这样一场决心坚定、资金雄厚、政治上有组织的运动，来劝说人类：一切进步、一切繁荣、一切拯救，个人的也罢社会的也罢，全靠一场不受约束的食物与金钱之争，靠强者对弱者的压制与消灭，靠自由贸易、自由契约、自由竞争、自然自由、放任主义：一句话，靠肆无忌惮地“整垮对方”；而引导性的政府的一切干预、除保护合法欺诈不被拳头侵犯的警察组织之外的一切组织、把人类的目的设计与远虑引进工业混沌的一切尝试，都“违背政治经济学的规律”。连无产阶级也附和，虽然资本家的自由对他们只意味着工资奴役——连动产奴隶制的法律保障也没有。人们厌倦了政府、国王、牧师和天意，想看看放任自然、由她自去安排会是怎样。后来他们吃了苦头才看明白：那是在兰开夏用老板一代的工夫耗尽工资奴隶九代的日子。可是老板们越搞越富，心满意足，巴斯夏还令人信服地证明了：自然已经安排好种种“经济和谐”，解决社会问题，远比神权政治、贵族政治或暴民政治高明；真正的解围之神，是不受约束的财阀政治。
+一场庞大的政治与教士的宣传，预先替达尔文主义布置好了这股道德空气——这一准备工作的重要性，怎么夸张也不过分。据我们所知，历史上还从不曾有过这样一场决心坚定、资金雄厚、政治上有组织的运动，来劝说人类：一切进步、一切繁荣、一切拯救，个人的也罢社会的也罢，全靠一场不受约束的食物与金钱之争，靠强者对弱者的压制与消灭，靠自由贸易、自由契约、自由竞争、自然自由、放任主义：一句话，靠肆无忌惮地「整垮对方」；而引导性的政府的一切干预、除保护合法欺诈不被拳头侵犯的警察组织之外的一切组织、把人类的目的设计与远虑引进工业混沌的一切尝试，都「违背政治经济学的规律」。连无产阶级也附和，虽然资本家的自由对他们只意味着工资奴役——连动产奴隶制的法律保障也没有。人们厌倦了政府、国王、牧师和天意，想看看放任自然、由她自去安排会是怎样。后来他们吃了苦头才看明白：那是在兰开夏用老板一代的工夫耗尽工资奴隶九代的日子。可是老板们越搞越富，心满意足，巴斯夏还令人信服地证明了：自然已经安排好种种「经济和谐」，解决社会问题，远比神权政治、贵族政治或暴民政治高明；真正的解围之神，是不受约束的财阀政治。
 
 ### The Poetry and Purity of Materialism / 唯物主义的诗与纯洁
-
-### The Poetry and Purity of Materialism /
-
-### The Poetry and Purity of Materialism / 
 ===Original===
 
 Thus the stars in their courses fought for Darwin. Every faction drew a moral from him; every catholic hater of faction founded a hope on him; every blackguard felt justified by him; and every saint felt encouraged by him. The notion that any harm could come of so splendid an enlightenment seemed as silly as the notion that the atheists would steal all our spoons. The physicists went further than the Darwinians. Tyndall declared that he saw in Matter the promise and potency of all forms of life, and with his Irish graphic lucidity made a picture of a world of magnetic atoms, each atom with a positive and a negative pole, arranging itself by attraction and repulsion in orderly crystalline structure. Such a picture is dangerously fascinating to thinkers oppressed by the bloody disorders of the living world. Craving for purer subjects of thought, they find in the contemplation of crystals and magnets a happiness more dramatic and less childish than the happiness found by the mathematicians in abstract numbers, because they see in the crystals beauty and movement without the corrupting appetites of fleshly vitality. In such Materialism as that of Lucretius and Tyndall there is a nobility which produces poetry: John Davidson found his highest inspiration in it. Even its pessimism as it faces the cooling of the sun and the return of the icecaps does not degrade the pessimist: for example, the Quincy Adamses, with their insistence on modern democratic degradation as an inevitable result of solar shrinkage, are not dehumanized as the vivisectionists are. Perhaps nobody is at heart fool enough to believe that life is at the mercy of temperature: Dante was not troubled by the objection that Brunetto could not have lived in the fire nor Ugolino in the ice.
 
 ===Chinese===
 
-就这样，星辰都循着轨道为达尔文而战。每一宗派都从他那里抽出一套道德；每一憎恨宗派的大公教徒都在他身上立起一个希望；每一个恶棍都觉得得了他的辩护；每一位圣徒都觉得得了他的鼓励。这样一场光辉的启蒙居然会带来什么害处——这念头在当时显得同“无神论者会偷走我们全部汤匙”的念头一样傻。物理学家们走得更远。廷德尔宣称他在物质中看到了一切生命形态的允诺和潜能，并以他那爱尔兰式的鲜明透彻，画出一幅磁性原子的世界图景：每个原子都有正负两极，靠吸引与排斥排列成井然的晶体结构。这样一幅图景，对于被血淋淋的生命世界的无秩序压得喘不过气来的思想家们，有一种危险的魅惑。渴望更纯洁的思考对象的人们，在凝视晶体和磁石中找到一种幸福，比数学家们在抽象数字里找到的幸福更有戏剧性、也不那么孩子气，因为他们从晶体中看到了美与运动，却没有血肉生命那种腐蚀性的欲望。在卢克莱修和廷德尔那种唯物主义里，有一种能生出诗来的高贵：约翰·戴维森便从中汲取了他最高的灵感。连它面对太阳冷却、冰盖重临时的悲观，也不贬低悲观者：比如昆西·亚当斯们，尽管坚称现代民主的败坏是太阳收缩的必然结果，也不曾像活体解剖家们那样失去人性。大概没有谁打心底里蠢到相信生命听凭温度摆布：但丁就从未为这个反驳伤过脑筋——布鲁内托不可能活在火里，乌戈利诺也不可能活在冰里。
+就这样，星辰都循着轨道为达尔文而战。每一宗派都从他那里抽出一套道德；每一个胸襟宽广、憎恨宗派的人都在他身上立起一个希望；每一个恶棍都觉得得了他的辩护；每一位圣徒都觉得得了他的鼓励。这样一场光辉的启蒙居然会带来什么害处——这念头在当时显得同「无神论者会偷走我们全部汤匙」的念头一样傻。物理学家们走得更远。廷德尔宣称他在物质中看到了一切生命形态的允诺和潜能，并以他那爱尔兰式的鲜明透彻，画出一幅磁性原子的世界图景：每个原子都有正负两极，靠吸引与排斥排列成井然的晶体结构。这样一幅图景，对于被血淋淋的生命世界的无秩序压得喘不过气来的思想家们，有一种危险的魅惑。渴望更纯洁的思考对象的人们，在凝视晶体和磁石中找到一种幸福，比数学家们在抽象数字里找到的幸福更有戏剧性、也不那么孩子气，因为他们从晶体中看到了美与运动，却没有血肉生命那种腐蚀性的欲望。在卢克莱修和廷德尔那种唯物主义里，有一种能生出诗来的高贵：约翰·戴维森便从中汲取了他最高的灵感。连它面对太阳冷却、冰盖重临时的悲观，也不贬低悲观者：比如昆西·亚当斯们，尽管坚称现代民主的败坏是太阳收缩的必然结果，也不曾像活体解剖家们那样失去人性。大概没有谁打心底里蠢到相信生命听凭温度摆布：但丁就从未为这个反驳伤过脑筋——布鲁内托不可能活在火里，乌戈利诺也不可能活在冰里。
 
 ===Original===
 
@@ -811,20 +668,16 @@ But the physicists found their intellectual vision of the world incommunicable t
 
 ===Chinese===
 
-可是物理学家们发现，他们对世界的理智视象，没法传给那些生来不曾拥有它的人。传到公众那里，它干脆就是唯物主义；而唯物主义一进入那场反对《圣经》拜物教的达尔文主义反动，便失掉了它特有的纯洁与尊严。两下合力，宗教被砸得粉碎：原先有上帝、有第一因、有“宇宙有其秩序——哪怕那秩序我们无法解释”的信仰、并因此有作为秩序一部分的道德责任感的地方，如今是一片空无。混沌又来了。头一阵效果是令人振奋的：我们有的是逃家孩子在挨饿、孤单、害怕之前的那种自由感。在这个阶段里，我们并不想把上帝要回来。我们印行威廉·布莱克——我们大诗人中最虔信宗教的一位——的诗，他把那拟人的偶像唤作“老没爸爸”，用种种字句讥诮他，那些字句害得排字工只得以空白留给我们去猜。我们听惯了牧师絮叨上帝不受嘲弄；如今尽兴嘲弄他而毫发无损，真是其乐无穷。我们没有想到：“老没爸爸”未必是一个可笑的虚构，他也许只是一名冒牌货；而这位天上的基彭尼克上尉被拆穿，远不能证明没有真正的船长，反倒证明了相反的一面：一句话，倘若没有一个“有爸爸”可供假冒，“没爸爸”就什么人也假冒不成。我们也没有看到下面这件事的意义：上次上帝“被粪叉赶走”的时候，伏尔泰和罗伯斯庇尔这样两个迥然不同的人，一个说，倘若上帝不存在，那就必须把他发明出来；另一个说，在实际政治里老老实实试过一番不要最高存在的日子之后，发现这样一个假设实在不可缺少，光靠一位理性女神顶不下来。这两句意见即使偶尔被引用，也只是当作取笑“没爸爸”的笑话。我们当时满有把握：不论十八世纪的这些人物还被什么残余的迷信吓住过，我们达尔文主义者没有上帝也过得去，甩掉他甩得干净利落。
+可是物理学家们发现，他们对世界的理智视象，没法传给那些生来不曾拥有它的人。传到公众那里，它干脆就是唯物主义；而唯物主义一进入那场反对《圣经》拜物教的达尔文主义反动，便失掉了它特有的纯洁与尊严。两下合力，宗教被砸得粉碎：原先有上帝、有第一因、有「宇宙有其秩序——哪怕那秩序我们无法解释」的信仰、并因此有作为秩序一部分的道德责任感的地方，如今是一片空无。混沌又来了。头一阵效果是令人振奋的：我们有的是逃家孩子在挨饿、孤单、害怕之前的那种自由感。在这个阶段里，我们并不想把上帝要回来。我们印行威廉·布莱克——我们大诗人中最虔信宗教的一位——的诗，他把那拟人的偶像唤作「老没爸爸」，用种种字句讥诮他，那些字句害得排字工只得以空白留给我们去猜。我们听惯了牧师絮叨上帝不受嘲弄；如今尽兴嘲弄他而毫发无损，真是其乐无穷。我们没有想到：「老没爸爸」未必是一个可笑的虚构，他也许只是一名冒牌货；而这位天上的基彭尼克上尉被拆穿，远不能证明没有真正的船长，反倒证明了相反的一面：一句话，倘若没有一个「有爸爸」可供假冒，「没爸爸」就什么人也假冒不成。我们也没有看到下面这件事的意义：上次上帝「被粪叉赶走」的时候，伏尔泰和罗伯斯庇尔这样两个迥然不同的人，一个说，倘若上帝不存在，那就必须把他发明出来；另一个说，在实际政治里老老实实试过一番不要最高存在的日子之后，发现这样一个假设实在不可缺少，光靠一位理性女神顶不下来。这两句意见即使偶尔被引用，也只是当作取笑「没爸爸」的笑话。我们当时满有把握：不论十八世纪的这些人物还被什么残余的迷信吓住过，我们达尔文主义者没有上帝也过得去，甩掉他甩得干净利落。
 
 ### The Viceroys of the King of Kings / 万王之王的总督们
-
-### The Viceroys of the King of Kings /
-
-### The Viceroys of the King of Kings / 
 ===Original===
 
 Now in politics it is much easier to do without God than to do without his viceroys and vicars and lieutenants; and we begin to miss the lieutenants long before we begin to miss their principal. Roman Catholics do what their confessors advise without troubling God; and Royalists are content to worship the King and ask the policeman. But God’s trustiest lieutenants often lack official credentials. They may be professed atheists who are also men of honor and high public spirit. The old belief that it matters dreadfully to God whether a man thinks himself an atheist or not, and that the extent to which it matters can be stated with exactness as one single damn, was an error: for the divinity is in the honor and public spirit, not in the mouthed *credo* or *non credo*. The consequences of this error became grave when the fitness of a man for public trust was tested, not by his honor and public spirit, but by asking him whether he believed in Nobodaddy or not. If he said yes, he was held fit to be a Prime Minister, though, as our ablest Churchman has said, the real implication was that he was either a fool, a bigot, or a liar. Darwin destroyed this test; but when it was only thoughtlessly dropped, there was no test at all; and the door to public trust was open to the man who had no sense of God because he had no sense of anything beyond his own business interests and personal appetites and ambitions. As a result, the people who did not feel in the least inconvenienced by being no longer governed by Nobodaddy soon found themselves very acutely inconvenienced by being governed by fools and commercial adventurers. They had forgotten not only God but Goldsmith, who had warned them that “honor sinks where commerce long prevails.”
 
 ===Chinese===
 
-在政治上，没有上帝容易对付，没有他的总督们、代理们和副手们却难对付得多；我们开始想念那些副手，远在开始想念他们的首领之前。天主教徒照听忏悔神父的劝告行事，并不去麻烦上帝；保王党人拜国王、问警察，也就满足。可是上帝最可靠的副手们往往没有官方的委任状。他们可以是公然的无神论者，同时也是有荣誉感和高度公共精神的人。那种老信仰——以为一个人自认无神论者与否，对上帝是夭大的事，而且其轻重可以精确表述为“下地狱一回”——是一个错误：因为神性在荣誉和公共精神里，不在口头上的“我信”或“我不信”。这个错误的后果变得严重起来，是在考察一个人是否堪当公职时，不问他的荣誉感和公共精神，而问他信不信“没爸爸”。他若答“信”，便算够格当首相，虽然正如我们最能干的教会人士说过的，这真正的含义是：他不是傻瓜，便是顽固派，便是说谎者。达尔文毁掉了这道考察；可它一旦只是被人漫不经心地丢开，便什么考察也没有了；公职的大门便向这种人敞开：他对上帝毫无感觉，因为他对自家生意利益和个人欲望野心以外的一切都毫无感觉。结果，那些丝毫不因不再受“没爸爸”治理而感到不便的人们，很快发现自己大受其苦——他们受治理于蠢货和商业冒险家。他们忘掉的不仅是上帝，还有哥尔德斯密斯，他早警告过他们：“商风盛处，荣誉消沉。”
+在政治上，没有上帝容易对付，没有他的总督们、代理们和副手们却难对付得多；我们开始想念那些副手，远在开始想念他们的首领之前。天主教徒照听忏悔神父的劝告行事，并不去麻烦上帝；保王党人拜国王、问警察，也就满足。可是上帝最可靠的副手们往往没有官方的委任状。他们可以是公然的无神论者，同时也是有荣誉感和高度公共精神的人。那种老信仰——以为一个人自认无神论者与否，对上帝是天大的事，而且其轻重可以精确表述为「下地狱一回」——是一个错误：因为神性在荣誉和公共精神里，不在口头上的「我信」或「我不信」。这个错误的后果变得严重起来，是在考察一个人是否堪当公职时，不问他的荣誉感和公共精神，而问他信不信「没爸爸」。他若答「信」，便算够格当首相，虽然正如我们最能干的教会人士说过的，这真正的含义是：他不是傻瓜，便是顽固派，便是说谎者。达尔文毁掉了这道考察；可它一旦只是被人漫不经心地丢开，便什么考察也没有了；公职的大门便向这种人敞开：他对上帝毫无感觉，因为他对自家生意利益和个人欲望野心以外的一切都毫无感觉。结果，那些丝毫不因不再受「没爸爸」治理而感到不便的人们，很快发现自己大受其苦——他们受治理于蠢货和商业冒险家。他们忘掉的不仅是上帝，还有哥尔德斯密斯，他早警告过他们：「商风盛处，荣誉消沉。」
 
 ===Original===
 
@@ -835,17 +688,13 @@ The lieutenants of God are not always persons: some of them are legal and parlia
 上帝的副手们不总是人：有些是法律和议会里的虚构。其中之一便是舆论。达尔文之前的政治家和政治评论家们，并不直接受上帝约束；可是他们竖起一尊舆论的偶像来约束自己——那舆论容不得任何人染指不列颠的自由。他们最得意的说法是：哪一届政府胆敢如此这般侵犯如此这般的一项不列颠自由，不出一个星期就得被轰下台。这不是实话：这样的舆论并不存在；抽象地说，不列颠人民什么都忍得下；具体地说，只要不是立竿见影、猝不及防的饥饿，什么苦他们没有忍过、什么苦他们忍不下？可是人民这种全然的无告，反倒逼得统治者们假装人民并非无告，假装有一种坚不可摧的人民抵抗的确定性，禁止任何人拿《大宪章》《权利请愿书》或议会的权威开玩笑。而这套虚构背后的实在，是那种神圣的感觉：自由是人类成长的生命所需。因此，尽管推动一场政治改革已属不易，可是一旦议会通过了它，它最激烈的反对者也不指望政府会取消它、搁置它，或者受贿而不执行它。从沃波尔到坎贝尔—班纳曼，从没有哪位首相起过这等赖账或买卖的念头，尽管滥用贿赂去为自家的政策收买议员票数的首相大有人在。
 
 ### Political Opportunism in Excelsis / 登峰造极的政治机会主义
-
-### Political Opportunism in Excelsis /
-
-### Political Opportunism in Excelsis / 
 ===Original===
 
 The moment Nobodaddy was slain by Darwin, Public Opinion, as divine deputy, lost its sanctity. Politicians no longer told themselves that the British public would never suffer this or that: they allowed themselves to know that for their own personal purposes, which are limited to their ten or twenty years on the front benches in parliament, the British public can be humbugged and coerced into believing and suffering everything that it pays to impose on them, and that any false excuse for an unpopular step will serve if it can be kept in countenance for a fortnight: that is, until the terms of the excuse are forgotten. The people, untaught or mistaught, are so ignorant and incapable politically that this in itself would not greatly matter; for a statesman who told them the truth would not be understood, and would in effect mislead them more completely than if he dealt with them according to their blindness instead of to his own wisdom. But though there is no difference in this respect between the best demagogue and the worst, both of them having to present their cases equally in terms of melodrama, there is all the difference in the world between the statesman who is humbugging the people into allowing him to do the will of God, in whatever disguise it may come to him, and one who is humbugging them into furthering his personal ambition and the commercial interests of the plutocrats who own the newspapers and support him on reciprocal terms. And there is almost as great a difference between the statesman who does this naively and automatically, or even does it telling himself that he is ambitious and selfish and unscrupulous, and the one who does it on principle, believing that if everyone takes the line of least material resistance the result will be the survival of the fittest in a perfectly harmonious universe. Once produce an atmosphere of fatalism on principle, and it matters little what the opinions or superstitions of the individual statesmen concerned may be.
 
 ===Chinese===
 
-“没爸爸”一被达尔文杀死，舆论作为神圣代理便失去了它的圣性。政客们不再对自己念叨“不列颠公众绝容不得这容不得那”了；他们听凭自己知道：就他们个人的目的而言——那些目的不外乎他们在议会前座上的那十年二十年——不列颠公众是可以被蒙骗、被胁迫，去相信、去忍受一切值得强加给他们的东西的；不得人心的一步，随便找个什么假借口都行，只要这借口能撑过两个星期：也就是说，撑到借口的措辞被人忘掉。人民既没有受过教育、又受了错误的教育，在政治上如此无知、如此无能，以致这本身倒也无关紧要；因为对人民讲真话的政治家不会被理解，实际上反而比顺着人民的盲目行事——而不是照他自己的明智行事——更彻底地误导他们。可是，尽管在这方面最好的煽动家和最坏的煽动家没有分别——两人都得同样用情节剧的腔调陈述案情——一个把人民哄得容许他去做上帝的意志（不论那意志化作什么伪装来到他面前）的政治家，和一个把人民哄着去推进他的个人野心、去服务于拥有报纸并按互惠条件支持他的财阀们的商业利益的政治家之间，却有天壤之别。而天真地、机械地做这件事的政治家，甚至一面做一面对自己说“我野心、自私、不择手段”的政治家，同按原则做这件事的政治家——他相信只要人人都走物质阻力最小的路线，结果便是一个完美和谐的宇宙里的适者生存——之间，也差不多有同样大的分别。一旦按原则造出了宿命论的空气，那么当事的各位政治家个人抱什么意见或迷信，就无关紧要了。
+「没爸爸」一被达尔文杀死，舆论作为神圣代理便失去了它的圣性。政客们不再对自己念叨「不列颠公众绝容不得这容不得那」了；他们听凭自己知道：就他们个人的目的而言——那些目的不外乎他们在议会前座上的那十年二十年——不列颠公众是可以被蒙骗、被胁迫，去相信、去忍受一切值得强加给他们的东西的；不得人心的一步，随便找个什么假借口都行，只要这借口能撑过两个星期：也就是说，撑到借口的措辞被人忘掉。人民既没有受过教育、又受了错误的教育，在政治上如此无知、如此无能，以致这本身倒也无关紧要；因为对人民讲真话的政治家不会被理解，实际上反而比顺着人民的盲目行事——而不是照他自己的明智行事——更彻底地误导他们。可是，尽管在这方面最好的煽动家和最坏的煽动家没有分别——两人都得同样用情节剧的腔调陈述案情——一个把人民哄得容许他去做上帝的意志（不论那意志化作什么伪装来到他面前）的政治家，和一个把人民哄着去推进他的个人野心、去服务于拥有报纸并按互惠条件支持他的财阀们的商业利益的政治家之间，却有天壤之别。而天真地、机械地做这件事的政治家，甚至一面做一面对自己说「我野心、自私、不择手段」的政治家，同按原则做这件事的政治家——他相信只要人人都走物质阻力最小的路线，结果便是一个完美和谐的宇宙里的适者生存——之间，也差不多有同样大的分别。一旦按原则造出了宿命论的空气，那么当事的各位政治家个人抱什么意见或迷信，就无关紧要了。
 
 ===Original===
 
@@ -856,15 +705,13 @@ A Kaiser who is a devout reader of sermons, a Prime Minister who is an emotional
 一位把布道文当虔修读物的德皇，一位以唱圣歌动情的首相，一位信奉罗马天主教的偏执将军，都可以充当这种政策的执行人；可政策本身将是一种无原则的机会主义；而所有这些政府都将像那个永远顺着风走、最后沦为乞丐的流浪汉，像那块滚下山坡、最后滚成雪崩的石头：他们的路是通向毁灭的路。
 
 ### The Betrayal of Western Civilization / 西方文明的背叛
-
-### The Betrayal of Western Civilization / 
 ===Original===
 
 Within sixty years from the publication of Darwin’s *Origin of Species* political opportunism had brought parliaments into contempt; created a popular demand for direct action by the organized industries (“Syndicalism”); and wrecked the centre of Europe in a paroxysm of that chronic terror of one another, that cowardice of the irreligious, which, masked in the bravado of militarist patriotism, had ridden the Powers like a nightmare since the Franco-Prussian war of 1870-71. The sturdy old cosmopolitan Liberalism vanished almost unnoticed. At the present moment all the new ordinances for the government of our Grown Colonies contain, as a matter of course, prohibitions of all criticism, spoken or written, of their ruling officials, which would have scandalized George III and elicited Liberal pamphlets from Catherine II. Statesmen are afraid of the suburbs, of the newspapers, of the profiteers, of the diplomatists, of the militarists, of the country houses, of the trade unions, of everything ephemeral on earth except the revolutions they are provoking; and they would be afraid of these if they were not too ignorant of society and history to appreciate the risk, and to know that a revolution always seems hopeless and impossible the day before it breaks out, and indeed never does break out until it seems hopeless and impossible; for rulers who think it possible take care to insure the risk by ruling reasonably. This brings about a condition fatal to all political stability: namely, that you never know where to have the politicians. If the fear of God was in them it might be possible to come to some general understanding as to what God disapproves of; and Europe might pull together on that basis. But the present panic, in which Prime Ministers drift from election to election, either fighting or running away from everybody who shakes a fist at them, makes a European civilization impossible. Such peace and prosperity as we enjoyed before the war depended on the loyalty of the Western States to their own civilization. That loyalty could find practical expression only in an alliance of the highly civilized Western Powers against the primitive tyrannies of the East. Britain, Germany, France, and the United States of America could have imposed peace on the world, and nursed modern civilization in Russia, Turkey, and the Balkans.
 
 ===Chinese===
 
-达尔文《物种起源》出版后不出六十年，政治机会主义已使各国议会声名扫地；激起了有组织产业直接行动的大众呼声（“工团主义”）；并在一阵慢性互相恐怖的痉挛里——那种无宗教者的怯懦，披着军国主义爱国心的大言不惭的外衣，自1870-71年普法战争以来就像一场噩梦骑在列强身上——把欧洲的中心砸了个稀烂。那老牌的世界主义自由主义，几乎无人察觉地消失了。眼下，我们各成熟殖民地的一切新政令，都理所当然地载有禁止一切口头的或书面的、针对其执政官员的批评的条款——这样的条款会叫乔治三世为之骇然，会引出叶卡捷琳娜二世的自由主义小册子。政治家们怕郊区、怕报纸、怕牟利者、怕外交官、怕军国主义者、怕乡间巨宅、怕工会，怕地上一切朝生暮死的东西，唯独不怕他们正在挑起的那几场革命；他们若不是对社会和历史无知到不知风险为何物、不知革命在爆发的前一天看来永远是无望而不可能的——而且非等到看来无望而不可能，革命也的确从不爆发——他们连革命也会怕的；因为觉得革命有可能的统治者，自会靠治理得合理来给这个风险上保险。这就造成了一种对一切政治稳定都是致命的局面：你永远摸不着政客的准头。倘若他们心里有对上帝的敬畏，也许还有可能就“上帝不赞成什么”达成某种普遍的谅解，欧洲也许还能以此为基础同心协力。可是眼下的这场恐慌——首相们从这次选举漂到那次选举，凡是冲他们挥拳头的，不是打就是逃——使欧洲文明成为不可能。我们战前享有的那点和平与繁荣，全靠西方各国对自己文明的忠诚。那种忠诚，只有落实为高度文明的西方列强结盟、共同对付东方的原始暴政，才有实际的表现。不列颠、德意志、法兰西和美利坚合众国，本可以合力把和平强加给世界，在俄罗斯、土耳其和巴尔干扶植起现代文明。
+达尔文《物种起源》出版后不出六十年，政治机会主义已使各国议会声名扫地；激起了有组织产业直接行动的大众呼声（「工团主义」）；并在一阵慢性互相恐怖的痉挛里——那种无宗教者的怯懦，披着军国主义爱国心的大言不惭的外衣，自1870-71年普法战争以来就像一场噩梦骑在列强身上——把欧洲的中心砸了个稀烂。那老牌的世界主义自由主义，几乎无人察觉地消失了。眼下，我们各直辖殖民地的一切新政令，都理所当然地载有禁止一切口头的或书面的、针对其执政官员的批评的条款——这样的条款会叫乔治三世为之骇然，会引出叶卡捷琳娜二世的自由主义小册子。政治家们怕郊区、怕报纸、怕牟利者、怕外交官、怕军国主义者、怕乡间巨宅、怕工会，怕地上一切朝生暮死的东西，唯独不怕他们正在挑起的那几场革命；他们若不是对社会和历史无知到不知风险为何物、不知革命在爆发的前一天看来永远是无望而不可能的——而且非等到看来无望而不可能，革命也的确从不爆发——他们连革命也会怕的；因为觉得革命有可能的统治者，自会靠治理得合理来给这个风险上保险。这就造成了一种对一切政治稳定都是致命的局面：你永远摸不着政客的准头。倘若他们心里有对上帝的敬畏，也许还有可能就「上帝不赞成什么」达成某种普遍的谅解，欧洲也许还能以此为基础同心协力。可是眼下的这场恐慌——首相们从这次选举漂到那次选举，凡是冲他们挥拳头的，不是打就是逃——使欧洲文明成为不可能。我们战前享有的那点和平与繁荣，全靠西方各国对自己文明的忠诚。那种忠诚，只有落实为高度文明的西方列强结盟、共同对付东方的原始暴政，才有实际的表现。不列颠、德意志、法兰西和美利坚合众国，本可以合力把和平强加给世界，在俄罗斯、土耳其和巴尔干扶植起现代文明。
 
 ===Original===
 
@@ -874,13 +721,11 @@ Now all this, it will be noticed, was fundamentally nothing but an idiotic attem
 
 ===Chinese===
 
-一切次要的考虑，本都该让位给这种高等文明团结的需要。实际发生的却是：法兰西和英格兰经由它们的录事——外交官们——同俄罗斯结盟，防备德意志；德意志同土耳其结盟，防备那三家；这两桩违反常情、自寻死路的组合互相扑到一起，打了一场比鞑靼人帖木儿以来的任何战争都更接近灭绝战争的战争；美利坚合众国则能躲多久躲多久，其余各国不是照此办理，便是出于强迫、贿赂，或对“面包哪边抹黄油”的判断而加入厮杀。而眼下，虽然主要战事已因德意志投降而停止——投降的条件，战胜国做梦也没想过要遵守——那逼迫德意志投降的封锁与饥馑的灭绝却仍在继续，尽管事情明摆着：战败者挨饿，战胜者也得挨饿，欧洲了结它的家当，靠的不是破产，而是坠入混沌。
+一切次要的考虑，本都该让位给这种高等文明团结的需要。实际发生的却是：法兰西和英格兰经由它们的录事——外交官们——同俄罗斯结盟，防备德意志；德意志同土耳其结盟，防备那三家；这两桩违反常情、自寻死路的组合互相扑到一起，打了一场比鞑靼人帖木儿以来的任何战争都更接近灭绝战争的战争；美利坚合众国则能躲多久躲多久，其余各国不是照此办理，便是出于强迫、贿赂，或对「面包哪边抹黄油」的判断而加入厮杀。而眼下，虽然主要战事已因德意志投降而停止——投降的条件，战胜国做梦也没想过要遵守——那逼迫德意志投降的封锁与饥馑的灭绝却仍在继续，尽管事情明摆着：战败者挨饿，战胜者也得挨饿，欧洲了结它的家当，靠的不是破产，而是坠入混沌。
 
-请注意，这一切归根结底，无非是每个交战国企图凭环境选择为自己捞到适者生存之利的一次蠢不可及的尝试。倘若西方列强当初照拉马克的方式——聪明地、有目的地、有生命地，为上帝更大的荣耀（ad majorem Dei gloriam），做尼采所谓“好欧洲人”——来挑选盟友，那早就有了国际联盟，也没有战争了。可是它们倚仗的选择纯粹是环境的机会主义选择，那些联盟不过是些便利的婚姻，于是结局不但坏得如其所料，而且坏得比最黑的悲观主义者所曾想象的还糟。
+请注意，这一切归根结底，无非是每个交战国企图凭环境选择为自己捞到适者生存之利的一次蠢不可及的尝试。倘若西方列强当初照拉马克的方式——聪明地、有目的地、有生命地，为上帝更大的荣耀（ad majorem Dei gloriam），做尼采所谓「好欧洲人」——来挑选盟友，那早就有了国际联盟，也没有战争了。可是它们倚仗的选择纯粹是环境的机会主义选择，那些联盟不过是些便利的婚姻，于是结局不但坏得如其所料，而且坏得比最黑的悲观主义者所曾想象的还糟。
 
 ### Circumstantial Selection in Finance / 金融中的环境选择
-
-### Circumstantial Selection in Finance / 
 ===Original===
 
 How it will all end we do not yet know. When wolves combine to kill a horse, the death of the horse only sets them fighting one another for the choicest morsels. Men are no better than wolves if they have no better principles: accordingly, we find that the Armistice and the Treaty have not extricated us from the war. A handful of Serbian regicides flung us into it as a sporting navvy throws a bull pup at a cat; but the Supreme Council, with all its victorious legions and all its prestige, cannot get us out of it, though we are heartily sick and tired of the whole business, and know now very well that it should never have been allowed to happen. But we are helpless before a slate scrawled with figures of National Debts. As there is no money to pay them because it was all spent on the war (wars have to be paid for on the nail) the sensible thing to do is to wipe the slate and let the wrangling States distribute what they can spare, on the sound communist principle of from each according to his ability, to each according to his need. But no: we have no principles left, not even commercial ones; for what sane commercialist would decree that France must not pay for her failure to defend her own soil; that Germany must pay for her success in carrying the war into the enemy’s country; and that as Germany has not the money to pay, and under our commercial system can make it only by becoming once more a commercial competitor of England and France, which neither of them will allow, she must borrow the money from England, or America, or even from France: an arrangement by which the victorious creditors will pay one another, and wait to get their money back until Germany is either strong enough to refuse to pay or ruined beyond the possibility of paying? Meanwhile Russia, reduced to a scrap of fish and a pint of cabbage soup a day, has fallen into the hands of rulers who perceive that Materialist Communism is at all events more effective than Materialist Nihilism, and are attempting to move in an intelligent and ordered manner, practising a very strenuous Intentional Selection of workers as fitter to survive than idlers; whilst the Western Powers are drifting and colliding and running on the rocks, in the hope that if they continue to do their worst they will get Naturally Selected for survival without the trouble of thinking about it.
@@ -890,15 +735,13 @@ How it will all end we do not yet know. When wolves combine to kill a horse, the
 这一切如何收场，我们还不知道。狼合伙杀死一匹马之后，马的死不过是叫它们为最肥的几块互相撕咬。人若没有更好的原则，并不比狼好：于是我们发现，停战协定和和约并没有把我们从战争里解救出来。一小撮塞尔维亚弑君者把我们扔进了战争，像个好玩的挖土工把一只小斗牛狗朝猫扔过去；可是最高会议，带着它全部的胜利军团和全部威望，却没法把我们弄出来，尽管我们对这整桩事早已恶心透顶、厌倦透顶，而且现在心里明白得很：当初根本不该容它发生。可是在一块涂满国债数字的石板上，我们毫无办法。既然钱都花在战争上了，没有钱来还（战争的账是必须当场付清的），那么聪明的办法就是把石板擦干净，让争吵的各国按健全的共产主义原则——各尽所能，按需分配——去分发它们拿得出的东西。可是不行：我们连原则都荡然无存了，连商业原则也没有了；因为哪个神志清醒的商业主义者会规定：法兰西未能保卫自己的国土，不必付账；德意志把战争打进了敌国，打了胜仗，倒必须付账；而德意志没有钱付，在我们的商业制度下，它只有重新成为英格兰和法兰西的商业竞争者才能挣出钱来——这两家又都不答应——于是它必须向英格兰、向美利坚、甚至向法兰西借这笔钱：这样一笔安排，胜利的债主们互相付钱，等着把钱收回，一直等到德意志要么强得拒付，要么烂得再无支付的可能？与此同时，俄罗斯，沦落到一天一小块鱼、一品脱白菜汤的地步，落进了这样一些统治者手里：他们看出唯物的共产主义无论如何比唯物的虚无主义更有效，正力图按聪明而有序的方式行动，极其起劲地实践一种有意选择——选劳动者，认为他们比游手好闲者更配生存；而西方列强却随波逐流、四处相撞、触礁搁浅，指望只要继续把最糟的事做绝，自会顺顺当当不用动脑子就被自然选择留下。
 
 ### The Homeopathic Reaction Against Darwinism / 对达尔文主义的顺势疗法式反动
-
-### The Homeopathic Reaction Against Darwinism / 
 ===Original===
 
 When, like the Russians, our Nihilists have it urgently borne in on them, by the brute force of rising wages that never overtake rising prices, that they are being Naturally Selected for destruction, they will perhaps remember that “Don’t Care came to a bad end,” and begin to look round for a religion. And the whole purpose of this book is to show them where to look. For, throughout all the godless welter of the infidel half-century, Darwinism has been acting not only directly but homeopathically, its poison rallying our vital forces not only to resist it and cast it out, but to achieve a new Reformation and put a credible and healthy religion in its place. Samuel Butler was the pioneer of the reaction as far as the casting out was concerned; but the issue was confused by the physiologists, who were divided on the question into Mechanists and Vitalists. The Mechanists said that life is nothing but physical and chemical action; that they have demonstrated this in many cases of so-called vital phenomena; and that there is no reason to doubt that with improved methods they will presently be able to demonstrate it in all of them. The Vitalists said that a dead body and a live one are physically and chemically identical, and that the difference can be accounted for only by the existence of a Vital Force. This seems simple; but the Anti-Mechanists objected to be called Vitalists (obviously the right name for them) on two contradictory grounds. First, that vitality is scientifically inadmissible, because it cannot be isolated and experimented with in the laboratory. Second, that force, being by definition anything that can alter the speed or direction of matter in motion (briefly, that can overcome inertia), is essentially a mechanistic conception. Here we had the New Vitalist only half extricated from the Old Mechanist, objecting to be called either, and unable to give a clear lead in the new direction. And there was a deeper antagonism. The Old Vitalists, in postulating a Vital Force, were setting up a comparatively mechanical conception as against the divine idea of the life breathed into the clay nostrils of Adam, whereby he became a living soul.
 
 ===Chinese===
 
-等到有一天，我们的虚无主义者们也像俄国人那样，被那只涨价的工资永远追不上涨价的物价的蛮力，迫在眉睫地砸明白了他们正被自然选择选中去毁灭的时候，他们也许会记起“‘无所谓’没有好下场”，开始四下张望找一门宗教。而这本书的全部用意，就是指点他们往哪里看。因为，在这不信神的半个世纪那场无神的混沌当中，达尔文主义一直在起直接的作用，也在起顺势疗法的作用：它的毒把我们的生命力集结起来，不但去抵抗它、排出它，而且去成就一场新的宗教改革，把一门可信而健全的宗教放进它的位置。就“排出”这一层说，塞缪尔·巴特勒是这场反动的先驱；可是这问题又被生理学家们搅乱了，他们在这问题上分成了机械论者和活力论者。机械论者说，生命不过是物理和化学的作用；说他们已经在许多所谓的生命现象里证明了这一点；说没有理由怀疑，方法一改进，他们不久就能在一切现象里证明它。活力论者说，死尸和活尸在物理和化学上完全相同，其分别只能用存在一种活力来解释。这看来简单；可是反机械论者们却从两个互相矛盾的理由出发，拒绝人家叫他们活力论者（这明明白白是他们的正名）。第一，活力在科学上不可承认，因为它无法分离出来、无法在实验室里实验。第二，力，照定义是一切能改变运动中物质的速度或方向的东西（简言之，能克服惰性的东西），本质上是个机械论概念。于是我们看到，新活力论者只从旧机械论者身上挣脱了一半，既不肯叫这个，又不肯叫那个，也没法在新方向上给出一个明白的引领。而还有一层更深的对立。旧活力论者设定一种活力，等于竖起一个相对机械的概念，来对抗那个神圣的观念——生命之气吹进亚当的泥坯鼻孔，他就成了活的魂。
+等到有一天，我们的虚无主义者们也像俄国人那样，被那只涨价的工资永远追不上涨价的物价的蛮力，迫在眉睫地砸明白了他们正被自然选择选中去毁灭的时候，他们也许会记起「『无所谓』没有好下场」，开始四下张望找一门宗教。而这本书的全部用意，就是指点他们往哪里看。因为，在这不信神的半个世纪那场无神的混沌当中，达尔文主义一直在起直接的作用，也在起顺势疗法的作用：它的毒把我们的生命力集结起来，不但去抵抗它、排出它，而且去成就一场新的宗教改革，把一门可信而健全的宗教放进它的位置。就「排出」这一层说，塞缪尔·巴特勒是这场反动的先驱；可是这问题又被生理学家们搅乱了，他们在这问题上分成了机械论者和活力论者。机械论者说，生命不过是物理和化学的作用；说他们已经在许多所谓的生命现象里证明了这一点；说没有理由怀疑，方法一改进，他们不久就能在一切现象里证明它。活力论者说，死尸和活尸在物理和化学上完全相同，其分别只能用存在一种活力来解释。这看来简单；可是反机械论者们却从两个互相矛盾的理由出发，拒绝人家叫他们活力论者（这明明白白是他们的正名）。第一，活力在科学上不可承认，因为它无法分离出来、无法在实验室里实验。第二，力，照定义是一切能改变运动中物质的速度或方向的东西（简言之，能克服惰性的东西），本质上是个机械论概念。于是我们看到，新活力论者只从旧机械论者身上挣脱了一半，既不肯叫这个，又不肯叫那个，也没法在新方向上给出一个明白的引领。而还有一层更深的对立。旧活力论者设定一种活力，等于竖起一个相对机械的概念，来对抗那个神圣的观念——生命之气吹进亚当的泥坯鼻孔，他就成了活的魂。
 
 ===Original===
 
@@ -910,7 +753,7 @@ These professional faction fights are ephemeral, and need not trouble us here. T
 
 新活力论者们，被他们的实验室研究灌满了一种生命感——其神异远远超出《创世记》的作者们那些相对孤陋的想象——把旧活力论者看成机械论者：他们曾试图用一句空话、一个虚构的物理力，把生死之间的鸿沟填平。
 
-这些行帮门户之争朝生暮死，不必在此劳神。本质上原是唯物论者的旧活力论者，已经进化成新活力论者；而新活力论者，正如每一位真正的科学家所必须是的那样，归根结底是位形而上学者。等新活力论者从青年时代的争论转向他的科学的未来时，他就不会再对“活力论者”这个名目、对“力”这个词既古老又大众而且完全正当的用法——用它指称形而上学的、也指称物理的克服惰性者——疙疙瘴瘴了。
+这些行帮门户之争朝生暮死，不必在此劳神。本质上原是唯物论者的旧活力论者，已经进化成新活力论者；而新活力论者，正如每一位真正的科学家所必须是的那样，归根结底是位形而上学者。等新活力论者从青年时代的争论转向他的科学的未来时，他就不会再对「活力论者」这个名目、对「力」这个词既古老又大众而且完全正当的用法——用它指称形而上学的、也指称物理的克服惰性者——疙疙瘩瘩了。
 
 ===Original===
 
@@ -921,8 +764,6 @@ Since the discovery of Evolution as the method of the Life Force the religion of
 自从发现进化是生命力的方法以来，形而上学的活力论的宗教一直在获得那种使受过教育的批判的人能够吸收它的确定性和具体性。其实它从来同我们同在。各大众宗教，被它们那些机会主义的红衣主教和主教们败坏了名声，却靠封了圣的圣徒们维持着信用——这些圣徒的秘密，在于他们把自己看作神圣力量与神圣愿望的工具和载体的那个观念：这观念在有些时刻会变成被那种力量狂喜地攫住的实际体验。而在这一切之上、之下，是千百万卑微无闻的人——有的全然不识字，有的意识不到自己有任何宗教，有的天真地以为本地的神祇、庙宇和祭司就代表着他们本能的正直——他们一直保全着那条甜美的传统：好人跟随一盏在他们里面、在他们上面、在他们前头照耀的光；坏人只顾自己；好人得救、蒙福，坏人沉沦、受苦。新教是一场朝着一盏光的追求的运动，那光叫作内在之光，因为每个人都必须亲眼看见它，而不是听信任何牧师的话、任何教会的说法。一句话，问题不在于一门新宗教，而在于把宗教的永恒精神重新蒸馏一遍，从而把它从那些俗务和传说的渣滓里解救出来——正是那些渣滓传说叫信仰变得不可能，虽然它们是一切教会、一切学派的家底。
 
 ### Religion and Romance / 宗教与传奇
-
-### Religion and Romance / 
 ===Original===
 
 It is the adulteration of religion by the romance of miracles and paradises and torture chambers that makes it reel at the impact of every advance in science, instead of being clarified by it. If you take an English village lad, and teach him that religion means believing that the stories of Noah’s Ark and the Garden of Eden are literally true on the authority of God himself, and if that boy becomes an artisan and goes into the town among the sceptical city proletariat, then, when the jibes of his mates set him thinking, and he sees that these stories cannot be literally true, and learns that no candid prelate now pretends to believe them, he does not make any fine distinctions: he declares at once that religion is a fraud, and parsons and teachers hypocrites and liars. He becomes indifferent to religion if he has little conscience, and indignantly hostile to it if he has a good deal.
@@ -941,22 +782,18 @@ But indifference will not guide nations through civilization to the establishmen
 
 ===Chinese===
 
-可是冷漠不能引导各个民族穿过文明、到达上帝完美之城的建立。一个冷漠的政治家是个自相矛盾的说法；而一个原则上冷漠的政治家，一个放任主义或混过去主义的教条家，迟早要跟我们捣大乱。我们的政治家必须想方设法弄到一门宗教；既然我们已投身于成人普选，它就必须是一门能够俗化的宗教。穆勒父子当年用话语首先道出的那个念头——“没有上帝；但这是家内的秘密”——以及贵族政治家和外交官们长期缄口持守的同一念头，如今行不通了；因为战后的文明复兴不可能靠人工呼吸来完成：一种不受蒙蔽的大众同意的驱动力是不可缺少的，而只要政治家还不能以一种共同宗教的语言诉诸人民的生命本能，它就不可能出现。上次大选里“吊死德皇”那一嗓子的大获成功，极其吓人地向我们显示了一种共同的非宗教如何能被近视的煽动家利用；而共同的非宗教将毁灭文明，除非用共同的宗教来对付它。
+可是冷漠不能引导各个民族穿过文明、到达上帝完美之城的建立。一个冷漠的政治家是个自相矛盾的说法；而一个原则上冷漠的政治家，一个放任主义或混过去主义的教条家，迟早要跟我们捣大乱。我们的政治家必须想方设法弄到一门宗教；既然我们已投身于成人普选，它就必须是一门能够俗化的宗教。穆勒父子当年用话语首先道出的那个念头——「没有上帝；但这是家内的秘密」——以及贵族政治家和外交官们长期缄口持守的同一念头，如今行不通了；因为战后的文明复兴不可能靠人工呼吸来完成：一种不受蒙蔽的大众同意的驱动力是不可缺少的，而只要政治家还不能以一种共同宗教的语言诉诸人民的生命本能，它就不可能出现。上次大选里「吊死德皇」那一嗓子的大获成功，极其吓人地向我们显示了一种共同的非宗教如何能被近视的煽动家利用；而共同的非宗教将毁灭文明，除非用共同的宗教来对付它。
 
 ### The Danger of Reaction / 反动的危险
-
-### The Danger of Reaction / 
 ===Original===
 
 And here arises the danger that when we realize this we shall do just what we did half a century ago, and what Pliable did in *The Pilgrim’s Progress* when Christian landed him in the Slough of Despond: that is, run back in terror to our old superstitions. We jumped out of the frying-pan into the fire; and we are just as likely to jump back again, now that we feel hotter than ever. History records very little in the way of mental activity on the part of the mass of mankind except a series of stampedes from affirmative errors into negative ones and back again. It must therefore be said very precisely and clearly that the bankruptcy of Darwinism does not mean that Nobodaddy was Somebodaddy *with* “body, parts, and passions” after all; that the world was made in the year 4004 BC; that damnation means a eternity of blazing brimstone; that the Immaculate Conception means that sex is sinful and that Christ was parthenogenetically brought forth by a virgin descended in like manner from a line of virgins right back to Eve; that the Trinity is an anthropomorphic monster with three heads which are yet only one head; that in Rome the bread and wine on the altar become flesh and blood, and in England, in a still more mystical manner, they do and they do not; that the Bible is an infallible scientific manual, an accurate historical chronicle, and a complete guide to conduct; that we may lie and cheat and murder and then wash ourselves innocent in the blood of the lamb on Sunday at the cost of a credo and a penny in the plate, and so on and so forth. Civilization cannot be saved by people not only crude enough to believe these things, but irreligious enough to believe that such belief constitutes a religion. The education of children cannot safely be left in their hands. If dwindling sects like the Church of England, the Church of Rome, the Greek Church, and the rest, persist in trying to cramp the human mind within the limits of these grotesque perversions of natural truths and poetic metaphors, then they must be ruthlessly banished from the schools until they either perish in general contempt or discover the soul that is hidden in every dogma. The real Class War will be a war of intellectual classes; and its conquest will be the souls of the children.
 
 ===Chinese===
 
-而这里就生出一种危险：当我们明白这一层时，我们会恰恰重演半个世纪前的所为，重演《天路历程》里“柔顺”的所为——基督徒把他带进了绝望泥潭，他便吓得跑了回去：也就是说，恐怖地跑回我们旧的迷信里去。我们从煎锅跳进了火里；如今我们觉得比先前更烫，也就同样可能再跳回去。历史记载的人类大众的心智活动寥寥，除了一连串从肯定的错误窜进否定的错误、又从否定的错误窜回肯定的错误的奔逃。因此必须说得非常确切、非常明白：达尔文主义的破产，并不意味着“没爸爸”到底还是那位“有爸爸”，当真有“身体、部分和激情”；并不意味着世界造于公元前4004年；并不意味着下地狱就是在硫磺烈火里永世烧烤；并不意味着圣母无染成胎意味着性是有罪的、基督是由一位童贞女单性生出、而她同样由一系童贞女一路单性追溯到夏娃；并不意味着三位一体是一个长着三颗头、三颗头又只是一颗头的拟人怪物；并不意味着在罗马，祭坛上的饼和酒变成肉和血，而在英格兰，以更神秘的方式，它们既变成了又没变成；并不意味着《圣经》是一部绝无谬误的科学手册、一部精确的编年史、一部完备的行为指南；并不意味着我们可以撒谎、欺骗、杀人，然后在礼拜天花上一句信经、盘里一枚便士，在羔羊的血里把自己洗成清白之身，如此等等。文明救不了自己，如果指望的人不但粗陋到相信这些东西，而且非宗教到以为这种相信就构成一门宗教。儿童的教育不能放心交在他们手里。倘若英国国教会、罗马教会、希腊教会等等这些日见萎缩的宗派，硬要继续把人的头脑禁锢在这些对自然真理和诗性比喻的荒唐歪曲之内，那就必须无情地把它们逐出学校，直到它们或者在普遍的鄙夷里灭亡，或者发现在每一条教义里藏着的那颗灵魂。真正的阶级战争将是一场智识阶级的战争；它要征服的，是孩子们的灵魂。
+而这里就生出一种危险：当我们明白这一层时，我们会恰恰重演半个世纪前的所为，重演《天路历程》里「柔顺」的所为——基督徒把他带进了绝望泥潭，他便吓得跑了回去：也就是说，恐怖地跑回我们旧的迷信里去。我们从煎锅跳进了火里；如今我们觉得比先前更烫，也就同样可能再跳回去。历史记载的人类大众的心智活动寥寥，除了一连串从肯定的错误窜进否定的错误、又从否定的错误窜回肯定的错误的奔逃。因此必须说得非常确切、非常明白：达尔文主义的破产，并不意味着「没爸爸」到底还是那位「有爸爸」，当真有「身体、部分和激情」；并不意味着世界造于公元前4004年；并不意味着下地狱就是在硫磺烈火里永世烧烤；并不意味着圣母无染成胎意味着性是有罪的、基督是由一位童贞女单性生出、而她同样由一系童贞女一路单性追溯到夏娃；并不意味着三位一体是一个长着三颗头、三颗头又只是一颗头的拟人怪物；并不意味着在罗马，祭坛上的饼和酒变成肉和血，而在英格兰，以更神秘的方式，它们既变成了又没变成；并不意味着《圣经》是一部绝无谬误的科学手册、一部精确的编年史、一部完备的行为指南；并不意味着我们可以撒谎、欺骗、杀人，然后在礼拜天花上一句信经、盘里一枚便士，在羔羊的血里把自己洗成清白之身，如此等等。文明救不了自己，如果指望的人不但粗陋到相信这些东西，而且非宗教到以为这种相信就构成一门宗教。儿童的教育不能放心交在他们手里。倘若英国国教会、罗马教会、希腊教会等等这些日见萎缩的宗派，硬要继续把人的头脑禁锢在这些对自然真理和诗性比喻的荒唐歪曲之内，那就必须无情地把它们逐出学校，直到它们或者在普遍的鄙夷里灭亡，或者发现在每一条教义里藏着的那颗灵魂。真正的阶级战争将是一场智识阶级的战争；它要征服的，是孩子们的灵魂。
 
 ### A Touchstone for Dogma / 教义的试金石
-
-### A Touchstone for Dogma / 
 ===Original===
 
 The test of a dogma is its universality. As long as the Church of England preaches a single doctrine that the Brahman, the Buddhist, the Mussulman, the Parsee, and all the other sectarians who are British subjects cannot accept, it has no legitimate place in the counsels of the British Commonwealth, and will remain what it is at present, a corrupter of youth, a danger to the State, and an obstruction to the Fellowship of the Holy Ghost. This has never been more strongly felt than at present, after a war in which the Church failed grossly in the courage of its profession, and sold its lilies for the laurels of the soldiers of the Victoria Cross. All the cocks in Christendom have been crowing shame on it ever since; and it will not be spared for the sake of the two or three faithful who were found even among the bishops. Let the Church take it on authority, even my authority (as a professional legend maker) if it cannot see the truth by its own light: no dogma can be a legend. A legend can pass an ethnical frontier as a legend, but not as a truth; whilst the only frontier to the currency of a sound dogma as such is the frontier of capacity for understanding it.
@@ -982,8 +819,6 @@ The feeling against the Bible has become so strong at last that educated people 
 对《圣经》的反感，最后竟强烈到这个地步：受过教育的人们不但拒绝亵渎自己的理智良心去读挪亚方舟的故事——它那讲动物的滑稽开头，讲鸟儿的妙极结尾——连大卫王的编年史也不肯读了，而那些记载很可能属实，而且肯定比我们当代君主们的官修传记坦率。
 
 ### What to Do with the Legends / 怎样处置诸传奇
-
-### What to Do with the Legends / 
 ===Original===
 
 What we should do, then, is to pool our legends and make a delightful stock of religious folklore on an honest basis for all mankind. With our minds freed from pretence and falsehood we could enter into the heritage of all the faiths. China would share her sages with Spain, and Spain her saints with China. The Ulster man who now gives his son an unmerciful thrashing if the boy is so tactless as to ask how the evening and the morning could be the first day before the sun was created, or to betray an innocent calf-love for the Virgin Mary, would buy him a bookful of legends of the creation and of mothers of God from all parts of the world, and be very glad to find his laddie as interested in such things as in marbles or Police and Robbers. That would be better than beating all good feeling towards religion out of the child, and blackening his mind by teaching him that the worshippers of the holy virgins, whether of the Parthenon or St. Peter’s, are fire-doomed heathens and idolaters. All the sweetness of religion is conveyed to the world by the hands of storytellers and image-makers. Without their fictions the truths of religion would for the multitude be neither intelligible nor even apprehensible; and the prophets would prophesy and the teachers teach in vain. And nothing stands between the people and the fictions except the silly falsehood that the fictions are literal truths, and that there is nothing in religion but fiction.
@@ -999,7 +834,7 @@ Let the Churches ask themselves why there is no revolt against the dogmas of mat
 
 ===Chinese===
 
-让各教会问问自己：为什么数学的教条无人反叛，而宗教的教条有人反叛。并不是数学的教条更容易懂。平方反比律在常人看来，同亚他那修信经一样不可索解。也不是科学里没有传奇、巫术、神迹，没有把骗子吹成英雄圣徒、把不毛的恶棍捧成探险家发现家的传记贴金。恰恰相反，科学主义的造像学和圣徒传，数量既多，大多又寒碜。可是从来没有一个学科学的学生被教导说：比重就在于相信阿基米德跳出浴盆、赤身裸体跑过叙拉古的街道喊“尤里卡，尤里卡”；也没有人教导说：只要有人能证明牛顿一辈子没进过果园，平方反比律就必须作废。当某位特别较真或特别有闯劲的细菌学家读了詹纳的小册子，发现它们尽可以出自一个无知却好奇而善观察的保姆之手，而绝不可能出自任何受过科学训练的头脑，他并不因此觉得整座科学大厦轰然倒塌、天花病从此不存在。也许有一天会到那步田地；因为卫生学正随着它挤进我们的学校，被教得同那里的宗教一样假；但在数学和物理里，信仰仍保持纯洁，你可以取律法而舍传奇，而不蒙异端的嫌疑。于是，数学家的塔岿然不动，而祭司的庙连根基都在摇晃。
+让各教会问问自己：为什么数学的教条无人反叛，而宗教的教条有人反叛。并不是数学的教条更容易懂。平方反比律在常人看来，同亚他那修信经一样不可索解。也不是科学里没有传奇、巫术、神迹，没有把骗子吹成英雄圣徒、把不毛的恶棍捧成探险家发现家的传记贴金。恰恰相反，科学主义的造像学和圣徒传，数量既多，大多又寒碜。可是从来没有一个学科学的学生被教导说：比重就在于相信阿基米德跳出浴盆、赤身裸体跑过叙拉古的街道喊「尤里卡，尤里卡」；也没有人教导说：只要有人能证明牛顿一辈子没进过果园，平方反比律就必须作废。当某位特别较真或特别有闯劲的细菌学家读了詹纳的小册子，发现它们尽可以出自一个无知却好奇而善观察的保姆之手，而绝不可能出自任何受过科学训练的头脑，他并不因此觉得整座科学大厦轰然倒塌、天花病从此不存在。也许有一天会到那步田地；因为卫生学正随着它挤进我们的学校，被教得同那里的宗教一样假；但在数学和物理里，信仰仍保持纯洁，你可以取律法而舍传奇，而不蒙异端的嫌疑。于是，数学家的塔岿然不动，而祭司的庙连根基都在摇晃。
 
 ### The Religious Art of the Twentieth Century / 二十世纪的宗教艺术
 ===Original===
@@ -1008,7 +843,7 @@ Creative Evolution is already a religion, and is indeed now unmistakeably the re
 
 ===Chinese===
 
-创造进化已经是一门宗教，而且的确明白无误地已是二十世纪的宗教，从伪基督教的灰烬里、从单纯的怀疑主义里、从机械论者和新达尔文主义者那些无灵魂的断言和盲目的否定里新生出来。可是在它有了自己的传奇、寓言、神迹之前，它成不了大众宗教。我说大众，不光是说叫村民能懂。我是说也得叫内阁大臣们能懂。指望职业政治家和行政官在宗教上给光给引领，是没有道理的。他既不是哲学家，也不是先知：他若是，他就去哲学思辨、去说预言了，不会为了实际政务的苦差把两样都丢下。苏格拉底和柯尔律治没有继续当兵；约翰·斯图亚特·穆勒哪怕自己愿意，也做不成威斯敏斯特在下议院的代表。威斯敏斯特的选民们佩服穆勒，因为他告诉他们：同他们打交道的种种难处，多半起于他们是一伙积习难改的说谎者。可是他们不肯第二次投那个人的票——那个人不怕踩破他们大家都在上面跳舞的那层谎言之壳；因为在他们看来，壳底下是火山口般的深渊，而不像他那样坚信真理终归是最坚实的立足之地。你的前座人永远是对大众宗教或大众非宗教的利用者。他既非专家，便只能有什么用什么；而在他能用之前，他必须从小听过关于它的故事，一生面前摆着由作家、画家、雕塑家、庙宇建筑师和一切高等艺术家们造出的关于它的一整套图像。哪怕他——这有时也有——在形而上学上是个票友，同时又是职业政治家，他也还是得照大众的图像行事，而不能照他自己的解释行事，倘若那些解释碰巧是异端的话。
+创造进化论已经是一门宗教，而且的确明白无误地已是二十世纪的宗教，从伪基督教的灰烬里、从单纯的怀疑主义里、从机械论者和新达尔文主义者那些无灵魂的断言和盲目的否定里新生出来。可是在它有了自己的传奇、寓言、神迹之前，它成不了大众宗教。我说大众，不光是说叫村民能懂。我是说也得叫内阁大臣们能懂。指望职业政治家和行政官在宗教上给光给引领，是没有道理的。他既不是哲学家，也不是先知：他若是，他就去哲学思辨、去说预言了，不会为了实际政务的苦差把两样都丢下。苏格拉底和柯尔律治没有继续当兵；约翰·斯图亚特·穆勒哪怕自己愿意，也做不成威斯敏斯特在下议院的代表。威斯敏斯特的选民们佩服穆勒，因为他告诉他们：同他们打交道的种种难处，多半起于他们是一伙积习难改的说谎者。可是他们不肯第二次投那个人的票——那个人不怕踩破他们大家都在上面跳舞的那层谎言之壳；因为在他们看来，壳底下是火山口般的深渊，而不像他那样坚信真理终归是最坚实的立足之地。你的前座人永远是对大众宗教或大众非宗教的利用者。他既非专家，便只能有什么用什么；而在他能用之前，他必须从小听过关于它的故事，一生面前摆着由作家、画家、雕塑家、庙宇建筑师和一切高等艺术家们造出的关于它的一整套图像。哪怕他——这有时也有——在形而上学上是个票友，同时又是职业政治家，他也还是得照大众的图像行事，而不能照他自己的解释行事，倘若那些解释碰巧是异端的话。
 
 ===Original===
 
@@ -1016,7 +851,7 @@ It will be seen then that the revival of religion on a scientific basis does not
 
 ===Chinese===
 
-由此可见，宗教在科学基础上的复兴，并不意味着艺术的死亡，而是艺术一场光荣的再生。的确，艺术只有在为活宗教提供图像的时候，才曾经伟大。而它只有在宗教已成迷信之后模仿那套图像的时候，才曾经真正可鄙。从乔托到卡帕齐奥的意大利绘画全是宗教绘画；它深深感动我们，具有真正的伟大。拿我们一百年前的画家们比一比：他们本该图解一门自家的信仰，却去靠模仿追求旧大师的效果。你若受得了，就端详端详希尔顿和海登那些沉闷的涂鸦吧：论素描、罩染、上釉、透视、解剖和“精妙的缩短法”，他们比乔托懂得多得多，却连解他鞋带的鞋扣儿都不配。拿莫扎特的《魔笛》、贝多芬的《第九交响曲》、瓦格纳的《指环》——全是朝新活力论艺术的伸探——比一比那些乏味的伪圣神剧和康塔塔：写它们不为别的，只因为韩德尔从前用这种法子打出过漂亮的雷；再比一比斯波尔和门德尔松、斯坦纳和帕里那些走味的甜点心——大多又太想虔诚，连可口都谈不上——它们在我们的音乐节上散布消化不良，直到我当众对帕里说出他那《约伯》的棒喝真话，唤起他对罪的觉悟。拿弗拉克斯曼和托瓦尔森和吉布森比菲狄亚斯和普拉克西特列斯，拿史蒂文斯比米开朗琪罗，拿布格罗的《圣母》比契马布埃的，拿舍弗尔和米勒的最好的歌剧基督们，比十五世纪末以前最糟的画家画得出的最糟的基督，你就必然感到：没有一场伟大的宗教运动，我们便休想有一场伟大的艺术运动。幻灭了的拉斐尔画得出一位圣母圣子，却画不出一位天后，而他技巧差得多的前人们在曾祖父的年代里都画得出；然而他能够伸向前二十世纪，画出一幅《人子变容》，那是他们画不出的。
+由此可见，宗教在科学基础上的复兴，并不意味着艺术的死亡，而是艺术一场光荣的再生。的确，艺术只有在为活宗教提供图像的时候，才曾经伟大。而它只有在宗教已成迷信之后模仿那套图像的时候，才曾经真正可鄙。从乔托到卡帕齐奥的意大利绘画全是宗教绘画；它深深感动我们，具有真正的伟大。拿我们一百年前的画家们比一比：他们本该图解一门自家的信仰，却去靠模仿追求旧大师的效果。你若受得了，就端详端详希尔顿和海登那些沉闷的涂鸦吧：论素描、罩染、上釉、透视、解剖和「精妙的缩短法」，他们比乔托懂得多得多，却连解他鞋带的鞋扣儿都不配。拿莫扎特的《魔笛》、贝多芬的《第九交响曲》、瓦格纳的《指环》——全是朝新活力论艺术的伸探——比一比那些乏味的伪圣神剧和康塔塔：写它们不为别的，只因为韩德尔从前用这种法子打出过漂亮的雷；再比一比斯波尔和门德尔松、斯坦纳和帕里那些走味的甜点心——大多又太想虔诚，连可口都谈不上——它们在我们的音乐节上散布消化不良，直到我当众对帕里说出他那《约伯》的棒喝真话，唤起他对罪的觉悟。拿弗拉克斯曼和托瓦尔森和吉布森比菲狄亚斯和普拉克西特列斯，拿史蒂文斯比米开朗琪罗，拿布格罗的《圣母》比契马布埃的，拿舍弗尔和米勒的最好的歌剧基督们，比十五世纪末以前最糟的画家画得出的最糟的基督，你就必然感到：没有一场伟大的宗教运动，我们便休想有一场伟大的艺术运动。幻灭了的拉斐尔画得出一位圣母圣子，却画不出一位天后，而他技巧差得多的前人们在曾祖父的年代里都画得出；然而他能够伸向二十世纪，画出一幅《人子变容》，那是他们画不出的。
 
 ===Original===
 
@@ -1041,7 +876,7 @@ In Beethoven’s day the business of art was held to be “the sublime and beaut
 
 ===Chinese===
 
-在贝多芬的时代，艺术的职分被认为就是“崇高与美”。到了我们这个时代，它沦落为模仿与艳情。两个时代里，“热情”这个字眼都随意使用；但在十八世纪，热情指最高一类不可抗拒的冲动：比如对天文学或对真理的热情。在我们，它已经只指情欲，别无其他。对欧洲的艺术，人们尽可以说安东尼对着凯撒尸体说的那句话：“你的一切征服、光荣、凯旋、战利品，都缩到这小小的尺度里了？”可实际上，缩掉的是欧洲的头脑；如我们所见，它全然忙于一场大扫除，要先把迷信清扫出门，再重新适应进化这个新概念。
+在贝多芬的时代，艺术的职分被认为就是「崇高与美」。到了我们这个时代，它沦落为模仿与艳情。两个时代里，「热情」这个字眼都随意使用；但在十八世纪，热情指最高一类不可抗拒的冲动：比如对天文学或对真理的热情。在我们，它已经只指情欲，别无其他。对欧洲的艺术，人们尽可以说安东尼对着凯撒尸体说的那句话：「你的一切征服、光荣、凯旋、战利品，都缩到这小小的尺度里了？」可实际上，缩掉的是欧洲的头脑；如我们所见，它全然忙于一场大扫除，要先把迷信清扫出门，再重新适应进化这个新概念。
 
 ### Evolution in the Theatre / 剧场中的进化
 ===Original===
@@ -1050,7 +885,7 @@ On the stage (and here I come at last to my own particular function in the matte
 
 ===Chinese===
 
-在舞台上（这里终于要说到我自己在这件事里的本分了），喜剧作为一门破坏的、讥诮的、批评的、否定的艺术，在高悲剧死亡之后维持着剧场不倒。从莫里哀到奥斯卡·王尔德，我们有一连串喜剧作家，他们纵然没有多少根本肯定的东西可说，至少是在反叛虚伪与欺诈，而且不但如他们自称的“以笑骂整饬风化”，还照约翰逊的说法，扫清我们头脑里的伪善，从而在错误面前显出一种不安——那正是智识活力最可靠的征候。与此同时，悲剧之名被一些末幕人人丧命的剧本冒领了，正如不顾莫里哀的先例，末幕人人成亲的剧本自称喜剧。可是悲剧也罢喜剧也罢，都不可能照一张只开列末幕最后时刻的处方炮制出来。莎士比亚不是用《哈姆雷特》结尾那场屠杀造出《哈姆雷特》，也不是用《第十二夜》结尾那场婚配造出《第十二夜》的。而他做不成一门宗教的自觉图像师，因为他没有自觉的宗教。于是他只好把他那非凡的天赋用在模仿这门极有娱乐性的艺术上，给我们那著名的“性格刻画”——正是它，使他的戏同司各特、大仲马和狄更斯的小说一样叫人心喜。他还发展出那门古怪而可疑的艺术：把自然的残忍化装成笑话，替我们搭一座躲避绝望的避难所。可是尽管有这些天赋，事实仍旧是：他从来不曾找到灵感写一出原创的戏。他把旧戏翻新，把流行的故事、把霍林斯赫德《编年史》和普鲁塔克《传记集》里的历史章节改编上舞台。这一切他做得（或者没做；因为艺术的代数里有负数）那样漫不经心，可见他的行当远在他的良心之外。诚然，他从不照搬借来的故事里的人物，因为对他来说，重新创造人物既省事又好玩；可他还是毫无顾忌地把借来的故事里的谋杀和恶行，成堆地压到他自己那些本质温厚的创造物头上，不管它们多么不般配。
+在舞台上（这里终于要说到我自己在这件事里的本分了），喜剧作为一门破坏的、讥诮的、批评的、否定的艺术，在高悲剧死亡之后维持着剧场不倒。从莫里哀到奥斯卡·王尔德，我们有一连串喜剧作家，他们纵然没有多少根本肯定的东西可说，至少是在反叛虚伪与欺诈，而且不但如他们自称的「以笑骂整饬风化」，还照约翰逊的说法，扫清我们头脑里的伪善，从而在错误面前显出一种不安——那正是智识活力最可靠的征候。与此同时，悲剧之名被一些末幕人人丧命的剧本冒领了，正如不顾莫里哀的先例，末幕人人成亲的剧本自称喜剧。可是悲剧也罢喜剧也罢，都不可能照一张只开列末幕最后时刻的处方炮制出来。莎士比亚不是用《哈姆雷特》结尾那场屠杀造出《哈姆雷特》，也不是用《第十二夜》结尾那场婚配造出《第十二夜》的。而他做不成一门宗教的自觉图像师，因为他没有自觉的宗教。于是他只好把他那非凡的天赋用在模仿这门极有娱乐性的艺术上，给我们那著名的「性格刻画」——正是它，使他的戏同司各特、大仲马和狄更斯的小说一样叫人心喜。他还发展出那门古怪而可疑的艺术：把自然的残忍化装成笑话，替我们搭一座躲避绝望的避难所。可是尽管有这些天赋，事实仍旧是：他从来不曾找到灵感写一出原创的戏。他把旧戏翻新，把流行的故事、把霍林斯赫德《编年史》和普鲁塔克《传记集》里的历史章节改编上舞台。这一切他做得（或者没做；因为艺术的代数里有负数）那样漫不经心，可见他的行当远在他的良心之外。诚然，他从不照搬借来的故事里的人物，因为对他来说，重新创造人物既省事又好玩；可他还是毫无顾忌地把借来的故事里的谋杀和恶行，成堆地压到他自己那些本质温厚的创造物头上，不管它们多么不般配。
 
 ===Original===
 
@@ -1060,9 +895,9 @@ Ever since Shakespeare, playwrights have been struggling with the same lack of r
 
 ===Chinese===
 
-而他那要一门哲学的生命需要，时时刻刻驱使他去寻一门；用的却是那古怪的行当法子：把哲学家当人物写进戏里，甚至把他的主人公写成哲学家；可是等他们上了台，他们却没有哲学可讲：他们只是悲观者和骂世者；他们偶尔来几段想充哲学的台词，比如“人生的七个时期”和“论自杀的独白”，正好显出莎士比亚对哲学为何物懂得多么浅。他硬挤进了最伟大的剧作家之列，却从不曾踏进米开朗琪罗、贝多芬、歌德和古代雅典舞台诗人们之所以伟大的那个区域。倘若不是他还有足够的宗教感、知道自己的无宗教状态是一种绝望，他其实根本算不上伟大。他那巍峨的《李尔王》，若不是里面明明白白承认了——倘若对宇宙所能说的不比哈姆雷特能说的更多，那么“我们之于诸神，正如顽童之于苍蝇：他们杀我们取乐”——就只是一部情节剧。
+而他那要一门哲学的生命需要，时时刻刻驱使他去寻一门；用的却是那古怪的行当法子：把哲学家当人物写进戏里，甚至把他的主人公写成哲学家；可是等他们上了台，他们却没有哲学可讲：他们只是悲观者和骂世者；他们偶尔来几段想充哲学的台词，比如「人生的七个时期」和「论自杀的独白」，正好显出莎士比亚对哲学为何物懂得多么浅。他硬挤进了最伟大的剧作家之列，却从不曾踏进米开朗琪罗、贝多芬、歌德和古代雅典舞台诗人们之所以伟大的那个区域。倘若不是他还有足够的宗教感、知道自己的无宗教状态是一种绝望，他其实根本算不上伟大。他那巍峨的《李尔王》，若不是里面明明白白承认了——倘若对宇宙所能说的不比哈姆雷特能说的更多，那么「我们之于诸神，正如顽童之于苍蝇：他们杀我们取乐」——就只是一部情节剧。
 
-自莎士比亚以来，剧作家们一直同这同一种宗教匮乏搏斗；其中许多人被迫沦为单纯的皮条客和轰动事件的贩子，因为尽管志向更高，他们找不到更好的题材。从康格里夫到谢里丹，他们虽有才智却那样不育，两代人加起来的产量不及莫里哀一个人的半个生涯；他们全都（并非无缘无故）以自己的行当为耻，宁愿被看作带点风流嗜好的时髦人物。在那片群魔殿里，哥尔德斯密斯是唯一得救的灵魂。
+自莎士比亚以来，剧作家们一直同这同一种宗教匮乏搏斗；其中许多人被迫沦为单纯的皮条客和轰动事件的贩子，因为尽管志向更高，他们找不到更好的题材。从康格里夫到谢里丹，他们虽有才智却那样不育，他们全部加起来的产量也不及莫里哀一生的产量；他们全都（并非无缘无故）以自己的行当为耻，宁愿被看作带点风流嗜好的时髦人物。在那片群魔殿里，哥尔德斯密斯是唯一得救的灵魂。
 
 ===Original===
 
@@ -1070,7 +905,7 @@ The leaders among my own contemporaries (now veterans) snatched at minor social 
 
 ===Chinese===
 
-我自己同时代人里的领头者们（如今都是老将了）宁可抓些细小的社会问题，也不肯全无更广的目的、只为金钱和名声写作。其中一位向我表示过他羡慕古希腊的剧作家，因为雅典人向他们要的，不是现代剧场那六七个破烂情节的什么“新颖别致”的化装，而是他们能从本邦熟悉而神圣的传奇里抽出的最深教训。“咱们都来写一出《厄勒克特拉》、一出《安提戈涅》、一出《阿伽门农》，看看能拿它做出什么来，”他说。可他一出也没写，因为这些传奇已不再是宗教：阿佛洛狄忒、阿耳忒弥斯和波塞冬，比他们的雕像死得更彻底。另一位，地位显赫，英式闹剧和巴黎戏剧的十八般武艺样样精熟，末了没有一篇布道可讲就写不了戏，可找到的经文又超不过伪清教的伪善，或那门叫我们的年轻女演员们爱惜名声如同爱惜容颜的婚姻投机。第三位，心肠太软，不肯用辛酸经验的现实来折断我们的精神，便从横在他和空荡荡的天之间的那片仙境云乡里，哄出了绵绵的哀感和精巧的谐趣。我们时代剧场的巨人们，易卜生和斯特林堡，给世界的安慰也不比我们多：其实少得多；因为他们连莎士比亚—狄更斯式的安慰——拿祸事取笑，准确地叫作喜剧性松弛——也拒绝给我们。我们那些解放了的年轻后继者鄙视我们，鄙视得很对。可只要戏剧还停留在前进化论阶段，他们也不会做得更好。让他们想想歌德这个伟大的例外。他作为剧作家的专门才具并不比莎士比亚、易卜生或斯特林堡富余，却已身在高天，而他们还在泥里咬牙切齿、徒然狂怒，至多在自己的窘境反讽里榨出一点酸溜溜的享受。歌德是奥林波斯式的：其余巨人们在一切方面都是地狱式的，除了一点：他们的诚实和他们对自己时代非宗教的拒斥——也就是说，他们是痛苦的、无望的。这不单是个年月的问题。歌德在1830年已是进化论者：而许多剧作家，连年轻的在内，到了1920年还没沾到创造进化的边。
+我自己同时代人里的领头者们（如今都是老将了）宁可抓些细小的社会问题，也不肯全无更广的目的、只为金钱和名声写作。其中一位向我表示过他羡慕古希腊的剧作家，因为雅典人向他们要的，不是现代剧场那六七个破烂情节的什么「新颖别致」的化装，而是他们能从本邦熟悉而神圣的传奇里抽出的最深教训。「咱们都来写一出《厄勒克特拉》、一出《安提戈涅》、一出《阿伽门农》，看看能拿它做出什么来，」他说。可他一出也没写，因为这些传奇已不再是宗教：阿佛洛狄忒、阿耳忒弥斯和波塞冬，比他们的雕像死得更彻底。另一位，地位显赫，英式闹剧和巴黎戏剧的十八般武艺样样精熟，末了没有一篇布道可讲就写不了戏，可找到的经文又超不过伪清教的伪善，或那门叫我们的年轻女演员们爱惜名声如同爱惜容颜的婚姻投机。第三位，心肠太软，不肯用辛酸经验的现实来折断我们的精神，便从横在他和空荡荡的天之间的那片仙境云乡里，哄出了绵绵的哀感和精巧的谐趣。我们时代剧场的巨人们，易卜生和斯特林堡，给世界的安慰也不比我们多：其实少得多；因为他们连莎士比亚—狄更斯式的安慰——拿祸事取笑，准确地叫作喜剧性松弛——也拒绝给我们。我们那些解放了的年轻后继者鄙视我们，鄙视得很对。可只要戏剧还停留在前进化论阶段，他们也不会做得更好。让他们想想歌德这个伟大的例外。他作为剧作家的专门才具并不比莎士比亚、易卜生或斯特林堡富余，却已身在高天，而他们还在泥里咬牙切齿、徒然狂怒，至多在自己的窘境反讽里榨出一点酸溜溜的享受。歌德是奥林波斯式的：其余巨人们在一切方面都是地狱式的，除了一点：他们的诚实和他们对自己时代非宗教的拒斥——也就是说，他们是痛苦的、无望的。这不单是个年月的问题。歌德在1830年已是进化论者：而许多剧作家，连年轻的在内，到了1920年还没沾到创造进化论的边。
 
 ===Original===
 
@@ -1078,7 +913,7 @@ Ibsen was Darwinized to the extent of exploiting heredity on the stage much as t
 
 ===Chinese===
 
-易卜生被达尔文化到这样的程度：在舞台上开发遗传，就像古雅典剧作家们开发复仇女神们一样；可是他的戏里没有一丝对创造进化的信仰或知识的痕迹，把它当作一门现代科学事实来看。诚然，那股诗意的渴望在他的《皇帝与加利利人》里够明显的了；可是易卜生的特色之一，便是对他来说唯有科学才算数；于是他把罗马先知所称“第三帝国”的那幅未来远景抛在了身后，当作一场乌托邦之梦，然后坐下来同现实认真角力——在那些征服了欧洲的现代生活剧里，他把从莫斯科到曼彻斯特每一座干朽剧场的积尘窗户都打破了。
+易卜生被达尔文化到这样的程度：在舞台上开发遗传，就像古雅典剧作家们开发复仇女神们一样；可是他的戏里没有一丝对创造进化论的信仰或知识的痕迹，把它当作一门现代科学事实来看。诚然，那股诗意的渴望在他的《皇帝与加利利人》里够明显的了；可是易卜生的特色之一，便是对他来说唯有科学才算数；于是他把罗马先知所称「第三帝国」的那幅未来远景抛在了身后，当作一场乌托邦之梦，然后坐下来同现实认真角力——在那些征服了欧洲的现代生活剧里，他把从莫斯科到曼彻斯特每一座干朽剧场的积尘窗户都打破了。
 
 ### My Own Part in the Matter / 我在这件事里的本分
 ===Original===
@@ -1087,7 +922,7 @@ In my own activities as a playwright I found this state of things intolerable. T
 
 ===Chinese===
 
-在我自己作为剧作家的活动中，我发现这种局面无法忍受。时髦剧场只规定一个严肃题材：偷情通奸。对严肃作家来说，这是天下最乏味的题材——不论它对那些读报只读警务栏、跳过剧评和社论的观众们是怎样。我试过贫民窟房东主义、教条的自由恋爱（伪易卜生主义）、卖淫、军国主义、婚姻、历史、时事政治、自然的基督教、民族性格和个人性格、世俗社会的种种悖论、猎夫、良心问题、职业的错觉与欺诈，统统织进一组古典风致的世态喜剧里——那种风致在当时大大地不合时宜，因为巴黎式的“结构”机械手艺才是剧场的硬性规定。可是这一切虽然占据了我，也在职业上确立了我，却没能使我成为我这个时代的宗教的图像师，从而尽到我这艺术家的天职。这一点我心里很清楚；因为我一直知道，文明之需要宗教，是一件生死攸关的事；而随着创造进化的概念发展起来，我看到我们终于够得着一门信仰了，它符合一切曾经抓住过人类的宗教的第一条件：即它首先并且根本地必须是一门超生物学。这对我是一个关键；因为我亲眼见过《圣经》拜物教，在顶住了休谟、伏尔泰之辈全部理性主义炮火之后，倒在才能差得远的进化论者们的猛攻面前，只因为他们把它当作生物学文献搞臭了它；从那一刻起，它便失去了抓手，留下能读会写的基督教世界没了信仰。我自己那点爱尔兰的十八世纪气质，使我不把一件事想成科学假说便无法相信它，尽管科学的随营人们那一切的丑行、江湖术、欺诈、受贿、轻信和错觉，还有伪科学卖药郎中们的厚颜谎言和祭司架势——这一切都被现代“中等教育”殷勤地灌输着——都那么骇人，以致我有时不得不在言语上把科学和知识分开，免得误导我的读者。
+在我自己作为剧作家的活动中，我发现这种局面无法忍受。时髦剧场只规定一个严肃题材：偷情通奸。对严肃作家来说，这是天下最乏味的题材——不论它对那些读报只读警务栏、跳过剧评和社论的观众们是怎样。我试过贫民窟房东主义、教条的自由恋爱（伪易卜生主义）、卖淫、军国主义、婚姻、历史、时事政治、自然的基督教、民族性格和个人性格、世俗社会的种种悖论、猎夫、良心问题、职业的错觉与欺诈，统统织进一组古典风致的世态喜剧里——那种风致在当时大大地不合时宜，因为巴黎式的「结构」机械手艺才是剧场的硬性规定。可是这一切虽然占据了我，也在职业上确立了我，却没能使我成为我这个时代的宗教的图像师，从而尽到我这艺术家的天职。这一点我心里很清楚；因为我一直知道，文明之需要宗教，是一件生死攸关的事；而随着创造进化论的概念发展起来，我看到我们终于够得着一门信仰了，它符合一切曾经抓住过人类的宗教的第一条件：即它首先并且根本地必须是一门超生物学。这对我是一个关键；因为我亲眼见过《圣经》拜物教，在顶住了休谟、伏尔泰之辈全部理性主义炮火之后，倒在才能差得远的进化论者们的猛攻面前，只因为他们把它当作生物学文献搞臭了它；从那一刻起，它便失去了抓手，留下能读会写的基督教世界没了信仰。我自己那点爱尔兰的十八世纪气质，使我不把一件事想成科学假说便无法相信它，尽管科学的随营人们那一切的丑行、江湖术、欺诈、受贿、轻信和错觉，还有伪科学卖药郎中们的厚颜谎言和祭司架势——这一切都被现代「中等教育」殷勤地灌输着——都那么骇人，以致我有时不得不在言语上把科学和知识分开，免得误导我的读者。
 
 ===Original===
 
@@ -1103,7 +938,7 @@ Accordingly, in 1901, I took the legend of Don Juan in its Mozartian form and ma
 
 ===Chinese===
 
-于是，1901年，我取过唐璜的传奇，取它的莫扎特式形态，把它编成创造进化的一出戏剧寓言。可是那时我的发明之才和喜剧之才正处在顶峰，把它装点得太华丽、太挥霍了。我给它围上了一部喜剧，它只占其中一幕；而那一幕又完全是插话式的（那是一场梦，并不影响全剧的行动），所以那部喜剧可以拆下来单独演：其实全剧长得骇人，整部戏几乎没法从头演到尾，虽然在苏格兰这个壮举由埃斯米·珀西先生完成过几次——当年先进戏剧的几支孤军之一就是他领的。我还给出版物配上了一副堂皇的框架：一篇序、一部题为《革命家手册》的附录、外加一场格言烟火的终场表演。效果显然太叫人眩晕，结果谁也没有注意到那场智识漩涡中心的新宗教。现在我声明：我翻这些筋斗，并不是单单逞一时之快。我这样做，是因为当时流行的剧场批评最坏的一条成见，就是认为舞台上容不得智识的严肃；认为剧场是浅薄消遣之地；认为人们进城劳累一天、脑力紧绷之后，上那儿是去求舒解的：一句话，剧作家就是个靠廉价情感制造不卫生甜点的人。我对这一切的回答，是把我的全部智识货色都摆进橱窗，挂在《人与超人》的招牌底下。我这项设计的那部分成功了。靠运气和演技，那部喜剧在舞台上打了胜仗；那本书也颇被议论了一阵。从此，剧场的糖果铺论丢了脸；它的批评代言人们被迫摆出一副智识的姿态——那虽然往往比他们旧日智识虚无的粗鄙更叫人受不了，至少承认了剧场的尊严，更不必说承认了靠批评剧场为生者们的用处。而年轻的剧作家们不但认真对待起他们的艺术，自己也被人认真对待了。那种本该去当报童的批评家，如今已比较罕见了。
+于是，1901年，我取过唐璜的传奇，取它的莫扎特式形态，把它编成创造进化论的一出戏剧寓言。可是那时我的发明之才和喜剧之才正处在顶峰，把它装点得太华丽、太挥霍了。我给它围上了一部喜剧，它只占其中一幕；而那一幕又完全是插话式的（那是一场梦，并不影响全剧的行动），所以那部喜剧可以拆下来单独演：其实全剧长得骇人，整部戏几乎没法从头演到尾，虽然在苏格兰这个壮举由埃斯米·珀西先生完成过几次——当年先进戏剧的几支孤军之一就是他领的。我还给出版物配上了一副堂皇的框架：一篇序、一部题为《革命家手册》的附录、外加一场格言烟火的终场表演。效果显然太叫人眩晕，结果谁也没有注意到那场智识漩涡中心的新宗教。现在我声明：我翻这些筋斗，并不是单单逞一时之快。我这样做，是因为当时流行的剧场批评最坏的一条成见，就是认为舞台上容不得智识的严肃；认为剧场是浅薄消遣之地；认为人们进城劳累一天、脑力紧绷之后，上那儿是去求舒解的：一句话，剧作家就是个靠廉价情感制造不卫生甜点的人。我对这一切的回答，是把我的全部智识货色都摆进橱窗，挂在《人与超人》的招牌底下。我这项设计的那部分成功了。靠运气和演技，那部喜剧在舞台上打了胜仗；那本书也颇被议论了一阵。从此，剧场的糖果铺论丢了脸；它的批评代言人们被迫摆出一副智识的姿态——那虽然往往比他们旧日智识虚无的粗鄙更叫人受不了，至少承认了剧场的尊严，更不必说承认了靠批评剧场为生者们的用处。而年轻的剧作家们不但认真对待起他们的艺术，自己也被人认真对待了。那种本该去当报童的批评家，如今已比较罕见了。
 
 ===Original===
 
@@ -1111,7 +946,7 @@ I now find myself inspired to make a second legend of Creative Evolution without
 
 ===Chinese===
 
-如今我发觉自己有了灵感，要再造一个创造进化的传奇，这回不再枝蔓、不再藻饰。我的沙漏快漏完了；1901年的勃勃生气，已老化成1930年的絮叨；而那场战争已严厉地晓谕：这件事开不得玩笑。我丢开唐璜的传奇连同它那情欲的联想，回到伊甸园的传奇上来。我开发点金石那永恒的兴趣——那叫人长生不死的东西。至于我这部创造进化圣经的开头何等粗糙，我希望我并未抱着超出人力所不可避免的错觉。我在我这个年纪尽力而为。我的才力在衰减；可是对那些在我盛年嫌我光彩得叫人受不了的人们来说，这样岂不更好。我希望，出自更年轻之手的成百个更贴切、更优雅的寓言，很快就会把我的这一篇远远抛在后面，正如十五世纪的宗教画把早期基督徒们最初的图像尝试远远抛在后面一样。怀着这个希望，我退场，拉开幕来。
+如今我发觉自己有了灵感，要再造一个创造进化论的传奇，这回不再枝蔓、不再藻饰。我的沙漏快漏完了；1901年的勃勃生气，已老化成1930年的絮叨；而那场战争已严厉地晓谕：这件事开不得玩笑。我丢开唐璜的传奇连同它那情欲的联想，回到伊甸园的传奇上来。我开发点金石那永恒的兴趣——那叫人长生不死的东西。至于我这部创造进化论圣经的开头何等粗糙，我希望我并未抱着超出人力所不可避免的错觉。我在我这个年纪尽力而为。我的才力在衰减；可是对那些在我盛年嫌我光彩得叫人受不了的人们来说，这样岂不更好。我希望，出自更年轻之手的成百个更贴切、更优雅的寓言，很快就会把我的这一篇远远抛在后面，正如十五世纪的宗教画把早期基督徒们最初的图像尝试远远抛在后面一样。怀着这个希望，我退场，拉开幕来。
 
 ## Dramatis Personae / 剧中人
 ===Original===
@@ -1228,9 +1063,9 @@ Several Youths and Maidens
 
 弗兰克林·巴纳巴斯（Franklyn Barnabas）
 
-威廉·“比尔”·哈斯拉姆（William “Bill” Haslam）
+威廉·「比尔」·哈斯拉姆（William “Bill” Haslam）
 
-辛西娅·“机灵”·巴纳巴斯（Cynthia “Savvy” Barnabas）
+辛西娅·「萨薇」·巴纳巴斯（Cynthia “Savvy” Barnabas）
 
 乔伊斯·伯奇（Joyce Burge）
 
@@ -1270,17 +1105,17 @@ Several Youths and Maidens
 
 安布罗斯（Ambrose），英国首相
 
-第五部：思想所能及的远方
+第五部：思之所极
 
 斯特雷丰（Strephon）
 
-一位古人（男）
+一位长者（男）
 
 克洛厄（Chloe）
 
 阿西斯（Acis）
 
-一位古人（女）
+一位长者（女）
 
 阿玛丽莉斯（Amaryllis）
 
@@ -1292,9 +1127,9 @@ Several Youths and Maidens
 
 皮格马利翁（Pygmalion）
 
-奥兹曼迪亚斯（Ozymandias），一具男性自动人
+奥兹曼迪亚斯（Ozymandias），一具男性自动机
 
-克娄巴特拉（Cleopatra），一具女性自动人
+克娄巴特拉（Cleopatra），一具女性自动机
 
 亚当
 
@@ -1312,12 +1147,7 @@ Several Youths and Maidens
 
 
 ===Chinese===
-
-第一部
-
 ### Act I / 第一幕
-
-### Act I / 
 ===Original===
 
 The Garden of Eden. Afternoon. An immense **serpent** is sleeping with her head buried in a thick bed of Johnswort, and her body coiled in apparently endless rings through the branches of a tree, which is already well grown; for the days of creation have been longer than our reckoning. She is not yet visible to anyone unaware of her presence, as her colors of green and brown make a perfect camouflage. Near her head a low rock shows above the Johnswort.
@@ -1988,7 +1818,7 @@ The rock and tree are on the border of a glade in which lies a dead fawn all awr
 
 ===Chinese===
 
-**亚当**：*（激动得把**蛇**的头都丢开了。）*什么！夏娃：这件事上你可不许要我。但愿终有一天有个尽头，却又没有尽头！但愿我能从非得永远忍受自己的恐怖里解脱出来！但愿这座可怕园子的操心能交给别的什么园丁！但愿那声音派下的哨兵能换岗！但愿那叫我一天天撑得住的休息和睡眠，能在许多天之后长成一场永恒的安息、一场永恒的沉睡——那样，我的日子再长我也扛得住了。只是，总得有个尽头，有个尽头：永恒，我没有那么强壮的筋骨受用。
+**亚当**：*（激动得把**蛇**的头都丢开了。）*什么！夏娃：这件事上你可不许耍我。但愿终有一天有个尽头，却又没有尽头！但愿我能从非得永远忍受自己的恐怖里解脱出来！但愿这座可怕园子的操心能交给别的什么园丁！但愿那声音派下的哨兵能换岗！但愿那叫我一天天撑得住的休息和睡眠，能在许多天之后长成一场永恒的安息、一场永恒的沉睡——那样，我的日子再长我也扛得住了。只是，总得有个尽头，有个尽头：永恒，我没有那么强壮的筋骨受用。
 
 **蛇**：你不必活着看到另一个夏天；却又不会有尽头。
 
@@ -2010,7 +1840,7 @@ The rock and tree are on the border of a glade in which lies a dead fawn all awr
 
 **蛇**：我会把秘密告诉夏娃；她会告诉你。
 
-**亚当**：秘密！*（他偏地转向**蛇**，脚踩着了个尖东西。）*哦！
+**亚当**：秘密！*（他猛地转向**蛇**，脚踩着了个尖东西。）*哦！
 
 **夏娃**：怎么啦？
 
@@ -2411,8 +2241,6 @@ The rock and tree are on the border of a glade in which lies a dead fawn all awr
 **夏娃**：现在说秘密。秘密。*（她坐上岩石，张开双臂抱住**蛇**，蛇开始对她耳语。）*
 
 ### Act II / 第二幕
-
-### Act II / 
 ===Original===
 
 A few centuries later. Morning. An oasis in Mesopotamia. Close at hand the end of a log house abuts on a kitchen garden. **Adam** is digging in the middle of the garden. On his right, **Eve** sits on a stool in the shadow of a tree by the doorway, spinning flax. Her wheel, which she turns by hand, is a large disc of heavy wood, practically a flywheel. At the opposite side of the garden is a thorn brake with a passage through it barred by a hurdle.
@@ -2439,7 +2267,7 @@ The two are scantily and carelessly dressed in rough linen and leaves. They have
 
 ===Chinese===
 
-几百年后。清晨。美索不达米亚的一片绿洲。近处，一座木屋的尽头紧挨着一块菜园。**亚当**正在园子当中掘地。他右手边，**夏娃**坐在门口树荫下的一张凳子上纺亚麻。她那用手续的纺轮是一大片沉重的木头，实际上是个飞轮。园子的另一头是一带荆棘丛，中间一条通道用一道栅栏挡着。
+几百年后。清晨。美索不达米亚的一片绿洲。近处，一座木屋的尽头紧挨着一块菜园。**亚当**正在园子当中掘地。他右手边，**夏娃**坐在门口树荫下的一张凳子上纺亚麻。她那用手摇的纺轮是一大片沉重的木头，实际上是个飞轮。园子的另一头是一带荆棘丛，中间一条通道用一道栅栏挡着。
 
 两人马马虎虎地穿着粗麻布和树叶，衣不蔽体。他们失去了青春和风姿；**亚当**胡须蓬乱，头发剪得参差不齐；可他们依然结实，正当盛年。**亚当**满面愁容，像个庄稼汉。**夏娃**脾气好些（愁也愁过了），坐着纺线，想心事。
 
@@ -2533,7 +2361,7 @@ The two are scantily and carelessly dressed in rough linen and leaves. They have
 
 ===Chinese===
 
-**夏娃**：*（怒把纺杆摔在地上。）*什么！你竟敢跑到这里来夸口那个没用的卢娅（Lua），最坏的闺女、最坏的老婆！你是她的主子！你做她的奴隶，做得比亚当的牛、比你的牧羊狗还彻底。好家伙，等你拼了命杀死野猪，要赏她一口肉吃她的辛苦！哈！可怜虫：你以为我不认得她、不认得你，认不到这份上？你设陷阱捕白鼬、捕紫貂、捕蓝狐，好挂在她那懒肩膀上，叫她看上去更像头牲口而不像个女人，那时候你冒的是生命的险吗？你不得不去张网捕那些娇嫩的小鸟，因为她嚼正经吃食嫌费事，那时候你那大英雄的气概又剩下几分？你拼了命杀虎；可你冒那险换来的虎皮归了谁？她拿去躺，把你不吃的腐肉扔给你。你打仗，因为你以为你的打仗叫她倾慕你、渴慕你。傻子：她叫你打仗，是因为你把被你杀掉的人的饰物和财宝带给她，是因为惧怕你的人用权力和黄金向她献媚、向她讨妤。你说我拿亚当当便利品：我，这个纺线持家、生养儿女、做个女人而不是取悦男人、吸男人血的宠物的人！你算什么，你这涂脂抹脸和一捆臭鼬皮毛的可怜奴隶？我生你的时候，你是个男娃。我生卢娅的时候，她是个女娃。你们把自己作践成什么了？
+**夏娃**：*（怒把纺杆摔在地上。）*什么！你竟敢跑到这里来夸口那个没用的卢娅（Lua），最坏的闺女、最坏的老婆！你是她的主子！你做她的奴隶，做得比亚当的牛、比你的牧羊狗还彻底。好家伙，等你拼了命杀死野猪，要赏她一口肉算她的辛苦！哈！可怜虫：你以为我不认得她、不认得你，认不到这份上？你设陷阱捕白鼬、捕紫貂、捕蓝狐，好挂在她那懒肩膀上，叫她看上去更像头牲口而不像个女人，那时候你冒的是生命的险吗？你不得不去张网捕那些娇嫩的小鸟，因为她嚼正经吃食嫌费事，那时候你那大英雄的气概又剩下几分？你拼了命杀虎；可你冒那险换来的虎皮归了谁？她拿去躺，把你不吃的腐肉扔给你。你打仗，因为你以为你的打仗叫她倾慕你、渴慕你。傻子：她叫你打仗，是因为你把被你杀掉的人的饰物和财宝带给她，是因为惧怕你的人用权力和黄金向她献媚、向她讨好。你说我拿亚当当便利品：我，这个纺线持家、生养儿女、做个女人而不是取悦男人、吸男人血的宠物的人！你算什么，你这涂脂抹脸和一捆臭鼬皮毛的可怜奴隶？我生你的时候，你是个男娃。我生卢娅的时候，她是个女娃。你们把自己作践成什么了？
 
 **该隐**：*（把矛垂进持盾手臂的弯里，捻着髭须。）*有比人更高的。有英雄，有超人。
 
@@ -2725,7 +2553,7 @@ The two are scantily and carelessly dressed in rough linen and leaves. They have
 
 **亚当**：天空是空的，孩子。大地是多产的。大地养活我们。它给了我们力气，我们靠这力气造出了你和全人类。离开你所鄙夷的泥土，你会凄凄惨惨地死掉。
 
-**该隐**：我反抗泥土。我反抗吃食。你说它给我们力气：它不也变成污秽、拿疾病打我们吗？我反抗这些你们和母亲如此得意的生育。它们把我们拖到牲口的水平上。倘若末了的事还得像开头一样，那就叫人类灭亡吧。倘若我必须像熊一样吃食，卢娅必须像熊一样产崽，那我宁可为熊，不为人；因为熊不害臊：它不知有更好的。你甘心像熊，我不甘心。守着给你生孩子的女人吧：我要去找给我梦的女人。在地上刨你们的吃食吧：我要用我的箭从天上取它来，或者在它顶着生命的骄傲在地上游走时一击把它打倒。倘若我非得吃要不死，那我至少要叫它离地越远越好。要叫牛先把它变成比草高贵的东西，再送到我这里来。而既然人比牛高贵，将来有一天，我要让我的敌人吃牛；然后我杀了他，吃他。
+**该隐**：我反抗泥土。我反抗吃食。你说它给我们力气：它不也变成污秽、拿疾病打我们吗？我反抗这些你们和母亲如此得意的生育。它们把我们拖到牲口的水平上。倘若末了的事还得像开头一样，那就叫人类灭亡吧。倘若我必须像熊一样吃食，卢娅必须像熊一样产崽，那我宁可为熊，不为人；因为熊不害臊：它不知有更好的。你甘心像熊，我不甘心。守着给你生孩子的女人吧：我要去找给我梦的女人。在地上刨你们的吃食吧：我要用我的箭从天上取它来，或者在它顶着生命的骄傲在地上游走时一击把它打倒。倘若我不吃就会死，那我至少要叫它离地越远越好。要叫牛先把它变成比草高贵的东西，再送到我这里来。而既然人比牛高贵，将来有一天，我要让我的敌人吃牛；然后我杀了他，吃他。
 
 **亚当**：怪物！你听见了吗，夏娃？
 
@@ -2902,7 +2730,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 战后最初几年。一位气度不凡的**绅士**，五十岁，坐在一间陈设讲究的宽敞书房里写字。他一身黑衣。上衣是长礼服；领带是白的；他的马甲虽说不完全是牧师的马甲，他的领子虽说从前面扣而不是从后面扣，但同四周陈设显示的殷实、同他本人气宇的出众合在一起，仍叫人联想到教会的显贵。不过，他分明既不是教长也不是主教；做一名受欢迎的非国教热衷家，他未免太嗜智而近冷；做一位大名鼎鼎的校长，他又不够愁苦。
 
-书房的窗子宽大，带舒适的窗座，俯瞰着汉普斯特德荒原，朝伦敦方向。时当春天一个晴朗的下午，屋里满是阳光。面向这些窗子，右手是壁炉，里面几根木柴在徐徐闷烧，炉前的地毯上摆着两把舒适的图书室扶手椅；壁炉过去一旁是门；正前方是写字台，**那位教会绅士**坐在台前，偏在左首，侧着右脸对着你，正对房门；左手一张长榻；右手两把奇彭代尔椅。屋子中央、写字台前还有一张包衬的方凳。四壁上书架覆顶，橱柜垫底。
+书房的窗子宽大，带舒适的窗座，俯瞰着汉普斯特德荒野，朝伦敦方向。时当春天一个晴朗的下午，屋里满是阳光。面向这些窗子，右手是壁炉，里面几根木柴在徐徐闷烧，炉前的地毯上摆着两把舒适的图书室扶手椅；壁炉过去一旁是门；正前方是写字台，**那位教会绅士**坐在台前，偏在左首，侧着右脸对着你，正对房门；左手一张长榻；右手两把奇彭代尔椅。屋子中央、写字台前还有一张包衬的方凳。四壁上书架覆顶，橱柜垫底。
 
 门开了；**另一位绅士**——比教会那位矮些，年纪不相上下，穿一套穿旧了的斜纹呢便服，蓄着短须，举止气派都随便得多——探进头来。
 
@@ -2976,17 +2804,17 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **哈斯拉姆**：*（在方凳上坐下。）*多谢多谢。
 
-**教会绅士**：*（回到座位。）*这是我弟弟康拉德，贾罗菲尔德大学的生物学教授：康拉德·巴纳巴斯博士（Dr. Conrad Barnabas）。我叫富兰克林：富兰克林·巴纳巴斯（Franklyn Barnabas）。我自己也在教会里待过几年。
+**教会绅士**：*（回到座位。）*这是我弟弟康拉德，贾罗菲尔德大学的生物学教授：康拉德·巴纳巴斯博士（Dr. Conrad Barnabas）。我叫弗兰克林：弗兰克林·巴纳巴斯（Franklyn Barnabas）。我自己也在教会里待过几年。
 
 **哈斯拉姆**：*（会心。）*是啊：身不由己嘛。家里有个圣职肥缺，或者自家老爷子认得哪位恩主，做父母的就把你塞进教会了。
 
 **康拉德**：*（在离得最远的那把奇彭代尔椅上坐下，好笑地哼了一声。）*哼！
 
-**富兰克林**：有时候，又是被自己的良心塞出来的。
+**弗兰克林**：有时候，又是被自己的良心塞出来的。
 
 **哈斯拉姆**：哦是；可像我这样的人还能上哪儿去？眼前有份差事、又没有更好的事做的时候，我怕自己不够聪明，抠不动那些字眼儿。教会对你们诸位也许厚了点；对我满够好的。反正够我用一辈子了。*（他脾气很好地笑着。）*
 
-**富兰克林**：*（重新来了精神。）*又来了！你瞧见没有，康？「够我用一辈子」。人的命太短，短得没法拿它当真。
+**弗兰克林**：*（重新来了精神。）*又来了！你瞧见没有，康？「够我用一辈子」。人的命太短，短得没法拿它当真。
 
 **哈斯拉姆**：这当然也算一种看法。
 
@@ -3028,33 +2856,33 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：我不是被塞进教会的，哈斯拉姆先生：我觉得同上帝同行是我的天职，像以诺一样。同行了二十年，我才明白，我同行的是自己的无知和自负，离我冒充的那份阅历和智慧，还差着一百五十年呢。
+**弗兰克林**：我不是被塞进教会的，哈斯拉姆先生：我觉得同上帝同行是我的天职，像以诺一样。同行了二十年，我才明白，我同行的是自己的无知和自负，离我冒充的那份阅历和智慧，还差着一百五十年呢。
 
-**哈斯拉姆**：这么一想，老玛土撒拉（Methuselah）当年怕是任何一桩终身的事都要三思而后应承吧。我要是想到自己要活九百六十岁，我看我就不待在教会里了。
+**哈斯拉姆**：这么一想，老玛士撒拉（Methuselah）当年怕是任何一桩终身的事都要三思而后应承吧。我要是想到自己要活九百六十岁，我看我就不待在教会里了。
 
-**富兰克林**：人哪怕只活那个数目的三分之一，教会也必得同眼下这个东西大不一样。
+**弗兰克林**：人哪怕只活那个数目的三分之一，教会也必得同眼下这个东西大不一样。
 
 **康拉德**：我要是靠得住有九百六十年，我就能把自己造就成一个真正的生物学家，而不是现在这样：一个学步的孩子。你敢保，倘若给你几个世纪去当牧师，你就当不成一个好牧师？
 
 **哈斯拉姆**：哦，**我**没什么大毛病：做个像样的牧师容易得很。噎住我的是教会本身。九百年我可钉不下来。我非扔了它不可。您知道的，有时候，主教大人——一件顶珍贵的化石——放出一套比平常格外过时的东西来，我园子里那只鸟就开腔了。
 
-**富兰克林**：鸟？
+**弗兰克林**：鸟？
 
 **哈斯拉姆**：哦是。那儿有只鸟，一到春天就唱个不停：「钉下去还是扔掉：钉下去还是扔掉」——就这么个调——一唱一个钟头。可惜我父亲当年没给我另找一家铺子。
 
 **客厅女仆**：有信要付邮吗，先生？
 
-**富兰克林**：这些。*（他递过一篮信。她走到桌前取走。）*
+**弗兰克林**：这些。*（他递过一篮信。她走到桌前取走。）*
 
 **哈斯拉姆**：*（对**女仆**。）*您还没告诉巴纳巴斯先生吧？
 
 **客厅女仆**：*（微微一缩。）*没有，先生。
 
-**富兰克林**：告诉我什么？
+**弗兰克林**：告诉我什么？
 
 **哈斯拉姆**：她要辞工了？
 
-**富兰克林**：当真？很遗憾。是我们的不是吗，哈斯拉姆先生？
+**弗兰克林**：当真？很遗憾。是我们的不是吗，哈斯拉姆先生？
 
 **哈斯拉姆**：一点也不。她在这儿过得好得很。
 
@@ -3130,11 +2958,11 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **哈斯拉姆**：*（欣然。）*正是。
 
-**富兰克林**：她来不及养成一个受过良训的良心。
+**弗兰克林**：她来不及养成一个受过良训的良心。
 
 **哈斯拉姆**：*（更加愉快。）*可不是。
 
-**富兰克林**：还要更深些。她压根儿来不及养成一个真正的良心。只有几点侠气的体面和几条俗例。一个没有良心的世界：这就是我们处境的恐怖所在。
+**弗兰克林**：还要更深些。她压根儿来不及养成一个真正的良心。只有几点侠气的体面和几条俗例。一个没有良心的世界：这就是我们处境的恐怖所在。
 
 **哈斯拉姆**：*（满面春风。）*真是糊涂透顶。*（起身。）*好了，我想我该走了。二位容我来打搅，实在太客气了。
 
@@ -3142,7 +2970,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **哈斯拉姆**：*（吃不消了。）*呃，恐怕我应该——我实在得回去——我在——还有点事
 
-**富兰克林**：*（蠢然微笑着起身伸手。）*再见。
+**弗兰克林**：*（蔼然微笑着起身伸手。）*再见。
 
 **康拉德**：*（粗声粗气，认定他是朽木不可雕。）*再见。
 
@@ -3152,29 +2980,29 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **康拉德**：放规矩点。有客人。
 
-**富兰克林**：哈斯拉姆先生，我们的新本堂牧师。*（对**哈斯拉姆**。）*我女儿辛西娅（Cynthia）。
+**弗兰克林**：哈斯拉姆先生，我们的新本堂牧师。*（对**哈斯拉姆**。）*我女儿辛西娅（Cynthia）。
 
-**康拉德**：大家平时叫她萨维（Savvy），Savage 的简称。
+**康拉德**：大家平时叫她萨薇（Savvy），Savage 的简称。
 
-**萨维**：我平时管哈斯拉姆先生叫比尔（Bill），William 的简称。*（她信步走到炉前地毯上，从那个居高临下的位置静静打量众人。）*
+**萨薇**：我平时管哈斯拉姆先生叫比尔（Bill），William 的简称。*（她信步走到炉前地毯上，从那个居高临下的位置静静打量众人。）*
 
-**富兰克林**：你认识他？
+**弗兰克林**：你认识他？
 
-**萨维**：太认识了。坐下，比尔。
+**萨薇**：太认识了。坐下，比尔。
 
-**富兰克林**：哈斯拉姆先生正要走呢，萨维。他有个约会。
+**弗兰克林**：哈斯拉姆先生正要走呢，萨薇。他有个约会。
 
-**萨维**：我知道。约会就是我。
+**萨薇**：我知道。约会就是我。
 
 **康拉德**：既然如此，可否请你把他带进园子，让我同你父亲谈谈？
 
-**萨维**：*（对**哈斯拉姆**。）*打网球？
+**萨薇**：*（对**哈斯拉姆**。）*打网球？
 
 **哈斯拉姆**：求之不得！
 
-**萨维**：走。*（她舞着出去。他孩子气地追着她跑。）*
+**萨薇**：走。*（她舞着出去。他孩子气地追着她跑。）*
 
-**富兰克林**：*（离开书桌，不满地在屋里踱来踱去。）*萨维的做派硌得我难受。她祖母见了会吓坏的。
+**弗兰克林**：*（离开书桌，不满地在屋里踱来踱去。）*萨薇的做派硌得我难受。她祖母见了会吓坏的。
 
 **康拉德**：*（执拗。）*那是比母亲的做派更快活的做派。
 
@@ -3210,31 +3038,31 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：是：更坦率、更健康，一百样都更好。可我还是为她打熬不住。我脑子里总去不掉这个念头：母亲是个有教养的女人，而萨维压根儿没有教养。
+**弗兰克林**：是：更坦率、更健康，一百样都更好。可我还是为她打熬不住。我脑子里总去不掉这个念头：母亲是个有教养的女人，而萨薇压根儿没有教养。
 
 **康拉德**：母亲那套漂亮做派里没有快乐。这里面就有生物学的差别。
 
-**富兰克林**：可母亲的做派里有美，有风韵，有气派：尤其有决断。萨维却是个十足的毛孩子。
+**弗兰克林**：可母亲的做派里有美，有风韵，有气派：尤其有决断。萨薇却是个十足的毛孩子。
 
 **康拉德**：在她这个年纪，她就该是个毛孩子。
 
-**富兰克林**：又来了！她的年纪！她的年纪！
+**弗兰克林**：又来了！她的年纪！她的年纪！
 
 **康拉德**：你要她十八岁就完全长成。你要她在还没有一个自我可以拿得住之前，就被硬塞进一种自负的、人工的、早熟的自持。随她去：对她的年纪来说，她够对头的了。
 
-**富兰克林**：我随她去了；瞧瞧这结果！同所有被放任的年轻人一样，她成了个社会主义者。也就是说，她无可救药地堕落了。
+**弗兰克林**：我随她去了；瞧瞧这结果！同所有被放任的年轻人一样，她成了个社会主义者。也就是说，她无可救药地堕落了。
 
 **康拉德**：呃，你不也是社会主义者吗？
 
-**富兰克林**：是；可那不是一回事。你我是在旧的布尔乔亚道德里长大的。我们受的是布尔乔亚的教养、布尔乔亚的体面。布尔乔亚的教养也许是势利的教养：里头也许没有快乐，像你说的；可总比没有教养强。布尔乔亚的体面有许多也许虚假；可至少它们存在。女人们知道可以指望什么、人家指望她们什么。萨维不知道。她是个彻头彻尾的布尔什维克。她的做派和行为都得走一步即兴一步。无疑常常很可爱；可有时她闯的祸可怕得很；那时我就觉得，她在怪我没把她教得好一点。
+**弗兰克林**：是；可那不是一回事。你我是在旧的布尔乔亚道德里长大的。我们受的是布尔乔亚的教养、布尔乔亚的体面。布尔乔亚的教养也许是势利的教养：里头也许没有快乐，像你说的；可总比没有教养强。布尔乔亚的体面有许多也许虚假；可至少它们存在。女人们知道可以指望什么、人家指望她们什么。萨薇不知道。她是个彻头彻尾的布尔什维克。她的做派和行为都得走一步即兴一步。无疑常常很可爱；可有时她闯的祸可怕得很；那时我就觉得，她在怪我没把她教得好一点。
 
 **康拉德**：呃，无论如何，你现在有更好的东西可以教她了。
 
-**富兰克林**：是：可太晚了。她如今不信任我。这类事她不同我谈。我写的东西她一个字不读。我讲演她从来不来听。在萨维这边，我出局了。*（他回到写字台前坐下。）*
+**弗兰克林**：是：可太晚了。她如今不信任我。这类事她不同我谈。我写的东西她一个字不读。我讲演她从来不来听。在萨薇这边，我出局了。*（他回到写字台前坐下。）*
 
 **康拉德**：我得同她谈谈。
 
-**富兰克林**：也许她肯听你的。你不是她父亲。
+**弗兰克林**：也许她肯听你的。你不是她父亲。
 
 **康拉德**：我把新书寄给她了。正好可以问问她读出点什么，来打破这层冰。
 
@@ -3278,29 +3106,29 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：她一听说你要来，就问我书页有没有裁开，万一落到你手里。她一个字也没读。
+**弗兰克林**：她一听说你要来，就问我书页有没有裁开，万一落到你手里。她一个字也没读。
 
 **康拉德**：*（愤然而起。）*什么！
 
-**富兰克林**：*（不留情面。）*一个字也没读。
+**弗兰克林**：*（不留情面。）*一个字也没读。
 
 **康拉德**：*（败下阵来。）*好吧，想来这也是自然的。生物学对姑娘家是门干燥的学问；我本人又是个相当干燥的老家伙。
 
-**富兰克林**：兄弟：倘若真是这样；倘若你钻研的生物学、我钻研的宗教，同旧日挂这些名目教的那套旧货一样干燥，我们俩同老牧师老教授一样是干燥的老家伙，那么《巴纳巴斯兄弟的福音》就是一场妄念。除非宗教这件枯萎的东西、科学这件干燥的东西，到了我们手里已经活了过来，活了起来、而且兴味无穷，不然我们大可出去翻园子，一直翻到该掘我们自己坟墓的时候。*（**客厅女仆**回来。**富兰克林**对这打岔很不耐烦。）*又怎么啦？
+**弗兰克林**：兄弟：倘若真是这样；倘若你钻研的生物学、我钻研的宗教，同旧日挂这些名目教的那套旧货一样干燥，我们俩同老牧师老教授一样是干燥的老家伙，那么《巴纳巴斯兄弟的福音》就是一场妄念。除非宗教这件枯萎的东西、科学这件干燥的东西，到了我们手里已经活了过来，活了起来、而且兴味无穷，不然我们大可出去翻园子，一直翻到该掘我们自己坟墓的时候。*（**客厅女仆**回来。**弗兰克林**对这打岔很不耐烦。）*又怎么啦？
 
 **客厅女仆**：乔伊斯·伯奇（Joyce Burge）先生打来电话，先生。要同您讲话。
 
-**富兰克林**：*（愕然。）*乔伊斯·伯奇先生！
+**弗兰克林**：*（愕然。）*乔伊斯·伯奇先生！
 
 **客厅女仆**：是，先生。
 
-**富兰克林**：*（对**康拉德**。）*这究竟是什么意思？我多年没有他的音信，多年没同他讲过一句话。在他做联合内阁首相之前，我就辞了自由党协会主席的职，把党派政治的尘土从脚上抖掉了。当然，他把我当烫手山芋一样丢开了。
+**弗兰克林**：*（对**康拉德**。）*这究竟是什么意思？我多年没有他的音信，多年没同他讲过一句话。在他做联合内阁首相之前，我就辞了自由党协会主席的职，把党派政治的尘土从脚上抖掉了。当然，他把我当烫手山芋一样丢开了。
 
 **康拉德**：呃，如今联合派把他扔了出来，他不过是反对党六七个头领之一，也许他又想把你捡回去了。
 
 **客厅女仆**：*（提醒。）*他占着线呢，先生。
 
-**富兰克林**：好，就来。*（他匆匆出去。）*
+**弗兰克林**：好，就来。*（他匆匆出去。）*
 
 **康拉德**：这么说，你只有一条命好活，嗯？
 
@@ -3366,6 +3194,14 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **康拉德**：呃，乔伊斯·伯奇要什么？
 
+**弗兰克林**：哦，一场无聊的误会。我答应了到米德尔斯伯勒去演讲；不知哪个蠢货把「要来米德尔斯伯勒」登在了报上，也没个下文。如今正当大选前夜，政界人士自然以为我要去争那个议席。伯奇知道我有一批追随者，觉得我进得了下议院、还能在那儿领起一派。所以他非来见我不可。他说他在多利斯山人家做客，五分十分钟就能到。
+
+**康拉德**：可你没告诉他这是虚惊一场？
+
+**弗兰克林**：当然告诉了；可他不信。
+
+**康拉德**：实际上，是把你当撒谎的了？
+
 ===Original===
 
 **Franklyn**：No: I wish he had: any sort of plain speaking is better than the nauseous sham good fellowship our democratic public men get up for shop use. He pretends to believe me, and assures me his visit is quite disinterested; but why should he come if he has no axe to grind? These chaps never believe anything they say themselves; and naturally they cannot believe anything anyone else says.
@@ -3404,47 +3240,39 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：哦，一场无聊的误会。我答应了到米德尔斯伯勒去演讲；不知哪个蠢货把「要来米德尔斯伯勒」登在了报上，也没个下文。如今正当大选前夜，政界人士自然以为我要去争那个议席。伯奇知道我有一批追随者，觉得我进得了下议院、还能在那儿领起一派。所以他非来见我不可。他说他在多利斯山人家做客，五分十分钟就能到。
-
-**康拉德**：可你没告诉他这是虚惊一场？
-
-**富兰克林**：当然告诉了；可他不信。
-
-**康拉德**：实际上，是把你当撒谎的了？
-
-**富兰克林**：不：我倒巴不得他这样：再直白的话也好过我们那些民主政客为门市摆出来的人情深厚。他假装信我，一口咬定他这趟来全然无私；可他若没有自己的算盘，来做什么？这路人自己说的话自己一个字不信；自然，别人说的话他们也一个字不信。
+**弗兰克林**：不：我倒巴不得他这样：再直白的话也好过我们那些民主政客为门市摆出来的人情深厚。他假装信我，一口咬定他这趟来全然无私；可他若没有自己的算盘，来做什么？这路人自己说的话自己一个字不信；自然，别人说的话他们也一个字不信。
 
 **康拉德**：*（起身。）*好了，我避一避。战前，容忍党客就已经够难了；如今他们齐心协力把欧洲办了个半死，我再也对他们客气不出，也不明白凭什么要客气。
 
-**富兰克林**：等等。咱们得摸清世界会怎样接待咱们的新福音。*（**康拉德**重新坐下。）*党客不幸仍旧是世界的重要一角。就拿乔伊斯·伯奇试试刀吧。
+**弗兰克林**：等等。咱们得摸清世界会怎样接待咱们的新福音。*（**康拉德**重新坐下。）*党客不幸仍旧是世界的重要一角。就拿乔伊斯·伯奇试试刀吧。
 
 **康拉德**：怎么试？你只能把东西讲给会听的人。乔伊斯·伯奇话说得太多，把听的能力说丢了。连下议院里他也不听。
 
-**萨维**：*（跑到**富兰克林**跟前。）*哎！你们猜谁坐大汽车刚到门口？
+**萨薇**：*（跑到**弗兰克林**跟前。）*哎！你们猜谁坐大汽车刚到门口？
 
-**富兰克林**：大概是乔伊斯·伯奇先生。
+**弗兰克林**：大概是乔伊斯·伯奇先生。
 
-**萨维**：*（扫兴。）*哦，他们知道了，比尔。你怎么不告诉我们他要来？我这身打扮见不得人。
+**萨薇**：*（扫兴。）*哦，他们知道了，比尔。你怎么不告诉我们他要来？我这身打扮见不得人。
 
 **哈斯拉姆**：我看我还是走吧？
 
 **康拉德**：你们俩就在这儿待着。等你们一打呵欠，乔伊斯·伯奇兴许就知趣了。
 
-**萨维**：*（对**富兰克林**。）*可以吗？
+**萨薇**：*（对**弗兰克林**。）*可以吗？
 
-**富兰克林**：可以，只要你答应守规矩。
+**弗兰克林**：可以，只要你答应守规矩。
 
-**萨维**：*（做个鬼脸。）*那可真够受用的，是不是？
+**萨薇**：*（做个鬼脸。）*那可真够受用的，是不是？
 
 **客厅女仆**：*（进来通报。）*乔伊斯·伯奇先生到。
 
-**富兰克林**：*（越过**萨维**赶向客人，带着他方才还痛斥的那套虚情假意。）*哦！可来了。见到您真高兴。*（他握**伯奇**的手，介绍**萨维**。）*我女儿。
+**弗兰克林**：*（越过**萨薇**赶向客人，带着他方才还痛斥的那套虚情假意。）*哦！可来了。见到您真高兴。*（他握**伯奇**的手，介绍**萨薇**。）*我女儿。
 
-**萨维**：*（不敢近前。）*您肯赏光，太感谢了。
+**萨薇**：*（不敢近前。）*您肯赏光，太感谢了。
 
-**富兰克林**：哈斯拉姆先生，我们的本堂牧师。
+**弗兰克林**：哈斯拉姆先生，我们的本堂牧师。
 
-**富兰克林**：不知您认不认得我弟弟康拉德。他是生物学家。
+**弗兰克林**：不知您认不认得我弟弟康拉德。他是生物学家。
 
 ===Original===
 
@@ -3480,35 +3308,35 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**伯奇**：*（篱地活力迸发，热烈地同**康拉德**握手。）*闻名已久，如雷贯耳。我多想把一生献给生物学啊！我一向对岩石、地层、火山什么的感兴趣：它们把地球的年纪照得雪亮。*（诚恳地。）*什么也比不上生物学。「云蒸霞蔚的高楼，庄严的罗盘柜，辉煌的庙宇，伟大的地球自身：是啊，它所承袭的一切都将消解，像这场气派堂皇的盛会一样隐去，不留一丝云影。」这就是生物学，您知道的：正牌的、结结实实的生物学。*（他坐下。其余人也坐下，**富兰克林**坐方凳，**康拉德**坐他的奇彭代尔椅。）*好了，亲爱的巴纳巴斯，您怎么看时局？您不觉得咱们动手的时候到了吗？
+**伯奇**：*（猛地活力迸发，热烈地同**康拉德**握手。）*闻名已久，如雷贯耳。我多想把一生献给生物学啊！我一向对岩石、地层、火山什么的感兴趣：它们把地球的年纪照得雪亮。*（诚恳地。）*什么也比不上生物学。「云蒸霞蔚的高楼，庄严的罗盘柜，辉煌的庙宇，伟大的地球自身：是啊，它所承袭的一切都将消解，像这场气派堂皇的盛会一样隐去，不留一丝云影。」这就是生物学，您知道的：正牌的、结结实实的生物学。*（他坐下。其余人也坐下，**弗兰克林**坐方凳，**康拉德**坐他的奇彭代尔椅。）*好了，亲爱的巴纳巴斯，您怎么看时局？您不觉得咱们动手的时候到了吗？
 
-**富兰克林**：动手的时候从来都是到了的。
+**弗兰克林**：动手的时候从来都是到了的。
 
 **伯奇**：说得真对！可这一回动什么手呢？您是位影响力巨大的人物。这我们知道。一向知道。不管乐意不乐意，我们都得请教您。我们——
 
-**富兰克林**：*（断然打断。）*我如今不沾党派政治。
+**弗兰克林**：*（断然打断。）*我如今不沾党派政治。
 
-**萨维**：爸爸，说你没有影响力没有用。一帮子人把你当圣经。
+**萨薇**：爸爸，说你没有影响力没有用。一帮子人把你当圣经。
 
 **伯奇**：*（对她容光焕发。）*当然当然。来！让我证明给您看我们怎么看重您。下回选举，我们给您找个一流选区去争一争，怎么样？一个子儿也不用您花。一个都会选区。斯特兰德怎么样？
 
-**富兰克林**：我亲爱的伯奇，我不是孩子。你们为什么老把党的经费往斯特兰德里扔？你知道你们赢不了它。
+**弗兰克林**：我亲爱的伯奇，我不是孩子。你们为什么老把党的经费往斯特兰德里扔？你知道你们赢不了它。
 
 **伯奇**：我们赢不了；可您——
 
-**富兰克林**：哦，行行好！
+**弗兰克林**：哦，行行好！
 
-**萨维**：斯特兰德没用，伯奇先生。我在那儿替一个社会主义者拉过票。省省吧。
+**萨薇**：斯特兰德没用，伯奇先生。我在那儿替一个社会主义者拉过票。省省吧。
 
 **伯奇**：省省吧！
 
 **哈斯拉姆**：*（强忍着笑，喷了出来。）*绝了！
 
-**萨维**：呃，我想我不该对一位阔下说「省省吧」。可是斯特兰德，您知道的！快别提了。
+**萨薇**：呃，我想我不该对一位阁下说「省省吧」。可是斯特兰德，您知道的！快别提了。
 
-**富兰克林**：小女失礼之至，您得包涵，伯奇；可我同意她的看法：受大众欢迎的民主政治家，很快就相信，凡同他们说话的人都是无知的冤桶，外加天生的傻瓜。
+**弗兰克林**：小女失礼之至，您得包涵，伯奇；可我同意她的看法：受大众欢迎的民主政治家，很快就相信，凡同他们说话的人都是无知的冤桶，外加天生的傻瓜。
 
-**伯奇**：*（蠢然大笑。）*您这老贵族！可是请相信我，人民的本能是可靠的——
+**伯奇**：*（蔼然大笑。）*您这老贵族！可是请相信我，人民的本能是可靠的——
 
 ===Original===
 
@@ -3540,23 +3368,23 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **伯奇**：*（被这一将，动了火气。）*我否认我在**道义上**属于反对党。现政府并不代表国家。我是被托利党的阴谋从联合内阁里扔出来的。人民要我回去。是我不想回去。
 
-**富兰克林**：*（温和地规劝。）*我亲爱的伯奇：您当然想。
+**弗兰克林**：*（温和地规劝。）*我亲爱的伯奇：您当然想。
 
 **伯奇**：*（冲着他。）*一点也不想。我想种我的园子。我对政治没兴趣：我对玫瑰有兴趣。我一星半点的野心也没有。我进政界，是我太太把我推进去的，上帝保佑她！可我要为国家效劳。不然要我做什么？我要把国家从托利党手里救出来。他们不代表人民。他们捧出来的那位首相从来不曾代表人民；这您是知道的。邓林勋爵（Lord Dunreen）是活在世上最刻毒的老托利。他拿得出什么给人民？
 
-**富兰克林**：*（抢在**伯奇**——他分明正打算——自问自答之前。）*我来告诉您。他拿得出可以查考的信仰和原则。同邓林勋爵打交道，人民知道自己站在哪里。他们知道他视什么为对、什么为错。同您的追随者打交道，他们从来不知道自己站在哪里。同您打交道，他们从来不知道自己站在哪里。
+**弗兰克林**：*（抢在**伯奇**——他分明正打算——自问自答之前。）*我来告诉您。他拿得出可以查考的信仰和原则。同邓林勋爵打交道，人民知道自己站在哪里。他们知道他视什么为对、什么为错。同您的追随者打交道，他们从来不知道自己站在哪里。同您打交道，他们从来不知道自己站在哪里。
 
 **伯奇**：*（愣然。）*同我！
 
-**富兰克林**：呃，您站在哪里？您是什么人？
+**弗兰克林**：呃，您站在哪里？您是什么人？
 
 **伯奇**：巴纳巴斯：您准是疯了。您问我是什么人？
 
-**富兰克林**：我问了。
+**弗兰克林**：我问了。
 
 **伯奇**：我，如果我没弄错，是乔伊斯·伯奇，在整个欧洲、其实在整个世界都相当有名，因为当国家这艘船熬过那场空前猛烈、天崩地裂地扑向我们父辈土地的大飓风时——也许不配，但也不算太失败地——掌过那只舵的人。
 
-**富兰克林**：这个我知道。我知道您是谁。而在我看，此事天崩地裂的地方在于：您既被安置在那样责任重大的位置上，我却不知道、任何人也不知道您的信仰是什么，甚至不知道您究竟有没有信仰和原则。我们倒是确知一件事：您的政府里，很大一部分人把您看作偷鸡摸狗之徒，而您把他们看作人民的敌人。
+**弗兰克林**：这个我知道。我知道您是谁。而在我看，此事天崩地裂的地方在于：您既被安置在那样责任重大的位置上，我却不知道、任何人也不知道您的信仰是什么，甚至不知道您究竟有没有信仰和原则。我们倒是确知一件事：您的政府里，很大一部分人把您看作偷鸡摸狗之徒，而您把他们看作人民的敌人。
 
 ===Original===
 
@@ -3592,31 +3420,31 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **伯奇**：*（自以为机敏地。）*我同意您。我绝对同意您。我不相信联合政府。
 
-**富兰克林**：正是。可您组织过两届。
+**弗兰克林**：正是。可您组织过两届。
 
 **伯奇**：为什么？因为我们在打仗。这就是你们这班人从来不肯明白的。匈奴人打到了门口。我们的国家、我们的性命、我们的妻子母亲女儿的清白、我们无辜婴孩的嫩肉，都在悬危之中。那是争论原则的时候吗？
 
-**富兰克林**：我倒要说，那恰恰是比任何时候都更该发表原则宣言的时候——好坚定我们自己人的决心，好赢得全世界舆论的信任和支持。您以为，匈奴人若早知道那扇门会凭原则当面摔上，他还会打来吗？他不就是一直撑着不倒，直到美国勇敢地申明了民主原则、赶来救了我们？您怎么让英国把那份光荣让美国抢了去？
+**弗兰克林**：我倒要说，那恰恰是比任何时候都更该发表原则宣言的时候——好坚定我们自己人的决心，好赢得全世界舆论的信任和支持。您以为，匈奴人若早知道那扇门会凭原则当面摔上，他还会打来吗？他不就是一直撑着不倒，直到美国勇敢地申明了民主原则、赶来救了我们？您怎么让英国把那份光荣让美国抢了去？
 
 **伯奇**：巴纳巴斯：美国是被言辞冲昏了头，到了和会又不得不把那些言辞吞回去。当心雄辩：它是您这样受欢迎的演说家的克星。
 
-**富兰克林**：好嘛！！
+**弗兰克林**：好嘛！！
 
-**萨维**：这话我爱听！
+**萨薇**：这话我爱听！
 
 **哈斯拉姆**：绝了！
 
 **伯奇**：*（不留情面地继续。）*说事实吧。打赢战争的不是原则：是英国舰队和封锁。美国出了言论：我出了炮弹。靠原则赢不了战争；靠它们**倒**赢得了大选。这一点我同您一致。您要下一届选举拿原则来打：说到底不就是这么回事吗？
 
-**富兰克林**：我根本不要它打！选举是一场道德的恐怖，除了不见血同打仗一样糟：卷进去的每一个灵魂都得洗一场泥浆浴。您心里很清楚，它绝不会拿原则来打。
+**弗兰克林**：我根本不要它打！选举是一场道德的恐怖，除了不见血同打仗一样糟：卷进去的每一个灵魂都得洗一场泥浆浴。您心里很清楚，它绝不会拿原则来打。
 
 **伯奇**：恰恰相反，它除了原则什么都不会拿来打。我认为纲领是个错误。我同意您：我们要的是原则。
 
-**富兰克林**：有原则而无纲领，嗯？
+**弗兰克林**：有原则而无纲领，嗯？
 
 **伯奇**：一点不错。三个词就说尽了。
 
-**富兰克林**：何不用一个词？陈词滥调。有原则而无纲领就是这个意思。
+**弗兰克林**：何不用一个词？陈词滥调。有原则而无纲领就是这个意思。
 
 ===Original===
 
@@ -3636,17 +3464,17 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**伯奇**：*（困惑而耐心，想摸清**富兰克林**的意图，好确定他的价钱。）*我刚才没说清楚。听着。我同意您。我站在您一边。我接受您的提议。不会再有联合政府了。这一回内阁里一个托利也不会有。每个候选人都得承诺：自由贸易——稍稍照顾一点我们海外自治领的利益；政教分离；改革上议院；修订一份地价税方案；再随便做点什么把爱尔兰人稳住。这您满意了吗？
+**伯奇**：*（困惑而耐心，想摸清**弗兰克林**的意图，好确定他的价钱。）*我刚才没说清楚。听着。我同意您。我站在您一边。我接受您的提议。不会再有联合政府了。这一回内阁里一个托利也不会有。每个候选人都得承诺：自由贸易——稍稍照顾一点我们海外自治领的利益；政教分离；改革上议院；修订一份地价税方案；再随便做点什么把爱尔兰人稳住。这您满意了吗？
 
-**富兰克林**：它连我的兴趣都引不起。就算您的朋友们把这些全应承下来，又怎样呢？这证明他们什么？只证明他们连在党派政治里也烂到了无可救药地过时：证明他们从一八八五年以来什么也没学会、什么也没忘掉。他们恨教会、恨乡绅地主；他们嫉妒贵族，手里握的是航运股票而不是中部地区的制造业：这些同我什么相干？这样的资格，我随手就能给您找几百个最肮脏的恶棍，或者最冥顽的反动派。
+**弗兰克林**：它连我的兴趣都引不起。就算您的朋友们把这些全应承下来，又怎样呢？这证明他们什么？只证明他们连在党派政治里也烂到了无可救药地过时：证明他们从一八八五年以来什么也没学会、什么也没忘掉。他们恨教会、恨乡绅地主；他们嫉妒贵族，手里握的是航运股票而不是中部地区的制造业：这些同我什么相干？这样的资格，我随手就能给您找几百个最肮脏的恶棍，或者最冥顽的反动派。
 
 **伯奇**：人身攻击证明不了什么。您莫非以为托利党人个个是天使，就因为他们个个是英国国教徒？
 
-**富兰克林**：不；可他们作为英国国教徒站在一起，而您的人在攻击教会时却七零八落。教会的支持者在宗教上是一条心：它的敌人有十几条心。国教徒是一支方阵：您的人是一群乌合之众，无神论者同普利茅斯兄弟会挤作一团，实证主义者同火柱会你推我揉。站在您这边的，是最粗劣的不信者加最粗劣的狂热者。
+**弗兰克林**：不；可他们作为英国国教徒站在一起，而您的人在攻击教会时却七零八落。教会的支持者在宗教上是一条心：它的敌人有十几条心。国教徒是一支方阵：您的人是一群乌合之众，无神论者同普利茅斯兄弟会挤作一团，实证主义者同火柱会你推我揉。站在您这边的，是最粗劣的不信者加最粗劣的狂热者。
 
 **伯奇**：我们同克伦威尔一样，主张良心自由，倘若您指的是这个。
 
-**富兰克林**：在您那些良心拒服兵役者的坟头上，您怎么讲得出这种胡话？一切法律都限制良心自由：倘若一个人的良心准他偷您的表、或者逃避兵役，您给它多少自由？良心自由不是我的要害。
+**弗兰克林**：在您那些良心拒服兵役者的坟头上，您怎么讲得出这种胡话？一切法律都限制良心自由：倘若一个人的良心准他偷您的表、或者逃避兵役，您给它多少自由？良心自由不是我的要害。
 
 **伯奇**：*（烦躁。）*但愿您说您的正题。您一半时间说必须有原则；我一给您原则，您又说它们行不通。
 
@@ -3676,23 +3504,23 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：您没有给过我任何原则。您那套党门口令不是原则。你们若再度上台，您会发现自己领着一群乌合之众：社会主义者加反社会主义者，沙文帝国主义者加「小英格兰」派，铁板一块的唯物论者加出神的贵格会徒，基督教科学派加强制接种派，工团主义者加官僚：总之，是一群在关乎人类社会与命运根框的一切原则上凶恶对立、无法调和的人；而要把这样一支队伍拢在一起是办不到的，这将逼得您再一次把关口卖给团结一致的保守派反对党。
+**弗兰克林**：您没有给过我任何原则。您那套党门口令不是原则。你们若再度上台，您会发现自己领着一群乌合之众：社会主义者加反社会主义者，沙文帝国主义者加「小英格兰」派，铁板一块的唯物论者加出神的贵格会徒，基督教科学派加强制接种派，工团主义者加官僚：总之，是一群在关乎人类社会与命运根基的一切原则上凶恶对立、无法调和的人；而要把这样一支队伍拢在一起是办不到的，这将逼得您再一次把关口卖给团结一致的保守派反对党。
 
 **伯奇**：*（勃然大怒而起。）*再一次卖关口！您指控我卖过关口！
 
-**富兰克林**：当真刀真枪的战争的可怕冲击把你们议会里那套假战争扫进垃圾箱时，您只得绕开您追随者的背，同反对党领袖们做了一笔秘密交易：他们保您在台上，条件是您放弃一切他们不认可的立法。而您连这笔买卖都拴不住他们；因为他们不久便泄露了秘密，把联合政府硬塞给了您。
+**弗兰克林**：当真刀真枪的战争的可怕冲击把你们议会里那套假战争扫进垃圾箱时，您只得绕开您追随者的背，同反对党领袖们做了一笔秘密交易：他们保您在台上，条件是您放弃一切他们不认可的立法。而您连这笔买卖都拴不住他们；因为他们不久便泄露了秘密，把联合政府硬塞给了您。
 
 **伯奇**：我郑重声明，这是虚假而恶毒的指控。
 
-**富兰克林**：您否认有这件事吗？那些无人驳斥的报道是假的？那些刊印出来的信件是伪造的？
+**弗兰克林**：您否认有这件事吗？那些无人驳斥的报道是假的？那些刊印出来的信件是伪造的？
 
 **伯奇**：当然不是。可干这件事的不是**我**。我那时不是首相。是那个老糊涂，那个过了气的老骗子卢宾（Lubin）。那时他是首相，不是我。
 
-**富兰克林**：您是想说您不知道？
+**弗兰克林**：您是想说您不知道？
 
 **伯奇**：*（耸耸肩重新坐下。）*哦，总得让人告诉我。可我能怎么办？我们要是拒绝，也许就得下台了。
 
-**富兰克林**：正是。
+**弗兰克林**：正是。
 
 **伯奇**：那么，这样的危机关头，我们能扔下国家不管吗？匈奴人打到了门口。这种时刻，人人都得为国家作牺牲。我们只得超越党派；而且我可以自豪地说，我们再没为党派动过第二个念头。我们坚守——
 
@@ -3730,7 +3558,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **伯奇**：*（冲着他。）*是，先生，坚守官位：也就是坚守责任、危险、令人心碎的操劳、谩骂和误解，坚守一场叫我们羡慕堑壕里大兵的殉难。您要是也曾连着几个月靠阿司匹林和溴化钾才眯得着一觉，就不会把官位说成一件美差了。
 
-**富兰克林**：不过，您承认了：在我们这套议会制度下，卢宾也是身不由己？
+**弗兰克林**：不过，您承认了：在我们这套议会制度下，卢宾也是身不由己？
 
 **伯奇**：这个话题我的嘴是封上的。什么也不能诱使我说那老头儿一个字的坏话。我从来没有；将来也决不会。卢宾老了：他从来算不得真正的政治家：他懒得好似炉前地毯上的猫：什么事也没法叫他上心：他的用处只剩站起来发表演说，来一段叫后座议员受用的结尾。可我不说他坏话。我听出来了，您不大看得起我这个政治家；可无论如何我能把事情办成。我雷厉风行：这一点连您也得承认。可是卢宾！哦我的天，卢宾！！您要是知道——
 
@@ -3738,17 +3566,17 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **伯奇**：*（从椅子上弹起来。）*卢宾！这是什么，一场阴谋？
 
-**卢宾**：*（走向**富兰克林**。）*您好哇，巴纳巴斯先生？*（他说得极熨帖、极和蔼，倒好像他才是主人，**富兰克林**是个局促却受欢迎的客人。）*我有幸在市长官邸见过您一面。好像是庆祝同美国百年和好那次。
+**卢宾**：*（走向**弗兰克林**。）*您好哇，巴纳巴斯先生？*（他说得极熨帖、极和蔼，倒好像他才是主人，**弗兰克林**是个局促却受欢迎的客人。）*我有幸在市长官邸见过您一面。好像是庆祝同美国百年和好那次。
 
-**富兰克林**：*（握手。）*那早得多：为委内瑞拉开的一次会，那时我们眼看要同美国开战。
+**弗兰克林**：*（握手。）*那早得多：为委内瑞拉开的一次会，那时我们眼看要同美国开战。
 
-**卢宾**：*（毫不见怪。）*对：您说得一点不错。我就知道同美国有点什么关系。*（他拍拍**富兰克林**的手。）*这一向身子骨可好？硬朗吧，嗯？
+**卢宾**：*（毫不见怪。）*对：您说得一点不错。我就知道同美国有点什么关系。*（他拍拍**弗兰克林**的手。）*这一向身子骨可好？硬朗吧，嗯？
 
-**富兰克林**：*（笑着把讥讽软化。）*这么长的岁月里，自然有些枯荣起落。
+**弗兰克林**：*（笑着把讥讽软化。）*这么长的岁月里，自然有些枯荣起落。
 
-**卢宾**：正是。正是。*（环顾**萨维**。）*这位小姐是——？
+**卢宾**：正是。正是。*（环顾**萨薇**。）*这位小姐是——？
 
-**富兰克林**：我女儿，萨维。
+**弗兰克林**：我女儿，萨薇。
 
 **卢宾**：*（用双手慈爱地握住她的手。）*那她怎么从来不上我们那儿去呀？
 
@@ -3788,7 +3616,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：*（以难以言喻的舒坦在**伯奇**的椅子上落座。）*我亲爱的伯奇：您要是以为，人在您那股生龙活虎的气场的十里之内，还可能感觉不到您，那您可太委屈自己了。您可好？您那些报界的好朋友可好？*（**伯奇**做个要发作的动作；**卢宾**却从容而甜美地继续。）*再有，恕我动问，您在我这位老朋友巴纳巴斯这儿做什么呢？
 
-**伯奇**：*（在**康拉德**的椅子上坐下，把他瞤在屋角局促地站着。）*呢，同您做的一样，您要知道的话。我在设法把巴纳巴斯先生宝贵的支持拉进我的党。
+**伯奇**：*（在**康拉德**的椅子上坐下，把他撇在屋角局促地站着。）*呢，同您做的一样，您要知道的话。我在设法把巴纳巴斯先生宝贵的支持拉进我的党。
 
 **卢宾**：您的党，嗯？报纸党？
 
@@ -3808,7 +3636,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：收在了您身上，伯奇。这您没什么可抱怨的，不是吗？
 
-**伯奇**：*（狠狠地。）*收在瘟疫、疫瘟和饥荒上；收在战争、凶杀和暴毙上。
+**伯奇**：*（狠狠地。）*收在瘟疫、时疫和饥荒上；收在战争、凶杀和暴毙上。
 
 **卢宾**：*（会心地咯咯一笑。）*看得出，非国教徒也能引祈祷书为己所用。那摊子事您办得可真快活，伯奇！还记得「致命一击」吗？
 
@@ -3840,15 +3668,15 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**卢宾**：*（不动声色，对**富兰克林**。）*对了，我记得令弟康拉德——一副了不得的头脑，又是个顶好的好人——给我解释过，我不可能流尽最后一滴血，因为还没到那地步我早就死了。有趣极了，而且千真万确。他是在一个集会上被引见给我的，那时妇女参政者们不断搅扰我。她们不得不被人抬出去，又踢又闹，搞得天翻地覆。
+**卢宾**：*（不动声色，对**弗兰克林**。）*对了，我记得令弟康拉德——一副了不得的头脑，又是个顶好的好人——给我解释过，我不可能流尽最后一滴血，因为还没到那地步我早就死了。有趣极了，而且千真万确。他是在一个集会上被引见给我的，那时妇女参政者们不断搅扰我。她们不得不被人抬出去，又踢又闹，搞得天翻地覆。
 
 **康拉德**：不：是更晚，在一个支持给了她们选票的选举权法案的集会上。
 
 **卢宾**：*（头一回发现**康拉德**在场。）*您说得对：正是。我就知道同女人有点什么关系。我的记忆从不骗我。谢谢您。给我引见引见这位先生吧，巴纳巴斯？
 
-**康拉德**：*（毫不客气。）*我就是那位康拉德。*（他惄惄地在空着的那把奇彭代尔椅上坐下。）*
+**康拉德**：*（毫不客气。）*我就是那位康拉德。*（他怄气地在空着的那把奇彭代尔椅上坐下。）*
 
-**卢宾**：是吗？*（愉快地看着他。）*对：您当然是。我从不忘记一张脸。不过*（眼风俏皮地转向**萨维**）*您这位漂亮的侄女把我的目力全占下了。
+**卢宾**：是吗？*（愉快地看着他。）*对：您当然是。我从不忘记一张脸。不过*（眼风俏皮地转向**萨薇**）*您这位漂亮的侄女把我的目力全占下了。
 
 **伯奇**：卢宾，您能不能正经点。上帝知道，我们经历的那些时世，够叫任何人正经了。
 
@@ -3858,7 +3686,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：您大概唱了六十六首赞美诗。可惜我既没有您那副人人称羡的嗓子，也没有您那份灵性的热忱，只好退而求其次打桥牌。
 
-**富兰克林**：请容我把话头拉回二位的来意：依我看，你们两位都可能被工党整个取而代之。
+**弗兰克林**：请容我把话头拉回二位的来意：依我看，你们两位都可能被工党整个取而代之。
 
 **伯奇**：可我在最真切的意义上本人就是工党领袖。我——*（他停住，因为**卢宾**已经起来，半掩着打了个呵欠，正平静地说下去，毫无装出来的兴致。）*
 
@@ -3910,49 +3738,49 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**卢宾**：工党！哦不，巴纳巴斯先生。不，不，不，不，不。*（他朝**萨维**那边挪动。）*那方面不会有麻烦。当然，我们得分给他们几个席位：比战前我们做梦肯留给他们的多些，这一点我完全承认；不过——*（这时他已走到**萨维**和**哈斯拉姆**坐的长榻前。他在两人中间坐下；拉起她的手；把工党的话题丢开。）*好啦，亲爱的小姐？有什么最新消息？外头都传些什么？肖迪（Shoddy）的新戏看了吗？统统讲给我听，最新的书，最新的一切。
+**卢宾**：工党！哦不，巴纳巴斯先生。不，不，不，不，不。*（他朝**萨薇**那边挪动。）*那方面不会有麻烦。当然，我们得分给他们几个席位：比战前我们做梦肯留给他们的多些，这一点我完全承认；不过——*（这时他已走到**萨薇**和**哈斯拉姆**坐的长榻前。他在两人中间坐下；拉起她的手；把工党的话题丢开。）*好啦，亲爱的小姐？有什么最新消息？外头都传些什么？肖迪（Shoddy）的新戏看了吗？统统讲给我听，最新的书，最新的一切。
 
-**萨维**：您还没认识哈斯拉姆先生。我们的本堂牧师。
+**萨薇**：您还没认识哈斯拉姆先生。我们的本堂牧师。
 
 **卢宾**：*（他完全没把**哈斯拉姆**放在眼里。）*没听说过。他行吗？
 
-**富兰克林**：我正要引见呢。这位是哈斯拉姆先生。
+**弗兰克林**：我正要引见呢。这位是哈斯拉姆先生。
 
 **哈斯拉姆**：您好。
 
-**卢宾**：失敬失敬，哈斯拉姆先生。幸会幸会。*（对**萨维**。）*那么，您写过几本书啦？
+**卢宾**：失敬失敬，哈斯拉姆先生。幸会幸会。*（对**萨薇**。）*那么，您写过几本书啦？
 
-**萨维**：*（有点招架不住，又被吸引着。）*一本没有。我不写作。
+**萨薇**：*（有点招架不住，又被吸引着。）*一本没有。我不写作。
 
 **卢宾**：不会吧；那您做什么呢？音乐？裙舞？
 
-**萨维**：我什么都不做。
+**萨薇**：我什么都不做。
 
 **卢宾**：感谢上帝！你我天生是一对儿。您最喜爱的诗人是谁，萨莉？
 
-**萨维**：萨维。
+**萨薇**：萨薇。
 
-**卢宾**：萨维！没听说过这位。给我讲讲他。好叫我不落伍。
+**卢宾**：萨薇！没听说过这位。给我讲讲他。好叫我不落伍。
 
-**萨维**：那不是诗人。**我**才叫萨维，不叫萨莉。
+**萨薇**：那不是诗人。**我**才叫萨薇，不叫萨莉。
 
-**卢宾**：萨维！这名字真滑稽，也很好听。萨维。听着像中国名字。是什么意思？
+**卢宾**：萨薇！这名字真滑稽，也很好听。萨薇。听着像中国名字。是什么意思？
 
 **康拉德**：Savage 的简称。
 
 **卢宾**：*（拍拍她的手。）*野姑娘，美姑娘（*La belle Sauvage*）。
 
-**哈斯拉姆**：*（起身，横过炉边，把**萨维**让给**卢宾**。）*我想，就进步政治而言，教会是插不上手的了。
+**哈斯拉姆**：*（起身，横过炉边，把**萨薇**让给**卢宾**。）*我想，就进步政治而言，教会是插不上手的了。
 
 **伯奇**：胡说！教会不进步这种论调，正是我们党必须丢掉的口令之一。教会本质上好得很。去掉国教建制；去掉主教们；去掉烛台；去掉三十九条信纲；英国国教就同任何别的教会一样好；这话谁听见我都这么说。
 
-**卢宾**：谁听见都毫无关系，我亲爱的伯奇。*（对**萨维**。）*您方才说您喜爱的诗人是谁来着？
+**卢宾**：谁听见都毫无关系，我亲爱的伯奇。*（对**萨薇**。）*您方才说您喜爱的诗人是谁来着？
 
-**萨维**：我不拿诗人当宠物。您的是谁？
+**萨薇**：我不拿诗人当宠物。您的是谁？
 
 **卢宾**：贺拉斯。
 
-**萨维**：哪个贺拉斯？
+**萨薇**：哪个贺拉斯？
 
 ===Original===
 
@@ -3988,31 +3816,31 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：昆图斯·贺拉提乌斯·弗拉库斯：罗马人里最高贵的一位，我亲爱的。
 
-**萨维**：哦，他要是已经死了，那就说得通了。我有个理论：凡是我们特别感兴趣的死人，必定前世就是我们自己。您准是贺拉斯转世。
+**萨薇**：哦，他要是已经死了，那就说得通了。我有个理论：凡是我们特别感兴趣的死人，必定前世就是我们自己。您准是贺拉斯转世。
 
 **卢宾**：*（大喜。）*这是生平人家对我讲的最最迷人、最最透彻、最最聪明的一句话。巴纳巴斯：咱们换女儿吧？我可以让您从两个里挑。
 
-**富兰克林**：谋事在人。成事在萨维。
+**弗兰克林**：谋事在人。成事在萨薇。
 
-**卢宾**：萨维怎么说？
+**卢宾**：萨薇怎么说？
 
 **伯奇**：卢宾：我是来谈政治的。
 
-**卢宾**：是：您只有一个题目，伯奇。我是来同萨维谈天的。把伯奇带到隔壁屋里去吧，巴纳巴斯；随他去撒欢儿。
+**卢宾**：是：您只有一个题目，伯奇。我是来同萨薇谈天的。把伯奇带到隔壁屋里去吧，巴纳巴斯；随他去撒欢儿。
 
 **伯奇**：*（半恼半纵。）*不；说真的，卢宾，我们正处在危急关头——
 
 **卢宾**：我亲爱的伯奇，人生是一场病；人与人之间唯一的分别，是他活在病的哪一阶段。您永远处在危急关头；我永远处在康复期。康复期我享受得很。正是这一段，叫这场病生得值。
 
-**萨维**：*（半起身。）*也许我还是走开好。我搅了你们。
+**萨薇**：*（半起身。）*也许我还是走开好。我搅了你们。
 
 **卢宾**：*（按她重新坐下。）*一点也不，亲爱的。您只搅了伯奇。叫个漂亮姑娘搅一搅，对他是大好事。正对他症。
 
 **伯奇**：我有时真羡慕您，卢宾。人类的伟大运动、时代的巨大扫荡，从您身边过去，把您留在原地。
 
-**卢宾**：是把我留在座位上，而且相当舒服，谢谢。扫您的去吧。扫累了，回来；英格兰还在老地方，我也在我的老位置上，萨维小姐正给我讲种种有趣的事儿。
+**卢宾**：是把我留在座位上，而且相当舒服，谢谢。扫您的去吧。扫累了，回来；英格兰还在老地方，我也在我的老位置上，萨薇小姐正给我讲种种有趣的事儿。
 
-**萨维**：*（越来越坐不住。）*别让他堵您的嘴，伯奇先生。您知道的，卢宾先生，我对劳工运动、对通神学、对战后的重建、对种种事情都怕人地感兴趣。我敢说，您那个时髦圈子里的轻佻姑娘们，您挨着她们坐、对她们和颜悦色——就像对我这样——她们个个受宠若惊；可我不时髦；当轻佻姑娘我也没用。我又土又严肃。我要您也严肃。您要不答应，我就过去坐在伯奇先生旁边，叫他握着我的手。
+**萨薇**：*（越来越坐不住。）*别让他堵您的嘴，伯奇先生。您知道的，卢宾先生，我对劳工运动、对通神学、对战后的重建、对种种事情都怕人地感兴趣。我敢说，您那个时髦圈子里的轻佻姑娘们，您挨着她们坐、对她们和颜悦色——就像对我这样——她们个个受宠若惊；可我不时髦；当轻佻姑娘我也没用。我又土又严肃。我要您也严肃。您要不答应，我就过去坐在伯奇先生旁边，叫他握着我的手。
 
 ===Original===
 
@@ -4058,11 +3886,11 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **伯奇**：*（带着强烈的权力感。）*那可不，老天作证！
 
-**富兰克林**：我想，这番话既代表我弟弟、也代表我自己，多半还代表我女儿：既然您和乔伊斯·伯奇先生的来意在某种程度上是政治性的，我们极愿听听您的政治抱负，卢宾先生。
+**弗兰克林**：我想，这番话既代表我弟弟、也代表我自己，多半还代表我女儿：既然您和乔伊斯·伯奇先生的来意在某种程度上是政治性的，我们极愿听听您的政治抱负，卢宾先生。
 
 **卢宾**：*（十分和气地应承，语调变得专注、清晰、干净利落。）*完全可以，巴纳巴斯先生。依我看，我们首先得考虑的是：下届选举之后，有没有指望在院里发现您站在我们一边。
 
-**富兰克林**：我谈政治的时候，卢宾先生，想的不是选举，不是现成的席位，不是党的经费，不是选民册，甚至——很遗憾得补一句——也不是眼下这个样子的议会。您与其谈拉票，还不如谈桥牌：两样里头桥牌更有趣些。
+**弗兰克林**：我谈政治的时候，卢宾先生，想的不是选举，不是现成的席位，不是党的经费，不是选民册，甚至——很遗憾得补一句——也不是眼下这个样子的议会。您与其谈拉票，还不如谈桥牌：两样里头桥牌更有趣些。
 
 **伯奇**：他要谈原则，卢宾。
 
@@ -4096,17 +3924,17 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：不明白这一点的，正是我们这些危险地半受教育的人。就拿工党闹的这一场来说，连同它那些想象出来的新原则、新政治。工党议员们会发现，政治经济学的铁律对他们的大志和热望，会同万有引力定律一样不予理睬。恕我自夸，我是有根有据地说话；因为劳工问题，我下过专门功夫。
 
-**富兰克林**：*（又感兴趣又惊讶。）*当真？
+**弗兰克林**：*（又感兴趣又惊讶。）*当真？
 
 **卢宾**：当真。那还是我生涯的开头。有人请我去工人学院对学生演说；人家极力劝我应下，因为格拉德斯通啦、莫利啦，那阵子都在做这类事。这差事相当麻烦，因为那时我还没钻过政治经济学。您知道的，在大学里我是古典学者；我的本行是法律。可我翻了教本，把案情细细备了课。我发现，正统的观点是：这一整套工会主义、社会主义等等，都建立在一个无知的妄念上——以为工资和财富的生产与分配可以靠立法或任何人为的行动来控制。它们服从固定的科学规律，这些规律已由最高级的经济权威一锤定音。时隔这么久，推理的详细步骤我自然记不得了；可只要两天，我随时能把这案子重新备出来；一旦需要，尽管放心，我能把这些无知而不切实际的人对付得结论确凿、令人信服——当然，多多少少还得迁就他们、奉承他们一点，好把他们安顿下来，不叫工人阶级选民生怨。总而言之，这场演说我几乎随叫随到，都能重新备齐。
 
-**萨维**：可是卢宾先生，我也受过大学教育；这套工资和分配由政治经济学铁律定死的说法，是过时的臭大粪。
+**萨薇**：可是卢宾先生，我也受过大学教育；这套工资和分配由政治经济学铁律定死的说法，是过时的臭大粪。
 
-**富兰克林**：*（吓一跳。）*哦，亲爱的！这可失礼。
+**弗兰克林**：*（吓一跳。）*哦，亲爱的！这可失礼。
 
-**卢宾**：不，不，不。别训她。不许训她。*（对**萨维**。）*我懂了。您是卡尔·马克思的信徒。
+**卢宾**：不，不，不。别训她。不许训她。*（对**萨薇**。）*我懂了。您是卡尔·马克思的信徒。
 
-**萨维**：不不。卡尔·马克思的经济学也全是臭大粪。
+**萨薇**：不不。卡尔·马克思的经济学也全是臭大粪。
 
 **卢宾**：*（到底有点吃了一惊。）*哎呀！
 
@@ -4138,27 +3966,27 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**萨维**：您得包涵，卢宾先生；可听着这个，就像听人谈论伊甸园。
+**萨薇**：您得包涵，卢宾先生；可听着这个，就像听人谈论伊甸园。
 
 **康拉德**：他怎么就不能谈伊甸园？那反正是生物学的第一次尝试。
 
 **卢宾**：*（恢复自持。）*伊甸园我是稳的。达尔文我是听说过的。
 
-**萨维**：可达尔文也全是臭大粪。
+**萨薇**：可达尔文也全是臭大粪。
 
 **卢宾**：什么！这就来了！
 
-**萨维**：您别冲我笑得像只柴郡猫，卢宾先生；我也不打算像旧式贤惠太太那样闷坐不言语，由着你们男人包办谈话，把顶吓死人的、早就炸碎了的老生常谈，当作政治上的最新鲜货色端出来。我给您的不是我自己的主意，卢宾先生，只是如今正规的正统科学。只有顶要命的老化石，才还以为社会主义是坏经济学、达尔文发明了进化论。问爸爸。问叔叔。问您在街上碰到的第一个人。*（她起身走到**哈斯拉姆**跟前。）*给我支烟，比尔，行吗？
+**萨薇**：您别冲我笑得像只柴郡猫，卢宾先生；我也不打算像旧式贤惠太太那样闷坐不言语，由着你们男人包办谈话，把顶吓死人的、早就炸碎了的老生常谈，当作政治上的最新鲜货色端出来。我给您的不是我自己的主意，卢宾先生，只是如今正规的正统科学。只有顶要命的老化石，才还以为社会主义是坏经济学、达尔文发明了进化论。问爸爸。问叔叔。问您在街上碰到的第一个人。*（她起身走到**哈斯拉姆**跟前。）*给我支烟，比尔，行吗？
 
 **哈斯拉姆**：绝了。*（他照办。）*
 
-**富兰克林**：萨维活得还不够长，还没来得及长出教养，卢宾先生；可这正是您在年轻一辈那里的处境。别抽烟，亲爱的。
+**弗兰克林**：萨薇活得还不够长，还没来得及长出教养，卢宾先生；可这正是您在年轻一辈那里的处境。别抽烟，亲爱的。
 
 **卢宾**：*（精明而郑重。）*巴纳巴斯先生：我承认我很惊讶；我也不假装被说服了。可我愿意接受说服。我也许错了。
 
 **伯奇**：*（一阵讥讽。）*哦不。不可能！不可能！
 
-**卢宾**：是的，巴纳巴斯先生，我虽没有伯奇那种永远不错的天才，这样的处境我也赶上过一两回。这一点我瞞不了您，即使想瞞：我的时间一直被我的律师本行填得满满当当，后来又被下议院领袖的职务填满——那是首相还兼做领袖的年代——
+**卢宾**：是的，巴纳巴斯先生，我虽没有伯奇那种永远犯错的天才，这样的处境我也赶上过一两回。这一点我瞒不了您，即使想瞒：我的时间一直被我的律师本行填得满满当当，后来又被下议院领袖的职务填满——那是首相还兼做领袖的年代——
 
 **伯奇**：*（被刺着。）*更别提桥牌和时髦社交了。
 
@@ -4174,9 +4002,9 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：更别提还要不断地、费劲地管着伯奇守规矩，我的学术阅读便一直没能跟上时代。古典作品我出于纯粹的爱还时时温习；可我的经济学和我的科学，本来就那么一点，如今也许有点生锈了。不过我想我可以说：只要您和令弟肯行个好，把我引上必要文献的门径，我担保把这桩案子向议院、向全国陈词，陈得二位完全满意。您看，只要你能叫这批想把世界翻个身的、麻烦的半受教育的人明白他们在胡说，那么用的是巴纳巴斯小姐所谓的「过时臭话」、还是用她的孙女儿将来多半会叫的「彻头彻尾的胡扯」，其实没有多大关系。抨击卡尔·马克思，我毫无异议。我能反达尔文说的话，会讨一大群虔敬的选民欢喜。倘若把国事照旧办下去、只须把现状改称社会主义更方便些，我也毫无异议就叫它社会主义。先例有的是：君士坦丁皇帝，就是靠同意把他的帝政称作基督教，救下了他那个时代的社会。请注意：我不可跑到选民前头去。你不可把一个选民叫作社会主义者，直到——
 
-**富兰克林**：直到他真是社会主义者。同意。
+**弗兰克林**：直到他真是社会主义者。同意。
 
-**卢宾**：哦，完全不必等到那时候。你不可叫他社会主义者，直到他愿意被叫作社会主义者：就这么回事。您总不至于说，我的选民们在当上绅士之前，我就不可称他们为绅士吧。我称他们绅士，因为他们愿意被这样称呼。*（他从长榻上起身，走向**富兰克林**，把一只叫他安心的手搭在他肩上。）*别怕社会主义，巴纳巴斯先生。您不必为您的财产、您的地位、您的体面发抖。英格兰还会是英格兰，不管时兴什么新的政治名目。我不打算抗拒向社会主义的过渡。您可以放心依靠我来引导它、领导它、替它的热望配上得体的说法，并且驾着它躲开乌托邦的荒唐。我完全可以凭最先进的社会主义立场，同凭最稳健的自由党立场一样，诚心请求您的支持。
+**卢宾**：哦，完全不必等到那时候。你不可叫他社会主义者，直到他愿意被叫作社会主义者：就这么回事。您总不至于说，我的选民们在当上绅士之前，我就不可称他们为绅士吧。我称他们绅士，因为他们愿意被这样称呼。*（他从长榻上起身，走向**弗兰克林**，把一只叫他安心的手搭在他肩上。）*别怕社会主义，巴纳巴斯先生。您不必为您的财产、您的地位、您的体面发抖。英格兰还会是英格兰，不管时兴什么新的政治名目。我不打算抗拒向社会主义的过渡。您可以放心依靠我来引导它、领导它、替它的热望配上得体的说法，并且驾着它躲开乌托邦的荒唐。我完全可以凭最先进的社会主义立场，同凭最稳健的自由党立场一样，诚心请求您的支持。
 
 ===Original===
 
@@ -4224,7 +4052,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **伯奇**：你知道什么我不知道的？
 
-**卢宾**：我知道我们占巴纳巴斯先生的时间太多了。*（**富兰克林**起身。）*我是否可以这么理解，亲爱的巴纳巴斯：倘若我们赶在新选民册全部生效之前成功地促成一次大选，我可以指望您的支持？
+**卢宾**：我知道我们占巴纳巴斯先生的时间太多了。*（**弗兰克林**起身。）*我是否可以这么理解，亲爱的巴纳巴斯：倘若我们赶在新选民册全部生效之前成功地促成一次大选，我可以指望您的支持？
 
 **伯奇**：*（也起身。）*党可以指望您的支持吗？我自己一字不提。党能指望您吗？您有什么问题我没答的吗？
 
@@ -4350,13 +4178,13 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **伯奇**：*（把这个词劈头掷去。）*伪君子！
 
-**萨维**：慢着。*（众人都在告辞的动势里篱地停住，看她。）*爸爸：你就这样放他们过门？要是没有人告诉他们，他们怎么会知道什么？你不讲，我讲。
+**萨薇**：慢着。*（众人都在告辞的动势里猛地停住，看她。）*爸爸：你就这样放他们过门？要是没有人告诉他们，他们怎么会知道什么？你不讲，我讲。
 
 **康拉德**：你讲不了。你没读我的书；你对此一无所知。闭上你的嘴。
 
-**萨维**：我就不闭，努克。我到三十岁就有一张选票了；而且现在就该有我一张。凭什么放这两个可笑的人进来，从我们身上踏过去，好像这世界生下来就只为玩他们那套愚蠢的议会把戏？
+**萨薇**：我就不闭，努克。我到三十岁就有一张选票了；而且现在就该有我一张。凭什么放这两个可笑的人进来，从我们身上踏过去，好像这世界生下来就只为玩他们那套愚蠢的议会把戏？
 
-**富兰克林**：*（严厉地。）*萨维：对客人不可无礼，这是真真不可的。
+**弗兰克林**：*（严厉地。）*萨薇：对客人不可无礼，这是真真不可的。
 
 ===Original===
 
@@ -4384,23 +4212,23 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**萨维**：对不起。可是卢宾先生同我也没讲多少客气，是不是？伯奇先生更是一句都没对我讲过。我不受这个。你和努克有个比他们俩哪个都强得多的纲领。我们将来投的票只投它；为了这个家的体面、也为了他们自己灵魂的好处，也该讲给他们听听。爸爸，你就从《巴纳巴斯兄弟的福音》里给他们倒一章。
+**萨薇**：对不起。可是卢宾先生同我也没讲多少客气，是不是？伯奇先生更是一句都没对我讲过。我不受这个。你和努克有个比他们俩哪个都强得多的纲领。我们将来投的票只投它；为了这个家的体面、也为了他们自己灵魂的好处，也该讲给他们听听。爸爸，你就从《巴纳巴斯兄弟的福音》里给他们倒一章。
 
-**富兰克林**：千真万确，卢宾先生，我和我弟弟是有一套我们自己的小纲领，它——
+**弗兰克林**：千真万确，卢宾先生，我和我弟弟是有一套我们自己的小纲领，它——
 
 **康拉德**：*（打断。）*不是小纲领：是一套其大无比的纲领。也不是我们的：是整个文明的纲领。
 
 **伯奇**：那为什么不先摆给我们，就先分裂党？看在上帝分上，别再分裂了。我是来学习的。我是来收集你们的意见、再拿去代表的。我请你们把看法摆到我面前。我把自己交出来任人起哄。你们只问了我一个荒唐的非政治问题。
 
-**富兰克林**：坦白说，我怕我们的纲领在你们身上是白扔。它引不起你们的兴趣。
+**弗兰克林**：坦白说，我怕我们的纲领在你们身上是白扔。它引不起你们的兴趣。
 
 **伯奇**：*（挑战般地放胆。）*试试看。卢宾要走随他；我还对新思想敞开着门，只要我找得着它们。
 
-**富兰克林**：*（对**卢宾**。）*您预备听吗，卢宾先生？还是我谢过您这次极其好客的造访，道晚安？
+**弗兰克林**：*（对**卢宾**。）*您预备听吗，卢宾先生？还是我谢过您这次极其好客的造访，道晚安？
 
-**卢宾**：*（听天由命地在长榻上坐下，却下意识地做了个像是把呵欠摔回去的动作。）*乐意之至，巴纳巴斯先生。您当然知道，党的纲领凡要添新条目，都得通过全国自由党联合会到我这里，而联合会呢，您可以通过您那里的自由党和激进派协会去接近。
+**卢宾**：*（听天由命地在长榻上坐下，却下意识地做了个像是把呵欠压回去的动作。）*乐意之至，巴纳巴斯先生。您当然知道，党的纲领凡要添新条目，都得通过全国自由党联合会到我这里，而联合会呢，您可以通过您那里的自由党和激进派协会去接近。
 
-**富兰克林**：贵党纲领添过的那些条目，我随时可以给您举出几件，贵会哪个地方分会都做梦没想到过。不过我明白您实在没有兴趣。我体恤您，这个题目不谈了。
+**弗兰克林**：贵党纲领添过的那些条目，我随时可以给您举出几件，贵会哪个地方分会都做梦没想到过。不过我明白您实在没有兴趣。我体恤您，这个题目不谈了。
 
 **卢宾**：*（略略醒了一点。）*您完全误会我了。请千万别那样想。我只是——
 
@@ -4448,39 +4276,39 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：我们的纲领只有一条：人的寿数要延长到三百年。
+**弗兰克林**：我们的纲领只有一条：人的寿数要延长到三百年。
 
 **卢宾**：*（轻轻地。）*嗯？
 
 **伯奇**：*（炸了。）*什么！
 
-**萨维**：我们的竞选口号是「回到玛土撒拉！」
+**萨薇**：我们的竞选口号是「回到玛士撒拉！」
 
 **哈斯拉姆**：绝了！
 
 **康拉德**：不。我们没有疯。
 
-**萨维**：他们也不是开玩笑。他们是认真的。
+**萨薇**：他们也不是开玩笑。他们是认真的。
 
 **卢宾**：*（谨慎地。）*姑且假定，巴纳巴斯先生，您是认真的——这层意思我一时还参不透——可否请问，这同政治有什么相干？
 
-**富兰克林**：关联明摆着。卢宾先生，您如今离七十只有一眨眼了。乔伊斯·伯奇先生比您小十一岁上下。你们留给后世的形象，将是欧洲一群不成熟的政治家和君主：人人给自己的国家出了自己能出的全力，结果险些把欧洲的文明彻底掀翻，而且事实上，确实把它几百万居民从存在里抹掉了。
+**弗兰克林**：关联明摆着。卢宾先生，您如今离七十只有一眨眼了。乔伊斯·伯奇先生比您小十一岁上下。你们留给后世的形象，将是欧洲一群不成熟的政治家和君主：人人给自己的国家出了自己能出的全力，结果险些把欧洲的文明彻底掀翻，而且事实上，确实把它几百万居民从存在里抹掉了。
 
 **伯奇**：不到一百万。
 
-**富兰克林**：那只是我们一国的损失。
+**弗兰克林**：那只是我们一国的损失。
 
 **伯奇**：哦，要是连外国人也算上——！
 
 **哈斯拉姆**：您知道的，上帝是算外国人的。
 
-**萨维**：*（极度满意。）*说得好，比尔。
+**萨薇**：*（极度满意。）*说得好，比尔。
 
-**富兰克林**：我不是怪你们。你们的任务本非人力所能胜任。你们要驾驭的，是我们庞大的军备、可怕的毁灭机器、由一支不可抗拒的警察队伍操纵的强制体系，那权力大得一想到把它托付给一位无限经验和无限仁慈的上帝都叫人发抖，何况托付给一批满打满算活不过百年的凡人。
+**弗兰克林**：我不是怪你们。你们的任务本非人力所能胜任。你们要驾驭的，是我们庞大的军备、可怕的毁灭机器、由一支不可抗拒的警察队伍操纵的强制体系，那权力大得一想到把它托付给一位无限经验和无限仁慈的上帝都叫人发抖，何况托付给一批满打满算活不过百年的凡人。
 
 **伯奇**：仗是我们打赢的：别忘了这个。
 
-**富兰克林**：不：打赢它的是士兵和水兵，他们打赢后把收尾留给了你们。而你们无能到这般地步：和平头几年里饿死的孩子成群，叫我们人人巴不得重新开战。
+**弗兰克林**：不：打赢它的是士兵和水兵，他们打赢后把收尾留给了你们。而你们无能到这般地步：和平头几年里饿死的孩子成群，叫我们人人巴不得重新开战。
 
 **康拉德**：争这个没有用。如今可以完全确定：我们的文明提出的种种政治问题和社会问题，光靠一批朝生暮死的人蘑菇是解不了的——他们刚对自治所需的那点智慧和知识开始有点微光，就腐朽了、死了。
 
@@ -4538,29 +4366,29 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：我想我还没走到那一步。毕竟，就在你我记得起的年月里，我们就有过许多很能干的政治领袖。
 
-**富兰克林**：近来的传记您读过吗——比如迪尔克的？把他们的真相揭出来了。
+**弗兰克林**：近来的传记您读过吗——比如迪尔克的？把他们的真相揭出来了。
 
 **卢宾**：我没有在这些书里发现什么新的真相，巴纳巴斯先生。
 
-**富兰克林**：什么！那个真相您没发现——英格兰那些年原来是由一位很有主见的小妇人统治着的？
+**弗兰克林**：什么！那个真相您没发现——英格兰那些年原来是由一位很有主见的小妇人统治着的？
 
-**萨维**：好哇，好哇！
+**萨薇**：好哇，好哇！
 
 **卢宾**：那是常事。您指哪位妇人？
 
-**富兰克林**：维多利亚女王。你们的各位首相在她跟前，就是一群顽皮孩子，闹得不像话时，叫她拎着脑袋相撞。她死后不出十三年，欧洲变成了地狱。
+**弗兰克林**：维多利亚女王。你们的各位首相在她跟前，就是一群顽皮孩子，闹得不像话时，叫她拎着脑袋相撞。她死后不出十三年，欧洲变成了地狱。
 
 **伯奇**：很对。那是因为她受过虔敬的教养，把自己看作一件工具。一位政治家只要记得自己只是工具，而且确信自己正确地解读了上天的旨意，他就会有好结果，您知道的。
 
-**富兰克林**：德皇也是这么觉得的。他的结果好吗？
+**弗兰克林**：德皇也是这么觉得的。他的结果好吗？
 
 **伯奇**：呃，我们公道些，连对德皇也要公道。公道些吧。
 
-**富兰克林**：你们拿绞死他当纲领赢得大选的时候，对他公道了吗？
+**弗兰克林**：你们拿绞死他当纲领赢得大选的时候，对他公道了吗？
 
 **伯奇**：胡扯！我是世上最后一个肯绞人的人；可人民不听道理。再说，我知道荷兰人不会交出他来。
 
-**萨维**：哦，别去可怜的老比尔身上绕了。扣住咱们的正题。让这两位先生自己把问题解决了。伯奇先生：您觉得卢宾先生配治理英格兰吗？
+**萨薇**：哦，别去可怜的老比尔身上绕了。扣住咱们的正题。让这两位先生自己把问题解决了。伯奇先生：您觉得卢宾先生配治理英格兰吗？
 
 **伯奇**：不。坦白说，不配。
 
@@ -4572,7 +4400,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：*（又惊又骇。）*哦！
 
-**富兰克林**：卢宾先生：您认为乔伊斯·伯奇配治理英格兰吗？
+**弗兰克林**：卢宾先生：您认为乔伊斯·伯奇配治理英格兰吗？
 
 ===Original===
 
@@ -4592,7 +4420,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **伯奇**：卢宾：我的感情最容易被打动；而你最会打动人的感情。我就让到这一步。我不是说你是个坏人。也不是说我不喜欢你，尽管你不断泼我冷水、叫我泄气。可是你的头脑像一面镜子。眼前立着什么，你照得又清楚、又平滑、又透亮。可是你没有前见，也没有后见。你没有远视，也没有记忆。你没有连续性；而没有连续性的人，今天到明天就既不会有良心，也不会有体面。结果是，你一直是个糟糕透顶的大臣；有几回还是个糟糕透顶的朋友。现在你可以回答巴纳巴斯的问题，把我尽情骂回来了。他问的是我配不配治理英格兰。
 
-**卢宾**：*（定住神。）*经过方才这一场，我真心希望自己能老老实实说声「配」，伯奇。可在我看，你已用自己的嘴定了自己的罪。你代表的是自约瑟夫·张伯伦开风气以来，在这个国家影响太大、太走红的一样东西：光有干劲，没有头脑，没有学问。你的头脑不是受过训练的头脑：既不曾装满最好的资讯，也不曾在我们哪所大学府里同受过教育的头脑砰砺切磋过。我碰巧享有过那份好处，于是你便不懂我的头脑。坦白说，我认为这一点就使你不合格。和平把你的短处查出来了。
+**卢宾**：*（定住神。）*经过方才这一场，我真心希望自己能老老实实说声「配」，伯奇。可在我看，你已用自己的嘴定了自己的罪。你代表的是自约瑟夫·张伯伦开风气以来，在这个国家影响太大、太走红的一样东西：光有干劲，没有头脑，没有学问。你的头脑不是受过训练的头脑：既不曾装满最好的资讯，也不曾在我们哪所大学府里同受过教育的头脑砥砺切磋过。我碰巧享有过那份好处，于是你便不懂我的头脑。坦白说，我认为这一点就使你不合格。和平把你的短处查出来了。
 
 **伯奇**：哦！和平在你身上查出了什么？
 
@@ -4612,7 +4440,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：来！二位，招了吧！你们不过是轮子上的苍蝇。战争顺着英格兰的路走了；和平却走了它自己的路，既不是英格兰的路，也不是你们随口替它指派的任何一条路。你们的和约，墨迹未干就已经是一纸空文。欧洲的政治家们没有能力治理欧洲。他们需要的是两百年的训练和历练：他们实际有的，是在律师楼或账房里的几年，或在松鸡荒原和高尔夫球场上的几年。而此刻我们正等着——巨炮瞄着每一座城市和海港，庞大的飞机随时准备腾空投弹，每一颗都能抹掉一整条街，毒气一口就能扫倒大批的人——等你们二位中哪一位，在他那无能为力里站起来，告诉我们这些同他一样无能为力的人：我们又开战了。
+**弗兰克林**：来！二位，招了吧！你们不过是轮子上的苍蝇。战争顺着英格兰的路走了；和平却走了它自己的路，既不是英格兰的路，也不是你们随口替它指派的任何一条路。你们的和约，墨迹未干就已经是一纸空文。欧洲的政治家们没有能力治理欧洲。他们需要的是两百年的训练和历练：他们实际有的，是在律师楼或账房里的几年，或在松鸡荒原和高尔夫球场上的几年。而此刻我们正等着——巨炮瞄着每一座城市和海港，庞大的飞机随时准备腾空投弹，每一颗都能抹掉一整条街，毒气一口就能扫倒大批的人——等你们二位中哪一位，在他那无能为力里站起来，告诉我们这些同他一样无能为力的人：我们又开战了。
 
 **康拉德**：啊哈！到那时候，你们二位能在午后的闲谈里这样伶牙俐齿地数说彼此的毛病，这对我们又算什么安慰呢？
 
@@ -4664,17 +4492,17 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：完全不是：它们只是压垮你们能力的难题罢了。你们组织不起社会主义，就组织不起文明的生活；你们便会相应地退回野蛮。
+**弗兰克林**：完全不是：它们只是压垮你们能力的难题罢了。你们组织不起社会主义，就组织不起文明的生活；你们便会相应地退回野蛮。
 
-**萨维**：好哇，好哇！
+**萨薇**：好哇，好哇！
 
 **伯奇**：有用的一点。我们拨不回时钟。
 
 **哈斯拉姆**：**我**拨得回。我常拨。
 
-**卢宾**：喷喷！我亲爱的伯奇：你梦想到哪儿去了？巴纳巴斯先生：我是个极有耐心的人。可请您告诉我，一个实现不了的结论，有什么尘世的用处和趣味？我给你们承认：倘若我们能活三百年，我们也许都会更聪明些，肯定都会更老些。我想你们也相应地会承认我：天要是塌下来，我们人人都捉得住云雀。
+**卢宾**：啧啧！我亲爱的伯奇：你梦想到哪儿去了？巴纳巴斯先生：我是个极有耐心的人。可请您告诉我，一个实现不了的结论，有什么尘世的用处和趣味？我给你们承认：倘若我们能活三百年，我们也许都会更聪明些，肯定都会更老些。我想你们也相应地会承认我：天要是塌下来，我们人人都捉得住云雀。
 
-**富兰克林**：这回轮到你了，康拉德。上吧。
+**弗兰克林**：这回轮到你了，康拉德。上吧。
 
 **康拉德**：我看没用。我看他们并不想活得比常人长。
 
@@ -4730,7 +4558,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **康拉德**：*（带着绝望的手势起身。）*往下讲还有什么用，弗兰克？就因为我是博士，就因为他们以为我有一瓶东西给他们、喝了能永生，他们才头一回张着嘴、闭着眼听我。这就是他们对科学的观念。
 
-**萨维**：稳住，努克！守住堡垒。
+**萨薇**：稳住，努克！守住堡垒。
 
 **康拉德**：*（咆哮一声坐下。）*！！！
 
@@ -4740,11 +4568,11 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：诗人和讲故事的人，尤其是古典的诗人和讲故事的人，大体上对。这话请您不要在外面传是我的意见；因为医学界及其信徒的选票开不得玩笑。
 
-**富兰克林**：您完全对：诗是我们通向生物科学的真正的线索。我们眼下掌握的最科学的文献，正如您的祖母会一字不差告诉您的，是伊甸园的故事。
+**弗兰克林**：您完全对：诗是我们通向生物科学的真正的线索。我们眼下掌握的最科学的文献，正如您的祖母会一字不差告诉您的，是伊甸园的故事。
 
 **伯奇**：*（竖起耳朵。）*那是什么？巴纳巴斯，这个你要是能立得住，我准备拿出我最集中的注意力听你讲完。我听着呢。讲吧。
 
-**富兰克林**：呃，您记得的，是不是：在伊甸园里，亚当和夏娃造出来时并不是会死的；自然死亡——我们这么叫它——并不是生命的一部分，而是一项后来的、完全另外的发明？
+**弗兰克林**：呃，您记得的，是不是：在伊甸园里，亚当和夏娃造出来时并不是会死的；自然死亡——我们这么叫它——并不是生命的一部分，而是一项后来的、完全另外的发明？
 
 **伯奇**：你一说，还真是。死亡是后来的事。
 
@@ -4784,27 +4612,27 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：正是。亚当和夏娃被吊在两种可怕的可能之间。一种是他们因意外死亡而人类灭绝。另一种是永远活下去的前景。两样他们都受不住。他们决定：只活短短的一千年一轮，同时把手头的工作交给新的一对。因此，他们不得不发明自然的诞生和自然的死亡——它们说到底，不过是延续生命的几种方式，免得把不死的可怕重担压在任何单独一个生灵身上。
+**弗兰克林**：正是。亚当和夏娃被吊在两种可怕的可能之间。一种是他们因意外死亡而人类灭绝。另一种是永远活下去的前景。两样他们都受不住。他们决定：只活短短的一千年一轮，同时把手头的工作交给新的一对。因此，他们不得不发明自然的诞生和自然的死亡——它们说到底，不过是延续生命的几种方式，免得把不死的可怕重担压在任何单独一个生灵身上。
 
 **卢宾**：我明白了。旧的须给新的让位。
 
 **伯奇**：死亡不过是让位。它的全部内容、从来以来的全部内容，就这一点。
 
-**富兰克林**：是；可旧的不可离岗，直到新的成熟到接得下手。如今他们提前两百年就掠了挑子。
+**弗兰克林**：是；可旧的不可离岗，直到新的成熟到接得下手。如今他们提前两百年就撂了挑子。
 
-**萨维**：我相信旧人就是新人转世，努克。我疑心我就是夏娃。我很爱吃苹果；而苹果一吃我总闹肚子。
+**萨薇**：我相信旧人就是新人转世，努克。我疑心我就是夏娃。我很爱吃苹果；而苹果一吃我总闹肚子。
 
 **康拉德**：从某种意义上说，你就是夏娃。永恒的生命持续着；只是它把自己的身体和头脑穿坏，再换新的，像换新衣裳。你不过是夏娃身上一顶新帽子、一条新裙子。
 
-**富兰克林**：是。身体和头脑越来越胜任它那永恒的追求。
+**弗兰克林**：是。身体和头脑越来越胜任它那永恒的追求。
 
 **卢宾**：*（安静地怀疑。）*请问是什么追求，巴纳巴斯先生？
 
-**富兰克林**：对全能与全知的追求。更大的力量、更大的知识：我们人人都在追求这两样，哪怕搭上性命、牺牲享乐。进化就是那追求，别无其他。它是通往神明的路。人同微生物的分别，只在路走得远些。
+**弗兰克林**：对全能与全知的追求。更大的力量、更大的知识：我们人人都在追求这两样，哪怕搭上性命、牺牲享乐。进化就是那追求，别无其他。它是通往神明的路。人同微生物的分别，只在路走得远些。
 
 **卢宾**：那您指望这个谦逊的终点几时到达呢？
 
-**富兰克林**：永远不，感谢上帝！力量与知识既无界限，也就不会有终点。「权柄与荣耀，世世无尽」：这些字句对您难道毫无意义？
+**弗兰克林**：永远不，感谢上帝！力量与知识既无界限，也就不会有终点。「权柄与荣耀，世世无尽」：这些字句对您难道毫无意义？
 
 **伯奇**：*（掏出一个旧信封。）*这个我要记下来。*（他记了。）*
 
@@ -4828,13 +4656,13 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**伯奇**：*（对**富兰克林**。）*您知道的，我巴不得您讲。这要紧。非常要紧。
+**伯奇**：*（对**弗兰克林**。）*您知道的，我巴不得您讲。这要紧。非常要紧。
 
-**富兰克林**：那么，这样来想。显然，亚当和夏娃既然不死，他们就有必要把地球收拾成一个住起来极其舒服的地方。
+**弗兰克林**：那么，这样来想。显然，亚当和夏娃既然不死，他们就有必要把地球收拾成一个住起来极其舒服的地方。
 
 **伯奇**：对。一座房子你签九十九年的租约，就会在它上面花不少钱。签三个月，到期往往还要付一笔损耗账。
 
-**富兰克林**：正是。所以，亚当当年以永远为租期占着伊甸园，便用心把它收拾成房产商所谓的「极合意的乡间宅邸」。可他一发明死亡、变成只是终身的租客，那地方便不值得一操心了。他就是从那时起由着蓟长的。命这样短，任何值得做彻底的事都不再值得做了。
+**弗兰克林**：正是。所以，亚当当年以永远为租期占着伊甸园，便用心把它收拾成房产商所谓的「极合意的乡间宅邸」。可他一发明死亡、变成只是终身的租客，那地方便不值得一操心了。他就是从那时起由着蓟长的。命这样短，任何值得做彻底的事都不再值得做了。
 
 **伯奇**：您觉得这够构成一位普通选民心目中的堕落吗？够悲剧吗？
 
@@ -4848,7 +4676,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：那只是堕落的第一级台阶。亚当不是只跌下这一级：他跌下了整整一道楼梯。比方说，发明诞生之前，他不敢发脾气；因为他若杀了夏娃，就要孤独而荒芜到永永远远。可他一发明诞生，谁被杀了都有人补上，他就撇得开手了。打老婆无疑是他发明的；这又是一级朝下的台阶。他的一个儿子发明了吃肉。另一个对这项革新骇然。带着至今仍是公牛和别的食草动物特色的凶猛，他宰了那个吃牛排的兄弟，就这样发明了凶杀。那一级台阶陡得很。它又刺激得其余的人纷纷开始彼此猎杀取乐，就这样发明了战争——所有台阶里最陡的一级。他们甚至开始杀牲口来杀时间，随后自然又把它们吃掉，省去农业那漫长而艰难的劳作。我请你们想想我们的祖先：他们顺着这道雅各天梯轰隆隆一路跌下来，从天堂直跌进一座人间地狱——在那里，他们把死于暴力、意外和疾病的机会翻了几番，直到连七十岁也不敢指望，更不用说亚当当年准备面对的一千年了！这幅图画摆在眼前，您还要问我堕落在哪里吗？那还不如站在斯诺登山脚下问我山在哪里。连孩子们都看得清清楚楚，把它整部历史压缩成一部两行史诗：老长腿爸爸不肯做祷告：拎起他的后腿，把他扔下楼梯。
+**弗兰克林**：那只是堕落的第一级台阶。亚当不是只跌下这一级：他跌下了整整一道楼梯。比方说，发明诞生之前，他不敢发脾气；因为他若杀了夏娃，就要孤独而荒芜到永永远远。可他一发明诞生，谁被杀了都有人补上，他就撇得开手了。打老婆无疑是他发明的；这又是一级朝下的台阶。他的一个儿子发明了吃肉。另一个对这项革新骇然。带着至今仍是公牛和别的食草动物特色的凶猛，他宰了那个吃牛排的兄弟，就这样发明了凶杀。那一级台阶陡得很。它又刺激得其余的人纷纷开始彼此猎杀取乐，就这样发明了战争——所有台阶里最陡的一级。他们甚至开始杀牲口来杀时间，随后自然又把它们吃掉，省去农业那漫长而艰难的劳作。我请你们想想我们的祖先：他们顺着这道雅各天梯轰隆隆一路跌下来，从天堂直跌进一座人间地狱——在那里，他们把死于暴力、意外和疾病的机会翻了几番，直到连七十岁也不敢指望，更不用说亚当当年准备面对的一千年了！这幅图画摆在眼前，您还要问我堕落在哪里吗？那还不如站在斯诺登山脚下问我山在哪里。连孩子们都看得清清楚楚，把它整部历史压缩成一部两行史诗：老长腿爸爸不肯做祷告：拎起他的后腿，把他扔下楼梯。
 
 **卢宾**：*（依旧岿然不动地怀疑。）*对这篇童话，科学怎么说，巴纳巴斯博士？科学想必对《创世记》、对亚当夏娃一无所知吧。
 
@@ -4876,17 +4704,17 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**富兰克林**：《创世记》是自然的一部分，同自然的任何别的一部分一样。伊甸园的故事传了下来，把人的想象力镇住了几百年，而成百上干动听得多、有趣得多的故事都过了时、死掉了，像去年的流行歌：这是一个科学事实；科学有责任解释它。您对我说科学对此一无所知。那科学比随便哪所乡村小学的孩子还无知。
+**弗兰克林**：《创世记》是自然的一部分，同自然的任何别的一部分一样。伊甸园的故事传了下来，把人的想象力镇住了几百年，而成百上千动听得多、有趣得多的故事都过了时、死掉了，像去年的流行歌：这是一个科学事实；科学有责任解释它。您对我说科学对此一无所知。那科学比随便哪所乡村小学的孩子还无知。
 
 **康拉德**：当然，倘若你觉得这样更科学——说我们讨论的不是亚当夏娃和伊甸园，而是胚盘的系统发育——
 
-**萨维**：用不着骂人，努克。
+**萨薇**：用不着骂人，努克。
 
-**康拉德**：闭嘴，你：我没骂人。*（对**卢宾**。）*你要是想要那套职业把戏——用四音节的词重写《圣经》，再假装它是新东西——我可以把你哄个够。我可以把《创世记》叫作系统发育学。随你喜欢，叫造物主说：「我要在你与那女人之间、在你的胚盘与她的胚盘之间，立一种相克的共生。」没人听得懂你；萨维还当你骂人。意思是一样的。
+**康拉德**：闭嘴，你：我没骂人。*（对**卢宾**。）*你要是想要那套职业把戏——用四音节的词重写《圣经》，再假装它是新东西——我可以把你哄个够。我可以把《创世记》叫作系统发育学。随你喜欢，叫造物主说：「我要在你与那女人之间、在你的胚盘与她的胚盘之间，立一种相克的共生。」没人听得懂你；萨薇还当你骂人。意思是一样的。
 
 **哈斯拉姆**：绝了。不过也简单。一个版本是诗：另一个是科学。
 
-**富兰克林**：一个是课堂行话：另一个是受启的人类语言。
+**弗兰克林**：一个是课堂行话：另一个是受启的人类语言。
 
 **卢宾**：*（平静地怀旧。）*现代作家里有几位我偶尔翻过一眼的，其中有卢梭，他是伯奇那一路的自然神论者——
 
@@ -4928,13 +4756,13 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **康拉德**：上帝不容！
 
-**伯奇**：教会这下完了。托你的福，我们拿一条、只拿一条口号向全国进军。回到《圣经》！想想它对非国教选票的效力。这一手收一瓢；另一手把现代科学的、怀疑的专业选票也收一瓢。村里的无神论者和本地救世军乐队的第一短号手，在村中草地上相逢握手。你把你照考珀-坦普尔条款办的《圣经》班连孩子们一起领进博物馆。你指给孩子们看皮尔当头骨；你说：「这就是亚当。这就是夏娃的丈夫。」你把戴眼镜的理科学生从欧文斯学院的实验室里领出来；他向你要一部真正科学的进化史，你把《天路历程》塞到他手里。你——*（**萨维**和**哈斯拉姆**爆出一片笑倒的尖叫。）*你们俩笑什么？
+**伯奇**：教会这下完了。托你的福，我们拿一条、只拿一条口号向全国进军。回到《圣经》！想想它对非国教选票的效力。这一手收一瓢；另一手把现代科学的、怀疑的专业选票也收一瓢。村里的无神论者和本地救世军乐队的第一短号手，在村中草地上相逢握手。你把你照考珀-坦普尔条款办的《圣经》班连孩子们一起领进博物馆。你指给孩子们看皮尔当头骨；你说：「这就是亚当。这就是夏娃的丈夫。」你把戴眼镜的理科学生从欧文斯学院的实验室里领出来；他向你要一部真正科学的进化史，你把《天路历程》塞到他手里。你——*（**萨薇**和**哈斯拉姆**爆出一片笑倒的尖叫。）*你们俩笑什么？
 
-**萨维**：哦，往下讲呀，伯奇先生。别停。
+**萨薇**：哦，往下讲呀，伯奇先生。别停。
 
 **哈斯拉姆**：绝了！
 
-**富兰克林**：伯奇先生，倘若您还能再活两个半世纪，自由党执政三十年，在您眼里还会这么要紧吗？
+**弗兰克林**：伯奇先生，倘若您还能再活两个半世纪，自由党执政三十年，在您眼里还会这么要紧吗？
 
 **伯奇**：*（斩钉截铁。）*不。这一部分你们得丢掉。选民咽不下去。
 
@@ -4972,9 +4800,9 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：我亲爱的伯奇：只要措辞得体，还有什么选民咽不下的？可我们必须站稳地盘。我们必须有科学界人士的支持。博士，关于您描述的这种进化的可能性，他们中间有没有认真的共识？
 
-**康拉德**：有。自本世纪初反达尔文的回潮开始以来，一切数得上分量的科学意见都在迅速会聚到创造性进化上。
+**康拉德**：有。自本世纪初反达尔文的回潮开始以来，一切数得上分量的科学意见都在迅速会聚到创造进化论上。
 
-**富兰克林**：诗在向它会聚：哲学在向它会聚：宗教在向它会聚。它将成为二十世纪的宗教：一座理智之根扎在哲学与科学里的宗教，正如中世纪基督教的理智之根扎在亚里士多德里。
+**弗兰克林**：诗在向它会聚：哲学在向它会聚：宗教在向它会聚。它将成为二十世纪的宗教：一座理智之根扎在哲学与科学里的宗教，正如中世纪基督教的理智之根扎在亚里士多德里。
 
 **卢宾**：可任何变化想必都会缓慢得——
 
@@ -5032,7 +4860,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **卢宾**：那样究竟可取吗？
 
-**富兰克林**：我怕是可取的。无论怎样，有一点我们可以完全确定。我们不会受放任。进化背后的那股力量——随你怎么称呼它——打定主意要解决文明的问题；倘若它不能借我们解决，它就会造出些更有本事的代理人。人不是上帝最后的话：上帝还能创造。你若做不了他的工，他会造出做得来的存在。
+**弗兰克林**：我怕是可取的。无论怎样，有一点我们可以完全确定。我们不会受放任。进化背后的那股力量——随你怎么称呼它——打定主意要解决文明的问题；倘若它不能借我们解决，它就会造出些更有本事的代理人。人不是上帝最后的话：上帝还能创造。你若做不了他的工，他会造出做得来的存在。
 
 **伯奇**：*（热忱地敬畏。）*关于他，我们知道什么呢，巴纳巴斯？关于他，又有谁知道什么呢？
 
@@ -5042,13 +4870,13 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **康拉德**：我们不是实际从政的人。我们是要把事情办成的人。实际从政的人，是精通用议会来阻止任何事情办成这门艺术的人。
 
-**富兰克林**：等我们有了成熟的政治家和公民——
+**弗兰克林**：等我们有了成熟的政治家和公民——
 
 **卢宾**：*（煞住脚。）*公民！哦！公民也要同政治家一样活三百年？
 
 **康拉德**：当然。
 
-**卢宾**：我承认这层我没想到。*（他篱地坐下，显然被这道新光弄得大大不利。）*
+**卢宾**：我承认这层我没想到。*（他猛地坐下，显然被这道新光弄得大大不利。）*
 
 ===Original===
 
@@ -5082,7 +4910,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **伯奇**：一开头就走这么远，您觉得明智吗？先从最优秀的人开始，想必更稳妥吧。
 
-**富兰克林**：这您不必担心。它自会从最优秀的人开始。
+**弗兰克林**：这您不必担心。它自会从最优秀的人开始。
 
 **卢宾**：听您这么说我高兴。您看，我们得把这放进一个实际的议会形式里。
 
@@ -5104,7 +4932,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **康拉德**：同我不能叫你发生一样。
 
-**富兰克林**：我们能把一件事放进人的头脑：挡着它发生的，只有他们自己那件工作未完就死的意愿，和他们对自己肩上那份辉煌工作的无知。
+**弗兰克林**：我们能把一件事放进人的头脑：挡着它发生的，只有他们自己那件工作未完就死的意愿，和他们对自己肩上那份辉煌工作的无知。
 
 ===Original===
 
@@ -5130,21 +4958,21 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **康拉德**：把这知识和这信念传开；那么，就像明天太阳必定升起一样，事情必将发生。
 
-**富兰克林**：我们不知道它会在哪里、何时、在谁身上发生。也许先发生在这间屋里的某个人身上。
+**弗兰克林**：我们不知道它会在哪里、何时、在谁身上发生。也许先发生在这间屋里的某个人身上。
 
 **哈斯拉姆**：不会发生在我身上：这敢打包票。
 
 **康拉德**：谁都可能。客厅女仆也可能。我们怎么知道？
 
-**萨维**：客厅女仆！哦，那是胡扯，努克。
+**萨薇**：客厅女仆！哦，那是胡扯，努克。
 
-**卢宾**：*（重新舒坦起来。）*我想萨维小姐下了最后的判词。
+**卢宾**：*（重新舒坦起来。）*我想萨薇小姐下了最后的判词。
 
 **伯奇**：你是说，除了想活得长这点愿望，你再也拿不出更实际的东西了？哎呀，人要是光靠想就能活，我们早都永生了！谁不想永生。他们怎么不？
 
 **康拉德**：呸！谁不想有一百万。他们怎么没有？因为想当百万富翁的人，连饿死瞪在眼前都不肯省下六便士。想永生的人不肯戒一杯啤酒、一斗烟，尽管他们信禁酒禁烟的人活得长。那种喜欢不是意愿。看看他们知道非做不可时会做什么。
 
-**富兰克林**：别把闲空的白日梦，错当成被「必然」的信念武装起来、奋起创造的那股行奇迹的巨力——意志。我告诉你：能这样意愿、又认清其必然的人，会做成它，做得勉强、被内在的强制驱使着，一切伟大的努力都是这样做出的。他们会对自己隐瞒自己在做的事：他们会小心不要知道自己在做的事。他们会活三百年，不是因为他们喜欢，而是因为他们灵魂深处知道他们必须——倘若这个世界要得救。
+**弗兰克林**：别把闲空的白日梦，错当成被「必然」的信念武装起来、奋起创造的那股行奇迹的巨力——意志。我告诉你：能这样意愿、又认清其必然的人，会做成它，做得勉强、被内在的强制驱使着，一切伟大的努力都是这样做出的。他们会对自己隐瞒自己在做的事：他们会小心不要知道自己在做的事。他们会活三百年，不是因为他们喜欢，而是因为他们灵魂深处知道他们必须——倘若这个世界要得救。
 
 ===Original===
 
@@ -5172,19 +5000,19 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**卢宾**：*（转向**富兰克林**，几乎慈父般拍拍他。）*好了，亲爱的巴纳巴斯，三十年来，邮差每星期至少给我送来一份某个怪人的建立千禧年的方案。我想你是所有怪人里最疯的；但也最有趣得多。发现你的方案全是月光、你拿不出任何实际的东西，我心里觉到的乃是欣慰与失望的一种奇妙的混合。可是多可惜！这念头这样迷人！我想你对我们在实际中打滚的人未免太苛刻；可每一届政府里、甚至前座上，都有当得起你每一句话的人。现在，在丢开这个题目之前，可否容我问一句？一句闲问，反正问不出什么；不过——
+**卢宾**：*（转向**弗兰克林**，几乎慈父般拍拍他。）*好了，亲爱的巴纳巴斯，三十年来，邮差每星期至少给我送来一份某个怪人的建立千禧年的方案。我想你是所有怪人里最疯的；但也最有趣得多。发现你的方案全是月光、你拿不出任何实际的东西，我心里觉到的乃是欣慰与失望的一种奇妙的混合。可是多可惜！这念头这样迷人！我想你对我们在实际中打滚的人未免太苛刻；可每一届政府里、甚至前座上，都有当得起你每一句话的人。现在，在丢开这个题目之前，可否容我问一句？一句闲问，反正问不出什么；不过——
 
-**富兰克林**：问吧。
+**弗兰克林**：问吧。
 
 **卢宾**：为什么你们把三百年定为精确的数字？
 
-**富兰克林**：因为总得定个数。少了不够；多了我们眼下还不敢面对。
+**弗兰克林**：因为总得定个数。少了不够；多了我们眼下还不敢面对。
 
 **卢宾**：啐！三千年我也不怕面对，更别说三百万。
 
 **康拉德**：是，因为你相信不会叫你兑现。
 
-**富兰克林**：*（温和地。）*也因为，也许，你从来不曾为对未来的远见烦恼过。
+**弗兰克林**：*（温和地。）*也因为，也许，你从来不曾为对未来的远见烦恼过。
 
 **伯奇**：*（以强烈的信念。）*对亨利·霍普金斯·卢宾来说，未来不存在。
 
@@ -5192,7 +5020,7 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **伯奇**：我看得见未来，一是因为——请容我谦逊地说一句——我天生赋有几分灵视的力；二是因为我当过事务律师。事务律师得替人家家庭出主意。他得想到将来、知道过去。他的事务所才是现代真正的忏悔室。他还得替人立遗嘱。他得教人在身后怎样安顿女儿。卢宾，你可想到过：倘若你活三百年，你的女儿们要等魔鬼一样长的年头才拿得到她们的钱？
 
-**富兰克林**：钱未必等得了她们。没有几笔投资兴旺得了三百年。
+**弗兰克林**：钱未必等得了她们。没有几笔投资兴旺得了三百年。
 
 ===Original===
 
@@ -5212,17 +5040,17 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 ===Chinese===
 
-**萨维**：那身前呢？要是她们嫁不出去呢！想想一个姑娘，同母亲一起、靠父亲，在家待三百年！她不先杀了他们，他们也要杀了她。
+**萨薇**：那身前呢？要是她们嫁不出去呢！想想一个姑娘，同母亲一起、靠父亲，在家待三百年！她不先杀了他们，他们也要杀了她。
 
 **卢宾**：对了，巴纳巴斯，令爱能一直保住她的花容吗？
 
-**富兰克林**：要紧吗？你能想象最老练的调情能手连调三个世纪的情吗？到一半的时候，我们差不多连同我们说话的是女人还是男人都注意不出了。
+**弗兰克林**：要紧吗？你能想象最老练的调情能手连调三个世纪的情吗？到一半的时候，我们差不多连同我们说话的是女人还是男人都注意不出了。
 
-**卢宾**：*（对这苦行的前景不怎么受用。）*嗯！*（他起身。）*啊，好：你们务必来把这一切讲给我太太和我的年轻人听；当然，把令爱也带来。*（他同**萨维**握手。）*再见。*（他同**富兰克林**握手。）*再见，博士。*（他同**康拉德**握手。）*走吧，伯奇：大选时你打算对教会采取什么路线，你实在得告诉我？
+**卢宾**：*（对这苦行的前景不怎么受用。）*嗯！*（他起身。）*啊，好：你们务必来把这一切讲给我太太和我的年轻人听；当然，把令爱也带来。*（他同**萨薇**握手。）*再见。*（他同**弗兰克林**握手。）*再见，博士。*（他同**康拉德**握手。）*走吧，伯奇：大选时你打算对教会采取什么路线，你实在得告诉我？
 
-**伯奇**：你没听说吗？你没领会降到我们头上的启示吗？我要采取的路线是：回到玛土撒拉。
+**伯奇**：你没听说吗？你没领会降到我们头上的启示吗？我要采取的路线是：回到玛士撒拉。
 
-**卢宾**：*（斩钉截铁。）*别可笑，伯奇。你总不至于当我们这几位朋友是认真的，也不至于当我们这场极愉快的谈话同实际政治有半点关系！他们不过是在十分俏皮地捉弄我们的腿。走吧。*（他出去，**富兰克林**客气地相送，却摇着头作无声的抗议。）*
+**卢宾**：*（斩钉截铁。）*别可笑，伯奇。你总不至于当我们这几位朋友是认真的，也不至于当我们这场极愉快的谈话同实际政治有半点关系！他们不过是在十分俏皮地捉弄我们的腿。走吧。*（他出去，**弗兰克林**客气地相送，却摇着头作无声的抗议。）*
 
 **伯奇**：*（握着**康拉德**的手。）*老头子跟不上，博士。他没有灵性的一面：只有一面古典的派头，在他的圈子里吃得开。再说，他完了，过去了，烧尽了，炸膛了；自以为还是我们的领袖，其实只剩我们的破烂回收部。可你放心靠我。你们这套绝活我会设法编进去。我看出它的价值。*（他开始同**康拉德**一起朝门口走。）*当然，我不能原封照你们的样子摆出来；可你们说我们需要点新东西，这话全对；而且我相信，一场大选可以拿死亡率和亚当夏娃作为科学事实来打。这会把反对党一下子打进深水。要是我们赢了，第一份荣典名单发下来，有人就要得功绩勋章了。*（这时他已一路说着走出了屋、走出了听得见的范围，**康拉德**陪着他。）*
 
@@ -5278,49 +5106,49 @@ The door opens; and **another gentleman**, shorter than the clerical one, within
 
 **哈斯拉姆**：*（爱抚她。）*宝贝儿！老卢宾这件冒牌货多值钱！
 
-**萨维**：哦，可爱的老东西！我爱他。要说伯奇，那才是地道的骗子。
+**萨薇**：哦，可爱的老东西！我爱他。要说伯奇，那才是地道的骗子。
 
 **哈斯拉姆**：有一件事你留意到没有？我觉得相当古怪。
 
-**萨维**：什么？
+**萨薇**：什么？
 
 **哈斯拉姆**：卢宾和你父亲都熬过了战争。可他们的儿子都死在了里面。
 
-**萨维**：*（敛了容。）*是。吉姆的死要了母亲的命。
+**萨薇**：*（敛了容。）*是。吉姆的死要了母亲的命。
 
 **哈斯拉姆**：可他们一个字也没提！
 
-**萨维**：呃，为什么要提？没说到那个题目。**我**也忘了；而我是很爱吉姆的。
+**萨薇**：呃，为什么要提？没说到那个题目。**我**也忘了；而我是很爱吉姆的。
 
 **哈斯拉姆**：**我**可没忘，因为我正当兵役年龄；要不是做了牧师，我也得出去送死。在我看，他们政治上无能的最可怕处，就在于他们不得不杀自己的儿子。是战争的伤亡名单和战后的饥馑，断了我同政治、教会和除你以外一切的关系。
 
-**萨维**：哦，我同他们哪个一样坏。我穿着最好的衣裳在街上卖过旗；而且——嘘！*（她跳起来，假装到长榻后面的书架找书。）*
+**萨薇**：哦，我同他们哪个一样坏。我穿着最好的衣裳在街上卖过旗；而且——嘘！*（她跳起来，假装到长榻后面的书架找书。）*
 
 **康拉德**：瞧，《巴纳巴斯兄弟的福音》将受到的就是这样的接待！*（他一屁股跌进**伯奇**的椅子。）*
 
-**富兰克林**：*（回到他在桌前的座位。）*没有用。你被说服了吗，哈斯拉姆先生？
+**弗兰克林**：*（回到他在桌前的座位。）*没有用。你被说服了吗，哈斯拉姆先生？
 
 **哈斯拉姆**：说我们能活三百年？坦白说，没有。
 
-**康拉德**：*（对**萨维**。）*我想你也没有？
+**康拉德**：*（对**萨薇**。）*我想你也没有？
 
-**萨维**：哦，说不上。有一刻我以为我信了。打个比方，我能相信人也许会活三百年。可你一落到实处，说连客厅女仆都可能，我就看出它有多荒唐了。
+**萨薇**：哦，说不上。有一刻我以为我信了。打个比方，我能相信人也许会活三百年。可你一落到实处，说连客厅女仆都可能，我就看出它有多荒唐了。
 
-**富兰克林**：正是。咱们还是缄口吧，康。说出来只会招笑，把我们无知年月里靠名不副实挣来的那点信用也赔掉。
+**弗兰克林**：正是。咱们还是缄口吧，康。说出来只会招笑，把我们无知年月里靠名不副实挣来的那点信用也赔掉。
 
-**康拉德**：多半是。可创造性进化不会因为人在笑就停下来。笑说不定还给它上油呢。
+**康拉德**：多半是。可创造进化论不会因为人在笑就停下来。笑说不定还给它上油呢。
 
-**萨维**：那是什么意思？
+**萨薇**：那是什么意思？
 
 **康拉德**：意思是，头一个活三百年的人，可能丝毫不知道自己将要活三百年，而且可能是众人里笑得最响的。
 
-**萨维**：或者是头一个女人？
+**萨薇**：或者是头一个女人？
 
 **康拉德**：*（首肯。）*或者是头一个女人。
 
 **哈斯拉姆**：反正不会是我们里的一个。
 
-**富兰克林**：你怎么知道？
+**弗兰克林**：你怎么知道？
 
 ## Part III / 第三部
 ===Original===
@@ -5409,7 +5237,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 ===Chinese===
 
-**巴纳巴斯**：您派我今天到档案局去接那个美国人，去给一场荒唐的电影放映当东道。这不是会计总长的事：是总统的事。这是对我时间蛮横的浪费，是您拿我垫背、可耻地推卸职责。我不去。您去。
+**巴纳巴斯**：您派我今天到档案馆去接那个美国人，去给一场荒唐的电影放映当东道。这不是会计总长的事：是总统的事。这是对我时间蛮横的浪费，是您拿我垫背、可耻地推卸职责。我不去。您去。
 
 **伯奇-卢宾**：我亲爱的伙计，再没有比从您手里接过这份差事更快活的了——
 
@@ -5671,7 +5499,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **孔子**：正是。**我**就是政府。
 
-**伯奇-卢宾**：您！您！！您这团又肥又黄的自负疙疙！
+**伯奇-卢宾**：您！您！！您这团又肥又黄的自负疙瘩！
 
 **孔子**：只有英格兰人才会对政府的性质无知到这地步，以为一位能干的政治家就不可以又肥、又黄、又自负。许多英格兰人又瘦、红鼻子、又谦虚。把他们放到我的位子上，不出一年，你们就退回十九、二十世纪的无政府与混乱里去了。
 
@@ -5733,7 +5561,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **伯奇-卢宾**：您倒未必勇敢：对一个中国佬谁也不指望这个。可您的脸皮厚得赛魔鬼。
 
-**孔子**：我有看得见、知道得清的人的那份笃定。您那和气的咋呼、您那乐呵呵的自信，叫人愉快，像露天的新鲜空气。可它们是瞎的：是虚的。我仿佛看见一条大狗摇着尾巴欢快地吹。可它一旦离开我的脚跟，就完了。
+**孔子**：我有看得见、知道得清的人的那份笃定。您那和气的咋呼、您那乐呵呵的自信，叫人愉快，像露天的新鲜空气。可它们是瞎的：是虚的。我仿佛看见一条大狗摇着尾巴欢快地吠。可它一旦离开我的脚跟，就完了。
 
 ===Original===
 
@@ -5825,13 +5653,13 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 ===Chinese===
 
-**伯奇-卢宾**：您就不能找个公务的由头来看我？咱们俩从来没见过面，这不荒唐吗？这样望着您、同您说话，心里却一直知道您在两百英里外、碰不着您，多叫人煎！
+**伯奇-卢宾**：您就不能找个公务的由头来看我？咱们俩从来没见过面，这不荒唐吗？这样望着您、同您说话，心里却一直知道您在两百英里外、碰不着您，多叫人煎熬！
 
 **黑人女子**：我住不了东海岸：在这儿保住血液的温度已经够勉强的了。再说，我的朋友，那也不安全。这样隔着远距离的调情很迷人；而且教人自制。
 
 **伯奇-卢宾**：去他的自制！我要把您搂在怀里——要——*（**黑人女子**拔掉交换机上的插头，消失了。还听得见她在笑。）*黑魔鬼！*（他狂怒地拔掉自己的插头：笑声听不见了。）*哦，这些性爱的插曲！我怎么就是抵抗不了？丢人！
 
-**孔子**：我忘了。今天上午您有件事。您得到档案局去接那个美国蛮子。
+**孔子**：我忘了。今天上午您有件事。您得到档案馆去接那个美国蛮子。
 
 **伯奇-卢宾**：孔子：说一遍就够，我反对这个把白人叫作蛮子的中国习惯。
 
@@ -5839,7 +5667,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **伯奇-卢宾**：完全不。美国人就是蛮子。可我们不是。您说的那位特别的蛮子，想必就是发明了水下呼吸法的那个美国人。
 
-**孔子**：他说他发明了这么个方法。出于某种在中国人看来不可理解的原因，英格兰人对美国发明家的任何话一概都信，尤其是从来没发明过任何东西的。所以你们信了此人，还给他安排了公开招待。今天档案局正用电影招待他：放映自有电影以来一切落水丧生的英国名人的影像记录。您要是闲得发慌，何不去看看？
+**孔子**：他说他发明了这么个方法。出于某种在中国人看来不可理解的原因，英格兰人对美国发明家的任何话一概都信，尤其是从来没发明过任何东西的。所以你们信了此人，还给他安排了公开招待。今天档案馆正用电影招待他：放映自有电影以来一切落水丧生的英国名人的影像记录。您要是闲得发慌，何不去看看？
 
 **伯奇-卢宾**：光看一群人的活动影像，就因为他们淹死了，有什么世间的兴趣可言？他们但凡有点脑子，多半就不会淹死。
 
@@ -5897,7 +5725,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 ===Chinese===
 
-**孔子**：不然。这是从前没有人留意过的；档案局刚刚就过去一个世纪里显示出非凡才干的男女公职人员做出两项惊人的发现。一是他们到高龄都保持着异乎寻常的年轻。二是他们个个死于溺亡。
+**孔子**：不然。这是从前没有人留意过的；档案馆刚刚就过去一个世纪里显示出非凡才干的男女公职人员做出两项惊人的发现。一是他们到高龄都保持着异乎寻常的年轻。二是他们个个死于溺亡。
 
 **伯奇-卢宾**：是：我知道。您能解释吗？
 
@@ -5905,17 +5733,17 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **伯奇-卢宾**：怎么了？您病了？
 
-**巴纳巴斯**：*（喘不上气。）*不。我——*（他瘪进中间的椅子。）*我必须同您私下谈。
+**巴纳巴斯**：*（喘不上气。）*不。我——*（他瘫进中间的椅子。）*我必须同您私下谈。
 
 **伯奇-卢宾**：到底什么事？吸点氧吧。
 
-**巴纳巴斯**：吸过了。去档案局吧。您会看见人们在那儿一而再、再而三地晕倒，用氧救过来，像我这样。他们同我一样，亲眼看见了。
+**巴纳巴斯**：吸过了。去档案馆吧。您会看见人们在那儿一而再、再而三地晕倒，用氧救过来，像我这样。他们同我一样，亲眼看见了。
 
 **伯奇-卢宾**：看见什么？
 
 **巴纳巴斯**：看见约克大主教。
 
-**伯奇-卢宾**：呢，他们为什么不该看见约克大主教？晕什么倒？他被谋杀了？
+**伯奇-卢宾**：嗯，他们为什么不该看见约克大主教？晕什么倒？他被谋杀了？
 
 **巴纳巴斯**：不：他被淹死了。
 
@@ -6019,7 +5847,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **大主教**：我们的部门里全是活化石。瞧我的领带！我的围裙！我的靴子！全是纯粹的遗存；可是缺了它们，我似乎就当不成一个像样的大主教。
 
-**巴纳巴斯**：当真！呢，在我的部门里，「贼」这个词活了下来，因为在共同体里，「贼」这样东西活了下来。而且是个非常下作、非常无耻的东西。
+**巴纳巴斯**：当真！嗯，在我的部门里，「贼」这个词活了下来，因为在共同体里，「贼」这样东西活了下来。而且是个非常下作、非常无耻的东西。
 
 **大主教**：*（冷冷地。）*多半是。
 
@@ -6265,7 +6093,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **大主教**：不必客气。您方才要说什么？
 
-**伯奇-卢宾**：呢，您都淹死过四回了。您可不是猫，您知道的。
+**伯奇-卢宾**：嗯，您都淹死过四回了。您可不是猫，您知道的。
 
 **大主教**：这很容易明白。想想我头一回惊人地发现自己注定要活三百年时的处境！我——
 
@@ -6517,7 +6345,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **大主教**：他由不得自己，会计总长先生。他十六位曾曾曾祖父里，有三位娶的是卢宾家的人。
 
-**伯奇-卢宾**：噴噴！我不轻佻。**我**没请这位女士来。你们哪位请的？
+**伯奇-卢宾**：啧啧！我不轻佻。**我**没请这位女士来。你们哪位请的？
 
 **孔子**：每季度亲自向总统述职一次，是她的法定职责。
 
@@ -6603,7 +6431,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **孔子**：您怎么知道？
 
-**大主教**：呢，从来没有人对我说过他们处在这个非凡的境地。
+**大主教**：嗯，从来没有人对我说过他们处在这个非凡的境地。
 
 **孔子**：这证明不了什么。您可曾对谁说过您身处其中？您就没对我们说过。您为什么从来不说？
 
@@ -6713,7 +6541,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **卢特斯特林夫人**：*（带着致命的郑重转向**会计总长**。）*这桩什么，您方才说？
 
-**孔子**：这类字眼是站不住的。您用它，就把讨论揽浑了。
+**孔子**：这类字眼是站不住的。您用它，就把讨论搅浑了。
 
 **巴纳巴斯**：*（巴不得借对**孔子**说话躲开她的目光。）*好，这桩悖逆天然的恐怖。这您满意了吗？
 
@@ -6723,7 +6551,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **孔子**：我注意到，尊敬的内政部长得知这位可敬的高级教士的高龄之后，没有露出惊奇或不信的迹象。
 
-**伯奇-卢宾**：她没当真。谁会当真呢？呢，卢特斯特林夫人？
+**伯奇-卢宾**：她没当真。谁会当真呢？嗯，卢特斯特林夫人？
 
 **卢特斯特林夫人**：我当真得很，总统先生。我现在明白，我起初没有认错。我从前见过大主教。
 
@@ -6775,7 +6603,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **卢特斯特林夫人**：*（把脸庄重地转向他。）*再看，总统先生。
 
-**伯奇-卢宾**：*（勇敢地看着她，直到笑容从脸上褪尽，猛地用双手摀住眼睛。）*是：您像。我信了。是真的。孔子，快叫疯人院，叫他们派辆救护车来接我。
+**伯奇-卢宾**：*（勇敢地看着她，直到笑容从脸上褪尽，猛地用双手捂住眼睛。）*是：您像。我信了。是真的。孔子，快叫疯人院，叫他们派辆救护车来接我。
 
 **卢特斯特林夫人**：*（对**大主教**。）*您为什么把您的秘密说出去？咱们的秘密？
 
@@ -6873,7 +6701,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **伯奇-卢宾**：酒精！
 
-**孔子**：嘖……！
+**孔子**：啧……！
 
 **巴纳巴斯**：恶心。
 
@@ -6917,19 +6745,19 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 ===Chinese===
 
-**卢特斯特林夫人**：呢，您瞧，这些年我最大的难处，是从来遇不上一个成年的人。你们全是些孩子。而我从来就不怎么喜欢孩子，除了那个把我心里的母性唤醒的姑娘。我有时非常孤单。
+**卢特斯特林夫人**：嗯，您瞧，这些年我最大的难处，是从来遇不上一个成年的人。你们全是些孩子。而我从来就不怎么喜欢孩子，除了那个把我心里的母性唤醒的姑娘。我有时非常孤单。
 
 **伯奇-卢宾**：*（又献起殷勤。）*可是说真的，卢特斯特林夫人，那是您自己的不是。恕我直言，像您这样有魅力的女士，本来永远不必孤单。
 
 **卢特斯特林夫人**：为什么？
 
-**伯奇-卢宾**：为什么！这个——。这个，呢——。这个，呢呢——。这个！*（他放弃了。）*
+**伯奇-卢宾**：为什么！这个——。这个，嗯——。这个，嗯嗯——。这个！*（他放弃了。）*
 
 **大主教**：他的意思是，您本可以再嫁。真奇怪，他们多不了解我们的处境。
 
 **卢特斯特林夫人**：我嫁了。我一百零一岁生日那天又嫁了。当然我只得嫁一位上了年纪的男人：一个六十开外的男人。他是位大画家。临终时他对我说：「我用了五十年学我的手艺，画尽了一个男人必得画掉、必得从中穿过去的那些蠢画，才够到他该画的伟大的东西。如今我的脚终于踏上了圣殿的门槛，却发现它也是我坟墓的门槛。」那个人倘若能活得像我一样长，会是古往今来最伟大的画家。我看着他老死，而死时的他，照他自己的说法，还同所有现代画家一样，是个绅士业余爱好者。
 
-**伯奇-卢宾**：可您为什么只得嫁上了年纪的？为什么不嫁个年轻的？或者，容我说，中年的？倘若我自己的感情没有名花有主；倘若，说句实话，我不是有点怕您——因为您是位非常卓越的女性，这一点我们都承认——那么我会把同——呢——呢——引为至幸的。
+**伯奇-卢宾**：可您为什么只得嫁上了年纪的？为什么不嫁个年轻的？或者，容我说，中年的？倘若我自己的感情没有名花有主；倘若，说句实话，我不是有点怕您——因为您是位非常卓越的女性，这一点我们都承认——那么我会把同——嗯——嗯——引为至幸的。
 
 **卢特斯特林夫人**：总统先生：您可曾试过利用一个小孩子的天真，来满足您的感官？
 
@@ -7045,7 +6873,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **卢特斯特林夫人**：颜色上也许还更动人些？
 
-**伯奇-卢宾**：是。既然您问了，更——呢，不是更动人：我不否认您的仪表极好——我想说的是，更丰厚。更威尼斯。热带。「那灼亮骄阳的明暗制服」。
+**伯奇-卢宾**：是。既然您问了，更——嗯，不是更动人：我不否认您的仪表极好——我想说的是，更丰厚。更威尼斯。热带。「那灼亮骄阳的明暗制服」。
 
 ===Original===
 
@@ -7097,7 +6925,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **孔子**：*（绽出一个从脸到全身的微笑。）*啊——！
 
-**伯奇-卢宾**：呢，那又怎样，夫人？您读过生物学学会图书馆员写的一本很有趣的书吗？书里说世界的未来属于黑白混血儿。
+**伯奇-卢宾**：嗯，那又怎样，夫人？您读过生物学学会图书馆员写的一本很有趣的书吗？书里说世界的未来属于黑白混血儿。
 
 **卢特斯特林夫人**：*（起身。）*大主教先生：倘若白种人要得救，我们的命运是明摆着的。
 
@@ -7179,7 +7007,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 ===Chinese===
 
-**伯奇-卢宾**：*（坐下。）*哦，得了，巴纳巴斯！他们害着谁了？你对她们不感兴趣吗？不喜欢他们吗？
+**伯奇-卢宾**：*（坐下。）*哦，得了，巴纳巴斯！他们害着谁了？你对他们不感兴趣吗？不喜欢他们吗？
 
 **巴纳巴斯**：喜欢！我恨他们。他们是怪物，悖逆天然的怪物。他们于我是毒药。
 
@@ -7211,7 +7039,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **巴纳巴斯**：你怎么敢这样控告我？我是诚实的人，不是怪物。我在公共生活中挣得今天的位置，靠的是证明人类的真实预期寿命为七十八点六。而只要有谁试图改动它、推翻它，我就抵抗到底，必要时流尽最后一滴血。
 
-**伯奇-卢宾**：哦，噴噴！好了好了！振作起来。你，伟大的康拉德·巴纳巴斯的后人——他至今还以那部精妙的《黑甲虫传》为人记得——怎么能这样荒唐？
+**伯奇-卢宾**：哦，啧啧！好了好了！振作起来。你，伟大的康拉德·巴纳巴斯的后人——他至今还以那部精妙的《黑甲虫传》为人记得——怎么能这样荒唐？
 
 **巴纳巴斯**：你还是去写一头公驴的传记吧。我要发动整个国家起来反对这个恐怖，也反对你，倘若你在这上头露出半点软弱的苗头。
 
@@ -7269,7 +7097,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **巴纳巴斯**：住口，你这无礼的异教徒。伯奇：我在跟你说话。
 
-**伯奇-卢宾**：呢，您知道的，亲爱的巴纳巴斯，孔子是个很有远见的家伙。我明白他的要点。
+**伯奇-卢宾**：嗯，您知道的，亲爱的巴纳巴斯，孔子是个很有远见的家伙。我明白他的要点。
 
 **巴纳巴斯**：你明白？那让我告诉你，除了公务，我永远不再同你说话。听见没有？
 
@@ -7313,7 +7141,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 ===Chinese===
 
-**孔子**：*（忧虑而凝重。）*除了自守的秘密，没有秘密。想想吧。档案局还有那些影片。我们无权阻止档案局长公布他部门里做出的这项发现。我们封不住那个美国人的口——谁封得住美国人？——也封不住今天到场接待他的那些人。所幸的是，一部影片只能证明一个相似。
+**孔子**：*（忧虑而凝重。）*除了自守的秘密，没有秘密。想想吧。档案馆还有那些影片。我们无权阻止档案馆长公布他部门里做出的这项发现。我们封不住那个美国人的口——谁封得住美国人？——也封不住今天到场接待他的那些人。所幸的是，一部影片只能证明一个相似。
 
 **伯奇-卢宾**：这话很对。说到底，这整个是一派混账的胡话，是不是？
 
@@ -7375,7 +7203,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 **伯奇-卢宾**：哦，得了！不吃惊您！您的姿态是对什么都不吃惊；可这个您要是不吃惊，您就不是人。
 
-**孔子**：我是被震住了，正如一个人会被自己埋的炸药、自己点的导火索炸得的一震。可我不吃惊，因为作为哲学家和进化生物学的研究者，我早已把这样一种发展视为必然。倘若不曾这样先把自己备好了去信，单凭影片和讲得动听的故事，说服不了我。如今这样，我信了。
+**孔子**：我是被震住了，正如一个人会被自己埋的炸药、自己点的导火索炸得一震。可我不吃惊，因为作为哲学家和进化生物学的研究者，我早已把这样一种发展视为必然。倘若不曾这样先把自己备好了去信，单凭影片和讲得动听的故事，说服不了我。如今这样，我信了。
 
 **伯奇-卢宾**：好，这一层定了，接下来到底会出什么事？我们下一步怎么走？
 
@@ -7503,7 +7331,7 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 ===Chinese===
 
-**伯奇-卢宾**：实情是，前一阵我一直行事非常莽撞，因为以为自己的命那样短，不值得费神。可我刚得知，我也许能活——呢，比我预想的长得多。我确信您的明智会告诉您，这就变了局面。我——
+**伯奇-卢宾**：实情是，前一阵我一直行事非常莽撞，因为以为自己的命那样短，不值得费神。可我刚得知，我也许能活——嗯，比我预想的长得多。我确信您的明智会告诉您，这就变了局面。我——
 
 **黑人女子**：*（压着怒气。）*哦，当然。千万别为我之故拿您宝贵的生命冒险。打扰了，抱歉。再见。*（她拔掉插头，消失了。）*
 
@@ -7538,13 +7366,9 @@ A stoutish middle-aged man, good-looking and breezily genial, dressed in a silk 
 
 ===Chinese===
 
-​
+
 
 ### Act I / 第一幕
-
-### Act I /
-
-### Act I / 
 ===Original===
 
 Burrin pier on the south shore of Galway Bay in Ireland, a region of stone-capped hills and granite fields. It is a fine summer day in the year 3000 AD. On an ancient stone stump, about three feet thick and three feet high, used for securing ships by ropes to the shore, and called a bollard or holdfast, **an elderly gentleman** sits facing the land with his head bowed and his face in his hands, sobbing. His sunburnt skin contrasts with his white whiskers and eyebrows. He wears a black frock-coat, a white waistcoat, lavender trousers, a brilliant silk cravat with a jewelled pin stuck in it, a tall hat of grey felt, and patent leather boots with white spats. His starched linen cuffs protrude from his coat sleeves; and his collar, also of starched white linen, is Gladstonian. On his right, three or four full sacks, lying side by side on the flags, suggest that the pier, unlike many remote Irish piers, is occasionally useful as well as romantic. On his left, behind him, a flight of stone steps descends out of sight to the sea level.
@@ -7573,7 +7397,7 @@ Burrin pier on the south shore of Galway Bay in Ireland, a region of stone-cappe
 
 爱尔兰戈尔韦湾南岸的伯林码头，一片乱石封顶的山丘与花岗岩田野之乡。这是公元三千年一个晴好的夏日。一截古老的石桩，约三英尺粗、三英尺高，旧时用以系缆泊船，人称缆桩，一位老绅士坐在上面，面朝陆地，头颅低垂，双手捂脸，正在啜泣。他晒得黝黑的皮肤同雪白的络腮胡、眉毛形成对照。他身穿黑色燕尾服、白色马甲、淡紫色长裤，脖子上系一条华丽的丝质领巾，别着镶宝饰针，头戴灰色毡大礼帽，脚蹬漆皮靴，罩着白色鞋罩。浆硬的亚麻袖口从衣袖里露出来；领子也是浆硬的白亚麻，式样是格莱斯顿式的。他右边，三四只装得满满的麻袋并排卧在石板上，暗示这座码头——不像爱尔兰许多偏远码头那样——偶尔也有用处，不独富于诗意。他左手边、身后，一道石阶向下隐入海面。
 
-一名女子从海边拾级而上：她穿丝质无袖长衣和凉鞋，此外几乎别无长物，只戴一顶缀着金色“二”号的小帽。她惊愕地盯住那啜泣的男人。她的年纪无从猜起：面孔像年轻面孔一样紧致、轮廓分明；神情却严峻果决，绝非年轻人的神情。
+一名女子从海边拾级而上：她穿丝质无袖长衣和凉鞋，此外几乎别无长物，只戴一顶缀着金色「二」号的小帽。她惊愕地盯住那啜泣的男人。她的年纪无从猜起：面孔像年轻面孔一样紧致、轮廓分明；神情却严峻果决，绝非年轻人的神情。
 
 **女子**：您怎么了？
 
@@ -7591,7 +7415,7 @@ Burrin pier on the south shore of Galway Bay in Ireland, a region of stone-cappe
 
 **女子**：从巴格达？
 
-**老绅士**：正是。夫人，您或许不知，这些岛屿曾是英联邦的中心——在那段如今称作“流亡时期”的日子里。一千年前，它们是联邦的总部。如今很少有人知道这桩有趣的史实了；但我向您保证，千真万确。我此番是来朝圣的，虔敬地巡礼我先祖众多故土中的一处。您我同宗同源，夫人。血浓于水。咱们是表亲。
+**老绅士**：正是。夫人，您或许不知，这些岛屿曾是英联邦的中心——在那段如今称作「流亡时期」的日子里。一千年前，它们是联邦的总部。如今很少有人知道这桩有趣的史实了；但我向您保证，千真万确。我此番是来朝圣的，虔敬地巡礼我先祖众多故土中的一处。您我同宗同源，夫人。血浓于水。咱们是表亲。
 
 ===Original===
 
@@ -7665,7 +7489,7 @@ Burrin pier on the south shore of Galway Bay in Ireland, a region of stone-cappe
 
 **老绅士**：哼，我也半个字没提蝴蝶。
 
-**女子**：您说了“女医生”。这个词在这里只是某种蝴蝶的名字。
+**女子**：您说了「女医生」。这个词在这里只是某种蝴蝶的名字。
 
 **老绅士**：*（发狂般。）*我放弃了。这我再受不了啦。索性立刻疯掉倒还容易些。*（他起身手舞足蹈，唱道：）*我愿做一只蝴蝶，生在凉亭里，不用面粉做苹果团子。
 
@@ -8267,7 +8091,7 @@ Burrin pier on the south shore of Galway Bay in Ireland, a region of stone-cappe
 
 **祖**：好长一串，长得可笑！总不能让我全叫出来。您母亲叫您什么？
 
-**老绅士**：您勾起了我童年最惨烈的斗争。这一点上我素来敏感。荒唐的诨名给孩子带来的苦楚，罄竹难书。家母不经意地唤我“小呆呆”。上学之前，我一直被唤作小呆呆；入学时，我为儿童权利打了第一仗，坚持旁人至少得叫我乔。十五岁上，凡短于约瑟夫的称呼，我一概不应。十八岁，我发现约瑟夫这名字被认为意味着缺乏丈夫气的好拘谨——起因是某个古老的故事，讲一位约瑟夫拒了女东家的勾引：依我看，拒得好极。此后，家人至交唤我波帕姆，世上其余的人唤我巴洛先生。家母的官能开始衰退时，又滑回了“小呆呆”——可怜的女人；不过以她的年纪，我不便计较。
+**老绅士**：您勾起了我童年最惨烈的斗争。这一点上我素来敏感。荒唐的诨名给孩子带来的苦楚，罄竹难书。家母不经意地唤我「小呆呆」。上学之前，我一直被唤作小呆呆；入学时，我为儿童权利打了第一仗，坚持旁人至少得叫我乔。十五岁上，凡短于约瑟夫的称呼，我一概不应。十八岁，我发现约瑟夫这名字被认为意味着缺乏丈夫气的好拘谨——起因是某个古老的故事，讲一位约瑟夫拒了女东家的勾引：依我看，拒得好极。此后，家人至交唤我波帕姆，世上其余的人唤我巴洛先生。家母的官能开始衰退时，又滑回了「小呆呆」——可怜的女人；不过以她的年纪，我不便计较。
 
 **祖**：您是说，您过了十岁，您母亲还为您操心？
 
@@ -8325,7 +8149,7 @@ Burrin pier on the south shore of Galway Bay in Ireland, a region of stone-cappe
 
 **祖**：奇迹？
 
-**老绅士**：正是：第一个活到三百岁的人，是个英格兰人。或者说，自玛土撒拉的同代人以来头一个。
+**老绅士**：正是：第一个活到三百岁的人，是个英格兰人。或者说，自玛士撒拉的同代人以来头一个。
 
 **祖**：哦，那件事啊！
 
@@ -8335,7 +8159,7 @@ Burrin pier on the south shore of Galway Bay in Ireland, a region of stone-cappe
 
 ===Chinese===
 
-**老绅士**：是的，夫人，那件被您说得轻飘飘的事。您可知道，在那个不朽的时刻，英格兰种族的智识信用破产到何等地步——他们彼此之间的惯常称呼竟是“榆木脑袋”？可如今，英格兰是一座圣林，全世界的政治家都来向英格兰的贤哲问事，那些贤哲以两个半世纪的人生阅历立言。这片曾经出口棉布衬衫和五金器件的土地，如今只出口一样东西：智慧。您眼前这位，夫人，早已腻透了幼发拉底河畔的周末水岸旅馆，腻透了波斯湾沙滩上的游吟歌手和丑角戏子，腻透了兴都库什的雪橇滑道和缆车。您还奇怪么，我为何带着饥渴的心，转向这些萦魂之岛的神秘与美——它们遍布魔法往昔的幢幢魅影，被西方智者的足印祝圣。且看我们脚下这座岛，人类在大西洋此岸最后的立足之地：这爱尔兰，最早的行吟诗人称它为银海之上的一枚祖母绿！我，显赫的不列颠种族的一脉，又怎能忘记：当帝国迁座东方，对那被它压迫过却从未征服过的、桀骜不驯的爱尔兰种族说“我们终于把你们丢给你们自己了；但愿你们好自为之”时，爱尔兰人万众一声，喊出了那句历史性的宣言——“不：要丢下我们，先问我们答不答应”——随即举族移民，迁往世上尚存民族问题的地方：印度、波斯、朝鲜，摩洛哥、突尼斯、的黎波里。在这些国家，他们永远冲在民族独立斗争的最前头；他们的苦难与冤屈，声震寰宇，无日无之。而结局到来时，又有什么诗篇能写尽其万一？前后不到两百年，民族主义的诉求便被普遍承认，普天之下再没有一个怀有民族冤情或民族运动的国家。想想爱尔兰人的处境吧——他们一切政治才能都因荒废而枯萎，独独民族主义的鼓动一枝独存；他们之稳坐世上最有趣种族的宝座，全凭他们的苦难！他们帮着解放了的那些国家，反倒联手抵制他们，当他们是忍无可忍的讨厌鬼。
+**老绅士**：是的，夫人，那件被您说得轻飘飘的事。您可知道，在那个不朽的时刻，英格兰种族的智识信用破产到何等地步——他们彼此之间的惯常称呼竟是「榆木脑袋」？可如今，英格兰是一座圣林，全世界的政治家都来向英格兰的贤哲问事，那些贤哲以两个半世纪的人生阅历立言。这片曾经出口棉布衬衫和五金器件的土地，如今只出口一样东西：智慧。您眼前这位，夫人，早已腻透了幼发拉底河畔的周末水岸旅馆，腻透了波斯湾沙滩上的游吟歌手和丑角戏子，腻透了兴都库什的雪橇滑道和缆车。您还奇怪么，我为何带着饥渴的心，转向这些萦魂之岛的神秘与美——它们遍布魔法往昔的幢幢魅影，被西方智者的足印祝圣。且看我们脚下这座岛，人类在大西洋此岸最后的立足之地：这爱尔兰，最早的行吟诗人称它为银海之上的一枚祖母绿！我，显赫的不列颠种族的一脉，又怎能忘记：当帝国迁座东方，对那被它压迫过却从未征服过的、桀骜不驯的爱尔兰种族说「我们终于把你们丢给你们自己了；但愿你们好自为之」时，爱尔兰人万众一声，喊出了那句历史性的宣言——「不：要丢下我们，先问我们答不答应」——随即举族移民，迁往世上尚存民族问题的地方：印度、波斯、朝鲜，摩洛哥、突尼斯、的黎波里。在这些国家，他们永远冲在民族独立斗争的最前头；他们的苦难与冤屈，声震寰宇，无日无之。而结局到来时，又有什么诗篇能写尽其万一？前后不到两百年，民族主义的诉求便被普遍承认，普天之下再没有一个怀有民族冤情或民族运动的国家。想想爱尔兰人的处境吧——他们一切政治才能都因荒废而枯萎，独独民族主义的鼓动一枝独存；他们之稳坐世上最有趣种族的宝座，全凭他们的苦难！他们帮着解放了的那些国家，反倒联手抵制他们，当他们是忍无可忍的讨厌鬼。
 
 ===Original===
 
@@ -8343,7 +8167,7 @@ The communities which had once idolized them as the incarnation of all that is a
 
 ===Chinese===
 
-曾经把他们奉若神明、当作热心肠同机智脑的化身来崇拜的社群，如今像躲避瘟疫一样躲开他们。为挽回失去的威望，爱尔兰人宣称对耶路撒冷城拥有主权，理由是他们乃以色列失落的支派；可他们才一逼近，犹太人便弃城而去，重新散布到欧洲各地。就在那时，这些赤诚的爱尔兰人——其中没有一个见过爱尔兰——经一位英格兰大主教劝告，回到了自己的国家；这位大主教，便是神谕师之父。回自己的国家——这个念头他们从未有过，因为没有什么拦得住他们，也没有谁禁得了他们。他们一听此议，欣然从命。他们在此登岸：就在这儿，戈尔韦湾，就在这片土地上。抵达海岸时，年长的男女扑倒在地，热切地亲吻爱尔兰的泥土，呼唤年轻人来拥抱这生育了他们祖先的大地。可年轻人阴沉地望着，说：“这哪有土，只有石头。”环顾四周，您便明白他们为何这样说：这里的田是石头田：山头封着花岗岩。次日他们便全体去了英格兰；从此再没有一个爱尔兰人承认自己是爱尔兰人，哪怕对自己的儿女；于是那一代人谢世之后，爱尔兰种族便从人类的认知里消失了。四散的犹太人也照此办理，唯恐被遣回巴勒斯坦。打那以后，失去犹太人和爱尔兰人的世界，成了一座温吞乏味的所在。这故事里就没有一点动人心处么？如今您可明白了，我为何要来凭吊这场悲剧的现场——一个英雄与诗人的种族，就此从世上抹去？
+曾经把他们奉若神明、当作热心肠同机智脑的化身来崇拜的社群，如今像躲避瘟疫一样躲开他们。为挽回失去的威望，爱尔兰人宣称对耶路撒冷城拥有主权，理由是他们乃以色列失落的支派；可他们才一逼近，犹太人便弃城而去，重新散布到欧洲各地。就在那时，这些赤诚的爱尔兰人——其中没有一个见过爱尔兰——经一位英格兰大主教劝告，回到了自己的国家；这位大主教，便是神谕师之父。回自己的国家——这个念头他们从未有过，因为没有什么拦得住他们，也没有谁禁得了他们。他们一听此议，欣然从命。他们在此登岸：就在这儿，戈尔韦湾，就在这片土地上。抵达海岸时，年长的男女扑倒在地，热切地亲吻爱尔兰的泥土，呼唤年轻人来拥抱这生育了他们祖先的大地。可年轻人阴沉地望着，说：「这哪有土，只有石头。」环顾四周，您便明白他们为何这样说：这里的田是石头田：山头封着花岗岩。次日他们便全体去了英格兰；从此再没有一个爱尔兰人承认自己是爱尔兰人，哪怕对自己的儿女；于是那一代人谢世之后，爱尔兰种族便从人类的认知里消失了。四散的犹太人也照此办理，唯恐被遣回巴勒斯坦。打那以后，失去犹太人和爱尔兰人的世界，成了一座温吞乏味的所在。这故事里就没有一点动人心处么？如今您可明白了，我为何要来凭吊这场悲剧的现场——一个英雄与诗人的种族，就此从世上抹去？
 
 ===Original===
 
@@ -8355,11 +8179,11 @@ The communities which had once idolized them as the incarnation of all that is a
 
 ===Chinese===
 
-**祖**：这样的故事，我们如今还讲给小娃娃听，帮他们开窍。可这种事实际上不会发生。爱尔兰人在此登岸亲吻土地的那一幕，落在一百个人头上或许可能。落到十万人头上就绝无可能：这您同我一样清楚。还有，因为人住在爱尔兰就叫他们爱尔兰人，多么可笑！那不如因为人住在空气里就叫他们“空气兰人”。他们必定同旁人一模一样。你们这些短寿鬼为何执意编造关于世界的蠢故事，还硬要装出信以为真的样子？同真实接触，刺痛你们、吓坏你们：你们便逃进一个想象出来的真空，在里面纵情发泄欲望、希冀、爱憎，不受人生铁的事实的半点阻挠。你们最爱往自己眼睛里扬沙子。
+**祖**：这样的故事，我们如今还讲给小娃娃听，帮他们开窍。可这种事实际上不会发生。爱尔兰人在此登岸亲吻土地的那一幕，落在一百个人头上或许可能。落到十万人头上就绝无可能：这您同我一样清楚。还有，因为人住在爱尔兰就叫他们爱尔兰人，多么可笑！那不如因为人住在空气里就叫他们「空气兰人」。他们必定同旁人一模一样。你们这些短寿鬼为何执意编造关于世界的蠢故事，还硬要装出信以为真的样子？同真实接触，刺痛你们、吓坏你们：你们便逃进一个想象出来的真空，在里面纵情发泄欲望、希冀、爱憎，不受人生铁的事实的半点阻挠。你们最爱往自己眼睛里扬沙子。
 
 **老绅士**：这回轮到我了，夫人，您说的话我一个字也不懂。我原以为，用真空吸尘是文明的标志，而非野蛮的标志。
 
-**祖**：*（认定他无可救药。）*哦，爹爹，爹爹：你蠢成这样，我简直不信你是人。古时候对你们这族人说得真好：“你本是尘土，仍要归于尘土。”
+**祖**：*（认定他无可救药。）*哦，爹爹，爹爹：你蠢成这样，我简直不信你是人。古时候对你们这族人说得真好：「你本是尘土，仍要归于尘土。」
 
 ===Original===
 
@@ -8523,7 +8347,7 @@ Thus our discoveries instead of increasing our wisdom, only destroyed the little
 
 ===Chinese===
 
-**老绅士**：年轻的女人：您错了。我们虽短寿——我是说，我们中间最优秀的那些——却把文明与学问、艺术与科学，看作一支永燃的火炬，从一代人的手传到下一代人的手，每一代都把它燃得更亮、更骄傲。就这样，每一条生命，无论多短，都为一座日益宏大的厦添一块砖，为一册圣卷添一页，为一部圣经添一章，为一族文学添一部圣经。我们或许是虫豸；可我们像珊瑚虫一样筑起岛屿，岛屿长成大陆：像蜜蜂一样为后来的群落储粮。个体寂灭；种族不朽。今日的橡子是下一个千年的橡树。我把石块抛上石冢，死去；后来者再添一块、又一块；看哪！一座山。我——
+**老绅士**：年轻的女人：您错了。我们虽短寿——我是说，我们中间最优秀的那些——却把文明与学问、艺术与科学，看作一支永燃的火炬，从一代人的手传到下一代人的手，每一代都把它燃得更亮、更骄傲。就这样，每一条生命，无论多短，都为一座日益宏大的大厦添一块砖，为一册圣卷添一页，为一部圣经添一章，为一族文学添一部圣经。我们或许是虫豸；可我们像珊瑚虫一样筑起岛屿，岛屿长成大陆：像蜜蜂一样为后来的群落储粮。个体寂灭；种族不朽。今日的橡子是下一个千年的橡树。我把石块抛上石冢，死去；后来者再添一块、又一块；看哪！一座山。我——
 
 **祖**：*（冲他纵声大笑，打断了他。）*哈哈哈哈！！！
 
@@ -8563,7 +8387,7 @@ Thus our discoveries instead of increasing our wisdom, only destroyed the little
 
 **老绅士**：当然不是。
 
-**祖**：那您就什么意思也没有。听着，你这朝生暮死的小东西。你那火炬代代相传是什么意思，我一清二楚。可那火炬每传一次，就熜缩成最微小的一点火星；接火炬的人，只能靠自己的光把它重新点亮。你不比比尔奇或蓝胡子高，也不比他们聪明。他们的智慧——姑且算有的话——随他们一同死绝了：他们的力气也一样——如果那力气当真存在过、而不只在你想象里的话。我不知道你多大年纪：你看着有五百岁上下——
+**祖**：那您就什么意思也没有。听着，你这朝生暮死的小东西。你那火炬代代相传是什么意思，我一清二楚。可那火炬每传一次，就萎缩成最微小的一点火星；接火炬的人，只能靠自己的光把它重新点亮。你不比比尔奇或蓝胡子高，也不比他们聪明。他们的智慧——姑且算有的话——随他们一同死绝了：他们的力气也一样——如果那力气当真存在过、而不只在你想象里的话。我不知道你多大年纪：你看着有五百岁上下——
 
 **老绅士**：五百岁！当真，夫人——
 
@@ -8609,7 +8433,7 @@ Thus our discoveries instead of increasing our wisdom, only destroyed the little
 
 **祖**：那么您放弃进步的观念了？火炬、砖头、橡子，还有那一整套，您都不要了？
 
-**老绅士**：决无此事。我捍卫进步，捍卫“自由循先例步步拓宽”。
+**老绅士**：决无此事。我捍卫进步，捍卫「自由循先例步步拓宽」。
 
 **祖**：您确确实实是个真不列颠人。
 
@@ -8911,7 +8735,7 @@ Thus our discoveries instead of increasing our wisdom, only destroyed the little
 
 **祖**：你是说反常。你要的办不到：我们把那种人全锄掉了。
 
-**老绅士**：您说“锄掉”，我脊梁骨直冒凉气。但愿您不是说，你们——你们——你们以某种方式助自然一臂之力？
+**老绅士**：您说「锄掉」，我脊梁骨直冒凉气。但愿您不是说，你们——你们——你们以某种方式助自然一臂之力？
 
 ===Original===
 
@@ -8995,7 +8819,7 @@ Thus our discoveries instead of increasing our wisdom, only destroyed the little
 
 ===Chinese===
 
-**老绅士**：唉！我来这里，原是为圆两个多年的梦。一个是看戈尔韦。俗话说，“见了戈尔韦，死也甘心。”另一个是凭吊伦敦的废墟。
+**老绅士**：唉！我来这里，原是为圆两个多年的梦。一个是看戈尔韦。俗话说，「见了戈尔韦，死也甘心。」另一个是凭吊伦敦的废墟。
 
 **祖**：废墟！我们不容废墟。伦敦是个重要的地方么？
 
@@ -9010,8 +8834,6 @@ Thus our discoveries instead of increasing our wisdom, only destroyed the little
 **老绅士**：*（绝望地。）*没什么。你听不懂的。*（他走下台阶。）*
 
 ### Act II / 第二幕
-
-### Act II / 
 ===Original===
 
 A courtyard before the columned portico of a temple. The temple door is in the middle of the portico. A **veiled and robed woman** of majestic carriage passes along behind the columns towards the entrance. From the opposite direction a man of compact figure, clean-shaven, saturnine, and self-centred: in short, very like Napoleon I, and wearing a military uniform of Napoleonic cut, marches with measured steps; places his hand in his lapel in the traditional manner; and fixes the woman with his eye. She stops, her attitude expressing haughty amazement at his audacity. He is on her right: she on his left.
@@ -9202,7 +9024,7 @@ A courtyard before the columned portico of a temple. The temple door is in the m
 
 ===Chinese===
 
-**拿破仑**：我从不亲手流血。他们自相残杀：死时唇上还喊着胜利。那些临死咒骂的人，骂的也不是我。我的才具，便是组织这场屠杀；把这种他们称作“光荣”的可怖欢乐赐给人类；放出他们体内被和平锁链捆住的魔鬼。
+**拿破仑**：我从不亲手流血。他们自相残杀：死时唇上还喊着胜利。那些临死咒骂的人，骂的也不是我。我的才具，便是组织这场屠杀；把这种他们称作「光荣」的可怖欢乐赐给人类；放出他们体内被和平锁链捆住的魔鬼。
 
 **神谕**：那你呢？你分享他们的欢乐么？
 
@@ -9210,7 +9032,7 @@ A courtyard before the columned portico of a temple. The temple door is in the m
 
 **神谕**：您是说，您没有想象力？
 
-**拿破仑**：*（有力地。）*我是说，我拥有唯一值得拥有的想象力：把事物想象成它们本来的样子，哪怕我看不见它们。你自觉优于我，我知道：不，你确是优于我：我不是出于本能向你屈膝了么？但我仍要请你比一比你我各自的本事。你能不在纸上落一个代数符号，就算出数学家们所谓的矢量么？你能把十万大军投过一条国境、一道山脉，精确到英里地知道七个星期后他们身在何处么？其余的本事不值一提：全是我从军校的书本上学来的。战争这场大博弈，这种拿军团当别人的木球九柱玩的把戏，我必须一直玩下去：一半因为人只能做他能做的，不能做他想做的；一半因为，我一停手，立刻失去权势，在我今日使人们陶醉于光荣的国土上沦为乞丐。
+**拿破仑**：*（有力地。）*我是说，我拥有唯一值得拥有的想象力：把事物想象成它们本来的样子，哪怕我看不见它们。你自觉优于我，我知道：不，你确是优于我：我不是出于本能向你屈膝了么？但我仍要请你比一比你我各自的本事。你能不在纸上落一个代数符号，就算出数学家们所谓的矢量么？你能把一万大军投过一条国境、一道山脉，精确到英里地知道七个星期后他们身在何处么？其余的本事不值一提：全是我从军校的书本上学来的。战争这场大博弈，这种拿军团当别人的木球九柱玩的把戏，我必须一直玩下去：一半因为人只能做他能做的，不能做他想做的；一半因为，我一停手，立刻失去权势，在我今日使人们陶醉于光荣的国土上沦为乞丐。
 
 ===Original===
 
@@ -9278,7 +9100,7 @@ A courtyard before the columned portico of a temple. The temple door is in the m
 
 **神谕**：哼！依我看，他们干脆先毙了你，同最后毙你一样。他们为何不先动手？
 
-**拿破仑**：因为他们对战斗的热爱、对光荣的渴求、对被钉上懦夫耻辱柱的羞惧、在可怖考验中验证自己的本能、对被敌人屠杀或奴役的恐惧、对保卫自家炉灶家园的信念，压倒了天生的怯懦，使他们不但甘愿冒自己的生命之险，还甘愿杀掉一切拒绝冒险的人。可仗若打得太久，总有一个时刻，士兵们、连同供养供给他们的纳税人，会进入一种他们称为“受够了”的状态。部队证明了他们的勇气，想回家安享勇气挣来的光荣。再说，仗若永远打下去，每个士兵的死险就成了定数：他指望熬过六个月，却知道熬不过六年。公民的破产风险，也同样变成定数。这对我说来意味着什么？
+**拿破仑**：因为他们对战斗的热爱、对光荣的渴求、对被钉上懦夫耻辱柱的羞惧、在可怖考验中验证自己的本能、对被敌人屠杀或奴役的恐惧、对保卫自家炉灶家园的信念，压倒了天生的怯懦，使他们不但甘愿冒自己的生命之险，还甘愿杀掉一切拒绝冒险的人。可仗若打得太久，总有一个时刻，士兵们、连同供养供给他们的纳税人，会进入一种他们称为「受够了」的状态。部队证明了他们的勇气，想回家安享勇气挣来的光荣。再说，仗若永远打下去，每个士兵的死险就成了定数：他指望熬过六个月，却知道熬不过六年。公民的破产风险，也同样变成定数。这对我说来意味着什么？
 
 ===Original===
 
@@ -9426,7 +9248,7 @@ A courtyard before the columned portico of a temple. The temple door is in the m
 
 **女儿**：*（学母亲的样。）*我们会非常感兴趣的。
 
-**祖**：胡说！我能告诉你们的只有这么点：一千年前，全世界还尽是你们短寿人当道的时候，打过一场仗，叫“终止一切战争的战争”。大约十年后接着打的那场仗里，士兵几乎没死几个；可欧洲七座都城被从地上抹掉了。这似乎是天大的笑话：那些自以为把一千万平民送去送命的政客，自己连同宅邸家眷被炸成了碎片；而那一千万人却安然躺卧在自己挖的洞穴里。再后来连房子也幸免了；可屋里的人被毒气杀尽，生灵无一幸免。士兵们自然饿疯了、乱了套；伪基督教文明就此告终。最后一件称得上文明的事，是政客们发现怯懦也是了不起的爱国美德；并为它的第一位鼓吹者立了公共纪念碑——一位上了年纪、胖得可观的前贤，人称约翰·福斯塔夫爵士。喏，*（一指）*那就是福斯塔夫。
+**祖**：胡说！我能告诉你们的只有这么点：一千年前，全世界还尽是你们短寿人当道的时候，打过一场仗，叫「终止一切战争的战争」。大约十年后接着打的那场仗里，士兵几乎没死几个；可欧洲七座都城被从地上抹掉了。这似乎是天大的笑话：那些自以为把一千万平民送去送命的政客，自己连同宅邸家眷被炸成了碎片；而那一千万人却安然躺卧在自己挖的洞穴里。再后来连房子也幸免了；可屋里的人被毒气杀尽，生灵无一幸免。士兵们自然饿疯了、乱了套；伪基督教文明就此告终。最后一件称得上文明的事，是政客们发现怯懦也是了不起的爱国美德；并为它的第一位鼓吹者立了公共纪念碑——一位上了年纪、胖得可观的前贤，人称约翰·福斯塔夫爵士。喏，*（一指）*那就是福斯塔夫。
 
 **老绅士**：*（从门廊走到外孙女右侧。）*老天爷！图拉尼亚的战神，此刻正在这个无耻懦夫的雕像座下徒劳地呻吟。
 
@@ -9524,7 +9346,7 @@ A courtyard before the columned portico of a temple. The temple door is in the m
 
 **女儿**：是，妈妈。不过说不定人家还巴不得呢。
 
-**使节**：别说气话了，莫莉（Molly）。我非见到神谕不可。国内的人不会知道咱们在这儿受了什么待遇：他们只知道我同神谕面对面站过，从她嘴里得了真传。但愿这位佐齐姆老兄别叫我们久等；眼看就要问事了，我心里七上八下；这是老实话。
+**使节**：别说气话了，莫莉。我非见到神谕不可。国内的人不会知道咱们在这儿受了什么待遇：他们只知道我同神谕面对面站过，从她嘴里得了真传。但愿这位佐齐姆老兄别叫我们久等；眼看就要问事了，我心里七上八下；这是老实话。
 
 **老绅士**：我从没想过自己会盼着再见到那个人；可现在，我宁愿他来照管我们，也不要祖。起初她可爱极了：实在可爱；可我同她拌了几句嘴，她就成了恶魔。你不会相信：她差点杀了我。你方才听见她的话了。此地有个党，主张把我们统统杀掉。
 
@@ -9680,7 +9502,7 @@ A courtyard before the columned portico of a temple. The temple door is in the m
 
 **佐齐姆**：三百年算什么？要我说，短得很。想当年，你们那些人过日子，抱着一种想法，以为自己要永永远远活下去。你们自命不死。那时候你们更快乐么？
 
-**老绅士**：作为巴格达历史学会会长，我有资格奉告：把这一狂妄主张当了真的那些群体，是有史可稽的群体里最悲惨的。本学会刊行了历史学之父修昔德罗多图斯·麦科利-巴克尔著作的初印本。你读过他关于那座被亵渎地称为“上帝完美之城”的记载么？读过约翰·霍布斯诺克修斯——人称“利维坦”——企图在这些岛屿北部复现那座城的经过么？那些执迷的人，把分到手的生命碎片，献祭给了一个想象的不朽。他们把劝他们“莫为明日忧虑”、说“此身此世即是澳洲”的先知钉上十字架——澳洲者，乐园之谓也，极乐永生之谓也。他们极力造出一种虽生犹死的状态：照他们的说法，折磨肉体。
+**老绅士**：作为巴格达历史学会会长，我有资格奉告：把这一狂妄主张当了真的那些群体，是有史可稽的群体里最悲惨的。本学会刊行了历史学之父修昔德罗多图斯·麦科利-巴克尔著作的初印本。你读过他关于那座被亵渎地称为「上帝完美之城」的记载么？读过约翰·霍布斯诺克修斯——人称「利维坦」——企图在这些岛屿北部复现那座城的经过么？那些执迷的人，把分到手的生命碎片，献祭给了一个想象的不朽。他们把劝他们「莫为明日忧虑」、说「此身此世即是澳洲」的先知钉上十字架——澳洲者，乐园之谓也，极乐永生之谓也。他们极力造出一种虽生犹死的状态：照他们的说法，折磨肉体。
 
 **佐齐姆**：嗯，你们可没受那个罪，对吧？你不像受着折磨的样子。
 
@@ -9708,11 +9530,11 @@ A courtyard before the columned portico of a temple. The temple door is in the m
 
 **佐齐姆**：呸！你们想活三个世纪，活就是了。
 
-**老绅士**：走运的人对倒霉的人，从来只有这句话。好，我不想。我的七十年，我认了。倘若它们盛满功用、公义、仁慈、善意：倘若它们是一颗永不失其荣誉的心、一副永不失其热望的头脑的一生，它们于我便足够了——因为这些事物无穷无尽，能把我的十年撑得同你的三十年一样长。我不会以“爱活多久活多久，见你们的鬼去吧”作结，因为此刻我已远远升到对你、对任何同类的怨意之上；可在那永恒面前，我是你的平等者——你我的寿数之差，在孕育你我二人的全能之力眼中，不过一滴水同三滴水之差。
+**老绅士**：走运的人对倒霉的人，从来只有这句话。好，我不想。我的七十年，我认了。倘若它们盛满功用、公义、仁慈、善意：倘若它们是一颗永不失其荣誉的心、一副永不失其热望的头脑的一生，它们于我便足够了——因为这些事物无穷无尽，能把我的十年撑得同你的三十年一样长。我不会以「爱活多久活多久，见你们的鬼去吧」作结，因为此刻我已远远升到对你、对任何同类的怨意之上；可在那永恒面前，我是你的平等者——你我的寿数之差，在孕育你我二人的全能之力眼中，不过一滴水同三滴水之差。
 
 **佐齐姆**：*（受触动。）*这一段你念得真好，爹爹。我练也练不出你这样的口才。听着真带劲。啊！女士们来了。
 
-**老绅士**：*（由昂奋跌入悲苦。）*这于他毫无意义：在这片沮丧之乡，崇高已沦为可笑。*（转身对着彻底困惑的佐齐姆。）*“看哪，你使我的年日窄如手掌；我在你面前，如同无有。”
+**老绅士**：*（由昂奋跌入悲苦。）*这于他毫无意义：在这片沮丧之乡，崇高已沦为可笑。*（转身对着彻底困惑的佐齐姆。）*「看哪，你使我的年日窄如手掌；我在你面前，如同无有。」
 
 **妻子**：爸，爸：别这样。
 
@@ -9779,7 +9601,7 @@ Inside the temple. A gallery overhanging an abyss. Dead silence. The gallery is 
 
 神庙内。一道悬于深渊之上的廊台。死寂。廊台灯火通明；再往外便是一片巨大的幽暗，明暗不断变幻。一道紫光直射而上；一串和谐清越的钟乐鸣响。钟乐止，紫光隐去。
 
-**祖**沿廊台走来，身后跟着**使节的女儿**、**他的妻子**、**使节**本人，以及**老绅士**。两个月人都举着帽子，帽檐几乎贴到鼻尖，仿佛随时预备对着帽子祷告。**祖**停下：众人跟着停。他们敬畏地凝望虚空。十九世纪称为圣乐的管风琴乐声响起。他们的敬畏加深了。紫光化作一片弥漫的雾，又从深渊升起。
+**祖**沿廊台走来，身后跟着**使节的女儿**、**他的妻子**、**使节**本人，以及**老绅士**。两个男人都举着帽子，帽檐几乎贴到鼻尖，仿佛随时预备对着帽子祷告。**祖**停下：众人跟着停。他们敬畏地凝望虚空。十九世纪称为圣乐的管风琴乐声响起。他们的敬畏加深了。紫光化作一片弥漫的雾，又从深渊升起。
 
 **妻子**：*（对祖，敬畏地耳语。）*我们要跪下么？
 
@@ -9929,7 +9751,7 @@ Inside the temple. A gallery overhanging an abyss. Dead silence. The gallery is 
 
 **老绅士**：*（热烈地。）*遵守秩序！遵守秩序！
 
-**祖**：“遵守秩序”是什么意思？
+**祖**：「遵守秩序」是什么意思？
 
 **使节**：我请尊贵的神谕垂听敝人的声音——
 
@@ -9989,7 +9811,7 @@ Inside the temple. A gallery overhanging an abyss. Dead silence. The gallery is 
 
 **使节**：*（一只手从帽子上腾出来，作一个平息风浪的手势。）*够了。我们懂得起暗示。我用三个词把案情摆清。我是陶罐党党魁。我党执政。我是首相。反对党——瘪三党——过去六个月逢补选必赢。他们——
 
-**老绅士**：*（热血上头，腾地站起。）*不是凭正当手段！凭行贿，凭造谣，凭迎合最早劣的偏见——*（雷声隐隐。）*请原谅。*（他噤声。）*
+**老绅士**：*（热血上头，腾地站起。）*不是凭正当手段！凭行贿，凭造谣，凭迎合最卑劣的偏见——*（雷声隐隐。）*请原谅。*（他噤声。）*
 
 **使节**：行贿造谣不必提了。神谕全都清楚。要害在于：我们五年任期后年才满，可多数席位到复活节前后就要被补选蚕食殆尽。等不得：我们必须抛出一个能煽动公众的问题，借它解散重选。可我们中有人说现在就抛。有人说等到开春。我们定不下来。您有何见教？
 
@@ -10043,13 +9865,13 @@ Inside the temple. A gallery overhanging an abyss. Dead silence. The gallery is 
 
 **祖**：同你那位杰出的前任——随你怎么称呼他——十五年前得到的答复，一字不差。你求的；你得了。再想想你本可以问的多少要紧问题吧。她本会一一作答的，知道么。向来如此。我去安排送你们回家：你们可以在前厅等我。*（她出去。）*
 
-**使节**：我着了什么魔，偏要讨老伊斯特温得过的那句答复？
+**使节**：我着了什么魔，偏要讨老伊斯特温德得过的那句答复？
 
-**老绅士**：可那不是同一句答复。给伊斯特温的答复，多年间是我们党的灵感。它为我们赢了那次大选。
+**老绅士**：可那不是同一句答复。给伊斯特温德的答复，多年间是我们党的灵感。它为我们赢了那次大选。
 
-**使节之女**：我在学校背过，外公。根本不一样。我能背出来。*（她背诵。）*“当不列颠在西方摇篮中，东风将她吹硬，使她伟大。东风盛行之日，不列颠昌盛。争战之时，东风将凋瘁不列颠之敌。教瘪三党好自为之。”
+**使节之女**：我在学校背过，外公。根本不一样。我能背出来。*（她背诵。）*「当不列颠在西方摇篮中，东风将她吹硬，使她伟大。东风盛行之日，不列颠昌盛。争战之时，东风将凋瘁不列颠之敌。教瘪三党好自为之。」
 
-**使节**：是那老头子编的。我全明白了。他来问神谕的时候，已经是个老糊涂了。神谕自然说：“回家去吧，可怜的傻瓜。”这话对我说不通；可正像那姑娘说的，是我自讨的。那可怜的老家伙还能怎么办？只能捏造一份拿得出手的答复。当年就有过风言风语；只是没人信。如今我信了。
+**使节**：是那老头子编的。我全明白了。他来问神谕的时候，已经是个老糊涂了。神谕自然说：「回家去吧，可怜的傻瓜。」这话对我说不通；可正像那姑娘说的，是我自讨的。那可怜的老家伙还能怎么办？只能捏造一份拿得出手的答复。当年就有过风言风语；只是没人信。如今我信了。
 
 **老绅士**：哦，我不能承认富勒·伊斯特温德爵士干得出这等欺诈。
 
@@ -10103,7 +9925,7 @@ Inside the temple. A gallery overhanging an abyss. Dead silence. The gallery is 
 
 **老绅士**：*（困惑。）*哦。恕我失敬。我方才听你说——
 
-**使节**：*（打断他。）*你听我说的是：我要回巴格达去，告诉不列颠选民——神谕对我重复了十五年前对富勒·伊斯特温德爵士说的话，一字不差。莫莉和埃塞尔（Ethel）可以作证。你也得作证，假如你是个诚实的人。走吧。
+**使节**：*（打断他。）*你听我说的是：我要回巴格达去，告诉不列颠选民——神谕对我重复了十五年前对富勒·伊斯特温德爵士说的话，一字不差。莫莉和埃塞尔可以作证。你也得作证，假如你是个诚实的人。走吧。
 
 **老绅士**：*（被撇下，缩成一个孤苦的老人。）*我怎么办？我是个进退维谷、悲苦万状的人。*（他跪倒在地，向着深渊伸出双手哀求。）*我吁请神谕。我不能回去，同一个渎神的谎言同谋。我恳求指引。
 
@@ -10145,8 +9967,8 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 ===Chinese===
 
 公元三一九二〇年，夏日午后。一座林木茂密的山丘南麓，一方阳光照耀的林间空地。空地西侧，是一座雅致的古典小神庙的台阶与列柱门廊。神庙与山丘之间，一条上山的幽径以苔藓中粗糙的石阶起始。空地另一侧是一片树丛。空地中央有一座祭坛，形如一张与人等长的低矮大理石桌，与神庙台阶平行，指向山丘。弧形大理石长凳自祭坛向台前辐射开去；但长凳并不与祭坛相连：祭坛与长凳之间留有充裕的通道。
-一场青年男女的舞蹈正进行到酣处。几名笛手懒散地坐在神庙台阶上奏乐。场中没有孩童；舞者看上去无一小于十八岁。有些青年已生须髯。他们的衣着，一如这座剧场式的建筑与祭坛、弧形座席的设计，近似公元前四世纪的希腊风格，只是随意挥洒。他们举止均衡完美，姿态格外优雅，竞逐穿过一个类如法朗多拉的舞阵。他们不似我们这般嬉闹搝抱。
-第一个完整的终止和弦上，他们击掌叫停乐师们；乐师们改奏一支萨拉班德。曲中，一个古怪的身影出现在神庙那头的山径上。他沉浸于深思，双目紧闭，双脚机械地摸索着高低不平的粗糙石阶，缓缓下行。除了一条亚麻短裙——主要是一条腰带，挂着毛皮袋和几个小袋——他一丝不挂。论体魄之健硕与身姿之挺拔，他正当盛年；眼睛与嘴角不见老态；可那张脸虽丰润坚实，却布满一张细纹之网，深者成沟，浅者细若毫发，仿佛时间以整整个地质纪元把每一寸都採了个遍。他的头颅圆隆而精雅，寸发无存。除了睫毛，他通体无毛。他对周遭浑然不觉，一头撞进一对舞侣中间，把两人分开。他惊醒过来，环顾四周。那对舞侣愤然停步。众人停步。乐声停了。被撞的青年上前搭话，不带恶意，却也没有我们所谓的礼貌。
+一场青年男女的舞蹈正进行到酣处。几名笛手懒散地坐在神庙台阶上奏乐。场中没有孩童；舞者看上去无一小于十八岁。有些青年已生须髯。他们的衣着，一如这座剧场式的建筑与祭坛、弧形座席的设计，近似公元前四世纪的希腊风格，只是随意挥洒。他们举止均衡完美，姿态格外优雅，竞逐穿过一个类如法朗多拉的舞阵。他们不似我们这般嬉闹搂抱。
+第一个完整的终止和弦上，他们击掌叫停乐师们；乐师们改奏一支萨拉班德。曲中，一个古怪的身影出现在神庙那头的山径上。他沉浸于深思，双目紧闭，双脚机械地摸索着高低不平的粗糙石阶，缓缓下行。除了一条亚麻短裙——主要是一条腰带，挂着毛皮袋和几个小袋——他一丝不挂。论体魄之健硕与身姿之挺拔，他正当盛年；眼睛与嘴角不见老态；可那张脸虽丰润坚实，却布满一张细纹之网，深者成沟，浅者细若毫发，仿佛时间以整个地质纪元把每一寸都刻了个遍。他的头颅圆隆而精雅，寸发无存。除了睫毛，他通体无毛。他对周遭浑然不觉，一头撞进一对舞侣中间，把两人分开。他惊醒过来，环顾四周。那对舞侣愤然停步。众人停步。乐声停了。被撞的青年上前搭话，不带恶意，却也没有我们所谓的礼貌。
 
 ===Original===
 
@@ -10184,21 +10006,21 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**青年**：喂，梦游的老古董，怎么不睜眼看着道儿走？
-**老古人**：*（温和、和蒭、优容。）*我不知道这儿有幼儿园，不然就不朝这边来了。这种意外难免。接着玩你们的吧：我折回去就是。
+**青年**：喂，梦游的老古董，怎么不睁眼看着道儿走？
+**男长者**：*（温和、和蔼、宽容。）*我不知道这儿有幼儿园，不然就不朝这边来了。这种意外难免。接着玩你们的吧：我折回去就是。
 **青年**：何不留下来，跟我们乐一乐，难得一回？我们教你跳舞。
-**老古人**：不啦，谢谢。我像你这么大的时候跳过。跳舞是进入生命节律的一次非常粗糙的尝试。要从那节律退回你们婴儿式的蹦跶，我会痛苦：其实想退也退不回去。不过在你们这个年纪它是愉快的：搝了你们，抱歉。
+**男长者**：不啦，谢谢。我像你这么大的时候跳过。跳舞是进入生命节律的一次非常粗糙的尝试。要从那节律退回你们婴儿式的蹦跶，我会痛苦：其实想退也退不回去。不过在你们这个年纪它是愉快的：搅了你们，抱歉。
 **青年**：得了，招了吧：你不是很不快活吗？眼看着你们这些老古董独来独往，什么都不留意，不跳舞，不笑，不唱歌，从生活里什么都得不到，真是可怕。我们长大了谁也不打算那副样子。那是狗过的日子。
-**老古人**：全然不是。你重复这句老话，却不知道地球上曾有一种造物叫狗。对灭绝生命形态有兴趣的人会告诉你：它爱听自己的嗓音，高兴起来便又蹦又跳，正像你们在这里这样。过狗的日子的，恰恰是你们，孩子们。
+**男长者**：全然不是。你重复这句老话，却不知道地球上曾有一种造物叫狗。对灭绝生命形态有兴趣的人会告诉你：它爱听自己的嗓音，高兴起来便又蹦又跳，正像你们在这里这样。过狗的日子的，恰恰是你们，孩子们。
 **青年**：那狗想必是种明白事理的好造物：给你们立了个很聪明的榜样。你们偶尔也该放纵放纵，痛快痛快。
-**老古人**：孩子们：请安心让老古董们走自己的路，用自己的法子取乐。
-**少女**：慢着。你们为何不肯告诉我们，你们是怎么取乐的？你们必有瞞着我们的秘密乐子，而且百玩不厌。我是玩厌了我们所有的舞、所有的曲子。玩厌了我所有的舞伴。
+**男长者**：孩子们：请安心让老古董们走自己的路，用自己的法子取乐。
+**少女**：慢着。你们为何不肯告诉我们，你们是怎么取乐的？你们必有瞒着我们的秘密乐子，而且百玩不厌。我是玩厌了我们所有的舞、所有的曲子。玩厌了我所有的舞伴。
 **青年**：*（起疑。）*是吗？这话我可记下了。
 **少女**：我们都厌。装什么不厌？天性如此。
 **众青年**：不，不。我们不厌。那不是天性。
-**老古人**：你比他年长，我看得出来。你正在长大。
+**男长者**：你比他年长，我看得出来。你正在长大。
 **少女**：您怎么看出来的？我看上去没那么老吧？
-**老古人**：哦，我没看你。你的模样引不起我的兴趣。
+**男长者**：哦，我没看你。你的模样引不起我的兴趣。
 **少女**：多谢。
 
 ===Original===
@@ -10242,22 +10064,22 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 ===Chinese===
 
 **青年**：你这老鱼！我看你连男人和女人都分不清。
-**老古人**：这类区别，早就不像你们那样引我兴味了。任何东西一旦不再引我们兴味，我们便不再认识它。
+**男长者**：这类区别，早就不像你们那样引我兴味了。任何东西一旦不再引我们兴味，我们便不再认识它。
 **少女**：您还没告诉我，我的老态露在哪儿。这正是我想知道的。其实我比这男孩大：比他以为的还大。您怎么看出来的？
-**老古人**：容易得很。你不再假装这些孩子气的把戏——这跳舞、唱歌、配对——过一阵子不叫人厌倦、不叫人失落。你也不再热衷于装嫩。这些是青春期的征候。再看，瞧你裹在身上的这些花里胡哨的破布。*（他拈起她一角衣料。）*这里磨得挺厉害了。怎么不换条新的？
+**男长者**：容易得很。你不再假装这些孩子气的把戏——这跳舞、唱歌、配对——过一阵子不叫人厌倦、不叫人失落。你也不再热衷于装嫩。这些是青春期的征候。再看，瞧你裹在身上的这些花里胡哨的破布。*（他拈起她一角衣料。）*这里磨得挺厉害了。怎么不换条新的？
 **少女**：哦，我没留意。再说，太麻烦。衣裳是累赘。我想哪天我会像你们老古董一样，索性不穿了。
-**老古人**：成熟的征候。很快你就要丢开这些玩具、游戏和甜食了。
+**男长者**：成熟的征候。很快你就要丢开这些玩具、游戏和甜食了。
 **青年**：什么！然后变得跟你们一样惨？
-**老古人**：小娃娃：照我们这般活法，生命之狂喜，一瞬就能把你当场击毙。*（他肃然举步，穿过树丛而去。）*
+**男长者**：小娃娃：照我们这般活法，生命之狂喜，一瞬就能把你当场击毙。*（他肃然举步，穿过树丛而去。）*
 **青年**：*（对乐师们。）*再来一支舞。
-**一少女**：*（边走边说。）*瞧！老古董把大家的兴致全搅没了。都怪你，斯特雷丰（Strephon），谁叫你去拺他。*（她大失所望地下。）*
-**一青年**：何必那样顶撞他？*（他塤嚕着下。）*
+**一少女**：*（边走边说。）*瞧！老古董把大家的兴致全搅没了。都怪你，斯特雷丰，谁叫你去惹他。*（她大失所望地下。）*
+**一青年**：何必那样顶撞他？*（他嘟囔着下。）*
 **斯特雷丰**：*（朝他背影喊。）*咱们不是有言在先，见了老古董照例都要顶一顶吗？
 **另一青年**：顶得对！不压着点，还不得由着他们爬到头上。*（他下。）*
 **少女**：你们怎么不真跟他们顶一顶？*我*可顶了。
 **另一青年**：彻头彻尾、卑贱、怯懦、卑鄙的胆小病。就为这个。直面这肮脏的真相吧。*（他下。）*
 **另一青年**：*（出门时在台阶上回身。）*还有，小娃娃，别忘了：照我这样活法的生命之狂喜，一瞬就能把你当场击毙。哈哈！
-**斯特雷丰**：*（此刻除少女外只剩他一人。）*你不来吗，克洛厄（Chloe）？
+**斯特雷丰**：*（此刻除少女外只剩他一人。）*你不来吗，克洛厄？
 **少女**：*（摇头。）*！
 
 ===Original===
@@ -10336,7 +10158,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 **少女**：我可怜的斯特雷丰：为了你，我才假装只有两岁。你出生时我两岁。我看着你破壳而出；你那孩子多讨人喜欢！你满地跑，跟我们有说有笑，那么俊俏那么壮实，我一下子就把心丢了。可如今我像把心整个丢了：更大的东西正把我占满。不过头一年里，咱们按咱们孩子气的方式过得很快活，不是吗？
 **斯特雷丰**：到你开始对我冷淡之前，我一直很快活。
-**少女**：不是对你冷淡，是对咱们这里生活的种种琐屑冷淡。你想想。我还有几百年可活：也许几千年。你以为我能花几个世纪跳舞；听笛子把几支曲子几个音翻来覆去地吹；对着几根柱子几道拱门的“美”赞叹不已；拿文字拼凑顺口的玩意儿；躺在你怀抱里——其实既不舒远也不方便；没完没了地为裙子挑颜色，穿了又洗，洗了又穿；把按点围坐进餐当成正经大事；还要往吃食里換点小毒药，好叫咱们兴奋到自以为快活；然后再钻进窝棚的吊床上昏睡，把一半的生命断送在不省人事里。睡眠是件可耻的东西：我好几个星期没合过眼了。夜里趁你们全都昏睡——我说，简直恶心——我溜出去，在林子里游荡，想啊，想啊，想啊；攥住这个世界；把它拆开；再搭起来；设计方法；安排检验方法的实验；过得痛快极了。每天早晨，我一次比一次不情愿回到这里；我知道那一天快来了——也许已经来了——我将根本不再回来。
+**少女**：不是对你冷淡，是对咱们这里生活的种种琐屑冷淡。你想想。我还有几百年可活：也许几千年。你以为我能花几个世纪跳舞；听笛子把几支曲子几个音翻来覆去地吹；对着几根柱子几道拱门的「美」赞叹不已；拿文字拼凑顺口的玩意儿；躺在你怀抱里——其实既不舒服也不方便；没完没了地为裙子挑颜色，穿了又洗，洗了又穿；把按点围坐进餐当成正经大事；还要往吃食里掺点小毒药，好叫咱们兴奋到自以为快活；然后再钻进窝棚的吊床上昏睡，把一半的生命断送在不省人事里。睡眠是件可耻的东西：我好几个星期没合过眼了。夜里趁你们全都昏睡——我说，简直恶心——我溜出去，在林子里游荡，想啊，想啊，想啊；攥住这个世界；把它拆开；再搭起来；设计方法；安排检验方法的实验；过得痛快极了。每天早晨，我一次比一次不情愿回到这里；我知道那一天快来了——也许已经来了——我将根本不再回来。
 **斯特雷丰**：多么可怕：又冷又不舒服！
 
 ===Original===
@@ -10413,7 +10235,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **少女**：亲爱的孩子：它自己碎了。变化来了，我孩子气的誓言拦不住。*（她起身。）*我独自去林子里走走，你在意吗？咱们这场闲谈，在我看来是叫人无法忍受的浪费时间。我有那么多要想的。
 **斯特雷丰**：*（又瘫在祭坛上，双手掩眼。）*我心碎了。*（他哭泣。）*
 **少女**：*（一耸肩。）*幸而我顺利度过了童年，没经过这一遭。可见我选个年纪只有我一半的情人，是多么明智。*（她走向树丛，正要隐入林间，另一青年自庙中出来，在门槛上唤她；他比斯特雷丰年长英武，发鬈而臂坚实。）*
-**庙中青年**：喂，克洛厄。老古人有了踪影没有？诞辰的时辰已经过了。胎儿踢得凶极了。她要提前破壳了。
+**庙中青年**：喂，克洛厄。长者有了踪影没有？诞辰的时辰已经过了。胎儿踢得凶极了。她要提前破壳了。
 
 ===Original===
 
@@ -10457,21 +10279,21 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**少女**：*（望向山径；随即朝上一指，说道。）*她来了，阿西斯（Acis）。
+**少女**：*（望向山径；随即朝上一指，说道。）*她来了，阿西斯。
 **阿西斯**：*（走到斯特雷丰跟前。）*怎么了？克洛厄对你不好了？
 **斯特雷丰**：她不顾她的一切许诺，长大了。她在年纪上骗了我们。她四岁了。
-**阿西斯**：四岁！我很遗憾，斯特雷丰。我自己也快三岁了；我懂老年是什么滋味。我不愿说“我早跟你说过”；可她那时候是不是有点定型，胸有点平，头顶有点稀了？
+**阿西斯**：四岁！我很遗憾，斯特雷丰。我自己也快三岁了；我懂老年是什么滋味。我不愿说「我早跟你说过」；可她那时候是不是有点定型，胸有点平，头顶有点稀了？
 **斯特雷丰**：*（崩溃。）*别说了。
 **阿西斯**：你得振作起来。今天是忙日子。先是出生，然后是艺术家们的节庆。
 **斯特雷丰**：*（起身。）*要是短短四年就得衰变成不自然的、无心、无爱、无乐的怪物，出生还有什么用？艺术家们要是不能让美的造物活起来，又有什么用？我大有心思干脆死掉，一了百了。*（他挪到弧形座席离剧场最远的一角，闷闷地把自己摔进座位。）*
-**女古人**：*（对斯特雷丰。）*小娃娃：这一切你才刚开头呢。*（对阿西斯。）*孩子到时候了吗？能出生了吗？
+**女长者**：*（对斯特雷丰。）*小娃娃：这一切你才刚开头呢。*（对阿西斯。）*孩子到时候了吗？能出生了吗？
 **阿西斯**：早就到时候了，老祖宗。又叫又踢又骂。我们喊她安静，等您来；可她自然只懂一半，急得不行。
-**女古人**：很好。把她抱到太阳底下来。
+**女长者**：很好。把她抱到太阳底下来。
 **阿西斯**：*（快步进庙。）*都齐了。来吧。
-**女古人**：*（走近斯特雷丰。）*看着我。
+**女长者**：*（走近斯特雷丰。）*看着我。
 **斯特雷丰**：*（赌气地把脸别开。）*谢谢；我不想被治好。我宁可照我自己的法子痛苦，也不照你们的法子麻木。
-**女古人**：你喜欢痛苦？这你很快也会长过去。*（她回到祭坛边。）*
-**女古人**：*（把双臂从袍子里解放出来，公事公办似的把她的锯子摆上祭坛，放在手边。）*你说，是个姑娘？
+**女长者**：你喜欢痛苦？这你很快也会长过去。*（她回到祭坛边。）*
+**女长者**：*（把双臂从袍子里解放出来，公事公办似的把她的锯子摆上祭坛，放在手边。）*你说，是个姑娘？
 **阿西斯**：是。
 **捧衣人**：真不像话。怎么不多生几个男孩？
 **众青年**：*（抗议。）*才不。多生姑娘。我们要新姑娘。
@@ -10541,7 +10363,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 **阿西斯**：*（从旁人手里夺过一根棍杖，照着卵就打。）*安静，我说。等着。马上就让你出生。
 **卵**：不，不：马上，马上。我要出生：我要出生。*（卵内猛烈踢打，卵摇得厉害，捧卵人们不得不在祭坛上按住它。）*
-**女古人**：肃静。*（乐止；卵也安分了。）*
+**女长者**：肃静。*（乐止；卵也安分了。）*
 **新生儿**：*（世界闯进她眼帘的那一刻。）*哦！哦！！哦！！！哦！！！！*（其后众人劝阻期间，她把这叫声一直延续下去，随意发挥。）*
 **阿西斯**：住嘴，行不行？
 **一青年**：躺好，你黏糊糊的小魔鬼。
@@ -10556,9 +10378,9 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **新生儿**：*（狂喜。）*哦！哦！！哦！！！哦！！！！
 **另一青年**：不对：那条胳膊：你穿反了。你真是只小蠢兽。
 **阿西斯**：来！这就对了。现在你又干净又体面了。起来！起！*（他把她拽起来。她起初不会走，几步之后便掌握了。）*这就对了：走。老祖宗，她来了：给她行问答礼吧。
-**女古人**：你们给她取了什么名字？
-**阿西斯**：阿玛丽莉斯（Amaryllis）。
-**女古人**：*（对新生儿。）*你的名字是阿玛丽莉斯。
+**女长者**：你们给她取了什么名字？
+**阿西斯**：阿玛丽莉斯。
+**女长者**：*（对新生儿。）*你的名字是阿玛丽莉斯。
 **新生儿**：什么意思？
 **一青年**：爱。
 **一少女**：母亲。
@@ -10607,16 +10429,16 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **新生儿**：他怎么了？
 **阿西斯**：他出生的时候，挑了个两岁的姑娘做心上人。他如今自己两岁了；心已经碎了，因为她四岁了。那就是说，她像这位老祖宗一样长大了，离开了他。你要是挑我，咱们顶多快活一年，我就长大了，把你的心弄碎。最好挑个你能找到的最年幼的。
 **新生儿**：我谁都不要，就要你。你不许长大。我们要永远相爱。*（众人皆笑。）*你们笑什么？
-**女古人**：听着，孩子——
+**女长者**：听着，孩子——
 **新生儿**：别过来，你这可怕的老东西。你吓着我了。
 **阿西斯**：再给她一会儿。她还不大讲道理。出生不到五分钟的孩子，你能指望什么？
 **新生儿**：我觉得现在讲理些了。刚才说那话的时候，我当然还太小；不过我脑袋里面变化得飞快。我愿意有人给我讲讲道理。
-**阿西斯**：*（对女古人。）*您看她成不成？
-**女古人**：还成。兴许活得成。
+**阿西斯**：*（对女长者。）*您看她成不成？
+**女长者**：还成。兴许活得成。
 **新生儿**：*（愤慨。）*兴许活得成！要是我身上有什么毛病呢？
-**女古人**：身上有毛病的孩子在我们这儿活不成，孩子。我们的生命不廉价。不过那样你也不会有什么感觉。
+**女长者**：身上有毛病的孩子在我们这儿活不成，孩子。我们的生命不廉价。不过那样你也不会有什么感觉。
 **新生儿**：您是说你们会谋害我！
-**女古人**：这是新生儿们从往昔随身带来的可笑字眼之一。明天你就忘了。现在听着。你面前有四年的童年。你不会很快活；可世界的新鲜会叫你有趣、给你消遣；这里的伙伴们会教你如何靠他们所谓的艺术、运动和娱乐，在四年里维持一种对快活的模仿。你的苦头，最坏的一段已经过去了。
+**女长者**：这是新生儿们从往昔随身带来的可笑字眼之一。明天你就忘了。现在听着。你面前有四年的童年。你不会很快活；可世界的新鲜会叫你有趣、给你消遣；这里的伙伴们会教你如何靠他们所谓的艺术、运动和娱乐，在四年里维持一种对快活的模仿。你的苦头，最坏的一段已经过去了。
 **新生儿**：什么！五分钟就完？
 
 ===Original===
@@ -10647,17 +10469,17 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**女古人**：不：你在卵里长了两年。你起初当过好几种如今已不存在的生物，不过我们有它们的化石。后来你成了人；十五个月里走完一段发育，从前的人出生之后要跌跌撞撞、乳臭未干地磨二十年。他们还得再花五十年，熬完你四年便能完成的这种童年。然后他们衰老而死。可你呢，不到意外临头，不必死。
+**女长者**：不：你在卵里长了两年。你起初当过好几种如今已不存在的生物，不过我们有它们的化石。后来你成了人；十五个月里走完一段发育，从前的人出生之后要跌跌撞撞、乳臭未干地磨二十年。他们还得再花五十年，熬完你四年便能完成的这种童年。然后他们衰老而死。可你呢，不到意外临头，不必死。
 **新生儿**：什么叫我的意外？
-**女古人**：迟早你会跌断脖颈；或有棵树倒在你身上；或被雷劈。总有个什么东西，有一天要了结你。
+**女长者**：迟早你会跌断脖颈；或有棵树倒在你身上；或被雷劈。总有个什么东西，有一天要了结你。
 **新生儿**：可这些事凭什么落到我头上？
-**女古人**：没有凭什么。它们就是会来。只要时间够长，一切事情迟早落到每个人头上。而我们有的是永恒。
+**女长者**：没有凭什么。它们就是会来。只要时间够长，一切事情迟早落到每个人头上。而我们有的是永恒。
 **新生儿**：什么事也不会来。我平生没听过这种胡说。我自己会当心自己。
-**女古人**：你这么想。
+**女长者**：你这么想。
 **新生儿**：我不是想：我知道。我要永永远远享受生活。
-**女古人**：你若当真是个能力无穷的人，生活自会无限有趣，这毫无疑问。不过眼下你该做的，是同伙伴们玩。他们有许多漂亮的玩具，你瞧：一座游戏屋、画、雕像、花、鲜艳的料子、音乐：尤其是他们自己；最逗孩子的玩具，就是另一个孩子。四年之后，你的心智会变：你会变得智慧；那时便把权力托付给你。
+**女长者**：你若当真是个能力无穷的人，生活自会无限有趣，这毫无疑问。不过眼下你该做的，是同伙伴们玩。他们有许多漂亮的玩具，你瞧：一座游戏屋、画、雕像、花、鲜艳的料子、音乐：尤其是他们自己；最逗孩子的玩具，就是另一个孩子。四年之后，你的心智会变：你会变得智慧；那时便把权力托付给你。
 **新生儿**：可我现在就要权力。
-**女古人**：你自然想；好把世界撟着玩。
+**女长者**：你自然想；好把世界撕着玩。
 **新生儿**：只是想看看它怎么造的。我还会把它重新装好，装得比先前好得多。
 
 ===Original===
@@ -10686,9 +10508,9 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**女古人**：曾有一个时期，孩子们被把世界交给他们玩，因为他们许诺要改良它。他们并没有改良；倘若他们当年的权力赶得上你成年后将执掌的，他们早就把它毁了。在那之前，你的年轻伙伴们会教你一切必要之事。同老古董说话并不禁止；不过你最好别去，他们大多早就把观察儿童、同儿童交谈的兴致用尽了。*（她转身欲去。）*
-**新生儿**：等等。告诉我一些该做、不该做的事。我感到需要教育。*（除女古人外，众人都笑她。）*
-**女古人**：到明天，你就长过这个阶段了。愿意做什么就做什么。*（她沿山径离去。）*
+**女长者**：曾有一个时期，孩子们被把世界交给他们玩，因为他们许诺要改良它。他们并没有改良；倘若他们当年的权力赶得上你成年后将执掌的，他们早就把它毁了。在那之前，你的年轻伙伴们会教你一切必要之事。同老古董说话并不禁止；不过你最好别去，他们大多早就把观察儿童、同儿童交谈的兴致用尽了。*（她转身欲去。）*
+**新生儿**：等等。告诉我一些该做、不该做的事。我感到需要教育。*（除女长者外，众人都笑她。）*
+**女长者**：到明天，你就长过这个阶段了。愿意做什么就做什么。*（她沿山径离去。）*
 **阿西斯**：想想看：那老太太已经活了七百年，致命的意外还没轮上她；而且她对这一切一点不腻。
 **新生儿**：人怎么会对生活腻呢？
 **阿西斯**：会的。腻的是同一种生活。他们有法子把自己变来变去，妙得很。有时你碰见他们顶着好些额外的脑袋、胳膊和腿：能叫你笑破肚皮。他们大多忘了怎么说话：伺候咱们的那些，一年总得把语言知识温习一遍。依我看，什么都改变不了他们。他们从不享乐。我不知道他们怎么受得了。连咱们的艺术节他们都不来。接你出壳的那位老古董，明知今天是节庆日，也溜达开去无所事事了。
@@ -10724,17 +10546,17 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**庙中人声**：*（众口一声，抗议、失望、憎恶。）*哦！哦！岂有此理。丢人。不像话。什么脏东西！这是开玩笑吗？咦，他们是老古董！嘘——嘘！你疯了吗，阿吉拉克斯（Arjillax）？这是暴行。是侮辱。呸！等等等等。*（心怀不满的人们塧嚕着涌上台阶。）*
+**庙中人声**：*（众口一声，抗议、失望、憎恶。）*哦！哦！岂有此理。丢人。不像话。什么脏东西！这是开玩笑吗？咦，他们是老古董！嘘——嘘！你疯了吗，阿吉拉克斯？这是暴行。是侮辱。呸！等等等等。*（心怀不满的人们嘟囔着涌上台阶。）*
 **阿西斯**：喂：怎么了？*（他走向神庙台阶。）*
 **威严的宁芙**：*（与雕刻家们疾落至空地中央，处于阿西斯与新生儿之间。）*别想吓唬我，阿吉拉克斯，别以为你手巧就了不得。你会吹笛子吗？
-**阿吉拉克斯**：*（她右侧那位有须的雕刻家。）*不会，埃克拉西娅（Ecrasia）：我不会。那有什么相干？*（他半带讥诮，半带不耐，任她貌美声势逼人，也打定主意不拿她当回事。）*
+**阿吉拉克斯**：*（她右侧那位有须的雕刻家。）*不会，埃克拉西娅：我不会。那有什么相干？*（他半带讥诮，半带不耐，任她貌美声势逼人，也打定主意不拿她当回事。）*
 **埃克拉西娅**：好，可你何曾犹疑过，照样指摘咱们最好的笛手，照样断言他们的音乐是好是坏？请问，我虽然不会塑像，正如你不会吹笛，难道就没有同样的权利指摘你的胸像？
 **阿吉拉克斯**：随便哪个蠢货，肯下工夫都能吹笛子，或玩别的什么；可雕刻是创造的艺术，不是朝管子里吹口哨的营生。雕刻家身上必有几分神性。自他手中生出一种形，映照着一种精神。他造它，不为讨你欢心，甚至不为讨自己欢心，而是不能不造。他给你什么，你就得受着；不配受，就滚开。
 **埃克拉西娅**：*（轻蔑。）*不配受！嗬！难道我不能因为它配不上我而把它扔了？
 **阿吉拉克斯**：配不上你！住口吧，你这自命不凡的骗子。你懂什么？
 **埃克拉西娅**：凡有教养的人懂的我都懂：艺术家的本分是创造美。到今天为止，你的作品一直充满美；头一个把这指出来的一向是我。
 **阿吉拉克斯**：多谢，白谢。天上的太阳明明白白摆着，人们长着眼睛自己会看，用得着你指？
-**埃克拉西娅**：从前指出这一点，你可高兴了。那时候你怎么不骂我自命不凡的骗子。你把我搂得喘不上气。你还把我塑成司艺术的天才，俯临这位大师——*（她指另一位雕刻家）*马泰卢斯（Martellus）——的襁褓时代。
+**埃克拉西娅**：从前指出这一点，你可高兴了。那时候你怎么不骂我自命不凡的骗子。你把我搂得喘不上气。你还把我塑成司艺术的天才，俯临这位大师——*（她指另一位雕刻家）*马泰卢斯——的襁褓时代。
 
 ===Original===
 
@@ -10789,7 +10611,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **新生儿**：*（在神庙台阶上。）*老古董。
 **阿西斯**：*（意外，却不以为忤。）*老古董！
 **埃克拉西娅**：正是，老古董。那是全体鉴赏家一致同意、绝对逐出美术的唯一的题材。*（对阿吉拉克斯。）*这样的作为，你怎么辩护？
-**阿吉拉克斯**：真要论起来，你们满处竖的那些抿嘴卖笑的宁芙、搝首弄姿的少年，又能有什么趣味？
+**阿吉拉克斯**：真要论起来，你们满处竖的那些抿嘴卖笑的宁芙、搔首弄姿的少年，又能有什么趣味？
 **埃克拉西娅**：你的手还没钝到塑不了它们的时候，你可没这么问。
 
 ===Original===
@@ -10845,7 +10667,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **阿吉拉克斯**：*（被刺。）*你笑什么？你两手空空地来，看来脑子也空空。
 **埃克拉西娅**：*（愤然而起。）*哦，无耻！你竟敢贬抑马泰卢斯，他胜你二十倍的老师。
 **阿西斯**：安静点，行不行。*（他抓住她的肩，把她按回座中。）*
-**马泰卢斯**：由他贬个够，埃克拉西娅。*（坐直。）*我可怜的阿吉拉克斯，我也做过这个梦。有一天我也发现，我那些美的造像变得乏味、无趣、冗闷，是时间与材料的浪费。我也失去了塑造肢体的欲望，只留下对头与面孔的兴趣。我也做了老古董的胸像；可我没有你的勇气：我偷偷地做，瞞着你们所有人。
+**马泰卢斯**：由他贬个够，埃克拉西娅。*（坐直。）*我可怜的阿吉拉克斯，我也做过这个梦。有一天我也发现，我那些美的造像变得乏味、无趣、冗闷，是时间与材料的浪费。我也失去了塑造肢体的欲望，只留下对头与面孔的兴趣。我也做了老古董的胸像；可我没有你的勇气：我偷偷地做，瞒着你们所有人。
 
 ===Original===
 
@@ -10881,7 +10703,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **阿吉拉克斯**：可为什么？
 **马泰卢斯**：因为你给不了它们生命。一个活的老古董，强过一尊死的雕像。*（他把新生儿抱上膝头；她受宠若惊，娇慵地依偎。）*凡是活的，都强过一切装活的。*（对阿吉拉克斯。）*你对美之作品的幻灭，只是你对一切造像幻灭的开头。你的手越练越巧、凿子越凿越深，你便奋力越来越逼近真实与实在，抛掉须臾即逝的血肉之诱，去造那迷人到底的心智之像。可这般高贵的灵感，岂是一尊像——哪怕是真理之像——满足得了的？到头来，那曾把你从艺术中流逝之物拽向永恒的理智的良知，必把你从艺术里整个拽出来，因为艺术是假的，唯独生命是真的。
 **新生儿**：*（张开双臂搂住他的脖颈，热烈地吻他。）*
-**马泰卢斯**：*（起身；把她抱到左边弧形长凳；把她撾在斯特雷丰旁边，仿佛撾一件大衣；语气毫无变化，接着说。）*随你捏成什么形状，大理石终究是大理石，雕出来的像终究是偶像。我既砸了我的偶像、扔了我的凿子和塑刀，你也必砸掉你这些胸像。
+**马泰卢斯**：*（起身；把她抱到左边弧形长凳；把她搁在斯特雷丰旁边，仿佛搁一件大衣；语气毫无变化，接着说。）*随你捏成什么形状，大理石终究是大理石，雕出来的像终究是偶像。我既砸了我的偶像、扔了我的凿子和塑刀，你也必砸掉你这些胸像。
 **阿吉拉克斯**：决不。
 **马泰卢斯**：等着瞧，朋友。我今天并非如你所想空手而来。恰恰相反，我带来一件你从未见过的艺术品，还有一位艺术家——他超过你我之远，更甚于你我超过所有同行。
 
@@ -10929,7 +10751,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **阿吉拉克斯**：*（皱眉。）*我懂了。与其淹死我，你宁可搂住我的腰，同我一起跳水。
 **阿西斯**：哦，别吵了。你们艺术家的毛病就在这儿。永远窝在小圈子里斗嘴；最糟的圈子，是只有一个人的那种。你们互相丢在对方脸上的这个新家伙是谁？
 **阿吉拉克斯**：问马泰卢斯：别问我。我对他一无所知。*（他离开马泰卢斯，在埃克拉西娅左侧坐下。）*
-**马泰卢斯**：你熟得很。皮格马利翁（Pygmalion）。
+**马泰卢斯**：你熟得很。皮格马利翁。
 **埃克拉西娅**：*（愤慨。）*皮格马利翁！那个没有灵魂的东西！一个科学家！一个实验室里的人！
 **阿吉拉克斯**：皮格马利翁搞出艺术品！你的艺术感官全丢了。那人连一枚拇指盖都塑不来，更别说人体。
 **马泰卢斯**：那不要紧：塑像的部分是我替他做的。
@@ -10955,7 +10777,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**皮格马利翁**：我说造出来了，就要给你们看。这种事从前也有人做成过。我们收藏的最古老的一件文献里提到一则传说：有位生物学家从泥土里提炼出若干未曾指明的矿物质，并且——用那文献的古怪说法——“将生命的气息吹进它们的鼻孔”。原始时代的传说里，唯独这一则称得上真正科学。后世的一些文献把这些矿物质指认得极其精确，连原子量都有；可它们全然不科学，因为漏掉了生命的要素——正是这个要素，把盐与气体的一锅杂拌同活的机体区分开来。这类杂拌，在“傻聪明的世纪”那些简陋的实验室里调配过一遍又一遍；毫无结果，直到这位非常了不起的早期实验者添进了老编年史家称作“生命气息”的那个成分。依我看，他是生物科学的创立者。
+**皮格马利翁**：我说造出来了，就要给你们看。这种事从前也有人做成过。我们收藏的最古老的一件文献里提到一则传说：有位生物学家从泥土里提炼出若干未曾指明的矿物质，并且——用那文献的古怪说法——「将生命的气息吹进它们的鼻孔」。原始时代的传说里，唯独这一则称得上真正科学。后世的一些文献把这些矿物质指认得极其精确，连原子量都有；可它们全然不科学，因为漏掉了生命的要素——正是这个要素，把盐与气体的一锅杂拌同活的机体区分开来。这类杂拌，在「傻聪明的世纪」那些简陋的实验室里调配过一遍又一遍；毫无结果，直到这位非常了不起的早期实验者添进了老编年史家称作「生命气息」的那个成分。依我看，他是生物科学的创立者。
 **阿吉拉克斯**：关于他，我们就知道这么些？所知不多，是吧？
 **皮格马利翁**：还有一些图画和文献的残片，画着他在园中散步，劝人种好自己的园子。他的名字以好几种形式传到我们手里。其一曰朱庇特。又一曰伏尔泰。
 **埃克拉西娅**：你的伏尔泰快把我们烦死了。你那些人呢？
@@ -10985,7 +10807,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**皮格马利翁**：我担保，这些细节趣味无穷。*（四下喊成一片：不！毫无趣味！说人造人！伏尔泰见鬼去吧！长话短说，皮格！等等，自四面八方打断他。）*它们的用处你们马上就会看到。我担保不多耽搁。我们这些科学的孩子们知道，宇宙充满了各式各样的力、势与能。树里上升的汁液，以确定的晶格凝聚的石头，哲学家的思想以一股不可思议的强握把他的大脑定住形、定住运转，进化的冲劲：这些力，我们都能用。比如，我洗澡时往上衣上压块石头防它吹走，用的就是引力。以适当的机器替换那块石头，我们不但使引力、也使电与磁、原子间的吸引、排斥、极化等等，尽数成了我们的奴仆。可生命力（the Life Force）至今从我们指缝里溜走；于是它只好亲手为自己造机器。它造出并发展出强度合宜的骨骼结构，又给它们覆上敏感到惊人的细胞组织，使得它所形成的器官，能随它们呼吸的空气、消化的食物、须要思虑的境况的一切常态变化调整自身的运作。然而，这些活体——我们如此称呼它们——归根到底只是机器，那么机械地造出它们，必定可能。
+**皮格马利翁**：我担保，这些细节趣味无穷。*（四下喊成一片：不！毫无趣味！说人造人！伏尔泰见鬼去吧！长话短说，皮格！等等，自四面八方打断他。）*它们的用处你们马上就会看到。我担保不多耽搁。我们这些科学的孩子们知道，宇宙充满了各式各样的力、势与能。树里上升的汁液，以确定的晶格凝聚的石头，哲学家的思想以一股不可思议的强握把他的大脑定住形、定住运转，进化的冲劲：这些力，我们都能用。比如，我洗澡时往上衣上压块石头防它吹走，用的就是引力。以适当的机器替换那块石头，我们不但使引力、也使电与磁、原子间的吸引、排斥、极化等等，尽数成了我们的奴仆。可生命力至今从我们指缝里溜走；于是它只好亲手为自己造机器。它造出并发展出强度合宜的骨骼结构，又给它们覆上敏感到惊人的细胞组织，使得它所形成的器官，能随它们呼吸的空气、消化的食物、须要思虑的境况的一切常态变化调整自身的运作。然而，这些活体——我们如此称呼它们——归根到底只是机器，那么机械地造出它们，必定可能。
 **阿吉拉克斯**：一切皆可能。你做成了没有？这才是问题。
 **皮格马利翁**：做成了。可那不过是事实。有趣的是对事实的解释。恕我直言；可惜啊，你们艺术家没有头脑。
 **埃克拉西娅**：*（说教地。）*我不承认。艺术家凭灵感直觉到的真理，所谓科学家要在实验室里又笨又慢地刨很久，之后才刨得出来。
@@ -11179,7 +11001,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **新生儿**：我的什么！
 **马泰卢斯**：你的反射。你不想便做了的那些事。皮格马利翁就要给你们看一对人类造物，除了一身反射什么都不是。拿他们引以为戒。
 **新生儿**：可他们不会是活的吗，像我们一样？
-**皮格马利翁**：这问题很难回答，亲爱的。我承认，起初我以为自己造出了活物；可马泰卢斯断言它们只是自动机（automata）。不过马泰卢斯是个神秘主义者：*我*是科学人。他在自动机和活的机体之间画一条线。我呢，画不出一条让自己心服的线。
+**皮格马利翁**：这问题很难回答，亲爱的。我承认，起初我以为自己造出了活物；可马泰卢斯断言它们只是自动机。不过马泰卢斯是个神秘主义者：*我*是科学人。他在自动机和活的机体之间画一条线。我呢，画不出一条让自己心服的线。
 **马泰卢斯**：你的人造人没有自制。他们只对外来的刺激作反应。
 **皮格马利翁**：可他们有意识。我教会了他们说话读书；如今他们会撒谎了。这一点多么惟妙惟肖。
 
@@ -11213,7 +11035,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**马泰卢斯**：一点也不像。他们若是活的，就会说真话。你逗他们，什么蠢话他们都肯撒；而且他们要撒什么谎，你料得分毫不差。照膝盖下一击，他们便把脚往前一弹。照他们的胃口、虚荣，或任何一种贪欲上击一记，他们便自夸、撒谎，一口咬定、一口否认，又恨又爱，全然不管明摆在眼前的事实，也不管自己明摆着的限度。这就证明他们是自动机。
+**马泰卢斯**：一点也不像。他们若是活的，就会说真话。你逗他们，什么蠢谎他们都肯撒；而且他们要撒什么谎，你料得分毫不差。照膝盖下一击，他们便把脚往前一弹。照他们的胃口、虚荣，或任何一种贪欲上击一记，他们便自夸、撒谎，一口咬定、一口否认，又恨又爱，全然不管明摆在眼前的事实，也不管自己明摆着的限度。这就证明他们是自动机。
 **皮格马利翁**：*（不服。）*我知道，老伙计；可实在有若干证据表明，我们正是从同这般有限、这般荒唐的造物传下来的。毕竟，那边那个娃娃，四分之三就是一台自动机。瞧她方才那副做派！
 **新生儿**：*（愤慨。）*你什么意思？我方才什么做派？
 **埃克拉西娅**：他们既然不顾真话，就不会有真正的生命力。
@@ -11303,10 +11125,10 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**男身像**：我们是一个宇宙体系的一部分。自由意志是幻觉。我们是因果之子。我们是不可更改者、不可抗拒者、无可问责者、势所必然者。吾名奥兹曼迪亚斯（Ozymandias），万王之王：看我功业，尔等强者，绝望吧。*（此举引得众人一阵好奇的骚动。）*
+**男身像**：我们是一个宇宙体系的一部分。自由意志是幻觉。我们是因果之子。我们是不可更改者、不可抗拒者、无可问责者、势所必然者。吾名奥兹曼迪亚斯，万王之王：看我功业，尔等强者，绝望吧。*（此举引得众人一阵好奇的骚动。）*
 **阿西斯**：他到底什么意思？
-**男身像**：肃静，卑贱的天造偶发物。这位——*（执女身像之手，引她示众）*是克娄巴特拉-塞弥拉弥斯（Cleopatra-Semiramis），万王之王的配偶，因而是万后之后。尔等不过是没脑子的太阳与瞎眼的火孵出来的东西；而万王之王与万后之后并非卵的偶然：他们是深思而手造的，用以承接神圣的生命力。王有一位格，后有一位格；而王与后的生命力合而为一：荣耀相等，威严同恒。王如何，后亦如何，王是深思而手造的，后也是深思而手造的。王的行动皆有因，故皆前定，自世界之始至世界之终；后的行动亦然。王是逻辑的、前定的、必然的，后是逻辑的、前定的、必然的。然而他们并非两个逻辑的、前定的、必然的，而是一个逻辑的、前定的、必然的。故勿淆其位格，勿裂其本体：当敬我二人如同一座御座，二而一，一而二，免得因错谬坠入万劫不复的沉沦。
-**女身像**：若有人对你们说“哪一位？”，当记得王虽有王的一位格，后虽有后的一位格，此二位格却不相同，乃是女与男；且因女人造于男人之后，造他时练得的手艺与功夫都添在了她身上，故在一切形貌之私上，她当被尊高于他，并且——
+**男身像**：肃静，卑贱的天造偶发物。这位——*（执女身像之手，引她示众）*是克娄巴特拉-塞弥拉弥斯，万王之王的配偶，因而是万后之后。尔等不过是没脑子的太阳与瞎眼的火孵出来的东西；而万王之王与万后之后并非卵的偶然：他们是深思而手造的，用以承接神圣的生命力。王有一位格，后有一位格；而王与后的生命力合而为一：荣耀相等，威严同恒。王如何，后亦如何，王是深思而手造的，后也是深思而手造的。王的行动皆有因，故皆前定，自世界之始至世界之终；后的行动亦然。王是逻辑的、前定的、必然的，后是逻辑的、前定的、必然的。然而他们并非两个逻辑的、前定的、必然的，而是一个逻辑的、前定的、必然的。故勿淆其位格，勿裂其本体：当敬我二人如同一座御座，二而一，一而二，免得因错谬坠入万劫不复的沉沦。
+**女身像**：若有人对你们说「哪一位？」，当记得王虽有王的一位格，后虽有后的一位格，此二位格却不相同，乃是女与男；且因女人造于男人之后，造他时练得的手艺与功夫都添在了她身上，故在一切形貌之私上，她当被尊高于他，并且——
 **男身像**：安静，女人；此乃可咒的异端。男人与女人皆本其所是、行其所必行，依的是因果的永恒法则。管好你的话；那些话若进入我的耳，在我的神经中枢磕碰得太碍耳，谁说得准，那刺激必然激起的反应，会不会是一道传给我肌肉的指令，叫它抄起什么重物，把你砸个粉碎。
 
 ===Original===
@@ -11442,20 +11264,20 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **马泰卢斯**：得发个信儿请一位老古董来。
 **阿西斯**：这点小事也值得烦动老古董？把我们可怜的皮格化成一撮灰，用不了半秒钟。何不把这两个连带他一块烧了？
 **马泰卢斯**：不：那两台自动机是小事；可我们毁灭之力的每一次动用，从来不是小事。我情愿让这案子受一番审断。
-**男古董**：*（温和地。）*有人要我？我觉出召唤了。*（看见皮格马利翁的尸身，语气立刻转厉。）*什么！折了一个孩子！荒废了一条命！这是怎么回事？
+**男长者**：*（温和地。）*有人要我？我觉出召唤了。*（看见皮格马利翁的尸身，语气立刻转厉。）*什么！折了一个孩子！荒废了一条命！这是怎么回事？
 **女身像**：*（发疯似的。）*不是我。不是我干的。我要是碰过他就叫我当场死！是他。*（指男身像。）*
 **众人**：*（惊愕于这谎言。）*哦！
 **男身像**：撒谎。是你咬的他。这儿人人亲眼看见。
-**男古董**：肃静。*（走到两像之间。）*这两个可憎的玩偶是谁造的？
+**男长者**：肃静。*（走到两像之间。）*这两个可憎的玩偶是谁造的？
 **男身像**：*（想撑住场面，膝盖却直打颤。）*吾名奥兹曼迪亚斯，万王之——
-**男古董**：*（轻蔑地一挥手。）*呸！
+**男长者**：*（轻蔑地一挥手。）*呸！
 **男身像**：*（双膝跪倒。）*哦别，老爷。别这样。是她干的，老爷：真是她干的。
 **女身像**：*（哭嚎得凄惨。）*呜呜！呜！呜！
-**男古董**：我说了，肃静。
-**女古董**：有人找我。出什么事了？*（她走到女身像的左手边，尚未看见皮格马利翁的尸身。）*呸！*（严厉地。）*你们一直在造玩偶。不许再造：它们不但恶心：还危险。
+**男长者**：我说了，肃静。
+**女长者**：有人找我。出什么事了？*（她走到女身像的左手边，尚未看见皮格马利翁的尸身。）*呸！*（严厉地。）*你们一直在造玩偶。不许再造：它们不但恶心：还危险。
 **女身像**：*（抽抽搭搭，可怜巴巴。）*我不是玩偶，太太。我只是可怜的克娄巴特拉-塞弥拉弥斯，万后之后。*（双手掩面。）*哦，别那样看我，太太。我没有坏心。他弄疼了我：真弄疼了。
-**男古董**：这东西杀了那可怜的青年。
-**女古董**：*（看见皮格马利翁的尸身。）*什么！这个前程那般好的聪明孩子！
+**男长者**：这东西杀了那可怜的青年。
+**女长者**：*（看见皮格马利翁的尸身。）*什么！这个前程那般好的聪明孩子！
 **女身像**：是他造的我。他造得我，我就杀得他。再说，我怎么知道那么一丁点儿就能要了他的命？他砍掉我一条胳膊一条腿，我也死不了。
 **埃克拉西娅**：一派胡言！
 **马泰卢斯**：未必是胡言。我敢说，砍掉她一条腿，她还能再长一条，跟龙虾和小蜥蜴一样。
@@ -11510,7 +11332,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**男古董**：这两个东西，是这死去的孩子造的？
+**男长者**：这两个东西，是这死去的孩子造的？
 **马泰卢斯**：他在他的实验室里造的。肢体是我塑的。我很抱歉。我欠考虑：我没料到他们会杀人，会冒充他们不是的人，会宣称虚假之事，会心怀恶意。我以为他们只会是机械的蠢货。
 **男身像**：你们怪罪我们的人性吗？
 **女身像**：我们是血肉之躯，不是天使。
@@ -11526,11 +11348,11 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **男身像**：不！我没害过人：她害了。要杀杀她：你们无权杀我。
 **新生儿**：听见没有？他们巴不得对方被杀。
 **阿吉拉克斯**：骇人听闻！两个都杀。
-**男古董**：肃静。这些东西不过是自动机：他们忍不住要不惜一切地怕死。你们看见了，他们没有自制，只是在一连串反射里打颤。且看我们能不能给他们多添一点生气。*（他执起男身像的手，把空着的那只手按上它的头。）*现在听着。你们两个要毁掉一个。毁哪个？
-**男身像**：*（轻微抽搐一阵，双眼死盯着男古董，然后。）*饶她；杀我。
+**男长者**：肃静。这些东西不过是自动机：他们忍不住要不惜一切地怕死。你们看见了，他们没有自制，只是在一连串反射里打颤。且看我们能不能给他们多添一点生气。*（他执起男身像的手，把空着的那只手按上它的头。）*现在听着。你们两个要毁掉一个。毁哪个？
+**男身像**：*（轻微抽搐一阵，双眼死盯着男长者，然后。）*饶她；杀我。
 **斯特雷丰**：这还像话。
 **新生儿**：像话多了。
-**女古董**：*（以同样的方式抚按女自动机。）*我们该杀你们哪一个？
+**女长者**：*（以同样的方式抚按女自动机。）*我们该杀你们哪一个？
 **女身像**：把我们俩都杀了。少了对方，哪一个活得下去？
 **埃克拉西娅**：这女人比那男人明白。
 
@@ -11588,16 +11410,16 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **新生儿**：这才逗呢。
 **斯特雷丰**：确实逗。连老古董们都笑了。
 **新生儿**：笑了那么一点儿。
-**女古董**：*（迅速收回她那庄重专断的气派。）*把这两个可憎的东西抬到皮格马利翁的实验室去，同其余的实验垃圾一并销毁。*（有数人领命欲行。）*当心：别碰他们的皮肉：有毒：提着他们的袍子抬。把皮格马利翁抬进庙里；按常法处置他的遗体。
+**女长者**：*（迅速收回她那庄重专断的气派。）*把这两个可憎的东西抬到皮格马利翁的实验室去，同其余的实验垃圾一并销毁。*（有数人领命欲行。）*当心：别碰他们的皮肉：有毒：提着他们的袍子抬。把皮格马利翁抬进庙里；按常法处置他的遗体。
 **埃克拉西娅**：*（落座时。）*哦，来一阵山里的风吧！
 **斯特雷丰**：或者转潮时海上的风！
 **新生儿**：我要吸口干净的空气。
-**男古董**：空气马上就干净了。孩子们造的这种玩偶肉，再快也不过几时便腐解；可一旦被这些造物够得着的情欲这么一震，它顷刻溃散，臭得骇人。
-**女古董**：让这做你们大家的教训：满足于没有生命的玩具，别妄想造活的。我们这些老古董若拿你们孩子当玩具，你们怎么想？
+**男长者**：空气马上就干净了。孩子们造的这种玩偶肉，再快也不过几时便腐解；可一旦被这些造物够得着的情欲这么一震，它顷刻溃散，臭得骇人。
+**女长者**：让这做你们大家的教训：满足于没有生命的玩具，别妄想造活的。我们这些老古董若拿你们孩子当玩具，你们怎么想？
 **新生儿**：*（撒娇。）*你们怎么不拿我们当玩具？那样你们就跟我们玩了；那多好呀。
-**女古董**：那没趣味。你们彼此玩，玩的是身体，越玩越柔韧强壮；我们若跟你们玩，玩的便是你们的心智，说不定把心智玩坏了。
+**女长者**：那没趣味。你们彼此玩，玩的是身体，越玩越柔韧强壮；我们若跟你们玩，玩的便是你们的心智，说不定把心智玩坏了。
 **斯特雷丰**：你们这帮家伙真叫人毛骨悚然，你们老古董。我四岁就自杀。你们活着图什么？
-**男古董**：你长大了就明白了。你不会自杀的。
+**男长者**：你长大了就明白了。你不会自杀的。
 
 ===Original===
 
@@ -11643,11 +11465,11 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 **斯特雷丰**：你要是让我信了这个，我现在就自杀。
 **新生儿**：哦，不。我要你。我爱你。
-**斯特雷丰**：我爱的是别人。她已经老去了，老去了。永远地失去我了。
-**男古董**：多老？
+**斯特雷丰**：我爱的是别人。她已经老去了，老去了。我永远失去她了。
+**男长者**：多老？
 **斯特雷丰**：您撞散我们跳舞那会儿见着她了。她四岁。
 **新生儿**：二十分钟前的我，会多恨她呀！可如今我长过那个阶段了。
-**男古董**：好。那种恨叫做嫉妒，我们孩童病里最坏的一种。
+**男长者**：好。那种恨叫做嫉妒，我们孩童病里最坏的一种。
 **马泰卢斯**：哦嚯！*（他在新生儿身旁坐下。）*那桩活儿收工了。
 **阿吉拉克斯**：老古董们：我想给你们画几幅习作。当然不是肖像：我要把你们略加理想化。我得出的结论是：你们老古董，到头来才是最有意思的题材。
 **马泰卢斯**：什么！那两个怪物——他们的灰，我方才才怀着格外的心情，倾进可怜皮格马利翁的垃圾桶——竟没治好你这捏像的傻病！
@@ -11657,7 +11479,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **阿西斯**：*（自庙中返回。）*好啦，办完了。可怜的老皮格！
 **埃克拉西娅**：你想想，阿西斯！阿吉拉克斯还要多造几个那种可憎的东西，还要把他们造成老古董，连他们仅剩的艺术品格也要毁掉。
 **新生儿**：你们不会给他们当模特吧？求你们别。
-**男古董**：孩子们，听着。
+**男长者**：孩子们，听着。
 **阿西斯**：*（跨下台阶走向长凳，挨着埃克拉西娅坐下。）*什么！连老古董也要演讲了！开口吧，圣人。
 **斯特雷丰**：看在老天的份上，别告诉我们，地球当年住满了奥兹曼迪亚斯们和克娄巴特拉们。我们的日子已经够难了。
 
@@ -11713,28 +11535,28 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**男古董**：生命本就不图轻松，孩子；可要鼓起勇气：它可以很可爱。我要告诉你们的是：自有人以来，孩子们就一直玩玩偶。
+**男长者**：生命本就不图轻松，孩子；可要鼓起勇气：它可以很可爱。我要告诉你们的是：自有人以来，孩子们就一直玩玩偶。
 **埃克拉西娅**：您总用那个词。请问，什么是玩偶？
-**女古董**：就是你们称作艺术品的东西。造像。我们叫它们玩偶。
+**女长者**：就是你们称作艺术品的东西。造像。我们叫它们玩偶。
 **阿吉拉克斯**：正是。你们没有艺术感；你们本能地侮辱艺术。
-**男古董**：孩子们拿破布做玩偶，还满怀最深的爱抚弄它们，这样的事早有记载。
-**女古董**：八百年前，我做孩子那会儿，也做过一个布偶。布偶是一切玩偶里最亲的。
+**男长者**：孩子们拿破布做玩偶，还满怀最深的爱抚弄它们，这样的事早有记载。
+**女长者**：八百年前，我做孩子那会儿，也做过一个布偶。布偶是一切玩偶里最亲的。
 **新生儿**：*（大感兴趣。）*哦！您还留着吗？
-**女古董**：我留了整整一个星期。
+**女长者**：我留了整整一个星期。
 **埃克拉西娅**：原来您小时候也不懂高等艺术，只崇拜自己外行的粗活。
-**女古董**：你多大了？
+**女长者**：你多大了？
 **埃克拉西娅**：八个月。
-**女古董**：等你活到我这么久——
+**女长者**：等你活到我这么久——
 **埃克拉西娅**：*（无礼地打断。）*我大概就要拜布偶了。谢天谢地，我还在盛年。
-**男古董**：你倒还会谢，虽然你不知谢的是什么。你是一只会道谢的小动物，一只会怪罪的小动物，一只——
+**男长者**：你倒还会谢，虽然你不知谢的是什么。你是一只会道谢的小动物，一只会怪罪的小动物，一只——
 **阿西斯**：一只感情横溢的小动物。
 **阿吉拉克斯**：照她自己的看法，还是一只艺术的小动物。
 **埃克拉西娅**：*（被刺痛。）*我是一个有理性灵魂、披戴人身而存的活物。马泰卢斯，你的自动机若被恰当地赋予灵魂，本可以更成功。
-**女古董**：这正是你错的地方，孩子。那两个可憎的东西若是布偶，就会又好玩又可爱。这儿的新生儿会跟他们玩；你们大家也会笑着跟他们玩，直到把他们扯得稀烂；然后你们会笑得比方才更欢。
+**女长者**：这正是你错的地方，孩子。那两个可憎的东西若是布偶，就会又好玩又可爱。这儿的新生儿会跟他们玩；你们大家也会笑着跟他们玩，直到把他们扯得稀烂；然后你们会笑得比方才更欢。
 **新生儿**：我们当然会。逗不逗？
-**男古董**：一件事逗，就去它里面找一条隐藏的真理。
+**男长者**：一件事逗，就去它里面找一条隐藏的真理。
 **斯特雷丰**：好啊；再把乐趣全部抽走。
-**女古董**：别因为你心上人长过了爱你的年纪，就这么怨毒。新生儿会补偿你的。
+**女长者**：别因为你心上人长过了爱你的年纪，就这么怨毒。新生儿会补偿你的。
 **新生儿**：哦，是的：她能做到的，我都要加倍做到。
 **斯特雷丰**：啐！嫉妒！
 
@@ -11773,19 +11595,19 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 ===Chinese===
 
 **新生儿**：哦，不。我长过那阶段了。如今我爱她，因为她爱过你，也因为你爱她。
-**男古董**：这是下一个阶段。你进展得很好，孩子。
+**男长者**：这是下一个阶段。你进展得很好，孩子。
 **马泰卢斯**：来吧！藏在布偶里的那条真理是什么？
-**男古董**：这样想吧：你们为什么不满足于布偶，非要一个更像活的造物的东西？你们长大了，就造像、画画。造不出画不出的，就编些假想玩偶的故事。再不然，把自己装扮成玩偶，演他们的戏。
-**女古董**：而且，为了把你们自己骗得更彻底，你们对他们认真到不得了——认真到这儿的埃克拉西娅宣布：造玩偶是最神圣的创造之功，你们塞进玩偶嘴里的话，是最神圣的经文、最高贵的言辞。
+**男长者**：这样想吧：你们为什么不满足于布偶，非要一个更像活的造物的东西？你们长大了，就造像、画画。造不出画不出的，就编些假想玩偶的故事。再不然，把自己装扮成玩偶，演他们的戏。
+**女长者**：而且，为了把你们自己骗得更彻底，你们对他们认真到不得了——认真到这儿的埃克拉西娅宣布：造玩偶是最神圣的创造之功，你们塞进玩偶嘴里的话，是最神圣的经文、最高贵的言辞。
 **埃克拉西娅**：呸！
 **阿吉拉克斯**：胡说！
-**女古董**：然而他们越造越美，也就离你们越远。你们不能像抚爱布偶那样抚爱他们。他们摔坏了、丢了，或者你们假意怨他们负心的时候，你们不能像玩布偶那阵子那样，为他们哭。
-**男古董**：到末了，你们就像皮格马利翁，向你们的玩偶索要酷似生命的最后一重完美。他们必须能动，能说话。
-**女古董**：他们必须会爱，会恨。
-**男古董**：他们必须自以为会思想。
-**女古董**：他们必须有温软的皮肉和温热的血。
-**男古董**：而后，当你们像皮格马利翁那样做成了；当大理石的杰作被自动机赶下宝座，人被小人儿赶下宝座；当身体与头脑、埃克拉西娅所说的那个理性灵魂与披戴的人身，被当面揭穿不过是一副机器，而你们的种种冲动被证明无非是些反射——你们便满心恐怖与憎恶，甘愿舍弃整个世界，只求再变得够小，能重新玩你们的布偶；因为离它每一步，都是离开爱与幸福的一步。是不是这样？
-**女古董**：说吧，马泰卢斯：走完了全程的是你。
+**女长者**：然而他们越造越美，也就离你们越远。你们不能像抚爱布偶那样抚爱他们。他们摔坏了、丢了，或者你们假意怨他们负心的时候，你们不能像玩布偶那阵子那样，为他们哭。
+**男长者**：到末了，你们就像皮格马利翁，向你们的玩偶索要酷似生命的最后一重完美。他们必须能动，能说话。
+**女长者**：他们必须会爱，会恨。
+**男长者**：他们必须自以为会思想。
+**女长者**：他们必须有温软的皮肉和温热的血。
+**男长者**：而后，当你们像皮格马利翁那样做成了；当大理石的杰作被自动机赶下宝座，人被小人儿赶下宝座；当身体与头脑、埃克拉西娅所说的那个理性灵魂与披戴的人身，被当面揭穿不过是一副机器，而你们的种种冲动被证明无非是些反射——你们便满心恐怖与憎恶，甘愿舍弃整个世界，只求再变得够小，能重新玩你们的布偶；因为离它每一步，都是离开爱与幸福的一步。是不是这样？
+**女长者**：说吧，马泰卢斯：走完了全程的是你。
 **马泰卢斯**：是这样。我怀着狂烈的快意，把一百万度的高温加在我塑的那两个东西身上，看他们霎时化作无害的尘。
 
 ===Original===
@@ -11824,22 +11646,22 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**女古董**：说吧，阿吉拉克斯：从摹仿轻浅地活着的孩子，进到炽烈地活着的老古董，这条路人走到一半的是你。到目前，是不是这样？
+**女长者**：说吧，阿吉拉克斯：从摹仿轻浅地活着的孩子，进到炽烈地活着的老古董，这条路走到一半的是你。到目前，是不是这样？
 **阿吉拉克斯**：一半是真的：如今再叫我塑漂亮的孩子，我装不出满足了。
-**男古董**：还有你，埃克拉西娅：你抱着你那些高度艺术的玩偶，当作生命力最尊贵的投影，是也不是？
+**男长者**：还有你，埃克拉西娅：你抱着你那些高度艺术的玩偶，当作生命力最尊贵的投影，是也不是？
 **埃克拉西娅**：没有艺术，现实之粗陋会把世界变得不可忍受。
-**新生儿**：*（先女古董一步；后者显然正要问她。）*这就轮到我了，因为我来得最晚。可你们的艺术、你们的玩偶，我一点儿不懂。我要抚爱我亲爱的斯特雷丰，不要玩玩偶。
+**新生儿**：*（先女长者一步；后者显然正要问她。）*这就轮到我了，因为我来得最晚。可你们的艺术、你们的玩偶，我一点儿不懂。我要抚爱我亲爱的斯特雷丰，不要玩玩偶。
 **阿西斯**：我第四年了；没有你们的玩偶，我过得好好的。叫我翻一座山上去再下来，也强过看马泰卢斯和阿吉拉克斯毕生的雕像。雕像强过自动机，布偶强过雕像——你们这么排；我也这么排；可人强过布偶。给我朋友，不要玩偶。
-**男古董**：可我见过你独自翻山。你难道没有在你自己身上，找到你最好的朋友？
+**男长者**：可我见过你独自翻山。你难道没有在你自己身上，找到你最好的朋友？
 **阿西斯**：您想说什么，老人家？这些话到底通到哪里？
-**男古董**：它通到的道理，年轻人，是：你什么也创造不了，除了你自己。
+**男长者**：它通到的道理，年轻人，是：你什么也创造不了，除了你自己。
 **阿西斯**：*（沉思。）*我什么也创造不了，除了我自己。埃克拉西娅：你聪明。你懂吗？我不懂。
 **埃克拉西娅**：这同任何别的无知错误一样好懂。哪位艺术家伟大得过自己的作品？他造得出杰作；却改良不了自己鼻子的形状。
 **阿西斯**：瞧！这您怎么答，老人家？
-**男古董**：他改得了自己灵魂的形状。翘鼻子与塌鼻子的差别若值得那番力气，他也改得了鼻子的形状。人不会为鸡毛蒜皮去领受创造的阵痛。
+**男长者**：他改得了自己灵魂的形状。翘鼻子与塌鼻子的差别若值得那番力气，他也改得了鼻子的形状。人不会为鸡毛蒜皮去领受创造的阵痛。
 **阿西斯**：这话你怎么答，埃克拉西娅？
 **埃克拉西娅**：我答：老古董们若透彻领会了美术理论，便会懂得美鼻与丑鼻之别至高无上：那实在是唯一要紧的事。
-**女古董**：也就是说，他们会懂一件他们信不了的事，而你自己也不信。
+**女长者**：也就是说，他们会懂一件他们信不了的事，而你自己也不信。
 
 ===Original===
 
@@ -11869,12 +11691,12 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **埃克拉西娅**：阿西斯：你放肆。
 **阿西斯**：你是说我不肯玩假戏。好，我没请你陪我玩；那你凭什么要我陪你玩？
 **埃克拉西娅**：你无权说我不真诚。我在艺术里找到的幸福，现实生活从未给过我。我对艺术极其认真。艺术里有一重魔法与神秘，你一无所知。
-**女古董**：有的，孩子：艺术是你造的一面魔镜，把你看不见的梦，映成看得见的画。你照玻璃镜看你的脸：你照艺术品看你的灵魂。可我们这些更老的，玻璃镜与艺术品一概不用。我们对生命有直感。你得了那个，就会撇开你的镜子与雕像、你的玩具与玩偶。
-**男古董**：然而我们也有我们的玩具、我们的玩偶。这正是老古董们的苦处。
+**女长者**：有的，孩子：艺术是你造的一面魔镜，把你看不见的梦，映成看得见的画。你照玻璃镜看你的脸：你照艺术品看你的灵魂。可我们这些更老的，玻璃镜与艺术品一概不用。我们对生命有直感。你得了那个，就会撇开你的镜子与雕像、你的玩具与玩偶。
+**男长者**：然而我们也有我们的玩具、我们的玩偶。这正是老古董们的苦处。
 **阿吉拉克斯**：什么！老古董们也有苦处！这还是头一回听他们中间哪位承认。
-**男古董**：看看我们。看看我。这是我的身体、我的血、我的脑；可它不是我。我是永恒的生命，不绝的复活；可*（拍着自己的身体）*这副构造、这具机体、这件凑合的代用品，一个男孩在实验室里就造得出来，全凭我用着它，才不散架。更糟的是，一脚踩滑能摔碎它，胃里一抽筋能淹死它，云里一道闪光能毁掉它。或迟或早，它的毁坏是注定的。
-**女古董**：是：这具身体是最后一件要丢掉的玩偶。埃克拉西娅，我做孩子那会儿，也是个艺术家，同你那些雕刻家朋友一样，奋力在我身外之物里创造完美。我塑过雕像：画过画：我试着崇拜过它们。
-**男古董**：我没有那样的手艺；可我同阿西斯一样，在朋友身上、爱人身上、自然身上、在我身外之物里寻求完美。唉！我创造不出。我只能想象。
+**男长者**：看看我们。看看我。这是我的身体、我的血、我的脑；可它不是我。我是永恒的生命，不绝的复活；可*（拍着自己的身体）*这副构造、这具机体、这件凑合的代用品，一个男孩在实验室里就造得出来，全凭我用着它，才不散架。更糟的是，一脚踩滑能摔碎它，胃里一抽筋能淹死它，云里一道闪光能毁掉它。或迟或早，它的毁坏是注定的。
+**女长者**：是：这具身体是最后一件要丢掉的玩偶。埃克拉西娅，我做孩子那会儿，也是个艺术家，同你那些雕刻家朋友一样，奋力在我身外之物里创造完美。我塑过雕像：画过画：我试着崇拜过它们。
+**男长者**：我没有那样的手艺；可我同阿西斯一样，在朋友身上、爱人身上、自然身上、在我身外之物里寻求完美。唉！我创造不出。我只能想象。
 
 ===Original===
 
@@ -11900,16 +11722,16 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**女古董**：我同阿吉拉克斯一样，发现我那些肉体之美的雕像，在我眼里竟不再美；我又往前赶，造起天才男女的雕像与画，像那则米开朗基罗的古老寓言里的一样。又同马泰卢斯一样，我一看出它们没有生命——死到连尸体那样溶解都不肯——便把它们砸了。
-**男古董**：而我，同阿西斯一样，不再同朋友们一起翻山，独自去走；因为我发现，我对我自己有创造力，对朋友们没有。后来我连山也不翻了；因为我看见山是死的。
+**女长者**：我同阿吉拉克斯一样，发现我那些肉体之美的雕像，在我眼里竟不再美；我又往前赶，造起天才男女的雕像与画，像那则米开朗基罗的古老寓言里的一样。又同马泰卢斯一样，我一看出它们没有生命——死到连尸体那样溶解都不肯——便把它们砸了。
+**男长者**：而我，同阿西斯一样，不再同朋友们一起翻山，独自去走；因为我发现，我对我自己有创造力，对朋友们没有。后来我连山也不翻了；因为我看见山是死的。
 **阿西斯**：*（激烈抗议。）*不。朋友那一层，兴许依你；可山还是山，各有各的名字、各是各的性子、各有它挺立的雄健与庄严、它的美——
 **埃克拉西娅**：什么！阿西斯也加入狂想派了！
-**男古董**：无非是比喻，我可怜的孩子：山是尸首。
+**男长者**：无非是比喻，我可怜的孩子：山是尸首。
 **众年轻人**：*（大起反感。）*哦！
-**男古董**：是。在地心受压之处，太阳那不可思议的热仍在烧，石头在剧烈的原子骚动里活着，如同我们以我们较缓的方式活着。它被抛到地表就死了，像深海鱼：你们看见的，只是它冰冷的尸身。我们已经凿开那地心之热，就像史前人凿开水泉；可从那些火焰深处，没有活物上来过：你们的风景、你们的山，不过是世界蜕下的皮、烂掉的牙，我们像微生物一样住在上面。
+**男长者**：是。在地心受压之处，太阳那不可思议的热仍在烧，石头在剧烈的原子骚动里活着，如同我们以我们较缓的方式活着。它被抛到地表就死了，像深海鱼：你们看见的，只是它冰冷的尸身。我们已经凿开那地心之热，就像史前人凿开水泉；可从那些火焰深处，没有活物上来过：你们的风景、你们的山，不过是世界蜕下的皮、烂掉的牙，我们像微生物一样住在上面。
 **埃克拉西娅**：老古董：您亵渎自然，也亵渎人。
-**女古董**：孩子，孩子，等你像我一样熬过八百年的人，亲眼看他毁于一场空洞却又注定的意外，你对人还能剩多少热心？我丢开我的玩偶，正如他丢开他的朋友与他的山，之后我转向的，是我自己，把它当作终极的实在。唯有在此处，唯有在此处独一，我能塑造，能创造。我的手臂弱了，我一心要它强，就能在它上面创造出一束肌肉；我懂了这一层，便也懂得：无须更大的奇迹，我就能给自己添十条胳膊三个头。
-**男古董**：这样的奇迹，我也渐渐懂了。有五十年，我枯坐参想我体内的这份力量，凝聚我的意志。
+**女长者**：孩子，孩子，等你像我一样熬过八百年的人，亲眼看他毁于一场空洞却又注定的意外，你对人还能剩多少热心？我丢开我的玩偶，正如他丢开他的朋友与他的山，之后我转向的，是我自己，把它当作终极的实在。唯有在此处，唯有在此处独一，我能塑造，能创造。我的手臂弱了，我一心要它强，就能在它上面创造出一束肌肉；我懂了这一层，便也懂得：无须更大的奇迹，我就能给自己添十条胳膊三个头。
+**男长者**：这样的奇迹，我也渐渐懂了。有五十年，我枯坐参想我体内的这份力量，凝聚我的意志。
 
 ===Original===
 
@@ -11951,24 +11773,24 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**女古董**：我也是；此后又有五年，我把自己变成各式各样的奇形怪物。我用十二条腿走路：用二十只手一百根指头干活：从四个头颅伸出八只眼，望向罗盘的四方。孩子们惊得四散奔逃，我只得躲着他们；忘了怎么笑的老古董们，路过时朝我冷冷一笑。
-**男古董**：这些蠢事我们都干过。你们也都会干。
+**女长者**：我也是；此后又有五年，我把自己变成各式各样的奇形怪物。我用十二条腿走路：用二十只手一百根指头干活：从四个头颅伸出八只眼，望向罗盘的四方。孩子们惊得四散奔逃，我只得躲着他们；忘了怎么笑的老古董们，路过时朝我冷冷一笑。
+**男长者**：这些蠢事我们都干过。你们也都会干。
 **新生儿**：哦，快给我们多长几套胳膊腿和脑袋吧。多逗呀。
-**男古董**：孩子：我现在这样正好。如今就算给我一千个头，我一根指头也懒得抬。
-**女古董**：可要是能一个头也没有，我什么都肯舍。
+**男长者**：孩子：我现在这样正好。如今就算给我一千个头，我一根指头也懒得抬。
+**女长者**：可要是能一个头也没有，我什么都肯舍。
 **众年轻人**：什么？一个头也没有？为什么？怎么讲？
-**男古董**：你们想不明白？
+**男长者**：你们想不明白？
 **众年轻人**：*（摇头。）*想不明白。
-**女古董**：有一天，我练走步练腻了——几只脚向前、几只脚向后、其余的向旁，同时来——便在一块岩石上坐下，四个下巴搁在四个手掌上，四个手肘支在四个膝盖上。忽然，一个念头撞进我心里：这套头颅与肢体的怪物机器，并不比我那些雕像更是我；它不过是一具被我奴役的自动机。
+**女长者**：有一天，我练走步练腻了——几只脚向前、几只脚向后、其余的向旁，同时来——便在一块岩石上坐下，四个下巴搁在四个手掌上，四个手肘支在四个膝盖上。忽然，一个念头撞进我心里：这套头颅与肢体的怪物机器，并不比我那些雕像更是我；它不过是一具被我奴役的自动机。
 **马泰卢斯**：奴役？这是什么意思？
-**女古董**：一件你必须叫它做什么它就做什么的东西，是奴隶；发令的是主人。这些字眼，轮到你们的时候自会学到。
-**男古董**：你们还会学到：主人凡事都借奴隶去做之后，奴隶便成了主人的主人，因为他离了奴隶活不成。
-**女古董**：于是我明白过来：我把自己弄成了奴隶的奴隶。
-**男古董**：我们参透了这一层，便蜕掉多余的脑袋、腿与胳膊，直到恢复旧日的形状，不再吓着孩子们。
-**女古董**：可我至今仍是这奴隶——我的身体——的奴隶。我怎样才能得解脱？
-**男古董**：这，孩子们，就是老古董们的苦处。因为我们一日拴在这具暴虐的身体上，就一日受制于它的死，我们的命数就一日不得成就。
+**女长者**：一件你叫它做什么它就必须做什么的东西，是奴隶；发令的是主人。这些字眼，轮到你们的时候自会学到。
+**男长者**：你们还会学到：主人凡事都借奴隶去做之后，奴隶便成了主人的主人，因为他离了奴隶活不成。
+**女长者**：于是我明白过来：我把自己弄成了奴隶的奴隶。
+**男长者**：我们参透了这一层，便蜕掉多余的脑袋、腿与胳膊，直到恢复旧日的形状，不再吓着孩子们。
+**女长者**：可我至今仍是这奴隶——我的身体——的奴隶。我怎样才能得解脱？
+**男长者**：这，孩子们，就是老古董们的苦处。因为我们一日拴在这具暴虐的身体上，就一日受制于它的死，我们的命数就一日不得成就。
 **新生儿**：你们的命数是什么？
-**男古董**：不朽。
+**男长者**：不朽。
 
 ===Original===
 
@@ -12010,11 +11832,11 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**女古董**：那一天会来的：世上不再有人，只有思想。
-**男古董**：那便是永生。
+**女长者**：那一天会来的：世上不再有人，只有思想。
+**男长者**：那便是永生。
 **埃克拉西娅**：但愿那一天破晓之前，我先遇上我的致命意外。
 **阿吉拉克斯**：难得，埃克拉西娅，这回我同意你。一个没有可塑之物的世界，会惨到没顶。
-**埃克拉西娅**：没有肢体，没有轮廓，没有精妙的线条与优雅的形状，没有对美的肉体的崇拜，没有诗意的擭抱——有教养的恋人们在擭抱里假想爱抚的手正漫游于天上的丘峦与魔谷——没有——
+**埃克拉西娅**：没有肢体，没有轮廓，没有精妙的线条与优雅的形状，没有对美的肉体的崇拜，没有诗意的拥抱——有教养的恋人们在拥抱里假想爱抚的手正漫游于天上的丘峦与魔谷——没有——
 **阿西斯**：*（厌恶地打断。）*你这心思多不近人情，埃克拉西娅！
 **埃克拉西娅**：不近人情！
 **阿西斯**：对：不近人情。你怎么不去爱上一个人？
@@ -12027,7 +11849,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **埃克拉西娅**：哦！我崇拜过你，你这蠢牛，直到发现你不过是一头牲口。
 **阿西斯**：我也为你出尽了洋相，直到发现你不过是一位艺术家。你赏识我的轮廓！照阿吉拉克斯的说法，我是可塑的。在你眼里我不是人：我是件杰作，投你所好、娱你感官。你的趣味与感官，把你体内生命的直接冲动盖死了。因为我只在乎我们共有的生命，一头扎向它，而你在那儿把我的四肢唤作种种雅名，把我测绘成山呀谷呀什么的，腻烦死我——你就叫我牲口。好啊，我就是牲口，如果你们管活人叫牲口。
 **埃克拉西娅**：用不着解释。是你拒不风雅。我尽了全力，要把你那些史前的冲动，抬升到美的层面、想象的层面、浪漫、诗、艺术的层面，抬升到——
-**阿西斯**：这些东西各安其位、各行其是，都很好。可它们不是爱。它们是对爱的不自然的擞假。爱是一件简单的事，也是一件深的事：它是生命的行动，不是幻象。艺术才是幻象。
+**阿西斯**：这些东西各安其位、各行其是，都很好。可它们不是爱。它们是对爱的不自然的掺假。爱是一件简单的事，也是一件深的事：它是生命的行动，不是幻象。艺术才是幻象。
 
 ===Original===
 
@@ -12071,25 +11893,25 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**阿吉拉克斯**：这话错了。雕像总会活过来。今日的雕像，就是下一次孵育的男女。我把大理石的人像举到母亲面前，说：“这是你必须照抄的范本。”我们看到什么，便生养什么。谁也不许胆敢在艺术里造一件他不肯让它存在于生命中的东西。
+**阿吉拉克斯**：这话错了。雕像总会活过来。今日的雕像，就是下一次孵育的男女。我把大理石的人像举到母亲面前，说：「这是你必须照抄的范本。」我们看到什么，便生养什么。谁也不许胆敢在艺术里造一件他不肯让它存在于生命中的东西。
 **马泰卢斯**：是：这一层我全经过。可你自己不也放弃了美的宁芙与少年，塑起老古董来。而老古董之无艺术性，埃克拉西娅说得对。他们无艺术性得可以。
 **埃克拉西娅**：*（得意扬扬。）*啊！我们最伟大的艺术家替我作了证。多谢，马泰卢斯。
 **马泰卢斯**：身体到头来总归叫人腻。唯有思想始终美、始终有趣，因为思想就是生命。这恰恰也是这位老先生与这位老太太心里想的。
-**女古董**：正是。
-**男古董**：不错。
-**新生儿**：*（对男古董。）*可你们总不能什么都不是呀。你们想变成什么？
-**男古董**：一个涡旋。
+**女长者**：正是。
+**男长者**：不错。
+**新生儿**：*（对男长者。）*可你们总不能什么都不是呀。你们想变成什么？
+**男长者**：一个涡旋。
 **新生儿**：一个什么？
-**女古董**：一个涡旋。我起初便是一个涡旋：为何不能终了也是一个涡旋？
+**女长者**：一个涡旋。我起初便是一个涡旋：为何不能终了也是一个涡旋？
 **埃克拉西娅**：哦！原来你们这些老人是涡旋派。
 **阿西斯**：可生命若就是思想，没有头你们活得成吗？
-**男古董**：如今多半不成。可史前人以为没有尾巴活不成。我没有尾巴照样活。为何没有头就活不成？
+**男长者**：如今多半不成。可史前人以为没有尾巴活不成。我没有尾巴照样活。为何没有头就活不成？
 **新生儿**：什么是尾巴？
-**男古董**：一种习惯，你们的祖先把它戒掉了。
-**女古董**：如今我们谁也不信，这整副血肉的机器是必需的。它会死。
-**男古董**：它把我们囚在这颗小小的行星上，不许我们遨游群星。
+**男长者**：一种习惯，你们的祖先把它戒掉了。
+**女长者**：如今我们谁也不信，这整副血肉的机器是必需的。它会死。
+**男长者**：它把我们囚在这颗小小的行星上，不许我们遨游群星。
 **阿西斯**：可涡旋也得旋在什么东西里呀。没有水便没有漩涡；没有气体，或分子、原子、离子、电子或随便什么，便没有涡旋——总不能什么都没有。
-**男古董**：不：涡旋不是水，不是气，也不是原子：它是驾驭这些东西的一种力。
+**男长者**：不：涡旋不是水，不是气，也不是原子：它是驾驭这些东西的一种力。
 
 ===Original===
 
@@ -12135,25 +11957,25 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 
 ===Chinese===
 
-**女古董**：身体本是涡旋的奴隶；可奴隶成了主人；我们必须从那暴政下解放出来。难堪的正是这东西，*（指着自己的身体）*这血肉骨殖和其余的一切。连史前人也梦见过他所谓星光体，还问：谁能救他脱离这取死的身体。
+**女长者**：身体本是涡旋的奴隶；可奴隶成了主人；我们必须从那暴政下解放出来。难堪的正是这东西，*（指着自己的身体）*这血肉骨殖和其余的一切。连史前人也梦见过他所谓星光体，还问：谁能救他脱离这取死的身体。
 **阿西斯**：*（显然招架不住。）*我要是你，就不多想这个。人总得保持清醒，晓得吧。
-**男古董**：孩子们，我们在你们这儿待得太久了。我们该走了。
+**男长者**：孩子们，我们在你们这儿待得太久了。我们该走了。
 **阿吉拉克斯**：不客气。
-**女古董**：我们也腻烦。你们看，孩子们，我们非得把话讲得极粗，才能叫你们听懂。
-**男古董**：只怕讲得也未必成。
+**女长者**：我们也腻烦。你们看，孩子们，我们非得把话讲得极粗，才能叫你们听懂。
+**男长者**：只怕讲得也未必成。
 **斯特雷丰**：承蒙二位肯来同我们说话，多谢。
 **埃克拉西娅**：其余的老古董为什么从不来陪陪我们？
-**女古董**：他们办不到。他们忘了怎么说话；怎么读书；甚至忘了怎么按你们的方式思想。我们彼此不用那方式交流，也不像你们那样感知世界。
-**男古董**：我觉得把你们的语言撑下去，越来越吃力。再过一两个世纪，就撑不住了。得换一位年轻些的牧人来接我。
+**女长者**：他们办不到。他们忘了怎么说话；怎么读书；甚至忘了怎么按你们的方式思想。我们彼此不用那方式交流，也不像你们那样感知世界。
+**男长者**：我觉得把你们的语言撑下去，越来越吃力。再过一两个世纪，就撑不住了。得换一位年轻些的牧人来接我。
 **阿西斯**：见到二位我们自然高兴；不过话说回来，若实在辛苦，我们自己也能对付，晓得的。
-**女古董**：告诉我，阿西斯：你可曾想过，自己或许要活上几千年？
+**女长者**：告诉我，阿西斯：你可曾想过，自己或许要活上几千年？
 **阿西斯**：哦，别提这个。我很清楚，凡是明白人所谓的活着，我统共只有四年；其中三年半已经过去了。
 **埃克拉西娅**：您别见怪；可实在说，当老古董不能算活着。
 **新生儿**：*（几乎落泪。）*哦，我们的命这样短，可怕极了！我受不住。
 **斯特雷丰**：这件事我早拿定主意了。等我三岁零五十个星期，我就遇上我的致命意外。而且它不会是意外。
-**男古董**：这个话题我们烦透了。我该走了。
+**男长者**：这个话题我们烦透了。我该走了。
 **新生儿**：什么是累？
-**女古董**：照看孩子的惩罚。再会。
+**女长者**：照看孩子的惩罚。再会。
 **众人**：哦嚯！*（如释重负，齐声长叹。）*
 
 ===Original===
@@ -12210,7 +12032,7 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **阿吉拉克斯**：见老了吧，马泰卢斯？
 **马泰卢斯**：唉，玩偶我已了断；我也不再嫉妒你。这看着像到头了。两个钟头的睡眠，我够了。只怕我开始觉得你们全都相当无聊了。
 **斯特雷丰**：我知道。我的姑娘今早走了。她好几个星期没睡。而且她觉得数学比我有趣。
-**马泰卢斯**：有句史前的话，从一位著名的女教师传到我们手里。她说：“撇下女人；去研究数学。”那是一部失传经文仅存的残篇，经文名叫《圣奥古斯丁忏悔录，英国食烟客》。那原始野人必是位了不起的女人，说一句话，三万个世纪后还活着。我也要撇下女人，研究数学了，它被我荒疏得太久。别了，孩子们，我的老玩伴。我几乎希望自己能对离别伤一伤怀；可冷冰冰的事实是：你们叫我腻烦。别生我的气：早晚轮到你们。*（他肃然走进树丛，隐没。）*
+**马泰卢斯**：有句史前的话，从一位著名的女教师传到我们手里。她说：「撇下女人；去研究数学。」那是一部失传经文仅存的残篇，经文名叫《圣奥古斯丁忏悔录，英国食烟客》。那原始野人必是位了不起的女人，说一句话，三百个世纪后还活着。我也要撇下女人，研究数学了，它被我荒疏得太久。别了，孩子们，我的老玩伴。我几乎希望自己能对离别伤一伤怀；可冷冰冰的事实是：你们叫我腻烦。别生我的气：早晚轮到你们。*（他肃然走进树丛，隐没。）*
 **阿吉拉克斯**：一代宗师去了。多了不起的雕刻家！如今，没了！就像他亲手砍掉了自己的双手。
 **新生儿**：哦，你们也会像他离开你们那样，全都离开我吗？
 **埃克拉西娅**：决不。我们发过誓。
@@ -12297,17 +12119,17 @@ At the first full close they clap their hands to stop **the musicians**, who rec
 **斯特雷丰**：不。我的心碎了。*（他走进庙中。）*
 **埃克拉西娅**：非得我独守这一夜？*（她环顾四周想另寻伴侣；可人都散尽了。）*说到底，我想象得出一位情人，比你们谁都高贵。*（她走进庙中。）*
 **一个女人的声音**：*（在树丛中。）*那是谁？
-**亚当（Adam）**：亚当的幽魂，人类的始父。你是谁？
-**那声音**：夏娃（Eve）的幽魂，人类的始母。
+**亚当**：亚当的幽魂，人类的始父。你是谁？
+**那声音**：夏娃的幽魂，人类的始母。
 **亚当**：出来吧，妻子；现身让我看看。
 **夏娃**：*（在树丛近旁现身。）*我在这儿，丈夫。你很老了。
 **一个声音**：*（在山中。）*哈！哈！哈！
 **亚当**：谁在笑？谁敢笑亚当？
 **夏娃**：谁忍心笑夏娃？
-**那声音**：该隐（Cain）的幽魂，头一个孩子，头一个杀人者。*（他在两人之间现身；他一现身，响起一阵经久的嘘声。）*谁敢嘘该隐，死亡之主？
-**一个声音**：蛇（the Serpent）的幽魂，它生在亚当之前、夏娃之前，教会了他们如何生出该隐。*（她现身，盘在树间。）*
+**那声音**：该隐的幽魂，头一个孩子，头一个杀人者。*（他在两人之间现身；他一现身，响起一阵经久的嘘声。）*谁敢嘘该隐，死亡之主？
+**一个声音**：蛇的幽魂，它生在亚当之前、夏娃之前，教会了他们如何生出该隐。*（她现身，盘在树间。）*
 **一个声音**：还有一位，来得比蛇更早。
-**蛇**：那是莉莉丝（Lilith）的声音，父与母在她身上原为一体。万福，莉莉丝！
+**蛇**：那是莉莉丝的声音，父与母在她身上原为一体。万福，莉莉丝！
 **莉莉丝**：我受了不可言说的苦；我把自己撕作两半；我丢了自己的性命，才用我这一具血肉，造出这一双：男人和女人。如今落得这般结果。你怎么看，亚当，我的儿？
 
 ===Original===
@@ -12350,4 +12172,4 @@ I say, let them dread, of all things, stagnation; for from the moment I, Lilith,
 
 ===Chinese===
 
-我要说：万物之中，叫他们最怕停滞；因为从莉莉丝对他们失去希望与信心的那一刻起，他们便注定了。在那希望与信心里，我容他们活了一瞬；那一瞬里，我已许多次饶过他们。可比他们强大得多的造物，也曾扼杀希望与信心，从地上灭绝；我未必永远饶他们。我是莉莉丝：我把生命带进力量的漩涡，逼我的仇敌——物质——服从一个活的灵魂。可我奴役生命的仇敌时，也把他变成了生命的主人；一切奴役的结局都是如此；如今我将看见奴隶得释放、仇敌得和解，那漩涡化为全生命而无物质。这些自称老古董的婴孩既正伸手够向它，我便仍对他们忍耐；虽然我深知，他们一旦得着，便要与我合一，取我而代，莉莉丝将只是一则失了意义的传说与歌谣。唯独生命没有尽头；它的百万座星厦，虽有许多空着、许多尚未筑起，它辽阔的疆域虽还是一片难堪的荒漠，我的种子终有一日要充满它，把它的物质驾驭到极边极际。至于再往外还有什么，莉莉丝的眼力太短。有“再往外”在，就够了。*（她隐去。）*
+我要说：万物之中，叫他们最怕停滞；因为从莉莉丝对他们失去希望与信心的那一刻起，他们便注定了。在那希望与信心里，我容他们活了一瞬；那一瞬里，我已许多次饶过他们。可比他们强大得多的造物，也曾扼杀希望与信心，从地上灭绝；我未必永远饶他们。我是莉莉丝：我把生命带进力量的漩涡，逼我的仇敌——物质——服从一个活的灵魂。可我奴役生命的仇敌时，也把他变成了生命的主人；一切奴役的结局都是如此；如今我将看见奴隶得释放、仇敌得和解，那漩涡化为全生命而无物质。这些自称老古董的婴孩既正伸手够向它，我便仍对他们忍耐；虽然我深知，他们一旦得着，便要与我合一，取我而代，莉莉丝将只是一则失了意义的传说与歌谣。唯独生命没有尽头；它的百万座星厦，虽有许多空着、许多尚未筑起，它辽阔的疆域虽还是一片难堪的荒漠，我的种子终有一日要充满它，把它的物质驾驭到极边极际。至于再往外还有什么，莉莉丝的眼力太短。有「再往外」在，就够了。*（她隐去。）*

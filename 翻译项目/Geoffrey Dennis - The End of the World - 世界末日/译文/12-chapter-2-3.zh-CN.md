@@ -67,20 +67,33 @@ It could hardly be otherwise. The very ways being guesses, so much the more so t
 The broad result is not affected. It is unequivocal. Comet, Fire and Crash, the three accidents﻿—which, being the least precisely predictable, cannot be refused therefore the theoretical possibility of coming soon﻿—manage all three together to reach a paltry 4 percent. No less than 96 percent is shared by Water, Drought and Cold, which should come upon us in a far future only. Drought-Cold, the composite end, that according to almost all latter-day conjecture, we are bound for, is, according to almost all present-day assessment, not less than thousands of millions of years away. The answer to When? as based on the answers to How? puts early consummation beyond the pale of all human plausibility.
 
 ===Chinese===
+
 ---
 
 第四，也是最根本的一条，建立在对种种终结方式的逐一考量之上。「何时？」的一个遥远答案，由概率从「如何？」的各个答案里推演出来。这些方式里最可能的，多半正是最遥远的。
 
 给每种终结之途分派它的或然百分比：
 
-世界终结的方式　　或然百分比
+世界终结的方式
+或然百分比
 
-彗星　　1
-烈火　　2
-洪水　　1
-干旱　　15
-寒冷　　80
-相撞　　1
+彗星
+1
+
+烈火
+2
+
+洪水
+1
+
+干旱
+15
+
+寒冷
+80
+
+相撞
+1
 
 这是一张很不能令人满意的表。为了避免小数，从科学家的观点看，分给他认为最不可能的那些方式的分数，无疑在比例上失之过多。暂且不问人类之终与地球之终的区分——凡二者有出入之处，这些数字一律适用于前者——碰撞于是一分，而不是（比如说）九十九分。超自然的终结，上帝，被排除在外，因为它不受自然百分比的辖制。所有数字都纯属武断。譬如烈火，在眼下这个当口——太阳的年龄、构造与自我更新之源正是特别可疑、特别多争——就尤其无从估量。寒冷与干旱其实是一回事。洪水几乎值不上一个零头。彗星则是耸人听闻的空话。……这是一张很不能令人满意的表。
 
@@ -280,6 +293,7 @@ Being built on the quicksands of contemporary speculation, the far-off dogma may
 Till then why not trust the naturalists? They tell so little. Not what the world is, nor where its first substance first came from, nor what the men upon it are or mean; only when this globe as real in the way they suppose, and when life upon it as the physical thing they describe, may, with most fantastic margin for error, be guessed﻿—may appear﻿—to disappear.
 
 ===Chinese===
+
 世界将延续一万亿年
 
 这又怎样？我们这份长寿，有什么下文？
@@ -292,7 +306,7 @@ Till then why not trust the naturalists? They tell so little. Not what the world
 
 这条远期的教义既然建立在当代思辨的流沙上，当然明天就可能崩塌。科学正为自己锻造多维的甲胄，将被它窒息；正陷进数学的罗网，将被它勒死；到那时，科学将骤然被看破——于看不见之中被看破——原来是一场梦，在上帝的实在之外。于是它的展期将被撤销，一幅或希望、或绝望、或两者皆非的新异象将被揭示出来。
 
-在那之前，为什么不信赖自然学家们呢？他们讲的这样少。不讲世界是什么，不讲它的原初物质最初从何而来，不讲世上的人是什么、有何深意；只讲这颗地球——在他们设想为实在的那种意义上的实在——与它上面的生命——作为他们所描述的那种物理之物的生命——可能在什么时候，带着最异想天开的误差余地，被猜测——被显得——要消失。
+在那之前，为什么不信赖自然学家们呢？他们讲的这样少。不讲世界是什么，不讲它的原初物质最初从何而来，不讲世上的人是什么、有何深意；只讲这颗地球——在他们设想为实在的那种意义上的实在——与它上面的生命——作为他们所描述的那种物理之物的生命——可能在什么时候，带着最异想天开的误差余地，被猜测——或显象为——终将消失。
 
 ===Original===
 ---

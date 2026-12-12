@@ -8,7 +8,8 @@ Sullenbode’s naked skin glowed softly through the darkness, but the clothed pa
 ===Original===
 Corpang spoke out of the night. “She looks like an evil spirit filled with deadliness.”
 ===Chinese===
-科尔潘从夜色里开了口。 “她看上去像个浑身浸透杀机的恶灵。”
+
+科尔潘从夜色里开了口。“她看上去像个浑身浸透杀机的恶灵。”
 
 ===Original===
 “It was like deliberately kissing lightning.”

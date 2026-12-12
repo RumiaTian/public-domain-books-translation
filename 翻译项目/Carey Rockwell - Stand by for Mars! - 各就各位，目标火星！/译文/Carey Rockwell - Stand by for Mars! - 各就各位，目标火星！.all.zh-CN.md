@@ -70,11 +70,12 @@ McKenny turned quickly to see what effect he had created on the others. The line
 “Yes, sir!”
 McKenny walked down the line and across the platform to an open teleceiver booth. The ranks were quiet and motionless, and as he made his call, McKenny smiled. Finally, when the tension seemed unbearable, he roared, “At ease!” and closed the door of the booth.
 ===Chinese===
+
 “哼，要再让我逮到你违抗军令，你就别想成材！”
 麦肯尼倏地转身，看看自己在旁人身上收到了什么效果。一张张茫茫然的脸让他心满意足：拿学员杀一儆百的老把戏，又灵了。他转回身面对科贝特。
 “我现在没给你记过的唯一缘故，是你还不算正式的太空学员——宣过学院誓词，才算数！”
 “是，长官！”
-麦肯尼顺着队列走过去，穿过站台，来到一间敞开式视讯亭前。队列安安静静，一动不敢动。麦肯尼通话的时候，嘴角始终挂着笑。等这口紧张劲儿快要绷断，他才吼一嗓子：“稍息！”随手关上了亭门。
+麦肯尼顺着队列走过去，穿过站台，来到一间敞开式视讯机亭（teleceiver booth）前。队列安安静静，一动不敢动。麦肯尼通话的时候，嘴角始终挂着笑。等这口紧张劲儿快要绷断，他才吼一嗓子：“稍息！”随手关上了亭门。
 
 ===Original===
 The ranks melted immediately and the boys fell into chattering clusters, their voices low, and they occasionally peered over their shoulders at Corbett as if he had suddenly been stricken with a horrible plague.
@@ -96,11 +97,12 @@ Reasoning that since the gravity of Venus was considerably less than that of Ear
 It had been a cheap trick, but no one had wanted to challenge the sharpness of Manning’s tongue and come to Astro’s rescue. Tom had wanted to, but refrained when he saw that Astro didn’t mind.
 Finishing his conversation on the teleceiver, McKenny stepped out of the booth and faced the boys again.
 ===Chinese===
+
 汤姆想起的是昨天夜里：来自太阳系联盟四面八方的交通线接力不断，把男孩们一批批卸在原子城中央车站，他们要从那里登上单轨特快，跑完奔赴太空学院的最后一程。
 据汤姆记忆，曼宁就是趁那个金星大块头心眼实，哄他替自己扛行李。
 他一套一套地论证：金星引力比地球小得多，所以阿斯特罗得多压点分量，才走得稳当。
 这把戏实在下作，可谁也不想领教曼宁那条毒舌，去给阿斯特罗解围。汤姆本想出头，可见阿斯特罗自己并不在意，也就忍住了。
-麦肯尼打完视讯电话，跨出亭子，重新面向男孩们。
+麦肯尼打完视讯机通话，跨出亭子，重新面向男孩们。
 
 ===Original===
 “All right,” he bawled. “They’re all set for you at the Academy! Pick up your gear and follow me!” With a quick light step, he hopped on the rolling slidewalk at the edge of the platform and started moving away.
@@ -160,9 +162,10 @@ His face suddenly crimson, McKenny spluttered, searching for a ready answer, the
 “What are you all standing around for?” he roared. “Get your gear and yourselves over on that slidewalk! Blast!” He turned once again to the rolling platform. Manning smiled at Astro and hopped nimbly onto the slidewalk after McKenny, leaving his luggage in a heap in front of Astro.
 “And be careful with that small case, Astro,” he called as he drifted away.
 ===Chinese===
+
 “是啊，”罗杰不慌不忙地答道，“自己的行李我自然拎得动。我只是想，金星来的这位候补生兴许肯搭把手，仅此而已。我万万没想到，区区一点同袍情谊，竟会让他成了众矢之的。”他越过麦肯尼，朝其他男孩瞟了一眼，又轻声补上一句：“再说，同袍情谊正是太空学院的精义，长官，难道不是吗？”
 麦肯尼的脸腾地涨成紫红，支支吾吾，一时找不出句现成的回话，猛地扭过头去。
-“你们杵在这儿干什么？”他咆哮道，“抄起行李，连人一起给我上那条移动步道！见鬼！”他再次转向那座滚动的平台。曼宁朝阿斯特罗一笑，轻巧地跃上步道，跟在麦肯尼身后飘然而去，把行李撂成一大堆，堆在阿斯特罗脚前。
+“你们杵在这儿干什么？”他咆哮道，“抄起行李，连人一起给我上那条移动步道！见鬼！”他再次转向那座滚动的平台。曼宁朝阿斯特罗一笑，轻巧地跃上移动步道，跟在麦肯尼身后飘然而去，把行李撂成一大堆，堆在阿斯特罗脚前。
 “那只小箱子可要当心点儿，阿斯特罗，”他随着步道渐行渐远，扬声喊道。
 
 ===Original===
@@ -227,7 +230,8 @@ Mouths open, eyes popping, the cadet candidates stood rooted in their tracks and
 “Pull in your eyeballs!” McKenny’s voice crackled over the receding thunder. “You’ll fly one of those firecrackers some day. But right now you’re *Earthworms*, the lowest form of animal life in the Academy!”
 As the boys snapped to attention again, Tom thought he caught a faint smile on Cadet Herbert’s face as he stood to one side waiting for McKenny to finish his tirade. Suddenly he snapped his back straight, turned sharply and stepped through the wide doors of the building. Quickly the double line of boys followed.
 ===Chinese===
-男孩们跳下步道。一名学员迎向麦肯尼，低声说了几句——那一身鲜蓝，汤姆认得，是高年级学员队的正式制服。准尉转身面向等候的人群，干脆利落地下令。
+
+男孩们跳下移动步道。一名学员迎向麦肯尼，低声说了几句——那一身鲜蓝，汤姆认得，是高年级学员队的正式制服。准尉转身面向等候的人群，干脆利落地下令。
 “两人一行，跟着赫伯特学员（Cadet Herbert）进去，他会给你们分宿舍。洗澡，刮脸——要是非刮不可、而且脸上真找得到可刮的东西的话——再换上发给你们的制服。十五点整，准备宣立学院誓词。”他顿了顿，瞥一眼高年级学员；对方竖起三根手指，“也就是下午三点。都清楚了吗？点火升空——出发！”
 男孩们刚要挪步，远处骤然炸开一声轰鸣。响声不断扩张，滚过环抱太空学院的群山，又隆隆碾过绿草如茵的四方广场，声波一层压着一层震颤，直到整片空气都簌簌发抖。
 学员候补生们张着嘴，瞪圆了眼，钉在原地怔怔地望：远处，一艘细长的针形飞船正颤巍巍地栖在一根火柱上，随即猛然射向天际，倏地不见了。
@@ -327,7 +331,8 @@ Tom, Astro, and Philip Morgan stepped on the slidestairs and began their spirali
 “New Chicago,” replied Tom. “Name’s Tom Corbett. And this is Astro.”
 “Hiya.” Astro stuck out a big paw and grinned his wide grin. “I guess you heard. Astro’s all the name I’ve got.”
 ===Chinese===
-“单轨列车站那一出，我可全看见了。”42-D区的第三名成员倚着移动带的栏杆，慢条斯理地说，“以月球环形山起誓，曼宁那家伙，可真是个一等一的滑头。”
+
+“单轨列车站那一出，我可全看见了。”42-D 区的第三名成员倚着移动带的栏杆，慢条斯理地说，“以月球环形山起誓，曼宁那家伙，可真是个一等一的滑头。”
 “这我们自个儿已经领教过了。”阿斯特罗闷声闷气地说。
 “喂，既然往后大伙儿同睡一间屋，不如趁早互相认认人。我叫菲尔·摩根，佐治亚来的。你们几位打哪儿来？”
 “新芝加哥。”汤姆答道，“我叫汤姆·科贝特。这位是阿斯特罗。”
@@ -369,9 +374,10 @@ The members of Section 42-D looked at Roger questioningly.
 “Sure you have—plenty. I’d hop off and take a look myself but I’ve got to get this junk ready to ship home.” He indicated the pile of bags in front of him.
 “Aw, come on, Tom, let’s take a look!” urged Astro. “They have the old *Space Queen* in here, the first ship to clear Earth’s gravity. Boy, I’d sure like to see her!” Without waiting for the others to agree, the huge candidate stepped off the slidestairs.
 ===Chinese===
+
 “不知道咱们能不能下去瞧瞧？”阿斯特罗问。
 “当然能。”罗杰说，“实际上，学院条例白纸黑字：每名学员须在一周之内，遍览太空博物馆的全部展品。”
-42-D区的几位狐疑地望着罗杰。
+42-D 区的几位狐疑地望着罗杰。
 “咱们未必来得及吧。”汤姆满腹狐疑。
 “来得及——绰绰有余。要不是得把这堆破烂归置好寄回家去，我都想跳下去开开眼。”他朝脚前那堆行李扬了扬下巴。
 “哎呀，走吧汤姆，去瞧一眼嘛！”阿斯特罗催促道，“这儿陈着老「太空女王号」呢——头一艘挣脱地球引力的船。乖乖，我可真想见见她！”不等旁人答话，大个子候补生一脚踏下了移动楼梯。
@@ -531,9 +537,10 @@ Turning abruptly, she stood beside a round desk in the well of an amphitheater, 
 
 “We will now begin your classification tests,” she said. “You will receive one of these tubes. Inside, you will find four sheets of paper. You are to answer all the questions on each paper and place them back in the tube. Take the tube and drop it in the green outline slot in this wall.”
 ===Chinese===
+
 整整一小时十分钟之后，七点整，42-D 小队的三名成员和其余身穿绿制服的学员一起，立正站在琼·戴尔博士（Dr. Joan Dale）面前。
 
-等喝倒彩声和口哨声平息下去，漂亮、利落、一身太阳警卫队金黑制服的戴尔博士抬起手，示意学员们坐下。
+等起哄声和口哨声平息下去，漂亮、利落、一身太阳警卫队金黑制服的戴尔博士抬起手，示意学员们坐下。
 
 “对你们刚才那——”她顿了顿，嫣然一笑，接着说道，“那番热情洋溢的欢迎，我的回答只有简简单单一句话——谢谢。不过下不为例。这里是太空学院——不是小学！”
 
@@ -927,7 +934,8 @@ And then, for the first time, Tom saw the hard little spaceman smile.
 
 He snapped his back straight, gave the three startled boys a crisp salute, executed a perfect about-face and marched out of the room.
 ===Chinese===
-“收起你那套火箭废气，曼宁。”迈克没好气地说。他瞥了一眼门上方的时钟。“离午饭还有一个小时四十五分钟。我建议你们到学院里走走，熟悉熟悉各座楼房的布局。”
+
+“收起你那套火箭废渣，曼宁。”迈克没好气地说。他瞥了一眼门上方的时钟。“离午饭还有一个小时四十五分钟。我建议你们到学院里走走，熟悉熟悉各座楼房的布局。”
 
 接着，汤姆头一回看见这个硬邦邦的小个子太空人笑了。
 
@@ -1088,13 +1096,14 @@ Joan Dale held the distinction of being the first woman ever admitted into the S
 
 Now facing the problem of personality adjustment in Unit 42-D, she sat across the desk from her childhood friend, Steve Strong, and frowned.
 ===Chinese===
-「我真是不明白，琼，」史蒂夫·斯特朗上校说着，把手里的报告丢到圆形办公桌上。「科贝特、曼宁和阿斯特罗三个人的心理图谱（psychograph）咬合得就像齿轮一样。可偏偏——」
+
+“我真是不明白，琼，”史蒂夫·斯特朗上校说着，把手里的报告丢到圆形办公桌上。“科贝特、曼宁和阿斯特罗三个人的心理图谱（psychograph）咬合得就像齿轮一样。可偏偏——”
 
 这位太阳警卫队军官霍地起身，走向占据整面北墙的巨大窗户——那是一整块从高高的穹顶直抵半透明地板的整体玻璃。他隔着窗户，郁郁地俯望绿草如茵的方院，此刻几百名学员正顶着烈日在那里列队行进。
 
-「——可偏偏，」斯特朗接着说，「整整三个星期了，每天早上麦肯尼都要打报告来，说他们之间总有摩擦！」
+“——可偏偏，”斯特朗接着说，“整整三个星期了，每天早上麦肯尼都要打报告来，说他们之间总有摩擦！”
 
-「我看总会磨合好的，史蒂夫，」坐在办公桌另一侧安乐椅上、一身太阳警卫队制服的漂亮姑娘答道。
+“我看总会磨合好的，史蒂夫，”坐在办公桌另一侧安乐椅上、一身太阳警卫队制服的漂亮姑娘答道。
 
 琼·戴尔享有一项殊荣：她是太阳警卫队有史以来第一位以行政工作以外的身份入队的女性。她在原子可裂变材料方面的实验，是不久前在火星举行的一次科学专题研讨会的主题。太阳系联盟五十多位顶尖科学家齐聚一堂，研讨她关于超空间驱动的最新理论，并一致认定她的构想成立。她因此获学院聘为物理学首席教席，得以使用三行星社会中最精良的实验室。
 
@@ -1113,17 +1122,18 @@ The pretty scientist smiled. “I could have told you that after one look at his
 
 “How?”
 ===Chinese===
-「这次又出什么事了？」
 
-「曼宁。」他顿了顿。「看来全是曼宁闹的！」
+“这次又出什么事了？”
 
-「你是说，三个人里数他最好斗？」
+“曼宁。”他顿了顿。“看来全是曼宁闹的！”
 
-「不——不见得。科贝特露出了成为头号太空人的苗头。还有那个大块头学员阿斯特罗，」斯特朗咧嘴一笑，一口白牙衬着他深暗的太空肤色，「我看他存心在动力甲板（power deck）上出一次操作差错都难。你知道吗，我亲眼见过他蒙着双眼把一台辅助火箭发动机装配起来！」
+“你是说，三个人里数他最好斗？”
 
-漂亮的女科学家莞尔一笑。「当初只消看一眼他的分级测验（classification test），我就能把这一点告诉你。」
+“不——不见得。科贝特露出了成为头号太空人的苗头。还有那个大块头学员阿斯特罗，”斯特朗咧嘴一笑，一口白牙衬着他深暗的太空肤色，“我看他存心在动力甲板（power deck）上出一次操作差错都难。你知道吗，我亲眼见过他蒙着双眼把一台辅助火箭发动机装配起来！”
 
-「怎么看出来的？」
+漂亮的女科学家莞尔一笑。“当初只消看一眼他的分级测验（classification test），我就能把这一点告诉你。”
+
+“怎么看出来的？”
 
 ===Original===
 “On questions concerning the power-deck operations, he was letter perfect—”
@@ -1138,15 +1148,16 @@ The pretty scientist smiled. “I could have told you that after one look at his
 
 Strong grinned sheepishly. A routine flight to Titan had misfired into open rebellion by the crew. Using a trick picked up in ancient history books of sea-roving pirates in the seventeenth century, he had joined the mutiny, gained control of the ship, sought out the ring-leaders and restored discipline.
 ===Chinese===
-「凡是涉及动力甲板操作的题目，他答得一字不差——」
 
-「其他方面呢？天体导航（astrogation）和控制甲板（control deck）？」
+“凡是涉及动力甲板操作的题目，他答得一字不差——”
 
-「他只是勉强擦线而过。可只要题目牵涉燃料、动力、能源供给，他总能给出非常切实可行的答案。」她微微一笑。「阿斯特罗在那片动力甲板上就是位艺术家，跟莉迪·塔玛尔（Liddy Tamal）在立体影剧（stereo）里演朱丽叶一个样。」
+“其他方面呢？天体导航（astrogation）和控制甲板（control deck）？”
 
-「是啊，」斯特朗若有所思。「科贝特在控制甲板上也一样。天生的直觉悟性。那孩子吸收知识，就像海绵吸水。」
+“他只是勉强擦线而过。可只要题目牵涉燃料、动力、能源供给，他总能给出非常切实可行的答案。”她微微一笑。“阿斯特罗在那片动力甲板上就是位艺术家，跟莉迪·塔玛尔（Liddy Tamal）在立体影剧（stereo）里演朱丽叶一个样。”
 
-「脑子灵光——一抓就是要领。」她又笑了。「我记得几年前，有个年轻中尉在太空里成功平息了一场哗变，晋升上校时的嘉奖令里，就写着这么一条：善于抓住要领。」
+“是啊，”斯特朗若有所思。“科贝特在控制甲板上也一样。天生的直觉悟性。那孩子吸收知识，就像海绵吸水。”
+
+“脑子灵光——一抓就是要领。”她又笑了。“我记得几年前，有个年轻中尉在太空里成功平息了一场哗变，晋升上校时的嘉奖令里，就写着这么一条：善于抓住要领。”
 
 斯特朗不好意思地咧嘴一笑。那是一次例行的土卫六（Titan）飞行，谁知出了岔子，演变成船员公然哗变。他使出一招从古代史书里十七世纪纵横海上的海盗那里学来的伎俩：假意入伙，夺取飞船控制权，揪出带头闹事的头目，恢复了纪律。
 
@@ -1163,15 +1174,16 @@ Strong threw up his hands. “Then what is it? Here we have a unit, on paper at 
 
 Suddenly a buzzer sounded, and on Steve Strong’s desk a small teleceiver screen glowed into life. Gradually the stern face of Commander Walters emerged.
 ===Chinese===
-「那曼宁呢，」斯特朗问，「曼宁是怎么回事？」
 
-「那是我在学院见过的最硬、最亮的头脑之一。他的脑子像副钢打捕兽夹，咬住就绝不松口。」
+“那曼宁呢，”斯特朗问，“曼宁是怎么回事？”
 
-「那么，你觉得他胡闹，是因为科贝特挂着小队队长的名义头衔？他是不是觉得，控制甲板上那个指挥学员（command cadet）本该是他，而不是科贝特？」
+“那是我在学院见过的最硬、最亮的头脑之一。他的脑子像副钢打捕兽夹，咬住就绝不松口。”
 
-「不，」戴尔博士答道，「根本不是。我敢肯定，分级测验里那些控制甲板和指挥题，他是故意答错的。他专攻天体导航、通信和信号雷达，一心想去雷达甲板（radar deck）。为了拿到那个职位，他交上的那份答卷，是我读过的学员答卷里最出色的一份。」
+“那么，你觉得他胡闹，是因为科贝特挂着小队队长的名义头衔？他是不是觉得，控制甲板上那个指挥学员（command cadet）本该是他，而不是科贝特？”
 
-斯特朗两手一摊。「那到底是为啥？咱们这个小队，至少在纸面上能坐头把交椅。头脑、经验、学识，配搭得恰到好处，样样不缺。结果呢？摩擦！」
+“不，”戴尔博士答道，“根本不是。我敢肯定，分级测验里那些控制甲板和指挥题，他是故意答错的。他专攻天体导航、通信和信号雷达，一心想去雷达甲板（radar deck）。为了拿到那个职位，他交上的那份答卷，是我读过的学员答卷里最出色的一份。”
+
+斯特朗两手一摊。“那到底是为啥？咱们这个小队，至少在纸面上能坐头把交椅。头脑、经验、学识，配搭得恰到好处，样样不缺。结果呢？摩擦！”
 
 突然，蜂鸣器响了，史蒂夫·斯特朗桌上一台小小的视讯机屏幕亮了起来。沃尔特斯指挥官那张严峻的脸渐渐浮现。
 
@@ -1188,17 +1200,18 @@ Suddenly a buzzer sounded, and on Steve Strong’s desk a small teleceiver scree
 
 “No, sir!” said Strong quickly. “Don’t do that!”
 ===Chinese===
-「抱歉打扰你，史蒂夫。能抽出一分钟吗？」
 
-「当然可以，指挥官，」斯特朗答道。「出什么事了吗？」
+“抱歉打扰你，史蒂夫。能抽出一分钟吗？”
 
-「出大事了，史蒂夫。我一直在翻 42-D 小队的每日表现报告。」
+“当然可以，指挥官，”斯特朗答道。“出什么事了吗？”
 
-「戴尔博士和我正在议论这事呢，长官。」指挥官脸上掠过一丝如释重负的神情。
+“出大事了，史蒂夫。我一直在翻 42-D 小队的每日表现报告。”
 
-「好！在拆散这个小队之前，我想先听听你们的意见。」
+“戴尔博士和我正在议论这事呢，长官。”指挥官脸上掠过一丝如释重负的神情。
 
-「不行，长官！」斯特朗急忙说。「千万别拆！」
+“好！在拆散这个小队之前，我想先听听你们的意见。”
+
+“不行，长官！”斯特朗急忙说。“千万别拆！”
 
 ===Original===
 “Oh?” replied the commander. On the screen he could be seen settling back in his chair. “And why not?”
@@ -1213,17 +1226,18 @@ The commander interrupted. “You’re pretty sold on them, aren’t you, Steve?
 
 “Yes, sir, I am.”
 ===Chinese===
-「哦？」指挥官应了一声。屏幕上，可见他往椅背上一靠。「凭什么不拆？」
 
-「这个嘛，琼——呃——戴尔博士和我觉得，42-D 小队这帮孩子，只要不拆散，就很有潜力成为全学院最拔尖的小队，长官。」
+“哦？”指挥官应了一声。屏幕上，可见他往椅背上一靠。“凭什么不拆？”
 
-沃尔特斯把这话掂量了片刻，随后沉吟着问：「给我一条过硬的理由，说说这个小队凭什么不该淘汰。」
+“这个嘛，琼——呃——戴尔博士和我觉得，42-D 小队这帮孩子，只要不拆散，就很有潜力成为全学院最拔尖的小队，长官。”
 
-「学院需要这样的孩子，长官，」史蒂夫不绕弯子地回答。「需要他们的才智，他们的经验。他们眼下兴许是个麻烦，可只要调教得当，准能出成王牌太空人，他们会——」
+沃尔特斯把这话掂量了片刻，随后沉吟着问：“给我一条过硬的理由，说说这个小队凭什么不该淘汰。”
 
-指挥官打断了他。「你很看好他们嘛，是不是，史蒂夫？」
+“学院需要这样的孩子，长官，”史蒂夫不绕弯子地回答。“需要他们的才智，他们的经验。他们眼下兴许是个麻烦，可只要调教得当，准能出成王牌太空人，他们会——”
 
-「是的，长官，我很看好。」
+指挥官打断了他。“你很看好他们嘛，是不是，史蒂夫？”
+
+“是的，长官，我很看好。”
 
 ===Original===
 “You know, tomorrow all the units will be assigned to their personal instructors.”
@@ -1238,17 +1252,18 @@ The commander leaned forward in his chair.
 
 “You, Steve.”
 ===Chinese===
-「你知道，明天各小队就要分派专任教官了。」
 
-「是，长官。我为这个小队选定了沃尔切克中尉。他又严格又精明，我看正是干这差事的合适人选。」
+“你知道，明天各小队就要分派专任教官了。”
 
-「我不赞成，史蒂夫。沃尔切克是位好军官，换任何别的小队都毫无问题。可我认为，我们手头有个更合适的人。」
+“是，长官。我为这个小队选定了沃尔切克中尉。他又严格又精明，我看正是干这差事的合适人选。”
 
-「您属意谁呢，长官？」
+“我不赞成，史蒂夫。沃尔切克是位好军官，换任何别的小队都毫无问题。可我认为，我们手头有个更合适的人。”
+
+“您属意谁呢，长官？”
 
 指挥官在椅子里向前一倾。
 
-「你，史蒂夫。」
+“你，史蒂夫。”
 
 ===Original===
 “Me?”
@@ -1263,15 +1278,16 @@ Strong hesitated a moment. “All right, sir. I’ll do my best.”
 
 On the screen the stern lines in Commander Walters’ face relaxed and he smiled approvingly.
 ===Chinese===
-「我？」
 
-「你怎么看，琼？」
+“我？”
 
-「我也正想提同一个建议呢，指挥官，」琼笑着说。「只是我不知道史蒂夫是不是真想要这份差事。」
+“你怎么看，琼？”
 
-「那么，你怎么答复，史蒂夫？」指挥官问。「这并不是说你眼下的工作有什么不是。可你既然这么笃定 42-D 值得费这个劲，那就接手，把他们锤炼成太空人。否则，我只好淘汰他们。」
+“我也正想提同一个建议呢，指挥官，”琼笑着说。“只是我不知道史蒂夫是不是真想要这份差事。”
 
-斯特朗迟疑了片刻。「好吧，长官。我尽力而为。」
+“那么，你怎么答复，史蒂夫？”指挥官问。“这并不是说你眼下的工作有什么不是。可你既然这么笃定 42-D 值得费这个劲，那就接手，把他们锤炼成太空人。否则，我只好淘汰他们。”
+
+斯特朗迟疑了片刻。“好吧，长官。我尽力而为。”
 
 屏幕上，沃尔特斯指挥官脸上严峻的线条舒展开来，露出嘉许的笑容。
 
@@ -1288,26 +1304,28 @@ The screen blacked out abruptly and Captain Strong turned to Joan Dale, a troubl
 
 “You can do it, Steve. I know you can.” Joan moved to his side to place a reassuring hand on his arm.
 ===Chinese===
-「谢谢你，史蒂夫，」他轻声说。「我就盼着你说这句话。有情况随时报我。」
+
+“谢谢你，史蒂夫，”他轻声说。“我就盼着你说这句话。有情况随时报我。”
 
 屏幕猝然熄灭，斯特朗上校转向琼·戴尔，愁绪拧皱了眉头。
 
-「嘿，这回我可是自己往套里钻，是不是？」他喃喃道。
+“嘿，这回我可是自己往套里钻，是不是？”他喃喃道。
 
-「这差事轻松不了，史蒂夫，」她回答。
+“这差事轻松不了，史蒂夫，”她回答。
 
-「轻松！」他哼了一声，踱到窗前，怔怔地俯望楼下的方院。「我差不多宁愿去水星酷热的那一面试试着陆。比起眼下这摊子事，那都算得上冰爽！」
+“轻松！”他哼了一声，踱到窗前，怔怔地俯望楼下的方院。“我差不多宁愿去水星酷热的那一面试试着陆。比起眼下这摊子事，那都算得上冰爽！”
 
-「你做得到的，史蒂夫。我知道你做得到。」琼挪到他身边，一只安抚的手搭上他的手臂。
+“你做得到的，史蒂夫。我知道你做得到。”琼挪到他身边，一只安抚的手搭上他的手臂。
 
 ===Original===
 The Solar Guard officer didn’t answer immediately. He kept on staring at the Academy grounds and buildings spread out before him. When he finally spoke, his voice rang with determination.
 
 “I’ve got to do it, Joan. I’ve got to whip those boys into a unit. Not only for their sakes—but for the sake of the Academy!”
 ===Chinese===
+
 这位太阳警卫队军官没有立刻答话。他望着在眼前铺展开来的学院场地和楼宇，目不转睛。终于开口时，他的声音里透着铁一般的决心。
 
-「我非做到不可，琼。我非把那帮孩子锤成一支真正的小队不可。这不光为他们自己——更是为了学院！」
+“我非做到不可，琼。我非把那帮孩子锤成一支真正的小队不可。这不光为他们自己——更是为了学院！”
 
 ## IV / IV
 
@@ -1319,11 +1337,12 @@ Under this pressure the friction in Unit 42-D became greater and greater. Roger 
 Returning from a difficult afternoon of endless marching in the hot sun with the prospect of an evening of free-fall wrestling before them, the three cadets dragged themselves wearily onto the slidestairs leading to their quarters, their muscles screaming for rest.
 
 ===Chinese===
-「地球虫（Earthworm）」在太空学院生活的头三个星期，全让没完没了的体能训练和体质强化塞得满满当当——一切为了应对火箭飞行的严酷，以及遥远行星上的生活。一天十四个小时的酷烈重压，塞满了累断腰的训练和漫长的强行军，这帮小伙子当中，几乎没人还能想出比睡觉更值得向往的东西——睡觉，再多睡一会儿。
 
-在这种压力下，42-D小队里的摩擦越来越大。罗杰和阿斯特罗一刻不停地互相出言讥刺，汤姆则渐渐当起了和事佬。
+“地球虫（Earthworm）”在太空学院生活的头三个星期，全让没完没了的体能训练和体质强化塞得满满当当——一切为了应对火箭飞行的严酷，以及遥远行星上的生活。一天十四个小时的酷烈重压，塞满了累断腰的训练和漫长的强行军，这帮小伙子当中，几乎没人还能想出比睡觉更值得向往的东西——睡觉，再多睡一会儿。
 
-一个难熬的下午刚刚熬过去：烈日底下没完没了的行军，晚上还有失重摔跤在等着他们。三个学员拖着沉重的步子，把自己挪上通往宿舍的移动楼梯（slidestairs），每一条肌肉都在嘶喊着想休息。
+在这种压力下，42-D 小队里的摩擦越来越大。罗杰和阿斯特罗一刻不停地互相出言讥刺，汤姆则渐渐当起了和事佬。
+
+一个难熬的下午刚刚熬过去：烈日底下没完没了的行军，晚上还有自由落体摔跤在等着他们。三个学员拖着沉重的步子，把自己挪上通往宿舍的移动楼梯（slidestairs），每一条肌肉都在嘶喊着想休息。
 
 ===Original===
 “Another day like this,” began Astro listlessly, “and I’m going to melt down to nothing. Doesn’t McKenny have a heart?”
@@ -1337,15 +1356,16 @@ Returning from a difficult afternoon of endless marching in the hot sun with the
 “Knock it off, Astro,” said Tom wearily. The role of keeping them apart was getting tiresome.
 
 ===Chinese===
-「再这么来上一天，」阿斯特罗有气无力地开了腔，「我就要化成一滩水了。麦肯尼就没有心吗？」
 
-「没有，只有一颗小行星。」汤姆嘟囔道，「今天早上他来叫我们起床的时候，根本不知道自己差一点就要挨上一记迎面的太空靴。哦，老天！我可真是累毙了。」
+“再这么来上一天，”阿斯特罗有气无力地开了腔，“我就要化成一滩水了。麦肯尼就没有心吗？”
 
-「别抱怨了，行不行？」罗杰没好气地吼道，「你们两个太空爬虫，我一路听来的净是牢骚和怨言。」
+“没有，只有一颗小行星。”汤姆嘟囔道，“今天早上他来叫我们起床的时候，根本不知道自己差一点就要挨上一记迎面的太空靴。哦，老天！我可真是累毙了。”
 
-「罗杰，我要不是累成这样，」阿斯特罗说，「就让你尝尝真正值得抱怨的滋味——一记打歪你嘴唇的重拳！」
+“别抱怨了，行不行？”罗杰没好气地吼道，“你们两个太空爬虫，我一路听来的净是牢骚和怨言。”
 
-「住手，阿斯特罗。」汤姆疲惫地说。把他们俩隔开这个角色，越来越累人了。
+“罗杰，我要不是累成这样，”阿斯特罗说，“就让你尝尝真正值得抱怨的滋味——一记打歪你嘴唇的重拳！”
+
+“住手，阿斯特罗。”汤姆疲惫地说。把他们俩隔开这个角色，越来越累人了。
 
 ===Original===
 “The trouble with you, Astro,” pursued Roger, “is that you think with your muscles instead of your head.”
@@ -1359,15 +1379,16 @@ They had reached their quarters now and were stripping off their sweat-soaked un
 “Any problem you think I have is no problem at all,” was the cool reply.
 
 ===Chinese===
-「阿斯特罗，你的毛病，」罗杰不依不饶地追击，「就是用肌肉思考，不用脑袋。」
 
-「是啊，我知道。而你呢，脑子里装的是电子计算器。只要按一下按钮，答案就给你排得整整齐齐。」
+“阿斯特罗，你的毛病，”罗杰不依不饶地追击，“就是用肌肉思考，不用脑袋。”
+
+“是啊，我知道。而你呢，脑子里装的是电子计算器。只要按一下按钮，答案就给你排得整整齐齐。”
 
 说话间他们已经到了宿舍，正扒下被汗水浸透的制服，准备冲个痛快澡。
 
-「我说，罗杰，」阿斯特罗接着说，「你眼前有个实实在在的大麻烦。」
+“我说，罗杰，”阿斯特罗接着说，“你眼前有个实实在在的大麻烦。”
 
-「凡是你认为我有的麻烦，就根本算不上麻烦。」罗杰冷冷地回敬。
+“凡是你认为我有的麻烦，就根本算不上麻烦。”罗杰冷冷地回敬。
 
 ===Original===
 “Yes, it is,” insisted Astro. “When you’re ready for your first hop in space, you won’t be able to make it!”
@@ -1379,13 +1400,14 @@ They had reached their quarters now and were stripping off their sweat-soaked un
 Roger turned slowly and spoke to Tom without looking at him. “Close the door, Corbett!”
 
 ===Chinese===
-「就是有！」阿斯特罗寸步不让，「等你头一回要蹦上太空的时候，你根本去不成！」
 
-「为什么去不成？」
+“就是有！”阿斯特罗寸步不让，“等你头一回要蹦上太空的时候，你根本去不成！”
 
-「因为全学院找不出一顶太空头盔，罩得住你那颗充气充过了头的脑袋！」
+“为什么去不成？”
 
-罗杰缓缓转过身，眼皮都不朝汤姆抬一下：「关门，科贝特！」
+“因为全学院找不出一顶太空头盔，罩得住你那颗充气充过了头的脑袋！”
+
+罗杰缓缓转过身，眼皮都不朝汤姆抬一下：“关门，科贝特！”
 
 ===Original===
 “Why?” asked Tom, puzzled.
@@ -1399,15 +1421,16 @@ Roger turned slowly and spoke to Tom without looking at him. “Close the door, 
 “That’s a very interesting statement, Corbett!” A deep voice purred from the doorway and the three boys whirled to see Captain Strong walk into the room, his black and gold uniform fitting snugly across the shoulders betraying their latent strength. “Stand to—all of you!”
 
 ===Chinese===
-「为什么？」汤姆一头雾水。
 
-「因为我不想被人打扰。我要把那一大块金星太空废铁，拆个七零八落。」
+“为什么？”汤姆一头雾水。
 
-「遵命啊，你这个只会耍嘴皮子的臭小鬼！」阿斯特罗咆哮道。
+“因为我不想被人打扰。我要把那一大块金星太空废铁，拆个七零八落。”
 
-「喂——都给我住手！」汤姆大喝一声，纵身跳到两人中间，一把抓住阿斯特罗的胳膊。「你们俩要是再不收手，就得被学院开除，我也要跟着一起卷铺盖！见鬼，我才不要替你们俩犯的错受罪！」
+“遵命啊，你这个只会耍嘴皮子的臭小鬼！”阿斯特罗咆哮道。
 
-「这番话很有意思啊，科贝特！」一个低沉的声音慢悠悠地从门口传来。三个男孩猛地回头，只见斯特朗上校走进房间，黑金两色的制服紧紧绷在肩头，透出底下蕴藏的膂力。「立正——全体都有！」
+“喂——都给我住手！”汤姆大喝一声，纵身跳到两人中间，一把抓住阿斯特罗的胳膊。“你们俩要是再不收手，就得被学院开除，我也要跟着一起卷铺盖！见鬼，我才不要替你们俩犯的错受罪！”
+
+“这番话很有意思啊，科贝特！”一个低沉的声音慢悠悠地从门口传来。三个男孩猛地回头，只见斯特朗上校走进房间，黑金两色的制服紧紧绷在肩头，透出底下蕴藏的膂力。“立正——全体都有！”
 
 ===Original===
 As the boys quickly snapped to attention, Strong eyed them slowly and then moved casually around the room. He picked up a book, looked out of the window port, pushed a boot to one side and, finally, removed Tom’s sweat-stained uniform from a chair and sat down. The cadets held their rigid poses, backs stiff, eyes looking straight ahead.
@@ -1421,15 +1444,16 @@ As the boys quickly snapped to attention, Strong eyed them slowly and then moved
 “I—ah—don’t quite understand what you mean, sir,” stumbled Tom.
 
 ===Chinese===
+
 三个男孩唰地立正。斯特朗把他们缓缓打量了一遍，然后若无其事地在屋里踱来踱去。他拿起一本书翻了翻，朝舷窗外望了望，把一只靴子踢到一边，最后，把汤姆那身汗渍斑斑的制服从椅子上拿开，坐了下来。学员们保持着僵硬的姿势，脊背挺得笔直，两眼直视前方。
 
-「科贝特？」斯特朗厉声点名。
+“科贝特？”斯特朗厉声点名。
 
-「有，长官？」
+“有，长官？”
 
-「我刚才听到的那番小演说，是什么意思？」
+“我刚才听到的那番小演说，是什么意思？”
 
-「我——呃——不太明白您指的是什么，长官。」汤姆结结巴巴地说。
+“我——呃——不太明白您指的是什么，长官。”汤姆结结巴巴地说。
 
 ===Original===
 “I think you do,” said Strong. “I want to know what provoked you to make such a statement.”
@@ -1441,13 +1465,14 @@ As the boys quickly snapped to attention, Strong eyed them slowly and then moved
 “Yes, sir,” replied Tom slowly.
 
 ===Chinese===
-「我看你明白。」斯特朗说，「我要知道，是什么惹得你讲出这种话。」
 
-「我不想回答这个问题，长官。」
+“我看你明白。”斯特朗说，“我要知道，是什么惹得你讲出这种话。”
 
-「别跟我要滑头，科贝特！」斯特朗厉声喝道，「这个小队里发生的事，我一清二楚。曼宁和阿斯特罗，是不是摆开了架势要动手？」
+“我不想回答这个问题，长官。”
 
-「是，长官。」汤姆缓缓答道。
+“别跟我耍滑头，科贝特！”斯特朗厉声喝道，“这个小队里发生的事，我一清二楚。曼宁和阿斯特罗，是不是摆开了架势要动手？”
+
+“是，长官。”汤姆缓缓答道。
 
 ===Original===
 “All right. At ease all of you,” said Strong. The three boys relaxed and faced the officer.
@@ -1461,15 +1486,16 @@ As the boys quickly snapped to attention, Strong eyed them slowly and then moved
 “Is there something wrong with my work, sir?” Tom recognized the smooth Manning confidence begin to appear, and he wondered if Captain Strong would be taken in.
 
 ===Chinese===
-「好吧。你们全体，稍息。」斯特朗说。三个男孩这才松下来，面对着这位军官。
 
-「曼宁，你想不想在太空学院做一名出类拔萃的学员？」
+“好吧。你们全体，稍息。”斯特朗说。三个男孩这才松下来，面对着这位军官。
 
-「想，长官。」罗杰回答。
+“曼宁，你想不想在太空学院做一名出类拔萃的学员？”
 
-「那你的表现为什么一点也不像？」斯特朗问。
+“想，长官。”罗杰回答。
 
-「我的功课有什么不对吗，长官？」汤姆认出罗杰那份圆滑的自信又冒了头，心里暗想：斯特朗上校会不会上当？
+“那你的表现为什么一点也不像？”斯特朗问。
+
+“我的功课有什么不对吗，长官？”汤姆认出罗杰那份圆滑的自信又冒了头，心里暗想：斯特朗上校会不会上当？
 
 ===Original===
 “Everything’s wrong with your work,” barked Strong. “You’re too smart! Know too much!” He stopped short and then added softly with biting sarcasm, “Why do you know so much, Cadet Manning?”
@@ -1483,15 +1509,16 @@ Roger hesitated. “I’ve studied very hard. Studied for years to become a Spac
 “Tell me, Manning, do you have any ideas on life?”
 
 ===Chinese===
-「你的功课，样样都不对劲，」斯特朗吼道，「你太聪明！懂得太多！」他猛地打住，随即又压低声音补了一句，讥诮得字字见血：「学员曼宁，你为什么懂得这么多？」
 
-罗杰迟疑了一下。「我一直非常用功。为了当太空学员，我苦读了好多年。」他答道。
+“你的功课，样样都不对劲，”斯特朗吼道，“你太聪明！懂得太多！”他猛地打住，随即又压低声音补了一句，讥诮得字字见血：“学员曼宁，你为什么懂得这么多？”
 
-「只是为了当个学员，还是当个出类拔萃的学员，*并且*当一名太阳警卫队军官？」
+罗杰迟疑了一下。“我一直非常用功。为了当太空学员，我苦读了好多年。”他答道。
 
-「两样都要出类拔萃，长官。」
+“只是为了当个学员，还是当个出类拔萃的学员，*并且*当一名太阳警卫队军官？”
 
-「告诉我，曼宁，你对人生有什么见解？」
+“两样都要出类拔萃，长官。”
+
+“告诉我，曼宁，你对人生有什么见解？”
 
 ===Original===
 “That’s a pretty general question, sir. Do you mean life as a whole or a specific part of life?” They’re fencing with each other, thought Tom. He held his breath as Strong eyed the relaxed, confident cadet.
@@ -1503,13 +1530,14 @@ Roger hesitated. “I’ve studied very hard. Studied for years to become a Spac
 “Yes, sir, I have some ideas about life in space.”
 
 ===Chinese===
-「长官，这个问题可真宽泛。您是指人生整体，还是人生里某个具体的部分？」他们在过招，汤姆心想，一招一式全是试探。斯特朗打量着这个松弛而自信的学员，他屏住了呼吸。
 
-「太空人一生只该有一个念头，曼宁。这个念头，就是*太空*！」
+“长官，这个问题可真宽泛。您是指人生整体，还是人生里某个具体的部分？”他们在过招，汤姆心想，一招一式全是试探。斯特朗打量着这个松弛而自信的学员，他屏住了呼吸。
 
-「明白，长官。」罗杰答道，一缕悠远的神色浮上他的眼睛。
+“太空人一生只该有一个念头，曼宁。这个念头，就是*太空*！”
 
-「是，长官，关于太空里的人生，我确实有些想法。」
+“明白，长官。”罗杰答道，一缕悠远的神色浮上他的眼睛。
+
+“是，长官，关于太空里的人生，我确实有些想法。”
 
 ===Original===
 “I’d like to hear them!” requested Strong coldly.
@@ -1521,11 +1549,12 @@ Roger hesitated. “I’ve studied very hard. Studied for years to become a Spac
 Roger flushed and gritted his teeth. Tom could hardly keep himself from laughing. Captain Strong had scored heavily!
 
 ===Chinese===
-「我倒想听听！」斯特朗冷冷地提出要求。
 
-「很好，长官。」罗杰松开肩膀，斜倚在铺位上。「我相信，太空是人类最后的边疆——地球人的边疆。它是人类有待征服的最后疆土，是有史以来最伟大的冒险。我愿亲身投入这场冒险。」
+“我倒想听听！”斯特朗冷冷地提出要求。
 
-「谢谢你，曼宁。」斯特朗的声音比方才更冷。「不巧的是，我也识文断字。这一段，是逐字照抄乔恩·比尔克那本群星之旅著作的结尾段！」他停了停。「你就想不出一句自己的话？」
+“很好，长官。”罗杰松开肩膀，斜倚在铺位上。“我相信，太空是人类最后的边疆——地球人的边疆。它是人类有待征服的最后疆土，是有史以来最伟大的冒险。我愿亲身投入这场冒险。”
+
+“谢谢你，曼宁。”斯特朗的声音比方才更冷。“不巧的是，我也识文断字。这一段，是逐字照抄乔恩·比尔克那本群星之旅著作的结尾段！”他停了停。“你就想不出一句自己的话？”
 
 罗杰涨红了脸，咬紧牙关。汤姆差点没忍住笑出声来。斯特朗上校这一枪，正中要害！
 
@@ -1539,13 +1568,14 @@ The Solar Guard officer then turned his attention to Astro.
 “Know anything about hyperdrive?”
 
 ===Chinese===
+
 随后，这位太阳警卫队军官把注意力转向了阿斯特罗。
 
-「阿斯特罗，看在宇宙的份上，你是从哪儿冒出来的念头，觉得自己能当太阳警卫队的军官？」
+“阿斯特罗，看在宇宙的份上，你是从哪儿冒出来的念头，觉得自己能当太阳警卫队的军官？”
 
-「凡是带推力的东西，长官，没有我摆弄不了的！」阿斯特罗自信地一笑。
+“凡是带推力的东西，长官，没有我摆弄不了的！”阿斯特罗自信地一笑。
 
-「超空间驱动，你懂多少？」
+“超空间驱动，你懂多少？”
 
 ===Original===
 “Uhh—no, sir.”
@@ -1557,11 +1587,12 @@ The Solar Guard officer then turned his attention to Astro.
 There was a long moment of silence while Strong lifted one knee, swung it over the arm of his chair, and looked steadily at the two half-naked boys in front of him. He smiled lazily.
 
 ===Chinese===
-「呃——不懂，长官。」
 
-「那么，你就不是带推力的东西样样都摆弄得了——照你自己的说法！」斯特朗抢白道。
+“呃——不懂，长官。”
 
-「呃……不是，长官。」阿斯特罗应道，脸上阴云密布。
+“那么，你就不是带推力的东西样样都摆弄得了——照你自己的说法！”斯特朗抢白道。
+
+“呃……不是，长官。”阿斯特罗应道，脸上阴云密布。
 
 沉默了长长的一阵。斯特朗抬起一条腿，跨搭在椅子扶手上，目不转睛地打量着面前两个光着上身的男孩，懒洋洋地笑了。
 
@@ -1575,13 +1606,14 @@ He let that soak in while he toyed with the gleaming Academy ring on his finger.
 “Yes, sir,” replied Tom. “Your Academy graduation ring.”
 
 ===Chinese===
-「唔，区区两个地球虫，做派倒真像一对太空王牌呢！」
+
+“唔，区区两个地球虫，做派倒真像一对太空王牌呢！”
 
 他给了这句话工夫慢慢渗进去，手指捻着那枚亮闪闪的学院戒指，由着它在舷窗透进的光里闪了一下，随后褪下戒指，抛给了科贝特。
 
-「知道这是什么吗？」他问这个鬈发的学员。
+“知道这是什么吗？”他问这个鬈发的学员。
 
-「知道，长官，」汤姆答道，「您的学院毕业戒指。」
+“知道，长官，”汤姆答道，“您的学院毕业戒指。”
 
 ===Original===
 “Uh-huh. Now give it to our friend from Venus.” Tom gingerly handed Astro the ring.
@@ -1593,13 +1625,14 @@ The big cadet tried it on all of his fingers but couldn’t get it past the firs
 “Give it to Manning.”
 
 ===Chinese===
-「没错。现在，把它交给咱们这位金星来的朋友。」汤姆小心翼翼地把戒指递给阿斯特罗。
 
-「戴上试试，阿斯特罗。」斯特朗相邀道。
+“没错。现在，把它交给咱们这位金星来的朋友。”汤姆小心翼翼地把戒指递给阿斯特罗。
+
+“戴上试试，阿斯特罗。”斯特朗相邀道。
 
 这个大块头学员把戒指往每根手指上都套了一遍，却连第一道指节都过不去。
 
-「交给曼宁。」
+“交给曼宁。”
 
 ===Original===
 Roger accepted the ring and held it in the palm of his hand. He looked at it with a hard stare, then dropped it in the outstretched hand of the Solar Guard officer. Replacing it on his finger, Strong spoke casually.
@@ -1609,9 +1642,10 @@ Roger accepted the ring and held it in the palm of his hand. He looked at it wit
 Strong got up and began to pace in front of the boys.
 
 ===Chinese===
+
 罗杰接过戒指，托在掌心里，狠狠地盯了它半晌，随后丢进太阳警卫队军官伸出的手掌。斯特朗把戒指戴回手指，口气随意地开了腔：
 
-「每个小队都自己设计队戒。这样的戒指，全宇宙只有三枚。一枚正跟着山姆·琼斯（Sam Jones）的手指在太空里漂流，另一枚在艾迪·加西亚（Addy Garcia）的手指上朝群星开路。」他举起自己的手指。「这是第三枚。」
+“每个小队都自己设计队戒。这样的戒指，全宇宙只有三枚。一枚正跟着山姆·琼斯（Sam Jones）的手指在太空里漂流，另一枚在艾迪·加西亚（Addy Garcia）的手指上朝群星开路。”他举起自己的手指。“这是第三枚。”
 
 斯特朗站起身，开始在男孩们面前踱来踱去。
 
@@ -1623,11 +1657,12 @@ Strong turned to face the silent cadets.
 “Sam Jones was pretty much like you, Astro. Not as big, but with the same love for that power deck. He could always squeeze a few extra pounds of thrust out of those rockets. What he knew about astrogation and control, you could stick on the head of a pin. On long flights he wouldn’t even come up to the control deck. He just sat in the power hole singing loud corny songs about the Arkansas mountains to those atomic motors. He was a real power-deck man. But he was a *unit* man first! The only reason I’m here to tell you about it is because he never forgot the unit. He died saving Addy and myself.”
 
 ===Chinese===
-「艾迪·加西亚头一回来学院的时候，一句英语都不会讲。整整八个星期，山姆和我费死劲才弄明白他到底在说些什么。我算过，我们光是在厨房里帮厨（K.P.）就花了上百个小时，因为艾迪老是把我们搅得晕头转向。可这丝毫没让我们烦心，因为我们是一个小队。33-V小队，2338届。」
+
+“艾迪·加西亚头一回来学院的时候，一句英语都不会讲。整整八个星期，山姆和我费死劲才弄明白他到底在说些什么。我算过，我们光是在厨房里帮厨（K.P.）就花了上百个小时，因为艾迪老是把我们搅得晕头转向。可这丝毫没让我们烦心，因为我们是一个小队。33-V 小队，2338届。”
 
 斯特朗转过身，正对着鸦雀无声的学员们。
 
-「山姆·琼斯跟你像得很，阿斯特罗。块头没你大，可对那块动力甲板的痴爱一模一样。他总能从那些火箭里多挤出几磅推力来。至于天体导航和操控，他懂的那点东西，拿一枚大头针的针尖都写得下。长途飞行他连控制甲板都懒得上去，就窝在动力窝里，扯开嗓门，给那些原子发动机唱阿肯色群山的老土歌谣。他是个地地道道的动力甲板人，可他首先是个*小队*人！我今天还能站在这儿给你们讲这段往事，唯一的理由，就是他从来没有忘记过小队。他救了艾迪和我，自己却送了命。」
+“山姆·琼斯跟你像得很，阿斯特罗。块头没你大，可对那块动力甲板的痴爱一模一样。他总能从那些火箭里多挤出几磅推力来。至于天体导航和操控，他懂的那点东西，拿一枚大头针的针尖都写得下。长途飞行他连控制甲板都懒得上去，就窝在动力窝里，扯开嗓门，给那些原子发动机唱阿肯色群山的老土歌谣。他是个地地道道的动力甲板人，可他首先是个*小队*人！我今天还能站在这儿给你们讲这段往事，唯一的理由，就是他从来没有忘记过小队。他救了艾迪和我，自己却送了命。”
 
 ===Original===
 The room was still. Down the long hall, the lively chatter of other cadets could be heard as they showered and prepared for dinner. In the distance, the rumble of the slidewalks and test firing of rockets at the spaceport was dim, subdued, powerful.
@@ -1639,11 +1674,12 @@ The room was still. Down the long hall, the lively chatter of other cadets could
 Captain Strong turned away momentarily and Tom and Astro looked at Roger significantly.
 
 ===Chinese===
+
 房间里静极了。长廊深处，隐约传来别的学员冲完澡、准备吃晚饭的热闹说笑声。远处，移动步道的辘辘声和太空港上火箭试火的轰鸣若有若无，低沉、压抑，却透着一股力量。
 
-「小队是学院的脊梁骨。」斯特朗接着说，「设立小队，就是要练出三个人来，驾驭一艘太阳警卫队的火箭巡洋舰。三个人，能教会他们像一颗智慧的大脑那样去思考、去感受、去行动。三个人，互相敬重，彼此倚靠。明天，你们真正的教育就要开始了。将有人亲自督导你们、教导你们。
+“小队是学院的脊梁骨。”斯特朗接着说，“设立小队，就是要练出三个人来，驾驭一艘太阳警卫队的火箭巡洋舰。三个人，能教会他们像一颗智慧的大脑那样去思考、去感受、去行动。三个人，互相敬重，彼此倚靠。明天，你们真正的教育就要开始了。将有人亲自督导你们、教导你们。
 
-「将要摆到你们面前的那些知识，是许多人共同的心血——那些勇敢而智慧的人，当年屁股底下垫一块铁皮当飞船，尾巴上喷一股火当火箭，硬是闯过了大气层。可要是小队凝聚不成同一个人格，他们的一切成就都将付诸东流。小队必须成为同一个人格，否则它就等于不存在。小队是数百年研究与进步的终极结晶，但你们必须奋力去缔造它、去让它活下去。要么你们真心想要它，要么就卷铺盖出学院！」
+“将要摆到你们面前的那些知识，是许多人共同的心血——那些勇敢而智慧的人，当年屁股底下垫一块铁皮当飞船，尾巴上喷一股火当火箭，硬是闯过了大气层。可要是小队凝聚不成同一个人格，他们的一切成就都将付诸东流。小队必须成为同一个人格，否则它就等于不存在。小队是数百年研究与进步的终极结晶，但你们必须奋力去缔造它、去让它活下去。要么你们真心想要它，要么就卷铺盖出学院！”
 
 斯特朗上校转过身去背对他们的那一瞬，汤姆和阿斯特罗意味深长地看了罗杰一眼。
 
@@ -1657,11 +1693,12 @@ The three boys snapped to attention as the wide-shouldered captain addressed the
 He stepped to the door and paused.
 
 ===Chinese===
-「立正——！」
+
+“立正——！”
 
 三个男孩唰地并拢脚跟，宽肩膀的上校再次开口了。
 
-「从明天起，你们要学着用同一颗大脑思考，把三份智慧拧成一股，像一个人那样行动。要么你们下定决心，明天就照着做；要么去向沃尔特斯指挥官报到，申请退学。这里容不下单打独斗的个人。」
+“从明天起，你们要学着用同一颗大脑思考，把三份智慧拧成一股，像一个人那样行动。要么你们下定决心，明天就照着做；要么去向沃尔特斯指挥官报到，申请退学。这里容不下单打独斗的个人。”
 
 他走到门口，停住脚步。
 
@@ -1675,11 +1712,12 @@ The three cadets stood still, not knowing quite what to do or say. Finally Tom s
 Astro flushed, but Roger eyed Corbett coolly.
 
 ===Chinese===
-「还有一件事。把你们改造成太空人的差事，落到了我头上。我就是你们的小队指挥官。明天早上你们要是还留在这儿，我就把这当成你们的回答。你们要是觉得自己咽不下」——他顿了顿——「我要端给你们的那份苦头，那该怎么办，你们心里有数。要是留下来，你们就给我*成为*最顶尖的小队，不然就算把你们掰成两半，我也要试出个结果。小队——解……散！」话音落下，人已经不见了。
+
+“还有一件事。把你们改造成太空人的差事，落到了我头上。我就是你们的小队指挥官。明天早上你们要是还留在这儿，我就把这当成你们的回答。你们要是觉得自己咽不下”——他顿了顿——“我要端给你们的那份苦头，那该怎么办，你们心里有数。要是留下来，你们就给我*成为*最顶尖的小队，不然就算把你们掰成两半，我也要试出个结果。小队——解……散！”话音落下，人已经不见了。
 
 三个学员僵在原地，一时不知该做什么、说什么才好。末了，汤姆走到阿斯特罗和罗杰面前。
 
-「喂，」他轻声说，「二位，怎么说？现在肯不肯放过彼此了？」
+“喂，”他轻声说，“二位，怎么说？现在肯不肯放过彼此了？”
 
 阿斯特罗红了脸，罗杰却冷冷地盯住科贝特。
 
@@ -1693,13 +1731,14 @@ Astro flushed, but Roger eyed Corbett coolly.
 “But I’ll tell you this, Manning,” said Tom, following him, fighting for self-control, “I wouldn’t want to have to depend on you to save my life. And I wouldn’t want to be faced with the situation where I would have to sacrifice mine to save yours!”
 
 ===Chinese===
-「你真被那通太空空话给唬住了，汤姆？」他转身朝淋浴室走去。「你要是真被唬住了，那你比我想的还要幼稚。」
 
-「罗杰，有个人为了救另一个人的命，献出了自己的命。山姆·琼斯。我从没见过他，可我见过斯特朗上校。我相信，换作是他，也会为琼斯做同样的事。」
+“你真被那通太空废气给唬住了，汤姆？”他转身朝淋浴室走去。“你要是真被唬住了，那你比我想的还要幼稚。”
 
-「真是高尚。」罗杰在门口凉凉地评了一句。
+“罗杰，有个人为了救另一个人的命，献出了自己的命。山姆·琼斯。我从没见过他，可我见过斯特朗上校。我相信，换作是他，也会为琼斯做同样的事。”
 
-「可我得告诉你一件事，曼宁，」汤姆追着他，拼命按捺着火气，「我不愿意把自己的命交给你来救，也不愿意落到非得拿我的命去换你那条命的境地！」
+“真是高尚。”罗杰在门口凉凉地评了一句。
+
+“可我得告诉你一件事，曼宁，”汤姆追着他，拼命按捺着火气，“我不愿意把自己的命交给你来救，也不愿意落到非得拿我的命去换你那条命的境地！”
 
 ===Original===
 Roger turned and glared at Tom.
@@ -1713,13 +1752,14 @@ Roger turned and glared at Tom.
 Tom and Astro looked at each other.
 
 ===Chinese===
+
 罗杰猛地转过身，恶狠狠地瞪着汤姆。
 
-「学院规章写着，控制甲板上的人就是小队的当家人。可对如今坐在这个位子上的人，我私下自有看法！」
+“学院规章写着，控制甲板上的人就是小队的当家人。可对如今坐在这个位子上的人，我私下自有看法！”
 
-「你这话什么意思？」汤姆问。
+“你这话什么意思？”汤姆问。
 
-「意思很直白，太空小子。楼下有间健身房，*你*，或者你那位大块头朋友，我都乐意奉陪——两个一起上，或者一个一个来。」他顿了顿，一丝冷笑扭歪了嘴角。「这句话，现在就作数！」
+“意思很直白，太空小子。楼下有间健身房，*你*，或者你那位大块头朋友，我都乐意奉陪——两个一起上，或者一个一个来。”他顿了顿，一丝冷笑扭歪了嘴角。“这句话，现在就作数！”
 
 汤姆和阿斯特罗对视了一眼。
 
@@ -1731,9 +1771,10 @@ Tom and Astro looked at each other.
 Without another word, the three cadets walked out of the door.
 
 ===Chinese===
-「恐怕，」阿斯特罗慢吞吞地开了口，「跟我动手，你可占不了多少便宜，曼宁。所以，要是汤姆愿意接下让你闭上嘴这桩苦差事，那就请便吧。」
 
-「多谢，阿斯特罗，」汤姆平静地说，「这是我的荣幸。」
+“恐怕，”阿斯特罗慢吞吞地开了口，“跟我动手，你可占不了多少便宜，曼宁。所以，要是汤姆愿意接下让你闭上嘴这桩苦差事，那就请便吧。”
+
+“多谢，阿斯特罗，”汤姆平静地说，“这是我的荣幸。”
 
 三个人再没多说一句话，一齐走出了房门。
 
@@ -1828,8 +1869,9 @@ Roger shouted at him angrily, “Leave him alone!”
 “Ahhh—go blow your jets!” was Astro’s snarling reply as he bent over Tom, who was now sitting up. “Tom, are you OK?”
 
 ===Chinese===
+
 金星大个子直起身，杀气腾腾地朝罗杰的角落走去。“我叫了时间到，你还动手打他。”他咆哮道。
-“怎么，还得连你一块儿收拾，啊？”罗杰一跃而起。“行——来啊，你这一大股太空臭气！”
+“怎么，还得连你一块儿收拾，啊？”罗杰一跃而起。“行——来啊，你这一大股太空废气！”
 “等等，阿斯特罗……等等！”
 阿斯特罗猛地回身，只见汤姆有气无力地摇着头，正想用手肘撑起上身。他急忙奔回倒下的伙伴身边。
 罗杰冲他怒气冲冲地吼：“别碰他！”
@@ -1974,15 +2016,16 @@ Captain Steve Strong didn’t answer right away. He returned the salute of a Spa
 
 “Yes, I’d say so, sir. Speaking generally, of course.” Strong felt the back of his neck begin to flush as Walters kept eyeing him.
 ===Chinese===
-「怎么样，史蒂夫，一切都还顺利吗？」
+
+“怎么样，史蒂夫，一切都还顺利吗？”
 
 史蒂夫·斯特朗上校没有立刻答话。他还了对面移动步道上一名太空学员的敬礼，这才转向身旁的沃尔特斯指挥官——对方正用探询的目光打量着他。
 
-「一切都渐渐上了轨道，指挥官，」他终于开口，一副满不在乎的神气。
+“一切都渐渐上了轨道，指挥官，”他终于开口，一副满不在乎的神气。
 
-「那些『地球虫』（Earthworm）小队都渐渐收心干正事了？」沃尔特斯指挥官的语气同斯特朗一样漫不经心。
+“那些‘地球虫’（Earthworm）小队都渐渐收心干正事了？”沃尔特斯指挥官的语气同斯特朗一样漫不经心。
 
-「是，我认为是的，长官。当然，这是笼统地说。」沃尔特斯一直盯着自己，斯特朗只觉得脖子后头渐渐发起烫来。
+“是，我认为是的，长官。当然，这是笼统地说。”沃尔特斯一直盯着自己，斯特朗只觉得脖子后头渐渐发起烫来。
 
 ===Original===
 “And—speaking specifically, Steve?”
@@ -1993,11 +2036,12 @@ Captain Steve Strong didn’t answer right away. He returned the salute of a Spa
 
 Strong hesitated, trying to word his reply. In these weeks that had followed Tom’s fight with Roger in the gym, there had been no further incidents of open warfare. Roger’s attitude, once openly defiant, had now subsided into a stream of never-ending sarcasm. The sting had been taken out of his attack and he seemed satisfied merely to annoy. Astro had withdrawn into a shell, refusing to allow Roger to bother him and only an occasional rumble of anger indicated his true feelings toward his troublesome unit-mate. Tom maintained his role of peacemaker and daily, in many ways, showed his capacity for leadership by steering his unit-mates away from any storm-provoking activities.
 ===Chinese===
-「那——具体说呢，史蒂夫？」
 
-「这个——啊——您指什么，长官？」
+“那——具体说呢，史蒂夫？”
 
-「咱们别再绕圈子斗法了，史蒂夫。」沃尔特斯的口吻温和却不容含糊。「曼宁和 42-D 小队到底怎么样？那几个孩子究竟学没学会协同配合？我要事实，不要指望！」
+“这个——啊——您指什么，长官？”
+
+“咱们别再绕圈子斗法了，史蒂夫。”沃尔特斯的口吻温和却不容含糊。“曼宁和 42-D 小队到底怎么样？那几个孩子究竟学没学会协同配合？我要事实，不要指望！”
 
 斯特朗迟疑着，斟酌词句。汤姆在体育馆与罗杰打架之后的这几个星期里，再没发生过公开交锋。罗杰的态度从明目张胆的对抗，收敛成了没完没了的冷嘲热讽。他的攻势失去了锋芒，似乎只要能惹人厌烦就心满意足。阿斯特罗则缩进了自己的壳里，不让罗杰搅扰自己，只有偶尔一声怒气的低吼，才透露出他对这个惹是生非的队友的真实想法。汤姆依旧扮演和事佬的角色，每天想方设法把两位队友从可能掀起风波的事情上引开，处处显露出他的领导才干。
 
@@ -2012,15 +2056,16 @@ Strong finally broke the silence. “It’s difficult to answer that question wi
 
 “Oh—” Strong flushed. “You know about that?”
 ===Chinese===
-斯特朗终于打破沉默。「这个问题，要用事实来回答可不容易，沃尔特斯指挥官。」
 
-「为什么？」沃尔特斯紧追不舍。
+斯特朗终于打破沉默。“这个问题，要用事实来回答可不容易，沃尔特斯指挥官。”
 
-「这个……实在没出什么事，」史蒂夫答道。
+“为什么？”沃尔特斯紧追不舍。
 
-「你是说，自从体育馆那场架以后，什么都没发生？」
+“这个……实在没出什么事，”史蒂夫答道。
 
-「呃——」斯特朗涨红了脸。「您知道那件事？」
+“你是说，自从体育馆那场架以后，什么都没发生？”
+
+“呃——”斯特朗涨红了脸。“您知道那件事？”
 
 ===Original===
 Commander Walters smiled. “Black eyes and faces that looked like raw beef don’t go unnoticed, Steve.”
@@ -2031,13 +2076,14 @@ Commander Walters smiled. “Black eyes and faces that looked like raw beef don�
 
 “Right now, Commander, they’re concentrating on passing their manuals. They realize that they have to work together to get through this series of tests. Why, Dr. Dale told me the other day that she’s sure Tom’s been giving Roger a few pointers on control-deck operation. And one night I found Manning giving Astro a lecture in compression ratios. Of course, Manning’s way of talking is a way that would confuse the Venusian more than it would help him, but at least they weren’t snarling at each other.”
 ===Chinese===
-沃尔特斯指挥官微微一笑。「乌青的眼眶、肿得像生牛肉的脸，可瞒不过人，史蒂夫。」
 
-「呃——没有，长官。」这就是斯特朗挤得出的苍白回答。
+沃尔特斯指挥官微微一笑。“乌青的眼眶、肿得像生牛肉的脸，可瞒不过人，史蒂夫。”
 
-「我想知道的是，」沃尔特斯追问道，「那场架打出了什么名堂没有？孩子们是不是把火气都撒光了，如今正一心一意想拧成一个小队？」
+“呃——没有，长官。”这就是斯特朗挤得出的苍白回答。
 
-「眼下，指挥官，他们满脑子想的都是通过实操考核（manual）。他们明白，要想闯过这一连串测验，就必须协力同心。这不，前几天戴尔博士还对我说，她敢肯定汤姆一直在给罗杰指点控制甲板的操作。还有一晚，我撞见曼宁在给阿斯特罗讲压缩比。当然啦，曼宁那种讲法，只会把金星人越讲越糊涂，帮不上什么忙——可至少，他们没冲着彼此龇牙咧嘴。」
+“我想知道的是，”沃尔特斯追问道，“那场架打出了什么名堂没有？孩子们是不是把火气都撒光了，如今正一心一意想拧成一个小队？”
+
+“眼下，指挥官，他们满脑子想的都是通过教程考试（manual）。他们明白，要想闯过这一连串测验，就必须协力同心。这不，前几天戴尔博士还对我说，她敢肯定汤姆一直在给罗杰指点控制甲板的操作。还有一晚，我撞见曼宁在给阿斯特罗讲压缩比。当然啦，曼宁那种讲法，只会把金星人越讲越糊涂，帮不上什么忙——可至少，他们没冲着彼此龇牙咧嘴。”
 
 ===Original===
 “Hmm,” Walters nodded. “Sounds hopeful, but still not conclusive. After all, they have to help each other in the manuals. If one member of the unit fails, it will reflect on the marks of the other two and they might be washed out too. Even the deadliest enemies will unite to save their lives.”
@@ -2046,11 +2092,12 @@ Commander Walters smiled. “Black eyes and faces that looked like raw beef don�
 
 “You may have the patience, Steve, but the Academy hasn’t the time.” Commander Walters was suddenly curt. “When does Unit 42-D take its manuals?”
 ===Chinese===
-「唔，」沃尔特斯点点头。「听着有盼头，可还不能下定论。说到底，实操考核里他们必须互相帮衬。小队里一个人砸了，另外两人的成绩也要受牵连，搞不好会跟着一起淘汰。就是死对头，为了保命也会联手。」
 
-「也许吧，长官，」斯特朗答道。「可我们如今要对付的不是死对头。这是三个孩子，三种截然不同的性子，被硬塞进陌生的环境里凑在一块儿。要锻造成一支能并肩多年的小队，得靠时间和耐心。」
+“唔，”沃尔特斯点点头。“听着有盼头，可还不能下定论。说到底，教程考试里他们必须互相帮衬。小队里一个人砸了，另外两人的成绩也要受牵连，搞不好会跟着一起淘汰。就是死对头，为了保命也会联手。”
 
-「也许你有的是耐心，史蒂夫，学院可没有。」沃尔特斯忽然生硬起来。「42-D 小队什么时候考实操？」
+“也许吧，长官，”斯特朗答道。“可我们如今要对付的不是死对头。这是三个孩子，三种截然不同的性子，被硬塞进陌生的环境里凑在一块儿。要锻造成一支能并肩多年的小队，得靠时间和耐心。”
+
+“也许你有的是耐心，史蒂夫，学院可没有。”沃尔特斯忽然生硬起来。“42-D 小队什么时候考教程考试？”
 
 ===Original===
 “This afternoon, sir,” replied Strong. “I’m on my way over to the examination hall right now.”
@@ -2061,9 +2108,10 @@ Left alone, Strong pondered the commander’s parting statement. The implication
 
 A few minutes later Strong arrived in the examination hall, a large, barren room with a small door in each of the three walls other than the one containing the entrance. Tom Corbett was waiting in the center of the hall and saluted smartly as Strong approached.
 ===Chinese===
-「今天下午，长官，」斯特朗答道。「我这正是要去考试大厅。」
 
-「很好。我暂且按兵不动，等测验的结果。也许结果会把咱们两个难题一并了结。回头见，史蒂夫。」沃尔特斯指挥官蓦地转身，走下移动步道，踏上行政大楼的台阶，很快就消失在视线里。
+“今天下午，长官，”斯特朗答道。“我这正是要去考试大厅。”
+
+“很好。我暂且按兵不动，等测验的结果。也许结果会把咱们两个难题一并了结。回头见，史蒂夫。”沃尔特斯指挥官蓦地转身，走下移动步道，踏上行政大楼的台阶，很快就消失在视线里。
 
 只剩斯特朗一个人，他细细咀嚼指挥官临别的话。意思再明白不过：倘若小队的成绩不够高，配不上为保全它所费的周折，小队就会被拆散。更糟的是，说不定还有一个乃至几个孩子要被学院开除。
 
@@ -2078,13 +2126,14 @@ A few minutes later Strong arrived in the examination hall, a large, barren room
 
 A fleeting smile passed over Strong’s lips, then he continued. “You’ll take the control-deck examination first. Manning will be next on the radar bridge and Astro last on the power deck.”
 ===Chinese===
-「学员科贝特，前来参加实操考核，长官！」
 
-「稍息，科贝特，」斯特朗还礼道。「这一场会很难啃。你都准备好了吗？」
+“学员科贝特，前来参加教程考试，长官！”
 
-「我想是的，长官。」汤姆的嗓音不怎么稳。
+“稍息，科贝特，”斯特朗还礼道。“这一场会很难啃。你都准备好了吗？”
 
-斯特朗唇边掠过一丝转瞬即逝的笑意，随后接着说：「你先考控制甲板。曼宁第二个，考雷达甲板（radar bridge）；阿斯特罗最后，考动力甲板。」
+“我想是的，长官。”汤姆的嗓音不怎么稳。
+
+斯特朗唇边掠过一丝转瞬即逝的笑意，随后接着说：“你先考控制甲板。曼宁第二个，考雷达甲板（radar bridge）；阿斯特罗最后，考动力甲板。”
 
 ===Original===
 “They’ll be here according to schedule, sir.”
@@ -2095,13 +2144,14 @@ Strong walked quickly to the small door in the left wall, Tom staying a respectf
 
 “All right, Corbett. Inside.” Strong nodded toward the interior of the room.
 ===Chinese===
-「他们会按时刻前来，长官。」
 
-「很好。跟我来。」
+“他们会按时刻前来，长官。”
+
+“很好。跟我来。”
 
 斯特朗快步走向左墙上的小门，汤姆恭恭敬敬地落后一步跟着。到了门前，军官按下门旁墙上的按钮，门滑开了。
 
-「好了，科贝特。进去吧。」斯特朗朝屋里点了点头。
+“好了，科贝特。进去吧。”斯特朗朝屋里点了点头。
 
 ===Original===
 The boy stepped in quickly, then stopped in amazement. All around him was a maze of instruments and controls. And in the center, twin pilot’s chairs.
@@ -2112,13 +2162,14 @@ Strong smiled. “As real as we can make it, Corbett, without allowing the build
 
 “Yes, sir.” His eyes still wide with wonder, Tom stepped over to the indicated chair and Strong followed him, leaning casually against the other.
 ===Chinese===
+
 男孩快步跨进去，随即惊愕地站住了。四面八方都是迷宫般的仪表和操纵装置。正中央，是一对并排的驾驶椅。
 
-「斯特朗上校！」汤姆吃惊得几乎说不出话来。「这——这是一间真正的控制甲板！」
+“斯特朗上校！”汤姆吃惊得几乎说不出话来。“这——这是一间真正的控制甲板！”
 
-斯特朗微微一笑。「只要不连整栋大楼一块儿点火升空，科贝特，我们能造多真就造多真。」他朝两张驾驶椅一扬手。「就位，系好安全带。」
+斯特朗微微一笑。“只要不连整栋大楼一块儿点火升空，科贝特，我们能造多真就造多真。”他朝两张驾驶椅一扬手。“就位，系好安全带。”
 
-「是，长官。」汤姆睁大一双惊奇的眼睛，走到指定的椅子前。斯特朗跟了过来，随意地斜倚在另一张上。
+“是，长官。”汤姆睁大一双惊奇的眼睛，走到指定的椅子前。斯特朗跟了过来，随意地斜倚在另一张上。
 
 ===Original===
 He watched the young cadet nervously adjust his seat strap and put a comforting hand on his shoulder. “Nervous, Corbett?”
@@ -2129,11 +2180,12 @@ He watched the young cadet nervously adjust his seat strap and put a comforting 
 
 Tom managed a fleeting smile.
 ===Chinese===
-他望着年轻学员紧张兮兮地调整安全带，便把一只手安慰地搭上对方的肩头。「紧张了，科贝特？」
 
-「是，长官——有一点儿，」汤姆答道。
+他望着年轻学员紧张兮兮地调整安全带，便把一只手安慰地搭上对方的肩头。“紧张了，科贝特？”
 
-「别担心，」斯特朗说。「你没瞧见我十五年前头一回进这间屋子的德行——带我的军官不得不把我扶上指挥驾驶椅。」
+“是，长官——有一点儿，”汤姆答道。
+
+“别担心，”斯特朗说。“你没瞧见我十五年前头一回进这间屋子的德行——带我的军官不得不把我扶上指挥驾驶椅。”
 
 汤姆勉强挤出浅浅一笑。
 
@@ -2146,13 +2198,14 @@ Tom managed a fleeting smile.
 
 “I understand, sir,” said Tom.
 ===Chinese===
-「好了，科贝特，」斯特朗的口吻公事公办起来，「你知道，这些实操测验是真正点火升空之前的最后一关。过去几个星期，你们学员接受了方方面面能想到的考试，就是为了揪出你们工作中日后可能在太空里冒头的任何疵点。这场控制台实操测验，同曼宁的雷达甲板测验、阿斯特罗的动力甲板测验一样，就是要用模拟太空环境来考你们。过了这一关，下一步就是真正的太空。」
 
-「是，长官。」
+“好了，科贝特，”斯特朗的口吻公事公办起来，“你知道，这些教程考试是真正点火升空之前的最后一关。过去几个星期，你们学员接受了方方面面能想到的考试，就是为了揪出你们工作中日后可能在太空里冒头的任何疵点。这场控制台教程操作考试，同曼宁的雷达甲板测验、阿斯特罗的动力甲板测验一样，就是要用模拟太空环境来考你们。过了这一关，下一步就是真正的太空。”
 
-「我可提醒你，这不容易。你要是不及格，你本人就要被淘汰；而如果小队其他成员的分数不够高，拉不平全队的及格线，你们就整队不及格。」
+“是，长官。”
 
-「我明白，长官。」汤姆说。
+“我可提醒你，这不容易。你要是不及格，你本人就要被淘汰；而如果小队其他成员的分数不够高，拉不平全队的及格线，你们就整队不及格。”
+
+“我明白，长官。”汤姆说。
 
 ===Original===
 “All right, then we’ll begin. Your crew is aboard, the air lock is closed. What is the first thing you do?”
@@ -2163,13 +2216,14 @@ Tom managed a fleeting smile.
 
 “By pressing this button which will activate the servo units. They automatically keep the circulating pumps in operation, based on thermostatic readings from the main gauge.” Tom pointed to a black clock face, with a luminous white hand and numbers.
 ===Chinese===
-「好，那咱们开始。你的船员已经登船，气闸已经关闭。你做的第一件事是什么？」
 
-「调节空气循环系统，保证舱内维持标准的地球环境。」
+“好，那咱们开始。你的船员已经登船，气闸已经关闭。你做的第一件事是什么？”
 
-「怎么调节？」
+“调节空气循环系统，保证舱内维持标准的地球环境。”
 
-「按这个按钮，启动伺服装置（servo unit）。它们会依照主仪表上的恒温读数，自动让循环泵保持运转。」汤姆指了指一面黑色的钟盘，白色的指针和数字闪着荧光。
+“怎么调节？”
+
+“按这个按钮，启动伺服装置（servo unit）。它们会依照主仪表上的恒温读数，自动让循环泵保持运转。”汤姆指了指一面黑色的钟盘，白色的指针和数字闪着荧光。
 
 ===Original===
 “All right, carry on,” said Strong.
@@ -2180,13 +2234,14 @@ Tom reached over the huge control board that extended around him for some two fe
 
 “Check the crew, sir—all departments—” replied Tom.
 ===Chinese===
-「好，继续。」斯特朗说。
 
-汤姆探身越过巨大的控制台——它三面环绕着他，每边伸出约莫两英尺。他用紧张的指尖按住一枚小按钮，等下方的仪表指针一摆、读数到位，才松开手。「各处压力稳定，长官。」
+“好，继续。”斯特朗说。
 
-「下一步呢？」
+汤姆探身越过巨大的控制台——它三面环绕着他，每边伸出约莫两英尺。他用紧张的指尖按住一枚小按钮，等下方的仪表指针一摆、读数到位，才松开手。“各处压力稳定，长官。”
 
-「清点船员，长官——各个部门——」汤姆答道。
+“下一步呢？”
+
+“清点船员，长官——各个部门——”汤姆答道。
 
 ===Original===
 “Carry on,” said Strong.
@@ -2197,13 +2252,14 @@ Tom reached out and pulled a microphone toward him.
 
 “Power deck, ready for blast-off!” And then another voice: “Radar deck, ready for blast-off!”
 ===Chinese===
-「继续。」斯特朗说。
+
+“继续。”斯特朗说。
 
 汤姆伸手把一只话筒拽到面前。
 
-「全体注意！各战位检查！」汤姆话音刚落，吓了一跳——一个金属质地的声音竟然应答起来。
+“全体注意！各战位检查！”汤姆话音刚落，吓了一跳——一个金属质地的声音竟然应答起来。
 
-「动力甲板，做好点火升空准备！」接着另一个声音：「雷达甲板，做好点火升空准备！」
+“动力甲板，做好点火升空准备！”接着另一个声音：“雷达甲板，做好点火升空准备！”
 
 ===Original===
 Tom leaned back in the pilot’s seat and turned to the captain. “All stations ready, sir.”
@@ -2214,11 +2270,12 @@ Tom leaned back in the pilot’s seat and turned to the captain. “All stations
 
 Strong nodded. Tom turned back to the microphone, and without looking, punched a button in front of him.
 ===Chinese===
-汤姆往驾驶椅椅背上一靠，转向舰长。「各战位准备完毕，长官。」
 
-「好！下一步呢？」斯特朗问。
+汤姆往驾驶椅椅背上一靠，转向上校。“各战位准备完毕，长官。”
 
-「向太空港塔台请求点火升空许可——」
+“好！下一步呢？”斯特朗问。
+
+“向太空港塔台请求点火升空许可——”
 
 斯特朗点头。汤姆转回话筒前，看也不看，按下了面前的一枚按钮。
 
@@ -2231,11 +2288,12 @@ Strong smiled. “*Noah’s Ark*—”
 
 Once again a thin metallic voice answered him and gave the necessary instructions.
 ===Chinese===
-「火箭巡洋舰——」他顿住了，回头望着斯特朗。「报什么舰名，长官？」
 
-斯特朗莞尔。「*『诺亚方舟号』*（Noah’s Ark）——」
+“火箭巡洋舰——”他顿住了，回头望着斯特朗。“报什么舰名，长官？”
 
-「火箭巡洋舰*『诺亚方舟号』*呼叫太空港控制中心！请求点火升空许可及轨道指派。」
+斯特朗莞尔。“「诺亚方舟号」（Noah’s Ark）——”
+
+“火箭巡洋舰「诺亚方舟号」呼叫太空港控制中心！请求点火升空许可及轨道指派。”
 
 又是那个尖细的金属嗓音应答，向他下达了必要的指令。
 
@@ -2248,13 +2306,14 @@ Strong suddenly leaned over and clapped him on the back enthusiastically.
 
 “Thank you, sir,” stammered Tom.
 ===Chinese===
+
 一关接一关，凡是可能摆到他面前的指令、状况或决断，汤姆全都一一应对，驾驶着他那艘假想的飞船，在假想的太空航程中穿行。整整两个钟头，他按按钮、扳开关、调试操纵杆，向那些尖细的金属嗓音下达命令，也接收它们的回报。那些声音应答得那样精准，有时又仿佛迟疑不决，汤姆简直难以相信它们不过是些电子控制的录音装置。有一回，他正以四分之三太空速度在太空里疾驰，雷达甲板突然发来警报：一颗小行星正在逼近。他请求改变航向，得到的却只有一片电流杂音。他只当录音装置出了故障，疑惑地转向斯特朗上校，对方却只回了他一个毫无表情的瞪视。汤姆迟疑了不到一秒，便转回操纵台前，飞快地掀开视讯机（teleceiver）的按钮，动手测算逼近的小行星的航路，暂时把控制甲板上的其他职责抛在脑后。测算完毕，他把变向指令传给动力甲板，下令右侧喷口点火。他等着航向改变，眼见面前仪表上读数变动，这才继续手头的工作。
 
 斯特朗突然俯身过来，热情地在他背上拍了一巴掌。
 
-「干得漂亮，科贝特。那段『坏掉的录音』是故意设下的圈套。二十个学员里也挑不出一个，能有你这份沉着——自己动手测算那颗小行星的航路。」
+“干得漂亮，科贝特。那段‘坏掉的录音’是故意设下的圈套。二十个学员里也挑不出一个，能有你这份沉着——自己动手测算那颗小行星的航路。”
 
-「谢谢您，长官，」汤姆结结巴巴地说。
+“谢谢您，长官，”汤姆结结巴巴地说。
 
 ===Original===
 “That’s all—the test is over. Return to your quarters.” He came over and laid a hand on Tom’s shoulder. “And don’t worry, Corbett. While it isn’t customary to tell a cadet, I think you deserve it. You’ve passed with a perfect score!”
@@ -2265,13 +2324,14 @@ Strong suddenly leaned over and clapped him on the back enthusiastically.
 
 “Thank you, sir”—Tom could only repeat it over and over—“thank you, sir—thank you.”
 ===Chinese===
-「到此为止——测验结束。回宿舍去吧。」他走过来，把一只手搭在汤姆肩上。「别担心，科贝特。按惯例不该对学员透底，可我觉得你受得起这句话。你满分通过了！」
 
-「满分，长官？您是说——*我真的考过了？*」
+“到此为止——测验结束。回宿舍去吧。”他走过来，把一只手搭在汤姆肩上。“别担心，科贝特。按惯例不该对学员透底，可我觉得你受得起这句话。你满分通过了！”
 
-「下一个该曼宁了，」斯特朗说。「一个学员能做的，你都做到了。」
+“满分，长官？您是说——*我真的考过了？*”
 
-「谢谢您，长官」——汤姆翻来覆去只有这一句——「谢谢您，长官——谢谢。」
+“下一个该曼宁了，”斯特朗说。“一个学员能做的，你都做到了。”
+
+“谢谢您，长官”——汤姆翻来覆去只有这一句——“谢谢您，长官——谢谢。”
 
 ===Original===
 Dazed, he saluted his superior and turned to the door. Two hours in the pilot’s chair had made him dizzy. But he was happy.
@@ -2282,11 +2342,12 @@ Five minutes later he slammed back the sliding door and entered the quarters of 
 
 Astro looked up from a book of tables on astrogation and gave Tom a wan smile.
 ===Chinese===
+
 他晕晕乎乎地向长官敬了个礼，转身走向门口。在驾驶椅上坐了两个钟头，他只觉得天旋地转。可他心里乐开了花。
 
 五分钟后，他哗地拉开滑门，大吼一声闯进 42-D 小队的宿舍。
 
-「见见太空学员科贝特吧——一个刚通过控制甲板实操考核的地球虫！」
+“见见太空学员科贝特吧——一个刚通过控制甲板教程操作考试的地球虫！”
 
 阿斯特罗从一本天体导航数据表册里抬起头，朝汤姆有气无力地笑了笑。
 
@@ -2299,13 +2360,14 @@ Astro looked up from a book of tables on astrogation and gave Tom a wan smile.
 
 Suddenly slamming the book shut, he got up. “Me and these tables”—he indicated the book—“just don’t mix!”
 ===Chinese===
-「恭喜你，汤姆，」他说完又埋头看书，苦涩地补了一句，「可要是今天下午动力甲板实操考核之前我还背不下这些表，你也跟着完蛋。」
 
-「我说——这是怎么了？」汤姆问。「罗杰呢？他没帮你弄这些吗？」
+“恭喜你，汤姆，”他说完又埋头看书，苦涩地补了一句，“可要是今天下午动力甲板教程考试之前我还背不下这些表，你也跟着完蛋。”
 
-「他走了。说考雷达甲板实操之前得去见个人。他是帮了我一点。可我一提问，他就把答案噼里啪啦倒出来——那个快哟，我根本跟不上。」
+“我说——这是怎么了？”汤姆问。“罗杰呢？他没帮你弄这些吗？”
 
-他忽然啪地合上书，站起身来。「我跟这些表」——他指指那本书——「就是八字不合！」
+“他走了。说考雷达甲板教程考试之前得去见个人。他是帮了我一点。可我一提问，他就把答案噼里啪啦倒出来——那个快哟，我根本跟不上。”
+
+他忽然啪地合上书，站起身来。“我跟这些表”——他指指那本书——“就是八字不合！”
 
 ===Original===
 “What’s the trouble?”
@@ -2316,13 +2378,14 @@ Suddenly slamming the book shut, he got up. “Me and these tables”—he indic
 
 “For instance, I’ve got to find the ratio for compression on the main firing tubes, using a given amount of fuel, heading for a given destination, and taking a given time for the passage.”
 ===Chinese===
-「卡在哪儿了？」
 
-「呃——导航里那些简单题我还行，都好懂。可那些要把它跟动力甲板*揉到一块儿*的题，就抓瞎了。」
+“卡在哪儿了？”
 
-「呃——我是说——具体是哪种题？」汤姆轻声问。
+“呃——导航里那些简单题我还行，都好懂。可那些要把它跟动力甲板*揉到一块儿*的题，就抓瞎了。”
 
-「比方说，我得求出主燃烧管的压缩比：燃料量是给定的，目的地是给定的，连航程时间也是给定的。」
+“呃——我是说——具体是哪种题？”汤姆轻声问。
+
+“比方说，我得求出主燃烧管的压缩比：燃料量是给定的，目的地是给定的，连航程时间也是给定的。”
 
 ===Original===
 “But that’s control-deck operations—as well as astrogation and power!” exclaimed Tom.
@@ -2333,13 +2396,14 @@ Tom hesitated. Astro was right. Each member of the unit had to depend on the oth
 
 “Look,” offered Tom. “Suppose we go over the whole thing again together. Maybe you’re fouled up on the basic concept.”
 ===Chinese===
-「那不只是动力题——连控制甲板操作和天体导航全掺在一块儿了！」汤姆叫道。
 
-「是啊——我知道，」阿斯特罗答道，「可我照样必须会做。万一你们两个出了事，我又不知道怎么把船开回家，那怎么办？」
+“那不只是动力题——连控制甲板操作和天体导航全掺在一块儿了！”汤姆叫道。
 
-汤姆语塞了。阿斯特罗说得没错。一旦出了险情，小队里每个人都得靠同伴。可要是有一个人考砸了呢……？汤姆这才明白，地面实操考核为何如此要紧。
+“是啊——我知道，”阿斯特罗答道，“可我照样必须会做。万一你们两个出了事，我又不知道怎么把船开回家，那怎么办？”
 
-「这样，」汤姆出主意。「咱们把整套东西从头再过一遍。没准儿你是在基本概念上绕晕了。」
+汤姆语塞了。阿斯特罗说得没错。一旦出了险情，小队里每个人都得靠同伴。可要是有一个人考砸了呢……？汤姆这才明白，地面教程考试为何如此要紧。
+
+“这样，”汤姆出主意。“咱们把整套东西从头再过一遍。没准儿你是在基本概念上绕晕了。”
 
 ===Original===
 Tom grabbed a chair, hitched it close to the desk and pulled Astro down beside him. He opened the book and began studying the problem.
@@ -2350,13 +2414,14 @@ As the two boys, their shoulders hunched over the table, began reviewing the tab
 
 “Cadet Manning reporting for manual examination, sir.” Roger brought up his arm in a crisp salute to Captain Strong, who returned it casually.
 ===Chinese===
+
 汤姆拖过一把椅子，挪到桌边，把阿斯特罗拉到自己身旁坐下。他翻开书，开始琢磨这道题。
 
-「听着——你有二十二吨燃料——再算上你那艘船在太空中的位置——」
+“听着——你有二十二吨燃料——再算上你那艘船在太空中的位置——”
 
 两个男孩弓着背伏在桌上，开始一道道过比值表。而在方院对面的考试大厅里，罗杰·曼宁正站在一具火箭船雷达甲板的复制品前，面对着斯特朗上校。
 
-「学员曼宁，前来参加实操考核，长官。」罗杰手臂一抬，给斯特朗上校敬了个干脆利落的礼，上校随手还了礼。
+“学员曼宁，前来参加教程考试，长官。”罗杰手臂一抬，给斯特朗上校敬了个干脆利落的礼，上校随手还了礼。
 
 ===Original===
 “Stand easy, Manning,” replied Strong. “Do you recognize this room?”
@@ -2369,15 +2434,16 @@ As the two boys, their shoulders hunched over the table, began reviewing the tab
 
 “On these tests you will be timed for both efficiency and speed and you’ll use all the tables, charts and astrogation equipment that you’d find in a spaceship. Your problems are purely mathematical. There are no decisions to make. Just use your head.”
 ===Chinese===
-「稍息，曼宁，」斯特朗答道。「认得这间屋子吗？」
 
-「认得，长官。是雷达甲板的模拟舱（mock-up）。」
+“稍息，曼宁，”斯特朗答道。“认得这间屋子吗？”
 
-「一架能实际操作的模拟舱，学员！」汤姆见了叹为观止的场面，罗杰却一副受之泰然的淡漠，斯特朗隐隐有些来气。「你的实操考核就在这儿考！」
+“认得，长官。是雷达甲板的模拟舱（mock-up）。”
 
-「是，长官。」
+“一架能实际操作的模拟舱，学员！”汤姆见了叹为观止的场面，罗杰却一副受之泰然的淡漠，斯特朗隐隐有些来气。“你的教程考试就在这儿考！”
 
-「这些测验既计效率也计速度，你能用上飞船里有的所有用表、星图和天体导航设备。你的题目全是纯数学题，不需要你做什么决断。动脑子就是了。」
+“是，长官。”
+
+“这些测验既计效率也计速度，你能用上飞船里有的所有用表、星图和天体导航设备。你的题目全是纯数学题，不需要你做什么决断。动脑子就是了。”
 
 ===Original===
 Strong handed Roger several sheets of paper containing written problems. Roger shuffled them around in his fingers, giving each a quick glance.
@@ -2388,11 +2454,12 @@ Strong handed Roger several sheets of paper containing written problems. Roger s
 
 Roger concentrated on the first problem.
 ===Chinese===
+
 斯特朗把几页印着题目的纸递给罗杰。罗杰用手指把纸页捻开，每张飞快扫了一眼。
 
-「什么时候准备好了，什么时候开始，曼宁。」斯特朗说。
+“什么时候准备好了，什么时候开始，曼宁。”斯特朗说。
 
-「我现在就准备好了，长官。」罗杰从容答道。他转向那张转椅——它嵌在巨大的通信台、可调星图桌和天体导航棱镜（astrogation prism）之间。正对着他的是巨大的雷达扫描仪；一侧上方还架着一根装在旋转接头上的镜筒，看上去像架小望远镜，其实是用来观测太空中天体的天体导航棱镜。
+“我现在就准备好了，长官。”罗杰从容答道。他转向那张转椅——它嵌在巨大的通信台、可调星图桌和天体导航棱镜（astrogation prism）之间。正对着他的是巨大的雷达扫描仪；一侧上方还架着一根装在旋转接头上的镜筒，看上去像架小望远镜，其实是用来观测太空中天体的天体导航棱镜。
 
 罗杰全神贯注对付第一道题。
 
@@ -2405,11 +2472,12 @@ Suddenly a bell began to ring in front of Roger. Without hesitation he adjusted 
 
 Roger watched the scanner a moment longer. When the rumbling blast of the steering jets sounded in the chamber and the meteor flash shifted on the scanner screen, he returned to the problem in his hand.
 ===Chinese===
-「……你此刻位于火星西北象限，M 图 28 区。控制甲板通知你，飞船被迫抛掉了四分之三的燃料储备。过去五百七十九秒里，你一直以四分之一太空速度推进。四台主推进火箭每隔三十二秒依次关机。请对每一台火箭关机时产生的滑移量逐一修正，再用交叉定位（cross-fix）求出当前位置：以轩辕十四为右舷定位星，半人马座α星为左舷定位星。」
+
+“……你此刻位于火星西北象限，M 图 28 区。控制甲板通知你，飞船被迫抛掉了四分之三的燃料储备。过去五百七十九秒里，你一直以四分之一太空速度推进。四台主推进火箭每隔三十秒依次关机。请对每一台火箭关机时产生的滑移量逐一修正，再用交叉定位（cross-fix）求出当前位置：以轩辕十四为右舷定位星，半人马座α星为左舷定位星。”
 
 蓦地，罗杰面前铃声大作。他毫不迟疑地拧动一个刻度盘，把雷达扫描仪调出清晰的影像。荧屏仍是一片空白，他便调第二次，接着第三次、第四次，直到扫描仪上终于闪出一团流星体的亮白光斑。他两手各抓过一只旋钮，飞快拧动，把两条细细的标绘线——一横一竖——推过扫描仪的屏面。先定好竖线，右手手指在一台制表机（tabulating machine）上拨弄，左手同时调第二条线，就这样交叉定位住流星体。随后他把心神全扑到制表机上，手指翻飞，唰唰打出答案，对着话筒飞快地报了出去。
 
-「雷达甲板呼叫控制甲板！不明天体，方位零一五，黄道面上方一点七度，轨道与己舰相交。航向改变两度，保持十五秒，然后恢复原航向。临近目的地时再对变向作出补偿！」
+“雷达甲板呼叫控制甲板！不明天体，方位零一五，黄道面上方一点七度，轨道与己舰相交。航向改变两度，保持十五秒，然后恢复原航向。临近目的地时再对变向作出补偿！”
 
 罗杰又盯着扫描仪看了一会儿。转向喷口的轰鸣在大厅里响起、荧光屏上那团光斑随之移位时，他才收回心思，继续做手头的题目。
 
@@ -2422,13 +2490,14 @@ Strong tried to mask his surprise, but a lifted eyebrow gave him away. “And ho
 
 “I was unable to get a sight on Alpha Centauri due to the present position of Jupiter, sir,” replied Roger easily. “So I took a fix on Earth, allowed for its rotational speed around the sun and took the cross-fix with Regulus as ordered in the problem. Of course, I included all the other factors of the speed and heading of our ship. That was routine.”
 ===Chinese===
+
 七分钟后，他转向斯特朗，把答案递了过去。
 
-「按航位推算（dead reckoning），当前位置为火星西北象限，O 图 39 区，长官。」他满有把握地宣布。
+“按航位推算（dead reckoning），当前位置为火星西北象限，O 图 39 区，长官。”他满有把握地宣布。
 
-斯特朗竭力掩住惊讶，一根挑起的眉毛却泄了底。「那你是怎么推出这个结论的，曼宁？」
+斯特朗竭力掩住惊讶，一根挑起的眉毛却泄了底。“那你是怎么推出这个结论的，曼宁？”
 
-「木星当前位置碍事，我观测不到半人马座α星，长官。」罗杰答得轻描淡写。「所以我改测地球，把地球绕太阳的公转速度算进去，再按题目的要求跟轩辕十四做交叉定位。当然，本船速度和航向之类的其余因素也都算上了。小菜一碟。」
+“木星当前位置碍事，我观测不到半人马座α星，长官。”罗杰答得轻描淡写。“所以我改测地球，把地球绕太阳的公转速度算进去，再按题目的要求跟轩辕十四做交叉定位。当然，本船速度和航向之类的其余因素也都算上了。小菜一碟。”
 
 ===Original===
 Strong accepted the answer with a curt nod, motioning for Roger to continue. It would not do, thought Strong, to let Manning know that he was the first cadet in thirty-nine years to make the correct selection of Earth in working up the fix with Regulus, and still have the presence of mind to plot a meteor without so much as a half-degree error. Of course the problem varied with each cadet, but it remained essentially the same.
@@ -2439,13 +2508,14 @@ Forty-five minutes later, Roger, as unruffled as if he had been sitting listenin
 
 “Two down and one to go,” thought Strong, and the toughest one of them all coming up. Astro. The big Venusian was unable to understand anything that couldn’t be turned with a wrench. The only thing that would prevent Unit 42-D from taking Academy unit honors over Unit 77-K, the unit assigned to Lieutenant Wolcheck, would be Astro. While none of the members of the other units could come up to the individual brilliance of Corbett or Manning, they worked together as a unit, helping one another. They might make a higher unit rating, simply because they were better balanced.
 ===Chinese===
+
 斯特朗生硬地点了点头，示意罗杰继续。他心里想，可不能让曼宁知道：三十九年来，这孩子还是头一个在做轩辕十四交叉定位时正确选中地球的学员，而且还有那份镇定，顺手把一颗流星体标绘得分毫不差，误差连半度都没有。当然，每个学员的题目各不相同，底子却是一模一样的。
 
-「七分半。沃尔特斯指挥官少说也得吓一跳。」史蒂夫心想。
+“七分半。沃尔特斯指挥官少说也得吓一跳。”史蒂夫心想。
 
 四十五分钟后，罗杰交上其余答卷，利落一礼，转身出去，那副气定神闲的模样，倒像刚坐着听完一场录音幻灯（sound slide）讲座。
 
-「两个考完，还剩一个，」斯特朗心想，偏偏是最难啃的一个要来了。阿斯特罗。这个金星大块头，凡扳手拧不动的道理，他一概弄不懂。到头来，会挡着 42-D 小队、让它夺不下学院小队优胜、压不过沃尔切克中尉带的那支 77-K 小队的，就是阿斯特罗。别的小队固然没有一个成员比得上科贝特或曼宁的个人才华，可他们像一个整体那样协同配合、彼此帮衬。他们的评级没准儿反而更高，就因为全队更均衡。
+“两个考完，还剩一个，”斯特朗心想，偏偏是最难啃的一个要来了。阿斯特罗。这个金星大块头，凡扳手拧不动的道理，他一概弄不懂。到头来，会挡着 42-D 小队、让它夺不下学院小队优胜、压不过沃尔切克中尉带的那支 77-K 小队的，就是阿斯特罗。别的小队固然没有一个成员比得上科贝特或曼宁的个人才华，可他们像一个整体那样协同配合、彼此帮衬。他们的评级没准儿反而更高，就因为全队更均衡。
 
 ===Original===
 He shrugged his shoulders and collected the papers. It was as much torture for him, as it was for any cadet, he thought, and turned to the door. “All right, Astro,” he said to himself, “in ten minutes it’ll be your turn and I’m going to make it tough!”
@@ -2456,13 +2526,14 @@ Back in the quarters of Unit 42-D, Tom and Astro still pored over the books and 
 
 “Start up the auxiliary, burn a little of the stuff and judge what it’ll be,” the big cadet replied. “That’s the way I did it on the space freighters.”
 ===Chinese===
-他耸耸肩，把试卷收拢起来。他心想，这份煎熬对他和对任何学员都一样。他转身走向门口。「好吧，阿斯特罗，」他自言自语，「十分钟后就轮到你了，我可要把题目出得难难的！」
+
+他耸耸肩，把试卷收拢起来。他心想，这份煎熬对他和对任何学员都一样。他转身走向门口。“好吧，阿斯特罗，”他自言自语，“十分钟后就轮到你了，我可要把题目出得难难的！”
 
 且说 42-D 小队的宿舍里，汤姆和阿斯特罗还伏在桌上，啃着摊了一桌的书本和草稿。
 
-「再来一遍，阿斯特罗，」汤姆叹了口气，把椅子朝桌边又拉近了些。「你有三十吨燃料——要求一号燃烧管的压缩比——那该怎么办？」
+“再来一遍，阿斯特罗，”汤姆叹了口气，把椅子朝桌边又拉近了些。“你有三十吨燃料——要求一号燃烧管的压缩比——那该怎么办？”
 
-「把辅助机点起来，烧一点儿料，估摸出会是什么结果，」大块头学员答道。「我在太空货船上都是这么干的。」
+“把辅助机点起来，烧一点儿料，估摸出会是什么结果，”大块头学员答道。“我在太空货船上都是这么干的。”
 
 ===Original===
 “But you’re not on a space freighter now!” exclaimed Tom. “You’ve got to do things the way they want it done here at the Academy. By the book! These tables have been figured out by great minds to help you, and you just want to burn a little of the stuff and guess at what it’ll be!” Tom threw up his hands in disgust.
@@ -2473,13 +2544,14 @@ Back in the quarters of Unit 42-D, Tom and Astro still pored over the books and 
 
 “No can do,” replied Roger. “I tried. I explained it to him twenty times this morning while you were taking your control-deck manual.” He tapped his head delicately with his forefinger. “Can’t get through—too thick!”
 ===Chinese===
-「可你现在不在太空货船上！」汤姆嚷起来。「在这儿，你就得按学院规矩办事。照章办事！这些表是顶尖的脑袋瓜替你算好了的，你倒好，只想烧一点儿料瞎猜！」汤姆嫌恶地两手一摊。
 
-「我记得‘十几世纪’的时候有句老话，牵马到河边容易，逼马喝水难呐！」罗杰在门口拖长了腔调。他踱进屋，一脚踢了踢满地揉皱的草稿纸——汤姆帮阿斯特罗补习的狼狈战果，证据确凿。
+“可你现在不在太空货船上！”汤姆嚷起来。“在这儿，你就得按学院规矩办事。照章办事！这些表是顶尖的脑袋瓜替你算好了的，你倒好，只想烧一点儿料瞎猜！”汤姆嫌恶地两手一摊。
 
-「行啊，机灵鬼，」汤姆说，「那你来给他讲讲！」
+“我记得‘十几世纪’的时候有句老话，牵马到河边容易，逼马喝水难呐！”罗杰在门口拖长了腔调。他踱进屋，一脚踢了踢满地揉皱的草稿纸——汤姆帮阿斯特罗补习的狼狈战果，证据确凿。
 
-「办不到，」罗杰回敬。「我试过了。上午你考控制甲板实操的时候，我给他讲了二十遍。」他用食指优雅地敲了敲自己的脑壳。「讲不进去——太厚了！」
+“行啊，机灵鬼，”汤姆说，“那你来给他讲讲！”
+
+“办不到，”罗杰回敬。“我试过了。上午你考控制甲板教程考试的时候，我给他讲了二十遍。”他用食指优雅地敲了敲自己的脑壳。“讲不进去——太厚了！”
 
 ===Original===
 Astro turned to the window to hide the mist in his eyes.
@@ -2490,11 +2562,12 @@ Astro turned to the window to hide the mist in his eyes.
 
 As suddenly as he had started, he stopped and turned, leaving Tom and Roger staring at him, startled by this unusual outburst.
 ===Chinese===
+
 阿斯特罗扭头朝着窗户，好掩住眼里的湿意。
 
-「住口，罗杰，」汤姆厉声道。他起身走到大块头学员跟前。「来，阿斯特罗，咱们时间不多了。几分钟后你就该进考试大厅了。」
+“住口，罗杰，”汤姆厉声道。他起身走到大块头学员跟前。“来，阿斯特罗，咱们时间不多了。几分钟后你就该进考试大厅了。”
 
-「没用啊，汤姆，那些玩意儿我就是弄不懂。」阿斯特罗转过身来，面对两位队友，嗓音里突然涌上一股激动。「随便什么装着火箭的船，只要让我上动力甲板待上十五分钟，我就能把她从这儿开到下一个星系去。我——我说不上来，可只要一看到那些发动机，我就能读懂它们，就像罗杰你读天体导航图，或者汤姆你读控制甲板上的仪表一样。可那些比值，我就是没法从书本里抠出来。我得把手放到那些发动机上——摸着它们——我是说实实在在地*摸着它们*——那时候我就知道该怎么办了！」
+“没用啊，汤姆，那些玩意儿我就是弄不懂。”阿斯特罗转过身来，面对两位队友，嗓音里突然涌上一股激动。“随便什么装着火箭的船，只要让我上动力甲板待上十五分钟，我就能把她从这儿开到下一个星系去。我——我说不上来，可只要一看到那些发动机，我就能读懂它们，就像罗杰你读天体导航图，或者汤姆你读控制甲板上的仪表一样。可那些比值，我就是没法从书本里抠出来。我得把手放到那些发动机上——摸着它们——我是说实实在在地*摸着它们*——那时候我就知道该怎么办了！”
 
 话来得突然，收得也突然。他打住话头，转过身去，只剩汤姆和罗杰目瞪口呆地望着他，被这番难得的爆发惊住了。
 
@@ -2507,13 +2580,14 @@ The three cadets snapped to attention and faced the entrance.
 
 “Lay off, Richards,” said Tom. “We haven’t time for gags now. Astro’s going to take his power-deck manual in a few minutes and we’re cramming with him.”
 ===Chinese===
-「学员们——*立正*！」门口一声炸雷般的吼。
+
+“学员们——*立正*！”门口一声炸雷般的吼。
 
 三个学员啪地立正，朝门口望去。
 
-「放松点儿，地球虫们！」来者是托尼·理查兹。门口站着一个个子高高的学员，黑发剪得贴头皮，一张脸上挂着懒洋洋的笑。
+“放松点儿，地球虫们！”来者是托尼·理查兹。门口站着一个个子高高的学员，黑发剪得贴头皮，一张脸上挂着懒洋洋的笑。
 
-「别闹，理查兹，」汤姆说。「现在没工夫开玩笑。阿斯特罗几分钟后就考动力甲板实操，我们正陪他临时抱佛脚呢。」
+“别闹，理查兹，”汤姆说。“现在没工夫开玩笑。阿斯特罗几分钟后就考动力甲板教程考试，我们正陪他临时抱佛脚呢。”
 
 ===Original===
 “OK—OK—don’t blow your jets,” said Richards. “I just wanted to see if there were any bets on which unit would cop honors in the manuals this afternoon.”
@@ -2524,13 +2598,14 @@ The three cadets snapped to attention and faced the entrance.
 
 “With Astro on our team?” complained Roger.
 ===Chinese===
-「行——行——别把气全喷出来，」理查兹说。「我就是想打听打听，今天下午实操考核哪个小队夺魁，有人开赌没有。」
 
-「我看你是笃定你们 77-K 小队稳拿第一？」罗杰拖长调子说。
+“行——行——别把气全喷出来，”理查兹说。“我就是想打听打听，今天下午教程考试哪个小队夺魁，有人开赌没有。”
 
-「我愿意押上我们 77-K 全队攒下的厨房记过，来赌你们的。」
+“我看你是笃定你们 77-K 小队稳拿第一？”罗杰拖长调子说。
 
-「我们队里有阿斯特罗，你还赌？」罗杰叫屈道。
+“我愿意押上我们 77-K 全队攒下的厨务记过，来赌你们的。”
+
+“我们队里有阿斯特罗，你还赌？”罗杰叫屈道。
 
 ===Original===
 “What’s the matter with Astro?” asked Richards. “From what I hear, he’s hot stuff!” It wasn’t a compliment, but a sharp dig made with a sly smile. Astro balled his huge hands into fists.
@@ -2541,13 +2616,14 @@ The three cadets snapped to attention and faced the entrance.
 
 “Nothing doing,” replied Roger. “Not even at five to one. Not with Astro.”
 ===Chinese===
-「阿斯特罗怎么了？」理查兹问。「听说他火得很呐！」这可不是恭维，而是挂着一脸奸笑的恶毒挖苦。阿斯特罗把两只大手攥成了拳头。
 
-「阿斯特罗嘛，」罗杰说，「是那种随便在哪条动力甲板上都能嗅出麻烦的主儿。可惜呀，他今天伤风了。所以这笔赌，恕不奉陪，理查兹。」
+“阿斯特罗怎么了？”理查兹问。“听说他火得很呐！”这可不是恭维，而是挂着一脸奸笑的恶毒挖苦。阿斯特罗把两只大手攥成了拳头。
 
-「我一赔二，」理查兹加码。
+“阿斯特罗嘛，”罗杰说，“是那种随便在哪条动力甲板上都能嗅出麻烦的主儿。可惜呀，他今天伤风了。所以这笔赌，恕不奉陪，理查兹。”
 
-「免谈，」罗杰回绝。「一赔五也不干。有阿斯特罗在就不干。」
+“我一赔二，”理查兹加码。
+
+“免谈，”罗杰回绝。“一赔五也不干。有阿斯特罗在就不干。”
 
 ===Original===
 Richards grinned, nodded and disappeared.
@@ -2558,13 +2634,14 @@ Roger turned to face the hard stare of Tom.
 
 “Sorry, Corbett,” said Roger. “I only bet on sure things.”
 ===Chinese===
+
 理查兹咧嘴一笑，点点头，不见了。
 
 罗杰一转身，正撞上汤姆狠狠瞪来的目光。
 
-「这是我听过的最下作的出卖，曼宁。」汤姆低吼。
+“这是我听过的最下作的出卖，曼宁。”汤姆低吼。
 
-「抱歉了，科贝特，」罗杰说。「我只赌稳赢的。」
+“抱歉了，科贝特，”罗杰说。“我只赌稳赢的。”
 
 ===Original===
 “That’s OK with me, Manning,” said Astro, “but I’m afraid you sold yourself a hot rocket, because I’m going to pass!”
@@ -2575,13 +2652,14 @@ Astro took a quick step forward, his fists clenched, his face a mask of burning 
 
 “You’ll be late for the exam, Astro!” he shouted. “Get going or it’ll count against your mark!”
 ===Chinese===
-「我倒不介意，曼宁，」阿斯特罗说，「只怕你把一枚烫手的火箭卖给了自己——因为我就是要考过！」
 
-「你哄谁呢？」罗杰大笑一声，四仰八叉地倒在铺位上。
+“我倒不介意，曼宁，”阿斯特罗说，“只怕你把一枚烫手的火箭卖给了自己——因为我就是要考过！”
+
+“你哄谁呢？”罗杰大笑一声，四仰八叉地倒在铺位上。
 
 阿斯特罗腾地跨前一步，双拳紧攥，一脸压不住的怒火，汤姆却一个箭步抢到他身前。
 
-「你要赶不上考试了，阿斯特罗！」他喊道。「快去，晚了要扣分的！」
+“你要赶不上考试了，阿斯特罗！”他喊道。“快去，晚了要扣分的！”
 
 ===Original===
 “Huh. What’s a few points more or less when you’re going to fail anyway,” snorted Roger from the bunk.
@@ -2592,11 +2670,12 @@ Again, Astro started to lunge forward and Tom braced himself against the Venusia
 
 Tom immediately wheeled to face Roger, fire in his eyes, and the arrogant cadet, sensing trouble, jumped to his feet to meet him.
 ===Chinese===
-「哼，反正都要考砸，多扣几分少扣几分有什么要紧。」罗杰从铺位上嗤了一声。
+
+“哼，反正都要考砸，多扣几分少扣几分有什么要紧。”罗杰从铺位上嗤了一声。
 
 阿斯特罗又要往前扑，汤姆扎稳脚跟抵住金星人的冲撞，可那魁梧的学员忽然停住了。他拨开汤姆拦阻的双臂，冷冷地对床上那个嗤笑的男孩说：
 
-「这场考试我考定了，曼宁。听清楚了？我考过了就回来，敲掉你的脑袋！」他猛地转身，大步冲出房间。
+“这场考试我考定了，曼宁。听清楚了？我考过了就回来，敲掉你的脑袋！”他猛地转身，大步冲出房间。
 
 汤姆立刻旋身面向罗杰，两眼喷火；那傲慢的学员察觉不妙，一跃而起，迎面对峙。
 
@@ -2609,11 +2688,12 @@ Tom immediately wheeled to face Roger, fire in his eyes, and the arrogant cadet,
 
 Roger flushed and brought his fists up quickly as though to charge in, then suddenly dropped them again. He turned to the door and slowly walked out.
 ===Chinese===
-「你刁难阿斯特罗，安的什么心？」汤姆喝问。
 
-「消消气，科贝特，」罗杰戒备地答道。「你热度这么高，管子都快烧熔了。」
+“你刁难阿斯特罗，安的什么心？”汤姆喝问。
 
-「我当然是热！热得能把你再轰一回——『再』！」汤姆故意把最后一个字狠狠啐了出来。
+“消消气，科贝特，”罗杰戒备地答道。“你热度这么高，管子都快烧熔了。”
+
+“我当然是热！热得能把你再轰一回——‘再’！”汤姆故意把最后一个字狠狠啐了出来。
 
 罗杰涨红了脸，双拳倏地扬起，仿佛要扑上来，却又猛然垂下。他转身朝门口走去，步子慢慢吞吞。
 
@@ -2626,13 +2706,14 @@ Slowly, he left the room to wait for Astro in the recreation hall where the resu
 
 He shook his head. No matter where the unit placed in the manuals, it just couldn’t stay together.
 ===Chinese===
-「喷你的气去吧。」人影消失了，声音才飘回汤姆耳边。
+
+“去放你的喷气尾气吧。”人影消失了，声音才飘回汤姆耳边。
 
 汤姆呆立原地，望着空空的门口，气恼和挫败几乎让他眼前发黑。交给他的头号任务是让小队平稳运转、协同一致，可他正在砸锅。连自己小队里的摩擦都管不住，将来到了太空，他还怎么指挥一船船员？
 
-他慢慢腾出房间，去休息厅等阿斯特罗——实操考核的结果将在那里揭晓。他惦记着阿斯特罗，此刻多半正陷在考场里，不知会考成什么样子。跟着又一个念头掠过心头。罗杰对自己那场考试只字未提，而他和阿斯特罗竟也压根儿没问过。
+他慢慢走出房间，去休息厅等阿斯特罗——教程考试的结果将在那里揭晓。他惦记着阿斯特罗，此刻多半正陷在考场里，不知会考成什么样子。跟着又一个念头掠过心头。罗杰对自己那场考试只字未提，而他和阿斯特罗竟也压根儿没问过。
 
-他摇了摇头。不管实操考核里小队名次如何，这个队终究是拢不到一块儿了。
+他摇了摇头。不管教程考试里小队名次如何，这个队终究是拢不到一块儿了。
 
 ## VII / VII
 
@@ -2900,8 +2981,9 @@ On the forty-second floor of the dormitory building, two thirds of the newly for
 The curly-haired cadet felt his big friend weaken and he pressed his advantage.
 
 ===Chinese===
+
 “阿斯特罗，你这是没动脑子，”汤姆争辩道，“那在你的档案上该怎么写？往后每次要飞深空，他们都会抽出你的档案，看看你在压力下怎么跟别人协作。等他们瞧见你申请过调离小队，得，那就全完了！”
-“是——是——我知道——档案上会写『性格不合』——可是说真的，汤姆——”
+“是——是——我知道——档案上会写‘性格不合’——可是说真的，汤姆——”
 卷发学员觉出大个子朋友口气松了，便趁势进逼。
 
 ===Original===
@@ -3069,10 +3151,11 @@ Inside the massive cruiser, the boys roamed over every deck, examining the ship 
 “Say look at this!” cried Tom. He stood in front of the control board and ran his hands over the buttons and switches. “This board makes the manual we worked on at the Academy look like it’s ready for Galaxy Hall!”
 
 ===Chinese===
+
 “怎么，”红衣太空人吼道，“不想登上船去，瞧瞧你们的飞船里头是什么模样吗？”
 “当然想！”汤姆大喊一声，一头朝脚手架冲了过去。阿斯特罗发出他招牌式的大吼，紧跟在他脚后追了上去。罗杰望着跑在前头的两个人，先是踱着慢步跟上，可突然间再也按捺不住，撒腿飞奔起来。「北极星号」四周的地勤人员都停下手里的活计，看三个学员手脚并用地往上爬梯子。地勤人员大多和麦肯尼一样是老太空人出身，因为承受不了加速度反应，再也不能点火升空了。他们会心地微笑起来，想起了自己头一回见到飞船时的光景。
 在这座庞大的巡洋舰里，三个少年一层层甲板逛了个遍，兴冲冲地查看这艘船。
-“喂，快看这个！”汤姆喊道。他站在操纵台前，双手抚过一排排按钮和开关。“有这块操纵台在，咱们在学院里啃的那本手册，简直可以径直送进银河大厅去陈列了！”
+“喂，快看这个！”汤姆喊道。他站在操纵台前，双手抚过一排排按钮和开关。“有这块操纵台在，咱们在学院里练过的那套教程模拟台，简直可以径直送进银河大厅去陈列了！”
 
 ===Original===
 “Yeeeooooooww!” Three decks below, Astro had discovered the rocket motors. Four of the most powerful ever installed on a spaceship, enabling the *Polaris* to outrace any ship in space.
@@ -3158,10 +3241,11 @@ Tom made a last sweeping check of the complicated board and turned to Captain St
 Tom snapped a sharp salute and added vocally, “Aye, aye, sir!”
 
 ===Chinese===
+
 很快，动力甲板上充能泵（energizing pump）低沉的呜鸣开始在船内回响，雷达甲板上雷达扫描器平稳的哔哔声也随即而起。汤姆把操纵台上迷宫般的仪表和刻度盘逐一查过：气闸、舱口、氧气供给、循环系统、电路、燃料输送管路。五分钟后，这具两百英尺长的闪亮钢壳便成了一个活物——火箭发动机低声欢唱，为初始推力暖机。
 汤姆把复杂的操纵台最后通盘检查了一遍，转向站在一旁观看的斯特朗上校。
 “飞船已做好点火升空准备，长官。”他朗声报告。“请示检查各战位，开始升空？”
-“执行吧，科贝特学员。”斯特朗答道。“航行日志里把你自己记成舰长，我就算个随船押运的。我坐副驾驶椅。”
+“执行吧，科贝特学员。”斯特朗答道。“航行日志里把你自己记成舰长，我就算个随船押运员。我坐副驾驶椅。”
 汤姆刷地敬了个利落的军礼，又朗声补上一句：“是，长官！”
 
 ===Original===
@@ -3188,9 +3272,10 @@ He checked the electric timing device in front of him that ticked off the second
 “Energize the cooling pumps!”
 
 ===Chinese===
+
 “雷达甲板收到！准备升空。”罗杰的声音从容不迫，轻松自在。
 汤姆转向操纵台，调好视讯机屏幕，要看清船尾的画面。影像渐渐显出纤毫毕现的细节，仿佛他就站在地面上一般。
-他查看面前的电动计时器——它一格一格地数着秒，红色指针缓缓爬向*零*。指针扫到三十二秒刻度时，汤姆又把话筒拉到嘴边。“控制甲板呼叫动力甲板。报告！”
+他查看面前的电动计时器——它一格一格地数着秒，红色指针缓缓爬向*零*。指针扫到三十秒刻度时，汤姆又把话筒拉到嘴边。“控制甲板呼叫动力甲板。报告！”
 “动力甲板在！”
 “冷却泵充能！”
 
@@ -3203,11 +3288,12 @@ The second hand swept up to the twenty-second mark.
 “Control deck to radar deck,” called Tom. “Do we have a clear trajectory forward?”
 
 ===Chinese===
+
 “冷却泵，充能！”阿斯特罗复诵。
 “输送反应燃料！”
 “反应燃料，按 D-9 率输送。”
 在他们下方七十英尺处，斯特朗和汤姆听见反应燃料（reactant）注入火箭发动机的嘶嘶声，还有强劲大泵尖声的啸叫——多亏这些泵压着劲，燃料才不至于积得太快、轰然爆炸。
-秒针扫上了二十二秒刻度。
+秒针扫上了二十秒刻度。
 “控制甲板呼叫雷达甲板，”汤姆喊道。“前方飞行轨迹畅通吗？”
 
 ===Original===
@@ -3468,13 +3554,14 @@ Breathing deeply, Astro and Roger flopped down near Tom and stretched full lengt
 “Yeah, hot-shot,” agreed Astro, “I’m glad to see that big head of yours is good for something!”
 
 ===Chinese===
+
 看台上的学员为这记干净利落的配合掀起震耳欲聋的欢呼，哨声随即响起，第一节结束，「北极星号」小队一比零领先。
 
 阿斯特罗和罗杰深深地喘着气，一屁股瘫倒在汤姆身旁，直挺挺地摊在草地上。
 
 “那一脚真漂亮，罗杰，”汤姆说，“时机拿捏得恰到好处！”
 
-“可不是，大牌，”阿斯特罗随声附和，“真高兴你那颗大脑袋总算派上了点用场！”
+“可不是，自大狂，”阿斯特罗随声附和，“真高兴你那颗大脑袋总算派上了点用场！”
 
 ===Original===
 “Listen, fellas,” said Roger eagerly, ignoring Astro, “to go into the finals against Richards and the *Capella* unit, we’ve got to beat the *Arcturus* crew, right?”
@@ -3594,9 +3681,10 @@ Tom’s face was an angry red as he faced Roger again on the side lines during t
 “And we are too!” Astro’s voice was a low rumble as he came up behind Manning. “If you don’t give us a chance, so help me, I’ll use your head for a ball!”
 
 ===Chinese===
+
 节间休息，汤姆在边线旁再次面对罗杰，脸气得通红。
 
-“听见了吗，罗杰？”他朝看台那边一扬下巴，低吼道。“这就是他们对你的「聪明球」的评价！”
+“听见了吗，罗杰？”他朝看台那边一扬下巴，低吼道。“这就是他们对你的‘聪明球’的评价！”
 
 “关我什么事？”金发学员傲然答道。“打球的又不是他们！是我！”
 
@@ -3762,11 +3850,12 @@ The *Capella* unit had drawn first blood.
 “Well, hot-shot,” snarled Roger back on the starting line, “what happened to the big pass-stealing idea?”
 
 ===Chinese===
+
 看台上的学员们霎时鸦雀无声。麦肯尼的手臂扬起，又猛地下劈，哨音随之炸响。全场观众跳起来大吼——而汤姆，离本队球门线只有五步远，脚下一绊，一头栽进草皮，开场第一个回合就此泡了汤。阿斯特罗和罗杰沿场直冲，阿斯特罗先够着球，总算踢出一脚好球，可三英尺开外的理查兹用胸口把球稳稳接下。水星球落了地，滴溜溜转着圈，理查兹轻轻一拨，球便滚到戴维森脚下；戴维森步子不停，就势一脚，球凌空飞起，直取四十五码外的球门。
 
 「五车二号」小队首开纪录。
 
-“怎么样啊，大牌，”罗杰回到起跑线上，恶声恶气地说，“掐传球的大计呢？”
+“怎么样啊，自大狂，”罗杰回到起跑线上，恶声恶气地说，“掐传球的大计呢？”
 
 ===Original===
 “I tripped, Manning,” said Tom through clenched teeth.
@@ -3830,9 +3919,10 @@ While the boys rested before the fifth and final period, Captain Strong, having 
 “Orders from the coach on the side lines?” asked Wolcheck as he noticed Strong’s action.
 
 ===Chinese===
+
 接下来三节，「五车二号」小队运转得像一部上足了油的机器。理查兹把球传给戴维森或麦卡沃伊，两人被看得太死，他就单枪匹马，照样踢得漂漂亮亮。「北极星号」小队这边，却显得被彻底压了一头，毫无还手之力。汤姆和阿斯特罗拼得像两头恶煞，无奈罗杰无心恋战，硬是把场上的优势拱手让给了「五车二号」小队。第四节打完，「五车二号」队领先三分，七比四。
 
-第五节——也是最后一节——开打之前，孩子们在场边休息。斯特朗上校看得聚精会神，早已看出罗杰根本没拿出全部本领。他忽然唤过身旁一个「地球虫」学员，在纸条上匆匆写了几行字，吩咐学员把纸条直接送到罗杰手里。
+第五节——也是最后一节——开打之前，孩子们在场边休息。斯特朗上校看得聚精会神，早已看出罗杰根本没拿出全部本领。他忽然唤过身旁一个“地球虫”学员，在纸条上匆匆写了几行字，吩咐学员把纸条直接送到罗杰手里。
 
 “场边教练下的调令？”沃尔切克注意到斯特朗的举动，问道。
 
@@ -3846,9 +3936,10 @@ On the field, the cadet messenger handed Roger the slip of paper, not mentioning
 Roger ignored the comment and opened the slip of paper to read:
 
 ===Chinese===
+
 “你可以这么叫，查理。”史蒂夫不动声色地答。
 
-场上，送信的学员把纸条递给罗杰，没提纸条出自谁手，一转身就小跑回了看台。
+场上，送信的学员把纸条递给罗杰，没提纸条是斯特朗上校写的，一转身就小跑回了看台。
 
 “这就开始收球迷来信啦？”阿斯特罗问。
 
@@ -3981,15 +4072,16 @@ Up in the stands, Captain Strong turned to Commander Walters. He found it hard t
 
 “As for me,” drawled Roger, “I’m going to find a stereo studio where they’re showing a Liddy Tamal feature. I’ll sit down in a front-row seat and just watch that girl act for about six hours.”
 ===Chinese===
-「原子城特快即将进站，二号轨道下客！」广播系统里轰然响起这个声音；长长的、锃亮的单轨列车带着制动器轻柔的嘶嘶声缓缓停稳，*「北极星号」*（Polaris）小队的三名学员迫不及待地朝那边涌去。
 
-「原子城，我们来啦！」阿斯特罗欢呼。
+“原子城特快即将进站，二号轨道下客！”广播系统里轰然响起这个声音；长长的、锃亮的单轨列车带着制动器轻柔的嘶嘶声缓缓停稳，「北极星号」小队的三名学员迫不及待地朝那边涌去。
 
-「咱们是这么想，抱同样念头的可还大有人在。」汤姆说。的确，挤向车门的人流里，平民百姓没几个，满眼都是制服——学员的蓝色制服、士兵的猩红制服，甚至还有几身黑金相间的制服，那正是太阳警卫队军官的标记。
+“原子城，我们来啦！”阿斯特罗欢呼。
 
-「要我说的，」汤姆对伙伴们低声道，「到了原子城，头一件事就是痛痛快快走上一大段路——走到一套制服也见不着的地方去。」
+“咱们是这么想，抱同样念头的可还大有人在。”汤姆说。的确，挤向车门的人流里，平民百姓没几个，满眼都是制服——学员的蓝色制服、士兵的猩红制服，甚至还有几身黑金相间的制服，那正是太阳警卫队军官的标记。
 
-「至于我嘛，」罗杰拖长了调子，「我要找一家立体影剧院（stereo），放莉迪·塔玛尔（Liddy Tamal）主演影片的那种。往头排一坐，就看那位美人演戏，一看它六个钟头。」
+“要我说的，”汤姆对伙伴们低声道，“到了原子城，头一件事就是痛痛快快走上一大段路——走到一套制服也见不着的地方去。”
+
+“至于我嘛，”罗杰拖长了调子，“我要找一家立体影剧院（stereo），放莉迪·塔玛尔（Liddy Tamal）主演影片的那种。往头排一坐，就看那位美人演戏，一看它六个钟头。”
 
 ===Original===
 He turned to Astro. “And how about you?”
@@ -4002,15 +4094,16 @@ Tom and Roger laughed.
 
 “A—a—girl,” sputtered Astro, blushing.
 ===Chinese===
-他转向阿斯特罗。「那你呢？」
 
-「这个……这个……我就跟你们一块儿去吧，罗杰，」金星来的学员说。「好久好久没见过——没见过——」
+他转向阿斯特罗。“那你呢？”
+
+“这个……这个……我就跟你们一块儿去吧，罗杰，”金星来的学员说。“好久好久没见过——没见过——”
 
 汤姆和罗杰大笑起来。
 
-「没见过什么呀？」汤姆打趣。
+“没见过什么呀？”汤姆打趣。
 
-「——一——一个姑娘。」阿斯特罗语无伦次，脸红到了耳根。
+“——一——一个姑娘。”阿斯特罗语无伦次，脸红到了耳根。
 
 ===Original===
 “I don’t believe it,” said Roger in mock surprise. “I never—”
@@ -4023,15 +4116,16 @@ Astro sighed gently, stretched out his long legs and closed his eyes blissfully 
 
 “Don’t wake me till we get started,” he said.
 ===Chinese===
-「真不敢相信，」罗杰故作吃惊。「我从来——」
 
-「快点，」汤姆打断他。「该上车了。」
+“真不敢相信，”罗杰故作吃惊。“我从来——”
+
+“快点，”汤姆打断他。“该上车了。”
 
 他们快步穿过站台，登上光洁流畅的车厢，在里面找到连座，一屁股陷进豪华的座椅里。
 
 阿斯特罗轻轻舒了口气，伸直两条长腿，美滋滋地合了一会儿眼睛。
 
-「发车之前，可别叫醒我。」他说。
+“发车之前，可别叫醒我。”他说。
 
 ===Original===
 “We already have,” returned Tom. “Take a look.”
@@ -4044,15 +4138,16 @@ Astro’s eyes popped open. He glanced through the clear crystal glass at the ra
 
 “Even on a vacation, all this guy can think about is power!” grumbled Roger.
 ===Chinese===
-「早发车了。」汤姆回他一句。「自己瞧瞧。」
+
+“早发车了。”汤姆回他一句。“自己瞧瞧。”
 
 阿斯特罗的眼睛倏地睁圆，透过明净的水晶车窗，望着飞速掠过的原野。
 
-「这种特快跑在超级减震的滚珠轴承上，」汤姆解释，「出站的时候，你连一丝感觉都没有。」
+“这种特快跑在超级减震的滚珠轴承上，”汤姆解释，“出站的时候，你连一丝感觉都没有。”
 
-「烧掉我的喷管吧！」阿斯特罗惊叹不已。「真想瞧瞧这家伙的动力装置是个什么样。」
+“烧掉我的喷管吧！”阿斯特罗惊叹不已。“真想瞧瞧这家伙的动力装置是个什么样。”
 
-「放个假，这家伙满脑子想的还是动力！」罗杰咕哝。
+“放个假，这家伙满脑子想的还是动力！”罗杰咕哝。
 
 ===Original===
 “How about building up our own power,” suggested Tom. “It’s a long haul to Atom City. Let’s get a bite to eat.”
@@ -4063,11 +4158,12 @@ Astro’s eyes popped open. He glanced through the clear crystal glass at the ra
 
 It came from a gray-haired man, neatly dressed in the black one-piece stylon suit currently in fashion, and with a wide red sash around his waist.
 ===Chinese===
-「不如先给自己也加加动力，」汤姆提议。「到原子城路还长着呢。咱们先弄点吃的。」
 
-「我没意见，太空小子！」阿斯特罗咧嘴一笑。「我能吞下一整头牛！」
+“不如先给自己也加加动力，”汤姆提议。“到原子城路还长着呢。咱们先弄点吃的。”
 
-「好主意，学员。」身后传来一个声音。
+“我没意见，太空小子！”阿斯特罗咧嘴一笑。“我能吞下一整头牛！”
+
+“好主意，学员。”身后传来一个声音。
 
 说话的是位灰发男士，一身当下时兴的黑色斯蒂纶（stylon）连身装，穿得干净利落，腰间束着一条宽宽的红腰带。
 
@@ -4082,15 +4178,16 @@ It came from a gray-haired man, neatly dressed in the black one-piece stylon sui
 
 “I’m sure he wasn’t.” The gray-haired man smiled, and came over and stretched out his hand. “Then it’s a deal,” he said. “My name’s Joe Bernard.”
 ===Chinese===
-「恕我冒昧，先生，」汤姆说，「您是在跟我们说话吗？」
 
-「一点不错，」陌生人答道。「我正是想请你们几位跟我共进晚餐。你这位朋友的那一整头牛，我或许请不起，可请他切上一大块，我还是十分乐意的。」
+“恕我冒昧，先生，”汤姆说，“您是在跟我们说话吗？”
 
-「喂，」阿斯特罗小声问，「你们说他是当真的？」
+“一点不错，”陌生人答道。“我正是想请你们几位跟我共进晚餐。你这位朋友的那一整头牛，我或许请不起，可请他切上一大块，我还是十分乐意的。”
 
-「看着像。」汤姆答道。他转向陌生人。「太感谢了，先生。不过您可别当阿斯特罗的饭量是在开玩笑。」
+“喂，”阿斯特罗小声问，“你们说他是当真的？”
 
-「我料定不是。」灰发男士微笑着走过来，伸出手。「那就一言为定。」他说。「我叫乔·伯纳德（Joe Bernard）。」
+“看着像。”汤姆答道。他转向陌生人。“太感谢了，先生。不过您可别当阿斯特罗的饭量是在开玩笑。”
+
+“我料定不是。”灰发男士微笑着走过来，伸出手。“那就一言为定。”他说。“我叫乔·伯纳德（Joe Bernard）。”
 
 ===Original===
 “Bernard!” exclaimed Roger. He paled and glanced quickly at his two friends, but they were too busy looking over their new friend to notice.
@@ -4103,13 +4200,14 @@ It came from a gray-haired man, neatly dressed in the black one-piece stylon sui
 
 Mr. Bernard, with a twinkle in his eye, watched them enjoy their food. In particular, he watched Astro.
 ===Chinese===
-「伯纳德！」罗杰失声惊呼。他脸色唰地白了，飞快地瞟了两位同伴一眼，可他们正忙着打量新朋友，谁也没留意。
 
-「很高兴认识您，先生。」汤姆说。「我叫汤姆·科贝特。这位是阿斯特罗，金星来的。这边这位是——」
+“伯纳德！”罗杰失声惊呼。他脸色唰地白了，飞快地瞟了两位同伴一眼，可他们正忙着打量新朋友，谁也没留意。
 
-「我叫罗杰。」第三名学员抢着报上名。「您请坐，先生。」
+“很高兴认识您，先生。”汤姆说。“我叫汤姆·科贝特。这位是阿斯特罗，金星来的。这边这位是——”
 
-「时间宝贵，不兴浪费。」伯纳德说。「咱们这就直接进餐车。」学员们正没心思跟他争。他们拿起座椅旁的小话筒，把点的饭菜发进厨房；等三人在餐车落座，菜已经摆上桌了。
+“我叫罗杰。”第三名学员抢着报上名。“您请坐，先生。”
+
+“时间宝贵，不兴浪费。”伯纳德说。“咱们这就直接进餐车。”学员们正没心思跟他争。他们拿起座椅旁的小话筒，把点的饭菜发进厨房；等三人在餐车落座，菜已经摆上桌了。
 
 伯纳德先生眼里闪着愉悦的光，看他们大快朵颐，眼光尤其离不开阿斯特罗。
 
@@ -4124,15 +4222,16 @@ Mr. Bernard, with a twinkle in his eye, watched them enjoy their food. In partic
 
 The man in black sighed. “Couldn’t take the acceleration, boys. Bad heart. I send out more than five hundred cargoes a year, to all parts of the solar system; but myself, I’ve never been more than a mile off the surface of the earth.”
 ===Chinese===
-「我提醒过您了，先生。」汤姆悄声说。金星人已经埋头干上了第二块牛排。
 
-「给什么我都不换这场面。」伯纳德说。他微笑着点起一支上等水星烟叶雪茄，舒舒服服地靠进椅背。
+“我提醒过您了，先生。”汤姆悄声说。金星人已经埋头干上了第二块牛排。
 
-「好了，」他说，「让我讲讲，为什么这么巴望跟你们一起吃这顿饭。我做进出口生意，货大多发往火星。可我这辈子，一心想当个太空人。」
+“给什么我都不换这场面。”伯纳德说。他微笑着点起一支上等水星烟叶雪茄，舒舒服服地靠进椅背。
 
-「那后来是什么挡了道呢，伯纳德先生？」罗杰问。
+“好了，”他说，“让我讲讲，为什么这么巴望跟你们一起吃这顿饭。我做进出口生意，货大多发往火星。可我这辈子，一心想当个太空人。”
 
-黑衣人叹了口气。「受不住加速度，孩子们。心脏不好。我一年发出五百多船货，太阳系四面八方都到；可我自己，离地球地面从来没超过一英里。」
+“那后来是什么挡了道呢，伯纳德先生？”罗杰问。
+
+黑衣人叹了口气。“受不住加速度，孩子们。心脏不好。我一年发出五百多船货，太阳系四面八方都到；可我自己，离地球地面从来没超过一英里。”
 
 ===Original===
 “It sure must be disappointing—to want to blast off, and know that you can’t,” said Tom.
@@ -4145,15 +4244,16 @@ The man in black sighed. “Couldn’t take the acceleration, boys. Bad heart. I
 
 “But, Roger!” exclaimed Tom.
 ===Chinese===
-「那滋味一定不好受——一心想着点火升空，却知道自己这辈子上不去。」汤姆说。
 
-「我试过一回。」伯纳德苦笑着说。「可不！我试过。」他望着窗外，出了神。
+“那滋味一定不好受——一心想着点火升空，却知道自己这辈子上不去。”汤姆说。
 
-「我在你们这个岁数，二十上下，想进太空学院想得发疯，认识的人里谁都没我那么痴。」他顿了顿。「只有一个人例外。我打小一块儿长大的伙伴——名叫肯尼思（Kenneth）——」
+“我试过一回。”伯纳德苦笑着说。“可不！我试过。”他望着窗外，出了神。
 
-「抱歉，先生，」罗杰急忙插话，「我想我们最好还是回自己车厢去。眼前摆着这么大一个假期，我们得抓紧歇息。」
+“我在你们这个岁数，二十上下，想进太空学院想得发疯，认识的人里谁都没我那么痴。”他顿了顿。“只有一个人例外。我打小一块儿长大的伙伴——名叫肯尼思（Kenneth）——”
 
-「可是，罗杰！」汤姆叫了起来。
+“抱歉，先生，”罗杰急忙插话，“我想我们最好还是回自己车厢去。眼前摆着这么大一个假期，我们得抓紧歇息。”
+
+“可是，罗杰！”汤姆叫了起来。
 
 ===Original===
 Bernard smiled. “I understand, Roger. Sometimes I forget that I’m an old man. And when you’ve already tasted the excitement of space travel, talk like mine must seem rather dull.” He stood up and faced the three cadets. “It’s been very pleasant, Corbett, Astro, Roger. Now run along and get your rest. I’ll just sit here for a while and watch the scenery.”
@@ -4164,13 +4264,14 @@ There was a chorus of good-byes and the boys returned to their car. But there wa
 
 “Roger,” said Tom, “I want to ask you something.”
 ===Chinese===
-伯纳德莞尔。「我明白，罗杰。有时候，我忘了自己已经是个老头子。你们已经尝到过太空旅行的刺激，再听我这番陈年旧话，自然觉得乏味。」他站起身，面对三名学员。「非常愉快，科贝特、阿斯特罗、罗杰。去歇着吧，我就在这儿坐一会儿，看看风景。」
 
-「谢谢您，先生，」汤姆说，「谢谢这顿晚饭——还有您的相伴——还有一切。」他讪讪地收了尾。
+伯纳德莞尔。“我明白，罗杰。有时候，我忘了自己已经是个老头子。你们已经尝到过太空旅行的刺激，再听我这番陈年旧话，自然觉得乏味。”他站起身，面对三名学员。“非常愉快，科贝特、阿斯特罗、罗杰。去歇着吧，我就在这儿坐一会儿，看看风景。”
+
+“谢谢您，先生，”汤姆说，“谢谢这顿晚饭——还有您的相伴——还有一切。”他讪讪地收了尾。
 
 一片道别声中，男孩们回到自己的车厢。可这一回，话头稀了。车厢里的灯光渐渐调暗，好让乘客入睡。汤姆却一直听着单轨列车低低的咔嗒声——心里也一直翻腾着。终于，睡在旁边的罗杰醒了一小会儿。
 
-「罗杰，」汤姆说，「我想问你件事。」
+“罗杰，”汤姆说，“我想问你件事。”
 
 ===Original===
 “Wait’ll the mornin’,” mumbled Roger. “Wanta sleep.”
@@ -4186,13 +4287,14 @@ Roger! Why had he acted so strangely at dinner?
 Tom remembered the night he saw Roger in Galaxy Hall alone at night, and the sudden flash on the field a few days before when they had won the mercuryball game. Was there some reason behind his companion’s strange actions? In vain, Tom racked his brain to find the answer. There had to be some explanation. Yet what could it possibly be? He tossed and turned and worried and finally—comfortable as the monorail car was—he fell asleep from sheer exhaustion.
 ---
 ===Chinese===
-「等到明儿早上吧，」罗杰咕哝。「想睡觉。」
 
-「你对伯纳德那副做派，」汤姆不肯罢休。「吃了人家一顿饭，转头又像躲毒药似的躲着人家。为什么，罗杰？」
+“等到明儿早上吧，”罗杰咕哝。“想睡觉。”
 
-对方倏地坐得笔直。「你听着，」他说。「你听着！」跟着又瘫回椅背，闭上了眼睛。「让我睡，科贝特。让我睡，跟你说。」他转过身去，不一会儿就发出深沉的鼾声，可汤姆确信，罗杰根本没睡着——他清醒得很，正被什么了不得的心事搅着。
+“你对伯纳德那副做派，”汤姆不肯罢休。“吃了人家一顿饭，转头又像躲毒药似的躲着人家。为什么，罗杰？”
 
-汤姆靠回椅背，望着窗外掠过的平原，又仰头望进太空深深的墨黑里。月亮正圆，又大又满。他辨认出了雨海（Mare Imbrium）——从地球上能望见的月球最大的平坦平原，人类已在那里建起了宏伟的月球城。再往无边的深黑远处，他望见了火星，像一颗浅红的宝石幽幽发光。用不了多久，他就要重返那片星空。用不了多久，他就要登上*「北极星号」*，和阿斯特罗、罗杰一起点火升空——
+对方倏地坐得笔直。“你听着，”他说。“你听着！”跟着又瘫回椅背，闭上了眼睛。“让我睡，科贝特。让我睡，跟你说。”他转过身去，不一会儿就发出深沉的鼾声，可汤姆确信，罗杰根本没睡着——他清醒得很，正被什么了不得的心事搅着。
+
+汤姆靠回椅背，望着窗外掠过的平原，又仰头望进太空深深的墨黑里。月亮正圆，又大又满。他辨认出了雨海（Mare Imbrium）——从地球上能望见的月球最大的平坦平原，人类已在那里建起了宏伟的月球城。再往无边的深黑远处，他望见了火星，像一颗浅红的宝石幽幽发光。用不了多久，他就要重返那片星空。用不了多久，他就要登上「北极星号」，和阿斯特罗、罗杰一起点火升空——
 
 罗杰！晚饭时他怎么会那般反常？
 
@@ -4211,15 +4313,16 @@ The three cadets stepped out of the monorail and walked across the platform to a
 
 “And get this speed bug outa here in a hurry,” Roger told him. “There’s a lot we want to do.”
 ===Chinese===
+
 原子城！它以土卫六——土星的卫星——上廉价开采的透明水晶筑成，从北美一片不毛的荒原上拔地而起，成了宇宙的橱窗。这里是全部太空交通通信的中枢，一座水晶巨厦鳞次栉比的骄傲之城。最早的移动步道、气动飞车（air car）、三维立体影剧，以及数以百计改善生活的妙想，都在这里诞生。
 
 而伟大的太阳系联盟，也正定都于原子城，其府邸底座占地四分之一英里，巍峨的塔身高高地插上三千英尺的云天。
 
 三名学员走下单轨列车，穿过站台，登上一辆候客的气动飞车——喷气动力，泪滴形车身，顶上是一整块透明水晶。
 
-「要本城最好的饭店。」阿斯特罗派头十足地吩咐司机。
+“要本城最好的饭店。”阿斯特罗派头十足地吩咐司机。
 
-「再麻烦把这辆飞毛腿赶紧开起来。」罗杰补了一句。「我们要干的事，多着呢。」
+“再麻烦把这辆飞毛腿赶紧开起来。”罗杰补了一句。“我们要干的事，多着呢。”
 
 ===Original===
 The driver couldn’t help smiling at the three cadets so obviously enjoying their first leave.
@@ -4232,15 +4335,16 @@ The driver couldn’t help smiling at the three cadets so obviously enjoying the
 
 “The *Venus*!” roared Astro.
 ===Chinese===
+
 三个学员头一回休假，那股高兴劲儿明明白白写在脸上，司机禁不住笑了。
 
-「本城有三家顶尖饭店，」他说，「一家赛一家。地球饭店、火星饭店，还有金星饭店。」
+“本城有三家顶尖饭店，”他说，“一家赛一家。地球饭店、火星饭店，还有金星饭店。”
 
-「地球饭店。」汤姆投了一票。
+“地球饭店。”汤姆投了一票。
 
-「火星饭店！」罗杰嚷嚷。
+“火星饭店！”罗杰嚷嚷。
 
-「*金星*饭店！」阿斯特罗大吼。
+“*金星*饭店！”阿斯特罗大吼。
 
 ===Original===
 “All right,” said the driver with a laugh, “make up your minds.”
@@ -4253,13 +4357,14 @@ The driver couldn’t help smiling at the three cadets so obviously enjoying the
 
 As the little car sped along the broad avenue, Tom remembered how often, as a boy, he’d envied the Space Cadets who’d come to his home town of New Chicago on leave. Now here *he* was—in uniform, with a three-day pass, and all of Atom City to enjoy it in.
 ===Chinese===
-「好啦，」司机笑道，「你们倒是拿个主意呀。」
 
-「哪家离市中心最近？」汤姆问。
+“好啦，”司机笑道，“你们倒是拿个主意呀。”
 
-「火星饭店。」
+“哪家离市中心最近？”汤姆问。
 
-「那就朝火星点火升空！」汤姆一声令下，气动飞车嗖地射出车站，爬升到离地五十英尺的高空，汇入快速道的滚滚车流。
+“火星饭店。”
+
+“那就朝火星点火升空！”汤姆一声令下，气动飞车嗖地射出车站，爬升到离地五十英尺的高空，汇入快速道的滚滚车流。
 
 小车沿宽阔大道飞驰，汤姆想起小时候，他有多少回羡慕那些休假来到家乡新芝加哥的太空学员。如今，*他*自己也穿上了制服，揣着三天通行假条，整个原子城任他畅游。
 
@@ -4274,15 +4379,16 @@ The boys advanced toward the huge circular reception desk where a pretty girl wi
 
 “You’re a lucky girl,” said Roger. “It just so happens you *can* help me. We’ll have dinner together—just the two of us—and then we’ll go to the stereos. After which we’ll—”
 ===Chinese===
+
 几分钟后，气动飞车在火星饭店门前停下。入口巍然矗立在学员们眼前——一个巨大的门洞，缀满五色纷呈的华美玻璃与水晶。
 
 他们走过高挑穹顶的前厅，朝总台走去。四周撑起天顶的廊柱，全由最纯净的水晶铸就。双脚踏上金星丛林草织就的长绒地毯，软软地陷了进去，莹莹生光。
 
 三个男孩走向巨大的环形接待台，一位红头发的漂亮姑娘正在那里迎客。
 
-「有什么能为您效劳的吗？」她问，绽出一脸耀眼的微笑。
+“有什么能为您效劳的吗？”她问，绽出一脸耀眼的微笑。
 
-「你真是个走运的姑娘，」罗杰说。「赶得巧，你*确实*帮得上我的忙。咱们共进晚餐——就我们两个——然后去看立体影剧。看完之后呢，咱们就——」
+“你真是个走运的姑娘，”罗杰说。“赶得巧，你*确实*帮得上我的忙。咱们共进晚餐——就我们两个——然后去看立体影剧。看完之后呢，咱们就——”
 
 ===Original===
 The girl shook her head sadly. “I can see your friend’s got a bad case of rocket shock,” she said to Tom.
@@ -4295,15 +4401,16 @@ The girl shook her head sadly. “I can see your friend’s got a bad case of ro
 
 “How many rooms in this hotel, Beautiful?” asked Roger.
 ===Chinese===
-姑娘难过地摇摇头。「我看你这位朋友的火箭休克症（rocket shock）病得不轻。」她对汤姆说。
 
-「一点没错。」汤姆承认。「不过您只要给我们一间三人房，我们保准他不打扰任何人。」
+姑娘难过地摇摇头。“我看你这位朋友的火箭休克症（rocket shock）病得不轻。”她对汤姆说。
 
-「呸，」罗杰说，「去放你的喷气尾气吧！」
+“一点没错。”汤姆承认。“不过您只要给我们一间三人房，我们保准他不打扰任何人。”
 
-「我这里收着一整套很棒的房型幻灯片（photo-slides），几位要不要过过目？」姑娘提议。
+“呸，”罗杰说，“去放你的喷气尾气吧！”
 
-「贵店共有多少间房，美人儿？」罗杰问。
+“我这里收着一整套很棒的房型幻灯片（photo-slides），几位要不要过过目？”姑娘提议。
+
+“贵店共有多少间房，美人儿？”罗杰问。
 
 ===Original===
 “Nearly two thousand,” answered the girl.
@@ -4318,17 +4425,18 @@ The girl shook her head sadly. “I can see your friend’s got a bad case of ro
 
 “Sure thing, Lovely!” said Roger with a lazy smile.
 ===Chinese===
-「将近两千间。」姑娘答道。
 
-「这两千间，间间都有幻灯片？」
+“将近两千间。”姑娘答道。
 
-「是啊。」姑娘答。「您问这个做什么？」
+“这两千间，间间都有幻灯片？”
 
-「你和阿斯特罗去遛遛弯儿，科贝特。」罗杰咧嘴一笑。「挑房间的活儿，交给我！」
+“是啊。”姑娘答。“您问这个做什么？”
 
-「您的意思是，」姑娘有点慌了，「您想把所有的幻灯片都看上一遍？」
+“你和阿斯特罗去遛遛弯儿，科贝特。”罗杰咧嘴一笑。“挑房间的活儿，交给我！”
 
-「当然喽，美人儿！」罗杰懒洋洋地一笑。
+“您的意思是，”姑娘有点慌了，“您想把所有的幻灯片都看上一遍？”
+
+“当然喽，美人儿！”罗杰懒洋洋地一笑。
 
 ===Original===
 “But—but that would take three hours!”
@@ -4341,15 +4449,16 @@ The girl shook her head sadly. “I can see your friend’s got a bad case of ro
 
 “Hey—ouch—hey—lemme go, ya big ape. You’re killing your best friend!” Roger twisted around in Astro’s viselike grasp, to no avail.
 ===Chinese===
-「可——可那得看上三个钟头！」
 
-「这正是我的主意！」罗杰说。
+“可——可那得看上三个钟头！”
 
-「小姐，给我们一间好房间就成。」汤姆插进话来。「还请多包涵曼宁。他这人太聪明，时不时就会晕上一阵，得把他架到角落里救一救。」他朝阿斯特罗递了个眼色。阿斯特罗当即把罗杰拦腰抱起，像抱个奶娃娃似的走开了。
+“这正是我的主意！”罗杰说。
 
-「走喽，你这个太空罗密欧！」阿斯特罗说。
+“小姐，给我们一间好房间就成。”汤姆插进话来。“还请多包涵曼宁。他这人太聪明，时不时就会晕上一阵，得把他架到角落里救一救。”他朝阿斯特罗递了个眼色。阿斯特罗当即把罗杰拦腰抱起，像抱个奶娃娃似的走开了。
 
-「哎——嗷——哎——放开我，你这头大猩猩。你这是要谋害你最好的朋友啊！」罗杰在阿斯特罗铁钳似的臂弯里拼命扭动，全然无济于事。
+“走喽，你这个太空罗密欧！”阿斯特罗说。
+
+“哎——嗷——哎——放开我，你这头大猩猩。你这是要谋害你最好的朋友啊！”罗杰在阿斯特罗铁钳似的臂弯里拼命扭动，全然无济于事。
 
 ===Original===
 “Space fever,” explained Tom. “He’ll be OK soon.”
@@ -4362,15 +4471,16 @@ Tom took the light key and turned toward the slidestairs where Astro was holding
 
 “Hey, Tom,” cried Roger, “tell this Venusian ape to let me go!”
 ===Chinese===
-「太空热（space fever）罢了，」汤姆解释道。「他很快就会好的。」
 
-「我大概明白了。」姑娘强作镇定地笑笑。
+“太空热（space fever）罢了，”汤姆解释道。“他很快就会好的。”
 
-她递给汤姆一支小小的手电筒。「这是你们 2305 F 房的光电灯钥匙（photoelectric light key）。房间在第二百三十层。」
+“我大概明白了。”姑娘强作镇定地笑笑。
+
+她递给汤姆一支小小的手电筒。“这是你们 2305 F 房的光电灯钥匙（photoelectric light key）。房间在第二百三十层。”
 
 汤姆接过灯钥匙，转身朝移动楼梯走去。阿斯特罗正把罗杰牢牢钳在怀里，任他疯狂扭动也脱身不得。
 
-「喂，汤姆，」罗杰大喊，「叫这只金星猩猩放了我！」
+“喂，汤姆，”罗杰大喊，“叫这只金星猩猩放了我！”
 
 ===Original===
 “Promise to behave yourself?” asked Tom.
@@ -4383,13 +4493,14 @@ Tom took the light key and turned toward the slidestairs where Astro was holding
 
 Tom and Astro looked at each other and burst out laughing.
 ===Chinese===
-「保证规规矩矩？」汤姆问。
 
-「我们来这儿就是找乐子的，不是吗？」罗杰寸步不让。
+“保证规规矩矩？”汤姆问。
 
-「那也不等于要你见着漂亮姑娘就非得大献殷勤，闹到被饭店轰出去。」
+“我们来这儿就是找乐子的，不是吗？”罗杰寸步不让。
 
-「漂亮姑娘碍着什么了？」罗杰咆哮。「她们是标配装备，跟雷达扫描器一个道理。少了她们你就活不转！」
+“那也不等于要你见着漂亮姑娘就非得大献殷勤，闹到被饭店轰出去。”
+
+“漂亮姑娘碍着什么了？”罗杰咆哮。“她们是标配装备，跟雷达扫描器一个道理。少了她们你就活不转！”
 
 汤姆和阿斯特罗对望一眼，爆发出大笑。
 
@@ -4404,9 +4515,10 @@ Later, the boys visited the Plaza de Olympia—a huge fountain, filled with wate
 
 But then, for the Space Cadets, came the greatest thrill of all—a trip through the mighty Hall of Science, at once a museum of past progress and a laboratory for the development of future wonders.
 ===Chinese===
-「行了，你这个活宝，」阿斯特罗说。「咱们洗漱去。我还想出去转转，再找点吃的。我又饿了！」
 
-一小时后，沐浴一新、换上洁净制服的*「北极星号」*小队开始了环城游览。他们逛了动物园，看见恐龙、霸王龙，还有许许多多早在几百万年前就从地球上灭绝的巨兽——它们却仍在塔拉（Tara）的丛林里繁衍生息。他们参观了太阳系联盟议事大厅，各大行星，以及土星的土卫六、木星的木卫三（Ganymede）、地球的月球这些较大的卫星所派的代表，就在这里为三行星联盟制定法律。男孩们走过联盟大厦的长廊，瞻仰那些将整个太阳系凝为一体的伟大文献。
+“行了，你这个活宝，”阿斯特罗说。“咱们洗漱去。我还想出去转转，再找点吃的。我又饿了！”
+
+一小时后，沐浴一新、换上洁净制服的「北极星号」小队开始了环城游览。他们逛了动物园，看见恐龙、霸王龙，还有许许多多早在几百万年前就从地球上灭绝的巨兽——它们却仍在塔拉（Tara）的丛林里繁衍生息。他们参观了太阳系联盟议事大厅，各大行星，以及土星的土卫六、木星的木卫三（Ganymede）、地球的月球这些较大的卫星所派的代表，就在这里为三行星联盟制定法律。男孩们走过联盟大厦的长廊，瞻仰那些将整个太阳系凝为一体的伟大文献。
 
 他们满怀敬意地瞻仰了《宇宙权利法案》（Universal Bill of Rights）与《太阳系宪法》（Solar Constitution）的原件文献——两部法典保障着言论、出版、宗教、和平集会与代议制政府的基本自由。就连天不怕地不怕的罗杰·曼宁，也在踮着脚尖走进银河法院（Galactic Court）大法庭时肃然生畏——整个宇宙的最高司法机构，正威严端坐于此。
 
@@ -4425,15 +4537,16 @@ Evening finally came and with it time for fun and entertainment. Tired and leg w
 
 “Yeah,” added Roger. “It’s been five hours since your last meal—not five weeks!”
 ===Chinese===
+
 这座水晶宫殿里，数以千计的实验正在同时进行；身为太空学员，男孩们获准亲眼见证其中几项。他们看到一个项目，力图更高效地驯服太阳射线；另一个项目，志在为火星研制新型肥料，好让那颗行星的居民在干旱的沙漠里种出自己的粮食，不必再从别的世界进口。还有科学家在设法驯化金星丛林植物，让它们能在供氧稀薄的其他行星上生长；更有人投身医学，寻找一种能对抗一切疾病的通用抗体。
 
 夜晚终于来临，玩乐的时辰也到了。学员们疲惫不堪，双腿酸软，踏上移动步道，任它把自己载往原子城市中心一家巨大的餐厅。
 
-「吃的！」水晶大门在面前敞开，阿斯特罗欢呼起来。「闻闻！真正的、地地道道的吃的！」他直奔一张桌子冲去。
+“吃的！”水晶大门在面前敞开，阿斯特罗欢呼起来。“闻闻！真正的、地地道道的吃的！”他直奔一张桌子冲去。
 
-「站住，阿斯特罗，」汤姆大喊。「悠着点。」
+“站住，阿斯特罗，”汤姆大喊。“悠着点。”
 
-「就是，」罗杰补上一刀。「离你上一顿饭才五个钟头——可不是五个礼拜！」
+“就是，”罗杰补上一刀。“离你上一顿饭才五个钟头——可不是五个礼拜！”
 
 ===Original===
 “Meal!” snorted the Venusian cadet. “Call four spaceburgers a meal? And anyway, it’s been six hours, not five.”
@@ -4446,15 +4559,16 @@ The three boys ate hungrily as course after course appeared on the middle of the
 
 “Al James!” cried Roger and quickly got up to shake hands. “Of all the guys in the universe to show up! Sit down and have a bite with us.”
 ===Chinese===
-「那也配叫饭！」金星学员嗤之以鼻。「四个太空汉堡（spaceburgers）就算一顿饭？再说了，是六个钟头，不是五个。」
+
+“那也配叫饭！”金星学员嗤之以鼻。“四个太空汉堡（spaceburgers）就算一顿饭？再说了，是六个钟头，不是五个。”
 
 汤姆和罗杰大笑着跟朋友进了门。运气不错，他们在离门不远的地方找到一张桌子。阿斯特罗一把抓过话筒，照例点下一桌吓人的晚饭。
 
 三个男孩狼吞虎咽，一道道菜肴经由厨房的直送井道，源源出现在桌子中央。曼宁吃得全神贯注，竟没留意一个高个子黑发青年正朝这边走来，年纪与他相仿，一身太空客运公司（Passenger Space Service）的红棕色制服。可这位头戴船长高檐帽的年轻人，忽然一眼瞧见了罗杰。
 
-「曼宁，」他喊道，「什么风把你吹到这儿来了？」
+“曼宁，”他喊道，“什么风把你吹到这儿来了？”
 
-「阿尔·詹姆斯（Al James）！」罗杰叫出声，赶忙起身握手。「全宇宙这么多人，偏偏是你露面！坐下，跟我们一起吃点。」
+“阿尔·詹姆斯（Al James）！”罗杰叫出声，赶忙起身握手。“全宇宙这么多人，偏偏是你露面！坐下，跟我们一起吃点。”
 
 ===Original===
 The space skipper sat down. Roger introduced him to Tom and Astro. There was a round of small talk.
@@ -4467,15 +4581,16 @@ Astro almost choked on a mouthful of food. He shot a glance at Tom, who shook hi
 
 James grinned broadly. “I remember how you used to talk back home. The Space Cadets were a bunch of tin soldiers trying to feel important. The Academy was a lot of space gas. I guess, now, you’ve changed your mind.”
 ===Chinese===
+
 这位太空船长坐了下来。罗杰把他介绍给汤姆和阿斯特罗。随后是一番闲聊寒暄。
 
-「你到底图什么去当了太空学员，罗杰？」詹姆斯终于问道。
+“你到底图什么去当了太空学员，罗杰？”詹姆斯终于问道。
 
-「唉，你也知道是怎么回事，」罗杰说。「什么事都能习惯。」
+“唉，你也知道是怎么回事，”罗杰说。“什么事都能习惯。”
 
 阿斯特罗差点被一口饭噎住。他朝汤姆猛地递眼色，汤姆却摇了摇头，像在警告他别开口。
 
-詹姆斯咧嘴大笑。「我还记得你在老家那套高论。太空学员是一帮装腔作势的铁皮兵。学院里全是太空废气（space gas）。我猜，你这会儿改变看法了吧。」
+詹姆斯咧嘴大笑。“我还记得你在老家那套高论。太空学员是一帮装腔作势的铁皮兵。学院里全是太空废气（space gas）。我猜，你这会儿改变看法了吧。”
 
 ===Original===
 “Maybe I have,” said Roger. He glanced uneasily at his two friends, but they pretended to be busy eating. “Maybe I have.” Roger’s eyes narrowed, his voice became a lazy drawl. “At that it’s better’n being a man in a monkey suit, with nothing to do but impress the passengers and order around the crew.”
@@ -4488,15 +4603,16 @@ James grinned broadly. “I remember how you used to talk back home. The Space C
 
 “Blast off,” shouted Roger, “before I fuse your jets.”
 ===Chinese===
-「也许吧，」罗杰说。他不安地瞟了两位队友一眼，可他们装作埋头大吃。「也许吧。」罗杰双目一眯，声音拖成了懒洋洋的长调。「再怎么说，也强过穿着猴子服（monkey suit）的家伙——除了唬弄唬弄乘客、把船员呼来喝去，正经事一样不干。」
 
-「慢着，」詹姆斯说。「你这话是什么意思？」
+“也许吧，”罗杰说。他不安地瞟了两位队友一眼，可他们装作埋头大吃。“也许吧。”罗杰双目一眯，声音拖成了懒洋洋的长调。“再怎么说，也强过穿着猴子服（monkey suit）的家伙——除了唬弄唬弄乘客、把船员呼来喝去，正经事一样不干。”
 
-「没什么意思。就是我对你们这些客运大人的观感罢了——连火箭管和射线枪喷嘴都分不清的大人。」
+“慢着，”詹姆斯说。“你这话是什么意思？”
 
-「听着，曼宁，」詹姆斯回敬道。「用不着恼羞成怒，就因为你除了当太空学员，再也混不出更好的名堂。」
+“没什么意思。就是我对你们这些客运大人的观感罢了——连火箭管和射线枪喷嘴都分不清的大人。”
 
-「点火滚蛋，」罗杰吼道，「不然我烧熔你的喷管。」
+“听着，曼宁，”詹姆斯回敬道。“用不着恼羞成怒，就因为你除了当太空学员，再也混不出更好的名堂。”
+
+“点火滚蛋，”罗杰吼道，“不然我烧熔你的喷管。”
 
 ===Original===
 Tom spoke up. “I think you’d better go, Captain.”
@@ -4509,15 +4625,16 @@ James took a good look at Astro’s powerful frame. Without another word he walk
 
 Tom shook his head. “That pal of yours is a real Space Cadet fan, isn’t he, Roger?”
 ===Chinese===
-汤姆开了口。「我想您最好现在就走，船长。」
 
-「我外面还带着六个人呢。」对方冷笑。「我什么时候想走，就什么时候走。」
+汤姆开了口。“我想您最好现在就走，船长。”
 
-「现在就是时候。」阿斯特罗接口。他站起身，挺出全部身高。「我们不想惹麻烦，」金星来的学员说，「可也绝不会为了躲麻烦，就给自己的喷管踩刹车。」
+“我外面还带着六个人呢。”对方冷笑。“我什么时候想走，就什么时候走。”
+
+“现在就是时候。”阿斯特罗接口。他站起身，挺出全部身高。“我们不想惹麻烦，”金星来的学员说，“可也绝不会为了躲麻烦，就给自己的喷管踩刹车。”
 
 詹姆斯上上下下打量了一番阿斯特罗雄壮的块头。一句话没再说，他走开了。
 
-汤姆摇了摇头。「你那位老朋友，可真是太空学员的铁杆迷，啊，罗杰？」
+汤姆摇了摇头。“你那位老朋友，可真是太空学员的铁杆迷，啊，罗杰？”
 
 ===Original===
 “Yeah,” said Astro. “Just like Manning is himself.”
@@ -4530,15 +4647,16 @@ Tom shook his head. “That pal of yours is a real Space Cadet fan, isn’t he, 
 
 “There’s a call for you. Seems they’ve been trying to reach you all over Atom City.” He placed the teleceiver screen on the table, plugged it into a floor socket and set the dials.
 ===Chinese===
-「可不是嘛，」阿斯特罗说。「曼宁迷起自己来，正是这样。」
 
-「听我说，」罗杰说。「听着，你们俩——」他欲言又止，似乎还想再说什么，末了却又转回去对着自己的晚饭。「吃吧——把饭吃完。」他咕哝道。他俯身在餐盘上，眼睛都不抬地吃着。桌上再没人开口，直到一个年轻人捧着一台便携式视讯机（teleceiver）屏幕走了过来。
+“可不是嘛，”阿斯特罗说。“跟曼宁自己一模一样。”
 
-「打扰一下，」他说。「哪位是汤姆·科贝特学员？」
+“听我说，”罗杰说。“听着，你们俩——”他欲言又止，似乎还想再说什么，末了却又转回去对着自己的晚饭。“吃吧——把饭吃完。”他咕哝道。他俯身在餐盘上，眼睛都不抬地吃着。桌上再没人开口，直到一个年轻人捧着一台便携式视讯机（teleceiver）屏幕走了过来。
 
-「呃——我就是。」汤姆应道。
+“打扰一下，”他说。“哪位是汤姆·科贝特学员？”
 
-「有您的通话。看样子，他们把整个原子城都翻遍了找您。」他把视讯机屏幕放到桌上，插进地面插座，调好旋钮。
+“呃——我就是。”汤姆应道。
+
+“有您的通话。看样子，他们把整个原子城都翻遍了找您。”他把视讯机屏幕放到桌上，插进地面插座，调好旋钮。
 
 ===Original===
 “Hope’s there’s nothing wrong at home,” said Tom to his friends. “My last letter from Mom said Billy was messing around with a portable atom reactor and she was afraid he might blow himself up.”
@@ -4551,15 +4669,16 @@ A picture began to take shape on the screen. “Migosh,” said Astro. “It’s
 
 “Wish you could stay there,” said Captain Strong.
 ===Chinese===
-「但愿家里没出事。」汤姆对朋友们说。「上回妈妈的信里还念叨，说比利（Billy）在捣鼓一台便携式原子反应堆，她怕他把自己炸上天。」
 
-屏幕上，图像渐渐显形。「我的天，」阿斯特罗说。「是斯特朗上校。」
+“但愿家里没出事。”汤姆对朋友们说。“上回妈妈的信里还念叨，说比利（Billy）在捣鼓一台便携式原子反应堆，她怕他把自己炸上天。”
 
-「千真万确。」上校的影像说。「吃着晚饭呢，啊，孩子们？唔唔——那烤虾看着真不赖。」
+屏幕上，图像渐渐显形。“我的天，”阿斯特罗说。“是斯特朗上校。”
 
-「好得不得了。」阿斯特罗说。「您在这儿就好了。」
+“千真万确。”上校的影像说。“吃着晚饭呢，啊，孩子们？唔唔——那烤虾看着真不赖。”
 
-「我倒巴望你们能一直待在那儿。」斯特朗上校说。
+“好得不得了。”阿斯特罗说。“您在这儿就好了。”
+
+“我倒巴望你们能一直待在那儿。”斯特朗上校说。
 
 ===Original===
 “Oh, no!” moaned Astro. “Don’t tell me!”
@@ -4570,13 +4689,14 @@ A picture began to take shape on the screen. “Migosh,” said Astro. “It’s
 
 “This is an official order, Corbett. So you have priority over all civilian transportation.” The Solar Guard captain smiled. “I’ve tied up a whole bank of teleceivers in Atom City searching for you. Get back to Space Academy fast—commandeer an air car if you must, but be here by six hundred hours!” The captain waved a cheery good-bye and the screen went dark.
 ===Chinese===
-「哦，不！」阿斯特罗哀号。「别告诉我！」
 
-「抱歉了，孩子们。」视讯机里传出声音。「就是这么回事。你们必须立即返回学院。全体学员军团已奉命进入太空，参加特别演习。明早六百时，我们点火升空。」
+“哦，不！”阿斯特罗哀号。“别告诉我！”
 
-「可是，长官，」汤姆提出异议，「要等到明天早上才有单轨列车呀！」
+“抱歉了，孩子们。”视讯机里传出声音。“就是这么回事。你们必须立即返回学院。全体学员军团已奉命进入太空，参加特别演习。明早六百时，我们点火升空。”
 
-「这是正式命令，科贝特。因此你们享有一切民用交通的优先权。」太阳警卫队上校笑了。「我把原子城一整排视讯机都占下来找你们了。火速赶回太空学院——实在不行，就征用一辆气动飞车，但六百时整，必须给我到这儿！」上校欢快地挥手道别，屏幕暗了下去。
+“可是，长官，”汤姆提出异议，“要等到明天早上才有单轨列车呀！”
+
+“这是正式命令，科贝特。因此你们享有一切民用交通的优先权。”太阳警卫队上校笑了。“我把原子城一整排视讯机都占下来找你们了。火速赶回太空学院——实在不行，就征用一辆气动飞车，但六百时整，必须给我到这儿！”上校欢快地挥手道别，屏幕暗了下去。
 
 ===Original===
 “Space maneuvers,” breathed Astro. “The real thing.”
@@ -4585,11 +4705,12 @@ A picture began to take shape on the screen. “Migosh,” said Astro. “It’s
 
 “Our first hop into deep space!” said Roger. “Let’s get out of here!”
 ===Chinese===
-「太空演习，」阿斯特罗轻声说。「真刀真枪的。」
 
-「是啊，」汤姆应道。「来喽！」
+“太空演习，”阿斯特罗轻声说。“真刀真枪的。”
 
-「咱们头一跳，就跳进深空！」罗杰说。「还等什么，出发！」
+“是啊，”汤姆应道。“来喽！”
+
+“咱们头一跳，就跳进深空！”罗杰说。“还等什么，出发！”
 
 ## XII / XII
 
@@ -4600,9 +4721,10 @@ Aboard the space cruiser *Polaris*, Tom Corbett turned away from the control boa
 “Astro, Roger, stand by!”
 
 ===Chinese===
+
 “A中队（squadron）以下各舰，立即点火升空！”沃尔特斯指挥官的声音在视讯机里轰然作响。学院太空港管制塔里，他从面前的一幅星图上警觉地抬起头，开始逐一报出舰名：“「五车二号」，轨道切线——09834；「大角星号」，轨道切线——09835；「半人马号」，轨道切线——09836；「北极星号」，轨道切线——09837！”
 在「北极星号」火箭巡洋舰上，汤姆·科贝特从操纵台前转过身来。“是叫咱们，长官。”他对斯特朗上校说。
-“很好，科贝特。”这位太阳警卫队上校走到舱内通话器前，啪的一声合上开关。
+“很好，科贝特。”这位太阳警卫队上校走到舰内通话器前，啪的一声合上开关。
 “阿斯特罗，罗杰，准备！”
 
 ===Original===
@@ -4625,8 +4747,9 @@ Tom turned to the teleceiver. “Rocket cruiser *Polaris* to spaceport control.�
 “Cooling pumps, aye,” came from Astro.
 
 ===Chinese===
+
 “……点火倒计时两分——0648 时。……”
-“收到，信号清晰。”汤姆说。他关掉视讯机，转回舱内通话器。“准备升空！控制甲板呼叫雷达甲板。罗杰，前方和上方的飞行轨迹都畅通吗？”
+“收到，信号清晰。”汤姆说。他关掉视讯机，转回舰内通话器。“准备升空！控制甲板呼叫雷达甲板。罗杰，前方和上方的飞行轨迹都畅通吗？”
 “前方、上方，全部畅通。”罗杰回答。
 “控制甲板呼叫动力甲板……冷却泵充能！”
 “冷却泵，充能。”阿斯特罗复诵。
@@ -4638,10 +4761,11 @@ The clock hand reached the ten-second mark.
 “Stand by to raise ship!” Tom called into the intercom. The red hand moved steadily, inexorably. Tom reached for the master switch.
 
 ===Chinese===
+
 巨舰开始簌簌震颤——动力甲板上强劲的泵机渐渐攒足了势头。
 汤姆把自己扣进驾驶座，开始查看面前的一排排表盘。待到样样满意，他目光钉住计时器的秒针。头顶上，视讯机屏幕送来学院太空港清晰的画面。他望着一条条巨型巡洋舰接二连三腾空而起，火箭似的射向浩渺太空。
 计时器的指针走上了十秒刻度。
-“准备升空！”汤姆冲着舱内通话器喊道。红色指针一格一格稳稳地爬，毫不容情。汤姆伸手握住总开关。
+“准备升空！”汤姆冲着舰内通话器喊道。红色指针一格一格稳稳地爬，毫不容情。汤姆伸手握住主开关。
 
 ===Original===
 “Blast off minus—five—four—three—two—one—zero!”
@@ -4674,9 +4798,10 @@ Astro had deliberately turned the intercom on so Roger on the radar deck might h
 “Listen, you rocket-headed grease monkey,” yelled Roger. “If you so much as smell that grub, I’ll come down and feed you into the reactant chamber!”
 
 ===Chinese===
+
 “这才叫服务到家。”阿斯特罗说。他光着膀子，胯间勒一条宽皮带，插满大小形状各异的扳手；一手攥着一团废棉纱，不住地擦拭原子发动机的表面，两眼则时刻扫视着面前密密麻麻的仪表，搜寻发动机哪怕最细微的故障征兆。
 “不用给曼宁送了，他那一份我包圆儿。”
-阿斯特罗是存心把舱内通话器开着的，好让雷达甲板上的罗杰听见。那个角落的回敬来得又快又冲。
+阿斯特罗是存心把舰内通话器开着的，好让雷达甲板上的罗杰听见。那个角落的回敬来得又快又冲。
 “听着，你这个满脑子火箭的油猴子！”罗杰吼道，“那口吃的你敢沾一星半点儿，我就下去把你塞进反应燃料室（reactant chamber）里去！”
 
 ===Original===
@@ -4746,8 +4871,9 @@ Strong cut him off. “Corbett, you are in complete command. Take over—you’r
 “Yes, sir!” said Tom. He turned back to the control board, his face flushed with excitement. Twenty-four ships to maneuver and the responsibility all his own. Via a chart projected on a screen, he studied various approaches to the Moon and Luna City. What would he do if he were in command of the invading fleet? He noticed the Moon was nearing a point where it would be in eclipse on Luna City itself. He studied the chart further, made several notations and turned to the teleceiver.
 
 ===Chinese===
+
 汤姆转向斯特朗上校。
-“你觉得咱们该不该逼近——”
+“您觉得咱们该不该逼近——”
 斯特朗打断了他。“科贝特，指挥权已经全在你手里。接手干吧——跟我说话，是在耽误工夫！”
 “是，长官！”汤姆说。他转回操纵台，兴奋得满脸通红。二十四条船任他调度，责任全压在他一个人肩上。他借着投映在屏幕上的星图，把通往月球和月球城的一条条进路琢磨了个遍。倘若指挥入侵舰队的是他，他会怎么打？他注意到，月球正逼近一个位置——到那时，月球城本身将沉入月食的暗影。他继续推详星图，做了几处标记，转身面向视讯机。
 
@@ -4758,10 +4884,11 @@ Strong cut him off. “Corbett, you are in complete command. Take over—you’r
 “Get that, Astro?” asked Tom on the intercom.
 
 ===Chinese===
-“注意——注意——旗舰「北极星号」呼叫B、C中队——开赴七号星图八、九扇区，在那两个扇区担任巡逻。D、F中队注意——以紧急太空速度赶赴月球城，在月球城太空港上空十万英尺的高度悬停，等候后续命令。F中队三号、四号船注意——开赴六号星图六十八至七十五扇区，全部火箭熄火，就地待命。F中队其余的一号、二号船，编入A中队。A中队原地待命。”汤姆瞥了一眼时钟，按下舱内通话器的按钮。
+
+“注意——注意——旗舰「北极星号」呼叫B、C中队——开赴七号星图八、九扇区，在那两个扇区担任巡逻。D、F中队注意——以紧急太空速度赶赴月球城，在月球城太空港上空十万英尺的高度悬停，等候后续命令。F中队三号、四号船注意——开赴六号星图六十八至七十五扇区，全部火箭熄火，就地待命。F中队其余的一号、二号船，编入A中队。A中队原地待命。”汤姆瞥了一眼时钟，按下舰内通话器的按钮。
 “航线算好了吗，罗杰？”
 “右舷火箭偏转三度，黄道面上方七十八度，保准把你送到月球大道和月落街的街角——月球城的正中心，太空小子！”罗杰答道。
-“听清了，阿斯特罗？”汤姆对着舱内通话器问。
+“听清了，阿斯特罗？”汤姆对着舰内通话器问。
 
 ===Original===
 “All set,” replied Astro.
@@ -4771,9 +4898,10 @@ Tom turned back to the intercom.
 At more than five thousand miles an hour, the *Polaris* hurtled toward its destination. One by one the remaining ships moved alongside until all six had their needlelike noses pointed toward the pale satellite of the Moon.
 
 ===Chinese===
+
 “一切就绪。”阿斯特罗回答。
-“A中队各船注意——我是旗舰——代号「星光」（Starlight）——本舰转向。准备向我靠拢编队！”
-汤姆转回舱内通话器。
+“A中队各船注意——我是旗舰——代号‘星光’（Starlight）——本舰转向。准备向我靠拢编队！”
+汤姆转回舰内通话器。
 “动力甲板，执行！”
 「北极星号」以每小时五千多英里的速度朝目的地疾飞。其余各船次第靠上两翼，直到全部六条船针尖似的船首，齐刷刷指向那颗苍白的卫星——月球。
 
@@ -4804,10 +4932,11 @@ Roger’s voice came on. “Got a report for you, Tom. From command ship, Squadr
 Tom checked his charts and turned to the intercom.
 
 ===Chinese===
+
 “是的，长官。不过我也把B、C两中队派到了七号星图的八、九扇区。这样，入侵者若从那边下手，我手里还有一支游动中队可以驰援。反过来说，他若侥幸突破我的外层防御，月球城上空还有D、E两中队构成内层防御。至于A中队，我们先抢上去接敌，兴许能削弱他——至少挫掉他攻势的锋头——再让B、C、D、E四个中队从三个方向合击，把他收拾干净。”
 斯特朗默默点头。这个年轻学员正有板有眼地摆开一套防御战略。只要他能按计划走到底，进犯月球城的入侵者就讨不到多少便宜——哪怕他们不惜血本。
 罗杰的声音插了进来。“汤姆，有份战报。B中队指挥舰来的。他们发现了入侵者，正在迎上去。”
-汤姆核了核星图，转向舱内通话器。
+汤姆核了核星图，转向舰内通话器。
 
 ===Original===
 “Send them this message, Roger,” he said. “From Starlight, to command ship, Squadrons B and C—approach enemy ships from position of chart nineteen, sections one through ten.”
@@ -4816,10 +4945,11 @@ Strong smiled. Tom was driving his heaviest force between the invading fleet and
 Tom gave more crisp orders to his squadrons. He asked Roger for an estimated range, and then, rechecking his position, turned again to the intercom.
 
 ===Chinese===
-“罗杰，替我把这道命令发过去，”他说，“「星光」致B、C两中队指挥舰——从十九号星图一至十区的阵位向敌舰进逼。”
+
+“罗杰，替我把这道命令发过去，”他说，“‘星光’致B、C两中队指挥舰——从十九号星图一至十区的阵位向敌舰进逼。”
 “明白！”罗杰说。
 斯特朗笑了。汤姆正把自己最重的一支兵力楔进入侵舰队和目标之间——逼着来犯者往圈套里钻。
-汤姆继续向各中队下达一道道干脆利落的命令。他让罗杰报出距离测算，复核了自己的位置，又转向舱内通话器。
+汤姆继续向各中队下达一道道干脆利落的命令。他让罗杰报出距离测算，复核了自己的位置，又转向舰内通话器。
 
 ===Original===
 “Astro, how much could you get out of this baby by opening the by-pass between the cooling pumps and the reactant chamber? That’d mean feeding the stuff into the motors only half cooled.”
@@ -4888,10 +5018,11 @@ In a few brief sentences, Strong outlined Tom’s plan of action to the Academy 
 “Better stuff cotton in Corbett’s ears before he hears all this,” rasped Roger Manning over the intercom. “Or his head’ll be too big to go through the hatch.”
 
 ===Chinese===
+
 “再简单不过了，史蒂夫。我们大伙儿——学院里数得上号的高层——为学员演习设计了一套万无一失的考核。结果你手下这位小小年纪的科贝特，让我们活像一帮业余玩家。”
 “可您总该料到有一方会赢吧？”斯特朗问。
 “当然料到，可不该是这么个赢法。我们原打算让演习闹上两天，双方差错出得足足的，好让我们有得挑、有得记。谁知倒好，我们铅笔还没削尖，科贝特就把整场演习画上了句号。”
-“趁科贝特还没听见这些，最好先往他耳朵里塞两团棉花，”罗杰·曼宁从舱内通话器里干着嗓子说，“不然他脑袋胀起来，非卡在舱口出不去。”
+“趁科贝特还没听见这些，最好先往他耳朵里塞两团棉花，”罗杰·曼宁从舰内通话器里干着嗓子说，“不然他脑袋胀起来，非卡在舱口出不去。”
 
 ===Original===
 “Quiet, Manning,” came Astro’s voice from the power deck. “Your mouth alone is bigger than Tom’s head’ll ever be.”
@@ -4933,8 +5064,9 @@ There was no answer. The passenger ship’s instruments had gone dead.
 “OK, Roger,” said Tom. “Captain Strong’s trying to reach Commander Walters now.” He made a quick mental calculation. “Golly, Roger—if you’ve figured it right, we’re closer to the *Lady Venus* than anyone else!”
 
 ===Chinese===
+
 “「北极星号」呼叫太空学院的沃尔特斯指挥官——沃尔特斯指挥官，请回话！”视讯机里，斯特朗上校的声音十分急迫。
-“我刚推算出「金星夫人号」的假定船位，”罗杰的声音从舱内通话器里传来，“估计她在我们左舷约十七度的方位上，黄道下平面约一百二十八的位置。”
+“我刚推算出「金星夫人号」的假定船位，”罗杰的声音从舰内通话器里传来，“估计她在我们左舷约十七度的方位上，黄道下平面约一百二十八的位置。”
 “好的，罗杰，”汤姆说，“斯特朗上校正设法联系沃尔特斯指挥官。”他心里飞快地盘算了一下。“天哪，罗杰——你要是算得没错，咱们比谁离「金星夫人号」都近！”
 
 ===Original===
@@ -5034,10 +5166,11 @@ Strong, bent over the radar scanner, didn’t answer. Finally he turned around a
 “That’s right,” replied Strong. “A white flare means it’s all right to come alongside and couple air locks. A red one means to stand off and wait for instructions.” Strong turned to the intercom.
 
 ===Chinese===
+
 “长官，我们怎么接近她？”汤姆问。
 “最好先等她发射信号弹。”
 “您是说安全识别信号弹？”
-“正是，”斯特朗答道，“白色信号弹表示可以靠帮、对接气闸；红色信号弹表示停在原地，等待指示。”斯特朗转身对着舱内通话器。
+“正是，”斯特朗答道，“白色信号弹表示可以靠帮、对接气闸；红色信号弹表示停在原地，等待指示。”斯特朗转身对着舰内通话器。
 
 ===Original===
 “Control deck to power deck. Reduce thrust to one quarter space speed!”
@@ -5152,7 +5285,8 @@ Strong turned to the intercom. “Astro, get the jet boats ready to blast off im
 “Aye, sir,” said Tom.
 
 ===Chinese===
-斯特朗转向舱内通话器。“阿斯特罗，把喷气艇准备好，立刻点火升空。罗杰，把这条电文发过去：『本人即将登船。请在你们右舷一号喷气艇弹射甲板做好准备，接收本人。署名：斯特朗，太阳警卫队上校。』”
+
+斯特朗转向舰内通话器。“阿斯特罗，把喷气艇准备好，立刻点火升空。罗杰，把这条电文发过去：‘本人即将登船。请在你们右舷一号喷气艇弹射甲板做好准备，接收本人。署名：斯特朗，太阳警卫队上校。’”
 “是，长官！”罗杰应道。
 “汤姆，穿上你的太空服，去帮阿斯特罗一把，准备喷气艇。我得给太空学院回个消息，叫他们马上派出救援。”
 “是，长官。”汤姆说。
@@ -5203,10 +5337,11 @@ The controls of a jet boat were simplicity itself. A half-moon wheel for guiding
 Almost immediately on the opposite side of the *Polaris*, Captain Strong and Tom in the second boat shot away from the rocket cruiser and both boats headed for the stricken spaceship.
 
 ===Chinese===
+
 “喷气艇有自己的一套供氧系统，”阿斯特罗对罗杰说，“咱们在艇里就先用它的，省下太空服里的氧气。”
 “好主意。”罗杰锁好喷气艇的透明塑料气密罩，手指开始拨弄起控制按钮。
 “系好安全带，你这个金星土包子。出发！”罗杰推上身旁的一根操纵杆，把喷气艇甲板同「北极星号」的其余部分隔成气密，再按下那块简陋操纵板上的一个按钮，「北极星号」的一段外壳向后滑开，把他们暴露在空荡荡的太空里。
-喷气艇的操纵装置简单到了极点：一个半月形操纵轮，管上下和左右转向；地板上两个踏板，一个管走，一个管停。罗杰一脚踩上「前进」踏板，小艇便闪身射进了漆黑的太空。
+喷气艇的操纵装置简单到了极点：一个半月形操纵轮，管上下和左右转向；地板上两个踏板，一个管走，一个管停。罗杰一脚踩上“前进”踏板，小艇便闪身射进了漆黑的太空。
 几乎在同一时刻，「北极星号」的另一侧，斯特朗上校和汤姆乘着二号艇也射离了火箭巡洋舰。两条小艇一齐朝那艘遇险的太空船飞去。
 
 ## XIV / XIV
@@ -5543,8 +5678,9 @@ The three boys made a dash for their space suits and the jet boat. Inside the ai
 Tom walked over to the valve that would open the outside hatch.
 
 ===Chinese===
+
 “咱们快离开这儿！”罗杰说。
-三个小伙子冲过去抓起太空服和喷气艇。进了气闸，他们调好氧气阀，等气压均衡了，就驾艇点火升空。
+三个小伙子冲向太空服和喷气艇。进了气闸，他们调好氧气阀，等气压均衡了，就驾艇点火升空。
 “见鬼，”阿斯特罗说，“总该有办法够到那根喷管，把那堆玩意儿倒出去吧！”
 “没门，阿斯特罗，”罗杰说。“脱开装置的控制就在控制箱里，那一片全是散开的辐射，你半分钟都撑不住！”
 汤姆走向开启外侧舱口的阀门。
@@ -5686,9 +5822,10 @@ Tom and Astro looked at him bewilderedly. “What do you mean ‘how’?” aske
 “I mean how are you going to get the tube out of the ship?”
 
 ===Chinese===
+
 “那还等什么，”汤姆说，“把那玩意儿抛出去！”
 “怎么抛？”罗杰没好气地问。
-汤姆和阿斯特罗愕然看着他。“什么叫『怎么抛』？”阿斯特罗问。
+汤姆和阿斯特罗愕然看着他。“什么叫‘怎么抛’？”阿斯特罗问。
 “我是说，你打算怎么把喷管弄出船去？”
 
 ===Original===
@@ -5727,10 +5864,11 @@ They turned to face Roger.
 Fifteen minutes later, as the *Lady Venus* drifted in her silent but deadly orbit, Tom, Roger and Astro still worked feverishly as the Geiger counter ticked off the increasing radioactivity of the wildcatting reaction mass in number-three rocket tube.
 
 ===Chinese===
+
 “怎么样，罗杰？”汤姆问。“你现在驾喷气艇走，也没人会说你孬。”
 “啊——又开会！”罗杰嘟囔。“咱们就光会说话。换点新花样吧，干咱们的活！”
 “好，”汤姆说。“拿一盏应急信号灯，给斯特朗上校打信号。告诉他要干什么。提醒他躲远点——大约两百英里开外。半个钟头之内，成与不成，他自然见分晓！”
-“好啊，”罗杰说，“要是砸了，咱们就给他闪一个大亮，意思是『玩儿完了』！一路顺风！”
+“好啊，”罗杰说，“要是砸了，咱们就给他闪一个大亮，意思是‘玩儿完了’！一路顺风！”
 十五分钟后，「金星夫人号」仍在无声却致命的轨道上漂荡。汤姆、罗杰和阿斯特罗还在拼命地忙活，盖革计数器咔嗒作响，报着三号喷管里那堆失控反应燃料不断攀升的放射性。
 
 ===Original===
@@ -5905,7 +6043,8 @@ Tom, his face changing visibly with each change in Strong’s attitude, finally 
 “Thank you, sir,” said Tom, “but Astro and Roger did as much as I did.”
 
 ===Chinese===
-“……这里是「北极星号」，斯特朗！”扬声器里咯咯地传出这位军官的声音。“以土星环起誓，我真该按条令，把你们三个太空迷了心窍的笨蛋挨条记过，记个满档！”屏幕上，斯特朗的面容渐渐聚焦清晰，他冷冷地盯着汤姆。“那是我这辈子见过的最鲁莽的英雄把式。要是我说了算，我非——我会——唉——”上校的凶光化成了笑容。“我这后半辈子，都得顶着『三位英雄的舰长』的名头过日子啦！干得漂亮，科贝特。这事办得又蠢又险，可是——干得漂亮！”
+
+“……这里是「北极星号」，斯特朗！”扬声器里咯咯地传出这位军官的声音。“以土星环起誓，我真该按条令，把你们三个太空迷了心窍的笨蛋挨条记过，记个满档！”屏幕上，斯特朗的面容渐渐聚焦清晰，他冷冷地盯着汤姆。“那是我这辈子见过的最鲁莽的英雄把式。要是我说了算，我非——我会——唉——”上校的凶光化成了笑容。“我这后半辈子，都得顶着‘三位英雄的舰长’的名头过日子啦！干得漂亮，科贝特。这事办得又蠢又险，可是——干得漂亮！”
 汤姆脸上的神色随着斯特朗态度的每一次转变而明显变化，最后终于咧嘴笑了。
 “谢谢您，长官，”汤姆说，“不过阿斯特罗和罗杰出的力跟我一样多。”
 
@@ -6005,7 +6144,8 @@ Tom turned to the ladder leading to the control deck and disappeared through the
 “… and Astro said we’d need the special equipment at the space shipyards to clean out the radiation, sir. If we took passengers aboard and it suddenly shot up—well, we only have the three lead-lined suits to protect us.”
 
 ===Chinese===
-“他摆弄那块控制甲板的样子，的确像是在这船上生下来似的。”阿斯特罗说。“好了，我得去瞧瞧那几台发动机。咱们马上就要有行动了，不管是什么行动，都得靠那几台配电箱，才能把咱们送到要去的地方。”
+
+“他摆弄那块控制甲板的样子，的确像是在这船上生下来似的。”阿斯特罗说。“好了，我得去瞧瞧那几台发动机。咱们马上就要有行动了，不管是什么行动，都得靠那几台动力家伙，才能把咱们送到要去的地方。”
 “没错，”罗杰说，“我也得把航线和船位算出来。”他转向星图屏，飞快地标绘起来。控制甲板上，斯特朗正在听汤姆讲话。
 “……阿斯特罗说，要清掉辐射，得用太空船厂的专用设备，长官。要是让乘客上船，辐射冷不丁蹿高——那可就糟了，咱们护身的铅衬太空服只有三套。”
 
@@ -6115,8 +6255,9 @@ There was a pause, then Astro’s voice filled the control deck. “I’ll ride 
 “That goes for me, too,” said Roger.
 
 ===Chinese===
+
 “咱们只有一个选择，”汤姆说，声音空落落的。“要么现在就穿上太空服出去，乘喷气艇逃命，盼着氧气耗尽之前有人来捞咱们；要么就驾着这辆太空破车一路坐到底。快拿主意，咱们已经进了火星的引力圈！”
-一阵沉默，随后阿斯特罗的声音灌满了控制甲板。“我就乘这宝贝一路坐到最底下。反正要摔，我也摔在实打实的地面上——哪怕那是火星，不是金星。我可不想在太空里『淘汰』出局！”
+一阵沉默，随后阿斯特罗的声音灌满了控制甲板。“我就乘这宝贝一路坐到最底下。反正要摔，我也摔在实打实的地面上——哪怕那是火星，不是金星。我可不想在太空里‘淘汰’出局！”
 “我也一样。”罗杰说。
 
 ===Original===
@@ -6265,8 +6406,9 @@ The three bruised but otherwise healthy cadets climbed slowly down to the contro
 “Spaceman, this is the biggest hunk of luck we’ve had in the last two hours,” said Roger, taking one of the containers.
 
 ===Chinese===
+
 “那咱们出去瞧瞧，”汤姆说。
-三个学员除了青一块紫一块，别处倒都好端端的。他们慢慢爬下控制甲板，直奔厨房。汤姆在那里找到了六塑料罐火星水。
+三个学员除了青一块紫一块，别处倒都好端端的。他们慢慢爬下控制甲板，直奔厨房。汤姆在那里找到了六塑料罐火星汽水。
 “太空人作证，这是咱们两个钟头以来顶大的运气，”罗杰说着，抓起一罐。
 
 ===Original===
@@ -6295,8 +6437,9 @@ Roger shrugged his shoulders.
 “After we eat,” suggested Roger, “I think we ought to take a look around outside and try to set up an identification signal.”
 
 ===Chinese===
+
 罗杰耸了耸肩。
-“话虽如此，”阿斯特罗咧嘴笑道，“我可不能饿着肚子干等斯特朗！”他撕开一塑料包烤牛肉三明治，大嚼起来。汤姆量出三小杯火星水。
+“话虽如此，”阿斯特罗咧嘴笑道，“我可不能饿着肚子干等斯特朗！”他撕开一塑料包烤牛肉三明治，大嚼起来。汤姆量出三小杯火星汽水。
 “吃完以后，”罗杰提议，“我觉得该到外头四下看看，设法架起一个识别信号。”
 
 ===Original===
@@ -6425,7 +6568,8 @@ The three cadets stood transfixed as they gazed through the crystal port at the 
 “There’s a huge hole in the upper part of the ship’s hull. That sand will come in here by the ton and there’s nothing to stop it,” Tom answered Roger, but kept his eyes on the churning black cloud. Already, the first gusts of wind were lashing at the stricken *Lady Venus*.
 
 ===Chinese===
-“咱们最好下到动力甲板去，”汤姆说，“顺手多带几瓶氧气，以防万一。阿斯特罗，把剩下的火星水都带上；罗杰，你抓几罐吃食。咱们没准得困守很长时间。”
+
+“咱们最好下到动力甲板去，”汤姆说，“顺手多带几瓶氧气，以防万一。阿斯特罗，把剩下的火星汽水都带上；罗杰，你抓几罐吃食。咱们没准得困守很长时间。”
 “干吗要下到动力甲板去？”罗杰问。
 “船体上部破了个大洞。沙子会成吨成吨地灌进来，什么也拦不住，”汤姆答着罗杰，双眼却始终盯着那团翻腾的黑云。头几阵狂风，已经在抽打这条罹难的「金星夫人号」了。
 
@@ -6590,9 +6734,10 @@ Tom and Astro sat stupefied at Roger’s bitter tirade. He turned away from them
 “What do you mean?” asked Tom.
 
 ===Chinese===
+
 “我——我不知道该说什么，罗杰。”汤姆开了个头。
 “什么也别说，汤姆。”阿斯特罗说。他的声音里透着一股寒意，汤姆不由得转过身，满腹疑惑地盯住这个金星大个子。
-“你答不了他，因为你生在好人家。有妈有爸，有哥哥有姐姐。你日子过得舒坦。你运气好，可我并不因此记恨你——你过的是好日子，我不是。”阿斯特罗又轻声接下去，“你是答不了自大狂曼宁大少爷，可我答得了！”
+“你答不了他，因为你生在好人家。有妈有爸，有弟弟有妹妹。你日子过得舒坦。你运气好，可我并不因此记恨你——你过的是好日子，我不是。”阿斯特罗又轻声接下去，“你是答不了自大狂曼宁大少爷，可我答得了！”
 “你什么意思？”汤姆问。
 
 ===Original===
@@ -6711,10 +6856,11 @@ Once more the three boys exerted their strength against the pipe and applied pre
 Slowly, the three cadets worked their way through the pile on the deck in front of the hatch opening and then started on the main pile in the opening itself. But as soon as they made a little progress on the main pile, the sand would fall right in again from the open hatch, and after two hours of steady work, the sand in front of the hatch still filled the entire opening. Their work had been all for nothing. They sat down for a rest.
 
 ===Chinese===
+
 “那好，咱们开挖，”汤姆说。他拎起一只空油脂桶，动手往里装沙。
 “你们俩负责装桶，我来倒。”阿斯特罗说。
 “行。”汤姆应了一声，继续用手扒沙。
-“给，用这个，汤姆，”罗杰递过来一只空的火星水容器。
+“给，用这个，汤姆，”罗杰递过来一只空的火星汽水容器。
 三名学员慢慢地对付掉舱门开口前甲板上的那堆沙，接着又去挖开口里的大堆。可大堆刚有一点进展，沙子便又从敞开的舱门里塌落进来。苦干了两个小时，舱门前的沙子依旧堵满整个开口。到头来全白忙一场。三人坐下来歇气。
 
 ===Original===
@@ -6826,9 +6972,10 @@ They called to Roger through the hose and told him to bring two more emergency l
 Standing on the deck beside his two unit-mates, Roger brushed himself off and smiled. “Well,” he said, “looks like we made it!”
 
 ===Chinese===
+
 “呸——呸——！”汤姆吐着渗进嘴里的沙子。“这罪我可再也不想受第二回了！”他拍打掉身上的沙，举起应急灯把甲板四下照了一圈。“瞧那儿！”他吃惊地说。“咱们要是接着往下挖，非得困在下面——”他顿了顿，瞥了一眼正咧嘴笑的阿斯特罗——“好长好长时间不可！”他把灯光对准从旅客休息舱敞开的舱门里流泻出来的沙。
 “快，”阿斯特罗催促，“把罗杰弄出来！”
-两人隔着软管朝罗杰喊话，叫他再带两盏应急灯和剩下的火星水来。三分钟后，「北极星号」小队又聚在了一起。
+两人隔着软管朝罗杰喊话，叫他再带两盏应急灯和剩下的火星汽水来。三分钟后，「北极星号」小队又聚在了一起。
 罗杰站在甲板上，挨着两位队友，掸掸身上的沙，笑了。“唔，”他说，“看样子，咱们总算出来了！”
 
 ===Original===
@@ -7036,9 +7183,10 @@ Astro grinned sheepishly, and opening one of the containers of food, quickly wol
 Tom and Roger began spreading the space cloth on the sand that was already hot to the touch. Anchoring the four corners in the sand with the emergency lights and one of Tom’s boots, they propped up the center with the food packs, one on top of the other. A crude tent was the result and both boys crawled in under, sprawling on the sand. Astro finished eating, lay down beside his two unit-mates, and in a moment the three cadets were sound asleep.
 
 ===Chinese===
+
 汤姆和罗杰都笑了。“我不饿，你先吃吧，”汤姆说。“我知道你那副胃口可等不得。”
 “我也不怎么饿，”罗杰说。“你吃吧，笨脑袋的动力小子。”
-阿斯特罗憨憨一笑，打开一只食品桶，风卷残云，把一顿熏金星脂鱼的早饭吞下了肚。
+阿斯特罗憨憨一笑，打开一只食品桶，风卷残云，把一顿熏金星肥鱼的早饭吞下了肚。
 汤姆和罗杰动手把太空布铺在摸上去已经发烫的沙地上。四角拿应急灯和汤姆的一只靴子压进沙里，中间用粮食包一个摞一个地撑起来。一座简陋的帐篷就此搭成，两人钻进去，摊开手脚躺在沙上。阿斯特罗吃完，在两个队友身旁一躺，不多时，三个学员都沉沉睡去。
 
 ===Original===

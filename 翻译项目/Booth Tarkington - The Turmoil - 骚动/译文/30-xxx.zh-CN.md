@@ -82,13 +82,14 @@ When they had gone, Mrs. Sheridan indulged in reverie, but after a while she sa
 “You better, if it’s in you!” Sheridan was sheerly nonplussed. He had always been able to say whatever he wished to say, but his tongue seemed bewitched. He had come to tell Bibbs about Mary’s letter, and to his own angry astonishment he found it impossible to do anything except to scold like a drudge-driver. “You better come down there with your mind made up to hustle harder than the hardest workin’-man that’s under you, or you’ll not get on very good with me, I tell you! The way to get ahead﻿—and you better set it down in your books﻿—the way to get ahead is to do ten times the work of the hardest worker that works *for* you. But you don’t know what work is, yet. All you’ve ever done was just stand around and feed a machine a child could handle, and then come home and take a bath and go callin’. I tell you you’re up against a mighty different proposition now, and if you’re worth your salt﻿—and you never showed any signs of it yet﻿—not any signs that stuck out enough to bang somebody on the head and make ’em sit up and take notice﻿—well, I want to say, right here and now﻿—and you better listen, because I want to say just what I *do* say. I say﻿—”
 
 ===Chinese===
+
 “不，”比布斯说。
 
-“这个嘛，兴许我倒不该拿这个冤你。你说过的什么话，我看你倒也没真翻悔过；可是老天爷晓得，你撂下我不管的回数可就多得说不清了。你撂得可真够多的！”谢里丹被自己弄得没了章法。他想说的并不是这些，可话一出口就不听使唤；他发觉自己管不住它们，那连怨带骂的絮叨竟自顾自地往下淌。“我不敢指望你有多大出息——照你一直以来的那副样子，到今天还是这样——除非你重新做人，可我看不出有什么兆头，能叫我相信你会*那样*做！你要是下到厂里去，能露出一星半点儿真*干劲*来，我估摸着整个办事处都得吓晕过去。可你要是终究要露一手的，那你顶好从头一桩事起头就露，明天就开始露出来。”
+“这个嘛，兴许我倒不该拿这个冤你。你说过的什么话，我看你倒也没真翻悔过；可是老天爷晓得，你撂下我不管的回数可就多得说不清了。你撂得可真够多的！”谢里丹被自己弄得没了章法。他想说的并不是这些，可话一出口就不听使唤；他发觉自己管不住它们，那连怨带骂的絮叨竟自顾自地往下淌。“我不敢指望你有多大出息——照你一直以来的那副样子，到今天还是这样——除非你重新做人，可我看不出有什么兆头，能叫我相信你会*那样*做！你要是下到办事处去，能露出一星半点儿真*干劲*来，我估摸着整个办事处都得吓晕过去。可你要是终究要露一手的，那你顶好从头一桩事起头就露，明天就开始露出来。”
 
 “好——我试试。”
 
-“你顶好是这样，只要你肚里有那股劲儿！”谢里丹这回是实实在在窘住了。他一向是想说什么就能说什么，如今他的舌头却像是中了邪。他本是来把玛丽的信告诉比布斯的，可他气恼地惊觉，自己除了像个驱赶苦工的工头似的骂人，竟什么也干不成。“你顶好拿定了主意再下厂去——干起来，要比你手底下最能吃苦的工人还要卖力气，不然你在我这儿混不好，我把话搁这儿！要出人头地——你顶好把这一条记在你的账本上——要出人头地，就得比*替*你干活的人里头干得最狠的那个多干十倍的活。可你还不知道干活是什么滋味呢。你到如今干过的，不过是站在一旁，喂喂一台娃娃都伺弄得来的机器，然后回家洗个澡，出门拜客去。我告诉你，你如今碰上的可是一件大不相同的事；你要是配得上你挣的那份工钱——可你从来没露出过半点苗头——连一点扎眼得能敲到人家脑袋上、叫人瞪起眼睛留神的苗头都没有——那么，我要在这儿，就在此时此刻，把话说出来——你顶好听着，因为我要说的就是我*当真*要说的话。我说——”
+“你顶好是这样，只要你肚里有那股劲儿！”谢里丹这回是实实在在窘住了。他一向是想说什么就能说什么，如今他的舌头却像是中了邪。他本是来把玛丽的信告诉比布斯的，可他气恼地惊觉，自己除了像个驱赶苦工的工头似的骂人，竟什么也干不成。“你顶好拿定了主意再下城去——干起来，要比你手底下最能吃苦的工人还要卖力气，不然你在我这儿混不好，我把话搁这儿！要出人头地——你顶好把这一条记在你的账本上——要出人头地，就得比*替*你干活的人里头干得最狠的那个多干十倍的活。可你还不知道干活是什么滋味呢。你到如今干过的，不过是站在一旁，喂喂一台娃娃都伺弄得来的机器，然后回家洗个澡，出门拜客去。我告诉你，你如今碰上的可是一件大不相同的事；你要是配得上你挣的那份工钱——可你从来没露出过半点苗头——连一点扎眼得能敲到人家脑袋上、叫人瞪起眼睛留神的苗头都没有——那么，我要在这儿，就在此时此刻，把话说出来——你顶好听着，因为我要说的就是我*当真*要说的话。我说——”
 
 ===Original===
 He meandered to a full stop. His mouth hung open, and his mind was a hopeless blank.
@@ -136,11 +137,12 @@ She became an anxious spectator of Bibbs’s progress as a man of business, alth
 “I’d like you to understand just what I meant about those storage-rooms, father,” he said, as Jackson placed his coffee before him. “Abercrombie agreed with me, but you wouldn’t listen to him.”
 
 ===Chinese===
+
 第二天早晨谢里丹太太醒来时，比布斯和他父亲都已经出了门，她这一天过得凄凄惶惶。她苦苦地想念伊迪丝，又为谢里丹大厦里此刻不知正在出什么事而悬心。她觉得万事都系于比布斯“接手”接得如何，所以晚上丈夫一回来，她抓住头一个机会就问他事情办得怎么样了。他不置可否。头一天，谁又能看出什么名堂？他见过的人多啦，起头干得满像样，跟着就崩了锅的。顶头一天两天，差不多谁都摆得出副好看的样子。前头还有一大摊子事呢。这块材料——就它眼下这样儿，说白了就是比布斯——得先驯熟了，才接得了罗斯科做下的那摊活；然后，至少也得当个监工，连吉姆在地产公司的位子也一并顶起来。他叫她过一个月再来问他。
 
 不过吃晚饭的时候，她从他东一句西一句的话里听出来，他和比布斯一道在从前他惯常同吉姆一起吃午饭的那家小饭馆用了午饭，她把这当作一个叫人鼓舞的兆头。离开饭桌，比布斯马上回了自己屋里；她丈夫看完报纸，也不多开口。
 
-比布斯在买卖人这条道上长进得如何，她成了一个提心吊胆的看客，虽说这长进她只能影影绰绰地瞥上一眼，而且只有在晚上，从饭桌上他和她父亲的言语里窥见几分。比布斯通常不开口，除非人家直接跟他说话；可是到他新生涯第三周的头一个晚上，他发表了一条意见，那意见分明是先前争论过的题目。
+比布斯在买卖人这条道上长进得如何，她成了一个提心吊胆的看客，虽说这长进她只能影影绰绰地瞥上一眼，而且只有在晚上，从饭桌上他和他父亲的言语里窥见几分。比布斯通常不开口，除非人家直接跟他说话；可是到他新生涯第三周的头一个晚上，他发表了一条意见，那意见分明是先前争论过的题目。
 
 “我希望您弄清楚，我说的那些储藏间是什么意思，父亲，”他说着，杰克逊把咖啡放到他面前。“阿伯克龙比同我看法一样，可您不肯听他的。”
 
@@ -154,13 +156,14 @@ Sheridan looked sarcastic. “Fine! What we goin’ to do for storage-rooms whil
 “Rent,” Bibbs returned, promptly. “We’ll lose money if we don’t rent, anyhow﻿—they were waiting so long for you to give the warehouse matter your attention after the roof fell. You don’t know what an amount of stuff they’ve got piled up on us over there. We’d have to rent until we could patch up those process perils﻿—and the Krivitch Manufacturing Company’s plant is empty, right across the street. I took an option on it for us this morning.”
 
 ===Chinese===
+
 “你想说就说，我听着，”谢里丹回他，“可你没法叫我相信，吉姆沾手过一件坏事。房顶塌下来，是因为它还没来得及沉实，又赶上天气的缘故。我要那座楼就照吉姆计划的那样盖起来。”
 
 “您办不到，”比布斯说。“您办不到，因为吉姆计划的是叫那座楼立得住，可它立不住。另一座——没塌的那一座——已经裂得千疮百孔，我们都不敢拿它当储藏间使。它吃不住分量。只有一个办法：把两座楼都尽快拆掉，重新盖过。就那种样式而论，用砖从长远算最合算也最便宜。”
 
 谢里丹一脸的挖苦。“好得很！等着那几块砖头砌上去的当口，我们的储藏间搁哪儿去？”
 
-“租，”比布斯应得飞快。“反正不租就得赔钱——自打房顶塌了，人家等您过问仓库的事，等了多么久。您不知道那边给我们积压下的东西有多少。我们得先把房子租出去，撑到把那几座新式工艺的险楼修补妥了——克里维奇制造公司（Krivitch Manufacturing Company）的厂房正空着，就在街对面。今天早上我已经替我们拿下了它的优先购买权。”
+“租，”比布斯应得飞快。“反正不租就得赔钱——自打房顶塌了，人家等您过问仓库的事，等了多么久。您不知道那边给我们积压下的东西有多少。我们横竖得先租房来用，撑到把那几座新式工艺的险楼修补妥了——克里维奇制造公司（Krivitch Manufacturing Company）的厂房正空着，就在街对面。今天早上我已经替我们拿下了它的优先承租权。”
 
 ===Original===
 Sheridan’s expression was queer. “Look here!” he said, sharply. “Did you go and do that without consulting me?”
@@ -226,13 +229,14 @@ Sheridan gave him a long and piercing stare from beneath lowered brows. Finally 
 Bibbs jumped up. “I thought you would be. I’ll telephone the Krivitch agent. He gave me the option until tomorrow, but I told him I’d settle it this evening.”
 
 ===Chinese===
-谢里丹从低垂的眉毛底下久久地、锐利地瞪了他一眼。末了他才说：“那份优先购买权，他们给了你多长的限期来说服我？”
+
+谢里丹从低垂的眉毛底下久久地、锐利地瞪了他一眼。末了他才说：“那份优先承租权，他们给了你多长的限期来说服我？”
 
 “到明天下午两点钟。”
 
 “好吧，”谢里丹说，眉头并不松开。“我信服了。”
 
-比布斯跳了起来。“我就想着您会信服的。我这就打电话给克里维奇的经纪人。他把优先购买权给我留到明天，可我告诉他，今天晚上就定下来。”
+比布斯跳了起来。“我就想着您会信服的。我这就打电话给克里维奇的经纪人。他把优先承租权给我留到明天，可我告诉他，今天晚上就定下来。”
 
 ===Original===
 Sheridan gazed after him as he left the room, and then, though his expression did not alter in the slightest, a sound came from him that startled his wife. It had been a long time since she had heard anything resembling a chuckle from him, and this sound﻿—although it was grim and dry﻿—bore that resemblance.
@@ -244,11 +248,12 @@ She brightened eagerly. “Looks like he was startin’ right well don’t it, p
 There was always an alloy for Mrs. Sheridan. “I don’t just like the way he looks, though, papa.”
 
 ===Chinese===
+
 谢里丹目送他走出屋子，随后，虽然他的脸色一丝也没有变，从他喉咙里却发出一声响动，叫他老婆吓了一跳。她有很久没听见他发出过近似轻笑的声音了，而这一声——虽然又冷又干——却当真有几分像。
 
 她急急地亮起眼睛来。“瞧这样子，他一开头就干得不赖，是不是，爸爸？”
 
-“一开头？老天爷！他把我拿得死死的！怎么，*他*早就摸透了我心里要什么——所以他才把检查员弄了去，为的是咱们爷儿俩还没开口谈，他就先把我赢定了。你没听见他方才怎么说？‘讲不出道理替*感情*辩护’！还有他说‘我们’的那副口气：‘替*我们*拿下了优先购买权’！‘东西全堆到*我们*身上了’！”
+“一开头？老天爷！他把我拿得死死的！怎么，*他*早就摸透了我心里要什么——所以他才把检查员弄了去，为的是咱们爷儿俩还没开口谈，他就先把我赢定了。你没听见他方才怎么说？‘讲不出道理替*感情*辩护’！还有他说‘我们’的那副口气：‘替*我们*拿下了优先承租权’！‘东西全堆到*我们*身上了’！”
 
 可谢里丹太太的欢喜里总归要掺进一粒杂质。“不过，爸爸，他脸上那副气色我就是不喜欢。”
 

@@ -263,7 +263,7 @@ There is no need for me to point out how exactly, though from two nearly opposit
 
 ===Chinese===
 
-约伯的故事虽从两个几乎相反的角度出发，却能不偏不倚、直中弥尔顿与雪莱各自的哲学心窝——这一点无须我来指点。这受难族长的故事，除了一场直接向弥尔顿那样一位抗议宗信徒（protestant，我用的是这个词的严格意义）发出的挑战——要他为上帝待人之道作辩白——又是什么呢？一言以蔽之，这正是《约伯记》的主旨，一言以蔽之，也正是《失乐园》的主旨：而既然两首诗都只能靠长篇的论辩演说来完成这番辩白，两首诗作为这道难题的真实解答，便都令人痛心地失败了。这一点我后文还要回头来讲；这里只消指出：*qui s』 excuse s』 accuse*（辩解即是认罪）：一位只能靠冗长的斥责或冗长的讼词来解释自己的上帝，哪怕请一位天使长来当辩护人，也已在默认这道问题有两个面向之间，先输掉了自己案子的另一半。而当我们把「造物主被迫道歉」这一诗艺上的拙劣搁置一边，剩下的事实便是：在雪莱眼里，那位为了一场赌赛，容许撒但（Satan）折磨约伯、只为考验他取乐的耶和华（Jehovah），与任何别的暴君并无二致；将是一个恶迹昭彰的造物主，同《解放了的普罗米修斯》里的宙斯（Zeus）一样可憎。
+约伯的故事虽从两个几乎相反的角度出发，却能不偏不倚、直中弥尔顿与雪莱各自的哲学心窝——这一点无须我来指点。这受难族长的故事，除了一场直接向弥尔顿那样一位抗议宗信徒（protestant，我用的是这个词的严格意义）发出的挑战——要他为上帝待人之道作辩白——又是什么呢？一言以蔽之，这正是《约伯记》的主旨，一言以蔽之，也正是《失乐园》的主旨：而既然两首诗都只能靠长篇的论辩演说来完成这番辩白，两首诗作为这道难题的真实解答，便都令人痛心地失败了。这一点我后文还要回头来讲；这里只消指出：*qui s’ excuse s’ accuse*（辩解即是认罪）：一位只能靠冗长的斥责或冗长的讼词来解释自己的上帝，哪怕请一位天使长来当辩护人，也已在默认这道问题有两个面向之间，先输掉了自己案子的另一半。而当我们把「造物主被迫道歉」这一诗艺上的拙劣搁置一边，剩下的事实便是：在雪莱眼里，那位为了一场赌赛，容许撒但（Satan）折磨约伯、只为考验他取乐的耶和华（Jehovah），与任何别的暴君并无二致；将是一个恶迹昭彰的造物主，同《解放了的普罗米修斯》里的宙斯（Zeus）一样可憎。
 
 ===Original===
 Now you may urge that Milton and Shelley dropped Job for hero because both felt him to be a merely static figure: and that the one chose Satan, the rebel angel, the other chose Prometheus the rebel Titan, because both are active rebels, and as epic and drama require action, each of these heroes makes the thing move; that Satan and Prometheus are not passive sufferers like Job but souls as quick and fiery as Byron’s Lucifer:

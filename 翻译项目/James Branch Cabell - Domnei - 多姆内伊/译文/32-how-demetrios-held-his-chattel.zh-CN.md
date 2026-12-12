@@ -52,8 +52,6 @@ And Melicent turned away, hiding her eyes. She was obscurely conscious that a wa
 
 梅莉森特转过身去，掩住了双眼。她隐隐意识到一场恣意的屠戮正在进行，打击声与呻吟声恍如从极远处传来，而她向圣母祈求，求她救自己脱离这污秽之地。
 
----
-
 ===Original===
 
 Then a hand fell upon Melicent’s shoulder, rousing her. It was Demetrios. He breathed quickly, but his voice was gentle.

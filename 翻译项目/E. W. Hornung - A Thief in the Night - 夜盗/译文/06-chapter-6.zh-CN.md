@@ -108,7 +108,7 @@ I have seen old men look half their age, and young men look double theirs; but n
 “I shouldn’t have come down﻿—made me worse,” he began whispering in spurts. “Worse still going up again. You must give me an arm. You will come up? That’s right! Not as bad as I look, you know. Got some good whiskey, too. Presents are all right; but if they aren’t you’ll hear of it indoors sooner than out. Now I’m ready﻿—thanks! Mustn’t make more noise than we can help﻿—wake my mother.”
 
 ===Chinese===
-「我本不该下来的——下这一趟更糟，」他一阵一阵地悄声说。「回头再上去，更是雪上加霜。你得扶我一把。你肯上来的，对吧？这就对了！我没有看上去那么不济，你放心。家里还有上好的威士忌。礼物都好好的；万一不好好的，你在屋里头也比我在这外头早听见动静。好了，我这就齐了——多谢！能不弄响就不弄响——别吵醒我母亲。」
+「我本不该下来的——下这一趟更糟，」他一阵一阵地悄声说。「回头再上去，更是雪上加霜。你得扶我一把。你肯上来的，对吧？这就对了！我没有看上去那么不济，你放心。家里还有上好的威士忌。礼物都好好的；万一出了岔子，你在屋里头也比在外头早听见动静。好了，我这就齐了——多谢！能不弄响就不弄响——别吵醒我母亲。」
 
 ===Original===
 It must have taken us minutes to climb that single flight of stairs. There was just room for me to keep his arm in mine; with the other he hauled on the banisters; and so we mounted, step by step, a panting pause on each, and a pitched battle for breath on the half-landing. In the end we gained a cozy library, with an open door leading to a bedroom beyond. But the effort had deprived my poor companion of all power of speech; his laboring lungs shrieked like the wind; he could just point to the door by which we had entered, and which I shut in obedience to his gestures, and then to the decanter and its accessories on the table where he had left them overnight. I gave him nearly half a glassful, and his paroxysm subsided a little as he sat hunched up in a chair.
@@ -224,7 +224,7 @@ I rushed into his room, and returned with a little tin of tiny cylinders done up
 “It takes the blood from the heart,” he murmured, “and clears the whole show for the moment. If it only lasted! But you can’t take two without a doctor; one’s quite enough to make you smell the brimstone﻿ ﻿… I say, what’s up? You’re listening to something! If it’s the policeman we’ll have a word with him.”
 
 ===Chinese===
-我冲进他的卧室，取回来一小铁罐细管，一支支像袖珍爆竹似的，用零头卡其布裹着；这耗尽了的青年折断一支，包进手帕，随即把整张脸埋了进去。一股奇异的气味钻上我的鼻端，我目不转睛地盯着他；那景象，好比平息怒涛的圣油显灵。他的双肩卸下了久拖的苦役；那嘶响的喘鸣渐次消歇，化作急促却自然的呼吸；这场残酷较量戛然而止，一片异样的寂静罩上全场。与此同时，那张埋着不露的脸直红到耳根，待它终于抬起来对着我的脸，那红得安详的容色，竟像一桩视错觉般的不相称。
+我冲进他的卧室，取回来一小铁罐细管，一支支像袖珍爆竹似的，用零头细棉布裹着；这耗尽了的青年折断一支，包进手帕，随即把整张脸埋了进去。一股奇异的气味钻上我的鼻端，我目不转睛地盯着他；那景象，好比平息怒涛的圣油显灵。他的双肩卸下了久拖的苦役；那嘶响的喘鸣渐次消歇，化作急促却自然的呼吸；这场残酷较量戛然而止，一片异样的寂静罩上全场。与此同时，那张埋着不露的脸直红到耳根，待它终于抬起来对着我的脸，那红得安详的容色，竟像一桩视错觉般的不相称。
 
 「它把血从心上引开，」他喃喃道，「一时间满眼都清亮了。只可惜药力不长久！可没有医生跟着，第二支是用不得的；一支就尽够教你闻见硫磺味了……我说，怎么啦？你在听什么动响！要真是那警察，咱们倒得同他说句话。」
 
@@ -368,7 +368,7 @@ Raffles had picked himself up between his mutterings, and I had followed him to 
 Knowing *my* Raffles as I did, I was not surprised when he dived under one end of this bridge, and came up with his Inverness cape and opera hat, which he had hidden there on his way to the house. The thick socks were peeled from his patent-leathers, the ragged trousers stripped from an evening pair, bloodstains and Newgate fringe removed at the water’s edge, and the whole sepulchre whited in less time than the thing takes to tell. Nor was that enough for Raffles, but he must alter me as well, by wearing my overcoat under his cape, and putting his Zingari scarf about my neck.
 
 ===Chinese===
-我深知我的拉夫尔斯，所以见他一头钻进这桥一头的桥洞，再冒出来时手里多了他的因弗内斯斗篷（Inverness cape）和歌剧礼帽，我丝毫不奇——那是他上宅子去的路上预先藏下的。厚袜从漆皮鞋上剥下，破烂长裤剥去，露出底下一条晚装裤，血渍和那副纽盖特式刘海（Newgate fringe），都在水边洗净抹去，整座坟墓的粉刷功夫，比讲述一遍还快便告完成。而这还不够，拉夫尔斯偏要把我一并改装：把我那件大衣穿在他斗篷底下，再把他的辛加里围巾（Zingari）围上我的脖子。
+我深知我的拉夫尔斯，所以见他一头钻进这桥一头的桥洞，再冒出来时手里多了他的因弗内斯斗篷（Inverness cape）和歌剧礼帽，我丝毫不奇——那是他上宅子去的路上预先藏下的。厚袜从漆皮鞋上剥下，破烂长裤剥去，露出底下一条晚装裤，血渍和那副纽盖特式颌下胡（Newgate fringe），都在水边洗净抹去，整座坟墓的粉刷功夫，比讲述一遍还快便告完成。而这还不够，拉夫尔斯偏要把我一并改装：把我那件大衣穿在他斗篷底下，再把他的辛加里围巾（Zingari）围上我的脖子。
 
 ===Original===
 “And now,” said he, “you may be glad to hear there’s a 3:12 from Surbiton, which we could catch on all fours. If you like we’ll go separately, but I don’t think there’s the slightest danger now, and I begin to wonder what’s happening to old blowpipes.”
@@ -384,7 +384,7 @@ But at the time I had other thoughts, and they lay too deep for idle words, for 
 ===Chinese===
 我确实也好奇，且挂心得不轻，直到后来在报纸上读到他的历险（连同我们的一桩）。看来他好一场英雄气概的冲刺，冲上了大路，却就在那里为孟浪付出了代价——突然之间，一寸也挪不动了。他足足花了二十分钟才爬回那几扇上锁的门前，又花十分钟才把屋里的人唤起。他对我的相貌的一番描述，据报上所载，是那半个钟头他的苦楚留给我的唯一慰藉。
 
-可在当时，我另有一番心事，藏得太深，不是闲话打得到的，因为那一时，于我也是苦时。我不但在自己寻来的差事上砸了锅；还几乎搭上了搭挡的性命，算作添头。我对朋友、对仇家，先后都存着好心，到头来对两边都办下了最糟的事。这不能全怪我，可我的软弱在这笔账里占了几成，我心里有数。我还得同那个一手造成这局面的人并肩走——他连夜赶了两百英里路，就为给我的软弱讨来这最后一纸凭证，当面交到我手上，教我们的交情从那一刻起再也难以忍受。我必须同他一路走到瑟比顿，却不必同他说话；穿过泰晤士迪顿（Thames Ditton）一路，他的连番打趣我概不理会；及至到了河畔、望得见车站了，他伸过胳膊来挽我，我仍不肯撕开我的自尊贴在我唇上的封条。
+可在当时，我另有一番心事，藏得太深，不是闲话打得到的，因为那一时，于我也是苦时。我不但在自己寻来的差事上砸了锅；还几乎搭上了搭档的性命，算作添头。我对朋友、对仇家，先后都存着好心，到头来对两边都办下了最糟的事。这不能全怪我，可我的软弱在这笔账里占了几成，我心里有数。我还得同那个一手造成这局面的人并肩走——他连夜赶了两百英里路，就为给我的软弱讨来这最后一纸凭证，当面交到我手上，教我们的交情从那一刻起再也难以忍受。我必须同他一路走到瑟比顿，却不必同他说话；穿过泰晤士迪顿（Thames Ditton）一路，他的连番打趣我概不理会；及至到了河畔、望得见车站了，他伸过胳膊来挽我，我仍不肯撕开我的自尊贴在我唇上的封条。
 
 ===Original===
 “Come, Bunny,” he said at last, “I have been the one to suffer most, when all’s said and done, and I’ll be the first to say that I deserved it. You’ve broken my head; my hair’s all glued up in my gore; and what yarn I’m to put up at Manchester, or how I shall take the field at all, I really don’t know. Yet I don’t blame you, Bunny, and I do blame myself. Isn’t it rather hard luck if I am to go unforgiven into the bargain? I admit that I made a mistake; but, my dear fellow, I made it entirely for your sake.”
@@ -486,6 +486,6 @@ Raffles was smiling under the double lamps of the first-class compartment that w
 Nor were these the only pretty things that Raffles set out in twinkling array upon the opposite cushions. But I do not pretend that this was one of our heavy hauls, or deny that its chief interest still resides in the score of the Second Test Match of that Australian tour.
 
 ===Chinese===
-「亲爱的邦尼，」拉夫尔斯答道，「你该记得，那桩小小的犯法计划，我孕育了有多久；不得不把它转手交给你，于我是怎样一记闷棍；我又赶了多远的路，就为看着你把它——也把你这个人——办得周全。我看见了什么，又明白到什么田地，如今你都知道了。我再说一遍：换了我坐在你的位子上，我也会一步不差地这么做。可我并不在你的位子上，邦尼。我的双手，不像你那样叫人捆着。可惜的是，大半的珠宝都随那对幸福人儿度蜜月去了；可这几对翡翠袖扣完好无损；这位新娘又是什么缘故，把这支钻石发梳落在了后头。这儿还有那支老银簪，我惦记了好些年——世上最惹人爱的裁纸刀，非它们莫属——这只金烟盒嘛，正好装你的小号沙利文。」
+「亲爱的邦尼，」拉夫尔斯答道，「你该记得，那桩小小的犯法计划，我孕育了有多久；不得不把它转手交给你，于我是怎样一记闷棍；我又赶了多远的路，就为看着你把它——也把你这个人——办得周全。我看见了什么，又明白到什么田地，如今你都知道了。我再说一遍：换了我坐在你的位子上，我也会一步不差地这么做。可我并不在你的位子上，邦尼。我的双手，不像你那样叫人捆着。可惜的是，大半的珠宝都随那对幸福人儿度蜜月去了；可这几对翡翠袖扣完好无损；这位新娘又是什么缘故，把这支钻石发梳落在了后头。这儿还有那支老银签，我惦记了好些年——世上最惹人爱的裁纸刀，非它们莫属——这只金烟盒嘛，正好装你的小号沙利文。」
 
 拉夫尔斯在对面坐垫上亮晶晶摆开一列的漂亮东西，也不止这几件。可我不冒充这一票是我们什么大宗的进项，也不否认：这桩买卖最要紧的兴味，至今仍寄在那次澳大利亚巡回赛（Australian tour）第二场对抗赛的比分里。

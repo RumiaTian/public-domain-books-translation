@@ -36,7 +36,7 @@ Then Keval noticed a little window in the concrete wall of the Central Station a
 The Minister of Public Works was turning and twisting nervously; doubtless he was to speak when the Burgomaster had finished. A young Army officer was pulling at his tiny moustache, the Ambassadors were pretending to be giving their whole souls to the address, of which they understood not a single word, two Trade Union delegates were not moving an eyelash﻿—in short, “the proceedings passed off without a hitch,” Mr. Keval said to himself as he jumped down again.
 
 ===Chinese===
-正在这时，西里尔·克瓦尔先生把位子让给了一位夫人，就此同记者团的老前辈分开，也丢掉了入口旁的位置——应邀嘉宾的洪流正源源不断地从那入口涌进去。接着响起了国歌的旋律，仪仗队的口令声此起彼伏，宣告国家元首驾临。总统在大礼帽与制服先生们的簇拥下，沿着绯红地毯向那座小小混凝土建筑走去。克瓦尔先生踮起脚尖，把本人和礼貌搅作了一团。
+正在这时，西里尔·克瓦尔先生把位子让给了一位夫人，就此同记者团的老前辈分开，也丢掉了入口旁的位置——应邀嘉宾的洪流正源源不断地从那入口涌进去。接着响起了国歌的旋律，仪仗队的口令声此起彼伏，宣告国家元首驾临。总统在大礼帽与制服先生们的簇拥下，沿着绯红地毯向那座小小混凝土建筑走去。克瓦尔先生踮起脚尖，暗骂自己和自己这副客气劲儿。
 “这下我别想进去了，”他自言自语。“茨万查拉说得对，”他接着盘算道。“他们总要干点儿蠢事。想想吧，这么隆重的典礼，竟盖这么座小棚子。唉，反正演说词有捷克斯洛伐克通讯社供给，剩下的花边也现成——场面何其庄严、进步何其辉煌、总统受到何等热烈的欢迎——”
 屋里骤然一阵肃静，外面都感觉得到，有人开始照本宣科地念起官方致词。克瓦尔先生打了个哈欠，双手插兜，绕着小房子溜达起来。天色渐暗。卫兵们穿着礼服，戴白手套，挎橡皮警棍。人群密密匝匝地挤在两岸。开幕致词照例冗长得要命。说话的到底是谁呢？
 随后克瓦尔注意到中央电站混凝土墙上离地约两米有个小窗。他四下张望了一下，随即闪电般纵身一跃，抓住格栅，把自己那颗精明的脑袋凑上窗口。啊哈，讲话的是大布拉格市长，满脸通红；他身旁站着承包方的代表、金属电气公司董事长 G·H·邦迪，正咬着嘴唇。总统的手已搭在机器的杠杆上，只等信号一响便按下去：顷刻之后，全布拉格的节庆灯火将一齐迸放，乐队将奏响，焰火将升空。

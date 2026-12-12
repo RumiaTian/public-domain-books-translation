@@ -36,7 +36,7 @@ Thus, for instance, there were Mr. H. G. Wells and others, who thought that scie
 Then there was the opposite school. There was Mr. Edward Carpenter, who thought we should in a very short time return to Nature, and live simply and slowly as the animals do. And Edward Carpenter was followed by James Pickie, D.D. (of Pocohontas College), who said that men were immensely improved by grazing, or taking their food slowly and continuously, after the manner of cows. And he said that he had, with the most encouraging results, turned city men out on all fours in a field covered with veal cutlets. Then Tolstoy and the Humanitarians said that the world was growing more merciful, and therefore no one would ever desire to kill. And Mr. Mick not only became a vegetarian, but at length declared vegetarianism doomed ("shedding," as he called it finely, "the green blood of the silent animals"), and predicted that men in a better age would live on nothing but salt. And then came the pamphlet from Oregon (where the thing was tried), the pamphlet called Why Should Salt Suffer? and there was more trouble.
 
 ===Chinese===
-接着是另一个相反的学派。有爱德华·卡本特先生（Edward Carpenter），认为我们不久便会回归自然，像动物那样简单而缓慢地生活。卡本特之后，又来了波卡洪塔斯学院（Pocohontas College）的詹姆斯·皮基博士（神学博士）（James Pickie, D.D.），他声称人一旦像牛那样吃草——即缓慢而持续地进食——便大有长进。他还说自己曾把城里人放到一块铺满小牛肉片的田野里，让他们四肢着地爬行，结果最令人鼓舞。随后托尔斯泰（Tolstoy）和人道主义者们宣称世界正变得愈发仁慈，因此再无人会有杀戮之心。而米克先生（Mr. Mick）不仅成了素食者，最终更宣告素食主义注定灭亡（他用了个漂亮的说法，称其为"使沉默的动物们流出绿色的血"），并预言在一个更美好的时代，人将只靠盐为生。紧接着又冒出了一本从俄勒冈（Oregon，据说在那儿做过实验）传来小册子，题为《盐为何要受苦？》（Why Should Salt Suffer?），于是又生出更多的麻烦。
+接着是另一个相反的学派。有爱德华·卡本特先生（Edward Carpenter），认为我们不久便会回归自然，像动物那样简单而缓慢地生活。卡本特之后，又来了波卡洪塔斯学院（Pocohontas College）的詹姆斯·皮基博士（神学博士）（James Pickie, D.D.），他声称人一旦像牛那样吃草——即缓慢而持续地进食——便大有长进。他还说自己曾把城里人放到一块铺满小牛肉片的田野里，让他们四肢着地爬行，结果最令人鼓舞。随后托尔斯泰（Tolstoy）和人道主义者们宣称世界正变得愈发仁慈，因此再无人会有杀戮之心。而米克先生（Mr. Mick）不仅成了素食者，最终更宣告素食主义注定灭亡（他用了个漂亮的说法，称其为"使沉默的动物们流出绿色的血"），并预言在一个更美好的时代，人将只靠盐为生。紧接着又冒出了一本从俄勒冈（Oregon，据说在那儿做过实验）传来的小册子，题为《盐为何要受苦？》（Why Should Salt Suffer?），于是又生出更多的麻烦。
 
 ===Original===
 And on the other hand, some people were predicting that the lines of kinship would become narrower and sterner. There was Mr. Cecil Rhodes, who thought that the one thing of the future was the British Empire, and that there would be a gulf between those who were of the Empire and those who were not, between the Chinaman in Hong Kong and the Chinaman outside, between the Spaniard on the Rock of Gibraltar and the Spaniard off it, similar to the gulf between man and the lower animals. And in the same way his impetuous friend, Dr. Zoppi ("the Paul of Anglo-Saxonism"), carried it yet further, and held that, as a result of this view, cannibalism should be held to mean eating a member of the Empire, not eating one of the subject peoples, who should, he said, be killed without needless pain. His horror at the idea of eating a man in British Guiana showed how they misunderstood his stoicism who thought him devoid of feeling. He was, however, in a hard position; as it was said that he had attempted the experiment, and, living in London, had to subsist entirely on Italian organ-grinders. And his end was terrible, for just when he had begun, Sir Paul Swiller read his great paper at the Royal Society, proving that the savages were not only quite right in eating their enemies, but right on moral and hygienic grounds, since it was true that the qualities of the enemy, when eaten, passed into the eater. The notion that the nature of an Italian organ-man was irrevocably growing and burgeoning inside him was almost more than the kindly old professor could bear.
@@ -146,7 +146,7 @@ So the short government official looked at the coattails of the tall government 
 Two black dragons were walking backwards in front of him. Two black dragons were looking at him with evil eyes. The dragons were walking backwards it was true, but they kept their eyes fixed on him none the less. The eyes which he saw were, in truth, only the two buttons at the back of a frock-coat: perhaps some traditional memory of their meaningless character gave this half-witted prominence to their gaze. The slit between the tails was the nose-line of the monster: whenever the tails flapped in the winter wind the dragons licked their lips. It was only a momentary fancy, but the small clerk found it imbedded in his soul ever afterwards. He never could again think of men in frock-coats except as dragons walking backwards. He explained afterwards, quite tactfully and nicely, to his two official friends, that (while feeling an inexpressible regard for each of them) he could not seriously regard the face of either of them as anything but a kind of tail. It was, he admitted, a handsome tail—a tail elevated in the air. But if, he said, any true friend of theirs wished to see their faces, to look into the eyes of their soul, that friend must be allowed to walk reverently round behind them, so as to see them from the rear. There he would see the two black dragons with the blind eyes.
 
 ===Chinese===
-两条黑龙正在他面前倒退着行走。两条黑龙正以恶毒的眼睛盯着他。两条龙诚然在倒退，却依旧目不转睛地拿眼盯住他。他所看见的那一双眼睛，其实不过是 frock-coat（礼服）背后的两颗纽扣罢了：也许是某种世代相传的记忆——记得这两颗扣子毫无意义——赋予了这凝视一种痴愚的突出意味。两片后摆之间的开口便是怪物的鼻梁：每当后摆在冬风中拍动，那龙便舔一舔嘴唇。这不过是一闪而过的幻象，可那小书记官却发现，它从此永远嵌进了他的灵魂。此后他再也无法不把穿礼服的人想作倒着走的龙。事后他十分委婉、十分客气地向两位书记官朋友解释说：（虽然他对他们两位都怀有难以言表的敬意）他却无论如何也不能一本正经地把他们任何一人的脸，当作别的什么东西，而只能当作某种尾巴。他承认，那确是一条漂亮的尾巴——一条翘在空中的尾巴。可是他说，他们任何一位真正的朋友，若想看看他们的脸、看一看他们灵魂之窗的眼睛，那就得容许他恭恭敬敬地绕到他们身后，从背后去看他们。在那儿，他将看见两条瞎了眼的黑龙。
+两条黑龙正在他面前倒退着行走。两条黑龙正以恶毒的眼睛盯着他。两条龙诚然在倒退，却依旧目不转睛地拿眼盯住他。他所看见的那一双眼睛，其实不过是礼服（frock-coat）背后的两颗纽扣罢了：也许是某种世代相传的记忆——记得这两颗扣子毫无意义——赋予了这凝视一种痴愚的突出意味。两片后摆之间的开口便是怪物的鼻梁：每当后摆在冬风中拍动，那龙便舔一舔嘴唇。这不过是一闪而过的幻象，可那小书记官却发现，它从此永远嵌进了他的灵魂。此后他再也无法不把穿礼服的人想作倒着走的龙。事后他十分委婉、十分客气地向两位书记官朋友解释说：（虽然他对他们两位都怀有难以言表的敬意）他却无论如何也不能一本正经地把他们任何一人的脸，当作别的什么东西，而只能当作某种尾巴。他承认，那确是一条漂亮的尾巴——一条翘在空中的尾巴。可是他说，他们任何一位真正的朋友，若想看看他们的脸、看一看他们灵魂之窗的眼睛，那就得容许他恭恭敬敬地绕到他们身后，从背后去看他们。在那儿，他将看见两条瞎了眼的黑龙。
 
 ===Original===
 But when first the two black dragons sprang out of the fog upon the small clerk, they had merely the effect of all miracles—they changed the universe. He discovered the fact that all romantics know—that adventures happen on dull days, and not on sunny ones. When the chord of monotony is stretched most tight, then it breaks with a sound like song. He had scarcely noticed the weather before, but with the four dead eyes glaring at him he looked round and realised the strange dead day.
@@ -236,7 +236,7 @@ The pale young man reflected conscientiously for some minutes, and then said—
 "I admit I can't make him out," resumed Barker, abstractedly; "he never opens his mouth without saying something so indescribably half-witted that to call him a fool seems the very feeblest attempt at characterisation. But there's another thing about him that's rather funny. Do you know that he has the one collection of Japanese lacquer in Europe? Have you ever seen his books? All Greek poets and medieval French and that sort of thing. Have you ever been in his rooms? It's like being inside an amethyst. And he moves about in all that and talks like—like a turnip."
 
 ===Chinese===
-"我承认我也摸不透他，"巴克心不在焉地接着说，"他一开口，说出来的话就蠢得无法形容，以至于管他叫傻瓜，都像是给人物下定义时最软弱无力的一次尝试。可他身上还有件事挺古怪。你知不知道，全欧洲数一数二的日本漆器收藏就在他手里？你见过他的藏书没有？全是希腊诗人和中世纪法文那一类。你进过他的屋子吗？那简直像是待在一块紫水晶里头。可他置身于这一切之中，开口却像——像一棵萝卜。"
+"我承认我也摸不透他，"巴克心不在焉地接着说，"他一开口，说出来的话就蠢得无法形容，以至于管他叫傻瓜，都像是给人物下定义时最软弱无力的一次尝试。可他身上还有件事挺古怪。你知不知道，全欧洲独一份的日本漆器收藏就在他手里？你见过他的藏书没有？全是希腊诗人和中世纪法文那一类。你进过他的屋子吗？那简直像是待在一块紫水晶里头。可他置身于这一切之中，开口却像——像一棵萝卜。"
 
 ===Original===
 "Well, damn all books. Your blue books as well," said the ingenuous Mr. Lambert, with a friendly simplicity. "You ought to understand such things. What do you make of him?"
@@ -772,8 +772,6 @@ And with a pleasant smile he finished his coffee and rose, bowing profoundly, pa
 ===Chinese===
 他带着和悦的微笑喝完咖啡，站起身来，深深一鞠躬，便走入了雾中——雾又变得浓重而阴沉了。三天之后，他们听说他已在苏荷区（Soho）的一处寓所里安然辞世。
 
----
-
 ===Original===
 Drowned somewhere else in the dark sea of fog was a little figure shaking and quaking, with what might at first sight have seemed terror or ague: but which was really that strange malady, a lonely laughter. He was repeating over and over to himself with a rich accent—"But speaking in the interests of the public.…";
 
@@ -876,7 +874,7 @@ Again there was a silence, and then Lambert said—
 "It is very simple," replied the other. "Hitherto it was the ruin of a joke that people did not see it. Now it is the sublime victory of a joke that people do not see it. Humour, my friends, is the one sanctity remaining to mankind. It is the one thing you are thoroughly afraid of. Look at that tree."
 
 ===Chinese===
-"很简单，"对方答道。"从前，一个笑话之所以完蛋，是因为人们看出了它。如今，一个笑话之所以赢得了崇高的胜利，正是因为人们看不出它。幽默，我的朋友们，是人类仅存的一桩圣事。它是你们唯一深怀恐惧的东西。且看那棵树。"
+"很简单，"对方答道。"从前，一个笑话之所以完蛋，是因为人们看不出它。如今，一个笑话之所以赢得了崇高的胜利，也正是因为人们看不出它。幽默，我的朋友们，是人类仅存的一桩圣事。它是你们唯一深怀恐惧的东西。且看那棵树。"
 
 ===Original===
 His interlocutors looked vaguely towards a beech that leant out towards them from the ridge of the hill.

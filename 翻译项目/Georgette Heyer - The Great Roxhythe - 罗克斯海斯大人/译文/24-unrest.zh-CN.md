@@ -14,8 +14,6 @@ Lady Frances came out of the old Gothic door on to the terrace. For an instant s
 
 弗朗西丝夫人从那扇哥特式旧门里走出来，到了露台上。她一时踌躇，站着未动，随即望见克里斯托弗，莞尔一笑。
 
----
-
 ===Original===
 Christopher felt light hands across his eyes.
 
@@ -33,8 +31,6 @@ He jumped up.
 他一跃而起。
 
 “当然是弗朗西丝夫人！”
-
----
 
 ===Original===
 She came round the seat and sat down. The mastiff wagged his tail; then he went to sleep again.
@@ -58,8 +54,6 @@ Christopher turned it over lazily.
 
 克里斯托弗懒懒地把纸包翻看了一遍。
 
----
-
 ===Original===
 “Roderick,” he said. “Have you any news of my lord?”
 
@@ -82,15 +76,11 @@ Christopher broke upon the seals.
 
 克里斯托弗拆开了封缄。
 
----
-
 ===Original===
 It was late August of 1672. The past years had been fairly uneventful at home except that in October of 1670 the Prince of Orange had come home on a visit to England. Roderick had been in his train, and the brothers had seen a great deal of one another. Roderick had succeeded in annoying Christopher by regarding him in studied gloom, and Roxhythe with scarce veiled disapproval. Christopher was thereby made uncomfortable. He was grateful to my lord for asking Roderick to Bevan House but at the same time he wished that he had not done it. He felt that Roderick was not a credit to him. It afforded him some satisfaction to see that Roderick was impressed by his standing in society. It was very pleasant when Lord Buckhurst strolled into the library where they were seated, and hailed him by his Christian name, asking some questions concerning Roxhythe’s whereabouts. Roderick was so disdainful and affected such superior airs that little incidents such as that filled him with unholy joy.
 
 ===Chinese===
 时当 1672 年 8 月末。这几年国内太平无事，只有一桩插曲：1670 年 10 月，奥兰治亲王回英格兰来做客。罗德里克随行在列，兄弟二人往来颇为频密。罗德里克存心怄他，看克里斯托弗时一味阴沉着脸，看罗克斯海斯则几乎不加掩饰地满脸非难，果然把他弄得浑身不自在。他感激爵爷邀罗德里克到贝文府做客，可同时又但愿爵爷当初不曾多此一举。他觉得罗德里克实在有失他的体面。好在眼见罗德里克对他交游之显赫暗自震动，倒也叫他受用了几分。有一回巴克赫斯特勋爵信步踱进他们兄弟坐着的那间书房，直呼他的教名同他寒暄，又问了几句罗克斯海斯行踪何在的话——那滋味当真是说不出的畅快。罗德里克一味倨傲，端足了高人一等的架子，因此这类小小插曲，直叫克里斯托弗心中涌起一种不甚圣洁的狂喜。
-
----
 
 ===Original===
 Abroad much had taken place. In France Madame had died suddenly, mysteriously, some said poisoned. In Holland, William Nassau had gradually broken away from De Witt. Lately he had been made, at twenty-one, Captain-General of the army, and was fighting Louis with all the energy and indomitable courage of his race.
@@ -106,8 +96,6 @@ De Witt suspecting negotiations between England and France, had made a treaty wi
 
 德·维特疑心英法两国有勾结，便同西班牙缔了一约，就此剪断维系三国同盟的最后几缕残丝。查理抓住时机，劝得他的内阁对荷兰宣战。
 
----
-
 ===Original===
 Christopher had watched these proceedings with intense interest. He did not pretend to understand why Ashley headed the desire for war; it was unlike him to wish to ally England with France. Christopher decided that politics were very mysterious.
 
@@ -121,8 +109,6 @@ Now it was late summer, and Charles was coming to Bevan Court on a visit. Lady F
 国内，查理颁布了他的《信教自由宣言》（Declaration of Indulgence），准许信仰自由。宣言在两院通过，却也招来一片嗡嗡的反对声。约克公爵公开皈依了罗马天主教。伦敦人心浮动。财政署骤然关闭，激起一场哗然，风潮愈演愈烈。
 
 而今又是夏末，查理即将驾临贝文庄园做客。弗朗西丝夫人权充女主人，克里斯托弗则先期被打发过来，把诸事备办齐全。
-
----
 
 ===Original===
 An exclamation from him made Lady Fanny start, and open her eyes.
@@ -150,8 +136,6 @@ Christopher referred to the letter.
 
 “罗德里克写来，倒仿佛这是天经地义的事！上帝的血，这人竟是鱼一样的心肠！……‘昨日有讯报知我等：扬与科内利斯·德·维特（Jan and Cornelius De Witt）已惨死于海牙暴民之手。凡殿下之仇敌，皆当如此下场！’……上帝的伤痕！”克里斯托弗把手中的信纸揉作一团。“谋杀！卑污的谋杀！我倒要想一想……”
 
----
-
 ===Original===
 “What do you wonder? Not.…”
 
@@ -173,8 +157,6 @@ Lady Frances took the letter from him.
 “罗德里克也不过说上一句‘凡殿下之仇敌皆当如此灭亡’。上天哪！”
 
 弗朗西丝夫人从他手里拿过那封信。
-
----
 
 ===Original===
 “May I see?”
@@ -202,8 +184,6 @@ She spread open the sheets on her knee.
 
 “余下的不多了。其余的只关乎你一人。”她把信纸递还给他，他气冲冲地塞进了衣袋。
 
----
-
 ===Original===
 Lady Frances sat with her chin in her hand.
 
@@ -221,8 +201,6 @@ She sighed.
 “可不是！你们一个个都巴不得我离开爵爷！我偏不！我了解他，你们不了解！这些警诫，我嗤之以鼻！”
 
 她叹了口气。
-
----
 
 ===Original===
 “Don’t eat me, Chris. ’Tis very seldom that I speak to you on this subject after all!”
@@ -250,8 +228,6 @@ He took her hand quickly, kissing it.
 
 “或许是。德·维特横在他路上，是一块绊脚石。所以德·维特这一去，便是应当。”
 
----
-
 ===Original===
 “Right? How can you say that?”
 
@@ -274,8 +250,6 @@ Lady Frances’ eyes were narrowed.
 
 “说得对，好孩子。我正希望你永远别苟同。”
 
----
-
 ===Original===
 He stared at her.
 
@@ -293,8 +267,6 @@ They walked slowly back to the house.
 “因为那说明你长出了一副铁石心肠，跟我们这些有的——罢了，不提！咱们把这消息带给贾斯珀去。”
 
 两人缓缓走回宅子去。
-
----
 
 ===Original===
 The tidings reached my lord at Bevan House as he was in the act of penning an amorous note to Lady Crewe.
@@ -318,8 +290,6 @@ Roxhythe looked up.
 
 罗克斯海斯抬起眼来。
 
----
-
 ===Original===
 “What of it?”
 
@@ -342,8 +312,6 @@ He went later to Whitehall and found it seething with the tale. He was very bore
 
 晚些时候他到白厅去，只见满宫上下正为这桩传闻沸反盈天。他厌烦透了。
 
----
-
 ===Original===
 The visit to Bevan Court was in every way successful. The King was fêted and feasted most extravagantly. Mademoiselle de Kéroualle, now Duchess of Portsmouth, and mistress-in-chief, came in his train, and was pleased to be very fascinating; the Duke of Monmouth, in high spirits, could talk of nothing but the prospect of his journey to Holland next year at the head of the English troops.
 
@@ -353,8 +321,6 @@ Christopher lived the few days in a positive whirl of excitement. He was very bu
 贝文庄园之行，处处圆满。国王受到极尽奢华的款待。拉凯鲁阿勒小姐——如今已是朴茨茅斯公爵夫人（Duchess of Portsmouth）、位居首席的情妇——随驾同行，欣然使出浑身妩媚，顾盼生姿；蒙茅斯公爵兴高采烈，满口不离明年统领英军远征荷兰的前景。
 
 那几天，克里斯托弗着实过得像在一阵欢腾的旋风里。他忙得不可开交——罗克斯海斯对种种安排一概不闻不问——但他毫不以为意。他是在襄助款待世上最宽仁的国王；他吻过这位国王的手；国王同他讲过好几回话；他已心满意足到了极处。
-
----
 
 ===Original===
 All through the winter Roxhythe continued to make trifling and spasmodic love to Lady Crewe. Christopher watched, troubled. He saw that Millicent was taking his master very seriously, and he was sorry, for he knew that Roxhythe was beginning to weary of her. He dared not speak to him on the subject, but he was a tenderhearted boy, and he wished that my lord would amuse himself with someone older, and more accustomed to the game. He saw that Millicent was not treating it as a game any longer. He saw also that Sir Henry Crewe was less and less at his wife’s side, and had begun to look at her coldly. He wondered how it would end.
@@ -369,8 +335,6 @@ From Harcourt Christopher learned that the Declaration of Indulgence was becomin
 与此同时，英格兰正经历着巨变。阿什利——如今的沙夫茨伯里伯爵（Earl of Shaftesbury）——已就任大法官（Chancellor），执掌内阁。议会的长期休会仍在继续。乡村党与宫廷党的对峙更胜往昔，龃龉一日千里。
 
 克里斯托弗从哈考特那里得悉，《信教自由宣言》愈来愈不得人心。对荷兰的战事一触即发；国王照旧自行其乐。
-
----
 
 ===Original===
 Roxhythe still ignored the universal unrest. Christopher was more than ever sure that he had no interest in politics, was of no party, and was above all the petty jealousies and intrigues that went on daily. Now and then he went to Paris, but mostly he was at Whitehall, pursuing his brilliant course. Christopher no longer puzzled over these visits to France. Roxhythe had assured him that his vague fears were groundless; he trusted Roxhythe.

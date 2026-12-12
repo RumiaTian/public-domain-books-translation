@@ -166,7 +166,7 @@ And outside the noise grew louder and the words more definite.
 “I am Eric, or Little by Little. I *will* come in!”
 
 ===Chinese===
-“我是埃里克，就是那个‘一点又一点’（Eric, or Little by Little）。我*偏要*进去！”
+“我是埃里克，就是那个‘积少成多’（Eric, or Little by Little）。我*偏要*进去！”
 
 ===Original===
 “I am Elsie, or Like a Little Candle. Let me in﻿—let me in!”
@@ -316,7 +316,7 @@ Every eye was fixed on the golden door, and then slowly﻿—very slowly, the do
 Then slowly, terribly, without words, the close ranks of the Book People advanced. Mrs. Fairchild, Mrs. Markham, and Mrs. Barbauld led the van. Closely following came the Dragon of Wantley, the Minotaur, and the Little Man that Sintram knew. Then came Mr. Murdstone, neat in a folded white neckcloth, and clothes as black as his whiskers. Miss Murdstone was with him, every bead of her alight with gratified malice. The children found that they knew, without being told, the name of each foe now advancing on them. Paralyzed with terror, they watched the slow and terrible advance. It was not till Eric, or Little by Little, broke the silence with a whoop of joy and rushed upon them that they remembered their own danger, and clutched the waiting Porpoises. Alas! it was too late. Mrs. Markham had turned a frozen glare upon them, Mrs. Fairchild had wagged an admonitory forefinger, wave on wave of sheer stupidity swept over them, and next moment they lost consciousness and sank, each with his faithful Porpoise, into the dreamless sleep of the entirely unintelligent. In vain the main body of the Porpoises hurled themselves against the intruders; their heroism was fruitless. Overwhelmed by the heavy truisms wielded by the enemy, they turned and fled in disorder, and the conquering army entered Merland.
 
 ===Chinese===
-随后，缓慢地、可怕地、一言不发地，书里人的密集队列开动了。费尔柴尔德太太、马卡姆太太和巴鲍德太太（Mrs. Barbauld）打头阵。紧跟在后面的是旺特利之龙、弥诺陶洛斯（the Minotaur）和辛特拉姆（Sintram）认得的那个小人儿。再后面是默德斯通先生，脖颈上端端正正系着叠好的白领巾，衣裳黑得跟他的连鬓胡子一样。默德斯通小姐（Miss Murdstone）随在他身边，浑身每颗珠子都因得逞的恶意而亮闪闪的。孩子们发觉，此刻朝他们逼近的每一个仇敌，他们不用谁说，就认得名字。他们吓瘫了，眼睁睁望着那缓慢而可怕的逼近。直到埃里克——“一点又一点”——一声欢呼划破寂静、朝他们猛扑过来，他们才想起自身的危险，慌忙抓住等候在旁的鼠海豚。唉！太迟了。马卡姆太太朝他们投来一道冷凝的怒视，费尔柴尔德太太摇了摇训诫的食指，一阵又一阵纯粹的愚蠢席卷过他们，下一刻他们便失去了知觉，各自带着自己忠心的鼠海豚，沉入了全然无智者的无梦酣睡。鼠海豚的主力朝入侵者们猛扑过去，却是徒劳；它们的英勇毫无结果。它们被敌人抡起的沉沉的大道理压垮了，转身溃逃，得胜的大军开进了人鱼国。
+随后，缓慢地、可怕地、一言不发地，书里人的密集队列开动了。费尔柴尔德太太、马卡姆太太和巴鲍德太太（Mrs. Barbauld）打头阵。紧跟在后面的是旺特利之龙、弥诺陶洛斯（the Minotaur）和辛特拉姆（Sintram）认得的那个小人儿。再后面是默德斯通先生，脖颈上端端正正系着叠好的白领巾，衣裳黑得跟他的连鬓胡子一样。默德斯通小姐（Miss Murdstone）随在他身边，浑身每颗珠子都因得逞的恶意而亮闪闪的。孩子们发觉，此刻朝他们逼近的每一个仇敌，他们不用谁说，就认得名字。他们吓瘫了，眼睁睁望着那缓慢而可怕的逼近。直到埃里克——“积少成多”——一声欢呼划破寂静、朝他们猛扑过来，他们才想起自身的危险，慌忙抓住等候在旁的鼠海豚。唉！太迟了。马卡姆太太朝他们投来一道冷凝的怒视，费尔柴尔德太太摇了摇训诫的食指，一阵又一阵纯粹的愚蠢席卷过他们，下一刻他们便失去了知觉，各自带着自己忠心的鼠海豚，沉入了全然无智者的无梦酣睡。鼠海豚的主力朝入侵者们猛扑过去，却是徒劳；它们的英勇毫无结果。它们被敌人抡起的沉沉的大道理压垮了，转身溃逃，得胜的大军开进了人鱼国。
 
 ===Original===
 Francis was the first to recover consciousness. The Porpoise to which he had clung was fanning him with its fin, and imploring him, for its sake, to look up, to speak.
@@ -472,13 +472,13 @@ You see for yourselves what a splendid company it was that swam to the golden ga
 It was a proud moment for the children when they marched toward the Palace at the head of the band of heroes whom they had pressed into the service of the Merland. Between the clipped seaweed hedges they went, and along the paths paved with pearl and marble, and so, at last, drew near the Palace. They gave the watchword “Glory.”
 
 ===Chinese===
-孩子们领着这支被他们强征来为人鱼国效力的英雄队伍朝王宫进发，那是他们顶风光的一刻。他们走在修剪齐整的海草树篱之间，沿着珍珠和大理石铺就的路，终于来到王宫近前。他们报上口令：“光荣。”
+孩子们领着这支被他们强征来为人鱼国效力的英雄队伍朝王宫进发，那是他们顶风光的一刻。他们走在修剪齐整的海草树篱之间，沿着珍珠和大理石铺就的路，终于来到王宫近前。他们报上口令：“荣耀。”
 
 ===Original===
 “Or Death,” said the sentry. And they passed on to the Queen.
 
 ===Chinese===
-“或者死亡。”哨兵应道。他们便过去见女王。
+“或死亡。”哨兵应道。他们便过去见女王。
 
 ===Original===
 “We’ve brought a reinforcement,” said Francis, who had learned the word from Quentin Durward as they came along. And the Queen gave one look at her reinforcement’s faces and said simply:
@@ -718,7 +718,7 @@ But the Princess was not listening; she had enough to do to find cover for her t
 And now the tramp, tramp, tramp of the great army sounded nearer and more near, and through the dimly lighted water the children could see the great Deep Sea People advancing.
 
 ===Chinese===
-这时，那支大军的脚步声——咚，咚，咚——越响越近，透过幽幽发亮的水，孩子们看得见伟大的深渊族开过来了。
+这时，那支大军的脚步声——咚，咚，咚——越响越近，透过幽幽发亮的水，孩子们看得见高大的深渊族开过来了。
 
 ===Original===
 Very terrible they were, big beyond man-size, more stalwart and more finely knit than the Forlorn Hopers who had led the attack so happily and gloriously frustrated by the Crabs, the Narwhals and the Sea Urchins. As the advance guard drew near all the children stared, from their places of concealment, at the faces of these terrible foes of the happy Merland. Very strong the faces were, and, surprisingly, very, very sad. They looked﻿—Francis at least was able to see it﻿—like strong folk suffering proudly an almost intolerable injury﻿—bearing, bravely, an almost intolerable pain.
@@ -748,7 +748,7 @@ The pleasant nature of these reflections had kept our four rooted to the spot. I
 The omission was fatal. Even as they stood there rejoicing in their cleverness and boldness and in the helpless anger of the enemy, something thin and string-like spread itself around them﻿—their feet caught in string, their fingers caught in string, string tweaked their ears and flattened their noses﻿—string confined their elbows and confused their legs. The Lobster-guarded doorway seemed farther off﻿—and farther, and farther.﻿ ﻿… They turned their heads; they were following backward, and against their will, a retreating enemy.
 
 ===Chinese===
-这一疏忽是致命的。就在他们站在那儿，为自己的机灵大胆、为敌人那无可奈何的狂怒而得意的时候，一样细细的、绳子似的东西在他们四周张开了——脚被绳缠住，手指被绳缠住，绳子扯他们的耳朵、压扁他们的鼻子——绳子捆住他们的胳膊肘，搅乱他们的两腿。龙虾把守的那道门显得远了——更远了，又更远了…… 他们回过头去；他们正倒退着、身不由己地，跟随着一支后撤的敌军。
+这一疏忽是致命的。就在他们站在那儿，为自己的机灵大胆、为敌人那无可奈何的狂怒而得意的时候，一样细细的、绳子似的东西在他们四周张开了——脚被绳缠住，手指被绳缠住，绳子扯他们的耳朵、压扁他们的鼻子——绳子捆住他们的胳膊肘，搅乱他们的两腿。龙虾把守的那道门显得远了——更远了，又更远了……他们回过头去；他们正倒退着、身不由己地，跟随着一支后撤的敌军。
 
 ===Original===
 “Oh, why didn’t we do what she said?” breathed Cathay. “Something’s happened!”

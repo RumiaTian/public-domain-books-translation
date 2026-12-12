@@ -129,9 +129,10 @@ They crawled away from their point of vantage into the wood, and retracing their
 The front of the wharf, they had seen from the boat, was roughly though strongly made. At the actual edge, there was a row of almost vertical piles, pine trees driven unsquared. Behind these was a second row, inclined inwards. The feet of both rows seemed to be pretty much in the same line, but the tops of the raking row were about six feet behind the others, the arrangement, seen from the side, being like a V of which one leg is vertical. These tops were connected by beams, supporting a timber floor. Behind the raking piles rough tree stems had been laid on the top of each other horizontally to hold back the earth filled behind them. The front was about a hundred feet long, and was set some thirty feet out in the river.
 Parallel to the front and about fifty feet behind it was the wall of the shed. It was pierced by four doors, all of which were closed, but out of each of which ran a line of narrow gauge railway. These lines were continued to the front of the wharf and there connected up by turntables to a cross line, evidently with the idea that a continuous service of loaded trucks could be sent out of one door, discharged, and returned as empties through another. Stacks of pit-props stood ready for loading between the lines.
 ===Chinese===
+
 两人从有利的位置爬下来，退进树林，循原路回到小艇跟前，把它拼装起来，抬到河边。然后划桨逆流而上，到了码头尽头，那儿有一段木台阶直下到水里。他们把系船索拴牢在木架上，上了岸。
 从船上他们已经看出，码头正面造得粗糙却坚固。贴着最外沿，是一排近乎垂直的桩，是未加修整、直接打下去的松木。桩后是第二排，向内倾斜。两排桩的桩脚差不多落在同一条线上，但斜桩的桩顶比直桩的约靠后六英尺，从侧面看，这结构就像一个一条边竖直的 V 字。桩顶之间由横梁连接，托着一层木铺面。斜桩背后横七竖八地水平垒着粗糙的原木，挡住后面回填的泥土。码头正面约有百英尺长，向河中伸出约三十英尺。
-与码头正面平行、相距约五十英尺，是棚屋的山墙。墙上开着四扇门，全都关着，但每扇门里都引出一条窄轨铁路。这些线路一直延到码头前沿，在那里由转车台接上一条横线，用意显然是让装满的斗车能够源源不断地从一扇门推出，卸空之后再从另一扇门空车返回。线路之间堆着一垛垛待装的坑木。
+与码头正面平行、相距约五十英尺，是棚屋的外墙。墙上开着四扇门，全都关着，但每扇门里都引出一条窄轨铁路。这些线路一直延到码头前沿，在那里由转车台接上一条横线，用意显然是让装满的斗车能够源源不断地从一扇门推出，卸空之后再从另一扇门空车返回。线路之间堆着一垛垛待装的坑木。
 
 ===Original===
 “Seems a sound arrangement,” Hilliard commented as they made their inspection.
@@ -233,8 +234,9 @@ Mr. Coburn agreed, continuing courteously:
 Hilliard, suspicious and critically observant, wondered if he had not interrupted a second rapid look between father and daughter. He could not be sure, but at all events the girl hastened to second her father’s invitation.
 “I hope you will wait for dinner,” she said. “As he says, we see so few people, and particularly so few English, that it would be doing us a kindness. I’m afraid that’s not very complimentary”﻿—she laughed brightly﻿—“but it’s at least true.”
 ===Chinese===
+
 “无论如何，你们的游历把你们带到我们这一带，我很高兴。我们这儿难得见到客人，偶尔能同家里人以外的人说说自己的母语，是件愉快的事。要是两位不嫌弃便饭，我相信我们父女都会很高兴”——他看了看女儿——“请你们留下来，现在就同我们一起吃顿晚饭。明天你们可以去林子里走走，那森林虽然单调，确实值得一看；要是二位有半分兴趣，我很乐意带你们看看我们那座小厂。不过我先提醒你们，这营生既是我眼下的生意，也是我的癖好，我总容易以为别人对它也同我一样兴致勃勃。你们可千万别让我把你们讲烦了。”
-满腹狐疑、冷眼旁观的希利亚德，捉摸着自己是不是又撞见了父女俩间又一次迅速交换的眼色。他不敢肯定，但不管怎样，姑娘赶忙附和了父亲的邀请。
+满腹狐疑、冷眼旁观的希利亚德，琢磨着自己是不是又撞见了父女俩迅速交换的第二个眼色。他不敢肯定，但不管怎样，姑娘赶忙附和了父亲的邀请。
 “我希望你们留下来吃晚饭，”她说，“正如他说的，我们见到的人太少，尤其少见英国人，你们肯留下来就是帮了我们的忙。这话恐怕不大中听”——她朗声笑了——“但至少是实话。”
 
 ===Original===

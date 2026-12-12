@@ -53,7 +53,7 @@ The camera had been set up to face the cupboard, and Cheyne now saw that a docum
 ===Original===
 Sime? Cheyne thought perplexedly that the man who had run the motor on the *Enid* had been introduced to him as Lewisham. Sime, was it? Then it occurred to him that probably each one of the four had met him under an assumed name, and he listened even more intently in the hope of finding this out.
 ===Chinese===
-赛姆？切恩纳闷地想道：在*伊尼德号*上开机器的那人，当初可是被引见作刘易舍姆的。赛姆，是吗？转念他便想到：这四个人只怕个个都是顶着假名同他打的照面。于是他愈发凝神细听，指望再探出些端倪来。
+赛姆？切恩纳闷地想道：在*伊尼德*号上开机器的那人，当初可是被引见作刘易舍姆的。赛姆，是吗？转念他便想到：这四个人只怕个个都是顶着假名同他打的照面。于是他愈发凝神细听，指望再探出些端倪来。
 
 ===Original===
 “I wonder if that ass Cheyne put the cops on to us,” went on Sime to the company generally. “James talked to him like a father and he seemed to swallow it all down as sweet as milk. Lordy! But you should have heard old James spouting. He rattled off his patter like a good ’un. Fresh absurdities each time and all that. Didn’t you, James?”
@@ -118,7 +118,7 @@ But Miss Dangle was not in a mood for pleasantries.
 ===Original===
 At last Cheyne thought he had got the four fixed in his mind. The man on the rug﻿—the man who had drugged him in the Plymouth hotel﻿—was Blessington. The man who had introduced himself as Lamson and afterwards said his name was Price bore neither of these appellations: his name was Dangle. Susan was “Miss Dangle” and almost certainly sister to James. Lewisham, the motorman of the *Enid*, was Sime.
 ===Chinese===
-到这时，切恩自认总算把这四人对上了号。炉前地毯上那一位——在普利茅斯旅馆给他下药的那一位——是布莱辛顿。那个先自称拉姆森、后来又说姓普赖斯的人，这两个名号哪个也不是：他姓丹格尔。苏珊就是“丹格尔小姐”，十之八九是詹姆斯的妹妹。刘易舍姆，*伊尼德号*的轮机手，就是赛姆。
+到这时，切恩自认总算把这四人对上了号。炉前地毯上那一位——在普利茅斯旅馆给他下药的那一位——是布莱辛顿。那个先自称拉姆森、后来又说姓普赖斯的人，这两个名号哪个也不是：他姓丹格尔。苏珊就是“丹格尔小姐”，十之八九是詹姆斯的妹妹。刘易舍姆，*伊尼德*号的轮机手，就是赛姆。
 
 ===Original===
 Dangle, Sime, and Blessington! Why, there was something sinister in the very names, and as Cheyne peeped guardedly in beneath the blind, he felt there was something even more sinister in their owners. Dangle, with his hard-bitten features and without his veneer of polish, looked a crafty scoundrel. There was a nasty gleam in his foxy eyes. He looked a man who would sell his best friend for a shilling. Perhaps Cheyne’s imagination had by this time run away with him, but Sime now struck him as a murderous-looking ruffian, and Blessington’s smug features seemed but to cloak an evil and cruel nature. He was smiling, but there was nothing mirthful about his smile. Rather was it the expression that a wolf might be supposed to wear when he sees a sheep helpless before his attack. Cheyne did not know if Susan was dangerous, but he had always suspected she could be vindictive and bad-tempered. A nice crew, he thought, and he shivered in spite of himself as he pictured his fate were some accident to lead to his discovery.
@@ -128,7 +128,7 @@ Dangle, Sime, and Blessington! Why, there was something sinister in the very nam
 ===Original===
 And what inventive genius they had shown! They had now told him three yarns, all convincing, well-thought-out statements, and all entirely false. There was first of all Blessington’s dissertation of his, Cheyne’s, literary efforts, told to get him off his guard so that a drug might be administered to him and his pockets be searched. Then there was the account of the position indicator for ships, detailed and plausible, a bait to lure him voluntarily aboard the *Enid*. Lastly there was the story of the Hull succession, including the interesting episode of the attempted rescue of the uncle St. John Price, undoubtedly related with the object of reducing Cheyne’s scruples in handing over the letter. These people were certainly past masters in the art of decorative lying, and once again he marveled at the trouble which had been taken in making each story watertight so as to assure its success. It was for no small reward that this had been done.
 ===Chinese===
-这伙人的编造天才也真了得！到如今他们已对他说过三套故事，一套套都言之凿凿、构思周密，又一套套全是弥天大谎。头一套是布莱辛顿关于他切恩文学心血的高谈阔论，为的是卸去他的戒心，好给他下药、搜他的口袋。第二套是那件船舶方位指示器的说辞，细节翔实、头头是道，是诱他自动登上*伊尼德号*的香饵。最后一套便是赫尔家继承权的故事，连同营救叔父圣约翰·普赖斯未遂的那段趣闻——讲这一段，无疑为的是磨掉切恩交信时的良心不安。这些人委实是花言巧语的行家里手，而他也再一次惊叹于他们下的功夫：为了让每个故事滴水不漏、稳操胜券。不是重金悬赏，谁肯下这样的本钱。
+这伙人的编造天才也真了得！到如今他们已对他说过三套故事，一套套都言之凿凿、构思周密，又一套套全是弥天大谎。头一套是布莱辛顿关于他切恩文学心血的高谈阔论，为的是卸去他的戒心，好给他下药、搜他的口袋。第二套是那件船舶方位指示器的说辞，细节翔实、头头是道，是诱他自动登上*伊尼德*号的香饵。最后一套便是赫尔家继承权的故事，连同营救叔父圣约翰·普赖斯未遂的那段趣闻——讲这一段，无疑为的是磨掉切恩交信时的良心不安。这些人委实是花言巧语的行家里手，而他也再一次惊叹于他们下的功夫：为了让每个故事滴水不漏、稳操胜券。不是重金悬赏，谁肯下这样的本钱。
 
 ===Original===
 Cheyne was getting stiff with cold on the ladder. Though keenly interested in what he saw, he wished his enemies would make some move so that he might advance or, if necessary, retreat. But they appeared in no special hurry, proceeding with the photographs in the most careful and deliberate way.
@@ -143,7 +143,7 @@ A desultory conversation was kept up, only part of which he heard, but nothing f
 ===Original===
 “Once more,” he heard Dangle remark, and having pulled out the shutter, the whilom skipper of the *Enid* pressed the bulb and another photograph was taken.
 ===Chinese===
-“再来一张，”他听见丹格尔说。随着快门拉起，*伊尼德号*昔日的艇长捏下气阀，又一张照片拍成了。
+“再来一张，”他听见丹格尔说。随着快门拉起，*伊尼德*号昔日的艇长捏下气阀，又一张照片拍成了。
 
 ===Original===
 “That’s four altogether,” Dangle went on in satisfied tones. “I guess we’re well provided for against accidents. What about that bit of supper, old lady?”

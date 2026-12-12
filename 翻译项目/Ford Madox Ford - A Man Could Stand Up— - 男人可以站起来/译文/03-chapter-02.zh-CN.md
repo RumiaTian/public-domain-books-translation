@@ -9,13 +9,14 @@ Miss Wanostrocht, who had been taking her thin, black cloth coat from its peg be
 
 “You must remember,” she began, “that I am a schoolmistress.” She pressed, with a gesture she constantly had, the noticeably golden plait of her dun-coloured hair with the palm of her thin left hand. None of the gentlewomen of that school had had quite enough to eat—for years now. “It’s,” she continued, “an instinct to accept any means of knowledge. I like you so much, Valentine—if in private you’ll let me call you that. And it seemed to me that if you were in…”
 ===Chinese===
+
 十分钟后，她正斩钉截铁——却并无火气——向万诺斯特拉奇小姐提出那个问题：
 
 「你听好，校长，那女人都对你说什么了。我不喜欢她；我不赞成她，我也没真听她讲。可我想听听！」
 
 万诺斯特拉奇小姐本已从自己那间小静室上了亮漆的脂松木门背后的挂钩上，取下她那件薄薄的黑呢外套，闻言脸一红，又把外套挂了回去，从门边转过身来。她站在那儿，瘦削，微微僵直，微微泛红，形容黯淡，又有几分像被逼到了墙角。
 
-「你得记住，」她开口道，「我是个女教师。」她用她惯常的一个动作，以枯瘦左手的掌心按了按灰褐色发辫里惹眼的一绺金发。这所学校里的大家闺秀们，没有谁真正吃得饱——如今已有些年头了。「这，」她接着说，「是一种来者不拒的求知本能。我很喜欢你，瓦伦丁——私底下请容我这样叫你。而且我总觉得，如果你正处于……
+「你得记住，」她开口道，「我是个女教师。」她用她惯常的一个动作，以枯瘦左手的掌心按了按灰褐色发辫里惹眼的一绺金发。这所学校里的大家闺秀们，没有谁真正吃得饱——如今已有些年头了。「这，」她接着说，「是一种来者不拒的求知本能。我很喜欢你，瓦伦丁——私底下请容我这样叫你。而且我总觉得，如果你正处于……」
 
 ===Original===
 “In what?” Valentine asked, “Danger?… Trouble?”
@@ -24,13 +25,12 @@ Miss Wanostrocht, who had been taking her thin, black cloth coat from its peg be
 
 “Ah,” Valentine heard herself exclaim. “He has reappeared, has he? I gathered as much.” She was glad to be able to keep herself under control to that extent.
 ===Chinese===
+
 「处于什么之中？」瓦伦丁问，「危险？……麻烦？」
 
 「你要知道，」万诺斯特拉奇小姐答道，「那位……人士急不可待地要向我通报有关你本人的种种情况，一如她要向你通报——那才是她打电话找你的表面理由——关于一位……另一位人士的消息。你曾与那位人士有过……关系。而他如今重新出现了。」
 
 「啊，」瓦伦丁听见自己脱口惊呼，「他重新出现了，是吗？我猜到个大概了。」她庆幸自己至少还能克制到这个地步。
-
----
 
 ===Original===
 Perhaps she did not have to trouble. She could not say that she felt changed from what she had been—just before ten minutes ago, by the reappearance of a man she hoped she had put out of her mind. A man who had “insulted” her. In one way or the other he had insulted her!
@@ -74,6 +74,7 @@ She had been about to say: “Oh, *Hell*!” but the sudden recollection that th
 
 “It’s a shame to call him the Bear!” Nevertheless he was—the man who was said to have “reappeared”—with his problems and all, something devouring.… Overwhelming, with rolling grey shoulders that with their intolerable problems pushed you and your own problems out of the road.…
 ===Chinese===
+
 船嘛，从查令十字开往瓦隆布罗萨（Vallambrosa）的班次，不出两星期准会复航。人——那些搬运夫——也会获释回来。带着母亲、母亲的秘书和弟弟——带着你的整个世界和它的全部行李——没有成群的搬运夫，你休想舒舒服服地旅行。……还谈什么黄油配给！比起没有搬运夫的日子，那算得了什么？
 
 一旦开了头，她的脑子就自顾自唱了下去——那支一八五〇年代、要不七〇年代调子的英国尚武反俄老爱国歌，她的一个小小朋友新近把它从故纸堆里刨了出来——以证明他的同胞们历史上何等凶悍：
@@ -92,8 +93,6 @@ She had been about to say: “Oh, *Hell*!” but the sudden recollection that th
 
 「管他叫熊，未免太不应该！」话虽如此，他毕竟是——据说已经「重新出现」的那个男人——带着他那些难题和全部行当，是某种吞噬人的东西。……势不可挡，滚动着灰色的肩膀，用那些叫人吃不消的难题，把你和你自己的难题统统挤出大路。……
 
----
-
 ===Original===
 She had been thinking all that whilst still in the School Hall, before she had gone to see the Head: immediately after Edith Ethel, Lady Macmaster had uttered the *intolerable* sentence.
 
@@ -103,13 +102,14 @@ She formulated for herself summarily the first item of a period of nasty worries
 
 She wondered how long it had been since the egregious Edith Ethel had made that assertion… with, naturally, every appearance of indignation for the sake of the man’s Wife with whom, equally naturally, Edith Ethel had “sided.” (Now she was trying to “bring you together again.”… The Wife, presumably, did not go to Edith Ethel’s tea-parties often enough, or was too brilliantly conspicuous when there. Probably the latter!)… How many years ago? Two? Not so much! Eighteen months, then? Surely more!… surely, surely more!… When you thought of Time in those days your mind wavered impotently like eyes tired by reading too small print.… He went out surely in the autumn of… No, it had been the first time he went that he went in the autumn. It was her brother’s friend, Ted, that went in ’16. Or the other… Malachi. So many goings out and returnings: and goings out and perhaps not returning. Or only in bits: the nose gone… or both eyes. Or—or, Hell! oh, Hell! and she clenched her fists, her nails into her palms—no mind!
 ===Chinese===
+
 这些她全是在学校礼堂里想的，就在去见校长之前：伊迪丝·埃塞尔——麦克马斯特夫人——刚说完那句*无法容忍*的话之后。
 
 她在那儿接着想了很久。……整整十分钟！
 
-她给自己提纲挈领地列出了那段自诩几乎忘却的恼人岁月的头一条。多年前，伊迪丝·埃塞尔曾平白无故地指控她，说她跟那个男人生过一个孩子。可她简直不把他当作一个男人来想。她把他想成一团魁伟、灰色、书生气的质块，如今大概正在林肯律师学院（Lincoln’s Inn）一幢空宅关着的百叶窗后面发怔——显然已经疯疯癫癫，因为他连搬运夫都认不出了。……千真万确，我向你保证！她从没进过那房子，可她能想象出他的样子：百叶窗缝里漏进道道光亮，他在门口回头望你，灰扑扑的，熊气十足。……随时准备把你裹进叫人窒息的种种麻烦！
+她给自己提纲挈领地列出了那段自诩几乎忘却的恼人岁月的头一条。多年前，伊迪丝·埃塞尔曾平白无故地指控她，说她跟那个男人生过一个孩子。可她简直不把他当作一个男人来想。她把他想成一团魁伟、灰色、书生气的质块，如今大概正在林肯律师学院（Lincoln’s Inn）一幢空宅关着的百叶窗后面发怔——显然已经疯疯癫癫，因为他连门房都认不出了。……千真万确，我向你保证！她从没进过那房子，可她能想象出他的样子：百叶窗缝里漏进道道光亮，他在门口回头望你，灰扑扑的，熊气十足。……随时准备把你裹进叫人窒息的种种麻烦！
 
-她不知道那位「声名卓著」的伊迪丝·埃塞尔说那话是多久以前的事了……当时自然满副义愤填膺的做派，为了那男人的太太——伊迪丝·埃塞尔自然也「站」在太太那一边。（如今她却试图让你们『重归于好』。……想来是那位太太不常光顾伊迪丝·埃塞尔的茶会，要不然就是在场时太光彩夺目。多半是后者！）……多少年前？两年？没那么多！十八个月，那么？肯定不止！……肯定、肯定不止！……那些日子，你一想起点时光，脑子就疲软无力地摇晃，像读惯了过细的印刷字、累坏了的眼睛。……他准是哪个秋天开拔的……不对，是头一回出去时才赶在秋天。她弟弟的朋友泰德，是 16 年去的。要不，是另一个……马拉基。那么多回的开拔与归来：还有开拔了也许不归的。或者只回来一部分：鼻子没了……或者两只眼睛。或者——或者，见鬼！哦，见鬼！她攥紧拳头，指甲掐进掌心——别想了！
+她不知道那位「声名卓著」的伊迪丝·埃塞尔说那话是多久以前的事了……当时自然满副义愤填膺的做派，为了那男人的太太——伊迪丝·埃塞尔自然也「站」在太太那一边。（如今她却试图让你们『重归于好』。……想来是那位太太不常光顾伊迪丝·埃塞尔的茶会，要不然就是在场时太光彩夺目。多半是后者！）……多少年前？两年？没那么多！十八个月，那么？肯定不止！……肯定、肯定不止！……那些日子，你一想起点时光，脑子就疲软无力地摇晃，像读惯了过细的印刷字、累坏了的眼睛。……他准是哪个秋天开拔的……不对，是头一回出去时才赶在秋天。她弟弟的朋友泰德，是 16 年去的。要不，是另一个……马拉基。那么多回的开拔与归来：还有开拔了也许不归的。或者只回来一部分：鼻子没了……或者两只眼睛。或者——或者，见鬼！哦，见鬼！她攥紧拳头，指甲掐进掌心——神志全没了！
 
 ===Original===
 You’d think it must be that from what Edith Ethel had said. He hadn’t recognised the porter: he was reported to have no furniture. Then… She remembered.…
@@ -120,13 +120,14 @@ The minute Edith Ethel had finished saying the words:
 
 “The sum would be absolutely *crushing*.…” Valentine had realised that she had been talking about a debt owed by her miserable husband to the one human being she, Valentine, could not bear to think about. It had naturally at the same moment flashed upon her that Edith Ethel had been giving her his news: He was in new troubles: broken down, broken up, broke to the wide.… Anything in the world but broken in.… But broken… And alone.… And calling for her!
 ===Chinese===
-听伊迪丝·埃塞尔的话头，你会以为必是这么回事。他认不出搬运夫：据报道他没了家具。那么……她记起来了。……
+
+听伊迪丝·埃塞尔的话头，你会以为必是这么回事。他认不出门房：据报道他没了家具。那么……她记起来了。……
 
 那时她——见万诺斯特拉奇小姐之前十分钟；被从电话机嘴里吹出来之后十秒——正坐在一条上过清漆的脂松木长凳上，黑铁的凳腿箍靠着一面墙壁，那墙照非国教礼拜堂的俭朴风，刷了鱼雷灰的水粉涂料；而方才那一切，她是在十秒之内想完的。……可当时的情形*确实*就是如此！
 
 伊迪丝·埃塞尔话音一落，说的是：
 
-「这笔钱，绝对会是*压垮人*的。……”瓦伦丁登时明白了：她说的是她那可怜的丈夫欠下的债，债主偏偏是她瓦伦丁最不忍心想起的那一个人。同一瞬间她自然也闪过一个念头：伊迪丝·埃塞尔一直在给她通报他的消息：他陷进了新的麻烦：垮了，散了，荡然破产。……什么都可能，唯独不是「破」进来。……可是破了……而且孤身一人。……而且在呼唤她！
+「这笔钱，绝对会是*压垮人*的。……」瓦伦丁登时明白了：她说的是她那可怜的丈夫欠下的债，债主偏偏是她瓦伦丁最不忍心想起的那一个人。同一瞬间她自然也闪过一个念头：伊迪丝·埃塞尔一直在给她通报他的消息：他陷进了新的麻烦：垮了，散了，荡然破产。……什么都可能，唯独不会被驯服。……可是破了……而且孤身一人。……而且在呼唤她！
 
 ===Original===
 She could not afford—she could not bear!—to recall even his name or to so much as bring up before her mind, into which, nevertheless, they were continually forcing themselves, his grey-blond face, his clumsy, square, reliable feet; his humpish bulk; his calculatedly wooden expression; his perfectly overwhelming, but authentic omniscience.… His masculinity. His… his Frightfulness!
@@ -171,13 +172,14 @@ But perhaps you were not always with yourself spiritually; you went on explainin
 
 Well, for two years.… Oh, *call* it two years, for goodness’ sake, and get it over!… she must have been in… well, call *that* a “state of suspended animation” and get that over too! A sort of what they called inhibition. She had been inhibiting—*pro*hibiting—herself from thinking about herself. Well, hadn’t she been right? What had a b——y Pro-German to think about in an embattled, engrossed, clamouring nation: especially when she had not much liked her brother-Pro’s! A solitary state, only to be dissolved by… maroons! In suspension!
 ===Chinese===
+
 好大一摊子事。……对不起，她是说相当地、相当地多！……竟在十秒之内想完！到这会儿，多半已是十一秒。后来她才明白，所谓思考就是这么回事。当两条粗大而无动于衷的胳膊把你从电话机旁抱开，安放到一条铁箍长凳上，靠着那种大公立（女子）学校引以为乐的鱼雷灰水粉涂料石膏墙特有的冷冰冰……在那十分钟里，你发现自己想明白的，比两年还多。要不，也没有那么久远。
 
 这也许不足为怪。打个比方，倘若你两年没想过可水洗的涂料，然后一口气想了它十分钟，那十分钟里你就能想出好大一堆关于它的东西。多半把能想的都想尽了。当然啦，可水洗的涂料不比穷人——总与你同在。至少在那些回廊里它总在，只是不在精神层面。反过来说，你倒是*永远*与你同在！
 
 可你未必总在精神上与自己同在；你不歇气地讲解着该怎样呼吸，却不去想你这正过着的日子如何影响着你的……什么？不朽的灵魂？气场？人格？……反正是个什么！
 
-唉，两年来。……哦，看在老天的份上，就*叫它*两年，快些了结吧！……她一定是处于……唉，就把*那个*也叫作「假死状态」，也快些了结了吧！一种他们所谓的抑制。她一直在自行抑止——*禁*止——自己想到自己。哼，她难道不对吗？一个该——死的亲德分子，在一个同仇敌忾、倾国投入、喧嚣鼎沸的国度里，还有什么可想的：何况她对自己那帮亲德弟弟之流，本也没多少好感！一种离群索居的状态，只能靠……信号爆竹（maroons）！来解除。悬置着！
+唉，两年来。……哦，看在老天的份上，就*叫它*两年，快些了结吧！……她一定是处于……唉，就把*那个*也叫作「假死状态」，也快些了结了吧！一种他们所谓的抑制。她一直在自行抑止——*禁*止——自己想到自己。哼，她难道不对吗？一个该——死的亲德分子，在一个同仇敌忾、倾国投入、喧嚣鼎沸的国度里，还有什么可想的：何况她对同为亲德分子的那帮人，本也没多少好感！一种离群索居的状态，只能靠……信号爆竹（maroons）！来解除。悬置着！
 
 ===Original===
 But… Be conscientious with yourself, my good girl! *When that telephone blew you out of its mouth you knew really that for two years you had been avoiding wondering whether you had not been insulted!* Avoiding wondering that. And nothing else! No other qualified thing!
@@ -318,6 +320,7 @@ That magic night. It was just before dawn, the mists nearly up to their necks as
 
  Tristibus et.…”
 ===Chinese===
+
 唉，他没干！……可她呢？
 
 那个神奇的夜晚。正是黎明之前，雾几乎漫到他们的脖颈，一路随车涌动；天泛出一种薄暮似的苍白。还有一颗巨大的星！她只记得那一颗巨大的星，虽然按史实讲，当时还有一轮破破烂烂的月亮。可那颗星是*她*的好小子——她的命运之车就拴在它上面。……而他们当时正你一句我一句地引诗——不如说是抢着引，她记得：
@@ -325,7 +328,7 @@ That magic night. It was just before dawn, the mists nearly up to their necks as
 > 「Flebis et arsuro me, Delia, lecto
  
 
- Tristibus et.…”——德尔娅啊，你将在我这行将焚化的眠床边，含悲而……
+ Tristibus et.…」——德利娅啊，你将在我这行将焚化的眠床边，含悲而……
 
 ===Original===
 She exclaimed suddenly:

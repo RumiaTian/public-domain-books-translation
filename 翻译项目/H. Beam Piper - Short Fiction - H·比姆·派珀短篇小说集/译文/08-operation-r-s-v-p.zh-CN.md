@@ -97,6 +97,8 @@ U.P.R.E.A. Pres. Sung Li-Yin
 > 本人只能说：此事并非我方所为，本人对此深感遗憾。
 > 克雷连科夫
 
+---
+
 ===Original===
 
 > Estimable Sir:
@@ -202,6 +204,8 @@ Confers with Premier-President Mouzorgin
 
 > **立即查明今晨新地岛附近核能释放之原因**
 > 吴
+
+---
 
 ===Original===
 

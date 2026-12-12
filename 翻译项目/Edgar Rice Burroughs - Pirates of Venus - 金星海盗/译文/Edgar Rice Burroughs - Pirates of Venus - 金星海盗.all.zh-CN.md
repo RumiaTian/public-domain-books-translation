@@ -108,10 +108,11 @@ A few days later I received a telegram from Napier dated Guaymas.
 I must admit that we both awaited the arrival of Carson Napier with equal interest. I think Ralph expected to see a wild-eyed maniac. I could not visualize the man at all.
 
 ===Chinese===
+
 几天后，我收到内皮尔从瓜伊马斯发来的电报。
-「信已收悉 顿首 致谢 明日登门拜访。」电文如此。
+「信已收悉 停 致谢 停 明日登门拜访。」电文如此。
 「他一定是飞过来的。」我说。
-「要么是穿着白裹尸布飘过来的。」拉尔夫接口道，「我想给霍德森上尉打个电话，让他派辆警车过来；有时候这些疯子挺危险。」他仍将信将疑。
+「要么是穿着白裹尸布飘过来的。」拉尔夫接口道，「我想给霍德森上尉（Captain Hodson）打个电话，让他派辆警车过来；有时候这些疯子挺危险。」他仍将信将疑。
 我必须承认，我和拉尔夫以同样的心情盼着卡森·内皮尔的到来。我想拉尔夫等着看的是一个两眼发直的狂人。至于这个人长什么样，我脑海里一片空白。
 
 ===Original===
@@ -133,7 +134,8 @@ He came forward with extended hand as I rose to greet him, a smile lighting his 
 “And it was thus you caused me to see my midnight visitor on the thirteenth?” I inquired.
 
 ===Chinese===
-「为了让您把事情的全貌看得一清二楚，」他开口道，「我得先谈谈我自己。家父是英国陆军军官，家母是来自弗吉尼亚（Virginia）的美国姑娘。我出生在印度，那时家父正驻防那里，我由一位老印度人启蒙教养，他与家父家母感情极深。这位钱德·卡比（Chand Kabi）多少算个神秘主义者，他教了我许多十岁以下男童学校课程里没有的东西，其中之一便是心灵感应。他把这门功夫练到了这般地步：与一个和他心理契合的人交谈，不论相隔多远，都和当面一样轻松。不仅如此，他还能将心智影像投射到遥远的地方，让接收他脑波的人看到钱德·卡比正在看的东西，或是任何钱德·卡比希望对方看到的东西。这些，他都传授给了我。」
+
+「为了让您把事情的全貌看得一清二楚，」他开口道，「我得先谈谈我自己。家父是英国陆军军官，家母是来自弗吉尼亚（Virginia）的美国姑娘。我出生在印度，那时家父正驻防那里，我由一位老印度人启蒙教养，他与家父家母感情极深。这位昌德·卡比（Chand Kabi）多少算个神秘主义者，他教了我许多十岁以下男童学校课程里没有的东西，其中之一便是心灵感应。他把这门功夫练到了这般地步：与一个和他心理契合的人交谈，不论相隔多远，都和当面一样轻松。不仅如此，他还能将心智影像投射到遥远的地方，让接收他脑波的人看到昌德·卡比正在看的东西，或是任何昌德·卡比希望对方看到的东西。这些，他都传授给了我。」
 「那么，十三号午夜让我看见那位不速之客的，也正是您了？」我问。
 
 ===Original===
@@ -214,10 +216,12 @@ When Napier entered there was a questioning look in his eyes. “Do you fully gr
 “I have already arranged a trust that will give you ample protection,” he replied in a manner that precluded further argument. I saw that he was a young man who brooked no obstacles; in fact I think he never admitted the existence of an obstacle. “As for your remuneration,” he continued, “you may name your own figure.”
 
 ===Chinese===
+
 「对！看得出来您全听进去了。那么现在，我尽可能简短地把希望您能为我做的事讲一讲。我找您有几个原因，其中较为要紧的是：您对火星感兴趣、您的职业（我的实验结果必须由一位有经验的作家记录下来）、以及您为人正直的声名——我已冒昧地将您彻彻底底地调查了一番。我希望您记录并发表从我这里收到的讯息，并在我离开期间代为打理我的财产。」
+
 「前者我乐意从命，但后一项责任，我怕是不敢应承。」我婉拒道。
+
 「我已经安排好了一项信托，足以为您提供周全的保障。」他的语气不容再辩。我看出这是个不承认任何障碍的年轻人；事实上，我想他压根儿不承认障碍的存在。「至于您的报酬，」他接着说，「您自己开个价便是。」
-我摆了摆手，表示不必在意。「这是件乐事。」我向他保证。
 
 ===Original===
 “It may take a great deal of your time,” interjected Ralph, “and your time is valuable.”
@@ -263,8 +267,9 @@ I taxied in close to shore and moored the ship to a buoy, while the men launched
 Perhaps the warmth of their greeting may have been enhanced by a desire to conceal their true feelings. We had been together constantly for months, warm friendships had sprung up between us, and tonight we were to separate with little likelihood that they and I should ever meet again. This was to be my last day on earth; after today I should be as dead to them as though three feet of earth covered my inanimate corpse.
 
 ===Chinese===
-离开塔扎纳（Tarzana）不过四个多小时，我便把飞船降落在荒凉的瓜达卢佩沿岸一处避风的小海湾里。我雇来运送人员、器材和补给的那艘墨西哥小轮船，正静静地停泊在小小的港湾中；岸上，等着我的一群劳工、机械师和助手们聚在一处，他们已怀着一腔赤诚，为这一天埋头苦干了数月之久。在他们中间，比众人高出一头的，是吉米·韦尔什（Jimmy Welsh）——他们当中唯一的美国人。
-我把飞船滑行到近岸，系泊在浮标上，工人们则放下一只小划艇，划过来接我。我离开还不到一个星期，其中大部分时间都耗在瓜伊马斯等塔扎纳那封预期中的信，可他们迎接我时那股热乎劲儿，倒像是在迎接一个死里逃生、失散多年的兄弟——只因瓜达卢佩对那些不得不驻守在她孤寂海岸上、哪怕只是短暂等候与大陆联络的人来说，是如此凄凉、荒僻、与世隔绝。
+
+离开塔扎纳（Tarzana）不过四个多小时，我便把飞机降落在荒凉的瓜达卢佩沿岸一处避风的小海湾里。我雇来运送人员、器材和补给的那艘墨西哥小轮船，正静静地停泊在小小的港湾中；岸上，等着我的一群劳工、机械师和助手们聚在一处，他们已怀着一腔赤诚，为这一天埋头苦干了数月之久。在他们中间，比众人高出一头的，是吉米·韦尔什（Jimmy Welsh）——他们当中唯一的美国人。
+我把飞机滑行到近岸，系泊在浮标上，工人们则放下一只小划艇，划过来接我。我离开还不到一个星期，其中大部分时间都耗在瓜伊马斯等塔扎纳那封预期中的信，可他们迎接我时那股热乎劲儿，倒像是在迎接一个死里逃生、失散多年的兄弟——只因瓜达卢佩对那些不得不驻守在她孤寂海岸上、哪怕只是短暂等候与大陆联络的人来说，是如此凄凉、荒僻、与世隔绝。
 或许他们问候的热情里，也掺着些想掩饰真实心境的成分。我们朝夕相处数月，彼此间结下了深厚的情谊，而今晚一别，他们与我很可能再无相见之日。这是我在地球上的最后一天；过了今天，对他们而言我便如同已死之人，仿佛三尺黄土已掩埋了我冰冷的尸骸。
 
 ===Original===
@@ -417,7 +422,8 @@ Our transit of the Moon required a little less than four minutes; I timed it car
 The nearest star, Alpha Centauri, is twenty-five and a half million million miles from earth. Write that on your typewriter﻿—25,500,000,000,000 miles. But why trifle with short distances like this? There was little likelihood that I should visit Alpha Centauri with all the wide range of space at my command and many more interesting places to go. I knew that I had ample room in which to wander, since science has calculated the diameter of space to be eighty-four thousand million light years, which, when one reflects that light travels at the rate of one hundred eighty-six thousand miles a second, should satisfy the wanderlust of the most inveterate roamer.
 
 ===Chinese===
-离地球最近的恒星，半人马座α星（Alpha Centauri），距地球二百五十五亿亿英里。这个数字打在打字机上便是——25,500,000,000,000 英里。可何必拿这样「短」的距离来凑趣呢？太空如此辽阔，可去之处如此之多，我跑到半人马座α星去的可能性微乎其微。我知道自己有充裕的空间可供游荡——科学已算出宇宙的直径为八百四十亿光年，而光每秒可行十八万六千英里，细想之下，这点空间应当足以满足最嗜漂泊的浪子的远游之欲了。
+
+离地球最近的恒星，半人马座α星（Alpha Centauri），距地球二十五万五千亿英里。这个数字打在打字机上便是——25,500,000,000,000 英里。可何必拿这样「短」的距离来凑趣呢？太空如此辽阔，可去之处如此之多，我跑到半人马座α星去的可能性微乎其微。我知道自己有充裕的空间可供游荡——科学已算出宇宙的直径为八百四十亿光年，而光每秒可行十八万六千英里，细想之下，这点空间应当足以满足最嗜漂泊的浪子的远游之欲了。
 
 ===Original===
 However, I was not greatly concerned with any of these distances, as I had food and water for only a year, during which time the torpedo might travel slightly more than three hundred fifteen million miles. Even if it reached our near neighbor, Alpha Centauri, I should not then be greatly interested in the event, as I should have been dead for over eighty thousand years. Such is the immensity of the universe!
@@ -582,7 +588,8 @@ A moment later I emerged entirely from the cloud bank, but though I searched in 
 I had descended another thousand feet since I had emerged from the clouds, and I was pretty well exhausted (the month of inactivity and overeating had softened me), when I saw just below me what appeared to be a causeway leading from the tree I was descending to another adjacent. I also discovered that from just below where I clung the limbs had been cut away from the tree to a point below the causeway. Here were two startling and unequivocal evidences of the presence of intelligent beings. Venus was inhabited! But by what? What strange, arboreal creatures built causeways high among these giant trees? Were they a species of monkey-man? Were they of a high or low order of intelligence? How would they receive me?
 
 ===Chinese===
-不多时我整个钻出了云层，可纵使我四处张望，所见唯有枝叶——上下左右全是我，然而我能望见那片叶子深渊下头很远的地方。在柔光之中我辨不出枝叶的颜色，但我确信它不是绿的；它是另一种浅淡、轻柔的色调。
+
+不多时我整个钻出了云层，可纵使我四处张望，所见唯有枝叶——上下左右无一不是，然而我能望见那片叶子深渊下头很远的地方。在柔光之中我辨不出枝叶的颜色，但我确信它不是绿的；它是另一种浅淡、轻柔的色调。
 自钻出云层以来我又下了约莫一千英尺，已相当疲惫（一个月的无所事事和暴饮暴食让我身子发软），就在这时，我看见身下正下方仿佛有一条栈道，从我攀着的那棵树通往相邻的另一棵。我还发觉，就在我紧贴之处往下，这棵树的枝桠被人砍掉，一直砍到栈道之下。这是智慧生灵存在的两项惊人而确凿的证据。金星上有人居住！可是些什么样的人？是些什么样奇异的、营树栖的生灵，在这些巨树高处搭起栈道？他们是某种猿人吗？他们的智慧是高是低？他们会怎样对待我？
 
 ===Original===
@@ -618,8 +625,9 @@ The creature missed me, alighting on all fours a few feet from me, and there it 
 Silence had again descended upon the weird scene. Since the final scream of the hideous creature that had retreated into the foliage after this thing had leaped for me, there had been no sound. The creature that crouched facing me seemed slightly bewildered. I am positive now that it had not been pursuing me, but that it itself had been the object of pursuit by the other beast that had retreated.
 
 ===Chinese===
+
 那野兽扑了个空，四脚着地落在我几英尺外，蹲伏下来，似乎有些发懵；而于我有幸的是，它并未立刻发起攻击，给了我机会定下神来，缓缓后退，同时右手机械地把绳子绕成一卷。人在紧张或激动的时刻所做的那些细小、简单的举动，往往全然不合情理、无从解释；可我总觉得，它们或许是潜意识在求生本能的驱使下作出的反应。这些反应未必总是得当，也许往往成事不足；不过潜意识未必不比显意识更易犯错——后者错的时候远比对的时候多。我不由得想为促使我留下那根绳子的冲动找些解释，因为彼时全然不知情的我并不晓得，它将是悬系我性命的一根细线。
-诡异的场景再度归于寂静。自从那只丑陋的野兽——在我扑来的这只之后缩回枝叶中的那一只——发出最后一声尖叫以来，再无声息。蹲伏着与我对峙的那只野兽似乎有些发懵。如今我确信，它并非一直在追我，相反，它自己才是那只退去的野兽所追捕的对象。
+诡异的场景再度归于寂静。自从那只丑陋的野兽——在朝我扑来的这只之后缩回枝叶中的那一只——发出最后一声尖叫以来，再无声息。蹲伏着与我对峙的那只野兽似乎有些发懵。如今我确信，它并非一直在追我，相反，它自己才是那只退去的野兽所追捕的对象。
 
 ===Original===
 In the dim half-light of the Venusan night I saw confronting me a creature that might be conjured only in the half-delirium of some horrid nightmare. It was about as large as a full-grown puma, and stood upon four handlike feet that suggested that it might be almost wholly arboreal. The front legs were much longer than the hind, suggesting, in this respect, the hyena; but here the similarity ceased, for the creature’s furry pelt was striped longitudinally with alternate bands of red and yellow, and its hideous head bore no resemblance to any earthly animal. No external ears were visible, and in the low forehead was a single large, round eye at the end of a thick antenna about four inches long. The jaws were powerful and armed with long, sharp fangs, while from either side of the neck projected a powerful chela. Never have I seen a creature so fearsomely armed for offense as was this nameless beast of another world. With those powerful crablike pincers it could easily have held an opponent far stronger than a man and dragged it to those terrible jaws.
@@ -695,7 +703,8 @@ The fruits and nuts were unlike any with which I was familiar, both in appearanc
 The table utensils were similar to those with which we are familiar in civilized portions of the earth; there were hollowed instruments with which to dip or scoop, sharp ones with which to cut, and others with tines with which to impale. There was also a handled pusher, which I recommend to earthly hostesses. All these were of metal.
 
 ===Chinese===
-离开的那人回来时，带来了饮食，摆到桌上；三人打着手势示意我可以吃。有水果和坚果，装在擦得锃亮的雕花木碗里；有一样我以为的面包，盛在一只金盘上；还有蜂蜜，装在银壶里。一只又高又细的高脚杯里盛着一种乳白色的液体，像是奶。最后这件器皿是一只精致的半透明白瓷，呈一种极美的蓝色。这些东西连同屋内的陈设，无一不透着文化、教养与好品位，反衬出主人们那身蛮荒装束是何等的不协调。
+
+离开的那人回来时，带来了饮食，摆到桌上；三人打着手势示意我可以吃。有水果和坚果，装在擦得锃亮的雕花木碗里；有一样我以为的面包，盛在一只金盘上；还有蜂蜜，装在银壶里。一只又高又细的高脚杯里盛着一种乳白色的液体，像是奶。最后这件器皿是一只精致的半透明瓷器，呈一种极美的蓝色。这些东西连同屋内的陈设，无一不透着文化、教养与好品位，反衬出主人们那身蛮荒装束是何等的不协调。
 那些水果和坚果无论外貌还是滋味都与我熟悉的截然不同；面包粗粝却可口；那蜂蜜——倘若确是蜂蜜的话——入口却像糖渍紫罗兰。那奶（我找不到别的地球词汇来形容）味浓，几乎带点辛辣，却绝不令人不快。我当时暗想，日子久了人是会爱上它的。
 餐具与我们在地球文明之地所熟悉的相仿：有凹形的器皿用以舀或勺，有尖利的用以切，还有带齿的用以叉。此外还有一把带柄的推食器，我愿向地球的主妇们推荐。这些器具无一不是金属所制。
 
@@ -706,7 +715,8 @@ Upon the floor was a soft mattress over which were spread coverings of a silky t
 However, it was not long before I fell asleep, my dozing mind filled with a chaos of fragmentary recollections of my stupendous adventure.
 
 ===Chinese===
-我吃饭时，三人热切地交谈着，时而这个、时而那个偶尔再添些食物给我。他们显得殷勤有礼，我觉得倘若金星上的居民都像他们这般，我此处的日子倒会过得舒坦。然而此地的日子未必尽是安乐——他们随身佩戴的武器便印证了这一点：一个人随身带着剑和匕刀，除非是阅兵典礼，否则便是料到会有用着它们的时候。
+
+我吃饭时，三人热切地交谈着，时而这个、时而那个偶尔再添些食物给我。他们显得殷勤有礼，我觉得倘若金星上的居民都像他们这般，我此处的日子倒会过得舒坦。然而此地的日子未必尽是安乐——他们随身佩戴的武器便印证了这一点：一个人随身带着剑和匕首，除非是阅兵典礼，否则便是料到会有用着它们的时候。
 我吃完饭后，其中两人领我从后门出了屋，沿一道螺旋楼梯上去，把我带进一间小室。楼梯和走廊由一盏小灯照明，与方才吃饭那间屋里挂着的那盏相仿，这盏灯的光透过门上厚重的木栅照进来，照进我此刻被锁在其中、被俘获者把我独自丢下的这间屋子。
 地板上铺着一张软垫，上头铺着丝滑质地的盖被。屋里很热，我把除内裤外的衣物尽数脱去，躺下睡觉。攀下巨树的一番折腾让我疲惫不堪，几乎立刻就打起盹来。要不是那声可怖的尖叫——正是追我的那只野兽在树上被我甩脱时用以宣告它的愤怒与懊恼的那一声——忽然又响了一次把我惊醒，我本该立刻就睡着的。
 然而没过多久我还是睡着了，那昏沉的脑海里满是这桩惊天冒险零零碎碎的混乱回忆。
@@ -727,8 +737,9 @@ He beckoned me to follow him from the room, but I made signs indicating that I w
 At first, when he realized what I wished to do, he motioned me to leave my clothes where they were and come with him as I was; but eventually he gave in with another of his pleasant smiles. He was a man of fine physique, a little shorter than I; by daylight, I could see that his skin was about that shade of brown that a heavy sun tan imparts to people of my own race; his eyes were dark brown, his hair black. His appearance formed a marked contrast to my light skin, blue eyes, and blond hair.
 
 ===Chinese===
+
 正当我凝视眼前的景象时，身后那扇门响了起来。我转身一看，俘获我的人当中有一个正走进屋来。他用几句我听不懂的话、和一个我看得懂的友善微笑向我致意。我也回他一个微笑，说道：「早安！」
-他招手让我随他出屋，可比划着示意我想先把衣裳穿上。我明知穿着它会又热又不舒服；我也清楚在这里所见的人没有一个穿衣服，可习俗与习惯的禁锢之力竟如此强大，使我对做那件明智之事——只穿条内裤——也踟蹰不前。
+他招手让我随他出屋，可我比划着示意我想先把衣裳穿上。我明知穿着它会又热又不舒服；我也清楚在这里所见的人没有一个穿衣服，可习俗与习惯的禁锢之力竟如此强大，使我对做那件明智之事——只穿条内裤——也踟蹰不前。
 起初，他弄明白我的意图后，示意我把衣服留在原处、就这么跟他走；可终究他还是带着又一个友善的微笑让了步。他体格健美，比我略矮；在日光下，我看清他的肤色大约就是我本族人晒得黝黑时那种棕色；他的眼睛是深棕色的，头发乌黑。他的模样与我浅色的皮肤、蓝色的眼睛、金色的头发形成了鲜明的对照。
 
 ===Original===
@@ -759,9 +770,10 @@ Presently we approached a tree of such enormous diameter that I could scarcely b
 I thought at the time that he called this man Tofar, and such I learned later was his name. He wore a necklace from which depended a metal disc bearing a hieroglyphic in relief; otherwise he was not accoutered differently from his companions. As he and Duran conversed, he appraised me carefully from head to feet. Presently he and Duran passed through the doorway into the interior of the tree, while the others continued to examine me and question Kamlot and Olthar.
 
 ===Chinese===
+
 我们不时被我的俘获者——或者主人（究竟是哪一类我一时还拿不准）——那些好奇的朋友们拦下；可谁也没有加害我或侮辱我，如果说我是他们好奇打量的对象，他们也是我打量的对象。他们当中没有两个人长得一模一样，却个个英俊，年纪显然也都相仿。我没看见老人，也没看见小孩。
 不多时我们走近一棵直径大得惊人的树，我看见它时几乎不敢相信自己的眼睛。它足有五百英尺粗。在栈道上下各一百英尺的范围内，它的树身不见一枝一桠，表面布满门窗，又被一道道宽阔的阳台或回廊环绕。一扇宽阔而雕工繁复的大门前站着一群武装的人，我们在他们面前停下，杜兰与其中一人搭话。
-我当时听他唤那人「托法尔」，后来得知这确是他的名字。他脖子上挂着一串项链，下面垂着一块金属圆牌，上面浮雕着一个象形文字；除此之外，他的装束与同伴并无不同。他与杜兰交谈时，把我从头到脚仔细打量了一番。不多时他和杜兰穿过大门进入树内，其余人则继续打量我，向卡姆洛特和奥尔塔询问。
+我当时听他唤那人「托法尔（Tofar）」，后来得知这确是他的名字。他脖子上挂着一串项链，下面垂着一块金属圆牌，上面浮雕着一个象形文字；除此之外，他的装束与同伴并无不同。他与杜兰交谈时，把我从头到脚仔细打量了一番。不多时他和杜兰穿过大门进入树内，其余人则继续打量我，向卡姆洛特和奥尔塔询问。
 
 ===Original===
 While I waited there, I embraced the opportunity to study the elaborate carvings that surrounded the portal, forming a frame fully five feet wide. The motif appeared historical, and I could easily imagine that the various scenes depicted important events in the life of a dynasty or a nation. The workmanship was exquisite, and it required no stretch of the imagination to believe that each delicately carved face was the portrait of some dead or living celebrity. There was nothing grotesque in the delineation of the various figures, as is so often the case in work of a similar character on earth, and only the borders that framed the whole and separated contiguous plaques were conventional.
@@ -820,7 +832,8 @@ One of the first questions that Danus had asked me when I had acquired a working
 He stepped to a shelf and returned with a large volume, which he opened at a beautifully executed map of Amtor. It showed three concentric circles. Between the two inner circles lay a circular belt designated as Trabol, which means warm country. Here the boundaries of seas, continents, and islands were traced to the edges of the two circles that bounded it, in some places crossing these boundaries as though marking the spots at which venturesome explorers had dared the perils of an unknown and inhospitable land.
 
 ===Chinese===
-「你对——的看法是？」我开口，却不得不说下去。阿姆托语里没有「宇宙」一词，也没有「太阳」「月亮」「星星」「行星」。我们所见那壮丽的苍穹，金星上的居民从未见过——它们被环绕行星的两重巨大云幕永远遮蔽。我重新起头：「你认为阿姆托之外是什么？」我问。
+
+「你对——的看法是？」我开口，却不得不打住。阿姆托语里没有「宇宙」一词，也没有「太阳」「月亮」「星星」「行星」。我们所见那壮丽的苍穹，金星上的居民从未见过——它们被环绕行星的两重巨大云幕永远遮蔽。我重新起头：「你认为阿姆托之外是什么？」我问。
 他走到一个书架前，拿来一卷大开本，翻到一幅绘制精美的阿姆托地图。图上是三个同心圆。两个内圆之间是一片环形地带，标注为特拉博尔（Trabol），意为「温暖的国度」。这里海洋、大陆和岛屿的疆界都画到界定它的两个圆的边上，有些地方还越过了这些疆界，仿佛在标记胆大的探险家冒险闯入那片未知而不宜居之地的所在。
 
 ===Original===
@@ -880,7 +893,8 @@ I nodded my assent.
 I saw that argument was useless and said no more; there is no use arguing with a man who can multiply anything by the square root of minus one.
 
 ===Chinese===
-「等量加等量，其和相等，对吧？因此，特拉博尔的内外两条边界长度相等，而这一点之所以成立，是因为距离相对论是真理。度，是我们的线性计量单位。倘若说离阿姆托中心越远、单位距离便越长，那便是荒谬的；它只是看上去变长了；相对于圆周、相对于离阿姆托中心的距离而言，它恰恰是一样的。
+
+「等于同一个量的两个量彼此相等，对吧？因此，特拉博尔的内外两条边界长度相等，而这一点之所以成立，是因为距离相对论是真理。度，是我们的线性计量单位。倘若说离阿姆托中心越远、单位距离便越长，那便是荒谬的；它只是看上去变长了；相对于圆周、相对于离阿姆托中心的距离而言，它恰恰是一样的。
 「我知道，」他承认，「在地图上它看上去并不一样，实测也显示不一样；但它必然是一样的，因为倘若不然，那么显然，越接近阿姆托中心，圆周便越大，而在最外缘处最小——这显然荒谬得无须反驳。
 「这一看似矛盾之处曾令古人相当困惑，直到约三千年前的伟大科学家克卢法尔（Klufar）阐明了距离相对论，并证明真实的与表观的距离测量可以通过各自乘以负一的平方根来调和。」
 我明白再争下去也是徒劳，便不再多言；跟一个能把任何东西乘以负一的平方根的人争论，是毫无意义的。
@@ -892,8 +906,9 @@ For some time I had been aware that I was in the house of Mintep, the king, and 
 They were not married, because the institution of marriage is unknown here. One could not say that they belonged to the men, because they were in no sense slaves or servants, nor had they been acquired by purchase or feat of arms. They had come willingly, following a courtship, and they were free to depart whenever they chose, just as the men were free to depart and seek other connections; but, as I was to learn later, these connections are seldom broken, while infidelity is as rare here as it is prevalent on earth.
 
 ===Chinese===
+
 早些时候起，我便知道我身在国王明特普（Mintep）的居所，而这个国度叫韦帕贾（Vepaja）。「君（Jong）」——我最初以为是他的名字——其实是他的头衔；它是阿姆托语里「国王」的意思。我得知杜兰出自扎尔（Zar）家族，奥尔塔和卡姆洛特是他的儿子；我在那里见过的女子之一祖罗，与杜兰相伴；另一位阿尔佐，与奥尔塔相伴；卡姆洛特没有女子相伴。我用「相伴」一词，一半是因为它相当贴切地译出了表达这种结合的阿姆托词，一半是因为再没有别的词能恰如其分地说明这些男女之间的关系。
-他们并非结发夫妻，因为此地不知婚姻这一制度。也不能说他们从属于那些男人，因为他们绝不是奴仆，也并非凭买卖或武力抢来。她们是经求爱之后自愿来的，也随时可自由离去，一如那些男人也可自由离去、另寻良缘；然而，我后来才知道，这种结合很少破裂，而忠贞不贰在这里的少见程度，一如它在地球上的泛滥程度。
+他们并非结发夫妻，因为此地不知婚姻这一制度。也不能说他们从属于那些男人，因为他们绝不是奴仆，也并非凭买卖或武力抢来。她们是经求爱之后自愿来的，也随时可自由离去，一如那些男人也可自由离去、另寻良缘；然而，我后来才知道，这种结合很少破裂，而不忠在这里的罕见程度，一如它在地球上的泛滥程度。
 
 ===Original===
 Each day I took exercise on the broad veranda that encircled the tree at the level upon which my apartment was located; at least, I assumed that it encircled the tree, but I did not know, as that portion assigned to me was but a hundred feet long, a fifteenth part of the circumference of the great tree. At each end of my little segment was a fence. The section adjoining mine on the right appeared to be a garden, as it was a mass of flowers and shrubbery growing in soil that must have been brought up from that distant surface of the planet that I had as yet neither set foot upon nor seen. The section on my left extended in front of the quarters of several young officers attached to the household of the king. I call them young because Danus told me they were young, but they appear to be about the same age as all the other Amtorians I have seen. They were pleasant fellows, and after I learned to speak their language we occasionally had friendly chats together.
@@ -969,16 +984,18 @@ One of the many things that puzzled me was why such an intelligent and cultured 
 “The people of Vepaja in those days were numbered in the millions; there were millions of merchants and millions of wage earners and millions of slaves, and there was a smaller class of brain workers. This class included the learned professions of science, medicine, and law, of letters and the creative arts. The military leaders were selected from all classes. Over all was the hereditary *jong*.
 
 ===Chinese===
+
 「说来话长，」达努斯答道，「其中很多你可以在我的书架上那些史书里找到，不过我可以给你简略地勾勒一下，至少能解答你的疑问。
 「数百年前，韦帕贾的国王们统治着一个大国。它并非你如今见到我们的这座森林岛屿，而是一个广袤的帝国，辖一千座岛屿，从斯特拉博尔一直延伸到卡博尔；它包括辽阔的陆地和浩瀚的大洋；它以雄伟的城池为荣，其富庶与商贸之盛，为古往今来所无出其右。
-「那时候的韦帕贾人民数以百万计；商人成百万，靠工钱过活的成百万，奴隶也成百万，此外还有一个较小的脑力劳动者阶层。这个阶层包括科学、医学、法律、文学和创作艺术这些学问行当。军事领袖则从各阶层选拔。凌驾于一切之上的，是世袭的「君」。
+「那时候的韦帕贾人民数以百万计；商人成百万，靠工钱过活的成百万，奴隶也成百万，此外还有一个较小的脑力劳动者阶层。这个阶层包括科学、医学、法律、文学和创作艺术这些学问行当。军事领袖则从各阶层选拔。凌驾于一切之上的，是世袭的『君』。
 
 ===Original===
 “The lines between the classes were neither definitely nor strictly drawn; a slave might become a free man, a free man might become anything he chose within the limits of his ability, short of *jong*. In social intercourse the four principal classes did not intermingle with each other, due to the fact that members of one class had little in common with members of the other classes and not through any feeling of superiority or inferiority. When a member of a lower class had won by virtue of culture, learning, or genius to a position in a higher class, he was received upon an equal footing, and no thought was given to his antecedents.
 “Vepaja was prosperous and happy, yet there were malcontents. These were the lazy and incompetent. Many of them were of the criminal class. They were envious of those who had won to positions which they were not mentally equipped to attain. Over a long period of time they were responsible for minor discord and dissension, but the people either paid no attention to them or laughed them down. Then they found a leader. He was a laborer named Thor, a man with a criminal record.
 
 ===Chinese===
-「各阶层之间的界限并不那么明确、那么严格；奴隶可以成为自由人，自由人只要能力所及，可以成为任何他想成为的人——除了「君」。在社交往来中，四个主要阶层彼此并不混迹一处，这是因为一阶层的人与另一阶层的人本就没什么共同语言，而并非出于什么高低贵贱之感。当较低阶层的一员凭教养、学识或才华攀升到较高阶层的位置时，他便以平等之姿被接纳，其出身无人置喙。
+
+「各阶层之间的界限并不那么明确、那么严格；奴隶可以成为自由人，自由人只要能力所及，可以成为任何他想成为的人——除了『君』。在社交往来中，四个主要阶层彼此并不混迹一处，这是因为一阶层的人与另一阶层的人本就没什么共同语言，而并非出于什么高低贵贱之感。当较低阶层的一员凭教养、学识或才华攀升到较高阶层的位置时，他便以平等之姿被接纳，其出身无人置喙。
 「韦帕贾富庶而安乐，然而也有心怀不满之人。他们便是那些懒惰而无能之辈。其中不少属于犯罪阶层。他们嫉妒那些凭本事赢得了他们智力所不及之高位的人。在漫长的岁月里，他们制造些小风波、小龃龉，可人们要么对他们置之不理，要么一笑置之把他们笑下去。后来他们找到了一个领袖。他是个名叫索尔（Thor）的劳工，一个有犯罪前科的人。
 
 ===Original===
@@ -987,9 +1004,10 @@ One of the many things that puzzled me was why such an intelligent and cultured 
 “Their purpose was the absolute destruction of the cultured class. Those of the other classes who opposed them were to be subjugated or destroyed; the *jong* and his family were to be killed. These things accomplished, the people would enjoy absolute freedom; there would be no masters, no taxes, no laws.
 
 ===Chinese===
+
 「此人创立了一个名为索尔党（Thorists）的秘密组织，宣扬一套称为索尔主义（Thorism）的阶级仇恨福音。凭着一整套谎言式的宣传，他赢得了大批追随者；由于他的全部火力都指向单一阶层，他便可从其他三个阶层那成百上千万人中招兵买马——虽说在商人、雇主（也包括务农的阶层）中他自然发展不到几个信徒。
 「索尔党领袖们的唯一目的，是个人权势与扩张；他们的目标全然自私，然而正因为他们只在无知大众中间活动，要蒙骗那些上当的人并不难——这些人终于在那些伪领袖的带领下揭竿而起，发动了一场血腥革命，为一个世界的文明与进步敲响了丧钟。
-「他们的目的是彻底摧毁文化阶层。其他阶层中反对他们的人，要被征服或消灭；「君」及其家人要被处死。这些事一旦做成，人民便可享受绝对的自由；不再有主人，不再有赋税，不再有法律。
+「他们的目的是彻底摧毁文化阶层。其他阶层中反对他们的人，要被征服或消灭；『君』及其家人要被处死。这些事一旦做成，人民便可享受绝对的自由；不再有主人，不再有赋税，不再有法律。
 
 ===Original===
 “They succeeded in killing most of us and a large proportion of the merchant class; then the people discovered what the agitators already knew, that someone must rule, and the leaders of Thorism were ready to take over the reins of government. The people had exchanged the beneficent rule of an experienced and cultured class for that of greedy incompetents and theorists.
@@ -997,9 +1015,10 @@ One of the many things that puzzled me was why such an intelligent and cultured 
 “Those of us who escaped with our *jong* sought out this distant, uninhabited island. Here we constructed tree cities, such as this, far above the ground, from which they cannot be seen. We brought our culture with us and little else; but our wants are few, and we are happy. We would not return to the old system if we might. We have learned our lesson, that a people divided amongst themselves cannot be happy. Where there are even slight class distinctions there are envy and jealousy. Here there are none; we are all of the same class. We have no servants; whatever there is to do we do better than servants ever did it. Even those who serve the *jong* are not servants in the sense that they are menials, for their positions are considered posts of honor, and the greatest among us take turns in filling them.”
 
 ===Chinese===
+
 「他们杀了我们中的大多数，也杀了商人阶层中的很大一部分；这时人民才发现，煽动者们早就知道的那件事：总得有人来统治。而索尔主义的领袖们早已蓄势待发，要接管政权。人民用一个有经验、有文化的阶层的仁政，换来了贪婪的无能之辈和空想家的统治。
 「如今他们全都沦为事实上的奴隶。一支密探大军监视着他们，一支武士大军阻止他们反咬主人一口；他们悲惨、无助、绝望。
-「我们这些随「君」逃出来的人，寻到了这座遥远而无人居住的岛屿。在这里，我们在远离地面的高处建造了像这样的树城，使他们看不见。我们把文化随身带来，除此之外所带无多；可我们所需甚少，且我们快乐。纵使我们能回去，我们也不愿再回到旧制度。我们吸取了教训：一个内部分裂的民族不可能幸福。哪里有哪怕些微的阶级之分，哪里就有嫉妒与眼红。这里没有；我们都是同一阶层。我们没有仆人；凡是要做的事，我们都做得比仆人更好。即便是侍奉「君」的人，也不是奴仆意义上的仆人——他们的职位被视为荣誉之职，我们中最了不起的人也轮流担任。」
+「我们这些随『君』逃出来的人，寻到了这座遥远而无人居住的岛屿。在这里，我们在远离地面的高处建造了像这样的树城，使他们看不见。我们把文化随身带来，除此之外所带无多；可我们所需甚少，且我们快乐。纵使我们能回去，我们也不愿再回到旧制度。我们吸取了教训：一个内部分裂的民族不可能幸福。哪里有哪怕些微的阶级之分，哪里就有嫉妒与眼红。这里没有；我们都是同一阶层。我们没有仆人；凡是要做的事，我们都做得比仆人更好。即便是侍奉『君』的人，也不是奴仆意义上的仆人——他们的职位被视为荣誉之职，我们中最了不起的人也轮流担任。」
 
 ===Original===
 “But I still do not understand why you choose to live in trees, far above the ground,” I said.
@@ -1269,7 +1288,8 @@ I bowed to the *jong*, who greeted me quite pleasantly enough, and smiled and no
 “Exposure to light on the veranda has darkened it,” I replied. I could not say sunlight, because they have no word for sun, of the existence of which they do not dream. However, such was the case, the ultra violet rays of sunlight having penetrated the cloud envelopes surrounding the planet and tanned my body quite as effectively as would exposure to the direct rays of the sun have done.
 
 ===Chinese===
-我向「君」一鞠躬，他相当和气地回礼，又对我在金星头一夜下榻的那家的三个月含笑点头。明特普默默打量了我一兩眼；上一次他见我时，我穿的是地球的衣裳，此刻我已穿戴（或未穿戴）得像个韦帕贾人了。
+
+我向「君」一鞠躬，他相当和气地回礼，又对我在金星头一夜下榻的那家的三个男人含笑点头。明特普默默打量了我一两眼；上一次他见我时，我穿的是地球的衣裳，此刻我已穿戴（或未穿戴）得像个韦帕贾人了。
 「你的肤色没有我以为的那么浅。」他评论道。
 「在回廊上晒……被光晒着，便晒黑了些。」我答。我没法说「阳光」，因为他们没有「太阳」一词，做梦也想不到太阳的存在。然而事实确乎如此——阳光中的紫外线穿透了环绕行星的云幕，把我晒得与直晒阳光几乎一般黑。
 
@@ -1299,7 +1319,8 @@ I inclined my head in acknowledgment of the compliment. I had not expected that 
 “I have told only the truth,” I replied; “I have nothing to add other than to suggest that you carefully consider the fact that the cloud masses surrounding Amtor completely obscure your view and therefore your knowledge of what lies beyond.”
 
 ===Chinese===
-「有几件事我想告诉你，也有几个问题想问你，」他接着说，「我们仍受敌人围困，他们仍不时派袭击队来犯，又曾多次设法把他们的密探混入我们中间。他们若不想灭绝，便有三样东西是必须向我们索取的：科学知识，以及运用这些知识的头脑与经验。因此他们不择手段地掳掠我们的男子，意欲将他们奴役，迫使他们运用那些他们自己不具备的知识。他们还掳掠我们的女子，指望 thereby 培育出比他们如今所生的孩子智力更高的后代。
+
+「有几件事我想告诉你，也有几个问题想问你，」他接着说，「我们仍受敌人围困，他们仍不时派袭击队来犯，又曾多次设法把他们的密探混入我们中间。他们若不想灭绝，便有三样东西是必须向我们索取的：科学知识，以及运用这些知识的头脑与经验。因此他们不择手段地掳掠我们的男子，意欲将他们奴役，迫使他们运用那些他们自己不具备的知识。他们还掳掠我们的女子，指望借此培育出比他们如今所生的孩子智力更高的后代。
 「你讲的那个从另一个世界跨越数百万英里太空而来的故事，当然荒诞不经，自然激起我们的疑心。我们把你视为又一个巧妙伪装的索尔党密探。正因如此，多日来你一直在达努斯仔细而得法的观察之下。他报告说，你来我们中间时，对阿姆托语一窍不通，这一点毫无疑问；而既然这是世界上一切已知种族所操的唯一语言，我们便得出结论：你的故事可能部分属实。你的肤色、发色、眼色与任何已知种族都不同，这一事实进一步印证了这一结论。因此，我们愿意承认你不是索尔党人。可问题仍在：你是谁？从何而来？」
 「我只说了实话，」我答，「此外无可奉陈，只建议你仔细想想这样一个事实：环绕阿姆托的云层完全遮蔽了你们的视线，因而也遮蔽了你们对云层之外事物的认识。」
 
@@ -1310,7 +1331,8 @@ He shook his head. “Let us not discuss it; it is useless to attempt to overthr
 “We will take him into our house and train him,” spoke up Duran, “if he cares to help us collect tarel and hunt.”
 
 ===Chinese===
-他摇了摇头。「此事不必再论；妄图推翻数千年积累的科学研究与知识，徒劳无益。我们愿意承认你属于另一种族——也许正如你抵达时所穿衣裳所提示的那样，来自苦寒荒凉的卡博尔。你来自由来去。你若留下，便须遵守韦帕贾的法律与风俗，并须自食其力。你会做什么？」
+
+他摇了摇头。「此事不必再论；妄图推翻数千年积累的科学研究与知识，徒劳无益。我们愿意承认你属于另一种族——也许正如你抵达时所穿衣裳所提示的那样，来自苦寒荒凉的卡博尔。你可以自由来去。你若留下，便须遵守韦帕贾的法律与风俗，并须自食其力。你会做什么？」
 「在韦帕贾人本行的手艺或行当里，我恐怕与他们争不过，」我承认，「可只要给我时间，我能学。」
 「也许我们能找到愿意承担你训练的人，」「君」说，「在此期间，你可以留在我的府上，给达努斯打打下手。」
 「我们愿把他接到我们家里来训练，」杜兰插话道，「只要他愿意帮我们采集塔雷尔（tarel）和打猎。」
@@ -1812,6 +1834,7 @@ The fellow took them like a whipped cur and subsided after a single weakly blust
 “A what?” he demanded. “I never heard of such a thing.” He tried to write the word in his book and then he tried to pronounce it, but he could do neither, as the Amtorians have no equivalents for many of our vowel sounds and seem unable even to pronounce them. Had I written the word for him in Amtorian he would have pronounced it ah-vy-ah-tore, as they cannot form the long *a* and short *o* sounds, and their *i* is always long.
 
 ===Chinese===
+
 「扎尔的卡姆洛特。」我的同伴答。
 「你的营生是什么？」
 「猎人和木雕师。」
@@ -1822,7 +1845,7 @@ The fellow took them like a whipped cur and subsided after a single weakly blust
 「你呢？」军官转向我。
 「我是内皮尔的卡森（Carson of Napier），」我用阿姆托的格式答道，「我是来自库阿德的韦帕贾人。」
 「你的营生是什么？」
-「我是一名 aviator（飞行员）。」我用英语单词和英语发音答道。
+「我是一名飞行员（aviator）。」我用英语单词和英语发音答道。
 「一个什么？」他追问，「我从没听过这种东西。」他想在本子上写下这个词，又想把它念出来，可两样都办不到——因为阿姆托语没有我们的许多元音，他们似乎连念都念不出来。倘若我用阿姆托语写给他，他便会念成「ah-vy-ah-tore」——因为他们发不出长 a 和短 o 的音，而他们的 i 永远是长音。
 
 ===Original===
@@ -1849,15 +1872,16 @@ We were escorted to an open hatch and ordered below into a dark, poorly ventilat
 “They captured Duare!” exclaimed Kamlot in tones of horror. “By the life of the *jong*, it cannot be.”
 
 ===Chinese===
+
 我们被押到一个敞开的舱口前，被命令下到一个黑黢黢、闷不通风的窟窿里，里头另有几个囚徒。其中一些是因违反纪律受罚的索拉人；其余是和我们一样的韦帕贾俘虏——后者当中有一个认出了卡姆洛特，我们一进他们中间，他便招呼起来。
 「乔达德斯（jodades），卡姆洛特！」他喊出阿姆托的问候——「祝你好运」。
 「拉·乔达德斯，」卡姆洛特答，「什么厄运把霍南（Honan）带到了这里？」
-「『厄运』二字不足以形容，」霍南答，「『大难临头』还差不多。克兰甘既要抓男人，也要抓女人；他们看见了杜阿雷（Duare，读作「杜—阿—雷」）便追她；我试图护她，就被他们抓住了。」
+「『厄运』二字不足以形容，」霍南答，「『大难临头』还差不多。克兰甘既要抓男人，也要抓女人；他们看见了杜阿雷（Duare，读作『杜—阿—雷』）便追她；我试图护她，就被他们抓住了。」
 「你的牺牲没有白费，」卡姆洛特说，「你若因尽此职责而死，也算不得白费。」
 「可它就是白费了；这正是大难所在。」
 「你这话怎讲？」卡姆洛特追问。
 「我是说，他们把她抓走了。」霍南颓然道。
-「他们抓住了杜阿雷！」卡姆洛特惊恐地叫道，「以「君」的性命起誓，这不可能。」
+「他们抓住了杜阿雷！」卡姆洛特惊恐地叫道，「以『君』的性命起誓，这不可能。」
 
 ===Original===
 “I wish it were not,” said Honan.
@@ -1927,11 +1951,12 @@ He made no answer, and I did not pursue the subject, but I certainly gave it a l
 As I worked, I noted the easy, noiseless propulsion of the ship and asked Kamlot what drove it. His explanation was long and rather technical; suffice it to say that the very useful element 93 (*vik-ro*) is here again employed upon a substance called *lor*, which contains a considerable proportion of the element *yor-san* (105). The action of *vik-ro* upon *yor-san* results in absolute annihilation of the *lor*, releasing all its energy. When you consider that there is eighteen thousand million times as much energy liberated by the annihilation of a ton of coal than by its combustion you will appreciate the inherent possibilities of this marvellous Venusan scientific discovery. Fuel for the life of the ship could be carried in a pint jar.
 
 ===Chinese===
+
 「我们要是能弄到那把万能钥匙就好了。」我说。
 「我也这么想，」他赞同，「可那不可能。」
 「没有什么不可能。」我反驳。
 他没有回答，我也没再往下说，但我心里着实琢磨了很久。
-我干活时，留意到船的行进轻松而无声，便问卡姆洛特是什么推动它的。他的解释又长又颇为专业；简而言之，那极为有用的 93 号元素（vik-ro，维克罗）此处又被用来作用于一种叫做 lor（洛尔）的物质，后者含相当比例的 105 号元素 yor-san（约尔桑）。维克罗作用于约尔桑，使洛尔彻底湮灭，释放其全部能量。须知一吨煤湮灭所释放的能量，是其燃烧所释放的一百八十亿倍；想到这一点，你便能体会金星人这项惊人科学发现所蕴含的潜力。够整艘船一辈子用的燃料，一只一品脱的罐子便装得下。
+我干活时，留意到船的行进轻松而无声，便问卡姆洛特是什么推动它的。他的解释又长又颇为专业；简而言之，那极为有用的 93 号元素维克罗（vik-ro）此处又被用来作用于一种叫做洛尔（lor）的物质，后者含相当比例的 105 号元素约尔桑（yor-san）。维克罗作用于约尔桑，使洛尔彻底湮灭，释放其全部能量。须知一吨煤湮灭所释放的能量，是其燃烧所释放的一百八十亿倍；想到这一点，你便能体会金星人这项惊人科学发现所蕴含的潜力。够整艘船一辈子用的燃料，一只一品脱的罐子便装得下。
 
 ===Original===
 I noticed as the day progressed that we cruised parallel to a coast line, after crossing one stretch of ocean where no land was in sight, and thereafter for several days I noted the same fact﻿—land was almost always in sight. This suggested that the land area of Venus might be much greater in proportion to its seas; but I had no opportunity to satisfy my curiosity on that point, and of course I took no stock in the maps that Danus had shown me, since the Amtorians’ conception of the shape of their world precluded the existence of any dependable maps.
@@ -1939,8 +1964,9 @@ Kamlot and I had been separated, he having been detailed to duty in the ship’s
 “She is the hope of Vepaja,” he replied, “perhaps the hope of a world.”
 
 ===Chinese===
+
 这一天下来我留意到，在穿过一段不见陆地的大洋之后，我们便沿着一条海岸线航行；其后几天我注意到同样的情形——几乎总能看见陆地。这暗示金星的陆地面积相对其海洋或许要大得多；可我无从满足这一好奇，自然，达努斯给我看的那些地图我也不信——既然阿姆托人对他们世界的形状尚且抱着那样一种观念，便不可能存在任何靠得住的地图。
-卡姆洛特和我被分开了，他被派到船上的厨房干活——厨房位于主甲板室前部靠后处。我与霍南结下了友谊；可我们不在一起干活，夜里又往往累得在那硬邦邦的囚室地板上倒头便睡，很少交谈。然而有一夜，我因自己忆起花园里那位无名姑娘、又念及卡姆洛特的悲伤，便问霍南，杜阿雷是谁。
+卡姆洛特和我被分开了，他被派到船上的厨房干活——厨房位于船尾主甲板室的前部。我与霍南结下了友谊；可我们不在一起干活，夜里又往往累得在那硬邦邦的囚室地板上倒头便睡，很少交谈。然而有一夜，我因自己忆起花园里那位无名姑娘、又念及卡姆洛特的悲伤，便问霍南，杜阿雷是谁。
 「她是韦帕贾的希望，」他答，「也许是一个世界的希望。」
 
 ## IX Soldiers of Liberty / IX 自由之兵
@@ -1965,9 +1991,10 @@ Another was Kiron, the soldier, a clean-limbed, handsome, athletic fellow who ha
 The third had been a slave. His name was Zog. What he lacked in intelligence he made up in strength and good nature. He had killed an officer who had struck him and was being taken back to Thora for trial and execution. Zog was proud of the fact that he was a free man, though he admitted that the edge was taken off his enthusiasm by the fact that everyone else was free and the realization that he had enjoyed more freedom as a slave than he did now as a freeman.
 
 ===Chinese===
-囚犯中有三人，各因其独特之处而格外引起我的注意。比如甘福尔，一个身形魁伟、五大三粗的汉子，往昔在「君」治下曾是个农夫。他聪明得出奇，虽说也曾投身革命，如今对索尔党（Thorists）却痛骂不已——只是这话他只敢偷偷对我耳语。
-另一个是当兵的基隆，一个体格匀称、相貌英俊、身手矫健的汉子，原在「君」的军队里当差，革命时与众一同哗变。他如今受罚，是因为顶撞了一位军官、不肯听命——而那位军官在升迁之前，不过是政府里一个卑微的小书记。
-第三个原本是奴隶。他叫佐格。智力上欠缺之处，他以力气和好脾气来弥补。他杀了一个动手打他的军官，正被押回索拉（Thora）受审处决。佐格以自己是个自由人为荣，却又承认这股得意被人人皆自由这一事实打了折扣——他还意识到，自己当奴隶时反倒比现在当自由人更自在些。
+
+囚犯中有三人，各因其独特之处而格外引起我的注意。比如甘福尔（Gamfor），一个身形魁伟、五大三粗的汉子，往昔在「君」治下曾是个农夫。他聪明得出奇，虽说也曾投身革命，如今对索尔党（Thorists）却痛骂不已——只是这话他只敢偷偷对我耳语。
+另一个是当兵的基隆（Kiron），一个体格匀称、相貌英俊、身手矫健的汉子，原在「君」的军队里当差，革命时与众一同哗变。他如今受罚，是因为顶撞了一位军官、不肯听命——而那位军官在升迁之前，不过是政府里一个卑微的小书记。
+第三个原本是奴隶。他叫佐格（Zog）。智力上欠缺之处，他以力气和好脾气来弥补。他杀了一个动手打他的军官，正被押回索拉（Thora）受审处决。佐格以自己是个自由人为荣，却又承认这股得意被人人皆自由这一事实打了折扣——他还意识到，自己当奴隶时反倒比现在当自由人更自在些。
 
 ===Original===
 “Then,” he explained, “I had one master; now I have as many masters as there are government officials, spies, and soldiers, none of whom cares anything about me, while my old master was kind to me and looked after my welfare.”
@@ -2067,8 +2094,9 @@ However, notwithstanding all this (and possibly because of it), I was confident 
 “At least we know the general direction of Thora,” he argued; “so all we have to do is sail in the other direction.”
 
 ===Chinese===
-然而，由于他们那些错漏百出的地图，这些仪器的价值大打折扣；因为无论他们定的是什么航向，只要不是正北，沿直线行驶便总在逼近南极地带。他们或许知道前方有陆地、距自己多远，却永远拿不准那是什么陆地——除非那是趟短途而熟络的航行。正因如此，只要办得到，他们便贴着海岸航行，结果原本可短的航程被大大拖长。另一个后果是，阿姆托人航海探险的范围被大大局限；局限到这般地步，我相信南温带有大片大片的区域，韦帕贾人和索尔党人从未发现过，至于北半球的存在，他们更是做梦也想不到。在达努斯（Danus）给我看过的地图上，相当大的区域除了 *joram*（海洋）这一个词之外，别无所有。
-然而，尽管如此（或许正因如此），我有把握，我们能把这些船驾驶得与她眼下的军官们一样妥帖；这一点基隆也赞同。
+
+然而，由于他们那些错漏百出的地图，这些仪器的价值大打折扣；因为无论他们定的是什么航向，只要不是正北，沿直线行驶便总在逼近南极地带。他们或许知道前方有陆地、距自己多远，却永远拿不准那是什么陆地——除非那是趟短途而熟络的航行。正因如此，只要办得到，他们便贴着海岸航行，结果原本可短的航程被大大拖长。另一个后果是，阿姆托人航海探险的范围被大大局限；局限到这般地步，我相信南温带有大片大片的区域，韦帕贾人和索尔党人从未发现过，至于北半球的存在，他们更是做梦也想不到。在达努斯（Danus）给我看过的地图上，相当大的区域除了乔拉姆（joram，意为「海洋」）这一个词之外，别无所有。
+然而，尽管如此（或许正因如此），我有把握，我们能把这艘船驾驶得与她眼下的军官们一样妥帖；这一点基隆也赞同。
 「至少我们知道索拉的大致方向，」他争道，「所以我们要做的，不过是朝相反方向开罢了。」
 
 ===Original===
@@ -2076,7 +2104,8 @@ As our plans matured, the feasibility of the undertaking appeared more and more 
 Our plan of action was worked out in detail; each man knew exactly what was expected of him. Certain men were to overpower the watch, others were to go to the officers’ quarters and secure their weapons and keys; then we would confront the crew and offer those who chose an opportunity to join us. The others—well, there I was confronted with a problem. Almost to a man the Soldiers of Liberty wanted to destroy all those who would not join us, and really there seemed no alternative; but I still hoped that I could work out a more humane disposition of them.
 
 ===Chinese===
-随着计划日渐成熟，这桩勾当的可行之处看起来愈发确凿。我们已招募了二十名囚犯，其中五人是韦帕贾人；我们把这支小队伍组织成一个秘密结社，有口令——每日一换——有暗号，还有握手礼，最后一项倒叫我忆起大学兄弟会的日子。我们还立了个名号。我们自称「自由之兵」。我被推举为 *vookor*，也就是船长。甘福尔、基隆、佐格、霍南（Honan）是我手下的主要副手，不过我告诉他们，若我们夺船成功，卡姆洛特（Kamlot）将是副统领。
+
+随着计划日渐成熟，这桩勾当的可行之处看起来愈发确凿。我们已招募了二十名囚犯，其中五人是韦帕贾人；我们把这支小队伍组织成一个秘密结社，有口令——每日一换——有暗号，还有握手礼，最后一项倒叫我忆起大学兄弟会的日子。我们还立了个名号。我们自称「自由之兵」。我被推举为乌科尔（vookor），也就是船长。甘福尔、基隆、佐格、霍南（Honan）是我手下的主要副手，不过我告诉他们，若我们夺船成功，卡姆洛特（Kamlot）将是副统领。
 我们的行动计划已拟定得纤悉无遗；每人都清楚自己该做什么。一些人负责制服值更的，另一些人去军官住处夺取他们的武器与钥匙；随后我们便面对全体船员，给肯入伙者一个机会。至于其余的人——唉，我便撞上一道难题。「自由之兵」几乎众口一词，要铲除所有不肯入伙的人，而旁瞧着似乎也别无他法；可我仍盼能想出个更人道的处置之策。
 
 ===Original===
@@ -2127,9 +2156,10 @@ He did not say Soldier of Liberty, but “*kung, kung, kung*,” which are the A
 “Tonight!” I replied. “Pass the word to Gamfor and Honan, and you four to the other Soldiers of Liberty.”
 
 ===Chinese===
+
 「我的朋友定定地看我，然后说：『基隆，我们胜似兄弟。若我能助你，你只管开口。』
 「这我知道。而我又知我们离败露已有多近，便决定向他吐实、拉他入伙；于是我照实告诉了他。希望你别怪我做得不对，卡森。」
-「绝无此理，」我向他保证，「我们已被迫把我们之中那些你不如了解、不如信任你那朋友的计划，告诉了旁人。你告诉他之后，他怎么说？」
+「绝无此理，」我向他保证，「我们早已不得不把计划告诉了旁人，而我们对他们的了解与信任，还远不及你对你这位朋友的了解与信任。你告诉他之后，他怎么说？」
 「他说他愿意助我们一臂之力，待我们动手时他也加入。他还答应，许多别的兵丁也会照样行事；可他做的最重要的一桩，是给了我一把军械库的钥匙。」
 「好！」我叫起来，「这下我们没理由不立即动手了。」
 「今夜？」佐格急切地问。
@@ -2219,7 +2249,8 @@ I had been considerably worried at the time we were being searched, for fear tha
 The Amtorian day consists of 26 hours, 56 minutes, 4 seconds of earth time, which the Amtorians divide into twenty equal periods called *te*, which, for clarity, I shall translate into its nearest earthly equivalent, hour, although it contains 80.895 earth minutes. On shipboard, the hours are sounded by a trumpeter, there being a distinguishing bar of music for each hour of the day. The first hour, or one o’clock, corresponds to mean sunrise. It is then that the prisoners are awakened and given food; forty minutes later they start work, which continues until the tenth hour, with a short recess for food in the middle of the day. Occasionally we were allowed to quit work at the ninth and even the eighth hour, according to the caprices of our masters.
 
 ===Chinese===
-阿姆托的一天合地球时间二十六小时五十六分四秒，阿姆托人将它均分为二十个相等的时段，称 *te*——为明白起见，我权且译作它最相近的地球对应词「时辰」，虽说一个 *te* 实含 80.895 地球分钟。船上由一名号手报时，一日之中每个时辰都有一段各不相同的乐句。头一个时辰，也就是一点钟，约合平均日出之时。囚犯们便在此时被唤醒、领饭食；四十分钟后开始做工，一直做到第十个时辰，正午略歇片刻用饭。偶尔我们也蒙恩准在第九、乃至第八个时辰便收工——全凭主子们一时的高兴。
+
+阿姆托的一天合地球时间二十六小时五十六分四秒，阿姆托人将它均分为二十个相等的时段，称作泰（te）——为明白起见，我权且译作它最相近的地球对应词「时辰」，虽说一个「泰」实含 80.895 地球分钟。船上由一名号手报时，一日之中每个时辰都有一段各不相同的乐句。头一个时辰，也就是一点钟，约合平均日出之时。囚犯们便在此时被唤醒、领饭食；四十分钟后开始做工，一直做到第十个时辰，正午略歇片刻用饭。偶尔我们也蒙恩准在第九、乃至第八个时辰便收工——全凭主子们一时的高兴。
 
 ===Original===
 On this day the Soldiers of Liberty congregated during the midday rest period, and, my mind being definitely determined on immediate action, I passed the word around that we would strike during the afternoon at the moment the trumpeter sounded the seventh hour. As many of us as were working aft near the armory were to make a dash for it with Kiron, who would unlock it in the event that it were locked. The remainder were to attack the soldiers nearest them with anything that they could use as weapons, or with their bare hands if they had no weapons, and take the soldiers’ pistols and swords from them. Five of us were to account for the officers. Half of our number was to constantly shout our battle cry, “For liberty!” The other half was instructed to urge the remaining prisoners and the soldiers to join us.
@@ -2316,8 +2347,9 @@ As I made my way toward the main deck, I collected as many of the original band 
 I mounted the breech of one of the guns, and, surrounded by my faithful band, I announced that the Soldiers of Liberty had taken over the ship, that those who wished to accompany us must obey the *vookor* of the band; the others would be put ashore.
 
 ===Chinese===
+
 我朝主甲板走去，一路收拢所遇见的「自由之兵」旧部，待到目的地，已将他们大半聚在身边。我在哗变者中寻到了那个号手——他不知不觉吹响了起事的信号——便命他吹响召集全员到主甲板集合的号音。这号声会不会被人听从，我并不知晓；可训练有素之人纪律的习惯是如此之强，号声一响，众人便立时从船的各处涌上甲板。
-我登上一门炮的炮尾，在忠心耿耿的旧部簇拥之下，宣布「自由之兵」已接管此船；愿随我们同行者，须听本帮 *vookor* 之命；其余的人将被送上岸。
+我登上一门炮的炮尾，在忠心耿耿的旧部簇拥之下，宣布「自由之兵」已接管此船；愿随我们同行者，须听本帮乌科尔之命；其余的人将被送上岸。
 
 ===Original===
 “Who is *vookor*?” demanded a soldier whom I recognized as one of those who had been most violent in the attack upon the officers.
@@ -2327,10 +2359,11 @@ I mounted the breech of one of the guns, and, surrounded by my faithful band, I 
 From the throats of all my original band and from a hundred new recruits rose a cheer of approval, but there were many who remained silent or spoke in grumbling undertones to those nearest them. Among these was Kodj, the soldier who had objected to my leadership, and I saw that already a faction was gathering about him.
 
 ===Chinese===
-「谁是 *vookor*？」一个兵丁质问——我认出他，他是攻击军官时最凶的一个。
+
+「谁是乌科尔？」一个兵丁质问——我认出他，他是攻击军官时最凶的一个。
 「是我。」我答。
-「*vookor* 该是我们自己人。」他咬牙道。
-「哗变是卡森谋划、并一手带向成功的，」基隆高喊，「卡森便是 *vookor*。」
+「乌科尔该是我们自己人。」他咬牙道。
+「哗变是卡森谋划、并一手带向成功的，」基隆高喊，「卡森便是乌科尔。」
 从我所有旧部、从百来个新归附者喉咙里爆出一阵叫好，可沉默不语、只低声向身边人嘀咕抱怨的，也大有人在。柯季（Kodj）便是其中之一——就是那个反对我统领的兵丁，我见他身边已在聚拢一伙人。
 
 ===Original===
@@ -2339,9 +2372,10 @@ From the throats of all my original band and from a hundred new recruits rose a 
 Zog, who had edged closer to him as he spoke, seized him by the throat with one of his huge hands and with the other tore the belt from about his hips. “You take orders from the new *vookor* or you go overboard,” he growled, as he released the man and handed his weapons to Kiron.
 
 ===Chinese===
+
 「有件事是必须的，」我说，「所有人立即各归其位，因为不管谁指挥，船总得有人驾驭。首领之事若有异议，往后自可再议。眼下，由我指挥；卡姆洛特、甘福尔、基隆、佐格、霍南是我的副手；他们与我一同统辖此船。所有兵器须立即交到军械库的基隆处，唯由他正式派定值更之人方可佩带。」
 「谁也别想缴我的械。」柯季咋呼道，「我与任何人一样有资格带家伙。如今我们都是自由人。我不听任何人的号令。」
-佐格边说边挨近了他，一只大手掐住他的喉咙，另一只手把他腰里的皮带扯了下来。「你听新 *vookor* 的号令，不然就滚下海去，」他咬牙说完，松开那人，把他的兵器递给了基隆。
+佐格边说边挨近了他，一只大手掐住他的喉咙，另一只手把他腰里的皮带扯了下来。「你听新乌科尔的号令，不然就滚下海去，」他咬牙说完，松开那人，把他的兵器递给了基隆。
 
 ===Original===
 For a moment there was silence, and there was a tenseness in the situation that boded ill; then someone laughed and cried, “No one is going to disarm me,” mimicking Kodj. That brought a general laugh, and I knew that for the time being the danger was over. Kiron, sensing that the moment was ripe, ordered the men to come to the armory and turn in their weapons, and the remainder of the original band herded them aft in his wake.
@@ -2390,8 +2424,9 @@ After Kamlot and Gamfor had departed to carry out my orders, I returned to the c
 As the eleventh hour approached, I noticed little groups of men congregated in different parts of the ship, evidently discussing the information that the Soldiers of Liberty had spread among them. One group, larger than the others, was being violently harangued by a loud-mouthed orator whom I recognized as Kodj. It had been apparent from the first that the fellow was a trouble maker. Just how much influence he had, I did not know; but I felt that whatever it was, it would be used against me. I hoped to be rid of him after we had taken the *Sovong*.
 
 ===Chinese===
-卡姆洛特与甘福尔去执行我的命令之后，我回到海图室。『索法尔号』加速前行，正慢慢追上『索翁号』，只是这追近的速度不至于引人疑为追击。我确信『索翁号』对其姊妹船上发生的一切一无所知，因为阿姆托人尚不谙无线电通讯，而『索法尔号』的军官们也来不及向『索翁号』上的同僚发信号——哗变起得那样突然，了结得又那样迅速。
-第十一时辰将至，我注意到船的各处聚着一小堆一小堆的人，显然在议论「自由之兵」散布开去的消息。其中一群人比别群都大，正被一个大嗓门的演说家煽动着——我认出是柯季。从一开头便看得出，此人是生事的祸根。他有多大影响力，我不知；可我觉得，无论多大，都必将用来与我为难。我盼着拿下『索翁号』之后能甩掉他。
+
+卡姆洛特与甘福尔去执行我的命令之后，我回到海图室。「索法尔号」加速前行，正慢慢追上「索翁号」，只是这追近的速度不至于引人疑为追击。我确信「索翁号」对其姊妹船上发生的一切一无所知，因为阿姆托人尚不谙无线电通讯，而「索法尔号」的军官们也来不及向「索翁号」上的同僚发信号——哗变起得那样突然，了结得又那样迅速。
+第十一时辰将至，我注意到船的各处聚着一小堆一小堆的人，显然在议论「自由之兵」散布开去的消息。其中一群人比别群都大，正被一个大嗓门的演说家煽动着——我认出是柯季。从一开头便看得出，此人是生事的祸根。他有多大影响力，我不知；可我觉得，无论多大，都必将用来与我为难。我盼着拿下「索翁号」之后能甩掉他。
 
 ===Original===
 The men congregated rapidly as the trumpeter sounded the hour, and I came down the companionway to address them. I stood just above them, on one of the lower steps, where I could overlook them and be seen by all. Most of them were quiet and appeared attentive. There was one small group muttering and whispering—Kodj was its center.
@@ -2419,7 +2454,8 @@ I got little sleep that night. My officers were constantly coming to me with rep
 “Arm these,” I directed, “and place all others below deck until after we have taken the *Sovong*. How about the *klangan*? They took no part in the mutiny. Are they for us or against us?”
 
 ===Chinese===
-那一夜我没怎么合眼。手下的军官们不停地来向我禀报。我从这些禀报中得知了船员们的心思——这是我最要紧的事。夺取『索翁号』无人反对，可事成之后该怎么办，众说纷纭。少数人想被送上索拉人的土地，好各自回家；多数人对劫掠商船兴致勃勃；至于探查阿姆托未知水域一事，多半闻之色变；有人不愿把韦帕贾囚犯送还故国；另有一伙活跃而极善鼓噪的少数，坚持船上指挥权应交到索拉人手里。这背后我已看出柯季的手笔，不待他们告诉我此议出自他那一伙小圈子，我已了然。
+
+那一夜我没怎么合眼。手下的军官们不停地来向我禀报。我从这些禀报中得知了船员们的心思——这是我最要紧的事。夺取「索翁号」无人反对，可事成之后该怎么办，众说纷纭。少数人想被送上索拉人的土地，好各自回家；多数人对劫掠商船兴致勃勃；至于探查阿姆托未知水域一事，多半闻之色变；有人不愿把韦帕贾囚犯送还故国；另有一伙活跃而极善鼓噪的少数，坚持船上指挥权应交到索拉人手里。这背后我已看出柯季的手笔，不待他们告诉我此议出自他那一伙小圈子，我已了然。
 「可有整整一百人，」甘福尔说，「他们的忠心靠得住。他们已认你为首领，会追随你、听你的号令。」
 「给这些人发兵器，」我吩咐，「把其余的人统统关到底舱，待拿下『索翁号』之后再放出来。克兰甘（klangan）怎么说？他们没参与哗变。他们是向着我们，还是向着对方？」
 
@@ -2430,10 +2466,11 @@ Kiron laughed. “They received no orders one way or the other,” he explained.
 As there were only five of the birdmen aboard the *Sofal*, I had not been greatly exercised about their stand; but I was glad to learn that they would not be antagonistic.
 
 ===Chinese===
+
 基隆笑起来。「他们两边的命令都没接到，」他解释，「他们没半点主见。除非受了饥饿、情爱、仇恨这类原始本能的驱使，否则没有上峰的命令他们便一动不动。」
 「而且他们才不在乎主子是谁。」佐格插嘴，「他们伺候得相当忠心——直到主子死了，或卖了他们，或把他们送了人，或被推翻；那时他们便把同样的忠心转给新主子。」
 「已有人告诉他们，你是他们的新主子了，」卡姆洛特说，「他们会听你的。」
-『索法尔号』上只有五个鸟人，他们的立场我本不甚挂怀；可得知他们不会与我为敌，我仍觉欣慰。
+「索法尔号」上只有五个鸟人，他们的立场我本不甚挂怀；可得知他们不会与我为敌，我仍觉欣慰。
 
 ===Original===
 At the twentieth hour I ordered the hundred upon whom we could depend assembled and held in the lower deck house, the others having all been confined below earlier in the night, in the accomplishment of which a second mutiny was averted only by the fact that all the men had been previously disarmed except the loyal Soldiers of Liberty.
@@ -2441,9 +2478,10 @@ All during the night we had been gradually gaining upon the unsuspecting *Sovong
 Closer and closer the *Sofal* crept toward her prey. A Soldier of Liberty, who had once been an officer in the Thoran navy, was at the wheel; no one was on deck but the members of the watch; in the lower deck house a hundred men were huddled waiting for the command to board; I stood beside Honan in the chart room (he was to command the *Sofal* while I led the boarding party), my eyes upon the strange Amtorian chronometer. I spoke a word to him and he moved a lever. The *Sofal* crept a little closer to the *Sovong*. Then Honan whispered an order to the helmsman and we closed in upon our prey.
 
 ===Chinese===
+
 到第二十个时辰，我下令将那靠得住的一百人集合、留在下层舱房里；其余的人早在入夜不久便已被关到底下去——办这事时险些又起一场哗变，全靠所有人事先都已被缴了械，只忠心的「自由之兵」例外，这才弭平。
-整整一夜，我们一点点追近那毫无觉察的『索翁号』，到如今我们已在她船尾偏左舷、不足百码之处。从我船右舷船首望去，我可见她在阿姆托无月之夜那神秘夜辉中黑黝黝地矗立，她的灯笼是白色与彩色的光点，她甲板上的值更者隐约可见。
-『索法尔号』一点一点向她的猎物挨近。掌舵的是一位「自由之兵」——他从前在索拉海军里当过军官；甲板上除了值更的几人之外别无他人；下层舱房里挤着一百号人，等候登船的号令；我站在海图室里霍南身旁（我率队登船时，由他指挥『索法尔号』），眼睛盯着那奇特的阿姆托计时器。我对他说了句话，他推上一根操纵杆。『索法尔号』又向『索翁号』挨近了些。随后霍南向舵手低声发令，我们便朝猎物合围过去。
+整整一夜，我们一点点追近那毫无觉察的「索翁号」，到如今我们已在她船尾偏左舷、不足百码之处。从我船右舷船首望去，我可见她在阿姆托无月之夜那神秘夜辉中黑黝黝地矗立，她的灯笼是白色与彩色的光点，她甲板上的值更者隐约可见。
+「索法尔号」一点一点向她的猎物挨近。掌舵的是一位「自由之兵」——他从前在索拉海军里当过军官；甲板上除了值更的几人之外别无他人；下层舱房里挤着一百号人，等候登船的号令；我站在海图室里霍南身旁（我率队登船时，由他指挥「索法尔号」），眼睛盯着那奇特的阿姆托计时器。我对他说了句话，他推上一根操纵杆。「索法尔号」又向「索翁号」挨近了些。随后霍南向舵手低声发令，我们便朝猎物合围过去。
 
 ===Original===
 I hastened down the companionway to the main deck and gave the signal to Kamlot standing in the doorway of the deck house. The two ships were close now and almost abreast. The sea was calm; only a gentle swell raised and lowered the softly gliding ships. Now we were so close that a man could step across the intervening space from the deck of one ship to that of the other.
@@ -2452,10 +2490,11 @@ For answer I ran across the deck of the *Sofal* and leaped aboard the other ship
 Behind us the grappling hooks were thrown over the rail of the *Sovong*. Every man had been instructed as to the part he was to play. Leaving Kamlot in command on the main deck, I ran to the tower deck with a dozen men, while Kiron led a score of fighting men to the second deck where most of the officers were quartered.
 
 ===Chinese===
+
 我急忙沿升降口下到主甲板，向站在舱房门口的卡姆洛特发出信号。两船此刻已靠得很近，几乎并肩。海面平静，只有轻柔的涌浪把悄然滑行的两船一抬一落。此时我们已近得一个人都能从一船甲板跨过中间的空当踏上另一船了。
-『索翁号』上的值更军官朝我们喝问。「你们要做什么？」他喝道，「让开！」
-作为回答，我冲过『索法尔号』的甲板，跃上那条船，一百个默不作声的人紧随我身后。无人喊叫，声响也极少——只有草鞋的窸窣与兵器的轻碰。
-我们身后，抓钩被抛过了『索翁号』的栏杆。每个人都受过自己所扮角色的叮嘱。我把主甲板交给卡姆洛特指挥，自己带着十几个人冲向塔台甲板，基隆则领着二十名战士扑向第二层甲板——那里住着大部分军官。
+「索翁号」上的值更军官朝我们喝问。「你们要做什么？」他喝道，「让开！」
+作为回答，我冲过「索法尔号」的甲板，跃上那条船，一百个默不作声的人紧随我身后。无人喊叫，声响也极少——只有草鞋的窸窣与兵器的轻碰。
+我们身后，抓钩被抛过了「索翁号」的栏杆。每个人都受过自己所扮角色的叮嘱。我把主甲板交给卡姆洛特指挥，自己带着十几个人冲向塔台甲板，基隆则领着二十名战士扑向第二层甲板——那里住着大部分军官。
 
 ===Original===
 Before the officer of the watch could gather his scattered wits, I had him covered with a pistol. “Keep quiet,” I whispered, “and you will not be harmed.” My plan was to take as many of them as possible before a general alarm could be sounded and thus minimize the necessity for bloodshed; therefore, the need for silence. I turned him over to one of my men after disarming him; and then I sought the captain, while two of my detachment attended to the helmsman.
@@ -2503,9 +2542,10 @@ I wondered what had become of the men who had accompanied me; but pride would no
 The teeth of my antagonist were bared in a grim and ferocious smile, as he battered relentlessly at my guard, as though he already sensed victory and was gloating in anticipation. The clanging of steel on steel now drowned all sounds from beyond the four walls of the cabin where we fought; I could not tell if fighting were continuing in other parts of the ship, nor, if it were, whether it were going in our favor or against us. I realized that I *must* know these things, that I was responsible for whatever took place aboard the *Sovong*, and that I must get out of that cabin and lead my men either in victory or defeat.
 
 ===Chinese===
+
 他把我逼得节节后退，绕着屋子转，直到他立于我与门之间；如此一来，我再无逃路，他便下手要麻利地了结我。这一场决斗，于我而言尽在防守。他攻势又快又绵密，我只能招架，交手头两分钟里我竟没还过一击。
 我纳罕随我同来的那几个人哪里去了；可自尊不许我唤他们相助——况且我后来才知，唤也无益，因为他们正自顾不暇，忙着抵挡几个紧随其后从下层冲上来的军官的攻击。
-我对手的牙咬得呲着，一副狰狞的笑，毫不留情地朝我的守势猛劈，仿佛已嗅到胜利的气味，正为将得手而暗自得意。钢与钢相击的铿锵声，此刻已盖过了我们交手这舱房四壁之外的一切声响；我分辨不出船上别处是否还在打，若在打，又是否对我方有利。我意识到自己 *必须* 知道这些事——『索翁号』上所发生的一切都由我负责，我必须冲出这间舱房，无论胜败，去引领我的人。
+我对手的牙咬得呲着，一副狰狞的笑，毫不留情地朝我的守势猛劈，仿佛已嗅到胜利的气味，正为将得手而暗自得意。钢与钢相击的铿锵声，此刻已盖过了我们交手这舱房四壁之外的一切声响；我分辨不出船上别处是否还在打，若在打，又是否对我方有利。我意识到自己 *必须* 知道这些事——「索翁号」上所发生的一切都由我负责，我必须冲出这间舱房，无论胜败，去引领我的人。
 
 ===Original===
 Such thoughts made my position even more impossible than as though only my life were at stake and drove me to attempt heroic measures for releasing myself from my predicament and my peril. I must destroy my adversary, and I must do so at once!
@@ -2513,38 +2553,43 @@ He had me now with my back almost against the wall. Already his point had touche
 As he sagged to the floor, I jerked my sword from his body and ran from his cabin. The entire episode had required but a few minutes, though it had seemed much longer to me, yet in that brief time much had occurred on the decks and in the cabins of the *Sovong*. The upper decks were cleared of living enemies; one of my own men was at the wheel, another at the controls; there was still fighting on the main deck where some of the *Sovong*’s officers were making a desperate last stand with a handful of their men. But by the time I reached the scene of the battle, it was over; the officers, assured by Kamlot that their lives would be spared, had surrendered—the *Sovong* was ours. The *Sofal* had taken her first prize!
 
 ===Chinese===
+
 这些念头叫我处境愈发艰难——仿佛不仅是我一条命悬于一线，更逼我使出拼命的法子来摆脱这困局与险境。我必须除掉对手，而且必须立即！
 此时他已逼得我背几乎贴到墙上。他的剑尖已在我脸颊上点过一下、身上点过两下，伤口虽不过擦破，我却已浑身是血。此刻他一阵癫狂地朝我扑来，定要立时了结我，可这一回我没退。我格开他的劈砍，使他的剑从我身子右边滑过——此刻我身子已贴近他；随即我收回剑尖，趁他未及回防，一剑捅进他的心窝。
-他瘫倒在地，我猛地抽出剑，冲出他的舱房。整桩事不过几分钟，我却觉得漫长得多；可就在这短短时间里，『索翁号』的甲板上与舱房中已发生许多变故。上层甲板的活敌已扫清；我的人有一个在舵轮旁，另一个在操纵器旁；主甲板上仍在打，几个『索翁号』军官带着一伙部下在做殊死的最后抵抗。可等我赶到战场，事已了结；军官们得了卡姆洛特保他们性命的承诺，已投降——『索翁号』是我们的了。『索法尔号』得了她的头一件战利品！
+他瘫倒在地，我猛地抽出剑，冲出他的舱房。整桩事不过几分钟，我却觉得漫长得多；可就在这短短时间里，「索翁号」的甲板上与舱房中已发生许多变故。上层甲板的活敌已扫清；我的人有一个在舵轮旁，另一个在操纵器旁；主甲板上仍在打，几个「索翁号」军官带着一伙部下在做殊死的最后抵抗。可等我赶到战场，事已了结；军官们得了卡姆洛特保他们性命的承诺，已投降——「索翁号」是我们的了。「索法尔号」得了她的头一件战利品！
 
 ===Original===
 As I sprang into the midst of the excited warriors on the main deck, I must have presented a sorry spectacle, bleeding, as I was, from my three wounds; but my men greeted me with loud cheers. I learned later that my absence from the fighting on the main deck had been noticed and had made a poor impression on my men, but when they saw me return bearing the scars of combat, my place in their esteem was secured. Those three little scratches proved of great value to me, but they were as nothing in comparison with the psychological effect produced by the wholly disproportionate amount of blood they had spilled upon my naked hide.
 We now quickly rounded up our prisoners and disarmed them. Kamlot took a detachment of men and released the Vepajan captives whom he transferred at once to the *Sofal*. They were nearly all women, but I did not see them as they were taken from the ship, being engaged with other matters. I could imagine, though, the joy in the hearts of Kamlot and Duare at this reunion, which the latter at least had probably never even dared to hope for.
 
 ===Chinese===
+
 我带着三处伤口、浑身是血地跃入主甲板上那群激昂的战士中间，模样想必颇为狼狈；可我的人以高声欢呼迎我。后来我才知道，我不在主甲板参战一事被人察觉，在我的人心里留了个不佳的印象，可当他们见我带着交锋的伤痕回来，我在他们心中的地位便稳了。那三道小擦伤对我价值连城，而比起它们溅在我赤裸皮肉上那全然不成比例的血量所产生的心理效用，又算不得什么了。
-我们随即把俘虏收拢、缴械。卡姆洛特带了一队人去放出韦帕贾俘虏，立刻把他们转移到『索法尔号』上。他们几乎全是女子，可她们被带下船时我并没看见，因我正忙着别的事。然而，卡姆洛特与杜阿雷重逢时心中的欢喜，我是想得见的——至少后者恐怕做梦也不敢奢望这一日。
+我们随即把俘虏收拢、缴械。卡姆洛特带了一队人去放出韦帕贾俘虏，立刻把他们转移到「索法尔号」上。他们几乎全是女子，可她们被带下船时我并没看见，因我正忙着别的事。然而，卡姆洛特与杜阿雷重逢时心中的欢喜，我是想得见的——至少后者恐怕做梦也不敢奢望这一日。
 
 ===Original===
 Rapidly we transferred all of the small arms of the *Sovong* to the *Sofal*, leaving only sufficient to equip the officers of the ill-starred vessel. This work was entrusted to Kiron and was carried out by our own men, while Gamfor, with a contingent of our new-made prisoners, carried all of the *Sovong*’s surplus provisions aboard our own ship. This done, I ordered all the *Sovong*’s guns thrown overboard—by that much at least I would cripple the power of Thora. The last act in this drama of the sea was to march our one hundred imprisoned malcontents from the *Sofal* to the *Sovong* and present them to the latters’ new commander with my compliments. He did not seem greatly pleased, however, nor could I blame him. Neither were the prisoners pleased. Many of them begged me to take them back aboard the *Sofal*; but I already had more men than I felt were needed to navigate and defend the ship; and each of the prisoners had been reported as having expressed disapproval of some part or all of our plan; so that I, who must have absolute loyalty and cooperation, considered them valueless to me.
 
 ===Chinese===
-我们飞快地把『索翁号』所有轻兵器搬到『索法尔号』上，只留下足够装备这条倒霉船的军官的份。这事交由基隆负责，由我们自己的人执行；甘福尔则带着一队新降的俘虏，把『索翁号』多余的口粮尽数搬到我们船上。办完这事，我下令把『索翁号』所有火炮抛进海里——至少借此削弱索拉的力量一分。这出海上大戏的最后一幕，是把我们囚禁的一百名心怀不满者从『索法尔号』押到『索翁号』上，连同我的问候一起移交给该船的新指挥官。他却似乎并不大高兴，我也怨不得他。囚犯们也不乐意。他们中有许多求我把他们带回『索法尔号』；可我手上的人手已多于驾船与守船所需；况且每个囚犯都曾被报上来过，说他们对我们的计划或部分、或全部地表示过反对；而我须要的是绝对的忠诚与合作，故而视他们于我无益。
+
+我们飞快地把「索翁号」所有轻兵器搬到「索法尔号」上，只留下足够装备这条倒霉船的军官的份。这事交由基隆负责，由我们自己的人执行；甘福尔则带着一队新降的俘虏，把「索翁号」多余的口粮尽数搬到我们船上。办完这事，我下令把「索翁号」所有火炮抛进海里——至少借此削弱索拉的力量一分。这出海上大戏的最后一幕，是把我们囚禁的一百名心怀不满者从「索法尔号」押到「索翁号」上，连同我的问候一起移交给该船的新指挥官。他却似乎并不大高兴，我也怨不得他。囚犯们也不乐意。他们中有许多求我把他们带回「索法尔号」；可我手上的人手已多于驾船与守船所需；况且每个囚犯都曾被报上来过，说他们对我们的计划或部分、或全部地表示过反对；而我须要的是绝对的忠诚与合作，故而视他们于我无益。
 
 ===Original===
 Kodj, strange to say, was the most persistent. He almost went on his knees as he pleaded with me to permit him to remain with the *Sofal*, and he promised me such loyalty as man had never known before; but I had had enough of Kodj and told him so. Then, when he found that I could not be moved, he turned upon me, swearing by all his ancestors that he would get even with me yet, even though it took a thousand years.
 Returning to the deck of the *Sofal*, I ordered the grappling hooks cast off; and presently the two ships were under way again, the *Sovong* proceeding toward the Thoran port that was her destination, the *Sofal* back toward Vepaja. Now, for the first time, I had opportunity to inquire into our losses and found that we had suffered four killed and twenty-one wounded, the casualties among the crew of the *Sovong* having been much higher.
 
 ===Chinese===
-说来奇怪，柯季最为执拗。他几乎要跪下来求我准他留在『索法尔号』上，并许我以人所未见的忠心；可我已受够了柯季，便照直告诉他。待他见我铁了心，便翻脸咒我，拿他历代祖先起誓，定要与我算这笔账，哪怕耗上一千年。
-回到『索法尔号』甲板，我下令解开抓钩；不多时两船又启航了，『索翁号』驶向她原定的索拉港口，『索法尔号』折回韦帕贾。此时我才头一回有空查问损失，得知我方阵亡四人、伤二十一人，而『索翁号』船员的伤亡要惨重得多。
+
+说来奇怪，柯季最为执拗。他几乎要跪下来求我准他留在「索法尔号」上，并许我以人所未见的忠心；可我已受够了柯季，便照直告诉他。待他见我铁了心，便翻脸咒我，拿他历代祖先起誓，定要与我算这笔账，哪怕耗上一千年。
+回到「索法尔号」甲板，我下令解开抓钩；不多时两船又启航了，「索翁号」驶向她原定的索拉港口，「索法尔号」折回韦帕贾。此时我才头一回有空查问损失，得知我方阵亡四人、伤二十一人，而「索翁号」船员的伤亡要惨重得多。
 
 ===Original===
 For the greater part of the remainder of the day I was busy with my officers organizing the personnel of the *Sofal* and systematizing the activities of this new and unfamiliar venture, in which work Kiron and Gamfor were of inestimable value; and it was not until late in the afternoon that I had an opportunity to inquire into the welfare of the rescued Vepajan captives. When I asked Kamlot about them, he said that they were none the worse for their captivity aboard the *Sovong*.
 “You see, these raiding parties have orders to bring the women to Thora unharmed and in good condition,” he explained. “They are destined for more important persons than ships’ officers, and that is their safeguard.
 
 ===Chinese===
-当日剩下的时间大半都花在与军官们一起整顿『索法尔号』的人手、理顺这桩生疏新营生的事务上——其中基隆与甘福尔帮了大忙，其功难估；直到傍晚时分，我才得空过问被救韦帕贾俘虏的安危。我问起卡姆洛特，他说她们在『索翁号』上囚了一段，倒也并无大碍。
+
+当日剩下的时间大半都花在与军官们一起整顿「索法尔号」的人手、理顺这桩生疏新营生的事务上——其中基隆与甘福尔帮了大忙，其功难估；直到傍晚时分，我才得空过问被救韦帕贾俘虏的安危。我问起卡姆洛特，他说她们在「索翁号」上囚了一段，倒也并无大碍。
 「你要知道，这些劫掠队奉命把女子毫发无损、养得好端端地带到索拉，」他解释，「她们是留给比船上军官更要紧的人物的，这便是她们的护身符。
 
 ===Original===
@@ -2567,7 +2612,8 @@ I thought that he took the matter rather seriously and was placing too much impo
 At that he looked horrified. “My sweetheart!” he exclaimed. “In the name of the ancestors of all the *jongs*! Do you mean to tell me that you do not know who Duare is?”
 
 ===Chinese===
-我觉得他把这事看得太重，把『索翁号』船长之举看得太严重——那毕竟未对姑娘造成实际伤害；可转念我又想，爱情对人的心智向来会耍些古怪把戏，对情人的一桩冒犯在他心里怕是会被放大成国难一般。
+
+我觉得他把这事看得太重，把「索翁号」船长之举看得太严重——那毕竟未对姑娘造成实际伤害；可转念我又想，爱情对人的心智向来会耍些古怪把戏，对情人的一桩冒犯在他心里怕是会被放大成国难一般。
 「罢了，如今都过去了，」我说，「你的心上人也已毫发无损地回到你身边。」
 他闻言一脸惊骇。「我的心上人！」他叫起来，「以历代所有『君』（jongs）的祖先之名！你莫不是要告诉我，你不知杜阿雷是谁？」
 
@@ -2609,9 +2655,10 @@ In response to my signal a soft, feminine voice bade me enter. I stepped into th
 I was equally dumbfounded—she was the girl from the garden of the *jong*!
 
 ===Chinese===
+
 我的口哨很简单，两个短而低的音，接一个较高较长的音；当我立在杜阿雷门前吹响它时，心却不在屋里那位公主身上，而落在远在韦帕贾库阿德（Kooaad）树城里的另一个姑娘身上。她常在我心头——那个我只惊鸿一瞥见过两次、只说过一次话的姑娘，而那一次，我向她倾诉了一份爱——那份爱将我攫住，正如未来某一日死亡将攫住我一样，完满、不由自主、无可挽回。
 回应我的口哨，一个柔和的女声请我进去。我踏入屋内，面对杜阿雷。一见我，她的眼睛睁得大大的，双颊飞起一阵红。「是你！」她叫道。
-我同样惊得说不出话——她便是『君』花园里那个姑娘！
+我同样惊得说不出话——她便是「君」花园里那个姑娘！
 
 ## XII “A Ship!” / XII 「一艘船！」
 
@@ -2677,8 +2724,9 @@ Her bosom was heaving, her beautiful eyes were flashing, she was very close to m
 I did not know what that had to do with it, but I was glad to learn that she was not seven hundred years old. I had often wondered about her age, though after all it could have made no difference, since on Venus, if anywhere in the universe, people are really no older than they look—I mean, as far as their attractiveness is concerned.
 
 ===Chinese===
+
 「你这是要把我打发到形同流放的地步，我实觉遗憾，」我说，「我不觉得我罪有应得，不过你们世界的规矩自然与我那世界不同。在我那里，一个女子不会因一个男子的爱、或因这爱的表白而蒙羞——除非她已许配旁人。」说着我忽地想起一桩早该想起的事。「你莫非已属于某个男人？」我问，这念头叫我发凉。
-「自然不是！」她没好气地说，「我尚不足十九岁。」我竟从未想到，『君』花园里那个姑娘也许早已嫁人。
+「自然不是！」她没好气地说，「我尚不足十九岁。」我竟从未想到，「君」花园里那个姑娘也许早已嫁人。
 我不晓得这与年纪有何相干，但得知她并未活到七百岁之高龄，我仍是高兴的。我常揣测她的年纪，虽说终究无关紧要——因为在金星，即便全宇宙也别处再无此景，人的真实年纪实在不会比他们看起来的更老——我是说，就其吸引力而言。
 
 ===Original===
@@ -2698,15 +2746,17 @@ As I thought the matter over, it became obvious to me that I not only had not ma
 Notwithstanding all this, or maybe because of it, I realized that this second and longer interview had but served to raise my passion to still greater heat, leaving me in a fine state of despair. Her near presence on board the *Sofal* was constantly provocative, while her interdiction of any relations between us only tended to make me more anxious to be with her. I was most unhappy, and the monotony of the now uneventful voyage back toward Vepaja offered no means of distraction. I wished that we might sight another vessel, for any ship that we sighted would be an enemy ship. We were outlaws, we of the *Sofal*—pirates, buccaneers, privateers. I rather leaned toward the last and most polite definition of our status. Of course we had not as yet been commissioned by Mintep to raid shipping for Vepaja, but we were striking at Vepaja’s enemies, and so I felt that we had some claim upon the dubious respectability of privateerism. However, either of the other two titles would not have greatly depressed me. Buccaneer has a devil-may-care ring to it that appeals to my fancy; it has a trifle more *haut ton* than pirate.
 
 ===Chinese===
+
 我把这事翻来覆去地想，渐渐明白：我不独未在我的求爱上有多大寸进，恐怕日后也无甚指望。我们之间似有某种不可逾越之障，究竟是什么我又想不透。我不信她对我全然无情；可这也许不过是我自负的投射罢了，因我不得不承认，她言与行都已明明白白地表示，她不愿与我沾半点干系。我无疑是不受欢迎之人。
-尽管如此——或许正因如此——我发觉这第二次、也更长的一次会面，不过把我的痴情烧得更旺，留我陷于一团上好的绝望之中。她在『索法尔号』上近在咫尺的存在时刻撩拨着我，而她对我二人之间往来的禁令，反倒叫我越发渴盼与她一处。我极不快活，而驶回韦帕贾这趟如今波澜不惊的航程单调乏味，更无半点可供分心之处。我巴望我们撞见另一艘船，因为我们所撞见的任何船都将是敌船。我们是法外之徒，『索法尔号』上的我们——是海盗、是劫掠者、是私掠船长。我倒更偏爱最后这个、也是最文雅的一个称谓。诚然，明特普（Mintep）尚未授予我们为韦帕贾劫掠船只的委任，可我们打击的是韦帕贾的敌人，故而我以为，私掠这份可疑的体面，我们多少有几分资格领受。然而另两个头衔，无论哪个，也不会叫我太泄气。劫掠者这名头带着一股子满不在乎的腔调，颇合我的脾性；它比海盗一名要多几分上流气。
+尽管如此——或许正因如此——我发觉这第二次、也更长的一次会面，不过把我的痴情烧得更旺，留我陷于一团上好的绝望之中。她在「索法尔号」上近在咫尺的存在时刻撩拨着我，而她对我二人之间往来的禁令，反倒叫我越发渴盼与她一处。我极不快活，而驶回韦帕贾这趟如今波澜不惊的航程单调乏味，更无半点可供分心之处。我巴望我们撞见另一艘船，因为我们所撞见的任何船都将是敌船。我们是法外之徒，「索法尔号」上的我们——是海盗、是劫掠者、是私掠船长。我倒更偏爱最后这个、也是最文雅的一个称谓。诚然，明特普（Mintep）尚未授予我们为韦帕贾劫掠船只的委任，可我们打击的是韦帕贾的敌人，故而我以为，私掠这份可疑的体面，我们多少有几分资格领受。然而另两个头衔，无论哪个，也不会叫我太泄气。劫掠者这名头带着一股子满不在乎的腔调，颇合我的脾性；它比海盗一名要多几分上流气。
 
 ===Original===
 There is much in a name. I had liked the name of the *Sofal* from the first. Perhaps it was the psychology of that name that suggested the career upon which I was now launched. It means killer. The verb meaning kill is *fal*. The prefix *so* has the same value as the suffix *er* in English; so sofal means killer. *Vong* is the Amtorian word for defend; therefore, *Sovong*, the name of our first prize, means defender; but the *Sovong* had not lived up to her name.
 I was still meditating on names in an effort to forget Duare, when Kamlot joined me, and I decided to take the opportunity to ask him some questions concerning certain Amtorian customs that regulated the social intercourse between men and maids. He opened a way to the subject by asking me if I had seen Duare since she sent for me.
 
 ===Chinese===
-名号里头大有文章。我打一开始便喜欢『索法尔』这个名字。许是这名字背后的心理，启发了眼下我所投身的这桩营生。它意为「杀手」。「杀」的动词是 *fal*。前缀 *so* 的作用与英语的后缀 er 相当；故 sofal 意为杀手。*Vong* 是阿姆托语里「守卫」之意；因此 *Sovong*——我们头一件战利品的名字——意为「守卫者」；只是『索翁号』并未对得起她这个名字。
+
+名号里头大有文章。我打一开始便喜欢「索法尔」这个名字。许是这名字背后的心理，启发了眼下我所投身的这桩营生。它意为「杀手」。「杀」的动词是 *fal*。前缀 *so* 的作用与英语的后缀 er 相当；故 sofal 意为杀手。*Vong* 是阿姆托语里「守卫」之意；因此 *Sovong*——我们头一件战利品的名字——意为「守卫者」；只是「索翁号」并未对得起她这个名字。
 我仍在名号上头冥想，想借以忘掉杜阿雷，卡姆洛特来与我同处，我便决意趁此机会，向他打听几桩规约男女交往的阿姆托风俗。他问起我，杜阿雷差人请我之后我可曾见她——便这样引出了话题。
 
 ===Original===
@@ -2796,8 +2846,9 @@ He pondered that and shook his head. “It is all madness,” he said; “I can 
 A few days later I was again talking with Kamlot in my cabin when we were interrupted by a whistle at the door; and when I bade him do so, one of the Vepajan prisoners that we had rescued from the *Sovong* entered. He was not from Kooaad but from another city of Vepaja, and therefore none of the other Vepajans aboard knew anything concerning him. His name was Vilor, and he appeared to be a decent sort of fellow, though rather inclined to taciturnity. He had manifested considerable interest in the klangans and was with them often, but had explained this idiosyncrasy on the grounds that he was a scholar and wished to study the birdmen, specimens of which he had never before seen.
 
 ===Chinese===
+
 「直到几分钟之前，我才知我在库阿德花园里所见、所交谈的姑娘，便是杜阿雷——『君』之女。」我解释。
-几日后，我又在舱中与卡姆洛特说话，门口一声口哨打断了我们；我应许之后，一个我们从『索翁号』上救出的韦帕贾囚犯走了进来。他不是库阿德人，而是韦帕贾另一座城池的人，故而船上旁的韦帕贾人都对他一无所知。他叫维洛尔（Vilor），瞧着是个正派之人，只是颇为寡言。他对克兰甘表现出相当的兴趣，常与那帮鸟人在一处，但他解释这癖好时说，自己是个学者，想研究这些鸟人——他从前从未见过此等样本。
+几日后，我又在舱中与卡姆洛特说话，门口一声口哨打断了我们；我应许之后，一个我们从「索翁号」上救出的韦帕贾囚犯走了进来。他不是库阿德人，而是韦帕贾另一座城池的人，故而船上旁的韦帕贾人都对他一无所知。他叫维洛尔（Vilor），瞧着是个正派之人，只是颇为寡言。他对克兰甘表现出相当的兴趣，常与那帮鸟人在一处，但他解释这癖好时说，自己是个学者，想研究这些鸟人——他从前从未见过此等样本。
 
 ===Original===
 “I have come,” he explained in response to my inquiry, “to ask you to appoint me an officer. I should like to join your company and share in the work and responsibilities of the expedition.”
@@ -2807,9 +2858,10 @@ He referred to Duare, whose title, compounded of the two words daughter and king
 “She is well guarded now,” I explained.
 
 ===Chinese===
+
 「我来，」他应我的询问解释道，「是想请你委我一个军官之职。我愿入你这一伙，分担此行的劳作与职责。」
 「眼下我们军官已足，」我解释，「人手也已齐备。再者，」我坦率地补道，「我对你还不够熟，无从确信你的能耐。待我们到了韦帕贾，彼此更熟络些；那时我若用得着你，自会相告。」
-「可我总想做点什么，」他执拗道，「让我守卫 *janjong*，直到我们抵达韦帕贾，可好？」
+「可我总想做点什么，」他执拗道，「让我守卫君君女（janjong），直到我们抵达韦帕贾，可好？」
 他所指是杜阿雷——她的头衔由「女儿」与「王」二字合成，意同公主。我觉得他提此请求时，嗓音里隐隐有一丝兴奋。
 「她眼下守卫得很好。」我解释。
 
@@ -2841,7 +2893,8 @@ I told him that she was.
 We had dropped Vilor from our minds and were discussing other matters, when we heard the voice of the lookout in the crow’s nest shouting, “*Voo notar!*” (“A ship!”) Running to the tower deck, we got the bearings of the stranger as the lookout announced them the second time, and, sure enough, almost directly abeam on the starboard side we discerned the superstructure of a ship on the horizon.
 
 ===Chinese===
-「他对你杜阿雷安危的关切，似乎比你还甚。」维洛尔去后，我对卡姆洛特说。
+
+「他对杜阿雷安危的关切，似乎比你还甚。」维洛尔去后，我对卡姆洛特说。
 「是，我也留意到了。」我的副手若有所思地应。
 「没人比我更关切她，」我说，「可我看不出有何再加防备的必要。」
 「我也看不出。」卡姆洛特附和，「她眼下守备得十分周到。」
@@ -2853,9 +2906,10 @@ At any rate, we could see a ship, and almost immediately all was excitement aboa
 As we approached our quarry, we saw that it was a ship of about the same size as the *Sofal* and bearing the insignia of Thora. Closer inspection revealed it to be an armed merchantman.
 
 ===Chinese===
+
 出于某种我不甚明了的缘故，金星上的能见度通常格外地好。低雾与霾颇为罕见，尽管大气湿度甚高。这一情形许是源于这颗星球结构里那奇特元素所发出的神秘辐射——正是它照亮了她无月的夜；我不知道。
-无论如何，我们看见了一艘船，几乎立时『索法尔号』上下一片振奋。这又是一件战利品，众人急不可耐地要扑上去。我们改变航向、朝猎物驶去时，甲板上的人爆出一阵欢呼。兵器发了下去，船首炮与两门塔炮都昂起到发射位置。『索法尔号』以全速前行。
-我们逼近猎物，看清它是一艘与『索法尔号』大小相仿的船，挂着索拉的徽记。再细看，辨出是一艘武装商船。
+无论如何，我们看见了一艘船，几乎立时「索法尔号」上下一片振奋。这又是一件战利品，众人急不可耐地要扑上去。我们改变航向、朝猎物驶去时，甲板上的人爆出一阵欢呼。兵器发了下去，船首炮与两门塔炮都昂起到发射位置。「索法尔号」以全速前行。
+我们逼近猎物，看清它是一艘与「索法尔号」大小相仿的船，挂着索拉的徽记。再细看，辨出是一艘武装商船。
 
 ===Original===
 I now ordered all but the gunners into the lower deck house, as I planned on boarding this vessel as I had the *Sovong* and did not wish her to see our deck filled with armed men before we came alongside. As before, explicit orders were issued; every man knew what was expected of him; all were cautioned against needless killing. If I were to be a pirate, I was going to be as humane a pirate as possible. I would not spill blood needlessly.
@@ -2863,9 +2917,10 @@ I had questioned Kiron, Gamfor, and many another Thoran in my company relative t
 When we were within hailing distance of the ship, I directed Kiron to order her to shut down her engines, as we wished to board and search her; and right then we ran into our first obstacle. It came in the form of a pennant suddenly hoisted at the bow of our intended victim. It meant nothing to me, but it did to Kiron and the other Thorans aboard the *Sofal*.
 
 ===Chinese===
-我随即下令除炮手外所有人都进下层舱房，因我打算像夺『索翁号』一样登这艘船，不愿我船靠上前时被对方看见甲板上满布武装之人。一如既往，明令发下；每人皆知自己该做什么；众人都受了告诫，不得滥杀。我若要做海盗，便要做一个尽可能人道一些的海盗。我不愿无谓地流血。
+
+我随即下令除炮手外所有人都进下层舱房，因我打算像夺「索翁号」一样登这艘船，不愿我船靠上前时被对方看见甲板上满布武装之人。一如既往，明令发下；每人皆知自己该做什么；众人都受了告诫，不得滥杀。我若要做海盗，便要做一个尽可能人道一些的海盗。我不愿无谓地流血。
 我已就索拉战船的习俗与惯例，问过基隆、甘福尔与我手下许多索拉人，直至自认对之颇为熟稔。譬如我知，军舰可以登船搜查商船。我便据此指望，能在猎物起疑之前把抓钩搭上他的船舷。
-待我们到了可与那船喊话的距离，我命基伦命对方停机，因我们要登船搜查；便在此时，我们撞上了头一道障碍。那障碍以一面三角旗的形式出现，忽然升在我们意中的猎物船首。它于我无甚意义，于基隆与船上其余索拉人却不然。
+待我们到了可与那船喊话的距离，我吩咐基隆命对方停机，因我们要登船搜查；便在此时，我们撞上了头一道障碍。那障碍以一面三角旗的形式出现，忽然升在我们意中的猎物船首。它于我无甚意义，于基隆与船上其余索拉人却不然。
 
 ===Original===
 “We’ll not board her so easily after all,” said Kiron. “She has an *ongyan* on board, and that exempts her from search. It probably also indicates that she carries a larger complement of soldiers than a merchantman ordinarily does.”
@@ -2875,9 +2930,10 @@ Kiron smiled. “It is a title. There are a hundred *klongyan* in the oligarchy;
 “They will fight among themselves to be the first aboard and to run a sword through him.”
 
 ===Chinese===
-「我们到底不能这样轻易登船了。」基隆说，「船上有位 *ongyan*，这便使他免受搜查。这多半也意味着，船上的兵丁比寻常商船要多。」
-「谁的朋友？」我问，「你的？」——因 *ongyan* 意为「大友」，有显贵、尊崇之意。
-基隆笑起来。「是个头衔。寡头集团里有一百个 *klongyan*；其中一位便在那条船上。他们无疑是『大友』——是他们自己的大友；他们治理索拉，比任何一个『君』都更为暴虐，且只为自己而治。」
+
+「我们到底不能这样轻易登船了。」基隆说，「船上有位翁扬（ongyan），这便使他免受搜查。这多半也意味着，船上的兵丁比寻常商船要多。」
+「谁的朋友？」我问，「你的？」——因翁扬（ongyan）意为「大友」，有显贵、尊崇之意。
+基隆笑起来。「是个头衔。寡头集团里有一百个克隆扬（klongyan）；其中一位便在那条船上。他们无疑是『大友』——是他们自己的大友；他们治理索拉，比任何一个『君』都更为暴虐，且只为自己而治。」
 「攻一条载着如此显贵之人的船，众人会作何想？」我问。
 「他们会争相抢着头一个登船，好一剑捅穿他。」
 
@@ -2898,7 +2954,8 @@ Kiron had called them to attention as we entered, and now every eye was on me as
 “We are embarked upon an enterprise that can succeed only if discipline be enforced. I expect the enterprise to succeed. I will enforce discipline. Insubordination or disobedience will be punishable by death. That is all.”
 
 ===Chinese===
-我们一进去，基隆便令众人肃立，此刻我开腔，百双眼睛齐刷刷落在我身上。「我们即将夺取另一艘船，」我开口道，「船上有一个人，基隆告诉我你们会想杀他。他是个 *ongyan*。我来此便是要告诉你们：他不可杀。」此言一出，迎来一阵不满的咕哝，我不予理会，续道，「我来此还要告诉你们另一桩事，因为我被告知你们一旦投入战斗，便无军官能管束你们。留这人性命比杀他更有利的理由是有，可这与眼下之事无关；你们必须明白的是，我的号令、你们其他军官的号令，必须被遵从。
+
+我们一进去，基隆便令众人肃立，此刻我开腔，百双眼睛齐刷刷落在我身上。「我们即将夺取另一艘船，」我开口道，「船上有一个人，基隆告诉我你们会想杀他。他是个翁扬。我来此便是要告诉你们：他不可杀。」此言一出，迎来一阵不满的咕哝，我不予理会，续道，「我来此还要告诉你们另一桩事，因为我被告知你们一旦投入战斗，便无军官能管束你们。留这人性命比杀他更有利的理由是有，可这与眼下之事无关；你们必须明白的是，我的号令、你们其他军官的号令，必须被遵从。
 「我们所投身的事业，唯有靠纪律才能成事。我期盼它成事。我会执行纪律。违令或不从者，处死。完了。」
 
 ===Original===
@@ -2907,9 +2964,10 @@ Amtorian ships employ only the most primitive means of intercommunication. There
 Since our quarry had displayed the pennant of the *ongyan*, we had held a course parallel to hers and a little distance astern. On her main deck a company of armed men was congregated. She mounted four guns, which had been elevated into firing position. She was ready, but I think that as yet she suspected nothing wrong in our intentions.
 
 ===Chinese===
+
 我离开那间房时，身后留下近百个沉默的人。他们的反应如何，毫无迹象可循。我有意把基隆也一同带了出去；我要让众人有机会在没有军官在场时自行商议。我知我对他们并无真正权威，他们也终须自己决断是否听命于我；这一决断下得越早，对我们大家都越好。
 阿姆托的船只用最原始的通讯手段。有一套粗陋笨重的旗语手信号系统；另有一套标准化的号角声系统，涵盖颇广的惯例讯息；然而最称手、也最常用的媒介，还是人声。
-自我们的猎物升起 *ongyan* 的三角旗之后，我们便保持与之平行的航向、稍稍落于其后。它主甲板上聚着一队武装之人。它装有四门炮，已昂起到发射位置。它严阵以待，可我想它尚无所疑——对我们的本意未起疑心。
+自我们的猎物升起翁扬的三角旗之后，我们便保持与之平行的航向、稍稍落于其后。它主甲板上聚着一队武装之人。它装有四门炮，已昂起到发射位置。它严阵以待，可我想它尚无所疑——对我们的本意未起疑心。
 
 ===Original===
 Now I gave orders that caused the *Sofal* to close in upon the other ship, and as the distance between them lessened I saw indications of increasing excitement on the decks of our intended victim.
@@ -2921,13 +2979,14 @@ For answer I caused all our starboard guns to be elevated into firing position. 
 “This is revolution! This is treason!” shouted the fat man at the captain’s side. “I order you to stand off and leave us alone. I am the *ongyan*, Moosko,” and then to the soldiers on the main deck he screamed, “Repel them! Kill any man who sets foot upon that deck!”
 
 ===Chinese===
-此刻我下令使『索法尔号』向那船逼近，二者间距缩短之时，我看见猎物甲板上兴奋的迹象愈演愈烈。
-「你们要做什么？」那船塔台上一名军官喝道，「让开！船上有 *ongyan*。」
-无人答他，而『索法尔号』继续逼近，他的兴奋便更甚。他与身边一个胖子急促地比着手势说话；随后尖叫道：「让开！否则有人要为此吃苦头」；可『索法尔号』只稳稳地更挨近。「让开，否则我开火了！」船长喝道。
-作为回答，我令我们右舷所有火炮昂起到发射位置。我知他此刻断不敢开火，因『索法尔号』一轮齐射不到一分钟便能将他击沉——这一结局我与他同样地想避免。
+
+此刻我下令使「索法尔号」向那船逼近，二者间距缩短之时，我看见猎物甲板上兴奋的迹象愈演愈烈。
+「你们要做什么？」那船塔台上一名军官喝道，「让开！船上有翁扬。」
+无人答他，而「索法尔号」继续逼近，他的兴奋便更甚。他与身边一个胖子急促地比着手势说话；随后尖叫道：「让开！否则有人要为此吃苦头」；可「索法尔号」只稳稳地更挨近。「让开，否则我开火了！」船长喝道。
+作为回答，我令我们右舷所有火炮昂起到发射位置。我知他此刻断不敢开火，因「索法尔号」一轮齐射不到一分钟便能将他击沉——这一结局我与他同样地想避免。
 「你们要我们怎样？」他逼问。
 「我们要登船，」我答，「如可能，不流血。」
-「这是造反！这是叛逆！」船长身畔那胖子吼道，「我命你让开、莫来搅扰。我是 *ongyan*，穆斯科（Moosko）。」接着他朝主甲板上的兵丁尖叫：「击退他们！谁踏上那甲板一步，便杀！」
+「这是造反！这是叛逆！」船长身畔那胖子吼道，「我命你让开、莫来搅扰。我是翁扬穆斯科（Moosko）。」接着他朝主甲板上的兵丁尖叫：「击退他们！谁踏上那甲板一步，便杀！」
 
 ## XIII Catastrophe / XIII 大祸
 
@@ -2936,8 +2995,9 @@ At the same moment that the ongyan, Moosko, ordered his soldiers to repel any at
 The *Yan*, whose name was now discernible across her stern, was much faster than Kiron had led me to believe; but the *Sofal* was exceptionally speedy, and it soon became obvious to all that the other ship could not escape her. Slowly we regained the distance that we had lost in the first, unexpected spurt of the *Yan*; slowly but surely we were closing up on her. Then the captain of the *Yan* did just what I should have done had I been in his place; he kept the *Sofal* always directly astern of him and opened fire on us with his after tower gun and with a gun similarly placed in the stern on the lower deck. The maneuver was tactically faultless, since it greatly reduced the number of guns that we could bring into play without changing our course, and was the only one that might offer him any hope of escape.
 
 ===Chinese===
+
 翁扬穆斯科下令兵丁击退任何登船之举的同一刻，那船船长下令全速前进、舵打右舷。船身一偏，冲了出去要逃。我当然可以将它击沉，可它沉在海底对我毫无用处；于是我吩咐身边的号手向塔上的军官吹响全速前进的号令，追击便开始了。
-那艘『扬号』（Yan）——此刻隔着它的船尾已能辨出它的名字——比基隆让我以为的要快得多；可『索法尔号』也是出奇地迅捷，众人很快便看清对方逃不掉。我们慢慢追回了『扬号』起初那一下出其不意的猛冲所拉开的距离；缓慢而稳妥地，我们正逼近它。随后『扬号』船长所做的，正是我若处在他的位置也会做的：他让『索法尔号』始终正对自己船尾，用其后塔炮与下层甲板船尾一尊同样的炮朝我们开火。这一招在战术上无懈可击，因为它大大减少了我方在不改航向的前提下能投入的火炮数量，也是唯一一招或许能给他一线逃生之望的。
+那艘「扬号」（Yan）——此刻隔着它的船尾已能辨出它的名字——比基隆让我以为的要快得多；可「索法尔号」也是出奇地迅捷，众人很快便看清对方逃不掉。我们慢慢追回了「扬号」起初那一下出其不意的猛冲所拉开的距离；缓慢而稳妥地，我们正逼近它。随后「扬号」船长所做的，正是我若处在他的位置也会做的：他让「索法尔号」始终正对自己船尾，用其后塔炮与下层甲板船尾一尊同样的炮朝我们开火。这一招在战术上无懈可击，因为它大大减少了我方在不改航向的前提下能投入的火炮数量，也是唯一一招或许能给他一线逃生之望的。
 
 ===Original===
 There was something eery in the sound of that first heavy Amtorian gun that I had heard. I saw nothing, neither smoke nor flame; there was only a loud staccato roar more reminiscent of machine gun fire than of any other sound. At first there was no other effect; then I saw a piece of our starboard rail go and two of my men fall to the deck.
@@ -2945,17 +3005,19 @@ By this time our bow gun was in action. We were in the swell of the *Yan*’s wa
 I ran to the bow to direct the fire of the gun there, and a moment later we had the satisfaction of seeing the crew of one of the *Yan*’s guns crumple to the deck man by man, as our gunner got his sights on them and mowed them down.
 
 ===Chinese===
+
 我所听到的头一记阿姆托重型火炮的声响，颇有几分诡异。我什么也看不见，既无烟也无焰；只有一声响亮的短促轰鸣，比起别的声音，更像机枪的连发。起初并无别的后果；随后我见我船右舷栏杆被打飞一段，两个手下栽倒在甲板上。
-此时我船的船首炮也已开火。我们正处在『扬号』尾流的涌浪中，难以瞄准。两船以全速竞驶；『索法尔号』的船首向两侧远远溅起白浪与水沫；『扬号』尾流处海水沸腾，一股我们斜迎着的重涌使两船不住颠簸。追击与厮杀的激荡在众人血里燃烧，盖过一切的，是那大炮毒蛇般的嘎嘎声。
-我奔到船首去指挥那里的炮位，片刻之后，我们便得了那满意的一幕——我方炮手瞄准了『扬号』一尊炮的炮手，把他们一个接一个地扫倒在甲板上。
+此时我船的船首炮也已开火。我们正处在「扬号」尾流的涌浪中，难以瞄准。两船以全速竞驶；「索法尔号」的船首向两侧远远溅起白浪与水沫；「扬号」尾流处海水沸腾，一股我们斜迎着的重涌使两船不住颠簸。追击与厮杀的激荡在众人血里燃烧，盖过一切的，是那大炮毒蛇般的嘎嘎声。
+我奔到船首去指挥那里的炮位，片刻之后，我们便得了那满意的一幕——我方炮手瞄准了「扬号」一尊炮的炮手，把他们一个接一个地扫倒在甲板上。
 
 ===Original===
 The *Sofal* was gaining rapidly upon the *Yan*, and our guns were concentrating on the tower gun and the tower of the enemy. The ongyan had long since disappeared from the upper deck, having doubtlessly sought safety in a less exposed part of the ship, and in fact there were only two men left alive upon the tower deck where he had stood beside the captain; these were two of the crew of the gun that was giving us most trouble.
 I did not understand at the time why the guns of neither ship were more effective. I knew that the T-ray was supposedly highly destructive, and so I could not understand why neither ship had been demolished or sunk; but that was because I had not yet learned that all the vital parts of the ships were protected by a thin armor of the same metal of which the large guns were composed, the only substance at all impervious to the T-ray. Had this not been true, our fire would have long since put the *Yan* out of commission, as our T-rays, directed upon her after tower gun, would have passed on through the tower, killing the men at the controls and destroying the controls themselves. Eventually this would have happened, but it would have been necessary first to have destroyed the protective armor of the tower.
 
 ===Chinese===
-『索法尔号』正迅速追近『扬号』，我们的炮火集中于敌方的塔炮与塔楼。那翁扬早从上层甲板消失了，想必是到船上不那么暴露之处求安全去了；事实上，他曾立于船长身侧的那座塔台上，活人只剩下两个——他们是给我们添麻烦最大的那门炮的炮手，仅余的两个。
-当时我不明白，为何两船的炮火都不见多大成效。我知 T 射线（T-ray）按理该是极具破坏力的，故而不明白为何两船都未被击毁或击沉；可那是因为我尚不知，两船所有要害之处都覆有一层薄甲，由与大炮相同的那种金属制成——那是唯一一种 T 射线无法穿透的物质。若非如此，我方的炮火早已令『扬号』瘫痪，因为我们射向其后塔炮的 T 射线，会一路穿过塔楼，杀死操纵器旁的人、毁掉操纵器本身。这事终究会发生，但须得先毁掉塔楼那层防护甲才行。
+
+「索法尔号」正迅速追近「扬号」，我们的炮火集中于敌方的塔炮与塔楼。那翁扬早从上层甲板消失了，想必是到船上不那么暴露之处求安全去了；事实上，他曾立于船长身侧的那座塔台上，活人只剩下两个——他们是给我们添麻烦最大的那门炮的炮手，仅余的两个。
+当时我不明白，为何两船的炮火都不见多大成效。我知 T 射线（T-ray）按理该是极具破坏力的，故而不明白为何两船都未被击毁或击沉；可那是因为我尚不知，两船所有要害之处都覆有一层薄甲，由与大炮相同的那种金属制成——那是唯一一种 T 射线无法穿透的物质。若非如此，我方的炮火早已令「扬号」瘫痪，因为我们射向其后塔炮的 T 射线，会一路穿过塔楼，杀死操纵器旁的人、毁掉操纵器本身。这事终究会发生，但须得先毁掉塔楼那层防护甲才行。
 
 ===Original===
 At last we succeeded in silencing the remaining gun, but if we were to draw up alongside the *Yan* we must expose ourselves to the fire of other guns located on her main deck and the forward end of the tower. We had already suffered some losses, and I knew that we must certainly expect a great many more if we put ourselves in range of those other guns; but there seemed no other alternative than to abandon the chase entirely, and that I had no mind to do.
@@ -2963,9 +3025,10 @@ Giving orders to draw up along her port side, I directed the fire of the bow gun
 We had suffered a number of casualties, but our losses were nothing compared to those of the *Yan*, whose decks were now strewn with dead and dying men. Her plight was hopeless, and her commander must at last have realized it, for now he gave the signal of surrender and stopped his engines. A few minutes later we were alongside and our boarding party had clambered over her rail.
 
 ===Chinese===
-我们终于压制了剩下那门炮，可若要驶到与『扬号』并肩之处，便须将自己暴露于它主甲板及塔楼前端的其余炮火之下。我方已有损失，我知一旦进入那些炮的射程，必还要折损许多；可除了彻底放弃追击，似无别的选择，而这我无心去做。
-我下令沿它左舷靠近，指挥船首炮沿着它的栏杆射击——我们靠近时，便可逐一扫过它左舷的各炮；又下令我方右舷各炮依次在进入『扬号』炮火射程时照样开火。于是，我们一边靠拢、缩短两船距离，一边对这条倒霉的船倾泻着稳定而连绵的炮火。
-我们已折损了一些人，但与『扬号』相比简直不值一提——它甲板上此刻横七竖八尽是死的与将死之人。它处境无望，其指挥官到底也必明白了这一点，因为此刻他发出了投降的信号，停了机。几分钟后我们便靠到它身侧，登船队翻过了它的栏杆。
+
+我们终于压制了剩下那门炮，可若要驶到与「扬号」并肩之处，便须将自己暴露于它主甲板及塔楼前端的其余炮火之下。我方已有损失，我知一旦进入那些炮的射程，必还要折损许多；可除了彻底放弃追击，似无别的选择，而这我无心去做。
+我下令沿它左舷靠近，指挥船首炮沿着它的栏杆射击——我们靠近时，便可逐一扫过它左舷的各炮；又下令我方右舷各炮依次在进入「扬号」炮火射程时照样开火。于是，我们一边靠拢、缩短两船距离，一边对这条倒霉的船倾泻着稳定而连绵的炮火。
+我们已折损了一些人，但与「扬号」相比简直不值一提——它甲板上此刻横七竖八尽是死的与将死之人。它处境无望，其指挥官到底也必明白了这一点，因为此刻他发出了投降的信号，停了机。几分钟后我们便靠到它身侧，登船队翻过了它的栏杆。
 
 ===Original===
 As Kamlot and I stood watching these men who were being led by Kiron to take possession of the prize and bring certain prisoners aboard the *Sofal*, I could not but speculate upon what their answer was to be to my challenge for leadership. I knew that their freedom from the constant menace of their tyrannical masters was so new to them that they might well be expected to commit excesses, and I dreaded the result, for I had determined to make an example of any men who disobeyed me, though I fell in the attempt. I saw the majority of them spread over the deck under the command of the great Zog, while Kiron led a smaller detachment to the upper decks in search of the captain and the ongyan.
@@ -2973,9 +3036,10 @@ Fully five minutes must have elapsed before I saw my lieutenant emerge from the 
 Kamlot breathed a sigh of relief as the two men clambered over the rail of the *Sofal* and approached us. “I think that our lives hung in the balance then, quite as much as theirs,” he said, and I agreed with him, for if my men had started killing aboard the *Yan* in defiance of my orders, they would have had to kill me and those loyal to me to protect their own lives.
 
 ===Chinese===
-卡姆洛特和我站着看这些人——由基隆领着，去接收战利品、并把若干俘虏带上『索法尔号』——我不禁揣度，他们对我夺首领之位的挑战将作何应答。我知他们摆脱暴虐主子的持续威胁才不久，难保不会做出过分之事，而我对后果忧心忡忡，因我已铁了心：谁违我令，便拿谁儆百，纵我因此殒命亦在所不惜。我见他们大半在魁伟的佐格率领下散布甲板各处，基隆则领一小队往上层去寻船长与那翁扬。
-足有五分钟，我才看见我的副手从『扬号』塔楼里押着两个俘虏出来。他沿升降口下、穿过主甲板朝『索法尔号』走来，我那一百号海盗默默地望着他们。他们经过时，无一只手朝他们抬起。
-那两人翻过『索法尔号』栏杆朝我们走来，卡姆洛特松了一口气。「我想方才我们性命悬于一线，与他们也并无二致。」他说，我赞同他——因我的人若违我之命在『扬号』上动手杀人，便须连我、连同忠于我的人一并杀了，才能保住他们自己的性命。
+
+卡姆洛特和我站着看这些人——由基隆领着，去接收战利品、并把若干俘虏带上「索法尔号」——我不禁揣度，他们对我夺首领之位的挑战将作何应答。我知他们摆脱暴虐主子的持续威胁才不久，难保不会做出过分之事，而我对后果忧心忡忡，因我已铁了心：谁违我令，便拿谁儆百，纵我因此殒命亦在所不惜。我见他们大半在魁伟的佐格率领下散布甲板各处，基隆则领一小队往上层去寻船长与那翁扬。
+足有五分钟，我才看见我的副手从「扬号」塔楼里押着两个俘虏出来。他沿升降口下、穿过主甲板朝「索法尔号」走来，我那一百号海盗默默地望着他们。他们经过时，无一只手朝他们抬起。
+那两人翻过「索法尔号」栏杆朝我们走来，卡姆洛特松了一口气。「我想方才我们性命悬于一线，与他们也并无二致。」他说，我赞同他——因我的人若违我之命在「扬号」上动手杀人，便须连我、连同忠于我的人一并杀了，才能保住他们自己的性命。
 
 ===Original===
 The *ongyan* was still blustering when they were halted in front of me, but the captain was awed. There was something about the whole incident that mystified him, and when he got close enough to me to see the color of my hair and eyes, I could see that he was dumbfounded.
@@ -2995,19 +3059,21 @@ Moosko I retained as a hostage in the event that we should ever need one; he was
 The Vepajan women captives we had rescued from the *Sovong*, together with our own officers who were also quartered on the second deck, left me no vacant cabin in which to put Moosko, and I did not wish to confine him below deck in the hole reserved for common prisoners.
 
 ===Chinese===
+
 「可否见告，」他问，「你是何人，挂的何旗？」
 「眼下我是韦帕贾人，」我答，「但我们挂的是自家的旗。我们所为，无一国担其责；我们也对任何一国不负其责。」
-征用『扬号』船员为劳力，卡姆洛特、基隆、甘福尔与佐格在天黑前把它所有兵器、我们要的口粮、以及货物中最值钱又不甚笨重的部分，尽数搬到了『索法尔号』上。我们随即将它的火炮抛进海里，放它自去。
+征用「扬号」船员为劳力，卡姆洛特、基隆、甘福尔与佐格在天黑前把它所有兵器、我们要的口粮、以及货物中最值钱又不甚笨重的部分，尽数搬到了「索法尔号」上。我们随即将它的火炮抛进海里，放它自去。
 穆斯科我留作人质，以备日后或有所需；他暂被看守在主甲板上，待我定夺如何处置。
-我们从『索翁号』救回的韦帕贾女俘，连同我方军官——他们也住在第二层甲板——使我再无一间空舱可安置穆斯科，而我又不愿把他关到底舱那专留寻常囚犯的黑洞里去。
+我们从「索翁号」救回的韦帕贾女俘，连同我方军官——他们也住在第二层甲板——使我再无一间空舱可安置穆斯科，而我又不愿把他关到底舱那专留寻常囚犯的黑洞里去。
 
 ===Original===
 I chanced to mention the matter to Kamlot in the presence of Vilor, when the latter immediately suggested that he would share his own small cabin with Moosko and be responsible for him. As this seemed an easy solution of the problem, I ordered Moosko turned over to Vilor, who took him at once to his cabin.
 The pursuit of the *Yan* had taken us off our course, and now, as we headed once more toward Vepaja, a dark land mass was dimly visible to starboard. I could not but wonder what mysteries lay beyond that shadowy coast line, what strange beasts and men inhabited that terra incognita that stretched away into Strabol and the unexplored equatorial regions of Venus. To partially satisfy my curiosity, I went to the chart room, and after determining our position as accurately as I could by dead reckoning, I discovered that we were off the shore of Noobol. I remembered having heard Danus mention this country, but I could not recall what he had told me about it.
 
 ===Chinese===
+
 我恰在维洛尔面前对卡姆洛特提起这事，维洛尔立时自请与他那间小舱分给穆斯科同住，并负责看管他。这看来是个轻易的解决办法，我便命把穆斯科交给维洛尔，维洛尔即刻把他带回自己舱中。
-追击『扬号』使我们偏离了航向，如今我们重又驶向韦帕贾，右舷方向隐约可见一团黝黑陆地。我不禁纳罕，那片朦胧海岸之外藏着怎样的奥秘，那片一直延伸进斯特拉博尔、延伸进金星未探赤道地带的未知之地，又栖居着何等怪异的兽与人。为稍餍我的好奇，我进了海图室，凭航迹推算尽可能准确地定了我们的位置，发觉我们正驶在努博尔（Noobol）的海岸外。我记得听达努斯提过这个国度，却记不起他说了些什么。
+追击「扬号」使我们偏离了航向，如今我们重又驶向韦帕贾，右舷方向隐约可见一团黝黑陆地。我不禁纳罕，那片朦胧海岸之外藏着怎样的奥秘，那片一直延伸进斯特拉博尔、延伸进金星未探赤道地带的未知之地，又栖居着何等怪异的兽与人。为稍餍我的好奇，我进了海图室，凭航迹推算尽可能准确地定了我们的位置，发觉我们正驶在努博尔（Noobol）的海岸外。我记得听达努斯提过这个国度，却记不起他说了些什么。
 
 ===Original===
 Lured by imaginings, I went out onto the tower deck and stood alone, looking out across the faintly illuminated nocturnal waters of Amtor toward mysterious Noobol. The wind had risen to almost the proportions of a gale, the first that I had encountered since my coming to the Shepherd’s Star; heavy seas were commencing to run, but I had every confidence in the ship and in the ability of my officers to navigate her under any circumstances; so I was not perturbed by the increasing violence of the storm. It occurred to me though that the women aboard might be frightened, and my thoughts, which were seldom absent from her for long, returned to Duare. Perhaps she was frightened!
@@ -3022,7 +3088,8 @@ There was a moment’s silence following my signal, and then Vilor bade me enter
 “Your quarters are forward,” I said to the *angan*; “you do not belong here.”
 
 ===Chinese===
-我的口哨之后是一阵短暂的静默，随后维洛尔请我进去。我一踏进舱房，便惊见一个安甘（angan）与穆斯科、维洛尔同坐。维洛尔的窘态是明摆着的；穆斯科显得局促，那鸟人则一脸惊惶。他们的失措并不叫我意外，因优等种族之成员与克兰甘（klangan）社交往来，本非习俗所容。可他们若窘，我却不窘，我更倾向于一腔怒火。韦帕贾人在『索法尔号』上的地位微妙。我们人数寥寥，我们的尊位全仗在索拉人心中唤起并维系那份敬意——他们是我们这一伙的多数，又视韦帕贾人为上等人，尽管他们的头领极力向他们灌输人人平等之说。
+
+我的口哨之后是一阵短暂的静默，随后维洛尔请我进去。我一踏进舱房，便惊见一个安甘（angan）与穆斯科、维洛尔同坐。维洛尔的窘态是明摆着的；穆斯科显得局促，那鸟人则一脸惊惶。他们的失措并不叫我意外，因优等种族之成员与克兰甘（klangan）社交往来，本非习俗所容。可他们若窘，我却不窘，我更倾向于一腔怒火。韦帕贾人在「索法尔号」上的地位微妙。我们人数寥寥，我们的尊位全仗在索拉人心中唤起并维系那份敬意——他们是我们这一伙的多数，又视韦帕贾人为上等人，尽管他们的头领极力向他们灌输人人平等之说。
 「你的住处在前面，」我对那安甘说，「你不属于这里。」
 
 ===Original===
@@ -3076,8 +3143,9 @@ I lay awake for a long time after I went to bed, thinking of Duare, recalling al
 The storm increased to such terrific fury during the night that the screeching of the wind and the wild plunging of the *Sofal* awakened me just before dawn. Arising immediately, I went on deck, where the wind almost carried me away. Great waves lifted the *Sofal* on high, only to plunge her the next moment into watery abysses. The ship was pitching violently; occasionally a huge wave broke across her bow and flooded the main deck; across her starboard quarter loomed a great land mass that seemed perilously close. The situation appeared fraught with danger.
 
 ===Chinese===
+
 上床之后我睁着眼躺了许久，想着杜阿雷，回想你我之间曾发生的一切。我在她那句「我不可听！」的喊声里，听出了隐微之意。我为这样的事实而欣喜：她曾一次拒绝把我交付旁人取我性命，又一次拒绝亲手杀我。她那句「我下不了手」在我耳畔回响，几乎像是一份爱的剖白。我的理智告诉我，我已彻底疯了，可我把这疯狂拥在怀里，竟觉其乐无穷。
-夜里风暴愈演愈烈，到了骇人的地步，风的尖啸与『索法尔号』的疯狂颠簸在黎明前将我惊醒。我立即起身上了甲板，那风几乎要把我卷走。巨浪把『索法尔号』高高托起，下一刻又把它掼入水的深渊。船剧烈地颠簸着；偶有一道巨浪越过船首、漫过主甲板；右舷后方矗立着一大片陆地，近得令人心惊。这局面看来危机四伏。
+夜里风暴愈演愈烈，到了骇人的地步，风的尖啸与「索法尔号」的疯狂颠簸在黎明前将我惊醒。我立即起身上了甲板，那风几乎要把我卷走。巨浪把「索法尔号」高高托起，下一刻又把它掼入水的深渊。船剧烈地颠簸着；偶有一道巨浪越过船首、漫过主甲板；右舷后方矗立着一大片陆地，近得令人心惊。这局面看来危机四伏。
 
 ===Original===
 I entered the control room and found both Honan and Gamfor with the helmsman. They were worried because of our proximity to land. Should either the engines or the steering device fail, we must inevitably be driven ashore. I told them to remain where they were, and then I went down to the second deck house to arouse Kiron, Kamlot, and Zog.
@@ -3085,8 +3153,9 @@ As I turned aft from the foot of the companionway on the second deck, I noticed 
 Something, I do not know what, aroused my suspicion that all was not right far more definitely than the rather unimportant fact that the door to her outer cabin was unlatched. Stepping quickly inside, I uncovered the light and glanced quickly about the room. There was nothing amiss except, perhaps, the fact that the door to the inner cabin where she slept was also open and swinging on its hinges. I was sure that no one could be sleeping in there while both those doors were swinging and banging. It was possible, of course, that Duare was too frightened to get up and close them.
 
 ===Chinese===
+
 我进了操纵室，见霍南与甘福尔都在舵手身边。他们因离陆地太近而忧心。机器或舵装置只要失灵一件，我们必被冲上岸去无疑。我让他们守在原地，便下到第二层舱房去叫基隆、卡姆洛特和佐格。
-我在第二层升降口脚下转身朝后走时，注意到维洛尔舱门随船的每一次摇晃而开合；可我当时未把这事故在心上，便过去唤醒其他副手。唤醒之后，我继续朝杜阿雷的舱房去，怕她若已醒，会被船的颠簸与风的尖啸吓到。出乎我意料，她的门也正在合页上晃荡。
+我在第二层升降口脚下转身朝后走时，注意到维洛尔舱门随船的每一次摇晃而开合；可我当时未把这事放在心上，便过去唤醒其他副手。唤醒之后，我继续朝杜阿雷的舱房去，怕她若已醒，会被船的颠簸与风的尖啸吓到。出乎我意料，她的门也正在合页上晃荡。
 某种东西——我不知是什么——叫我疑心大事不妙，比她外舱门未闩这一无关紧要的事实更为确定地唤起了我的疑心。我快步踏入，点亮灯，飞快环视屋内。一切都无异样，只除开——也许——她睡觉的内间那扇门也开着、也在合页上晃。我确信这两扇门晃着、砰砰作响之时，无人能在里头安睡。当然，杜阿雷也许吓得太厉害，起不来关门。
 
 ===Original===
@@ -3107,9 +3176,10 @@ Zog and Kiron were emerging from their cabins as I came from Kamlot’s. I told 
 As the men left to obey my instructions, I recalled the coincidence of the two cabin doors swinging wide—Duare’s and Vilor’s. I could not imagine what relation either fact had to the other, but I was investigating everything, whether it was of a suspicious nature or not; so I ran quickly to Vilor’s cabin, and the moment that I uncovered the light I saw that both Vilor and Moosko were missing. But where were they? No man could have left the *Sofal* in that storm and lived, even could he have launched a boat, which would have been impossible of accomplishment, even in fair weather, without detection.
 
 ===Chinese===
+
 我从卡姆洛特舱里出来时，佐格与基隆正从自己舱里现身。我把发现告诉他们，下令开始搜寻；随后我唤住一名值更的，派他上桅斗去问瞭望。我要知道瞭望在值更期间可曾见船上发生什么异事——因从他那高处，他能俯瞰整条船。
 「把所有人都召集起来，」我对卡姆洛特说，「核点船上每一个人；搜遍船上每一寸。」
-众人离去执行命令之时，我想起两扇舱门同时大敞这桩巧合——杜阿雷的与维洛尔的。我想象不出这两件事彼此有何干系，可我什么都查，不论其是否可疑；于是我快步奔到维洛尔舱中，点亮灯的那一刻，我便看见维洛尔与穆斯科都不见了。可他们在哪里？这样的大风暴中，无人能离了『索法尔号』还活得了，即便他能放得下一只小艇——而放小艇这事，即便在好天气里也休想不被人察觉。
+众人离去执行命令之时，我想起两扇舱门同时大敞这桩巧合——杜阿雷的与维洛尔的。我想象不出这两件事彼此有何干系，可我什么都查，不论其是否可疑；于是我快步奔到维洛尔舱中，点亮灯的那一刻，我便看见维洛尔与穆斯科都不见了。可他们在哪里？这样的大风暴中，无人能离了「索法尔号」还活得了，即便他能放得下一只小艇——而放小艇这事，即便在好天气里也休想不被人察觉。
 
 ===Original===
 Coming from Vilor’s cabin, I summoned a sailor and dispatched him to inform Kamlot that Vilor and Moosko were missing from their cabin and direct him to send them to me as soon as he located them; then I returned to the quarters of the Vepajan women for the purpose of questioning them more carefully.
@@ -3215,8 +3285,9 @@ For a moment I was submerged, and then a vagary of the Titan that had seized me 
 Even in the immensity of interstellar space I had never felt more helpless nor more hopeless than I did at that moment on the storm-lashed sea of an unknown world, surrounded by darkness and chaos and what terrible creatures of this mysterious deep I could not even guess. I was lost! Even if my comrades knew of the disaster that had overwhelmed me, they were helpless to give me aid. No boat could live in that sea, as Kiron had truly reminded us, and no swimmer could breast the terrific onslaught of those racing, wind-driven mountains of water that might no longer be described by so puny a word as wave.
 
 ===Chinese===
-我踏出到主甲板上的那一刻，『索法尔号』被一架巨浪抬上浪尖，随即船首朝下扎进浪后那水的深渊，甲板向前倾斜到几乎四十五度角。我脚下湿滑的板子毫无着力之处，我无助地向前滑出近五十英尺才煞住下坠。随即船首扎进又一座山一般的浪，一堵水墙从船头扫到船尾，把我卷起，无助地在那浪尖上翻滚。
-有一阵子我被没入水中，随后那攫住我的巨人之手一个古怪的劲儿，把我的头托出了水面，我看见『索法尔号』在五十英尺外翻滚颠簸。
+
+我踏出到主甲板上的那一刻，「索法尔号」被一架巨浪抬上浪尖，随即船首朝下扎进浪后那水的深渊，甲板向前倾斜到几乎四十五度角。我脚下湿滑的板子毫无着力之处，我无助地向前滑出近五十英尺才煞住下坠。随即船首扎进又一座山一般的浪，一堵水墙从船头扫到船尾，把我卷起，无助地在那浪尖上翻滚。
+有一阵子我被没入水中，随后那攫住我的巨人之手一个古怪的劲儿，把我的头托出了水面，我看见「索法尔号」在五十英尺外翻滚颠簸。
 即便在星际太空的无垠之中，我也从未像此刻在这未知世界风暴肆虐的海上这般无助、这般无望过——四围是黑暗与混沌，这神秘深海里藏着何等可怖的生灵，我连猜都猜不出。我完了！即便战友们知晓了我所遭的灾，他们也无力相救。这样的海，没有小船活得下来——基隆说得不假——也没有哪个泅水者能迎面顶住那些飞驰的、风催的、山一般的水头之猛攻；那水头已不能再用「浪」这等微不足道的字眼来描摹了。
 
 ===Original===
@@ -3249,9 +3320,10 @@ The tall waves, lifting me high, afforded me for brief instants vantage points f
 My own efforts, coupled with the fury of the gale driving me shoreward, brought me rapidly to the point where I should presently be seized by the infuriated seas and hurled upon the bombarded rocks that reared their jagged heads bleakly above the swirling waters of each receding comber.
 
 ===Chinese===
+
 有人说念头便是实物；可念头并非一切。无论我把活着想得多么有利，我知道我还须为此做点什么。我眼前的处境没有半分得救之机；唯有海岸能给我生路；于是我朝海岸奋力游去。离岸越近，脑子里掠过的念头越多，其中有些全不相干；可有些相干，葬礼祷文便是其一。此时想这个并不惬意，可我们并不能总管得住自己的念头；不过，「生之中有死」一句似乎恰合我处境。把它略一拧，我便得了些带着希望之芽的东西——死之中有生。也许——
 那些高浪把我高高托起，在短短的瞬间给我一个高处，使我能望见前方那片死亡——而我正要在其中寻生。那海岸线就近看来，已不只是一条犬牙交错、白沫翻滚的连线；可细节仍看不清，因每次只容我瞥一眼，便又被掼入一处水的深渊之底。
-我自己的力气，加上狂风把我朝岸上推的凶猛，使我迅速到了这样的地步：不久我便要被激怒的海攫住、砸向那些受炮轰的礁石——它们嶙峋的头阴森森地从每一道退去的碎浪的旋水里探出。
+我自己的力气，加上狂风把我朝岸上推的凶猛，使我迅速到了这样的地步：不久我便要被激怒的海攫住、砸向那些饱受浪击的礁石——它们嶙峋的头阴森森地从每一道退去的碎浪的旋水里探出。
 
 ===Original===
 A great wave lifted me upon its crest and carried me forward—the end had come! With the speed of a race horse it swept me toward my doom; a welter of spume engulfed my head; I was twisted and turned as a cork in a whirlpool; yet I struggled to lift my mouth above the surface for an occasional gasp of air; I fought to live for a brief moment longer, that I might not be dead when I was dashed by the merciless sea against the merciless rocks—thus dominating is the urge to live.
@@ -3278,15 +3350,17 @@ A little river tumbled down the canyon’s bottom to empty into the cove; pale v
 I could only assume that in the event her abductors had brought her to this shore their landing must have been made farther along the coast to my right, which was the direction from which the *Sofal* had been moving. With only this slight and unsatisfactory clue, I started immediately to scale the side of the canyon and commence my search.
 
 ===Chinese===
+
 一条小河顺着峡谷底部奔下、注入海湾；淡紫色的草，缀着蓝的紫的花，沿着河缘、爬满山坡。有的树干是红的，光滑润泽如漆。有的树干是天蓝的。在狂风中鞭打着的是那同样诡奇的树叶——天芥菜紫、淡紫、紫罗兰诸色——正是这些色使韦帕贾的森林在我眼中那般不似人间。然而景色虽美而奇，却不能令我全神贯注。命运一个离奇的把戏把我抛上了这片海岸，而我所信，杜阿雷必定也被带到了这里；此刻我唯一的心思便是趁这侥幸之机，去寻她、救她。
-我只能假定，若劫持她的人也把她带到了这片海岸，他们登陆之处定在我右方更远的海岸上——那正是『索法尔号』驶来的方向。仅凭这一丝聊胜于无的线索，我便立即着手攀上峡谷侧壁，开始搜寻。
+我只能假定，若劫持她的人也把她带到了这片海岸，他们登陆之处定在我右方更远的海岸上——那正是「索法尔号」驶来的方向。仅凭这一丝聊胜于无的线索，我便立即着手攀上峡谷侧壁，开始搜寻。
 
 ===Original===
 At the summit I paused a moment to survey the surrounding country and get my bearings. Before me stretched a rolling tableland, tree-dotted and lush with grass, and beyond that, inland, rose a range of mountains, vague and mysterious along the distant horizon. My course lay to the east, along the coast (I shall use the earthly references to points of compass); the mountains were northward, toward the equator. I am assuming of course that I am in the southern hemisphere of the planet. The sea was south of me. I glanced in that direction, looking for the *Sofal*; there she was, far out and moving toward the east. Evidently my orders were being carried out, and the *Sofal* was lying off shore waiting for calm weather that would permit a landing.
 Now I turned my steps toward the east. At each elevation I stopped and scanned the tableland in all directions, searching for some sign of those I sought. I saw signs of life, but not of human life. Herbivorous animals grazed in large numbers upon the flower-starred violet plain. Many that were close enough to be seen plainly appeared similar in form to earthly animals, but there was none exactly like anything I had ever seen on earth. Their extreme wariness and the suggestion of speed and agility in their conformations suggested that they had enemies; the wariness, that among these enemies was man; the speed and agility, that swift and ferocious carnivores preyed upon them.
 
 ===Chinese===
-到了山顶，我停了片刻，打量四野，认清方向。在我眼前是一片起伏的台地，树木点缀、水草丰美，台地之外、更往内陆，是一道山脉，在遥远的地平线上朦胧而神秘。我的路线朝东，沿海岸而行（方位我权用地球的说法）；山脉在北，朝赤道方向。当然，我假定自己处在这颗星球的南半球。海在我南。我朝那方向望，寻『索法尔号』；它在那里，在远处、正向东移。显然我的命令正在被执行，『索法尔号』停泊近海，等候平静得能登陆的天气。
+
+到了山顶，我停了片刻，打量四野，认清方向。在我眼前是一片起伏的台地，树木点缀、水草丰美，台地之外、更往内陆，是一道山脉，在遥远的地平线上朦胧而神秘。我的路线朝东，沿海岸而行（方位我权用地球的说法）；山脉在北，朝赤道方向。当然，我假定自己处在这颗星球的南半球。海在我南。我朝那方向望，寻「索法尔号」；它在那里，在远处、正向东移。显然我的命令正在被执行，「索法尔号」停泊近海，等候平静得能登陆的天气。
 此刻我转身向东而行。每一处高处我都停下，向台地四面扫视，寻我所寻之人的踪迹。我见到生命的迹象，却不是人的迹象。成群的食草动物在那缀满花的紫色平原上吃草。许多离得近、看得清的，形貌酷似地球的兽类，可没有一种与我曾在地球上见过的完全相同。它们那极度的机警、身形所暗示的迅捷与灵巧，暗示它们是有敌人的；那机警暗示，敌人之中有人；那迅捷与灵巧暗示，迅速而凶猛的食肉兽以它们为食。
 
 ===Original===
@@ -3323,7 +3397,8 @@ Three of the *klangan* lay motionless upon the turf behind their barrier, appare
 Scattered about among the trees and behind rocks were the bodies of fully a dozen hairy savages who had fallen before the fire of the *klangan*, but, while Duare’s defenders had taken heavy toll of the enemy, the outcome of the unequal battle could have been only the total destruction of the *klangan* and Duare had it lasted much longer.
 
 ===Chinese===
-与他们对峙的，是十来个毛茸茸、像人的怪物，躲在树后岩后，用投石器朝被围的六人掷石，或用比弓还粗陋的弓射出粗陋的箭。那些野人与克兰甘一边互掷器物，一边互骂互嘲；我从远处听见的，便是这些声响与克兰甘手枪短促之声混在一起。
+
+与他们对峙的，是十来个毛茸茸、像人的怪物，躲在树后岩后，用投石器朝被围的六人掷石，或用更为粗陋的弓射出粗陋的箭。那些野人与克兰甘一边互掷器物，一边互骂互嘲；我从远处听见的，便是这些声响与克兰甘手枪短促之声混在一起。
 三个克兰甘一动不动地躺在他们掩体后的草皮上，看来已死。余下的克兰甘与杜阿雷蹲着，手持手枪，守着他们的位置与性命。野人每当三人中有一人露出身体任何部位超过那岩石胸墙，便直接把石弹朝他们砸去；至于箭，他们朝天射，好让箭落到掩体后面。
 树间、岩后，散落着足足一打毛茸茸野人的尸首——他们都倒在克兰甘的火力之下；可杜阿雷的守卫者虽叫敌人付出了惨重代价，这场众寡悬殊之战若再拖下去，结局便只能是克兰甘与杜阿雷的全军覆没。
 
@@ -3393,11 +3468,12 @@ Her lip curled in scorn. “When the *kloonobargan* attacked us, they fled.”
 This word, by way of parenthesis, is an interesting example of the derivation of an Amtorian substantive. Broadly, it means savages; literally, it means hairy men. In the singular, it is *nobargan*. *Gan* is man; *bar* is hair. *No* is a contraction of *not* (with), and is used as a prefix with the same value that the suffix *y* has in English; therefore *nobar* means hairy, *nobargan*, hairy man. The prefix *kloo* forms the plural, and we have *kloonobargan* (hairy men), savages.
 
 ===Chinese===
+
 「克兰甘为何不曾也弃你而去？」
 「他们受命保护我。他们所知的不过听上峰之命而已，再者，他们爱打仗。既无多少头脑、又无想象力，他们是极好的兵。」
 「我不明白，他们见败局已定，为何不飞离险地、把你一同带走。那样便能保所有人无虞。」
 「待他们确信这一点时，已经太迟了。」她解释，「他们若从我掩体后起身，必被克卢诺巴甘的弹丸所毁。」
-这个词，顺便说一句，是阿姆托名词派生的一个有趣例子。它广义意为野人；字面意为毛人。其单数为 *nobargan*。*gan* 是「人」；*bar* 是「毛」。*no* 是 *not*（带有）的缩约，作前缀用，作用与英语后缀 y 相当；故 *nobar* 意为「多毛的」，*nobargan* 意为「毛人」。前缀 *kloo* 表复数，于是有了 *kloonobargan*（毛人们），即野人。
+这个词，顺便说一句，是阿姆托名词派生的一个有趣例子。它广义意为野人；字面意为毛人。其单数为诺巴甘（nobargan）。*gan* 是「人」；*bar* 是「毛」。*no* 是 *not*（带有）的缩约，作前缀用，作用与英语后缀 y 相当；故 *nobar* 意为「多毛的」，诺巴甘（nobargan）意为「毛人」。前缀 *kloo* 表复数，于是有了克卢诺巴甘（kloonobargan，意为「毛人们」），即野人。
 
 ===Original===
 After determining that the four *klangan* were dead, Duare, the remaining *angan*, and I started down the river toward the ocean. On the way Duare told me what had occurred on board the *Sofal* the preceding night, and I discovered that it had been almost precisely as Gamfor had pictured it.
@@ -3409,7 +3485,8 @@ After determining that the four *klangan* were dead, Duare, the remaining *angan
 “They said that they thought that the country was Noobol,” she replied, “but they were not positive. The Thorans have agents in Noobol who are fomenting discord in an attempt to overthrow the government. There are several of these in a city on the coast, and it was Moosko’s intention to search for this city, where he was certain that he would find friends who would be able to arrange transportation for himself, Vilor, and me to Thora.”
 
 ===Chinese===
-确认那四个克兰甘俱已死后，杜阿雷、剩下的那个安甘与我便顺河朝海而去。一路上杜阿雷对我讲了昨夜『索法尔号』上发生的事，我发现几乎与甘福尔所推测的分毫不差。
+
+确认那四个克兰甘俱已死后，杜阿雷、剩下的那个安甘与我便顺河朝海而去。一路上杜阿雷对我讲了昨夜「索法尔号」上发生的事，我发现几乎与甘福尔所推测的分毫不差。
 「他们带你同走，所图为何？」我问。
 「维洛尔想要我。」她答。
 「而穆斯科不过是想逃？」
@@ -3500,11 +3577,12 @@ To amuse her, I did as she requested; and walking beside her I devoured her with
 On either side of the canyon, through which the river emptied into the ocean, were lofty cliffs. That on the west side, and nearer us, was the higher, and to this I made my way, accompanied by Duare and the *angan*. The ascent was steep, and most of the way I found it, or made it, necessary to assist Duare, so that often I had my arm about her as I half carried her upward.
 
 ===Chinese===
+
 「那我可以么，杜阿雷？」我问。
 她摇摇头，我想是略带伤感。「不，那时也不可。」她答，「你永不可对我言爱而不犯罪；我亦不可听而不犯罪，因我是『君』之女。」
 「也许我们干脆什么都不说更稳当。」我闷闷地说。
 「噢，不，我们说罢。」她央道，「跟我说说你那所谓的奇异故土。」
-为哄她开心，我依其所请；走在她身畔，我用眼睛贪婪地凝视她，直到我们终于到了海边。我远远望见『索法尔号』，如今便须设法弄一个能给它发信号的计策出来。
+为哄她开心，我依其所请；走在她身畔，我用眼睛贪婪地凝视她，直到我们终于到了海边。我远远望见「索法尔号」，如今便须设法弄一个能给它发信号的计策出来。
 峡谷两岸——河水经此注入大海——皆是高耸的悬崖。西岸那座离我们更近、也更高，我便由杜阿雷与那安甘陪同，朝它走去。上攀之路陡峭，大半程我觉得——或有意为之——有必要扶杜阿雷一把，于是常常手臂揽着她、半抱半扶地把她往上带。
 
 ===Original===
@@ -3513,9 +3591,10 @@ At the summit of the cliff I hastily gathered dead wood and leaves with the assi
 A high sea was still running that would have precluded the landing of a small boat, but we had the *angan*, and if the *Sofal* were to draw in more closely to shore, he could easily transport us to her deck one at a time. However, I hesitated to risk Duare in the attempt while the ship was at its present considerable distance from shore, as what wind there was would have been directly in the face of the *angan*.
 
 ===Chinese===
+
 起初我怕她可能反感这般贴近；可她不曾，在几处相当平、她无须相助之地，我虽仍揽着她，她也未抽身、也未显出对这亲昵的恼意。
-到了崖顶，我在那安甘相助下急急拾了枯枝败叶，不多时我们便有一堆信号火向空中送起一道烟柱。风已减弱，烟直升到崖顶之上很高处才散。我确信它定会被『索法尔号』上的人看见，可它会不会被正确解读，我便不得而知了。
-海上仍是大浪，小船无法登陆，可我们有那安甘；若『索法尔号』再近些，他便能轻易地把我们一个一个送到它甲板上。然而，船此刻离岸尚远，我不愿冒险让杜阿雷去试，因仅有的那点风正迎面吹着安甘。
+到了崖顶，我在那安甘相助下急急拾了枯枝败叶，不多时我们便有一堆信号火向空中送起一道烟柱。风已减弱，烟直升到崖顶之上很高处才散。我确信它定会被「索法尔号」上的人看见，可它会不会被正确解读，我便不得而知了。
+海上仍是大浪，小船无法登陆，可我们有那安甘；若「索法尔号」再近些，他便能轻易地把我们一个一个送到它甲板上。然而，船此刻离岸尚远，我不愿冒险让杜阿雷去试，因仅有的那点风正迎面吹着安甘。
 
 ===Original===
 From the summit of this cliff we could overlook the cliff on the east side of the canyon, and presently the *angan* called my attention to something in that direction. “Men are coming,” he said.
@@ -3524,10 +3603,11 @@ Now indeed it became imperative that we attract the attention of the *Sofal* imm
 Whether or not the *Sofal* had seen our signal, it was evident that the party of men approaching must have; and I could not but believe that, attracted by it, they were coming to investigate. Constantly they were drawing nearer, and as the minutes passed we saw that they were armed men of the same race as the Vepajans.
 
 ===Chinese===
+
 从这崖顶我们可俯瞰峡谷东岸的悬崖，不久那安甘唤我注意那方向。「有人来了。」他说。
 我立时便看见了他们，可他们仍太远，我辨不出是谁，纵然在远处我也确信，他们与攻击杜阿雷和克兰甘的野人并非同族。
-此刻当真十万火急，我们须立时引起『索法尔号』的注意；为此我在第一堆火之后隔一段又点了两堆，好叫船上无论何人都一目了然：这确是信号，而非偶然失火或篝火。
-无论『索法尔号』可曾看见我们的信号，那伙逼近之人显然看见了；我不由得相信，他们正是被它引来探看的。他们不断逼近，随着分钟过去，我们看清他们是武装之人，与韦帕贾人同族。
+此刻当真十万火急，我们须立时引起「索法尔号」的注意；为此我在第一堆火之后隔一段又点了两堆，好叫船上无论何人都一目了然：这确是信号，而非偶然失火或篝火。
+无论「索法尔号」可曾看见我们的信号，那伙逼近之人显然看见了；我不由得相信，他们正是被它引来探看的。他们不断逼近，随着时间一分一秒过去，我们看清他们是武装之人，与韦帕贾人同族。
 
 ===Original===
 They were still some distance away when we saw the *Sofal* change her course and point her bow toward shore. Our signal had been seen, and our comrades were coming to investigate; but would they be in time? For us it was a thrilling race. The wind had sprung up again and the sea was rising once more. I asked the *angan* if he could breast the gale, for I had determined to send Duare off at once if I received a favorable reply.
@@ -3535,9 +3615,10 @@ They were still some distance away when we saw the *Sofal* change her course and
 We watched the *Sofal* plunging and wallowing in the rising sea as it forged steadily closer, and we watched the men drawing near with equal certainty. There was no doubt in my mind as to which would reach us first; my only hope now was that the *Sofal* could lessen the distance in the meantime sufficiently so that it would be safe for the *angan* to attempt to carry Duare to her.
 
 ===Chinese===
-他们尚有一段距离时，我们见『索法尔号』改了航向、船首朝岸。我们的信号被看见了，战友们前来探看；可他们赶得及么？于我们这是一场惊心动魄的赛跑。风又起了，海也再涨。我问那安甘能否迎风而上，因我已决意：若他答得肯定，便立时送杜阿雷走。
+
+他们尚有一段距离时，我们见「索法尔号」改了航向、船首朝岸。我们的信号被看见了，战友们前来探看；可他们赶得及么？于我们这是一场惊心动魄的赛跑。风又起了，海也再涨。我问那安甘能否迎风而上，因我已决意：若他答得肯定，便立时送杜阿雷走。
 「我一个人能，」他说，「可我若再带一个，我怕不能。」
-我们望着『索法尔号』在越涨越高的海里颠簸挣扎、稳步逼近，又望着那些人以同样的笃定逼近。哪一方先到，我心下并无疑念；我此刻唯一的盼望，是『索法尔号』在此期间能把距离缩到足够近，近得让安甘能放心尝试把杜阿雷送上它。
+我们望着「索法尔号」在越涨越高的海里颠簸挣扎、稳步逼近，又望着那些人以同样的笃定逼近。哪一方先到，我心下并无疑念；我此刻唯一的盼望，是「索法尔号」在此期间能把距离缩到足够近，近得让安甘能放心尝试把杜阿雷送上它。
 
 ===Original===
 Now the men had reached the summit of the cliff on the opposite side of the canyon, and here they halted and observed us while carrying on a discussion of some nature.
@@ -3550,12 +3631,13 @@ Down the canyon side they came now. We watched them swim the river and cross to 
 He started to obey, but Duare drew away from him. “I will not go,” she said quietly. “I will not leave you here alone!”
 
 ===Chinese===
+
 此刻那些人已到了峡谷对岸的崖顶，他们在此停下、一面打量我们、一面商议着什么。
 「维洛尔与他们在一处！」杜阿雷突然叫道。
 「还有穆斯科。」我补充，「我现在也看见他们两个了。」
 「我们怎么办？」杜阿雷叫道，「噢，万不可叫他们再得着我！」
 「他们不会。」我向她保证。
-此刻他们正从峡谷侧壁下来。我们看着他们游过河、来到我们所立悬崖的脚下。我们看着『索法尔号』缓缓地朝岸挪。我走到崖边，俯瞰那些上攀之人。他们已到了半途。随后我回到杜阿雷与安甘身边。
+此刻他们正从峡谷侧壁下来。我们看着他们游过河、来到我们所立悬崖的脚下。我们看着「索法尔号」缓缓地朝岸挪。我走到崖边，俯瞰那些上攀之人。他们已到了半途。随后我回到杜阿雷与安甘身边。
 「我们不能再等了。」我说，随即对安甘道，「带上君君女，飞到船上去。船如今近了些；你能做到；你 *必须* 做到！」
 他起步欲从，可杜阿雷却从他身边退开。「我不去，」她平静地说，「我不留你一人在此！」
 

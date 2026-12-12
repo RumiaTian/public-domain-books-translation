@@ -46,11 +46,12 @@ The name struck Elizabeth as familiar. But he had gone on to identify himself be
 “Oh, yes,” said Elizabeth, and was about to invite him to pass the barrier when he began to speak again.
 
 ===Chinese===
+
 “我姓尼科尔斯——杰里·尼科尔斯（Jerry Nichols）。想必你还记得，一两个礼拜前接到过我一封信？”
 
 这姓氏伊丽莎白听着耳熟。可还没等她在心里对上号，他已经自报了家门。
 
-“律师，你要知道。写过一封信给你，说你舅舅艾拉·纳特科姆（Uncle Ira Nutcombe）把钱全数留给了达利什勋爵（Lord Dawlish）。”
+“律师，你要知道。写过一封信给你，说你艾拉舅舅·纳特科姆（Uncle Ira Nutcombe）把钱全数留给了达利什勋爵（Lord Dawlish）。”
 
 “哦，不错，”伊丽莎白说。她正要请他进来，越过这道栅栏，他却又开了口。
 

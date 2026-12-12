@@ -54,7 +54,7 @@ That was obvious. So we sat down beside the stream there at the bottom of the ba
 
 ===Chinese===
 
-这是明摆着的。于是我们在沟谷底那道溪水旁坐下，把剩下的东西吃了个精光。到圣布里吉达（Santa Brigida）的客栈（fonda）——我们的行囊就撂在那里——足有十英里的徒步路程；而科平杰还想在离开这批洞穴之前多拍些照片、多量些尺寸，所以不等吃上下一顿饭、再尝一口**店主**（Patron）那绝妙的陈年乡土葡萄酒，我们多半先要饿得发慌。我的天！拉斯帕尔马斯（Las Palmas）那些英国旅馆里的人若是知道，只消稍施外交手腕，便能在这山村里弄到何等了得的美酒，那老陈窖不出一个礼拜便要成为绝响了。
+这是明摆着的。于是我们在沟谷底那道溪水旁坐下，把剩下的东西吃了个精光。到圣布里吉达（Santa Brigida）的客栈（fonda）——我们的行囊就撂在那里——足有十英里的徒步路程；而科平杰还想在离开这批洞穴之前多拍些照片、多量些尺寸，所以不等吃上下一顿饭、再尝一口店主（Patron）那绝妙的陈年乡土葡萄酒，我们多半先要饿得发慌。我的天！拉斯帕尔马斯（Las Palmas）那些英国旅馆里的人若是知道，只消稍施外交手腕，便能在这山村里弄到何等了得的美酒，那老陈窖不出一个礼拜便要成为绝响了。
 
 ===Original===
 
@@ -917,13 +917,15 @@ In another matter also has navigation vastly improved. It is not necessary now, 
 Still, it is amusing to see these tarry fellows, even in this modern day, take their last farewell of the harbour town. The ship is stowed, and all ready for sea, and they wash and put on all their bravery of attire. Ashore they go, their faces long with piety, and seek some obscure temple whose God has little flavour with shore folk, and here they make sacrifice with clamour and lavish outlay. And, finally, there follows a feast in honour of the God, and they arrive back on board, and put to sea for the most part drunken, and all heavy and evil-humoured with gluttony and their other excesses.
 
 ===Chinese===
-舰队的修整办得飞快。据说，为跨洋远航而重新补给我养、捻缝塞漏、重募水手，从未有过这般迅速。果然，从它们进港那一日算起，前后才一个多月，它们便驶出城墙之外，循着海洋的丘峦与谷壑，开始向东进发。
+
+舰队的修整办得飞快。据说，为跨洋远航而重新补给给养、捻缝塞漏、重募水手，从未有过这般迅速。果然，从它们进港那一日算起，前后才一个多月，它们便驶出城墙之外，循着海洋的丘峦与谷壑，开始向东进发。
 
 欧洲来的划桨奴隶，如今在这等漫长的海路上已不带用了，缘由是给他们供粮太难措置——如今的人道，容不得按他们大陆上老家的风俗，听任他们彼此吞食；而单靠帆，又只是个靠不大住的备手；好在近代的学术已懂得如何从太阳神主那里汲取动力——只要他不曾被云翳遮蔽——再以一种水手们秘而不宣的法门，令海水从船首吸入，自船尾以大力喷出，如此一来，纵使风头不顺，船也分明被推着前行。
 
 在另一件事上，航海之术亦大有长进。如今已不必像往昔那样，在望不见陆地之时，全然仰赖星光之夜来辨认方向。人们造出一尊小小的像，平衡安放在每条船的船首，一臂前伸，永恒地指向天上南十字（Southern Cross）所在的方位。如此，取定一个角度，便可正确驾驭端直的航向。他们另有种种仪器，用以在这汪洋荒海之上测定真实的方位，因为新一代的水手一到海上，对诸神便信得甚少，对自己周身的筋骨与胸中的智巧，却倚恃得紧。
 
 不过，看这些满身柏油气的汉子，即便在这等开化的年代，同港城作最后的道别，仍是一桩趣事。船上货已装载停当，万事俱备，他们沐了浴，把压箱底的鲜亮衣饰尽数穿戴起来。他们上岸去，一脸拉长了的虔诚，寻一座冷僻的庙——庙里供的那位神，在岸上人中间并不怎么吃得开——便在此处喧喧嚷嚷、大把破费地献祭。到末了，照例再设一场敬神的宴席；待他们回到船上，大半都已醉醺醺，人人被饕餮与种种纵欲撑得沉重滞涩、脾气乖戾，就此出海。
+
 ===Original===
 The voyage was very different to my previous seagoing. There was no creeping timorously along in touch with the coasts. We stood straight across the open gulf in the direction of home, came up with the band of the Carib Islands, and worked confidently through them, as though they had been signposts to mark the sea highway; and stopped only twice to replenish with wood, water, and fruit. These commodities, too, the savages brought us freely, so great was their subjection, and in neither place did we have even the semblance of a fight. It was a great certificate of the growing power of Atlantis and her finest oversea colony.
 
@@ -1006,8 +1008,10 @@ But when our navy had retraced sufficiently the course that had been overrun, an
 Of us there were now but five ships, the rest having been lost in storms, or fallen behind because all their crews were dead from the scurvy; and of the strangers there were three fine ships, and three galleys of many oars apiece. They were clean and bright and black; our ships were storm-ragged and weatherworn, and had bottoms that were foul with trailing ocean weed. Our ships hung out the colours and signs of Tatho and Deucalion openly and without shame, so that all who looked might know their origin and errand; but the other navy came on without banner or antient, as though they were some low creatures feeling shame for their birth.
 
 ===Chinese===
-然而，待我们的舰队把跑过的航路回溯足了，赶上那两座标示内海入口的巍峨海岬时——那里离亚特兰蒂斯都城已不过两日水程——我们遇上另一支舰队，毫无疑问，它正候在那里，要给我们一番迎接。
+
+然而，待我们的舰队把跑过的航路回溯足了，赶上那两座标示内海入口的巍峨海岬时——那里离亚特兰蒂斯都城已不过两日水程——我们遇上另一支舰队，毫无疑问，它正候在那里，要给我们一番迎接。那些船原本抛锚在一处遮蔽风浪的海湾里，但高地上驻有他们的哨兵，见我们逼近便发出警报；待我们绕过海岬时，他们已驶出湾口，前来阻截我们的航道。
 我们这边如今只剩五条船，其余的不是折损在风暴里，便是因水手死绝于坏血病而掉了队；对方却有三条精壮的大船，另有三条各配许多桨的桨帆船。它们干净、光鲜、通体乌黑；我们的船被风暴扯得褴褛、饱经风霜，船底还垂挂着海草，污秽不堪。我们的船堂堂正正、毫无愧色地悬挂着塔托与德乌卡利翁的旗号徽记，让人一望便知它们的来历与使命；那支舰队却不扬一旗、不悬一旆地开过来，倒像是一群出身低贱的东西，正为自己的出身害臊。
+
 ===Original===
 Clear it seemed also that they would not let us pass without a fight, and in this there was nothing uncommon; for no law carries out over the seas, and a brother in one ship feels quite free to harry his brother in another vessel if he meets him out of earshot of the beach﻿—more especially if that other brother be coming home laden from foray or trading tour. So Tob, with system and method, got our vessel into fighting trim, and the other four captains did the like with theirs, and drew close in to us to form a compact squadron. They had no wish to smell slavery, now that the voyage had come so near to its end.
 Our Lord the Sun shone brilliantly, giving full speed to the machines, as though He was fully willing for the affair to proceed, and the two navies approached one another with quickness, the three galleys holding back to stay in line with their consorts. But when some bare hundred ship-lengths separated us, the other navy halted, and one of the galleys, drawing ahead, flew green branches from her masts, seeking for a parley.
@@ -1074,9 +1078,11 @@ But these tarry shipmen faced it all with an indomitable courage, and never a cr
 On our side the battle-cry was “Tob!” and the name of this obscure ship-captain seemed to carry a confidence with it for our own crews that many a well-known commander might have envied. The enemy had a dozen rallying cries, and these confused them. But as their other ship-commanders one by one were killed, and Dason remained, active with mischief, “Dason!” became the shout which was thrown back at us in response to our “Tob!”
 
 ===Chinese===
+
 战斗于我们祭司氏族之人原是旧相识；对我们这些曾为新兴殖民地开辟疆土的人来说，它来得之勤，足以叫最尚武的胃口也吃得生腻。所以在此我有资格以过来人自居。直到那时，半辈子里，我听惯了人们呐喊「德乌卡利翁」作战斗口号，生平也见过几场凶悍的恶斗。可这场海战的蛮野酷烈，连我也为之咋舌。我们周身那片阴冷无定的水元素；我们脚下摇摆着厮杀的甲板；那种连血肉带木头一齐烧着的、火焰可憎的投掷之火；盘旋在头顶天空的饕餮食人巨鸟；还有从四外海里成群涌来、围着落水之人又撕咬又争夺的食人鱼——凡此种种，凑成了一副境况，足以叫古往今来纠集成军的最勇敢的甲士也为之丧胆。
-可这些满身柏油气的船汉子，以一股不屈不挠的勇气直面这一切，不曾出一声气馁的叫喊。海上的营生这般苦，又（因大水里出没的巨兽）这般充满蛮荒的凶险，以至于死神单凭熟稔二字，便失掉了他们心里一半的恐怖。这班人，在岸上酒馆里，也能为一纯粹好斗之欲彼此打个见个了断；于是在此地，在这场豁出命去的海战里，嗜杀的欲火在他们胸中烧灼，恰似一块天降的火石在林莽间肆虐；他们连带着致命的伤，都是笑着领受的。
+可这些满身柏油气的船汉子，以一股不屈不挠的勇气直面这一切，不曾出一声气馁的叫喊。海上的营生这般苦，又（因大水里出没的巨兽）这般充满蛮荒的凶险，以至于死神单凭熟稔二字，便失掉了他们心里一半的恐怖。这班人，在岸上酒馆里，也能为一股纯粹的好斗之欲彼此打个了断；于是在此地，在这场豁出命去的海战里，嗜杀的欲火在他们胸中烧灼，恰似一块天降的火石在林莽间肆虐；他们连带着致命的伤，都是笑着领受的。
 我们这边的战斗口号是「托布」。这个无名船长的名字，携着一种叫我们自己船员安心的力量，多少声名赫赫的统帅怕都要艳羡。敌人的重整旗号倒足足有一打，这一打旗号把他们自己先搅昏了头。但等到他们其余的船长一个个被杀，只剩下达松一个还在那儿活蹦乱跳地使坏，「达松！」便成了回敬我们「托布！」的那一声呐喊。
+
 ===Original===
 However, I will not load my page with farther long account of this obscure sea-fight, whose only glory was its ferocity. One by one all the ships of either side were sunk or lay with all their people killed, till finally only Dason’s galley and our own *Bear* were left. For the moment we were being mastered. We had a score of men remaining out of all those that manned the navy when it sailed from Yucatan, and the enemy had boarded us and made the decks of the *Bear* the field of battle. But they had been over busy with the throwing fire, and presently, as we raged at one another, the smoke and the flame from the sturdy vessel herself let us very plainly know that she was past salvation.
 But Tob was nothing daunted. “They may stay here and fry if they choose,” he shouted with his great boisterous laugh, “but for ourselves the galley is good enough now. Keep a guard on Deucalion, and come with me, shipmates!”
@@ -1602,7 +1608,7 @@ The old man waved aside her interruption. “Hear me out,” he said. “I am he
 
 老人找回他的嗓音，又细又尖，断断续续。「又添一桩罪在你账上，福伦尼刻。我若要进来，你半支军队也拦我不住；让我告诉你，我是来给你送最后一次警告的。诸神待你恩遇甚厚；他们给了你才具，叫你高出侪辈，到末了，只有那御座还立在你上头。圣山上的人看着好，便许了你这最后一桩野心，坐上这座自古长久而光荣地由亚特兰蒂斯列王据守的御座。」
 女皇靠回软榻上微笑。「这些东西，倒像是我要什么便得什么，还全然不顾你们那些朋友们的咬牙切齿。老丈，一小包谢意，我许是欠你的，虽说那笔账我也开价奉还过了；至于我那些祭司大人，他们的恩准到头来实在值不了几个钱。我愿你记着：等你们那班老掉牙的祭司上来、颤巍巍行他们祝福的时候，我坐亚特兰蒂斯的御座，坐得同这座金字塔压在它基座上一样稳。」
-老人挥手撇开她的话头。「听我说完，」他说。「我带来的可不是一句闲话。我能掷到你头上的威胁，没有一样是轻微的。凭你的火管，凭你调兵遣将的本事，凭你其余种种鬼聪明，单凭人间的手段，你许是不容易推翻的；不过，说真的，这班冲着你城墙狂吠的可怜叛党，如今也已经撑得够久了。许是你正在委靡下去；我不知道。许是你沉溺在酒宴、妆饰、排场与荒淫里，匀不出闲空转到用兵的功课上来；许是那个男人的气概已经从你的臂膀和头脑里出去了，你重新又成了一个女子——软弱，贪欢；我还是不知道。
+老人挥手撇开她的话头。「听我说完，」他说。「我带来的可不是一句闲话。我能掷到你头上的威胁，没有一样是轻微的。凭你的火管，凭你调兵遣将的本事，凭你其余种种鬼聪明，单凭人间的手段，你许是不容易推翻的；不过，说真的，这班冲着你城墙狂吠的可怜叛党，如今也已经撑得够久了。许是你正在委靡下去；我不知道。许是你沉溺在酒宴、妆饰、排场与荒淫里，匀不出闲空转到用兵的功课上来；许是那个男人的气概已经从你的臂膀和头脑里出去了，你重新又成了一个女子——软弱，贪欢；我还是不知道。」
 「但这件事必然要发生：你必须撤除你造下的孽；你必须给饿肚子的百姓面包，哪怕从这厅里这班饕餮口中夺食；你必须把亚特兰蒂斯复归到托付给你时的旧样：不然，你就必须被除掉。这个国家断不许再沉回它古代列王把它从里头挖出来的那个无法无天、蛮荒不文的境地。你听见了，福伦尼刻。现在，给我一句实话。」
 
 ===Original===
@@ -1962,7 +1968,7 @@ His fingers began to snap against his hilt.
 「何必告诉我一件旧闻？」
 「小人只想提醒大人记得自己的权柄；只想恳求大人的仁慈。」
 「对这些可怜的囚徒，你的权柄已经显示过了；可就眼前剩下的这些看，尝过你多少仁慈的，没有几个。」
-「上头的命令是，」守门队长说，仿佛觉得此处该替自己辩白一句，「命令是，大人，要把那几头虎养得凶悍，惯于杀生。」
+「上头的命令是，」守城队长说，仿佛觉得此处该替自己辩白一句，「命令是，大人，要把那几头虎养得凶悍，惯于杀生。」
 「那么，你既奉了命令，便让责备你的最后一人是我罢。但这女人的死期且缓，这是我的意旨；现在我可有话要问她。」
 
 ===Original===
@@ -1977,7 +1983,7 @@ We passed through the door into the thickness of the outer wall, and the captain
 那人重新站起身来，明显松了一口气，腰却还躬得极低。
 「那么，大人若肯赏光，到小人的房间里坐坐——那房间正俯临外门——这份恩典，小人永世不忘。」
 「头前带路，」我说，便牵住那女人的手指，轻轻引着她走。圆场两头，虎在短链上逡巡，低吼着，咕哝着。
-我们穿门走进外墙的厚度里，守门队长把我们引进他的私室——一间倒也齐整的小屋，俯临着城外的平原。他从灯上引燃一支火把，插进墙上的托架，深深躬着身子、倒退着出去，把门在我们身后掩回原位，留我们两个单独在一处。从满屋堆塞的赃物看，这位队长是位勤勉人。打底下那道门进来的客商，极少能躲过他抽一份私贡；因此，料想他的货物大半来得不干净，我也就没有多少不安，径自挑拣起来。这女人既是亚特兰蒂斯人，竟连衣装的体面都没有，像是个欧洲来的蛮女似的，那是不像话的；于是我便在队长的赃物里翻寻起合身的衣裳来。
+我们穿门走进外墙的厚度里，守城队长把我们引进他的私室——一间倒也齐整的小屋，俯临着城外的平原。他从灯上引燃一支火把，插进墙上的托架，深深躬着身子、倒退着出去，把门在我们身后掩回原位，留我们两个单独在一处。从满屋堆塞的赃物看，这位队长是位勤勉人。打底下那道门进来的客商，极少能躲过他抽一份私贡；因此，料想他的货物大半来得不干净，我也就没有多少不安，径自挑拣起来。这女人既是亚特兰蒂斯人，竟连衣装的体面都没有，像是个欧洲来的蛮女似的，那是不像话的；于是我便在队长的赃物里翻寻起合身的衣裳来。
 
 ===Original===
 
@@ -2777,7 +2783,7 @@ Still it was little enough of the preacher’s words we could make out at first.
 
 ===Chinese===
 
-起初，布道者的话我们仍旧辨得出的寥寥无几。一篇炽烈的长篇演说收尾处，落下这么一问：『你们的首领是谁？』话音未落，一切进一步的理性言谈立时淹没在喧哗里。「我们没有首领，」人们吼道，「首领我们受够了；这里人人平等。收起你那套愚蠢的法术罢。你高兴，尽可用法术杀死我们，可统治我们，你们休想。别的祭司也休想统治。福伦尼刻也休想。谁都休想。统治者我们受够了。」
+起初，布道者的话我们仍旧辨得出的寥寥无几。一篇炽烈的长篇演说收尾处，落下这么一问：「你们的首领是谁？」话音未落，一切进一步的理性言谈立时淹没在喧哗里。「我们没有首领，」人们吼道，「首领我们受够了；这里人人平等。收起你那套愚蠢的法术罢。你高兴，尽可用法术杀死我们，可统治我们，你们休想。别的祭司也休想统治。福伦尼刻也休想。谁都休想。统治者我们受够了。」
 
 ===Original===
 
@@ -3459,7 +3465,7 @@ All were weaponed. The naked carried arms in the hopes of meeting someone whom t
 
 ===Chinese===
 
-人人带了兵器。赤身的怀揣利刃，指望撞上一个能被自己制伏、抢掠的对象；有产业的人则攥紧家伙，随时准备为保产业拼上一仗。没有安全，没有信任；文明的教化从这些小民身上剥落下去，如同雨水把泥污从脚上冲净；在新的习性和念头里，他们已退回到那种境地——像欧罗巴（Europe）那般的野蛮人，至今也不曾从其中走出过。这是对福伦尼刻治绩的一个冷酷注脚。
+人人带了兵器。赤身的怀揣利刃，指望撞上一个能被自己制伏、抢掠的对象；有产业的人则攥紧家伙，随时准备为保产业拼上一仗。没有安全，没有信任；文明的教化从这些小民身上剥落下去，如同雨水把泥污从脚上冲净；在新的习性和念头里，他们已退回到那种境地——像欧洲那般的野蛮人，至今也不曾从其中走出过。这是对福伦尼刻治绩的一个冷酷注脚。
 
 ===Original===
 
@@ -4060,7 +4066,7 @@ Blood flowed from the mammoth’s neck where the spikes of the collar tore it, a
 
 ===Chinese===
 
-猛犸颈上被铁圈尖齿撕裂的地方流下血来，血一滴滴淌落，它的驯顺也仿佛随着一滴滴渗了出去。它发出狂乱的尖啸和吼啸，掉转身子，顺着来路凶猛地冲杀回去，把试图阻拦的长矛手像草秸般扫散，以它巨怪般的行进，在人群中犁出一条宽阔的通路。被踩倒在蹄下的一定不少，丧命于它那杀性大发的长鼻下的也一定很多，只是那些哭喊我们听不见了。带王家蛇华盖的金色半堡被摇晃颠簸，我们这两个乘者好不容易才没像投石机里的石块一样被甩出去。我用双脚抵住前壁站稳，一条胳膊搂住立柱，另一条胳膊把福伦尼刻拢住，把自己充作她的软垫。
+猛犸颈上被铁圈尖齿撕裂的地方流下血来，血一滴滴淌落，它的驯顺也仿佛随着一滴滴渗了出去。它发出狂乱的尖啸和吼啸，掉转身子，顺着来路凶猛地冲杀回去，把试图阻拦的长矛手像草秸般扫散，以它巨怪般的行进，在人群中犁出一条宽阔的通路。被踩倒在蹄下的一定不少，丧命于它那杀性大发的长鼻下的也一定很多，只是唯有他们的哭喊传到我们耳中。带王家蛇华盖的金色半堡被摇晃颠簸，我们这两个乘者好不容易才没像投石机里的石块一样被甩出去。我用双脚抵住前壁站稳，一条胳膊搂住立柱，另一条胳膊把福伦尼刻拢住，把自己充作她的软垫。
 
 ===Original===
 
@@ -4164,7 +4170,7 @@ The galley belonged to the captain of the port, a mincing figure of a mariner, w
 
 ===Chinese===
 
-「危不危的，随它去，」她说。「能杀我的，从来不是什么致命的东西。只是我糟蹋了几件漂亮衣裳，还丢了一两件首饰，这确实够叫人心疼的，也难为你这么说，好人儿。」
+「危不危的，随它去，」她说。「凡俗之物是永远杀不了我的。只是我糟蹋了几件漂亮衣裳，还丢了一两件首饰，这确实够叫人心疼的，也难为你这么说，好人儿。」
 
 ===Original===
 
@@ -4316,7 +4322,7 @@ The prisoner moistened her lips. “I am a maiden, and I have a maiden’s modes
 
 ===Chinese===
 
-「哼，我也是个闺女，而且——虽因我兼是女皇，国务须得排在我个人廉耻前面——我对你的廉耻倒能体恤——虽说实话讲，你做我执扇侍女那阵子，这廉耻也并不怎么碍事，娜伊丝。不，细想起来，你做执扇侍女时，温柔的眼波、漂亮的话，你哪样不爱听。在这些野蛮叛贼中间，你养野了、养怯了，可我不为此罚你。
+「哼，我也是个闺女，而且——虽因我兼是女皇，国务须得排在我个人廉耻前面——我对你的廉耻倒能体恤——虽说实话讲，你做我执扇侍女那阵子，这廉耻也并不怎么碍事，娜伊丝。不，细想起来，你做执扇侍女时，温柔的眼波、漂亮的话，你哪样不爱听。在这些野蛮叛贼中间，你养野了、养怯了，可我不为此罚你。」
 
 ===Original===
 
@@ -4413,7 +4419,7 @@ At the house into which I was ushered they gave me a bath, and I eased my host o
 
 ===Chinese===
 
-我被引进的那户人家给我备了浴汤，我顺手把主人库中最素朴的一件衣裳「减轻」到他身上，他只破费这么点便脱了身，已是喜出望外。可我在门外的街面上枯等了一个钟头，听着远处炮轰的喧响，福伦尼刻才重新出来见我；瞧着跟在她身后出来的那商人的脸色，我不由得生出一丝冷然的兴味。这家伙分明是毁了。他藏着一批极贵重的珠宝饰物，却只小半是自家财产，因为（照通行的规矩）他是与其他商人合伙置办的。这些东西入了福伦尼刻的眼，于是她尽数取走，披挂了一身。
+我被引进的那户人家给我备了浴汤，我只取了主人库中最素朴的一件衣裳，他只破费这么点便脱了身，已是喜出望外。可我在门外的街面上枯等了一个钟头，听着远处炮轰的喧响，福伦尼刻才重新出来见我；瞧着跟在她身后出来的那商人的脸色，我不由得生出一丝冷然的兴味。这家伙分明是毁了。他藏着一批极贵重的珠宝饰物，却只小半是自家财产，因为（照通行的规矩）他是与其他商人合伙置办的。这些东西入了福伦尼刻的眼，于是她尽数取走，披挂了一身。
 
 ===Original===
 
@@ -4469,7 +4475,7 @@ Of the smaller merchants who had no substance laid by, taxes and the constant bi
 
 ===Chinese===
 
-至于那些没有积蓄的小商人，赋税和连绵不断的战事摩擦，几乎把他们碾到了饿死的边缘。再者，国内动乱不休，大多数货物已剩不下几个市场，如今也造不出什么可以运销海外的物件。你的织工若被拉去充了火管兵，他便织不成布；你的农夫若在忙于谋反，他便不买奴隶耕田。可不是么——他们对我说，我返回前一个月，港里曾运进一批上好奴隶，品质之佳不亚于历来从欧罗巴贩来的任何一批，却也毫无办法，只好把他们卸在河口对岸的滩上，任他们自便，或饿死，或在那片荒地里讨生活。整个亚特兰蒂斯，再没有一个人肯多收留一个奴隶，白送也不要。
+至于那些没有积蓄的小商人，赋税和连绵不断的战事摩擦，几乎把他们碾到了饿死的边缘。再者，国内动乱不休，大多数货物已剩不下几个市场，如今也造不出什么可以运销海外的物件。你的织工若被拉去充了火管兵，他便织不成布；你的农夫若在忙于谋反，他便不买奴隶耕田。可不是么——他们对我说，我返回前一个月，港里曾运进一批上好奴隶，品质之佳不亚于历来从欧洲贩来的任何一批，却也毫无办法，只好把他们卸在河口对岸的滩上，任他们自便，或饿死，或在那片荒地里讨生活。整个亚特兰蒂斯，再没有一个人肯多收留一个奴隶，白送也不要。
 
 ===Original===
 
@@ -4717,7 +4723,7 @@ I heard her say that with some malicious amusement, knowing (as one of the Seven
 
 ===Chinese===
 
-听她这话，我心里怀着几分恶意的兴味——我深知她是怎样引下天火，烧掉那匹献作祭牲的偶蹄马的，也深知她在这里半点天火也引不下来。可他们没给我们多少工夫来斗口客套。他们的女皇出行从不会走远而无随侍，这些可怜虫拿不准扈从是不是就跟在近处。所以，要偷要抢，便得赶紧下手。
+听她这话，我心里怀着几分恶意的兴味——作为七人之一，我深知她是怎样引下天火，烧掉那匹献作祭牲的偶蹄马的，也深知她在这里半点天火也引不下来。可他们没给我们多少工夫来斗口客套。他们的女皇出行从不会走远而无随侍，这些可怜虫拿不准扈从是不是就跟在近处。所以，要偷要抢，便得赶紧下手。
 
 ===Original===
 
@@ -4797,7 +4803,7 @@ But there was no pressing up to meet our swords. They still ringed us in, savage
 
 ===Chinese===
 
-可是并没有人上来迎战我们的剑。他们仍旧把我们围在圈里，凶悍而阴沉，隔着自家死人的那道环，既不肯逃回屋去，也不肯再给我们一场厮杀的戏乐。他们身上有一股子倔强的胆气，令人不能不佩服；就我自己而言，我已打定主意，下回轮到我奉命募兵，定要抓来一小撮这样的人，教他们熟练运用战争的器械，把他们训得忠贞可靠。可不多时，一石块从他们队伍后面飞来，虽则它嗖地从女皇和我之间穿过去，放倒了一个渔人，却表明他们已给进攻添了新招，我们不得不掂量掂量、想个对策。
+可是并没有人上来迎战我们的剑。他们仍旧把我们围在圈里，凶悍而阴沉，隔着自家死人的那道环，既不肯逃回屋去，也不肯再给我们一场厮杀的戏乐。他们身上有一股子倔强的胆气，令人不能不佩服；就我自己而言，我已打定主意，下回轮到我奉命募兵，定要抓来一小撮这样的人，教他们熟练运用战争的器械，把他们训得忠贞可靠。可不多时，一块石头从他们队伍后面飞来，虽则它嗖地从女皇和我之间穿过去，放倒了一个渔人，却表明他们已给进攻添了新招，我们不得不掂量掂量、想个对策。
 
 ===Original===
 
@@ -5710,7 +5716,7 @@ I heard the faint rustle of her arm as it swept against the masonry, and then th
 
 ===Chinese===
 
-「是，我必须走了，我的心肝。可不能让我们的计谋毁于一时糊涂的逗留。愿最高的至上诸神看顾你的安眠；倘若我们作出的这场牺牲蒙祂们悦纳，愿祂们准我们在尘世重逢，然后再相会——如我们终究必须的那样——在期限已毕之时，被祂们接进祂们自己的居所。」
+「是，我必须走了，我的心肝。可不能让我们的计谋毁于一时糊涂的逗留。愿最高的诸神看顾你的安眠；倘若我们作出的这场牺牲蒙祂们悦纳，愿祂们准我们在尘世重逢，然后再相会——如我们终究必须的那样——在期限已毕之时，被祂们接进祂们自己的居所。」
 
 ===Original===
 
@@ -5742,7 +5748,7 @@ I did that, and for an instant felt her fondle them down the crook of the airsha
 
 ===Chinese===
 
-「到时候，亲爱的，不要看我的眼睛。」这是她最后的嘱咐，「否则它们会讲出一桩心事，福伦尼刻是个女人，一读便知。记住，我们作这小小的违拗，不是为了自己的喜好，而是为了亚特兰蒂斯——我们共同的母亲。」
+「到时候，亲爱的，不要看我的眼睛。」这是她最后的嘱咐，「否则它们会讲出一桩心事，福伦尼刻是个女人，一读便知。记住，我们作这小小的割舍，不是为了自己的喜好，而是为了亚特兰蒂斯——我们共同的母亲。」
 
 ## XIII. The Burying Alive of Nais / 十三　活埋娜伊丝
 ===Original===
@@ -5815,7 +5821,7 @@ And then came Phorenice, my bride that was to be that day, fresh from sleep, and
 
 ===Chinese===
 
-随后福伦尼刻来了——她是我当天就要迎娶的新娘，睡意初醒，容光焕发，美得辉煌夺目。她被一班欧罗巴来的奇形怪状的野人用一乘金与象牙的敞轿从金字塔里抬出来，她本人那精致的容貌，正因衬着这些粗野丑陋的家伙而愈发醒目地凸显出来。人们的目光初次落到她身上时，可以听见人群齐齐抽了一口气，满心欢喜；而且不难相信，那挤满广场的人群里没有一个男人不羡慕她对我的拣选；在场也没有一个灵魂（除非伊尔加蒙着面纱藏在某处）能够哪怕稍稍想象一下：我赢得这样一位娇妻，竟不是欣喜若狂的。
+随后福伦尼刻来了——她是我当天就要迎娶的新娘，睡意初醒，容光焕发，美得辉煌夺目。她被一班欧洲来的奇形怪状的野人用一乘金与象牙的敞轿从金字塔里抬出来，她本人那精致的容貌，正因衬着这些粗野丑陋的家伙而愈发醒目地凸显出来。人们的目光初次落到她身上时，可以听见人群齐齐抽了一口气，满心欢喜；而且不难相信，那挤满广场的人群里没有一个男人不羡慕她对我的拣选；在场也没有一个灵魂（除非伊尔加蒙着面纱藏在某处）能够哪怕稍稍想象一下：我赢得这样一位娇妻，竟不是欣喜若狂的。
 
 ===Original===
 
@@ -5839,7 +5845,7 @@ So she was borne up by her Europeans to the scarlet awning, and I handed her to 
 
 ===Chinese===
 
-于是她由她那班欧罗巴人抬到猩红凉篷前，我扶她下轿落地。她在软垫上坐定，招手叫我到她身边，十指与我相扣——这向来是亚特兰蒂斯历代君王与其配偶之间的旧例。我们坐在那里，只见一队士兵开到面前，向两侧分开，露出了他们中间的娜伊丝。她颈上箍着一圈金属项箍，垂下的锁链被两名卫兵紧紧攥住，为的是不让她扑向押送队伍的长矛、借此求一个痛快易得的死——被判了缓死之刑的囚徒，往往就是这么自寻了断的。
+于是她由她那班欧洲人抬到猩红凉篷前，我扶她下轿落地。她在软垫上坐定，招手叫我到她身边，十指与我相扣——这向来是亚特兰蒂斯历代君王与其配偶之间的旧例。我们坐在那里，只见一队士兵开到面前，向两侧分开，露出了他们中间的娜伊丝。她颈上箍着一圈金属项箍，垂下的锁链被两名卫兵紧紧攥住，为的是不让她扑向押送队伍的长矛、借此求一个痛快易得的死——被判了缓死之刑的囚徒，往往就是这么自寻了断的。
 
 ===Original===
 
@@ -5943,7 +5949,7 @@ I trod with her to the uppermost step, the vast throne-stone overhanging us, and
 
 ===Chinese===
 
-我踏着她走上最上面一级台阶，巨大的御座石悬在我们头顶。然后，为了让所有从金字塔坡面和四周屋顶上张望的人都能看见——虽然我们已在福伦尼刻的视线之外——我用蛮横的力气把她拖过那段平地，按进空腔里。而这姑娘没有做出一丝一毫的抵抗。
+我携着她一步步走上最上面一级台阶，巨大的御座石悬在我们头顶。然后，为了让所有从金字塔坡面和四周屋顶上张望的人都能看见——虽然我们已在福伦尼刻的视线之外——我用蛮横的力气把她拖过那段平地，按进空腔里。而这姑娘没有做出一丝一毫的抵抗。
 
 ===Original===
 
@@ -6481,7 +6487,7 @@ I let that pass. “But what’s your errand, girl?”
 
 ===Chinese===
 
-「而且千真万确。她不要再要你了——弃绝了你，把你一脚踢开，将你从身边推开去；等第一阵怒火的迸溅过去，随之而来的便是苦痛与刑罚了。」
+「而且千真万确。她再不要你了——弃绝了你，把你一脚踢开，将你从身边推开去；等第一阵怒火的迸溅过去，随之而来的便是苦痛与刑罚了。」
 
 ===Original===
 
@@ -6497,7 +6503,7 @@ I let that pass. “But what’s your errand, girl?”
 
 ===Chinese===
 
-「哦，快收起那套老调吧！它让我恶心。那女人为你爱得发疯，如今又嫉妒得发疯。她知道了你给娜伊丝用了你祭司的什么法术，知道她会一直沉睡，直到你愿意前来认领她，哪怕那一天距今一个世纪之久。你若想知道她是怎样变得消息灵通的，说来也简单。你在那口通气井里喁喁私语、谈情说爱，它旁边还有另一口通气井，通向另一间牢房，里面躺着另一个囚犯。那可怜虫听去了全部经过，想靠告密来赎买自己的开释。
+「哦，快收起那套老调吧！它让我恶心。那女人为你爱得发疯，如今又嫉妒得发疯。她知道了你给娜伊丝用了你祭司的什么法术，知道她会一直沉睡，直到你愿意前来认领她，哪怕那一天距今一个世纪之久。你若想知道她是怎样变得消息灵通的，说来也简单。你在那口通气井里喁喁私语、谈情说爱，它旁边还有另一口通气井，通向另一间牢房，里面躺着另一个囚犯。那可怜虫听去了全部经过，想靠告密来赎买自己的开释。」
 
 ===Original===
 
@@ -6785,7 +6791,7 @@ But no reply came back. She had gone off into the forest. And so I turned down t
 
 ===Chinese===
 
-「不过只要运气好，再来几阵顺风，渡到欧罗巴去该花不了多久。」
+「不过只要运气好，再来几阵顺风，渡到欧洲去该花不了多久。」
 
 ===Original===
 
@@ -6793,7 +6799,7 @@ Tob slapped his leg. “No savage Europe for me, my lord. Now, see the advantage
 
 ===Chinese===
 
-托布一拍大腿。「蛮荒的欧罗巴可不合我的意，大人。您瞧瞧，当水手的好处这就显出来了。我从前发现过一些岛屿，在欧罗巴以北，隔着一道海峡与大陆分开。我叫它们锡岛（Tin Islands），因为许多海滩上散落着锡矿石。当年我是被风暴逼到那里的，回去之后对这一发现只字未提，如今您看，这不就用上了。今日全亚特兰蒂斯，除了我没人知道那些锡岛。咱们去老老实实为自己的地盘打一仗，在上面建一座城、一个王国。」
+托布一拍大腿。「蛮荒的欧洲可不合我的意，大人。您瞧瞧，当水手的好处这就显出来了。我从前发现过一些岛屿，在欧洲以北，隔着一道海峡与大陆分开。我叫它们锡岛（Tin Islands），因为许多海滩上散落着锡矿石。当年我是被风暴逼到那里的，回去之后对这一发现只字未提，如今您看，这不就用上了。今日全亚特兰蒂斯，除了我没人知道那些锡岛。咱们去老老实实为自己的地盘打一仗，在上面建一座城、一个王国。」
 
 ===Original===
 
@@ -6897,7 +6903,7 @@ He brightened perceptibly. “Aye,” he grunted, “you are very weak, my lord,
 
 ===Chinese===
 
-「是这样：我并不想离开亚特兰蒂斯大陆。您若肯把我放在这朝着欧罗巴一侧的任何一处岸上，我定会在诸神面前尽力替您美言。我恨不得能给您些钱，或者（更好）些在您殖民时用得上的物件；可眼下您也看见了，我一无所有。」
+「是这样：我并不想离开亚特兰蒂斯大陆。您若肯把我放在这朝着欧洲一侧的任何一处岸上，我定会在诸神面前尽力替您美言。我恨不得能给您些钱，或者（更好）些在您殖民时用得上的物件；可眼下您也看见了，我一无所有。」
 
 ===Original===
 
@@ -7017,7 +7023,7 @@ But then behind me I heard the rustle of some great beast that had scented me, a
 
 ===Chinese===
 
-可就在这时，我听见身后传来一头巨兽的窸窣声——它嗅到了我的气味，正穿林而来袭击我，于是我别的事情要操心了。只得任由托布和他的船驶出地平线，无人再望着他们。
+可就在这时，我听见身后传来一头巨兽的窸窣声——它嗅到了我的气味，正穿林而来袭击我，于是我有别的事情要操心了。只得任由托布和他的船驶出地平线，无人再望着他们。
 
 ## XV. Zaemon’s Summons / 十五　泽蒙的召唤
 
@@ -7027,7 +7033,7 @@ Since the days when man was first created upon the earth by Gods who looked down
 
 ===Chinese===
 
-自从诸神在别处俯瞰下界、在大地上初次造出人类以来，陆地上便总有一些不宜于人谋生的地带，但哪一处都不及亚特兰蒂斯的那一片更甚——它正与欧罗巴、阿非利加（Africa）两片蛮荒大陆隔海相望。庶民们都避开那里，因为有一种迷信说：恶死之人的鬼魂大白昼里也在那边游荡，连此地种种露在明处的凶险本可放过的生人，也尽数被他们诛戮。于是常有这样的事：本可以逃到那里躲避刑网的罪犯，竟自己转了回来，自愿把身子交到刑吏手里，也不肯去面对那地方骇人听闻的种种恐怖。
+自从诸神在别处俯瞰下界、在大地上初次造出人类以来，陆地上便总有一些不宜于人谋生的地带，但哪一处都不及亚特兰蒂斯的那一片更甚——它正与欧洲、阿非利加（Africa）两片蛮荒大陆隔海相望。庶民们都避开那里，因为有一种迷信说：恶死之人的鬼魂大白昼里也在那边游荡，连此地种种露在明处的凶险本可放过的生人，也尽数被他们诛戮。于是常有这样的事：本可以逃到那里躲避刑网的罪犯，竟自己转了回来，自愿把身子交到刑吏手里，也不肯去面对那地方骇人听闻的种种恐怖。
 
 ===Original===
 
@@ -7067,7 +7073,7 @@ In the midst of such neighbours, then, was my new life thrown, and existence bec
 
 ===Chinese===
 
-我的新生活，便被抛在这样一群近邻中间，从一开头，生计于我就既凶险又艰难。我几乎要识得「恐惧」究竟为何物了；若不是对至上诸神怀着炽热的信赖，坚信我的性命总在他们的慈怀照拂之下，我当真已把那门可怕的知识学到手了。在很长一段日子里——直到我多少摸清这片蒸腾溽热之地的门径为止——我处境之凄惨，便连福伦尼刻见了也要称心快意。经久的湿气使衣裳在我背上霉烂，直到我赤身露体，同欧罗巴的野人一般无二；寒热绞榨着我的四肢，我却寻不着草药制药解救；一连许多天，我所能寻到的最好的吃食不过是树虫与树叶；即便偶尔猎得了野兽，也因对它们的品性所知寥寥，吃下的常常正是叫我疼痛发病的那些。
+我的新生活，便被抛在这样一群近邻中间，从一开头，生计于我就既凶险又艰难。我几乎要识得「恐惧」究竟为何物了；若不是对至上诸神怀着炽热的信赖，坚信我的性命总在他们的慈怀照拂之下，我当真已把那门可怕的知识学到手了。在很长一段日子里——直到我多少摸清这片蒸腾溽热之地的门径为止——我处境之凄惨，便连福伦尼刻见了也要称心快意。经久的湿气使衣裳在我背上霉烂，直到我赤身露体，同欧洲的野人一般无二；寒热绞榨着我的四肢，我却寻不着草药制药解救；一连许多天，我所能寻到的最好的吃食不过是树虫与树叶；即便偶尔猎得了野兽，也因对它们的品性所知寥寥，吃下的常常正是叫我疼痛发病的那些。
 
 ===Original===
 
@@ -7461,7 +7467,7 @@ But after an interval, wit returned, and I found myself on a bed of leaves in a 
 
 ===Chinese===
 
-「尤卡坦已经没有了。据说一大族多毛小人（little hairy men）从西边过来，把那地方踏平了。他们唯一的兵器是装着石尖的木棒，但人数才是他们主要的武器。他们不图劫掠，不掳奴隶，也不屑攻城。吃亚特兰蒂斯人的肉是他们唯一的贪欲，而他们把这贪欲发挥得淋漓尽致。他们的数目，密得像结成一团的蜂群。
+「尤卡坦已经没有了。据说一大族多毛小人（little hairy men）从西边过来，把那地方踏平了。他们唯一的兵器是装着石尖的木棒，但人数才是他们主要的武器。他们不图劫掠，不掳奴隶，也不屑攻城。吃亚特兰蒂斯人的肉是他们唯一的贪欲，而他们把这贪欲发挥得淋漓尽致。他们的数目，密得像结成一团的蜂群。」
 
 ===Original===
 
@@ -7637,7 +7643,7 @@ He was a lower priest whom I knew, and held in little esteem; his name was Ro, a
 
 ===Chinese===
 
-「可泽蒙那里是说驳回就驳回的。他勃然发作起他那种阴黑的狂怒，冲着我说话的当口，我告诉你，我觉得自己跟死人已经差不离了。你知道他的本领么？」
+「可泽蒙哪里是说驳回就能驳回的。他勃然发作起他那种阴黑的狂怒，冲着我说话的当口，我告诉你，我觉得自己跟死人已经差不离了。你知道他的本领么？」
 
 ===Original===
 
@@ -7669,7 +7675,7 @@ He was a lower priest whom I knew, and held in little esteem; his name was Ro, a
 
 ===Chinese===
 
-「我上有妻室靠我养活，还能有别的拣择么？我问他有何吩咐。便是要我在你从国中远处进来时寻到你，把他口信带到。
+「我上有妻室靠我养活，还能有别的拣择么？我问他有何吩咐。便是要我在你从国中远处进来时寻到你，把他口信带到。」
 
 ===Original===
 
@@ -7677,7 +7683,7 @@ He was a lower priest whom I knew, and held in little esteem; his name was Ro, a
 
 ===Chinese===
 
-「『那么请告诉我相会的地点，』我说，『还有时日。』
+「『那么请告诉我相会的地点，』我说，『还有时日。』」
 
 ===Original===
 
@@ -7725,7 +7731,7 @@ He was a lower priest whom I knew, and held in little esteem; his name was Ro, a
 
 ===Chinese===
 
-「她找到了那个？」我喊道，当真吃了一惊。「怎么找的？告诉我，怎么找的？那只有三人知道。连七人之中都有谁，也在我们所能知晓的范围之外。」
+「她找到了那个？」我喊道，当真吃了一惊。「怎么找的？告诉我，怎么找的？那只有三人知道。连我们这些身为七人成员之辈，对此亦无从知晓。」
 
 ===Original===
 
@@ -8063,7 +8069,7 @@ Old Zaemon followed my gaze. “Ay,” he said with a sigh, “I know where your
 
 ===Chinese===
 
-「时机到了自会让你知道。眼下我只想劝你去睡。今夜由你进城，趁她获释之时接过你的女人（也就是我的女儿），再尽你所能把她带到这里来。这份差事，需要你拿出一个壮汉的全部气力。」——他退后一步，把我上下打量一番。——「如今没有几个人会把你认作那个下巴刮得干干净净、齐齐整整的德乌卡利翁了，我的兄弟。今夜我们以地动和恐怖惊醒下面那座城时，你这副模样便是你在城里的顶好甲胄。就照你现在这样，毛发够多，须发够乱，身子够赤裸，也够肮脏，活脱脱是个刚从欧罗巴什么地方登岸的野蛮生番。只是要留神，别叫下面城里的哪位体面公民看中了你的筋骨，把你抓去充当他的仆人。」
+「时机到了自会让你知道。眼下我只想劝你去睡。今夜由你进城，趁她获释之时接过你的女人（也就是我的女儿），再尽你所能把她带到这里来。这份差事，需要你拿出一个壮汉的全部气力。」——他退后一步，把我上下打量一番。——「如今没有几个人会把你认作那个下巴刮得干干净净、齐齐整整的德乌卡利翁了，我的兄弟。今夜我们以地动和恐怖惊醒下面那座城时，你这副模样便是你在城里的顶好甲胄。就照你现在这样，毛发够多，须发够乱，身子够赤裸，也够肮脏，活脱脱是个刚从欧洲什么地方登岸的野蛮生番。只是要留神，别叫下面城里的哪位体面公民看中了你的筋骨，把你抓去充当他的仆人。」
 
 ===Original===
 
@@ -8745,7 +8751,7 @@ He nodded. “Phorenice has found the Great Secret, and I am to be the first tha
 
 ===Chinese===
 
-「福伦尼刻已经找到了大奥秘（the Great Secret），而我将是头一个与她共享的人。我们将如诸神一般立于世上，死亡再也无力碰我们。她给我生的一对孪生儿子，也将得成不死。」
+他点了点头。「福伦尼刻已经找到了大奥秘（the Great Secret），而我将是头一个与她共享的人。我们将如诸神一般立于世上，死亡再也无力碰我们。她给我生的一对孪生儿子，也将得成不死。」
 
 ===Original===
 
@@ -9107,7 +9113,7 @@ A tottering old Priest came up and touched me on the shoulder.
 
 ===Chinese===
 
-「那么他们该如何知道，我此刻正站在这里，享受平生最痛快的一战。战罢我便去到诸神那里，立在星辰背后（behind the stars）迎候他们，等他们不久也到来。他们太老、太衰弱了，不能自己也来死上一场、亲眼看看一场漂亮的杀戮——这份憾意，就请他们收下我的。」
+「那么他们自会知道，我此刻正站在这里，享受平生最痛快的一战。战罢我便去到诸神那里，立在星辰背后（behind the stars）迎候他们，等他们不久也到来。他们太老、太衰弱了，不能自己也来死上一场、亲眼看看一场漂亮的杀戮——这份憾意，就请他们收下我的。」
 
 ===Original===
 
@@ -9251,7 +9257,7 @@ But it was the significance of the sea that troubled me most. Far out on the dis
 
 ===Chinese===
 
-「那么让我把一切讲给你听。这是开端，结局将接踵而至。端坐在星辰背后的至上诸神，纵然那份崇高的忍耐，也有个限度；这限度已被越过了。亚特兰蒂斯城、城外那片辽阔的大陆，以及其中的一切生灵，都已注定要遭受无可言喻的毁灭。早在古时便有预见：这场大湮灭将因人类的罪孽而发生；奥秘的方舟便是为此目的、在诸神的指引之下建造的。任何凡人的器械，连划伤它的表面都办不到；任何风浪礁石，都毁不了它。里面以古文字的书页，贮存着学问世界里一切不与平民共享的所知；另有一窖存粮，有柜池里的甜水，足够两个人支用四年之期，还有种子、兵器，以及种种被认为合宜的物件。
+「那么让我把一切讲给你听。这是开端，结局将接踵而至。端坐在星辰背后的至上诸神，纵然那份崇高的忍耐，也有个限度；这限度已被越过了。亚特兰蒂斯城、城外那片辽阔的大陆，以及其中的一切生灵，都已注定要遭受无可言喻的毁灭。早在古时便有预见：这场大湮灭将因人类的罪孽而发生；奥秘的方舟便是为此目的、在诸神的指引之下建造的。任何凡人的器械，连划伤它的表面都办不到；任何风浪礁石，都毁不了它。里面以古文字的书页，贮存着学问世界里一切不与平民共享的所知；另有一窖存粮，有柜池里的甜水，足够两个人支用四年之期，还有种子、兵器，以及种种被认为合宜的物件。」
 
 ===Original===
 
@@ -9419,7 +9425,7 @@ And in the middle of them, borne in a litter of gold and ivory by her grotesque 
 
 ===Chinese===
 
-在他们中间，女皇乘在一乘金与象牙的敞轿里，由她那班奇形怪状的欧罗巴奴隶抬着，依旧沉静，依旧可爱，神情之间，轻蔑与兴味似乎各居其半。她的两个孩子躺在轿中她的脚边。她右手边，行着衣饰华艳的塔托，胡须卷拢编结成千百个小卷。另一侧走着的，是伊尔加——她再度充任执扇侍女，在这日见凋零的王国里便仍是第二贵妇，只不动声色、恪勤不懈地尽着她的职守。
+在他们中间，女皇乘在一乘金与象牙的敞轿里，由她那班奇形怪状的欧洲奴隶抬着，依旧沉静，依旧可爱，神情之间，轻蔑与兴味似乎各居其半。她的两个孩子躺在轿中她的脚边。她右手边，行着衣饰华艳的塔托，胡须卷拢编结成千百个小卷。另一侧走着的，是伊尔加——她再度充任执扇侍女，在这日见凋零的王国里便仍是第二贵妇，只不动声色、恪勤不懈地尽着她的职守。
 
 ===Original===
 
@@ -9646,8 +9652,6 @@ Nais, that I love so tenderly﻿—
 ===Chinese===
 
 娜伊丝，我是那样温柔地爱着——
-
----
 
 ===Original===
 

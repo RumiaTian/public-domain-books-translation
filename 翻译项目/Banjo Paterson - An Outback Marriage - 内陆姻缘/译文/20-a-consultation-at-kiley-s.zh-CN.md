@@ -112,6 +112,7 @@ Peggy dropped her voice too.
 “Out this side of the opal-fields. It’s wild and rough now, but what it was then﻿—well ’twas more like a black’s camp nor a white man’s place at all.”
 
 ===Chinese===
+
 佩吉仍然有些挑衅地在椅子上坐定。她在北昆士兰战斗了太久，既不害怕也不尊敬任何人；但她的天生精明告诉她，照律师的建议做，只有好处没有坏处。
 
 「好了，佩吉，」他说，「你想对威廉·格兰特的遗产提出索赔吗？」
@@ -132,7 +133,7 @@ Peggy dropped her voice too.
 
 佩吉也压低了声音。
 
-「是的。我二十五年前在「无人之地」（Never-never country）一个叫派克酒馆（Pike's pub）的地方结了婚。」
+「是的。我二十五年前在『无人之地』（Never-never country）一个叫派克酒馆（Pike's pub）的地方结了婚。」
 
 「谁主持的婚礼，牧师还是神父？」
 
@@ -160,7 +161,7 @@ Peggy dropped her voice too.
 
 「你必须让米克把它带来。那派克酒馆在哪儿？」
 
-「在蛋白石矿区（opal-fields）这边。现在很荒凉，但那时候——嗯，更像是黑人的营地，根本不像白人的地方。
+「在蛋白石矿区（opal-fields）这边。现在很荒凉，但那时候——嗯，更像是黑人的营地，根本不像白人的地方。」
 
 ===Original===
 Blake thought the story had gone far enough. He did not believe a word of it. “Look here, Peggy,” he said. “You have given the place, the date, the name of the parson, and everything. Now you know that if you are telling a lie it will be easily found out. They will soon find out if there was such a missionary, and if he was up there at the time, and if Mr. Grant was up there; and if you are caught out in a lie it may go hard with you. Have you any witnesses?”

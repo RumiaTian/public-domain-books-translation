@@ -68,7 +68,8 @@ Meek stamped his feet gratefully, pleased at feeling Earth gravity under him aga
 “You are the gentleman who can fix things?” he asked the mechanic.
 
 ===Chinese===
-米克慢慢吞吞、小心翼翼地迈着沉重的步子，朝那座矮墩墩的修理铺挪去。途中他绊了一两下，心里直祷告，千万别让这身笨重宇航服的两只裤脚把自己缠个跟头。这里引力微弱，几乎等于没有，不习惯的人只能悠着点儿，时刻记着自己身在何处。
+
+米克慢慢吞吞、小心翼翼地迈着沉重的步子，朝那座矮墩墩的修理铺挪去。途中他绊了一两下，心里直祷告，千万别让这身笨重宇航服的两只靴脚把自己缠个跟头。这里引力微弱，几乎等于没有，不习惯的人只能悠着点儿，时刻记着自己身在何处。
 
 在他身后，土星占去了整整十分之一的天空——一只柠檬色调的黄球，到处流转着一道道暗红的细线，斑斑驳驳缀着一块块怒冲冲的亮绿。
 
@@ -83,8 +84,6 @@ Meek stamped his feet gratefully, pleased at feeling Earth gravity under him aga
 米克感激地跺了跺脚，很高兴脚下又踩着地球引力了。他把宇航服上带铰链的头盔向后掀到肩上。
 
 「您就是那位会修东西的先生？」他问那技工。
-
----
 
 ===Original===
 The mechanic stared. Here was no hell-for-leather freighter pilot, no bewhiskered roamer of the outer orbits. Meek’s hair was white and stuck out in uncombed tufts in a dozen directions. His skin was pale. His blue eyes looked watery behind the thick lenses that rode his nose. Even the bulky spacesuit failed to hide his stooped shoulders and slight frame.
@@ -176,13 +175,14 @@ Dazedly, the mechanic took off his greasy cap, laid it carefully on the desk, re
 “Thank you,” said Meek, “but there’s something else I’m wondering about. There was another sign out there. Something about educated bugs.”
 
 ===Chinese===
+
 「学的？」
 
 「是啊，照着书学的。我攒钱，我念书。我一直想看看太阳系，这不，来了。」
 
 技工晕晕乎乎地摘下他那顶油腻的帽子，小心翼翼地放在桌上，伸手去取挂在墙钩上的一件宇航服。
 
-「这活儿恐怕得费些工夫，」他说，「要是得等零件，尤其麻烦。零件得从泰坦城（Titan City）运进来。你不如到客栈那边去。告诉他们是莫（Moe）让你去的。他们会好好待你的。」
+「这活儿恐怕得费些工夫，」他说，「要是得等零件，尤其麻烦。零件得从泰坦城（Titan City）运进来。你不如到客栈那边去。告诉莫（Moe）是我让你去的。他们会好好待你的。」
 
 「谢谢你，」米克说，「不过还有件事我想打听打听。外头还有一块招牌。说什么有学问的虫子。」
 
@@ -196,7 +196,8 @@ Dazedly, the mechanic took off his greasy cap, laid it carefully on the desk, re
 “That doesn’t make sense,” protested Meek.
 
 ===Chinese===
-「哦，那些啊，」技工说，「它们是格斯·汉密尔顿（Gus Hamilton）的。也许『是它们的』这个说法不算确切，因为格斯接手这块岩石之前，它们就已经在这儿了。反正格斯对它们得意得很，虽说有时候它们真能把他折腾得团团转。头一年，他绞尽脑汁想弄明白它们玩的是一种什么游戏，差点儿没把自己逼疯。」
+
+「哦，那些啊，」技工说，「它们是格斯·汉密尔顿（Gus Hamilton）的。也许『归他所有』这个说法不算确切，因为格斯接手这块岩石之前，它们就已经在这儿了。反正格斯对它们得意得很，虽说有时候它们真能把他折腾得团团转。头一年，他绞尽脑汁想弄明白它们玩的是一种什么游戏，差点儿没把自己逼疯。」
 
 「游戏？」米克问，心里犯嘀咕，自己是不是被人耍了。
 

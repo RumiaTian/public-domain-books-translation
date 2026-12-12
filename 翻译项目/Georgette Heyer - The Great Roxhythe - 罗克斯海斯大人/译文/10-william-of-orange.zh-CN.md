@@ -22,8 +22,6 @@ Roderick was colder than ever. He returned King Charles’ ring to my lord.
 
 “多谢，两个钟头以前我就用过了，”罗德里克说。
 
----
-
 ===Original===
 “Then you must be very hungry,” sympathised my lord. “Allow me to cut you some of this quite excellent bacon!”
 
@@ -46,8 +44,6 @@ Roxhythe sighed.
 
 “我竟不知。”罗克斯海斯一脸郑重的关切。“闻之甚感不安。”
 
----
-
 ===Original===
 “You misunderstand me, sir. The Prince had intended to leave his room today, but since you are to have audience with him he deems it more prudent to allow De Witt’s spies to think him still unwell. If you will come to the Palace tonight at eight and ask for me, you will be taken to my rooms which are at some distance from the Prince’s. You understand that I am not suspect, so my guests may come unchallenged. I have already spoken of you to the Governor, Mynheer Van Ghent, and he is satisfied. You may trust me to smuggle you to the Prince his apartments.”
 
@@ -66,11 +62,9 @@ In spite of this nonchalance, Roxhythe was curious to see Prince William. He had
 
 “悉听尊便，”罗德里克欠身一礼，告辞而去。
 
-“倘若亲王的做派跟他手下人一个样，我这趟倒会有意思得很，”罗克斯海斯暗自思忖。“上帝的血，瞧这小公鸡端的那副架势，只怕够格给最虔诚的基督教君王陛下当随侍武官了。……一帮该死的清教徒，”他郁郁地补了一句。
+“倘若亲王的做派跟他手下人一个样，我这趟倒会有意思得很，”罗克斯海斯暗自思忖。“上帝的血，瞧这小公鸡端的那副架势，只怕够格给最虔诚的国王陛下当随侍武官了。……一帮该死的清教徒，”他郁郁地补了一句。
 
 尽管嘴上说得满不在乎，罗克斯海斯心里倒真想见识见识威廉亲王。他素来听说这是位才具不凡的后生，如今想来，倘若从罗德里克言谈之间探得的种种属实，这后生的才具必定雄劲得很，锋芒逼人。
-
----
 
 ===Original===
 At eight o’clock he presented himself at the Palace. He was conducted through the great hall, up the stairs, and along a corridor to a small, sparsely-furnished room.
@@ -94,8 +88,6 @@ The man withdrew.
 
 “只得请您等他回来再说，”罗德里克冷冰冰地说。
 
----
-
 ===Original===
 Roxhythe was shaken with silent laughter. Mr. Dart’s cordiality had dropped from him so suddenly.
 
@@ -117,8 +109,6 @@ My lord bent over the fire, warming his hands.
 爵爷俯身向火，烘着双手。
 
 “但愿您的面孔没有叫人瞧得太仔细，”罗德里克接着说。
-
----
 
 ===Original===
 Roxhythe always complained that Mr. Dart thought him a fool.
@@ -142,8 +132,6 @@ Roxhythe picked up his hat and gloves. Roderick nodded.
 
 罗克斯海斯拾起帽子和手套。罗德里克颔首。
 
----
-
 ===Original===
 “If you will follow me, please.”
 
@@ -165,8 +153,6 @@ Roderick was scornful.
 罗德里克满脸鄙夷。
 
 “爵爷尽可以把那玩意儿收起来。这里头不会有背信之事。”
-
----
 
 ===Original===
 “You relieve me,” said his lordship, still holding the pistol. “Lead on!”
@@ -190,8 +176,6 @@ Roderick seemed not to see. He spoke crossly to Roxhythe in Dutch.
 
 “你不该拖到这么晚才来，弗兰茨（Franz）。殿下要是睡下了，我便没法替你取手套，依我看他八成睡下了。等他发现手套还没补好，准得大为光火。……晚上好，范德吕斯莱特（Van Druyslet）！”
 
----
-
 ===Original===
 A good-natured voice laughed:
 
@@ -213,8 +197,6 @@ They went on down another passage, better-lighted, and not so narrow. A man was 
 “可不是。晚安。”
 
 两人又沿另一条过道前行，这条亮堂些，也不那么窄。走廊两侧的门扉当中，有一扇门外立着个人，倚在一张矮榻旁。罗克斯海斯攥紧了手里的枪。
-
----
 
 ===Original===
 The man came forward, eyeing Roxhythe curiously. He addressed himself to Dart.
@@ -238,8 +220,6 @@ Roxhythe bowed. Roderick opened the door, and they entered a large, well-lighted
 
 罗克斯海斯欠了欠身。罗德里克推开门，两人走进一间宽敞明亮的屋子。屋里空无一人，与宫中别处一样，陈设华美，却素净得近乎冷峻。
 
----
-
 ===Original===
 Roderick held out his hand.
 
@@ -261,8 +241,6 @@ Roxhythe handed it over, smiling.
 “莫非你以为我是来行刺亲王的？”
 
 “在下不冒险，先生，”罗德里克淡淡地说。他走到一幅厚重的帷幔前，一把拉开。“殿下顷刻便到。”说罢人已隐去。
-
----
 
 ===Original===
 My lord was again shaken with laughter.
@@ -286,8 +264,6 @@ There was not a sound anywhere; no movement, no sign of life; everything was eer
 
 四下里万籁俱寂；没有动静，没有生气；一切都静得瘆人。罗克斯海斯打了个寒噤。
 
----
-
 ===Original===
 “William of Orange has my sympathy,” he murmured.
 
@@ -309,8 +285,6 @@ My lord swept a low, court bow.
 爵爷深深一躬，行了个宫廷礼。
 
 “殿下！”
-
----
 
 ===Original===
 William spoke haltingly. His voice, even then, had a harsh timbre.
@@ -334,8 +308,6 @@ William inclined his head gravely. He spoke over his shoulder to Dart.
 
 威廉庄重地颔首，回头向达特吩咐。
 
----
-
 ===Original===
 “Rodrigue, you may leave me.”
 
@@ -357,8 +329,6 @@ Roderick frowned quickly.
 “不必了。海恩弗利特会送米洛·罗克斯海斯回你的房间去。我要你去。”
 
 “遵命，殿下。”罗德里克退了出去。
-
----
 
 ===Original===
 William brought his eyes back to Roxhythe. He continued to speak Dutch.
@@ -382,8 +352,6 @@ William brought his eyes back to Roxhythe. He continued to speak Dutch.
 
 “那里面便是那项提议，殿下，阿什利勋爵亲笔手书。”
 
----
-
 ===Original===
 The Prince looked up quickly.
 
@@ -405,8 +373,6 @@ William read on steadily. Not an eyelid flickered.
 他读的时候，罗克斯海斯端详着少年的脸，只等他神情稍变，泄露心事。
 
 威廉读得沉着平稳，连眼皮都不曾眨一下。
-
----
 
 ===Original===
 Roxhythe marvelled more and more at this extraordinary youth. He realised that here was a personality as strong as, or even stronger than his own master’s, and at the same time, totally dissimilar. William’s manner was almost repellent; he employed no wiles to attract; he rarely smiled. To Roxhythe he had been brusque to the point of rudeness, yet his lordship was conscious of an overwhelming magnetism. He could understand now how it was that William was so well served. Instinctively he felt that William had the strength of character that his uncle lacked. He felt, too, that William could inspire unlimited confidence, and he knew, without knowing why, that even he, cynic that he was, would trust him implicitly.
@@ -430,8 +396,6 @@ William looked at him thoughtfully.
 
 威廉沉思地望着他。
 
----
-
 ===Original===
 “I do not see what King Charles stands to gain by this,” he flicked the parchment.
 
@@ -454,8 +418,6 @@ Roxhythe was taken aback. He was not prepared for such ruthless perspicacity.
 
 “是啊，殿下，确无可能。可在这一注买卖里，吃亏更重的却是查理国王。”
 
----
-
 ===Original===
 For the first time William smiled.
 
@@ -476,9 +438,7 @@ William nodded. His eyes never left my lord’s face.
 
 威廉点了点头，目光始终不曾离开爵爷的脸。
 
-“事情是这样的，殿下：查理国王切望见他的外甥归居名正言顺之位，而非做一个国事囚犯。他对德·维特绝无好感，并想荷兰百姓对他亦复如此。他将助你推翻那班权势赫赫的大人老爷们，拥你为执政——倘若事有可能，甚至拥你为王。这应当不难。您是知道的，先生，民间对大议长渐生倦怠，又在低声念叨您的名字了。在鹿特丹，在米德尔堡（Middleburgh），在阿姆斯特丹，还有二十来座我不妨点名的城镇，拥戴您的心情极为炽烈。路易王是强得过了头的敌人，联省需要一位领袖。人们说，先生，您承袭了曾祖父的天才。您若能挣脱德·维特，在时机到来之际举起您的旗帜，民众必将望旗云集。贵族已站在您这一边，中产阶级一旦明白拯救系于您一身，自会追随。查理国王将助您逐出法国人，两下合力，路易必难抵挡。”
-
----
+“事情是这样的，殿下：查理国王切望见他的外甥归居名正言顺之位，而非做一个国事囚犯。他对德·维特绝无好感，并想荷兰百姓对他亦复如此。他将助你推翻那班权势赫赫的大人老爷们，拥你为执政——倘若事有可能，甚至拥你为王。这应当不难。您是知道的，殿下，民间对大议长渐生倦怠，又在低声念叨您的名字了。在鹿特丹，在米德尔堡（Middleburgh），在阿姆斯特丹，还有二十来座我不妨点名的城镇，拥戴您的心情极为炽烈。路易王是强得过了头的敌人，联省需要一位领袖。人们说，殿下，您承袭了曾祖父的天才。您若能挣脱德·维特，在时机到来之际举起您的旗帜，民众必将望旗云集。贵族已站在您这一边，中产阶级一旦明白拯救系于您一身，自会追随。查理国王将助您逐出法国人，两下合力，路易必难抵挡。”
 
 ===Original===
 “Yes,” interrupted the Prince. “And the price?”
@@ -502,8 +462,6 @@ William moved impatiently.
 
 “简而言之，殿下，是这样的：作为扶您归位的回报，陛下要求荷兰国家每年向他缴纳一笔款项，数额容后再议。自然，还要缔结一纸盟约。”
 
----
-
 ===Original===
 “I think that is not all,” said William. “What of that compact of which you spoke?”
 
@@ -524,9 +482,7 @@ William moved impatiently.
 
 “阿什利勋爵的信，殿下已经读过了。”
 
-“阿什利勋爵是站在国王一边的。……奇怪！莫非阿什利勋爵在暗地里另有算计？对这笔要献给查理国王的岁贡，他只字未提。”
-
----
+“阿什利勋爵是站在国王一边的。……奇怪！莫非阿什利勋爵自己还蒙在鼓里？对这笔要献给查理国王的岁贡，他只字未提。”
 
 ===Original===
 Roxhythe’s brain worked swiftly. It was very evident that William was no fool. He saw through the offer and he would see through all subterfuges, however glib. The only course was to be frank.
@@ -550,8 +506,6 @@ Roxhythe’s brain worked swiftly. It was very evident that William was no fool.
 
 “陛下的顾忌真可谓精细入微，”威廉说。“他绝不肯让英格兰去做法兰西的猫爪，却巴不得拿联省来当英格兰的猫爪。分别真是微妙啊，米洛。”
 
----
-
 ===Original===
 “Your Highness hardly states the case,” said Roxhythe gently. “There is no question of catspaw.”
 
@@ -573,8 +527,6 @@ William looked down at the paper beneath his tightly-clenched hand. All at once 
 威廉低头望着攥在自己手底下的纸页。刹那间他浑身僵直，眼里燃起火来。他开口了，语速极快，强压着满腔激愤。
 
 “查理国王的提议，无异于一场羞辱！他想收买我，要我把自己的国家卖给他——拿我的荣誉去作交易！他大错特错了，先生！他想拿路易来支吾其词，吓住我，吓住拿骚！哦，是啊！他的用意，我看得清清楚楚！他满心笃定，我是可以贿赂的，可以收买的，可以哄骗的！他想拿这些含糊的许诺来愚弄我”——他一拳砸在纸页上——“可我认得他！他愿听凭我调遣的那些军队——他要从我的国土上驱走的那位路易王！他当我是傻子，不知道他绝不敢开罪法国王么？呸！到头来打仗的是我！出钱装备我军队的是我！带兵挂帅的是我！万事都得我做，他却站在一旁，给我打气，拿他的花招和他的空头许诺来诓我！盟约？我闭着眼也能想见，米洛！一连串的闪躲遁词，其中只有一条明白无误！而那一条，便是要我年年向他纳贡！他当我是不足与较的孩童。他不识得拿骚！你说起我曾祖父的精神——我那位好舅舅认定我承袭了它。告诉他：他说得半点不差；拿骚的威廉对待他的提议，就是这样，就是这样！”威廉把那沓纸页撕了又撕。
-
----
 
 ===Original===
 “Highness, you misjudge His Majesty very grievously—”
@@ -598,8 +550,6 @@ The pale lips parted.
 
 苍白的嘴唇启开了。
 
----
-
 ===Original===
 “While I remain a prisoner King Charles cannot harm me. When I am Stadtholder he will not dare. There is Louis.”
 
@@ -621,8 +571,6 @@ William’s eyes flashed again.
 “倘若民意不愿呢？”
 
 威廉的眼睛又是一亮。
-
----
 
 ===Original===
 “Did you not assure me that they were ripe for my standard?”
@@ -646,8 +594,6 @@ William’s eyes flashed again.
 
 “那我就去学，米洛。”
 
----
-
 ===Original===
 “By bitter experience.”
 
@@ -669,8 +615,6 @@ There fell a long silence. It was useless to attempt further argument. The Princ
 “殿下，我以最大的诚意奉劝您，莫要这样轻率地回绝我家主上的提议。您该明白，您给自己定的是怎样一件办不到的事。您的国家将内部分裂，一部分人拥您，另一部分人拥大议长。还有法军压境；说不定，还有英军。您还是细想为好。”
 
 “我想过了。查理国王的要求办不到。我不是斯图亚特——我不能这般若无其事地出卖我的国家。米洛·罗克斯海斯，我求您莫再白费唇舌来劝我。您当我不曾收到过一模一样的提议么？我已思虑成熟，答复就在那里。”
-
----
 
 ===Original===
 Roxhythe rose.
@@ -694,8 +638,6 @@ William shook his head. He struck the hand-bell at his side.
 
 威廉摇了摇头，敲响手边的小铃。
 
----
-
 ===Original===
 Heenvliet appeared.
 
@@ -717,8 +659,6 @@ So he left William, Prince of Orange, seated in the high-backed chair, with the 
 “我并不绝望，殿下。请容我赞一句：殿下这份气节，令人敬佩。”
 
 就这样，他辞别了奥兰治的威廉——亲王端坐在高背椅里，脚边散着撕碎的纸页，一个孤独的身影，身躯孱弱，黑眼睛里却闪灼着百折不回的勇气之光，面前横着坚定不移的志向。
-
----
 
 ===Original===
 He knew that he had failed; he knew that the little princeling whom he had pitied—whom he still pitied—was one of the world’s great men; a prince who, one day, would have to be reckoned with; a prince who was not to be bought; a prince who was also an honest man.

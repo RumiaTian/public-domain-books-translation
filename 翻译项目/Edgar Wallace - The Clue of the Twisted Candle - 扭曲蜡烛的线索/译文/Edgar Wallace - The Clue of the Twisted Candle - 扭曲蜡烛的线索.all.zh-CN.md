@@ -901,9 +901,9 @@ Many were the stories which were told about this Greek with his Jove-like face, 
 In Albania they called him “Kara Rumo,” which meant “The Black Roman,” for no particular reason so far as anyone could judge, for his skin was as fair as a Saxon’s, and his close-cropped curls were almost golden.
 
 ===Chinese===
-她有一个未曾吐露的缘由。两年前，她在萨洛尼卡（Salonika）初识雷明顿·卡拉。当时她正随父亲游历巴尔干——那是这位著名考古学家此生最后一次游历——在美国领事（American Consul）举行的一次晚宴上，她遇见了这个注定要对她的性命产生如此影响的人。
+她有一个未曾吐露的缘由。两年前，她在萨洛尼卡（Salonika）初识雷明顿·卡拉。当时她正随父亲游历巴尔干——那是这位著名考古学家此生最后一次游历——在美国领事（American Consul）举行的一次晚宴上，她遇见了这个注定要对她的人生产生如此影响的人。
 
-关于这个长着一张朱庇特式面庞、仪表堂堂、富可敌国的希腊人，世间流传着许许多多的故事。据说他的母亲是一位美国淑女，被阿尔巴尼亚匪帮掳去，卖给一个阿尔巴尼亚酋长；那酋长爱上了她，为她的缘故改信了新教。他先后受教于耶鲁和牛津，人所共知他坐拥巨富，实际上是杜拉佐（Durazzo）城外四十英里一片山区里的土皇帝。他在那里君临一方，住着一座美轮美奂的宅邸——宅子由一位意大利建筑师督建，陈设装璜皆自世界各大奢华之都远道运来。
+关于这个长着一张朱庇特式面庞、仪表堂堂、富可敌国的希腊人，世间流传着许许多多的故事。据说他的母亲是一位美国淑女，被阿尔巴尼亚匪帮掳去，卖给一个阿尔巴尼亚酋长；那酋长爱上了她，为她的缘故改信了新教。他先后受教于耶鲁和牛津，人所共知他坐拥巨富，实际上是杜拉佐（Durazzo）城外四十英里一片山区里的土皇帝。他在那里君临一方，住着一座美轮美奂的宅邸——宅子由一位意大利建筑师督建，陈设装潢皆自世界各大奢华之都远道运来。
 
 在阿尔巴尼亚，人们叫他「卡拉·鲁莫」（Kara Rumo），意即「黑罗马人」；就旁人所能判断的而言，这称呼并无什么特别来由，因为他的皮肤白皙得像撒克逊人，剪得短短的鬈发近乎金黄。
 
@@ -953,7 +953,6 @@ The connection suddenly occurred to him, and yet Kara had not directly suggested
 
 「我去去就回，亲爱的。」他说着，吻了吻姑娘，大步跨进了黑暗里。
 
----
 ===Original===
 Kara sat back in the luxurious depths of his car, humming a little tune, as the driver picked his way cautiously over the uncertain road. The rain was still falling, and Kara had to rub the windows free of the mist which had gathered on them to discover where he was. From time to time he looked out as though he expected to see somebody, and then with a little smile he remembered that he had changed his original plan, and that he had fixed the waiting room of Lewes junction as his rendezvous.
 
@@ -1060,7 +1059,7 @@ Kara returned to the big limousine which had drawn up some distance from the sta
 
 「这条路我从前走过。」他信心十足地说。
 
-卡塔回到停在离车站不远处的豪华大桥车里。他用希腊语对司机交代了一两句，那人碰了碰帽檐致意。
+卡拉回到停在离车站不远处的豪华大轿车里。他用希腊语对司机交代了一两句，那人碰了碰帽檐致意。
 
 ## II / 二
 
@@ -1112,7 +1111,7 @@ Now he was tilted back in his office chair at an alarming angle, scowling at his
 ===Chinese===
 论相貌，T.X.给人极端年轻的印象：那张脸几乎是少年人的脸，唯有凑近细看，瞧见他眼角的细纹和那正派的嘴角，你才猜得到他年将四十。早年他也算得上半个诗人，出过一册薄薄的《林间歌谣》（*Woodland Lyrics*），到了今时今日，谁若提起这部旧作，足以叫他心头大不痛快。
 
-论做派，他圆通而有韧性；言辞间时不时会迸出些骇人听闻的奇谈，还享有过一项「殊荣」：曾因几封见了天日的信函，惹出一位前任内政大臣的考语——『可惜梅雷迪思先生对待自己的职位，竟没有拿出对一个公职人员所期许的郑重来。』
+论做派，他圆通而有韧性；言辞间时不时会迸出些骇人听闻的奇谈，还享有过一项「殊荣」：曾因几封见了天日的信函，惹出一位前任内政大臣的考语——「可惜梅雷迪思先生对待自己的职位，竟没有拿出对一个公职人员所期许的郑重来。」
 
 正如我所说，他的言语一旦受到莫大的刺激，便又激烈又古怪。他有个癖好，专爱用些陆上海底都无出处的字眼，拿最古里古怪的措辞来敷陈他的教导或训诫。
 
@@ -2090,7 +2089,7 @@ T. X. leant across the desk.
 
 「是啊。」卡拉说。
 
-T.X.隔着书桌探讨身来。
+T.X.隔着书桌探过身来。
 
 ===Original===
 "How did you know?" he snapped.
@@ -2638,7 +2637,7 @@ His voice was shaking with excitement.
 
 「在楼上后屋。」
 
-狱监跨出门去，左右张望。一辆灰色大桥车正从普林斯敦那头开上来。
+狱监跨出门去，左右张望。一辆灰色大轿车正从普林斯敦那头开上来。
 
 「把漆桶放下。」他说。
 
@@ -3160,7 +3159,7 @@ The estate revenues had increased very considerably. All the vanished author’s
 
 这桩小小支线的疑团既已解开，事情也就从这位年轻总监的脑子里翻了过去。恰巧那天早晨，他手头的公务便是料理约翰·莱克斯曼的遗产。
 
-那对夫妇失踪之后，他便接管了他们的财物。发现自己名列车克斯曼遗嘱的执行人之列，这并不叫他为难，因为他本就担任着那位太太一小份产业的受托人，而且是约翰·莱克斯曼婚前所立婚约的一造当事人。
+那对夫妇失踪之后，他便接管了他们的财物。发现自己名列莱克斯曼遗嘱的执行人之列，这并不叫他为难，因为他本就担任着那位太太一小份产业的受托人，而且是约翰·莱克斯曼婚前所立婚约的一造当事人。
 
 遗产的收益大大增加了。这位失踪作家的书全都销得空前地好；偏偏格蕾丝·莱克斯曼（Grace Lexman）还有一位姑母，极不知趣地一命归天，把相当可观的一笔财产留给她的「不幸的侄女」，这便更添重了执行人的担子。
 
@@ -3318,7 +3317,7 @@ T. X. regarded him scornfully.
 
 T.X.轻蔑地瞧着他。
 
-「你可真是一头可怜的瞎眼畜生，」他摇着头说，难道你不知道，了不起的罪犯从来不受理智欲望的驱使，也不为实实在在的好处所动？那个偷雇主的钱柜、只为给心上人买那枚她魂牵梦萦的二十五颗珍珠镶红宝石胸针的男人，图的不过是那一团暖意——被人高看一眼的人心里才有的那团满足。世上的罪案，大多数是人为着同一个缘由犯下的——他们想被人高看。瞧这位X医生，谋害了老婆，因为她是酒鬼加懒婆娘，而他不敢离了她，生怕街坊邻里对他的体面起疑。瞧另一位先生，把老婆们一个接一个害死在浴缸里，为的是撑住一份场面，赚得朋友同侪的敬重；天底下再没有什么话，比说他不体面更能一下子把他点得暴跳如雷的了。瞧这位大金融家，挪用了一百二十五万，不是因为缺钱，而是因为人人都仰望他。于是他必须营造高堂大厦，兴修水下游乐宫，必须圈占大片庄园——因为他巴望自己被人高看。
+「你可真是一头可怜的瞎眼畜生，」他摇着头说，「难道你不知道，了不起的罪犯从来不受物质欲望的驱使，也不为实实在在的好处所动？那个偷雇主的钱柜、只为给心上人买那枚她魂牵梦萦的二十五颗珍珠镶红宝石胸针的男人，图的不过是那一团暖意——被人高看一眼的人心里才有的那团满足。世上的罪案，大多数是人为着同一个缘由犯下的——他们想被人高看。瞧这位X医生，谋害了老婆，因为她是酒鬼加懒婆娘，而他不敢离了她，生怕街坊邻里对他的体面起疑。瞧另一位先生，把老婆们一个接一个害死在浴缸里，为的是撑住一份场面，赚得朋友同侪的敬重；天底下再没有什么话，比说他不体面更能一下子把他点得暴跳如雷的了。瞧这位大金融家，挪用了一百二十五万，不是因为缺钱，而是因为人人都仰望他。于是他必须营造高堂大厦，兴修水下游乐宫，必须圈占大片庄园——因为他巴望自己被人高看。」
 
 ===Original===
 Mansus sniffed again.
@@ -4512,7 +4511,7 @@ The big wooden door opened, revealing a second door and this Kara unbolted. She 
 ===Chinese===
 「你要带我去哪儿？」她问。
 
-「我要把你安全地看押起来。」他说，「总的说来，我想这件事最好还是交给警察去办。我先把你说进我的酒窖里锁起来，再出门去找一名警察。」
+「我要把你安全地看押起来。」他说，「总的说来，我想这件事最好还是交给警察去办。我先把你关进我的酒窖里锁起来，再出门去找一名警察。」
 
 厚重的木门打开，露出第二道门，卡拉把这道门的门闩拉开了。她注意到两道门都包着钢板：外门的钢板包在内侧，内门的钢板包在外侧。她来不及再细看什么，卡拉已把她推进了黑暗里。他啪的一声拧亮了灯。
 
@@ -4528,9 +4527,7 @@ She saw his face distorted with rage. She saw Kara transfigured with devilish an
 
 「我警告过你了。」他嘶声说道。
 
-她看见他的脸气得走了形。她看见卡拉因恶魔般的狂怒而变了相，看见那张英俊得近乎神明的脸直逼到她的脸上，涨红着，刻满怨毒和一种无从理解的可惜，随后她便失去了知觉，软软地晕倒在他怀里。
-
----
+她看见他的脸气得走了形。她看见卡拉因恶魔般的狂怒而变了相，看见那张英俊得近乎神明的脸直逼到她的脸上，涨红着，刻满怨毒和一种无从理解的恨意，随后她便失去了知觉，软软地晕倒在他怀里。
 
 ===Original===
 When she recovered consciousness she found herself lying on a plain stretcher bed. She sat up suddenly. Kara had gone and the door was closed. The cellar was dry and clean and its walls were enamelled white. Light was supplied by two electric lamps in the ceiling. There was a table and a chair and a small washstand, and air was evidently supplied through unseen ventilators. It was indeed a prison and no less, and in her first moments of panic she found herself wondering whether Kara had used this underground dungeon of his before for a similar purpose.
@@ -4606,7 +4603,7 @@ Superintendent Mansus had a little office in Scotland Yard proper, which, he com
 The maid gulped, nodded and started breathlessly upon a recital of her wrongs.
 
 ===Chinese===
-曼苏斯（Mansus）探长在苏格兰场（Scotland Yard）本部有一间小办公室。他常抱怨说，这地方与其说是一间私人办公房，不如说是一间候见室——警界里凡是闲得发慌的官员，都要到这里来消磨时光。霍兰德小姐遭遇那场惊人奇遇的当天下午，「D」分区（“D” Division）的一名便衣把一位吓得魂不附体的女仆带进了曼苏斯先生的房间：她话多，泪多，悔罪悔得死去活来。对一个有二十年资历的警官来说，这种情绪并不算陌生，曼苏斯先生不为所动。
+曼苏斯（Mansus）探长在苏格兰场（Scotland Yard）本部有一间小办公室。他常抱怨说，这地方与其说是一间私人办公房，不如说是一间候见室——警界里凡是闲得发慌的官员，都要到这里来消磨时光。霍兰德小姐遭遇那场惊人奇遇的当天下午，「D」分区（D Division）的一名便衣把一位吓得魂不附体的女仆带进了曼苏斯先生的房间：她话多，泪多，悔罪悔得死去活来。对一个有二十年资历的警官来说，这种情绪并不算陌生，曼苏斯先生不为所动。
 
 「劳您驾先把嘴闭上，」他说，把天生的斯文与职业的俚俗熔作一炉，「再劳驾回答几个问题，我就能替你省去许多麻烦。你从前是巴塞洛缪夫人的贴身女仆，对不对？」
 
@@ -4630,7 +4627,7 @@ In three minutes Mansus was with T. X. and had reduced the girl’s incoherence 
 
 曼苏斯猛一摆头。
 
-「把她带到下面的拘留室去。」他简短地说。她们把她带了下去——一个哭哭啼啼、可怜巴巴的业余女贼形象。
+「把她带到下面的拘留室去。」他简短地说。他们把她带了下去——一个哭哭啼啼、可怜巴巴的业余女贼形象。
 
 不出三分钟，曼苏斯已到了T.X.跟前，把姑娘颠三倒四的话头理出了个大概。
 
@@ -5196,7 +5193,7 @@ The embarrassed Fisher grinned.
 
 那人把脸直凑过来。
 
-「你看见我胡子里的那些白头发了吗？」
+「你看见我胡子里的那些白须了吗？」
 
 局促不安的费希尔咧嘴笑了笑。
 
@@ -6304,7 +6301,7 @@ The inquest on the murdered man which the Assistant Commissioner attended produc
 ===Chinese===
 尽管过问寻常凶案并非他的分内之事——何况这案子也很难当「寻常」二字——但把他在这保险柜里发现的一只做工极精致的鼻烟壶归还原主巴塞洛缪夫人（Lady Bartholomew），却正是他这个部门职分中一桩特别的差事。
 
-在他的文件里查出了一些信函，把卡拉扮演的角色挑明了。他虽然算不上个下三滥的敲诈者，却把东西攥着不放——不仅有巴塞洛缪夫人的这一件财物，还有查获的另外几样东西；其用意看来别无其他，只在于逼迫某些方面日后对他的图谋施加重影响。
+在他的文件里查出了一些信函，把卡拉扮演的角色挑明了。他虽然算不上个下三滥的敲诈者，却把东西攥着不放——不仅有巴塞洛缪夫人的这一件财物，还有查获的另外几样东西；其用意看来别无其他，只在于逼迫某些方面日后对他的图谋施加重大影响。
 
 助理警务总监出席了对死者的死因研讯，研讯没有提出任何像样的证据；验尸官裁定「死于一名或数名不明身份者之手」，原也在意料之中。
 
@@ -7066,7 +7063,7 @@ T. X. had not troubled himself greatly about Kara’s private papers but had han
 
 第二天，T.X.被召到内政部（Home Office）去，一路上打定了主意，准备挨一顿天翻地覆的臭骂。谁知那位内政大臣——一位肥头大耳、可敬可佩、逮着任何由头都要演讲一番的先生——接待他时竟异乎寻常地和气。
 
-「我把你请了来，梅雷迪思先生，」他说，「是为了那个不幸的希腊人的事。他的私人文件我已全部查验过了，该翻译的翻译，该破译的破译——想必备你知道，他的日记和许多通信用的都是密码，非得请专家出面不可。」
+「我把你请了来，梅雷迪思先生，」他说，「是为了那个不幸的希腊人的事。他的私人文件我已全部查验过了，该翻译的翻译，该破译的破译——想必你知道，他的日记和许多通信用的都是密码，非得请专家出面不可。」
 
 T.X.原本没在卡拉的私人文件上多费心思，只遵照指示，把它们移交给了主管当局。
 
@@ -8132,6 +8129,8 @@ T. X. waited up very late that night and at twelve o’clock his patience was re
 > “No. 847. Yours 63952 of yesterday’s date. Begins. Hussein Effendi a prosperous merchant of this city left for Italy to place his daughter in convent Marie Theressa, Florence Hussein being Christian. He goes on to Paris. Apply Ralli Theokritis et Cie., Rue de l’Opera. Ends.”
 
 ===Chinese===
+---
+
 这天夜里T.X.一直熬到很晚，到十二点钟，他的耐心得了报偿——外交部的信差给他送来一封电报。电报是拍给首席秘书的，全文如下：
 
 > 「第 847 号。复贵方昨日 63952 号电。开始。侯赛因·埃芬迪，本市殷实商人，已赴意大利，因其为基督徒，送其女入佛罗伦萨玛丽·特蕾莎女修道院（convent Marie Theressa）寄读。此人续赴巴黎。请洽拉利·塞奥克雷蒂斯公司（Ralli Theokritis et Cie.），歌剧院街（Rue de l'Opera）。完毕。」
@@ -8429,7 +8428,7 @@ He looked tired, but returned the Commissioner’s greeting with a cheerful mien
 “In the possession of most of you are the vital facts concerning this man. You know the type of man he was, you have instances of his terrible ruthlessness, you know that he was a blot upon God’s earth, a vicious wicked ego, seeking the gratification of that strange bloodlust and pain-lust, which is to be found in so few criminals.”
 
 ===Chinese===
-「诸位想必都知道，我是个写小说的，那些小说的成败，全系于罪案疑团的编织与拆解。承蒙总监美言，已向诸位讲过：我的小说并不只是单纯追逐刺激，我在那些故事里，还力求摆出一些冷僻却并非不可能的情境，并尽我所能运用机杼，为这些难题给出一个不但令普通话者、也令警务行家都能首肯的解答。
+「诸位想必都知道，我是个写小说的，那些小说的成败，全系于罪案疑团的编织与拆解。承蒙总监美言，已向诸位讲过：我的小说并不只是单纯追逐刺激，我在那些故事里，还力求摆出一些冷僻却并非不可能的情境，并尽我所能运用机杼，为这些难题给出一个不但令普通读者、也令警务行家都能首肯的解答。
 
 「我早年并不曾把自己的作品看得多么郑重，实实在在只追求刺激的场面与情节；如今回首，我才看出，在那份当年貌似无所用心的营生底下，竟埋着一套近乎治学功课的东西。
 
@@ -8664,7 +8663,7 @@ John Lexman shuddered and closed his eyes.
 “He leant forward, his elbows on his knees, his clenched fist under his chin﻿—how well I can see him!﻿—and stared at me.
 
 ===Chinese===
-「『她做了什么？』他说，眼睛不离那烟圈——他的每一个眼神、每一个手势、他声音的每一种腔调，我到死都记得。『嗐，她把我这样的男人所能受的，都受全了。她叫我自觉渺小。在她回绝我之前，莱克斯曼，整个世界都伏在我脚下。我为所欲为；我小指头一弯，人人争相趋奉。而同她的那一遭，把我折断了。哦，别以为，』他赶忙接下去，『我是为情所碎。我从不曾怎样爱她，那不过是一阵过眼的欲情，可她杀了我的自信。打那以后，每逢我的事体临到紧要关头，每逢我最需要那份大派头、大把握来压场通关节，每当我对自己、对我的能力、对我的计划最有把握的时候，这该死的丫头的影子便浮上来，我便觉出那一霎的气馁，那一记败绩的记忆——而成败之别，正悬在这一线上。
+「『她做了什么？』他说，眼睛不离那烟圈——他的每一个眼神、每一个手势、他声音的每一种腔调，我到死都记得。『嗐，她把一个女人能对我这样的男人做的事，都做绝了。她叫我自觉渺小。在她回绝我之前，莱克斯曼，整个世界都伏在我脚下。我为所欲为；我小指头一弯，人人争相趋奉。而同她的那一遭，把我折断了。哦，别以为，』他赶忙接下去，『我是为情所碎。我从不曾怎样爱她，那不过是一阵过眼的欲情，可她杀了我的自信。打那以后，每逢我的事体临到紧要关头，每逢我最需要那份大派头、大把握来压场通关节，每当我对自己、对我的能力、对我的计划最有把握的时候，这该死的丫头的影子便浮上来，我便觉出那一霎的气馁，那一记败绩的记忆——而成败之别，正悬在这一线上。
 
 「『我恨过她，如今恨意未消，』他切齿说道，『她若死了，我只会恨得更深：因为她将永远不曾被摧折，要千秋万世胁迫我的思想、糟蹋我的计划。』
 
@@ -8798,7 +8797,7 @@ After a while Lexman resumed his story.
 “ ‘This daughter of mine will show us the way,’ he said, ‘I do not know this part of the country﻿—she knows it too well.’
 
 ===Chinese===
-「他抓住铁链——那链子相当长——在手臂上绕了两匝，把小臂横抵在大腿上稳住，猛然一拧。链子「咔」地一声干脆断开。他抓住我的肩膀，把我拽了起来。『把链子缠在腰上，埃芬迪（Effendi）。』他说着，从腰带上抽出一把左轮手枪，递到我手里。」
+「他抓住铁链——那链子相当长——在手臂上绕了两匝，把小臂横抵在大腿上稳住，猛然一拧。链子『咔』地一声干脆断开。他抓住我的肩膀，把我拽了起来。『把链子缠在腰上，埃芬迪（Effendi）。』他说着，从腰带上抽出一把左轮手枪，递到我手里。」
 
 「『回到杜拉佐之前，兴许用得着它。』他说。他那条腰带上当真插满了兵器——除了我接过的这一把，我还看见三把左轮手枪——他显然是有备而来，专候麻烦的。我们从地牢里出来，走进了外面那个气息清新的世界。」
 
@@ -8872,7 +8871,7 @@ After a while Lexman resumed his story.
 ===Chinese===
 「我把文章连同加瑟科尔的一张名片寄给了《泰晤士报》（The Times），你们知道，它登出来了。第二步，是在切尔西（Chelsea）与苏格兰场（Scotland Yard）之间找一处合适的落脚点。我运气不错，租到一套带家具的公寓——房主正要赴法国南部住三个月。我预付了房租；由于我丢开了为撑起加瑟科尔这个角色而装出的种种怪癖，想必给房主留下了很好的印象，他连保人也没要就租给了我。」
 
-「我叫人做了几套新衣裳，不是在伦敦做的，」他微微一笑，「是在曼彻斯特（Manchester）做的。我又把自己尽量拾掇利落，免得日后被人认出来。等这些都在公寓里备齐，我择定了日子。当天上午，我先把两口装着我大部分随身衣物的大衣箱，送去了大米德兰旅馆（Great Midland Hotel）。」
+「我叫人做了几套新衣裳，不是在伦敦做的，」他微微一笑，「是在曼彻斯特（Manchester）做的。我又把自己尽量拾掇利落，免得日后被人认出来。等这些都在公寓里备齐，我择定了日子。当天上午，我先把两口装着我大部分随身衣物的大衣箱，送去了大米德兰饭店（Great Midland Hotel）。」
 
 「下午我到卡多根广场（Cadogan Square）去，在左近徘徊，直到望见卡拉驱车出门。那是我离开阿尔巴尼亚之后头一回见到他，我使出了全部的自制力，才按捺住自己，没有当街扑上去，用双手把他撕烂。」
 
@@ -8995,13 +8994,13 @@ Presently John Lexman went on.
 “There, gentlemen, is my story!” He threw out his arms.
 
 ===Chinese===
-「为了把不在场证明钉得死死的，我拿定主意缠住费希尔说话，这也容易得很，因为他显然没有看见我留在楼下桌上的那只信封。没等多久，忽听「哐啷」一声脆响——钢闩落进了闩槽。在热气的作用下，蜡烛弯得比我想的还快。我问费希尔那声响是什么意思，他解释了一番。我一边说着话，一面走下楼去。到斯隆广场（Sloane Square）我找到一辆马车，回到寓所。大衣底下，我已穿好了半身夜礼服。」
+「为了把不在场证明钉得死死的，我拿定主意缠住费希尔说话，这也容易得很，因为他显然没有看见我留在楼下桌上的那只信封。没等多久，忽听『哐啷』一声脆响——钢闩落进了闩槽。在热气的作用下，蜡烛弯得比我想的还快。我问费希尔那声响是什么意思，他解释了一番。我一边说着话，一面走下楼去。到斯隆广场（Sloane Square）我找到一辆马车，回到寓所。大衣底下，我已穿好了半身夜礼服。」
 
-「进公寓的门十分钟，我出来时已是个下巴刮得溜光的城中闲人，同当晚在哪家大杂耍剧场的回廊里闲逛的千百个看客毫无二致。我从维多利亚街径直驱车去了苏格兰场。本该正当诸位与我说话的时候，第二支蜡烛偏偏弯折、警报偏偏在我正坐着的这间办公室里响起来——这不过是个巧合罢了。」
+「进公寓的门十分钟，我出来时已是个下巴刮得溜光的城中闲人，同当晚在哪家大杂耍剧场的回廊里闲逛的千百个看客毫无二致。我从维多利亚街径直驱车去了苏格兰场。正当我和诸位说话的时候，第二支蜡烛偏偏弯折、警报偏偏在我正坐着的这间办公室里响起来——这不过是个巧合罢了。」
 
 「我向诸位郑重担保，直到曼苏斯先生（Mr. Mansus）开口之前，我压根没有疑心那铃声的来由。」
 
-「诸位，这就是我的故事！」他摊开双臂。」
+「诸位，这就是我的故事！」他摊开双臂。
 
 ===Original===
 “You may do with me as you will. Kara was a murderer, dyed a hundred times in innocent blood. I have done all that I set myself to do﻿—that and no more﻿—that and no less. I had thought to go away to America, but the nearer the day of my departure approached, the more vivid became the memory of the plans which she and I had formed, my girl﻿ ﻿… my poor martyred girl!”

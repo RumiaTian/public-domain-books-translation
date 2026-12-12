@@ -121,8 +121,8 @@ As I said this I felt something in the breast-pocket of his jacket, and drew it 
 ===Chinese===
 > 「布里斯托尔 1820 年 4 月 20 日
 > 「俺心爱的汤姆
-> 「俺匆匆给你写这几行字 俺不愿意你去捕鲸 去南边那片海里 别去 亲爱的汤姆 要不俺兴许再也见不着你了 因为俺总做关于你的噩梦 亲爱的汤姆 俺心里害怕 所以别去 俺亲爱的汤姆 你回来吧 另找条船去美国 孩子还是老样子好好的 就是想他爹 又长了颗新牙 俺想你可不该去捕鲸 哦 亲爱的汤姆 * * * 出海的工钱总比俺在纽约挣的多 还是上那边去好 俺想干脆去那边过日子 因为美国给的工钱多 哦 回来吧俺亲爱的汤姆 带上俺和孩子去美国 咱们一家在一块儿活着 相亲相爱 死也死在一块儿
-> 「爱你的妻子 波莉·里德（Polley Reed）
+> 「俺匆匆给你写这几行字 俺不愿意你去捕鲸 去南边那片海里 别去 亲爱的汤姆 要不俺兴许再也见不着你了 因为俺总做关于你的噩梦 亲爱的汤姆 俺心里害怕 所以别去 俺亲爱的汤姆 你回来吧 另找条船去美国 孩子还是老样子好好的 就是想他爹 又长了颗新牙 俺想你可不该去捕鲸 哦 亲爱的汤姆 * * * 海里 因为纽约的工钱高 还是上那边去好 俺想干脆去那边过日子 因为美国给的工钱多 哦 回来吧俺亲爱的汤姆 带上俺和孩子去美国 咱们一家在一块儿活着 相亲相爱 死也死在一块儿
+> 「爱你的妻子 波莉·里德（Polley Reed）」
 
 ===Original===
 I began to read this, but there came a lump in my throat, and I had to stop. Agnew leaned on my shoulder, and we both read it in silence. He rubbed the back of his hand over his eyes and drew a long breath. Then he walked away for a little distance, and I put the letter carefully away in my own pocketbook. After a little while Agnew came back.

@@ -7,7 +7,7 @@ Blood-red placards, hoarse newsboys, overwhelming headlines, and column after co
 ===Chinese===
 次日，血红的招贴、喊哑嗓子的报童、遮天蔽日的大标题、一栏接一栏的铅字，向世人宣告四义士离落网曾有何等之近。火车上的男人们俯身向前，报纸摊在膝头，讲说着假如自己处在《传声筒报》主编的位置会如何处置。人们不再谈战争、饥荒、旱情、车祸、议会和寻常巷陌的凶杀，好把心思集中在眼下这个题目上：四义士会不会履行诺言，明日便取外交大臣性命？再没有别的可谈。这是一桩一个月前就预告了的谋杀，除非天有不测，明天就要付诸实行。无怪乎伦敦各报把大半版面用来议论特里的到来与他的再度落网。
 
-「……实在叫人难以理解，」《电讯报》（*Telegram*）说，「某些与一家耸人听闻的便士同行有关联的记者，既然恶徒已在掌中，何以竟放任其自由离去，任其向一位伟大政治家实施邪恶图谋，而此公之无出其右的……我们之所以说『如果』，是因为不幸，在这个新闻廉价的年代，凡出自好耸动的报纸之至圣所的每一个故事，都不能照它自命的账面价值全盘接受；所以，倘若果如其言，这伙亡命之徒昨夜当真造访了某同行报馆……」
+「……实在叫人难以理解，」《电讯报》（*Telegram*）说，「某些与一家耸人听闻的半便士同行有关联的记者，既然恶徒已在掌中，何以竟放任其自由离去，任其向一位伟大政治家实施邪恶图谋，而此公之无出其右的……我们之所以说『如果』，是因为不幸，在这个新闻廉价的年代，凡出自好耸动的报纸之至圣所的每一个故事，都不能照它自命的账面价值全盘接受；所以，倘若果如其言，这伙亡命之徒昨夜当真造访了某同行报馆……」
 
 ===Original===
 At noonday Scotland Yard circulated broadcast a hastily printed sheet:
@@ -31,7 +31,7 @@ From which may be gathered that, acting on the information furnished by the edit
 Sir Philip Ramon, sitting writing in his study at Portland Place, found a difficulty in keeping his mind upon the letter that lay before him. It was a letter addressed to his agent at Branfell, the huge estate over which he, in the years when he was out of office, played squire. Neither wife nor chick nor child had Sir Philip. “… if by any chance these men succeed in carrying out their purpose I have made ample provision not only for yourself but for all who have rendered me faithful service,” he wrote﻿—from which may be gathered the tenor of his letter.
 
 ===Chinese===
-由此可见，凭着主编及其助手凌晨两点提供的情报，直通西班牙的海底电缆忙了个不亦乐乎；马德里的要人们被从床上唤起，档案局格子间里的记录被重新拼合成特里的履历，供一位干劲十足的警察总监参详。
+由此可见，凭着主编及其助手凌晨两点提供的情报，直通西班牙的海底电缆忙了个不亦乐乎；马德里的要人们被从床上唤起，公共事务局格子间里的记录被重新拼合成特里的履历，供一位干劲十足的警察总监参详。
 
 菲利普·拉蒙爵士坐在波特兰街的书房里写信，却难以把心思收在眼前这封上。信是写给他在布兰费尔（Branfell）的地产经纪人的——他赋闲在野的那几年，就在那片广袤的庄园上做乡绅。菲利普爵士无妻无子，也无雏。「……倘若这些人万一得遂其愿，我已备下充裕的安排，不独为你，也为所有忠心侍奉过我的人。」他如此写道——信的基调，由此可知。
 
@@ -111,7 +111,7 @@ So the foreign secretary drove off to Downing Street in something remarkably lik
 
 「不想催您，先生，」他说，「可是——」
 
-外交大臣就这样驱车前往唐宁街，那架势分明是一肚皮脾气。他不惯被人催，被人管，被人呼来喝去。看见马车两侧如今已看熟了的自行车手，每隔几码就认出一个站在人行道上赏风景的分明是便衣警察，已经够叫他恼火；待到了唐宁街，发现除他自己的车外一切车辆不得通行，一大群猎奇看客聚着为他的进场欢呼，他生平常一遭尝到了那种滋味——屈辱。
+外交大臣就这样驱车前往唐宁街，那架势分明是一肚皮脾气。他不惯被人催，被人管，被人呼来喝去。看见马车两侧如今已看熟了的自行车手，每隔几码就认出一个站在人行道上赏风景的分明是便衣警察，已经够叫他恼火；待到了唐宁街，发现除他自己的车外一切车辆不得通行，一大群猎奇看客聚着为他的进场欢呼，他生平头一遭尝到了那种滋味——屈辱。
 
 ===Original===
 He found his secretary waiting in his private office with the rough draft of the speech that was to introduce the second reading of the Extradition Bill.
@@ -169,7 +169,6 @@ Sir Philip frowned. “They will keep their promise,” he said shortly, for the
 
 菲利普爵士皱眉。「他们会履行诺言的。」他简短地说——秘书这一声「不然呢」，往他心里送进一股寒意，他自己也说不清来路。
 
----
 ===Original===
 In the top room in the workshop at Carnaby Street, Thery, subdued, sullen, fearful, sat facing the three.
 
@@ -344,7 +343,6 @@ Thery shook his head.
 
 「但愿上帝保佑我们成功。」曼弗雷德又庄重地补了一句，特里直勾勾盯着这个怪人，全然呆了。
 
----
 ===Original===
 Superintendent Falmouth reported to the commissioner that afternoon that all arrangements were now complete for the protection of the threatened minister.
 

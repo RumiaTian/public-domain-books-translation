@@ -70,11 +70,10 @@ So he settled in and made the best of it and didn’t even bother to count off t
 
 He counted on no miracle.
 ===Chinese===
-于是他安顿下来，随遇而安，连日子都懒得数。因为他知道自己等着他的是什么。
+
+于是他安顿下来，随遇而安，连日子都懒得数。因为他知道等着自己的是什么。
 
 他不指望任何奇迹。
-
----
 
 ===Original===
 The miracle he had not counted on came late one afternoon as he sat, cross-legged, sorting out his latest haul of priceless diamonds.
@@ -125,9 +124,10 @@ For the sort of answer it had given was foolishness. Of course it was the ship. 
 
 “All right, then,” said Sherwood. “If you want it that way, it’s okay with me. Can you take me out of here? My radio is broken and my ship disabled.”
 ===Chinese===
+
 因为它给出的这种回答实在蠢。它当然是这艘船。是船里的什么人，正通过船壳上的扩音器跟他说话。
 
-「我说过了，」飞船说，「我就是飞船。」
+「我说过了，」「飞船」说，「我就是飞船。」
 
 「可明明有人在跟我说话。」
 
@@ -144,7 +144,8 @@ Sherwood hesitated for a moment, and then he told who he was, quite truthfully. 
 
 “Yes,” said Sherwood. “There were certain circumstances.”
 ===Chinese===
-「或许可以，」飞船说，「告诉我你是谁。」
+
+「或许可以，」「飞船」说，「告诉我你是谁。」
 
 舍伍德迟疑了片刻，然后如实报上了自己的身份。因为他突然想到，这艘船和他本人一样，也是个亡命之徒。它没有任何标志，而所有的船都必须有标志。
 
@@ -161,6 +162,7 @@ Sherwood hesitated for a moment, and then he told who he was, quite truthfully. 
 
 “Just anywhere,” said Sherwood. “I have no preference.”
 ===Chinese===
+
 「也没人知道你在哪儿？没人在找你？」
 
 「他们上哪儿找去？」舍伍德反问。
@@ -168,8 +170,6 @@ Sherwood hesitated for a moment, and then he told who he was, quite truthfully. 
 「你想去哪儿？」
 
 「随便哪儿都行，」舍伍德说，「我没有偏好。」
-
----
 
 ===Original===
 For even if they should land him somewhere where he had no wish to be, he still would have a running chance. On this planet he had no chance at all.
@@ -180,9 +180,10 @@ A hatch came open in the hull and a ladder began running out.
 
 “Just a second,” Sherwood shouted. “I’ll be right there.”
 ===Chinese===
+
 因为就算他们把他放在某个他不想去的地方，他总还有一线逃遁的机会。在这颗星球上，他可一点机会都没有。
 
-「好吧，」飞船说，「你可以上来了。」
+「好吧，」「飞船」说，「你可以上来了。」
 
 船壳上一扇舱门打开，一具舷梯伸了出来。
 
@@ -250,15 +251,16 @@ He stopped to stare at the emptiness and behind him the retracting ladder rumble
 
 “You do not understand,” said the Ship. “There is no need of anyone. I am myself. I am intelligent. I am part machine, part human. Rather, perhaps, at one time I was. I have thought, in recent years, the two of us have merged so we’re neither human nor machine, but something new entirely.”
 ===Chinese===
-「你已经找到我了，」飞船说，「你正站在我身体里。」
+
+「你已经找到我了，」「飞船」说，「你正站在我身体里。」
 
 「你是说……」
 
-「我说过了，」飞船说，「我说过我就是飞船。我本来就是。」
+「我说过了，」「飞船」说，「我说过我就是飞船。我本来就是。」
 
 「可没有人……」
 
-「你不明白，」飞船说，「不需要任何人。我就是我自己。我是有智能的。我一部分是机器，一部分是人。或者不如说，从前是这样。近年我常常想，我们两个已经融为一体，既不是人，也不是机器，而是某种全新的东西。」
+「你不明白，」「飞船」说，「不需要任何人。我就是我自己。我是有智能的。我一部分是机器，一部分是人。或者不如说，从前是这样。近年我常常想，我们两个已经融为一体，既不是人，也不是机器，而是某种全新的东西。」
 
 ===Original===
 “You’re kidding me,” said Sherwood, beginning to get frightened. “There can’t be such a thing.”
@@ -273,9 +275,10 @@ He stopped to stare at the emptiness and behind him the retracting ladder rumble
 
 “Of course it is,” the Ship told him. “You expected thrust. There was no thrust. We simply lifted.”
 ===Chinese===
+
 「你别拿我开涮了，」舍伍德说，心里开始发毛，「不可能有这种东西。」
 
-「想想看，」飞船说，「有一个人，辛苦多年造出了我，而就在完工之际，他发现死亡正在步步逼近……」
+「想想看，」「飞船」说，「有一个人，辛苦多年造出了我，而就在完工之际，他发现死亡正在步步逼近……」
 
 「放我出去！」舍伍德大叫，「放我出去！我不要被救。我不要……」
 
@@ -283,9 +286,7 @@ He stopped to stare at the emptiness and behind him the retracting ladder rumble
 
 「外层空间！不可能！这不可能！」
 
-「当然可能，」飞船告诉他，「你以为会有推力。没有推力。我们是直接浮起来的。」
-
----
+「当然可能，」「飞船」告诉他，「你以为会有推力。没有推力。我们是直接浮起来的。」
 
 ===Original===
 “No ship,” insisted Sherwood, “can get off a planet.﻿ ﻿…”
@@ -313,11 +314,12 @@ He stopped to stare at the emptiness and behind him the retracting ladder rumble
 
 “He built me, long ago, as a ship which would respond, not to the pushing of a lever or the pressing of a button, but to the mental commands of the man who drove me. I was to become, in effect, an extension of that man. There was a helmet that the man would wear and he’d think into the helmet.”
 ===Chinese===
+
 「你刚才说的那个人，」舍伍德说，「那个快要死的人……」
 
-「他是我的一部分，」飞船说，「如果你非要把他想成一个独立的个体，那么，此刻正是他在对你说话。因为当我说『我』，我指的是我们两个，我们已经融为一体。」
+「他是我的一部分，」「飞船」说，「如果你非要把他想成一个独立的个体，那么，此刻正是他在对你说话。因为当我说『我』，我指的是我们两个，我们已经融为一体。」
 
-「我听不懂，」舍伍德对飞船说，惊慌又涌了上来。
+「我听不懂，」舍伍德对「飞船」说，惊慌又涌了上来。
 
 「很久以前，他造出了我，一艘不靠扳杆、不靠按钮，而是听命于驾驶者意念指挥的船。实际上，我将成为那个人的延伸。有一顶头盔，那个人戴上它，把自己的念头输进头盔里。」
 
@@ -347,9 +349,10 @@ Sherwood stood without saying anything. In the silence he was listening for some
 
 “Happy,” he said. “Where would you have found happiness? What’s the point of all this?”
 ===Chinese===
+
 「不，」舍伍德厌恶地说，已经猜到了下文，「不，他没干那个。」
 
-「那是出于仁慈，」飞船说，「那是他自己求的。是他自己安排妥当的。他只是舍弃了自己的躯体。那具躯体已是行将就木的无用空壳。把船改成容纳一颗人脑、而非一整颗头颅，不过是些小改动。而他一直很快乐。我们两个一直都很快乐。」
+「那是出于仁慈，」「飞船」说，「那是他自己求的。是他自己安排妥当的。他只是舍弃了自己的躯体。那具躯体已是行将就木的无用空壳。把船改成容纳一颗人脑、而非一整颗头颅，不过是些小改动。而他一直很快乐。我们两个一直都很快乐。」
 
 舍伍德一言不发地站着。寂静中，他侧耳捕捉某种声响，任何细小的咔嗒或嗡鸣，任何能表明这艘船正在运转的东西。可什么声音都没有，也感觉不到丝毫动静。
 
@@ -366,17 +369,16 @@ Sherwood stood and thought about it﻿—the endless voyaging through space with
 
 If he had had a choice, he told himself, he’d stayed back on the planet. But since he was here, he’d have to make the best of it. And there were, he admitted to himself, certain advantages and certain possibilities that needed further thought.
 ===Chinese===
-「这个嘛，」飞船郑重地说，「就不太好解释了。」
+
+「这个嘛，」「飞船」郑重地说，「就不太好解释了。」
 
 舍伍德站在那里，想着这件事——没有躯体、无尽地航行于太空——连同躯体的全部欲望、全部便利、全部能力，都永远失去了。
 
-「你什么都不用怕，」飞船说，「不必担心。我们为你备了一间舱房。就在走廊那头，左手第一扇门。」
+「你什么都不用怕，」「飞船」说，「不必担心。我们为你备了一间舱房。就在走廊那头，左手第一扇门。」
 
 「多谢了，」舍伍德说，尽管他仍旧紧张。
 
 他对自己说，要是有得选，他宁愿留在下面那颗星球上。可既然已经在这儿了，就只能往好里过。而且他暗自承认，这里头有些好处、有些可能，值得再细细思量。
-
----
 
 ===Original===
 He went down the corridor and pushed on the door. It opened on the cabin. For a spaceship it looked comfortable enough. A little cramped, of course, but then all cabins were. Space is at a premium on any sort of ship.
@@ -436,13 +438,12 @@ There must be a way to get the Ship, he told himself. There had to be a way to g
 
 He could buy another ship, of course; with the diamonds in the sacking he could buy a fleet of ships. But this was the one he wanted.
 ===Chinese===
+
 是啊，他想，有这么一艘船可真不赖。多半，整个太空里没有一样东西在速度和机动性上比得上它。哪天他要是得跑路，也没有任何东西追得上它。它显然能在任何地方降落。它多半还能自我修复，因为「飞船」说起过重新设计和重建自己。想到自己不久前的处境仍历历在目，这一点颇让人安心。
 
 一定有办法把这艘「飞船」弄到手，他对自己说。一定得有办法。这正是他需要的东西。
 
 当然，他可以另买一艘船；用袋里这些钻石，他买得起一整支船队。可他想要的，偏偏是这一艘。
-
----
 
 ===Original===
 Maybe it had been pure luck this Ship had picked him up. For any other legal ship would probably turn him over to the authorities at its next port of call, but this Ship didn’t seem to mind who he was or what his record might be. Any other ship that was not entirely legal would have grabbed off, not only the diamonds that he had but his discovery of the diamond field. But this particular Ship had no concern with diamonds.
@@ -453,9 +454,10 @@ Although perhaps it had not meant too much to that old man who was about to die.
 
 How many years, he wondered, had it been since that old man had translated himself into something else than human? A hundred? Five hundred? Perhaps even more than that.
 ===Chinese===
+
 「飞船」搭救他，也许纯属运气。因为换作任何别的合法船只，多半会在下一个停靠港把他移交给当局，可这艘「飞船」似乎不在乎他是谁、有过什么案底。换作任何别的来路不正的船，不但会抢走他身上的钻石，连他发现的钻石矿也会一并夺去。可偏偏这艘「飞船」对钻石毫无兴趣。
 
-多妙的组合，他想。一颗人脑和一艘宇宙飞船绑在一起，绑得这么紧，连各自的身分都融成了一体。想到这里他打了个寒噤，这事实在瘆人。
+多妙的组合，他想。一颗人脑和一艘宇宙飞船绑在一起，绑得这么紧，连各自的身份都融成了一体。想到这里他打了个寒噤，这事实在瘆人。
 
 不过，对那位垂死的老人来说，这也许算不得什么。他用一具老朽、印着死亡印记的躯体，换来了许多年的生命。作为一台星际航行机器的一部分活着，也许总比死了强。
 
@@ -517,11 +519,10 @@ He staggered back into the center of the cubicle and spun around to view each wa
 
 The walls began to move, closing in on him, sliding in, retracting.
 ===Chinese===
+
 他踉跄着退回小室中央，转过身，一面墙一面墙地挨个看。哪面墙上都没有门。金属板从地面直通到天花板，没有一丝接缝。
 
 墙壁动了起来，朝他逼拢，往里滑，收缩着。
-
----
 
 ===Original===
 He watched, incredulous, frozen, thinking that perhaps he’d imagined the moving of the walls.
@@ -549,13 +550,14 @@ But it was not imagination. Slowly, inexorably, the walls were closing in. Had h
 
 “Who else?” asked the Ship. “I have searched for years and you are the first who fitted.”
 ===Chinese===
+
 「你出故障了。墙在往里挤。」
 
-「不，」飞船说，「没有故障，我向你保证。是再正常不过的功能。我的脑子越来越疲惫、越来越衰弱了。不只躯体如此——脑子也有它的极限。我曾疑心可能会这样，但无从确知。当然，也曾有一线希望：脱离了躯体的毒害，它也许能在营养液里永远活下去。」
+「不，」「飞船」说，「没有故障，我向你保证。是再正常不过的功能。我的脑子越来越疲惫、越来越衰弱了。不只躯体如此——脑子也有它的极限。我曾疑心可能会这样，但无从确知。当然，也曾有一线希望：脱离了躯体的毒害，它也许能在营养液里永远活下去。」
 
 「不！」舍伍德声音嘶哑地喊，气息哽在喉咙里，「不，别用我！」
 
-「不用你用谁？」飞船问，「我找了这么多年，你是头一个合用的。」
+「不用你用谁？」「飞船」问，「我找了这么多年，你是头一个合用的。」
 
 ===Original===
 “Fitted!” Sherwood screamed.
@@ -568,9 +570,10 @@ The Ship seemed to sigh in metallic contentment.
 
 “Believe me, Mr. Sherwood,” it said, “finding you was a very miracle.”
 ===Chinese===
+
 「合用！」舍伍德尖叫起来。
 
-「是啊，当然啦，」飞船平静地、快活地说，「一个不会有人惦记的人。没人知道你在哪儿。没人在追捕你。没人会想念你。我找了很久像你这样的人，几乎绝望了。因为我是有人道的。我不愿让任何人悲伤难过。」
+「是啊，当然啦，」「飞船」平静地、快活地说，「一个不会有人惦记的人。没人知道你在哪儿。没人在追捕你。没人会想念你。我找了很久像你这样的人，几乎绝望了。因为我是有人道的。我不愿让任何人悲伤难过。」
 
 墙壁还在继续逼近。
 

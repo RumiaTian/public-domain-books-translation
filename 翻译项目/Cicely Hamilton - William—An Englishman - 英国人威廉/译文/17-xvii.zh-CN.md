@@ -22,9 +22,10 @@ He held on longer than he could have done unaided, by virtue of much kindly help
 All the same, and in spite of coddling, the breakdown came as it was bound to do in the end; the doctor who refused had been wiser than the man who passed him. There was nothing urgently or seriously wrong with his health; but he was not made soundly enough to stand the violent and sudden change from a sedentary life to a life of unceasing exertion. He had never taken much out-of-door exercise; had always trained or bussed it rather than travel afoot; and of late his days had been spent entirely between the four walls of his Camden Town sitting-room.
 
 ===Chinese===
+
 他只尝了几个星期的滋味，什么叫作在锻造中的英国兵：操练，行军，学持枪，纪律把浑身筋骨操得生疼。夜里躺下，累得睡不着；清晨起来，晕晕乎乎，害怕迎面而来的这一天。别人越练越壮实、越练越硬朗，健康、多肉、晒得黑黑——他咬紧牙关劝自己：这病恹恹、脱了力的阶段只是个阶段，早晚也会同他们一样。力气上缺的，他用火热的甘愿来补；为了不掉队——不落宽肩膀、紧肌肉的人的后头——他不惜透支气力，死不承认身上的苦楚不止是一阵子的不适。不止一个好心的战友劝他去看军医——每每一劝，威廉就红脸，仿佛受了侮辱，冲那多事的人几乎要翻脸。
 
-全仗许多善意的帮衬，他才撑得比孤身一人更久。有一回，一时渴求同情，他把格丽泽尔达的故事和自己倒向军国主义的经过讲给一个同伴听；他自己不知道，这故事在饭桌上转了一圈。从头起，弟兄们对他就怀着强者对弱者的那种本能的好心；从那时起，他们的好心更是超出了本能；在弱者同自身缺陷的搏斗里，他们不言不明地站到了弱者一边。擦擦弄弄的小零活常有人替他干了——常常是悄悄干的，他不知是谁——再累的人也肯把活接过去，好省下他来。他们串通好了要保他不栽跟头——提醒他，替他挡住后果；只要营房生活容许，他们便惯着他，那份又甜又粗的好意，颇像纳尔逊（Nelson）当年被他的舰长们惯着的那样。
+全仗许多善意的帮衬，他才撑得比孤身一人更久。有一回，一时渴求同情，他把格丽泽尔达的故事和自己倒向军国主义的经过讲给一个同伴听；他自己不知道，这故事在饭桌上转了一圈。从头起，弟兄们对他就怀着强者对弱者的那种本能的好心；从那时起，他们的好心更是超出了本能；在弱者同自身缺陷的搏斗里，他们心照不宣地站到了弱者一边。擦擦弄弄的小零活常有人替他干了——常常是悄悄干的，他不知是谁——再累的人也肯把活接过去，好省下他来。他们串通好了要保他不栽跟头——提醒他，替他挡住后果；只要营房生活容许，他们便惯着他，那份又甜又粗的好意，颇像纳尔逊（Nelson）当年被他的舰长们惯着的那样。
 
 尽管如此，尽管众人娇惯，垮掉的那天终究照例来了；当初拒收他的医生，比后来放他过关的那位高明。他的身体并无什么急症重症；只是底子不够结实，经不起从案牍生涯到无尽操劳的猛然一变。他素来少做户外运动；出门总是坐火车、坐公共汽车，懒得走路；而近来，他的光阴更是整日整日耗在卡姆登镇那间客厅的四堵墙里。
 

@@ -179,7 +179,8 @@ Said Manuel, very sadly:
 
 “No, but it is not love which lies here expiring, now we part friendlily at the deathbed of that emotion which yesterday we shared. This emotion also was not divine; and so might not outlive the gainless months wherein, like one fishing for pearls in a millpond, I have toiled to evoke from your heart more than Heaven placed in this heart, wherein lies no love. Now the crying is stilled that was the crying of loneliness to its unfound mate: already dust is gathering light and gray upon the unmoving lips. Therefore let us bury our dead, and having placed the body in the tomb, let us honestly inscribe above this fragile, flower-like perished emotion, ‘Here lieth lust, not love.’ ”
 ===Chinese===
-「我为那一类唯有少年人才能怀有的念头，唱一首挽歌。『 surely，』我当时说，『那赋形而全美的灵魂，正透过这具美丽的躯壳熠熠透射，昭然自见。』我对你的崇拜便由此发端：你那双紫罗兰色的眼睛，无时无刻不守着一派清冷而易碎的光泽，从不见柔化；于我，它们始终正像人们传说中女神转向倾覆恋人的那双眸子——那些恋人唱着希望与知足的挽歌，唇上烧得血色尽褪，而灼伤他们的那片情焰，不朽的她既不能感受，也无从领会。你也正是这样望着我，亲爱的阿莉亚诺拉——你并非神明——除了一星漠不经意的好奇，再没有什么能撼动你，而我在这里唱我的挽歌。
+
+「我为那一类唯有少年人才能怀有的念头，唱一首挽歌。『自然，』我当时说，『那赋形而全美的灵魂，正透过这具美丽的躯壳熠熠透射，昭然自见。』我对你的崇拜便由此发端：你那双紫罗兰色的眼睛，无时无刻不守着一派清冷而易碎的光泽，从不见柔化；于我，它们始终正像人们传说中女神转向倾覆恋人的那双眸子——那些恋人唱着希望与知足的挽歌，唇上烧得血色尽褪，而灼伤他们的那片情焰，不朽的她既不能感受，也无从领会。你也正是这样望着我，亲爱的阿莉亚诺拉——你并非神明——除了一星漠不经意的好奇，再没有什么能撼动你，而我在这里唱我的挽歌。
 
 「而我呢，为了爱，也为了那盘旋着、欺蒙着、引诱着天下恋人的明亮幻梦的魅惑，直到今日，才总算看清：我拿这些念头苦苦纠缠的，原来是怎样一个人。我既是盲的，便认不出你的盲目——那盲目也曾盲目地奋力想要理解我，也曾如我渴求爱一般，饥渴地盼着理解。于是我们的吻，至多不过是遮掩了肉身的受挫的努力：那肉身心甘情愿，本想登临灵魂的高处，却力有未逮。如今这一局既已收场，它的结局与下场如何，须由时间来作证。至少，这一场博弈里你我各自折损了什么，都该稍稍哀恸一番——你折了一位恋人，我折了爱。
 

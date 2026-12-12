@@ -16,7 +16,7 @@ In fact, the productions which have long been regarded as pure samples of Irish 
 There are to be sure in Ireland, as in all countries, poems which deserve to be laughed at. The native productions of which I speak, frequently abound in absurdities—absurdities which are often, too, provokingly mixed up with what is beautiful; but I strongly and absolutely deny that the prevailing or even the usual character of Irish poetry is that of comicality. No country, no time, is devoid of real poetry, or something approaching to it; and surely it were a strange thing if Ireland, abounding as she does from shore to shore with all that is beautiful, and grand, and savage in scenery, and filled with wild recollections, vivid passions, warm affections, and keen sorrow, could find no language to speak withal, but that of mummery and jest. No, her language is imperfect, but there is strength in its rudeness, and beauty in its wildness; and, above all, strong feeling flows through it, like fresh fountains in rugged caverns.
 
 ===Chinese===
-诚然，爱尔兰亦如天下各国，自有其该受人嗤笑的诗作。我所言的那些本土之作，亦每每荒谬丛生——这些荒谬之处，又往往叫人无可奈何地与妙处纠缠在一起；但我坚决而毫不退让地否认：爱尔兰诗歌 prevailing——乃至寻常——的性格，便是滑稽。没有一个国度、没有一个时代，是没有真正的诗、或近乎真正的诗的；倘若爱尔兰，从这一岸到那一岸，处处皆是壮美、雄奇、苍莽的景色，又处处充溢着狂野的追忆、炽烈的情感、温暖的眷恋与锥心的哀痛，却除了装神弄鬼、插科打诨之外再无别种言语可以抒发，那才是咄咄怪事。不，她的言语并不完美，可粗犷之中自有筋骨，野性之中自有风华；而最要紧的是，浓烈的情感从中奔涌而过，一如嶙峋洞穴里清冽的泉源。
+诚然，爱尔兰亦如天下各国，自有其该受人嗤笑的诗作。我所言的那些本土之作，亦每每荒谬丛生——这些荒谬之处，又往往叫人无可奈何地与妙处纠缠在一起；但我坚决而毫不退让地否认：爱尔兰诗歌主流的——乃至寻常的——性格，便是滑稽。没有一个国度、没有一个时代，是没有真正的诗、或近乎真正的诗的；倘若爱尔兰，从这一岸到那一岸，处处皆是壮美、雄奇、苍莽的景色，又处处充溢着狂野的追忆、炽烈的情感、温暖的眷恋与锥心的哀痛，却除了装神弄鬼、插科打诨之外再无别种言语可以抒发，那才是咄咄怪事。不，她的言语并不完美，可粗犷之中自有筋骨，野性之中自有风华；而最要紧的是，浓烈的情感从中奔涌而过，一如嶙峋洞穴里清冽的泉源。
 
 ===Original===
 And yet I will not say that the language of genuine indigenous Irish composition is always vulgar and uncouth: on the contrary, I am in possession of some specimens, though by no means of the highest order as to poetic merit, which do not possess throughout a single peculiarity of diction. The lines which I now proceed to lay before you, by way of illustration, are from the pen of an unfortunate young man, of very humble birth, whose early hopes were crossed by the untimely death of her whom he loved. He was a self-educated man, and in afterlife rose to high distinctions in the Church to which he devoted himself—an act which proves the sincerity of spirit with which these verses were written.
@@ -63,9 +63,8 @@ And yet I will not say that the language of genuine indigenous Irish composition
  And she is dead.”
 
 ===Chinese===
-> "月华泻落在波纹与涟漪，
- 将每一圈回旋的涟漪，
- 都染得银光熠熠——
+> "月华泻落在波纹与微澜，
+ 将每一圈回旋的涟漪都染得银光熠熠，
  一路迢迢，向前流去：
  当馥郁的山楂，野朴无饰，
  把芬芳借与了长风，

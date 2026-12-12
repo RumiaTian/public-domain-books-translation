@@ -14,9 +14,9 @@ But it had not happened yet—nor should it happen as long as Ranulph's father h
 
 原来，恩底弥翁·利尔（Endymion Leer）和亨皮（Hempie）殊途同归，得出了同一个结论：说到底，没有什么可怕的；天上、海里、地下，都找不到一个又黑暗又凶险、足以让「**它**」藏身的巢穴——那个他埋在心底的秘密恐惧。
 
-是啊，可除了影子，还有事实。对事实，亨皮可没传他什么护身符。倘若普鲁内拉（Prunella）的遭遇落到拉纳夫（Ranulph）头上呢？倘若他也一去不返、永远消失在争议山丘（the Debatable Hills）那头呢？
+是啊，可除了影子，还有事实。对事实，亨皮可没传他什么护身符。倘若普鲁内拉（Prunella）的遭遇落到拉努尔夫（Ranulph）头上呢？倘若他也一去不返、永远消失在争议山丘（the Debatable Hills）那头呢？
 
-但这种事还没有发生——只要拉纳夫的父亲还有头脑、还有筋骨，就决不容它发生。
+但这种事还没有发生——只要拉努尔夫的父亲还有头脑、还有筋骨，就决不容它发生。
 
 ===Original===
 He might be a poor, useless creature when menaced by the figments of his own fancy. But, by the Golden Apples of the West, he would no longer sit there shaking at shadows, while, perhaps, realities were mustering their battalions against Ranulph.
@@ -28,7 +28,7 @@ It was as if he had suddenly seen something white and straight—a road or a riv
 He sprang to his feet and took two or three paces up and down the room.
 
 ===Chinese===
-面对自己幻想出的魑魅魍魉，他也许是个不中用的可怜虫。可是，凭着西方的金苹果起誓，他再也不能坐在那儿对着一堆影子发抖了——说不定实实在在的祸事，正在暗中对拉纳夫排兵布阵呢。
+面对自己幻想出的魑魅魍魉，他也许是个不中用的可怜虫。可是，凭着西方的金苹果起誓，他再也不能坐在那儿对着一堆影子发抖了——说不定实实在在的祸事，正在暗中对拉努尔夫排兵布阵呢。
 
 他责无旁贷，要让多里梅尔（Dorimare）变成一个他儿子能安居乐业的国度。
 
@@ -106,9 +106,7 @@ And then Master Ambrose said, "Come into the pipe-room, Nat, and try a glass of 
 
 纳撒尼尔老爷依旧讪讪地咧着嘴，伸出了手。安布罗斯老爷皱起眉头，擤了擤鼻子，竭力板起面孔，随即一把握住了那只手。两人就那么站着，足足有两分钟，紧紧攥着对方的手，又是笑，又是眨巴眼睛，好把眼泪逼回去。
 
-然后安布罗斯老爷说：「进烟斗室来，纳特，尝一杯我新酿的琥珀花（flower-in-amber）。你这个老滑头，我看把你招来的就是它！」
-
----
+然后安布罗斯老爷说：「进烟室来，纳特，尝一杯我新酿的琥珀花（flower-in-amber）。你这个老滑头，我看把你招来的就是它！」
 
 ===Original===
 A little later when Master Ambrose was conducting Master Nathaniel back to his house, his arm linked in his, they happened to pass Endymion Leer.
@@ -119,8 +117,6 @@ For a few seconds he stood staring after them as they glimmered down the lane be
 过了一会儿，安布罗斯老爷挽着纳撒尼尔老爷的胳膊，送他回家，两人恰巧从恩底弥翁·利尔身边经过。
 
 利尔在原地站了几秒钟，目送两人在朦胧月色里顺着小巷渐行渐远，身影微微发亮。他脸上的神情，可说不上欢喜。
-
----
 
 ===Original===
 That night was filled to the brim for Master Nathaniel with sweet, dreamless sleep. As soon as he laid his head on the pillow he seemed to dive into some pleasant unknown element—fresher than air, more caressing than water; an element in which he had not bathed since he first heard the Note, thirty years ago. And he woke up the next morning lighthearted and eager; so fine a medicine was the will to action.
@@ -134,7 +130,7 @@ Though the name of Master Nathaniel stank in the nostrils of his colleagues, the
 ===Chinese===
 那天夜里，纳撒尼尔老爷酣畅地睡了一整宿，又甜又沉，无梦无忧。头一沾枕头，他就像一头扎进了某种惬意的未知元素——比空气清新，比流水温柔；自从三十年前头一回听见那声音符（the Note）以来，他还从未在其中沐浴过。第二天早晨醒来，他心情轻快，跃跃欲试——行动的意志就是这样一剂良药。
 
-前一晚与安布罗斯老爷的一席话，更坚定了他的这份心气。他发现老友并没有被丧亲之痛压垮。说实话，安布罗斯对失去月爱（Moonlove）的态度反倒让纳撒尼尔老爷吃了一惊，因为他冷冷地说，念及她沉溺的那种癖好，从此翻过山去一去不返，对她来说兴许是最好的下场。安布罗斯的常识里，向来带着几分狠辣。
+前一晚与安布罗斯老爷的一席话，更坚定了他的这份心气。他发现老友并没有被丧亲之痛压垮。说实话，安布罗斯对失去穆恩拉夫（Moonlove）的态度反倒让纳撒尼尔老爷吃了一惊，因为他冷冷地说，念及她沉溺的那种癖好，从此翻过山去一去不返，对她来说兴许是最好的下场。安布罗斯的常识里，向来带着几分狠辣。
 
 不过，对于必须立即采取雷厉风行的措施、查禁私贩、缉拿走私犯，他和纳撒尼尔老爷一样心急如焚。该采取哪些措施，两人已经商定，随后几天都用来推动元老院（the Senate）批准通过。
 
@@ -152,7 +148,7 @@ One of them was a pygmy pedlar from the North, and as he scarcely knew a word of
 ===Chinese===
 于是路德的每座城门都派驻了两名义勇卫兵，奉命不仅查验每一个进城人的行李，还要翻遍每一车干草、每一袋面粉、每一筐水果或蔬菜。同时，西大道从路德一路巡逻到精灵边陲（the Elfin Marches）的地界，另有一支义勇卫队（Yeomanry）奉命开到那儿扎营，日夜监视群山。此外又命令元老院的书记官为路德的每一个居民编制档案。
 
-纳撒尼尔老爷为促成这些措施通过而展现的干劲，大大挽回了他市民中的声誉。话虽如此，那根社会晴雨针——埃比尼泽·普林（Ebeneezor Prim）——照旧只打发他的新学徒来给钟上弦，自己不肯登门。而那座落地大钟，仿佛在抗议这份怠慢：据仆人们说，它会把指针在钟面上飞快地上下乱拨，看起来活像一张脸，一会儿奸笑，一会儿悲苦。一天早晨，穿靛蓝号衣的小听差皮姆普尔（Pimple）尖叫着逃进厨房，因为他赌咒发誓，说钟面底下的孔洞里冷不防窜出一条绿舌头，像蜥蜴尾巴似的。
+纳撒尼尔老爷为促成这些措施通过而展现的干劲，大大挽回了他在市民中的声誉。话虽如此，那根社会晴雨针——埃比尼泽·普里姆（Ebeneezor Prim）——照旧只打发他的新学徒来给钟上弦，自己不肯登门。而那座落地大钟，仿佛在抗议这份怠慢：据仆人们说，它会把指针在钟面上飞快地上下乱拨，看起来活像一张脸，一会儿奸笑，一会儿悲苦。一天早晨，穿靛蓝号衣的小听差皮姆普尔（Pimple）尖叫着逃进厨房，因为他赌咒发誓，说钟面底下的孔洞里冷不防窜出一条绿舌头，像蜥蜴尾巴似的。
 
 不料，纳撒尼尔老爷的各项措施一个走私犯没抓到、一批仙果没查获，元老院正开始暗自庆幸，以为几个世纪以来威胁国本的祸害终于连根拔除，芒姆钱斯（Mumchance）却在一天之内发现了三个人，分明中了那神秘毒物的迷障，嘴上手上还沾着颜色诡异的汁液。
 
